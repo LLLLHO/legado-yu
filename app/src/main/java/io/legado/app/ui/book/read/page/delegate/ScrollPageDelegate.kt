@@ -1,1 +1,202 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmRlbGVnYXRlCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQudmlldy5Nb3Rpb25FdmVudAppbXBvcnQgYW5kcm9pZC52aWV3LlZlbG9jaXR5VHJhY2tlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmlzSW1hZ2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUmVhZEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuUmVhZFZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UucHJvdmlkZXIuQ2hhcHRlclByb3ZpZGVyCgpjbGFzcyBTY3JvbGxQYWdlRGVsZWdhdGUocmVhZFZpZXc6IFJlYWRWaWV3KSA6IFBhZ2VEZWxlZ2F0ZShyZWFkVmlldykgewoKICAgIC8vIOa7keWKqOi/vei4queahOaXtumXtAogICAgcHJpdmF0ZSB2YWwgdmVsb2NpdHlEdXJhdGlvbiA9IDEwMDAKCiAgICAvL+mAn+W6pui/vei4quWZqAogICAgcHJpdmF0ZSB2YWwgbVZlbG9jaXR5OiBWZWxvY2l0eVRyYWNrZXIgPSBWZWxvY2l0eVRyYWNrZXIub2J0YWluKCkKICAgIHByaXZhdGUgdmFsIHNsb3BTcXVhcmUgZ2V0KCkgPSByZWFkVmlldy5wYWdlU2xvcFNxdWFyZTIKCiAgICB2YXIgbm9BbmltOiBCb29sZWFuID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIHNjcm9sbFJlbWFpbmRlciA9IDBmCgogICAgb3ZlcnJpZGUgZnVuIG9uQW5pbVN0YXJ0KGFuaW1hdGlvblNwZWVkOiBJbnQpIHsKICAgICAgICByZWFkVmlldy5vblNjcm9sbEFuaW1TdGFydCgpCiAgICAgICAgbVZlbG9jaXR5LmNvbXB1dGVDdXJyZW50VmVsb2NpdHkodmVsb2NpdHlEdXJhdGlvbikKICAgICAgICAvL+aDr+aAp+a7muWKqAogICAgICAgIGZsaW5nKAogICAgICAgICAgICAwLCB0b3VjaFkudG9JbnQoKSwgMCwgbVZlbG9jaXR5LnlWZWxvY2l0eS50b0ludCgpLAogICAgICAgICAgICAwLCAwLCAtMTAgKiB2aWV3SGVpZ2h0LCAxMCAqIHZpZXdIZWlnaHQKICAgICAgICApCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQW5pbVN0b3AoKSB7CiAgICAgICAgcmVhZFZpZXcub25TY3JvbGxBbmltU3RvcCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uVG91Y2goZXZlbnQ6IE1vdGlvbkV2ZW50KSB7CiAgICAgICAgLy/lnKjlpJrngrnop6bmjqfml7bvvIzkuovku7bkuI3otbBBQ1RJT05fRE9XTuWIhuaUr+iAjOS6p+eUn+eahOeJueauiuS6i+S7tuWkhOeQhgogICAgICAgIGlmIChldmVudC5hY3Rpb25NYXNrZWQgPT0gTW90aW9uRXZlbnQuQUNUSU9OX1BPSU5URVJfRE9XTikgewogICAgICAgICAgICAvL+W9k+WkmuS4quaJi+aMh+WQjOaXtuaMieS4i+eahOaDheWGte+8jOWwhuacgOWQjuS4gOS4quaMieS4i+eahOaJi+aMh+eahOWdkOagh+iuvue9ruS4uui1t+Wni+WdkOagh++8jOaJgOS7peWPquacieacgOWQjuS4gOS4quaJi+aMh+eahOa7keWKqOS6i+S7tuiiq+WkhOeQhgogICAgICAgICAgICByZWFkVmlldy5zZXRTdGFydFBvaW50KAogICAgICAgICAgICAgICAgZXZlbnQuZ2V0WChldmVudC5wb2ludGVyQ291bnQgLSAxKSwKICAgICAgICAgICAgICAgIGV2ZW50LmdldFkoZXZlbnQucG9pbnRlckNvdW50IC0gMSksCiAgICAgICAgICAgICAgICBmYWxzZQogICAgICAgICAgICApCiAgICAgICAgfSBlbHNlIGlmIChldmVudC5hY3Rpb25NYXNrZWQgPT0gTW90aW9uRXZlbnQuQUNUSU9OX1BPSU5URVJfVVApIHsKICAgICAgICAgICAgLy/lvZPlpJrkuKrmiYvmjIflkIzml7bmjInkuIvnmoTmg4XlhrXvvIzlvZPmiqzotbfkuIDkuKrmiYvmjIfml7bvvIzotbflp4vlnZDmoIfmgaLlpI3kuLrnrKzkuIDmrKHmjInkuIvnmoTmiYvmjIfnmoTlnZDmoIcKICAgICAgICAgICAgcmVhZFZpZXcuc2V0U3RhcnRQb2ludChldmVudC54LCBldmVudC55LCBmYWxzZSkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHdoZW4gKGV2ZW50LmFjdGlvbikgewogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fRE9XTiAtPiB7CiAgICAgICAgICAgICAgICBhYm9ydEFuaW0oKQogICAgICAgICAgICAgICAgbVZlbG9jaXR5LmNsZWFyKCkKICAgICAgICAgICAgICAgIC8vIEtlZXAgdGhlIGluaXRpYWwgc2FtcGxlIHNvIGEgcXVpY2sgZ2VzdHVyZSB3aXRoIG9ubHkgb25lIE1PVkUgZXZlbnQgc3RpbGwKICAgICAgICAgICAgICAgIC8vIGhhcyBlbm91Z2ggaGlzdG9yeSB0byBwcm9kdWNlIGEgcmVsZWFzZSB2ZWxvY2l0eS4KICAgICAgICAgICAgICAgIG1WZWxvY2l0eS5hZGRNb3ZlbWVudChldmVudCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgTW90aW9uRXZlbnQuQUNUSU9OX01PVkUgLT4gewogICAgICAgICAgICAgICAgb25TY3JvbGwoZXZlbnQpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIE1vdGlvbkV2ZW50LkFDVElPTl9DQU5DRUwsIE1vdGlvbkV2ZW50LkFDVElPTl9VUCAtPiB7CiAgICAgICAgICAgICAgICBtVmVsb2NpdHkuYWRkTW92ZW1lbnQoZXZlbnQpCiAgICAgICAgICAgICAgICBvbkFuaW1TdGFydChyZWFkVmlldy5kZWZhdWx0QW5pbWF0aW9uU3BlZWQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU2Nyb2xsKCkgewogICAgICAgIHZhbCBvZmZzZXQgPSB0b3VjaFkgLSBsYXN0WSArIHNjcm9sbFJlbWFpbmRlcgogICAgICAgIHZhbCBpbnRPZmZzZXQgPSBvZmZzZXQudG9JbnQoKQogICAgICAgIHNjcm9sbFJlbWFpbmRlciA9IG9mZnNldCAtIGludE9mZnNldAogICAgICAgIGlmIChpbnRPZmZzZXQgIT0gMCkgewogICAgICAgICAgICBjdXJQYWdlLnNjcm9sbChpbnRPZmZzZXQpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRyYXcoY2FudmFzOiBDYW52YXMpIHsKICAgICAgICAvLyBub3RoaW5nCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb25TY3JvbGwoZXZlbnQ6IE1vdGlvbkV2ZW50KSB7CiAgICAgICAgbVZlbG9jaXR5LmFkZE1vdmVtZW50KGV2ZW50KQogICAgICAgIC8v5Y+W5pyA5ZCO5re75YqgKOWNs+acgOaWsOeahCnkuIDkuKrop6bmkbjngrnmnaXorqHnrpfmu5rliqjkvY3nva4KICAgICAgICAvL+WkmueCueinpuaOp+aXtuWNs+acgOWQjuaMieS4i+eahOaJi+aMh+S6p+eUn+eahOS6i+S7tueCuQogICAgICAgIHZhbCBwb2ludFggPSBldmVudC5nZXRYKGV2ZW50LnBvaW50ZXJDb3VudCAtIDEpCiAgICAgICAgdmFsIHBvaW50WSA9IGV2ZW50LmdldFkoZXZlbnQucG9pbnRlckNvdW50IC0gMSkKICAgICAgICBpZiAoaXNNb3ZlZCB8fCByZWFkVmlldy5pc0xvbmdTY3JlZW5TaG90KCkpIHsKICAgICAgICAgICAgcmVhZFZpZXcuc2V0VG91Y2hQb2ludChwb2ludFgsIHBvaW50WSwgZmFsc2UpCiAgICAgICAgfQogICAgICAgIGlmICghaXNNb3ZlZCkgewogICAgICAgICAgICB2YWwgZGVsdGFYID0gKHBvaW50WCAtIHN0YXJ0WCkudG9JbnQoKQogICAgICAgICAgICB2YWwgZGVsdGFZID0gKHBvaW50WSAtIHN0YXJ0WSkudG9JbnQoKQogICAgICAgICAgICB2YWwgZGlzdGFuY2UgPSBkZWx0YVggKiBkZWx0YVggKyBkZWx0YVkgKiBkZWx0YVkKICAgICAgICAgICAgaXNNb3ZlZCA9IGRpc3RhbmNlID4gc2xvcFNxdWFyZQogICAgICAgICAgICBpZiAoaXNNb3ZlZCkgewogICAgICAgICAgICAgICAgcmVhZFZpZXcuc2V0U3RhcnRQb2ludChldmVudC54LCBldmVudC55LCBmYWxzZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoaXNNb3ZlZCkgewogICAgICAgICAgICBpc1J1bm5pbmcgPSB0cnVlCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBjb21wdXRlU2Nyb2xsKCkgewogICAgICAgIGlmIChzY3JvbGxlci5jb21wdXRlU2Nyb2xsT2Zmc2V0KCkpIHsKICAgICAgICAgICAgcmVhZFZpZXcuc2V0VG91Y2hQb2ludChzY3JvbGxlci5jdXJyWC50b0Zsb2F0KCksIHNjcm9sbGVyLmN1cnJZLnRvRmxvYXQoKSwgZmFsc2UpCiAgICAgICAgICAgIC8vIFNjcm9sbGVyIGV4cG9zZXMgaW50ZWdlciBjb29yZGluYXRlcy4gT24gYSBoaWdoIHJlZnJlc2gtcmF0ZSBkaXNwbGF5IHR3bwogICAgICAgICAgICAvLyBjb25zZWN1dGl2ZSBmcmFtZXMgY2FuIHRoZXJlZm9yZSBoYXZlIHRoZSBzYW1lIGN1cnJZIGV2ZW4gdGhvdWdoIHRoZSBmbGluZyBpcwogICAgICAgICAgICAvLyBzdGlsbCBhY3RpdmUuIEluIHRoYXQgY2FzZSBvblNjcm9sbCgpIGhhcyBubyBwaXhlbCB0byBhcHBseSBhbmQgZG9lcyBub3QKICAgICAgICAgICAgLy8gaW52YWxpZGF0ZSB0aGUgY29udGVudCB2aWV3LCBzbyBleHBsaWNpdGx5IGtlZXAgdGhlIGFuaW1hdGlvbiBjbG9jayBydW5uaW5nLgogICAgICAgICAgICByZWFkVmlldy5wb3N0SW52YWxpZGF0ZU9uQW5pbWF0aW9uKCkKICAgICAgICB9IGVsc2UgaWYgKGlzU3RhcnRlZCkgewogICAgICAgICAgICBvbkFuaW1TdG9wKCkKICAgICAgICAgICAgc3RvcFNjcm9sbCgpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3koKSB7CiAgICAgICAgc3VwZXIub25EZXN0cm95KCkKICAgICAgICBtVmVsb2NpdHkucmVjeWNsZSgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGFib3J0QW5pbSgpIHsKICAgICAgICByZWFkVmlldy5vblNjcm9sbEFuaW1TdG9wKCkKICAgICAgICBpc1N0YXJ0ZWQgPSBmYWxzZQogICAgICAgIGlzTW92ZWQgPSBmYWxzZQogICAgICAgIGlzUnVubmluZyA9IGZhbHNlCiAgICAgICAgc2Nyb2xsUmVtYWluZGVyID0gMGYKICAgICAgICBpZiAoIXNjcm9sbGVyLmlzRmluaXNoZWQpIHsKICAgICAgICAgICAgcmVhZFZpZXcuaXNBYm9ydEFuaW0gPSB0cnVlCiAgICAgICAgICAgIHNjcm9sbGVyLmFib3J0QW5pbWF0aW9uKCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZWFkVmlldy5pc0Fib3J0QW5pbSA9IGZhbHNlCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBuZXh0UGFnZUJ5QW5pbShhbmltYXRpb25TcGVlZDogSW50KSB7CiAgICAgICAgaWYgKHJlYWRWaWV3LmlzQWJvcnRBbmltKSB7CiAgICAgICAgICAgIHJlYWRWaWV3LmlzQWJvcnRBbmltID0gZmFsc2UKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlmIChub0FuaW0pIHsKICAgICAgICAgICAgY3VyUGFnZS5zY3JvbGwoY2FsY05leHRQYWdlT2Zmc2V0KCkpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICByZWFkVmlldy5zZXRTdGFydFBvaW50KDBmLCAwZiwgZmFsc2UpCiAgICAgICAgc3RhcnRTY3JvbGwoMCwgMCwgMCwgY2FsY05leHRQYWdlT2Zmc2V0KCksIGFuaW1hdGlvblNwZWVkKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBwcmV2UGFnZUJ5QW5pbShhbmltYXRpb25TcGVlZDogSW50KSB7CiAgICAgICAgaWYgKHJlYWRWaWV3LmlzQWJvcnRBbmltKSB7CiAgICAgICAgICAgIHJlYWRWaWV3LmlzQWJvcnRBbmltID0gZmFsc2UKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlmIChub0FuaW0pIHsKICAgICAgICAgICAgY3VyUGFnZS5zY3JvbGwoY2FsY1ByZXZQYWdlT2Zmc2V0KCkpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICByZWFkVmlldy5zZXRTdGFydFBvaW50KDBmLCAwZiwgZmFsc2UpCiAgICAgICAgc3RhcnRTY3JvbGwoMCwgMCwgMCwgY2FsY1ByZXZQYWdlT2Zmc2V0KCksIGFuaW1hdGlvblNwZWVkKQogICAgfQoKICAgIC8qKgogICAgICog6K6h566X54K55Ye757+76aG15L+d55WZ5LiA6KGM55qE5rua5Yqo6Led56a7CiAgICAgKiDlm77niYfpobXkvb/nlKjlj6/op4bpq5jluqbkvZzkuLrmu5rliqjot53nprsKICAgICAqLwogICAgcHJpdmF0ZSBmdW4gY2FsY05leHRQYWdlT2Zmc2V0KCk6IEludCB7CiAgICAgICAgdmFsIHZpc2libGVIZWlnaHQgPSBDaGFwdGVyUHJvdmlkZXIudmlzaWJsZUhlaWdodAogICAgICAgIHZhbCBib29rID0gUmVhZEJvb2suYm9vawogICAgICAgIGlmIChib29rID09IG51bGwgfHwgYm9vay5pc0ltYWdlKSB7CiAgICAgICAgICAgIHJldHVybiAtdmlzaWJsZUhlaWdodAogICAgICAgIH0KICAgICAgICB2YWwgdmlzaWJsZVBhZ2UgPSByZWFkVmlldy5nZXRDdXJWaXNpYmxlUGFnZSgpCiAgICAgICAgdmFsIGlzVGV4dFN0eWxlID0gYm9vay5nZXRJbWFnZVN0eWxlKCkuZXF1YWxzKEJvb2suaW1nU3R5bGVUZXh0LCB0cnVlKQogICAgICAgIGlmICghaXNUZXh0U3R5bGUgJiYgdmlzaWJsZVBhZ2UuaGFzSW1hZ2VPckVtcHR5KCkpIHsKICAgICAgICAgICAgcmV0dXJuIC12aXNpYmxlSGVpZ2h0CiAgICAgICAgfQogICAgICAgIHZhbCBsYXN0TGluZVRvcCA9IHZpc2libGVQYWdlLmxpbmVzLmxhc3QoKS5saW5lVG9wLnRvSW50KCkKICAgICAgICB2YWwgb2Zmc2V0ID0gbGFzdExpbmVUb3AgLSBDaGFwdGVyUHJvdmlkZXIucGFkZGluZ1RvcAogICAgICAgIHJldHVybiAtb2Zmc2V0CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2FsY1ByZXZQYWdlT2Zmc2V0KCk6IEludCB7CiAgICAgICAgdmFsIHZpc2libGVIZWlnaHQgPSBDaGFwdGVyUHJvdmlkZXIudmlzaWJsZUhlaWdodAogICAgICAgIHZhbCBib29rID0gUmVhZEJvb2suYm9vawogICAgICAgIGlmIChib29rID09IG51bGwgfHwgYm9vay5pc0ltYWdlKSB7CiAgICAgICAgICAgIHJldHVybiB2aXNpYmxlSGVpZ2h0CiAgICAgICAgfQogICAgICAgIHZhbCB2aXNpYmxlUGFnZSA9IHJlYWRWaWV3LmdldEN1clZpc2libGVQYWdlKCkKICAgICAgICB2YWwgaXNUZXh0U3R5bGUgPSBib29rLmdldEltYWdlU3R5bGUoKS5lcXVhbHMoQm9vay5pbWdTdHlsZVRleHQsIHRydWUpCiAgICAgICAgaWYgKCFpc1RleHRTdHlsZSAmJiB2aXNpYmxlUGFnZS5oYXNJbWFnZU9yRW1wdHkoKSkgewogICAgICAgICAgICByZXR1cm4gdmlzaWJsZUhlaWdodAogICAgICAgIH0KICAgICAgICB2YWwgZmlyc3RMaW5lQm90dG9tID0gdmlzaWJsZVBhZ2UubGluZXMuZmlyc3QoKS5saW5lQm90dG9tLnRvSW50KCkKICAgICAgICB2YWwgb2Zmc2V0ID0gdmlzaWJsZUhlaWdodCAtIChmaXJzdExpbmVCb3R0b20gLSBDaGFwdGVyUHJvdmlkZXIucGFkZGluZ1RvcCkKICAgICAgICByZXR1cm4gb2Zmc2V0CiAgICB9Cn0K
+package io.legado.app.ui.book.read.page.delegate
+
+import android.graphics.Canvas
+import android.view.MotionEvent
+import android.view.VelocityTracker
+import io.legado.app.data.entities.Book
+import io.legado.app.help.book.isImage
+import io.legado.app.model.ReadBook
+import io.legado.app.ui.book.read.page.ReadView
+import io.legado.app.ui.book.read.page.provider.ChapterProvider
+
+class ScrollPageDelegate(readView: ReadView) : PageDelegate(readView) {
+
+    // 滑动追踪的时间
+    private val velocityDuration = 1000
+
+    //速度追踪器
+    private val mVelocity: VelocityTracker = VelocityTracker.obtain()
+    private val slopSquare get() = readView.pageSlopSquare2
+
+    var noAnim: Boolean = false
+    private var scrollRemainder = 0f
+
+    override fun onAnimStart(animationSpeed: Int) {
+        readView.onScrollAnimStart()
+        mVelocity.computeCurrentVelocity(velocityDuration)
+        //惯性滚动
+        fling(
+            0, touchY.toInt(), 0, mVelocity.yVelocity.toInt(),
+            0, 0, -10 * viewHeight, 10 * viewHeight
+        )
+    }
+
+    override fun onAnimStop() {
+        readView.onScrollAnimStop()
+    }
+
+    override fun onTouch(event: MotionEvent) {
+        //在多点触控时，事件不走ACTION_DOWN分支而产生的特殊事件处理
+        if (event.actionMasked == MotionEvent.ACTION_POINTER_DOWN) {
+            //当多个手指同时按下的情况，将最后一个按下的手指的坐标设置为起始坐标，所以只有最后一个手指的滑动事件被处理
+            readView.setStartPoint(
+                event.getX(event.pointerCount - 1),
+                event.getY(event.pointerCount - 1),
+                false
+            )
+        } else if (event.actionMasked == MotionEvent.ACTION_POINTER_UP) {
+            //当多个手指同时按下的情况，当抬起一个手指时，起始坐标恢复为第一次按下的手指的坐标
+            readView.setStartPoint(event.x, event.y, false)
+            return
+        }
+        when (event.action) {
+            MotionEvent.ACTION_DOWN -> {
+                abortAnim()
+                mVelocity.clear()
+                // Keep the initial sample so a quick gesture with only one MOVE event still
+                // has enough history to produce a release velocity.
+                mVelocity.addMovement(event)
+            }
+
+            MotionEvent.ACTION_MOVE -> {
+                onScroll(event)
+            }
+
+            MotionEvent.ACTION_CANCEL, MotionEvent.ACTION_UP -> {
+                mVelocity.addMovement(event)
+                onAnimStart(readView.defaultAnimationSpeed)
+            }
+        }
+    }
+
+    override fun onScroll() {
+        val offset = touchY - lastY + scrollRemainder
+        val intOffset = offset.toInt()
+        scrollRemainder = offset - intOffset
+        if (intOffset != 0) {
+            curPage.scroll(intOffset)
+        }
+    }
+
+    override fun onDraw(canvas: Canvas) {
+        // nothing
+    }
+
+    private fun onScroll(event: MotionEvent) {
+        mVelocity.addMovement(event)
+        //取最后添加(即最新的)一个触摸点来计算滚动位置
+        //多点触控时即最后按下的手指产生的事件点
+        val pointX = event.getX(event.pointerCount - 1)
+        val pointY = event.getY(event.pointerCount - 1)
+        if (isMoved || readView.isLongScreenShot()) {
+            readView.setTouchPoint(pointX, pointY, false)
+        }
+        if (!isMoved) {
+            val deltaX = (pointX - startX).toInt()
+            val deltaY = (pointY - startY).toInt()
+            val distance = deltaX * deltaX + deltaY * deltaY
+            isMoved = distance > slopSquare
+            if (isMoved) {
+                readView.setStartPoint(event.x, event.y, false)
+            }
+        }
+        if (isMoved) {
+            isRunning = true
+        }
+    }
+
+    override fun computeScroll() {
+        if (scroller.computeScrollOffset()) {
+            readView.setTouchPoint(scroller.currX.toFloat(), scroller.currY.toFloat(), false)
+            // Scroller exposes integer coordinates. On a high refresh-rate display two
+            // consecutive frames can therefore have the same currY even though the fling is
+            // still active. In that case onScroll() has no pixel to apply and does not
+            // invalidate the content view, so explicitly keep the animation clock running.
+            readView.postInvalidateOnAnimation()
+        } else if (isStarted) {
+            onAnimStop()
+            stopScroll()
+        }
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        mVelocity.recycle()
+    }
+
+    override fun abortAnim() {
+        readView.onScrollAnimStop()
+        isStarted = false
+        isMoved = false
+        isRunning = false
+        scrollRemainder = 0f
+        if (!scroller.isFinished) {
+            readView.isAbortAnim = true
+            scroller.abortAnimation()
+        } else {
+            readView.isAbortAnim = false
+        }
+    }
+
+    override fun nextPageByAnim(animationSpeed: Int) {
+        if (readView.isAbortAnim) {
+            readView.isAbortAnim = false
+            return
+        }
+        if (noAnim) {
+            curPage.scroll(calcNextPageOffset())
+            return
+        }
+        readView.setStartPoint(0f, 0f, false)
+        startScroll(0, 0, 0, calcNextPageOffset(), animationSpeed)
+    }
+
+    override fun prevPageByAnim(animationSpeed: Int) {
+        if (readView.isAbortAnim) {
+            readView.isAbortAnim = false
+            return
+        }
+        if (noAnim) {
+            curPage.scroll(calcPrevPageOffset())
+            return
+        }
+        readView.setStartPoint(0f, 0f, false)
+        startScroll(0, 0, 0, calcPrevPageOffset(), animationSpeed)
+    }
+
+    /**
+     * 计算点击翻页保留一行的滚动距离
+     * 图片页使用可视高度作为滚动距离
+     */
+    private fun calcNextPageOffset(): Int {
+        val visibleHeight = ChapterProvider.visibleHeight
+        val book = ReadBook.book
+        if (book == null || book.isImage) {
+            return -visibleHeight
+        }
+        val visiblePage = readView.getCurVisiblePage()
+        val isTextStyle = book.getImageStyle().equals(Book.imgStyleText, true)
+        if (!isTextStyle && visiblePage.hasImageOrEmpty()) {
+            return -visibleHeight
+        }
+        val lastLineTop = visiblePage.lines.last().lineTop.toInt()
+        val offset = lastLineTop - ChapterProvider.paddingTop
+        return -offset
+    }
+
+    private fun calcPrevPageOffset(): Int {
+        val visibleHeight = ChapterProvider.visibleHeight
+        val book = ReadBook.book
+        if (book == null || book.isImage) {
+            return visibleHeight
+        }
+        val visiblePage = readView.getCurVisiblePage()
+        val isTextStyle = book.getImageStyle().equals(Book.imgStyleText, true)
+        if (!isTextStyle && visiblePage.hasImageOrEmpty()) {
+            return visibleHeight
+        }
+        val firstLineBottom = visiblePage.lines.first().lineBottom.toInt()
+        val offset = visibleHeight - (firstLineBottom - ChapterProvider.paddingTop)
+        return offset
+    }
+}

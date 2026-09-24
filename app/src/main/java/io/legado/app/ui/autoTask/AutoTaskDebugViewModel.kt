@@ -1,1 +1,175 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmF1dG9UYXNrCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQXV0b1Rhc2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQXV0b1Rhc2tSdW5TdGF0dXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQXV0b1Rhc2tSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnN0YWNrVHJhY2VTdHIKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5DYW5jZWxsYXRpb25FeGNlcHRpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuTXV0YWJsZVN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYXNTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LnVwZGF0ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuYXRvbWljLkF0b21pY0xvbmcKCmNsYXNzIEF1dG9UYXNrRGVidWdWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKCiAgICBwcml2YXRlIHZhbCBfdGFzayA9IE11dGFibGVTdGF0ZUZsb3c8QXV0b1Rhc2tSdWxlPz4obnVsbCkKICAgIHZhbCB0YXNrID0gX3Rhc2suYXNTdGF0ZUZsb3coKQoKICAgIHByaXZhdGUgdmFsIF9zdGF0ZSA9IE11dGFibGVTdGF0ZUZsb3c8QXV0b1Rhc2tEZWJ1Z1N0YXRlPihBdXRvVGFza0RlYnVnU3RhdGUuSWRsZSkKICAgIHZhbCBzdGF0ZSA9IF9zdGF0ZS5hc1N0YXRlRmxvdygpCgogICAgcHJpdmF0ZSB2YXIgcnVuSm9iOiBKb2I/ID0gbnVsbAogICAgcHJpdmF0ZSB2YWwgcnVuR2VuZXJhdGlvbiA9IEF0b21pY0xvbmcoMEwpCiAgICBAVm9sYXRpbGUKICAgIHByaXZhdGUgdmFyIGNhbmNlbEdlbmVyYXRpb246IExvbmc/ID0gbnVsbAoKICAgIGZ1biBsb2FkQW5kU3RhcnQodGFza0lkOiBTdHJpbmc/KSB7CiAgICAgICAgdmFsIGlkID0gdGFza0lkPy50cmltKCkub3JFbXB0eSgpCiAgICAgICAgdmFsIGdlbmVyYXRpb24gPSBydW5HZW5lcmF0aW9uLmluY3JlbWVudEFuZEdldCgpCiAgICAgICAgY2FuY2VsR2VuZXJhdGlvbiA9IG51bGwKICAgICAgICBydW5Kb2I/LmNhbmNlbCgpCiAgICAgICAgaWYgKGlkLmlzQmxhbmsoKSkgewogICAgICAgICAgICBfc3RhdGUudmFsdWUgPSBBdXRvVGFza0RlYnVnU3RhdGUuTWlzc2luZyhpZCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHJ1bkpvYiA9IHZpZXdNb2RlbFNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5JTykgewogICAgICAgICAgICBpZiAoIWlzQ3VycmVudChnZW5lcmF0aW9uKSkgcmV0dXJuQGxhdW5jaAogICAgICAgICAgICBfc3RhdGUudmFsdWUgPSBBdXRvVGFza0RlYnVnU3RhdGUuTG9hZGluZyhpZCkKICAgICAgICAgICAgdmFsIHJ1bGUgPSBydW5DYXRjaGluZyB7IEF1dG9UYXNrLmdldChpZCkgfS5nZXRPck51bGwoKQogICAgICAgICAgICBpZiAoIWlzQ3VycmVudChnZW5lcmF0aW9uKSkgcmV0dXJuQGxhdW5jaAogICAgICAgICAgICBpZiAocnVsZSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICBfc3RhdGUudmFsdWUgPSBBdXRvVGFza0RlYnVnU3RhdGUuTWlzc2luZyhpZCkKICAgICAgICAgICAgICAgIHJldHVybkBsYXVuY2gKICAgICAgICAgICAgfQogICAgICAgICAgICBfdGFzay52YWx1ZSA9IHJ1bGUKICAgICAgICAgICAgZXhlY3V0ZVJ1bGUocnVsZSwgZ2VuZXJhdGlvbikKICAgICAgICB9CiAgICB9CgogICAgZnVuIGNhbmNlbCgpIHsKICAgICAgICB2YWwgam9iID0gcnVuSm9iID86IHJldHVybgogICAgICAgIGlmICgham9iLmlzQWN0aXZlKSByZXR1cm4KICAgICAgICBjYW5jZWxHZW5lcmF0aW9uID0gcnVuR2VuZXJhdGlvbi5nZXQoKQogICAgICAgIGpvYi5jYW5jZWwoKQogICAgfQoKICAgIGZ1biBjbGVhckxpdmVMb2dzKCkgewogICAgICAgIF9zdGF0ZS51cGRhdGUgeyBjdXJyZW50IC0+CiAgICAgICAgICAgIHdoZW4gKGN1cnJlbnQpIHsKICAgICAgICAgICAgICAgIGlzIEF1dG9UYXNrRGVidWdTdGF0ZS5SdW5uaW5nIC0+IGN1cnJlbnQuY29weShsb2dzID0gZW1wdHlMaXN0KCkpCiAgICAgICAgICAgICAgICBpcyBBdXRvVGFza0RlYnVnU3RhdGUuRmluaXNoZWQgLT4gY3VycmVudC5jb3B5KGxvZ3MgPSBlbXB0eUxpc3QoKSkKICAgICAgICAgICAgICAgIGlzIEF1dG9UYXNrRGVidWdTdGF0ZS5DYW5jZWxsZWQgLT4gY3VycmVudC5jb3B5KGxvZ3MgPSBlbXB0eUxpc3QoKSkKICAgICAgICAgICAgICAgIGVsc2UgLT4gY3VycmVudAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkNsZWFyZWQoKSB7CiAgICAgICAgcnVuR2VuZXJhdGlvbi5pbmNyZW1lbnRBbmRHZXQoKQogICAgICAgIHJ1bkpvYj8uY2FuY2VsKCkKICAgICAgICBydW5Kb2IgPSBudWxsCiAgICAgICAgc3VwZXIub25DbGVhcmVkKCkKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGV4ZWN1dGVSdWxlKHJ1bGU6IEF1dG9UYXNrUnVsZSwgZ2VuZXJhdGlvbjogTG9uZykgewogICAgICAgIHZhbCBzdGFydGVkQXQgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgICAgIHZhbCBsb2dzID0gQXJyYXlMaXN0PFN0cmluZz4oREVGQVVMVF9MT0dfQ0FQQUNJVFkpCiAgICAgICAgaWYgKCFpc0N1cnJlbnQoZ2VuZXJhdGlvbikpIHJldHVybgogICAgICAgIF9zdGF0ZS52YWx1ZSA9IEF1dG9UYXNrRGVidWdTdGF0ZS5SdW5uaW5nKHJ1bGUsIHN0YXJ0ZWRBdCkKICAgICAgICBhcHBlbmRMb2cobG9ncywgIlske3RpbWVMYWJlbChzdGFydGVkQXQpfV0gJHtjb250ZXh0LmdldFN0cmluZyhpby5sZWdhZG8uYXBwLlIuc3RyaW5nLmF1dG9fdGFza19kZWJ1Z19zdGFydGVkKX0iKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCByZXN1bHQgPSBBdXRvVGFzay5leGVjdXRpb25Db29yZGluYXRvcihjb250ZXh0KS5ydW4oCiAgICAgICAgICAgICAgICBydWxlID0gcnVsZSwKICAgICAgICAgICAgICAgIGxvZ2dlciA9IHsgbGluZSAtPgogICAgICAgICAgICAgICAgICAgIGFwcGVuZExvZyhsb2dzLCBsaW5lKQogICAgICAgICAgICAgICAgICAgIGlmIChpc0N1cnJlbnQoZ2VuZXJhdGlvbikpIHsKICAgICAgICAgICAgICAgICAgICAgICAgX3N0YXRlLnZhbHVlID0gQXV0b1Rhc2tEZWJ1Z1N0YXRlLlJ1bm5pbmcocnVsZSwgc3RhcnRlZEF0LCBsb2dzLnRvTGlzdCgpKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKQogICAgICAgICAgICBpZiAoIWlzQ3VycmVudChnZW5lcmF0aW9uKSkgcmV0dXJuCiAgICAgICAgICAgIHZhbCBmaW5pc2hlZEF0ID0gcmVzdWx0LmZpbmlzaGVkQXQuY29lcmNlQXRMZWFzdChzdGFydGVkQXQpCiAgICAgICAgICAgIGFwcGVuZExvZyhsb2dzLCAiWyR7dGltZUxhYmVsKGZpbmlzaGVkQXQpfV0gJHtjb250ZXh0LmdldFN0cmluZyhpby5sZWdhZG8uYXBwLlIuc3RyaW5nLmF1dG9fdGFza19kZWJ1Z19maW5pc2hlZCl9IikKICAgICAgICAgICAgcGVyc2lzdFJlc3VsdChydWxlLCByZXN1bHQsIGxvZ3MsIGZpbmlzaGVkQXQpCiAgICAgICAgICAgIF9zdGF0ZS52YWx1ZSA9IEF1dG9UYXNrRGVidWdTdGF0ZS5GaW5pc2hlZChydWxlLCByZXN1bHQsIGxvZ3MudG9MaXN0KCkpCiAgICAgICAgfSBjYXRjaCAoY2FuY2VsbGVkOiBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgaWYgKGNhbmNlbEdlbmVyYXRpb24gPT0gZ2VuZXJhdGlvbiAmJiBpc0N1cnJlbnQoZ2VuZXJhdGlvbikpIHsKICAgICAgICAgICAgICAgIHZhbCBmaW5pc2hlZEF0ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICAgICAgICAgIGFwcGVuZExvZyhsb2dzLCAiWyR7dGltZUxhYmVsKGZpbmlzaGVkQXQpfV0gJHtjb250ZXh0LmdldFN0cmluZyhpby5sZWdhZG8uYXBwLlIuc3RyaW5nLmF1dG9fdGFza19kZWJ1Z19jYW5jZWxsZWQpfSIpCiAgICAgICAgICAgICAgICBfc3RhdGUudmFsdWUgPSBBdXRvVGFza0RlYnVnU3RhdGUuQ2FuY2VsbGVkKAogICAgICAgICAgICAgICAgICAgIHRhc2sgPSBydWxlLAogICAgICAgICAgICAgICAgICAgIHN0YXJ0ZWRBdCA9IHN0YXJ0ZWRBdCwKICAgICAgICAgICAgICAgICAgICBmaW5pc2hlZEF0ID0gZmluaXNoZWRBdCwKICAgICAgICAgICAgICAgICAgICBsb2dzID0gbG9ncy50b0xpc3QoKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdGhyb3cgY2FuY2VsbGVkCiAgICAgICAgfSBjYXRjaCAoZXJyb3I6IFRocm93YWJsZSkgewogICAgICAgICAgICB2YWwgZmluaXNoZWRBdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgICAgIHZhbCBtZXNzYWdlID0gZXJyb3IubG9jYWxpemVkTWVzc2FnZSA/OiBlcnJvci50b1N0cmluZygpCiAgICAgICAgICAgIGFwcGVuZExvZyhsb2dzLCBlcnJvci5zdGFja1RyYWNlU3RyKQogICAgICAgICAgICB2YWwgcmVzdWx0ID0gaW8ubGVnYWRvLmFwcC5tb2RlbC5BdXRvVGFza1J1blJlc3VsdCgKICAgICAgICAgICAgICAgIHJ1bGVJZCA9IHJ1bGUuaWQsCiAgICAgICAgICAgICAgICBzdGF0dXMgPSBBdXRvVGFza1J1blN0YXR1cy5GQUlMRUQsCiAgICAgICAgICAgICAgICBzdGFydGVkQXQgPSBzdGFydGVkQXQsCiAgICAgICAgICAgICAgICBmaW5pc2hlZEF0ID0gZmluaXNoZWRBdCwKICAgICAgICAgICAgICAgIGVycm9yID0gbWVzc2FnZS50YWtlKE1BWF9FUlJPUl9MRU5HVEgpCiAgICAgICAgICAgICkKICAgICAgICAgICAgaWYgKCFpc0N1cnJlbnQoZ2VuZXJhdGlvbikpIHJldHVybgogICAgICAgICAgICBwZXJzaXN0UmVzdWx0KHJ1bGUsIHJlc3VsdCwgbG9ncywgZmluaXNoZWRBdCkKICAgICAgICAgICAgX3N0YXRlLnZhbHVlID0gQXV0b1Rhc2tEZWJ1Z1N0YXRlLkZpbmlzaGVkKHJ1bGUsIHJlc3VsdCwgbG9ncy50b0xpc3QoKSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNDdXJyZW50KGdlbmVyYXRpb246IExvbmcpOiBCb29sZWFuID0gcnVuR2VuZXJhdGlvbi5nZXQoKSA9PSBnZW5lcmF0aW9uCgogICAgcHJpdmF0ZSBmdW4gYXBwZW5kTG9nKGxvZ3M6IEFycmF5TGlzdDxTdHJpbmc+LCBsaW5lOiBTdHJpbmcpIHsKICAgICAgICBpZiAobGluZS5pc0JsYW5rKCkpIHJldHVybgogICAgICAgIGxvZ3MgKz0gbGluZS50YWtlKE1BWF9MT0dfTElORV9MRU5HVEgpCiAgICAgICAgaWYgKGxvZ3Muc2l6ZSA+IERFRkFVTFRfTE9HX0NBUEFDSVRZKSB7CiAgICAgICAgICAgIGxvZ3MucmVtb3ZlQXQoMCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGVyc2lzdFJlc3VsdCgKICAgICAgICBydWxlOiBBdXRvVGFza1J1bGUsCiAgICAgICAgcmVzdWx0OiBpby5sZWdhZG8uYXBwLm1vZGVsLkF1dG9UYXNrUnVuUmVzdWx0LAogICAgICAgIGxvZ3M6IExpc3Q8U3RyaW5nPiwKICAgICAgICBmaW5pc2hlZEF0OiBMb25nCiAgICApIHsKICAgICAgICB2YWwgZGV0YWlsID0gcmVzdWx0LmRldGFpbCA/OiByZXN1bHQuc3VtbWFyaWVzLmpvaW5Ub1N0cmluZygiIHwgIikKICAgICAgICB2YWwgZXJyb3IgPSByZXN1bHQuZXJyb3IKICAgICAgICB2YWwgbGFzdExvZyA9IGlmIChyZXN1bHQuc3RhdHVzID09IEF1dG9UYXNrUnVuU3RhdHVzLlNVQ0NFU1MgfHwKICAgICAgICAgICAgcmVzdWx0LnN0YXR1cyA9PSBBdXRvVGFza1J1blN0YXR1cy5OT19BQ1RJT04KICAgICAgICApIHsKICAgICAgICAgICAgQXV0b1Rhc2suYnVpbGRMYXN0TG9nKGxvZ3MsIGRldGFpbCwgcmVzdWx0LmR1cmF0aW9uTXMsIGZpbmlzaGVkQXQpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQXV0b1Rhc2suYnVpbGRFcnJvckxvZyhlcnJvciA/OiByZXN1bHQuc3RhdHVzLm5hbWUsIG51bGwsIGZpbmlzaGVkQXQpCiAgICAgICAgfQogICAgICAgIEF1dG9UYXNrLnVwZGF0ZVJ1bnRpbWUocnVsZS5pZCkgewogICAgICAgICAgICBpdC5jb3B5KAogICAgICAgICAgICAgICAgbGFzdFJ1bkF0ID0gZmluaXNoZWRBdCwKICAgICAgICAgICAgICAgIGxhc3RSZXN1bHQgPSBkZXRhaWwudGFrZShNQVhfRVJST1JfTEVOR1RIKS5pZkJsYW5rIHsgbnVsbCB9LAogICAgICAgICAgICAgICAgbGFzdEVycm9yID0gZXJyb3IsCiAgICAgICAgICAgICAgICBsYXN0TG9nID0gbGFzdExvZwogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHRpbWVMYWJlbCh0aW1lOiBMb25nKTogU3RyaW5nID0KICAgICAgICBqYXZhLnRleHQuU2ltcGxlRGF0ZUZvcm1hdCgiSEg6bW06c3MiLCBqYXZhLnV0aWwuTG9jYWxlLmdldERlZmF1bHQoKSkKICAgICAgICAgICAgLmZvcm1hdChqYXZhLnV0aWwuRGF0ZSh0aW1lKSkKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERUZBVUxUX0xPR19DQVBBQ0lUWSA9IDI1NgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9MT0dfTElORV9MRU5HVEggPSA4XzAwMAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9FUlJPUl9MRU5HVEggPSA0XzAwMAogICAgfQp9Cg==
+package io.legado.app.ui.autoTask
+
+import android.app.Application
+import androidx.lifecycle.viewModelScope
+import io.legado.app.base.BaseViewModel
+import io.legado.app.model.AutoTask
+import io.legado.app.model.AutoTaskRunStatus
+import io.legado.app.model.AutoTaskRule
+import io.legado.app.utils.stackTraceStr
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+import java.util.concurrent.atomic.AtomicLong
+
+class AutoTaskDebugViewModel(application: Application) : BaseViewModel(application) {
+
+    private val _task = MutableStateFlow<AutoTaskRule?>(null)
+    val task = _task.asStateFlow()
+
+    private val _state = MutableStateFlow<AutoTaskDebugState>(AutoTaskDebugState.Idle)
+    val state = _state.asStateFlow()
+
+    private var runJob: Job? = null
+    private val runGeneration = AtomicLong(0L)
+    @Volatile
+    private var cancelGeneration: Long? = null
+
+    fun loadAndStart(taskId: String?) {
+        val id = taskId?.trim().orEmpty()
+        val generation = runGeneration.incrementAndGet()
+        cancelGeneration = null
+        runJob?.cancel()
+        if (id.isBlank()) {
+            _state.value = AutoTaskDebugState.Missing(id)
+            return
+        }
+        runJob = viewModelScope.launch(Dispatchers.IO) {
+            if (!isCurrent(generation)) return@launch
+            _state.value = AutoTaskDebugState.Loading(id)
+            val rule = runCatching { AutoTask.get(id) }.getOrNull()
+            if (!isCurrent(generation)) return@launch
+            if (rule == null) {
+                _state.value = AutoTaskDebugState.Missing(id)
+                return@launch
+            }
+            _task.value = rule
+            executeRule(rule, generation)
+        }
+    }
+
+    fun cancel() {
+        val job = runJob ?: return
+        if (!job.isActive) return
+        cancelGeneration = runGeneration.get()
+        job.cancel()
+    }
+
+    fun clearLiveLogs() {
+        _state.update { current ->
+            when (current) {
+                is AutoTaskDebugState.Running -> current.copy(logs = emptyList())
+                is AutoTaskDebugState.Finished -> current.copy(logs = emptyList())
+                is AutoTaskDebugState.Cancelled -> current.copy(logs = emptyList())
+                else -> current
+            }
+        }
+    }
+
+    override fun onCleared() {
+        runGeneration.incrementAndGet()
+        runJob?.cancel()
+        runJob = null
+        super.onCleared()
+    }
+
+    private suspend fun executeRule(rule: AutoTaskRule, generation: Long) {
+        val startedAt = System.currentTimeMillis()
+        val logs = ArrayList<String>(DEFAULT_LOG_CAPACITY)
+        if (!isCurrent(generation)) return
+        _state.value = AutoTaskDebugState.Running(rule, startedAt)
+        appendLog(logs, "[${timeLabel(startedAt)}] ${context.getString(io.legado.app.R.string.auto_task_debug_started)}")
+        try {
+            val result = AutoTask.executionCoordinator(context).run(
+                rule = rule,
+                logger = { line ->
+                    appendLog(logs, line)
+                    if (isCurrent(generation)) {
+                        _state.value = AutoTaskDebugState.Running(rule, startedAt, logs.toList())
+                    }
+                }
+            )
+            if (!isCurrent(generation)) return
+            val finishedAt = result.finishedAt.coerceAtLeast(startedAt)
+            appendLog(logs, "[${timeLabel(finishedAt)}] ${context.getString(io.legado.app.R.string.auto_task_debug_finished)}")
+            persistResult(rule, result, logs, finishedAt)
+            _state.value = AutoTaskDebugState.Finished(rule, result, logs.toList())
+        } catch (cancelled: CancellationException) {
+            if (cancelGeneration == generation && isCurrent(generation)) {
+                val finishedAt = System.currentTimeMillis()
+                appendLog(logs, "[${timeLabel(finishedAt)}] ${context.getString(io.legado.app.R.string.auto_task_debug_cancelled)}")
+                _state.value = AutoTaskDebugState.Cancelled(
+                    task = rule,
+                    startedAt = startedAt,
+                    finishedAt = finishedAt,
+                    logs = logs.toList()
+                )
+                return
+            }
+            throw cancelled
+        } catch (error: Throwable) {
+            val finishedAt = System.currentTimeMillis()
+            val message = error.localizedMessage ?: error.toString()
+            appendLog(logs, error.stackTraceStr)
+            val result = io.legado.app.model.AutoTaskRunResult(
+                ruleId = rule.id,
+                status = AutoTaskRunStatus.FAILED,
+                startedAt = startedAt,
+                finishedAt = finishedAt,
+                error = message.take(MAX_ERROR_LENGTH)
+            )
+            if (!isCurrent(generation)) return
+            persistResult(rule, result, logs, finishedAt)
+            _state.value = AutoTaskDebugState.Finished(rule, result, logs.toList())
+        }
+    }
+
+    private fun isCurrent(generation: Long): Boolean = runGeneration.get() == generation
+
+    private fun appendLog(logs: ArrayList<String>, line: String) {
+        if (line.isBlank()) return
+        logs += line.take(MAX_LOG_LINE_LENGTH)
+        if (logs.size > DEFAULT_LOG_CAPACITY) {
+            logs.removeAt(0)
+        }
+    }
+
+    private fun persistResult(
+        rule: AutoTaskRule,
+        result: io.legado.app.model.AutoTaskRunResult,
+        logs: List<String>,
+        finishedAt: Long
+    ) {
+        val detail = result.detail ?: result.summaries.joinToString(" | ")
+        val error = result.error
+        val lastLog = if (result.status == AutoTaskRunStatus.SUCCESS ||
+            result.status == AutoTaskRunStatus.NO_ACTION
+        ) {
+            AutoTask.buildLastLog(logs, detail, result.durationMs, finishedAt)
+        } else {
+            AutoTask.buildErrorLog(error ?: result.status.name, null, finishedAt)
+        }
+        AutoTask.updateRuntime(rule.id) {
+            it.copy(
+                lastRunAt = finishedAt,
+                lastResult = detail.take(MAX_ERROR_LENGTH).ifBlank { null },
+                lastError = error,
+                lastLog = lastLog
+            )
+        }
+    }
+
+    private fun timeLabel(time: Long): String =
+        java.text.SimpleDateFormat("HH:mm:ss", java.util.Locale.getDefault())
+            .format(java.util.Date(time))
+
+    companion object {
+        private const val DEFAULT_LOG_CAPACITY = 256
+        private const val MAX_LOG_LINE_LENGTH = 8_000
+        private const val MAX_ERROR_LENGTH = 4_000
+    }
+}

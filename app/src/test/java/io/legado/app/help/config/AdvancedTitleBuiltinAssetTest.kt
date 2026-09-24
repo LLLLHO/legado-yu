@@ -1,1 +1,37 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25QYXJzZXIKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBqYXZhLmlvLkZpbGUKCmNsYXNzIEFkdmFuY2VkVGl0bGVCdWlsdGluQXNzZXRUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGJ1aWx0aW5Db250YWluc0NoYXB0ZXJUZXh0QW5kQW5pbWF0ZWREZWNvcmF0aW9uKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSBzZXF1ZW5jZU9mKAogICAgICAgICAgICBGaWxlKCJzcmMvbWFpbi9yZXMvcmF3L2FkdmFuY2VkX3RpdGxlX2xvdHRpZS5qc29uIiksCiAgICAgICAgICAgIEZpbGUoImFwcC9zcmMvbWFpbi9yZXMvcmF3L2FkdmFuY2VkX3RpdGxlX2xvdHRpZS5qc29uIikKICAgICAgICApLmZpcnN0T3JOdWxsIHsgaXQuaXNGaWxlIH0gPzogZXJyb3IoIkJ1aWx0LWluIGFkdmFuY2VkIHRpdGxlIGFzc2V0IG5vdCBmb3VuZCIpCiAgICAgICAgdmFsIHJvb3QgPSBKc29uUGFyc2VyLnBhcnNlU3RyaW5nKHNvdXJjZS5yZWFkVGV4dCgpKS5hc0pzb25PYmplY3QKICAgICAgICB2YWwgbGF5ZXJzID0gcm9vdFsibGF5ZXJzIl0uYXNKc29uQXJyYXkKICAgICAgICB2YWwgdGV4dHMgPSBsYXllcnMubWFwIHsgbGF5ZXIgLT4KICAgICAgICAgICAgbGF5ZXIuYXNKc29uT2JqZWN0WyJ0Il0uYXNKc29uT2JqZWN0WyJkIl0uYXNKc29uT2JqZWN0WyJrIl0uYXNKc29uQXJyYXkKICAgICAgICAgICAgICAgIC5maXJzdCgpLmFzSnNvbk9iamVjdFsicyJdLmFzSnNvbk9iamVjdFsidCJdLmFzU3RyaW5nCiAgICAgICAgfQoKICAgICAgICBhc3NlcnRFcXVhbHMoNzIwLCByb290WyJ3Il0uYXNJbnQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIxMCwgcm9vdFsiaCJdLmFzSW50KQogICAgICAgIGFzc2VydFRydWUobGF5ZXJzLnNpemUoKSA+PSAzKQogICAgICAgIGFzc2VydFRydWUoIiR7JyQnfXtzMX0iIGluIHRleHRzKQogICAgICAgIGFzc2VydFRydWUoIiR7JyQnfXtzMn0iIGluIHRleHRzKQogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIGxheWVycy5hbnkgeyBsYXllciAtPgogICAgICAgICAgICAgICAgbGF5ZXIuYXNKc29uT2JqZWN0WyJrcyJdLmFzSnNvbk9iamVjdC5lbnRyeVNldCgpLmFueSB7IChfLCB2YWx1ZSkgLT4KICAgICAgICAgICAgICAgICAgICB2YWx1ZS5pc0pzb25PYmplY3QgJiYgdmFsdWUuYXNKc29uT2JqZWN0WyJhIl0/LmFzSW50ID09IDEKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.help.config
+
+import com.google.gson.JsonParser
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.File
+
+class AdvancedTitleBuiltinAssetTest {
+
+    @Test
+    fun builtinContainsChapterTextAndAnimatedDecoration() {
+        val source = sequenceOf(
+            File("src/main/res/raw/advanced_title_lottie.json"),
+            File("app/src/main/res/raw/advanced_title_lottie.json")
+        ).firstOrNull { it.isFile } ?: error("Built-in advanced title asset not found")
+        val root = JsonParser.parseString(source.readText()).asJsonObject
+        val layers = root["layers"].asJsonArray
+        val texts = layers.map { layer ->
+            layer.asJsonObject["t"].asJsonObject["d"].asJsonObject["k"].asJsonArray
+                .first().asJsonObject["s"].asJsonObject["t"].asString
+        }
+
+        assertEquals(720, root["w"].asInt)
+        assertEquals(210, root["h"].asInt)
+        assertTrue(layers.size() >= 3)
+        assertTrue("${'$'}{s1}" in texts)
+        assertTrue("${'$'}{s2}" in texts)
+        assertTrue(
+            layers.any { layer ->
+                layer.asJsonObject["ks"].asJsonObject.entrySet().any { (_, value) ->
+                    value.isJsonObject && value.asJsonObject["a"]?.asInt == 1
+                }
+            }
+        )
+    }
+}

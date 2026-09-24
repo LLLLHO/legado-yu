@@ -1,1 +1,30 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViU25hcHNob3RTaXplUG9saWN5VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgc21hbGwgc25hcHNob3Qga2VlcHMgbmF0aXZlIGRpbWVuc2lvbnNgKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgRXB1YlNuYXBzaG90U2l6ZVBvbGljeS5TaXplKDYwMCwgODAwKSwKICAgICAgICAgICAgRXB1YlNuYXBzaG90U2l6ZVBvbGljeS5zaXplRm9yKDYwMCwgODAwLCA2MDBfMDAwTCkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbGFyZ2Ugc25hcHNob3QgcmVtYWlucyBhdCBwaHlzaWNhbCB2aWV3cG9ydCByZXNvbHV0aW9uYCgpIHsKICAgICAgICB2YWwgc2l6ZSA9IEVwdWJTbmFwc2hvdFNpemVQb2xpY3kuc2l6ZUZvcigxNDQwLCAzMjAwLCA2MDBfMDAwTCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJTbmFwc2hvdFNpemVQb2xpY3kuU2l6ZSgxNDQwLCAzMjAwKSwgc2l6ZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBpbnZhbGlkIGRpbWVuc2lvbnMgYW5kIGJ1ZGdldCByZW1haW4gZHJhd2FibGVgKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgRXB1YlNuYXBzaG90U2l6ZVBvbGljeS5TaXplKDEsIDEpLAogICAgICAgICAgICBFcHViU25hcHNob3RTaXplUG9saWN5LnNpemVGb3IoMCwgLTEsIDApCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class EpubSnapshotSizePolicyTest {
+
+    @Test
+    fun `small snapshot keeps native dimensions`() {
+        assertEquals(
+            EpubSnapshotSizePolicy.Size(600, 800),
+            EpubSnapshotSizePolicy.sizeFor(600, 800, 600_000L)
+        )
+    }
+
+    @Test
+    fun `large snapshot remains at physical viewport resolution`() {
+        val size = EpubSnapshotSizePolicy.sizeFor(1440, 3200, 600_000L)
+
+        assertEquals(EpubSnapshotSizePolicy.Size(1440, 3200), size)
+    }
+
+    @Test
+    fun `invalid dimensions and budget remain drawable`() {
+        assertEquals(
+            EpubSnapshotSizePolicy.Size(1, 1),
+            EpubSnapshotSizePolicy.sizeFor(0, -1, 0)
+        )
+    }
+}

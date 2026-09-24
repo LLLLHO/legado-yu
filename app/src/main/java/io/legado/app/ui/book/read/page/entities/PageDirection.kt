@@ -1,1 +1,5 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzCgplbnVtIGNsYXNzIFBhZ2VEaXJlY3Rpb24gewogICAgTk9ORSwgUFJFViwgTkVYVAp9
+package io.legado.app.ui.book.read.page.entities
+
+enum class PageDirection {
+    NONE, PREV, NEXT
+}

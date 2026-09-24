@@ -1,1 +1,75 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UKCmludGVybmFsIGRhdGEgY2xhc3MgVHRzUXVldWVUb2tlbigKICAgIHZhbCBzZXNzaW9uSWQ6IExvbmcsCiAgICB2YWwgZ2VuZXJhdGlvbjogTG9uZwopCgppbnRlcm5hbCBkYXRhIGNsYXNzIFR0c1F1ZXVlUmVzZXJ2YXRpb24oCiAgICB2YWwgY3VlSW5kZXg6IEludCwKICAgIHZhbCBmbHVzaDogQm9vbGVhbgopCgovKioKICogVHJhY2tzIHRoZSBzbWFsbCBzZXQgb2YgdXR0ZXJhbmNlcyBzdWJtaXR0ZWQgdG8gQW5kcm9pZCdzIFRUUyBlbmdpbmUuCiAqCiAqIFRoZSBjYWxsZXIgb3ducyBzeW5jaHJvbml6YXRpb24uIEEgdG9rZW4gbWFrZXMgY2FsbGJhY2tzIGZyb20gYW4gb2xkZXIgcGxheWJhY2sgc2Vzc2lvbiBvcgogKiBnZW5lcmF0aW9uIGhhcm1sZXNzIGFmdGVyIHBhdXNlLCBzZWVrLCBlbmdpbmUgcmVzZXQsIG9yIGNoYXB0ZXIgY2hhbmdlcy4KICovCmludGVybmFsIGNsYXNzIFR0c1F1ZXVlV2luZG93KHByaXZhdGUgdmFsIGNhcGFjaXR5OiBJbnQpIHsKCiAgICBpbml0IHsKICAgICAgICByZXF1aXJlKGNhcGFjaXR5ID4gMCkKICAgIH0KCiAgICBwcml2YXRlIHZhciBhY3RpdmVUb2tlbjogVHRzUXVldWVUb2tlbj8gPSBudWxsCiAgICBwcml2YXRlIHZhciBuZXh0Q3VlSW5kZXggPSAwCiAgICBwcml2YXRlIHZhciBzdGFydGVkID0gZmFsc2UKICAgIHByaXZhdGUgdmFsIHF1ZXVlZEN1ZUluZGV4ZXMgPSBsaW5rZWRTZXRPZjxJbnQ+KCkKCiAgICB2YXIgZXhoYXVzdGVkOiBCb29sZWFuID0gZmFsc2UKICAgICAgICBwcml2YXRlIHNldAoKICAgIHZhbCBxdWV1ZWRDb3VudDogSW50CiAgICAgICAgZ2V0KCkgPSBxdWV1ZWRDdWVJbmRleGVzLnNpemUKCiAgICBmdW4gcmVzZXQodG9rZW46IFR0c1F1ZXVlVG9rZW4sIHN0YXJ0Q3VlSW5kZXg6IEludCkgewogICAgICAgIGFjdGl2ZVRva2VuID0gdG9rZW4KICAgICAgICBuZXh0Q3VlSW5kZXggPSBzdGFydEN1ZUluZGV4LmNvZXJjZUF0TGVhc3QoMCkKICAgICAgICBzdGFydGVkID0gZmFsc2UKICAgICAgICBleGhhdXN0ZWQgPSBmYWxzZQogICAgICAgIHF1ZXVlZEN1ZUluZGV4ZXMuY2xlYXIoKQogICAgfQoKICAgIGZ1biBjbGVhcigpIHsKICAgICAgICBhY3RpdmVUb2tlbiA9IG51bGwKICAgICAgICBuZXh0Q3VlSW5kZXggPSAwCiAgICAgICAgc3RhcnRlZCA9IGZhbHNlCiAgICAgICAgZXhoYXVzdGVkID0gZmFsc2UKICAgICAgICBxdWV1ZWRDdWVJbmRleGVzLmNsZWFyKCkKICAgIH0KCiAgICBmdW4gaXNBY3RpdmUodG9rZW46IFR0c1F1ZXVlVG9rZW4pOiBCb29sZWFuID0gYWN0aXZlVG9rZW4gPT0gdG9rZW4KCiAgICBmdW4gcmVzZXJ2ZSgKICAgICAgICB0b2tlbjogVHRzUXVldWVUb2tlbiwKICAgICAgICBjdWVDb3VudDogSW50LAogICAgICAgIGlzUmVhZGFibGU6IChJbnQpIC0+IEJvb2xlYW4KICAgICk6IFR0c1F1ZXVlUmVzZXJ2YXRpb24/IHsKICAgICAgICBpZiAoIWlzQWN0aXZlKHRva2VuKSB8fCBxdWV1ZWRDdWVJbmRleGVzLnNpemUgPj0gY2FwYWNpdHkpIHJldHVybiBudWxsCiAgICAgICAgd2hpbGUgKG5leHRDdWVJbmRleCA8IGN1ZUNvdW50KSB7CiAgICAgICAgICAgIHZhbCBjdWVJbmRleCA9IG5leHRDdWVJbmRleCsrCiAgICAgICAgICAgIGlmICghaXNSZWFkYWJsZShjdWVJbmRleCkpIGNvbnRpbnVlCiAgICAgICAgICAgIHZhbCByZXNlcnZhdGlvbiA9IFR0c1F1ZXVlUmVzZXJ2YXRpb24oY3VlSW5kZXgsIGZsdXNoID0gIXN0YXJ0ZWQpCiAgICAgICAgICAgIHN0YXJ0ZWQgPSB0cnVlCiAgICAgICAgICAgIHF1ZXVlZEN1ZUluZGV4ZXMuYWRkKGN1ZUluZGV4KQogICAgICAgICAgICByZXR1cm4gcmVzZXJ2YXRpb24KICAgICAgICB9CiAgICAgICAgZXhoYXVzdGVkID0gdHJ1ZQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgZnVuIGNvbXBsZXRlKHRva2VuOiBUdHNRdWV1ZVRva2VuLCBjdWVJbmRleDogSW50KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGlzQWN0aXZlKHRva2VuKSAmJiBxdWV1ZWRDdWVJbmRleGVzLnJlbW92ZShjdWVJbmRleCkKICAgIH0KfQo=
+package io.legado.app.service
+
+internal data class TtsQueueToken(
+    val sessionId: Long,
+    val generation: Long
+)
+
+internal data class TtsQueueReservation(
+    val cueIndex: Int,
+    val flush: Boolean
+)
+
+/**
+ * Tracks the small set of utterances submitted to Android's TTS engine.
+ *
+ * The caller owns synchronization. A token makes callbacks from an older playback session or
+ * generation harmless after pause, seek, engine reset, or chapter changes.
+ */
+internal class TtsQueueWindow(private val capacity: Int) {
+
+    init {
+        require(capacity > 0)
+    }
+
+    private var activeToken: TtsQueueToken? = null
+    private var nextCueIndex = 0
+    private var started = false
+    private val queuedCueIndexes = linkedSetOf<Int>()
+
+    var exhausted: Boolean = false
+        private set
+
+    val queuedCount: Int
+        get() = queuedCueIndexes.size
+
+    fun reset(token: TtsQueueToken, startCueIndex: Int) {
+        activeToken = token
+        nextCueIndex = startCueIndex.coerceAtLeast(0)
+        started = false
+        exhausted = false
+        queuedCueIndexes.clear()
+    }
+
+    fun clear() {
+        activeToken = null
+        nextCueIndex = 0
+        started = false
+        exhausted = false
+        queuedCueIndexes.clear()
+    }
+
+    fun isActive(token: TtsQueueToken): Boolean = activeToken == token
+
+    fun reserve(
+        token: TtsQueueToken,
+        cueCount: Int,
+        isReadable: (Int) -> Boolean
+    ): TtsQueueReservation? {
+        if (!isActive(token) || queuedCueIndexes.size >= capacity) return null
+        while (nextCueIndex < cueCount) {
+            val cueIndex = nextCueIndex++
+            if (!isReadable(cueIndex)) continue
+            val reservation = TtsQueueReservation(cueIndex, flush = !started)
+            started = true
+            queuedCueIndexes.add(cueIndex)
+            return reservation
+        }
+        exhausted = true
+        return null
+    }
+
+    fun complete(token: TtsQueueToken, cueIndex: Int): Boolean {
+        return isActive(token) && queuedCueIndexes.remove(cueIndex)
+    }
+}

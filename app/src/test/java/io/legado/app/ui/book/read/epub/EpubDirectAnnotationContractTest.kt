@@ -1,1 +1,138 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgamF2YS5pby5GaWxlCgpjbGFzcyBFcHViRGlyZWN0QW5ub3RhdGlvbkNvbnRyYWN0VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgcnVudGltZSByZWNvZ25pemVzIGVwdWIzIG5vdGUgc2VtYW50aWNzIGFuZCBlbmNvZGVkIGZyYWdtZW50c2AoKSB7CiAgICAgICAgdmFsIHNvdXJjZSA9IHNvdXJjZU9mKCJtYWluL2Fzc2V0cy9lcHViL2RpcmVjdC1ydW50aW1lLmpzIikKCiAgICAgICAgYXNzZXJ0VHJ1ZSgibm90ZXJlZnxmb290bm90ZXxlbmRub3RlIiBpbiBzb3VyY2UpCiAgICAgICAgYXNzZXJ0VHJ1ZSgibm9kZS5nZXRBdHRyaWJ1dGUoJ2VwdWI6dHlwZScpIiBpbiBzb3VyY2UpCiAgICAgICAgYXNzZXJ0VHJ1ZSgibm9kZS5nZXRBdHRyaWJ1dGUoJ3JvbGUnKSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoInJvbGU9XCJkb2MtYmFja2xpbmtcIiIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoImRlY29kZVVSSUNvbXBvbmVudChyYXcpIiBpbiBzb3VyY2UpCiAgICAgICAgYXNzZXJ0VHJ1ZSgiZGVjb2RlQW5ub3RhdGlvbkZyYWdtZW50KHVybC5oYXNoKSIgaW4gc291cmNlKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGNyb3NzIGRvY3VtZW50IGFubm90YXRpb25zIHN0YXkgb24gdGhlIGVwdWIgcmVzb3VyY2Ugb3JpZ2luYCgpIHsKICAgICAgICB2YWwgc291cmNlID0gc291cmNlT2YoIm1haW4vYXNzZXRzL2VwdWIvZGlyZWN0LXJ1bnRpbWUuanMiKQoKICAgICAgICBhc3NlcnRUcnVlKCJ1cmwub3JpZ2luPT09YmFzZS5vcmlnaW4iIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJmZXRjaChkb2N1bWVudFVybCx7Y2FjaGU6J25vLXN0b3JlJyxjcmVkZW50aWFsczonb21pdCd9KSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoIm5ldyBET01QYXJzZXIoKS5wYXJzZUZyb21TdHJpbmcoc291cmNlLCd0ZXh0L2h0bWwnKSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoImFubm90YXRpb25CYXNlVXJsKGRvYyxkb2N1bWVudFVybCkiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJhYnNvbHV0ZUFubm90YXRpb25Vcmwoc291cmNlLGJhc2VVcmwsdHJ1ZSkiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJTdHJpbmcobm9kZS5sb2NhbE5hbWV8fG5vZGUudGFnTmFtZXx8JycpLnRvVXBwZXJDYXNlKCkiIGluIHNvdXJjZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhbm5vdGF0aW9uIG92ZXJsYXkgaXMgaXNvbGF0ZWQgc2FuaXRpemVkIGFuZCBnZXN0dXJlIHNhZmVgKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSBzb3VyY2VPZigibWFpbi9hc3NldHMvZXB1Yi9kaXJlY3QtcnVudGltZS5qcyIpCgogICAgICAgIGFzc2VydFRydWUoImhvc3QuYXR0YWNoU2hhZG93KHttb2RlOidvcGVuJ30pIiBpbiBzb3VyY2UpCiAgICAgICAgYXNzZXJ0VHJ1ZSgic2NyaXB0LHN0eWxlLGxpbmssbWV0YSxiYXNlLGlmcmFtZSxmcmFtZSxvYmplY3QsZW1iZWQsZm9ybSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoIm5hbWUuaW5kZXhPZignb24nKT09PTAiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJuYW1lPT09J2hpZGRlbiciIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJjbG9uZT1kb2N1bWVudC5jcmVhdGVFbGVtZW50KCdkaXYnKSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoInByb3RvY29sPT09J2phdmFzY3JpcHQ6JyIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoImFsbG93RGF0YUltYWdlJiYvXmRhdGE6aW1hZ2VcXC8vaSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoIiNsZWdhZG8tZXB1Yi1hbm5vdGF0aW9uLW92ZXJsYXkiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJ0b3VjaC1hY3Rpb246cGFuLXkiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJvdmVyc2Nyb2xsLWJlaGF2aW9yOmNvbnRhaW4iIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJiYWNrZ3JvdW5kOnZhcigtLWxlZ2Fkby1iZywjZmZmKSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoInBhbmVsLnNldEF0dHJpYnV0ZSgnYXJpYS1sYWJlbGxlZGJ5JyxoZWFkaW5nLmlkKSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydEZhbHNlKCJjb2xvci1taXgoIiBpbiBzb3VyY2UpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYW5ub3RhdGlvbiBzdGFjayBjbG9zZXMgbG9jYWxseSBhbmQgZmFsbHMgYmFjayBvbmx5IGFmdGVyIHJlc29sdXRpb24gZmFpbHVyZWAoKSB7CiAgICAgICAgdmFsIHNvdXJjZSA9IHNvdXJjZU9mKCJtYWluL2Fzc2V0cy9lcHViL2RpcmVjdC1ydW50aW1lLmpzIikKCiAgICAgICAgYXNzZXJ0VHJ1ZSgiYW5ub3RhdGlvblN0YWNrLnB1c2goZW50cnkpIiBpbiBzb3VyY2UpCiAgICAgICAgYXNzZXJ0VHJ1ZSgiYW5ub3RhdGlvblN0YWNrLnBvcCgpO3JlbmRlckFubm90YXRpb24iIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJpZihpc0Fubm90YXRpb25CYWNrbGluayhhbmNob3IpKXtjbG9zZUFubm90YXRpb24odHJ1ZSk7cmV0dXJuO30iIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJub3RlYmFja3xiYWNrbGlua3xub3RlWy1fXT9yZWZ8Zm9vdG5vdGVbLV9dP3JlZiIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoImNsb3NlQW5ub3RhdGlvbih0cnVlKTsiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJicmlkZ2Uub25Gb290bm90ZShhY3RpdmVUb2tlbix1cmwuaHJlZikiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJkaXNtaXNzQW5ub3RhdGlvbjpkaXNtaXNzQW5ub3RhdGlvbiIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoImFubm90YXRpb25WaXNpYmxlOmZ1bmN0aW9uKCl7cmV0dXJuIGFubm90YXRpb25WaXNpYmxlO30iIGluIHNvdXJjZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBiYWNrbGluayBtYXJrZXIgdGFyZ2V0cyBleHBhbmQgdG8gdGhlaXIgbm90ZSBjb250YWluZXJgKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSBzb3VyY2VPZigibWFpbi9hc3NldHMvZXB1Yi9kaXJlY3QtcnVudGltZS5qcyIpCgogICAgICAgIGFzc2VydFRydWUoImZ1bmN0aW9uIGFubm90YXRpb25Db250ZW50VGFyZ2V0KHRhcmdldCkiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJ0YXJnZXQuY2xvc2VzdCgncCxsaSxkZCxkdCxhc2lkZSxzZWN0aW9uLGJsb2NrcXVvdGUnKSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoImNvbnRlbnQubGVuZ3RoPm1hcmtlci5sZW5ndGg/Y29udGFpbmVyOnRhcmdldCIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoInRhcmdldDphbm5vdGF0aW9uQ29udGVudFRhcmdldChsb2NhbFRhcmdldCkiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJ0YXJnZXQ6YW5ub3RhdGlvbkNvbnRlbnRUYXJnZXQodGFyZ2V0KSIgaW4gc291cmNlKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHFxcmVhZGVyIGltYWdlIGZvb3Rub3RlcyB1c2UgdGhlaXIgYWx0IHRleHQgaW5zdGVhZCBvZiB0aGUgaW1hZ2Ugdmlld2VyYCgpIHsKICAgICAgICB2YWwgc291cmNlID0gc291cmNlT2YoIm1haW4vYXNzZXRzL2VwdWIvZGlyZWN0LXJ1bnRpbWUuanMiKQoKICAgICAgICBhc3NlcnRUcnVlKCJpbWcucXFyZWFkZXItZm9vdG5vdGUiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJmdW5jdGlvbiBzaG93SW5saW5lSW1hZ2VGb290bm90ZShpbWFnZSkiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJpbWFnZS5nZXRBdHRyaWJ1dGUoJ2FsdCcpIiBpbiBzb3VyY2UpCiAgICAgICAgYXNzZXJ0VHJ1ZSgiY29udGVudC50ZXh0Q29udGVudD10ZXh0IiBpbiBzb3VyY2UpCiAgICAgICAgYXNzZXJ0VHJ1ZSgiaW5saW5lSW1hZ2VGb290bm90ZVRhcmdldChpbWFnZSkiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJzaG93SW5saW5lSW1hZ2VGb290bm90ZShpbmxpbmVOb3RlKSIgaW4gc291cmNlKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG5hdGl2ZSBiYWNrIGhhbmRsaW5nIHdhaXRzIGZvciB0aGUgYWN0dWFsIGphdmFzY3JpcHQgZGlzbWlzc2FsIHJlc3VsdGAoKSB7CiAgICAgICAgdmFsIGxheWVyID0gc291cmNlT2YoIm1haW4vamF2YS9pby9sZWdhZG8vYXBwL3VpL2Jvb2svcmVhZC9lcHViL0VwdWJEaXJlY3RXZWJMYXllci5rdCIpCiAgICAgICAgdmFsIHJlYWRWaWV3ID0gc291cmNlT2YoIm1haW4vamF2YS9pby9sZWdhZG8vYXBwL3VpL2Jvb2svcmVhZC9lcHViL0VwdWJSZWFkVmlldy5rdCIpCiAgICAgICAgdmFsIGFjdGl2aXR5ID0gc291cmNlT2YoIm1haW4vamF2YS9pby9sZWdhZG8vYXBwL3VpL2Jvb2svcmVhZC9SZWFkQm9va0FjdGl2aXR5Lmt0IikKICAgICAgICB2YWwgZGlzbWlzc0JvZHkgPSBrb3RsaW5GdW5jdGlvbkJvZHkobGF5ZXIsICJkaXNtaXNzQW5ub3RhdGlvbiIpCiAgICAgICAgdmFsIGJyaWRnZUJvZHkgPSBrb3RsaW5GdW5jdGlvbkJvZHkobGF5ZXIsICJvbkFubm90YXRpb25TdGF0ZSIpCiAgICAgICAgdmFsIGRlbGVnYXRlQm9keSA9IGtvdGxpbkZ1bmN0aW9uQm9keShyZWFkVmlldywgImRpc21pc3NEaXJlY3RBbm5vdGF0aW9uIikKCiAgICAgICAgYXNzZXJ0VHJ1ZSgiZXZhbHVhdGVKYXZhc2NyaXB0KERJU01JU1NfQU5OT1RBVElPTl9TQ1JJUFQpIiBpbiBkaXNtaXNzQm9keSkKICAgICAgICBhc3NlcnRUcnVlKCJBTk5PVEFUSU9OX0RJU01JU1NfQ0FMTEJBQ0tfVElNRU9VVF9NUyIgaW4gZGlzbWlzc0JvZHkpCiAgICAgICAgYXNzZXJ0VHJ1ZSgiY29tcGxldGVkLmNvbXBhcmVBbmRTZXQoZmFsc2UsIHRydWUpIiBpbiBkaXNtaXNzQm9keSkKICAgICAgICBhc3NlcnRUcnVlKCJ2aWV3LnRva2VuID09IHRva2VuIiBpbiBkaXNtaXNzQm9keSkKICAgICAgICBhc3NlcnRUcnVlKCJ0b2tlbiA9PSBnZW5lcmF0aW9uIiBpbiBkaXNtaXNzQm9keSkKICAgICAgICBhc3NlcnRGYWxzZSgiIWFubm90YXRpb25WaXNpYmxlIiBpbiBkaXNtaXNzQm9keSkKICAgICAgICBhc3NlcnRUcnVlKCJyZXBvcnRBbm5vdGF0aW9uU3RhdGUodG9rZW4sIHZpc2libGUpIiBpbiBicmlkZ2VCb2R5KQogICAgICAgIGFzc2VydFRydWUoImluaXRpYWxpemVkRGlyZWN0TGF5ZXIoKT8uZGlzbWlzc0Fubm90YXRpb24ob25SZXN1bHQpIiBpbiBkZWxlZ2F0ZUJvZHkpCgogICAgICAgIHZhbCBjYWxsYmFjayA9IGFjdGl2aXR5LmluZGV4T2YoIm9uQmFja1ByZXNzZWREaXNwYXRjaGVyLmFkZENhbGxiYWNrKHRoaXMpIikKICAgICAgICB2YWwgZGlzbWlzcyA9IGFjdGl2aXR5LmluZGV4T2YoImRpc21pc3NEaXJlY3RBbm5vdGF0aW9uIHsgZGlzbWlzc2VkIC0+IiwgY2FsbGJhY2spCiAgICAgICAgdmFsIHJlc3VsdEdhdGUgPSBhY3Rpdml0eS5pbmRleE9mKCJpZiAoIWRpc21pc3NlZCkgaGFuZGxlQmFja1ByZXNzZWRBZnRlckVwdWJBbm5vdGF0aW9uKCkiLCBkaXNtaXNzKQogICAgICAgIHZhbCBmYWxsYmFjayA9IGFjdGl2aXR5LmluZGV4T2YoInByaXZhdGUgZnVuIGhhbmRsZUJhY2tQcmVzc2VkQWZ0ZXJFcHViQW5ub3RhdGlvbigpIiwgcmVzdWx0R2F0ZSkKICAgICAgICBhc3NlcnRUcnVlKGNhbGxiYWNrID49IDAgJiYgZGlzbWlzcyA+IGNhbGxiYWNrICYmIHJlc3VsdEdhdGUgPiBkaXNtaXNzICYmIGZhbGxiYWNrID4gcmVzdWx0R2F0ZSkKICAgICAgICBhc3NlcnRUcnVlKCJlcHViQW5ub3RhdGlvbkJhY2tDaGVja1BlbmRpbmciIGluIGFjdGl2aXR5KQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNvdXJjZU9mKHJlbGF0aXZlUGF0aDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgZmlsZSA9IHNlcXVlbmNlT2YoCiAgICAgICAgICAgIEZpbGUoInNyYy8kcmVsYXRpdmVQYXRoIiksCiAgICAgICAgICAgIEZpbGUoImFwcC9zcmMvJHJlbGF0aXZlUGF0aCIpCiAgICAgICAgKS5maXJzdE9yTnVsbChGaWxlOjppc0ZpbGUpID86IGVycm9yKCJTb3VyY2Ugbm90IGZvdW5kOiAkcmVsYXRpdmVQYXRoIikKICAgICAgICByZXR1cm4gZmlsZS5yZWFkVGV4dCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4ga290bGluRnVuY3Rpb25Cb2R5KHNvdXJjZTogU3RyaW5nLCBuYW1lOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBzdGFydCA9IHNvdXJjZS5pbmRleE9mKCJmdW4gJG5hbWUoIikKICAgICAgICBjaGVjayhzdGFydCA+PSAwKSB7ICJLb3RsaW4gZnVuY3Rpb24gbm90IGZvdW5kOiAkbmFtZSIgfQogICAgICAgIHZhbCBib2R5U3RhcnQgPSBzb3VyY2UuaW5kZXhPZigneycsIHN0YXJ0KQogICAgICAgIGNoZWNrKGJvZHlTdGFydCA+PSAwKQogICAgICAgIHZhciBkZXB0aCA9IDAKICAgICAgICBmb3IgKGluZGV4IGluIGJvZHlTdGFydCB1bnRpbCBzb3VyY2UubGVuZ3RoKSB7CiAgICAgICAgICAgIHdoZW4gKHNvdXJjZVtpbmRleF0pIHsKICAgICAgICAgICAgICAgICd7JyAtPiBkZXB0aCsrCiAgICAgICAgICAgICAgICAnfScgLT4gaWYgKC0tZGVwdGggPT0gMCkgcmV0dXJuIHNvdXJjZS5zdWJzdHJpbmcoYm9keVN0YXJ0ICsgMSwgaW5kZXgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgZXJyb3IoIlVudGVybWluYXRlZCBmdW5jdGlvbjogJG5hbWUiKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.File
+
+class EpubDirectAnnotationContractTest {
+
+    @Test
+    fun `runtime recognizes epub3 note semantics and encoded fragments`() {
+        val source = sourceOf("main/assets/epub/direct-runtime.js")
+
+        assertTrue("noteref|footnote|endnote" in source)
+        assertTrue("node.getAttribute('epub:type')" in source)
+        assertTrue("node.getAttribute('role')" in source)
+        assertTrue("role=\"doc-backlink\"" in source)
+        assertTrue("decodeURIComponent(raw)" in source)
+        assertTrue("decodeAnnotationFragment(url.hash)" in source)
+    }
+
+    @Test
+    fun `cross document annotations stay on the epub resource origin`() {
+        val source = sourceOf("main/assets/epub/direct-runtime.js")
+
+        assertTrue("url.origin===base.origin" in source)
+        assertTrue("fetch(documentUrl,{cache:'no-store',credentials:'omit'})" in source)
+        assertTrue("new DOMParser().parseFromString(source,'text/html')" in source)
+        assertTrue("annotationBaseUrl(doc,documentUrl)" in source)
+        assertTrue("absoluteAnnotationUrl(source,baseUrl,true)" in source)
+        assertTrue("String(node.localName||node.tagName||'').toUpperCase()" in source)
+    }
+
+    @Test
+    fun `annotation overlay is isolated sanitized and gesture safe`() {
+        val source = sourceOf("main/assets/epub/direct-runtime.js")
+
+        assertTrue("host.attachShadow({mode:'open'})" in source)
+        assertTrue("script,style,link,meta,base,iframe,frame,object,embed,form" in source)
+        assertTrue("name.indexOf('on')===0" in source)
+        assertTrue("name==='hidden'" in source)
+        assertTrue("clone=document.createElement('div')" in source)
+        assertTrue("protocol==='javascript:'" in source)
+        assertTrue("allowDataImage&&/^data:image\\//i" in source)
+        assertTrue("#legado-epub-annotation-overlay" in source)
+        assertTrue("touch-action:pan-y" in source)
+        assertTrue("overscroll-behavior:contain" in source)
+        assertTrue("background:var(--legado-bg,#fff)" in source)
+        assertTrue("panel.setAttribute('aria-labelledby',heading.id)" in source)
+        assertFalse("color-mix(" in source)
+    }
+
+    @Test
+    fun `annotation stack closes locally and falls back only after resolution failure`() {
+        val source = sourceOf("main/assets/epub/direct-runtime.js")
+
+        assertTrue("annotationStack.push(entry)" in source)
+        assertTrue("annotationStack.pop();renderAnnotation" in source)
+        assertTrue("if(isAnnotationBacklink(anchor)){closeAnnotation(true);return;}" in source)
+        assertTrue("noteback|backlink|note[-_]?ref|footnote[-_]?ref" in source)
+        assertTrue("closeAnnotation(true);" in source)
+        assertTrue("bridge.onFootnote(activeToken,url.href)" in source)
+        assertTrue("dismissAnnotation:dismissAnnotation" in source)
+        assertTrue("annotationVisible:function(){return annotationVisible;}" in source)
+    }
+
+    @Test
+    fun `backlink marker targets expand to their note container`() {
+        val source = sourceOf("main/assets/epub/direct-runtime.js")
+
+        assertTrue("function annotationContentTarget(target)" in source)
+        assertTrue("target.closest('p,li,dd,dt,aside,section,blockquote')" in source)
+        assertTrue("content.length>marker.length?container:target" in source)
+        assertTrue("target:annotationContentTarget(localTarget)" in source)
+        assertTrue("target:annotationContentTarget(target)" in source)
+    }
+
+    @Test
+    fun `qqreader image footnotes use their alt text instead of the image viewer`() {
+        val source = sourceOf("main/assets/epub/direct-runtime.js")
+
+        assertTrue("img.qqreader-footnote" in source)
+        assertTrue("function showInlineImageFootnote(image)" in source)
+        assertTrue("image.getAttribute('alt')" in source)
+        assertTrue("content.textContent=text" in source)
+        assertTrue("inlineImageFootnoteTarget(image)" in source)
+        assertTrue("showInlineImageFootnote(inlineNote)" in source)
+    }
+
+    @Test
+    fun `native back handling waits for the actual javascript dismissal result`() {
+        val layer = sourceOf("main/java/io/legado/app/ui/book/read/epub/EpubDirectWebLayer.kt")
+        val readView = sourceOf("main/java/io/legado/app/ui/book/read/epub/EpubReadView.kt")
+        val activity = sourceOf("main/java/io/legado/app/ui/book/read/ReadBookActivity.kt")
+        val dismissBody = kotlinFunctionBody(layer, "dismissAnnotation")
+        val bridgeBody = kotlinFunctionBody(layer, "onAnnotationState")
+        val delegateBody = kotlinFunctionBody(readView, "dismissDirectAnnotation")
+
+        assertTrue("evaluateJavascript(DISMISS_ANNOTATION_SCRIPT)" in dismissBody)
+        assertTrue("ANNOTATION_DISMISS_CALLBACK_TIMEOUT_MS" in dismissBody)
+        assertTrue("completed.compareAndSet(false, true)" in dismissBody)
+        assertTrue("view.token == token" in dismissBody)
+        assertTrue("token == generation" in dismissBody)
+        assertFalse("!annotationVisible" in dismissBody)
+        assertTrue("reportAnnotationState(token, visible)" in bridgeBody)
+        assertTrue("initializedDirectLayer()?.dismissAnnotation(onResult)" in delegateBody)
+
+        val callback = activity.indexOf("onBackPressedDispatcher.addCallback(this)")
+        val dismiss = activity.indexOf("dismissDirectAnnotation { dismissed ->", callback)
+        val resultGate = activity.indexOf("if (!dismissed) handleBackPressedAfterEpubAnnotation()", dismiss)
+        val fallback = activity.indexOf("private fun handleBackPressedAfterEpubAnnotation()", resultGate)
+        assertTrue(callback >= 0 && dismiss > callback && resultGate > dismiss && fallback > resultGate)
+        assertTrue("epubAnnotationBackCheckPending" in activity)
+    }
+
+    private fun sourceOf(relativePath: String): String {
+        val file = sequenceOf(
+            File("src/$relativePath"),
+            File("app/src/$relativePath")
+        ).firstOrNull(File::isFile) ?: error("Source not found: $relativePath")
+        return file.readText()
+    }
+
+    private fun kotlinFunctionBody(source: String, name: String): String {
+        val start = source.indexOf("fun $name(")
+        check(start >= 0) { "Kotlin function not found: $name" }
+        val bodyStart = source.indexOf('{', start)
+        check(bodyStart >= 0)
+        var depth = 0
+        for (index in bodyStart until source.length) {
+            when (source[index]) {
+                '{' -> depth++
+                '}' -> if (--depth == 0) return source.substring(bodyStart + 1, index)
+            }
+        }
+        error("Unterminated function: $name")
+    }
+}

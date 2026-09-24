@@ -1,1 +1,68 @@
-aW1wb3J0IHsgZm9ybWF0RGF0ZSB9IGZyb20gJ0B2dWV1c2Uvc2hhcmVkJwpleHBvcnQgY29uc3QgaXNOdWxsT3JCbGFuayA9IChzdHJpbmc6IHN0cmluZyB8IG51bGwgfCB1bmRlZmluZWQgfCBudW1iZXIpID0+CiAgc3RyaW5nID09IG51bGwgfHwKICAoc3RyaW5nIGFzIHN0cmluZykubGVuZ3RoID09PSAwIHx8CiAgL15ccyskLy50ZXN0KHN0cmluZyBhcyBzdHJpbmcpCgpleHBvcnQgY29uc3QgaXNMZWdhZG9VcmwgPSAoLyoqIEB0eXBlIHtzdHJpbmd9ICovIHVybDogc3RyaW5nKSA9PgogIC8sXHMqXHsvLnRlc3QodXJsKSB8fAogICEoCiAgICB1cmwuc3RhcnRzV2l0aCgnaHR0cCcpIHx8CiAgICB1cmwuc3RhcnRzV2l0aCgnZGF0YTonKSB8fAogICAgdXJsLnN0YXJ0c1dpdGgoJ2Jsb2I6JykKICApCgovKioKICog6aqM6K+B6L6T5YWl55qEVVJM5piv5ZCm56ym5ZCI6ZiF6K+75ZCO56uv5Zyw5Z2A6KeE5YiZCiAqIEBwYXJhbSBhbGxvd2VkUHJvdG9jb2xzIOWFgeiuuOeahOWNj+iuru+8jOm7mOiupGBbImh0dHBzOiIsICJodHRwOiJdYAogKi8KZXhwb3J0IGNvbnN0IHZhbGlkYXRvckh0dHBVcmwgPSAoCiAgaHR0cF91cmw6IHN0cmluZyB8IFVSTCwKICBhbGxvd2VkUHJvdG9jb2xzOiBzdHJpbmdbXSA9IFsnaHR0cHM6JywgJ2h0dHA6J10sCikgPT4gewogIHRyeSB7CiAgICBjb25zdCB1cmwgPSBuZXcgVVJMKGh0dHBfdXJsKQogICAgY29uc3QgeyBwcm90b2NvbCB9ID0gdXJsCiAgICBpZiAoIWFsbG93ZWRQcm90b2NvbHMuaW5jbHVkZXMocHJvdG9jb2wpKQogICAgICB0aHJvdyBuZXcgRXJyb3IoCiAgICAgICAgYEV4cGVjdGVkIHByb3RvY29sICR7YWxsb3dlZFByb3RvY29scy5qb2luKCcvJyl9LCBidXQgJHtwcm90b2NvbH1gLAogICAgICApCiAgICByZXR1cm4gdHJ1ZQogIH0gY2F0Y2ggewogICAgcmV0dXJuIGZhbHNlCiAgfQp9CgpleHBvcnQgY29uc3QgZGF0ZUZvcm1hdCA9ICgvKiogQHR5cGUge251bWJlcn0gKi8gdDogbnVtYmVyKSA9PiB7CiAgY29uc3QgdGltZSA9IG5ldyBEYXRlKCkuZ2V0VGltZSgpCiAgY29uc3Qgb2Zmc2V0ID0gTWF0aC5mbG9vcigodGltZSAtIHQpIC8gMTAwMCkKICBsZXQgc3RyID0gJycKCiAgaWYgKG9mZnNldCA8PSAzMCkgewogICAgc3RyID0gJ+WImuWImicKICB9IGVsc2UgaWYgKG9mZnNldCA8IDYwKSB7CiAgICBzdHIgPSBvZmZzZXQgKyAn56eS5YmNJwogIH0gZWxzZSBpZiAob2Zmc2V0IDwgMzYwMCkgewogICAgc3RyID0gTWF0aC5mbG9vcihvZmZzZXQgLyA2MCkgKyAn5YiG6ZKf5YmNJwogIH0gZWxzZSBpZiAob2Zmc2V0IDwgODY0MDApIHsKICAgIHN0ciA9IE1hdGguZmxvb3Iob2Zmc2V0IC8gMzYwMCkgKyAn5bCP5pe25YmNJwogIH0gZWxzZSBpZiAob2Zmc2V0IDwgMjU5MjAwMCkgewogICAgc3RyID0gTWF0aC5mbG9vcihvZmZzZXQgLyA4NjQwMCkgKyAn5aSp5YmNJwogIH0gZWxzZSB7CiAgICBzdHIgPSBmb3JtYXREYXRlKG5ldyBEYXRlKHQpLCAnWVlZWS1NTS1ERCcpCiAgfQogIHJldHVybiBzdHIKfQoKLyoqCiAqIOaHkuWKoOi9veato+WImQogKi8KZXhwb3J0IGNvbnN0IGxhenlSZWdleCA9IChwYXR0ZXJuOiBzdHJpbmcsIGZsYWdzPzogc3RyaW5nKSA9PiB7CiAgbGV0IGluc3RhbmNlOiBSZWdFeHAgfCBudWxsID0gbnVsbAogIHJldHVybiAoKSA9PiB7CiAgICBpZiAoIWluc3RhbmNlKSB7CiAgICAgIGluc3RhbmNlID0gbmV3IFJlZ0V4cChwYXR0ZXJuLCBmbGFncykKICAgIH0KICAgIHJldHVybiBpbnN0YW5jZQogIH0KfQo=
+import { formatDate } from '@vueuse/shared'
+export const isNullOrBlank = (string: string | null | undefined | number) =>
+  string == null ||
+  (string as string).length === 0 ||
+  /^\s+$/.test(string as string)
+
+export const isLegadoUrl = (/** @type {string} */ url: string) =>
+  /,\s*\{/.test(url) ||
+  !(
+    url.startsWith('http') ||
+    url.startsWith('data:') ||
+    url.startsWith('blob:')
+  )
+
+/**
+ * 验证输入的URL是否符合阅读后端地址规则
+ * @param allowedProtocols 允许的协议，默认`["https:", "http:"]`
+ */
+export const validatorHttpUrl = (
+  http_url: string | URL,
+  allowedProtocols: string[] = ['https:', 'http:'],
+) => {
+  try {
+    const url = new URL(http_url)
+    const { protocol } = url
+    if (!allowedProtocols.includes(protocol))
+      throw new Error(
+        `Expected protocol ${allowedProtocols.join('/')}, but ${protocol}`,
+      )
+    return true
+  } catch {
+    return false
+  }
+}
+
+export const dateFormat = (/** @type {number} */ t: number) => {
+  const time = new Date().getTime()
+  const offset = Math.floor((time - t) / 1000)
+  let str = ''
+
+  if (offset <= 30) {
+    str = '刚刚'
+  } else if (offset < 60) {
+    str = offset + '秒前'
+  } else if (offset < 3600) {
+    str = Math.floor(offset / 60) + '分钟前'
+  } else if (offset < 86400) {
+    str = Math.floor(offset / 3600) + '小时前'
+  } else if (offset < 2592000) {
+    str = Math.floor(offset / 86400) + '天前'
+  } else {
+    str = formatDate(new Date(t), 'YYYY-MM-DD')
+  }
+  return str
+}
+
+/**
+ * 懒加载正则
+ */
+export const lazyRegex = (pattern: string, flags?: string) => {
+  let instance: RegExp | null = null
+  return () => {
+    if (!instance) {
+      instance = new RegExp(pattern, flags)
+    }
+    return instance
+  }
+}

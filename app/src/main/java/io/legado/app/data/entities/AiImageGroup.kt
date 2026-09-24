@@ -1,1 +1,13 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkVudGl0eQppbXBvcnQgYW5kcm9pZHgucm9vbS5QcmltYXJ5S2V5CgpARW50aXR5KHRhYmxlTmFtZSA9ICJhaV9pbWFnZV9ncm91cHMiKQpkYXRhIGNsYXNzIEFpSW1hZ2VHcm91cCgKICAgIEBQcmltYXJ5S2V5CiAgICB2YWwgaWQ6IFN0cmluZywKICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICB2YWwgY3JlYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCksCiAgICB2YWwgc29ydE9yZGVyOiBJbnQgPSAwCikK
+package io.legado.app.data.entities
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "ai_image_groups")
+data class AiImageGroup(
+    @PrimaryKey
+    val id: String,
+    val name: String,
+    val createdAt: Long = System.currentTimeMillis(),
+    val sortOrder: Int = 0
+)

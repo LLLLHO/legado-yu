@@ -1,1 +1,76 @@
-aW1wb3J0IHsgZmlsZVVSTFRvUGF0aCwgVVJMIH0gZnJvbSAibm9kZTp1cmwiOwppbXBvcnQgeyBkZWZpbmVDb25maWcgfSBmcm9tICJ2aXRlIjsKaW1wb3J0IHZ1ZSBmcm9tICJAdml0ZWpzL3BsdWdpbi12dWUiOwppbXBvcnQgSWNvbnMgZnJvbSAidW5wbHVnaW4taWNvbnMvdml0ZSI7CmltcG9ydCBJY29uc1Jlc29sdmVyIGZyb20gInVucGx1Z2luLWljb25zL3Jlc29sdmVyIjsKaW1wb3J0IEF1dG9JbXBvcnQgZnJvbSAidW5wbHVnaW4tYXV0by1pbXBvcnQvdml0ZSI7CmltcG9ydCBDb21wb25lbnRzIGZyb20gInVucGx1Z2luLXZ1ZS1jb21wb25lbnRzL3ZpdGUiOwppbXBvcnQgeyBFbGVtZW50UGx1c1Jlc29sdmVyIH0gZnJvbSAidW5wbHVnaW4tdnVlLWNvbXBvbmVudHMvcmVzb2x2ZXJzIjsKCi8vIGh0dHBzOi8vdml0ZWpzLmRldi9jb25maWcvCmV4cG9ydCBkZWZhdWx0IGRlZmluZUNvbmZpZygoeyBtb2RlIH0pID0+IHsKICByZXR1cm4gewogICAgcGx1Z2luczogWwogICAgICB2dWUoKSwKICAgICAgQXV0b0ltcG9ydCh7CiAgICAgICAgaW1wb3J0czogWyJ2dWUiLCAidnVlLXJvdXRlciIsICJwaW5pYSJdLAogICAgICAgIGluY2x1ZGU6IFsvXC5bdGpdc3g/JC8sIC9cLnZ1ZSQvLCAvXC52dWVcP3Z1ZS9dLAogICAgICAgIGRpcnM6IFsic3JjL2NvbXBvbmVudHMiLCAic3JjL3N0b3JlIiwgIiouZC50cyJdLAogICAgICAgIGVzbGludHJjOiB7CiAgICAgICAgICAvL2VuYWJsZWQ6IHRydWUsCiAgICAgICAgfSwKICAgICAgICByZXNvbHZlcnM6IFsKICAgICAgICAgIEVsZW1lbnRQbHVzUmVzb2x2ZXIoKSwKICAgICAgICAgIEljb25zUmVzb2x2ZXIoewogICAgICAgICAgICBwcmVmaXg6ICJJY29uIiwKICAgICAgICAgIH0pLAogICAgICAgIF0sCiAgICAgICAgZHRzOiAiLi9zcmMvYXV0by1pbXBvcnRzLmQudHMiLAogICAgICB9KSwKICAgICAgQ29tcG9uZW50cyh7CiAgICAgICAgcmVzb2x2ZXJzOiBbCiAgICAgICAgICBFbGVtZW50UGx1c1Jlc29sdmVyKCksCiAgICAgICAgICBJY29uc1Jlc29sdmVyKHsKICAgICAgICAgICAgZW5hYmxlZENvbGxlY3Rpb25zOiBbImVwIl0sCiAgICAgICAgICB9KSwKICAgICAgICBdLAogICAgICAgIGR0czogIi4vc3JjL2NvbXBvbmVudHMuZC50cyIsCiAgICAgIH0pLAogICAgICBJY29ucyh7CiAgICAgICAgYXV0b0luc3RhbGw6IHRydWUsCiAgICAgIH0pLAogICAgXSwKICAgIGJhc2U6IG1vZGUgPT09ICJkZXZlbG9wbWVudCIgPyAiLyIgOiAiLi8iLAogICAgc2VydmVyOiB7CiAgICAgIHBvcnQ6IDgwODAsCiAgICB9LAogICAgcmVzb2x2ZTogewogICAgICBhbGlhczogewogICAgICAgICJAIjogZmlsZVVSTFRvUGF0aChuZXcgVVJMKCIuL3NyYyIsIGltcG9ydC5tZXRhLnVybCkpLAogICAgICAgICJAYXBpIjogZmlsZVVSTFRvUGF0aChuZXcgVVJMKCIuL3NyYy9hcGkiLCBpbXBvcnQubWV0YS51cmwpKSwKICAgICAgICAiQHV0aWxzIjogZmlsZVVSTFRvUGF0aChuZXcgVVJMKCIuL3NyYy91dGlscy8iLCBpbXBvcnQubWV0YS51cmwpKSwKICAgICAgfSwKICAgIH0sCiAgICBlc2J1aWxkOiB7CiAgICAgIGRyb3A6IG1vZGUgPT09ICJkZXZlbG9wbWVudCIgPyB1bmRlZmluZWQgOiBbImNvbnNvbGUiLCAiZGVidWdnZXIiXSwKICAgIH0sCiAgICBidWlsZDogewogICAgICByb2xsdXBPcHRpb25zOiB7CiAgICAgICAgb3V0cHV0OiB7CiAgICAgICAgICBtYW51YWxDaHVua3M6IChpZCkgPT4gewogICAgICAgICAgICBpZiAoaWQuaW5jbHVkZXMoIm5vZGVfbW9kdWxlcyIpKSB7CiAgICAgICAgICAgICAgcmV0dXJuICJ2ZW5kb3IiOwogICAgICAgICAgICB9CiAgICAgICAgICB9LAogICAgICAgIH0sCiAgICAgIH0sCiAgICB9LAogICAgY3NzOiB7CiAgICAgIHByZXByb2Nlc3Nvck9wdGlvbnM6IHsKICAgICAgICBzY3NzOiB7CiAgICAgICAgICBhcGk6ICdtb2Rlcm4tY29tcGlsZXInLCAvLyBvciAnbW9kZXJuJwogICAgICAgIH0sCiAgICAgIH0sCiAgICB9LAogIH0KfSk7
+import { fileURLToPath, URL } from "node:url";
+import { defineConfig } from "vite";
+import vue from "@vitejs/plugin-vue";
+import Icons from "unplugin-icons/vite";
+import IconsResolver from "unplugin-icons/resolver";
+import AutoImport from "unplugin-auto-import/vite";
+import Components from "unplugin-vue-components/vite";
+import { ElementPlusResolver } from "unplugin-vue-components/resolvers";
+
+// https://vitejs.dev/config/
+export default defineConfig(({ mode }) => {
+  return {
+    plugins: [
+      vue(),
+      AutoImport({
+        imports: ["vue", "vue-router", "pinia"],
+        include: [/\.[tj]sx?$/, /\.vue$/, /\.vue\?vue/],
+        dirs: ["src/components", "src/store", "*.d.ts"],
+        eslintrc: {
+          //enabled: true,
+        },
+        resolvers: [
+          ElementPlusResolver(),
+          IconsResolver({
+            prefix: "Icon",
+          }),
+        ],
+        dts: "./src/auto-imports.d.ts",
+      }),
+      Components({
+        resolvers: [
+          ElementPlusResolver(),
+          IconsResolver({
+            enabledCollections: ["ep"],
+          }),
+        ],
+        dts: "./src/components.d.ts",
+      }),
+      Icons({
+        autoInstall: true,
+      }),
+    ],
+    base: mode === "development" ? "/" : "./",
+    server: {
+      port: 8080,
+    },
+    resolve: {
+      alias: {
+        "@": fileURLToPath(new URL("./src", import.meta.url)),
+        "@api": fileURLToPath(new URL("./src/api", import.meta.url)),
+        "@utils": fileURLToPath(new URL("./src/utils/", import.meta.url)),
+      },
+    },
+    esbuild: {
+      drop: mode === "development" ? undefined : ["console", "debugger"],
+    },
+    build: {
+      rollupOptions: {
+        output: {
+          manualChunks: (id) => {
+            if (id.includes("node_modules")) {
+              return "vendor";
+            }
+          },
+        },
+      },
+    },
+    css: {
+      preprocessorOptions: {
+        scss: {
+          api: 'modern-compiler', // or 'modern'
+        },
+      },
+    },
+  }
+});

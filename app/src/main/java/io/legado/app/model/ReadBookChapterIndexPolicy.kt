@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgovKioKICogS2VlcHMgc3BlY3VsYXRpdmUgYWRqYWNlbnQtY2hhcHRlciBsb2FkcyBmcm9tIHF1ZXJ5aW5nIGltcG9zc2libGUgREFPIGluZGV4ZXMuCiAqIEEgemVybyBjb3VudCBtZWFucyB0aGUgY2hhcHRlciBsaXN0IGlzIG5vdCBrbm93biB5ZXQsIHNvIG5vbi1uZWdhdGl2ZSBpbmRleGVzCiAqIGFyZSBzdGlsbCBhbGxvd2VkIHRvIHJlYWNoIHRoZSBub3JtYWwgbWlzc2luZy1jaGFwdGVyIGVycm9yIHBhdGguCiAqLwppbnRlcm5hbCBvYmplY3QgUmVhZEJvb2tDaGFwdGVySW5kZXhQb2xpY3kgewoKICAgIGZ1biBjYW5Mb2FkKGluZGV4OiBJbnQsIGtub3duQ2hhcHRlckNvdW50OiBJbnQpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gaW5kZXggPj0gMCAmJiAoa25vd25DaGFwdGVyQ291bnQgPD0gMCB8fCBpbmRleCA8IGtub3duQ2hhcHRlckNvdW50KQogICAgfQoKICAgIGZ1biBjYW5TZWxlY3QoaW5kZXg6IEludCwgY2hhcHRlckNvdW50OiBJbnQpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gaW5kZXggaW4gMCB1bnRpbCBjaGFwdGVyQ291bnQKICAgIH0KfQo=
+package io.legado.app.model
+
+/**
+ * Keeps speculative adjacent-chapter loads from querying impossible DAO indexes.
+ * A zero count means the chapter list is not known yet, so non-negative indexes
+ * are still allowed to reach the normal missing-chapter error path.
+ */
+internal object ReadBookChapterIndexPolicy {
+
+    fun canLoad(index: Int, knownChapterCount: Int): Boolean {
+        return index >= 0 && (knownChapterCount <= 0 || index < knownChapterCount)
+    }
+
+    fun canSelect(index: Int, chapterCount: Int): Boolean {
+        return index in 0 until chapterCount
+    }
+}

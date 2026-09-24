@@ -1,1 +1,7 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5mYXZvcml0ZXMKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKCgpjbGFzcyBSc3NGYXZvcml0ZXNWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pCg==
+package io.legado.app.ui.rss.favorites
+
+import android.app.Application
+import io.legado.app.base.BaseViewModel
+
+
+class RssFavoritesViewModel(application: Application) : BaseViewModel(application)

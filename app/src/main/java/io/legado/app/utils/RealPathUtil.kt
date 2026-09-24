@@ -1,1 +1,185 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRlbnRVcmlzCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5kYXRhYmFzZS5DdXJzb3IKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5vcy5FbnZpcm9ubWVudAppbXBvcnQgYW5kcm9pZC5wcm92aWRlci5Eb2N1bWVudHNDb250cmFjdAppbXBvcnQgYW5kcm9pZC5wcm92aWRlci5NZWRpYVN0b3JlCmltcG9ydCBhbmRyb2lkeC5jb3JlLnByb3ZpZGVyLkRvY3VtZW50c0NvbnRyYWN0Q29tcGF0CgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLkZpbGVJbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5GaWxlT3V0cHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCgpAU3VwcHJlc3MoInVudXNlZCIpCm9iamVjdCBSZWFsUGF0aFV0aWwgewogICAgLyoqCiAgICAgKiBNZXRob2QgZm9yIHJldHVybiBmaWxlIHBhdGggb2YgR2FsbGVyeSBpbWFnZQogICAgICogQHJldHVybiBwYXRoIG9mIHRoZSBzZWxlY3RlZCBpbWFnZSBmaWxlIGZyb20gZ2FsbGVyeQogICAgICovCiAgICBwcml2YXRlIHZhciBmaWxlUGF0aFVyaTogVXJpPyA9IG51bGwKCiAgICBmdW4gZ2V0UGF0aChjb250ZXh0OiBDb250ZXh0LCB1cmk6IFVyaSk6IFN0cmluZz8gewogICAgICAgIC8vY2hlY2sgaGVyZSB0byBLSVRLQVQgb3IgbmV3IHZlcnNpb24KICAgICAgICBAU3VwcHJlc3NMaW50KCJPYnNvbGV0ZVNka0ludCIpCiAgICAgICAgdmFsIGlzS2l0S2F0ID0gQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuS0lUS0FUCiAgICAgICAgZmlsZVBhdGhVcmkgPSB1cmkKICAgICAgICAvLyBEb2N1bWVudFByb3ZpZGVyCiAgICAgICAgaWYgKGlzS2l0S2F0ICYmIERvY3VtZW50c0NvbnRyYWN0LmlzRG9jdW1lbnRVcmkoY29udGV4dCwgdXJpKSkgeyAvLyBFeHRlcm5hbFN0b3JhZ2VQcm92aWRlcgogICAgICAgICAgICBpZiAoaXNFeHRlcm5hbFN0b3JhZ2VEb2N1bWVudCh1cmkpKSB7CiAgICAgICAgICAgICAgICB2YWwgZG9jSWQgPSBEb2N1bWVudHNDb250cmFjdC5nZXREb2N1bWVudElkKHVyaSkKICAgICAgICAgICAgICAgIHZhbCBzcGxpdCA9IGRvY0lkLnNwbGl0KCI6IikKICAgICAgICAgICAgICAgIHZhbCB0eXBlID0gc3BsaXRbMF0KICAgICAgICAgICAgICAgIGlmICgicHJpbWFyeSIuZXF1YWxzKHR5cGUsIGlnbm9yZUNhc2UgPSB0cnVlKSkgewogICAgICAgICAgICAgICAgICAgIHJldHVybiBFbnZpcm9ubWVudC5nZXRFeHRlcm5hbFN0b3JhZ2VEaXJlY3RvcnkoKS50b1N0cmluZygpICsgIi8iICsgc3BsaXRbMV0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBlbHNlIGlmIChpc0Rvd25sb2Fkc0RvY3VtZW50KHVyaSkpIHsKICAgICAgICAgICAgICAgIHZhbCBpZCA9IERvY3VtZW50c0NvbnRyYWN0LmdldERvY3VtZW50SWQodXJpKQogICAgICAgICAgICAgICAgdmFsIGNvbnRlbnRVcmkgPSBDb250ZW50VXJpcy53aXRoQXBwZW5kZWRJZCgKICAgICAgICAgICAgICAgICAgICBVcmkucGFyc2UoImNvbnRlbnQ6Ly9kb3dubG9hZHMvcHVibGljX2Rvd25sb2FkcyIpLAogICAgICAgICAgICAgICAgICAgIGphdmEubGFuZy5Mb25nLnZhbHVlT2YoaWQpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAvL3JldHVybiBnZXREYXRhQ29sdW1uKGNvbnRleHQsIHVyaSwgbnVsbCwgbnVsbCk7CiAgICAgICAgICAgICAgICByZXR1cm4gZ2V0RGF0YUNvbHVtbihjb250ZXh0LCBjb250ZW50VXJpLCBudWxsLCBudWxsKQogICAgICAgICAgICB9IGVsc2UgaWYgKGlzTWVkaWFEb2N1bWVudCh1cmkpKSB7CiAgICAgICAgICAgICAgICB2YWwgZG9jSWQgPSBEb2N1bWVudHNDb250cmFjdC5nZXREb2N1bWVudElkKHVyaSkKICAgICAgICAgICAgICAgIHZhbCBzcGxpdCA9IGRvY0lkLnNwbGl0KCI6IikudG9UeXBlZEFycmF5KCkKICAgICAgICAgICAgICAgIHZhbCB0eXBlID0gc3BsaXRbMF0KICAgICAgICAgICAgICAgIHZhciBjb250ZW50VXJpOiBVcmk/ID0gbnVsbAogICAgICAgICAgICAgICAgd2hlbiAodHlwZSkgewogICAgICAgICAgICAgICAgICAgICJpbWFnZSIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICBjb250ZW50VXJpID0gTWVkaWFTdG9yZS5JbWFnZXMuTWVkaWEuRVhURVJOQUxfQ09OVEVOVF9VUkkKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgICJ2aWRlbyIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICBjb250ZW50VXJpID0gTWVkaWFTdG9yZS5WaWRlby5NZWRpYS5FWFRFUk5BTF9DT05URU5UX1VSSQogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgImF1ZGlvIiAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnRVcmkgPSBNZWRpYVN0b3JlLkF1ZGlvLk1lZGlhLkVYVEVSTkFMX0NPTlRFTlRfVVJJCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIHNlbGVjdGlvbiA9ICJfaWQ9PyIKICAgICAgICAgICAgICAgIHZhbCBzZWxlY3Rpb25BcmdzID0gYXJyYXlPZihzcGxpdFsxXSkKICAgICAgICAgICAgICAgIHJldHVybiBnZXREYXRhQ29sdW1uKGNvbnRleHQsIGNvbnRlbnRVcmksIHNlbGVjdGlvbiwgc2VsZWN0aW9uQXJncykKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSBpZiAoRG9jdW1lbnRzQ29udHJhY3RDb21wYXQuaXNUcmVlVXJpKHVyaSkpIHsKICAgICAgICAgICAgaWYgKGlzRXh0ZXJuYWxTdG9yYWdlRG9jdW1lbnQodXJpKSkgewogICAgICAgICAgICAgICAgdmFsIGRvY0lkID0gRG9jdW1lbnRzQ29udHJhY3QuZ2V0VHJlZURvY3VtZW50SWQodXJpKQogICAgICAgICAgICAgICAgdmFsIHNwbGl0ID0gZG9jSWQuc3BsaXQoIjoiKQogICAgICAgICAgICAgICAgdmFsIHR5cGUgPSBzcGxpdFswXQogICAgICAgICAgICAgICAgaWYgKCJwcmltYXJ5Ii5lcXVhbHModHlwZSwgaWdub3JlQ2FzZSA9IHRydWUpKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIEVudmlyb25tZW50LmdldEV4dGVybmFsU3RvcmFnZURpcmVjdG9yeSgpLnRvU3RyaW5nKCkgKyAiLyIgKyBzcGxpdFsxXQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIGlmICgiY29udGVudCIuZXF1YWxzKHVyaS5zY2hlbWUsIGlnbm9yZUNhc2UgPSB0cnVlKSkgeyAvLyBSZXR1cm4gdGhlIHJlbW90ZSBhZGRyZXNzCiAgICAgICAgICAgIHJldHVybiBpZiAoaXNHb29nbGVQaG90b3NVcmkodXJpKSkgdXJpLmxhc3RQYXRoU2VnbWVudAogICAgICAgICAgICBlbHNlIGdldERhdGFDb2x1bW4oY29udGV4dCwgdXJpLCBudWxsLCBudWxsKQogICAgICAgIH0gZWxzZSBpZiAoImZpbGUiLmVxdWFscyh1cmkuc2NoZW1lLCBpZ25vcmVDYXNlID0gdHJ1ZSkpIHsKICAgICAgICAgICAgcmV0dXJuIHVyaS5wYXRoCiAgICAgICAgfQogICAgICAgIHJldHVybiB1cmkucGF0aAogICAgfQoKICAgIGZ1biBnZXRUcmVlUGF0aCh1cmk6IFVyaSk6IFN0cmluZz8gewogICAgICAgIGlmICghRG9jdW1lbnRzQ29udHJhY3RDb21wYXQuaXNUcmVlVXJpKHVyaSkgfHwgIWlzRXh0ZXJuYWxTdG9yYWdlRG9jdW1lbnQodXJpKSkgewogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgICB2YWwgZG9jSWQgPSBEb2N1bWVudHNDb250cmFjdC5nZXRUcmVlRG9jdW1lbnRJZCh1cmkpCiAgICAgICAgdmFsIHNwbGl0ID0gZG9jSWQuc3BsaXQoIjoiKQogICAgICAgIGlmIChzcGxpdC5zaXplIDwgMikgewogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgICB2YWwgdHlwZSA9IHNwbGl0WzBdCiAgICAgICAgaWYgKCJwcmltYXJ5Ii5lcXVhbHModHlwZSwgaWdub3JlQ2FzZSA9IHRydWUpKSB7CiAgICAgICAgICAgIHJldHVybiBFbnZpcm9ubWVudC5nZXRFeHRlcm5hbFN0b3JhZ2VEaXJlY3RvcnkoKS50b1N0cmluZygpICsgIi8iICsgc3BsaXRbMV0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICAvKioKICAgICAqIEdldCB0aGUgdmFsdWUgb2YgdGhlIGRhdGEgY29sdW1uIGZvciB0aGlzIFVyaS4gVGhpcyBpcyB1c2VmdWwgZm9yCiAgICAgKiBNZWRpYVN0b3JlIFVyaXMsIGFuZCBvdGhlciBmaWxlLWJhc2VkIENvbnRlbnRQcm92aWRlcnMuCiAgICAgKgogICAgICogQHBhcmFtIGNvbnRleHQgVGhlIGNvbnRleHQuCiAgICAgKiBAcGFyYW0gdXJpIFRoZSBVcmkgdG8gcXVlcnkuCiAgICAgKiBAcGFyYW0gc2VsZWN0aW9uIChPcHRpb25hbCkgRmlsdGVyIHVzZWQgaW4gdGhlIHF1ZXJ5LgogICAgICogQHBhcmFtIHNlbGVjdGlvbkFyZ3MgKE9wdGlvbmFsKSBTZWxlY3Rpb24gYXJndW1lbnRzIHVzZWQgaW4gdGhlIHF1ZXJ5LgogICAgICogQHJldHVybiBUaGUgdmFsdWUgb2YgdGhlIF9kYXRhIGNvbHVtbiwgd2hpY2ggaXMgdHlwaWNhbGx5IGEgZmlsZSBwYXRoLgogICAgICovCiAgICBwcml2YXRlIGZ1biBnZXREYXRhQ29sdW1uKAogICAgICAgIGNvbnRleHQ6IENvbnRleHQsIHVyaTogVXJpPywgc2VsZWN0aW9uOiBTdHJpbmc/LAogICAgICAgIHNlbGVjdGlvbkFyZ3M6IEFycmF5PFN0cmluZz4/CiAgICApOiBTdHJpbmc/IHsKICAgICAgICB2YXIgY3Vyc29yOiBDdXJzb3I/ID0gbnVsbAogICAgICAgIHZhbCBjb2x1bW4gPSAiX2RhdGEiCiAgICAgICAgdmFsIHByb2plY3Rpb24gPSBhcnJheU9mKAogICAgICAgICAgICBjb2x1bW4KICAgICAgICApCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgY3Vyc29yID0KICAgICAgICAgICAgICAgIGNvbnRleHQuY29udGVudFJlc29sdmVyLnF1ZXJ5KHVyaSEhLCBwcm9qZWN0aW9uLCBzZWxlY3Rpb24sIHNlbGVjdGlvbkFyZ3MsIG51bGwpCiAgICAgICAgICAgIGlmIChjdXJzb3IgIT0gbnVsbCAmJiBjdXJzb3IubW92ZVRvRmlyc3QoKSkgewogICAgICAgICAgICAgICAgdmFsIGluZGV4ID0gY3Vyc29yLmdldENvbHVtbkluZGV4T3JUaHJvdyhjb2x1bW4pCiAgICAgICAgICAgICAgICByZXR1cm4gY3Vyc29yLmdldFN0cmluZyhpbmRleCkKICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGU6IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbikgewogICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgICAgIHZhbCBmaWxlID0gRmlsZShjb250ZXh0LmNhY2hlRGlyLCAidG1wIikKICAgICAgICAgICAgdmFsIGZpbGVQYXRoID0gZmlsZS5hYnNvbHV0ZVBhdGgKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHJldHVybiBjb250ZXh0LmNvbnRlbnRSZXNvbHZlci5vcGVuRmlsZURlc2NyaXB0b3IoZmlsZVBhdGhVcmkhISwgInIiKT8udXNlIHsKICAgICAgICAgICAgICAgICAgICB2YWwgZmQgPSBpdC5maWxlRGVzY3JpcHRvcgogICAgICAgICAgICAgICAgICAgIEZpbGVJbnB1dFN0cmVhbShmZCkudXNlIHsgZmlzIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIEZpbGVPdXRwdXRTdHJlYW0oZmlsZVBhdGgpLnVzZSB7IGZvcyAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgZmlzLmNvcHlUbyhmb3MpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgRmlsZShmaWxlUGF0aCkuYWJzb2x1dGVQYXRoCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBjdXJzb3I/LmNsb3NlKCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICAvKioKICAgICAqIEBwYXJhbSB1cmkgVGhlIFVyaSB0byBjaGVjay4KICAgICAqIEByZXR1cm4gV2hldGhlciB0aGUgVXJpIGF1dGhvcml0eSBpcyBFeHRlcm5hbFN0b3JhZ2VQcm92aWRlci4KICAgICAqLwogICAgcHJpdmF0ZSBmdW4gaXNFeHRlcm5hbFN0b3JhZ2VEb2N1bWVudCh1cmk6IFVyaSk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiAiY29tLmFuZHJvaWQuZXh0ZXJuYWxzdG9yYWdlLmRvY3VtZW50cyIgPT0gdXJpLmF1dGhvcml0eQogICAgfQoKICAgIC8qKgogICAgICogQHBhcmFtIHVyaSBUaGUgVXJpIHRvIGNoZWNrLgogICAgICogQHJldHVybiBXaGV0aGVyIHRoZSBVcmkgYXV0aG9yaXR5IGlzIERvd25sb2Fkc1Byb3ZpZGVyLgogICAgICovCiAgICBwcml2YXRlIGZ1biBpc0Rvd25sb2Fkc0RvY3VtZW50KHVyaTogVXJpKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuICJjb20uYW5kcm9pZC5wcm92aWRlcnMuZG93bmxvYWRzLmRvY3VtZW50cyIgPT0gdXJpLmF1dGhvcml0eQogICAgfQoKICAgIC8qKgogICAgICogQHBhcmFtIHVyaSBUaGUgVXJpIHRvIGNoZWNrLgogICAgICogQHJldHVybiBXaGV0aGVyIHRoZSBVcmkgYXV0aG9yaXR5IGlzIE1lZGlhUHJvdmlkZXIuCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGlzTWVkaWFEb2N1bWVudCh1cmk6IFVyaSk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiAiY29tLmFuZHJvaWQucHJvdmlkZXJzLm1lZGlhLmRvY3VtZW50cyIgPT0gdXJpLmF1dGhvcml0eQogICAgfQoKICAgIC8qKgogICAgICogQHBhcmFtIHVyaSBUaGUgVXJpIHRvIGNoZWNrLgogICAgICogQHJldHVybiBXaGV0aGVyIHRoZSBVcmkgYXV0aG9yaXR5IGlzIEdvb2dsZSBQaG90b3MuCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGlzR29vZ2xlUGhvdG9zVXJpKHVyaTogVXJpKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuICJjb20uZ29vZ2xlLmFuZHJvaWQuYXBwcy5waG90b3MuY29udGVudCIgPT0gdXJpLmF1dGhvcml0eQogICAgfQp9
+package io.legado.app.utils
+
+import android.annotation.SuppressLint
+import android.content.ContentUris
+import android.content.Context
+import android.database.Cursor
+import android.net.Uri
+import android.os.Build
+import android.os.Environment
+import android.provider.DocumentsContract
+import android.provider.MediaStore
+import androidx.core.provider.DocumentsContractCompat
+
+import java.io.File
+import java.io.FileInputStream
+import java.io.FileOutputStream
+import java.io.IOException
+
+@Suppress("unused")
+object RealPathUtil {
+    /**
+     * Method for return file path of Gallery image
+     * @return path of the selected image file from gallery
+     */
+    private var filePathUri: Uri? = null
+
+    fun getPath(context: Context, uri: Uri): String? {
+        //check here to KITKAT or new version
+        @SuppressLint("ObsoleteSdkInt")
+        val isKitKat = Build.VERSION.SDK_INT >= Build.VERSION_CODES.KITKAT
+        filePathUri = uri
+        // DocumentProvider
+        if (isKitKat && DocumentsContract.isDocumentUri(context, uri)) { // ExternalStorageProvider
+            if (isExternalStorageDocument(uri)) {
+                val docId = DocumentsContract.getDocumentId(uri)
+                val split = docId.split(":")
+                val type = split[0]
+                if ("primary".equals(type, ignoreCase = true)) {
+                    return Environment.getExternalStorageDirectory().toString() + "/" + split[1]
+                }
+            } else if (isDownloadsDocument(uri)) {
+                val id = DocumentsContract.getDocumentId(uri)
+                val contentUri = ContentUris.withAppendedId(
+                    Uri.parse("content://downloads/public_downloads"),
+                    java.lang.Long.valueOf(id)
+                )
+                //return getDataColumn(context, uri, null, null);
+                return getDataColumn(context, contentUri, null, null)
+            } else if (isMediaDocument(uri)) {
+                val docId = DocumentsContract.getDocumentId(uri)
+                val split = docId.split(":").toTypedArray()
+                val type = split[0]
+                var contentUri: Uri? = null
+                when (type) {
+                    "image" -> {
+                        contentUri = MediaStore.Images.Media.EXTERNAL_CONTENT_URI
+                    }
+
+                    "video" -> {
+                        contentUri = MediaStore.Video.Media.EXTERNAL_CONTENT_URI
+                    }
+
+                    "audio" -> {
+                        contentUri = MediaStore.Audio.Media.EXTERNAL_CONTENT_URI
+                    }
+                }
+                val selection = "_id=?"
+                val selectionArgs = arrayOf(split[1])
+                return getDataColumn(context, contentUri, selection, selectionArgs)
+            }
+        } else if (DocumentsContractCompat.isTreeUri(uri)) {
+            if (isExternalStorageDocument(uri)) {
+                val docId = DocumentsContract.getTreeDocumentId(uri)
+                val split = docId.split(":")
+                val type = split[0]
+                if ("primary".equals(type, ignoreCase = true)) {
+                    return Environment.getExternalStorageDirectory().toString() + "/" + split[1]
+                }
+            }
+        } else if ("content".equals(uri.scheme, ignoreCase = true)) { // Return the remote address
+            return if (isGooglePhotosUri(uri)) uri.lastPathSegment
+            else getDataColumn(context, uri, null, null)
+        } else if ("file".equals(uri.scheme, ignoreCase = true)) {
+            return uri.path
+        }
+        return uri.path
+    }
+
+    fun getTreePath(uri: Uri): String? {
+        if (!DocumentsContractCompat.isTreeUri(uri) || !isExternalStorageDocument(uri)) {
+            return null
+        }
+        val docId = DocumentsContract.getTreeDocumentId(uri)
+        val split = docId.split(":")
+        if (split.size < 2) {
+            return null
+        }
+        val type = split[0]
+        if ("primary".equals(type, ignoreCase = true)) {
+            return Environment.getExternalStorageDirectory().toString() + "/" + split[1]
+        }
+        return null
+    }
+
+    /**
+     * Get the value of the data column for this Uri. This is useful for
+     * MediaStore Uris, and other file-based ContentProviders.
+     *
+     * @param context The context.
+     * @param uri The Uri to query.
+     * @param selection (Optional) Filter used in the query.
+     * @param selectionArgs (Optional) Selection arguments used in the query.
+     * @return The value of the _data column, which is typically a file path.
+     */
+    private fun getDataColumn(
+        context: Context, uri: Uri?, selection: String?,
+        selectionArgs: Array<String>?
+    ): String? {
+        var cursor: Cursor? = null
+        val column = "_data"
+        val projection = arrayOf(
+            column
+        )
+        try {
+            cursor =
+                context.contentResolver.query(uri!!, projection, selection, selectionArgs, null)
+            if (cursor != null && cursor.moveToFirst()) {
+                val index = cursor.getColumnIndexOrThrow(column)
+                return cursor.getString(index)
+            }
+        } catch (e: IllegalArgumentException) {
+            e.printOnDebug()
+            val file = File(context.cacheDir, "tmp")
+            val filePath = file.absolutePath
+            try {
+                return context.contentResolver.openFileDescriptor(filePathUri!!, "r")?.use {
+                    val fd = it.fileDescriptor
+                    FileInputStream(fd).use { fis ->
+                        FileOutputStream(filePath).use { fos ->
+                            fis.copyTo(fos)
+                        }
+                    }
+                    File(filePath).absolutePath
+                }
+            } catch (e: IOException) {
+                e.printStackTrace()
+            }
+        } finally {
+            cursor?.close()
+        }
+        return null
+    }
+
+    /**
+     * @param uri The Uri to check.
+     * @return Whether the Uri authority is ExternalStorageProvider.
+     */
+    private fun isExternalStorageDocument(uri: Uri): Boolean {
+        return "com.android.externalstorage.documents" == uri.authority
+    }
+
+    /**
+     * @param uri The Uri to check.
+     * @return Whether the Uri authority is DownloadsProvider.
+     */
+    private fun isDownloadsDocument(uri: Uri): Boolean {
+        return "com.android.providers.downloads.documents" == uri.authority
+    }
+
+    /**
+     * @param uri The Uri to check.
+     * @return Whether the Uri authority is MediaProvider.
+     */
+    private fun isMediaDocument(uri: Uri): Boolean {
+        return "com.android.providers.media.documents" == uri.authority
+    }
+
+    /**
+     * @param uri The Uri to check.
+     * @return Whether the Uri authority is Google Photos.
+     */
+    private fun isGooglePhotosUri(uri: Uri): Boolean {
+        return "com.google.android.apps.photos.content" == uri.authority
+    }
+}

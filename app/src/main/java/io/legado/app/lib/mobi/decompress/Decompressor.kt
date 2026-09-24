@@ -1,1 +1,7 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmRlY29tcHJlc3MKCmludGVyZmFjZSBEZWNvbXByZXNzb3IgewoKICAgIGZ1biBkZWNvbXByZXNzKGRhdGE6IEJ5dGVBcnJheSk6IEJ5dGVBcnJheQoKfQo=
+package io.legado.app.lib.mobi.decompress
+
+interface Decompressor {
+
+    fun decompress(data: ByteArray): ByteArray
+
+}

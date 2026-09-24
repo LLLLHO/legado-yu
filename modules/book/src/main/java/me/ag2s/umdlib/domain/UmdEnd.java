@@ -1,1 +1,20 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi5kb21haW47CgppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsKCmltcG9ydCBtZS5hZzJzLnVtZGxpYi50b29sLldyYXBPdXRwdXRTdHJlYW07CgovKioKICogRW5kIHBhcnQgb2YgVU1EIGJvb2ssIG5vdGhpbmcgdG8gYmUgc3BlY2lhbAogKgogKiBAYXV0aG9yIFJheSBMaWFuZyAobGlhbmdndWFuaHVpQHFxLmNvbSkKICogMjAwOS0xMi0yMAogKi8KcHVibGljIGNsYXNzIFVtZEVuZCB7CgogICAgcHVibGljIHZvaWQgYnVpbGRFbmQoV3JhcE91dHB1dFN0cmVhbSB3b3MpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgd29zLndyaXRlQnl0ZXMoJyMnLCAweDBDLCAwLCAweDAxLCAweDA5KTsKICAgICAgICB3b3Mud3JpdGVJbnQod29zLmdldFdyaXR0ZW4oKSArIDQpOwogICAgfQoKfQo=
+package me.ag2s.umdlib.domain;
+
+import java.io.IOException;
+
+import me.ag2s.umdlib.tool.WrapOutputStream;
+
+/**
+ * End part of UMD book, nothing to be special
+ *
+ * @author Ray Liang (liangguanhui@qq.com)
+ * 2009-12-20
+ */
+public class UmdEnd {
+
+    public void buildEnd(WrapOutputStream wos) throws IOException {
+        wos.writeBytes('#', 0x0C, 0, 0x01, 0x09);
+        wos.writeInt(wos.getWritten() + 4);
+    }
+
+}

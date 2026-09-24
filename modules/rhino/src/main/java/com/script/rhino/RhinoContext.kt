@@ -1,1 +1,31 @@
-cGFja2FnZSBjb20uc2NyaXB0LnJoaW5vCgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmVuc3VyZUFjdGl2ZQppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5Db250ZXh0CmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0LkNvbnRleHRGYWN0b3J5CmltcG9ydCBrb3RsaW4uY29yb3V0aW5lcy5Db3JvdXRpbmVDb250ZXh0CgpjbGFzcyBSaGlub0NvbnRleHQoZmFjdG9yeTogQ29udGV4dEZhY3RvcnkpIDogQ29udGV4dChmYWN0b3J5KSB7CgogICAgdmFyIGNvcm91dGluZUNvbnRleHQ6IENvcm91dGluZUNvbnRleHQ/ID0gbnVsbAogICAgdmFyIGFsbG93U2NyaXB0UnVuID0gZmFsc2UKICAgIHZhciByZWN1cnNpdmVDb3VudCA9IDAKCiAgICBAVGhyb3dzKFJoaW5vSW50ZXJydXB0RXJyb3I6OmNsYXNzKQogICAgZnVuIGVuc3VyZUFjdGl2ZSgpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBjb3JvdXRpbmVDb250ZXh0Py5lbnN1cmVBY3RpdmUoKQogICAgICAgIH0gY2F0Y2ggKGU6IENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgewogICAgICAgICAgICB0aHJvdyBSaGlub0ludGVycnVwdEVycm9yKGUpCiAgICAgICAgfQogICAgfQoKICAgIEBUaHJvd3MoUmhpbm9SZWN1cnNpb25FcnJvcjo6Y2xhc3MpCiAgICBmdW4gY2hlY2tSZWN1cnNpdmUoKSB7CiAgICAgICAgaWYgKHJlY3Vyc2l2ZUNvdW50ID49IDEwKSB7CiAgICAgICAgICAgIHRocm93IFJoaW5vUmVjdXJzaW9uRXJyb3IoKQogICAgICAgIH0KICAgIH0KCn0K
+package com.script.rhino
+
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.ensureActive
+import org.mozilla.javascript.Context
+import org.mozilla.javascript.ContextFactory
+import kotlin.coroutines.CoroutineContext
+
+class RhinoContext(factory: ContextFactory) : Context(factory) {
+
+    var coroutineContext: CoroutineContext? = null
+    var allowScriptRun = false
+    var recursiveCount = 0
+
+    @Throws(RhinoInterruptError::class)
+    fun ensureActive() {
+        try {
+            coroutineContext?.ensureActive()
+        } catch (e: CancellationException) {
+            throw RhinoInterruptError(e)
+        }
+    }
+
+    @Throws(RhinoRecursionError::class)
+    fun checkRecursive() {
+        if (recursiveCount >= 10) {
+            throw RhinoRecursionError()
+        }
+    }
+
+}

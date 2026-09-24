@@ -1,1 +1,7 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLnV0aWxzCgppbnRlcm5hbCBpbmZpeCBmdW4gQnl0ZS5hbmQobWFzazogSW50KTogSW50ID0gdG9JbnQoKSBhbmQgbWFzawoKaW50ZXJuYWwgaW5maXggZnVuIFNob3J0LmFuZChtYXNrOiBJbnQpOiBJbnQgPSB0b0ludCgpIGFuZCBtYXNrCgppbnRlcm5hbCBpbmZpeCBmdW4gSW50LmFuZChtYXNrOiBMb25nKTogTG9uZyA9IHRvTG9uZygpIGFuZCBtYXNrCg==
+package io.legado.app.lib.mobi.utils
+
+internal infix fun Byte.and(mask: Int): Int = toInt() and mask
+
+internal infix fun Short.and(mask: Int): Int = toInt() and mask
+
+internal infix fun Int.and(mask: Long): Long = toLong() and mask

@@ -1,1 +1,185 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suYm9va21hcmsKCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LkxheW91dEluZmxhdGVyCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVyU2hhcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkxvY2FsVGV4dFN0eWxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZFRleHRGaWVsZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0bGluZWRUZXh0RmllbGREZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Db21wb3NlVmlldwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5WaWV3Q29tcG9zaXRpb25TdHJhdGVneQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2ttYXJrCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkFwcERpYWxvZ0ZyYW1lCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkFwcERpYWxvZ1N0eWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkNvbXBvc2VEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBEaWFsb2dTaXplCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkxlZ2Fkb0NvbXBvc2VUaGVtZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5MZWdhZG9NaXVpeEFjdGlvbkJ1dHRvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5yZW1lbWJlckFwcERpYWxvZ1N0eWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnRvTWl1aXhQYWxldHRlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMuSU8KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAoKY2xhc3MgQm9va21hcmtEaWFsb2coKSA6IENvbXBvc2VEaWFsb2dGcmFnbWVudCgpIHsKCiAgICBjb25zdHJ1Y3Rvcihib29rbWFyazogQm9va21hcmssIGVkaXRQb3M6IEludCA9IC0xKSA6IHRoaXMoKSB7CiAgICAgICAgYXJndW1lbnRzID0gQnVuZGxlKCkuYXBwbHkgewogICAgICAgICAgICBwdXRJbnQoImVkaXRQb3MiLCBlZGl0UG9zKQogICAgICAgICAgICBwdXRQYXJjZWxhYmxlKCJib29rbWFyayIsIGJvb2ttYXJrKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSB2YWwgZGlhbG9nU2l6ZTogQXBwRGlhbG9nU2l6ZSA9IEFwcERpYWxvZ1NpemUuRm9ybQoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZVZpZXcoCiAgICAgICAgaW5mbGF0ZXI6IExheW91dEluZmxhdGVyLAogICAgICAgIGNvbnRhaW5lcjogVmlld0dyb3VwPywKICAgICAgICBzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8KICAgICk6IFZpZXcgewogICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgIHZhbCBib29rbWFyayA9IGFyZ3VtZW50cz8uZ2V0UGFyY2VsYWJsZTxCb29rbWFyaz4oImJvb2ttYXJrIikKICAgICAgICBpZiAoYm9va21hcmsgPT0gbnVsbCkgewogICAgICAgICAgICBkaXNtaXNzKCkKICAgICAgICAgICAgcmV0dXJuIFZpZXcocmVxdWlyZUNvbnRleHQoKSkKICAgICAgICB9CiAgICAgICAgdmFsIGVkaXRQb3MgPSBhcmd1bWVudHM/LmdldEludCgiZWRpdFBvcyIsIC0xKSA/OiAtMQogICAgICAgIHJldHVybiBDb21wb3NlVmlldyhyZXF1aXJlQ29udGV4dCgpKS5hcHBseSB7CiAgICAgICAgICAgIHNldFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5KFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5LkRpc3Bvc2VPblZpZXdUcmVlTGlmZWN5Y2xlRGVzdHJveWVkKQogICAgICAgICAgICBzZXRDb250ZW50IHsKICAgICAgICAgICAgICAgIExlZ2Fkb0NvbXBvc2VUaGVtZSB7CiAgICAgICAgICAgICAgICAgICAgQm9va21hcmtDb250ZW50KAogICAgICAgICAgICAgICAgICAgICAgICBjaGFwdGVyTmFtZSA9IGJvb2ttYXJrLmNoYXB0ZXJOYW1lLAogICAgICAgICAgICAgICAgICAgICAgICBpbml0aWFsQm9va1RleHQgPSBib29rbWFyay5ib29rVGV4dCwKICAgICAgICAgICAgICAgICAgICAgICAgaW5pdGlhbENvbnRlbnQgPSBib29rbWFyay5jb250ZW50LAogICAgICAgICAgICAgICAgICAgICAgICBzaG93RGVsZXRlID0gZWRpdFBvcyA+PSAwLAogICAgICAgICAgICAgICAgICAgICAgICBvblNhdmUgPSB7IGJvb2tUZXh0LCBjb250ZW50IC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBib29rbWFyay5ib29rVGV4dCA9IGJvb2tUZXh0CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBib29rbWFyay5jb250ZW50ID0gY29udGVudAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB3aXRoQ29udGV4dChJTykgeyBhcHBEYi5ib29rbWFya0Rhby5pbnNlcnQoYm9va21hcmspIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkaXNtaXNzKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICAgICAgb25EZWxldGUgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHdpdGhDb250ZXh0KElPKSB7IGFwcERiLmJvb2ttYXJrRGFvLmRlbGV0ZShib29rbWFyaykgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRpc21pc3MoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICBvbkNhbmNlbCA9IHsgZGlzbWlzcygpIH0KICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIEJvb2ttYXJrQ29udGVudCgKICAgIGNoYXB0ZXJOYW1lOiBTdHJpbmcsCiAgICBpbml0aWFsQm9va1RleHQ6IFN0cmluZywKICAgIGluaXRpYWxDb250ZW50OiBTdHJpbmcsCiAgICBzaG93RGVsZXRlOiBCb29sZWFuLAogICAgb25TYXZlOiAoU3RyaW5nLCBTdHJpbmcpIC0+IFVuaXQsCiAgICBvbkRlbGV0ZTogKCkgLT4gVW5pdCwKICAgIG9uQ2FuY2VsOiAoKSAtPiBVbml0CikgewogICAgdmFsIHN0eWxlID0gcmVtZW1iZXJBcHBEaWFsb2dTdHlsZSgpCiAgICB2YWwgcGFsZXR0ZSA9IHN0eWxlLnRvTWl1aXhQYWxldHRlKCkKICAgIHZhciBib29rVGV4dCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGluaXRpYWxCb29rVGV4dCkgfQogICAgdmFyIGNvbnRlbnQgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZihpbml0aWFsQ29udGVudCkgfQogICAgQXBwRGlhbG9nRnJhbWUoCiAgICAgICAgdGl0bGUgPSBjaGFwdGVyTmFtZS5pZkJsYW5rIHsgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYm9va21hcmspIH0sCiAgICAgICAgY29udGVudCA9IHsKICAgICAgICAgICAgQ29sdW1uKG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIHsKICAgICAgICAgICAgICAgIEJvb2ttYXJrRmllbGQoCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5ib29rbWFyayksCiAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBib29rVGV4dCwKICAgICAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyBib29rVGV4dCA9IGl0IH0sCiAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBzdHlsZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDEwLmRwKSkKICAgICAgICAgICAgICAgIEJvb2ttYXJrRmllbGQoCiAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jb250ZW50KSwKICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IGNvbnRlbnQsCiAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgY29udGVudCA9IGl0IH0sCiAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBzdHlsZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICBhY3Rpb25zID0gewogICAgICAgICAgICBpZiAoc2hvd0RlbGV0ZSkgewogICAgICAgICAgICAgICAgTGVnYWRvTWl1aXhBY3Rpb25CdXR0b24oCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmRlbGV0ZSksCiAgICAgICAgICAgICAgICAgICAgcGFsZXR0ZSA9IHBhbGV0dGUsCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IG9uRGVsZXRlLAogICAgICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IHN0eWxlLmFjdGlvblJhZGl1cwogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIExlZ2Fkb01pdWl4QWN0aW9uQnV0dG9uKAogICAgICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNhbmNlbCksCiAgICAgICAgICAgICAgICBwYWxldHRlID0gcGFsZXR0ZSwKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSBvbkNhbmNlbCwKICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IHN0eWxlLmFjdGlvblJhZGl1cwogICAgICAgICAgICApCiAgICAgICAgICAgIExlZ2Fkb01pdWl4QWN0aW9uQnV0dG9uKAogICAgICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm9rKSwKICAgICAgICAgICAgICAgIHBhbGV0dGUgPSBwYWxldHRlLAogICAgICAgICAgICAgICAgb25DbGljayA9IHsgb25TYXZlKGJvb2tUZXh0LCBjb250ZW50KSB9LAogICAgICAgICAgICAgICAgcHJpbWFyeSA9IHRydWUsCiAgICAgICAgICAgICAgICBjb3JuZXJSYWRpdXMgPSBzdHlsZS5hY3Rpb25SYWRpdXMKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICkKfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gQm9va21hcmtGaWVsZCgKICAgIGxhYmVsOiBTdHJpbmcsCiAgICB2YWx1ZTogU3RyaW5nLAogICAgb25WYWx1ZUNoYW5nZTogKFN0cmluZykgLT4gVW5pdCwKICAgIHN0eWxlOiBBcHBEaWFsb2dTdHlsZQopIHsKICAgIE91dGxpbmVkVGV4dEZpZWxkKAogICAgICAgIHZhbHVlID0gdmFsdWUsCiAgICAgICAgb25WYWx1ZUNoYW5nZSA9IG9uVmFsdWVDaGFuZ2UsCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICBsYWJlbCA9IHsgVGV4dChsYWJlbCkgfSwKICAgICAgICBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZShzdHlsZS5hY3Rpb25SYWRpdXMpLAogICAgICAgIGNvbG9ycyA9IE91dGxpbmVkVGV4dEZpZWxkRGVmYXVsdHMuY29sb3JzKAogICAgICAgICAgICBmb2N1c2VkVGV4dENvbG9yID0gc3R5bGUucHJpbWFyeVRleHQsCiAgICAgICAgICAgIHVuZm9jdXNlZFRleHRDb2xvciA9IHN0eWxlLnByaW1hcnlUZXh0LAogICAgICAgICAgICBmb2N1c2VkQ29udGFpbmVyQ29sb3IgPSBzdHlsZS5maWVsZFN1cmZhY2UsCiAgICAgICAgICAgIHVuZm9jdXNlZENvbnRhaW5lckNvbG9yID0gc3R5bGUuZmllbGRTdXJmYWNlLAogICAgICAgICAgICBjdXJzb3JDb2xvciA9IHN0eWxlLmFjY2VudCwKICAgICAgICAgICAgZm9jdXNlZEJvcmRlckNvbG9yID0gQ29sb3IuVHJhbnNwYXJlbnQsCiAgICAgICAgICAgIHVuZm9jdXNlZEJvcmRlckNvbG9yID0gQ29sb3IuVHJhbnNwYXJlbnQsCiAgICAgICAgICAgIGZvY3VzZWRMYWJlbENvbG9yID0gc3R5bGUuYWNjZW50LAogICAgICAgICAgICB1bmZvY3VzZWRMYWJlbENvbG9yID0gc3R5bGUuc2Vjb25kYXJ5VGV4dAogICAgICAgICksCiAgICAgICAgdGV4dFN0eWxlID0gTG9jYWxUZXh0U3R5bGUuY3VycmVudC5jb3B5KAogICAgICAgICAgICBjb2xvciA9IHN0eWxlLnByaW1hcnlUZXh0LAogICAgICAgICAgICBmb250RmFtaWx5ID0gc3R5bGUuYm9keUZvbnRGYW1pbHkKICAgICAgICApCiAgICApCn0K
+package io.legado.app.ui.book.bookmark
+
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.LocalTextStyle
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Bookmark
+import io.legado.app.ui.widget.compose.AppDialogFrame
+import io.legado.app.ui.widget.compose.AppDialogStyle
+import io.legado.app.ui.widget.compose.ComposeDialogFragment
+import io.legado.app.ui.widget.compose.AppDialogSize
+import io.legado.app.ui.widget.compose.LegadoComposeTheme
+import io.legado.app.ui.widget.compose.LegadoMiuixActionButton
+import io.legado.app.ui.widget.compose.rememberAppDialogStyle
+import io.legado.app.ui.widget.compose.toMiuixPalette
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+class BookmarkDialog() : ComposeDialogFragment() {
+
+    constructor(bookmark: Bookmark, editPos: Int = -1) : this() {
+        arguments = Bundle().apply {
+            putInt("editPos", editPos)
+            putParcelable("bookmark", bookmark)
+        }
+    }
+
+    override val dialogSize: AppDialogSize = AppDialogSize.Form
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View {
+        @Suppress("DEPRECATION")
+        val bookmark = arguments?.getParcelable<Bookmark>("bookmark")
+        if (bookmark == null) {
+            dismiss()
+            return View(requireContext())
+        }
+        val editPos = arguments?.getInt("editPos", -1) ?: -1
+        return ComposeView(requireContext()).apply {
+            setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+            setContent {
+                LegadoComposeTheme {
+                    BookmarkContent(
+                        chapterName = bookmark.chapterName,
+                        initialBookText = bookmark.bookText,
+                        initialContent = bookmark.content,
+                        showDelete = editPos >= 0,
+                        onSave = { bookText, content ->
+                            bookmark.bookText = bookText
+                            bookmark.content = content
+                            lifecycleScope.launch {
+                                withContext(IO) { appDb.bookmarkDao.insert(bookmark) }
+                                dismiss()
+                            }
+                        },
+                        onDelete = {
+                            lifecycleScope.launch {
+                                withContext(IO) { appDb.bookmarkDao.delete(bookmark) }
+                                dismiss()
+                            }
+                        },
+                        onCancel = { dismiss() }
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun BookmarkContent(
+    chapterName: String,
+    initialBookText: String,
+    initialContent: String,
+    showDelete: Boolean,
+    onSave: (String, String) -> Unit,
+    onDelete: () -> Unit,
+    onCancel: () -> Unit
+) {
+    val style = rememberAppDialogStyle()
+    val palette = style.toMiuixPalette()
+    var bookText by remember { mutableStateOf(initialBookText) }
+    var content by remember { mutableStateOf(initialContent) }
+    AppDialogFrame(
+        title = chapterName.ifBlank { stringResource(R.string.bookmark) },
+        content = {
+            Column(modifier = Modifier.fillMaxWidth()) {
+                BookmarkField(
+                    label = stringResource(R.string.bookmark),
+                    value = bookText,
+                    onValueChange = { bookText = it },
+                    style = style
+                )
+                Spacer(modifier = Modifier.height(10.dp))
+                BookmarkField(
+                    label = stringResource(R.string.content),
+                    value = content,
+                    onValueChange = { content = it },
+                    style = style
+                )
+            }
+        },
+        actions = {
+            if (showDelete) {
+                LegadoMiuixActionButton(
+                    text = stringResource(R.string.delete),
+                    palette = palette,
+                    onClick = onDelete,
+                    cornerRadius = style.actionRadius
+                )
+            }
+            LegadoMiuixActionButton(
+                text = stringResource(R.string.cancel),
+                palette = palette,
+                onClick = onCancel,
+                cornerRadius = style.actionRadius
+            )
+            LegadoMiuixActionButton(
+                text = stringResource(R.string.ok),
+                palette = palette,
+                onClick = { onSave(bookText, content) },
+                primary = true,
+                cornerRadius = style.actionRadius
+            )
+        }
+    )
+}
+
+@Composable
+private fun BookmarkField(
+    label: String,
+    value: String,
+    onValueChange: (String) -> Unit,
+    style: AppDialogStyle
+) {
+    OutlinedTextField(
+        value = value,
+        onValueChange = onValueChange,
+        modifier = Modifier.fillMaxWidth(),
+        label = { Text(label) },
+        shape = RoundedCornerShape(style.actionRadius),
+        colors = OutlinedTextFieldDefaults.colors(
+            focusedTextColor = style.primaryText,
+            unfocusedTextColor = style.primaryText,
+            focusedContainerColor = style.fieldSurface,
+            unfocusedContainerColor = style.fieldSurface,
+            cursorColor = style.accent,
+            focusedBorderColor = Color.Transparent,
+            unfocusedBorderColor = Color.Transparent,
+            focusedLabelColor = style.accent,
+            unfocusedLabelColor = style.secondaryText
+        ),
+        textStyle = LocalTextStyle.current.copy(
+            color = style.primaryText,
+            fontFamily = style.bodyFontFamily
+        )
+    )
+}

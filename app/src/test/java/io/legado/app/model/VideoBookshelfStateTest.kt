@@ -1,1 +1,36 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5Cb29rVHlwZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5Tb3VyY2VUeXBlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgVmlkZW9Cb29rc2hlbGZTdGF0ZVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gbWlzc2luZ1NlYXJjaEJvb2tJc05ldmVyVHJlYXRlZEFzU2hlbHZlZCgpIHsKICAgICAgICBhc3NlcnRGYWxzZShyZXNvbHZlVmlkZW9Cb29rc2hlbGZTdGF0ZShTb3VyY2VUeXBlLmJvb2ssIG51bGwsIGZhbGxiYWNrID0gdHJ1ZSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biB0ZW1wb3JhcnlQcmVsb2FkSXNOb3RUcmVhdGVkQXNTaGVsdmVkKCkgewogICAgICAgIHZhbCB0ZW1wb3JhcnkgPSBCb29rKHR5cGUgPSBCb29rVHlwZS52aWRlbyBvciBCb29rVHlwZS5ub3RTaGVsZikKCiAgICAgICAgYXNzZXJ0RmFsc2UocmVzb2x2ZVZpZGVvQm9va3NoZWxmU3RhdGUoU291cmNlVHlwZS5ib29rLCB0ZW1wb3JhcnksIGZhbGxiYWNrID0gdHJ1ZSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBzdG9yZWRGb3JtYWxCb29rSXNUcmVhdGVkQXNTaGVsdmVkKCkgewogICAgICAgIHZhbCBzaGVsdmVkID0gQm9vayh0eXBlID0gQm9va1R5cGUudmlkZW8pCgogICAgICAgIGFzc2VydFRydWUocmVzb2x2ZVZpZGVvQm9va3NoZWxmU3RhdGUoU291cmNlVHlwZS5ib29rLCBzaGVsdmVkLCBmYWxsYmFjayA9IGZhbHNlKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIG5vbkJvb2tTb3VyY2VzS2VlcFRoZWlyUmVxdWVzdGVkU3RhdGUoKSB7CiAgICAgICAgYXNzZXJ0VHJ1ZShyZXNvbHZlVmlkZW9Cb29rc2hlbGZTdGF0ZShTb3VyY2VUeXBlLnJzcywgbnVsbCwgZmFsbGJhY2sgPSB0cnVlKSkKICAgICAgICBhc3NlcnRGYWxzZShyZXNvbHZlVmlkZW9Cb29rc2hlbGZTdGF0ZShTb3VyY2VUeXBlLnJzcywgbnVsbCwgZmFsbGJhY2sgPSBmYWxzZSkpCiAgICB9Cn0K
+package io.legado.app.model
+
+import io.legado.app.constant.BookType
+import io.legado.app.constant.SourceType
+import io.legado.app.data.entities.Book
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class VideoBookshelfStateTest {
+
+    @Test
+    fun missingSearchBookIsNeverTreatedAsShelved() {
+        assertFalse(resolveVideoBookshelfState(SourceType.book, null, fallback = true))
+    }
+
+    @Test
+    fun temporaryPreloadIsNotTreatedAsShelved() {
+        val temporary = Book(type = BookType.video or BookType.notShelf)
+
+        assertFalse(resolveVideoBookshelfState(SourceType.book, temporary, fallback = true))
+    }
+
+    @Test
+    fun storedFormalBookIsTreatedAsShelved() {
+        val shelved = Book(type = BookType.video)
+
+        assertTrue(resolveVideoBookshelfState(SourceType.book, shelved, fallback = false))
+    }
+
+    @Test
+    fun nonBookSourcesKeepTheirRequestedState() {
+        assertTrue(resolveVideoBookshelfState(SourceType.rss, null, fallback = true))
+        assertFalse(resolveVideoBookshelfState(SourceType.rss, null, fallback = false))
+    }
+}

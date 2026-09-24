@@ -1,1 +1,15 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgovKiogQ29sZCBwYWdpbmF0aW9uIGluY2x1ZGVzIGZvbnRzIGFuZCBjb21wbGV0ZSBjaGFwdGVyIGxheW91dDsgd2FybSBjYXB0dXJlIGRvZXMgbm90LiAqLwppbnRlcm5hbCBvYmplY3QgRXB1YlJlbmRlclRpbWVvdXRQb2xpY3kgewogICAgY29uc3QgdmFsIERJUkVDVF9TVEFSVFVQX01TID0gNDVfMDAwTAogICAgY29uc3QgdmFsIFRFTVBMQVRFX1NUQVJUVVBfTVMgPSAxODBfMDAwTAogICAgY29uc3QgdmFsIFdBUk1fRlJBTUVfTVMgPSA2XzAwMEwKICAgIGNvbnN0IHZhbCBTQ1JJUFRfUkVTUE9OU0VfTVMgPSA4XzAwMEwKCiAgICBmdW4gc3RhcnR1cCh0ZW1wbGF0ZTogQm9vbGVhbik6IExvbmcgPQogICAgICAgIGlmICh0ZW1wbGF0ZSkgVEVNUExBVEVfU1RBUlRVUF9NUyBlbHNlIERJUkVDVF9TVEFSVFVQX01TCgogICAgZnVuIGZyYW1lKHRlbXBsYXRlOiBCb29sZWFuLCByZXVzYWJsZTogQm9vbGVhbik6IExvbmcgPQogICAgICAgIGlmIChyZXVzYWJsZSkgV0FSTV9GUkFNRV9NUyBlbHNlIHN0YXJ0dXAodGVtcGxhdGUpCn0K
+package io.legado.app.ui.book.read.epub
+
+/** Cold pagination includes fonts and complete chapter layout; warm capture does not. */
+internal object EpubRenderTimeoutPolicy {
+    const val DIRECT_STARTUP_MS = 45_000L
+    const val TEMPLATE_STARTUP_MS = 180_000L
+    const val WARM_FRAME_MS = 6_000L
+    const val SCRIPT_RESPONSE_MS = 8_000L
+
+    fun startup(template: Boolean): Long =
+        if (template) TEMPLATE_STARTUP_MS else DIRECT_STARTUP_MS
+
+    fun frame(template: Boolean, reusable: Boolean): Long =
+        if (reusable) WARM_FRAME_MS else startup(template)
+}

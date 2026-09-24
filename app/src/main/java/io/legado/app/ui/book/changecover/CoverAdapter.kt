@@ -1,1 +1,57 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suY2hhbmdlY292ZXIKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5EaWZmVXRpbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLmFkYXB0ZXIuRGlmZlJlY3ljbGVyQWRhcHRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLmFkYXB0ZXIuSXRlbVZpZXdIb2xkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5TZWFyY2hCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkl0ZW1Db3ZlckJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmltYWdlLkNvdmVySW1hZ2VWaWV3CgoKY2xhc3MgQ292ZXJBZGFwdGVyKGNvbnRleHQ6IENvbnRleHQsIHZhbCBjYWxsQmFjazogQ2FsbEJhY2spIDoKICAgIERpZmZSZWN5Y2xlckFkYXB0ZXI8U2VhcmNoQm9vaywgSXRlbUNvdmVyQmluZGluZz4oY29udGV4dCkgewoKICAgIG92ZXJyaWRlIHZhbCBkaWZmSXRlbUNhbGxiYWNrOiBEaWZmVXRpbC5JdGVtQ2FsbGJhY2s8U2VhcmNoQm9vaz4KICAgICAgICBnZXQoKSA9IG9iamVjdCA6IERpZmZVdGlsLkl0ZW1DYWxsYmFjazxTZWFyY2hCb29rPigpIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGFyZUl0ZW1zVGhlU2FtZShvbGRJdGVtOiBTZWFyY2hCb29rLCBuZXdJdGVtOiBTZWFyY2hCb29rKTogQm9vbGVhbiB7CiAgICAgICAgICAgICAgICByZXR1cm4gb2xkSXRlbS5ib29rVXJsID09IG5ld0l0ZW0uYm9va1VybAogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gYXJlQ29udGVudHNUaGVTYW1lKG9sZEl0ZW06IFNlYXJjaEJvb2ssIG5ld0l0ZW06IFNlYXJjaEJvb2spOiBCb29sZWFuIHsKICAgICAgICAgICAgICAgIHJldHVybiBvbGRJdGVtLm9yaWdpbk5hbWUgPT0gbmV3SXRlbS5vcmlnaW5OYW1lCiAgICAgICAgICAgICAgICAgICAgICAgICYmIG9sZEl0ZW0uY292ZXJVcmwgPT0gbmV3SXRlbS5jb3ZlclVybAogICAgICAgICAgICB9CgogICAgICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0Vmlld0JpbmRpbmcocGFyZW50OiBWaWV3R3JvdXApOiBJdGVtQ292ZXJCaW5kaW5nIHsKICAgICAgICByZXR1cm4gSXRlbUNvdmVyQmluZGluZy5pbmZsYXRlKGluZmxhdGVyLCBwYXJlbnQsIGZhbHNlKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBjb252ZXJ0KAogICAgICAgIGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsCiAgICAgICAgYmluZGluZzogSXRlbUNvdmVyQmluZGluZywKICAgICAgICBpdGVtOiBTZWFyY2hCb29rLAogICAgICAgIHBheWxvYWRzOiBNdXRhYmxlTGlzdDxBbnk+CiAgICApID0gYmluZGluZy5ydW4gewogICAgICAgIGl2Q292ZXIuc2V0Q292ZXJTdHlsZShDb3ZlckltYWdlVmlldy5Db3ZlclN0eWxlLkdSSUQpCiAgICAgICAgaXZDb3Zlci5sb2FkKGl0ZW0sIGZhbHNlKQogICAgICAgIHR2U291cmNlLnRleHQgPSBpdGVtLm9yaWdpbk5hbWUKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcmVnaXN0ZXJMaXN0ZW5lcihob2xkZXI6IEl0ZW1WaWV3SG9sZGVyLCBiaW5kaW5nOiBJdGVtQ292ZXJCaW5kaW5nKSB7CiAgICAgICAgaG9sZGVyLml0ZW1WaWV3LmFwcGx5IHsKICAgICAgICAgICAgc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgICAgIGdldEl0ZW0oaG9sZGVyLmxheW91dFBvc2l0aW9uKT8ubGV0IHsKICAgICAgICAgICAgICAgICAgICBjYWxsQmFjay5jaGFuZ2VUbyhpdC5jb3ZlclVybCA/OiAiIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBpbnRlcmZhY2UgQ2FsbEJhY2sgewogICAgICAgIGZ1biBjaGFuZ2VUbyhjb3ZlclVybDogU3RyaW5nKQogICAgfQp9Cg==
+package io.legado.app.ui.book.changecover
+
+import android.content.Context
+import android.view.ViewGroup
+import androidx.recyclerview.widget.DiffUtil
+import io.legado.app.base.adapter.DiffRecyclerAdapter
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.data.entities.SearchBook
+import io.legado.app.databinding.ItemCoverBinding
+import io.legado.app.ui.widget.image.CoverImageView
+
+
+class CoverAdapter(context: Context, val callBack: CallBack) :
+    DiffRecyclerAdapter<SearchBook, ItemCoverBinding>(context) {
+
+    override val diffItemCallback: DiffUtil.ItemCallback<SearchBook>
+        get() = object : DiffUtil.ItemCallback<SearchBook>() {
+            override fun areItemsTheSame(oldItem: SearchBook, newItem: SearchBook): Boolean {
+                return oldItem.bookUrl == newItem.bookUrl
+            }
+
+            override fun areContentsTheSame(oldItem: SearchBook, newItem: SearchBook): Boolean {
+                return oldItem.originName == newItem.originName
+                        && oldItem.coverUrl == newItem.coverUrl
+            }
+
+        }
+
+    override fun getViewBinding(parent: ViewGroup): ItemCoverBinding {
+        return ItemCoverBinding.inflate(inflater, parent, false)
+    }
+
+    override fun convert(
+        holder: ItemViewHolder,
+        binding: ItemCoverBinding,
+        item: SearchBook,
+        payloads: MutableList<Any>
+    ) = binding.run {
+        ivCover.setCoverStyle(CoverImageView.CoverStyle.GRID)
+        ivCover.load(item, false)
+        tvSource.text = item.originName
+    }
+
+    override fun registerListener(holder: ItemViewHolder, binding: ItemCoverBinding) {
+        holder.itemView.apply {
+            setOnClickListener {
+                getItem(holder.layoutPosition)?.let {
+                    callBack.changeTo(it.coverUrl ?: "")
+                }
+            }
+        }
+    }
+
+    interface CallBack {
+        fun changeTo(coverUrl: String)
+    }
+}

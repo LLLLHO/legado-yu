@@ -1,1 +1,64 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25QYXJzZXIKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFNhbWUKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IGphdmEuaW8uRmlsZQoKY2xhc3MgQWR2YW5jZWRUaXRsZVZhcmlhYmxlUmVwbGFjZW1lbnRUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIHJlcGxhY2VzQm90aFBsYWNlaG9sZGVyU3R5bGVzV2l0aG91dFJlbW92aW5nVW5rbm93blZhcmlhYmxlcygpIHsKICAgICAgICB2YWwgcmVuZGVyZWQgPSBBZHZhbmNlZFRpdGxlQ29uZmlnLnJlcGxhY2VUZW1wbGF0ZVZhcmlhYmxlcygKICAgICAgICAgICAgIiIieyJhIjoiJHsnJCd9e3RpdGxlfSIsImIiOiJ7e3RpdGxlfX0iLCJjIjoiJHsnJCd9e3Vua25vd259In0iIiIsCiAgICAgICAgICAgIG1hcE9mKCJ0aXRsZSIgdG8gIkNoYXB0ZXIiKQogICAgICAgICkKCiAgICAgICAgdmFsIHJvb3QgPSBKc29uUGFyc2VyLnBhcnNlU3RyaW5nKHJlbmRlcmVkKS5hc0pzb25PYmplY3QKICAgICAgICBhc3NlcnRFcXVhbHMoIkNoYXB0ZXIiLCByb290WyJhIl0uYXNTdHJpbmcpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJDaGFwdGVyIiwgcm9vdFsiYiJdLmFzU3RyaW5nKQogICAgICAgIGFzc2VydEVxdWFscygiJHsnJCd9e3Vua25vd259Iiwgcm9vdFsiYyJdLmFzU3RyaW5nKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcmV0dXJuc09yaWdpbmFsU3RyaW5nV2hlblRlbXBsYXRlSGFzTm9WYXJpYWJsZXMoKSB7CiAgICAgICAgdmFsIHNvdXJjZSA9ICIiInsibGF5ZXJzIjpbXX0iIiIKCiAgICAgICAgdmFsIHJlbmRlcmVkID0gQWR2YW5jZWRUaXRsZUNvbmZpZy5yZXBsYWNlVGVtcGxhdGVWYXJpYWJsZXMoCiAgICAgICAgICAgIHNvdXJjZSwKICAgICAgICAgICAgbWFwT2YoInRpdGxlIiB0byAiQ2hhcHRlciIpCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRTYW1lKHNvdXJjZSwgcmVuZGVyZWQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBkZXRlY3RzUmVuZGVyYWJsZUxvdHRpZUxheWVycygpIHsKICAgICAgICB2YWwganNvbiA9ICIiInsidiI6IjUuNyIsInciOjEwODAsImgiOjM2MCwiYXNzZXRzIjpbeyJwIjoibGFyZ2UifV0sImxheWVycyI6W3t9XX0iIiIKCiAgICAgICAgYXNzZXJ0VHJ1ZShBZHZhbmNlZFRpdGxlQ29uZmlnLmhhc1JlbmRlcmFibGVMYXllcnMoanNvbikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBidW5kbGVkQWR2YW5jZWRUaXRsZUhhc1JlbmRlcmFibGVMYXllcnMoKSB7CiAgICAgICAgdmFsIHJlc291cmNlID0gc2VxdWVuY2VPZigKICAgICAgICAgICAgRmlsZSgic3JjL21haW4vcmVzL3Jhdy9hZHZhbmNlZF90aXRsZV9sb3R0aWUuanNvbiIpLAogICAgICAgICAgICBGaWxlKCJhcHAvc3JjL21haW4vcmVzL3Jhdy9hZHZhbmNlZF90aXRsZV9sb3R0aWUuanNvbiIpCiAgICAgICAgKS5maXJzdE9yTnVsbChGaWxlOjppc0ZpbGUpCiAgICAgICAgY2hlY2tOb3ROdWxsKHJlc291cmNlKSB7ICJCdW5kbGVkIGFkdmFuY2VkIHRpdGxlIHJlc291cmNlIGlzIG1pc3NpbmciIH0KCiAgICAgICAgYXNzZXJ0VHJ1ZShBZHZhbmNlZFRpdGxlQ29uZmlnLmhhc1JlbmRlcmFibGVMYXllcnMocmVzb3VyY2UucmVhZFRleHQoQ2hhcnNldHMuVVRGXzgpKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlamVjdHNFbXB0eU9ySW5jb21wbGV0ZUxheWVyRG9jdW1lbnRzKCkgewogICAgICAgIGFzc2VydEZhbHNlKEFkdmFuY2VkVGl0bGVDb25maWcuaGFzUmVuZGVyYWJsZUxheWVycygiIiJ7ImxheWVycyI6W119IiIiKSkKICAgICAgICBhc3NlcnRGYWxzZShBZHZhbmNlZFRpdGxlQ29uZmlnLmhhc1JlbmRlcmFibGVMYXllcnMoIiIieyJsYXllcnMiOltudWxsXX0iIiIpKQogICAgICAgIGFzc2VydEZhbHNlKEFkdmFuY2VkVGl0bGVDb25maWcuaGFzUmVuZGVyYWJsZUxheWVycygiIiJ7ImxheWVycyI6WzFdfSIiIikpCiAgICAgICAgYXNzZXJ0RmFsc2UoQWR2YW5jZWRUaXRsZUNvbmZpZy5oYXNSZW5kZXJhYmxlTGF5ZXJzKCIiInsibGF5ZXJzIjpbe31dLCBCUk9LRU4iIiIpKQogICAgICAgIGFzc2VydEZhbHNlKEFkdmFuY2VkVGl0bGVDb25maWcuaGFzUmVuZGVyYWJsZUxheWVycygiIiJ7ImxheWVycyI6W3t9XX0gdHJhaWxpbmciIiIpKQogICAgfQp9Cg==
+package io.legado.app.help.config
+
+import com.google.gson.JsonParser
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertSame
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.File
+
+class AdvancedTitleVariableReplacementTest {
+
+    @Test
+    fun replacesBothPlaceholderStylesWithoutRemovingUnknownVariables() {
+        val rendered = AdvancedTitleConfig.replaceTemplateVariables(
+            """{"a":"${'$'}{title}","b":"{{title}}","c":"${'$'}{unknown}"}""",
+            mapOf("title" to "Chapter")
+        )
+
+        val root = JsonParser.parseString(rendered).asJsonObject
+        assertEquals("Chapter", root["a"].asString)
+        assertEquals("Chapter", root["b"].asString)
+        assertEquals("${'$'}{unknown}", root["c"].asString)
+    }
+
+    @Test
+    fun returnsOriginalStringWhenTemplateHasNoVariables() {
+        val source = """{"layers":[]}"""
+
+        val rendered = AdvancedTitleConfig.replaceTemplateVariables(
+            source,
+            mapOf("title" to "Chapter")
+        )
+
+        assertSame(source, rendered)
+    }
+
+    @Test
+    fun detectsRenderableLottieLayers() {
+        val json = """{"v":"5.7","w":1080,"h":360,"assets":[{"p":"large"}],"layers":[{}]}"""
+
+        assertTrue(AdvancedTitleConfig.hasRenderableLayers(json))
+    }
+
+    @Test
+    fun bundledAdvancedTitleHasRenderableLayers() {
+        val resource = sequenceOf(
+            File("src/main/res/raw/advanced_title_lottie.json"),
+            File("app/src/main/res/raw/advanced_title_lottie.json")
+        ).firstOrNull(File::isFile)
+        checkNotNull(resource) { "Bundled advanced title resource is missing" }
+
+        assertTrue(AdvancedTitleConfig.hasRenderableLayers(resource.readText(Charsets.UTF_8)))
+    }
+
+    @Test
+    fun rejectsEmptyOrIncompleteLayerDocuments() {
+        assertFalse(AdvancedTitleConfig.hasRenderableLayers("""{"layers":[]}"""))
+        assertFalse(AdvancedTitleConfig.hasRenderableLayers("""{"layers":[null]}"""))
+        assertFalse(AdvancedTitleConfig.hasRenderableLayers("""{"layers":[1]}"""))
+        assertFalse(AdvancedTitleConfig.hasRenderableLayers("""{"layers":[{}], BROKEN"""))
+        assertFalse(AdvancedTitleConfig.hasRenderableLayers("""{"layers":[{}]} trailing"""))
+    }
+}

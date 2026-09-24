@@ -1,1 +1,99 @@
-Ly8gwqkgMjAxNiBhbmQgbGF0ZXI6IFVuaWNvZGUsIEluYy4gYW5kIG90aGVycy4KLy8gTGljZW5zZSAmIHRlcm1zIG9mIHVzZTogaHR0cDovL3d3dy51bmljb2RlLm9yZy9jb3B5cmlnaHQuaHRtbAovKioKICogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqCiAqIENvcHlyaWdodCAoQykgMjAwNSAtIDIwMTQsIEludGVybmF0aW9uYWwgQnVzaW5lc3MgTWFjaGluZXMgQ29ycG9yYXRpb24gYW5kICAqCiAqIG90aGVycy4gQWxsIFJpZ2h0cyBSZXNlcnZlZC4gICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAqCiAqICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKgogKi8KcGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5pY3U0ajsKCi8qKgogKiBDaGFyc2V0IHJlY29nbml6ZXIgZm9yIFVURi04CiAqLwpjbGFzcyBDaGFyc2V0UmVjb2dfVVRGOCBleHRlbmRzIENoYXJzZXRSZWNvZ25pemVyIHsKCiAgICBAT3ZlcnJpZGUKICAgIFN0cmluZyBnZXROYW1lKCkgewogICAgICAgIHJldHVybiAiVVRGLTgiOwogICAgfQoKICAgIC8qIChub24tSmF2YWRvYykKICAgICAqIEBzZWUgY29tLmlibS5pY3UudGV4dC5DaGFyc2V0UmVjb2duaXplciNtYXRjaChjb20uaWJtLmljdS50ZXh0LkNoYXJzZXREZXRlY3RvcikKICAgICAqLwogICAgQE92ZXJyaWRlCiAgICBDaGFyc2V0TWF0Y2ggbWF0Y2goQ2hhcnNldERldGVjdG9yIGRldCkgewogICAgICAgIGJvb2xlYW4gaGFzQk9NID0gZmFsc2U7CiAgICAgICAgaW50IG51bVZhbGlkID0gMDsKICAgICAgICBpbnQgbnVtSW52YWxpZCA9IDA7CiAgICAgICAgYnl0ZVtdIGlucHV0ID0gZGV0LmZSYXdJbnB1dDsKICAgICAgICBpbnQgaTsKICAgICAgICBpbnQgdHJhaWxCeXRlcyA9IDA7CiAgICAgICAgaW50IGNvbmZpZGVuY2U7CgogICAgICAgIGlmIChkZXQuZlJhd0xlbmd0aCA+PSAzICYmCiAgICAgICAgICAgICAgICAoaW5wdXRbMF0gJiAweEZGKSA9PSAweGVmICYmIChpbnB1dFsxXSAmIDB4RkYpID09IDB4YmIgJiYgKGlucHV0WzJdICYgMHhGRikgPT0gMHhiZikgewogICAgICAgICAgICBoYXNCT00gPSB0cnVlOwogICAgICAgIH0KCiAgICAgICAgLy8gU2NhbiBmb3IgbXVsdGktYnl0ZSBzZXF1ZW5jZXMKICAgICAgICBmb3IgKGkgPSAwOyBpIDwgZGV0LmZSYXdMZW5ndGg7IGkrKykgewogICAgICAgICAgICBpbnQgYiA9IGlucHV0W2ldOwogICAgICAgICAgICBpZiAoKGIgJiAweDgwKSA9PSAwKSB7CiAgICAgICAgICAgICAgICBjb250aW51ZTsgICAvLyBBU0NJSQogICAgICAgICAgICB9CgogICAgICAgICAgICAvLyBIaSBiaXQgb24gY2hhciBmb3VuZC4gIEZpZ3VyZSBvdXQgaG93IGxvbmcgdGhlIHNlcXVlbmNlIHNob3VsZCBiZQogICAgICAgICAgICBpZiAoKGIgJiAweDBlMCkgPT0gMHgwYzApIHsKICAgICAgICAgICAgICAgIHRyYWlsQnl0ZXMgPSAxOwogICAgICAgICAgICB9IGVsc2UgaWYgKChiICYgMHgwZjApID09IDB4MGUwKSB7CiAgICAgICAgICAgICAgICB0cmFpbEJ5dGVzID0gMjsKICAgICAgICAgICAgfSBlbHNlIGlmICgoYiAmIDB4MGY4KSA9PSAweGYwKSB7CiAgICAgICAgICAgICAgICB0cmFpbEJ5dGVzID0gMzsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIG51bUludmFsaWQrKzsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CgogICAgICAgICAgICAvLyBWZXJpZnkgdGhhdCB3ZSd2ZSBnb3QgdGhlIHJpZ2h0IG51bWJlciBvZiB0cmFpbCBieXRlcyBpbiB0aGUgc2VxdWVuY2UKICAgICAgICAgICAgZm9yICg7IDsgKSB7CiAgICAgICAgICAgICAgICBpKys7CiAgICAgICAgICAgICAgICBpZiAoaSA+PSBkZXQuZlJhd0xlbmd0aCkgewogICAgICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYiA9IGlucHV0W2ldOwogICAgICAgICAgICAgICAgaWYgKChiICYgMHhjMCkgIT0gMHgwODApIHsKICAgICAgICAgICAgICAgICAgICBudW1JbnZhbGlkKys7CiAgICAgICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoLS10cmFpbEJ5dGVzID09IDApIHsKICAgICAgICAgICAgICAgICAgICBudW1WYWxpZCsrOwogICAgICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICAvLyBDb29rIHVwIHNvbWUgc29ydCBvZiBjb25maWRlbmNlIHNjb3JlLCBiYXNlZCBvbiBwcmVzZW5zZSBvZiBhIEJPTQogICAgICAgIC8vICAgIGFuZCB0aGUgZXhpc3RlbmNlIG9mIHZhbGlkIGFuZC9vciBpbnZhbGlkIG11bHRpLWJ5dGUgc2VxdWVuY2VzLgogICAgICAgIGNvbmZpZGVuY2UgPSAwOwogICAgICAgIGlmIChoYXNCT00gJiYgbnVtSW52YWxpZCA9PSAwKSB7CiAgICAgICAgICAgIGNvbmZpZGVuY2UgPSAxMDA7CiAgICAgICAgfSBlbHNlIGlmIChoYXNCT00gJiYgbnVtVmFsaWQgPiBudW1JbnZhbGlkICogMTApIHsKICAgICAgICAgICAgY29uZmlkZW5jZSA9IDgwOwogICAgICAgIH0gZWxzZSBpZiAobnVtVmFsaWQgPiAzICYmIG51bUludmFsaWQgPT0gMCkgewogICAgICAgICAgICBjb25maWRlbmNlID0gMTAwOwogICAgICAgIH0gZWxzZSBpZiAobnVtVmFsaWQgPiAwICYmIG51bUludmFsaWQgPT0gMCkgewogICAgICAgICAgICBjb25maWRlbmNlID0gODA7CiAgICAgICAgfSBlbHNlIGlmIChudW1WYWxpZCA9PSAwICYmIG51bUludmFsaWQgPT0gMCkgewogICAgICAgICAgICAvLyBQbGFpbiBBU0NJSS4gQ29uZmlkZW5jZSBtdXN0IGJlID4gMTAsIGl0J3MgbW9yZSBsaWtlbHkgdGhhbiBVVEYtMTYsIHdoaWNoCiAgICAgICAgICAgIC8vICAgICAgICAgICAgICBhY2NlcHRzIEFTQ0lJIHdpdGggY29uZmlkZW5jZSA9IDEwLgogICAgICAgICAgICAvLyBUT0RPOiBhZGQgcGxhaW4gQVNDSUkgYXMgYW4gZXhwbGljaXRseSBkZXRlY3RlZCB0eXBlLgogICAgICAgICAgICBjb25maWRlbmNlID0gMTU7CiAgICAgICAgfSBlbHNlIGlmIChudW1WYWxpZCA+IG51bUludmFsaWQgKiAxMCkgewogICAgICAgICAgICAvLyBQcm9iYWJseSBjb3JydXB1dCB1dGYtOCBkYXRhLiAgVmFsaWQgc2VxdWVuY2VzIGFyZW4ndCBsaWtlbHkgYnkgY2hhbmNlLgogICAgICAgICAgICBjb25maWRlbmNlID0gMjU7CiAgICAgICAgfQogICAgICAgIHJldHVybiBjb25maWRlbmNlID09IDAgPyBudWxsIDogbmV3IENoYXJzZXRNYXRjaChkZXQsIHRoaXMsIGNvbmZpZGVuY2UpOwogICAgfQoKfQo=
+// © 2016 and later: Unicode, Inc. and others.
+// License & terms of use: http://www.unicode.org/copyright.html
+/**
+ * ******************************************************************************
+ * Copyright (C) 2005 - 2014, International Business Machines Corporation and  *
+ * others. All Rights Reserved.                                                *
+ * ******************************************************************************
+ */
+package io.legado.app.lib.icu4j;
+
+/**
+ * Charset recognizer for UTF-8
+ */
+class CharsetRecog_UTF8 extends CharsetRecognizer {
+
+    @Override
+    String getName() {
+        return "UTF-8";
+    }
+
+    /* (non-Javadoc)
+     * @see com.ibm.icu.text.CharsetRecognizer#match(com.ibm.icu.text.CharsetDetector)
+     */
+    @Override
+    CharsetMatch match(CharsetDetector det) {
+        boolean hasBOM = false;
+        int numValid = 0;
+        int numInvalid = 0;
+        byte[] input = det.fRawInput;
+        int i;
+        int trailBytes = 0;
+        int confidence;
+
+        if (det.fRawLength >= 3 &&
+                (input[0] & 0xFF) == 0xef && (input[1] & 0xFF) == 0xbb && (input[2] & 0xFF) == 0xbf) {
+            hasBOM = true;
+        }
+
+        // Scan for multi-byte sequences
+        for (i = 0; i < det.fRawLength; i++) {
+            int b = input[i];
+            if ((b & 0x80) == 0) {
+                continue;   // ASCII
+            }
+
+            // Hi bit on char found.  Figure out how long the sequence should be
+            if ((b & 0x0e0) == 0x0c0) {
+                trailBytes = 1;
+            } else if ((b & 0x0f0) == 0x0e0) {
+                trailBytes = 2;
+            } else if ((b & 0x0f8) == 0xf0) {
+                trailBytes = 3;
+            } else {
+                numInvalid++;
+                continue;
+            }
+
+            // Verify that we've got the right number of trail bytes in the sequence
+            for (; ; ) {
+                i++;
+                if (i >= det.fRawLength) {
+                    break;
+                }
+                b = input[i];
+                if ((b & 0xc0) != 0x080) {
+                    numInvalid++;
+                    break;
+                }
+                if (--trailBytes == 0) {
+                    numValid++;
+                    break;
+                }
+            }
+        }
+
+        // Cook up some sort of confidence score, based on presense of a BOM
+        //    and the existence of valid and/or invalid multi-byte sequences.
+        confidence = 0;
+        if (hasBOM && numInvalid == 0) {
+            confidence = 100;
+        } else if (hasBOM && numValid > numInvalid * 10) {
+            confidence = 80;
+        } else if (numValid > 3 && numInvalid == 0) {
+            confidence = 100;
+        } else if (numValid > 0 && numInvalid == 0) {
+            confidence = 80;
+        } else if (numValid == 0 && numInvalid == 0) {
+            // Plain ASCII. Confidence must be > 10, it's more likely than UTF-16, which
+            //              accepts ASCII with confidence = 10.
+            // TODO: add plain ASCII as an explicitly detected type.
+            confidence = 15;
+        } else if (numValid > numInvalid * 10) {
+            // Probably corruput utf-8 data.  Valid sequences aren't likely by chance.
+            confidence = 25;
+        }
+        return confidence == 0 ? null : new CharsetMatch(det, this, confidence);
+    }
+
+}

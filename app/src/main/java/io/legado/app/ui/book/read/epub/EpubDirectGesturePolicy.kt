@@ -1,1 +1,102 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQga290bGluLm1hdGguYWJzCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKCmludGVybmFsIG9iamVjdCBFcHViRGlyZWN0R2VzdHVyZVBvbGljeSB7CgogICAgLyoqIEtlZXAgdGhlIHRleHQgcmVhZGVyJ3MgcHVsbC1iYWNrLXRvLWNhbmNlbCBnZXN0dXJlIHdpdGhvdXQgcmVhY3RpbmcgdG8gZmluZ2VyIGppdHRlci4gKi8KICAgIGNsYXNzIERyYWdTdGF0ZSh2aXN1YWxEaXJlY3Rpb246IEludCwgdG91Y2hTbG9wOiBJbnQpIHsKICAgICAgICBwcml2YXRlIHZhbCBkaXJlY3Rpb24gPSBpZiAodmlzdWFsRGlyZWN0aW9uIDwgMCkgLTEgZWxzZSAxCiAgICAgICAgcHJpdmF0ZSB2YWwgc2xvcCA9IHRvdWNoU2xvcC5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgcHJpdmF0ZSB2YWwgc3RhcnREZWx0YVggPSAtZGlyZWN0aW9uICogc2xvcC50b0Zsb2F0KCkKICAgICAgICBwcml2YXRlIHZhciBkaXJlY3Rpb25BbmNob3IgPSAwZgogICAgICAgIHByaXZhdGUgdmFyIGRlbHRhWCA9IDBmCiAgICAgICAgdmFyIHJldmVyc2VkID0gZmFsc2UKICAgICAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICAgICAgZnVuIHVwZGF0ZShkZWx0YVg6IEZsb2F0KSB7CiAgICAgICAgICAgIGlmICghZGVsdGFYLmlzRmluaXRlKCkpIHJldHVybgogICAgICAgICAgICB0aGlzLmRlbHRhWCA9IGRlbHRhWAogICAgICAgICAgICB2YWwgZGlzdGFuY2UgPSAtZGlyZWN0aW9uICogKGRlbHRhWCAtIHN0YXJ0RGVsdGFYKQogICAgICAgICAgICBpZiAocmV2ZXJzZWQpIHsKICAgICAgICAgICAgICAgIGRpcmVjdGlvbkFuY2hvciA9IG1pbk9mKGRpcmVjdGlvbkFuY2hvciwgZGlzdGFuY2UpCiAgICAgICAgICAgICAgICBpZiAoZGlzdGFuY2UgLSBkaXJlY3Rpb25BbmNob3IgPj0gc2xvcCkgewogICAgICAgICAgICAgICAgICAgIHJldmVyc2VkID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICBkaXJlY3Rpb25BbmNob3IgPSBkaXN0YW5jZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgZGlyZWN0aW9uQW5jaG9yID0gbWF4T2YoZGlyZWN0aW9uQW5jaG9yLCBkaXN0YW5jZSkKICAgICAgICAgICAgICAgIGlmIChkaXJlY3Rpb25BbmNob3IgLSBkaXN0YW5jZSA+PSBzbG9wKSB7CiAgICAgICAgICAgICAgICAgICAgcmV2ZXJzZWQgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgZGlyZWN0aW9uQW5jaG9yID0gZGlzdGFuY2UKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgZnVuIHByb2dyZXNzKHZpZXdwb3J0V2lkdGg6IEludCwgc2ltdWxhdGlvbjogQm9vbGVhbik6IEZsb2F0IHsKICAgICAgICAgICAgLy8gQSBzaGVldCdzIGNvcm5lciB0cmF2ZWxzIHR3byBwYWdlIHdpZHRocyB0byB1bmNvdmVyIHRoZSB3aG9sZSBuZXh0IHBhZ2UuCiAgICAgICAgICAgIHZhbCB0cmF2ZWxXaWR0aCA9IHZpZXdwb3J0V2lkdGguY29lcmNlQXRMZWFzdCgxKS50b0Zsb2F0KCkgKiBpZiAoc2ltdWxhdGlvbikgMmYgZWxzZSAxZgogICAgICAgICAgICByZXR1cm4gKC1kaXJlY3Rpb24gKiAoZGVsdGFYIC0gc3RhcnREZWx0YVgpIC8gdHJhdmVsV2lkdGgpLmNvZXJjZUluKDBmLCAxZikKICAgICAgICB9CgogICAgICAgIGZ1biBzaG91bGRDb21taXQodmVsb2NpdHlYOiBGbG9hdCwgbWluaW11bUZsaW5nVmVsb2NpdHk6IEludCwgdmlld3BvcnRXaWR0aDogSW50KTogQm9vbGVhbiB7CiAgICAgICAgICAgIGlmIChyZXZlcnNlZCB8fCAtZGlyZWN0aW9uICogZGVsdGFYIDw9IDBmKSByZXR1cm4gZmFsc2UKICAgICAgICAgICAgcmV0dXJuIHNob3VsZFR1cm5QYWdlKGRlbHRhWCwgMGYsIHZlbG9jaXR5WCwgc2xvcCwgbWluaW11bUZsaW5nVmVsb2NpdHksIHZpZXdwb3J0V2lkdGgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzdGFydHNMb25nUHJlc3NTZWxlY3Rpb24oCiAgICAgICAgZWxhcHNlZE1pbGxpczogTG9uZywKICAgICAgICB0aW1lb3V0TWlsbGlzOiBMb25nLAogICAgICAgIG1vdmVkOiBCb29sZWFuLAogICAgICAgIGhvcml6b250YWxEcmFnOiBCb29sZWFuLAogICAgICAgIGNhbmNlbGxlZDogQm9vbGVhbgogICAgKTogQm9vbGVhbiA9ICFtb3ZlZCAmJiAhaG9yaXpvbnRhbERyYWcgJiYgIWNhbmNlbGxlZCAmJiBlbGFwc2VkTWlsbGlzID49IHRpbWVvdXRNaWxsaXMKCiAgICBmdW4gc2hvdWxkQ2FuY2VsV2ViVG91Y2goCiAgICAgICAgaG9yaXpvbnRhbERyYWc6IEJvb2xlYW4sCiAgICAgICAgZW1iZWRkZWRJbnRlcmFjdGlvbjogQm9vbGVhbiwKICAgICAgICBhbHJlYWR5Q2FuY2VsbGVkOiBCb29sZWFuCiAgICApOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gaG9yaXpvbnRhbERyYWcgJiYKICAgICAgICAgICAgIWVtYmVkZGVkSW50ZXJhY3Rpb24gJiYKICAgICAgICAgICAgIWFscmVhZHlDYW5jZWxsZWQKICAgIH0KCiAgICBmdW4gc3RhcnRzSG9yaXpvbnRhbERyYWcoCiAgICAgICAgZGVsdGFYOiBGbG9hdCwKICAgICAgICBkZWx0YVk6IEZsb2F0LAogICAgICAgIHRvdWNoU2xvcDogSW50LAogICAgICAgIHZlcnRpY2FsTW9kZTogQm9vbGVhbiwKICAgICAgICBzZWxlY3Rpb25BY3RpdmU6IEJvb2xlYW4sCiAgICAgICAgZW1iZWRkZWRJbnRlcmFjdGlvbjogQm9vbGVhbiA9IGZhbHNlCiAgICApOiBCb29sZWFuIHsKICAgICAgICBpZiAodmVydGljYWxNb2RlIHx8IHNlbGVjdGlvbkFjdGl2ZSB8fCBlbWJlZGRlZEludGVyYWN0aW9uKSByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgdGhyZXNob2xkID0gdG91Y2hTbG9wLmNvZXJjZUF0TGVhc3QoMSkudG9GbG9hdCgpCiAgICAgICAgcmV0dXJuIGFicyhkZWx0YVgpID4gYWJzKGRlbHRhWSkgJiYKICAgICAgICAgICAgZGVsdGFYICogZGVsdGFYICsgZGVsdGFZICogZGVsdGFZID4gdGhyZXNob2xkICogdGhyZXNob2xkCiAgICB9CgogICAgZnVuIHNob3VsZFR1cm5QYWdlKAogICAgICAgIGRlbHRhWDogRmxvYXQsCiAgICAgICAgZGVsdGFZOiBGbG9hdCwKICAgICAgICB2ZWxvY2l0eVg6IEZsb2F0LAogICAgICAgIHRvdWNoU2xvcDogSW50LAogICAgICAgIG1pbmltdW1GbGluZ1ZlbG9jaXR5OiBJbnQsCiAgICAgICAgdmlld3BvcnRXaWR0aDogSW50CiAgICApOiBCb29sZWFuIHsKICAgICAgICBpZiAoYWJzKGRlbHRhWCkgPD0gYWJzKGRlbHRhWSkpIHJldHVybiBmYWxzZQogICAgICAgIHZhbCBlbm91Z2hEaXN0YW5jZSA9IGFicyhkZWx0YVgpID49IG1heCh0b3VjaFNsb3AgKiAzZiwgdmlld3BvcnRXaWR0aCAqIDAuMDhmKQogICAgICAgIHZhbCBlbm91Z2hWZWxvY2l0eSA9IGFicyhkZWx0YVgpID49IHRvdWNoU2xvcCAqIDJmICYmCiAgICAgICAgICAgIGFicyh2ZWxvY2l0eVgpID49IG1pbmltdW1GbGluZ1ZlbG9jaXR5ICYmCiAgICAgICAgICAgIGRlbHRhWCAqIHZlbG9jaXR5WCA+IDBmCiAgICAgICAgcmV0dXJuIGVub3VnaERpc3RhbmNlIHx8IGVub3VnaFZlbG9jaXR5CiAgICB9CgogICAgZnVuIGludGVyYWN0aXZlU2V0dGxlVGFyZ2V0KGNvbW1pdDogQm9vbGVhbik6IEZsb2F0ID0gaWYgKGNvbW1pdCkgMWYgZWxzZSAwZgoKICAgIGZ1biBjYW5GaW5hbGl6ZUludGVyYWN0aXZlQ29tbWl0KGNvbW1pdDogQm9vbGVhbiwgdGFyZ2V0UmVhZHk6IEJvb2xlYW4pOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gY29tbWl0ICYmIHRhcmdldFJlYWR5CiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import kotlin.math.abs
+import kotlin.math.max
+
+internal object EpubDirectGesturePolicy {
+
+    /** Keep the text reader's pull-back-to-cancel gesture without reacting to finger jitter. */
+    class DragState(visualDirection: Int, touchSlop: Int) {
+        private val direction = if (visualDirection < 0) -1 else 1
+        private val slop = touchSlop.coerceAtLeast(1)
+        private val startDeltaX = -direction * slop.toFloat()
+        private var directionAnchor = 0f
+        private var deltaX = 0f
+        var reversed = false
+            private set
+
+        fun update(deltaX: Float) {
+            if (!deltaX.isFinite()) return
+            this.deltaX = deltaX
+            val distance = -direction * (deltaX - startDeltaX)
+            if (reversed) {
+                directionAnchor = minOf(directionAnchor, distance)
+                if (distance - directionAnchor >= slop) {
+                    reversed = false
+                    directionAnchor = distance
+                }
+            } else {
+                directionAnchor = maxOf(directionAnchor, distance)
+                if (directionAnchor - distance >= slop) {
+                    reversed = true
+                    directionAnchor = distance
+                }
+            }
+        }
+
+        fun progress(viewportWidth: Int, simulation: Boolean): Float {
+            // A sheet's corner travels two page widths to uncover the whole next page.
+            val travelWidth = viewportWidth.coerceAtLeast(1).toFloat() * if (simulation) 2f else 1f
+            return (-direction * (deltaX - startDeltaX) / travelWidth).coerceIn(0f, 1f)
+        }
+
+        fun shouldCommit(velocityX: Float, minimumFlingVelocity: Int, viewportWidth: Int): Boolean {
+            if (reversed || -direction * deltaX <= 0f) return false
+            return shouldTurnPage(deltaX, 0f, velocityX, slop, minimumFlingVelocity, viewportWidth)
+        }
+    }
+
+    fun startsLongPressSelection(
+        elapsedMillis: Long,
+        timeoutMillis: Long,
+        moved: Boolean,
+        horizontalDrag: Boolean,
+        cancelled: Boolean
+    ): Boolean = !moved && !horizontalDrag && !cancelled && elapsedMillis >= timeoutMillis
+
+    fun shouldCancelWebTouch(
+        horizontalDrag: Boolean,
+        embeddedInteraction: Boolean,
+        alreadyCancelled: Boolean
+    ): Boolean {
+        return horizontalDrag &&
+            !embeddedInteraction &&
+            !alreadyCancelled
+    }
+
+    fun startsHorizontalDrag(
+        deltaX: Float,
+        deltaY: Float,
+        touchSlop: Int,
+        verticalMode: Boolean,
+        selectionActive: Boolean,
+        embeddedInteraction: Boolean = false
+    ): Boolean {
+        if (verticalMode || selectionActive || embeddedInteraction) return false
+        val threshold = touchSlop.coerceAtLeast(1).toFloat()
+        return abs(deltaX) > abs(deltaY) &&
+            deltaX * deltaX + deltaY * deltaY > threshold * threshold
+    }
+
+    fun shouldTurnPage(
+        deltaX: Float,
+        deltaY: Float,
+        velocityX: Float,
+        touchSlop: Int,
+        minimumFlingVelocity: Int,
+        viewportWidth: Int
+    ): Boolean {
+        if (abs(deltaX) <= abs(deltaY)) return false
+        val enoughDistance = abs(deltaX) >= max(touchSlop * 3f, viewportWidth * 0.08f)
+        val enoughVelocity = abs(deltaX) >= touchSlop * 2f &&
+            abs(velocityX) >= minimumFlingVelocity &&
+            deltaX * velocityX > 0f
+        return enoughDistance || enoughVelocity
+    }
+
+    fun interactiveSettleTarget(commit: Boolean): Float = if (commit) 1f else 0f
+
+    fun canFinalizeInteractiveCommit(commit: Boolean, targetReady: Boolean): Boolean {
+        return commit && targetReady
+    }
+}

@@ -1,1 +1,125 @@
-PG1lbnUgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgeG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iCiAgICB4bWxuczp0b29scz0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vdG9vbHMiCiAgICB0b29sczpjb250ZXh0PSIudWkubWFpbi5NYWluQWN0aXZpdHkiCiAgICB0b29sczppZ25vcmU9IkFsd2F5c1Nob3dBY3Rpb24iPgoKICAgIDxncm91cCBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZ3JvdXBfb25fbGluZSI+CiAgICAgICAgPGl0ZW0KICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2NoYW5nZV9zb3VyY2UiCiAgICAgICAgICAgIGFuZHJvaWQ6aWNvbj0iQGRyYXdhYmxlL2ljX2V4Y2hhbmdlIgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2NoYW5nZV9vcmlnaW4iCiAgICAgICAgICAgIGFwcDpzaG93QXNBY3Rpb249ImFsd2F5cyIgLz4KCiAgICAgICAgPGl0ZW0KICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X3JlZnJlc2giCiAgICAgICAgICAgIGFuZHJvaWQ6aWNvbj0iQGRyYXdhYmxlL2ljX3JlZnJlc2hfYmxhY2tfMjRkcCIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9yZWZyZXNoIgogICAgICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJhbHdheXMiIC8+CgogICAgICAgIDxpdGVtCiAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9jYXRhbG9nIgogICAgICAgICAgICBhbmRyb2lkOmljb249IkBkcmF3YWJsZS9pY190b2MiCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvY2hhcHRlcl9saXN0IgogICAgICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJhbHdheXMiIC8+CgogICAgICAgIDxpdGVtCiAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9tYW5nYV9jb25maWciCiAgICAgICAgICAgIGFuZHJvaWQ6aWNvbj0iQGRyYXdhYmxlL2ljX21vcmVfdmVydCIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9tYW5nYV9jb25maWciCiAgICAgICAgICAgIGFwcDpzaG93QXNBY3Rpb249ImFsd2F5cyIgLz4KCiAgICA8L2dyb3VwPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X3ByZV9tYW5nYV9udW1iZXIiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9wcmVfZG93bmxvYWQiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZGlzYWJsZV9tYW5nYV9zY2FsZSIKICAgICAgICBhbmRyb2lkOmNoZWNrYWJsZT0idHJ1ZSIKICAgICAgICBhbmRyb2lkOmNoZWNrZWQ9ImZhbHNlIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvZGlzYWJsZV9tYW5nYV9zY2FsZSIKICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJuZXZlciIgLz4KCiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9kaXNhYmxlX2NsaWNrX3Njcm9sbCIKICAgICAgICBhbmRyb2lkOmNoZWNrYWJsZT0idHJ1ZSIKICAgICAgICBhbmRyb2lkOmNoZWNrZWQ9ImZhbHNlIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvZGlzYWJsZV9tYW5nYV9jbGlja19zY3JvbGwiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZW5hYmxlX2F1dG9fcGFnZSIKICAgICAgICBhbmRyb2lkOmNoZWNrYWJsZT0idHJ1ZSIKICAgICAgICBhbmRyb2lkOmNoZWNrZWQ9ImZhbHNlIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvZW5hYmxlX2F1dG9fcGFnZV9zY3JvbGwiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZW5hYmxlX2F1dG9fc2Nyb2xsIgogICAgICAgIGFuZHJvaWQ6Y2hlY2thYmxlPSJ0cnVlIgogICAgICAgIGFuZHJvaWQ6Y2hlY2tlZD0iZmFsc2UiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9lbmFibGVfYXV0b19zY3JvbGwiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfbWFuZ2FfYXV0b19wYWdlX3NwZWVkIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvbWFuZ2FfYXV0b19wYWdlX3NwZWVkIgogICAgICAgIGFuZHJvaWQ6dmlzaWJsZT0iZmFsc2UiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZW5hYmxlX2hvcml6b250YWxfc2Nyb2xsIgogICAgICAgIGFuZHJvaWQ6Y2hlY2thYmxlPSJ0cnVlIgogICAgICAgIGFuZHJvaWQ6Y2hlY2tlZD0iZmFsc2UiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9lbmFibGVfbWFuZ2FfaG9yaXpvbnRhbF9zY3JvbGwiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZGlzYWJsZV9ob3Jpem9udGFsX3BhZ2Vfc25hcCIKICAgICAgICBhbmRyb2lkOmNoZWNrYWJsZT0idHJ1ZSIKICAgICAgICBhbmRyb2lkOmNoZWNrZWQ9ImZhbHNlIgogICAgICAgIGFuZHJvaWQ6dmlzaWJsZT0iZmFsc2UiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9kaXNhYmxlX2hvcml6b250YWxfcGFnZV9zbmFwIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIiAvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X21hbmdhX2Zvb3Rlcl9jb25maWciCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9tYW5nYV9mb290ZXJfY29uZmlnIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIiAvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X21hbmdhX2NvbG9yX2ZpbHRlciIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL21hbmdhX2NvbG9yX2ZpbHRlciIKICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJuZXZlciIgLz4KCiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9oaWRlX21hbmdhX3RpdGxlIgogICAgICAgIGFuZHJvaWQ6Y2hlY2thYmxlPSJ0cnVlIgogICAgICAgIGFuZHJvaWQ6Y2hlY2tlZD0iZmFsc2UiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9oaWRlX21hbmdhX3RpdGxlIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIiAvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2VwYXBlcl9tYW5nYSIKICAgICAgICBhbmRyb2lkOmNoZWNrYWJsZT0idHJ1ZSIKICAgICAgICBhbmRyb2lkOmNoZWNrZWQ9ImZhbHNlIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvbWFuZ2FfZXBhcGVyIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIiAvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2VwYXBlcl9tYW5nYV9zZXR0aW5nIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvbWFuZ2FfZXBhcGVyX3N0dGluZyIKICAgICAgICBhbmRyb2lkOnZpc2libGU9ImZhbHNlIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIiAvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2dyYXlfbWFuZ2EiCiAgICAgICAgYW5kcm9pZDpjaGVja2FibGU9InRydWUiCiAgICAgICAgYW5kcm9pZDpjaGVja2VkPSJmYWxzZSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2VuYWJsZV9tYW5nYV9ncmF5IgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIi8+Cgo8L21lbnU+Cg==
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".ui.main.MainActivity"
+    tools:ignore="AlwaysShowAction">
+
+    <group android:id="@+id/menu_group_on_line">
+        <item
+            android:id="@+id/menu_change_source"
+            android:icon="@drawable/ic_exchange"
+            android:title="@string/change_origin"
+            app:showAsAction="always" />
+
+        <item
+            android:id="@+id/menu_refresh"
+            android:icon="@drawable/ic_refresh_black_24dp"
+            android:title="@string/refresh"
+            app:showAsAction="always" />
+
+        <item
+            android:id="@+id/menu_catalog"
+            android:icon="@drawable/ic_toc"
+            android:title="@string/chapter_list"
+            app:showAsAction="always" />
+
+        <item
+            android:id="@+id/menu_manga_config"
+            android:icon="@drawable/ic_more_vert"
+            android:title="@string/manga_config"
+            app:showAsAction="always" />
+
+    </group>
+
+    <item
+        android:id="@+id/menu_pre_manga_number"
+        android:title="@string/pre_download"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_disable_manga_scale"
+        android:checkable="true"
+        android:checked="false"
+        android:title="@string/disable_manga_scale"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_disable_click_scroll"
+        android:checkable="true"
+        android:checked="false"
+        android:title="@string/disable_manga_click_scroll"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_enable_auto_page"
+        android:checkable="true"
+        android:checked="false"
+        android:title="@string/enable_auto_page_scroll"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_enable_auto_scroll"
+        android:checkable="true"
+        android:checked="false"
+        android:title="@string/enable_auto_scroll"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_manga_auto_page_speed"
+        android:title="@string/manga_auto_page_speed"
+        android:visible="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_enable_horizontal_scroll"
+        android:checkable="true"
+        android:checked="false"
+        android:title="@string/enable_manga_horizontal_scroll"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_disable_horizontal_page_snap"
+        android:checkable="true"
+        android:checked="false"
+        android:visible="false"
+        android:title="@string/disable_horizontal_page_snap"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_manga_footer_config"
+        android:title="@string/manga_footer_config"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_manga_color_filter"
+        android:title="@string/manga_color_filter"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_hide_manga_title"
+        android:checkable="true"
+        android:checked="false"
+        android:title="@string/hide_manga_title"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_epaper_manga"
+        android:checkable="true"
+        android:checked="false"
+        android:title="@string/manga_epaper"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_epaper_manga_setting"
+        android:title="@string/manga_epaper_stting"
+        android:visible="false"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_gray_manga"
+        android:checkable="true"
+        android:checked="false"
+        android:title="@string/enable_manga_gray"
+        app:showAsAction="never"/>
+
+</menu>

@@ -1,1 +1,7 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIFRPQygKICAgIHZhbCBsYWJlbDogU3RyaW5nLAogICAgdmFsIGhyZWY6IFN0cmluZywKICAgIHZhbCBzdWJpdGVtczogTGlzdDxUT0M+PyA9IG51bGwKKQo=
+package io.legado.app.lib.mobi.entities
+
+data class TOC(
+    val label: String,
+    val href: String,
+    val subitems: List<TOC>? = null
+)

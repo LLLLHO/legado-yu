@@ -1,1 +1,18 @@
-LyoKICogRGVjb21waWxlZCB3aXRoIENGUiAwLjE1Mi4KICovCnBhY2thZ2UgY29tLnNjcmlwdAoKaW50ZXJmYWNlIEJpbmRpbmdzIDogTXV0YWJsZU1hcDxTdHJpbmcsIEFueT8+IHsKCiAgICBvdmVycmlkZSBmdW4gY29udGFpbnNLZXkoa2V5OiBTdHJpbmcpOiBCb29sZWFuCgogICAgb3ZlcnJpZGUgb3BlcmF0b3IgZnVuIGdldChrZXk6IFN0cmluZyk6IEFueT8KCiAgICBvdmVycmlkZSBmdW4gcHV0KGtleTogU3RyaW5nLCB2YWx1ZTogQW55Pyk6IEFueT8KCiAgICBvdmVycmlkZSBmdW4gcHV0QWxsKGZyb206IE1hcDxvdXQgU3RyaW5nLCAqPikKCiAgICBvdmVycmlkZSBmdW4gcmVtb3ZlKGtleTogU3RyaW5nKTogQW55PwoKfQ==
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.script
+
+interface Bindings : MutableMap<String, Any?> {
+
+    override fun containsKey(key: String): Boolean
+
+    override operator fun get(key: String): Any?
+
+    override fun put(key: String, value: Any?): Any?
+
+    override fun putAll(from: Map<out String, *>)
+
+    override fun remove(key: String): Any?
+
+}

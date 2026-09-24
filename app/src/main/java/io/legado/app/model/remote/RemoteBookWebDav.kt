@@ -1,1 +1,90 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLnJlbW90ZQoKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBQYXR0ZXJuLmFyY2hpdmVGaWxlUmVnZXgKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwUGF0dGVybi5ib29rRmlsZVJlZ2V4CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkJvb2tUeXBlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5leGNlcHRpb24uTm9TdGFja1RyYWNlRXhjZXB0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay51cGRhdGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi53ZWJkYXYuQXV0aG9yaXphdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIud2ViZGF2LldlYkRhdgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIud2ViZGF2LldlYkRhdkZpbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuYW5hbHl6ZVJ1bGUuQ3VzdG9tVXJsCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5Mb2NhbEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTmV0d29ya1V0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzQ29udGVudFNjaGVtZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnJ1bkJsb2NraW5nCgpjbGFzcyBSZW1vdGVCb29rV2ViRGF2KAogICAgdmFsIHJvb3RCb29rVXJsOiBTdHJpbmcsCiAgICB2YWwgYXV0aG9yaXphdGlvbjogQXV0aG9yaXphdGlvbiwKICAgIHZhbCBzZXJ2ZXJJRDogTG9uZz8gPSBudWxsCikgOiBSZW1vdGVCb29rTWFuYWdlcigpIHsKCiAgICBpbml0IHsKICAgICAgICBydW5CbG9ja2luZyB7CiAgICAgICAgICAgIFdlYkRhdihyb290Qm9va1VybCwgYXV0aG9yaXphdGlvbikubWFrZUFzRGlyKCkKICAgICAgICB9CiAgICB9CgoKICAgIEBUaHJvd3MoRXhjZXB0aW9uOjpjbGFzcykKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGdldFJlbW90ZUJvb2tMaXN0KHBhdGg6IFN0cmluZyk6IE11dGFibGVMaXN0PFJlbW90ZUJvb2s+IHsKICAgICAgICBpZiAoIU5ldHdvcmtVdGlscy5pc0F2YWlsYWJsZSgpKSB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIue9kee7nOS4jeWPr+eUqCIpCiAgICAgICAgdmFsIHJlbW90ZUJvb2tzID0gbXV0YWJsZUxpc3RPZjxSZW1vdGVCb29rPigpCiAgICAgICAgLy/or7vlj5bmlofku7bliJfooagKICAgICAgICB2YWwgcmVtb3RlV2ViRGF2RmlsZUxpc3Q6IExpc3Q8V2ViRGF2RmlsZT4gPSBXZWJEYXYocGF0aCwgYXV0aG9yaXphdGlvbikubGlzdEZpbGVzKCkKICAgICAgICAvL+i9rOWMlui/nOeoi+aWh+S7tuS/oeaBr+WIsOacrOWcsOWvueixoQogICAgICAgIHJlbW90ZVdlYkRhdkZpbGVMaXN0LmZvckVhY2ggeyB3ZWJEYXZGaWxlIC0+CiAgICAgICAgICAgIGlmICh3ZWJEYXZGaWxlLmlzRGlyCiAgICAgICAgICAgICAgICB8fCBib29rRmlsZVJlZ2V4Lm1hdGNoZXMod2ViRGF2RmlsZS5kaXNwbGF5TmFtZSkKICAgICAgICAgICAgICAgIHx8IGFyY2hpdmVGaWxlUmVnZXgubWF0Y2hlcyh3ZWJEYXZGaWxlLmRpc3BsYXlOYW1lKQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIC8v5omp5bGV5ZCN56ym5ZCI6ZiF6K+755qE5qC85byP5YiZ6K6k5Li65piv5Lmm57GNCiAgICAgICAgICAgICAgICByZW1vdGVCb29rcy5hZGQoUmVtb3RlQm9vayh3ZWJEYXZGaWxlKSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVtb3RlQm9va3MKICAgIH0KCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBnZXRSZW1vdGVCb29rKHBhdGg6IFN0cmluZyk6IFJlbW90ZUJvb2s/IHsKICAgICAgICBpZiAoIU5ldHdvcmtVdGlscy5pc0F2YWlsYWJsZSgpKSB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIue9kee7nOS4jeWPr+eUqCIpCiAgICAgICAgdmFsIHdlYkRhdkZpbGUgPSBXZWJEYXYocGF0aCwgYXV0aG9yaXphdGlvbikuZ2V0V2ViRGF2RmlsZSgpCiAgICAgICAgICAgID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIFJlbW90ZUJvb2sod2ViRGF2RmlsZSkKICAgIH0KCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBkb3dubG9hZFJlbW90ZUJvb2socmVtb3RlQm9vazogUmVtb3RlQm9vayk6IFVyaSB7CiAgICAgICAgQXBwQ29uZmlnLmRlZmF1bHRCb29rVHJlZVVyaQogICAgICAgICAgICA/OiB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuayoeacieiuvue9ruS5puexjeS/neWtmOS9jee9riEiKQogICAgICAgIGlmICghTmV0d29ya1V0aWxzLmlzQXZhaWxhYmxlKCkpIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi572R57uc5LiN5Y+v55SoIikKICAgICAgICB2YWwgd2ViZGF2ID0gV2ViRGF2KHJlbW90ZUJvb2sucGF0aCwgYXV0aG9yaXphdGlvbikKICAgICAgICByZXR1cm4gd2ViZGF2LmRvd25sb2FkSW5wdXRTdHJlYW0oKS5sZXQgeyBpbnB1dFN0cmVhbSAtPgogICAgICAgICAgICBMb2NhbEJvb2suc2F2ZUJvb2tGaWxlKGlucHV0U3RyZWFtLCByZW1vdGVCb29rLmZpbGVuYW1lKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biB1cGxvYWQoYm9vazogQm9vaykgewogICAgICAgIGlmICghTmV0d29ya1V0aWxzLmlzQXZhaWxhYmxlKCkpIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi572R57uc5LiN5Y+v55SoIikKICAgICAgICB2YWwgbG9jYWxCb29rVXJpID0gVXJpLnBhcnNlKGJvb2suYm9va1VybCkKICAgICAgICB2YWwgcHV0VXJsID0gIiRyb290Qm9va1VybCR7Ym9vay5vcmlnaW5OYW1lfSIKICAgICAgICB2YWwgd2ViRGF2ID0gV2ViRGF2KHB1dFVybCwgYXV0aG9yaXphdGlvbikKICAgICAgICBpZiAobG9jYWxCb29rVXJpLmlzQ29udGVudFNjaGVtZSgpKSB7CiAgICAgICAgICAgIHdlYkRhdi51cGxvYWQobG9jYWxCb29rVXJpKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHdlYkRhdi51cGxvYWQobG9jYWxCb29rVXJpLnBhdGghISkKICAgICAgICB9CiAgICAgICAgYm9vay5vcmlnaW4gPSBCb29rVHlwZS53ZWJEYXZUYWcgKyBDdXN0b21VcmwocHV0VXJsKQogICAgICAgICAgICAucHV0QXR0cmlidXRlKCJzZXJ2ZXJJRCIsIHNlcnZlcklEKQogICAgICAgICAgICAudG9TdHJpbmcoKQogICAgICAgIGJvb2sudXBkYXRlKCkKICAgIH0KCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBkZWxldGUocmVtb3RlQm9va1VybDogU3RyaW5nKSB7CiAgICAgICAgaWYgKCFOZXR3b3JrVXRpbHMuaXNBdmFpbGFibGUoKSkgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLnvZHnu5zkuI3lj6/nlKgiKQogICAgICAgIFdlYkRhdihyZW1vdGVCb29rVXJsLCBhdXRob3JpemF0aW9uKS5kZWxldGUoKQogICAgfQoKfQo=
+package io.legado.app.model.remote
+
+import android.net.Uri
+import io.legado.app.constant.AppPattern.archiveFileRegex
+import io.legado.app.constant.AppPattern.bookFileRegex
+import io.legado.app.constant.BookType
+import io.legado.app.data.entities.Book
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.book.update
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.webdav.Authorization
+import io.legado.app.lib.webdav.WebDav
+import io.legado.app.lib.webdav.WebDavFile
+import io.legado.app.model.analyzeRule.CustomUrl
+import io.legado.app.model.localBook.LocalBook
+import io.legado.app.utils.NetworkUtils
+import io.legado.app.utils.isContentScheme
+import kotlinx.coroutines.runBlocking
+
+class RemoteBookWebDav(
+    val rootBookUrl: String,
+    val authorization: Authorization,
+    val serverID: Long? = null
+) : RemoteBookManager() {
+
+    init {
+        runBlocking {
+            WebDav(rootBookUrl, authorization).makeAsDir()
+        }
+    }
+
+
+    @Throws(Exception::class)
+    override suspend fun getRemoteBookList(path: String): MutableList<RemoteBook> {
+        if (!NetworkUtils.isAvailable()) throw NoStackTraceException("网络不可用")
+        val remoteBooks = mutableListOf<RemoteBook>()
+        //读取文件列表
+        val remoteWebDavFileList: List<WebDavFile> = WebDav(path, authorization).listFiles()
+        //转化远程文件信息到本地对象
+        remoteWebDavFileList.forEach { webDavFile ->
+            if (webDavFile.isDir
+                || bookFileRegex.matches(webDavFile.displayName)
+                || archiveFileRegex.matches(webDavFile.displayName)
+            ) {
+                //扩展名符合阅读的格式则认为是书籍
+                remoteBooks.add(RemoteBook(webDavFile))
+            }
+        }
+        return remoteBooks
+    }
+
+    override suspend fun getRemoteBook(path: String): RemoteBook? {
+        if (!NetworkUtils.isAvailable()) throw NoStackTraceException("网络不可用")
+        val webDavFile = WebDav(path, authorization).getWebDavFile()
+            ?: return null
+        return RemoteBook(webDavFile)
+    }
+
+    override suspend fun downloadRemoteBook(remoteBook: RemoteBook): Uri {
+        AppConfig.defaultBookTreeUri
+            ?: throw NoStackTraceException("没有设置书籍保存位置!")
+        if (!NetworkUtils.isAvailable()) throw NoStackTraceException("网络不可用")
+        val webdav = WebDav(remoteBook.path, authorization)
+        return webdav.downloadInputStream().let { inputStream ->
+            LocalBook.saveBookFile(inputStream, remoteBook.filename)
+        }
+    }
+
+    override suspend fun upload(book: Book) {
+        if (!NetworkUtils.isAvailable()) throw NoStackTraceException("网络不可用")
+        val localBookUri = Uri.parse(book.bookUrl)
+        val putUrl = "$rootBookUrl${book.originName}"
+        val webDav = WebDav(putUrl, authorization)
+        if (localBookUri.isContentScheme()) {
+            webDav.upload(localBookUri)
+        } else {
+            webDav.upload(localBookUri.path!!)
+        }
+        book.origin = BookType.webDavTag + CustomUrl(putUrl)
+            .putAttribute("serverID", serverID)
+            .toString()
+        book.update()
+    }
+
+    override suspend fun delete(remoteBookUrl: String) {
+        if (!NetworkUtils.isAvailable()) throw NoStackTraceException("网络不可用")
+        WebDav(remoteBookUrl, authorization).delete()
+    }
+
+}

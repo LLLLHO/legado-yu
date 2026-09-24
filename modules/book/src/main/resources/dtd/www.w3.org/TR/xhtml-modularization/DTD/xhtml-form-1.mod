@@ -1,1 +1,130 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBGb3JtcyBNb2R1bGUgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1mb3JtLTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDA1IFczQyAoTUlULCBFUkNJTSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLWZvcm0tMS5tb2QsdiAxLjEgMjAxMC8wNy8yOSAxMzo0Mjo0NyBiZXJ0YWlscyBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VMRU1FTlRTIFhIVE1MIEZvcm1zIDEuMC8vRU4iCiAgICAgICAgICAgU1lTVEVNICJodHRwOi8vd3d3LnczLm9yZy9NYXJrVXAvRFREL3hodG1sLWZvcm0tMS5tb2QiCgogICAgICAgICBSZXZpc2lvbnM6CiAgICAgICAgIChub25lKQogICAgICAgICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tIEZvcm1zCgogICAgICAgICAgICBmb3JtLCBsYWJlbCwgaW5wdXQsIHNlbGVjdCwgb3B0Z3JvdXAsIG9wdGlvbiwKICAgICAgICAgICAgdGV4dGFyZWEsIGZpZWxkc2V0LCBsZWdlbmQsIGJ1dHRvbgoKICAgICAgICAgVGhpcyBtb2R1bGUgZGVjbGFyZXMgbWFya3VwIHRvIHByb3ZpZGUgc3VwcG9ydCBmb3Igb25saW5lCiAgICAgICAgIGZvcm1zLCBiYXNlZCBvbiB0aGUgZmVhdHVyZXMgZm91bmQgaW4gSFRNTCA0IGZvcm1zLgogICAgLS0+CgogICAgPCEtLSBkZWNsYXJlIHF1YWxpZmllZCBlbGVtZW50IHR5cGUgbmFtZXM6CiAgICAtLT4KICAgIDwhRU5USVRZICUgZm9ybS5xbmFtZSAgImZvcm0iID48IUVOVElUWSAlIGxhYmVsLnFuYW1lICAibGFiZWwiID48IUVOVElUWSAlIGlucHV0LnFuYW1lICAiaW5wdXQiID48IUVOVElUWSAlIHNlbGVjdC5xbmFtZSAgInNlbGVjdCIgPjwhRU5USVRZICUgb3B0Z3JvdXAucW5hbWUgICJvcHRncm91cCIgPjwhRU5USVRZICUgb3B0aW9uLnFuYW1lICAib3B0aW9uIiA+PCFFTlRJVFkgJSB0ZXh0YXJlYS5xbmFtZSAgInRleHRhcmVhIiA+PCFFTlRJVFkgJSBmaWVsZHNldC5xbmFtZSAgImZpZWxkc2V0IiA+PCFFTlRJVFkgJSBsZWdlbmQucW5hbWUgICJsZWdlbmQiID48IUVOVElUWSAlIGJ1dHRvbi5xbmFtZSAgImJ1dHRvbiIgPgoKICAgIDwhLS0gJUJsa05vRm9ybS5taXg7IGluY2x1ZGVzIGFsbCBub24tZm9ybSBibG9jayBlbGVtZW50cywKICAgICAgICAgcGx1cyAlTWlzYy5jbGFzczsKICAgIC0tPgogICAgPCFFTlRJVFkgJSBCbGtOb0Zvcm0ubWl4IiVIZWFkaW5nLmNsYXNzOwogICAgICB8ICVMaXN0LmNsYXNzOwogICAgICB8ICVCbGtTdHJ1Y3QuY2xhc3M7CiAgICAgICVCbGtQaHJhcy5jbGFzczsKICAgICAgJUJsa1ByZXMuY2xhc3M7CiAgICAgICVUYWJsZS5jbGFzczsKICAgICAgJUJsb2NrLmV4dHJhOwogICAgICAlTWlzYy5jbGFzczsiPgoKICAgIDwhLS0gZm9ybTogRm9ybSBFbGVtZW50IC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgZm9ybS5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVmb3JtLmVsZW1lbnQ7WzwhRU5USVRZICUgZm9ybS5jb250ZW50IiggJUJsa05vRm9ybS5taXg7CiAgICAgIHwgJWZpZWxkc2V0LnFuYW1lOyApKyI+PCFFTEVNRU5UICVmb3JtLnFuYW1lOyAgJWZvcm0uY29udGVudDsgPjwhLS0gZW5kIG9mIGZvcm0uZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIGZvcm0uYXR0bGlzdCAgIklOQ0xVREUiID48IVslZm9ybS5hdHRsaXN0O1s8IUFUVExJU1QgJWZvcm0ucW5hbWU7JUNvbW1vbi5hdHRyaWI7YWN0aW9uICAgICAgICVVUkkuZGF0YXR5cGU7ICAgICAgICAgICAjUkVRVUlSRURtZXRob2QgICAgICAgKCBnZXQgfCBwb3N0ICkgICAgICAgICAgICdnZXQnbmFtZSAgICAgICAgIENEQVRBICAgICAgICAgICAgICAgICAgICAjSU1QTElFRGVuY3R5cGUgICAgICAlQ29udGVudFR5cGUuZGF0YXR5cGU7ICAgJ2FwcGxpY2F0aW9uL3gtd3d3LWZvcm0tdXJsZW5jb2RlZCdhY2NlcHQtY2hhcnNldCAlQ2hhcnNldHMuZGF0YXR5cGU7ICAgICNJTVBMSUVEYWNjZXB0ICAgICAgICVDb250ZW50VHlwZXMuZGF0YXR5cGU7ICAjSU1QTElFRD48IS0tIGVuZCBvZiBmb3JtLmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBsYWJlbDogRm9ybSBGaWVsZCBMYWJlbCBUZXh0IC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBFYWNoIGxhYmVsIG11c3Qgbm90IGNvbnRhaW4gbW9yZSB0aGFuIE9ORSBmaWVsZAogICAgLS0+CgogICAgPCFFTlRJVFkgJSBsYWJlbC5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVsYWJlbC5lbGVtZW50O1s8IUVOVElUWSAlIGxhYmVsLmNvbnRlbnQiKCAjUENEQVRBCiAgICAgIHwgJWlucHV0LnFuYW1lOyB8ICVzZWxlY3QucW5hbWU7IHwgJXRleHRhcmVhLnFuYW1lOyB8ICVidXR0b24ucW5hbWU7CiAgICAgIHwgJUlubFN0cnVjdC5jbGFzczsKICAgICAgJUlubFBocmFzLmNsYXNzOwogICAgICAlSTE4bi5jbGFzczsKICAgICAgJUlubFByZXMuY2xhc3M7CiAgICAgICVBbmNob3IuY2xhc3M7CiAgICAgICVJbmxTcGVjaWFsLmNsYXNzOwogICAgICAlSW5saW5lLmV4dHJhOwogICAgICAlTWlzYy5jbGFzczsgKSoiPjwhRUxFTUVOVCAlbGFiZWwucW5hbWU7ICAlbGFiZWwuY29udGVudDsgPjwhLS0gZW5kIG9mIGxhYmVsLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBsYWJlbC5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVsYWJlbC5hdHRsaXN0O1s8IUFUVExJU1QgJWxhYmVsLnFuYW1lOyVDb21tb24uYXR0cmliO2ZvciAgICAgICAgICBJRFJFRiAgICAgICAgICAgICAgICAgICAgI0lNUExJRURhY2Nlc3NrZXkgICAgJUNoYXJhY3Rlci5kYXRhdHlwZTsgICAgICNJTVBMSUVEPjwhLS0gZW5kIG9mIGxhYmVsLmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBpbnB1dDogRm9ybSBDb250cm9sIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCFFTlRJVFkgJSBpbnB1dC5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVpbnB1dC5lbGVtZW50O1s8IUVOVElUWSAlIGlucHV0LmNvbnRlbnQgICJFTVBUWSIgPjwhRUxFTUVOVCAlaW5wdXQucW5hbWU7ICAlaW5wdXQuY29udGVudDsgPjwhLS0gZW5kIG9mIGlucHV0LmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBpbnB1dC5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVpbnB1dC5hdHRsaXN0O1s8IUVOVElUWSAlIElucHV0VHlwZS5jbGFzcyIoIHRleHQgfCBwYXNzd29yZCB8IGNoZWNrYm94IHwgcmFkaW8gfCBzdWJtaXQKICAgICAgfCByZXNldCB8IGZpbGUgfCBoaWRkZW4gfCBpbWFnZSB8IGJ1dHRvbiApIj48IS0tIGF0dHJpYnV0ZSAnbmFtZScgcmVxdWlyZWQgZm9yIGFsbCBidXQgc3VibWl0ICYgcmVzZXQKLS0+CiAgICA8IUFUVExJU1QgJWlucHV0LnFuYW1lOyVDb21tb24uYXR0cmliO3R5cGUgICAgICAgICAlSW5wdXRUeXBlLmNsYXNzOyAgICAgICAgJ3RleHQnbmFtZSAgICAgICAgIENEQVRBICAgICAgICAgICAgICAgICAgICAjSU1QTElFRHZhbHVlICAgICAgICBDREFUQSAgICAgICAgICAgICAgICAgICAgI0lNUExJRURjaGVja2VkICAgICAgKCBjaGVja2VkICkgICAgICAgICAgICAgICNJTVBMSUVEZGlzYWJsZWQgICAgICggZGlzYWJsZWQgKSAgICAgICAgICAgICAjSU1QTElFRHJlYWRvbmx5ICAgICAoIHJlYWRvbmx5ICkgICAgICAgICAgICAgI0lNUExJRURzaXplICAgICAgICAgJU51bWJlci5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEbWF4bGVuZ3RoICAgICVOdW1iZXIuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRHNyYyAgICAgICAgICAlVVJJLmRhdGF0eXBlOyAgICAgICAgICAgI0lNUExJRURhbHQgICAgICAgICAgJVRleHQuZGF0YXR5cGU7ICAgICAgICAgICNJTVBMSUVEdGFiaW5kZXggICAgICVOdW1iZXIuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRGFjY2Vzc2tleSAgICAlQ2hhcmFjdGVyLmRhdGF0eXBlOyAgICAgI0lNUExJRURhY2NlcHQgICAgICAgJUNvbnRlbnRUeXBlcy5kYXRhdHlwZTsgICNJTVBMSUVEPjwhLS0gZW5kIG9mIGlucHV0LmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBzZWxlY3Q6IE9wdGlvbiBTZWxlY3RvciAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCFFTlRJVFkgJSBzZWxlY3QuZWxlbWVudCAgIklOQ0xVREUiID48IVslc2VsZWN0LmVsZW1lbnQ7WzwhRU5USVRZICUgc2VsZWN0LmNvbnRlbnQiKCAlb3B0Z3JvdXAucW5hbWU7IHwgJW9wdGlvbi5xbmFtZTsgKSsiPjwhRUxFTUVOVCAlc2VsZWN0LnFuYW1lOyAgJXNlbGVjdC5jb250ZW50OyA+PCEtLSBlbmQgb2Ygc2VsZWN0LmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBzZWxlY3QuYXR0bGlzdCAgIklOQ0xVREUiID48IVslc2VsZWN0LmF0dGxpc3Q7WzwhQVRUTElTVCAlc2VsZWN0LnFuYW1lOyVDb21tb24uYXR0cmliO25hbWUgICAgICAgICBDREFUQSAgICAgICAgICAgICAgICAgICAgI0lNUExJRURzaXplICAgICAgICAgJU51bWJlci5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEbXVsdGlwbGUgICAgICggbXVsdGlwbGUgKSAgICAgICAgICAgICAjSU1QTElFRGRpc2FibGVkICAgICAoIGRpc2FibGVkICkgICAgICAgICAgICAgI0lNUExJRUR0YWJpbmRleCAgICAgJU51bWJlci5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEPjwhLS0gZW5kIG9mIHNlbGVjdC5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gb3B0Z3JvdXA6IE9wdGlvbiBHcm91cCAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgb3B0Z3JvdXAuZWxlbWVudCAgIklOQ0xVREUiID48IVslb3B0Z3JvdXAuZWxlbWVudDtbPCFFTlRJVFkgJSBvcHRncm91cC5jb250ZW50ICAiKCAlb3B0aW9uLnFuYW1lOyApKyIgPjwhRUxFTUVOVCAlb3B0Z3JvdXAucW5hbWU7ICAlb3B0Z3JvdXAuY29udGVudDsgPjwhLS0gZW5kIG9mIG9wdGdyb3VwLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBvcHRncm91cC5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVvcHRncm91cC5hdHRsaXN0O1s8IUFUVExJU1QgJW9wdGdyb3VwLnFuYW1lOyVDb21tb24uYXR0cmliO2Rpc2FibGVkICAgICAoIGRpc2FibGVkICkgICAgICAgICAgICAgI0lNUExJRURsYWJlbCAgICAgICAgJVRleHQuZGF0YXR5cGU7ICAgICAgICAgICNSRVFVSVJFRD48IS0tIGVuZCBvZiBvcHRncm91cC5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gb3B0aW9uOiBTZWxlY3RhYmxlIENob2ljZSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgb3B0aW9uLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJW9wdGlvbi5lbGVtZW50O1s8IUVOVElUWSAlIG9wdGlvbi5jb250ZW50ICAiKCAjUENEQVRBICkiID48IUVMRU1FTlQgJW9wdGlvbi5xbmFtZTsgICVvcHRpb24uY29udGVudDsgPjwhLS0gZW5kIG9mIG9wdGlvbi5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgb3B0aW9uLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJW9wdGlvbi5hdHRsaXN0O1s8IUFUVExJU1QgJW9wdGlvbi5xbmFtZTslQ29tbW9uLmF0dHJpYjtzZWxlY3RlZCAgICAgKCBzZWxlY3RlZCApICAgICAgICAgICAgICNJTVBMSUVEZGlzYWJsZWQgICAgICggZGlzYWJsZWQgKSAgICAgICAgICAgICAjSU1QTElFRGxhYmVsICAgICAgICAlVGV4dC5kYXRhdHlwZTsgICAgICAgICAgI0lNUExJRUR2YWx1ZSAgICAgICAgQ0RBVEEgICAgICAgICAgICAgICAgICAgICNJTVBMSUVEPjwhLS0gZW5kIG9mIG9wdGlvbi5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gdGV4dGFyZWE6IE11bHRpLUxpbmUgVGV4dCBGaWVsZCAuLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgdGV4dGFyZWEuZWxlbWVudCAgIklOQ0xVREUiID48IVsldGV4dGFyZWEuZWxlbWVudDtbPCFFTlRJVFkgJSB0ZXh0YXJlYS5jb250ZW50ICAiKCAjUENEQVRBICkiID48IUVMRU1FTlQgJXRleHRhcmVhLnFuYW1lOyAgJXRleHRhcmVhLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiB0ZXh0YXJlYS5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgdGV4dGFyZWEuYXR0bGlzdCAgIklOQ0xVREUiID48IVsldGV4dGFyZWEuYXR0bGlzdDtbPCFBVFRMSVNUICV0ZXh0YXJlYS5xbmFtZTslQ29tbW9uLmF0dHJpYjtuYW1lICAgICAgICAgQ0RBVEEgICAgICAgICAgICAgICAgICAgICNJTVBMSUVEcm93cyAgICAgICAgICVOdW1iZXIuZGF0YXR5cGU7ICAgICAgICAjUkVRVUlSRURjb2xzICAgICAgICAgJU51bWJlci5kYXRhdHlwZTsgICAgICAgICNSRVFVSVJFRGRpc2FibGVkICAgICAoIGRpc2FibGVkICkgICAgICAgICAgICAgI0lNUExJRURyZWFkb25seSAgICAgKCByZWFkb25seSApICAgICAgICAgICAgICNJTVBMSUVEdGFiaW5kZXggICAgICVOdW1iZXIuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRGFjY2Vzc2tleSAgICAlQ2hhcmFjdGVyLmRhdGF0eXBlOyAgICAgI0lNUExJRUQ+PCEtLSBlbmQgb2YgdGV4dGFyZWEuYXR0bGlzdCAtLT5dXT4KCiAgICA8IS0tIGZpZWxkc2V0OiBGb3JtIENvbnRyb2wgR3JvdXAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tICNQQ0RBVEEgaXMgdG8gc29sdmUgdGhlIG1peGVkIGNvbnRlbnQgcHJvYmxlbSwKICAgICAgICAgcGVyIHNwZWNpZmljYXRpb24gb25seSB3aGl0ZXNwYWNlIGlzIGFsbG93ZWQKICAgIC0tPgoKICAgIDwhRU5USVRZICUgZmllbGRzZXQuZWxlbWVudCAgIklOQ0xVREUiID48IVslZmllbGRzZXQuZWxlbWVudDtbPCFFTlRJVFkgJSBmaWVsZHNldC5jb250ZW50IiggI1BDREFUQSB8ICVsZWdlbmQucW5hbWU7IHwgJUZsb3cubWl4OyApKiI+PCFFTEVNRU5UICVmaWVsZHNldC5xbmFtZTsgICVmaWVsZHNldC5jb250ZW50OyA+PCEtLSBlbmQgb2YgZmllbGRzZXQuZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIGZpZWxkc2V0LmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJWZpZWxkc2V0LmF0dGxpc3Q7WzwhQVRUTElTVCAlZmllbGRzZXQucW5hbWU7JUNvbW1vbi5hdHRyaWI7PjwhLS0gZW5kIG9mIGZpZWxkc2V0LmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBsZWdlbmQ6IEZpZWxkc2V0IExlZ2VuZCAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCFFTlRJVFkgJSBsZWdlbmQuZWxlbWVudCAgIklOQ0xVREUiID48IVslbGVnZW5kLmVsZW1lbnQ7WzwhRU5USVRZICUgbGVnZW5kLmNvbnRlbnQiKCAjUENEQVRBIHwgJUlubGluZS5taXg7ICkqIj48IUVMRU1FTlQgJWxlZ2VuZC5xbmFtZTsgICVsZWdlbmQuY29udGVudDsgPjwhLS0gZW5kIG9mIGxlZ2VuZC5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgbGVnZW5kLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJWxlZ2VuZC5hdHRsaXN0O1s8IUFUVExJU1QgJWxlZ2VuZC5xbmFtZTslQ29tbW9uLmF0dHJpYjthY2Nlc3NrZXkgICAgJUNoYXJhY3Rlci5kYXRhdHlwZTsgICAgICNJTVBMSUVEPjwhLS0gZW5kIG9mIGxlZ2VuZC5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gYnV0dG9uOiBQdXNoIEJ1dHRvbiAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgYnV0dG9uLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJWJ1dHRvbi5lbGVtZW50O1s8IUVOVElUWSAlIGJ1dHRvbi5jb250ZW50IiggI1BDREFUQQogICAgICB8ICVCbGtOb0Zvcm0ubWl4OwogICAgICB8ICVJbmxTdHJ1Y3QuY2xhc3M7CiAgICAgICVJbmxQaHJhcy5jbGFzczsKICAgICAgJUlubFByZXMuY2xhc3M7CiAgICAgICVJMThuLmNsYXNzOwogICAgICAlSW5sU3BlY2lhbC5jbGFzczsKICAgICAgJUlubGluZS5leHRyYTsgKSoiPjwhRUxFTUVOVCAlYnV0dG9uLnFuYW1lOyAgJWJ1dHRvbi5jb250ZW50OyA+PCEtLSBlbmQgb2YgYnV0dG9uLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBidXR0b24uYXR0bGlzdCAgIklOQ0xVREUiID48IVslYnV0dG9uLmF0dGxpc3Q7WzwhQVRUTElTVCAlYnV0dG9uLnFuYW1lOyVDb21tb24uYXR0cmliO25hbWUgICAgICAgICBDREFUQSAgICAgICAgICAgICAgICAgICAgI0lNUExJRUR2YWx1ZSAgICAgICAgQ0RBVEEgICAgICAgICAgICAgICAgICAgICNJTVBMSUVEdHlwZSAgICAgICAgICggYnV0dG9uIHwgc3VibWl0IHwgcmVzZXQgKSAnc3VibWl0J2Rpc2FibGVkICAgICAoIGRpc2FibGVkICkgICAgICAgICAgICAgI0lNUExJRUR0YWJpbmRleCAgICAgJU51bWJlci5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEYWNjZXNza2V5ICAgICVDaGFyYWN0ZXIuZGF0YXR5cGU7ICAgICAjSU1QTElFRD48IS0tIGVuZCBvZiBidXR0b24uYXR0bGlzdCAtLT5dXT4KCiAgICA8IS0tIGVuZCBvZiB4aHRtbC1mb3JtLTEubW9kIC0tPgo=
+<!-- ...................................................................... -->
+    <!-- XHTML Forms Module  .................................................. -->
+    <!-- file: xhtml-form-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-form-1.mod,v 1.1 2010/07/29 13:42:47 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Forms 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-form-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Forms
+
+            form, label, input, select, optgroup, option,
+            textarea, fieldset, legend, button
+
+         This module declares markup to provide support for online
+         forms, based on the features found in HTML 4 forms.
+    -->
+
+    <!-- declare qualified element type names:
+    -->
+    <!ENTITY % form.qname  "form" ><!ENTITY % label.qname  "label" ><!ENTITY % input.qname  "input" ><!ENTITY % select.qname  "select" ><!ENTITY % optgroup.qname  "optgroup" ><!ENTITY % option.qname  "option" ><!ENTITY % textarea.qname  "textarea" ><!ENTITY % fieldset.qname  "fieldset" ><!ENTITY % legend.qname  "legend" ><!ENTITY % button.qname  "button" >
+
+    <!-- %BlkNoForm.mix; includes all non-form block elements,
+         plus %Misc.class;
+    -->
+    <!ENTITY % BlkNoForm.mix"%Heading.class;
+      | %List.class;
+      | %BlkStruct.class;
+      %BlkPhras.class;
+      %BlkPres.class;
+      %Table.class;
+      %Block.extra;
+      %Misc.class;">
+
+    <!-- form: Form Element ................................ -->
+
+    <!ENTITY % form.element  "INCLUDE" ><![%form.element;[<!ENTITY % form.content"( %BlkNoForm.mix;
+      | %fieldset.qname; )+"><!ELEMENT %form.qname;  %form.content; ><!-- end of form.element -->]]>
+
+    <!ENTITY % form.attlist  "INCLUDE" ><![%form.attlist;[<!ATTLIST %form.qname;%Common.attrib;action       %URI.datatype;           #REQUIREDmethod       ( get | post )           'get'name         CDATA                    #IMPLIEDenctype      %ContentType.datatype;   'application/x-www-form-urlencoded'accept-charset %Charsets.datatype;    #IMPLIEDaccept       %ContentTypes.datatype;  #IMPLIED><!-- end of form.attlist -->]]>
+
+    <!-- label: Form Field Label Text ...................... -->
+
+    <!-- Each label must not contain more than ONE field
+    -->
+
+    <!ENTITY % label.element  "INCLUDE" ><![%label.element;[<!ENTITY % label.content"( #PCDATA
+      | %input.qname; | %select.qname; | %textarea.qname; | %button.qname;
+      | %InlStruct.class;
+      %InlPhras.class;
+      %I18n.class;
+      %InlPres.class;
+      %Anchor.class;
+      %InlSpecial.class;
+      %Inline.extra;
+      %Misc.class; )*"><!ELEMENT %label.qname;  %label.content; ><!-- end of label.element -->]]>
+
+    <!ENTITY % label.attlist  "INCLUDE" ><![%label.attlist;[<!ATTLIST %label.qname;%Common.attrib;for          IDREF                    #IMPLIEDaccesskey    %Character.datatype;     #IMPLIED><!-- end of label.attlist -->]]>
+
+    <!-- input: Form Control ............................... -->
+
+    <!ENTITY % input.element  "INCLUDE" ><![%input.element;[<!ENTITY % input.content  "EMPTY" ><!ELEMENT %input.qname;  %input.content; ><!-- end of input.element -->]]>
+
+    <!ENTITY % input.attlist  "INCLUDE" ><![%input.attlist;[<!ENTITY % InputType.class"( text | password | checkbox | radio | submit
+      | reset | file | hidden | image | button )"><!-- attribute 'name' required for all but submit & reset
+-->
+    <!ATTLIST %input.qname;%Common.attrib;type         %InputType.class;        'text'name         CDATA                    #IMPLIEDvalue        CDATA                    #IMPLIEDchecked      ( checked )              #IMPLIEDdisabled     ( disabled )             #IMPLIEDreadonly     ( readonly )             #IMPLIEDsize         %Number.datatype;        #IMPLIEDmaxlength    %Number.datatype;        #IMPLIEDsrc          %URI.datatype;           #IMPLIEDalt          %Text.datatype;          #IMPLIEDtabindex     %Number.datatype;        #IMPLIEDaccesskey    %Character.datatype;     #IMPLIEDaccept       %ContentTypes.datatype;  #IMPLIED><!-- end of input.attlist -->]]>
+
+    <!-- select: Option Selector ........................... -->
+
+    <!ENTITY % select.element  "INCLUDE" ><![%select.element;[<!ENTITY % select.content"( %optgroup.qname; | %option.qname; )+"><!ELEMENT %select.qname;  %select.content; ><!-- end of select.element -->]]>
+
+    <!ENTITY % select.attlist  "INCLUDE" ><![%select.attlist;[<!ATTLIST %select.qname;%Common.attrib;name         CDATA                    #IMPLIEDsize         %Number.datatype;        #IMPLIEDmultiple     ( multiple )             #IMPLIEDdisabled     ( disabled )             #IMPLIEDtabindex     %Number.datatype;        #IMPLIED><!-- end of select.attlist -->]]>
+
+    <!-- optgroup: Option Group ............................ -->
+
+    <!ENTITY % optgroup.element  "INCLUDE" ><![%optgroup.element;[<!ENTITY % optgroup.content  "( %option.qname; )+" ><!ELEMENT %optgroup.qname;  %optgroup.content; ><!-- end of optgroup.element -->]]>
+
+    <!ENTITY % optgroup.attlist  "INCLUDE" ><![%optgroup.attlist;[<!ATTLIST %optgroup.qname;%Common.attrib;disabled     ( disabled )             #IMPLIEDlabel        %Text.datatype;          #REQUIRED><!-- end of optgroup.attlist -->]]>
+
+    <!-- option: Selectable Choice ......................... -->
+
+    <!ENTITY % option.element  "INCLUDE" ><![%option.element;[<!ENTITY % option.content  "( #PCDATA )" ><!ELEMENT %option.qname;  %option.content; ><!-- end of option.element -->]]>
+
+    <!ENTITY % option.attlist  "INCLUDE" ><![%option.attlist;[<!ATTLIST %option.qname;%Common.attrib;selected     ( selected )             #IMPLIEDdisabled     ( disabled )             #IMPLIEDlabel        %Text.datatype;          #IMPLIEDvalue        CDATA                    #IMPLIED><!-- end of option.attlist -->]]>
+
+    <!-- textarea: Multi-Line Text Field ................... -->
+
+    <!ENTITY % textarea.element  "INCLUDE" ><![%textarea.element;[<!ENTITY % textarea.content  "( #PCDATA )" ><!ELEMENT %textarea.qname;  %textarea.content; ><!-- end of textarea.element -->]]>
+
+    <!ENTITY % textarea.attlist  "INCLUDE" ><![%textarea.attlist;[<!ATTLIST %textarea.qname;%Common.attrib;name         CDATA                    #IMPLIEDrows         %Number.datatype;        #REQUIREDcols         %Number.datatype;        #REQUIREDdisabled     ( disabled )             #IMPLIEDreadonly     ( readonly )             #IMPLIEDtabindex     %Number.datatype;        #IMPLIEDaccesskey    %Character.datatype;     #IMPLIED><!-- end of textarea.attlist -->]]>
+
+    <!-- fieldset: Form Control Group ...................... -->
+
+    <!-- #PCDATA is to solve the mixed content problem,
+         per specification only whitespace is allowed
+    -->
+
+    <!ENTITY % fieldset.element  "INCLUDE" ><![%fieldset.element;[<!ENTITY % fieldset.content"( #PCDATA | %legend.qname; | %Flow.mix; )*"><!ELEMENT %fieldset.qname;  %fieldset.content; ><!-- end of fieldset.element -->]]>
+
+    <!ENTITY % fieldset.attlist  "INCLUDE" ><![%fieldset.attlist;[<!ATTLIST %fieldset.qname;%Common.attrib;><!-- end of fieldset.attlist -->]]>
+
+    <!-- legend: Fieldset Legend ........................... -->
+
+    <!ENTITY % legend.element  "INCLUDE" ><![%legend.element;[<!ENTITY % legend.content"( #PCDATA | %Inline.mix; )*"><!ELEMENT %legend.qname;  %legend.content; ><!-- end of legend.element -->]]>
+
+    <!ENTITY % legend.attlist  "INCLUDE" ><![%legend.attlist;[<!ATTLIST %legend.qname;%Common.attrib;accesskey    %Character.datatype;     #IMPLIED><!-- end of legend.attlist -->]]>
+
+    <!-- button: Push Button ............................... -->
+
+    <!ENTITY % button.element  "INCLUDE" ><![%button.element;[<!ENTITY % button.content"( #PCDATA
+      | %BlkNoForm.mix;
+      | %InlStruct.class;
+      %InlPhras.class;
+      %InlPres.class;
+      %I18n.class;
+      %InlSpecial.class;
+      %Inline.extra; )*"><!ELEMENT %button.qname;  %button.content; ><!-- end of button.element -->]]>
+
+    <!ENTITY % button.attlist  "INCLUDE" ><![%button.attlist;[<!ATTLIST %button.qname;%Common.attrib;name         CDATA                    #IMPLIEDvalue        CDATA                    #IMPLIEDtype         ( button | submit | reset ) 'submit'disabled     ( disabled )             #IMPLIEDtabindex     %Number.datatype;        #IMPLIEDaccesskey    %Character.datatype;     #IMPLIED><!-- end of button.attlist -->]]>
+
+    <!-- end of xhtml-form-1.mod -->

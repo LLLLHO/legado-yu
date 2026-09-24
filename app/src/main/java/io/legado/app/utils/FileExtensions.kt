@@ -1,1 +1,99 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5GaWxlT3V0cHV0U3RyZWFtCgpmdW4gRmlsZS5nZXRGaWxlKHZhcmFyZyBzdWJEaXJGaWxlczogU3RyaW5nKTogRmlsZSB7CiAgICB2YWwgcGF0aCA9IEZpbGVVdGlscy5nZXRQYXRoKHRoaXMsICpzdWJEaXJGaWxlcykKICAgIHJldHVybiBGaWxlKHBhdGgpCn0KCmZ1biBGaWxlLmV4aXN0cyh2YXJhcmcgc3ViRGlyRmlsZXM6IFN0cmluZyk6IEJvb2xlYW4gewogICAgcmV0dXJuIGdldEZpbGUoKnN1YkRpckZpbGVzKS5leGlzdHMoKQp9CgpAVGhyb3dzKEV4Y2VwdGlvbjo6Y2xhc3MpCmZ1biBGaWxlLmxpc3RGaWxlRG9jcyhmaWx0ZXI6IEZpbGVEb2NGaWx0ZXI/ID0gbnVsbCk6IEFycmF5TGlzdDxGaWxlRG9jPiB7CiAgICB2YWwgZG9jTGlzdCA9IGFycmF5TGlzdE9mPEZpbGVEb2M+KCkKICAgIGxpc3RGaWxlcygpPy5mb3JFYWNoIHsKICAgICAgICB2YWwgaXRlbSA9IEZpbGVEb2MoCiAgICAgICAgICAgIGl0Lm5hbWUsCiAgICAgICAgICAgIGl0LmlzRGlyZWN0b3J5LAogICAgICAgICAgICBpdC5sZW5ndGgoKSwKICAgICAgICAgICAgaXQubGFzdE1vZGlmaWVkKCksCiAgICAgICAgICAgIFVyaS5mcm9tRmlsZShpdCkKICAgICAgICApCiAgICAgICAgaWYgKGZpbHRlciA9PSBudWxsIHx8IGZpbHRlci5pbnZva2UoaXRlbSkpIHsKICAgICAgICAgICAgZG9jTGlzdC5hZGQoaXRlbSkKICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gZG9jTGlzdAp9CgpmdW4gRmlsZS5jcmVhdGVGaWxlSWZOb3RFeGlzdCgpOiBGaWxlIHsKICAgIGlmICghZXhpc3RzKCkpIHsKICAgICAgICBwYXJlbnRGaWxlPy5jcmVhdGVGb2xkZXJJZk5vdEV4aXN0KCkKICAgICAgICBjcmVhdGVOZXdGaWxlKCkKICAgIH0KICAgIHJldHVybiB0aGlzCn0KCmZ1biBGaWxlLmNyZWF0ZUZpbGVSZXBsYWNlKCk6IEZpbGUgewogICAgaWYgKCFleGlzdHMoKSkgewogICAgICAgIHBhcmVudD8ubGV0IHsKICAgICAgICAgICAgRmlsZShpdCkubWtkaXJzKCkKICAgICAgICB9CiAgICAgICAgY3JlYXRlTmV3RmlsZSgpCiAgICB9IGVsc2UgewogICAgICAgIGRlbGV0ZSgpCiAgICAgICAgY3JlYXRlTmV3RmlsZSgpCiAgICB9CiAgICByZXR1cm4gdGhpcwp9CgpmdW4gRmlsZS5jcmVhdGVGb2xkZXJJZk5vdEV4aXN0KCk6IEZpbGUgewogICAgaWYgKCFleGlzdHMoKSkgewogICAgICAgIG1rZGlycygpCiAgICB9CiAgICByZXR1cm4gdGhpcwp9CgpmdW4gRmlsZS5jcmVhdGVGb2xkZXJSZXBsYWNlKCk6IEZpbGUgewogICAgaWYgKGV4aXN0cygpKSB7CiAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZSh0aGlzLCB0cnVlKQogICAgfQogICAgbWtkaXJzKCkKICAgIHJldHVybiB0aGlzCn0KCmZ1biBGaWxlLmNoZWNrV3JpdGUoKTogQm9vbGVhbiB7CiAgICB2YXIgZmlsZTogRmlsZT8gPSBudWxsCiAgICByZXR1cm4gdHJ5IHsKICAgICAgICB2YWwgZmlsZW5hbWUgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKS50b1N0cmluZygpCiAgICAgICAgZmlsZSA9IEZpbGVVdGlscy5jcmVhdGVGaWxlSWZOb3RFeGlzdCh0aGlzLCBmaWxlbmFtZSkKICAgICAgICBmaWxlLm91dHB1dFN0cmVhbSgpLmJ1ZmZlcmVkV3JpdGVyKCkudXNlIHsgaXQud3JpdGUoZmlsZW5hbWUpIH0KICAgICAgICBmaWxlLmlucHV0U3RyZWFtKCkuYnVmZmVyZWRSZWFkZXIoKS51c2UgeyBpdC5yZWFkVGV4dCgpID09IGZpbGVuYW1lIH0KICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgIGZhbHNlCiAgICB9IGZpbmFsbHkgewogICAgICAgIGZpbGU/LmRlbGV0ZSgpCiAgICB9Cn0KCmZ1biBGaWxlLm91dHB1dFN0cmVhbShhcHBlbmQ6IEJvb2xlYW4gPSBmYWxzZSk6IEZpbGVPdXRwdXRTdHJlYW0gewogICAgcmV0dXJuIEZpbGVPdXRwdXRTdHJlYW0odGhpcywgYXBwZW5kKQp9CgpmdW4gRmlsZS5pc1NhbWVPclN1YkZpbGVPZihwYXJlbnQ6IEZpbGUpOiBCb29sZWFuIHsKICAgIHZhbCBjaGlsZFBhdGggPSBjYW5vbmljYWxQYXRoCiAgICB2YWwgcGFyZW50UGF0aCA9IHBhcmVudC5jYW5vbmljYWxQYXRoCiAgICB2YWwgcGFyZW50UHJlZml4ID0gaWYgKHBhcmVudFBhdGguZW5kc1dpdGgoRmlsZS5zZXBhcmF0b3IpKSB7CiAgICAgICAgcGFyZW50UGF0aAogICAgfSBlbHNlIHsKICAgICAgICBwYXJlbnRQYXRoICsgRmlsZS5zZXBhcmF0b3IKICAgIH0KICAgIHJldHVybiBjaGlsZFBhdGggPT0gcGFyZW50UGF0aCB8fCBjaGlsZFBhdGguc3RhcnRzV2l0aChwYXJlbnRQcmVmaXgpCn0K
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import android.net.Uri
+import java.io.File
+import java.io.FileOutputStream
+
+fun File.getFile(vararg subDirFiles: String): File {
+    val path = FileUtils.getPath(this, *subDirFiles)
+    return File(path)
+}
+
+fun File.exists(vararg subDirFiles: String): Boolean {
+    return getFile(*subDirFiles).exists()
+}
+
+@Throws(Exception::class)
+fun File.listFileDocs(filter: FileDocFilter? = null): ArrayList<FileDoc> {
+    val docList = arrayListOf<FileDoc>()
+    listFiles()?.forEach {
+        val item = FileDoc(
+            it.name,
+            it.isDirectory,
+            it.length(),
+            it.lastModified(),
+            Uri.fromFile(it)
+        )
+        if (filter == null || filter.invoke(item)) {
+            docList.add(item)
+        }
+    }
+    return docList
+}
+
+fun File.createFileIfNotExist(): File {
+    if (!exists()) {
+        parentFile?.createFolderIfNotExist()
+        createNewFile()
+    }
+    return this
+}
+
+fun File.createFileReplace(): File {
+    if (!exists()) {
+        parent?.let {
+            File(it).mkdirs()
+        }
+        createNewFile()
+    } else {
+        delete()
+        createNewFile()
+    }
+    return this
+}
+
+fun File.createFolderIfNotExist(): File {
+    if (!exists()) {
+        mkdirs()
+    }
+    return this
+}
+
+fun File.createFolderReplace(): File {
+    if (exists()) {
+        FileUtils.delete(this, true)
+    }
+    mkdirs()
+    return this
+}
+
+fun File.checkWrite(): Boolean {
+    var file: File? = null
+    return try {
+        val filename = System.currentTimeMillis().toString()
+        file = FileUtils.createFileIfNotExist(this, filename)
+        file.outputStream().bufferedWriter().use { it.write(filename) }
+        file.inputStream().bufferedReader().use { it.readText() == filename }
+    } catch (e: Exception) {
+        false
+    } finally {
+        file?.delete()
+    }
+}
+
+fun File.outputStream(append: Boolean = false): FileOutputStream {
+    return FileOutputStream(this, append)
+}
+
+fun File.isSameOrSubFileOf(parent: File): Boolean {
+    val childPath = canonicalPath
+    val parentPath = parent.canonicalPath
+    val parentPrefix = if (parentPath.endsWith(File.separator)) {
+        parentPath
+    } else {
+        parentPath + File.separator
+    }
+    return childPath == parentPath || childPath.startsWith(parentPrefix)
+}

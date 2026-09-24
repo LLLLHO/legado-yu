@@ -1,1 +1,36 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLmNhbnZhc3JlY29yZGVyCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5DYWxsU3VwZXIKCmFic3RyYWN0IGNsYXNzIEJhc2VDYW52YXNSZWNvcmRlciA6IENhbnZhc1JlY29yZGVyIHsKCiAgICBASnZtRmllbGQKICAgIHByb3RlY3RlZCB2YXIgaXNEaXJ0eSA9IHRydWUKCiAgICBvdmVycmlkZSBmdW4gaW52YWxpZGF0ZSgpIHsKICAgICAgICBpc0RpcnR5ID0gdHJ1ZQogICAgfQoKICAgIEBDYWxsU3VwZXIKICAgIG92ZXJyaWRlIGZ1biByZWN5Y2xlKCkgewogICAgICAgIGlzRGlydHkgPSB0cnVlCiAgICB9CgogICAgQENhbGxTdXBlcgogICAgb3ZlcnJpZGUgZnVuIGVuZFJlY29yZGluZygpIHsKICAgICAgICBpc0RpcnR5ID0gZmFsc2UKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gaXNEaXJ0eSgpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gaXNEaXJ0eQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBpc0xvY2tlZCgpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gZmFsc2UKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gbmVlZFJlY29yZCgpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gaXNEaXJ0eSgpICYmICFpc0xvY2tlZCgpCiAgICB9Cgp9Cg==
+package io.legado.app.utils.canvasrecorder
+
+import androidx.annotation.CallSuper
+
+abstract class BaseCanvasRecorder : CanvasRecorder {
+
+    @JvmField
+    protected var isDirty = true
+
+    override fun invalidate() {
+        isDirty = true
+    }
+
+    @CallSuper
+    override fun recycle() {
+        isDirty = true
+    }
+
+    @CallSuper
+    override fun endRecording() {
+        isDirty = false
+    }
+
+    override fun isDirty(): Boolean {
+        return isDirty
+    }
+
+    override fun isLocked(): Boolean {
+        return false
+    }
+
+    override fun needRecord(): Boolean {
+        return isDirty() && !isLocked()
+    }
+
+}

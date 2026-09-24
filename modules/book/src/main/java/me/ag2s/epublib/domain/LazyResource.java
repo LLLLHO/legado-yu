@@ -1,1 +1,145 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGFuZHJvaWQudXRpbC5Mb2c7CgppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlJbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb247CmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtOwoKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi51dGlsLklPVXRpbDsKCi8qKgogKiBBIFJlc291cmNlIHRoYXQgbG9hZHMgaXRzIGRhdGEgb25seSBvbi1kZW1hbmQgZnJvbSBhIEVQVUIgYm9vayBmaWxlLgogKiBUaGlzIHdheSBsYXJnZXIgYm9va3MgY2FuIGZpdCBpbnRvIG1lbW9yeSBhbmQgY2FuIGJlIG9wZW5lZCBmYXN0ZXIuCiAqLwpwdWJsaWMgY2xhc3MgTGF6eVJlc291cmNlIGV4dGVuZHMgUmVzb3VyY2UgewoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGxvbmcgc2VyaWFsVmVyc2lvblVJRCA9IDUwODk0MDA0NzIzNTIwMDI4NjZMOwogICAgcHJpdmF0ZSBmaW5hbCBTdHJpbmcgVEFHID0gZ2V0Q2xhc3MoKS5nZXROYW1lKCk7CgogICAgcHJpdmF0ZSBmaW5hbCBMYXp5UmVzb3VyY2VQcm92aWRlciByZXNvdXJjZVByb3ZpZGVyOwogICAgcHJpdmF0ZSBmaW5hbCBsb25nIGNhY2hlZFNpemU7CgogICAgLyoqCiAgICAgKiBDcmVhdGVzIGEgbGF6eSByZXNvdXJjZSwgd2hlbiB0aGUgc2l6ZSBpcyB1bmtub3duLgogICAgICoKICAgICAqIEBwYXJhbSByZXNvdXJjZVByb3ZpZGVyIFRoZSByZXNvdXJjZSBwcm92aWRlciBsb2FkcyBkYXRhIG9uIGRlbWFuZC4KICAgICAqIEBwYXJhbSBocmVmICAgICAgICAgICAgIFRoZSByZXNvdXJjZSdzIGhyZWYgd2l0aGluIHRoZSBlcHViLgogICAgICovCiAgICBwdWJsaWMgTGF6eVJlc291cmNlKExhenlSZXNvdXJjZVByb3ZpZGVyIHJlc291cmNlUHJvdmlkZXIsIFN0cmluZyBocmVmKSB7CiAgICAgICAgdGhpcyhyZXNvdXJjZVByb3ZpZGVyLCAtMSwgaHJlZik7CiAgICB9CgogICAgcHVibGljIExhenlSZXNvdXJjZShMYXp5UmVzb3VyY2VQcm92aWRlciByZXNvdXJjZVByb3ZpZGVyLCBTdHJpbmcgaHJlZiwgU3RyaW5nIG9yaWdpbmFsSHJlZikgewogICAgICAgIHRoaXMocmVzb3VyY2VQcm92aWRlciwgLTEsIGhyZWYsIG9yaWdpbmFsSHJlZik7CiAgICB9CgogICAgLyoqCiAgICAgKiBDcmVhdGVzIGEgTGF6eSByZXNvdXJjZSwgYnkgbm90IGFjdHVhbGx5IGxvYWRpbmcgdGhlIGRhdGEgZm9yIHRoaXMgZW50cnkuCiAgICAgKiA8cD4KICAgICAqIFRoZSBkYXRhIHdpbGwgYmUgbG9hZGVkIG9uIHRoZSBmaXJzdCBjYWxsIHRvIGdldERhdGEoKQogICAgICoKICAgICAqIEBwYXJhbSByZXNvdXJjZVByb3ZpZGVyIFRoZSByZXNvdXJjZSBwcm92aWRlciBsb2FkcyBkYXRhIG9uIGRlbWFuZC4KICAgICAqIEBwYXJhbSBzaXplICAgICAgICAgICAgIFRoZSBzaXplIG9mIHRoaXMgcmVzb3VyY2UuCiAgICAgKiBAcGFyYW0gaHJlZiAgICAgICAgICAgICBUaGUgcmVzb3VyY2UncyBocmVmIHdpdGhpbiB0aGUgZXB1Yi4KICAgICAqLwogICAgcHVibGljIExhenlSZXNvdXJjZSgKICAgICAgICAgICAgTGF6eVJlc291cmNlUHJvdmlkZXIgcmVzb3VyY2VQcm92aWRlciwgbG9uZyBzaXplLCBTdHJpbmcgaHJlZikgewogICAgICAgIHN1cGVyKG51bGwsIG51bGwsIGhyZWYsIE1lZGlhVHlwZXMuZGV0ZXJtaW5lTWVkaWFUeXBlKGhyZWYpKTsKICAgICAgICB0aGlzLnJlc291cmNlUHJvdmlkZXIgPSByZXNvdXJjZVByb3ZpZGVyOwogICAgICAgIHRoaXMuY2FjaGVkU2l6ZSA9IHNpemU7CiAgICB9CgogICAgcHVibGljIExhenlSZXNvdXJjZSgKICAgICAgICAgICAgTGF6eVJlc291cmNlUHJvdmlkZXIgcmVzb3VyY2VQcm92aWRlciwgbG9uZyBzaXplLCBTdHJpbmcgaHJlZiwgU3RyaW5nIG9yaWdpbmFsSHJlZikgewogICAgICAgIHN1cGVyKG51bGwsIG51bGwsIGhyZWYsIG9yaWdpbmFsSHJlZiwgTWVkaWFUeXBlcy5kZXRlcm1pbmVNZWRpYVR5cGUoaHJlZikpOwogICAgICAgIHRoaXMucmVzb3VyY2VQcm92aWRlciA9IHJlc291cmNlUHJvdmlkZXI7CiAgICAgICAgdGhpcy5jYWNoZWRTaXplID0gc2l6ZTsKICAgIH0KCiAgICAvKioKICAgICAqIEdldHMgdGhlIGNvbnRlbnRzIG9mIHRoZSBSZXNvdXJjZSBhcyBhbiBJbnB1dFN0cmVhbS4KICAgICAqCiAgICAgKiBAcmV0dXJuIFRoZSBjb250ZW50cyBvZiB0aGUgUmVzb3VyY2UuCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uIElPRXhjZXB0aW9uCiAgICAgKi8KICAgIHB1YmxpYyBJbnB1dFN0cmVhbSBnZXRJbnB1dFN0cmVhbSgpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgaWYgKGlzSW5pdGlhbGl6ZWQoKSkgewogICAgICAgICAgICByZXR1cm4gbmV3IEJ5dGVBcnJheUlucHV0U3RyZWFtKGdldERhdGEoKSk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuIHJlc291cmNlUHJvdmlkZXIuZ2V0UmVzb3VyY2VTdHJlYW0odGhpcy5vcmlnaW5hbEhyZWYpOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIEluaXRpYWxpemVzIHRoZSByZXNvdXJjZSBieSBsb2FkaW5nIGl0cyBkYXRhIGludG8gbWVtb3J5LgogICAgICoKICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gSU9FeGNlcHRpb24KICAgICAqLwogICAgcHVibGljIHZvaWQgaW5pdGlhbGl6ZSgpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgZ2V0RGF0YSgpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIGNvbnRlbnRzIG9mIHRoZSByZXNvdXJjZSBhcyBhIGJ5dGVbXQogICAgICogPHA+CiAgICAgKiBJZiB0aGlzIHJlc291cmNlIHdhcyBsYXp5LWxvYWRlZCBhbmQgdGhlIGRhdGEgd2FzIG5vdCB5ZXQgbG9hZGVkLAogICAgICogaXQgd2lsbCBiZSBsb2FkZWQgaW50byBtZW1vcnkgYXQgdGhpcyBwb2ludC4KICAgICAqIFRoaXMgaW5jbHVkZWQgb3BlbmluZyB0aGUgemlwIGZpbGUsIHNvIGV4cGVjdCBhIGZpcnN0IGxvYWQgdG8gYmUgc2xvdy4KICAgICAqCiAgICAgKiBAcmV0dXJuIFRoZSBjb250ZW50cyBvZiB0aGUgcmVzb3VyY2UKICAgICAqLwogICAgcHVibGljIGJ5dGVbXSBnZXREYXRhKCkgdGhyb3dzIElPRXhjZXB0aW9uIHsKCiAgICAgICAgaWYgKGRhdGEgPT0gbnVsbCkgewoKICAgICAgICAgICAgTG9nLmQoVEFHLCAiSW5pdGlhbGl6aW5nIGxhenkgcmVzb3VyY2U6ICIgKyB0aGlzLmdldEhyZWYoKSk7CgogICAgICAgICAgICBJbnB1dFN0cmVhbSBpbiA9IHJlc291cmNlUHJvdmlkZXIuZ2V0UmVzb3VyY2VTdHJlYW0odGhpcy5vcmlnaW5hbEhyZWYpOwogICAgICAgICAgICBieXRlW10gcmVhZERhdGEgPSBJT1V0aWwudG9CeXRlQXJyYXkoaW4sIChpbnQpIHRoaXMuY2FjaGVkU2l6ZSk7CiAgICAgICAgICAgIGlmIChyZWFkRGF0YSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBuZXcgSU9FeGNlcHRpb24oCiAgICAgICAgICAgICAgICAgICAgICAgICJDb3VsZCBub3QgbG9hZCB0aGUgY29udGVudHMgb2YgcmVzb3VyY2U6ICIgKyB0aGlzLmdldEhyZWYoKSk7CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB0aGlzLmRhdGEgPSByZWFkRGF0YTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaW4uY2xvc2UoKTsKICAgICAgICB9CgogICAgICAgIHJldHVybiBkYXRhOwogICAgfQoKICAgIC8qKgogICAgICogVGVsbHMgdGhpcyByZXNvdXJjZSB0byByZWxlYXNlIGl0cyBjYWNoZWQgZGF0YS4KICAgICAqIDxwPgogICAgICogSWYgdGhpcyByZXNvdXJjZSB3YXMgbm90IGxhenktbG9hZGVkLCB0aGlzIGlzIGEgbm8tb3AuCiAgICAgKi8KICAgIHB1YmxpYyB2b2lkIGNsb3NlKCkgewogICAgICAgIGlmICh0aGlzLnJlc291cmNlUHJvdmlkZXIgIT0gbnVsbCkgewogICAgICAgICAgICB0aGlzLmRhdGEgPSBudWxsOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFJldHVybnMgaWYgdGhlIGRhdGEgZm9yIHRoaXMgcmVzb3VyY2UgaGFzIGJlZW4gbG9hZGVkIGludG8gbWVtb3J5LgogICAgICoKICAgICAqIEByZXR1cm4gdHJ1ZSBpZiBkYXRhIHdhcyBsb2FkZWQuCiAgICAgKi8KICAgIHB1YmxpYyBib29sZWFuIGlzSW5pdGlhbGl6ZWQoKSB7CiAgICAgICAgcmV0dXJuIGRhdGEgIT0gbnVsbDsKICAgIH0KCiAgICAvKioKICAgICAqIFJldHVybnMgdGhlIHNpemUgb2YgdGhpcyByZXNvdXJjZSBpbiBieXRlcy4KICAgICAqCiAgICAgKiBAcmV0dXJuIHRoZSBzaXplLgogICAgICovCiAgICBwdWJsaWMgbG9uZyBnZXRTaXplKCkgewogICAgICAgIGlmIChkYXRhICE9IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuIGRhdGEubGVuZ3RoOwogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIGNhY2hlZFNpemU7CiAgICB9Cn0K
+package me.ag2s.epublib.domain;
+
+import android.util.Log;
+
+import java.io.ByteArrayInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+
+import me.ag2s.epublib.util.IOUtil;
+
+/**
+ * A Resource that loads its data only on-demand from a EPUB book file.
+ * This way larger books can fit into memory and can be opened faster.
+ */
+public class LazyResource extends Resource {
+
+    private static final long serialVersionUID = 5089400472352002866L;
+    private final String TAG = getClass().getName();
+
+    private final LazyResourceProvider resourceProvider;
+    private final long cachedSize;
+
+    /**
+     * Creates a lazy resource, when the size is unknown.
+     *
+     * @param resourceProvider The resource provider loads data on demand.
+     * @param href             The resource's href within the epub.
+     */
+    public LazyResource(LazyResourceProvider resourceProvider, String href) {
+        this(resourceProvider, -1, href);
+    }
+
+    public LazyResource(LazyResourceProvider resourceProvider, String href, String originalHref) {
+        this(resourceProvider, -1, href, originalHref);
+    }
+
+    /**
+     * Creates a Lazy resource, by not actually loading the data for this entry.
+     * <p>
+     * The data will be loaded on the first call to getData()
+     *
+     * @param resourceProvider The resource provider loads data on demand.
+     * @param size             The size of this resource.
+     * @param href             The resource's href within the epub.
+     */
+    public LazyResource(
+            LazyResourceProvider resourceProvider, long size, String href) {
+        super(null, null, href, MediaTypes.determineMediaType(href));
+        this.resourceProvider = resourceProvider;
+        this.cachedSize = size;
+    }
+
+    public LazyResource(
+            LazyResourceProvider resourceProvider, long size, String href, String originalHref) {
+        super(null, null, href, originalHref, MediaTypes.determineMediaType(href));
+        this.resourceProvider = resourceProvider;
+        this.cachedSize = size;
+    }
+
+    /**
+     * Gets the contents of the Resource as an InputStream.
+     *
+     * @return The contents of the Resource.
+     * @throws IOException IOException
+     */
+    public InputStream getInputStream() throws IOException {
+        if (isInitialized()) {
+            return new ByteArrayInputStream(getData());
+        } else {
+            return resourceProvider.getResourceStream(this.originalHref);
+        }
+    }
+
+    /**
+     * Initializes the resource by loading its data into memory.
+     *
+     * @throws IOException IOException
+     */
+    public void initialize() throws IOException {
+        getData();
+    }
+
+    /**
+     * The contents of the resource as a byte[]
+     * <p>
+     * If this resource was lazy-loaded and the data was not yet loaded,
+     * it will be loaded into memory at this point.
+     * This included opening the zip file, so expect a first load to be slow.
+     *
+     * @return The contents of the resource
+     */
+    public byte[] getData() throws IOException {
+
+        if (data == null) {
+
+            Log.d(TAG, "Initializing lazy resource: " + this.getHref());
+
+            InputStream in = resourceProvider.getResourceStream(this.originalHref);
+            byte[] readData = IOUtil.toByteArray(in, (int) this.cachedSize);
+            if (readData == null) {
+                throw new IOException(
+                        "Could not load the contents of resource: " + this.getHref());
+            } else {
+                this.data = readData;
+            }
+
+            in.close();
+        }
+
+        return data;
+    }
+
+    /**
+     * Tells this resource to release its cached data.
+     * <p>
+     * If this resource was not lazy-loaded, this is a no-op.
+     */
+    public void close() {
+        if (this.resourceProvider != null) {
+            this.data = null;
+        }
+    }
+
+    /**
+     * Returns if the data for this resource has been loaded into memory.
+     *
+     * @return true if data was loaded.
+     */
+    public boolean isInitialized() {
+        return data != null;
+    }
+
+    /**
+     * Returns the size of this resource in bytes.
+     *
+     * @return the size.
+     */
+    public long getSize() {
+        if (data != null) {
+            return data.length;
+        }
+
+        return cachedSize;
+    }
+}

@@ -1,1 +1,7 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wZXJtaXNzaW9uCgppbnRlcmZhY2UgT25QZXJtaXNzaW9uc0dyYW50ZWRDYWxsYmFjayB7CgogICAgZnVuIG9uUGVybWlzc2lvbnNHcmFudGVkKCkKCn0K
+package io.legado.app.lib.permission
+
+interface OnPermissionsGrantedCallback {
+
+    fun onPermissionsGranted()
+
+}

@@ -1,1 +1,153 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBvcmcuanNvbi5KU09OQXJyYXkKaW1wb3J0IG9yZy5qc29uLkpTT05FeGNlcHRpb24KaW1wb3J0IG9yZy5qc29uLkpTT05PYmplY3QKCmludGVybmFsIGRhdGEgY2xhc3MgQWlUb29sVmFsaWRhdGlvblJlc3VsdCgKICAgIHZhbCBvazogQm9vbGVhbiwKICAgIHZhbCBjYXRlZ29yeTogU3RyaW5nLAogICAgdmFsIG1lc3NhZ2U6IFN0cmluZywKICAgIHZhbCByZXRyeWFibGU6IEJvb2xlYW4gPSBmYWxzZQopIHsKICAgIGZ1biB0b0pzb24oKTogSlNPTk9iamVjdCB7CiAgICAgICAgcmV0dXJuIEpTT05PYmplY3QoKQogICAgICAgICAgICAucHV0KCJvayIsIG9rKQogICAgICAgICAgICAucHV0KCJjYXRlZ29yeSIsIGNhdGVnb3J5KQogICAgICAgICAgICAucHV0KCJtZXNzYWdlIiwgbWVzc2FnZSkKICAgICAgICAgICAgLnB1dCgicmV0cnlhYmxlIiwgcmV0cnlhYmxlKQogICAgfQp9CgppbnRlcm5hbCBvYmplY3QgQWlBZ2VudFZhbGlkYXRvciB7CgogICAgcHJpdmF0ZSB2YWwgd3JpdGVUb29sUHJlZml4ZXMgPSBsaXN0T2YoCiAgICAgICAgInNldF8iLAogICAgICAgICJjcmVhdGVfIiwKICAgICAgICAidXBkYXRlXyIsCiAgICAgICAgImRlbGV0ZV8iLAogICAgICAgICJtYW5hZ2VfIiwKICAgICAgICAidXBzZXJ0XyIsCiAgICAgICAgImFzc2lnbl8iLAogICAgICAgICJiYXRjaF8iLAogICAgICAgICJjbGVhcl8iCiAgICApCgogICAgZnVuIHZhbGlkYXRlVG9vbFJlc3VsdCgKICAgICAgICB0b29sQ2FsbDogQWlBZ2VudFRvb2xDYWxsLAogICAgICAgIHJlc3VsdDogU3RyaW5nCiAgICApOiBBaVRvb2xWYWxpZGF0aW9uUmVzdWx0IHsKICAgICAgICB2YWwgdHJpbW1lZCA9IHJlc3VsdC50cmltKCkKICAgICAgICBpZiAodHJpbW1lZC5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgcmV0dXJuIEFpVG9vbFZhbGlkYXRpb25SZXN1bHQoZmFsc2UsICJlbXB0eV9yZXN1bHQiLCAi5bel5YW36L+U5Zue5Li656m6IiwgcmV0cnlhYmxlID0gdHJ1ZSkKICAgICAgICB9CiAgICAgICAgdmFsIGpzb24gPSBwYXJzZUpzb24odHJpbW1lZCkgPzogcmV0dXJuIGlmIChpc1dyaXRlVG9vbCh0b29sQ2FsbC5uYW1lKSkgewogICAgICAgICAgICBBaVRvb2xWYWxpZGF0aW9uUmVzdWx0KGZhbHNlLCAiaW52YWxpZF9qc29uIiwgIuWGmeWFpeexu+W3peWFt+W/hemhu+i/lOWbnuWPr+agoemqjCBKU09OIiwgcmV0cnlhYmxlID0gZmFsc2UpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQWlUb29sVmFsaWRhdGlvblJlc3VsdCh0cnVlLCAidGV4dF9yZXN1bHQiLCAi5bel5YW36L+U5Zue6Z2eIEpTT04g5paH5pysIikKICAgICAgICB9CiAgICAgICAgdmFsIGV4cGxpY2l0T2sgPSB3aGVuIHsKICAgICAgICAgICAganNvbi5oYXMoIm9rIikgLT4ganNvbi5vcHRCb29sZWFuKCJvayIsIGZhbHNlKQogICAgICAgICAgICBqc29uLmhhcygic3VjY2VzcyIpIC0+IGpzb24ub3B0Qm9vbGVhbigic3VjY2VzcyIsIGZhbHNlKQogICAgICAgICAgICBlbHNlIC0+IG51bGwKICAgICAgICB9CiAgICAgICAgaWYgKGV4cGxpY2l0T2sgPT0gZmFsc2UpIHsKICAgICAgICAgICAgcmV0dXJuIEFpVG9vbFZhbGlkYXRpb25SZXN1bHQoCiAgICAgICAgICAgICAgICBvayA9IGZhbHNlLAogICAgICAgICAgICAgICAgY2F0ZWdvcnkgPSAidG9vbF9yZXBvcnRlZF9mYWlsdXJlIiwKICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSBqc29uLm9wdFN0cmluZygiZXJyb3IiKQogICAgICAgICAgICAgICAgICAgIC5pZkJsYW5rIHsganNvbi5vcHRTdHJpbmcoIm1lc3NhZ2UiKS5pZkJsYW5rIHsgIuW3peWFt+i/lOWbnuWksei0pSIgfSB9LAogICAgICAgICAgICAgICAgcmV0cnlhYmxlID0gaXNSZXRyeWFibGVGYWlsdXJlKGpzb24pCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgaWYgKGlzV3JpdGVUb29sKHRvb2xDYWxsLm5hbWUpKSB7CiAgICAgICAgICAgIHZhbCB3cml0ZVZhbGlkYXRpb24gPSB2YWxpZGF0ZVdyaXRlVG9vbCh0b29sQ2FsbC5uYW1lLCBqc29uKQogICAgICAgICAgICBpZiAoIXdyaXRlVmFsaWRhdGlvbi5vaykgcmV0dXJuIHdyaXRlVmFsaWRhdGlvbgogICAgICAgIH0KICAgICAgICByZXR1cm4gQWlUb29sVmFsaWRhdGlvblJlc3VsdCh0cnVlLCAib2siLCAi5bel5YW357uT5p6c6YCa6L+H5qCh6aqMIikKICAgIH0KCiAgICBmdW4gd3JhcEZhaWxlZFJlc3VsdCgKICAgICAgICByYXdSZXN1bHQ6IFN0cmluZywKICAgICAgICB2YWxpZGF0aW9uOiBBaVRvb2xWYWxpZGF0aW9uUmVzdWx0LAogICAgICAgIGF0dGVtcHQ6IEludCwKICAgICAgICBtYXhBdHRlbXB0czogSW50CiAgICApOiBTdHJpbmcgewogICAgICAgIHJldHVybiBKU09OT2JqZWN0KCkKICAgICAgICAgICAgLnB1dCgib2siLCBmYWxzZSkKICAgICAgICAgICAgLnB1dCgiZXJyb3IiLCB2YWxpZGF0aW9uLm1lc3NhZ2UpCiAgICAgICAgICAgIC5wdXQoInZhbGlkYXRpb24iLCB2YWxpZGF0aW9uLnRvSnNvbigpKQogICAgICAgICAgICAucHV0KCJhdHRlbXB0IiwgYXR0ZW1wdCkKICAgICAgICAgICAgLnB1dCgibWF4QXR0ZW1wdHMiLCBtYXhBdHRlbXB0cykKICAgICAgICAgICAgLnB1dCgicmF3UmVzdWx0IiwgcmF3UmVzdWx0LnRha2UoOF8wMDApKQogICAgICAgICAgICAudG9TdHJpbmcoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHZhbGlkYXRlV3JpdGVUb29sKG5hbWU6IFN0cmluZywganNvbjogSlNPTk9iamVjdCk6IEFpVG9vbFZhbGlkYXRpb25SZXN1bHQgewogICAgICAgIGlmIChuYW1lID09ICJzZXRfYXBwX3NldHRpbmdzX2JhdGNoIikgewogICAgICAgICAgICB2YWwgdG90YWwgPSBqc29uLm9wdEludCgidG90YWxDb3VudCIsIC0xKQogICAgICAgICAgICB2YWwgc3VjY2VzcyA9IGpzb24ub3B0SW50KCJzdWNjZXNzQ291bnQiLCAtMSkKICAgICAgICAgICAgaWYgKHRvdGFsID49IDAgJiYgc3VjY2VzcyAhPSB0b3RhbCkgewogICAgICAgICAgICAgICAgcmV0dXJuIEFpVG9vbFZhbGlkYXRpb25SZXN1bHQoCiAgICAgICAgICAgICAgICAgICAgb2sgPSBmYWxzZSwKICAgICAgICAgICAgICAgICAgICBjYXRlZ29yeSA9ICJwYXJ0aWFsX3dyaXRlIiwKICAgICAgICAgICAgICAgICAgICBtZXNzYWdlID0gIuaJuemHj+iuvue9ruWPquaIkOWKnyAkc3VjY2Vzcy8kdG90YWwiLAogICAgICAgICAgICAgICAgICAgIHJldHJ5YWJsZSA9IGZhbHNlCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKG5hbWUuc3RhcnRzV2l0aCgiYmF0Y2hfIikpIHsKICAgICAgICAgICAgdmFsIHRvdGFsID0ganNvbi5vcHRJbnQoInRvdGFsIiwganNvbi5vcHRJbnQoInRvdGFsQ291bnQiLCAtMSkpCiAgICAgICAgICAgIHZhbCBzdWNjZXNzID0ganNvbi5vcHRJbnQoInN1Y2Nlc3MiLCBqc29uLm9wdEludCgic3VjY2Vzc0NvdW50IiwgLTEpKQogICAgICAgICAgICBpZiAodG90YWwgPiAwICYmIHN1Y2Nlc3MgPj0gMCAmJiBzdWNjZXNzIDwgdG90YWwpIHsKICAgICAgICAgICAgICAgIHJldHVybiBBaVRvb2xWYWxpZGF0aW9uUmVzdWx0KGZhbHNlLCAicGFydGlhbF93cml0ZSIsICLmibnph4/lt6Xlhbflj6rmiJDlip8gJHN1Y2Nlc3MvJHRvdGFsIikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB2YWwgaGFzRXZpZGVuY2UgPSBqc29uLmhhcygiaXRlbSIpIHx8CiAgICAgICAgICAgICAgICBqc29uLmhhcygicmVzdWx0IikgfHwKICAgICAgICAgICAgICAgIGpzb24uaGFzKCJyZXN1bHRzIikgfHwKICAgICAgICAgICAgICAgIGpzb24uaGFzKCJpZCIpIHx8CiAgICAgICAgICAgICAgICBqc29uLmhhcygiY291bnQiKSB8fAogICAgICAgICAgICAgICAganNvbi5oYXMoInN1Y2Nlc3NDb3VudCIpIHx8CiAgICAgICAgICAgICAgICBqc29uLmhhcygid29ybGRCb29rSWQiKQogICAgICAgIGlmICghaGFzRXZpZGVuY2UpIHsKICAgICAgICAgICAgcmV0dXJuIEFpVG9vbFZhbGlkYXRpb25SZXN1bHQoCiAgICAgICAgICAgICAgICBvayA9IGZhbHNlLAogICAgICAgICAgICAgICAgY2F0ZWdvcnkgPSAid2Vha193cml0ZV9ldmlkZW5jZSIsCiAgICAgICAgICAgICAgICBtZXNzYWdlID0gIuWGmeWFpeexu+W3peWFt+e8uuWwkeWPr+aguOWvuee7k+aenOWtl+autSIsCiAgICAgICAgICAgICAgICByZXRyeWFibGUgPSBmYWxzZQogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIHJldHVybiBBaVRvb2xWYWxpZGF0aW9uUmVzdWx0KHRydWUsICJvayIsICLlhpnlhaXnu5PmnpzpgJrov4fmoKHpqowiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlSnNvbih2YWx1ZTogU3RyaW5nKTogSlNPTk9iamVjdD8gewogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIHZhbHVlLnN0YXJ0c1dpdGgoInsiKSAtPiBKU09OT2JqZWN0KHZhbHVlKQogICAgICAgICAgICAgICAgdmFsdWUuc3RhcnRzV2l0aCgiWyIpIC0+IEpTT05PYmplY3QoKS5wdXQoIml0ZW1zIiwgSlNPTkFycmF5KHZhbHVlKSkKICAgICAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgfSBjYXRjaCAoXzogSlNPTkV4Y2VwdGlvbikgewogICAgICAgICAgICBudWxsCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGlzV3JpdGVUb29sKG5hbWU6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB3cml0ZVRvb2xQcmVmaXhlcy5hbnkgeyBuYW1lLnN0YXJ0c1dpdGgoaXQpIH0gfHwKICAgICAgICAgICAgICAgIG5hbWUuY29udGFpbnMoIl9hc3NpZ25fIikgfHwKICAgICAgICAgICAgICAgIG5hbWUuY29udGFpbnMoIl9yb3V0ZSIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNSZXRyeWFibGVGYWlsdXJlKGpzb246IEpTT05PYmplY3QpOiBCb29sZWFuIHsKICAgICAgICB2YWwgZXJyb3IgPSBqc29uLm9wdFN0cmluZygiZXJyb3IiKS5sb3dlcmNhc2UoKQogICAgICAgIHJldHVybiAidGltZW91dCIgaW4gZXJyb3IgfHwKICAgICAgICAgICAgICAgICJ0aW1lZCBvdXQiIGluIGVycm9yIHx8CiAgICAgICAgICAgICAgICAiY29ubmVjdGlvbiIgaW4gZXJyb3IgfHwKICAgICAgICAgICAgICAgICJuZXR3b3JrIiBpbiBlcnJvciB8fAogICAgICAgICAgICAgICAgInJlc2V0IiBpbiBlcnJvciB8fAogICAgICAgICAgICAgICAgImFib3J0IiBpbiBlcnJvciB8fAogICAgICAgICAgICAgICAgIjQyOSIgaW4gZXJyb3IgfHwKICAgICAgICAgICAgICAgICJyYXRlIiBpbiBlcnJvcgogICAgfQp9Cg==
+package io.legado.app.help.ai
+
+import org.json.JSONArray
+import org.json.JSONException
+import org.json.JSONObject
+
+internal data class AiToolValidationResult(
+    val ok: Boolean,
+    val category: String,
+    val message: String,
+    val retryable: Boolean = false
+) {
+    fun toJson(): JSONObject {
+        return JSONObject()
+            .put("ok", ok)
+            .put("category", category)
+            .put("message", message)
+            .put("retryable", retryable)
+    }
+}
+
+internal object AiAgentValidator {
+
+    private val writeToolPrefixes = listOf(
+        "set_",
+        "create_",
+        "update_",
+        "delete_",
+        "manage_",
+        "upsert_",
+        "assign_",
+        "batch_",
+        "clear_"
+    )
+
+    fun validateToolResult(
+        toolCall: AiAgentToolCall,
+        result: String
+    ): AiToolValidationResult {
+        val trimmed = result.trim()
+        if (trimmed.isBlank()) {
+            return AiToolValidationResult(false, "empty_result", "工具返回为空", retryable = true)
+        }
+        val json = parseJson(trimmed) ?: return if (isWriteTool(toolCall.name)) {
+            AiToolValidationResult(false, "invalid_json", "写入类工具必须返回可校验 JSON", retryable = false)
+        } else {
+            AiToolValidationResult(true, "text_result", "工具返回非 JSON 文本")
+        }
+        val explicitOk = when {
+            json.has("ok") -> json.optBoolean("ok", false)
+            json.has("success") -> json.optBoolean("success", false)
+            else -> null
+        }
+        if (explicitOk == false) {
+            return AiToolValidationResult(
+                ok = false,
+                category = "tool_reported_failure",
+                message = json.optString("error")
+                    .ifBlank { json.optString("message").ifBlank { "工具返回失败" } },
+                retryable = isRetryableFailure(json)
+            )
+        }
+        if (isWriteTool(toolCall.name)) {
+            val writeValidation = validateWriteTool(toolCall.name, json)
+            if (!writeValidation.ok) return writeValidation
+        }
+        return AiToolValidationResult(true, "ok", "工具结果通过校验")
+    }
+
+    fun wrapFailedResult(
+        rawResult: String,
+        validation: AiToolValidationResult,
+        attempt: Int,
+        maxAttempts: Int
+    ): String {
+        return JSONObject()
+            .put("ok", false)
+            .put("error", validation.message)
+            .put("validation", validation.toJson())
+            .put("attempt", attempt)
+            .put("maxAttempts", maxAttempts)
+            .put("rawResult", rawResult.take(8_000))
+            .toString()
+    }
+
+    private fun validateWriteTool(name: String, json: JSONObject): AiToolValidationResult {
+        if (name == "set_app_settings_batch") {
+            val total = json.optInt("totalCount", -1)
+            val success = json.optInt("successCount", -1)
+            if (total >= 0 && success != total) {
+                return AiToolValidationResult(
+                    ok = false,
+                    category = "partial_write",
+                    message = "批量设置只成功 $success/$total",
+                    retryable = false
+                )
+            }
+        }
+        if (name.startsWith("batch_")) {
+            val total = json.optInt("total", json.optInt("totalCount", -1))
+            val success = json.optInt("success", json.optInt("successCount", -1))
+            if (total > 0 && success >= 0 && success < total) {
+                return AiToolValidationResult(false, "partial_write", "批量工具只成功 $success/$total")
+            }
+        }
+        val hasEvidence = json.has("item") ||
+                json.has("result") ||
+                json.has("results") ||
+                json.has("id") ||
+                json.has("count") ||
+                json.has("successCount") ||
+                json.has("worldBookId")
+        if (!hasEvidence) {
+            return AiToolValidationResult(
+                ok = false,
+                category = "weak_write_evidence",
+                message = "写入类工具缺少可核对结果字段",
+                retryable = false
+            )
+        }
+        return AiToolValidationResult(true, "ok", "写入结果通过校验")
+    }
+
+    private fun parseJson(value: String): JSONObject? {
+        return try {
+            when {
+                value.startsWith("{") -> JSONObject(value)
+                value.startsWith("[") -> JSONObject().put("items", JSONArray(value))
+                else -> null
+            }
+        } catch (_: JSONException) {
+            null
+        }
+    }
+
+    private fun isWriteTool(name: String): Boolean {
+        return writeToolPrefixes.any { name.startsWith(it) } ||
+                name.contains("_assign_") ||
+                name.contains("_route")
+    }
+
+    private fun isRetryableFailure(json: JSONObject): Boolean {
+        val error = json.optString("error").lowercase()
+        return "timeout" in error ||
+                "timed out" in error ||
+                "connection" in error ||
+                "network" in error ||
+                "reset" in error ||
+                "abort" in error ||
+                "429" in error ||
+                "rate" in error
+    }
+}

@@ -1,1 +1,30 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBJbmxpbmUgU3R5bGUgTW9kdWxlICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1pbmxzdHlsZS0xLm1vZAoKICAgICAgICAgVGhpcyBpcyBYSFRNTCwgYSByZWZvcm11bGF0aW9uIG9mIEhUTUwgYXMgYSBtb2R1bGFyIFhNTCBhcHBsaWNhdGlvbi4KICAgICAgICAgQ29weXJpZ2h0IDE5OTgtMjAwNSBXM0MgKE1JVCwgRVJDSU0sIEtlaW8pLCBBbGwgUmlnaHRzIFJlc2VydmVkLgogICAgICAgICBSZXZpc2lvbjogJElkOiB4aHRtbC1pbmxzdHlsZS0xLm1vZCx2IDEuMSAyMDEwLzA3LzI5IDEzOjQyOjQ3IGJlcnRhaWxzIEV4cCAkCgogICAgICAgICBUaGlzIERURCBtb2R1bGUgaXMgaWRlbnRpZmllZCBieSB0aGUgUFVCTElDIGFuZCBTWVNURU0gaWRlbnRpZmllcnM6CgogICAgICAgICAgIFBVQkxJQyAiLS8vVzNDLy9FTlRJVElFUyBYSFRNTCBJbmxpbmUgU3R5bGUgMS4wLy9FTiIKICAgICAgICAgICBTWVNURU0gImh0dHA6Ly93d3cudzMub3JnL01hcmtVcC9EVEQveGh0bWwtaW5sc3R5bGUtMS5tb2QiCgogICAgICAgICBSZXZpc2lvbnM6CiAgICAgICAgIChub25lKQogICAgICAgICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tIElubGluZSBTdHlsZQoKICAgICAgICAgVGhpcyBtb2R1bGUgZGVjbGFyZXMgdGhlICdzdHlsZScgYXR0cmlidXRlLCB1c2VkIHRvIHN1cHBvcnQgaW5saW5lCiAgICAgICAgIHN0eWxlIG1hcmt1cC4gVGhpcyBtb2R1bGUgbXVzdCBiZSBpbnN0YW50aWF0ZWQgcHJpb3IgdG8gdGhlIFhIVE1MCiAgICAgICAgIENvbW1vbiBBdHRyaWJ1dGVzIG1vZHVsZSBpbiBvcmRlciB0byBiZSBpbmNsdWRlZCBpbiAlQ29yZS5hdHRyaWI7LgogICAgLS0+CgogICAgPCFFTlRJVFkgJSBzdHlsZS5hdHRyaWIic3R5bGUgICAgICAgIENEQVRBICAgICAgICAgICAgICAgICAgICAjSU1QTElFRCI+CgoKICAgIDwhRU5USVRZICUgQ29yZS5leHRyYS5hdHRyaWIiJXN0eWxlLmF0dHJpYjsiPgoKICAgIDwhLS0gZW5kIG9mIHhodG1sLWlubHN0eWxlLTEubW9kIC0tPgo=
+<!-- ...................................................................... -->
+    <!-- XHTML Inline Style Module  ........................................... -->
+    <!-- file: xhtml-inlstyle-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-inlstyle-1.mod,v 1.1 2010/07/29 13:42:47 bertails Exp $
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ENTITIES XHTML Inline Style 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-inlstyle-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Inline Style
+
+         This module declares the 'style' attribute, used to support inline
+         style markup. This module must be instantiated prior to the XHTML
+         Common Attributes module in order to be included in %Core.attrib;.
+    -->
+
+    <!ENTITY % style.attrib"style        CDATA                    #IMPLIED">
+
+
+    <!ENTITY % Core.extra.attrib"%style.attrib;">
+
+    <!-- end of xhtml-inlstyle-1.mod -->

@@ -1,1 +1,40 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKLyoqIFdoaXRlc3BhY2UtaW5kZXBlbmRlbnQgYW5jaG9yIGZvciBzd2l0Y2hpbmcgYmV0d2VlbiBDYW52YXMgYW5kIGdlbmVyYXRlZCBIVE1MLiAqLwpAYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmRhdGEgY2xhc3MgUmVhZGVyVGV4dEFuY2hvcih2YWwgY3VlOiBTdHJpbmcsIHZhbCBjdWVPZmZzZXQ6IEludCkgewogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgZnVuIGNhcHR1cmUodGV4dDogU3RyaW5nLCBvZmZzZXQ6IEludCk6IFJlYWRlclRleHRBbmNob3IgewogICAgICAgICAgICB2YWwgcG9zaXRpb24gPSBvZmZzZXQuY29lcmNlSW4oMCwgdGV4dC5sZW5ndGgpCiAgICAgICAgICAgIHZhciBzdGFydCA9IChwb3NpdGlvbiAtIDEyKS5jb2VyY2VBdExlYXN0KDApCiAgICAgICAgICAgIHZhciBlbmQgPSAocG9zaXRpb24gKyA2NCkuY29lcmNlQXRNb3N0KHRleHQubGVuZ3RoKQogICAgICAgICAgICAvLyBUaGUgYm91bmRlZCBjdWUgaXMgcGVyc2lzdGVkIGFzIHRleHQuIE5ldmVyIGN1dCBhIHN1cnJvZ2F0ZSBwYWlyIGF0CiAgICAgICAgICAgIC8vIGVpdGhlciBlbmQsIG90aGVyd2lzZSBVVEYtOC9YTUwgcGVyc2lzdGVuY2UgY2FuIGNvcnJ1cHQgdGhlIGFuY2hvci4KICAgICAgICAgICAgaWYgKHN0YXJ0ID4gMCAmJiBzdGFydCA8IHRleHQubGVuZ3RoICYmIHRleHRbc3RhcnRdLmlzTG93U3Vycm9nYXRlKCkgJiYKICAgICAgICAgICAgICAgIHRleHRbc3RhcnQgLSAxXS5pc0hpZ2hTdXJyb2dhdGUoKSkgc3RhcnQrKwogICAgICAgICAgICBpZiAoZW5kID4gMCAmJiBlbmQgPCB0ZXh0Lmxlbmd0aCAmJiB0ZXh0W2VuZCAtIDFdLmlzSGlnaFN1cnJvZ2F0ZSgpICYmCiAgICAgICAgICAgICAgICB0ZXh0W2VuZF0uaXNMb3dTdXJyb2dhdGUoKSkgZW5kLS0KICAgICAgICAgICAgcmV0dXJuIFJlYWRlclRleHRBbmNob3IodGV4dC5zdWJzdHJpbmcoc3RhcnQsIGVuZCksIHBvc2l0aW9uIC0gc3RhcnQpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBsb2NhdGUodGV4dDogU3RyaW5nLCBleHBlY3RlZE9mZnNldDogSW50KTogSW50PyB7CiAgICAgICAgZnVuIHNpZ25pZmljYW50KGM6IENoYXIpID0gIWMuaXNXaGl0ZXNwYWNlKCkgJiYgYyAhPSAnXHUyMDBiJyAmJiBjICE9ICdcdWZlZmYnCiAgICAgICAgdmFsIG5lZWRsZSA9IGN1ZS5maWx0ZXIoOjpzaWduaWZpY2FudCkKICAgICAgICBpZiAobmVlZGxlLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgb2Zmc2V0cyA9IEludEFycmF5KHRleHQubGVuZ3RoKQogICAgICAgIHZhciBjb3VudCA9IDAKICAgICAgICB2YWwgbm9ybWFsaXplZCA9IGJ1aWxkU3RyaW5nKHRleHQubGVuZ3RoKSB7CiAgICAgICAgICAgIHRleHQuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgYyAtPiBpZiAoc2lnbmlmaWNhbnQoYykpIHsgb2Zmc2V0c1tjb3VudCsrXSA9IGluZGV4OyBhcHBlbmQoYykgfSB9CiAgICAgICAgfQogICAgICAgIHZhbCBpbnNpZGUgPSBjdWUudGFrZShjdWVPZmZzZXQuY29lcmNlSW4oMCwgY3VlLmxlbmd0aCkpLmNvdW50KDo6c2lnbmlmaWNhbnQpCiAgICAgICAgdmFyIG9jY3VycmVuY2UgPSBub3JtYWxpemVkLmluZGV4T2YobmVlZGxlKQogICAgICAgIHZhciBiZXN0OiBJbnQ/ID0gbnVsbAogICAgICAgIHdoaWxlIChvY2N1cnJlbmNlID49IDApIHsKICAgICAgICAgICAgdmFsIHBvc2l0aW9uID0gaWYgKG9jY3VycmVuY2UgKyBpbnNpZGUgPj0gY291bnQpIHRleHQubGVuZ3RoIGVsc2Ugb2Zmc2V0c1tvY2N1cnJlbmNlICsgaW5zaWRlXQogICAgICAgICAgICBpZiAoYmVzdCA9PSBudWxsIHx8IGtvdGxpbi5tYXRoLmFicyhwb3NpdGlvbi50b0xvbmcoKSAtIGV4cGVjdGVkT2Zmc2V0KSA8IGtvdGxpbi5tYXRoLmFicyhiZXN0LnRvTG9uZygpIC0gZXhwZWN0ZWRPZmZzZXQpKSBiZXN0ID0gcG9zaXRpb24KICAgICAgICAgICAgb2NjdXJyZW5jZSA9IG5vcm1hbGl6ZWQuaW5kZXhPZihuZWVkbGUsIG9jY3VycmVuY2UgKyAxKQogICAgICAgIH0KICAgICAgICByZXR1cm4gYmVzdAogICAgfQp9Cg==
+package io.legado.app.help.book
+
+/** Whitespace-independent anchor for switching between Canvas and generated HTML. */
+@androidx.annotation.Keep
+data class ReaderTextAnchor(val cue: String, val cueOffset: Int) {
+    companion object {
+        fun capture(text: String, offset: Int): ReaderTextAnchor {
+            val position = offset.coerceIn(0, text.length)
+            var start = (position - 12).coerceAtLeast(0)
+            var end = (position + 64).coerceAtMost(text.length)
+            // The bounded cue is persisted as text. Never cut a surrogate pair at
+            // either end, otherwise UTF-8/XML persistence can corrupt the anchor.
+            if (start > 0 && start < text.length && text[start].isLowSurrogate() &&
+                text[start - 1].isHighSurrogate()) start++
+            if (end > 0 && end < text.length && text[end - 1].isHighSurrogate() &&
+                text[end].isLowSurrogate()) end--
+            return ReaderTextAnchor(text.substring(start, end), position - start)
+        }
+    }
+
+    fun locate(text: String, expectedOffset: Int): Int? {
+        fun significant(c: Char) = !c.isWhitespace() && c != '\u200b' && c != '\ufeff'
+        val needle = cue.filter(::significant)
+        if (needle.isEmpty()) return null
+        val offsets = IntArray(text.length)
+        var count = 0
+        val normalized = buildString(text.length) {
+            text.forEachIndexed { index, c -> if (significant(c)) { offsets[count++] = index; append(c) } }
+        }
+        val inside = cue.take(cueOffset.coerceIn(0, cue.length)).count(::significant)
+        var occurrence = normalized.indexOf(needle)
+        var best: Int? = null
+        while (occurrence >= 0) {
+            val position = if (occurrence + inside >= count) text.length else offsets[occurrence + inside]
+            if (best == null || kotlin.math.abs(position.toLong() - expectedOffset) < kotlin.math.abs(best.toLong() - expectedOffset)) best = position
+            occurrence = normalized.indexOf(needle, occurrence + 1)
+        }
+        return best
+    }
+}

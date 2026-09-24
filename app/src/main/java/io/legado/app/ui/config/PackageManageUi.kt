@@ -1,1 +1,81 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkdyYWRpZW50RHJhd2FibGUKaW1wb3J0IGFuZHJvaWQudmlldy5HcmF2aXR5CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZC53aWRnZXQuRWRpdFRleHQKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkxpbmVhckxheW91dAppbXBvcnQgYW5kcm9pZC53aWRnZXQuVGV4dFZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLlVpQ29ybmVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hcHBseVVpSW5wdXRTdHlsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUucHJpbWFyeVRleHRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuc2Vjb25kYXJ5VGV4dENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS50aGVtZUNhcmRDb2xvck9yRGVmYXVsdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudGhlbWVNdXRlZENvbG9yT3JEZWZhdWx0CmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS51aVR5cGVmYWNlCgpvYmplY3QgUGFja2FnZU1hbmFnZVVpIHsKCiAgICBmdW4gbmFtZUlucHV0KGNvbnRleHQ6IENvbnRleHQsIHRleHQ6IFN0cmluZywgaGludDogU3RyaW5nKTogRWRpdFRleHQgewogICAgICAgIHJldHVybiBFZGl0VGV4dChjb250ZXh0KS5hcHBseSB7CiAgICAgICAgICAgIHRhZyA9ICJuYW1lIgogICAgICAgICAgICBzZXRUZXh0KHRleHQpCiAgICAgICAgICAgIHRoaXMuaGludCA9IGhpbnQKICAgICAgICAgICAgYXBwbHlVaUlucHV0U3R5bGUoY29udGV4dCkKICAgICAgICAgICAgYmFja2dyb3VuZCA9IFVpQ29ybmVyLm9wYXF1ZVJvdW5kZWQoCiAgICAgICAgICAgICAgICBjb250ZXh0LnRoZW1lQ2FyZENvbG9yT3JEZWZhdWx0KCksCiAgICAgICAgICAgICAgICBVaUNvcm5lci5hY3Rpb25SYWRpdXMoY29udGV4dCkKICAgICAgICAgICAgKQogICAgICAgICAgICBsYXlvdXRQYXJhbXMgPSBMaW5lYXJMYXlvdXQuTGF5b3V0UGFyYW1zKFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5ULCA0NC5kcChjb250ZXh0KSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIG9wdGlvblJvdyhjb250ZXh0OiBDb250ZXh0LCB0aXRsZTogU3RyaW5nLCB2YWx1ZTogU3RyaW5nLCBvbkNsaWNrOiAoKSAtPiBVbml0KTogVmlldyB7CiAgICAgICAgcmV0dXJuIG9wdGlvblJvdyhjb250ZXh0LCB0aXRsZSwgdmFsdWUsIG51bGwsIG9uQ2xpY2spCiAgICB9CgogICAgZnVuIG9wdGlvblJvdyhjb250ZXh0OiBDb250ZXh0LCB0aXRsZTogU3RyaW5nLCB2YWx1ZTogU3RyaW5nLCBjb2xvclByZXZpZXc6IEludD8sIG9uQ2xpY2s6ICgpIC0+IFVuaXQpOiBWaWV3IHsKICAgICAgICByZXR1cm4gTGluZWFyTGF5b3V0KGNvbnRleHQpLmFwcGx5IHsKICAgICAgICAgICAgb3JpZW50YXRpb24gPSBMaW5lYXJMYXlvdXQuSE9SSVpPTlRBTAogICAgICAgICAgICBncmF2aXR5ID0gR3Jhdml0eS5DRU5URVJfVkVSVElDQUwKICAgICAgICAgICAgc2V0UGFkZGluZygxNC5kcChjb250ZXh0KSwgMCwgMTQuZHAoY29udGV4dCksIDApCiAgICAgICAgICAgIGJhY2tncm91bmQgPSBVaUNvcm5lci5vcGFxdWVSb3VuZGVkKAogICAgICAgICAgICAgICAgY29udGV4dC50aGVtZUNhcmRDb2xvck9yRGVmYXVsdCgpLAogICAgICAgICAgICAgICAgVWlDb3JuZXIuYWN0aW9uUmFkaXVzKGNvbnRleHQpCiAgICAgICAgICAgICkKICAgICAgICAgICAgbGF5b3V0UGFyYW1zID0gTGluZWFyTGF5b3V0LkxheW91dFBhcmFtcyhWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwgNDYuZHAoY29udGV4dCkpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHRvcE1hcmdpbiA9IDguZHAoY29udGV4dCkKICAgICAgICAgICAgfQogICAgICAgICAgICBhZGRWaWV3KFRleHRWaWV3KGNvbnRleHQpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHRleHQgPSB0aXRsZQogICAgICAgICAgICAgICAgdGV4dFNpemUgPSAxNWYKICAgICAgICAgICAgICAgIHNldFRleHRDb2xvcihjb250ZXh0LnByaW1hcnlUZXh0Q29sb3IpCiAgICAgICAgICAgICAgICB0eXBlZmFjZSA9IGNvbnRleHQudWlUeXBlZmFjZSgpCiAgICAgICAgICAgICAgICBsYXlvdXRQYXJhbXMgPSBMaW5lYXJMYXlvdXQuTGF5b3V0UGFyYW1zKDAsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuV1JBUF9DT05URU5ULCAxZikKICAgICAgICAgICAgfSkKICAgICAgICAgICAgaWYgKGNvbG9yUHJldmlldyAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBhZGRWaWV3KFZpZXcoY29udGV4dCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIGJhY2tncm91bmQgPSBHcmFkaWVudERyYXdhYmxlKCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICBzaGFwZSA9IEdyYWRpZW50RHJhd2FibGUuT1ZBTAogICAgICAgICAgICAgICAgICAgICAgICBzZXRDb2xvcihjb2xvclByZXZpZXcpCiAgICAgICAgICAgICAgICAgICAgICAgIHNldFN0cm9rZSgxLmRwKGNvbnRleHQpLCBjb250ZXh0LnRoZW1lTXV0ZWRDb2xvck9yRGVmYXVsdCgpKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBsYXlvdXRQYXJhbXMgPSBMaW5lYXJMYXlvdXQuTGF5b3V0UGFyYW1zKDE4LmRwKGNvbnRleHQpLCAxOC5kcChjb250ZXh0KSkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICBtYXJnaW5FbmQgPSA4LmRwKGNvbnRleHQpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgfQogICAgICAgICAgICBhZGRWaWV3KFRleHRWaWV3KGNvbnRleHQpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHRleHQgPSB2YWx1ZQogICAgICAgICAgICAgICAgdGV4dFNpemUgPSAxM2YKICAgICAgICAgICAgICAgIHNldFRleHRDb2xvcihjb250ZXh0LnNlY29uZGFyeVRleHRDb2xvcikKICAgICAgICAgICAgICAgIHR5cGVmYWNlID0gY29udGV4dC51aVR5cGVmYWNlKCkKICAgICAgICAgICAgfSkKICAgICAgICAgICAgc2V0T25DbGlja0xpc3RlbmVyIHsgb25DbGljaygpIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gSW50LmRwKGNvbnRleHQ6IENvbnRleHQpOiBJbnQgPSAodGhpcyAqIGNvbnRleHQucmVzb3VyY2VzLmRpc3BsYXlNZXRyaWNzLmRlbnNpdHkpLnRvSW50KCkKfQo=
+package io.legado.app.ui.config
+
+import android.content.Context
+import android.graphics.drawable.GradientDrawable
+import android.view.Gravity
+import android.view.View
+import android.view.ViewGroup
+import android.widget.EditText
+import android.widget.LinearLayout
+import android.widget.TextView
+import io.legado.app.lib.theme.UiCorner
+import io.legado.app.lib.theme.applyUiInputStyle
+import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.lib.theme.secondaryTextColor
+import io.legado.app.lib.theme.themeCardColorOrDefault
+import io.legado.app.lib.theme.themeMutedColorOrDefault
+import io.legado.app.lib.theme.uiTypeface
+
+object PackageManageUi {
+
+    fun nameInput(context: Context, text: String, hint: String): EditText {
+        return EditText(context).apply {
+            tag = "name"
+            setText(text)
+            this.hint = hint
+            applyUiInputStyle(context)
+            background = UiCorner.opaqueRounded(
+                context.themeCardColorOrDefault(),
+                UiCorner.actionRadius(context)
+            )
+            layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 44.dp(context))
+        }
+    }
+
+    fun optionRow(context: Context, title: String, value: String, onClick: () -> Unit): View {
+        return optionRow(context, title, value, null, onClick)
+    }
+
+    fun optionRow(context: Context, title: String, value: String, colorPreview: Int?, onClick: () -> Unit): View {
+        return LinearLayout(context).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            setPadding(14.dp(context), 0, 14.dp(context), 0)
+            background = UiCorner.opaqueRounded(
+                context.themeCardColorOrDefault(),
+                UiCorner.actionRadius(context)
+            )
+            layoutParams = LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 46.dp(context)).apply {
+                topMargin = 8.dp(context)
+            }
+            addView(TextView(context).apply {
+                text = title
+                textSize = 15f
+                setTextColor(context.primaryTextColor)
+                typeface = context.uiTypeface()
+                layoutParams = LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f)
+            })
+            if (colorPreview != null) {
+                addView(View(context).apply {
+                    background = GradientDrawable().apply {
+                        shape = GradientDrawable.OVAL
+                        setColor(colorPreview)
+                        setStroke(1.dp(context), context.themeMutedColorOrDefault())
+                    }
+                    layoutParams = LinearLayout.LayoutParams(18.dp(context), 18.dp(context)).apply {
+                        marginEnd = 8.dp(context)
+                    }
+                })
+            }
+            addView(TextView(context).apply {
+                text = value
+                textSize = 13f
+                setTextColor(context.secondaryTextColor)
+                typeface = context.uiTypeface()
+            })
+            setOnClickListener { onClick() }
+        }
+    }
+
+    private fun Int.dp(context: Context): Int = (this * context.resources.displayMetrics.density).toInt()
+}

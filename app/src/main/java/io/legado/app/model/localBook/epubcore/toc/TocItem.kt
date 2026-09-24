@@ -1,1 +1,8 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50b2MKCmRhdGEgY2xhc3MgVG9jSXRlbSgKICAgIHZhbCB0aXRsZTogU3RyaW5nLAogICAgdmFsIGhyZWY6IFN0cmluZywKICAgIHZhbCBmcmFnbWVudDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgY2hpbGRyZW46IExpc3Q8VG9jSXRlbT4gPSBlbXB0eUxpc3QoKQopCg==
+package io.legado.app.model.localBook.epubcore.toc
+
+data class TocItem(
+    val title: String,
+    val href: String,
+    val fragment: String? = null,
+    val children: List<TocItem> = emptyList()
+)

@@ -1,1 +1,41 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgamF2YS5pby5GaWxlCgpjbGFzcyBBbmRyb2lkWmlwRXB1YkFyY2hpdmVDb250cmFjdFRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYGRpcmVjdCBmYWNhZGUga2VlcHMgZmFzdCBhcmNoaXZlIGFuZCBvbmx5IHRvbGVyYXRlcyBleHBsaWNpdCBkdXBsaWNhdGUgZmFpbHVyZXNgKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSBzb3VyY2UoImZhY2FkZS9FcHViQ29yZUZhY2FkZS5rdCIpCgogICAgICAgIGFzc2VydFRydWUoImltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlLkFuZHJvaWRaaXBFcHViQXJjaGl2ZSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoInZhbCByYXdBcmNoaXZlID0gb3BlbkFyY2hpdmUoZmlsZSkiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJaaXBFcHViQXJjaGl2ZShmaWxlKSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoImNhdGNoIChlcnJvcjogWmlwRXhjZXB0aW9uKSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoImlzRHVwbGljYXRlRW50cnlGYWlsdXJlKGVycm9yKSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoImNvbnRhaW5zKFwiZHVwbGljYXRlXCIsIGlnbm9yZUNhc2UgPSB0cnVlKSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydFRydWUoIkFuZHJvaWRaaXBFcHViQXJjaGl2ZShmaWxlKSIgaW4gc291cmNlKQogICAgICAgIGFzc2VydEZhbHNlKCJjYXRjaCAoZXJyb3I6IFRocm93YWJsZSkiIGluIHNvdXJjZS5zdWJzdHJpbmdBZnRlcigicHJpdmF0ZSBmdW4gb3BlbkFyY2hpdmUiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhcmNoaXZlIGtlZXBzIG9uZSBkZXRlcm1pbmlzdGljIGVudHJ5IGZvciBkdXBsaWNhdGUgY2VudHJhbCBkaXJlY3RvcnkgbmFtZXNgKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSBzb3VyY2UoImFyY2hpdmUvQW5kcm9pZFppcEVwdWJBcmNoaXZlLmt0IikKCiAgICAgICAgYXNzZXJ0VHJ1ZSgicHJpdmF0ZSB2YWwgemlwRmlsZSA9IEFuZHJvaWRaaXBGaWxlKGZpbGUpIiBpbiBzb3VyY2UpCiAgICAgICAgYXNzZXJ0VHJ1ZSgiZXhhY3Rbbm9ybWFsaXplZF0gPSByZWYiIGluIHNvdXJjZSkKICAgICAgICBhc3NlcnRUcnVlKCJjYXNlSW5zZW5zaXRpdmUucHV0SWZBYnNlbnQiIGluIHNvdXJjZSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzb3VyY2UocmVsYXRpdmVQYXRoOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBwYXRoID0gImlvL2xlZ2Fkby9hcHAvbW9kZWwvbG9jYWxCb29rL2VwdWJjb3JlLyRyZWxhdGl2ZVBhdGgiCiAgICAgICAgdmFsIGZpbGUgPSBzZXF1ZW5jZU9mKAogICAgICAgICAgICBGaWxlKCJzcmMvbWFpbi9qYXZhLyRwYXRoIiksCiAgICAgICAgICAgIEZpbGUoImFwcC9zcmMvbWFpbi9qYXZhLyRwYXRoIikKICAgICAgICApLmZpcnN0T3JOdWxsKEZpbGU6OmlzRmlsZSkgPzogZXJyb3IoIkVQVUIgc291cmNlIG5vdCBmb3VuZDogJHJlbGF0aXZlUGF0aCIpCiAgICAgICAgcmV0dXJuIGZpbGUucmVhZFRleHQoKQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.archive
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.File
+
+class AndroidZipEpubArchiveContractTest {
+
+    @Test
+    fun `direct facade keeps fast archive and only tolerates explicit duplicate failures`() {
+        val source = source("facade/EpubCoreFacade.kt")
+
+        assertTrue("import io.legado.app.model.localBook.epubcore.archive.AndroidZipEpubArchive" in source)
+        assertTrue("val rawArchive = openArchive(file)" in source)
+        assertTrue("ZipEpubArchive(file)" in source)
+        assertTrue("catch (error: ZipException)" in source)
+        assertTrue("isDuplicateEntryFailure(error)" in source)
+        assertTrue("contains(\"duplicate\", ignoreCase = true)" in source)
+        assertTrue("AndroidZipEpubArchive(file)" in source)
+        assertFalse("catch (error: Throwable)" in source.substringAfter("private fun openArchive"))
+    }
+
+    @Test
+    fun `archive keeps one deterministic entry for duplicate central directory names`() {
+        val source = source("archive/AndroidZipEpubArchive.kt")
+
+        assertTrue("private val zipFile = AndroidZipFile(file)" in source)
+        assertTrue("exact[normalized] = ref" in source)
+        assertTrue("caseInsensitive.putIfAbsent" in source)
+    }
+
+    private fun source(relativePath: String): String {
+        val path = "io/legado/app/model/localBook/epubcore/$relativePath"
+        val file = sequenceOf(
+            File("src/main/java/$path"),
+            File("app/src/main/java/$path")
+        ).firstOrNull(File::isFile) ?: error("EPUB source not found: $relativePath")
+        return file.readText()
+    }
+}

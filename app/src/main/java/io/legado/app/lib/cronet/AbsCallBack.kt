@@ -1,1 +1,507 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jcm9uZXQKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb3JvdXRpbmUuQ29yb3V0aW5lCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5Db29raWVNYW5hZ2VyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5Db29raWVNYW5hZ2VyLmNvb2tpZUphckhlYWRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAub2tIdHRwQ2xpZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkRlYnVnTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmFzSU9FeGNlcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3BsaXROb3RCbGFuawppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmRlbGF5CmltcG9ydCBva2h0dHAzLkNhbGwKaW1wb3J0IG9raHR0cDMuQ2FsbGJhY2sKaW1wb3J0IG9raHR0cDMuRXZlbnRMaXN0ZW5lcgppbXBvcnQgb2todHRwMy5IZWFkZXJzCmltcG9ydCBva2h0dHAzLk1lZGlhVHlwZS5Db21wYW5pb24udG9NZWRpYVR5cGVPck51bGwKaW1wb3J0IG9raHR0cDMuUHJvdG9jb2wKaW1wb3J0IG9raHR0cDMuUmVxdWVzdAppbXBvcnQgb2todHRwMy5SZXNwb25zZQppbXBvcnQgb2todHRwMy5SZXNwb25zZUJvZHkKaW1wb3J0IG9raHR0cDMuUmVzcG9uc2VCb2R5LkNvbXBhbmlvbi5hc1Jlc3BvbnNlQm9keQppbXBvcnQgb2todHRwMy5pbnRlcm5hbC5odHRwLkhUVFBfUEVSTV9SRURJUkVDVAppbXBvcnQgb2todHRwMy5pbnRlcm5hbC5odHRwLkhUVFBfVEVNUF9SRURJUkVDVAppbXBvcnQgb2todHRwMy5pbnRlcm5hbC5odHRwLkh0dHBNZXRob2QKaW1wb3J0IG9raW8uQnVmZmVyCmltcG9ydCBva2lvLlNvdXJjZQppbXBvcnQgb2tpby5UaW1lb3V0CmltcG9ydCBva2lvLmJ1ZmZlcgppbXBvcnQgb3JnLmNocm9taXVtLm5ldC5Dcm9uZXRFeGNlcHRpb24KaW1wb3J0IG9yZy5jaHJvbWl1bS5uZXQuVXJsUmVxdWVzdAppbXBvcnQgb3JnLmNocm9taXVtLm5ldC5VcmxSZXNwb25zZUluZm8KaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KaW1wb3J0IGphdmEubmV0LlByb3RvY29sRXhjZXB0aW9uCmltcG9ydCBqYXZhLm5pby5CeXRlQnVmZmVyCmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5BcnJheUJsb2NraW5nUXVldWUKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LlRpbWVVbml0CmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5hdG9taWMuQXRvbWljQm9vbGVhbgoKCkBLZWVwCmFic3RyYWN0IGNsYXNzIEFic0NhbGxCYWNrKAogICAgdmFyIG9yaWdpbmFsUmVxdWVzdDogUmVxdWVzdCwKICAgIHZhbCBtQ2FsbDogQ2FsbCwKICAgIHZhciByZWFkVGltZW91dE1pbGxpczogSW50LAogICAgcHJpdmF0ZSB2YWwgZXZlbnRMaXN0ZW5lcjogRXZlbnRMaXN0ZW5lcj8gPSBudWxsLAogICAgcHJpdmF0ZSB2YWwgcmVzcG9uc2VDYWxsYmFjazogQ2FsbGJhY2s/ID0gbnVsbAopIDogVXJsUmVxdWVzdC5DYWxsYmFjaygpIHsKCiAgICB2YXIgbVJlc3BvbnNlOiBSZXNwb25zZQogICAgcHJpdmF0ZSB2YXIgZm9sbG93Q291bnQgPSAwCiAgICBwcml2YXRlIHZhciByZXF1ZXN0OiBVcmxSZXF1ZXN0PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGZpbmlzaGVkID0gQXRvbWljQm9vbGVhbihmYWxzZSkKICAgIHByaXZhdGUgdmFsIGNhbmNlbGVkID0gQXRvbWljQm9vbGVhbihmYWxzZSkKICAgIHByaXZhdGUgdmFsIGNhbGxiYWNrUmVzdWx0cyA9IEFycmF5QmxvY2tpbmdRdWV1ZTxDYWxsYmFja1Jlc3VsdD4oMikKICAgIHByaXZhdGUgdmFsIHVybFJlc3BvbnNlSW5mb0NoYWluID0gYXJyYXlMaXN0T2Y8VXJsUmVzcG9uc2VJbmZvPigpCiAgICBwcml2YXRlIHZhciBjYW5jZWxKb2I6IENvcm91dGluZTwqPj8gPSBudWxsCiAgICBwcml2YXRlIHZhciBmb2xsb3dSZWRpcmVjdCA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBlbmFibGVDb29raWVKYXIgPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgcmVkaXJlY3RSZXF1ZXN0OiBSZXF1ZXN0PyA9IG51bGwKCiAgICBpbml0IHsKICAgICAgICBpZiAocmVhZFRpbWVvdXRNaWxsaXMgPT0gMCkgewogICAgICAgICAgICByZWFkVGltZW91dE1pbGxpcyA9IEludC5NQVhfVkFMVUUKICAgICAgICB9CiAgICAgICAgaWYgKG9yaWdpbmFsUmVxdWVzdC5oZWFkZXIoY29va2llSmFySGVhZGVyKSAhPSBudWxsKSB7CiAgICAgICAgICAgIGVuYWJsZUNvb2tpZUphciA9IHRydWUKICAgICAgICAgICAgb3JpZ2luYWxSZXF1ZXN0ID0gb3JpZ2luYWxSZXF1ZXN0Lm5ld0J1aWxkZXIoKQogICAgICAgICAgICAgICAgLnJlbW92ZUhlYWRlcihjb29raWVKYXJIZWFkZXIpLmJ1aWxkKCkKICAgICAgICB9CiAgICB9CgoKICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgYWJzdHJhY3QgZnVuIHdhaXRGb3JEb25lKHVybFJlcXVlc3Q6IFVybFJlcXVlc3QpOiBSZXNwb25zZQoKICAgIC8qKgogICAgICog5b2T5Y+R55Sf6ZSZ6K+v5pe277yM6YCa55+l5a2Q57G757uI5q2i6Zi75aGe5oqb5Ye66ZSZ6K+vCiAgICAgKiBAcGFyYW0gZXJyb3IKICAgICAqLwogICAgYWJzdHJhY3QgZnVuIG9uRXJyb3IoZXJyb3I6IElPRXhjZXB0aW9uKQoKICAgIC8qKgogICAgICog6K+35rGC5oiQ5Yqf5ZCO77yM6YCa55+l5a2Q57G757uT5p2f6Zi75aGe77yM6L+U5ZuecmVzcG9uc2UKICAgICAqIEBwYXJhbSByZXNwb25zZQogICAgICovCiAgICBhYnN0cmFjdCBmdW4gb25TdWNjZXNzKHJlc3BvbnNlOiBSZXNwb25zZSkKCgogICAgb3ZlcnJpZGUgZnVuIG9uUmVkaXJlY3RSZWNlaXZlZCgKICAgICAgICByZXF1ZXN0OiBVcmxSZXF1ZXN0LAogICAgICAgIGluZm86IFVybFJlc3BvbnNlSW5mbywKICAgICAgICBuZXdMb2NhdGlvblVybDogU3RyaW5nCiAgICApIHsKICAgICAgICBpZiAoZm9sbG93Q291bnQgPiBNQVhfRk9MTE9XX0NPVU5UKSB7CiAgICAgICAgICAgIHJlcXVlc3QuY2FuY2VsKCkKICAgICAgICAgICAgb25FcnJvcihJT0V4Y2VwdGlvbigiVG9vIG1hbnkgcmVkaXJlY3QiKSkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlmIChtQ2FsbC5pc0NhbmNlbGVkKCkpIHsKICAgICAgICAgICAgb25FcnJvcihJT0V4Y2VwdGlvbigiQ3JvbmV0IFJlcXVlc3QgQ2FuY2VsZWQiKSkKICAgICAgICAgICAgcmVxdWVzdC5jYW5jZWwoKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgZm9sbG93Q291bnQgKz0gMQogICAgICAgIHVybFJlc3BvbnNlSW5mb0NoYWluLmFkZChpbmZvKQogICAgICAgIHZhbCBjbGllbnQgPSBva0h0dHBDbGllbnQKICAgICAgICBpZiAob3JpZ2luYWxSZXF1ZXN0LnVybC5pc0h0dHBzCiAgICAgICAgICAgICYmIG5ld0xvY2F0aW9uVXJsLnN0YXJ0c1dpdGgoImh0dHA6Ly8iKQogICAgICAgICAgICAmJiBjbGllbnQuZm9sbG93U3NsUmVkaXJlY3RzCiAgICAgICAgKSB7CiAgICAgICAgICAgIGZvbGxvd1JlZGlyZWN0ID0gdHJ1ZQogICAgICAgIH0gZWxzZSBpZiAoIW9yaWdpbmFsUmVxdWVzdC51cmwuaXNIdHRwcwogICAgICAgICAgICAmJiBuZXdMb2NhdGlvblVybC5zdGFydHNXaXRoKCJodHRwczovLyIpCiAgICAgICAgICAgICYmIGNsaWVudC5mb2xsb3dTc2xSZWRpcmVjdHMKICAgICAgICApIHsKICAgICAgICAgICAgZm9sbG93UmVkaXJlY3QgPSB0cnVlCiAgICAgICAgfSBlbHNlIGlmIChva0h0dHBDbGllbnQuZm9sbG93UmVkaXJlY3RzKSB7CiAgICAgICAgICAgIGZvbGxvd1JlZGlyZWN0ID0gdHJ1ZQogICAgICAgIH0KCiAgICAgICAgaWYgKCFmb2xsb3dSZWRpcmVjdCkgewogICAgICAgICAgICBvbkVycm9yKElPRXhjZXB0aW9uKCJUb28gbWFueSByZWRpcmVjdCIpKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCByZXNwb25zZSA9IHRvUmVzcG9uc2Uob3JpZ2luYWxSZXF1ZXN0LCBpbmZvLCB1cmxSZXNwb25zZUluZm9DaGFpbikKICAgICAgICAgICAgaWYgKGVuYWJsZUNvb2tpZUphcikgewogICAgICAgICAgICAgICAgQ29va2llTWFuYWdlci5zYXZlUmVzcG9uc2UocmVzcG9uc2UpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmVkaXJlY3RSZXF1ZXN0ID0gYnVpbGRSZWRpcmVjdFJlcXVlc3QocmVzcG9uc2UsIG9yaWdpbmFsUmVxdWVzdC5tZXRob2QsIG5ld0xvY2F0aW9uVXJsKQogICAgICAgIH0KICAgICAgICByZXF1ZXN0LmNhbmNlbCgpCiAgICB9CgoKICAgIG92ZXJyaWRlIGZ1biBvblJlc3BvbnNlU3RhcnRlZChyZXF1ZXN0OiBVcmxSZXF1ZXN0LCBpbmZvOiBVcmxSZXNwb25zZUluZm8pIHsKICAgICAgICB0aGlzLnJlcXVlc3QgPSByZXF1ZXN0CgogICAgICAgIHZhbCByZXNwb25zZTogUmVzcG9uc2UKICAgICAgICB0cnkgewogICAgICAgICAgICByZXNwb25zZSA9IHRvUmVzcG9uc2Uob3JpZ2luYWxSZXF1ZXN0LCBpbmZvLCB1cmxSZXNwb25zZUluZm9DaGFpbiwgQ3JvbmV0Qm9keVNvdXJjZSgpKQogICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIHJlcXVlc3QuY2FuY2VsKCkKICAgICAgICAgICAgY2FuY2VsSm9iPy5jYW5jZWwoKQogICAgICAgICAgICBvbkVycm9yKGUpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KCiAgICAgICAgaWYgKGVuYWJsZUNvb2tpZUphcikgewogICAgICAgICAgICBDb29raWVNYW5hZ2VyLnNhdmVSZXNwb25zZShyZXNwb25zZSkKICAgICAgICB9CgogICAgICAgIG1SZXNwb25zZSA9IHJlc3BvbnNlCiAgICAgICAgb25TdWNjZXNzKHJlc3BvbnNlKQoKICAgICAgICAvL+aJk+WNsOWNj+iuru+8jOeUqOS6juiwg+ivlQogICAgICAgIHZhbCBtc2cgPSAib25SZXNwb25zZVN0YXJ0ZWRbJHtpbmZvLm5lZ290aWF0ZWRQcm90b2NvbH1dWyR7aW5mby5odHRwU3RhdHVzQ29kZX1dJHtpbmZvLnVybH0iCiAgICAgICAgRGVidWdMb2cuaShqYXZhQ2xhc3Muc2ltcGxlTmFtZSwgbXNnKQogICAgICAgIGlmIChldmVudExpc3RlbmVyICE9IG51bGwpIHsKICAgICAgICAgICAgZXZlbnRMaXN0ZW5lci5yZXNwb25zZUhlYWRlcnNFbmQobUNhbGwsIHJlc3BvbnNlKQogICAgICAgICAgICBldmVudExpc3RlbmVyLnJlc3BvbnNlQm9keVN0YXJ0KG1DYWxsKQogICAgICAgIH0KICAgICAgICB0cnkgewogICAgICAgICAgICByZXNwb25zZUNhbGxiYWNrPy5vblJlc3BvbnNlKG1DYWxsLCByZXNwb25zZSkKICAgICAgICB9IGNhdGNoIChlOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICAvLyBQYXNzPwogICAgICAgIH0KICAgIH0KCgogICAgQFRocm93cyhJT0V4Y2VwdGlvbjo6Y2xhc3MpCiAgICBvdmVycmlkZSBmdW4gb25SZWFkQ29tcGxldGVkKAogICAgICAgIHJlcXVlc3Q6IFVybFJlcXVlc3QsCiAgICAgICAgaW5mbzogVXJsUmVzcG9uc2VJbmZvLAogICAgICAgIGJ5dGVCdWZmZXI6IEJ5dGVCdWZmZXIKICAgICkgewogICAgICAgIGNhbGxiYWNrUmVzdWx0cy5hZGQoQ2FsbGJhY2tSZXN1bHQoQ2FsbGJhY2tTdGVwLk9OX1JFQURfQ09NUExFVEVELCBieXRlQnVmZmVyKSkKICAgIH0KCgogICAgb3ZlcnJpZGUgZnVuIG9uU3VjY2VlZGVkKHJlcXVlc3Q6IFVybFJlcXVlc3QsIGluZm86IFVybFJlc3BvbnNlSW5mbykgewogICAgICAgIGNhbGxiYWNrUmVzdWx0cy5hZGQoQ2FsbGJhY2tSZXN1bHQoQ2FsbGJhY2tTdGVwLk9OX1NVQ0NFU1MpKQogICAgICAgIGNhbmNlbEpvYj8uY2FuY2VsKCkKICAgICAgICBldmVudExpc3RlbmVyPy5yZXNwb25zZUJvZHlFbmQobUNhbGwsIGluZm8ucmVjZWl2ZWRCeXRlQ291bnQpCiAgICAgICAgLy9EZWJ1Z0xvZy5pKGphdmFDbGFzcy5zaW1wbGVOYW1lLCAiZW5kWyR7aW5mby5uZWdvdGlhdGVkUHJvdG9jb2x9XSR7aW5mby51cmx9IikKCiAgICAgICAgZXZlbnRMaXN0ZW5lcj8uY2FsbEVuZChtQ2FsbCkKICAgIH0KCgogICAgLy9VcmxSZXNwb25zZUluZm/lj6/og73kuLpudWxsCiAgICBvdmVycmlkZSBmdW4gb25GYWlsZWQocmVxdWVzdDogVXJsUmVxdWVzdCwgaW5mbzogVXJsUmVzcG9uc2VJbmZvPywgZXJyb3I6IENyb25ldEV4Y2VwdGlvbikgewogICAgICAgIGNhbGxiYWNrUmVzdWx0cy5hZGQoQ2FsbGJhY2tSZXN1bHQoQ2FsbGJhY2tTdGVwLk9OX0ZBSUxFRCwgbnVsbCwgZXJyb3IpKQogICAgICAgIGNhbmNlbEpvYj8uY2FuY2VsKCkKICAgICAgICBEZWJ1Z0xvZy5lKGphdmFDbGFzcy5uYW1lLCBlcnJvci5tZXNzYWdlLnRvU3RyaW5nKCkpCiAgICAgICAgb25FcnJvcihlcnJvci5hc0lPRXhjZXB0aW9uKCkpCiAgICAgICAgZXZlbnRMaXN0ZW5lcj8uY2FsbEZhaWxlZChtQ2FsbCwgZXJyb3IpCiAgICAgICAgcmVzcG9uc2VDYWxsYmFjaz8ub25GYWlsdXJlKG1DYWxsLCBlcnJvcikKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25DYW5jZWxlZChyZXF1ZXN0OiBVcmxSZXF1ZXN0PywgaW5mbzogVXJsUmVzcG9uc2VJbmZvPykgewogICAgICAgIGlmIChmb2xsb3dSZWRpcmVjdCkgewogICAgICAgICAgICBmb2xsb3dSZWRpcmVjdCA9IGZhbHNlCiAgICAgICAgICAgIGlmIChlbmFibGVDb29raWVKYXIpIHsKICAgICAgICAgICAgICAgIHZhbCBuZXdSZXF1ZXN0ID0gQ29va2llTWFuYWdlci5sb2FkUmVxdWVzdChyZWRpcmVjdFJlcXVlc3QhISkKICAgICAgICAgICAgICAgIGJ1aWxkUmVxdWVzdChuZXdSZXF1ZXN0LCB0aGlzKT8uc3RhcnQoKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgYnVpbGRSZXF1ZXN0KHJlZGlyZWN0UmVxdWVzdCEhLCB0aGlzKT8uc3RhcnQoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBjYW5jZWxlZC5zZXQodHJ1ZSkKICAgICAgICBjYWxsYmFja1Jlc3VsdHMuYWRkKENhbGxiYWNrUmVzdWx0KENhbGxiYWNrU3RlcC5PTl9DQU5DRUxFRCkpCiAgICAgICAgY2FuY2VsSm9iPy5jYW5jZWwoKQogICAgICAgIC8vRGVidWdMb2cuaShqYXZhQ2xhc3Muc2ltcGxlTmFtZSwgImNhbmNlbFske2luZm8/Lm5lZ290aWF0ZWRQcm90b2NvbH1dJHtpbmZvPy51cmx9IikKICAgICAgICBldmVudExpc3RlbmVyPy5jYWxsRW5kKG1DYWxsKQogICAgICAgIG9uRXJyb3IoSU9FeGNlcHRpb24oIkNyb25ldCBSZXF1ZXN0IENhbmNlbGVkIikpCiAgICB9CgogICAgZnVuIHN0YXJ0Q2hlY2tDYW5jZWxKb2IocmVxdWVzdDogVXJsUmVxdWVzdCkgewogICAgICAgIGNhbmNlbEpvYiA9IENvcm91dGluZS5hc3luYyB7CiAgICAgICAgICAgIHdoaWxlICghbUNhbGwuaXNDYW5jZWxlZCgpKSB7CiAgICAgICAgICAgICAgICBkZWxheSgxMDAwKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJlcXVlc3QuY2FuY2VsKCkKICAgICAgICB9CiAgICB9CgogICAgaW5pdCB7CiAgICAgICAgbVJlc3BvbnNlID0gUmVzcG9uc2UuQnVpbGRlcigpCiAgICAgICAgICAgIC5zZW50UmVxdWVzdEF0TWlsbGlzKFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpKQogICAgICAgICAgICAucmVxdWVzdChvcmlnaW5hbFJlcXVlc3QpCiAgICAgICAgICAgIC5wcm90b2NvbChQcm90b2NvbC5IVFRQXzFfMCkKICAgICAgICAgICAgLmNvZGUoMCkKICAgICAgICAgICAgLm1lc3NhZ2UoIiIpCiAgICAgICAgICAgIC5idWlsZCgpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIE1BWF9GT0xMT1dfQ09VTlQgPSAyMAogICAgICAgIHByaXZhdGUgdmFsIGVuY29kaW5nc0hhbmRsZWRCeUNyb25ldCA9IHNldE9mKCJiciIsICJkZWZsYXRlIiwgImd6aXAiLCAieC1nemlwIikKCiAgICAgICAgcHJpdmF0ZSBmdW4gcHJvdG9jb2xGcm9tTmVnb3RpYXRlZFByb3RvY29sKHJlc3BvbnNlSW5mbzogVXJsUmVzcG9uc2VJbmZvKTogUHJvdG9jb2wgewogICAgICAgICAgICB2YWwgbmVnb3RpYXRlZFByb3RvY29sID0gcmVzcG9uc2VJbmZvLm5lZ290aWF0ZWRQcm90b2NvbC5sb3dlcmNhc2UoTG9jYWxlLmdldERlZmF1bHQoKSkKICAgICAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICAgICAgbmVnb3RpYXRlZFByb3RvY29sLmNvbnRhaW5zKCJoMyIpIC0+IHsKICAgICAgICAgICAgICAgICAgICBQcm90b2NvbC5RVUlDCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgbmVnb3RpYXRlZFByb3RvY29sLmNvbnRhaW5zKCJxdWljIikgLT4gewogICAgICAgICAgICAgICAgICAgIFByb3RvY29sLlFVSUMKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBuZWdvdGlhdGVkUHJvdG9jb2wuY29udGFpbnMoInNwZHkiKSAtPiB7CiAgICAgICAgICAgICAgICAgICAgQFN1cHByZXNzKCJERVBSRUNBVElPTiIpCiAgICAgICAgICAgICAgICAgICAgUHJvdG9jb2wuU1BEWV8zCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgbmVnb3RpYXRlZFByb3RvY29sLmNvbnRhaW5zKCJoMiIpIC0+IHsKICAgICAgICAgICAgICAgICAgICBQcm90b2NvbC5IVFRQXzIKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBuZWdvdGlhdGVkUHJvdG9jb2wuY29udGFpbnMoIjEuMSIpIC0+IHsKICAgICAgICAgICAgICAgICAgICBQcm90b2NvbC5IVFRQXzFfMQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgICAgIFByb3RvY29sLkhUVFBfMV8wCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGhlYWRlcnNGcm9tUmVzcG9uc2UoCiAgICAgICAgICAgIHJlc3BvbnNlSW5mbzogVXJsUmVzcG9uc2VJbmZvLAogICAgICAgICAgICBrZWVwRW5jb2RpbmdBZmZlY3RlZEhlYWRlcnM6IEJvb2xlYW4KICAgICAgICApOiBIZWFkZXJzIHsKCiAgICAgICAgICAgIHZhbCBoZWFkZXJzID0gcmVzcG9uc2VJbmZvLmFsbEhlYWRlcnNBc0xpc3QKICAgICAgICAgICAgcmV0dXJuIEhlYWRlcnMuQnVpbGRlcigpLmFwcGx5IHsKICAgICAgICAgICAgICAgIGZvciAoKGtleSwgdmFsdWUpIGluIGhlYWRlcnMpIHsKICAgICAgICAgICAgICAgICAgICB0cnkgewoKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFrZWVwRW5jb2RpbmdBZmZlY3RlZEhlYWRlcnMKICAgICAgICAgICAgICAgICAgICAgICAgICAgICYmIChrZXkuZXF1YWxzKCJjb250ZW50LWVuY29kaW5nIiwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHx8IGtleS5lcXVhbHMoIkNvbnRlbnQtTGVuZ3RoIiwgaWdub3JlQ2FzZSA9IHRydWUpKQogICAgICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIFN0cmlwIGFsbCBjb250ZW50IGVuY29kaW5nIGhlYWRlcnMgYXMgZGVjb2RpbmcgaXMgZG9uZSBoYW5kbGVkIGJ5IGNyb25ldAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBhZGQoa2V5LCB2YWx1ZSkKICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgRGVidWdMb2cudyhqYXZhQ2xhc3MubmFtZSwgIkludmFsaWQgSFRUUCBoZWFkZXIvdmFsdWU6ICRrZXkkdmFsdWUiKQogICAgICAgICAgICAgICAgICAgICAgICAvLyBJZ25vcmUgdGhhdCBoZWFkZXIKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICB9LmJ1aWxkKCkKCiAgICAgICAgfQoKICAgICAgICBAVGhyb3dzKElPRXhjZXB0aW9uOjpjbGFzcykKICAgICAgICBwcml2YXRlIGZ1biBjcmVhdGVSZXNwb25zZSgKICAgICAgICAgICAgcmVxdWVzdDogUmVxdWVzdCwKICAgICAgICAgICAgcmVzcG9uc2VJbmZvOiBVcmxSZXNwb25zZUluZm8sCiAgICAgICAgICAgIGJvZHlTb3VyY2U6IFNvdXJjZT8gPSBudWxsCiAgICAgICAgKTogUmVzcG9uc2UuQnVpbGRlciB7CiAgICAgICAgICAgIHZhbCBwcm90b2NvbCA9IHByb3RvY29sRnJvbU5lZ290aWF0ZWRQcm90b2NvbChyZXNwb25zZUluZm8pCgogICAgICAgICAgICB2YWwgY29udGVudEVuY29kaW5nSGVhZGVycyA9CiAgICAgICAgICAgICAgICByZXNwb25zZUluZm8uYWxsSGVhZGVycy5nZXRPckRlZmF1bHQoImNvbnRlbnQtZW5jb2RpbmciLCBlbXB0eUxpc3QoKSkKICAgICAgICAgICAgdmFsIGNvbnRlbnRFbmNvZGluZ0l0ZW1zID0gY29udGVudEVuY29kaW5nSGVhZGVycy5mbGF0TWFwIHsKICAgICAgICAgICAgICAgIGl0LnNwbGl0Tm90QmxhbmsoIiwiKS50b0xpc3QoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBrZWVwRW5jb2RpbmdBZmZlY3RlZEhlYWRlcnMgPSBjb250ZW50RW5jb2RpbmdJdGVtcy5pc0VtcHR5KCkKICAgICAgICAgICAgICAgICAgICB8fCAhZW5jb2RpbmdzSGFuZGxlZEJ5Q3JvbmV0LmNvbnRhaW5zQWxsKGNvbnRlbnRFbmNvZGluZ0l0ZW1zKQoKICAgICAgICAgICAgdmFsIGhlYWRlcnMgPSBoZWFkZXJzRnJvbVJlc3BvbnNlKHJlc3BvbnNlSW5mbywga2VlcEVuY29kaW5nQWZmZWN0ZWRIZWFkZXJzKQogICAgICAgICAgICB2YWwgY29udGVudExlbmd0aCA9IGlmIChrZWVwRW5jb2RpbmdBZmZlY3RlZEhlYWRlcnMpIHsKICAgICAgICAgICAgICAgIHJlc3BvbnNlSW5mby5hbGxIZWFkZXJzWyJDb250ZW50LUxlbmd0aCJdPy5sYXN0T3JOdWxsKCkKICAgICAgICAgICAgfSBlbHNlIG51bGwKICAgICAgICAgICAgdmFsIGNvbnRlbnRUeXBlID0gcmVzcG9uc2VJbmZvLmFsbEhlYWRlcnNbImNvbnRlbnQtdHlwZSJdPy5sYXN0T3JOdWxsKCkKICAgICAgICAgICAgICAgID86ICJ0ZXh0L3BsYWluOyBjaGFyc2V0PVwidXRmLThcIiIKCiAgICAgICAgICAgIHZhbCByZXNwb25zZUJvZHkgPSBib2R5U291cmNlPy5sZXQgewogICAgICAgICAgICAgICAgY3JlYXRlUmVzcG9uc2VCb2R5KAogICAgICAgICAgICAgICAgICAgIHJlcXVlc3QsCiAgICAgICAgICAgICAgICAgICAgcmVzcG9uc2VJbmZvLmh0dHBTdGF0dXNDb2RlLAogICAgICAgICAgICAgICAgICAgIGNvbnRlbnRUeXBlLAogICAgICAgICAgICAgICAgICAgIGNvbnRlbnRMZW5ndGgsCiAgICAgICAgICAgICAgICAgICAgYm9keVNvdXJjZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9ID86IFJlc3BvbnNlQm9keS5FTVBUWQoKICAgICAgICAgICAgcmV0dXJuIFJlc3BvbnNlLkJ1aWxkZXIoKQogICAgICAgICAgICAgICAgLnJlcXVlc3QocmVxdWVzdCkKICAgICAgICAgICAgICAgIC5yZWNlaXZlZFJlc3BvbnNlQXRNaWxsaXMoU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkpCiAgICAgICAgICAgICAgICAucHJvdG9jb2wocHJvdG9jb2wpCiAgICAgICAgICAgICAgICAuY29kZShyZXNwb25zZUluZm8uaHR0cFN0YXR1c0NvZGUpCiAgICAgICAgICAgICAgICAubWVzc2FnZShyZXNwb25zZUluZm8uaHR0cFN0YXR1c1RleHQpCiAgICAgICAgICAgICAgICAuaGVhZGVycyhoZWFkZXJzKQogICAgICAgICAgICAgICAgLmJvZHkocmVzcG9uc2VCb2R5KQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gYnVpbGRQcmlvclJlc3BvbnNlKAogICAgICAgICAgICByZXF1ZXN0OiBSZXF1ZXN0LAogICAgICAgICAgICByZWRpcmVjdFJlc3BvbnNlSW5mb3M6IExpc3Q8VXJsUmVzcG9uc2VJbmZvPiwKICAgICAgICApOiBSZXNwb25zZT8gewogICAgICAgICAgICB2YXIgcHJpb3JSZXNwb25zZTogUmVzcG9uc2U/ID0gbnVsbAogICAgICAgICAgICBpZiAocmVkaXJlY3RSZXNwb25zZUluZm9zLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgZm9yIChpIGluIHJlZGlyZWN0UmVzcG9uc2VJbmZvcy5pbmRpY2VzKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHVybCA9IHJlZGlyZWN0UmVzcG9uc2VJbmZvc1tpXS51cmwKICAgICAgICAgICAgICAgICAgICB2YWwgcmVkaXJlY3RlZFJlcXVlc3QgPSByZXF1ZXN0Lm5ld0J1aWxkZXIoKS51cmwodXJsKS5idWlsZCgpCiAgICAgICAgICAgICAgICAgICAgcHJpb3JSZXNwb25zZSA9IGNyZWF0ZVJlc3BvbnNlKHJlZGlyZWN0ZWRSZXF1ZXN0LCByZWRpcmVjdFJlc3BvbnNlSW5mb3NbaV0pCiAgICAgICAgICAgICAgICAgICAgICAgIC5wcmlvclJlc3BvbnNlKHByaW9yUmVzcG9uc2UpCiAgICAgICAgICAgICAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBwcmlvclJlc3BvbnNlCiAgICAgICAgfQoKICAgICAgICBAVGhyb3dzKElPRXhjZXB0aW9uOjpjbGFzcykKICAgICAgICBwcml2YXRlIGZ1biBjcmVhdGVSZXNwb25zZUJvZHkoCiAgICAgICAgICAgIHJlcXVlc3Q6IFJlcXVlc3QsCiAgICAgICAgICAgIGh0dHBTdGF0dXNDb2RlOiBJbnQsCiAgICAgICAgICAgIGNvbnRlbnRUeXBlOiBTdHJpbmc/LAogICAgICAgICAgICBjb250ZW50TGVuZ3RoU3RyaW5nOiBTdHJpbmc/LAogICAgICAgICAgICBib2R5U291cmNlOiBTb3VyY2UKICAgICAgICApOiBSZXNwb25zZUJvZHkgewoKICAgICAgICAgICAgLy8gSWdub3JlIGNvbnRlbnQtbGVuZ3RoIGhlYWRlciBmb3IgSEVBRCByZXF1ZXN0cyAoY29uc2lzdGVuY3kgd2l0aCBPa0h0dHApCiAgICAgICAgICAgIHZhbCBjb250ZW50TGVuZ3RoOiBMb25nID0gaWYgKHJlcXVlc3QubWV0aG9kID09ICJIRUFEIikgewogICAgICAgICAgICAgICAgMAogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgY29udGVudExlbmd0aFN0cmluZz8udG9Mb25nT3JOdWxsKCkgPzogLTEKICAgICAgICAgICAgfQoKICAgICAgICAgICAgLy8gQ2hlY2sgZm9yIGFic2VuY2Ugb2YgYm9keSBpbiBObyBDb250ZW50IC8gUmVzZXQgQ29udGVudCByZXNwb25zZXMgKE9rSHR0cCBjb25zaXN0ZW5jeSkKICAgICAgICAgICAgaWYgKChodHRwU3RhdHVzQ29kZSA9PSAyMDQgfHwgaHR0cFN0YXR1c0NvZGUgPT0gMjA1KSAmJiBjb250ZW50TGVuZ3RoID4gMCkgewogICAgICAgICAgICAgICAgdGhyb3cgUHJvdG9jb2xFeGNlcHRpb24oCiAgICAgICAgICAgICAgICAgICAgIkhUVFAgJGh0dHBTdGF0dXNDb2RlIGhhZCBub24temVybyBDb250ZW50LUxlbmd0aDogJGNvbnRlbnRMZW5ndGhTdHJpbmciCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGJvZHlTb3VyY2UuYnVmZmVyKCkKICAgICAgICAgICAgICAgIC5hc1Jlc3BvbnNlQm9keShjb250ZW50VHlwZT8udG9NZWRpYVR5cGVPck51bGwoKSwgY29udGVudExlbmd0aCkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGJ1aWxkUmVkaXJlY3RSZXF1ZXN0KAogICAgICAgICAgICB1c2VyUmVzcG9uc2U6IFJlc3BvbnNlLAogICAgICAgICAgICBtZXRob2Q6IFN0cmluZywKICAgICAgICAgICAgbmV3TG9jYXRpb25Vcmw6IFN0cmluZwogICAgICAgICk6IFJlcXVlc3QgewogICAgICAgICAgICAvLyBNb3N0IHJlZGlyZWN0cyBkb24ndCBpbmNsdWRlIGEgcmVxdWVzdCBib2R5LgogICAgICAgICAgICB2YWwgcmVxdWVzdEJ1aWxkZXIgPSB1c2VyUmVzcG9uc2UucmVxdWVzdC5uZXdCdWlsZGVyKCkKICAgICAgICAgICAgaWYgKEh0dHBNZXRob2QucGVybWl0c1JlcXVlc3RCb2R5KG1ldGhvZCkpIHsKICAgICAgICAgICAgICAgIHZhbCByZXNwb25zZUNvZGUgPSB1c2VyUmVzcG9uc2UuY29kZQogICAgICAgICAgICAgICAgdmFsIG1haW50YWluQm9keSA9IEh0dHBNZXRob2QucmVkaXJlY3RzV2l0aEJvZHkobWV0aG9kKSB8fAogICAgICAgICAgICAgICAgICAgICAgICByZXNwb25zZUNvZGUgPT0gSFRUUF9QRVJNX1JFRElSRUNUIHx8CiAgICAgICAgICAgICAgICAgICAgICAgIHJlc3BvbnNlQ29kZSA9PSBIVFRQX1RFTVBfUkVESVJFQ1QKICAgICAgICAgICAgICAgIGlmIChIdHRwTWV0aG9kLnJlZGlyZWN0c1RvR2V0KG1ldGhvZCkKICAgICAgICAgICAgICAgICAgICAmJiByZXNwb25zZUNvZGUgIT0gSFRUUF9QRVJNX1JFRElSRUNUCiAgICAgICAgICAgICAgICAgICAgJiYgcmVzcG9uc2VDb2RlICE9IEhUVFBfVEVNUF9SRURJUkVDVAogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgcmVxdWVzdEJ1aWxkZXIubWV0aG9kKCJHRVQiLCBudWxsKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICB2YWwgcmVxdWVzdEJvZHkgPSBpZiAobWFpbnRhaW5Cb2R5KSB1c2VyUmVzcG9uc2UucmVxdWVzdC5ib2R5IGVsc2UgbnVsbAogICAgICAgICAgICAgICAgICAgIHJlcXVlc3RCdWlsZGVyLm1ldGhvZChtZXRob2QsIHJlcXVlc3RCb2R5KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKCFtYWludGFpbkJvZHkpIHsKICAgICAgICAgICAgICAgICAgICByZXF1ZXN0QnVpbGRlci5yZW1vdmVIZWFkZXIoIlRyYW5zZmVyLUVuY29kaW5nIikKICAgICAgICAgICAgICAgICAgICByZXF1ZXN0QnVpbGRlci5yZW1vdmVIZWFkZXIoIkNvbnRlbnQtTGVuZ3RoIikKICAgICAgICAgICAgICAgICAgICByZXF1ZXN0QnVpbGRlci5yZW1vdmVIZWFkZXIoIkNvbnRlbnQtVHlwZSIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHJldHVybiByZXF1ZXN0QnVpbGRlci51cmwobmV3TG9jYXRpb25VcmwpLmJ1aWxkKCkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIHRvUmVzcG9uc2UoCiAgICAgICAgICAgIHJlcXVlc3Q6IFJlcXVlc3QsCiAgICAgICAgICAgIHJlc3BvbnNlSW5mbzogVXJsUmVzcG9uc2VJbmZvLAogICAgICAgICAgICByZWRpcmVjdFJlc3BvbnNlSW5mb3M6IExpc3Q8VXJsUmVzcG9uc2VJbmZvPiwKICAgICAgICAgICAgYm9keVNvdXJjZTogU291cmNlPyA9IG51bGwKICAgICAgICApOiBSZXNwb25zZSB7CiAgICAgICAgICAgIHZhbCByZXNwb25zZUJ1aWxkZXIgPSBjcmVhdGVSZXNwb25zZShyZXF1ZXN0LCByZXNwb25zZUluZm8sIGJvZHlTb3VyY2UpCiAgICAgICAgICAgIHZhbCBuZXdSZXF1ZXN0ID0gcmVxdWVzdC5uZXdCdWlsZGVyKCkudXJsKHJlc3BvbnNlSW5mby51cmwpLmJ1aWxkKCkKICAgICAgICAgICAgcmV0dXJuIHJlc3BvbnNlQnVpbGRlcgogICAgICAgICAgICAgICAgLnJlcXVlc3QobmV3UmVxdWVzdCkKICAgICAgICAgICAgICAgIC5wcmlvclJlc3BvbnNlKGJ1aWxkUHJpb3JSZXNwb25zZShyZXF1ZXN0LCByZWRpcmVjdFJlc3BvbnNlSW5mb3MpKQogICAgICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICB9CiAgICB9CgogICAgaW5uZXIgY2xhc3MgQ3JvbmV0Qm9keVNvdXJjZSA6IFNvdXJjZSB7CgogICAgICAgIHByaXZhdGUgdmFyIGJ1ZmZlciA9IEJ5dGVCdWZmZXIuYWxsb2NhdGVEaXJlY3QoMzIgKiAxMDI0KQogICAgICAgIHByaXZhdGUgdmFyIGNsb3NlZCA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSB2YWwgdGltZW91dCA9IHJlYWRUaW1lb3V0TWlsbGlzLnRvTG9uZygpCgogICAgICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpIHsKICAgICAgICAgICAgY2FuY2VsSm9iPy5jYW5jZWwoKQogICAgICAgICAgICBpZiAoY2xvc2VkKSB7CiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQogICAgICAgICAgICBjbG9zZWQgPSB0cnVlCiAgICAgICAgICAgIGlmICghZmluaXNoZWQuZ2V0KCkpIHsKICAgICAgICAgICAgICAgIHJlcXVlc3Q/LmNhbmNlbCgpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIEBTdXBwcmVzcygiTlVMTEFCSUxJVFlfTUlTTUFUQ0hfQkFTRURfT05fSkFWQV9BTk5PVEFUSU9OUyIpCiAgICAgICAgb3ZlcnJpZGUgZnVuIHJlYWQoc2luazogQnVmZmVyLCBieXRlQ291bnQ6IExvbmcpOiBMb25nIHsKICAgICAgICAgICAgaWYgKGNhbmNlbGVkLmdldCgpKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiQ3JvbmV0IFJlcXVlc3QgQ2FuY2VsZWQiKQogICAgICAgICAgICB9CgogICAgICAgICAgICByZXF1aXJlKGJ5dGVDb3VudCA+PSAwTCkgeyAiYnl0ZUNvdW50IDwgMDogJGJ5dGVDb3VudCIgfQogICAgICAgICAgICBjaGVjayghY2xvc2VkKSB7ICJjbG9zZWQiIH0KCiAgICAgICAgICAgIGlmIChmaW5pc2hlZC5nZXQoKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIC0xCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmIChieXRlQ291bnQgPCBidWZmZXIubGltaXQoKSkgewogICAgICAgICAgICAgICAgYnVmZmVyLmxpbWl0KGJ5dGVDb3VudC50b0ludCgpKQogICAgICAgICAgICB9CgogICAgICAgICAgICByZXF1ZXN0Py5yZWFkKGJ1ZmZlcikKCiAgICAgICAgICAgIHZhbCByZXN1bHQgPSBjYWxsYmFja1Jlc3VsdHMucG9sbCh0aW1lb3V0LCBUaW1lVW5pdC5NSUxMSVNFQ09ORFMpCiAgICAgICAgICAgIGlmIChyZXN1bHQgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgcmVxdWVzdD8uY2FuY2VsKCkKICAgICAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJDcm9uZXQgcmVxdWVzdCBib2R5IHJlYWQgdGltZW91dCBhZnRlciB3YWl0ICR0aW1lb3V0IG1zIikKICAgICAgICAgICAgfQoKICAgICAgICAgICAgcmV0dXJuIHdoZW4gKHJlc3VsdC5jYWxsYmFja1N0ZXApIHsKICAgICAgICAgICAgICAgIENhbGxiYWNrU3RlcC5PTl9GQUlMRUQgLT4gewogICAgICAgICAgICAgICAgICAgIGZpbmlzaGVkLnNldCh0cnVlKQogICAgICAgICAgICAgICAgICAgIGJ1ZmZlciA9IG51bGwKICAgICAgICAgICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbihyZXN1bHQuZXhjZXB0aW9uKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIENhbGxiYWNrU3RlcC5PTl9TVUNDRVNTIC0+IHsKICAgICAgICAgICAgICAgICAgICBmaW5pc2hlZC5zZXQodHJ1ZSkKICAgICAgICAgICAgICAgICAgICBidWZmZXIgPSBudWxsCiAgICAgICAgICAgICAgICAgICAgLTEKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBDYWxsYmFja1N0ZXAuT05fQ0FOQ0VMRUQgLT4gewogICAgICAgICAgICAgICAgICAgIGJ1ZmZlciA9IG51bGwKICAgICAgICAgICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiUmVxdWVzdCBDYW5jZWxlZCIpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgQ2FsbGJhY2tTdGVwLk9OX1JFQURfQ09NUExFVEVEIC0+IHsKICAgICAgICAgICAgICAgICAgICByZXN1bHQuYnVmZmVyISEuZmxpcCgpCiAgICAgICAgICAgICAgICAgICAgdmFsIGJ5dGVzV3JpdHRlbiA9IHNpbmsud3JpdGUocmVzdWx0LmJ1ZmZlcikKICAgICAgICAgICAgICAgICAgICByZXN1bHQuYnVmZmVyLmNsZWFyKCkKICAgICAgICAgICAgICAgICAgICBieXRlc1dyaXR0ZW4udG9Mb25nKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIHRpbWVvdXQoKTogVGltZW91dCB7CiAgICAgICAgICAgIHJldHVybiBtQ2FsbC50aW1lb3V0KCkKICAgICAgICB9CgogICAgfQp9Cg==
+package io.legado.app.lib.cronet
+
+import androidx.annotation.Keep
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.help.http.CookieManager
+import io.legado.app.help.http.CookieManager.cookieJarHeader
+import io.legado.app.help.http.okHttpClient
+import io.legado.app.utils.DebugLog
+import io.legado.app.utils.asIOException
+import io.legado.app.utils.splitNotBlank
+import kotlinx.coroutines.delay
+import okhttp3.Call
+import okhttp3.Callback
+import okhttp3.EventListener
+import okhttp3.Headers
+import okhttp3.MediaType.Companion.toMediaTypeOrNull
+import okhttp3.Protocol
+import okhttp3.Request
+import okhttp3.Response
+import okhttp3.ResponseBody
+import okhttp3.ResponseBody.Companion.asResponseBody
+import okhttp3.internal.http.HTTP_PERM_REDIRECT
+import okhttp3.internal.http.HTTP_TEMP_REDIRECT
+import okhttp3.internal.http.HttpMethod
+import okio.Buffer
+import okio.Source
+import okio.Timeout
+import okio.buffer
+import org.chromium.net.CronetException
+import org.chromium.net.UrlRequest
+import org.chromium.net.UrlResponseInfo
+import java.io.IOException
+import java.net.ProtocolException
+import java.nio.ByteBuffer
+import java.util.Locale
+import java.util.concurrent.ArrayBlockingQueue
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.atomic.AtomicBoolean
+
+
+@Keep
+abstract class AbsCallBack(
+    var originalRequest: Request,
+    val mCall: Call,
+    var readTimeoutMillis: Int,
+    private val eventListener: EventListener? = null,
+    private val responseCallback: Callback? = null
+) : UrlRequest.Callback() {
+
+    var mResponse: Response
+    private var followCount = 0
+    private var request: UrlRequest? = null
+    private var finished = AtomicBoolean(false)
+    private val canceled = AtomicBoolean(false)
+    private val callbackResults = ArrayBlockingQueue<CallbackResult>(2)
+    private val urlResponseInfoChain = arrayListOf<UrlResponseInfo>()
+    private var cancelJob: Coroutine<*>? = null
+    private var followRedirect = false
+    private var enableCookieJar = false
+    private var redirectRequest: Request? = null
+
+    init {
+        if (readTimeoutMillis == 0) {
+            readTimeoutMillis = Int.MAX_VALUE
+        }
+        if (originalRequest.header(cookieJarHeader) != null) {
+            enableCookieJar = true
+            originalRequest = originalRequest.newBuilder()
+                .removeHeader(cookieJarHeader).build()
+        }
+    }
+
+
+    @Throws(IOException::class)
+    abstract fun waitForDone(urlRequest: UrlRequest): Response
+
+    /**
+     * 当发生错误时，通知子类终止阻塞抛出错误
+     * @param error
+     */
+    abstract fun onError(error: IOException)
+
+    /**
+     * 请求成功后，通知子类结束阻塞，返回response
+     * @param response
+     */
+    abstract fun onSuccess(response: Response)
+
+
+    override fun onRedirectReceived(
+        request: UrlRequest,
+        info: UrlResponseInfo,
+        newLocationUrl: String
+    ) {
+        if (followCount > MAX_FOLLOW_COUNT) {
+            request.cancel()
+            onError(IOException("Too many redirect"))
+            return
+        }
+        if (mCall.isCanceled()) {
+            onError(IOException("Cronet Request Canceled"))
+            request.cancel()
+            return
+        }
+        followCount += 1
+        urlResponseInfoChain.add(info)
+        val client = okHttpClient
+        if (originalRequest.url.isHttps
+            && newLocationUrl.startsWith("http://")
+            && client.followSslRedirects
+        ) {
+            followRedirect = true
+        } else if (!originalRequest.url.isHttps
+            && newLocationUrl.startsWith("https://")
+            && client.followSslRedirects
+        ) {
+            followRedirect = true
+        } else if (okHttpClient.followRedirects) {
+            followRedirect = true
+        }
+
+        if (!followRedirect) {
+            onError(IOException("Too many redirect"))
+        } else {
+            val response = toResponse(originalRequest, info, urlResponseInfoChain)
+            if (enableCookieJar) {
+                CookieManager.saveResponse(response)
+            }
+            redirectRequest = buildRedirectRequest(response, originalRequest.method, newLocationUrl)
+        }
+        request.cancel()
+    }
+
+
+    override fun onResponseStarted(request: UrlRequest, info: UrlResponseInfo) {
+        this.request = request
+
+        val response: Response
+        try {
+            response = toResponse(originalRequest, info, urlResponseInfoChain, CronetBodySource())
+        } catch (e: IOException) {
+            request.cancel()
+            cancelJob?.cancel()
+            onError(e)
+            return
+        }
+
+        if (enableCookieJar) {
+            CookieManager.saveResponse(response)
+        }
+
+        mResponse = response
+        onSuccess(response)
+
+        //打印协议，用于调试
+        val msg = "onResponseStarted[${info.negotiatedProtocol}][${info.httpStatusCode}]${info.url}"
+        DebugLog.i(javaClass.simpleName, msg)
+        if (eventListener != null) {
+            eventListener.responseHeadersEnd(mCall, response)
+            eventListener.responseBodyStart(mCall)
+        }
+        try {
+            responseCallback?.onResponse(mCall, response)
+        } catch (e: IOException) {
+            // Pass?
+        }
+    }
+
+
+    @Throws(IOException::class)
+    override fun onReadCompleted(
+        request: UrlRequest,
+        info: UrlResponseInfo,
+        byteBuffer: ByteBuffer
+    ) {
+        callbackResults.add(CallbackResult(CallbackStep.ON_READ_COMPLETED, byteBuffer))
+    }
+
+
+    override fun onSucceeded(request: UrlRequest, info: UrlResponseInfo) {
+        callbackResults.add(CallbackResult(CallbackStep.ON_SUCCESS))
+        cancelJob?.cancel()
+        eventListener?.responseBodyEnd(mCall, info.receivedByteCount)
+        //DebugLog.i(javaClass.simpleName, "end[${info.negotiatedProtocol}]${info.url}")
+
+        eventListener?.callEnd(mCall)
+    }
+
+
+    //UrlResponseInfo可能为null
+    override fun onFailed(request: UrlRequest, info: UrlResponseInfo?, error: CronetException) {
+        callbackResults.add(CallbackResult(CallbackStep.ON_FAILED, null, error))
+        cancelJob?.cancel()
+        DebugLog.e(javaClass.name, error.message.toString())
+        onError(error.asIOException())
+        eventListener?.callFailed(mCall, error)
+        responseCallback?.onFailure(mCall, error)
+    }
+
+    override fun onCanceled(request: UrlRequest?, info: UrlResponseInfo?) {
+        if (followRedirect) {
+            followRedirect = false
+            if (enableCookieJar) {
+                val newRequest = CookieManager.loadRequest(redirectRequest!!)
+                buildRequest(newRequest, this)?.start()
+            } else {
+                buildRequest(redirectRequest!!, this)?.start()
+            }
+            return
+        }
+        canceled.set(true)
+        callbackResults.add(CallbackResult(CallbackStep.ON_CANCELED))
+        cancelJob?.cancel()
+        //DebugLog.i(javaClass.simpleName, "cancel[${info?.negotiatedProtocol}]${info?.url}")
+        eventListener?.callEnd(mCall)
+        onError(IOException("Cronet Request Canceled"))
+    }
+
+    fun startCheckCancelJob(request: UrlRequest) {
+        cancelJob = Coroutine.async {
+            while (!mCall.isCanceled()) {
+                delay(1000)
+            }
+            request.cancel()
+        }
+    }
+
+    init {
+        mResponse = Response.Builder()
+            .sentRequestAtMillis(System.currentTimeMillis())
+            .request(originalRequest)
+            .protocol(Protocol.HTTP_1_0)
+            .code(0)
+            .message("")
+            .build()
+    }
+
+    companion object {
+        const val MAX_FOLLOW_COUNT = 20
+        private val encodingsHandledByCronet = setOf("br", "deflate", "gzip", "x-gzip")
+
+        private fun protocolFromNegotiatedProtocol(responseInfo: UrlResponseInfo): Protocol {
+            val negotiatedProtocol = responseInfo.negotiatedProtocol.lowercase(Locale.getDefault())
+            return when {
+                negotiatedProtocol.contains("h3") -> {
+                    Protocol.QUIC
+                }
+
+                negotiatedProtocol.contains("quic") -> {
+                    Protocol.QUIC
+                }
+
+                negotiatedProtocol.contains("spdy") -> {
+                    @Suppress("DEPRECATION")
+                    Protocol.SPDY_3
+                }
+
+                negotiatedProtocol.contains("h2") -> {
+                    Protocol.HTTP_2
+                }
+
+                negotiatedProtocol.contains("1.1") -> {
+                    Protocol.HTTP_1_1
+                }
+
+                else -> {
+                    Protocol.HTTP_1_0
+                }
+            }
+        }
+
+        private fun headersFromResponse(
+            responseInfo: UrlResponseInfo,
+            keepEncodingAffectedHeaders: Boolean
+        ): Headers {
+
+            val headers = responseInfo.allHeadersAsList
+            return Headers.Builder().apply {
+                for ((key, value) in headers) {
+                    try {
+
+                        if (!keepEncodingAffectedHeaders
+                            && (key.equals("content-encoding", ignoreCase = true)
+                                    || key.equals("Content-Length", ignoreCase = true))
+                        ) {
+                            // Strip all content encoding headers as decoding is done handled by cronet
+                            continue
+                        }
+                        add(key, value)
+                    } catch (e: Exception) {
+                        DebugLog.w(javaClass.name, "Invalid HTTP header/value: $key$value")
+                        // Ignore that header
+                    }
+                }
+
+            }.build()
+
+        }
+
+        @Throws(IOException::class)
+        private fun createResponse(
+            request: Request,
+            responseInfo: UrlResponseInfo,
+            bodySource: Source? = null
+        ): Response.Builder {
+            val protocol = protocolFromNegotiatedProtocol(responseInfo)
+
+            val contentEncodingHeaders =
+                responseInfo.allHeaders.getOrDefault("content-encoding", emptyList())
+            val contentEncodingItems = contentEncodingHeaders.flatMap {
+                it.splitNotBlank(",").toList()
+            }
+            val keepEncodingAffectedHeaders = contentEncodingItems.isEmpty()
+                    || !encodingsHandledByCronet.containsAll(contentEncodingItems)
+
+            val headers = headersFromResponse(responseInfo, keepEncodingAffectedHeaders)
+            val contentLength = if (keepEncodingAffectedHeaders) {
+                responseInfo.allHeaders["Content-Length"]?.lastOrNull()
+            } else null
+            val contentType = responseInfo.allHeaders["content-type"]?.lastOrNull()
+                ?: "text/plain; charset=\"utf-8\""
+
+            val responseBody = bodySource?.let {
+                createResponseBody(
+                    request,
+                    responseInfo.httpStatusCode,
+                    contentType,
+                    contentLength,
+                    bodySource
+                )
+            } ?: ResponseBody.EMPTY
+
+            return Response.Builder()
+                .request(request)
+                .receivedResponseAtMillis(System.currentTimeMillis())
+                .protocol(protocol)
+                .code(responseInfo.httpStatusCode)
+                .message(responseInfo.httpStatusText)
+                .headers(headers)
+                .body(responseBody)
+        }
+
+        private fun buildPriorResponse(
+            request: Request,
+            redirectResponseInfos: List<UrlResponseInfo>,
+        ): Response? {
+            var priorResponse: Response? = null
+            if (redirectResponseInfos.isNotEmpty()) {
+                for (i in redirectResponseInfos.indices) {
+                    val url = redirectResponseInfos[i].url
+                    val redirectedRequest = request.newBuilder().url(url).build()
+                    priorResponse = createResponse(redirectedRequest, redirectResponseInfos[i])
+                        .priorResponse(priorResponse)
+                        .build()
+                }
+
+            }
+            return priorResponse
+        }
+
+        @Throws(IOException::class)
+        private fun createResponseBody(
+            request: Request,
+            httpStatusCode: Int,
+            contentType: String?,
+            contentLengthString: String?,
+            bodySource: Source
+        ): ResponseBody {
+
+            // Ignore content-length header for HEAD requests (consistency with OkHttp)
+            val contentLength: Long = if (request.method == "HEAD") {
+                0
+            } else {
+                contentLengthString?.toLongOrNull() ?: -1
+            }
+
+            // Check for absence of body in No Content / Reset Content responses (OkHttp consistency)
+            if ((httpStatusCode == 204 || httpStatusCode == 205) && contentLength > 0) {
+                throw ProtocolException(
+                    "HTTP $httpStatusCode had non-zero Content-Length: $contentLengthString"
+                )
+            }
+            return bodySource.buffer()
+                .asResponseBody(contentType?.toMediaTypeOrNull(), contentLength)
+        }
+
+        private fun buildRedirectRequest(
+            userResponse: Response,
+            method: String,
+            newLocationUrl: String
+        ): Request {
+            // Most redirects don't include a request body.
+            val requestBuilder = userResponse.request.newBuilder()
+            if (HttpMethod.permitsRequestBody(method)) {
+                val responseCode = userResponse.code
+                val maintainBody = HttpMethod.redirectsWithBody(method) ||
+                        responseCode == HTTP_PERM_REDIRECT ||
+                        responseCode == HTTP_TEMP_REDIRECT
+                if (HttpMethod.redirectsToGet(method)
+                    && responseCode != HTTP_PERM_REDIRECT
+                    && responseCode != HTTP_TEMP_REDIRECT
+                ) {
+                    requestBuilder.method("GET", null)
+                } else {
+                    val requestBody = if (maintainBody) userResponse.request.body else null
+                    requestBuilder.method(method, requestBody)
+                }
+                if (!maintainBody) {
+                    requestBuilder.removeHeader("Transfer-Encoding")
+                    requestBuilder.removeHeader("Content-Length")
+                    requestBuilder.removeHeader("Content-Type")
+                }
+            }
+
+            return requestBuilder.url(newLocationUrl).build()
+        }
+
+        private fun toResponse(
+            request: Request,
+            responseInfo: UrlResponseInfo,
+            redirectResponseInfos: List<UrlResponseInfo>,
+            bodySource: Source? = null
+        ): Response {
+            val responseBuilder = createResponse(request, responseInfo, bodySource)
+            val newRequest = request.newBuilder().url(responseInfo.url).build()
+            return responseBuilder
+                .request(newRequest)
+                .priorResponse(buildPriorResponse(request, redirectResponseInfos))
+                .build()
+        }
+    }
+
+    inner class CronetBodySource : Source {
+
+        private var buffer = ByteBuffer.allocateDirect(32 * 1024)
+        private var closed = false
+        private val timeout = readTimeoutMillis.toLong()
+
+        override fun close() {
+            cancelJob?.cancel()
+            if (closed) {
+                return
+            }
+            closed = true
+            if (!finished.get()) {
+                request?.cancel()
+            }
+        }
+
+        @Suppress("NULLABILITY_MISMATCH_BASED_ON_JAVA_ANNOTATIONS")
+        override fun read(sink: Buffer, byteCount: Long): Long {
+            if (canceled.get()) {
+                throw IOException("Cronet Request Canceled")
+            }
+
+            require(byteCount >= 0L) { "byteCount < 0: $byteCount" }
+            check(!closed) { "closed" }
+
+            if (finished.get()) {
+                return -1
+            }
+
+            if (byteCount < buffer.limit()) {
+                buffer.limit(byteCount.toInt())
+            }
+
+            request?.read(buffer)
+
+            val result = callbackResults.poll(timeout, TimeUnit.MILLISECONDS)
+            if (result == null) {
+                request?.cancel()
+                throw IOException("Cronet request body read timeout after wait $timeout ms")
+            }
+
+            return when (result.callbackStep) {
+                CallbackStep.ON_FAILED -> {
+                    finished.set(true)
+                    buffer = null
+                    throw IOException(result.exception)
+                }
+
+                CallbackStep.ON_SUCCESS -> {
+                    finished.set(true)
+                    buffer = null
+                    -1
+                }
+
+                CallbackStep.ON_CANCELED -> {
+                    buffer = null
+                    throw IOException("Request Canceled")
+                }
+
+                CallbackStep.ON_READ_COMPLETED -> {
+                    result.buffer!!.flip()
+                    val bytesWritten = sink.write(result.buffer)
+                    result.buffer.clear()
+                    bytesWritten.toLong()
+                }
+            }
+        }
+
+        override fun timeout(): Timeout {
+            return mCall.timeout()
+        }
+
+    }
+}

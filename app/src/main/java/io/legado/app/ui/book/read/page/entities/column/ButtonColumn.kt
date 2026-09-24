@@ -1,1 +1,22 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLmNvbHVtbgoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuQ29udGVudFRleHRWaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLlRleHRMaW5lCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLlRleHRMaW5lLkNvbXBhbmlvbi5lbXB0eVRleHRMaW5lCgoKLyoqCiAqIOaMiemSruWIlwogKi8KQEtlZXAKZGF0YSBjbGFzcyBCdXR0b25Db2x1bW4oCiAgICBvdmVycmlkZSB2YXIgc3RhcnQ6IEZsb2F0LAogICAgb3ZlcnJpZGUgdmFyIGVuZDogRmxvYXQsCikgOiBCYXNlQ29sdW1uIHsKICAgIG92ZXJyaWRlIHZhciB0ZXh0TGluZTogVGV4dExpbmUgPSBlbXB0eVRleHRMaW5lCiAgICBvdmVycmlkZSBmdW4gZHJhdyh2aWV3OiBDb250ZW50VGV4dFZpZXcsIGNhbnZhczogQ2FudmFzKSB7CgogICAgfQp9
+package io.legado.app.ui.book.read.page.entities.column
+
+import android.graphics.Canvas
+import androidx.annotation.Keep
+import io.legado.app.ui.book.read.page.ContentTextView
+import io.legado.app.ui.book.read.page.entities.TextLine
+import io.legado.app.ui.book.read.page.entities.TextLine.Companion.emptyTextLine
+
+
+/**
+ * 按钮列
+ */
+@Keep
+data class ButtonColumn(
+    override var start: Float,
+    override var end: Float,
+) : BaseColumn {
+    override var textLine: TextLine = emptyTextLine
+    override fun draw(view: ContentTextView, canvas: Canvas) {
+
+    }
+}

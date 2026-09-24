@@ -1,1 +1,26 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQKCi8qKgogKiBLZWVwcyBOYXRpdmUgTG90dGllIG1vZGVzIG91dCBvZiB0aGUgZW1iZWRkZWQgRGlyZWN0IEVQVUIgZG9jdW1lbnQgY29udHJhY3QuCiAqCiAqIFRoZSBwb2xpY3kgZG9lcyBub3QgcmV3cml0ZSB0aGUgc2F2ZWQgcmVhZGVyIHByZWZlcmVuY2UuIEEgRGlyZWN0IEVQVUIgc2ltcGx5CiAqIHRyZWF0cyB0aGUgYWR2YW5jZWQgZW50cnkgYXMgdW5hdmFpbGFibGUsIHdoaWxlIG9yZGluYXJ5IHRleHQgcmVhZGluZyBjYW4ga2VlcAogKiB1c2luZyB0aGUgc2FtZSBwcmVmZXJlbmNlIGFmdGVyIGxlYXZpbmcgdGhlIEVQVUIuCiAqLwpvYmplY3QgRXB1YlJlYWRlckNocm9tZU1vZGVQb2xpY3kgewoKICAgIGZ1biBpc1N1cHBvcnRlZCgKICAgICAgICBkaXJlY3RFcHViOiBCb29sZWFuLAogICAgICAgIG1vZGU6IEludCwKICAgICAgICBhZHZhbmNlZE1vZGU6IEludAogICAgKTogQm9vbGVhbiA9ICFkaXJlY3RFcHViIHx8IG1vZGUgIT0gYWR2YW5jZWRNb2RlCgogICAgZnVuIDxUPiBzZWxlY3RhYmxlTW9kZXMoCiAgICAgICAgbW9kZXM6IE1hcDxJbnQsIFQ+LAogICAgICAgIGRpcmVjdEVwdWI6IEJvb2xlYW4sCiAgICAgICAgYWR2YW5jZWRNb2RlOiBJbnQKICAgICk6IE1hcDxJbnQsIFQ+IHsKICAgICAgICBpZiAoIWRpcmVjdEVwdWIpIHJldHVybiBtb2RlcwogICAgICAgIHJldHVybiBtb2Rlcy5maWx0ZXJLZXlzIHsgaXQgIT0gYWR2YW5jZWRNb2RlIH0KICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.layout
+
+/**
+ * Keeps Native Lottie modes out of the embedded Direct EPUB document contract.
+ *
+ * The policy does not rewrite the saved reader preference. A Direct EPUB simply
+ * treats the advanced entry as unavailable, while ordinary text reading can keep
+ * using the same preference after leaving the EPUB.
+ */
+object EpubReaderChromeModePolicy {
+
+    fun isSupported(
+        directEpub: Boolean,
+        mode: Int,
+        advancedMode: Int
+    ): Boolean = !directEpub || mode != advancedMode
+
+    fun <T> selectableModes(
+        modes: Map<Int, T>,
+        directEpub: Boolean,
+        advancedMode: Int
+    ): Map<Int, T> {
+        if (!directEpub) return modes
+        return modes.filterKeys { it != advancedMode }
+    }
+}

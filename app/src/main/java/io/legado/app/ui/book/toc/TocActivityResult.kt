@@ -1,1 +1,31 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sudG9jCgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHkuUkVTVUxUX09LCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkucmVzdWx0LmNvbnRyYWN0LkFjdGl2aXR5UmVzdWx0Q29udHJhY3QKCmNsYXNzIFRvY0FjdGl2aXR5UmVzdWx0IDogQWN0aXZpdHlSZXN1bHRDb250cmFjdDxTdHJpbmcsIEFycmF5PEFueT4/PigpIHsKCiAgICBvdmVycmlkZSBmdW4gY3JlYXRlSW50ZW50KGNvbnRleHQ6IENvbnRleHQsIGlucHV0OiBTdHJpbmcpOiBJbnRlbnQgewogICAgICAgIHJldHVybiBJbnRlbnQoY29udGV4dCwgVG9jQWN0aXZpdHk6OmNsYXNzLmphdmEpCiAgICAgICAgICAgIC5wdXRFeHRyYSgiYm9va1VybCIsIGlucHV0KQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBwYXJzZVJlc3VsdChyZXN1bHRDb2RlOiBJbnQsIGludGVudDogSW50ZW50Pyk6IEFycmF5PEFueT4/IHsKICAgICAgICBpZiAocmVzdWx0Q29kZSA9PSBSRVNVTFRfT0spIHsKICAgICAgICAgICAgaW50ZW50Py5sZXQgewogICAgICAgICAgICAgICAgcmV0dXJuIGFycmF5T2YoCiAgICAgICAgICAgICAgICAgICAgaXQuZ2V0SW50RXh0cmEoImluZGV4IiwgMCksCiAgICAgICAgICAgICAgICAgICAgaXQuZ2V0SW50RXh0cmEoImNoYXB0ZXJQb3MiLCAwKSwKICAgICAgICAgICAgICAgICAgICBpdC5nZXRCb29sZWFuRXh0cmEoImNoYXB0ZXJDaGFuZ2VkIiwgZmFsc2UpLAogICAgICAgICAgICAgICAgICAgIGl0LmdldEludEV4dHJhKCJkdXJWb2x1bWVJbmRleCIsIDApLAogICAgICAgICAgICAgICAgICAgIGl0LmdldEludEV4dHJhKCJjaGFwdGVySW5Wb2x1bWVJbmRleCIsIDApLAogICAgICAgICAgICAgICAgICAgIGl0LmdldFN0cmluZ0V4dHJhKCJjaGFwdGVyVXJsIikub3JFbXB0eSgpLAogICAgICAgICAgICAgICAgICAgIGl0LmdldFN0cmluZ0V4dHJhKCJjaGFwdGVyU3RhcnRGcmFnbWVudElkIikub3JFbXB0eSgpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KfQo=
+package io.legado.app.ui.book.toc
+
+import android.app.Activity.RESULT_OK
+import android.content.Context
+import android.content.Intent
+import androidx.activity.result.contract.ActivityResultContract
+
+class TocActivityResult : ActivityResultContract<String, Array<Any>?>() {
+
+    override fun createIntent(context: Context, input: String): Intent {
+        return Intent(context, TocActivity::class.java)
+            .putExtra("bookUrl", input)
+    }
+
+    override fun parseResult(resultCode: Int, intent: Intent?): Array<Any>? {
+        if (resultCode == RESULT_OK) {
+            intent?.let {
+                return arrayOf(
+                    it.getIntExtra("index", 0),
+                    it.getIntExtra("chapterPos", 0),
+                    it.getBooleanExtra("chapterChanged", false),
+                    it.getIntExtra("durVolumeIndex", 0),
+                    it.getIntExtra("chapterInVolumeIndex", 0),
+                    it.getStringExtra("chapterUrl").orEmpty(),
+                    it.getStringExtra("chapterStartFragmentId").orEmpty()
+                )
+            }
+        }
+        return null
+    }
+}

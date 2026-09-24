@@ -1,1 +1,185 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25FbGVtZW50CmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvbk9iamVjdAppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25QYXJzZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rCgovKiogQ29uZmlndXJhdGlvbiBzaGFyZWQgYnkgdGhlIGJvb2stZGV0YWlscyBhbmQgYm9va3NoZWxmIHNjaGVkdWxpbmcgZW50cnkgcG9pbnRzLiAqLwpkYXRhIGNsYXNzIEF1dG9UYXNrQm9va1NldHRpbmdzKAogICAgdmFsIGVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIG5vdGlmeUVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIGNhY2hlRW5hYmxlZDogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGludGVydmFsSG91cnM6IEludCA9IERFRkFVTFRfSU5URVJWQUxfSE9VUlMKKSB7CiAgICBmdW4gbm9ybWFsaXplZCgpOiBBdXRvVGFza0Jvb2tTZXR0aW5ncyA9IGNvcHkoCiAgICAgICAgaW50ZXJ2YWxIb3VycyA9IGludGVydmFsSG91cnMuY29lcmNlSW4oTUlOX0lOVEVSVkFMX0hPVVJTLCBNQVhfSU5URVJWQUxfSE9VUlMpCiAgICApCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIERFRkFVTFRfSU5URVJWQUxfSE9VUlMgPSAxCiAgICAgICAgY29uc3QgdmFsIE1JTl9JTlRFUlZBTF9IT1VSUyA9IDEKICAgICAgICBjb25zdCB2YWwgTUFYX0lOVEVSVkFMX0hPVVJTID0gOV85OTkKICAgIH0KfQoKLyoqIFB1cmUgcGFyc2luZy9idWlsZGluZyBoZWxwZXJzIGZvciB0aGUgYnVpbHQtaW4gYm9vayB1cGRhdGUgdGFzay4gKi8Kb2JqZWN0IEF1dG9UYXNrQm9va0NvbmZpZyB7CgogICAgZnVuIGxvYWQoYm9va1VybDogU3RyaW5nLCBmYWxsYmFja0ludGVydmFsSG91cnM6IEludCA9IEF1dG9UYXNrQm9va1NldHRpbmdzLkRFRkFVTFRfSU5URVJWQUxfSE9VUlMpOgogICAgICAgIEF1dG9UYXNrQm9va1NldHRpbmdzIHsKICAgICAgICB2YWwgZmFsbGJhY2sgPSBmYWxsYmFja0ludGVydmFsSG91cnMuY29lcmNlSW4oCiAgICAgICAgICAgIEF1dG9UYXNrQm9va1NldHRpbmdzLk1JTl9JTlRFUlZBTF9IT1VSUywKICAgICAgICAgICAgQXV0b1Rhc2tCb29rU2V0dGluZ3MuTUFYX0lOVEVSVkFMX0hPVVJTCiAgICAgICAgKQogICAgICAgIHZhbCBydWxlID0gQXV0b1Rhc2suZ2V0KEF1dG9UYXNrLmJvb2tUYXNrSWQoYm9va1VybCkpID86IHJldHVybiBBdXRvVGFza0Jvb2tTZXR0aW5ncygKICAgICAgICAgICAgaW50ZXJ2YWxIb3VycyA9IGZhbGxiYWNrCiAgICAgICAgKQogICAgICAgIHJldHVybiBmcm9tUnVsZShydWxlLCBib29rVXJsLCBmYWxsYmFjaykKICAgIH0KCiAgICBmdW4gZnJvbVJ1bGUoCiAgICAgICAgcnVsZTogQXV0b1Rhc2tSdWxlPywKICAgICAgICBib29rVXJsOiBTdHJpbmcsCiAgICAgICAgZmFsbGJhY2tJbnRlcnZhbEhvdXJzOiBJbnQgPSBBdXRvVGFza0Jvb2tTZXR0aW5ncy5ERUZBVUxUX0lOVEVSVkFMX0hPVVJTCiAgICApOiBBdXRvVGFza0Jvb2tTZXR0aW5ncyB7CiAgICAgICAgdmFsIGZhbGxiYWNrID0gZmFsbGJhY2tJbnRlcnZhbEhvdXJzLmNvZXJjZUluKAogICAgICAgICAgICBBdXRvVGFza0Jvb2tTZXR0aW5ncy5NSU5fSU5URVJWQUxfSE9VUlMsCiAgICAgICAgICAgIEF1dG9UYXNrQm9va1NldHRpbmdzLk1BWF9JTlRFUlZBTF9IT1VSUwogICAgICAgICkKICAgICAgICBpZiAocnVsZSA9PSBudWxsKSByZXR1cm4gQXV0b1Rhc2tCb29rU2V0dGluZ3MoaW50ZXJ2YWxIb3VycyA9IGZhbGxiYWNrKQogICAgICAgIHZhbCBhY3Rpb24gPSBmaW5kUmVmcmVzaEFjdGlvbihydWxlLnNjcmlwdCwgYm9va1VybCkKICAgICAgICByZXR1cm4gQXV0b1Rhc2tCb29rU2V0dGluZ3MoCiAgICAgICAgICAgIGVuYWJsZWQgPSBydWxlLmVuYWJsZSwKICAgICAgICAgICAgbm90aWZ5RW5hYmxlZCA9IGFjdGlvbj8ubmVzdGVkQm9vbGVhbigibm90aWZ5IiwgImVuYWJsZSIpID86IHRydWUsCiAgICAgICAgICAgIGNhY2hlRW5hYmxlZCA9IGFjdGlvbj8ubmVzdGVkQm9vbGVhbigiY2FjaGUiLCAiZW5hYmxlIikgPzogZmFsc2UsCiAgICAgICAgICAgIGludGVydmFsSG91cnMgPSBwYXJzZUNyb25Ib3VycyhydWxlLmNyb24pID86IGZhbGxiYWNrCiAgICAgICAgKS5ub3JtYWxpemVkKCkKICAgIH0KCiAgICBmdW4gYnVpbGRSdWxlKAogICAgICAgIGJvb2s6IEJvb2ssCiAgICAgICAgc2V0dGluZ3M6IEF1dG9UYXNrQm9va1NldHRpbmdzLAogICAgICAgIG5hbWU6IFN0cmluZwogICAgKTogQXV0b1Rhc2tSdWxlIHsKICAgICAgICB2YWwgbm9ybWFsaXplZCA9IHNldHRpbmdzLm5vcm1hbGl6ZWQoKQogICAgICAgIHZhbCBpZCA9IEF1dG9UYXNrLmJvb2tUYXNrSWQoYm9vay5ib29rVXJsKQogICAgICAgIHZhbCBleGlzdGluZyA9IEF1dG9UYXNrLmdldChpZCkKICAgICAgICByZXR1cm4gKGV4aXN0aW5nID86IEF1dG9UYXNrUnVsZShpZCA9IGlkKSkuY29weSgKICAgICAgICAgICAgaWQgPSBpZCwKICAgICAgICAgICAgbmFtZSA9IG5hbWUudHJpbSgpLnRha2UoQXV0b1Rhc2tSdWxlVmFsaWRhdG9yLk1BWF9OQU1FX0xFTkdUSCksCiAgICAgICAgICAgIGVuYWJsZSA9IG5vcm1hbGl6ZWQuZW5hYmxlZCwKICAgICAgICAgICAgY3JvbiA9ICIwICovJHtub3JtYWxpemVkLmludGVydmFsSG91cnN9ICogKiAqIiwKICAgICAgICAgICAgc2NyaXB0ID0gQXV0b1Rhc2suYnVpbGRCb29rVXBkYXRlU2NyaXB0KAogICAgICAgICAgICAgICAgYm9va1VybCA9IGJvb2suYm9va1VybCwKICAgICAgICAgICAgICAgIG5vdGlmeUVuYWJsZWQgPSBub3JtYWxpemVkLm5vdGlmeUVuYWJsZWQsCiAgICAgICAgICAgICAgICBjYWNoZUVuYWJsZWQgPSBub3JtYWxpemVkLmNhY2hlRW5hYmxlZAogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIGZ1biBwYXJzZUNyb25Ib3Vycyhjcm9uOiBTdHJpbmc/KTogSW50PyB7CiAgICAgICAgdmFsIHZhbHVlID0gY3Jvbj8udHJpbSgpLm9yRW1wdHkoKQogICAgICAgIGlmICh2YWx1ZS5pc0VtcHR5KCkpIHJldHVybiBudWxsCiAgICAgICAgUmVnZXgoIl4wXFxzK1xcKi8oXFxkKylcXHMrXFwqXFxzK1xcKlxccytcXCokIikKICAgICAgICAgICAgLm1hdGNoRW50aXJlKHZhbHVlKQogICAgICAgICAgICA/Lmdyb3VwVmFsdWVzCiAgICAgICAgICAgID8uZ2V0T3JOdWxsKDEpCiAgICAgICAgICAgID8udG9JbnRPck51bGwoKQogICAgICAgICAgICA/LnRha2VJZiB7IGl0ID4gMCB9CiAgICAgICAgICAgID8ubGV0IHsgcmV0dXJuIGl0LmNvZXJjZUluKEF1dG9UYXNrQm9va1NldHRpbmdzLk1JTl9JTlRFUlZBTF9IT1VSUywgQXV0b1Rhc2tCb29rU2V0dGluZ3MuTUFYX0lOVEVSVkFMX0hPVVJTKSB9CiAgICAgICAgLy8gT2xkZXIgYnVpbGRzIHN0b3JlZCB0aGUgaW50ZXJ2YWwgYXMgbWludXRlcy4gUHJlc2VydmUgdGhlIHNldHRpbmcKICAgICAgICAvLyB3aGVuIHJlb3BlbmluZyB0aG9zZSB0YXNrcywgcm91bmRpbmcgdXAgdG8gdGhlIHNtYWxsZXN0IGhvdXIuCiAgICAgICAgUmVnZXgoIl5cXCovKFxcZCspXFxzK1xcKlxccytcXCpcXHMrXFwqXFxzK1xcKiQiKQogICAgICAgICAgICAubWF0Y2hFbnRpcmUodmFsdWUpCiAgICAgICAgICAgID8uZ3JvdXBWYWx1ZXMKICAgICAgICAgICAgPy5nZXRPck51bGwoMSkKICAgICAgICAgICAgPy50b0ludE9yTnVsbCgpCiAgICAgICAgICAgID8udGFrZUlmIHsgaXQgPiAwIH0KICAgICAgICAgICAgPy5sZXQgeyBtaW51dGVzIC0+CiAgICAgICAgICAgICAgICByZXR1cm4gKChtaW51dGVzICsgNTkpIC8gNjApLmNvZXJjZUluKAogICAgICAgICAgICAgICAgICAgIEF1dG9UYXNrQm9va1NldHRpbmdzLk1JTl9JTlRFUlZBTF9IT1VSUywKICAgICAgICAgICAgICAgICAgICBBdXRvVGFza0Jvb2tTZXR0aW5ncy5NQVhfSU5URVJWQUxfSE9VUlMKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmluZFJlZnJlc2hBY3Rpb24oc2NyaXB0OiBTdHJpbmc/LCBib29rVXJsOiBTdHJpbmcpOiBKc29uT2JqZWN0PyB7CiAgICAgICAgdmFsIGpzb24gPSBleHRyYWN0SnNvbihzY3JpcHQpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIHJvb3QgPSBydW5DYXRjaGluZyB7IEpzb25QYXJzZXIucGFyc2VTdHJpbmcoanNvbikgfS5nZXRPck51bGwoKQogICAgICAgICAgICA/LnRha2VJZihKc29uRWxlbWVudDo6aXNKc29uT2JqZWN0KQogICAgICAgICAgICA/LmFzSnNvbk9iamVjdAogICAgICAgICAgICA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBjYW5kaWRhdGVzID0gcm9vdC5nZXQoImFjdGlvbnMiKQogICAgICAgICAgICA/LnRha2VVbmxlc3MoSnNvbkVsZW1lbnQ6OmlzSnNvbk51bGwpCiAgICAgICAgICAgID8udGFrZUlmKEpzb25FbGVtZW50Ojppc0pzb25BcnJheSkKICAgICAgICAgICAgPy5hc0pzb25BcnJheQogICAgICAgICAgICA/LnRvTGlzdCgpCiAgICAgICAgICAgID86IGxpc3RPZihyb290KQogICAgICAgIHJldHVybiBjYW5kaWRhdGVzLmFzU2VxdWVuY2UoKQogICAgICAgICAgICAubWFwTm90TnVsbCB7IGl0LnRha2VJZihKc29uRWxlbWVudDo6aXNKc29uT2JqZWN0KT8uYXNKc29uT2JqZWN0IH0KICAgICAgICAgICAgLmZpcnN0T3JOdWxsIHsgYWN0aW9uIC0+CiAgICAgICAgICAgICAgICBhY3Rpb24uc3RyaW5nVmFsdWUoInR5cGUiKT8uZXF1YWxzKCJyZWZyZXNoVG9jIiwgaWdub3JlQ2FzZSA9IHRydWUpID09IHRydWUgJiYKICAgICAgICAgICAgICAgICAgICBhY3Rpb24uc3RyaW5nVmFsdWUoImJvb2tVcmwiKSA9PSBib29rVXJsCiAgICAgICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBleHRyYWN0SnNvbihzY3JpcHQ6IFN0cmluZz8pOiBTdHJpbmc/IHsKICAgICAgICB2YWwgc291cmNlID0gc2NyaXB0Py5sZXQoQXV0b1Rhc2tSdWxlOjpub3JtYWxpemVTY3JpcHQpPy50cmltKCkub3JFbXB0eSgpCiAgICAgICAgdmFsIHN0YXJ0ID0gc291cmNlLmluZGV4T2ZGaXJzdCB7IGl0ID09ICd7JyB8fCBpdCA9PSAnWycgfQogICAgICAgIGlmIChzdGFydCA8IDApIHJldHVybiBudWxsCiAgICAgICAgdmFyIGRlcHRoID0gMAogICAgICAgIHZhciBxdW90ZWQgPSBmYWxzZQogICAgICAgIHZhciBlc2NhcGVkID0gZmFsc2UKICAgICAgICBmb3IgKGluZGV4IGluIHN0YXJ0IHVudGlsIHNvdXJjZS5sZW5ndGgpIHsKICAgICAgICAgICAgdmFsIGNoYXJhY3RlciA9IHNvdXJjZVtpbmRleF0KICAgICAgICAgICAgaWYgKHF1b3RlZCkgewogICAgICAgICAgICAgICAgaWYgKGVzY2FwZWQpIGVzY2FwZWQgPSBmYWxzZQogICAgICAgICAgICAgICAgZWxzZSBpZiAoY2hhcmFjdGVyID09ICdcXCcpIGVzY2FwZWQgPSB0cnVlCiAgICAgICAgICAgICAgICBlbHNlIGlmIChjaGFyYWN0ZXIgPT0gJyInKSBxdW90ZWQgPSBmYWxzZQogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQogICAgICAgICAgICB3aGVuIChjaGFyYWN0ZXIpIHsKICAgICAgICAgICAgICAgICciJyAtPiBxdW90ZWQgPSB0cnVlCiAgICAgICAgICAgICAgICAneycsICdbJyAtPiBkZXB0aCsrCiAgICAgICAgICAgICAgICAnfScsICddJyAtPiB7CiAgICAgICAgICAgICAgICAgICAgZGVwdGgtLQogICAgICAgICAgICAgICAgICAgIGlmIChkZXB0aCA9PSAwKSByZXR1cm4gc291cmNlLnN1YnN0cmluZyhzdGFydCwgaW5kZXggKyAxKQogICAgICAgICAgICAgICAgICAgIGlmIChkZXB0aCA8IDApIHJldHVybiBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biBKc29uT2JqZWN0LnN0cmluZ1ZhbHVlKGtleTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIGVsZW1lbnQgPSBnZXQoa2V5KSA/OiBlbnRyeVNldCgpLmZpcnN0T3JOdWxsIHsgaXQua2V5LmVxdWFscyhrZXksIHRydWUpIH0/LnZhbHVlCiAgICAgICAgcmV0dXJuIGVsZW1lbnQ/LnRha2VVbmxlc3MoSnNvbkVsZW1lbnQ6OmlzSnNvbk51bGwpCiAgICAgICAgICAgID8udGFrZUlmKEpzb25FbGVtZW50Ojppc0pzb25QcmltaXRpdmUpCiAgICAgICAgICAgID8uYXNTdHJpbmcKICAgICAgICAgICAgPy50cmltKCkKICAgICAgICAgICAgPy50YWtlSWYoU3RyaW5nOjppc05vdEVtcHR5KQogICAgfQoKICAgIHByaXZhdGUgZnVuIEpzb25PYmplY3QubmVzdGVkQm9vbGVhbihwYXJlbnQ6IFN0cmluZywga2V5OiBTdHJpbmcpOiBCb29sZWFuPyB7CiAgICAgICAgdmFsIHZhbHVlID0gZ2V0KHBhcmVudCkKICAgICAgICAgICAgPy50YWtlVW5sZXNzKEpzb25FbGVtZW50Ojppc0pzb25OdWxsKQogICAgICAgICAgICA/LnRha2VJZihKc29uRWxlbWVudDo6aXNKc29uT2JqZWN0KQogICAgICAgICAgICA/LmFzSnNvbk9iamVjdAogICAgICAgICAgICA/LmxldCB7IGpzb25PYmplY3QgLT4KICAgICAgICAgICAgICAgIHZhbCBlbGVtZW50ID0ganNvbk9iamVjdC5nZXQoa2V5KQogICAgICAgICAgICAgICAgICAgID86IGpzb25PYmplY3QuZW50cnlTZXQoKS5maXJzdE9yTnVsbCB7IGl0LmtleS5lcXVhbHMoa2V5LCB0cnVlKSB9Py52YWx1ZQogICAgICAgICAgICAgICAgZWxlbWVudD8udGFrZVVubGVzcyhKc29uRWxlbWVudDo6aXNKc29uTnVsbCkKICAgICAgICAgICAgfQogICAgICAgICAgICA/OiByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHdoZW4gewogICAgICAgICAgICAgICAgdmFsdWUuaXNKc29uUHJpbWl0aXZlICYmIHZhbHVlLmFzSnNvblByaW1pdGl2ZS5pc0Jvb2xlYW4gLT4gdmFsdWUuYXNCb29sZWFuCiAgICAgICAgICAgICAgICB2YWx1ZS5pc0pzb25QcmltaXRpdmUgJiYgdmFsdWUuYXNKc29uUHJpbWl0aXZlLmlzTnVtYmVyIC0+IHZhbHVlLmFzSW50ICE9IDAKICAgICAgICAgICAgICAgIHZhbHVlLmlzSnNvblByaW1pdGl2ZSAtPiB2YWx1ZS5hc1N0cmluZy5lcXVhbHMoInRydWUiLCB0cnVlKSB8fCB2YWx1ZS5hc1N0cmluZyA9PSAiMSIKICAgICAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgfS5nZXRPck51bGwoKQogICAgfQp9Cg==
+package io.legado.app.model
+
+import com.google.gson.JsonElement
+import com.google.gson.JsonObject
+import com.google.gson.JsonParser
+import io.legado.app.data.entities.Book
+
+/** Configuration shared by the book-details and bookshelf scheduling entry points. */
+data class AutoTaskBookSettings(
+    val enabled: Boolean = true,
+    val notifyEnabled: Boolean = true,
+    val cacheEnabled: Boolean = false,
+    val intervalHours: Int = DEFAULT_INTERVAL_HOURS
+) {
+    fun normalized(): AutoTaskBookSettings = copy(
+        intervalHours = intervalHours.coerceIn(MIN_INTERVAL_HOURS, MAX_INTERVAL_HOURS)
+    )
+
+    companion object {
+        const val DEFAULT_INTERVAL_HOURS = 1
+        const val MIN_INTERVAL_HOURS = 1
+        const val MAX_INTERVAL_HOURS = 9_999
+    }
+}
+
+/** Pure parsing/building helpers for the built-in book update task. */
+object AutoTaskBookConfig {
+
+    fun load(bookUrl: String, fallbackIntervalHours: Int = AutoTaskBookSettings.DEFAULT_INTERVAL_HOURS):
+        AutoTaskBookSettings {
+        val fallback = fallbackIntervalHours.coerceIn(
+            AutoTaskBookSettings.MIN_INTERVAL_HOURS,
+            AutoTaskBookSettings.MAX_INTERVAL_HOURS
+        )
+        val rule = AutoTask.get(AutoTask.bookTaskId(bookUrl)) ?: return AutoTaskBookSettings(
+            intervalHours = fallback
+        )
+        return fromRule(rule, bookUrl, fallback)
+    }
+
+    fun fromRule(
+        rule: AutoTaskRule?,
+        bookUrl: String,
+        fallbackIntervalHours: Int = AutoTaskBookSettings.DEFAULT_INTERVAL_HOURS
+    ): AutoTaskBookSettings {
+        val fallback = fallbackIntervalHours.coerceIn(
+            AutoTaskBookSettings.MIN_INTERVAL_HOURS,
+            AutoTaskBookSettings.MAX_INTERVAL_HOURS
+        )
+        if (rule == null) return AutoTaskBookSettings(intervalHours = fallback)
+        val action = findRefreshAction(rule.script, bookUrl)
+        return AutoTaskBookSettings(
+            enabled = rule.enable,
+            notifyEnabled = action?.nestedBoolean("notify", "enable") ?: true,
+            cacheEnabled = action?.nestedBoolean("cache", "enable") ?: false,
+            intervalHours = parseCronHours(rule.cron) ?: fallback
+        ).normalized()
+    }
+
+    fun buildRule(
+        book: Book,
+        settings: AutoTaskBookSettings,
+        name: String
+    ): AutoTaskRule {
+        val normalized = settings.normalized()
+        val id = AutoTask.bookTaskId(book.bookUrl)
+        val existing = AutoTask.get(id)
+        return (existing ?: AutoTaskRule(id = id)).copy(
+            id = id,
+            name = name.trim().take(AutoTaskRuleValidator.MAX_NAME_LENGTH),
+            enable = normalized.enabled,
+            cron = "0 */${normalized.intervalHours} * * *",
+            script = AutoTask.buildBookUpdateScript(
+                bookUrl = book.bookUrl,
+                notifyEnabled = normalized.notifyEnabled,
+                cacheEnabled = normalized.cacheEnabled
+            )
+        )
+    }
+
+    fun parseCronHours(cron: String?): Int? {
+        val value = cron?.trim().orEmpty()
+        if (value.isEmpty()) return null
+        Regex("^0\\s+\\*/(\\d+)\\s+\\*\\s+\\*\\s+\\*$")
+            .matchEntire(value)
+            ?.groupValues
+            ?.getOrNull(1)
+            ?.toIntOrNull()
+            ?.takeIf { it > 0 }
+            ?.let { return it.coerceIn(AutoTaskBookSettings.MIN_INTERVAL_HOURS, AutoTaskBookSettings.MAX_INTERVAL_HOURS) }
+        // Older builds stored the interval as minutes. Preserve the setting
+        // when reopening those tasks, rounding up to the smallest hour.
+        Regex("^\\*/(\\d+)\\s+\\*\\s+\\*\\s+\\*\\s+\\*$")
+            .matchEntire(value)
+            ?.groupValues
+            ?.getOrNull(1)
+            ?.toIntOrNull()
+            ?.takeIf { it > 0 }
+            ?.let { minutes ->
+                return ((minutes + 59) / 60).coerceIn(
+                    AutoTaskBookSettings.MIN_INTERVAL_HOURS,
+                    AutoTaskBookSettings.MAX_INTERVAL_HOURS
+                )
+            }
+        return null
+    }
+
+    private fun findRefreshAction(script: String?, bookUrl: String): JsonObject? {
+        val json = extractJson(script) ?: return null
+        val root = runCatching { JsonParser.parseString(json) }.getOrNull()
+            ?.takeIf(JsonElement::isJsonObject)
+            ?.asJsonObject
+            ?: return null
+        val candidates = root.get("actions")
+            ?.takeUnless(JsonElement::isJsonNull)
+            ?.takeIf(JsonElement::isJsonArray)
+            ?.asJsonArray
+            ?.toList()
+            ?: listOf(root)
+        return candidates.asSequence()
+            .mapNotNull { it.takeIf(JsonElement::isJsonObject)?.asJsonObject }
+            .firstOrNull { action ->
+                action.stringValue("type")?.equals("refreshToc", ignoreCase = true) == true &&
+                    action.stringValue("bookUrl") == bookUrl
+            }
+    }
+
+    private fun extractJson(script: String?): String? {
+        val source = script?.let(AutoTaskRule::normalizeScript)?.trim().orEmpty()
+        val start = source.indexOfFirst { it == '{' || it == '[' }
+        if (start < 0) return null
+        var depth = 0
+        var quoted = false
+        var escaped = false
+        for (index in start until source.length) {
+            val character = source[index]
+            if (quoted) {
+                if (escaped) escaped = false
+                else if (character == '\\') escaped = true
+                else if (character == '"') quoted = false
+                continue
+            }
+            when (character) {
+                '"' -> quoted = true
+                '{', '[' -> depth++
+                '}', ']' -> {
+                    depth--
+                    if (depth == 0) return source.substring(start, index + 1)
+                    if (depth < 0) return null
+                }
+            }
+        }
+        return null
+    }
+
+    private fun JsonObject.stringValue(key: String): String? {
+        val element = get(key) ?: entrySet().firstOrNull { it.key.equals(key, true) }?.value
+        return element?.takeUnless(JsonElement::isJsonNull)
+            ?.takeIf(JsonElement::isJsonPrimitive)
+            ?.asString
+            ?.trim()
+            ?.takeIf(String::isNotEmpty)
+    }
+
+    private fun JsonObject.nestedBoolean(parent: String, key: String): Boolean? {
+        val value = get(parent)
+            ?.takeUnless(JsonElement::isJsonNull)
+            ?.takeIf(JsonElement::isJsonObject)
+            ?.asJsonObject
+            ?.let { jsonObject ->
+                val element = jsonObject.get(key)
+                    ?: jsonObject.entrySet().firstOrNull { it.key.equals(key, true) }?.value
+                element?.takeUnless(JsonElement::isJsonNull)
+            }
+            ?: return null
+        return runCatching {
+            when {
+                value.isJsonPrimitive && value.asJsonPrimitive.isBoolean -> value.asBoolean
+                value.isJsonPrimitive && value.asJsonPrimitive.isNumber -> value.asInt != 0
+                value.isJsonPrimitive -> value.asString.equals("true", true) || value.asString == "1"
+                else -> null
+            }
+        }.getOrNull()
+    }
+}

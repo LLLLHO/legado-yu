@@ -1,1 +1,60 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPExpbmVhckxheW91dCB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICB4bWxuczphcHA9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMtYXV0byIKICAgIHhtbG5zOnRvb2xzPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS90b29scyIKICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCIKICAgIGFuZHJvaWQ6ZWxldmF0aW9uPSIyZHAiCiAgICBhbmRyb2lkOmdyYXZpdHk9ImNlbnRlcl92ZXJ0aWNhbCIKICAgIGFuZHJvaWQ6b3JpZW50YXRpb249Imhvcml6b250YWwiCiAgICBhbmRyb2lkOnBhZGRpbmdMZWZ0PSIxNmRwIgogICAgYW5kcm9pZDpwYWRkaW5nVG9wPSI2ZHAiCiAgICBhbmRyb2lkOnBhZGRpbmdSaWdodD0iOGRwIgogICAgYW5kcm9pZDpwYWRkaW5nQm90dG9tPSI2ZHAiCiAgICB0b29sczppZ25vcmU9IlJ0bEhhcmRjb2RlZCI+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnZpZXcuVGhlbWVDaGVja0JveAogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvY2Jfc2VsZWN0ZWRfYWxsIgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSIwZHAiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2VpZ2h0PSIxIgogICAgICAgIGFuZHJvaWQ6cGFkZGluZz0iNWRwIgogICAgICAgIGFuZHJvaWQ6dGV4dD0iQHN0cmluZy9zZWxlY3RfYWxsIiAvPgoKICAgIDxpby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0LkFjY2VudFN0cm9rZVRleHRWaWV3CiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9idG5fcmV2ZXJ0X3NlbGVjdGlvbiIKICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0id3JhcF9jb250ZW50IgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X21hcmdpbj0iNWRwIgogICAgICAgIGFuZHJvaWQ6Z3Jhdml0eT0iY2VudGVyIgogICAgICAgIGFuZHJvaWQ6bWluV2lkdGg9IjcyZHAiCiAgICAgICAgYW5kcm9pZDpwYWRkaW5nPSI1ZHAiCiAgICAgICAgYW5kcm9pZDp0ZXh0PSJAc3RyaW5nL3JldmVydF9zZWxlY3Rpb24iCiAgICAgICAgYXBwOmlzQm90dG9tQmFja2dyb3VuZD0idHJ1ZSIgLz4KCiAgICA8aW8ubGVnYWRvLmFwcC51aS53aWRnZXQudGV4dC5BY2NlbnRTdHJva2VUZXh0VmlldwogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvYnRuX3NlbGVjdF9hY3Rpb25fbWFpbiIKICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0id3JhcF9jb250ZW50IgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X21hcmdpbj0iNWRwIgogICAgICAgIGFuZHJvaWQ6Z3Jhdml0eT0iY2VudGVyIgogICAgICAgIGFuZHJvaWQ6bWluV2lkdGg9IjcyZHAiCiAgICAgICAgYW5kcm9pZDpwYWRkaW5nPSI1ZHAiCiAgICAgICAgYW5kcm9pZDp0ZXh0PSJAc3RyaW5nL2FwcF9uYW1lIgogICAgICAgIGFuZHJvaWQ6dmlzaWJpbGl0eT0iZ29uZSIKICAgICAgICBhcHA6aXNCb3R0b21CYWNrZ3JvdW5kPSJ0cnVlIiAvPgoKICAgIDxhbmRyb2lkeC5hcHBjb21wYXQud2lkZ2V0LkFwcENvbXBhdEltYWdlVmlldwogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvaXZfbWVudV9tb3JlIgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSIzNmRwIgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0iMzZkcCIKICAgICAgICBhbmRyb2lkOmJhY2tncm91bmQ9IkBkcmF3YWJsZS9iZ19tb3JlX2ljb25fYnV0dG9uX2NsZWFyIgogICAgICAgIGFuZHJvaWQ6Y29udGVudERlc2NyaXB0aW9uPSJAc3RyaW5nL21vcmVfbWVudSIKICAgICAgICBhbmRyb2lkOnBhZGRpbmc9IjZkcCIKICAgICAgICBhbmRyb2lkOnNyYz0iQGRyYXdhYmxlL2ljX21vcmVfdmVydCIKICAgICAgICBhbmRyb2lkOnRpbnQ9IkBjb2xvci9wcmltYXJ5VGV4dCIKICAgICAgICBhbmRyb2lkOnRvb2x0aXBUZXh0PSJAc3RyaW5nL21vcmVfbWVudSIKICAgICAgICBhbmRyb2lkOnZpc2liaWxpdHk9ImdvbmUiCiAgICAgICAgdG9vbHM6aWdub3JlPSJSdGxIYXJkY29kZWQsVW51c2VkQXR0cmlidXRlIiAvPgoKPC9MaW5lYXJMYXlvdXQ+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:elevation="2dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingLeft="16dp"
+    android:paddingTop="6dp"
+    android:paddingRight="8dp"
+    android:paddingBottom="6dp"
+    tools:ignore="RtlHardcoded">
+
+    <io.legado.app.lib.theme.view.ThemeCheckBox
+        android:id="@+id/cb_selected_all"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:padding="5dp"
+        android:text="@string/select_all" />
+
+    <io.legado.app.ui.widget.text.AccentStrokeTextView
+        android:id="@+id/btn_revert_selection"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:gravity="center"
+        android:minWidth="72dp"
+        android:padding="5dp"
+        android:text="@string/revert_selection"
+        app:isBottomBackground="true" />
+
+    <io.legado.app.ui.widget.text.AccentStrokeTextView
+        android:id="@+id/btn_select_action_main"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="5dp"
+        android:gravity="center"
+        android:minWidth="72dp"
+        android:padding="5dp"
+        android:text="@string/app_name"
+        android:visibility="gone"
+        app:isBottomBackground="true" />
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_menu_more"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:background="@drawable/bg_more_icon_button_clear"
+        android:contentDescription="@string/more_menu"
+        android:padding="6dp"
+        android:src="@drawable/ic_more_vert"
+        android:tint="@color/primaryText"
+        android:tooltipText="@string/more_menu"
+        android:visibility="gone"
+        tools:ignore="RtlHardcoded,UnusedAttribute" />
+
+</LinearLayout>

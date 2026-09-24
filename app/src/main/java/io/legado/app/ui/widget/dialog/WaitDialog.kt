@@ -1,1 +1,102 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5kaWFsb2cKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5Db2xvckRyYXdhYmxlCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkLnZpZXcuV2luZG93CmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5Db21wb25lbnREaWFsb2cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUGFkZGluZ1ZhbHVlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aEluCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DaXJjdWxhclByb2dyZXNzSW5kaWNhdG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Mb2NhbFRleHRTdHlsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2l0aW9uTG9jYWxQcm92aWRlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uQ29tcG9zZVZpZXcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0T3ZlcmZsb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LnNwCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuTGVnYWRvTWl1aXhDYXJkCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnJlbWVtYmVyQXBwRGlhbG9nU3R5bGUKCkBTdXBwcmVzcygidW51c2VkIikKY2xhc3MgV2FpdERpYWxvZyhwcml2YXRlIHZhbCBjb250ZXh0OiBDb250ZXh0KSA6IENvbXBvbmVudERpYWxvZyhjb250ZXh0KSB7CgogICAgcHJpdmF0ZSB2YXIgbWVzc2FnZSBieSBtdXRhYmxlU3RhdGVPZihjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5sb2FkaW5nKSkKCiAgICBpbml0IHsKICAgICAgICByZXF1ZXN0V2luZG93RmVhdHVyZShXaW5kb3cuRkVBVFVSRV9OT19USVRMRSkKICAgICAgICBzZXRDYW5jZWxlZE9uVG91Y2hPdXRzaWRlKGZhbHNlKQogICAgICAgIHNldENvbnRlbnRWaWV3KAogICAgICAgICAgICBDb21wb3NlVmlldyhjb250ZXh0KS5hcHBseSB7CiAgICAgICAgICAgICAgICBzZXRWaWV3Q29tcG9zaXRpb25TdHJhdGVneShWaWV3Q29tcG9zaXRpb25TdHJhdGVneS5EaXNwb3NlT25EZXRhY2hlZEZyb21XaW5kb3cpCiAgICAgICAgICAgICAgICBzZXRDb250ZW50IHsKICAgICAgICAgICAgICAgICAgICB2YWwgc3R5bGUgPSByZW1lbWJlckFwcERpYWxvZ1N0eWxlKCkKICAgICAgICAgICAgICAgICAgICBDb21wb3NpdGlvbkxvY2FsUHJvdmlkZXIoCiAgICAgICAgICAgICAgICAgICAgICAgIExvY2FsVGV4dFN0eWxlIHByb3ZpZGVzIExvY2FsVGV4dFN0eWxlLmN1cnJlbnQuY29weShmb250RmFtaWx5ID0gc3R5bGUuYm9keUZvbnRGYW1pbHkpCiAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIExlZ2Fkb01pdWl4Q2FyZCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAud2lkdGhJbihtaW4gPSAxODAuZHAsIG1heCA9IDQyMC5kcCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAucGFkZGluZyhob3Jpem9udGFsID0gMTguZHAsIHZlcnRpY2FsID0gMTIuZHApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5zdXJmYWNlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29udGVudENvbG9yID0gc3R5bGUucHJpbWFyeVRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb3JuZXJSYWRpdXMgPSBzdHlsZS5wYW5lbFJhZGl1cywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGluc2lkZVBhZGRpbmcgPSBQYWRkaW5nVmFsdWVzKGhvcml6b250YWwgPSAyMC5kcCwgdmVydGljYWwgPSAxOC5kcCkKICAgICAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBSb3coCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDE0LmRwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQ2lyY3VsYXJQcm9ncmVzc0luZGljYXRvcigKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDI2LmRwKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5hY2NlbnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0cm9rZVdpZHRoID0gMi41LmRwCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBtZXNzYWdlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gc3R5bGUucHJpbWFyeVRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTUuc3AsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxpbmVIZWlnaHQgPSAyMC5zcCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuTWVkaXVtLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDYsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblN0YXJ0KCkgewogICAgICAgIHN1cGVyLm9uU3RhcnQoKQogICAgICAgIHdpbmRvdz8uc2V0QmFja2dyb3VuZERyYXdhYmxlKENvbG9yRHJhd2FibGUoYW5kcm9pZC5ncmFwaGljcy5Db2xvci5UUkFOU1BBUkVOVCkpCiAgICAgICAgd2luZG93Py5zZXRMYXlvdXQoVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuV1JBUF9DT05URU5UKQogICAgfQoKICAgIGZ1biBzZXRUZXh0KHRleHQ6IFN0cmluZyk6IFdhaXREaWFsb2cgewogICAgICAgIG1lc3NhZ2UgPSB0ZXh0CiAgICAgICAgcmV0dXJuIHRoaXMKICAgIH0KCiAgICBmdW4gc2V0VGV4dChyZXM6IEludCk6IFdhaXREaWFsb2cgewogICAgICAgIG1lc3NhZ2UgPSBjb250ZXh0LmdldFN0cmluZyhyZXMpCiAgICAgICAgcmV0dXJuIHRoaXMKICAgIH0KfQo=
+package io.legado.app.ui.widget.dialog
+
+import android.content.Context
+import android.graphics.drawable.ColorDrawable
+import android.view.ViewGroup
+import android.view.Window
+import androidx.activity.ComponentDialog
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.LocalTextStyle
+import androidx.compose.material3.Text
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import io.legado.app.R
+import io.legado.app.ui.widget.compose.LegadoMiuixCard
+import io.legado.app.ui.widget.compose.rememberAppDialogStyle
+
+@Suppress("unused")
+class WaitDialog(private val context: Context) : ComponentDialog(context) {
+
+    private var message by mutableStateOf(context.getString(R.string.loading))
+
+    init {
+        requestWindowFeature(Window.FEATURE_NO_TITLE)
+        setCanceledOnTouchOutside(false)
+        setContentView(
+            ComposeView(context).apply {
+                setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnDetachedFromWindow)
+                setContent {
+                    val style = rememberAppDialogStyle()
+                    CompositionLocalProvider(
+                        LocalTextStyle provides LocalTextStyle.current.copy(fontFamily = style.bodyFontFamily)
+                    ) {
+                        LegadoMiuixCard(
+                            modifier = Modifier
+                                .widthIn(min = 180.dp, max = 420.dp)
+                                .padding(horizontal = 18.dp, vertical = 12.dp),
+                            color = style.surface,
+                            contentColor = style.primaryText,
+                            cornerRadius = style.panelRadius,
+                            insidePadding = PaddingValues(horizontal = 20.dp, vertical = 18.dp)
+                        ) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(14.dp)
+                            ) {
+                                CircularProgressIndicator(
+                                    modifier = Modifier.size(26.dp),
+                                    color = style.accent,
+                                    strokeWidth = 2.5.dp
+                                )
+                                Text(
+                                    text = message,
+                                    modifier = Modifier.weight(1f),
+                                    color = style.primaryText,
+                                    fontSize = 15.sp,
+                                    lineHeight = 20.sp,
+                                    fontWeight = FontWeight.Medium,
+                                    maxLines = 6,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        )
+    }
+
+    override fun onStart() {
+        super.onStart()
+        window?.setBackgroundDrawable(ColorDrawable(android.graphics.Color.TRANSPARENT))
+        window?.setLayout(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT)
+    }
+
+    fun setText(text: String): WaitDialog {
+        message = text
+        return this
+    }
+
+    fun setText(res: Int): WaitDialog {
+        message = context.getString(res)
+        return this
+    }
+}

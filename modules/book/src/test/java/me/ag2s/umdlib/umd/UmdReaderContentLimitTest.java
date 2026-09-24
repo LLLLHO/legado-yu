@@ -1,1 +1,198 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi51bWQ7CgppbXBvcnQgb3JnLmp1bml0LlRlc3Q7CgppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlJbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5T3V0cHV0U3RyZWFtOwppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsKaW1wb3J0IGphdmEudXRpbC56aXAuRGVmbGF0ZXJPdXRwdXRTdHJlYW07CgppbXBvcnQgbWUuYWcycy51bWRsaWIuZG9tYWluLlVtZEJvb2s7CgppbXBvcnQgc3RhdGljIG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0QXJyYXlFcXVhbHM7CmltcG9ydCBzdGF0aWMgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHM7CgpwdWJsaWMgY2xhc3MgVW1kUmVhZGVyQ29udGVudExpbWl0VGVzdCB7CgogICAgQFRlc3QKICAgIHB1YmxpYyB2b2lkIHdyaXRlclJvdW5kVHJpcFN1cHBvcnRzTXVsdGlwbGVDb21wcmVzc2VkQ2h1bmtzKCkgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgVW1kQm9vayBvcmlnaW5hbCA9IG5ldyBVbWRCb29rKCk7CiAgICAgICAgU3RyaW5nIGZpcnN0ID0gcmVwZWF0KCdhJywgNDBfMDAwKTsKICAgICAgICBTdHJpbmcgc2Vjb25kID0gcmVwZWF0KCfkuK0nLCAxMF8wMDApOwogICAgICAgIG9yaWdpbmFsLmdldENoYXB0ZXJzKCkuYWRkQ2hhcHRlcigiZmlyc3QiLCBmaXJzdCk7CiAgICAgICAgb3JpZ2luYWwuZ2V0Q2hhcHRlcnMoKS5hZGRDaGFwdGVyKCJzZWNvbmQiLCBzZWNvbmQpOwogICAgICAgIEJ5dGVBcnJheU91dHB1dFN0cmVhbSBlbmNvZGVkID0gbmV3IEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpOwogICAgICAgIG9yaWdpbmFsLmJ1aWxkVW1kKGVuY29kZWQpOwoKICAgICAgICBVbWRCb29rIHBhcnNlZCA9IG5ldyBVbWRSZWFkZXIobmV3IFVtZFJlYWRlckxpbWl0cygyNTZfMDAwLCAxMDI0ICogMTAyNCwgMTAyNCAqIDEwMjQpKQogICAgICAgICAgICAgICAgLnJlYWQobmV3IEJ5dGVBcnJheUlucHV0U3RyZWFtKGVuY29kZWQudG9CeXRlQXJyYXkoKSkpOwoKICAgICAgICBhc3NlcnRFcXVhbHMoZmlyc3QsIHBhcnNlZC5nZXRDaGFwdGVycygpLmdldENvbnRlbnRTdHJpbmcoMCkpOwogICAgICAgIGFzc2VydEVxdWFscyhzZWNvbmQsIHBhcnNlZC5nZXRDaGFwdGVycygpLmdldENvbnRlbnRTdHJpbmcoMSkpOwogICAgfQoKICAgIEBUZXN0CiAgICBwdWJsaWMgdm9pZCBjb250ZW50V2l0aGluRGVjbGFyZWRBbmRDb25maWd1cmVkTGltaXRzSXNBY2NlcHRlZCgpIHRocm93cyBFeGNlcHRpb24gewogICAgICAgIGJ5dGVbXSBjb250ZW50ID0gbmV3IGJ5dGVbXXsxLCAyLCAzLCA0fTsKICAgICAgICBVbWRCb29rIGJvb2sgPSBuZXcgVW1kUmVhZGVyKG5ldyBVbWRSZWFkZXJMaW1pdHMoMTYsIDgsIDEwMjQpKQogICAgICAgICAgICAgICAgLnJlYWQobmV3IEJ5dGVBcnJheUlucHV0U3RyZWFtKHVtZFdpdGhDb250ZW50KGNvbnRlbnQubGVuZ3RoLCBjb250ZW50KSkpOwoKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhjb250ZW50LCBib29rLmdldENoYXB0ZXJzKCkuY29udGVudHMudG9CeXRlQXJyYXkoKSk7CiAgICB9CgogICAgQFRlc3QoZXhwZWN0ZWQgPSBJT0V4Y2VwdGlvbi5jbGFzcykKICAgIHB1YmxpYyB2b2lkIGRlY2xhcmVkQ29udGVudEJleW9uZENvbmZpZ3VyZWRMaW1pdElzUmVqZWN0ZWQoKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBuZXcgVW1kUmVhZGVyKG5ldyBVbWRSZWFkZXJMaW1pdHMoMywgMywgMTAyNCkpCiAgICAgICAgICAgICAgICAucmVhZChuZXcgQnl0ZUFycmF5SW5wdXRTdHJlYW0odW1kV2l0aENvbnRlbnQoNCwgbmV3IGJ5dGVbXXsxLCAyLCAzLCA0fSkpKTsKICAgIH0KCiAgICBAVGVzdChleHBlY3RlZCA9IElPRXhjZXB0aW9uLmNsYXNzKQogICAgcHVibGljIHZvaWQgZGVjb21wcmVzc2VkQmxvY2tCZXlvbmRDb25maWd1cmVkTGltaXRJc1JlamVjdGVkKCkgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgbmV3IFVtZFJlYWRlcihuZXcgVW1kUmVhZGVyTGltaXRzKDE2LCAzLCAxMDI0KSkKICAgICAgICAgICAgICAgIC5yZWFkKG5ldyBCeXRlQXJyYXlJbnB1dFN0cmVhbSh1bWRXaXRoQ29udGVudCg0LCBuZXcgYnl0ZVtdezEsIDIsIDMsIDR9KSkpOwogICAgfQoKICAgIEBUZXN0KGV4cGVjdGVkID0gSU9FeGNlcHRpb24uY2xhc3MpCiAgICBwdWJsaWMgdm9pZCBzaG9ydGVyQWN0dWFsQ29udGVudElzUmVqZWN0ZWRBdEVuZFNlY3Rpb24oKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBuZXcgVW1kUmVhZGVyKG5ldyBVbWRSZWFkZXJMaW1pdHMoMTYsIDgsIDEwMjQpKQogICAgICAgICAgICAgICAgLnJlYWQobmV3IEJ5dGVBcnJheUlucHV0U3RyZWFtKHVtZFdpdGhDb250ZW50KDUsIG5ldyBieXRlW117MSwgMiwgMywgNH0pKSk7CiAgICB9CgogICAgQFRlc3QoZXhwZWN0ZWQgPSBJT0V4Y2VwdGlvbi5jbGFzcykKICAgIHB1YmxpYyB2b2lkIGludmFsaWRBZGRpdGlvbmFsU2VjdGlvbkxlbmd0aElzUmVqZWN0ZWRCZWZvcmVBbGxvY2F0aW9uKCkgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgQnl0ZUFycmF5T3V0cHV0U3RyZWFtIG91dHB1dCA9IG5ldyBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKTsKICAgICAgICB3cml0ZU1hZ2ljKG91dHB1dCk7CiAgICAgICAgd3JpdGVDb250ZW50TGVuZ3RoU2VjdGlvbihvdXRwdXQsIDApOwogICAgICAgIHdyaXRlU2VjdGlvbkhlYWRlcihvdXRwdXQsIDEzMiwgNCk7CiAgICAgICAgd3JpdGVJbnRMZShvdXRwdXQsIDEpOwogICAgICAgIG91dHB1dC53cml0ZSgnJCcpOwogICAgICAgIHdyaXRlSW50TGUob3V0cHV0LCAyKTsKICAgICAgICB3cml0ZUludExlKG91dHB1dCwgOCk7CgogICAgICAgIG5ldyBVbWRSZWFkZXIobmV3IFVtZFJlYWRlckxpbWl0cygxNiwgOCwgMTAyNCkpCiAgICAgICAgICAgICAgICAucmVhZChuZXcgQnl0ZUFycmF5SW5wdXRTdHJlYW0ob3V0cHV0LnRvQnl0ZUFycmF5KCkpKTsKICAgIH0KCiAgICBAVGVzdChleHBlY3RlZCA9IElPRXhjZXB0aW9uLmNsYXNzKQogICAgcHVibGljIHZvaWQgbWlzc2luZ0VuZFNlY3Rpb25DYW5ub3RCeXBhc3NDb250ZW50TGVuZ3RoVmFsaWRhdGlvbigpIHRocm93cyBFeGNlcHRpb24gewogICAgICAgIGJ5dGVbXSBjb21wbGV0ZSA9IHVtZFdpdGhDb250ZW50KDUsIG5ldyBieXRlW117MSwgMiwgMywgNH0pOwogICAgICAgIGJ5dGVbXSB3aXRob3V0RW5kID0gamF2YS51dGlsLkFycmF5cy5jb3B5T2YoY29tcGxldGUsIGNvbXBsZXRlLmxlbmd0aCAtIDkpOwogICAgICAgIEJ5dGVBcnJheU91dHB1dFN0cmVhbSBtYWxmb3JtZWQgPSBuZXcgQnl0ZUFycmF5T3V0cHV0U3RyZWFtKCk7CiAgICAgICAgbWFsZm9ybWVkLndyaXRlKHdpdGhvdXRFbmQpOwogICAgICAgIG1hbGZvcm1lZC53cml0ZSgwKTsKCiAgICAgICAgbmV3IFVtZFJlYWRlcihuZXcgVW1kUmVhZGVyTGltaXRzKDE2LCA4LCAxMDI0KSkKICAgICAgICAgICAgICAgIC5yZWFkKG5ldyBCeXRlQXJyYXlJbnB1dFN0cmVhbShtYWxmb3JtZWQudG9CeXRlQXJyYXkoKSkpOwogICAgfQoKICAgIEBUZXN0KGV4cGVjdGVkID0gSU9FeGNlcHRpb24uY2xhc3MpCiAgICBwdWJsaWMgdm9pZCBjaGFwdGVyQ291bnRCZXlvbmRDb25maWd1cmVkTGltaXRJc1JlamVjdGVkKCkgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgQnl0ZUFycmF5T3V0cHV0U3RyZWFtIG91dHB1dCA9IG5ldyBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKTsKICAgICAgICB3cml0ZU1hZ2ljKG91dHB1dCk7CiAgICAgICAgd3JpdGVBZGRpdGlvbmFsU2VjdGlvbihvdXRwdXQsIDEzMSwgMSwgMiwgbmV3IGJ5dGVbMTZdKTsKCiAgICAgICAgbmV3IFVtZFJlYWRlcihuZXcgVW1kUmVhZGVyTGltaXRzKDE2LCA4LCAxMDI0LCAzLCAxNikpCiAgICAgICAgICAgICAgICAucmVhZChuZXcgQnl0ZUFycmF5SW5wdXRTdHJlYW0ob3V0cHV0LnRvQnl0ZUFycmF5KCkpKTsKICAgIH0KCiAgICBAVGVzdChleHBlY3RlZCA9IElPRXhjZXB0aW9uLmNsYXNzKQogICAgcHVibGljIHZvaWQgdGl0bGVDYW5ub3RSZWFkUGFzdEl0c0FkZGl0aW9uYWxQYXlsb2FkKCkgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgQnl0ZUFycmF5T3V0cHV0U3RyZWFtIG91dHB1dCA9IG5ldyBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKTsKICAgICAgICB3cml0ZU1hZ2ljKG91dHB1dCk7CiAgICAgICAgd3JpdGVDb250ZW50TGVuZ3RoU2VjdGlvbihvdXRwdXQsIDApOwogICAgICAgIHdyaXRlQWRkaXRpb25hbFNlY3Rpb24ob3V0cHV0LCAxMzEsIDEsIDIsIG5ldyBieXRlWzRdKTsKICAgICAgICB3cml0ZUFkZGl0aW9uYWxTZWN0aW9uKG91dHB1dCwgMTMyLCAzLCAzLCBuZXcgYnl0ZVtdezEwfSk7CgogICAgICAgIG5ldyBVbWRSZWFkZXIobmV3IFVtZFJlYWRlckxpbWl0cygxNiwgOCwgMTAyNCwgMywgMTYpKQogICAgICAgICAgICAgICAgLnJlYWQobmV3IEJ5dGVBcnJheUlucHV0U3RyZWFtKG91dHB1dC50b0J5dGVBcnJheSgpKSk7CiAgICB9CgogICAgQFRlc3QoZXhwZWN0ZWQgPSBJT0V4Y2VwdGlvbi5jbGFzcykKICAgIHB1YmxpYyB2b2lkIGRlY3JlYXNpbmdDaGFwdGVyT2Zmc2V0c0FyZVJlamVjdGVkKCkgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgQnl0ZUFycmF5T3V0cHV0U3RyZWFtIG91dHB1dCA9IG5ldyBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKTsKICAgICAgICB3cml0ZU1hZ2ljKG91dHB1dCk7CiAgICAgICAgd3JpdGVDb250ZW50TGVuZ3RoU2VjdGlvbihvdXRwdXQsIDQpOwogICAgICAgIEJ5dGVBcnJheU91dHB1dFN0cmVhbSBvZmZzZXRzID0gbmV3IEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpOwogICAgICAgIHdyaXRlSW50TGUob2Zmc2V0cywgMCk7CiAgICAgICAgd3JpdGVJbnRMZShvZmZzZXRzLCAzKTsKICAgICAgICB3cml0ZUludExlKG9mZnNldHMsIDIpOwogICAgICAgIHdyaXRlQWRkaXRpb25hbFNlY3Rpb24ob3V0cHV0LCAxMzEsIDEsIDIsIG9mZnNldHMudG9CeXRlQXJyYXkoKSk7CgogICAgICAgIG5ldyBVbWRSZWFkZXIobmV3IFVtZFJlYWRlckxpbWl0cygxNiwgOCwgMTAyNCwgMywgMTYpKQogICAgICAgICAgICAgICAgLnJlYWQobmV3IEJ5dGVBcnJheUlucHV0U3RyZWFtKG91dHB1dC50b0J5dGVBcnJheSgpKSk7CiAgICB9CgogICAgcHJpdmF0ZSBieXRlW10gdW1kV2l0aENvbnRlbnQoaW50IGRlY2xhcmVkTGVuZ3RoLCBieXRlW10gY29udGVudCkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBCeXRlQXJyYXlPdXRwdXRTdHJlYW0gb3V0cHV0ID0gbmV3IEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpOwogICAgICAgIHdyaXRlTWFnaWMob3V0cHV0KTsKICAgICAgICB3cml0ZUNvbnRlbnRMZW5ndGhTZWN0aW9uKG91dHB1dCwgZGVjbGFyZWRMZW5ndGgpOwoKICAgICAgICB3cml0ZVNlY3Rpb25IZWFkZXIob3V0cHV0LCAxMzIsIDQpOwogICAgICAgIHdyaXRlSW50TGUob3V0cHV0LCAxKTsKICAgICAgICBieXRlW10gY29tcHJlc3NlZCA9IGNvbXByZXNzKGNvbnRlbnQpOwogICAgICAgIG91dHB1dC53cml0ZSgnJCcpOwogICAgICAgIHdyaXRlSW50TGUob3V0cHV0LCAyKTsKICAgICAgICB3cml0ZUludExlKG91dHB1dCwgY29tcHJlc3NlZC5sZW5ndGggKyA5KTsKICAgICAgICBvdXRwdXQud3JpdGUoY29tcHJlc3NlZCk7CgogICAgICAgIHdyaXRlU2VjdGlvbkhlYWRlcihvdXRwdXQsIDEyLCA0KTsKICAgICAgICB3cml0ZUludExlKG91dHB1dCwgb3V0cHV0LnNpemUoKSArIDQpOwogICAgICAgIHJldHVybiBvdXRwdXQudG9CeXRlQXJyYXkoKTsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgd3JpdGVNYWdpYyhCeXRlQXJyYXlPdXRwdXRTdHJlYW0gb3V0cHV0KSB7CiAgICAgICAgb3V0cHV0LndyaXRlKDB4ODkpOwogICAgICAgIG91dHB1dC53cml0ZSgweDlCKTsKICAgICAgICBvdXRwdXQud3JpdGUoMHg5QSk7CiAgICAgICAgb3V0cHV0LndyaXRlKDB4REUpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCB3cml0ZUNvbnRlbnRMZW5ndGhTZWN0aW9uKEJ5dGVBcnJheU91dHB1dFN0cmVhbSBvdXRwdXQsIGludCBsZW5ndGgpIHsKICAgICAgICB3cml0ZVNlY3Rpb25IZWFkZXIob3V0cHV0LCAxMSwgNCk7CiAgICAgICAgd3JpdGVJbnRMZShvdXRwdXQsIGxlbmd0aCk7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHdyaXRlQWRkaXRpb25hbFNlY3Rpb24oCiAgICAgICAgICAgIEJ5dGVBcnJheU91dHB1dFN0cmVhbSBvdXRwdXQsCiAgICAgICAgICAgIGludCB0eXBlLAogICAgICAgICAgICBpbnQgc2VjdGlvbkNoZWNrLAogICAgICAgICAgICBpbnQgYWRkaXRpb25hbENoZWNrLAogICAgICAgICAgICBieXRlW10gcGF5bG9hZAogICAgKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHdyaXRlU2VjdGlvbkhlYWRlcihvdXRwdXQsIHR5cGUsIDQpOwogICAgICAgIHdyaXRlSW50TGUob3V0cHV0LCBzZWN0aW9uQ2hlY2spOwogICAgICAgIG91dHB1dC53cml0ZSgnJCcpOwogICAgICAgIHdyaXRlSW50TGUob3V0cHV0LCBhZGRpdGlvbmFsQ2hlY2spOwogICAgICAgIHdyaXRlSW50TGUob3V0cHV0LCBwYXlsb2FkLmxlbmd0aCArIDkpOwogICAgICAgIG91dHB1dC53cml0ZShwYXlsb2FkKTsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgd3JpdGVTZWN0aW9uSGVhZGVyKEJ5dGVBcnJheU91dHB1dFN0cmVhbSBvdXRwdXQsIGludCB0eXBlLCBpbnQgcGF5bG9hZExlbmd0aCkgewogICAgICAgIG91dHB1dC53cml0ZSgnIycpOwogICAgICAgIG91dHB1dC53cml0ZSh0eXBlICYgMHhGRik7CiAgICAgICAgb3V0cHV0LndyaXRlKCh0eXBlID4+PiA4KSAmIDB4RkYpOwogICAgICAgIG91dHB1dC53cml0ZSgwKTsKICAgICAgICBvdXRwdXQud3JpdGUocGF5bG9hZExlbmd0aCArIDUpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCB3cml0ZUludExlKEJ5dGVBcnJheU91dHB1dFN0cmVhbSBvdXRwdXQsIGludCB2YWx1ZSkgewogICAgICAgIG91dHB1dC53cml0ZSh2YWx1ZSAmIDB4RkYpOwogICAgICAgIG91dHB1dC53cml0ZSgodmFsdWUgPj4+IDgpICYgMHhGRik7CiAgICAgICAgb3V0cHV0LndyaXRlKCh2YWx1ZSA+Pj4gMTYpICYgMHhGRik7CiAgICAgICAgb3V0cHV0LndyaXRlKCh2YWx1ZSA+Pj4gMjQpICYgMHhGRik7CiAgICB9CgogICAgcHJpdmF0ZSBieXRlW10gY29tcHJlc3MoYnl0ZVtdIGRhdGEpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgQnl0ZUFycmF5T3V0cHV0U3RyZWFtIG91dHB1dCA9IG5ldyBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKTsKICAgICAgICB0cnkgKERlZmxhdGVyT3V0cHV0U3RyZWFtIGRlZmxhdGVyID0gbmV3IERlZmxhdGVyT3V0cHV0U3RyZWFtKG91dHB1dCkpIHsKICAgICAgICAgICAgZGVmbGF0ZXIud3JpdGUoZGF0YSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBvdXRwdXQudG9CeXRlQXJyYXkoKTsKICAgIH0KCiAgICBwcml2YXRlIFN0cmluZyByZXBlYXQoY2hhciB2YWx1ZSwgaW50IGNvdW50KSB7CiAgICAgICAgY2hhcltdIGNoYXJzID0gbmV3IGNoYXJbY291bnRdOwogICAgICAgIGphdmEudXRpbC5BcnJheXMuZmlsbChjaGFycywgdmFsdWUpOwogICAgICAgIHJldHVybiBuZXcgU3RyaW5nKGNoYXJzKTsKICAgIH0KfQo=
+package me.ag2s.umdlib.umd;
+
+import org.junit.Test;
+
+import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
+import java.io.IOException;
+import java.util.zip.DeflaterOutputStream;
+
+import me.ag2s.umdlib.domain.UmdBook;
+
+import static org.junit.Assert.assertArrayEquals;
+import static org.junit.Assert.assertEquals;
+
+public class UmdReaderContentLimitTest {
+
+    @Test
+    public void writerRoundTripSupportsMultipleCompressedChunks() throws Exception {
+        UmdBook original = new UmdBook();
+        String first = repeat('a', 40_000);
+        String second = repeat('中', 10_000);
+        original.getChapters().addChapter("first", first);
+        original.getChapters().addChapter("second", second);
+        ByteArrayOutputStream encoded = new ByteArrayOutputStream();
+        original.buildUmd(encoded);
+
+        UmdBook parsed = new UmdReader(new UmdReaderLimits(256_000, 1024 * 1024, 1024 * 1024))
+                .read(new ByteArrayInputStream(encoded.toByteArray()));
+
+        assertEquals(first, parsed.getChapters().getContentString(0));
+        assertEquals(second, parsed.getChapters().getContentString(1));
+    }
+
+    @Test
+    public void contentWithinDeclaredAndConfiguredLimitsIsAccepted() throws Exception {
+        byte[] content = new byte[]{1, 2, 3, 4};
+        UmdBook book = new UmdReader(new UmdReaderLimits(16, 8, 1024))
+                .read(new ByteArrayInputStream(umdWithContent(content.length, content)));
+
+        assertArrayEquals(content, book.getChapters().contents.toByteArray());
+    }
+
+    @Test(expected = IOException.class)
+    public void declaredContentBeyondConfiguredLimitIsRejected() throws Exception {
+        new UmdReader(new UmdReaderLimits(3, 3, 1024))
+                .read(new ByteArrayInputStream(umdWithContent(4, new byte[]{1, 2, 3, 4})));
+    }
+
+    @Test(expected = IOException.class)
+    public void decompressedBlockBeyondConfiguredLimitIsRejected() throws Exception {
+        new UmdReader(new UmdReaderLimits(16, 3, 1024))
+                .read(new ByteArrayInputStream(umdWithContent(4, new byte[]{1, 2, 3, 4})));
+    }
+
+    @Test(expected = IOException.class)
+    public void shorterActualContentIsRejectedAtEndSection() throws Exception {
+        new UmdReader(new UmdReaderLimits(16, 8, 1024))
+                .read(new ByteArrayInputStream(umdWithContent(5, new byte[]{1, 2, 3, 4})));
+    }
+
+    @Test(expected = IOException.class)
+    public void invalidAdditionalSectionLengthIsRejectedBeforeAllocation() throws Exception {
+        ByteArrayOutputStream output = new ByteArrayOutputStream();
+        writeMagic(output);
+        writeContentLengthSection(output, 0);
+        writeSectionHeader(output, 132, 4);
+        writeIntLe(output, 1);
+        output.write('$');
+        writeIntLe(output, 2);
+        writeIntLe(output, 8);
+
+        new UmdReader(new UmdReaderLimits(16, 8, 1024))
+                .read(new ByteArrayInputStream(output.toByteArray()));
+    }
+
+    @Test(expected = IOException.class)
+    public void missingEndSectionCannotBypassContentLengthValidation() throws Exception {
+        byte[] complete = umdWithContent(5, new byte[]{1, 2, 3, 4});
+        byte[] withoutEnd = java.util.Arrays.copyOf(complete, complete.length - 9);
+        ByteArrayOutputStream malformed = new ByteArrayOutputStream();
+        malformed.write(withoutEnd);
+        malformed.write(0);
+
+        new UmdReader(new UmdReaderLimits(16, 8, 1024))
+                .read(new ByteArrayInputStream(malformed.toByteArray()));
+    }
+
+    @Test(expected = IOException.class)
+    public void chapterCountBeyondConfiguredLimitIsRejected() throws Exception {
+        ByteArrayOutputStream output = new ByteArrayOutputStream();
+        writeMagic(output);
+        writeAdditionalSection(output, 131, 1, 2, new byte[16]);
+
+        new UmdReader(new UmdReaderLimits(16, 8, 1024, 3, 16))
+                .read(new ByteArrayInputStream(output.toByteArray()));
+    }
+
+    @Test(expected = IOException.class)
+    public void titleCannotReadPastItsAdditionalPayload() throws Exception {
+        ByteArrayOutputStream output = new ByteArrayOutputStream();
+        writeMagic(output);
+        writeContentLengthSection(output, 0);
+        writeAdditionalSection(output, 131, 1, 2, new byte[4]);
+        writeAdditionalSection(output, 132, 3, 3, new byte[]{10});
+
+        new UmdReader(new UmdReaderLimits(16, 8, 1024, 3, 16))
+                .read(new ByteArrayInputStream(output.toByteArray()));
+    }
+
+    @Test(expected = IOException.class)
+    public void decreasingChapterOffsetsAreRejected() throws Exception {
+        ByteArrayOutputStream output = new ByteArrayOutputStream();
+        writeMagic(output);
+        writeContentLengthSection(output, 4);
+        ByteArrayOutputStream offsets = new ByteArrayOutputStream();
+        writeIntLe(offsets, 0);
+        writeIntLe(offsets, 3);
+        writeIntLe(offsets, 2);
+        writeAdditionalSection(output, 131, 1, 2, offsets.toByteArray());
+
+        new UmdReader(new UmdReaderLimits(16, 8, 1024, 3, 16))
+                .read(new ByteArrayInputStream(output.toByteArray()));
+    }
+
+    private byte[] umdWithContent(int declaredLength, byte[] content) throws IOException {
+        ByteArrayOutputStream output = new ByteArrayOutputStream();
+        writeMagic(output);
+        writeContentLengthSection(output, declaredLength);
+
+        writeSectionHeader(output, 132, 4);
+        writeIntLe(output, 1);
+        byte[] compressed = compress(content);
+        output.write('$');
+        writeIntLe(output, 2);
+        writeIntLe(output, compressed.length + 9);
+        output.write(compressed);
+
+        writeSectionHeader(output, 12, 4);
+        writeIntLe(output, output.size() + 4);
+        return output.toByteArray();
+    }
+
+    private void writeMagic(ByteArrayOutputStream output) {
+        output.write(0x89);
+        output.write(0x9B);
+        output.write(0x9A);
+        output.write(0xDE);
+    }
+
+    private void writeContentLengthSection(ByteArrayOutputStream output, int length) {
+        writeSectionHeader(output, 11, 4);
+        writeIntLe(output, length);
+    }
+
+    private void writeAdditionalSection(
+            ByteArrayOutputStream output,
+            int type,
+            int sectionCheck,
+            int additionalCheck,
+            byte[] payload
+    ) throws IOException {
+        writeSectionHeader(output, type, 4);
+        writeIntLe(output, sectionCheck);
+        output.write('$');
+        writeIntLe(output, additionalCheck);
+        writeIntLe(output, payload.length + 9);
+        output.write(payload);
+    }
+
+    private void writeSectionHeader(ByteArrayOutputStream output, int type, int payloadLength) {
+        output.write('#');
+        output.write(type & 0xFF);
+        output.write((type >>> 8) & 0xFF);
+        output.write(0);
+        output.write(payloadLength + 5);
+    }
+
+    private void writeIntLe(ByteArrayOutputStream output, int value) {
+        output.write(value & 0xFF);
+        output.write((value >>> 8) & 0xFF);
+        output.write((value >>> 16) & 0xFF);
+        output.write((value >>> 24) & 0xFF);
+    }
+
+    private byte[] compress(byte[] data) throws IOException {
+        ByteArrayOutputStream output = new ByteArrayOutputStream();
+        try (DeflaterOutputStream deflater = new DeflaterOutputStream(output)) {
+            deflater.write(data);
+        }
+        return output.toByteArray();
+    }
+
+    private String repeat(char value, int count) {
+        char[] chars = new char[count];
+        java.util.Arrays.fill(chars, value);
+        return new String(chars);
+    }
+}

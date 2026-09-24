@@ -1,1 +1,154 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQWlBZ2VudEpvYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5zZXJ2aWNlLkFpVGFza0tlZXBBbGl2ZVNlcnZpY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhcnRGb3JlZ3JvdW5kU2VydmljZUNvbXBhdAppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLnV0aWwuVVVJRAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuQ29uY3VycmVudEhhc2hNYXAKCm9iamVjdCBBaVRhc2tLZWVwQWxpdmUgewoKICAgIHByaXZhdGUgY29uc3QgdmFsIE5PVElGWV9USFJPVFRMRV9NSUxMSVMgPSA4MDBMCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfQ09OVEVOVF9MRU5HVEggPSAxNjAKCiAgICBkYXRhIGNsYXNzIFRhc2tTdGF0ZSgKICAgICAgICB2YWwgaWQ6IFN0cmluZywKICAgICAgICB2YWwgdGl0bGU6IFN0cmluZywKICAgICAgICB2YWwgY29udGVudDogU3RyaW5nID0gIiIsCiAgICAgICAgdmFsIHByb2dyZXNzVGV4dDogU3RyaW5nID0gIiIsCiAgICAgICAgdmFsIGtpbmQ6IFN0cmluZyA9IEtJTkRfR0VORVJJQywKICAgICAgICB2YWwgdXBkYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICkgewogICAgICAgIHZhbCBkaXNwbGF5VGV4dDogU3RyaW5nCiAgICAgICAgICAgIGdldCgpID0gbGlzdE9mKGNvbnRlbnQsIHByb2dyZXNzVGV4dCkKICAgICAgICAgICAgICAgIC5tYXAgeyBpdC50cmltKCkgfQogICAgICAgICAgICAgICAgLmZpbHRlciB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgICAgICAuam9pblRvU3RyaW5nKCIgwrcgIikKICAgICAgICAgICAgICAgIC5pZkJsYW5rIHsgdGl0bGUgfQogICAgfQoKICAgIGNvbnN0IHZhbCBLSU5EX0dFTkVSSUMgPSAiZ2VuZXJpYyIKICAgIGNvbnN0IHZhbCBLSU5EX0NIQVQgPSAiY2hhdCIKICAgIGNvbnN0IHZhbCBLSU5EX1JFQURfQUkgPSAicmVhZF9haSIKICAgIGNvbnN0IHZhbCBLSU5EX1NVTU1BUlkgPSAic3VtbWFyeSIKICAgIGNvbnN0IHZhbCBLSU5EX1JPTEVfQVNTSUdOID0gInJvbGVfYXNzaWduIgoKICAgIHByaXZhdGUgdmFsIGFjdGl2ZVRhc2tzID0gQ29uY3VycmVudEhhc2hNYXA8U3RyaW5nLCBUYXNrU3RhdGU+KCkKICAgIHByaXZhdGUgdmFyIGxhc3ROb3RpZnlBdCA9IDBMCgogICAgdmFsIGFjdGl2ZUNvdW50OiBJbnQKICAgICAgICBnZXQoKSA9IGFjdGl2ZVRhc2tTbmFwc2hvdCgpLnNpemUKCiAgICB2YWwgdGl0bGU6IFN0cmluZwogICAgICAgIGdldCgpID0gbGF0ZXN0VGFzaygpPy50aXRsZSA/OiAiQUnku7vliqHlpITnkIbkuK0iCgogICAgdmFsIGNvbnRlbnQ6IFN0cmluZwogICAgICAgIGdldCgpID0gbGF0ZXN0VGFzaygpPy5kaXNwbGF5VGV4dCA/OiB0aXRsZQoKICAgIGZ1biBhY3RpdmVUYXNrU25hcHNob3QoKTogTGlzdDxUYXNrU3RhdGU+IHsKICAgICAgICB2YWwgbWVtb3J5VGFza3MgPSBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGFjdGl2ZVRhc2tzLmVudHJpZXMKICAgICAgICAgICAgICAgIC5tYXAgeyBpdC52YWx1ZSB9CiAgICAgICAgICAgICAgICAuc29ydGVkQnlEZXNjZW5kaW5nIHsgaXQudXBkYXRlZEF0IH0KICAgICAgICB9LmdldE9yRGVmYXVsdChlbXB0eUxpc3QoKSkKICAgICAgICBpZiAobWVtb3J5VGFza3MuaXNOb3RFbXB0eSgpKSByZXR1cm4gbWVtb3J5VGFza3MKICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBBaUFnZW50U3RhdGVTdG9yZS5hY3RpdmVKb2JzKCkubWFwIHsgam9iIC0+CiAgICAgICAgICAgICAgICBUYXNrU3RhdGUoCiAgICAgICAgICAgICAgICAgICAgaWQgPSBqb2Iuam9iSWQsCiAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBqb2JUaXRsZShqb2IpLAogICAgICAgICAgICAgICAgICAgIGNvbnRlbnQgPSBqb2IudHlwZSwKICAgICAgICAgICAgICAgICAgICBwcm9ncmVzc1RleHQgPSBqb2Iuc3RhdHVzLAogICAgICAgICAgICAgICAgICAgIGtpbmQgPSBqb2IudHlwZSwKICAgICAgICAgICAgICAgICAgICB1cGRhdGVkQXQgPSBqb2IudXBkYXRlZEF0CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9LmdldE9yRGVmYXVsdChlbXB0eUxpc3QoKSkKICAgIH0KCiAgICBmdW4gcmV0YWluKAogICAgICAgIHRpdGxlOiBTdHJpbmcsCiAgICAgICAgY29udGVudDogU3RyaW5nID0gIiIsCiAgICAgICAga2luZDogU3RyaW5nID0gS0lORF9HRU5FUklDCiAgICApOiBTdHJpbmcgewogICAgICAgIHZhbCB0YXNrSWQgPSBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpCiAgICAgICAgYWN0aXZlVGFza3NbdGFza0lkXSA9IFRhc2tTdGF0ZSgKICAgICAgICAgICAgaWQgPSB0YXNrSWQsCiAgICAgICAgICAgIHRpdGxlID0gdGl0bGUuaWZCbGFuayB7ICJBSeS7u+WKoeWkhOeQhuS4rSIgfSwKICAgICAgICAgICAgY29udGVudCA9IGNsZWFuQ29udGVudChjb250ZW50KSwKICAgICAgICAgICAga2luZCA9IGtpbmQKICAgICAgICApCiAgICAgICAgbm90aWZ5U2VydmljZShBaVRhc2tLZWVwQWxpdmVTZXJ2aWNlLkFDVElPTl9SRUZSRVNILCBmb3JjZSA9IHRydWUpCiAgICAgICAgcmV0dXJuIHRhc2tJZAogICAgfQoKICAgIGZ1biB1cGRhdGUoCiAgICAgICAgdGFza0lkOiBTdHJpbmc/LAogICAgICAgIHRpdGxlOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBjb250ZW50OiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBwcm9ncmVzc1RleHQ6IFN0cmluZz8gPSBudWxsLAogICAgICAgIGZvcmNlOiBCb29sZWFuID0gZmFsc2UKICAgICkgewogICAgICAgIGlmICh0YXNrSWQuaXNOdWxsT3JCbGFuaygpKSByZXR1cm4KICAgICAgICB2YWwgY3VycmVudCA9IGFjdGl2ZVRhc2tzW3Rhc2tJZF0gPzogcmV0dXJuCiAgICAgICAgYWN0aXZlVGFza3NbdGFza0lkXSA9IGN1cnJlbnQuY29weSgKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZT8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0gPzogY3VycmVudC50aXRsZSwKICAgICAgICAgICAgY29udGVudCA9IGNvbnRlbnQ/LmxldCg6OmNsZWFuQ29udGVudCkgPzogY3VycmVudC5jb250ZW50LAogICAgICAgICAgICBwcm9ncmVzc1RleHQgPSBwcm9ncmVzc1RleHQ/LmxldCg6OmNsZWFuQ29udGVudCkgPzogY3VycmVudC5wcm9ncmVzc1RleHQsCiAgICAgICAgICAgIHVwZGF0ZWRBdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgKQogICAgICAgIG5vdGlmeVNlcnZpY2UoQWlUYXNrS2VlcEFsaXZlU2VydmljZS5BQ1RJT05fUkVGUkVTSCwgZm9yY2UgPSBmb3JjZSkKICAgIH0KCiAgICBmdW4gcmVsZWFzZSh0YXNrSWQ6IFN0cmluZz8pIHsKICAgICAgICBpZiAodGFza0lkLmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuCiAgICAgICAgYWN0aXZlVGFza3MucmVtb3ZlKHRhc2tJZCkKICAgICAgICBub3RpZnlTZXJ2aWNlKAogICAgICAgICAgICBpZiAoYWN0aXZlVGFza3MuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBBaVRhc2tLZWVwQWxpdmVTZXJ2aWNlLkFDVElPTl9TVE9QCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBBaVRhc2tLZWVwQWxpdmVTZXJ2aWNlLkFDVElPTl9SRUZSRVNICiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGZvcmNlID0gdHJ1ZQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBsYXRlc3RUYXNrKCk6IFRhc2tTdGF0ZT8gewogICAgICAgIHJldHVybiBhY3RpdmVUYXNrU25hcHNob3QoKS5tYXhCeU9yTnVsbCB7IGl0LnVwZGF0ZWRBdCB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gam9iVGl0bGUoam9iOiBBaUFnZW50Sm9iKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gd2hlbiAoam9iLnR5cGUpIHsKICAgICAgICAgICAgQWlBZ2VudEpvYi5UWVBFX1JFQURfQUkgLT4gIumYheivu+mhtemXrkFJIgogICAgICAgICAgICBBaUFnZW50Sm9iLlRZUEVfUk9MRV9BU1NJR04gLT4gIuinkuiJsuWIhumFjeS4rSIKICAgICAgICAgICAgQWlBZ2VudEpvYi5UWVBFX0FVRElPX0FTU0lHTiAtPiAi5pm66IO96Z+z6aKR5aSE55CG5LitIgogICAgICAgICAgICBlbHNlIC0+ICJBSeWbnuWkjeeUn+aIkOS4rSIKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbm90aWZ5U2VydmljZShhY3Rpb246IFN0cmluZywgZm9yY2U6IEJvb2xlYW4gPSBmYWxzZSkgewogICAgICAgIHZhbCBub3cgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgICAgIGlmICghZm9yY2UgJiYKICAgICAgICAgICAgYWN0aW9uID09IEFpVGFza0tlZXBBbGl2ZVNlcnZpY2UuQUNUSU9OX1JFRlJFU0ggJiYKICAgICAgICAgICAgbm93IC0gbGFzdE5vdGlmeUF0IDwgTk9USUZZX1RIUk9UVExFX01JTExJUwogICAgICAgICkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgbGFzdE5vdGlmeUF0ID0gbm93CiAgICAgICAgdmFsIGludGVudCA9IEludGVudChhcHBDdHgsIEFpVGFza0tlZXBBbGl2ZVNlcnZpY2U6OmNsYXNzLmphdmEpLmFwcGx5IHsKICAgICAgICAgICAgdGhpcy5hY3Rpb24gPSBhY3Rpb24KICAgICAgICB9CiAgICAgICAgYXBwQ3R4LnN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2VDb21wYXQoaW50ZW50KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNsZWFuQ29udGVudChyYXc6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHJhdwogICAgICAgICAgICAucmVwbGFjZShSZWdleCgiZGF0YTppbWFnZS9bXlxcc1wiJyldKyIpLCAiZGF0YTppbWFnZS88c3RvcmVkPiIpCiAgICAgICAgICAgIC5yZXBsYWNlKFJlZ2V4KCJgYGBsZWdhZG8tdG9vbC1ldmVudHNbXFxzXFxTXSo/YGBgIiksICIiKQogICAgICAgICAgICAucmVwbGFjZShSZWdleCgiXFxzKyIpLCAiICIpCiAgICAgICAgICAgIC50cmltKCkKICAgICAgICAgICAgLnRha2UoTUFYX0NPTlRFTlRfTEVOR1RIKQogICAgfQp9Cg==
+package io.legado.app.help.ai
+
+import android.content.Intent
+import io.legado.app.data.entities.AiAgentJob
+import io.legado.app.service.AiTaskKeepAliveService
+import io.legado.app.utils.startForegroundServiceCompat
+import splitties.init.appCtx
+import java.util.UUID
+import java.util.concurrent.ConcurrentHashMap
+
+object AiTaskKeepAlive {
+
+    private const val NOTIFY_THROTTLE_MILLIS = 800L
+    private const val MAX_CONTENT_LENGTH = 160
+
+    data class TaskState(
+        val id: String,
+        val title: String,
+        val content: String = "",
+        val progressText: String = "",
+        val kind: String = KIND_GENERIC,
+        val updatedAt: Long = System.currentTimeMillis()
+    ) {
+        val displayText: String
+            get() = listOf(content, progressText)
+                .map { it.trim() }
+                .filter { it.isNotBlank() }
+                .joinToString(" · ")
+                .ifBlank { title }
+    }
+
+    const val KIND_GENERIC = "generic"
+    const val KIND_CHAT = "chat"
+    const val KIND_READ_AI = "read_ai"
+    const val KIND_SUMMARY = "summary"
+    const val KIND_ROLE_ASSIGN = "role_assign"
+
+    private val activeTasks = ConcurrentHashMap<String, TaskState>()
+    private var lastNotifyAt = 0L
+
+    val activeCount: Int
+        get() = activeTaskSnapshot().size
+
+    val title: String
+        get() = latestTask()?.title ?: "AI任务处理中"
+
+    val content: String
+        get() = latestTask()?.displayText ?: title
+
+    fun activeTaskSnapshot(): List<TaskState> {
+        val memoryTasks = runCatching {
+            activeTasks.entries
+                .map { it.value }
+                .sortedByDescending { it.updatedAt }
+        }.getOrDefault(emptyList())
+        if (memoryTasks.isNotEmpty()) return memoryTasks
+        return runCatching {
+            AiAgentStateStore.activeJobs().map { job ->
+                TaskState(
+                    id = job.jobId,
+                    title = jobTitle(job),
+                    content = job.type,
+                    progressText = job.status,
+                    kind = job.type,
+                    updatedAt = job.updatedAt
+                )
+            }
+        }.getOrDefault(emptyList())
+    }
+
+    fun retain(
+        title: String,
+        content: String = "",
+        kind: String = KIND_GENERIC
+    ): String {
+        val taskId = UUID.randomUUID().toString()
+        activeTasks[taskId] = TaskState(
+            id = taskId,
+            title = title.ifBlank { "AI任务处理中" },
+            content = cleanContent(content),
+            kind = kind
+        )
+        notifyService(AiTaskKeepAliveService.ACTION_REFRESH, force = true)
+        return taskId
+    }
+
+    fun update(
+        taskId: String?,
+        title: String? = null,
+        content: String? = null,
+        progressText: String? = null,
+        force: Boolean = false
+    ) {
+        if (taskId.isNullOrBlank()) return
+        val current = activeTasks[taskId] ?: return
+        activeTasks[taskId] = current.copy(
+            title = title?.takeIf { it.isNotBlank() } ?: current.title,
+            content = content?.let(::cleanContent) ?: current.content,
+            progressText = progressText?.let(::cleanContent) ?: current.progressText,
+            updatedAt = System.currentTimeMillis()
+        )
+        notifyService(AiTaskKeepAliveService.ACTION_REFRESH, force = force)
+    }
+
+    fun release(taskId: String?) {
+        if (taskId.isNullOrBlank()) return
+        activeTasks.remove(taskId)
+        notifyService(
+            if (activeTasks.isEmpty()) {
+                AiTaskKeepAliveService.ACTION_STOP
+            } else {
+                AiTaskKeepAliveService.ACTION_REFRESH
+            },
+            force = true
+        )
+    }
+
+    private fun latestTask(): TaskState? {
+        return activeTaskSnapshot().maxByOrNull { it.updatedAt }
+    }
+
+    private fun jobTitle(job: AiAgentJob): String {
+        return when (job.type) {
+            AiAgentJob.TYPE_READ_AI -> "阅读页问AI"
+            AiAgentJob.TYPE_ROLE_ASSIGN -> "角色分配中"
+            AiAgentJob.TYPE_AUDIO_ASSIGN -> "智能音频处理中"
+            else -> "AI回复生成中"
+        }
+    }
+
+    private fun notifyService(action: String, force: Boolean = false) {
+        val now = System.currentTimeMillis()
+        if (!force &&
+            action == AiTaskKeepAliveService.ACTION_REFRESH &&
+            now - lastNotifyAt < NOTIFY_THROTTLE_MILLIS
+        ) {
+            return
+        }
+        lastNotifyAt = now
+        val intent = Intent(appCtx, AiTaskKeepAliveService::class.java).apply {
+            this.action = action
+        }
+        appCtx.startForegroundServiceCompat(intent)
+    }
+
+    private fun cleanContent(raw: String): String {
+        return raw
+            .replace(Regex("data:image/[^\\s\"')]+"), "data:image/<stored>")
+            .replace(Regex("```legado-tool-events[\\s\\S]*?```"), "")
+            .replace(Regex("\\s+"), " ")
+            .trim()
+            .take(MAX_CONTENT_LENGTH)
+    }
+}

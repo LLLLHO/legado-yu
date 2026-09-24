@@ -1,1 +1,211 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suZXhwbG9yZQoKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuTWVudUl0ZW0KaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnZpZXdNb2RlbHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlSW50U3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZUxpc3RPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLlZpZXdDb21wb3NpdGlvblN0cmF0ZWd5CmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUubGlmZWN5Y2xlU2NvcGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLlZNQmFzZUFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuU2VhcmNoQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5BY3Rpdml0eUV4cGxvcmVTaG93QmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLndlYlZpZXcuV2ViVmlld1Bvb2wKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5TZWFyY2hCb29rT3BlbkhlbHBlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5MZWdhZG9Db21wb3NlVGhlbWUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0Lm51bWJlci5OdW1iZXJQaWNrZXJEaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhYmxlU2VhcmNoQm9va0tleQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMuSU8KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAoKY2xhc3MgRXhwbG9yZVNob3dBY3Rpdml0eSA6IFZNQmFzZUFjdGl2aXR5PEFjdGl2aXR5RXhwbG9yZVNob3dCaW5kaW5nLCBFeHBsb3JlU2hvd1ZpZXdNb2RlbD4oKSB7CgogICAgb3ZlcnJpZGUgdmFsIGJpbmRpbmcgYnkgdmlld0JpbmRpbmcoQWN0aXZpdHlFeHBsb3JlU2hvd0JpbmRpbmc6OmluZmxhdGUpCiAgICBvdmVycmlkZSB2YWwgdmlld01vZGVsIGJ5IHZpZXdNb2RlbHM8RXhwbG9yZVNob3dWaWV3TW9kZWw+KCkKCiAgICBwcml2YXRlIHZhbCBjb21wb3NlQm9va3MgPSBtdXRhYmxlU3RhdGVMaXN0T2Y8U2VhcmNoQm9vaz4oKQogICAgcHJpdmF0ZSB2YWwgY29tcG9zZUJvdHRvbUxvYWRpbmcgPSBtdXRhYmxlU3RhdGVPZihmYWxzZSkKICAgIHByaXZhdGUgdmFsIGNvbXBvc2VUb3BMb2FkaW5nID0gbXV0YWJsZVN0YXRlT2YoZmFsc2UpCiAgICBwcml2YXRlIHZhbCBjb21wb3NlSGFzTW9yZSA9IG11dGFibGVTdGF0ZU9mKHRydWUpCiAgICBwcml2YXRlIHZhbCBjb21wb3NlSGFzUHJldmlvdXMgPSBtdXRhYmxlU3RhdGVPZihmYWxzZSkKICAgIHByaXZhdGUgdmFsIGNvbXBvc2VCb3R0b21FcnJvciA9IG11dGFibGVTdGF0ZU9mPFN0cmluZz8+KG51bGwpCiAgICBwcml2YXRlIHZhbCBjb21wb3NlVG9wRXJyb3IgPSBtdXRhYmxlU3RhdGVPZjxTdHJpbmc/PihudWxsKQogICAgcHJpdmF0ZSB2YWwgY29tcG9zZVNjcm9sbFRvVG9wU2lnbmFsID0gbXV0YWJsZUludFN0YXRlT2YoMCkKICAgIHByaXZhdGUgdmFsIGNvbXBvc2VLZWVwUG9zaXRpb25BZnRlclByZXBlbmRTaWduYWwgPSBtdXRhYmxlSW50U3RhdGVPZigwKQogICAgcHJpdmF0ZSB2YWwgY29tcG9zZVByZXBlbmRlZEl0ZW1Db3VudCA9IG11dGFibGVJbnRTdGF0ZU9mKDApCiAgICBwcml2YXRlIHZhbCBib29rc2hlbGZUaWNrID0gbXV0YWJsZUludFN0YXRlT2YoMCkKICAgIHByaXZhdGUgdmFyIG9sZFBhZ2UgPSAtMQogICAgcHJpdmF0ZSB2YXIgaXNDbGVhckFsbCA9IGZhbHNlCgogICAgcHJpdmF0ZSB2YWwgbWVudVBhZ2UgYnkgbGF6eSB7CiAgICAgICAgYmluZGluZy50aXRsZUJhci5tZW51LmFkZChnZXRTdHJpbmcoUi5zdHJpbmcubWVudV9wYWdlLCAxKSkuYXBwbHkgewogICAgICAgICAgICBzZXRTaG93QXNBY3Rpb24oTWVudUl0ZW0uU0hPV19BU19BQ1RJT05fQUxXQVlTKQogICAgICAgICAgICBzZXRPbk1lbnVJdGVtQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgICAgICB2YWwgcGFnZSA9IHZpZXdNb2RlbC5wYWdlTGl2ZURhdGEudmFsdWUgPzogMQogICAgICAgICAgICAgICAgTnVtYmVyUGlja2VyRGlhbG9nKHRoaXNARXhwbG9yZVNob3dBY3Rpdml0eSkKICAgICAgICAgICAgICAgICAgICAuc2V0VGl0bGUoZ2V0U3RyaW5nKFIuc3RyaW5nLmNoYW5nZV9wYWdlKSkKICAgICAgICAgICAgICAgICAgICAuc2V0TWF4VmFsdWUoOTk5KQogICAgICAgICAgICAgICAgICAgIC5zZXRNaW5WYWx1ZSgxKQogICAgICAgICAgICAgICAgICAgIC5zZXRWYWx1ZShwYWdlKQogICAgICAgICAgICAgICAgICAgIC5zaG93IHsgdGFyZ2V0UGFnZSAtPgogICAgICAgICAgICAgICAgICAgICAgICBpZiAocGFnZSAhPSB0YXJnZXRQYWdlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbGRQYWdlID0gdGFyZ2V0UGFnZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmlld01vZGVsLnNraXBQYWdlKHRhcmdldFBhZ2UpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc0NsZWFyQWxsID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29tcG9zZUJvb2tzLmNsZWFyKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbXBvc2VIYXNNb3JlLnZhbHVlID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29tcG9zZUhhc1ByZXZpb3VzLnZhbHVlID0gdGFyZ2V0UGFnZSA+IDEKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbXBvc2VCb3R0b21FcnJvci52YWx1ZSA9IG51bGwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbXBvc2VUb3BFcnJvci52YWx1ZSA9IG51bGwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbXBvc2VUb3BMb2FkaW5nLnZhbHVlID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNjcm9sbFRvQm90dG9tKGZvcmNlTG9hZCA9IHRydWUpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlDcmVhdGVkKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIGJpbmRpbmcudGl0bGVCYXIudGl0bGUgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoImV4cGxvcmVOYW1lIikKICAgICAgICBpbml0Q29tcG9zZUxpc3QoKQogICAgICAgIHZpZXdNb2RlbC5ib29rc0RhdGEub2JzZXJ2ZSh0aGlzKSB7IHVwRGF0YShpdCkgfQogICAgICAgIHZpZXdNb2RlbC5hZGRCb29rc0RhdGEub2JzZXJ2ZSh0aGlzKSB7IHVwRGF0YVRvcChpdCkgfQogICAgICAgIHZpZXdNb2RlbC5lcnJvckxpdmVEYXRhLm9ic2VydmUodGhpcykgewogICAgICAgICAgICBjb21wb3NlQm90dG9tTG9hZGluZy52YWx1ZSA9IGZhbHNlCiAgICAgICAgICAgIGNvbXBvc2VCb3R0b21FcnJvci52YWx1ZSA9IGl0CiAgICAgICAgfQogICAgICAgIHZpZXdNb2RlbC5lcnJvclRvcExpdmVEYXRhLm9ic2VydmUodGhpcykgewogICAgICAgICAgICBjb21wb3NlVG9wTG9hZGluZy52YWx1ZSA9IGZhbHNlCiAgICAgICAgICAgIGNvbXBvc2VUb3BFcnJvci52YWx1ZSA9IGl0CiAgICAgICAgICAgIGNvbXBvc2VIYXNQcmV2aW91cy52YWx1ZSA9IG9sZFBhZ2UgPiAxCiAgICAgICAgfQogICAgICAgIHZpZXdNb2RlbC51cEFkYXB0ZXJMaXZlRGF0YS5vYnNlcnZlKHRoaXMpIHsKICAgICAgICAgICAgYm9va3NoZWxmVGljay5pbnRWYWx1ZSsrCiAgICAgICAgfQogICAgICAgIHZpZXdNb2RlbC5wYWdlTGl2ZURhdGEub2JzZXJ2ZSh0aGlzKSB7CiAgICAgICAgICAgIG1lbnVQYWdlLnRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLm1lbnVfcGFnZSwgaXQpCiAgICAgICAgfQogICAgICAgIHZpZXdNb2RlbC5pbml0RGF0YShpbnRlbnQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdENvbXBvc2VMaXN0KCkgewogICAgICAgIGNvbXBvc2VCb3R0b21Mb2FkaW5nLnZhbHVlID0gdHJ1ZQogICAgICAgIGJpbmRpbmcuY29tcG9zZUxpc3Quc2V0Vmlld0NvbXBvc2l0aW9uU3RyYXRlZ3koCiAgICAgICAgICAgIFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5LkRpc3Bvc2VPblZpZXdUcmVlTGlmZWN5Y2xlRGVzdHJveWVkCiAgICAgICAgKQogICAgICAgIGJpbmRpbmcuY29tcG9zZUxpc3Quc2V0Q29udGVudCB7CiAgICAgICAgICAgIExlZ2Fkb0NvbXBvc2VUaGVtZSB7CiAgICAgICAgICAgICAgICBFeHBsb3JlU2hvd0NvbXBvc2VTY3JlZW4oCiAgICAgICAgICAgICAgICAgICAgYm9va3MgPSBjb21wb3NlQm9va3MsCiAgICAgICAgICAgICAgICAgICAgaXNMb2FkaW5nID0gY29tcG9zZUJvdHRvbUxvYWRpbmcudmFsdWUsCiAgICAgICAgICAgICAgICAgICAgaXNMb2FkaW5nUHJldmlvdXMgPSBjb21wb3NlVG9wTG9hZGluZy52YWx1ZSwKICAgICAgICAgICAgICAgICAgICBoYXNNb3JlID0gY29tcG9zZUhhc01vcmUudmFsdWUsCiAgICAgICAgICAgICAgICAgICAgaGFzUHJldmlvdXMgPSBjb21wb3NlSGFzUHJldmlvdXMudmFsdWUsCiAgICAgICAgICAgICAgICAgICAgZXJyb3JNZXNzYWdlID0gY29tcG9zZUJvdHRvbUVycm9yLnZhbHVlLAogICAgICAgICAgICAgICAgICAgIHByZXZpb3VzRXJyb3JNZXNzYWdlID0gY29tcG9zZVRvcEVycm9yLnZhbHVlLAogICAgICAgICAgICAgICAgICAgIHNjcm9sbFRvVG9wU2lnbmFsID0gY29tcG9zZVNjcm9sbFRvVG9wU2lnbmFsLmludFZhbHVlLAogICAgICAgICAgICAgICAgICAgIGtlZXBQb3NpdGlvbkFmdGVyUHJlcGVuZFNpZ25hbCA9IGNvbXBvc2VLZWVwUG9zaXRpb25BZnRlclByZXBlbmRTaWduYWwuaW50VmFsdWUsCiAgICAgICAgICAgICAgICAgICAgcHJlcGVuZGVkSXRlbUNvdW50ID0gY29tcG9zZVByZXBlbmRlZEl0ZW1Db3VudC5pbnRWYWx1ZSwKICAgICAgICAgICAgICAgICAgICBib29rc2hlbGZUaWNrID0gYm9va3NoZWxmVGljay5pbnRWYWx1ZSwKICAgICAgICAgICAgICAgICAgICBpc0luQm9va3NoZWxmID0geyBib29rIC0+IGlzSW5Cb29rc2hlbGYoYm9vaykgfSwKICAgICAgICAgICAgICAgICAgICBsaWZlY3ljbGUgPSBsaWZlY3ljbGUsCiAgICAgICAgICAgICAgICAgICAgb25Cb29rQ2xpY2sgPSB7IGJvb2sgLT4gc2hvd0Jvb2tJbmZvKGJvb2spIH0sCiAgICAgICAgICAgICAgICAgICAgb25Mb2FkTW9yZSA9IHsgc2Nyb2xsVG9Cb3R0b20oZm9yY2VMb2FkID0gY29tcG9zZUJvdHRvbUVycm9yLnZhbHVlICE9IG51bGwpIH0sCiAgICAgICAgICAgICAgICAgICAgb25Mb2FkUHJldmlvdXMgPSB7IHNjcm9sbFRvVG9wKGZvcmNlTG9hZCA9IGNvbXBvc2VUb3BFcnJvci52YWx1ZSAhPSBudWxsKSB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2Nyb2xsVG9Cb3R0b20oZm9yY2VMb2FkOiBCb29sZWFuID0gZmFsc2UpIHsKICAgICAgICB2YWwgY2FuTG9hZCA9IGNvbXBvc2VIYXNNb3JlLnZhbHVlICYmICFjb21wb3NlQm90dG9tTG9hZGluZy52YWx1ZSAmJiAhY29tcG9zZVRvcExvYWRpbmcudmFsdWUKICAgICAgICBpZiAoIWNhbkxvYWQgJiYgIWZvcmNlTG9hZCkgcmV0dXJuCiAgICAgICAgY29tcG9zZUhhc01vcmUudmFsdWUgPSB0cnVlCiAgICAgICAgY29tcG9zZUJvdHRvbUxvYWRpbmcudmFsdWUgPSB0cnVlCiAgICAgICAgY29tcG9zZUJvdHRvbUVycm9yLnZhbHVlID0gbnVsbAogICAgICAgIHZpZXdNb2RlbC5leHBsb3JlKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzY3JvbGxUb1RvcChmb3JjZUxvYWQ6IEJvb2xlYW4gPSBmYWxzZSkgewogICAgICAgIGlmIChjb21wb3NlQm90dG9tTG9hZGluZy52YWx1ZSB8fCBjb21wb3NlVG9wTG9hZGluZy52YWx1ZSkgcmV0dXJuCiAgICAgICAgdmFsIHRhcmdldFBhZ2UgPSBpZiAoZm9yY2VMb2FkKSBvbGRQYWdlIGVsc2Ugb2xkUGFnZSAtIDEKICAgICAgICBpZiAodGFyZ2V0UGFnZSA8IDEpIHJldHVybgogICAgICAgIG9sZFBhZ2UgPSB0YXJnZXRQYWdlCiAgICAgICAgY29tcG9zZVRvcExvYWRpbmcudmFsdWUgPSB0cnVlCiAgICAgICAgY29tcG9zZVRvcEVycm9yLnZhbHVlID0gbnVsbAogICAgICAgIGNvbXBvc2VIYXNQcmV2aW91cy52YWx1ZSA9IHRhcmdldFBhZ2UgPiAxCiAgICAgICAgdmlld01vZGVsLmV4cGxvcmUodGFyZ2V0UGFnZSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cERhdGEoYm9va3M6IExpc3Q8U2VhcmNoQm9vaz4pIHsKICAgICAgICB2YWwgb2xkU2l6ZSA9IGNvbXBvc2VCb29rcy5zaXplCiAgICAgICAgY29tcG9zZUJvdHRvbUxvYWRpbmcudmFsdWUgPSBmYWxzZQogICAgICAgIGNvbXBvc2VCb3R0b21FcnJvci52YWx1ZSA9IG51bGwKICAgICAgICBpZiAoYm9va3MuaXNFbXB0eSgpICYmIG9sZFNpemUgPT0gMCkgewogICAgICAgICAgICBjb21wb3NlSGFzTW9yZS52YWx1ZSA9IGZhbHNlCiAgICAgICAgICAgIHJlcGxhY2VDb21wb3NlQm9va3MoZW1wdHlMaXN0KCkpCiAgICAgICAgICAgIGlzQ2xlYXJBbGwgPSBmYWxzZQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgY29tcG9zZUhhc01vcmUudmFsdWUgPSBpc0NsZWFyQWxsIHx8IGJvb2tzLnNpemUgPiBvbGRTaXplCiAgICAgICAgcmVwbGFjZUNvbXBvc2VCb29rcyhib29rcykKICAgICAgICBpZiAoaXNDbGVhckFsbCkgewogICAgICAgICAgICBjb21wb3NlU2Nyb2xsVG9Ub3BTaWduYWwuaW50VmFsdWUrKwogICAgICAgICAgICBpc0NsZWFyQWxsID0gZmFsc2UKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBEYXRhVG9wKGJvb2tzOiBMaXN0PFNlYXJjaEJvb2s+KSB7CiAgICAgICAgdmFsIG9sZFNpemUgPSBjb21wb3NlQm9va3Muc2l6ZQogICAgICAgIHZhbCBvbGRGaXJzdEtleSA9IGNvbXBvc2VCb29rcy5maXJzdE9yTnVsbCgpPy5zdGFibGVTZWFyY2hCb29rS2V5KCkKICAgICAgICBjb21wb3NlVG9wTG9hZGluZy52YWx1ZSA9IGZhbHNlCiAgICAgICAgY29tcG9zZVRvcEVycm9yLnZhbHVlID0gbnVsbAogICAgICAgIHJlcGxhY2VDb21wb3NlQm9va3MoYm9va3MsIHJlc2V0UHJlcGVuZCA9IGZhbHNlKQogICAgICAgIHZhbCBwcmVwZW5kZWRDb3VudCA9IG9sZEZpcnN0S2V5Py5sZXQgeyBrZXkgLT4KICAgICAgICAgICAgYm9va3MuaW5kZXhPZkZpcnN0IHsgaXQuc3RhYmxlU2VhcmNoQm9va0tleSgpID09IGtleSB9CiAgICAgICAgfT8udGFrZUlmIHsgaXQgPiAwIH0gPzogKGJvb2tzLnNpemUgLSBvbGRTaXplKS5jb2VyY2VBdExlYXN0KDApCiAgICAgICAgaWYgKHByZXBlbmRlZENvdW50ID4gMCkgewogICAgICAgICAgICBjb21wb3NlUHJlcGVuZGVkSXRlbUNvdW50LmludFZhbHVlID0gcHJlcGVuZGVkQ291bnQKICAgICAgICAgICAgY29tcG9zZUtlZXBQb3NpdGlvbkFmdGVyUHJlcGVuZFNpZ25hbC5pbnRWYWx1ZSsrCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgY29tcG9zZVByZXBlbmRlZEl0ZW1Db3VudC5pbnRWYWx1ZSA9IDAKICAgICAgICB9CiAgICAgICAgY29tcG9zZUhhc1ByZXZpb3VzLnZhbHVlID0gb2xkUGFnZSA+IDEKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXBsYWNlQ29tcG9zZUJvb2tzKGJvb2tzOiBMaXN0PFNlYXJjaEJvb2s+LCByZXNldFByZXBlbmQ6IEJvb2xlYW4gPSB0cnVlKSB7CiAgICAgICAgY29tcG9zZUJvb2tzLmNsZWFyKCkKICAgICAgICBjb21wb3NlQm9va3MuYWRkQWxsKGJvb2tzKQogICAgICAgIGlmIChyZXNldFByZXBlbmQpIHsKICAgICAgICAgICAgY29tcG9zZVByZXBlbmRlZEl0ZW1Db3VudC5pbnRWYWx1ZSA9IDAKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNJbkJvb2tzaGVsZihib29rOiBTZWFyY2hCb29rKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHZpZXdNb2RlbC5pc0luQm9va1NoZWxmKGJvb2spCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2hvd0Jvb2tJbmZvKGJvb2s6IFNlYXJjaEJvb2spIHsKICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICB2YWwgaXNWaWRlbyA9IHdpdGhDb250ZXh0KElPKSB7CiAgICAgICAgICAgICAgICBTZWFyY2hCb29rT3BlbkhlbHBlci5pc1ZpZGVvUmVzdWx0KGJvb2ssIHZpZXdNb2RlbC5zb3VyY2VUeXBlSGludCgpKQogICAgICAgICAgICB9CiAgICAgICAgICAgIFNlYXJjaEJvb2tPcGVuSGVscGVyLm9wZW4odGhpc0BFeHBsb3JlU2hvd0FjdGl2aXR5LCBib29rLCBpc1ZpZGVvKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25QYXVzZSgpIHsKICAgICAgICBXZWJWaWV3UG9vbC5zY2hlZHVsZURlc3Ryb3lTY29wZShXZWJWaWV3UG9vbC5TY29wZS5ESVNDT1ZFUlkpCiAgICAgICAgc3VwZXIub25QYXVzZSgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRGVzdHJveSgpIHsKICAgICAgICBXZWJWaWV3UG9vbC5kZXN0cm95U2NvcGUoV2ViVmlld1Bvb2wuU2NvcGUuRElTQ09WRVJZKQogICAgICAgIHN1cGVyLm9uRGVzdHJveSgpCiAgICB9Cn0K
+package io.legado.app.ui.book.explore
+
+import android.os.Bundle
+import android.view.MenuItem
+import androidx.activity.viewModels
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.VMBaseActivity
+import io.legado.app.data.entities.SearchBook
+import io.legado.app.databinding.ActivityExploreShowBinding
+import io.legado.app.help.webView.WebViewPool
+import io.legado.app.ui.book.SearchBookOpenHelper
+import io.legado.app.ui.widget.compose.LegadoComposeTheme
+import io.legado.app.ui.widget.number.NumberPickerDialog
+import io.legado.app.utils.stableSearchBookKey
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+class ExploreShowActivity : VMBaseActivity<ActivityExploreShowBinding, ExploreShowViewModel>() {
+
+    override val binding by viewBinding(ActivityExploreShowBinding::inflate)
+    override val viewModel by viewModels<ExploreShowViewModel>()
+
+    private val composeBooks = mutableStateListOf<SearchBook>()
+    private val composeBottomLoading = mutableStateOf(false)
+    private val composeTopLoading = mutableStateOf(false)
+    private val composeHasMore = mutableStateOf(true)
+    private val composeHasPrevious = mutableStateOf(false)
+    private val composeBottomError = mutableStateOf<String?>(null)
+    private val composeTopError = mutableStateOf<String?>(null)
+    private val composeScrollToTopSignal = mutableIntStateOf(0)
+    private val composeKeepPositionAfterPrependSignal = mutableIntStateOf(0)
+    private val composePrependedItemCount = mutableIntStateOf(0)
+    private val bookshelfTick = mutableIntStateOf(0)
+    private var oldPage = -1
+    private var isClearAll = false
+
+    private val menuPage by lazy {
+        binding.titleBar.menu.add(getString(R.string.menu_page, 1)).apply {
+            setShowAsAction(MenuItem.SHOW_AS_ACTION_ALWAYS)
+            setOnMenuItemClickListener {
+                val page = viewModel.pageLiveData.value ?: 1
+                NumberPickerDialog(this@ExploreShowActivity)
+                    .setTitle(getString(R.string.change_page))
+                    .setMaxValue(999)
+                    .setMinValue(1)
+                    .setValue(page)
+                    .show { targetPage ->
+                        if (page != targetPage) {
+                            oldPage = targetPage
+                            viewModel.skipPage(targetPage)
+                            isClearAll = true
+                            composeBooks.clear()
+                            composeHasMore.value = true
+                            composeHasPrevious.value = targetPage > 1
+                            composeBottomError.value = null
+                            composeTopError.value = null
+                            composeTopLoading.value = false
+                            scrollToBottom(forceLoad = true)
+                        }
+                    }
+                true
+            }
+        }
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        binding.titleBar.title = intent.getStringExtra("exploreName")
+        initComposeList()
+        viewModel.booksData.observe(this) { upData(it) }
+        viewModel.addBooksData.observe(this) { upDataTop(it) }
+        viewModel.errorLiveData.observe(this) {
+            composeBottomLoading.value = false
+            composeBottomError.value = it
+        }
+        viewModel.errorTopLiveData.observe(this) {
+            composeTopLoading.value = false
+            composeTopError.value = it
+            composeHasPrevious.value = oldPage > 1
+        }
+        viewModel.upAdapterLiveData.observe(this) {
+            bookshelfTick.intValue++
+        }
+        viewModel.pageLiveData.observe(this) {
+            menuPage.title = getString(R.string.menu_page, it)
+        }
+        viewModel.initData(intent)
+    }
+
+    private fun initComposeList() {
+        composeBottomLoading.value = true
+        binding.composeList.setViewCompositionStrategy(
+            ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed
+        )
+        binding.composeList.setContent {
+            LegadoComposeTheme {
+                ExploreShowComposeScreen(
+                    books = composeBooks,
+                    isLoading = composeBottomLoading.value,
+                    isLoadingPrevious = composeTopLoading.value,
+                    hasMore = composeHasMore.value,
+                    hasPrevious = composeHasPrevious.value,
+                    errorMessage = composeBottomError.value,
+                    previousErrorMessage = composeTopError.value,
+                    scrollToTopSignal = composeScrollToTopSignal.intValue,
+                    keepPositionAfterPrependSignal = composeKeepPositionAfterPrependSignal.intValue,
+                    prependedItemCount = composePrependedItemCount.intValue,
+                    bookshelfTick = bookshelfTick.intValue,
+                    isInBookshelf = { book -> isInBookshelf(book) },
+                    lifecycle = lifecycle,
+                    onBookClick = { book -> showBookInfo(book) },
+                    onLoadMore = { scrollToBottom(forceLoad = composeBottomError.value != null) },
+                    onLoadPrevious = { scrollToTop(forceLoad = composeTopError.value != null) }
+                )
+            }
+        }
+    }
+
+    private fun scrollToBottom(forceLoad: Boolean = false) {
+        val canLoad = composeHasMore.value && !composeBottomLoading.value && !composeTopLoading.value
+        if (!canLoad && !forceLoad) return
+        composeHasMore.value = true
+        composeBottomLoading.value = true
+        composeBottomError.value = null
+        viewModel.explore()
+    }
+
+    private fun scrollToTop(forceLoad: Boolean = false) {
+        if (composeBottomLoading.value || composeTopLoading.value) return
+        val targetPage = if (forceLoad) oldPage else oldPage - 1
+        if (targetPage < 1) return
+        oldPage = targetPage
+        composeTopLoading.value = true
+        composeTopError.value = null
+        composeHasPrevious.value = targetPage > 1
+        viewModel.explore(targetPage)
+    }
+
+    private fun upData(books: List<SearchBook>) {
+        val oldSize = composeBooks.size
+        composeBottomLoading.value = false
+        composeBottomError.value = null
+        if (books.isEmpty() && oldSize == 0) {
+            composeHasMore.value = false
+            replaceComposeBooks(emptyList())
+            isClearAll = false
+            return
+        }
+        composeHasMore.value = isClearAll || books.size > oldSize
+        replaceComposeBooks(books)
+        if (isClearAll) {
+            composeScrollToTopSignal.intValue++
+            isClearAll = false
+        }
+    }
+
+    private fun upDataTop(books: List<SearchBook>) {
+        val oldSize = composeBooks.size
+        val oldFirstKey = composeBooks.firstOrNull()?.stableSearchBookKey()
+        composeTopLoading.value = false
+        composeTopError.value = null
+        replaceComposeBooks(books, resetPrepend = false)
+        val prependedCount = oldFirstKey?.let { key ->
+            books.indexOfFirst { it.stableSearchBookKey() == key }
+        }?.takeIf { it > 0 } ?: (books.size - oldSize).coerceAtLeast(0)
+        if (prependedCount > 0) {
+            composePrependedItemCount.intValue = prependedCount
+            composeKeepPositionAfterPrependSignal.intValue++
+        } else {
+            composePrependedItemCount.intValue = 0
+        }
+        composeHasPrevious.value = oldPage > 1
+    }
+
+    private fun replaceComposeBooks(books: List<SearchBook>, resetPrepend: Boolean = true) {
+        composeBooks.clear()
+        composeBooks.addAll(books)
+        if (resetPrepend) {
+            composePrependedItemCount.intValue = 0
+        }
+    }
+
+    private fun isInBookshelf(book: SearchBook): Boolean {
+        return viewModel.isInBookShelf(book)
+    }
+
+    private fun showBookInfo(book: SearchBook) {
+        lifecycleScope.launch {
+            val isVideo = withContext(IO) {
+                SearchBookOpenHelper.isVideoResult(book, viewModel.sourceTypeHint())
+            }
+            SearchBookOpenHelper.open(this@ExploreShowActivity, book, isVideo)
+        }
+    }
+
+    override fun onPause() {
+        WebViewPool.scheduleDestroyScope(WebViewPool.Scope.DISCOVERY)
+        super.onPause()
+    }
+
+    override fun onDestroy() {
+        WebViewPool.destroyScope(WebViewPool.Scope.DISCOVERY)
+        super.onDestroy()
+    }
+}

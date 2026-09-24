@@ -1,1 +1,40 @@
-aW1wb3J0IHsgd2F0Y2gsIHVucmVmLCBvblVubW91bnRlZCB9IGZyb20gJ3Z1ZScKaW1wb3J0IHsgRWxMb2FkaW5nIH0gZnJvbSAnZWxlbWVudC1wbHVzJwppbXBvcnQgbG9hZGluZ1N2ZyBmcm9tICdAZWxlbWVudC1wbHVzL2ljb25zLXN2Zy9sb2FkaW5nLnN2Zz9yYXcnCmltcG9ydCAnZWxlbWVudC1wbHVzL3RoZW1lLWNoYWxrL2VsLWxvYWRpbmcuY3NzJwppbXBvcnQgJy4vbG9hZGluZy5jc3MnCgpleHBvcnQgY29uc3QgdXNlTG9hZGluZyA9ICgKICB0YXJnZXQ6IE1heWJlUmVmPHN0cmluZyB8IEhUTUxFbGVtZW50IHwgdW5kZWZpbmVkPiwKICB0ZXh0OiBzdHJpbmcsCiAgc3Bpbm5lciA9IGxvYWRpbmdTdmcsCikgPT4gewogIC8vIGxvYWRpbmcgc3Bpbm5lcgogIGNvbnN0IGlzTG9hZGluZyA9IHJlZihmYWxzZSkKICBsZXQgbG9hZGluZ0luc3RhbmNlOiBSZXR1cm5UeXBlPHR5cGVvZiBFbExvYWRpbmcuc2VydmljZT4gfCBudWxsID0gbnVsbAogIGNvbnN0IGNsb3NlTG9hZGluZyA9ICgpID0+IChpc0xvYWRpbmcudmFsdWUgPSBmYWxzZSkKICBjb25zdCBzaG93TG9hZGluZyA9ICgpID0+IChpc0xvYWRpbmcudmFsdWUgPSB0cnVlKQogIHdhdGNoKGlzTG9hZGluZywgbG9hZGluZyA9PiB7CiAgICBpZiAoIWxvYWRpbmcpIHJldHVybiBsb2FkaW5nSW5zdGFuY2U/LmNsb3NlKCkKICAgIGxvYWRpbmdJbnN0YW5jZSA9IEVsTG9hZGluZy5zZXJ2aWNlKHsKICAgICAgdGFyZ2V0OiB1bnJlZih0YXJnZXQpLAogICAgICBzcGlubmVyOiBzcGlubmVyLAogICAgICB0ZXh0OiB0ZXh0LAogICAgICBsb2NrOiB0cnVlLAogICAgICBiYWNrZ3JvdW5kOiAncmdiYSgwLCAwLCAwLCAwKScsCiAgICB9KQogIH0pCgogIGNvbnN0IGxvYWRpbmdXcmFwcGVyID0gKHByb21pc2U6IFByb21pc2U8dW5rbm93bj4pID0+IHsKICAgIGlmICghKHByb21pc2UgaW5zdGFuY2VvZiBQcm9taXNlKSkKICAgICAgdGhyb3cgVHlwZUVycm9yKCdsb2FkaW5nV3JhcHBlciBhcmd1bWVudCBtdXN0IGJlIFByb21pc2UnKQogICAgc2hvd0xvYWRpbmcoKQogICAgcmV0dXJuIHByb21pc2UuZmluYWxseShjbG9zZUxvYWRpbmcpCiAgfQoKICBvblVubW91bnRlZCgoKSA9PiB7CiAgICBjbG9zZUxvYWRpbmcoKQogIH0pCgogIHJldHVybiB7IGlzTG9hZGluZywgc2hvd0xvYWRpbmcsIGNsb3NlTG9hZGluZywgbG9hZGluZ1dyYXBwZXIgfQp9Cg==
+import { watch, unref, onUnmounted } from 'vue'
+import { ElLoading } from 'element-plus'
+import loadingSvg from '@element-plus/icons-svg/loading.svg?raw'
+import 'element-plus/theme-chalk/el-loading.css'
+import './loading.css'
+
+export const useLoading = (
+  target: MaybeRef<string | HTMLElement | undefined>,
+  text: string,
+  spinner = loadingSvg,
+) => {
+  // loading spinner
+  const isLoading = ref(false)
+  let loadingInstance: ReturnType<typeof ElLoading.service> | null = null
+  const closeLoading = () => (isLoading.value = false)
+  const showLoading = () => (isLoading.value = true)
+  watch(isLoading, loading => {
+    if (!loading) return loadingInstance?.close()
+    loadingInstance = ElLoading.service({
+      target: unref(target),
+      spinner: spinner,
+      text: text,
+      lock: true,
+      background: 'rgba(0, 0, 0, 0)',
+    })
+  })
+
+  const loadingWrapper = (promise: Promise<unknown>) => {
+    if (!(promise instanceof Promise))
+      throw TypeError('loadingWrapper argument must be Promise')
+    showLoading()
+    return promise.finally(closeLoading)
+  }
+
+  onUnmounted(() => {
+    closeLoading()
+  })
+
+  return { isLoading, showLoading, closeLoading, loadingWrapper }
+}

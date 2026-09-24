@@ -1,1 +1,148 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLkZpbGVPdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKaW1wb3J0IGphdmEudXRpbC56aXAuWmlwRmlsZQoKaW50ZXJuYWwgZGF0YSBjbGFzcyBFeHRyYWN0ZWRBZHZhbmNlZFRpdGxlUGFja2FnZSgKICAgIHZhbCBwYWNrYWdlUm9vdDogRmlsZSwKICAgIHZhbCB0aXRsZUZpbGU6IEZpbGUsCiAgICB2YWwgbWFuaWZlc3RGaWxlOiBGaWxlPywKICAgIHZhbCBlbnRyeUNvdW50OiBJbnQsCiAgICB2YWwgZXh0cmFjdGVkQnl0ZXM6IExvbmcKKQoKaW50ZXJuYWwgb2JqZWN0IEFkdmFuY2VkVGl0bGVQYWNrYWdlQXJjaGl2ZSB7CiAgICBjb25zdCB2YWwgTUFYX0FSQ0hJVkVfQllURVMgPSAyNTZMICogMTAyNEwgKiAxMDI0TAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0VOVFJJRVMgPSAyXzA0OAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1NJTkdMRV9GSUxFX0JZVEVTID0gNjRMICogMTAyNEwgKiAxMDI0TAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1RPVEFMX0JZVEVTID0gNTEyTCAqIDEwMjRMICogMTAyNEwKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9DT01QUkVTU0lPTl9SQVRJTyA9IDI1MEwKICAgIHByaXZhdGUgY29uc3QgdmFsIFRJVExFX0ZJTEUgPSAidGl0bGUuanNvbiIKICAgIHByaXZhdGUgY29uc3QgdmFsIFBBQ0tBR0VfRklMRSA9ICJwYWNrYWdlLmpzb24iCgogICAgZnVuIGlzWmlwKGZpbGU6IEZpbGUpOiBCb29sZWFuIHsKICAgICAgICBpZiAoIWZpbGUuaXNGaWxlIHx8IGZpbGUubGVuZ3RoKCkgPCA0TCkgcmV0dXJuIGZhbHNlCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgZmlsZS5pbnB1dFN0cmVhbSgpLnVzZSB7IGlucHV0IC0+CiAgICAgICAgICAgICAgICBpbnB1dC5yZWFkKCkgPT0gMHg1MCAmJiBpbnB1dC5yZWFkKCkgPT0gMHg0YgogICAgICAgICAgICB9CiAgICAgICAgfS5nZXRPckRlZmF1bHQoZmFsc2UpCiAgICB9CgogICAgZnVuIGV4dHJhY3QoemlwRmlsZTogRmlsZSwgZGVzdGluYXRpb246IEZpbGUpOiBFeHRyYWN0ZWRBZHZhbmNlZFRpdGxlUGFja2FnZSB7CiAgICAgICAgcmVxdWlyZSh6aXBGaWxlLmlzRmlsZSkgeyAiYWR2YW5jZWQgdGl0bGUgcGFja2FnZSBkb2VzIG5vdCBleGlzdCIgfQogICAgICAgIGlmICh6aXBGaWxlLmxlbmd0aCgpID4gTUFYX0FSQ0hJVkVfQllURVMpIHsKICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oImFkdmFuY2VkIHRpdGxlIHBhY2thZ2UgZXhjZWVkcyB0aGUgMjU2IE1pQiBzYWZldHkgbGltaXQiKQogICAgICAgIH0KICAgICAgICByZXF1aXJlKCFkZXN0aW5hdGlvbi5leGlzdHMoKSkgeyAiYWR2YW5jZWQgdGl0bGUgZXh0cmFjdGlvbiBkaXJlY3RvcnkgYWxyZWFkeSBleGlzdHMiIH0KICAgICAgICBjaGVjayhkZXN0aW5hdGlvbi5ta2RpcnMoKSkgeyAiZmFpbGVkIHRvIGNyZWF0ZSBhZHZhbmNlZCB0aXRsZSBleHRyYWN0aW9uIGRpcmVjdG9yeSIgfQoKICAgICAgICB2YXIgZW50cnlDb3VudCA9IDAKICAgICAgICB2YXIgdG90YWxCeXRlcyA9IDBMCiAgICAgICAgdmFsIHBhdGhzID0gSGFzaFNldDxTdHJpbmc+KCkKICAgICAgICB0cnkgewogICAgICAgICAgICBaaXBGaWxlKHppcEZpbGUpLnVzZSB7IHppcCAtPgogICAgICAgICAgICAgICAgdmFsIGVudHJpZXMgPSB6aXAuZW50cmllcygpCiAgICAgICAgICAgICAgICB3aGlsZSAoZW50cmllcy5oYXNNb3JlRWxlbWVudHMoKSkgewogICAgICAgICAgICAgICAgICAgIHZhbCBlbnRyeSA9IGVudHJpZXMubmV4dEVsZW1lbnQoKQogICAgICAgICAgICAgICAgICAgIGVudHJ5Q291bnQrKwogICAgICAgICAgICAgICAgICAgIGlmIChlbnRyeUNvdW50ID4gTUFYX0VOVFJJRVMpIHRocm93IElPRXhjZXB0aW9uKCJhZHZhbmNlZCB0aXRsZSBwYWNrYWdlIGhhcyB0b28gbWFueSBmaWxlcyIpCiAgICAgICAgICAgICAgICAgICAgdmFsIHJlbGF0aXZlUGF0aCA9IHZhbGlkYXRlRW50cnlOYW1lKGVudHJ5Lm5hbWUpCiAgICAgICAgICAgICAgICAgICAgaWYgKCFwYXRocy5hZGQocmVsYXRpdmVQYXRoLmxvd2VyY2FzZShMb2NhbGUuUk9PVCkpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJhZHZhbmNlZCB0aXRsZSBwYWNrYWdlIGNvbnRhaW5zIGR1cGxpY2F0ZSBwYXRocyIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHZhbCByb290ID0gZGVzdGluYXRpb24uY2Fub25pY2FsRmlsZQogICAgICAgICAgICAgICAgICAgIHZhbCB0YXJnZXQgPSBGaWxlKHJvb3QsIHJlbGF0aXZlUGF0aCkuY2Fub25pY2FsRmlsZQogICAgICAgICAgICAgICAgICAgIGlmICh0YXJnZXQgIT0gcm9vdCAmJiAhdGFyZ2V0LnRvUGF0aCgpLnN0YXJ0c1dpdGgocm9vdC50b1BhdGgoKSkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oImFkdmFuY2VkIHRpdGxlIHBhY2thZ2UgZW50cnkgZXNjYXBlcyBleHRyYWN0aW9uIGRpcmVjdG9yeSIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmIChlbnRyeS5pc0RpcmVjdG9yeSkgewogICAgICAgICAgICAgICAgICAgICAgICBjaGVjayh0YXJnZXQubWtkaXJzKCkgfHwgdGFyZ2V0LmlzRGlyZWN0b3J5KSB7ICJmYWlsZWQgdG8gY3JlYXRlIHBhY2thZ2UgZGlyZWN0b3J5IiB9CiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHRhcmdldC5wYXJlbnRGaWxlPy5sZXQgeyBwYXJlbnQgLT4KICAgICAgICAgICAgICAgICAgICAgICAgY2hlY2socGFyZW50Lm1rZGlycygpIHx8IHBhcmVudC5pc0RpcmVjdG9yeSkgeyAiZmFpbGVkIHRvIGNyZWF0ZSBwYWNrYWdlIGRpcmVjdG9yeSIgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB2YXIgZmlsZUJ5dGVzID0gMEwKICAgICAgICAgICAgICAgICAgICB6aXAuZ2V0SW5wdXRTdHJlYW0oZW50cnkpLnVzZSB7IGlucHV0IC0+CiAgICAgICAgICAgICAgICAgICAgICAgIEZpbGVPdXRwdXRTdHJlYW0odGFyZ2V0KS51c2UgeyBvdXRwdXQgLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBidWZmZXIgPSBCeXRlQXJyYXkoREVGQVVMVF9CVUZGRVJfU0laRSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGNvdW50ID0gaW5wdXQucmVhZChidWZmZXIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGNvdW50IDwgMCkgYnJlYWsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmaWxlQnl0ZXMgKz0gY291bnQudG9Mb25nKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0b3RhbEJ5dGVzICs9IGNvdW50LnRvTG9uZygpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGZpbGVCeXRlcyA+IE1BWF9TSU5HTEVfRklMRV9CWVRFUykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiYWR2YW5jZWQgdGl0bGUgcGFja2FnZSBmaWxlIGlzIHRvbyBsYXJnZSIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmICh0b3RhbEJ5dGVzID4gTUFYX1RPVEFMX0JZVEVTKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJhZHZhbmNlZCB0aXRsZSBwYWNrYWdlIGV4cGFuZHMgYmV5b25kIHRoZSBzYWZldHkgbGltaXQiKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdXRwdXQud3JpdGUoYnVmZmVyLCAwLCBjb3VudCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB2YWwgY29tcHJlc3NlZFNpemUgPSBlbnRyeS5jb21wcmVzc2VkU2l6ZQogICAgICAgICAgICAgICAgICAgIGlmIChmaWxlQnl0ZXMgPiAwTCAmJiBjb21wcmVzc2VkU2l6ZSA+PSAwTCAmJgogICAgICAgICAgICAgICAgICAgICAgICBmaWxlQnl0ZXMgLyBjb21wcmVzc2VkU2l6ZS5jb2VyY2VBdExlYXN0KDFMKSA+IE1BWF9DT01QUkVTU0lPTl9SQVRJTwogICAgICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiYWR2YW5jZWQgdGl0bGUgcGFja2FnZSBoYXMgYW4gdW5zYWZlIGNvbXByZXNzaW9uIHJhdGlvIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHZhbCBwcmVmZXJyZWQgPSBkZXN0aW5hdGlvbi53YWxrVG9wRG93bigpCiAgICAgICAgICAgICAgICAuZmlsdGVyIHsgaXQuaXNGaWxlICYmIGl0Lm5hbWUgPT0gVElUTEVfRklMRSB9CiAgICAgICAgICAgICAgICAudG9MaXN0KCkKICAgICAgICAgICAgdmFsIHRpdGxlRmlsZSA9IHdoZW4gewogICAgICAgICAgICAgICAgcHJlZmVycmVkLnNpemUgPT0gMSAtPiBwcmVmZXJyZWQuc2luZ2xlKCkKICAgICAgICAgICAgICAgIHByZWZlcnJlZC5zaXplID4gMSAtPiB0aHJvdyBJT0V4Y2VwdGlvbigiYWR2YW5jZWQgdGl0bGUgcGFja2FnZSBjb250YWlucyBtdWx0aXBsZSAkVElUTEVfRklMRSBmaWxlcyIpCiAgICAgICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgICAgICB2YWwgY2FuZGlkYXRlcyA9IGRlc3RpbmF0aW9uLndhbGtUb3BEb3duKCkKICAgICAgICAgICAgICAgICAgICAgICAgLmZpbHRlciB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpdC5pc0ZpbGUgJiYgaXQuZXh0ZW5zaW9uLmVxdWFscygianNvbiIsIHRydWUpICYmCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaXQubmFtZSAhPSBQQUNLQUdFX0ZJTEUgJiYgaXQubmFtZSAhPSAibWFuaWZlc3QuanNvbiIKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAudG9MaXN0KCkKICAgICAgICAgICAgICAgICAgICBpZiAoY2FuZGlkYXRlcy5zaXplICE9IDEpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oImFkdmFuY2VkIHRpdGxlIHBhY2thZ2UgbXVzdCBjb250YWluIGV4YWN0bHkgb25lIGFuaW1hdGlvbiBKU09OIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgY2FuZGlkYXRlcy5zaW5nbGUoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBwYWNrYWdlUm9vdCA9IHJlcXVpcmVOb3ROdWxsKHRpdGxlRmlsZS5wYXJlbnRGaWxlKS5jYW5vbmljYWxGaWxlCiAgICAgICAgICAgIHZhbCBtYW5pZmVzdCA9IEZpbGUocGFja2FnZVJvb3QsIFBBQ0tBR0VfRklMRSkudGFrZUlmIHsgaXQuaXNGaWxlIH0KICAgICAgICAgICAgcmV0dXJuIEV4dHJhY3RlZEFkdmFuY2VkVGl0bGVQYWNrYWdlKAogICAgICAgICAgICAgICAgcGFja2FnZVJvb3QgPSBwYWNrYWdlUm9vdCwKICAgICAgICAgICAgICAgIHRpdGxlRmlsZSA9IHRpdGxlRmlsZSwKICAgICAgICAgICAgICAgIG1hbmlmZXN0RmlsZSA9IG1hbmlmZXN0LAogICAgICAgICAgICAgICAgZW50cnlDb3VudCA9IGVudHJ5Q291bnQsCiAgICAgICAgICAgICAgICBleHRyYWN0ZWRCeXRlcyA9IHRvdGFsQnl0ZXMKICAgICAgICAgICAgKQogICAgICAgIH0gY2F0Y2ggKGVycm9yOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgZGVzdGluYXRpb24uZGVsZXRlUmVjdXJzaXZlbHkoKQogICAgICAgICAgICB0aHJvdyBlcnJvcgogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB2YWxpZGF0ZUVudHJ5TmFtZShyYXdOYW1lOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIGlmIChyYXdOYW1lLmlzQmxhbmsoKSB8fCAnXHUwMDAwJyBpbiByYXdOYW1lIHx8ICdcXCcgaW4gcmF3TmFtZSkgewogICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiYWR2YW5jZWQgdGl0bGUgcGFja2FnZSBjb250YWlucyBhbiBpbnZhbGlkIHBhdGgiKQogICAgICAgIH0KICAgICAgICBpZiAocmF3TmFtZS5zdGFydHNXaXRoKCcvJykgfHwgRFJJVkVfUFJFRklYLm1hdGNoZXMocmF3TmFtZSkpIHsKICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oImFkdmFuY2VkIHRpdGxlIHBhY2thZ2UgY29udGFpbnMgYW4gYWJzb2x1dGUgcGF0aCIpCiAgICAgICAgfQogICAgICAgIHZhbCBpc0RpcmVjdG9yeSA9IHJhd05hbWUuZW5kc1dpdGgoJy8nKQogICAgICAgIHZhbCBub3JtYWxpemVkID0gcmF3TmFtZS50cmltRW5kKCcvJykKICAgICAgICB2YWwgc2VnbWVudHMgPSBub3JtYWxpemVkLnNwbGl0KCcvJykKICAgICAgICBpZiAoc2VnbWVudHMuYW55IHsgaXQuaXNFbXB0eSgpIHx8IGl0ID09ICIuIiB8fCBpdCA9PSAiLi4iIH0pIHsKICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oImFkdmFuY2VkIHRpdGxlIHBhY2thZ2UgY29udGFpbnMgYW4gdW5zYWZlIHBhdGgiKQogICAgICAgIH0KICAgICAgICByZXR1cm4gaWYgKGlzRGlyZWN0b3J5KSAiJG5vcm1hbGl6ZWQvIiBlbHNlIG5vcm1hbGl6ZWQKICAgIH0KCiAgICBwcml2YXRlIHZhbCBEUklWRV9QUkVGSVggPSBSZWdleCgiXltBLVphLXpdOi4qIikKfQo=
+package io.legado.app.help.config
+
+import java.io.File
+import java.io.FileOutputStream
+import java.io.IOException
+import java.util.Locale
+import java.util.zip.ZipFile
+
+internal data class ExtractedAdvancedTitlePackage(
+    val packageRoot: File,
+    val titleFile: File,
+    val manifestFile: File?,
+    val entryCount: Int,
+    val extractedBytes: Long
+)
+
+internal object AdvancedTitlePackageArchive {
+    const val MAX_ARCHIVE_BYTES = 256L * 1024L * 1024L
+    private const val MAX_ENTRIES = 2_048
+    private const val MAX_SINGLE_FILE_BYTES = 64L * 1024L * 1024L
+    private const val MAX_TOTAL_BYTES = 512L * 1024L * 1024L
+    private const val MAX_COMPRESSION_RATIO = 250L
+    private const val TITLE_FILE = "title.json"
+    private const val PACKAGE_FILE = "package.json"
+
+    fun isZip(file: File): Boolean {
+        if (!file.isFile || file.length() < 4L) return false
+        return runCatching {
+            file.inputStream().use { input ->
+                input.read() == 0x50 && input.read() == 0x4b
+            }
+        }.getOrDefault(false)
+    }
+
+    fun extract(zipFile: File, destination: File): ExtractedAdvancedTitlePackage {
+        require(zipFile.isFile) { "advanced title package does not exist" }
+        if (zipFile.length() > MAX_ARCHIVE_BYTES) {
+            throw IOException("advanced title package exceeds the 256 MiB safety limit")
+        }
+        require(!destination.exists()) { "advanced title extraction directory already exists" }
+        check(destination.mkdirs()) { "failed to create advanced title extraction directory" }
+
+        var entryCount = 0
+        var totalBytes = 0L
+        val paths = HashSet<String>()
+        try {
+            ZipFile(zipFile).use { zip ->
+                val entries = zip.entries()
+                while (entries.hasMoreElements()) {
+                    val entry = entries.nextElement()
+                    entryCount++
+                    if (entryCount > MAX_ENTRIES) throw IOException("advanced title package has too many files")
+                    val relativePath = validateEntryName(entry.name)
+                    if (!paths.add(relativePath.lowercase(Locale.ROOT))) {
+                        throw IOException("advanced title package contains duplicate paths")
+                    }
+                    val root = destination.canonicalFile
+                    val target = File(root, relativePath).canonicalFile
+                    if (target != root && !target.toPath().startsWith(root.toPath())) {
+                        throw IOException("advanced title package entry escapes extraction directory")
+                    }
+                    if (entry.isDirectory) {
+                        check(target.mkdirs() || target.isDirectory) { "failed to create package directory" }
+                        continue
+                    }
+                    target.parentFile?.let { parent ->
+                        check(parent.mkdirs() || parent.isDirectory) { "failed to create package directory" }
+                    }
+                    var fileBytes = 0L
+                    zip.getInputStream(entry).use { input ->
+                        FileOutputStream(target).use { output ->
+                            val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
+                            while (true) {
+                                val count = input.read(buffer)
+                                if (count < 0) break
+                                fileBytes += count.toLong()
+                                totalBytes += count.toLong()
+                                if (fileBytes > MAX_SINGLE_FILE_BYTES) {
+                                    throw IOException("advanced title package file is too large")
+                                }
+                                if (totalBytes > MAX_TOTAL_BYTES) {
+                                    throw IOException("advanced title package expands beyond the safety limit")
+                                }
+                                output.write(buffer, 0, count)
+                            }
+                        }
+                    }
+                    val compressedSize = entry.compressedSize
+                    if (fileBytes > 0L && compressedSize >= 0L &&
+                        fileBytes / compressedSize.coerceAtLeast(1L) > MAX_COMPRESSION_RATIO
+                    ) {
+                        throw IOException("advanced title package has an unsafe compression ratio")
+                    }
+                }
+            }
+
+            val preferred = destination.walkTopDown()
+                .filter { it.isFile && it.name == TITLE_FILE }
+                .toList()
+            val titleFile = when {
+                preferred.size == 1 -> preferred.single()
+                preferred.size > 1 -> throw IOException("advanced title package contains multiple $TITLE_FILE files")
+                else -> {
+                    val candidates = destination.walkTopDown()
+                        .filter {
+                            it.isFile && it.extension.equals("json", true) &&
+                                it.name != PACKAGE_FILE && it.name != "manifest.json"
+                        }
+                        .toList()
+                    if (candidates.size != 1) {
+                        throw IOException("advanced title package must contain exactly one animation JSON")
+                    }
+                    candidates.single()
+                }
+            }
+            val packageRoot = requireNotNull(titleFile.parentFile).canonicalFile
+            val manifest = File(packageRoot, PACKAGE_FILE).takeIf { it.isFile }
+            return ExtractedAdvancedTitlePackage(
+                packageRoot = packageRoot,
+                titleFile = titleFile,
+                manifestFile = manifest,
+                entryCount = entryCount,
+                extractedBytes = totalBytes
+            )
+        } catch (error: Throwable) {
+            destination.deleteRecursively()
+            throw error
+        }
+    }
+
+    private fun validateEntryName(rawName: String): String {
+        if (rawName.isBlank() || '\u0000' in rawName || '\\' in rawName) {
+            throw IOException("advanced title package contains an invalid path")
+        }
+        if (rawName.startsWith('/') || DRIVE_PREFIX.matches(rawName)) {
+            throw IOException("advanced title package contains an absolute path")
+        }
+        val isDirectory = rawName.endsWith('/')
+        val normalized = rawName.trimEnd('/')
+        val segments = normalized.split('/')
+        if (segments.any { it.isEmpty() || it == "." || it == ".." }) {
+            throw IOException("advanced title package contains an unsafe path")
+        }
+        return if (isDirectory) "$normalized/" else normalized
+    }
+
+    private val DRIVE_PREFIX = Regex("^[A-Za-z]:.*")
+}

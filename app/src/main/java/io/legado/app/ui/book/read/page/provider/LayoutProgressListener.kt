@@ -1,1 +1,22 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLnByb3ZpZGVyCgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5lbnRpdGllcy5UZXh0UGFnZQoKaW50ZXJmYWNlIExheW91dFByb2dyZXNzTGlzdGVuZXIgewoKICAgIC8qKgogICAgICog5Y2V6aG15o6S54mI5a6M5oiQCiAgICAgKi8KICAgIGZ1biBvbkxheW91dFBhZ2VDb21wbGV0ZWQoaW5kZXg6IEludCwgcGFnZTogVGV4dFBhZ2UpIHt9CgogICAgLyoqCiAgICAgKiDlhajpg6jmjpLniYjlrozmiJAKICAgICAqLwogICAgZnVuIG9uTGF5b3V0Q29tcGxldGVkKCkge30KCiAgICAvKioKICAgICAqIOaOkueJiOWHuueOsOW8guW4uAogICAgICovCiAgICBmdW4gb25MYXlvdXRFeGNlcHRpb24oZTogVGhyb3dhYmxlKSB7fQoKfQo=
+package io.legado.app.ui.book.read.page.provider
+
+import io.legado.app.ui.book.read.page.entities.TextPage
+
+interface LayoutProgressListener {
+
+    /**
+     * 单页排版完成
+     */
+    fun onLayoutPageCompleted(index: Int, page: TextPage) {}
+
+    /**
+     * 全部排版完成
+     */
+    fun onLayoutCompleted() {}
+
+    /**
+     * 排版出现异常
+     */
+    fun onLayoutException(e: Throwable) {}
+
+}

@@ -1,1 +1,33 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBvYmplY3QgRXB1YkNoYXB0ZXJOYXZpZ2F0aW9uUG9saWN5IHsKCiAgICBlbnVtIGNsYXNzIEludGVudCB7CiAgICAgICAgRXhwbGljaXRDaGFwdGVySnVtcCwKICAgICAgICBQYWdlVHVybkJvdW5kYXJ5CiAgICB9CgogICAgZW51bSBjbGFzcyBUYXJnZXRFZGdlIHsKICAgICAgICBTdGFydCwKICAgICAgICBFbmQKICAgIH0KCiAgICBkYXRhIGNsYXNzIFRhcmdldCgKICAgICAgICB2YWwgY2hhcHRlckRlbHRhOiBJbnQsCiAgICAgICAgdmFsIGVkZ2U6IFRhcmdldEVkZ2UsCiAgICAgICAgdmFsIGJvdW5kYXJ5VHJhbnNpdGlvbjogQm9vbGVhbgogICAgKQoKICAgIGZ1biByZXNvbHZlKGRpcmVjdGlvbjogSW50LCBpbnRlbnQ6IEludGVudCk6IFRhcmdldD8gewogICAgICAgIGlmIChkaXJlY3Rpb24gPT0gMCkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgZWRnZSA9IHdoZW4gKGludGVudCkgewogICAgICAgICAgICBJbnRlbnQuRXhwbGljaXRDaGFwdGVySnVtcCAtPiBUYXJnZXRFZGdlLlN0YXJ0CiAgICAgICAgICAgIEludGVudC5QYWdlVHVybkJvdW5kYXJ5IC0+IGlmIChkaXJlY3Rpb24gPiAwKSBUYXJnZXRFZGdlLlN0YXJ0IGVsc2UgVGFyZ2V0RWRnZS5FbmQKICAgICAgICB9CiAgICAgICAgcmV0dXJuIFRhcmdldCgKICAgICAgICAgICAgY2hhcHRlckRlbHRhID0gZGlyZWN0aW9uLAogICAgICAgICAgICBlZGdlID0gZWRnZSwKICAgICAgICAgICAgYm91bmRhcnlUcmFuc2l0aW9uID0gaW50ZW50ID09IEludGVudC5QYWdlVHVybkJvdW5kYXJ5CiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+internal object EpubChapterNavigationPolicy {
+
+    enum class Intent {
+        ExplicitChapterJump,
+        PageTurnBoundary
+    }
+
+    enum class TargetEdge {
+        Start,
+        End
+    }
+
+    data class Target(
+        val chapterDelta: Int,
+        val edge: TargetEdge,
+        val boundaryTransition: Boolean
+    )
+
+    fun resolve(direction: Int, intent: Intent): Target? {
+        if (direction == 0) return null
+        val edge = when (intent) {
+            Intent.ExplicitChapterJump -> TargetEdge.Start
+            Intent.PageTurnBoundary -> if (direction > 0) TargetEdge.Start else TargetEdge.End
+        }
+        return Target(
+            chapterDelta = direction,
+            edge = edge,
+            boundaryTransition = intent == Intent.PageTurnBoundary
+        )
+    }
+}

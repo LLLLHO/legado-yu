@@ -1,1 +1,8 @@
-YmxhbmtfaXNzdWVzX2VuYWJsZWQ6IGZhbHNlCmNvbnRhY3RfbGlua3M6CiAgLSBuYW1lOiDnroDnuYHovazljJYKICAgIHVybDogaHR0cHM6Ly9naXRodWIuY29tL2xpdXl1ZXlpL3F1aWNrLWNoaW5lc2UtdHJhbnNmZXIvaXNzdWVzL25ldwogICAgYWJvdXQ6IOeugOe5gei9rOWMlumXrumimOivt+S8mOWFiOWIsHF1aWNrLWNoaW5lc2UtdHJhbnNmZXLlj43ppogKICAtIG5hbWU6IOW4uOingemXrumimCAvIFdpa2kKICAgIHVybDogaHR0cHM6Ly9naXRodWIuY29tL2dlZG9vci9sZWdhZG8vd2lraQogICAgYWJvdXQ6IFJlYWQgd2lraSBpZiB5b3VyIGFyZSBuZXcgaGVyZS4K
+blank_issues_enabled: false
+contact_links:
+  - name: 简繁转化
+    url: https://github.com/liuyueyi/quick-chinese-transfer/issues/new
+    about: 简繁转化问题请优先到quick-chinese-transfer反馈
+  - name: 常见问题 / Wiki
+    url: https://github.com/gedoor/legado/wiki
+    about: Read wiki if your are new here.

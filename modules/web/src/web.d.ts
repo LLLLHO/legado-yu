@@ -1,1 +1,14 @@
-ZXhwb3J0IHR5cGUgd2ViUmVhZENvbmZpZyA9IHsKICB0aGVtZTogbnVtYmVyCiAgZm9udDogbnVtYmVyCiAgZm9udFNpemU6IG51bWJlcgogIHJlYWRXaWR0aDogbnVtYmVyCiAgaW5maW5pdGVMb2FkaW5nOiBib29sZWFuCiAgY3VzdG9tRm9udE5hbWU6IHN0cmluZwogIGp1bXBEdXJhdGlvbjogbnVtYmVyCiAgc3BhY2luZzogewogICAgcGFyYWdyYXBoOiBudW1iZXIKICAgIGxpbmU6IG51bWJlcgogICAgbGV0dGVyOiBudW1iZXIKICB9Cn0K
+export type webReadConfig = {
+  theme: number
+  font: number
+  fontSize: number
+  readWidth: number
+  infiniteLoading: boolean
+  customFontName: string
+  jumpDuration: number
+  spacing: {
+    paragraph: number
+    line: number
+    letter: number
+  }
+}

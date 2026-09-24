@@ -1,1 +1,14 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CgpARW50aXR5KHRhYmxlTmFtZSA9ICJyZWFkUmVjb3JkIiwgcHJpbWFyeUtleXMgPSBbImRldmljZUlkIiwgImJvb2tOYW1lIl0pCmRhdGEgY2xhc3MgUmVhZFJlY29yZCgKICAgIHZhciBkZXZpY2VJZDogU3RyaW5nID0gIiIsCiAgICB2YXIgYm9va05hbWU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFyIHJlYWRUaW1lOiBMb25nID0gMEwsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgbGFzdFJlYWQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQop
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+
+@Entity(tableName = "readRecord", primaryKeys = ["deviceId", "bookName"])
+data class ReadRecord(
+    var deviceId: String = "",
+    var bookName: String = "",
+    @ColumnInfo(defaultValue = "0")
+    var readTime: Long = 0L,
+    @ColumnInfo(defaultValue = "0")
+    var lastRead: Long = System.currentTimeMillis()
+)

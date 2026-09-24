@@ -1,1 +1,46 @@
-IyDpmIXor7vnlYzpnaLluK7liqnmlofmoaMKCiMjIOmYheivu+eVjOmdouS4u+iPnOWNlQoqIOmhtumDqOaTjeS9nAogICog56ug6IqC5ZCN56ewOueCueWHu+WPr+e8lui+keS5pua6kAogICog56ug6IqCdXJsOueCueWHu+WPr+aJk+W8gOa1j+iniOWZqOa1j+iniAogICog6I+c5Y2VOioq5LiN5ZCM57G75Z6L55qE5Lmm57GN5pi+56S655qE6I+c5Y2V5LiN5ZCMKirjgILor6bmg4Xor7fmn6XnnIvoj5zljZXmloflrZcs6ZW/5oyJ6I+c5Y2V5Zu+5qCH5Y+v5pi+56S65paH5a2XCiog5Lit6Ze05bem5L6nLeS6ruW6puiwg+iKggogICog5Lqu5bqm6LCD6IqC55qE6aG256uv5pyJ6Lef6ZqP57O757uf5Lqu5bqm55qE5byA5YWzLOaJk+W8gOWQjuS6ruW6pui3n+maj+ezu+e7nyzlhbPpl63lkI7miY3lj6/ku6XosIPoioLkuq7luqbmnaEKKiDlupXpg6jmk43kvZwKICAqIDTkuKrlnIblvaLmjInpkq7kvp3mrKHkuLog5YWo5paH5pCc57Si4pyn6Ieq5Yqo57+76aG14pyn5pu/5o2i5YeA5YyW4pyn5YiH5o2i5aSc6Ze05qih5byPCiAgKiDkuIrkuIDnq6DinKfkuIvkuIDnq6DkuK3pl7TnmoTov5vluqbmnaHkuLrpobXmlbDov5vluqYs6KaB5b+r6YCf6Lez6L2s56ug6IqC54K55Ye755uu5b2V5oyJ6ZKu6L+b5YWl55uu5b2V5b+r6YCf6Lez6L2sCiAgKiDnm67lvZUtPuebruW9leWSjOS5puetvueVjOmdogogICog5pyX6K+7LT7ljZXlh7vlvIDlp4vmnJfor7ss6ZW/5oyJ6L+b5YWl5pyX6K+76K6+572u55WM6Z2iCiAgKiDnlYzpnaItPuaJgOacieaOkueJiOiuvue9rumDveWcqOmHjOmdogogICog6K6+572uLT7lhbblroPkuIDkupvorr7nva4s5om+5LiN5Yiw55qE6K6+572u5Y676L+Z6YeM55yL55yLLOWPr+a7muWKqAoKIyMg5YWo5paH5pCc57SiCuaQnOe0ouacrOWcsOe8k+WtmOaIluiAheacrOWcsOaWh+S7tu+8jOS4jeiDveaQnOe0ouWcqOe6v+WGheWuuSAgCuS5puexjeWtl+aVsOOAgeWHgOWMluinhOWImeaVsOmHj+OAgeeugOe5gei9rOWMluOAgeaWh+eroOWIhuautemDveS8muW9seWTjeWIsOaQnOe0oumAn+W6pu+8jOivt+mFjOaDheWQr+eUqAoKIyMg5pyX6K+76K6+572u55WM6Z2iCiog5ZCO5Y+wLT7ov5vlhaXlkI7lj7DmnJfor7ss5Y+v5Lul5YGa5LiA5Lqb5YW25a6D5LqLCiog6K6+572uLT7mnJfor7vlvJXmk47orr7nva4s5Y+v5Lul5YiH5o2i5pys5ZywVFRT5ZKM5Zyo57q/5pyX6K+7LOWcqOe6v+acl+ivu+WPr+iHquWumuS5iQoKIyMg5o6S54mI6K6+572u55WM6Z2iCiog55m95aSp5qih5byP5ZKM5aSc6Ze05qih5byP6IOM5pmv5LiN5ZCM5biD5bGA55u45ZCMCiog5YWx55So5biD5bGALT7lkK/nlKjlhbHnlKjluIPlsYDml7bmiYDmnInog4zmma/kvb/nlKjlkIzkuIDluIPlsYAs5YWz6Zet5YWx55So5biD5bGA5YiZ5q+P5Liq6IOM5pmv5Y2V54us5biD5bGACiog6ZW/5oyJ6IOM5pmv5Y+v6L+b5YWl5paH5a2X6aKc6Imy5ZKM6IOM5pmv6K6+572u55WM6Z2iCgojIyDlhbblroPorr7nva7nlYzpnaIKKiDlsY/luZXmlrnlkJEKKiDlsY/luZXotoXml7YKKiDpmpDol4/nirbmgIHmoI8KKiDmianlsZXliLDliJjmtbcKKiDpmpDol4/lr7zoiKrmoI8KKiDmloflrZfkuKTnq6/lr7npvZAKKiDmloflrZflupXpg6jlr7npvZAKKiDpn7Pph4/plK7nv7vpobUKKiDngrnlh7vnv7vpobUKKiDmnJfor7vml7bpn7Pph4/plK7nv7vpobUKKiDoh6rliqjmjaLmupAtPuS5pua6kOiiq+WIoOmZpOaXtuiHquWKqOWIh+aNouWIsOWFtuWug+S5pua6kAoqIOmVv+aMiemAieaLqeaWh+acrAoqIOaYvuekuuS6ruW6puiwg+iKguaOp+S7tgoqIOeCueWHu+WMuuWfn+iuvue9rgoqIOiHquWumuS5iee/u+mhteaMiemUrgo=
+# 阅读界面帮助文档
+
+## 阅读界面主菜单
+* 顶部操作
+  * 章节名称:点击可编辑书源
+  * 章节url:点击可打开浏览器浏览
+  * 菜单:**不同类型的书籍显示的菜单不同**。详情请查看菜单文字,长按菜单图标可显示文字
+* 中间左侧-亮度调节
+  * 亮度调节的顶端有跟随系统亮度的开关,打开后亮度跟随系统,关闭后才可以调节亮度条
+* 底部操作
+  * 4个圆形按钮依次为 全文搜索✧自动翻页✧替换净化✧切换夜间模式
+  * 上一章✧下一章中间的进度条为页数进度,要快速跳转章节点击目录按钮进入目录快速跳转
+  * 目录->目录和书签界面
+  * 朗读->单击开始朗读,长按进入朗读设置界面
+  * 界面->所有排版设置都在里面
+  * 设置->其它一些设置,找不到的设置去这里看看,可滚动
+
+## 全文搜索
+搜索本地缓存或者本地文件，不能搜索在线内容  
+书籍字数、净化规则数量、简繁转化、文章分段都会影响到搜索速度，请酌情启用
+
+## 朗读设置界面
+* 后台->进入后台朗读,可以做一些其它事
+* 设置->朗读引擎设置,可以切换本地TTS和在线朗读,在线朗读可自定义
+
+## 排版设置界面
+* 白天模式和夜间模式背景不同布局相同
+* 共用布局->启用共用布局时所有背景使用同一布局,关闭共用布局则每个背景单独布局
+* 长按背景可进入文字颜色和背景设置界面
+
+## 其它设置界面
+* 屏幕方向
+* 屏幕超时
+* 隐藏状态栏
+* 扩展到刘海
+* 隐藏导航栏
+* 文字两端对齐
+* 文字底部对齐
+* 音量键翻页
+* 点击翻页
+* 朗读时音量键翻页
+* 自动换源->书源被删除时自动切换到其它书源
+* 长按选择文本
+* 显示亮度调节控件
+* 点击区域设置
+* 自定义翻页按键

@@ -1,1 +1,65 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLmNvbHVtbgoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhdGgKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uS2VlcAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5Db250ZW50VGV4dFZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuVGV4dExpbmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuVGV4dExpbmUuQ29tcGFuaW9uLmVtcHR5VGV4dExpbmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UucHJvdmlkZXIuQ2hhcHRlclByb3ZpZGVyCgovKioKICog6K+E6K665oyJ6ZKu5YiXCiAqLwpAS2VlcApkYXRhIGNsYXNzIFJldmlld0NvbHVtbigKICAgIG92ZXJyaWRlIHZhciBzdGFydDogRmxvYXQsCiAgICBvdmVycmlkZSB2YXIgZW5kOiBGbG9hdCwKICAgIHZhbCBjb3VudDogSW50ID0gMAopIDogQmFzZUNvbHVtbiB7CgogICAgb3ZlcnJpZGUgdmFyIHRleHRMaW5lOiBUZXh0TGluZSA9IGVtcHR5VGV4dExpbmUKICAgIG92ZXJyaWRlIGZ1biBkcmF3KHZpZXc6IENvbnRlbnRUZXh0VmlldywgY2FudmFzOiBDYW52YXMpIHsKICAgICAgICB2YWwgdGV4dFBhaW50ID0gaWYgKHRleHRMaW5lLmlzVGl0bGUpIHsKICAgICAgICAgICAgQ2hhcHRlclByb3ZpZGVyLnRpdGxlUGFpbnQKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBDaGFwdGVyUHJvdmlkZXIuY29udGVudFBhaW50CiAgICAgICAgfQogICAgICAgIGRyYXdUb0NhbnZhcyhjYW52YXMsIHRleHRMaW5lLmxpbmVCYXNlLCB0ZXh0UGFpbnQudGV4dFNpemUpCiAgICB9CgogICAgdmFsIGNvdW50VGV4dCBieSBsYXp5IHsKICAgICAgICBpZiAoY291bnQgPiA5OTkpIHsKICAgICAgICAgICAgcmV0dXJuQGxhenkgIjk5OSIKICAgICAgICB9CiAgICAgICAgcmV0dXJuQGxhenkgY291bnQudG9TdHJpbmcoKQogICAgfQoKICAgIHZhbCBwYXRoIGJ5IGxhenkgeyBQYXRoKCkgfQoKICAgIGZ1biBkcmF3VG9DYW52YXMoY2FudmFzOiBDYW52YXMsIGJhc2VMaW5lOiBGbG9hdCwgaGVpZ2h0OiBGbG9hdCkgewogICAgICAgIGlmIChjb3VudCA9PSAwKSByZXR1cm4KICAgICAgICBwYXRoLnJlc2V0KCkKICAgICAgICBwYXRoLm1vdmVUbyhzdGFydCArIDEsIGJhc2VMaW5lIC0gaGVpZ2h0ICogMiAvIDUpCiAgICAgICAgcGF0aC5saW5lVG8oc3RhcnQgKyBoZWlnaHQgLyA2LCBiYXNlTGluZSAtIGhlaWdodCAqIDAuNTVmKQogICAgICAgIHBhdGgubGluZVRvKHN0YXJ0ICsgaGVpZ2h0IC8gNiwgYmFzZUxpbmUgLSBoZWlnaHQgKiAwLjhmKQogICAgICAgIHBhdGgubGluZVRvKGVuZCAtIDEsIGJhc2VMaW5lIC0gaGVpZ2h0ICogMC44ZikKICAgICAgICBwYXRoLmxpbmVUbyhlbmQgLSAxLCBiYXNlTGluZSkKICAgICAgICBwYXRoLmxpbmVUbyhzdGFydCArIGhlaWdodCAvIDYsIGJhc2VMaW5lKQogICAgICAgIHBhdGgubGluZVRvKHN0YXJ0ICsgaGVpZ2h0IC8gNiwgYmFzZUxpbmUgLSBoZWlnaHQgLyA0KQogICAgICAgIHBhdGguY2xvc2UoKQogICAgICAgIHZhbCByZXZpZXdQYWludCA9IENoYXB0ZXJQcm92aWRlci5yZXZpZXdQYWludAogICAgICAgIHJldmlld1BhaW50LnN0eWxlID0gUGFpbnQuU3R5bGUuU1RST0tFCiAgICAgICAgY2FudmFzLmRyYXdQYXRoKHBhdGgsIHJldmlld1BhaW50KQogICAgICAgIHJldmlld1BhaW50LnN0eWxlID0gUGFpbnQuU3R5bGUuRklMTAogICAgICAgIGNhbnZhcy5kcmF3VGV4dCgKICAgICAgICAgICAgY291bnRUZXh0LAogICAgICAgICAgICAoc3RhcnQgKyBoZWlnaHQgLyA5ICsgZW5kKSAvIDIsCiAgICAgICAgICAgIGJhc2VMaW5lIC0gaGVpZ2h0ICogMC4yM2YsCiAgICAgICAgICAgIHJldmlld1BhaW50CiAgICAgICAgKQogICAgfQoKCn0=
+package io.legado.app.ui.book.read.page.entities.column
+
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.graphics.Path
+import androidx.annotation.Keep
+import io.legado.app.ui.book.read.page.ContentTextView
+import io.legado.app.ui.book.read.page.entities.TextLine
+import io.legado.app.ui.book.read.page.entities.TextLine.Companion.emptyTextLine
+import io.legado.app.ui.book.read.page.provider.ChapterProvider
+
+/**
+ * 评论按钮列
+ */
+@Keep
+data class ReviewColumn(
+    override var start: Float,
+    override var end: Float,
+    val count: Int = 0
+) : BaseColumn {
+
+    override var textLine: TextLine = emptyTextLine
+    override fun draw(view: ContentTextView, canvas: Canvas) {
+        val textPaint = if (textLine.isTitle) {
+            ChapterProvider.titlePaint
+        } else {
+            ChapterProvider.contentPaint
+        }
+        drawToCanvas(canvas, textLine.lineBase, textPaint.textSize)
+    }
+
+    val countText by lazy {
+        if (count > 999) {
+            return@lazy "999"
+        }
+        return@lazy count.toString()
+    }
+
+    val path by lazy { Path() }
+
+    fun drawToCanvas(canvas: Canvas, baseLine: Float, height: Float) {
+        if (count == 0) return
+        path.reset()
+        path.moveTo(start + 1, baseLine - height * 2 / 5)
+        path.lineTo(start + height / 6, baseLine - height * 0.55f)
+        path.lineTo(start + height / 6, baseLine - height * 0.8f)
+        path.lineTo(end - 1, baseLine - height * 0.8f)
+        path.lineTo(end - 1, baseLine)
+        path.lineTo(start + height / 6, baseLine)
+        path.lineTo(start + height / 6, baseLine - height / 4)
+        path.close()
+        val reviewPaint = ChapterProvider.reviewPaint
+        reviewPaint.style = Paint.Style.STROKE
+        canvas.drawPath(path, reviewPaint)
+        reviewPaint.style = Paint.Style.FILL
+        canvas.drawText(
+            countText,
+            (start + height / 9 + end) / 2,
+            baseLine - height * 0.23f,
+            reviewPaint
+        )
+    }
+
+
+}

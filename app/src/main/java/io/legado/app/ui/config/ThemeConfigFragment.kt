@@ -1,1 +1,211 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuTWVudQppbXBvcnQgYW5kcm9pZC52aWV3Lk1lbnVJbmZsYXRlcgppbXBvcnQgYW5kcm9pZC52aWV3Lk1lbnVJdGVtCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3Lk1lbnVQcm92aWRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkV2ZW50QnVzCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLkxhdW5jaGVySWNvbkhlbHAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5UaGVtZUNvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuY29tcG9zZS5Db21wb3NlU2V0dGluZ0ZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLlNldHRpbmdBY3Rpb25TcGVjCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLlNldHRpbmdDaG9pY2VPcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ0Nob2ljZVNwZWMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ1BhZ2VTcGVjCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLlNldHRpbmdTZWN0aW9uU3BlYwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuY29tcG9zZS5TZXR0aW5nU3dpdGNoU3BlYwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hcHBseVRpbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucG9zdEV2ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnN0YXJ0QWN0aXZpdHkKCmNsYXNzIFRoZW1lQ29uZmlnRnJhZ21lbnQgOiBDb21wb3NlU2V0dGluZ0ZyYWdtZW50KCksIE1lbnVQcm92aWRlciB7CgogICAgb3ZlcnJpZGUgdmFsIHRpdGxlUmVzOiBJbnQgPSBSLnN0cmluZy50aGVtZV9zZXR0aW5nCgogICAgb3ZlcnJpZGUgZnVuIG9uVmlld0NyZWF0ZWQodmlldzogVmlldywgc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgc3VwZXIub25WaWV3Q3JlYXRlZCh2aWV3LCBzYXZlZEluc3RhbmNlU3RhdGUpCiAgICAgICAgYWN0aXZpdHk/LmFkZE1lbnVQcm92aWRlcih0aGlzLCB2aWV3TGlmZWN5Y2xlT3duZXIpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGJ1aWxkUGFnZVNwZWMoKTogU2V0dGluZ1BhZ2VTcGVjIHsKICAgICAgICByZXR1cm4gU2V0dGluZ1BhZ2VTcGVjKAogICAgICAgICAgICB0aXRsZVJlcyA9IHRpdGxlUmVzLAogICAgICAgICAgICBzZWN0aW9ucyA9IGxpc3RPZigKICAgICAgICAgICAgICAgIFNldHRpbmdTZWN0aW9uU3BlYygKICAgICAgICAgICAgICAgICAgICBpdGVtcyA9IGxpc3RPZigKICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ0Nob2ljZVNwZWMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBQcmVmZXJLZXkubGF1bmNoZXJJY29uLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuY2hhbmdlX2ljb24pLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGdldFN0cmluZyhSLnN0cmluZy5jaGFuZ2VfaWNvbl9zdW1tYXJ5KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9wdGlvbnMgPSBpY29uT3B0aW9ucygpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWRWYWx1ZSA9IHN0cmluZ1NldHRpbmcoUHJlZmVyS2V5LmxhdW5jaGVySWNvbiwgREVGQVVMVF9MQVVOQ0hFUl9JQ09OKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZpc2libGUgPSBCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gMjYsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvblNlbGVjdGVkID0geyB1cGRhdGVTdHJpbmdTZXR0aW5nKFByZWZlcktleS5sYXVuY2hlckljb24sIGl0KSB9CiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdTd2l0Y2hTcGVjKAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5Lm1haW5UcmFuc3BhcmVudFN0YXR1c0JhciwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLm1haW5faW1tZXJzaW9uX3N0YXR1c19iYXIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGdldFN0cmluZyhSLnN0cmluZy5tYWluX3N0YXR1c19iYXJfaW1tZXJzaW9uKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNoZWNrZWQgPSBib29sZWFuU2V0dGluZyhQcmVmZXJLZXkubWFpblRyYW5zcGFyZW50U3RhdHVzQmFyLCBmYWxzZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdXBkYXRlQm9vbGVhblNldHRpbmcoUHJlZmVyS2V5Lm1haW5UcmFuc3BhcmVudFN0YXR1c0JhciwgaXQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdTd2l0Y2hTcGVjKAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LmltbWVyc2l2ZU1hbmFnZUJhciwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLm1hbmFnZV9iYXJfaW1tZXJzaW9uKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1bW1hcnkgPSBnZXRTdHJpbmcoUi5zdHJpbmcubWFuYWdlX2Jhcl9pbW1lcnNpb25fc3VtbWFyeSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjaGVja2VkID0gYm9vbGVhblNldHRpbmcoUHJlZmVyS2V5LmltbWVyc2l2ZU1hbmFnZUJhciwgdHJ1ZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdXBkYXRlQm9vbGVhblNldHRpbmcoUHJlZmVyS2V5LmltbWVyc2l2ZU1hbmFnZUJhciwgaXQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdBY3Rpb25TcGVjKAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gS0VZX1RIRU1FX01BTkFHRSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLnRoZW1lX2xpc3QpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGdldFN0cmluZyhSLnN0cmluZy50aGVtZV9saXN0X3N1bW1hcnkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgc3RhcnRBY3Rpdml0eTxUaGVtZU1hbmFnZUFjdGl2aXR5PigpIH0KICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ0FjdGlvblNwZWMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBLRVlfTkFWSUdBVElPTl9CQVJfTUFOQUdFLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcubmF2aWdhdGlvbl9iYXJfbWFuYWdlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1bW1hcnkgPSBnZXRTdHJpbmcoUi5zdHJpbmcubmF2aWdhdGlvbl9iYXJfbWFuYWdlX3N1bW1hcnkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgc3RhcnRBY3Rpdml0eTxOYXZpZ2F0aW9uQmFyTWFuYWdlQWN0aXZpdHk+KCkgfQogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICBTZXR0aW5nQWN0aW9uU3BlYygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IEtFWV9ESVNDT1ZFUllfU1VCU0NSSVBUSU9OX1NFVFRJTkdTLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZGlzY292ZXJ5X3N1YnNjcmlwdGlvbl9zZXR0aW5nc190aXRsZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmRpc2NvdmVyeV9zdWJzY3JpcHRpb25fc2V0dGluZ3Nfc3VtbWFyeSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0YXJ0QWN0aXZpdHk8Q29uZmlnQWN0aXZpdHk+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0RXh0cmEoImNvbmZpZ1RhZyIsIENvbmZpZ1RhZy5ESVNDT1ZFUllfU1VCU0NSSVBUSU9OX0NPTkZJRykKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdBY3Rpb25TcGVjKAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gS0VZX1RPUF9CQVJfTUFOQUdFLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcudG9wX2Jhcl9tYW5hZ2UpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGdldFN0cmluZyhSLnN0cmluZy50b3BfYmFyX21hbmFnZV9zdW1tYXJ5KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IHN0YXJ0QWN0aXZpdHk8VG9wQmFyTWFuYWdlQWN0aXZpdHk+KCkgfQogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICBTZXR0aW5nQWN0aW9uU3BlYygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IEtFWV9CT09LX0lORk9fTUFOQUdFLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuYm9va19pbmZvX21hbmFnZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmJvb2tfaW5mb19tYW5hZ2Vfc3VtbWFyeSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBzdGFydEFjdGl2aXR5PEJvb2tJbmZvTWFuYWdlQWN0aXZpdHk+KCkgfQogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICBTZXR0aW5nQWN0aW9uU3BlYygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IEtFWV9CVUJCTEVfTUFOQUdFLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuYnViYmxlX21hbmFnZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmJ1YmJsZV9tYW5hZ2Vfc3VtbWFyeSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBzdGFydEFjdGl2aXR5PEJ1YmJsZU1hbmFnZUFjdGl2aXR5PigpIH0KICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ0FjdGlvblNwZWMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBLRVlfRVBVQl9MT0FESU5HX1RFTVBMQVRFUywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmVwdWJfbG9hZGluZ190ZW1wbGF0ZXMpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGdldFN0cmluZyhSLnN0cmluZy5lcHViX2xvYWRpbmdfc2VsZWN0ZWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLnNlbGVjdGVkKHJlcXVpcmVDb250ZXh0KCkpLm5hbWUpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VhcmNoS2V5cyA9IGxpc3RPZigiRVBVQiIsICLmraPmlofliqDovb0iLCAi5Yqg6L295qih5p2/IiwgIuWKoOi9veeUu+mdoiIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgc3RhcnRBY3Rpdml0eTxFcHViTG9hZGluZ1RlbXBsYXRlTWFuYWdlQWN0aXZpdHk+KCkgfQogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICBTZXR0aW5nQWN0aW9uU3BlYygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IEtFWV9TSEFSRV9OT1RFX1RFTVBMQVRFX01BTkFHRSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gIuaRmOW9leWIhuS6q+aooeadvyIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gIueuoeeQhuato+aWh+mVv+aMieWIhuS6q+WbvueJh+S9v+eUqOeahCBIVE1MIOaooeadvyIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZWFyY2hLZXlzID0gbGlzdE9mKCLliIbkuqvmqKHmnb8iLCAi5pGY5b2V5qih5p2/IiwgIueslOiusOaooeadvyIsICLmraPmlofliIbkuqsiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IHN0YXJ0QWN0aXZpdHk8U2hhcmVOb3RlVGVtcGxhdGVNYW5hZ2VBY3Rpdml0eT4oKSB9CiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdBY3Rpb25TcGVjKAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gQ29uZmlnVGFnLkNPVkVSX0NPTkZJRywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNvdmVyX2NvbmZpZyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNvdmVyX2NvbmZpZ19zdW1tYXJ5KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RhcnRBY3Rpdml0eTxDb25maWdBY3Rpdml0eT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwdXRFeHRyYSgiY29uZmlnVGFnIiwgQ29uZmlnVGFnLkNPVkVSX0NPTkZJRykKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlTWVudShtZW51OiBNZW51LCBtZW51SW5mbGF0ZXI6IE1lbnVJbmZsYXRlcikgewogICAgICAgIG1lbnVJbmZsYXRlci5pbmZsYXRlKFIubWVudS50aGVtZV9jb25maWcsIG1lbnUpCiAgICAgICAgdXBkYXRlVGhlbWVNb2RlTWVudShtZW51KQogICAgICAgIG1lbnUuYXBwbHlUaW50KHJlcXVpcmVDb250ZXh0KCkpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uTWVudUl0ZW1TZWxlY3RlZChtZW51SXRlbTogTWVudUl0ZW0pOiBCb29sZWFuIHsKICAgICAgICB3aGVuIChtZW51SXRlbS5pdGVtSWQpIHsKICAgICAgICAgICAgUi5pZC5tZW51X3RoZW1lX21vZGUgLT4gewogICAgICAgICAgICAgICAgQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSA9ICFBcHBDb25maWcuaXNOaWdodFRoZW1lCiAgICAgICAgICAgICAgICBtZW51SXRlbS5zZXRJY29uKHRoZW1lTW9kZUljb25SZXMoKSkKICAgICAgICAgICAgICAgIFRoZW1lQ29uZmlnLmFwcGx5RGF5TmlnaHQocmVxdWlyZUNvbnRleHQoKSkKICAgICAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU2V0dGluZ1ByZWZlcmVuY2VDaGFuZ2VkKGtleTogU3RyaW5nKSB7CiAgICAgICAgd2hlbiAoa2V5KSB7CiAgICAgICAgICAgIFByZWZlcktleS5sYXVuY2hlckljb24gLT4gTGF1bmNoZXJJY29uSGVscC5jaGFuZ2VJY29uKAogICAgICAgICAgICAgICAgc3RyaW5nU2V0dGluZyhQcmVmZXJLZXkubGF1bmNoZXJJY29uLCBERUZBVUxUX0xBVU5DSEVSX0lDT04pCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIFByZWZlcktleS5tYWluVHJhbnNwYXJlbnRTdGF0dXNCYXIsCiAgICAgICAgICAgIFByZWZlcktleS50cmFuc3BhcmVudFN0YXR1c0JhciwKICAgICAgICAgICAgUHJlZmVyS2V5LmltbWVyc2l2ZU1hbmFnZUJhciwKICAgICAgICAgICAgUHJlZmVyS2V5LmltbU5hdmlnYXRpb25CYXIgLT4gcmVjcmVhdGVBY3Rpdml0aWVzKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBkYXRlVGhlbWVNb2RlTWVudShtZW51OiBNZW51KSB7CiAgICAgICAgbWVudS5maW5kSXRlbShSLmlkLm1lbnVfdGhlbWVfbW9kZSk/LnNldEljb24odGhlbWVNb2RlSWNvblJlcygpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHRoZW1lTW9kZUljb25SZXMoKTogSW50IHsKICAgICAgICByZXR1cm4gaWYgKEFwcENvbmZpZy5pc05pZ2h0VGhlbWUpIHsKICAgICAgICAgICAgUi5kcmF3YWJsZS5pY19kYXl0aW1lCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgUi5kcmF3YWJsZS5pY19icmlnaHRuZXNzCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGljb25PcHRpb25zKCk6IExpc3Q8U2V0dGluZ0Nob2ljZU9wdGlvbj4gewogICAgICAgIHZhbCBlbnRyaWVzID0gcmVzb3VyY2VzLmdldFN0cmluZ0FycmF5KFIuYXJyYXkuaWNvbl9uYW1lcykKICAgICAgICB2YWwgdmFsdWVzID0gcmVzb3VyY2VzLmdldFN0cmluZ0FycmF5KFIuYXJyYXkuaWNvbnMpCiAgICAgICAgcmV0dXJuIHZhbHVlcy5tYXBJbmRleGVkIHsgaW5kZXgsIHZhbHVlIC0+CiAgICAgICAgICAgIFNldHRpbmdDaG9pY2VPcHRpb24oCiAgICAgICAgICAgICAgICB2YWx1ZSA9IHZhbHVlLAogICAgICAgICAgICAgICAgbGFiZWwgPSBlbnRyaWVzLmdldE9yRWxzZShpbmRleCkgeyB2YWx1ZSB9LAogICAgICAgICAgICAgICAgaWNvbk5hbWUgPSB2YWx1ZQogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlY3JlYXRlQWN0aXZpdGllcygpIHsKICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuUkVDUkVBVEUsICIiKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIERFRkFVTFRfTEFVTkNIRVJfSUNPTiA9ICJpY19sYXVuY2hlciIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBLRVlfVEhFTUVfTUFOQUdFID0gInRoZW1lX21hbmFnZSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBLRVlfTkFWSUdBVElPTl9CQVJfTUFOQUdFID0gIm5hdmlnYXRpb25fYmFyX21hbmFnZSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBLRVlfRElTQ09WRVJZX1NVQlNDUklQVElPTl9TRVRUSU5HUyA9ICJkaXNjb3ZlcnlTdWJzY3JpcHRpb25TZXR0aW5ncyIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBLRVlfVE9QX0JBUl9NQU5BR0UgPSAidG9wX2Jhcl9tYW5hZ2UiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgS0VZX0JPT0tfSU5GT19NQU5BR0UgPSAiYm9va19pbmZvX21hbmFnZSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBLRVlfQlVCQkxFX01BTkFHRSA9ICJidWJibGVfbWFuYWdlIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEtFWV9TSEFSRV9OT1RFX1RFTVBMQVRFX01BTkFHRSA9ICJzaGFyZV9ub3RlX3RlbXBsYXRlX21hbmFnZSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBLRVlfRVBVQl9MT0FESU5HX1RFTVBMQVRFUyA9ICJlcHViX2xvYWRpbmdfdGVtcGxhdGVzIgogICAgfQp9Cg==
+package io.legado.app.ui.config
+
+import android.os.Build
+import android.os.Bundle
+import android.view.Menu
+import android.view.MenuInflater
+import android.view.MenuItem
+import android.view.View
+import androidx.core.view.MenuProvider
+import io.legado.app.R
+import io.legado.app.constant.EventBus
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.LauncherIconHelp
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.EpubLoadingTemplateStore
+import io.legado.app.help.config.ThemeConfig
+import io.legado.app.ui.config.compose.ComposeSettingFragment
+import io.legado.app.ui.config.compose.SettingActionSpec
+import io.legado.app.ui.config.compose.SettingChoiceOption
+import io.legado.app.ui.config.compose.SettingChoiceSpec
+import io.legado.app.ui.config.compose.SettingPageSpec
+import io.legado.app.ui.config.compose.SettingSectionSpec
+import io.legado.app.ui.config.compose.SettingSwitchSpec
+import io.legado.app.utils.applyTint
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.startActivity
+
+class ThemeConfigFragment : ComposeSettingFragment(), MenuProvider {
+
+    override val titleRes: Int = R.string.theme_setting
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        activity?.addMenuProvider(this, viewLifecycleOwner)
+    }
+
+    override fun buildPageSpec(): SettingPageSpec {
+        return SettingPageSpec(
+            titleRes = titleRes,
+            sections = listOf(
+                SettingSectionSpec(
+                    items = listOf(
+                        SettingChoiceSpec(
+                            key = PreferKey.launcherIcon,
+                            title = getString(R.string.change_icon),
+                            summary = getString(R.string.change_icon_summary),
+                            options = iconOptions(),
+                            selectedValue = stringSetting(PreferKey.launcherIcon, DEFAULT_LAUNCHER_ICON),
+                            visible = Build.VERSION.SDK_INT >= 26,
+                            onSelected = { updateStringSetting(PreferKey.launcherIcon, it) }
+                        ),
+                        SettingSwitchSpec(
+                            key = PreferKey.mainTransparentStatusBar,
+                            title = getString(R.string.main_immersion_status_bar),
+                            summary = getString(R.string.main_status_bar_immersion),
+                            checked = booleanSetting(PreferKey.mainTransparentStatusBar, false),
+                            onCheckedChange = {
+                                updateBooleanSetting(PreferKey.mainTransparentStatusBar, it)
+                            }
+                        ),
+                        SettingSwitchSpec(
+                            key = PreferKey.immersiveManageBar,
+                            title = getString(R.string.manage_bar_immersion),
+                            summary = getString(R.string.manage_bar_immersion_summary),
+                            checked = booleanSetting(PreferKey.immersiveManageBar, true),
+                            onCheckedChange = {
+                                updateBooleanSetting(PreferKey.immersiveManageBar, it)
+                            }
+                        ),
+                        SettingActionSpec(
+                            key = KEY_THEME_MANAGE,
+                            title = getString(R.string.theme_list),
+                            summary = getString(R.string.theme_list_summary),
+                            onClick = { startActivity<ThemeManageActivity>() }
+                        ),
+                        SettingActionSpec(
+                            key = KEY_NAVIGATION_BAR_MANAGE,
+                            title = getString(R.string.navigation_bar_manage),
+                            summary = getString(R.string.navigation_bar_manage_summary),
+                            onClick = { startActivity<NavigationBarManageActivity>() }
+                        ),
+                        SettingActionSpec(
+                            key = KEY_DISCOVERY_SUBSCRIPTION_SETTINGS,
+                            title = getString(R.string.discovery_subscription_settings_title),
+                            summary = getString(R.string.discovery_subscription_settings_summary),
+                            onClick = {
+                                startActivity<ConfigActivity> {
+                                    putExtra("configTag", ConfigTag.DISCOVERY_SUBSCRIPTION_CONFIG)
+                                }
+                            }
+                        ),
+                        SettingActionSpec(
+                            key = KEY_TOP_BAR_MANAGE,
+                            title = getString(R.string.top_bar_manage),
+                            summary = getString(R.string.top_bar_manage_summary),
+                            onClick = { startActivity<TopBarManageActivity>() }
+                        ),
+                        SettingActionSpec(
+                            key = KEY_BOOK_INFO_MANAGE,
+                            title = getString(R.string.book_info_manage),
+                            summary = getString(R.string.book_info_manage_summary),
+                            onClick = { startActivity<BookInfoManageActivity>() }
+                        ),
+                        SettingActionSpec(
+                            key = KEY_BUBBLE_MANAGE,
+                            title = getString(R.string.bubble_manage),
+                            summary = getString(R.string.bubble_manage_summary),
+                            onClick = { startActivity<BubbleManageActivity>() }
+                        ),
+                        SettingActionSpec(
+                            key = KEY_EPUB_LOADING_TEMPLATES,
+                            title = getString(R.string.epub_loading_templates),
+                            summary = getString(R.string.epub_loading_selected,
+                                EpubLoadingTemplateStore.selected(requireContext()).name),
+                            searchKeys = listOf("EPUB", "正文加载", "加载模板", "加载画面"),
+                            onClick = { startActivity<EpubLoadingTemplateManageActivity>() }
+                        ),
+                        SettingActionSpec(
+                            key = KEY_SHARE_NOTE_TEMPLATE_MANAGE,
+                            title = "摘录分享模板",
+                            summary = "管理正文长按分享图片使用的 HTML 模板",
+                            searchKeys = listOf("分享模板", "摘录模板", "笔记模板", "正文分享"),
+                            onClick = { startActivity<ShareNoteTemplateManageActivity>() }
+                        ),
+                        SettingActionSpec(
+                            key = ConfigTag.COVER_CONFIG,
+                            title = getString(R.string.cover_config),
+                            summary = getString(R.string.cover_config_summary),
+                            onClick = {
+                                startActivity<ConfigActivity> {
+                                    putExtra("configTag", ConfigTag.COVER_CONFIG)
+                                }
+                            }
+                        )
+                    )
+                )
+            )
+        )
+    }
+
+    override fun onCreateMenu(menu: Menu, menuInflater: MenuInflater) {
+        menuInflater.inflate(R.menu.theme_config, menu)
+        updateThemeModeMenu(menu)
+        menu.applyTint(requireContext())
+    }
+
+    override fun onMenuItemSelected(menuItem: MenuItem): Boolean {
+        when (menuItem.itemId) {
+            R.id.menu_theme_mode -> {
+                AppConfig.isNightTheme = !AppConfig.isNightTheme
+                menuItem.setIcon(themeModeIconRes())
+                ThemeConfig.applyDayNight(requireContext())
+                return true
+            }
+        }
+        return false
+    }
+
+    override fun onSettingPreferenceChanged(key: String) {
+        when (key) {
+            PreferKey.launcherIcon -> LauncherIconHelp.changeIcon(
+                stringSetting(PreferKey.launcherIcon, DEFAULT_LAUNCHER_ICON)
+            )
+
+            PreferKey.mainTransparentStatusBar,
+            PreferKey.transparentStatusBar,
+            PreferKey.immersiveManageBar,
+            PreferKey.immNavigationBar -> recreateActivities()
+        }
+    }
+
+    private fun updateThemeModeMenu(menu: Menu) {
+        menu.findItem(R.id.menu_theme_mode)?.setIcon(themeModeIconRes())
+    }
+
+    private fun themeModeIconRes(): Int {
+        return if (AppConfig.isNightTheme) {
+            R.drawable.ic_daytime
+        } else {
+            R.drawable.ic_brightness
+        }
+    }
+
+    private fun iconOptions(): List<SettingChoiceOption> {
+        val entries = resources.getStringArray(R.array.icon_names)
+        val values = resources.getStringArray(R.array.icons)
+        return values.mapIndexed { index, value ->
+            SettingChoiceOption(
+                value = value,
+                label = entries.getOrElse(index) { value },
+                iconName = value
+            )
+        }
+    }
+
+    private fun recreateActivities() {
+        postEvent(EventBus.RECREATE, "")
+    }
+
+    companion object {
+        private const val DEFAULT_LAUNCHER_ICON = "ic_launcher"
+        private const val KEY_THEME_MANAGE = "theme_manage"
+        private const val KEY_NAVIGATION_BAR_MANAGE = "navigation_bar_manage"
+        private const val KEY_DISCOVERY_SUBSCRIPTION_SETTINGS = "discoverySubscriptionSettings"
+        private const val KEY_TOP_BAR_MANAGE = "top_bar_manage"
+        private const val KEY_BOOK_INFO_MANAGE = "book_info_manage"
+        private const val KEY_BUBBLE_MANAGE = "bubble_manage"
+        private const val KEY_SHARE_NOTE_TEMPLATE_MANAGE = "share_note_template_manage"
+        private const val KEY_EPUB_LOADING_TEMPLATES = "epub_loading_templates"
+    }
+}

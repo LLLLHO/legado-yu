@@ -1,1 +1,20 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgY29tLmpheXdheS5qc29ucGF0aC4qCgp2YWwganNvblBhdGg6IFBhcnNlQ29udGV4dCBieSBsYXp5IHsKICAgIEpzb25QYXRoLnVzaW5nKAogICAgICAgIENvbmZpZ3VyYXRpb24uYnVpbGRlcigpCiAgICAgICAgICAgIC5vcHRpb25zKE9wdGlvbi5TVVBQUkVTU19FWENFUFRJT05TKQogICAgICAgICAgICAuYnVpbGQoKQogICAgKQp9CgpmdW4gUmVhZENvbnRleHQucmVhZFN0cmluZyhwYXRoOiBTdHJpbmcpOiBTdHJpbmc/ID0gdGhpcy5yZWFkKHBhdGgsIFN0cmluZzo6Y2xhc3MuamF2YSkKCmZ1biBSZWFkQ29udGV4dC5yZWFkQm9vbChwYXRoOiBTdHJpbmcpOiBCb29sZWFuPyA9IHRoaXMucmVhZChwYXRoLCBCb29sZWFuOjpjbGFzcy5qYXZhKQoKZnVuIFJlYWRDb250ZXh0LnJlYWRJbnQocGF0aDogU3RyaW5nKTogSW50PyA9IHRoaXMucmVhZChwYXRoLCBJbnQ6OmNsYXNzLmphdmEpCgpmdW4gUmVhZENvbnRleHQucmVhZExvbmcocGF0aDogU3RyaW5nKTogTG9uZz8gPSB0aGlzLnJlYWQocGF0aCwgTG9uZzo6Y2xhc3MuamF2YSkKCg==
+package io.legado.app.utils
+
+import com.jayway.jsonpath.*
+
+val jsonPath: ParseContext by lazy {
+    JsonPath.using(
+        Configuration.builder()
+            .options(Option.SUPPRESS_EXCEPTIONS)
+            .build()
+    )
+}
+
+fun ReadContext.readString(path: String): String? = this.read(path, String::class.java)
+
+fun ReadContext.readBool(path: String): Boolean? = this.read(path, Boolean::class.java)
+
+fun ReadContext.readInt(path: String): Int? = this.read(path, Int::class.java)
+
+fun ReadContext.readLong(path: String): Long? = this.read(path, Long::class.java)
+

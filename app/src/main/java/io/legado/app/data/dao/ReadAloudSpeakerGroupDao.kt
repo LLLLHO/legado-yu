@@ -1,1 +1,59 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5zZXJ0CmltcG9ydCBhbmRyb2lkeC5yb29tLk9uQ29uZmxpY3RTdHJhdGVneQppbXBvcnQgYW5kcm9pZHgucm9vbS5RdWVyeQppbXBvcnQgYW5kcm9pZHgucm9vbS5VcGRhdGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5SZWFkQWxvdWRTcGVha2VyR3JvdXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5SZWFkQWxvdWRTcGVha2VyR3JvdXBJdGVtCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5GbG93CgpARGFvCmludGVyZmFjZSBSZWFkQWxvdWRTcGVha2VyR3JvdXBEYW8gewoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSByZWFkX2Fsb3VkX3NwZWFrZXJfZ3JvdXBzIE9SREVSIEJZIHNvcnRPcmRlciBBU0MsIGlkIEFTQyIpCiAgICBmdW4gZmxvd0dyb3VwcygpOiBGbG93PExpc3Q8UmVhZEFsb3VkU3BlYWtlckdyb3VwPj4KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gcmVhZF9hbG91ZF9zcGVha2VyX2dyb3VwcyBPUkRFUiBCWSBzb3J0T3JkZXIgQVNDLCBpZCBBU0MiKQogICAgZnVuIGdyb3VwcygpOiBMaXN0PFJlYWRBbG91ZFNwZWFrZXJHcm91cD4KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gcmVhZF9hbG91ZF9zcGVha2VyX2dyb3VwcyBXSEVSRSBlbmFibGVkID0gMSBPUkRFUiBCWSBzb3J0T3JkZXIgQVNDLCBpZCBBU0MiKQogICAgZnVuIGVuYWJsZWRHcm91cHMoKTogTGlzdDxSZWFkQWxvdWRTcGVha2VyR3JvdXA+CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHJlYWRfYWxvdWRfc3BlYWtlcl9ncm91cF9pdGVtcyBPUkRFUiBCWSBncm91cElkIEFTQywgc29ydE9yZGVyIEFTQywgaWQgQVNDIikKICAgIGZ1biBmbG93SXRlbXMoKTogRmxvdzxMaXN0PFJlYWRBbG91ZFNwZWFrZXJHcm91cEl0ZW0+PgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSByZWFkX2Fsb3VkX3NwZWFrZXJfZ3JvdXBfaXRlbXMgT1JERVIgQlkgZ3JvdXBJZCBBU0MsIHNvcnRPcmRlciBBU0MsIGlkIEFTQyIpCiAgICBmdW4gaXRlbXMoKTogTGlzdDxSZWFkQWxvdWRTcGVha2VyR3JvdXBJdGVtPgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSByZWFkX2Fsb3VkX3NwZWFrZXJfZ3JvdXBfaXRlbXMgV0hFUkUgZ3JvdXBJZCA9IDpncm91cElkIE9SREVSIEJZIHNvcnRPcmRlciBBU0MsIGlkIEFTQyIpCiAgICBmdW4gaXRlbXNCeUdyb3VwKGdyb3VwSWQ6IExvbmcpOiBMaXN0PFJlYWRBbG91ZFNwZWFrZXJHcm91cEl0ZW0+CgogICAgQFF1ZXJ5KCJTRUxFQ1QgTUFYKHNvcnRPcmRlcikgRlJPTSByZWFkX2Fsb3VkX3NwZWFrZXJfZ3JvdXBzIikKICAgIGZ1biBtYXhHcm91cE9yZGVyKCk6IEludD8KCiAgICBAUXVlcnkoIlNFTEVDVCBNQVgoc29ydE9yZGVyKSBGUk9NIHJlYWRfYWxvdWRfc3BlYWtlcl9ncm91cF9pdGVtcyBXSEVSRSBncm91cElkID0gOmdyb3VwSWQiKQogICAgZnVuIG1heEl0ZW1PcmRlcihncm91cElkOiBMb25nKTogSW50PwoKICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQogICAgZnVuIGluc2VydEdyb3VwKGdyb3VwOiBSZWFkQWxvdWRTcGVha2VyR3JvdXApOiBMb25nCgogICAgQFVwZGF0ZQogICAgZnVuIHVwZGF0ZUdyb3VwKGdyb3VwOiBSZWFkQWxvdWRTcGVha2VyR3JvdXApCgogICAgQFF1ZXJ5KCJERUxFVEUgRlJPTSByZWFkX2Fsb3VkX3NwZWFrZXJfZ3JvdXBzIFdIRVJFIGlkID0gOmdyb3VwSWQiKQogICAgZnVuIGRlbGV0ZUdyb3VwKGdyb3VwSWQ6IExvbmcpCgogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LlJFUExBQ0UpCiAgICBmdW4gaW5zZXJ0SXRlbXMoaXRlbXM6IExpc3Q8UmVhZEFsb3VkU3BlYWtlckdyb3VwSXRlbT4pCgogICAgQFVwZGF0ZQogICAgZnVuIHVwZGF0ZUl0ZW0oaXRlbTogUmVhZEFsb3VkU3BlYWtlckdyb3VwSXRlbSkKCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIHJlYWRfYWxvdWRfc3BlYWtlcl9ncm91cF9pdGVtcyBXSEVSRSBpZCBJTiAoOmlkcykiKQogICAgZnVuIGRlbGV0ZUl0ZW1zKGlkczogTGlzdDxMb25nPikKCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIHJlYWRfYWxvdWRfc3BlYWtlcl9ncm91cF9pdGVtcyBXSEVSRSBncm91cElkID0gOmdyb3VwSWQiKQogICAgZnVuIGRlbGV0ZUl0ZW1zQnlHcm91cChncm91cElkOiBMb25nKQp9Cg==
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import androidx.room.Update
+import io.legado.app.data.entities.ReadAloudSpeakerGroup
+import io.legado.app.data.entities.ReadAloudSpeakerGroupItem
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface ReadAloudSpeakerGroupDao {
+
+    @Query("SELECT * FROM read_aloud_speaker_groups ORDER BY sortOrder ASC, id ASC")
+    fun flowGroups(): Flow<List<ReadAloudSpeakerGroup>>
+
+    @Query("SELECT * FROM read_aloud_speaker_groups ORDER BY sortOrder ASC, id ASC")
+    fun groups(): List<ReadAloudSpeakerGroup>
+
+    @Query("SELECT * FROM read_aloud_speaker_groups WHERE enabled = 1 ORDER BY sortOrder ASC, id ASC")
+    fun enabledGroups(): List<ReadAloudSpeakerGroup>
+
+    @Query("SELECT * FROM read_aloud_speaker_group_items ORDER BY groupId ASC, sortOrder ASC, id ASC")
+    fun flowItems(): Flow<List<ReadAloudSpeakerGroupItem>>
+
+    @Query("SELECT * FROM read_aloud_speaker_group_items ORDER BY groupId ASC, sortOrder ASC, id ASC")
+    fun items(): List<ReadAloudSpeakerGroupItem>
+
+    @Query("SELECT * FROM read_aloud_speaker_group_items WHERE groupId = :groupId ORDER BY sortOrder ASC, id ASC")
+    fun itemsByGroup(groupId: Long): List<ReadAloudSpeakerGroupItem>
+
+    @Query("SELECT MAX(sortOrder) FROM read_aloud_speaker_groups")
+    fun maxGroupOrder(): Int?
+
+    @Query("SELECT MAX(sortOrder) FROM read_aloud_speaker_group_items WHERE groupId = :groupId")
+    fun maxItemOrder(groupId: Long): Int?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insertGroup(group: ReadAloudSpeakerGroup): Long
+
+    @Update
+    fun updateGroup(group: ReadAloudSpeakerGroup)
+
+    @Query("DELETE FROM read_aloud_speaker_groups WHERE id = :groupId")
+    fun deleteGroup(groupId: Long)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insertItems(items: List<ReadAloudSpeakerGroupItem>)
+
+    @Update
+    fun updateItem(item: ReadAloudSpeakerGroupItem)
+
+    @Query("DELETE FROM read_aloud_speaker_group_items WHERE id IN (:ids)")
+    fun deleteItems(ids: List<Long>)
+
+    @Query("DELETE FROM read_aloud_speaker_group_items WHERE groupId = :groupId")
+    fun deleteItemsByGroup(groupId: Long)
+}

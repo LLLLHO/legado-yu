@@ -1,1 +1,12 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLmNvbHVtbgoKLyoqCiAqIOaWh+Wtl+WfuuWIlwogKi8KaW50ZXJmYWNlIFRleHRCYXNlQ29sdW1uIDogQmFzZUNvbHVtbiB7CiAgICBvdmVycmlkZSB2YXIgc3RhcnQ6IEZsb2F0CiAgICBvdmVycmlkZSB2YXIgZW5kOiBGbG9hdAogICAgdmFsIGNoYXJEYXRhOiBTdHJpbmcKICAgIHZhciBzZWxlY3RlZDogQm9vbGVhbgogICAgdmFyIGlzU2VhcmNoUmVzdWx0OiBCb29sZWFuCn0=
+package io.legado.app.ui.book.read.page.entities.column
+
+/**
+ * 文字基列
+ */
+interface TextBaseColumn : BaseColumn {
+    override var start: Float
+    override var end: Float
+    val charData: String
+    var selected: Boolean
+    var isSearchResult: Boolean
+}

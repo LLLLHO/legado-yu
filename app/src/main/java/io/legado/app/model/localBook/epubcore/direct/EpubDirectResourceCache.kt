@@ -1,1 +1,92 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5Db3VudERvd25MYXRjaAoKaW50ZXJuYWwgY2xhc3MgRXB1YkRpcmVjdFJlc291cmNlQ2FjaGUoCiAgICBwcml2YXRlIHZhbCBtYXhFbnRyeUJ5dGVzOiBMb25nID0gOEwgKiAxMDI0TCAqIDEwMjRMLAogICAgcHJpdmF0ZSB2YWwgbWF4VG90YWxCeXRlczogTG9uZyA9IDE4TCAqIDEwMjRMICogMTAyNEwKKSB7CiAgICBwcml2YXRlIHZhbCBlbnRyaWVzID0gTGlua2VkSGFzaE1hcDxTdHJpbmcsIEJ5dGVBcnJheT4oMTIsIDAuNzVmLCB0cnVlKQogICAgcHJpdmF0ZSB2YWwgaW5GbGlnaHQgPSBIYXNoTWFwPFN0cmluZywgUGVuZGluZ0xvYWQ+KCkKICAgIHByaXZhdGUgdmFyIHRvdGFsQnl0ZXMgPSAwTAoKICAgIGZ1biBnZXRPckxvYWQocGF0aDogU3RyaW5nLCBzaXplOiBMb25nPywgbG9hZGVyOiAoKSAtPiBCeXRlQXJyYXkpOiBCeXRlQXJyYXk/IHsKICAgICAgICBpZiAoc2l6ZSA9PSBudWxsIHx8IHNpemUgPCAwTCB8fCBzaXplID4gbWF4RW50cnlCeXRlcykgcmV0dXJuIG51bGwKICAgICAgICB2YWwgcGVuZGluZzogUGVuZGluZ0xvYWQKICAgICAgICB2YWwgb3duc0xvYWQ6IEJvb2xlYW4KICAgICAgICBzeW5jaHJvbml6ZWQodGhpcykgewogICAgICAgICAgICBlbnRyaWVzW3BhdGhdPy5sZXQgeyByZXR1cm4gaXQgfQogICAgICAgICAgICB2YWwgZXhpc3RpbmcgPSBpbkZsaWdodFtwYXRoXQogICAgICAgICAgICBpZiAoZXhpc3RpbmcgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgcGVuZGluZyA9IGV4aXN0aW5nCiAgICAgICAgICAgICAgICBvd25zTG9hZCA9IGZhbHNlCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBwZW5kaW5nID0gUGVuZGluZ0xvYWQoKQogICAgICAgICAgICAgICAgaW5GbGlnaHRbcGF0aF0gPSBwZW5kaW5nCiAgICAgICAgICAgICAgICBvd25zTG9hZCA9IHRydWUKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoIW93bnNMb2FkKSByZXR1cm4gcGVuZGluZy5hd2FpdCgpCgogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICB2YWwgbG9hZGVkID0gbG9hZGVyKCkudGFrZUlmIHsgaXQuc2l6ZS50b0xvbmcoKSA8PSBtYXhFbnRyeUJ5dGVzIH0KICAgICAgICAgICAgdmFsIHJlc3VsdCA9IHN5bmNocm9uaXplZCh0aGlzKSB7CiAgICAgICAgICAgICAgICBlbnRyaWVzW3BhdGhdID86IGxvYWRlZD8uYWxzbyB7IHB1dExvY2tlZChwYXRoLCBpdCkgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHBlbmRpbmcuY29tcGxldGUocmVzdWx0KQogICAgICAgICAgICByZXN1bHQKICAgICAgICB9IGNhdGNoICh0aHJvd2FibGU6IFRocm93YWJsZSkgewogICAgICAgICAgICBwZW5kaW5nLmZhaWwodGhyb3dhYmxlKQogICAgICAgICAgICB0aHJvdyB0aHJvd2FibGUKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBzeW5jaHJvbml6ZWQodGhpcykgewogICAgICAgICAgICAgICAgaWYgKGluRmxpZ2h0W3BhdGhdID09PSBwZW5kaW5nKSBpbkZsaWdodC5yZW1vdmUocGF0aCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gY2xlYXIoKSB7CiAgICAgICAgZW50cmllcy5jbGVhcigpCiAgICAgICAgdG90YWxCeXRlcyA9IDBMCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcHV0TG9ja2VkKHBhdGg6IFN0cmluZywgYnl0ZXM6IEJ5dGVBcnJheSkgewogICAgICAgIHdoaWxlIChlbnRyaWVzLmlzTm90RW1wdHkoKSAmJiB0b3RhbEJ5dGVzICsgYnl0ZXMuc2l6ZSA+IG1heFRvdGFsQnl0ZXMpIHsKICAgICAgICAgICAgdmFsIGVsZGVzdCA9IGVudHJpZXMuZW50cmllcy5maXJzdCgpCiAgICAgICAgICAgIHRvdGFsQnl0ZXMgLT0gZWxkZXN0LnZhbHVlLnNpemUKICAgICAgICAgICAgZW50cmllcy5yZW1vdmUoZWxkZXN0LmtleSkKICAgICAgICB9CiAgICAgICAgZW50cmllc1twYXRoXSA9IGJ5dGVzCiAgICAgICAgdG90YWxCeXRlcyArPSBieXRlcy5zaXplCiAgICB9CgogICAgcHJpdmF0ZSBjbGFzcyBQZW5kaW5nTG9hZCB7CiAgICAgICAgcHJpdmF0ZSB2YWwgbGF0Y2ggPSBDb3VudERvd25MYXRjaCgxKQogICAgICAgIEBWb2xhdGlsZQogICAgICAgIHByaXZhdGUgdmFyIHJlc3VsdDogQnl0ZUFycmF5PyA9IG51bGwKICAgICAgICBAVm9sYXRpbGUKICAgICAgICBwcml2YXRlIHZhciBmYWlsdXJlOiBUaHJvd2FibGU/ID0gbnVsbAoKICAgICAgICBmdW4gY29tcGxldGUodmFsdWU6IEJ5dGVBcnJheT8pIHsKICAgICAgICAgICAgcmVzdWx0ID0gdmFsdWUKICAgICAgICAgICAgbGF0Y2guY291bnREb3duKCkKICAgICAgICB9CgogICAgICAgIGZ1biBmYWlsKHRocm93YWJsZTogVGhyb3dhYmxlKSB7CiAgICAgICAgICAgIGZhaWx1cmUgPSB0aHJvd2FibGUKICAgICAgICAgICAgbGF0Y2guY291bnREb3duKCkKICAgICAgICB9CgogICAgICAgIGZ1biBhd2FpdCgpOiBCeXRlQXJyYXk/IHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIGxhdGNoLmF3YWl0KCkKICAgICAgICAgICAgfSBjYXRjaCAoaW50ZXJydXB0ZWQ6IEludGVycnVwdGVkRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBUaHJlYWQuY3VycmVudFRocmVhZCgpLmludGVycnVwdCgpCiAgICAgICAgICAgICAgICB0aHJvdyBpbnRlcnJ1cHRlZAogICAgICAgICAgICB9CiAgICAgICAgICAgIGZhaWx1cmU/LmxldCB7IHRocm93IGl0IH0KICAgICAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.direct
+
+import java.util.concurrent.CountDownLatch
+
+internal class EpubDirectResourceCache(
+    private val maxEntryBytes: Long = 8L * 1024L * 1024L,
+    private val maxTotalBytes: Long = 18L * 1024L * 1024L
+) {
+    private val entries = LinkedHashMap<String, ByteArray>(12, 0.75f, true)
+    private val inFlight = HashMap<String, PendingLoad>()
+    private var totalBytes = 0L
+
+    fun getOrLoad(path: String, size: Long?, loader: () -> ByteArray): ByteArray? {
+        if (size == null || size < 0L || size > maxEntryBytes) return null
+        val pending: PendingLoad
+        val ownsLoad: Boolean
+        synchronized(this) {
+            entries[path]?.let { return it }
+            val existing = inFlight[path]
+            if (existing != null) {
+                pending = existing
+                ownsLoad = false
+            } else {
+                pending = PendingLoad()
+                inFlight[path] = pending
+                ownsLoad = true
+            }
+        }
+        if (!ownsLoad) return pending.await()
+
+        return try {
+            val loaded = loader().takeIf { it.size.toLong() <= maxEntryBytes }
+            val result = synchronized(this) {
+                entries[path] ?: loaded?.also { putLocked(path, it) }
+            }
+            pending.complete(result)
+            result
+        } catch (throwable: Throwable) {
+            pending.fail(throwable)
+            throw throwable
+        } finally {
+            synchronized(this) {
+                if (inFlight[path] === pending) inFlight.remove(path)
+            }
+        }
+    }
+
+    @Synchronized
+    fun clear() {
+        entries.clear()
+        totalBytes = 0L
+    }
+
+    private fun putLocked(path: String, bytes: ByteArray) {
+        while (entries.isNotEmpty() && totalBytes + bytes.size > maxTotalBytes) {
+            val eldest = entries.entries.first()
+            totalBytes -= eldest.value.size
+            entries.remove(eldest.key)
+        }
+        entries[path] = bytes
+        totalBytes += bytes.size
+    }
+
+    private class PendingLoad {
+        private val latch = CountDownLatch(1)
+        @Volatile
+        private var result: ByteArray? = null
+        @Volatile
+        private var failure: Throwable? = null
+
+        fun complete(value: ByteArray?) {
+            result = value
+            latch.countDown()
+        }
+
+        fun fail(throwable: Throwable) {
+            failure = throwable
+            latch.countDown()
+        }
+
+        fun await(): ByteArray? {
+            try {
+                latch.await()
+            } catch (interrupted: InterruptedException) {
+                Thread.currentThread().interrupt()
+                throw interrupted
+            }
+            failure?.let { throw it }
+            return result
+        }
+    }
+}

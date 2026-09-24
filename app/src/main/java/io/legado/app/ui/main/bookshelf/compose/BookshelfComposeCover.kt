@@ -1,1 +1,126 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4uYm9va3NoZWxmLmNvbXBvc2UKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5mcmFnbWVudC5hcHAuRnJhZ21lbnQKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5MaWZlY3ljbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uQm9va1NoZWxmRGlzcGxheQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tHcm91cAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQ292ZXJDb2xsZWN0aW9uTWFuYWdlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5Db3ZlckNvbGxlY3Rpb25NYW5hZ2VyLmlzUmVhbENvdmVyUGF0aAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5Cb29rQ292ZXJJbWFnZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuaW1hZ2UuQ292ZXJJbWFnZVZpZXcKCkBDb21wb3NhYmxlCmZ1biBCb29rc2hlbGZDb21wb3NlQ292ZXIoCiAgICBpdGVtOiBCb29rc2hlbGZJdGVtVWksCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKICAgIGZyYWdtZW50OiBGcmFnbWVudD8gPSBudWxsLAogICAgbGlmZWN5Y2xlOiBMaWZlY3ljbGU/ID0gbnVsbCwKICAgIGZpbGxCb3VuZHM6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHN0eWxlOiBDb3ZlckltYWdlVmlldy5Db3ZlclN0eWxlID0gQ292ZXJJbWFnZVZpZXcuQ292ZXJTdHlsZS5HUklECikgewogICAgdmFsIGNvdmVyUmVxdWVzdCA9IHJlbWVtYmVyKGl0ZW0uY292ZXJJZGVudGl0eUtleSgpKSB7CiAgICAgICAgaXRlbS50b0NvdmVyUmVxdWVzdCgpCiAgICB9CiAgICBCb29rQ292ZXJJbWFnZSgKICAgICAgICBwYXRoID0gY292ZXJSZXF1ZXN0LnBhdGgsCiAgICAgICAgbmFtZSA9IGNvdmVyUmVxdWVzdC5uYW1lLAogICAgICAgIGF1dGhvciA9IGNvdmVyUmVxdWVzdC5hdXRob3IsCiAgICAgICAgc291cmNlT3JpZ2luID0gY292ZXJSZXF1ZXN0LnNvdXJjZU9yaWdpbiwKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLAogICAgICAgIHN0eWxlID0gc3R5bGUsCiAgICAgICAgZnJhZ21lbnQgPSBmcmFnbWVudCwKICAgICAgICBsaWZlY3ljbGUgPSBsaWZlY3ljbGUsCiAgICAgICAgcHJlZmVyVGh1bWIgPSBjb3ZlclJlcXVlc3QucHJlZmVyVGh1bWIsCiAgICAgICAgZm9yY2VQYXRoID0gY292ZXJSZXF1ZXN0LmZvcmNlUGF0aCwKICAgICAgICBhbGxvd05hbWVPdmVybGF5ID0gY292ZXJSZXF1ZXN0LmFsbG93TmFtZU92ZXJsYXksCiAgICAgICAgZmlsbEJvdW5kcyA9IGZpbGxCb3VuZHMKICAgICkKfQoKcHJpdmF0ZSBkYXRhIGNsYXNzIEJvb2tzaGVsZkNvdmVyUmVxdWVzdCgKICAgIHZhbCBwYXRoOiBTdHJpbmc/LAogICAgdmFsIG5hbWU6IFN0cmluZz8sCiAgICB2YWwgYXV0aG9yOiBTdHJpbmc/LAogICAgdmFsIHNvdXJjZU9yaWdpbjogU3RyaW5nPywKICAgIHZhbCBwcmVmZXJUaHVtYjogQm9vbGVhbiwKICAgIHZhbCBmb3JjZVBhdGg6IEJvb2xlYW4sCiAgICB2YWwgYWxsb3dOYW1lT3ZlcmxheTogQm9vbGVhbj8KKQoKcHJpdmF0ZSBmdW4gQm9va3NoZWxmSXRlbVVpLnRvQ292ZXJSZXF1ZXN0KCk6IEJvb2tzaGVsZkNvdmVyUmVxdWVzdCB7CiAgICByZXR1cm4gd2hlbiAodGhpcykgewogICAgICAgIGlzIEJvb2tzaGVsZkJvb2tJdGVtVWkgLT4gZGlzcGxheS50b0NvdmVyUmVxdWVzdCgpCiAgICAgICAgaXMgQm9va3NoZWxmRm9sZGVySXRlbVVpIC0+IGdyb3VwLnRvQ292ZXJSZXF1ZXN0KCkKICAgIH0KfQoKcHJpdmF0ZSBmdW4gQm9va1NoZWxmRGlzcGxheS50b0NvdmVyUmVxdWVzdCgpOiBCb29rc2hlbGZDb3ZlclJlcXVlc3QgewogICAgdmFsIG9yaWdpbmFsQ292ZXIgPSBnZXREaXNwbGF5Q292ZXIoKQogICAgdmFsIGNvbGxlY3Rpb25Db3ZlciA9IENvdmVyQ29sbGVjdGlvbk1hbmFnZXIuc2VsZWN0ZWRDb2xsZWN0aW9uQ292ZXIoCiAgICAgICAgYm9va0tleSA9IGJvb2tVcmwuaWZCbGFuayB7ICIkb3JpZ2lufCRuYW1lfCRhdXRob3IiIH0sCiAgICAgICAgY292ZXJQYXRoID0gb3JpZ2luYWxDb3ZlcgogICAgKQogICAgdmFsIHVzaW5nQ29sbGVjdGlvbkNvdmVyID0gY29sbGVjdGlvbkNvdmVyICE9IG51bGwKICAgIHZhbCBmb3JjZU9yaWdpbmFsQ292ZXIgPSBjb2xsZWN0aW9uQ292ZXIgPT0gbnVsbCAmJgogICAgICAgIENvdmVyQ29sbGVjdGlvbk1hbmFnZXIuaXNNaXhlZE1vZGUoKSAmJgogICAgICAgIG9yaWdpbmFsQ292ZXIuaXNSZWFsQ292ZXJQYXRoKCkKICAgIHZhbCBmb3JjZVBhdGggPSB1c2luZ0NvbGxlY3Rpb25Db3ZlciB8fCBmb3JjZU9yaWdpbmFsQ292ZXIKICAgIHZhbCBhbGxvd05hbWVPdmVybGF5ID0gdXNpbmdDb2xsZWN0aW9uQ292ZXIgfHwgIW9yaWdpbmFsQ292ZXIuaXNSZWFsQ292ZXJQYXRoKCkKICAgIHJldHVybiBidWlsZENvdmVyUmVxdWVzdCgKICAgICAgICBwYXRoID0gY29sbGVjdGlvbkNvdmVyID86IG9yaWdpbmFsQ292ZXIsCiAgICAgICAgbmFtZSA9IG5hbWUsCiAgICAgICAgYXV0aG9yID0gYXV0aG9yLAogICAgICAgIHNvdXJjZU9yaWdpbiA9IG9yaWdpbiwKICAgICAgICBwcmVmZXJUaHVtYiA9IHRydWUsCiAgICAgICAgZm9yY2VQYXRoID0gZm9yY2VQYXRoLAogICAgICAgIGFsbG93TmFtZU92ZXJsYXkgPSBhbGxvd05hbWVPdmVybGF5CiAgICApCn0KCnByaXZhdGUgZnVuIEJvb2tHcm91cC50b0NvdmVyUmVxdWVzdCgpOiBCb29rc2hlbGZDb3ZlclJlcXVlc3QgewogICAgcmV0dXJuIGJ1aWxkQ292ZXJSZXF1ZXN0KAogICAgICAgIHBhdGggPSBjb3ZlciwKICAgICAgICBuYW1lID0gZ3JvdXBOYW1lLAogICAgICAgIGF1dGhvciA9IG51bGwsCiAgICAgICAgc291cmNlT3JpZ2luID0gbnVsbCwKICAgICAgICBwcmVmZXJUaHVtYiA9IHRydWUsCiAgICAgICAgZm9yY2VQYXRoID0gZmFsc2UsCiAgICAgICAgYWxsb3dOYW1lT3ZlcmxheSA9IHRydWUsCiAgICApCn0KCnByaXZhdGUgZnVuIGJ1aWxkQ292ZXJSZXF1ZXN0KAogICAgcGF0aDogU3RyaW5nPywKICAgIG5hbWU6IFN0cmluZz8sCiAgICBhdXRob3I6IFN0cmluZz8sCiAgICBzb3VyY2VPcmlnaW46IFN0cmluZz8sCiAgICBwcmVmZXJUaHVtYjogQm9vbGVhbiwKICAgIGZvcmNlUGF0aDogQm9vbGVhbiwKICAgIGFsbG93TmFtZU92ZXJsYXk6IEJvb2xlYW4/Cik6IEJvb2tzaGVsZkNvdmVyUmVxdWVzdCB7CiAgICByZXR1cm4gQm9va3NoZWxmQ292ZXJSZXF1ZXN0KAogICAgICAgIHBhdGggPSBwYXRoLAogICAgICAgIG5hbWUgPSBuYW1lLAogICAgICAgIGF1dGhvciA9IGF1dGhvciwKICAgICAgICBzb3VyY2VPcmlnaW4gPSBzb3VyY2VPcmlnaW4sCiAgICAgICAgcHJlZmVyVGh1bWIgPSBwcmVmZXJUaHVtYiwKICAgICAgICBmb3JjZVBhdGggPSBmb3JjZVBhdGgsCiAgICAgICAgYWxsb3dOYW1lT3ZlcmxheSA9IGFsbG93TmFtZU92ZXJsYXkKICAgICkKfQoKcHJpdmF0ZSBmdW4gQm9va3NoZWxmSXRlbVVpLmNvdmVySWRlbnRpdHlLZXkoKTogU3RyaW5nIHsKICAgIHZhbCBjb25maWdLZXkgPSBsaXN0T2YoCiAgICAgICAgQXBwQ29uZmlnLnVzZURlZmF1bHRDb3Zlci50b1N0cmluZygpLAogICAgICAgIEFwcENvbmZpZy5sb2FkQ292ZXJIaWdoUXVhbGl0eS50b1N0cmluZygpLAogICAgICAgIENvdmVyQ29sbGVjdGlvbk1hbmFnZXIuc2VsZWN0aW9uS2V5KCkKICAgICkuam9pblRvU3RyaW5nKCJ8IikKICAgIHJldHVybiB3aGVuICh0aGlzKSB7CiAgICAgICAgaXMgQm9va3NoZWxmQm9va0l0ZW1VaSAtPiAiJGNvbmZpZ0tleXxib29rfCR7ZGlzcGxheS5ib29rVXJsfXwke2Rpc3BsYXkuZ2V0RGlzcGxheUNvdmVyKCl9fCR7ZGlzcGxheS5uYW1lfXwke2Rpc3BsYXkuYXV0aG9yfSIKICAgICAgICBpcyBCb29rc2hlbGZGb2xkZXJJdGVtVWkgLT4gIiRjb25maWdLZXl8Zm9sZGVyfCR7Z3JvdXAuZ3JvdXBJZH18JHtncm91cC5jb3Zlcn18JHtncm91cC5ncm91cE5hbWV9IgogICAgfQp9Cg==
+package io.legado.app.ui.main.bookshelf.compose
+
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
+import androidx.fragment.app.Fragment
+import androidx.lifecycle.Lifecycle
+import io.legado.app.data.dao.BookShelfDisplay
+import io.legado.app.data.entities.BookGroup
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.CoverCollectionManager
+import io.legado.app.help.config.CoverCollectionManager.isRealCoverPath
+import io.legado.app.ui.widget.compose.BookCoverImage
+import io.legado.app.ui.widget.image.CoverImageView
+
+@Composable
+fun BookshelfComposeCover(
+    item: BookshelfItemUi,
+    modifier: Modifier = Modifier,
+    fragment: Fragment? = null,
+    lifecycle: Lifecycle? = null,
+    fillBounds: Boolean = false,
+    style: CoverImageView.CoverStyle = CoverImageView.CoverStyle.GRID
+) {
+    val coverRequest = remember(item.coverIdentityKey()) {
+        item.toCoverRequest()
+    }
+    BookCoverImage(
+        path = coverRequest.path,
+        name = coverRequest.name,
+        author = coverRequest.author,
+        sourceOrigin = coverRequest.sourceOrigin,
+        modifier = modifier,
+        style = style,
+        fragment = fragment,
+        lifecycle = lifecycle,
+        preferThumb = coverRequest.preferThumb,
+        forcePath = coverRequest.forcePath,
+        allowNameOverlay = coverRequest.allowNameOverlay,
+        fillBounds = fillBounds
+    )
+}
+
+private data class BookshelfCoverRequest(
+    val path: String?,
+    val name: String?,
+    val author: String?,
+    val sourceOrigin: String?,
+    val preferThumb: Boolean,
+    val forcePath: Boolean,
+    val allowNameOverlay: Boolean?
+)
+
+private fun BookshelfItemUi.toCoverRequest(): BookshelfCoverRequest {
+    return when (this) {
+        is BookshelfBookItemUi -> display.toCoverRequest()
+        is BookshelfFolderItemUi -> group.toCoverRequest()
+    }
+}
+
+private fun BookShelfDisplay.toCoverRequest(): BookshelfCoverRequest {
+    val originalCover = getDisplayCover()
+    val collectionCover = CoverCollectionManager.selectedCollectionCover(
+        bookKey = bookUrl.ifBlank { "$origin|$name|$author" },
+        coverPath = originalCover
+    )
+    val usingCollectionCover = collectionCover != null
+    val forceOriginalCover = collectionCover == null &&
+        CoverCollectionManager.isMixedMode() &&
+        originalCover.isRealCoverPath()
+    val forcePath = usingCollectionCover || forceOriginalCover
+    val allowNameOverlay = usingCollectionCover || !originalCover.isRealCoverPath()
+    return buildCoverRequest(
+        path = collectionCover ?: originalCover,
+        name = name,
+        author = author,
+        sourceOrigin = origin,
+        preferThumb = true,
+        forcePath = forcePath,
+        allowNameOverlay = allowNameOverlay
+    )
+}
+
+private fun BookGroup.toCoverRequest(): BookshelfCoverRequest {
+    return buildCoverRequest(
+        path = cover,
+        name = groupName,
+        author = null,
+        sourceOrigin = null,
+        preferThumb = true,
+        forcePath = false,
+        allowNameOverlay = true,
+    )
+}
+
+private fun buildCoverRequest(
+    path: String?,
+    name: String?,
+    author: String?,
+    sourceOrigin: String?,
+    preferThumb: Boolean,
+    forcePath: Boolean,
+    allowNameOverlay: Boolean?
+): BookshelfCoverRequest {
+    return BookshelfCoverRequest(
+        path = path,
+        name = name,
+        author = author,
+        sourceOrigin = sourceOrigin,
+        preferThumb = preferThumb,
+        forcePath = forcePath,
+        allowNameOverlay = allowNameOverlay
+    )
+}
+
+private fun BookshelfItemUi.coverIdentityKey(): String {
+    val configKey = listOf(
+        AppConfig.useDefaultCover.toString(),
+        AppConfig.loadCoverHighQuality.toString(),
+        CoverCollectionManager.selectionKey()
+    ).joinToString("|")
+    return when (this) {
+        is BookshelfBookItemUi -> "$configKey|book|${display.bookUrl}|${display.getDisplayCover()}|${display.name}|${display.author}"
+        is BookshelfFolderItemUi -> "$configKey|folder|${group.groupId}|${group.cover}|${group.groupName}"
+    }
+}

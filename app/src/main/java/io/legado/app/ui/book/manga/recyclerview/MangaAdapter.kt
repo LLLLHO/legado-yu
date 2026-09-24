@@ -1,1 +1,280 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EucmVjeWNsZXJ2aWV3CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3JNYXRyaXgKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3JNYXRyaXhDb2xvckZpbHRlcgppbXBvcnQgYW5kcm9pZC51dGlsLlNwYXJzZUFycmF5CmltcG9ydCBhbmRyb2lkLnZpZXcuTGF5b3V0SW5mbGF0ZXIKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVAppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5JbnRSYW5nZQppbXBvcnQgYW5kcm9pZHguY29yZS51dGlsLnNpemUKaW1wb3J0IGFuZHJvaWR4LmNvcmUudmlldy51cGRhdGVMYXlvdXRQYXJhbXMKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuQXN5bmNMaXN0RGlmZmVyCmltcG9ydCBhbmRyb2lkeC5yZWN5Y2xlcnZpZXcud2lkZ2V0LkRpZmZVdGlsCmltcG9ydCBhbmRyb2lkeC5yZWN5Y2xlcnZpZXcud2lkZ2V0LlJlY3ljbGVyVmlldwppbXBvcnQgYW5kcm9pZHgudmlld2JpbmRpbmcuVmlld0JpbmRpbmcKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5HbGlkZQppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLkxpc3RQcmVsb2FkZXIuUHJlbG9hZE1vZGVsUHJvdmlkZXIKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5SZXF1ZXN0QnVpbGRlcgppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLmxvYWQucmVzb3VyY2UuYml0bWFwLkJpdG1hcFRyYW5zZm9ybWF0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5JdGVtVmlld0hvbGRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLmFkYXB0ZXIuUmVjeWNsZXJBZGFwdGVyLkNvbXBhbmlvbi5UWVBFX0ZPT1RFUl9WSUVXCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkl0ZW1Cb29rTWFuZ2FFZGdlQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5JdGVtQm9va01hbmdhUGFnZUJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5nbGlkZS5wcm9ncmVzcy5Qcm9ncmVzc01hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQm9va0NvdmVyCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlJlYWRNYW5nYQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLm1hbmdhLmNvbmZpZy5NYW5nYUNvbG9yRmlsdGVyQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EuZW50aXRpZXMuRXBhcGVyVHJhbnNmb3JtYXRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5tYW5nYS5lbnRpdGllcy5HcmF5c2NhbGVUcmFuc2Zvcm1hdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLm1hbmdhLmVudGl0aWVzLk1hbmdhUGFnZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLm1hbmdhLmVudGl0aWVzLlJlYWRlckxvYWRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZHBUb1B4CgoKY2xhc3MgTWFuZ2FBZGFwdGVyKHByaXZhdGUgdmFsIGNvbnRleHQ6IENvbnRleHQpIDoKICAgIFJlY3ljbGVyVmlldy5BZGFwdGVyPFJlY3ljbGVyVmlldy5WaWV3SG9sZGVyPigpLCBQcmVsb2FkTW9kZWxQcm92aWRlcjxBbnk+IHsKCiAgICBwcml2YXRlIHZhbCBpbmZsYXRlcjogTGF5b3V0SW5mbGF0ZXIgPSBMYXlvdXRJbmZsYXRlci5mcm9tKGNvbnRleHQpCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBtQ29uZmlnOiBNYW5nYUNvbG9yRmlsdGVyQ29uZmlnCiAgICBwcml2YXRlIHZhciBtVHJhbnNmb3JtYXRpb246IEJpdG1hcFRyYW5zZm9ybWF0aW9uPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGN1cnJlbnRNYW5nYUVJbmtUaHJlc2hvbGQgPSAwCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTE9BRElOR19WSUVXID0gMAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIENPTlRFTlRfVklFVyA9IDEKICAgIH0KCiAgICB2YXIgaXNIb3Jpem9udGFsID0gZmFsc2UKCiAgICBwcml2YXRlIHZhbCBtRGlmZkNhbGxiYWNrOiBEaWZmVXRpbC5JdGVtQ2FsbGJhY2s8QW55PiA9IG9iamVjdCA6IERpZmZVdGlsLkl0ZW1DYWxsYmFjazxBbnk+KCkgewogICAgICAgIG92ZXJyaWRlIGZ1biBhcmVJdGVtc1RoZVNhbWUob2xkSXRlbTogQW55LCBuZXdJdGVtOiBBbnkpOiBCb29sZWFuIHsKICAgICAgICAgICAgcmV0dXJuIGlmIChvbGRJdGVtIGlzIFJlYWRlckxvYWRpbmcgJiYgbmV3SXRlbSBpcyBSZWFkZXJMb2FkaW5nKSB7CiAgICAgICAgICAgICAgICBuZXdJdGVtLm1NZXNzYWdlID09IG9sZEl0ZW0ubU1lc3NhZ2UKICAgICAgICAgICAgfSBlbHNlIGlmIChvbGRJdGVtIGlzIE1hbmdhUGFnZSAmJiBuZXdJdGVtIGlzIE1hbmdhUGFnZSkgewogICAgICAgICAgICAgICAgb2xkSXRlbS5tSW1hZ2VVcmwgPT0gbmV3SXRlbS5tSW1hZ2VVcmwKICAgICAgICAgICAgfSBlbHNlIGZhbHNlCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gYXJlQ29udGVudHNUaGVTYW1lKG9sZEl0ZW06IEFueSwgbmV3SXRlbTogQW55KTogQm9vbGVhbiB7CiAgICAgICAgICAgIHJldHVybiBpZiAob2xkSXRlbSBpcyBSZWFkZXJMb2FkaW5nICYmIG5ld0l0ZW0gaXMgUmVhZGVyTG9hZGluZykgewogICAgICAgICAgICAgICAgb2xkSXRlbSA9PSBuZXdJdGVtCiAgICAgICAgICAgIH0gZWxzZSBpZiAob2xkSXRlbSBpcyBNYW5nYVBhZ2UgJiYgbmV3SXRlbSBpcyBNYW5nYVBhZ2UpIHsKICAgICAgICAgICAgICAgIG9sZEl0ZW0gPT0gbmV3SXRlbQogICAgICAgICAgICB9IGVsc2UgZmFsc2UKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2YWwgbURpZmZlciA9IEFzeW5jTGlzdERpZmZlcih0aGlzLCBtRGlmZkNhbGxiYWNrKQoKICAgIGZ1biBnZXRJdGVtKEBJbnRSYW5nZShmcm9tID0gMCkgcG9zaXRpb246IEludCkgPSBtRGlmZmVyLmN1cnJlbnRMaXN0LmdldE9yTnVsbChwb3NpdGlvbikKCiAgICBmdW4gZ2V0SXRlbXMoKSA9IG1EaWZmZXIuY3VycmVudExpc3QKCiAgICBmdW4gaXNFbXB0eSgpID0gbURpZmZlci5jdXJyZW50TGlzdC5pc0VtcHR5KCkKCiAgICBmdW4gaXNOb3RFbXB0eSgpID0gIWlzRW1wdHkoKQoKICAgIC8v5YWo6YOo5pu/5o2i5pWw5o2uCiAgICBmdW4gc3VibWl0TGlzdChjb250ZW50czogTGlzdDxBbnk+LCBydW5uYWJsZTogUnVubmFibGU/ID0gbnVsbCkgewogICAgICAgIG1EaWZmZXIuc3VibWl0TGlzdChjb250ZW50cywgcnVubmFibGUpCiAgICB9CgogICAgaW5uZXIgY2xhc3MgUGFnZVZpZXdIb2xkZXIoYmluZGluZzogSXRlbUJvb2tNYW5nYVBhZ2VCaW5kaW5nKSA6CiAgICAgICAgTWFuZ2FWSDxJdGVtQm9va01hbmdhUGFnZUJpbmRpbmc+KGJpbmRpbmcsIGNvbnRleHQpIHsKCiAgICAgICAgaW5pdCB7CiAgICAgICAgICAgIGluaXRDb21wb25lbnQoCiAgICAgICAgICAgICAgICBiaW5kaW5nLmxvYWRpbmcsCiAgICAgICAgICAgICAgICBiaW5kaW5nLmltYWdlLAogICAgICAgICAgICAgICAgYmluZGluZy5wcm9ncmVzcywKICAgICAgICAgICAgICAgIGJpbmRpbmcucmV0cnksCiAgICAgICAgICAgICAgICBiaW5kaW5nLmZsUHJvZ3Jlc3MKICAgICAgICAgICAgKQogICAgICAgICAgICBiaW5kaW5nLnJldHJ5LnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgICAgICB2YWwgaXRlbSA9IG1EaWZmZXIuY3VycmVudExpc3RbbGF5b3V0UG9zaXRpb25dCiAgICAgICAgICAgICAgICBpZiAoaXRlbSBpcyBNYW5nYVBhZ2UpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgaXNMYXN0SW1hZ2UgPSBpdGVtLmltYWdlQ291bnQgPiAwICYmIGl0ZW0uaW5kZXggPT0gaXRlbS5pbWFnZUNvdW50IC0gMQogICAgICAgICAgICAgICAgICAgIGxvYWRJbWFnZVdpdGhSZXRyeSgKICAgICAgICAgICAgICAgICAgICAgICAgaXRlbS5tSW1hZ2VVcmwsIGlzSG9yaXpvbnRhbCwgaXNMYXN0SW1hZ2UsIG1UcmFuc2Zvcm1hdGlvbgogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgZnVuIG9uQmluZChpdGVtOiBNYW5nYVBhZ2UpIHsKICAgICAgICAgICAgc2V0SW1hZ2VDb2xvckZpbHRlcigpCiAgICAgICAgICAgIHZhbCBpc0xhc3RJbWFnZSA9IGl0ZW0uaW1hZ2VDb3VudCA+IDAgJiYgaXRlbS5pbmRleCA9PSBpdGVtLmltYWdlQ291bnQgLSAxCiAgICAgICAgICAgIGxvYWRJbWFnZVdpdGhSZXRyeShpdGVtLm1JbWFnZVVybCwgaXNIb3Jpem9udGFsLCBpc0xhc3RJbWFnZSwgbVRyYW5zZm9ybWF0aW9uKQogICAgICAgIH0KCiAgICAgICAgZnVuIHNldEltYWdlQ29sb3JGaWx0ZXIoKSB7CiAgICAgICAgICAgIHJlcXVpcmUoCiAgICAgICAgICAgICAgICBtQ29uZmlnLnIgaW4gMC4uMjU1ICYmCiAgICAgICAgICAgICAgICAgICAgICAgIG1Db25maWcuZyBpbiAwLi4yNTUgJiYKICAgICAgICAgICAgICAgICAgICAgICAgbUNvbmZpZy5iIGluIDAuLjI1NSAmJgogICAgICAgICAgICAgICAgICAgICAgICBtQ29uZmlnLmEgaW4gMC4uMjU1CiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgIkFSR0IgdmFsdWVzIG11c3QgYmUgYmV0d2VlbiAwLTI1NSIKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgbWF0cml4ID0gZmxvYXRBcnJheU9mKAogICAgICAgICAgICAgICAgKDI1NSAtIG1Db25maWcucikgLyAyNTVmLCAwZiwgMGYsIDBmLCAwZiwKICAgICAgICAgICAgICAgIDBmLCAoMjU1IC0gbUNvbmZpZy5nKSAvIDI1NWYsIDBmLCAwZiwgMGYsCiAgICAgICAgICAgICAgICAwZiwgMGYsICgyNTUgLSBtQ29uZmlnLmIpIC8gMjU1ZiwgMGYsIDBmLAogICAgICAgICAgICAgICAgMGYsIDBmLCAwZiwgKDI1NSAtIG1Db25maWcuYSkgLyAyNTVmLCAwZgogICAgICAgICAgICApCiAgICAgICAgICAgIGJpbmRpbmcuaW1hZ2UuY29sb3JGaWx0ZXIgPSBDb2xvck1hdHJpeENvbG9yRmlsdGVyKENvbG9yTWF0cml4KG1hdHJpeCkpCiAgICAgICAgfQogICAgfQoKICAgIGlubmVyIGNsYXNzIFBhZ2VNb3JlVmlld0hvbGRlcih2YWwgYmluZGluZzogSXRlbUJvb2tNYW5nYUVkZ2VCaW5kaW5nKSA6CiAgICAgICAgUmVjeWNsZXJWaWV3LlZpZXdIb2xkZXIoYmluZGluZy5yb290KSB7CiAgICAgICAgZnVuIG9uQmluZChpdGVtOiBSZWFkZXJMb2FkaW5nKSB7CiAgICAgICAgICAgIHZhbCBtZXNzYWdlID0gaXRlbS5tTWVzc2FnZQogICAgICAgICAgICBiaW5kaW5nLnRleHQudGV4dCA9IG1lc3NhZ2UKICAgICAgICAgICAgaXRlbVZpZXcudXBkYXRlTGF5b3V0UGFyYW1zIHsKICAgICAgICAgICAgICAgIGhlaWdodCA9IGlmIChpdGVtLmlzVm9sdW1lKSB7CiAgICAgICAgICAgICAgICAgICAgTUFUQ0hfUEFSRU5UCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIDk2LmRwVG9QeCgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZVZpZXdIb2xkZXIocGFyZW50OiBWaWV3R3JvdXAsIHZpZXdUeXBlOiBJbnQpOiBSZWN5Y2xlclZpZXcuVmlld0hvbGRlciB7CiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICB2aWV3VHlwZSA+PSBUWVBFX0ZPT1RFUl9WSUVXIC0+IHsKICAgICAgICAgICAgICAgIEl0ZW1WaWV3SG9sZGVyKGZvb3Rlckl0ZW1zLmdldCh2aWV3VHlwZSkuaW52b2tlKHBhcmVudCkpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHZpZXdUeXBlID09IExPQURJTkdfVklFVyAtPiB7CiAgICAgICAgICAgICAgICBQYWdlTW9yZVZpZXdIb2xkZXIoSXRlbUJvb2tNYW5nYUVkZ2VCaW5kaW5nLmluZmxhdGUoaW5mbGF0ZXIsIHBhcmVudCwgZmFsc2UpKQogICAgICAgICAgICB9CgogICAgICAgICAgICB2aWV3VHlwZSA9PSBDT05URU5UX1ZJRVcgLT4gewogICAgICAgICAgICAgICAgUGFnZVZpZXdIb2xkZXIoSXRlbUJvb2tNYW5nYVBhZ2VCaW5kaW5nLmluZmxhdGUoaW5mbGF0ZXIsIHBhcmVudCwgZmFsc2UpKQogICAgICAgICAgICB9CgogICAgICAgICAgICBlbHNlIC0+IGVycm9yKCJVbmtub3duIHZpZXcgdHlwZSEiKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0SXRlbUNvdW50KCk6IEludCA9IGdldEFjdHVhbEl0ZW1Db3VudCgpICsgZ2V0Rm9vdGVyQ291bnQoKQoKICAgIG92ZXJyaWRlIGZ1biBnZXRJdGVtVmlld1R5cGUocG9zaXRpb246IEludCk6IEludCB7CiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICBpc0Zvb3Rlcihwb3NpdGlvbikgLT4gVFlQRV9GT09URVJfVklFVyArIHBvc2l0aW9uIC0gZ2V0QWN0dWFsSXRlbUNvdW50KCkKICAgICAgICAgICAgZ2V0SXRlbShwb3NpdGlvbikgaXMgTWFuZ2FQYWdlIC0+IENPTlRFTlRfVklFVwogICAgICAgICAgICBnZXRJdGVtKHBvc2l0aW9uKSBpcyBSZWFkZXJMb2FkaW5nIC0+IExPQURJTkdfVklFVwogICAgICAgICAgICBlbHNlIC0+IGVycm9yKCJVbmtub3duIHZpZXcgdHlwZSEiKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZ2V0Rm9vdGVyQ291bnQoKSA9IGZvb3Rlckl0ZW1zLnNpemUKCiAgICBwcml2YXRlIGZ1biBpc0Zvb3Rlcihwb3NpdGlvbjogSW50KSA9IHBvc2l0aW9uID49IGdldEFjdHVhbEl0ZW1Db3VudCgpCgogICAgb3ZlcnJpZGUgZnVuIG9uVmlld1JlY3ljbGVkKHZoOiBSZWN5Y2xlclZpZXcuVmlld0hvbGRlcikgewogICAgICAgIHN1cGVyLm9uVmlld1JlY3ljbGVkKHZoKQogICAgICAgIHdoZW4gKHZoKSB7CiAgICAgICAgICAgIGlzIFBhZ2VWaWV3SG9sZGVyIC0+IHsKICAgICAgICAgICAgICAgIHZoLml0ZW1WaWV3LnVwZGF0ZUxheW91dFBhcmFtczxWaWV3R3JvdXAuTGF5b3V0UGFyYW1zPiB7CiAgICAgICAgICAgICAgICAgICAgaGVpZ2h0ID0gTUFUQ0hfUEFSRU5UCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBHbGlkZS53aXRoKGNvbnRleHQuYXBwbGljYXRpb25Db250ZXh0ID86IGNvbnRleHQpLmNsZWFyKHZoLmJpbmRpbmcuaW1hZ2UpCiAgICAgICAgICAgICAgICBpZiAodmguYmluZGluZy5pbWFnZS50YWcgaXMgU3RyaW5nKSB7CiAgICAgICAgICAgICAgICAgICAgUHJvZ3Jlc3NNYW5hZ2VyLnJlbW92ZUxpc3RlbmVyKHZoLmJpbmRpbmcuaW1hZ2UudGFnIGFzIFN0cmluZykKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25CaW5kVmlld0hvbGRlcih2aDogUmVjeWNsZXJWaWV3LlZpZXdIb2xkZXIsIHBvc2l0aW9uOiBJbnQpIHsKICAgICAgICB3aGVuICh2aCkgewogICAgICAgICAgICBpcyBQYWdlVmlld0hvbGRlciAtPiB2aC5vbkJpbmQoZ2V0SXRlbShwb3NpdGlvbikgYXMgTWFuZ2FQYWdlKQogICAgICAgICAgICBpcyBQYWdlTW9yZVZpZXdIb2xkZXIgLT4gdmgub25CaW5kKGdldEl0ZW0ocG9zaXRpb24pIGFzIFJlYWRlckxvYWRpbmcpCiAgICAgICAgfQogICAgfQoKCiAgICBwcml2YXRlIHZhbCBmb290ZXJJdGVtczogU3BhcnNlQXJyYXk8KHBhcmVudDogVmlld0dyb3VwKSAtPiBWaWV3QmluZGluZz4gYnkgbGF6eSB7IFNwYXJzZUFycmF5KCkgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBhZGRGb290ZXJWaWV3KGZvb3RlcjogKChwYXJlbnQ6IFZpZXdHcm91cCkgLT4gVmlld0JpbmRpbmcpKSB7CiAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIGluZGV4ID0gZ2V0QWN0dWFsSXRlbUNvdW50KCkgKyBmb290ZXJJdGVtcy5zaXplCiAgICAgICAgICAgIGZvb3Rlckl0ZW1zLnB1dChUWVBFX0ZPT1RFUl9WSUVXICsgZm9vdGVySXRlbXMuc2l6ZSwgZm9vdGVyKQogICAgICAgICAgICBub3RpZnlJdGVtSW5zZXJ0ZWQoaW5kZXgpCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog6Zmk5Y67aGVhZGVy5ZKMZm9vdGVyCiAgICAgKi8KICAgIGZ1biBnZXRBY3R1YWxJdGVtQ291bnQoKSA9IGdldEl0ZW1zKCkuc2l6ZQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biByZW1vdmVGb290ZXJWaWV3KGZvb3RlcjogKChwYXJlbnQ6IFZpZXdHcm91cCkgLT4gVmlld0JpbmRpbmcpKSB7CiAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIGluZGV4ID0gZm9vdGVySXRlbXMuaW5kZXhPZlZhbHVlKGZvb3RlcikKICAgICAgICAgICAgaWYgKGluZGV4ID49IDApIHsKICAgICAgICAgICAgICAgIGZvb3Rlckl0ZW1zLnJlbW92ZShpbmRleCkKICAgICAgICAgICAgICAgIG5vdGlmeUl0ZW1SZW1vdmVkKGdldEFjdHVhbEl0ZW1Db3VudCgpICsgaW5kZXggLSAyKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRQcmVsb2FkSXRlbXMocG9zaXRpb246IEludCk6IExpc3Q8QW55PiB7CiAgICAgICAgaWYgKGlzRW1wdHkoKSB8fCBwb3NpdGlvbiA+PSBnZXRJdGVtcygpLnNpemUpIHsKICAgICAgICAgICAgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICAgICAgfQogICAgICAgIHJldHVybiBnZXRJdGVtcygpLnN1Ykxpc3QocG9zaXRpb24sIHBvc2l0aW9uICsgMSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0UHJlbG9hZFJlcXVlc3RCdWlsZGVyKGl0ZW06IEFueSk6IFJlcXVlc3RCdWlsZGVyPCo+PyB7CiAgICAgICAgaWYgKGl0ZW0gaXMgTWFuZ2FQYWdlKSB7CiAgICAgICAgICAgIHJldHVybiBCb29rQ292ZXIucHJlbG9hZE1hbmdhKAogICAgICAgICAgICAgICAgY29udGV4dCwKICAgICAgICAgICAgICAgIGl0ZW0ubUltYWdlVXJsLAogICAgICAgICAgICAgICAgc291cmNlT3JpZ2luID0gUmVhZE1hbmdhLmJvb2s/Lm9yaWdpbiwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKICAgIGZ1biBzZXRNYW5nYUltYWdlQ29sb3JGaWx0ZXIoY29uZmlnOiBNYW5nYUNvbG9yRmlsdGVyQ29uZmlnKSB7CiAgICAgICAgbUNvbmZpZyA9IGNvbmZpZwogICAgICAgIG5vdGlmeUl0ZW1SYW5nZUNoYW5nZWQoMCwgaXRlbUNvdW50KQogICAgfQoKICAgIGZ1biBlbmFibGVNYW5nYUVJbmsoZW5hYmxlOiBCb29sZWFuLCB2YWx1ZTogSW50KSB7CiAgICAgICAgaWYgKGVuYWJsZSkgewogICAgICAgICAgICBjdXJyZW50TWFuZ2FFSW5rVGhyZXNob2xkID0gdmFsdWUKICAgICAgICAgICAgbVRyYW5zZm9ybWF0aW9uID0gRXBhcGVyVHJhbnNmb3JtYXRpb24oY3VycmVudE1hbmdhRUlua1RocmVzaG9sZCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBtVHJhbnNmb3JtYXRpb24gPSBudWxsCiAgICAgICAgfQogICAgICAgIG5vdGlmeUl0ZW1SYW5nZUNoYW5nZWQoMCwgaXRlbUNvdW50KQogICAgfQoKICAgIGZ1biB1cGRhdGVUaHJlc2hvbGQobWFuZ2FFSW5rVGhyZXNob2xkOiBJbnQpIHsKICAgICAgICBpZiAoY3VycmVudE1hbmdhRUlua1RocmVzaG9sZCAhPSBtYW5nYUVJbmtUaHJlc2hvbGQpIHsKICAgICAgICAgICAgY3VycmVudE1hbmdhRUlua1RocmVzaG9sZCA9IG1hbmdhRUlua1RocmVzaG9sZAogICAgICAgICAgICBtVHJhbnNmb3JtYXRpb24gPSBFcGFwZXJUcmFuc2Zvcm1hdGlvbihjdXJyZW50TWFuZ2FFSW5rVGhyZXNob2xkKQogICAgICAgICAgICBub3RpZnlJdGVtUmFuZ2VDaGFuZ2VkKDAsIGl0ZW1Db3VudCkKICAgICAgICB9CiAgICB9CgogICAgLy/lvIDlkK/ngbDoibLlm77niYcKICAgIGZ1biBlbmFibGVHcmF5KGVuYWJsZTogQm9vbGVhbikgewogICAgICAgIG1UcmFuc2Zvcm1hdGlvbiA9IGlmIChlbmFibGUpIHsKICAgICAgICAgICAgR3JheXNjYWxlVHJhbnNmb3JtYXRpb24oKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIG51bGwKICAgICAgICB9CiAgICAgICAgbm90aWZ5SXRlbVJhbmdlQ2hhbmdlZCgwLCBpdGVtQ291bnQpCiAgICB9Cn0K
+package io.legado.app.ui.book.manga.recyclerview
+
+import android.content.Context
+import android.graphics.ColorMatrix
+import android.graphics.ColorMatrixColorFilter
+import android.util.SparseArray
+import android.view.LayoutInflater
+import android.view.ViewGroup
+import android.view.ViewGroup.LayoutParams.MATCH_PARENT
+import androidx.annotation.IntRange
+import androidx.core.util.size
+import androidx.core.view.updateLayoutParams
+import androidx.recyclerview.widget.AsyncListDiffer
+import androidx.recyclerview.widget.DiffUtil
+import androidx.recyclerview.widget.RecyclerView
+import androidx.viewbinding.ViewBinding
+import com.bumptech.glide.Glide
+import com.bumptech.glide.ListPreloader.PreloadModelProvider
+import com.bumptech.glide.RequestBuilder
+import com.bumptech.glide.load.resource.bitmap.BitmapTransformation
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter.Companion.TYPE_FOOTER_VIEW
+import io.legado.app.databinding.ItemBookMangaEdgeBinding
+import io.legado.app.databinding.ItemBookMangaPageBinding
+import io.legado.app.help.glide.progress.ProgressManager
+import io.legado.app.model.BookCover
+import io.legado.app.model.ReadManga
+import io.legado.app.ui.book.manga.config.MangaColorFilterConfig
+import io.legado.app.ui.book.manga.entities.EpaperTransformation
+import io.legado.app.ui.book.manga.entities.GrayscaleTransformation
+import io.legado.app.ui.book.manga.entities.MangaPage
+import io.legado.app.ui.book.manga.entities.ReaderLoading
+import io.legado.app.utils.dpToPx
+
+
+class MangaAdapter(private val context: Context) :
+    RecyclerView.Adapter<RecyclerView.ViewHolder>(), PreloadModelProvider<Any> {
+
+    private val inflater: LayoutInflater = LayoutInflater.from(context)
+    private lateinit var mConfig: MangaColorFilterConfig
+    private var mTransformation: BitmapTransformation? = null
+    private var currentMangaEInkThreshold = 0
+
+    companion object {
+        private const val LOADING_VIEW = 0
+        private const val CONTENT_VIEW = 1
+    }
+
+    var isHorizontal = false
+
+    private val mDiffCallback: DiffUtil.ItemCallback<Any> = object : DiffUtil.ItemCallback<Any>() {
+        override fun areItemsTheSame(oldItem: Any, newItem: Any): Boolean {
+            return if (oldItem is ReaderLoading && newItem is ReaderLoading) {
+                newItem.mMessage == oldItem.mMessage
+            } else if (oldItem is MangaPage && newItem is MangaPage) {
+                oldItem.mImageUrl == newItem.mImageUrl
+            } else false
+        }
+
+        override fun areContentsTheSame(oldItem: Any, newItem: Any): Boolean {
+            return if (oldItem is ReaderLoading && newItem is ReaderLoading) {
+                oldItem == newItem
+            } else if (oldItem is MangaPage && newItem is MangaPage) {
+                oldItem == newItem
+            } else false
+        }
+    }
+
+    private val mDiffer = AsyncListDiffer(this, mDiffCallback)
+
+    fun getItem(@IntRange(from = 0) position: Int) = mDiffer.currentList.getOrNull(position)
+
+    fun getItems() = mDiffer.currentList
+
+    fun isEmpty() = mDiffer.currentList.isEmpty()
+
+    fun isNotEmpty() = !isEmpty()
+
+    //全部替换数据
+    fun submitList(contents: List<Any>, runnable: Runnable? = null) {
+        mDiffer.submitList(contents, runnable)
+    }
+
+    inner class PageViewHolder(binding: ItemBookMangaPageBinding) :
+        MangaVH<ItemBookMangaPageBinding>(binding, context) {
+
+        init {
+            initComponent(
+                binding.loading,
+                binding.image,
+                binding.progress,
+                binding.retry,
+                binding.flProgress
+            )
+            binding.retry.setOnClickListener {
+                val item = mDiffer.currentList[layoutPosition]
+                if (item is MangaPage) {
+                    val isLastImage = item.imageCount > 0 && item.index == item.imageCount - 1
+                    loadImageWithRetry(
+                        item.mImageUrl, isHorizontal, isLastImage, mTransformation
+                    )
+                }
+            }
+        }
+
+        fun onBind(item: MangaPage) {
+            setImageColorFilter()
+            val isLastImage = item.imageCount > 0 && item.index == item.imageCount - 1
+            loadImageWithRetry(item.mImageUrl, isHorizontal, isLastImage, mTransformation)
+        }
+
+        fun setImageColorFilter() {
+            require(
+                mConfig.r in 0..255 &&
+                        mConfig.g in 0..255 &&
+                        mConfig.b in 0..255 &&
+                        mConfig.a in 0..255
+            ) {
+                "ARGB values must be between 0-255"
+            }
+            val matrix = floatArrayOf(
+                (255 - mConfig.r) / 255f, 0f, 0f, 0f, 0f,
+                0f, (255 - mConfig.g) / 255f, 0f, 0f, 0f,
+                0f, 0f, (255 - mConfig.b) / 255f, 0f, 0f,
+                0f, 0f, 0f, (255 - mConfig.a) / 255f, 0f
+            )
+            binding.image.colorFilter = ColorMatrixColorFilter(ColorMatrix(matrix))
+        }
+    }
+
+    inner class PageMoreViewHolder(val binding: ItemBookMangaEdgeBinding) :
+        RecyclerView.ViewHolder(binding.root) {
+        fun onBind(item: ReaderLoading) {
+            val message = item.mMessage
+            binding.text.text = message
+            itemView.updateLayoutParams {
+                height = if (item.isVolume) {
+                    MATCH_PARENT
+                } else {
+                    96.dpToPx()
+                }
+            }
+        }
+    }
+
+
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): RecyclerView.ViewHolder {
+        return when {
+            viewType >= TYPE_FOOTER_VIEW -> {
+                ItemViewHolder(footerItems.get(viewType).invoke(parent))
+            }
+
+            viewType == LOADING_VIEW -> {
+                PageMoreViewHolder(ItemBookMangaEdgeBinding.inflate(inflater, parent, false))
+            }
+
+            viewType == CONTENT_VIEW -> {
+                PageViewHolder(ItemBookMangaPageBinding.inflate(inflater, parent, false))
+            }
+
+            else -> error("Unknown view type!")
+        }
+    }
+
+    override fun getItemCount(): Int = getActualItemCount() + getFooterCount()
+
+    override fun getItemViewType(position: Int): Int {
+        return when {
+            isFooter(position) -> TYPE_FOOTER_VIEW + position - getActualItemCount()
+            getItem(position) is MangaPage -> CONTENT_VIEW
+            getItem(position) is ReaderLoading -> LOADING_VIEW
+            else -> error("Unknown view type!")
+        }
+    }
+
+    fun getFooterCount() = footerItems.size
+
+    private fun isFooter(position: Int) = position >= getActualItemCount()
+
+    override fun onViewRecycled(vh: RecyclerView.ViewHolder) {
+        super.onViewRecycled(vh)
+        when (vh) {
+            is PageViewHolder -> {
+                vh.itemView.updateLayoutParams<ViewGroup.LayoutParams> {
+                    height = MATCH_PARENT
+                }
+                Glide.with(context.applicationContext ?: context).clear(vh.binding.image)
+                if (vh.binding.image.tag is String) {
+                    ProgressManager.removeListener(vh.binding.image.tag as String)
+                }
+            }
+        }
+    }
+
+    override fun onBindViewHolder(vh: RecyclerView.ViewHolder, position: Int) {
+        when (vh) {
+            is PageViewHolder -> vh.onBind(getItem(position) as MangaPage)
+            is PageMoreViewHolder -> vh.onBind(getItem(position) as ReaderLoading)
+        }
+    }
+
+
+    private val footerItems: SparseArray<(parent: ViewGroup) -> ViewBinding> by lazy { SparseArray() }
+
+    @Synchronized
+    fun addFooterView(footer: ((parent: ViewGroup) -> ViewBinding)) {
+        kotlin.runCatching {
+            val index = getActualItemCount() + footerItems.size
+            footerItems.put(TYPE_FOOTER_VIEW + footerItems.size, footer)
+            notifyItemInserted(index)
+        }
+    }
+
+    /**
+     * 除去header和footer
+     */
+    fun getActualItemCount() = getItems().size
+
+    @Synchronized
+    fun removeFooterView(footer: ((parent: ViewGroup) -> ViewBinding)) {
+        kotlin.runCatching {
+            val index = footerItems.indexOfValue(footer)
+            if (index >= 0) {
+                footerItems.remove(index)
+                notifyItemRemoved(getActualItemCount() + index - 2)
+            }
+        }
+    }
+
+    override fun getPreloadItems(position: Int): List<Any> {
+        if (isEmpty() || position >= getItems().size) {
+            return emptyList()
+        }
+        return getItems().subList(position, position + 1)
+    }
+
+    override fun getPreloadRequestBuilder(item: Any): RequestBuilder<*>? {
+        if (item is MangaPage) {
+            return BookCover.preloadManga(
+                context,
+                item.mImageUrl,
+                sourceOrigin = ReadManga.book?.origin,
+            )
+        }
+        return null
+    }
+
+    fun setMangaImageColorFilter(config: MangaColorFilterConfig) {
+        mConfig = config
+        notifyItemRangeChanged(0, itemCount)
+    }
+
+    fun enableMangaEInk(enable: Boolean, value: Int) {
+        if (enable) {
+            currentMangaEInkThreshold = value
+            mTransformation = EpaperTransformation(currentMangaEInkThreshold)
+        } else {
+            mTransformation = null
+        }
+        notifyItemRangeChanged(0, itemCount)
+    }
+
+    fun updateThreshold(mangaEInkThreshold: Int) {
+        if (currentMangaEInkThreshold != mangaEInkThreshold) {
+            currentMangaEInkThreshold = mangaEInkThreshold
+            mTransformation = EpaperTransformation(currentMangaEInkThreshold)
+            notifyItemRangeChanged(0, itemCount)
+        }
+    }
+
+    //开启灰色图片
+    fun enableGray(enable: Boolean) {
+        mTransformation = if (enable) {
+            GrayscaleTransformation()
+        } else {
+            null
+        }
+        notifyItemRangeChanged(0, itemCount)
+    }
+}

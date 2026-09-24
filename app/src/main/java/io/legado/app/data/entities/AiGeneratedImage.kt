@@ -1,1 +1,43 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkVudGl0eQppbXBvcnQgYW5kcm9pZHgucm9vbS5JbmRleAppbXBvcnQgYW5kcm9pZHgucm9vbS5QcmltYXJ5S2V5CgpARW50aXR5KAogICAgdGFibGVOYW1lID0gImFpX2dlbmVyYXRlZF9pbWFnZXMiLAogICAgaW5kaWNlcyA9IFsKICAgICAgICBJbmRleCgiZ3JvdXBJZCIpLAogICAgICAgIEluZGV4KCJmYXZvcml0ZSIpLAogICAgICAgIEluZGV4KCJjcmVhdGVkQXQiKSwKICAgICAgICBJbmRleCgiYm9va0tleSIpLAogICAgICAgIEluZGV4KCJjaGFwdGVyS2V5IiksCiAgICAgICAgSW5kZXgoImNoYXJhY3RlcklkIiksCiAgICAgICAgSW5kZXgoInNvdXJjZVR5cGUiKQogICAgXQopCmRhdGEgY2xhc3MgQWlHZW5lcmF0ZWRJbWFnZSgKICAgIEBQcmltYXJ5S2V5CiAgICB2YWwgaWQ6IFN0cmluZywKICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICB2YWwgcHJvbXB0OiBTdHJpbmcsCiAgICB2YWwgcHJvdmlkZXJJZDogU3RyaW5nLAogICAgdmFsIHByb3ZpZGVyTmFtZTogU3RyaW5nLAogICAgdmFsIG1vZGVsOiBTdHJpbmcsCiAgICB2YWwgbG9jYWxQYXRoOiBTdHJpbmcsCiAgICB2YWwgb3JpZ2luYWxTb3VyY2U6IFN0cmluZyA9ICIiLAogICAgdmFsIGJvb2tLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIGJvb2tOYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBib29rQXV0aG9yOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjaGFwdGVyS2V5OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjaGFwdGVySW5kZXg6IEludCA9IC0xLAogICAgdmFsIGNoYXB0ZXJUaXRsZTogU3RyaW5nID0gIiIsCiAgICB2YWwgY2hhcmFjdGVySWQ6IExvbmcgPSAwTCwKICAgIHZhbCBjaGFyYWN0ZXJOYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzb3VyY2VUeXBlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzb3VyY2VUZXh0OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBmYXZvcml0ZTogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGdyb3VwSWQ6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIGNyZWF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgdmFsIHVwZGF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCikK
+package io.legado.app.data.entities
+
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(
+    tableName = "ai_generated_images",
+    indices = [
+        Index("groupId"),
+        Index("favorite"),
+        Index("createdAt"),
+        Index("bookKey"),
+        Index("chapterKey"),
+        Index("characterId"),
+        Index("sourceType")
+    ]
+)
+data class AiGeneratedImage(
+    @PrimaryKey
+    val id: String,
+    val name: String,
+    val prompt: String,
+    val providerId: String,
+    val providerName: String,
+    val model: String,
+    val localPath: String,
+    val originalSource: String = "",
+    val bookKey: String = "",
+    val bookName: String = "",
+    val bookAuthor: String = "",
+    val chapterKey: String = "",
+    val chapterIndex: Int = -1,
+    val chapterTitle: String = "",
+    val characterId: Long = 0L,
+    val characterName: String = "",
+    val sourceType: String = "",
+    val sourceText: String = "",
+    val favorite: Boolean = false,
+    val groupId: String? = null,
+    val createdAt: Long = System.currentTimeMillis(),
+    val updatedAt: Long = System.currentTimeMillis()
+)

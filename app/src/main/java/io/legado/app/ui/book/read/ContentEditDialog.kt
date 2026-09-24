@@ -1,1 +1,177 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuRGlhbG9nSW50ZXJmYWNlCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWR4LmZyYWdtZW50LmFwcC52aWV3TW9kZWxzCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTXV0YWJsZUxpdmVEYXRhCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUubGlmZWN5Y2xlU2NvcGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkRpYWxvZ0NvbnRlbnRFZGl0QmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5EaWFsb2dFZGl0VGV4dEJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuRXZlbnRCdXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLkJvb2tIZWxwCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5Db250ZW50UHJvY2Vzc29yCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5pc0xvY2FsCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29yb3V0aW5lLkNvcm91dGluZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuZGlhbG9ncy5hbGVydAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUucHJpbWFyeUNvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlJlYWRCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLndlYkJvb2suV2ViQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hcHBseVRpbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucG9zdEV2ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNlbmRUb0NsaXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2V0TGF5b3V0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycy5JTwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CgovKioKICog5YaF5a6557yW6L6RCiAqLwpjbGFzcyBDb250ZW50RWRpdERpYWxvZyA6IEJhc2VEaWFsb2dGcmFnbWVudChSLmxheW91dC5kaWFsb2dfY29udGVudF9lZGl0KSB7CgogICAgdmFsIGJpbmRpbmcgYnkgdmlld0JpbmRpbmcoRGlhbG9nQ29udGVudEVkaXRCaW5kaW5nOjpiaW5kKQogICAgdmFsIHZpZXdNb2RlbCBieSB2aWV3TW9kZWxzPENvbnRlbnRFZGl0Vmlld01vZGVsPigpCgogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnQoKSB7CiAgICAgICAgc3VwZXIub25TdGFydCgpCiAgICAgICAgc2V0TGF5b3V0KDFmLCBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25GcmFnbWVudENyZWF0ZWQodmlldzogVmlldywgc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgYmluZGluZy50b29sQmFyLnNldEJhY2tncm91bmRDb2xvcihwcmltYXJ5Q29sb3IpCiAgICAgICAgYmluZGluZy50b29sQmFyLnRpdGxlID0gUmVhZEJvb2suY3VyVGV4dENoYXB0ZXI/LnRpdGxlCiAgICAgICAgaW5pdE1lbnUoKQogICAgICAgIGJpbmRpbmcudG9vbEJhci5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAgdmFsIGJvb2sgPSBSZWFkQm9vay5ib29rID86IHJldHVybkBsYXVuY2gKICAgICAgICAgICAgICAgIHZhbCBjaGFwdGVyID0gd2l0aENvbnRleHQoSU8pIHsKICAgICAgICAgICAgICAgICAgICBhcHBEYi5ib29rQ2hhcHRlckRhby5nZXRDaGFwdGVyKGJvb2suYm9va1VybCwgUmVhZEJvb2suZHVyQ2hhcHRlckluZGV4KQogICAgICAgICAgICAgICAgfSA/OiByZXR1cm5AbGF1bmNoCiAgICAgICAgICAgICAgICBlZGl0VGl0bGUoY2hhcHRlcikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB2aWV3TW9kZWwubG9hZFN0YXRlTGl2ZURhdGEub2JzZXJ2ZSh2aWV3TGlmZWN5Y2xlT3duZXIpIHsKICAgICAgICAgICAgaWYgKGl0KSB7CiAgICAgICAgICAgICAgICBiaW5kaW5nLnJsTG9hZGluZy52aXNpYmxlKCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGJpbmRpbmcucmxMb2FkaW5nLmdvbmUoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHZpZXdNb2RlbC5pbml0Q29udGVudCB7CiAgICAgICAgICAgIGJpbmRpbmcuY29udGVudFZpZXcuc2V0VGV4dChpdCkKICAgICAgICAgICAgYmluZGluZy5jb250ZW50Vmlldy5wb3N0IHsKICAgICAgICAgICAgICAgIGJpbmRpbmcuY29udGVudFZpZXcuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIHZhbCBsaW5lSW5kZXggPSBsYXlvdXQuZ2V0TGluZUZvck9mZnNldChSZWFkQm9vay5kdXJDaGFwdGVyUG9zKQogICAgICAgICAgICAgICAgICAgIHZhbCBsaW5lSGVpZ2h0ID0gbGF5b3V0LmdldExpbmVUb3AobGluZUluZGV4KQogICAgICAgICAgICAgICAgICAgIHNjcm9sbFRvKDAsIGxpbmVIZWlnaHQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdE1lbnUoKSB7CiAgICAgICAgYmluZGluZy50b29sQmFyLmluZmxhdGVNZW51KFIubWVudS5jb250ZW50X2VkaXQpCiAgICAgICAgYmluZGluZy50b29sQmFyLm1lbnUuYXBwbHlUaW50KHJlcXVpcmVDb250ZXh0KCkpCiAgICAgICAgYmluZGluZy50b29sQmFyLnNldE9uTWVudUl0ZW1DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgd2hlbiAoaXQuaXRlbUlkKSB7CiAgICAgICAgICAgICAgICBSLmlkLm1lbnVfc2F2ZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgc2F2ZSgpCiAgICAgICAgICAgICAgICAgICAgZGlzbWlzcygpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBSLmlkLm1lbnVfcmVzZXQgLT4gdmlld01vZGVsLmluaXRDb250ZW50KHRydWUpIHsgY29udGVudCAtPgogICAgICAgICAgICAgICAgICAgIGJpbmRpbmcuY29udGVudFZpZXcuc2V0VGV4dChjb250ZW50KQogICAgICAgICAgICAgICAgICAgIHJlZnJlc2hDdXJyZW50Q2hhcHRlcigpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBSLmlkLm1lbnVfY29weV9hbGwgLT4gcmVxdWlyZUNvbnRleHQoKQogICAgICAgICAgICAgICAgICAgIC5zZW5kVG9DbGlwKCIke2JpbmRpbmcudG9vbEJhci50aXRsZX1cbiR7YmluZGluZy5jb250ZW50Vmlldy50ZXh0fSIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuQHNldE9uTWVudUl0ZW1DbGlja0xpc3RlbmVyIHRydWUKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZWRpdFRpdGxlKGNoYXB0ZXI6IEJvb2tDaGFwdGVyKSB7CiAgICAgICAgYWxlcnQgewogICAgICAgICAgICBzZXRUaXRsZShSLnN0cmluZy5lZGl0KQogICAgICAgICAgICB2YWwgYWxlcnRCaW5kaW5nID0gRGlhbG9nRWRpdFRleHRCaW5kaW5nLmluZmxhdGUobGF5b3V0SW5mbGF0ZXIpCiAgICAgICAgICAgIGFsZXJ0QmluZGluZy5lZGl0Vmlldy5zZXRUZXh0KGNoYXB0ZXIudGl0bGUpCiAgICAgICAgICAgIHNldEN1c3RvbVZpZXcoYWxlcnRCaW5kaW5nLnJvb3QpCiAgICAgICAgICAgIG9rQnV0dG9uIHsKICAgICAgICAgICAgICAgIGNoYXB0ZXIudGl0bGUgPSBhbGVydEJpbmRpbmcuZWRpdFZpZXcudGV4dC50b1N0cmluZygpCiAgICAgICAgICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAgICAgIHdpdGhDb250ZXh0KElPKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNoYXB0ZXIudXBkYXRlKCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgYmluZGluZy50b29sQmFyLnRpdGxlID0gY2hhcHRlci5nZXREaXNwbGF5VGl0bGUoKQogICAgICAgICAgICAgICAgICAgIHJlZnJlc2hDdXJyZW50Q2hhcHRlcigpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ2FuY2VsKGRpYWxvZzogRGlhbG9nSW50ZXJmYWNlKSB7CiAgICAgICAgc3VwZXIub25DYW5jZWwoZGlhbG9nKQogICAgICAgIHNhdmUoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNhdmUoKSB7CiAgICAgICAgdmFsIGNvbnRlbnQgPSBiaW5kaW5nLmNvbnRlbnRWaWV3LnRleHQ/LnRvU3RyaW5nKCkgPzogcmV0dXJuCiAgICAgICAgQ29yb3V0aW5lLmFzeW5jIHsKICAgICAgICAgICAgdmFsIGJvb2sgPSBSZWFkQm9vay5ib29rID86IHJldHVybkBhc3luYwogICAgICAgICAgICB2YWwgY2hhcHRlciA9IGFwcERiLmJvb2tDaGFwdGVyRGFvCiAgICAgICAgICAgICAgICAuZ2V0Q2hhcHRlcihib29rLmJvb2tVcmwsIFJlYWRCb29rLmR1ckNoYXB0ZXJJbmRleCkKICAgICAgICAgICAgICAgID86IHJldHVybkBhc3luYwogICAgICAgICAgICBCb29rSGVscC5zYXZlVGV4dChib29rLCBjaGFwdGVyLCBjb250ZW50KQogICAgICAgICAgICByZWZyZXNoQ3VycmVudENoYXB0ZXIoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWZyZXNoQ3VycmVudENoYXB0ZXIoKSB7CiAgICAgICAgUmVhZEJvb2suY2xlYXJUZXh0Q2hhcHRlcigpCiAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLlVQX0NPTkZJRywgYXJyYXlMaXN0T2YoNSkpCiAgICB9CgogICAgY2xhc3MgQ29udGVudEVkaXRWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKICAgICAgICB2YWwgbG9hZFN0YXRlTGl2ZURhdGEgPSBNdXRhYmxlTGl2ZURhdGE8Qm9vbGVhbj4oKQogICAgICAgIHZhciBjb250ZW50OiBTdHJpbmc/ID0gbnVsbAoKICAgICAgICBmdW4gaW5pdENvbnRlbnQocmVzZXQ6IEJvb2xlYW4gPSBmYWxzZSwgc3VjY2VzczogKFN0cmluZykgLT4gVW5pdCkgewogICAgICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgICAgIHZhbCBib29rID0gUmVhZEJvb2suYm9vayA/OiByZXR1cm5AZXhlY3V0ZSBudWxsCiAgICAgICAgICAgICAgICB2YWwgY2hhcHRlciA9IGFwcERiLmJvb2tDaGFwdGVyRGFvCiAgICAgICAgICAgICAgICAgICAgLmdldENoYXB0ZXIoYm9vay5ib29rVXJsLCBSZWFkQm9vay5kdXJDaGFwdGVySW5kZXgpCiAgICAgICAgICAgICAgICAgICAgPzogcmV0dXJuQGV4ZWN1dGUgbnVsbAogICAgICAgICAgICAgICAgaWYgKHJlc2V0KSB7CiAgICAgICAgICAgICAgICAgICAgY29udGVudCA9IG51bGwKICAgICAgICAgICAgICAgICAgICBCb29rSGVscC5kZWxDb250ZW50KGJvb2ssIGNoYXB0ZXIpCiAgICAgICAgICAgICAgICAgICAgaWYgKCFib29rLmlzTG9jYWwpIFJlYWRCb29rLmJvb2tTb3VyY2U/LmxldCB7IGJvb2tTb3VyY2UgLT4KICAgICAgICAgICAgICAgICAgICAgICAgV2ViQm9vay5nZXRDb250ZW50QXdhaXQoYm9va1NvdXJjZSwgYm9vaywgY2hhcHRlcikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXR1cm5AZXhlY3V0ZSBjb250ZW50ID86IGxldCB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGNvbnRlbnRQcm9jZXNzb3IgPSBDb250ZW50UHJvY2Vzc29yLmdldChib29rLm5hbWUsIGJvb2sub3JpZ2luKQogICAgICAgICAgICAgICAgICAgIHZhbCBjb250ZW50ID0gQm9va0hlbHAuZ2V0Q29udGVudChib29rLCBjaGFwdGVyKSA/OiByZXR1cm5AbGV0IG51bGwKICAgICAgICAgICAgICAgICAgICBjb250ZW50UHJvY2Vzc29yLmdldENvbnRlbnQoYm9vaywgY2hhcHRlciwgY29udGVudCwgaW5jbHVkZVRpdGxlID0gZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgICAgIC50b1N0cmluZygpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0ub25TdGFydCB7CiAgICAgICAgICAgICAgICBsb2FkU3RhdGVMaXZlRGF0YS5wb3N0VmFsdWUodHJ1ZSkKICAgICAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICAgICAgY29udGVudCA9IGl0CiAgICAgICAgICAgICAgICBzdWNjZXNzLmludm9rZShpdCA/OiAiIikKICAgICAgICAgICAgfS5vbkZpbmFsbHkgewogICAgICAgICAgICAgICAgbG9hZFN0YXRlTGl2ZURhdGEucG9zdFZhbHVlKGZhbHNlKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIH0KCn0K
+package io.legado.app.ui.book.read
+
+import android.app.Application
+import android.content.DialogInterface
+import android.os.Bundle
+import android.view.View
+import android.view.ViewGroup
+import androidx.fragment.app.viewModels
+import androidx.lifecycle.MutableLiveData
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.databinding.DialogContentEditBinding
+import io.legado.app.databinding.DialogEditTextBinding
+import io.legado.app.constant.EventBus
+import io.legado.app.help.book.BookHelp
+import io.legado.app.help.book.ContentProcessor
+import io.legado.app.help.book.isLocal
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.lib.dialogs.alert
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.model.ReadBook
+import io.legado.app.model.webBook.WebBook
+import io.legado.app.utils.applyTint
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.sendToClip
+import io.legado.app.utils.setLayout
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+/**
+ * 内容编辑
+ */
+class ContentEditDialog : BaseDialogFragment(R.layout.dialog_content_edit) {
+
+    val binding by viewBinding(DialogContentEditBinding::bind)
+    val viewModel by viewModels<ContentEditViewModel>()
+
+    override fun onStart() {
+        super.onStart()
+        setLayout(1f, ViewGroup.LayoutParams.MATCH_PARENT)
+    }
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        binding.toolBar.setBackgroundColor(primaryColor)
+        binding.toolBar.title = ReadBook.curTextChapter?.title
+        initMenu()
+        binding.toolBar.setOnClickListener {
+            lifecycleScope.launch {
+                val book = ReadBook.book ?: return@launch
+                val chapter = withContext(IO) {
+                    appDb.bookChapterDao.getChapter(book.bookUrl, ReadBook.durChapterIndex)
+                } ?: return@launch
+                editTitle(chapter)
+            }
+        }
+        viewModel.loadStateLiveData.observe(viewLifecycleOwner) {
+            if (it) {
+                binding.rlLoading.visible()
+            } else {
+                binding.rlLoading.gone()
+            }
+        }
+        viewModel.initContent {
+            binding.contentView.setText(it)
+            binding.contentView.post {
+                binding.contentView.apply {
+                    val lineIndex = layout.getLineForOffset(ReadBook.durChapterPos)
+                    val lineHeight = layout.getLineTop(lineIndex)
+                    scrollTo(0, lineHeight)
+                }
+            }
+        }
+    }
+
+    private fun initMenu() {
+        binding.toolBar.inflateMenu(R.menu.content_edit)
+        binding.toolBar.menu.applyTint(requireContext())
+        binding.toolBar.setOnMenuItemClickListener {
+            when (it.itemId) {
+                R.id.menu_save -> {
+                    save()
+                    dismiss()
+                }
+                R.id.menu_reset -> viewModel.initContent(true) { content ->
+                    binding.contentView.setText(content)
+                    refreshCurrentChapter()
+                }
+                R.id.menu_copy_all -> requireContext()
+                    .sendToClip("${binding.toolBar.title}\n${binding.contentView.text}")
+            }
+            return@setOnMenuItemClickListener true
+        }
+    }
+
+    private fun editTitle(chapter: BookChapter) {
+        alert {
+            setTitle(R.string.edit)
+            val alertBinding = DialogEditTextBinding.inflate(layoutInflater)
+            alertBinding.editView.setText(chapter.title)
+            setCustomView(alertBinding.root)
+            okButton {
+                chapter.title = alertBinding.editView.text.toString()
+                lifecycleScope.launch {
+                    withContext(IO) {
+                        chapter.update()
+                    }
+                    binding.toolBar.title = chapter.getDisplayTitle()
+                    refreshCurrentChapter()
+                }
+            }
+        }
+    }
+
+    override fun onCancel(dialog: DialogInterface) {
+        super.onCancel(dialog)
+        save()
+    }
+
+    private fun save() {
+        val content = binding.contentView.text?.toString() ?: return
+        Coroutine.async {
+            val book = ReadBook.book ?: return@async
+            val chapter = appDb.bookChapterDao
+                .getChapter(book.bookUrl, ReadBook.durChapterIndex)
+                ?: return@async
+            BookHelp.saveText(book, chapter, content)
+            refreshCurrentChapter()
+        }
+    }
+
+    private fun refreshCurrentChapter() {
+        ReadBook.clearTextChapter()
+        postEvent(EventBus.UP_CONFIG, arrayListOf(5))
+    }
+
+    class ContentEditViewModel(application: Application) : BaseViewModel(application) {
+        val loadStateLiveData = MutableLiveData<Boolean>()
+        var content: String? = null
+
+        fun initContent(reset: Boolean = false, success: (String) -> Unit) {
+            execute {
+                val book = ReadBook.book ?: return@execute null
+                val chapter = appDb.bookChapterDao
+                    .getChapter(book.bookUrl, ReadBook.durChapterIndex)
+                    ?: return@execute null
+                if (reset) {
+                    content = null
+                    BookHelp.delContent(book, chapter)
+                    if (!book.isLocal) ReadBook.bookSource?.let { bookSource ->
+                        WebBook.getContentAwait(bookSource, book, chapter)
+                    }
+                }
+                return@execute content ?: let {
+                    val contentProcessor = ContentProcessor.get(book.name, book.origin)
+                    val content = BookHelp.getContent(book, chapter) ?: return@let null
+                    contentProcessor.getContent(book, chapter, content, includeTitle = false)
+                        .toString()
+                }
+            }.onStart {
+                loadStateLiveData.postValue(true)
+            }.onSuccess {
+                content = it
+                success.invoke(it ?: "")
+            }.onFinally {
+                loadStateLiveData.postValue(false)
+            }
+        }
+
+    }
+
+}

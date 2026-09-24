@@ -1,1 +1,38 @@
-cGFyYW0oCiAgICBbc3RyaW5nXSRPdXRwdXREaXIgPSAic2VydmUtODAwMCIKKQoKJEVycm9yQWN0aW9uUHJlZmVyZW5jZSA9ICJTdG9wIgoKJFJvb3REaXIgPSBTcGxpdC1QYXRoIC1QYXJlbnQgJE15SW52b2NhdGlvbi5NeUNvbW1hbmQuUGF0aAokV3JhcHBlckphciA9IEpvaW4tUGF0aCAkUm9vdERpciAiZ3JhZGxlXHdyYXBwZXJcZ3JhZGxlLXdyYXBwZXIuamFyIgokT3V0cHV0UGF0aCA9IEpvaW4tUGF0aCAkUm9vdERpciAkT3V0cHV0RGlyCgppZiAoLW5vdCAoVGVzdC1QYXRoIC1MaXRlcmFsUGF0aCAkV3JhcHBlckphcikpIHsKICAgIHRocm93ICJHcmFkbGUgd3JhcHBlciBqYXIgbm90IGZvdW5kOiAkV3JhcHBlckphciIKfQoKUHVzaC1Mb2NhdGlvbiAkUm9vdERpcgp0cnkgewogICAgJiBqYXZhICItRG9yZy5ncmFkbGUuYXBwbmFtZT1ncmFkbGV3IiAtY2xhc3NwYXRoICRXcmFwcGVySmFyIG9yZy5ncmFkbGUud3JhcHBlci5HcmFkbGVXcmFwcGVyTWFpbiBhc3NlbWJsZURlYnVnCiAgICBpZiAoJExBU1RFWElUQ09ERSAtbmUgMCkgewogICAgICAgIGV4aXQgJExBU1RFWElUQ09ERQogICAgfQoKICAgICRBcGsgPSBHZXQtQ2hpbGRJdGVtIC1QYXRoICJhcHBcYnVpbGRcb3V0cHV0c1xhcGsiIC1SZWN1cnNlIC1GaWx0ZXIgIiouYXBrIiB8CiAgICAgICAgU29ydC1PYmplY3QgTGFzdFdyaXRlVGltZSAtRGVzY2VuZGluZyB8CiAgICAgICAgU2VsZWN0LU9iamVjdCAtRmlyc3QgMQoKICAgIGlmICgtbm90ICRBcGspIHsKICAgICAgICB0aHJvdyAiTm8gQVBLIGZvdW5kIHVuZGVyIGFwcFxidWlsZFxvdXRwdXRzXGFwayIKICAgIH0KCiAgICBOZXctSXRlbSAtSXRlbVR5cGUgRGlyZWN0b3J5IC1Gb3JjZSAtUGF0aCAkT3V0cHV0UGF0aCB8IE91dC1OdWxsCiAgICBDb3B5LUl0ZW0gLUxpdGVyYWxQYXRoICRBcGsuRnVsbE5hbWUgLURlc3RpbmF0aW9uIChKb2luLVBhdGggJE91dHB1dFBhdGggJEFway5OYW1lKSAtRm9yY2UKICAgIENvcHktSXRlbSAtTGl0ZXJhbFBhdGggJEFway5GdWxsTmFtZSAtRGVzdGluYXRpb24gKEpvaW4tUGF0aCAkT3V0cHV0UGF0aCAibGF0ZXN0LmFwayIpIC1Gb3JjZQoKICAgIFdyaXRlLU91dHB1dCAiQVBLOiAkKCRBcGsuRnVsbE5hbWUpIgogICAgV3JpdGUtT3V0cHV0ICJNb3VudGVkOiAkKEpvaW4tUGF0aCAkT3V0cHV0UGF0aCAnbGF0ZXN0LmFwaycpIgp9IGZpbmFsbHkgewogICAgUG9wLUxvY2F0aW9uCn0K
+param(
+    [string]$OutputDir = "serve-8000"
+)
+
+$ErrorActionPreference = "Stop"
+
+$RootDir = Split-Path -Parent $MyInvocation.MyCommand.Path
+$WrapperJar = Join-Path $RootDir "gradle\wrapper\gradle-wrapper.jar"
+$OutputPath = Join-Path $RootDir $OutputDir
+
+if (-not (Test-Path -LiteralPath $WrapperJar)) {
+    throw "Gradle wrapper jar not found: $WrapperJar"
+}
+
+Push-Location $RootDir
+try {
+    & java "-Dorg.gradle.appname=gradlew" -classpath $WrapperJar org.gradle.wrapper.GradleWrapperMain assembleDebug
+    if ($LASTEXITCODE -ne 0) {
+        exit $LASTEXITCODE
+    }
+
+    $Apk = Get-ChildItem -Path "app\build\outputs\apk" -Recurse -Filter "*.apk" |
+        Sort-Object LastWriteTime -Descending |
+        Select-Object -First 1
+
+    if (-not $Apk) {
+        throw "No APK found under app\build\outputs\apk"
+    }
+
+    New-Item -ItemType Directory -Force -Path $OutputPath | Out-Null
+    Copy-Item -LiteralPath $Apk.FullName -Destination (Join-Path $OutputPath $Apk.Name) -Force
+    Copy-Item -LiteralPath $Apk.FullName -Destination (Join-Path $OutputPath "latest.apk") -Force
+
+    Write-Output "APK: $($Apk.FullName)"
+    Write-Output "Mounted: $(Join-Path $OutputPath 'latest.apk')"
+} finally {
+    Pop-Location
+}

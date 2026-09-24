@@ -1,1 +1,38 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuU2VhcmNoS2V5d29yZAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwoKCkBEYW8KaW50ZXJmYWNlIFNlYXJjaEtleXdvcmREYW8gewoKICAgIEBnZXQ6UXVlcnkoIlNFTEVDVCAqIEZST00gc2VhcmNoX2tleXdvcmRzIikKICAgIHZhbCBhbGw6IExpc3Q8U2VhcmNoS2V5d29yZD4KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gc2VhcmNoX2tleXdvcmRzIE9SREVSIEJZIHVzYWdlIERFU0MiKQogICAgZnVuIGZsb3dCeVVzYWdlKCk6IEZsb3c8TGlzdDxTZWFyY2hLZXl3b3JkPj4KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gc2VhcmNoX2tleXdvcmRzIE9SREVSIEJZIGxhc3RVc2VUaW1lIERFU0MiKQogICAgZnVuIGZsb3dCeVRpbWUoKTogRmxvdzxMaXN0PFNlYXJjaEtleXdvcmQ+PgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBzZWFyY2hfa2V5d29yZHMgd2hlcmUgd29yZCBsaWtlICclJ3x8OmtleXx8JyUnIE9SREVSIEJZIHVzYWdlIERFU0MiKQogICAgZnVuIGZsb3dTZWFyY2goa2V5OiBTdHJpbmcpOiBGbG93PExpc3Q8U2VhcmNoS2V5d29yZD4+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIHNlYXJjaF9rZXl3b3JkcyB3aGVyZSB3b3JkID0gOmtleSIpCiAgICBmdW4gZ2V0KGtleTogU3RyaW5nKTogU2VhcmNoS2V5d29yZD8KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biBpbnNlcnQodmFyYXJnIGtleXdvcmRzOiBTZWFyY2hLZXl3b3JkKQoKICAgIEBVcGRhdGUKICAgIGZ1biB1cGRhdGUodmFyYXJnIGtleXdvcmRzOiBTZWFyY2hLZXl3b3JkKQoKICAgIEBEZWxldGUKICAgIGZ1biBkZWxldGUodmFyYXJnIGtleXdvcmRzOiBTZWFyY2hLZXl3b3JkKQoKICAgIEBRdWVyeSgiREVMRVRFIEZST00gc2VhcmNoX2tleXdvcmRzIikKICAgIGZ1biBkZWxldGVBbGwoKQoKfQ==
+package io.legado.app.data.dao
+
+import androidx.room.*
+import io.legado.app.data.entities.SearchKeyword
+import kotlinx.coroutines.flow.Flow
+
+
+@Dao
+interface SearchKeywordDao {
+
+    @get:Query("SELECT * FROM search_keywords")
+    val all: List<SearchKeyword>
+
+    @Query("SELECT * FROM search_keywords ORDER BY usage DESC")
+    fun flowByUsage(): Flow<List<SearchKeyword>>
+
+    @Query("SELECT * FROM search_keywords ORDER BY lastUseTime DESC")
+    fun flowByTime(): Flow<List<SearchKeyword>>
+
+    @Query("SELECT * FROM search_keywords where word like '%'||:key||'%' ORDER BY usage DESC")
+    fun flowSearch(key: String): Flow<List<SearchKeyword>>
+
+    @Query("select * from search_keywords where word = :key")
+    fun get(key: String): SearchKeyword?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg keywords: SearchKeyword)
+
+    @Update
+    fun update(vararg keywords: SearchKeyword)
+
+    @Delete
+    fun delete(vararg keywords: SearchKeyword)
+
+    @Query("DELETE FROM search_keywords")
+    fun deleteAll()
+
+}

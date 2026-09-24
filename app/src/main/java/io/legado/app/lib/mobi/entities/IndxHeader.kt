@@ -1,1 +1,16 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIEluZHhIZWFkZXIoCiAgICB2YWwgbWFnaWM6IFN0cmluZywKICAgIHZhbCBsZW5ndGg6IEludCwKICAgIHZhbCB0eXBlOiBJbnQsCiAgICB2YWwgaWR4dDogSW50LAogICAgdmFsIG51bVJlY29yZHM6IEludCwKICAgIHZhbCBlbmNvZGluZzogSW50LAogICAgdmFsIGxhbmd1YWdlOiBJbnQsCiAgICB2YWwgdG90YWw6IEludCwKICAgIHZhbCBvcmR0OiBJbnQsCiAgICB2YWwgbGlndDogSW50LAogICAgdmFsIG51bUxpZ3Q6IEludCwKICAgIHZhbCBudW1DbmN4OiBJbnQsCikK
+package io.legado.app.lib.mobi.entities
+
+data class IndxHeader(
+    val magic: String,
+    val length: Int,
+    val type: Int,
+    val idxt: Int,
+    val numRecords: Int,
+    val encoding: Int,
+    val language: Int,
+    val total: Int,
+    val ordt: Int,
+    val ligt: Int,
+    val numLigt: Int,
+    val numCncx: Int,
+)

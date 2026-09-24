@@ -1,1 +1,134 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuTWVudQppbXBvcnQgYW5kcm9pZC52aWV3Lk1lbnVJdGVtCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5yZXN1bHQuY29udHJhY3QuQWN0aXZpdHlSZXN1bHRDb250cmFjdHMKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5saWZlY3ljbGVTY29wZQppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5HcmlkTGF5b3V0TWFuYWdlcgppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLkdsaWRlCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5hZGFwdGVyLkl0ZW1WaWV3SG9sZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5SZWN5Y2xlckFkYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuQWN0aXZpdHlDb3ZlckNvbGxlY3Rpb25EZXRhaWxCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkl0ZW1Db3ZlckNvbGxlY3Rpb25JbWFnZUJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQ292ZXJDb2xsZWN0aW9uTWFuYWdlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuZGlhbG9ncy5hbGVydAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuVWlDb3JuZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmFwcGx5VWlCb2R5VHlwZWZhY2VEZWVwCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS50aGVtZUNhcmRDb2xvck9yRGVmYXVsdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudWlUeXBlZmFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlld2JpbmRpbmdkZWxlZ2F0ZS52aWV3QmluZGluZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAoKY2xhc3MgQ292ZXJDb2xsZWN0aW9uRGV0YWlsQWN0aXZpdHkgOiBCYXNlQWN0aXZpdHk8QWN0aXZpdHlDb3ZlckNvbGxlY3Rpb25EZXRhaWxCaW5kaW5nPigpIHsKCiAgICBvdmVycmlkZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhBY3Rpdml0eUNvdmVyQ29sbGVjdGlvbkRldGFpbEJpbmRpbmc6OmluZmxhdGUpCgogICAgcHJpdmF0ZSB2YXIgYWRhcHRlcjogQWRhcHRlcj8gPSBudWxsCiAgICBwcml2YXRlIHZhciBpc05pZ2h0ID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIGNvbGxlY3Rpb25JZDogU3RyaW5nPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGNvbGxlY3Rpb246IENvdmVyQ29sbGVjdGlvbk1hbmFnZXIuQ29sbGVjdGlvbj8gPSBudWxsCiAgICBwcml2YXRlIHZhbCBpbXBvcnRJbWFnZXMgPSByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0KEFjdGl2aXR5UmVzdWx0Q29udHJhY3RzLkdldE11bHRpcGxlQ29udGVudHMoKSkgeyB1cmlzIC0+CiAgICAgICAgaWYgKHVyaXMuaXNOdWxsT3JFbXB0eSgpKSByZXR1cm5AcmVnaXN0ZXJGb3JBY3Rpdml0eVJlc3VsdAogICAgICAgIHZhbCBjdXJyZW50ID0gY29sbGVjdGlvbiA/OiByZXR1cm5AcmVnaXN0ZXJGb3JBY3Rpdml0eVJlc3VsdAogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICBjb2xsZWN0aW9uID0gQ292ZXJDb2xsZWN0aW9uTWFuYWdlci5hZGRJbWFnZXModGhpc0BDb3ZlckNvbGxlY3Rpb25EZXRhaWxBY3Rpdml0eSwgY3VycmVudCwgdXJpcykKICAgICAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICAgICAgdG9hc3RPblVpKGl0LmxvY2FsaXplZE1lc3NhZ2UpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYmluZENvbGxlY3Rpb24oKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25BY3Rpdml0eUNyZWF0ZWQoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgaXNOaWdodCA9IGludGVudC5nZXRCb29sZWFuRXh0cmEoImlzTmlnaHQiLCBmYWxzZSkKICAgICAgICBjb2xsZWN0aW9uSWQgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoImlkIikKICAgICAgICBiaW5kaW5nLnJvb3QuYXBwbHlVaUJvZHlUeXBlZmFjZURlZXAodWlUeXBlZmFjZSgpKQogICAgICAgIGFkYXB0ZXIgPSBBZGFwdGVyKCkKICAgICAgICBhZGFwdGVyPy5zZXRPbkl0ZW1Mb25nQ2xpY2tMaXN0ZW5lciB7IF8sIGl0ZW0gLT4KICAgICAgICAgICAgY29uZmlybURlbGV0ZUltYWdlKGl0ZW0pCiAgICAgICAgICAgIHRydWUKICAgICAgICB9CiAgICAgICAgYmluZGluZy5yZWN5Y2xlclZpZXcubGF5b3V0TWFuYWdlciA9IEdyaWRMYXlvdXRNYW5hZ2VyKHRoaXMsIDMpCiAgICAgICAgYmluZGluZy5yZWN5Y2xlclZpZXcuYWRhcHRlciA9IGFkYXB0ZXIKICAgICAgICBsb2FkQ29sbGVjdGlvbigpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ29tcGF0Q3JlYXRlT3B0aW9uc01lbnUobWVudTogTWVudSk6IEJvb2xlYW4gewogICAgICAgIG1lbnUuYWRkKFIuc3RyaW5nLmNvdmVyX2NvbGxlY3Rpb25faW1wb3J0X2ltYWdlcykuYXBwbHkgewogICAgICAgICAgICBzZXRTaG93QXNBY3Rpb24oTWVudUl0ZW0uU0hPV19BU19BQ1RJT05fQUxXQVlTKQogICAgICAgIH0KICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkNvbXBhdE9wdGlvbnNJdGVtU2VsZWN0ZWQoaXRlbTogTWVudUl0ZW0pOiBCb29sZWFuIHsKICAgICAgICBpbXBvcnRJbWFnZXMubGF1bmNoKCJpbWFnZS8qIikKICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxvYWRDb2xsZWN0aW9uKCkgewogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIGNvbGxlY3Rpb24gPSBDb3ZlckNvbGxlY3Rpb25NYW5hZ2VyLmdldChpc05pZ2h0LCBjb2xsZWN0aW9uSWQpCiAgICAgICAgICAgIGJpbmRDb2xsZWN0aW9uKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYmluZENvbGxlY3Rpb24oKSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBjb2xsZWN0aW9uID86IHJldHVybgogICAgICAgIHRpdGxlID0gY3VycmVudC5uYW1lCiAgICAgICAgYmluZGluZy50aXRsZUJhci50aXRsZSA9IGN1cnJlbnQubmFtZQogICAgICAgIGFkYXB0ZXI/LnNldEl0ZW1zKGN1cnJlbnQuaW1hZ2VzKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvbmZpcm1EZWxldGVJbWFnZShpbWFnZVBhdGg6IFN0cmluZykgewogICAgICAgIGFsZXJ0KGdldFN0cmluZyhSLnN0cmluZy5kZWxldGUpLCBnZXRTdHJpbmcoUi5zdHJpbmcuY292ZXJfY29sbGVjdGlvbl9kZWxldGVfaW1hZ2VfY29uZmlybSkpIHsKICAgICAgICAgICAgeWVzQnV0dG9uIHsKICAgICAgICAgICAgICAgIGRlbGV0ZUltYWdlKGltYWdlUGF0aCkKICAgICAgICAgICAgfQogICAgICAgICAgICBub0J1dHRvbigpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlbGV0ZUltYWdlKGltYWdlUGF0aDogU3RyaW5nKSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBjb2xsZWN0aW9uID86IHJldHVybgogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICBjb2xsZWN0aW9uID0gQ292ZXJDb2xsZWN0aW9uTWFuYWdlci5kZWxldGVJbWFnZShjdXJyZW50LCBpbWFnZVBhdGgpCiAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgIHRvYXN0T25VaShpdC5sb2NhbGl6ZWRNZXNzYWdlKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGJpbmRDb2xsZWN0aW9uKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBpbm5lciBjbGFzcyBBZGFwdGVyIDoKICAgICAgICBSZWN5Y2xlckFkYXB0ZXI8U3RyaW5nLCBJdGVtQ292ZXJDb2xsZWN0aW9uSW1hZ2VCaW5kaW5nPih0aGlzQENvdmVyQ29sbGVjdGlvbkRldGFpbEFjdGl2aXR5KSB7CgogICAgICAgIG92ZXJyaWRlIGZ1biBnZXRWaWV3QmluZGluZyhwYXJlbnQ6IFZpZXdHcm91cCk6IEl0ZW1Db3ZlckNvbGxlY3Rpb25JbWFnZUJpbmRpbmcgewogICAgICAgICAgICByZXR1cm4gSXRlbUNvdmVyQ29sbGVjdGlvbkltYWdlQmluZGluZy5pbmZsYXRlKGluZmxhdGVyLCBwYXJlbnQsIGZhbHNlKS5hcHBseSB7CiAgICAgICAgICAgICAgICByb290LmJhY2tncm91bmQgPSBVaUNvcm5lci5wYW5lbFJvdW5kZWQoCiAgICAgICAgICAgICAgICAgICAgcm9vdC5jb250ZXh0LAogICAgICAgICAgICAgICAgICAgIHJvb3QuY29udGV4dC50aGVtZUNhcmRDb2xvck9yRGVmYXVsdCgpLAogICAgICAgICAgICAgICAgICAgIFVpQ29ybmVyLnBhbmVsUmFkaXVzKHJvb3QuY29udGV4dCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIGNvbnZlcnQoCiAgICAgICAgICAgIGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsCiAgICAgICAgICAgIGJpbmRpbmc6IEl0ZW1Db3ZlckNvbGxlY3Rpb25JbWFnZUJpbmRpbmcsCiAgICAgICAgICAgIGl0ZW06IFN0cmluZywKICAgICAgICAgICAgcGF5bG9hZHM6IE11dGFibGVMaXN0PEFueT4KICAgICAgICApIHsKICAgICAgICAgICAgR2xpZGUud2l0aChiaW5kaW5nLml2SW1hZ2UpLmxvYWQoaXRlbSkuY2VudGVyQ3JvcCgpLmludG8oYmluZGluZy5pdkltYWdlKQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIHJlZ2lzdGVyTGlzdGVuZXIoaG9sZGVyOiBJdGVtVmlld0hvbGRlciwgYmluZGluZzogSXRlbUNvdmVyQ29sbGVjdGlvbkltYWdlQmluZGluZykgewogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.ui.config
+
+import android.os.Bundle
+import android.view.Menu
+import android.view.MenuItem
+import android.view.ViewGroup
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.lifecycle.lifecycleScope
+import androidx.recyclerview.widget.GridLayoutManager
+import com.bumptech.glide.Glide
+import io.legado.app.R
+import io.legado.app.base.BaseActivity
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.databinding.ActivityCoverCollectionDetailBinding
+import io.legado.app.databinding.ItemCoverCollectionImageBinding
+import io.legado.app.help.config.CoverCollectionManager
+import io.legado.app.lib.dialogs.alert
+import io.legado.app.lib.theme.UiCorner
+import io.legado.app.lib.theme.applyUiBodyTypefaceDeep
+import io.legado.app.lib.theme.themeCardColorOrDefault
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.launch
+
+class CoverCollectionDetailActivity : BaseActivity<ActivityCoverCollectionDetailBinding>() {
+
+    override val binding by viewBinding(ActivityCoverCollectionDetailBinding::inflate)
+
+    private var adapter: Adapter? = null
+    private var isNight = false
+    private var collectionId: String? = null
+    private var collection: CoverCollectionManager.Collection? = null
+    private val importImages = registerForActivityResult(ActivityResultContracts.GetMultipleContents()) { uris ->
+        if (uris.isNullOrEmpty()) return@registerForActivityResult
+        val current = collection ?: return@registerForActivityResult
+        lifecycleScope.launch {
+            kotlin.runCatching {
+                collection = CoverCollectionManager.addImages(this@CoverCollectionDetailActivity, current, uris)
+            }.onFailure {
+                toastOnUi(it.localizedMessage)
+            }
+            bindCollection()
+        }
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        isNight = intent.getBooleanExtra("isNight", false)
+        collectionId = intent.getStringExtra("id")
+        binding.root.applyUiBodyTypefaceDeep(uiTypeface())
+        adapter = Adapter()
+        adapter?.setOnItemLongClickListener { _, item ->
+            confirmDeleteImage(item)
+            true
+        }
+        binding.recyclerView.layoutManager = GridLayoutManager(this, 3)
+        binding.recyclerView.adapter = adapter
+        loadCollection()
+    }
+
+    override fun onCompatCreateOptionsMenu(menu: Menu): Boolean {
+        menu.add(R.string.cover_collection_import_images).apply {
+            setShowAsAction(MenuItem.SHOW_AS_ACTION_ALWAYS)
+        }
+        return true
+    }
+
+    override fun onCompatOptionsItemSelected(item: MenuItem): Boolean {
+        importImages.launch("image/*")
+        return true
+    }
+
+    private fun loadCollection() {
+        lifecycleScope.launch {
+            collection = CoverCollectionManager.get(isNight, collectionId)
+            bindCollection()
+        }
+    }
+
+    private fun bindCollection() {
+        val current = collection ?: return
+        title = current.name
+        binding.titleBar.title = current.name
+        adapter?.setItems(current.images)
+    }
+
+    private fun confirmDeleteImage(imagePath: String) {
+        alert(getString(R.string.delete), getString(R.string.cover_collection_delete_image_confirm)) {
+            yesButton {
+                deleteImage(imagePath)
+            }
+            noButton()
+        }
+    }
+
+    private fun deleteImage(imagePath: String) {
+        val current = collection ?: return
+        lifecycleScope.launch {
+            kotlin.runCatching {
+                collection = CoverCollectionManager.deleteImage(current, imagePath)
+            }.onFailure {
+                toastOnUi(it.localizedMessage)
+            }
+            bindCollection()
+        }
+    }
+
+    private inner class Adapter :
+        RecyclerAdapter<String, ItemCoverCollectionImageBinding>(this@CoverCollectionDetailActivity) {
+
+        override fun getViewBinding(parent: ViewGroup): ItemCoverCollectionImageBinding {
+            return ItemCoverCollectionImageBinding.inflate(inflater, parent, false).apply {
+                root.background = UiCorner.panelRounded(
+                    root.context,
+                    root.context.themeCardColorOrDefault(),
+                    UiCorner.panelRadius(root.context)
+                )
+            }
+        }
+
+        override fun convert(
+            holder: ItemViewHolder,
+            binding: ItemCoverCollectionImageBinding,
+            item: String,
+            payloads: MutableList<Any>
+        ) {
+            Glide.with(binding.ivImage).load(item).centerCrop().into(binding.ivImage)
+        }
+
+        override fun registerListener(holder: ItemViewHolder, binding: ItemCoverCollectionImageBinding) {
+        }
+    }
+}

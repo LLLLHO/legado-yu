@@ -1,1 +1,41 @@
-cGFja2FnZSBjb20uc2NyaXB0LnJoaW5vCgppbXBvcnQgYW5kcm9pZHguY29sbGVjdGlvbi5McnVDYWNoZQppbXBvcnQga290bGluLm1hdGgubWluCgpjbGFzcyBDbGFzc05hbWVNYXRjaGVyKGNsYXNzTmFtZXM6IExpc3Q8U3RyaW5nPikgewoKICAgIHByaXZhdGUgdmFsIHNvcnRlZENsYXNzTmFtZXMgPSBjbGFzc05hbWVzLnNvcnRlZCgpCiAgICBwcml2YXRlIHZhbCBtYXRjaENhY2hlID0gTHJ1Q2FjaGU8U3RyaW5nLCBCb29sZWFuPig2NCkKCiAgICBmdW4gbWF0Y2goY2xhc3NOYW1lOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICBtYXRjaENhY2hlW2NsYXNzTmFtZV0/LmxldCB7CiAgICAgICAgICAgIHJldHVybiBpdAogICAgICAgIH0KICAgICAgICB2YWwgbWF0Y2ggPSBtYXRjaEludGVybmFsKGNsYXNzTmFtZSkKICAgICAgICBtYXRjaENhY2hlLnB1dChjbGFzc05hbWUsIG1hdGNoKQogICAgICAgIHJldHVybiBtYXRjaAogICAgfQoKICAgIHByaXZhdGUgZnVuIG1hdGNoSW50ZXJuYWwoY2xhc3NOYW1lOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgaW5kZXggPSBzb3J0ZWRDbGFzc05hbWVzLmZhc3RCaW5hcnlTZWFyY2ggeyBwcmVmaXggLT4KICAgICAgICAgICAgY29tcGFyZVByZWZpeChjbGFzc05hbWUsIHByZWZpeCkKICAgICAgICB9CiAgICAgICAgaWYgKGluZGV4ID49IDApIHsKICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CiAgICAgICAgdmFsIHByZWZpeCA9IHNvcnRlZENsYXNzTmFtZXMuZ2V0T3JOdWxsKC1pbmRleCAtIDIpID86IHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiBjbGFzc05hbWUuZ2V0T3JOdWxsKHByZWZpeC5sZW5ndGgpID09ICcuJyAmJiBjbGFzc05hbWUuc3RhcnRzV2l0aChwcmVmaXgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29tcGFyZVByZWZpeChjbGFzc05hbWU6IFN0cmluZywgcHJlZml4OiBTdHJpbmcpOiBJbnQgewogICAgICAgIHZhbCBsZW4gPSBtaW4oY2xhc3NOYW1lLmxlbmd0aCwgcHJlZml4Lmxlbmd0aCkKICAgICAgICBmb3IgKGkgaW4gMCAuLjwgbGVuKSB7CiAgICAgICAgICAgIHZhbCBjMSA9IGNsYXNzTmFtZVtpXQogICAgICAgICAgICB2YWwgYzIgPSBwcmVmaXhbaV0KICAgICAgICAgICAgaWYgKGMxICE9IGMyKSByZXR1cm4gYzIgLSBjMQogICAgICAgIH0KICAgICAgICByZXR1cm4gcHJlZml4Lmxlbmd0aCAtIGNsYXNzTmFtZS5sZW5ndGgKICAgIH0KCn0K
+package com.script.rhino
+
+import androidx.collection.LruCache
+import kotlin.math.min
+
+class ClassNameMatcher(classNames: List<String>) {
+
+    private val sortedClassNames = classNames.sorted()
+    private val matchCache = LruCache<String, Boolean>(64)
+
+    fun match(className: String): Boolean {
+        matchCache[className]?.let {
+            return it
+        }
+        val match = matchInternal(className)
+        matchCache.put(className, match)
+        return match
+    }
+
+    private fun matchInternal(className: String): Boolean {
+        val index = sortedClassNames.fastBinarySearch { prefix ->
+            comparePrefix(className, prefix)
+        }
+        if (index >= 0) {
+            return true
+        }
+        val prefix = sortedClassNames.getOrNull(-index - 2) ?: return false
+        return className.getOrNull(prefix.length) == '.' && className.startsWith(prefix)
+    }
+
+    private fun comparePrefix(className: String, prefix: String): Int {
+        val len = min(className.length, prefix.length)
+        for (i in 0 ..< len) {
+            val c1 = className[i]
+            val c2 = prefix[i]
+            if (c1 != c2) return c2 - c1
+        }
+        return prefix.length - className.length
+    }
+
+}

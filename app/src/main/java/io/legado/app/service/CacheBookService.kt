@@ -1,1 +1,187 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkeC5jb3JlLmFwcC5Ob3RpZmljYXRpb25Db21wYXQKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5saWZlY3ljbGVTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVNlcnZpY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwQ29uc3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkV2ZW50QnVzCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkludGVudEFjdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5Ob3RpZmljYXRpb25JZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay51cGRhdGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLkNhY2hlQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC53ZWJCb29rLldlYkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5jYWNoZS5DYWNoZUFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmFjdGl2aXR5UGVuZGluZ0ludGVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wb3N0RXZlbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2VydmljZVBlbmRpbmdJbnRlbnQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Kb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5hc0Nvcm91dGluZURpc3BhdGNoZXIKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5kZWxheQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmlzQWN0aXZlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3luYy5NdXRleAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMud2l0aExvY2sKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgc3BsaXR0aWVzLnN5c3RlbXNlcnZpY2VzLm5vdGlmaWNhdGlvbk1hbmFnZXIKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkV4ZWN1dG9ycwppbXBvcnQga290bGluLm1hdGgubWluCgovKioKICog57yT5a2Y5Lmm57GN5pyN5YqhCiAqLwpjbGFzcyBDYWNoZUJvb2tTZXJ2aWNlIDogQmFzZVNlcnZpY2UoKSB7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgdmFyIGlzUnVuID0gZmFsc2UKICAgICAgICAgICAgcHJpdmF0ZSBzZXQKICAgIH0KCiAgICBwcml2YXRlIHZhbCB0aHJlYWRDb3VudCA9IEFwcENvbmZpZy50aHJlYWRDb3VudAogICAgcHJpdmF0ZSB2YXIgY2FjaGVQb29sID0KICAgICAgICBFeGVjdXRvcnMubmV3Rml4ZWRUaHJlYWRQb29sKG1pbih0aHJlYWRDb3VudCwgQXBwQ29uc3QuTUFYX1RIUkVBRCkpLmFzQ29yb3V0aW5lRGlzcGF0Y2hlcigpCiAgICBwcml2YXRlIHZhciBkb3dubG9hZEpvYjogSm9iPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIG5vdGlmaWNhdGlvbkNvbnRlbnQgPSBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLnNlcnZpY2Vfc3RhcnRpbmcpCiAgICBwcml2YXRlIHZhciBtdXRleCA9IE11dGV4KCkKICAgIHByaXZhdGUgdmFsIG5vdGlmaWNhdGlvbkJ1aWxkZXIgYnkgbGF6eSB7CiAgICAgICAgdmFsIGJ1aWxkZXIgPSBOb3RpZmljYXRpb25Db21wYXQuQnVpbGRlcih0aGlzLCBBcHBDb25zdC5jaGFubmVsSWREb3dubG9hZCkKICAgICAgICAgICAgLnNldFNtYWxsSWNvbihSLmRyYXdhYmxlLmljX2Rvd25sb2FkKQogICAgICAgICAgICAuc2V0T25nb2luZyh0cnVlKQogICAgICAgICAgICAuc2V0T25seUFsZXJ0T25jZSh0cnVlKQogICAgICAgICAgICAuc2V0Q29udGVudFRpdGxlKGdldFN0cmluZyhSLnN0cmluZy5vZmZsaW5lX2NhY2hlKSkKICAgICAgICAgICAgLnNldENvbnRlbnRJbnRlbnQoYWN0aXZpdHlQZW5kaW5nSW50ZW50PENhY2hlQWN0aXZpdHk+KCJjYWNoZUFjdGl2aXR5IikpCiAgICAgICAgYnVpbGRlci5hZGRBY3Rpb24oCiAgICAgICAgICAgIFIuZHJhd2FibGUuaWNfc3RvcF9ibGFja18yNGRwLAogICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuY2FuY2VsKSwKICAgICAgICAgICAgc2VydmljZVBlbmRpbmdJbnRlbnQ8Q2FjaGVCb29rU2VydmljZT4oSW50ZW50QWN0aW9uLnN0b3ApCiAgICAgICAgKQogICAgICAgIGJ1aWxkZXIuc2V0VmlzaWJpbGl0eShOb3RpZmljYXRpb25Db21wYXQuVklTSUJJTElUWV9QVUJMSUMpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlKCkgewogICAgICAgIHN1cGVyLm9uQ3JlYXRlKCkKICAgICAgICBpc1J1biA9IHRydWUKICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICB3aGlsZSAoaXNBY3RpdmUpIHsKICAgICAgICAgICAgICAgIGRlbGF5KDEwMDApCiAgICAgICAgICAgICAgICBub3RpZmljYXRpb25Db250ZW50ID0gQ2FjaGVCb29rLmRvd25sb2FkU3VtbWFyeQogICAgICAgICAgICAgICAgdXBDYWNoZUJvb2tOb3RpZmljYXRpb24oKQogICAgICAgICAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLlVQX0RPV05MT0FELCAiIikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TdGFydENvbW1hbmQoaW50ZW50OiBJbnRlbnQ/LCBmbGFnczogSW50LCBzdGFydElkOiBJbnQpOiBJbnQgewogICAgICAgIGludGVudD8uYWN0aW9uPy5sZXQgeyBhY3Rpb24gLT4KICAgICAgICAgICAgd2hlbiAoYWN0aW9uKSB7CiAgICAgICAgICAgICAgICBJbnRlbnRBY3Rpb24uc3RhcnQgLT4gYWRkRG93bmxvYWREYXRhKAogICAgICAgICAgICAgICAgICAgIGludGVudC5nZXRTdHJpbmdFeHRyYSgiYm9va1VybCIpLAogICAgICAgICAgICAgICAgICAgIGludGVudC5nZXRJbnRFeHRyYSgic3RhcnQiLCAwKSwKICAgICAgICAgICAgICAgICAgICBpbnRlbnQuZ2V0SW50RXh0cmEoImVuZCIsIDApCiAgICAgICAgICAgICAgICApCgogICAgICAgICAgICAgICAgSW50ZW50QWN0aW9uLnJlbW92ZSAtPiByZW1vdmVEb3dubG9hZChpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoImJvb2tVcmwiKSkKICAgICAgICAgICAgICAgIEludGVudEFjdGlvbi5zdG9wIC0+IHN0b3BTZWxmKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gc3VwZXIub25TdGFydENvbW1hbmQoaW50ZW50LCBmbGFncywgc3RhcnRJZCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EZXN0cm95KCkgewogICAgICAgIGlzUnVuID0gZmFsc2UKICAgICAgICBjYWNoZVBvb2wuY2xvc2UoKQogICAgICAgIENhY2hlQm9vay5jbG9zZSgpCiAgICAgICAgc3VwZXIub25EZXN0cm95KCkKICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuVVBfRE9XTkxPQUQsICIiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFkZERvd25sb2FkRGF0YShib29rVXJsOiBTdHJpbmc/LCBzdGFydDogSW50LCBlbmQ6IEludCkgewogICAgICAgIGJvb2tVcmwgPzogcmV0dXJuCiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBjYWNoZUJvb2sgPSBDYWNoZUJvb2suZ2V0T3JDcmVhdGUoYm9va1VybCkgPzogcmV0dXJuQGV4ZWN1dGUKICAgICAgICAgICAgdmFsIGNoYXB0ZXJDb3VudCA9IGFwcERiLmJvb2tDaGFwdGVyRGFvLmdldENoYXB0ZXJDb3VudChib29rVXJsKQogICAgICAgICAgICB2YWwgYm9vayA9IGNhY2hlQm9vay5ib29rCiAgICAgICAgICAgIGlmIChjaGFwdGVyQ291bnQgPT0gMCkgewogICAgICAgICAgICAgICAgY2FjaGVCb29rLnNldExvYWRpbmcoKQogICAgICAgICAgICAgICAgbXV0ZXgud2l0aExvY2sgewogICAgICAgICAgICAgICAgICAgIHZhbCBuYW1lID0gYm9vay5uYW1lCiAgICAgICAgICAgICAgICAgICAgaWYgKGJvb2sudG9jVXJsLmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgV2ViQm9vay5nZXRCb29rSW5mb0F3YWl0KGNhY2hlQm9vay5ib29rU291cmNlLCBib29rKQogICAgICAgICAgICAgICAgICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZW1vdmVEb3dubG9hZChib29rVXJsKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG1zZyA9ICLjgIokbmFtZeOAi+ebruW9leS4uuepuuS4lOWKoOi9veivpuaDhemhteWksei0pVxuJHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEFwcExvZy5wdXQobXNnLCBpdCwgdHJ1ZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybkBleGVjdXRlCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgV2ViQm9vay5nZXRDaGFwdGVyTGlzdEF3YWl0KGNhY2hlQm9vay5ib29rU291cmNlLCBib29rKS5vbkZhaWx1cmUgewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoYm9vay50b3RhbENoYXB0ZXJOdW0gPiAwKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBib29rLnRvdGFsQ2hhcHRlck51bSA9IDAKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJvb2sudXBkYXRlKCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICByZW1vdmVEb3dubG9hZChib29rVXJsKQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgbXNnID0gIuOAiiRuYW1l44CL55uu5b2V5Li656m65LiU5Yqg6L2955uu5b2V5aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IgogICAgICAgICAgICAgICAgICAgICAgICBBcHBMb2cucHV0KG1zZywgaXQsIHRydWUpCiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybkBleGVjdXRlCiAgICAgICAgICAgICAgICAgICAgfS5nZXRPck51bGwoKT8ubGV0IHsgdG9jIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGFwcERiLmJvb2tDaGFwdGVyRGFvLmluc2VydCgqdG9jLnRvVHlwZWRBcnJheSgpKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBib29rLnVwZGF0ZSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGVuZDIgPSBpZiAoZW5kIDwgMCkgewogICAgICAgICAgICAgICAgYm9vay5sYXN0Q2hhcHRlckluZGV4CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBtaW4oZW5kLCBib29rLmxhc3RDaGFwdGVySW5kZXgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgY2FjaGVCb29rLmFkZERvd25sb2FkKHN0YXJ0LCBlbmQyKQogICAgICAgICAgICBub3RpZmljYXRpb25Db250ZW50ID0gQ2FjaGVCb29rLmRvd25sb2FkU3VtbWFyeQogICAgICAgICAgICB1cENhY2hlQm9va05vdGlmaWNhdGlvbigpCiAgICAgICAgfS5vbkZpbmFsbHkgewogICAgICAgICAgICBpZiAoZG93bmxvYWRKb2IgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgZG93bmxvYWQoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlbW92ZURvd25sb2FkKGJvb2tVcmw6IFN0cmluZz8pIHsKICAgICAgICBDYWNoZUJvb2suY2FjaGVCb29rTWFwW2Jvb2tVcmxdPy5zdG9wKCkKICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuVVBfRE9XTkxPQUQsICIiKQogICAgICAgIGlmIChkb3dubG9hZEpvYiA9PSBudWxsICYmIENhY2hlQm9vay5pc1J1bikgewogICAgICAgICAgICBkb3dubG9hZCgpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpZiAoQ2FjaGVCb29rLmNhY2hlQm9va01hcC5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgc3RvcFNlbGYoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkb3dubG9hZCgpIHsKICAgICAgICBkb3dubG9hZEpvYj8uY2FuY2VsKCkKICAgICAgICBkb3dubG9hZEpvYiA9IGxpZmVjeWNsZVNjb3BlLmxhdW5jaChjYWNoZVBvb2wpIHsKICAgICAgICAgICAgQ2FjaGVCb29rLnN0YXJ0UHJvY2Vzc0pvYihjYWNoZVBvb2wpCiAgICAgICAgICAgIHN0b3BTZWxmKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBDYWNoZUJvb2tOb3RpZmljYXRpb24oKSB7CiAgICAgICAgbm90aWZpY2F0aW9uQnVpbGRlci5zZXRDb250ZW50VGV4dChub3RpZmljYXRpb25Db250ZW50KQogICAgICAgIHZhbCBub3RpZmljYXRpb24gPSBub3RpZmljYXRpb25CdWlsZGVyLmJ1aWxkKCkKICAgICAgICBub3RpZmljYXRpb25NYW5hZ2VyLm5vdGlmeShOb3RpZmljYXRpb25JZC5DYWNoZUJvb2tTZXJ2aWNlLCBub3RpZmljYXRpb24pCiAgICB9CgogICAgLyoqCiAgICAgKiDmm7TmlrDpgJrnn6UKICAgICAqLwogICAgb3ZlcnJpZGUgZnVuIHN0YXJ0Rm9yZWdyb3VuZE5vdGlmaWNhdGlvbigpIHsKICAgICAgICBub3RpZmljYXRpb25CdWlsZGVyLnNldENvbnRlbnRUZXh0KG5vdGlmaWNhdGlvbkNvbnRlbnQpCiAgICAgICAgdmFsIG5vdGlmaWNhdGlvbiA9IG5vdGlmaWNhdGlvbkJ1aWxkZXIuYnVpbGQoKQogICAgICAgIHN0YXJ0Rm9yZWdyb3VuZChOb3RpZmljYXRpb25JZC5DYWNoZUJvb2tTZXJ2aWNlLCBub3RpZmljYXRpb24pCiAgICB9Cgp9
+package io.legado.app.service
+
+import android.content.Intent
+import androidx.core.app.NotificationCompat
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.BaseService
+import io.legado.app.constant.AppConst
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.EventBus
+import io.legado.app.constant.IntentAction
+import io.legado.app.constant.NotificationId
+import io.legado.app.data.appDb
+import io.legado.app.help.book.update
+import io.legado.app.help.config.AppConfig
+import io.legado.app.model.CacheBook
+import io.legado.app.model.webBook.WebBook
+import io.legado.app.ui.book.cache.CacheActivity
+import io.legado.app.utils.activityPendingIntent
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.servicePendingIntent
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.asCoroutineDispatcher
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import splitties.init.appCtx
+import splitties.systemservices.notificationManager
+import java.util.concurrent.Executors
+import kotlin.math.min
+
+/**
+ * 缓存书籍服务
+ */
+class CacheBookService : BaseService() {
+
+    companion object {
+        var isRun = false
+            private set
+    }
+
+    private val threadCount = AppConfig.threadCount
+    private var cachePool =
+        Executors.newFixedThreadPool(min(threadCount, AppConst.MAX_THREAD)).asCoroutineDispatcher()
+    private var downloadJob: Job? = null
+    private var notificationContent = appCtx.getString(R.string.service_starting)
+    private var mutex = Mutex()
+    private val notificationBuilder by lazy {
+        val builder = NotificationCompat.Builder(this, AppConst.channelIdDownload)
+            .setSmallIcon(R.drawable.ic_download)
+            .setOngoing(true)
+            .setOnlyAlertOnce(true)
+            .setContentTitle(getString(R.string.offline_cache))
+            .setContentIntent(activityPendingIntent<CacheActivity>("cacheActivity"))
+        builder.addAction(
+            R.drawable.ic_stop_black_24dp,
+            getString(R.string.cancel),
+            servicePendingIntent<CacheBookService>(IntentAction.stop)
+        )
+        builder.setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
+    }
+
+    override fun onCreate() {
+        super.onCreate()
+        isRun = true
+        lifecycleScope.launch {
+            while (isActive) {
+                delay(1000)
+                notificationContent = CacheBook.downloadSummary
+                upCacheBookNotification()
+                postEvent(EventBus.UP_DOWNLOAD, "")
+            }
+        }
+    }
+
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        intent?.action?.let { action ->
+            when (action) {
+                IntentAction.start -> addDownloadData(
+                    intent.getStringExtra("bookUrl"),
+                    intent.getIntExtra("start", 0),
+                    intent.getIntExtra("end", 0)
+                )
+
+                IntentAction.remove -> removeDownload(intent.getStringExtra("bookUrl"))
+                IntentAction.stop -> stopSelf()
+            }
+        }
+        return super.onStartCommand(intent, flags, startId)
+    }
+
+    override fun onDestroy() {
+        isRun = false
+        cachePool.close()
+        CacheBook.close()
+        super.onDestroy()
+        postEvent(EventBus.UP_DOWNLOAD, "")
+    }
+
+    private fun addDownloadData(bookUrl: String?, start: Int, end: Int) {
+        bookUrl ?: return
+        execute {
+            val cacheBook = CacheBook.getOrCreate(bookUrl) ?: return@execute
+            val chapterCount = appDb.bookChapterDao.getChapterCount(bookUrl)
+            val book = cacheBook.book
+            if (chapterCount == 0) {
+                cacheBook.setLoading()
+                mutex.withLock {
+                    val name = book.name
+                    if (book.tocUrl.isEmpty()) {
+                        kotlin.runCatching {
+                            WebBook.getBookInfoAwait(cacheBook.bookSource, book)
+                        }.onFailure {
+                            removeDownload(bookUrl)
+                            val msg = "《$name》目录为空且加载详情页失败\n${it.localizedMessage}"
+                            AppLog.put(msg, it, true)
+                            return@execute
+                        }
+                    }
+                    WebBook.getChapterListAwait(cacheBook.bookSource, book).onFailure {
+                        if (book.totalChapterNum > 0) {
+                            book.totalChapterNum = 0
+                            book.update()
+                        }
+                        removeDownload(bookUrl)
+                        val msg = "《$name》目录为空且加载目录失败\n${it.localizedMessage}"
+                        AppLog.put(msg, it, true)
+                        return@execute
+                    }.getOrNull()?.let { toc ->
+                        appDb.bookChapterDao.insert(*toc.toTypedArray())
+                    }
+                    book.update()
+                }
+            }
+            val end2 = if (end < 0) {
+                book.lastChapterIndex
+            } else {
+                min(end, book.lastChapterIndex)
+            }
+            cacheBook.addDownload(start, end2)
+            notificationContent = CacheBook.downloadSummary
+            upCacheBookNotification()
+        }.onFinally {
+            if (downloadJob == null) {
+                download()
+            }
+        }
+    }
+
+    private fun removeDownload(bookUrl: String?) {
+        CacheBook.cacheBookMap[bookUrl]?.stop()
+        postEvent(EventBus.UP_DOWNLOAD, "")
+        if (downloadJob == null && CacheBook.isRun) {
+            download()
+            return
+        }
+        if (CacheBook.cacheBookMap.isEmpty()) {
+            stopSelf()
+        }
+    }
+
+    private fun download() {
+        downloadJob?.cancel()
+        downloadJob = lifecycleScope.launch(cachePool) {
+            CacheBook.startProcessJob(cachePool)
+            stopSelf()
+        }
+    }
+
+    private fun upCacheBookNotification() {
+        notificationBuilder.setContentText(notificationContent)
+        val notification = notificationBuilder.build()
+        notificationManager.notify(NotificationId.CacheBookService, notification)
+    }
+
+    /**
+     * 更新通知
+     */
+    override fun startForegroundNotification() {
+        notificationBuilder.setContentText(notificationContent)
+        val notification = notificationBuilder.build()
+        startForeground(NotificationId.CacheBookService, notification)
+    }
+
+}

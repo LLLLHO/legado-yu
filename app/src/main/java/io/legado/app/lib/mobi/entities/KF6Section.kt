@@ -1,1 +1,10 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIEtGNlNlY3Rpb24oCiAgICB2YWwgaW5kZXg6IEludCwKICAgIHZhbCBzdGFydDogSW50LAogICAgdmFsIGVuZDogSW50LAogICAgdmFsIGxlbmd0aDogSW50LAogICAgdmFsIGhyZWY6IFN0cmluZywKICAgIHZhciBuZXh0OiBLRjZTZWN0aW9uPyA9IG51bGwKKQo=
+package io.legado.app.lib.mobi.entities
+
+data class KF6Section(
+    val index: Int,
+    val start: Int,
+    val end: Int,
+    val length: Int,
+    val href: String,
+    var next: KF6Section? = null
+)

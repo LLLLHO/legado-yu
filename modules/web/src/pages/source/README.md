@@ -1,1 +1,34 @@
-IyBsZWdhZG9fd2ViX2VkaXRvcgoKIyMg8J+ap+W8gOWPkeazqOaEjwoK5aaC5p6c5L2g5oOz6KaB6LCD6K+V6aG555uuIOivt+S/ruaUueaWh+S7tmAuZW52LmRldmVsb3BtZW50YOmHjGBWSVRFX0FQSWDkuLrpmIXor7t3ZWLmnI3liqFpcAoKIyMg6Lev55SxCgovcnNzU291cmNlIOiuoumYhea6kOe8lui+kQovcnNzU291cmNlIOS5pua6kOe8lui+kQoKIyMg8J+OqFByb2plY3Qgc2V0dXAKCmBgYApwbnBtIGkKYGBgCgojIyMgQ29tcGlsZXMgYW5kIGhvdC1yZWxvYWRzIGZvciBkZXZlbG9wbWVudAoKYGBgCnBucG0gZGV2CmBgYAoKIyMjIENvbXBpbGVzIGFuZCBtaW5pZmllcyBmb3IgcHJvZHVjdGlvbgoKYGBgCnBucG0gYnVpbGQKYGBgCgojIyMgTGludHMgYW5kIGZpeGVzIGZpbGVzCgpgYGAKcG5wbSBsaW50OmZpeApgYGAK
+# legado_web_editor
+
+## 🚧开发注意
+
+如果你想要调试项目 请修改文件`.env.development`里`VITE_API`为阅读web服务ip
+
+## 路由
+
+/rssSource 订阅源编辑
+/rssSource 书源编辑
+
+## 🎨Project setup
+
+```
+pnpm i
+```
+
+### Compiles and hot-reloads for development
+
+```
+pnpm dev
+```
+
+### Compiles and minifies for production
+
+```
+pnpm build
+```
+
+### Lints and fixes files
+
+```
+pnpm lint:fix
+```

@@ -1,1 +1,28 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgovKiogQSBob3N0IFdlYlZpZXcgY2FsbGJhY2sgYWxvbmUgZG9lcyBub3QgZXN0YWJsaXNoIHRoYXQgaXRzIHNhbmRib3ggaXMgcmVzcG9uc2l2ZS4gKi8KaW50ZXJuYWwgY2xhc3MgRXB1YlRlbXBsYXRlUmVuZGVyV2F0Y2hkb2cocHJpdmF0ZSB2YWwgbm93OiAoKSAtPiBMb25nKSB7CiAgICBwcml2YXRlIHZhciB3YWl0aW5nU2luY2U6IExvbmc/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgYWNrbm93bGVkZ2VkID0gMEwKCiAgICBmdW4gYmVnaW5Qcm9iZSgpIHsKICAgICAgICBpZiAod2FpdGluZ1NpbmNlID09IG51bGwpIHdhaXRpbmdTaW5jZSA9IG5vdygpCiAgICB9CgogICAgZnVuIGFja25vd2xlZGdlKHNlcXVlbmNlOiBMb25nKSB7CiAgICAgICAgaWYgKHNlcXVlbmNlIDw9IGFja25vd2xlZGdlZCkgcmV0dXJuCiAgICAgICAgYWNrbm93bGVkZ2VkID0gc2VxdWVuY2UKICAgICAgICB3YWl0aW5nU2luY2UgPSBudWxsCiAgICB9CgogICAgZnVuIHRpbWVkT3V0KHN0YWJsZTogQm9vbGVhbiwgbGF5b3V0UGVuZGluZzogQm9vbGVhbiA9IGZhbHNlKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIHN0YXJ0ZWQgPSB3YWl0aW5nU2luY2UgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgLy8gQW4gYXV0aG9yIGZpZWxkL3N0eWxlIGNoYW5nZSBtYXkgbGVnaXRpbWF0ZWx5IHBhZ2luYXRlIHRoZSB3aG9sZSBjaGFwdGVyCiAgICAgICAgLy8gYWdhaW4gYWZ0ZXIgaW5pdGlhbCByZWFkaW5lc3MuIEtlZXAgdGhhdCB3b3JrIG9uIHRoZSBsYXlvdXQgYnVkZ2V0LgogICAgICAgIHZhbCBsaW1pdCA9IGlmIChzdGFibGUgJiYgIWxheW91dFBlbmRpbmcpIEVwdWJSZW5kZXJUaW1lb3V0UG9saWN5LlNDUklQVF9SRVNQT05TRV9NUwogICAgICAgICAgICBlbHNlIEVwdWJSZW5kZXJUaW1lb3V0UG9saWN5LkRJUkVDVF9TVEFSVFVQX01TCiAgICAgICAgcmV0dXJuIG5vdygpIC0gc3RhcnRlZCA+PSBsaW1pdAogICAgfQoKICAgIGZ1biBwYXVzZSgpIHsgd2FpdGluZ1NpbmNlID0gbnVsbCB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+/** A host WebView callback alone does not establish that its sandbox is responsive. */
+internal class EpubTemplateRenderWatchdog(private val now: () -> Long) {
+    private var waitingSince: Long? = null
+    private var acknowledged = 0L
+
+    fun beginProbe() {
+        if (waitingSince == null) waitingSince = now()
+    }
+
+    fun acknowledge(sequence: Long) {
+        if (sequence <= acknowledged) return
+        acknowledged = sequence
+        waitingSince = null
+    }
+
+    fun timedOut(stable: Boolean, layoutPending: Boolean = false): Boolean {
+        val started = waitingSince ?: return false
+        // An author field/style change may legitimately paginate the whole chapter
+        // again after initial readiness. Keep that work on the layout budget.
+        val limit = if (stable && !layoutPending) EpubRenderTimeoutPolicy.SCRIPT_RESPONSE_MS
+            else EpubRenderTimeoutPolicy.DIRECT_STARTUP_MS
+        return now() - started >= limit
+    }
+
+    fun pause() { waitingSince = null }
+}

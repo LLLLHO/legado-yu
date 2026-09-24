@@ -1,1 +1,55 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuc3RvcmFnZQoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlJbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBrb3RsaW4uaW8ucGF0aC5jcmVhdGVUZW1wRGlyZWN0b3J5CgpjbGFzcyBCYWNrdXBBcmNoaXZlRXh0cmFjdG9yVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBsaW1pdHNSZXNwZWN0RnJlZVNwYWNlUmVzZXJ2ZSgpIHsKICAgICAgICB2YWwgcG9saWN5ID0gQmFja3VwQXJjaGl2ZVBvbGljeSgKICAgICAgICAgICAgbWF4QXJjaGl2ZUJ5dGVzID0gMl8wMDAsCiAgICAgICAgICAgIG1heEVudHJpZXMgPSAyMCwKICAgICAgICAgICAgbWF4RW50cnlCeXRlcyA9IDQwMCwKICAgICAgICAgICAgbWF4VG90YWxCeXRlcyA9IDFfMDAwLAogICAgICAgICAgICByZXNlcnZlZEZyZWVCeXRlcyA9IDEwMCwKICAgICAgICAgICAgbWF4Q29tcHJlc3Npb25SYXRpbyA9IDUwMAogICAgICAgICkKCiAgICAgICAgdmFsIGxpbWl0cyA9IHBvbGljeS5saW1pdHNGb3IoNjAwKQoKICAgICAgICBhc3NlcnRFcXVhbHMoNDAwLCBsaW1pdHMubWF4RW50cnlCeXRlcykKICAgICAgICBhc3NlcnRFcXVhbHMoNTAwLCBsaW1pdHMubWF4VG90YWxCeXRlcykKICAgIH0KCiAgICBAVGVzdChleHBlY3RlZCA9IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBmdW4gcmVqZWN0c1Jlc3RvcmVXaGVuUmVzZXJ2ZWRTcGFjZUNhbm5vdEJlS2VwdCgpIHsKICAgICAgICBCYWNrdXBBcmNoaXZlUG9saWN5KHJlc2VydmVkRnJlZUJ5dGVzID0gMTAwKS5saW1pdHNGb3IoMTAwKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gb3ZlcnNpemVkU3RyZWFtRG9lc05vdExlYXZlUGFydGlhbEFyY2hpdmUoKSB7CiAgICAgICAgdmFsIHJvb3QgPSBjcmVhdGVUZW1wRGlyZWN0b3J5KCJiYWNrdXBfYXJjaGl2ZV8iKS50b0ZpbGUoKQogICAgICAgIHZhbCB0YXJnZXQgPSBGaWxlKHJvb3QsICJyZXN0b3JlLnppcCIpCiAgICAgICAgdmFsIHBvbGljeSA9IEJhY2t1cEFyY2hpdmVQb2xpY3kobWF4QXJjaGl2ZUJ5dGVzID0gNCkKICAgICAgICB0cnkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgQmFja3VwQXJjaGl2ZUV4dHJhY3Rvci5jb3B5VG9UZW1wb3JhcnlGaWxlKAogICAgICAgICAgICAgICAgICAgIEJ5dGVBcnJheUlucHV0U3RyZWFtKEJ5dGVBcnJheSg1KSksCiAgICAgICAgICAgICAgICAgICAgdGFyZ2V0LAogICAgICAgICAgICAgICAgICAgIHBvbGljeQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgdGhyb3cgQXNzZXJ0aW9uRXJyb3IoImV4cGVjdGVkIG92ZXJzaXplZCBhcmNoaXZlIHJlamVjdGlvbiIpCiAgICAgICAgICAgIH0gY2F0Y2ggKF86IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBhc3NlcnRGYWxzZSh0YXJnZXQuZXhpc3RzKCkpCiAgICAgICAgICAgIH0KICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICByb290LmRlbGV0ZVJlY3Vyc2l2ZWx5KCkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.help.storage
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Test
+import java.io.ByteArrayInputStream
+import java.io.File
+import java.io.IOException
+import kotlin.io.path.createTempDirectory
+
+class BackupArchiveExtractorTest {
+
+    @Test
+    fun limitsRespectFreeSpaceReserve() {
+        val policy = BackupArchivePolicy(
+            maxArchiveBytes = 2_000,
+            maxEntries = 20,
+            maxEntryBytes = 400,
+            maxTotalBytes = 1_000,
+            reservedFreeBytes = 100,
+            maxCompressionRatio = 500
+        )
+
+        val limits = policy.limitsFor(600)
+
+        assertEquals(400, limits.maxEntryBytes)
+        assertEquals(500, limits.maxTotalBytes)
+    }
+
+    @Test(expected = IllegalArgumentException::class)
+    fun rejectsRestoreWhenReservedSpaceCannotBeKept() {
+        BackupArchivePolicy(reservedFreeBytes = 100).limitsFor(100)
+    }
+
+    @Test
+    fun oversizedStreamDoesNotLeavePartialArchive() {
+        val root = createTempDirectory("backup_archive_").toFile()
+        val target = File(root, "restore.zip")
+        val policy = BackupArchivePolicy(maxArchiveBytes = 4)
+        try {
+            try {
+                BackupArchiveExtractor.copyToTemporaryFile(
+                    ByteArrayInputStream(ByteArray(5)),
+                    target,
+                    policy
+                )
+                throw AssertionError("expected oversized archive rejection")
+            } catch (_: IOException) {
+                assertFalse(target.exists())
+            }
+        } finally {
+            root.deleteRecursively()
+        }
+    }
+}

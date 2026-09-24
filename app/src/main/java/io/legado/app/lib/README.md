@@ -1,1 +1,7 @@
-IyDmlL7nva7kuIDkuptjb3B56L+H5p2l55qE5bqTCgoqIGRpYWxvZ3Mg5by55Ye65qGGCiogaWN1NGog57yW56CB6K+G5Yir5bqTCiogcGVybWlzc2lvbiDmnYPpmZDnlLPor7flupMKKiB0aGVtZSDkuLvpopgKKiB3ZWJEYXYg572R57uc5a2Y5YKo
+# 放置一些copy过来的库
+
+* dialogs 弹出框
+* icu4j 编码识别库
+* permission 权限申请库
+* theme 主题
+* webDav 网络存储

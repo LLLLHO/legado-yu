@@ -1,1 +1,10 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCi8qKiBJbW11dGFibGUgaW1hZ2UgbWV0YWRhdGEgb3duZWQgc3Ryb25nbHkgYnkgaXRzIHByZXBhcmVkIGNoYXB0ZXIsIG5ldmVyIGJ5IGEgVVJMLiAqLwpkYXRhIGNsYXNzIFRleHRSZWFkZXJJbWFnZVJlcXVlc3QoCiAgICB2YWwgY2hhcHRlckluZGV4OiBJbnQsCiAgICB2YWwgY2hhcHRlclVybDogU3RyaW5nLAogICAgdmFsIGltYWdlOiBUZXh0UmVhZGVySW1hZ2UsCiAgICB2YWwgcmVuZGVyUmV2aXNpb246IFN0cmluZywKICAgIHZhbCBtYW5hZ2VkQnViYmxlOiBCb29sZWFuCikK
+package io.legado.app.model.localBook.epubcore.direct
+
+/** Immutable image metadata owned strongly by its prepared chapter, never by a URL. */
+data class TextReaderImageRequest(
+    val chapterIndex: Int,
+    val chapterUrl: String,
+    val image: TextReaderImage,
+    val renderRevision: String,
+    val managedBubble: Boolean
+)

@@ -1,1 +1,59 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKaW1wb3J0IGphdmEudXRpbC5VVUlECgpARW50aXR5KAogICAgdGFibGVOYW1lID0gImFpX21lbW9yeV9mcmFnbWVudHMiLAogICAgaW5kaWNlcyA9IFsKICAgICAgICBJbmRleCh2YWx1ZSA9IFsic2NvcGUiLCAidXBkYXRlZEF0Il0pLAogICAgICAgIEluZGV4KHZhbHVlID0gWyJib29rS2V5IiwgImNoYXB0ZXJJbmRleCJdKSwKICAgICAgICBJbmRleCh2YWx1ZSA9IFsic2Vzc2lvbklkIiwgInVwZGF0ZWRBdCJdKSwKICAgICAgICBJbmRleCh2YWx1ZSA9IFsiY29udGVudEhhc2giXSwgdW5pcXVlID0gdHJ1ZSkKICAgIF0KKQpkYXRhIGNsYXNzIEFpTWVtb3J5RnJhZ21lbnQoCiAgICBAUHJpbWFyeUtleQogICAgdmFsIGZyYWdtZW50SWQ6IFN0cmluZyA9IFVVSUQucmFuZG9tVVVJRCgpLnRvU3RyaW5nKCksCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBzY29wZTogU3RyaW5nID0gQWlNZW1vcnlJdGVtLlNDT1BFX0dMT0JBTCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIGJvb2tLZXk6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgc2Vzc2lvbklkOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIHNvdXJjZVR5cGU6IFN0cmluZyA9IFNPVVJDRV9DSEFULAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgdGl0bGU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgY29udGVudDogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiLTEiKQogICAgdmFsIGNoYXB0ZXJJbmRleDogSW50ID0gLTEsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBjaGFwdGVyVGl0bGU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIi0xIikKICAgIHZhbCBwYXJhZ3JhcGhTdGFydDogSW50ID0gLTEsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiLTEiKQogICAgdmFsIHBhcmFncmFwaEVuZDogSW50ID0gLTEsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBjb250ZW50SGFzaDogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiNTAiKQogICAgdmFsIGltcG9ydGFuY2U6IEludCA9IDUwLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFsIGNyZWF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFsIHVwZGF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFsIGxhc3RVc2VkQXQ6IExvbmcgPSAwTAopIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBTT1VSQ0VfQ0hBVCA9ICJjaGF0IgogICAgICAgIGNvbnN0IHZhbCBTT1VSQ0VfUkVBRF9BSSA9ICJyZWFkX2FpIgogICAgICAgIGNvbnN0IHZhbCBTT1VSQ0VfQ0hBUFRFUl9TVU1NQVJZID0gImNoYXB0ZXJfc3VtbWFyeSIKICAgICAgICBjb25zdCB2YWwgU09VUkNFX0NIQVJBQ1RFUiA9ICJjaGFyYWN0ZXIiCiAgICAgICAgY29uc3QgdmFsIFNPVVJDRV9SRUxBVElPTiA9ICJyZWxhdGlvbiIKICAgIH0KfQo=
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+import java.util.UUID
+
+@Entity(
+    tableName = "ai_memory_fragments",
+    indices = [
+        Index(value = ["scope", "updatedAt"]),
+        Index(value = ["bookKey", "chapterIndex"]),
+        Index(value = ["sessionId", "updatedAt"]),
+        Index(value = ["contentHash"], unique = true)
+    ]
+)
+data class AiMemoryFragment(
+    @PrimaryKey
+    val fragmentId: String = UUID.randomUUID().toString(),
+    @ColumnInfo(defaultValue = "")
+    val scope: String = AiMemoryItem.SCOPE_GLOBAL,
+    @ColumnInfo(defaultValue = "")
+    val bookKey: String = "",
+    @ColumnInfo(defaultValue = "")
+    val sessionId: String = "",
+    @ColumnInfo(defaultValue = "")
+    val sourceType: String = SOURCE_CHAT,
+    @ColumnInfo(defaultValue = "")
+    val title: String = "",
+    @ColumnInfo(defaultValue = "")
+    val content: String = "",
+    @ColumnInfo(defaultValue = "-1")
+    val chapterIndex: Int = -1,
+    @ColumnInfo(defaultValue = "")
+    val chapterTitle: String = "",
+    @ColumnInfo(defaultValue = "-1")
+    val paragraphStart: Int = -1,
+    @ColumnInfo(defaultValue = "-1")
+    val paragraphEnd: Int = -1,
+    @ColumnInfo(defaultValue = "")
+    val contentHash: String = "",
+    @ColumnInfo(defaultValue = "50")
+    val importance: Int = 50,
+    @ColumnInfo(defaultValue = "0")
+    val createdAt: Long = System.currentTimeMillis(),
+    @ColumnInfo(defaultValue = "0")
+    val updatedAt: Long = System.currentTimeMillis(),
+    @ColumnInfo(defaultValue = "0")
+    val lastUsedAt: Long = 0L
+) {
+    companion object {
+        const val SOURCE_CHAT = "chat"
+        const val SOURCE_READ_AI = "read_ai"
+        const val SOURCE_CHAPTER_SUMMARY = "chapter_summary"
+        const val SOURCE_CHARACTER = "character"
+        const val SOURCE_RELATION = "relation"
+    }
+}

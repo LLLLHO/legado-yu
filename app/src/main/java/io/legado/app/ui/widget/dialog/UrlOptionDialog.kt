@@ -1,1 +1,55 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5kaWFsb2cKCmltcG9ydCBhbmRyb2lkLmFwcC5EaWFsb2cKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcENvbnN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkRpYWxvZ1VybE9wdGlvbkVkaXRCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5kaWFsb2dTdXJmYWNlQmFja2dyb3VuZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5hbmFseXplUnVsZS5BbmFseXplVXJsCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2V0TGF5b3V0CgpjbGFzcyBVcmxPcHRpb25EaWFsb2coY29udGV4dDogQ29udGV4dCwgcHJpdmF0ZSB2YWwgc3VjY2VzczogKFN0cmluZykgLT4gVW5pdCkgOiBEaWFsb2coY29udGV4dCkgewoKICAgIHZhbCBiaW5kaW5nID0gRGlhbG9nVXJsT3B0aW9uRWRpdEJpbmRpbmcuaW5mbGF0ZShsYXlvdXRJbmZsYXRlcikKCiAgICBvdmVycmlkZSBmdW4gb25TdGFydCgpIHsKICAgICAgICBzdXBlci5vblN0YXJ0KCkKICAgICAgICBzZXRMYXlvdXQoMWYsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5UKQogICAgICAgIHdpbmRvdz8uc2V0QmFja2dyb3VuZERyYXdhYmxlUmVzb3VyY2UoUi5jb2xvci50cmFuc3BhcmVudCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgc3VwZXIub25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlKQogICAgICAgIHNldENvbnRlbnRWaWV3KGJpbmRpbmcucm9vdCkKICAgICAgICBiaW5kaW5nLnZ3QmcuYmFja2dyb3VuZCA9IGNvbnRleHQuZGlhbG9nU3VyZmFjZUJhY2tncm91bmQKICAgICAgICBiaW5kaW5nLnJvb3Quc2V0T25DbGlja0xpc3RlbmVyIHsgZGlzbWlzcygpIH0KICAgICAgICBiaW5kaW5nLnZ3Qmcuc2V0T25DbGlja0xpc3RlbmVyKG51bGwpCiAgICAgICAgYmluZGluZy5lZGl0TWV0aG9kLnNldEZpbHRlclZhbHVlcygiUE9TVCIsICJHRVQiKQogICAgICAgIGJpbmRpbmcuZWRpdENoYXJzZXQuc2V0RmlsdGVyVmFsdWVzKEFwcENvbnN0LmNoYXJzZXRzKQogICAgICAgIGJpbmRpbmcudHZPay5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBzdWNjZXNzLmludm9rZShHU09OLnRvSnNvbihnZXRVcmxPcHRpb24oKSkpCiAgICAgICAgICAgIGRpc21pc3MoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXRVcmxPcHRpb24oKTogQW5hbHl6ZVVybC5VcmxPcHRpb24gewogICAgICAgIHZhbCB1cmxPcHRpb24gPSBBbmFseXplVXJsLlVybE9wdGlvbigpCiAgICAgICAgdXJsT3B0aW9uLnVzZVdlYlZpZXcoYmluZGluZy5jYlVzZVdlYlZpZXcuaXNDaGVja2VkKQogICAgICAgIHVybE9wdGlvbi5zZXRNZXRob2QoYmluZGluZy5lZGl0TWV0aG9kLnRleHQudG9TdHJpbmcoKSkKICAgICAgICB1cmxPcHRpb24uc2V0Q2hhcnNldChiaW5kaW5nLmVkaXRDaGFyc2V0LnRleHQudG9TdHJpbmcoKSkKICAgICAgICB1cmxPcHRpb24uc2V0SGVhZGVycyhiaW5kaW5nLmVkaXRIZWFkZXJzLnRleHQudG9TdHJpbmcoKSkKICAgICAgICB1cmxPcHRpb24uc2V0Qm9keShiaW5kaW5nLmVkaXRCb2R5LnRleHQudG9TdHJpbmcoKSkKICAgICAgICB1cmxPcHRpb24uc2V0UmV0cnkoYmluZGluZy5lZGl0UmV0cnkudGV4dC50b1N0cmluZygpKQogICAgICAgIHVybE9wdGlvbi5zZXRUeXBlKGJpbmRpbmcuZWRpdFR5cGUudGV4dC50b1N0cmluZygpKQogICAgICAgIHVybE9wdGlvbi5zZXRXZWJKcyhiaW5kaW5nLmVkaXRXZWJKcy50ZXh0LnRvU3RyaW5nKCkpCiAgICAgICAgdXJsT3B0aW9uLnNldEpzKGJpbmRpbmcuZWRpdEpzLnRleHQudG9TdHJpbmcoKSkKICAgICAgICB1cmxPcHRpb24uc2V0SnMoYmluZGluZy5lZGl0Qm9keUpzLnRleHQudG9TdHJpbmcoKSkKICAgICAgICB1cmxPcHRpb24uc2V0RG5zSXAoYmluZGluZy5lZGl0RG5zSXAudGV4dC50b1N0cmluZygpKQogICAgICAgIHJldHVybiB1cmxPcHRpb24KICAgIH0KCn0K
+package io.legado.app.ui.widget.dialog
+
+import android.app.Dialog
+import android.content.Context
+import android.os.Bundle
+import android.view.ViewGroup
+import io.legado.app.R
+import io.legado.app.constant.AppConst
+import io.legado.app.databinding.DialogUrlOptionEditBinding
+import io.legado.app.lib.theme.dialogSurfaceBackground
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import io.legado.app.utils.GSON
+import io.legado.app.utils.setLayout
+
+class UrlOptionDialog(context: Context, private val success: (String) -> Unit) : Dialog(context) {
+
+    val binding = DialogUrlOptionEditBinding.inflate(layoutInflater)
+
+    override fun onStart() {
+        super.onStart()
+        setLayout(1f, ViewGroup.LayoutParams.MATCH_PARENT)
+        window?.setBackgroundDrawableResource(R.color.transparent)
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(binding.root)
+        binding.vwBg.background = context.dialogSurfaceBackground
+        binding.root.setOnClickListener { dismiss() }
+        binding.vwBg.setOnClickListener(null)
+        binding.editMethod.setFilterValues("POST", "GET")
+        binding.editCharset.setFilterValues(AppConst.charsets)
+        binding.tvOk.setOnClickListener {
+            success.invoke(GSON.toJson(getUrlOption()))
+            dismiss()
+        }
+    }
+
+    private fun getUrlOption(): AnalyzeUrl.UrlOption {
+        val urlOption = AnalyzeUrl.UrlOption()
+        urlOption.useWebView(binding.cbUseWebView.isChecked)
+        urlOption.setMethod(binding.editMethod.text.toString())
+        urlOption.setCharset(binding.editCharset.text.toString())
+        urlOption.setHeaders(binding.editHeaders.text.toString())
+        urlOption.setBody(binding.editBody.text.toString())
+        urlOption.setRetry(binding.editRetry.text.toString())
+        urlOption.setType(binding.editType.text.toString())
+        urlOption.setWebJs(binding.editWebJs.text.toString())
+        urlOption.setJs(binding.editJs.text.toString())
+        urlOption.setJs(binding.editBodyJs.text.toString())
+        urlOption.setDnsIp(binding.editDnsIp.text.toString())
+        return urlOption
+    }
+
+}

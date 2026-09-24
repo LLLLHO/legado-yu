@@ -1,1 +1,15 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLm9iamVjdHBvb2wKCmNsYXNzIE9iamVjdFBvb2xMb2NrZWQ8VD4ocHJpdmF0ZSB2YWwgZGVsZWdhdGU6IE9iamVjdFBvb2w8VD4pIDogT2JqZWN0UG9vbDxUPiBieSBkZWxlZ2F0ZSB7CgogICAgQFN5bmNocm9uaXplZAogICAgb3ZlcnJpZGUgZnVuIG9idGFpbigpOiBUIHsKICAgICAgICByZXR1cm4gZGVsZWdhdGUub2J0YWluKCkKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBvdmVycmlkZSBmdW4gcmVjeWNsZSh0YXJnZXQ6IFQpIHsKICAgICAgICByZXR1cm4gZGVsZWdhdGUucmVjeWNsZSh0YXJnZXQpCiAgICB9Cgp9Cg==
+package io.legado.app.utils.objectpool
+
+class ObjectPoolLocked<T>(private val delegate: ObjectPool<T>) : ObjectPool<T> by delegate {
+
+    @Synchronized
+    override fun obtain(): T {
+        return delegate.obtain()
+    }
+
+    @Synchronized
+    override fun recycle(target: T) {
+        return delegate.recycle(target)
+    }
+
+}

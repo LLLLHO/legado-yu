@@ -1,1 +1,42 @@
-IyBBdXRvVGFzayBJbnRlZ3JhdGlvbiBCYXNlbGluZQoKVGhpcyBkb2N1bWVudCByZWNvcmRzIHRoZSBib3VuZGFyeSBmb3IgdGhlIGluY3JlbWVudGFsIEF1dG9UYXNrIGludGVncmF0aW9uLgoKIyMgU291cmNlIGFuZCB0YXJnZXQKCi0gVGFyZ2V0IGFwcGxpY2F0aW9uIHJlcG9zaXRvcnk6IGBsZWdhZG8tcHJpdmF0ZS1hcm12OC1yZWxlYXNlYAotIFJlZmVyZW5jZSByZXBvc2l0b3J5OiBgaHR0cHM6Ly9naXRodWIuY29tL3NreWJiazEwMDEvbGVnYWRvVC5naXRgCi0gUmVmZXJlbmNlIHJldmlzaW9uIHJldmlld2VkOiBgZDZlMjhjOTBhNjdiMGU5YjQ5NzZjOTIxMDdmNzQxZWJlNDJkMjkyNWAKLSBUYXJnZXQgYXBwbGljYXRpb24gZGF0YWJhc2UgdmVyc2lvbiBhdCBiYXNlbGluZTogYDExMmAKLSBSZWZlcmVuY2UgYXBwbGljYXRpb24gZGF0YWJhc2UgdmVyc2lvbjogYDkxYAoKIyMgSW50ZWdyYXRpb24gcnVsZXMKCjEuIERvIG5vdCBjaGVycnktcGljayB0aGUgcmVmZXJlbmNlIHJlcG9zaXRvcnkgb3IgY29weSBpdHMgb2xkIFVJIGFuZCBkYXRhYmFzZSBoaXN0b3J5LgoyLiBBZGFwdCB0aGUgdGFzayBkb21haW4gdG8gdGhlIHRhcmdldCByZXBvc2l0b3J5IEFQSXMgYW5kIGN1cnJlbnQgQ29tcG9zZSBVSSBzeXN0ZW0uCjMuIEFkZCBhIG5ldyBmb3J3YXJkIFJvb20gbWlncmF0aW9uIGZyb20gdGhlIHRhcmdldCBiYXNlbGluZTsgZG8gbm90IHJldXNlIHRoZSByZWZlcmVuY2UgdmVyc2lvbiBudW1iZXIuCjQuIEtlZXAgdGFzayBleGVjdXRpb24gY2FuY2VsbGFibGUgYW5kIHNlcmlhbGl6ZSBvcGVyYXRpb25zIHRoYXQgbXV0YXRlIHRoZSBzYW1lIGJvb2suCjUuIE9ubHkgdGFzay1yZWxhdGVkIGZpbGVzIG1heSBiZSBzdGFnZWQgaW4gdGFzayBjb21taXRzLiBFeGlzdGluZyB1bnJlbGF0ZWQgd29ya3RyZWUgY2hhbmdlcyByZW1haW4gdW50b3VjaGVkLgoKIyMgUmV2aWV3ZWQgcmVmZXJlbmNlIGFyZWFzCgotIGBtb2RlbC9BdXRvVGFzay5rdGAKLSBgbW9kZWwvQXV0b1Rhc2tSdWxlLmt0YAotIGBtb2RlbC9BdXRvVGFza1Byb3RvY29sLmt0YAotIGBzZXJ2aWNlL0F1dG9UYXNrU2VydmljZS5rdGAKLSBgdXRpbHMvQ3JvblNjaGVkdWxlLmt0YAotIGBkYXRhL2Rhby9BdXRvVGFza1J1bGVEYW8ua3RgCi0gYHVpL2F1dG9UYXNrLypgCi0gZGF0YWJhc2UsIG1hbmlmZXN0LCBiYWNrdXAvcmVzdG9yZSwgYm9vayBkZXRhaWwgYW5kIGJvb2tzaGVsZiBlbnRyeSBwb2ludHMKCiMjIFRhcmdldCBVSSByZXVzZSBib3VuZGFyeQoKVGhlIG1hbmFnZW1lbnQgVUkgd2lsbCByZXVzZSB0aGUgdGFyZ2V0IHJlcG9zaXRvcnknczoKCi0gYEFwcE1hbmFnZW1lbnRTY2FmZm9sZGAKLSBgQXBwTWFuYWdlbWVudENhcmRgCi0gYEFwcE1hbmFnZW1lbnRMaXN0Um93YAotIGBBcHBNYW5hZ2VtZW50UGFsZXR0ZWAgYW5kIGByZW1lbWJlckFwcE1hbmFnZW1lbnRQYWxldHRlYAotIGV4aXN0aW5nIENvbXBvc2UgZGlhbG9ncywgaWNvbiBhY3Rpb25zIGFuZCBzdGF0ZS1mbG93L1ZpZXdNb2RlbCBwYXR0ZXJucwoKVGhlIHJlZmVyZW5jZSBYTUwgdGFzayBzY3JlZW5zIGFyZSB0cmVhdGVkIGFzIGJlaGF2aW9yIHJlZmVyZW5jZXMgb25seS4K
+# AutoTask Integration Baseline
+
+This document records the boundary for the incremental AutoTask integration.
+
+## Source and target
+
+- Target application repository: `legado-private-armv8-release`
+- Reference repository: `https://github.com/skybbk1001/legadoT.git`
+- Reference revision reviewed: `d6e28c90a67b0e9b4976c92107f741ebe42d2925`
+- Target application database version at baseline: `112`
+- Reference application database version: `91`
+
+## Integration rules
+
+1. Do not cherry-pick the reference repository or copy its old UI and database history.
+2. Adapt the task domain to the target repository APIs and current Compose UI system.
+3. Add a new forward Room migration from the target baseline; do not reuse the reference version number.
+4. Keep task execution cancellable and serialize operations that mutate the same book.
+5. Only task-related files may be staged in task commits. Existing unrelated worktree changes remain untouched.
+
+## Reviewed reference areas
+
+- `model/AutoTask.kt`
+- `model/AutoTaskRule.kt`
+- `model/AutoTaskProtocol.kt`
+- `service/AutoTaskService.kt`
+- `utils/CronSchedule.kt`
+- `data/dao/AutoTaskRuleDao.kt`
+- `ui/autoTask/*`
+- database, manifest, backup/restore, book detail and bookshelf entry points
+
+## Target UI reuse boundary
+
+The management UI will reuse the target repository's:
+
+- `AppManagementScaffold`
+- `AppManagementCard`
+- `AppManagementListRow`
+- `AppManagementPalette` and `rememberAppManagementPalette`
+- existing Compose dialogs, icon actions and state-flow/ViewModel patterns
+
+The reference XML task screens are treated as behavior references only.

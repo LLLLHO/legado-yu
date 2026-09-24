@@ -1,1 +1,458 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi53ZWJkYXYKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMuRG5zU2NvcGUKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgY24uaHV0b29sLmNvcmUubmV0LlVSTERlY29kZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbi5Ob1N0YWNrVHJhY2VFeGNlcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLm5ld0NhbGxSZXNwb25zZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuc3luY0h0dHBDbGllbnQgYXMgb2tIdHRwQ2xpZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC50ZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVVcmwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuYW5hbHl6ZVJ1bGUuQ3VzdG9tVXJsCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLk5ldHdvcmtVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5maW5kTlMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZmluZE5TUHJlZml4CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnByaW50T25EZWJ1ZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b1JlcXVlc3RCb2R5CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMuSU8KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jdXJyZW50Q29yb3V0aW5lQ29udGV4dAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmVuc3VyZUFjdGl2ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBva2h0dHAzLkh0dHBVcmwuQ29tcGFuaW9uLnRvSHR0cFVybAppbXBvcnQgb2todHRwMy5JbnRlcmNlcHRvcgppbXBvcnQgb2todHRwMy5NZWRpYVR5cGUuQ29tcGFuaW9uLnRvTWVkaWFUeXBlCmltcG9ydCBva2h0dHAzLlJlcXVlc3RCb2R5LkNvbXBhbmlvbi5hc1JlcXVlc3RCb2R5CmltcG9ydCBva2h0dHAzLlJlcXVlc3RCb2R5LkNvbXBhbmlvbi50b1JlcXVlc3RCb2R5CmltcG9ydCBva2h0dHAzLlJlc3BvbnNlCmltcG9ydCBvcmcuaW50ZWxsaWoubGFuZy5hbm5vdGF0aW9ucy5MYW5ndWFnZQppbXBvcnQgb3JnLmpzb3VwLkpzb3VwCmltcG9ydCBvcmcuanNvdXAucGFyc2VyLlBhcnNlcgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLkZpbGVPdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEubmV0Lk1hbGZvcm1lZFVSTEV4Y2VwdGlvbgppbXBvcnQgamF2YS5uZXQuVVJMCmltcG9ydCBqYXZhLnRpbWUuWm9uZWREYXRlVGltZQppbXBvcnQgamF2YS50aW1lLmZvcm1hdC5EYXRlVGltZUZvcm1hdHRlcgppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGltZVVuaXQKCkBTdXBwcmVzcygidW51c2VkIiwgIk1lbWJlclZpc2liaWxpdHlDYW5CZVByaXZhdGUiKQpvcGVuIGNsYXNzIFdlYkRhdigKICAgIHZhbCBwYXRoOiBTdHJpbmcsCiAgICB2YWwgYXV0aG9yaXphdGlvbjogQXV0aG9yaXphdGlvbgopIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewoKICAgICAgICBmdW4gZnJvbVBhdGgocGF0aDogU3RyaW5nKTogV2ViRGF2IHsKICAgICAgICAgICAgdmFsIGlkID0gQW5hbHl6ZVVybChwYXRoLCBkbnNTY29wZSA9IERuc1Njb3BlLlNZTkMpLnNlcnZlcklEID86IHRocm93IFdlYkRhdkV4Y2VwdGlvbigi5rKh5pyJc2VydmVySUQiKQogICAgICAgICAgICB2YWwgYXV0aG9yaXphdGlvbiA9IEF1dGhvcml6YXRpb24oaWQpCiAgICAgICAgICAgIHJldHVybiBXZWJEYXYocGF0aCwgYXV0aG9yaXphdGlvbikKICAgICAgICB9CgogICAgICAgIEBTdXBwcmVzc0xpbnQoIkRhdGVUaW1lRm9ybWF0dGVyIikKICAgICAgICBwcml2YXRlIHZhbCBkYXRlVGltZUZvcm1hdHRlciA9IERhdGVUaW1lRm9ybWF0dGVyLlJGQ18xMTIzX0RBVEVfVElNRQoKICAgICAgICAvLyDmjIflrprov5Tlm57lk6rkupvlsZ7mgKcKICAgICAgICBATGFuZ3VhZ2UoInhtbCIpCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgRElSID0KICAgICAgICAgICAgIiIiPD94bWwgdmVyc2lvbj0iMS4wIj8+CiAgICAgICAgICAgIDxhOnByb3BmaW5kIHhtbG5zOmE9IkRBVjoiPgogICAgICAgICAgICAgICAgPGE6cHJvcD4KICAgICAgICAgICAgICAgICAgICA8YTpkaXNwbGF5bmFtZS8+CiAgICAgICAgICAgICAgICAgICAgPGE6cmVzb3VyY2V0eXBlLz4KICAgICAgICAgICAgICAgICAgICA8YTpnZXRjb250ZW50bGVuZ3RoLz4KICAgICAgICAgICAgICAgICAgICA8YTpjcmVhdGlvbmRhdGUvPgogICAgICAgICAgICAgICAgICAgIDxhOmdldGxhc3Rtb2RpZmllZC8+CiAgICAgICAgICAgICAgICAgICAgJXMKICAgICAgICAgICAgICAgIDwvYTpwcm9wPgogICAgICAgICAgICA8L2E6cHJvcGZpbmQ+IiIiCgogICAgICAgIEBMYW5ndWFnZSgieG1sIikKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBFWElTVFMgPQogICAgICAgICAgICAiIiI8P3htbCB2ZXJzaW9uPSIxLjAiPz4KICAgICAgICAgICAgPHByb3BmaW5kIHhtbG5zPSJEQVY6Ij4KICAgICAgICAgICAgICAgPHByb3A+CiAgICAgICAgICAgICAgICAgIDxyZXNvdXJjZXR5cGUgLz4KICAgICAgICAgICAgICAgPC9wcm9wPgogICAgICAgICAgICA8L3Byb3BmaW5kPiIiIgoKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERUZBVUxUX0NPTlRFTlRfVFlQRSA9ICJhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW0iCiAgICB9CgoKICAgIHByaXZhdGUgdmFsIHVybDogVVJMID0gVVJMKEN1c3RvbVVybChwYXRoKS5nZXRVcmwoKSkKICAgIHByaXZhdGUgdmFsIGh0dHBVcmw6IFN0cmluZz8gYnkgbGF6eSB7CiAgICAgICAgdmFsIHJhdyA9IHVybC50b1N0cmluZygpCiAgICAgICAgICAgIC5yZXBsYWNlKCJkYXZzOi8vIiwgImh0dHBzOi8vIikKICAgICAgICAgICAgLnJlcGxhY2UoImRhdjovLyIsICJodHRwOi8vIikKICAgICAgICByZXR1cm5AbGF6eSBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICByYXcudG9IdHRwVXJsKCkudG9TdHJpbmcoKQogICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgIH0KICAgIHByaXZhdGUgdmFsIHdlYkRhdkNsaWVudCBieSBsYXp5IHsKICAgICAgICB2YWwgYXV0aEludGVyY2VwdG9yID0gSW50ZXJjZXB0b3IgeyBjaGFpbiAtPgogICAgICAgICAgICB2YXIgcmVxdWVzdCA9IGNoYWluLnJlcXVlc3QoKQogICAgICAgICAgICBpZiAocmVxdWVzdC51cmwuaG9zdC5lcXVhbHMoaG9zdCwgdHJ1ZSkpIHsKICAgICAgICAgICAgICAgIHJlcXVlc3QgPSByZXF1ZXN0CiAgICAgICAgICAgICAgICAgICAgLm5ld0J1aWxkZXIoKQogICAgICAgICAgICAgICAgICAgIC5oZWFkZXIoYXV0aG9yaXphdGlvbi5uYW1lLCBhdXRob3JpemF0aW9uLmRhdGEpCiAgICAgICAgICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBjaGFpbi5wcm9jZWVkKHJlcXVlc3QpCiAgICAgICAgfQogICAgICAgIG9rSHR0cENsaWVudC5uZXdCdWlsZGVyKCkucnVuIHsKICAgICAgICAgICAgY2FsbFRpbWVvdXQoMCwgVGltZVVuaXQuU0VDT05EUykKICAgICAgICAgICAgaW50ZXJjZXB0b3JzKCkuYWRkKDAsIGF1dGhJbnRlcmNlcHRvcikKICAgICAgICAgICAgYWRkTmV0d29ya0ludGVyY2VwdG9yKGF1dGhJbnRlcmNlcHRvcikKICAgICAgICAgICAgYnVpbGQoKQogICAgICAgIH0KICAgIH0KICAgIHByaXZhdGUgdmFsIGhvc3Q6IFN0cmluZz8KICAgICAgICBnZXQoKSA9IHVybC5ob3N0Py5sZXQgewogICAgICAgICAgICBpZiAoaXQuc3RhcnRzV2l0aCgiWyIpKSB7CiAgICAgICAgICAgICAgICBpdC5zdWJzdHJpbmcoMSwgaXQubGFzdEluZGV4KQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaXQKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAvKioKICAgICAqIOiOt+WPluW9k+WJjXVybOaWh+S7tuS/oeaBrwogICAgICovCiAgICBAVGhyb3dzKFdlYkRhdkV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBzdXNwZW5kIGZ1biBnZXRXZWJEYXZGaWxlKCk6IFdlYkRhdkZpbGU/IHsKICAgICAgICByZXR1cm4gcHJvcEZpbmRSZXNwb25zZShkZXB0aCA9IDApPy5sZXQgewogICAgICAgICAgICBwYXJzZUJvZHkoaXQpLmZpcnN0T3JOdWxsKCkKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDliJflh7rlvZPliY3ot6/lvoTkuIvnmoTmlofku7YKICAgICAqIEByZXR1cm4g5paH5Lu25YiX6KGoCiAgICAgKi8KICAgIEBUaHJvd3MoV2ViRGF2RXhjZXB0aW9uOjpjbGFzcykKICAgIHN1c3BlbmQgZnVuIGxpc3RGaWxlcygpOiBMaXN0PFdlYkRhdkZpbGU+IHsKICAgICAgICBwcm9wRmluZFJlc3BvbnNlKCk/LmxldCB7IGJvZHkgLT4KICAgICAgICAgICAgcmV0dXJuIHBhcnNlQm9keShib2R5KS5maWx0ZXIgewogICAgICAgICAgICAgICAgaXQucGF0aCAhPSBwYXRoCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICB9CgogICAgLyoqCiAgICAgKiBAcGFyYW0gcHJvcHNMaXN0IOaMh+WumuWIl+WHuuaWh+S7tueahOWTquS6m+WxnuaApwogICAgICovCiAgICBAVGhyb3dzKFdlYkRhdkV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHByb3BGaW5kUmVzcG9uc2UoCiAgICAgICAgcHJvcHNMaXN0OiBMaXN0PFN0cmluZz4gPSBlbXB0eUxpc3QoKSwKICAgICAgICBkZXB0aDogSW50ID0gMQogICAgKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIHJlcXVlc3RQcm9wcyA9IFN0cmluZ0J1aWxkZXIoKQogICAgICAgIGZvciAocCBpbiBwcm9wc0xpc3QpIHsKICAgICAgICAgICAgcmVxdWVzdFByb3BzLmFwcGVuZCgiPGE6IikuYXBwZW5kKHApLmFwcGVuZCgiLz5cbiIpCiAgICAgICAgfQogICAgICAgIHZhbCByZXF1ZXN0UHJvcHNTdHI6IFN0cmluZyA9IGlmIChyZXF1ZXN0UHJvcHMudG9TdHJpbmcoKS5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgRElSLnJlcGxhY2UoIiVzIiwgIiIpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgU3RyaW5nLmZvcm1hdChESVIsIHJlcXVlc3RQcm9wcy50b1N0cmluZygpICsgIlxuIikKICAgICAgICB9CiAgICAgICAgdmFsIHVybCA9IGh0dHBVcmwgPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gd2ViRGF2Q2xpZW50Lm5ld0NhbGxSZXNwb25zZSB7CiAgICAgICAgICAgIHVybCh1cmwpCiAgICAgICAgICAgIGFkZEhlYWRlcigiRGVwdGgiLCBkZXB0aC50b1N0cmluZygpKQogICAgICAgICAgICAvLyDmt7vliqBSZXF1ZXN0Qm9keeWvueixoe+8jOWPr+S7peWPqui/lOWbnueahOWxnuaAp+OAguWmguaenOiuvuS4um51bGzvvIzliJnkvJrov5Tlm57lhajpg6jlsZ7mgKcKICAgICAgICAgICAgLy8g5rOo5oSP77ya5bC96YeP5omL5Yqo5oyH5a6a6ZyA6KaB6L+U5Zue55qE5bGe5oCn44CC6Iul6L+U5Zue5YWo6YOo5bGe5oCn77yM5Y+v6IO95ZCO55Sx5LqOUHJvcC5qYXZh6YeM5rKh5pyJ6K+l5bGe5oCn5ZCN77yM6ICM5bSp5rqD44CCCiAgICAgICAgICAgIHZhbCByZXF1ZXN0Qm9keSA9IHJlcXVlc3RQcm9wc1N0ci50b1JlcXVlc3RCb2R5KCJ0ZXh0L3BsYWluIi50b01lZGlhVHlwZSgpKQogICAgICAgICAgICBtZXRob2QoIlBST1BGSU5EIiwgcmVxdWVzdEJvZHkpCiAgICAgICAgfS5hcHBseSB7CiAgICAgICAgICAgIGNoZWNrUmVzdWx0KHRoaXMpCiAgICAgICAgfS5ib2R5LnRleHQoKQogICAgfQoKICAgIC8qKgogICAgICog6Kej5p6Qd2ViRGF26L+U5Zue55qEeG1sCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIHBhcnNlQm9keShzOiBTdHJpbmcpOiBMaXN0PFdlYkRhdkZpbGU+IHsKICAgICAgICB2YWwgbGlzdCA9IEFycmF5TGlzdDxXZWJEYXZGaWxlPigpCiAgICAgICAgdmFsIGRvY3VtZW50ID0ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgSnNvdXAucGFyc2UocywgUGFyc2VyLnhtbFBhcnNlcigpKQogICAgICAgIH0uZ2V0T3JFbHNlIHsKICAgICAgICAgICAgSnNvdXAucGFyc2UocykKICAgICAgICB9CiAgICAgICAgdmFsIG5zID0gZG9jdW1lbnQuZmluZE5TUHJlZml4KCJEQVY6IikKICAgICAgICB2YWwgZWxlbWVudHMgPSBkb2N1bWVudC5maW5kTlMoInJlc3BvbnNlIiwgbnMpCiAgICAgICAgdmFsIHVybFN0ciA9IGh0dHBVcmwgPzogcmV0dXJuIGxpc3QKICAgICAgICB2YWwgYmFzZVVybCA9IE5ldHdvcmtVdGlscy5nZXRCYXNlVXJsKHVybFN0cikKICAgICAgICBmb3IgKGVsZW1lbnQgaW4gZWxlbWVudHMpIHsKICAgICAgICAgICAgLy/kvp3nhLbmmK/kvJjljJbmlK/mjIEgY2FkZHkg6Ieq5bu655qEIFdlYkRhdiDvvIzlhbbnm67lvZXlkI7nvIDpg73kuLrigJwv4oCdLCDmiYDku6XliKDpmaTigJwv4oCd55qE5Yik5a6a77yM5LiN54S25peg5rOV6I635Y+W6K+l55uu5b2V6aG5CiAgICAgICAgICAgIHZhbCBocmVmID0gZWxlbWVudC5maW5kTlMoImhyZWYiLCBucylbMF0udGV4dCgpCiAgICAgICAgICAgIHZhbCBocmVmRGVjb2RlID0gVVJMRGVjb2Rlci5kZWNvZGVGb3JQYXRoKGhyZWYsIENoYXJzZXRzLlVURl84KQogICAgICAgICAgICB2YWwgZmlsZU5hbWUgPSBocmVmRGVjb2RlLnJlbW92ZVN1ZmZpeCgiLyIpLnN1YnN0cmluZ0FmdGVyTGFzdCgiLyIpCiAgICAgICAgICAgIHZhbCB3ZWJEYXZGaWxlOiBXZWJEYXYKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHZhbCB1cmxOYW1lID0gaHJlZkRlY29kZS5pZkVtcHR5IHsKICAgICAgICAgICAgICAgICAgICB1cmwuZmlsZS5yZXBsYWNlKCIvIiwgIiIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgZGlzcGxheU5hbWUgPSBlbGVtZW50CiAgICAgICAgICAgICAgICAgICAgLmZpbmROUygiZGlzcGxheW5hbWUiLCBucykKICAgICAgICAgICAgICAgICAgICAuZmlyc3RPck51bGwoKT8udGV4dCgpPy50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfQogICAgICAgICAgICAgICAgICAgID8ubGV0IHsgVVJMRGVjb2Rlci5kZWNvZGVGb3JQYXRoKGl0LCBDaGFyc2V0cy5VVEZfOCkgfSA/OiBmaWxlTmFtZQogICAgICAgICAgICAgICAgdmFsIGNvbnRlbnRUeXBlID0gZWxlbWVudAogICAgICAgICAgICAgICAgICAgIC5maW5kTlMoImdldGNvbnRlbnR0eXBlIiwgbnMpCiAgICAgICAgICAgICAgICAgICAgLmZpcnN0T3JOdWxsKCk/LnRleHQoKS5vckVtcHR5KCkKICAgICAgICAgICAgICAgIHZhbCByZXNvdXJjZVR5cGUgPSBlbGVtZW50CiAgICAgICAgICAgICAgICAgICAgLmZpbmROUygicmVzb3VyY2V0eXBlIiwgbnMpCiAgICAgICAgICAgICAgICAgICAgLmZpcnN0T3JOdWxsKCk/Lmh0bWwoKT8udHJpbSgpLm9yRW1wdHkoKQogICAgICAgICAgICAgICAgdmFsIHNpemUgPSBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgICAgIGVsZW1lbnQuZmluZE5TKCJnZXRjb250ZW50bGVuZ3RoIiwgbnMpCiAgICAgICAgICAgICAgICAgICAgICAgIC5maXJzdE9yTnVsbCgpPy50ZXh0KCk/LnRvTG9uZygpID86IDAKICAgICAgICAgICAgICAgIH0uZ2V0T3JEZWZhdWx0KDApCiAgICAgICAgICAgICAgICB2YWwgbGFzdE1vZGlmeTogTG9uZyA9IGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICAgICAgZWxlbWVudC5maW5kTlMoImdldGxhc3Rtb2RpZmllZCIsIG5zKQogICAgICAgICAgICAgICAgICAgICAgICAuZmlyc3RPck51bGwoKT8udGV4dCgpPy5sZXQgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgWm9uZWREYXRlVGltZS5wYXJzZShpdCwgZGF0ZVRpbWVGb3JtYXR0ZXIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLnRvSW5zdGFudCgpLnRvRXBvY2hNaWxsaSgpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0uZ2V0T3JOdWxsKCkgPzogMAogICAgICAgICAgICAgICAgdmFyIGZ1bGxVUkwgPSBOZXR3b3JrVXRpbHMuZ2V0QWJzb2x1dGVVUkwoYmFzZVVybCwgaHJlZkRlY29kZSkKICAgICAgICAgICAgICAgIGlmIChXZWJEYXZGaWxlLmlzRGlyKGNvbnRlbnRUeXBlLCByZXNvdXJjZVR5cGUpICYmICFmdWxsVVJMLmVuZHNXaXRoKCIvIikpIHsKICAgICAgICAgICAgICAgICAgICBmdWxsVVJMICs9ICIvIgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgd2ViRGF2RmlsZSA9IFdlYkRhdkZpbGUoCiAgICAgICAgICAgICAgICAgICAgZnVsbFVSTCwKICAgICAgICAgICAgICAgICAgICBhdXRob3JpemF0aW9uLAogICAgICAgICAgICAgICAgICAgIGRpc3BsYXlOYW1lID0gZGlzcGxheU5hbWUsCiAgICAgICAgICAgICAgICAgICAgdXJsTmFtZSA9IHVybE5hbWUsCiAgICAgICAgICAgICAgICAgICAgc2l6ZSA9IHNpemUsCiAgICAgICAgICAgICAgICAgICAgY29udGVudFR5cGUgPSBjb250ZW50VHlwZSwKICAgICAgICAgICAgICAgICAgICByZXNvdXJjZVR5cGUgPSByZXNvdXJjZVR5cGUsCiAgICAgICAgICAgICAgICAgICAgbGFzdE1vZGlmeSA9IGxhc3RNb2RpZnkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGxpc3QuYWRkKHdlYkRhdkZpbGUpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IE1hbGZvcm1lZFVSTEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgZS5wcmludE9uRGVidWcoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBsaXN0CiAgICB9CgogICAgLyoqCiAgICAgKiDmlofku7bmmK/lkKblrZjlnKgKICAgICAqLwogICAgc3VzcGVuZCBmdW4gZXhpc3RzKCk6IEJvb2xlYW4gewogICAgICAgIHZhbCB1cmwgPSBodHRwVXJsID86IHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICByZXR1cm4gd2ViRGF2Q2xpZW50Lm5ld0NhbGxSZXNwb25zZSB7CiAgICAgICAgICAgICAgICB1cmwodXJsKQogICAgICAgICAgICAgICAgYWRkSGVhZGVyKCJEZXB0aCIsICIwIikKICAgICAgICAgICAgICAgIHZhbCByZXF1ZXN0Qm9keSA9IEVYSVNUUy50b1JlcXVlc3RCb2R5KCJhcHBsaWNhdGlvbi94bWwiLnRvTWVkaWFUeXBlKCkpCiAgICAgICAgICAgICAgICBtZXRob2QoIlBST1BGSU5EIiwgcmVxdWVzdEJvZHkpCiAgICAgICAgICAgIH0udXNlIHsgaXQuaXNTdWNjZXNzZnVsIH0KICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICB9LmdldE9yRGVmYXVsdChmYWxzZSkKICAgIH0KCiAgICAvKioKICAgICAqIOajgOafpeeUqOaIt+WQjeWvhueggeaYr+WQpuacieaViAogICAgICovCiAgICBzdXNwZW5kIGZ1biBjaGVjaygpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgd2ViRGF2Q2xpZW50Lm5ld0NhbGxSZXNwb25zZSB7CiAgICAgICAgICAgICAgICB1cmwodXJsKQogICAgICAgICAgICAgICAgYWRkSGVhZGVyKCJEZXB0aCIsICIwIikKICAgICAgICAgICAgICAgIHZhbCByZXF1ZXN0Qm9keSA9IEVYSVNUUy50b1JlcXVlc3RCb2R5KCJhcHBsaWNhdGlvbi94bWwiLnRvTWVkaWFUeXBlKCkpCiAgICAgICAgICAgICAgICBtZXRob2QoIlBST1BGSU5EIiwgcmVxdWVzdEJvZHkpCiAgICAgICAgICAgIH0udXNlIHsgaXQuY29kZSAhPSA0MDEgfQogICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgIH0uZ2V0T3JEZWZhdWx0KHRydWUpCiAgICB9CgogICAgLyoqCiAgICAgKiDmoLnmja7oh6rlt7HnmoRVUkzvvIzlnKjov5znqIvlpITliJvlu7rlr7nlupTnmoTmlofku7blpLkKICAgICAqIEByZXR1cm4g5piv5ZCm5Yib5bu65oiQ5YqfCiAgICAgKi8KICAgIHN1c3BlbmQgZnVuIG1ha2VBc0RpcigpOiBCb29sZWFuIHsKICAgICAgICB2YWwgdXJsID0gaHR0cFVybCA/OiByZXR1cm4gZmFsc2UKICAgICAgICAvL+mYsuatouaKpemUmQogICAgICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBpZiAoIWV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICB3ZWJEYXZDbGllbnQubmV3Q2FsbFJlc3BvbnNlIHsKICAgICAgICAgICAgICAgICAgICB1cmwodXJsKQogICAgICAgICAgICAgICAgICAgIG1ldGhvZCgiTUtDT0wiLCBudWxsKQogICAgICAgICAgICAgICAgfS51c2UgewogICAgICAgICAgICAgICAgICAgIGNoZWNrUmVzdWx0KGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgIEFwcExvZy5wdXQoIldlYkRhduWIm+W7uuebruW9leWksei0pVxuJHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIsIGl0KQogICAgICAgIH0uaXNTdWNjZXNzCiAgICB9CgogICAgLyoqCiAgICAgKiDkuIvovb3liLDmnKzlnLAKICAgICAqIEBwYXJhbSBzYXZlZFBhdGggICAgICAg5pys5Zyw55qE5a6M5pW06Lev5b6E77yM5YyF5ous5pyA5ZCO55qE5paH5Lu25ZCNCiAgICAgKiBAcGFyYW0gcmVwbGFjZUV4aXN0aW5nIOaYr+WQpuabv+aNouacrOWcsOeahOWQjOWQjeaWh+S7tgogICAgICovCiAgICBAVGhyb3dzKFdlYkRhdkV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBzdXNwZW5kIGZ1biBkb3dubG9hZFRvKHNhdmVkUGF0aDogU3RyaW5nLCByZXBsYWNlRXhpc3Rpbmc6IEJvb2xlYW4pIHsKICAgICAgICB2YWwgZmlsZSA9IEZpbGUoc2F2ZWRQYXRoKQogICAgICAgIGlmIChmaWxlLmV4aXN0cygpICYmICFyZXBsYWNlRXhpc3RpbmcpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGRvd25sb2FkSW5wdXRTdHJlYW0oKS51c2UgeyBieXRlU3RyZWFtIC0+CiAgICAgICAgICAgIEZpbGVPdXRwdXRTdHJlYW0oZmlsZSkudXNlIHsKICAgICAgICAgICAgICAgIGJ5dGVTdHJlYW0uY29weVRvKGl0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog5LiL6L295paH5Lu2LOi/lOWbnkJ5dGVBcnJheQogICAgICovCiAgICBAVGhyb3dzKFdlYkRhdkV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBzdXNwZW5kIGZ1biBkb3dubG9hZCgpOiBCeXRlQXJyYXkgewogICAgICAgIHJldHVybiBkb3dubG9hZElucHV0U3RyZWFtKCkudXNlIHsKICAgICAgICAgICAgaXQucmVhZEJ5dGVzKCkKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDkuIrkvKDmlofku7YKICAgICAqLwogICAgQFRocm93cyhXZWJEYXZFeGNlcHRpb246OmNsYXNzKQogICAgc3VzcGVuZCBmdW4gdXBsb2FkKGxvY2FsUGF0aDogU3RyaW5nLCBjb250ZW50VHlwZTogU3RyaW5nID0gREVGQVVMVF9DT05URU5UX1RZUEUpIHsKICAgICAgICB1cGxvYWQoRmlsZShsb2NhbFBhdGgpLCBjb250ZW50VHlwZSkKICAgIH0KCiAgICBAVGhyb3dzKFdlYkRhdkV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBzdXNwZW5kIGZ1biB1cGxvYWQoZmlsZTogRmlsZSwgY29udGVudFR5cGU6IFN0cmluZyA9IERFRkFVTFRfQ09OVEVOVF9UWVBFKSB7CiAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgd2l0aENvbnRleHQoSU8pIHsKICAgICAgICAgICAgICAgIGlmICghZmlsZS5leGlzdHMoKSkgdGhyb3cgV2ViRGF2RXhjZXB0aW9uKCLmlofku7bkuI3lrZjlnKgiKQogICAgICAgICAgICAgICAgLy8g5Yqh5b+F5rOo5oSPUmVxdWVzdEJvZHnkuI3opoHltYzlpZfvvIzkuI3nhLbkuIrkvKDml7blhoXlrrnlj6/og73kvJrooqvov73liqDlpJrkvZnnmoTmlofku7bkv6Hmga8KICAgICAgICAgICAgICAgIHZhbCBmaWxlQm9keSA9IGZpbGUuYXNSZXF1ZXN0Qm9keShjb250ZW50VHlwZS50b01lZGlhVHlwZSgpKQogICAgICAgICAgICAgICAgdmFsIHVybCA9IGh0dHBVcmwgPzogdGhyb3cgV2ViRGF2RXhjZXB0aW9uKCJ1cmzkuI3og73kuLrnqboiKQogICAgICAgICAgICAgICAgd2ViRGF2Q2xpZW50Lm5ld0NhbGxSZXNwb25zZSB7CiAgICAgICAgICAgICAgICAgICAgdXJsKHVybCkKICAgICAgICAgICAgICAgICAgICBwdXQoZmlsZUJvZHkpCiAgICAgICAgICAgICAgICB9LnVzZSB7CiAgICAgICAgICAgICAgICAgICAgY2hlY2tSZXN1bHQoaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgQXBwTG9nLnB1dCgiV2ViRGF25LiK5Lyg5aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgICAgIHRocm93IFdlYkRhdkV4Y2VwdGlvbigiV2ViRGF25LiK5Lyg5aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IikKICAgICAgICB9CiAgICB9CgogICAgQFRocm93cyhXZWJEYXZFeGNlcHRpb246OmNsYXNzKQogICAgc3VzcGVuZCBmdW4gdXBsb2FkKGJ5dGVBcnJheTogQnl0ZUFycmF5LCBjb250ZW50VHlwZTogU3RyaW5nID0gREVGQVVMVF9DT05URU5UX1RZUEUpIHsKICAgICAgICAvLyDliqHlv4Xms6jmhI9SZXF1ZXN0Qm9keeS4jeimgeW1jOWll++8jOS4jeeEtuS4iuS8oOaXtuWGheWuueWPr+iDveS8muiiq+i/veWKoOWkmuS9meeahOaWh+S7tuS/oeaBrwogICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHdpdGhDb250ZXh0KElPKSB7CiAgICAgICAgICAgICAgICB2YWwgZmlsZUJvZHkgPSBieXRlQXJyYXkudG9SZXF1ZXN0Qm9keShjb250ZW50VHlwZS50b01lZGlhVHlwZSgpKQogICAgICAgICAgICAgICAgdmFsIHVybCA9IGh0dHBVcmwgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJ1cmzkuI3og73kuLrnqboiKQogICAgICAgICAgICAgICAgd2ViRGF2Q2xpZW50Lm5ld0NhbGxSZXNwb25zZSB7CiAgICAgICAgICAgICAgICAgICAgdXJsKHVybCkKICAgICAgICAgICAgICAgICAgICBwdXQoZmlsZUJvZHkpCiAgICAgICAgICAgICAgICB9LnVzZSB7CiAgICAgICAgICAgICAgICAgICAgY2hlY2tSZXN1bHQoaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgQXBwTG9nLnB1dCgiV2ViRGF25LiK5Lyg5aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgICAgIHRocm93IFdlYkRhdkV4Y2VwdGlvbigiV2ViRGF25LiK5Lyg5aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IikKICAgICAgICB9CiAgICB9CgogICAgQFRocm93cyhXZWJEYXZFeGNlcHRpb246OmNsYXNzKQogICAgc3VzcGVuZCBmdW4gdXBsb2FkKHVyaTogVXJpLCBjb250ZW50VHlwZTogU3RyaW5nID0gREVGQVVMVF9DT05URU5UX1RZUEUpIHsKICAgICAgICAvLyDliqHlv4Xms6jmhI9SZXF1ZXN0Qm9keeS4jeimgeW1jOWll++8jOS4jeeEtuS4iuS8oOaXtuWGheWuueWPr+iDveS8muiiq+i/veWKoOWkmuS9meeahOaWh+S7tuS/oeaBrwogICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHdpdGhDb250ZXh0KElPKSB7CiAgICAgICAgICAgICAgICB2YWwgZmlsZUJvZHkgPSB1cmkudG9SZXF1ZXN0Qm9keShjb250ZW50VHlwZS50b01lZGlhVHlwZSgpKQogICAgICAgICAgICAgICAgdmFsIHVybCA9IGh0dHBVcmwgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJ1cmzkuI3og73kuLrnqboiKQogICAgICAgICAgICAgICAgd2ViRGF2Q2xpZW50Lm5ld0NhbGxSZXNwb25zZSB7CiAgICAgICAgICAgICAgICAgICAgdXJsKHVybCkKICAgICAgICAgICAgICAgICAgICBwdXQoZmlsZUJvZHkpCiAgICAgICAgICAgICAgICB9LnVzZSB7CiAgICAgICAgICAgICAgICAgICAgY2hlY2tSZXN1bHQoaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgQXBwTG9nLnB1dCgiV2ViRGF25LiK5Lyg5aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgICAgIHRocm93IFdlYkRhdkV4Y2VwdGlvbigiV2ViRGF25LiK5Lyg5aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IikKICAgICAgICB9CiAgICB9CgogICAgQFRocm93cyhXZWJEYXZFeGNlcHRpb246OmNsYXNzKQogICAgc3VzcGVuZCBmdW4gZG93bmxvYWRJbnB1dFN0cmVhbSgpOiBJbnB1dFN0cmVhbSB7CiAgICAgICAgdmFsIHVybCA9IGh0dHBVcmwgPzogdGhyb3cgV2ViRGF2RXhjZXB0aW9uKCJXZWJEYXbkuIvovb3lh7rplJlcbnVybOS4uuepuiIpCiAgICAgICAgdmFsIGJ5dGVTdHJlYW0gPSB3ZWJEYXZDbGllbnQubmV3Q2FsbFJlc3BvbnNlIHsKICAgICAgICAgICAgdXJsKHVybCkKICAgICAgICB9LmFwcGx5IHsKICAgICAgICAgICAgY2hlY2tSZXN1bHQodGhpcykKICAgICAgICB9LmJvZHkuYnl0ZVN0cmVhbSgpCiAgICAgICAgcmV0dXJuIGJ5dGVTdHJlYW0KICAgIH0KCiAgICAvKioKICAgICAqIOenu+mZpOaWh+S7ti/mlofku7blpLkKICAgICAqLwogICAgc3VzcGVuZCBmdW4gZGVsZXRlKCk6IEJvb2xlYW4gewogICAgICAgIHZhbCB1cmwgPSBodHRwVXJsID86IHJldHVybiBmYWxzZQogICAgICAgIC8v6Ziy5q2i5oql6ZSZCiAgICAgICAgcmV0dXJuIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHdlYkRhdkNsaWVudC5uZXdDYWxsUmVzcG9uc2UgewogICAgICAgICAgICAgICAgdXJsKHVybCkKICAgICAgICAgICAgICAgIG1ldGhvZCgiREVMRVRFIiwgbnVsbCkKICAgICAgICAgICAgfS51c2UgewogICAgICAgICAgICAgICAgY2hlY2tSZXN1bHQoaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgQXBwTG9nLnB1dCgiV2ViRGF25Yig6Zmk5aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgfS5pc1N1Y2Nlc3MKICAgIH0KCiAgICAvKioKICAgICAqIOajgOa1i+i/lOWbnue7k+aenOaYr+WQpuato+ehrgogICAgICovCiAgICBwcml2YXRlIGZ1biBjaGVja1Jlc3VsdChyZXNwb25zZTogUmVzcG9uc2UpIHsKICAgICAgICBpZiAoIXJlc3BvbnNlLmlzU3VjY2Vzc2Z1bCkgewogICAgICAgICAgICB2YWwgYm9keSA9IHJlc3BvbnNlLmJvZHkuc3RyaW5nKCkKICAgICAgICAgICAgaWYgKHJlc3BvbnNlLmNvZGUgPT0gNDAxKSB7CiAgICAgICAgICAgICAgICB2YWwgaGVhZGVycyA9IHJlc3BvbnNlLmhlYWRlcnMoIldXVy1BdXRoZW50aWNhdGUiKQogICAgICAgICAgICAgICAgdmFsIHN1cHBvcnRCYXNpY0F1dGggPSBoZWFkZXJzLmFueSB7CiAgICAgICAgICAgICAgICAgICAgaXQuc3RhcnRzV2l0aCgiQmFzaWMiLCBpZ25vcmVDYXNlID0gdHJ1ZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChoZWFkZXJzLmlzTm90RW1wdHkoKSAmJiAhc3VwcG9ydEJhc2ljQXV0aCkgewogICAgICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoIuacjeWKoeWZqOS4jeaUr+aMgUJhc2ljQXV0aOiupOivgSIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmIChyZXNwb25zZS5tZXNzYWdlLmlzTm90QmxhbmsoKSB8fCBib2R5LmlzQmxhbmsoKSkgewogICAgICAgICAgICAgICAgdGhyb3cgV2ViRGF2RXhjZXB0aW9uKCIke3VybH1cbiR7cmVzcG9uc2UuY29kZX06JHtyZXNwb25zZS5tZXNzYWdlfSIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGRvY3VtZW50ID0gSnNvdXAucGFyc2UoYm9keSkKICAgICAgICAgICAgdmFsIGV4Y2VwdGlvbiA9IGRvY3VtZW50LmdldEVsZW1lbnRzQnlUYWcoInM6ZXhjZXB0aW9uIikuZmlyc3RPck51bGwoKT8udGV4dCgpCiAgICAgICAgICAgIHZhbCBtZXNzYWdlID0gZG9jdW1lbnQuZ2V0RWxlbWVudHNCeVRhZygiczptZXNzYWdlIikuZmlyc3RPck51bGwoKT8udGV4dCgpCiAgICAgICAgICAgIGlmIChleGNlcHRpb24gPT0gIk9iamVjdE5vdEZvdW5kIikgewogICAgICAgICAgICAgICAgdGhyb3cgT2JqZWN0Tm90Rm91bmRFeGNlcHRpb24oCiAgICAgICAgICAgICAgICAgICAgbWVzc2FnZSA/OiAiJHBhdGggZG9lc24ndCBleGlzdC4gY29kZToke3Jlc3BvbnNlLmNvZGV9IgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHRocm93IFdlYkRhdkV4Y2VwdGlvbihtZXNzYWdlID86ICLmnKrnn6XplJnor68gY29kZToke3Jlc3BvbnNlLmNvZGV9IikKICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.lib.webdav
+
+import io.legado.app.help.http.dns.DnsScope
+import android.annotation.SuppressLint
+import android.net.Uri
+import cn.hutool.core.net.URLDecoder
+import io.legado.app.constant.AppLog
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.http.newCallResponse
+import io.legado.app.help.http.syncHttpClient as okHttpClient
+import io.legado.app.help.http.text
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import io.legado.app.model.analyzeRule.CustomUrl
+import io.legado.app.utils.NetworkUtils
+import io.legado.app.utils.findNS
+import io.legado.app.utils.findNSPrefix
+import io.legado.app.utils.printOnDebug
+import io.legado.app.utils.toRequestBody
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.withContext
+import okhttp3.HttpUrl.Companion.toHttpUrl
+import okhttp3.Interceptor
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.RequestBody.Companion.asRequestBody
+import okhttp3.RequestBody.Companion.toRequestBody
+import okhttp3.Response
+import org.intellij.lang.annotations.Language
+import org.jsoup.Jsoup
+import org.jsoup.parser.Parser
+import java.io.File
+import java.io.FileOutputStream
+import java.io.InputStream
+import java.net.MalformedURLException
+import java.net.URL
+import java.time.ZonedDateTime
+import java.time.format.DateTimeFormatter
+import java.util.concurrent.TimeUnit
+
+@Suppress("unused", "MemberVisibilityCanBePrivate")
+open class WebDav(
+    val path: String,
+    val authorization: Authorization
+) {
+    companion object {
+
+        fun fromPath(path: String): WebDav {
+            val id = AnalyzeUrl(path, dnsScope = DnsScope.SYNC).serverID ?: throw WebDavException("没有serverID")
+            val authorization = Authorization(id)
+            return WebDav(path, authorization)
+        }
+
+        @SuppressLint("DateTimeFormatter")
+        private val dateTimeFormatter = DateTimeFormatter.RFC_1123_DATE_TIME
+
+        // 指定返回哪些属性
+        @Language("xml")
+        private const val DIR =
+            """<?xml version="1.0"?>
+            <a:propfind xmlns:a="DAV:">
+                <a:prop>
+                    <a:displayname/>
+                    <a:resourcetype/>
+                    <a:getcontentlength/>
+                    <a:creationdate/>
+                    <a:getlastmodified/>
+                    %s
+                </a:prop>
+            </a:propfind>"""
+
+        @Language("xml")
+        private const val EXISTS =
+            """<?xml version="1.0"?>
+            <propfind xmlns="DAV:">
+               <prop>
+                  <resourcetype />
+               </prop>
+            </propfind>"""
+
+        private const val DEFAULT_CONTENT_TYPE = "application/octet-stream"
+    }
+
+
+    private val url: URL = URL(CustomUrl(path).getUrl())
+    private val httpUrl: String? by lazy {
+        val raw = url.toString()
+            .replace("davs://", "https://")
+            .replace("dav://", "http://")
+        return@lazy kotlin.runCatching {
+            raw.toHttpUrl().toString()
+        }.getOrNull()
+    }
+    private val webDavClient by lazy {
+        val authInterceptor = Interceptor { chain ->
+            var request = chain.request()
+            if (request.url.host.equals(host, true)) {
+                request = request
+                    .newBuilder()
+                    .header(authorization.name, authorization.data)
+                    .build()
+            }
+            chain.proceed(request)
+        }
+        okHttpClient.newBuilder().run {
+            callTimeout(0, TimeUnit.SECONDS)
+            interceptors().add(0, authInterceptor)
+            addNetworkInterceptor(authInterceptor)
+            build()
+        }
+    }
+    private val host: String?
+        get() = url.host?.let {
+            if (it.startsWith("[")) {
+                it.substring(1, it.lastIndex)
+            } else {
+                it
+            }
+        }
+
+    /**
+     * 获取当前url文件信息
+     */
+    @Throws(WebDavException::class)
+    suspend fun getWebDavFile(): WebDavFile? {
+        return propFindResponse(depth = 0)?.let {
+            parseBody(it).firstOrNull()
+        }
+    }
+
+    /**
+     * 列出当前路径下的文件
+     * @return 文件列表
+     */
+    @Throws(WebDavException::class)
+    suspend fun listFiles(): List<WebDavFile> {
+        propFindResponse()?.let { body ->
+            return parseBody(body).filter {
+                it.path != path
+            }
+        }
+        return emptyList()
+    }
+
+    /**
+     * @param propsList 指定列出文件的哪些属性
+     */
+    @Throws(WebDavException::class)
+    private suspend fun propFindResponse(
+        propsList: List<String> = emptyList(),
+        depth: Int = 1
+    ): String? {
+        val requestProps = StringBuilder()
+        for (p in propsList) {
+            requestProps.append("<a:").append(p).append("/>\n")
+        }
+        val requestPropsStr: String = if (requestProps.toString().isEmpty()) {
+            DIR.replace("%s", "")
+        } else {
+            String.format(DIR, requestProps.toString() + "\n")
+        }
+        val url = httpUrl ?: return null
+        return webDavClient.newCallResponse {
+            url(url)
+            addHeader("Depth", depth.toString())
+            // 添加RequestBody对象，可以只返回的属性。如果设为null，则会返回全部属性
+            // 注意：尽量手动指定需要返回的属性。若返回全部属性，可能后由于Prop.java里没有该属性名，而崩溃。
+            val requestBody = requestPropsStr.toRequestBody("text/plain".toMediaType())
+            method("PROPFIND", requestBody)
+        }.apply {
+            checkResult(this)
+        }.body.text()
+    }
+
+    /**
+     * 解析webDav返回的xml
+     */
+    private fun parseBody(s: String): List<WebDavFile> {
+        val list = ArrayList<WebDavFile>()
+        val document = kotlin.runCatching {
+            Jsoup.parse(s, Parser.xmlParser())
+        }.getOrElse {
+            Jsoup.parse(s)
+        }
+        val ns = document.findNSPrefix("DAV:")
+        val elements = document.findNS("response", ns)
+        val urlStr = httpUrl ?: return list
+        val baseUrl = NetworkUtils.getBaseUrl(urlStr)
+        for (element in elements) {
+            //依然是优化支持 caddy 自建的 WebDav ，其目录后缀都为“/”, 所以删除“/”的判定，不然无法获取该目录项
+            val href = element.findNS("href", ns)[0].text()
+            val hrefDecode = URLDecoder.decodeForPath(href, Charsets.UTF_8)
+            val fileName = hrefDecode.removeSuffix("/").substringAfterLast("/")
+            val webDavFile: WebDav
+            try {
+                val urlName = hrefDecode.ifEmpty {
+                    url.file.replace("/", "")
+                }
+                val displayName = element
+                    .findNS("displayname", ns)
+                    .firstOrNull()?.text()?.takeIf { it.isNotEmpty() }
+                    ?.let { URLDecoder.decodeForPath(it, Charsets.UTF_8) } ?: fileName
+                val contentType = element
+                    .findNS("getcontenttype", ns)
+                    .firstOrNull()?.text().orEmpty()
+                val resourceType = element
+                    .findNS("resourcetype", ns)
+                    .firstOrNull()?.html()?.trim().orEmpty()
+                val size = kotlin.runCatching {
+                    element.findNS("getcontentlength", ns)
+                        .firstOrNull()?.text()?.toLong() ?: 0
+                }.getOrDefault(0)
+                val lastModify: Long = kotlin.runCatching {
+                    element.findNS("getlastmodified", ns)
+                        .firstOrNull()?.text()?.let {
+                            ZonedDateTime.parse(it, dateTimeFormatter)
+                                .toInstant().toEpochMilli()
+                        }
+                }.getOrNull() ?: 0
+                var fullURL = NetworkUtils.getAbsoluteURL(baseUrl, hrefDecode)
+                if (WebDavFile.isDir(contentType, resourceType) && !fullURL.endsWith("/")) {
+                    fullURL += "/"
+                }
+                webDavFile = WebDavFile(
+                    fullURL,
+                    authorization,
+                    displayName = displayName,
+                    urlName = urlName,
+                    size = size,
+                    contentType = contentType,
+                    resourceType = resourceType,
+                    lastModify = lastModify
+                )
+                list.add(webDavFile)
+            } catch (e: MalformedURLException) {
+                e.printOnDebug()
+            }
+        }
+        return list
+    }
+
+    /**
+     * 文件是否存在
+     */
+    suspend fun exists(): Boolean {
+        val url = httpUrl ?: return false
+        return kotlin.runCatching {
+            return webDavClient.newCallResponse {
+                url(url)
+                addHeader("Depth", "0")
+                val requestBody = EXISTS.toRequestBody("application/xml".toMediaType())
+                method("PROPFIND", requestBody)
+            }.use { it.isSuccessful }
+        }.onFailure {
+            currentCoroutineContext().ensureActive()
+        }.getOrDefault(false)
+    }
+
+    /**
+     * 检查用户名密码是否有效
+     */
+    suspend fun check(): Boolean {
+        return kotlin.runCatching {
+            webDavClient.newCallResponse {
+                url(url)
+                addHeader("Depth", "0")
+                val requestBody = EXISTS.toRequestBody("application/xml".toMediaType())
+                method("PROPFIND", requestBody)
+            }.use { it.code != 401 }
+        }.onFailure {
+            currentCoroutineContext().ensureActive()
+        }.getOrDefault(true)
+    }
+
+    /**
+     * 根据自己的URL，在远程处创建对应的文件夹
+     * @return 是否创建成功
+     */
+    suspend fun makeAsDir(): Boolean {
+        val url = httpUrl ?: return false
+        //防止报错
+        return kotlin.runCatching {
+            if (!exists()) {
+                webDavClient.newCallResponse {
+                    url(url)
+                    method("MKCOL", null)
+                }.use {
+                    checkResult(it)
+                }
+            }
+        }.onFailure {
+            currentCoroutineContext().ensureActive()
+            AppLog.put("WebDav创建目录失败\n${it.localizedMessage}", it)
+        }.isSuccess
+    }
+
+    /**
+     * 下载到本地
+     * @param savedPath       本地的完整路径，包括最后的文件名
+     * @param replaceExisting 是否替换本地的同名文件
+     */
+    @Throws(WebDavException::class)
+    suspend fun downloadTo(savedPath: String, replaceExisting: Boolean) {
+        val file = File(savedPath)
+        if (file.exists() && !replaceExisting) {
+            return
+        }
+        downloadInputStream().use { byteStream ->
+            FileOutputStream(file).use {
+                byteStream.copyTo(it)
+            }
+        }
+    }
+
+    /**
+     * 下载文件,返回ByteArray
+     */
+    @Throws(WebDavException::class)
+    suspend fun download(): ByteArray {
+        return downloadInputStream().use {
+            it.readBytes()
+        }
+    }
+
+    /**
+     * 上传文件
+     */
+    @Throws(WebDavException::class)
+    suspend fun upload(localPath: String, contentType: String = DEFAULT_CONTENT_TYPE) {
+        upload(File(localPath), contentType)
+    }
+
+    @Throws(WebDavException::class)
+    suspend fun upload(file: File, contentType: String = DEFAULT_CONTENT_TYPE) {
+        kotlin.runCatching {
+            withContext(IO) {
+                if (!file.exists()) throw WebDavException("文件不存在")
+                // 务必注意RequestBody不要嵌套，不然上传时内容可能会被追加多余的文件信息
+                val fileBody = file.asRequestBody(contentType.toMediaType())
+                val url = httpUrl ?: throw WebDavException("url不能为空")
+                webDavClient.newCallResponse {
+                    url(url)
+                    put(fileBody)
+                }.use {
+                    checkResult(it)
+                }
+            }
+        }.onFailure {
+            currentCoroutineContext().ensureActive()
+            AppLog.put("WebDav上传失败\n${it.localizedMessage}", it)
+            throw WebDavException("WebDav上传失败\n${it.localizedMessage}")
+        }
+    }
+
+    @Throws(WebDavException::class)
+    suspend fun upload(byteArray: ByteArray, contentType: String = DEFAULT_CONTENT_TYPE) {
+        // 务必注意RequestBody不要嵌套，不然上传时内容可能会被追加多余的文件信息
+        kotlin.runCatching {
+            withContext(IO) {
+                val fileBody = byteArray.toRequestBody(contentType.toMediaType())
+                val url = httpUrl ?: throw NoStackTraceException("url不能为空")
+                webDavClient.newCallResponse {
+                    url(url)
+                    put(fileBody)
+                }.use {
+                    checkResult(it)
+                }
+            }
+        }.onFailure {
+            currentCoroutineContext().ensureActive()
+            AppLog.put("WebDav上传失败\n${it.localizedMessage}", it)
+            throw WebDavException("WebDav上传失败\n${it.localizedMessage}")
+        }
+    }
+
+    @Throws(WebDavException::class)
+    suspend fun upload(uri: Uri, contentType: String = DEFAULT_CONTENT_TYPE) {
+        // 务必注意RequestBody不要嵌套，不然上传时内容可能会被追加多余的文件信息
+        kotlin.runCatching {
+            withContext(IO) {
+                val fileBody = uri.toRequestBody(contentType.toMediaType())
+                val url = httpUrl ?: throw NoStackTraceException("url不能为空")
+                webDavClient.newCallResponse {
+                    url(url)
+                    put(fileBody)
+                }.use {
+                    checkResult(it)
+                }
+            }
+        }.onFailure {
+            currentCoroutineContext().ensureActive()
+            AppLog.put("WebDav上传失败\n${it.localizedMessage}", it)
+            throw WebDavException("WebDav上传失败\n${it.localizedMessage}")
+        }
+    }
+
+    @Throws(WebDavException::class)
+    suspend fun downloadInputStream(): InputStream {
+        val url = httpUrl ?: throw WebDavException("WebDav下载出错\nurl为空")
+        val byteStream = webDavClient.newCallResponse {
+            url(url)
+        }.apply {
+            checkResult(this)
+        }.body.byteStream()
+        return byteStream
+    }
+
+    /**
+     * 移除文件/文件夹
+     */
+    suspend fun delete(): Boolean {
+        val url = httpUrl ?: return false
+        //防止报错
+        return kotlin.runCatching {
+            webDavClient.newCallResponse {
+                url(url)
+                method("DELETE", null)
+            }.use {
+                checkResult(it)
+            }
+        }.onFailure {
+            currentCoroutineContext().ensureActive()
+            AppLog.put("WebDav删除失败\n${it.localizedMessage}", it)
+        }.isSuccess
+    }
+
+    /**
+     * 检测返回结果是否正确
+     */
+    private fun checkResult(response: Response) {
+        if (!response.isSuccessful) {
+            val body = response.body.string()
+            if (response.code == 401) {
+                val headers = response.headers("WWW-Authenticate")
+                val supportBasicAuth = headers.any {
+                    it.startsWith("Basic", ignoreCase = true)
+                }
+                if (headers.isNotEmpty() && !supportBasicAuth) {
+                    AppLog.put("服务器不支持BasicAuth认证")
+                }
+            }
+
+            if (response.message.isNotBlank() || body.isBlank()) {
+                throw WebDavException("${url}\n${response.code}:${response.message}")
+            }
+            val document = Jsoup.parse(body)
+            val exception = document.getElementsByTag("s:exception").firstOrNull()?.text()
+            val message = document.getElementsByTag("s:message").firstOrNull()?.text()
+            if (exception == "ObjectNotFound") {
+                throw ObjectNotFoundException(
+                    message ?: "$path doesn't exist. code:${response.code}"
+                )
+            }
+            throw WebDavException(message ?: "未知错误 code:${response.code}")
+        }
+    }
+
+}

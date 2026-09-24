@@ -1,1 +1,11 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCi8qKgogKiBBIGNvdmVyIGltYWdlIHNlbGVjdGVkIGZyb20gdGhlIHBhY2thZ2UgbWV0YWRhdGEgYW5kIHJlYWQgdGhyb3VnaCB0aGUgc2FtZQogKiBhcmNoaXZlIHVzZWQgYnkgdGhlIERpcmVjdCBFUFVCIHJlbmRlcmVyLgogKi8KZGF0YSBjbGFzcyBFcHViQ29yZUNvdmVyUmVzb3VyY2UoCiAgICB2YWwgcGF0aDogU3RyaW5nLAogICAgdmFsIG1lZGlhVHlwZTogU3RyaW5nPywKICAgIHZhbCBieXRlczogQnl0ZUFycmF5CikK
+package io.legado.app.model.localBook.epubcore.facade
+
+/**
+ * A cover image selected from the package metadata and read through the same
+ * archive used by the Direct EPUB renderer.
+ */
+data class EpubCoreCoverResource(
+    val path: String,
+    val mediaType: String?,
+    val bytes: ByteArray
+)

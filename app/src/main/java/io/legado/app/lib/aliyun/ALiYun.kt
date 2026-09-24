@@ -1,1 +1,10 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5hbGl5dW4KCm9iamVjdCBBTGlZdW4gewoKICAgIGZ1biBnZXRUb2tlbigpIHsKCiAgICB9CgoKfQ==
+package io.legado.app.lib.aliyun
+
+object ALiYun {
+
+    fun getToken() {
+
+    }
+
+
+}

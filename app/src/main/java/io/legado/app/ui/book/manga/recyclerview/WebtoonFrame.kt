@@ -1,1 +1,126 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EucmVjeWNsZXJ2aWV3CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUmVjdAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0RgppbXBvcnQgYW5kcm9pZC51dGlsLkF0dHJpYnV0ZVNldAppbXBvcnQgYW5kcm9pZC52aWV3Lkdlc3R1cmVEZXRlY3RvcgppbXBvcnQgYW5kcm9pZC52aWV3Lk1vdGlvbkV2ZW50CmltcG9ydCBhbmRyb2lkLnZpZXcuU2NhbGVHZXN0dXJlRGV0ZWN0b3IKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkZyYW1lTGF5b3V0CgpjbGFzcyBXZWJ0b29uRnJhbWUgOiBGcmFtZUxheW91dCB7CgogICAgY29uc3RydWN0b3IoY29udGV4dDogQ29udGV4dCkgOiBzdXBlcihjb250ZXh0KQogICAgY29uc3RydWN0b3IoY29udGV4dDogQ29udGV4dCwgYXR0cnM6IEF0dHJpYnV0ZVNldCkgOiBzdXBlcihjb250ZXh0LCBhdHRycykKICAgIGNvbnN0cnVjdG9yKGNvbnRleHQ6IENvbnRleHQsIGF0dHJzOiBBdHRyaWJ1dGVTZXQsIGRlZlN0eWxlOiBJbnQpIDogc3VwZXIoCiAgICAgICAgY29udGV4dCwKICAgICAgICBhdHRycywKICAgICAgICBkZWZTdHlsZQogICAgKQoKICAgIHByaXZhdGUgdmFsIHNjYWxlRGV0ZWN0b3IgPSBTY2FsZUdlc3R1cmVEZXRlY3Rvcihjb250ZXh0LCBTY2FsZUxpc3RlbmVyKCkpCiAgICBwcml2YXRlIHZhbCBmbGluZ0RldGVjdG9yID0gR2VzdHVyZURldGVjdG9yKGNvbnRleHQsIEZsaW5nTGlzdGVuZXIoKSkKCiAgICB2YXIgZG91YmxlVGFwWm9vbSA9IHRydWUKICAgICAgICBzZXQodmFsdWUpIHsKICAgICAgICAgICAgZmllbGQgPSB2YWx1ZQogICAgICAgICAgICByZWN5Y2xlcj8uZG91YmxlVGFwWm9vbSA9IHZhbHVlCiAgICAgICAgICAgIHNjYWxlRGV0ZWN0b3IuaXNRdWlja1NjYWxlRW5hYmxlZCA9IHZhbHVlCiAgICAgICAgfQoKICAgIHZhciBkaXNhYmxlTWFuZ2FTY2FsZSA9IGZhbHNlCgogICAgcHJpdmF0ZSB2YWwgcmVjeWNsZXI6IFdlYnRvb25SZWN5Y2xlclZpZXc/CiAgICAgICAgZ2V0KCkgPSBnZXRDaGlsZEF0KDApIGFzPyBXZWJ0b29uUmVjeWNsZXJWaWV3CgogICAgcHJpdmF0ZSB2YWwgbWNSZWN0ID0gUmVjdEYoKQogICAgcHJpdmF0ZSB2YWwgYmxSZWN0ID0gUmVjdEYoKQogICAgcHJpdmF0ZSB2YWwgYnJSZWN0ID0gUmVjdEYoKQoKICAgIHByaXZhdGUgdmFyIG1Ub3VjaE1pZGRsZTogKCgpIC0+IFVuaXQpPyA9IG51bGwKICAgIGZ1biBvblRvdWNoTWlkZGxlKGluaXQ6ICgpIC0+IFVuaXQpID0gYXBwbHkgeyB0aGlzLm1Ub3VjaE1pZGRsZSA9IGluaXQgfQogICAgcHJpdmF0ZSB2YXIgbU5leHRQYWdlOiAoKCkgLT4gVW5pdCk/ID0gbnVsbAogICAgZnVuIG9uTmV4dFBhZ2UoaW5pdDogKCkgLT4gVW5pdCkgPSBhcHBseSB7IHRoaXMubU5leHRQYWdlID0gaW5pdCB9CiAgICBwcml2YXRlIHZhciBtUHJldlBhZ2U6ICgoKSAtPiBVbml0KT8gPSBudWxsCiAgICBmdW4gb25QcmV2UGFnZShpbml0OiAoKSAtPiBVbml0KSA9IGFwcGx5IHsgdGhpcy5tUHJldlBhZ2UgPSBpbml0IH0KCiAgICB2YXIgZGlzYWJsZWRDbGlja1Njcm9sbCA9IGZhbHNlCgogICAgb3ZlcnJpZGUgZnVuIG9uQXR0YWNoZWRUb1dpbmRvdygpIHsKICAgICAgICBzdXBlci5vbkF0dGFjaGVkVG9XaW5kb3coKQogICAgICAgIHJlY3ljbGVyPy50YXBMaXN0ZW5lciA9IHsgZXYgLT4KICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICBtY1JlY3QuY29udGFpbnMoZXYucmF3WCwgZXYucmF3WSkgLT4gewogICAgICAgICAgICAgICAgICAgIG1Ub3VjaE1pZGRsZT8uaW52b2tlKCkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBibFJlY3QuY29udGFpbnMoZXYucmF3WCwgZXYucmF3WSkgJiYgIWRpc2FibGVkQ2xpY2tTY3JvbGwgLT4gewogICAgICAgICAgICAgICAgICAgIG1QcmV2UGFnZT8uaW52b2tlKCkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBiclJlY3QuY29udGFpbnMoZXYucmF3WCwgZXYucmF3WSkgJiYgIWRpc2FibGVkQ2xpY2tTY3JvbGwgLT4gewogICAgICAgICAgICAgICAgICAgIG1OZXh0UGFnZT8uaW52b2tlKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TaXplQ2hhbmdlZCh3OiBJbnQsIGg6IEludCwgb2xkdzogSW50LCBvbGRoOiBJbnQpIHsKICAgICAgICBzdXBlci5vblNpemVDaGFuZ2VkKHcsIGgsIG9sZHcsIG9sZGgpCiAgICAgICAgbWNSZWN0LnNldCh3aWR0aCAqIDAuMzNmLCBoZWlnaHQgKiAwLjMzZiwgd2lkdGggKiAwLjY2ZiwgaGVpZ2h0ICogMC42NmYpCiAgICAgICAgYmxSZWN0LnNldCgwZiwgaGVpZ2h0ICogMC42NmYsIHdpZHRoICogMC4zM2YsIGhlaWdodC50b0Zsb2F0KCkpCiAgICAgICAgYnJSZWN0LnNldCh3aWR0aCAqIDAuNjZmLCBoZWlnaHQgKiAwLjY2Ziwgd2lkdGgudG9GbG9hdCgpLCBoZWlnaHQudG9GbG9hdCgpKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBkaXNwYXRjaFRvdWNoRXZlbnQoZXY6IE1vdGlvbkV2ZW50KTogQm9vbGVhbiB7CiAgICAgICAgaWYgKCFkaXNhYmxlTWFuZ2FTY2FsZSkgewogICAgICAgICAgICBzY2FsZURldGVjdG9yLm9uVG91Y2hFdmVudChldikKICAgICAgICAgICAgZmxpbmdEZXRlY3Rvci5vblRvdWNoRXZlbnQoZXYpCiAgICAgICAgICAgIHZhbCByZWN5Y2xlclJlY3QgPSBSZWN0KCkKICAgICAgICAgICAgcmVjeWNsZXI/LmdldEhpdFJlY3QocmVjeWNsZXJSZWN0KSA/OiByZXR1cm4gc3VwZXIuZGlzcGF0Y2hUb3VjaEV2ZW50KGV2KQogICAgICAgICAgICByZWN5Y2xlclJlY3QuaW5zZXQoMSwgMSkKCiAgICAgICAgICAgIGlmIChyZWN5Y2xlclJlY3QucmlnaHQgPCByZWN5Y2xlclJlY3QubGVmdCB8fCByZWN5Y2xlclJlY3QuYm90dG9tIDwgcmVjeWNsZXJSZWN0LnRvcCkgewogICAgICAgICAgICAgICAgcmV0dXJuIHN1cGVyLmRpc3BhdGNoVG91Y2hFdmVudChldikKICAgICAgICAgICAgfQoKICAgICAgICAgICAgZXYuc2V0TG9jYXRpb24oCiAgICAgICAgICAgICAgICBldi54LmNvZXJjZUluKHJlY3ljbGVyUmVjdC5sZWZ0LnRvRmxvYXQoKSwgcmVjeWNsZXJSZWN0LnJpZ2h0LnRvRmxvYXQoKSksCiAgICAgICAgICAgICAgICBldi55LmNvZXJjZUluKHJlY3ljbGVyUmVjdC50b3AudG9GbG9hdCgpLCByZWN5Y2xlclJlY3QuYm90dG9tLnRvRmxvYXQoKSksCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHN1cGVyLmRpc3BhdGNoVG91Y2hFdmVudChldikKICAgIH0KCiAgICBpbm5lciBjbGFzcyBTY2FsZUxpc3RlbmVyIDogU2NhbGVHZXN0dXJlRGV0ZWN0b3IuU2ltcGxlT25TY2FsZUdlc3R1cmVMaXN0ZW5lcigpIHsKICAgICAgICBvdmVycmlkZSBmdW4gb25TY2FsZUJlZ2luKGRldGVjdG9yOiBTY2FsZUdlc3R1cmVEZXRlY3Rvcik6IEJvb2xlYW4gewogICAgICAgICAgICByZWN5Y2xlcj8ub25TY2FsZUJlZ2luKCkKICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBvblNjYWxlKGRldGVjdG9yOiBTY2FsZUdlc3R1cmVEZXRlY3Rvcik6IEJvb2xlYW4gewogICAgICAgICAgICByZWN5Y2xlcj8ub25TY2FsZShkZXRlY3Rvci5zY2FsZUZhY3RvcikKICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBvblNjYWxlRW5kKGRldGVjdG9yOiBTY2FsZUdlc3R1cmVEZXRlY3RvcikgewogICAgICAgICAgICByZWN5Y2xlcj8ub25TY2FsZUVuZCgpCiAgICAgICAgfQogICAgfQoKICAgIGlubmVyIGNsYXNzIEZsaW5nTGlzdGVuZXIgOiBHZXN0dXJlRGV0ZWN0b3IuU2ltcGxlT25HZXN0dXJlTGlzdGVuZXIoKSB7CiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRG93bihlOiBNb3Rpb25FdmVudCk6IEJvb2xlYW4gewogICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRmxpbmcoCiAgICAgICAgICAgIGUxOiBNb3Rpb25FdmVudD8sCiAgICAgICAgICAgIGUyOiBNb3Rpb25FdmVudCwKICAgICAgICAgICAgdmVsb2NpdHlYOiBGbG9hdCwKICAgICAgICAgICAgdmVsb2NpdHlZOiBGbG9hdCwKICAgICAgICApOiBCb29sZWFuIHsKICAgICAgICAgICAgcmV0dXJuIHJlY3ljbGVyPy56b29tRmxpbmcodmVsb2NpdHlYLnRvSW50KCksIHZlbG9jaXR5WS50b0ludCgpKSA/OiBmYWxzZQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.ui.book.manga.recyclerview
+
+import android.content.Context
+import android.graphics.Rect
+import android.graphics.RectF
+import android.util.AttributeSet
+import android.view.GestureDetector
+import android.view.MotionEvent
+import android.view.ScaleGestureDetector
+import android.widget.FrameLayout
+
+class WebtoonFrame : FrameLayout {
+
+    constructor(context: Context) : super(context)
+    constructor(context: Context, attrs: AttributeSet) : super(context, attrs)
+    constructor(context: Context, attrs: AttributeSet, defStyle: Int) : super(
+        context,
+        attrs,
+        defStyle
+    )
+
+    private val scaleDetector = ScaleGestureDetector(context, ScaleListener())
+    private val flingDetector = GestureDetector(context, FlingListener())
+
+    var doubleTapZoom = true
+        set(value) {
+            field = value
+            recycler?.doubleTapZoom = value
+            scaleDetector.isQuickScaleEnabled = value
+        }
+
+    var disableMangaScale = false
+
+    private val recycler: WebtoonRecyclerView?
+        get() = getChildAt(0) as? WebtoonRecyclerView
+
+    private val mcRect = RectF()
+    private val blRect = RectF()
+    private val brRect = RectF()
+
+    private var mTouchMiddle: (() -> Unit)? = null
+    fun onTouchMiddle(init: () -> Unit) = apply { this.mTouchMiddle = init }
+    private var mNextPage: (() -> Unit)? = null
+    fun onNextPage(init: () -> Unit) = apply { this.mNextPage = init }
+    private var mPrevPage: (() -> Unit)? = null
+    fun onPrevPage(init: () -> Unit) = apply { this.mPrevPage = init }
+
+    var disabledClickScroll = false
+
+    override fun onAttachedToWindow() {
+        super.onAttachedToWindow()
+        recycler?.tapListener = { ev ->
+            when {
+                mcRect.contains(ev.rawX, ev.rawY) -> {
+                    mTouchMiddle?.invoke()
+                }
+
+                blRect.contains(ev.rawX, ev.rawY) && !disabledClickScroll -> {
+                    mPrevPage?.invoke()
+                }
+
+                brRect.contains(ev.rawX, ev.rawY) && !disabledClickScroll -> {
+                    mNextPage?.invoke()
+                }
+            }
+        }
+    }
+
+    override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
+        super.onSizeChanged(w, h, oldw, oldh)
+        mcRect.set(width * 0.33f, height * 0.33f, width * 0.66f, height * 0.66f)
+        blRect.set(0f, height * 0.66f, width * 0.33f, height.toFloat())
+        brRect.set(width * 0.66f, height * 0.66f, width.toFloat(), height.toFloat())
+    }
+
+    override fun dispatchTouchEvent(ev: MotionEvent): Boolean {
+        if (!disableMangaScale) {
+            scaleDetector.onTouchEvent(ev)
+            flingDetector.onTouchEvent(ev)
+            val recyclerRect = Rect()
+            recycler?.getHitRect(recyclerRect) ?: return super.dispatchTouchEvent(ev)
+            recyclerRect.inset(1, 1)
+
+            if (recyclerRect.right < recyclerRect.left || recyclerRect.bottom < recyclerRect.top) {
+                return super.dispatchTouchEvent(ev)
+            }
+
+            ev.setLocation(
+                ev.x.coerceIn(recyclerRect.left.toFloat(), recyclerRect.right.toFloat()),
+                ev.y.coerceIn(recyclerRect.top.toFloat(), recyclerRect.bottom.toFloat()),
+            )
+        }
+        return super.dispatchTouchEvent(ev)
+    }
+
+    inner class ScaleListener : ScaleGestureDetector.SimpleOnScaleGestureListener() {
+        override fun onScaleBegin(detector: ScaleGestureDetector): Boolean {
+            recycler?.onScaleBegin()
+            return true
+        }
+
+        override fun onScale(detector: ScaleGestureDetector): Boolean {
+            recycler?.onScale(detector.scaleFactor)
+            return true
+        }
+
+        override fun onScaleEnd(detector: ScaleGestureDetector) {
+            recycler?.onScaleEnd()
+        }
+    }
+
+    inner class FlingListener : GestureDetector.SimpleOnGestureListener() {
+        override fun onDown(e: MotionEvent): Boolean {
+            return true
+        }
+
+        override fun onFling(
+            e1: MotionEvent?,
+            e2: MotionEvent,
+            velocityX: Float,
+            velocityY: Float,
+        ): Boolean {
+            return recycler?.zoomFling(velocityX.toInt(), velocityY.toInt()) ?: false
+        }
+    }
+}

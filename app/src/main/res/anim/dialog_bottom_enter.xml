@@ -1,1 +1,12 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNldCB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiPgogICAgPHRyYW5zbGF0ZQogICAgICAgIGFuZHJvaWQ6ZHVyYXRpb249IjE1MCIKICAgICAgICBhbmRyb2lkOmZyb21ZRGVsdGE9IjEwJSIKICAgICAgICBhbmRyb2lkOmludGVycG9sYXRvcj0iQGFuZHJvaWQ6aW50ZXJwb2xhdG9yL2Zhc3Rfb3V0X3Nsb3dfaW4iCiAgICAgICAgYW5kcm9pZDp0b1lEZWx0YT0iMCIgLz4KICAgIDxhbHBoYQogICAgICAgIGFuZHJvaWQ6ZHVyYXRpb249IjEyMCIKICAgICAgICBhbmRyb2lkOmZyb21BbHBoYT0iMCIKICAgICAgICBhbmRyb2lkOnRvQWxwaGE9IjEiIC8+Cjwvc2V0Pgo=
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android">
+    <translate
+        android:duration="150"
+        android:fromYDelta="10%"
+        android:interpolator="@android:interpolator/fast_out_slow_in"
+        android:toYDelta="0" />
+    <alpha
+        android:duration="120"
+        android:fromAlpha="0"
+        android:toAlpha="1" />
+</set>

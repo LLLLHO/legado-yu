@@ -1,1 +1,95 @@
-LyoKICogQ29weXJpZ2h0IChjKSAyMDA1LCAyMDExLCBPcmFjbGUgYW5kL29yIGl0cyBhZmZpbGlhdGVzLiBBbGwgcmlnaHRzIHJlc2VydmVkLgogKiBETyBOT1QgQUxURVIgT1IgUkVNT1ZFIENPUFlSSUdIVCBOT1RJQ0VTIE9SIFRISVMgRklMRSBIRUFERVIuCiAqCiAqIFRoaXMgY29kZSBpcyBmcmVlIHNvZnR3YXJlOyB5b3UgY2FuIHJlZGlzdHJpYnV0ZSBpdCBhbmQvb3IgbW9kaWZ5IGl0CiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgdmVyc2lvbiAyIG9ubHksIGFzCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLiAgT3JhY2xlIGRlc2lnbmF0ZXMgdGhpcwogKiBwYXJ0aWN1bGFyIGZpbGUgYXMgc3ViamVjdCB0byB0aGUgIkNsYXNzcGF0aCIgZXhjZXB0aW9uIGFzIHByb3ZpZGVkCiAqIGJ5IE9yYWNsZSBpbiB0aGUgTElDRU5TRSBmaWxlIHRoYXQgYWNjb21wYW5pZWQgdGhpcyBjb2RlLgogKgogKiBUaGlzIGNvZGUgaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQKICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yCiAqIEZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFLiAgU2VlIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZQogKiB2ZXJzaW9uIDIgZm9yIG1vcmUgZGV0YWlscyAoYSBjb3B5IGlzIGluY2x1ZGVkIGluIHRoZSBMSUNFTlNFIGZpbGUgdGhhdAogKiBhY2NvbXBhbmllZCB0aGlzIGNvZGUpLgogKgogKiBZb3Ugc2hvdWxkIGhhdmUgcmVjZWl2ZWQgYSBjb3B5IG9mIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZSB2ZXJzaW9uCiAqIDIgYWxvbmcgd2l0aCB0aGlzIHdvcms7IGlmIG5vdCwgd3JpdGUgdG8gdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbiwKICogSW5jLiwgNTEgRnJhbmtsaW4gU3QsIEZpZnRoIEZsb29yLCBCb3N0b24sIE1BIDAyMTEwLTEzMDEgVVNBLgogKgogKiBQbGVhc2UgY29udGFjdCBPcmFjbGUsIDUwMCBPcmFjbGUgUGFya3dheSwgUmVkd29vZCBTaG9yZXMsIENBIDk0MDY1IFVTQQogKiBvciB2aXNpdCB3d3cub3JhY2xlLmNvbSBpZiB5b3UgbmVlZCBhZGRpdGlvbmFsIGluZm9ybWF0aW9uIG9yIGhhdmUgYW55CiAqIHF1ZXN0aW9ucy4KICovCnBhY2thZ2UgY29tLnNjcmlwdC5yaGlubwoKaW1wb3J0IGNvbS5zY3JpcHQuSW52b2NhYmxlCmltcG9ydCBjb20uc2NyaXB0LlNjcmlwdEV4Y2VwdGlvbgppbXBvcnQgamF2YS5sYW5nLnJlZmxlY3QuSW52b2NhdGlvbkhhbmRsZXIKaW1wb3J0IGphdmEubGFuZy5yZWZsZWN0Lk1ldGhvZAppbXBvcnQgamF2YS5sYW5nLnJlZmxlY3QuUHJveHkKaW1wb3J0IGphdmEuc2VjdXJpdHkuQWNjZXNzQ29udHJvbENvbnRleHQKaW1wb3J0IGphdmEuc2VjdXJpdHkuQWNjZXNzQ29udHJvbGxlcgppbXBvcnQgamF2YS5zZWN1cml0eS5Qcml2aWxlZ2VkRXhjZXB0aW9uQWN0aW9uCgovKioKICogamF2YS5sYW5nLnJlZmxlY3QuUHJveHkgYmFzZWQgaW50ZXJmYWNlIGltcGxlbWVudG9yLiBUaGlzIGlzIG1lYW50CiAqIHRvIGJlIHVzZWQgdG8gaW1wbGVtZW50IEludm9jYWJsZS5nZXRJbnRlcmZhY2UuCiAqCiAqIEBhdXRob3IgTWlrZSBHcm9nYW4KICogQHNpbmNlIDEuNgogKi8KQFN1cHByZXNzKCJVTlVTRURfUEFSQU1FVEVSIikKb3BlbiBjbGFzcyBJbnRlcmZhY2VJbXBsZW1lbnRvcihwcml2YXRlIHZhbCBlbmdpbmU6IEludm9jYWJsZSkgewogICAgQFRocm93cyhTY3JpcHRFeGNlcHRpb246OmNsYXNzKQogICAgZnVuIDxUPiBnZXRJbnRlcmZhY2Uob2JqOiBBbnk/LCBjbGF6ejogQ2xhc3M8VD4/KTogVD8gewogICAgICAgIHJldHVybiBpZiAoY2xhenogIT0gbnVsbCAmJiBjbGF6ei5pc0ludGVyZmFjZSkgewogICAgICAgICAgICBpZiAoIWlzSW1wbGVtZW50ZWQob2JqLCBjbGF6eikpIHsKICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHZhbCBhY2NDb250ZXh0ID0gQWNjZXNzQ29udHJvbGxlci5nZXRDb250ZXh0KCkKICAgICAgICAgICAgICAgIGNsYXp6LmNhc3QoCiAgICAgICAgICAgICAgICAgICAgUHJveHkubmV3UHJveHlJbnN0YW5jZSgKICAgICAgICAgICAgICAgICAgICAgICAgY2xhenouY2xhc3NMb2FkZXIsCiAgICAgICAgICAgICAgICAgICAgICAgIGFycmF5T2Y8Q2xhc3M8Kj4+KGNsYXp6KSwKICAgICAgICAgICAgICAgICAgICAgICAgSW50ZXJmYWNlSW1wbGVtZW50b3JJbnZvY2F0aW9uSGFuZGxlcihvYmosIGFjY0NvbnRleHQpCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJpbnRlcmZhY2UgQ2xhc3MgZXhwZWN0ZWQiKQogICAgICAgIH0KICAgIH0KCiAgICBwcm90ZWN0ZWQgb3BlbiBmdW4gaXNJbXBsZW1lbnRlZChvYmo6IEFueT8sIGNsYXp6OiBDbGFzczwqPik6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgQFRocm93cyhTY3JpcHRFeGNlcHRpb246OmNsYXNzKQogICAgcHJvdGVjdGVkIG9wZW4gZnVuIGNvbnZlcnRSZXN1bHQobWV0aG9kOiBNZXRob2Q/LCByZXM6IEFueT8pOiBBbnk/IHsKICAgICAgICByZXR1cm4gcmVzCiAgICB9CgogICAgQFRocm93cyhTY3JpcHRFeGNlcHRpb246OmNsYXNzKQogICAgcHJvdGVjdGVkIGZ1biBjb252ZXJ0QXJndW1lbnRzKG1ldGhvZDogTWV0aG9kPywgYXJnczogQXJyYXk8QW55Pik6IEFycmF5PEFueT4gewogICAgICAgIHJldHVybiBhcmdzCiAgICB9CgogICAgcHJpdmF0ZSBpbm5lciBjbGFzcyBJbnRlcmZhY2VJbXBsZW1lbnRvckludm9jYXRpb25IYW5kbGVyKAogICAgICAgIHByaXZhdGUgdmFsIG9iajogQW55PywKICAgICAgICBwcml2YXRlIHZhbCBhY2NDb250ZXh0OiBBY2Nlc3NDb250cm9sQ29udGV4dAogICAgKSA6IEludm9jYXRpb25IYW5kbGVyIHsKCiAgICAgICAgQFRocm93cyhUaHJvd2FibGU6OmNsYXNzKQogICAgICAgIG92ZXJyaWRlIGZ1biBpbnZva2UocHJveHk6IEFueSwgbWV0aG9kOiBNZXRob2QsIGFyZ3M6IEFycmF5PEFueT4pOiBBbnk/IHsKICAgICAgICAgICAgdmFsIGZpbmFsQXJncyA9IGNvbnZlcnRBcmd1bWVudHMobWV0aG9kLCBhcmdzKQogICAgICAgICAgICB2YWwgcmVzdWx0ID0gQWNjZXNzQ29udHJvbGxlci5kb1ByaXZpbGVnZWQoUHJpdmlsZWdlZEV4Y2VwdGlvbkFjdGlvbiB7CiAgICAgICAgICAgICAgICBpZiAob2JqID09IG51bGwpIGVuZ2luZS5pbnZva2VGdW5jdGlvbihtZXRob2QubmFtZSwgKmZpbmFsQXJncykKICAgICAgICAgICAgICAgIGVsc2UgZW5naW5lLmludm9rZU1ldGhvZChvYmosIG1ldGhvZC5uYW1lLCAqZmluYWxBcmdzKQogICAgICAgICAgICB9LCBhY2NDb250ZXh0KQogICAgICAgICAgICByZXR1cm4gY29udmVydFJlc3VsdChtZXRob2QsIHJlc3VsdCkKICAgICAgICB9CgogICAgfQp9
+/*
+ * Copyright (c) 2005, 2011, Oracle and/or its affiliates. All rights reserved.
+ * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
+ *
+ * This code is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU General Public License version 2 only, as
+ * published by the Free Software Foundation.  Oracle designates this
+ * particular file as subject to the "Classpath" exception as provided
+ * by Oracle in the LICENSE file that accompanied this code.
+ *
+ * This code is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
+ * version 2 for more details (a copy is included in the LICENSE file that
+ * accompanied this code).
+ *
+ * You should have received a copy of the GNU General Public License version
+ * 2 along with this work; if not, write to the Free Software Foundation,
+ * Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA.
+ *
+ * Please contact Oracle, 500 Oracle Parkway, Redwood Shores, CA 94065 USA
+ * or visit www.oracle.com if you need additional information or have any
+ * questions.
+ */
+package com.script.rhino
+
+import com.script.Invocable
+import com.script.ScriptException
+import java.lang.reflect.InvocationHandler
+import java.lang.reflect.Method
+import java.lang.reflect.Proxy
+import java.security.AccessControlContext
+import java.security.AccessController
+import java.security.PrivilegedExceptionAction
+
+/**
+ * java.lang.reflect.Proxy based interface implementor. This is meant
+ * to be used to implement Invocable.getInterface.
+ *
+ * @author Mike Grogan
+ * @since 1.6
+ */
+@Suppress("UNUSED_PARAMETER")
+open class InterfaceImplementor(private val engine: Invocable) {
+    @Throws(ScriptException::class)
+    fun <T> getInterface(obj: Any?, clazz: Class<T>?): T? {
+        return if (clazz != null && clazz.isInterface) {
+            if (!isImplemented(obj, clazz)) {
+                null
+            } else {
+                val accContext = AccessController.getContext()
+                clazz.cast(
+                    Proxy.newProxyInstance(
+                        clazz.classLoader,
+                        arrayOf<Class<*>>(clazz),
+                        InterfaceImplementorInvocationHandler(obj, accContext)
+                    )
+                )
+            }
+        } else {
+            throw IllegalArgumentException("interface Class expected")
+        }
+    }
+
+    protected open fun isImplemented(obj: Any?, clazz: Class<*>): Boolean {
+        return true
+    }
+
+    @Throws(ScriptException::class)
+    protected open fun convertResult(method: Method?, res: Any?): Any? {
+        return res
+    }
+
+    @Throws(ScriptException::class)
+    protected fun convertArguments(method: Method?, args: Array<Any>): Array<Any> {
+        return args
+    }
+
+    private inner class InterfaceImplementorInvocationHandler(
+        private val obj: Any?,
+        private val accContext: AccessControlContext
+    ) : InvocationHandler {
+
+        @Throws(Throwable::class)
+        override fun invoke(proxy: Any, method: Method, args: Array<Any>): Any? {
+            val finalArgs = convertArguments(method, args)
+            val result = AccessController.doPrivileged(PrivilegedExceptionAction {
+                if (obj == null) engine.invokeFunction(method.name, *finalArgs)
+                else engine.invokeMethod(obj, method.name, *finalArgs)
+            }, accContext)
+            return convertResult(method, result)
+        }
+
+    }
+}

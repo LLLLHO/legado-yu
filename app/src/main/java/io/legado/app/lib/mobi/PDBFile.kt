@@ -1,1 +1,49 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpCgppbXBvcnQgYW5kcm9pZC5vcy5QYXJjZWxGaWxlRGVzY3JpcHRvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS51dGlscy5yZWFkU3RyaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLnV0aWxzLnJlYWRVSW50MTYKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkudXRpbHMucmVhZFVJbnQzMgppbXBvcnQgamF2YS5pby5GaWxlSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEubmlvLkJ5dGVCdWZmZXIKaW1wb3J0IGphdmEubmlvLmNoYW5uZWxzLkZpbGVDaGFubmVsCgpjbGFzcyBQREJGaWxlKHByaXZhdGUgdmFsIHBmZDogUGFyY2VsRmlsZURlc2NyaXB0b3IpIHsKICAgIHByaXZhdGUgdmFsIGZjOiBGaWxlQ2hhbm5lbCA9IEZpbGVJbnB1dFN0cmVhbShwZmQuZmlsZURlc2NyaXB0b3IpLmNoYW5uZWwKICAgIHByaXZhdGUgdmFsIG9mZnNldHM6IEludEFycmF5CiAgICB2YWwgbmFtZTogU3RyaW5nCiAgICB2YWwgdHlwZTogU3RyaW5nCiAgICB2YWwgY3JlYXRvcjogU3RyaW5nCiAgICB2YWwgcmVjb3JkQ291bnQ6IEludAoKICAgIGluaXQgewogICAgICAgIHZhciBidWZmZXIgPSBCeXRlQnVmZmVyLmFsbG9jYXRlKDc5KQogICAgICAgIGZjLnJlYWQoYnVmZmVyKQogICAgICAgIG5hbWUgPSBidWZmZXIucmVhZFN0cmluZygwLCAzMikKICAgICAgICB0eXBlID0gYnVmZmVyLnJlYWRTdHJpbmcoNjAsIDQpCiAgICAgICAgY3JlYXRvciA9IGJ1ZmZlci5yZWFkU3RyaW5nKDY0LCA0KQogICAgICAgIHJlY29yZENvdW50ID0gYnVmZmVyLnJlYWRVSW50MTYoNzYpCgogICAgICAgIGJ1ZmZlciA9IEJ5dGVCdWZmZXIuYWxsb2NhdGUocmVjb3JkQ291bnQgKiA4KQogICAgICAgIGZjLnJlYWQoYnVmZmVyLCA3OCkKICAgICAgICBvZmZzZXRzID0gSW50QXJyYXkocmVjb3JkQ291bnQpIHsKICAgICAgICAgICAgYnVmZmVyLnJlYWRVSW50MzIoaXQgKiA4KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZ2V0UmVjb3JkRGF0YShpbmRleDogSW50KTogQnl0ZUJ1ZmZlciB7CiAgICAgICAgaWYgKGluZGV4ICFpbiAwLi48cmVjb3JkQ291bnQpIHsKICAgICAgICAgICAgdGhyb3cgSW5kZXhPdXRPZkJvdW5kc0V4Y2VwdGlvbigiUmVjb3JkIGluZGV4IG91dCBvZiBib3VuZHMiKQogICAgICAgIH0KICAgICAgICB2YWwgbGVuID0gb2Zmc2V0cy5nZXRPckVsc2UoaW5kZXggKyAxKSB7IGZjLnNpemUoKS50b0ludCgpIH0gLSBvZmZzZXRzW2luZGV4XQogICAgICAgIHZhbCBidWZmZXIgPSBCeXRlQnVmZmVyLmFsbG9jYXRlKGxlbikKICAgICAgICBmYy5yZWFkKGJ1ZmZlciwgb2Zmc2V0c1tpbmRleF0udG9Mb25nKCkpCiAgICAgICAgcmV0dXJuIGJ1ZmZlcgogICAgfQoKICAgIGZ1biBjbG9zZSgpIHsKICAgICAgICBmYy5jbG9zZSgpCiAgICAgICAgcGZkLmNsb3NlKCkKICAgIH0KCn0K
+package io.legado.app.lib.mobi
+
+import android.os.ParcelFileDescriptor
+import io.legado.app.lib.mobi.utils.readString
+import io.legado.app.lib.mobi.utils.readUInt16
+import io.legado.app.lib.mobi.utils.readUInt32
+import java.io.FileInputStream
+import java.nio.ByteBuffer
+import java.nio.channels.FileChannel
+
+class PDBFile(private val pfd: ParcelFileDescriptor) {
+    private val fc: FileChannel = FileInputStream(pfd.fileDescriptor).channel
+    private val offsets: IntArray
+    val name: String
+    val type: String
+    val creator: String
+    val recordCount: Int
+
+    init {
+        var buffer = ByteBuffer.allocate(79)
+        fc.read(buffer)
+        name = buffer.readString(0, 32)
+        type = buffer.readString(60, 4)
+        creator = buffer.readString(64, 4)
+        recordCount = buffer.readUInt16(76)
+
+        buffer = ByteBuffer.allocate(recordCount * 8)
+        fc.read(buffer, 78)
+        offsets = IntArray(recordCount) {
+            buffer.readUInt32(it * 8)
+        }
+    }
+
+    fun getRecordData(index: Int): ByteBuffer {
+        if (index !in 0..<recordCount) {
+            throw IndexOutOfBoundsException("Record index out of bounds")
+        }
+        val len = offsets.getOrElse(index + 1) { fc.size().toInt() } - offsets[index]
+        val buffer = ByteBuffer.allocate(len)
+        fc.read(buffer, offsets[index].toLong())
+        return buffer
+    }
+
+    fun close() {
+        fc.close()
+        pfd.close()
+    }
+
+}

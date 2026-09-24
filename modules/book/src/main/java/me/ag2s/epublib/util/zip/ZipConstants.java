@@ -1,1 +1,61 @@
-CgpwYWNrYWdlIG1lLmFnMnMuZXB1YmxpYi51dGlsLnppcDsKCmludGVyZmFjZSBaaXBDb25zdGFudHMgewogICAgLyogVGhlIGxvY2FsIGZpbGUgaGVhZGVyICovCiAgICBpbnQgTE9DSERSID0gMzA7CiAgICBpbnQgTE9DU0lHID0gJ1AnIHwgKCdLJyA8PCA4KSB8ICgzIDw8IDE2KSB8ICg0IDw8IDI0KTsKCiAgICBpbnQgTE9DVkVSID0gNDsKICAgIGludCBMT0NGTEcgPSA2OwogICAgaW50IExPQ0hPVyA9IDg7CiAgICBpbnQgTE9DVElNID0gMTA7CiAgICBpbnQgTE9DQ1JDID0gMTQ7CiAgICBpbnQgTE9DU0laID0gMTg7CiAgICBpbnQgTE9DTEVOID0gMjI7CiAgICBpbnQgTE9DTkFNID0gMjY7CiAgICBpbnQgTE9DRVhUID0gMjg7CgogICAgLyogVGhlIERhdGEgZGVzY3JpcHRvciAqLwogICAgaW50IEVYVFNJRyA9ICdQJyB8ICgnSycgPDwgOCkgfCAoNyA8PCAxNikgfCAoOCA8PCAyNCk7CiAgICBpbnQgRVhUSERSID0gMTY7CgogICAgaW50IEVYVENSQyA9IDQ7CiAgICBpbnQgRVhUU0laID0gODsKICAgIGludCBFWFRMRU4gPSAxMjsKCiAgICAvKiBUaGUgY2VudHJhbCBkaXJlY3RvcnkgZmlsZSBoZWFkZXIgKi8KICAgIGludCBDRU5TSUcgPSAnUCcgfCAoJ0snIDw8IDgpIHwgKDEgPDwgMTYpIHwgKDIgPDwgMjQpOwogICAgaW50IENFTkhEUiA9IDQ2OwoKICAgIGludCBDRU5WRU0gPSA0OwogICAgaW50IENFTlZFUiA9IDY7CiAgICBpbnQgQ0VORkxHID0gODsKICAgIGludCBDRU5IT1cgPSAxMDsKICAgIGludCBDRU5USU0gPSAxMjsKICAgIGludCBDRU5DUkMgPSAxNjsKICAgIGludCBDRU5TSVogPSAyMDsKICAgIGludCBDRU5MRU4gPSAyNDsKICAgIGludCBDRU5OQU0gPSAyODsKICAgIGludCBDRU5FWFQgPSAzMDsKICAgIGludCBDRU5DT00gPSAzMjsKICAgIGludCBDRU5EU0sgPSAzNDsKICAgIGludCBDRU5BVFQgPSAzNjsKICAgIGludCBDRU5BVFggPSAzODsKICAgIGludCBDRU5PRkYgPSA0MjsKCiAgICAvKiBUaGUgZW50cmllcyBpbiB0aGUgZW5kIG9mIGNlbnRyYWwgZGlyZWN0b3J5ICovCiAgICBpbnQgRU5EU0lHID0gJ1AnIHwgKCdLJyA8PCA4KSB8ICg1IDw8IDE2KSB8ICg2IDw8IDI0KTsKICAgIGludCBFTkRIRFIgPSAyMjsKCiAgICAvKiBUaGUgZm9sbG93aW5nIHR3byBmaWVsZHMgYXJlIG1pc3NpbmcgaW4gU1VOIEpESyAqLwogICAgaW50IEVORE5SRCA9IDQ7CiAgICBpbnQgRU5ERENEID0gNjsKICAgIGludCBFTkRTVUIgPSA4OwogICAgaW50IEVORFRPVCA9IDEwOwogICAgaW50IEVORFNJWiA9IDEyOwogICAgaW50IEVORE9GRiA9IDE2OwogICAgaW50IEVORENPTSA9IDIwOwp9Cgo=
+
+
+package me.ag2s.epublib.util.zip;
+
+interface ZipConstants {
+    /* The local file header */
+    int LOCHDR = 30;
+    int LOCSIG = 'P' | ('K' << 8) | (3 << 16) | (4 << 24);
+
+    int LOCVER = 4;
+    int LOCFLG = 6;
+    int LOCHOW = 8;
+    int LOCTIM = 10;
+    int LOCCRC = 14;
+    int LOCSIZ = 18;
+    int LOCLEN = 22;
+    int LOCNAM = 26;
+    int LOCEXT = 28;
+
+    /* The Data descriptor */
+    int EXTSIG = 'P' | ('K' << 8) | (7 << 16) | (8 << 24);
+    int EXTHDR = 16;
+
+    int EXTCRC = 4;
+    int EXTSIZ = 8;
+    int EXTLEN = 12;
+
+    /* The central directory file header */
+    int CENSIG = 'P' | ('K' << 8) | (1 << 16) | (2 << 24);
+    int CENHDR = 46;
+
+    int CENVEM = 4;
+    int CENVER = 6;
+    int CENFLG = 8;
+    int CENHOW = 10;
+    int CENTIM = 12;
+    int CENCRC = 16;
+    int CENSIZ = 20;
+    int CENLEN = 24;
+    int CENNAM = 28;
+    int CENEXT = 30;
+    int CENCOM = 32;
+    int CENDSK = 34;
+    int CENATT = 36;
+    int CENATX = 38;
+    int CENOFF = 42;
+
+    /* The entries in the end of central directory */
+    int ENDSIG = 'P' | ('K' << 8) | (5 << 16) | (6 << 24);
+    int ENDHDR = 22;
+
+    /* The following two fields are missing in SUN JDK */
+    int ENDNRD = 4;
+    int ENDDCD = 6;
+    int ENDSUB = 8;
+    int ENDTOT = 10;
+    int ENDSIZ = 12;
+    int ENDOFF = 16;
+    int ENDCOM = 20;
+}
+

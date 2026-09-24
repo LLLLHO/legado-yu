@@ -1,1 +1,69 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLklnbm9yZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnBhcmNlbGl6ZS5JZ25vcmVkT25QYXJjZWwKCgpARW50aXR5KAogICAgdGFibGVOYW1lID0gInJzc1N0YXJzIiwKICAgIHByaW1hcnlLZXlzID0gWyJvcmlnaW4iLCAibGluayJdCikKZGF0YSBjbGFzcyBSc3NTdGFyKAogICAgb3ZlcnJpZGUgdmFyIG9yaWdpbjogU3RyaW5nID0gIiIsCiAgICB2YXIgc29ydDogU3RyaW5nID0gIiIsCiAgICB2YXIgdGl0bGU6IFN0cmluZyA9ICIiLAogICAgdmFyIHN0YXJUaW1lOiBMb25nID0gMCwKICAgIG92ZXJyaWRlIHZhciBsaW5rOiBTdHJpbmcgPSAiIiwKICAgIHZhciBwdWJEYXRlOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciBkZXNjcmlwdGlvbjogU3RyaW5nPyA9IG51bGwsCiAgICB2YXIgY29udGVudDogU3RyaW5nPyA9IG51bGwsCiAgICB2YXIgaW1hZ2U6IFN0cmluZz8gPSBudWxsLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIum7mOiupOWIhue7hCIpCiAgICB2YXIgZ3JvdXA6IFN0cmluZyA9ICLpu5jorqTliIbnu4QiLAogICAgb3ZlcnJpZGUgdmFyIHZhcmlhYmxlOiBTdHJpbmc/ID0gbnVsbCwKICAgIC8qKuexu+WeiyAw572R6aG177yMMeWbvueJh++8jDLop4bpopEqKi8KICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhciB0eXBlOiBJbnQgPSAwLAogICAgLyoq6ZiF6K+76L+b5bqmKiovCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgZHVyUG9zOiBJbnQgPSAwCikgOiBCYXNlUnNzQXJ0aWNsZSB7CgogICAgQGRlbGVnYXRlOlRyYW5zaWVudAogICAgQGRlbGVnYXRlOklnbm9yZQogICAgQElnbm9yZWRPblBhcmNlbAogICAgb3ZlcnJpZGUgdmFsIHZhcmlhYmxlTWFwIGJ5IGxhenkgewogICAgICAgIEdTT04uZnJvbUpzb25PYmplY3Q8SGFzaE1hcDxTdHJpbmcsIFN0cmluZz4+KHZhcmlhYmxlKS5nZXRPck51bGwoKSA/OiBoYXNoTWFwT2YoKQogICAgfQoKICAgIGZ1biB0b1Jzc0FydGljbGUoKSA9IFJzc0FydGljbGUoCiAgICAgICAgb3JpZ2luID0gb3JpZ2luLAogICAgICAgIHNvcnQgPSBzb3J0LAogICAgICAgIHRpdGxlID0gdGl0bGUsCiAgICAgICAgbGluayA9IGxpbmssCiAgICAgICAgcHViRGF0ZSA9IHB1YkRhdGUsCiAgICAgICAgZGVzY3JpcHRpb24gPSBkZXNjcmlwdGlvbiwKICAgICAgICBjb250ZW50ID0gY29udGVudCwKICAgICAgICBpbWFnZSA9IGltYWdlLAogICAgICAgIGdyb3VwID0gZ3JvdXAsCiAgICAgICAgdmFyaWFibGUgPSB2YXJpYWJsZSwKICAgICAgICB0eXBlID0gdHlwZSwKICAgICAgICBkdXJQb3MgPSBkdXJQb3MKICAgICkKCiAgICBmdW4gdG9SZWNvcmQoKSA9IFJzc1JlYWRSZWNvcmQoCiAgICAgICAgb3JpZ2luID0gb3JpZ2luLAogICAgICAgIHNvcnQgPSBzb3J0LAogICAgICAgIHRpdGxlID0gdGl0bGUsCiAgICAgICAgcmVhZFRpbWUgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKICAgICAgICByZWNvcmQgPSBsaW5rLAogICAgICAgIGltYWdlID0gaW1hZ2UsCiAgICAgICAgdHlwZSA9IHR5cGUsCiAgICAgICAgZHVyUG9zID0gZHVyUG9zLAogICAgICAgIHB1YkRhdGUgPSBwdWJEYXRlCiAgICApCn0K
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Ignore
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import kotlinx.parcelize.IgnoredOnParcel
+
+
+@Entity(
+    tableName = "rssStars",
+    primaryKeys = ["origin", "link"]
+)
+data class RssStar(
+    override var origin: String = "",
+    var sort: String = "",
+    var title: String = "",
+    var starTime: Long = 0,
+    override var link: String = "",
+    var pubDate: String? = null,
+    var description: String? = null,
+    var content: String? = null,
+    var image: String? = null,
+    @ColumnInfo(defaultValue = "默认分组")
+    var group: String = "默认分组",
+    override var variable: String? = null,
+    /**类型 0网页，1图片，2视频**/
+    @ColumnInfo(defaultValue = "0")
+    var type: Int = 0,
+    /**阅读进度**/
+    @ColumnInfo(defaultValue = "0")
+    var durPos: Int = 0
+) : BaseRssArticle {
+
+    @delegate:Transient
+    @delegate:Ignore
+    @IgnoredOnParcel
+    override val variableMap by lazy {
+        GSON.fromJsonObject<HashMap<String, String>>(variable).getOrNull() ?: hashMapOf()
+    }
+
+    fun toRssArticle() = RssArticle(
+        origin = origin,
+        sort = sort,
+        title = title,
+        link = link,
+        pubDate = pubDate,
+        description = description,
+        content = content,
+        image = image,
+        group = group,
+        variable = variable,
+        type = type,
+        durPos = durPos
+    )
+
+    fun toRecord() = RssReadRecord(
+        origin = origin,
+        sort = sort,
+        title = title,
+        readTime = System.currentTimeMillis(),
+        record = link,
+        image = image,
+        type = type,
+        durPos = durPos,
+        pubDate = pubDate
+    )
+}

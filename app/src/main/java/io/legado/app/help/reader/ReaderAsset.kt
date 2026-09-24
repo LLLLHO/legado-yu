@@ -1,1 +1,25 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCgpAS2VlcApkYXRhIGNsYXNzIFJlYWRlckFzc2V0KAogICAgdmFsIGlkOiBTdHJpbmcsCiAgICB2YWwgbmFtZTogU3RyaW5nLAogICAgdmFsIGtpbmQ6IFN0cmluZywKICAgIHZhbCBtaW1lVHlwZTogU3RyaW5nLAogICAgdmFsIGV4dGVuc2lvbjogU3RyaW5nLAogICAgdmFsIHNpemU6IExvbmcsCiAgICB2YWwgd2lkdGg6IEludCA9IDAsCiAgICB2YWwgaGVpZ2h0OiBJbnQgPSAwCikKCkBLZWVwCmRhdGEgY2xhc3MgUmVhZGVyQXNzZXRGb2xkZXIodmFsIGlkOiBTdHJpbmcsIHZhbCBuYW1lOiBTdHJpbmcsIHZhbCB1cmk6IFN0cmluZykKCkBLZWVwCmRhdGEgY2xhc3MgUmVhZGVyQXNzZXRMaWJyYXJ5KAogICAgdmFsIHZlcnNpb246IEludCA9IDEsCiAgICB2YWwgYXNzZXRzOiBMaXN0PFJlYWRlckFzc2V0PiA9IGVtcHR5TGlzdCgpLAogICAgdmFsIGZvbGRlcnM6IExpc3Q8UmVhZGVyQXNzZXRGb2xkZXI+ID0gZW1wdHlMaXN0KCkKKQo=
+package io.legado.app.help.reader
+
+import androidx.annotation.Keep
+
+@Keep
+data class ReaderAsset(
+    val id: String,
+    val name: String,
+    val kind: String,
+    val mimeType: String,
+    val extension: String,
+    val size: Long,
+    val width: Int = 0,
+    val height: Int = 0
+)
+
+@Keep
+data class ReaderAssetFolder(val id: String, val name: String, val uri: String)
+
+@Keep
+data class ReaderAssetLibrary(
+    val version: Int = 1,
+    val assets: List<ReaderAsset> = emptyList(),
+    val folders: List<ReaderAssetFolder> = emptyList()
+)

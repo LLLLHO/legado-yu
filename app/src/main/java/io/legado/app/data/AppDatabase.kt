@@ -1,1 +1,372 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGVudFZhbHVlcwppbXBvcnQgYW5kcm9pZC5kYXRhYmFzZS5zcWxpdGUuU1FMaXRlRGF0YWJhc2UKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWQudXRpbC5Mb2cKaW1wb3J0IGFuZHJvaWR4LnJvb20uQXV0b01pZ3JhdGlvbgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYXRhYmFzZQppbXBvcnQgYW5kcm9pZHgucm9vbS5Sb29tCmltcG9ydCBhbmRyb2lkeC5yb29tLlJvb21EYXRhYmFzZQppbXBvcnQgYW5kcm9pZHguc3FsaXRlLmRiLlN1cHBvcnRTUUxpdGVEYXRhYmFzZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmRhby5BaUFnZW50RGFvCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLkFpTWVtb3J5RGFvCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLkFpUmVhZEFsb3VkUm9sZUNhY2hlRGFvCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLkFpR2VuZXJhdGVkSW1hZ2VEYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uQWlJbWFnZUdyb3VwRGFvCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLkFpUmVhZEFsb3VkVXNhZ2VSZWNvcmREYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uQXV0b1Rhc2tSdWxlRGFvCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLkJvb2tBaUNoYXB0ZXJTdW1tYXJ5RGFvCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLkJvb2tDaGFwdGVyRGFvCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLkJvb2tDaGFyYWN0ZXJEYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uQm9va0RhbwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmRhby5Cb29rR3JvdXBEYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uQm9va1NvdXJjZURhbwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmRhby5Cb29rbWFya0RhbwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmRhby5DYWNoZURhbwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmRhby5Db29raWVEYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uRGljdFJ1bGVEYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uSHR0cFRUU0RhbwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmRhby5LZXlib2FyZEFzc2lzdHNEYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uUGFyYWdyYXBoUnVsZURhbwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmRhby5SZWFkQWxvdWRCZ21EYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uUmVhZEFsb3VkU3BlYWtlckdyb3VwRGFvCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLlJlYWRNZW51Q3VzdG9tQnV0dG9uRGFvCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLlJlYWRSZWNlbnRCb29rRGFvCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLlJlYWRSZWNvcmREYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uUmVhZFJlY29yZERhaWx5RGFvCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLlJlcGxhY2VSdWxlRGFvCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLlJzc0FydGljbGVEYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uUnNzUmVhZFJlY29yZERhbwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmRhby5Sc3NTb3VyY2VEYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uUnNzU3RhckRhbwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmRhby5SdWxlU3ViRGFvCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLlNlYXJjaEJvb2tEYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uU2VhcmNoS2V5d29yZERhbwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmRhby5TZXJ2ZXJEYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uVHh0VG9jUnVsZURhbwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkFpQWdlbnRKb2IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5BaUFnZW50U2Vzc2lvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkFpQWdlbnRUcmFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkFpR2VuZXJhdGVkSW1hZ2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5BaUltYWdlR3JvdXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5BaU1lbW9yeUZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQWlNZW1vcnlGcmFnbWVudEZ0cwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkFpTWVtb3J5SXRlbQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkFpTWVtb3J5SXRlbUZ0cwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkFpUmVhZEFsb3VkUm9sZUNhY2hlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQWlSZWFkQWxvdWRVc2FnZVJlY29yZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rQWlDaGFwdGVyU3VtbWFyeQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXJhY3RlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFyYWN0ZXJSZWxhdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tHcm91cAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tQYXJhZ3JhcGhSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tTb3VyY2VQYXJ0CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va21hcmsKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5DYWNoZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkNvb2tpZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkRpY3RSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuSHR0cFRUUwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLktleWJvYXJkQXNzaXN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUGFyYWdyYXBoUnVsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlBhcmFncmFwaFJ1bGVWYXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5SZWFkQWxvdWRCZ21Bc3NpZ25tZW50Q2FjaGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5SZWFkQWxvdWRCZ21Hcm91cAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJlYWRBbG91ZEJnbVRyYWNrCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUmVhZEFsb3VkU3BlYWtlckdyb3VwCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUmVhZEFsb3VkU3BlYWtlckdyb3VwSXRlbQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJlYWRNZW51Q3VzdG9tQnV0dG9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUmVhZFJlY2VudEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5SZWFkUmVjb3JkCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUmVhZFJlY29yZERhaWx5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUmVwbGFjZVJ1bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NBcnRpY2xlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUnNzUmVhZFJlY29yZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJzc1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJzc1N0YXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5SdWxlU3ViCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuU2VhcmNoQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlNlYXJjaEtleXdvcmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5TZXJ2ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5UeHRUb2NSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuRGVmYXVsdERhdGEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQXV0b1Rhc2tSdWxlCmltcG9ydCBvcmcuaW50ZWxsaWoubGFuZy5hbm5vdGF0aW9ucy5MYW5ndWFnZQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCgp2YWwgYXBwRGIgYnkgbGF6eSB7CiAgICBSb29tLmRhdGFiYXNlQnVpbGRlcihhcHBDdHgsIEFwcERhdGFiYXNlOjpjbGFzcy5qYXZhLCBBcHBEYXRhYmFzZS5EQVRBQkFTRV9OQU1FKQogICAgICAgIC5mYWxsYmFja1RvRGVzdHJ1Y3RpdmVNaWdyYXRpb25Gcm9tKGZhbHNlLCAxLCAyLCAzLCA0LCA1LCA2LCA3LCA4LCA5KQogICAgICAgIC5hZGRNaWdyYXRpb25zKCpEYXRhYmFzZU1pZ3JhdGlvbnMubWlncmF0aW9ucykKICAgICAgICAuYWxsb3dNYWluVGhyZWFkUXVlcmllcygpCiAgICAgICAgLmFkZENhbGxiYWNrKEFwcERhdGFiYXNlLmRiQ2FsbGJhY2spCiAgICAgICAgLmJ1aWxkKCkKfQoKQERhdGFiYXNlKAogICAgdmVyc2lvbiA9IDExMywKICAgIGV4cG9ydFNjaGVtYSA9IHRydWUsCiAgICBlbnRpdGllcyA9IFtCb29rOjpjbGFzcywgQm9va0dyb3VwOjpjbGFzcywgQm9va1NvdXJjZTo6Y2xhc3MsIEJvb2tDaGFwdGVyOjpjbGFzcywKICAgICAgICBSZXBsYWNlUnVsZTo6Y2xhc3MsIFNlYXJjaEJvb2s6OmNsYXNzLCBTZWFyY2hLZXl3b3JkOjpjbGFzcywgQ29va2llOjpjbGFzcywKICAgICAgICBSc3NTb3VyY2U6OmNsYXNzLCBCb29rbWFyazo6Y2xhc3MsIFJzc0FydGljbGU6OmNsYXNzLCBSc3NSZWFkUmVjb3JkOjpjbGFzcywKICAgICAgICBSc3NTdGFyOjpjbGFzcywgVHh0VG9jUnVsZTo6Y2xhc3MsIFJlYWRSZWNvcmQ6OmNsYXNzLCBSZWFkUmVjb3JkRGFpbHk6OmNsYXNzLAogICAgICAgIEh0dHBUVFM6OmNsYXNzLCBDYWNoZTo6Y2xhc3MsCiAgICAgICAgUnVsZVN1Yjo6Y2xhc3MsIERpY3RSdWxlOjpjbGFzcywgS2V5Ym9hcmRBc3Npc3Q6OmNsYXNzLCBTZXJ2ZXI6OmNsYXNzLAogICAgICAgIFJlYWRSZWNlbnRCb29rOjpjbGFzcywgUGFyYWdyYXBoUnVsZTo6Y2xhc3MsIEJvb2tQYXJhZ3JhcGhSdWxlOjpjbGFzcywKICAgICAgICBQYXJhZ3JhcGhSdWxlVmFyOjpjbGFzcywgUmVhZE1lbnVDdXN0b21CdXR0b246OmNsYXNzLAogICAgICAgIEFpSW1hZ2VHcm91cDo6Y2xhc3MsIEFpR2VuZXJhdGVkSW1hZ2U6OmNsYXNzLAogICAgICAgIEJvb2tDaGFyYWN0ZXI6OmNsYXNzLCBCb29rQ2hhcmFjdGVyUmVsYXRpb246OmNsYXNzLAogICAgICAgIEJvb2tBaUNoYXB0ZXJTdW1tYXJ5OjpjbGFzcywgQWlSZWFkQWxvdWRSb2xlQ2FjaGU6OmNsYXNzLAogICAgICAgIFJlYWRBbG91ZEJnbUdyb3VwOjpjbGFzcywgUmVhZEFsb3VkQmdtVHJhY2s6OmNsYXNzLCBSZWFkQWxvdWRCZ21Bc3NpZ25tZW50Q2FjaGU6OmNsYXNzLAogICAgICAgIFJlYWRBbG91ZFNwZWFrZXJHcm91cDo6Y2xhc3MsIFJlYWRBbG91ZFNwZWFrZXJHcm91cEl0ZW06OmNsYXNzLAogICAgICAgIEFpUmVhZEFsb3VkVXNhZ2VSZWNvcmQ6OmNsYXNzLAogICAgICAgIEFpQWdlbnRTZXNzaW9uOjpjbGFzcywgQWlBZ2VudEpvYjo6Y2xhc3MsIEFpQWdlbnRUcmFjZTo6Y2xhc3MsCiAgICAgICAgQWlNZW1vcnlJdGVtOjpjbGFzcywgQWlNZW1vcnlGcmFnbWVudDo6Y2xhc3MsIEFpTWVtb3J5SXRlbUZ0czo6Y2xhc3MsIEFpTWVtb3J5RnJhZ21lbnRGdHM6OmNsYXNzLAogICAgICAgIEF1dG9UYXNrUnVsZTo6Y2xhc3NdLAogICAgdmlld3MgPSBbQm9va1NvdXJjZVBhcnQ6OmNsYXNzXSwKICAgIGF1dG9NaWdyYXRpb25zID0gWwogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDQzLCB0byA9IDQ0KSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA0NCwgdG8gPSA0NSksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gNDUsIHRvID0gNDYpLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDQ2LCB0byA9IDQ3KSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA0NywgdG8gPSA0OCksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gNDgsIHRvID0gNDkpLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDQ5LCB0byA9IDUwKSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA1MCwgdG8gPSA1MSksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gNTEsIHRvID0gNTIpLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDUyLCB0byA9IDUzKSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA1MywgdG8gPSA1NCksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gNTQsIHRvID0gNTUsIHNwZWMgPSBEYXRhYmFzZU1pZ3JhdGlvbnMuTWlncmF0aW9uXzU0XzU1OjpjbGFzcyksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gNTUsIHRvID0gNTYpLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDU2LCB0byA9IDU3KSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA1NywgdG8gPSA1OCksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gNTgsIHRvID0gNTkpLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDU5LCB0byA9IDYwKSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA2MCwgdG8gPSA2MSksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gNjEsIHRvID0gNjIpLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDYyLCB0byA9IDYzKSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA2MywgdG8gPSA2NCksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gNjQsIHRvID0gNjUsIHNwZWMgPSBEYXRhYmFzZU1pZ3JhdGlvbnMuTWlncmF0aW9uXzY0XzY1OjpjbGFzcyksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gNjUsIHRvID0gNjYpLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDY2LCB0byA9IDY3KSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA2NywgdG8gPSA2OCksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gNjgsIHRvID0gNjkpLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDY5LCB0byA9IDcwKSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA3MCwgdG8gPSA3MSksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gNzEsIHRvID0gNzIpLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDcyLCB0byA9IDczKSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA3MywgdG8gPSA3NCksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gNzQsIHRvID0gNzUpLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDc1LCB0byA9IDc2KSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA3NiwgdG8gPSA3NyksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gNzcsIHRvID0gNzgpLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDc4LCB0byA9IDc5KSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA3OSwgdG8gPSA4MCksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gODAsIHRvID0gODEsIHNwZWMgPSBEYXRhYmFzZU1pZ3JhdGlvbnMuTWlncmF0aW9uXzgwXzgxOjpjbGFzcyksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gODEsIHRvID0gODIpLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDgyLCB0byA9IDgzKSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA4MywgdG8gPSA4NCwgc3BlYyA9IERhdGFiYXNlTWlncmF0aW9ucy5NaWdyYXRpb25fODNfODQ6OmNsYXNzKSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA4NCwgdG8gPSA4NSwgc3BlYyA9IERhdGFiYXNlTWlncmF0aW9ucy5NaWdyYXRpb25fODRfODU6OmNsYXNzKSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA4NSwgdG8gPSA4NiksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gODYsIHRvID0gODcpLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDg3LCB0byA9IDg4KSwKICAgICAgICBBdXRvTWlncmF0aW9uKGZyb20gPSA4OCwgdG8gPSA4OSksCiAgICAgICAgQXV0b01pZ3JhdGlvbihmcm9tID0gODksIHRvID0gOTApLAogICAgICAgIEF1dG9NaWdyYXRpb24oZnJvbSA9IDkyLCB0byA9IDkzKQogICAgXQopCmFic3RyYWN0IGNsYXNzIEFwcERhdGFiYXNlIDogUm9vbURhdGFiYXNlKCkgewoKICAgIGFic3RyYWN0IHZhbCBib29rRGFvOiBCb29rRGFvCiAgICBhYnN0cmFjdCB2YWwgYm9va0dyb3VwRGFvOiBCb29rR3JvdXBEYW8KICAgIGFic3RyYWN0IHZhbCBib29rU291cmNlRGFvOiBCb29rU291cmNlRGFvCiAgICBhYnN0cmFjdCB2YWwgYm9va0NoYXB0ZXJEYW86IEJvb2tDaGFwdGVyRGFvCiAgICBhYnN0cmFjdCB2YWwgYm9va0NoYXJhY3RlckRhbzogQm9va0NoYXJhY3RlckRhbwogICAgYWJzdHJhY3QgdmFsIHJlcGxhY2VSdWxlRGFvOiBSZXBsYWNlUnVsZURhbwogICAgYWJzdHJhY3QgdmFsIHNlYXJjaEJvb2tEYW86IFNlYXJjaEJvb2tEYW8KICAgIGFic3RyYWN0IHZhbCBzZWFyY2hLZXl3b3JkRGFvOiBTZWFyY2hLZXl3b3JkRGFvCiAgICBhYnN0cmFjdCB2YWwgcnNzU291cmNlRGFvOiBSc3NTb3VyY2VEYW8KICAgIGFic3RyYWN0IHZhbCBib29rbWFya0RhbzogQm9va21hcmtEYW8KICAgIGFic3RyYWN0IHZhbCByc3NBcnRpY2xlRGFvOiBSc3NBcnRpY2xlRGFvCiAgICBhYnN0cmFjdCB2YWwgcnNzU3RhckRhbzogUnNzU3RhckRhbwogICAgYWJzdHJhY3QgdmFsIHJzc1JlYWRSZWNvcmREYW86IFJzc1JlYWRSZWNvcmREYW8KICAgIGFic3RyYWN0IHZhbCBjb29raWVEYW86IENvb2tpZURhbwogICAgYWJzdHJhY3QgdmFsIHR4dFRvY1J1bGVEYW86IFR4dFRvY1J1bGVEYW8KICAgIGFic3RyYWN0IHZhbCByZWFkUmVjb3JkRGFvOiBSZWFkUmVjb3JkRGFvCiAgICBhYnN0cmFjdCB2YWwgcmVhZFJlY29yZERhaWx5RGFvOiBSZWFkUmVjb3JkRGFpbHlEYW8KICAgIGFic3RyYWN0IHZhbCByZWFkUmVjZW50Qm9va0RhbzogUmVhZFJlY2VudEJvb2tEYW8KICAgIGFic3RyYWN0IHZhbCBodHRwVFRTRGFvOiBIdHRwVFRTRGFvCiAgICBhYnN0cmFjdCB2YWwgY2FjaGVEYW86IENhY2hlRGFvCiAgICBhYnN0cmFjdCB2YWwgcnVsZVN1YkRhbzogUnVsZVN1YkRhbwogICAgYWJzdHJhY3QgdmFsIGRpY3RSdWxlRGFvOiBEaWN0UnVsZURhbwogICAgYWJzdHJhY3QgdmFsIGtleWJvYXJkQXNzaXN0c0RhbzogS2V5Ym9hcmRBc3Npc3RzRGFvCiAgICBhYnN0cmFjdCB2YWwgc2VydmVyRGFvOiBTZXJ2ZXJEYW8KICAgIGFic3RyYWN0IHZhbCBwYXJhZ3JhcGhSdWxlRGFvOiBQYXJhZ3JhcGhSdWxlRGFvCiAgICBhYnN0cmFjdCB2YWwgcmVhZE1lbnVDdXN0b21CdXR0b25EYW86IFJlYWRNZW51Q3VzdG9tQnV0dG9uRGFvCiAgICBhYnN0cmFjdCB2YWwgYWlJbWFnZUdyb3VwRGFvOiBBaUltYWdlR3JvdXBEYW8KICAgIGFic3RyYWN0IHZhbCBhaUdlbmVyYXRlZEltYWdlRGFvOiBBaUdlbmVyYXRlZEltYWdlRGFvCiAgICBhYnN0cmFjdCB2YWwgYm9va0FpQ2hhcHRlclN1bW1hcnlEYW86IEJvb2tBaUNoYXB0ZXJTdW1tYXJ5RGFvCiAgICBhYnN0cmFjdCB2YWwgYWlSZWFkQWxvdWRSb2xlQ2FjaGVEYW86IEFpUmVhZEFsb3VkUm9sZUNhY2hlRGFvCiAgICBhYnN0cmFjdCB2YWwgcmVhZEFsb3VkQmdtRGFvOiBSZWFkQWxvdWRCZ21EYW8KICAgIGFic3RyYWN0IHZhbCByZWFkQWxvdWRTcGVha2VyR3JvdXBEYW86IFJlYWRBbG91ZFNwZWFrZXJHcm91cERhbwogICAgYWJzdHJhY3QgdmFsIGFpUmVhZEFsb3VkVXNhZ2VSZWNvcmREYW86IEFpUmVhZEFsb3VkVXNhZ2VSZWNvcmREYW8KICAgIGFic3RyYWN0IHZhbCBhaUFnZW50RGFvOiBBaUFnZW50RGFvCiAgICBhYnN0cmFjdCB2YWwgYWlNZW1vcnlEYW86IEFpTWVtb3J5RGFvCiAgICBhYnN0cmFjdCB2YWwgYXV0b1Rhc2tSdWxlRGFvOiBBdXRvVGFza1J1bGVEYW8KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKCiAgICAgICAgY29uc3QgdmFsIERBVEFCQVNFX05BTUUgPSAibGVnYWRvLmRiIgoKICAgICAgICBjb25zdCB2YWwgQk9PS19UQUJMRV9OQU1FID0gImJvb2tzIgogICAgICAgIGNvbnN0IHZhbCBCT09LX1NPVVJDRV9UQUJMRV9OQU1FID0gImJvb2tfc291cmNlcyIKICAgICAgICBjb25zdCB2YWwgUlNTX1NPVVJDRV9UQUJMRV9OQU1FID0gInJzc1NvdXJjZXMiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTWF4Qm9va1RleHRGaWVsZExlbmd0aCA9IDI2Ml8xNDQKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNYXhCb29rVXJsRmllbGRMZW5ndGggPSAzMl83NjgKCiAgICAgICAgdmFsIGRiQ2FsbGJhY2sgPSBvYmplY3QgOiBDYWxsYmFjaygpIHsKCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShkYjogU3VwcG9ydFNRTGl0ZURhdGFiYXNlKSB7CiAgICAgICAgICAgICAgICAvLyDlj6rlnKggQVBJIOe6p+WIqyAyMyAoTWFyc2htYWxsb3cpIOWPiuS7peS4iueJiOacrOWwneivleiuvue9ruWMuuWfn+iuvue9rgogICAgICAgICAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk0pIHsKICAgICAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgICAgICBMb2cuZCgiQXBwRGF0YWJhc2VDYWxsYmFjayIsICLlh4blpIcg6K6+572uIGxvY2FsZSBmb3IgQVBJICR7QnVpbGQuVkVSU0lPTi5TREtfSU5UfS4uLiIpCiAgICAgICAgICAgICAgICAgICAgICAgIGRiLnNldExvY2FsZShMb2NhbGUuQ0hJTkVTRSkKICAgICAgICAgICAgICAgICAgICAgICAgLy8g5ZyoIDIxIOS4iuaKpemUme+8jOS9huaXoOazleaLpuaIqgogICAgICAgICAgICAgICAgICAgICAgICBMb2cuZCgiQXBwRGF0YWJhc2VDYWxsYmFjayIsICLmiJDlip8g6K6+572uIGxvY2FsZSBmb3IgQVBJICR7QnVpbGQuVkVSU0lPTi5TREtfSU5UfS4iKQogICAgICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgICAgICBMb2cuZSgiQXBwRGF0YWJhc2VDYWxsYmFjayIsICLplJnor68g6K6+572uIGxvY2FsZSBpbiBvbkNyZWF0ZSBmb3IgQVBJICR7QnVpbGQuVkVSU0lPTi5TREtfSU5UfSIsIGUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBMb2cuaSgiQXBwRGF0YWJhc2VDYWxsYmFjayIsICLot7Pov4cgc2V0TG9jYWxlIGZvciBBUEkgJHtCdWlsZC5WRVJTSU9OLlNES19JTlR9IChiZWxvdyBNKS4iKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25PcGVuKGRiOiBTdXBwb3J0U1FMaXRlRGF0YWJhc2UpIHsKICAgICAgICAgICAgICAgIEBMYW5ndWFnZSgic3FsIikKICAgICAgICAgICAgICAgIHZhbCBpbnNlcnRCb29rR3JvdXBBbGxTcWwgPSAiIiIKICAgICAgICAgICAgICAgICAgICBpbnNlcnQgaW50byBib29rX2dyb3Vwcyhncm91cElkLCBncm91cE5hbWUsICdvcmRlcicsIHNob3cpIAogICAgICAgICAgICAgICAgICAgIHNlbGVjdCAke0Jvb2tHcm91cC5JZEFsbH0sICflhajpg6gnLCAtMTAsIDEKICAgICAgICAgICAgICAgICAgICB3aGVyZSBub3QgZXhpc3RzIChzZWxlY3QgKiBmcm9tIGJvb2tfZ3JvdXBzIHdoZXJlIGdyb3VwSWQgPSAke0Jvb2tHcm91cC5JZEFsbH0pCiAgICAgICAgICAgICAgICAiIiIudHJpbUluZGVudCgpCiAgICAgICAgICAgICAgICBkYi5leGVjU1FMKGluc2VydEJvb2tHcm91cEFsbFNxbCkKICAgICAgICAgICAgICAgIEBMYW5ndWFnZSgic3FsIikKICAgICAgICAgICAgICAgIHZhbCBpbnNlcnRCb29rR3JvdXBMb2NhbFNxbCA9ICIiIgogICAgICAgICAgICAgICAgICAgIGluc2VydCBpbnRvIGJvb2tfZ3JvdXBzKGdyb3VwSWQsIGdyb3VwTmFtZSwgJ29yZGVyJywgZW5hYmxlUmVmcmVzaCwgc2hvdykgCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0ICR7Qm9va0dyb3VwLklkTG9jYWx9LCAn5pys5ZywJywgLTksIDAsIDEKICAgICAgICAgICAgICAgICAgICB3aGVyZSBub3QgZXhpc3RzIChzZWxlY3QgKiBmcm9tIGJvb2tfZ3JvdXBzIHdoZXJlIGdyb3VwSWQgPSAke0Jvb2tHcm91cC5JZExvY2FsfSkKICAgICAgICAgICAgICAgICIiIi50cmltSW5kZW50KCkKICAgICAgICAgICAgICAgIGRiLmV4ZWNTUUwoaW5zZXJ0Qm9va0dyb3VwTG9jYWxTcWwpCiAgICAgICAgICAgICAgICBATGFuZ3VhZ2UoInNxbCIpCiAgICAgICAgICAgICAgICB2YWwgaW5zZXJ0Qm9va0dyb3VwTXVzaWNTcWwgPSAiIiIKICAgICAgICAgICAgICAgICAgICBpbnNlcnQgaW50byBib29rX2dyb3Vwcyhncm91cElkLCBncm91cE5hbWUsICdvcmRlcicsIHNob3cpIAogICAgICAgICAgICAgICAgICAgIHNlbGVjdCAke0Jvb2tHcm91cC5JZEF1ZGlvfSwgJ+mfs+mikScsIC04LCAxCiAgICAgICAgICAgICAgICAgICAgd2hlcmUgbm90IGV4aXN0cyAoc2VsZWN0ICogZnJvbSBib29rX2dyb3VwcyB3aGVyZSBncm91cElkID0gJHtCb29rR3JvdXAuSWRBdWRpb30pCiAgICAgICAgICAgICAgICAiIiIudHJpbUluZGVudCgpCiAgICAgICAgICAgICAgICBkYi5leGVjU1FMKGluc2VydEJvb2tHcm91cE11c2ljU3FsKQogICAgICAgICAgICAgICAgQExhbmd1YWdlKCJzcWwiKQogICAgICAgICAgICAgICAgdmFsIGluc2VydEJvb2tHcm91cE5ldE5vbmVHcm91cFNxbCA9ICIiIgogICAgICAgICAgICAgICAgICAgIGluc2VydCBpbnRvIGJvb2tfZ3JvdXBzKGdyb3VwSWQsIGdyb3VwTmFtZSwgJ29yZGVyJywgc2hvdykgCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0ICR7Qm9va0dyb3VwLklkTmV0Tm9uZX0sICfnvZHnu5zmnKrliIbnu4QnLCAtNywgMQogICAgICAgICAgICAgICAgICAgIHdoZXJlIG5vdCBleGlzdHMgKHNlbGVjdCAqIGZyb20gYm9va19ncm91cHMgd2hlcmUgZ3JvdXBJZCA9ICR7Qm9va0dyb3VwLklkTmV0Tm9uZX0pCiAgICAgICAgICAgICAgICAiIiIudHJpbUluZGVudCgpCiAgICAgICAgICAgICAgICBkYi5leGVjU1FMKGluc2VydEJvb2tHcm91cE5ldE5vbmVHcm91cFNxbCkKICAgICAgICAgICAgICAgIEBMYW5ndWFnZSgic3FsIikKICAgICAgICAgICAgICAgIHZhbCBpbnNlcnRCb29rR3JvdXBMb2NhbE5vbmVHcm91cFNxbCA9ICIiIgogICAgICAgICAgICAgICAgICAgIGluc2VydCBpbnRvIGJvb2tfZ3JvdXBzKGdyb3VwSWQsIGdyb3VwTmFtZSwgJ29yZGVyJywgc2hvdykgCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0ICR7Qm9va0dyb3VwLklkTG9jYWxOb25lfSwgJ+acrOWcsOacquWIhue7hCcsIC02LCAwCiAgICAgICAgICAgICAgICAgICAgd2hlcmUgbm90IGV4aXN0cyAoc2VsZWN0ICogZnJvbSBib29rX2dyb3VwcyB3aGVyZSBncm91cElkID0gJHtCb29rR3JvdXAuSWRMb2NhbE5vbmV9KQogICAgICAgICAgICAgICAgIiIiLnRyaW1JbmRlbnQoKQogICAgICAgICAgICAgICAgZGIuZXhlY1NRTChpbnNlcnRCb29rR3JvdXBMb2NhbE5vbmVHcm91cFNxbCkKICAgICAgICAgICAgICAgIEBMYW5ndWFnZSgic3FsIikKICAgICAgICAgICAgICAgIHZhbCBpbnNlcnRCb29rR3JvdXBWaWRlb1NxbCA9ICIiIgogICAgICAgICAgICAgICAgICAgIGluc2VydCBpbnRvIGJvb2tfZ3JvdXBzKGdyb3VwSWQsIGdyb3VwTmFtZSwgJ29yZGVyJywgc2hvdykgCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0ICR7Qm9va0dyb3VwLklkVmlkZW99LCAn6KeG6aKRJywgLTUsIDEKICAgICAgICAgICAgICAgICAgICB3aGVyZSBub3QgZXhpc3RzIChzZWxlY3QgKiBmcm9tIGJvb2tfZ3JvdXBzIHdoZXJlIGdyb3VwSWQgPSAke0Jvb2tHcm91cC5JZFZpZGVvfSkKICAgICAgICAgICAgICAgICAgICAiIiIudHJpbUluZGVudCgpCiAgICAgICAgICAgICAgICBkYi5leGVjU1FMKGluc2VydEJvb2tHcm91cFZpZGVvU3FsKQogICAgICAgICAgICAgICAgQExhbmd1YWdlKCJzcWwiKQogICAgICAgICAgICAgICAgdmFsIGluc2VydEJvb2tHcm91cEVycm9yU3FsID0gIiIiCiAgICAgICAgICAgICAgICAgICAgaW5zZXJ0IGludG8gYm9va19ncm91cHMoZ3JvdXBJZCwgZ3JvdXBOYW1lLCAnb3JkZXInLCBzaG93KSAKICAgICAgICAgICAgICAgICAgICBzZWxlY3QgJHtCb29rR3JvdXAuSWRFcnJvcn0sICfmm7TmlrDlpLHotKUnLCAtMSwgMQogICAgICAgICAgICAgICAgICAgIHdoZXJlIG5vdCBleGlzdHMgKHNlbGVjdCAqIGZyb20gYm9va19ncm91cHMgd2hlcmUgZ3JvdXBJZCA9ICR7Qm9va0dyb3VwLklkRXJyb3J9KQogICAgICAgICAgICAgICAgIiIiLnRyaW1JbmRlbnQoKQogICAgICAgICAgICAgICAgZGIuZXhlY1NRTChpbnNlcnRCb29rR3JvdXBFcnJvclNxbCkKICAgICAgICAgICAgICAgIEBMYW5ndWFnZSgic3FsIikKICAgICAgICAgICAgICAgIHZhbCB1cEJvb2tTb3VyY2VMb2dpblVpU3FsID0KICAgICAgICAgICAgICAgICAgICAidXBkYXRlIGJvb2tfc291cmNlcyBzZXQgbG9naW5VaSA9IG51bGwgd2hlcmUgbG9naW5VaSA9ICdudWxsJyIKICAgICAgICAgICAgICAgIGRiLmV4ZWNTUUwodXBCb29rU291cmNlTG9naW5VaVNxbCkKICAgICAgICAgICAgICAgIEBMYW5ndWFnZSgic3FsIikKICAgICAgICAgICAgICAgIHZhbCB1cFJzc1NvdXJjZUxvZ2luVWlTcWwgPQogICAgICAgICAgICAgICAgICAgICJ1cGRhdGUgcnNzU291cmNlcyBzZXQgbG9naW5VaSA9IG51bGwgd2hlcmUgbG9naW5VaSA9ICdudWxsJyIKICAgICAgICAgICAgICAgIGRiLmV4ZWNTUUwodXBSc3NTb3VyY2VMb2dpblVpU3FsKQogICAgICAgICAgICAgICAgQExhbmd1YWdlKCJzcWwiKQogICAgICAgICAgICAgICAgdmFsIHVwSHR0cFR0c0xvZ2luVWlTcWwgPQogICAgICAgICAgICAgICAgICAgICJ1cGRhdGUgaHR0cFRUUyBzZXQgbG9naW5VaSA9IG51bGwgd2hlcmUgbG9naW5VaSA9ICdudWxsJyIKICAgICAgICAgICAgICAgIGRiLmV4ZWNTUUwodXBIdHRwVHRzTG9naW5VaVNxbCkKICAgICAgICAgICAgICAgIEBMYW5ndWFnZSgic3FsIikKICAgICAgICAgICAgICAgIHZhbCB1cEh0dHBUdHNDb25jdXJyZW50UmF0ZVNxbCA9CiAgICAgICAgICAgICAgICAgICAgInVwZGF0ZSBodHRwVFRTIHNldCBjb25jdXJyZW50UmF0ZSA9ICcwJyB3aGVyZSBjb25jdXJyZW50UmF0ZSBpcyBudWxsIgogICAgICAgICAgICAgICAgZGIuZXhlY1NRTCh1cEh0dHBUdHNDb25jdXJyZW50UmF0ZVNxbCkKICAgICAgICAgICAgICAgIHRyaW1PdmVyc2l6ZWRCb29rU3RvcmFnZUZpZWxkcyhkYikKICAgICAgICAgICAgICAgIGRiLnF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGtleWJvYXJkQXNzaXN0cyBvcmRlciBieSBzZXJpYWxObyIpLnVzZSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGl0LmNvdW50ID09IDApIHsKICAgICAgICAgICAgICAgICAgICAgICAgRGVmYXVsdERhdGEua2V5Ym9hcmRBc3Npc3RzLmZvckVhY2ggeyBrZXlib2FyZEFzc2lzdCAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGNvbnRlbnRWYWx1ZXMgPSBDb250ZW50VmFsdWVzKCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsIGtleWJvYXJkQXNzaXN0LnR5cGUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJrZXkiLCBrZXlib2FyZEFzc2lzdC5rZXkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJ2YWx1ZSIsIGtleWJvYXJkQXNzaXN0LnZhbHVlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgic2VyaWFsTm8iLCBrZXlib2FyZEFzc2lzdC5zZXJpYWxObykKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRiLmluc2VydCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAia2V5Ym9hcmRBc3Npc3RzIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTUUxpdGVEYXRhYmFzZS5DT05GTElDVF9SRVBMQUNFLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnRWYWx1ZXMKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgcHJpdmF0ZSBmdW4gdHJpbU92ZXJzaXplZEJvb2tTdG9yYWdlRmllbGRzKGRiOiBTdXBwb3J0U1FMaXRlRGF0YWJhc2UpIHsKICAgICAgICAgICAgICAgIHRyaW1PdmVyc2l6ZWRCb29rVGV4dEZpZWxkKGRiLCAiaW50cm8iKQogICAgICAgICAgICAgICAgdHJpbU92ZXJzaXplZEJvb2tUZXh0RmllbGQoZGIsICJjdXN0b21JbnRybyIpCiAgICAgICAgICAgICAgICB0cmltT3ZlcnNpemVkQm9va1RleHRGaWVsZChkYiwgInZhcmlhYmxlIikKICAgICAgICAgICAgICAgIHRyaW1PdmVyc2l6ZWRCb29rVXJsRmllbGQoZGIsICJjb3ZlclVybCIpCiAgICAgICAgICAgICAgICB0cmltT3ZlcnNpemVkQm9va1VybEZpZWxkKGRiLCAiY3VzdG9tQ292ZXJVcmwiKQogICAgICAgICAgICB9CgogICAgICAgICAgICBwcml2YXRlIGZ1biB0cmltT3ZlcnNpemVkQm9va1RleHRGaWVsZChkYjogU3VwcG9ydFNRTGl0ZURhdGFiYXNlLCBjb2x1bW46IFN0cmluZykgewogICAgICAgICAgICAgICAgQExhbmd1YWdlKCJzcWwiKQogICAgICAgICAgICAgICAgdmFsIHNxbCA9ICIiIgogICAgICAgICAgICAgICAgICAgIHVwZGF0ZSBib29rcyBzZXQgJGNvbHVtbiA9IGNhc2UKICAgICAgICAgICAgICAgICAgICAgICAgd2hlbiBsb3dlcihzdWJzdHIoJGNvbHVtbiwgMSwgOCkpID0gJzx1c2V3ZWI+JwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGhlbiAnPHVzZXdlYj4nIHx8IHN1YnN0cigkY29sdW1uLCA5LCAke01heEJvb2tUZXh0RmllbGRMZW5ndGggLSAxN30pIHx8ICc8L3VzZXdlYj4nCiAgICAgICAgICAgICAgICAgICAgICAgIHdoZW4gbG93ZXIoc3Vic3RyKCRjb2x1bW4sIDEsIDkpKSA9ICc8dXNlaHRtbD4nCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aGVuICc8dXNlaHRtbD4nIHx8IHN1YnN0cigkY29sdW1uLCAxMCwgJHtNYXhCb29rVGV4dEZpZWxkTGVuZ3RoIC0gMTl9KSB8fCAnPC91c2VodG1sPicKICAgICAgICAgICAgICAgICAgICAgICAgd2hlbiBsb3dlcihzdWJzdHIoJGNvbHVtbiwgMSwgNCkpID0gJzxtZD4nCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aGVuICc8bWQ+JyB8fCBzdWJzdHIoJGNvbHVtbiwgNSwgJHtNYXhCb29rVGV4dEZpZWxkTGVuZ3RoIC0gOX0pIHx8ICc8L21kPicKICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSBzdWJzdHIoJGNvbHVtbiwgMSwgJE1heEJvb2tUZXh0RmllbGRMZW5ndGgpCiAgICAgICAgICAgICAgICAgICAgZW5kCiAgICAgICAgICAgICAgICAgICAgd2hlcmUgbGVuZ3RoKCRjb2x1bW4pID4gJE1heEJvb2tUZXh0RmllbGRMZW5ndGgKICAgICAgICAgICAgICAgICIiIi50cmltSW5kZW50KCkKICAgICAgICAgICAgICAgIGRiLmV4ZWNTUUwoc3FsKQogICAgICAgICAgICB9CgogICAgICAgICAgICBwcml2YXRlIGZ1biB0cmltT3ZlcnNpemVkQm9va1VybEZpZWxkKGRiOiBTdXBwb3J0U1FMaXRlRGF0YWJhc2UsIGNvbHVtbjogU3RyaW5nKSB7CiAgICAgICAgICAgICAgICBATGFuZ3VhZ2UoInNxbCIpCiAgICAgICAgICAgICAgICB2YWwgc3FsID0gIiIiCiAgICAgICAgICAgICAgICAgICAgdXBkYXRlIGJvb2tzIHNldCAkY29sdW1uID0gbnVsbAogICAgICAgICAgICAgICAgICAgIHdoZXJlIGxlbmd0aCgkY29sdW1uKSA+ICRNYXhCb29rVXJsRmllbGRMZW5ndGgKICAgICAgICAgICAgICAgICIiIi50cmltSW5kZW50KCkKICAgICAgICAgICAgICAgIGRiLmV4ZWNTUUwoc3FsKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIH0KCn0K
+package io.legado.app.data
+
+import android.content.ContentValues
+import android.database.sqlite.SQLiteDatabase
+import android.os.Build
+import android.util.Log
+import androidx.room.AutoMigration
+import androidx.room.Database
+import androidx.room.Room
+import androidx.room.RoomDatabase
+import androidx.sqlite.db.SupportSQLiteDatabase
+import io.legado.app.data.dao.AiAgentDao
+import io.legado.app.data.dao.AiMemoryDao
+import io.legado.app.data.dao.AiReadAloudRoleCacheDao
+import io.legado.app.data.dao.AiGeneratedImageDao
+import io.legado.app.data.dao.AiImageGroupDao
+import io.legado.app.data.dao.AiReadAloudUsageRecordDao
+import io.legado.app.data.dao.AutoTaskRuleDao
+import io.legado.app.data.dao.BookAiChapterSummaryDao
+import io.legado.app.data.dao.BookChapterDao
+import io.legado.app.data.dao.BookCharacterDao
+import io.legado.app.data.dao.BookDao
+import io.legado.app.data.dao.BookGroupDao
+import io.legado.app.data.dao.BookSourceDao
+import io.legado.app.data.dao.BookmarkDao
+import io.legado.app.data.dao.CacheDao
+import io.legado.app.data.dao.CookieDao
+import io.legado.app.data.dao.DictRuleDao
+import io.legado.app.data.dao.HttpTTSDao
+import io.legado.app.data.dao.KeyboardAssistsDao
+import io.legado.app.data.dao.ParagraphRuleDao
+import io.legado.app.data.dao.ReadAloudBgmDao
+import io.legado.app.data.dao.ReadAloudSpeakerGroupDao
+import io.legado.app.data.dao.ReadMenuCustomButtonDao
+import io.legado.app.data.dao.ReadRecentBookDao
+import io.legado.app.data.dao.ReadRecordDao
+import io.legado.app.data.dao.ReadRecordDailyDao
+import io.legado.app.data.dao.ReplaceRuleDao
+import io.legado.app.data.dao.RssArticleDao
+import io.legado.app.data.dao.RssReadRecordDao
+import io.legado.app.data.dao.RssSourceDao
+import io.legado.app.data.dao.RssStarDao
+import io.legado.app.data.dao.RuleSubDao
+import io.legado.app.data.dao.SearchBookDao
+import io.legado.app.data.dao.SearchKeywordDao
+import io.legado.app.data.dao.ServerDao
+import io.legado.app.data.dao.TxtTocRuleDao
+import io.legado.app.data.entities.AiAgentJob
+import io.legado.app.data.entities.AiAgentSession
+import io.legado.app.data.entities.AiAgentTrace
+import io.legado.app.data.entities.AiGeneratedImage
+import io.legado.app.data.entities.AiImageGroup
+import io.legado.app.data.entities.AiMemoryFragment
+import io.legado.app.data.entities.AiMemoryFragmentFts
+import io.legado.app.data.entities.AiMemoryItem
+import io.legado.app.data.entities.AiMemoryItemFts
+import io.legado.app.data.entities.AiReadAloudRoleCache
+import io.legado.app.data.entities.AiReadAloudUsageRecord
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookAiChapterSummary
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.data.entities.BookCharacter
+import io.legado.app.data.entities.BookCharacterRelation
+import io.legado.app.data.entities.BookGroup
+import io.legado.app.data.entities.BookParagraphRule
+import io.legado.app.data.entities.BookSource
+import io.legado.app.data.entities.BookSourcePart
+import io.legado.app.data.entities.Bookmark
+import io.legado.app.data.entities.Cache
+import io.legado.app.data.entities.Cookie
+import io.legado.app.data.entities.DictRule
+import io.legado.app.data.entities.HttpTTS
+import io.legado.app.data.entities.KeyboardAssist
+import io.legado.app.data.entities.ParagraphRule
+import io.legado.app.data.entities.ParagraphRuleVar
+import io.legado.app.data.entities.ReadAloudBgmAssignmentCache
+import io.legado.app.data.entities.ReadAloudBgmGroup
+import io.legado.app.data.entities.ReadAloudBgmTrack
+import io.legado.app.data.entities.ReadAloudSpeakerGroup
+import io.legado.app.data.entities.ReadAloudSpeakerGroupItem
+import io.legado.app.data.entities.ReadMenuCustomButton
+import io.legado.app.data.entities.ReadRecentBook
+import io.legado.app.data.entities.ReadRecord
+import io.legado.app.data.entities.ReadRecordDaily
+import io.legado.app.data.entities.ReplaceRule
+import io.legado.app.data.entities.RssArticle
+import io.legado.app.data.entities.RssReadRecord
+import io.legado.app.data.entities.RssSource
+import io.legado.app.data.entities.RssStar
+import io.legado.app.data.entities.RuleSub
+import io.legado.app.data.entities.SearchBook
+import io.legado.app.data.entities.SearchKeyword
+import io.legado.app.data.entities.Server
+import io.legado.app.data.entities.TxtTocRule
+import io.legado.app.help.DefaultData
+import io.legado.app.model.AutoTaskRule
+import org.intellij.lang.annotations.Language
+import splitties.init.appCtx
+import java.util.Locale
+
+val appDb by lazy {
+    Room.databaseBuilder(appCtx, AppDatabase::class.java, AppDatabase.DATABASE_NAME)
+        .fallbackToDestructiveMigrationFrom(false, 1, 2, 3, 4, 5, 6, 7, 8, 9)
+        .addMigrations(*DatabaseMigrations.migrations)
+        .allowMainThreadQueries()
+        .addCallback(AppDatabase.dbCallback)
+        .build()
+}
+
+@Database(
+    version = 113,
+    exportSchema = true,
+    entities = [Book::class, BookGroup::class, BookSource::class, BookChapter::class,
+        ReplaceRule::class, SearchBook::class, SearchKeyword::class, Cookie::class,
+        RssSource::class, Bookmark::class, RssArticle::class, RssReadRecord::class,
+        RssStar::class, TxtTocRule::class, ReadRecord::class, ReadRecordDaily::class,
+        HttpTTS::class, Cache::class,
+        RuleSub::class, DictRule::class, KeyboardAssist::class, Server::class,
+        ReadRecentBook::class, ParagraphRule::class, BookParagraphRule::class,
+        ParagraphRuleVar::class, ReadMenuCustomButton::class,
+        AiImageGroup::class, AiGeneratedImage::class,
+        BookCharacter::class, BookCharacterRelation::class,
+        BookAiChapterSummary::class, AiReadAloudRoleCache::class,
+        ReadAloudBgmGroup::class, ReadAloudBgmTrack::class, ReadAloudBgmAssignmentCache::class,
+        ReadAloudSpeakerGroup::class, ReadAloudSpeakerGroupItem::class,
+        AiReadAloudUsageRecord::class,
+        AiAgentSession::class, AiAgentJob::class, AiAgentTrace::class,
+        AiMemoryItem::class, AiMemoryFragment::class, AiMemoryItemFts::class, AiMemoryFragmentFts::class,
+        AutoTaskRule::class],
+    views = [BookSourcePart::class],
+    autoMigrations = [
+        AutoMigration(from = 43, to = 44),
+        AutoMigration(from = 44, to = 45),
+        AutoMigration(from = 45, to = 46),
+        AutoMigration(from = 46, to = 47),
+        AutoMigration(from = 47, to = 48),
+        AutoMigration(from = 48, to = 49),
+        AutoMigration(from = 49, to = 50),
+        AutoMigration(from = 50, to = 51),
+        AutoMigration(from = 51, to = 52),
+        AutoMigration(from = 52, to = 53),
+        AutoMigration(from = 53, to = 54),
+        AutoMigration(from = 54, to = 55, spec = DatabaseMigrations.Migration_54_55::class),
+        AutoMigration(from = 55, to = 56),
+        AutoMigration(from = 56, to = 57),
+        AutoMigration(from = 57, to = 58),
+        AutoMigration(from = 58, to = 59),
+        AutoMigration(from = 59, to = 60),
+        AutoMigration(from = 60, to = 61),
+        AutoMigration(from = 61, to = 62),
+        AutoMigration(from = 62, to = 63),
+        AutoMigration(from = 63, to = 64),
+        AutoMigration(from = 64, to = 65, spec = DatabaseMigrations.Migration_64_65::class),
+        AutoMigration(from = 65, to = 66),
+        AutoMigration(from = 66, to = 67),
+        AutoMigration(from = 67, to = 68),
+        AutoMigration(from = 68, to = 69),
+        AutoMigration(from = 69, to = 70),
+        AutoMigration(from = 70, to = 71),
+        AutoMigration(from = 71, to = 72),
+        AutoMigration(from = 72, to = 73),
+        AutoMigration(from = 73, to = 74),
+        AutoMigration(from = 74, to = 75),
+        AutoMigration(from = 75, to = 76),
+        AutoMigration(from = 76, to = 77),
+        AutoMigration(from = 77, to = 78),
+        AutoMigration(from = 78, to = 79),
+        AutoMigration(from = 79, to = 80),
+        AutoMigration(from = 80, to = 81, spec = DatabaseMigrations.Migration_80_81::class),
+        AutoMigration(from = 81, to = 82),
+        AutoMigration(from = 82, to = 83),
+        AutoMigration(from = 83, to = 84, spec = DatabaseMigrations.Migration_83_84::class),
+        AutoMigration(from = 84, to = 85, spec = DatabaseMigrations.Migration_84_85::class),
+        AutoMigration(from = 85, to = 86),
+        AutoMigration(from = 86, to = 87),
+        AutoMigration(from = 87, to = 88),
+        AutoMigration(from = 88, to = 89),
+        AutoMigration(from = 89, to = 90),
+        AutoMigration(from = 92, to = 93)
+    ]
+)
+abstract class AppDatabase : RoomDatabase() {
+
+    abstract val bookDao: BookDao
+    abstract val bookGroupDao: BookGroupDao
+    abstract val bookSourceDao: BookSourceDao
+    abstract val bookChapterDao: BookChapterDao
+    abstract val bookCharacterDao: BookCharacterDao
+    abstract val replaceRuleDao: ReplaceRuleDao
+    abstract val searchBookDao: SearchBookDao
+    abstract val searchKeywordDao: SearchKeywordDao
+    abstract val rssSourceDao: RssSourceDao
+    abstract val bookmarkDao: BookmarkDao
+    abstract val rssArticleDao: RssArticleDao
+    abstract val rssStarDao: RssStarDao
+    abstract val rssReadRecordDao: RssReadRecordDao
+    abstract val cookieDao: CookieDao
+    abstract val txtTocRuleDao: TxtTocRuleDao
+    abstract val readRecordDao: ReadRecordDao
+    abstract val readRecordDailyDao: ReadRecordDailyDao
+    abstract val readRecentBookDao: ReadRecentBookDao
+    abstract val httpTTSDao: HttpTTSDao
+    abstract val cacheDao: CacheDao
+    abstract val ruleSubDao: RuleSubDao
+    abstract val dictRuleDao: DictRuleDao
+    abstract val keyboardAssistsDao: KeyboardAssistsDao
+    abstract val serverDao: ServerDao
+    abstract val paragraphRuleDao: ParagraphRuleDao
+    abstract val readMenuCustomButtonDao: ReadMenuCustomButtonDao
+    abstract val aiImageGroupDao: AiImageGroupDao
+    abstract val aiGeneratedImageDao: AiGeneratedImageDao
+    abstract val bookAiChapterSummaryDao: BookAiChapterSummaryDao
+    abstract val aiReadAloudRoleCacheDao: AiReadAloudRoleCacheDao
+    abstract val readAloudBgmDao: ReadAloudBgmDao
+    abstract val readAloudSpeakerGroupDao: ReadAloudSpeakerGroupDao
+    abstract val aiReadAloudUsageRecordDao: AiReadAloudUsageRecordDao
+    abstract val aiAgentDao: AiAgentDao
+    abstract val aiMemoryDao: AiMemoryDao
+    abstract val autoTaskRuleDao: AutoTaskRuleDao
+
+    companion object {
+
+        const val DATABASE_NAME = "legado.db"
+
+        const val BOOK_TABLE_NAME = "books"
+        const val BOOK_SOURCE_TABLE_NAME = "book_sources"
+        const val RSS_SOURCE_TABLE_NAME = "rssSources"
+        private const val MaxBookTextFieldLength = 262_144
+        private const val MaxBookUrlFieldLength = 32_768
+
+        val dbCallback = object : Callback() {
+
+            override fun onCreate(db: SupportSQLiteDatabase) {
+                // 只在 API 级别 23 (Marshmallow) 及以上版本尝试设置区域设置
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                    try {
+                        Log.d("AppDatabaseCallback", "准备 设置 locale for API ${Build.VERSION.SDK_INT}...")
+                        db.setLocale(Locale.CHINESE)
+                        // 在 21 上报错，但无法拦截
+                        Log.d("AppDatabaseCallback", "成功 设置 locale for API ${Build.VERSION.SDK_INT}.")
+                    } catch (e: Exception) {
+                        Log.e("AppDatabaseCallback", "错误 设置 locale in onCreate for API ${Build.VERSION.SDK_INT}", e)
+                    }
+                } else {
+                    Log.i("AppDatabaseCallback", "跳过 setLocale for API ${Build.VERSION.SDK_INT} (below M).")
+                }
+            }
+
+            override fun onOpen(db: SupportSQLiteDatabase) {
+                @Language("sql")
+                val insertBookGroupAllSql = """
+                    insert into book_groups(groupId, groupName, 'order', show) 
+                    select ${BookGroup.IdAll}, '全部', -10, 1
+                    where not exists (select * from book_groups where groupId = ${BookGroup.IdAll})
+                """.trimIndent()
+                db.execSQL(insertBookGroupAllSql)
+                @Language("sql")
+                val insertBookGroupLocalSql = """
+                    insert into book_groups(groupId, groupName, 'order', enableRefresh, show) 
+                    select ${BookGroup.IdLocal}, '本地', -9, 0, 1
+                    where not exists (select * from book_groups where groupId = ${BookGroup.IdLocal})
+                """.trimIndent()
+                db.execSQL(insertBookGroupLocalSql)
+                @Language("sql")
+                val insertBookGroupMusicSql = """
+                    insert into book_groups(groupId, groupName, 'order', show) 
+                    select ${BookGroup.IdAudio}, '音频', -8, 1
+                    where not exists (select * from book_groups where groupId = ${BookGroup.IdAudio})
+                """.trimIndent()
+                db.execSQL(insertBookGroupMusicSql)
+                @Language("sql")
+                val insertBookGroupNetNoneGroupSql = """
+                    insert into book_groups(groupId, groupName, 'order', show) 
+                    select ${BookGroup.IdNetNone}, '网络未分组', -7, 1
+                    where not exists (select * from book_groups where groupId = ${BookGroup.IdNetNone})
+                """.trimIndent()
+                db.execSQL(insertBookGroupNetNoneGroupSql)
+                @Language("sql")
+                val insertBookGroupLocalNoneGroupSql = """
+                    insert into book_groups(groupId, groupName, 'order', show) 
+                    select ${BookGroup.IdLocalNone}, '本地未分组', -6, 0
+                    where not exists (select * from book_groups where groupId = ${BookGroup.IdLocalNone})
+                """.trimIndent()
+                db.execSQL(insertBookGroupLocalNoneGroupSql)
+                @Language("sql")
+                val insertBookGroupVideoSql = """
+                    insert into book_groups(groupId, groupName, 'order', show) 
+                    select ${BookGroup.IdVideo}, '视频', -5, 1
+                    where not exists (select * from book_groups where groupId = ${BookGroup.IdVideo})
+                    """.trimIndent()
+                db.execSQL(insertBookGroupVideoSql)
+                @Language("sql")
+                val insertBookGroupErrorSql = """
+                    insert into book_groups(groupId, groupName, 'order', show) 
+                    select ${BookGroup.IdError}, '更新失败', -1, 1
+                    where not exists (select * from book_groups where groupId = ${BookGroup.IdError})
+                """.trimIndent()
+                db.execSQL(insertBookGroupErrorSql)
+                @Language("sql")
+                val upBookSourceLoginUiSql =
+                    "update book_sources set loginUi = null where loginUi = 'null'"
+                db.execSQL(upBookSourceLoginUiSql)
+                @Language("sql")
+                val upRssSourceLoginUiSql =
+                    "update rssSources set loginUi = null where loginUi = 'null'"
+                db.execSQL(upRssSourceLoginUiSql)
+                @Language("sql")
+                val upHttpTtsLoginUiSql =
+                    "update httpTTS set loginUi = null where loginUi = 'null'"
+                db.execSQL(upHttpTtsLoginUiSql)
+                @Language("sql")
+                val upHttpTtsConcurrentRateSql =
+                    "update httpTTS set concurrentRate = '0' where concurrentRate is null"
+                db.execSQL(upHttpTtsConcurrentRateSql)
+                trimOversizedBookStorageFields(db)
+                db.query("select * from keyboardAssists order by serialNo").use {
+                    if (it.count == 0) {
+                        DefaultData.keyboardAssists.forEach { keyboardAssist ->
+                            val contentValues = ContentValues().apply {
+                                put("type", keyboardAssist.type)
+                                put("key", keyboardAssist.key)
+                                put("value", keyboardAssist.value)
+                                put("serialNo", keyboardAssist.serialNo)
+                            }
+                            db.insert(
+                                "keyboardAssists",
+                                SQLiteDatabase.CONFLICT_REPLACE,
+                                contentValues
+                            )
+                        }
+                    }
+                }
+            }
+
+            private fun trimOversizedBookStorageFields(db: SupportSQLiteDatabase) {
+                trimOversizedBookTextField(db, "intro")
+                trimOversizedBookTextField(db, "customIntro")
+                trimOversizedBookTextField(db, "variable")
+                trimOversizedBookUrlField(db, "coverUrl")
+                trimOversizedBookUrlField(db, "customCoverUrl")
+            }
+
+            private fun trimOversizedBookTextField(db: SupportSQLiteDatabase, column: String) {
+                @Language("sql")
+                val sql = """
+                    update books set $column = case
+                        when lower(substr($column, 1, 8)) = '<useweb>'
+                            then '<useweb>' || substr($column, 9, ${MaxBookTextFieldLength - 17}) || '</useweb>'
+                        when lower(substr($column, 1, 9)) = '<usehtml>'
+                            then '<usehtml>' || substr($column, 10, ${MaxBookTextFieldLength - 19}) || '</usehtml>'
+                        when lower(substr($column, 1, 4)) = '<md>'
+                            then '<md>' || substr($column, 5, ${MaxBookTextFieldLength - 9}) || '</md>'
+                        else substr($column, 1, $MaxBookTextFieldLength)
+                    end
+                    where length($column) > $MaxBookTextFieldLength
+                """.trimIndent()
+                db.execSQL(sql)
+            }
+
+            private fun trimOversizedBookUrlField(db: SupportSQLiteDatabase, column: String) {
+                @Language("sql")
+                val sql = """
+                    update books set $column = null
+                    where length($column) > $MaxBookUrlFieldLength
+                """.trimIndent()
+                db.execSQL(sql)
+            }
+        }
+
+    }
+
+}

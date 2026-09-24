@@ -1,1 +1,43 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0Tm90RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBBdXRvVGFza0xlZ2FjeU1pZ3JhdGlvblRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gcHJlc2VydmVzT3JkZXJBbmRSZXBhaXJzTWlzc2luZ09yRHVwbGljYXRlSWRzKCkgewogICAgICAgIHZhbCBqc29uID0gIiIiCiAgICAgICAgICAgIFsKICAgICAgICAgICAgICB7ImlkIjoic2FtZSIsIm5hbWUiOiJPbmUiLCJjcm9uIjoiMCAqICogKiAqIiwic2NyaXB0IjoiMSJ9LAogICAgICAgICAgICAgIHsiaWQiOiJzYW1lIiwibmFtZSI6IlR3byIsImNyb24iOiI1ICogKiAqICoiLCJzY3JpcHQiOiIyIn0sCiAgICAgICAgICAgICAgeyJpZCI6IiIsIm5hbWUiOiJUaHJlZSIsInNjcmlwdCI6IjMifQogICAgICAgICAgICBdCiAgICAgICAgIiIiLnRyaW1JbmRlbnQoKQoKICAgICAgICB2YWwgcnVsZXMgPSBBdXRvVGFza0xlZ2FjeU1pZ3JhdGlvbi5wYXJzZShqc29uKS5nZXRPclRocm93KCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigwLCAxLCAyKSwgcnVsZXMubWFwIHsgaXQuc29ydE9yZGVyIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJzYW1lIiwgcnVsZXNbMF0uaWQpCiAgICAgICAgYXNzZXJ0Tm90RXF1YWxzKHJ1bGVzWzBdLmlkLCBydWxlc1sxXS5pZCkKICAgICAgICBhc3NlcnROb3RFcXVhbHMocnVsZXNbMV0uaWQsIHJ1bGVzWzJdLmlkKQogICAgICAgIGFzc2VydEVxdWFscyhBdXRvVGFza1J1bGUuREVGQVVMVF9DUk9OLCBydWxlc1syXS5jcm9uKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gbWFsZm9ybWVkTGVnYWN5RGF0YUZhaWxzV2l0aG91dFByb2R1Y2luZ1BhcnRpYWxSdWxlcygpIHsKICAgICAgICBhc3NlcnRUcnVlKEF1dG9UYXNrTGVnYWN5TWlncmF0aW9uLnBhcnNlKCJub3QtanNvbiIpLmlzRmFpbHVyZSkKICAgICAgICBhc3NlcnRUcnVlKEF1dG9UYXNrTGVnYWN5TWlncmF0aW9uLnBhcnNlKCJ7XCJpZFwiOlwib25lXCJ9IikuaXNGYWlsdXJlKQogICAgICAgIGFzc2VydFRydWUoQXV0b1Rhc2tMZWdhY3lNaWdyYXRpb24ucGFyc2UoIltudWxsXSIpLmlzRmFpbHVyZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGdlbmVyYXRlZElkc0FyZURldGVybWluaXN0aWMoKSB7CiAgICAgICAgdmFsIGpzb24gPSAiW3tcImlkXCI6XCJcIixcIm5hbWVcIjpcIk9uZVwiLFwic2NyaXB0XCI6XCIxXCJ9XSIKICAgICAgICB2YWwgZmlyc3QgPSBBdXRvVGFza0xlZ2FjeU1pZ3JhdGlvbi5wYXJzZShqc29uKS5nZXRPclRocm93KCkuc2luZ2xlKCkuaWQKICAgICAgICB2YWwgc2Vjb25kID0gQXV0b1Rhc2tMZWdhY3lNaWdyYXRpb24ucGFyc2UoanNvbikuZ2V0T3JUaHJvdygpLnNpbmdsZSgpLmlkCiAgICAgICAgYXNzZXJ0RXF1YWxzKGZpcnN0LCBzZWNvbmQpCiAgICB9Cn0K
+package io.legado.app.model
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class AutoTaskLegacyMigrationTest {
+
+    @Test
+    fun preservesOrderAndRepairsMissingOrDuplicateIds() {
+        val json = """
+            [
+              {"id":"same","name":"One","cron":"0 * * * *","script":"1"},
+              {"id":"same","name":"Two","cron":"5 * * * *","script":"2"},
+              {"id":"","name":"Three","script":"3"}
+            ]
+        """.trimIndent()
+
+        val rules = AutoTaskLegacyMigration.parse(json).getOrThrow()
+
+        assertEquals(listOf(0, 1, 2), rules.map { it.sortOrder })
+        assertEquals("same", rules[0].id)
+        assertNotEquals(rules[0].id, rules[1].id)
+        assertNotEquals(rules[1].id, rules[2].id)
+        assertEquals(AutoTaskRule.DEFAULT_CRON, rules[2].cron)
+    }
+
+    @Test
+    fun malformedLegacyDataFailsWithoutProducingPartialRules() {
+        assertTrue(AutoTaskLegacyMigration.parse("not-json").isFailure)
+        assertTrue(AutoTaskLegacyMigration.parse("{\"id\":\"one\"}").isFailure)
+        assertTrue(AutoTaskLegacyMigration.parse("[null]").isFailure)
+    }
+
+    @Test
+    fun generatedIdsAreDeterministic() {
+        val json = "[{\"id\":\"\",\"name\":\"One\",\"script\":\"1\"}]"
+        val first = AutoTaskLegacyMigration.parse(json).getOrThrow().single().id
+        val second = AutoTaskLegacyMigration.parse(json).getOrThrow().single().id
+        assertEquals(first, second)
+    }
+}

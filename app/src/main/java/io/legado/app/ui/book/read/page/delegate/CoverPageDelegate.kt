@@ -1,1 +1,121 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmRlbGVnYXRlCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuR3JhZGllbnREcmF3YWJsZQppbXBvcnQgYW5kcm9pZHguY29yZS5ncmFwaGljcy53aXRoQ2xpcAppbXBvcnQgYW5kcm9pZHguY29yZS5ncmFwaGljcy53aXRoVHJhbnNsYXRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuUmVhZFZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuUGFnZURpcmVjdGlvbgoKY2xhc3MgQ292ZXJQYWdlRGVsZWdhdGUocmVhZFZpZXc6IFJlYWRWaWV3KSA6IEhvcml6b250YWxQYWdlRGVsZWdhdGUocmVhZFZpZXcpIHsKICAgIHByaXZhdGUgdmFsIHNoYWRvd0RyYXdhYmxlUjogR3JhZGllbnREcmF3YWJsZQoKICAgIGluaXQgewogICAgICAgIHZhbCBzaGFkb3dDb2xvcnMgPSBpbnRBcnJheU9mKDB4NjYxMTExMTEsIDB4MDAwMDAwMDApCiAgICAgICAgc2hhZG93RHJhd2FibGVSID0gR3JhZGllbnREcmF3YWJsZSgKICAgICAgICAgICAgR3JhZGllbnREcmF3YWJsZS5PcmllbnRhdGlvbi5MRUZUX1JJR0hULCBzaGFkb3dDb2xvcnMKICAgICAgICApCiAgICAgICAgc2hhZG93RHJhd2FibGVSLmdyYWRpZW50VHlwZSA9IEdyYWRpZW50RHJhd2FibGUuTElORUFSX0dSQURJRU5UCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRHJhdyhjYW52YXM6IENhbnZhcykgewogICAgICAgIGlmICghaXNSdW5uaW5nKSByZXR1cm4KICAgICAgICB2YWwgb2Zmc2V0WCA9IHRvdWNoWCAtIHN0YXJ0WAoKICAgICAgICBpZiAoKG1EaXJlY3Rpb24gPT0gUGFnZURpcmVjdGlvbi5ORVhUICYmIG9mZnNldFggPiAwKQogICAgICAgICAgICB8fCAobURpcmVjdGlvbiA9PSBQYWdlRGlyZWN0aW9uLlBSRVYgJiYgb2Zmc2V0WCA8IDApCiAgICAgICAgKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KCiAgICAgICAgdmFsIGRpc3RhbmNlWCA9IGlmIChvZmZzZXRYID4gMCkgb2Zmc2V0WCAtIHZpZXdXaWR0aCBlbHNlIG9mZnNldFggKyB2aWV3V2lkdGgKICAgICAgICBpZiAobURpcmVjdGlvbiA9PSBQYWdlRGlyZWN0aW9uLlBSRVYpIHsKICAgICAgICAgICAgaWYgKG9mZnNldFggPD0gdmlld1dpZHRoKSB7CiAgICAgICAgICAgICAgICBjYW52YXMud2l0aFRyYW5zbGF0aW9uKGRpc3RhbmNlWCkgewogICAgICAgICAgICAgICAgICAgIHByZXZSZWNvcmRlci5kcmF3KGNhbnZhcykKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGFkZFNoYWRvdyhkaXN0YW5jZVgsIGNhbnZhcykKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHByZXZSZWNvcmRlci5kcmF3KGNhbnZhcykKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSBpZiAobURpcmVjdGlvbiA9PSBQYWdlRGlyZWN0aW9uLk5FWFQpIHsKICAgICAgICAgICAgdmFsIHdpZHRoID0gbmV4dFJlY29yZGVyLndpZHRoLnRvRmxvYXQoKQogICAgICAgICAgICB2YWwgaGVpZ2h0ID0gbmV4dFJlY29yZGVyLmhlaWdodC50b0Zsb2F0KCkKICAgICAgICAgICAgY2FudmFzLndpdGhDbGlwKHdpZHRoICsgb2Zmc2V0WCwgMGYsIHdpZHRoLCBoZWlnaHQpIHsKICAgICAgICAgICAgICAgIG5leHRSZWNvcmRlci5kcmF3KHRoaXMpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgY2FudmFzLndpdGhUcmFuc2xhdGlvbihkaXN0YW5jZVggLSB2aWV3V2lkdGgpIHsKICAgICAgICAgICAgICAgIGN1clJlY29yZGVyLmRyYXcodGhpcykKICAgICAgICAgICAgfQogICAgICAgICAgICBhZGRTaGFkb3coZGlzdGFuY2VYLCBjYW52YXMpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRCaXRtYXAoKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHdoZW4gKG1EaXJlY3Rpb24pIHsKICAgICAgICAgICAgUGFnZURpcmVjdGlvbi5QUkVWIC0+IHsKICAgICAgICAgICAgICAgIGVuc3VyZVBhZ2VTbmFwKHByZXZQYWdlLCBwcmV2UmVjb3JkZXIsIHByZXZTbmFwUmV2KSB7IHByZXZTbmFwUmV2ID0gaXQgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBQYWdlRGlyZWN0aW9uLk5FWFQgLT4gewogICAgICAgICAgICAgICAgdmFsIG5leHRSZWFkeSA9IGVuc3VyZVBhZ2VTbmFwKG5leHRQYWdlLCBuZXh0UmVjb3JkZXIsIG5leHRTbmFwUmV2KSB7CiAgICAgICAgICAgICAgICAgICAgbmV4dFNuYXBSZXYgPSBpdAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIGN1cnJlbnRSZWFkeSA9IGVuc3VyZVBhZ2VTbmFwKGN1clBhZ2UsIGN1clJlY29yZGVyLCBjdXJTbmFwUmV2KSB7CiAgICAgICAgICAgICAgICAgICAgY3VyU25hcFJldiA9IGl0CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBuZXh0UmVhZHkgJiYgY3VycmVudFJlYWR5CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGVsc2UgLT4gdHJ1ZQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBhZGRTaGFkb3cobGVmdDogRmxvYXQsIGNhbnZhczogQ2FudmFzKSB7CiAgICAgICAgaWYgKGxlZnQgPT0gMGYpIHJldHVybgogICAgICAgIHZhbCBkeCA9IGlmIChsZWZ0IDwgMCkgewogICAgICAgICAgICBsZWZ0ICsgdmlld1dpZHRoCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbGVmdAogICAgICAgIH0KICAgICAgICBjYW52YXMud2l0aFRyYW5zbGF0aW9uKGR4KSB7CiAgICAgICAgICAgIHNoYWRvd0RyYXdhYmxlUi5kcmF3KGNhbnZhcykKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldFZpZXdTaXplKHdpZHRoOiBJbnQsIGhlaWdodDogSW50KSB7CiAgICAgICAgc3VwZXIuc2V0Vmlld1NpemUod2lkdGgsIGhlaWdodCkKICAgICAgICBzaGFkb3dEcmF3YWJsZVIuc2V0Qm91bmRzKDAsIDAsIDMwLCB2aWV3SGVpZ2h0KQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkFuaW1TdG9wKCkgewogICAgICAgIGlmICghaXNDYW5jZWwpIHsKICAgICAgICAgICAgcmVhZFZpZXcuZmlsbFBhZ2UobURpcmVjdGlvbikKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQW5pbVN0YXJ0KGFuaW1hdGlvblNwZWVkOiBJbnQpIHsKICAgICAgICB2YWwgZGlzdGFuY2VYOiBGbG9hdAogICAgICAgIHdoZW4gKG1EaXJlY3Rpb24pIHsKICAgICAgICAgICAgUGFnZURpcmVjdGlvbi5ORVhUIC0+IGRpc3RhbmNlWCA9CiAgICAgICAgICAgICAgICBpZiAoaXNDYW5jZWwpIHsKICAgICAgICAgICAgICAgICAgICB2YXIgZGlzID0gdmlld1dpZHRoIC0gc3RhcnRYICsgdG91Y2hYCiAgICAgICAgICAgICAgICAgICAgaWYgKGRpcyA+IHZpZXdXaWR0aCkgewogICAgICAgICAgICAgICAgICAgICAgICBkaXMgPSB2aWV3V2lkdGgudG9GbG9hdCgpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHZpZXdXaWR0aCAtIGRpcwogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAtKHRvdWNoWCArICh2aWV3V2lkdGggLSBzdGFydFgpKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgZWxzZSAtPiBkaXN0YW5jZVggPQogICAgICAgICAgICAgICAgaWYgKGlzQ2FuY2VsKSB7CiAgICAgICAgICAgICAgICAgICAgLSh0b3VjaFggLSBzdGFydFgpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHZpZXdXaWR0aCAtICh0b3VjaFggLSBzdGFydFgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHN0YXJ0U2Nyb2xsKHRvdWNoWC50b0ludCgpLCAwLCBkaXN0YW5jZVgudG9JbnQoKSwgMCwgYW5pbWF0aW9uU3BlZWQpCiAgICB9Cgp9Cg==
+package io.legado.app.ui.book.read.page.delegate
+
+import android.graphics.Canvas
+import android.graphics.drawable.GradientDrawable
+import androidx.core.graphics.withClip
+import androidx.core.graphics.withTranslation
+import io.legado.app.ui.book.read.page.ReadView
+import io.legado.app.ui.book.read.page.entities.PageDirection
+
+class CoverPageDelegate(readView: ReadView) : HorizontalPageDelegate(readView) {
+    private val shadowDrawableR: GradientDrawable
+
+    init {
+        val shadowColors = intArrayOf(0x66111111, 0x00000000)
+        shadowDrawableR = GradientDrawable(
+            GradientDrawable.Orientation.LEFT_RIGHT, shadowColors
+        )
+        shadowDrawableR.gradientType = GradientDrawable.LINEAR_GRADIENT
+    }
+
+    override fun onDraw(canvas: Canvas) {
+        if (!isRunning) return
+        val offsetX = touchX - startX
+
+        if ((mDirection == PageDirection.NEXT && offsetX > 0)
+            || (mDirection == PageDirection.PREV && offsetX < 0)
+        ) {
+            return
+        }
+
+        val distanceX = if (offsetX > 0) offsetX - viewWidth else offsetX + viewWidth
+        if (mDirection == PageDirection.PREV) {
+            if (offsetX <= viewWidth) {
+                canvas.withTranslation(distanceX) {
+                    prevRecorder.draw(canvas)
+                }
+                addShadow(distanceX, canvas)
+            } else {
+                prevRecorder.draw(canvas)
+            }
+        } else if (mDirection == PageDirection.NEXT) {
+            val width = nextRecorder.width.toFloat()
+            val height = nextRecorder.height.toFloat()
+            canvas.withClip(width + offsetX, 0f, width, height) {
+                nextRecorder.draw(this)
+            }
+            canvas.withTranslation(distanceX - viewWidth) {
+                curRecorder.draw(this)
+            }
+            addShadow(distanceX, canvas)
+        }
+    }
+
+    override fun setBitmap(): Boolean {
+        return when (mDirection) {
+            PageDirection.PREV -> {
+                ensurePageSnap(prevPage, prevRecorder, prevSnapRev) { prevSnapRev = it }
+            }
+
+            PageDirection.NEXT -> {
+                val nextReady = ensurePageSnap(nextPage, nextRecorder, nextSnapRev) {
+                    nextSnapRev = it
+                }
+                val currentReady = ensurePageSnap(curPage, curRecorder, curSnapRev) {
+                    curSnapRev = it
+                }
+                nextReady && currentReady
+            }
+
+            else -> true
+        }
+    }
+
+    private fun addShadow(left: Float, canvas: Canvas) {
+        if (left == 0f) return
+        val dx = if (left < 0) {
+            left + viewWidth
+        } else {
+            left
+        }
+        canvas.withTranslation(dx) {
+            shadowDrawableR.draw(canvas)
+        }
+    }
+
+    override fun setViewSize(width: Int, height: Int) {
+        super.setViewSize(width, height)
+        shadowDrawableR.setBounds(0, 0, 30, viewHeight)
+    }
+
+    override fun onAnimStop() {
+        if (!isCancel) {
+            readView.fillPage(mDirection)
+        }
+    }
+
+    override fun onAnimStart(animationSpeed: Int) {
+        val distanceX: Float
+        when (mDirection) {
+            PageDirection.NEXT -> distanceX =
+                if (isCancel) {
+                    var dis = viewWidth - startX + touchX
+                    if (dis > viewWidth) {
+                        dis = viewWidth.toFloat()
+                    }
+                    viewWidth - dis
+                } else {
+                    -(touchX + (viewWidth - startX))
+                }
+
+            else -> distanceX =
+                if (isCancel) {
+                    -(touchX - startX)
+                } else {
+                    viewWidth - (touchX - startX)
+                }
+        }
+        startScroll(touchX.toInt(), 0, distanceX.toInt(), 0, animationSpeed)
+    }
+
+}

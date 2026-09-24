@@ -1,1 +1,13 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5kaWFsb2dzCgpAU3VwcHJlc3MoInVudXNlZCIpCmRhdGEgY2xhc3MgU2VsZWN0SXRlbTxUPigKICAgIHZhbCB0aXRsZTogU3RyaW5nLAogICAgdmFsIHZhbHVlOiBUCikgewoKICAgIG92ZXJyaWRlIGZ1biB0b1N0cmluZygpOiBTdHJpbmcgewogICAgICAgIHJldHVybiB0aXRsZQogICAgfQoKfQo=
+package io.legado.app.lib.dialogs
+
+@Suppress("unused")
+data class SelectItem<T>(
+    val title: String,
+    val value: T
+) {
+
+    override fun toString(): String {
+        return title
+    }
+
+}

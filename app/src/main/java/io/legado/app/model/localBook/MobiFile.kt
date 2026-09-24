@@ -1,1 +1,327 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vawoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbEZpbGVEZXNjcmlwdG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rQ2hhcHRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suQm9va0hlbHAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkuS0Y2Qm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS5LRjhCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLk1vYmlCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLk1vYmlSZWFkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkuZW50aXRpZXMuVE9DCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkJpdG1hcFV0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkZpbGVVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5IdG1sRm9ybWF0dGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmNvbXByZXNzUHJlc2VydmluZ0FscGhhCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnByZWZlcnJlZENvdmVyRXh0ZW5zaW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnByaW50T25EZWJ1ZwppbXBvcnQgb3JnLmpzb3VwLkpzb3VwCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQoKY2xhc3MgTW9iaUZpbGUodmFyIGJvb2s6IEJvb2spIHsKCiAgICBjb21wYW5pb24gb2JqZWN0IDogQmFzZUxvY2FsQm9va1BhcnNlIHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfQ09WRVJfSU1BR0VfU0laRSA9IDE2MDAKICAgICAgICBwcml2YXRlIHZhciBtRmlsZTogTW9iaUZpbGU/ID0gbnVsbAogICAgICAgIHByaXZhdGUgdmFsIHhtbERlY2xhcmF0aW9uUmVnZXggPSAiPFxcP3htbFtePl0qPiIudG9SZWdleCgpCiAgICAgICAgcHJpdmF0ZSB2YWwgZG9jdHlwZURlY2xhcmF0aW9uUmVnZXggPSAiPCFET0NUWVBFW14+XSo+Ii50b1JlZ2V4KCkKCiAgICAgICAgQFN5bmNocm9uaXplZAogICAgICAgIHByaXZhdGUgZnVuIGdldE1GaWxlKGJvb2s6IEJvb2spOiBNb2JpRmlsZSB7CiAgICAgICAgICAgIGlmIChtRmlsZSA9PSBudWxsIHx8IG1GaWxlPy5ib29rPy5ib29rVXJsICE9IGJvb2suYm9va1VybCkgewogICAgICAgICAgICAgICAgbUZpbGUgPSBNb2JpRmlsZShib29rKQogICAgICAgICAgICAgICAgcmV0dXJuIG1GaWxlISEKICAgICAgICAgICAgfQogICAgICAgICAgICBtRmlsZT8uYm9vayA9IGJvb2sKICAgICAgICAgICAgcmV0dXJuIG1GaWxlISEKICAgICAgICB9CgogICAgICAgIEBTeW5jaHJvbml6ZWQKICAgICAgICBvdmVycmlkZSBmdW4gZ2V0Q2hhcHRlckxpc3QoYm9vazogQm9vayk6IEFycmF5TGlzdDxCb29rQ2hhcHRlcj4gewogICAgICAgICAgICByZXR1cm4gZ2V0TUZpbGUoYm9vaykuZ2V0Q2hhcHRlckxpc3QoKQogICAgICAgIH0KCiAgICAgICAgQFN5bmNocm9uaXplZAogICAgICAgIG92ZXJyaWRlIGZ1biBnZXRDb250ZW50KGJvb2s6IEJvb2ssIGNoYXB0ZXI6IEJvb2tDaGFwdGVyKTogU3RyaW5nPyB7CiAgICAgICAgICAgIHJldHVybiBnZXRNRmlsZShib29rKS5nZXRDb250ZW50KGNoYXB0ZXIpCiAgICAgICAgfQoKICAgICAgICBAU3luY2hyb25pemVkCiAgICAgICAgb3ZlcnJpZGUgZnVuIGdldEltYWdlKGJvb2s6IEJvb2ssIGhyZWY6IFN0cmluZyk6IElucHV0U3RyZWFtPyB7CiAgICAgICAgICAgIHJldHVybiBnZXRNRmlsZShib29rKS5nZXRJbWFnZShocmVmKQogICAgICAgIH0KCiAgICAgICAgQFN5bmNocm9uaXplZAogICAgICAgIG92ZXJyaWRlIGZ1biB1cEJvb2tJbmZvKGJvb2s6IEJvb2spIHsKICAgICAgICAgICAgcmV0dXJuIGdldE1GaWxlKGJvb2spLnVwQm9va0luZm8oKQogICAgICAgIH0KCiAgICAgICAgZnVuIGNsZWFyKCkgewogICAgICAgICAgICBtRmlsZSA9IG51bGwKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2YXIgZmlsZURlc2NyaXB0b3I6IFBhcmNlbEZpbGVEZXNjcmlwdG9yPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIG1vYmlCb29rOiBNb2JpQm9vaz8gPSBudWxsCiAgICAgICAgZ2V0KCkgewogICAgICAgICAgICBpZiAoZmllbGQgPT0gbnVsbCB8fCBmaWxlRGVzY3JpcHRvciA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICBmaWVsZCA9IHJlYWRNb2JpKCkKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gZmllbGQKICAgICAgICB9CgogICAgaW5pdCB7CiAgICAgICAgdXBCb29rQ292ZXIodHJ1ZSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkTW9iaSgpOiBNb2JpQm9vaz8gewogICAgICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBCb29rSGVscC5nZXRCb29rUEZEKGJvb2spPy5sZXQgewogICAgICAgICAgICAgICAgZmlsZURlc2NyaXB0b3IgPSBpdAogICAgICAgICAgICAgICAgTW9iaVJlYWRlcigpLnJlYWRNb2JpKGl0KQogICAgICAgICAgICB9CiAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICBBcHBMb2cucHV0KCLor7vlj5ZNb2Jp5paH5Lu25aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgICAgIGl0LnByaW50T25EZWJ1ZygpCiAgICAgICAgfS5nZXRPclRocm93KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXRDaGFwdGVyTGlzdCgpOiBBcnJheUxpc3Q8Qm9va0NoYXB0ZXI+IHsKICAgICAgICByZXR1cm4gd2hlbiAodmFsIGJvb2sgPSBtb2JpQm9vaykgewogICAgICAgICAgICBpcyBLRjhCb29rIC0+IGdldENoYXB0ZXJMaXN0S0Y4KGJvb2spCiAgICAgICAgICAgIGlzIEtGNkJvb2sgLT4gZ2V0Q2hhcHRlckxpc3RLRjYoYm9vaykKICAgICAgICAgICAgZWxzZSAtPiBlcnJvcigiaW1wb3NzaWJsZSBjb25kaXRpb24iKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXRDaGFwdGVyTGlzdEtGNihrRjZCb29rOiBLRjZCb29rKTogQXJyYXlMaXN0PEJvb2tDaGFwdGVyPiB7CiAgICAgICAgdmFsIGNoYXB0ZXJMaXN0ID0gYXJyYXlMaXN0T2Y8Qm9va0NoYXB0ZXI+KCkKICAgICAgICB2YWwgdG9jID0ga0Y2Qm9vay50b2MKCiAgICAgICAgaWYgKGtGNkJvb2suc2VjdGlvbklkTWFwWzBdID09IG51bGwpIHsKICAgICAgICAgICAgdmFsIHNlY3Rpb24gPSBrRjZCb29rLnNlY3Rpb25zLmZpcnN0T3JOdWxsKCkKICAgICAgICAgICAgaWYgKHNlY3Rpb24gIT0gbnVsbCkgewogICAgICAgICAgICAgICAgdmFsIGNoYXB0ZXIgPSBCb29rQ2hhcHRlcigpCiAgICAgICAgICAgICAgICB2YWwgY29udGVudCA9IGtGNkJvb2suZ2V0U2VjdGlvblRleHQoc2VjdGlvbikKICAgICAgICAgICAgICAgIHZhbCBzb3VwID0gSnNvdXAucGFyc2UoY29udGVudCkKICAgICAgICAgICAgICAgIHZhbCB0aXRsZSA9IHNvdXAuZ2V0RWxlbWVudHNCeVRhZygidGl0bGUiKS5maXJzdCgpPy50ZXh0KCkgPzogIuWNt+mmliIKICAgICAgICAgICAgICAgIGNoYXB0ZXIuYm9va1VybCA9IGJvb2suYm9va1VybAogICAgICAgICAgICAgICAgY2hhcHRlci50aXRsZSA9IHRpdGxlCiAgICAgICAgICAgICAgICBjaGFwdGVyLnVybCA9ICIwOiIgKyBzZWN0aW9uLmhyZWYKICAgICAgICAgICAgICAgIGNoYXB0ZXJMaXN0LmFkZChjaGFwdGVyKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBmdW4gYXBwZW5kKHJlZjogVE9DKSB7CiAgICAgICAgICAgIHZhbCBjaGFwdGVyID0gQm9va0NoYXB0ZXIoKQogICAgICAgICAgICBjaGFwdGVyLmJvb2tVcmwgPSBib29rLmJvb2tVcmwKICAgICAgICAgICAgY2hhcHRlci50aXRsZSA9IHJlZi5sYWJlbAogICAgICAgICAgICBjaGFwdGVyLnVybCA9ICIke2NoYXB0ZXJMaXN0LnNpemV9OiR7cmVmLmhyZWZ9IgogICAgICAgICAgICBjaGFwdGVyLmlzVm9sdW1lID0gcmVmLnN1Yml0ZW1zICE9IG51bGwKICAgICAgICAgICAgdmFsIGxhc3RDaGFwdGVyID0gY2hhcHRlckxpc3QubGFzdE9yTnVsbCgpCiAgICAgICAgICAgIGlmIChsYXN0Q2hhcHRlciAhPSBudWxsICYmCiAgICAgICAgICAgICAgICBsYXN0Q2hhcHRlci5pc1ZvbHVtZSAmJgogICAgICAgICAgICAgICAgbGFzdENoYXB0ZXIudXJsLnN1YnN0cmluZ0FmdGVyKCI6IikgPT0gY2hhcHRlci51cmwuc3Vic3RyaW5nQWZ0ZXIoIjoiKQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIGxhc3RDaGFwdGVyLnVybCA9ICJza2lwOiIgKyBsYXN0Q2hhcHRlci51cmwKICAgICAgICAgICAgfQogICAgICAgICAgICBsYXN0Q2hhcHRlcj8ucHV0VmFyaWFibGUoIm5leHRVcmwiLCBjaGFwdGVyLnVybCkKICAgICAgICAgICAgY2hhcHRlckxpc3QuYWRkKGNoYXB0ZXIpCiAgICAgICAgICAgIHJlZi5zdWJpdGVtcz8uZm9yRWFjaCg6OmFwcGVuZCkKICAgICAgICB9CgogICAgICAgIHRvYz8uZm9yRWFjaCg6OmFwcGVuZCkKCiAgICAgICAgcmV0dXJuIGNoYXB0ZXJMaXN0CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0Q2hhcHRlckxpc3RLRjgoa2Y4Qm9vazogS0Y4Qm9vayk6IEFycmF5TGlzdDxCb29rQ2hhcHRlcj4gewogICAgICAgIHZhbCBjaGFwdGVyTGlzdCA9IGFycmF5TGlzdE9mPEJvb2tDaGFwdGVyPigpCiAgICAgICAgdmFsIHRvYyA9IGtmOEJvb2sudG9jCgogICAgICAgIGlmIChrZjhCb29rLnNlY3Rpb25JZE1hcFswXSA9PSBudWxsKSB7CiAgICAgICAgICAgIHZhbCBzZWN0aW9uID0ga2Y4Qm9vay5zZWN0aW9ucy5maXJzdE9yTnVsbCB7IGl0LmhyZWYuaXNOb3RFbXB0eSgpIH0KICAgICAgICAgICAgaWYgKHNlY3Rpb24gIT0gbnVsbCkgewogICAgICAgICAgICAgICAgdmFsIGNoYXB0ZXIgPSBCb29rQ2hhcHRlcigpCiAgICAgICAgICAgICAgICB2YWwgY29udGVudCA9IGtmOEJvb2suZ2V0U2VjdGlvblRleHQoc2VjdGlvbikKICAgICAgICAgICAgICAgIHZhbCBzb3VwID0gSnNvdXAucGFyc2UoY29udGVudCkKICAgICAgICAgICAgICAgIHZhbCB0aXRsZSA9IHNvdXAuZ2V0RWxlbWVudHNCeVRhZygidGl0bGUiKS5maXJzdCgpPy50ZXh0KCkgPzogIuWNt+mmliIKICAgICAgICAgICAgICAgIGNoYXB0ZXIuYm9va1VybCA9IGJvb2suYm9va1VybAogICAgICAgICAgICAgICAgY2hhcHRlci50aXRsZSA9IHRpdGxlCiAgICAgICAgICAgICAgICBjaGFwdGVyLnVybCA9ICIwOiIgKyBzZWN0aW9uLmhyZWYKICAgICAgICAgICAgICAgIGNoYXB0ZXJMaXN0LmFkZChjaGFwdGVyKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBmdW4gYXBwZW5kKHJlZjogVE9DKSB7CiAgICAgICAgICAgIHZhbCBjaGFwdGVyID0gQm9va0NoYXB0ZXIoKQogICAgICAgICAgICBjaGFwdGVyLmJvb2tVcmwgPSBib29rLmJvb2tVcmwKICAgICAgICAgICAgY2hhcHRlci50aXRsZSA9IHJlZi5sYWJlbAogICAgICAgICAgICBjaGFwdGVyLnVybCA9ICIke2NoYXB0ZXJMaXN0LnNpemV9OiR7cmVmLmhyZWZ9IgogICAgICAgICAgICBjaGFwdGVyLmlzVm9sdW1lID0gcmVmLnN1Yml0ZW1zICE9IG51bGwKICAgICAgICAgICAgdmFsIGxhc3RDaGFwdGVyID0gY2hhcHRlckxpc3QubGFzdE9yTnVsbCgpCiAgICAgICAgICAgIGlmIChsYXN0Q2hhcHRlciAhPSBudWxsICYmCiAgICAgICAgICAgICAgICBsYXN0Q2hhcHRlci5pc1ZvbHVtZSAmJgogICAgICAgICAgICAgICAgbGFzdENoYXB0ZXIudXJsLnN1YnN0cmluZ0FmdGVyKCI6IikgPT0gY2hhcHRlci51cmwuc3Vic3RyaW5nQWZ0ZXIoIjoiKQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIGxhc3RDaGFwdGVyLnVybCA9ICJza2lwOiIgKyBsYXN0Q2hhcHRlci51cmwKICAgICAgICAgICAgfQogICAgICAgICAgICBsYXN0Q2hhcHRlcj8ucHV0VmFyaWFibGUoIm5leHRVcmwiLCBjaGFwdGVyLnVybCkKICAgICAgICAgICAgY2hhcHRlckxpc3QuYWRkKGNoYXB0ZXIpCiAgICAgICAgICAgIHJlZi5zdWJpdGVtcz8uZm9yRWFjaCg6OmFwcGVuZCkKICAgICAgICB9CgogICAgICAgIHRvYz8uZm9yRWFjaCg6OmFwcGVuZCkKCiAgICAgICAgcmV0dXJuIGNoYXB0ZXJMaXN0CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0Q29udGVudChjaGFwdGVyOiBCb29rQ2hhcHRlcik6IFN0cmluZz8gewogICAgICAgIHJldHVybiB3aGVuICh2YWwgYm9vayA9IG1vYmlCb29rKSB7CiAgICAgICAgICAgIGlzIEtGOEJvb2sgLT4gZ2V0Q29udGVudEtGOChib29rLCBjaGFwdGVyKQogICAgICAgICAgICBpcyBLRjZCb29rIC0+IGdldENvbnRlbnRLRjYoYm9vaywgY2hhcHRlcikKICAgICAgICAgICAgZWxzZSAtPiBlcnJvcigiaW1wb3NzaWJsZSBjb25kaXRpb24iKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXRDb250ZW50S0Y2KGtmNkJvb2s6IEtGNkJvb2ssIGNoYXB0ZXI6IEJvb2tDaGFwdGVyKTogU3RyaW5nPyB7CiAgICAgICAgaWYgKGNoYXB0ZXIuaXNWb2x1bWUgJiYgY2hhcHRlci51cmwuc3RhcnRzV2l0aCgic2tpcDoiKSkgcmV0dXJuICIiCiAgICAgICAgdmFyIHNlY3Rpb24gPSBrZjZCb29rLmdldFNlY3Rpb25CeUhyZWYoY2hhcHRlci51cmwpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIG5leHRTZWN0aW9uSHJlZiA9IGNoYXB0ZXIuZ2V0VmFyaWFibGUoIm5leHRVcmwiKQoKICAgICAgICB2YWwgc2IgPSBTdHJpbmdCdWlsZGVyKCkKICAgICAgICBzYi5hcHBlbmQoa2Y2Qm9vay5nZXRTZWN0aW9uVGV4dChzZWN0aW9uKSkKICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICBzZWN0aW9uID0gc2VjdGlvbi5uZXh0ID86IGJyZWFrCiAgICAgICAgICAgIGlmIChzZWN0aW9uLmhyZWYgPT0gbmV4dFNlY3Rpb25IcmVmKSB7CiAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChrZjZCb29rLnNlY3Rpb25JZE1hcFtzZWN0aW9uLmluZGV4XSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICB9CiAgICAgICAgICAgIHNiLmFwcGVuZChrZjZCb29rLmdldFNlY3Rpb25UZXh0KHNlY3Rpb24pKQogICAgICAgIH0KCiAgICAgICAgdmFsIHNvdXAgPSBKc291cC5wYXJzZShzYi50b1N0cmluZygpKQoKICAgICAgICBzb3VwLnNlbGVjdCgidGl0bGUiKS5yZW1vdmUoKQogICAgICAgIHNvdXAuc2VsZWN0KCJbc3R5bGUqPWRpc3BsYXk6bm9uZV0iKS5yZW1vdmUoKQogICAgICAgIHNvdXAuc2VsZWN0KCJpbWdbcmVjaW5kZXhdIikuZm9yRWFjaCB7CiAgICAgICAgICAgIHZhbCByZWNpbmRleCA9IGl0LmF0dHIoInJlY2luZGV4IikKICAgICAgICAgICAgaXQuY2xlYXJBdHRyaWJ1dGVzKCkKICAgICAgICAgICAgaXQuYXR0cigic3JjIiwgInJlY2luZGV4OiRyZWNpbmRleCIpCiAgICAgICAgfQoKICAgICAgICByZXR1cm4gZm9ybWF0KHNvdXAub3V0ZXJIdG1sKCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0Q29udGVudEtGOChrZjhCb29rOiBLRjhCb29rLCBjaGFwdGVyOiBCb29rQ2hhcHRlcik6IFN0cmluZz8gewogICAgICAgIGlmIChjaGFwdGVyLmlzVm9sdW1lICYmIGNoYXB0ZXIudXJsLnN0YXJ0c1dpdGgoInNraXA6IikpIHJldHVybiAiIgogICAgICAgIHZhciBzZWN0aW9uID0ga2Y4Qm9vay5nZXRTZWN0aW9uQnlIcmVmKGNoYXB0ZXIudXJsKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBuZXh0U2VjdGlvbkhyZWYgPSBjaGFwdGVyLmdldFZhcmlhYmxlKCJuZXh0VXJsIikKICAgICAgICB2YWwgbmV4dFBvcyA9IGtmOEJvb2sucGFyc2VQb3NVUkkobmV4dFNlY3Rpb25IcmVmKQoKICAgICAgICB2YWwgc2IgPSBTdHJpbmdCdWlsZGVyKCkKICAgICAgICBzYi5hcHBlbmQoa2Y4Qm9vay5nZXRUZXh0QnlIcmVmKGNoYXB0ZXIudXJsLCBuZXh0U2VjdGlvbkhyZWYpKQogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIGlmIChuZXh0UG9zICE9IG51bGwgJiYgc2VjdGlvbi5mcmFncy5hbnkgeyBpdC5pbmRleCA9PSBuZXh0UG9zLmZpZCB9KSB7CiAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICB9CiAgICAgICAgICAgIHNlY3Rpb24gPSBzZWN0aW9uLm5leHQgPzogYnJlYWsKICAgICAgICAgICAgaWYgKCFzZWN0aW9uLmxpbmVhcikgewogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoc2VjdGlvbi5ocmVmID09IG5leHRTZWN0aW9uSHJlZikgewogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoa2Y4Qm9vay5zZWN0aW9uSWRNYXBbc2VjdGlvbi5pbmRleF0gIT0gbnVsbCkgewogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgfQogICAgICAgICAgICBzYi5hcHBlbmQoa2Y4Qm9vay5nZXRTZWN0aW9uVGV4dChzZWN0aW9uKSkKICAgICAgICB9CgogICAgICAgIHZhbCBzb3VwID0gSnNvdXAucGFyc2Uoc2IudG9TdHJpbmcoKSkKCiAgICAgICAgc291cC5zZWxlY3QoInRpdGxlIikucmVtb3ZlKCkKICAgICAgICBzb3VwLnNlbGVjdCgiW3N0eWxlKj1kaXNwbGF5Om5vbmVdIikucmVtb3ZlKCkKCiAgICAgICAgcmV0dXJuIGZvcm1hdChzb3VwLm91dGVySHRtbCgpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGZvcm1hdChodG1sOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBIdG1sRm9ybWF0dGVyLmZvcm1hdEtlZXBJbWcoaHRtbCkKICAgICAgICAgICAgLnJlcGxhY2UoeG1sRGVjbGFyYXRpb25SZWdleCwgIiIpCiAgICAgICAgICAgIC5yZXBsYWNlKGRvY3R5cGVEZWNsYXJhdGlvblJlZ2V4LCAiIikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXRJbWFnZShocmVmOiBTdHJpbmcpOiBJbnB1dFN0cmVhbT8gewogICAgICAgIHJldHVybiB3aGVuICh2YWwgYm9vayA9IG1vYmlCb29rKSB7CiAgICAgICAgICAgIGlzIEtGOEJvb2sgLT4gZ2V0SW1hZ2VLRjgoYm9vaywgaHJlZikKICAgICAgICAgICAgaXMgS0Y2Qm9vayAtPiBnZXRJbWFnZUtGNihib29rLCBocmVmKQogICAgICAgICAgICBlbHNlIC0+IGVycm9yKCJpbXBvc3NpYmxlIGNvbmRpdGlvbiIpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldEltYWdlS0Y2KGtmNkJvb2s6IEtGNkJvb2ssIGhyZWY6IFN0cmluZyk6IElucHV0U3RyZWFtPyB7CiAgICAgICAgcmV0dXJuIGtmNkJvb2suZ2V0UmVzb3VyY2VCeUhyZWYoaHJlZik/LmlucHV0U3RyZWFtKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXRJbWFnZUtGOChrZjhCb29rOiBLRjhCb29rLCBocmVmOiBTdHJpbmcpOiBJbnB1dFN0cmVhbT8gewogICAgICAgIHJldHVybiBrZjhCb29rLmdldFJlc291cmNlQnlIcmVmKGhyZWYpPy5pbnB1dFN0cmVhbSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBCb29rQ292ZXIoZmFzdENoZWNrOiBCb29sZWFuID0gZmFsc2UpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBtb2JpQm9vaz8ubGV0IHsKICAgICAgICAgICAgICAgIGlmIChib29rLmNvdmVyVXJsLmlzTnVsbE9yRW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgIGJvb2suY292ZXJVcmwgPSBMb2NhbEJvb2suZmluZENvdmVyUGF0aChib29rKSA/OiBMb2NhbEJvb2suZ2V0Q292ZXJQYXRoKGJvb2spCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoZmFzdENoZWNrICYmIEZpbGUoYm9vay5jb3ZlclVybCEhKS5leGlzdHMoKSkgewogICAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaXQuZ2V0Q292ZXIoKT8ubGV0IHsgYnl0ZXMgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgYml0bWFwID0gQml0bWFwVXRpbHMuZGVjb2RlQml0bWFwKAogICAgICAgICAgICAgICAgICAgICAgICBieXRlcyA9IGJ5dGVzLAogICAgICAgICAgICAgICAgICAgICAgICB3aWR0aCA9IE1BWF9DT1ZFUl9JTUFHRV9TSVpFLAogICAgICAgICAgICAgICAgICAgICAgICBoZWlnaHQgPSBNQVhfQ09WRVJfSU1BR0VfU0laRQogICAgICAgICAgICAgICAgICAgICkgPzogcmV0dXJuQGxldAogICAgICAgICAgICAgICAgICAgIHZhbCBjb3ZlclBhdGggPSBMb2NhbEJvb2sucmVzb2x2ZUNvdmVyUGF0aChib29rLCBiaXRtYXAucHJlZmVycmVkQ292ZXJFeHRlbnNpb24oKSkKICAgICAgICAgICAgICAgICAgICBib29rLmNvdmVyVXJsID0gY292ZXJQYXRoCiAgICAgICAgICAgICAgICAgICAgdmFsIGZpbGUgPSBGaWxlVXRpbHMuY3JlYXRlRmlsZUlmTm90RXhpc3QoY292ZXJQYXRoKQogICAgICAgICAgICAgICAgICAgIEZpbGVPdXRwdXRTdHJlYW0oZmlsZSkudXNlIHsgb3V0IC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGJpdG1hcC5jb21wcmVzc1ByZXNlcnZpbmdBbHBoYShvdXQsIDkwKQogICAgICAgICAgICAgICAgICAgICAgICBvdXQuZmx1c2goKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBBcHBMb2cucHV0KCLliqDovb3kuabnsY3lsIHpnaLlpLHotKVcbiR7ZS5sb2NhbGl6ZWRNZXNzYWdlfSIsIGUpCiAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBCb29rSW5mbygpIHsKICAgICAgICBpZiAobW9iaUJvb2sgPT0gbnVsbCkgewogICAgICAgICAgICBtRmlsZSA9IG51bGwKICAgICAgICAgICAgYm9vay5pbnRybyA9ICLkuabnsY3lr7zlhaXlvILluLgiCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdXBCb29rQ292ZXIoKQogICAgICAgICAgICB2YWwgbWV0YWRhdGEgPSBtb2JpQm9vayEhLm1ldGFkYXRhCiAgICAgICAgICAgIGJvb2submFtZSA9IG1ldGFkYXRhLnRpdGxlCiAgICAgICAgICAgIGlmIChib29rLm5hbWUuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBib29rLm5hbWUgPSBib29rLm9yaWdpbk5hbWUucmVwbGFjZSgiKD9pKVxcLihtb2JpfGF6dzMpJCIudG9SZWdleCgpLCAiIikKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAobWV0YWRhdGEuYXV0aG9yLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgYm9vay5hdXRob3IgPSBtZXRhZGF0YS5hdXRob3IuZmlyc3QoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChtZXRhZGF0YS5kZXNjcmlwdGlvbi5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgIGJvb2suaW50cm8gPSBIdG1sRm9ybWF0dGVyLmZvcm1hdChtZXRhZGF0YS5kZXNjcmlwdGlvbikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.model.localBook
+
+import android.graphics.Bitmap
+import android.os.ParcelFileDescriptor
+import io.legado.app.constant.AppLog
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.help.book.BookHelp
+import io.legado.app.lib.mobi.KF6Book
+import io.legado.app.lib.mobi.KF8Book
+import io.legado.app.lib.mobi.MobiBook
+import io.legado.app.lib.mobi.MobiReader
+import io.legado.app.lib.mobi.entities.TOC
+import io.legado.app.utils.BitmapUtils
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.HtmlFormatter
+import io.legado.app.utils.compressPreservingAlpha
+import io.legado.app.utils.preferredCoverExtension
+import io.legado.app.utils.printOnDebug
+import org.jsoup.Jsoup
+import java.io.File
+import java.io.FileOutputStream
+import java.io.InputStream
+
+class MobiFile(var book: Book) {
+
+    companion object : BaseLocalBookParse {
+        private const val MAX_COVER_IMAGE_SIZE = 1600
+        private var mFile: MobiFile? = null
+        private val xmlDeclarationRegex = "<\\?xml[^>]*>".toRegex()
+        private val doctypeDeclarationRegex = "<!DOCTYPE[^>]*>".toRegex()
+
+        @Synchronized
+        private fun getMFile(book: Book): MobiFile {
+            if (mFile == null || mFile?.book?.bookUrl != book.bookUrl) {
+                mFile = MobiFile(book)
+                return mFile!!
+            }
+            mFile?.book = book
+            return mFile!!
+        }
+
+        @Synchronized
+        override fun getChapterList(book: Book): ArrayList<BookChapter> {
+            return getMFile(book).getChapterList()
+        }
+
+        @Synchronized
+        override fun getContent(book: Book, chapter: BookChapter): String? {
+            return getMFile(book).getContent(chapter)
+        }
+
+        @Synchronized
+        override fun getImage(book: Book, href: String): InputStream? {
+            return getMFile(book).getImage(href)
+        }
+
+        @Synchronized
+        override fun upBookInfo(book: Book) {
+            return getMFile(book).upBookInfo()
+        }
+
+        fun clear() {
+            mFile = null
+        }
+    }
+
+    private var fileDescriptor: ParcelFileDescriptor? = null
+    private var mobiBook: MobiBook? = null
+        get() {
+            if (field == null || fileDescriptor == null) {
+                field = readMobi()
+            }
+            return field
+        }
+
+    init {
+        upBookCover(true)
+    }
+
+    private fun readMobi(): MobiBook? {
+        return kotlin.runCatching {
+            BookHelp.getBookPFD(book)?.let {
+                fileDescriptor = it
+                MobiReader().readMobi(it)
+            }
+        }.onFailure {
+            AppLog.put("读取Mobi文件失败\n${it.localizedMessage}", it)
+            it.printOnDebug()
+        }.getOrThrow()
+    }
+
+    private fun getChapterList(): ArrayList<BookChapter> {
+        return when (val book = mobiBook) {
+            is KF8Book -> getChapterListKF8(book)
+            is KF6Book -> getChapterListKF6(book)
+            else -> error("impossible condition")
+        }
+    }
+
+    private fun getChapterListKF6(kF6Book: KF6Book): ArrayList<BookChapter> {
+        val chapterList = arrayListOf<BookChapter>()
+        val toc = kF6Book.toc
+
+        if (kF6Book.sectionIdMap[0] == null) {
+            val section = kF6Book.sections.firstOrNull()
+            if (section != null) {
+                val chapter = BookChapter()
+                val content = kF6Book.getSectionText(section)
+                val soup = Jsoup.parse(content)
+                val title = soup.getElementsByTag("title").first()?.text() ?: "卷首"
+                chapter.bookUrl = book.bookUrl
+                chapter.title = title
+                chapter.url = "0:" + section.href
+                chapterList.add(chapter)
+            }
+        }
+
+        fun append(ref: TOC) {
+            val chapter = BookChapter()
+            chapter.bookUrl = book.bookUrl
+            chapter.title = ref.label
+            chapter.url = "${chapterList.size}:${ref.href}"
+            chapter.isVolume = ref.subitems != null
+            val lastChapter = chapterList.lastOrNull()
+            if (lastChapter != null &&
+                lastChapter.isVolume &&
+                lastChapter.url.substringAfter(":") == chapter.url.substringAfter(":")
+            ) {
+                lastChapter.url = "skip:" + lastChapter.url
+            }
+            lastChapter?.putVariable("nextUrl", chapter.url)
+            chapterList.add(chapter)
+            ref.subitems?.forEach(::append)
+        }
+
+        toc?.forEach(::append)
+
+        return chapterList
+    }
+
+    private fun getChapterListKF8(kf8Book: KF8Book): ArrayList<BookChapter> {
+        val chapterList = arrayListOf<BookChapter>()
+        val toc = kf8Book.toc
+
+        if (kf8Book.sectionIdMap[0] == null) {
+            val section = kf8Book.sections.firstOrNull { it.href.isNotEmpty() }
+            if (section != null) {
+                val chapter = BookChapter()
+                val content = kf8Book.getSectionText(section)
+                val soup = Jsoup.parse(content)
+                val title = soup.getElementsByTag("title").first()?.text() ?: "卷首"
+                chapter.bookUrl = book.bookUrl
+                chapter.title = title
+                chapter.url = "0:" + section.href
+                chapterList.add(chapter)
+            }
+        }
+
+        fun append(ref: TOC) {
+            val chapter = BookChapter()
+            chapter.bookUrl = book.bookUrl
+            chapter.title = ref.label
+            chapter.url = "${chapterList.size}:${ref.href}"
+            chapter.isVolume = ref.subitems != null
+            val lastChapter = chapterList.lastOrNull()
+            if (lastChapter != null &&
+                lastChapter.isVolume &&
+                lastChapter.url.substringAfter(":") == chapter.url.substringAfter(":")
+            ) {
+                lastChapter.url = "skip:" + lastChapter.url
+            }
+            lastChapter?.putVariable("nextUrl", chapter.url)
+            chapterList.add(chapter)
+            ref.subitems?.forEach(::append)
+        }
+
+        toc?.forEach(::append)
+
+        return chapterList
+    }
+
+    private fun getContent(chapter: BookChapter): String? {
+        return when (val book = mobiBook) {
+            is KF8Book -> getContentKF8(book, chapter)
+            is KF6Book -> getContentKF6(book, chapter)
+            else -> error("impossible condition")
+        }
+    }
+
+    private fun getContentKF6(kf6Book: KF6Book, chapter: BookChapter): String? {
+        if (chapter.isVolume && chapter.url.startsWith("skip:")) return ""
+        var section = kf6Book.getSectionByHref(chapter.url) ?: return null
+        val nextSectionHref = chapter.getVariable("nextUrl")
+
+        val sb = StringBuilder()
+        sb.append(kf6Book.getSectionText(section))
+        while (true) {
+            section = section.next ?: break
+            if (section.href == nextSectionHref) {
+                break
+            }
+            if (kf6Book.sectionIdMap[section.index] != null) {
+                break
+            }
+            sb.append(kf6Book.getSectionText(section))
+        }
+
+        val soup = Jsoup.parse(sb.toString())
+
+        soup.select("title").remove()
+        soup.select("[style*=display:none]").remove()
+        soup.select("img[recindex]").forEach {
+            val recindex = it.attr("recindex")
+            it.clearAttributes()
+            it.attr("src", "recindex:$recindex")
+        }
+
+        return format(soup.outerHtml())
+    }
+
+    private fun getContentKF8(kf8Book: KF8Book, chapter: BookChapter): String? {
+        if (chapter.isVolume && chapter.url.startsWith("skip:")) return ""
+        var section = kf8Book.getSectionByHref(chapter.url) ?: return null
+        val nextSectionHref = chapter.getVariable("nextUrl")
+        val nextPos = kf8Book.parsePosURI(nextSectionHref)
+
+        val sb = StringBuilder()
+        sb.append(kf8Book.getTextByHref(chapter.url, nextSectionHref))
+        while (true) {
+            if (nextPos != null && section.frags.any { it.index == nextPos.fid }) {
+                break
+            }
+            section = section.next ?: break
+            if (!section.linear) {
+                continue
+            }
+            if (section.href == nextSectionHref) {
+                break
+            }
+            if (kf8Book.sectionIdMap[section.index] != null) {
+                break
+            }
+            sb.append(kf8Book.getSectionText(section))
+        }
+
+        val soup = Jsoup.parse(sb.toString())
+
+        soup.select("title").remove()
+        soup.select("[style*=display:none]").remove()
+
+        return format(soup.outerHtml())
+    }
+
+    private fun format(html: String): String {
+        return HtmlFormatter.formatKeepImg(html)
+            .replace(xmlDeclarationRegex, "")
+            .replace(doctypeDeclarationRegex, "")
+    }
+
+    private fun getImage(href: String): InputStream? {
+        return when (val book = mobiBook) {
+            is KF8Book -> getImageKF8(book, href)
+            is KF6Book -> getImageKF6(book, href)
+            else -> error("impossible condition")
+        }
+    }
+
+    private fun getImageKF6(kf6Book: KF6Book, href: String): InputStream? {
+        return kf6Book.getResourceByHref(href)?.inputStream()
+    }
+
+    private fun getImageKF8(kf8Book: KF8Book, href: String): InputStream? {
+        return kf8Book.getResourceByHref(href)?.inputStream()
+    }
+
+    private fun upBookCover(fastCheck: Boolean = false) {
+        try {
+            mobiBook?.let {
+                if (book.coverUrl.isNullOrEmpty()) {
+                    book.coverUrl = LocalBook.findCoverPath(book) ?: LocalBook.getCoverPath(book)
+                }
+                if (fastCheck && File(book.coverUrl!!).exists()) {
+                    return
+                }
+                it.getCover()?.let { bytes ->
+                    val bitmap = BitmapUtils.decodeBitmap(
+                        bytes = bytes,
+                        width = MAX_COVER_IMAGE_SIZE,
+                        height = MAX_COVER_IMAGE_SIZE
+                    ) ?: return@let
+                    val coverPath = LocalBook.resolveCoverPath(book, bitmap.preferredCoverExtension())
+                    book.coverUrl = coverPath
+                    val file = FileUtils.createFileIfNotExist(coverPath)
+                    FileOutputStream(file).use { out ->
+                        bitmap.compressPreservingAlpha(out, 90)
+                        out.flush()
+                    }
+                }
+            }
+        } catch (e: Exception) {
+            AppLog.put("加载书籍封面失败\n${e.localizedMessage}", e)
+            e.printOnDebug()
+        }
+    }
+
+    private fun upBookInfo() {
+        if (mobiBook == null) {
+            mFile = null
+            book.intro = "书籍导入异常"
+        } else {
+            upBookCover()
+            val metadata = mobiBook!!.metadata
+            book.name = metadata.title
+            if (book.name.isEmpty()) {
+                book.name = book.originName.replace("(?i)\\.(mobi|azw3)$".toRegex(), "")
+            }
+            if (metadata.author.isNotEmpty()) {
+                book.author = metadata.author.first()
+            }
+            if (metadata.description.isNotBlank()) {
+                book.intro = HtmlFormatter.format(metadata.description)
+            }
+        }
+    }
+
+}

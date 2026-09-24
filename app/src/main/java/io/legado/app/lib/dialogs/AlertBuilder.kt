@@ -1,1 +1,106 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAubGliLmRpYWxvZ3MKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkRpYWxvZ0ludGVyZmFjZQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5EcmF3YWJsZQppbXBvcnQgYW5kcm9pZC52aWV3LktleUV2ZW50CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5EcmF3YWJsZVJlcwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5TdHJpbmdSZXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgoKQFN1cHByZXNzTGludCgiU3VwcG9ydEFubm90YXRpb25Vc2FnZSIpCmludGVyZmFjZSBBbGVydEJ1aWxkZXI8b3V0IEQgOiBEaWFsb2dJbnRlcmZhY2U+IHsKICAgIHZhbCBjdHg6IENvbnRleHQKCiAgICBmdW4gc2V0VGl0bGUodGl0bGU6IENoYXJTZXF1ZW5jZSkKCiAgICBmdW4gc2V0VGl0bGUodGl0bGVSZXNvdXJjZTogSW50KQoKICAgIGZ1biBzZXRNZXNzYWdlKG1lc3NhZ2U6IENoYXJTZXF1ZW5jZSkKCiAgICBmdW4gc2V0TWVzc2FnZShtZXNzYWdlUmVzb3VyY2U6IEludCkKCiAgICBmdW4gc2V0SWNvbihpY29uOiBEcmF3YWJsZSkKCiAgICBmdW4gc2V0SWNvbihARHJhd2FibGVSZXMgaWNvblJlc291cmNlOiBJbnQpCgogICAgZnVuIHNldEN1c3RvbVRpdGxlKGN1c3RvbVRpdGxlOiBWaWV3KQoKICAgIGZ1biBzZXRDdXN0b21WaWV3KGN1c3RvbVZpZXc6IFZpZXcpCgogICAgZnVuIHNldENhbmNlbGFibGUoaXNDYW5jZWxhYmxlOiBCb29sZWFuKQoKICAgIGZ1biBwb3NpdGl2ZUJ1dHRvbihidXR0b25UZXh0OiBTdHJpbmcsIG9uQ2xpY2tlZDogKChkaWFsb2c6IERpYWxvZ0ludGVyZmFjZSkgLT4gVW5pdCk/ID0gbnVsbCkKICAgIGZ1biBwb3NpdGl2ZUJ1dHRvbigKICAgICAgICBAU3RyaW5nUmVzIGJ1dHRvblRleHRSZXNvdXJjZTogSW50LAogICAgICAgIG9uQ2xpY2tlZDogKChkaWFsb2c6IERpYWxvZ0ludGVyZmFjZSkgLT4gVW5pdCk/ID0gbnVsbAogICAgKQoKICAgIGZ1biBuZWdhdGl2ZUJ1dHRvbihidXR0b25UZXh0OiBTdHJpbmcsIG9uQ2xpY2tlZDogKChkaWFsb2c6IERpYWxvZ0ludGVyZmFjZSkgLT4gVW5pdCk/ID0gbnVsbCkKICAgIGZ1biBuZWdhdGl2ZUJ1dHRvbigKICAgICAgICBAU3RyaW5nUmVzIGJ1dHRvblRleHRSZXNvdXJjZTogSW50LAogICAgICAgIG9uQ2xpY2tlZDogKChkaWFsb2c6IERpYWxvZ0ludGVyZmFjZSkgLT4gVW5pdCk/ID0gbnVsbAogICAgKQoKICAgIGZ1biBuZXV0cmFsQnV0dG9uKGJ1dHRvblRleHQ6IFN0cmluZywgb25DbGlja2VkOiAoKGRpYWxvZzogRGlhbG9nSW50ZXJmYWNlKSAtPiBVbml0KT8gPSBudWxsKQogICAgZnVuIG5ldXRyYWxCdXR0b24oCiAgICAgICAgQFN0cmluZ1JlcyBidXR0b25UZXh0UmVzb3VyY2U6IEludCwKICAgICAgICBvbkNsaWNrZWQ6ICgoZGlhbG9nOiBEaWFsb2dJbnRlcmZhY2UpIC0+IFVuaXQpPyA9IG51bGwKICAgICkKCiAgICBmdW4gb25DYW5jZWxsZWQoaGFuZGxlcjogKGRpYWxvZzogRGlhbG9nSW50ZXJmYWNlKSAtPiBVbml0KQoKICAgIGZ1biBvbktleVByZXNzZWQoaGFuZGxlcjogKGRpYWxvZzogRGlhbG9nSW50ZXJmYWNlLCBrZXlDb2RlOiBJbnQsIGU6IEtleUV2ZW50KSAtPiBCb29sZWFuKQoKICAgIGZ1biBvbkRpc21pc3MoaGFuZGxlcjogKGRpYWxvZzogRGlhbG9nSW50ZXJmYWNlKSAtPiBVbml0KQoKICAgIGZ1biBpdGVtcygKICAgICAgICBpdGVtczogTGlzdDxDaGFyU2VxdWVuY2U+LAogICAgICAgIG9uSXRlbVNlbGVjdGVkOiAoZGlhbG9nOiBEaWFsb2dJbnRlcmZhY2UsIGluZGV4OiBJbnQpIC0+IFVuaXQKICAgICkKCiAgICBmdW4gPFQ+IGl0ZW1zKAogICAgICAgIGl0ZW1zOiBMaXN0PFQ+LAogICAgICAgIG9uSXRlbVNlbGVjdGVkOiAoZGlhbG9nOiBEaWFsb2dJbnRlcmZhY2UsIGl0ZW06IFQsIGluZGV4OiBJbnQpIC0+IFVuaXQKICAgICkKCiAgICBmdW4gbXVsdGlDaG9pY2VJdGVtcygKICAgICAgICBpdGVtczogQXJyYXk8U3RyaW5nPiwKICAgICAgICBjaGVja2VkSXRlbXM6IEJvb2xlYW5BcnJheSwKICAgICAgICBvbkNsaWNrOiAoZGlhbG9nOiBEaWFsb2dJbnRlcmZhY2UsIHdoaWNoOiBJbnQsIGlzQ2hlY2tlZDogQm9vbGVhbikgLT4gVW5pdAogICAgKQoKICAgIGZ1biBzaW5nbGVDaG9pY2VJdGVtcygKICAgICAgICBpdGVtczogQXJyYXk8U3RyaW5nPiwKICAgICAgICBjaGVja2VkSXRlbTogSW50ID0gMCwKICAgICAgICBvbkNsaWNrOiAoKGRpYWxvZzogRGlhbG9nSW50ZXJmYWNlLCB3aGljaDogSW50KSAtPiBVbml0KT8gPSBudWxsCiAgICApCgogICAgZnVuIGJ1aWxkKCk6IEQKICAgIGZ1biBzaG93KCk6IEQKCgogICAgZnVuIGN1c3RvbVRpdGxlKHZpZXc6ICgpIC0+IFZpZXcpIHsKICAgICAgICBzZXRDdXN0b21UaXRsZSh2aWV3KCkpCiAgICB9CgogICAgZnVuIGN1c3RvbVZpZXcodmlldzogKCkgLT4gVmlldykgewogICAgICAgIHNldEN1c3RvbVZpZXcodmlldygpKQogICAgfQoKICAgIGZ1biBva0J1dHRvbihoYW5kbGVyOiAoKGRpYWxvZzogRGlhbG9nSW50ZXJmYWNlKSAtPiBVbml0KT8gPSBudWxsKSA9CiAgICAgICAgcG9zaXRpdmVCdXR0b24oYW5kcm9pZC5SLnN0cmluZy5vaywgaGFuZGxlcikKCiAgICBmdW4gY2FuY2VsQnV0dG9uKGhhbmRsZXI6ICgoZGlhbG9nOiBEaWFsb2dJbnRlcmZhY2UpIC0+IFVuaXQpPyA9IG51bGwpID0KICAgICAgICBuZWdhdGl2ZUJ1dHRvbihhbmRyb2lkLlIuc3RyaW5nLmNhbmNlbCwgaGFuZGxlcikKCiAgICBmdW4geWVzQnV0dG9uKGhhbmRsZXI6ICgoZGlhbG9nOiBEaWFsb2dJbnRlcmZhY2UpIC0+IFVuaXQpPyA9IG51bGwpID0KICAgICAgICBwb3NpdGl2ZUJ1dHRvbihSLnN0cmluZy55ZXMsIGhhbmRsZXIpCgogICAgZnVuIG5vQnV0dG9uKGhhbmRsZXI6ICgoZGlhbG9nOiBEaWFsb2dJbnRlcmZhY2UpIC0+IFVuaXQpPyA9IG51bGwpID0KICAgICAgICBuZWdhdGl2ZUJ1dHRvbihSLnN0cmluZy5ubywgaGFuZGxlcikKfQo=
+@file:Suppress("unused")
+
+package io.legado.app.lib.dialogs
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.content.DialogInterface
+import android.graphics.drawable.Drawable
+import android.view.KeyEvent
+import android.view.View
+import androidx.annotation.DrawableRes
+import androidx.annotation.StringRes
+import io.legado.app.R
+
+@SuppressLint("SupportAnnotationUsage")
+interface AlertBuilder<out D : DialogInterface> {
+    val ctx: Context
+
+    fun setTitle(title: CharSequence)
+
+    fun setTitle(titleResource: Int)
+
+    fun setMessage(message: CharSequence)
+
+    fun setMessage(messageResource: Int)
+
+    fun setIcon(icon: Drawable)
+
+    fun setIcon(@DrawableRes iconResource: Int)
+
+    fun setCustomTitle(customTitle: View)
+
+    fun setCustomView(customView: View)
+
+    fun setCancelable(isCancelable: Boolean)
+
+    fun positiveButton(buttonText: String, onClicked: ((dialog: DialogInterface) -> Unit)? = null)
+    fun positiveButton(
+        @StringRes buttonTextResource: Int,
+        onClicked: ((dialog: DialogInterface) -> Unit)? = null
+    )
+
+    fun negativeButton(buttonText: String, onClicked: ((dialog: DialogInterface) -> Unit)? = null)
+    fun negativeButton(
+        @StringRes buttonTextResource: Int,
+        onClicked: ((dialog: DialogInterface) -> Unit)? = null
+    )
+
+    fun neutralButton(buttonText: String, onClicked: ((dialog: DialogInterface) -> Unit)? = null)
+    fun neutralButton(
+        @StringRes buttonTextResource: Int,
+        onClicked: ((dialog: DialogInterface) -> Unit)? = null
+    )
+
+    fun onCancelled(handler: (dialog: DialogInterface) -> Unit)
+
+    fun onKeyPressed(handler: (dialog: DialogInterface, keyCode: Int, e: KeyEvent) -> Boolean)
+
+    fun onDismiss(handler: (dialog: DialogInterface) -> Unit)
+
+    fun items(
+        items: List<CharSequence>,
+        onItemSelected: (dialog: DialogInterface, index: Int) -> Unit
+    )
+
+    fun <T> items(
+        items: List<T>,
+        onItemSelected: (dialog: DialogInterface, item: T, index: Int) -> Unit
+    )
+
+    fun multiChoiceItems(
+        items: Array<String>,
+        checkedItems: BooleanArray,
+        onClick: (dialog: DialogInterface, which: Int, isChecked: Boolean) -> Unit
+    )
+
+    fun singleChoiceItems(
+        items: Array<String>,
+        checkedItem: Int = 0,
+        onClick: ((dialog: DialogInterface, which: Int) -> Unit)? = null
+    )
+
+    fun build(): D
+    fun show(): D
+
+
+    fun customTitle(view: () -> View) {
+        setCustomTitle(view())
+    }
+
+    fun customView(view: () -> View) {
+        setCustomView(view())
+    }
+
+    fun okButton(handler: ((dialog: DialogInterface) -> Unit)? = null) =
+        positiveButton(android.R.string.ok, handler)
+
+    fun cancelButton(handler: ((dialog: DialogInterface) -> Unit)? = null) =
+        negativeButton(android.R.string.cancel, handler)
+
+    fun yesButton(handler: ((dialog: DialogInterface) -> Unit)? = null) =
+        positiveButton(R.string.yes, handler)
+
+    fun noButton(handler: ((dialog: DialogInterface) -> Unit)? = null) =
+        negativeButton(R.string.no, handler)
+}

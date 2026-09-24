@@ -1,1 +1,106 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvZGUuY29uZmlnCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZURpYWxvZ0ZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5EaWFsb2dFZGl0Q2hhbmdlVGhlbWVCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5UaGVtZUNvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5jaGVja0J5SW5kZXgKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0SW5kZXhCeUlkCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnB1dFByZWZCb29sZWFuCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnB1dFByZWZJbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2V0TGF5b3V0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKCgpjbGFzcyBDaGFuZ2VUaGVtZURpYWxvZygpIDogQmFzZURpYWxvZ0ZyYWdtZW50KFIubGF5b3V0LmRpYWxvZ19lZGl0X2NoYW5nZV90aGVtZSkgewogICAgcHJpdmF0ZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhEaWFsb2dFZGl0Q2hhbmdlVGhlbWVCaW5kaW5nOjpiaW5kKQogICAgcHJpdmF0ZSB2YXIgY2FsbEJhY2s6IENhbGxCYWNrPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGlzQ2xpY2sgPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgZWRpdFRlbWVBdXRvID0gQXBwQ29uZmlnLmVkaXRUZW1lQXV0bwogICAgcHJpdmF0ZSB2YWwgaXNEYXJrCiAgICAgICAgZ2V0KCkgPSBlZGl0VGVtZUF1dG8gJiYgVGhlbWVDb25maWcuaXNEYXJrVGhlbWUoKQogICAgcHJpdmF0ZSB2YXIgdGhlbWVJbmRleCA9IC0xCgogICAgb3ZlcnJpZGUgZnVuIG9uQXR0YWNoKGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICBzdXBlci5vbkF0dGFjaChjb250ZXh0KQogICAgICAgIGlmIChjb250ZXh0IGlzIENhbGxCYWNrKSB7CiAgICAgICAgICAgIGNhbGxCYWNrID0gY29udGV4dAogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TdGFydCgpIHsKICAgICAgICBzdXBlci5vblN0YXJ0KCkKICAgICAgICBzZXRMYXlvdXQoVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuV1JBUF9DT05URU5UKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkZyYWdtZW50Q3JlYXRlZCh2aWV3OiBWaWV3LCBzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBpbml0RGF0YSgpCiAgICAgICAgaW5pdFZpZXcoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGluaXREYXRhKCkgewogICAgICAgIGJpbmRpbmcucnVuIHsKICAgICAgICAgICAgdGhlbWVJbmRleCA9IGlmIChpc0RhcmspIHsKICAgICAgICAgICAgICAgIEFwcENvbmZpZy5lZGl0VGhlbWVEYXJrCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBBcHBDb25maWcuZWRpdFRoZW1lCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHRoZW1lSW5kZXggJSAyID09IDApIHsKICAgICAgICAgICAgICAgIGNoVGhlbWVMLmNoZWNrQnlJbmRleCh0aGVtZUluZGV4IC8gMikKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGNoVGhlbWVSLmNoZWNrQnlJbmRleCh0aGVtZUluZGV4IC8gMikKICAgICAgICAgICAgfQogICAgICAgICAgICBzd2l0Y2hTeXN0ZW1BdXRvLmlzQ2hlY2tlZCA9IGVkaXRUZW1lQXV0bwogICAgICAgICAgICBjYWxsQmFjaz8udXBUaGVtZSh0aGVtZUluZGV4KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbml0VmlldygpIHsKICAgICAgICBiaW5kaW5nLnJ1biB7CiAgICAgICAgICAgIGNoVGhlbWVMLnNldE9uQ2hlY2tlZENoYW5nZUxpc3RlbmVyIHsgXywgY2hlY2tlZElkIC0+CiAgICAgICAgICAgICAgICBpZiAoIWlzQ2xpY2spIHsKICAgICAgICAgICAgICAgICAgICBpc0NsaWNrID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgIGNoVGhlbWVSLmNsZWFyQ2hlY2soKQogICAgICAgICAgICAgICAgICAgIHZhbCBpbnQgPSBjaFRoZW1lTC5nZXRJbmRleEJ5SWQoY2hlY2tlZElkKSAqIDIKICAgICAgICAgICAgICAgICAgICBpZiAoaXNEYXJrKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHB1dFByZWZJbnQoUHJlZmVyS2V5LmVkaXRUaGVtZURhcmssIGludCkKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICBwdXRQcmVmSW50KFByZWZlcktleS5lZGl0VGhlbWUsIGludCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgY2FsbEJhY2s/LnVwVGhlbWUoaW50KQogICAgICAgICAgICAgICAgICAgIGlzQ2xpY2sgPSBmYWxzZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNoVGhlbWVSLnNldE9uQ2hlY2tlZENoYW5nZUxpc3RlbmVyIHsgXywgY2hlY2tlZElkIC0+CiAgICAgICAgICAgICAgICBpZiAoIWlzQ2xpY2spIHsKICAgICAgICAgICAgICAgICAgICBpc0NsaWNrID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgIGNoVGhlbWVMLmNsZWFyQ2hlY2soKQogICAgICAgICAgICAgICAgICAgIHZhbCBpbnQgPSBjaFRoZW1lUi5nZXRJbmRleEJ5SWQoY2hlY2tlZElkKSAqIDIgKyAxCiAgICAgICAgICAgICAgICAgICAgaWYgKGlzRGFyaykgewogICAgICAgICAgICAgICAgICAgICAgICBwdXRQcmVmSW50KFByZWZlcktleS5lZGl0VGhlbWVEYXJrLCBpbnQpCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgcHV0UHJlZkludChQcmVmZXJLZXkuZWRpdFRoZW1lLCBpbnQpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGNhbGxCYWNrPy51cFRoZW1lKGludCkKICAgICAgICAgICAgICAgICAgICBpc0NsaWNrID0gZmFsc2UKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBzd2l0Y2hTeXN0ZW1BdXRvLnNldE9uQ2hlY2tlZENoYW5nZUxpc3RlbmVyIHsgXywgaXNDaGVja2VkIC0+CiAgICAgICAgICAgICAgICBwdXRQcmVmQm9vbGVhbihQcmVmZXJLZXkuZWRpdFRlbWVBdXRvLCBpc0NoZWNrZWQpCiAgICAgICAgICAgICAgICBlZGl0VGVtZUF1dG8gPSBpc0NoZWNrZWQKICAgICAgICAgICAgICAgIGluaXREYXRhKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBpbnRlcmZhY2UgQ2FsbEJhY2sgewogICAgICAgIGZ1biB1cFRoZW1lKGluZGV4OiBJbnQpCiAgICB9Cgp9
+package io.legado.app.ui.code.config
+
+import android.content.Context
+import android.os.Bundle
+import android.view.View
+import android.view.ViewGroup
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.constant.PreferKey
+import io.legado.app.databinding.DialogEditChangeThemeBinding
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.ThemeConfig
+import io.legado.app.utils.checkByIndex
+import io.legado.app.utils.getIndexById
+import io.legado.app.utils.putPrefBoolean
+import io.legado.app.utils.putPrefInt
+import io.legado.app.utils.setLayout
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+
+class ChangeThemeDialog() : BaseDialogFragment(R.layout.dialog_edit_change_theme) {
+    private val binding by viewBinding(DialogEditChangeThemeBinding::bind)
+    private var callBack: CallBack? = null
+    private var isClick = false
+    private var editTemeAuto = AppConfig.editTemeAuto
+    private val isDark
+        get() = editTemeAuto && ThemeConfig.isDarkTheme()
+    private var themeIndex = -1
+
+    override fun onAttach(context: Context) {
+        super.onAttach(context)
+        if (context is CallBack) {
+            callBack = context
+        }
+    }
+
+    override fun onStart() {
+        super.onStart()
+        setLayout(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
+    }
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        initData()
+        initView()
+    }
+
+    private fun initData() {
+        binding.run {
+            themeIndex = if (isDark) {
+                AppConfig.editThemeDark
+            } else {
+                AppConfig.editTheme
+            }
+            if (themeIndex % 2 == 0) {
+                chThemeL.checkByIndex(themeIndex / 2)
+            } else {
+                chThemeR.checkByIndex(themeIndex / 2)
+            }
+            switchSystemAuto.isChecked = editTemeAuto
+            callBack?.upTheme(themeIndex)
+        }
+    }
+
+    private fun initView() {
+        binding.run {
+            chThemeL.setOnCheckedChangeListener { _, checkedId ->
+                if (!isClick) {
+                    isClick = true
+                    chThemeR.clearCheck()
+                    val int = chThemeL.getIndexById(checkedId) * 2
+                    if (isDark) {
+                        putPrefInt(PreferKey.editThemeDark, int)
+                    } else {
+                        putPrefInt(PreferKey.editTheme, int)
+                    }
+                    callBack?.upTheme(int)
+                    isClick = false
+                }
+            }
+            chThemeR.setOnCheckedChangeListener { _, checkedId ->
+                if (!isClick) {
+                    isClick = true
+                    chThemeL.clearCheck()
+                    val int = chThemeR.getIndexById(checkedId) * 2 + 1
+                    if (isDark) {
+                        putPrefInt(PreferKey.editThemeDark, int)
+                    } else {
+                        putPrefInt(PreferKey.editTheme, int)
+                    }
+                    callBack?.upTheme(int)
+                    isClick = false
+                }
+            }
+            switchSystemAuto.setOnCheckedChangeListener { _, isChecked ->
+                putPrefBoolean(PreferKey.editTemeAuto, isChecked)
+                editTemeAuto = isChecked
+                initData()
+            }
+        }
+    }
+
+    interface CallBack {
+        fun upTheme(index: Int)
+    }
+
+}

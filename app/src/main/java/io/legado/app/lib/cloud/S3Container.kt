@@ -1,1 +1,77 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZAoKaW1wb3J0IGphdmEudXRpbC5VVUlECgpkYXRhIGNsYXNzIFMzQ29udGFpbmVyKAogICAgdmFsIGlkOiBTdHJpbmcgPSBuZXdJZCgpLAogICAgdmFsIG5hbWU6IFN0cmluZyA9ICIiLAogICAgdmFsIGVuZHBvaW50OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBidWNrZXQ6IFN0cmluZyA9ICIiLAogICAgdmFsIHByZWZpeDogU3RyaW5nID0gImxlZ2FkbyIsCiAgICB2YWwgcmVnaW9uOiBTdHJpbmcgPSAidXMtZWFzdC0xIiwKICAgIHZhbCBwYXRoU3R5bGU6IEJvb2xlYW4/ID0gbnVsbCwKICAgIHZhbCBhY2Nlc3NLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIHNlY3JldEtleTogU3RyaW5nID0gIiIsCiAgICB2YWwgc2Vzc2lvblRva2VuOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBjYXBhY2l0eU1iOiBMb25nID0gMCwKICAgIHZhbCB1c2VkQnl0ZXM6IExvbmcgPSAwLAogICAgdmFsIGxhc3RSZWZyZXNoVGltZTogTG9uZyA9IDAsCiAgICB2YWwgaXNGdWxsOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgZW5hYmxlZDogQm9vbGVhbiA9IHRydWUKKSB7CgogICAgdmFsIGNhcGFjaXR5Qnl0ZXM6IExvbmcKICAgICAgICBnZXQoKSA9IGlmIChjYXBhY2l0eU1iIDw9IDApIExvbmcuTUFYX1ZBTFVFIGVsc2UgY2FwYWNpdHlNYiAqIDEwMjRMICogMTAyNEwKCiAgICB2YWwgaGFzQ2FwYWNpdHlMaW1pdDogQm9vbGVhbgogICAgICAgIGdldCgpID0gY2FwYWNpdHlNYiA+IDAKCiAgICBmdW4gbm9ybWFsaXplZCgpOiBTM0NvbnRhaW5lciB7CiAgICAgICAgdmFsIHBhcnNlZCA9IFMzQ29uZmlnLnBhcnNlQWRkcmVzcyhlbmRwb2ludCwgYnVja2V0LCByZWdpb24sIHBhdGhTdHlsZSkKICAgICAgICByZXR1cm4gY29weSgKICAgICAgICAgICAgaWQgPSBpZC5pZkJsYW5rIHsgbmV3SWQoKSB9LAogICAgICAgICAgICBlbmRwb2ludCA9IHBhcnNlZC5lbmRwb2ludCwKICAgICAgICAgICAgYnVja2V0ID0gcGFyc2VkLmJ1Y2tldCwKICAgICAgICAgICAgcmVnaW9uID0gcGFyc2VkLnJlZ2lvbiwKICAgICAgICAgICAgcGF0aFN0eWxlID0gcGFyc2VkLnBhdGhTdHlsZSwKICAgICAgICAgICAgcHJlZml4ID0gcHJlZml4LnRyaW0oKS50cmltKCcvJykuaWZCbGFuayB7ICJsZWdhZG8iIH0sCiAgICAgICAgICAgIGNhcGFjaXR5TWIgPSBjYXBhY2l0eU1iLmNvZXJjZUF0TGVhc3QoMCksCiAgICAgICAgICAgIHVzZWRCeXRlcyA9IHVzZWRCeXRlcy5jb2VyY2VBdExlYXN0KDApCiAgICAgICAgKQogICAgfQoKICAgIGZ1biB0b0NvbmZpZygpOiBTM0NvbmZpZyB7CiAgICAgICAgcmV0dXJuIFMzQ29uZmlnKAogICAgICAgICAgICBlbmRwb2ludCA9IGVuZHBvaW50LAogICAgICAgICAgICByZWdpb24gPSByZWdpb24sCiAgICAgICAgICAgIGJ1Y2tldCA9IGJ1Y2tldCwKICAgICAgICAgICAgcHJlZml4ID0gcHJlZml4LAogICAgICAgICAgICBhY2Nlc3NLZXkgPSBhY2Nlc3NLZXksCiAgICAgICAgICAgIHNlY3JldEtleSA9IHNlY3JldEtleSwKICAgICAgICAgICAgc2Vzc2lvblRva2VuID0gc2Vzc2lvblRva2VuLAogICAgICAgICAgICBwYXRoU3R5bGUgPSBwYXRoU3R5bGUKICAgICAgICApCiAgICB9CgogICAgZnVuIHJlcXVpcmVWYWxpZCgpIHsKICAgICAgICB0b0NvbmZpZygpLnJlcXVpcmVWYWxpZCgpCiAgICB9CgogICAgZnVuIGNhcGFjaXR5Qnl0ZXMoKTogTG9uZz8gPSBjYXBhY2l0eU1iLnRha2VJZiB7IGl0ID4gMCB9Py5sZXQgeyBpdCAqIDEwMjRMICogMTAyNEwgfQoKICAgIGZ1biBjYW5GaXQoZGVsdGFCeXRlczogTG9uZyk6IEJvb2xlYW4gewogICAgICAgIGlmICghaGFzQ2FwYWNpdHlMaW1pdCkgcmV0dXJuIHRydWUKICAgICAgICByZXR1cm4gdXNlZEJ5dGVzICsgZGVsdGFCeXRlcy5jb2VyY2VBdExlYXN0KDBMKSA8PSBjYXBhY2l0eUJ5dGVzCiAgICB9CgogICAgZnVuIGhhc0NhcGFjaXR5Rm9yKGJ5dGVzVG9BZGQ6IExvbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgY2FwYWNpdHkgPSBjYXBhY2l0eUJ5dGVzKCkgPzogcmV0dXJuIHRydWUKICAgICAgICByZXR1cm4gIWlzRnVsbCAmJiB1c2VkQnl0ZXMgKyBieXRlc1RvQWRkLmNvZXJjZUF0TGVhc3QoMEwpIDw9IGNhcGFjaXR5CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIExFR0FDWV9ERUZBVUxUX0lEID0gImRlZmF1bHQiCgogICAgICAgIGZ1biBuZXdJZCgpOiBTdHJpbmcgPSBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpCiAgICB9Cn0K
+package io.legado.app.lib.cloud
+
+import java.util.UUID
+
+data class S3Container(
+    val id: String = newId(),
+    val name: String = "",
+    val endpoint: String = "",
+    val bucket: String = "",
+    val prefix: String = "legado",
+    val region: String = "us-east-1",
+    val pathStyle: Boolean? = null,
+    val accessKey: String = "",
+    val secretKey: String = "",
+    val sessionToken: String? = null,
+    val capacityMb: Long = 0,
+    val usedBytes: Long = 0,
+    val lastRefreshTime: Long = 0,
+    val isFull: Boolean = false,
+    val enabled: Boolean = true
+) {
+
+    val capacityBytes: Long
+        get() = if (capacityMb <= 0) Long.MAX_VALUE else capacityMb * 1024L * 1024L
+
+    val hasCapacityLimit: Boolean
+        get() = capacityMb > 0
+
+    fun normalized(): S3Container {
+        val parsed = S3Config.parseAddress(endpoint, bucket, region, pathStyle)
+        return copy(
+            id = id.ifBlank { newId() },
+            endpoint = parsed.endpoint,
+            bucket = parsed.bucket,
+            region = parsed.region,
+            pathStyle = parsed.pathStyle,
+            prefix = prefix.trim().trim('/').ifBlank { "legado" },
+            capacityMb = capacityMb.coerceAtLeast(0),
+            usedBytes = usedBytes.coerceAtLeast(0)
+        )
+    }
+
+    fun toConfig(): S3Config {
+        return S3Config(
+            endpoint = endpoint,
+            region = region,
+            bucket = bucket,
+            prefix = prefix,
+            accessKey = accessKey,
+            secretKey = secretKey,
+            sessionToken = sessionToken,
+            pathStyle = pathStyle
+        )
+    }
+
+    fun requireValid() {
+        toConfig().requireValid()
+    }
+
+    fun capacityBytes(): Long? = capacityMb.takeIf { it > 0 }?.let { it * 1024L * 1024L }
+
+    fun canFit(deltaBytes: Long): Boolean {
+        if (!hasCapacityLimit) return true
+        return usedBytes + deltaBytes.coerceAtLeast(0L) <= capacityBytes
+    }
+
+    fun hasCapacityFor(bytesToAdd: Long): Boolean {
+        val capacity = capacityBytes() ?: return true
+        return !isFull && usedBytes + bytesToAdd.coerceAtLeast(0L) <= capacity
+    }
+
+    companion object {
+        const val LEGACY_DEFAULT_ID = "default"
+
+        fun newId(): String = UUID.randomUUID().toString()
+    }
+}

@@ -1,1 +1,112 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suc2VhcmNoQ29udGVudAoKaW1wb3J0IGFuZHJvaWQudGV4dC5TcGFubmVkCmltcG9ydCBhbmRyb2lkeC5jb3JlLnRleHQuSHRtbENvbXBhdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKCmRhdGEgY2xhc3MgU2VhcmNoUmVzdWx0KAogICAgdmFsIHJlc3VsdENvdW50OiBJbnQgPSAwLAogICAgdmFsIHJlc3VsdENvdW50V2l0aGluQ2hhcHRlcjogSW50ID0gMCwKICAgIHZhbCByZXN1bHRUZXh0OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjaGFwdGVyVGl0bGU6IFN0cmluZyA9ICIiLAogICAgdmFsIHF1ZXJ5OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBwYWdlU2l6ZTogSW50ID0gMCwKICAgIHZhbCBjaGFwdGVySW5kZXg6IEludCA9IDAsCiAgICB2YWwgcGFnZUluZGV4OiBJbnQgPSAwLAogICAgdmFsIHF1ZXJ5SW5kZXhJblJlc3VsdDogSW50ID0gMCwKICAgIHZhbCBxdWVyeUluZGV4SW5DaGFwdGVyOiBJbnQgPSAwLAogICAgdmFsIGlzUmVnZXg6IEJvb2xlYW4gPSBmYWxzZQopIHsKICAgIGZ1biBnZXRIdG1sQ29tcGF0KHRleHRDb2xvcjogU3RyaW5nLCBhY2NlbnRDb2xvcjogU3RyaW5nKTogU3Bhbm5lZCB7CiAgICAgICAgaWYgKHF1ZXJ5LmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICBpZiAoaXNSZWdleCkgeyAvLyDmraPliJnooajovr7lvI/pq5jkuq7lpITnkIYKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgdmFyIG1hdGNoID0gUmVnZXgocXVlcnkpLmZpbmQocmVzdWx0VGV4dCwgMjApCiAgICAgICAgICAgICAgICAgICAgaWYgKG1hdGNoID09IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgbWF0Y2ggPSBSZWdleChxdWVyeSkuZmluZChyZXN1bHRUZXh0KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAobWF0Y2ggIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgbWF0Y2hlZFRleHQgPSBtYXRjaC52YWx1ZQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgc3RhcnQgPSBtYXRjaC5yYW5nZS5maXJzdAogICAgICAgICAgICAgICAgICAgICAgICB2YWwgZW5kID0gbWF0Y2gucmFuZ2UubGFzdCArIDEKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGxlZnRTdHJpbmcgPSByZXN1bHRUZXh0LnRha2Uoc3RhcnQpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCByaWdodFN0cmluZyA9IHJlc3VsdFRleHQuc3Vic3RyaW5nKGVuZCkKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGh0bWwgPSBpZiAoQXBwQ29uZmlnLmlzRUlua01vZGUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIOWiqOawtOWxj+aooeW8j++8muS9v+eUqOS4i+WIkue6vwogICAgICAgICAgICAgICAgICAgICAgICAgICAgYnVpbGRTdHJpbmcgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZCgiPHU+JHtjaGFwdGVyVGl0bGV9PC91PiIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYXBwZW5kKCI8YnI+IikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhcHBlbmQobGVmdFN0cmluZykKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhcHBlbmQoIjx1PiR7bWF0Y2hlZFRleHR9PC91PiIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYXBwZW5kKHJpZ2h0U3RyaW5nKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8g5pmu6YCa5qih5byP77ya5L2/55So6aKc6ImyCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBidWlsZFN0cmluZyB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYXBwZW5kKGNoYXB0ZXJUaXRsZS5jb2xvclRleHRGb3JIdG1sKGFjY2VudENvbG9yKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhcHBlbmQoIjxicj4iKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZChsZWZ0U3RyaW5nLmNvbG9yVGV4dEZvckh0bWwodGV4dENvbG9yKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhcHBlbmQobWF0Y2hlZFRleHQuY29sb3JUZXh0Rm9ySHRtbChhY2NlbnRDb2xvcikpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYXBwZW5kKHJpZ2h0U3RyaW5nLmNvbG9yVGV4dEZvckh0bWwodGV4dENvbG9yKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gSHRtbENvbXBhdC5mcm9tSHRtbChodG1sLCBIdG1sQ29tcGF0LkZST01fSFRNTF9NT0RFX0xFR0FDWSkKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gZ2V0Tm9ybWFsSHRtbCh0ZXh0Q29sb3IpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGdldE5vcm1hbEh0bWwodGV4dENvbG9yKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgLy8g5pmu6YCa5pCc57Si6auY5LquCiAgICAgICAgICAgICAgICAvL+WcqDIw5Liq5a2X56ym5LmL5ZCO5p+l5om+77yM5Zug5Li65bGV56S65YaF5a655ZyoZ2V0UmVzdWx0QW5kUXVlcnlJbmRleOeahOaXtuWAmeW3puWPs+enu+WKqDIw5Liq5a2X56ymCiAgICAgICAgICAgICAgICB2YXIgcXVlcnlJbmRleEluU3Vycm91bmRpbmcgPSByZXN1bHRUZXh0LmluZGV4T2YocXVlcnksIDIwKQogICAgICAgICAgICAgICAgaWYgKHF1ZXJ5SW5kZXhJblN1cnJvdW5kaW5nIDwgMCkgewogICAgICAgICAgICAgICAgICAgIHF1ZXJ5SW5kZXhJblN1cnJvdW5kaW5nID0gcmVzdWx0VGV4dC5pbmRleE9mKHF1ZXJ5KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKHF1ZXJ5SW5kZXhJblN1cnJvdW5kaW5nID49IDApIHsKICAgICAgICAgICAgICAgICAgICB2YWwgbGVmdFN0cmluZyA9IHJlc3VsdFRleHQudGFrZShxdWVyeUluZGV4SW5TdXJyb3VuZGluZykKICAgICAgICAgICAgICAgICAgICB2YWwgcmlnaHRTdHJpbmcgPSByZXN1bHRUZXh0LnN1YnN0cmluZyhxdWVyeUluZGV4SW5TdXJyb3VuZGluZyArIHF1ZXJ5Lmxlbmd0aCkKICAgICAgICAgICAgICAgICAgICAvLyDmo4Dmn6XmmK/lkKbkuLrloqjmsLTlsY/mqKHlvI8KICAgICAgICAgICAgICAgICAgICB2YWwgaHRtbCA9IGlmIChBcHBDb25maWcuaXNFSW5rTW9kZSkgewogICAgICAgICAgICAgICAgICAgICAgICAvLyDloqjmsLTlsY/mqKHlvI/vvJrkvb/nlKjkuIvliJLnur8KICAgICAgICAgICAgICAgICAgICAgICAgYnVpbGRTdHJpbmcgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgYXBwZW5kKCI8dT4ke2NoYXB0ZXJUaXRsZX08L3U+IikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZCgiPGJyPiIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhcHBlbmQobGVmdFN0cmluZykKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZCgiPHU+JHtxdWVyeX08L3U+IikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZChyaWdodFN0cmluZykKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIC8vIOaZrumAmuaooeW8j++8muS9v+eUqOminOiJsgogICAgICAgICAgICAgICAgICAgICAgICBidWlsZFN0cmluZyB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhcHBlbmQoY2hhcHRlclRpdGxlLmNvbG9yVGV4dEZvckh0bWwoYWNjZW50Q29sb3IpKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYXBwZW5kKCI8YnI+IikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZChsZWZ0U3RyaW5nLmNvbG9yVGV4dEZvckh0bWwodGV4dENvbG9yKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZChxdWVyeS5jb2xvclRleHRGb3JIdG1sKGFjY2VudENvbG9yKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZChyaWdodFN0cmluZy5jb2xvclRleHRGb3JIdG1sKHRleHRDb2xvcikpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIEh0bWxDb21wYXQuZnJvbUh0bWwoaHRtbCwgSHRtbENvbXBhdC5GUk9NX0hUTUxfTU9ERV9MRUdBQ1kpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHJldHVybiBnZXROb3JtYWxIdG1sKHRleHRDb2xvcikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHJldHVybiBnZXROb3JtYWxIdG1sKHRleHRDb2xvcikKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0Tm9ybWFsSHRtbCh0ZXh0Q29sb3I6IFN0cmluZyk6IFNwYW5uZWQgewogICAgICAgIHZhbCBodG1sID0gaWYgKEFwcENvbmZpZy5pc0VJbmtNb2RlKSB7CiAgICAgICAgICAgIHJlc3VsdFRleHQKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZXN1bHRUZXh0LmNvbG9yVGV4dEZvckh0bWwodGV4dENvbG9yKQogICAgICAgIH0KICAgICAgICByZXR1cm4gSHRtbENvbXBhdC5mcm9tSHRtbChodG1sLCBIdG1sQ29tcGF0LkZST01fSFRNTF9NT0RFX0xFR0FDWSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBTdHJpbmcuY29sb3JUZXh0Rm9ySHRtbCh0ZXh0Q29sb3I6IFN0cmluZykgPQogICAgICAgICI8Zm9udCBjb2xvcj0jJHt0ZXh0Q29sb3J9PiR0aGlzPC9mb250PiIKCn0K
+package io.legado.app.ui.book.searchContent
+
+import android.text.Spanned
+import androidx.core.text.HtmlCompat
+import io.legado.app.help.config.AppConfig
+
+data class SearchResult(
+    val resultCount: Int = 0,
+    val resultCountWithinChapter: Int = 0,
+    val resultText: String = "",
+    val chapterTitle: String = "",
+    val query: String = "",
+    val pageSize: Int = 0,
+    val chapterIndex: Int = 0,
+    val pageIndex: Int = 0,
+    val queryIndexInResult: Int = 0,
+    val queryIndexInChapter: Int = 0,
+    val isRegex: Boolean = false
+) {
+    fun getHtmlCompat(textColor: String, accentColor: String): Spanned {
+        if (query.isNotBlank()) {
+            if (isRegex) { // 正则表达式高亮处理
+                try {
+                    var match = Regex(query).find(resultText, 20)
+                    if (match == null) {
+                        match = Regex(query).find(resultText)
+                    }
+                    if (match != null) {
+                        val matchedText = match.value
+                        val start = match.range.first
+                        val end = match.range.last + 1
+                        val leftString = resultText.take(start)
+                        val rightString = resultText.substring(end)
+                        val html = if (AppConfig.isEInkMode) {
+                            // 墨水屏模式：使用下划线
+                            buildString {
+                                append("<u>${chapterTitle}</u>")
+                                append("<br>")
+                                append(leftString)
+                                append("<u>${matchedText}</u>")
+                                append(rightString)
+                            }
+                        } else {
+                            // 普通模式：使用颜色
+                            buildString {
+                                append(chapterTitle.colorTextForHtml(accentColor))
+                                append("<br>")
+                                append(leftString.colorTextForHtml(textColor))
+                                append(matchedText.colorTextForHtml(accentColor))
+                                append(rightString.colorTextForHtml(textColor))
+                            }
+                        }
+                        return HtmlCompat.fromHtml(html, HtmlCompat.FROM_HTML_MODE_LEGACY)
+                    } else {
+                        return getNormalHtml(textColor)
+                    }
+                } catch (e: Exception) {
+                    return getNormalHtml(textColor)
+                }
+            } else {
+                // 普通搜索高亮
+                //在20个字符之后查找，因为展示内容在getResultAndQueryIndex的时候左右移动20个字符
+                var queryIndexInSurrounding = resultText.indexOf(query, 20)
+                if (queryIndexInSurrounding < 0) {
+                    queryIndexInSurrounding = resultText.indexOf(query)
+                }
+                if (queryIndexInSurrounding >= 0) {
+                    val leftString = resultText.take(queryIndexInSurrounding)
+                    val rightString = resultText.substring(queryIndexInSurrounding + query.length)
+                    // 检查是否为墨水屏模式
+                    val html = if (AppConfig.isEInkMode) {
+                        // 墨水屏模式：使用下划线
+                        buildString {
+                            append("<u>${chapterTitle}</u>")
+                            append("<br>")
+                            append(leftString)
+                            append("<u>${query}</u>")
+                            append(rightString)
+                        }
+                    } else {
+                        // 普通模式：使用颜色
+                        buildString {
+                            append(chapterTitle.colorTextForHtml(accentColor))
+                            append("<br>")
+                            append(leftString.colorTextForHtml(textColor))
+                            append(query.colorTextForHtml(accentColor))
+                            append(rightString.colorTextForHtml(textColor))
+                        }
+                    }
+                    return HtmlCompat.fromHtml(html, HtmlCompat.FROM_HTML_MODE_LEGACY)
+                } else {
+                    return getNormalHtml(textColor)
+                }
+            }
+        } else {
+            return getNormalHtml(textColor)
+        }
+    }
+
+    private fun getNormalHtml(textColor: String): Spanned {
+        val html = if (AppConfig.isEInkMode) {
+            resultText
+        } else {
+            resultText.colorTextForHtml(textColor)
+        }
+        return HtmlCompat.fromHtml(html, HtmlCompat.FROM_HTML_MODE_LEGACY)
+    }
+
+    private fun String.colorTextForHtml(textColor: String) =
+        "<font color=#${textColor}>$this</font>"
+
+}

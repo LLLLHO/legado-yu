@@ -1,1 +1,14 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIE5DWCgKICAgIHZhbCBpbmRleDogSW50LAogICAgdmFsIG9mZnNldDogSW50PywKICAgIHZhbCBzaXplOiBJbnQ/LAogICAgdmFsIGxhYmVsOiBTdHJpbmcsCiAgICB2YWwgaGVhZGluZ0xldmVsOiBJbnQ/LAogICAgdmFsIHBvczogTGlzdDxJbnQ+PywKICAgIHZhbCBwYXJlbnQ6IEludD8sCiAgICB2YWwgZmlyc3RDaGlsZDogSW50PywKICAgIHZhbCBsYXN0Q2hpbGQ6IEludD8sCiAgICB2YXIgY2hpbGRyZW46IExpc3Q8TkNYPj8gPSBudWxsCikK
+package io.legado.app.lib.mobi.entities
+
+data class NCX(
+    val index: Int,
+    val offset: Int?,
+    val size: Int?,
+    val label: String,
+    val headingLevel: Int?,
+    val pos: List<Int>?,
+    val parent: Int?,
+    val firstChild: Int?,
+    val lastChild: Int?,
+    var children: List<NCX>? = null
+)

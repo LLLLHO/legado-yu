@@ -1,1 +1,81 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgoKLyoqCiAqIOaOkuW6j+avlOi+gwogKi8Kb2JqZWN0IEFscGhhbnVtQ29tcGFyYXRvciA6IENvbXBhcmF0b3I8U3RyaW5nPiB7CgoKICAgIG92ZXJyaWRlIGZ1biBjb21wYXJlKHMxOiBTdHJpbmcsIHMyOiBTdHJpbmcpOiBJbnQgewogICAgICAgIHZhciB0aGlzTWFya2VyID0gMAogICAgICAgIHZhciB0aGF0TWFya2VyID0gMAogICAgICAgIHZhbCBzMUxlbmd0aCA9IHMxLmxlbmd0aAogICAgICAgIHZhbCBzMkxlbmd0aCA9IHMyLmxlbmd0aAoKICAgICAgICB3aGlsZSAodGhpc01hcmtlciA8IHMxTGVuZ3RoICYmIHRoYXRNYXJrZXIgPCBzMkxlbmd0aCkgewogICAgICAgICAgICB2YWwgdGhpc0NodW5rID0gZ2V0Q2h1bmsoczEsIHMxTGVuZ3RoLCB0aGlzTWFya2VyKQogICAgICAgICAgICB0aGlzTWFya2VyICs9IHRoaXNDaHVuay5sZW5ndGgKCiAgICAgICAgICAgIHZhbCB0aGF0Q2h1bmsgPSBnZXRDaHVuayhzMiwgczJMZW5ndGgsIHRoYXRNYXJrZXIpCiAgICAgICAgICAgIHRoYXRNYXJrZXIgKz0gdGhhdENodW5rLmxlbmd0aAoKICAgICAgICAgICAgLy8gSWYgYm90aCBjaHVua3MgY29udGFpbiBudW1lcmljIGNoYXJhY3RlcnMsIHNvcnQgdGhlbSBudW1lcmljYWxseS4KICAgICAgICAgICAgdmFyIHJlc3VsdDogSW50CiAgICAgICAgICAgIGlmIChpc0RpZ2l0KHRoaXNDaHVua1swXSkgJiYgaXNEaWdpdCh0aGF0Q2h1bmtbMF0pKSB7CiAgICAgICAgICAgICAgICAvLyBTaW1wbGUgY2h1bmsgY29tcGFyaXNvbiBieSBsZW5ndGguCiAgICAgICAgICAgICAgICB2YWwgdGhpc0NodW5rTGVuZ3RoID0gdGhpc0NodW5rLmxlbmd0aAogICAgICAgICAgICAgICAgcmVzdWx0ID0gdGhpc0NodW5rTGVuZ3RoIC0gdGhhdENodW5rLmxlbmd0aAogICAgICAgICAgICAgICAgLy8gSWYgZXF1YWwsIHRoZSBmaXJzdCBkaWZmZXJlbnQgbnVtYmVyIGNvdW50cy4KICAgICAgICAgICAgICAgIGlmIChyZXN1bHQgPT0gMCkgewogICAgICAgICAgICAgICAgICAgIGZvciAoaSBpbiAwIHVudGlsIHRoaXNDaHVua0xlbmd0aCkgewogICAgICAgICAgICAgICAgICAgICAgICByZXN1bHQgPSB0aGlzQ2h1bmtbaV0gLSB0aGF0Q2h1bmtbaV0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHJlc3VsdCAhPSAwKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gcmVzdWx0CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICByZXN1bHQgPSB0aGlzQ2h1bmsuY29tcGFyZVRvKHRoYXRDaHVuaykKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKHJlc3VsdCAhPSAwKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gcmVzdWx0CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHJldHVybiBzMUxlbmd0aCAtIHMyTGVuZ3RoCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0Q2h1bmsoc3RyaW5nOiBTdHJpbmcsIGxlbmd0aDogSW50LCBtYXJrZXI6IEludCk6IFN0cmluZyB7CiAgICAgICAgdmFyIGN1cnJlbnQgPSBtYXJrZXIKICAgICAgICB2YWwgY2h1bmsgPSBTdHJpbmdCdWlsZGVyKCkKICAgICAgICB2YXIgYyA9IHN0cmluZ1tjdXJyZW50XQogICAgICAgIGNodW5rLmFwcGVuZChjKQogICAgICAgIGN1cnJlbnQrKwogICAgICAgIGlmIChpc0RpZ2l0KGMpKSB7CiAgICAgICAgICAgIHdoaWxlIChjdXJyZW50IDwgbGVuZ3RoKSB7CiAgICAgICAgICAgICAgICBjID0gc3RyaW5nW2N1cnJlbnRdCiAgICAgICAgICAgICAgICBpZiAoIWlzRGlnaXQoYykpIHsKICAgICAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgY2h1bmsuYXBwZW5kKGMpCiAgICAgICAgICAgICAgICBjdXJyZW50KysKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHdoaWxlIChjdXJyZW50IDwgbGVuZ3RoKSB7CiAgICAgICAgICAgICAgICBjID0gc3RyaW5nW2N1cnJlbnRdCiAgICAgICAgICAgICAgICBpZiAoaXNEaWdpdChjKSkgewogICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBjaHVuay5hcHBlbmQoYykKICAgICAgICAgICAgICAgIGN1cnJlbnQrKwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBjaHVuay50b1N0cmluZygpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNEaWdpdChjaDogQ2hhcik6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBjaCBpbiAnMCcuLic5JwogICAgfQp9Cg==
+package io.legado.app.utils
+
+
+/**
+ * 排序比较
+ */
+object AlphanumComparator : Comparator<String> {
+
+
+    override fun compare(s1: String, s2: String): Int {
+        var thisMarker = 0
+        var thatMarker = 0
+        val s1Length = s1.length
+        val s2Length = s2.length
+
+        while (thisMarker < s1Length && thatMarker < s2Length) {
+            val thisChunk = getChunk(s1, s1Length, thisMarker)
+            thisMarker += thisChunk.length
+
+            val thatChunk = getChunk(s2, s2Length, thatMarker)
+            thatMarker += thatChunk.length
+
+            // If both chunks contain numeric characters, sort them numerically.
+            var result: Int
+            if (isDigit(thisChunk[0]) && isDigit(thatChunk[0])) {
+                // Simple chunk comparison by length.
+                val thisChunkLength = thisChunk.length
+                result = thisChunkLength - thatChunk.length
+                // If equal, the first different number counts.
+                if (result == 0) {
+                    for (i in 0 until thisChunkLength) {
+                        result = thisChunk[i] - thatChunk[i]
+                        if (result != 0) {
+                            return result
+                        }
+                    }
+                }
+            } else {
+                result = thisChunk.compareTo(thatChunk)
+            }
+
+            if (result != 0) {
+                return result
+            }
+        }
+
+        return s1Length - s2Length
+    }
+
+    private fun getChunk(string: String, length: Int, marker: Int): String {
+        var current = marker
+        val chunk = StringBuilder()
+        var c = string[current]
+        chunk.append(c)
+        current++
+        if (isDigit(c)) {
+            while (current < length) {
+                c = string[current]
+                if (!isDigit(c)) {
+                    break
+                }
+                chunk.append(c)
+                current++
+            }
+        } else {
+            while (current < length) {
+                c = string[current]
+                if (isDigit(c)) {
+                    break
+                }
+                chunk.append(c)
+                current++
+            }
+        }
+        return chunk.toString()
+    }
+
+    private fun isDigit(ch: Char): Boolean {
+        return ch in '0'..'9'
+    }
+}

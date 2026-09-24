@@ -1,1 +1,103 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIudXRpbC56aXA7CgoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEudXRpbC5FbnVtZXJhdGlvbjsKaW1wb3J0IGphdmEudXRpbC56aXAuWmlwRmlsZTsKCi8qKgogKiDlr7laaXBGaWxl55qE5YyF6KOFCiAqLwoKcHVibGljIGNsYXNzIFppcEZpbGVXcmFwcGVyIHsKICAgIEBOb25OdWxsCiAgICBwcml2YXRlIGZpbmFsIE9iamVjdCB6aXBGaWxlOwoKCiAgICBwdWJsaWMgdm9pZCBjaGVja1R5cGUoKSB7CiAgICAgICAgaWYgKHppcEZpbGUgaW5zdGFuY2VvZiBqYXZhLnV0aWwuemlwLlppcEZpbGUgfHwgemlwRmlsZSBpbnN0YW5jZW9mIEFuZHJvaWRaaXBGaWxlKSB7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdGhyb3cgbmV3IFJ1bnRpbWVFeGNlcHRpb24oIuS9v+eUqOS6huS4jeaUr+aMgeeahOexuyIpOwogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgWmlwRmlsZVdyYXBwZXIoQE5vbk51bGwgWmlwRmlsZSB6aXBGaWxlKSB7CiAgICAgICAgdGhpcy56aXBGaWxlID0gemlwRmlsZTsKICAgICAgICBjaGVja1R5cGUoKTsKICAgIH0KCiAgICBwdWJsaWMgWmlwRmlsZVdyYXBwZXIoQE5vbk51bGwgQW5kcm9pZFppcEZpbGUgemlwRmlsZSkgewogICAgICAgIHRoaXMuemlwRmlsZSA9IHppcEZpbGU7CiAgICAgICAgY2hlY2tUeXBlKCk7CiAgICB9CgogICAgcHVibGljIFN0cmluZyBnZXROYW1lKCkgewogICAgICAgIGNoZWNrVHlwZSgpOwogICAgICAgIGlmICh6aXBGaWxlIGluc3RhbmNlb2YgamF2YS51dGlsLnppcC5aaXBGaWxlKSB7CiAgICAgICAgICAgIHJldHVybiAoKFppcEZpbGUpIHppcEZpbGUpLmdldE5hbWUoKTsKICAgICAgICB9IGVsc2UgaWYgKHppcEZpbGUgaW5zdGFuY2VvZiBBbmRyb2lkWmlwRmlsZSkgewogICAgICAgICAgICByZXR1cm4gKChBbmRyb2lkWmlwRmlsZSkgemlwRmlsZSkuZ2V0TmFtZSgpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldENvbW1lbnQoKSB7CiAgICAgICAgY2hlY2tUeXBlKCk7CiAgICAgICAgaWYgKHppcEZpbGUgaW5zdGFuY2VvZiBqYXZhLnV0aWwuemlwLlppcEZpbGUpIHsKICAgICAgICAgICAgcmV0dXJuICgoWmlwRmlsZSkgemlwRmlsZSkuZ2V0Q29tbWVudCgpOwogICAgICAgIH0gZWxzZSBpZiAoemlwRmlsZSBpbnN0YW5jZW9mIEFuZHJvaWRaaXBGaWxlKSB7CiAgICAgICAgICAgIHJldHVybiAoKEFuZHJvaWRaaXBGaWxlKSB6aXBGaWxlKS5nZXROYW1lKCk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyBaaXBFbnRyeVdyYXBwZXIgZ2V0RW50cnkoU3RyaW5nIG5hbWUpIHsKICAgICAgICBjaGVja1R5cGUoKTsKICAgICAgICBpZiAoemlwRmlsZSBpbnN0YW5jZW9mIGphdmEudXRpbC56aXAuWmlwRmlsZSkgewogICAgICAgICAgICByZXR1cm4gbmV3IFppcEVudHJ5V3JhcHBlcigoKFppcEZpbGUpIHppcEZpbGUpLmdldEVudHJ5KG5hbWUpKTsKICAgICAgICB9IGVsc2UgaWYgKHppcEZpbGUgaW5zdGFuY2VvZiBBbmRyb2lkWmlwRmlsZSkgewogICAgICAgICAgICByZXR1cm4gbmV3IFppcEVudHJ5V3JhcHBlcigoKEFuZHJvaWRaaXBGaWxlKSB6aXBGaWxlKS5nZXRFbnRyeShuYW1lKSk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyBFbnVtZXJhdGlvbiBlbnRyaWVzKCkgewogICAgICAgIGNoZWNrVHlwZSgpOwogICAgICAgIGlmICh6aXBGaWxlIGluc3RhbmNlb2YgamF2YS51dGlsLnppcC5aaXBGaWxlKSB7CiAgICAgICAgICAgIHJldHVybiAoKFppcEZpbGUpIHppcEZpbGUpLmVudHJpZXMoKTsKCiAgICAgICAgfSBlbHNlIGlmICh6aXBGaWxlIGluc3RhbmNlb2YgQW5kcm9pZFppcEZpbGUpIHsKICAgICAgICAgICAgcmV0dXJuICgoQW5kcm9pZFppcEZpbGUpIHppcEZpbGUpLmVudHJpZXMoKTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICB9CiAgICB9CgogICAgcHVibGljIElucHV0U3RyZWFtIGdldElucHV0U3RyZWFtKFppcEVudHJ5V3JhcHBlciBlbnRyeSkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBjaGVja1R5cGUoKTsKICAgICAgICBpZiAoemlwRmlsZSBpbnN0YW5jZW9mIGphdmEudXRpbC56aXAuWmlwRmlsZSkgewogICAgICAgICAgICByZXR1cm4gKChaaXBGaWxlKSB6aXBGaWxlKS5nZXRJbnB1dFN0cmVhbShlbnRyeS5nZXRaaXBFbnRyeSgpKTsKICAgICAgICB9IGVsc2UgaWYgKHppcEZpbGUgaW5zdGFuY2VvZiBBbmRyb2lkWmlwRmlsZSkgewogICAgICAgICAgICByZXR1cm4gKChBbmRyb2lkWmlwRmlsZSkgemlwRmlsZSkuZ2V0SW5wdXRTdHJlYW0oZW50cnkuZ2V0QW5kcm9pZFppcEVudHJ5KCkpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KCiAgICBwdWJsaWMgdm9pZCBjbG9zZSgpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgY2hlY2tUeXBlKCk7CiAgICAgICAgaWYgKHppcEZpbGUgaW5zdGFuY2VvZiBqYXZhLnV0aWwuemlwLlppcEZpbGUpIHsKICAgICAgICAgICAgKChaaXBGaWxlKSB6aXBGaWxlKS5jbG9zZSgpOwogICAgICAgIH0gZWxzZSBpZiAoemlwRmlsZSBpbnN0YW5jZW9mIEFuZHJvaWRaaXBGaWxlKSB7CiAgICAgICAgICAgICgoQW5kcm9pZFppcEZpbGUpIHppcEZpbGUpLmNsb3NlKCk7CiAgICAgICAgfQogICAgfQoKCn0K
+package me.ag2s.epublib.util.zip;
+
+
+import androidx.annotation.NonNull;
+
+import java.io.IOException;
+import java.io.InputStream;
+import java.util.Enumeration;
+import java.util.zip.ZipFile;
+
+/**
+ * 对ZipFile的包装
+ */
+
+public class ZipFileWrapper {
+    @NonNull
+    private final Object zipFile;
+
+
+    public void checkType() {
+        if (zipFile instanceof java.util.zip.ZipFile || zipFile instanceof AndroidZipFile) {
+        } else {
+            throw new RuntimeException("使用了不支持的类");
+        }
+    }
+
+    public ZipFileWrapper(@NonNull ZipFile zipFile) {
+        this.zipFile = zipFile;
+        checkType();
+    }
+
+    public ZipFileWrapper(@NonNull AndroidZipFile zipFile) {
+        this.zipFile = zipFile;
+        checkType();
+    }
+
+    public String getName() {
+        checkType();
+        if (zipFile instanceof java.util.zip.ZipFile) {
+            return ((ZipFile) zipFile).getName();
+        } else if (zipFile instanceof AndroidZipFile) {
+            return ((AndroidZipFile) zipFile).getName();
+        } else {
+            return null;
+        }
+    }
+
+    public String getComment() {
+        checkType();
+        if (zipFile instanceof java.util.zip.ZipFile) {
+            return ((ZipFile) zipFile).getComment();
+        } else if (zipFile instanceof AndroidZipFile) {
+            return ((AndroidZipFile) zipFile).getName();
+        } else {
+            return null;
+        }
+    }
+
+    public ZipEntryWrapper getEntry(String name) {
+        checkType();
+        if (zipFile instanceof java.util.zip.ZipFile) {
+            return new ZipEntryWrapper(((ZipFile) zipFile).getEntry(name));
+        } else if (zipFile instanceof AndroidZipFile) {
+            return new ZipEntryWrapper(((AndroidZipFile) zipFile).getEntry(name));
+        } else {
+            return null;
+        }
+    }
+
+    public Enumeration entries() {
+        checkType();
+        if (zipFile instanceof java.util.zip.ZipFile) {
+            return ((ZipFile) zipFile).entries();
+
+        } else if (zipFile instanceof AndroidZipFile) {
+            return ((AndroidZipFile) zipFile).entries();
+        } else {
+            return null;
+        }
+    }
+
+    public InputStream getInputStream(ZipEntryWrapper entry) throws IOException {
+        checkType();
+        if (zipFile instanceof java.util.zip.ZipFile) {
+            return ((ZipFile) zipFile).getInputStream(entry.getZipEntry());
+        } else if (zipFile instanceof AndroidZipFile) {
+            return ((AndroidZipFile) zipFile).getInputStream(entry.getAndroidZipEntry());
+        } else {
+            return null;
+        }
+    }
+
+    public void close() throws IOException {
+        checkType();
+        if (zipFile instanceof java.util.zip.ZipFile) {
+            ((ZipFile) zipFile).close();
+        } else if (zipFile instanceof AndroidZipFile) {
+            ((AndroidZipFile) zipFile).close();
+        }
+    }
+
+
+}

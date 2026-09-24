@@ -1,1 +1,8 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFwdGVyCgpmdW4gQm9va0NoYXB0ZXIuaW50ZXJuU3RyaW5nKCkgewogICAgdGl0bGUgPSB0aXRsZS5pbnRlcm4oKQogICAgYm9va1VybCA9IGJvb2tVcmwuaW50ZXJuKCkKfQo=
+package io.legado.app.utils
+
+import io.legado.app.data.entities.BookChapter
+
+fun BookChapter.internString() {
+    title = title.intern()
+    bookUrl = bookUrl.intern()
+}

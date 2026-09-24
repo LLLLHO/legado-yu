@@ -1,1 +1,487 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZQoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucmVzLkNvbG9yU3RhdGVMaXN0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBvcnRlckR1ZmYKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuUmlwcGxlRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5CdXR0b24KaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkNoZWNrQm94CmltcG9ydCBhbmRyb2lkLndpZGdldC5DaGVja2VkVGV4dFZpZXcKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkVkaXRUZXh0CmltcG9ydCBhbmRyb2lkLndpZGdldC5JbWFnZVZpZXcKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlByb2dyZXNzQmFyCmltcG9ydCBhbmRyb2lkLndpZGdldC5SYWRpb0J1dHRvbgppbXBvcnQgYW5kcm9pZC53aWRnZXQuU2Vla0JhcgppbXBvcnQgYW5kcm9pZC53aWRnZXQuU3dpdGNoCmltcG9ydCBhbmRyb2lkLndpZGdldC5UZXh0VmlldwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5DaGVja1Jlc3VsdAppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Db2xvckludAppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LndpZGdldC5BcHBDb21wYXRFZGl0VGV4dAppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LndpZGdldC5TZWFyY2hWaWV3CmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQud2lkZ2V0LlN3aXRjaENvbXBhdAppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LkNvbnRleHRDb21wYXQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGVDb21wYXQKaW1wb3J0IGFuZHJvaWR4LmNvcmUud2lkZ2V0LlRleHRWaWV3Q29tcGF0CmltcG9ydCBjb20uZ29vZ2xlLmFuZHJvaWQubWF0ZXJpYWwuZmxvYXRpbmdhY3Rpb25idXR0b24uRmxvYXRpbmdBY3Rpb25CdXR0b24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5Db2xvclV0aWxzCgovKioKICogQGF1dGhvciBhZm9sbGVzdGFkLCBwbHVzQ3ViZWQKICovCkBTdXBwcmVzcygiTWVtYmVyVmlzaWJpbGl0eUNhbkJlUHJpdmF0ZSIpCm9iamVjdCBUaW50SGVscGVyIHsKCiAgICBAU3VwcHJlc3NMaW50KCJQcml2YXRlUmVzb3VyY2UiKQogICAgQENvbG9ySW50CiAgICBwcml2YXRlIGZ1biBnZXREZWZhdWx0UmlwcGxlQ29sb3IoY29udGV4dDogQ29udGV4dCwgdXNlRGFya1JpcHBsZTogQm9vbGVhbik6IEludCB7CiAgICAgICAgLy8gTGlnaHQgcmlwcGxlIGlzIGFjdHVhbGx5IHRyYW5zbHVjZW50IGJsYWNrLCBhbmQgdmljZSB2ZXJzYQogICAgICAgIHJldHVybiBDb250ZXh0Q29tcGF0LmdldENvbG9yKAogICAgICAgICAgICBjb250ZXh0LCBpZiAodXNlRGFya1JpcHBsZSkKICAgICAgICAgICAgICAgIGFuZHJvaWR4LmFwcGNvbXBhdC5SLmNvbG9yLnJpcHBsZV9tYXRlcmlhbF9saWdodAogICAgICAgICAgICBlbHNlCiAgICAgICAgICAgICAgICBhbmRyb2lkeC5hcHBjb21wYXQuUi5jb2xvci5yaXBwbGVfbWF0ZXJpYWxfZGFyawogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXREaXNhYmxlZENvbG9yU3RhdGVMaXN0KAogICAgICAgIEBDb2xvckludCBub3JtYWw6IEludCwKICAgICAgICBAQ29sb3JJbnQgZGlzYWJsZWQ6IEludAogICAgKTogQ29sb3JTdGF0ZUxpc3QgewogICAgICAgIHJldHVybiBDb2xvclN0YXRlTGlzdCgKICAgICAgICAgICAgYXJyYXlPZigKICAgICAgICAgICAgICAgIGludEFycmF5T2YoLWFuZHJvaWQuUi5hdHRyLnN0YXRlX2VuYWJsZWQpLAogICAgICAgICAgICAgICAgaW50QXJyYXlPZihhbmRyb2lkLlIuYXR0ci5zdGF0ZV9lbmFibGVkKQogICAgICAgICAgICApLCBpbnRBcnJheU9mKGRpc2FibGVkLCBub3JtYWwpCiAgICAgICAgKQogICAgfQoKICAgIGZ1biBzZXRUaW50U2VsZWN0b3IodmlldzogVmlldywgQENvbG9ySW50IGNvbG9yOiBJbnQsIGRhcmtlcjogQm9vbGVhbiwgdXNlRGFya1RoZW1lOiBCb29sZWFuKSB7CiAgICAgICAgdmFsIGlzQ29sb3JMaWdodCA9IENvbG9yVXRpbHMuaXNDb2xvckxpZ2h0KGNvbG9yKQogICAgICAgIHZhbCBkaXNhYmxlZCA9IENvbnRleHRDb21wYXQuZ2V0Q29sb3IoCiAgICAgICAgICAgIHZpZXcuY29udGV4dCwKICAgICAgICAgICAgaWYgKHVzZURhcmtUaGVtZSkgUi5jb2xvci5hdGVfYnV0dG9uX2Rpc2FibGVkX2RhcmsgZWxzZSBSLmNvbG9yLmF0ZV9idXR0b25fZGlzYWJsZWRfbGlnaHQKICAgICAgICApCiAgICAgICAgdmFsIHByZXNzZWQgPSBDb2xvclV0aWxzLnNoaWZ0Q29sb3IoY29sb3IsIGlmIChkYXJrZXIpIDAuOWYgZWxzZSAxLjFmKQogICAgICAgIHZhbCBhY3RpdmF0ZWQgPSBDb2xvclV0aWxzLnNoaWZ0Q29sb3IoY29sb3IsIGlmIChkYXJrZXIpIDEuMWYgZWxzZSAwLjlmKQogICAgICAgIHZhbCByaXBwbGVDb2xvciA9IGdldERlZmF1bHRSaXBwbGVDb2xvcih2aWV3LmNvbnRleHQsIGlzQ29sb3JMaWdodCkKICAgICAgICB2YWwgdGV4dENvbG9yID0gQ29udGV4dENvbXBhdC5nZXRDb2xvcigKICAgICAgICAgICAgdmlldy5jb250ZXh0LAogICAgICAgICAgICBpZiAoaXNDb2xvckxpZ2h0KSBSLmNvbG9yLmF0ZV9wcmltYXJ5X3RleHRfbGlnaHQgZWxzZSBSLmNvbG9yLmF0ZV9wcmltYXJ5X3RleHRfZGFyawogICAgICAgICkKCiAgICAgICAgdmFsIHNsOiBDb2xvclN0YXRlTGlzdAogICAgICAgIHdoZW4gKHZpZXcpIHsKICAgICAgICAgICAgaXMgQnV0dG9uIC0+IHsKICAgICAgICAgICAgICAgIHNsID0gZ2V0RGlzYWJsZWRDb2xvclN0YXRlTGlzdChjb2xvciwgZGlzYWJsZWQpCiAgICAgICAgICAgICAgICBpZiAodmlldy5nZXRCYWNrZ3JvdW5kKCkgaXMgUmlwcGxlRHJhd2FibGUpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgcmQgPSB2aWV3LmdldEJhY2tncm91bmQoKSBhcyBSaXBwbGVEcmF3YWJsZQogICAgICAgICAgICAgICAgICAgIHJkLnNldENvbG9yKENvbG9yU3RhdGVMaXN0LnZhbHVlT2YocmlwcGxlQ29sb3IpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLy8gRGlzYWJsZWQgdGV4dCBjb2xvciBzdGF0ZSBmb3IgYnV0dG9ucywgbWF5IGdldCBvdmVycmlkZGVuIGxhdGVyIGJ5IEFURSB0YWdzCiAgICAgICAgICAgICAgICB2aWV3LnNldFRleHRDb2xvcigKICAgICAgICAgICAgICAgICAgICBnZXREaXNhYmxlZENvbG9yU3RhdGVMaXN0KAogICAgICAgICAgICAgICAgICAgICAgICB0ZXh0Q29sb3IsCiAgICAgICAgICAgICAgICAgICAgICAgIENvbnRleHRDb21wYXQuZ2V0Q29sb3IoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2aWV3LmdldENvbnRleHQoKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmICh1c2VEYXJrVGhlbWUpIFIuY29sb3IuYXRlX2J1dHRvbl90ZXh0X2Rpc2FibGVkX2RhcmsgZWxzZSBSLmNvbG9yLmF0ZV9idXR0b25fdGV4dF9kaXNhYmxlZF9saWdodAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlzIEZsb2F0aW5nQWN0aW9uQnV0dG9uIC0+IHsKICAgICAgICAgICAgICAgIC8vIEZsb2F0aW5nQWN0aW9uQnV0dG9uIGRvZXNuJ3Qgc3VwcG9ydCBkaXNhYmxlZCBzdGF0ZT8KICAgICAgICAgICAgICAgIHNsID0gQ29sb3JTdGF0ZUxpc3QoCiAgICAgICAgICAgICAgICAgICAgYXJyYXlPZigKICAgICAgICAgICAgICAgICAgICAgICAgaW50QXJyYXlPZigtYW5kcm9pZC5SLmF0dHIuc3RhdGVfcHJlc3NlZCksCiAgICAgICAgICAgICAgICAgICAgICAgIGludEFycmF5T2YoYW5kcm9pZC5SLmF0dHIuc3RhdGVfcHJlc3NlZCkKICAgICAgICAgICAgICAgICAgICApLCBpbnRBcnJheU9mKGNvbG9yLCBwcmVzc2VkKQogICAgICAgICAgICAgICAgKQoKICAgICAgICAgICAgICAgIHZpZXcucmlwcGxlQ29sb3IgPSByaXBwbGVDb2xvcgogICAgICAgICAgICAgICAgdmlldy5iYWNrZ3JvdW5kVGludExpc3QgPSBzbAogICAgICAgICAgICAgICAgaWYgKHZpZXcuZHJhd2FibGUgIT0gbnVsbCkKICAgICAgICAgICAgICAgICAgICB2aWV3LnNldEltYWdlRHJhd2FibGUoY3JlYXRlVGludGVkRHJhd2FibGUodmlldy5kcmF3YWJsZSwgdGV4dENvbG9yKSkKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgc2wgPSBDb2xvclN0YXRlTGlzdCgKICAgICAgICAgICAgICAgICAgICBhcnJheU9mKAogICAgICAgICAgICAgICAgICAgICAgICBpbnRBcnJheU9mKC1hbmRyb2lkLlIuYXR0ci5zdGF0ZV9lbmFibGVkKSwKICAgICAgICAgICAgICAgICAgICAgICAgaW50QXJyYXlPZihhbmRyb2lkLlIuYXR0ci5zdGF0ZV9lbmFibGVkKSwKICAgICAgICAgICAgICAgICAgICAgICAgaW50QXJyYXlPZihhbmRyb2lkLlIuYXR0ci5zdGF0ZV9lbmFibGVkLCBhbmRyb2lkLlIuYXR0ci5zdGF0ZV9wcmVzc2VkKSwKICAgICAgICAgICAgICAgICAgICAgICAgaW50QXJyYXlPZihhbmRyb2lkLlIuYXR0ci5zdGF0ZV9lbmFibGVkLCBhbmRyb2lkLlIuYXR0ci5zdGF0ZV9hY3RpdmF0ZWQpLAogICAgICAgICAgICAgICAgICAgICAgICBpbnRBcnJheU9mKGFuZHJvaWQuUi5hdHRyLnN0YXRlX2VuYWJsZWQsIGFuZHJvaWQuUi5hdHRyLnN0YXRlX2NoZWNrZWQpCiAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICBpbnRBcnJheU9mKGRpc2FibGVkLCBjb2xvciwgcHJlc3NlZCwgYWN0aXZhdGVkLCBhY3RpdmF0ZWQpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHZhciBkcmF3YWJsZTogRHJhd2FibGU/ID0gdmlldy5iYWNrZ3JvdW5kCiAgICAgICAgaWYgKGRyYXdhYmxlICE9IG51bGwpIHsKICAgICAgICAgICAgZHJhd2FibGUgPSBjcmVhdGVUaW50ZWREcmF3YWJsZShkcmF3YWJsZSwgc2wpCiAgICAgICAgICAgIFZpZXdVdGlscy5zZXRCYWNrZ3JvdW5kQ29tcGF0KHZpZXcsIGRyYXdhYmxlKQogICAgICAgIH0KCiAgICAgICAgaWYgKHZpZXcgaXMgVGV4dFZpZXcgJiYgdmlldyAhaXMgQnV0dG9uKSB7CiAgICAgICAgICAgIHZpZXcuc2V0VGV4dENvbG9yKAogICAgICAgICAgICAgICAgZ2V0RGlzYWJsZWRDb2xvclN0YXRlTGlzdCgKICAgICAgICAgICAgICAgICAgICB0ZXh0Q29sb3IsCiAgICAgICAgICAgICAgICAgICAgQ29udGV4dENvbXBhdC5nZXRDb2xvcigKICAgICAgICAgICAgICAgICAgICAgICAgdmlldy5nZXRDb250ZXh0KCksCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpc0NvbG9yTGlnaHQpIFIuY29sb3IuYXRlX3RleHRfZGlzYWJsZWRfbGlnaHQgZWxzZSBSLmNvbG9yLmF0ZV90ZXh0X2Rpc2FibGVkX2RhcmsKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNldFRpbnRBdXRvKAogICAgICAgIHZpZXc6IFZpZXcsCiAgICAgICAgQENvbG9ySW50IGNvbG9yOiBJbnQsCiAgICAgICAgaXNCYWNrZ3JvdW5kOiBCb29sZWFuLAogICAgICAgIGlzRGFyazogQm9vbGVhbgogICAgKSB7CiAgICAgICAgdmFyIGlzQmcgPSBpc0JhY2tncm91bmQKICAgICAgICBpZiAoIWlzQmcpIHsKICAgICAgICAgICAgd2hlbiAodmlldykgewogICAgICAgICAgICAgICAgaXMgUmFkaW9CdXR0b24gLT4gc2V0VGludCh2aWV3LCBjb2xvciwgaXNEYXJrKQogICAgICAgICAgICAgICAgaXMgU2Vla0JhciAtPiBzZXRUaW50KHZpZXcsIGNvbG9yLCBpc0RhcmspCiAgICAgICAgICAgICAgICBpcyBQcm9ncmVzc0JhciAtPiBzZXRUaW50KHZpZXcsIGNvbG9yKQogICAgICAgICAgICAgICAgaXMgQXBwQ29tcGF0RWRpdFRleHQgLT4gc2V0VGludCh2aWV3LCBjb2xvciwgaXNEYXJrKQogICAgICAgICAgICAgICAgaXMgQ2hlY2tCb3ggLT4gc2V0VGludCh2aWV3LCBjb2xvciwgaXNEYXJrKQogICAgICAgICAgICAgICAgaXMgQ2hlY2tlZFRleHRWaWV3IC0+IHNldFRpbnQodmlldywgY29sb3IsIGlzRGFyaykKICAgICAgICAgICAgICAgIGlzIEltYWdlVmlldyAtPiBzZXRUaW50KHZpZXcsIGNvbG9yKQogICAgICAgICAgICAgICAgaXMgU3dpdGNoIC0+IHNldFRpbnQodmlldywgY29sb3IsIGlzRGFyaykKICAgICAgICAgICAgICAgIGlzIFN3aXRjaENvbXBhdCAtPiBzZXRUaW50KHZpZXcsIGNvbG9yLCBpc0RhcmspCiAgICAgICAgICAgICAgICBpcyBTZWFyY2hWaWV3IC0+IHsKICAgICAgICAgICAgICAgICAgICB2YWwgaWNvbklkUyA9CiAgICAgICAgICAgICAgICAgICAgICAgIGludEFycmF5T2YoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkeC5hcHBjb21wYXQuUi5pZC5zZWFyY2hfYnV0dG9uLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZHguYXBwY29tcGF0LlIuaWQuc2VhcmNoX2Nsb3NlX2J0biwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWR4LmFwcGNvbXBhdC5SLmlkLnNlYXJjaF9nb19idG4sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkeC5hcHBjb21wYXQuUi5pZC5zZWFyY2hfdm9pY2VfYnRuLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZHguYXBwY29tcGF0LlIuaWQuc2VhcmNoX21hZ19pY29uCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICBmb3IgKGljb25JZCBpbiBpY29uSWRTKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBpY29uID0gdmlldy5maW5kVmlld0J5SWQ8SW1hZ2VWaWV3PihpY29uSWQpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpY29uICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNldFRpbnQoaWNvbiwgY29sb3IpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBlbHNlIC0+IGlzQmcgPSB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKCFpc0JnICYmIHZpZXcuYmFja2dyb3VuZCBpcyBSaXBwbGVEcmF3YWJsZSkgewogICAgICAgICAgICAgICAgLy8gUmlwcGxlcyBmb3IgdGhlIGFib3ZlIHZpZXdzIChlLmcuIHdoZW4geW91IHRhcCBhbmQgaG9sZCBhIHN3aXRjaCBvciBjaGVja2JveCkKICAgICAgICAgICAgICAgIHZhbCByZCA9IHZpZXcuYmFja2dyb3VuZCBhcyBSaXBwbGVEcmF3YWJsZQogICAgICAgICAgICAgICAgQFN1cHByZXNzTGludCgiUHJpdmF0ZVJlc291cmNlIikgdmFsIHVuY2hlY2tlZCA9IENvbnRleHRDb21wYXQuZ2V0Q29sb3IoCiAgICAgICAgICAgICAgICAgICAgdmlldy5jb250ZXh0LAogICAgICAgICAgICAgICAgICAgIGlmIChpc0RhcmspIGFuZHJvaWR4LmFwcGNvbXBhdC5SLmNvbG9yLnJpcHBsZV9tYXRlcmlhbF9kYXJrIGVsc2UgYW5kcm9pZHguYXBwY29tcGF0LlIuY29sb3IucmlwcGxlX21hdGVyaWFsX2xpZ2h0CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB2YWwgY2hlY2tlZCA9IENvbG9yVXRpbHMuYWRqdXN0QWxwaGEoY29sb3IsIDAuNGYpCiAgICAgICAgICAgICAgICB2YWwgc2wgPSBDb2xvclN0YXRlTGlzdCgKICAgICAgICAgICAgICAgICAgICBhcnJheU9mKAogICAgICAgICAgICAgICAgICAgICAgICBpbnRBcnJheU9mKC1hbmRyb2lkLlIuYXR0ci5zdGF0ZV9hY3RpdmF0ZWQsIC1hbmRyb2lkLlIuYXR0ci5zdGF0ZV9jaGVja2VkKSwKICAgICAgICAgICAgICAgICAgICAgICAgaW50QXJyYXlPZihhbmRyb2lkLlIuYXR0ci5zdGF0ZV9hY3RpdmF0ZWQpLAogICAgICAgICAgICAgICAgICAgICAgICBpbnRBcnJheU9mKGFuZHJvaWQuUi5hdHRyLnN0YXRlX2NoZWNrZWQpCiAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICBpbnRBcnJheU9mKHVuY2hlY2tlZCwgY2hlY2tlZCwgY2hlY2tlZCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIHJkLnNldENvbG9yKHNsKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlmIChpc0JnKSB7CiAgICAgICAgICAgIC8vIE5lZWQgdG8gdGludCB0aGUgaXNCYWNrZ3JvdW5kIG9mIGEgdmlldwogICAgICAgICAgICBpZiAodmlldyBpcyBGbG9hdGluZ0FjdGlvbkJ1dHRvbiB8fCB2aWV3IGlzIEJ1dHRvbikgewogICAgICAgICAgICAgICAgc2V0VGludFNlbGVjdG9yKHZpZXcsIGNvbG9yLCBmYWxzZSwgaXNEYXJrKQogICAgICAgICAgICB9IGVsc2UgaWYgKHZpZXcuYmFja2dyb3VuZCAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICB2YXIgZHJhd2FibGU6IERyYXdhYmxlPyA9IHZpZXcuYmFja2dyb3VuZAogICAgICAgICAgICAgICAgaWYgKGRyYXdhYmxlICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICBkcmF3YWJsZSA9IGNyZWF0ZVRpbnRlZERyYXdhYmxlKGRyYXdhYmxlLCBjb2xvcikKICAgICAgICAgICAgICAgICAgICBWaWV3VXRpbHMuc2V0QmFja2dyb3VuZENvbXBhdCh2aWV3LCBkcmF3YWJsZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBAU3VwcHJlc3NMaW50KCJQcml2YXRlUmVzb3VyY2UiKQogICAgZnVuIHNldFRpbnQocmFkaW9CdXR0b246IFJhZGlvQnV0dG9uLCBAQ29sb3JJbnQgY29sb3I6IEludCwgdXNlRGFya2VyOiBCb29sZWFuKSB7CiAgICAgICAgdmFsIHNsID0gQ29sb3JTdGF0ZUxpc3QoCiAgICAgICAgICAgIGFycmF5T2YoCiAgICAgICAgICAgICAgICBpbnRBcnJheU9mKC1hbmRyb2lkLlIuYXR0ci5zdGF0ZV9lbmFibGVkKSwKICAgICAgICAgICAgICAgIGludEFycmF5T2YoYW5kcm9pZC5SLmF0dHIuc3RhdGVfZW5hYmxlZCwgLWFuZHJvaWQuUi5hdHRyLnN0YXRlX2NoZWNrZWQpLAogICAgICAgICAgICAgICAgaW50QXJyYXlPZihhbmRyb2lkLlIuYXR0ci5zdGF0ZV9lbmFibGVkLCBhbmRyb2lkLlIuYXR0ci5zdGF0ZV9jaGVja2VkKQogICAgICAgICAgICApLCBpbnRBcnJheU9mKAogICAgICAgICAgICAgICAgLy8gUmFkaW8gYnV0dG9uIGluY2x1ZGVzIG93biBhbHBoYSBmb3IgZGlzYWJsZWQgc3RhdGUKICAgICAgICAgICAgICAgIENvbG9yVXRpbHMuc3RyaXBBbHBoYSgKICAgICAgICAgICAgICAgICAgICBDb250ZXh0Q29tcGF0LmdldENvbG9yKAogICAgICAgICAgICAgICAgICAgICAgICByYWRpb0J1dHRvbi5jb250ZXh0LAogICAgICAgICAgICAgICAgICAgICAgICBpZiAodXNlRGFya2VyKSBSLmNvbG9yLmF0ZV9jb250cm9sX2Rpc2FibGVkX2RhcmsgZWxzZSBSLmNvbG9yLmF0ZV9jb250cm9sX2Rpc2FibGVkX2xpZ2h0CiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgIENvbnRleHRDb21wYXQuZ2V0Q29sb3IoCiAgICAgICAgICAgICAgICAgICAgcmFkaW9CdXR0b24uY29udGV4dCwKICAgICAgICAgICAgICAgICAgICBpZiAodXNlRGFya2VyKSBSLmNvbG9yLmF0ZV9jb250cm9sX25vcm1hbF9kYXJrIGVsc2UgUi5jb2xvci5hdGVfY29udHJvbF9ub3JtYWxfbGlnaHQKICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICBjb2xvcgogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIHJhZGlvQnV0dG9uLmJ1dHRvblRpbnRMaXN0ID0gc2wKICAgIH0KCiAgICBmdW4gc2V0VGludChzZWVrQmFyOiBTZWVrQmFyLCBAQ29sb3JJbnQgY29sb3I6IEludCwgdXNlRGFya2VyOiBCb29sZWFuKSB7CiAgICAgICAgdmFsIHMxID0gZ2V0RGlzYWJsZWRDb2xvclN0YXRlTGlzdCgKICAgICAgICAgICAgY29sb3IsCiAgICAgICAgICAgIENvbnRleHRDb21wYXQuZ2V0Q29sb3IoCiAgICAgICAgICAgICAgICBzZWVrQmFyLmNvbnRleHQsCiAgICAgICAgICAgICAgICBpZiAodXNlRGFya2VyKSBSLmNvbG9yLmF0ZV9jb250cm9sX2Rpc2FibGVkX2RhcmsgZWxzZSBSLmNvbG9yLmF0ZV9jb250cm9sX2Rpc2FibGVkX2xpZ2h0CiAgICAgICAgICAgICkKICAgICAgICApCiAgICAgICAgc2Vla0Jhci50aHVtYlRpbnRMaXN0ID0gczEKICAgICAgICBzZWVrQmFyLnByb2dyZXNzVGludExpc3QgPSBzMQogICAgfQoKICAgIEBKdm1PdmVybG9hZHMKICAgIGZ1biBzZXRUaW50KAogICAgICAgIHByb2dyZXNzQmFyOiBQcm9ncmVzc0JhciwgQENvbG9ySW50IGNvbG9yOiBJbnQsCiAgICAgICAgc2tpcEluZGV0ZXJtaW5hdGU6IEJvb2xlYW4gPSBmYWxzZQogICAgKSB7CiAgICAgICAgdmFsIHNsID0gQ29sb3JTdGF0ZUxpc3QudmFsdWVPZihjb2xvcikKICAgICAgICBwcm9ncmVzc0Jhci5wcm9ncmVzc1RpbnRMaXN0ID0gc2wKICAgICAgICBwcm9ncmVzc0Jhci5zZWNvbmRhcnlQcm9ncmVzc1RpbnRMaXN0ID0gc2wKICAgICAgICBpZiAoIXNraXBJbmRldGVybWluYXRlKQogICAgICAgICAgICBwcm9ncmVzc0Jhci5pbmRldGVybWluYXRlVGludExpc3QgPSBzbAogICAgfQoKCiAgICBAU3VwcHJlc3NMaW50KCJSZXN0cmljdGVkQXBpIikKICAgIGZ1biBzZXRUaW50KGVkaXRUZXh0OiBBcHBDb21wYXRFZGl0VGV4dCwgQENvbG9ySW50IGNvbG9yOiBJbnQsIHVzZURhcmtlcjogQm9vbGVhbikgewogICAgICAgIHZhbCBlZGl0VGV4dENvbG9yU3RhdGVMaXN0ID0gQ29sb3JTdGF0ZUxpc3QoCiAgICAgICAgICAgIGFycmF5T2YoCiAgICAgICAgICAgICAgICBpbnRBcnJheU9mKC1hbmRyb2lkLlIuYXR0ci5zdGF0ZV9lbmFibGVkKSwKICAgICAgICAgICAgICAgIGludEFycmF5T2YoCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZC5SLmF0dHIuc3RhdGVfZW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICAtYW5kcm9pZC5SLmF0dHIuc3RhdGVfcHJlc3NlZCwKICAgICAgICAgICAgICAgICAgICAtYW5kcm9pZC5SLmF0dHIuc3RhdGVfZm9jdXNlZAogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgIGludEFycmF5T2YoKQogICAgICAgICAgICApLAogICAgICAgICAgICBpbnRBcnJheU9mKAogICAgICAgICAgICAgICAgQ29udGV4dENvbXBhdC5nZXRDb2xvcigKICAgICAgICAgICAgICAgICAgICBlZGl0VGV4dC5jb250ZXh0LAogICAgICAgICAgICAgICAgICAgIGlmICh1c2VEYXJrZXIpIFIuY29sb3IuYXRlX3RleHRfZGlzYWJsZWRfZGFyayBlbHNlIFIuY29sb3IuYXRlX3RleHRfZGlzYWJsZWRfbGlnaHQKICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICBDb250ZXh0Q29tcGF0LmdldENvbG9yKAogICAgICAgICAgICAgICAgICAgIGVkaXRUZXh0LmNvbnRleHQsCiAgICAgICAgICAgICAgICAgICAgaWYgKHVzZURhcmtlcikgUi5jb2xvci5hdGVfY29udHJvbF9ub3JtYWxfZGFyayBlbHNlIFIuY29sb3IuYXRlX2NvbnRyb2xfbm9ybWFsX2xpZ2h0CiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgY29sb3IKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICBlZGl0VGV4dC5zdXBwb3J0QmFja2dyb3VuZFRpbnRMaXN0ID0gZWRpdFRleHRDb2xvclN0YXRlTGlzdAogICAgICAgIHNldEN1cnNvclRpbnQoZWRpdFRleHQsIGNvbG9yKQogICAgfQoKICAgIEBTdXBwcmVzc0xpbnQoIlByaXZhdGVSZXNvdXJjZSIpCiAgICBmdW4gc2V0VGludChib3g6IENoZWNrQm94LCBAQ29sb3JJbnQgY29sb3I6IEludCwgdXNlRGFya2VyOiBCb29sZWFuKSB7CiAgICAgICAgdmFsIHNsID0gQ29sb3JTdGF0ZUxpc3QoCiAgICAgICAgICAgIGFycmF5T2YoCiAgICAgICAgICAgICAgICBpbnRBcnJheU9mKC1hbmRyb2lkLlIuYXR0ci5zdGF0ZV9lbmFibGVkKSwKICAgICAgICAgICAgICAgIGludEFycmF5T2YoYW5kcm9pZC5SLmF0dHIuc3RhdGVfZW5hYmxlZCwgLWFuZHJvaWQuUi5hdHRyLnN0YXRlX2NoZWNrZWQpLAogICAgICAgICAgICAgICAgaW50QXJyYXlPZihhbmRyb2lkLlIuYXR0ci5zdGF0ZV9lbmFibGVkLCBhbmRyb2lkLlIuYXR0ci5zdGF0ZV9jaGVja2VkKQogICAgICAgICAgICApLAogICAgICAgICAgICBpbnRBcnJheU9mKAogICAgICAgICAgICAgICAgQ29udGV4dENvbXBhdC5nZXRDb2xvcigKICAgICAgICAgICAgICAgICAgICBib3guY29udGV4dCwKICAgICAgICAgICAgICAgICAgICBpZiAodXNlRGFya2VyKSBSLmNvbG9yLmF0ZV9jb250cm9sX2Rpc2FibGVkX2RhcmsgZWxzZSBSLmNvbG9yLmF0ZV9jb250cm9sX2Rpc2FibGVkX2xpZ2h0CiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgQ29udGV4dENvbXBhdC5nZXRDb2xvcigKICAgICAgICAgICAgICAgICAgICBib3guY29udGV4dCwKICAgICAgICAgICAgICAgICAgICBpZiAodXNlRGFya2VyKSBSLmNvbG9yLmF0ZV9jb250cm9sX25vcm1hbF9kYXJrIGVsc2UgUi5jb2xvci5hdGVfY29udHJvbF9ub3JtYWxfbGlnaHQKICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICBjb2xvcgogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGJveC5idXR0b25UaW50TGlzdCA9IHNsCiAgICB9CgogICAgQFN1cHByZXNzTGludCgiUHJpdmF0ZVJlc291cmNlIikKICAgIGZ1biBzZXRUaW50KGNoZWNrZWRUZXh0VmlldzogQ2hlY2tlZFRleHRWaWV3LCBAQ29sb3JJbnQgY29sb3I6IEludCwgdXNlRGFya2VyOiBCb29sZWFuKSB7CiAgICAgICAgdmFsIHNsID0gQ29sb3JTdGF0ZUxpc3QoCiAgICAgICAgICAgIGFycmF5T2YoCiAgICAgICAgICAgICAgICBpbnRBcnJheU9mKC1hbmRyb2lkLlIuYXR0ci5zdGF0ZV9lbmFibGVkKSwKICAgICAgICAgICAgICAgIGludEFycmF5T2YoYW5kcm9pZC5SLmF0dHIuc3RhdGVfZW5hYmxlZCwgLWFuZHJvaWQuUi5hdHRyLnN0YXRlX2NoZWNrZWQpLAogICAgICAgICAgICAgICAgaW50QXJyYXlPZihhbmRyb2lkLlIuYXR0ci5zdGF0ZV9lbmFibGVkLCBhbmRyb2lkLlIuYXR0ci5zdGF0ZV9jaGVja2VkKQogICAgICAgICAgICApLCBpbnRBcnJheU9mKAogICAgICAgICAgICAgICAgQ29udGV4dENvbXBhdC5nZXRDb2xvcigKICAgICAgICAgICAgICAgICAgICBjaGVja2VkVGV4dFZpZXcuY29udGV4dCwKICAgICAgICAgICAgICAgICAgICBpZiAodXNlRGFya2VyKSBSLmNvbG9yLmF0ZV9jb250cm9sX2Rpc2FibGVkX2RhcmsgZWxzZSBSLmNvbG9yLmF0ZV9jb250cm9sX2Rpc2FibGVkX2xpZ2h0CiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgQ29udGV4dENvbXBhdC5nZXRDb2xvcigKICAgICAgICAgICAgICAgICAgICBjaGVja2VkVGV4dFZpZXcuY29udGV4dCwKICAgICAgICAgICAgICAgICAgICBpZiAodXNlRGFya2VyKSBSLmNvbG9yLmF0ZV9jb250cm9sX25vcm1hbF9kYXJrIGVsc2UgUi5jb2xvci5hdGVfY29udHJvbF9ub3JtYWxfbGlnaHQKICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICBjb2xvcgogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGNoZWNrZWRUZXh0Vmlldy5jaGVja01hcmtUaW50TGlzdCA9IHNsCiAgICAgICAgVGV4dFZpZXdDb21wYXQuc2V0Q29tcG91bmREcmF3YWJsZVRpbnRMaXN0KGNoZWNrZWRUZXh0Vmlldywgc2wpCiAgICB9CgogICAgZnVuIHNldFRpbnQoaW1hZ2U6IEltYWdlVmlldywgQENvbG9ySW50IGNvbG9yOiBJbnQpIHsKICAgICAgICBpbWFnZS5zZXRDb2xvckZpbHRlcihjb2xvciwgUG9ydGVyRHVmZi5Nb2RlLlNSQ19BVE9QKQogICAgfQoKICAgIHByaXZhdGUgZnVuIG1vZGlmeVN3aXRjaERyYXdhYmxlKAogICAgICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICAgICAgZnJvbTogRHJhd2FibGUsCiAgICAgICAgQENvbG9ySW50IHRpbnQ6IEludCwKICAgICAgICB0aHVtYjogQm9vbGVhbiwKICAgICAgICBjb21wYXRTd2l0Y2g6IEJvb2xlYW4sCiAgICAgICAgdXNlRGFya2VyOiBCb29sZWFuCiAgICApOiBEcmF3YWJsZT8gewogICAgICAgIHZhciB0aW50MSA9IHRpbnQKICAgICAgICBpZiAodXNlRGFya2VyKSB7CiAgICAgICAgICAgIHRpbnQxID0gQ29sb3JVdGlscy5zaGlmdENvbG9yKHRpbnQxLCAxLjFmKQogICAgICAgIH0KICAgICAgICB0aW50MSA9IENvbG9yVXRpbHMuYWRqdXN0QWxwaGEodGludDEsIGlmIChjb21wYXRTd2l0Y2ggJiYgIXRodW1iKSAwLjVmIGVsc2UgMS4wZikKICAgICAgICB2YWwgZGlzYWJsZWQ6IEludAogICAgICAgIHZhciBub3JtYWw6IEludAogICAgICAgIGlmICh0aHVtYikgewogICAgICAgICAgICBkaXNhYmxlZCA9IENvbnRleHRDb21wYXQuZ2V0Q29sb3IoCiAgICAgICAgICAgICAgICBjb250ZXh0LAogICAgICAgICAgICAgICAgaWYgKHVzZURhcmtlcikgUi5jb2xvci5hdGVfc3dpdGNoX3RodW1iX2Rpc2FibGVkX2RhcmsgZWxzZSBSLmNvbG9yLmF0ZV9zd2l0Y2hfdGh1bWJfZGlzYWJsZWRfbGlnaHQKICAgICAgICAgICAgKQogICAgICAgICAgICBub3JtYWwgPSBDb250ZXh0Q29tcGF0LmdldENvbG9yKAogICAgICAgICAgICAgICAgY29udGV4dCwKICAgICAgICAgICAgICAgIGlmICh1c2VEYXJrZXIpIFIuY29sb3IuYXRlX3N3aXRjaF90aHVtYl9ub3JtYWxfZGFyayBlbHNlIFIuY29sb3IuYXRlX3N3aXRjaF90aHVtYl9ub3JtYWxfbGlnaHQKICAgICAgICAgICAgKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGRpc2FibGVkID0gQ29udGV4dENvbXBhdC5nZXRDb2xvcigKICAgICAgICAgICAgICAgIGNvbnRleHQsCiAgICAgICAgICAgICAgICBpZiAodXNlRGFya2VyKSBSLmNvbG9yLmF0ZV9zd2l0Y2hfdHJhY2tfZGlzYWJsZWRfZGFyayBlbHNlIFIuY29sb3IuYXRlX3N3aXRjaF90cmFja19kaXNhYmxlZF9saWdodAogICAgICAgICAgICApCiAgICAgICAgICAgIG5vcm1hbCA9IENvbnRleHRDb21wYXQuZ2V0Q29sb3IoCiAgICAgICAgICAgICAgICBjb250ZXh0LAogICAgICAgICAgICAgICAgaWYgKHVzZURhcmtlcikgUi5jb2xvci5hdGVfc3dpdGNoX3RyYWNrX25vcm1hbF9kYXJrIGVsc2UgUi5jb2xvci5hdGVfc3dpdGNoX3RyYWNrX25vcm1hbF9saWdodAogICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICAvLyBTdG9jayBzd2l0Y2ggaW5jbHVkZXMgaXRzIG93biBhbHBoYQogICAgICAgIGlmICghY29tcGF0U3dpdGNoKSB7CiAgICAgICAgICAgIG5vcm1hbCA9IENvbG9yVXRpbHMuc3RyaXBBbHBoYShub3JtYWwpCiAgICAgICAgfQoKICAgICAgICB2YWwgc2wgPSBDb2xvclN0YXRlTGlzdCgKICAgICAgICAgICAgYXJyYXlPZigKICAgICAgICAgICAgICAgIGludEFycmF5T2YoLWFuZHJvaWQuUi5hdHRyLnN0YXRlX2VuYWJsZWQpLAogICAgICAgICAgICAgICAgaW50QXJyYXlPZigKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkLlIuYXR0ci5zdGF0ZV9lbmFibGVkLAogICAgICAgICAgICAgICAgICAgIC1hbmRyb2lkLlIuYXR0ci5zdGF0ZV9hY3RpdmF0ZWQsCiAgICAgICAgICAgICAgICAgICAgLWFuZHJvaWQuUi5hdHRyLnN0YXRlX2NoZWNrZWQKICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICBpbnRBcnJheU9mKGFuZHJvaWQuUi5hdHRyLnN0YXRlX2VuYWJsZWQsIGFuZHJvaWQuUi5hdHRyLnN0YXRlX2FjdGl2YXRlZCksCiAgICAgICAgICAgICAgICBpbnRBcnJheU9mKGFuZHJvaWQuUi5hdHRyLnN0YXRlX2VuYWJsZWQsIGFuZHJvaWQuUi5hdHRyLnN0YXRlX2NoZWNrZWQpCiAgICAgICAgICAgICksCiAgICAgICAgICAgIGludEFycmF5T2YoZGlzYWJsZWQsIG5vcm1hbCwgdGludDEsIHRpbnQxKQogICAgICAgICkKICAgICAgICByZXR1cm4gY3JlYXRlVGludGVkRHJhd2FibGUoZnJvbSwgc2wpCiAgICB9CgogICAgZnVuIHNldFRpbnQoCiAgICAgICAgQFN1cHByZXNzTGludCgiVXNlU3dpdGNoQ29tcGF0T3JNYXRlcmlhbENvZGUiKSBzd2l0Y2hWaWV3OiBTd2l0Y2gsCiAgICAgICAgQENvbG9ySW50IGNvbG9yOiBJbnQsCiAgICAgICAgdXNlRGFya2VyOiBCb29sZWFuCiAgICApIHsKICAgICAgICBpZiAoc3dpdGNoVmlldy50cmFja0RyYXdhYmxlICE9IG51bGwpIHsKICAgICAgICAgICAgc3dpdGNoVmlldy50cmFja0RyYXdhYmxlID0gbW9kaWZ5U3dpdGNoRHJhd2FibGUoCiAgICAgICAgICAgICAgICBzd2l0Y2hWaWV3LmNvbnRleHQsCiAgICAgICAgICAgICAgICBzd2l0Y2hWaWV3LnRyYWNrRHJhd2FibGUsCiAgICAgICAgICAgICAgICBjb2xvciwKICAgICAgICAgICAgICAgIHRodW1iID0gZmFsc2UsCiAgICAgICAgICAgICAgICBjb21wYXRTd2l0Y2ggPSBmYWxzZSwKICAgICAgICAgICAgICAgIHVzZURhcmtlciA9IHVzZURhcmtlcgogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIGlmIChzd2l0Y2hWaWV3LnRodW1iRHJhd2FibGUgIT0gbnVsbCkgewogICAgICAgICAgICBzd2l0Y2hWaWV3LnRodW1iRHJhd2FibGUgPSBtb2RpZnlTd2l0Y2hEcmF3YWJsZSgKICAgICAgICAgICAgICAgIHN3aXRjaFZpZXcuY29udGV4dCwKICAgICAgICAgICAgICAgIHN3aXRjaFZpZXcudGh1bWJEcmF3YWJsZSwKICAgICAgICAgICAgICAgIGNvbG9yLAogICAgICAgICAgICAgICAgdGh1bWIgPSB0cnVlLAogICAgICAgICAgICAgICAgY29tcGF0U3dpdGNoID0gZmFsc2UsCiAgICAgICAgICAgICAgICB1c2VEYXJrZXIgPSB1c2VEYXJrZXIKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2V0VGludChzd2l0Y2hWaWV3OiBTd2l0Y2hDb21wYXQsIEBDb2xvckludCBjb2xvcjogSW50LCB1c2VEYXJrZXI6IEJvb2xlYW4pIHsKICAgICAgICBpZiAoc3dpdGNoVmlldy50cmFja0RyYXdhYmxlICE9IG51bGwpIHsKICAgICAgICAgICAgc3dpdGNoVmlldy50cmFja0RyYXdhYmxlID0gbW9kaWZ5U3dpdGNoRHJhd2FibGUoCiAgICAgICAgICAgICAgICBzd2l0Y2hWaWV3LmNvbnRleHQsCiAgICAgICAgICAgICAgICBzd2l0Y2hWaWV3LnRyYWNrRHJhd2FibGUsCiAgICAgICAgICAgICAgICBjb2xvciwKICAgICAgICAgICAgICAgIHRodW1iID0gZmFsc2UsCiAgICAgICAgICAgICAgICBjb21wYXRTd2l0Y2ggPSB0cnVlLAogICAgICAgICAgICAgICAgdXNlRGFya2VyID0gdXNlRGFya2VyCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgaWYgKHN3aXRjaFZpZXcudGh1bWJEcmF3YWJsZSAhPSBudWxsKSB7CiAgICAgICAgICAgIHN3aXRjaFZpZXcudGh1bWJEcmF3YWJsZSA9IG1vZGlmeVN3aXRjaERyYXdhYmxlKAogICAgICAgICAgICAgICAgc3dpdGNoVmlldy5jb250ZXh0LAogICAgICAgICAgICAgICAgc3dpdGNoVmlldy50aHVtYkRyYXdhYmxlLAogICAgICAgICAgICAgICAgY29sb3IsCiAgICAgICAgICAgICAgICB0aHVtYiA9IHRydWUsCiAgICAgICAgICAgICAgICBjb21wYXRTd2l0Y2ggPSB0cnVlLAogICAgICAgICAgICAgICAgdXNlRGFya2VyID0gdXNlRGFya2VyCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgLy8gVGhpcyByZXR1cm5zIGEgTkVXIERyYXdhYmxlIGJlY2F1c2Ugb2YgdGhlIG11dGF0ZSgpIGNhbGwuIFRoZSBtdXRhdGUoKSBjYWxsIGlzIG5lY2Vzc2FyeSBiZWNhdXNlIERyYXdhYmxlcyB3aXRoIHRoZSBzYW1lIHJlc291cmNlIGhhdmUgc2hhcmVkIHN0YXRlcyBvdGhlcndpc2UuCiAgICBAQ2hlY2tSZXN1bHQKICAgIGZ1biBjcmVhdGVUaW50ZWREcmF3YWJsZShkcmF3YWJsZTogRHJhd2FibGU/LCBAQ29sb3JJbnQgY29sb3I6IEludCk6IERyYXdhYmxlPyB7CiAgICAgICAgdmFyIGRyYXdhYmxlMTogRHJhd2FibGU/ID0gZHJhd2FibGUgPzogcmV0dXJuIG51bGwKICAgICAgICBkcmF3YWJsZTEgPSBEcmF3YWJsZUNvbXBhdC53cmFwKGRyYXdhYmxlMSEhLm11dGF0ZSgpKQogICAgICAgIERyYXdhYmxlQ29tcGF0LnNldFRpbnRNb2RlKGRyYXdhYmxlMSwgUG9ydGVyRHVmZi5Nb2RlLlNSQ19JTikKICAgICAgICBEcmF3YWJsZUNvbXBhdC5zZXRUaW50KGRyYXdhYmxlMSwgY29sb3IpCiAgICAgICAgcmV0dXJuIGRyYXdhYmxlMQogICAgfQoKICAgIC8vIFRoaXMgcmV0dXJucyBhIE5FVyBEcmF3YWJsZSBiZWNhdXNlIG9mIHRoZSBtdXRhdGUoKSBjYWxsLiBUaGUgbXV0YXRlKCkgY2FsbCBpcyBuZWNlc3NhcnkgYmVjYXVzZSBEcmF3YWJsZXMgd2l0aCB0aGUgc2FtZSByZXNvdXJjZSBoYXZlIHNoYXJlZCBzdGF0ZXMgb3RoZXJ3aXNlLgogICAgQENoZWNrUmVzdWx0CiAgICBmdW4gY3JlYXRlVGludGVkRHJhd2FibGUoZHJhd2FibGU6IERyYXdhYmxlPywgc2w6IENvbG9yU3RhdGVMaXN0KTogRHJhd2FibGU/IHsKICAgICAgICB2YXIgZHJhd2FibGUxOiBEcmF3YWJsZT8gPSBkcmF3YWJsZSA/OiByZXR1cm4gbnVsbAogICAgICAgIGRyYXdhYmxlMSA9IERyYXdhYmxlQ29tcGF0LndyYXAoZHJhd2FibGUxISEubXV0YXRlKCkpCiAgICAgICAgRHJhd2FibGVDb21wYXQuc2V0VGludExpc3QoZHJhd2FibGUxLCBzbCkKICAgICAgICByZXR1cm4gZHJhd2FibGUxCiAgICB9CgogICAgQFN1cHByZXNzTGludCgiRGlzY291cmFnZWRQcml2YXRlQXBpIiwgIlNvb25CbG9ja2VkUHJpdmF0ZUFwaSIpCiAgICBmdW4gc2V0Q3Vyc29yVGludChlZGl0VGV4dDogRWRpdFRleHQsIEBDb2xvckludCBjb2xvcjogSW50KSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIGZDdXJzb3JEcmF3YWJsZVJlcyA9IFRleHRWaWV3OjpjbGFzcy5qYXZhLmdldERlY2xhcmVkRmllbGQoIm1DdXJzb3JEcmF3YWJsZVJlcyIpCiAgICAgICAgICAgIGZDdXJzb3JEcmF3YWJsZVJlcy5pc0FjY2Vzc2libGUgPSB0cnVlCiAgICAgICAgICAgIHZhbCBtQ3Vyc29yRHJhd2FibGVSZXMgPSBmQ3Vyc29yRHJhd2FibGVSZXMuZ2V0SW50KGVkaXRUZXh0KQogICAgICAgICAgICB2YWwgZkVkaXRvciA9IFRleHRWaWV3OjpjbGFzcy5qYXZhLmdldERlY2xhcmVkRmllbGQoIm1FZGl0b3IiKQogICAgICAgICAgICBmRWRpdG9yLmlzQWNjZXNzaWJsZSA9IHRydWUKICAgICAgICAgICAgdmFsIGVkaXRvciA9IGZFZGl0b3IuZ2V0KGVkaXRUZXh0KQogICAgICAgICAgICB2YWwgY2xhenogPSBlZGl0b3IuamF2YUNsYXNzCiAgICAgICAgICAgIHZhbCBmQ3Vyc29yRHJhd2FibGUgPSBjbGF6ei5nZXREZWNsYXJlZEZpZWxkKCJtQ3Vyc29yRHJhd2FibGUiKQogICAgICAgICAgICBmQ3Vyc29yRHJhd2FibGUuaXNBY2Nlc3NpYmxlID0gdHJ1ZQogICAgICAgICAgICB2YWwgZHJhd2FibGVzID0gYXJyYXlPZk51bGxzPERyYXdhYmxlPigyKQogICAgICAgICAgICBkcmF3YWJsZXNbMF0gPSBDb250ZXh0Q29tcGF0LmdldERyYXdhYmxlKGVkaXRUZXh0LmNvbnRleHQsIG1DdXJzb3JEcmF3YWJsZVJlcykKICAgICAgICAgICAgZHJhd2FibGVzWzBdID0gY3JlYXRlVGludGVkRHJhd2FibGUoZHJhd2FibGVzWzBdLCBjb2xvcikKICAgICAgICAgICAgZHJhd2FibGVzWzFdID0gQ29udGV4dENvbXBhdC5nZXREcmF3YWJsZShlZGl0VGV4dC5jb250ZXh0LCBtQ3Vyc29yRHJhd2FibGVSZXMpCiAgICAgICAgICAgIGRyYXdhYmxlc1sxXSA9IGNyZWF0ZVRpbnRlZERyYXdhYmxlKGRyYXdhYmxlc1sxXSwgY29sb3IpCiAgICAgICAgICAgIGZDdXJzb3JEcmF3YWJsZS5zZXQoZWRpdG9yLCBkcmF3YWJsZXMpCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgfQoKICAgIH0KfQ==
+package io.legado.app.lib.theme
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.content.res.ColorStateList
+import android.graphics.PorterDuff
+import android.graphics.drawable.Drawable
+import android.graphics.drawable.RippleDrawable
+import android.view.View
+import android.widget.Button
+import android.widget.CheckBox
+import android.widget.CheckedTextView
+import android.widget.EditText
+import android.widget.ImageView
+import android.widget.ProgressBar
+import android.widget.RadioButton
+import android.widget.SeekBar
+import android.widget.Switch
+import android.widget.TextView
+import androidx.annotation.CheckResult
+import androidx.annotation.ColorInt
+import androidx.appcompat.widget.AppCompatEditText
+import androidx.appcompat.widget.SearchView
+import androidx.appcompat.widget.SwitchCompat
+import androidx.core.content.ContextCompat
+import androidx.core.graphics.drawable.DrawableCompat
+import androidx.core.widget.TextViewCompat
+import com.google.android.material.floatingactionbutton.FloatingActionButton
+import io.legado.app.R
+import io.legado.app.utils.ColorUtils
+
+/**
+ * @author afollestad, plusCubed
+ */
+@Suppress("MemberVisibilityCanBePrivate")
+object TintHelper {
+
+    @SuppressLint("PrivateResource")
+    @ColorInt
+    private fun getDefaultRippleColor(context: Context, useDarkRipple: Boolean): Int {
+        // Light ripple is actually translucent black, and vice versa
+        return ContextCompat.getColor(
+            context, if (useDarkRipple)
+                androidx.appcompat.R.color.ripple_material_light
+            else
+                androidx.appcompat.R.color.ripple_material_dark
+        )
+    }
+
+    private fun getDisabledColorStateList(
+        @ColorInt normal: Int,
+        @ColorInt disabled: Int
+    ): ColorStateList {
+        return ColorStateList(
+            arrayOf(
+                intArrayOf(-android.R.attr.state_enabled),
+                intArrayOf(android.R.attr.state_enabled)
+            ), intArrayOf(disabled, normal)
+        )
+    }
+
+    fun setTintSelector(view: View, @ColorInt color: Int, darker: Boolean, useDarkTheme: Boolean) {
+        val isColorLight = ColorUtils.isColorLight(color)
+        val disabled = ContextCompat.getColor(
+            view.context,
+            if (useDarkTheme) R.color.ate_button_disabled_dark else R.color.ate_button_disabled_light
+        )
+        val pressed = ColorUtils.shiftColor(color, if (darker) 0.9f else 1.1f)
+        val activated = ColorUtils.shiftColor(color, if (darker) 1.1f else 0.9f)
+        val rippleColor = getDefaultRippleColor(view.context, isColorLight)
+        val textColor = ContextCompat.getColor(
+            view.context,
+            if (isColorLight) R.color.ate_primary_text_light else R.color.ate_primary_text_dark
+        )
+
+        val sl: ColorStateList
+        when (view) {
+            is Button -> {
+                sl = getDisabledColorStateList(color, disabled)
+                if (view.getBackground() is RippleDrawable) {
+                    val rd = view.getBackground() as RippleDrawable
+                    rd.setColor(ColorStateList.valueOf(rippleColor))
+                }
+                // Disabled text color state for buttons, may get overridden later by ATE tags
+                view.setTextColor(
+                    getDisabledColorStateList(
+                        textColor,
+                        ContextCompat.getColor(
+                            view.getContext(),
+                            if (useDarkTheme) R.color.ate_button_text_disabled_dark else R.color.ate_button_text_disabled_light
+                        )
+                    )
+                )
+            }
+            is FloatingActionButton -> {
+                // FloatingActionButton doesn't support disabled state?
+                sl = ColorStateList(
+                    arrayOf(
+                        intArrayOf(-android.R.attr.state_pressed),
+                        intArrayOf(android.R.attr.state_pressed)
+                    ), intArrayOf(color, pressed)
+                )
+
+                view.rippleColor = rippleColor
+                view.backgroundTintList = sl
+                if (view.drawable != null)
+                    view.setImageDrawable(createTintedDrawable(view.drawable, textColor))
+                return
+            }
+            else -> {
+                sl = ColorStateList(
+                    arrayOf(
+                        intArrayOf(-android.R.attr.state_enabled),
+                        intArrayOf(android.R.attr.state_enabled),
+                        intArrayOf(android.R.attr.state_enabled, android.R.attr.state_pressed),
+                        intArrayOf(android.R.attr.state_enabled, android.R.attr.state_activated),
+                        intArrayOf(android.R.attr.state_enabled, android.R.attr.state_checked)
+                    ),
+                    intArrayOf(disabled, color, pressed, activated, activated)
+                )
+            }
+        }
+
+        var drawable: Drawable? = view.background
+        if (drawable != null) {
+            drawable = createTintedDrawable(drawable, sl)
+            ViewUtils.setBackgroundCompat(view, drawable)
+        }
+
+        if (view is TextView && view !is Button) {
+            view.setTextColor(
+                getDisabledColorStateList(
+                    textColor,
+                    ContextCompat.getColor(
+                        view.getContext(),
+                        if (isColorLight) R.color.ate_text_disabled_light else R.color.ate_text_disabled_dark
+                    )
+                )
+            )
+        }
+    }
+
+    fun setTintAuto(
+        view: View,
+        @ColorInt color: Int,
+        isBackground: Boolean,
+        isDark: Boolean
+    ) {
+        var isBg = isBackground
+        if (!isBg) {
+            when (view) {
+                is RadioButton -> setTint(view, color, isDark)
+                is SeekBar -> setTint(view, color, isDark)
+                is ProgressBar -> setTint(view, color)
+                is AppCompatEditText -> setTint(view, color, isDark)
+                is CheckBox -> setTint(view, color, isDark)
+                is CheckedTextView -> setTint(view, color, isDark)
+                is ImageView -> setTint(view, color)
+                is Switch -> setTint(view, color, isDark)
+                is SwitchCompat -> setTint(view, color, isDark)
+                is SearchView -> {
+                    val iconIdS =
+                        intArrayOf(
+                            androidx.appcompat.R.id.search_button,
+                            androidx.appcompat.R.id.search_close_btn,
+                            androidx.appcompat.R.id.search_go_btn,
+                            androidx.appcompat.R.id.search_voice_btn,
+                            androidx.appcompat.R.id.search_mag_icon
+                        )
+                    for (iconId in iconIdS) {
+                        val icon = view.findViewById<ImageView>(iconId)
+                        if (icon != null) {
+                            setTint(icon, color)
+                        }
+                    }
+                }
+                else -> isBg = true
+            }
+            if (!isBg && view.background is RippleDrawable) {
+                // Ripples for the above views (e.g. when you tap and hold a switch or checkbox)
+                val rd = view.background as RippleDrawable
+                @SuppressLint("PrivateResource") val unchecked = ContextCompat.getColor(
+                    view.context,
+                    if (isDark) androidx.appcompat.R.color.ripple_material_dark else androidx.appcompat.R.color.ripple_material_light
+                )
+                val checked = ColorUtils.adjustAlpha(color, 0.4f)
+                val sl = ColorStateList(
+                    arrayOf(
+                        intArrayOf(-android.R.attr.state_activated, -android.R.attr.state_checked),
+                        intArrayOf(android.R.attr.state_activated),
+                        intArrayOf(android.R.attr.state_checked)
+                    ),
+                    intArrayOf(unchecked, checked, checked)
+                )
+                rd.setColor(sl)
+            }
+        }
+        if (isBg) {
+            // Need to tint the isBackground of a view
+            if (view is FloatingActionButton || view is Button) {
+                setTintSelector(view, color, false, isDark)
+            } else if (view.background != null) {
+                var drawable: Drawable? = view.background
+                if (drawable != null) {
+                    drawable = createTintedDrawable(drawable, color)
+                    ViewUtils.setBackgroundCompat(view, drawable)
+                }
+            }
+        }
+    }
+
+    @SuppressLint("PrivateResource")
+    fun setTint(radioButton: RadioButton, @ColorInt color: Int, useDarker: Boolean) {
+        val sl = ColorStateList(
+            arrayOf(
+                intArrayOf(-android.R.attr.state_enabled),
+                intArrayOf(android.R.attr.state_enabled, -android.R.attr.state_checked),
+                intArrayOf(android.R.attr.state_enabled, android.R.attr.state_checked)
+            ), intArrayOf(
+                // Radio button includes own alpha for disabled state
+                ColorUtils.stripAlpha(
+                    ContextCompat.getColor(
+                        radioButton.context,
+                        if (useDarker) R.color.ate_control_disabled_dark else R.color.ate_control_disabled_light
+                    )
+                ),
+                ContextCompat.getColor(
+                    radioButton.context,
+                    if (useDarker) R.color.ate_control_normal_dark else R.color.ate_control_normal_light
+                ),
+                color
+            )
+        )
+        radioButton.buttonTintList = sl
+    }
+
+    fun setTint(seekBar: SeekBar, @ColorInt color: Int, useDarker: Boolean) {
+        val s1 = getDisabledColorStateList(
+            color,
+            ContextCompat.getColor(
+                seekBar.context,
+                if (useDarker) R.color.ate_control_disabled_dark else R.color.ate_control_disabled_light
+            )
+        )
+        seekBar.thumbTintList = s1
+        seekBar.progressTintList = s1
+    }
+
+    @JvmOverloads
+    fun setTint(
+        progressBar: ProgressBar, @ColorInt color: Int,
+        skipIndeterminate: Boolean = false
+    ) {
+        val sl = ColorStateList.valueOf(color)
+        progressBar.progressTintList = sl
+        progressBar.secondaryProgressTintList = sl
+        if (!skipIndeterminate)
+            progressBar.indeterminateTintList = sl
+    }
+
+
+    @SuppressLint("RestrictedApi")
+    fun setTint(editText: AppCompatEditText, @ColorInt color: Int, useDarker: Boolean) {
+        val editTextColorStateList = ColorStateList(
+            arrayOf(
+                intArrayOf(-android.R.attr.state_enabled),
+                intArrayOf(
+                    android.R.attr.state_enabled,
+                    -android.R.attr.state_pressed,
+                    -android.R.attr.state_focused
+                ),
+                intArrayOf()
+            ),
+            intArrayOf(
+                ContextCompat.getColor(
+                    editText.context,
+                    if (useDarker) R.color.ate_text_disabled_dark else R.color.ate_text_disabled_light
+                ),
+                ContextCompat.getColor(
+                    editText.context,
+                    if (useDarker) R.color.ate_control_normal_dark else R.color.ate_control_normal_light
+                ),
+                color
+            )
+        )
+        editText.supportBackgroundTintList = editTextColorStateList
+        setCursorTint(editText, color)
+    }
+
+    @SuppressLint("PrivateResource")
+    fun setTint(box: CheckBox, @ColorInt color: Int, useDarker: Boolean) {
+        val sl = ColorStateList(
+            arrayOf(
+                intArrayOf(-android.R.attr.state_enabled),
+                intArrayOf(android.R.attr.state_enabled, -android.R.attr.state_checked),
+                intArrayOf(android.R.attr.state_enabled, android.R.attr.state_checked)
+            ),
+            intArrayOf(
+                ContextCompat.getColor(
+                    box.context,
+                    if (useDarker) R.color.ate_control_disabled_dark else R.color.ate_control_disabled_light
+                ),
+                ContextCompat.getColor(
+                    box.context,
+                    if (useDarker) R.color.ate_control_normal_dark else R.color.ate_control_normal_light
+                ),
+                color
+            )
+        )
+        box.buttonTintList = sl
+    }
+
+    @SuppressLint("PrivateResource")
+    fun setTint(checkedTextView: CheckedTextView, @ColorInt color: Int, useDarker: Boolean) {
+        val sl = ColorStateList(
+            arrayOf(
+                intArrayOf(-android.R.attr.state_enabled),
+                intArrayOf(android.R.attr.state_enabled, -android.R.attr.state_checked),
+                intArrayOf(android.R.attr.state_enabled, android.R.attr.state_checked)
+            ), intArrayOf(
+                ContextCompat.getColor(
+                    checkedTextView.context,
+                    if (useDarker) R.color.ate_control_disabled_dark else R.color.ate_control_disabled_light
+                ),
+                ContextCompat.getColor(
+                    checkedTextView.context,
+                    if (useDarker) R.color.ate_control_normal_dark else R.color.ate_control_normal_light
+                ),
+                color
+            )
+        )
+        checkedTextView.checkMarkTintList = sl
+        TextViewCompat.setCompoundDrawableTintList(checkedTextView, sl)
+    }
+
+    fun setTint(image: ImageView, @ColorInt color: Int) {
+        image.setColorFilter(color, PorterDuff.Mode.SRC_ATOP)
+    }
+
+    private fun modifySwitchDrawable(
+        context: Context,
+        from: Drawable,
+        @ColorInt tint: Int,
+        thumb: Boolean,
+        compatSwitch: Boolean,
+        useDarker: Boolean
+    ): Drawable? {
+        var tint1 = tint
+        if (useDarker) {
+            tint1 = ColorUtils.shiftColor(tint1, 1.1f)
+        }
+        tint1 = ColorUtils.adjustAlpha(tint1, if (compatSwitch && !thumb) 0.5f else 1.0f)
+        val disabled: Int
+        var normal: Int
+        if (thumb) {
+            disabled = ContextCompat.getColor(
+                context,
+                if (useDarker) R.color.ate_switch_thumb_disabled_dark else R.color.ate_switch_thumb_disabled_light
+            )
+            normal = ContextCompat.getColor(
+                context,
+                if (useDarker) R.color.ate_switch_thumb_normal_dark else R.color.ate_switch_thumb_normal_light
+            )
+        } else {
+            disabled = ContextCompat.getColor(
+                context,
+                if (useDarker) R.color.ate_switch_track_disabled_dark else R.color.ate_switch_track_disabled_light
+            )
+            normal = ContextCompat.getColor(
+                context,
+                if (useDarker) R.color.ate_switch_track_normal_dark else R.color.ate_switch_track_normal_light
+            )
+        }
+
+        // Stock switch includes its own alpha
+        if (!compatSwitch) {
+            normal = ColorUtils.stripAlpha(normal)
+        }
+
+        val sl = ColorStateList(
+            arrayOf(
+                intArrayOf(-android.R.attr.state_enabled),
+                intArrayOf(
+                    android.R.attr.state_enabled,
+                    -android.R.attr.state_activated,
+                    -android.R.attr.state_checked
+                ),
+                intArrayOf(android.R.attr.state_enabled, android.R.attr.state_activated),
+                intArrayOf(android.R.attr.state_enabled, android.R.attr.state_checked)
+            ),
+            intArrayOf(disabled, normal, tint1, tint1)
+        )
+        return createTintedDrawable(from, sl)
+    }
+
+    fun setTint(
+        @SuppressLint("UseSwitchCompatOrMaterialCode") switchView: Switch,
+        @ColorInt color: Int,
+        useDarker: Boolean
+    ) {
+        if (switchView.trackDrawable != null) {
+            switchView.trackDrawable = modifySwitchDrawable(
+                switchView.context,
+                switchView.trackDrawable,
+                color,
+                thumb = false,
+                compatSwitch = false,
+                useDarker = useDarker
+            )
+        }
+        if (switchView.thumbDrawable != null) {
+            switchView.thumbDrawable = modifySwitchDrawable(
+                switchView.context,
+                switchView.thumbDrawable,
+                color,
+                thumb = true,
+                compatSwitch = false,
+                useDarker = useDarker
+            )
+        }
+    }
+
+    fun setTint(switchView: SwitchCompat, @ColorInt color: Int, useDarker: Boolean) {
+        if (switchView.trackDrawable != null) {
+            switchView.trackDrawable = modifySwitchDrawable(
+                switchView.context,
+                switchView.trackDrawable,
+                color,
+                thumb = false,
+                compatSwitch = true,
+                useDarker = useDarker
+            )
+        }
+        if (switchView.thumbDrawable != null) {
+            switchView.thumbDrawable = modifySwitchDrawable(
+                switchView.context,
+                switchView.thumbDrawable,
+                color,
+                thumb = true,
+                compatSwitch = true,
+                useDarker = useDarker
+            )
+        }
+    }
+
+    // This returns a NEW Drawable because of the mutate() call. The mutate() call is necessary because Drawables with the same resource have shared states otherwise.
+    @CheckResult
+    fun createTintedDrawable(drawable: Drawable?, @ColorInt color: Int): Drawable? {
+        var drawable1: Drawable? = drawable ?: return null
+        drawable1 = DrawableCompat.wrap(drawable1!!.mutate())
+        DrawableCompat.setTintMode(drawable1, PorterDuff.Mode.SRC_IN)
+        DrawableCompat.setTint(drawable1, color)
+        return drawable1
+    }
+
+    // This returns a NEW Drawable because of the mutate() call. The mutate() call is necessary because Drawables with the same resource have shared states otherwise.
+    @CheckResult
+    fun createTintedDrawable(drawable: Drawable?, sl: ColorStateList): Drawable? {
+        var drawable1: Drawable? = drawable ?: return null
+        drawable1 = DrawableCompat.wrap(drawable1!!.mutate())
+        DrawableCompat.setTintList(drawable1, sl)
+        return drawable1
+    }
+
+    @SuppressLint("DiscouragedPrivateApi", "SoonBlockedPrivateApi")
+    fun setCursorTint(editText: EditText, @ColorInt color: Int) {
+        try {
+            val fCursorDrawableRes = TextView::class.java.getDeclaredField("mCursorDrawableRes")
+            fCursorDrawableRes.isAccessible = true
+            val mCursorDrawableRes = fCursorDrawableRes.getInt(editText)
+            val fEditor = TextView::class.java.getDeclaredField("mEditor")
+            fEditor.isAccessible = true
+            val editor = fEditor.get(editText)
+            val clazz = editor.javaClass
+            val fCursorDrawable = clazz.getDeclaredField("mCursorDrawable")
+            fCursorDrawable.isAccessible = true
+            val drawables = arrayOfNulls<Drawable>(2)
+            drawables[0] = ContextCompat.getDrawable(editText.context, mCursorDrawableRes)
+            drawables[0] = createTintedDrawable(drawables[0], color)
+            drawables[1] = ContextCompat.getDrawable(editText.context, mCursorDrawableRes)
+            drawables[1] = createTintedDrawable(drawables[1], color)
+            fCursorDrawable.set(editor, drawables)
+        } catch (_: Exception) {
+        }
+
+    }
+}

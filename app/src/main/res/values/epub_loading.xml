@@ -1,1 +1,23 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX2tpY2tlciI+QSBtb21lbnQgZm9yIHlvdXIgbmV4dCBjaGFwdGVyPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ190aXRsZSI+UmVhZHkgdG8gcmVhZDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcHViX2xvYWRpbmdfY29udGVudCI+UHJlcGFyaW5nIHlvdXIgYm9va+KApjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcHViX2xvYWRpbmdfaW50ZXJydXB0ZWQiPkxvYWRpbmcgaW50ZXJydXB0ZWQ8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX21lbnVfaGludCI+VGFwIGFueXdoZXJlIHRvIG9wZW4gdGhlIHJlYWRpbmcgbWVudTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcHViX2xvYWRpbmdfdGVtcGxhdGVzIj5FUFVCIGxvYWRpbmcgdGVtcGxhdGVzPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ190ZW1wbGF0ZXNfc3VtbWFyeSI+Q2hvb3NlIHRoZSBhcnR3b3JrIGFuZCBsYXlvdXQgc2hvd24gd2hpbGUgeW91ciBib29rIG9wZW5zPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ190ZW1wbGF0ZXNfaGVscCI+Q2hvb3NlIGFuIG9wZW5pbmcgc2NlbmUgZm9yIHlvdXIgYm9vay4gUHJldmlldyBlaXRoZXIgYXBwZWFyYW5jZTsgbG9hZGluZyBmb2xsb3dzIHRoZSBhcHDigJlzIGRheSBvciBuaWdodCBtb2RlLiBDb3B5IGEgdGVtcGxhdGUgdG8gY3VzdG9taXplIGl0Ljwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcHViX2xvYWRpbmdfc2VsZWN0ZWQiPkN1cnJlbnQ6ICUxJHM8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX3ByZXZpZXciPkZ1bGwtc2NyZWVuIHByZXZpZXc8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX3ByZXZpZXdfYm9vayI+V2hlcmUgdGhlIHN0b3J5IGJlZ2luczwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcHViX2xvYWRpbmdfcHJldmlld19jbG9zZSI+VGFwIGFueXdoZXJlIHRvIHJldHVybiB0byB0ZW1wbGF0ZXM8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX2FkZCI+QWRkIGxvYWRpbmcgdGVtcGxhdGU8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX2NvcHkiPkNvcHkgYW5kIGVkaXQ8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX2ltcG9ydCI+SW1wb3J0IHRlbXBsYXRlPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ19leHBvcnQiPkV4cG9ydCB0ZW1wbGF0ZTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcHViX2xvYWRpbmdfYnVpbHRpbiI+QnVpbHQtaW48L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX2N1c3RvbSI+Q3VzdG9tPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ19jb3B5X25hbWUiPiUxJHMgwrcgQ29weTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcHViX2xvYWRpbmdfZWRpdG9yX2hpbnQiPkVkaXQgdGhlIHNjZW5lLCBjYXB0aW9uLCB0eXBvZ3JhcGh5IGFuZCBkYXkvbmlnaHQgY29sb3JzPC9zdHJpbmc+CjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="epub_loading_kicker">A moment for your next chapter</string>
+    <string name="epub_loading_title">Ready to read</string>
+    <string name="epub_loading_content">Preparing your book…</string>
+    <string name="epub_loading_interrupted">Loading interrupted</string>
+    <string name="epub_loading_menu_hint">Tap anywhere to open the reading menu</string>
+    <string name="epub_loading_templates">EPUB loading templates</string>
+    <string name="epub_loading_templates_summary">Choose the artwork and layout shown while your book opens</string>
+    <string name="epub_loading_templates_help">Choose an opening scene for your book. Preview either appearance; loading follows the app’s day or night mode. Copy a template to customize it.</string>
+    <string name="epub_loading_selected">Current: %1$s</string>
+    <string name="epub_loading_preview">Full-screen preview</string>
+    <string name="epub_loading_preview_book">Where the story begins</string>
+    <string name="epub_loading_preview_close">Tap anywhere to return to templates</string>
+    <string name="epub_loading_add">Add loading template</string>
+    <string name="epub_loading_copy">Copy and edit</string>
+    <string name="epub_loading_import">Import template</string>
+    <string name="epub_loading_export">Export template</string>
+    <string name="epub_loading_builtin">Built-in</string>
+    <string name="epub_loading_custom">Custom</string>
+    <string name="epub_loading_copy_name">%1$s · Copy</string>
+    <string name="epub_loading_editor_hint">Edit the scene, caption, typography and day/night colors</string>
+</resources>

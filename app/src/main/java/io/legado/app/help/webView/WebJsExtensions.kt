@@ -1,1 +1,442 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAud2ViVmlldwoKaW1wb3J0IGFuZHJvaWQud2Via2l0LkphdmFzY3JpcHRJbnRlcmZhY2UKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXcKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC5hcHAuQXBwQ29tcGF0QWN0aXZpdHkKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5saWZlY3ljbGVTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJhc2VTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLk5vU3RhY2tUcmFjZUV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLkNhY2hlTWFuYWdlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5hbmFseXplUnVsZS5BbmFseXplUnVsZS5Db21wYW5pb24uc2V0Q29yb3V0aW5lQ29udGV4dAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5yc3MucmVhZC5Sc3NKc0V4dGVuc2lvbnMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbk9iamVjdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IGphdmEubGFuZy5yZWYuV2Vha1JlZmVyZW5jZQppbXBvcnQgamF2YS51dGlsLlVVSUQKCkBTdXBwcmVzcygidW51c2VkIikKY2xhc3MgV2ViSnNFeHRlbnNpb25zKAogICAgc291cmNlOiBCYXNlU291cmNlLAogICAgYWN0aXZpdHk6IEFwcENvbXBhdEFjdGl2aXR5PywKICAgIHdlYlZpZXc6IFdlYlZpZXcsCiAgICBib29rVHlwZTogSW50ID0gMCwKICAgIGNhbGxiYWNrOiBDYWxsYmFjaz8gPSBudWxsLAogICAgcHJpdmF0ZSB2YWwgcmVxdWVzdExpZmVjeWNsZTogV2ViVmlld1JlcXVlc3RMaWZlY3ljbGU/ID0gbnVsbAopOiBSc3NKc0V4dGVuc2lvbnMoYWN0aXZpdHksIHNvdXJjZSwgYm9va1R5cGUpIHsKICAgIHByaXZhdGUgdmFsIGNhbGxiYWNrUmVmOiBXZWFrUmVmZXJlbmNlPENhbGxiYWNrPiA9IFdlYWtSZWZlcmVuY2UoY2FsbGJhY2spCiAgICBwcml2YXRlIHZhbCB3ZWJWaWV3UmVmOiBXZWFrUmVmZXJlbmNlPFdlYlZpZXc/PiA9IFdlYWtSZWZlcmVuY2Uod2ViVmlldykKCiAgICBpbnRlcmZhY2UgQ2FsbGJhY2sgewogICAgICAgIGZ1biB1cENvbmZpZyhjb25maWc6IFN0cmluZykKICAgIH0KCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIHVwQ29uZmlnKGNvbmZpZzogU3RyaW5nKSB7CiAgICAgICAgdmFsIHBhZ2UgPSByZXF1ZXN0TGlmZWN5Y2xlPy5jdXJyZW50UGFnZSgpCiAgICAgICAgaWYgKHJlcXVlc3RMaWZlY3ljbGUgIT0gbnVsbCAmJiBwYWdlID09IG51bGwpIHJldHVybgogICAgICAgIGlmIChwYWdlID09IG51bGwpIHsKICAgICAgICAgICAgY2FsbGJhY2tSZWYuZ2V0KCk/LnVwQ29uZmlnKGNvbmZpZykKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHBhZ2Uuc2NvcGUubGF1bmNoKERpc3BhdGNoZXJzLk1haW4pIHsKICAgICAgICAgICAgaWYgKHBhZ2UuaXNDdXJyZW50KSBjYWxsYmFja1JlZi5nZXQoKT8udXBDb25maWcoY29uZmlnKQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOeUsei9r+S7tuS4u+WKqOazqOWFpeeahGpz5Ye95pWw6LCD55SoCiAgICAgKi8KICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gcmVxdWVzdChmdW5OYW1lOiBTdHJpbmcsIGpzUGFyYW06IEFycmF5PFN0cmluZz8+LCBpZDogU3RyaW5nKSB7CiAgICAgICAgdmFsIHBhZ2UgPSByZXF1ZXN0TGlmZWN5Y2xlPy5jdXJyZW50UGFnZSgpCiAgICAgICAgaWYgKHJlcXVlc3RMaWZlY3ljbGUgIT0gbnVsbCAmJiBwYWdlID09IG51bGwpIHJldHVybgogICAgICAgIHZhbCByZXF1ZXN0U2NvcGUgPSBwYWdlPy5zY29wZSA/OiBhY3Rpdml0eVJlZi5nZXQoKT8ubGlmZWN5Y2xlU2NvcGUgPzogcmV0dXJuCiAgICAgICAgcmVxdWVzdFNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5NYWluKSB7CiAgICAgICAgICAgIGlmIChwYWdlICE9IG51bGwgJiYgIXBhZ2UuaXNDdXJyZW50KSByZXR1cm5AbGF1bmNoCiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB2YWwgZGF0YSA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHBhcmFtcyA9IEFycmF5KDYpIHsgaSAtPiBqc1BhcmFtLmdldE9yTnVsbChpKSB9CiAgICAgICAgICAgICAgICAgICAgdmFsIHAwID0gcGFyYW1zWzBdCiAgICAgICAgICAgICAgICAgICAgdmFsIHAxID0gcGFyYW1zWzFdCiAgICAgICAgICAgICAgICAgICAgdmFsIHAyID0gcGFyYW1zWzJdCiAgICAgICAgICAgICAgICAgICAgdmFsIHAzID0gcGFyYW1zWzNdCiAgICAgICAgICAgICAgICAgICAgdmFsIHA0ID0gcGFyYW1zWzRdCiAgICAgICAgICAgICAgICAgICAgdmFsIHA1ID0gcGFyYW1zWzVdCiAgICAgICAgICAgICAgICAgICAgd2hlbiAoZnVuTmFtZSkgewogICAgICAgICAgICAgICAgICAgICAgICAicnVuIiAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmFseXplUnVsZS5zZXRDb3JvdXRpbmVDb250ZXh0KGNvcm91dGluZUNvbnRleHQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLmV2YWxKUygKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcDAgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJlcnJvciBudWxsIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApLnRvU3RyaW5nKCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAiYWpheEF3YWl0IiAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhamF4KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAwID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3IgdXJsIG51bGwiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMT8udG9Mb25nT3JOdWxsKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkudG9TdHJpbmcoKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICJjb25uZWN0QXdhaXQiIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbm5lY3QoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcDAgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJlcnJvciB1cmwgbnVsbCIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAxLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAyPy50b0ludE9yTnVsbCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgImdldEF3YWl0IiAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBnZXQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcDAgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJlcnJvciB1cmwgbnVsbCIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAxID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3IgaGVhZGVyIG51bGwiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMj8udG9JbnRPck51bGwoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICJoZWFkQXdhaXQiIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhlYWQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcDAgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJlcnJvciB1cmwgbnVsbCIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAxID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3IgaGVhZGVyIG51bGwiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMj8udG9JbnRPck51bGwoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICJwb3N0QXdhaXQiIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBvc3QoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcDAgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJlcnJvciB1cmwgbnVsbCIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAxID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3IgYm9keSBudWxsIiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcDIgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJlcnJvciBoZWFkZXIgbnVsbCIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAzPy50b0ludE9yTnVsbCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgIndlYlZpZXdBd2FpdCIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgd2ViVmlldygKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMy50b0Jvb2xlYW4oKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKS50b1N0cmluZygpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgIndlYlZpZXdHZXRTb3VyY2VBd2FpdCIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgd2ViVmlld0dldFNvdXJjZSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMyA/OiB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oImVycm9yIHNvdXJjZVJlZ2V4IG51bGwiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwNC50b0Jvb2xlYW4oKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwNT8udG9Mb25nT3JOdWxsKCkgPzogMAogICAgICAgICAgICAgICAgICAgICAgICAgICAgKS50b1N0cmluZygpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgImRlY3J5cHRTdHJBd2FpdCIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3JlYXRlU3ltbWV0cmljQ3J5cHRvKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAwID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3IgdHJhbnNmb3JtYXRpb24gbnVsbCIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAxID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3Iga2V5IG51bGwiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMgogICAgICAgICAgICAgICAgICAgICAgICAgICAgKS5kZWNyeXB0U3RyKHAzID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3IgZGF0YSBudWxsIikpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgImVuY3J5cHRCYXNlNjRBd2FpdCIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3JlYXRlU3ltbWV0cmljQ3J5cHRvKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAwID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3IgdHJhbnNmb3JtYXRpb24gbnVsbCIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAxID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3Iga2V5IG51bGwiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMgogICAgICAgICAgICAgICAgICAgICAgICAgICAgKS5lbmNyeXB0QmFzZTY0KHAzID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3IgZGF0YSBudWxsIikpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgImVuY3J5cHRIZXhBd2FpdCIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3JlYXRlU3ltbWV0cmljQ3J5cHRvKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAwID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3IgdHJhbnNmb3JtYXRpb24gbnVsbCIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHAxID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3Iga2V5IG51bGwiKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwMgogICAgICAgICAgICAgICAgICAgICAgICAgICAgKS5lbmNyeXB0SGV4KHAzID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3IgZGF0YSBudWxsIikpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgImNyZWF0ZVNpZ25IZXhBd2FpdCIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3JlYXRlU2lnbihwMCA/OiB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oImVycm9yIGFsZ29yaXRobSBudWxsIikpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLnNldFB1YmxpY0tleShwMSA/OiB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oImVycm9yIHB1YmxpY0tleSBudWxsIikpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLnNldFByaXZhdGVLZXkocDIgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJlcnJvciBwcml2YXRlS2V5IG51bGwiKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuc2lnbkhleChwMyA/OiB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oImVycm9yIGRhdGEgbnVsbCIpKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICJkb3dubG9hZEZpbGVBd2FpdCIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgZG93bmxvYWRGaWxlKHAwID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiZXJyb3IgdXJsIG51bGwiKSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAicmVhZFR4dEZpbGVBd2FpdCIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVhZFR4dEZpbGUocDAgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJlcnJvciBwYXRoIG51bGwiKSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAiaW1wb3J0U2NyaXB0QXdhaXQiIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGltcG9ydFNjcmlwdChwMCA/OiB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oImVycm9yIHBhdGggbnVsbCIpKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICJnZXRTdHJpbmdBd2FpdCIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgYW5hbHl6ZVJ1bGUuc2V0Q29yb3V0aW5lQ29udGV4dChjb3JvdXRpbmVDb250ZXh0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5nZXRTdHJpbmcocDAsIHAxKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJlcnJvciBmdW5OYW1lIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAocGFnZSAhPSBudWxsICYmICFwYWdlLmlzQ3VycmVudCkgcmV0dXJuQGxhdW5jaAogICAgICAgICAgICAgICAgQ2FjaGVNYW5hZ2VyLnB1dE1lbW9yeShpZCwgZGF0YSkKICAgICAgICAgICAgICAgIHdlYlZpZXdSZWYuZ2V0KCk/LmV2YWx1YXRlSmF2YXNjcmlwdCgid2luZG93LiRKU0JyaWRnZVJlc3VsdCgke0dTT04udG9Kc29uKGlkKX0sIHRydWUpOyIsIG51bGwpCiAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yOiBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIHRocm93IGVycm9yCiAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgICAgIGlmIChwYWdlICE9IG51bGwgJiYgIXBhZ2UuaXNDdXJyZW50KSByZXR1cm5AbGF1bmNoCiAgICAgICAgICAgICAgICBDYWNoZU1hbmFnZXIucHV0TWVtb3J5KGlkLCBlcnJvci5sb2NhbGl6ZWRNZXNzYWdlID86ICJlcnIiKQogICAgICAgICAgICAgICAgd2ViVmlld1JlZi5nZXQoKT8uZXZhbHVhdGVKYXZhc2NyaXB0KCJ3aW5kb3cuJEpTQnJpZGdlUmVzdWx0KCR7R1NPTi50b0pzb24oaWQpfSwgZmFsc2UpOyIsIG51bGwpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIHRvYXN0KG1zZzogU3RyaW5nPykgewogICAgICAgIHN1cGVyLnRvYXN0KG1zZykKICAgIH0KICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gbG9uZ1RvYXN0KG1zZzogU3RyaW5nPykgewogICAgICAgIHN1cGVyLmxvbmdUb2FzdChtc2cpCiAgICB9CiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIGxvZyhtc2c6IFN0cmluZz8pOiBTdHJpbmcgewogICAgICAgIHJldHVybiBzdXBlci5sb2cobXNnKS50b1N0cmluZygpCiAgICB9CiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgQEp2bU92ZXJsb2FkcwogICAgZnVuIGFqYXgodXJsOiBTdHJpbmcsIGNhbGxUaW1lb3V0OiBJbnQgPSA5MDAwKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIHN1cGVyLmFqYXgodXJsLCBjYWxsVGltZW91dC50b0xvbmcoKSkKICAgIH0KICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBASnZtT3ZlcmxvYWRzCiAgICBmdW4gY29ubmVjdCh1cmxTdHI6IFN0cmluZywgaGVhZGVyOiBTdHJpbmc/ID0gbnVsbCwgY2FsbFRpbWVvdXQ6IEludD8gPSA5MDAwKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gc3VwZXIuY29ubmVjdCh1cmxTdHIsIGhlYWRlciwgY2FsbFRpbWVvdXQ/LnRvTG9uZygpKS50b1N0cmluZygpCiAgICB9CiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgQEp2bU92ZXJsb2FkcwogICAgZnVuIGdldCh1cmxTdHI6IFN0cmluZywgaGVhZGVyOiBTdHJpbmcsIHRpbWVvdXQ6IEludD8gPSA5MDAwKTogU3RyaW5nIHsKICAgICAgICB2YWwgaGVhZGVycyA9IEdTT04uZnJvbUpzb25PYmplY3Q8TWFwPFN0cmluZywgU3RyaW5nPj4oaGVhZGVyKS5nZXRPck51bGwoKSA/OiBlbXB0eU1hcCgpCiAgICAgICAgcmV0dXJuIHN1cGVyLmdldCh1cmxTdHIsIGhlYWRlcnMsIHRpbWVvdXQpLmJvZHkoKQogICAgfQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIEBKdm1PdmVybG9hZHMKICAgIGZ1biBwb3N0KHVybFN0cjogU3RyaW5nLCBib2R5OiBTdHJpbmcsIGhlYWRlcjogU3RyaW5nLCB0aW1lb3V0OiBJbnQ/ID0gOTAwMCk6IFN0cmluZyB7CiAgICAgICAgdmFsIGhlYWRlcnMgPSBHU09OLmZyb21Kc29uT2JqZWN0PE1hcDxTdHJpbmcsIFN0cmluZz4+KGhlYWRlcikuZ2V0T3JOdWxsKCkgPzogZW1wdHlNYXAoKQogICAgICAgIHJldHVybiBzdXBlci5wb3N0KHVybFN0ciwgYm9keSwgaGVhZGVycywgdGltZW91dCkuYm9keSgpCiAgICB9CiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgQEp2bU92ZXJsb2FkcwogICAgZnVuIGhlYWQodXJsU3RyOiBTdHJpbmcsIGhlYWRlcjogU3RyaW5nLCB0aW1lb3V0OiBJbnQ/ID0gOTAwMCk6IFN0cmluZyB7CiAgICAgICAgdmFsIGhlYWRlcnMgPSBHU09OLmZyb21Kc29uT2JqZWN0PE1hcDxTdHJpbmcsIFN0cmluZz4+KGhlYWRlcikuZ2V0T3JOdWxsKCkgPzogZW1wdHlNYXAoKQogICAgICAgIHJldHVybiBHU09OLnRvSnNvbihzdXBlci5oZWFkKHVybFN0ciwgaGVhZGVycywgdGltZW91dCkuaGVhZGVycygpKQogICAgfQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBnZXRTdHJpbmdMaXN0KHJ1bGU6IFN0cmluZz8sIG1Db250ZW50OiBTdHJpbmc/ID0gbnVsbCwgaXNVcmw6IEJvb2xlYW4gPSBmYWxzZSk6IExpc3Q8U3RyaW5nPj8gewogICAgICAgIHJldHVybiBzdXBlci5nZXRTdHJpbmdMaXN0KHJ1bGUsIG1Db250ZW50LCBpc1VybCkKICAgIH0KICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gZ2V0U3RyaW5nKHJ1bGVTdHI6IFN0cmluZz8sIG1Db250ZW50OiBTdHJpbmc/ID0gbnVsbCwgaXNVcmw6IEJvb2xlYW4gPSBmYWxzZSk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHN1cGVyLmdldFN0cmluZyhydWxlU3RyLCBtQ29udGVudCwgaXNVcmwpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdHsKICAgICAgICBwcml2YXRlIGZ1biBnZXRSYW5kb21MZXR0ZXIoKTogQ2hhciB7CiAgICAgICAgICAgIHZhbCBsZXR0ZXJzID0gImFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6IgogICAgICAgICAgICByZXR1cm4gbGV0dGVycy5yYW5kb20oKQogICAgICAgIH0KICAgICAgICB2YWwgdXVpZCBieSBsYXp5IHsKICAgICAgICAgICAgVVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKS5yZXBsYWNlKCctJywgZ2V0UmFuZG9tTGV0dGVyKCkpLmNodW5rZWQoNikKICAgICAgICB9CiAgICAgICAgdmFsIHV1aWQyIGJ5IGxhenkgewogICAgICAgICAgICBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpLnJlcGxhY2UoJy0nLCBnZXRSYW5kb21MZXR0ZXIoKSkuY2h1bmtlZCg2KQogICAgICAgIH0KICAgICAgICB2YWwgbmFtZVVybCBieSBsYXp5IHsgImh0dHBzOi8vIiArIHV1aWRbMF0gKyAiLmNvbS8iICsgdXVpZDJbMF0gKyAiLmpzIiB9CiAgICAgICAgdmFsIG5hbWVKYXZhIGJ5IGxhenkgeyBnZXRSYW5kb21MZXR0ZXIoKSArIHV1aWRbMV0gKyB1dWlkMlsxXSB9CiAgICAgICAgdmFsIG5hbWVDYWNoZSBieSBsYXp5IHsgZ2V0UmFuZG9tTGV0dGVyKCkgKyB1dWlkWzJdICsgdXVpZDJbMl0gfQogICAgICAgIHZhbCBuYW1lU291cmNlIGJ5IGxhenkgeyBnZXRSYW5kb21MZXR0ZXIoKSArIHV1aWRbM10gKyB1dWlkMlszXSB9CiAgICAgICAgdmFsIG5hbWVCYXNpYyBieSBsYXp5IHsgZ2V0UmFuZG9tTGV0dGVyKCkgKyB1dWlkWzRdICsgdXVpZDJbNF0gfQogICAgICAgIHZhbCBKU0JyaWRnZVJlc3VsdCBieSBsYXp5IHsgZ2V0UmFuZG9tTGV0dGVyKCkgKyB1dWlkWzVdICsgdXVpZDJbNV0gfQogICAgICAgIHZhbCBKU19VUkwgYnkgbGF6eSB7CiAgICAgICAgICAgICI8c2NyaXB0IHNyYz1cIiRuYW1lVXJsXCI+PC9zY3JpcHQ+IgogICAgICAgIH0KCiAgICAgICAgdmFsIGdldEluamVjdGlvblN0cmluZyA9ICJ0cnl7dmFyIGNhY2hlPSRuYW1lQ2FjaGUsc291cmNlPSRuYW1lU291cmNlLGphdmE9JG5hbWVKYXZhO31jYXRjaChlKXt9IgoKICAgICAgICB2YWwgSlNfSU5KRUNUSU9OIGJ5IGxhenkgeyAiIiIKICAgICAgICAgICAgY29uc3QgcmVxdWVzdElkID0gbiA9PiAncmVxXycgKyBuICsgJ18nICsgRGF0ZS5ub3coKSArICdfJyArIE1hdGgucmFuZG9tKCkudG9TdHJpbmcoMzYpLnNsaWNlKC0zKTsKICAgICAgICAgICAgY29uc3QgcGFyYW1zID0gYSA9PiBhLm1hcChwID0+IHAgIT0gbnVsbCAmJiB0eXBlb2YgcC50b1N0cmluZyA9PT0gJ2Z1bmN0aW9uJyA/IHAudG9TdHJpbmcoKSA6IG51bGwpOwogICAgICAgICAgICBjb25zdCBKU0JyaWRnZUNhbGxiYWNrcyA9IHt9OwogICAgICAgICAgICBjb25zdCBqYXZhID0gd2luZG93LiRuYW1lSmF2YTsKICAgICAgICAgICAgZGVsZXRlIHdpbmRvdy4kbmFtZUphdmE7CiAgICAgICAgICAgIGNvbnN0IHNvdXJjZSA9IHdpbmRvdy4kbmFtZVNvdXJjZTsKICAgICAgICAgICAgZGVsZXRlIHdpbmRvdy4kbmFtZVNvdXJjZTsKICAgICAgICAgICAgY29uc3QgY2FjaGUgPSB3aW5kb3cuJG5hbWVDYWNoZTsKICAgICAgICAgICAgZGVsZXRlIHdpbmRvdy4kbmFtZUNhY2hlOwogICAgICAgICAgICBmdW5jdGlvbiBydW4oanNDb2RlKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgICAgICAgICAgICAgICAgIGNvbnN0IGlkID0gcmVxdWVzdElkKCJydW4iKTsKICAgICAgICAgICAgICAgICAgICBKU0JyaWRnZUNhbGxiYWNrc1tpZF0gPSB7IHJlc29sdmUsIHJlamVjdCB9OwogICAgICAgICAgICAgICAgICAgIGphdmEucmVxdWVzdCgicnVuIiwgW1N0cmluZyhqc0NvZGUpXSwgaWQpOwogICAgICAgICAgICAgICAgfSk7CiAgICAgICAgICAgIH07CiAgICAgICAgICAgIGZ1bmN0aW9uIGFqYXhBd2FpdCguLi5hcmdzKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgICAgICAgICAgICAgICAgIGNvbnN0IGlkID0gcmVxdWVzdElkKCJhamF4QXdhaXQiKTsKICAgICAgICAgICAgICAgICAgICBKU0JyaWRnZUNhbGxiYWNrc1tpZF0gPSB7IHJlc29sdmUsIHJlamVjdCB9OwogICAgICAgICAgICAgICAgICAgIGphdmEucmVxdWVzdCgiYWpheEF3YWl0IiwgcGFyYW1zKGFyZ3MpLCBpZCk7CiAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgfTsKICAgICAgICAgICAgZnVuY3Rpb24gY29ubmVjdEF3YWl0KC4uLmFyZ3MpIHsKICAgICAgICAgICAgICAgIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICAgICAgICAgICAgICAgICAgY29uc3QgaWQgPSByZXF1ZXN0SWQoImNvbm5lY3RBd2FpdCIpOwogICAgICAgICAgICAgICAgICAgIEpTQnJpZGdlQ2FsbGJhY2tzW2lkXSA9IHsgcmVzb2x2ZSwgcmVqZWN0IH07CiAgICAgICAgICAgICAgICAgICAgamF2YS5yZXF1ZXN0KCJjb25uZWN0QXdhaXQiLCBwYXJhbXMoYXJncyksIGlkKTsKICAgICAgICAgICAgICAgIH0pOwogICAgICAgICAgICB9OwogICAgICAgICAgICBmdW5jdGlvbiBnZXRBd2FpdCguLi5hcmdzKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgICAgICAgICAgICAgICAgIGNvbnN0IGlkID0gcmVxdWVzdElkKCJnZXRBd2FpdCIpOwogICAgICAgICAgICAgICAgICAgIEpTQnJpZGdlQ2FsbGJhY2tzW2lkXSA9IHsgcmVzb2x2ZSwgcmVqZWN0IH07CiAgICAgICAgICAgICAgICAgICAgamF2YS5yZXF1ZXN0KCJnZXRBd2FpdCIsIHBhcmFtcyhhcmdzKSwgaWQpOwogICAgICAgICAgICAgICAgfSk7CiAgICAgICAgICAgIH07CiAgICAgICAgICAgIGZ1bmN0aW9uIGhlYWRBd2FpdCguLi5hcmdzKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgICAgICAgICAgICAgICAgIGNvbnN0IGlkID0gcmVxdWVzdElkKCJoZWFkQXdhaXQiKTsKICAgICAgICAgICAgICAgICAgICBKU0JyaWRnZUNhbGxiYWNrc1tpZF0gPSB7IHJlc29sdmUsIHJlamVjdCB9OwogICAgICAgICAgICAgICAgICAgIGphdmEucmVxdWVzdCgiaGVhZEF3YWl0IiwgcGFyYW1zKGFyZ3MpLCBpZCk7CiAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgfTsKICAgICAgICAgICAgZnVuY3Rpb24gcG9zdEF3YWl0KC4uLmFyZ3MpIHsKICAgICAgICAgICAgICAgIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICAgICAgICAgICAgICAgICAgY29uc3QgaWQgPSByZXF1ZXN0SWQoInBvc3RBd2FpdCIpOwogICAgICAgICAgICAgICAgICAgIEpTQnJpZGdlQ2FsbGJhY2tzW2lkXSA9IHsgcmVzb2x2ZSwgcmVqZWN0IH07CiAgICAgICAgICAgICAgICAgICAgamF2YS5yZXF1ZXN0KCJwb3N0QXdhaXQiLCBwYXJhbXMoYXJncyksIGlkKTsKICAgICAgICAgICAgICAgIH0pOwogICAgICAgICAgICB9OwogICAgICAgICAgICBmdW5jdGlvbiB3ZWJWaWV3QXdhaXQoLi4uYXJncykgewogICAgICAgICAgICAgICAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsKICAgICAgICAgICAgICAgICAgICBjb25zdCBpZCA9IHJlcXVlc3RJZCgid2ViVmlld0F3YWl0Iik7CiAgICAgICAgICAgICAgICAgICAgSlNCcmlkZ2VDYWxsYmFja3NbaWRdID0geyByZXNvbHZlLCByZWplY3QgfTsKICAgICAgICAgICAgICAgICAgICBqYXZhLnJlcXVlc3QoIndlYlZpZXdBd2FpdCIsIHBhcmFtcyhhcmdzKSwgaWQpOwogICAgICAgICAgICAgICAgfSk7CiAgICAgICAgICAgIH07CiAgICAgICAgICAgIGZ1bmN0aW9uIHdlYlZpZXdHZXRTb3VyY2VBd2FpdCguLi5hcmdzKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgICAgICAgICAgICAgICAgIGNvbnN0IGlkID0gcmVxdWVzdElkKCJ3ZWJWaWV3R2V0U291cmNlQXdhaXQiKTsKICAgICAgICAgICAgICAgICAgICBKU0JyaWRnZUNhbGxiYWNrc1tpZF0gPSB7IHJlc29sdmUsIHJlamVjdCB9OwogICAgICAgICAgICAgICAgICAgIGphdmEucmVxdWVzdCgid2ViVmlld0dldFNvdXJjZUF3YWl0IiwgcGFyYW1zKGFyZ3MpLCBpZCk7CiAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgfQogICAgICAgICAgICBmdW5jdGlvbiBkZWNyeXB0U3RyQXdhaXQoLi4uYXJncykgewogICAgICAgICAgICAgICAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsKICAgICAgICAgICAgICAgICAgICBjb25zdCBpZCA9IHJlcXVlc3RJZCgiZGVjcnlwdFN0ckF3YWl0Iik7CiAgICAgICAgICAgICAgICAgICAgSlNCcmlkZ2VDYWxsYmFja3NbaWRdID0geyByZXNvbHZlLCByZWplY3QgfTsKICAgICAgICAgICAgICAgICAgICBqYXZhLnJlcXVlc3QoImRlY3J5cHRTdHJBd2FpdCIsIHBhcmFtcyhhcmdzKSwgaWQpOwogICAgICAgICAgICAgICAgfSk7CiAgICAgICAgICAgIH07CiAgICAgICAgICAgIGZ1bmN0aW9uIGVuY3J5cHRCYXNlNjRBd2FpdCguLi5hcmdzKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgICAgICAgICAgICAgICAgIGNvbnN0IGlkID0gcmVxdWVzdElkKCJlbmNyeXB0QmFzZTY0QXdhaXQiKTsKICAgICAgICAgICAgICAgICAgICBKU0JyaWRnZUNhbGxiYWNrc1tpZF0gPSB7IHJlc29sdmUsIHJlamVjdCB9OwogICAgICAgICAgICAgICAgICAgIGphdmEucmVxdWVzdCgiZW5jcnlwdEJhc2U2NEF3YWl0IiwgcGFyYW1zKGFyZ3MpLCBpZCk7CiAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgfTsKICAgICAgICAgICAgZnVuY3Rpb24gZW5jcnlwdEhleEF3YWl0KC4uLmFyZ3MpIHsKICAgICAgICAgICAgICAgIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICAgICAgICAgICAgICAgICAgY29uc3QgaWQgPSByZXF1ZXN0SWQoImVuY3J5cHRIZXhBd2FpdCIpOwogICAgICAgICAgICAgICAgICAgIEpTQnJpZGdlQ2FsbGJhY2tzW2lkXSA9IHsgcmVzb2x2ZSwgcmVqZWN0IH07CiAgICAgICAgICAgICAgICAgICAgamF2YS5yZXF1ZXN0KCJlbmNyeXB0SGV4QXdhaXQiLCBwYXJhbXMoYXJncyksIGlkKTsKICAgICAgICAgICAgICAgIH0pOwogICAgICAgICAgICB9OwogICAgICAgICAgICBmdW5jdGlvbiBjcmVhdGVTaWduSGV4QXdhaXQoLi4uYXJncykgewogICAgICAgICAgICAgICAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsKICAgICAgICAgICAgICAgICAgICBjb25zdCBpZCA9IHJlcXVlc3RJZCgiY3JlYXRlU2lnbkhleEF3YWl0Iik7CiAgICAgICAgICAgICAgICAgICAgSlNCcmlkZ2VDYWxsYmFja3NbaWRdID0geyByZXNvbHZlLCByZWplY3QgfTsKICAgICAgICAgICAgICAgICAgICBqYXZhLnJlcXVlc3QoImNyZWF0ZVNpZ25IZXhBd2FpdCIsIHBhcmFtcyhhcmdzKSwgaWQpOwogICAgICAgICAgICAgICAgfSk7CiAgICAgICAgICAgIH07CiAgICAgICAgICAgIGZ1bmN0aW9uIGRvd25sb2FkRmlsZUF3YWl0KHVybCkgewogICAgICAgICAgICAgICAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsKICAgICAgICAgICAgICAgICAgICBjb25zdCBpZCA9IHJlcXVlc3RJZCgiZG93bmxvYWRGaWxlQXdhaXQiKTsKICAgICAgICAgICAgICAgICAgICBKU0JyaWRnZUNhbGxiYWNrc1tpZF0gPSB7IHJlc29sdmUsIHJlamVjdCB9OwogICAgICAgICAgICAgICAgICAgIGphdmEucmVxdWVzdCgiZG93bmxvYWRGaWxlQXdhaXQiLCBbU3RyaW5nKHVybCldLCBpZCk7CiAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgfTsKICAgICAgICAgICAgZnVuY3Rpb24gcmVhZFR4dEZpbGVBd2FpdChwYXRoKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgICAgICAgICAgICAgICAgIGNvbnN0IGlkID0gcmVxdWVzdElkKCJyZWFkVHh0RmlsZUF3YWl0Iik7CiAgICAgICAgICAgICAgICAgICAgSlNCcmlkZ2VDYWxsYmFja3NbaWRdID0geyByZXNvbHZlLCByZWplY3QgfTsKICAgICAgICAgICAgICAgICAgICBqYXZhLnJlcXVlc3QoInJlYWRUeHRGaWxlQXdhaXQiLCBbU3RyaW5nKHBhdGgpXSwgaWQpOwogICAgICAgICAgICAgICAgfSk7CiAgICAgICAgICAgIH07CiAgICAgICAgICAgIGZ1bmN0aW9uIGltcG9ydFNjcmlwdEF3YWl0KHVybCkgewogICAgICAgICAgICAgICAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsKICAgICAgICAgICAgICAgICAgICBjb25zdCBpZCA9IHJlcXVlc3RJZCgiaW1wb3J0U2NyaXB0QXdhaXQiKTsKICAgICAgICAgICAgICAgICAgICBKU0JyaWRnZUNhbGxiYWNrc1tpZF0gPSB7IHJlc29sdmUsIHJlamVjdCB9OwogICAgICAgICAgICAgICAgICAgIGphdmEucmVxdWVzdCgiaW1wb3J0U2NyaXB0QXdhaXQiLCBbU3RyaW5nKHVybCldLCBpZCk7CiAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgfTsKICAgICAgICAgICAgZnVuY3Rpb24gZ2V0U3RyaW5nQXdhaXQoLi4uYXJncykgewogICAgICAgICAgICAgICAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlLCByZWplY3QpID0+IHsKICAgICAgICAgICAgICAgICAgICBjb25zdCBpZCA9IHJlcXVlc3RJZCgiZ2V0U3RyaW5nQXdhaXQiKTsKICAgICAgICAgICAgICAgICAgICBKU0JyaWRnZUNhbGxiYWNrc1tpZF0gPSB7IHJlc29sdmUsIHJlamVjdCB9OwogICAgICAgICAgICAgICAgICAgIGphdmEucmVxdWVzdCgiZ2V0U3RyaW5nQXdhaXQiLCBwYXJhbXMoYXJncyksIGlkKTsKICAgICAgICAgICAgICAgIH0pOwogICAgICAgICAgICB9OwogICAgICAgICAgICB3aW5kb3cuJEpTQnJpZGdlUmVzdWx0ID0gZnVuY3Rpb24oaWQsIHN1Y2Nlc3MpIHsKICAgICAgICAgICAgICAgIGNvbnN0IGNhbGxCYWNrID0gSlNCcmlkZ2VDYWxsYmFja3NbaWRdOwogICAgICAgICAgICAgICAgaWYgKGNhbGxCYWNrKSB7CiAgICAgICAgICAgICAgICAgICAgY29uc3QgcmVzdWx0ID0gY2FjaGUuZ2V0RnJvbU1lbW9yeShpZCk7CiAgICAgICAgICAgICAgICAgICAgaWYgKHN1Y2Nlc3MpIHsKICAgICAgICAgICAgICAgICAgICAgICAgY2FsbEJhY2sucmVzb2x2ZShyZXN1bHQpOwogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNhbGxCYWNrLnJlamVjdChyZXN1bHQpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBkZWxldGUgSlNCcmlkZ2VDYWxsYmFja3NbaWRdOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9OyIiIi50cmltSW5kZW50KCkKICAgICAgICB9CgogICAgICAgIHZhbCBKU19JTkpFQ1RJT04yIGJ5IGxhenkgeyAiIiIKICAgICAgICAgICAgY29uc3QgcmVxdWVzdElkID0gbiA9PiAncmVxXycgKyBuICsgJ18nICsgRGF0ZS5ub3coKSArICdfJyArIE1hdGgucmFuZG9tKCkudG9TdHJpbmcoMzYpLnNsaWNlKC0zKTsKICAgICAgICAgICAgY29uc3QgSlNCcmlkZ2VDYWxsYmFja3MgPSB7fTsKICAgICAgICAgICAgY29uc3QgamF2YSA9IHdpbmRvdy4kbmFtZUphdmE7CiAgICAgICAgICAgIGRlbGV0ZSB3aW5kb3cuJG5hbWVKYXZhOwogICAgICAgICAgICBjb25zdCBjYWNoZSA9IHdpbmRvdy4kbmFtZUNhY2hlOwogICAgICAgICAgICBkZWxldGUgd2luZG93LiRuYW1lQ2FjaGU7CiAgICAgICAgICAgIGZ1bmN0aW9uIHJ1bihqc0NvZGUpIHsKICAgICAgICAgICAgICAgIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICAgICAgICAgICAgICAgICAgY29uc3QgaWQgPSByZXF1ZXN0SWQoInJ1biIpOwogICAgICAgICAgICAgICAgICAgIEpTQnJpZGdlQ2FsbGJhY2tzW2lkXSA9IHsgcmVzb2x2ZSwgcmVqZWN0IH07CiAgICAgICAgICAgICAgICAgICAgamF2YS5yZXF1ZXN0KCJydW4iLCBbU3RyaW5nKGpzQ29kZSldLCBpZCk7CiAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgfTsKICAgICAgICAgICAgd2luZG93LiRKU0JyaWRnZVJlc3VsdCA9IGZ1bmN0aW9uKGlkLCBzdWNjZXNzKSB7CiAgICAgICAgICAgICAgICBjb25zdCBjYWxsQmFjayA9IEpTQnJpZGdlQ2FsbGJhY2tzW2lkXTsKICAgICAgICAgICAgICAgIGlmIChjYWxsQmFjaykgewogICAgICAgICAgICAgICAgICAgIGNvbnN0IHJlc3VsdCA9IGNhY2hlLmdldEZyb21NZW1vcnkoaWQpOwogICAgICAgICAgICAgICAgICAgIGlmIChzdWNjZXNzKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNhbGxCYWNrLnJlc29sdmUocmVzdWx0KTsKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICBjYWxsQmFjay5yZWplY3QocmVzdWx0KTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgZGVsZXRlIEpTQnJpZGdlQ2FsbGJhY2tzW2lkXTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfTsiIiIudHJpbUluZGVudCgpCiAgICAgICAgfQoKICAgICAgICB2YWwgYmFzaWNKcyBieSBsYXp5IHsgIiIiCiAgICAgICAgICAgIChmdW5jdGlvbigpIHsKICAgICAgICAgICAgaWYgKHNjcmVlbi5vcmllbnRhdGlvbikgewogICAgICAgICAgICAgICAgc2NyZWVuLm9yaWVudGF0aW9uLmxvY2sgPSBmdW5jdGlvbihvcmllbnRhdGlvbikgewogICAgICAgICAgICAgICAgICAgIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSwgcmVqZWN0KSA9PiB7CiAgICAgICAgICAgICAgICAgICAgICAgIHdpbmRvdy4kbmFtZUJhc2ljLmxvY2tPcmllbnRhdGlvbihvcmllbnRhdGlvbik7CiAgICAgICAgICAgICAgICAgICAgICAgIHJlc29sdmUoKQogICAgICAgICAgICAgICAgICAgIH0pOwogICAgICAgICAgICAgICAgfTsKICAgICAgICAgICAgICAgIHNjcmVlbi5vcmllbnRhdGlvbi51bmxvY2sgPSBmdW5jdGlvbigpIHsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgICAgICAgICAgICAgICAgICAgICB3aW5kb3cuJG5hbWVCYXNpYy5sb2NrT3JpZW50YXRpb24oJ3VubG9jaycpOwogICAgICAgICAgICAgICAgICAgICAgICByZXNvbHZlKCkKICAgICAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgICAgIH07CiAgICAgICAgICAgIH07CiAgICAgICAgICAgIHdpbmRvdy5jbG9zZSA9IGZ1bmN0aW9uKCkgewogICAgICAgICAgICAgICAgd2luZG93LiRuYW1lQmFzaWMub25DbG9zZVJlcXVlc3RlZCgpOwogICAgICAgICAgICB9OwogICAgICAgICAgICB9KSgpOyIiIi50cmltSW5kZW50KCkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.help.webView
+
+import android.webkit.JavascriptInterface
+import android.webkit.WebView
+import androidx.appcompat.app.AppCompatActivity
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.data.entities.BaseSource
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.CacheManager
+import io.legado.app.model.analyzeRule.AnalyzeRule.Companion.setCoroutineContext
+import io.legado.app.ui.rss.read.RssJsExtensions
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.lang.ref.WeakReference
+import java.util.UUID
+
+@Suppress("unused")
+class WebJsExtensions(
+    source: BaseSource,
+    activity: AppCompatActivity?,
+    webView: WebView,
+    bookType: Int = 0,
+    callback: Callback? = null,
+    private val requestLifecycle: WebViewRequestLifecycle? = null
+): RssJsExtensions(activity, source, bookType) {
+    private val callbackRef: WeakReference<Callback> = WeakReference(callback)
+    private val webViewRef: WeakReference<WebView?> = WeakReference(webView)
+
+    interface Callback {
+        fun upConfig(config: String)
+    }
+
+    @JavascriptInterface
+    fun upConfig(config: String) {
+        val page = requestLifecycle?.currentPage()
+        if (requestLifecycle != null && page == null) return
+        if (page == null) {
+            callbackRef.get()?.upConfig(config)
+            return
+        }
+        page.scope.launch(Dispatchers.Main) {
+            if (page.isCurrent) callbackRef.get()?.upConfig(config)
+        }
+    }
+
+    /**
+     * 由软件主动注入的js函数调用
+     */
+    @JavascriptInterface
+    fun request(funName: String, jsParam: Array<String?>, id: String) {
+        val page = requestLifecycle?.currentPage()
+        if (requestLifecycle != null && page == null) return
+        val requestScope = page?.scope ?: activityRef.get()?.lifecycleScope ?: return
+        requestScope.launch(Dispatchers.Main) {
+            if (page != null && !page.isCurrent) return@launch
+            try {
+                val data = withContext(Dispatchers.IO) {
+                    val params = Array(6) { i -> jsParam.getOrNull(i) }
+                    val p0 = params[0]
+                    val p1 = params[1]
+                    val p2 = params[2]
+                    val p3 = params[3]
+                    val p4 = params[4]
+                    val p5 = params[5]
+                    when (funName) {
+                        "run" -> {
+                            analyzeRule.setCoroutineContext(coroutineContext)
+                                .evalJS(
+                                    p0 ?: throw NoStackTraceException("error null")
+                                ).toString()
+                        }
+                        "ajaxAwait" -> {
+                            ajax(
+                                p0 ?: throw NoStackTraceException("error url null"),
+                                p1?.toLongOrNull()
+                            ).toString()
+                        }
+                        "connectAwait" -> {
+                            connect(
+                                p0 ?: throw NoStackTraceException("error url null"),
+                                p1,
+                                p2?.toIntOrNull()
+                            )
+                        }
+                        "getAwait" -> {
+                            get(
+                                p0 ?: throw NoStackTraceException("error url null"),
+                                p1 ?: throw NoStackTraceException("error header null"),
+                                p2?.toIntOrNull()
+                            )
+                        }
+                        "headAwait" -> {
+                            head(
+                                p0 ?: throw NoStackTraceException("error url null"),
+                                p1 ?: throw NoStackTraceException("error header null"),
+                                p2?.toIntOrNull()
+                            )
+                        }
+                        "postAwait" -> {
+                            post(
+                                p0 ?: throw NoStackTraceException("error url null"),
+                                p1 ?: throw NoStackTraceException("error body null"),
+                                p2 ?: throw NoStackTraceException("error header null"),
+                                p3?.toIntOrNull()
+                            )
+                        }
+                        "webViewAwait" -> {
+                            webView(
+                                p0,
+                                p1,
+                                p2,
+                                p3.toBoolean()
+                            ).toString()
+                        }
+                        "webViewGetSourceAwait" -> {
+                            webViewGetSource(
+                                p0,
+                                p1,
+                                p2,
+                                p3 ?: throw NoStackTraceException("error sourceRegex null"),
+                                p4.toBoolean(),
+                                p5?.toLongOrNull() ?: 0
+                            ).toString()
+                        }
+                        "decryptStrAwait" -> {
+                            createSymmetricCrypto(
+                                p0 ?: throw NoStackTraceException("error transformation null"),
+                                p1 ?: throw NoStackTraceException("error key null"),
+                                p2
+                            ).decryptStr(p3 ?: throw NoStackTraceException("error data null"))
+                        }
+                        "encryptBase64Await" -> {
+                            createSymmetricCrypto(
+                                p0 ?: throw NoStackTraceException("error transformation null"),
+                                p1 ?: throw NoStackTraceException("error key null"),
+                                p2
+                            ).encryptBase64(p3 ?: throw NoStackTraceException("error data null"))
+                        }
+                        "encryptHexAwait" -> {
+                            createSymmetricCrypto(
+                                p0 ?: throw NoStackTraceException("error transformation null"),
+                                p1 ?: throw NoStackTraceException("error key null"),
+                                p2
+                            ).encryptHex(p3 ?: throw NoStackTraceException("error data null"))
+                        }
+                        "createSignHexAwait" -> {
+                            createSign(p0 ?: throw NoStackTraceException("error algorithm null"))
+                                .setPublicKey(p1 ?: throw NoStackTraceException("error publicKey null"))
+                                .setPrivateKey(p2 ?: throw NoStackTraceException("error privateKey null"))
+                                .signHex(p3 ?: throw NoStackTraceException("error data null"))
+                        }
+                        "downloadFileAwait" -> {
+                            downloadFile(p0 ?: throw NoStackTraceException("error url null"))
+                        }
+                        "readTxtFileAwait" -> {
+                            readTxtFile(p0 ?: throw NoStackTraceException("error path null"))
+                        }
+                        "importScriptAwait" -> {
+                            importScript(p0 ?: throw NoStackTraceException("error path null"))
+                        }
+                        "getStringAwait" -> {
+                            analyzeRule.setCoroutineContext(coroutineContext)
+                                .getString(p0, p1)
+                        }
+                        else -> throw NoStackTraceException("error funName")
+                    }
+                }
+                if (page != null && !page.isCurrent) return@launch
+                CacheManager.putMemory(id, data)
+                webViewRef.get()?.evaluateJavascript("window.$JSBridgeResult(${GSON.toJson(id)}, true);", null)
+            } catch (error: CancellationException) {
+                throw error
+            } catch (error: Throwable) {
+                if (page != null && !page.isCurrent) return@launch
+                CacheManager.putMemory(id, error.localizedMessage ?: "err")
+                webViewRef.get()?.evaluateJavascript("window.$JSBridgeResult(${GSON.toJson(id)}, false);", null)
+            }
+        }
+    }
+    @JavascriptInterface
+    fun toast(msg: String?) {
+        super.toast(msg)
+    }
+    @JavascriptInterface
+    fun longToast(msg: String?) {
+        super.longToast(msg)
+    }
+    @JavascriptInterface
+    fun log(msg: String?): String {
+        return super.log(msg).toString()
+    }
+    @JavascriptInterface
+    @JvmOverloads
+    fun ajax(url: String, callTimeout: Int = 9000): String? {
+        return super.ajax(url, callTimeout.toLong())
+    }
+    @JavascriptInterface
+    @JvmOverloads
+    fun connect(urlStr: String, header: String? = null, callTimeout: Int? = 9000): String {
+        return super.connect(urlStr, header, callTimeout?.toLong()).toString()
+    }
+    @JavascriptInterface
+    @JvmOverloads
+    fun get(urlStr: String, header: String, timeout: Int? = 9000): String {
+        val headers = GSON.fromJsonObject<Map<String, String>>(header).getOrNull() ?: emptyMap()
+        return super.get(urlStr, headers, timeout).body()
+    }
+    @JavascriptInterface
+    @JvmOverloads
+    fun post(urlStr: String, body: String, header: String, timeout: Int? = 9000): String {
+        val headers = GSON.fromJsonObject<Map<String, String>>(header).getOrNull() ?: emptyMap()
+        return super.post(urlStr, body, headers, timeout).body()
+    }
+    @JavascriptInterface
+    @JvmOverloads
+    fun head(urlStr: String, header: String, timeout: Int? = 9000): String {
+        val headers = GSON.fromJsonObject<Map<String, String>>(header).getOrNull() ?: emptyMap()
+        return GSON.toJson(super.head(urlStr, headers, timeout).headers())
+    }
+    @JavascriptInterface
+    fun getStringList(rule: String?, mContent: String? = null, isUrl: Boolean = false): List<String>? {
+        return super.getStringList(rule, mContent, isUrl)
+    }
+    @JavascriptInterface
+    fun getString(ruleStr: String?, mContent: String? = null, isUrl: Boolean = false): String {
+        return super.getString(ruleStr, mContent, isUrl)
+    }
+
+    companion object{
+        private fun getRandomLetter(): Char {
+            val letters = "abcdefghijklmnopqrstuvwxyz"
+            return letters.random()
+        }
+        val uuid by lazy {
+            UUID.randomUUID().toString().replace('-', getRandomLetter()).chunked(6)
+        }
+        val uuid2 by lazy {
+            UUID.randomUUID().toString().replace('-', getRandomLetter()).chunked(6)
+        }
+        val nameUrl by lazy { "https://" + uuid[0] + ".com/" + uuid2[0] + ".js" }
+        val nameJava by lazy { getRandomLetter() + uuid[1] + uuid2[1] }
+        val nameCache by lazy { getRandomLetter() + uuid[2] + uuid2[2] }
+        val nameSource by lazy { getRandomLetter() + uuid[3] + uuid2[3] }
+        val nameBasic by lazy { getRandomLetter() + uuid[4] + uuid2[4] }
+        val JSBridgeResult by lazy { getRandomLetter() + uuid[5] + uuid2[5] }
+        val JS_URL by lazy {
+            "<script src=\"$nameUrl\"></script>"
+        }
+
+        val getInjectionString = "try{var cache=$nameCache,source=$nameSource,java=$nameJava;}catch(e){}"
+
+        val JS_INJECTION by lazy { """
+            const requestId = n => 'req_' + n + '_' + Date.now() + '_' + Math.random().toString(36).slice(-3);
+            const params = a => a.map(p => p != null && typeof p.toString === 'function' ? p.toString() : null);
+            const JSBridgeCallbacks = {};
+            const java = window.$nameJava;
+            delete window.$nameJava;
+            const source = window.$nameSource;
+            delete window.$nameSource;
+            const cache = window.$nameCache;
+            delete window.$nameCache;
+            function run(jsCode) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("run");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("run", [String(jsCode)], id);
+                });
+            };
+            function ajaxAwait(...args) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("ajaxAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("ajaxAwait", params(args), id);
+                });
+            };
+            function connectAwait(...args) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("connectAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("connectAwait", params(args), id);
+                });
+            };
+            function getAwait(...args) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("getAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("getAwait", params(args), id);
+                });
+            };
+            function headAwait(...args) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("headAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("headAwait", params(args), id);
+                });
+            };
+            function postAwait(...args) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("postAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("postAwait", params(args), id);
+                });
+            };
+            function webViewAwait(...args) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("webViewAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("webViewAwait", params(args), id);
+                });
+            };
+            function webViewGetSourceAwait(...args) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("webViewGetSourceAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("webViewGetSourceAwait", params(args), id);
+                });
+            }
+            function decryptStrAwait(...args) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("decryptStrAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("decryptStrAwait", params(args), id);
+                });
+            };
+            function encryptBase64Await(...args) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("encryptBase64Await");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("encryptBase64Await", params(args), id);
+                });
+            };
+            function encryptHexAwait(...args) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("encryptHexAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("encryptHexAwait", params(args), id);
+                });
+            };
+            function createSignHexAwait(...args) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("createSignHexAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("createSignHexAwait", params(args), id);
+                });
+            };
+            function downloadFileAwait(url) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("downloadFileAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("downloadFileAwait", [String(url)], id);
+                });
+            };
+            function readTxtFileAwait(path) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("readTxtFileAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("readTxtFileAwait", [String(path)], id);
+                });
+            };
+            function importScriptAwait(url) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("importScriptAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("importScriptAwait", [String(url)], id);
+                });
+            };
+            function getStringAwait(...args) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("getStringAwait");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("getStringAwait", params(args), id);
+                });
+            };
+            window.$JSBridgeResult = function(id, success) {
+                const callBack = JSBridgeCallbacks[id];
+                if (callBack) {
+                    const result = cache.getFromMemory(id);
+                    if (success) {
+                        callBack.resolve(result);
+                    } else {
+                        callBack.reject(result);
+                    }
+                    delete JSBridgeCallbacks[id];
+                }
+            };""".trimIndent()
+        }
+
+        val JS_INJECTION2 by lazy { """
+            const requestId = n => 'req_' + n + '_' + Date.now() + '_' + Math.random().toString(36).slice(-3);
+            const JSBridgeCallbacks = {};
+            const java = window.$nameJava;
+            delete window.$nameJava;
+            const cache = window.$nameCache;
+            delete window.$nameCache;
+            function run(jsCode) {
+                return new Promise((resolve, reject) => {
+                    const id = requestId("run");
+                    JSBridgeCallbacks[id] = { resolve, reject };
+                    java.request("run", [String(jsCode)], id);
+                });
+            };
+            window.$JSBridgeResult = function(id, success) {
+                const callBack = JSBridgeCallbacks[id];
+                if (callBack) {
+                    const result = cache.getFromMemory(id);
+                    if (success) {
+                        callBack.resolve(result);
+                    } else {
+                        callBack.reject(result);
+                    }
+                    delete JSBridgeCallbacks[id];
+                }
+            };""".trimIndent()
+        }
+
+        val basicJs by lazy { """
+            (function() {
+            if (screen.orientation) {
+                screen.orientation.lock = function(orientation) {
+                    return new Promise((resolve, reject) => {
+                        window.$nameBasic.lockOrientation(orientation);
+                        resolve()
+                    });
+                };
+                screen.orientation.unlock = function() {
+                    return new Promise((resolve, reject) => {
+                        window.$nameBasic.lockOrientation('unlock');
+                        resolve()
+                    });
+                };
+            };
+            window.close = function() {
+                window.$nameBasic.onCloseRequested();
+            };
+            })();""".trimIndent()
+        }
+    }
+}

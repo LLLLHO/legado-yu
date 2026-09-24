@@ -1,1 +1,289 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCmltcG9ydCBvcmcuanNvdXAuSnNvdXAKaW1wb3J0IG9yZy5qc291cC5ub2Rlcy5FbGVtZW50CmltcG9ydCBvcmcuanNvdXAubm9kZXMuTm9kZQppbXBvcnQgb3JnLmpzb3VwLm5vZGVzLlRleHROb2RlCmltcG9ydCBqYXZhLnRleHQuQnJlYWtJdGVyYXRvcgppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKLyoqIERlY29yYXRlcyB0ZXh0IGJlZm9yZSBwYWdpbmF0aW9uLiBPcmlnaW5hbCB3b3JkcywgYmxvY2sgYXR0cmlidXRlcyBhbmQgcmVzb3VyY2UgVVJMcyBzdXJ2aXZlLiAqLwpvYmplY3QgSGlnaGxpZ2h0RG9jdW1lbnQgewogICAgcHJpdmF0ZSB2YWwgZXhjbHVkZWQgPSBzZXRPZigic2NyaXB0IiwgInN0eWxlIiwgIm5vc2NyaXB0IiwgInRlbXBsYXRlIiwgInN2ZyIsICJtYXRoIiwKICAgICAgICAicnQiLCAicnAiLCAidGV4dGFyZWEiLCAiaWZyYW1lIiwgIm9iamVjdCIsICJhdWRpbyIsICJ2aWRlbyIpCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgQmxvY2sodmFsIHBhcmVudDogRWxlbWVudCwgdmFsIG5vZGVzOiBMaXN0PE5vZGU+LCB2YWwgdGV4dDogU3RyaW5nLCB2YWwgc3RhcnQ6IEludCwgdmFsIHRpdGxlOiBCb29sZWFuKQoKICAgIGZ1biBhcHBseSgKICAgICAgICBodG1sOiBTdHJpbmcsCiAgICAgICAgcnVsZXM6IExpc3Q8SGlnaGxpZ2h0UnVsZT4sCiAgICAgICAgcGFsZXR0ZTogSGlnaGxpZ2h0U3R5bGUuUGFsZXR0ZSA9IEhpZ2hsaWdodFN0eWxlLlBhbGV0dGUoKSwKICAgICAgICBhc3NldFVybDogKFN0cmluZykgLT4gU3RyaW5nCiAgICApOiBTdHJpbmcgewogICAgICAgIGlmIChydWxlcy5ub25lIHsgaXQuZW5hYmxlZCB9KSByZXR1cm4gaHRtbAogICAgICAgIHZhbCBkb2N1bWVudCA9IEpzb3VwLnBhcnNlKGh0bWwpCiAgICAgICAgaWYgKGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJsZWdhZG8tcmVlZGVuLWhpZ2hsaWdodC1zdHlsZSIpICE9IG51bGwpIHJldHVybiBodG1sCiAgICAgICAgZG9jdW1lbnQub3V0cHV0U2V0dGluZ3MoKS5wcmV0dHlQcmludChmYWxzZSkKICAgICAgICB2YWwgYmxvY2tzID0gYXJyYXlMaXN0T2Y8QmxvY2s+KCkKICAgICAgICB2YWwgY2hhcHRlclRleHQgPSBTdHJpbmdCdWlsZGVyKCkKICAgICAgICBmdW4gY29sbGVjdChwYXJlbnQ6IEVsZW1lbnQsIGRlcHRoOiBJbnQpIHsKICAgICAgICAgICAgaWYgKHBhcmVudC5ub3JtYWxOYW1lKCkgaW4gZXhjbHVkZWQgfHwgZGVwdGggPiAxMjggfHwgY2hhcHRlclRleHQubGVuZ3RoID4gMiAqIDEwMjQgKiAxMDI0KSByZXR1cm4KICAgICAgICAgICAgdmFsIGlubGluZSA9IGFycmF5TGlzdE9mPE5vZGU+KCkKICAgICAgICAgICAgZnVuIGZsdXNoKCkgewogICAgICAgICAgICAgICAgaWYgKGlubGluZS5pc0VtcHR5KCkpIHJldHVybgogICAgICAgICAgICAgICAgdmFsIHRleHQgPSBpbmxpbmUuam9pblRvU3RyaW5nKCIiKSB7IHZpc2libGVUZXh0KGl0KSB9CiAgICAgICAgICAgICAgICBpZiAodGV4dC5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoY2hhcHRlclRleHQuaXNOb3RFbXB0eSgpKSBjaGFwdGVyVGV4dC5hcHBlbmQoJ1xuJykKICAgICAgICAgICAgICAgICAgICB2YWwgdGl0bGUgPSBwYXJlbnQubm9ybWFsTmFtZSgpIGluIHNldE9mKCJoMSIsICJoMiIsICJoMyIsICJoNCIsICJoNSIsICJoNiIpIHx8CiAgICAgICAgICAgICAgICAgICAgICAgIHBhcmVudC5hdHRyKCJkYXRhLXJlYWRlci1raW5kIikgPT0gInRpdGxlIiB8fCBwYXJlbnQuaGFzQ2xhc3MoInJlYWRlci1jaGFwdGVyLXRpdGxlIikKICAgICAgICAgICAgICAgICAgICBibG9ja3MuYWRkKEJsb2NrKHBhcmVudCwgaW5saW5lLnRvTGlzdCgpLCB0ZXh0LCBjaGFwdGVyVGV4dC5sZW5ndGgsIHRpdGxlKSkKICAgICAgICAgICAgICAgICAgICBjaGFwdGVyVGV4dC5hcHBlbmQodGV4dCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlubGluZS5jbGVhcigpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcGFyZW50LmNoaWxkTm9kZXMoKS5mb3JFYWNoIHsgbm9kZSAtPgogICAgICAgICAgICAgICAgaWYgKG5vZGUgaXMgRWxlbWVudCAmJiBub2RlLmlzQmxvY2sgJiYgbm9kZS5ub3JtYWxOYW1lKCkgIWluIGV4Y2x1ZGVkKSB7CiAgICAgICAgICAgICAgICAgICAgZmx1c2goKQogICAgICAgICAgICAgICAgICAgIGNvbGxlY3Qobm9kZSwgZGVwdGggKyAxKQogICAgICAgICAgICAgICAgfSBlbHNlIGlubGluZS5hZGQobm9kZSkKICAgICAgICAgICAgfQogICAgICAgICAgICBmbHVzaCgpCiAgICAgICAgfQogICAgICAgIGNvbGxlY3QoZG9jdW1lbnQuYm9keSgpLCAwKQogICAgICAgIGlmIChjaGFwdGVyVGV4dC5sZW5ndGggPiAyICogMTAyNCAqIDEwMjQpIHJldHVybiBodG1sCiAgICAgICAgdmFsIGFsbE1hdGNoZXMgPSBIaWdobGlnaHRNYXRjaGVyKHJ1bGVzLmZpbHRlck5vdCB7IGl0LnRpdGxlT25seSB9KS5tYXRjaGVzKGNoYXB0ZXJUZXh0LnRvU3RyaW5nKCkpCiAgICAgICAgdmFsIHRpdGxlcyA9IEhpZ2hsaWdodE1hdGNoZXIocnVsZXMuZmlsdGVyIHsgaXQudGl0bGVPbmx5IH0pCiAgICAgICAgdmFsIHVzZWQgPSBoYXNoU2V0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIG9yZGVyID0gcnVsZXMud2l0aEluZGV4KCkuYXNzb2NpYXRlIHsgaXQudmFsdWUuaWQgdG8gaXQuaW5kZXggfQogICAgICAgIHZhbCBjbGFzc2VzID0gcnVsZXMubWFwSW5kZXhlZCB7IGluZGV4LCBydWxlIC0+IHJ1bGUuaWQgdG8gImxlZ2Fkby1oaWdobGlnaHQtIiArIGluZGV4IH0udG9NYXAoKQogICAgICAgIHZhbCBsYXlvdXRzID0gcnVsZXMubWFwTm90TnVsbCB7IHJ1bGUgLT4KICAgICAgICAgICAgSGlnaGxpZ2h0U3R5bGUuaW5saW5lTGF5b3V0KHJ1bGUsIHBhbGV0dGUpPy5sZXQgeyBydWxlLmlkIHRvIGl0IH0KICAgICAgICB9LnRvTWFwKCkKICAgICAgICB2YWwgbGluZUJyZWFrcyBieSBsYXp5KExhenlUaHJlYWRTYWZldHlNb2RlLk5PTkUpIHsgQnJlYWtJdGVyYXRvci5nZXRMaW5lSW5zdGFuY2UoTG9jYWxlLlJPT1QpIH0KICAgICAgICBmb3IgKGJsb2NrIGluIGJsb2NrcykgewogICAgICAgICAgICB2YWwgbWF0Y2hlcyA9IChhbGxNYXRjaGVzLmZpbHRlciB7CiAgICAgICAgICAgICAgICBpdC5zdGFydCA8IGJsb2NrLnN0YXJ0ICsgYmxvY2sudGV4dC5sZW5ndGggJiYgaXQuZW5kID4gYmxvY2suc3RhcnQKICAgICAgICAgICAgfS5tYXAgewogICAgICAgICAgICAgICAgaXQuY29weShzdGFydCA9IG1heE9mKDAsIGl0LnN0YXJ0IC0gYmxvY2suc3RhcnQpLCBlbmQgPSBtaW5PZihibG9jay50ZXh0Lmxlbmd0aCwgaXQuZW5kIC0gYmxvY2suc3RhcnQpKQogICAgICAgICAgICB9ICsgaWYgKGJsb2NrLnRpdGxlKSB0aXRsZXMubWF0Y2hlcyhibG9jay50ZXh0LCB0cnVlKSBlbHNlIGVtcHR5TGlzdCgpKQogICAgICAgICAgICAgICAgLnNvcnRlZEJ5IHsgb3JkZXJbaXQucnVsZS5pZF0gfQogICAgICAgICAgICBpZiAobWF0Y2hlcy5pc0VtcHR5KCkpIGNvbnRpbnVlCiAgICAgICAgICAgIG1hdGNoZXMuZm9yRWFjaCB7IHVzZWQuYWRkKGl0LnJ1bGUuaWQpIH0KICAgICAgICAgICAgdmFsIHdob2xlID0gbWF0Y2hlcy5maWx0ZXIgeyBpdC5zdGFydCA9PSAwICYmIGl0LmVuZCA9PSBibG9jay50ZXh0Lmxlbmd0aCB9CiAgICAgICAgICAgIC8vIE9uZSBiYWNrZ3JvdW5kIGZvciBhIGNvbXBsZXRlIHBhcmFncmFwaC90aXRsZSwgaW5jbHVkaW5nIGl0cyBuZXN0ZWQgZW1waGFzaXMuCiAgICAgICAgICAgIHZhbCBlbnRpcmVQYXJlbnQgPSBibG9jay5ub2RlcyA9PSBibG9jay5wYXJlbnQuY2hpbGROb2RlcygpCiAgICAgICAgICAgIHZhbCBpbmxpbmVTdHlsZSA9IG1hdGNoZXMuYW55IHsKICAgICAgICAgICAgICAgIFJlZ2V4KCJcXGJkaXNwbGF5XFxzKjpcXHMqaW5saW5lXFxiIiwgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UpLmNvbnRhaW5zTWF0Y2hJbihpdC5ydWxlLnN0eWxlQ3NzVGV4dCkKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoZW50aXJlUGFyZW50ICYmICFpbmxpbmVTdHlsZSAmJiBtYXRjaGVzLmFsbCB7IGl0IGluIHdob2xlIH0pIHsKICAgICAgICAgICAgICAgIHdob2xlLmZvckVhY2ggeyBibG9jay5wYXJlbnQuYWRkQ2xhc3MoY2xhc3Nlcy5nZXRWYWx1ZShpdC5ydWxlLmlkKSkgfQogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgY3V0cyA9IChsaXN0T2YoMCwgYmxvY2sudGV4dC5sZW5ndGgpICsgbWF0Y2hlcy5mbGF0TWFwIHsgbGlzdE9mKGl0LnN0YXJ0LCBpdC5lbmQpIH0pLmRpc3RpbmN0KCkuc29ydGVkKCkKICAgICAgICAgICAgdmFsIG9yaWdpbmFscyA9IGJsb2NrLm5vZGVzLm1hcCB7IGl0LmNsb25lKCkgfQogICAgICAgICAgICB2YWwgc2VlbklkcyA9IGhhc2hTZXRPZjxTdHJpbmc+KCkKICAgICAgICAgICAgdmFsIHJlcGxhY2VtZW50ID0gYXJyYXlMaXN0T2Y8Tm9kZT4oKQogICAgICAgICAgICB2YWwgY29udGVudFN0YXJ0ID0gYmxvY2sudGV4dC5pbmRleE9mRmlyc3QgeyAhaXQuaXNXaGl0ZXNwYWNlKCkgfQogICAgICAgICAgICB2YWwgY29udGVudEVuZCA9IGJsb2NrLnRleHQuaW5kZXhPZkxhc3QgeyAhaXQuaXNXaGl0ZXNwYWNlKCkgfSArIDEKICAgICAgICAgICAgaWYgKG1hdGNoZXMuYW55IHsgaXQucnVsZS5pZCBpbiBsYXlvdXRzIH0pIGxpbmVCcmVha3Muc2V0VGV4dChibG9jay50ZXh0KQogICAgICAgICAgICB2YWwgYWN0aXZlUGFydHMgPSBjdXRzLnppcFdpdGhOZXh0IHsgc3RhcnQsIGVuZCAtPiBtYXRjaGVzLmZpbHRlciB7IGl0LnN0YXJ0IDw9IHN0YXJ0ICYmIGl0LmVuZCA+PSBlbmQgfSB9CiAgICAgICAgICAgIHZhbCBhcnR3b3JrUGFydHMgPSBhY3RpdmVQYXJ0cy5tYXAgeyBhY3RpdmUgLT4gYWN0aXZlLmZpbHRlciB7IGl0LnJ1bGUuaWQgaW4gbGF5b3V0cyB9IH0KICAgICAgICAgICAgdmFsIGdhcEJlZm9yZSA9IGFydHdvcmtQYXJ0cy5pbmRpY2VzLm1hcCB7IGluZGV4IC0+CiAgICAgICAgICAgICAgICBhcnR3b3JrUGFydHNbaW5kZXhdLmlzTm90RW1wdHkoKSAmJiBjdXRzW2luZGV4XSA+IGNvbnRlbnRTdGFydCAmJiBicmVha2FibGVHYXAoYmxvY2sudGV4dCwgY3V0c1tpbmRleF0sIGxpbmVCcmVha3MpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGdhcEFmdGVyID0gYXJ0d29ya1BhcnRzLmluZGljZXMubWFwIHsgaW5kZXggLT4KICAgICAgICAgICAgICAgIGFydHdvcmtQYXJ0c1tpbmRleF0uaXNOb3RFbXB0eSgpICYmIGN1dHNbaW5kZXggKyAxXSA8IGNvbnRlbnRFbmQgJiYgYnJlYWthYmxlR2FwKGJsb2NrLnRleHQsIGN1dHNbaW5kZXggKyAxXSwgbGluZUJyZWFrcykKICAgICAgICAgICAgfQogICAgICAgICAgICBmb3IgKGluZGV4IGluIDAgdW50aWwgY3V0cy5sYXN0SW5kZXgpIHsKICAgICAgICAgICAgICAgIHZhbCBzdGFydCA9IGN1dHNbaW5kZXhdCiAgICAgICAgICAgICAgICB2YWwgZW5kID0gY3V0c1tpbmRleCArIDFdCiAgICAgICAgICAgICAgICB2YWwgYWN0aXZlID0gYWN0aXZlUGFydHNbaW5kZXhdCiAgICAgICAgICAgICAgICBpZiAoYWN0aXZlLmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgIHZhciBsZWFkaW5nRW5kID0gc3RhcnQKICAgICAgICAgICAgICAgICAgICB2YXIgdHJhaWxpbmdTdGFydCA9IGVuZAogICAgICAgICAgICAgICAgICAgIGlmIChnYXBBZnRlci5nZXRPck51bGwoaW5kZXggLSAxKSA9PSB0cnVlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHdoaWxlIChsZWFkaW5nRW5kIDwgZW5kICYmIGNvbGxhcHNpYmxlU3BhY2UoYmxvY2sudGV4dFtsZWFkaW5nRW5kXSkpIGxlYWRpbmdFbmQrKwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAoZ2FwQmVmb3JlLmdldE9yTnVsbChpbmRleCArIDEpID09IHRydWUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgd2hpbGUgKHRyYWlsaW5nU3RhcnQgPiBzdGFydCAmJiBjb2xsYXBzaWJsZVNwYWNlKGJsb2NrLnRleHRbdHJhaWxpbmdTdGFydCAtIDFdKSkgdHJhaWxpbmdTdGFydC0tCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmIChsZWFkaW5nRW5kID09IHN0YXJ0ICYmIHRyYWlsaW5nU3RhcnQgPT0gZW5kKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHJlcGxhY2VtZW50LmFkZEFsbChzbGljZShvcmlnaW5hbHMsIHN0YXJ0LCBlbmQsIGJsb2NrLnRleHQubGVuZ3RoLCBzZWVuSWRzKSkKICAgICAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLy8gRXhpc3Rpbmcgd2hpdGVzcGFjZSBtdXN0IG93biB0aGUgZ2FwLiBBIHNlY29uZCBnZW5lcmF0ZWQKICAgICAgICAgICAgICAgICAgICAvLyBzZXBhcmF0b3IgY291bGQgcmVtYWluIGF0IHRoZSBuZXcgbGluZSBhZnRlciB0aGF0IHNwYWNlCiAgICAgICAgICAgICAgICAgICAgLy8gaGFzIGFscmVhZHkgd3JhcHBlZC4gS2VlcCBldmVyeSBzb3VyY2UgY2hhcmFjdGVyIGFuZCBpdHMKICAgICAgICAgICAgICAgICAgICAvLyBpbmxpbmUgbWFya3VwLCBsZXR0aW5nIENTUyBjb2xsYXBzZSB0aGUgb3JpZ2luYWwgc3BhY2UuCiAgICAgICAgICAgICAgICAgICAgdmFsIHNwYWNlQ3V0cyA9IGxpc3RPZihzdGFydCwgbGVhZGluZ0VuZCwgdHJhaWxpbmdTdGFydCwgZW5kKS5kaXN0aW5jdCgpLnNvcnRlZCgpCiAgICAgICAgICAgICAgICAgICAgc3BhY2VDdXRzLnppcFdpdGhOZXh0KCkuZm9yRWFjaCB7IChsZWZ0LCByaWdodCkgLT4KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG5vZGVzID0gc2xpY2Uob3JpZ2luYWxzLCBsZWZ0LCByaWdodCwgYmxvY2sudGV4dC5sZW5ndGgsIHNlZW5JZHMpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBzcGFjZSA9IEVsZW1lbnQoInNwYW4iKS5hdHRyKCJkYXRhLWxlZ2Fkby1oaWdobGlnaHQtc291cmNlLWdhcCIsICJ0cnVlIikKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHJpZ2h0IDw9IGxlYWRpbmdFbmQpIGFydHdvcmtQYXJ0c1tpbmRleCAtIDFdLmZvckVhY2ggewogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3BhY2UuYWRkQ2xhc3MoY2xhc3Nlcy5nZXRWYWx1ZShpdC5ydWxlLmlkKSArICItZ2FwLWFmdGVyIikKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBpZiAobGVmdCA+PSB0cmFpbGluZ1N0YXJ0KSBhcnR3b3JrUGFydHNbaW5kZXggKyAxXS5mb3JFYWNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNwYWNlLmFkZENsYXNzKGNsYXNzZXMuZ2V0VmFsdWUoaXQucnVsZS5pZCkgKyAiLWdhcC1iZWZvcmUiKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChzcGFjZS5jbGFzc05hbWVzKCkuaXNFbXB0eSgpKSByZXBsYWNlbWVudC5hZGRBbGwobm9kZXMpCiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgeyBub2Rlcy5mb3JFYWNoKHNwYWNlOjphcHBlbmRDaGlsZCk7IHJlcGxhY2VtZW50LmFkZChzcGFjZSkgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGVsc2UgewogICAgICAgICAgICAgICAgICAgIHZhbCBzcGFuID0gRWxlbWVudCgic3BhbiIpLmF0dHIoImRhdGEtbGVnYWRvLWhpZ2hsaWdodCIsICJ0cnVlIikKICAgICAgICAgICAgICAgICAgICBhY3RpdmUuZm9yRWFjaCB7IHNwYW4uYWRkQ2xhc3MoY2xhc3Nlcy5nZXRWYWx1ZShpdC5ydWxlLmlkKSkgfQogICAgICAgICAgICAgICAgICAgIHNsaWNlKG9yaWdpbmFscywgc3RhcnQsIGVuZCwgYmxvY2sudGV4dC5sZW5ndGgsIHNlZW5JZHMpLmZvckVhY2goc3Bhbjo6YXBwZW5kQ2hpbGQpCiAgICAgICAgICAgICAgICAgICAgdmFsIGFydHdvcmsgPSBhcnR3b3JrUGFydHNbaW5kZXhdCiAgICAgICAgICAgICAgICAgICAgaWYgKGFydHdvcmsuaXNFbXB0eSgpKSByZXBsYWNlbWVudC5hZGQoc3BhbikKICAgICAgICAgICAgICAgICAgICBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHNwYWNpbmcgPSBFbGVtZW50KCJzcGFuIikuYXR0cigiZGF0YS1sZWdhZG8taGlnaGxpZ2h0LXNwYWNpbmciLCAidHJ1ZSIpCiAgICAgICAgICAgICAgICAgICAgICAgIGFydHdvcmsuZm9yRWFjaCB7IHNwYWNpbmcuYWRkQ2xhc3MoY2xhc3Nlcy5nZXRWYWx1ZShpdC5ydWxlLmlkKSArICItc3BhY2luZyIpIH0KICAgICAgICAgICAgICAgICAgICAgICAgLy8gQXQgcGFyYWdyYXBoIGVkZ2VzIHRoZSBhcnR3b3JrIGNhbiB1c2UgdGhlIHBhZ2UgbWFyZ2luCiAgICAgICAgICAgICAgICAgICAgICAgIC8vIChhbmQgZmlyc3QtbGluZSBpbmRlbnQpLiBPbmx5IGludGVybmFsIG1hdGNoIGJvdW5kYXJpZXMKICAgICAgICAgICAgICAgICAgICAgICAgLy8gbmVlZCBzZXBhcmF0aW9uIGZyb20gbmVpZ2hib3JpbmcgdW5oaWdobGlnaHRlZCB0ZXh0LgogICAgICAgICAgICAgICAgICAgICAgICB2YWwgYm91bmRhcnlTdHlsZSA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChzdGFydCA8PSBjb250ZW50U3RhcnQpIGFwcGVuZCgibWFyZ2luLWxlZnQ6MCFpbXBvcnRhbnQ7IikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChlbmQgPj0gY29udGVudEVuZCkgYXBwZW5kKCJtYXJnaW4tcmlnaHQ6MCFpbXBvcnRhbnQ7IikKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoYm91bmRhcnlTdHlsZS5pc05vdEVtcHR5KCkpIHNwYWNpbmcuYXR0cigic3R5bGUiLCBib3VuZGFyeVN0eWxlKQogICAgICAgICAgICAgICAgICAgICAgICAvLyBBbiBpbmxpbmUgbWFyZ2luIHN1cnZpdmVzIHdoZW4gYSBtYXRjaCB3cmFwcyB0byB0aGUKICAgICAgICAgICAgICAgICAgICAgICAgLy8gbmV4dCBsaW5lLiBBIGdlbmVyYXRlZCwgY29sbGFwc2libGUgZ2FwIHVzZXMgdGhlIHNhbWUKICAgICAgICAgICAgICAgICAgICAgICAgLy8gYXJ0d29yayBzcGFjZSBpbnNpZGUgYSBsaW5lIGFuZCBkaXNhcHBlYXJzIGF0IGl0cyBlZGdlLgogICAgICAgICAgICAgICAgICAgICAgICAvLyBLZWVwIG1hcmdpbnMgYXQgbm9uYnJlYWtpbmcgYm91bmRhcmllcyAocHVuY3R1YXRpb24sCiAgICAgICAgICAgICAgICAgICAgICAgIC8vIHdvcmQgaW50ZXJpb3JzLCBOQlNQKSBzbyBkZWNvcmF0aW9uIGNhbm5vdCBzcGxpdCB0aGVtLgogICAgICAgICAgICAgICAgICAgICAgICBmdW4gZ2FwKHNpZGU6IFN0cmluZywgc291cmNlU3BhY2U6IEJvb2xlYW4pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNwYWNpbmcuYXR0cigiZGF0YS1sZWdhZG8taGlnaGxpZ2h0LWdhcC0kc2lkZSIsICJ0cnVlIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmICghc291cmNlU3BhY2UpIHNwYWNpbmcuYXBwZW5kRWxlbWVudCgic3BhbiIpLmF0dHIoImRhdGEtbGVnYWRvLWhpZ2hsaWdodC1nYXAiLCBzaWRlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5hdHRyKCJhcmlhLWhpZGRlbiIsICJ0cnVlIikKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoZ2FwQmVmb3JlW2luZGV4XSkgZ2FwKCJiZWZvcmUiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgYWN0aXZlUGFydHMuZ2V0T3JOdWxsKGluZGV4IC0gMSk/LmlzRW1wdHkoKSA9PSB0cnVlICYmIGNvbGxhcHNpYmxlU3BhY2UoYmxvY2sudGV4dFtzdGFydCAtIDFdKSkKICAgICAgICAgICAgICAgICAgICAgICAgc3BhY2luZy5hcHBlbmRDaGlsZChzcGFuKQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoZ2FwQWZ0ZXJbaW5kZXhdKSBnYXAoImFmdGVyIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFjdGl2ZVBhcnRzLmdldE9yTnVsbChpbmRleCArIDEpPy5pc0VtcHR5KCkgPT0gdHJ1ZSAmJiBjb2xsYXBzaWJsZVNwYWNlKGJsb2NrLnRleHRbZW5kXSkpCiAgICAgICAgICAgICAgICAgICAgICAgIHJlcGxhY2VtZW50LmFkZChzcGFjaW5nKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgZmlyc3QgPSBibG9jay5ub2Rlcy5maXJzdCgpCiAgICAgICAgICAgIHZhbCBpbnNldHMgPSBtYXRjaGVzLm1hcE5vdE51bGwgeyBsYXlvdXRzW2l0LnJ1bGUuaWRdPy5pbnNldCB9LmRpc3RpbmN0KCkKICAgICAgICAgICAgaWYgKGluc2V0cy5pc0VtcHR5KCkpIHJlcGxhY2VtZW50LmZvckVhY2ggeyBmaXJzdC5iZWZvcmUoaXQpIH0KICAgICAgICAgICAgZWxzZSB7CiAgICAgICAgICAgICAgICAvLyBBcnR3b3JrIG1heSB1c2UgdGhlIHJlYWRlcidzIGV4aXN0aW5nIHBhZ2UgbWFyZ2lucy4gUmVzZXJ2ZSBvbmx5CiAgICAgICAgICAgICAgICAvLyB0aGUgbWlzc2luZyBzcGFjZSBpbiBuYXJyb3ctbWFyZ2luIGxheW91dHMsIGtlZXBpbmcganVzdGlmaWVkIHRleHQKICAgICAgICAgICAgICAgIC8vIGFsaWduZWQgd2l0aCBvcmRpbmFyeSBwcm9zZSB3aGVuIHRoZSBjb25maWd1cmVkIG1hcmdpbnMgc3VmZmljZS4KICAgICAgICAgICAgICAgIHZhbCBpbnNldCA9ICJtYXgoJHtpbnNldHMuam9pblRvU3RyaW5nKCIsIil9KSIKICAgICAgICAgICAgICAgIHZhbCBmbG93ID0gRWxlbWVudCgic3BhbiIpLmF0dHIoImRhdGEtbGVnYWRvLWhpZ2hsaWdodC1mbG93IiwgInRydWUiKQogICAgICAgICAgICAgICAgICAgIC5hdHRyKCJzdHlsZSIsICJwYWRkaW5nLWxlZnQ6bWF4KDBweCxjYWxjKCRpbnNldCAtIHZhcigtLWxlZ2Fkby1oaWdobGlnaHQtcm9vbS1sZWZ0LDBweCkpKSFpbXBvcnRhbnQ7IiArCiAgICAgICAgICAgICAgICAgICAgICAgICJwYWRkaW5nLXJpZ2h0Om1heCgwcHgsY2FsYygkaW5zZXQgLSB2YXIoLS1sZWdhZG8taGlnaGxpZ2h0LXJvb20tcmlnaHQsMHB4KSkpIWltcG9ydGFudCIpCiAgICAgICAgICAgICAgICByZXBsYWNlbWVudC5mb3JFYWNoKGZsb3c6OmFwcGVuZENoaWxkKQogICAgICAgICAgICAgICAgZmlyc3QuYmVmb3JlKGZsb3cpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYmxvY2subm9kZXMuZm9yRWFjaChOb2RlOjpyZW1vdmUpCiAgICAgICAgfQogICAgICAgIGlmICh1c2VkLmlzRW1wdHkoKSkgcmV0dXJuIGh0bWwKICAgICAgICAvLyBDU1Mgb3JkZXIgaXMgdGhlIG1hbmFnZW1lbnQgb3JkZXIsIGluZGVwZW5kZW50IG9mIHdoaWNoIHBhcmFncmFwaCBmaXJzdCBtYXRjaGVkIGEgcnVsZS4KICAgICAgICB2YWwgY3NzID0gcnVsZXMuZmlsdGVyIHsgaXQuaWQgaW4gdXNlZCB9LmpvaW5Ub1N0cmluZygiXG4iKSB7IHJ1bGUgLT4KICAgICAgICAgICAgdmFsIHNlbGVjdG9yID0gIi4iICsgY2xhc3Nlcy5nZXRWYWx1ZShydWxlLmlkKQogICAgICAgICAgICBzZWxlY3RvciArICJ7IiArIEhpZ2hsaWdodFN0eWxlLmNzcyhydWxlLCBwYWxldHRlLCBhc3NldFVybCkgKyAifSIgKwogICAgICAgICAgICAgICAgbGF5b3V0c1tydWxlLmlkXT8ubGV0IHsgbGF5b3V0IC0+CiAgICAgICAgICAgICAgICAgICAgIiRzZWxlY3Rvci1zcGFjaW5ne21hcmdpbi1sZWZ0OiR7bGF5b3V0LnNwYWNlTGVmdH0haW1wb3J0YW50O21hcmdpbi1yaWdodDoke2xheW91dC5zcGFjZVJpZ2h0fSFpbXBvcnRhbnQ7IiArCiAgICAgICAgICAgICAgICAgICAgICAgICItLWxlZ2Fkby1oaWdobGlnaHQtZ2FwLWxlZnQ6JHtsYXlvdXQuc3BhY2VMZWZ0fTstLWxlZ2Fkby1oaWdobGlnaHQtZ2FwLXJpZ2h0OiR7bGF5b3V0LnNwYWNlUmlnaHR9O30iICsKICAgICAgICAgICAgICAgICAgICAgICAgIiRzZWxlY3Rvci1nYXAtYmVmb3Jley0tbGVnYWRvLXNvdXJjZS1nYXAtbGVmdDoke2xheW91dC5zcGFjZUxlZnR9O30iICsKICAgICAgICAgICAgICAgICAgICAgICAgIiRzZWxlY3Rvci1nYXAtYWZ0ZXJ7LS1sZWdhZG8tc291cmNlLWdhcC1yaWdodDoke2xheW91dC5zcGFjZVJpZ2h0fTt9IgogICAgICAgICAgICAgICAgfS5vckVtcHR5KCkKICAgICAgICB9CiAgICAgICAgZG9jdW1lbnQuaGVhZCgpLmFwcGVuZEVsZW1lbnQoInN0eWxlIikuYXR0cigiaWQiLCAibGVnYWRvLXJlZWRlbi1oaWdobGlnaHQtc3R5bGUiKS5hcHBlbmRUZXh0KAogICAgICAgICAgICBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyLlJlYWRlckFzc2V0UmVmZXJlbmNlcy5mb250Q3NzKGNzcykgKyAiXG4iICsgY3NzICsgaWYgKGxheW91dHMuaXNFbXB0eSgpKSAiIiBlbHNlCiAgICAgICAgICAgICAgICAiXG5bZGF0YS1sZWdhZG8taGlnaGxpZ2h0LWZsb3dde2Rpc3BsYXk6YmxvY2shaW1wb3J0YW50O2JveC1zaXppbmc6Ym9yZGVyLWJveCFpbXBvcnRhbnQ7IiArCiAgICAgICAgICAgICAgICAgICAgImxpbmUtaGVpZ2h0OnZhcigtLWxlZ2Fkby1oaWdobGlnaHQtbGluZS1ncmlkLGluaGVyaXQpIWltcG9ydGFudDsiICsKICAgICAgICAgICAgICAgICAgICAibWluLXdpZHRoOjAhaW1wb3J0YW50O2JyZWFrLWluc2lkZTphdXRvIWltcG9ydGFudDtwYWdlLWJyZWFrLWluc2lkZTphdXRvIWltcG9ydGFudDt9IiArCiAgICAgICAgICAgICAgICAgICAgIltkYXRhLWxlZ2Fkby1oaWdobGlnaHQtc3BhY2luZ117ZGlzcGxheTppbmxpbmUhaW1wb3J0YW50OyIgKwogICAgICAgICAgICAgICAgICAgICJib3gtZGVjb3JhdGlvbi1icmVhazpzbGljZSFpbXBvcnRhbnQ7LXdlYmtpdC1ib3gtZGVjb3JhdGlvbi1icmVhazpzbGljZSFpbXBvcnRhbnQ7fSIgKwogICAgICAgICAgICAgICAgICAgICJbZGF0YS1sZWdhZG8taGlnaGxpZ2h0LXNwYWNpbmddW2RhdGEtbGVnYWRvLWhpZ2hsaWdodC1nYXAtYmVmb3JlXXttYXJnaW4tbGVmdDowIWltcG9ydGFudDt9IiArCiAgICAgICAgICAgICAgICAgICAgIltkYXRhLWxlZ2Fkby1oaWdobGlnaHQtc3BhY2luZ11bZGF0YS1sZWdhZG8taGlnaGxpZ2h0LWdhcC1hZnRlcl17bWFyZ2luLXJpZ2h0OjAhaW1wb3J0YW50O30iICsKICAgICAgICAgICAgICAgICAgICAiW2RhdGEtbGVnYWRvLWhpZ2hsaWdodC1nYXA9YmVmb3JlXXt3b3JkLXNwYWNpbmc6dmFyKC0tbGVnYWRvLWhpZ2hsaWdodC1nYXAtbGVmdCkhaW1wb3J0YW50O30iICsKICAgICAgICAgICAgICAgICAgICAiW2RhdGEtbGVnYWRvLWhpZ2hsaWdodC1nYXA9YWZ0ZXJde3dvcmQtc3BhY2luZzp2YXIoLS1sZWdhZG8taGlnaGxpZ2h0LWdhcC1yaWdodCkhaW1wb3J0YW50O30iICsKICAgICAgICAgICAgICAgICAgICAiW2RhdGEtbGVnYWRvLWhpZ2hsaWdodC1zb3VyY2UtZ2FwXXtkaXNwbGF5OmlubGluZSFpbXBvcnRhbnQ7d29yZC1zcGFjaW5nOmNhbGModmFyKC0tbGVnYWRvLXNvdXJjZS1nYXAtbGVmdCwwcHgpICsgIiArCiAgICAgICAgICAgICAgICAgICAgInZhcigtLWxlZ2Fkby1zb3VyY2UtZ2FwLXJpZ2h0LDBweCkpIWltcG9ydGFudDt9IiArCiAgICAgICAgICAgICAgICAgICAgLy8gUmVzb2x2ZSBlbS9yZW0gYWdhaW5zdCB0aGUgcGFyZW50IGZvbnQgYmVmb3JlIHRoZSBnZW5lcmF0ZWQKICAgICAgICAgICAgICAgICAgICAvLyBzcGFjZSBpbmhlcml0cyB3b3JkLXNwYWNpbmcgd2l0aCBhIHplcm8td2lkdGggZm9udC4KICAgICAgICAgICAgICAgICAgICAiW2RhdGEtbGVnYWRvLWhpZ2hsaWdodC1nYXBdOjpiZWZvcmV7Y29udGVudDonICc7Zm9udC1zaXplOjAhaW1wb3J0YW50OyIgKwogICAgICAgICAgICAgICAgICAgICJsaW5lLWhlaWdodDowIWltcG9ydGFudDtsZXR0ZXItc3BhY2luZzowIWltcG9ydGFudDt3b3JkLXNwYWNpbmc6aW5oZXJpdCFpbXBvcnRhbnQ7d2hpdGUtc3BhY2U6bm9ybWFsIWltcG9ydGFudDt9IikKICAgICAgICByZXR1cm4gZG9jdW1lbnQub3V0ZXJIdG1sKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBicmVha2FibGVHYXAodGV4dDogU3RyaW5nLCBvZmZzZXQ6IEludCwgYnJlYWtzOiBCcmVha0l0ZXJhdG9yKTogQm9vbGVhbiB7CiAgICAgICAgLy8gT2xkZXIgcGxhdGZvcm0gbGluZS1icmVhayB0YWJsZXMgZG8gbm90IGFsbCByZWNvZ25pemUgdGhlIHNhbWUgam9pbmVycy4KICAgICAgICAvLyBHZW5lcmF0ZWQgd2hpdGVzcGFjZSBtdXN0IG5ldmVyIGN1dCBhbiBleHBsaWNpdCBnbHVlL2Vtb2ppIHNlcXVlbmNlLgogICAgICAgIHZhbCBnbHVlID0gIlx1MjA2MFx1RkVGRlx1MjAwRFx1MDBBMFx1MjAyRlx1MjAwN1x1MjAxMSIKICAgICAgICBpZiAob2Zmc2V0ID4gMCAmJiB0ZXh0W29mZnNldCAtIDFdIGluIGdsdWUgfHwgb2Zmc2V0IDwgdGV4dC5sZW5ndGggJiYgdGV4dFtvZmZzZXRdIGluIGdsdWUpIHJldHVybiBmYWxzZQogICAgICAgIC8vIElDVSdzIHJvb3QgbG9jYWxlIGdsdWVzIGN1cmx5IG9wZW5pbmcgcXVvdGVzIHRvIHRoZSBwcmVjZWRpbmcgdGV4dCwKICAgICAgICAvLyB1bmxpa2UgQ2hyb21pdW0ncyBDSksgd3JhcHBpbmcuIERvIG5vdCByZXRhaW4gYW4gYXJ0d29yayBtYXJnaW4gYXQKICAgICAgICAvLyB0aGF0IHZpc3VhbCBsaW5lIHN0YXJ0IGp1c3QgYmVjYXVzZSBwbGF0Zm9ybSBpdGVyYXRvciBkYXRhIGRpZmZlcnMuCiAgICAgICAgaWYgKG9mZnNldCA+IDAgJiYgb2Zmc2V0IDwgdGV4dC5sZW5ndGgpIHsKICAgICAgICAgICAgdmFsIG5leHQgPSB0ZXh0LmNvZGVQb2ludEF0KG9mZnNldCkKICAgICAgICAgICAgdmFsIHByZXZpb3VzID0gQ2hhcmFjdGVyLmdldFR5cGUodGV4dC5jb2RlUG9pbnRCZWZvcmUob2Zmc2V0KSkKICAgICAgICAgICAgaWYgKENoYXJhY3Rlci5nZXRUeXBlKG5leHQpID09IENoYXJhY3Rlci5JTklUSUFMX1FVT1RFX1BVTkNUVUFUSU9OLnRvSW50KCkgJiYKICAgICAgICAgICAgICAgIHByZXZpb3VzICE9IENoYXJhY3Rlci5TVEFSVF9QVU5DVFVBVElPTi50b0ludCgpICYmIHByZXZpb3VzICE9IENoYXJhY3Rlci5JTklUSUFMX1FVT1RFX1BVTkNUVUFUSU9OLnRvSW50KCkpIHJldHVybiB0cnVlCiAgICAgICAgICAgIC8vIE9sZGVyIElDVSB0YWJsZXMgYWxzbyBnbHVlIGEgY2xvc2luZyBxdW90ZSB0byBhIGZvbGxvd2luZyBDSksKICAgICAgICAgICAgLy8gbGV0dGVyLiBXZWJWaWV3IGNhbiB3cmFwIHRoZXJlOyBwdW5jdHVhdGlvbiBhbmQgY29tYmluaW5nIG1hcmtzCiAgICAgICAgICAgIC8vIG11c3Qgc3RpbGwga2VlcCB0aGVpciBub3JtYWwgbm9uYnJlYWtpbmcgYmVoYXZpb3IuIEJsb2NrIG5hbWVzCiAgICAgICAgICAgIC8vIGFsc28gY292ZXIgbmV3ZXIgQ0pLIGV4dGVuc2lvbnMgd2l0aG91dCBuZXdlciBBbmRyb2lkIEFQSSBjYWxscy4KICAgICAgICAgICAgaWYgKHByZXZpb3VzID09IENoYXJhY3Rlci5GSU5BTF9RVU9URV9QVU5DVFVBVElPTi50b0ludCgpICYmIENoYXJhY3Rlci5pc0xldHRlck9yRGlnaXQobmV4dCkpIHsKICAgICAgICAgICAgICAgIHZhbCBibG9jayA9IENoYXJhY3Rlci5Vbmljb2RlQmxvY2sub2YobmV4dCk/LnRvU3RyaW5nKCkub3JFbXB0eSgpCiAgICAgICAgICAgICAgICBpZiAoYmxvY2suc3RhcnRzV2l0aCgiQ0pLXyIpIHx8IGJsb2NrLnN0YXJ0c1dpdGgoIkhJUkFHQU5BIikgfHwKICAgICAgICAgICAgICAgICAgICBibG9jay5zdGFydHNXaXRoKCJLQVRBS0FOQSIpIHx8IGJsb2NrLnN0YXJ0c1dpdGgoIkhBTkdVTF8iKSkgcmV0dXJuIHRydWUKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB2YXIgYm91bmRhcnkgPSBvZmZzZXQKICAgICAgICAvLyBMaW5lIGJyZWFrcyBhcmUgcmVjb3JkZWQgYWZ0ZXIgY29sbGFwc2libGUgd2hpdGVzcGFjZS4gRG8gbm90IHNraXAKICAgICAgICAvLyBub25icmVha2luZyBzcGFjZXMsIHdoaWNoIENoYXJhY3Rlci5pc1doaXRlc3BhY2UgZGVsaWJlcmF0ZWx5IGV4Y2x1ZGVzLgogICAgICAgIHdoaWxlIChib3VuZGFyeSA8IHRleHQubGVuZ3RoICYmIENoYXJhY3Rlci5pc1doaXRlc3BhY2UodGV4dFtib3VuZGFyeV0pKSBib3VuZGFyeSsrCiAgICAgICAgcmV0dXJuIGJyZWFrcy5pc0JvdW5kYXJ5KGJvdW5kYXJ5KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvbGxhcHNpYmxlU3BhY2UoY2hhcjogQ2hhcik6IEJvb2xlYW4gPSBjaGFyIGluICIgXHRcclxuXHUwMDBDIgoKICAgIHByaXZhdGUgZnVuIHZpc2libGVUZXh0KG5vZGU6IE5vZGUsIGRlcHRoOiBJbnQgPSAwKTogU3RyaW5nIHsKICAgICAgICBpZiAoZGVwdGggPiAxMjgpIHJldHVybiAiIgogICAgICAgIHJldHVybiB3aGVuIChub2RlKSB7CiAgICAgICAgICAgIGlzIFRleHROb2RlIC0+IG5vZGUud2hvbGVUZXh0CiAgICAgICAgICAgIGlzIEVsZW1lbnQgLT4gd2hlbiAobm9kZS5ub3JtYWxOYW1lKCkpIHsKICAgICAgICAgICAgICAgIGluIGV4Y2x1ZGVkIC0+ICIiCiAgICAgICAgICAgICAgICAiYnIiIC0+ICJcbiIKICAgICAgICAgICAgICAgIGVsc2UgLT4gbm9kZS5jaGlsZE5vZGVzKCkuam9pblRvU3RyaW5nKCIiKSB7IHZpc2libGVUZXh0KGl0LCBkZXB0aCArIDEpIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBlbHNlIC0+ICIiCiAgICAgICAgfQogICAgfQoKICAgIC8qKiBTcGxpdCBpbmxpbmUgYW5jZXN0b3JzIGF0IG1hdGNoIGVkZ2VzLCByZXRhaW5pbmcgaW1hZ2VzIGFuZCB1bmlxdWUgZnJhZ21lbnQgYW5jaG9ycy4gKi8KICAgIHByaXZhdGUgZnVuIHNsaWNlKG5vZGVzOiBMaXN0PE5vZGU+LCBzdGFydDogSW50LCBlbmQ6IEludCwgdG90YWw6IEludCwgc2VlbklkczogTXV0YWJsZVNldDxTdHJpbmc+KTogTGlzdDxOb2RlPiB7CiAgICAgICAgdmFyIG9mZnNldCA9IDAKICAgICAgICB2YWwgb3V0cHV0ID0gYXJyYXlMaXN0T2Y8Tm9kZT4oKQogICAgICAgIGZvciAobm9kZSBpbiBub2RlcykgewogICAgICAgICAgICB2YWwgbGVuZ3RoID0gdmlzaWJsZVRleHQobm9kZSkubGVuZ3RoCiAgICAgICAgICAgIHZhbCBsZWZ0ID0gbWF4T2Yoc3RhcnQsIG9mZnNldCkKICAgICAgICAgICAgdmFsIHJpZ2h0ID0gbWluT2YoZW5kLCBvZmZzZXQgKyBsZW5ndGgpCiAgICAgICAgICAgIGlmIChsZW5ndGggPT0gMCkgewogICAgICAgICAgICAgICAgaWYgKG9mZnNldCA+PSBzdGFydCAmJiAob2Zmc2V0IDwgZW5kIHx8IG9mZnNldCA9PSB0b3RhbCAmJiBlbmQgPT0gdG90YWwpKSBvdXRwdXQuYWRkKG5vZGUuY2xvbmUoKSkKICAgICAgICAgICAgfSBlbHNlIGlmIChsZWZ0IDwgcmlnaHQpIHsKICAgICAgICAgICAgICAgIHZhbCBjb3B5ID0gd2hlbiAobm9kZSkgewogICAgICAgICAgICAgICAgICAgIGlzIFRleHROb2RlIC0+IFRleHROb2RlKG5vZGUud2hvbGVUZXh0LnN1YnN0cmluZyhsZWZ0IC0gb2Zmc2V0LCByaWdodCAtIG9mZnNldCkpCiAgICAgICAgICAgICAgICAgICAgaXMgRWxlbWVudCAtPiBub2RlLmNsb25lKCkuYWxzbyB7IGVsZW1lbnQgLT4KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGVsZW1lbnQubm9ybWFsTmFtZSgpICE9ICJiciIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVsZW1lbnQuZW1wdHkoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2xpY2Uobm9kZS5jaGlsZE5vZGVzKCksIGxlZnQgLSBvZmZzZXQsIHJpZ2h0IC0gb2Zmc2V0LCBsZW5ndGgsIHNlZW5JZHMpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLmZvckVhY2goZWxlbWVudDo6YXBwZW5kQ2hpbGQpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGVsZW1lbnQuaWQoKS5pc05vdEVtcHR5KCkgJiYgIXNlZW5JZHMuYWRkKGVsZW1lbnQuaWQoKSkpIGVsZW1lbnQucmVtb3ZlQXR0cigiaWQiKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IG5vZGUuY2xvbmUoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgb3V0cHV0LmFkZChjb3B5KQogICAgICAgICAgICB9CiAgICAgICAgICAgIG9mZnNldCArPSBsZW5ndGgKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG91dHB1dAogICAgfQp9Cg==
+package io.legado.app.help.book.highlight
+
+import org.jsoup.Jsoup
+import org.jsoup.nodes.Element
+import org.jsoup.nodes.Node
+import org.jsoup.nodes.TextNode
+import java.text.BreakIterator
+import java.util.Locale
+
+/** Decorates text before pagination. Original words, block attributes and resource URLs survive. */
+object HighlightDocument {
+    private val excluded = setOf("script", "style", "noscript", "template", "svg", "math",
+        "rt", "rp", "textarea", "iframe", "object", "audio", "video")
+    private data class Block(val parent: Element, val nodes: List<Node>, val text: String, val start: Int, val title: Boolean)
+
+    fun apply(
+        html: String,
+        rules: List<HighlightRule>,
+        palette: HighlightStyle.Palette = HighlightStyle.Palette(),
+        assetUrl: (String) -> String
+    ): String {
+        if (rules.none { it.enabled }) return html
+        val document = Jsoup.parse(html)
+        if (document.getElementById("legado-reeden-highlight-style") != null) return html
+        document.outputSettings().prettyPrint(false)
+        val blocks = arrayListOf<Block>()
+        val chapterText = StringBuilder()
+        fun collect(parent: Element, depth: Int) {
+            if (parent.normalName() in excluded || depth > 128 || chapterText.length > 2 * 1024 * 1024) return
+            val inline = arrayListOf<Node>()
+            fun flush() {
+                if (inline.isEmpty()) return
+                val text = inline.joinToString("") { visibleText(it) }
+                if (text.isNotBlank()) {
+                    if (chapterText.isNotEmpty()) chapterText.append('\n')
+                    val title = parent.normalName() in setOf("h1", "h2", "h3", "h4", "h5", "h6") ||
+                        parent.attr("data-reader-kind") == "title" || parent.hasClass("reader-chapter-title")
+                    blocks.add(Block(parent, inline.toList(), text, chapterText.length, title))
+                    chapterText.append(text)
+                }
+                inline.clear()
+            }
+            parent.childNodes().forEach { node ->
+                if (node is Element && node.isBlock && node.normalName() !in excluded) {
+                    flush()
+                    collect(node, depth + 1)
+                } else inline.add(node)
+            }
+            flush()
+        }
+        collect(document.body(), 0)
+        if (chapterText.length > 2 * 1024 * 1024) return html
+        val allMatches = HighlightMatcher(rules.filterNot { it.titleOnly }).matches(chapterText.toString())
+        val titles = HighlightMatcher(rules.filter { it.titleOnly })
+        val used = hashSetOf<String>()
+        val order = rules.withIndex().associate { it.value.id to it.index }
+        val classes = rules.mapIndexed { index, rule -> rule.id to "legado-highlight-" + index }.toMap()
+        val layouts = rules.mapNotNull { rule ->
+            HighlightStyle.inlineLayout(rule, palette)?.let { rule.id to it }
+        }.toMap()
+        val lineBreaks by lazy(LazyThreadSafetyMode.NONE) { BreakIterator.getLineInstance(Locale.ROOT) }
+        for (block in blocks) {
+            val matches = (allMatches.filter {
+                it.start < block.start + block.text.length && it.end > block.start
+            }.map {
+                it.copy(start = maxOf(0, it.start - block.start), end = minOf(block.text.length, it.end - block.start))
+            } + if (block.title) titles.matches(block.text, true) else emptyList())
+                .sortedBy { order[it.rule.id] }
+            if (matches.isEmpty()) continue
+            matches.forEach { used.add(it.rule.id) }
+            val whole = matches.filter { it.start == 0 && it.end == block.text.length }
+            // One background for a complete paragraph/title, including its nested emphasis.
+            val entireParent = block.nodes == block.parent.childNodes()
+            val inlineStyle = matches.any {
+                Regex("\\bdisplay\\s*:\\s*inline\\b", RegexOption.IGNORE_CASE).containsMatchIn(it.rule.styleCssText)
+            }
+            if (entireParent && !inlineStyle && matches.all { it in whole }) {
+                whole.forEach { block.parent.addClass(classes.getValue(it.rule.id)) }
+                continue
+            }
+            val cuts = (listOf(0, block.text.length) + matches.flatMap { listOf(it.start, it.end) }).distinct().sorted()
+            val originals = block.nodes.map { it.clone() }
+            val seenIds = hashSetOf<String>()
+            val replacement = arrayListOf<Node>()
+            val contentStart = block.text.indexOfFirst { !it.isWhitespace() }
+            val contentEnd = block.text.indexOfLast { !it.isWhitespace() } + 1
+            if (matches.any { it.rule.id in layouts }) lineBreaks.setText(block.text)
+            val activeParts = cuts.zipWithNext { start, end -> matches.filter { it.start <= start && it.end >= end } }
+            val artworkParts = activeParts.map { active -> active.filter { it.rule.id in layouts } }
+            val gapBefore = artworkParts.indices.map { index ->
+                artworkParts[index].isNotEmpty() && cuts[index] > contentStart && breakableGap(block.text, cuts[index], lineBreaks)
+            }
+            val gapAfter = artworkParts.indices.map { index ->
+                artworkParts[index].isNotEmpty() && cuts[index + 1] < contentEnd && breakableGap(block.text, cuts[index + 1], lineBreaks)
+            }
+            for (index in 0 until cuts.lastIndex) {
+                val start = cuts[index]
+                val end = cuts[index + 1]
+                val active = activeParts[index]
+                if (active.isEmpty()) {
+                    var leadingEnd = start
+                    var trailingStart = end
+                    if (gapAfter.getOrNull(index - 1) == true) {
+                        while (leadingEnd < end && collapsibleSpace(block.text[leadingEnd])) leadingEnd++
+                    }
+                    if (gapBefore.getOrNull(index + 1) == true) {
+                        while (trailingStart > start && collapsibleSpace(block.text[trailingStart - 1])) trailingStart--
+                    }
+                    if (leadingEnd == start && trailingStart == end) {
+                        replacement.addAll(slice(originals, start, end, block.text.length, seenIds))
+                        continue
+                    }
+                    // Existing whitespace must own the gap. A second generated
+                    // separator could remain at the new line after that space
+                    // has already wrapped. Keep every source character and its
+                    // inline markup, letting CSS collapse the original space.
+                    val spaceCuts = listOf(start, leadingEnd, trailingStart, end).distinct().sorted()
+                    spaceCuts.zipWithNext().forEach { (left, right) ->
+                        val nodes = slice(originals, left, right, block.text.length, seenIds)
+                        val space = Element("span").attr("data-legado-highlight-source-gap", "true")
+                        if (right <= leadingEnd) artworkParts[index - 1].forEach {
+                            space.addClass(classes.getValue(it.rule.id) + "-gap-after")
+                        }
+                        if (left >= trailingStart) artworkParts[index + 1].forEach {
+                            space.addClass(classes.getValue(it.rule.id) + "-gap-before")
+                        }
+                        if (space.classNames().isEmpty()) replacement.addAll(nodes)
+                        else { nodes.forEach(space::appendChild); replacement.add(space) }
+                    }
+                }
+                else {
+                    val span = Element("span").attr("data-legado-highlight", "true")
+                    active.forEach { span.addClass(classes.getValue(it.rule.id)) }
+                    slice(originals, start, end, block.text.length, seenIds).forEach(span::appendChild)
+                    val artwork = artworkParts[index]
+                    if (artwork.isEmpty()) replacement.add(span)
+                    else {
+                        val spacing = Element("span").attr("data-legado-highlight-spacing", "true")
+                        artwork.forEach { spacing.addClass(classes.getValue(it.rule.id) + "-spacing") }
+                        // At paragraph edges the artwork can use the page margin
+                        // (and first-line indent). Only internal match boundaries
+                        // need separation from neighboring unhighlighted text.
+                        val boundaryStyle = buildString {
+                            if (start <= contentStart) append("margin-left:0!important;")
+                            if (end >= contentEnd) append("margin-right:0!important;")
+                        }
+                        if (boundaryStyle.isNotEmpty()) spacing.attr("style", boundaryStyle)
+                        // An inline margin survives when a match wraps to the
+                        // next line. A generated, collapsible gap uses the same
+                        // artwork space inside a line and disappears at its edge.
+                        // Keep margins at nonbreaking boundaries (punctuation,
+                        // word interiors, NBSP) so decoration cannot split them.
+                        fun gap(side: String, sourceSpace: Boolean) {
+                            spacing.attr("data-legado-highlight-gap-$side", "true")
+                            if (!sourceSpace) spacing.appendElement("span").attr("data-legado-highlight-gap", side)
+                                .attr("aria-hidden", "true")
+                        }
+                        if (gapBefore[index]) gap("before",
+                            activeParts.getOrNull(index - 1)?.isEmpty() == true && collapsibleSpace(block.text[start - 1]))
+                        spacing.appendChild(span)
+                        if (gapAfter[index]) gap("after",
+                            activeParts.getOrNull(index + 1)?.isEmpty() == true && collapsibleSpace(block.text[end]))
+                        replacement.add(spacing)
+                    }
+                }
+            }
+            val first = block.nodes.first()
+            val insets = matches.mapNotNull { layouts[it.rule.id]?.inset }.distinct()
+            if (insets.isEmpty()) replacement.forEach { first.before(it) }
+            else {
+                // Artwork may use the reader's existing page margins. Reserve only
+                // the missing space in narrow-margin layouts, keeping justified text
+                // aligned with ordinary prose when the configured margins suffice.
+                val inset = "max(${insets.joinToString(",")})"
+                val flow = Element("span").attr("data-legado-highlight-flow", "true")
+                    .attr("style", "padding-left:max(0px,calc($inset - var(--legado-highlight-room-left,0px)))!important;" +
+                        "padding-right:max(0px,calc($inset - var(--legado-highlight-room-right,0px)))!important")
+                replacement.forEach(flow::appendChild)
+                first.before(flow)
+            }
+            block.nodes.forEach(Node::remove)
+        }
+        if (used.isEmpty()) return html
+        // CSS order is the management order, independent of which paragraph first matched a rule.
+        val css = rules.filter { it.id in used }.joinToString("\n") { rule ->
+            val selector = "." + classes.getValue(rule.id)
+            selector + "{" + HighlightStyle.css(rule, palette, assetUrl) + "}" +
+                layouts[rule.id]?.let { layout ->
+                    "$selector-spacing{margin-left:${layout.spaceLeft}!important;margin-right:${layout.spaceRight}!important;" +
+                        "--legado-highlight-gap-left:${layout.spaceLeft};--legado-highlight-gap-right:${layout.spaceRight};}" +
+                        "$selector-gap-before{--legado-source-gap-left:${layout.spaceLeft};}" +
+                        "$selector-gap-after{--legado-source-gap-right:${layout.spaceRight};}"
+                }.orEmpty()
+        }
+        document.head().appendElement("style").attr("id", "legado-reeden-highlight-style").appendText(
+            io.legado.app.help.reader.ReaderAssetReferences.fontCss(css) + "\n" + css + if (layouts.isEmpty()) "" else
+                "\n[data-legado-highlight-flow]{display:block!important;box-sizing:border-box!important;" +
+                    "line-height:var(--legado-highlight-line-grid,inherit)!important;" +
+                    "min-width:0!important;break-inside:auto!important;page-break-inside:auto!important;}" +
+                    "[data-legado-highlight-spacing]{display:inline!important;" +
+                    "box-decoration-break:slice!important;-webkit-box-decoration-break:slice!important;}" +
+                    "[data-legado-highlight-spacing][data-legado-highlight-gap-before]{margin-left:0!important;}" +
+                    "[data-legado-highlight-spacing][data-legado-highlight-gap-after]{margin-right:0!important;}" +
+                    "[data-legado-highlight-gap=before]{word-spacing:var(--legado-highlight-gap-left)!important;}" +
+                    "[data-legado-highlight-gap=after]{word-spacing:var(--legado-highlight-gap-right)!important;}" +
+                    "[data-legado-highlight-source-gap]{display:inline!important;word-spacing:calc(var(--legado-source-gap-left,0px) + " +
+                    "var(--legado-source-gap-right,0px))!important;}" +
+                    // Resolve em/rem against the parent font before the generated
+                    // space inherits word-spacing with a zero-width font.
+                    "[data-legado-highlight-gap]::before{content:' ';font-size:0!important;" +
+                    "line-height:0!important;letter-spacing:0!important;word-spacing:inherit!important;white-space:normal!important;}")
+        return document.outerHtml()
+    }
+
+    private fun breakableGap(text: String, offset: Int, breaks: BreakIterator): Boolean {
+        // Older platform line-break tables do not all recognize the same joiners.
+        // Generated whitespace must never cut an explicit glue/emoji sequence.
+        val glue = "\u2060\uFEFF\u200D\u00A0\u202F\u2007\u2011"
+        if (offset > 0 && text[offset - 1] in glue || offset < text.length && text[offset] in glue) return false
+        // ICU's root locale glues curly opening quotes to the preceding text,
+        // unlike Chromium's CJK wrapping. Do not retain an artwork margin at
+        // that visual line start just because platform iterator data differs.
+        if (offset > 0 && offset < text.length) {
+            val next = text.codePointAt(offset)
+            val previous = Character.getType(text.codePointBefore(offset))
+            if (Character.getType(next) == Character.INITIAL_QUOTE_PUNCTUATION.toInt() &&
+                previous != Character.START_PUNCTUATION.toInt() && previous != Character.INITIAL_QUOTE_PUNCTUATION.toInt()) return true
+            // Older ICU tables also glue a closing quote to a following CJK
+            // letter. WebView can wrap there; punctuation and combining marks
+            // must still keep their normal nonbreaking behavior. Block names
+            // also cover newer CJK extensions without newer Android API calls.
+            if (previous == Character.FINAL_QUOTE_PUNCTUATION.toInt() && Character.isLetterOrDigit(next)) {
+                val block = Character.UnicodeBlock.of(next)?.toString().orEmpty()
+                if (block.startsWith("CJK_") || block.startsWith("HIRAGANA") ||
+                    block.startsWith("KATAKANA") || block.startsWith("HANGUL_")) return true
+            }
+        }
+        var boundary = offset
+        // Line breaks are recorded after collapsible whitespace. Do not skip
+        // nonbreaking spaces, which Character.isWhitespace deliberately excludes.
+        while (boundary < text.length && Character.isWhitespace(text[boundary])) boundary++
+        return breaks.isBoundary(boundary)
+    }
+
+    private fun collapsibleSpace(char: Char): Boolean = char in " \t\r\n\u000C"
+
+    private fun visibleText(node: Node, depth: Int = 0): String {
+        if (depth > 128) return ""
+        return when (node) {
+            is TextNode -> node.wholeText
+            is Element -> when (node.normalName()) {
+                in excluded -> ""
+                "br" -> "\n"
+                else -> node.childNodes().joinToString("") { visibleText(it, depth + 1) }
+            }
+            else -> ""
+        }
+    }
+
+    /** Split inline ancestors at match edges, retaining images and unique fragment anchors. */
+    private fun slice(nodes: List<Node>, start: Int, end: Int, total: Int, seenIds: MutableSet<String>): List<Node> {
+        var offset = 0
+        val output = arrayListOf<Node>()
+        for (node in nodes) {
+            val length = visibleText(node).length
+            val left = maxOf(start, offset)
+            val right = minOf(end, offset + length)
+            if (length == 0) {
+                if (offset >= start && (offset < end || offset == total && end == total)) output.add(node.clone())
+            } else if (left < right) {
+                val copy = when (node) {
+                    is TextNode -> TextNode(node.wholeText.substring(left - offset, right - offset))
+                    is Element -> node.clone().also { element ->
+                        if (element.normalName() != "br") {
+                            element.empty()
+                            slice(node.childNodes(), left - offset, right - offset, length, seenIds)
+                                .forEach(element::appendChild)
+                        }
+                        if (element.id().isNotEmpty() && !seenIds.add(element.id())) element.removeAttr("id")
+                    }
+                    else -> node.clone()
+                }
+                output.add(copy)
+            }
+            offset += length
+        }
+        return output
+    }
+}

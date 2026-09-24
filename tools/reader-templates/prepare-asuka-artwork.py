@@ -1,1 +1,19 @@
-IiIiT3B0aW1pemUgdGhlIG9yaWdpbmFsIGF0dHJpYnV0ZWQgZnJhbWVzIHdpdGhvdXQgYWx0ZXJpbmcgdGhlIGNoYXJhY3RlcnMuIiIiCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgpmcm9tIFBJTCBpbXBvcnQgSW1hZ2UsIEltYWdlT3BzCgpBU1NFVFMgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50IC8gJ2FzdWthL2Fzc2V0cycKcmVjb3JkcyA9IFtdCmZvciBzb3VyY2UsIG5hbWUsIHNpemUgaW4gWygnYXN1a2Etb3BlbmluZy5qcGcnLCAncG9ydHJhaXQud2VicCcsICgxMDAwLCA3NTApKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgKCdhc3VrYS11bml0MDIucG5nJywgJ2Fycml2YWwud2VicCcsICg4OTYsIDUwNCkpXToKICAgIGltYWdlID0gSW1hZ2VPcHMuZXhpZl90cmFuc3Bvc2UoSW1hZ2Uub3BlbihBU1NFVFMgLyBzb3VyY2UpKS5jb252ZXJ0KCdSR0InKQogICAgaW1hZ2UudGh1bWJuYWlsKHNpemUsIEltYWdlLlJlc2FtcGxpbmcuTEFOQ1pPUykKICAgIHRhcmdldCA9IEFTU0VUUyAvIG5hbWUKICAgIGltYWdlLnNhdmUodGFyZ2V0LCAnV0VCUCcsIHF1YWxpdHk9OTEsIG1ldGhvZD02KQogICAgcmVjb3Jkcy5hcHBlbmQoZGljdChzb3VyY2U9c291cmNlLCBzb3VyY2VTaGEyNTY9aGFzaGxpYi5zaGEyNTYoKEFTU0VUUyAvIHNvdXJjZSkucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwKICAgICAgICBmaWxlPW5hbWUsIHdpZHRoPWltYWdlLndpZHRoLCBoZWlnaHQ9aW1hZ2UuaGVpZ2h0LCBieXRlcz10YXJnZXQuc3RhdCgpLnN0X3NpemUsCiAgICAgICAgc2hhMjU2PWhhc2hsaWIuc2hhMjU2KHRhcmdldC5yZWFkX2J5dGVzKCkpLmhleGRpZ2VzdCgpKSkKKEFTU0VUUy5wYXJlbnQgLyAnYXJ0d29yay5qc29uJykud3JpdGVfdGV4dChqc29uLmR1bXBzKHJlY29yZHMsIGluZGVudD0yKSArICdcbicsIGVuY29kaW5nPSd1dGYtOCcpCnByaW50KGpzb24uZHVtcHMocmVjb3JkcywgaW5kZW50PTIpKQo=
+"""Optimize the original attributed frames without altering the characters."""
+from pathlib import Path
+import hashlib
+import json
+from PIL import Image, ImageOps
+
+ASSETS = Path(__file__).resolve().parent / 'asuka/assets'
+records = []
+for source, name, size in [('asuka-opening.jpg', 'portrait.webp', (1000, 750)),
+                           ('asuka-unit02.png', 'arrival.webp', (896, 504))]:
+    image = ImageOps.exif_transpose(Image.open(ASSETS / source)).convert('RGB')
+    image.thumbnail(size, Image.Resampling.LANCZOS)
+    target = ASSETS / name
+    image.save(target, 'WEBP', quality=91, method=6)
+    records.append(dict(source=source, sourceSha256=hashlib.sha256((ASSETS / source).read_bytes()).hexdigest(),
+        file=name, width=image.width, height=image.height, bytes=target.stat().st_size,
+        sha256=hashlib.sha256(target.read_bytes()).hexdigest()))
+(ASSETS.parent / 'artwork.json').write_text(json.dumps(records, indent=2) + '\n', encoding='utf-8')
+print(json.dumps(records, indent=2))

@@ -1,1 +1,109 @@
-LyoKICogRGVjb21waWxlZCB3aXRoIENGUiAwLjE1Mi4KICovCnBhY2thZ2UgY29tLnNjcmlwdAoKaW1wb3J0IGNvbS5zY3JpcHQuU2NyaXB0Q29udGV4dC5Db21wYW5pb24uRU5HSU5FX1NDT1BFCmltcG9ydCBjb20uc2NyaXB0LlNjcmlwdENvbnRleHQuQ29tcGFuaW9uLkdMT0JBTF9TQ09QRQppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbVJlYWRlcgppbXBvcnQgamF2YS5pby5QcmludFdyaXRlcgppbXBvcnQgamF2YS5pby5SZWFkZXIKaW1wb3J0IGphdmEuaW8uV3JpdGVyCgpvcGVuIGNsYXNzIFNpbXBsZVNjcmlwdENvbnRleHQoCiAgICBwcml2YXRlIHZhciBlbmdpbmVTY29wZTogQmluZGluZ3MgPSBTaW1wbGVCaW5kaW5ncygpLAogICAgb3ZlcnJpZGUgdmFyIGVycm9yV3JpdGVyOiBXcml0ZXIgPSBQcmludFdyaXRlcihTeXN0ZW0uZXJyLCB0cnVlKSwKICAgIG92ZXJyaWRlIHZhciByZWFkZXI6IFJlYWRlciA9IElucHV0U3RyZWFtUmVhZGVyKFN5c3RlbS5gaW5gKSwKICAgIG92ZXJyaWRlIHZhciB3cml0ZXI6IFdyaXRlciA9IFByaW50V3JpdGVyKFN5c3RlbS5vdXQsIHRydWUpCikgOiBTY3JpcHRDb250ZXh0IHsKICAgIHByaXZhdGUgdmFyIGdsb2JhbFNjb3BlOiBCaW5kaW5ncz8gPSBudWxsCgogICAgb3ZlcnJpZGUgZnVuIHNldEJpbmRpbmdzKGJpbmRpbmdzOiBCaW5kaW5ncz8sIHNjb3BlOiBJbnQpIHsKICAgICAgICB3aGVuIChzY29wZSkgewogICAgICAgICAgICBFTkdJTkVfU0NPUEUgLT4gewogICAgICAgICAgICAgICAgaWYgKGJpbmRpbmdzID09IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICB0aHJvdyBOdWxsUG9pbnRlckV4Y2VwdGlvbigiRW5naW5lIHNjb3BlIGNhbm5vdCBiZSBudWxsLiIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBlbmdpbmVTY29wZSA9IGJpbmRpbmdzCiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQoKICAgICAgICAgICAgR0xPQkFMX1NDT1BFIC0+IHsKICAgICAgICAgICAgICAgIGdsb2JhbFNjb3BlID0gYmluZGluZ3MKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiSW52YWxpZCBzY29wZSB2YWx1ZS4iKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRBdHRyaWJ1dGUobmFtZTogU3RyaW5nKTogQW55PyB7CiAgICAgICAgcmV0dXJuIGlmIChlbmdpbmVTY29wZS5jb250YWluc0tleShuYW1lKSkgewogICAgICAgICAgICB0aGlzLmdldEF0dHJpYnV0ZShuYW1lLCBFTkdJTkVfU0NPUEUpCiAgICAgICAgfSBlbHNlIGlmIChnbG9iYWxTY29wZT8uY29udGFpbnNLZXkobmFtZSkgPT0gdHJ1ZSkgewogICAgICAgICAgICB0aGlzLmdldEF0dHJpYnV0ZShuYW1lLCBHTE9CQUxfU0NPUEUpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0QXR0cmlidXRlKG5hbWU6IFN0cmluZywgc2NvcGU6IEludCk6IEFueT8gewogICAgICAgIHdoZW4gKHNjb3BlKSB7CiAgICAgICAgICAgIEVOR0lORV9TQ09QRSAtPiB7CiAgICAgICAgICAgICAgICByZXR1cm4gZW5naW5lU2NvcGVbbmFtZV0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgR0xPQkFMX1NDT1BFIC0+IHsKICAgICAgICAgICAgICAgIHJldHVybiBnbG9iYWxTY29wZT8uZ2V0KG5hbWUpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJJbGxlZ2FsIHNjb3BlIHZhbHVlLiIpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHJlbW92ZUF0dHJpYnV0ZShuYW1lOiBTdHJpbmcsIHNjb3BlOiBJbnQpOiBBbnk/IHsKICAgICAgICB3aGVuIChzY29wZSkgewogICAgICAgICAgICBFTkdJTkVfU0NPUEUgLT4gewogICAgICAgICAgICAgICAgcmV0dXJuIGdldEJpbmRpbmdzKEVOR0lORV9TQ09QRSk/LnJlbW92ZShuYW1lKQogICAgICAgICAgICB9CgogICAgICAgICAgICBHTE9CQUxfU0NPUEUgLT4gewogICAgICAgICAgICAgICAgcmV0dXJuIGdldEJpbmRpbmdzKEdMT0JBTF9TQ09QRSk/LnJlbW92ZShuYW1lKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiSWxsZWdhbCBzY29wZSB2YWx1ZS4iKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRBdHRyaWJ1dGUobmFtZTogU3RyaW5nLCB2YWx1ZTogQW55Pywgc2NvcGU6IEludCkgewogICAgICAgIHdoZW4gKHNjb3BlKSB7CiAgICAgICAgICAgIEVOR0lORV9TQ09QRSAtPiBlbmdpbmVTY29wZVtuYW1lXSA9IHZhbHVlCiAgICAgICAgICAgIEdMT0JBTF9TQ09QRSAtPiBnbG9iYWxTY29wZT8ucHV0KG5hbWUsIHZhbHVlKQogICAgICAgICAgICBlbHNlIC0+IHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiSWxsZWdhbCBzY29wZSB2YWx1ZS4iKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0QXR0cmlidXRlc1Njb3BlKG5hbWU6IFN0cmluZyk6IEludCB7CiAgICAgICAgcmV0dXJuIGlmIChlbmdpbmVTY29wZS5jb250YWluc0tleShuYW1lKSkgewogICAgICAgICAgICBFTkdJTkVfU0NPUEUKICAgICAgICB9IGVsc2UgaWYgKGdsb2JhbFNjb3BlPy5jb250YWluc0tleShuYW1lKSA9PSB0cnVlKSB7CiAgICAgICAgICAgIEdMT0JBTF9TQ09QRQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIC0xCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRCaW5kaW5ncyhzY29wZTogSW50KTogQmluZGluZ3M/IHsKICAgICAgICBpZiAoc2NvcGUgPT0gRU5HSU5FX1NDT1BFKSB7CiAgICAgICAgICAgIHJldHVybiBlbmdpbmVTY29wZQogICAgICAgIH0KICAgICAgICBpZiAoc2NvcGUgPT0gR0xPQkFMX1NDT1BFKSB7CiAgICAgICAgICAgIHJldHVybiBnbG9iYWxTY29wZQogICAgICAgIH0KICAgICAgICB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIklsbGVnYWwgc2NvcGUgdmFsdWUuIikKICAgIH0KCiAgICBvdmVycmlkZSB2YWwgc2NvcGVzOiBMaXN0PEludD4KICAgICAgICBnZXQoKSA9IENvbXBhbmlvbi5zY29wZXMKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIHZhbCBzY29wZXMgPSBsaXN0T2YoRU5HSU5FX1NDT1BFLCBHTE9CQUxfU0NPUEUpCiAgICB9Cn0=
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.script
+
+import com.script.ScriptContext.Companion.ENGINE_SCOPE
+import com.script.ScriptContext.Companion.GLOBAL_SCOPE
+import java.io.InputStreamReader
+import java.io.PrintWriter
+import java.io.Reader
+import java.io.Writer
+
+open class SimpleScriptContext(
+    private var engineScope: Bindings = SimpleBindings(),
+    override var errorWriter: Writer = PrintWriter(System.err, true),
+    override var reader: Reader = InputStreamReader(System.`in`),
+    override var writer: Writer = PrintWriter(System.out, true)
+) : ScriptContext {
+    private var globalScope: Bindings? = null
+
+    override fun setBindings(bindings: Bindings?, scope: Int) {
+        when (scope) {
+            ENGINE_SCOPE -> {
+                if (bindings == null) {
+                    throw NullPointerException("Engine scope cannot be null.")
+                }
+                engineScope = bindings
+                return
+            }
+
+            GLOBAL_SCOPE -> {
+                globalScope = bindings
+                return
+            }
+        }
+        throw IllegalArgumentException("Invalid scope value.")
+    }
+
+    override fun getAttribute(name: String): Any? {
+        return if (engineScope.containsKey(name)) {
+            this.getAttribute(name, ENGINE_SCOPE)
+        } else if (globalScope?.containsKey(name) == true) {
+            this.getAttribute(name, GLOBAL_SCOPE)
+        } else {
+            null
+        }
+    }
+
+    override fun getAttribute(name: String, scope: Int): Any? {
+        when (scope) {
+            ENGINE_SCOPE -> {
+                return engineScope[name]
+            }
+
+            GLOBAL_SCOPE -> {
+                return globalScope?.get(name)
+            }
+        }
+        throw IllegalArgumentException("Illegal scope value.")
+    }
+
+    override fun removeAttribute(name: String, scope: Int): Any? {
+        when (scope) {
+            ENGINE_SCOPE -> {
+                return getBindings(ENGINE_SCOPE)?.remove(name)
+            }
+
+            GLOBAL_SCOPE -> {
+                return getBindings(GLOBAL_SCOPE)?.remove(name)
+            }
+        }
+        throw IllegalArgumentException("Illegal scope value.")
+    }
+
+    override fun setAttribute(name: String, value: Any?, scope: Int) {
+        when (scope) {
+            ENGINE_SCOPE -> engineScope[name] = value
+            GLOBAL_SCOPE -> globalScope?.put(name, value)
+            else -> throw IllegalArgumentException("Illegal scope value.")
+        }
+    }
+
+    override fun getAttributesScope(name: String): Int {
+        return if (engineScope.containsKey(name)) {
+            ENGINE_SCOPE
+        } else if (globalScope?.containsKey(name) == true) {
+            GLOBAL_SCOPE
+        } else {
+            -1
+        }
+    }
+
+    override fun getBindings(scope: Int): Bindings? {
+        if (scope == ENGINE_SCOPE) {
+            return engineScope
+        }
+        if (scope == GLOBAL_SCOPE) {
+            return globalScope
+        }
+        throw IllegalArgumentException("Illegal scope value.")
+    }
+
+    override val scopes: List<Int>
+        get() = Companion.scopes
+
+    companion object {
+        private val scopes = listOf(ENGINE_SCOPE, GLOBAL_SCOPE)
+    }
+}

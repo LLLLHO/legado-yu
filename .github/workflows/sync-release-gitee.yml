@@ -1,1 +1,53 @@
-bmFtZTogU3luYyBSZWxlYXNlIFRvIEdpdGVlCgpvbjoKICB3b3JrZmxvd19kaXNwYXRjaDoKICAgIGlucHV0czoKICAgICAgdGFnX25hbWU6CiAgICAgICAgZGVzY3JpcHRpb246IEdpdEh1YiByZWxlYXNlIHRhZyB0byBzeW5jLiBMZWF2ZSBlbXB0eSB0byB1c2UgdGhlIGxhdGVzdCByZWxlYXNlLgogICAgICAgIHJlcXVpcmVkOiBmYWxzZQogICAgICAgIGRlZmF1bHQ6ICIiCiAgICAgIHN5bmNfdXBkYXRlX2NoYW5uZWw6CiAgICAgICAgZGVzY3JpcHRpb246IEFsc28gc3luYyBsYXRlc3QtYXJtNjQtcmVsZWFzZSB1cGRhdGUgY2hhbm5lbC4KICAgICAgICByZXF1aXJlZDogZmFsc2UKICAgICAgICBkZWZhdWx0OiAidHJ1ZSIKICAgICAgICB0eXBlOiBjaG9pY2UKICAgICAgICBvcHRpb25zOgogICAgICAgICAgLSAidHJ1ZSIKICAgICAgICAgIC0gImZhbHNlIgoKcGVybWlzc2lvbnM6CiAgY29udGVudHM6IHJlYWQKCmNvbmN1cnJlbmN5OgogIGdyb3VwOiBnaXRlZS1yZWxlYXNlLXN5bmMKICBjYW5jZWwtaW4tcHJvZ3Jlc3M6IGZhbHNlCgpqb2JzOgogIHN5bmMtZ2l0ZWU6CiAgICBydW5zLW9uOiB1YnVudHUtbGF0ZXN0CiAgICBzdGVwczoKICAgICAgLSBuYW1lOiBDaGVja291dAogICAgICAgIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgZmV0Y2gtZGVwdGg6IDAKCiAgICAgIC0gbmFtZTogQ2hlY2sgcmVsZWFzZSBzeW5jIGJlaGF2aW9yCiAgICAgICAgcnVuOiBweXRob24zIC1tIHVuaXR0ZXN0IGRpc2NvdmVyIC1zIHRvb2xzL3Rlc3RzIC1wIHRlc3Rfc3luY19naXRlZV9yZWxlYXNlLnB5IC12CgogICAgICAtIG5hbWU6IFN5bmMgYW5kIHZlcmlmeSBHaXRlZSBkb3dubG9hZHMKICAgICAgICBlbnY6CiAgICAgICAgICBHSF9UT0tFTjogJHt7IGdpdGh1Yi50b2tlbiB9fQogICAgICAgICAgR0lURUVfVE9LRU46ICR7eyBzZWNyZXRzLkdJVEVFX1RPS0VOIH19CiAgICAgICAgICBUQUdfSU5QVVQ6ICR7eyBpbnB1dHMudGFnX25hbWUgfX0KICAgICAgICAgIFNZTkNfQ0hBTk5FTDogJHt7IGlucHV0cy5zeW5jX3VwZGF0ZV9jaGFubmVsIH19CiAgICAgICAgcnVuOiB8CiAgICAgICAgICBzZXQgLWV1byBwaXBlZmFpbAogICAgICAgICAgYXJncz0oKQogICAgICAgICAgaWYgWyAtbiAiJFRBR19JTlBVVCIgXTsgdGhlbgogICAgICAgICAgICBhcmdzKz0oLS10YWcgIiRUQUdfSU5QVVQiKQogICAgICAgICAgZmkKICAgICAgICAgIGlmIFsgIiRTWU5DX0NIQU5ORUwiICE9ICJ0cnVlIiBdOyB0aGVuCiAgICAgICAgICAgIGFyZ3MrPSgtLXNraXAtY2hhbm5lbCkKICAgICAgICAgIGZpCiAgICAgICAgICBweXRob24zIHRvb2xzL3N5bmNfZ2l0ZWVfcmVsZWFzZS5weSAiJHthcmdzW0BdfSIgLS1wdWJsaXNoCg==
+name: Sync Release To Gitee
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: GitHub release tag to sync. Leave empty to use the latest release.
+        required: false
+        default: ""
+      sync_update_channel:
+        description: Also sync latest-arm64-release update channel.
+        required: false
+        default: "true"
+        type: choice
+        options:
+          - "true"
+          - "false"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gitee-release-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-gitee:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check release sync behavior
+        run: python3 -m unittest discover -s tools/tests -p test_sync_gitee_release.py -v
+
+      - name: Sync and verify Gitee downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+          TAG_INPUT: ${{ inputs.tag_name }}
+          SYNC_CHANNEL: ${{ inputs.sync_update_channel }}
+        run: |
+          set -euo pipefail
+          args=()
+          if [ -n "$TAG_INPUT" ]; then
+            args+=(--tag "$TAG_INPUT")
+          fi
+          if [ "$SYNC_CHANNEL" != "true" ]; then
+            args+=(--skip-channel)
+          fi
+          python3 tools/sync_gitee_release.py "${args[@]}" --publish

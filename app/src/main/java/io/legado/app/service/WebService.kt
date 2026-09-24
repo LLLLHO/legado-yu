@@ -1,1 +1,230 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5uZXQud2lmaS5XaWZpTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5vcy5Qb3dlck1hbmFnZXIKaW1wb3J0IGFuZHJvaWR4LmNvcmUuYXBwLk5vdGlmaWNhdGlvbkNvbXBhdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVNlcnZpY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwQ29uc3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuRXZlbnRCdXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuSW50ZW50QWN0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50Lk5vdGlmaWNhdGlvbklkCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC5yZWNlaXZlci5OZXR3b3JrQ2hhbmdlZExpc3RlbmVyCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLk5ldHdvcmtVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRQcmVmQm9vbGVhbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRQcmVmSW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnBvc3RFdmVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wcmludE9uRGVidWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2VuZFRvQ2xpcAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zZXJ2aWNlUGVuZGluZ0ludGVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zdGFydEZvcmVncm91bmRTZXJ2aWNlQ29tcGF0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnN0YXJ0U2VydmljZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zdG9wU2VydmljZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAud2ViLkh0dHBTZXJ2ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAud2ViLldlYlNvY2tldFNlcnZlcgppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBzcGxpdHRpZXMuc3lzdGVtc2VydmljZXMucG93ZXJNYW5hZ2VyCmltcG9ydCBzcGxpdHRpZXMuc3lzdGVtc2VydmljZXMud2lmaU1hbmFnZXIKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KCmNsYXNzIFdlYlNlcnZpY2UgOiBCYXNlU2VydmljZSgpIHsKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICB2YXIgaXNSdW4gPSBmYWxzZQogICAgICAgIHZhciBob3N0QWRkcmVzcyA9ICIiCgogICAgICAgIGZ1biBzdGFydChjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgICAgIGNvbnRleHQuc3RhcnRTZXJ2aWNlPFdlYlNlcnZpY2U+KCkKICAgICAgICB9CgogICAgICAgIGZ1biBzdGFydEZvcmVncm91bmQoY29udGV4dDogQ29udGV4dCkgewogICAgICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KGNvbnRleHQsIFdlYlNlcnZpY2U6OmNsYXNzLmphdmEpCiAgICAgICAgICAgIGNvbnRleHQuc3RhcnRGb3JlZ3JvdW5kU2VydmljZUNvbXBhdChpbnRlbnQpCiAgICAgICAgfQoKICAgICAgICBmdW4gc3RvcChjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgICAgIGNvbnRleHQuc3RvcFNlcnZpY2U8V2ViU2VydmljZT4oKQogICAgICAgIH0KCiAgICAgICAgZnVuIHNlcnZlKCkgewogICAgICAgICAgICBhcHBDdHguc3RhcnRTZXJ2aWNlPFdlYlNlcnZpY2U+IHsKICAgICAgICAgICAgICAgIGFjdGlvbiA9ICJzZXJ2ZSIKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHZhbCB1c2VXYWtlTG9jayA9IGFwcEN0eC5nZXRQcmVmQm9vbGVhbihQcmVmZXJLZXkud2ViU2VydmljZVdha2VMb2NrLCBmYWxzZSkKICAgIHByaXZhdGUgdmFsIHdha2VMb2NrOiBQb3dlck1hbmFnZXIuV2FrZUxvY2sgYnkgbGF6eSB7CiAgICAgICAgcG93ZXJNYW5hZ2VyLm5ld1dha2VMb2NrKFBvd2VyTWFuYWdlci5QQVJUSUFMX1dBS0VfTE9DSywgImxlZ2FkbzpXZWJTZXJ2aWNlIikKICAgICAgICAgICAgLmFwcGx5IHsKICAgICAgICAgICAgICAgIHNldFJlZmVyZW5jZUNvdW50ZWQoZmFsc2UpCiAgICAgICAgICAgIH0KICAgIH0KICAgIHByaXZhdGUgdmFsIHdpZmlMb2NrIGJ5IGxhenkgewogICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgIHdpZmlNYW5hZ2VyPy5jcmVhdGVXaWZpTG9jayhXaWZpTWFuYWdlci5XSUZJX01PREVfRlVMTF9ISUdIX1BFUkYsICJsZWdhZG86V2ViU2VydmljZSIpCiAgICAgICAgICAgID8uYXBwbHkgewogICAgICAgICAgICAgICAgc2V0UmVmZXJlbmNlQ291bnRlZChmYWxzZSkKICAgICAgICAgICAgfQogICAgfQogICAgcHJpdmF0ZSB2YXIgaHR0cFNlcnZlcjogSHR0cFNlcnZlcj8gPSBudWxsCiAgICBwcml2YXRlIHZhciB3ZWJTb2NrZXRTZXJ2ZXI6IFdlYlNvY2tldFNlcnZlcj8gPSBudWxsCiAgICBwcml2YXRlIHZhciBub3RpZmljYXRpb25MaXN0ID0gbXV0YWJsZUxpc3RPZihhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLnNlcnZpY2Vfc3RhcnRpbmcpKQogICAgcHJpdmF0ZSB2YWwgbmV0d29ya0NoYW5nZWRMaXN0ZW5lciBieSBsYXp5IHsKICAgICAgICBOZXR3b3JrQ2hhbmdlZExpc3RlbmVyKHRoaXMpCiAgICB9CgogICAgQFN1cHByZXNzTGludCgiV2FrZWxvY2tUaW1lb3V0IikKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZSgpIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZSgpCiAgICAgICAgaWYgKHVzZVdha2VMb2NrKSB7CiAgICAgICAgICAgIHdha2VMb2NrLmFjcXVpcmUoKQogICAgICAgICAgICB3aWZpTG9jaz8uYWNxdWlyZSgpCiAgICAgICAgfQogICAgICAgIGlzUnVuID0gdHJ1ZQogICAgICAgIHVwVGlsZSh0cnVlKQogICAgICAgIG5ldHdvcmtDaGFuZ2VkTGlzdGVuZXIucmVnaXN0ZXIoKQogICAgICAgIG5ldHdvcmtDaGFuZ2VkTGlzdGVuZXIub25OZXR3b3JrQ2hhbmdlZCA9IHsKICAgICAgICAgICAgdmFsIGFkZHJlc3NMaXN0ID0gTmV0d29ya1V0aWxzLmdldExvY2FsSVBBZGRyZXNzKCkKICAgICAgICAgICAgbm90aWZpY2F0aW9uTGlzdC5jbGVhcigpCiAgICAgICAgICAgIGlmIChhZGRyZXNzTGlzdC5hbnkoKSkgewogICAgICAgICAgICAgICAgbm90aWZpY2F0aW9uTGlzdC5hZGRBbGwoYWRkcmVzc0xpc3QubWFwIHsgYWRkcmVzcyAtPgogICAgICAgICAgICAgICAgICAgIGdldFN0cmluZygKICAgICAgICAgICAgICAgICAgICAgICAgUi5zdHJpbmcuaHR0cF9pcCwKICAgICAgICAgICAgICAgICAgICAgICAgYWRkcmVzcy5ob3N0QWRkcmVzcywKICAgICAgICAgICAgICAgICAgICAgICAgZ2V0UG9ydCgpCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgIGhvc3RBZGRyZXNzID0gbm90aWZpY2F0aW9uTGlzdC5maXJzdCgpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBob3N0QWRkcmVzcyA9IGdldFN0cmluZyhSLnN0cmluZy5uZXR3b3JrX2Nvbm5lY3Rpb25fdW5hdmFpbGFibGUpCiAgICAgICAgICAgICAgICBub3RpZmljYXRpb25MaXN0LmFkZChob3N0QWRkcmVzcykKICAgICAgICAgICAgfQogICAgICAgICAgICBzdGFydEZvcmVncm91bmROb3RpZmljYXRpb24oKQogICAgICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuV0VCX1NFUlZJQ0UsIGhvc3RBZGRyZXNzKQogICAgICAgIH0KICAgIH0KCiAgICBAU3VwcHJlc3NMaW50KCJXYWtlbG9ja1RpbWVvdXQiKQogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnRDb21tYW5kKGludGVudDogSW50ZW50PywgZmxhZ3M6IEludCwgc3RhcnRJZDogSW50KTogSW50IHsKICAgICAgICB3aGVuIChpbnRlbnQ/LmFjdGlvbikgewogICAgICAgICAgICBJbnRlbnRBY3Rpb24uc3RvcCAtPiBzdG9wU2VsZigpCiAgICAgICAgICAgICJjb3B5SG9zdEFkZHJlc3MiIC0+IHNlbmRUb0NsaXAoaG9zdEFkZHJlc3MpCiAgICAgICAgICAgICJzZXJ2ZSIgLT4gaWYgKHVzZVdha2VMb2NrKSB7CiAgICAgICAgICAgICAgICB3YWtlTG9jay5hY3F1aXJlKCkKICAgICAgICAgICAgICAgIHdpZmlMb2NrPy5hY3F1aXJlKCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgZWxzZSAtPiB1cFdlYlNlcnZlcigpCiAgICAgICAgfQogICAgICAgIHJldHVybiBzdXBlci5vblN0YXJ0Q29tbWFuZChpbnRlbnQsIGZsYWdzLCBzdGFydElkKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3koKSB7CiAgICAgICAgc3VwZXIub25EZXN0cm95KCkKICAgICAgICBpZiAodXNlV2FrZUxvY2spIHsKICAgICAgICAgICAgd2FrZUxvY2sucmVsZWFzZSgpCiAgICAgICAgICAgIHdpZmlMb2NrPy5yZWxlYXNlKCkKICAgICAgICB9CiAgICAgICAgbmV0d29ya0NoYW5nZWRMaXN0ZW5lci51blJlZ2lzdGVyKCkKICAgICAgICBpc1J1biA9IGZhbHNlCiAgICAgICAgaWYgKGh0dHBTZXJ2ZXI/LmlzQWxpdmUgPT0gdHJ1ZSkgewogICAgICAgICAgICBodHRwU2VydmVyPy5zdG9wKCkKICAgICAgICB9CiAgICAgICAgaWYgKHdlYlNvY2tldFNlcnZlcj8uaXNBbGl2ZSA9PSB0cnVlKSB7CiAgICAgICAgICAgIHdlYlNvY2tldFNlcnZlcj8uc3RvcCgpCiAgICAgICAgfQogICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5XRUJfU0VSVklDRSwgIiIpCiAgICAgICAgdXBUaWxlKGZhbHNlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwV2ViU2VydmVyKCkgewogICAgICAgIGlmIChodHRwU2VydmVyPy5pc0FsaXZlID09IHRydWUpIHsKICAgICAgICAgICAgaHR0cFNlcnZlcj8uc3RvcCgpCiAgICAgICAgfQogICAgICAgIGlmICh3ZWJTb2NrZXRTZXJ2ZXI/LmlzQWxpdmUgPT0gdHJ1ZSkgewogICAgICAgICAgICB3ZWJTb2NrZXRTZXJ2ZXI/LnN0b3AoKQogICAgICAgIH0KICAgICAgICB2YWwgYWRkcmVzc0xpc3QgPSBOZXR3b3JrVXRpbHMuZ2V0TG9jYWxJUEFkZHJlc3MoKQogICAgICAgIGlmIChhZGRyZXNzTGlzdC5hbnkoKSkgewogICAgICAgICAgICB2YWwgcG9ydCA9IGdldFBvcnQoKQogICAgICAgICAgICBodHRwU2VydmVyID0gSHR0cFNlcnZlcihwb3J0KQogICAgICAgICAgICB3ZWJTb2NrZXRTZXJ2ZXIgPSBXZWJTb2NrZXRTZXJ2ZXIocG9ydCArIDEpCiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBodHRwU2VydmVyPy5zdGFydCgpCiAgICAgICAgICAgICAgICB3ZWJTb2NrZXRTZXJ2ZXI/LnN0YXJ0KDEwMDAgKiAzMCkgLy8g6YCa5L+h6LaF5pe26K6+572uCiAgICAgICAgICAgICAgICBub3RpZmljYXRpb25MaXN0LmNsZWFyKCkKICAgICAgICAgICAgICAgIG5vdGlmaWNhdGlvbkxpc3QuYWRkQWxsKGFkZHJlc3NMaXN0Lm1hcCB7IGFkZHJlc3MgLT4KICAgICAgICAgICAgICAgICAgICBnZXRTdHJpbmcoCiAgICAgICAgICAgICAgICAgICAgICAgIFIuc3RyaW5nLmh0dHBfaXAsCiAgICAgICAgICAgICAgICAgICAgICAgIGFkZHJlc3MuaG9zdEFkZHJlc3MsCiAgICAgICAgICAgICAgICAgICAgICAgIGdldFBvcnQoKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICBob3N0QWRkcmVzcyA9IG5vdGlmaWNhdGlvbkxpc3QuZmlyc3QoKQogICAgICAgICAgICAgICAgaXNSdW4gPSB0cnVlCiAgICAgICAgICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuV0VCX1NFUlZJQ0UsIGhvc3RBZGRyZXNzKQogICAgICAgICAgICAgICAgc3RhcnRGb3JlZ3JvdW5kTm90aWZpY2F0aW9uKCkKICAgICAgICAgICAgfSBjYXRjaCAoZTogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIHRvYXN0T25VaShlLmxvY2FsaXplZE1lc3NhZ2UgPzogIiIpCiAgICAgICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgICAgICAgICBzdG9wU2VsZigpCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB0b2FzdE9uVWkoIndlYiBzZXJ2aWNlIGNhbnQgc3RhcnQsIG5vIGlwIGFkZHJlc3MiKQogICAgICAgICAgICBzdG9wU2VsZigpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldFBvcnQoKTogSW50IHsKICAgICAgICB2YXIgcG9ydCA9IGdldFByZWZJbnQoUHJlZmVyS2V5LndlYlBvcnQsIDExMjIpCiAgICAgICAgaWYgKHBvcnQgIWluIDEwMjQuLjY1NTMwKSB7CiAgICAgICAgICAgIHBvcnQgPSAxMTIyCiAgICAgICAgfQogICAgICAgIHJldHVybiBwb3J0CiAgICB9CgogICAgLyoqCiAgICAgKiDmm7TmlrDpgJrnn6UKICAgICAqLwogICAgb3ZlcnJpZGUgZnVuIHN0YXJ0Rm9yZWdyb3VuZE5vdGlmaWNhdGlvbigpIHsKICAgICAgICB2YWwgYnVpbGRlciA9IE5vdGlmaWNhdGlvbkNvbXBhdC5CdWlsZGVyKHRoaXMsIEFwcENvbnN0LmNoYW5uZWxJZFdlYikKICAgICAgICAgICAgLnNldFZpc2liaWxpdHkoTm90aWZpY2F0aW9uQ29tcGF0LlZJU0lCSUxJVFlfUFVCTElDKQogICAgICAgICAgICAuc2V0U21hbGxJY29uKFIuZHJhd2FibGUuaWNfd2ViX3NlcnZpY2Vfbm90aSkKICAgICAgICAgICAgLnNldE9uZ29pbmcodHJ1ZSkKICAgICAgICAgICAgLnNldENvbnRlbnRUaXRsZShnZXRTdHJpbmcoUi5zdHJpbmcud2ViX3NlcnZpY2UpKQogICAgICAgICAgICAuc2V0Q29udGVudFRleHQobm90aWZpY2F0aW9uTGlzdC5qb2luVG9TdHJpbmcoIlxuIikpCiAgICAgICAgICAgIC5zZXRDb250ZW50SW50ZW50KAogICAgICAgICAgICAgICAgc2VydmljZVBlbmRpbmdJbnRlbnQ8V2ViU2VydmljZT4oImNvcHlIb3N0QWRkcmVzcyIpCiAgICAgICAgICAgICkKICAgICAgICBidWlsZGVyLmFkZEFjdGlvbigKICAgICAgICAgICAgUi5kcmF3YWJsZS5pY19zdG9wX2JsYWNrXzI0ZHAsCiAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5jYW5jZWwpLAogICAgICAgICAgICBzZXJ2aWNlUGVuZGluZ0ludGVudDxXZWJTZXJ2aWNlPihJbnRlbnRBY3Rpb24uc3RvcCkKICAgICAgICApCiAgICAgICAgdmFsIG5vdGlmaWNhdGlvbiA9IGJ1aWxkZXIuYnVpbGQoKQogICAgICAgIHN0YXJ0Rm9yZWdyb3VuZChOb3RpZmljYXRpb25JZC5XZWJTZXJ2aWNlLCBub3RpZmljYXRpb24pCiAgICB9CgogICAgQFN1cHByZXNzTGludCgiT2Jzb2xldGVTZGtJbnQiKQogICAgcHJpdmF0ZSBmdW4gdXBUaWxlKGFjdGl2ZTogQm9vbGVhbikgewogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5OKSB7CiAgICAgICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICBzdGFydFNlcnZpY2U8V2ViVGlsZVNlcnZpY2U+IHsKICAgICAgICAgICAgICAgICAgICBhY3Rpb24gPSBpZiAoYWN0aXZlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEludGVudEFjdGlvbi5zdGFydAogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEludGVudEFjdGlvbi5zdG9wCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.service
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.content.Intent
+import android.net.wifi.WifiManager
+import android.os.Build
+import android.os.PowerManager
+import androidx.core.app.NotificationCompat
+import io.legado.app.R
+import io.legado.app.base.BaseService
+import io.legado.app.constant.AppConst
+import io.legado.app.constant.EventBus
+import io.legado.app.constant.IntentAction
+import io.legado.app.constant.NotificationId
+import io.legado.app.constant.PreferKey
+import io.legado.app.receiver.NetworkChangedListener
+import io.legado.app.utils.NetworkUtils
+import io.legado.app.utils.getPrefBoolean
+import io.legado.app.utils.getPrefInt
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.printOnDebug
+import io.legado.app.utils.sendToClip
+import io.legado.app.utils.servicePendingIntent
+import io.legado.app.utils.startForegroundServiceCompat
+import io.legado.app.utils.startService
+import io.legado.app.utils.stopService
+import io.legado.app.utils.toastOnUi
+import io.legado.app.web.HttpServer
+import io.legado.app.web.WebSocketServer
+import splitties.init.appCtx
+import splitties.systemservices.powerManager
+import splitties.systemservices.wifiManager
+import java.io.IOException
+
+class WebService : BaseService() {
+
+    companion object {
+        var isRun = false
+        var hostAddress = ""
+
+        fun start(context: Context) {
+            context.startService<WebService>()
+        }
+
+        fun startForeground(context: Context) {
+            val intent = Intent(context, WebService::class.java)
+            context.startForegroundServiceCompat(intent)
+        }
+
+        fun stop(context: Context) {
+            context.stopService<WebService>()
+        }
+
+        fun serve() {
+            appCtx.startService<WebService> {
+                action = "serve"
+            }
+        }
+    }
+
+    private val useWakeLock = appCtx.getPrefBoolean(PreferKey.webServiceWakeLock, false)
+    private val wakeLock: PowerManager.WakeLock by lazy {
+        powerManager.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "legado:WebService")
+            .apply {
+                setReferenceCounted(false)
+            }
+    }
+    private val wifiLock by lazy {
+        @Suppress("DEPRECATION")
+        wifiManager?.createWifiLock(WifiManager.WIFI_MODE_FULL_HIGH_PERF, "legado:WebService")
+            ?.apply {
+                setReferenceCounted(false)
+            }
+    }
+    private var httpServer: HttpServer? = null
+    private var webSocketServer: WebSocketServer? = null
+    private var notificationList = mutableListOf(appCtx.getString(R.string.service_starting))
+    private val networkChangedListener by lazy {
+        NetworkChangedListener(this)
+    }
+
+    @SuppressLint("WakelockTimeout")
+    override fun onCreate() {
+        super.onCreate()
+        if (useWakeLock) {
+            wakeLock.acquire()
+            wifiLock?.acquire()
+        }
+        isRun = true
+        upTile(true)
+        networkChangedListener.register()
+        networkChangedListener.onNetworkChanged = {
+            val addressList = NetworkUtils.getLocalIPAddress()
+            notificationList.clear()
+            if (addressList.any()) {
+                notificationList.addAll(addressList.map { address ->
+                    getString(
+                        R.string.http_ip,
+                        address.hostAddress,
+                        getPort()
+                    )
+                })
+                hostAddress = notificationList.first()
+            } else {
+                hostAddress = getString(R.string.network_connection_unavailable)
+                notificationList.add(hostAddress)
+            }
+            startForegroundNotification()
+            postEvent(EventBus.WEB_SERVICE, hostAddress)
+        }
+    }
+
+    @SuppressLint("WakelockTimeout")
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        when (intent?.action) {
+            IntentAction.stop -> stopSelf()
+            "copyHostAddress" -> sendToClip(hostAddress)
+            "serve" -> if (useWakeLock) {
+                wakeLock.acquire()
+                wifiLock?.acquire()
+            }
+
+            else -> upWebServer()
+        }
+        return super.onStartCommand(intent, flags, startId)
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        if (useWakeLock) {
+            wakeLock.release()
+            wifiLock?.release()
+        }
+        networkChangedListener.unRegister()
+        isRun = false
+        if (httpServer?.isAlive == true) {
+            httpServer?.stop()
+        }
+        if (webSocketServer?.isAlive == true) {
+            webSocketServer?.stop()
+        }
+        postEvent(EventBus.WEB_SERVICE, "")
+        upTile(false)
+    }
+
+    private fun upWebServer() {
+        if (httpServer?.isAlive == true) {
+            httpServer?.stop()
+        }
+        if (webSocketServer?.isAlive == true) {
+            webSocketServer?.stop()
+        }
+        val addressList = NetworkUtils.getLocalIPAddress()
+        if (addressList.any()) {
+            val port = getPort()
+            httpServer = HttpServer(port)
+            webSocketServer = WebSocketServer(port + 1)
+            try {
+                httpServer?.start()
+                webSocketServer?.start(1000 * 30) // 通信超时设置
+                notificationList.clear()
+                notificationList.addAll(addressList.map { address ->
+                    getString(
+                        R.string.http_ip,
+                        address.hostAddress,
+                        getPort()
+                    )
+                })
+                hostAddress = notificationList.first()
+                isRun = true
+                postEvent(EventBus.WEB_SERVICE, hostAddress)
+                startForegroundNotification()
+            } catch (e: IOException) {
+                toastOnUi(e.localizedMessage ?: "")
+                e.printOnDebug()
+                stopSelf()
+            }
+        } else {
+            toastOnUi("web service cant start, no ip address")
+            stopSelf()
+        }
+    }
+
+    private fun getPort(): Int {
+        var port = getPrefInt(PreferKey.webPort, 1122)
+        if (port !in 1024..65530) {
+            port = 1122
+        }
+        return port
+    }
+
+    /**
+     * 更新通知
+     */
+    override fun startForegroundNotification() {
+        val builder = NotificationCompat.Builder(this, AppConst.channelIdWeb)
+            .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
+            .setSmallIcon(R.drawable.ic_web_service_noti)
+            .setOngoing(true)
+            .setContentTitle(getString(R.string.web_service))
+            .setContentText(notificationList.joinToString("\n"))
+            .setContentIntent(
+                servicePendingIntent<WebService>("copyHostAddress")
+            )
+        builder.addAction(
+            R.drawable.ic_stop_black_24dp,
+            getString(R.string.cancel),
+            servicePendingIntent<WebService>(IntentAction.stop)
+        )
+        val notification = builder.build()
+        startForeground(NotificationId.WebService, notification)
+    }
+
+    @SuppressLint("ObsoleteSdkInt")
+    private fun upTile(active: Boolean) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+            kotlin.runCatching {
+                startService<WebTileService> {
+                    action = if (active) {
+                        IntentAction.start
+                    } else {
+                        IntentAction.stop
+                    }
+                }
+            }
+
+        }
+    }
+}

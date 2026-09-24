@@ -1,1 +1,234 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFib3V0CgppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LkxheW91dEluZmxhdGVyCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5QYWRkaW5nVmFsdWVzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0SW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5LkxhenlDb2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5Lml0ZW1zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmNvbGxlY3RBc1N0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uQ29tcG9zZVZpZXcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250V2VpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dE92ZXJmbG93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAppbXBvcnQgYW5kcm9pZHguZnJhZ21lbnQuYXBwLnZpZXdNb2RlbHMKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5BbmRyb2lkVmlld01vZGVsCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUubGlmZWN5Y2xlU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBEaWFsb2dGcmFtZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5Db21wb3NlRGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuQXBwRGlhbG9nU2l6ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5MZWdhZG9NaXVpeEFjdGlvbkJ1dHRvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5MZWdhZG9NaXVpeENhcmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UucmVtZW1iZXJBcHBEaWFsb2dTdHlsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS50b01pdWl4UGFsZXR0ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuZGlhbG9nLlRleHREaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuRmlsZURvYwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5GaWxlVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZGVsZXRlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZpbmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0RmlsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5saXN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNob3dEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuTXV0YWJsZVN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYXNTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5pc0FjdGl2ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBqYXZhLmlvLkZpbGVGaWx0ZXIKCmNsYXNzIENyYXNoTG9nc0RpYWxvZyA6IENvbXBvc2VEaWFsb2dGcmFnbWVudCgpIHsKCiAgICBvdmVycmlkZSB2YWwgZGlhbG9nU2l6ZTogQXBwRGlhbG9nU2l6ZSA9IEFwcERpYWxvZ1NpemUuTWFuYWdlbWVudAoKICAgIHByaXZhdGUgdmFsIHZpZXdNb2RlbCBieSB2aWV3TW9kZWxzPENyYXNoVmlld01vZGVsPigpCgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlVmlldygKICAgICAgICBpbmZsYXRlcjogTGF5b3V0SW5mbGF0ZXIsCiAgICAgICAgY29udGFpbmVyOiBWaWV3R3JvdXA/LAogICAgICAgIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPwogICAgKTogVmlldyB7CiAgICAgICAgdmlld01vZGVsLmluaXREYXRhKCkKICAgICAgICByZXR1cm4gQ29tcG9zZVZpZXcocmVxdWlyZUNvbnRleHQoKSkuYXBwbHkgewogICAgICAgICAgICBzZXRWaWV3Q29tcG9zaXRpb25TdHJhdGVneShWaWV3Q29tcG9zaXRpb25TdHJhdGVneS5EaXNwb3NlT25WaWV3VHJlZUxpZmVjeWNsZURlc3Ryb3llZCkKICAgICAgICAgICAgc2V0Q29udGVudCB7CiAgICAgICAgICAgICAgICBDcmFzaExvZ3NDb250ZW50KAogICAgICAgICAgICAgICAgICAgIHZpZXdNb2RlbCA9IHZpZXdNb2RlbCwKICAgICAgICAgICAgICAgICAgICBvblNob3dMb2dGaWxlID0geyBmaWxlRG9jIC0+IHNob3dMb2dGaWxlKGZpbGVEb2MpIH0sCiAgICAgICAgICAgICAgICAgICAgb25EaXNtaXNzID0geyBkaXNtaXNzQWxsb3dpbmdTdGF0ZUxvc3MoKSB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2hvd0xvZ0ZpbGUoZmlsZURvYzogRmlsZURvYykgewogICAgICAgIHZpZXdNb2RlbC5yZWFkRmlsZShmaWxlRG9jKSB7CiAgICAgICAgICAgIGlmIChsaWZlY3ljbGVTY29wZS5pc0FjdGl2ZSkgewogICAgICAgICAgICAgICAgc2hvd0RpYWxvZ0ZyYWdtZW50KFRleHREaWFsb2coZmlsZURvYy5uYW1lLCBpdCkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgY2xhc3MgQ3Jhc2hWaWV3TW9kZWwoYXBwbGljYXRpb246IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uKSA6IEFuZHJvaWRWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKCiAgICAgICAgcHJpdmF0ZSB2YWwgYXBwQ3R4OiBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dCA9IGFwcGxpY2F0aW9uCgogICAgICAgIHByaXZhdGUgdmFsIF9sb2dGbG93ID0gTXV0YWJsZVN0YXRlRmxvdzxMaXN0PEZpbGVEb2M+PihlbXB0eUxpc3QoKSkKICAgICAgICB2YWwgbG9nRmxvdyA9IF9sb2dGbG93LmFzU3RhdGVGbG93KCkKCiAgICAgICAgZnVuIGluaXREYXRhKCkgewogICAgICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICB2YWwgbGlzdCA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCByZXN1bHQgPSBhcnJheUxpc3RPZjxGaWxlRG9jPigpCiAgICAgICAgICAgICAgICAgICAgICAgIGFwcEN0eC5leHRlcm5hbENhY2hlRGlyCiAgICAgICAgICAgICAgICAgICAgICAgICAgICA/LmdldEZpbGUoImNyYXNoIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgID8ubGlzdEZpbGVzKEZpbGVGaWx0ZXIgeyBpdC5pc0ZpbGUgfSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgID8uZm9yRWFjaCB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVzdWx0LmFkZChGaWxlRG9jLmZyb21GaWxlKGl0KSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGJhY2t1cFBhdGggPSBBcHBDb25maWcuYmFja3VwUGF0aAogICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWJhY2t1cFBhdGguaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgdXJpID0gVXJpLnBhcnNlKGJhY2t1cFBhdGgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBGaWxlRG9jLmZyb21VcmkodXJpLCB0cnVlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5maW5kKCJjcmFzaCIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPy5saXN0IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIWl0LmlzRGlyCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfT8ubGV0IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVzdWx0LmFkZEFsbChpdCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgcmVzdWx0LnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0Lm5hbWUgfS5kaXN0aW5jdEJ5IHsgaXQubmFtZSB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIF9sb2dGbG93LnZhbHVlID0gbGlzdAogICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaShlLmxvY2FsaXplZE1lc3NhZ2UpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGZ1biByZWFkRmlsZShmaWxlRG9jOiBGaWxlRG9jLCBzdWNjZXNzOiAoU3RyaW5nKSAtPiBVbml0KSB7CiAgICAgICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgIHZhbCB0ZXh0ID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgICAgICAgICAgICAgU3RyaW5nKGZpbGVEb2MucmVhZEJ5dGVzKCkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHN1Y2Nlc3MuaW52b2tlKHRleHQpCiAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICBhcHBDdHgudG9hc3RPblVpKGUubG9jYWxpemVkTWVzc2FnZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgZnVuIGNsZWFyQ3Jhc2hMb2coKSB7CiAgICAgICAgICAgIHZpZXdNb2RlbFNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGFwcEN0eC5leHRlcm5hbENhY2hlRGlyCiAgICAgICAgICAgICAgICAgICAgICAgICAgICA/LmdldEZpbGUoImNyYXNoIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgID8ubGV0IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBGaWxlVXRpbHMuZGVsZXRlKGl0LCBmYWxzZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGJhY2t1cFBhdGggPSBBcHBDb25maWcuYmFja3VwUGF0aAogICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWJhY2t1cFBhdGguaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgdXJpID0gVXJpLnBhcnNlKGJhY2t1cFBhdGgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBGaWxlRG9jLmZyb21VcmkodXJpLCB0cnVlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5maW5kKCJjcmFzaCIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPy5kZWxldGUoKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaShlLmxvY2FsaXplZE1lc3NhZ2UpCiAgICAgICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgICAgIGluaXREYXRhKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICB9Cgp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBDcmFzaExvZ3NDb250ZW50KAogICAgdmlld01vZGVsOiBDcmFzaExvZ3NEaWFsb2cuQ3Jhc2hWaWV3TW9kZWwsCiAgICBvblNob3dMb2dGaWxlOiAoRmlsZURvYykgLT4gVW5pdCwKICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdAopIHsKICAgIHZhbCBzdHlsZSA9IHJlbWVtYmVyQXBwRGlhbG9nU3R5bGUoKQogICAgdmFsIHBhbGV0dGUgPSBzdHlsZS50b01pdWl4UGFsZXR0ZSgpCiAgICB2YWwgbG9nRmlsZXMgYnkgdmlld01vZGVsLmxvZ0Zsb3cuY29sbGVjdEFzU3RhdGUoKQogICAgdmFsIHRpdGxlID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuY3Jhc2hfbG9nKQoKICAgIEFwcERpYWxvZ0ZyYW1lKAogICAgICAgIHRpdGxlID0gdGl0bGUsCiAgICAgICAgc2Nyb2xsQ29udGVudCA9IGZhbHNlLAogICAgICAgIGNvbnRlbnQgPSB7CiAgICAgICAgICAgIExhenlDb2x1bW4oCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgLmhlaWdodEluKG1heCA9IDQyMC5kcCksCiAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNC5kcCkKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBpdGVtcyhsb2dGaWxlcywga2V5ID0geyBpdC5uYW1lIH0pIHsgZmlsZURvYyAtPgogICAgICAgICAgICAgICAgICAgIExlZ2Fkb01pdWl4Q2FyZCgKICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAuY2xpY2thYmxlIHsgb25TaG93TG9nRmlsZShmaWxlRG9jKSB9LAogICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IHN0eWxlLmZpZWxkU3VyZmFjZSwKICAgICAgICAgICAgICAgICAgICAgICAgY29udGVudENvbG9yID0gc3R5bGUucHJpbWFyeVRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IHN0eWxlLmFjdGlvblJhZGl1cywKICAgICAgICAgICAgICAgICAgICAgICAgaW5zaWRlUGFkZGluZyA9IFBhZGRpbmdWYWx1ZXMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBob3Jpem9udGFsID0gMTYuZHAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2ZXJ0aWNhbCA9IDEzLmRwCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBmaWxlRG9jLm5hbWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IHN0eWxlLnByaW1hcnlUZXh0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxNS5zcCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0Lk1lZGl1bSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9LAogICAgICAgIGFjdGlvbnMgPSB7CiAgICAgICAgICAgIExlZ2Fkb01pdWl4QWN0aW9uQnV0dG9uKAogICAgICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNsZWFyKSwKICAgICAgICAgICAgICAgIHBhbGV0dGUgPSBwYWxldHRlLAogICAgICAgICAgICAgICAgb25DbGljayA9IHsgdmlld01vZGVsLmNsZWFyQ3Jhc2hMb2coKSB9LAogICAgICAgICAgICAgICAgZGFuZ2VyID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IHN0eWxlLmFjdGlvblJhZGl1cwogICAgICAgICAgICApCiAgICAgICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoKDguZHApKQogICAgICAgICAgICBMZWdhZG9NaXVpeEFjdGlvbkJ1dHRvbigKICAgICAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jYW5jZWwpLAogICAgICAgICAgICAgICAgcGFsZXR0ZSA9IHBhbGV0dGUsCiAgICAgICAgICAgICAgICBvbkNsaWNrID0gb25EaXNtaXNzLAogICAgICAgICAgICAgICAgY29ybmVyUmFkaXVzID0gc3R5bGUuYWN0aW9uUmFkaXVzCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICApCn0K
+package io.legado.app.ui.about
+
+import android.net.Uri
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.fragment.app.viewModels
+import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.viewModelScope
+import io.legado.app.R
+import io.legado.app.help.config.AppConfig
+import io.legado.app.ui.widget.compose.AppDialogFrame
+import io.legado.app.ui.widget.compose.ComposeDialogFragment
+import io.legado.app.ui.widget.compose.AppDialogSize
+import io.legado.app.ui.widget.compose.LegadoMiuixActionButton
+import io.legado.app.ui.widget.compose.LegadoMiuixCard
+import io.legado.app.ui.widget.compose.rememberAppDialogStyle
+import io.legado.app.ui.widget.compose.toMiuixPalette
+import io.legado.app.ui.widget.dialog.TextDialog
+import io.legado.app.utils.FileDoc
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.delete
+import io.legado.app.utils.find
+import io.legado.app.utils.getFile
+import io.legado.app.utils.list
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.toastOnUi
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.io.FileFilter
+
+class CrashLogsDialog : ComposeDialogFragment() {
+
+    override val dialogSize: AppDialogSize = AppDialogSize.Management
+
+    private val viewModel by viewModels<CrashViewModel>()
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View {
+        viewModel.initData()
+        return ComposeView(requireContext()).apply {
+            setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+            setContent {
+                CrashLogsContent(
+                    viewModel = viewModel,
+                    onShowLogFile = { fileDoc -> showLogFile(fileDoc) },
+                    onDismiss = { dismissAllowingStateLoss() }
+                )
+            }
+        }
+    }
+
+    private fun showLogFile(fileDoc: FileDoc) {
+        viewModel.readFile(fileDoc) {
+            if (lifecycleScope.isActive) {
+                showDialogFragment(TextDialog(fileDoc.name, it))
+            }
+        }
+    }
+
+    class CrashViewModel(application: android.app.Application) : AndroidViewModel(application) {
+
+        private val appCtx: android.content.Context = application
+
+        private val _logFlow = MutableStateFlow<List<FileDoc>>(emptyList())
+        val logFlow = _logFlow.asStateFlow()
+
+        fun initData() {
+            viewModelScope.launch {
+                try {
+                    val list = withContext(Dispatchers.IO) {
+                        val result = arrayListOf<FileDoc>()
+                        appCtx.externalCacheDir
+                            ?.getFile("crash")
+                            ?.listFiles(FileFilter { it.isFile })
+                            ?.forEach {
+                                result.add(FileDoc.fromFile(it))
+                            }
+                        val backupPath = AppConfig.backupPath
+                        if (!backupPath.isNullOrEmpty()) {
+                            val uri = Uri.parse(backupPath)
+                            FileDoc.fromUri(uri, true)
+                                .find("crash")
+                                ?.list {
+                                    !it.isDir
+                                }?.let {
+                                    result.addAll(it)
+                                }
+                        }
+                        result.sortedByDescending { it.name }.distinctBy { it.name }
+                    }
+                    _logFlow.value = list
+                } catch (e: Exception) {
+                    appCtx.toastOnUi(e.localizedMessage)
+                }
+            }
+        }
+
+        fun readFile(fileDoc: FileDoc, success: (String) -> Unit) {
+            viewModelScope.launch {
+                try {
+                    val text = withContext(Dispatchers.IO) {
+                        String(fileDoc.readBytes())
+                    }
+                    success.invoke(text)
+                } catch (e: Exception) {
+                    appCtx.toastOnUi(e.localizedMessage)
+                }
+            }
+        }
+
+        fun clearCrashLog() {
+            viewModelScope.launch {
+                try {
+                    withContext(Dispatchers.IO) {
+                        appCtx.externalCacheDir
+                            ?.getFile("crash")
+                            ?.let {
+                                FileUtils.delete(it, false)
+                            }
+                        val backupPath = AppConfig.backupPath
+                        if (!backupPath.isNullOrEmpty()) {
+                            val uri = Uri.parse(backupPath)
+                            FileDoc.fromUri(uri, true)
+                                .find("crash")
+                                ?.delete()
+                        }
+                    }
+                } catch (e: Exception) {
+                    appCtx.toastOnUi(e.localizedMessage)
+                } finally {
+                    initData()
+                }
+            }
+        }
+
+    }
+
+}
+
+@Composable
+private fun CrashLogsContent(
+    viewModel: CrashLogsDialog.CrashViewModel,
+    onShowLogFile: (FileDoc) -> Unit,
+    onDismiss: () -> Unit
+) {
+    val style = rememberAppDialogStyle()
+    val palette = style.toMiuixPalette()
+    val logFiles by viewModel.logFlow.collectAsState()
+    val title = stringResource(R.string.crash_log)
+
+    AppDialogFrame(
+        title = title,
+        scrollContent = false,
+        content = {
+            LazyColumn(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(max = 420.dp),
+                verticalArrangement = Arrangement.spacedBy(4.dp)
+            ) {
+                items(logFiles, key = { it.name }) { fileDoc ->
+                    LegadoMiuixCard(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clickable { onShowLogFile(fileDoc) },
+                        color = style.fieldSurface,
+                        contentColor = style.primaryText,
+                        cornerRadius = style.actionRadius,
+                        insidePadding = PaddingValues(
+                            horizontal = 16.dp,
+                            vertical = 13.dp
+                        )
+                    ) {
+                        Text(
+                            text = fileDoc.name,
+                            color = style.primaryText,
+                            fontSize = 15.sp,
+                            fontWeight = FontWeight.Medium,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                    }
+                }
+            }
+        },
+        actions = {
+            LegadoMiuixActionButton(
+                text = stringResource(R.string.clear),
+                palette = palette,
+                onClick = { viewModel.clearCrashLog() },
+                danger = true,
+                cornerRadius = style.actionRadius
+            )
+            Spacer(modifier = Modifier.width(8.dp))
+            LegadoMiuixActionButton(
+                text = stringResource(R.string.cancel),
+                palette = palette,
+                onClick = onDismiss,
+                cornerRadius = style.actionRadius
+            )
+        }
+    )
+}

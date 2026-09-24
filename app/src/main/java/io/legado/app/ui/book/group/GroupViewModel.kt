@@ -1,1 +1,64 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suZ3JvdXAKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tHcm91cAoKY2xhc3MgR3JvdXBWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKCiAgICBmdW4gdXBHcm91cCh2YXJhcmcgYm9va0dyb3VwOiBCb29rR3JvdXAsIGZpbmFsbHk6ICgoKSAtPiBVbml0KT8gPSBudWxsKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGFwcERiLmJvb2tHcm91cERhby51cGRhdGUoKmJvb2tHcm91cCkKICAgICAgICB9Lm9uRmluYWxseSB7CiAgICAgICAgICAgIGZpbmFsbHk/Lmludm9rZSgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biB1cE9yZGVyKGdyb3VwczogTGlzdDxCb29rR3JvdXA+KSB7CiAgICAgICAgaWYgKGdyb3Vwcy5pc0VtcHR5KCkpIHJldHVybgogICAgICAgIHZhbCBub3JtYWxpemVkID0gZ3JvdXBzLm1hcEluZGV4ZWQgeyBpbmRleCwgZ3JvdXAgLT4KICAgICAgICAgICAgZ3JvdXAuY29weShvcmRlciA9IGluZGV4ICsgMSkKICAgICAgICB9CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGFwcERiLmJvb2tHcm91cERhby51cGRhdGUoKm5vcm1hbGl6ZWQudG9UeXBlZEFycmF5KCkpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBhZGRHcm91cCgKICAgICAgICBncm91cE5hbWU6IFN0cmluZywKICAgICAgICBib29rU29ydDogSW50LAogICAgICAgIGVuYWJsZVJlZnJlc2g6IEJvb2xlYW4sCiAgICAgICAgb25seVVwZGF0ZVJlYWQ6IEJvb2xlYW4sCiAgICAgICAgY292ZXI6IFN0cmluZz8sCiAgICAgICAgZmluYWxseTogKCkgLT4gVW5pdAogICAgKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBncm91cElkID0gYXBwRGIuYm9va0dyb3VwRGFvLmdldFVudXNlZElkKCkKICAgICAgICAgICAgdmFsIGJvb2tHcm91cCA9IEJvb2tHcm91cCgKICAgICAgICAgICAgICAgIGdyb3VwSWQgPSBncm91cElkLAogICAgICAgICAgICAgICAgZ3JvdXBOYW1lID0gZ3JvdXBOYW1lLAogICAgICAgICAgICAgICAgY292ZXIgPSBjb3ZlciwKICAgICAgICAgICAgICAgIGJvb2tTb3J0ID0gYm9va1NvcnQsCiAgICAgICAgICAgICAgICBlbmFibGVSZWZyZXNoID0gZW5hYmxlUmVmcmVzaCwKICAgICAgICAgICAgICAgIG9ubHlVcGRhdGVSZWFkID0gb25seVVwZGF0ZVJlYWQsCiAgICAgICAgICAgICAgICBvcmRlciA9IGFwcERiLmJvb2tHcm91cERhby5tYXhPcmRlci5wbHVzKDEpCiAgICAgICAgICAgICkKICAgICAgICAgICAgYXBwRGIuYm9va0dyb3VwRGFvLmdldEJ5SUQoZ3JvdXBJZCkgPzogYXBwRGIuYm9va0Rhby5yZW1vdmVHcm91cChncm91cElkKQogICAgICAgICAgICBhcHBEYi5ib29rR3JvdXBEYW8uaW5zZXJ0KGJvb2tHcm91cCkKICAgICAgICB9Lm9uRmluYWxseSB7CiAgICAgICAgICAgIGZpbmFsbHkoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGVsR3JvdXAoYm9va0dyb3VwOiBCb29rR3JvdXAsIGZpbmFsbHk6ICgpIC0+IFVuaXQpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgYXBwRGIuYm9va0dyb3VwRGFvLmRlbGV0ZShib29rR3JvdXApCiAgICAgICAgICAgIGFwcERiLmJvb2tEYW8ucmVtb3ZlR3JvdXAoYm9va0dyb3VwLmdyb3VwSWQpCiAgICAgICAgfS5vbkZpbmFsbHkgewogICAgICAgICAgICBmaW5hbGx5KCkKICAgICAgICB9CiAgICB9CgoKfQo=
+package io.legado.app.ui.book.group
+
+import android.app.Application
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BookGroup
+
+class GroupViewModel(application: Application) : BaseViewModel(application) {
+
+    fun upGroup(vararg bookGroup: BookGroup, finally: (() -> Unit)? = null) {
+        execute {
+            appDb.bookGroupDao.update(*bookGroup)
+        }.onFinally {
+            finally?.invoke()
+        }
+    }
+
+    fun upOrder(groups: List<BookGroup>) {
+        if (groups.isEmpty()) return
+        val normalized = groups.mapIndexed { index, group ->
+            group.copy(order = index + 1)
+        }
+        execute {
+            appDb.bookGroupDao.update(*normalized.toTypedArray())
+        }
+    }
+
+    fun addGroup(
+        groupName: String,
+        bookSort: Int,
+        enableRefresh: Boolean,
+        onlyUpdateRead: Boolean,
+        cover: String?,
+        finally: () -> Unit
+    ) {
+        execute {
+            val groupId = appDb.bookGroupDao.getUnusedId()
+            val bookGroup = BookGroup(
+                groupId = groupId,
+                groupName = groupName,
+                cover = cover,
+                bookSort = bookSort,
+                enableRefresh = enableRefresh,
+                onlyUpdateRead = onlyUpdateRead,
+                order = appDb.bookGroupDao.maxOrder.plus(1)
+            )
+            appDb.bookGroupDao.getByID(groupId) ?: appDb.bookDao.removeGroup(groupId)
+            appDb.bookGroupDao.insert(bookGroup)
+        }.onFinally {
+            finally()
+        }
+    }
+
+    fun delGroup(bookGroup: BookGroup, finally: () -> Unit) {
+        execute {
+            appDb.bookGroupDao.delete(bookGroup)
+            appDb.bookDao.removeGroup(bookGroup.groupId)
+        }.onFinally {
+            finally()
+        }
+    }
+
+
+}

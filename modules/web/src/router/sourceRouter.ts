@@ -1,1 +1,23 @@
-aW1wb3J0IHNvdXJjZUVkaXRvciBmcm9tICcuLi92aWV3cy9Tb3VyY2VFZGl0b3IudnVlJwppbXBvcnQgeyBjcmVhdGVXZWJIYXNoSGlzdG9yeSwgY3JlYXRlUm91dGVyIH0gZnJvbSAndnVlLXJvdXRlcicKCmV4cG9ydCBjb25zdCBzb3VyY2VSb3V0ZXMgPSBbCiAgewogICAgcGF0aDogJy9ib29rU291cmNlJywKICAgIG5hbWU6ICdib29rLWhvbWUnLAogICAgY29tcG9uZW50OiBzb3VyY2VFZGl0b3IsCiAgfSwKICB7CiAgICBwYXRoOiAnL3Jzc1NvdXJjZScsCiAgICBuYW1lOiAncnNzLWhvbWUnLAogICAgY29tcG9uZW50OiBzb3VyY2VFZGl0b3IsCiAgfSwKXQoKY29uc3Qgcm91dGVyID0gY3JlYXRlUm91dGVyKHsKICAvLyAgIGhpc3Rvcnk6IGNyZWF0ZVdlYkhpc3RvcnkocHJvY2Vzcy5lbnYuQkFTRV9VUkwpLAogIGhpc3Rvcnk6IGNyZWF0ZVdlYkhhc2hIaXN0b3J5KCksCiAgcm91dGVzOiBzb3VyY2VSb3V0ZXMsCn0pCgpleHBvcnQgZGVmYXVsdCByb3V0ZXIK
+import sourceEditor from '../views/SourceEditor.vue'
+import { createWebHashHistory, createRouter } from 'vue-router'
+
+export const sourceRoutes = [
+  {
+    path: '/bookSource',
+    name: 'book-home',
+    component: sourceEditor,
+  },
+  {
+    path: '/rssSource',
+    name: 'rss-home',
+    component: sourceEditor,
+  },
+]
+
+const router = createRouter({
+  //   history: createWebHistory(process.env.BASE_URL),
+  history: createWebHashHistory(),
+  routes: sourceRoutes,
+})
+
+export default router

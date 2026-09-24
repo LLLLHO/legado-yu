@@ -1,1 +1,208 @@
-IyDmraPliJnooajovr7lvI/lrabkuaAKCi0gW+WfuuacrOWMuemFjV0KLSBb5YWD5a2X56ymXQogIC0gW+iLseaWh+WPpeWPt10KICAtIFvlrZfnrKbpm4ZdCiAgICAtIFvlkKblrprlrZfnrKbpm4ZdCiAgLSBb6YeN5aSNXQogICAgLSBb5pif5Y+3XQogICAgLSBb5Yqg5Y+3XQogICAgLSBb6Zeu5Y+3XQogIC0gW+iKseaLrOWPt10KICAtIFvlrZfnrKbnu4RdCiAgLSBb5YiG5pSv57uT5p6EXQogIC0gW+i9rOS5ieeJueauiuWtl+espl0KICAtIFvlrprkvY3nrKZdCiAgICAtIFvmj5LlhaXnrKblj7ddCiAgICAtIFvnvo7lhYPnrKblj7ddCi0gW+eugOWGmeWtl+espumbhl0KLSBb5pat6KiAXQogIC0gW+ato+WQkeWFiOihjOaWreiogF0KICAtIFvotJ/lkJHlhYjooYzmlq3oqIBdCiAgLSBb5q2j5ZCR5ZCO6KGM5pat6KiAXQogIC0gW+i0n+WQkeWQjuihjOaWreiogF0KLSBb5qCH6K6wXQogIC0gW+S4jeWMuuWIhuWkp+Wwj+WGmV0KICAtIFvlhajlsYDmkJzntKJdCiAgLSBb5aSa6KGM5Yy56YWNXQotIFvluLjnlKjmraPliJnooajovr7lvI9dCgojIyAxLiDln7rmnKzljLnphY0KCuato+WImeihqOi+vuW8j+WPquaYr+aIkeS7rOeUqOS6juWcqOaWh+acrOS4reajgOe0ouWtl+avjeWSjOaVsOWtl+eahOaooeW8j+OAguS+i+Wmguato+WImeihqOi+vuW8jyBgY2F0YO+8jOihqOekujog5a2X5q+NIGBjYCDlkI7pnaLot5/nnYDkuIDkuKrlrZfmr40gYGFg77yM5YaN5ZCO6Z2i6Lef552A5LiA5Liq5a2X5q+NIGB0YOOAgjxwcmU+ImNhdCIgPT4gVGhlIDxzdHJvbmc+YGNhdGA8L3N0cm9uZz4gc2F0IG9uIHRoZSBtYXQ8L3ByZT4KCuato+WImeihqOi+vuW8jyBgMTIzYCDkvJrljLnphY3lrZfnrKbkuLIgIjEyMyLjgILpgJrov4flsIbmraPliJnooajovr7lvI/kuK3nmoTmr4/kuKrlrZfnrKbpgJDkuKrkuI7opoHljLnphY3nmoTlrZfnrKbkuLLkuK3nmoTmr4/kuKrlrZfnrKbov5vooYzmr5TovoPvvIzmnaXlrozmiJDmraPliJnljLnphY3jgIIK5q2j5YiZ6KGo6L6+5byP6YCa5bi45Yy65YiG5aSn5bCP5YaZ77yM5Zug5q2k5q2j5YiZ6KGo6L6+5byPIGBDYXRgIOS4juWtl+espuS4siAiY2F0IiDkuI3ljLnphY3jgII8cHJlPiJDYXQiID0+IFRoZSBjYXQgc2F0IG9uIHRoZSA8c3Ryb25nPmBDYXRgPC9zdHJvbmc+PC9wcmU+CgojIyAyLiDlhYPlrZfnrKYKCuWFg+Wtl+espuaYr+ato+WImeihqOi+vuW8j+eahOWfuuacrOe7hOaIkOWFg+e0oOOAguWFg+Wtl+espuWcqOi/memHjOi3n+Wug+mAmuW4uOihqOi+vueahOaEj+aAneS4jeS4gOagt++8jOiAjOaYr+S7peafkOenjeeJueauiueahOWQq+S5ieWOu+ino+mHiuOAguacieS6m+WFg+Wtl+espuWGmeWcqOaWueaLrOWPt+WGheeahOaXtuWAmeacieeJueauiuWQq+S5ieOAggrlhYPlrZfnrKblpoLkuIs6Cgp85YWD5a2X56ymfOaPj+i/sHwKfDotLS0tOnwtLS0tfAp8LnzljLnphY3pmaTmjaLooYznrKbku6XlpJbnmoTku7vmhI/lrZfnrKbjgIJ8CnxbIF185a2X56ym57G777yM5Yy56YWN5pa55ous5Y+35Lit5YyF5ZCr55qE5Lu75oSP5a2X56ym44CCfAp8W14gXXzlkKblrprlrZfnrKbnsbvjgILljLnphY3mlrnmi6zlj7fkuK3kuI3ljIXlkKvnmoTku7vmhI/lrZfnrKZ8CnwqfOWMuemFjeWJjemdoueahOWtkOihqOi+vuW8j+mbtuasoeaIluWkmuasoXwKfCt85Yy56YWN5YmN6Z2i55qE5a2Q6KGo6L6+5byP5LiA5qyh5oiW5aSa5qyhfAp8P3zljLnphY3liY3pnaLnmoTlrZDooajovr7lvI/pm7bmrKHmiJbkuIDmrKHvvIzmiJbmjIfmmI7kuIDkuKrpnZ7otKrlqarpmZDlrprnrKbjgIJ8Cnx7bixtfXzoirHmi6zlj7fvvIzljLnphY3liY3pnaLlrZfnrKboh7PlsJEgbiDmrKHvvIzkvYbmmK/kuI3otoXov4cgbSDmrKHjgIJ8CnwoeHl6KXzlrZfnrKbnu4TvvIzmjInnhafnoa7liIfnmoTpobrluo/ljLnphY3lrZfnrKZ4eXrjgIJ8CnwmIzEyNDt85YiG5pSv57uT5p6E77yM5Yy56YWN56ym5Y+35LmL5YmN55qE5a2X56ym5oiW5ZCO6Z2i55qE5a2X56ym44CCfAp8JiM5Mjt86L2s5LmJ56ym77yM5a6D5Y+v5Lul6L+Y5Y6f5YWD5a2X56ym5Y6f5p2l55qE5ZCr5LmJ77yM5YWB6K645L2g5Yy56YWN5L+d55WZ5a2X56ymIDxjb2RlPlsgXSAoICkgeyB9IC4gKiArID8gXiAkIFwgJiMxMjQ7PC9jb2RlPnwKfF585Yy56YWN6KGM55qE5byA5aeLfAp8JHzljLnphY3ooYznmoTnu5PmnZ98CgojIyAyLjEg6Iux5paH5Y+l5Y+3Cgroi7Hmloflj6Xlj7cgYC5gIOaYr+WFg+Wtl+espueahOacgOeugOWNleeahOS+i+WtkOOAguWFg+Wtl+espiBgLmAg5Y+v5Lul5Yy56YWN5Lu75oSP5Y2V5Liq5a2X56ym44CC5a6D5LiN5Lya5Yy56YWN5o2i6KGM56ym5ZKM5paw6KGM55qE5a2X56ym44CC5L6L5aaC5q2j5YiZ6KGo6L6+5byPIGAuYXJg77yM6KGo56S6OiDku7vmhI/lrZfnrKblkI7pnaLot5/nnYDkuIDkuKrlrZfmr40gYGFg77yMCuWGjeWQjumdoui3n+edgOS4gOS4quWtl+avjSBgcmDjgII8cHJlPiIuYXIiID0+IFRoZSA8c3Ryb25nPmBjYXJgPC9zdHJvbmc+IDxzdHJvbmc+YHBhcmA8L3N0cm9uZz5rZWQgaW4gdGhlIDxzdHJvbmc+YGdhcmA8L3N0cm9uZz5hZ2UuPC9wcmU+CgojIyAyLjIg5a2X56ym6ZuGCgrlrZfnrKbpm4bkuZ/np7DkuLrlrZfnrKbnsbvjgILmlrnmi6zlj7fooqvnlKjkuo7mjIflrprlrZfnrKbpm4bjgILkvb/nlKjlrZfnrKbpm4blhoXnmoTov57lrZfnrKbmnaXmjIflrprlrZfnrKbojIPlm7TjgILmlrnmi6zlj7flhoXnmoTlrZfnrKbojIPlm7TnmoTpobrluo/lubbkuI3ph43opoHjgIIK5L6L5aaC5q2j5YiZ6KGo6L6+5byPIGBbVHRdaGVg77yM6KGo56S6OiDlpKflhpkgYFRgIOaIluWwj+WGmSBgdGAg77yM5ZCO6Lef5a2X5q+NIGBoYO+8jOWGjeWQjui3n+Wtl+avjSBgZWDjgII8cHJlPiJbVHRdaGUiID0+IDxzdHJvbmc+YFRoZWA8L3N0cm9uZz4gY2FyIHBhcmtlZCBpbiA8c3Ryb25nPmB0aGVgPC9zdHJvbmc+IGdhcmFnZS48L3ByZT4KCueEtuiAjO+8jOWtl+espumbhuS4reeahOiLseaWh+WPpeWPt+ihqOekuuWug+Wtl+mdoueahOWQq+S5ieOAguato+WImeihqOi+vuW8jyBgYXJbLl1g77yM6KGo56S65bCP5YaZ5a2X5q+NIGBhYO+8jOWQjumdoui3n+edgOS4gOS4quWtl+avjSBgcmDvvIzlho3lkI7pnaLot5/nnYDkuIDkuKroi7Hmloflj6Xlj7cgYC5gIOWtl+espuOAgjxwcmU+ImFyWy5dIiA9PiBBIGdhcmFnZSBpcyBhIGdvb2QgcGxhY2UgdG8gcGFyayBhIGM8c3Ryb25nPmBhci5gPC9zdHJvbmc+PC9wcmU+CgojIyMgMi4yLjEg5ZCm5a6a5a2X56ym6ZuGCgrkuIDoiKzmnaXor7Tmj5LlhaXlrZfnrKYgYF5gIOihqOekuuS4gOS4quWtl+espuS4sueahOW8gOWni++8jOS9huaYr+W9k+Wug+WcqOaWueaLrOWPt+WGheWHuueOsOaXtu+8jOWug+S8muWPlua2iOWtl+espumbhuOAguS+i+Wmguato+WImeihqOi+vuW8jyBgW15jXWFyYO+8jOihqOekujog6Zmk5LqG5a2X5q+NIGBjYCDku6XlpJbnmoTku7vmhI/lrZfnrKbvvIzlkI7pnaLot5/nnYDlrZfnrKYgYGFg77yMCuWGjeWQjumdoui3n+edgOS4gOS4quWtl+avjSBgcmDjgII8cHJlPiJbXmNdYXIiID0+IFRoZSBjYXIgPHN0cm9uZz5gcGFyYDwvc3Ryb25nPmtlZCBpbiB0aGUgPHN0cm9uZz5gZ2FyYDwvc3Ryb25nPmFnZS48L3ByZT4KCiMjIDIuMyDph43lpI0KCuS7peS4i+WFg+Wtl+espiBgK2DvvIxgKmAg5oiWIGA/YCDnlKjkuo7mjIflrprlrZDmqKHlvI/lj6/ku6Xlh7rnjrDlpJrlsJHmrKHjgILov5nkupvlhYPlrZfnrKblnKjkuI3lkIzmg4XlhrXkuIvnmoTkvZznlKjkuI3lkIzjgIIKCiMjIyAyLjMuMSDmmJ/lj7cKCuivpeespuWPtyBgKmAg6KGo56S65Yy56YWN5LiK5LiA5Liq5Yy56YWN6KeE5YiZ55qE6Zu25qyh5oiW5aSa5qyh44CC5q2j5YiZ6KGo6L6+5byPIGBhKmAg6KGo56S65bCP5YaZ5a2X5q+NIGBhYCDlj6/ku6Xph43lpI3pm7bmrKHmiJbogIXlpJrmrKHjgILkvYbmmK/lroPlpoLmnpzlh7rnjrDlnKjlrZfnrKbpm4bmiJbogIXlrZfnrKbnsbvkuYvlkI7vvIzlroPooajnpLrmlbTkuKrlrZfnrKbpm4bnmoTph43lpI3jgIIK5L6L5aaC5q2j5YiZ6KGo6L6+5byPIGBbYS16XSpg77yM6KGo56S6OiDkuIDooYzkuK3lj6/ku6XljIXlkKvku7vmhI/mlbDph4/nmoTlsI/lhpnlrZfmr43jgII8cHJlPiJbYS16XSoiID0+IFQ8c3Ryb25nPmBoZWA8L3N0cm9uZz4gPHN0cm9uZz5gY2FyYDwvc3Ryb25nPiA8c3Ryb25nPmBwYXJrZWRgPC9zdHJvbmc+IDxzdHJvbmc+YGluYDwvc3Ryb25nPiA8c3Ryb25nPmB0aGVgPC9zdHJvbmc+IDxzdHJvbmc+YGdhcmFnZWA8L3N0cm9uZz4gIzIxLjwvcHJlPgoK6K+lIGAqYCDnrKblj7flj6/ku6XkuI7lhYPnrKblj7cgYC5gIOeUqOWcqOS4gOi1t++8jOeUqOadpeWMuemFjeS7u+aEj+Wtl+espuS4siBgLipg44CC6K+lIGAqYCDnrKblj7flj6/ku6XkuI7nqbrmoLznrKYgYFxzYCDkuIDotbfkvb/nlKjvvIznlKjmnaXljLnphY3kuIDkuLLnqbrmoLzlrZfnrKbjgIIK5L6L5aaC5q2j5YiZ6KGo6L6+5byPIGBccypjYXRccypg77yM6KGo56S6OiDpm7bkuKrmiJblpJrkuKrnqbrmoLzvvIzlkI7pnaLot5/lsI/lhpnlrZfmr40gYGNg77yM5YaN5ZCO6Z2i6Lef5bCP5YaZ5a2X5q+NIGBhYO+8jOWGjeWGjeWQjumdoui3n+Wwj+WGmeWtl+avjSBgdGDvvIzlkI7pnaLlho3ot5/pm7bkuKrmiJblpJrkuKrnqbrmoLzjgII8cHJlPiJccypjYXRccyoiID0+IFRoZSBmYXQ8c3Ryb25nPmAgY2F0IGA8L3N0cm9uZz5zYXQgb24gdGhlIDxzdHJvbmc+YGNhdGA8L3N0cm9uZz4uPC9wcmU+CgojIyMgMi4zLjIg5Yqg5Y+3Cgror6XnrKblj7cgYCtgIOWMuemFjeS4iuS4gOS4quWtl+espueahOS4gOasoeaIluWkmuasoeOAguS+i+Wmguato+WImeihqOi+vuW8jyBgYy4rdGDvvIzooajnpLo6IOS4gOS4quWwj+WGmeWtl+avjSBgY2DvvIzlkI7ot5/ku7vmhI/mlbDph4/nmoTlrZfnrKbvvIzlkI7ot5/lsI/lhpnlrZfmr40gYHRg44CCPHByZT4iYy4rdCIgPT4gVGhlIGZhdCA8c3Ryb25nPmBjYXQgc2F0IG9uIHRoZSBtYXRgPC9zdHJvbmc+LjwvcHJlPgoKIyMjIDIuMy4zIOmXruWPtwoK5Zyo5q2j5YiZ6KGo6L6+5byP5Lit77yM5YWD5a2X56ymIGA/YCDnlKjmnaXooajnpLrliY3kuIDkuKrlrZfnrKbmmK/lj6/pgInnmoTjgILor6XnrKblj7fljLnphY3liY3kuIDkuKrlrZfnrKbnmoTpm7bmrKHmiJbkuIDmrKHjgIIK5L6L5aaC5q2j5YiZ6KGo6L6+5byPIGBbVF0/aGVg77yM6KGo56S6OiDlj6/pgInnmoTlpKflhpnlrZfmr40gYFRg77yM5ZCO6Z2i6Lef5bCP5YaZ5a2X5q+NIGBoYO+8jOWQjui3n+Wwj+WGmeWtl+avjSBgZWDjgII8cHJlPiJbVF1oZSIgPT4gPHN0cm9uZz5gVGhlYDwvc3Ryb25nPiBjYXIgaXMgcGFya2VkIGluIHRoZSBnYXJhZ2UuPC9wcmU+PHByZT4iW1RdP2hlIiA9PiA8c3Ryb25nPmBUaGVgPC9zdHJvbmc+IGNhciBpcyBwYXJrZWQgaW4gdDxzdHJvbmc+YGhlYDwvc3Ryb25nPiBnYXJhZ2UuPC9wcmU+CgojIyAyLjQg6Iqx5ous5Y+3CgrlnKjmraPliJnooajovr7lvI/kuK3oirHmi6zlj7co5Lmf6KKr56ew5Li66YeP6K+NID8p55So5LqO5oyH5a6a5a2X56ym5oiW5LiA57uE5a2X56ym5Y+v5Lul6YeN5aSN55qE5qyh5pWw44CC5L6L5aaC5q2j5YiZ6KGo6L6+5byPIGBbMC05XXsyLDN9YO+8jOihqOekujog5Yy56YWN6Iez5bCRMuS9jeaVsOWtl+S9huS4jei2hei/hzPkvY0oMOWIsDnojIPlm7TlhoXnmoTlrZfnrKYp44CCPHByZT4iWzAtOV17MiwzfSIgPT4gVGhlIG51bWJlciB3YXMgOS48c3Ryb25nPmA5OTlgPC9zdHJvbmc+NyBidXQgd2Ugcm91bmRlZCBpdCBvZmYgdG8gPHN0cm9uZz5gMTBgPC9zdHJvbmc+LjAuPC9wcmU+CgrmiJHku6zlj6/ku6XnnIHnlaXnrKzkuozkuKrmlbDlrZfjgILkvovlpoLmraPliJnooajovr7lvI8gYFswLTldezIsfWDvvIzooajnpLo6IOWMuemFjTLkuKrmiJbmm7TlpJrkuKrmlbDlrZfjgILlpoLmnpzmiJHku6zkuZ/liKDpmaTpgJflj7fvvIzliJnmraPliJnooajovr7lvI8gYFswLTldezJ9YO+8jOihqOekujog5Yy56YWN5q2j5aW95Li6MuS9jeaVsOeahOaVsOWtl+OAgjxwcmU+IlswLTldezIsfSIgPT4gVGhlIG51bWJlciB3YXMgOS48c3Ryb25nPmA5OTk3YDwvc3Ryb25nPiBidXQgd2Ugcm91bmRlZCBpdCBvZmYgdG8gPHN0cm9uZz5gMTBgPC9zdHJvbmc+LjAuPC9wcmU+PHByZT4iWzAtOV17Mn0iID0+IFRoZSBudW1iZXIgd2FzIDkuPHN0cm9uZz5gOTlgPC9zdHJvbmc+PHN0cm9uZz5gOTdgPC9zdHJvbmc+IGJ1dCB3ZSByb3VuZGVkIGl0IG9mZiB0byA8c3Ryb25nPmAxMGA8L3N0cm9uZz4uMC48L3ByZT4KCiMjIDIuNSDlrZfnrKbnu4QKCuWtl+espue7hOaYr+S4gOe7hOWGmeWcqOWchuaLrOWPt+WGheeahOWtkOaooeW8jyBgKC4uLilg44CC5q2j5aaC5oiR5Lus5Zyo5q2j5YiZ6KGo6L6+5byP5Lit6K6o6K6655qE6YKj5qC377yM5aaC5p6c5oiR5Lus5oqK5LiA5Liq6YeP6K+N5pS+5Zyo5LiA5Liq5a2X56ym5LmL5ZCO77yM5a6D5Lya6YeN5aSN5YmN5LiA5Liq5a2X56ym44CCCuS9huaYr++8jOWmguaenOaIkeS7rOaKiumHj+ivjeaUvuWcqOS4gOS4quWtl+espue7hOS5i+WQju+8jOWug+S8mumHjeWkjeaVtOS4quWtl+espue7hOOAggrkvovlpoLmraPliJnooajovr7lvI8gYChhYikqYCDooajnpLrljLnphY3pm7bkuKrmiJblpJrkuKrnmoTlrZfnrKbkuLIgImFiIuOAguaIkeS7rOi/mOWPr+S7peWcqOWtl+espue7hOS4reS9v+eUqOWFg+Wtl+espiBgfGDjgILkvovlpoLmraPliJnooajovr7lvI8gYChjfGd8cClhcmDvvIzooajnpLo6IOWwj+WGmeWtl+avjSBgY2DjgIFgZ2Ag5oiWIGBwYCDlkI7pnaLot5/lrZfmr40gYGFg77yM5ZCO6Lef5a2X5q+NIGByYOOAgjxwcmU+IihjfGd8cClhciIgPT4gVGhlIDxzdHJvbmc+YGNhcmA8L3N0cm9uZz4gaXMgPHN0cm9uZz5gcGFyYDwvc3Ryb25nPmtlZCBpbiB0aGUgPHN0cm9uZz5gZ2FyYDwvc3Ryb25nPmFnZS48L3ByZT4KCiMjIDIuNiDliIbmlK/nu5PmnoQKCuWcqOato+WImeihqOi+vuW8j+S4reWeguebtOadoSBgfGAg55So5p2l5a6a5LmJ5YiG5pSv57uT5p6E77yM5YiG5pSv57uT5p6E5bCx5YOP5aSa5Liq6KGo6L6+5byP5LmL6Ze055qE5p2h5Lu244CC546w5Zyo5L2g5Y+v6IO96K6k5Li66L+Z5Liq5a2X56ym6ZuG5ZKM5YiG5pSv5py65p6E55qE5bel5L2c5pa55byP5LiA5qC344CCCuS9huaYr+Wtl+espumbhuWSjOWIhuaUr+e7k+aehOW3qOWkp+eahOWMuuWIq+aYr+Wtl+espumbhuWPquWcqOWtl+espue6p+WIq+S4iuacieS9nOeUqO+8jOeEtuiAjOWIhuaUr+e7k+aehOWcqOihqOi+vuW8j+e6p+WIq+S4iuS+neeEtuWPr+S7peS9v+eUqOOAggrkvovlpoLmraPliJnooajovr7lvI8gYChUfHQpaGV8Y2FyYO+8jOihqOekujog5aSn5YaZ5a2X5q+NIGBUYCDmiJblsI/lhpnlrZfmr40gYHRg77yM5ZCO6Z2i6Lef5bCP5YaZ5a2X5q+NIGBoYO+8jOWQjui3n+Wwj+WGmeWtl+avjSBgZWAg5oiW5bCP5YaZ5a2X5q+NIGBjYO+8jOWQjui3n+Wwj+WGmeWtl+avjSBgYWDvvIzlkI7ot5/lsI/lhpnlrZfmr40gYHJg44CCPHByZT4iKFR8dCloZXxjYXIiID0+IDxzdHJvbmc+YFRoZWA8L3N0cm9uZz4gPHN0cm9uZz5gY2FyYDwvc3Ryb25nPiBpcyBwYXJrZWQgaW4gPHN0cm9uZz5gdGhlYDwvc3Ryb25nPiBnYXJhZ2UuPC9wcmU+CgojIyAyLjcg6L2s5LmJ54m55q6K5a2X56ymCgrmraPliJnooajovr7lvI/kuK3kvb/nlKjlj43mlpzmnaAgYFxgIOadpei9rOS5ieS4i+S4gOS4quWtl+espuOAgui/meWwhuWFgeiuuOS9oOS9v+eUqOS/neeVmeWtl+espuadpeS9nOS4uuWMuemFjeWtl+espiBgeyB9IFsgXSAvIFwgKyAqIC4gJCBeIHwgP2DjgILlnKjnibnmrorlrZfnrKbliY3pnaLliqAgYFxg77yM5bCx5Y+v5Lul5L2/55So5a6D5p2l5YGa5Yy56YWN5a2X56ym44CCCuS+i+Wmguato+WImeihqOi+vuW8jyBgLmAg5piv55So5p2l5Yy56YWN6Zmk5LqG5o2i6KGM56ym5Lul5aSW55qE5Lu75oSP5a2X56ym44CC546w5Zyo6KaB5Zyo6L6T5YWl5a2X56ym5Liy5Lit5Yy56YWNIGAuYCDlrZfnrKbvvIzmraPliJnooajovr7lvI8gYChmfGN8bSlhdFwuP2DvvIzooajnpLo6IOWwj+WGmeWtl+avjSBgZmDjgIFgY2Ag5oiW6ICFIGBtYCDlkI7ot5/lsI/lhpnlrZfmr40gYGFg77yM5ZCO6Lef5bCP5YaZ5a2X5q+NIGB0YO+8jOWQjui3n+WPr+mAieeahCBgLmAg5a2X56ym44CCPHByZT4iKGZ8Y3xtKWF0XC4/IiA9PiBUaGUgPHN0cm9uZz5gZmF0YDwvc3Ryb25nPiA8c3Ryb25nPmBjYXRgPC9zdHJvbmc+IHNhdCBvbiB0aGUgPHN0cm9uZz5gbWF0LmA8L3N0cm9uZz48L3ByZT4KCiMjIDIuOCDlrprkvY3nrKYKCuWcqOato+WImeihqOi+vuW8j+S4re+8jOS4uuS6huajgOafpeWMuemFjeespuWPt+aYr+WQpuaYr+i1t+Wni+espuWPt+aIlue7k+WwvuespuWPt++8jOaIkeS7rOS9v+eUqOWumuS9jeespuOAggrlrprkvY3nrKbmnInkuKTnp43nsbvlnos6IOesrOS4gOenjeexu+Wei+aYryBgXmAg5qOA5p+l5Yy56YWN5a2X56ym5piv5ZCm5piv6LW35aeL5a2X56ym77yM56ys5LqM56eN57G75Z6L5pivIGAkYO+8jOWug+ajgOafpeWMuemFjeWtl+espuaYr+WQpuaYr+i+k+WFpeWtl+espuS4sueahOacgOWQjuS4gOS4quWtl+espuOAggoKIyMjIDIuOC4xIOaPkuWFpeespuWPtwoK5o+S5YWl56ym5Y+3IGBeYCDnrKblj7fnlKjkuo7mo4Dmn6XljLnphY3lrZfnrKbmmK/lkKbmmK/ovpPlhaXlrZfnrKbkuLLnmoTnrKzkuIDkuKrlrZfnrKbjgILlpoLmnpzmiJHku6zkvb/nlKjmraPliJnooajovr7lvI8gYF5hYCAo5aaC5p6cYeaYr+i1t+Wni+espuWPtynljLnphY3lrZfnrKbkuLIgYGFiY2DvvIzlroPkvJrljLnphY3liLAgYGFg44CCCuS9huaYr+WmguaenOaIkeS7rOS9v+eUqOato+WImeihqOi+vuW8jyBgXmJg77yM5a6D5piv5Yy56YWN5LiN5Yiw5Lu75L2V5Lic6KW/55qE77yM5Zug5Li65Zyo5a2X56ym5LiyIGBhYmNgIOS4rSAiYiIg5LiN5piv6LW35aeL5a2X56ym44CCCuiuqeaIkeS7rOadpeeci+eci+WPpuS4gOS4quato+WImeihqOi+vuW8jyBgXihUfHQpaGVg77yM6L+Z6KGo56S6OiDlpKflhpnlrZfmr40gYFRgIOaIluWwj+WGmeWtl+avjSBgdGAg5piv6L6T5YWl5a2X56ym5Liy55qE6LW35aeL56ym5Y+377yM5ZCO6Z2i6Lef552A5bCP5YaZ5a2X5q+NIGBoYO+8jOWQjui3n+Wwj+WGmeWtl+avjSBgZWDjgII8cHJlPiIoVHx0KWhlIiA9PiA8c3Ryb25nPmBUaGVgPC9zdHJvbmc+IGNhciBpcyBwYXJrZWQgaW4gPHN0cm9uZz5gdGhlYDwvc3Ryb25nPiBnYXJhZ2UuPC9wcmU+PHByZT4iXihUfHQpaGUiID0+IDxzdHJvbmc+YFRoZWA8L3N0cm9uZz4gY2FyIGlzIHBhcmtlZCBpbiB0aGUgZ2FyYWdlLjwvcHJlPgoKIyMjIDIuOC4yIOe+juWFg+espuWPtwoK576O5YWDIGAkYCDnrKblj7fnlKjkuo7mo4Dmn6XljLnphY3lrZfnrKbmmK/lkKbmmK/ovpPlhaXlrZfnrKbkuLLnmoTmnIDlkI7kuIDkuKrlrZfnrKbjgILkvovlpoLmraPliJnooajovr7lvI8gYChhdFwuKSRg77yM6KGo56S6OiDlsI/lhpnlrZfmr40gYGFg77yM5ZCO6Lef5bCP5YaZ5a2X5q+NIGB0YO+8jOWQjui3n+S4gOS4qiBgLmAg5a2X56ym77yM5LiU6L+Z5Liq5Yy56YWN5Zmo5b+F6aG75piv5a2X56ym5Liy55qE57uT5bC+44CCPHByZT4iKGF0XC4pIiA9PiBUaGUgZmF0IGM8c3Ryb25nPmBhdC5gPC9zdHJvbmc+IHM8c3Ryb25nPmBhdC5gPC9zdHJvbmc+IG9uIHRoZSBtPHN0cm9uZz5gYXQuYDwvc3Ryb25nPjwvcHJlPjxwcmU+IihhdFwuKSQiID0+IFRoZSBmYXQgY2F0IHNhdCBvbiB0aGUgbTxzdHJvbmc+YGF0LmA8L3N0cm9uZz48L3ByZT4KCiMjIDMuIOeugOWGmeWtl+espumbhgoK5q2j5YiZ6KGo6L6+5byP5Li65bi455So55qE5a2X56ym6ZuG5ZKM5bi455So55qE5q2j5YiZ6KGo6L6+5byP5o+Q5L6b5LqG566A5YaZ44CC566A5YaZ5a2X56ym6ZuG5aaC5LiLOgoKfOeugOWGmXzmj4/ov7B8Cnw6LS0tLTp8LS0tLXwKfC585Yy56YWN6Zmk5o2i6KGM56ym5Lul5aSW55qE5Lu75oSP5a2X56ymfAp8XHd85Yy56YWN5omA5pyJ5a2X5q+N44CB5rGJ5a2X5ZKM5pWw5a2X55qE5a2X56ymOiBgW2EtekEtWjAtOV9cdTRmMDAtXHU5ZmZmXWB8CnxcV3zljLnphY3pnZ7lrZfmr43lkozmlbDlrZfnmoTlrZfnrKY6IGBbXlx3XWB8CnxcZHzljLnphY3mlbDlrZc6IGBbMC05XWB8CnxcRHzljLnphY3pnZ7mlbDlrZc6IGBbXlxkXWB8Cnxcc3zljLnphY3nqbrmoLznrKY6IGBbXHRcblxmXHJccHtafV1gfAp8XFN85Yy56YWN6Z2e56m65qC856ymOiBgW15cc11gfAoK5Y+q5Zyo6ZiF6K+755qE5YeA5YyW6KeE5YiZ5LitXHfljIXlkKvmsYnlrZcKCiMjIDQuIOaWreiogAoK5ZCO6KGM5pat6KiA5ZKM5YWI6KGM5pat6KiA5pyJ5pe25YCZ6KKr56ew5Li65pat6KiA77yM5a6D5Lus5piv54m55q6K57G75Z6L55qEICoqKumdnuaNleiOt+e7hCoqKiAo55So5LqO5Yy56YWN5qih5byP77yM5L2G5LiN5YyF5ous5Zyo5Yy56YWN5YiX6KGo5LitKeOAguW9k+aIkeS7rOWcqOS4gOenjeeJueWumuaooeW8j+S5i+WJjeaIluiAheS5i+WQjuaciei/meenjeaooeW8j+aXtu+8jOS8muS8mOWFiOS9v+eUqOaWreiogOOAggrkvovlpoLmiJHku6zmg7Pojrflj5bovpPlhaXlrZfnrKbkuLIgYCQ0LjQ0IGFuZCAkMTAuODhgIOS4reW4puacieWJjee8gCBgJGAg55qE5omA5pyJ5pWw5a2X44CC5oiR5Lus5Y+v5Lul5L2/55So6L+Z5Liq5q2j5YiZ6KGo6L6+5byPIGAoPzw9XCQpWzAtOVwuXSpg77yM6KGo56S6OiDojrflj5bljIXlkKsgYC5gIOWtl+espuS4lOWJjee8gOS4uiBgJGAg55qE5omA5pyJ5pWw5a2X44CCCuS7peS4i+aYr+ato+WImeihqOi+vuW8j+S4reS9v+eUqOeahOaWreiogDoKCnznrKblj7d85o+P6L+wfAp8Oi0tLS06fC0tLS18Cnw/PXzmraPlkJHlhYjooYzmlq3oqIB8Cnw/IXzotJ/lkJHlhYjooYzmlq3oqIB8Cnw/PD185q2j5ZCR5ZCO6KGM5pat6KiAfAp8PzwhfOi0n+WQkeWQjuihjOaWreiogHwKCiMjIyA0LjEg5q2j5ZCR5YWI6KGM5pat6KiACgrmraPlkJHlhYjooYzmlq3oqIDorqTkuLrnrKzkuIDpg6jliIbnmoTooajovr7lvI/lv4XpobvmmK/lhYjooYzmlq3oqIDooajovr7lvI/jgILov5Tlm57nmoTljLnphY3nu5Pmnpzku4XljIXlkKvkuI7nrKzkuIDpg6jliIbooajovr7lvI/ljLnphY3nmoTmlofmnKzjgIIK6KaB5Zyo5LiA5Liq5ous5Y+35YaF5a6a5LmJ5LiA5Liq5q2j5ZCR5YWI6KGM5pat6KiA77yM5Zyo5ous5Y+35Lit6Zeu5Y+35ZKM562J5Y+35piv6L+Z5qC35L2/55So55qEIGAoPz0uLi4pYOOAguWFiOihjOaWreiogOihqOi+vuW8j+WGmeWcqOaLrOWPt+S4reeahOetieWPt+WQjumdouOAggrkvovlpoLmraPliJnooajovr7lvI8gYChUfHQpaGUoPz1cc2ZhdClg77yM6KGo56S6OiDljLnphY3lpKflhpnlrZfmr40gYFRgIOaIluWwj+WGmeWtl+avjSBgdGDvvIzlkI7pnaLot5/lrZfmr40gYGhg77yM5ZCO6Lef5a2X5q+NIGBlYOOAggrlnKjmi6zlj7fkuK3vvIzmiJHku6zlrprkuYnkuobmraPlkJHlhYjooYzmlq3oqIDvvIzlroPkvJrlvJXlr7zmraPliJnooajovr7lvI/lvJXmk47ljLnphY0gYFRoZWAg5oiWIGB0aGVgIOWQjumdoui3n+edgCBgZmF0YOOAgjxwcmU+IihUfHQpaGUoPz1cc2ZhdCkiID0+IDxzdHJvbmc+YFRoZWA8L3N0cm9uZz4gZmF0IGNhdCBzYXQgb24gdGhlIG1hdC48L3ByZT4KCiMjIyA0LjIg6LSf5ZCR5YWI6KGM5pat6KiACgrlvZPmiJHku6zpnIDopoHku47ovpPlhaXlrZfnrKbkuLLkuK3ojrflj5bkuI3ljLnphY3ooajovr7lvI/nmoTlhoXlrrnml7bvvIzkvb/nlKjotJ/lkJHlhYjooYzmlq3oqIDjgILotJ/lkJHlhYjooYzmlq3oqIDnmoTlrprkuYnot5/miJHku6zlrprkuYnnmoTmraPlkJHlhYjooYzmlq3oqIDkuIDmoLfvvIwK5ZSv5LiA55qE5Yy65Yir5piv5LiN5piv562J5Y+3IGA9YO+8jOaIkeS7rOS9v+eUqOWQpuWumuespuWPtyBgIWDvvIzkvovlpoIgYCg/IS4uLilg44CCCuaIkeS7rOadpeeci+eci+S4i+mdoueahOato+WImeihqOi+vuW8jyBgKFR8dCloZSg/IVxzZmF0KWDvvIzooajnpLo6IOS7jui+k+WFpeWtl+espuS4suS4reiOt+WPluWFqOmDqCBgVGhlYCDmiJbogIUgYHRoZWAg5LiU5LiN5Yy56YWNIGBmYXRgIOWJjemdouWKoOS4iuS4gOS4quepuuagvOWtl+espuOAgjxwcmU+IihUfHQpaGUoPyFcc2ZhdCkiID0+IFRoZSBmYXQgY2F0IHNhdCBvbiA8c3Ryb25nPmB0aGVgPC9zdHJvbmc+IG1hdC48L3ByZT4KCiMjIyA0LjMg5q2j5ZCR5ZCO6KGM5pat6KiACgrmraPlkJHlkI7ooYzmlq3oqIDmmK/nlKjkuo7ojrflj5blnKjnibnlrprmqKHlvI/kuYvliY3nmoTmiYDmnInljLnphY3lhoXlrrnjgILmraPlkJHlkI7ooYzmlq3oqIDooajnpLrkuLogYCg/PD0uLi4pYOOAguS+i+Wmguato+WImeihqOi+vuW8jyBgKD88PShUfHQpaGVccykoZmF0fG1hdClg77yM6KGo56S6OiDku47ovpPlhaXlrZfnrKbkuLLkuK3ojrflj5blnKjljZXor40gYFRoZWAg5oiWIGB0aGVgIOS5i+WQjueahOaJgOaciSBgZmF0YCDlkowgYG1hdGAg5Y2V6K+N44CCPHByZT4iKD88PShUfHQpaGVccykoZmF0fG1hdCkiID0+IFRoZSA8c3Ryb25nPmBmYXRgPC9zdHJvbmc+IGNhdCBzYXQgb24gdGhlIDxzdHJvbmc+YG1hdGA8L3N0cm9uZz4uPC9wcmU+ICAKCuazqO+8muWQjuihjOaWreiogOeahOafpeaJvuWtl+espuS4jeiDveaXoOmZkO+8jOS+i+Wmgu+8mig/PD0uKylcbgoKIyMjIDQuNCDotJ/lkJHlkI7ooYzmlq3oqIAKCui0n+WQkeWQjuihjOaWreiogOaYr+eUqOS6juiOt+WPluS4jeWcqOeJueWumuaooeW8j+S5i+WJjeeahOaJgOacieWMuemFjeeahOWGheWuueOAgui0n+WQkeWQjuihjOaWreiogOihqOekuuS4uiBgKD88IS4uLilg44CC5L6L5aaC5q2j5YiZ6KGo6L6+5byPIGAoPzwhKFR8dCloZVxzKShjYXQpYO+8jOihqOekujog5Zyo6L6T5YWl5a2X56ym5Lit6I635Y+W5omA5pyJ5LiN5ZyoIGBUaGVgIOaIliBgdGhlYCDkuYvlkI7nmoTmiYDmnInljZXor40gYGNhdGDjgII8cHJlPiIoPyZsdDshKFR8dCloZVxzKShjYXQpIiA9PiBUaGUgY2F0IHNhdCBvbiA8c3Ryb25nPmBjYXRgPC9zdHJvbmc+LjwvcHJlPgoKIyMgNS4g5qCH6K6wCgrmoIforrDkuZ/np7DkuLrkv67ppbDnrKbvvIzlm6DkuLrlroPkvJrkv67mlLnmraPliJnooajovr7lvI/nmoTovpPlh7rjgILov5nkupvmoIflv5flj6/ku6Xku6Xku7vmhI/pobrluo/miJbnu4TlkIjkvb/nlKjvvIzlubbkuJTmmK/mraPliJnooajovr7lvI/nmoTkuIDpg6jliIbjgIIKCnzmoIforrB85o+P6L+wfAp8Oi0tLS06fC0tLS18CnxpfOS4jeWMuuWIhuWkp+Wwj+WGmTog5bCG5Yy56YWN6K6+572u5Li65LiN5Yy65YiG5aSn5bCP5YaZ44CCfAp8Z3zlhajlsYDmkJzntKI6IOaQnOe0ouaVtOS4qui+k+WFpeWtl+espuS4suS4reeahOaJgOacieWMuemFjeOAgnwKfG185aSa6KGM5Yy56YWNOiDkvJrljLnphY3ovpPlhaXlrZfnrKbkuLLmr4/kuIDooYzjgIJ8CgoqICoq5pWw5a2XKio6IGBcZCskYAoqICoq55So5oi35ZCNKio6IGBeW1x3XGRfLl17NCwxNn0kYAoqICoq5a2X5q+N5pWw5a2X5a2X56ymKio6IGBeW2EtekEtWjAtOV0qJGAKKiAqKuW4puepuuagvOeahOWtl+avjeaVsOWtl+Wtl+espioqOiBgXlthLXpBLVowLTkgXSokYAoqICoq5bCP5YaZ5a2X5q+NKio6IGBbYS16XSskYAoqICoq5aSn5YaZ5a2X5q+NKio6IGBbQS1aXSskYAoqICoq572R5Z2AKio6IGBeKCgoaHR0cHxodHRwc3xmdHApOlwvXC8pPyhbW2EtekEtWjAtOV1cLVwuXSkrKFwuKShbW2EtekEtWjAtOV1dKXsyLDR9KFtbYS16QS1aMC05XVwvKz0lJl9cLn4/XC1dKikpKiRgCiogKirml6XmnJ8gKE1NL0REL1lZWVkpKio6IGBeKDA/WzEtOV18MVswMTJdKVstIC8uXSgwP1sxLTldfFsxMl1bMC05XXwzWzAxXSlbLSAvLl0oMTl8MjApP1swLTldezJ9JGAKKiAqKuaXpeacnyAoWVlZWS9NTS9ERCkqKjogYF4oMTl8MjApP1swLTldezJ9Wy0gLy5dKDA/WzEtOV18MVswMTJdKVstIC8uXSgwP1sxLTldfFsxMl1bMC05XXwzWzAxXSkkYAoqICoq5rGC5pu05rGC6L2s5Y+R6Ie06LCiKio6IGBbXCjvvIjjgJBdLio/W+axguabtOiwouS5kOWPkeaOqF0uKj9b44CR77yJXCldYAoqICoq5p+l5om+5pyA5paw56ug6IqCKio6IGDmgqjlj6/ku6UuKj/mn6Xmib7mnIDmlrDnq6DoioJgCiogKipwcy9QUyoqOiBgKD9pKXBzXGIuKmAKKiAqKkh0bWzmoIfnrb4qKjogYDxbXj5dKz8+YAo=
+# 正则表达式学习
+
+- [基本匹配]
+- [元字符]
+  - [英文句号]
+  - [字符集]
+    - [否定字符集]
+  - [重复]
+    - [星号]
+    - [加号]
+    - [问号]
+  - [花括号]
+  - [字符组]
+  - [分支结构]
+  - [转义特殊字符]
+  - [定位符]
+    - [插入符号]
+    - [美元符号]
+- [简写字符集]
+- [断言]
+  - [正向先行断言]
+  - [负向先行断言]
+  - [正向后行断言]
+  - [负向后行断言]
+- [标记]
+  - [不区分大小写]
+  - [全局搜索]
+  - [多行匹配]
+- [常用正则表达式]
+
+## 1. 基本匹配
+
+正则表达式只是我们用于在文本中检索字母和数字的模式。例如正则表达式 `cat`，表示: 字母 `c` 后面跟着一个字母 `a`，再后面跟着一个字母 `t`。<pre>"cat" => The <strong>`cat`</strong> sat on the mat</pre>
+
+正则表达式 `123` 会匹配字符串 "123"。通过将正则表达式中的每个字符逐个与要匹配的字符串中的每个字符进行比较，来完成正则匹配。
+正则表达式通常区分大小写，因此正则表达式 `Cat` 与字符串 "cat" 不匹配。<pre>"Cat" => The cat sat on the <strong>`Cat`</strong></pre>
+
+## 2. 元字符
+
+元字符是正则表达式的基本组成元素。元字符在这里跟它通常表达的意思不一样，而是以某种特殊的含义去解释。有些元字符写在方括号内的时候有特殊含义。
+元字符如下:
+
+|元字符|描述|
+|:----:|----|
+|.|匹配除换行符以外的任意字符。|
+|[ ]|字符类，匹配方括号中包含的任意字符。|
+|[^ ]|否定字符类。匹配方括号中不包含的任意字符|
+|*|匹配前面的子表达式零次或多次|
+|+|匹配前面的子表达式一次或多次|
+|?|匹配前面的子表达式零次或一次，或指明一个非贪婪限定符。|
+|{n,m}|花括号，匹配前面字符至少 n 次，但是不超过 m 次。|
+|(xyz)|字符组，按照确切的顺序匹配字符xyz。|
+|&#124;|分支结构，匹配符号之前的字符或后面的字符。|
+|&#92;|转义符，它可以还原元字符原来的含义，允许你匹配保留字符 <code>[ ] ( ) { } . * + ? ^ $ \ &#124;</code>|
+|^|匹配行的开始|
+|$|匹配行的结束|
+
+## 2.1 英文句号
+
+英文句号 `.` 是元字符的最简单的例子。元字符 `.` 可以匹配任意单个字符。它不会匹配换行符和新行的字符。例如正则表达式 `.ar`，表示: 任意字符后面跟着一个字母 `a`，
+再后面跟着一个字母 `r`。<pre>".ar" => The <strong>`car`</strong> <strong>`par`</strong>ked in the <strong>`gar`</strong>age.</pre>
+
+## 2.2 字符集
+
+字符集也称为字符类。方括号被用于指定字符集。使用字符集内的连字符来指定字符范围。方括号内的字符范围的顺序并不重要。
+例如正则表达式 `[Tt]he`，表示: 大写 `T` 或小写 `t` ，后跟字母 `h`，再后跟字母 `e`。<pre>"[Tt]he" => <strong>`The`</strong> car parked in <strong>`the`</strong> garage.</pre>
+
+然而，字符集中的英文句号表示它字面的含义。正则表达式 `ar[.]`，表示小写字母 `a`，后面跟着一个字母 `r`，再后面跟着一个英文句号 `.` 字符。<pre>"ar[.]" => A garage is a good place to park a c<strong>`ar.`</strong></pre>
+
+### 2.2.1 否定字符集
+
+一般来说插入字符 `^` 表示一个字符串的开始，但是当它在方括号内出现时，它会取消字符集。例如正则表达式 `[^c]ar`，表示: 除了字母 `c` 以外的任意字符，后面跟着字符 `a`，
+再后面跟着一个字母 `r`。<pre>"[^c]ar" => The car <strong>`par`</strong>ked in the <strong>`gar`</strong>age.</pre>
+
+## 2.3 重复
+
+以下元字符 `+`，`*` 或 `?` 用于指定子模式可以出现多少次。这些元字符在不同情况下的作用不同。
+
+### 2.3.1 星号
+
+该符号 `*` 表示匹配上一个匹配规则的零次或多次。正则表达式 `a*` 表示小写字母 `a` 可以重复零次或者多次。但是它如果出现在字符集或者字符类之后，它表示整个字符集的重复。
+例如正则表达式 `[a-z]*`，表示: 一行中可以包含任意数量的小写字母。<pre>"[a-z]*" => T<strong>`he`</strong> <strong>`car`</strong> <strong>`parked`</strong> <strong>`in`</strong> <strong>`the`</strong> <strong>`garage`</strong> #21.</pre>
+
+该 `*` 符号可以与元符号 `.` 用在一起，用来匹配任意字符串 `.*`。该 `*` 符号可以与空格符 `\s` 一起使用，用来匹配一串空格字符。
+例如正则表达式 `\s*cat\s*`，表示: 零个或多个空格，后面跟小写字母 `c`，再后面跟小写字母 `a`，再再后面跟小写字母 `t`，后面再跟零个或多个空格。<pre>"\s*cat\s*" => The fat<strong>` cat `</strong>sat on the <strong>`cat`</strong>.</pre>
+
+### 2.3.2 加号
+
+该符号 `+` 匹配上一个字符的一次或多次。例如正则表达式 `c.+t`，表示: 一个小写字母 `c`，后跟任意数量的字符，后跟小写字母 `t`。<pre>"c.+t" => The fat <strong>`cat sat on the mat`</strong>.</pre>
+
+### 2.3.3 问号
+
+在正则表达式中，元字符 `?` 用来表示前一个字符是可选的。该符号匹配前一个字符的零次或一次。
+例如正则表达式 `[T]?he`，表示: 可选的大写字母 `T`，后面跟小写字母 `h`，后跟小写字母 `e`。<pre>"[T]he" => <strong>`The`</strong> car is parked in the garage.</pre><pre>"[T]?he" => <strong>`The`</strong> car is parked in t<strong>`he`</strong> garage.</pre>
+
+## 2.4 花括号
+
+在正则表达式中花括号(也被称为量词 ?)用于指定字符或一组字符可以重复的次数。例如正则表达式 `[0-9]{2,3}`，表示: 匹配至少2位数字但不超过3位(0到9范围内的字符)。<pre>"[0-9]{2,3}" => The number was 9.<strong>`999`</strong>7 but we rounded it off to <strong>`10`</strong>.0.</pre>
+
+我们可以省略第二个数字。例如正则表达式 `[0-9]{2,}`，表示: 匹配2个或更多个数字。如果我们也删除逗号，则正则表达式 `[0-9]{2}`，表示: 匹配正好为2位数的数字。<pre>"[0-9]{2,}" => The number was 9.<strong>`9997`</strong> but we rounded it off to <strong>`10`</strong>.0.</pre><pre>"[0-9]{2}" => The number was 9.<strong>`99`</strong><strong>`97`</strong> but we rounded it off to <strong>`10`</strong>.0.</pre>
+
+## 2.5 字符组
+
+字符组是一组写在圆括号内的子模式 `(...)`。正如我们在正则表达式中讨论的那样，如果我们把一个量词放在一个字符之后，它会重复前一个字符。
+但是，如果我们把量词放在一个字符组之后，它会重复整个字符组。
+例如正则表达式 `(ab)*` 表示匹配零个或多个的字符串 "ab"。我们还可以在字符组中使用元字符 `|`。例如正则表达式 `(c|g|p)ar`，表示: 小写字母 `c`、`g` 或 `p` 后面跟字母 `a`，后跟字母 `r`。<pre>"(c|g|p)ar" => The <strong>`car`</strong> is <strong>`par`</strong>ked in the <strong>`gar`</strong>age.</pre>
+
+## 2.6 分支结构
+
+在正则表达式中垂直条 `|` 用来定义分支结构，分支结构就像多个表达式之间的条件。现在你可能认为这个字符集和分支机构的工作方式一样。
+但是字符集和分支结构巨大的区别是字符集只在字符级别上有作用，然而分支结构在表达式级别上依然可以使用。
+例如正则表达式 `(T|t)he|car`，表示: 大写字母 `T` 或小写字母 `t`，后面跟小写字母 `h`，后跟小写字母 `e` 或小写字母 `c`，后跟小写字母 `a`，后跟小写字母 `r`。<pre>"(T|t)he|car" => <strong>`The`</strong> <strong>`car`</strong> is parked in <strong>`the`</strong> garage.</pre>
+
+## 2.7 转义特殊字符
+
+正则表达式中使用反斜杠 `\` 来转义下一个字符。这将允许你使用保留字符来作为匹配字符 `{ } [ ] / \ + * . $ ^ | ?`。在特殊字符前面加 `\`，就可以使用它来做匹配字符。
+例如正则表达式 `.` 是用来匹配除了换行符以外的任意字符。现在要在输入字符串中匹配 `.` 字符，正则表达式 `(f|c|m)at\.?`，表示: 小写字母 `f`、`c` 或者 `m` 后跟小写字母 `a`，后跟小写字母 `t`，后跟可选的 `.` 字符。<pre>"(f|c|m)at\.?" => The <strong>`fat`</strong> <strong>`cat`</strong> sat on the <strong>`mat.`</strong></pre>
+
+## 2.8 定位符
+
+在正则表达式中，为了检查匹配符号是否是起始符号或结尾符号，我们使用定位符。
+定位符有两种类型: 第一种类型是 `^` 检查匹配字符是否是起始字符，第二种类型是 `$`，它检查匹配字符是否是输入字符串的最后一个字符。
+
+### 2.8.1 插入符号
+
+插入符号 `^` 符号用于检查匹配字符是否是输入字符串的第一个字符。如果我们使用正则表达式 `^a` (如果a是起始符号)匹配字符串 `abc`，它会匹配到 `a`。
+但是如果我们使用正则表达式 `^b`，它是匹配不到任何东西的，因为在字符串 `abc` 中 "b" 不是起始字符。
+让我们来看看另一个正则表达式 `^(T|t)he`，这表示: 大写字母 `T` 或小写字母 `t` 是输入字符串的起始符号，后面跟着小写字母 `h`，后跟小写字母 `e`。<pre>"(T|t)he" => <strong>`The`</strong> car is parked in <strong>`the`</strong> garage.</pre><pre>"^(T|t)he" => <strong>`The`</strong> car is parked in the garage.</pre>
+
+### 2.8.2 美元符号
+
+美元 `$` 符号用于检查匹配字符是否是输入字符串的最后一个字符。例如正则表达式 `(at\.)$`，表示: 小写字母 `a`，后跟小写字母 `t`，后跟一个 `.` 字符，且这个匹配器必须是字符串的结尾。<pre>"(at\.)" => The fat c<strong>`at.`</strong> s<strong>`at.`</strong> on the m<strong>`at.`</strong></pre><pre>"(at\.)$" => The fat cat sat on the m<strong>`at.`</strong></pre>
+
+## 3. 简写字符集
+
+正则表达式为常用的字符集和常用的正则表达式提供了简写。简写字符集如下:
+
+|简写|描述|
+|:----:|----|
+|.|匹配除换行符以外的任意字符|
+|\w|匹配所有字母、汉字和数字的字符: `[a-zA-Z0-9_\u4f00-\u9fff]`|
+|\W|匹配非字母和数字的字符: `[^\w]`|
+|\d|匹配数字: `[0-9]`|
+|\D|匹配非数字: `[^\d]`|
+|\s|匹配空格符: `[\t\n\f\r\p{Z}]`|
+|\S|匹配非空格符: `[^\s]`|
+
+只在阅读的净化规则中\w包含汉字
+
+## 4. 断言
+
+后行断言和先行断言有时候被称为断言，它们是特殊类型的 ***非捕获组*** (用于匹配模式，但不包括在匹配列表中)。当我们在一种特定模式之前或者之后有这种模式时，会优先使用断言。
+例如我们想获取输入字符串 `$4.44 and $10.88` 中带有前缀 `$` 的所有数字。我们可以使用这个正则表达式 `(?<=\$)[0-9\.]*`，表示: 获取包含 `.` 字符且前缀为 `$` 的所有数字。
+以下是正则表达式中使用的断言:
+
+|符号|描述|
+|:----:|----|
+|?=|正向先行断言|
+|?!|负向先行断言|
+|?<=|正向后行断言|
+|?<!|负向后行断言|
+
+### 4.1 正向先行断言
+
+正向先行断言认为第一部分的表达式必须是先行断言表达式。返回的匹配结果仅包含与第一部分表达式匹配的文本。
+要在一个括号内定义一个正向先行断言，在括号中问号和等号是这样使用的 `(?=...)`。先行断言表达式写在括号中的等号后面。
+例如正则表达式 `(T|t)he(?=\sfat)`，表示: 匹配大写字母 `T` 或小写字母 `t`，后面跟字母 `h`，后跟字母 `e`。
+在括号中，我们定义了正向先行断言，它会引导正则表达式引擎匹配 `The` 或 `the` 后面跟着 `fat`。<pre>"(T|t)he(?=\sfat)" => <strong>`The`</strong> fat cat sat on the mat.</pre>
+
+### 4.2 负向先行断言
+
+当我们需要从输入字符串中获取不匹配表达式的内容时，使用负向先行断言。负向先行断言的定义跟我们定义的正向先行断言一样，
+唯一的区别是不是等号 `=`，我们使用否定符号 `!`，例如 `(?!...)`。
+我们来看看下面的正则表达式 `(T|t)he(?!\sfat)`，表示: 从输入字符串中获取全部 `The` 或者 `the` 且不匹配 `fat` 前面加上一个空格字符。<pre>"(T|t)he(?!\sfat)" => The fat cat sat on <strong>`the`</strong> mat.</pre>
+
+### 4.3 正向后行断言
+
+正向后行断言是用于获取在特定模式之前的所有匹配内容。正向后行断言表示为 `(?<=...)`。例如正则表达式 `(?<=(T|t)he\s)(fat|mat)`，表示: 从输入字符串中获取在单词 `The` 或 `the` 之后的所有 `fat` 和 `mat` 单词。<pre>"(?<=(T|t)he\s)(fat|mat)" => The <strong>`fat`</strong> cat sat on the <strong>`mat`</strong>.</pre>  
+
+注：后行断言的查找字符不能无限，例如：(?<=.+)\n
+
+### 4.4 负向后行断言
+
+负向后行断言是用于获取不在特定模式之前的所有匹配的内容。负向后行断言表示为 `(?<!...)`。例如正则表达式 `(?<!(T|t)he\s)(cat)`，表示: 在输入字符中获取所有不在 `The` 或 `the` 之后的所有单词 `cat`。<pre>"(?&lt;!(T|t)he\s)(cat)" => The cat sat on <strong>`cat`</strong>.</pre>
+
+## 5. 标记
+
+标记也称为修饰符，因为它会修改正则表达式的输出。这些标志可以以任意顺序或组合使用，并且是正则表达式的一部分。
+
+|标记|描述|
+|:----:|----|
+|i|不区分大小写: 将匹配设置为不区分大小写。|
+|g|全局搜索: 搜索整个输入字符串中的所有匹配。|
+|m|多行匹配: 会匹配输入字符串每一行。|
+
+* **数字**: `\d+$`
+* **用户名**: `^[\w\d_.]{4,16}$`
+* **字母数字字符**: `^[a-zA-Z0-9]*$`
+* **带空格的字母数字字符**: `^[a-zA-Z0-9 ]*$`
+* **小写字母**: `[a-z]+$`
+* **大写字母**: `[A-Z]+$`
+* **网址**: `^(((http|https|ftp):\/\/)?([[a-zA-Z0-9]\-\.])+(\.)([[a-zA-Z0-9]]){2,4}([[a-zA-Z0-9]\/+=%&_\.~?\-]*))*$`
+* **日期 (MM/DD/YYYY)**: `^(0?[1-9]|1[012])[- /.](0?[1-9]|[12][0-9]|3[01])[- /.](19|20)?[0-9]{2}$`
+* **日期 (YYYY/MM/DD)**: `^(19|20)?[0-9]{2}[- /.](0?[1-9]|1[012])[- /.](0?[1-9]|[12][0-9]|3[01])$`
+* **求更求转发致谢**: `[\(（【].*?[求更谢乐发推].*?[】）\)]`
+* **查找最新章节**: `您可以.*?查找最新章节`
+* **ps/PS**: `(?i)ps\b.*`
+* **Html标签**: `<[^>]+?>`

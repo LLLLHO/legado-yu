@@ -1,1 +1,54 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5pbWFnZS5waG90bwoKaW1wb3J0IGFuZHJvaWQudmlldy5Nb3Rpb25FdmVudAppbXBvcnQga290bGluLm1hdGguYWJzCmltcG9ydCBrb3RsaW4ubWF0aC5hdGFuCgpjbGFzcyBSb3RhdGVHZXN0dXJlRGV0ZWN0b3IocHJpdmF0ZSB2YWwgbUxpc3RlbmVyOiBPblJvdGF0ZUxpc3RlbmVyKSB7CgogICAgcHJpdmF0ZSB2YWwgTUFYX0RFR1JFRVNfU1RFUCA9IDEyMAoKICAgIHByaXZhdGUgdmFyIG1QcmV2U2xvcGUgPSAwZgogICAgcHJpdmF0ZSB2YXIgbUN1cnJTbG9wZSA9IDBmCgogICAgcHJpdmF0ZSB2YWwgeDEgPSAwZgogICAgcHJpdmF0ZSB2YWwgeTEgPSAwZgogICAgcHJpdmF0ZSB2YWwgeDIgPSAwZgogICAgcHJpdmF0ZSB2YWwgeTIgPSAwZgoKICAgIGZ1biBvblRvdWNoRXZlbnQoZXZlbnQ6IE1vdGlvbkV2ZW50KSB7CgogICAgICAgIHdoZW4gKGV2ZW50LmFjdGlvbk1hc2tlZCkgewogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fUE9JTlRFUl9ET1dOLAogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fUE9JTlRFUl9VUCAtPiB7CiAgICAgICAgICAgICAgICBpZiAoZXZlbnQucG9pbnRlckNvdW50ID09IDIpIG1QcmV2U2xvcGUgPSBjYWxjdWxhdGVTbG9wZShldmVudCkKICAgICAgICAgICAgfQogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fTU9WRSAtPiBpZiAoZXZlbnQucG9pbnRlckNvdW50ID4gMSkgewogICAgICAgICAgICAgICAgbUN1cnJTbG9wZSA9IGNhbGN1bGF0ZVNsb3BlKGV2ZW50KQoKICAgICAgICAgICAgICAgIHZhbCBjdXJyRGVncmVlcyA9IE1hdGgudG9EZWdyZWVzKGF0YW4obUN1cnJTbG9wZS50b0RvdWJsZSgpKSkKICAgICAgICAgICAgICAgIHZhbCBwcmV2RGVncmVlcyA9IE1hdGgudG9EZWdyZWVzKGF0YW4obVByZXZTbG9wZS50b0RvdWJsZSgpKSkKCiAgICAgICAgICAgICAgICB2YWwgZGVsdGFTbG9wZSA9IGN1cnJEZWdyZWVzIC0gcHJldkRlZ3JlZXMKCiAgICAgICAgICAgICAgICBpZiAoYWJzKGRlbHRhU2xvcGUpIDw9IE1BWF9ERUdSRUVTX1NURVApIHsKICAgICAgICAgICAgICAgICAgICBtTGlzdGVuZXIub25Sb3RhdGUoZGVsdGFTbG9wZS50b0Zsb2F0KCksICh4MiArIHgxKSAvIDIsICh5MiArIHkxKSAvIDIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBtUHJldlNsb3BlID0gbUN1cnJTbG9wZQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjYWxjdWxhdGVTbG9wZShldmVudDogTW90aW9uRXZlbnQpOiBGbG9hdCB7CiAgICAgICAgdmFsIHgxID0gZXZlbnQuZ2V0WCgwKQogICAgICAgIHZhbCB5MSA9IGV2ZW50LmdldFkoMCkKICAgICAgICB2YWwgeDIgPSBldmVudC5nZXRYKDEpCiAgICAgICAgdmFsIHkyID0gZXZlbnQuZ2V0WSgxKQogICAgICAgIHJldHVybiAoeTIgLSB5MSkgLyAoeDIgLSB4MSkKICAgIH0KfQoKaW50ZXJmYWNlIE9uUm90YXRlTGlzdGVuZXIgewogICAgZnVuIG9uUm90YXRlKGRlZ3JlZXM6IEZsb2F0LCBmb2N1c1g6IEZsb2F0LCBmb2N1c1k6IEZsb2F0KQp9
+package io.legado.app.ui.widget.image.photo
+
+import android.view.MotionEvent
+import kotlin.math.abs
+import kotlin.math.atan
+
+class RotateGestureDetector(private val mListener: OnRotateListener) {
+
+    private val MAX_DEGREES_STEP = 120
+
+    private var mPrevSlope = 0f
+    private var mCurrSlope = 0f
+
+    private val x1 = 0f
+    private val y1 = 0f
+    private val x2 = 0f
+    private val y2 = 0f
+
+    fun onTouchEvent(event: MotionEvent) {
+
+        when (event.actionMasked) {
+            MotionEvent.ACTION_POINTER_DOWN,
+            MotionEvent.ACTION_POINTER_UP -> {
+                if (event.pointerCount == 2) mPrevSlope = calculateSlope(event)
+            }
+            MotionEvent.ACTION_MOVE -> if (event.pointerCount > 1) {
+                mCurrSlope = calculateSlope(event)
+
+                val currDegrees = Math.toDegrees(atan(mCurrSlope.toDouble()))
+                val prevDegrees = Math.toDegrees(atan(mPrevSlope.toDouble()))
+
+                val deltaSlope = currDegrees - prevDegrees
+
+                if (abs(deltaSlope) <= MAX_DEGREES_STEP) {
+                    mListener.onRotate(deltaSlope.toFloat(), (x2 + x1) / 2, (y2 + y1) / 2)
+                }
+                mPrevSlope = mCurrSlope
+            }
+        }
+
+    }
+
+    private fun calculateSlope(event: MotionEvent): Float {
+        val x1 = event.getX(0)
+        val y1 = event.getY(0)
+        val x2 = event.getX(1)
+        val y2 = event.getY(1)
+        return (y2 - y1) / (x2 - x1)
+    }
+}
+
+interface OnRotateListener {
+    fun onRotate(degrees: Float, focusX: Float, focusY: Float)
+}

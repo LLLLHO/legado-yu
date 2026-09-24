@@ -1,1 +1,27 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViRGlyZWN0UmVuZGVyRmFpbHVyZVBvbGljeVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYGNoYXB0ZXIgZmFpbHVyZSBrZWVwcyB0aGUgY29tbWl0dGVkIGRpcmVjdCBwYWdlIHZpc2libGVgKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgRXB1YkRpcmVjdFJlbmRlckZhaWx1cmVQb2xpY3kuQWN0aW9uLktlZXBWaXNpYmxlRG9jdW1lbnQsCiAgICAgICAgICAgIEVwdWJEaXJlY3RSZW5kZXJGYWlsdXJlUG9saWN5LmRlY2lkZSgKICAgICAgICAgICAgICAgIGhhc1Zpc2libGVEb2N1bWVudCA9IHRydWUKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBpbml0aWFsIGZhaWx1cmUgc3RheXMgaW4gZGlyZWN0IG1vZGUgYW5kIHNob3dzIGFuIGVycm9yYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIEVwdWJEaXJlY3RSZW5kZXJGYWlsdXJlUG9saWN5LkFjdGlvbi5TaG93RXJyb3IsCiAgICAgICAgICAgIEVwdWJEaXJlY3RSZW5kZXJGYWlsdXJlUG9saWN5LmRlY2lkZSgKICAgICAgICAgICAgICAgIGhhc1Zpc2libGVEb2N1bWVudCA9IGZhbHNlCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class EpubDirectRenderFailurePolicyTest {
+
+    @Test
+    fun `chapter failure keeps the committed direct page visible`() {
+        assertEquals(
+            EpubDirectRenderFailurePolicy.Action.KeepVisibleDocument,
+            EpubDirectRenderFailurePolicy.decide(
+                hasVisibleDocument = true
+            )
+        )
+    }
+
+    @Test
+    fun `initial failure stays in direct mode and shows an error`() {
+        assertEquals(
+            EpubDirectRenderFailurePolicy.Action.ShowError,
+            EpubDirectRenderFailurePolicy.decide(
+                hasVisibleDocument = false
+            )
+        )
+    }
+}

@@ -1,1 +1,109 @@
-LyoqIGh0dHBzOi8vZ2l0aHViLmNvbS9nZWRvb3IvbGVnYWRvL3RyZWUvbWFzdGVyL2FwcC9zcmMvbWFpbi9qYXZhL2lvL2xlZ2Fkby9hcHAvZGF0YS9lbnRpdGllcyAqLwpleHBvcnQgdHlwZSBCYXNlQm9vayA9IHsKICBuYW1lOiBzdHJpbmcKICBhdXRob3I6IHN0cmluZwogIGJvb2tVcmw6IHN0cmluZwogIGtpbmQ/OiBzdHJpbmcKICB3b3JkQ291bnQ/OiBzdHJpbmcKICB2YXJpYWJsZT86IHN0cmluZwogIC8qKiDlv73nlaXluo/liJfljJYKICAgIGluZm9IdG1sPzogc3RyaW5nCiAgICB0b2NIdG1sPzogc3RyaW5nCiAgICAqLwp9CmV4cG9ydCB0eXBlIEJvb2sgPSBCYXNlQm9vayAmIHsKICAvLyDnm67lvZXpobVVcmwgKHRvYz10YWJsZSBvZiBDb250ZW50cykKICB0b2NVcmw6IHN0cmluZwogIC8vIOS5pua6kFVSTCjpu5jorqRCb29rVHlwZS5sb2NhbCkKICBvcmlnaW46IHN0cmluZwogIC8v5Lmm5rqQ5ZCN56ewIG9yIOacrOWcsOS5puexjeaWh+S7tuWQjQogIG9yaWdpbk5hbWU6IHN0cmluZwogIC8vIOWIhuexu+S/oeaBryjnlKjmiLfkv67mlLkpCiAgY3VzdG9tVGFnPzogc3RyaW5nCiAgLy8g5bCB6Z2iVXJsKOS5pua6kOiOt+WPlikKICBjb3ZlclVybD86IHN0cmluZwogIC8vIOWwgemdolVybCjnlKjmiLfkv67mlLkpCiAgY3VzdG9tQ292ZXJVcmw/OiBzdHJpbmcKICAvLyDnroDku4vlhoXlrrko5Lmm5rqQ6I635Y+WKQogIGludHJvPzogc3RyaW5nCiAgLy8g566A5LuL5YaF5a65KOeUqOaIt+S/ruaUuSkKICBjdXN0b21udW1iZXJybz86IHN0cmluZwogIC8vIOiHquWumuS5ieWtl+espumbhuWQjeensCjku4XpgILnlKjkuo7mnKzlnLDkuabnsY0pCiAgY2hhcnNldD86IHN0cmluZwogIC8vIOexu+Wei+ivpuingUJvb2tUeXBlCiAgdHlwZTogbnVtYmVyCiAgLy8g6Ieq5a6a5LmJ5YiG57uE57Si5byV5Y+3CiAgZ3JvdXA6IG51bWJlcgogIC8vIOacgOaWsOeroOiKguagh+mimAogIGxhdGVzdENoYXB0ZXJUaXRsZT86IHN0cmluZwogIC8vIOacgOaWsOeroOiKguagh+mimOabtOaWsOaXtumXtAogIGxhdGVzdENoYXB0ZXJUaW1lOiBudW1iZXIKICAvLyDmnIDov5HkuIDmrKHmm7TmlrDkuabnsY3kv6Hmga/nmoTml7bpl7QKICBsYXN0Q2hlY2tUaW1lOiBudW1iZXIKICAvLyDmnIDov5HkuIDmrKHlj5HnjrDmlrDnq6DoioLnmoTmlbDph48KICBsYXN0Q2hlY2tDb3VudDogbnVtYmVyCiAgLy8g5Lmm57GN55uu5b2V5oC75pWwCiAgdG90YWxDaGFwdGVyTnVtOiBudW1iZXIKICAvLyDlvZPliY3nq6DoioLlkI3np7AKICBkdXJDaGFwdGVyVGl0bGU/OiBzdHJpbmcKICAvLyDlvZPliY3nq6DoioLntKLlvJUKICBkdXJDaGFwdGVySW5kZXg6IG51bWJlcgogIC8vIOW9k+WJjemYheivu+eahOi/m+W6pijpppbooYzlrZfnrKbnmoTntKLlvJXkvY3nva4pCiAgZHVyQ2hhcHRlclBvczogbnVtYmVyCiAgLy8g5pyA6L+R5LiA5qyh6ZiF6K+75Lmm57GN55qE5pe26Ze0KOaJk+W8gOato+aWh+eahOaXtumXtCkKICBkdXJDaGFwdGVyVGltZTogbnVtYmVyCiAgLy8g5Yi35paw5Lmm5p625pe25pu05paw5Lmm57GN5L+h5oGvCiAgY2FuVXBkYXRlOiBib29sZWFuCiAgLy8g5omL5Yqo5o6S5bqPCiAgb3JkZXI6IG51bWJlcgogIC8v5Lmm5rqQ5o6S5bqPCiAgb3JpZ2luT3JkZXI6IG51bWJlcgogIC8v6ZiF6K+76K6+572uCiAgcmVhZENvbmZpZz86IFJlYWRDb25maWcKICAvL+WQjOatpeaXtumXtAogIHN5bmNUaW1lOiBudW1iZXIKfQpleHBvcnQgdHlwZSBTZWFjaEJvb2sgPSBCYXNlQm9vayAmIHsKICAvKiog5Lmm5rqQICovCiAgb3JpZ2luOiBzdHJpbmcKICBvcmlnaW5OYW1lOiBzdHJpbmcKICAvKiogQm9va1R5cGUgKi8KICB0eXBlOiBudW1iZXIKICBjb3ZlclVybD86IHN0cmluZwogIGludHJvPzogc3RyaW5nCiAgbGF0ZXN0Q2hhcHRlclRpdGxlPzogc3RyaW5nCiAgLyoqIOebruW9lemhtVVybCAodG9jPXRhYmxlIG9mIENvbnRlbnRzKSAqLwogIHRvY1VybDogc3RyaW5nCiAgdGltZTogbnVtYmVyCiAgb3JpZ2luT3JkZXI6IG51bWJlcgogIGNoYXB0ZXJXb3JkQ291bnRUZXh0Pzogc3RyaW5nCiAgY2hhcHRlcldvcmRDb3VudDogbnVtYmVyMAogIHJlc3BvbmRUaW1lOiBudW1iZXIKfQpleHBvcnQgdHlwZSBCb29rUHJvZ3Jlc3MgPSBQaWNrPAogIEJvb2ssCiAgfCAnbmFtZScKICB8ICdhdXRob3InCiAgfCAnZHVyQ2hhcHRlckluZGV4JwogIHwgJ2R1ckNoYXB0ZXJQb3MnCiAgfCAnZHVyQ2hhcHRlclRpbWUnCiAgfCAnZHVyQ2hhcHRlclRpdGxlJwo+CgpleHBvcnQgdHlwZSBCb29rQ2hhcHRlciA9IHsKICB1cmw6IHN0cmluZyAvLyDnq6DoioLlnLDlnYAKICB0aXRsZTogc3RyaW5nIC8vIOeroOiKguagh+mimAogIGlzVm9sdW1lOiBib29sZWFuIC8vIOaYr+WQpuaYr+WNt+WQjQogIGJhc2VVcmw6IHN0cmluZyAvLyDnlKjmnaXmi7zmjqXnm7jlr7l1cmwKICBib29rVXJsOiBzdHJpbmcgLy8g5Lmm57GN5Zyw5Z2ACiAgaW5kZXg6IG51bWJlciAvLyDnq6DoioLluo/lj7cKICBpc1ZpcDogYm9vbGVhbiAvLyDmmK/lkKZWSVAKICBpc1BheTogYm9vbGVhbiAvLyDmmK/lkKblt7LotK3kubAKICByZXNvdXJjZVVybD86IHN0cmluZyAvLyDpn7PpopHnnJ/lrp5VUkwKICB0YWc/OiBzdHJpbmcgLy8g5pu05paw5pe26Ze05oiW5YW25LuW56ug6IqC6ZmE5Yqg5L+h5oGvCiAgc3RhcnQ/OiBudW1iZXIgLy8g56ug6IqC6LW35aeL5L2N572uCiAgZW5kPzogbnVtYmVyIC8vIOeroOiKgue7iOatouS9jee9rgogIHN0YXJ0RnJhZ21lbnRJZD86IHN0cmluZyAvL0VQVULkuabnsY3lvZPliY3nq6DoioLnmoRmcmFnbWVudElkCiAgZW5kRnJhZ21lbnRJZD86IHN0cmluZyAvL0VQVULkuabnsY3kuIvkuIDnq6DoioLnmoRmcmFnbWVudElkCiAgdmFyaWFibGU/OiBzdHJpbmcgLy/lj5jph48KfQo=
+/** https://github.com/gedoor/legado/tree/master/app/src/main/java/io/legado/app/data/entities */
+export type BaseBook = {
+  name: string
+  author: string
+  bookUrl: string
+  kind?: string
+  wordCount?: string
+  variable?: string
+  /** 忽略序列化
+    infoHtml?: string
+    tocHtml?: string
+    */
+}
+export type Book = BaseBook & {
+  // 目录页Url (toc=table of Contents)
+  tocUrl: string
+  // 书源URL(默认BookType.local)
+  origin: string
+  //书源名称 or 本地书籍文件名
+  originName: string
+  // 分类信息(用户修改)
+  customTag?: string
+  // 封面Url(书源获取)
+  coverUrl?: string
+  // 封面Url(用户修改)
+  customCoverUrl?: string
+  // 简介内容(书源获取)
+  intro?: string
+  // 简介内容(用户修改)
+  customnumberro?: string
+  // 自定义字符集名称(仅适用于本地书籍)
+  charset?: string
+  // 类型详见BookType
+  type: number
+  // 自定义分组索引号
+  group: number
+  // 最新章节标题
+  latestChapterTitle?: string
+  // 最新章节标题更新时间
+  latestChapterTime: number
+  // 最近一次更新书籍信息的时间
+  lastCheckTime: number
+  // 最近一次发现新章节的数量
+  lastCheckCount: number
+  // 书籍目录总数
+  totalChapterNum: number
+  // 当前章节名称
+  durChapterTitle?: string
+  // 当前章节索引
+  durChapterIndex: number
+  // 当前阅读的进度(首行字符的索引位置)
+  durChapterPos: number
+  // 最近一次阅读书籍的时间(打开正文的时间)
+  durChapterTime: number
+  // 刷新书架时更新书籍信息
+  canUpdate: boolean
+  // 手动排序
+  order: number
+  //书源排序
+  originOrder: number
+  //阅读设置
+  readConfig?: ReadConfig
+  //同步时间
+  syncTime: number
+}
+export type SeachBook = BaseBook & {
+  /** 书源 */
+  origin: string
+  originName: string
+  /** BookType */
+  type: number
+  coverUrl?: string
+  intro?: string
+  latestChapterTitle?: string
+  /** 目录页Url (toc=table of Contents) */
+  tocUrl: string
+  time: number
+  originOrder: number
+  chapterWordCountText?: string
+  chapterWordCount: number0
+  respondTime: number
+}
+export type BookProgress = Pick<
+  Book,
+  | 'name'
+  | 'author'
+  | 'durChapterIndex'
+  | 'durChapterPos'
+  | 'durChapterTime'
+  | 'durChapterTitle'
+>
+
+export type BookChapter = {
+  url: string // 章节地址
+  title: string // 章节标题
+  isVolume: boolean // 是否是卷名
+  baseUrl: string // 用来拼接相对url
+  bookUrl: string // 书籍地址
+  index: number // 章节序号
+  isVip: boolean // 是否VIP
+  isPay: boolean // 是否已购买
+  resourceUrl?: string // 音频真实URL
+  tag?: string // 更新时间或其他章节附加信息
+  start?: number // 章节起始位置
+  end?: number // 章节终止位置
+  startFragmentId?: string //EPUB书籍当前章节的fragmentId
+  endFragmentId?: string //EPUB书籍下一章节的fragmentId
+  variable?: string //变量
+}

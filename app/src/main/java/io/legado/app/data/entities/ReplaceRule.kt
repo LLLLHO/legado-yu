@@ -1,1 +1,121 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbGFibGUKaW1wb3J0IGFuZHJvaWQudGV4dC5UZXh0VXRpbHMKaW1wb3J0IGFuZHJvaWR4LnJvb20uQ29sdW1uSW5mbwppbXBvcnQgYW5kcm9pZHgucm9vbS5FbnRpdHkKaW1wb3J0IGFuZHJvaWR4LnJvb20uSWdub3JlCmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLk5vU3RhY2tUcmFjZUV4Y2VwdGlvbgppbXBvcnQga290bGlueC5wYXJjZWxpemUuSWdub3JlZE9uUGFyY2VsCmltcG9ydCBrb3RsaW54LnBhcmNlbGl6ZS5QYXJjZWxpemUKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgamF2YS51dGlsLnJlZ2V4LlBhdHRlcm4KaW1wb3J0IGphdmEudXRpbC5yZWdleC5QYXR0ZXJuU3ludGF4RXhjZXB0aW9uCgpAUGFyY2VsaXplCkBFbnRpdHkoCiAgICB0YWJsZU5hbWUgPSAicmVwbGFjZV9ydWxlcyIsCiAgICBpbmRpY2VzID0gWyhJbmRleCh2YWx1ZSA9IFsiaWQiXSkpXQopCmRhdGEgY2xhc3MgUmVwbGFjZVJ1bGUoCiAgICBAUHJpbWFyeUtleShhdXRvR2VuZXJhdGUgPSB0cnVlKQogICAgdmFyIGlkOiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCksCiAgICAvL+WQjeensAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YXIgbmFtZTogU3RyaW5nID0gIiIsCiAgICAvL+WIhue7hAogICAgdmFyIGdyb3VwOiBTdHJpbmc/ID0gbnVsbCwKICAgIC8v5pu/5o2i5YaF5a65CiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhciBwYXR0ZXJuOiBTdHJpbmcgPSAiIiwKICAgIC8v5pu/5o2i5Li6CiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhciByZXBsYWNlbWVudDogU3RyaW5nID0gIiIsCiAgICAvL+S9nOeUqOiMg+WbtAogICAgdmFyIHNjb3BlOiBTdHJpbmc/ID0gbnVsbCwKICAgIC8v5L2c55So5LqO5qCH6aKYCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgc2NvcGVUaXRsZTogQm9vbGVhbiA9IGZhbHNlLAogICAgLy/kvZznlKjkuo7mraPmlocKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIxIikKICAgIHZhciBzY29wZUNvbnRlbnQ6IEJvb2xlYW4gPSB0cnVlLAogICAgLy/mjpLpmaTojIPlm7QKICAgIHZhciBleGNsdWRlU2NvcGU6IFN0cmluZz8gPSBudWxsLAogICAgLy/mmK/lkKblkK/nlKgKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIxIikKICAgIHZhciBpc0VuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgLy/mmK/lkKbmraPliJkKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIxIikKICAgIHZhciBpc1JlZ2V4OiBCb29sZWFuID0gdHJ1ZSwKICAgIC8v6LaF5pe25pe26Ze0CiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMzAwMCIpCiAgICB2YXIgdGltZW91dE1pbGxpc2Vjb25kOiBMb25nID0gMzAwMEwsCiAgICAvL+aOkuW6jwogICAgQENvbHVtbkluZm8obmFtZSA9ICJzb3J0T3JkZXIiLCBkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgb3JkZXI6IEludCA9IEludC5NSU5fVkFMVUUKKSA6IFBhcmNlbGFibGUgewoKICAgIG92ZXJyaWRlIGZ1biBlcXVhbHMob3RoZXI6IEFueT8pOiBCb29sZWFuIHsKICAgICAgICBpZiAob3RoZXIgaXMgUmVwbGFjZVJ1bGUpIHsKICAgICAgICAgICAgcmV0dXJuIG90aGVyLmlkID09IGlkCiAgICAgICAgfQogICAgICAgIHJldHVybiBzdXBlci5lcXVhbHMob3RoZXIpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGhhc2hDb2RlKCk6IEludCB7CiAgICAgICAgcmV0dXJuIGlkLmhhc2hDb2RlKCkKICAgIH0KCiAgICBAZGVsZWdhdGU6VHJhbnNpZW50CiAgICBAZGVsZWdhdGU6SWdub3JlCiAgICBASWdub3JlZE9uUGFyY2VsCiAgICB2YWwgcmVnZXg6IFJlZ2V4IGJ5IGxhenkgewogICAgICAgIHBhdHRlcm4udG9SZWdleCgpCiAgICB9CgogICAgZnVuIGdldERpc3BsYXlOYW1lR3JvdXAoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gaWYgKGdyb3VwLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICBuYW1lCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgU3RyaW5nLmZvcm1hdCgiJXMgKCVzKSIsIG5hbWUsIGdyb3VwKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gaXNWYWxpZCgpOiBCb29sZWFuIHsKICAgICAgICBpZiAoVGV4dFV0aWxzLmlzRW1wdHkocGF0dGVybikpIHsKICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgfQogICAgICAgIC8v5Yik5pat5q2j5YiZ6KGo6L6+5byP5piv5ZCm5q2j56GuCiAgICAgICAgaWYgKGlzUmVnZXgpIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIFBhdHRlcm4uY29tcGlsZShwYXR0ZXJuKQogICAgICAgICAgICB9IGNhdGNoIChleDogUGF0dGVyblN5bnRheEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgQXBwTG9nLnB1dCgi5q2j5YiZ6K+t5rOV6ZSZ6K+v5oiW5LiN5pSv5oyB77yaJHtleC5sb2NhbGl6ZWRNZXNzYWdlfSIsIGV4KQogICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLy8gUGF0dGVybi5jb21waWxl5rWL6K+V6YCa6L+H77yM5L2G5piv6YOo5YiG5oOF5Ya15LiL5Lya5pu/5o2i6LaF5pe277yM5oql6ZSZ77yM5LiA6Iis5Y+R55Sf5Zyo5L+u5pS56KGo6L6+5byP5pe25ryP5Yig5LqGCiAgICAgICAgICAgIGlmIChwYXR0ZXJuLmVuZHNXaXRoKCd8JykgJiYgIXBhdHRlcm4uZW5kc1dpdGgoIlxcfCIpKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIEBUaHJvd3MoTm9TdGFja1RyYWNlRXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBjaGVja1ZhbGlkKCkgewogICAgICAgIGlmICghaXNWYWxpZCgpKSB7CiAgICAgICAgICAgIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbihhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLnJlcGxhY2VfcnVsZV9pbnZhbGlkKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGdldFZhbGlkVGltZW91dE1pbGxpc2Vjb25kKCk6IExvbmcgewogICAgICAgIGlmICh0aW1lb3V0TWlsbGlzZWNvbmQgPD0gMCkgewogICAgICAgICAgICByZXR1cm4gMzAwMEwKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRpbWVvdXRNaWxsaXNlY29uZAogICAgfQp9
+package io.legado.app.data.entities
+
+import android.os.Parcelable
+import android.text.TextUtils
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Ignore
+import androidx.room.Index
+import androidx.room.PrimaryKey
+import io.legado.app.R
+import io.legado.app.constant.AppLog
+import io.legado.app.exception.NoStackTraceException
+import kotlinx.parcelize.IgnoredOnParcel
+import kotlinx.parcelize.Parcelize
+import splitties.init.appCtx
+import java.util.regex.Pattern
+import java.util.regex.PatternSyntaxException
+
+@Parcelize
+@Entity(
+    tableName = "replace_rules",
+    indices = [(Index(value = ["id"]))]
+)
+data class ReplaceRule(
+    @PrimaryKey(autoGenerate = true)
+    var id: Long = System.currentTimeMillis(),
+    //名称
+    @ColumnInfo(defaultValue = "")
+    var name: String = "",
+    //分组
+    var group: String? = null,
+    //替换内容
+    @ColumnInfo(defaultValue = "")
+    var pattern: String = "",
+    //替换为
+    @ColumnInfo(defaultValue = "")
+    var replacement: String = "",
+    //作用范围
+    var scope: String? = null,
+    //作用于标题
+    @ColumnInfo(defaultValue = "0")
+    var scopeTitle: Boolean = false,
+    //作用于正文
+    @ColumnInfo(defaultValue = "1")
+    var scopeContent: Boolean = true,
+    //排除范围
+    var excludeScope: String? = null,
+    //是否启用
+    @ColumnInfo(defaultValue = "1")
+    var isEnabled: Boolean = true,
+    //是否正则
+    @ColumnInfo(defaultValue = "1")
+    var isRegex: Boolean = true,
+    //超时时间
+    @ColumnInfo(defaultValue = "3000")
+    var timeoutMillisecond: Long = 3000L,
+    //排序
+    @ColumnInfo(name = "sortOrder", defaultValue = "0")
+    var order: Int = Int.MIN_VALUE
+) : Parcelable {
+
+    override fun equals(other: Any?): Boolean {
+        if (other is ReplaceRule) {
+            return other.id == id
+        }
+        return super.equals(other)
+    }
+
+    override fun hashCode(): Int {
+        return id.hashCode()
+    }
+
+    @delegate:Transient
+    @delegate:Ignore
+    @IgnoredOnParcel
+    val regex: Regex by lazy {
+        pattern.toRegex()
+    }
+
+    fun getDisplayNameGroup(): String {
+        return if (group.isNullOrBlank()) {
+            name
+        } else {
+            String.format("%s (%s)", name, group)
+        }
+    }
+
+    fun isValid(): Boolean {
+        if (TextUtils.isEmpty(pattern)) {
+            return false
+        }
+        //判断正则表达式是否正确
+        if (isRegex) {
+            try {
+                Pattern.compile(pattern)
+            } catch (ex: PatternSyntaxException) {
+                AppLog.put("正则语法错误或不支持：${ex.localizedMessage}", ex)
+                return false
+            }
+            // Pattern.compile测试通过，但是部分情况下会替换超时，报错，一般发生在修改表达式时漏删了
+            if (pattern.endsWith('|') && !pattern.endsWith("\\|")) {
+                return false
+            }
+        }
+        return true
+    }
+
+    @Throws(NoStackTraceException::class)
+    fun checkValid() {
+        if (!isValid()) {
+            throw NoStackTraceException(appCtx.getString(R.string.replace_rule_invalid))
+        }
+    }
+
+    fun getValidTimeoutMillisecond(): Long {
+        if (timeoutMillisecond <= 0) {
+            return 3000L
+        }
+        return timeoutMillisecond
+    }
+}

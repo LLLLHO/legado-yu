@@ -1,1 +1,110 @@
-IyDmsJTms6HkuI7pq5jnuqfmoIfpopjotYTmupDljIUKCuW6lOeUqOWQjOaXtuaUr+aMgeaXp+eJiOWGheW1jOi1hOa6kOWSjOaWsOeJiOWklue9rui1hOa6kOWMheOAguaXp+eJiOmrmOe6p+agh+mimCBKU09O44CB5pen54mI5rCU5rOhIFpJUOOAgURhdGEgVVJMIOWbvueJh+Wdh+WPr+e7p+e7reWvvOWFpeWSjOa4suafk+OAggoKIyMg6LWE5rqQ5Yir5ZCNCgrmlrDniYjljIXlnKjphY3nva7muIXljZXnmoQgYHJlc291cmNlc2Ag5Lit5aOw5piO6LWE5rqQ77yaCgpgYGBqc29uCnsKICAiZm9ybWF0VmVyc2lvbiI6IDIsCiAgInJlc291cmNlcyI6IFsKICAgIHsgImFsaWFzIjogImJhY2tncm91bmQiLCAicGF0aCI6ICJhc3NldHMvYmFja2dyb3VuZC53ZWJwIiwgInR5cGUiOiAiaW1hZ2UiIH0sCiAgICB7ICJhbGlhcyI6ICJ0aXRsZUZvbnQiLCAicGF0aCI6ICJhc3NldHMvdGl0bGUudHRmIiwgInR5cGUiOiAiZm9udCIgfQogIF0KfQpgYGAKCuWIq+WQjeWkp+Wwj+WGmeS4jeaVj+aEn++8jOW/hemhu+S7peiLseaWh+Wtl+avjeW8gOWktO+8jOWPquiDveWMheWQq+iLseaWh+Wtl+avjeOAgeaVsOWtl+OAgeeCueOAgeefreaoque6v+WSjOS4i+WIkue6v+OAgui1hOa6kOaWh+S7tuW/hemhu+S9jeS6juWMheWGheeahCBgYXNzZXRzL2DvvJvlhbzlrrnmoIflh4YgTG90dGllIOaXtuS5n+WFgeiuuCBgaW1hZ2VzL2DjgIIKCuWbvueJh+WPr+S7peS9v+eUqCBgYXNzZXQ6Ly9iYWNrZ3JvdW5kYO+8jOWtl+S9k+WPr+S7peS9v+eUqCBgYXNzZXQ6Ly90aXRsZUZvbnRg44CC5L+u5pS55a6e6ZmF5paH5Lu25ZCN5pe25Y+q6ZyA5pu05paw5riF5Y2V77yM5LiN5b+F5L+u5pS5IExvdHRpZSDmiJYgU1ZHIOS4reeahOiwg+eUqOS9jee9ruOAggoKIyMg6auY57qn5qCH6aKY5YyFCgpgYGB0ZXh0CmFkdmFuY2VkLXRpdGxlLnppcArilJzilIAgcGFja2FnZS5qc29uCuKUnOKUgCB0aXRsZS5qc29uCuKUlOKUgCBhc3NldHMvCiAgIOKUnOKUgCBiYWNrZ3JvdW5kLndlYnAKICAg4pSU4pSAIHRpdGxlLnR0ZgpgYGAKCkxvdHRpZSDlm77niYflvJXnlKjvvJoKCmBgYGpzb24KewogICJhc3NldHMiOiBbCiAgICB7CiAgICAgICJpZCI6ICJpbWFnZV8wIiwKICAgICAgInciOiAxOTIwLAogICAgICAiaCI6IDEwODAsCiAgICAgICJ1IjogImFzc2V0cy8iLAogICAgICAicCI6ICJiYWNrZ3JvdW5kLndlYnAiLAogICAgICAiZSI6IDAKICAgIH0sCiAgICB7CiAgICAgICJpZCI6ICJpbWFnZV8xIiwKICAgICAgInciOiA1MTIsCiAgICAgICJoIjogNTEyLAogICAgICAicCI6ICJhc3NldDovL2JhY2tncm91bmQiLAogICAgICAiZSI6IDAKICAgIH0KICBdCn0KYGBgCgpMb3R0aWUg5a2X5L2T5byV55So77yaCgpgYGBqc29uCnsKICAiZm9udHMiOiB7CiAgICAibGlzdCI6IFsKICAgICAgewogICAgICAgICJmTmFtZSI6ICJhc3NldDovL3RpdGxlRm9udCIsCiAgICAgICAgImZGYW1pbHkiOiAiYXNzZXQ6Ly90aXRsZUZvbnQiLAogICAgICAgICJmU3R5bGUiOiAiUmVndWxhciIKICAgICAgfQogICAgXQogIH0KfQpgYGAKCuWMheWGheWtl+S9k+WPquWvueW9k+WJjemrmOe6p+agh+mimOeUn+aViO+8jOS4jeS8muWuieijheWIsOezu+e7n++8jOS5n+S4jeS8muWkjeWItuWIsOW6lOeUqOeahOWFqOWxgOWtl+S9k+ebruW9leOAguacquaMh+WumuWMheWGheWtl+S9k+aXtu+8jOmrmOe6p+agh+mimOe7p+e7reS9v+eUqOmYheivu+mhtee7n+S4gOmAieaLqeeahOWtl+S9k+OAggoK5rKh5pyJ5aSW572u6LWE5rqQ55qE6auY57qn5qCH6aKY5LuN5a+85Ye65Li65pen54mIIEpTT07vvJvluKblpJbnva7otYTmupDml7blr7zlh7rkuLrlrozmlbQgWklQ44CCCgojIyDmsJTms6HljIUKCmBgYHRleHQKYnViYmxlLnppcArilJzilIAgYnViYmxlLmpzb24K4pSU4pSAIGFzc2V0cy8KICAg4pSc4pSAIGJhY2tncm91bmQud2VicAogICDilJTilIAgYnViYmxlLnR0ZgpgYGAKClNWRyDlm77niYflkozlrZfkvZPlvJXnlKjvvJoKCmBgYHhtbAo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDY0IDY0Ij4KICA8aW1hZ2UgaHJlZj0iYXNzZXQ6Ly9iYWNrZ3JvdW5kIiB4PSIwIiB5PSIwIiB3aWR0aD0iNjQiIGhlaWdodD0iNjQiLz4KICA8dGV4dCB4PSIzMiIgeT0iMzIiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9ImFzc2V0Oi8vYnViYmxlRm9udCI+JHtudW19PC90ZXh0Pgo8L3N2Zz4KYGBgCgrmsJTms6HljIXlhoXlrZfkvZPkvJjlhYjvvJvmsqHmnInljIXlhoXlrZfkvZPml7bvvIzmraPmlofmsJTms6Hkvb/nlKjpmIXor7vpobXlvZPliY3lrZfkvZPjgILljIXlhoXlrZfkvZPkuI3kvJrlr7zlhaXlhajlsYDlrZfkvZPlupPjgIIKCiMjIOWuieWFqOS4juWkp+Wwj+mZkOWItgoKLSDljovnvKnljIXmnIDlpKcgMjU2IE1pQu+8jOino+WOi+aAu+mHj+acgOWkpyA1MTIgTWlC44CCCi0g5Zu+54mH5Y2V5paH5Lu25pyA5aSnIDY0IE1pQu+8jOWtl+S9k+WNleaWh+S7tuacgOWkpyAzMiBNaULvvIxTVkcg5pyA5aSnIDQgTWlC44CCCi0g5pyA5aSa5aOw5piOIDUxMiDkuKrotYTmupDvvIzlo7DmmI7otYTmupDmgLvph4/mnIDlpKcgMjU2IE1pQuOAggotIOemgeatoue7neWvuei3r+W+hOOAgWAuLmDjgIFgZmlsZTovL2DjgIFgY29udGVudDovL2Ag5ZKM572R57uc5Zyw5Z2A44CCCi0g5paH5Lu25omp5bGV5ZCN5b+F6aG75LiO5a6e6ZmF5Zu+54mH5oiW5a2X5L2T5paH5Lu25aS05LiA6Ie044CCCi0g5Zu+54mH5oyJ5a6e6ZmF5pi+56S65bC65a+46YeH5qC36Kej56CB77yM5LiN5Lya5LiA5qyh5Yqg6L295YyF5YaF5omA5pyJ5Zu+54mH44CCCi0g5YyF5a+85YWl5L2/55SoIHN0YWdpbmcvYmFja3VwIOWOn+WtkOWuieijhe+8jOWksei0peS4jeS8muimhueblueOsOaciemFjee9ruOAggoK5a6M5pW05bqU55So5aSH5Lu95Lya5YyF5ZCr6auY57qn5qCH6aKY5ZKM5rCU5rOh6LWE5rqQ55uu5b2V77yM5oGi5aSN5ZCO5LuN6IO95L+d55WZ5Zu+54mH44CB5a2X5L2T5ZKM5Yir5ZCN44CCCg==
+# 气泡与高级标题资源包
+
+应用同时支持旧版内嵌资源和新版外置资源包。旧版高级标题 JSON、旧版气泡 ZIP、Data URL 图片均可继续导入和渲染。
+
+## 资源别名
+
+新版包在配置清单的 `resources` 中声明资源：
+
+```json
+{
+  "formatVersion": 2,
+  "resources": [
+    { "alias": "background", "path": "assets/background.webp", "type": "image" },
+    { "alias": "titleFont", "path": "assets/title.ttf", "type": "font" }
+  ]
+}
+```
+
+别名大小写不敏感，必须以英文字母开头，只能包含英文字母、数字、点、短横线和下划线。资源文件必须位于包内的 `assets/`；兼容标准 Lottie 时也允许 `images/`。
+
+图片可以使用 `asset://background`，字体可以使用 `asset://titleFont`。修改实际文件名时只需更新清单，不必修改 Lottie 或 SVG 中的调用位置。
+
+## 高级标题包
+
+```text
+advanced-title.zip
+├─ package.json
+├─ title.json
+└─ assets/
+   ├─ background.webp
+   └─ title.ttf
+```
+
+Lottie 图片引用：
+
+```json
+{
+  "assets": [
+    {
+      "id": "image_0",
+      "w": 1920,
+      "h": 1080,
+      "u": "assets/",
+      "p": "background.webp",
+      "e": 0
+    },
+    {
+      "id": "image_1",
+      "w": 512,
+      "h": 512,
+      "p": "asset://background",
+      "e": 0
+    }
+  ]
+}
+```
+
+Lottie 字体引用：
+
+```json
+{
+  "fonts": {
+    "list": [
+      {
+        "fName": "asset://titleFont",
+        "fFamily": "asset://titleFont",
+        "fStyle": "Regular"
+      }
+    ]
+  }
+}
+```
+
+包内字体只对当前高级标题生效，不会安装到系统，也不会复制到应用的全局字体目录。未指定包内字体时，高级标题继续使用阅读页统一选择的字体。
+
+没有外置资源的高级标题仍导出为旧版 JSON；带外置资源时导出为完整 ZIP。
+
+## 气泡包
+
+```text
+bubble.zip
+├─ bubble.json
+└─ assets/
+   ├─ background.webp
+   └─ bubble.ttf
+```
+
+SVG 图片和字体引用：
+
+```xml
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <image href="asset://background" x="0" y="0" width="64" height="64"/>
+  <text x="32" y="32" text-anchor="middle"
+        font-family="asset://bubbleFont">${num}</text>
+</svg>
+```
+
+气泡包内字体优先；没有包内字体时，正文气泡使用阅读页当前字体。包内字体不会导入全局字体库。
+
+## 安全与大小限制
+
+- 压缩包最大 256 MiB，解压总量最大 512 MiB。
+- 图片单文件最大 64 MiB，字体单文件最大 32 MiB，SVG 最大 4 MiB。
+- 最多声明 512 个资源，声明资源总量最大 256 MiB。
+- 禁止绝对路径、`..`、`file://`、`content://` 和网络地址。
+- 文件扩展名必须与实际图片或字体文件头一致。
+- 图片按实际显示尺寸采样解码，不会一次加载包内所有图片。
+- 包导入使用 staging/backup 原子安装，失败不会覆盖现有配置。
+
+完整应用备份会包含高级标题和气泡资源目录，恢复后仍能保留图片、字体和别名。

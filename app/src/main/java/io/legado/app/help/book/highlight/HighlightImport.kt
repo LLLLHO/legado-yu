@@ -1,1 +1,53 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuRmlsZURvYwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5vcGVuSW5wdXRTdHJlYW0KCm9iamVjdCBIaWdobGlnaHRJbXBvcnQgewogICAgZnVuIGlzSGlnaGxpZ2h0RmlsZShmaWxlOiBGaWxlRG9jKTogQm9vbGVhbiA9IGZpbGUubmFtZS5lbmRzV2l0aCgiLnJlZCIsIHRydWUpICYmIHJ1bkNhdGNoaW5nIHsKICAgICAgICBmaWxlLm9wZW5JbnB1dFN0cmVhbSgpLmdldE9yVGhyb3coKS51c2UgewogICAgICAgICAgICBIaWdobGlnaHRQYWNrYWdlUGFyc2VyLnJlc291cmNlVHlwZShIaWdobGlnaHRQYWNrYWdlUGFyc2VyLnJlYWRMaW1pdGVkKGl0LAogICAgICAgICAgICAgICAgSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5NQVhfUEFDS0FHRV9CWVRFUykpID09ICJoaWdobGlnaHRSdWxlIgogICAgICAgIH0KICAgIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQoKICAgIGRhdGEgY2xhc3MgUmVwb3J0KAogICAgICAgIHZhciBhZGRlZDogSW50ID0gMCwKICAgICAgICB2YXIgZHVwbGljYXRlczogSW50ID0gMCwKICAgICAgICB2YXIgc2tpcHBlZEZpbGVzOiBJbnQgPSAwLAogICAgICAgIHZhbCBtZXNzYWdlczogTXV0YWJsZUxpc3Q8U3RyaW5nPiA9IGFycmF5TGlzdE9mKCkKICAgICkgewogICAgICAgIGZ1biBzdW1tYXJ5KCk6IFN0cmluZyA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICAgICAgYXBwZW5kKCLlr7zlhaUgIikuYXBwZW5kKGFkZGVkKS5hcHBlbmQoIiDmnaHvvIzph43lpI0gIikuYXBwZW5kKGR1cGxpY2F0ZXMpLmFwcGVuZCgiIOadoSIpCiAgICAgICAgICAgIGlmIChza2lwcGVkRmlsZXMgPiAwKSBhcHBlbmQoIu+8jOacquWvvOWFpeaWh+S7tiAiKS5hcHBlbmQoc2tpcHBlZEZpbGVzKS5hcHBlbmQoIiDkuKoiKQogICAgICAgICAgICBpZiAobWVzc2FnZXMuaXNOb3RFbXB0eSgpKSBhcHBlbmQoIlxuXG4iKS5hcHBlbmQobWVzc2FnZXMuZGlzdGluY3QoKS5qb2luVG9TdHJpbmcoIlxuIikpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBpbXBvcnRVcmkodXJpOiBVcmksIGJvb2tVcmw6IFN0cmluZz8pOiBSZXBvcnQgewogICAgICAgIHJlcXVpcmUodXJpLnNjaGVtZSA9PSAiY29udGVudCIgfHwgdXJpLnNjaGVtZSA9PSAiZmlsZSIpIHsgIuivt+mAieaLqeacrOWcsCAucmVkIOmrmOS6ruinhOWImeaWh+S7tiIgfQogICAgICAgIHZhbCBmaWxlID0gRmlsZURvYy5mcm9tVXJpKHVyaSwgZmFsc2UpCiAgICAgICAgcmVxdWlyZShmaWxlLm5hbWUuZW5kc1dpdGgoIi5yZWQiLCB0cnVlKSkgeyAi6K+36YCJ5oupIC5yZWQg6auY5Lqu6KeE5YiZ5paH5Lu2IiB9CiAgICAgICAgdmFsIHJlcG9ydCA9IFJlcG9ydCgpCiAgICAgICAgZmlsZS5vcGVuSW5wdXRTdHJlYW0oKS5nZXRPclRocm93KCkudXNlIHsgaW5wdXQgLT4KICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgdmFsIGJ5dGVzID0gSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5yZWFkTGltaXRlZChpbnB1dCwgSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5NQVhfUEFDS0FHRV9CWVRFUykKICAgICAgICAgICAgICAgIHZhbCBwYWNrID0gSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5wYXJzZShieXRlcywgYm9va1VybCkKICAgICAgICAgICAgICAgIEhpZ2hsaWdodFJ1bGVzLnN0b3JlLmltcG9ydFBhY2thZ2UocGFjaykKICAgICAgICAgICAgfS5vblN1Y2Nlc3MgeyByZXN1bHQgLT4KICAgICAgICAgICAgICAgIHJlcG9ydC5hZGRlZCArPSByZXN1bHQuYWRkZWQKICAgICAgICAgICAgICAgIHJlcG9ydC5kdXBsaWNhdGVzICs9IHJlc3VsdC5kdXBsaWNhdGVzCiAgICAgICAgICAgICAgICBpZiAocmVzdWx0Lndhcm5pbmdzLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgIC8vIEtlZXAgdGhlIGZ1bGwgcGVyLXJ1bGUgbm90aWNlIG9uIGVhY2ggbWFuYWdlbWVudCByb3cuCiAgICAgICAgICAgICAgICAgICAgcmVwb3J0Lm1lc3NhZ2VzLmFkZChmaWxlLm5hbWUgKyAi77yaIiArCiAgICAgICAgICAgICAgICAgICAgICAgIHJlc3VsdC53YXJuaW5ncy5zaXplICsgIiDmnaHop4TliJnmnInlhbzlrrnmj5DnpLrvvIzlj6/lnKjnrqHnkIbpobXmn6XnnIsiKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgICAgICByZXBvcnQuc2tpcHBlZEZpbGVzKysKICAgICAgICAgICAgICAgIHJlcG9ydC5tZXNzYWdlcy5hZGQoZmlsZS5uYW1lICsgIu+8miIgKyAoaXQubWVzc2FnZSA/OiAi5peg5rOV6K+75Y+WIikpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlcG9ydAogICAgfQp9Cg==
+package io.legado.app.help.book.highlight
+
+import android.net.Uri
+import io.legado.app.utils.FileDoc
+import io.legado.app.utils.openInputStream
+
+object HighlightImport {
+    fun isHighlightFile(file: FileDoc): Boolean = file.name.endsWith(".red", true) && runCatching {
+        file.openInputStream().getOrThrow().use {
+            HighlightPackageParser.resourceType(HighlightPackageParser.readLimited(it,
+                HighlightPackageParser.MAX_PACKAGE_BYTES)) == "highlightRule"
+        }
+    }.getOrDefault(false)
+
+    data class Report(
+        var added: Int = 0,
+        var duplicates: Int = 0,
+        var skippedFiles: Int = 0,
+        val messages: MutableList<String> = arrayListOf()
+    ) {
+        fun summary(): String = buildString {
+            append("导入 ").append(added).append(" 条，重复 ").append(duplicates).append(" 条")
+            if (skippedFiles > 0) append("，未导入文件 ").append(skippedFiles).append(" 个")
+            if (messages.isNotEmpty()) append("\n\n").append(messages.distinct().joinToString("\n"))
+        }
+    }
+
+    fun importUri(uri: Uri, bookUrl: String?): Report {
+        require(uri.scheme == "content" || uri.scheme == "file") { "请选择本地 .red 高亮规则文件" }
+        val file = FileDoc.fromUri(uri, false)
+        require(file.name.endsWith(".red", true)) { "请选择 .red 高亮规则文件" }
+        val report = Report()
+        file.openInputStream().getOrThrow().use { input ->
+            runCatching {
+                val bytes = HighlightPackageParser.readLimited(input, HighlightPackageParser.MAX_PACKAGE_BYTES)
+                val pack = HighlightPackageParser.parse(bytes, bookUrl)
+                HighlightRules.store.importPackage(pack)
+            }.onSuccess { result ->
+                report.added += result.added
+                report.duplicates += result.duplicates
+                if (result.warnings.isNotEmpty()) {
+                    // Keep the full per-rule notice on each management row.
+                    report.messages.add(file.name + "：" +
+                        result.warnings.size + " 条规则有兼容提示，可在管理页查看")
+                }
+            }.onFailure {
+                report.skippedFiles++
+                report.messages.add(file.name + "：" + (it.message ?: "无法读取"))
+            }
+        }
+        return report
+    }
+}

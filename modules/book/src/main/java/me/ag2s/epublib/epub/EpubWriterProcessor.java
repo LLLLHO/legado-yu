@@ -1,1 +1,57 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZXB1YjsKCmltcG9ydCBqYXZhLnV0aWwuT2JqZWN0czsKCmltcG9ydCBtZS5hZzJzLmVwdWJsaWIuZG9tYWluLkVwdWJCb29rOwoKLyoqCiAqIGVwdWLlr7zlh7rov5vluqbnrqHnkIblmagKICoKICogQGF1dGhvciBEaXNjdXQKICovCnB1YmxpYyBjbGFzcyBFcHViV3JpdGVyUHJvY2Vzc29yIHsKICAgIHByaXZhdGUgaW50IHRvdGFsUHJvZ3Jlc3MgPSAwOwogICAgcHJpdmF0ZSBpbnQgY3VycmVudFByb2dyZXNzID0gMDsKICAgIHByaXZhdGUgQ2FsbGJhY2sgY2FsbGJhY2s7CgogICAgcHVibGljIGludCBnZXRDdXJyZW50UHJvZ3Jlc3MoKSB7CiAgICAgICAgcmV0dXJuIGN1cnJlbnRQcm9ncmVzczsKICAgIH0KCiAgICBwdWJsaWMgaW50IGdldFRvdGFsUHJvZ3Jlc3MoKSB7CiAgICAgICAgcmV0dXJuIHRvdGFsUHJvZ3Jlc3M7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0VG90YWxQcm9ncmVzcyhpbnQgdG90YWxQcm9ncmVzcykgewogICAgICAgIHRoaXMudG90YWxQcm9ncmVzcyA9IHRvdGFsUHJvZ3Jlc3M7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0Q2FsbGJhY2soQ2FsbGJhY2sgY2FsbGJhY2spIHsKICAgICAgICB0aGlzLmNhbGxiYWNrID0gY2FsbGJhY2s7CiAgICB9CgogICAgcHJvdGVjdGVkIHZvaWQgdXBkYXRlQ3VycmVudFByb2dyZXNzKGludCBjdXJyZW50KSB7CiAgICAgICAgdGhpcy5jdXJyZW50UHJvZ3Jlc3MgPSBNYXRoLm1pbihjdXJyZW50LCB0b3RhbFByb2dyZXNzKTsKICAgICAgICBpZiAoT2JqZWN0cy5pc051bGwoY2FsbGJhY2spKSB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgY2FsbGJhY2sub25Qcm9ncmVzc2luZyh0b3RhbFByb2dyZXNzLCB0aGlzLmN1cnJlbnRQcm9ncmVzcyk7CiAgICB9CgogICAgcHJvdGVjdGVkIENhbGxiYWNrIGdldENhbGxiYWNrKCkgewogICAgICAgIHJldHVybiBjYWxsYmFjazsKICAgIH0KCiAgICBAU3VwcHJlc3NXYXJuaW5ncygidW51c2VkIikKICAgIHB1YmxpYyBpbnRlcmZhY2UgQ2FsbGJhY2sgewogICAgICAgIGRlZmF1bHQgdm9pZCBvblN0YXJ0KEVwdWJCb29rIGVwdWJCb29rKSB7CiAgICAgICAgfQoKICAgICAgICBkZWZhdWx0IHZvaWQgb25Qcm9ncmVzc2luZyhpbnQgdG90YWwsIGludCBwcm9ncmVzcykgewogICAgICAgIH0KCiAgICAgICAgZGVmYXVsdCB2b2lkIG9uRW5kKEVwdWJCb29rIGVwdWJCb29rKSB7CiAgICAgICAgfQoKICAgIH0KfQo=
+package me.ag2s.epublib.epub;
+
+import java.util.Objects;
+
+import me.ag2s.epublib.domain.EpubBook;
+
+/**
+ * epub导出进度管理器
+ *
+ * @author Discut
+ */
+public class EpubWriterProcessor {
+    private int totalProgress = 0;
+    private int currentProgress = 0;
+    private Callback callback;
+
+    public int getCurrentProgress() {
+        return currentProgress;
+    }
+
+    public int getTotalProgress() {
+        return totalProgress;
+    }
+
+    public void setTotalProgress(int totalProgress) {
+        this.totalProgress = totalProgress;
+    }
+
+    public void setCallback(Callback callback) {
+        this.callback = callback;
+    }
+
+    protected void updateCurrentProgress(int current) {
+        this.currentProgress = Math.min(current, totalProgress);
+        if (Objects.isNull(callback)) {
+            return;
+        }
+        callback.onProgressing(totalProgress, this.currentProgress);
+    }
+
+    protected Callback getCallback() {
+        return callback;
+    }
+
+    @SuppressWarnings("unused")
+    public interface Callback {
+        default void onStart(EpubBook epubBook) {
+        }
+
+        default void onProgressing(int total, int progress) {
+        }
+
+        default void onEnd(EpubBook epubBook) {
+        }
+
+    }
+}

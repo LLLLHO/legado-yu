@@ -1,1 +1,297 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcyB4bWxuczp0b29scz0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vdG9vbHMiPgoKCTxzdHJpbmctYXJyYXkgbmFtZT0ic2VydmVyX3R5cGUiPgoJCTxpdGVtPldFQkRBVjwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iYWlfcmVhZF9hbG91ZF9yb2xlX21vZGVfdGl0bGUiPgogICAgICAgIDxpdGVtPuWFqOaWh+aJueWkhOeQhjwvaXRlbT4KICAgICAgICA8aXRlbT7lubblj5Hmn6Xmib7mqKHlvI88L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImFpX3JlYWRfYWxvdWRfcm9sZV9tb2RlX3ZhbHVlIj4KICAgICAgICA8aXRlbT5mdWxsX3Rvb2w8L2l0ZW0+CiAgICAgICAgPGl0ZW0+Y2h1bmtfY29udGV4dDwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKCTxzdHJpbmctYXJyYXkgbmFtZT0iYm9va190eXBlIj4KCQk8aXRlbT5UZXh0PC9pdGVtPgoJCTxpdGVtPkF1ZGlvPC9pdGVtPgoJCTxpdGVtPkltYWdlPC9pdGVtPgoJCTxpdGVtPkZpbGU8L2l0ZW0+CgkJPGl0ZW0+VmlkZW88L2l0ZW0+Cgk8L3N0cmluZy1hcnJheT4KCgk8c3RyaW5nLWFycmF5IG5hbWU9ImxheW91dF90eXBlIj4KCQk8aXRlbT7liJfooag8L2l0ZW0+CgkJPGl0ZW0+5Y2V5YiXPC9pdGVtPgoJCTxpdGVtPuWPjOWIlzwvaXRlbT4KCQk8aXRlbT7ngJHluIM8L2l0ZW0+CiAgICAgICAgPGl0ZW0+5LiJ5YiXPC9pdGVtPgoJPC9zdHJpbmctYXJyYXk+CgoJPHN0cmluZy1hcnJheSBuYW1lPSJyc3NfdHlwZSI+CgkJPGl0ZW0+572R6aG1PC9pdGVtPgoJCTxpdGVtPuWbvueJhzwvaXRlbT4KCQk8aXRlbT7op4bpopE8L2l0ZW0+Cgk8L3N0cmluZy1hcnJheT4KCgk8c3RyaW5nLWFycmF5IG5hbWU9Imdyb3VwX3N0eWxlIj4KCQk8aXRlbT5UYWI8L2l0ZW0+CgkJPGl0ZW0+Rm9sZGVyPC9pdGVtPgoJPC9zdHJpbmctYXJyYXk+CgoJPHN0cmluZy1hcnJheSBuYW1lPSJib29rX3NvcnQiPgoJCTxpdGVtPkBzdHJpbmcvdGV4dF9kZWZhdWx0PC9pdGVtPgoJCTxpdGVtPkBzdHJpbmcvYm9va3NoZWxmX3B4XzA8L2l0ZW0+CgkJPGl0ZW0+QHN0cmluZy9ib29rc2hlbGZfcHhfMTwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL2Jvb2tzaGVsZl9weF8yPC9pdGVtPgoJCTxpdGVtPkBzdHJpbmcvYm9va3NoZWxmX3B4XzM8L2l0ZW0+CgkJPGl0ZW0+QHN0cmluZy9ib29rc2hlbGZfcHhfNDwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL2Jvb2tzaGVsZl9weF81PC9pdGVtPgoJPC9zdHJpbmctYXJyYXk+CgoJPHN0cmluZy1hcnJheSBuYW1lPSJpbmRlbnQiPgoJCTxpdGVtPkBzdHJpbmcvaW5kZW50XzA8L2l0ZW0+CgkJPGl0ZW0+QHN0cmluZy9pbmRlbnRfMTwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL2luZGVudF8yPC9pdGVtPgoJCTxpdGVtPkBzdHJpbmcvaW5kZW50XzM8L2l0ZW0+CgkJPGl0ZW0+QHN0cmluZy9pbmRlbnRfNDwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKCTxzdHJpbmctYXJyYXkgbmFtZT0idGV4dF9zdWZmaXgiPgoJCTxpdGVtPi50eHQ8L2l0ZW0+CgkJPGl0ZW0+Lmpzb248L2l0ZW0+CgkJPGl0ZW0+LnhtbDwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKCTxzdHJpbmctYXJyYXkgbmFtZT0iY29udmVydF9zIj4KCQk8aXRlbT5Ac3RyaW5nL2pmX2NvbnZlcnRfbzwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL2pmX2NvbnZlcnRfajwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL2pmX2NvbnZlcnRfZjwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKCTxzdHJpbmctYXJyYXkgbmFtZT0idGhlbWVfbW9kZSI+CgkJPGl0ZW0+Rm9sbG93IHN5c3RlbTwvaXRlbT4KCQk8aXRlbT5CcmlnaHQgbW9kZTwvaXRlbT4KCQk8aXRlbT5EYXJrIG1vZGU8L2l0ZW0+CgkJPGl0ZW0+RS1JbmsgbW9kZTwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKCTxzdHJpbmctYXJyYXkgbmFtZT0iTmF2QmFyQ29sb3JzIj4KCQk8aXRlbT5BdXRvPC9pdGVtPgoJCTxpdGVtPkJsYWNrPC9pdGVtPgoJCTxpdGVtPldoaXRlPC9pdGVtPgoJCTxpdGVtPkZvbGxvd2luZzwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKCTxzdHJpbmctYXJyYXkgbmFtZT0ic2NyZWVuX3RpbWVfb3V0Ij4KCQk8aXRlbT5EZWZhdWx0PC9pdGVtPgoJCTxpdGVtPjEgbWluPC9pdGVtPgoJCTxpdGVtPjUgbWluPC9pdGVtPgoJCTxpdGVtPjEwIG1pbjwvaXRlbT4KCQk8aXRlbT5BbHdheXM8L2l0ZW0+Cgk8L3N0cmluZy1hcnJheT4KCgk8c3RyaW5nLWFycmF5IG5hbWU9InNjcmVlbl9kaXJlY3Rpb25fdGl0bGUiPgoJCTxpdGVtPkBzdHJpbmcvc2NyZWVuX3Vuc3BlY2lmaWVkPC9pdGVtPgoJCTxpdGVtPkBzdHJpbmcvc2NyZWVuX3BvcnRyYWl0PC9pdGVtPgoJCTxpdGVtPkBzdHJpbmcvc2NyZWVuX2xhbmRzY2FwZTwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL3NjcmVlbl9zZW5zb3I8L2l0ZW0+CgkJPGl0ZW0+QHN0cmluZy9zY3JlZW5fcG9ydHJhaXRfcmV2ZXJzZWQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0+QHN0cmluZy9zY3JlZW5fbGFuZHNjYXBlX3JldmVyc2VkPC9pdGVtPgoJPC9zdHJpbmctYXJyYXk+CgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJjbGlja19pbWFnZV93YXlfdGl0bGUiPgogICAgICAgIDxpdGVtPum7mOiupOihjOS4ujwvaXRlbT4KICAgICAgICA8aXRlbT7pooTop4jlm77niYc8L2l0ZW0+CiAgICAgICAgPGl0ZW0+5YW85a655pen54mIPC9pdGVtPgogICAgICAgIDxpdGVtPuWFs+mXreeCueWHuzwvaXRlbT4KICAgICAgICA8aXRlbT7lj4zlh7vnlJ/mlYg8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCgk8c3RyaW5nLWFycmF5IG5hbWU9ImRvdWJsZV9wYWdlX3RpdGxlIj4KCQk8aXRlbT5TaW5nbGUgcGFnZTwvaXRlbT4KCQk8aXRlbT5Eb3VibGUgcGFnZTwvaXRlbT4KCQk8aXRlbT5Eb3VibGUgcGFnZSBpbiBsYW5kc2NhcGU8L2l0ZW0+CgkJPGl0ZW0+RG91YmxlIHBhZ2Ugb24gdGFibGV0IG9yIGxhbmRzY2FwZTwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKCTxzdHJpbmctYXJyYXkgbmFtZT0icHJvZ3Jlc3NfYmFyX2JlaGF2aW9yX3RpdGxlIj4KCQk8aXRlbT5Ac3RyaW5nL2FkanVzdF9jaGFwdGVyX3BhZ2U8L2l0ZW0+CgkJPGl0ZW0+QHN0cmluZy9hZGp1c3RfY2hhcHRlcl9pbmRleDwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKCTxzdHJpbmctYXJyYXkgbmFtZT0iaWNvbl9uYW1lcyIgdG9vbHM6aWdub3JlPSJUeXBvcyI+CgkJPGl0ZW0+aWNvbk1haW48L2l0ZW0+CgkJPGl0ZW0+aWNvbjE8L2l0ZW0+CgkJPGl0ZW0+aWNvbjI8L2l0ZW0+CgkJPGl0ZW0+aWNvbjM8L2l0ZW0+CgkJPGl0ZW0+aWNvbjQ8L2l0ZW0+CgkJPGl0ZW0+aWNvbjU8L2l0ZW0+CgkJPGl0ZW0+aWNvbjY8L2l0ZW0+CiAgICAgICAgPGl0ZW0+aWNvbjc8L2l0ZW0+Cgk8L3N0cmluZy1hcnJheT4KCgk8c3RyaW5nLWFycmF5IG5hbWU9ImNoaW5lc2VfbW9kZSI+CgkJPGl0ZW0+T2ZmPC9pdGVtPgoJCTxpdGVtPlNpbXBsaWZpZWQ8L2l0ZW0+CgkJPGl0ZW0+VHJhZGl0aW9uYWw8L2l0ZW0+Cgk8L3N0cmluZy1hcnJheT4KCgk8c3RyaW5nLWFycmF5IG5hbWU9InN5c3RlbV90eXBlZmFjZXMiPgoJCTxpdGVtPkRlZmF1bHQgZm9udDwvaXRlbT4KCQk8aXRlbT5TZXJpZiBmb250PC9pdGVtPgoJCTxpdGVtPk1vbm9zcGFjZWQgZm9udDwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKCTxzdHJpbmctYXJyYXkgbmFtZT0icmVhZF90aXAiPgoJCTxpdGVtPkJsYW5rPC9pdGVtPgoJCTxpdGVtPkJvb2sgbmFtZTwvaXRlbT4KCQk8aXRlbT5UaXRsZTwvaXRlbT4KCQk8aXRlbT5UaW1lPC9pdGVtPgoJCTxpdGVtPkJhdHRlcnk8L2l0ZW0+CgkJPGl0ZW0+QmF0dGVyeSU8L2l0ZW0+CgkJPGl0ZW0+UGFnZXM8L2l0ZW0+CgkJPGl0ZW0+UHJvZ3Jlc3MoJSk8L2l0ZW0+CgkJPGl0ZW0+UHJvZ3Jlc3MoeHgveXl5KTwvaXRlbT4KCQk8aXRlbT5QYWdlcyBhbmQgcHJvZ3Jlc3M8L2l0ZW0+CgkJPGl0ZW0+VGltZSBhbmQgQmF0dGVyeTwvaXRlbT4KCQk8aXRlbT5UaW1lIGFuZCBCYXR0ZXJ5JTwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKCTxzdHJpbmctYXJyYXkgbmFtZT0idGV4dF9mb250X3dlaWdodCI+CgkJPGl0ZW0+Tm9ybWFsPC9pdGVtPgoJCTxpdGVtPkJvbGQ8L2l0ZW0+CgkJPGl0ZW0+TGlnaHQ8L2l0ZW0+Cgk8L3N0cmluZy1hcnJheT4KCgk8c3RyaW5nLWFycmF5IG5hbWU9Imxhbmd1YWdlIj4KCQk8aXRlbT5BdXRvPC9pdGVtPgoJCTxpdGVtPlNpbXBsaWZpZWRfQ2hpbmVzZTwvaXRlbT4KCQk8aXRlbT5UcmFkaXRpb25hbF9DaGluZXNlPC9pdGVtPgoJCTxpdGVtPkVuZ2xpc2g8L2l0ZW0+Cgk8L3N0cmluZy1hcnJheT4KCgk8c3RyaW5nLWFycmF5IG5hbWU9InJ1bGVfdHlwZSI+CgkJPGl0ZW0+Qm9va1NvdXJjZTwvaXRlbT4KCQk8aXRlbT5Sc3NTb3VyY2U8L2l0ZW0+CgkJPGl0ZW0+UmVwbGFjZVJ1bGU8L2l0ZW0+Cgk8L3N0cmluZy1hcnJheT4KCgk8c3RyaW5nLWFycmF5IG5hbWU9ImRlZmF1bHRfaG9tZV9wYWdlIj4KCQk8aXRlbT5Ac3RyaW5nL2Jvb2tzaGVsZjwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL2Rpc2NvdmVyeTwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL3JzczwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL215PC9pdGVtPgoJPC9zdHJpbmctYXJyYXk+CgoKCTxzdHJpbmctYXJyYXkgbmFtZT0iZGVmYXVsdF9hcHBfdmFyaWFudCI+CgkJPGl0ZW0+QHN0cmluZy9kZWZhdWx0X3ZlcnNpb248L2l0ZW0+CgkJPGl0ZW0+QHN0cmluZy9iZXRhX3JlbGVhc2VfdmVyc2lvbjwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL2JldGFfcmVsZWFzZVNfdmVyc2lvbjwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKCTxzdHJpbmctYXJyYXkgbmFtZT0iZGVmYXVsdF9ob21lX3BhZ2VfdmFsdWUiPgoJCTxpdGVtPmJvb2tzaGVsZjwvaXRlbT4KCQk8aXRlbT5leHBsb3JlPC9pdGVtPgoJCTxpdGVtPnJzczwvaXRlbT4KCQk8aXRlbT5teTwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKCTxzdHJpbmctYXJyYXkgbmFtZT0iZGVmYXVsdF9hcHBfdmFyaWFudF92YWx1ZSI+CgkJPGl0ZW0+ZGVmYXVsdF92ZXJzaW9uPC9pdGVtPgoJCTxpdGVtPmJldGFfcmVsZWFzZV92ZXJzaW9uPC9pdGVtPgoJCTxpdGVtPmJldGFfcmVsZWFzZVNfdmVyc2lvbjwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iZmFzdF9zY3JvbGxlcl90b3VjaF90YXJnZXRfZW50cmllcyI+CiAgICAgICAgPGl0ZW0+QHN0cmluZy9mYXN0X3Njcm9sbGVyX3RvdWNoX3RhcmdldF9jb21wYWN0PC9pdGVtPgogICAgICAgIDxpdGVtPkBzdHJpbmcvZmFzdF9zY3JvbGxlcl90b3VjaF90YXJnZXRfb3JpZ2luYWw8L2l0ZW0+CiAgICAgICAgPGl0ZW0+QHN0cmluZy9mYXN0X3Njcm9sbGVyX3RvdWNoX3RhcmdldF9zdGFuZGFyZDwvaXRlbT4KICAgICAgICA8aXRlbT5Ac3RyaW5nL2Zhc3Rfc2Nyb2xsZXJfdG91Y2hfdGFyZ2V0X2xhcmdlPC9pdGVtPgogICAgICAgIDxpdGVtPkBzdHJpbmcvZmFzdF9zY3JvbGxlcl90b3VjaF90YXJnZXRfZXh0cmFfbGFyZ2U8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImZhc3Rfc2Nyb2xsZXJfdG91Y2hfdGFyZ2V0X3ZhbHVlcyI+CiAgICAgICAgPGl0ZW0+MzI8L2l0ZW0+CiAgICAgICAgPGl0ZW0+MzY8L2l0ZW0+CiAgICAgICAgPGl0ZW0+NDQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0+NTI8L2l0ZW0+CiAgICAgICAgPGl0ZW0+NjA8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCgk8c3RyaW5nLWFycmF5IG5hbWU9ImRpc2NvdmVyeV9wYWdlX21vZGVfZW50cmllcyI+CgkJPGl0ZW0+QHN0cmluZy9kaXNjb3ZlcnlfcGFnZV9tb2RlX21vZGVybjwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL2Rpc2NvdmVyeV9wYWdlX21vZGVfbGVnYWN5PC9pdGVtPgoJCTxpdGVtPkBzdHJpbmcvZGlzY292ZXJ5X3BhZ2VfbW9kZV9zdWl0ZTwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKCTxzdHJpbmctYXJyYXkgbmFtZT0iZGlzY292ZXJ5X3BhZ2VfbW9kZV92YWx1ZXMiPgoJCTxpdGVtPm1vZGVybjwvaXRlbT4KCQk8aXRlbT5sZWdhY3k8L2l0ZW0+CgkJPGl0ZW0+c3VpdGU8L2l0ZW0+Cgk8L3N0cmluZy1hcnJheT4KCgk8c3RyaW5nLWFycmF5IG5hbWU9InJzc19wYWdlX21vZGVfZW50cmllcyI+CgkJPGl0ZW0+QHN0cmluZy9yc3NfcGFnZV9tb2RlX21vZGVybjwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL3Jzc19wYWdlX21vZGVfbGVnYWN5PC9pdGVtPgoJPC9zdHJpbmctYXJyYXk+CgoJPHN0cmluZy1hcnJheSBuYW1lPSJwYWdlX21vZGVfdmFsdWVzIj4KCQk8aXRlbT5tb2Rlcm48L2l0ZW0+CgkJPGl0ZW0+bGVnYWN5PC9pdGVtPgoJPC9zdHJpbmctYXJyYXk+CgoJPHN0cmluZy1hcnJheSBuYW1lPSJib3R0b21fYmFyX2VmZmVjdF9tb2RlX2VudHJpZXMiPgoJCTxpdGVtPuW4uOinhDwvaXRlbT4KCQk8aXRlbT7njrvnkoM8L2l0ZW0+CgkJPGl0ZW0+56Oo56CC546755KDPC9pdGVtPgoJPC9zdHJpbmctYXJyYXk+CgoJPHN0cmluZy1hcnJheSBuYW1lPSJ0aXBfY29sb3IiPgoJCTxpdGVtPlNhbWUgY29sb3IgYXMgY29udGVudDwvaXRlbT4KCQk8aXRlbT5DdXN0b21pemU8L2l0ZW0+Cgk8L3N0cmluZy1hcnJheT4KCgk8c3RyaW5nLWFycmF5IG5hbWU9InRpcF9kaXZpZGVyX2NvbG9yIj4KCQk8aXRlbT5EZWZhdWx0PC9pdGVtPgoJCTxpdGVtPlNhbWUgY29sb3IgYXMgY29udGVudDwvaXRlbT4KCQk8aXRlbT5DdXN0b21pemU8L2l0ZW0+Cgk8L3N0cmluZy1hcnJheT4KCgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJjb3Zlcl9jb2xsZWN0aW9uX21vZGVfZW50cmllcyI+CgkJPGl0ZW0+QHN0cmluZy9jb3Zlcl9jb2xsZWN0aW9uX21vZGVfcmFuZG9tPC9pdGVtPgoJCTxpdGVtPkBzdHJpbmcvY292ZXJfY29sbGVjdGlvbl9tb2RlX3NlcXVlbmNlPC9pdGVtPgoJCTxpdGVtPkBzdHJpbmcvY292ZXJfY29sbGVjdGlvbl9tb2RlX21peGVkPC9pdGVtPgoJPC9zdHJpbmctYXJyYXk+CiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImNvdmVyX2NvbGxlY3Rpb25fbW9kZV92YWx1ZXMiPgoJCTxpdGVtPnJhbmRvbTwvaXRlbT4KCQk8aXRlbT5zZXF1ZW5jZTwvaXRlbT4KCQk8aXRlbT5taXhlZDwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iY2xvdWRfc3RvcmFnZV90eXBlcyI+CiAgICAgICAgPGl0ZW0+V2ViREFWPC9pdGVtPgogICAgICAgIDxpdGVtPlMzPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJjbG91ZF9zdG9yYWdlX3R5cGVfdmFsdWVzIj4KICAgICAgICA8aXRlbT5XRUJEQVY8L2l0ZW0+CiAgICAgICAgPGl0ZW0+UzM8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImVwdWJfcmVhZF9lbmdpbmVfZW50cmllcyI+CiAgICAgICAgPGl0ZW0+QHN0cmluZy9lcHViX3JlYWRfZW5naW5lX3RleHQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0+QHN0cmluZy9lcHViX3JlYWRfZW5naW5lX2NvcmU8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImVwdWJfcmVhZF9lbmdpbmVfdmFsdWVzIj4KICAgICAgICA8aXRlbT50ZXh0PC9pdGVtPgogICAgICAgIDxpdGVtPmNvcmU8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+	<string-array name="server_type">
+		<item>WEBDAV</item>
+	</string-array>
+
+    <string-array name="ai_read_aloud_role_mode_title">
+        <item>全文批处理</item>
+        <item>并发查找模式</item>
+    </string-array>
+
+    <string-array name="ai_read_aloud_role_mode_value">
+        <item>full_tool</item>
+        <item>chunk_context</item>
+    </string-array>
+
+	<string-array name="book_type">
+		<item>Text</item>
+		<item>Audio</item>
+		<item>Image</item>
+		<item>File</item>
+		<item>Video</item>
+	</string-array>
+
+	<string-array name="layout_type">
+		<item>列表</item>
+		<item>单列</item>
+		<item>双列</item>
+		<item>瀑布</item>
+        <item>三列</item>
+	</string-array>
+
+	<string-array name="rss_type">
+		<item>网页</item>
+		<item>图片</item>
+		<item>视频</item>
+	</string-array>
+
+	<string-array name="group_style">
+		<item>Tab</item>
+		<item>Folder</item>
+	</string-array>
+
+	<string-array name="book_sort">
+		<item>@string/text_default</item>
+		<item>@string/bookshelf_px_0</item>
+		<item>@string/bookshelf_px_1</item>
+		<item>@string/bookshelf_px_2</item>
+		<item>@string/bookshelf_px_3</item>
+		<item>@string/bookshelf_px_4</item>
+		<item>@string/bookshelf_px_5</item>
+	</string-array>
+
+	<string-array name="indent">
+		<item>@string/indent_0</item>
+		<item>@string/indent_1</item>
+		<item>@string/indent_2</item>
+		<item>@string/indent_3</item>
+		<item>@string/indent_4</item>
+	</string-array>
+
+	<string-array name="text_suffix">
+		<item>.txt</item>
+		<item>.json</item>
+		<item>.xml</item>
+	</string-array>
+
+	<string-array name="convert_s">
+		<item>@string/jf_convert_o</item>
+		<item>@string/jf_convert_j</item>
+		<item>@string/jf_convert_f</item>
+	</string-array>
+
+	<string-array name="theme_mode">
+		<item>Follow system</item>
+		<item>Bright mode</item>
+		<item>Dark mode</item>
+		<item>E-Ink mode</item>
+	</string-array>
+
+	<string-array name="NavBarColors">
+		<item>Auto</item>
+		<item>Black</item>
+		<item>White</item>
+		<item>Following</item>
+	</string-array>
+
+	<string-array name="screen_time_out">
+		<item>Default</item>
+		<item>1 min</item>
+		<item>5 min</item>
+		<item>10 min</item>
+		<item>Always</item>
+	</string-array>
+
+	<string-array name="screen_direction_title">
+		<item>@string/screen_unspecified</item>
+		<item>@string/screen_portrait</item>
+		<item>@string/screen_landscape</item>
+		<item>@string/screen_sensor</item>
+		<item>@string/screen_portrait_reversed</item>
+        <item>@string/screen_landscape_reversed</item>
+	</string-array>
+
+    <string-array name="click_image_way_title">
+        <item>默认行为</item>
+        <item>预览图片</item>
+        <item>兼容旧版</item>
+        <item>关闭点击</item>
+        <item>双击生效</item>
+    </string-array>
+
+	<string-array name="double_page_title">
+		<item>Single page</item>
+		<item>Double page</item>
+		<item>Double page in landscape</item>
+		<item>Double page on tablet or landscape</item>
+	</string-array>
+
+	<string-array name="progress_bar_behavior_title">
+		<item>@string/adjust_chapter_page</item>
+		<item>@string/adjust_chapter_index</item>
+	</string-array>
+
+	<string-array name="icon_names" tools:ignore="Typos">
+		<item>iconMain</item>
+		<item>icon1</item>
+		<item>icon2</item>
+		<item>icon3</item>
+		<item>icon4</item>
+		<item>icon5</item>
+		<item>icon6</item>
+        <item>icon7</item>
+	</string-array>
+
+	<string-array name="chinese_mode">
+		<item>Off</item>
+		<item>Simplified</item>
+		<item>Traditional</item>
+	</string-array>
+
+	<string-array name="system_typefaces">
+		<item>Default font</item>
+		<item>Serif font</item>
+		<item>Monospaced font</item>
+	</string-array>
+
+	<string-array name="read_tip">
+		<item>Blank</item>
+		<item>Book name</item>
+		<item>Title</item>
+		<item>Time</item>
+		<item>Battery</item>
+		<item>Battery%</item>
+		<item>Pages</item>
+		<item>Progress(%)</item>
+		<item>Progress(xx/yyy)</item>
+		<item>Pages and progress</item>
+		<item>Time and Battery</item>
+		<item>Time and Battery%</item>
+	</string-array>
+
+	<string-array name="text_font_weight">
+		<item>Normal</item>
+		<item>Bold</item>
+		<item>Light</item>
+	</string-array>
+
+	<string-array name="language">
+		<item>Auto</item>
+		<item>Simplified_Chinese</item>
+		<item>Traditional_Chinese</item>
+		<item>English</item>
+	</string-array>
+
+	<string-array name="rule_type">
+		<item>BookSource</item>
+		<item>RssSource</item>
+		<item>ReplaceRule</item>
+	</string-array>
+
+	<string-array name="default_home_page">
+		<item>@string/bookshelf</item>
+		<item>@string/discovery</item>
+		<item>@string/rss</item>
+		<item>@string/my</item>
+	</string-array>
+
+
+	<string-array name="default_app_variant">
+		<item>@string/default_version</item>
+		<item>@string/beta_release_version</item>
+		<item>@string/beta_releaseS_version</item>
+	</string-array>
+
+	<string-array name="default_home_page_value">
+		<item>bookshelf</item>
+		<item>explore</item>
+		<item>rss</item>
+		<item>my</item>
+	</string-array>
+
+	<string-array name="default_app_variant_value">
+		<item>default_version</item>
+		<item>beta_release_version</item>
+		<item>beta_releaseS_version</item>
+	</string-array>
+
+    <string-array name="fast_scroller_touch_target_entries">
+        <item>@string/fast_scroller_touch_target_compact</item>
+        <item>@string/fast_scroller_touch_target_original</item>
+        <item>@string/fast_scroller_touch_target_standard</item>
+        <item>@string/fast_scroller_touch_target_large</item>
+        <item>@string/fast_scroller_touch_target_extra_large</item>
+    </string-array>
+
+    <string-array name="fast_scroller_touch_target_values">
+        <item>32</item>
+        <item>36</item>
+        <item>44</item>
+        <item>52</item>
+        <item>60</item>
+    </string-array>
+
+	<string-array name="discovery_page_mode_entries">
+		<item>@string/discovery_page_mode_modern</item>
+		<item>@string/discovery_page_mode_legacy</item>
+		<item>@string/discovery_page_mode_suite</item>
+	</string-array>
+
+	<string-array name="discovery_page_mode_values">
+		<item>modern</item>
+		<item>legacy</item>
+		<item>suite</item>
+	</string-array>
+
+	<string-array name="rss_page_mode_entries">
+		<item>@string/rss_page_mode_modern</item>
+		<item>@string/rss_page_mode_legacy</item>
+	</string-array>
+
+	<string-array name="page_mode_values">
+		<item>modern</item>
+		<item>legacy</item>
+	</string-array>
+
+	<string-array name="bottom_bar_effect_mode_entries">
+		<item>常规</item>
+		<item>玻璃</item>
+		<item>磨砂玻璃</item>
+	</string-array>
+
+	<string-array name="tip_color">
+		<item>Same color as content</item>
+		<item>Customize</item>
+	</string-array>
+
+	<string-array name="tip_divider_color">
+		<item>Default</item>
+		<item>Same color as content</item>
+		<item>Customize</item>
+	</string-array>
+
+
+    <string-array name="cover_collection_mode_entries">
+		<item>@string/cover_collection_mode_random</item>
+		<item>@string/cover_collection_mode_sequence</item>
+		<item>@string/cover_collection_mode_mixed</item>
+	</string-array>
+    <string-array name="cover_collection_mode_values">
+		<item>random</item>
+		<item>sequence</item>
+		<item>mixed</item>
+	</string-array>
+
+    <string-array name="cloud_storage_types">
+        <item>WebDAV</item>
+        <item>S3</item>
+    </string-array>
+
+    <string-array name="cloud_storage_type_values">
+        <item>WEBDAV</item>
+        <item>S3</item>
+    </string-array>
+
+    <string-array name="epub_read_engine_entries">
+        <item>@string/epub_read_engine_text</item>
+        <item>@string/epub_read_engine_core</item>
+    </string-array>
+
+    <string-array name="epub_read_engine_values">
+        <item>text</item>
+        <item>core</item>
+    </string-array>
+
+</resources>

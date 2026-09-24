@@ -1,1 +1,84 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwCgppbXBvcnQgY24uaHV0b29sLmNvcmUubGFuZy5KYXJDbGFzc0xvYWRlcgppbXBvcnQgY29tLnNjcmlwdC5TY3JpcHRCaW5kaW5ncwppbXBvcnQgY29tLnNjcmlwdC5yaGluby5SaGlub1NjcmlwdEVuZ2luZQppbXBvcnQgZGFsdmlrLnN5c3RlbS5EZXhDbGFzc0xvYWRlcgppbXBvcnQgb3JnLmludGVsbGlqLmxhbmcuYW5ub3RhdGlvbnMuTGFuZ3VhZ2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0LkRlZmluaW5nQ2xhc3NMb2FkZXIKaW1wb3J0IGphdmEubmV0LlVSTENsYXNzTG9hZGVyCgpjbGFzcyBBbmRyb2lkSnNUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIHRlc3RQYWNrYWdlcygpIHsKICAgICAgICBATGFuZ3VhZ2UoImpzIikKICAgICAgICB2YWwganMgPSAiIiIKICAgICAgICAgICAgdmFyIGFjY2Vzc0tleUlkID0gJzExMTEnOwogICAgICAgICAgICB2YXIgYWNjZXNzS2V5U2VjcmV0ID0gJzIyMjInOwogICAgICAgICAgICB2YXIgdGltZXN0YW1wID0gJzMzMzMnOwogICAgICAgICAgICB2YXIgYWx5ID0gbmV3IEphdmFJbXBvcnRlcihQYWNrYWdlcy5qYXZheC5jcnlwdG8uTWFjLCBQYWNrYWdlcy5qYXZheC5jcnlwdG8uc3BlYy5TZWNyZXRLZXlTcGVjLCBQYWNrYWdlcy5qYXZheC54bWwuYmluZC5EYXRhdHlwZUNvbnZlcnRlciwgUGFja2FnZXMuamF2YS5uZXQuVVJMRW5jb2RlciwgUGFja2FnZXMuamF2YS5sYW5nLlN0cmluZywgUGFja2FnZXMuYW5kcm9pZC51dGlsLkJhc2U2NCk7CiAgICAgICAgICAgIHdpdGggKGFseSkgewogICAgICAgICAgICAgICAgZnVuY3Rpb24gcGVyY2VudEVuY29kZSh2YWx1ZSkgewogICAgICAgICAgICAgICAgICAgIHJldHVybiBVUkxFbmNvZGVyLmVuY29kZSh2YWx1ZSwgIlVURi04IikucmVwbGFjZSgiKyIsICIlMjAiKQogICAgICAgICAgICAgICAgICAgICAgICAucmVwbGFjZSgiKiIsICIlMkEiKS5yZXBsYWNlKCIlN0UiLCAifiIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIAogICAgICAgICAgICAgICAgZnVuY3Rpb24gc2lnbihzdHJpbmdUb1NpZ24sIGFjY2Vzc0tleVNlY3JldCkgewogICAgICAgICAgICAgICAgICAgIHZhciBtYWMgPSBNYWMuZ2V0SW5zdGFuY2UoJ0htYWNTSEExJyk7CiAgICAgICAgICAgICAgICAgICAgbWFjLmluaXQobmV3IFNlY3JldEtleVNwZWMoU3RyaW5nKGFjY2Vzc0tleVNlY3JldCArICcmJykuZ2V0Qnl0ZXMoIlVURi04IiksICJIbWFjU0hBMSIpKTsKICAgICAgICAgICAgICAgICAgICB2YXIgc2lnbkRhdGEgPSBtYWMuZG9GaW5hbChTdHJpbmcoc3RyaW5nVG9TaWduKS5nZXRCeXRlcygiVVRGLTgiKSk7CiAgICAgICAgICAgICAgICAgICAgdmFyIHNpZ25CYXNlNjQgPSBCYXNlNjQuZW5jb2RlVG9TdHJpbmcoc2lnbkRhdGEsIEJhc2U2NC5OT19XUkFQKTsKICAgICAgICAgICAgICAgICAgICB2YXIgc2lnblVybEVuY29kZSA9IHBlcmNlbnRFbmNvZGUoc2lnbkJhc2U2NCk7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHNpZ25VcmxFbmNvZGU7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFyIHF1ZXJ5ID0gJ0FjY2Vzc0tleUlkPScgKyBhY2Nlc3NLZXlJZCArICcmQWN0aW9uPUNyZWF0ZVRva2VuJkZvcm1hdD1KU09OJlJlZ2lvbklkPWNuLXNoYW5naGFpJlNpZ25hdHVyZU1ldGhvZD1ITUFDLVNIQTEmU2lnbmF0dXJlTm9uY2U9JyArICJ4eGNjcnIiICsgJyZTaWduYXR1cmVWZXJzaW9uPTEuMCZUaW1lc3RhbXA9JyArIHBlcmNlbnRFbmNvZGUodGltZXN0YW1wKSArICcmVmVyc2lvbj0yMDE5LTAyLTI4JzsKICAgICAgICAgICAgdmFyIHNpZ25TdHIgPSBzaWduKCdHRVQmJyArIHBlcmNlbnRFbmNvZGUoJy8nKSArICcmJyArIHBlcmNlbnRFbmNvZGUocXVlcnkpLCBhY2Nlc3NLZXlTZWNyZXQpOwogICAgICAgICAgICB2YXIgcXVlcnlTdHJpbmdXaXRoU2lnbiA9ICJTaWduYXR1cmU9IiArIHNpZ25TdHIgKyAiJiIgKyBxdWVyeTsKICAgICAgICAgICAgcXVlcnlTdHJpbmdXaXRoU2lnbgogICAgICAgICIiIi50cmltSW5kZW50KCkKICAgICAgICBSaGlub1NjcmlwdEVuZ2luZS5ldmFsKGpzKQogICAgICAgIEBMYW5ndWFnZSgianMiKQogICAgICAgIHZhbCBqczEgPSAiIiIKICAgICAgICAgICAgdmFyIHJldHVybkRhdGEgPSBuZXcgUGFja2FnZXMuaW8ubGVnYWRvLmFwcC5hcGkuUmV0dXJuRGF0YSgpCiAgICAgICAgICAgIHJldHVybkRhdGEuZ2V0RXJyb3JNc2coKQogICAgICAgICIiIi50cmltSW5kZW50KCkKICAgICAgICB2YWwgcmVzdWx0MSA9IFJoaW5vU2NyaXB0RW5naW5lLmV2YWwoanMxKQogICAgICAgIEFzc2VydC5hc3NlcnRFcXVhbHMocmVzdWx0MSwgIuacquefpemUmeivryzor7fogZTns7vlvIDlj5HogIUhIikKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHRlc3RQYWNrYWdlczEoKSB7CiAgICAgICAgVVJMQ2xhc3NMb2FkZXIuZ2V0U3lzdGVtQ2xhc3NMb2FkZXIoKQogICAgICAgIERlZmluaW5nQ2xhc3NMb2FkZXIuZ2V0U3lzdGVtQ2xhc3NMb2FkZXIoKQogICAgICAgIEphckNsYXNzTG9hZGVyLmdldFN5c3RlbUNsYXNzTG9hZGVyKCkKICAgICAgICBEZXhDbGFzc0xvYWRlci5nZXRTeXN0ZW1DbGFzc0xvYWRlcigpCiAgICAgICAgQExhbmd1YWdlKCJqcyIpCiAgICAgICAgdmFsIGpzID0gIiIiCiAgICAgICAgICAgIHZhciBqaSA9IG5ldyBKYXZhSW1wb3J0ZXIoUGFja2FnZXMub3JnLm1vemlsbGEuamF2YXNjcmlwdC5EZWZpbmluZ0NsYXNzTG9hZGVyKQogICAgICAgICAgICB3aXRoKGppKSB7CiAgICAgICAgICAgICAgbGV0IHggPSBEZWZpbmluZ0NsYXNzTG9hZGVyLmdldFN5c3RlbUNsYXNzTG9hZGVyKCkKICAgICAgICAgICAgfQogICAgICAgICIiIi50cmltSW5kZW50KCkKICAgICAgICBSaGlub1NjcmlwdEVuZ2luZS5ldmFsKGpzKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gdGVzdE1hcCgpIHsKICAgICAgICB2YWwgbWFwID0gaGFzaE1hcE9mKCJpZCIgdG8gIjMyNDI1MzIzMjEiKQogICAgICAgIHZhbCBiaW5kaW5ncyA9IFNjcmlwdEJpbmRpbmdzKCkKICAgICAgICBiaW5kaW5nc1sicmVzdWx0Il0gPSBtYXAKICAgICAgICBATGFuZ3VhZ2UoImpzIikKICAgICAgICB2YWwganNNYXAgPSAiJD1yZXN1bHQ7aWQ9JC5pZDtpZCIKICAgICAgICB2YWwgcmVzdWx0ID0gUmhpbm9TY3JpcHRFbmdpbmUuZXZhbChqc01hcCwgYmluZGluZ3MpCiAgICAgICAgQXNzZXJ0LmFzc2VydEVxdWFscygiMzI0MjUzMjMyMSIsIHJlc3VsdCkKICAgICAgICBATGFuZ3VhZ2UoImpzIikKICAgICAgICB2YWwganNNYXAxID0gIiIicmVzdWx0LmdldCgiaWQiKSIiIgogICAgICAgIHZhbCByZXN1bHQxID0gUmhpbm9TY3JpcHRFbmdpbmUuZXZhbChqc01hcDEsIGJpbmRpbmdzKQogICAgICAgIEFzc2VydC5hc3NlcnRFcXVhbHMoIjMyNDI1MzIzMjEiLCByZXN1bHQxKQogICAgfQoKfQ==
+package io.legado.app
+
+import cn.hutool.core.lang.JarClassLoader
+import com.script.ScriptBindings
+import com.script.rhino.RhinoScriptEngine
+import dalvik.system.DexClassLoader
+import org.intellij.lang.annotations.Language
+import org.junit.Assert
+import org.junit.Test
+import org.mozilla.javascript.DefiningClassLoader
+import java.net.URLClassLoader
+
+class AndroidJsTest {
+
+    @Test
+    fun testPackages() {
+        @Language("js")
+        val js = """
+            var accessKeyId = '1111';
+            var accessKeySecret = '2222';
+            var timestamp = '3333';
+            var aly = new JavaImporter(Packages.javax.crypto.Mac, Packages.javax.crypto.spec.SecretKeySpec, Packages.javax.xml.bind.DatatypeConverter, Packages.java.net.URLEncoder, Packages.java.lang.String, Packages.android.util.Base64);
+            with (aly) {
+                function percentEncode(value) {
+                    return URLEncoder.encode(value, "UTF-8").replace("+", "%20")
+                        .replace("*", "%2A").replace("%7E", "~")
+                }
+            
+                function sign(stringToSign, accessKeySecret) {
+                    var mac = Mac.getInstance('HmacSHA1');
+                    mac.init(new SecretKeySpec(String(accessKeySecret + '&').getBytes("UTF-8"), "HmacSHA1"));
+                    var signData = mac.doFinal(String(stringToSign).getBytes("UTF-8"));
+                    var signBase64 = Base64.encodeToString(signData, Base64.NO_WRAP);
+                    var signUrlEncode = percentEncode(signBase64);
+                    return signUrlEncode;
+                }
+            }
+            var query = 'AccessKeyId=' + accessKeyId + '&Action=CreateToken&Format=JSON&RegionId=cn-shanghai&SignatureMethod=HMAC-SHA1&SignatureNonce=' + "xxccrr" + '&SignatureVersion=1.0&Timestamp=' + percentEncode(timestamp) + '&Version=2019-02-28';
+            var signStr = sign('GET&' + percentEncode('/') + '&' + percentEncode(query), accessKeySecret);
+            var queryStringWithSign = "Signature=" + signStr + "&" + query;
+            queryStringWithSign
+        """.trimIndent()
+        RhinoScriptEngine.eval(js)
+        @Language("js")
+        val js1 = """
+            var returnData = new Packages.io.legado.app.api.ReturnData()
+            returnData.getErrorMsg()
+        """.trimIndent()
+        val result1 = RhinoScriptEngine.eval(js1)
+        Assert.assertEquals(result1, "未知错误,请联系开发者!")
+    }
+
+    @Test
+    fun testPackages1() {
+        URLClassLoader.getSystemClassLoader()
+        DefiningClassLoader.getSystemClassLoader()
+        JarClassLoader.getSystemClassLoader()
+        DexClassLoader.getSystemClassLoader()
+        @Language("js")
+        val js = """
+            var ji = new JavaImporter(Packages.org.mozilla.javascript.DefiningClassLoader)
+            with(ji) {
+              let x = DefiningClassLoader.getSystemClassLoader()
+            }
+        """.trimIndent()
+        RhinoScriptEngine.eval(js)
+    }
+
+    @Test
+    fun testMap() {
+        val map = hashMapOf("id" to "3242532321")
+        val bindings = ScriptBindings()
+        bindings["result"] = map
+        @Language("js")
+        val jsMap = "$=result;id=$.id;id"
+        val result = RhinoScriptEngine.eval(jsMap, bindings)
+        Assert.assertEquals("3242532321", result)
+        @Language("js")
+        val jsMap1 = """result.get("id")"""
+        val result1 = RhinoScriptEngine.eval(jsMap1, bindings)
+        Assert.assertEquals("3242532321", result1)
+    }
+
+}

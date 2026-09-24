@@ -1,1 +1,13 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgpmdW4gPFQ+IEFycmF5TGlzdDxUPi5pbmRleE9mKG86IFQsIHN0YXJ0SW5kZXg6IEludCk6IEludCB7CiAgICBpZiAoc3RhcnRJbmRleCA+PSB0aGlzLnNpemUpIHsKICAgICAgICByZXR1cm4gLTIKICAgIH0KICAgIGZvciAoaSBpbiBzdGFydEluZGV4Li48dGhpcy5zaXplKSB7CiAgICAgICAgaWYgKG8gPT0gdGhpc1tpXSkgewogICAgICAgICAgICByZXR1cm4gaQogICAgICAgIH0KICAgIH0KICAgIHJldHVybiAtMQp9
+package io.legado.app.utils
+
+fun <T> ArrayList<T>.indexOf(o: T, startIndex: Int): Int {
+    if (startIndex >= this.size) {
+        return -2
+    }
+    for (i in startIndex..<this.size) {
+        if (o == this[i]) {
+            return i
+        }
+    }
+    return -1
+}

@@ -1,1 +1,8 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPG1lbnUgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIj4KCiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9jaGFuZ2Vfc291cmNlX2RlbGF5IgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvY2hhbmdlX3NvdXJjZV9kZWxheSIgLz4KCjwvbWVudT4K
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_change_source_delay"
+        android:title="@string/change_source_delay" />
+
+</menu>

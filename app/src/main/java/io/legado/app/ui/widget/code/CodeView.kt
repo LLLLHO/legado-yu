@@ -1,1 +1,412 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb2RlCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50LkZvbnRNZXRyaWNzSW50CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3QKaW1wb3J0IGFuZHJvaWQub3MuSGFuZGxlcgppbXBvcnQgYW5kcm9pZC5vcy5Mb29wZXIKaW1wb3J0IGFuZHJvaWQudGV4dC4qCmltcG9ydCBhbmRyb2lkLnRleHQuc3R5bGUuQmFja2dyb3VuZENvbG9yU3BhbgppbXBvcnQgYW5kcm9pZC50ZXh0LnN0eWxlLkZvcmVncm91bmRDb2xvclNwYW4KaW1wb3J0IGFuZHJvaWQudGV4dC5zdHlsZS5SZXBsYWNlbWVudFNwYW4KaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uQ29sb3JJbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuU2Nyb2xsTXVsdGlBdXRvQ29tcGxldGVUZXh0VmlldwppbXBvcnQgamF2YS51dGlsLioKaW1wb3J0IGphdmEudXRpbC5yZWdleC5NYXRjaGVyCmltcG9ydCBqYXZhLnV0aWwucmVnZXguUGF0dGVybgppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAoKQFN1cHByZXNzKCJ1bnVzZWQiKQpjbGFzcyBDb2RlVmlldyBASnZtT3ZlcmxvYWRzIGNvbnN0cnVjdG9yKGNvbnRleHQ6IENvbnRleHQsIGF0dHJzOiBBdHRyaWJ1dGVTZXQ/ID0gbnVsbCkgOgogICAgU2Nyb2xsTXVsdGlBdXRvQ29tcGxldGVUZXh0Vmlldyhjb250ZXh0LCBhdHRycykgewoKICAgIHByaXZhdGUgdmFyIHRhYldpZHRoID0gMAogICAgcHJpdmF0ZSB2YXIgdGFiV2lkdGhJbkNoYXJhY3RlcnMgPSAwCiAgICBwcml2YXRlIHZhciBtVXBkYXRlRGVsYXlUaW1lID0gNTAwCiAgICBwcml2YXRlIHZhciBtb2RpZmllZCA9IHRydWUKICAgIHByaXZhdGUgdmFyIGhpZ2hsaWdodFdoaWxlVGV4dENoYW5naW5nID0gdHJ1ZQogICAgcHJpdmF0ZSB2YXIgaGFzRXJyb3JzID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIG1SZW1vdmVFcnJvcnNXaGVuVGV4dENoYW5nZWQgPSB0cnVlCiAgICBwcml2YXRlIHZhbCBtVXBkYXRlSGFuZGxlciA9IEhhbmRsZXIoTG9vcGVyLmdldE1haW5Mb29wZXIoKSkKICAgIHByaXZhdGUgdmFyIG1BdXRvQ29tcGxldGVUb2tlbml6ZXI6IFRva2VuaXplcj8gPSBudWxsCiAgICBwcml2YXRlIHZhbCBkaXNwbGF5RGVuc2l0eSA9IHJlc291cmNlcy5kaXNwbGF5TWV0cmljcy5kZW5zaXR5CiAgICBwcml2YXRlIHZhbCBtRXJyb3JIYXNoU2V0OiBTb3J0ZWRNYXA8SW50LCBJbnQ+ID0gVHJlZU1hcCgpCiAgICBwcml2YXRlIHZhbCBtU3ludGF4UGF0dGVybk1hcDogTXV0YWJsZU1hcDxQYXR0ZXJuLCBJbnQ+ID0gSGFzaE1hcCgpCiAgICBwcml2YXRlIHZhciBtSW5kZW50Q2hhcmFjdGVyTGlzdCA9IG11dGFibGVMaXN0T2YoJ3snLCAnKycsICctJywgJyonLCAnLycsICc9JykKCiAgICBwcml2YXRlIHZhbCBtVXBkYXRlUnVubmFibGUgPSBSdW5uYWJsZSB7CiAgICAgICAgdmFsIHNvdXJjZSA9IHRleHQKICAgICAgICBoaWdobGlnaHRXaXRob3V0Q2hhbmdlKHNvdXJjZSkKICAgIH0KCiAgICBwcml2YXRlIHZhbCBtRWRpdG9yVGV4dFdhdGNoZXI6IFRleHRXYXRjaGVyID0gb2JqZWN0IDogVGV4dFdhdGNoZXIgewogICAgICAgIHByaXZhdGUgdmFyIHN0YXJ0ID0gMAogICAgICAgIHByaXZhdGUgdmFyIGNvdW50ID0gMAogICAgICAgIG92ZXJyaWRlIGZ1biBiZWZvcmVUZXh0Q2hhbmdlZCgKICAgICAgICAgICAgY2hhclNlcXVlbmNlOiBDaGFyU2VxdWVuY2UsCiAgICAgICAgICAgIHN0YXJ0OiBJbnQsCiAgICAgICAgICAgIGJlZm9yZTogSW50LAogICAgICAgICAgICBjb3VudDogSW50CiAgICAgICAgKSB7CiAgICAgICAgICAgIHRoaXMuc3RhcnQgPSBzdGFydAogICAgICAgICAgICB0aGlzLmNvdW50ID0gY291bnQKICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBvblRleHRDaGFuZ2VkKAogICAgICAgICAgICBjaGFyU2VxdWVuY2U6IENoYXJTZXF1ZW5jZSwKICAgICAgICAgICAgc3RhcnQ6IEludCwKICAgICAgICAgICAgYmVmb3JlOiBJbnQsCiAgICAgICAgICAgIGNvdW50OiBJbnQKICAgICAgICApIHsKICAgICAgICAgICAgaWYgKCFtb2RpZmllZCkgcmV0dXJuCiAgICAgICAgICAgIGlmIChoaWdobGlnaHRXaGlsZVRleHRDaGFuZ2luZykgewogICAgICAgICAgICAgICAgaWYgKG1TeW50YXhQYXR0ZXJuTWFwLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgIGNvbnZlcnRUYWJzKGVkaXRhYmxlVGV4dCwgc3RhcnQsIGNvdW50KQogICAgICAgICAgICAgICAgICAgIG1VcGRhdGVIYW5kbGVyLnBvc3REZWxheWVkKG1VcGRhdGVSdW5uYWJsZSwgbVVwZGF0ZURlbGF5VGltZS50b0xvbmcoKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAobVJlbW92ZUVycm9yc1doZW5UZXh0Q2hhbmdlZCkgcmVtb3ZlQWxsRXJyb3JMaW5lcygpCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gYWZ0ZXJUZXh0Q2hhbmdlZChlZGl0YWJsZTogRWRpdGFibGUpIHsKICAgICAgICAgICAgaWYgKCFoaWdobGlnaHRXaGlsZVRleHRDaGFuZ2luZykgewogICAgICAgICAgICAgICAgaWYgKCFtb2RpZmllZCkgcmV0dXJuCiAgICAgICAgICAgICAgICBjYW5jZWxIaWdobGlnaHRlclJlbmRlcigpCiAgICAgICAgICAgICAgICBpZiAobVN5bnRheFBhdHRlcm5NYXAuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgY29udmVydFRhYnMoZWRpdGFibGVUZXh0LCBzdGFydCwgY291bnQpCiAgICAgICAgICAgICAgICAgICAgbVVwZGF0ZUhhbmRsZXIucG9zdERlbGF5ZWQobVVwZGF0ZVJ1bm5hYmxlLCBtVXBkYXRlRGVsYXlUaW1lLnRvTG9uZygpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGluaXQgewogICAgICAgIGlmIChtQXV0b0NvbXBsZXRlVG9rZW5pemVyID09IG51bGwpIHsKICAgICAgICAgICAgbUF1dG9Db21wbGV0ZVRva2VuaXplciA9IEtleXdvcmRUb2tlbml6ZXIoKQogICAgICAgIH0KICAgICAgICBzZXRUb2tlbml6ZXIobUF1dG9Db21wbGV0ZVRva2VuaXplcikKICAgICAgICBmaWx0ZXJzID0gYXJyYXlPZigKICAgICAgICAgICAgSW5wdXRGaWx0ZXIgeyBzb3VyY2UsIHN0YXJ0LCBlbmQsIGRlc3QsIGRTdGFydCwgZEVuZCAtPgogICAgICAgICAgICAgICAgaWYgKG1vZGlmaWVkICYmIGVuZCAtIHN0YXJ0ID09IDEgJiYgc3RhcnQgPCBzb3VyY2UubGVuZ3RoICYmIGRTdGFydCA8IGRlc3QubGVuZ3RoKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGMgPSBzb3VyY2Vbc3RhcnRdCiAgICAgICAgICAgICAgICAgICAgaWYgKGMgPT0gJ1xuJykgewogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm5ASW5wdXRGaWx0ZXIgYXV0b0luZGVudChzb3VyY2UsIGRlc3QsIGRTdGFydCwgZEVuZCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBzb3VyY2UKICAgICAgICAgICAgfQogICAgICAgICkKICAgICAgICBhZGRUZXh0Q2hhbmdlZExpc3RlbmVyKG1FZGl0b3JUZXh0V2F0Y2hlcikKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2hvd0Ryb3BEb3duKCkgewogICAgICAgIHZhbCBzY3JlZW5Qb2ludCA9IEludEFycmF5KDIpCiAgICAgICAgZ2V0TG9jYXRpb25PblNjcmVlbihzY3JlZW5Qb2ludCkKICAgICAgICB2YWwgZGlzcGxheUZyYW1lID0gUmVjdCgpCiAgICAgICAgZ2V0V2luZG93VmlzaWJsZURpc3BsYXlGcmFtZShkaXNwbGF5RnJhbWUpCiAgICAgICAgdmFsIHBvc2l0aW9uID0gc2VsZWN0aW9uU3RhcnQKICAgICAgICB2YWwgbGF5b3V0ID0gbGF5b3V0CiAgICAgICAgdmFsIGxpbmUgPSBsYXlvdXQuZ2V0TGluZUZvck9mZnNldChwb3NpdGlvbikKICAgICAgICB2YWwgdmVydGljYWxEaXN0YW5jZUluRHAgPSAoNzUwICsgMTQwICogbGluZSkgLyBkaXNwbGF5RGVuc2l0eQogICAgICAgIGRyb3BEb3duVmVydGljYWxPZmZzZXQgPSB2ZXJ0aWNhbERpc3RhbmNlSW5EcC50b0ludCgpCiAgICAgICAgdmFsIGhvcml6b250YWxEaXN0YW5jZUluRHAgPSBsYXlvdXQuZ2V0UHJpbWFyeUhvcml6b250YWwocG9zaXRpb24pIC8gZGlzcGxheURlbnNpdHkKICAgICAgICBkcm9wRG93bkhvcml6b250YWxPZmZzZXQgPSBob3Jpem9udGFsRGlzdGFuY2VJbkRwLnRvSW50KCkKICAgICAgICBzdXBlci5zaG93RHJvcERvd24oKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGF1dG9JbmRlbnQoCiAgICAgICAgc291cmNlOiBDaGFyU2VxdWVuY2UsCiAgICAgICAgZGVzdDogU3Bhbm5lZCwKICAgICAgICBkU3RhcnQ6IEludCwKICAgICAgICBkRW5kOiBJbnQKICAgICk6IENoYXJTZXF1ZW5jZSB7CiAgICAgICAgdmFyIGluZGVudCA9ICIiCiAgICAgICAgdmFyIGlTdGFydCA9IGRTdGFydCAtIDEKICAgICAgICB2YXIgZGF0YUJlZm9yZSA9IGZhbHNlCiAgICAgICAgdmFyIHB0ID0gMAogICAgICAgIHdoaWxlIChpU3RhcnQgPiAtMSkgewogICAgICAgICAgICB2YWwgYyA9IGRlc3RbaVN0YXJ0XQogICAgICAgICAgICBpZiAoYyA9PSAnXG4nKSBicmVhawogICAgICAgICAgICBpZiAoYyAhPSAnICcgJiYgYyAhPSAnXHQnKSB7CiAgICAgICAgICAgICAgICBpZiAoIWRhdGFCZWZvcmUpIHsKICAgICAgICAgICAgICAgICAgICBpZiAobUluZGVudENoYXJhY3Rlckxpc3QuY29udGFpbnMoYykpIC0tcHQKICAgICAgICAgICAgICAgICAgICBkYXRhQmVmb3JlID0gdHJ1ZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGMgPT0gJygnKSB7CiAgICAgICAgICAgICAgICAgICAgLS1wdAogICAgICAgICAgICAgICAgfSBlbHNlIGlmIChjID09ICcpJykgewogICAgICAgICAgICAgICAgICAgICsrcHQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAtLWlTdGFydAogICAgICAgIH0KICAgICAgICBpZiAoaVN0YXJ0ID4gLTEpIHsKICAgICAgICAgICAgdmFsIGNoYXJBdEN1cnNvciA9IGRlc3RbZFN0YXJ0XQogICAgICAgICAgICB2YXIgaUVuZDogSW50ID0gKytpU3RhcnQKICAgICAgICAgICAgd2hpbGUgKGlFbmQgPCBkRW5kKSB7CiAgICAgICAgICAgICAgICB2YWwgYyA9IGRlc3RbaUVuZF0KICAgICAgICAgICAgICAgIGlmIChjaGFyQXRDdXJzb3IgIT0gJ1xuJyAmJiBjID09ICcvJyAmJiBpRW5kICsgMSA8IGRFbmQgJiYgZGVzdFtpRW5kXSA9PSBjKSB7CiAgICAgICAgICAgICAgICAgICAgaUVuZCArPSAyCiAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChjICE9ICcgJyAmJiBjICE9ICdcdCcpIHsKICAgICAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgKytpRW5kCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaW5kZW50ICs9IGRlc3Quc3ViU2VxdWVuY2UoaVN0YXJ0LCBpRW5kKQogICAgICAgIH0KICAgICAgICBpZiAocHQgPCAwKSB7CiAgICAgICAgICAgIGluZGVudCArPSAiXHQiCiAgICAgICAgfQogICAgICAgIHJldHVybiBzb3VyY2UudG9TdHJpbmcoKSArIGluZGVudAogICAgfQoKICAgIHByaXZhdGUgZnVuIGhpZ2hsaWdodFN5bnRheChlZGl0YWJsZTogRWRpdGFibGUpIHsKICAgICAgICBpZiAobVN5bnRheFBhdHRlcm5NYXAuaXNFbXB0eSgpKSByZXR1cm4KICAgICAgICBmb3IgKHBhdHRlcm4gaW4gbVN5bnRheFBhdHRlcm5NYXAua2V5cykgewogICAgICAgICAgICB2YWwgY29sb3IgPSBtU3ludGF4UGF0dGVybk1hcFtwYXR0ZXJuXSEhCiAgICAgICAgICAgIHZhbCBtID0gcGF0dGVybi5tYXRjaGVyKGVkaXRhYmxlKQogICAgICAgICAgICB3aGlsZSAobS5maW5kKCkpIHsKICAgICAgICAgICAgICAgIGNyZWF0ZUZvcmVncm91bmRDb2xvclNwYW4oZWRpdGFibGUsIG0sIGNvbG9yKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGhpZ2hsaWdodEVycm9yTGluZXMoZWRpdGFibGU6IEVkaXRhYmxlKSB7CiAgICAgICAgaWYgKG1FcnJvckhhc2hTZXQuaXNFbXB0eSgpKSByZXR1cm4KICAgICAgICB2YWwgbWF4RXJyb3JMaW5lVmFsdWUgPSBtRXJyb3JIYXNoU2V0Lmxhc3RLZXkoKQogICAgICAgIHZhciBsaW5lTnVtYmVyID0gMAogICAgICAgIHZhbCBtYXRjaGVyID0gUEFUVEVSTl9MSU5FLm1hdGNoZXIoZWRpdGFibGUpCiAgICAgICAgd2hpbGUgKG1hdGNoZXIuZmluZCgpKSB7CiAgICAgICAgICAgIGlmIChtRXJyb3JIYXNoU2V0LmNvbnRhaW5zS2V5KGxpbmVOdW1iZXIpKSB7CiAgICAgICAgICAgICAgICB2YWwgY29sb3IgPSBtRXJyb3JIYXNoU2V0W2xpbmVOdW1iZXJdISEKICAgICAgICAgICAgICAgIGNyZWF0ZUJhY2tncm91bmRDb2xvclNwYW4oZWRpdGFibGUsIG1hdGNoZXIsIGNvbG9yKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGxpbmVOdW1iZXIgKz0gMQogICAgICAgICAgICBpZiAobGluZU51bWJlciA+IG1heEVycm9yTGluZVZhbHVlKSBicmVhawogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjcmVhdGVGb3JlZ3JvdW5kQ29sb3JTcGFuKAogICAgICAgIGVkaXRhYmxlOiBFZGl0YWJsZSwKICAgICAgICBtYXRjaGVyOiBNYXRjaGVyLAogICAgICAgIEBDb2xvckludCBjb2xvcjogSW50CiAgICApIHsKICAgICAgICBlZGl0YWJsZS5zZXRTcGFuKAogICAgICAgICAgICBGb3JlZ3JvdW5kQ29sb3JTcGFuKGNvbG9yKSwKICAgICAgICAgICAgbWF0Y2hlci5zdGFydCgpLCBtYXRjaGVyLmVuZCgpLAogICAgICAgICAgICBTcGFubmFibGUuU1BBTl9FWENMVVNJVkVfRVhDTFVTSVZFCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNyZWF0ZUJhY2tncm91bmRDb2xvclNwYW4oCiAgICAgICAgZWRpdGFibGU6IEVkaXRhYmxlLAogICAgICAgIG1hdGNoZXI6IE1hdGNoZXIsCiAgICAgICAgQENvbG9ySW50IGNvbG9yOiBJbnQKICAgICkgewogICAgICAgIGVkaXRhYmxlLnNldFNwYW4oCiAgICAgICAgICAgIEJhY2tncm91bmRDb2xvclNwYW4oY29sb3IpLAogICAgICAgICAgICBtYXRjaGVyLnN0YXJ0KCksIG1hdGNoZXIuZW5kKCksCiAgICAgICAgICAgIFNwYW5uYWJsZS5TUEFOX0VYQ0xVU0lWRV9FWENMVVNJVkUKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaGlnaGxpZ2h0KGVkaXRhYmxlOiBFZGl0YWJsZSk6IEVkaXRhYmxlIHsKICAgICAgICAvLyBpZiAoZWRpdGFibGUuaXNFbXB0eSgpIHx8IGVkaXRhYmxlLmxlbmd0aCA+IDEwMjQpIHJldHVybiBlZGl0YWJsZQogICAgICAgIGlmIChlZGl0YWJsZS5sZW5ndGggIWluIDEuLjQwOTYpIHsKICAgICAgICAgICAgcmV0dXJuIGVkaXRhYmxlCiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGNsZWFyU3BhbnMoZWRpdGFibGUpCiAgICAgICAgICAgIGhpZ2hsaWdodEVycm9yTGluZXMoZWRpdGFibGUpCiAgICAgICAgICAgIGhpZ2hsaWdodFN5bnRheChlZGl0YWJsZSkKICAgICAgICB9IGNhdGNoIChlOiBJbGxlZ2FsU3RhdGVFeGNlcHRpb24pIHsKICAgICAgICAgICAgZS5wcmludFN0YWNrVHJhY2UoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gZWRpdGFibGUKICAgIH0KCiAgICBwcml2YXRlIGZ1biBoaWdobGlnaHRXaXRob3V0Q2hhbmdlKGVkaXRhYmxlOiBFZGl0YWJsZSkgewogICAgICAgIG1vZGlmaWVkID0gZmFsc2UKICAgICAgICBoaWdobGlnaHQoZWRpdGFibGUpCiAgICAgICAgbW9kaWZpZWQgPSB0cnVlCiAgICB9CgogICAgZnVuIHNldFRleHRIaWdobGlnaHRlZCh0ZXh0OiBDaGFyU2VxdWVuY2U/KSB7CiAgICAgICAgaWYgKHRleHQuaXNOdWxsT3JFbXB0eSgpKSByZXR1cm4KICAgICAgICBjYW5jZWxIaWdobGlnaHRlclJlbmRlcigpCiAgICAgICAgcmVtb3ZlQWxsRXJyb3JMaW5lcygpCiAgICAgICAgbW9kaWZpZWQgPSBmYWxzZQogICAgICAgIHNldFRleHQoaGlnaGxpZ2h0KFNwYW5uYWJsZVN0cmluZ0J1aWxkZXIodGV4dCkpKQogICAgICAgIG1vZGlmaWVkID0gdHJ1ZQogICAgfQoKICAgIGZ1biBzZXRUYWJXaWR0aChjaGFyYWN0ZXJzOiBJbnQpIHsKICAgICAgICBpZiAodGFiV2lkdGhJbkNoYXJhY3RlcnMgPT0gY2hhcmFjdGVycykgcmV0dXJuCiAgICAgICAgdGFiV2lkdGhJbkNoYXJhY3RlcnMgPSBjaGFyYWN0ZXJzCiAgICAgICAgdGFiV2lkdGggPSAocGFpbnQubWVhc3VyZVRleHQoIm0iKSAqIGNoYXJhY3RlcnMpLnJvdW5kVG9JbnQoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNsZWFyU3BhbnMoZWRpdGFibGU6IEVkaXRhYmxlKSB7CiAgICAgICAgdmFsIGxlbmd0aCA9IGVkaXRhYmxlLmxlbmd0aAogICAgICAgIHZhbCBmb3JlZ3JvdW5kU3BhbnMgPSBlZGl0YWJsZS5nZXRTcGFucygKICAgICAgICAgICAgMCwgbGVuZ3RoLCBGb3JlZ3JvdW5kQ29sb3JTcGFuOjpjbGFzcy5qYXZhCiAgICAgICAgKQogICAgICAgIHJ1biB7CiAgICAgICAgICAgIHZhciBpID0gZm9yZWdyb3VuZFNwYW5zLnNpemUKICAgICAgICAgICAgd2hpbGUgKGktLSA+IDApIHsKICAgICAgICAgICAgICAgIGVkaXRhYmxlLnJlbW92ZVNwYW4oZm9yZWdyb3VuZFNwYW5zW2ldKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHZhbCBiYWNrZ3JvdW5kU3BhbnMgPSBlZGl0YWJsZS5nZXRTcGFucygKICAgICAgICAgICAgMCwgbGVuZ3RoLCBCYWNrZ3JvdW5kQ29sb3JTcGFuOjpjbGFzcy5qYXZhCiAgICAgICAgKQogICAgICAgIHZhciBpID0gYmFja2dyb3VuZFNwYW5zLnNpemUKICAgICAgICB3aGlsZSAoaS0tID4gMCkgewogICAgICAgICAgICBlZGl0YWJsZS5yZW1vdmVTcGFuKGJhY2tncm91bmRTcGFuc1tpXSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGNhbmNlbEhpZ2hsaWdodGVyUmVuZGVyKCkgewogICAgICAgIG1VcGRhdGVIYW5kbGVyLnJlbW92ZUNhbGxiYWNrcyhtVXBkYXRlUnVubmFibGUpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29udmVydFRhYnMoZWRpdGFibGU6IEVkaXRhYmxlLCBzdGFydDogSW50LCBjb3VudDogSW50KSB7CiAgICAgICAgdmFyIHN0YXJ0SW5kZXggPSBzdGFydAogICAgICAgIGlmICh0YWJXaWR0aCA8IDEpIHJldHVybgogICAgICAgIHZhbCBzID0gZWRpdGFibGUudG9TdHJpbmcoKQogICAgICAgIHZhbCBzdG9wID0gc3RhcnRJbmRleCArIGNvdW50CiAgICAgICAgd2hpbGUgKHMuaW5kZXhPZigiXHQiLCBzdGFydEluZGV4KS5hbHNvIHsgc3RhcnRJbmRleCA9IGl0IH0gPiAtMSAmJiBzdGFydEluZGV4IDwgc3RvcCkgewogICAgICAgICAgICBlZGl0YWJsZS5zZXRTcGFuKAogICAgICAgICAgICAgICAgVGFiV2lkdGhTcGFuKCksCiAgICAgICAgICAgICAgICBzdGFydEluZGV4LAogICAgICAgICAgICAgICAgc3RhcnRJbmRleCArIDEsIFNwYW5uYWJsZS5TUEFOX0VYQ0xVU0lWRV9FWENMVVNJVkUKICAgICAgICAgICAgKQogICAgICAgICAgICArK3N0YXJ0SW5kZXgKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNldFN5bnRheFBhdHRlcm5zTWFwKHN5bnRheFBhdHRlcm5zOiBNYXA8UGF0dGVybiwgSW50Pj8pIHsKICAgICAgICBpZiAobVN5bnRheFBhdHRlcm5NYXAuaXNOb3RFbXB0eSgpKSBtU3ludGF4UGF0dGVybk1hcC5jbGVhcigpCiAgICAgICAgbVN5bnRheFBhdHRlcm5NYXAucHV0QWxsKHN5bnRheFBhdHRlcm5zISEpCiAgICB9CgogICAgZnVuIGFkZFN5bnRheFBhdHRlcm4ocGF0dGVybjogUGF0dGVybiwgQENvbG9ySW50IENvbG9yOiBJbnQpIHsKICAgICAgICBtU3ludGF4UGF0dGVybk1hcFtwYXR0ZXJuXSA9IENvbG9yCiAgICB9CgogICAgZnVuIHJlbW92ZVN5bnRheFBhdHRlcm4ocGF0dGVybjogUGF0dGVybikgewogICAgICAgIG1TeW50YXhQYXR0ZXJuTWFwLnJlbW92ZShwYXR0ZXJuKQogICAgfQoKICAgIGZ1biBnZXRTeW50YXhQYXR0ZXJuc1NpemUoKTogSW50IHsKICAgICAgICByZXR1cm4gbVN5bnRheFBhdHRlcm5NYXAuc2l6ZQogICAgfQoKICAgIGZ1biByZXNldFN5bnRheFBhdHRlcm5MaXN0KCkgewogICAgICAgIG1TeW50YXhQYXR0ZXJuTWFwLmNsZWFyKCkKICAgIH0KCiAgICBmdW4gc2V0QXV0b0luZGVudENoYXJhY3Rlckxpc3QoY2hhcmFjdGVyTGlzdDogTXV0YWJsZUxpc3Q8Q2hhcj4pIHsKICAgICAgICBtSW5kZW50Q2hhcmFjdGVyTGlzdCA9IGNoYXJhY3Rlckxpc3QKICAgIH0KCiAgICBmdW4gY2xlYXJBdXRvSW5kZW50Q2hhcmFjdGVyTGlzdCgpIHsKICAgICAgICBtSW5kZW50Q2hhcmFjdGVyTGlzdC5jbGVhcigpCiAgICB9CgogICAgZnVuIGdldEF1dG9JbmRlbnRDaGFyYWN0ZXJMaXN0KCk6IExpc3Q8Q2hhcj4gewogICAgICAgIHJldHVybiBtSW5kZW50Q2hhcmFjdGVyTGlzdAogICAgfQoKICAgIGZ1biBhZGRFcnJvckxpbmUobGluZU51bTogSW50LCBjb2xvcjogSW50KSB7CiAgICAgICAgbUVycm9ySGFzaFNldFtsaW5lTnVtXSA9IGNvbG9yCiAgICAgICAgaGFzRXJyb3JzID0gdHJ1ZQogICAgfQoKICAgIGZ1biByZW1vdmVFcnJvckxpbmUobGluZU51bTogSW50KSB7CiAgICAgICAgbUVycm9ySGFzaFNldC5yZW1vdmUobGluZU51bSkKICAgICAgICBoYXNFcnJvcnMgPSBtRXJyb3JIYXNoU2V0LnNpemUgPiAwCiAgICB9CgogICAgZnVuIHJlbW92ZUFsbEVycm9yTGluZXMoKSB7CiAgICAgICAgbUVycm9ySGFzaFNldC5jbGVhcigpCiAgICAgICAgaGFzRXJyb3JzID0gZmFsc2UKICAgIH0KCiAgICBmdW4gZ2V0RXJyb3JzU2l6ZSgpOiBJbnQgewogICAgICAgIHJldHVybiBtRXJyb3JIYXNoU2V0LnNpemUKICAgIH0KCiAgICBmdW4gZ2V0VGV4dFdpdGhvdXRUcmFpbGluZ1NwYWNlKCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIFBBVFRFUk5fVFJBSUxJTkdfV0hJVEVfU1BBQ0UKICAgICAgICAgICAgLm1hdGNoZXIodGV4dCkKICAgICAgICAgICAgLnJlcGxhY2VBbGwoIiIpCiAgICB9CgogICAgZnVuIHNldEF1dG9Db21wbGV0ZVRva2VuaXplcih0b2tlbml6ZXI6IFRva2VuaXplcj8pIHsKICAgICAgICBtQXV0b0NvbXBsZXRlVG9rZW5pemVyID0gdG9rZW5pemVyCiAgICB9CgogICAgZnVuIHNldFJlbW92ZUVycm9yc1doZW5UZXh0Q2hhbmdlZChyZW1vdmVFcnJvcnM6IEJvb2xlYW4pIHsKICAgICAgICBtUmVtb3ZlRXJyb3JzV2hlblRleHRDaGFuZ2VkID0gcmVtb3ZlRXJyb3JzCiAgICB9CgogICAgZnVuIHJlSGlnaGxpZ2h0U3ludGF4KCkgewogICAgICAgIGhpZ2hsaWdodFN5bnRheChlZGl0YWJsZVRleHQpCiAgICB9CgogICAgZnVuIHJlSGlnaGxpZ2h0RXJyb3JzKCkgewogICAgICAgIGhpZ2hsaWdodEVycm9yTGluZXMoZWRpdGFibGVUZXh0KQogICAgfQoKICAgIGZ1biBpc0hhc0Vycm9yKCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBoYXNFcnJvcnMKICAgIH0KCiAgICBmdW4gc2V0VXBkYXRlRGVsYXlUaW1lKHRpbWU6IEludCkgewogICAgICAgIG1VcGRhdGVEZWxheVRpbWUgPSB0aW1lCiAgICB9CgogICAgZnVuIGdldFVwZGF0ZURlbGF5VGltZSgpOiBJbnQgewogICAgICAgIHJldHVybiBtVXBkYXRlRGVsYXlUaW1lCiAgICB9CgogICAgZnVuIHNldEhpZ2hsaWdodFdoaWxlVGV4dENoYW5naW5nKHVwZGF0ZVdoaWxlVGV4dENoYW5naW5nOiBCb29sZWFuKSB7CiAgICAgICAgaGlnaGxpZ2h0V2hpbGVUZXh0Q2hhbmdpbmcgPSB1cGRhdGVXaGlsZVRleHRDaGFuZ2luZwogICAgfQoKICAgIHByaXZhdGUgaW5uZXIgY2xhc3MgVGFiV2lkdGhTcGFuIDogUmVwbGFjZW1lbnRTcGFuKCkgewogICAgICAgIG92ZXJyaWRlIGZ1biBnZXRTaXplKAogICAgICAgICAgICBwYWludDogUGFpbnQsCiAgICAgICAgICAgIHRleHQ6IENoYXJTZXF1ZW5jZSwKICAgICAgICAgICAgc3RhcnQ6IEludCwKICAgICAgICAgICAgZW5kOiBJbnQsCiAgICAgICAgICAgIGZtOiBGb250TWV0cmljc0ludD8KICAgICAgICApOiBJbnQgewogICAgICAgICAgICByZXR1cm4gdGFiV2lkdGgKICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBkcmF3KAogICAgICAgICAgICBjYW52YXM6IENhbnZhcywKICAgICAgICAgICAgdGV4dDogQ2hhclNlcXVlbmNlLAogICAgICAgICAgICBzdGFydDogSW50LAogICAgICAgICAgICBlbmQ6IEludCwKICAgICAgICAgICAgeDogRmxvYXQsCiAgICAgICAgICAgIHRvcDogSW50LAogICAgICAgICAgICB5OiBJbnQsCiAgICAgICAgICAgIGJvdHRvbTogSW50LAogICAgICAgICAgICBwYWludDogUGFpbnQKICAgICAgICApIHsKICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSB2YWwgUEFUVEVSTl9MSU5FID0gUGF0dGVybi5jb21waWxlKCIoXi4rJCkrIiwgUGF0dGVybi5NVUxUSUxJTkUpCiAgICAgICAgcHJpdmF0ZSB2YWwgUEFUVEVSTl9UUkFJTElOR19XSElURV9TUEFDRSA9IFBhdHRlcm4uY29tcGlsZSgiW1xcdCBdKyQiLCBQYXR0ZXJuLk1VTFRJTElORSkKICAgIH0KfQ==
+package io.legado.app.ui.widget.code
+
+import android.content.Context
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.graphics.Paint.FontMetricsInt
+import android.graphics.Rect
+import android.os.Handler
+import android.os.Looper
+import android.text.*
+import android.text.style.BackgroundColorSpan
+import android.text.style.ForegroundColorSpan
+import android.text.style.ReplacementSpan
+import android.util.AttributeSet
+import androidx.annotation.ColorInt
+import io.legado.app.ui.widget.text.ScrollMultiAutoCompleteTextView
+import java.util.*
+import java.util.regex.Matcher
+import java.util.regex.Pattern
+import kotlin.math.roundToInt
+
+@Suppress("unused")
+class CodeView @JvmOverloads constructor(context: Context, attrs: AttributeSet? = null) :
+    ScrollMultiAutoCompleteTextView(context, attrs) {
+
+    private var tabWidth = 0
+    private var tabWidthInCharacters = 0
+    private var mUpdateDelayTime = 500
+    private var modified = true
+    private var highlightWhileTextChanging = true
+    private var hasErrors = false
+    private var mRemoveErrorsWhenTextChanged = true
+    private val mUpdateHandler = Handler(Looper.getMainLooper())
+    private var mAutoCompleteTokenizer: Tokenizer? = null
+    private val displayDensity = resources.displayMetrics.density
+    private val mErrorHashSet: SortedMap<Int, Int> = TreeMap()
+    private val mSyntaxPatternMap: MutableMap<Pattern, Int> = HashMap()
+    private var mIndentCharacterList = mutableListOf('{', '+', '-', '*', '/', '=')
+
+    private val mUpdateRunnable = Runnable {
+        val source = text
+        highlightWithoutChange(source)
+    }
+
+    private val mEditorTextWatcher: TextWatcher = object : TextWatcher {
+        private var start = 0
+        private var count = 0
+        override fun beforeTextChanged(
+            charSequence: CharSequence,
+            start: Int,
+            before: Int,
+            count: Int
+        ) {
+            this.start = start
+            this.count = count
+        }
+
+        override fun onTextChanged(
+            charSequence: CharSequence,
+            start: Int,
+            before: Int,
+            count: Int
+        ) {
+            if (!modified) return
+            if (highlightWhileTextChanging) {
+                if (mSyntaxPatternMap.isNotEmpty()) {
+                    convertTabs(editableText, start, count)
+                    mUpdateHandler.postDelayed(mUpdateRunnable, mUpdateDelayTime.toLong())
+                }
+            }
+            if (mRemoveErrorsWhenTextChanged) removeAllErrorLines()
+        }
+
+        override fun afterTextChanged(editable: Editable) {
+            if (!highlightWhileTextChanging) {
+                if (!modified) return
+                cancelHighlighterRender()
+                if (mSyntaxPatternMap.isNotEmpty()) {
+                    convertTabs(editableText, start, count)
+                    mUpdateHandler.postDelayed(mUpdateRunnable, mUpdateDelayTime.toLong())
+                }
+            }
+        }
+    }
+
+    init {
+        if (mAutoCompleteTokenizer == null) {
+            mAutoCompleteTokenizer = KeywordTokenizer()
+        }
+        setTokenizer(mAutoCompleteTokenizer)
+        filters = arrayOf(
+            InputFilter { source, start, end, dest, dStart, dEnd ->
+                if (modified && end - start == 1 && start < source.length && dStart < dest.length) {
+                    val c = source[start]
+                    if (c == '\n') {
+                        return@InputFilter autoIndent(source, dest, dStart, dEnd)
+                    }
+                }
+                source
+            }
+        )
+        addTextChangedListener(mEditorTextWatcher)
+    }
+
+    override fun showDropDown() {
+        val screenPoint = IntArray(2)
+        getLocationOnScreen(screenPoint)
+        val displayFrame = Rect()
+        getWindowVisibleDisplayFrame(displayFrame)
+        val position = selectionStart
+        val layout = layout
+        val line = layout.getLineForOffset(position)
+        val verticalDistanceInDp = (750 + 140 * line) / displayDensity
+        dropDownVerticalOffset = verticalDistanceInDp.toInt()
+        val horizontalDistanceInDp = layout.getPrimaryHorizontal(position) / displayDensity
+        dropDownHorizontalOffset = horizontalDistanceInDp.toInt()
+        super.showDropDown()
+    }
+
+    private fun autoIndent(
+        source: CharSequence,
+        dest: Spanned,
+        dStart: Int,
+        dEnd: Int
+    ): CharSequence {
+        var indent = ""
+        var iStart = dStart - 1
+        var dataBefore = false
+        var pt = 0
+        while (iStart > -1) {
+            val c = dest[iStart]
+            if (c == '\n') break
+            if (c != ' ' && c != '\t') {
+                if (!dataBefore) {
+                    if (mIndentCharacterList.contains(c)) --pt
+                    dataBefore = true
+                }
+                if (c == '(') {
+                    --pt
+                } else if (c == ')') {
+                    ++pt
+                }
+            }
+            --iStart
+        }
+        if (iStart > -1) {
+            val charAtCursor = dest[dStart]
+            var iEnd: Int = ++iStart
+            while (iEnd < dEnd) {
+                val c = dest[iEnd]
+                if (charAtCursor != '\n' && c == '/' && iEnd + 1 < dEnd && dest[iEnd] == c) {
+                    iEnd += 2
+                    break
+                }
+                if (c != ' ' && c != '\t') {
+                    break
+                }
+                ++iEnd
+            }
+            indent += dest.subSequence(iStart, iEnd)
+        }
+        if (pt < 0) {
+            indent += "\t"
+        }
+        return source.toString() + indent
+    }
+
+    private fun highlightSyntax(editable: Editable) {
+        if (mSyntaxPatternMap.isEmpty()) return
+        for (pattern in mSyntaxPatternMap.keys) {
+            val color = mSyntaxPatternMap[pattern]!!
+            val m = pattern.matcher(editable)
+            while (m.find()) {
+                createForegroundColorSpan(editable, m, color)
+            }
+        }
+    }
+
+    private fun highlightErrorLines(editable: Editable) {
+        if (mErrorHashSet.isEmpty()) return
+        val maxErrorLineValue = mErrorHashSet.lastKey()
+        var lineNumber = 0
+        val matcher = PATTERN_LINE.matcher(editable)
+        while (matcher.find()) {
+            if (mErrorHashSet.containsKey(lineNumber)) {
+                val color = mErrorHashSet[lineNumber]!!
+                createBackgroundColorSpan(editable, matcher, color)
+            }
+            lineNumber += 1
+            if (lineNumber > maxErrorLineValue) break
+        }
+    }
+
+    private fun createForegroundColorSpan(
+        editable: Editable,
+        matcher: Matcher,
+        @ColorInt color: Int
+    ) {
+        editable.setSpan(
+            ForegroundColorSpan(color),
+            matcher.start(), matcher.end(),
+            Spannable.SPAN_EXCLUSIVE_EXCLUSIVE
+        )
+    }
+
+    private fun createBackgroundColorSpan(
+        editable: Editable,
+        matcher: Matcher,
+        @ColorInt color: Int
+    ) {
+        editable.setSpan(
+            BackgroundColorSpan(color),
+            matcher.start(), matcher.end(),
+            Spannable.SPAN_EXCLUSIVE_EXCLUSIVE
+        )
+    }
+
+    private fun highlight(editable: Editable): Editable {
+        // if (editable.isEmpty() || editable.length > 1024) return editable
+        if (editable.length !in 1..4096) {
+            return editable
+        }
+        try {
+            clearSpans(editable)
+            highlightErrorLines(editable)
+            highlightSyntax(editable)
+        } catch (e: IllegalStateException) {
+            e.printStackTrace()
+        }
+        return editable
+    }
+
+    private fun highlightWithoutChange(editable: Editable) {
+        modified = false
+        highlight(editable)
+        modified = true
+    }
+
+    fun setTextHighlighted(text: CharSequence?) {
+        if (text.isNullOrEmpty()) return
+        cancelHighlighterRender()
+        removeAllErrorLines()
+        modified = false
+        setText(highlight(SpannableStringBuilder(text)))
+        modified = true
+    }
+
+    fun setTabWidth(characters: Int) {
+        if (tabWidthInCharacters == characters) return
+        tabWidthInCharacters = characters
+        tabWidth = (paint.measureText("m") * characters).roundToInt()
+    }
+
+    private fun clearSpans(editable: Editable) {
+        val length = editable.length
+        val foregroundSpans = editable.getSpans(
+            0, length, ForegroundColorSpan::class.java
+        )
+        run {
+            var i = foregroundSpans.size
+            while (i-- > 0) {
+                editable.removeSpan(foregroundSpans[i])
+            }
+        }
+        val backgroundSpans = editable.getSpans(
+            0, length, BackgroundColorSpan::class.java
+        )
+        var i = backgroundSpans.size
+        while (i-- > 0) {
+            editable.removeSpan(backgroundSpans[i])
+        }
+    }
+
+    fun cancelHighlighterRender() {
+        mUpdateHandler.removeCallbacks(mUpdateRunnable)
+    }
+
+    private fun convertTabs(editable: Editable, start: Int, count: Int) {
+        var startIndex = start
+        if (tabWidth < 1) return
+        val s = editable.toString()
+        val stop = startIndex + count
+        while (s.indexOf("\t", startIndex).also { startIndex = it } > -1 && startIndex < stop) {
+            editable.setSpan(
+                TabWidthSpan(),
+                startIndex,
+                startIndex + 1, Spannable.SPAN_EXCLUSIVE_EXCLUSIVE
+            )
+            ++startIndex
+        }
+    }
+
+    fun setSyntaxPatternsMap(syntaxPatterns: Map<Pattern, Int>?) {
+        if (mSyntaxPatternMap.isNotEmpty()) mSyntaxPatternMap.clear()
+        mSyntaxPatternMap.putAll(syntaxPatterns!!)
+    }
+
+    fun addSyntaxPattern(pattern: Pattern, @ColorInt Color: Int) {
+        mSyntaxPatternMap[pattern] = Color
+    }
+
+    fun removeSyntaxPattern(pattern: Pattern) {
+        mSyntaxPatternMap.remove(pattern)
+    }
+
+    fun getSyntaxPatternsSize(): Int {
+        return mSyntaxPatternMap.size
+    }
+
+    fun resetSyntaxPatternList() {
+        mSyntaxPatternMap.clear()
+    }
+
+    fun setAutoIndentCharacterList(characterList: MutableList<Char>) {
+        mIndentCharacterList = characterList
+    }
+
+    fun clearAutoIndentCharacterList() {
+        mIndentCharacterList.clear()
+    }
+
+    fun getAutoIndentCharacterList(): List<Char> {
+        return mIndentCharacterList
+    }
+
+    fun addErrorLine(lineNum: Int, color: Int) {
+        mErrorHashSet[lineNum] = color
+        hasErrors = true
+    }
+
+    fun removeErrorLine(lineNum: Int) {
+        mErrorHashSet.remove(lineNum)
+        hasErrors = mErrorHashSet.size > 0
+    }
+
+    fun removeAllErrorLines() {
+        mErrorHashSet.clear()
+        hasErrors = false
+    }
+
+    fun getErrorsSize(): Int {
+        return mErrorHashSet.size
+    }
+
+    fun getTextWithoutTrailingSpace(): String {
+        return PATTERN_TRAILING_WHITE_SPACE
+            .matcher(text)
+            .replaceAll("")
+    }
+
+    fun setAutoCompleteTokenizer(tokenizer: Tokenizer?) {
+        mAutoCompleteTokenizer = tokenizer
+    }
+
+    fun setRemoveErrorsWhenTextChanged(removeErrors: Boolean) {
+        mRemoveErrorsWhenTextChanged = removeErrors
+    }
+
+    fun reHighlightSyntax() {
+        highlightSyntax(editableText)
+    }
+
+    fun reHighlightErrors() {
+        highlightErrorLines(editableText)
+    }
+
+    fun isHasError(): Boolean {
+        return hasErrors
+    }
+
+    fun setUpdateDelayTime(time: Int) {
+        mUpdateDelayTime = time
+    }
+
+    fun getUpdateDelayTime(): Int {
+        return mUpdateDelayTime
+    }
+
+    fun setHighlightWhileTextChanging(updateWhileTextChanging: Boolean) {
+        highlightWhileTextChanging = updateWhileTextChanging
+    }
+
+    private inner class TabWidthSpan : ReplacementSpan() {
+        override fun getSize(
+            paint: Paint,
+            text: CharSequence,
+            start: Int,
+            end: Int,
+            fm: FontMetricsInt?
+        ): Int {
+            return tabWidth
+        }
+
+        override fun draw(
+            canvas: Canvas,
+            text: CharSequence,
+            start: Int,
+            end: Int,
+            x: Float,
+            top: Int,
+            y: Int,
+            bottom: Int,
+            paint: Paint
+        ) {
+        }
+    }
+
+    companion object {
+        private val PATTERN_LINE = Pattern.compile("(^.+$)+", Pattern.MULTILINE)
+        private val PATTERN_TRAILING_WHITE_SPACE = Pattern.compile("[\\t ]+$", Pattern.MULTILINE)
+    }
+}

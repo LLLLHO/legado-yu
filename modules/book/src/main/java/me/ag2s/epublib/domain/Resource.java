@@ -1,1 +1,336 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5SW5wdXRTdHJlYW07CmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEuaW8uUmVhZGVyOwppbXBvcnQgamF2YS5pby5TZXJpYWxpemFibGU7CgppbXBvcnQgbWUuYWcycy5lcHVibGliLkNvbnN0YW50czsKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi51dGlsLklPVXRpbDsKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi51dGlsLlN0cmluZ1V0aWw7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC5jb21tb25zLmlvLlhtbFN0cmVhbVJlYWRlcjsKCi8qKgogKiBSZXByZXNlbnRzIGEgcmVzb3VyY2UgdGhhdCBpcyBwYXJ0IG9mIHRoZSBlcHViLgogKiBBIHJlc291cmNlIGNhbiBiZSBhIGh0bWwgZmlsZSwgaW1hZ2UsIHhtbCwgZXRjLgogKgogKiBAYXV0aG9yIHBhdWwKICovCnB1YmxpYyBjbGFzcyBSZXNvdXJjZSBpbXBsZW1lbnRzIFNlcmlhbGl6YWJsZSB7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBzZXJpYWxWZXJzaW9uVUlEID0gMTA0Mzk0NjcwNzgzNTAwNDAzN0w7CiAgICBwcml2YXRlIFN0cmluZyBpZDsKICAgIHByaXZhdGUgU3RyaW5nIHRpdGxlOwogICAgcHJpdmF0ZSBTdHJpbmcgaHJlZjsKCgogICAgcHJpdmF0ZSBTdHJpbmcgcHJvcGVydGllczsKICAgIHByb3RlY3RlZCBmaW5hbCBTdHJpbmcgb3JpZ2luYWxIcmVmOwogICAgcHJpdmF0ZSBNZWRpYVR5cGUgbWVkaWFUeXBlOwogICAgcHJpdmF0ZSBTdHJpbmcgaW5wdXRFbmNvZGluZzsKICAgIHByb3RlY3RlZCBieXRlW10gZGF0YTsKCiAgICAvKioKICAgICAqIENyZWF0ZXMgYW4gZW1wdHkgUmVzb3VyY2Ugd2l0aCB0aGUgZ2l2ZW4gaHJlZi4KICAgICAqIDxwPgogICAgICogQXNzdW1lcyB0aGF0IGlmIHRoZSBkYXRhIGlzIG9mIGEgdGV4dCB0eXBlIChodG1sL2Nzcy9ldGMpIHRoZW4gdGhlIGVuY29kaW5nIHdpbGwgYmUgVVRGLTgKICAgICAqCiAgICAgKiBAcGFyYW0gaHJlZiBUaGUgbG9jYXRpb24gb2YgdGhlIHJlc291cmNlIHdpdGhpbiB0aGUgZXB1Yi4gRXhhbXBsZTogImNoYXB0ZXIxLmh0bWwiLgogICAgICovCiAgICBwdWJsaWMgUmVzb3VyY2UoU3RyaW5nIGhyZWYpIHsKICAgICAgICB0aGlzKG51bGwsIG5ldyBieXRlWzBdLCBocmVmLCBNZWRpYVR5cGVzLmRldGVybWluZU1lZGlhVHlwZShocmVmKSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBDcmVhdGVzIGEgUmVzb3VyY2Ugd2l0aCB0aGUgZ2l2ZW4gZGF0YSBhbmQgTWVkaWFUeXBlLgogICAgICogVGhlIGhyZWYgd2lsbCBiZSBhdXRvbWF0aWNhbGx5IGdlbmVyYXRlZC4KICAgICAqIDxwPgogICAgICogQXNzdW1lcyB0aGF0IGlmIHRoZSBkYXRhIGlzIG9mIGEgdGV4dCB0eXBlIChodG1sL2Nzcy9ldGMpIHRoZW4gdGhlIGVuY29kaW5nIHdpbGwgYmUgVVRGLTgKICAgICAqCiAgICAgKiBAcGFyYW0gZGF0YSAgICAgIFRoZSBSZXNvdXJjZSdzIGNvbnRlbnRzCiAgICAgKiBAcGFyYW0gbWVkaWFUeXBlIFRoZSBNZWRpYVR5cGUgb2YgdGhlIFJlc291cmNlCiAgICAgKi8KICAgIHB1YmxpYyBSZXNvdXJjZShieXRlW10gZGF0YSwgTWVkaWFUeXBlIG1lZGlhVHlwZSkgewogICAgICAgIHRoaXMobnVsbCwgZGF0YSwgbnVsbCwgbWVkaWFUeXBlKTsKICAgIH0KCiAgICAvKioKICAgICAqIENyZWF0ZXMgYSByZXNvdXJjZSB3aXRoIHRoZSBnaXZlbiBkYXRhIGF0IHRoZSBzcGVjaWZpZWQgaHJlZi4KICAgICAqIFRoZSBNZWRpYVR5cGUgd2lsbCBiZSBkZXRlcm1pbmVkIGJhc2VkIG9uIHRoZSBocmVmIGV4dGVuc2lvbi4KICAgICAqIDxwPgogICAgICogQXNzdW1lcyB0aGF0IGlmIHRoZSBkYXRhIGlzIG9mIGEgdGV4dCB0eXBlIChodG1sL2Nzcy9ldGMpIHRoZW4gdGhlIGVuY29kaW5nIHdpbGwgYmUgVVRGLTgKICAgICAqCiAgICAgKiBAcGFyYW0gZGF0YSBUaGUgUmVzb3VyY2UncyBjb250ZW50cwogICAgICogQHBhcmFtIGhyZWYgVGhlIGxvY2F0aW9uIG9mIHRoZSByZXNvdXJjZSB3aXRoaW4gdGhlIGVwdWIuIEV4YW1wbGU6ICJjaGFwdGVyMS5odG1sIi4KICAgICAqIEBzZWUgTWVkaWFUeXBlcyNkZXRlcm1pbmVNZWRpYVR5cGUoU3RyaW5nKQogICAgICovCiAgICBwdWJsaWMgUmVzb3VyY2UoYnl0ZVtdIGRhdGEsIFN0cmluZyBocmVmKSB7CiAgICAgICAgdGhpcyhudWxsLCBkYXRhLCBocmVmLCBNZWRpYVR5cGVzLmRldGVybWluZU1lZGlhVHlwZShocmVmKSwKICAgICAgICAgICAgICAgIENvbnN0YW50cy5DSEFSQUNURVJfRU5DT0RJTkcpOwogICAgfQoKICAgIC8qKgogICAgICogQ3JlYXRlcyBhIHJlc291cmNlIHdpdGggdGhlIGRhdGEgZnJvbSB0aGUgZ2l2ZW4gUmVhZGVyIGF0IHRoZSBzcGVjaWZpZWQgaHJlZi4KICAgICAqIFRoZSBNZWRpYVR5cGUgd2lsbCBiZSBkZXRlcm1pbmVkIGJhc2VkIG9uIHRoZSBocmVmIGV4dGVuc2lvbi4KICAgICAqCiAgICAgKiBAcGFyYW0gaW4gICBUaGUgUmVzb3VyY2UncyBjb250ZW50cwogICAgICogQHBhcmFtIGhyZWYgVGhlIGxvY2F0aW9uIG9mIHRoZSByZXNvdXJjZSB3aXRoaW4gdGhlIGVwdWIuIEV4YW1wbGU6ICJjb3Zlci5qcGciLgogICAgICogQHNlZSBNZWRpYVR5cGVzI2RldGVybWluZU1lZGlhVHlwZShTdHJpbmcpCiAgICAgKi8KICAgIHB1YmxpYyBSZXNvdXJjZShSZWFkZXIgaW4sIFN0cmluZyBocmVmKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHRoaXMobnVsbCwgSU9VdGlsLnRvQnl0ZUFycmF5KGluLCBDb25zdGFudHMuQ0hBUkFDVEVSX0VOQ09ESU5HKSwgaHJlZiwKICAgICAgICAgICAgICAgIE1lZGlhVHlwZXMuZGV0ZXJtaW5lTWVkaWFUeXBlKGhyZWYpLAogICAgICAgICAgICAgICAgQ29uc3RhbnRzLkNIQVJBQ1RFUl9FTkNPRElORyk7CiAgICB9CgogICAgLyoqCiAgICAgKiBDcmVhdGVzIGEgcmVzb3VyY2Ugd2l0aCB0aGUgZGF0YSBmcm9tIHRoZSBnaXZlbiBJbnB1dFN0cmVhbSBhdCB0aGUgc3BlY2lmaWVkIGhyZWYuCiAgICAgKiBUaGUgTWVkaWFUeXBlIHdpbGwgYmUgZGV0ZXJtaW5lZCBiYXNlZCBvbiB0aGUgaHJlZiBleHRlbnNpb24uCiAgICAgKgogICAgICogQHBhcmFtIGluICAgVGhlIFJlc291cmNlJ3MgY29udGVudHMKICAgICAqIEBwYXJhbSBocmVmIFRoZSBsb2NhdGlvbiBvZiB0aGUgcmVzb3VyY2Ugd2l0aGluIHRoZSBlcHViLiBFeGFtcGxlOiAiY292ZXIuanBnIi4KICAgICAqIEBzZWUgTWVkaWFUeXBlcyNkZXRlcm1pbmVNZWRpYVR5cGUoU3RyaW5nKQogICAgICogPHA+CiAgICAgKiBBc3N1bWVzIHRoYXQgaWYgdGhlIGRhdGEgaXMgb2YgYSB0ZXh0IHR5cGUgKGh0bWwvY3NzL2V0YykgdGhlbiB0aGUgZW5jb2Rpbmcgd2lsbCBiZSBVVEYtOAogICAgICogPHA+CiAgICAgKiBJdCBpcyByZWNvbW1lbmRlZCB0byB1cyB0aGUge0BsaW5rICNSZXNvdXJjZShSZWFkZXIsIFN0cmluZyl9IG1ldGhvZCBmb3IgY3JlYXRpbmcgdGV4dHVhbAogICAgICogKGh0bWwvY3NzL2V0YykgcmVzb3VyY2VzIHRvIHByZXZlbnQgZW5jb2RpbmcgcHJvYmxlbXMuCiAgICAgKiBVc2UgdGhpcyBtZXRob2Qgb25seSBmb3IgYmluYXJ5IFJlc291cmNlcyBsaWtlIGltYWdlcywgZm9udHMsIGV0Yy4KICAgICAqLwogICAgcHVibGljIFJlc291cmNlKElucHV0U3RyZWFtIGluLCBTdHJpbmcgaHJlZikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICB0aGlzKG51bGwsIElPVXRpbC50b0J5dGVBcnJheShpbiksIGhyZWYsCiAgICAgICAgICAgICAgICBNZWRpYVR5cGVzLmRldGVybWluZU1lZGlhVHlwZShocmVmKSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBDcmVhdGVzIGEgcmVzb3VyY2Ugd2l0aCB0aGUgZ2l2ZW4gaWQsIGRhdGEsIG1lZGlhdHlwZSBhdCB0aGUgc3BlY2lmaWVkIGhyZWYuCiAgICAgKiBBc3N1bWVzIHRoYXQgaWYgdGhlIGRhdGEgaXMgb2YgYSB0ZXh0IHR5cGUgKGh0bWwvY3NzL2V0YykgdGhlbiB0aGUgZW5jb2Rpbmcgd2lsbCBiZSBVVEYtOAogICAgICoKICAgICAqIEBwYXJhbSBpZCAgICAgICAgVGhlIGlkIG9mIHRoZSBSZXNvdXJjZS4gSW50ZXJuYWwgdXNlIG9ubHkuIFdpbGwgYmUgYXV0by1nZW5lcmF0ZWQgaWYgaXQgaGFzIGEgbnVsbC12YWx1ZS4KICAgICAqIEBwYXJhbSBkYXRhICAgICAgVGhlIFJlc291cmNlJ3MgY29udGVudHMKICAgICAqIEBwYXJhbSBocmVmICAgICAgVGhlIGxvY2F0aW9uIG9mIHRoZSByZXNvdXJjZSB3aXRoaW4gdGhlIGVwdWIuIEV4YW1wbGU6ICJjaGFwdGVyMS5odG1sIi4KICAgICAqIEBwYXJhbSBtZWRpYVR5cGUgVGhlIHJlc291cmNlcyBNZWRpYVR5cGUKICAgICAqLwogICAgcHVibGljIFJlc291cmNlKFN0cmluZyBpZCwgYnl0ZVtdIGRhdGEsIFN0cmluZyBocmVmLCBNZWRpYVR5cGUgbWVkaWFUeXBlKSB7CiAgICAgICAgdGhpcyhpZCwgZGF0YSwgaHJlZiwgbWVkaWFUeXBlLCBDb25zdGFudHMuQ0hBUkFDVEVSX0VOQ09ESU5HKTsKICAgIH0KCiAgICBwdWJsaWMgUmVzb3VyY2UoU3RyaW5nIGlkLCBieXRlW10gZGF0YSwgU3RyaW5nIGhyZWYsIFN0cmluZyBvcmlnaW5hbEhyZWYsIE1lZGlhVHlwZSBtZWRpYVR5cGUpIHsKICAgICAgICB0aGlzKGlkLCBkYXRhLCBocmVmLCBvcmlnaW5hbEhyZWYsIG1lZGlhVHlwZSwgQ29uc3RhbnRzLkNIQVJBQ1RFUl9FTkNPRElORyk7CiAgICB9CgoKICAgIC8qKgogICAgICogQ3JlYXRlcyBhIHJlc291cmNlIHdpdGggdGhlIGdpdmVuIGlkLCBkYXRhLCBtZWRpYXR5cGUgYXQgdGhlIHNwZWNpZmllZCBocmVmLgogICAgICogSWYgdGhlIGRhdGEgaXMgb2YgYSB0ZXh0IHR5cGUgKGh0bWwvY3NzL2V0YykgdGhlbiBpdCB3aWxsIHVzZSB0aGUgZ2l2ZW4gaW5wdXRFbmNvZGluZy4KICAgICAqCiAgICAgKiBAcGFyYW0gaWQgICAgICAgICAgICBUaGUgaWQgb2YgdGhlIFJlc291cmNlLiBJbnRlcm5hbCB1c2Ugb25seS4gV2lsbCBiZSBhdXRvLWdlbmVyYXRlZCBpZiBpdCBoYXMgYSBudWxsLXZhbHVlLgogICAgICogQHBhcmFtIGRhdGEgICAgICAgICAgVGhlIFJlc291cmNlJ3MgY29udGVudHMKICAgICAqIEBwYXJhbSBocmVmICAgICAgICAgIFRoZSBsb2NhdGlvbiBvZiB0aGUgcmVzb3VyY2Ugd2l0aGluIHRoZSBlcHViLiBFeGFtcGxlOiAiY2hhcHRlcjEuaHRtbCIuCiAgICAgKiBAcGFyYW0gbWVkaWFUeXBlICAgICBUaGUgcmVzb3VyY2VzIE1lZGlhVHlwZQogICAgICogQHBhcmFtIGlucHV0RW5jb2RpbmcgSWYgdGhlIGRhdGEgaXMgb2YgYSB0ZXh0IHR5cGUgKGh0bWwvY3NzL2V0YykgdGhlbiBpdCB3aWxsIHVzZSB0aGUgZ2l2ZW4gaW5wdXRFbmNvZGluZy4KICAgICAqLwogICAgcHVibGljIFJlc291cmNlKFN0cmluZyBpZCwgYnl0ZVtdIGRhdGEsIFN0cmluZyBocmVmLCBNZWRpYVR5cGUgbWVkaWFUeXBlLAogICAgICAgICAgICAgICAgICAgIFN0cmluZyBpbnB1dEVuY29kaW5nKSB7CiAgICAgICAgdGhpcy5pZCA9IGlkOwogICAgICAgIHRoaXMuaHJlZiA9IGhyZWY7CiAgICAgICAgdGhpcy5vcmlnaW5hbEhyZWYgPSBocmVmOwogICAgICAgIHRoaXMubWVkaWFUeXBlID0gbWVkaWFUeXBlOwogICAgICAgIHRoaXMuaW5wdXRFbmNvZGluZyA9IGlucHV0RW5jb2Rpbmc7CiAgICAgICAgdGhpcy5kYXRhID0gZGF0YTsKICAgIH0KCiAgICBwdWJsaWMgUmVzb3VyY2UoU3RyaW5nIGlkLCBieXRlW10gZGF0YSwgU3RyaW5nIGhyZWYsIFN0cmluZyBvcmlnaW5hbEhyZWYsIE1lZGlhVHlwZSBtZWRpYVR5cGUsCiAgICAgICAgICAgICAgICAgICAgU3RyaW5nIGlucHV0RW5jb2RpbmcpIHsKICAgICAgICB0aGlzLmlkID0gaWQ7CiAgICAgICAgdGhpcy5ocmVmID0gaHJlZjsKICAgICAgICB0aGlzLm9yaWdpbmFsSHJlZiA9IG9yaWdpbmFsSHJlZjsKICAgICAgICB0aGlzLm1lZGlhVHlwZSA9IG1lZGlhVHlwZTsKICAgICAgICB0aGlzLmlucHV0RW5jb2RpbmcgPSBpbnB1dEVuY29kaW5nOwogICAgICAgIHRoaXMuZGF0YSA9IGRhdGE7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXRzIHRoZSBjb250ZW50cyBvZiB0aGUgUmVzb3VyY2UgYXMgYW4gSW5wdXRTdHJlYW0uCiAgICAgKgogICAgICogQHJldHVybiBUaGUgY29udGVudHMgb2YgdGhlIFJlc291cmNlLgogICAgICogQHRocm93cyBJT0V4Y2VwdGlvbiBJT0V4Y2VwdGlvbgogICAgICovCiAgICBwdWJsaWMgSW5wdXRTdHJlYW0gZ2V0SW5wdXRTdHJlYW0oKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHJldHVybiBuZXcgQnl0ZUFycmF5SW5wdXRTdHJlYW0oZ2V0RGF0YSgpKTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBjb250ZW50cyBvZiB0aGUgcmVzb3VyY2UgYXMgYSBieXRlW10KICAgICAqCiAgICAgKiBAcmV0dXJuIFRoZSBjb250ZW50cyBvZiB0aGUgcmVzb3VyY2UKICAgICAqLwogICAgcHVibGljIGJ5dGVbXSBnZXREYXRhKCkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICByZXR1cm4gZGF0YTsKICAgIH0KCiAgICAvKioKICAgICAqIFRlbGxzIHRoaXMgcmVzb3VyY2UgdG8gcmVsZWFzZSBpdHMgY2FjaGVkIGRhdGEuCiAgICAgKiA8cD4KICAgICAqIElmIHRoaXMgcmVzb3VyY2Ugd2FzIG5vdCBsYXp5LWxvYWRlZCwgdGhpcyBpcyBhIG5vLW9wLgogICAgICovCiAgICBwdWJsaWMgdm9pZCBjbG9zZSgpIHsKICAgIH0KCiAgICAvKioKICAgICAqIFNldHMgdGhlIGRhdGEgb2YgdGhlIFJlc291cmNlLgogICAgICogSWYgdGhlIGRhdGEgaXMgYSBvZiBhIGRpZmZlcmVudCB0eXBlIHRoZW4gdGhlIG9yaWdpbmFsIGRhdGEgdGhlbiBtYWtlIHN1cmUgdG8gY2hhbmdlIHRoZSBNZWRpYVR5cGUuCiAgICAgKgogICAgICogQHBhcmFtIGRhdGEgdGhlIGRhdGEgb2YgdGhlIFJlc291cmNlCiAgICAgKi8KICAgIHB1YmxpYyB2b2lkIHNldERhdGEoYnl0ZVtdIGRhdGEpIHsKICAgICAgICB0aGlzLmRhdGEgPSBkYXRhOwogICAgfQoKICAgIC8qKgogICAgICogUmV0dXJucyB0aGUgc2l6ZSBvZiB0aGlzIHJlc291cmNlIGluIGJ5dGVzLgogICAgICoKICAgICAqIEByZXR1cm4gdGhlIHNpemUuCiAgICAgKi8KICAgIHB1YmxpYyBsb25nIGdldFNpemUoKSB7CiAgICAgICAgcmV0dXJuIGRhdGEubGVuZ3RoOwogICAgfQoKICAgIC8qKgogICAgICogSWYgdGhlIHRpdGxlIGlzIGZvdW5kIGJ5IHNjYW5uaW5nIHRoZSB1bmRlcmx5aW5nIGh0bWwgZG9jdW1lbnQgdGhlbiBpdCBpcyBjYWNoZWQgaGVyZS4KICAgICAqCiAgICAgKiBAcmV0dXJuIHRoZSB0aXRsZQogICAgICovCiAgICBwdWJsaWMgU3RyaW5nIGdldFRpdGxlKCkgewogICAgICAgIHJldHVybiB0aXRsZTsKICAgIH0KCiAgICAvKioKICAgICAqIFNldHMgdGhlIFJlc291cmNlJ3MgaWQ6IE1ha2Ugc3VyZSBpdCBpcyB1bmlxdWUgYW5kIGEgdmFsaWQgaWRlbnRpZmllci4KICAgICAqCiAgICAgKiBAcGFyYW0gaWQgUmVzb3VyY2UncyBpZAogICAgICovCiAgICBwdWJsaWMgdm9pZCBzZXRJZChTdHJpbmcgaWQpIHsKICAgICAgICB0aGlzLmlkID0gaWQ7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgcmVzb3VyY2VzIElkLgogICAgICogPHA+CiAgICAgKiBNdXN0IGJlIGJvdGggdW5pcXVlIHdpdGhpbiBhbGwgdGhlIHJlc291cmNlcyBvZiB0aGlzIGJvb2sgYW5kIGEgdmFsaWQgaWRlbnRpZmllci4KICAgICAqCiAgICAgKiBAcmV0dXJuIFRoZSByZXNvdXJjZXMgSWQuCiAgICAgKi8KICAgIHB1YmxpYyBTdHJpbmcgZ2V0SWQoKSB7CiAgICAgICAgcmV0dXJuIGlkOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIGxvY2F0aW9uIG9mIHRoZSByZXNvdXJjZSB3aXRoaW4gdGhlIGNvbnRlbnRzIGZvbGRlciBvZiB0aGUgZXB1YiBmaWxlLgogICAgICogPHA+CiAgICAgKiBFeGFtcGxlOjxici8+CiAgICAgKiBpbWFnZXMvY292ZXIuanBnPGJyLz4KICAgICAqIGNvbnRlbnQvY2hhcHRlcjEueGh0bWw8YnIvPgogICAgICoKICAgICAqIEByZXR1cm4gVGhlIGxvY2F0aW9uIG9mIHRoZSByZXNvdXJjZSB3aXRoaW4gdGhlIGNvbnRlbnRzIGZvbGRlciBvZiB0aGUgZXB1YiBmaWxlLgogICAgICovCiAgICBwdWJsaWMgU3RyaW5nIGdldEhyZWYoKSB7CiAgICAgICAgcmV0dXJuIGhyZWY7CiAgICB9CgogICAgLyoqCiAgICAgKiBTZXRzIHRoZSBSZXNvdXJjZSdzIGhyZWYuCiAgICAgKgogICAgICogQHBhcmFtIGhyZWYgUmVzb3VyY2UncyBocmVmLgogICAgICovCiAgICBwdWJsaWMgdm9pZCBzZXRIcmVmKFN0cmluZyBocmVmKSB7CiAgICAgICAgdGhpcy5ocmVmID0gaHJlZjsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBjaGFyYWN0ZXIgZW5jb2Rpbmcgb2YgdGhlIHJlc291cmNlLgogICAgICogSXMgYWxsb3dlZCB0byBiZSBudWxsIGZvciBub24tdGV4dCByZXNvdXJjZXMgbGlrZSBpbWFnZXMuCiAgICAgKgogICAgICogQHJldHVybiBUaGUgY2hhcmFjdGVyIGVuY29kaW5nIG9mIHRoZSByZXNvdXJjZS4KICAgICAqLwogICAgcHVibGljIFN0cmluZyBnZXRJbnB1dEVuY29kaW5nKCkgewogICAgICAgIHJldHVybiBpbnB1dEVuY29kaW5nOwogICAgfQoKICAgIC8qKgogICAgICogU2V0cyB0aGUgUmVzb3VyY2UncyBpbnB1dCBjaGFyYWN0ZXIgZW5jb2RpbmcuCiAgICAgKgogICAgICogQHBhcmFtIGVuY29kaW5nIFJlc291cmNlJ3MgaW5wdXQgY2hhcmFjdGVyIGVuY29kaW5nLgogICAgICovCiAgICBwdWJsaWMgdm9pZCBzZXRJbnB1dEVuY29kaW5nKFN0cmluZyBlbmNvZGluZykgewogICAgICAgIHRoaXMuaW5wdXRFbmNvZGluZyA9IGVuY29kaW5nOwogICAgfQoKICAgIC8qKgogICAgICogR2V0cyB0aGUgY29udGVudHMgb2YgdGhlIFJlc291cmNlIGFzIFJlYWRlci4KICAgICAqIDxwPgogICAgICogRG9lcyBhbGwgc29ydHMgb2Ygc21hcnQgdGhpbmdzIChjb3VydGVzeSBvZiBhcGFjaGUgY29tbW9ucyBpbyBYTUxTdHJlYW1SRWFkZXIpIHRvIGhhbmRsZSBlbmNvZGluZ3MsIGJ5dGUgb3JkZXIgbWFya2VycywgZXRjLgogICAgICoKICAgICAqIEByZXR1cm4gdGhlIGNvbnRlbnRzIG9mIHRoZSBSZXNvdXJjZSBhcyBSZWFkZXIuCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uIElPRXhjZXB0aW9uCiAgICAgKi8KICAgIHB1YmxpYyBSZWFkZXIgZ2V0UmVhZGVyKCkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICByZXR1cm4gbmV3IFhtbFN0cmVhbVJlYWRlcihuZXcgQnl0ZUFycmF5SW5wdXRTdHJlYW0oZ2V0RGF0YSgpKSwKICAgICAgICAgICAgICAgIGdldElucHV0RW5jb2RpbmcoKSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXRzIHRoZSBoYXNoQ29kZSBvZiB0aGUgUmVzb3VyY2UncyBocmVmLgogICAgICovCiAgICBwdWJsaWMgaW50IGhhc2hDb2RlKCkgewogICAgICAgIHJldHVybiBocmVmLmhhc2hDb2RlKCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBDaGVja3MgdG8gc2VlIG9mIHRoZSBnaXZlbiByZXNvdXJjZU9iamVjdCBpcyBhIHJlc291cmNlIGFuZCB3aGV0aGVyIGl0cyBocmVmIGlzIGVxdWFsIHRvIHRoaXMgb25lLgogICAgICoKICAgICAqIEByZXR1cm4gd2hldGhlciB0aGUgZ2l2ZW4gcmVzb3VyY2VPYmplY3QgaXMgYSByZXNvdXJjZSBhbmQgd2hldGhlciBpdHMgaHJlZiBpcyBlcXVhbCB0byB0aGlzIG9uZS4KICAgICAqLwogICAgcHVibGljIGJvb2xlYW4gZXF1YWxzKE9iamVjdCByZXNvdXJjZU9iamVjdCkgewogICAgICAgIGlmICghKHJlc291cmNlT2JqZWN0IGluc3RhbmNlb2YgUmVzb3VyY2UpKSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGhyZWYuZXF1YWxzKCgoUmVzb3VyY2UpIHJlc291cmNlT2JqZWN0KS5nZXRIcmVmKCkpOwogICAgfQoKICAgIC8qKgogICAgICogVGhpcyByZXNvdXJjZSdzIG1lZGlhVHlwZS4KICAgICAqCiAgICAgKiBAcmV0dXJuIFRoaXMgcmVzb3VyY2UncyBtZWRpYVR5cGUuCiAgICAgKi8KICAgIHB1YmxpYyBNZWRpYVR5cGUgZ2V0TWVkaWFUeXBlKCkgewogICAgICAgIHJldHVybiBtZWRpYVR5cGU7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0TWVkaWFUeXBlKE1lZGlhVHlwZSBtZWRpYVR5cGUpIHsKICAgICAgICB0aGlzLm1lZGlhVHlwZSA9IG1lZGlhVHlwZTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRUaXRsZShTdHJpbmcgdGl0bGUpIHsKICAgICAgICB0aGlzLnRpdGxlID0gdGl0bGU7CiAgICB9CgogICAgcHVibGljIFN0cmluZyBnZXRQcm9wZXJ0aWVzKCkgewogICAgICAgIHJldHVybiBwcm9wZXJ0aWVzOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldFByb3BlcnRpZXMoU3RyaW5nIHByb3BlcnRpZXMpIHsKICAgICAgICB0aGlzLnByb3BlcnRpZXMgPSBwcm9wZXJ0aWVzOwogICAgfQoKICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJOdWxsYWJsZVByb2JsZW1zIikKICAgIHB1YmxpYyBTdHJpbmcgdG9TdHJpbmcoKSB7CiAgICAgICAgcmV0dXJuIFN0cmluZ1V0aWwudG9TdHJpbmcoImlkIiwgaWQsCiAgICAgICAgICAgICAgICAidGl0bGUiLCB0aXRsZSwKICAgICAgICAgICAgICAgICJlbmNvZGluZyIsIGlucHV0RW5jb2RpbmcsCiAgICAgICAgICAgICAgICAibWVkaWFUeXBlIiwgbWVkaWFUeXBlLAogICAgICAgICAgICAgICAgImhyZWYiLCBocmVmLAogICAgICAgICAgICAgICAgInNpemUiLCAoZGF0YSA9PSBudWxsID8gMCA6IGRhdGEubGVuZ3RoKSk7CiAgICB9Cn0K
+package me.ag2s.epublib.domain;
+
+import java.io.ByteArrayInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.Reader;
+import java.io.Serializable;
+
+import me.ag2s.epublib.Constants;
+import me.ag2s.epublib.util.IOUtil;
+import me.ag2s.epublib.util.StringUtil;
+import me.ag2s.epublib.util.commons.io.XmlStreamReader;
+
+/**
+ * Represents a resource that is part of the epub.
+ * A resource can be a html file, image, xml, etc.
+ *
+ * @author paul
+ */
+public class Resource implements Serializable {
+
+    private static final long serialVersionUID = 1043946707835004037L;
+    private String id;
+    private String title;
+    private String href;
+
+
+    private String properties;
+    protected final String originalHref;
+    private MediaType mediaType;
+    private String inputEncoding;
+    protected byte[] data;
+
+    /**
+     * Creates an empty Resource with the given href.
+     * <p>
+     * Assumes that if the data is of a text type (html/css/etc) then the encoding will be UTF-8
+     *
+     * @param href The location of the resource within the epub. Example: "chapter1.html".
+     */
+    public Resource(String href) {
+        this(null, new byte[0], href, MediaTypes.determineMediaType(href));
+    }
+
+    /**
+     * Creates a Resource with the given data and MediaType.
+     * The href will be automatically generated.
+     * <p>
+     * Assumes that if the data is of a text type (html/css/etc) then the encoding will be UTF-8
+     *
+     * @param data      The Resource's contents
+     * @param mediaType The MediaType of the Resource
+     */
+    public Resource(byte[] data, MediaType mediaType) {
+        this(null, data, null, mediaType);
+    }
+
+    /**
+     * Creates a resource with the given data at the specified href.
+     * The MediaType will be determined based on the href extension.
+     * <p>
+     * Assumes that if the data is of a text type (html/css/etc) then the encoding will be UTF-8
+     *
+     * @param data The Resource's contents
+     * @param href The location of the resource within the epub. Example: "chapter1.html".
+     * @see MediaTypes#determineMediaType(String)
+     */
+    public Resource(byte[] data, String href) {
+        this(null, data, href, MediaTypes.determineMediaType(href),
+                Constants.CHARACTER_ENCODING);
+    }
+
+    /**
+     * Creates a resource with the data from the given Reader at the specified href.
+     * The MediaType will be determined based on the href extension.
+     *
+     * @param in   The Resource's contents
+     * @param href The location of the resource within the epub. Example: "cover.jpg".
+     * @see MediaTypes#determineMediaType(String)
+     */
+    public Resource(Reader in, String href) throws IOException {
+        this(null, IOUtil.toByteArray(in, Constants.CHARACTER_ENCODING), href,
+                MediaTypes.determineMediaType(href),
+                Constants.CHARACTER_ENCODING);
+    }
+
+    /**
+     * Creates a resource with the data from the given InputStream at the specified href.
+     * The MediaType will be determined based on the href extension.
+     *
+     * @param in   The Resource's contents
+     * @param href The location of the resource within the epub. Example: "cover.jpg".
+     * @see MediaTypes#determineMediaType(String)
+     * <p>
+     * Assumes that if the data is of a text type (html/css/etc) then the encoding will be UTF-8
+     * <p>
+     * It is recommended to us the {@link #Resource(Reader, String)} method for creating textual
+     * (html/css/etc) resources to prevent encoding problems.
+     * Use this method only for binary Resources like images, fonts, etc.
+     */
+    public Resource(InputStream in, String href) throws IOException {
+        this(null, IOUtil.toByteArray(in), href,
+                MediaTypes.determineMediaType(href));
+    }
+
+    /**
+     * Creates a resource with the given id, data, mediatype at the specified href.
+     * Assumes that if the data is of a text type (html/css/etc) then the encoding will be UTF-8
+     *
+     * @param id        The id of the Resource. Internal use only. Will be auto-generated if it has a null-value.
+     * @param data      The Resource's contents
+     * @param href      The location of the resource within the epub. Example: "chapter1.html".
+     * @param mediaType The resources MediaType
+     */
+    public Resource(String id, byte[] data, String href, MediaType mediaType) {
+        this(id, data, href, mediaType, Constants.CHARACTER_ENCODING);
+    }
+
+    public Resource(String id, byte[] data, String href, String originalHref, MediaType mediaType) {
+        this(id, data, href, originalHref, mediaType, Constants.CHARACTER_ENCODING);
+    }
+
+
+    /**
+     * Creates a resource with the given id, data, mediatype at the specified href.
+     * If the data is of a text type (html/css/etc) then it will use the given inputEncoding.
+     *
+     * @param id            The id of the Resource. Internal use only. Will be auto-generated if it has a null-value.
+     * @param data          The Resource's contents
+     * @param href          The location of the resource within the epub. Example: "chapter1.html".
+     * @param mediaType     The resources MediaType
+     * @param inputEncoding If the data is of a text type (html/css/etc) then it will use the given inputEncoding.
+     */
+    public Resource(String id, byte[] data, String href, MediaType mediaType,
+                    String inputEncoding) {
+        this.id = id;
+        this.href = href;
+        this.originalHref = href;
+        this.mediaType = mediaType;
+        this.inputEncoding = inputEncoding;
+        this.data = data;
+    }
+
+    public Resource(String id, byte[] data, String href, String originalHref, MediaType mediaType,
+                    String inputEncoding) {
+        this.id = id;
+        this.href = href;
+        this.originalHref = originalHref;
+        this.mediaType = mediaType;
+        this.inputEncoding = inputEncoding;
+        this.data = data;
+    }
+
+    /**
+     * Gets the contents of the Resource as an InputStream.
+     *
+     * @return The contents of the Resource.
+     * @throws IOException IOException
+     */
+    public InputStream getInputStream() throws IOException {
+        return new ByteArrayInputStream(getData());
+    }
+
+    /**
+     * The contents of the resource as a byte[]
+     *
+     * @return The contents of the resource
+     */
+    public byte[] getData() throws IOException {
+        return data;
+    }
+
+    /**
+     * Tells this resource to release its cached data.
+     * <p>
+     * If this resource was not lazy-loaded, this is a no-op.
+     */
+    public void close() {
+    }
+
+    /**
+     * Sets the data of the Resource.
+     * If the data is a of a different type then the original data then make sure to change the MediaType.
+     *
+     * @param data the data of the Resource
+     */
+    public void setData(byte[] data) {
+        this.data = data;
+    }
+
+    /**
+     * Returns the size of this resource in bytes.
+     *
+     * @return the size.
+     */
+    public long getSize() {
+        return data.length;
+    }
+
+    /**
+     * If the title is found by scanning the underlying html document then it is cached here.
+     *
+     * @return the title
+     */
+    public String getTitle() {
+        return title;
+    }
+
+    /**
+     * Sets the Resource's id: Make sure it is unique and a valid identifier.
+     *
+     * @param id Resource's id
+     */
+    public void setId(String id) {
+        this.id = id;
+    }
+
+    /**
+     * The resources Id.
+     * <p>
+     * Must be both unique within all the resources of this book and a valid identifier.
+     *
+     * @return The resources Id.
+     */
+    public String getId() {
+        return id;
+    }
+
+    /**
+     * The location of the resource within the contents folder of the epub file.
+     * <p>
+     * Example:<br/>
+     * images/cover.jpg<br/>
+     * content/chapter1.xhtml<br/>
+     *
+     * @return The location of the resource within the contents folder of the epub file.
+     */
+    public String getHref() {
+        return href;
+    }
+
+    /**
+     * Sets the Resource's href.
+     *
+     * @param href Resource's href.
+     */
+    public void setHref(String href) {
+        this.href = href;
+    }
+
+    /**
+     * The character encoding of the resource.
+     * Is allowed to be null for non-text resources like images.
+     *
+     * @return The character encoding of the resource.
+     */
+    public String getInputEncoding() {
+        return inputEncoding;
+    }
+
+    /**
+     * Sets the Resource's input character encoding.
+     *
+     * @param encoding Resource's input character encoding.
+     */
+    public void setInputEncoding(String encoding) {
+        this.inputEncoding = encoding;
+    }
+
+    /**
+     * Gets the contents of the Resource as Reader.
+     * <p>
+     * Does all sorts of smart things (courtesy of apache commons io XMLStreamREader) to handle encodings, byte order markers, etc.
+     *
+     * @return the contents of the Resource as Reader.
+     * @throws IOException IOException
+     */
+    public Reader getReader() throws IOException {
+        return new XmlStreamReader(new ByteArrayInputStream(getData()),
+                getInputEncoding());
+    }
+
+    /**
+     * Gets the hashCode of the Resource's href.
+     */
+    public int hashCode() {
+        return href.hashCode();
+    }
+
+    /**
+     * Checks to see of the given resourceObject is a resource and whether its href is equal to this one.
+     *
+     * @return whether the given resourceObject is a resource and whether its href is equal to this one.
+     */
+    public boolean equals(Object resourceObject) {
+        if (!(resourceObject instanceof Resource)) {
+            return false;
+        }
+        return href.equals(((Resource) resourceObject).getHref());
+    }
+
+    /**
+     * This resource's mediaType.
+     *
+     * @return This resource's mediaType.
+     */
+    public MediaType getMediaType() {
+        return mediaType;
+    }
+
+    public void setMediaType(MediaType mediaType) {
+        this.mediaType = mediaType;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
+    }
+
+    public String getProperties() {
+        return properties;
+    }
+
+    public void setProperties(String properties) {
+        this.properties = properties;
+    }
+
+    @SuppressWarnings("NullableProblems")
+    public String toString() {
+        return StringUtil.toString("id", id,
+                "title", title,
+                "encoding", inputEncoding,
+                "mediaType", mediaType,
+                "href", href,
+                "size", (data == null ? 0 : data.length));
+    }
+}

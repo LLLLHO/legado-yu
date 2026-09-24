@@ -1,1 +1,172 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZAoKaW1wb3J0IGphdmEubmV0LlVSSQoKLyoqCiAqIEtlZXBzIHRoZSBzdG9yZWQgUzMgcHJlZmVyZW5jZXMgY29tcGF0aWJsZSB3aGlsZSBhY2NlcHRpbmcgY29tbW9uIHBhc3RlZCBVUkxzLgogKi8KZGF0YSBjbGFzcyBTM0NvbmZpZygKICAgIHZhbCBlbmRwb2ludDogU3RyaW5nLAogICAgdmFsIHJlZ2lvbjogU3RyaW5nLAogICAgdmFsIGJ1Y2tldDogU3RyaW5nLAogICAgdmFsIHByZWZpeDogU3RyaW5nLAogICAgdmFsIGFjY2Vzc0tleTogU3RyaW5nLAogICAgdmFsIHNlY3JldEtleTogU3RyaW5nLAogICAgdmFsIHNlc3Npb25Ub2tlbjogU3RyaW5nPywKICAgIHZhbCBwYXRoU3R5bGU6IEJvb2xlYW4/CikgewogICAgcHJpdmF0ZSB2YWwgcGFyc2VkOiBQYXJzZWRBZGRyZXNzIGJ5IGxhenkgewogICAgICAgIHBhcnNlQWRkcmVzcyhlbmRwb2ludCwgYnVja2V0LCByZWdpb24sIHBhdGhTdHlsZSkKICAgIH0KCiAgICB2YWwgbm9ybWFsaXplZEVuZHBvaW50OiBTdHJpbmcKICAgICAgICBnZXQoKSA9IHBhcnNlZC5lbmRwb2ludAoKICAgIHZhbCBub3JtYWxpemVkUHJlZml4OiBTdHJpbmcKICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIHZhbCBjbGVhbiA9IHByZWZpeC50cmltKCkudHJpbSgnLycpCiAgICAgICAgICAgIHJldHVybiBpZiAoY2xlYW4uaXNCbGFuaygpKSAiIiBlbHNlICIkY2xlYW4vIgogICAgICAgIH0KCiAgICB2YWwgbm9ybWFsaXplZEJ1Y2tldDogU3RyaW5nCiAgICAgICAgZ2V0KCkgPSBwYXJzZWQuYnVja2V0CgogICAgdmFsIG5vcm1hbGl6ZWRSZWdpb246IFN0cmluZwogICAgICAgIGdldCgpID0gcGFyc2VkLnJlZ2lvbgoKICAgIHZhbCB1c2VQYXRoU3R5bGU6IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IHBhcnNlZC5wYXRoU3R5bGUKCiAgICBmdW4gcmVxdWlyZVZhbGlkKCkgewogICAgICAgIHJlcXVpcmUoZW5kcG9pbnQuaXNOb3RCbGFuaygpKSB7ICJTMyBlbmRwb2ludCBub3QgY29uZmlndXJlZCIgfQogICAgICAgIHJlcXVpcmUobm9ybWFsaXplZFJlZ2lvbi5pc05vdEJsYW5rKCkpIHsgIlMzIHJlZ2lvbiBub3QgY29uZmlndXJlZCIgfQogICAgICAgIHJlcXVpcmUobm9ybWFsaXplZEJ1Y2tldC5pc05vdEJsYW5rKCkpIHsgIlMzIGJ1Y2tldCBub3QgY29uZmlndXJlZCIgfQogICAgICAgIHJlcXVpcmUoYWNjZXNzS2V5LmlzTm90QmxhbmsoKSkgeyAiUzMgYWNjZXNzIGtleSBub3QgY29uZmlndXJlZCIgfQogICAgICAgIHJlcXVpcmUoc2VjcmV0S2V5LmlzTm90QmxhbmsoKSkgeyAiUzMgc2VjcmV0IGtleSBub3QgY29uZmlndXJlZCIgfQogICAgfQoKICAgIGRhdGEgY2xhc3MgUGFyc2VkQWRkcmVzcygKICAgICAgICB2YWwgZW5kcG9pbnQ6IFN0cmluZywKICAgICAgICB2YWwgYnVja2V0OiBTdHJpbmcsCiAgICAgICAgdmFsIHJlZ2lvbjogU3RyaW5nLAogICAgICAgIHZhbCBwYXRoU3R5bGU6IEJvb2xlYW4KICAgICkKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gcGFyc2VBZGRyZXNzKAogICAgICAgICAgICByYXdFbmRwb2ludDogU3RyaW5nLAogICAgICAgICAgICByYXdCdWNrZXQ6IFN0cmluZyA9ICIiLAogICAgICAgICAgICByYXdSZWdpb246IFN0cmluZyA9ICIiLAogICAgICAgICAgICByYXdQYXRoU3R5bGU6IEJvb2xlYW4/ID0gbnVsbAogICAgICAgICk6IFBhcnNlZEFkZHJlc3MgewogICAgICAgICAgICB2YWwgZW5kcG9pbnQgPSBub3JtYWxpemVFbmRwb2ludChyYXdFbmRwb2ludCkKICAgICAgICAgICAgdmFsIGV4cGxpY2l0QnVja2V0ID0gcmF3QnVja2V0LnRyaW0oKS50cmltKCcvJykKICAgICAgICAgICAgdmFsIHVyaSA9IHJ1bkNhdGNoaW5nIHsgVVJJKGVuZHBvaW50KSB9LmdldE9yTnVsbCgpCiAgICAgICAgICAgICAgICA/OiByZXR1cm4gZmFsbGJhY2soZW5kcG9pbnQsIGV4cGxpY2l0QnVja2V0LCByYXdSZWdpb24sIHJhd1BhdGhTdHlsZSkKICAgICAgICAgICAgdmFsIHNjaGVtZSA9IHVyaS5zY2hlbWUgPzogImh0dHBzIgogICAgICAgICAgICB2YWwgaG9zdCA9IHVyaS5ob3N0Lm9yRW1wdHkoKS5sb3dlcmNhc2UoKQogICAgICAgICAgICB2YWwgcGF0aFNlZ21lbnRzID0gdXJpLnBhdGgub3JFbXB0eSgpLnNwbGl0KCcvJykuZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0KCiAgICAgICAgICAgIGlmIChob3N0LmVxdWFscygiY2F0YWxvZy5jbG91ZGZsYXJlc3RvcmFnZS5jb20iLCBpZ25vcmVDYXNlID0gdHJ1ZSkgJiYgcGF0aFNlZ21lbnRzLnNpemUgPj0gMikgewogICAgICAgICAgICAgICAgcmV0dXJuIFBhcnNlZEFkZHJlc3MoCiAgICAgICAgICAgICAgICAgICAgZW5kcG9pbnQgPSAiJHNjaGVtZTovLyR7cGF0aFNlZ21lbnRzWzBdfS5yMi5jbG91ZGZsYXJlc3RvcmFnZS5jb20iLAogICAgICAgICAgICAgICAgICAgIGJ1Y2tldCA9IHBhdGhTZWdtZW50c1sxXSwKICAgICAgICAgICAgICAgICAgICByZWdpb24gPSAiYXV0byIsCiAgICAgICAgICAgICAgICAgICAgcGF0aFN0eWxlID0gdHJ1ZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoaG9zdC5lbmRzV2l0aCgiLnIyLmNsb3VkZmxhcmVzdG9yYWdlLmNvbSIsIGlnbm9yZUNhc2UgPSB0cnVlKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIFBhcnNlZEFkZHJlc3MoCiAgICAgICAgICAgICAgICAgICAgZW5kcG9pbnQgPSAiJHNjaGVtZTovLyRob3N0JHt1cmkucG9ydFBhcnQoKX0iLAogICAgICAgICAgICAgICAgICAgIGJ1Y2tldCA9IHBhdGhTZWdtZW50cy5maXJzdE9yTnVsbCgpLm9yRW1wdHkoKS5pZkJsYW5rIHsgZXhwbGljaXRCdWNrZXQgfSwKICAgICAgICAgICAgICAgICAgICByZWdpb24gPSByYXdSZWdpb24udHJpbSgpLnRha2VVbmxlc3MgeyBpdC5pc0JsYW5rKCkgfHwgaXQuZXF1YWxzKCJ1cy1lYXN0LTEiLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfSA/OiAiYXV0byIsCiAgICAgICAgICAgICAgICAgICAgcGF0aFN0eWxlID0gcmF3UGF0aFN0eWxlID86IHRydWUKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgcGFyc2VBbWF6b25WaXJ0dWFsSG9zdChzY2hlbWUsIGhvc3QsIHVyaS5wb3J0UGFydCgpLCByYXdSZWdpb24sIHJhd1BhdGhTdHlsZSk/LmxldCB7IHBhcnNlZCAtPgogICAgICAgICAgICAgICAgcmV0dXJuIHBhcnNlZC5jb3B5KGJ1Y2tldCA9IGV4cGxpY2l0QnVja2V0LmlmQmxhbmsgeyBwYXJzZWQuYnVja2V0IH0pCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmIChwYXRoU2VnbWVudHMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gUGFyc2VkQWRkcmVzcygKICAgICAgICAgICAgICAgICAgICBlbmRwb2ludCA9ICIkc2NoZW1lOi8vJGhvc3Qke3VyaS5wb3J0UGFydCgpfSIsCiAgICAgICAgICAgICAgICAgICAgYnVja2V0ID0gcGF0aFNlZ21lbnRzLmZpcnN0KCksCiAgICAgICAgICAgICAgICAgICAgcmVnaW9uID0gZGVmYXVsdFJlZ2lvbihyYXdSZWdpb24sIGVuZHBvaW50KSwKICAgICAgICAgICAgICAgICAgICBwYXRoU3R5bGUgPSByYXdQYXRoU3R5bGUgPzogZGVmYXVsdFBhdGhTdHlsZShlbmRwb2ludCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgcmV0dXJuIGZhbGxiYWNrKGVuZHBvaW50LCBleHBsaWNpdEJ1Y2tldCwgcmF3UmVnaW9uLCByYXdQYXRoU3R5bGUpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBmYWxsYmFjaygKICAgICAgICAgICAgZW5kcG9pbnQ6IFN0cmluZywKICAgICAgICAgICAgYnVja2V0OiBTdHJpbmcsCiAgICAgICAgICAgIHJlZ2lvbjogU3RyaW5nLAogICAgICAgICAgICBwYXRoU3R5bGU6IEJvb2xlYW4/CiAgICAgICAgKTogUGFyc2VkQWRkcmVzcyB7CiAgICAgICAgICAgIHJldHVybiBQYXJzZWRBZGRyZXNzKAogICAgICAgICAgICAgICAgZW5kcG9pbnQgPSBlbmRwb2ludCwKICAgICAgICAgICAgICAgIGJ1Y2tldCA9IGJ1Y2tldCwKICAgICAgICAgICAgICAgIHJlZ2lvbiA9IGRlZmF1bHRSZWdpb24ocmVnaW9uLCBlbmRwb2ludCksCiAgICAgICAgICAgICAgICBwYXRoU3R5bGUgPSBwYXRoU3R5bGUgPzogZGVmYXVsdFBhdGhTdHlsZShlbmRwb2ludCkKICAgICAgICAgICAgKQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gcGFyc2VBbWF6b25WaXJ0dWFsSG9zdCgKICAgICAgICAgICAgc2NoZW1lOiBTdHJpbmcsCiAgICAgICAgICAgIGhvc3Q6IFN0cmluZywKICAgICAgICAgICAgcG9ydFBhcnQ6IFN0cmluZywKICAgICAgICAgICAgcmF3UmVnaW9uOiBTdHJpbmcsCiAgICAgICAgICAgIHJhd1BhdGhTdHlsZTogQm9vbGVhbj8KICAgICAgICApOiBQYXJzZWRBZGRyZXNzPyB7CiAgICAgICAgICAgIHZhbCBtYXJrZXIgPSAiLnMzIgogICAgICAgICAgICB2YWwgbWFya2VySW5kZXggPSBob3N0LmluZGV4T2YobWFya2VyLCBpZ25vcmVDYXNlID0gdHJ1ZSkKICAgICAgICAgICAgaWYgKG1hcmtlckluZGV4IDw9IDAgfHwgIWhvc3QuZW5kc1dpdGgoImFtYXpvbmF3cy5jb20iLCBpZ25vcmVDYXNlID0gdHJ1ZSkpIHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCBidWNrZXQgPSBob3N0LnN1YnN0cmluZygwLCBtYXJrZXJJbmRleCkKICAgICAgICAgICAgdmFsIGVuZHBvaW50SG9zdCA9IGhvc3Quc3Vic3RyaW5nKG1hcmtlckluZGV4ICsgMSkKICAgICAgICAgICAgdmFsIHJlZ2lvbiA9IHJhd1JlZ2lvbi50cmltKCkuaWZCbGFuayB7CiAgICAgICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgICAgICBlbmRwb2ludEhvc3QuZXF1YWxzKCJzMy5hbWF6b25hd3MuY29tIiwgaWdub3JlQ2FzZSA9IHRydWUpIC0+ICJ1cy1lYXN0LTEiCiAgICAgICAgICAgICAgICAgICAgZW5kcG9pbnRIb3N0LnN0YXJ0c1dpdGgoInMzLiIsIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiBlbmRwb2ludEhvc3QucmVtb3ZlUHJlZml4KCJzMy4iKS5yZW1vdmVTdWZmaXgoIi5hbWF6b25hd3MuY29tIikKICAgICAgICAgICAgICAgICAgICBlbmRwb2ludEhvc3Quc3RhcnRzV2l0aCgiczMtIiwgaWdub3JlQ2FzZSA9IHRydWUpIC0+IGVuZHBvaW50SG9zdC5yZW1vdmVQcmVmaXgoInMzLSIpLnJlbW92ZVN1ZmZpeCgiLmFtYXpvbmF3cy5jb20iKQogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gInVzLWVhc3QtMSIKICAgICAgICAgICAgICAgIH0uaWZCbGFuayB7ICJ1cy1lYXN0LTEiIH0KICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gUGFyc2VkQWRkcmVzcygKICAgICAgICAgICAgICAgIGVuZHBvaW50ID0gIiRzY2hlbWU6Ly8kZW5kcG9pbnRIb3N0JHBvcnRQYXJ0IiwKICAgICAgICAgICAgICAgIGJ1Y2tldCA9IGJ1Y2tldCwKICAgICAgICAgICAgICAgIHJlZ2lvbiA9IHJlZ2lvbiwKICAgICAgICAgICAgICAgIHBhdGhTdHlsZSA9IHJhd1BhdGhTdHlsZSA/OiBmYWxzZQogICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBub3JtYWxpemVFbmRwb2ludChlbmRwb2ludDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICAgICAgdmFyIHZhbHVlID0gZW5kcG9pbnQudHJpbSgpCiAgICAgICAgICAgIGlmICghdmFsdWUuc3RhcnRzV2l0aCgiaHR0cDovLyIsIHRydWUpICYmICF2YWx1ZS5zdGFydHNXaXRoKCJodHRwczovLyIsIHRydWUpKSB7CiAgICAgICAgICAgICAgICB2YWx1ZSA9ICJodHRwczovLyR2YWx1ZSIKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gdmFsdWUudHJpbUVuZCgnLycpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBkZWZhdWx0UmVnaW9uKHJlZ2lvbjogU3RyaW5nLCBlbmRwb2ludDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICAgICAgcmV0dXJuIHJlZ2lvbi50cmltKCkuaWZCbGFuayB7CiAgICAgICAgICAgICAgICBpZiAoZW5kcG9pbnQuY29udGFpbnMoInIyLmNsb3VkZmxhcmVzdG9yYWdlLmNvbSIsIGlnbm9yZUNhc2UgPSB0cnVlKSkgImF1dG8iIGVsc2UgInVzLWVhc3QtMSIKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gZGVmYXVsdFBhdGhTdHlsZShlbmRwb2ludDogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgICAgIHJldHVybiAhZW5kcG9pbnQuY29udGFpbnMoImFtYXpvbmF3cy5jb20iLCBpZ25vcmVDYXNlID0gdHJ1ZSkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIFVSSS5wb3J0UGFydCgpOiBTdHJpbmcgewogICAgICAgICAgICByZXR1cm4gaWYgKHBvcnQgPiAwICYmICEoKHNjaGVtZSA9PSAiaHR0cCIgJiYgcG9ydCA9PSA4MCkgfHwgKHNjaGVtZSA9PSAiaHR0cHMiICYmIHBvcnQgPT0gNDQzKSkpIHsKICAgICAgICAgICAgICAgICI6JHBvcnQiCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAiIgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.lib.cloud
+
+import java.net.URI
+
+/**
+ * Keeps the stored S3 preferences compatible while accepting common pasted URLs.
+ */
+data class S3Config(
+    val endpoint: String,
+    val region: String,
+    val bucket: String,
+    val prefix: String,
+    val accessKey: String,
+    val secretKey: String,
+    val sessionToken: String?,
+    val pathStyle: Boolean?
+) {
+    private val parsed: ParsedAddress by lazy {
+        parseAddress(endpoint, bucket, region, pathStyle)
+    }
+
+    val normalizedEndpoint: String
+        get() = parsed.endpoint
+
+    val normalizedPrefix: String
+        get() {
+            val clean = prefix.trim().trim('/')
+            return if (clean.isBlank()) "" else "$clean/"
+        }
+
+    val normalizedBucket: String
+        get() = parsed.bucket
+
+    val normalizedRegion: String
+        get() = parsed.region
+
+    val usePathStyle: Boolean
+        get() = parsed.pathStyle
+
+    fun requireValid() {
+        require(endpoint.isNotBlank()) { "S3 endpoint not configured" }
+        require(normalizedRegion.isNotBlank()) { "S3 region not configured" }
+        require(normalizedBucket.isNotBlank()) { "S3 bucket not configured" }
+        require(accessKey.isNotBlank()) { "S3 access key not configured" }
+        require(secretKey.isNotBlank()) { "S3 secret key not configured" }
+    }
+
+    data class ParsedAddress(
+        val endpoint: String,
+        val bucket: String,
+        val region: String,
+        val pathStyle: Boolean
+    )
+
+    companion object {
+        fun parseAddress(
+            rawEndpoint: String,
+            rawBucket: String = "",
+            rawRegion: String = "",
+            rawPathStyle: Boolean? = null
+        ): ParsedAddress {
+            val endpoint = normalizeEndpoint(rawEndpoint)
+            val explicitBucket = rawBucket.trim().trim('/')
+            val uri = runCatching { URI(endpoint) }.getOrNull()
+                ?: return fallback(endpoint, explicitBucket, rawRegion, rawPathStyle)
+            val scheme = uri.scheme ?: "https"
+            val host = uri.host.orEmpty().lowercase()
+            val pathSegments = uri.path.orEmpty().split('/').filter { it.isNotBlank() }
+
+            if (host.equals("catalog.cloudflarestorage.com", ignoreCase = true) && pathSegments.size >= 2) {
+                return ParsedAddress(
+                    endpoint = "$scheme://${pathSegments[0]}.r2.cloudflarestorage.com",
+                    bucket = pathSegments[1],
+                    region = "auto",
+                    pathStyle = true
+                )
+            }
+
+            if (host.endsWith(".r2.cloudflarestorage.com", ignoreCase = true)) {
+                return ParsedAddress(
+                    endpoint = "$scheme://$host${uri.portPart()}",
+                    bucket = pathSegments.firstOrNull().orEmpty().ifBlank { explicitBucket },
+                    region = rawRegion.trim().takeUnless { it.isBlank() || it.equals("us-east-1", ignoreCase = true) } ?: "auto",
+                    pathStyle = rawPathStyle ?: true
+                )
+            }
+
+            parseAmazonVirtualHost(scheme, host, uri.portPart(), rawRegion, rawPathStyle)?.let { parsed ->
+                return parsed.copy(bucket = explicitBucket.ifBlank { parsed.bucket })
+            }
+
+            if (pathSegments.isNotEmpty()) {
+                return ParsedAddress(
+                    endpoint = "$scheme://$host${uri.portPart()}",
+                    bucket = pathSegments.first(),
+                    region = defaultRegion(rawRegion, endpoint),
+                    pathStyle = rawPathStyle ?: defaultPathStyle(endpoint)
+                )
+            }
+
+            return fallback(endpoint, explicitBucket, rawRegion, rawPathStyle)
+        }
+
+        private fun fallback(
+            endpoint: String,
+            bucket: String,
+            region: String,
+            pathStyle: Boolean?
+        ): ParsedAddress {
+            return ParsedAddress(
+                endpoint = endpoint,
+                bucket = bucket,
+                region = defaultRegion(region, endpoint),
+                pathStyle = pathStyle ?: defaultPathStyle(endpoint)
+            )
+        }
+
+        private fun parseAmazonVirtualHost(
+            scheme: String,
+            host: String,
+            portPart: String,
+            rawRegion: String,
+            rawPathStyle: Boolean?
+        ): ParsedAddress? {
+            val marker = ".s3"
+            val markerIndex = host.indexOf(marker, ignoreCase = true)
+            if (markerIndex <= 0 || !host.endsWith("amazonaws.com", ignoreCase = true)) return null
+            val bucket = host.substring(0, markerIndex)
+            val endpointHost = host.substring(markerIndex + 1)
+            val region = rawRegion.trim().ifBlank {
+                when {
+                    endpointHost.equals("s3.amazonaws.com", ignoreCase = true) -> "us-east-1"
+                    endpointHost.startsWith("s3.", ignoreCase = true) -> endpointHost.removePrefix("s3.").removeSuffix(".amazonaws.com")
+                    endpointHost.startsWith("s3-", ignoreCase = true) -> endpointHost.removePrefix("s3-").removeSuffix(".amazonaws.com")
+                    else -> "us-east-1"
+                }.ifBlank { "us-east-1" }
+            }
+            return ParsedAddress(
+                endpoint = "$scheme://$endpointHost$portPart",
+                bucket = bucket,
+                region = region,
+                pathStyle = rawPathStyle ?: false
+            )
+        }
+
+        private fun normalizeEndpoint(endpoint: String): String {
+            var value = endpoint.trim()
+            if (!value.startsWith("http://", true) && !value.startsWith("https://", true)) {
+                value = "https://$value"
+            }
+            return value.trimEnd('/')
+        }
+
+        private fun defaultRegion(region: String, endpoint: String): String {
+            return region.trim().ifBlank {
+                if (endpoint.contains("r2.cloudflarestorage.com", ignoreCase = true)) "auto" else "us-east-1"
+            }
+        }
+
+        private fun defaultPathStyle(endpoint: String): Boolean {
+            return !endpoint.contains("amazonaws.com", ignoreCase = true)
+        }
+
+        private fun URI.portPart(): String {
+            return if (port > 0 && !((scheme == "http" && port == 80) || (scheme == "https" && port == 443))) {
+                ":$port"
+            } else {
+                ""
+            }
+        }
+    }
+}

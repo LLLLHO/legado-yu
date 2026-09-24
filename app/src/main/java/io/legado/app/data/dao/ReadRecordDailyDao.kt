@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5zZXJ0CmltcG9ydCBhbmRyb2lkeC5yb29tLk9uQ29uZmxpY3RTdHJhdGVneQppbXBvcnQgYW5kcm9pZHgucm9vbS5RdWVyeQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJlYWRSZWNvcmREYWlseQoKQERhbwppbnRlcmZhY2UgUmVhZFJlY29yZERhaWx5RGFvIHsKCiAgICBAZ2V0OlF1ZXJ5KCJzZWxlY3QgKiBmcm9tIHJlYWRSZWNvcmREYWlseSBvcmRlciBieSBkYXRlIGRlc2MiKQogICAgdmFsIGFsbERlc2M6IExpc3Q8UmVhZFJlY29yZERhaWx5PgoKICAgIEBnZXQ6UXVlcnkoInNlbGVjdCBjb3VudCgqKSBmcm9tIHJlYWRSZWNvcmREYWlseSIpCiAgICB2YWwgY291bnQ6IEludAoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSByZWFkUmVjb3JkRGFpbHkgd2hlcmUgZGF0ZSA9IDpkYXRlIGxpbWl0IDEiKQogICAgZnVuIGdldChkYXRlOiBTdHJpbmcpOiBSZWFkUmVjb3JkRGFpbHk/CgogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LlJFUExBQ0UpCiAgICBmdW4gaW5zZXJ0KHZhcmFyZyByZWNvcmQ6IFJlYWRSZWNvcmREYWlseSkKCiAgICBAUXVlcnkoImRlbGV0ZSBmcm9tIHJlYWRSZWNvcmREYWlseSB3aGVyZSBkYXRlID0gOmRhdGUiKQogICAgZnVuIGRlbGV0ZShkYXRlOiBTdHJpbmcpCgogICAgQFF1ZXJ5KCJkZWxldGUgZnJvbSByZWFkUmVjb3JkRGFpbHkiKQogICAgZnVuIGNsZWFyKCkKfQo=
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import io.legado.app.data.entities.ReadRecordDaily
+
+@Dao
+interface ReadRecordDailyDao {
+
+    @get:Query("select * from readRecordDaily order by date desc")
+    val allDesc: List<ReadRecordDaily>
+
+    @get:Query("select count(*) from readRecordDaily")
+    val count: Int
+
+    @Query("select * from readRecordDaily where date = :date limit 1")
+    fun get(date: String): ReadRecordDaily?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg record: ReadRecordDaily)
+
+    @Query("delete from readRecordDaily where date = :date")
+    fun delete(date: String)
+
+    @Query("delete from readRecordDaily")
+    fun clear()
+}

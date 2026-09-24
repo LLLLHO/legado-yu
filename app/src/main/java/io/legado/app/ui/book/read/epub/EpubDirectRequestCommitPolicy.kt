@@ -1,1 +1,26 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBvYmplY3QgRXB1YkRpcmVjdFJlcXVlc3RDb21taXRQb2xpY3kgewoKICAgIGZ1biBvd25zQWN0aXZlTmF2aWdhdGlvbigKICAgICAgICByZXF1ZXN0U2VxOiBMb25nLAogICAgICAgIGN1cnJlbnRSZXF1ZXN0U2VxOiBMb25nLAogICAgICAgIGNhbGxiYWNrUmVxdWVzdFNlcTogTG9uZwogICAgKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHJlcXVlc3RTZXEgIT0gMEwgJiYKICAgICAgICAgICAgcmVxdWVzdFNlcSA9PSBjdXJyZW50UmVxdWVzdFNlcSAmJgogICAgICAgICAgICByZXF1ZXN0U2VxID09IGNhbGxiYWNrUmVxdWVzdFNlcQogICAgfQoKICAgIGZ1biBjYW5Db21taXQoCiAgICAgICAgcmVxdWVzdFNlcTogTG9uZywKICAgICAgICBjdXJyZW50UmVxdWVzdFNlcTogTG9uZywKICAgICAgICByZXF1ZXN0Qm9va1VybDogU3RyaW5nLAogICAgICAgIGN1cnJlbnRCb29rVXJsOiBTdHJpbmc/LAogICAgICAgIHVzZXNDb3JlOiBCb29sZWFuCiAgICApOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gdXNlc0NvcmUgJiYKICAgICAgICAgICAgcmVxdWVzdFNlcSA9PSBjdXJyZW50UmVxdWVzdFNlcSAmJgogICAgICAgICAgICByZXF1ZXN0Qm9va1VybCA9PSBjdXJyZW50Qm9va1VybAogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+internal object EpubDirectRequestCommitPolicy {
+
+    fun ownsActiveNavigation(
+        requestSeq: Long,
+        currentRequestSeq: Long,
+        callbackRequestSeq: Long
+    ): Boolean {
+        return requestSeq != 0L &&
+            requestSeq == currentRequestSeq &&
+            requestSeq == callbackRequestSeq
+    }
+
+    fun canCommit(
+        requestSeq: Long,
+        currentRequestSeq: Long,
+        requestBookUrl: String,
+        currentBookUrl: String?,
+        usesCore: Boolean
+    ): Boolean {
+        return usesCore &&
+            requestSeq == currentRequestSeq &&
+            requestBookUrl == currentBookUrl
+    }
+}

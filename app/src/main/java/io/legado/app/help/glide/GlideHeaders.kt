@@ -1,1 +1,11 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUKCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUubG9hZC5tb2RlbC5IZWFkZXJzCgpjbGFzcyBHbGlkZUhlYWRlcnMocHJpdmF0ZSB2YWwgaGVhZGVyczogTXV0YWJsZU1hcDxTdHJpbmcsIFN0cmluZz4pIDogSGVhZGVycyB7CgogICAgb3ZlcnJpZGUgZnVuIGdldEhlYWRlcnMoKTogTXV0YWJsZU1hcDxTdHJpbmcsIFN0cmluZz4gewogICAgICAgIHJldHVybiBoZWFkZXJzCiAgICB9Cgp9
+package io.legado.app.help.glide
+
+import com.bumptech.glide.load.model.Headers
+
+class GlideHeaders(private val headers: MutableMap<String, String>) : Headers {
+
+    override fun getHeaders(): MutableMap<String, String> {
+        return headers
+    }
+
+}

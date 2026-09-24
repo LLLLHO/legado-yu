@@ -1,1 +1,33 @@
-IyDjgIzpmIXor7szLjDjgI0gd2ViIOerr++8iOW3suaJk+WMhei/m+mYheivuzMuMO+8jOS4jeiDveiuvue9rklQ77yJCgrmnKznqIvluo/kuLrjgIzpmIXor7szLjDjgI3nmoTphY3lpZcgd2ViIOerr++8jOmcgOimgeS/neivgeaJi+acuuWSjOeUteiEkeWcqOWQjOS4gOWxgOWfn+e9keWGhe+8jOeEtuWQjuaJi+acuuerr+aJk+W8gCB3ZWIg5pyN5Yqh44CCCgp+fuWcqOe6v+WcsOWdgCBodHRwOi8vYWxhbnNreWNuLmdpdGVlLmlvL3ZpcC9yZWFkZXIvfn4KCiMjIOWFt+S9k+WunueOsAoK5L2/55SoIFZ1ZTMg5byA5Y+RCgojIyDlip/og73nibnmgKcKCi0g5pys5Zyw5a2Y5YKo6ZiF6K+76K6w5b2V5LiO6K6+572uCi0g6ZiF6K+75Li76aKY5YiH5o2iCi0g5aSc6Ze05qih5byPCi0g5a2X5Y+36LCD6IqCCi0g5a2X5L2T6LCD6IqCCi0g6ZiF6K+75a695bqm6LCD6IqCCgojIyDkvb/nlKjmlrnms5UKCmBgYHNoZWxsCnBucG0gaW5zdGFsbAoj5a6J6KOF6aG555uuCnBucG0gZGV2CiPlvIDlj5HmqKHlvI8KcG5wbSBidWlsZAoj5omT5YyFCnBucG0gbGludDpmaXgKI+agvOW8j+WMluS7o+eggQpgYGAKCi0g6LCD6K+V55qE5pe25YCZ5Y+v5Lul5L+u5pS5LmVudi5kZXZlbG9wbWVudOmHjOmdoueahOWcsOWdgOi/nuaOpeaJi+acuuerr+iwg+ivlQo=
+# 「阅读3.0」 web 端（已打包进阅读3.0，不能设置IP）
+
+本程序为「阅读3.0」的配套 web 端，需要保证手机和电脑在同一局域网内，然后手机端打开 web 服务。
+
+~~在线地址 http://alanskycn.gitee.io/vip/reader/~~
+
+## 具体实现
+
+使用 Vue3 开发
+
+## 功能特性
+
+- 本地存储阅读记录与设置
+- 阅读主题切换
+- 夜间模式
+- 字号调节
+- 字体调节
+- 阅读宽度调节
+
+## 使用方法
+
+```shell
+pnpm install
+#安装项目
+pnpm dev
+#开发模式
+pnpm build
+#打包
+pnpm lint:fix
+#格式化代码
+```
+
+- 调试的时候可以修改.env.development里面的地址连接手机端调试

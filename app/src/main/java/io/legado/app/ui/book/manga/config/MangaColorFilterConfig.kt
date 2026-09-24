@@ -1,1 +1,18 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EuY29uZmlnCgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCgpkYXRhIGNsYXNzIE1hbmdhQ29sb3JGaWx0ZXJDb25maWcoCiAgICB2YXIgcjogSW50ID0gMCwKICAgIHZhciBnOiBJbnQgPSAwLAogICAgdmFyIGI6IEludCA9IDAsCiAgICB2YXIgYTogSW50ID0gMCwKICAgIHZhciBsOiBJbnQgPSAwCikgewogICAgZnVuIHRvSnNvbigpOiBTdHJpbmcgewogICAgICAgIGlmIChyID09IDAgJiYgZyA9PSAwICYmIGIgPT0gMCAmJiBhID09IDAgJiYgbCA9PSAwKSB7CiAgICAgICAgICAgIHJldHVybiAiIgogICAgICAgIH0KICAgICAgICByZXR1cm4gR1NPTi50b0pzb24odGhpcykKICAgIH0KfQo=
+package io.legado.app.ui.book.manga.config
+
+import io.legado.app.utils.GSON
+
+data class MangaColorFilterConfig(
+    var r: Int = 0,
+    var g: Int = 0,
+    var b: Int = 0,
+    var a: Int = 0,
+    var l: Int = 0
+) {
+    fun toJson(): String {
+        if (r == 0 && g == 0 && b == 0 && a == 0 && l == 0) {
+            return ""
+        }
+        return GSON.toJson(this)
+    }
+}

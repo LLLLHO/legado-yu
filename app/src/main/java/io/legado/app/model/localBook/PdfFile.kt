@@ -1,1 +1,263 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vawoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLnBkZi5QZGZSZW5kZXJlcgppbXBvcnQgYW5kcm9pZC5vcy5QYXJjZWxGaWxlRGVzY3JpcHRvcgppbXBvcnQgYW5kcm9pZHguY29yZS5ncmFwaGljcy5jcmVhdGVCaXRtYXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5nZXRMb2NhbFVyaQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5GaWxlVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuU3lzdGVtVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuY29tcHJlc3NQcmVzZXJ2aW5nQWxwaGEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaXNDb250ZW50U2NoZW1lCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnByZWZlcnJlZENvdmVyRXh0ZW5zaW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnByaW50T25EZWJ1ZwppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uRmlsZUlucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLkZpbGVPdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uRmlsdGVySW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGtvdGxpbi5tYXRoLmNlaWwKCgpjbGFzcyBQZGZGaWxlKHZhciBib29rOiBCb29rKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IDogQmFzZUxvY2FsQm9va1BhcnNlIHsKICAgICAgICBwcml2YXRlIHZhciBwRmlsZTogUGRmRmlsZT8gPSBudWxsCgogICAgICAgIC8qKgogICAgICAgICAqIHBkZuWIhumhteWwuuWvuAogICAgICAgICAqLwogICAgICAgIGNvbnN0IHZhbCBQQUdFX1NJWkUgPSAxMAoKICAgICAgICBAU3luY2hyb25pemVkCiAgICAgICAgcHJpdmF0ZSBmdW4gZ2V0UEZpbGUoYm9vazogQm9vayk6IFBkZkZpbGUgewogICAgICAgICAgICBpZiAocEZpbGUgPT0gbnVsbCB8fCBwRmlsZT8uYm9vaz8uYm9va1VybCAhPSBib29rLmJvb2tVcmwpIHsKICAgICAgICAgICAgICAgIHBGaWxlID0gUGRmRmlsZShib29rKQogICAgICAgICAgICAgICAgcmV0dXJuIHBGaWxlISEKICAgICAgICAgICAgfQogICAgICAgICAgICBwRmlsZT8uYm9vayA9IGJvb2sKICAgICAgICAgICAgcmV0dXJuIHBGaWxlISEKICAgICAgICB9CgogICAgICAgIEBTeW5jaHJvbml6ZWQKICAgICAgICBvdmVycmlkZSBmdW4gdXBCb29rSW5mbyhib29rOiBCb29rKSB7CiAgICAgICAgICAgIGdldFBGaWxlKGJvb2spLnVwQm9va0luZm8oKQogICAgICAgIH0KCiAgICAgICAgQFN5bmNocm9uaXplZAogICAgICAgIG92ZXJyaWRlIGZ1biBnZXRDaGFwdGVyTGlzdChib29rOiBCb29rKTogQXJyYXlMaXN0PEJvb2tDaGFwdGVyPiB7CiAgICAgICAgICAgIHJldHVybiBnZXRQRmlsZShib29rKS5nZXRDaGFwdGVyTGlzdCgpCiAgICAgICAgfQoKICAgICAgICBAU3luY2hyb25pemVkCiAgICAgICAgb3ZlcnJpZGUgZnVuIGdldENvbnRlbnQoYm9vazogQm9vaywgY2hhcHRlcjogQm9va0NoYXB0ZXIpOiBTdHJpbmc/IHsKICAgICAgICAgICAgcmV0dXJuIGdldFBGaWxlKGJvb2spLmdldENvbnRlbnQoY2hhcHRlcikKICAgICAgICB9CgogICAgICAgIEBTeW5jaHJvbml6ZWQKICAgICAgICBvdmVycmlkZSBmdW4gZ2V0SW1hZ2UoYm9vazogQm9vaywgaHJlZjogU3RyaW5nKTogSW5wdXRTdHJlYW0/IHsKICAgICAgICAgICAgcmV0dXJuIGdldFBGaWxlKGJvb2spLmdldEltYWdlKGhyZWYpCiAgICAgICAgfQoKICAgIH0KCiAgICAvKioKICAgICAq5oyB5pyJ5byV55So77yM6YG/5YWN6KKr5Zue5pS2CiAgICAgKi8KICAgIHByaXZhdGUgdmFyIGZpbGVEZXNjcmlwdG9yOiBQYXJjZWxGaWxlRGVzY3JpcHRvcj8gPSBudWxsCiAgICBwcml2YXRlIHZhciBwZGZSZW5kZXJlcjogUGRmUmVuZGVyZXI/ID0gbnVsbAogICAgICAgIGdldCgpIHsKICAgICAgICAgICAgaWYgKGZpZWxkICE9IG51bGwgJiYgZmlsZURlc2NyaXB0b3IgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgcmV0dXJuIGZpZWxkCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZmllbGQgPSByZWFkUGRmKCkKICAgICAgICAgICAgcmV0dXJuIGZpZWxkCiAgICAgICAgfQoKICAgIGluaXQgewogICAgICAgIHVwQm9va0NvdmVyKHRydWUpCiAgICB9CgogICAgLyoqCiAgICAgKiDor7vlj5ZQREbmlofku7YKICAgICAqCiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIHJlYWRQZGYoKTogUGRmUmVuZGVyZXI/IHsKICAgICAgICB2YWwgdXJpID0gYm9vay5nZXRMb2NhbFVyaSgpCiAgICAgICAgaWYgKHVyaS5pc0NvbnRlbnRTY2hlbWUoKSkgewogICAgICAgICAgICBmaWxlRGVzY3JpcHRvciA9IGFwcEN0eC5jb250ZW50UmVzb2x2ZXIub3BlbkZpbGVEZXNjcmlwdG9yKHVyaSwgInIiKT8uYWxzbyB7CiAgICAgICAgICAgICAgICBwZGZSZW5kZXJlciA9IFBkZlJlbmRlcmVyKGl0KQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgZmlsZURlc2NyaXB0b3IgPQogICAgICAgICAgICAgICAgUGFyY2VsRmlsZURlc2NyaXB0b3Iub3BlbihGaWxlKHVyaS5wYXRoISEpLCBQYXJjZWxGaWxlRGVzY3JpcHRvci5NT0RFX1JFQURfT05MWSkKICAgICAgICAgICAgICAgICAgICA/LmFsc28gewogICAgICAgICAgICAgICAgICAgICAgICBwZGZSZW5kZXJlciA9IFBkZlJlbmRlcmVyKGl0KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHBkZlJlbmRlcmVyCiAgICB9CgogICAgLyoqCiAgICAgKiDlhbPpl61wZGbmlofku7YKICAgICAqCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGNsb3NlUGRmKCkgewogICAgICAgIHBkZlJlbmRlcmVyPy5jbG9zZSgpCiAgICAgICAgZmlsZURlc2NyaXB0b3I/LmNsb3NlKCkKICAgIH0KCgogICAgLyoqCiAgICAgKiDmuLLmn5NQREbpobXpnaIKICAgICAqIOagueaNrmluZGV45omT5byAcGRm6aG16Z2iLOW5tua4suafk+WIsEJpdG1hcAogICAgICoKICAgICAqIEBwYXJhbSByZW5kZXJlcgogICAgICogQHBhcmFtIGluZGV4CiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIG9wZW5QZGZQYWdlKHJlbmRlcmVyOiBQZGZSZW5kZXJlciwgaW5kZXg6IEludCk6IEJpdG1hcD8gewogICAgICAgIGlmIChpbmRleCA+PSByZW5kZXJlci5wYWdlQ291bnQpIHsKICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlbmRlcmVyLm9wZW5QYWdlKGluZGV4KS51c2UgeyBwYWdlIC0+CiAgICAgICAgICAgIGNyZWF0ZUJpdG1hcCgKICAgICAgICAgICAgICAgIFN5c3RlbVV0aWxzLnNjcmVlbldpZHRoUHgsCiAgICAgICAgICAgICAgICAoU3lzdGVtVXRpbHMuc2NyZWVuV2lkdGhQeC50b0RvdWJsZSgpICogcGFnZS5oZWlnaHQgLyBwYWdlLndpZHRoKS50b0ludCgpCiAgICAgICAgICAgICkuYXBwbHkgewogICAgICAgICAgICAgICAgdGhpcy5lcmFzZUNvbG9yKENvbG9yLldISVRFKQogICAgICAgICAgICAgICAgcGFnZS5yZW5kZXIodGhpcywgbnVsbCwgbnVsbCwgUGRmUmVuZGVyZXIuUGFnZS5SRU5ERVJfTU9ERV9GT1JfRElTUExBWSkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0Q29udGVudChjaGFwdGVyOiBCb29rQ2hhcHRlcik6IFN0cmluZz8gPQogICAgICAgIGlmIChwZGZSZW5kZXJlciA9PSBudWxsKSB7CiAgICAgICAgICAgIG51bGwKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBwZGZSZW5kZXJlcj8ubGV0IHsgcmVuZGVyZXIgLT4KCiAgICAgICAgICAgICAgICBidWlsZFN0cmluZyB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHN0YXJ0ID0gY2hhcHRlci5pbmRleCAqIFBBR0VfU0laRQogICAgICAgICAgICAgICAgICAgIHZhbCBlbmQgPSAoKGNoYXB0ZXIuaW5kZXggKyAxKSAqIFBBR0VfU0laRSkuY29lcmNlQXRNb3N0KHJlbmRlcmVyLnBhZ2VDb3VudCkKICAgICAgICAgICAgICAgICAgICAoc3RhcnQgdW50aWwgZW5kKS5mb3JFYWNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgYXBwZW5kKCI8aW1nIHNyYz0iKS5hcHBlbmQoJyInKS5hcHBlbmQoaXQpLmFwcGVuZCgnIicpLmFwcGVuZCgiID4iKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmFwcGVuZCgnXG4nKQogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICB9CiAgICAgICAgfQoKCiAgICBwcml2YXRlIGZ1biBnZXRJbWFnZShocmVmOiBTdHJpbmcpOiBJbnB1dFN0cmVhbT8gewogICAgICAgIGlmIChwZGZSZW5kZXJlciA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICB2YWwgaW5kZXggPSBocmVmLnRvSW50KCkKICAgICAgICAgICAgdmFsIGJpdG1hcCA9IG9wZW5QZGZQYWdlKHBkZlJlbmRlcmVyISEsIGluZGV4KQogICAgICAgICAgICBpZiAoYml0bWFwICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIGJpdG1hcC50b1RlbXBKcGVnSW5wdXRTdHJlYW0oKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgbnVsbAogICAgICAgICAgICB9CgogICAgICAgIH0gY2F0Y2ggKF86IEV4Y2VwdGlvbikgewogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBCaXRtYXAudG9UZW1wSnBlZ0lucHV0U3RyZWFtKCk6IElucHV0U3RyZWFtIHsKICAgICAgICB2YWwgZmlsZSA9IEZpbGUuY3JlYXRlVGVtcEZpbGUoInBkZl9wYWdlXyIsICIuanBnIiwgYXBwQ3R4LmNhY2hlRGlyKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIEZpbGVPdXRwdXRTdHJlYW0oZmlsZSkudXNlIHsgb3V0cHV0IC0+CiAgICAgICAgICAgICAgICBjaGVjayhjb21wcmVzcyhCaXRtYXAuQ29tcHJlc3NGb3JtYXQuSlBFRywgOTAsIG91dHB1dCkpIHsKICAgICAgICAgICAgICAgICAgICAiUERGIHBhZ2UgaW1hZ2UgY29tcHJlc3MgZmFpbGVkIgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBpbnB1dCA9IEZpbGVJbnB1dFN0cmVhbShmaWxlKQogICAgICAgICAgICByZXR1cm4gb2JqZWN0IDogRmlsdGVySW5wdXRTdHJlYW0oaW5wdXQpIHsKICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpIHsKICAgICAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgICAgICBzdXBlci5jbG9zZSgpCiAgICAgICAgICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgZmlsZS5kZWxldGUoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGU6IFRocm93YWJsZSkgewogICAgICAgICAgICBmaWxlLmRlbGV0ZSgpCiAgICAgICAgICAgIHRocm93IGUKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBpZiAoIWlzUmVjeWNsZWQpIHJlY3ljbGUoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXRDaGFwdGVyTGlzdCgpOiBBcnJheUxpc3Q8Qm9va0NoYXB0ZXI+IHsKICAgICAgICB2YWwgY2hhcHRlckxpc3QgPSBBcnJheUxpc3Q8Qm9va0NoYXB0ZXI+KCkKCiAgICAgICAgcGRmUmVuZGVyZXI/LmxldCB7IHJlbmRlcmVyIC0+CiAgICAgICAgICAgIGlmIChyZW5kZXJlci5wYWdlQ291bnQgPiAwKSB7CiAgICAgICAgICAgICAgICB2YWwgY2hhcHRlckNvdW50ID0gY2VpbCgocmVuZGVyZXIucGFnZUNvdW50LnRvRG91YmxlKCkgLyBQQUdFX1NJWkUpKS50b0ludCgpCiAgICAgICAgICAgICAgICAoMCB1bnRpbCBjaGFwdGVyQ291bnQpLmZvckVhY2ggewogICAgICAgICAgICAgICAgICAgIHZhbCBjaGFwdGVyID0gQm9va0NoYXB0ZXIoKQogICAgICAgICAgICAgICAgICAgIGNoYXB0ZXIuaW5kZXggPSBpdAogICAgICAgICAgICAgICAgICAgIGNoYXB0ZXIuYm9va1VybCA9IGJvb2suYm9va1VybAogICAgICAgICAgICAgICAgICAgIGNoYXB0ZXIudGl0bGUgPSAi5YiG5q61XyR7aXR9IgogICAgICAgICAgICAgICAgICAgIGNoYXB0ZXIudXJsID0gInBkZl8ke2l0fSIKICAgICAgICAgICAgICAgICAgICBjaGFwdGVyTGlzdC5hZGQoY2hhcHRlcikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gY2hhcHRlckxpc3QKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cEJvb2tDb3ZlcihmYXN0Q2hlY2s6IEJvb2xlYW4gPSBmYWxzZSkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHBkZlJlbmRlcmVyPy5sZXQgeyByZW5kZXJlciAtPgogICAgICAgICAgICAgICAgaWYgKGJvb2suY292ZXJVcmwuaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgYm9vay5jb3ZlclVybCA9IExvY2FsQm9vay5maW5kQ292ZXJQYXRoKGJvb2spID86IExvY2FsQm9vay5nZXRDb3ZlclBhdGgoYm9vaykKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChmYXN0Q2hlY2sgJiYgRmlsZShib29rLmNvdmVyVXJsISEpLmV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBvcGVuUGRmUGFnZShyZW5kZXJlciwgMCk/LmxldCB7IGNvdmVyIC0+CiAgICAgICAgICAgICAgICAgICAgdmFsIGNvdmVyUGF0aCA9IExvY2FsQm9vay5yZXNvbHZlQ292ZXJQYXRoKGJvb2ssIGNvdmVyLnByZWZlcnJlZENvdmVyRXh0ZW5zaW9uKCkpCiAgICAgICAgICAgICAgICAgICAgYm9vay5jb3ZlclVybCA9IGNvdmVyUGF0aAogICAgICAgICAgICAgICAgICAgIEZpbGVPdXRwdXRTdHJlYW0oRmlsZVV0aWxzLmNyZWF0ZUZpbGVJZk5vdEV4aXN0KGNvdmVyUGF0aCkpLnVzZSB7IG91dCAtPgogICAgICAgICAgICAgICAgICAgICAgICBjb3Zlci5jb21wcmVzc1ByZXNlcnZpbmdBbHBoYShvdXQsIDkwKQogICAgICAgICAgICAgICAgICAgICAgICBvdXQuZmx1c2goKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBBcHBMb2cucHV0KCLliqDovb3kuabnsY3lsIHpnaLlpLHotKVcbiR7ZS5sb2NhbGl6ZWRNZXNzYWdlfSIsIGUpCiAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBCb29rSW5mbygpIHsKICAgICAgICBpZiAocGRmUmVuZGVyZXIgPT0gbnVsbCkgewogICAgICAgICAgICBwRmlsZSA9IG51bGwKICAgICAgICAgICAgYm9vay5pbnRybyA9ICLkuabnsY3lr7zlhaXlvILluLgiCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdXBCb29rQ292ZXIoKQogICAgICAgICAgICBpZiAoYm9vay5uYW1lLmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgYm9vay5uYW1lID0gYm9vay5vcmlnaW5OYW1lLnJlcGxhY2UoIi5wZGYiLCAiIikKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICB9CgogICAgcHJvdGVjdGVkIGZ1biBmaW5hbGl6ZSgpIHsKICAgICAgICBjbG9zZVBkZigpCiAgICB9Cn0K
+package io.legado.app.model.localBook
+
+import android.graphics.Bitmap
+import android.graphics.Color
+import android.graphics.pdf.PdfRenderer
+import android.os.ParcelFileDescriptor
+import androidx.core.graphics.createBitmap
+import io.legado.app.constant.AppLog
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.help.book.getLocalUri
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.SystemUtils
+import io.legado.app.utils.compressPreservingAlpha
+import io.legado.app.utils.isContentScheme
+import io.legado.app.utils.preferredCoverExtension
+import io.legado.app.utils.printOnDebug
+import splitties.init.appCtx
+import java.io.File
+import java.io.FileInputStream
+import java.io.FileOutputStream
+import java.io.FilterInputStream
+import java.io.InputStream
+import kotlin.math.ceil
+
+
+class PdfFile(var book: Book) {
+    companion object : BaseLocalBookParse {
+        private var pFile: PdfFile? = null
+
+        /**
+         * pdf分页尺寸
+         */
+        const val PAGE_SIZE = 10
+
+        @Synchronized
+        private fun getPFile(book: Book): PdfFile {
+            if (pFile == null || pFile?.book?.bookUrl != book.bookUrl) {
+                pFile = PdfFile(book)
+                return pFile!!
+            }
+            pFile?.book = book
+            return pFile!!
+        }
+
+        @Synchronized
+        override fun upBookInfo(book: Book) {
+            getPFile(book).upBookInfo()
+        }
+
+        @Synchronized
+        override fun getChapterList(book: Book): ArrayList<BookChapter> {
+            return getPFile(book).getChapterList()
+        }
+
+        @Synchronized
+        override fun getContent(book: Book, chapter: BookChapter): String? {
+            return getPFile(book).getContent(chapter)
+        }
+
+        @Synchronized
+        override fun getImage(book: Book, href: String): InputStream? {
+            return getPFile(book).getImage(href)
+        }
+
+    }
+
+    /**
+     *持有引用，避免被回收
+     */
+    private var fileDescriptor: ParcelFileDescriptor? = null
+    private var pdfRenderer: PdfRenderer? = null
+        get() {
+            if (field != null && fileDescriptor != null) {
+                return field
+            }
+            field = readPdf()
+            return field
+        }
+
+    init {
+        upBookCover(true)
+    }
+
+    /**
+     * 读取PDF文件
+     *
+     * @return
+     */
+    private fun readPdf(): PdfRenderer? {
+        val uri = book.getLocalUri()
+        if (uri.isContentScheme()) {
+            fileDescriptor = appCtx.contentResolver.openFileDescriptor(uri, "r")?.also {
+                pdfRenderer = PdfRenderer(it)
+            }
+        } else {
+            fileDescriptor =
+                ParcelFileDescriptor.open(File(uri.path!!), ParcelFileDescriptor.MODE_READ_ONLY)
+                    ?.also {
+                        pdfRenderer = PdfRenderer(it)
+                    }
+        }
+        return pdfRenderer
+    }
+
+    /**
+     * 关闭pdf文件
+     *
+     */
+    private fun closePdf() {
+        pdfRenderer?.close()
+        fileDescriptor?.close()
+    }
+
+
+    /**
+     * 渲染PDF页面
+     * 根据index打开pdf页面,并渲染到Bitmap
+     *
+     * @param renderer
+     * @param index
+     * @return
+     */
+    private fun openPdfPage(renderer: PdfRenderer, index: Int): Bitmap? {
+        if (index >= renderer.pageCount) {
+            return null
+        }
+        return renderer.openPage(index).use { page ->
+            createBitmap(
+                SystemUtils.screenWidthPx,
+                (SystemUtils.screenWidthPx.toDouble() * page.height / page.width).toInt()
+            ).apply {
+                this.eraseColor(Color.WHITE)
+                page.render(this, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
+            }
+        }
+
+    }
+
+    private fun getContent(chapter: BookChapter): String? =
+        if (pdfRenderer == null) {
+            null
+        } else {
+            pdfRenderer?.let { renderer ->
+
+                buildString {
+                    val start = chapter.index * PAGE_SIZE
+                    val end = ((chapter.index + 1) * PAGE_SIZE).coerceAtMost(renderer.pageCount)
+                    (start until end).forEach {
+                        append("<img src=").append('"').append(it).append('"').append(" >")
+                            .append('\n')
+                    }
+
+                }
+
+            }
+        }
+
+
+    private fun getImage(href: String): InputStream? {
+        if (pdfRenderer == null) {
+            return null
+        }
+        return try {
+            val index = href.toInt()
+            val bitmap = openPdfPage(pdfRenderer!!, index)
+            if (bitmap != null) {
+                bitmap.toTempJpegInputStream()
+            } else {
+                null
+            }
+
+        } catch (_: Exception) {
+            return null
+        }
+    }
+
+    private fun Bitmap.toTempJpegInputStream(): InputStream {
+        val file = File.createTempFile("pdf_page_", ".jpg", appCtx.cacheDir)
+        try {
+            FileOutputStream(file).use { output ->
+                check(compress(Bitmap.CompressFormat.JPEG, 90, output)) {
+                    "PDF page image compress failed"
+                }
+            }
+            val input = FileInputStream(file)
+            return object : FilterInputStream(input) {
+                override fun close() {
+                    try {
+                        super.close()
+                    } finally {
+                        file.delete()
+                    }
+                }
+            }
+        } catch (e: Throwable) {
+            file.delete()
+            throw e
+        } finally {
+            if (!isRecycled) recycle()
+        }
+    }
+
+    private fun getChapterList(): ArrayList<BookChapter> {
+        val chapterList = ArrayList<BookChapter>()
+
+        pdfRenderer?.let { renderer ->
+            if (renderer.pageCount > 0) {
+                val chapterCount = ceil((renderer.pageCount.toDouble() / PAGE_SIZE)).toInt()
+                (0 until chapterCount).forEach {
+                    val chapter = BookChapter()
+                    chapter.index = it
+                    chapter.bookUrl = book.bookUrl
+                    chapter.title = "分段_${it}"
+                    chapter.url = "pdf_${it}"
+                    chapterList.add(chapter)
+                }
+            }
+        }
+        return chapterList
+    }
+
+    private fun upBookCover(fastCheck: Boolean = false) {
+        try {
+            pdfRenderer?.let { renderer ->
+                if (book.coverUrl.isNullOrEmpty()) {
+                    book.coverUrl = LocalBook.findCoverPath(book) ?: LocalBook.getCoverPath(book)
+                }
+                if (fastCheck && File(book.coverUrl!!).exists()) {
+                    return
+                }
+                openPdfPage(renderer, 0)?.let { cover ->
+                    val coverPath = LocalBook.resolveCoverPath(book, cover.preferredCoverExtension())
+                    book.coverUrl = coverPath
+                    FileOutputStream(FileUtils.createFileIfNotExist(coverPath)).use { out ->
+                        cover.compressPreservingAlpha(out, 90)
+                        out.flush()
+                    }
+                }
+            }
+        } catch (e: Exception) {
+            AppLog.put("加载书籍封面失败\n${e.localizedMessage}", e)
+            e.printOnDebug()
+        }
+    }
+
+    private fun upBookInfo() {
+        if (pdfRenderer == null) {
+            pFile = null
+            book.intro = "书籍导入异常"
+        } else {
+            upBookCover()
+            if (book.name.isEmpty()) {
+                book.name = book.originName.replace(".pdf", "")
+            }
+        }
+
+    }
+
+    protected fun finalize() {
+        closePdf()
+    }
+}

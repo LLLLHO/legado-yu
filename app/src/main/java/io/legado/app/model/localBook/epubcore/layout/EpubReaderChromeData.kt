@@ -1,1 +1,22 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQKCi8qKiBQYWdlLXNwZWNpZmljIHZhbHVlcyByZW5kZXJlZCBpbnRvIHRoZSBmaXhlZC1zaXplIHJlYWRlciBjaHJvbWUgbm9kZXMuICovCmRhdGEgY2xhc3MgRXB1YlJlYWRlckNocm9tZURhdGEoCiAgICB2YWwgYm9va05hbWU6IFN0cmluZyA9ICIiLAogICAgdmFsIGNoYXB0ZXJUaXRsZTogU3RyaW5nID0gIiIsCiAgICB2YWwgcGFnZUxhYmVsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBwcm9ncmVzc0xhYmVsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjaGFwdGVyUHJvZ3Jlc3NMYWJlbDogU3RyaW5nID0gIiIsCiAgICB2YWwgdGltZUxhYmVsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBiYXR0ZXJ5TGFiZWw6IFN0cmluZyA9ICIiLAogICAgdmFsIGJhdHRlcnlQZXJjZW50YWdlTGFiZWw6IFN0cmluZyA9ICIiLAogICAgdmFsIGhlYWRlckxlZnQ6IFN0cmluZyA9ICIiLAogICAgdmFsIGhlYWRlckNlbnRlcjogU3RyaW5nID0gIiIsCiAgICB2YWwgaGVhZGVyUmlnaHQ6IFN0cmluZyA9ICIiLAogICAgdmFsIGZvb3RlckxlZnQ6IFN0cmluZyA9ICIiLAogICAgdmFsIGZvb3RlckNlbnRlcjogU3RyaW5nID0gIiIsCiAgICB2YWwgZm9vdGVyUmlnaHQ6IFN0cmluZyA9ICIiLAogICAgdmFsIGNoYXB0ZXJDb3VudDogSW50ID0gMCwKICAgIHZhbCBjaGFwdGVyRmlyc3RQYWdlOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgY29udGVudFJldmlzaW9uOiBMb25nID0gMEwKKQo=
+package io.legado.app.model.localBook.epubcore.layout
+
+/** Page-specific values rendered into the fixed-size reader chrome nodes. */
+data class EpubReaderChromeData(
+    val bookName: String = "",
+    val chapterTitle: String = "",
+    val pageLabel: String = "",
+    val progressLabel: String = "",
+    val chapterProgressLabel: String = "",
+    val timeLabel: String = "",
+    val batteryLabel: String = "",
+    val batteryPercentageLabel: String = "",
+    val headerLeft: String = "",
+    val headerCenter: String = "",
+    val headerRight: String = "",
+    val footerLeft: String = "",
+    val footerCenter: String = "",
+    val footerRight: String = "",
+    val chapterCount: Int = 0,
+    val chapterFirstPage: Boolean = false,
+    val contentRevision: Long = 0L
+)

@@ -1,1 +1,53 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jcm9uZXQKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uUmVxdWlyZXNBcGkKaW1wb3J0IG9raHR0cDMuQ2FsbAppbXBvcnQgb2todHRwMy5SZXF1ZXN0CmltcG9ydCBva2h0dHAzLlJlc3BvbnNlCmltcG9ydCBvcmcuY2hyb21pdW0ubmV0LlVybFJlcXVlc3QKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkNvbXBsZXRhYmxlRnV0dXJlCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5UaW1lVW5pdAoKQFN1cHByZXNzTGludCgiT2Jzb2xldGVTZGtJbnQiKQpAS2VlcApAUmVxdWlyZXNBcGkoYXBpID0gQnVpbGQuVkVSU0lPTl9DT0RFUy5OKQpjbGFzcyBOZXdDYWxsQmFjayhvcmlnaW5hbFJlcXVlc3Q6IFJlcXVlc3QsIG1DYWxsOiBDYWxsLCByZWFkVGltZW91dE1pbGxpczogSW50KSA6CiAgICBBYnNDYWxsQmFjayhvcmlnaW5hbFJlcXVlc3QsIG1DYWxsLCByZWFkVGltZW91dE1pbGxpcykgewoKICAgIHByaXZhdGUgdmFsIHJlc3BvbnNlRnV0dXJlID0gQ29tcGxldGFibGVGdXR1cmU8UmVzcG9uc2U+KCkKCiAgICBAVGhyb3dzKElPRXhjZXB0aW9uOjpjbGFzcykKICAgIG92ZXJyaWRlIGZ1biB3YWl0Rm9yRG9uZSh1cmxSZXF1ZXN0OiBVcmxSZXF1ZXN0KTogUmVzcG9uc2UgewogICAgICAgIHVybFJlcXVlc3Quc3RhcnQoKQogICAgICAgIHN0YXJ0Q2hlY2tDYW5jZWxKb2IodXJsUmVxdWVzdCkKICAgICAgICAvL0RlYnVnTG9nLmkoamF2YUNsYXNzLnNpbXBsZU5hbWUsICJzdGFydCAke29yaWdpbmFsUmVxdWVzdC5tZXRob2R9ICR7b3JpZ2luYWxSZXF1ZXN0LnVybH0iKQogICAgICAgIHJldHVybiBpZiAobUNhbGwudGltZW91dCgpLnRpbWVvdXROYW5vcygpID4gMCkgewogICAgICAgICAgICByZXNwb25zZUZ1dHVyZS5nZXQobUNhbGwudGltZW91dCgpLnRpbWVvdXROYW5vcygpLCBUaW1lVW5pdC5OQU5PU0VDT05EUykKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZXR1cm4gcmVzcG9uc2VGdXR1cmUuZ2V0KCkKICAgICAgICB9CgogICAgfQoKICAgIC8qKgogICAgICog5b2T5Y+R55Sf6ZSZ6K+v5pe277yM6YCa55+l5a2Q57G757uI5q2i6Zi75aGe5oqb5Ye66ZSZ6K+vCiAgICAgKiBAcGFyYW0gZXJyb3IKICAgICAqLwogICAgb3ZlcnJpZGUgZnVuIG9uRXJyb3IoZXJyb3I6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgcmVzcG9uc2VGdXR1cmUuY29tcGxldGVFeGNlcHRpb25hbGx5KGVycm9yKQogICAgfQoKICAgIC8qKgogICAgICog6K+35rGC5oiQ5Yqf5ZCO77yM6YCa55+l5a2Q57G757uT5p2f6Zi75aGe77yM6L+U5ZuecmVzcG9uc2UKICAgICAqIEBwYXJhbSByZXNwb25zZQogICAgICovCiAgICBvdmVycmlkZSBmdW4gb25TdWNjZXNzKHJlc3BvbnNlOiBSZXNwb25zZSkgewogICAgICAgIHJlc3BvbnNlRnV0dXJlLmNvbXBsZXRlKHJlc3BvbnNlKQogICAgfQoKCn0=
+package io.legado.app.lib.cronet
+
+import android.annotation.SuppressLint
+import android.os.Build
+import androidx.annotation.Keep
+import androidx.annotation.RequiresApi
+import okhttp3.Call
+import okhttp3.Request
+import okhttp3.Response
+import org.chromium.net.UrlRequest
+import java.io.IOException
+import java.util.concurrent.CompletableFuture
+import java.util.concurrent.TimeUnit
+
+@SuppressLint("ObsoleteSdkInt")
+@Keep
+@RequiresApi(api = Build.VERSION_CODES.N)
+class NewCallBack(originalRequest: Request, mCall: Call, readTimeoutMillis: Int) :
+    AbsCallBack(originalRequest, mCall, readTimeoutMillis) {
+
+    private val responseFuture = CompletableFuture<Response>()
+
+    @Throws(IOException::class)
+    override fun waitForDone(urlRequest: UrlRequest): Response {
+        urlRequest.start()
+        startCheckCancelJob(urlRequest)
+        //DebugLog.i(javaClass.simpleName, "start ${originalRequest.method} ${originalRequest.url}")
+        return if (mCall.timeout().timeoutNanos() > 0) {
+            responseFuture.get(mCall.timeout().timeoutNanos(), TimeUnit.NANOSECONDS)
+        } else {
+            return responseFuture.get()
+        }
+
+    }
+
+    /**
+     * 当发生错误时，通知子类终止阻塞抛出错误
+     * @param error
+     */
+    override fun onError(error: IOException) {
+        responseFuture.completeExceptionally(error)
+    }
+
+    /**
+     * 请求成功后，通知子类结束阻塞，返回response
+     * @param response
+     */
+    override fun onSuccess(response: Response) {
+        responseFuture.complete(response)
+    }
+
+
+}

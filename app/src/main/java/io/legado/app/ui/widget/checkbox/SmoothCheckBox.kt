@@ -1,1 +1,328 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jaGVja2JveAoKaW1wb3J0IGFuZHJvaWQuYW5pbWF0aW9uLlZhbHVlQW5pbWF0b3IKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLioKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuYW5pbWF0aW9uLkxpbmVhckludGVycG9sYXRvcgppbXBvcnQgYW5kcm9pZC53aWRnZXQuQ2hlY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb3JlLnZpZXcucG9zdERlbGF5ZWQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuVGhlbWVTdG9yZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudGhlbWVNdXRlZENvbG9yT3JEZWZhdWx0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRwVG9QeAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRDb21wYXRDb2xvcgppbXBvcnQga290bGluLm1hdGgubWluCmltcG9ydCBrb3RsaW4ubWF0aC5wb3cKaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9JbnQKaW1wb3J0IGtvdGxpbi5tYXRoLnNxcnQKCmNsYXNzIFNtb290aENoZWNrQm94IEBKdm1PdmVybG9hZHMgY29uc3RydWN0b3IoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgYXR0cnM6IEF0dHJpYnV0ZVNldD8gPSBudWxsCikgOiBWaWV3KGNvbnRleHQsIGF0dHJzKSwgQ2hlY2thYmxlIHsKICAgIHByaXZhdGUgdmFyIG1QYWludDogUGFpbnQKICAgIHByaXZhdGUgdmFyIG1UaWNrUGFpbnQ6IFBhaW50CiAgICBwcml2YXRlIHZhciBtRmxvb3JQYWludDogUGFpbnQKICAgIHByaXZhdGUgdmFyIG1UaWNrUG9pbnRzOiBBcnJheTxQb2ludD4KICAgIHByaXZhdGUgdmFyIG1DZW50ZXJQb2ludDogUG9pbnQKICAgIHByaXZhdGUgdmFyIG1UaWNrUGF0aDogUGF0aAogICAgcHJpdmF0ZSB2YXIgbUxlZnRMaW5lRGlzdGFuY2UgPSAwZgogICAgcHJpdmF0ZSB2YXIgbVJpZ2h0TGluZURpc3RhbmNlID0gMGYKICAgIHByaXZhdGUgdmFyIG1EcmV3RGlzdGFuY2UgPSAwZgogICAgcHJpdmF0ZSB2YXIgbVNjYWxlVmFsID0gMS4wZgogICAgcHJpdmF0ZSB2YXIgbUZsb29yU2NhbGUgPSAxLjBmCiAgICBwcml2YXRlIHZhciBtV2lkdGggPSAwCiAgICBwcml2YXRlIHZhciBtQW5pbUR1cmF0aW9uID0gMAogICAgcHJpdmF0ZSB2YXIgbVN0cm9rZVdpZHRoID0gMAogICAgcHJpdmF0ZSB2YXIgbUNoZWNrZWRDb2xvciA9IDAKICAgIHByaXZhdGUgdmFyIG1VbkNoZWNrZWRDb2xvciA9IDAKICAgIHByaXZhdGUgdmFyIG1GbG9vckNvbG9yID0gMAogICAgcHJpdmF0ZSB2YXIgbUZsb29yVW5DaGVja2VkQ29sb3IgPSAwCiAgICBwcml2YXRlIHZhciBtQ2hlY2tlZCA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBtVGlja0RyYXdpbmcgPSBmYWxzZQogICAgdmFyIG9uQ2hlY2tlZENoYW5nZUxpc3RlbmVyOiAoKGNoZWNrQm94OiBTbW9vdGhDaGVja0JveCwgaXNDaGVja2VkOiBCb29sZWFuKSAtPiBVbml0KT8gPSBudWxsCgogICAgaW5pdCB7CiAgICAgICAgdmFsIHRhID0gY29udGV4dC5vYnRhaW5TdHlsZWRBdHRyaWJ1dGVzKGF0dHJzLCBSLnN0eWxlYWJsZS5TbW9vdGhDaGVja0JveCkKICAgICAgICB2YXIgdGlja0NvbG9yID0gVGhlbWVTdG9yZS5hY2NlbnRDb2xvcihjb250ZXh0KQogICAgICAgIG1DaGVja2VkQ29sb3IgPSBjb250ZXh0LnRoZW1lTXV0ZWRDb2xvck9yRGVmYXVsdCgpCiAgICAgICAgbVVuQ2hlY2tlZENvbG9yID0gY29udGV4dC50aGVtZU11dGVkQ29sb3JPckRlZmF1bHQoKQogICAgICAgIG1GbG9vckNvbG9yID0gY29udGV4dC5nZXRDb21wYXRDb2xvcihSLmNvbG9yLnRyYW5zcGFyZW50MzApCiAgICAgICAgdGlja0NvbG9yID0gdGEuZ2V0Q29sb3IoUi5zdHlsZWFibGUuU21vb3RoQ2hlY2tCb3hfY29sb3JfdGljaywgdGlja0NvbG9yKQogICAgICAgIG1BbmltRHVyYXRpb24gPSB0YS5nZXRJbnQoUi5zdHlsZWFibGUuU21vb3RoQ2hlY2tCb3hfZHVyYXRpb24sIERFRl9BTklNX0RVUkFUSU9OKQogICAgICAgIG1GbG9vckNvbG9yID0gdGEuZ2V0Q29sb3IoUi5zdHlsZWFibGUuU21vb3RoQ2hlY2tCb3hfY29sb3JfdW5jaGVja2VkX3N0cm9rZSwgbUZsb29yQ29sb3IpCiAgICAgICAgbUNoZWNrZWRDb2xvciA9IHRhLmdldENvbG9yKFIuc3R5bGVhYmxlLlNtb290aENoZWNrQm94X2NvbG9yX2NoZWNrZWQsIG1DaGVja2VkQ29sb3IpCiAgICAgICAgbVVuQ2hlY2tlZENvbG9yID0gdGEuZ2V0Q29sb3IoUi5zdHlsZWFibGUuU21vb3RoQ2hlY2tCb3hfY29sb3JfdW5jaGVja2VkLCBtVW5DaGVja2VkQ29sb3IpCiAgICAgICAgbVN0cm9rZVdpZHRoID0gdGEuZ2V0RGltZW5zaW9uUGl4ZWxTaXplKFIuc3R5bGVhYmxlLlNtb290aENoZWNrQm94X3N0cm9rZV93aWR0aCwgMCkKICAgICAgICB0YS5yZWN5Y2xlKCkKICAgICAgICBtRmxvb3JVbkNoZWNrZWRDb2xvciA9IG1GbG9vckNvbG9yCiAgICAgICAgbVRpY2tQYWludCA9IFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykKICAgICAgICBtVGlja1BhaW50LnN0eWxlID0gUGFpbnQuU3R5bGUuU1RST0tFCiAgICAgICAgbVRpY2tQYWludC5zdHJva2VDYXAgPSBQYWludC5DYXAuUk9VTkQKICAgICAgICBtVGlja1BhaW50LmNvbG9yID0gdGlja0NvbG9yCiAgICAgICAgbUZsb29yUGFpbnQgPSBQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpCiAgICAgICAgbUZsb29yUGFpbnQuc3R5bGUgPSBQYWludC5TdHlsZS5GSUxMCiAgICAgICAgbUZsb29yUGFpbnQuY29sb3IgPSBtRmxvb3JDb2xvcgogICAgICAgIG1QYWludCA9IFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykKICAgICAgICBtUGFpbnQuc3R5bGUgPSBQYWludC5TdHlsZS5GSUxMCiAgICAgICAgbVBhaW50LmNvbG9yID0gbUNoZWNrZWRDb2xvcgogICAgICAgIG1UaWNrUGF0aCA9IFBhdGgoKQogICAgICAgIG1DZW50ZXJQb2ludCA9IFBvaW50KCkKICAgICAgICBtVGlja1BvaW50cyA9IGFycmF5T2YoUG9pbnQoKSwgUG9pbnQoKSwgUG9pbnQoKSkKICAgICAgICBzZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICB0b2dnbGUoKQogICAgICAgICAgICBtVGlja0RyYXdpbmcgPSBmYWxzZQogICAgICAgICAgICBtRHJld0Rpc3RhbmNlID0gMGYKICAgICAgICAgICAgaWYgKGlzQ2hlY2tlZCkgewogICAgICAgICAgICAgICAgc3RhcnRDaGVja2VkQW5pbWF0aW9uKCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHN0YXJ0VW5DaGVja2VkQW5pbWF0aW9uKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gaXNDaGVja2VkKCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBtQ2hlY2tlZAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRDaGVja2VkKGNoZWNrZWQ6IEJvb2xlYW4pIHsKICAgICAgICBtQ2hlY2tlZCA9IGNoZWNrZWQKICAgICAgICByZXNldCgpCiAgICAgICAgaW52YWxpZGF0ZSgpCiAgICAgICAgb25DaGVja2VkQ2hhbmdlTGlzdGVuZXI/Lmludm9rZSh0aGlzQFNtb290aENoZWNrQm94LCBtQ2hlY2tlZCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gdG9nZ2xlKCkgewogICAgICAgIHRoaXMuaXNDaGVja2VkID0gIWlzQ2hlY2tlZAogICAgfQoKICAgIC8qKgogICAgICogY2hlY2tlZCB3aXRoIGFuaW1hdGlvbgogICAgICoKICAgICAqIEBwYXJhbSBjaGVja2VkIGNoZWNrZWQKICAgICAqIEBwYXJhbSBhbmltYXRlIGNoYW5nZSB3aXRoIGFuaW1hdGlvbgogICAgICovCiAgICBmdW4gc2V0Q2hlY2tlZChjaGVja2VkOiBCb29sZWFuLCBhbmltYXRlOiBCb29sZWFuKSB7CiAgICAgICAgaWYgKGFuaW1hdGUpIHsKICAgICAgICAgICAgbVRpY2tEcmF3aW5nID0gZmFsc2UKICAgICAgICAgICAgbUNoZWNrZWQgPSBjaGVja2VkCiAgICAgICAgICAgIG1EcmV3RGlzdGFuY2UgPSAwZgogICAgICAgICAgICBpZiAoY2hlY2tlZCkgewogICAgICAgICAgICAgICAgc3RhcnRDaGVja2VkQW5pbWF0aW9uKCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHN0YXJ0VW5DaGVja2VkQW5pbWF0aW9uKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2VMaXN0ZW5lcj8uaW52b2tlKHRoaXNAU21vb3RoQ2hlY2tCb3gsIG1DaGVja2VkKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRoaXMuaXNDaGVja2VkID0gY2hlY2tlZAogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXNldCgpIHsKICAgICAgICBtVGlja0RyYXdpbmcgPSB0cnVlCiAgICAgICAgbUZsb29yU2NhbGUgPSAxLjBmCiAgICAgICAgbVNjYWxlVmFsID0gaWYgKGlzQ2hlY2tlZCkgMGYgZWxzZSAxLjBmCiAgICAgICAgbUZsb29yQ29sb3IgPSBpZiAoaXNDaGVja2VkKSBtQ2hlY2tlZENvbG9yIGVsc2UgbUZsb29yVW5DaGVja2VkQ29sb3IKICAgICAgICBtRHJld0Rpc3RhbmNlID0gaWYgKGlzQ2hlY2tlZCkgbUxlZnRMaW5lRGlzdGFuY2UgKyBtUmlnaHRMaW5lRGlzdGFuY2UgZWxzZSAwZgogICAgfQoKICAgIHByaXZhdGUgZnVuIG1lYXN1cmVTaXplKG1lYXN1cmVTcGVjOiBJbnQpOiBJbnQgewogICAgICAgIHZhbCBkZWZTaXplOiBJbnQgPSBERUZfRFJBV19TSVpFLmRwVG9QeCgpCiAgICAgICAgdmFsIHNwZWNTaXplID0gTWVhc3VyZVNwZWMuZ2V0U2l6ZShtZWFzdXJlU3BlYykKICAgICAgICB2YWwgc3BlY01vZGUgPSBNZWFzdXJlU3BlYy5nZXRNb2RlKG1lYXN1cmVTcGVjKQogICAgICAgIHZhciByZXN1bHQgPSAwCiAgICAgICAgd2hlbiAoc3BlY01vZGUpIHsKICAgICAgICAgICAgTWVhc3VyZVNwZWMuVU5TUEVDSUZJRUQsIE1lYXN1cmVTcGVjLkFUX01PU1QgLT4gcmVzdWx0ID0gbWluKGRlZlNpemUsIHNwZWNTaXplKQogICAgICAgICAgICBNZWFzdXJlU3BlYy5FWEFDVExZIC0+IHJlc3VsdCA9IHNwZWNTaXplCiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25NZWFzdXJlKHdpZHRoTWVhc3VyZVNwZWM6IEludCwgaGVpZ2h0TWVhc3VyZVNwZWM6IEludCkgewogICAgICAgIHN1cGVyLm9uTWVhc3VyZSh3aWR0aE1lYXN1cmVTcGVjLCBoZWlnaHRNZWFzdXJlU3BlYykKICAgICAgICBzZXRNZWFzdXJlZERpbWVuc2lvbihtZWFzdXJlU2l6ZSh3aWR0aE1lYXN1cmVTcGVjKSwgbWVhc3VyZVNpemUoaGVpZ2h0TWVhc3VyZVNwZWMpKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkxheW91dCgKICAgICAgICBjaGFuZ2VkOiBCb29sZWFuLAogICAgICAgIGxlZnQ6IEludCwKICAgICAgICB0b3A6IEludCwKICAgICAgICByaWdodDogSW50LAogICAgICAgIGJvdHRvbTogSW50CiAgICApIHsKICAgICAgICBtV2lkdGggPSBtZWFzdXJlZFdpZHRoCiAgICAgICAgbVN0cm9rZVdpZHRoID0gaWYgKG1TdHJva2VXaWR0aCA9PSAwKSBtZWFzdXJlZFdpZHRoIC8gMTAgZWxzZSBtU3Ryb2tlV2lkdGgKICAgICAgICBtU3Ryb2tlV2lkdGggPQogICAgICAgICAgICBpZiAobVN0cm9rZVdpZHRoID4gbWVhc3VyZWRXaWR0aCAvIDUpIG1lYXN1cmVkV2lkdGggLyA1IGVsc2UgbVN0cm9rZVdpZHRoCiAgICAgICAgbVN0cm9rZVdpZHRoID0gaWYgKG1TdHJva2VXaWR0aCA8IDMpIDMgZWxzZSBtU3Ryb2tlV2lkdGgKICAgICAgICBtQ2VudGVyUG9pbnQueCA9IG1XaWR0aCAvIDIKICAgICAgICBtQ2VudGVyUG9pbnQueSA9IG1lYXN1cmVkSGVpZ2h0IC8gMgogICAgICAgIG1UaWNrUG9pbnRzWzBdLnggPSAobWVhc3VyZWRXaWR0aC50b0Zsb2F0KCkgLyAzMCAqIDcpLnJvdW5kVG9JbnQoKQogICAgICAgIG1UaWNrUG9pbnRzWzBdLnkgPSAobWVhc3VyZWRIZWlnaHQudG9GbG9hdCgpIC8gMzAgKiAxNCkucm91bmRUb0ludCgpCiAgICAgICAgbVRpY2tQb2ludHNbMV0ueCA9IChtZWFzdXJlZFdpZHRoLnRvRmxvYXQoKSAvIDMwICogMTMpLnJvdW5kVG9JbnQoKQogICAgICAgIG1UaWNrUG9pbnRzWzFdLnkgPSAobWVhc3VyZWRIZWlnaHQudG9GbG9hdCgpIC8gMzAgKiAyMCkucm91bmRUb0ludCgpCiAgICAgICAgbVRpY2tQb2ludHNbMl0ueCA9IChtZWFzdXJlZFdpZHRoLnRvRmxvYXQoKSAvIDMwICogMjIpLnJvdW5kVG9JbnQoKQogICAgICAgIG1UaWNrUG9pbnRzWzJdLnkgPSAobWVhc3VyZWRIZWlnaHQudG9GbG9hdCgpIC8gMzAgKiAxMCkucm91bmRUb0ludCgpCiAgICAgICAgbUxlZnRMaW5lRGlzdGFuY2UgPSBzcXJ0KAogICAgICAgICAgICAobVRpY2tQb2ludHNbMV0ueCAtIG1UaWNrUG9pbnRzWzBdLngudG9Eb3VibGUoKSkucG93KDIuMCkgKwogICAgICAgICAgICAgICAgICAgIChtVGlja1BvaW50c1sxXS55IC0gbVRpY2tQb2ludHNbMF0ueS50b0RvdWJsZSgpKS5wb3coMi4wKQogICAgICAgICkudG9GbG9hdCgpCiAgICAgICAgbVJpZ2h0TGluZURpc3RhbmNlID0gc3FydCgKICAgICAgICAgICAgKG1UaWNrUG9pbnRzWzJdLnggLSBtVGlja1BvaW50c1sxXS54LnRvRG91YmxlKCkpLnBvdygyLjApICsKICAgICAgICAgICAgICAgICAgICAobVRpY2tQb2ludHNbMl0ueSAtIG1UaWNrUG9pbnRzWzFdLnkudG9Eb3VibGUoKSkucG93KDIuMCkKICAgICAgICApLnRvRmxvYXQoKQogICAgICAgIG1UaWNrUGFpbnQuc3Ryb2tlV2lkdGggPSBtU3Ryb2tlV2lkdGgudG9GbG9hdCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRHJhdyhjYW52YXM6IENhbnZhcykgewogICAgICAgIGRyYXdCb3JkZXIoY2FudmFzKQogICAgICAgIGRyYXdDZW50ZXIoY2FudmFzKQogICAgICAgIGRyYXdUaWNrKGNhbnZhcykKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkcmF3Q2VudGVyKGNhbnZhczogQ2FudmFzKSB7CiAgICAgICAgbVBhaW50LmNvbG9yID0gbVVuQ2hlY2tlZENvbG9yCiAgICAgICAgdmFsIHJhZGl1cyA9IChtQ2VudGVyUG9pbnQueCAtIG1TdHJva2VXaWR0aCkgKiBtU2NhbGVWYWwKICAgICAgICBjYW52YXMuZHJhd0NpcmNsZShtQ2VudGVyUG9pbnQueC50b0Zsb2F0KCksIG1DZW50ZXJQb2ludC55LnRvRmxvYXQoKSwgcmFkaXVzLCBtUGFpbnQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZHJhd0JvcmRlcihjYW52YXM6IENhbnZhcykgewogICAgICAgIG1GbG9vclBhaW50LmNvbG9yID0gbUZsb29yQ29sb3IKICAgICAgICB2YWwgcmFkaXVzID0gbUNlbnRlclBvaW50LngKICAgICAgICBjYW52YXMuZHJhd0NpcmNsZSgKICAgICAgICAgICAgbUNlbnRlclBvaW50LngudG9GbG9hdCgpLAogICAgICAgICAgICBtQ2VudGVyUG9pbnQueS50b0Zsb2F0KCksCiAgICAgICAgICAgIHJhZGl1cyAqIG1GbG9vclNjYWxlLAogICAgICAgICAgICBtRmxvb3JQYWludAogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkcmF3VGljayhjYW52YXM6IENhbnZhcykgewogICAgICAgIGlmIChtVGlja0RyYXdpbmcgJiYgaXNDaGVja2VkKSB7CiAgICAgICAgICAgIGRyYXdUaWNrUGF0aChjYW52YXMpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRyYXdUaWNrUGF0aChjYW52YXM6IENhbnZhcykgewogICAgICAgIG1UaWNrUGF0aC5yZXNldCgpCiAgICAgICAgLy8gZHJhdyBsZWZ0IG9mIHRoZSB0aWNrCiAgICAgICAgaWYgKG1EcmV3RGlzdGFuY2UgPCBtTGVmdExpbmVEaXN0YW5jZSkgewogICAgICAgICAgICB2YWwgc3RlcDogRmxvYXQgPSBpZiAobVdpZHRoIC8gMjAuMGYgPCAzKSAzZiBlbHNlIG1XaWR0aCAvIDIwLjBmCiAgICAgICAgICAgIG1EcmV3RGlzdGFuY2UgKz0gc3RlcAogICAgICAgICAgICB2YWwgc3RvcFggPQogICAgICAgICAgICAgICAgbVRpY2tQb2ludHNbMF0ueCArIChtVGlja1BvaW50c1sxXS54IC0gbVRpY2tQb2ludHNbMF0ueCkgKiBtRHJld0Rpc3RhbmNlIC8gbUxlZnRMaW5lRGlzdGFuY2UKICAgICAgICAgICAgdmFsIHN0b3BZID0KICAgICAgICAgICAgICAgIG1UaWNrUG9pbnRzWzBdLnkgKyAobVRpY2tQb2ludHNbMV0ueSAtIG1UaWNrUG9pbnRzWzBdLnkpICogbURyZXdEaXN0YW5jZSAvIG1MZWZ0TGluZURpc3RhbmNlCiAgICAgICAgICAgIG1UaWNrUGF0aC5tb3ZlVG8obVRpY2tQb2ludHNbMF0ueC50b0Zsb2F0KCksIG1UaWNrUG9pbnRzWzBdLnkudG9GbG9hdCgpKQogICAgICAgICAgICBtVGlja1BhdGgubGluZVRvKHN0b3BYLCBzdG9wWSkKICAgICAgICAgICAgY2FudmFzLmRyYXdQYXRoKG1UaWNrUGF0aCwgbVRpY2tQYWludCkKICAgICAgICAgICAgaWYgKG1EcmV3RGlzdGFuY2UgPiBtTGVmdExpbmVEaXN0YW5jZSkgewogICAgICAgICAgICAgICAgbURyZXdEaXN0YW5jZSA9IG1MZWZ0TGluZURpc3RhbmNlCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBtVGlja1BhdGgubW92ZVRvKG1UaWNrUG9pbnRzWzBdLngudG9GbG9hdCgpLCBtVGlja1BvaW50c1swXS55LnRvRmxvYXQoKSkKICAgICAgICAgICAgbVRpY2tQYXRoLmxpbmVUbyhtVGlja1BvaW50c1sxXS54LnRvRmxvYXQoKSwgbVRpY2tQb2ludHNbMV0ueS50b0Zsb2F0KCkpCiAgICAgICAgICAgIGNhbnZhcy5kcmF3UGF0aChtVGlja1BhdGgsIG1UaWNrUGFpbnQpCiAgICAgICAgICAgIC8vIGRyYXcgcmlnaHQgb2YgdGhlIHRpY2sKICAgICAgICAgICAgaWYgKG1EcmV3RGlzdGFuY2UgPCBtTGVmdExpbmVEaXN0YW5jZSArIG1SaWdodExpbmVEaXN0YW5jZSkgewogICAgICAgICAgICAgICAgdmFsIHN0b3BYID0KICAgICAgICAgICAgICAgICAgICBtVGlja1BvaW50c1sxXS54ICsgKG1UaWNrUG9pbnRzWzJdLnggLSBtVGlja1BvaW50c1sxXS54KSAqIChtRHJld0Rpc3RhbmNlIC0gbUxlZnRMaW5lRGlzdGFuY2UpIC8gbVJpZ2h0TGluZURpc3RhbmNlCiAgICAgICAgICAgICAgICB2YWwgc3RvcFkgPQogICAgICAgICAgICAgICAgICAgIG1UaWNrUG9pbnRzWzFdLnkgLSAobVRpY2tQb2ludHNbMV0ueSAtIG1UaWNrUG9pbnRzWzJdLnkpICogKG1EcmV3RGlzdGFuY2UgLSBtTGVmdExpbmVEaXN0YW5jZSkgLyBtUmlnaHRMaW5lRGlzdGFuY2UKICAgICAgICAgICAgICAgIG1UaWNrUGF0aC5yZXNldCgpCiAgICAgICAgICAgICAgICBtVGlja1BhdGgubW92ZVRvKG1UaWNrUG9pbnRzWzFdLngudG9GbG9hdCgpLCBtVGlja1BvaW50c1sxXS55LnRvRmxvYXQoKSkKICAgICAgICAgICAgICAgIG1UaWNrUGF0aC5saW5lVG8oc3RvcFgsIHN0b3BZKQogICAgICAgICAgICAgICAgY2FudmFzLmRyYXdQYXRoKG1UaWNrUGF0aCwgbVRpY2tQYWludCkKICAgICAgICAgICAgICAgIHZhbCBzdGVwOiBGbG9hdCA9IGlmIChtV2lkdGggLyAyMGYgPCAzKSAzZiBlbHNlIG1XaWR0aCAvIDIwZgogICAgICAgICAgICAgICAgbURyZXdEaXN0YW5jZSArPSBzdGVwCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBtVGlja1BhdGgucmVzZXQoKQogICAgICAgICAgICAgICAgbVRpY2tQYXRoLm1vdmVUbyhtVGlja1BvaW50c1sxXS54LnRvRmxvYXQoKSwgbVRpY2tQb2ludHNbMV0ueS50b0Zsb2F0KCkpCiAgICAgICAgICAgICAgICBtVGlja1BhdGgubGluZVRvKG1UaWNrUG9pbnRzWzJdLngudG9GbG9hdCgpLCBtVGlja1BvaW50c1syXS55LnRvRmxvYXQoKSkKICAgICAgICAgICAgICAgIGNhbnZhcy5kcmF3UGF0aChtVGlja1BhdGgsIG1UaWNrUGFpbnQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgLy8gaW52YWxpZGF0ZQogICAgICAgIGlmIChtRHJld0Rpc3RhbmNlIDwgbUxlZnRMaW5lRGlzdGFuY2UgKyBtUmlnaHRMaW5lRGlzdGFuY2UpIHsKICAgICAgICAgICAgcG9zdERlbGF5ZWQoMTApIHsgdGhpcy5wb3N0SW52YWxpZGF0ZSgpIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RhcnRDaGVja2VkQW5pbWF0aW9uKCkgewogICAgICAgIHZhbCBhbmltYXRvciA9IFZhbHVlQW5pbWF0b3Iub2ZGbG9hdCgxLjBmLCAwZikKICAgICAgICBhbmltYXRvci5kdXJhdGlvbiA9IG1BbmltRHVyYXRpb24gLyAzICogMi50b0xvbmcoKQogICAgICAgIGFuaW1hdG9yLmludGVycG9sYXRvciA9IExpbmVhckludGVycG9sYXRvcigpCiAgICAgICAgYW5pbWF0b3IuYWRkVXBkYXRlTGlzdGVuZXIgeyBhbmltYXRpb246IFZhbHVlQW5pbWF0b3IgLT4KICAgICAgICAgICAgbVNjYWxlVmFsID0gYW5pbWF0aW9uLmFuaW1hdGVkVmFsdWUgYXMgRmxvYXQKICAgICAgICAgICAgbUZsb29yQ29sb3IgPSBnZXRHcmFkaWVudENvbG9yKAogICAgICAgICAgICAgICAgbVVuQ2hlY2tlZENvbG9yLAogICAgICAgICAgICAgICAgbUNoZWNrZWRDb2xvciwKICAgICAgICAgICAgICAgIDEgLSBtU2NhbGVWYWwKICAgICAgICAgICAgKQogICAgICAgICAgICBwb3N0SW52YWxpZGF0ZSgpCiAgICAgICAgfQogICAgICAgIGFuaW1hdG9yLnN0YXJ0KCkKICAgICAgICB2YWwgZmxvb3JBbmltYXRvciA9IFZhbHVlQW5pbWF0b3Iub2ZGbG9hdCgxLjBmLCAwLjhmLCAxLjBmKQogICAgICAgIGZsb29yQW5pbWF0b3IuZHVyYXRpb24gPSBtQW5pbUR1cmF0aW9uLnRvTG9uZygpCiAgICAgICAgZmxvb3JBbmltYXRvci5pbnRlcnBvbGF0b3IgPSBMaW5lYXJJbnRlcnBvbGF0b3IoKQogICAgICAgIGZsb29yQW5pbWF0b3IuYWRkVXBkYXRlTGlzdGVuZXIgeyBhbmltYXRpb246IFZhbHVlQW5pbWF0b3IgLT4KICAgICAgICAgICAgbUZsb29yU2NhbGUgPSBhbmltYXRpb24uYW5pbWF0ZWRWYWx1ZSBhcyBGbG9hdAogICAgICAgICAgICBwb3N0SW52YWxpZGF0ZSgpCiAgICAgICAgfQogICAgICAgIGZsb29yQW5pbWF0b3Iuc3RhcnQoKQogICAgICAgIGRyYXdUaWNrRGVsYXllZCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RhcnRVbkNoZWNrZWRBbmltYXRpb24oKSB7CiAgICAgICAgdmFsIGFuaW1hdG9yID0gVmFsdWVBbmltYXRvci5vZkZsb2F0KDBmLCAxLjBmKQogICAgICAgIGFuaW1hdG9yLmR1cmF0aW9uID0gbUFuaW1EdXJhdGlvbi50b0xvbmcoKQogICAgICAgIGFuaW1hdG9yLmludGVycG9sYXRvciA9IExpbmVhckludGVycG9sYXRvcigpCiAgICAgICAgYW5pbWF0b3IuYWRkVXBkYXRlTGlzdGVuZXIgeyBhbmltYXRpb246IFZhbHVlQW5pbWF0b3IgLT4KICAgICAgICAgICAgbVNjYWxlVmFsID0gYW5pbWF0aW9uLmFuaW1hdGVkVmFsdWUgYXMgRmxvYXQKICAgICAgICAgICAgbUZsb29yQ29sb3IgPSBnZXRHcmFkaWVudENvbG9yKAogICAgICAgICAgICAgICAgbUNoZWNrZWRDb2xvciwKICAgICAgICAgICAgICAgIG1GbG9vclVuQ2hlY2tlZENvbG9yLAogICAgICAgICAgICAgICAgbVNjYWxlVmFsCiAgICAgICAgICAgICkKICAgICAgICAgICAgcG9zdEludmFsaWRhdGUoKQogICAgICAgIH0KICAgICAgICBhbmltYXRvci5zdGFydCgpCiAgICAgICAgdmFsIGZsb29yQW5pbWF0b3IgPSBWYWx1ZUFuaW1hdG9yLm9mRmxvYXQoMS4wZiwgMC44ZiwgMS4wZikKICAgICAgICBmbG9vckFuaW1hdG9yLmR1cmF0aW9uID0gbUFuaW1EdXJhdGlvbi50b0xvbmcoKQogICAgICAgIGZsb29yQW5pbWF0b3IuaW50ZXJwb2xhdG9yID0gTGluZWFySW50ZXJwb2xhdG9yKCkKICAgICAgICBmbG9vckFuaW1hdG9yLmFkZFVwZGF0ZUxpc3RlbmVyIHsgYW5pbWF0aW9uOiBWYWx1ZUFuaW1hdG9yIC0+CiAgICAgICAgICAgIG1GbG9vclNjYWxlID0gYW5pbWF0aW9uLmFuaW1hdGVkVmFsdWUgYXMgRmxvYXQKICAgICAgICAgICAgcG9zdEludmFsaWRhdGUoKQogICAgICAgIH0KICAgICAgICBmbG9vckFuaW1hdG9yLnN0YXJ0KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkcmF3VGlja0RlbGF5ZWQoKSB7CiAgICAgICAgcG9zdERlbGF5ZWQobUFuaW1EdXJhdGlvbi50b0xvbmcoKSkgewogICAgICAgICAgICBtVGlja0RyYXdpbmcgPSB0cnVlCiAgICAgICAgICAgIHBvc3RJbnZhbGlkYXRlKCkKICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgREVGX0RSQVdfU0laRSA9IDI1CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgREVGX0FOSU1fRFVSQVRJT04gPSAzMDAKICAgICAgICBwcml2YXRlIGZ1biBnZXRHcmFkaWVudENvbG9yKHN0YXJ0Q29sb3I6IEludCwgZW5kQ29sb3I6IEludCwgcGVyY2VudDogRmxvYXQpOiBJbnQgewogICAgICAgICAgICB2YWwgc3RhcnRBID0gQ29sb3IuYWxwaGEoc3RhcnRDb2xvcikKICAgICAgICAgICAgdmFsIHN0YXJ0UiA9IENvbG9yLnJlZChzdGFydENvbG9yKQogICAgICAgICAgICB2YWwgc3RhcnRHID0gQ29sb3IuZ3JlZW4oc3RhcnRDb2xvcikKICAgICAgICAgICAgdmFsIHN0YXJ0QiA9IENvbG9yLmJsdWUoc3RhcnRDb2xvcikKICAgICAgICAgICAgdmFsIGVuZEEgPSBDb2xvci5hbHBoYShlbmRDb2xvcikKICAgICAgICAgICAgdmFsIGVuZFIgPSBDb2xvci5yZWQoZW5kQ29sb3IpCiAgICAgICAgICAgIHZhbCBlbmRHID0gQ29sb3IuZ3JlZW4oZW5kQ29sb3IpCiAgICAgICAgICAgIHZhbCBlbmRCID0gQ29sb3IuYmx1ZShlbmRDb2xvcikKICAgICAgICAgICAgdmFsIGN1cnJlbnRBID0gKHN0YXJ0QSAqICgxIC0gcGVyY2VudCkgKyBlbmRBICogcGVyY2VudCkudG9JbnQoKQogICAgICAgICAgICB2YWwgY3VycmVudFIgPSAoc3RhcnRSICogKDEgLSBwZXJjZW50KSArIGVuZFIgKiBwZXJjZW50KS50b0ludCgpCiAgICAgICAgICAgIHZhbCBjdXJyZW50RyA9IChzdGFydEcgKiAoMSAtIHBlcmNlbnQpICsgZW5kRyAqIHBlcmNlbnQpLnRvSW50KCkKICAgICAgICAgICAgdmFsIGN1cnJlbnRCID0gKHN0YXJ0QiAqICgxIC0gcGVyY2VudCkgKyBlbmRCICogcGVyY2VudCkudG9JbnQoKQogICAgICAgICAgICByZXR1cm4gQ29sb3IuYXJnYihjdXJyZW50QSwgY3VycmVudFIsIGN1cnJlbnRHLCBjdXJyZW50QikKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.widget.checkbox
+
+import android.animation.ValueAnimator
+import android.content.Context
+import android.graphics.*
+import android.util.AttributeSet
+import android.view.View
+import android.view.animation.LinearInterpolator
+import android.widget.Checkable
+import androidx.core.view.postDelayed
+import io.legado.app.R
+import io.legado.app.lib.theme.ThemeStore
+import io.legado.app.lib.theme.themeMutedColorOrDefault
+import io.legado.app.utils.dpToPx
+import io.legado.app.utils.getCompatColor
+import kotlin.math.min
+import kotlin.math.pow
+import kotlin.math.roundToInt
+import kotlin.math.sqrt
+
+class SmoothCheckBox @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : View(context, attrs), Checkable {
+    private var mPaint: Paint
+    private var mTickPaint: Paint
+    private var mFloorPaint: Paint
+    private var mTickPoints: Array<Point>
+    private var mCenterPoint: Point
+    private var mTickPath: Path
+    private var mLeftLineDistance = 0f
+    private var mRightLineDistance = 0f
+    private var mDrewDistance = 0f
+    private var mScaleVal = 1.0f
+    private var mFloorScale = 1.0f
+    private var mWidth = 0
+    private var mAnimDuration = 0
+    private var mStrokeWidth = 0
+    private var mCheckedColor = 0
+    private var mUnCheckedColor = 0
+    private var mFloorColor = 0
+    private var mFloorUnCheckedColor = 0
+    private var mChecked = false
+    private var mTickDrawing = false
+    var onCheckedChangeListener: ((checkBox: SmoothCheckBox, isChecked: Boolean) -> Unit)? = null
+
+    init {
+        val ta = context.obtainStyledAttributes(attrs, R.styleable.SmoothCheckBox)
+        var tickColor = ThemeStore.accentColor(context)
+        mCheckedColor = context.themeMutedColorOrDefault()
+        mUnCheckedColor = context.themeMutedColorOrDefault()
+        mFloorColor = context.getCompatColor(R.color.transparent30)
+        tickColor = ta.getColor(R.styleable.SmoothCheckBox_color_tick, tickColor)
+        mAnimDuration = ta.getInt(R.styleable.SmoothCheckBox_duration, DEF_ANIM_DURATION)
+        mFloorColor = ta.getColor(R.styleable.SmoothCheckBox_color_unchecked_stroke, mFloorColor)
+        mCheckedColor = ta.getColor(R.styleable.SmoothCheckBox_color_checked, mCheckedColor)
+        mUnCheckedColor = ta.getColor(R.styleable.SmoothCheckBox_color_unchecked, mUnCheckedColor)
+        mStrokeWidth = ta.getDimensionPixelSize(R.styleable.SmoothCheckBox_stroke_width, 0)
+        ta.recycle()
+        mFloorUnCheckedColor = mFloorColor
+        mTickPaint = Paint(Paint.ANTI_ALIAS_FLAG)
+        mTickPaint.style = Paint.Style.STROKE
+        mTickPaint.strokeCap = Paint.Cap.ROUND
+        mTickPaint.color = tickColor
+        mFloorPaint = Paint(Paint.ANTI_ALIAS_FLAG)
+        mFloorPaint.style = Paint.Style.FILL
+        mFloorPaint.color = mFloorColor
+        mPaint = Paint(Paint.ANTI_ALIAS_FLAG)
+        mPaint.style = Paint.Style.FILL
+        mPaint.color = mCheckedColor
+        mTickPath = Path()
+        mCenterPoint = Point()
+        mTickPoints = arrayOf(Point(), Point(), Point())
+        setOnClickListener {
+            toggle()
+            mTickDrawing = false
+            mDrewDistance = 0f
+            if (isChecked) {
+                startCheckedAnimation()
+            } else {
+                startUnCheckedAnimation()
+            }
+        }
+    }
+
+    override fun isChecked(): Boolean {
+        return mChecked
+    }
+
+    override fun setChecked(checked: Boolean) {
+        mChecked = checked
+        reset()
+        invalidate()
+        onCheckedChangeListener?.invoke(this@SmoothCheckBox, mChecked)
+    }
+
+    override fun toggle() {
+        this.isChecked = !isChecked
+    }
+
+    /**
+     * checked with animation
+     *
+     * @param checked checked
+     * @param animate change with animation
+     */
+    fun setChecked(checked: Boolean, animate: Boolean) {
+        if (animate) {
+            mTickDrawing = false
+            mChecked = checked
+            mDrewDistance = 0f
+            if (checked) {
+                startCheckedAnimation()
+            } else {
+                startUnCheckedAnimation()
+            }
+            onCheckedChangeListener?.invoke(this@SmoothCheckBox, mChecked)
+        } else {
+            this.isChecked = checked
+        }
+    }
+
+    private fun reset() {
+        mTickDrawing = true
+        mFloorScale = 1.0f
+        mScaleVal = if (isChecked) 0f else 1.0f
+        mFloorColor = if (isChecked) mCheckedColor else mFloorUnCheckedColor
+        mDrewDistance = if (isChecked) mLeftLineDistance + mRightLineDistance else 0f
+    }
+
+    private fun measureSize(measureSpec: Int): Int {
+        val defSize: Int = DEF_DRAW_SIZE.dpToPx()
+        val specSize = MeasureSpec.getSize(measureSpec)
+        val specMode = MeasureSpec.getMode(measureSpec)
+        var result = 0
+        when (specMode) {
+            MeasureSpec.UNSPECIFIED, MeasureSpec.AT_MOST -> result = min(defSize, specSize)
+            MeasureSpec.EXACTLY -> result = specSize
+        }
+        return result
+    }
+
+    override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+        super.onMeasure(widthMeasureSpec, heightMeasureSpec)
+        setMeasuredDimension(measureSize(widthMeasureSpec), measureSize(heightMeasureSpec))
+    }
+
+    override fun onLayout(
+        changed: Boolean,
+        left: Int,
+        top: Int,
+        right: Int,
+        bottom: Int
+    ) {
+        mWidth = measuredWidth
+        mStrokeWidth = if (mStrokeWidth == 0) measuredWidth / 10 else mStrokeWidth
+        mStrokeWidth =
+            if (mStrokeWidth > measuredWidth / 5) measuredWidth / 5 else mStrokeWidth
+        mStrokeWidth = if (mStrokeWidth < 3) 3 else mStrokeWidth
+        mCenterPoint.x = mWidth / 2
+        mCenterPoint.y = measuredHeight / 2
+        mTickPoints[0].x = (measuredWidth.toFloat() / 30 * 7).roundToInt()
+        mTickPoints[0].y = (measuredHeight.toFloat() / 30 * 14).roundToInt()
+        mTickPoints[1].x = (measuredWidth.toFloat() / 30 * 13).roundToInt()
+        mTickPoints[1].y = (measuredHeight.toFloat() / 30 * 20).roundToInt()
+        mTickPoints[2].x = (measuredWidth.toFloat() / 30 * 22).roundToInt()
+        mTickPoints[2].y = (measuredHeight.toFloat() / 30 * 10).roundToInt()
+        mLeftLineDistance = sqrt(
+            (mTickPoints[1].x - mTickPoints[0].x.toDouble()).pow(2.0) +
+                    (mTickPoints[1].y - mTickPoints[0].y.toDouble()).pow(2.0)
+        ).toFloat()
+        mRightLineDistance = sqrt(
+            (mTickPoints[2].x - mTickPoints[1].x.toDouble()).pow(2.0) +
+                    (mTickPoints[2].y - mTickPoints[1].y.toDouble()).pow(2.0)
+        ).toFloat()
+        mTickPaint.strokeWidth = mStrokeWidth.toFloat()
+    }
+
+    override fun onDraw(canvas: Canvas) {
+        drawBorder(canvas)
+        drawCenter(canvas)
+        drawTick(canvas)
+    }
+
+    private fun drawCenter(canvas: Canvas) {
+        mPaint.color = mUnCheckedColor
+        val radius = (mCenterPoint.x - mStrokeWidth) * mScaleVal
+        canvas.drawCircle(mCenterPoint.x.toFloat(), mCenterPoint.y.toFloat(), radius, mPaint)
+    }
+
+    private fun drawBorder(canvas: Canvas) {
+        mFloorPaint.color = mFloorColor
+        val radius = mCenterPoint.x
+        canvas.drawCircle(
+            mCenterPoint.x.toFloat(),
+            mCenterPoint.y.toFloat(),
+            radius * mFloorScale,
+            mFloorPaint
+        )
+    }
+
+    private fun drawTick(canvas: Canvas) {
+        if (mTickDrawing && isChecked) {
+            drawTickPath(canvas)
+        }
+    }
+
+    private fun drawTickPath(canvas: Canvas) {
+        mTickPath.reset()
+        // draw left of the tick
+        if (mDrewDistance < mLeftLineDistance) {
+            val step: Float = if (mWidth / 20.0f < 3) 3f else mWidth / 20.0f
+            mDrewDistance += step
+            val stopX =
+                mTickPoints[0].x + (mTickPoints[1].x - mTickPoints[0].x) * mDrewDistance / mLeftLineDistance
+            val stopY =
+                mTickPoints[0].y + (mTickPoints[1].y - mTickPoints[0].y) * mDrewDistance / mLeftLineDistance
+            mTickPath.moveTo(mTickPoints[0].x.toFloat(), mTickPoints[0].y.toFloat())
+            mTickPath.lineTo(stopX, stopY)
+            canvas.drawPath(mTickPath, mTickPaint)
+            if (mDrewDistance > mLeftLineDistance) {
+                mDrewDistance = mLeftLineDistance
+            }
+        } else {
+            mTickPath.moveTo(mTickPoints[0].x.toFloat(), mTickPoints[0].y.toFloat())
+            mTickPath.lineTo(mTickPoints[1].x.toFloat(), mTickPoints[1].y.toFloat())
+            canvas.drawPath(mTickPath, mTickPaint)
+            // draw right of the tick
+            if (mDrewDistance < mLeftLineDistance + mRightLineDistance) {
+                val stopX =
+                    mTickPoints[1].x + (mTickPoints[2].x - mTickPoints[1].x) * (mDrewDistance - mLeftLineDistance) / mRightLineDistance
+                val stopY =
+                    mTickPoints[1].y - (mTickPoints[1].y - mTickPoints[2].y) * (mDrewDistance - mLeftLineDistance) / mRightLineDistance
+                mTickPath.reset()
+                mTickPath.moveTo(mTickPoints[1].x.toFloat(), mTickPoints[1].y.toFloat())
+                mTickPath.lineTo(stopX, stopY)
+                canvas.drawPath(mTickPath, mTickPaint)
+                val step: Float = if (mWidth / 20f < 3) 3f else mWidth / 20f
+                mDrewDistance += step
+            } else {
+                mTickPath.reset()
+                mTickPath.moveTo(mTickPoints[1].x.toFloat(), mTickPoints[1].y.toFloat())
+                mTickPath.lineTo(mTickPoints[2].x.toFloat(), mTickPoints[2].y.toFloat())
+                canvas.drawPath(mTickPath, mTickPaint)
+            }
+        }
+        // invalidate
+        if (mDrewDistance < mLeftLineDistance + mRightLineDistance) {
+            postDelayed(10) { this.postInvalidate() }
+        }
+    }
+
+    private fun startCheckedAnimation() {
+        val animator = ValueAnimator.ofFloat(1.0f, 0f)
+        animator.duration = mAnimDuration / 3 * 2.toLong()
+        animator.interpolator = LinearInterpolator()
+        animator.addUpdateListener { animation: ValueAnimator ->
+            mScaleVal = animation.animatedValue as Float
+            mFloorColor = getGradientColor(
+                mUnCheckedColor,
+                mCheckedColor,
+                1 - mScaleVal
+            )
+            postInvalidate()
+        }
+        animator.start()
+        val floorAnimator = ValueAnimator.ofFloat(1.0f, 0.8f, 1.0f)
+        floorAnimator.duration = mAnimDuration.toLong()
+        floorAnimator.interpolator = LinearInterpolator()
+        floorAnimator.addUpdateListener { animation: ValueAnimator ->
+            mFloorScale = animation.animatedValue as Float
+            postInvalidate()
+        }
+        floorAnimator.start()
+        drawTickDelayed()
+    }
+
+    private fun startUnCheckedAnimation() {
+        val animator = ValueAnimator.ofFloat(0f, 1.0f)
+        animator.duration = mAnimDuration.toLong()
+        animator.interpolator = LinearInterpolator()
+        animator.addUpdateListener { animation: ValueAnimator ->
+            mScaleVal = animation.animatedValue as Float
+            mFloorColor = getGradientColor(
+                mCheckedColor,
+                mFloorUnCheckedColor,
+                mScaleVal
+            )
+            postInvalidate()
+        }
+        animator.start()
+        val floorAnimator = ValueAnimator.ofFloat(1.0f, 0.8f, 1.0f)
+        floorAnimator.duration = mAnimDuration.toLong()
+        floorAnimator.interpolator = LinearInterpolator()
+        floorAnimator.addUpdateListener { animation: ValueAnimator ->
+            mFloorScale = animation.animatedValue as Float
+            postInvalidate()
+        }
+        floorAnimator.start()
+    }
+
+    private fun drawTickDelayed() {
+        postDelayed(mAnimDuration.toLong()) {
+            mTickDrawing = true
+            postInvalidate()
+        }
+    }
+
+    companion object {
+        private const val DEF_DRAW_SIZE = 25
+        private const val DEF_ANIM_DURATION = 300
+        private fun getGradientColor(startColor: Int, endColor: Int, percent: Float): Int {
+            val startA = Color.alpha(startColor)
+            val startR = Color.red(startColor)
+            val startG = Color.green(startColor)
+            val startB = Color.blue(startColor)
+            val endA = Color.alpha(endColor)
+            val endR = Color.red(endColor)
+            val endG = Color.green(endColor)
+            val endB = Color.blue(endColor)
+            val currentA = (startA * (1 - percent) + endA * percent).toInt()
+            val currentR = (startR * (1 - percent) + endR * percent).toInt()
+            val currentG = (startG * (1 - percent) + endG * percent).toInt()
+            val currentB = (startB * (1 - percent) + endB * percent).toInt()
+            return Color.argb(currentA, currentR, currentG, currentB)
+        }
+    }
+}

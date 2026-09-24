@@ -1,1 +1,129 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5vcy5TeXN0ZW1DbG9jawppbXBvcnQga290bGluLm1hdGgubWF4CgpAU3VwcHJlc3MoIk1lbWJlclZpc2liaWxpdHlDYW5CZVByaXZhdGUiKQpvcGVuIGNsYXNzIERlYm91bmNlPFQ+KAogICAgdmFyIHdhaXQ6IExvbmcgPSAwTCwKICAgIHZhciBtYXhXYWl0OiBMb25nID0gLTFMLAogICAgdmFyIGxlYWRpbmc6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhciB0cmFpbGluZzogQm9vbGVhbiA9IHRydWUsCiAgICBwcml2YXRlIHZhbCBmdW5jOiAoKSAtPiBUCikgewogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSB2YWwgaGFuZGxlciBieSBsYXp5IHsgYnVpbGRNYWluSGFuZGxlcigpIH0KICAgIH0KCiAgICBwcml2YXRlIHZhciBsYXN0Q2FsbFRpbWUgPSAtMUwKICAgIHByaXZhdGUgdmFyIGxhc3RJbnZva2VUaW1lID0gMEwKICAgIHByaXZhdGUgdmFsIG1heGluZyBnZXQoKSA9IG1heFdhaXQgIT0gLTFMCiAgICBwcml2YXRlIHZhciByZXN1bHQ6IFQ/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgaGFzVGltZXIgPSBmYWxzZQogICAgcHJpdmF0ZSB2YWwgdGltZXJFeHBpcmVkUnVubmFibGUgPSBSdW5uYWJsZSB7CiAgICAgICAgdGltZXJFeHBpcmVkKCkKICAgIH0KCiAgICBpbml0IHsKICAgICAgICBtYXhXYWl0ID0gaWYgKG1heGluZykgbWF4KG1heFdhaXQsIHdhaXQpIGVsc2UgbWF4V2FpdAogICAgfQoKICAgIHByaXZhdGUgZnVuIGludm9rZUZ1bmModGltZTogTG9uZyk6IFQgewogICAgICAgIGxhc3RJbnZva2VUaW1lID0gdGltZQogICAgICAgIHJldHVybiBmdW5jLmludm9rZSgpLmFsc28geyByZXN1bHQgPSBpdCB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RhcnRUaW1lcih3YWl0OiBMb25nKSB7CiAgICAgICAgaGFzVGltZXIgPSB0cnVlCiAgICAgICAgaGFuZGxlci5wb3N0RGVsYXllZCh0aW1lckV4cGlyZWRSdW5uYWJsZSwgd2FpdCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjYW5jZWxUaW1lcigpIHsKICAgICAgICBoYW5kbGVyLnJlbW92ZUNhbGxiYWNrcyh0aW1lckV4cGlyZWRSdW5uYWJsZSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBsZWFkaW5nRWRnZSh0aW1lOiBMb25nKTogVD8gewogICAgICAgIGxhc3RJbnZva2VUaW1lID0gdGltZQogICAgICAgIHN0YXJ0VGltZXIod2FpdCkKICAgICAgICByZXR1cm4gaWYgKGxlYWRpbmcpIGludm9rZUZ1bmModGltZSkgZWxzZSByZXN1bHQKICAgIH0KCiAgICBwcml2YXRlIGZ1biB0cmFpbGluZ0VkZ2UodGltZTogTG9uZyk6IFQ/IHsKICAgICAgICBoYXNUaW1lciA9IGZhbHNlCiAgICAgICAgcmV0dXJuIGlmICh0cmFpbGluZykgaW52b2tlRnVuYyh0aW1lKSBlbHNlIHJlc3VsdAogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlbWFpbmluZ1dhaXQodGltZTogTG9uZyk6IExvbmcgewogICAgICAgIHZhbCB0aW1lU2luY2VMYXN0Q2FsbCA9IHRpbWUgLSBsYXN0Q2FsbFRpbWUKICAgICAgICB2YWwgdGltZVNpbmNlTGFzdEludm9rZSA9IHRpbWUgLSBsYXN0SW52b2tlVGltZQogICAgICAgIHZhbCB0aW1lV2FpdGluZyA9IHdhaXQgLSB0aW1lU2luY2VMYXN0Q2FsbAoKICAgICAgICByZXR1cm4gaWYgKG1heGluZykgdGltZVdhaXRpbmcuY29lcmNlQXRNb3N0KG1heFdhaXQgLSB0aW1lU2luY2VMYXN0SW52b2tlKSBlbHNlIHRpbWVXYWl0aW5nCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2hvdWxkSW52b2tlKHRpbWU6IExvbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgdGltZVNpbmNlTGFzdENhbGwgPSB0aW1lIC0gbGFzdENhbGxUaW1lCiAgICAgICAgdmFsIHRpbWVTaW5jZUxhc3RJbnZva2UgPSB0aW1lIC0gbGFzdEludm9rZVRpbWUKCiAgICAgICAgcmV0dXJuIGxhc3RDYWxsVGltZSA9PSAtMUwKICAgICAgICAgICAgICAgIHx8IHRpbWVTaW5jZUxhc3RDYWxsID49IHdhaXQKICAgICAgICAgICAgICAgIHx8IHRpbWVTaW5jZUxhc3RDYWxsIDwgMAogICAgICAgICAgICAgICAgfHwgbWF4aW5nICYmIHRpbWVTaW5jZUxhc3RJbnZva2UgPj0gbWF4V2FpdAogICAgfQoKICAgIHByaXZhdGUgZnVuIHRpbWVyRXhwaXJlZCgpIHsKICAgICAgICB2YWwgdGltZSA9IFN5c3RlbUNsb2NrLnVwdGltZU1pbGxpcygpCiAgICAgICAgaWYgKHNob3VsZEludm9rZSh0aW1lKSkgewogICAgICAgICAgICB0cmFpbGluZ0VkZ2UodGltZSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzdGFydFRpbWVyKHJlbWFpbmluZ1dhaXQodGltZSkpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBjYW5jZWwoKSB7CiAgICAgICAgaWYgKGhhc1RpbWVyKSB7CiAgICAgICAgICAgIGNhbmNlbFRpbWVyKCkKICAgICAgICB9CiAgICAgICAgbGFzdEludm9rZVRpbWUgPSAwCiAgICAgICAgbGFzdENhbGxUaW1lID0gLTFMCiAgICAgICAgaGFzVGltZXIgPSBmYWxzZQogICAgfQoKICAgIGZ1biBmbHVzaCgpOiBUPyB7CiAgICAgICAgcmV0dXJuIGlmIChoYXNUaW1lcikgdHJhaWxpbmdFZGdlKFN5c3RlbUNsb2NrLnVwdGltZU1pbGxpcygpKSBlbHNlIHJlc3VsdAogICAgfQoKICAgIGZ1biBwZW5kaW5nKCk6IEJvb2xlYW4gPSBoYXNUaW1lcgoKICAgIG9wZXJhdG9yIGZ1biBpbnZva2UoKTogVD8gewogICAgICAgIHZhbCB0aW1lID0gU3lzdGVtQ2xvY2sudXB0aW1lTWlsbGlzKCkKICAgICAgICB2YWwgaXNJbnZva2luZyA9IHNob3VsZEludm9rZSh0aW1lKQoKICAgICAgICBsYXN0Q2FsbFRpbWUgPSB0aW1lCgogICAgICAgIGlmIChpc0ludm9raW5nKSB7CiAgICAgICAgICAgIGlmICghaGFzVGltZXIpIHsKICAgICAgICAgICAgICAgIHJldHVybiBsZWFkaW5nRWRnZShsYXN0Q2FsbFRpbWUpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKG1heGluZykgewogICAgICAgICAgICAgICAgc3RhcnRUaW1lcih3YWl0KQogICAgICAgICAgICAgICAgcmV0dXJuIGludm9rZUZ1bmMobGFzdENhbGxUaW1lKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBpZiAoIWhhc1RpbWVyKSB7CiAgICAgICAgICAgIHN0YXJ0VGltZXIod2FpdCkKICAgICAgICB9CgogICAgICAgIHJldHVybiByZXN1bHQKICAgIH0KCn0KCmZ1biA8VD4gZGVib3VuY2UoCiAgICB3YWl0OiBMb25nID0gMEwsCiAgICBtYXhXYWl0OiBMb25nID0gLTFMLAogICAgbGVhZGluZzogQm9vbGVhbiA9IGZhbHNlLAogICAgdHJhaWxpbmc6IEJvb2xlYW4gPSB0cnVlLAogICAgZnVuYzogKCkgLT4gVAopID0gRGVib3VuY2Uod2FpdCwgbWF4V2FpdCwgbGVhZGluZywgdHJhaWxpbmcsIGZ1bmMpCg==
+package io.legado.app.utils
+
+import android.os.SystemClock
+import kotlin.math.max
+
+@Suppress("MemberVisibilityCanBePrivate")
+open class Debounce<T>(
+    var wait: Long = 0L,
+    var maxWait: Long = -1L,
+    var leading: Boolean = false,
+    var trailing: Boolean = true,
+    private val func: () -> T
+) {
+    companion object {
+        private val handler by lazy { buildMainHandler() }
+    }
+
+    private var lastCallTime = -1L
+    private var lastInvokeTime = 0L
+    private val maxing get() = maxWait != -1L
+    private var result: T? = null
+    private var hasTimer = false
+    private val timerExpiredRunnable = Runnable {
+        timerExpired()
+    }
+
+    init {
+        maxWait = if (maxing) max(maxWait, wait) else maxWait
+    }
+
+    private fun invokeFunc(time: Long): T {
+        lastInvokeTime = time
+        return func.invoke().also { result = it }
+    }
+
+    private fun startTimer(wait: Long) {
+        hasTimer = true
+        handler.postDelayed(timerExpiredRunnable, wait)
+    }
+
+    private fun cancelTimer() {
+        handler.removeCallbacks(timerExpiredRunnable)
+    }
+
+    private fun leadingEdge(time: Long): T? {
+        lastInvokeTime = time
+        startTimer(wait)
+        return if (leading) invokeFunc(time) else result
+    }
+
+    private fun trailingEdge(time: Long): T? {
+        hasTimer = false
+        return if (trailing) invokeFunc(time) else result
+    }
+
+    private fun remainingWait(time: Long): Long {
+        val timeSinceLastCall = time - lastCallTime
+        val timeSinceLastInvoke = time - lastInvokeTime
+        val timeWaiting = wait - timeSinceLastCall
+
+        return if (maxing) timeWaiting.coerceAtMost(maxWait - timeSinceLastInvoke) else timeWaiting
+    }
+
+    private fun shouldInvoke(time: Long): Boolean {
+        val timeSinceLastCall = time - lastCallTime
+        val timeSinceLastInvoke = time - lastInvokeTime
+
+        return lastCallTime == -1L
+                || timeSinceLastCall >= wait
+                || timeSinceLastCall < 0
+                || maxing && timeSinceLastInvoke >= maxWait
+    }
+
+    private fun timerExpired() {
+        val time = SystemClock.uptimeMillis()
+        if (shouldInvoke(time)) {
+            trailingEdge(time)
+        } else {
+            startTimer(remainingWait(time))
+        }
+    }
+
+    fun cancel() {
+        if (hasTimer) {
+            cancelTimer()
+        }
+        lastInvokeTime = 0
+        lastCallTime = -1L
+        hasTimer = false
+    }
+
+    fun flush(): T? {
+        return if (hasTimer) trailingEdge(SystemClock.uptimeMillis()) else result
+    }
+
+    fun pending(): Boolean = hasTimer
+
+    operator fun invoke(): T? {
+        val time = SystemClock.uptimeMillis()
+        val isInvoking = shouldInvoke(time)
+
+        lastCallTime = time
+
+        if (isInvoking) {
+            if (!hasTimer) {
+                return leadingEdge(lastCallTime)
+            }
+            if (maxing) {
+                startTimer(wait)
+                return invokeFunc(lastCallTime)
+            }
+        }
+
+        if (!hasTimer) {
+            startTimer(wait)
+        }
+
+        return result
+    }
+
+}
+
+fun <T> debounce(
+    wait: Long = 0L,
+    maxWait: Long = -1L,
+    leading: Boolean = false,
+    trailing: Boolean = true,
+    func: () -> T
+) = Debounce(wait, maxWait, leading, trailing, func)

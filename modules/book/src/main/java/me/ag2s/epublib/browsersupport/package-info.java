@@ -1,1 +1,7 @@
-LyoqCiAqIFByb3ZpZGVzIGNsYXNzZXMgdGhhdCBoZWxwIG1ha2UgYW4gZXB1YiByZWFkZXIgYXBwbGljYXRpb24uCiAqIDxwPgogKiBUaGVzZSBjbGFzc2VzIGhhdmUgbm8gZGVwZW5kZW5jaWVzIG9uIGdyYXBoaWMgdG9vbGtpdHMsIHRoZXkncmUgcHVyZWx5CiAqIHRvIGhlbHAgd2l0aCB0aGUgYnJvd3NpbmcvbmF2aWdhdGlvbiBsb2dpYy4KICovCnBhY2thZ2UgbWUuYWcycy5lcHVibGliLmJyb3dzZXJzdXBwb3J0Owo=
+/**
+ * Provides classes that help make an epub reader application.
+ * <p>
+ * These classes have no dependencies on graphic toolkits, they're purely
+ * to help with the browsing/navigation logic.
+ */
+package me.ag2s.epublib.browsersupport;

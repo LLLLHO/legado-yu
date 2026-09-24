@@ -1,1 +1,374 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzCgoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uS2VlcAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rQ2hhcHRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJlcGxhY2VSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5Cb29rQ29udGVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suRXB1YkZpbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UucHJvdmlkZXIuTGF5b3V0UHJvZ3Jlc3NMaXN0ZW5lcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5wcm92aWRlci5UZXh0Q2hhcHRlckxheW91dAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mYXN0QmluYXJ5U2VhcmNoQnkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQgb3JnLmpzb3VwLnBhcnNlci5QYXJzZXIKaW1wb3J0IGtvdGxpbi5tYXRoLmFicwppbXBvcnQga290bGluLm1hdGgubWluCgovKioKICog56ug6IqC5L+h5oGvCiAqLwpAS2VlcApAU3VwcHJlc3MoInVudXNlZCIpCmRhdGEgY2xhc3MgVGV4dENoYXB0ZXIoCiAgICB2YWwgY2hhcHRlcjogQm9va0NoYXB0ZXIsCiAgICB2YWwgcG9zaXRpb246IEludCwKICAgIHZhbCB0aXRsZTogU3RyaW5nLAogICAgdmFsIGNoYXB0ZXJzU2l6ZTogSW50LAogICAgdmFsIHNhbWVUaXRsZVJlbW92ZWQ6IEJvb2xlYW4sCiAgICB2YWwgaXNWaXA6IEJvb2xlYW4sCiAgICB2YWwgaXNQYXk6IEJvb2xlYW4sCiAgICAvL+i1t+aViOeahOabv+aNouinhOWImQogICAgdmFsIGVmZmVjdGl2ZVJlcGxhY2VSdWxlczogTGlzdDxSZXBsYWNlUnVsZT4/CikgOiBMYXlvdXRQcm9ncmVzc0xpc3RlbmVyIHsKCiAgICBwcml2YXRlIHZhbCB0ZXh0UGFnZXMgPSBhcnJheUxpc3RPZjxUZXh0UGFnZT4oKQogICAgdmFsIHBhZ2VzOiBMaXN0PFRleHRQYWdlPiBnZXQoKSA9IHRleHRQYWdlcwoKICAgIHByaXZhdGUgdmFyIGxheW91dDogVGV4dENoYXB0ZXJMYXlvdXQ/ID0gbnVsbAoKICAgIHZhbCBsYXlvdXRDaGFubmVsIGdldCgpID0gbGF5b3V0ISEuY2hhbm5lbAoKICAgIGZ1biBnZXRQYWdlKGluZGV4OiBJbnQpOiBUZXh0UGFnZT8gewogICAgICAgIHJldHVybiBwYWdlcy5nZXRPck51bGwoaW5kZXgpCiAgICB9CgogICAgZnVuIGdldFBhZ2VCeVJlYWRQb3MocmVhZFBvczogSW50KTogVGV4dFBhZ2U/IHsKICAgICAgICByZXR1cm4gZ2V0UGFnZShnZXRQYWdlSW5kZXhCeUNoYXJJbmRleChyZWFkUG9zKSkKICAgIH0KCiAgICB2YWwgbGFzdFBhZ2U6IFRleHRQYWdlPyBnZXQoKSA9IHBhZ2VzLmxhc3RPck51bGwoKQoKICAgIHZhbCBsYXN0SW5kZXg6IEludCBnZXQoKSA9IHBhZ2VzLmxhc3RJbmRleAoKICAgIHZhbCBsYXN0UmVhZExlbmd0aDogSW50IGdldCgpID0gZ2V0UmVhZExlbmd0aChsYXN0SW5kZXgpCgogICAgdmFsIHBhZ2VTaXplOiBJbnQgZ2V0KCkgPSBwYWdlcy5zaXplCgogICAgdmFyIGxpc3RlbmVyOiBMYXlvdXRQcm9ncmVzc0xpc3RlbmVyPyA9IG51bGwKCiAgICB2YXIgaXNDb21wbGV0ZWQgPSBmYWxzZQoKICAgIHZhbCBwYXJhZ3JhcGhzIGJ5IGxhenkgewogICAgICAgIHBhcmFncmFwaHNJbnRlcm5hbAogICAgfQoKICAgIHZhbCBwYWdlUGFyYWdyYXBocyBieSBsYXp5IHsKICAgICAgICBwYWdlUGFyYWdyYXBoc0ludGVybmFsCiAgICB9CgogICAgdmFsIHBhcmFncmFwaHNJbnRlcm5hbDogQXJyYXlMaXN0PFRleHRQYXJhZ3JhcGg+CiAgICAgICAgZ2V0KCkgewogICAgICAgICAgICB2YWwgcGFyYWdyYXBocyA9IGFycmF5TGlzdE9mPFRleHRQYXJhZ3JhcGg+KCkKICAgICAgICAgICAgZm9yIChpIGluIHBhZ2VzLmluZGljZXMpIHsKICAgICAgICAgICAgICAgIHZhbCBsaW5lcyA9IHBhZ2VzW2ldLmxpbmVzCiAgICAgICAgICAgICAgICBmb3IgKGEgaW4gbGluZXMuaW5kaWNlcykgewogICAgICAgICAgICAgICAgICAgIHZhbCBsaW5lID0gbGluZXNbYV0KICAgICAgICAgICAgICAgICAgICBpZiAobGluZS5wYXJhZ3JhcGhOdW0gPD0gMCkgY29udGludWUKICAgICAgICAgICAgICAgICAgICBpZiAocGFyYWdyYXBocy5sYXN0SW5kZXggPCBsaW5lLnBhcmFncmFwaE51bSAtIDEpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcGFyYWdyYXBocy5hZGQoVGV4dFBhcmFncmFwaChsaW5lLnBhcmFncmFwaE51bSkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHBhcmFncmFwaHNbbGluZS5wYXJhZ3JhcGhOdW0gLSAxXS50ZXh0TGluZXMuYWRkKGxpbmUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHBhcmFncmFwaHMKICAgICAgICB9CgogICAgdmFsIHBhZ2VQYXJhZ3JhcGhzSW50ZXJuYWw6IExpc3Q8VGV4dFBhcmFncmFwaD4KICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIHZhbCBwYXJhZ3JhcGhzID0gYXJyYXlMaXN0T2Y8VGV4dFBhcmFncmFwaD4oKQogICAgICAgICAgICBmb3IgKGkgaW4gcGFnZXMuaW5kaWNlcykgewogICAgICAgICAgICAgICAgcGFyYWdyYXBocy5hZGRBbGwocGFnZXNbaV0ucGFyYWdyYXBocykKICAgICAgICAgICAgfQogICAgICAgICAgICBmb3IgKGkgaW4gcGFyYWdyYXBocy5pbmRpY2VzKSB7CiAgICAgICAgICAgICAgICBwYXJhZ3JhcGhzW2ldLm51bSA9IGkgKyAxCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHBhcmFncmFwaHMKICAgICAgICB9CgogICAgLyoqCiAgICAgKiBAcGFyYW0gaW5kZXgg6aG15pWwCiAgICAgKiBAcmV0dXJuIOaYr+WQpuaYr+acgOWQjuS4gOmhtQogICAgICovCiAgICBmdW4gaXNMYXN0SW5kZXgoaW5kZXg6IEludCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBpc0NvbXBsZXRlZCAmJiBpbmRleCA+PSBwYWdlcy5zaXplIC0gMQogICAgfQoKICAgIGZ1biBpc0xhc3RJbmRleEN1cnJlbnQoaW5kZXg6IEludCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBpbmRleCA+PSBwYWdlcy5zaXplIC0gMQogICAgfQoKICAgIC8qKgogICAgICogQHBhcmFtIHBhZ2VJbmRleCDpobXmlbAKICAgICAqIEByZXR1cm4g5bey6K+76ZW/5bqmCiAgICAgKi8KICAgIGZ1biBnZXRSZWFkTGVuZ3RoKHBhZ2VJbmRleDogSW50KTogSW50IHsKICAgICAgICBpZiAocGFnZUluZGV4IDwgMCB8fCBwYWdlcy5pc0VtcHR5KCkpIHJldHVybiAwCiAgICAgICAgcmV0dXJuIHBhZ2VzW21pbihwYWdlSW5kZXgsIGxhc3RJbmRleCldLmNoYXB0ZXJQb3NpdGlvbgogICAgICAgIC8qCiAgICAgICAgdmFyIGxlbmd0aCA9IDAKICAgICAgICB2YWwgbWF4SW5kZXggPSBtaW4ocGFnZUluZGV4LCBwYWdlcy5zaXplKQogICAgICAgIGZvciAoaW5kZXggaW4gMCB1bnRpbCBtYXhJbmRleCkgewogICAgICAgICAgICBsZW5ndGggKz0gcGFnZXNbaW5kZXhdLmNoYXJTaXplCiAgICAgICAgfQogICAgICAgIHJldHVybiBsZW5ndGgKICAgICAgICAqLwogICAgfQoKICAgIC8qKgogICAgICogQHBhcmFtIGxlbmd0aCDlvZPliY3pobXpnaLmloflrZflnKjnq6DoioLkuK3nmoTkvY3nva4KICAgICAqIEByZXR1cm4g5LiL5LiA6aG15L2N572uLOWmguaenOayoeacieS4i+S4gOmhtei/lOWbni0xCiAgICAgKi8KICAgIGZ1biBnZXROZXh0UGFnZUxlbmd0aChsZW5ndGg6IEludCk6IEludCB7CiAgICAgICAgdmFsIHBhZ2VJbmRleCA9IGdldFBhZ2VJbmRleEJ5Q2hhckluZGV4KGxlbmd0aCkKICAgICAgICBpZiAocGFnZUluZGV4ICsgMSA+PSBwYWdlU2l6ZSkgewogICAgICAgICAgICByZXR1cm4gLTEKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGdldFJlYWRMZW5ndGgocGFnZUluZGV4ICsgMSkKICAgIH0KCiAgICAvKioKICAgICAqIEBwYXJhbSBsZW5ndGgg5b2T5YmN6aG16Z2i5paH5a2X5Zyo56ug6IqC5Lit55qE5L2N572uCiAgICAgKiBAcmV0dXJuIOS4iuS4gOmhteS9jee9rizlpoLmnpzmsqHmnInkuIrkuIDpobXov5Tlm54tMQogICAgICovCiAgICBmdW4gZ2V0UHJldlBhZ2VMZW5ndGgobGVuZ3RoOiBJbnQpOiBJbnQgewogICAgICAgIHZhbCBwYWdlSW5kZXggPSBnZXRQYWdlSW5kZXhCeUNoYXJJbmRleChsZW5ndGgpCiAgICAgICAgaWYgKHBhZ2VJbmRleCAtIDEgPCAwKSB7CiAgICAgICAgICAgIHJldHVybiAtMQogICAgICAgIH0KICAgICAgICByZXR1cm4gZ2V0UmVhZExlbmd0aChwYWdlSW5kZXggLSAxKQogICAgfQoKICAgIC8qKgogICAgICog6I635Y+W5YaF5a65CiAgICAgKi8KICAgIGZ1biBnZXRDb250ZW50KCk6IFN0cmluZyB7CiAgICAgICAgdmFsIHN0cmluZ0J1aWxkZXIgPSBTdHJpbmdCdWlsZGVyKCkKICAgICAgICBwYWdlcy5mb3JFYWNoIHsKICAgICAgICAgICAgc3RyaW5nQnVpbGRlci5hcHBlbmQoaXQudGV4dCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHN0cmluZ0J1aWxkZXIudG9TdHJpbmcoKQogICAgfQoKICAgIC8qKgogICAgICogQHJldHVybiDojrflj5bmnKror7vmloflrZcKICAgICAqLwogICAgZnVuIGdldFVuUmVhZChwYWdlSW5kZXg6IEludCk6IFN0cmluZyB7CiAgICAgICAgdmFsIHN0cmluZ0J1aWxkZXIgPSBTdHJpbmdCdWlsZGVyKCkKICAgICAgICBpZiAocGFnZXMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIGZvciAoaW5kZXggaW4gcGFnZUluZGV4Li5wYWdlcy5sYXN0SW5kZXgpIHsKICAgICAgICAgICAgICAgIHN0cmluZ0J1aWxkZXIuYXBwZW5kKHBhZ2VzW2luZGV4XS50ZXh0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBzdHJpbmdCdWlsZGVyLnRvU3RyaW5nKCkKICAgIH0KCiAgICAvKioKICAgICAqIEByZXR1cm4g6ZyA6KaB5pyX6K+755qE5paH5pys5YiX6KGoCiAgICAgKiBAcGFyYW0gcGFnZUluZGV4IOi1t+Wni+mhtQogICAgICogQHBhcmFtIHBhZ2VTcGxpdCDmmK/lkKbliIbpobUKICAgICAqIEBwYXJhbSBzdGFydFBvcyDku47lvZPliY3pobXku4DkuYjlnLDmlrnlvIDlp4vmnJfor7sKICAgICAqLwogICAgZnVuIGdldE5lZWRSZWFkQWxvdWQoCiAgICAgICAgcGFnZUluZGV4OiBJbnQsCiAgICAgICAgcGFnZVNwbGl0OiBCb29sZWFuLAogICAgICAgIHN0YXJ0UG9zOiBJbnQsCiAgICAgICAgcGFnZUVuZEluZGV4OiBJbnQgPSBwYWdlcy5sYXN0SW5kZXgKICAgICk6IFN0cmluZyB7CiAgICAgICAgdmFsIHN0cmluZ0J1aWxkZXIgPSBTdHJpbmdCdWlsZGVyKCkKICAgICAgICBpZiAocGFnZXMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIGZvciAoaW5kZXggaW4gcGFnZUluZGV4Li5taW4ocGFnZUVuZEluZGV4LCBwYWdlcy5sYXN0SW5kZXgpKSB7CiAgICAgICAgICAgICAgICB2YWwgcmVhZFRleHQgPSBwYWdlc1tpbmRleF0ucmVhZEFsb3VkVGV4dCgpCiAgICAgICAgICAgICAgICBpZiAocmVhZFRleHQuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgICAgICAgICAgc3RyaW5nQnVpbGRlci5hcHBlbmQocmVhZFRleHQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAocGFnZVNwbGl0ICYmICFzdHJpbmdCdWlsZGVyLmVuZHNXaXRoKCJcbiIpKSB7CiAgICAgICAgICAgICAgICAgICAgc3RyaW5nQnVpbGRlci5hcHBlbmQoIlxuIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB2YWwgcmVzdWx0ID0gc3RyaW5nQnVpbGRlci50b1N0cmluZygpCiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICBzdGFydFBvcyA8PSAwIC0+IHJlc3VsdAogICAgICAgICAgICBzdGFydFBvcyA+PSByZXN1bHQubGVuZ3RoIC0+ICIiCiAgICAgICAgICAgIGVsc2UgLT4gcmVzdWx0LnN1YnN0cmluZyhzdGFydFBvcykKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gVGV4dFBhZ2UucmVhZEFsb3VkVGV4dCgpOiBTdHJpbmcgewogICAgICAgIHZhbCBuYXRpdmVUZXh0ID0gaWYgKGlzTmF0aXZlRXB1YlBhZ2UoKSkgZXh0cmFjdE5hdGl2ZVRleHQoKSBlbHNlICIiCiAgICAgICAgcmV0dXJuIFJlYWRBbG91ZFRleHRDbGVhbmVyLmNsZWFuVmlzaWJsZVRleHQobmF0aXZlVGV4dC5pZkJsYW5rIHsgdGV4dCB9KQogICAgfQoKICAgIHByaXZhdGUgZnVuIFN0cmluZy5jbGVhblJlYWRBbG91ZE1hcmt1cCgpOiBTdHJpbmcgewogICAgICAgIGlmIChpc0JsYW5rKCkpIHJldHVybiAiIgogICAgICAgIHZhciByZXN1bHQgPSB0aGlzCiAgICAgICAgaWYgKHJlc3VsdC50cmltU3RhcnQoKS5zdGFydHNXaXRoKEVwdWJGaWxlLk5BVElWRV9DT05URU5UX0ZMQUcsIGlnbm9yZUNhc2UgPSB0cnVlKSkgewogICAgICAgICAgICByZXR1cm4gIiIKICAgICAgICB9CiAgICAgICAgcmVzdWx0ID0gcmVhZEFsb3VkVXNlSHRtbFJlZ2V4LnJlcGxhY2UocmVzdWx0KSB7IG1hdGNoIC0+CiAgICAgICAgICAgIG1hdGNoLmdyb3VwVmFsdWVzLmdldE9yTnVsbCgxKS5vckVtcHR5KCkKICAgICAgICB9CiAgICAgICAgcmVzdWx0ID0gcmVhZEFsb3VkSW1nUmVnZXgucmVwbGFjZShyZXN1bHQsICIiKQogICAgICAgIHJlc3VsdCA9IHJlYWRBbG91ZEJyZWFrVGFnUmVnZXgucmVwbGFjZShyZXN1bHQsICJcbiIpCiAgICAgICAgcmVzdWx0ID0gcmVhZEFsb3VkVGFnUmVnZXgucmVwbGFjZShyZXN1bHQsICIiKQogICAgICAgIHJlc3VsdCA9IFBhcnNlci51bmVzY2FwZUVudGl0aWVzKHJlc3VsdCwgZmFsc2UpCiAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgICAgICAgICAucmVwbGFjZShSZWdleCgiW+iiruqngV0iKSwgIiAiKQogICAgICAgICAgICAucmVwbGFjZShSZWdleCgiW1xcdFxceDBCXFxmXFxyIF0rIiksICIgIikKICAgICAgICAgICAgLnJlcGxhY2UoUmVnZXgoIiAqXFxuKyAqIiksICJcbiIpCiAgICAgICAgICAgIC5yZXBsYWNlKFJlZ2V4KCJcXG57Myx9IiksICJcblxuIikKICAgICAgICAgICAgLnRyaW0oKQogICAgfQoKICAgIGZ1biBnZXRQYXJhZ3JhcGhOdW0oCiAgICAgICAgcG9zaXRpb246IEludCwKICAgICAgICBwYWdlU3BsaXQ6IEJvb2xlYW4sCiAgICApOiBJbnQgewogICAgICAgIHZhbCBwYXJhZ3JhcGhzID0gZ2V0UGFyYWdyYXBocyhwYWdlU3BsaXQpCiAgICAgICAgcGFyYWdyYXBocy5mb3JFYWNoIHsgcGFyYWdyYXBoIC0+CiAgICAgICAgICAgIGlmIChwb3NpdGlvbiBpbiBwYXJhZ3JhcGguY2hhcHRlckluZGljZXMpIHsKICAgICAgICAgICAgICAgIHJldHVybiBwYXJhZ3JhcGgubnVtCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIC0xCiAgICB9CgogICAgZnVuIGdldFBhcmFncmFwaHMocGFnZVNwbGl0OiBCb29sZWFuKTogTGlzdDxUZXh0UGFyYWdyYXBoPiB7CiAgICAgICAgcmV0dXJuIGlmIChwYWdlU3BsaXQpIHsKICAgICAgICAgICAgaWYgKGlzQ29tcGxldGVkKSBwYWdlUGFyYWdyYXBocyBlbHNlIHBhZ2VQYXJhZ3JhcGhzSW50ZXJuYWwKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBpZiAoaXNDb21wbGV0ZWQpIHBhcmFncmFwaHMgZWxzZSBwYXJhZ3JhcGhzSW50ZXJuYWwKICAgICAgICB9CiAgICB9CgogICAgZnVuIGdldExhc3RQYXJhZ3JhcGhQb3NpdGlvbigpOiBJbnQgewogICAgICAgIHJldHVybiBwYWdlUGFyYWdyYXBocy5sYXN0KCkuY2hhcHRlclBvc2l0aW9uCiAgICB9CgogICAgLyoqCiAgICAgKiBAcmV0dXJuIOagueaNrue0ouW8leS9jee9ruiOt+WPluaJgOWcqOmhtQogICAgICovCiAgICBmdW4gZ2V0UGFnZUluZGV4QnlDaGFySW5kZXgoY2hhckluZGV4OiBJbnQpOiBJbnQgewogICAgICAgIHZhbCBwYWdlU2l6ZSA9IHBhZ2VzLnNpemUKICAgICAgICBpZiAocGFnZVNpemUgPT0gMCkgewogICAgICAgICAgICByZXR1cm4gLTEKICAgICAgICB9CiAgICAgICAgdmFsIGJJbmRleCA9IHBhZ2VzLmZhc3RCaW5hcnlTZWFyY2hCeShjaGFySW5kZXgsIDAsIHBhZ2VTaXplKSB7CiAgICAgICAgICAgIGl0LmNoYXB0ZXJQb3NpdGlvbgogICAgICAgIH0KICAgICAgICB2YWwgaW5kZXggPSBhYnMoYkluZGV4ICsgMSkgLSAxCiAgICAgICAgLy8g5Yik5pat5piv5ZCm5bey57uP5o6S54mI5YiwIGNoYXJJbmRleCDvvIzmsqHmnInliJnov5Tlm54gLTEKICAgICAgICBpZiAoIWlzQ29tcGxldGVkICYmIGluZGV4ID09IHBhZ2VTaXplIC0gMSkgewogICAgICAgICAgICB2YWwgcGFnZSA9IHBhZ2VzW2luZGV4XQogICAgICAgICAgICB2YWwgcGFnZUVuZFBvcyA9IHBhZ2UuY2hhcHRlclBvc2l0aW9uICsgcGFnZS5jaGFyU2l6ZQogICAgICAgICAgICBpZiAoY2hhckluZGV4ID4gcGFnZUVuZFBvcykgewogICAgICAgICAgICAgICAgcmV0dXJuIC0xCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGluZGV4CiAgICAgICAgLyoKICAgICAgICB2YXIgbGVuZ3RoID0gMAogICAgICAgIGZvciAoaSBpbiBwYWdlcy5pbmRpY2VzKSB7CiAgICAgICAgICAgIHZhbCBwYWdlID0gcGFnZXNbaV0KICAgICAgICAgICAgbGVuZ3RoICs9IHBhZ2UuY2hhclNpemUKICAgICAgICAgICAgaWYgKGxlbmd0aCA+IGNoYXJJbmRleCkgewogICAgICAgICAgICAgICAgcmV0dXJuIHBhZ2UuaW5kZXgKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gcGFnZXMubGFzdEluZGV4CiAgICAgICAgKi8KICAgIH0KCiAgICBmdW4gY2xlYXJTZWFyY2hSZXN1bHQoKSB7CiAgICAgICAgZm9yIChpIGluIHBhZ2VzLmluZGljZXMpIHsKICAgICAgICAgICAgdmFsIHBhZ2UgPSBwYWdlc1tpXQogICAgICAgICAgICBwYWdlLnNlYXJjaFJlc3VsdC5mb3JFYWNoIHsKICAgICAgICAgICAgICAgIGl0LnNlbGVjdGVkID0gZmFsc2UKICAgICAgICAgICAgICAgIGl0LmlzU2VhcmNoUmVzdWx0ID0gZmFsc2UKICAgICAgICAgICAgfQogICAgICAgICAgICBwYWdlLnNlYXJjaFJlc3VsdC5jbGVhcigpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBjcmVhdGVMYXlvdXQoc2NvcGU6IENvcm91dGluZVNjb3BlLCBib29rOiBCb29rLCBib29rQ29udGVudDogQm9va0NvbnRlbnQpIHsKICAgICAgICBpZiAobGF5b3V0ICE9IG51bGwpIHsKICAgICAgICAgICAgdGhyb3cgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCLlt7Lnu4/mjpLniYjov4fkuoYiKQogICAgICAgIH0KICAgICAgICBsYXlvdXQgPSBUZXh0Q2hhcHRlckxheW91dCgKICAgICAgICAgICAgc2NvcGUsCiAgICAgICAgICAgIHRoaXMsCiAgICAgICAgICAgIHRleHRQYWdlcywKICAgICAgICAgICAgYm9vaywKICAgICAgICAgICAgYm9va0NvbnRlbnQsCiAgICAgICAgKQogICAgfQoKICAgIGZ1biBzZXRQcm9ncmVzc0xpc3RlbmVyKGw6IExheW91dFByb2dyZXNzTGlzdGVuZXI/KSB7CiAgICAgICAgaWYgKGlzQ29tcGxldGVkKSB7CiAgICAgICAgICAgIC8vIG5vIG9wCiAgICAgICAgfSBlbHNlIGlmIChsYXlvdXQ/LmV4Y2VwdGlvbiAhPSBudWxsKSB7CiAgICAgICAgICAgIGw/Lm9uTGF5b3V0RXhjZXB0aW9uKGxheW91dD8uZXhjZXB0aW9uISEpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbGlzdGVuZXIgPSBsCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkxheW91dFBhZ2VDb21wbGV0ZWQoaW5kZXg6IEludCwgcGFnZTogVGV4dFBhZ2UpIHsKICAgICAgICBsaXN0ZW5lcj8ub25MYXlvdXRQYWdlQ29tcGxldGVkKGluZGV4LCBwYWdlKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkxheW91dENvbXBsZXRlZCgpIHsKICAgICAgICBpc0NvbXBsZXRlZCA9IHRydWUKICAgICAgICBsaXN0ZW5lcj8ub25MYXlvdXRDb21wbGV0ZWQoKQogICAgICAgIGxpc3RlbmVyID0gbnVsbAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkxheW91dEV4Y2VwdGlvbihlOiBUaHJvd2FibGUpIHsKICAgICAgICBsaXN0ZW5lcj8ub25MYXlvdXRFeGNlcHRpb24oZSkKICAgICAgICBsaXN0ZW5lciA9IG51bGwKICAgIH0KCiAgICBmdW4gY2FuY2VsTGF5b3V0KCkgewogICAgICAgIGxheW91dD8uY2FuY2VsKCkKICAgICAgICBsaXN0ZW5lciA9IG51bGwKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIHZhbCByZWFkQWxvdWRVc2VIdG1sUmVnZXggPSBSZWdleCgKICAgICAgICAgICAgIjx1c2VodG1sW14+XSo+KFtcXHNcXFNdKj8pPC91c2VodG1sPiIsCiAgICAgICAgICAgIFJlZ2V4T3B0aW9uLklHTk9SRV9DQVNFCiAgICAgICAgKQogICAgICAgIHByaXZhdGUgdmFsIHJlYWRBbG91ZEltZ1JlZ2V4ID0gUmVnZXgoCiAgICAgICAgICAgICI8aW1nXFxiW14+XSo+IiwKICAgICAgICAgICAgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UKICAgICAgICApCiAgICAgICAgcHJpdmF0ZSB2YWwgcmVhZEFsb3VkQnJlYWtUYWdSZWdleCA9IFJlZ2V4KAogICAgICAgICAgICAiPC8/KD86cHxkaXZ8YnJ8aHJ8aFsxLTZdfGxpfHRyfHRhYmxlfHNlY3Rpb258YXJ0aWNsZXxkZHxkbClbXj5dKj4iLAogICAgICAgICAgICBSZWdleE9wdGlvbi5JR05PUkVfQ0FTRQogICAgICAgICkKICAgICAgICBwcml2YXRlIHZhbCByZWFkQWxvdWRUYWdSZWdleCA9IFJlZ2V4KAogICAgICAgICAgICAiPC8/W2EtekEtWl1bXj5dKj4iLAogICAgICAgICAgICBSZWdleE9wdGlvbi5JR05PUkVfQ0FTRQogICAgICAgICkKCiAgICAgICAgdmFsIGVtcHR5VGV4dENoYXB0ZXIgPSBUZXh0Q2hhcHRlcigKICAgICAgICAgICAgQm9va0NoYXB0ZXIoKSwgLTEsICJlbXB0eVRleHRDaGFwdGVyIiwgLTEsCiAgICAgICAgICAgIHNhbWVUaXRsZVJlbW92ZWQgPSBmYWxzZSwKICAgICAgICAgICAgaXNWaXAgPSBmYWxzZSwKICAgICAgICAgICAgaXNQYXkgPSBmYWxzZSwKICAgICAgICAgICAgbnVsbAogICAgICAgICkuYXBwbHkgeyBpc0NvbXBsZXRlZCA9IHRydWUgfQogICAgfQoKfQo=
+package io.legado.app.ui.book.read.page.entities
+
+
+import androidx.annotation.Keep
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.data.entities.ReplaceRule
+import io.legado.app.help.book.BookContent
+import io.legado.app.model.localBook.EpubFile
+import io.legado.app.ui.book.read.page.provider.LayoutProgressListener
+import io.legado.app.ui.book.read.page.provider.TextChapterLayout
+import io.legado.app.utils.fastBinarySearchBy
+import kotlinx.coroutines.CoroutineScope
+import org.jsoup.parser.Parser
+import kotlin.math.abs
+import kotlin.math.min
+
+/**
+ * 章节信息
+ */
+@Keep
+@Suppress("unused")
+data class TextChapter(
+    val chapter: BookChapter,
+    val position: Int,
+    val title: String,
+    val chaptersSize: Int,
+    val sameTitleRemoved: Boolean,
+    val isVip: Boolean,
+    val isPay: Boolean,
+    //起效的替换规则
+    val effectiveReplaceRules: List<ReplaceRule>?
+) : LayoutProgressListener {
+
+    private val textPages = arrayListOf<TextPage>()
+    val pages: List<TextPage> get() = textPages
+
+    private var layout: TextChapterLayout? = null
+
+    val layoutChannel get() = layout!!.channel
+
+    fun getPage(index: Int): TextPage? {
+        return pages.getOrNull(index)
+    }
+
+    fun getPageByReadPos(readPos: Int): TextPage? {
+        return getPage(getPageIndexByCharIndex(readPos))
+    }
+
+    val lastPage: TextPage? get() = pages.lastOrNull()
+
+    val lastIndex: Int get() = pages.lastIndex
+
+    val lastReadLength: Int get() = getReadLength(lastIndex)
+
+    val pageSize: Int get() = pages.size
+
+    var listener: LayoutProgressListener? = null
+
+    var isCompleted = false
+
+    val paragraphs by lazy {
+        paragraphsInternal
+    }
+
+    val pageParagraphs by lazy {
+        pageParagraphsInternal
+    }
+
+    val paragraphsInternal: ArrayList<TextParagraph>
+        get() {
+            val paragraphs = arrayListOf<TextParagraph>()
+            for (i in pages.indices) {
+                val lines = pages[i].lines
+                for (a in lines.indices) {
+                    val line = lines[a]
+                    if (line.paragraphNum <= 0) continue
+                    if (paragraphs.lastIndex < line.paragraphNum - 1) {
+                        paragraphs.add(TextParagraph(line.paragraphNum))
+                    }
+                    paragraphs[line.paragraphNum - 1].textLines.add(line)
+                }
+            }
+            return paragraphs
+        }
+
+    val pageParagraphsInternal: List<TextParagraph>
+        get() {
+            val paragraphs = arrayListOf<TextParagraph>()
+            for (i in pages.indices) {
+                paragraphs.addAll(pages[i].paragraphs)
+            }
+            for (i in paragraphs.indices) {
+                paragraphs[i].num = i + 1
+            }
+            return paragraphs
+        }
+
+    /**
+     * @param index 页数
+     * @return 是否是最后一页
+     */
+    fun isLastIndex(index: Int): Boolean {
+        return isCompleted && index >= pages.size - 1
+    }
+
+    fun isLastIndexCurrent(index: Int): Boolean {
+        return index >= pages.size - 1
+    }
+
+    /**
+     * @param pageIndex 页数
+     * @return 已读长度
+     */
+    fun getReadLength(pageIndex: Int): Int {
+        if (pageIndex < 0 || pages.isEmpty()) return 0
+        return pages[min(pageIndex, lastIndex)].chapterPosition
+        /*
+        var length = 0
+        val maxIndex = min(pageIndex, pages.size)
+        for (index in 0 until maxIndex) {
+            length += pages[index].charSize
+        }
+        return length
+        */
+    }
+
+    /**
+     * @param length 当前页面文字在章节中的位置
+     * @return 下一页位置,如果没有下一页返回-1
+     */
+    fun getNextPageLength(length: Int): Int {
+        val pageIndex = getPageIndexByCharIndex(length)
+        if (pageIndex + 1 >= pageSize) {
+            return -1
+        }
+        return getReadLength(pageIndex + 1)
+    }
+
+    /**
+     * @param length 当前页面文字在章节中的位置
+     * @return 上一页位置,如果没有上一页返回-1
+     */
+    fun getPrevPageLength(length: Int): Int {
+        val pageIndex = getPageIndexByCharIndex(length)
+        if (pageIndex - 1 < 0) {
+            return -1
+        }
+        return getReadLength(pageIndex - 1)
+    }
+
+    /**
+     * 获取内容
+     */
+    fun getContent(): String {
+        val stringBuilder = StringBuilder()
+        pages.forEach {
+            stringBuilder.append(it.text)
+        }
+        return stringBuilder.toString()
+    }
+
+    /**
+     * @return 获取未读文字
+     */
+    fun getUnRead(pageIndex: Int): String {
+        val stringBuilder = StringBuilder()
+        if (pages.isNotEmpty()) {
+            for (index in pageIndex..pages.lastIndex) {
+                stringBuilder.append(pages[index].text)
+            }
+        }
+        return stringBuilder.toString()
+    }
+
+    /**
+     * @return 需要朗读的文本列表
+     * @param pageIndex 起始页
+     * @param pageSplit 是否分页
+     * @param startPos 从当前页什么地方开始朗读
+     */
+    fun getNeedReadAloud(
+        pageIndex: Int,
+        pageSplit: Boolean,
+        startPos: Int,
+        pageEndIndex: Int = pages.lastIndex
+    ): String {
+        val stringBuilder = StringBuilder()
+        if (pages.isNotEmpty()) {
+            for (index in pageIndex..min(pageEndIndex, pages.lastIndex)) {
+                val readText = pages[index].readAloudText()
+                if (readText.isNotBlank()) {
+                    stringBuilder.append(readText)
+                }
+                if (pageSplit && !stringBuilder.endsWith("\n")) {
+                    stringBuilder.append("\n")
+                }
+            }
+        }
+        val result = stringBuilder.toString()
+        return when {
+            startPos <= 0 -> result
+            startPos >= result.length -> ""
+            else -> result.substring(startPos)
+        }
+    }
+
+    private fun TextPage.readAloudText(): String {
+        val nativeText = if (isNativeEpubPage()) extractNativeText() else ""
+        return ReadAloudTextCleaner.cleanVisibleText(nativeText.ifBlank { text })
+    }
+
+    private fun String.cleanReadAloudMarkup(): String {
+        if (isBlank()) return ""
+        var result = this
+        if (result.trimStart().startsWith(EpubFile.NATIVE_CONTENT_FLAG, ignoreCase = true)) {
+            return ""
+        }
+        result = readAloudUseHtmlRegex.replace(result) { match ->
+            match.groupValues.getOrNull(1).orEmpty()
+        }
+        result = readAloudImgRegex.replace(result, "")
+        result = readAloudBreakTagRegex.replace(result, "\n")
+        result = readAloudTagRegex.replace(result, "")
+        result = Parser.unescapeEntities(result, false)
+        return result
+            .replace(Regex("[袮꧁]"), " ")
+            .replace(Regex("[\\t\\x0B\\f\\r ]+"), " ")
+            .replace(Regex(" *\\n+ *"), "\n")
+            .replace(Regex("\\n{3,}"), "\n\n")
+            .trim()
+    }
+
+    fun getParagraphNum(
+        position: Int,
+        pageSplit: Boolean,
+    ): Int {
+        val paragraphs = getParagraphs(pageSplit)
+        paragraphs.forEach { paragraph ->
+            if (position in paragraph.chapterIndices) {
+                return paragraph.num
+            }
+        }
+        return -1
+    }
+
+    fun getParagraphs(pageSplit: Boolean): List<TextParagraph> {
+        return if (pageSplit) {
+            if (isCompleted) pageParagraphs else pageParagraphsInternal
+        } else {
+            if (isCompleted) paragraphs else paragraphsInternal
+        }
+    }
+
+    fun getLastParagraphPosition(): Int {
+        return pageParagraphs.last().chapterPosition
+    }
+
+    /**
+     * @return 根据索引位置获取所在页
+     */
+    fun getPageIndexByCharIndex(charIndex: Int): Int {
+        val pageSize = pages.size
+        if (pageSize == 0) {
+            return -1
+        }
+        val bIndex = pages.fastBinarySearchBy(charIndex, 0, pageSize) {
+            it.chapterPosition
+        }
+        val index = abs(bIndex + 1) - 1
+        // 判断是否已经排版到 charIndex ，没有则返回 -1
+        if (!isCompleted && index == pageSize - 1) {
+            val page = pages[index]
+            val pageEndPos = page.chapterPosition + page.charSize
+            if (charIndex > pageEndPos) {
+                return -1
+            }
+        }
+        return index
+        /*
+        var length = 0
+        for (i in pages.indices) {
+            val page = pages[i]
+            length += page.charSize
+            if (length > charIndex) {
+                return page.index
+            }
+        }
+        return pages.lastIndex
+        */
+    }
+
+    fun clearSearchResult() {
+        for (i in pages.indices) {
+            val page = pages[i]
+            page.searchResult.forEach {
+                it.selected = false
+                it.isSearchResult = false
+            }
+            page.searchResult.clear()
+        }
+    }
+
+    fun createLayout(scope: CoroutineScope, book: Book, bookContent: BookContent) {
+        if (layout != null) {
+            throw IllegalStateException("已经排版过了")
+        }
+        layout = TextChapterLayout(
+            scope,
+            this,
+            textPages,
+            book,
+            bookContent,
+        )
+    }
+
+    fun setProgressListener(l: LayoutProgressListener?) {
+        if (isCompleted) {
+            // no op
+        } else if (layout?.exception != null) {
+            l?.onLayoutException(layout?.exception!!)
+        } else {
+            listener = l
+        }
+    }
+
+    override fun onLayoutPageCompleted(index: Int, page: TextPage) {
+        listener?.onLayoutPageCompleted(index, page)
+    }
+
+    override fun onLayoutCompleted() {
+        isCompleted = true
+        listener?.onLayoutCompleted()
+        listener = null
+    }
+
+    override fun onLayoutException(e: Throwable) {
+        listener?.onLayoutException(e)
+        listener = null
+    }
+
+    fun cancelLayout() {
+        layout?.cancel()
+        listener = null
+    }
+
+    companion object {
+        private val readAloudUseHtmlRegex = Regex(
+            "<usehtml[^>]*>([\\s\\S]*?)</usehtml>",
+            RegexOption.IGNORE_CASE
+        )
+        private val readAloudImgRegex = Regex(
+            "<img\\b[^>]*>",
+            RegexOption.IGNORE_CASE
+        )
+        private val readAloudBreakTagRegex = Regex(
+            "</?(?:p|div|br|hr|h[1-6]|li|tr|table|section|article|dd|dl)[^>]*>",
+            RegexOption.IGNORE_CASE
+        )
+        private val readAloudTagRegex = Regex(
+            "</?[a-zA-Z][^>]*>",
+            RegexOption.IGNORE_CASE
+        )
+
+        val emptyTextChapter = TextChapter(
+            BookChapter(), -1, "emptyTextChapter", -1,
+            sameTitleRemoved = false,
+            isVip = false,
+            isPay = false,
+            null
+        ).apply { isCompleted = true }
+    }
+
+}

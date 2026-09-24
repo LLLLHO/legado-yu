@@ -1,1 +1,52 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vawoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuSHRtbEZvcm1hdHRlcgppbXBvcnQgb3JnLmpzb3VwLm5vZGVzLlRleHROb2RlCmltcG9ydCBvcmcuanNvdXAuc2VsZWN0LkVsZW1lbnRzCgppbnRlcm5hbCBvYmplY3QgRXB1YlRleHRDb250ZW50Rm9ybWF0dGVyIHsKCiAgICBmdW4gZm9ybWF0KGVsZW1lbnRzOiBFbGVtZW50cywgcmVtb3ZlUnVieUFubm90YXRpb25zOiBCb29sZWFuKTogU3RyaW5nIHsKICAgICAgICBlbGVtZW50cy5zZWxlY3QoInRpdGxlLHNjcmlwdCxzdHlsZSxsaW5rLG1ldGEiKS5yZW1vdmUoKQogICAgICAgIGVsZW1lbnRzLnNlbGVjdCgiW3N0eWxlKj1kaXNwbGF5Om5vbmVdLCBbc3R5bGUqPWRpc3BsYXk6IG5vbmVdLCBbaGlkZGVuXSIpLnJlbW92ZSgpCiAgICAgICAgZWxlbWVudHMuc2VsZWN0KCJpbWdbc3JjPVwiY292ZXIuanBlZ1wiXSIpLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGltYWdlIC0+CiAgICAgICAgICAgIGlmIChpbmRleCA+IDApIGltYWdlLnJlbW92ZSgpCiAgICAgICAgfQogICAgICAgIGVsZW1lbnRzLnNlbGVjdCgiaW1nIikuZm9yRWFjaCB7IGltYWdlIC0+CiAgICAgICAgICAgIHZhbCBzcmMgPSBpbWFnZS5hdHRyKCJzcmMiKQogICAgICAgICAgICBpZiAoc3JjLmlzQmxhbmsoKSkgewogICAgICAgICAgICAgICAgaW1hZ2UucmVtb3ZlKCkKICAgICAgICAgICAgICAgIHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaW1hZ2UuY2xlYXJBdHRyaWJ1dGVzKCkKICAgICAgICAgICAgaW1hZ2UuYXR0cigic3JjIiwgc3JjKQogICAgICAgIH0KICAgICAgICBpZiAocmVtb3ZlUnVieUFubm90YXRpb25zKSB7CiAgICAgICAgICAgIGVsZW1lbnRzLnNlbGVjdCgicnVieSIpLmZvckVhY2ggeyBydWJ5IC0+CiAgICAgICAgICAgICAgICBydWJ5LnNlbGVjdCgicnAscnQiKS5yZW1vdmUoKQogICAgICAgICAgICAgICAgdmFsIHRleHROb2RlID0gVGV4dE5vZGUocnVieS50ZXh0KCkpCiAgICAgICAgICAgICAgICBydWJ5LnJlcGxhY2VXaXRoKHRleHROb2RlKQogICAgICAgICAgICAgICAgdmFsIHByZXZpb3VzID0gdGV4dE5vZGUucHJldmlvdXNTaWJsaW5nKCkKICAgICAgICAgICAgICAgIHZhbCBuZXh0ID0gdGV4dE5vZGUubmV4dFNpYmxpbmcoKQogICAgICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICAgICAgcHJldmlvdXMgaXMgVGV4dE5vZGUgJiYgbmV4dCBpcyBUZXh0Tm9kZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIHByZXZpb3VzLnRleHQocHJldmlvdXMudGV4dCgpICsgdGV4dE5vZGUudGV4dCgpICsgbmV4dC50ZXh0KCkpCiAgICAgICAgICAgICAgICAgICAgICAgIHRleHROb2RlLnJlbW92ZSgpCiAgICAgICAgICAgICAgICAgICAgICAgIG5leHQucmVtb3ZlKCkKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIHByZXZpb3VzIGlzIFRleHROb2RlIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgcHJldmlvdXMudGV4dChwcmV2aW91cy50ZXh0KCkgKyB0ZXh0Tm9kZS50ZXh0KCkpCiAgICAgICAgICAgICAgICAgICAgICAgIHRleHROb2RlLnJlbW92ZSgpCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICBuZXh0IGlzIFRleHROb2RlIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dE5vZGUudGV4dCh0ZXh0Tm9kZS50ZXh0KCkgKyBuZXh0LnRleHQoKSkKICAgICAgICAgICAgICAgICAgICAgICAgbmV4dC5yZW1vdmUoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gSHRtbEZvcm1hdHRlci5mb3JtYXRLZWVwSW1nKGVsZW1lbnRzLm91dGVySHRtbCgpKQogICAgfQp9Cg==
+package io.legado.app.model.localBook
+
+import io.legado.app.utils.HtmlFormatter
+import org.jsoup.nodes.TextNode
+import org.jsoup.select.Elements
+
+internal object EpubTextContentFormatter {
+
+    fun format(elements: Elements, removeRubyAnnotations: Boolean): String {
+        elements.select("title,script,style,link,meta").remove()
+        elements.select("[style*=display:none], [style*=display: none], [hidden]").remove()
+        elements.select("img[src=\"cover.jpeg\"]").forEachIndexed { index, image ->
+            if (index > 0) image.remove()
+        }
+        elements.select("img").forEach { image ->
+            val src = image.attr("src")
+            if (src.isBlank()) {
+                image.remove()
+                return@forEach
+            }
+            image.clearAttributes()
+            image.attr("src", src)
+        }
+        if (removeRubyAnnotations) {
+            elements.select("ruby").forEach { ruby ->
+                ruby.select("rp,rt").remove()
+                val textNode = TextNode(ruby.text())
+                ruby.replaceWith(textNode)
+                val previous = textNode.previousSibling()
+                val next = textNode.nextSibling()
+                when {
+                    previous is TextNode && next is TextNode -> {
+                        previous.text(previous.text() + textNode.text() + next.text())
+                        textNode.remove()
+                        next.remove()
+                    }
+
+                    previous is TextNode -> {
+                        previous.text(previous.text() + textNode.text())
+                        textNode.remove()
+                    }
+
+                    next is TextNode -> {
+                        textNode.text(textNode.text() + next.text())
+                        next.remove()
+                    }
+                }
+            }
+        }
+        return HtmlFormatter.formatKeepImg(elements.outerHtml())
+    }
+}

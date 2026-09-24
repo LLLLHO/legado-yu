@@ -1,1 +1,50 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKCm9iamVjdCBCb29rVGFnTWFuYWdlbWVudCB7CgogICAgZnVuIG1lcmdlVGFncyhjb25maWd1cmVkOiBMaXN0PFN0cmluZz4sIGV4aXN0aW5nOiBMaXN0PFN0cmluZz4pOiBMaXN0PFN0cmluZz4gewogICAgICAgIHZhbCBtZXJnZWQgPSBsaW5rZWRNYXBPZjxTdHJpbmcsIFN0cmluZz4oKQogICAgICAgIChjb25maWd1cmVkICsgZXhpc3RpbmcpLmZvckVhY2ggeyByYXdUYWcgLT4KICAgICAgICAgICAgdmFsIHRhZyA9IHJhd1RhZy50cmltKCkKICAgICAgICAgICAgaWYgKHRhZy5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIG1lcmdlZC5wdXRJZkFic2VudCh0YWcubG93ZXJjYXNlKExvY2FsZS5ST09UKSwgdGFnKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBtZXJnZWQudmFsdWVzLnRvTGlzdCgpCiAgICB9CgogICAgZnVuIHJldXNhYmxlVGFncyhjdXJyZW50OiBMaXN0PFN0cmluZz4sIGFsbDogTGlzdDxTdHJpbmc+KTogTGlzdDxTdHJpbmc+IHsKICAgICAgICB2YWwgY3VycmVudEtleXMgPSBjdXJyZW50LmFzU2VxdWVuY2UoKQogICAgICAgICAgICAubWFwIHsgaXQudHJpbSgpLmxvd2VyY2FzZShMb2NhbGUuUk9PVCkgfQogICAgICAgICAgICAuZmlsdGVyIHsgaXQuaXNOb3RFbXB0eSgpIH0KICAgICAgICAgICAgLnRvU2V0KCkKICAgICAgICByZXR1cm4gbWVyZ2VUYWdzKGVtcHR5TGlzdCgpLCBhbGwpLmZpbHRlck5vdCB7CiAgICAgICAgICAgIGl0Lmxvd2VyY2FzZShMb2NhbGUuUk9PVCkgaW4gY3VycmVudEtleXMKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBSZXN1bHQgb2YgYSB0YWcgbXV0YXRpb24uCiAgICAgKiAtIG51bGw6IG5vIGRhdGFiYXNlIHdyaXRlIG5lZWRlZAogICAgICogLSBub24tbnVsbDogd3JpdGUgW2N1c3RvbVRhZ10gKHdoaWNoIG1heSBiZSBudWxsIHRvIGNsZWFyIGFsbCB0YWdzKQogICAgICovCiAgICBkYXRhIGNsYXNzIFRhZ1dyaXRlKHZhbCBjdXN0b21UYWc6IFN0cmluZz8pCgogICAgLyoqCiAgICAgKiBAcmV0dXJuIG51bGwgd2hlbiB0aGUgc3RvcmVkIHZhbHVlIGRvZXMgbm90IG5lZWQgYW4gdXBkYXRlOyBvdGhlcndpc2UgYSBbVGFnV3JpdGVdCiAgICAgKiB3aG9zZSBbVGFnV3JpdGUuY3VzdG9tVGFnXSBtYXkgYmUgbnVsbCBhZnRlciByZW1vdmluZyB0aGUgbGFzdCB0YWcuCiAgICAgKi8KICAgIGZ1biB1cGRhdGVUYWcoY3VzdG9tVGFnOiBTdHJpbmc/LCB0YWc6IFN0cmluZywgc2VsZWN0ZWQ6IEJvb2xlYW4pOiBUYWdXcml0ZT8gewogICAgICAgIHZhbCB0YWdzID0gQm9va1RhZ0hlbHBlci5wYXJzZShjdXN0b21UYWcpLnRvTXV0YWJsZUxpc3QoKQogICAgICAgIHZhbCBoYXNUYWcgPSB0YWdzLmFueSB7IGl0LmVxdWFscyh0YWcsIGlnbm9yZUNhc2UgPSB0cnVlKSB9CiAgICAgICAgaWYgKGhhc1RhZyA9PSBzZWxlY3RlZCkgcmV0dXJuIG51bGwKICAgICAgICBpZiAoc2VsZWN0ZWQpIHsKICAgICAgICAgICAgdGFncy5hZGQodGFnKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRhZ3MucmVtb3ZlQWxsIHsgaXQuZXF1YWxzKHRhZywgaWdub3JlQ2FzZSA9IHRydWUpIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIFRhZ1dyaXRlKEJvb2tUYWdIZWxwZXIuam9pbih0YWdzKSkKICAgIH0KfQo=
+package io.legado.app.help.book
+
+import java.util.Locale
+
+object BookTagManagement {
+
+    fun mergeTags(configured: List<String>, existing: List<String>): List<String> {
+        val merged = linkedMapOf<String, String>()
+        (configured + existing).forEach { rawTag ->
+            val tag = rawTag.trim()
+            if (tag.isNotEmpty()) {
+                merged.putIfAbsent(tag.lowercase(Locale.ROOT), tag)
+            }
+        }
+        return merged.values.toList()
+    }
+
+    fun reusableTags(current: List<String>, all: List<String>): List<String> {
+        val currentKeys = current.asSequence()
+            .map { it.trim().lowercase(Locale.ROOT) }
+            .filter { it.isNotEmpty() }
+            .toSet()
+        return mergeTags(emptyList(), all).filterNot {
+            it.lowercase(Locale.ROOT) in currentKeys
+        }
+    }
+
+    /**
+     * Result of a tag mutation.
+     * - null: no database write needed
+     * - non-null: write [customTag] (which may be null to clear all tags)
+     */
+    data class TagWrite(val customTag: String?)
+
+    /**
+     * @return null when the stored value does not need an update; otherwise a [TagWrite]
+     * whose [TagWrite.customTag] may be null after removing the last tag.
+     */
+    fun updateTag(customTag: String?, tag: String, selected: Boolean): TagWrite? {
+        val tags = BookTagHelper.parse(customTag).toMutableList()
+        val hasTag = tags.any { it.equals(tag, ignoreCase = true) }
+        if (hasTag == selected) return null
+        if (selected) {
+            tags.add(tag)
+        } else {
+            tags.removeAll { it.equals(tag, ignoreCase = true) }
+        }
+        return TagWrite(BookTagHelper.join(tags))
+    }
+}

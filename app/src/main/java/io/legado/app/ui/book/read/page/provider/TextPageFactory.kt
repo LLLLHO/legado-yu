@@ -1,1 +1,328 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLnByb3ZpZGVyCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5SZWFkQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5hcGkuRGF0YVNvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5hcGkuUGFnZUZhY3RvcnkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuVGV4dENoYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuVGV4dFBhZ2UKCmludGVybmFsIGZ1biBjYW5FbnRlck5leHRUZXh0Q2hhcHRlcigKICAgIGhhc0N1cnJlbnRDaGFwdGVyOiBCb29sZWFuLAogICAgaXNTY3JvbGw6IEJvb2xlYW4sCiAgICBoYXNOZXh0Q2hhcHRlcjogQm9vbGVhbiwKICAgIGlzTmV4dENoYXB0ZXJDb21wbGV0ZWQ6IEJvb2xlYW4KKTogQm9vbGVhbiB7CiAgICByZXR1cm4gaWYgKCFoYXNDdXJyZW50Q2hhcHRlciB8fCBpc1Njcm9sbCkgewogICAgICAgIGhhc05leHRDaGFwdGVyICYmICghaXNTY3JvbGwgfHwgaXNOZXh0Q2hhcHRlckNvbXBsZXRlZCkKICAgIH0gZWxzZSB7CiAgICAgICAgdHJ1ZQogICAgfQp9CgpjbGFzcyBUZXh0UGFnZUZhY3RvcnkoZGF0YVNvdXJjZTogRGF0YVNvdXJjZSkgOiBQYWdlRmFjdG9yeTxUZXh0UGFnZT4oZGF0YVNvdXJjZSkgewoKICAgIHByaXZhdGUgdmFsIHVzZURvdWJsZVBhZ2VTcHJlYWQ6IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IENoYXB0ZXJQcm92aWRlci5kb3VibGVQYWdlICYmICFkYXRhU291cmNlLmlzU2Nyb2xsCiAgICBwcml2YXRlIHZhbCBwYWdlU3RlcDogSW50CiAgICAgICAgZ2V0KCkgPSBpZiAodXNlRG91YmxlUGFnZVNwcmVhZCkgMiBlbHNlIDEKCiAgICBvdmVycmlkZSBmdW4gaGFzUHJldigpOiBCb29sZWFuID0gd2l0aChkYXRhU291cmNlKSB7CiAgICAgICAgcmV0dXJuIGhhc1ByZXZDaGFwdGVyKCkgfHwgcGFnZUluZGV4ID4gMAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBoYXNOZXh0KCk6IEJvb2xlYW4gPSB3aXRoKGRhdGFTb3VyY2UpIHsKICAgICAgICBpZiAoIXVzZURvdWJsZVBhZ2VTcHJlYWQpIHsKICAgICAgICAgICAgcmV0dXJuIGhhc05leHRDaGFwdGVyKCkgfHwgKGN1cnJlbnRDaGFwdGVyICE9IG51bGwgJiYgY3VycmVudENoYXB0ZXI/LmlzTGFzdEluZGV4KHBhZ2VJbmRleCkgIT0gdHJ1ZSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHNwcmVhZFBvc2l0aW9uQXQoMSkgIT0gbnVsbCB8fCBoYXNOZXh0Q2hhcHRlcigpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGhhc05leHRQbHVzKCk6IEJvb2xlYW4gPSB3aXRoKGRhdGFTb3VyY2UpIHsKICAgICAgICBpZiAoIXVzZURvdWJsZVBhZ2VTcHJlYWQpIHsKICAgICAgICAgICAgcmV0dXJuIGhhc05leHRDaGFwdGVyKCkgfHwgcGFnZUluZGV4IDwgKGN1cnJlbnRDaGFwdGVyPy5wYWdlU2l6ZSA/OiAxKSAtIDIKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHNwcmVhZFBvc2l0aW9uQXQoMikgIT0gbnVsbCB8fCBoYXNOZXh0Q2hhcHRlcigpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG1vdmVUb0ZpcnN0KCkgewogICAgICAgIFJlYWRCb29rLnNldFBhZ2VJbmRleCgwKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBtb3ZlVG9MYXN0KCkgPSB3aXRoKGRhdGFTb3VyY2UpIHsKICAgICAgICBjdXJyZW50Q2hhcHRlcj8ubGV0IHsKICAgICAgICAgICAgaWYgKGl0LnBhZ2VTaXplID09IDApIHsKICAgICAgICAgICAgICAgIFJlYWRCb29rLnNldFBhZ2VJbmRleCgwKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgUmVhZEJvb2suc2V0UGFnZUluZGV4KGlmICh1c2VEb3VibGVQYWdlU3ByZWFkKSBzcHJlYWRTdGFydEluZGV4KGl0Lmxhc3RJbmRleCkgZWxzZSBpdC5sYXN0SW5kZXgpCiAgICAgICAgICAgIH0KICAgICAgICB9ID86IFJlYWRCb29rLnNldFBhZ2VJbmRleCgwKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBtb3ZlVG9OZXh0KHVwQ29udGVudDogQm9vbGVhbik6IEJvb2xlYW4gPSB3aXRoKGRhdGFTb3VyY2UpIHsKICAgICAgICBpZiAodXNlRG91YmxlUGFnZVNwcmVhZCkgewogICAgICAgICAgICByZXR1cm5Ad2l0aCBtb3ZlQnlTcHJlYWQoMSwgdXBDb250ZW50KQogICAgICAgIH0KICAgICAgICByZXR1cm4gaWYgKGhhc05leHQoKSkgewogICAgICAgICAgICB2YWwgcGFnZUluZGV4ID0gcGFnZUluZGV4CiAgICAgICAgICAgIGlmIChjdXJyZW50Q2hhcHRlciA9PSBudWxsIHx8IGN1cnJlbnRDaGFwdGVyPy5pc0xhc3RJbmRleChwYWdlSW5kZXgpID09IHRydWUpIHsKICAgICAgICAgICAgICAgIHZhbCBuZXh0ID0gbmV4dENoYXB0ZXIKICAgICAgICAgICAgICAgIGlmICghY2FuRW50ZXJOZXh0VGV4dENoYXB0ZXIoCiAgICAgICAgICAgICAgICAgICAgICAgIGhhc0N1cnJlbnRDaGFwdGVyID0gY3VycmVudENoYXB0ZXIgIT0gbnVsbCwKICAgICAgICAgICAgICAgICAgICAgICAgaXNTY3JvbGwgPSBpc1Njcm9sbCwKICAgICAgICAgICAgICAgICAgICAgICAgaGFzTmV4dENoYXB0ZXIgPSBuZXh0ICE9IG51bGwsCiAgICAgICAgICAgICAgICAgICAgICAgIGlzTmV4dENoYXB0ZXJDb21wbGV0ZWQgPSBuZXh0Py5pc0NvbXBsZXRlZCA9PSB0cnVlCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuQHdpdGggZmFsc2UKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIFJlYWRCb29rLm1vdmVUb05leHRDaGFwdGVyKHVwQ29udGVudCwgZmFsc2UpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBpZiAocGFnZUluZGV4IDwgMCB8fCBjdXJyZW50Q2hhcHRlcj8uaXNMYXN0SW5kZXhDdXJyZW50KHBhZ2VJbmRleCkgPT0gdHJ1ZSkgewogICAgICAgICAgICAgICAgICAgIHJldHVybkB3aXRoIGZhbHNlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBSZWFkQm9vay5zZXRQYWdlSW5kZXgocGFnZUluZGV4LnBsdXMoMSkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHVwQ29udGVudCkgdXBDb250ZW50KHJlc2V0UGFnZU9mZnNldCA9IGZhbHNlKQogICAgICAgICAgICB0cnVlCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgZmFsc2UKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG1vdmVUb1ByZXYodXBDb250ZW50OiBCb29sZWFuKTogQm9vbGVhbiA9IHdpdGgoZGF0YVNvdXJjZSkgewogICAgICAgIGlmICh1c2VEb3VibGVQYWdlU3ByZWFkKSB7CiAgICAgICAgICAgIHJldHVybkB3aXRoIG1vdmVCeVNwcmVhZCgtMSwgdXBDb250ZW50KQogICAgICAgIH0KICAgICAgICByZXR1cm4gaWYgKGhhc1ByZXYoKSkgewogICAgICAgICAgICBpZiAocGFnZUluZGV4IDw9IDApIHsKICAgICAgICAgICAgICAgIGlmIChjdXJyZW50Q2hhcHRlciA9PSBudWxsICYmIHByZXZDaGFwdGVyID09IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICByZXR1cm5Ad2l0aCBmYWxzZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKHByZXZDaGFwdGVyICE9IG51bGwgJiYgcHJldkNoYXB0ZXI/LmlzQ29tcGxldGVkID09IGZhbHNlKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuQHdpdGggZmFsc2UKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIFJlYWRCb29rLm1vdmVUb1ByZXZDaGFwdGVyKHVwQ29udGVudCwgdXBDb250ZW50SW5QbGFjZSA9IGZhbHNlKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaWYgKGN1cnJlbnRDaGFwdGVyID09IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICByZXR1cm5Ad2l0aCBmYWxzZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgUmVhZEJvb2suc2V0UGFnZUluZGV4KHBhZ2VJbmRleC5taW51cygxKSkKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAodXBDb250ZW50KSB1cENvbnRlbnQocmVzZXRQYWdlT2Zmc2V0ID0gZmFsc2UpCiAgICAgICAgICAgIHRydWUKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBmYWxzZQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSB2YWwgY3VyUGFnZTogVGV4dFBhZ2UKICAgICAgICBnZXQoKSA9IGlmICh1c2VEb3VibGVQYWdlU3ByZWFkKSB7CiAgICAgICAgICAgIHNwcmVhZFBhZ2VBdCgwLCByZW1vdmVBbG91ZFNwYW4gPSBmYWxzZSkgPzogbWVzc2FnZU9yRW1wdHlQYWdlKCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBwYWdlQXRPZmZzZXQoMCwgcmVtb3ZlQWxvdWRTcGFuID0gZmFsc2UpID86IG1lc3NhZ2VPckVtcHR5UGFnZSgpCiAgICAgICAgfQoKICAgIG92ZXJyaWRlIHZhbCBuZXh0UGFnZTogVGV4dFBhZ2UKICAgICAgICBnZXQoKSA9IGlmICh1c2VEb3VibGVQYWdlU3ByZWFkKSB7CiAgICAgICAgICAgIHNwcmVhZFBhZ2VBdCgxKSA/OiBuZXh0RmFsbGJhY2tQYWdlKCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBwYWdlQXRPZmZzZXQocGFnZVN0ZXApID86IG5leHRGYWxsYmFja1BhZ2UoKQogICAgICAgIH0KCiAgICBvdmVycmlkZSB2YWwgcHJldlBhZ2U6IFRleHRQYWdlCiAgICAgICAgZ2V0KCkgPSBpZiAodXNlRG91YmxlUGFnZVNwcmVhZCkgewogICAgICAgICAgICBzcHJlYWRQYWdlQXQoLTEpID86IHByZXZGYWxsYmFja1BhZ2UoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHBhZ2VBdE9mZnNldCgtcGFnZVN0ZXApID86IHByZXZGYWxsYmFja1BhZ2UoKQogICAgICAgIH0KCiAgICBvdmVycmlkZSB2YWwgbmV4dFBsdXNQYWdlOiBUZXh0UGFnZQogICAgICAgIGdldCgpID0gaWYgKHVzZURvdWJsZVBhZ2VTcHJlYWQpIHsKICAgICAgICAgICAgc3ByZWFkUGFnZUF0KDIpID86IFRleHRQYWdlKCkuZm9ybWF0KCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBwYWdlQXRPZmZzZXQocGFnZVN0ZXAgKiAyKSA/OiBUZXh0UGFnZSgpLmZvcm1hdCgpCiAgICAgICAgfQoKICAgIHZhbCBjdXJQYWlyUGFnZTogVGV4dFBhZ2U/CiAgICAgICAgZ2V0KCkgPSBpZiAodXNlRG91YmxlUGFnZVNwcmVhZCkgc3ByZWFkUGFnZUF0KDAsIHBhaXJPZmZzZXQgPSAxKSBlbHNlIG51bGwKCiAgICB2YWwgbmV4dFBhaXJQYWdlOiBUZXh0UGFnZT8KICAgICAgICBnZXQoKSA9IGlmICh1c2VEb3VibGVQYWdlU3ByZWFkKSBzcHJlYWRQYWdlQXQoMSwgcGFpck9mZnNldCA9IDEpIGVsc2UgbnVsbAoKICAgIHZhbCBwcmV2UGFpclBhZ2U6IFRleHRQYWdlPwogICAgICAgIGdldCgpID0gaWYgKHVzZURvdWJsZVBhZ2VTcHJlYWQpIHNwcmVhZFBhZ2VBdCgtMSwgcGFpck9mZnNldCA9IDEpIGVsc2UgbnVsbAoKICAgIHByaXZhdGUgZnVuIG1vdmVCeVNwcmVhZChzcHJlYWRPZmZzZXQ6IEludCwgdXBDb250ZW50OiBCb29sZWFuKTogQm9vbGVhbiA9IHdpdGgoZGF0YVNvdXJjZSkgewogICAgICAgIHZhbCBjaGFwdGVyID0gY3VycmVudENoYXB0ZXIKICAgICAgICBpZiAoY2hhcHRlciA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybkB3aXRoIGlmIChzcHJlYWRPZmZzZXQgPiAwKSB7CiAgICAgICAgICAgICAgICBSZWFkQm9vay5tb3ZlVG9OZXh0Q2hhcHRlcih1cENvbnRlbnQsIHVwQ29udGVudEluUGxhY2UgPSBmYWxzZSkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIFJlYWRCb29rLm1vdmVUb1ByZXZDaGFwdGVyKHVwQ29udGVudCwgdXBDb250ZW50SW5QbGFjZSA9IGZhbHNlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHZhbCBjdXJyZW50U3RhcnQgPSBzcHJlYWRTdGFydEluZGV4KHBhZ2VJbmRleCkKICAgICAgICB2YWwgdGFyZ2V0U3RhcnQgPSBjdXJyZW50U3RhcnQgKyBzcHJlYWRPZmZzZXQgKiAyCiAgICAgICAgaWYgKHRhcmdldFN0YXJ0IGluIDAgdW50aWwgY2hhcHRlci5wYWdlU2l6ZSkgewogICAgICAgICAgICBSZWFkQm9vay5zZXRQYWdlSW5kZXgodGFyZ2V0U3RhcnQpCiAgICAgICAgICAgIGlmICh1cENvbnRlbnQpIHVwQ29udGVudChyZXNldFBhZ2VPZmZzZXQgPSBmYWxzZSkKICAgICAgICAgICAgcmV0dXJuQHdpdGggdHJ1ZQogICAgICAgIH0KICAgICAgICBpZiAodGFyZ2V0U3RhcnQgPj0gY2hhcHRlci5wYWdlU2l6ZSkgewogICAgICAgICAgICBpZiAoIWhhc05leHRDaGFwdGVyKCkpIHJldHVybkB3aXRoIGZhbHNlCiAgICAgICAgICAgIHZhbCBuZXh0ID0gbmV4dENoYXB0ZXIKICAgICAgICAgICAgaWYgKG5leHQgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgcmV0dXJuQHdpdGggUmVhZEJvb2subW92ZVRvTmV4dENoYXB0ZXIodXBDb250ZW50LCB1cENvbnRlbnRJblBsYWNlID0gZmFsc2UpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHZpcnR1YWxTaXplID0gZXZlblBhZ2VTaXplKGNoYXB0ZXIpCiAgICAgICAgICAgIHZhbCBuZXh0U3RhcnQgPSBzcHJlYWRTdGFydEluZGV4KCh0YXJnZXRTdGFydCAtIHZpcnR1YWxTaXplKS5jb2VyY2VBdExlYXN0KDApKQogICAgICAgICAgICAgICAgLmNvZXJjZUF0TW9zdChuZXh0Lmxhc3RJbmRleC5jb2VyY2VBdExlYXN0KDApKQogICAgICAgICAgICBpZiAoIVJlYWRCb29rLm1vdmVUb05leHRDaGFwdGVyKGZhbHNlLCB1cENvbnRlbnRJblBsYWNlID0gZmFsc2UpKSByZXR1cm5Ad2l0aCBmYWxzZQogICAgICAgICAgICBpZiAobmV4dFN0YXJ0ID4gMCkgewogICAgICAgICAgICAgICAgUmVhZEJvb2suc2V0UGFnZUluZGV4KG5leHRTdGFydCkKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAodXBDb250ZW50KSB1cENvbnRlbnQocmVzZXRQYWdlT2Zmc2V0ID0gZmFsc2UpCiAgICAgICAgICAgIHJldHVybkB3aXRoIHRydWUKICAgICAgICB9CiAgICAgICAgaWYgKCFoYXNQcmV2Q2hhcHRlcigpKSByZXR1cm5Ad2l0aCBmYWxzZQogICAgICAgIHZhbCBwcmV2ID0gcHJldkNoYXB0ZXIKICAgICAgICBpZiAocHJldiA9PSBudWxsIHx8ICFwcmV2LmlzQ29tcGxldGVkKSB7CiAgICAgICAgICAgIHJldHVybkB3aXRoIFJlYWRCb29rLm1vdmVUb1ByZXZDaGFwdGVyKHVwQ29udGVudCwgdXBDb250ZW50SW5QbGFjZSA9IGZhbHNlKQogICAgICAgIH0KICAgICAgICB2YWwgcHJldlN0YXJ0ID0gcHJldmlvdXNDaGFwdGVyU3ByZWFkU3RhcnQocHJldiwgdGFyZ2V0U3RhcnQpCiAgICAgICAgaWYgKCFSZWFkQm9vay5tb3ZlVG9QcmV2Q2hhcHRlcihmYWxzZSwgdG9MYXN0ID0gZmFsc2UsIHVwQ29udGVudEluUGxhY2UgPSBmYWxzZSkpIHJldHVybkB3aXRoIGZhbHNlCiAgICAgICAgUmVhZEJvb2suc2V0UGFnZUluZGV4KHByZXZTdGFydCkKICAgICAgICBpZiAodXBDb250ZW50KSB1cENvbnRlbnQocmVzZXRQYWdlT2Zmc2V0ID0gZmFsc2UpCiAgICAgICAgdHJ1ZQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNwcmVhZFBhZ2VBdCgKICAgICAgICBzcHJlYWRPZmZzZXQ6IEludCwKICAgICAgICBwYWlyT2Zmc2V0OiBJbnQgPSAwLAogICAgICAgIHJlbW92ZUFsb3VkU3BhbjogQm9vbGVhbiA9IHRydWUKICAgICk6IFRleHRQYWdlPyA9IHdpdGgoZGF0YVNvdXJjZSkgewogICAgICAgIFJlYWRCb29rLm1zZz8ubGV0IHsKICAgICAgICAgICAgcmV0dXJuQHdpdGggaWYgKHNwcmVhZE9mZnNldCA9PSAwICYmIHBhaXJPZmZzZXQgPT0gMCkgVGV4dFBhZ2UodGV4dCA9IGl0KS5mb3JtYXQoKSBlbHNlIG51bGwKICAgICAgICB9CiAgICAgICAgdmFsIHBvc2l0aW9uID0gc3ByZWFkUG9zaXRpb25BdChzcHJlYWRPZmZzZXQpID86IHJldHVybkB3aXRoIG51bGwKICAgICAgICB2YWwgdGFyZ2V0SW5kZXggPSBwb3NpdGlvbi5pbmRleCArIHBhaXJPZmZzZXQKICAgICAgICBpZiAodGFyZ2V0SW5kZXggIWluIDAgdW50aWwgcG9zaXRpb24uY2hhcHRlci5wYWdlU2l6ZSkgcmV0dXJuQHdpdGggbnVsbAogICAgICAgIHJldHVybkB3aXRoIHBvc2l0aW9uLmNoYXB0ZXIucGFnZU9yUGxhY2Vob2xkZXIodGFyZ2V0SW5kZXgsIHJlbW92ZUFsb3VkU3BhbikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzcHJlYWRQb3NpdGlvbkF0KHNwcmVhZE9mZnNldDogSW50KTogU3ByZWFkUG9zaXRpb24/ID0gd2l0aChkYXRhU291cmNlKSB7CiAgICAgICAgdmFsIGNoYXB0ZXIgPSBjdXJyZW50Q2hhcHRlciA/OiByZXR1cm5Ad2l0aCBudWxsCiAgICAgICAgdmFsIGN1cnJlbnRTdGFydCA9IHNwcmVhZFN0YXJ0SW5kZXgocGFnZUluZGV4KQogICAgICAgIHZhbCB0YXJnZXRTdGFydCA9IGN1cnJlbnRTdGFydCArIHNwcmVhZE9mZnNldCAqIDIKICAgICAgICByZXR1cm5Ad2l0aCB3aGVuIHsKICAgICAgICAgICAgdGFyZ2V0U3RhcnQgaW4gMCB1bnRpbCBjaGFwdGVyLnBhZ2VTaXplIC0+IFNwcmVhZFBvc2l0aW9uKGNoYXB0ZXIsIHRhcmdldFN0YXJ0KQogICAgICAgICAgICB0YXJnZXRTdGFydCA+PSBjaGFwdGVyLnBhZ2VTaXplIC0+IHsKICAgICAgICAgICAgICAgIHZhbCBuZXh0ID0gbmV4dENoYXB0ZXIgPzogcmV0dXJuQHdpdGggbnVsbAogICAgICAgICAgICAgICAgdmFsIG5leHRTdGFydCA9IHNwcmVhZFN0YXJ0SW5kZXgoKHRhcmdldFN0YXJ0IC0gZXZlblBhZ2VTaXplKGNoYXB0ZXIpKS5jb2VyY2VBdExlYXN0KDApKQogICAgICAgICAgICAgICAgaWYgKG5leHRTdGFydCBpbiAwIHVudGlsIG5leHQucGFnZVNpemUpIFNwcmVhZFBvc2l0aW9uKG5leHQsIG5leHRTdGFydCkgZWxzZSBudWxsCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxzZSAtPiB7CiAgICAgICAgICAgICAgICB2YWwgcHJldiA9IHByZXZDaGFwdGVyID86IHJldHVybkB3aXRoIG51bGwKICAgICAgICAgICAgICAgIGlmICghcHJldi5pc0NvbXBsZXRlZCkgcmV0dXJuQHdpdGggbnVsbAogICAgICAgICAgICAgICAgdmFsIHByZXZTdGFydCA9IHByZXZpb3VzQ2hhcHRlclNwcmVhZFN0YXJ0KHByZXYsIHRhcmdldFN0YXJ0KQogICAgICAgICAgICAgICAgaWYgKHByZXZTdGFydCBpbiAwIHVudGlsIHByZXYucGFnZVNpemUpIFNwcmVhZFBvc2l0aW9uKHByZXYsIHByZXZTdGFydCkgZWxzZSBudWxsCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGFnZUF0T2Zmc2V0KG9mZnNldDogSW50LCByZW1vdmVBbG91ZFNwYW46IEJvb2xlYW4gPSB0cnVlKTogVGV4dFBhZ2U/ID0gd2l0aChkYXRhU291cmNlKSB7CiAgICAgICAgUmVhZEJvb2subXNnPy5sZXQgewogICAgICAgICAgICByZXR1cm5Ad2l0aCBUZXh0UGFnZSh0ZXh0ID0gaXQpLmZvcm1hdCgpCiAgICAgICAgfQogICAgICAgIHZhbCBjaGFwdGVyID0gY3VycmVudENoYXB0ZXIgPzogcmV0dXJuQHdpdGggbnVsbAogICAgICAgIHZhbCB0YXJnZXRJbmRleCA9IHBhZ2VJbmRleCArIG9mZnNldAogICAgICAgIHJldHVybkB3aXRoIHdoZW4gewogICAgICAgICAgICB0YXJnZXRJbmRleCBpbiAwIHVudGlsIGNoYXB0ZXIucGFnZVNpemUgLT4gY2hhcHRlci5wYWdlT3JQbGFjZWhvbGRlcih0YXJnZXRJbmRleCwgcmVtb3ZlQWxvdWRTcGFuKQogICAgICAgICAgICB0YXJnZXRJbmRleCA+PSBjaGFwdGVyLnBhZ2VTaXplIC0+IG5leHRDaGFwdGVyPy5sZXQgeyBuZXh0IC0+CiAgICAgICAgICAgICAgICB2YWwgbmV4dEluZGV4ID0gdGFyZ2V0SW5kZXggLSBjaGFwdGVyLnBhZ2VTaXplCiAgICAgICAgICAgICAgICBpZiAobmV4dEluZGV4IGluIDAgdW50aWwgbmV4dC5wYWdlU2l6ZSkgewogICAgICAgICAgICAgICAgICAgIG5leHQucGFnZU9yUGxhY2Vob2xkZXIobmV4dEluZGV4LCB0cnVlKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxzZSAtPiBwcmV2Q2hhcHRlcj8ubGV0IHsgcHJldiAtPgogICAgICAgICAgICAgICAgdmFsIHByZXZJbmRleCA9IHByZXYucGFnZVNpemUgKyB0YXJnZXRJbmRleAogICAgICAgICAgICAgICAgaWYgKHByZXZJbmRleCBpbiAwIHVudGlsIHByZXYucGFnZVNpemUpIHsKICAgICAgICAgICAgICAgICAgICBwcmV2LnBhZ2VPclBsYWNlaG9sZGVyKHByZXZJbmRleCwgdHJ1ZSkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgbnVsbAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIFRleHRDaGFwdGVyLnBhZ2VPclBsYWNlaG9sZGVyKGluZGV4OiBJbnQsIHJlbW92ZUFsb3VkU3BhbjogQm9vbGVhbik6IFRleHRQYWdlIHsKICAgICAgICB2YWwgcGFnZSA9IGdldFBhZ2UoaW5kZXgpCiAgICAgICAgaWYgKHBhZ2UgIT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gaWYgKHJlbW92ZUFsb3VkU3BhbikgcGFnZS5yZW1vdmVQYWdlQWxvdWRTcGFuKCkgZWxzZSBwYWdlCiAgICAgICAgfQogICAgICAgIHJldHVybiBUZXh0UGFnZSh0aXRsZSA9IHRpdGxlKS5hcHBseSB7IHRleHRDaGFwdGVyID0gdGhpc0BwYWdlT3JQbGFjZWhvbGRlciB9LmZvcm1hdCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3ByZWFkU3RhcnRJbmRleChpbmRleDogSW50KTogSW50IHsKICAgICAgICB2YWwgc2FmZUluZGV4ID0gaW5kZXguY29lcmNlQXRMZWFzdCgwKQogICAgICAgIHJldHVybiBzYWZlSW5kZXggLSBzYWZlSW5kZXggJSAyCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZXZlblBhZ2VTaXplKGNoYXB0ZXI6IFRleHRDaGFwdGVyKTogSW50IHsKICAgICAgICByZXR1cm4gY2hhcHRlci5wYWdlU2l6ZSArIGNoYXB0ZXIucGFnZVNpemUgJSAyCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcHJldmlvdXNDaGFwdGVyU3ByZWFkU3RhcnQocHJldjogVGV4dENoYXB0ZXIsIHRhcmdldFN0YXJ0OiBJbnQpOiBJbnQgewogICAgICAgIHZhbCBzdGVwc0ludG9QcmV2ID0gKC10YXJnZXRTdGFydCAvIDIpLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICByZXR1cm4gKHNwcmVhZFN0YXJ0SW5kZXgocHJldi5sYXN0SW5kZXgpIC0gKHN0ZXBzSW50b1ByZXYgLSAxKSAqIDIpLmNvZXJjZUF0TGVhc3QoMCkKICAgIH0KCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgU3ByZWFkUG9zaXRpb24oCiAgICAgICAgdmFsIGNoYXB0ZXI6IFRleHRDaGFwdGVyLAogICAgICAgIHZhbCBpbmRleDogSW50CiAgICApCgogICAgcHJpdmF0ZSBmdW4gbWVzc2FnZU9yRW1wdHlQYWdlKCk6IFRleHRQYWdlID0gd2l0aChkYXRhU291cmNlKSB7CiAgICAgICAgUmVhZEJvb2subXNnPy5sZXQgewogICAgICAgICAgICByZXR1cm5Ad2l0aCBUZXh0UGFnZSh0ZXh0ID0gaXQpLmZvcm1hdCgpCiAgICAgICAgfQogICAgICAgIGN1cnJlbnRDaGFwdGVyPy5sZXQgewogICAgICAgICAgICByZXR1cm5Ad2l0aCBUZXh0UGFnZSh0aXRsZSA9IGl0LnRpdGxlKS5hcHBseSB7IHRleHRDaGFwdGVyID0gaXQgfS5mb3JtYXQoKQogICAgICAgIH0KICAgICAgICBUZXh0UGFnZSgpLmZvcm1hdCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbmV4dEZhbGxiYWNrUGFnZSgpOiBUZXh0UGFnZSA9IHdpdGgoZGF0YVNvdXJjZSkgewogICAgICAgIFJlYWRCb29rLm1zZz8ubGV0IHsKICAgICAgICAgICAgcmV0dXJuQHdpdGggVGV4dFBhZ2UodGV4dCA9IGl0KS5mb3JtYXQoKQogICAgICAgIH0KICAgICAgICBjdXJyZW50Q2hhcHRlcj8ubGV0IHsKICAgICAgICAgICAgaWYgKCFpdC5pc0NvbXBsZXRlZCkgewogICAgICAgICAgICAgICAgcmV0dXJuQHdpdGggVGV4dFBhZ2UodGl0bGUgPSBpdC50aXRsZSkuZm9ybWF0KCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBuZXh0Q2hhcHRlcj8ubGV0IHsKICAgICAgICAgICAgcmV0dXJuQHdpdGggaXQuZ2V0UGFnZSgwKT8ucmVtb3ZlUGFnZUFsb3VkU3BhbigpCiAgICAgICAgICAgICAgICA/OiBUZXh0UGFnZSh0aXRsZSA9IGl0LnRpdGxlKS5mb3JtYXQoKQogICAgICAgIH0KICAgICAgICBUZXh0UGFnZSgpLmZvcm1hdCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcHJldkZhbGxiYWNrUGFnZSgpOiBUZXh0UGFnZSA9IHdpdGgoZGF0YVNvdXJjZSkgewogICAgICAgIFJlYWRCb29rLm1zZz8ubGV0IHsKICAgICAgICAgICAgcmV0dXJuQHdpdGggVGV4dFBhZ2UodGV4dCA9IGl0KS5mb3JtYXQoKQogICAgICAgIH0KICAgICAgICBjdXJyZW50Q2hhcHRlcj8ubGV0IHsKICAgICAgICAgICAgaWYgKCFpdC5pc0NvbXBsZXRlZCkgewogICAgICAgICAgICAgICAgcmV0dXJuQHdpdGggVGV4dFBhZ2UodGl0bGUgPSBpdC50aXRsZSkuZm9ybWF0KCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBwcmV2Q2hhcHRlcj8ubGV0IHsKICAgICAgICAgICAgcmV0dXJuQHdpdGggaXQuZ2V0UGFnZShzcHJlYWRTdGFydEluZGV4KGl0Lmxhc3RJbmRleCkpPy5yZW1vdmVQYWdlQWxvdWRTcGFuKCkKICAgICAgICAgICAgICAgID86IFRleHRQYWdlKHRpdGxlID0gaXQudGl0bGUpLmZvcm1hdCgpCiAgICAgICAgfQogICAgICAgIFRleHRQYWdlKCkuZm9ybWF0KCkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.page.provider
+
+import io.legado.app.model.ReadBook
+import io.legado.app.ui.book.read.page.api.DataSource
+import io.legado.app.ui.book.read.page.api.PageFactory
+import io.legado.app.ui.book.read.page.entities.TextChapter
+import io.legado.app.ui.book.read.page.entities.TextPage
+
+internal fun canEnterNextTextChapter(
+    hasCurrentChapter: Boolean,
+    isScroll: Boolean,
+    hasNextChapter: Boolean,
+    isNextChapterCompleted: Boolean
+): Boolean {
+    return if (!hasCurrentChapter || isScroll) {
+        hasNextChapter && (!isScroll || isNextChapterCompleted)
+    } else {
+        true
+    }
+}
+
+class TextPageFactory(dataSource: DataSource) : PageFactory<TextPage>(dataSource) {
+
+    private val useDoublePageSpread: Boolean
+        get() = ChapterProvider.doublePage && !dataSource.isScroll
+    private val pageStep: Int
+        get() = if (useDoublePageSpread) 2 else 1
+
+    override fun hasPrev(): Boolean = with(dataSource) {
+        return hasPrevChapter() || pageIndex > 0
+    }
+
+    override fun hasNext(): Boolean = with(dataSource) {
+        if (!useDoublePageSpread) {
+            return hasNextChapter() || (currentChapter != null && currentChapter?.isLastIndex(pageIndex) != true)
+        }
+        return spreadPositionAt(1) != null || hasNextChapter()
+    }
+
+    override fun hasNextPlus(): Boolean = with(dataSource) {
+        if (!useDoublePageSpread) {
+            return hasNextChapter() || pageIndex < (currentChapter?.pageSize ?: 1) - 2
+        }
+        return spreadPositionAt(2) != null || hasNextChapter()
+    }
+
+    override fun moveToFirst() {
+        ReadBook.setPageIndex(0)
+    }
+
+    override fun moveToLast() = with(dataSource) {
+        currentChapter?.let {
+            if (it.pageSize == 0) {
+                ReadBook.setPageIndex(0)
+            } else {
+                ReadBook.setPageIndex(if (useDoublePageSpread) spreadStartIndex(it.lastIndex) else it.lastIndex)
+            }
+        } ?: ReadBook.setPageIndex(0)
+    }
+
+    override fun moveToNext(upContent: Boolean): Boolean = with(dataSource) {
+        if (useDoublePageSpread) {
+            return@with moveBySpread(1, upContent)
+        }
+        return if (hasNext()) {
+            val pageIndex = pageIndex
+            if (currentChapter == null || currentChapter?.isLastIndex(pageIndex) == true) {
+                val next = nextChapter
+                if (!canEnterNextTextChapter(
+                        hasCurrentChapter = currentChapter != null,
+                        isScroll = isScroll,
+                        hasNextChapter = next != null,
+                        isNextChapterCompleted = next?.isCompleted == true
+                    )
+                ) {
+                    return@with false
+                }
+                ReadBook.moveToNextChapter(upContent, false)
+            } else {
+                if (pageIndex < 0 || currentChapter?.isLastIndexCurrent(pageIndex) == true) {
+                    return@with false
+                }
+                ReadBook.setPageIndex(pageIndex.plus(1))
+            }
+            if (upContent) upContent(resetPageOffset = false)
+            true
+        } else {
+            false
+        }
+    }
+
+    override fun moveToPrev(upContent: Boolean): Boolean = with(dataSource) {
+        if (useDoublePageSpread) {
+            return@with moveBySpread(-1, upContent)
+        }
+        return if (hasPrev()) {
+            if (pageIndex <= 0) {
+                if (currentChapter == null && prevChapter == null) {
+                    return@with false
+                }
+                if (prevChapter != null && prevChapter?.isCompleted == false) {
+                    return@with false
+                }
+                ReadBook.moveToPrevChapter(upContent, upContentInPlace = false)
+            } else {
+                if (currentChapter == null) {
+                    return@with false
+                }
+                ReadBook.setPageIndex(pageIndex.minus(1))
+            }
+            if (upContent) upContent(resetPageOffset = false)
+            true
+        } else {
+            false
+        }
+    }
+
+    override val curPage: TextPage
+        get() = if (useDoublePageSpread) {
+            spreadPageAt(0, removeAloudSpan = false) ?: messageOrEmptyPage()
+        } else {
+            pageAtOffset(0, removeAloudSpan = false) ?: messageOrEmptyPage()
+        }
+
+    override val nextPage: TextPage
+        get() = if (useDoublePageSpread) {
+            spreadPageAt(1) ?: nextFallbackPage()
+        } else {
+            pageAtOffset(pageStep) ?: nextFallbackPage()
+        }
+
+    override val prevPage: TextPage
+        get() = if (useDoublePageSpread) {
+            spreadPageAt(-1) ?: prevFallbackPage()
+        } else {
+            pageAtOffset(-pageStep) ?: prevFallbackPage()
+        }
+
+    override val nextPlusPage: TextPage
+        get() = if (useDoublePageSpread) {
+            spreadPageAt(2) ?: TextPage().format()
+        } else {
+            pageAtOffset(pageStep * 2) ?: TextPage().format()
+        }
+
+    val curPairPage: TextPage?
+        get() = if (useDoublePageSpread) spreadPageAt(0, pairOffset = 1) else null
+
+    val nextPairPage: TextPage?
+        get() = if (useDoublePageSpread) spreadPageAt(1, pairOffset = 1) else null
+
+    val prevPairPage: TextPage?
+        get() = if (useDoublePageSpread) spreadPageAt(-1, pairOffset = 1) else null
+
+    private fun moveBySpread(spreadOffset: Int, upContent: Boolean): Boolean = with(dataSource) {
+        val chapter = currentChapter
+        if (chapter == null) {
+            return@with if (spreadOffset > 0) {
+                ReadBook.moveToNextChapter(upContent, upContentInPlace = false)
+            } else {
+                ReadBook.moveToPrevChapter(upContent, upContentInPlace = false)
+            }
+        }
+        val currentStart = spreadStartIndex(pageIndex)
+        val targetStart = currentStart + spreadOffset * 2
+        if (targetStart in 0 until chapter.pageSize) {
+            ReadBook.setPageIndex(targetStart)
+            if (upContent) upContent(resetPageOffset = false)
+            return@with true
+        }
+        if (targetStart >= chapter.pageSize) {
+            if (!hasNextChapter()) return@with false
+            val next = nextChapter
+            if (next == null) {
+                return@with ReadBook.moveToNextChapter(upContent, upContentInPlace = false)
+            }
+            val virtualSize = evenPageSize(chapter)
+            val nextStart = spreadStartIndex((targetStart - virtualSize).coerceAtLeast(0))
+                .coerceAtMost(next.lastIndex.coerceAtLeast(0))
+            if (!ReadBook.moveToNextChapter(false, upContentInPlace = false)) return@with false
+            if (nextStart > 0) {
+                ReadBook.setPageIndex(nextStart)
+            }
+            if (upContent) upContent(resetPageOffset = false)
+            return@with true
+        }
+        if (!hasPrevChapter()) return@with false
+        val prev = prevChapter
+        if (prev == null || !prev.isCompleted) {
+            return@with ReadBook.moveToPrevChapter(upContent, upContentInPlace = false)
+        }
+        val prevStart = previousChapterSpreadStart(prev, targetStart)
+        if (!ReadBook.moveToPrevChapter(false, toLast = false, upContentInPlace = false)) return@with false
+        ReadBook.setPageIndex(prevStart)
+        if (upContent) upContent(resetPageOffset = false)
+        true
+    }
+
+    private fun spreadPageAt(
+        spreadOffset: Int,
+        pairOffset: Int = 0,
+        removeAloudSpan: Boolean = true
+    ): TextPage? = with(dataSource) {
+        ReadBook.msg?.let {
+            return@with if (spreadOffset == 0 && pairOffset == 0) TextPage(text = it).format() else null
+        }
+        val position = spreadPositionAt(spreadOffset) ?: return@with null
+        val targetIndex = position.index + pairOffset
+        if (targetIndex !in 0 until position.chapter.pageSize) return@with null
+        return@with position.chapter.pageOrPlaceholder(targetIndex, removeAloudSpan)
+    }
+
+    private fun spreadPositionAt(spreadOffset: Int): SpreadPosition? = with(dataSource) {
+        val chapter = currentChapter ?: return@with null
+        val currentStart = spreadStartIndex(pageIndex)
+        val targetStart = currentStart + spreadOffset * 2
+        return@with when {
+            targetStart in 0 until chapter.pageSize -> SpreadPosition(chapter, targetStart)
+            targetStart >= chapter.pageSize -> {
+                val next = nextChapter ?: return@with null
+                val nextStart = spreadStartIndex((targetStart - evenPageSize(chapter)).coerceAtLeast(0))
+                if (nextStart in 0 until next.pageSize) SpreadPosition(next, nextStart) else null
+            }
+            else -> {
+                val prev = prevChapter ?: return@with null
+                if (!prev.isCompleted) return@with null
+                val prevStart = previousChapterSpreadStart(prev, targetStart)
+                if (prevStart in 0 until prev.pageSize) SpreadPosition(prev, prevStart) else null
+            }
+        }
+    }
+
+    private fun pageAtOffset(offset: Int, removeAloudSpan: Boolean = true): TextPage? = with(dataSource) {
+        ReadBook.msg?.let {
+            return@with TextPage(text = it).format()
+        }
+        val chapter = currentChapter ?: return@with null
+        val targetIndex = pageIndex + offset
+        return@with when {
+            targetIndex in 0 until chapter.pageSize -> chapter.pageOrPlaceholder(targetIndex, removeAloudSpan)
+            targetIndex >= chapter.pageSize -> nextChapter?.let { next ->
+                val nextIndex = targetIndex - chapter.pageSize
+                if (nextIndex in 0 until next.pageSize) {
+                    next.pageOrPlaceholder(nextIndex, true)
+                } else {
+                    null
+                }
+            }
+            else -> prevChapter?.let { prev ->
+                val prevIndex = prev.pageSize + targetIndex
+                if (prevIndex in 0 until prev.pageSize) {
+                    prev.pageOrPlaceholder(prevIndex, true)
+                } else {
+                    null
+                }
+            }
+        }
+    }
+
+    private fun TextChapter.pageOrPlaceholder(index: Int, removeAloudSpan: Boolean): TextPage {
+        val page = getPage(index)
+        if (page != null) {
+            return if (removeAloudSpan) page.removePageAloudSpan() else page
+        }
+        return TextPage(title = title).apply { textChapter = this@pageOrPlaceholder }.format()
+    }
+
+    private fun spreadStartIndex(index: Int): Int {
+        val safeIndex = index.coerceAtLeast(0)
+        return safeIndex - safeIndex % 2
+    }
+
+    private fun evenPageSize(chapter: TextChapter): Int {
+        return chapter.pageSize + chapter.pageSize % 2
+    }
+
+    private fun previousChapterSpreadStart(prev: TextChapter, targetStart: Int): Int {
+        val stepsIntoPrev = (-targetStart / 2).coerceAtLeast(1)
+        return (spreadStartIndex(prev.lastIndex) - (stepsIntoPrev - 1) * 2).coerceAtLeast(0)
+    }
+
+    private data class SpreadPosition(
+        val chapter: TextChapter,
+        val index: Int
+    )
+
+    private fun messageOrEmptyPage(): TextPage = with(dataSource) {
+        ReadBook.msg?.let {
+            return@with TextPage(text = it).format()
+        }
+        currentChapter?.let {
+            return@with TextPage(title = it.title).apply { textChapter = it }.format()
+        }
+        TextPage().format()
+    }
+
+    private fun nextFallbackPage(): TextPage = with(dataSource) {
+        ReadBook.msg?.let {
+            return@with TextPage(text = it).format()
+        }
+        currentChapter?.let {
+            if (!it.isCompleted) {
+                return@with TextPage(title = it.title).format()
+            }
+        }
+        nextChapter?.let {
+            return@with it.getPage(0)?.removePageAloudSpan()
+                ?: TextPage(title = it.title).format()
+        }
+        TextPage().format()
+    }
+
+    private fun prevFallbackPage(): TextPage = with(dataSource) {
+        ReadBook.msg?.let {
+            return@with TextPage(text = it).format()
+        }
+        currentChapter?.let {
+            if (!it.isCompleted) {
+                return@with TextPage(title = it.title).format()
+            }
+        }
+        prevChapter?.let {
+            return@with it.getPage(spreadStartIndex(it.lastIndex))?.removePageAloudSpan()
+                ?: TextPage(title = it.title).format()
+        }
+        TextPage().format()
+    }
+}

@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ2FuY2VsbGF0aW9uRXhjZXB0aW9uCgpvYmplY3QgQWlBZ2VudEludGVycnVwdGlvbiB7CgogICAgY29uc3QgdmFsIFVTRVJfU1RPUFBFRF9HRU5FUkFUSU9OID0gIlVzZXIgc3RvcHBlZCBnZW5lcmF0aW9uIgogICAgY29uc3QgdmFsIFVTRVJfU1RPUFBFRF9SRUFEX0FJID0gIlVzZXIgc3RvcHBlZCByZWFkIGFpIgogICAgY29uc3QgdmFsIFNUQVJUX05FV19SRUFEX0FJX0NIQVQgPSAiU3RhcnQgbmV3IHJlYWQgYWkgY2hhdCIKICAgIGNvbnN0IHZhbCBTVVBFUlNFREVEX1JFQURfQUlfUVVFU1RJT04gPSAiU3VwZXJzZWRlZCBieSBuZXh0IHJlYWQgYWkgcXVlc3Rpb24iCgogICAgZnVuIGlzVXNlckNhbmNlbGxhdGlvbih0aHJvd2FibGU6IFRocm93YWJsZSk6IEJvb2xlYW4gewogICAgICAgIGlmICh0aHJvd2FibGUgIWlzIENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIG1lc3NhZ2UgPSB0aHJvd2FibGUubWVzc2FnZS5vckVtcHR5KCkKICAgICAgICByZXR1cm4gbWVzc2FnZSA9PSBVU0VSX1NUT1BQRURfR0VORVJBVElPTiB8fAogICAgICAgICAgICAgICAgbWVzc2FnZSA9PSBVU0VSX1NUT1BQRURfUkVBRF9BSSB8fAogICAgICAgICAgICAgICAgbWVzc2FnZSA9PSBTVEFSVF9ORVdfUkVBRF9BSV9DSEFUIHx8CiAgICAgICAgICAgICAgICBtZXNzYWdlID09IFNVUEVSU0VERURfUkVBRF9BSV9RVUVTVElPTgogICAgfQoKICAgIGZ1biBzeXN0ZW1DYW5jZWxsYXRpb25NZXNzYWdlKHRocm93YWJsZTogVGhyb3dhYmxlKTogU3RyaW5nIHsKICAgICAgICB2YWwgbWVzc2FnZSA9IHRocm93YWJsZS5tZXNzYWdlLm9yRW1wdHkoKS50cmltKCkKICAgICAgICByZXR1cm4gaWYgKG1lc3NhZ2UuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgICJBSSB0YXNrIHdhcyBpbnRlcnJ1cHRlZDogJG1lc3NhZ2UiCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgIkFJIHRhc2sgd2FzIGludGVycnVwdGVkIGJ5IHRoZSBzeXN0ZW0iCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.help.ai
+
+import kotlinx.coroutines.CancellationException
+
+object AiAgentInterruption {
+
+    const val USER_STOPPED_GENERATION = "User stopped generation"
+    const val USER_STOPPED_READ_AI = "User stopped read ai"
+    const val START_NEW_READ_AI_CHAT = "Start new read ai chat"
+    const val SUPERSEDED_READ_AI_QUESTION = "Superseded by next read ai question"
+
+    fun isUserCancellation(throwable: Throwable): Boolean {
+        if (throwable !is CancellationException) return false
+        val message = throwable.message.orEmpty()
+        return message == USER_STOPPED_GENERATION ||
+                message == USER_STOPPED_READ_AI ||
+                message == START_NEW_READ_AI_CHAT ||
+                message == SUPERSEDED_READ_AI_QUESTION
+    }
+
+    fun systemCancellationMessage(throwable: Throwable): String {
+        val message = throwable.message.orEmpty().trim()
+        return if (message.isNotBlank()) {
+            "AI task was interrupted: $message"
+        } else {
+            "AI task was interrupted by the system"
+        }
+    }
+}

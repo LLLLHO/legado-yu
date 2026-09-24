@@ -1,1 +1,68 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5Cb29rVHlwZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmFkZFR5cGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmlzTm90U2hlbGYKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLnJlbW92ZVR5cGUKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgovKioKICogR3VhcmRzIHRoZSBmbGFnIHRoYXQgc2VwYXJhdGVzIGEgYm9vayBiZWluZyBzYW1wbGVkIGZyb20gb25lIHRoZSByZWFkZXIgYWRkZWQuCiAqCiAqIERlbGV0aW5nIG9uIGV4aXQgaXMgcHJlZGljYXRlZCBvbiBbQm9va1R5cGUubm90U2hlbGZdLCBzbyBhIGJvb2sgdGhhdCBsb3NlcyB0aGUgZmxhZwogKiBzdG9wcyBiZWluZyByZW1vdmFibGUgYW5kIHNpbGVudGx5IHN0YXlzIG9uIHRoZSBzaGVsZi4KICovCmNsYXNzIFNoZWxmU3RhdGVUZXN0IHsKCiAgICBwcml2YXRlIGZ1biBib29rKHR5cGU6IEludCA9IEJvb2tUeXBlLnRleHQpID0gQm9vaygKICAgICAgICBib29rVXJsID0gImh0dHBzOi8vZXhhbXBsZS50ZXN0L2Jvb2svMSIsCiAgICAgICAgbmFtZSA9ICLnpLrkvovkuablkI0iLAogICAgICAgIGF1dGhvciA9ICLnpLrkvovkvZzogIUiLAogICAgICAgIG9yaWdpbiA9ICJodHRwczovL2V4YW1wbGUudGVzdCIsCiAgICAgICAgdHlwZSA9IHR5cGUKICAgICkKCiAgICBAVGVzdAogICAgZnVuIG5vdFNoZWxmU3Vydml2ZXNCb29rVHlwZVJlYXNzaWdubWVudCgpIHsKICAgICAgICAvLyBXZWJCb29rIHJlLWRlcml2ZXMgdGhlIHNvdXJjZSB0eXBlIG9uIGV2ZXJ5IGluZm8vdG9jIGZldGNoLiBUaGF0IG11c3Qgbm90CiAgICAgICAgLy8gZGlzdHVyYiB0aGUgc2hlbGYgZmxhZywgd2hpY2ggbGl2ZXMgb3V0c2lkZSBCb29rVHlwZS5hbGxCb29rVHlwZS4KICAgICAgICB2YWwgdGFyZ2V0ID0gYm9vayhCb29rVHlwZS50ZXh0IG9yIEJvb2tUeXBlLm5vdFNoZWxmKQogICAgICAgIHRhcmdldC5yZW1vdmVUeXBlKEJvb2tUeXBlLmFsbEJvb2tUeXBlKQogICAgICAgIHRhcmdldC5hZGRUeXBlKEJvb2tUeXBlLmltYWdlKQogICAgICAgIGFzc2VydFRydWUoInJlLWRlcml2aW5nIHRoZSBzb3VyY2UgdHlwZSBkcm9wcGVkIG5vdFNoZWxmIiwgdGFyZ2V0LmlzTm90U2hlbGYpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBhbGxCb29rVHlwZUV4Y2x1ZGVzTm90U2hlbGYoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIEJvb2tUeXBlLmFsbEJvb2tUeXBlIGFuZCBCb29rVHlwZS5ub3RTaGVsZikKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGluaGVyaXROb3RTaGVsZlN0YXRlRnJvbUNvcGllc1N0b3JlZFN0YXRlKCkgewogICAgICAgIHZhbCB0ZW1wb3JhcnkgPSBib29rKEJvb2tUeXBlLnRleHQgb3IgQm9va1R5cGUubm90U2hlbGYpCiAgICAgICAgdmFsIHNoZWx2ZWQgPSBib29rKEJvb2tUeXBlLnRleHQpCgogICAgICAgIC8vIEEgcmVwbGFjZW1lbnQgYm9vayBzdGFydHMgd2l0aCBubyBzaGVsZiBzdGF0ZSBvZiBpdHMgb3duOyBpdCBtdXN0IGFkb3B0IHRoZQogICAgICAgIC8vIHN0b3JlZCByb3cncywgb3IgYSBjaGFuZ2Ugb2Ygc291cmNlIHR1cm5zIGEgc2FtcGxlZCBib29rIGludG8gYSBzaGVsZiBib29rLgogICAgICAgIGFzc2VydFRydWUoYm9vaygpLmluaGVyaXROb3RTaGVsZlN0YXRlRnJvbSh0ZW1wb3JhcnkpLmlzTm90U2hlbGYpCiAgICAgICAgYXNzZXJ0RmFsc2UoYm9vayhCb29rVHlwZS50ZXh0IG9yIEJvb2tUeXBlLm5vdFNoZWxmKS5pbmhlcml0Tm90U2hlbGZTdGF0ZUZyb20oc2hlbHZlZCkuaXNOb3RTaGVsZikKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGluaGVyaXROb3RTaGVsZlN0YXRlRnJvbUxlYXZlc1N0YXRlQWxvbmVXaGVuTm9TdG9yZWRSb3coKSB7CiAgICAgICAgLy8gTm90aGluZyBpcyBrbm93biBhYm91dCBhIGJvb2sgd2l0aCBubyBzdG9yZWQgcm93LCBzbyBuZWl0aGVyIHN0YXRlIGlzIGludmVudGVkLgogICAgICAgIGFzc2VydFRydWUoYm9vayhCb29rVHlwZS50ZXh0IG9yIEJvb2tUeXBlLm5vdFNoZWxmKS5pbmhlcml0Tm90U2hlbGZTdGF0ZUZyb20obnVsbCkuaXNOb3RTaGVsZikKICAgICAgICBhc3NlcnRGYWxzZShib29rKEJvb2tUeXBlLnRleHQpLmluaGVyaXROb3RTaGVsZlN0YXRlRnJvbShudWxsKS5pc05vdFNoZWxmKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcmVzb2x2ZVN0b3JlZEJvb2tzaGVsZlN0YXRlVHJlYXRzTWlzc2luZ1Jvd0FzTm90T25TaGVsZigpIHsKICAgICAgICBhc3NlcnRGYWxzZShyZXNvbHZlU3RvcmVkQm9va3NoZWxmU3RhdGUobnVsbCkpCiAgICAgICAgYXNzZXJ0RmFsc2UocmVzb2x2ZVN0b3JlZEJvb2tzaGVsZlN0YXRlKGJvb2soQm9va1R5cGUudGV4dCBvciBCb29rVHlwZS5ub3RTaGVsZikpKQogICAgICAgIGFzc2VydFRydWUocmVzb2x2ZVN0b3JlZEJvb2tzaGVsZlN0YXRlKGJvb2soQm9va1R5cGUudGV4dCkpKQogICAgfQp9Cg==
+package io.legado.app.model
+
+import io.legado.app.constant.BookType
+import io.legado.app.data.entities.Book
+import io.legado.app.help.book.addType
+import io.legado.app.help.book.isNotShelf
+import io.legado.app.help.book.removeType
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+/**
+ * Guards the flag that separates a book being sampled from one the reader added.
+ *
+ * Deleting on exit is predicated on [BookType.notShelf], so a book that loses the flag
+ * stops being removable and silently stays on the shelf.
+ */
+class ShelfStateTest {
+
+    private fun book(type: Int = BookType.text) = Book(
+        bookUrl = "https://example.test/book/1",
+        name = "示例书名",
+        author = "示例作者",
+        origin = "https://example.test",
+        type = type
+    )
+
+    @Test
+    fun notShelfSurvivesBookTypeReassignment() {
+        // WebBook re-derives the source type on every info/toc fetch. That must not
+        // disturb the shelf flag, which lives outside BookType.allBookType.
+        val target = book(BookType.text or BookType.notShelf)
+        target.removeType(BookType.allBookType)
+        target.addType(BookType.image)
+        assertTrue("re-deriving the source type dropped notShelf", target.isNotShelf)
+    }
+
+    @Test
+    fun allBookTypeExcludesNotShelf() {
+        assertEquals(0, BookType.allBookType and BookType.notShelf)
+    }
+
+    @Test
+    fun inheritNotShelfStateFromCopiesStoredState() {
+        val temporary = book(BookType.text or BookType.notShelf)
+        val shelved = book(BookType.text)
+
+        // A replacement book starts with no shelf state of its own; it must adopt the
+        // stored row's, or a change of source turns a sampled book into a shelf book.
+        assertTrue(book().inheritNotShelfStateFrom(temporary).isNotShelf)
+        assertFalse(book(BookType.text or BookType.notShelf).inheritNotShelfStateFrom(shelved).isNotShelf)
+    }
+
+    @Test
+    fun inheritNotShelfStateFromLeavesStateAloneWhenNoStoredRow() {
+        // Nothing is known about a book with no stored row, so neither state is invented.
+        assertTrue(book(BookType.text or BookType.notShelf).inheritNotShelfStateFrom(null).isNotShelf)
+        assertFalse(book(BookType.text).inheritNotShelfStateFrom(null).isNotShelf)
+    }
+
+    @Test
+    fun resolveStoredBookshelfStateTreatsMissingRowAsNotOnShelf() {
+        assertFalse(resolveStoredBookshelfState(null))
+        assertFalse(resolveStoredBookshelfState(book(BookType.text or BookType.notShelf)))
+        assertTrue(resolveStoredBookshelfState(book(BookType.text)))
+    }
+}

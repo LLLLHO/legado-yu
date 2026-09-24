@@ -1,1 +1,6 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGFscGhhIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCIKICAgIGFuZHJvaWQ6ZHVyYXRpb249IjEyMCIKICAgIGFuZHJvaWQ6ZnJvbUFscGhhPSIxIgogICAgYW5kcm9pZDppbnRlcnBvbGF0b3I9IkBhbmRyb2lkOmludGVycG9sYXRvci9mYXN0X291dF9saW5lYXJfaW4iCiAgICBhbmRyb2lkOnRvQWxwaGE9IjAiIC8+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<alpha xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="120"
+    android:fromAlpha="1"
+    android:interpolator="@android:interpolator/fast_out_linear_in"
+    android:toAlpha="0" />

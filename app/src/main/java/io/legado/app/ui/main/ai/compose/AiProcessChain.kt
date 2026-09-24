@@ -1,1 +1,449 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4uYWkuY29tcG9zZQoKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLkFuaW1hdGVkVmlzaWJpbGl0eQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uYW5pbWF0ZUNvbnRlbnRTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5leHBhbmRWZXJ0aWNhbGx5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5mYWRlSW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmZhZGVPdXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLnNocmlua1ZlcnRpY2FsbHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUudHdlZW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5DYW52YXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5kCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLkNpcmNsZVNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5zZWxlY3Rpb24uU2VsZWN0aW9uQ29udGFpbmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TdXJmYWNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkltbXV0YWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmNsaXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0cnkuT2Zmc2V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLlN0cm9rZUNhcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5kcmF3c2NvcGUuU3Ryb2tlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250V2VpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dE92ZXJmbG93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAoKQEltbXV0YWJsZQpkYXRhIGNsYXNzIEFpUHJvY2Vzc0NoYWluU3RlcCgKICAgIHZhbCBpZDogU3RyaW5nLAogICAgdmFsIHR5cGU6IEFpUHJvY2Vzc1N0ZXBUeXBlLAogICAgdmFsIHRpdGxlOiBTdHJpbmcsCiAgICB2YWwgc3VidGl0bGU6IFN0cmluZywKICAgIHZhbCBkZXRhaWw6IFN0cmluZywKICAgIHZhbCBwZW5kaW5nOiBCb29sZWFuLAogICAgdmFsIHN1Y2Nlc3M6IEJvb2xlYW4sCiAgICB2YWwgY29sbGFwc2VkOiBCb29sZWFuCikKCmVudW0gY2xhc3MgQWlQcm9jZXNzU3RlcFR5cGUgewogICAgVGhpbmtpbmcsCiAgICBUb29sCn0KCkBDb21wb3NhYmxlCmZ1biBBaVByb2Nlc3NUaW1lbGluZUNhcmQoCiAgICBzdGVwczogTGlzdDxBaVByb2Nlc3NTdGVwVWk+LAogICAgc3R5bGU6IEFpQ29tcG9zZVN0eWxlLAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCiAgICBvblRvb2xDbGljazogKEFpUHJvY2Vzc1N0ZXBVaSkgLT4gVW5pdCA9IHt9LAogICAgb25FeHBhbmRlZENoYW5nZTogKCkgLT4gVW5pdCA9IHt9CikgewogICAgaWYgKHN0ZXBzLmlzRW1wdHkoKSkgcmV0dXJuCiAgICB2YXIgZXhwYW5kZWQgYnkgcmVtZW1iZXIoc3RlcHMuZmlyc3QoKS5pZCkgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFyIGV4cGFuZGVkU3RlcElkcyBieSByZW1lbWJlcihzdGVwcy5maXJzdCgpLmlkKSB7IG11dGFibGVTdGF0ZU9mKGVtcHR5U2V0PFN0cmluZz4oKSkgfQogICAgdmFsIGFjdGl2ZVN0ZXAgPSBzdGVwcy5maXJzdE9yTnVsbCB7IGl0LnBlbmRpbmcgfSA/OiBzdGVwcy5sYXN0KCkKICAgIFN1cmZhY2UoCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFdpZHRoKCksCiAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoc3R5bGUubWV0cmljcy5jYXJkUmFkaXVzKSwKICAgICAgICBjb2xvciA9IHN0eWxlLmNvbG9ycy5jb21wb3NlclN1cmZhY2UsCiAgICAgICAgdG9uYWxFbGV2YXRpb24gPSAwLmRwLAogICAgICAgIHNoYWRvd0VsZXZhdGlvbiA9IDAuZHAKICAgICkgewogICAgICAgIENvbHVtbigKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKGhvcml6b250YWwgPSAxNC5kcCwgdmVydGljYWwgPSAxMi5kcCkKICAgICAgICApIHsKICAgICAgICAgICAgUm93KAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgICAgIC5jbGlwKFJvdW5kZWRDb3JuZXJTaGFwZShzdHlsZS5tZXRyaWNzLmNoaXBSYWRpdXMpKQogICAgICAgICAgICAgICAgICAgIC5jbGlja2FibGUgewogICAgICAgICAgICAgICAgICAgICAgICBleHBhbmRlZCA9ICFleHBhbmRlZAogICAgICAgICAgICAgICAgICAgICAgICBvbkV4cGFuZGVkQ2hhbmdlKCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcodmVydGljYWwgPSA0LmRwKSwKICAgICAgICAgICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBTdGVwQ291bnRDaGlwKGNvdW50ID0gc3RlcHMuc2l6ZSwgc3R5bGUgPSBzdHlsZSkKICAgICAgICAgICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoKDEwLmRwKSkKICAgICAgICAgICAgICAgIENvbHVtbihtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikpIHsKICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gYWN0aXZlU3RlcC50aXRsZSwKICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5jb2xvcnMucHJpbWFyeVRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTMuNS5zcCwKICAgICAgICAgICAgICAgICAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuU2VtaUJvbGQsCiAgICAgICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMSwKICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgYWN0aXZlU3RlcC5zdWJ0aXRsZS50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfT8ubGV0IHsKICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBpdCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gc3R5bGUuY29sb3JzLnNlY29uZGFyeVRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEyLjUuc3AsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyh0b3AgPSAyLmRwKQogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGFjdGl2ZVN0ZXAucGVuZGluZykgewogICAgICAgICAgICAgICAgICAgIFByb2Nlc3NDaGlwKHRleHQgPSAiLi4uIiwgc3R5bGUgPSBzdHlsZSkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgQ2hldnJvbkljb24oCiAgICAgICAgICAgICAgICAgICAgICAgIGV4cGFuZGVkID0gZXhwYW5kZWQsCiAgICAgICAgICAgICAgICAgICAgICAgIHRpbnQgPSBzdHlsZS5jb2xvcnMuc2Vjb25kYXJ5VGV4dCwKICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE0LmRwKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBBbmltYXRlZFZpc2liaWxpdHkoCiAgICAgICAgICAgICAgICB2aXNpYmxlID0gZXhwYW5kZWQsCiAgICAgICAgICAgICAgICBlbnRlciA9IGZhZGVJbih0d2Vlbig5MCkpICsgZXhwYW5kVmVydGljYWxseSh0d2VlbigxNDApKSwKICAgICAgICAgICAgICAgIGV4aXQgPSBzaHJpbmtWZXJ0aWNhbGx5KHR3ZWVuKDExMCkpICsgZmFkZU91dCh0d2Vlbig3MCkpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgQ29sdW1uKG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyh0b3AgPSA4LmRwKSkgewogICAgICAgICAgICAgICAgc3RlcHMuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgc3RlcCAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBzdGVwRXhwYW5kZWQgPSBzdGVwLnBlbmRpbmcgfHwgIXN0ZXAuY29sbGFwc2VkIHx8IHN0ZXAuaWQgaW4gZXhwYW5kZWRTdGVwSWRzCiAgICAgICAgICAgICAgICAgICAgQWlQcm9jZXNzVGltZWxpbmVSb3coCiAgICAgICAgICAgICAgICAgICAgICAgIHN0ZXAgPSBzdGVwLAogICAgICAgICAgICAgICAgICAgICAgICBleHBhbmRlZCA9IHN0ZXBFeHBhbmRlZCwKICAgICAgICAgICAgICAgICAgICAgICAgaXNMYXN0ID0gaW5kZXggPT0gc3RlcHMubGFzdEluZGV4LAogICAgICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IHN0eWxlLAogICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHN0ZXAudHlwZSA9PSBBaVByb2Nlc3NTdGVwVHlwZS5Ub29sICYmIHN0ZXAucGF5bG9hZCAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25Ub29sQ2xpY2soc3RlcCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAoIXN0ZXAucGVuZGluZykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGV4cGFuZGVkU3RlcElkcyA9IGlmIChzdGVwLmlkIGluIGV4cGFuZGVkU3RlcElkcykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBleHBhbmRlZFN0ZXBJZHMgLSBzdGVwLmlkCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZXhwYW5kZWRTdGVwSWRzICsgc3RlcC5pZAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkV4cGFuZGVkQ2hhbmdlKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gU3RlcENvdW50Q2hpcChjb3VudDogSW50LCBzdHlsZTogQWlDb21wb3NlU3R5bGUpIHsKICAgIEJveCgKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgIC5jbGlwKFJvdW5kZWRDb3JuZXJTaGFwZShzdHlsZS5tZXRyaWNzLmNoaXBSYWRpdXMpKQogICAgICAgICAgICAuYmFja2dyb3VuZChzdHlsZS5jb2xvcnMuYWNjZW50LmNvcHkoYWxwaGEgPSAwLjEyZikpCiAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSA5LmRwLCB2ZXJ0aWNhbCA9IDUuZHApCiAgICApIHsKICAgICAgICBUZXh0KAogICAgICAgICAgICB0ZXh0ID0gIiRjb3VudCDmraUiLAogICAgICAgICAgICBjb2xvciA9IHN0eWxlLmNvbG9ycy5hY2NlbnQsCiAgICAgICAgICAgIGZvbnRTaXplID0gMTIuc3AsCiAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LlNlbWlCb2xkCiAgICAgICAgKQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBBaVByb2Nlc3NUaW1lbGluZVJvdygKICAgIHN0ZXA6IEFpUHJvY2Vzc1N0ZXBVaSwKICAgIGV4cGFuZGVkOiBCb29sZWFuLAogICAgaXNMYXN0OiBCb29sZWFuLAogICAgc3R5bGU6IEFpQ29tcG9zZVN0eWxlLAogICAgb25DbGljazogKCkgLT4gVW5pdAopIHsKICAgIFJvdygKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAuY2xpcChSb3VuZGVkQ29ybmVyU2hhcGUoc3R5bGUubWV0cmljcy5jaGlwUmFkaXVzKSkKICAgICAgICAgICAgLmNsaWNrYWJsZShvbkNsaWNrID0gb25DbGljaykKICAgICAgICAgICAgLnBhZGRpbmcodmVydGljYWwgPSA2LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5Ub3AKICAgICkgewogICAgICAgIFRpbWVsaW5lTWFya2VyKAogICAgICAgICAgICBzdGVwID0gQWlQcm9jZXNzQ2hhaW5TdGVwKAogICAgICAgICAgICAgICAgaWQgPSBzdGVwLmlkLAogICAgICAgICAgICAgICAgdHlwZSA9IHN0ZXAudHlwZSwKICAgICAgICAgICAgICAgIHRpdGxlID0gc3RlcC50aXRsZSwKICAgICAgICAgICAgICAgIHN1YnRpdGxlID0gc3RlcC5zdWJ0aXRsZSwKICAgICAgICAgICAgICAgIGRldGFpbCA9IHN0ZXAuZGV0YWlsLAogICAgICAgICAgICAgICAgcGVuZGluZyA9IHN0ZXAucGVuZGluZywKICAgICAgICAgICAgICAgIHN1Y2Nlc3MgPSBzdGVwLnN1Y2Nlc3MsCiAgICAgICAgICAgICAgICBjb2xsYXBzZWQgPSBzdGVwLmNvbGxhcHNlZAogICAgICAgICAgICApLAogICAgICAgICAgICBpc0xhc3QgPSBpc0xhc3QsCiAgICAgICAgICAgIHN0eWxlID0gc3R5bGUKICAgICAgICApCiAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIud2lkdGgoOC5kcCkpCiAgICAgICAgQ29sdW1uKG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSkgewogICAgICAgICAgICBSb3codmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSkgewogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gc3RlcC50aXRsZSwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IHN0eWxlLmNvbG9ycy5wcmltYXJ5VGV4dCwKICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEzLnNwLAogICAgICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LlNlbWlCb2xkLAogICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMSwKICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGlmIChzdGVwLnBlbmRpbmcpIHsKICAgICAgICAgICAgICAgICAgICBQcm9jZXNzQ2hpcCh0ZXh0ID0gIi4uLiIsIHN0eWxlID0gc3R5bGUpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIENoZXZyb25JY29uKAogICAgICAgICAgICAgICAgICAgICAgICBleHBhbmRlZCA9IGV4cGFuZGVkLAogICAgICAgICAgICAgICAgICAgICAgICB0aW50ID0gc3R5bGUuY29sb3JzLnNlY29uZGFyeVRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgxNC5kcCkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKCFleHBhbmRlZCAmJiBzdGVwLnN1YnRpdGxlLmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gc3RlcC5zdWJ0aXRsZSwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IHN0eWxlLmNvbG9ycy5zZWNvbmRhcnlUZXh0LAogICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTIuNS5zcCwKICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDIsCiAgICAgICAgICAgICAgICAgICAgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMsCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKHRvcCA9IDMuZHApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGV4cGFuZGVkICYmIHN0ZXAuZGV0YWlsLmlzTm90QmxhbmsoKSAmJiBzdGVwLnR5cGUgIT0gQWlQcm9jZXNzU3RlcFR5cGUuVG9vbCkgewogICAgICAgICAgICAgICAgQm94KAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcodG9wID0gNy5kcCkKICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDEwLmRwLCB2ZXJ0aWNhbCA9IDguZHApCiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBTZWxlY3Rpb25Db250YWluZXIgewogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IHN0ZXAuZGV0YWlsLnRyaW0oKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gc3R5bGUuY29sb3JzLnNlY29uZGFyeVRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEyLjUuc3AsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsaW5lSGVpZ2h0ID0gMTguc3AKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKZnVuIEFpUHJvY2Vzc0NoYWluQ2FyZCgKICAgIHN0ZXBzOiBMaXN0PEFpUHJvY2Vzc0NoYWluU3RlcD4sCiAgICBleHBhbmRlZFN0ZXBJZHM6IFNldDxTdHJpbmc+LAogICAgb25Ub2dnbGVTdGVwOiAoU3RyaW5nKSAtPiBVbml0LAogICAgc3R5bGU6IEFpQ29tcG9zZVN0eWxlLAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIKKSB7CiAgICBpZiAoc3RlcHMuaXNFbXB0eSgpKSByZXR1cm4KICAgIHZhbCBzdXJmYWNlID0gaWYgKHN0ZXBzLmFueSB7IGl0LnR5cGUgPT0gQWlQcm9jZXNzU3RlcFR5cGUuVG9vbCB9KSB7CiAgICAgICAgc3R5bGUuY29sb3JzLnRvb2xTdXJmYWNlCiAgICB9IGVsc2UgewogICAgICAgIHN0eWxlLmNvbG9ycy5wcm9jZXNzU3VyZmFjZQogICAgfQogICAgU3VyZmFjZSgKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAuYW5pbWF0ZUNvbnRlbnRTaXplKCksCiAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoc3R5bGUubWV0cmljcy5jYXJkUmFkaXVzKSwKICAgICAgICBjb2xvciA9IHN1cmZhY2UsCiAgICAgICAgdG9uYWxFbGV2YXRpb24gPSAwLmRwLAogICAgICAgIHNoYWRvd0VsZXZhdGlvbiA9IDAuZHAKICAgICkgewogICAgICAgIENvbHVtbigKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKGhvcml6b250YWwgPSAxNC5kcCwgdmVydGljYWwgPSAxMi5kcCksCiAgICAgICAgICAgIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgyLmRwKQogICAgICAgICkgewogICAgICAgICAgICBzdGVwcy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBzdGVwIC0+CiAgICAgICAgICAgICAgICB2YWwgZXhwYW5kZWQgPSBzdGVwLnBlbmRpbmcgfHwgIXN0ZXAuY29sbGFwc2VkIHx8IHN0ZXAuaWQgaW4gZXhwYW5kZWRTdGVwSWRzCiAgICAgICAgICAgICAgICBBaVByb2Nlc3NTdGVwUm93KAogICAgICAgICAgICAgICAgICAgIHN0ZXAgPSBzdGVwLAogICAgICAgICAgICAgICAgICAgIGV4cGFuZGVkID0gZXhwYW5kZWQsCiAgICAgICAgICAgICAgICAgICAgaXNMYXN0ID0gaW5kZXggPT0gc3RlcHMubGFzdEluZGV4LAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gc3R5bGUsCiAgICAgICAgICAgICAgICAgICAgb25Ub2dnbGUgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghc3RlcC5wZW5kaW5nKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvblRvZ2dsZVN0ZXAoc3RlcC5pZCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gQWlQcm9jZXNzU3RlcFJvdygKICAgIHN0ZXA6IEFpUHJvY2Vzc0NoYWluU3RlcCwKICAgIGV4cGFuZGVkOiBCb29sZWFuLAogICAgaXNMYXN0OiBCb29sZWFuLAogICAgc3R5bGU6IEFpQ29tcG9zZVN0eWxlLAogICAgb25Ub2dnbGU6ICgpIC0+IFVuaXQKKSB7CiAgICBSb3coCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgLmNsaXAoUm91bmRlZENvcm5lclNoYXBlKHN0eWxlLm1ldHJpY3MuY2hpcFJhZGl1cykpCiAgICAgICAgICAgIC5jbGlja2FibGUoZW5hYmxlZCA9ICFzdGVwLnBlbmRpbmcsIG9uQ2xpY2sgPSBvblRvZ2dsZSkKICAgICAgICAgICAgLnBhZGRpbmcodmVydGljYWwgPSA2LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5Ub3AKICAgICkgewogICAgICAgIFRpbWVsaW5lTWFya2VyKAogICAgICAgICAgICBzdGVwID0gc3RlcCwKICAgICAgICAgICAgaXNMYXN0ID0gaXNMYXN0LAogICAgICAgICAgICBzdHlsZSA9IHN0eWxlCiAgICAgICAgKQogICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoKDguZHApKQogICAgICAgIENvbHVtbihtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikpIHsKICAgICAgICAgICAgUm93KHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkpIHsKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9IHN0ZXAudGl0bGUsCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5jb2xvcnMucHJpbWFyeVRleHQsCiAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMy41LnNwLAogICAgICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LlNlbWlCb2xkLAogICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMSwKICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGlmIChzdGVwLnBlbmRpbmcpIHsKICAgICAgICAgICAgICAgICAgICBQcm9jZXNzQ2hpcCh0ZXh0ID0gIi4uLiIsIHN0eWxlID0gc3R5bGUpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIENoZXZyb25JY29uKAogICAgICAgICAgICAgICAgICAgICAgICBleHBhbmRlZCA9IGV4cGFuZGVkLAogICAgICAgICAgICAgICAgICAgICAgICB0aW50ID0gc3R5bGUuY29sb3JzLnNlY29uZGFyeVRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKHN0YXJ0ID0gMTAuZHApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAuc2l6ZSgxNC5kcCkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHN1bW1hcnkgPSBzdGVwLnN1YnRpdGxlLmlmQmxhbmsgeyBzdGVwLmRldGFpbC5saW5lU2VxdWVuY2UoKS5maXJzdE9yTnVsbCB7IGl0LmlzTm90QmxhbmsoKSB9Lm9yRW1wdHkoKSB9CiAgICAgICAgICAgIGlmICghZXhwYW5kZWQgJiYgc3VtbWFyeS5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9IHN1bW1hcnksCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5jb2xvcnMuc2Vjb25kYXJ5VGV4dCwKICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEyLjUuc3AsCiAgICAgICAgICAgICAgICAgICAgbGluZUhlaWdodCA9IDE3LnNwLAogICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMiwKICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcodG9wID0gNC5kcCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoZXhwYW5kZWQgJiYgc3RlcC5kZXRhaWwuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgICAgICBCb3goCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgICAgICAucGFkZGluZyh0b3AgPSA3LmRwKQogICAgICAgICAgICAgICAgICAgICAgICAucGFkZGluZyhob3Jpem9udGFsID0gMTAuZHAsIHZlcnRpY2FsID0gOC5kcCkKICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgIFNlbGVjdGlvbkNvbnRhaW5lciB7CiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gc3RlcC5kZXRhaWwudHJpbSgpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5jb2xvcnMuc2Vjb25kYXJ5VGV4dCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTIuNS5zcCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxpbmVIZWlnaHQgPSAxOC5zcAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBUaW1lbGluZU1hcmtlcigKICAgIHN0ZXA6IEFpUHJvY2Vzc0NoYWluU3RlcCwKICAgIGlzTGFzdDogQm9vbGVhbiwKICAgIHN0eWxlOiBBaUNvbXBvc2VTdHlsZQopIHsKICAgIHZhbCBtYXJrZXJDb2xvciA9IHdoZW4gewogICAgICAgIHN0ZXAudHlwZSA9PSBBaVByb2Nlc3NTdGVwVHlwZS5Ub29sIC0+IHN0eWxlLmNvbG9ycy5hY2NlbnQKICAgICAgICBlbHNlIC0+IHN0eWxlLmNvbG9ycy5zZWNvbmRhcnlUZXh0LmNvcHkoYWxwaGEgPSAwLjcyZikKICAgIH0KICAgIENvbHVtbigKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoKDE4LmRwKSwKICAgICAgICBob3Jpem9udGFsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseQogICAgKSB7CiAgICAgICAgQm94KAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAucGFkZGluZyh0b3AgPSA0LmRwKQogICAgICAgICAgICAgICAgLnNpemUoaWYgKHN0ZXAucGVuZGluZykgMTAuZHAgZWxzZSA4LmRwKQogICAgICAgICAgICAgICAgLmJhY2tncm91bmQobWFya2VyQ29sb3IsIENpcmNsZVNoYXBlKQogICAgICAgICkKICAgICAgICBpZiAoIWlzTGFzdCkgewogICAgICAgICAgICBCb3goCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcodG9wID0gNC5kcCkKICAgICAgICAgICAgICAgICAgICAud2lkdGgoMS5kcCkKICAgICAgICAgICAgICAgICAgICAuaGVpZ2h0KDMyLmRwKQogICAgICAgICAgICAgICAgICAgIC5iYWNrZ3JvdW5kKHN0eWxlLmNvbG9ycy5zdHJva2UuY29weShhbHBoYSA9IDAuNzJmKSkKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gQ2hldnJvbkljb24oCiAgICBleHBhbmRlZDogQm9vbGVhbiwKICAgIHRpbnQ6IENvbG9yLAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIKKSB7CiAgICBDYW52YXMobW9kaWZpZXIgPSBtb2RpZmllcikgewogICAgICAgIHZhbCBzdHJva2UgPSBTdHJva2UoCiAgICAgICAgICAgIHdpZHRoID0gMS44LmRwLnRvUHgoKSwKICAgICAgICAgICAgY2FwID0gU3Ryb2tlQ2FwLlJvdW5kCiAgICAgICAgKQogICAgICAgIHZhbCBsZWZ0ID0gT2Zmc2V0KHNpemUud2lkdGggKiAwLjI0Ziwgc2l6ZS5oZWlnaHQgKiBpZiAoZXhwYW5kZWQpIDAuMzhmIGVsc2UgMC4yOGYpCiAgICAgICAgdmFsIGNlbnRlciA9IE9mZnNldChzaXplLndpZHRoICogMC41MGYsIHNpemUuaGVpZ2h0ICogaWYgKGV4cGFuZGVkKSAwLjY0ZiBlbHNlIDAuNTBmKQogICAgICAgIHZhbCByaWdodCA9IE9mZnNldChzaXplLndpZHRoICogMC43NmYsIHNpemUuaGVpZ2h0ICogaWYgKGV4cGFuZGVkKSAwLjM4ZiBlbHNlIDAuNzJmKQogICAgICAgIGRyYXdMaW5lKHRpbnQsIGxlZnQsIGNlbnRlciwgc3Ryb2tlV2lkdGggPSBzdHJva2Uud2lkdGgsIGNhcCA9IHN0cm9rZS5jYXApCiAgICAgICAgZHJhd0xpbmUodGludCwgY2VudGVyLCByaWdodCwgc3Ryb2tlV2lkdGggPSBzdHJva2Uud2lkdGgsIGNhcCA9IHN0cm9rZS5jYXApCiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFByb2Nlc3NDaGlwKHRleHQ6IFN0cmluZywgc3R5bGU6IEFpQ29tcG9zZVN0eWxlKSB7CiAgICBCb3goCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAuY2xpcChSb3VuZGVkQ29ybmVyU2hhcGUoc3R5bGUubWV0cmljcy5jaGlwUmFkaXVzKSkKICAgICAgICAgICAgLmJhY2tncm91bmQoc3R5bGUuY29sb3JzLmFjY2VudC5jb3B5KGFscGhhID0gMC4xMmYpKQogICAgICAgICAgICAucGFkZGluZyhob3Jpem9udGFsID0gOC5kcCwgdmVydGljYWwgPSAyLmRwKQogICAgKSB7CiAgICAgICAgVGV4dCgKICAgICAgICAgICAgdGV4dCA9IHRleHQsCiAgICAgICAgICAgIGNvbG9yID0gc3R5bGUuY29sb3JzLmFjY2VudCwKICAgICAgICAgICAgZm9udFNpemUgPSAxMS5zcCwKICAgICAgICAgICAgbGluZUhlaWdodCA9IDEzLnNwCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.ui.main.ai.compose
+
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.animateContentSize
+import androidx.compose.animation.expandVertically
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.shrinkVertically
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.selection.SelectionContainer
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Immutable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+@Immutable
+data class AiProcessChainStep(
+    val id: String,
+    val type: AiProcessStepType,
+    val title: String,
+    val subtitle: String,
+    val detail: String,
+    val pending: Boolean,
+    val success: Boolean,
+    val collapsed: Boolean
+)
+
+enum class AiProcessStepType {
+    Thinking,
+    Tool
+}
+
+@Composable
+fun AiProcessTimelineCard(
+    steps: List<AiProcessStepUi>,
+    style: AiComposeStyle,
+    modifier: Modifier = Modifier,
+    onToolClick: (AiProcessStepUi) -> Unit = {},
+    onExpandedChange: () -> Unit = {}
+) {
+    if (steps.isEmpty()) return
+    var expanded by remember(steps.first().id) { mutableStateOf(false) }
+    var expandedStepIds by remember(steps.first().id) { mutableStateOf(emptySet<String>()) }
+    val activeStep = steps.firstOrNull { it.pending } ?: steps.last()
+    Surface(
+        modifier = modifier
+            .fillMaxWidth(),
+        shape = RoundedCornerShape(style.metrics.cardRadius),
+        color = style.colors.composerSurface,
+        tonalElevation = 0.dp,
+        shadowElevation = 0.dp
+    ) {
+        Column(
+            modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp)
+        ) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(style.metrics.chipRadius))
+                    .clickable {
+                        expanded = !expanded
+                        onExpandedChange()
+                    }
+                    .padding(vertical = 4.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                StepCountChip(count = steps.size, style = style)
+                Spacer(modifier = Modifier.width(10.dp))
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = activeStep.title,
+                        color = style.colors.primaryText,
+                        fontSize = 13.5.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    activeStep.subtitle.takeIf { it.isNotBlank() }?.let {
+                        Text(
+                            text = it,
+                            color = style.colors.secondaryText,
+                            fontSize = 12.5.sp,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.padding(top = 2.dp)
+                        )
+                    }
+                }
+                if (activeStep.pending) {
+                    ProcessChip(text = "...", style = style)
+                } else {
+                    ChevronIcon(
+                        expanded = expanded,
+                        tint = style.colors.secondaryText,
+                        modifier = Modifier.size(14.dp)
+                    )
+                }
+            }
+            AnimatedVisibility(
+                visible = expanded,
+                enter = fadeIn(tween(90)) + expandVertically(tween(140)),
+                exit = shrinkVertically(tween(110)) + fadeOut(tween(70))
+            ) {
+                Column(modifier = Modifier.padding(top = 8.dp)) {
+                steps.forEachIndexed { index, step ->
+                    val stepExpanded = step.pending || !step.collapsed || step.id in expandedStepIds
+                    AiProcessTimelineRow(
+                        step = step,
+                        expanded = stepExpanded,
+                        isLast = index == steps.lastIndex,
+                        style = style,
+                        onClick = {
+                            if (step.type == AiProcessStepType.Tool && step.payload != null) {
+                                onToolClick(step)
+                            } else if (!step.pending) {
+                                expandedStepIds = if (step.id in expandedStepIds) {
+                                    expandedStepIds - step.id
+                                } else {
+                                    expandedStepIds + step.id
+                                }
+                                onExpandedChange()
+                            }
+                        }
+                    )
+                }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun StepCountChip(count: Int, style: AiComposeStyle) {
+    Box(
+        modifier = Modifier
+            .clip(RoundedCornerShape(style.metrics.chipRadius))
+            .background(style.colors.accent.copy(alpha = 0.12f))
+            .padding(horizontal = 9.dp, vertical = 5.dp)
+    ) {
+        Text(
+            text = "$count 步",
+            color = style.colors.accent,
+            fontSize = 12.sp,
+            fontWeight = FontWeight.SemiBold
+        )
+    }
+}
+
+@Composable
+private fun AiProcessTimelineRow(
+    step: AiProcessStepUi,
+    expanded: Boolean,
+    isLast: Boolean,
+    style: AiComposeStyle,
+    onClick: () -> Unit
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(style.metrics.chipRadius))
+            .clickable(onClick = onClick)
+            .padding(vertical = 6.dp),
+        verticalAlignment = Alignment.Top
+    ) {
+        TimelineMarker(
+            step = AiProcessChainStep(
+                id = step.id,
+                type = step.type,
+                title = step.title,
+                subtitle = step.subtitle,
+                detail = step.detail,
+                pending = step.pending,
+                success = step.success,
+                collapsed = step.collapsed
+            ),
+            isLast = isLast,
+            style = style
+        )
+        Spacer(modifier = Modifier.width(8.dp))
+        Column(modifier = Modifier.weight(1f)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    text = step.title,
+                    color = style.colors.primaryText,
+                    fontSize = 13.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f)
+                )
+                if (step.pending) {
+                    ProcessChip(text = "...", style = style)
+                } else {
+                    ChevronIcon(
+                        expanded = expanded,
+                        tint = style.colors.secondaryText,
+                        modifier = Modifier.size(14.dp)
+                    )
+                }
+            }
+            if (!expanded && step.subtitle.isNotBlank()) {
+                Text(
+                    text = step.subtitle,
+                    color = style.colors.secondaryText,
+                    fontSize = 12.5.sp,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.padding(top = 3.dp)
+                )
+            }
+            if (expanded && step.detail.isNotBlank() && step.type != AiProcessStepType.Tool) {
+                Box(
+                    modifier = Modifier
+                        .padding(top = 7.dp)
+                        .padding(horizontal = 10.dp, vertical = 8.dp)
+                ) {
+                    SelectionContainer {
+                        Text(
+                            text = step.detail.trim(),
+                            color = style.colors.secondaryText,
+                            fontSize = 12.5.sp,
+                            lineHeight = 18.sp
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun AiProcessChainCard(
+    steps: List<AiProcessChainStep>,
+    expandedStepIds: Set<String>,
+    onToggleStep: (String) -> Unit,
+    style: AiComposeStyle,
+    modifier: Modifier = Modifier
+) {
+    if (steps.isEmpty()) return
+    val surface = if (steps.any { it.type == AiProcessStepType.Tool }) {
+        style.colors.toolSurface
+    } else {
+        style.colors.processSurface
+    }
+    Surface(
+        modifier = modifier
+            .fillMaxWidth()
+            .animateContentSize(),
+        shape = RoundedCornerShape(style.metrics.cardRadius),
+        color = surface,
+        tonalElevation = 0.dp,
+        shadowElevation = 0.dp
+    ) {
+        Column(
+            modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(2.dp)
+        ) {
+            steps.forEachIndexed { index, step ->
+                val expanded = step.pending || !step.collapsed || step.id in expandedStepIds
+                AiProcessStepRow(
+                    step = step,
+                    expanded = expanded,
+                    isLast = index == steps.lastIndex,
+                    style = style,
+                    onToggle = {
+                        if (!step.pending) {
+                            onToggleStep(step.id)
+                        }
+                    }
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun AiProcessStepRow(
+    step: AiProcessChainStep,
+    expanded: Boolean,
+    isLast: Boolean,
+    style: AiComposeStyle,
+    onToggle: () -> Unit
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(style.metrics.chipRadius))
+            .clickable(enabled = !step.pending, onClick = onToggle)
+            .padding(vertical = 6.dp),
+        verticalAlignment = Alignment.Top
+    ) {
+        TimelineMarker(
+            step = step,
+            isLast = isLast,
+            style = style
+        )
+        Spacer(modifier = Modifier.width(8.dp))
+        Column(modifier = Modifier.weight(1f)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    text = step.title,
+                    color = style.colors.primaryText,
+                    fontSize = 13.5.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f)
+                )
+                if (step.pending) {
+                    ProcessChip(text = "...", style = style)
+                } else {
+                    ChevronIcon(
+                        expanded = expanded,
+                        tint = style.colors.secondaryText,
+                        modifier = Modifier
+                            .padding(start = 10.dp)
+                            .size(14.dp)
+                    )
+                }
+            }
+            val summary = step.subtitle.ifBlank { step.detail.lineSequence().firstOrNull { it.isNotBlank() }.orEmpty() }
+            if (!expanded && summary.isNotBlank()) {
+                Text(
+                    text = summary,
+                    color = style.colors.secondaryText,
+                    fontSize = 12.5.sp,
+                    lineHeight = 17.sp,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.padding(top = 4.dp)
+                )
+            }
+            if (expanded && step.detail.isNotBlank()) {
+                Box(
+                    modifier = Modifier
+                        .padding(top = 7.dp)
+                        .padding(horizontal = 10.dp, vertical = 8.dp)
+                ) {
+                    SelectionContainer {
+                        Text(
+                            text = step.detail.trim(),
+                            color = style.colors.secondaryText,
+                            fontSize = 12.5.sp,
+                            lineHeight = 18.sp
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun TimelineMarker(
+    step: AiProcessChainStep,
+    isLast: Boolean,
+    style: AiComposeStyle
+) {
+    val markerColor = when {
+        step.type == AiProcessStepType.Tool -> style.colors.accent
+        else -> style.colors.secondaryText.copy(alpha = 0.72f)
+    }
+    Column(
+        modifier = Modifier.width(18.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Box(
+            modifier = Modifier
+                .padding(top = 4.dp)
+                .size(if (step.pending) 10.dp else 8.dp)
+                .background(markerColor, CircleShape)
+        )
+        if (!isLast) {
+            Box(
+                modifier = Modifier
+                    .padding(top = 4.dp)
+                    .width(1.dp)
+                    .height(32.dp)
+                    .background(style.colors.stroke.copy(alpha = 0.72f))
+            )
+        }
+    }
+}
+
+@Composable
+private fun ChevronIcon(
+    expanded: Boolean,
+    tint: Color,
+    modifier: Modifier = Modifier
+) {
+    Canvas(modifier = modifier) {
+        val stroke = Stroke(
+            width = 1.8.dp.toPx(),
+            cap = StrokeCap.Round
+        )
+        val left = Offset(size.width * 0.24f, size.height * if (expanded) 0.38f else 0.28f)
+        val center = Offset(size.width * 0.50f, size.height * if (expanded) 0.64f else 0.50f)
+        val right = Offset(size.width * 0.76f, size.height * if (expanded) 0.38f else 0.72f)
+        drawLine(tint, left, center, strokeWidth = stroke.width, cap = stroke.cap)
+        drawLine(tint, center, right, strokeWidth = stroke.width, cap = stroke.cap)
+    }
+}
+
+@Composable
+private fun ProcessChip(text: String, style: AiComposeStyle) {
+    Box(
+        modifier = Modifier
+            .clip(RoundedCornerShape(style.metrics.chipRadius))
+            .background(style.colors.accent.copy(alpha = 0.12f))
+            .padding(horizontal = 8.dp, vertical = 2.dp)
+    ) {
+        Text(
+            text = text,
+            color = style.colors.accent,
+            fontSize = 11.sp,
+            lineHeight = 13.sp
+        )
+    }
+}

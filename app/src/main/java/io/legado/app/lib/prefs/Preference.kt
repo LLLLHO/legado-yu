@@ -1,1 +1,140 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wcmVmcwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkRyYXdhYmxlCmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuTGF5b3V0SW5mbGF0ZXIKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5GcmFtZUxheW91dAppbXBvcnQgYW5kcm9pZC53aWRnZXQuSW1hZ2VWaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5UZXh0VmlldwppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3LmlzR29uZQppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3LmlzVmlzaWJsZQppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlVmlld0hvbGRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hY2NlbnRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYXBwbHlVaVRpdGxlVHlwZWZhY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnNlY29uZGFyeVRleHRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudGl0bGVUZXh0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnVpVHlwZWZhY2UKaW1wb3J0IHNwbGl0dGllcy52aWV3cy5vbkxvbmdDbGljawppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAoKb3BlbiBjbGFzcyBQcmVmZXJlbmNlKGNvbnRleHQ6IENvbnRleHQsIGF0dHJzOiBBdHRyaWJ1dGVTZXQpIDoKICAgIGFuZHJvaWR4LnByZWZlcmVuY2UuUHJlZmVyZW5jZShjb250ZXh0LCBhdHRycykgewoKICAgIHByaXZhdGUgdmFyIG9uTG9uZ0NsaWNrOiAoKHByZWZlcmVuY2U6IFByZWZlcmVuY2UpIC0+IEJvb2xlYW4pPyA9IG51bGwKICAgIHByaXZhdGUgdmFsIGlzQm90dG9tQmFja2dyb3VuZDogQm9vbGVhbgoKICAgIGluaXQgewogICAgICAgIGxheW91dFJlc291cmNlID0gUi5sYXlvdXQudmlld19wcmVmZXJlbmNlCiAgICAgICAgdmFsIHR5cGVkQXJyYXkgPSBjb250ZXh0Lm9idGFpblN0eWxlZEF0dHJpYnV0ZXMoYXR0cnMsIFIuc3R5bGVhYmxlLlByZWZlcmVuY2UpCiAgICAgICAgaXNCb3R0b21CYWNrZ3JvdW5kID0gdHlwZWRBcnJheS5nZXRCb29sZWFuKFIuc3R5bGVhYmxlLlByZWZlcmVuY2VfaXNCb3R0b21CYWNrZ3JvdW5kLCBmYWxzZSkKICAgICAgICB0eXBlZEFycmF5LnJlY3ljbGUoKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewoKICAgICAgICBmdW4gPFQgOiBWaWV3PiBiaW5kVmlldygKICAgICAgICAgICAgY29udGV4dDogQ29udGV4dCwKICAgICAgICAgICAgdmlld0hvbGRlcjogUHJlZmVyZW5jZVZpZXdIb2xkZXI/LAogICAgICAgICAgICBpY29uOiBEcmF3YWJsZT8sCiAgICAgICAgICAgIHRpdGxlOiBDaGFyU2VxdWVuY2U/LAogICAgICAgICAgICBzdW1tYXJ5OiBDaGFyU2VxdWVuY2U/LAogICAgICAgICAgICB3ZWlnaHRMYXlvdXRSZXM6IEludD8gPSBudWxsLAogICAgICAgICAgICB2aWV3SWQ6IEludD8gPSBudWxsLAogICAgICAgICAgICB3ZWlnaHRXaWR0aDogSW50ID0gMCwKICAgICAgICAgICAgd2VpZ2h0SGVpZ2h0OiBJbnQgPSAwLAogICAgICAgICAgICBpc0JvdHRvbUJhY2tncm91bmQ6IEJvb2xlYW4gPSBmYWxzZQogICAgICAgICk6IFQ/IHsKICAgICAgICAgICAgaWYgKHZpZXdIb2xkZXIgPT0gbnVsbCkgcmV0dXJuIG51bGwKICAgICAgICAgICAgdmFsIHR2VGl0bGUgPSB2aWV3SG9sZGVyLmZpbmRWaWV3QnlJZChSLmlkLnByZWZlcmVuY2VfdGl0bGUpIGFzPyBUZXh0VmlldwogICAgICAgICAgICB0dlRpdGxlPy5sZXQgewogICAgICAgICAgICAgICAgdHZUaXRsZS50ZXh0ID0gdGl0bGUKICAgICAgICAgICAgICAgIHR2VGl0bGUuaXNWaXNpYmxlID0gIXRpdGxlLmlzTnVsbE9yRW1wdHkoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCB0dlN1bW1hcnkgPSB2aWV3SG9sZGVyLmZpbmRWaWV3QnlJZChSLmlkLnByZWZlcmVuY2VfZGVzYykgYXM/IFRleHRWaWV3CiAgICAgICAgICAgIHR2U3VtbWFyeT8ubGV0IHsKICAgICAgICAgICAgICAgIHR2U3VtbWFyeS50ZXh0ID0gc3VtbWFyeQogICAgICAgICAgICAgICAgdHZTdW1tYXJ5LmlzR29uZSA9IHN1bW1hcnkuaXNOdWxsT3JFbXB0eSgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKCF2aWV3SG9sZGVyLml0ZW1WaWV3LmlzSW5FZGl0TW9kZSkgewogICAgICAgICAgICAgICAgdHZUaXRsZT8uYXBwbHlVaVRpdGxlVHlwZWZhY2UoY29udGV4dCkKICAgICAgICAgICAgICAgIHR2U3VtbWFyeT8udHlwZWZhY2UgPSBjb250ZXh0LnVpVHlwZWZhY2UoKQogICAgICAgICAgICAgICAgdHZUaXRsZT8uc2V0VGV4dENvbG9yKGNvbnRleHQudGl0bGVUZXh0Q29sb3IpCiAgICAgICAgICAgICAgICB0dlN1bW1hcnk/LnNldFRleHRDb2xvcihjb250ZXh0LnNlY29uZGFyeVRleHRDb2xvcikKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgaWNvblZpZXcgPSB2aWV3SG9sZGVyLmZpbmRWaWV3QnlJZChSLmlkLnByZWZlcmVuY2VfaWNvbikKICAgICAgICAgICAgaWYgKGljb25WaWV3IGlzIEltYWdlVmlldykgewogICAgICAgICAgICAgICAgaWNvblZpZXcuaXNWaXNpYmxlID0gaWNvbiAhPSBudWxsCiAgICAgICAgICAgICAgICBpY29uVmlldy5zZXRJbWFnZURyYXdhYmxlKGljb24pCiAgICAgICAgICAgICAgICBpY29uVmlldy5zZXRDb2xvckZpbHRlcihjb250ZXh0LmFjY2VudENvbG9yKQogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAod2VpZ2h0TGF5b3V0UmVzICE9IG51bGwgJiYgd2VpZ2h0TGF5b3V0UmVzICE9IDAgJiYgdmlld0lkICE9IG51bGwgJiYgdmlld0lkICE9IDApIHsKICAgICAgICAgICAgICAgIHZhbCBsYXkgPSB2aWV3SG9sZGVyLmZpbmRWaWV3QnlJZChSLmlkLnByZWZlcmVuY2Vfd2lkZ2V0KQogICAgICAgICAgICAgICAgaWYgKGxheSBpcyBGcmFtZUxheW91dCkgewogICAgICAgICAgICAgICAgICAgIHZhciBuZWVkUmVxdWVzdExheW91dCA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgdmFyIHYgPSB2aWV3SG9sZGVyLml0ZW1WaWV3LmZpbmRWaWV3QnlJZDxUPih2aWV3SWQpCiAgICAgICAgICAgICAgICAgICAgaWYgKHYgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgaW5mbGF0ZXI6IExheW91dEluZmxhdGVyID0gTGF5b3V0SW5mbGF0ZXIuZnJvbShjb250ZXh0KQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgY2hpbGRWaWV3ID0gaW5mbGF0ZXIuaW5mbGF0ZSh3ZWlnaHRMYXlvdXRSZXMsIG51bGwpCiAgICAgICAgICAgICAgICAgICAgICAgIGxheS5yZW1vdmVBbGxWaWV3cygpCiAgICAgICAgICAgICAgICAgICAgICAgIGxheS5hZGRWaWV3KGNoaWxkVmlldykKICAgICAgICAgICAgICAgICAgICAgICAgbGF5LmlzVmlzaWJsZSA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgdiA9IGxheS5maW5kVmlld0J5SWQodmlld0lkKQogICAgICAgICAgICAgICAgICAgIH0gZWxzZQogICAgICAgICAgICAgICAgICAgICAgICBuZWVkUmVxdWVzdExheW91dCA9IHRydWUKCiAgICAgICAgICAgICAgICAgICAgaWYgKHdlaWdodFdpZHRoID4gMCB8fCB3ZWlnaHRIZWlnaHQgPiAwKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBscCA9IGxheS5sYXlvdXRQYXJhbXMKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHdlaWdodEhlaWdodCA+IDApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBscC5oZWlnaHQgPQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIChjb250ZXh0LnJlc291cmNlcy5kaXNwbGF5TWV0cmljcy5kZW5zaXR5ICogd2VpZ2h0SGVpZ2h0KS5yb3VuZFRvSW50KCkKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHdlaWdodFdpZHRoID4gMCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxwLndpZHRoID0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAoY29udGV4dC5yZXNvdXJjZXMuZGlzcGxheU1ldHJpY3MuZGVuc2l0eSAqIHdlaWdodFdpZHRoKS5yb3VuZFRvSW50KCkKICAgICAgICAgICAgICAgICAgICAgICAgbGF5LmxheW91dFBhcmFtcyA9IGxwCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIGlmIChuZWVkUmVxdWVzdExheW91dCkKICAgICAgICAgICAgICAgICAgICAgICAgdi5yZXF1ZXN0TGF5b3V0KCkKCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHYKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICB9CgogICAgfQoKICAgIGZpbmFsIG92ZXJyaWRlIGZ1biBvbkJpbmRWaWV3SG9sZGVyKGhvbGRlcjogUHJlZmVyZW5jZVZpZXdIb2xkZXIpIHsKICAgICAgICBzdXBlci5vbkJpbmRWaWV3SG9sZGVyKGhvbGRlcikKICAgICAgICBvbkJpbmRWaWV3KGhvbGRlcikKICAgICAgICBQcmVmZXJlbmNlSXRlbVN0eWxlLmFwcGx5KHRoaXMsIGhvbGRlcikKICAgICAgICBvbkxvbmdDbGljaz8ubGV0IHsgbGlzdGVuZXIgLT4KICAgICAgICAgICAgaG9sZGVyLml0ZW1WaWV3Lm9uTG9uZ0NsaWNrIHsKICAgICAgICAgICAgICAgIGxpc3RlbmVyLmludm9rZSh0aGlzKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG9wZW4gZnVuIG9uQmluZFZpZXcoaG9sZGVyOiBQcmVmZXJlbmNlVmlld0hvbGRlcikgewogICAgICAgIGJpbmRWaWV3PFZpZXc+KAogICAgICAgICAgICBjb250ZXh0LCBob2xkZXIsIGljb24sIHRpdGxlLCBzdW1tYXJ5LAogICAgICAgICAgICBpc0JvdHRvbUJhY2tncm91bmQgPSBpc0JvdHRvbUJhY2tncm91bmQKICAgICAgICApCiAgICB9CgogICAgZnVuIG9uTG9uZ0NsaWNrKGxpc3RlbmVyOiAocHJlZmVyZW5jZTogUHJlZmVyZW5jZSkgLT4gQm9vbGVhbikgewogICAgICAgIG9uTG9uZ0NsaWNrID0gbGlzdGVuZXIKICAgIH0KCiAgICBmdW4gaGFzTG9uZ0NsaWNrTGlzdGVuZXIoKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIG9uTG9uZ0NsaWNrICE9IG51bGwKICAgIH0KCiAgICBmdW4gcGVyZm9ybUxvbmdDbGljaygpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gb25Mb25nQ2xpY2s/Lmludm9rZSh0aGlzKSA9PSB0cnVlCiAgICB9Cgp9Cg==
+package io.legado.app.lib.prefs
+
+import android.content.Context
+import android.graphics.drawable.Drawable
+import android.util.AttributeSet
+import android.view.LayoutInflater
+import android.view.View
+import android.widget.FrameLayout
+import android.widget.ImageView
+import android.widget.TextView
+import androidx.core.view.isGone
+import androidx.core.view.isVisible
+import androidx.preference.PreferenceViewHolder
+import io.legado.app.R
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.applyUiTitleTypeface
+import io.legado.app.lib.theme.secondaryTextColor
+import io.legado.app.lib.theme.titleTextColor
+import io.legado.app.lib.theme.uiTypeface
+import splitties.views.onLongClick
+import kotlin.math.roundToInt
+
+open class Preference(context: Context, attrs: AttributeSet) :
+    androidx.preference.Preference(context, attrs) {
+
+    private var onLongClick: ((preference: Preference) -> Boolean)? = null
+    private val isBottomBackground: Boolean
+
+    init {
+        layoutResource = R.layout.view_preference
+        val typedArray = context.obtainStyledAttributes(attrs, R.styleable.Preference)
+        isBottomBackground = typedArray.getBoolean(R.styleable.Preference_isBottomBackground, false)
+        typedArray.recycle()
+    }
+
+    companion object {
+
+        fun <T : View> bindView(
+            context: Context,
+            viewHolder: PreferenceViewHolder?,
+            icon: Drawable?,
+            title: CharSequence?,
+            summary: CharSequence?,
+            weightLayoutRes: Int? = null,
+            viewId: Int? = null,
+            weightWidth: Int = 0,
+            weightHeight: Int = 0,
+            isBottomBackground: Boolean = false
+        ): T? {
+            if (viewHolder == null) return null
+            val tvTitle = viewHolder.findViewById(R.id.preference_title) as? TextView
+            tvTitle?.let {
+                tvTitle.text = title
+                tvTitle.isVisible = !title.isNullOrEmpty()
+            }
+            val tvSummary = viewHolder.findViewById(R.id.preference_desc) as? TextView
+            tvSummary?.let {
+                tvSummary.text = summary
+                tvSummary.isGone = summary.isNullOrEmpty()
+            }
+            if (!viewHolder.itemView.isInEditMode) {
+                tvTitle?.applyUiTitleTypeface(context)
+                tvSummary?.typeface = context.uiTypeface()
+                tvTitle?.setTextColor(context.titleTextColor)
+                tvSummary?.setTextColor(context.secondaryTextColor)
+            }
+            val iconView = viewHolder.findViewById(R.id.preference_icon)
+            if (iconView is ImageView) {
+                iconView.isVisible = icon != null
+                iconView.setImageDrawable(icon)
+                iconView.setColorFilter(context.accentColor)
+            }
+
+            if (weightLayoutRes != null && weightLayoutRes != 0 && viewId != null && viewId != 0) {
+                val lay = viewHolder.findViewById(R.id.preference_widget)
+                if (lay is FrameLayout) {
+                    var needRequestLayout = false
+                    var v = viewHolder.itemView.findViewById<T>(viewId)
+                    if (v == null) {
+                        val inflater: LayoutInflater = LayoutInflater.from(context)
+                        val childView = inflater.inflate(weightLayoutRes, null)
+                        lay.removeAllViews()
+                        lay.addView(childView)
+                        lay.isVisible = true
+                        v = lay.findViewById(viewId)
+                    } else
+                        needRequestLayout = true
+
+                    if (weightWidth > 0 || weightHeight > 0) {
+                        val lp = lay.layoutParams
+                        if (weightHeight > 0)
+                            lp.height =
+                                (context.resources.displayMetrics.density * weightHeight).roundToInt()
+                        if (weightWidth > 0)
+                            lp.width =
+                                (context.resources.displayMetrics.density * weightWidth).roundToInt()
+                        lay.layoutParams = lp
+                    } else if (needRequestLayout)
+                        v.requestLayout()
+
+                    return v
+                }
+            }
+
+            return null
+        }
+
+    }
+
+    final override fun onBindViewHolder(holder: PreferenceViewHolder) {
+        super.onBindViewHolder(holder)
+        onBindView(holder)
+        PreferenceItemStyle.apply(this, holder)
+        onLongClick?.let { listener ->
+            holder.itemView.onLongClick {
+                listener.invoke(this)
+            }
+        }
+    }
+
+    open fun onBindView(holder: PreferenceViewHolder) {
+        bindView<View>(
+            context, holder, icon, title, summary,
+            isBottomBackground = isBottomBackground
+        )
+    }
+
+    fun onLongClick(listener: (preference: Preference) -> Boolean) {
+        onLongClick = listener
+    }
+
+    fun hasLongClickListener(): Boolean {
+        return onLongClick != null
+    }
+
+    fun performLongClick(): Boolean {
+        return onLongClick?.invoke(this) == true
+    }
+
+}

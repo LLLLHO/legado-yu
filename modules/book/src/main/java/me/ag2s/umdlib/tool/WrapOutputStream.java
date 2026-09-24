@@ -1,1 +1,91 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi50b29sOwoKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb247CmltcG9ydCBqYXZhLmlvLk91dHB1dFN0cmVhbTsKCnB1YmxpYyBjbGFzcyBXcmFwT3V0cHV0U3RyZWFtIGV4dGVuZHMgT3V0cHV0U3RyZWFtIHsKCiAgICBwcml2YXRlIGZpbmFsIE91dHB1dFN0cmVhbSBvczsKICAgIHByaXZhdGUgaW50IHdyaXR0ZW47CgogICAgcHVibGljIFdyYXBPdXRwdXRTdHJlYW0oT3V0cHV0U3RyZWFtIG9zKSB7CiAgICAgICAgdGhpcy5vcyA9IG9zOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBpbmNDb3VudChpbnQgdmFsdWUpIHsKICAgICAgICBpbnQgdGVtcCA9IHdyaXR0ZW4gKyB2YWx1ZTsKICAgICAgICBpZiAodGVtcCA8IDApIHsKICAgICAgICAgICAgdGVtcCA9IEludGVnZXIuTUFYX1ZBTFVFOwogICAgICAgIH0KICAgICAgICB3cml0dGVuID0gdGVtcDsKICAgIH0KCiAgICAvLyBpdCBpcyBkaWZmZXJlbnQgZnJvbSB0aGUgd3JpdGVJbnQgb2YgRGF0YU91dHB1dFN0cmVhbQogICAgcHVibGljIHZvaWQgd3JpdGVJbnQoaW50IHYpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgb3Mud3JpdGUoKHYgPj4+IDApICYgMHhGRik7CiAgICAgICAgb3Mud3JpdGUoKHYgPj4+IDgpICYgMHhGRik7CiAgICAgICAgb3Mud3JpdGUoKHYgPj4+IDE2KSAmIDB4RkYpOwogICAgICAgIG9zLndyaXRlKCh2ID4+PiAyNCkgJiAweEZGKTsKICAgICAgICBpbmNDb3VudCg0KTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCB3cml0ZUJ5dGUoYnl0ZSBiKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHdyaXRlKGIpOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHdyaXRlQnl0ZShpbnQgbikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICB3cml0ZShuKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCB3cml0ZUJ5dGVzKGJ5dGUuLi4gYnl0ZXMpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgd3JpdGUoYnl0ZXMpOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHdyaXRlQnl0ZXMoaW50Li4uIHZhbHMpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgZm9yIChpbnQgdiA6IHZhbHMpIHsKICAgICAgICAgICAgd3JpdGUodik7CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyB2b2lkIHdyaXRlKGJ5dGVbXSBiLCBpbnQgb2ZmLCBpbnQgbGVuKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIG9zLndyaXRlKGIsIG9mZiwgbGVuKTsKICAgICAgICBpbmNDb3VudChsZW4pOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHdyaXRlKGJ5dGVbXSBiKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIG9zLndyaXRlKGIpOwogICAgICAgIGluY0NvdW50KGIubGVuZ3RoKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCB3cml0ZShpbnQgYikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBvcy53cml0ZShiKTsKICAgICAgICBpbmNDb3VudCgxKTsKICAgIH0KCiAgICAvLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vLy8vCgogICAgcHVibGljIHZvaWQgY2xvc2UoKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIG9zLmNsb3NlKCk7CiAgICB9CgogICAgcHVibGljIHZvaWQgZmx1c2goKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIG9zLmZsdXNoKCk7CiAgICB9CgogICAgcHVibGljIGJvb2xlYW4gZXF1YWxzKE9iamVjdCBvYmopIHsKICAgICAgICByZXR1cm4gb3MuZXF1YWxzKG9iaik7CiAgICB9CgogICAgcHVibGljIGludCBoYXNoQ29kZSgpIHsKICAgICAgICByZXR1cm4gb3MuaGFzaENvZGUoKTsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIHRvU3RyaW5nKCkgewogICAgICAgIHJldHVybiBvcy50b1N0cmluZygpOwogICAgfQoKICAgIHB1YmxpYyBpbnQgZ2V0V3JpdHRlbigpIHsKICAgICAgICByZXR1cm4gd3JpdHRlbjsKICAgIH0KCn0K
+package me.ag2s.umdlib.tool;
+
+import java.io.IOException;
+import java.io.OutputStream;
+
+public class WrapOutputStream extends OutputStream {
+
+    private final OutputStream os;
+    private int written;
+
+    public WrapOutputStream(OutputStream os) {
+        this.os = os;
+    }
+
+    private void incCount(int value) {
+        int temp = written + value;
+        if (temp < 0) {
+            temp = Integer.MAX_VALUE;
+        }
+        written = temp;
+    }
+
+    // it is different from the writeInt of DataOutputStream
+    public void writeInt(int v) throws IOException {
+        os.write((v >>> 0) & 0xFF);
+        os.write((v >>> 8) & 0xFF);
+        os.write((v >>> 16) & 0xFF);
+        os.write((v >>> 24) & 0xFF);
+        incCount(4);
+    }
+
+    public void writeByte(byte b) throws IOException {
+        write(b);
+    }
+
+    public void writeByte(int n) throws IOException {
+        write(n);
+    }
+
+    public void writeBytes(byte... bytes) throws IOException {
+        write(bytes);
+    }
+
+    public void writeBytes(int... vals) throws IOException {
+        for (int v : vals) {
+            write(v);
+        }
+    }
+
+    public void write(byte[] b, int off, int len) throws IOException {
+        os.write(b, off, len);
+        incCount(len);
+    }
+
+    public void write(byte[] b) throws IOException {
+        os.write(b);
+        incCount(b.length);
+    }
+
+    public void write(int b) throws IOException {
+        os.write(b);
+        incCount(1);
+    }
+
+    /////////////////////////////////////////////////
+
+    public void close() throws IOException {
+        os.close();
+    }
+
+    public void flush() throws IOException {
+        os.flush();
+    }
+
+    public boolean equals(Object obj) {
+        return os.equals(obj);
+    }
+
+    public int hashCode() {
+        return os.hashCode();
+    }
+
+    public String toString() {
+        return os.toString();
+    }
+
+    public int getWritten() {
+        return written;
+    }
+
+}

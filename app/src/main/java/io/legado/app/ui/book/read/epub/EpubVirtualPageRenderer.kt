@@ -1,1 +1,387 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBhbmRyb2lkLm9zLkhhbmRsZXIKaW1wb3J0IGFuZHJvaWQub3MuTG9vcGVyCmltcG9ydCBhbmRyb2lkLm9zLlN5c3RlbUNsb2NrCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QuRXB1YkRpcmVjdENoYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmRpcmVjdC5FcHViRGlyZWN0UG9zaXRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmRpcmVjdC5FcHViRGlyZWN0U2Vzc2lvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUubGF5b3V0LkVwdWJDb3JlTGF5b3V0Q29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQuRXB1YlJlYWRlckNocm9tZURhdGEKaW1wb3J0IGphdmEuaW8uQ2xvc2VhYmxlCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5hdG9taWMuQXRvbWljTG9uZwoKaW50ZXJuYWwgY2xhc3MgRXB1YlZpcnR1YWxQYWdlUmVuZGVyZXIoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgcHJpdmF0ZSB2YWwgdmlld3BvcnRXaWR0aDogSW50LAogICAgcHJpdmF0ZSB2YWwgdmlld3BvcnRIZWlnaHQ6IEludCwKICAgIGRlbnNpdHlEcGk6IEludAopIDogQ2xvc2VhYmxlIHsKCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgUmVuZGVyUmVxdWVzdCgKICAgICAgICB2YWwgaWQ6IExvbmcsCiAgICAgICAgdmFsIGNoYXB0ZXI6IEVwdWJEaXJlY3RDaGFwdGVyLAogICAgICAgIHZhbCBjb25maWc6IEVwdWJDb3JlTGF5b3V0Q29uZmlnLAogICAgICAgIHZhbCByZXF1ZXN0ZWRQYWdlSW5kZXg6IEludCwKICAgICAgICB2YWwgb3BlbkF0RW5kOiBCb29sZWFuLAogICAgICAgIHZhbCByZWFkZXJDaHJvbWVDb250ZW50UmV2aXNpb246IExvbmcsCiAgICAgICAgdmFsIGNhcHR1cmVQZXJzaXN0ZW50UGl4ZWxzOiBCb29sZWFuLAogICAgICAgIHZhbCBkZWFkbGluZTogTG9uZywKICAgICAgICB2YWwgY2FsbGJhY2s6IChSZXN1bHQ8RXB1YlJlbmRlcmVkUGFnZUZyYW1lPikgLT4gVW5pdCwKICAgICAgICB2YXIgZXhwZWN0ZWRQYWdlSW5kZXg6IEludD8gPSBudWxsLAogICAgICAgIHZhciBwcm9iaW5nOiBCb29sZWFuID0gZmFsc2UKICAgICkKCiAgICBwcml2YXRlIHZhbCBoYW5kbGVyID0gSGFuZGxlcihMb29wZXIuZ2V0TWFpbkxvb3BlcigpKQogICAgcHJpdmF0ZSB2YWwgcmVxdWVzdFNlcXVlbmNlID0gQXRvbWljTG9uZygwTCkKICAgIHByaXZhdGUgdmFsIGZyYW1lSG9zdCA9IEVwdWJWaXJ0dWFsRGlzcGxheUZyYW1lSG9zdCgKICAgICAgICBjb250ZXh0ID0gY29udGV4dCwKICAgICAgICB3aWR0aCA9IHZpZXdwb3J0V2lkdGgsCiAgICAgICAgaGVpZ2h0ID0gdmlld3BvcnRIZWlnaHQsCiAgICAgICAgZGVuc2l0eURwaSA9IGRlbnNpdHlEcGkKICAgICkKICAgIHByaXZhdGUgdmFsIHJlbmRlckxheWVyOiBFcHViRGlyZWN0V2ViTGF5ZXIKICAgIHByaXZhdGUgdmFyIGJvdW5kU2Vzc2lvbjogRXB1YkRpcmVjdFNlc3Npb24/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgYWN0aXZlUmVxdWVzdDogUmVuZGVyUmVxdWVzdD8gPSBudWxsCiAgICBwcml2YXRlIHZhciByZXRyeVJ1bm5hYmxlOiBSdW5uYWJsZT8gPSBudWxsCiAgICBwcml2YXRlIHZhciB0aW1lb3V0UnVubmFibGU6IFJ1bm5hYmxlPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGNsb3NlZCA9IGZhbHNlCgogICAgaW5pdCB7CiAgICAgICAgY2hlY2tNYWluVGhyZWFkKCkKICAgICAgICByZW5kZXJMYXllciA9IHRyeSB7CiAgICAgICAgICAgIEVwdWJEaXJlY3RXZWJMYXllcigKICAgICAgICAgICAgICAgIGNvbnRleHQgPSBmcmFtZUhvc3QucmVuZGVyQ29udGV4dCwKICAgICAgICAgICAgICAgIGZyYW1lUmVuZGVyZXIgPSB0cnVlCiAgICAgICAgICAgICkKICAgICAgICB9IGNhdGNoICh0aHJvd2FibGU6IFRocm93YWJsZSkgewogICAgICAgICAgICBmcmFtZUhvc3QuY2xvc2UoKQogICAgICAgICAgICB0aHJvdyB0aHJvd2FibGUKICAgICAgICB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgZnJhbWVIb3N0LnNldENvbnRlbnQocmVuZGVyTGF5ZXIpCiAgICAgICAgICAgIHJlbmRlckxheWVyLnNldExpc3RlbmVyKG9iamVjdCA6IEVwdWJEaXJlY3RXZWJMYXllci5MaXN0ZW5lciB7CiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25SZWFkeShwb3NpdGlvbjogRXB1YkRpcmVjdFBvc2l0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgb25Qb3NpdGlvblJlYWR5KHBvc2l0aW9uKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblBvc2l0aW9uQ2hhbmdlZChwb3NpdGlvbjogRXB1YkRpcmVjdFBvc2l0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgb25Qb3NpdGlvblJlYWR5KHBvc2l0aW9uKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkVycm9yKG1lc3NhZ2U6IFN0cmluZywgdGhyb3dhYmxlOiBUaHJvd2FibGU/KSB7CiAgICAgICAgICAgICAgICAgICAgZmFpbEFjdGl2ZShJbGxlZ2FsU3RhdGVFeGNlcHRpb24obWVzc2FnZSwgdGhyb3dhYmxlKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSkKICAgICAgICB9IGNhdGNoICh0aHJvd2FibGU6IFRocm93YWJsZSkgewogICAgICAgICAgICBydW5DYXRjaGluZyB7IHJlbmRlckxheWVyLmRlc3Ryb3koKSB9CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgZnJhbWVIb3N0LmNsb3NlKCkgfQogICAgICAgICAgICB0aHJvdyB0aHJvd2FibGUKICAgICAgICB9CiAgICB9CgogICAgZnVuIGhhc1JldXNhYmxlQ2hhcHRlcigKICAgICAgICBzZXNzaW9uOiBFcHViRGlyZWN0U2Vzc2lvbiwKICAgICAgICBjaGFwdGVyOiBFcHViRGlyZWN0Q2hhcHRlciwKICAgICAgICBjb25maWc6IEVwdWJDb3JlTGF5b3V0Q29uZmlnCiAgICApOiBCb29sZWFuID0gIWNsb3NlZCAmJiBib3VuZFNlc3Npb24gPT09IHNlc3Npb24gJiYKICAgICAgICByZW5kZXJMYXllci5oYXNSZXVzYWJsZUNoYXB0ZXJGb3JGcmFtZShjaGFwdGVyLCBjb25maWcpCgogICAgZnVuIHJlbmRlcigKICAgICAgICBzZXNzaW9uOiBFcHViRGlyZWN0U2Vzc2lvbiwKICAgICAgICBjaGFwdGVyOiBFcHViRGlyZWN0Q2hhcHRlciwKICAgICAgICBjb25maWc6IEVwdWJDb3JlTGF5b3V0Q29uZmlnLAogICAgICAgIHBhZ2VJbmRleDogSW50LAogICAgICAgIG9wZW5BdEVuZDogQm9vbGVhbiA9IGZhbHNlLAogICAgICAgIHJlYWRlckNocm9tZURhdGE6IEVwdWJSZWFkZXJDaHJvbWVEYXRhID0gRXB1YlJlYWRlckNocm9tZURhdGEoKSwKICAgICAgICB0aW1lb3V0TWlsbGlzOiBMb25nPyA9IG51bGwsCiAgICAgICAgY2FwdHVyZVBlcnNpc3RlbnRQaXhlbHM6IEJvb2xlYW4gPSBmYWxzZSwKICAgICAgICBjYWxsYmFjazogKFJlc3VsdDxFcHViUmVuZGVyZWRQYWdlRnJhbWU+KSAtPiBVbml0CiAgICApIHsKICAgICAgICBjaGVja01haW5UaHJlYWQoKQogICAgICAgIHJlcXVpcmUocGFnZUluZGV4ID49IDApCiAgICAgICAgcmVxdWlyZSh0aW1lb3V0TWlsbGlzID09IG51bGwgfHwgdGltZW91dE1pbGxpcyA+IDBMKQogICAgICAgIGlmIChjbG9zZWQpIHsKICAgICAgICAgICAgY2FsbGJhY2soUmVzdWx0LmZhaWx1cmUoSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJFUFVCIHBhZ2UgcmVuZGVyZXIgaXMgY2xvc2VkIikpKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgY2FuY2VsQWN0aXZlKCJFUFVCIHBhZ2UgcmVuZGVyIHdhcyBzdXBlcnNlZGVkIikKICAgICAgICBpZiAoYm91bmRTZXNzaW9uICE9PSBzZXNzaW9uKSB7CiAgICAgICAgICAgIHJlbmRlckxheWVyLmJpbmRCb3Jyb3dlZFNlc3Npb24oc2Vzc2lvbikKICAgICAgICAgICAgYm91bmRTZXNzaW9uID0gc2Vzc2lvbgogICAgICAgIH0KICAgICAgICB2YWwgcmVuZGVyVGltZW91dCA9IHRpbWVvdXRNaWxsaXMgPzogRXB1YlJlbmRlclRpbWVvdXRQb2xpY3kuZnJhbWUoCiAgICAgICAgICAgIHRlbXBsYXRlID0gY2hhcHRlci5yZWFkZXJUZW1wbGF0ZSAhPSBudWxsLAogICAgICAgICAgICByZXVzYWJsZSA9IGhhc1JldXNhYmxlQ2hhcHRlcihzZXNzaW9uLCBjaGFwdGVyLCBjb25maWcpCiAgICAgICAgKQogICAgICAgIHZhbCByZXF1ZXN0ID0gUmVuZGVyUmVxdWVzdCgKICAgICAgICAgICAgaWQgPSByZXF1ZXN0U2VxdWVuY2UuaW5jcmVtZW50QW5kR2V0KCksCiAgICAgICAgICAgIGNoYXB0ZXIgPSBjaGFwdGVyLAogICAgICAgICAgICBjb25maWcgPSBjb25maWcsCiAgICAgICAgICAgIHJlcXVlc3RlZFBhZ2VJbmRleCA9IHBhZ2VJbmRleCwKICAgICAgICAgICAgb3BlbkF0RW5kID0gb3BlbkF0RW5kLAogICAgICAgICAgICByZWFkZXJDaHJvbWVDb250ZW50UmV2aXNpb24gPSBFcHViUGFnZUZyYW1lVGFyZ2V0LnJlYWRlckNocm9tZUNvbnRlbnRSZXZpc2lvbigKICAgICAgICAgICAgICAgIGNoYXB0ZXIsCiAgICAgICAgICAgICAgICBjb25maWcsCiAgICAgICAgICAgICAgICByZWFkZXJDaHJvbWVEYXRhCiAgICAgICAgICAgICksCiAgICAgICAgICAgIGRlYWRsaW5lID0gU3lzdGVtQ2xvY2sudXB0aW1lTWlsbGlzKCkgKyByZW5kZXJUaW1lb3V0LAogICAgICAgICAgICBjYXB0dXJlUGVyc2lzdGVudFBpeGVscyA9IGNhcHR1cmVQZXJzaXN0ZW50UGl4ZWxzLAogICAgICAgICAgICBjYWxsYmFjayA9IGNhbGxiYWNrCiAgICAgICAgKQogICAgICAgIGFjdGl2ZVJlcXVlc3QgPSByZXF1ZXN0CiAgICAgICAgbGF0ZWluaXQgdmFyIHRpbWVvdXQ6IFJ1bm5hYmxlCiAgICAgICAgdGltZW91dCA9IFJ1bm5hYmxlIHsKICAgICAgICAgICAgaWYgKHRpbWVvdXRSdW5uYWJsZSAhPT0gdGltZW91dCB8fCAhaXNBY3RpdmUocmVxdWVzdCkpIHJldHVybkBSdW5uYWJsZQogICAgICAgICAgICB0aW1lb3V0UnVubmFibGUgPSBudWxsCiAgICAgICAgICAgIGZhaWxBY3RpdmUoSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJFUFVCIHBhZ2UgcmVuZGVyIHRpbWVkIG91dCIpKQogICAgICAgIH0KICAgICAgICB0aW1lb3V0UnVubmFibGUgPSB0aW1lb3V0CiAgICAgICAgaGFuZGxlci5wb3N0RGVsYXllZCh0aW1lb3V0LCByZW5kZXJUaW1lb3V0KQogICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgcmVuZGVyTGF5ZXIudXBkYXRlUmVhZGVyQ2hyb21lRGF0YShyZWFkZXJDaHJvbWVEYXRhKQogICAgICAgICAgICBpZiAoIXJlbmRlckxheWVyLnJldXNlQ2hhcHRlckZvckZyYW1lKGNoYXB0ZXIsIGNvbmZpZywgcGFnZUluZGV4LCBvcGVuQXRFbmQpKSB7CiAgICAgICAgICAgICAgICByZW5kZXJMYXllci5zaG93Q2hhcHRlcigKICAgICAgICAgICAgICAgICAgICBjaGFwdGVyID0gY2hhcHRlciwKICAgICAgICAgICAgICAgICAgICBjb25maWcgPSBjb25maWcsCiAgICAgICAgICAgICAgICAgICAgaW5pdGlhbFBhZ2VJbmRleCA9IHBhZ2VJbmRleCwKICAgICAgICAgICAgICAgICAgICBvcGVuQXRFbmQgPSBvcGVuQXRFbmQKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0ub25GYWlsdXJlKDo6ZmFpbEFjdGl2ZSkKICAgIH0KCiAgICBmdW4gY2FuY2VsKCkgewogICAgICAgIGNoZWNrTWFpblRocmVhZCgpCiAgICAgICAgY2FuY2VsQWN0aXZlKCJFUFVCIHBhZ2UgcmVuZGVyIHdhcyBjYW5jZWxsZWQiKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpIHsKICAgICAgICBjaGVja01haW5UaHJlYWQoKQogICAgICAgIGlmIChjbG9zZWQpIHJldHVybgogICAgICAgIGNsb3NlZCA9IHRydWUKICAgICAgICBjYW5jZWxBY3RpdmUoIkVQVUIgcGFnZSByZW5kZXJlciB3YXMgY2xvc2VkIikKICAgICAgICByZW5kZXJMYXllci5zZXRMaXN0ZW5lcihudWxsKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJlbmRlckxheWVyLmRlc3Ryb3koKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIGJvdW5kU2Vzc2lvbiA9IG51bGwKICAgICAgICAgICAgZnJhbWVIb3N0LmNsb3NlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb25Qb3NpdGlvblJlYWR5KHBvc2l0aW9uOiBFcHViRGlyZWN0UG9zaXRpb24pIHsKICAgICAgICB2YWwgcmVxdWVzdCA9IGFjdGl2ZVJlcXVlc3QgPzogcmV0dXJuCiAgICAgICAgaWYgKHJlcXVlc3QuaWQgIT0gcmVxdWVzdFNlcXVlbmNlLmdldCgpIHx8CiAgICAgICAgICAgIHBvc2l0aW9uLmNoYXB0ZXJJbmRleCAhPSByZXF1ZXN0LmNoYXB0ZXIuY2hhcHRlckluZGV4CiAgICAgICAgKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgZXhwZWN0ZWRQYWdlSW5kZXggPSBpZiAocmVxdWVzdC5vcGVuQXRFbmQpIHsKICAgICAgICAgICAgcG9zaXRpb24ucGFnZUNvdW50LmNvZXJjZUF0TGVhc3QoMSkgLSAxCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmVxdWVzdC5yZXF1ZXN0ZWRQYWdlSW5kZXgKICAgICAgICB9CiAgICAgICAgaWYgKCFyZXF1ZXN0Lm9wZW5BdEVuZCAmJiBleHBlY3RlZFBhZ2VJbmRleCAhaW4gMCB1bnRpbCBwb3NpdGlvbi5wYWdlQ291bnQuY29lcmNlQXRMZWFzdCgxKSkgewogICAgICAgICAgICBmYWlsQWN0aXZlKAogICAgICAgICAgICAgICAgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKAogICAgICAgICAgICAgICAgICAgICJFUFVCIHRhcmdldCBwYWdlICRleHBlY3RlZFBhZ2VJbmRleCBpcyBvdXRzaWRlICR7cG9zaXRpb24ucGFnZUNvdW50fSBwYWdlcyIKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgcmVxdWVzdC5leHBlY3RlZFBhZ2VJbmRleCA9IGV4cGVjdGVkUGFnZUluZGV4CiAgICAgICAgcHJvYmUocmVxdWVzdCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwcm9iZShyZXF1ZXN0OiBSZW5kZXJSZXF1ZXN0KSB7CiAgICAgICAgaWYgKCFpc0FjdGl2ZShyZXF1ZXN0KSB8fCByZXF1ZXN0LnByb2JpbmcpIHJldHVybgogICAgICAgIHZhbCBleHBlY3RlZFBhZ2VJbmRleCA9IHJlcXVlc3QuZXhwZWN0ZWRQYWdlSW5kZXggPzogcmV0dXJuCiAgICAgICAgcmVxdWVzdC5wcm9iaW5nID0gdHJ1ZQogICAgICAgIHJlbmRlckxheWVyLnByb2JlQ3VycmVudFBhZ2VGcmFtZSgKICAgICAgICAgICAgZXhwZWN0ZWRDaGFwdGVySW5kZXggPSByZXF1ZXN0LmNoYXB0ZXIuY2hhcHRlckluZGV4LAogICAgICAgICAgICBleHBlY3RlZFBhZ2VJbmRleCA9IGV4cGVjdGVkUGFnZUluZGV4CiAgICAgICAgKSB7IHJlYWR5IC0+CiAgICAgICAgICAgIHJlcXVlc3QucHJvYmluZyA9IGZhbHNlCiAgICAgICAgICAgIGlmICghaXNBY3RpdmUocmVxdWVzdCkpIHJldHVybkBwcm9iZUN1cnJlbnRQYWdlRnJhbWUKICAgICAgICAgICAgaWYgKCFyZWFkeSkgewogICAgICAgICAgICAgICAgcmV0cnlPckZhaWwocmVxdWVzdCwgIkVQVUIgdGFyZ2V0IGZyYW1lIGRpZCBub3QgYmVjb21lIHJlc291cmNlLWNvbXBsZXRlIikKICAgICAgICAgICAgICAgIHJldHVybkBwcm9iZUN1cnJlbnRQYWdlRnJhbWUKICAgICAgICAgICAgfQogICAgICAgICAgICBjYXB0dXJlKHJlcXVlc3QsIGV4cGVjdGVkUGFnZUluZGV4KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjYXB0dXJlKHJlcXVlc3Q6IFJlbmRlclJlcXVlc3QsIGV4cGVjdGVkUGFnZUluZGV4OiBJbnQpIHsKICAgICAgICB2YWwgc3RhbXAgPSByZW5kZXJMYXllci5jdXJyZW50UGFnZUZyYW1lU3RhbXAoKSA/OiBydW4gewogICAgICAgICAgICByZXRyeU9yRmFpbChyZXF1ZXN0LCAiRVBVQiB0YXJnZXQgbGF5b3V0IGNoYW5nZWQgYmVmb3JlIGNhcHR1cmUiKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFyIHBlcnNpc3RlbnRQaXhlbHM6IEVwdWJTbmFwc2hvdFBpeGVscz8gPSBudWxsCiAgICAgICAgZnJhbWVIb3N0LmNhcHR1cmUoYmVmb3JlRGVsaXZlcnkgPSBpZiAocmVxdWVzdC5jYXB0dXJlUGVyc2lzdGVudFBpeGVscykgewogICAgICAgICAgICB7IGJpdG1hcCAtPiBwZXJzaXN0ZW50UGl4ZWxzID0gRXB1YlNuYXBzaG90UGl4ZWxzLmNvcHkoYml0bWFwKSB9CiAgICAgICAgfSBlbHNlIG51bGwpIGNhcHR1cmVDYWxsYmFja0B7IHJlc3VsdCAtPgogICAgICAgICAgICBpZiAoIWlzQWN0aXZlKHJlcXVlc3QpKSB7CiAgICAgICAgICAgICAgICBwZXJzaXN0ZW50UGl4ZWxzPy5jbG9zZSgpCiAgICAgICAgICAgICAgICByZXN1bHQuZ2V0T3JOdWxsKCk/LnRha2VVbmxlc3MgeyBpdC5pc1JlY3ljbGVkIH0/LnJlY3ljbGUoKQogICAgICAgICAgICAgICAgcmV0dXJuQGNhcHR1cmVDYWxsYmFjawogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBiaXRtYXAgPSByZXN1bHQuZ2V0T3JFbHNlIHsKICAgICAgICAgICAgICAgIHBlcnNpc3RlbnRQaXhlbHM/LmNsb3NlKCkKICAgICAgICAgICAgICAgIHJldHJ5T3JGYWlsKHJlcXVlc3QsIGl0Lm1lc3NhZ2UgPzogIkVQVUIgdGFyZ2V0IGZyYW1lIGNhcHR1cmUgZmFpbGVkIiwgaXQpCiAgICAgICAgICAgICAgICByZXR1cm5AY2FwdHVyZUNhbGxiYWNrCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLy8gQSBsYXRlIGltYWdlIG1heSBjaGFuZ2UgdGhlIHZpcnR1YWwgZG9jdW1lbnQgd2hpbGUgdGhlIGNvbXBvc2l0b3IgY29waWVzCiAgICAgICAgICAgIC8vIGl0cyBzdXJmYWNlLiBSZS1tZWFzdXJlIHRoYXQgc2FtZSBkb2N1bWVudCBiZWZvcmUgcHVibGlzaGluZyB0aGUgYml0bWFwLgogICAgICAgICAgICByZW5kZXJMYXllci5wcm9iZUN1cnJlbnRQYWdlRnJhbWUocmVxdWVzdC5jaGFwdGVyLmNoYXB0ZXJJbmRleCwgZXhwZWN0ZWRQYWdlSW5kZXgpIHZlcmlmaWNhdGlvbkB7IHJlYWR5IC0+CiAgICAgICAgICAgICAgICBpZiAoIWlzQWN0aXZlKHJlcXVlc3QpKSB7CiAgICAgICAgICAgICAgICAgICAgcGVyc2lzdGVudFBpeGVscz8uY2xvc2UoKQogICAgICAgICAgICAgICAgICAgIGJpdG1hcC50YWtlVW5sZXNzIHsgaXQuaXNSZWN5Y2xlZCB9Py5yZWN5Y2xlKCkKICAgICAgICAgICAgICAgICAgICByZXR1cm5AdmVyaWZpY2F0aW9uCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoIXJlYWR5IHx8IHJlbmRlckxheWVyLmN1cnJlbnRQYWdlRnJhbWVTdGFtcCgpICE9IHN0YW1wKSB7CiAgICAgICAgICAgICAgICAgICAgcGVyc2lzdGVudFBpeGVscz8uY2xvc2UoKQogICAgICAgICAgICAgICAgICAgIGJpdG1hcC50YWtlVW5sZXNzIHsgaXQuaXNSZWN5Y2xlZCB9Py5yZWN5Y2xlKCkKICAgICAgICAgICAgICAgICAgICByZXRyeU9yRmFpbChyZXF1ZXN0LCAiRVBVQiB0YXJnZXQgY2hhbmdlZCBkdXJpbmcgaGFyZHdhcmUgY2FwdHVyZSIpCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuQHZlcmlmaWNhdGlvbgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZmluaXNoQ2FwdHVyZShyZXF1ZXN0LCBleHBlY3RlZFBhZ2VJbmRleCwgYml0bWFwLCBzdGFtcCwgcGVyc2lzdGVudFBpeGVscykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBmaW5pc2hDYXB0dXJlKAogICAgICAgIHJlcXVlc3Q6IFJlbmRlclJlcXVlc3QsCiAgICAgICAgZXhwZWN0ZWRQYWdlSW5kZXg6IEludCwKICAgICAgICBiaXRtYXA6IEJpdG1hcCwKICAgICAgICBzdGFtcDogRXB1YlBhZ2VGcmFtZVN0YW1wLAogICAgICAgIHBlcnNpc3RlbnRQaXhlbHM6IEVwdWJTbmFwc2hvdFBpeGVscz8KICAgICkgewogICAgICAgIHZhbCBwb3NpdGlvbiA9IHJlbmRlckxheWVyLnBvc2l0aW9uPy50YWtlSWYgewogICAgICAgICAgICBpdC5jaGFwdGVySW5kZXggPT0gcmVxdWVzdC5jaGFwdGVyLmNoYXB0ZXJJbmRleCAmJiBpdC5wYWdlSW5kZXggPT0gZXhwZWN0ZWRQYWdlSW5kZXgKICAgICAgICB9CiAgICAgICAgdmFsIHJlcXVpcmVzUGl4ZWxzID0gRXB1YkRpcmVjdFJlbmRlcmFibGVDb250ZW50UG9saWN5LnJlcXVpcmVzUmVuZGVyYWJsZUNvbnRlbnQoCiAgICAgICAgICAgIGhhc1RleHQgPSByZXF1ZXN0LmNoYXB0ZXIucGxhaW5UZXh0LmlzTm90QmxhbmsoKSwKICAgICAgICAgICAgc2luZ2xlUGFnZSA9IHJlcXVlc3QuY2hhcHRlci5sYXlvdXRNb2RlLnNpbmdsZVBhZ2UsCiAgICAgICAgICAgIGZ1bGxQYWdlQXJ0d29yayA9IHJlcXVlc3QuY2hhcHRlci5mdWxsUGFnZUFydHdvcmssCiAgICAgICAgICAgIGR1b2thbkdhbGxlcnkgPSByZXF1ZXN0LmNoYXB0ZXIuZHVva2FuR2FsbGVyeQogICAgICAgICkKICAgICAgICB2YWwgaGFzUGl4ZWxzID0gIXJlcXVpcmVzUGl4ZWxzIHx8IGJpdG1hcEhhc1Zpc3VhbENvbnRlbnQoCiAgICAgICAgICAgIGJpdG1hcCA9IGJpdG1hcCwKICAgICAgICAgICAgYmFja2dyb3VuZENvbG9yID0gcmVxdWVzdC5jb25maWcuYmFja2dyb3VuZENvbG9yCiAgICAgICAgKQogICAgICAgIGlmIChwb3NpdGlvbiA9PSBudWxsIHx8ICFoYXNQaXhlbHMpIHsKICAgICAgICAgICAgcGVyc2lzdGVudFBpeGVscz8uY2xvc2UoKQogICAgICAgICAgICBiaXRtYXAucmVjeWNsZSgpCiAgICAgICAgICAgIHJldHJ5T3JGYWlsKAogICAgICAgICAgICAgICAgcmVxdWVzdCwKICAgICAgICAgICAgICAgIGlmIChwb3NpdGlvbiA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgIkVQVUIgdGFyZ2V0IGNoYW5nZWQgYmVmb3JlIGhhcmR3YXJlIGNhcHR1cmUiCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICJFUFVCIGhhcmR3YXJlIGNhcHR1cmUgY29udGFpbnMgb25seSB0aGUgcmVhZGVyIGJhY2tncm91bmQiCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGFjdGl2ZVJlcXVlc3QgPSBudWxsCiAgICAgICAgcmV0cnlSdW5uYWJsZT8ubGV0KGhhbmRsZXI6OnJlbW92ZUNhbGxiYWNrcykKICAgICAgICByZXRyeVJ1bm5hYmxlID0gbnVsbAogICAgICAgIHRpbWVvdXRSdW5uYWJsZT8ubGV0KGhhbmRsZXI6OnJlbW92ZUNhbGxiYWNrcykKICAgICAgICB0aW1lb3V0UnVubmFibGUgPSBudWxsCiAgICAgICAgLy8gUHJlcGFyZSB0aGUgdmFsaWRhdGVkIGNhY2hlZCBwaXhlbHMgYmVmb3JlIGEgZ2VzdHVyZSBuZWVkcyB0aGVtLgogICAgICAgIC8vIE90aGVyd2lzZSB0aGUgZmlyc3Qgb3ZlcmxheSBkcmF3IGFsc28gcGF5cyB0aGUgYml0bWFwIHRleHR1cmUgdXBsb2FkLgogICAgICAgIC8vIFRoaXMgaXMgYSBiZXN0LWVmZm9ydCByZW5kZXJpbmcgaGludCwgbm90IGEgbmV3IGNvcHkgb3IgcmVhZGluZXNzIGdhdGUuCiAgICAgICAgcnVuQ2F0Y2hpbmcgeyBiaXRtYXAucHJlcGFyZVRvRHJhdygpIH0KICAgICAgICByZXF1ZXN0LmNhbGxiYWNrKAogICAgICAgICAgICBSZXN1bHQuc3VjY2VzcygKICAgICAgICAgICAgICAgIEVwdWJSZW5kZXJlZFBhZ2VGcmFtZSgKICAgICAgICAgICAgICAgICAgICBjaGFwdGVySW5kZXggPSBwb3NpdGlvbi5jaGFwdGVySW5kZXgsCiAgICAgICAgICAgICAgICAgICAgY2hhcHRlckhyZWYgPSBwb3NpdGlvbi5jaGFwdGVySHJlZiwKICAgICAgICAgICAgICAgICAgICBwYWdlSW5kZXggPSBwb3NpdGlvbi5wYWdlSW5kZXgsCiAgICAgICAgICAgICAgICAgICAgcGFnZUNvdW50ID0gcG9zaXRpb24ucGFnZUNvdW50LAogICAgICAgICAgICAgICAgICAgIGJpdG1hcCA9IGJpdG1hcCwKICAgICAgICAgICAgICAgICAgICBsYXlvdXRTaWduYXR1cmUgPSBFcHViUGFnZUZyYW1lVGFyZ2V0LmxheW91dFNpZ25hdHVyZSgKICAgICAgICAgICAgICAgICAgICAgICAgcmVxdWVzdC5jb25maWcsCiAgICAgICAgICAgICAgICAgICAgICAgIHZpZXdwb3J0V2lkdGgsCiAgICAgICAgICAgICAgICAgICAgICAgIHZpZXdwb3J0SGVpZ2h0CiAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICByZWFkZXJDaHJvbWVDb250ZW50UmV2aXNpb24gPSByZXF1ZXN0LnJlYWRlckNocm9tZUNvbnRlbnRSZXZpc2lvbiwKICAgICAgICAgICAgICAgICAgICByZW5kZXJTdGFtcCA9IHN0YW1wLAogICAgICAgICAgICAgICAgICAgIHBlcnNpc3RlbnRQaXhlbHMgPSBwZXJzaXN0ZW50UGl4ZWxzCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmV0cnlPckZhaWwoCiAgICAgICAgcmVxdWVzdDogUmVuZGVyUmVxdWVzdCwKICAgICAgICBtZXNzYWdlOiBTdHJpbmcsCiAgICAgICAgY2F1c2U6IFRocm93YWJsZT8gPSBudWxsCiAgICApIHsKICAgICAgICBpZiAoIWlzQWN0aXZlKHJlcXVlc3QpKSByZXR1cm4KICAgICAgICBpZiAoU3lzdGVtQ2xvY2sudXB0aW1lTWlsbGlzKCkgPj0gcmVxdWVzdC5kZWFkbGluZSkgewogICAgICAgICAgICBmYWlsQWN0aXZlKElsbGVnYWxTdGF0ZUV4Y2VwdGlvbihtZXNzYWdlLCBjYXVzZSkpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICByZXRyeVJ1bm5hYmxlPy5sZXQoaGFuZGxlcjo6cmVtb3ZlQ2FsbGJhY2tzKQogICAgICAgIGxhdGVpbml0IHZhciByZXRyeTogUnVubmFibGUKICAgICAgICByZXRyeSA9IFJ1bm5hYmxlIHsKICAgICAgICAgICAgaWYgKHJldHJ5UnVubmFibGUgIT09IHJldHJ5IHx8ICFpc0FjdGl2ZShyZXF1ZXN0KSkgcmV0dXJuQFJ1bm5hYmxlCiAgICAgICAgICAgIHJldHJ5UnVubmFibGUgPSBudWxsCiAgICAgICAgICAgIHByb2JlKHJlcXVlc3QpCiAgICAgICAgfQogICAgICAgIHJldHJ5UnVubmFibGUgPSByZXRyeQogICAgICAgIGhhbmRsZXIucG9zdERlbGF5ZWQocmV0cnksIEZSQU1FX1JFQURZX1JFVFJZX01TKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGZhaWxBY3RpdmUodGhyb3dhYmxlOiBUaHJvd2FibGUpIHsKICAgICAgICB2YWwgcmVxdWVzdCA9IGFjdGl2ZVJlcXVlc3QgPzogcmV0dXJuCiAgICAgICAgYWN0aXZlUmVxdWVzdCA9IG51bGwKICAgICAgICByZXF1ZXN0U2VxdWVuY2UuaW5jcmVtZW50QW5kR2V0KCkKICAgICAgICByZXRyeVJ1bm5hYmxlPy5sZXQoaGFuZGxlcjo6cmVtb3ZlQ2FsbGJhY2tzKQogICAgICAgIHJldHJ5UnVubmFibGUgPSBudWxsCiAgICAgICAgdGltZW91dFJ1bm5hYmxlPy5sZXQoaGFuZGxlcjo6cmVtb3ZlQ2FsbGJhY2tzKQogICAgICAgIHRpbWVvdXRSdW5uYWJsZSA9IG51bGwKICAgICAgICByZXF1ZXN0LmNhbGxiYWNrKFJlc3VsdC5mYWlsdXJlKHRocm93YWJsZSkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2FuY2VsQWN0aXZlKG1lc3NhZ2U6IFN0cmluZykgewogICAgICAgIGZhaWxBY3RpdmUoSWxsZWdhbFN0YXRlRXhjZXB0aW9uKG1lc3NhZ2UpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGlzQWN0aXZlKHJlcXVlc3Q6IFJlbmRlclJlcXVlc3QpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gIWNsb3NlZCAmJiBhY3RpdmVSZXF1ZXN0ID09PSByZXF1ZXN0ICYmIHJlcXVlc3QuaWQgPT0gcmVxdWVzdFNlcXVlbmNlLmdldCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYml0bWFwSGFzVmlzdWFsQ29udGVudChiaXRtYXA6IEJpdG1hcCwgYmFja2dyb3VuZENvbG9yOiBJbnQpOiBCb29sZWFuIHsKICAgICAgICB2YWwgY29sdW1ucyA9IGJpdG1hcC53aWR0aC5jb2VyY2VBdE1vc3QoU05BUFNIT1RfU0FNUExFX0dSSUQpCiAgICAgICAgdmFsIHJvd3MgPSBiaXRtYXAuaGVpZ2h0LmNvZXJjZUF0TW9zdChTTkFQU0hPVF9TQU1QTEVfR1JJRCkKICAgICAgICB2YWwgY29sb3JzID0gSW50QXJyYXkoY29sdW1ucyAqIHJvd3MpCiAgICAgICAgdmFsIHJvd1BpeGVscyA9IEludEFycmF5KGJpdG1hcC53aWR0aCkKICAgICAgICB2YXIgb2Zmc2V0ID0gMAogICAgICAgIGZvciAocm93IGluIDAgdW50aWwgcm93cykgewogICAgICAgICAgICB2YWwgeSA9ICgocm93ICsgMC41ZikgKiBiaXRtYXAuaGVpZ2h0IC8gcm93cykudG9JbnQoKQogICAgICAgICAgICAgICAgLmNvZXJjZUF0TW9zdChiaXRtYXAuaGVpZ2h0IC0gMSkKICAgICAgICAgICAgYml0bWFwLmdldFBpeGVscyhyb3dQaXhlbHMsIDAsIGJpdG1hcC53aWR0aCwgMCwgeSwgYml0bWFwLndpZHRoLCAxKQogICAgICAgICAgICBmb3IgKGNvbHVtbiBpbiAwIHVudGlsIGNvbHVtbnMpIHsKICAgICAgICAgICAgICAgIHZhbCB4ID0gKChjb2x1bW4gKyAwLjVmKSAqIGJpdG1hcC53aWR0aCAvIGNvbHVtbnMpLnRvSW50KCkKICAgICAgICAgICAgICAgICAgICAuY29lcmNlQXRNb3N0KGJpdG1hcC53aWR0aCAtIDEpCiAgICAgICAgICAgICAgICBjb2xvcnNbb2Zmc2V0KytdID0gcm93UGl4ZWxzW3hdCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIEVwdWJEaXJlY3RTbmFwc2hvdFZpc3VhbFBvbGljeS5oYXNWaXN1YWxDb250ZW50KGJhY2tncm91bmRDb2xvciwgY29sb3JzKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNoZWNrTWFpblRocmVhZCgpIHsKICAgICAgICBjaGVjayhMb29wZXIubXlMb29wZXIoKSA9PSBMb29wZXIuZ2V0TWFpbkxvb3BlcigpKSB7CiAgICAgICAgICAgICJFUFVCIHBhZ2UgcmVuZGVyZXIgb3BlcmF0aW9uIG11c3QgcnVuIG9uIHRoZSBtYWluIHRocmVhZCIKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgRlJBTUVfUkVBRFlfUkVUUllfTVMgPSA0OEwKICAgICAgICBjb25zdCB2YWwgU05BUFNIT1RfU0FNUExFX0dSSUQgPSA2NAogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.os.Handler
+import android.os.Looper
+import android.os.SystemClock
+import io.legado.app.model.localBook.epubcore.direct.EpubDirectChapter
+import io.legado.app.model.localBook.epubcore.direct.EpubDirectPosition
+import io.legado.app.model.localBook.epubcore.direct.EpubDirectSession
+import io.legado.app.model.localBook.epubcore.layout.EpubCoreLayoutConfig
+import io.legado.app.model.localBook.epubcore.layout.EpubReaderChromeData
+import java.io.Closeable
+import java.util.concurrent.atomic.AtomicLong
+
+internal class EpubVirtualPageRenderer(
+    context: Context,
+    private val viewportWidth: Int,
+    private val viewportHeight: Int,
+    densityDpi: Int
+) : Closeable {
+
+    private data class RenderRequest(
+        val id: Long,
+        val chapter: EpubDirectChapter,
+        val config: EpubCoreLayoutConfig,
+        val requestedPageIndex: Int,
+        val openAtEnd: Boolean,
+        val readerChromeContentRevision: Long,
+        val capturePersistentPixels: Boolean,
+        val deadline: Long,
+        val callback: (Result<EpubRenderedPageFrame>) -> Unit,
+        var expectedPageIndex: Int? = null,
+        var probing: Boolean = false
+    )
+
+    private val handler = Handler(Looper.getMainLooper())
+    private val requestSequence = AtomicLong(0L)
+    private val frameHost = EpubVirtualDisplayFrameHost(
+        context = context,
+        width = viewportWidth,
+        height = viewportHeight,
+        densityDpi = densityDpi
+    )
+    private val renderLayer: EpubDirectWebLayer
+    private var boundSession: EpubDirectSession? = null
+    private var activeRequest: RenderRequest? = null
+    private var retryRunnable: Runnable? = null
+    private var timeoutRunnable: Runnable? = null
+    private var closed = false
+
+    init {
+        checkMainThread()
+        renderLayer = try {
+            EpubDirectWebLayer(
+                context = frameHost.renderContext,
+                frameRenderer = true
+            )
+        } catch (throwable: Throwable) {
+            frameHost.close()
+            throw throwable
+        }
+        try {
+            frameHost.setContent(renderLayer)
+            renderLayer.setListener(object : EpubDirectWebLayer.Listener {
+                override fun onReady(position: EpubDirectPosition) {
+                    onPositionReady(position)
+                }
+
+                override fun onPositionChanged(position: EpubDirectPosition) {
+                    onPositionReady(position)
+                }
+
+                override fun onError(message: String, throwable: Throwable?) {
+                    failActive(IllegalStateException(message, throwable))
+                }
+            })
+        } catch (throwable: Throwable) {
+            runCatching { renderLayer.destroy() }
+            runCatching { frameHost.close() }
+            throw throwable
+        }
+    }
+
+    fun hasReusableChapter(
+        session: EpubDirectSession,
+        chapter: EpubDirectChapter,
+        config: EpubCoreLayoutConfig
+    ): Boolean = !closed && boundSession === session &&
+        renderLayer.hasReusableChapterForFrame(chapter, config)
+
+    fun render(
+        session: EpubDirectSession,
+        chapter: EpubDirectChapter,
+        config: EpubCoreLayoutConfig,
+        pageIndex: Int,
+        openAtEnd: Boolean = false,
+        readerChromeData: EpubReaderChromeData = EpubReaderChromeData(),
+        timeoutMillis: Long? = null,
+        capturePersistentPixels: Boolean = false,
+        callback: (Result<EpubRenderedPageFrame>) -> Unit
+    ) {
+        checkMainThread()
+        require(pageIndex >= 0)
+        require(timeoutMillis == null || timeoutMillis > 0L)
+        if (closed) {
+            callback(Result.failure(IllegalStateException("EPUB page renderer is closed")))
+            return
+        }
+        cancelActive("EPUB page render was superseded")
+        if (boundSession !== session) {
+            renderLayer.bindBorrowedSession(session)
+            boundSession = session
+        }
+        val renderTimeout = timeoutMillis ?: EpubRenderTimeoutPolicy.frame(
+            template = chapter.readerTemplate != null,
+            reusable = hasReusableChapter(session, chapter, config)
+        )
+        val request = RenderRequest(
+            id = requestSequence.incrementAndGet(),
+            chapter = chapter,
+            config = config,
+            requestedPageIndex = pageIndex,
+            openAtEnd = openAtEnd,
+            readerChromeContentRevision = EpubPageFrameTarget.readerChromeContentRevision(
+                chapter,
+                config,
+                readerChromeData
+            ),
+            deadline = SystemClock.uptimeMillis() + renderTimeout,
+            capturePersistentPixels = capturePersistentPixels,
+            callback = callback
+        )
+        activeRequest = request
+        lateinit var timeout: Runnable
+        timeout = Runnable {
+            if (timeoutRunnable !== timeout || !isActive(request)) return@Runnable
+            timeoutRunnable = null
+            failActive(IllegalStateException("EPUB page render timed out"))
+        }
+        timeoutRunnable = timeout
+        handler.postDelayed(timeout, renderTimeout)
+        runCatching {
+            renderLayer.updateReaderChromeData(readerChromeData)
+            if (!renderLayer.reuseChapterForFrame(chapter, config, pageIndex, openAtEnd)) {
+                renderLayer.showChapter(
+                    chapter = chapter,
+                    config = config,
+                    initialPageIndex = pageIndex,
+                    openAtEnd = openAtEnd
+                )
+            }
+        }.onFailure(::failActive)
+    }
+
+    fun cancel() {
+        checkMainThread()
+        cancelActive("EPUB page render was cancelled")
+    }
+
+    override fun close() {
+        checkMainThread()
+        if (closed) return
+        closed = true
+        cancelActive("EPUB page renderer was closed")
+        renderLayer.setListener(null)
+        try {
+            renderLayer.destroy()
+        } finally {
+            boundSession = null
+            frameHost.close()
+        }
+    }
+
+    private fun onPositionReady(position: EpubDirectPosition) {
+        val request = activeRequest ?: return
+        if (request.id != requestSequence.get() ||
+            position.chapterIndex != request.chapter.chapterIndex
+        ) {
+            return
+        }
+        val expectedPageIndex = if (request.openAtEnd) {
+            position.pageCount.coerceAtLeast(1) - 1
+        } else {
+            request.requestedPageIndex
+        }
+        if (!request.openAtEnd && expectedPageIndex !in 0 until position.pageCount.coerceAtLeast(1)) {
+            failActive(
+                IllegalArgumentException(
+                    "EPUB target page $expectedPageIndex is outside ${position.pageCount} pages"
+                )
+            )
+            return
+        }
+        request.expectedPageIndex = expectedPageIndex
+        probe(request)
+    }
+
+    private fun probe(request: RenderRequest) {
+        if (!isActive(request) || request.probing) return
+        val expectedPageIndex = request.expectedPageIndex ?: return
+        request.probing = true
+        renderLayer.probeCurrentPageFrame(
+            expectedChapterIndex = request.chapter.chapterIndex,
+            expectedPageIndex = expectedPageIndex
+        ) { ready ->
+            request.probing = false
+            if (!isActive(request)) return@probeCurrentPageFrame
+            if (!ready) {
+                retryOrFail(request, "EPUB target frame did not become resource-complete")
+                return@probeCurrentPageFrame
+            }
+            capture(request, expectedPageIndex)
+        }
+    }
+
+    private fun capture(request: RenderRequest, expectedPageIndex: Int) {
+        val stamp = renderLayer.currentPageFrameStamp() ?: run {
+            retryOrFail(request, "EPUB target layout changed before capture")
+            return
+        }
+        var persistentPixels: EpubSnapshotPixels? = null
+        frameHost.capture(beforeDelivery = if (request.capturePersistentPixels) {
+            { bitmap -> persistentPixels = EpubSnapshotPixels.copy(bitmap) }
+        } else null) captureCallback@{ result ->
+            if (!isActive(request)) {
+                persistentPixels?.close()
+                result.getOrNull()?.takeUnless { it.isRecycled }?.recycle()
+                return@captureCallback
+            }
+            val bitmap = result.getOrElse {
+                persistentPixels?.close()
+                retryOrFail(request, it.message ?: "EPUB target frame capture failed", it)
+                return@captureCallback
+            }
+            // A late image may change the virtual document while the compositor copies
+            // its surface. Re-measure that same document before publishing the bitmap.
+            renderLayer.probeCurrentPageFrame(request.chapter.chapterIndex, expectedPageIndex) verification@{ ready ->
+                if (!isActive(request)) {
+                    persistentPixels?.close()
+                    bitmap.takeUnless { it.isRecycled }?.recycle()
+                    return@verification
+                }
+                if (!ready || renderLayer.currentPageFrameStamp() != stamp) {
+                    persistentPixels?.close()
+                    bitmap.takeUnless { it.isRecycled }?.recycle()
+                    retryOrFail(request, "EPUB target changed during hardware capture")
+                    return@verification
+                }
+                finishCapture(request, expectedPageIndex, bitmap, stamp, persistentPixels)
+            }
+        }
+    }
+
+    private fun finishCapture(
+        request: RenderRequest,
+        expectedPageIndex: Int,
+        bitmap: Bitmap,
+        stamp: EpubPageFrameStamp,
+        persistentPixels: EpubSnapshotPixels?
+    ) {
+        val position = renderLayer.position?.takeIf {
+            it.chapterIndex == request.chapter.chapterIndex && it.pageIndex == expectedPageIndex
+        }
+        val requiresPixels = EpubDirectRenderableContentPolicy.requiresRenderableContent(
+            hasText = request.chapter.plainText.isNotBlank(),
+            singlePage = request.chapter.layoutMode.singlePage,
+            fullPageArtwork = request.chapter.fullPageArtwork,
+            duokanGallery = request.chapter.duokanGallery
+        )
+        val hasPixels = !requiresPixels || bitmapHasVisualContent(
+            bitmap = bitmap,
+            backgroundColor = request.config.backgroundColor
+        )
+        if (position == null || !hasPixels) {
+            persistentPixels?.close()
+            bitmap.recycle()
+            retryOrFail(
+                request,
+                if (position == null) {
+                    "EPUB target changed before hardware capture"
+                } else {
+                    "EPUB hardware capture contains only the reader background"
+                }
+            )
+            return
+        }
+        activeRequest = null
+        retryRunnable?.let(handler::removeCallbacks)
+        retryRunnable = null
+        timeoutRunnable?.let(handler::removeCallbacks)
+        timeoutRunnable = null
+        // Prepare the validated cached pixels before a gesture needs them.
+        // Otherwise the first overlay draw also pays the bitmap texture upload.
+        // This is a best-effort rendering hint, not a new copy or readiness gate.
+        runCatching { bitmap.prepareToDraw() }
+        request.callback(
+            Result.success(
+                EpubRenderedPageFrame(
+                    chapterIndex = position.chapterIndex,
+                    chapterHref = position.chapterHref,
+                    pageIndex = position.pageIndex,
+                    pageCount = position.pageCount,
+                    bitmap = bitmap,
+                    layoutSignature = EpubPageFrameTarget.layoutSignature(
+                        request.config,
+                        viewportWidth,
+                        viewportHeight
+                    ),
+                    readerChromeContentRevision = request.readerChromeContentRevision,
+                    renderStamp = stamp,
+                    persistentPixels = persistentPixels
+                )
+            )
+        )
+    }
+
+    private fun retryOrFail(
+        request: RenderRequest,
+        message: String,
+        cause: Throwable? = null
+    ) {
+        if (!isActive(request)) return
+        if (SystemClock.uptimeMillis() >= request.deadline) {
+            failActive(IllegalStateException(message, cause))
+            return
+        }
+        retryRunnable?.let(handler::removeCallbacks)
+        lateinit var retry: Runnable
+        retry = Runnable {
+            if (retryRunnable !== retry || !isActive(request)) return@Runnable
+            retryRunnable = null
+            probe(request)
+        }
+        retryRunnable = retry
+        handler.postDelayed(retry, FRAME_READY_RETRY_MS)
+    }
+
+    private fun failActive(throwable: Throwable) {
+        val request = activeRequest ?: return
+        activeRequest = null
+        requestSequence.incrementAndGet()
+        retryRunnable?.let(handler::removeCallbacks)
+        retryRunnable = null
+        timeoutRunnable?.let(handler::removeCallbacks)
+        timeoutRunnable = null
+        request.callback(Result.failure(throwable))
+    }
+
+    private fun cancelActive(message: String) {
+        failActive(IllegalStateException(message))
+    }
+
+    private fun isActive(request: RenderRequest): Boolean {
+        return !closed && activeRequest === request && request.id == requestSequence.get()
+    }
+
+    private fun bitmapHasVisualContent(bitmap: Bitmap, backgroundColor: Int): Boolean {
+        val columns = bitmap.width.coerceAtMost(SNAPSHOT_SAMPLE_GRID)
+        val rows = bitmap.height.coerceAtMost(SNAPSHOT_SAMPLE_GRID)
+        val colors = IntArray(columns * rows)
+        val rowPixels = IntArray(bitmap.width)
+        var offset = 0
+        for (row in 0 until rows) {
+            val y = ((row + 0.5f) * bitmap.height / rows).toInt()
+                .coerceAtMost(bitmap.height - 1)
+            bitmap.getPixels(rowPixels, 0, bitmap.width, 0, y, bitmap.width, 1)
+            for (column in 0 until columns) {
+                val x = ((column + 0.5f) * bitmap.width / columns).toInt()
+                    .coerceAtMost(bitmap.width - 1)
+                colors[offset++] = rowPixels[x]
+            }
+        }
+        return EpubDirectSnapshotVisualPolicy.hasVisualContent(backgroundColor, colors)
+    }
+
+    private fun checkMainThread() {
+        check(Looper.myLooper() == Looper.getMainLooper()) {
+            "EPUB page renderer operation must run on the main thread"
+        }
+    }
+
+    private companion object {
+        const val FRAME_READY_RETRY_MS = 48L
+        const val SNAPSHOT_SAMPLE_GRID = 64
+    }
+}

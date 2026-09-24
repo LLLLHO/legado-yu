@@ -1,1 +1,55 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPG1lbnUgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgeG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X3JlcGxhY2UiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9yZXBsYWNlIiAvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2NvcHkiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQGFuZHJvaWQ6c3RyaW5nL2NvcHkiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfd2ViX3NlYXJjaCIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3NlYXJjaCIgLz4KCiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9ib29rbWFyayIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2Jvb2ttYXJrIiAvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2Fsb3VkIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvcmVhZF9hbG91ZCIgLz4KCiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9kaWN0IgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvZGljdCIgLz4KCiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9zaGFyZV9pbWFnZSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3NoYXJlIiAvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X3NlYXJjaF9jb250ZW50IgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvc2VhcmNoX2NvbnRlbnQiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfYnJvd3NlciIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2Jyb3dzZXIiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfc2hhcmVfc3RyIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvc2hhcmUiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CjwvbWVudT4K
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_replace"
+        android:title="@string/replace" />
+
+    <item
+        android:id="@+id/menu_copy"
+        android:title="@android:string/copy" />
+
+    <item
+        android:id="@+id/menu_web_search"
+        android:title="@string/search" />
+
+    <item
+        android:id="@+id/menu_bookmark"
+        android:title="@string/bookmark" />
+
+    <item
+        android:id="@+id/menu_aloud"
+        android:title="@string/read_aloud" />
+
+    <item
+        android:id="@+id/menu_dict"
+        android:title="@string/dict" />
+
+    <item
+        android:id="@+id/menu_ask_ai"
+        android:title="@string/ask_ai" />
+
+    <item
+        android:id="@+id/menu_generate_image"
+        android:title="@string/ai_image_generate" />
+
+    <item
+        android:id="@+id/menu_share_image"
+        android:title="@string/share" />
+
+    <item
+        android:id="@+id/menu_search_content"
+        android:title="@string/search_content"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_browser"
+        android:title="@string/browser"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_share_str"
+        android:title="@string/share"
+        app:showAsAction="never" />
+</menu>

@@ -1,1 +1,21 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLmNhbnZhc3JlY29yZGVyLnBvb2xzCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWR4LmNvcmUudXRpbC5Qb29scwoKY2xhc3MgQ2FudmFzUG9vbChzaXplOiBJbnQpIHsKCiAgICBwcml2YXRlIHZhbCBwb29sID0gUG9vbHMuU3luY2hyb25pemVkUG9vbDxDYW52YXM+KHNpemUpCgogICAgZnVuIG9idGFpbigpOiBDYW52YXMgewogICAgICAgIHZhbCBjYW52YXMgPSBwb29sLmFjcXVpcmUoKSA/OiBDYW52YXMoKQogICAgICAgIHJldHVybiBjYW52YXMKICAgIH0KCiAgICBmdW4gcmVjeWNsZShjYW52YXM6IENhbnZhcykgewogICAgICAgIGNhbnZhcy5zZXRCaXRtYXAobnVsbCkKICAgICAgICBjYW52YXMucmVzdG9yZVRvQ291bnQoMSkKICAgICAgICBwb29sLnJlbGVhc2UoY2FudmFzKQogICAgfQoKfQo=
+package io.legado.app.utils.canvasrecorder.pools
+
+import android.graphics.Canvas
+import androidx.core.util.Pools
+
+class CanvasPool(size: Int) {
+
+    private val pool = Pools.SynchronizedPool<Canvas>(size)
+
+    fun obtain(): Canvas {
+        val canvas = pool.acquire() ?: Canvas()
+        return canvas
+    }
+
+    fun recycle(canvas: Canvas) {
+        canvas.setBitmap(null)
+        canvas.restoreToCount(1)
+        pool.release(canvas)
+    }
+
+}

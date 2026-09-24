@@ -1,1 +1,10 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuUnVsZUJpZ0RhdGFIZWxwLmdldERhbm1ha3VGaWxlCgpmdW4gQm9va0NoYXB0ZXIuZ2V0RGFubWFrdSgpOiBBbnk/IHsgLy/or7vlj5blvLnluZXmlbDmja4KICAgIHJldHVybiB2YXJpYWJsZU1hcFsiZGFubWFrdSJdID86IGdldERhbm1ha3VGaWxlKGJvb2tVcmwsIHVybCkKfQ==
+@file:Suppress("unused")
+
+package io.legado.app.help.book
+
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.help.RuleBigDataHelp.getDanmakuFile
+
+fun BookChapter.getDanmaku(): Any? { //读取弹幕数据
+    return variableMap["danmaku"] ?: getDanmakuFile(bookUrl, url)
+}

@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4uZXhwbG9yZQoKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuRGlmZlV0aWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rU291cmNlUGFydAoKCmNsYXNzIEV4cGxvcmVEaWZmSXRlbUNhbGxCYWNrIDogRGlmZlV0aWwuSXRlbUNhbGxiYWNrPEJvb2tTb3VyY2VQYXJ0PigpIHsKCiAgICBvdmVycmlkZSBmdW4gYXJlSXRlbXNUaGVTYW1lKG9sZEl0ZW06IEJvb2tTb3VyY2VQYXJ0LCBuZXdJdGVtOiBCb29rU291cmNlUGFydCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBvbGRJdGVtLmJvb2tTb3VyY2VVcmwgPT0gbmV3SXRlbS5ib29rU291cmNlVXJsCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGFyZUNvbnRlbnRzVGhlU2FtZShvbGRJdGVtOiBCb29rU291cmNlUGFydCwgbmV3SXRlbTogQm9va1NvdXJjZVBhcnQpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gb2xkSXRlbS5ib29rU291cmNlTmFtZSA9PSBuZXdJdGVtLmJvb2tTb3VyY2VOYW1lCiAgICB9Cgp9
+package io.legado.app.ui.main.explore
+
+import androidx.recyclerview.widget.DiffUtil
+import io.legado.app.data.entities.BookSourcePart
+
+
+class ExploreDiffItemCallBack : DiffUtil.ItemCallback<BookSourcePart>() {
+
+    override fun areItemsTheSame(oldItem: BookSourcePart, newItem: BookSourcePart): Boolean {
+        return oldItem.bookSourceUrl == newItem.bookSourceUrl
+    }
+
+    override fun areContentsTheSame(oldItem: BookSourcePart, newItem: BookSourcePart): Boolean {
+        return oldItem.bookSourceName == newItem.bookSourceName
+    }
+
+}

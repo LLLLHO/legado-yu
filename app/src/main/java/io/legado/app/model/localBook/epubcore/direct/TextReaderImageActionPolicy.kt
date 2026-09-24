@@ -1,1 +1,56 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5QYXJhZ3JhcGhSdWxlUHJvY2Vzc29yCmltcG9ydCBqYXZhLmxhbmcucmVmLldlYWtSZWZlcmVuY2UKCmRhdGEgY2xhc3MgVGV4dFJlYWRlckltYWdlQWN0aW9uUmVxdWVzdCgKICAgIHZhbCBzZXNzaW9uOiBFcHViRGlyZWN0U2Vzc2lvbiwKICAgIHZhbCBjaGFwdGVyOiBFcHViRGlyZWN0Q2hhcHRlciwKICAgIHZhbCBnZW5lcmF0aW9uOiBMb25nLAogICAgdmFsIHBhZ2VJbmRleDogSW50LAogICAgdmFsIGxheW91dFJldmlzaW9uOiBMb25nLAogICAgdmFsIGltYWdlSWQ6IFN0cmluZywKICAgIHZhbCBhY3Rpb246IFRleHRSZWFkZXJJbWFnZUFjdGlvbgopCgpvYmplY3QgVGV4dFJlYWRlckltYWdlQ2xpY2tQb2xpY3kgewogICAgZnVuIG1vZGUocHJlZmVyZW5jZTogU3RyaW5nPywgaW1hZ2VzOiBUZXh0UmVhZGVyU291cmNlSW1hZ2VzPyk6IFN0cmluZyA9IHdoZW4gewogICAgICAgIGltYWdlcyA9PSBudWxsIC0+ICJlcHViIgogICAgICAgIHByZWZlcmVuY2UgPT0gIjIiICYmICFpbWFnZXMub25saW5lVGV4dCAtPiAiMyIKICAgICAgICBwcmVmZXJlbmNlIGluIHNldE9mKCIxIiwgIjIiLCAiMyIsICI0IikgLT4gcHJlZmVyZW5jZSEhCiAgICAgICAgZWxzZSAtPiAiMCIKICAgIH0KCiAgICBmdW4gYWxsb3dzQWN0aW9uKHByZWZlcmVuY2U6IFN0cmluZz8sIGltYWdlczogVGV4dFJlYWRlclNvdXJjZUltYWdlcz8pOiBCb29sZWFuID0KICAgICAgICAhaW1hZ2VzPy5zb3VyY2VLZXkuaXNOdWxsT3JCbGFuaygpICYmIG1vZGUocHJlZmVyZW5jZSwgaW1hZ2VzKSBpbiBzZXRPZigiMCIsICIyIiwgIjQiKQp9CgovKiogUmVqZWN0IHN0YWxlIGxheW91dCBldmVudHMgYW5kIHJlcGxheWVkL3JhcGlkIGFjdGlvbnMgYmVmb3JlIGVudGVyaW5nIHNvdXJjZSBKUy4gKi8KY2xhc3MgVGV4dFJlYWRlckltYWdlQWN0aW9uR2F0ZSB7CiAgICBkYXRhIGNsYXNzIEV2ZW50KHZhbCBnZW5lcmF0aW9uOiBMb25nLCB2YWwgcGFnZTogSW50LCB2YWwgcmV2aXNpb246IExvbmcsCiAgICAgICAgICAgICAgICAgICAgIHZhbCBpbWFnZUlkOiBTdHJpbmcsIHZhbCBzZXF1ZW5jZTogTG9uZykKICAgIHByaXZhdGUgdmFyIGxhc3RDaGFwdGVyOiBXZWFrUmVmZXJlbmNlPEVwdWJEaXJlY3RDaGFwdGVyPj8gPSBudWxsCiAgICBwcml2YXRlIHZhciBsYXN0R2VuZXJhdGlvbiA9IExvbmcuTUlOX1ZBTFVFCiAgICBwcml2YXRlIHZhciBsYXN0U2VxdWVuY2UgPSAwTAogICAgcHJpdmF0ZSB2YXIgbGFzdEFjY2VwdGVkQXQ6IExvbmc/ID0gbnVsbAoKICAgIGZ1biBhY2NlcHQoY2hhcHRlcjogRXB1YkRpcmVjdENoYXB0ZXIsIGdlbmVyYXRpb246IExvbmcsIHBhZ2U6IEludCwgcmV2aXNpb246IExvbmcsCiAgICAgICAgICAgICAgIGV2ZW50OiBFdmVudCwgcmVhZHk6IEJvb2xlYW4sIG5vdzogTG9uZyk6IFRleHRSZWFkZXJJbWFnZUFjdGlvbj8gewogICAgICAgIGlmICghcmVhZHkgfHwgY2hhcHRlci5zb3VyY2VDaGFwdGVyVXJsID09IG51bGwgfHwgY2hhcHRlci5zb3VyY2VJbWFnZXM/LnNvdXJjZUtleS5pc051bGxPckJsYW5rKCkgfHwKICAgICAgICAgICAgZXZlbnQuZ2VuZXJhdGlvbiAhPSBnZW5lcmF0aW9uIHx8IGV2ZW50LnBhZ2UgIT0gcGFnZSB8fCBldmVudC5yZXZpc2lvbiAhPSByZXZpc2lvbiB8fAogICAgICAgICAgICBldmVudC5zZXF1ZW5jZSA8PSAwTCkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgYWN0aW9uID0gY2hhcHRlci5zb3VyY2VJbWFnZXM/LmFjdGlvbnM/LmdldChldmVudC5pbWFnZUlkKSA/OiByZXR1cm4gbnVsbAogICAgICAgIGlmIChhY3Rpb24uY2xpY2suaXNCbGFuaygpIHx8IFBhcmFncmFwaFJ1bGVQcm9jZXNzb3IuaXNQYXJhZ3JhcGhDbGljayhhY3Rpb24uY2xpY2sudHJpbVN0YXJ0KCkpKSByZXR1cm4gbnVsbAogICAgICAgIGlmIChsYXN0Q2hhcHRlcj8uZ2V0KCkgIT09IGNoYXB0ZXIgfHwgbGFzdEdlbmVyYXRpb24gIT0gZ2VuZXJhdGlvbikgewogICAgICAgICAgICBsYXN0Q2hhcHRlciA9IFdlYWtSZWZlcmVuY2UoY2hhcHRlcikKICAgICAgICAgICAgbGFzdEdlbmVyYXRpb24gPSBnZW5lcmF0aW9uCiAgICAgICAgICAgIGxhc3RTZXF1ZW5jZSA9IDBMCiAgICAgICAgICAgIGxhc3RBY2NlcHRlZEF0ID0gbnVsbAogICAgICAgIH0KICAgICAgICBpZiAoZXZlbnQuc2VxdWVuY2UgPD0gbGFzdFNlcXVlbmNlKSByZXR1cm4gbnVsbAogICAgICAgIGxhc3RTZXF1ZW5jZSA9IGV2ZW50LnNlcXVlbmNlCiAgICAgICAgaWYgKGxhc3RBY2NlcHRlZEF0Py5sZXQgeyBub3cgLSBpdCA8IDMwMEwgfSA9PSB0cnVlKSByZXR1cm4gbnVsbAogICAgICAgIGxhc3RBY2NlcHRlZEF0ID0gbm93CiAgICAgICAgcmV0dXJuIGFjdGlvbgogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.direct
+
+import io.legado.app.help.book.ParagraphRuleProcessor
+import java.lang.ref.WeakReference
+
+data class TextReaderImageActionRequest(
+    val session: EpubDirectSession,
+    val chapter: EpubDirectChapter,
+    val generation: Long,
+    val pageIndex: Int,
+    val layoutRevision: Long,
+    val imageId: String,
+    val action: TextReaderImageAction
+)
+
+object TextReaderImageClickPolicy {
+    fun mode(preference: String?, images: TextReaderSourceImages?): String = when {
+        images == null -> "epub"
+        preference == "2" && !images.onlineText -> "3"
+        preference in setOf("1", "2", "3", "4") -> preference!!
+        else -> "0"
+    }
+
+    fun allowsAction(preference: String?, images: TextReaderSourceImages?): Boolean =
+        !images?.sourceKey.isNullOrBlank() && mode(preference, images) in setOf("0", "2", "4")
+}
+
+/** Reject stale layout events and replayed/rapid actions before entering source JS. */
+class TextReaderImageActionGate {
+    data class Event(val generation: Long, val page: Int, val revision: Long,
+                     val imageId: String, val sequence: Long)
+    private var lastChapter: WeakReference<EpubDirectChapter>? = null
+    private var lastGeneration = Long.MIN_VALUE
+    private var lastSequence = 0L
+    private var lastAcceptedAt: Long? = null
+
+    fun accept(chapter: EpubDirectChapter, generation: Long, page: Int, revision: Long,
+               event: Event, ready: Boolean, now: Long): TextReaderImageAction? {
+        if (!ready || chapter.sourceChapterUrl == null || chapter.sourceImages?.sourceKey.isNullOrBlank() ||
+            event.generation != generation || event.page != page || event.revision != revision ||
+            event.sequence <= 0L) return null
+        val action = chapter.sourceImages?.actions?.get(event.imageId) ?: return null
+        if (action.click.isBlank() || ParagraphRuleProcessor.isParagraphClick(action.click.trimStart())) return null
+        if (lastChapter?.get() !== chapter || lastGeneration != generation) {
+            lastChapter = WeakReference(chapter)
+            lastGeneration = generation
+            lastSequence = 0L
+            lastAcceptedAt = null
+        }
+        if (event.sequence <= lastSequence) return null
+        lastSequence = event.sequence
+        if (lastAcceptedAt?.let { now - it < 300L } == true) return null
+        lastAcceptedAt = now
+        return action
+    }
+}

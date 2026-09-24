@@ -1,1 +1,367 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXBTaGFkZXIKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yRmlsdGVyCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLk1hdHJpeAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYWludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QaXhlbEZvcm1hdAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0RgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5TaGFkZXIKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuR3JhZGllbnREcmF3YWJsZQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5MYXllckRyYXdhYmxlCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLlN0YXRlTGlzdERyYXdhYmxlCmltcG9ydCBhbmRyb2lkeC5jb3JlLmdyYXBoaWNzLkNvbG9yVXRpbHMKaW1wb3J0IGFuZHJvaWR4LmNvcmUuZ3JhcGhpY3MudG9Db2xvckludAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuVGhlbWVDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuQml0bWFwVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZHBUb1B4CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZJbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZlN0cmluZwppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLmlvLkZpbGUKCm9iamVjdCBVaUNvcm5lciB7CgogICAgcHJpdmF0ZSB2YXIgcGFuZWxCaXRtYXBLZXk6IFN0cmluZz8gPSBudWxsCiAgICBwcml2YXRlIHZhciBwYW5lbEJpdG1hcDogQml0bWFwPyA9IG51bGwKCiAgICBmdW4gc2NhbGUoKTogRmxvYXQgewogICAgICAgIHJldHVybiBBcHBDb25maWcudWlDb3JuZXJTY2FsZS5jb2VyY2VJbigwZiwgM2YpCiAgICB9CgogICAgZnVuIHBhbmVsUmFkaXVzKGNvbnRleHQ6IENvbnRleHQpOiBGbG9hdCB7CiAgICAgICAgcmV0dXJuIGNvbnRleHQucmVzb3VyY2VzLmdldERpbWVuc2lvbihSLmRpbWVuLnVpX3BhbmVsX3JhZGl1cykgKiBzY2FsZSgpCiAgICB9CgogICAgZnVuIGFjdGlvblJhZGl1cyhjb250ZXh0OiBDb250ZXh0KTogRmxvYXQgewogICAgICAgIHJldHVybiBjb250ZXh0LnJlc291cmNlcy5nZXREaW1lbnNpb24oUi5kaW1lbi51aV9hY3Rpb25fcmFkaXVzKSAqIHNjYWxlKCkKICAgIH0KCiAgICBmdW4gc2NhbGVkRHAodmFsdWU6IEZsb2F0KTogRmxvYXQgewogICAgICAgIHJldHVybiB2YWx1ZS5kcFRvUHgoKSAqIHNjYWxlKCkKICAgIH0KCiAgICBmdW4gc2VhcmNoUmFkaXVzKHZhbHVlOiBGbG9hdCk6IEZsb2F0IHsKICAgICAgICByZXR1cm4gaWYgKEFwcENvbmZpZy51aUNvcm5lclNlYXJjaEZvbGxvdykgewogICAgICAgICAgICBzY2FsZWREcCh2YWx1ZSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWx1ZS5kcFRvUHgoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVwbHlSYWRpdXModmFsdWU6IEZsb2F0KTogRmxvYXQgewogICAgICAgIHJldHVybiBpZiAoQXBwQ29uZmlnLnVpQ29ybmVyUmVwbHlGb2xsb3cpIHsKICAgICAgICAgICAgc2NhbGVkRHAodmFsdWUpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsdWUuZHBUb1B4KCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGVmZmVjdE1vZGUoKTogU3RyaW5nID0gInNvbGlkIgoKICAgIGZ1biBsYXlvdXRBbHBoYSgpOiBGbG9hdCB7CiAgICAgICAgcmV0dXJuIEFwcENvbmZpZy51aUxheW91dEFscGhhLmNvZXJjZUluKDAsIDEwMCkgLyAxMDBmCiAgICB9CgogICAgZnVuIHN1cmZhY2VDb2xvcihjb2xvcjogSW50LCBwcmVzc2VkOiBCb29sZWFuID0gZmFsc2UpOiBJbnQgewogICAgICAgIHZhbCBhbHBoYSA9IChsYXlvdXRBbHBoYSgpICsgaWYgKHByZXNzZWQpIDAuMDhmIGVsc2UgMGYpLmNvZXJjZUluKDBmLCAxZikKICAgICAgICByZXR1cm4gQ29sb3JVdGlscy5zZXRBbHBoYUNvbXBvbmVudChjb2xvciwgKGFscGhhICogMjU1KS50b0ludCgpKQogICAgfQoKICAgIGZ1biBlZmZlY3RTdHJva2VDb2xvcihjb2xvcjogSW50KTogSW50IHsKICAgICAgICB2YWwgYmFzZSA9IGlmIChDb2xvclV0aWxzLmNhbGN1bGF0ZUx1bWluYW5jZShjb2xvcikgPiAwLjUpIENvbG9yLkJMQUNLIGVsc2UgQ29sb3IuV0hJVEUKICAgICAgICB2YWwgYWxwaGEgPSAwLjEwZgogICAgICAgIHJldHVybiBDb2xvclV0aWxzLnNldEFscGhhQ29tcG9uZW50KGJhc2UsIChhbHBoYS5jb2VyY2VJbigwZiwgMC41ZikgKiAyNTUpLnRvSW50KCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcm91bmRlZENvbG9yKGNvbG9yOiBJbnQsIHJhZGl1czogRmxvYXQsIHByZXNzZWQ6IEJvb2xlYW4sIHRyYW5zcGFyZW50OiBCb29sZWFuKTogR3JhZGllbnREcmF3YWJsZSB7CiAgICAgICAgcmV0dXJuIEdyYWRpZW50RHJhd2FibGUoKS5hcHBseSB7CiAgICAgICAgICAgIHNoYXBlID0gR3JhZGllbnREcmF3YWJsZS5SRUNUQU5HTEUKICAgICAgICAgICAgY29ybmVyUmFkaXVzID0gcmFkaXVzCiAgICAgICAgICAgIHNldENvbG9yKGlmICh0cmFuc3BhcmVudCkgc3VyZmFjZUNvbG9yKGNvbG9yLCBwcmVzc2VkKSBlbHNlIGNvbG9yKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcm91bmRlZChjb2xvcjogSW50LCByYWRpdXM6IEZsb2F0KTogR3JhZGllbnREcmF3YWJsZSB7CiAgICAgICAgcmV0dXJuIHJvdW5kZWRDb2xvcihjb2xvciwgcmFkaXVzLCBmYWxzZSwgdHJ1ZSkKICAgIH0KCiAgICBmdW4gb3BhcXVlUm91bmRlZChjb2xvcjogSW50LCByYWRpdXM6IEZsb2F0KTogR3JhZGllbnREcmF3YWJsZSB7CiAgICAgICAgcmV0dXJuIHJvdW5kZWRDb2xvcihjb2xvciwgcmFkaXVzLCBmYWxzZSwgZmFsc2UpCiAgICB9CgogICAgZnVuIHBhbmVsUm91bmRlZChjb250ZXh0OiBDb250ZXh0LCBjb2xvcjogSW50LCByYWRpdXM6IEZsb2F0KTogRHJhd2FibGUgewogICAgICAgIHZhbCBib3JkZXIgPSBwYW5lbEJvcmRlckNvbG9yKGNvbnRleHQpCiAgICAgICAgdmFsIGJhc2UgPSBpZiAoYm9yZGVyICE9IG51bGwpIHsKICAgICAgICAgICAgcm91bmRlZFN0cm9rZShjb2xvciwgcmFkaXVzLCAxLmRwVG9QeCgpLCBib3JkZXIpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcm91bmRlZChjb2xvciwgcmFkaXVzKQogICAgICAgIH0KICAgICAgICB2YWwgaW1hZ2UgPSBwYW5lbEltYWdlRHJhd2FibGUoY29udGV4dCwgcmFkaXVzKQogICAgICAgIGlmIChpbWFnZSA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBiYXNlCiAgICAgICAgfQogICAgICAgIGlmIChib3JkZXIgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gTGF5ZXJEcmF3YWJsZShhcnJheU9mKGJhc2UsIGltYWdlKSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIExheWVyRHJhd2FibGUoCiAgICAgICAgICAgIGFycmF5T2YoCiAgICAgICAgICAgICAgICBiYXNlLAogICAgICAgICAgICAgICAgaW1hZ2UsCiAgICAgICAgICAgICAgICBzdHJva2VPbmx5KHJhZGl1cywgMS5kcFRvUHgoKSwgYm9yZGVyKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIGZ1biBwYW5lbFJvdW5kZWRTdHJva2UoCiAgICAgICAgY29udGV4dDogQ29udGV4dCwKICAgICAgICBjb2xvcjogSW50LAogICAgICAgIHJhZGl1czogRmxvYXQsCiAgICAgICAgc3Ryb2tlV2lkdGg6IEludCwKICAgICAgICBzdHJva2VDb2xvcjogSW50CiAgICApOiBEcmF3YWJsZSB7CiAgICAgICAgdmFsIGJvcmRlciA9IGFwcGx5UGFuZWxCb3JkZXJBbHBoYShjb250ZXh0LCBzdHJva2VDb2xvcikKICAgICAgICB2YWwgYmFzZSA9IHJvdW5kZWRTdHJva2UoY29sb3IsIHJhZGl1cywgc3Ryb2tlV2lkdGgsIGJvcmRlcikKICAgICAgICB2YWwgaW1hZ2UgPSBwYW5lbEltYWdlRHJhd2FibGUoY29udGV4dCwgcmFkaXVzKSA/OiByZXR1cm4gYmFzZQogICAgICAgIHJldHVybiBMYXllckRyYXdhYmxlKGFycmF5T2YoYmFzZSwgaW1hZ2UsIHN0cm9rZU9ubHkocmFkaXVzLCBzdHJva2VXaWR0aCwgYm9yZGVyKSkpCiAgICB9CgogICAgZnVuIHBhbmVsSW5zZXRTdHJva2VEcmF3YWJsZSgKICAgICAgICBjb250ZXh0OiBDb250ZXh0LAogICAgICAgIGNvbG9yOiBJbnQsCiAgICAgICAgcmFkaXVzOiBGbG9hdAogICAgKTogRHJhd2FibGUgewogICAgICAgIHJldHVybiBQYW5lbEluc2V0U3Ryb2tlRHJhd2FibGUoCiAgICAgICAgICAgIGNvbG9yID0gc3VyZmFjZUNvbG9yKGNvbG9yKSwKICAgICAgICAgICAgcmFkaXVzID0gcmFkaXVzLAogICAgICAgICAgICBwYW5lbEltYWdlID0gcGFuZWxJbWFnZURyYXdhYmxlKGNvbnRleHQsIHJhZGl1cyksCiAgICAgICAgICAgIHN0cm9rZUNvbG9yID0gcGFuZWxCb3JkZXJDb2xvcihjb250ZXh0KQogICAgICAgICkKICAgIH0KCiAgICBmdW4gcGFuZWxJbWFnZURyYXdhYmxlKAogICAgICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICAgICAgcmFkaXVzOiBGbG9hdCwKICAgICAgICBhbHBoYU11bHRpcGxpZXI6IEZsb2F0ID0gMWYKICAgICk6IERyYXdhYmxlPyB7CiAgICAgICAgdmFsIHBhdGggPSBjb250ZXh0LmdldFByZWZTdHJpbmcoCiAgICAgICAgICAgIGlmIChBcHBDb25maWcuaXNOaWdodFRoZW1lKSBQcmVmZXJLZXkucGFuZWxCZ0ltYWdlTiBlbHNlIFByZWZlcktleS5wYW5lbEJnSW1hZ2UKICAgICAgICApCiAgICAgICAgdmFsIGJpdG1hcCA9IGxvYWRQYW5lbEJpdG1hcChwYXRoKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBtb2RlID0gY29udGV4dC5nZXRQcmVmU3RyaW5nKAogICAgICAgICAgICBpZiAoQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSkgUHJlZmVyS2V5LnBhbmVsQmdTY2FsZVR5cGVOIGVsc2UgUHJlZmVyS2V5LnBhbmVsQmdTY2FsZVR5cGUKICAgICAgICApID86IFRoZW1lQ29uZmlnLlBBTkVMX0JHX0NST1AKICAgICAgICByZXR1cm4gUm91bmRlZEJpdG1hcERyYXdhYmxlKAogICAgICAgICAgICBiaXRtYXAgPSBiaXRtYXAsCiAgICAgICAgICAgIHJhZGl1cyA9IHJhZGl1cywKICAgICAgICAgICAgZml0SW5zaWRlID0gbW9kZSA9PSBUaGVtZUNvbmZpZy5QQU5FTF9CR19GSVQsCiAgICAgICAgICAgIGFscGhhTXVsdGlwbGllciA9IGFscGhhTXVsdGlwbGllcgogICAgICAgICkKICAgIH0KCiAgICBmdW4gd2FybVBhbmVsQml0bWFwKGNvbnRleHQ6IENvbnRleHQgPSBhcHBDdHgpIHsKICAgICAgICB2YWwgcGF0aCA9IGNvbnRleHQuZ2V0UHJlZlN0cmluZygKICAgICAgICAgICAgaWYgKEFwcENvbmZpZy5pc05pZ2h0VGhlbWUpIFByZWZlcktleS5wYW5lbEJnSW1hZ2VOIGVsc2UgUHJlZmVyS2V5LnBhbmVsQmdJbWFnZQogICAgICAgICkKICAgICAgICBsb2FkUGFuZWxCaXRtYXAocGF0aCkKICAgIH0KCiAgICBmdW4gcm91bmRlZFN0cm9rZShjb2xvcjogSW50LCByYWRpdXM6IEZsb2F0LCBzdHJva2VXaWR0aDogSW50LCBzdHJva2VDb2xvcjogSW50KTogR3JhZGllbnREcmF3YWJsZSB7CiAgICAgICAgcmV0dXJuIHJvdW5kZWQoY29sb3IsIHJhZGl1cykuYXBwbHkgewogICAgICAgICAgICBzZXRTdHJva2Uoc3Ryb2tlV2lkdGgsIHN0cm9rZUNvbG9yKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc3Ryb2tlT25seShyYWRpdXM6IEZsb2F0LCBzdHJva2VXaWR0aDogSW50LCBzdHJva2VDb2xvcjogSW50KTogR3JhZGllbnREcmF3YWJsZSB7CiAgICAgICAgcmV0dXJuIEdyYWRpZW50RHJhd2FibGUoKS5hcHBseSB7CiAgICAgICAgICAgIHNoYXBlID0gR3JhZGllbnREcmF3YWJsZS5SRUNUQU5HTEUKICAgICAgICAgICAgY29ybmVyUmFkaXVzID0gcmFkaXVzCiAgICAgICAgICAgIHNldENvbG9yKENvbG9yLlRSQU5TUEFSRU5UKQogICAgICAgICAgICBzZXRTdHJva2Uoc3Ryb2tlV2lkdGgsIHN0cm9rZUNvbG9yKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gb3BhcXVlUm91bmRlZFN0cm9rZShjb2xvcjogSW50LCByYWRpdXM6IEZsb2F0LCBzdHJva2VXaWR0aDogSW50LCBzdHJva2VDb2xvcjogSW50KTogR3JhZGllbnREcmF3YWJsZSB7CiAgICAgICAgcmV0dXJuIG9wYXF1ZVJvdW5kZWQoY29sb3IsIHJhZGl1cykuYXBwbHkgewogICAgICAgICAgICBzZXRTdHJva2Uoc3Ryb2tlV2lkdGgsIHN0cm9rZUNvbG9yKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYWN0aW9uU2VsZWN0b3IoZGVmYXVsdENvbG9yOiBJbnQsIHByZXNzZWRDb2xvcjogSW50LCByYWRpdXM6IEZsb2F0KTogU3RhdGVMaXN0RHJhd2FibGUgewogICAgICAgIHJldHVybiBTdGF0ZUxpc3REcmF3YWJsZSgpLmFwcGx5IHsKICAgICAgICAgICAgYWRkU3RhdGUoaW50QXJyYXlPZihhbmRyb2lkLlIuYXR0ci5zdGF0ZV9wcmVzc2VkKSwgcm91bmRlZENvbG9yKHByZXNzZWRDb2xvciwgcmFkaXVzLCB0cnVlLCBmYWxzZSkpCiAgICAgICAgICAgIGFkZFN0YXRlKGludEFycmF5T2YoYW5kcm9pZC5SLmF0dHIuc3RhdGVfc2VsZWN0ZWQpLCByb3VuZGVkQ29sb3IocHJlc3NlZENvbG9yLCByYWRpdXMsIHRydWUsIGZhbHNlKSkKICAgICAgICAgICAgYWRkU3RhdGUoaW50QXJyYXlPZigpLCBvcGFxdWVSb3VuZGVkKGRlZmF1bHRDb2xvciwgcmFkaXVzKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGFjdGlvblN0cm9rZVNlbGVjdG9yKAogICAgICAgIGRlZmF1bHRDb2xvcjogSW50LAogICAgICAgIHByZXNzZWRDb2xvcjogSW50LAogICAgICAgIHJhZGl1czogRmxvYXQsCiAgICAgICAgc3Ryb2tlV2lkdGg6IEludCwKICAgICAgICBzdHJva2VDb2xvcjogSW50CiAgICApOiBTdGF0ZUxpc3REcmF3YWJsZSB7CiAgICAgICAgcmV0dXJuIFN0YXRlTGlzdERyYXdhYmxlKCkuYXBwbHkgewogICAgICAgICAgICBhZGRTdGF0ZSgKICAgICAgICAgICAgICAgIGludEFycmF5T2YoYW5kcm9pZC5SLmF0dHIuc3RhdGVfcHJlc3NlZCksCiAgICAgICAgICAgICAgICByb3VuZGVkQ29sb3IocHJlc3NlZENvbG9yLCByYWRpdXMsIHRydWUsIGZhbHNlKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgc2V0U3Ryb2tlKHN0cm9rZVdpZHRoLCBzdHJva2VDb2xvcikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKQogICAgICAgICAgICBhZGRTdGF0ZSgKICAgICAgICAgICAgICAgIGludEFycmF5T2YoYW5kcm9pZC5SLmF0dHIuc3RhdGVfc2VsZWN0ZWQpLAogICAgICAgICAgICAgICAgcm91bmRlZENvbG9yKHByZXNzZWRDb2xvciwgcmFkaXVzLCB0cnVlLCBmYWxzZSkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIHNldFN0cm9rZShzdHJva2VXaWR0aCwgc3Ryb2tlQ29sb3IpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICAgICAgYWRkU3RhdGUoaW50QXJyYXlPZigpLCBvcGFxdWVSb3VuZGVkU3Ryb2tlKGRlZmF1bHRDb2xvciwgcmFkaXVzLCBzdHJva2VXaWR0aCwgc3Ryb2tlQ29sb3IpKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gbG9hZFBhbmVsQml0bWFwKHBhdGg6IFN0cmluZz8pOiBCaXRtYXA/IHsKICAgICAgICBpZiAocGF0aC5pc051bGxPckJsYW5rKCkgfHwgcGF0aC5zdGFydHNXaXRoKCJodHRwIiwgaWdub3JlQ2FzZSA9IHRydWUpKSB7CiAgICAgICAgICAgIHBhbmVsQml0bWFwS2V5ID0gbnVsbAogICAgICAgICAgICBwYW5lbEJpdG1hcCA9IG51bGwKICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICB9CiAgICAgICAgdmFsIGZpbGUgPSBGaWxlKHBhdGgpCiAgICAgICAgaWYgKCFmaWxlLmV4aXN0cygpKSB7CiAgICAgICAgICAgIHBhbmVsQml0bWFwS2V5ID0gbnVsbAogICAgICAgICAgICBwYW5lbEJpdG1hcCA9IG51bGwKICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICB9CiAgICAgICAgdmFsIGtleSA9ICIke2ZpbGUuYWJzb2x1dGVQYXRofToke2ZpbGUubGVuZ3RoKCl9OiR7ZmlsZS5sYXN0TW9kaWZpZWQoKX0iCiAgICAgICAgcGFuZWxCaXRtYXA/LnRha2VJZiB7IHBhbmVsQml0bWFwS2V5ID09IGtleSAmJiAhaXQuaXNSZWN5Y2xlZCB9Py5sZXQgeyByZXR1cm4gaXQgfQogICAgICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBCaXRtYXBVdGlscy5kZWNvZGVCaXRtYXAoZmlsZS5hYnNvbHV0ZVBhdGgsIDEwODAsIDEwODApCiAgICAgICAgfS5nZXRPck51bGwoKT8uYWxzbyB7CiAgICAgICAgICAgIHBhbmVsQml0bWFwS2V5ID0ga2V5CiAgICAgICAgICAgIHBhbmVsQml0bWFwID0gaXQKICAgICAgICB9CiAgICB9CgogICAgZnVuIHBhbmVsQm9yZGVyQ29sb3IoY29udGV4dDogQ29udGV4dCk6IEludD8gewogICAgICAgIHZhbCBrZXkgPSBpZiAoQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSkgUHJlZmVyS2V5LnBhbmVsQm9yZGVyQ29sb3JOIGVsc2UgUHJlZmVyS2V5LnBhbmVsQm9yZGVyQ29sb3IKICAgICAgICB2YWwgdmFsdWUgPSBjb250ZXh0LmdldFByZWZTdHJpbmcoa2V5KT8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0gPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgeyBhcHBseVBhbmVsQm9yZGVyQWxwaGEoY29udGV4dCwgdmFsdWUudG9Db2xvckludCgpKSB9LmdldE9yTnVsbCgpCiAgICB9CgogICAgZnVuIHBhbmVsQm9yZGVyQWxwaGEoY29udGV4dDogQ29udGV4dCk6IEludCB7CiAgICAgICAgdmFsIGtleSA9IGlmIChBcHBDb25maWcuaXNOaWdodFRoZW1lKSBQcmVmZXJLZXkucGFuZWxCb3JkZXJBbHBoYU4gZWxzZSBQcmVmZXJLZXkucGFuZWxCb3JkZXJBbHBoYQogICAgICAgIHJldHVybiBjb250ZXh0LmdldFByZWZJbnQoa2V5LCAxMDApLmNvZXJjZUluKDAsIDEwMCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhcHBseVBhbmVsQm9yZGVyQWxwaGEoY29udGV4dDogQ29udGV4dCwgY29sb3I6IEludCk6IEludCB7CiAgICAgICAgdmFsIGFscGhhID0gcGFuZWxCb3JkZXJBbHBoYShjb250ZXh0KSAqIDI1NSAvIDEwMAogICAgICAgIHJldHVybiBDb2xvclV0aWxzLnNldEFscGhhQ29tcG9uZW50KGNvbG9yLCBhbHBoYS5jb2VyY2VJbigwLCAyNTUpKQogICAgfQoKICAgIGNsYXNzIFJvdW5kZWRCaXRtYXBEcmF3YWJsZSgKICAgICAgICBwcml2YXRlIHZhbCBiaXRtYXA6IEJpdG1hcCwKICAgICAgICBwcml2YXRlIHZhbCByYWRpdXM6IEZsb2F0LAogICAgICAgIHByaXZhdGUgdmFsIGZpdEluc2lkZTogQm9vbGVhbiwKICAgICAgICBhbHBoYU11bHRpcGxpZXI6IEZsb2F0ID0gMWYKICAgICkgOiBEcmF3YWJsZSgpIHsKCiAgICAgICAgcHJpdmF0ZSB2YWwgcGFpbnQgPSBQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpLmFwcGx5IHsKICAgICAgICAgICAgc2hhZGVyID0gQml0bWFwU2hhZGVyKGJpdG1hcCwgU2hhZGVyLlRpbGVNb2RlLkNMQU1QLCBTaGFkZXIuVGlsZU1vZGUuQ0xBTVApCiAgICAgICAgICAgIGFscGhhID0gKGxheW91dEFscGhhKCkgKiBhbHBoYU11bHRpcGxpZXIuY29lcmNlSW4oMWYsIDRmKSAqIDI1NSkudG9JbnQoKS5jb2VyY2VJbigwLCAyNTUpCiAgICAgICAgfQogICAgICAgIHByaXZhdGUgdmFsIHJlY3QgPSBSZWN0RigpCiAgICAgICAgcHJpdmF0ZSB2YWwgbWF0cml4ID0gTWF0cml4KCkKCiAgICAgICAgb3ZlcnJpZGUgZnVuIGRyYXcoY2FudmFzOiBDYW52YXMpIHsKICAgICAgICAgICAgdmFsIGJvdW5kcyA9IGJvdW5kcwogICAgICAgICAgICBpZiAoYm91bmRzLmlzRW1wdHkpIHJldHVybgogICAgICAgICAgICByZWN0LnNldChib3VuZHMpCiAgICAgICAgICAgIHZhbCBzY2FsZSA9IGlmIChmaXRJbnNpZGUpIHsKICAgICAgICAgICAgICAgIG1pbk9mKGJvdW5kcy53aWR0aCgpIC8gYml0bWFwLndpZHRoLnRvRmxvYXQoKSwgYm91bmRzLmhlaWdodCgpIC8gYml0bWFwLmhlaWdodC50b0Zsb2F0KCkpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBtYXhPZihib3VuZHMud2lkdGgoKSAvIGJpdG1hcC53aWR0aC50b0Zsb2F0KCksIGJvdW5kcy5oZWlnaHQoKSAvIGJpdG1hcC5oZWlnaHQudG9GbG9hdCgpKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBkeCA9IGJvdW5kcy5sZWZ0ICsgKGJvdW5kcy53aWR0aCgpIC0gYml0bWFwLndpZHRoICogc2NhbGUpIC8gMmYKICAgICAgICAgICAgdmFsIGR5ID0gYm91bmRzLnRvcCArIChib3VuZHMuaGVpZ2h0KCkgLSBiaXRtYXAuaGVpZ2h0ICogc2NhbGUpIC8gMmYKICAgICAgICAgICAgbWF0cml4LnJlc2V0KCkKICAgICAgICAgICAgbWF0cml4LnNldFNjYWxlKHNjYWxlLCBzY2FsZSkKICAgICAgICAgICAgbWF0cml4LnBvc3RUcmFuc2xhdGUoZHgsIGR5KQogICAgICAgICAgICBwYWludC5zaGFkZXI/LnNldExvY2FsTWF0cml4KG1hdHJpeCkKICAgICAgICAgICAgY2FudmFzLmRyYXdSb3VuZFJlY3QocmVjdCwgcmFkaXVzLCByYWRpdXMsIHBhaW50KQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIHNldEFscGhhKGFscGhhOiBJbnQpIHsKICAgICAgICAgICAgcGFpbnQuYWxwaGEgPSBhbHBoYQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIHNldENvbG9yRmlsdGVyKGNvbG9yRmlsdGVyOiBDb2xvckZpbHRlcj8pIHsKICAgICAgICAgICAgcGFpbnQuY29sb3JGaWx0ZXIgPSBjb2xvckZpbHRlcgogICAgICAgIH0KCiAgICAgICAgQERlcHJlY2F0ZWQoIkRlcHJlY2F0ZWQgaW4gSmF2YSIpCiAgICAgICAgb3ZlcnJpZGUgZnVuIGdldE9wYWNpdHkoKTogSW50ID0gUGl4ZWxGb3JtYXQuVFJBTlNMVUNFTlQKICAgIH0KCiAgICBwcml2YXRlIGNsYXNzIFBhbmVsSW5zZXRTdHJva2VEcmF3YWJsZSgKICAgICAgICBjb2xvcjogSW50LAogICAgICAgIHByaXZhdGUgdmFsIHJhZGl1czogRmxvYXQsCiAgICAgICAgcHJpdmF0ZSB2YWwgcGFuZWxJbWFnZTogRHJhd2FibGU/LAogICAgICAgIHN0cm9rZUNvbG9yOiBJbnQ/CiAgICApIDogRHJhd2FibGUoKSB7CgogICAgICAgIHByaXZhdGUgdmFsIGZpbGxQYWludCA9IFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykuYXBwbHkgewogICAgICAgICAgICBzdHlsZSA9IFBhaW50LlN0eWxlLkZJTEwKICAgICAgICAgICAgdGhpcy5jb2xvciA9IGNvbG9yCiAgICAgICAgfQogICAgICAgIHByaXZhdGUgdmFsIHN0cm9rZVBhaW50ID0gc3Ryb2tlQ29sb3I/LmxldCB7CiAgICAgICAgICAgIFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykuYXBwbHkgewogICAgICAgICAgICAgICAgc3R5bGUgPSBQYWludC5TdHlsZS5TVFJPS0UKICAgICAgICAgICAgICAgIHN0cm9rZVdpZHRoID0gMWYKICAgICAgICAgICAgICAgIHRoaXMuY29sb3IgPSBpdAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHByaXZhdGUgdmFsIHJlY3QgPSBSZWN0RigpCgogICAgICAgIG92ZXJyaWRlIGZ1biBkcmF3KGNhbnZhczogQ2FudmFzKSB7CiAgICAgICAgICAgIHZhbCBib3VuZHMgPSBib3VuZHMKICAgICAgICAgICAgaWYgKGJvdW5kcy5pc0VtcHR5KSByZXR1cm4KICAgICAgICAgICAgdmFsIHN0cm9rZUluc2V0ID0gMC41ZgogICAgICAgICAgICByZWN0LnNldCgKICAgICAgICAgICAgICAgIGJvdW5kcy5sZWZ0ICsgc3Ryb2tlSW5zZXQsCiAgICAgICAgICAgICAgICBib3VuZHMudG9wICsgc3Ryb2tlSW5zZXQsCiAgICAgICAgICAgICAgICBib3VuZHMucmlnaHQgLSBzdHJva2VJbnNldCwKICAgICAgICAgICAgICAgIGJvdW5kcy5ib3R0b20gLSBzdHJva2VJbnNldAogICAgICAgICAgICApCiAgICAgICAgICAgIGNhbnZhcy5kcmF3Um91bmRSZWN0KHJlY3QsIHJhZGl1cywgcmFkaXVzLCBmaWxsUGFpbnQpCiAgICAgICAgICAgIHBhbmVsSW1hZ2U/LmxldCB7CiAgICAgICAgICAgICAgICBpdC5ib3VuZHMgPSBib3VuZHMKICAgICAgICAgICAgICAgIGl0LmRyYXcoY2FudmFzKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHN0cm9rZVBhaW50Py5sZXQgewogICAgICAgICAgICAgICAgY2FudmFzLmRyYXdSb3VuZFJlY3QocmVjdCwgcmFkaXVzLCByYWRpdXMsIGl0KQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gc2V0QWxwaGEoYWxwaGE6IEludCkgewogICAgICAgICAgICBmaWxsUGFpbnQuYWxwaGEgPSBhbHBoYQogICAgICAgICAgICBzdHJva2VQYWludD8uYWxwaGEgPSBhbHBoYQogICAgICAgICAgICBwYW5lbEltYWdlPy5hbHBoYSA9IGFscGhhCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gc2V0Q29sb3JGaWx0ZXIoY29sb3JGaWx0ZXI6IENvbG9yRmlsdGVyPykgewogICAgICAgICAgICBmaWxsUGFpbnQuY29sb3JGaWx0ZXIgPSBjb2xvckZpbHRlcgogICAgICAgICAgICBzdHJva2VQYWludD8uY29sb3JGaWx0ZXIgPSBjb2xvckZpbHRlcgogICAgICAgICAgICBwYW5lbEltYWdlPy5jb2xvckZpbHRlciA9IGNvbG9yRmlsdGVyCiAgICAgICAgfQoKICAgICAgICBARGVwcmVjYXRlZCgiRGVwcmVjYXRlZCBpbiBKYXZhIikKICAgICAgICBvdmVycmlkZSBmdW4gZ2V0T3BhY2l0eSgpOiBJbnQgPSBQaXhlbEZvcm1hdC5UUkFOU0xVQ0VOVAogICAgfQp9Cg==
+package io.legado.app.lib.theme
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.BitmapShader
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.ColorFilter
+import android.graphics.Matrix
+import android.graphics.Paint
+import android.graphics.PixelFormat
+import android.graphics.RectF
+import android.graphics.Shader
+import android.graphics.drawable.Drawable
+import android.graphics.drawable.GradientDrawable
+import android.graphics.drawable.LayerDrawable
+import android.graphics.drawable.StateListDrawable
+import androidx.core.graphics.ColorUtils
+import androidx.core.graphics.toColorInt
+import io.legado.app.R
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.ThemeConfig
+import io.legado.app.utils.BitmapUtils
+import io.legado.app.utils.dpToPx
+import io.legado.app.utils.getPrefInt
+import io.legado.app.utils.getPrefString
+import splitties.init.appCtx
+import java.io.File
+
+object UiCorner {
+
+    private var panelBitmapKey: String? = null
+    private var panelBitmap: Bitmap? = null
+
+    fun scale(): Float {
+        return AppConfig.uiCornerScale.coerceIn(0f, 3f)
+    }
+
+    fun panelRadius(context: Context): Float {
+        return context.resources.getDimension(R.dimen.ui_panel_radius) * scale()
+    }
+
+    fun actionRadius(context: Context): Float {
+        return context.resources.getDimension(R.dimen.ui_action_radius) * scale()
+    }
+
+    fun scaledDp(value: Float): Float {
+        return value.dpToPx() * scale()
+    }
+
+    fun searchRadius(value: Float): Float {
+        return if (AppConfig.uiCornerSearchFollow) {
+            scaledDp(value)
+        } else {
+            value.dpToPx()
+        }
+    }
+
+    fun replyRadius(value: Float): Float {
+        return if (AppConfig.uiCornerReplyFollow) {
+            scaledDp(value)
+        } else {
+            value.dpToPx()
+        }
+    }
+
+    fun effectMode(): String = "solid"
+
+    fun layoutAlpha(): Float {
+        return AppConfig.uiLayoutAlpha.coerceIn(0, 100) / 100f
+    }
+
+    fun surfaceColor(color: Int, pressed: Boolean = false): Int {
+        val alpha = (layoutAlpha() + if (pressed) 0.08f else 0f).coerceIn(0f, 1f)
+        return ColorUtils.setAlphaComponent(color, (alpha * 255).toInt())
+    }
+
+    fun effectStrokeColor(color: Int): Int {
+        val base = if (ColorUtils.calculateLuminance(color) > 0.5) Color.BLACK else Color.WHITE
+        val alpha = 0.10f
+        return ColorUtils.setAlphaComponent(base, (alpha.coerceIn(0f, 0.5f) * 255).toInt())
+    }
+
+    private fun roundedColor(color: Int, radius: Float, pressed: Boolean, transparent: Boolean): GradientDrawable {
+        return GradientDrawable().apply {
+            shape = GradientDrawable.RECTANGLE
+            cornerRadius = radius
+            setColor(if (transparent) surfaceColor(color, pressed) else color)
+        }
+    }
+
+    fun rounded(color: Int, radius: Float): GradientDrawable {
+        return roundedColor(color, radius, false, true)
+    }
+
+    fun opaqueRounded(color: Int, radius: Float): GradientDrawable {
+        return roundedColor(color, radius, false, false)
+    }
+
+    fun panelRounded(context: Context, color: Int, radius: Float): Drawable {
+        val border = panelBorderColor(context)
+        val base = if (border != null) {
+            roundedStroke(color, radius, 1.dpToPx(), border)
+        } else {
+            rounded(color, radius)
+        }
+        val image = panelImageDrawable(context, radius)
+        if (image == null) {
+            return base
+        }
+        if (border == null) {
+            return LayerDrawable(arrayOf(base, image))
+        }
+        return LayerDrawable(
+            arrayOf(
+                base,
+                image,
+                strokeOnly(radius, 1.dpToPx(), border)
+            )
+        )
+    }
+
+    fun panelRoundedStroke(
+        context: Context,
+        color: Int,
+        radius: Float,
+        strokeWidth: Int,
+        strokeColor: Int
+    ): Drawable {
+        val border = applyPanelBorderAlpha(context, strokeColor)
+        val base = roundedStroke(color, radius, strokeWidth, border)
+        val image = panelImageDrawable(context, radius) ?: return base
+        return LayerDrawable(arrayOf(base, image, strokeOnly(radius, strokeWidth, border)))
+    }
+
+    fun panelInsetStrokeDrawable(
+        context: Context,
+        color: Int,
+        radius: Float
+    ): Drawable {
+        return PanelInsetStrokeDrawable(
+            color = surfaceColor(color),
+            radius = radius,
+            panelImage = panelImageDrawable(context, radius),
+            strokeColor = panelBorderColor(context)
+        )
+    }
+
+    fun panelImageDrawable(
+        context: Context,
+        radius: Float,
+        alphaMultiplier: Float = 1f
+    ): Drawable? {
+        val path = context.getPrefString(
+            if (AppConfig.isNightTheme) PreferKey.panelBgImageN else PreferKey.panelBgImage
+        )
+        val bitmap = loadPanelBitmap(path) ?: return null
+        val mode = context.getPrefString(
+            if (AppConfig.isNightTheme) PreferKey.panelBgScaleTypeN else PreferKey.panelBgScaleType
+        ) ?: ThemeConfig.PANEL_BG_CROP
+        return RoundedBitmapDrawable(
+            bitmap = bitmap,
+            radius = radius,
+            fitInside = mode == ThemeConfig.PANEL_BG_FIT,
+            alphaMultiplier = alphaMultiplier
+        )
+    }
+
+    fun warmPanelBitmap(context: Context = appCtx) {
+        val path = context.getPrefString(
+            if (AppConfig.isNightTheme) PreferKey.panelBgImageN else PreferKey.panelBgImage
+        )
+        loadPanelBitmap(path)
+    }
+
+    fun roundedStroke(color: Int, radius: Float, strokeWidth: Int, strokeColor: Int): GradientDrawable {
+        return rounded(color, radius).apply {
+            setStroke(strokeWidth, strokeColor)
+        }
+    }
+
+    fun strokeOnly(radius: Float, strokeWidth: Int, strokeColor: Int): GradientDrawable {
+        return GradientDrawable().apply {
+            shape = GradientDrawable.RECTANGLE
+            cornerRadius = radius
+            setColor(Color.TRANSPARENT)
+            setStroke(strokeWidth, strokeColor)
+        }
+    }
+
+    fun opaqueRoundedStroke(color: Int, radius: Float, strokeWidth: Int, strokeColor: Int): GradientDrawable {
+        return opaqueRounded(color, radius).apply {
+            setStroke(strokeWidth, strokeColor)
+        }
+    }
+
+    fun actionSelector(defaultColor: Int, pressedColor: Int, radius: Float): StateListDrawable {
+        return StateListDrawable().apply {
+            addState(intArrayOf(android.R.attr.state_pressed), roundedColor(pressedColor, radius, true, false))
+            addState(intArrayOf(android.R.attr.state_selected), roundedColor(pressedColor, radius, true, false))
+            addState(intArrayOf(), opaqueRounded(defaultColor, radius))
+        }
+    }
+
+    fun actionStrokeSelector(
+        defaultColor: Int,
+        pressedColor: Int,
+        radius: Float,
+        strokeWidth: Int,
+        strokeColor: Int
+    ): StateListDrawable {
+        return StateListDrawable().apply {
+            addState(
+                intArrayOf(android.R.attr.state_pressed),
+                roundedColor(pressedColor, radius, true, false).apply {
+                    setStroke(strokeWidth, strokeColor)
+                }
+            )
+            addState(
+                intArrayOf(android.R.attr.state_selected),
+                roundedColor(pressedColor, radius, true, false).apply {
+                    setStroke(strokeWidth, strokeColor)
+                }
+            )
+            addState(intArrayOf(), opaqueRoundedStroke(defaultColor, radius, strokeWidth, strokeColor))
+        }
+    }
+
+    fun loadPanelBitmap(path: String?): Bitmap? {
+        if (path.isNullOrBlank() || path.startsWith("http", ignoreCase = true)) {
+            panelBitmapKey = null
+            panelBitmap = null
+            return null
+        }
+        val file = File(path)
+        if (!file.exists()) {
+            panelBitmapKey = null
+            panelBitmap = null
+            return null
+        }
+        val key = "${file.absolutePath}:${file.length()}:${file.lastModified()}"
+        panelBitmap?.takeIf { panelBitmapKey == key && !it.isRecycled }?.let { return it }
+        return kotlin.runCatching {
+            BitmapUtils.decodeBitmap(file.absolutePath, 1080, 1080)
+        }.getOrNull()?.also {
+            panelBitmapKey = key
+            panelBitmap = it
+        }
+    }
+
+    fun panelBorderColor(context: Context): Int? {
+        val key = if (AppConfig.isNightTheme) PreferKey.panelBorderColorN else PreferKey.panelBorderColor
+        val value = context.getPrefString(key)?.takeIf { it.isNotBlank() } ?: return null
+        return runCatching { applyPanelBorderAlpha(context, value.toColorInt()) }.getOrNull()
+    }
+
+    fun panelBorderAlpha(context: Context): Int {
+        val key = if (AppConfig.isNightTheme) PreferKey.panelBorderAlphaN else PreferKey.panelBorderAlpha
+        return context.getPrefInt(key, 100).coerceIn(0, 100)
+    }
+
+    private fun applyPanelBorderAlpha(context: Context, color: Int): Int {
+        val alpha = panelBorderAlpha(context) * 255 / 100
+        return ColorUtils.setAlphaComponent(color, alpha.coerceIn(0, 255))
+    }
+
+    class RoundedBitmapDrawable(
+        private val bitmap: Bitmap,
+        private val radius: Float,
+        private val fitInside: Boolean,
+        alphaMultiplier: Float = 1f
+    ) : Drawable() {
+
+        private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            shader = BitmapShader(bitmap, Shader.TileMode.CLAMP, Shader.TileMode.CLAMP)
+            alpha = (layoutAlpha() * alphaMultiplier.coerceIn(1f, 4f) * 255).toInt().coerceIn(0, 255)
+        }
+        private val rect = RectF()
+        private val matrix = Matrix()
+
+        override fun draw(canvas: Canvas) {
+            val bounds = bounds
+            if (bounds.isEmpty) return
+            rect.set(bounds)
+            val scale = if (fitInside) {
+                minOf(bounds.width() / bitmap.width.toFloat(), bounds.height() / bitmap.height.toFloat())
+            } else {
+                maxOf(bounds.width() / bitmap.width.toFloat(), bounds.height() / bitmap.height.toFloat())
+            }
+            val dx = bounds.left + (bounds.width() - bitmap.width * scale) / 2f
+            val dy = bounds.top + (bounds.height() - bitmap.height * scale) / 2f
+            matrix.reset()
+            matrix.setScale(scale, scale)
+            matrix.postTranslate(dx, dy)
+            paint.shader?.setLocalMatrix(matrix)
+            canvas.drawRoundRect(rect, radius, radius, paint)
+        }
+
+        override fun setAlpha(alpha: Int) {
+            paint.alpha = alpha
+        }
+
+        override fun setColorFilter(colorFilter: ColorFilter?) {
+            paint.colorFilter = colorFilter
+        }
+
+        @Deprecated("Deprecated in Java")
+        override fun getOpacity(): Int = PixelFormat.TRANSLUCENT
+    }
+
+    private class PanelInsetStrokeDrawable(
+        color: Int,
+        private val radius: Float,
+        private val panelImage: Drawable?,
+        strokeColor: Int?
+    ) : Drawable() {
+
+        private val fillPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            style = Paint.Style.FILL
+            this.color = color
+        }
+        private val strokePaint = strokeColor?.let {
+            Paint(Paint.ANTI_ALIAS_FLAG).apply {
+                style = Paint.Style.STROKE
+                strokeWidth = 1f
+                this.color = it
+            }
+        }
+        private val rect = RectF()
+
+        override fun draw(canvas: Canvas) {
+            val bounds = bounds
+            if (bounds.isEmpty) return
+            val strokeInset = 0.5f
+            rect.set(
+                bounds.left + strokeInset,
+                bounds.top + strokeInset,
+                bounds.right - strokeInset,
+                bounds.bottom - strokeInset
+            )
+            canvas.drawRoundRect(rect, radius, radius, fillPaint)
+            panelImage?.let {
+                it.bounds = bounds
+                it.draw(canvas)
+            }
+            strokePaint?.let {
+                canvas.drawRoundRect(rect, radius, radius, it)
+            }
+        }
+
+        override fun setAlpha(alpha: Int) {
+            fillPaint.alpha = alpha
+            strokePaint?.alpha = alpha
+            panelImage?.alpha = alpha
+        }
+
+        override fun setColorFilter(colorFilter: ColorFilter?) {
+            fillPaint.colorFilter = colorFilter
+            strokePaint?.colorFilter = colorFilter
+            panelImage?.colorFilter = colorFilter
+        }
+
+        @Deprecated("Deprecated in Java")
+        override fun getOpacity(): Int = PixelFormat.TRANSLUCENT
+    }
+}

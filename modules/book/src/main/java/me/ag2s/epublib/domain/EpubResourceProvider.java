@@ -1,1 +1,37 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbTsKCmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC56aXAuWmlwRW50cnlXcmFwcGVyOwppbXBvcnQgbWUuYWcycy5lcHVibGliLnV0aWwuemlwLlppcEZpbGVXcmFwcGVyOwoKLyoqCiAqIEBhdXRob3IgamFrZQogKi8KcHVibGljIGNsYXNzIEVwdWJSZXNvdXJjZVByb3ZpZGVyIGltcGxlbWVudHMgTGF6eVJlc291cmNlUHJvdmlkZXIgewoKCiAgICBwcml2YXRlIGZpbmFsIFppcEZpbGVXcmFwcGVyIHppcEZpbGVXcmFwcGVyOwoKCiAgICBwdWJsaWMgRXB1YlJlc291cmNlUHJvdmlkZXIoWmlwRmlsZVdyYXBwZXIgemlwRmlsZVdyYXBwZXIpIHsKICAgICAgICB0aGlzLnppcEZpbGVXcmFwcGVyID0gemlwRmlsZVdyYXBwZXI7CiAgICB9CgoKICAgIEBPdmVycmlkZQogICAgcHVibGljIElucHV0U3RyZWFtIGdldFJlc291cmNlU3RyZWFtKEBOb25OdWxsIFN0cmluZyBocmVmKSB0aHJvd3MgSU9FeGNlcHRpb24gewoKICAgICAgICAvL1ppcEZpbGUgemlwRmlsZSA9IG5ldyBaaXBGaWxlKGVwdWJGaWxlbmFtZSk7CiAgICAgICAgWmlwRW50cnlXcmFwcGVyIHppcEVudHJ5ID0gemlwRmlsZVdyYXBwZXIuZ2V0RW50cnkoaHJlZik7CiAgICAgICAgaWYgKHppcEVudHJ5ID09IG51bGwpIHsKICAgICAgICAgICAgLy96aXBGaWxlLmNsb3NlKCk7CiAgICAgICAgICAgIHRocm93IG5ldyBJbGxlZ2FsU3RhdGVFeGNlcHRpb24oCiAgICAgICAgICAgICAgICAgICAgIkNhbm5vdCBmaW5kIGVudHJ5ICIgKyBocmVmICsgIiBpbiBlcHViIGZpbGUgIiArIHppcEZpbGVXcmFwcGVyKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG5ldyBSZXNvdXJjZUlucHV0U3RyZWFtKHppcEZpbGVXcmFwcGVyLmdldElucHV0U3RyZWFtKHppcEVudHJ5KSk7CiAgICB9Cn0K
+package me.ag2s.epublib.domain;
+
+import androidx.annotation.NonNull;
+
+import java.io.IOException;
+import java.io.InputStream;
+
+import me.ag2s.epublib.util.zip.ZipEntryWrapper;
+import me.ag2s.epublib.util.zip.ZipFileWrapper;
+
+/**
+ * @author jake
+ */
+public class EpubResourceProvider implements LazyResourceProvider {
+
+
+    private final ZipFileWrapper zipFileWrapper;
+
+
+    public EpubResourceProvider(ZipFileWrapper zipFileWrapper) {
+        this.zipFileWrapper = zipFileWrapper;
+    }
+
+
+    @Override
+    public InputStream getResourceStream(@NonNull String href) throws IOException {
+
+        //ZipFile zipFile = new ZipFile(epubFilename);
+        ZipEntryWrapper zipEntry = zipFileWrapper.getEntry(href);
+        if (zipEntry == null) {
+            //zipFile.close();
+            throw new IllegalStateException(
+                    "Cannot find entry " + href + " in epub file " + zipFileWrapper);
+        }
+        return new ResourceInputStream(zipFileWrapper.getInputStream(zipEntry));
+    }
+}

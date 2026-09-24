@@ -1,1 +1,364 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGFsb3VkCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXJhY3RlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmFpLkFpUmVhZEFsb3VkUm9sZVNlcnZpY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5yZWFkYWxvdWQuc3BlZWNoLlNwZWVjaFJvdXRlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGFsb3VkLnNwZWVjaC5TcGVlY2hSb3V0ZVNhbml0aXplcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5lbnRpdGllcy5SZWFkQWxvdWRDdWUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuVGV4dENoYXB0ZXIKCmRhdGEgY2xhc3MgUmVhZEFsb3VkU3BlZWNoUGxhbigKICAgIHZhbCBjdWVzOiBMaXN0PFJlYWRBbG91ZEN1ZT4sCiAgICB2YWwgcm91dGVzOiBMaXN0PFNwZWVjaFJvdXRlPz4sCiAgICB2YWwgaXRlbXM6IExpc3Q8UmVhZEFsb3VkU3BlZWNoUGxhbkl0ZW0+CikKCmRhdGEgY2xhc3MgUmVhZEFsb3VkU3BlZWNoUGxhbkl0ZW0oCiAgICB2YWwgaW5kZXg6IEludCwKICAgIHZhbCBjdWU6IFJlYWRBbG91ZEN1ZSwKICAgIHZhbCByb3V0ZTogU3BlZWNoUm91dGU/LAogICAgdmFsIHJvbGVUeXBlOiBTdHJpbmcsCiAgICB2YWwgY2hhcmFjdGVySWQ6IExvbmcsCiAgICB2YWwgY2hhcmFjdGVyTmFtZTogU3RyaW5nLAogICAgdmFsIGF2YXRhcjogU3RyaW5nLAogICAgdmFsIGVtb3Rpb25OYW1lOiBTdHJpbmcsCiAgICB2YWwgcm9sZUxldmVsOiBJbnQgPSBCb29rQ2hhcmFjdGVyLlJPTEVfTk9STUFMLAogICAgdmFsIGxlZnRTaWRlOiBCb29sZWFuLAogICAgdmFsIG5hcnJhdG9yOiBCb29sZWFuLAogICAgdmFsIHNvdXJjZUN1ZUluZGV4OiBJbnQsCiAgICB2YWwgc291cmNlU3RhcnQ6IEludCwKICAgIHZhbCBzb3VyY2VFbmQ6IEludAopCgpvYmplY3QgUmVhZEFsb3VkU3BlZWNoUGxhbm5lciB7CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTE9DQUxfRElBTE9HVUVfQ1VFX0dBUCA9IDIKCiAgICBmdW4gcGxhbktleSgKICAgICAgICBib29rVXJsOiBTdHJpbmc/LAogICAgICAgIGNoYXB0ZXI6IFRleHRDaGFwdGVyPywKICAgICAgICBjdWVzOiBMaXN0PFJlYWRBbG91ZEN1ZT4sCiAgICAgICAgcm9sZUNhY2hlS2V5OiBTdHJpbmc/ID0gbnVsbAogICAgKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gYnVpbGRTdHJpbmcgewogICAgICAgICAgICBhcHBlbmQoYm9va1VybC5vckVtcHR5KCkpCiAgICAgICAgICAgIGFwcGVuZCgnfCcpCiAgICAgICAgICAgIGFwcGVuZChjaGFwdGVyPy5jaGFwdGVyPy5pbmRleCA/OiAtMSkKICAgICAgICAgICAgYXBwZW5kKCd8JykKICAgICAgICAgICAgYXBwZW5kKGNoYXB0ZXI/LmNoYXB0ZXI/LnVybC5vckVtcHR5KCkpCiAgICAgICAgICAgIGFwcGVuZCgnfCcpCiAgICAgICAgICAgIGFwcGVuZChjdWVzLnNpemUpCiAgICAgICAgICAgIGFwcGVuZCgnfCcpCiAgICAgICAgICAgIGFwcGVuZChjdWVzLmZpcnN0T3JOdWxsKCk/LmtleS5vckVtcHR5KCkpCiAgICAgICAgICAgIGFwcGVuZCgnfCcpCiAgICAgICAgICAgIGFwcGVuZChjdWVzLmxhc3RPck51bGwoKT8ua2V5Lm9yRW1wdHkoKSkKICAgICAgICAgICAgYXBwZW5kKCd8JykKICAgICAgICAgICAgYXBwZW5kKGN1ZXMuc3VtT2YgeyBpdC50ZXh0Lmxlbmd0aCB9KQogICAgICAgICAgICBhcHBlbmQoJ3wnKQogICAgICAgICAgICBhcHBlbmQocm9sZUNhY2hlS2V5Lm9yRW1wdHkoKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGJ1aWxkKAogICAgICAgIGJvb2tVcmw6IFN0cmluZz8sCiAgICAgICAgY2hhcHRlcjogVGV4dENoYXB0ZXIsCiAgICAgICAgYmFzZUN1ZXM6IExpc3Q8UmVhZEFsb3VkQ3VlPiwKICAgICAgICBtdWx0aVJvbGVFbmFibGVkOiBCb29sZWFuLAogICAgICAgIHJvbGVDYWNoZUtleTogU3RyaW5nPyA9IG51bGwKICAgICk6IFJlYWRBbG91ZFNwZWVjaFBsYW4gewogICAgICAgIGlmIChiYXNlQ3Vlcy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgcmV0dXJuIFJlYWRBbG91ZFNwZWVjaFBsYW4oZW1wdHlMaXN0KCksIGVtcHR5TGlzdCgpLCBlbXB0eUxpc3QoKSkKICAgICAgICB9CiAgICAgICAgaWYgKCFtdWx0aVJvbGVFbmFibGVkIHx8IGJvb2tVcmwuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgIHZhbCBpdGVtcyA9IGJhc2VDdWVzLm1hcEluZGV4ZWQgeyBpbmRleCwgY3VlIC0+CiAgICAgICAgICAgICAgICBSZWFkQWxvdWRTcGVlY2hQbGFuSXRlbSgKICAgICAgICAgICAgICAgICAgICBpbmRleCA9IGluZGV4LAogICAgICAgICAgICAgICAgICAgIGN1ZSA9IGN1ZS5jb3B5KGluZGV4ID0gaW5kZXgpLAogICAgICAgICAgICAgICAgICAgIHJvdXRlID0gbnVsbCwKICAgICAgICAgICAgICAgICAgICByb2xlVHlwZSA9ICJuYXJyYXRvciIsCiAgICAgICAgICAgICAgICAgICAgY2hhcmFjdGVySWQgPSAwTCwKICAgICAgICAgICAgICAgICAgICBjaGFyYWN0ZXJOYW1lID0gIuaXgeeZvSIsCiAgICAgICAgICAgICAgICAgICAgYXZhdGFyID0gIiIsCiAgICAgICAgICAgICAgICAgICAgZW1vdGlvbk5hbWUgPSAiIiwKICAgICAgICAgICAgICAgICAgICByb2xlTGV2ZWwgPSBCb29rQ2hhcmFjdGVyLlJPTEVfTk9STUFMLAogICAgICAgICAgICAgICAgICAgIGxlZnRTaWRlID0gZmFsc2UsCiAgICAgICAgICAgICAgICAgICAgbmFycmF0b3IgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgIHNvdXJjZUN1ZUluZGV4ID0gY3VlLmluZGV4LAogICAgICAgICAgICAgICAgICAgIHNvdXJjZVN0YXJ0ID0gMCwKICAgICAgICAgICAgICAgICAgICBzb3VyY2VFbmQgPSBjdWUudGV4dC5sZW5ndGgKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gUmVhZEFsb3VkU3BlZWNoUGxhbigKICAgICAgICAgICAgICAgIGN1ZXMgPSBpdGVtcy5tYXAgeyBpdC5jdWUgfSwKICAgICAgICAgICAgICAgIHJvdXRlcyA9IExpc3QoaXRlbXMuc2l6ZSkgeyBudWxsIH0sCiAgICAgICAgICAgICAgICBpdGVtcyA9IGl0ZW1zCiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIHZhbCBjaGFyYWN0ZXJzID0gYXBwRGIuYm9va0NoYXJhY3RlckRhby5jaGFyYWN0ZXJzKGJvb2tVcmwpCiAgICAgICAgdmFsIGJ5SWQgPSBjaGFyYWN0ZXJzLmFzc29jaWF0ZUJ5IHsgaXQuaWQgfQogICAgICAgIHZhbCBieU5hbWUgPSBjaGFyYWN0ZXJzQnlOb3JtYWxpemVkTmFtZShjaGFyYWN0ZXJzKQogICAgICAgIHZhbCBhc3NpZ25lZFNlZ21lbnRzQnlDdWUgPSBBaVJlYWRBbG91ZFJvbGVTZXJ2aWNlLmFzc2lnbmVkU2VnbWVudHNCeUN1ZSgKICAgICAgICAgICAgYm9va1VybCA9IGJvb2tVcmwsCiAgICAgICAgICAgIGNoYXB0ZXJJbmRleCA9IGNoYXB0ZXIuY2hhcHRlci5pbmRleCwKICAgICAgICAgICAgY2FjaGVLZXkgPSByb2xlQ2FjaGVLZXkKICAgICAgICApCiAgICAgICAgdmFsIHBsYW5uZWRJdGVtcyA9IGFycmF5TGlzdE9mPFJlYWRBbG91ZFNwZWVjaFBsYW5JdGVtPigpCiAgICAgICAgYmFzZUN1ZXMuZm9yRWFjaEluZGV4ZWQgeyBjdWVJbmRleCwgY3VlIC0+CiAgICAgICAgICAgIHZhbCBiZWZvcmVTaXplID0gcGxhbm5lZEl0ZW1zLnNpemUKICAgICAgICAgICAgdmFsIHNlZ21lbnRzID0gY29tcGxldGVDdWVTZWdtZW50cygKICAgICAgICAgICAgICAgIGN1ZUluZGV4ID0gY3VlSW5kZXgsCiAgICAgICAgICAgICAgICBjdWVUZXh0ID0gY3VlLnRleHQsCiAgICAgICAgICAgICAgICByYXdTZWdtZW50cyA9IGFzc2lnbmVkU2VnbWVudHNCeUN1ZVtjdWVJbmRleF0ub3JFbXB0eSgpCiAgICAgICAgICAgICkKICAgICAgICAgICAgc2VnbWVudHMuZm9yRWFjaCB7IHNlZ21lbnQgLT4KICAgICAgICAgICAgICAgIHZhbCB0ZXh0ID0gY3VlLnRleHQuc3Vic3RyaW5nKHNlZ21lbnQuc3RhcnQsIHNlZ21lbnQuZW5kKQogICAgICAgICAgICAgICAgaWYgKHRleHQuaXNFbXB0eSgpKSByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICAgICAgdmFsIGNoYXB0ZXJQb3NpdGlvbiA9IGN1ZS5jaGFwdGVyUG9zaXRpb24gKyBzZWdtZW50LnN0YXJ0CiAgICAgICAgICAgICAgICB2YWwgcGFnZUluZGV4ID0gY2hhcHRlci5nZXRQYWdlSW5kZXhCeUNoYXJJbmRleChjaGFwdGVyUG9zaXRpb24pCiAgICAgICAgICAgICAgICAgICAgLnRha2VJZiB7IGl0ID49IDAgfQogICAgICAgICAgICAgICAgICAgID86IGN1ZS5wYWdlSW5kZXgKICAgICAgICAgICAgICAgIHZhbCBwYWdlU3RhcnRQb3MgPSAoY2hhcHRlclBvc2l0aW9uIC0gY2hhcHRlci5nZXRSZWFkTGVuZ3RoKHBhZ2VJbmRleCkpLmNvZXJjZUF0TGVhc3QoMCkKICAgICAgICAgICAgICAgIHZhbCBjaGFyYWN0ZXIgPSByZXNvbHZlQ2hhcmFjdGVyKHNlZ21lbnQsIGJ5SWQsIGJ5TmFtZSkKICAgICAgICAgICAgICAgIHZhbCBkaXNwbGF5TmFtZSA9IHdoZW4gewogICAgICAgICAgICAgICAgICAgIHNlZ21lbnQucm9sZVR5cGUgPT0gIm5hcnJhdG9yIiAtPiAi5peB55m9IgogICAgICAgICAgICAgICAgICAgIGNoYXJhY3RlciAhPSBudWxsIC0+IGNoYXJhY3Rlci5kaXNwbGF5TmFtZSgpCiAgICAgICAgICAgICAgICAgICAgc2VnbWVudC5jaGFyYWN0ZXJOYW1lLmlzTm90QmxhbmsoKSAtPiBzZWdtZW50LmNoYXJhY3Rlck5hbWUKICAgICAgICAgICAgICAgICAgICBzZWdtZW50LnJvbGVUeXBlID09ICJ0aG91Z2h0IiAtPiAi5b+D55CGIgogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gIuinkuiJsiIKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCBjaGFyYWN0ZXJJZCA9IGNoYXJhY3Rlcj8uaWQgPzogc2VnbWVudC5jaGFyYWN0ZXJJZAogICAgICAgICAgICAgICAgdmFsIHJvdXRlID0gcm91dGVGb3JTZWdtZW50KGNoYXJhY3Rlciwgc2VnbWVudCkKICAgICAgICAgICAgICAgIHZhbCBwbGFubmVkQ3VlID0gUmVhZEFsb3VkQ3VlKAogICAgICAgICAgICAgICAgICAgIGluZGV4ID0gcGxhbm5lZEl0ZW1zLnNpemUsCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9IHRleHQsCiAgICAgICAgICAgICAgICAgICAgY2hhcHRlclBvc2l0aW9uID0gY2hhcHRlclBvc2l0aW9uLAogICAgICAgICAgICAgICAgICAgIHBhZ2VJbmRleCA9IHBhZ2VJbmRleCwKICAgICAgICAgICAgICAgICAgICBwYWdlU3RhcnRQb3MgPSBwYWdlU3RhcnRQb3MsCiAgICAgICAgICAgICAgICAgICAga2V5ID0gIiR7Y3VlLmtleX06cm9sZToke3NlZ21lbnQuc3RhcnR9OiR7c2VnbWVudC5lbmR9OiR7dGV4dC5oYXNoQ29kZSgpfSIKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIHBsYW5uZWRJdGVtcyArPSBSZWFkQWxvdWRTcGVlY2hQbGFuSXRlbSgKICAgICAgICAgICAgICAgICAgICBpbmRleCA9IHBsYW5uZWRJdGVtcy5zaXplLAogICAgICAgICAgICAgICAgICAgIGN1ZSA9IHBsYW5uZWRDdWUsCiAgICAgICAgICAgICAgICAgICAgcm91dGUgPSByb3V0ZSwKICAgICAgICAgICAgICAgICAgICByb2xlVHlwZSA9IHNlZ21lbnQucm9sZVR5cGUsCiAgICAgICAgICAgICAgICAgICAgY2hhcmFjdGVySWQgPSBjaGFyYWN0ZXJJZCwKICAgICAgICAgICAgICAgICAgICBjaGFyYWN0ZXJOYW1lID0gZGlzcGxheU5hbWUsCiAgICAgICAgICAgICAgICAgICAgYXZhdGFyID0gY2hhcmFjdGVyPy5hdmF0YXIub3JFbXB0eSgpLAogICAgICAgICAgICAgICAgICAgIGVtb3Rpb25OYW1lID0gc2VnbWVudC5lbW90aW9uTmFtZS5pZkJsYW5rIHsgcm91dGU/LmVtb3Rpb25OYW1lLm9yRW1wdHkoKSB9LAogICAgICAgICAgICAgICAgICAgIHJvbGVMZXZlbCA9IGNoYXJhY3Rlcj8ucm9sZUxldmVsID86IEJvb2tDaGFyYWN0ZXIuUk9MRV9OT1JNQUwsCiAgICAgICAgICAgICAgICAgICAgbGVmdFNpZGUgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgIG5hcnJhdG9yID0gc2VnbWVudC5yb2xlVHlwZSA9PSAibmFycmF0b3IiIHx8IGRpc3BsYXlOYW1lID09ICLml4Hnmb0iLAogICAgICAgICAgICAgICAgICAgIHNvdXJjZUN1ZUluZGV4ID0gY3VlSW5kZXgsCiAgICAgICAgICAgICAgICAgICAgc291cmNlU3RhcnQgPSBzZWdtZW50LnN0YXJ0LAogICAgICAgICAgICAgICAgICAgIHNvdXJjZUVuZCA9IHNlZ21lbnQuZW5kCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHBsYW5uZWRJdGVtcy5zaXplID09IGJlZm9yZVNpemUpIHsKICAgICAgICAgICAgICAgIHZhbCBwbGFubmVkQ3VlID0gY3VlLmNvcHkoaW5kZXggPSBwbGFubmVkSXRlbXMuc2l6ZSkKICAgICAgICAgICAgICAgIHBsYW5uZWRJdGVtcyArPSBSZWFkQWxvdWRTcGVlY2hQbGFuSXRlbSgKICAgICAgICAgICAgICAgICAgICBpbmRleCA9IHBsYW5uZWRJdGVtcy5zaXplLAogICAgICAgICAgICAgICAgICAgIGN1ZSA9IHBsYW5uZWRDdWUsCiAgICAgICAgICAgICAgICAgICAgcm91dGUgPSBudWxsLAogICAgICAgICAgICAgICAgICAgIHJvbGVUeXBlID0gIm5hcnJhdG9yIiwKICAgICAgICAgICAgICAgICAgICBjaGFyYWN0ZXJJZCA9IDBMLAogICAgICAgICAgICAgICAgICAgIGNoYXJhY3Rlck5hbWUgPSAi5peB55m9IiwKICAgICAgICAgICAgICAgICAgICBhdmF0YXIgPSAiIiwKICAgICAgICAgICAgICAgICAgICBlbW90aW9uTmFtZSA9ICIiLAogICAgICAgICAgICAgICAgICAgIHJvbGVMZXZlbCA9IEJvb2tDaGFyYWN0ZXIuUk9MRV9OT1JNQUwsCiAgICAgICAgICAgICAgICAgICAgbGVmdFNpZGUgPSBmYWxzZSwKICAgICAgICAgICAgICAgICAgICBuYXJyYXRvciA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgc291cmNlQ3VlSW5kZXggPSBjdWVJbmRleCwKICAgICAgICAgICAgICAgICAgICBzb3VyY2VTdGFydCA9IDAsCiAgICAgICAgICAgICAgICAgICAgc291cmNlRW5kID0gY3VlLnRleHQubGVuZ3RoCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIGRpc3BsYXlJdGVtcyA9IGFzc2lnbkNvbnZlcnNhdGlvblNpZGVzKHBsYW5uZWRJdGVtcykKICAgICAgICByZXR1cm4gUmVhZEFsb3VkU3BlZWNoUGxhbigKICAgICAgICAgICAgY3VlcyA9IGRpc3BsYXlJdGVtcy5tYXAgeyBpdC5jdWUgfSwKICAgICAgICAgICAgcm91dGVzID0gZGlzcGxheUl0ZW1zLm1hcCB7IGl0LnJvdXRlIH0sCiAgICAgICAgICAgIGl0ZW1zID0gZGlzcGxheUl0ZW1zCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlc29sdmVDaGFyYWN0ZXIoCiAgICAgICAgc2VnbWVudDogQWlSZWFkQWxvdWRSb2xlU2VydmljZS5TZWdtZW50LAogICAgICAgIGJ5SWQ6IE1hcDxMb25nLCBCb29rQ2hhcmFjdGVyPiwKICAgICAgICBieU5hbWU6IE1hcDxTdHJpbmcsIEJvb2tDaGFyYWN0ZXI+CiAgICApOiBCb29rQ2hhcmFjdGVyPyB7CiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICBzZWdtZW50LmNoYXJhY3RlcklkID4gMEwgLT4gYnlJZFtzZWdtZW50LmNoYXJhY3RlcklkXQogICAgICAgICAgICBzZWdtZW50LmNoYXJhY3Rlck5hbWUuaXNOb3RCbGFuaygpIC0+IGJ5TmFtZVtjaGFyYWN0ZXJOYW1lS2V5KHNlZ21lbnQuY2hhcmFjdGVyTmFtZSldCiAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjaGFyYWN0ZXJzQnlOb3JtYWxpemVkTmFtZShjaGFyYWN0ZXJzOiBMaXN0PEJvb2tDaGFyYWN0ZXI+KTogTWFwPFN0cmluZywgQm9va0NoYXJhY3Rlcj4gewogICAgICAgIHZhbCByZXN1bHQgPSBsaW5rZWRNYXBPZjxTdHJpbmcsIEJvb2tDaGFyYWN0ZXI+KCkKICAgICAgICBjaGFyYWN0ZXJzLmZvckVhY2ggeyBjaGFyYWN0ZXIgLT4KICAgICAgICAgICAgbGlzdE9mKGNoYXJhY3Rlci5uYW1lLCBjaGFyYWN0ZXIuZGlzcGxheU5hbWUoKSkKICAgICAgICAgICAgICAgIC5tYXAoOjpjaGFyYWN0ZXJOYW1lS2V5KQogICAgICAgICAgICAgICAgLmZpbHRlciB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgICAgICAuZm9yRWFjaCB7IGtleSAtPiByZXN1bHQucHV0SWZBYnNlbnQoa2V5LCBjaGFyYWN0ZXIpIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgfQoKICAgIHByaXZhdGUgZnVuIGNoYXJhY3Rlck5hbWVLZXkodmFsdWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHZhbHVlLnRyaW0oKQogICAgICAgICAgICAucmVwbGFjZShSZWdleCgiXFxzKyIpLCAiIikKICAgICAgICAgICAgLnRyaW0oJ+OAiicsICfjgIsnLCAn4oCcJywgJ+KAnScsICciJywgJ1wnJywgJ++8micsICc6JykKICAgICAgICAgICAgLmxvd2VyY2FzZSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcm91dGVGb3JTZWdtZW50KAogICAgICAgIGNoYXJhY3RlcjogQm9va0NoYXJhY3Rlcj8sCiAgICAgICAgc2VnbWVudDogQWlSZWFkQWxvdWRSb2xlU2VydmljZS5TZWdtZW50CiAgICApOiBTcGVlY2hSb3V0ZT8gewogICAgICAgIHZhbCByb3V0ZSA9IFNwZWVjaFJvdXRlU2FuaXRpemVyLnZhbGlkT3JOdWxsKFNwZWVjaFJvdXRlLmZyb21Kc29uKGNoYXJhY3Rlcj8uc3BlZWNoUm91dGVKc29uKSkKICAgICAgICAgICAgPzogcmV0dXJuIG51bGwKICAgICAgICBpZiAoIXJvdXRlLmlzQ29uZmlndXJlZCkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgZW1vdGlvbk5hbWUgPSBzZWdtZW50LmVtb3Rpb25OYW1lLnRyaW0oKQogICAgICAgIHZhbCBlbW90aW9uVGFnID0gc2VnbWVudC5lbW90aW9uVGFnLnRyaW0oKQogICAgICAgIHJldHVybiBpZiAoZW1vdGlvbk5hbWUuaXNOb3RCbGFuaygpIHx8IGVtb3Rpb25UYWcuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgIHJvdXRlLmNvcHkoZW1vdGlvbk5hbWUgPSBlbW90aW9uTmFtZSwgZW1vdGlvblRhZyA9IGVtb3Rpb25UYWcpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcm91dGUKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYXNzaWduQ29udmVyc2F0aW9uU2lkZXMoCiAgICAgICAgaXRlbXM6IExpc3Q8UmVhZEFsb3VkU3BlZWNoUGxhbkl0ZW0+CiAgICApOiBMaXN0PFJlYWRBbG91ZFNwZWVjaFBsYW5JdGVtPiB7CiAgICAgICAgaWYgKGl0ZW1zLm5vbmUgeyAhaXQubmFycmF0b3IgfSkgcmV0dXJuIGl0ZW1zCiAgICAgICAgdmFsIHJlc3VsdCA9IGl0ZW1zLnRvTXV0YWJsZUxpc3QoKQogICAgICAgIHZhbCBibG9jayA9IG11dGFibGVMaXN0T2Y8SW50PigpCiAgICAgICAgdmFyIGxhc3RTcGVlY2hDdWUgPSAtMQoKICAgICAgICBmdW4gZmx1c2hCbG9jaygpIHsKICAgICAgICAgICAgaWYgKGJsb2NrLmlzRW1wdHkoKSkgcmV0dXJuCiAgICAgICAgICAgIHZhbCBzcGVlY2hJdGVtcyA9IGJsb2NrLm1hcCB7IHJlc3VsdFtpdF0gfQogICAgICAgICAgICB2YWwgcmlnaHRSb2xlTGV2ZWwgPSB3aGVuIHsKICAgICAgICAgICAgICAgIHNwZWVjaEl0ZW1zLmFueSB7IGl0LnJvbGVMZXZlbCA9PSBCb29rQ2hhcmFjdGVyLlJPTEVfTUFJTiB9IC0+IEJvb2tDaGFyYWN0ZXIuUk9MRV9NQUlOCiAgICAgICAgICAgICAgICBzcGVlY2hJdGVtcy5hbnkgeyBpdC5yb2xlTGV2ZWwgPT0gQm9va0NoYXJhY3Rlci5ST0xFX0lNUE9SVEFOVCB9IC0+IEJvb2tDaGFyYWN0ZXIuUk9MRV9JTVBPUlRBTlQKICAgICAgICAgICAgICAgIGVsc2UgLT4gQm9va0NoYXJhY3Rlci5ST0xFX05PUk1BTAogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCByaWdodFNwZWFrZXJCeUxldmVsID0gbXV0YWJsZU1hcE9mPEludCwgU3RyaW5nPigpCiAgICAgICAgICAgIHZhbCBzaWRlQnlTcGVha2VyID0gbXV0YWJsZU1hcE9mPFN0cmluZywgQm9vbGVhbj4oKQogICAgICAgICAgICBibG9jay5mb3JFYWNoIHsgaW5kZXggLT4KICAgICAgICAgICAgICAgIHZhbCBpdGVtID0gcmVzdWx0W2luZGV4XQogICAgICAgICAgICAgICAgdmFsIHNwZWFrZXJLZXkgPSBpdGVtLnNwZWFrZXJLZXkoKQogICAgICAgICAgICAgICAgdmFsIGxlZnRTaWRlID0gc2lkZUJ5U3BlYWtlci5nZXRPclB1dChzcGVha2VyS2V5KSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHJvbGVMZXZlbCA9IGl0ZW0ucm9sZUxldmVsLmNvZXJjZUluKAogICAgICAgICAgICAgICAgICAgICAgICBCb29rQ2hhcmFjdGVyLlJPTEVfTk9STUFMLAogICAgICAgICAgICAgICAgICAgICAgICBCb29rQ2hhcmFjdGVyLlJPTEVfTUFJTgogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICBpZiAocm9sZUxldmVsICE9IHJpZ2h0Um9sZUxldmVsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRydWUKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgcmlnaHRTcGVha2VyID0gcmlnaHRTcGVha2VyQnlMZXZlbFtyb2xlTGV2ZWxdCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChyaWdodFNwZWFrZXIgPT0gbnVsbCB8fCByaWdodFNwZWFrZXIgPT0gc3BlYWtlcktleSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmlnaHRTcGVha2VyQnlMZXZlbFtyb2xlTGV2ZWxdID0gc3BlYWtlcktleQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJlc3VsdFtpbmRleF0gPSBpdGVtLmNvcHkobGVmdFNpZGUgPSBsZWZ0U2lkZSkKICAgICAgICAgICAgfQogICAgICAgICAgICBibG9jay5jbGVhcigpCiAgICAgICAgfQoKICAgICAgICBpdGVtcy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBpdGVtIC0+CiAgICAgICAgICAgIGlmIChpdGVtLm5hcnJhdG9yKSByZXR1cm5AZm9yRWFjaEluZGV4ZWQKICAgICAgICAgICAgaWYgKGJsb2NrLmlzTm90RW1wdHkoKSAmJiBpdGVtLnNvdXJjZUN1ZUluZGV4IC0gbGFzdFNwZWVjaEN1ZSA+IExPQ0FMX0RJQUxPR1VFX0NVRV9HQVApIHsKICAgICAgICAgICAgICAgIGZsdXNoQmxvY2soKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGJsb2NrICs9IGluZGV4CiAgICAgICAgICAgIGxhc3RTcGVlY2hDdWUgPSBpdGVtLnNvdXJjZUN1ZUluZGV4CiAgICAgICAgfQogICAgICAgIGZsdXNoQmxvY2soKQogICAgICAgIHJldHVybiByZXN1bHQKICAgIH0KCiAgICBwcml2YXRlIGZ1biBSZWFkQWxvdWRTcGVlY2hQbGFuSXRlbS5zcGVha2VyS2V5KCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGlmIChjaGFyYWN0ZXJJZCA+IDBMKSB7CiAgICAgICAgICAgICJpZDokY2hhcmFjdGVySWQiCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgIm5hbWU6JHJvbGVUeXBlOiRjaGFyYWN0ZXJOYW1lIgogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjb21wbGV0ZUN1ZVNlZ21lbnRzKAogICAgICAgIGN1ZUluZGV4OiBJbnQsCiAgICAgICAgY3VlVGV4dDogU3RyaW5nLAogICAgICAgIHJhd1NlZ21lbnRzOiBMaXN0PEFpUmVhZEFsb3VkUm9sZVNlcnZpY2UuU2VnbWVudD4KICAgICk6IExpc3Q8QWlSZWFkQWxvdWRSb2xlU2VydmljZS5TZWdtZW50PiB7CiAgICAgICAgaWYgKGN1ZVRleHQuaXNFbXB0eSgpKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICB2YWwgbm9ybWFsaXplZCA9IHJhd1NlZ21lbnRzCiAgICAgICAgICAgIC5tYXBOb3ROdWxsIHsgc2VnbWVudCAtPgogICAgICAgICAgICAgICAgdmFsIHN0YXJ0ID0gc2VnbWVudC5zdGFydC5jb2VyY2VJbigwLCBjdWVUZXh0Lmxlbmd0aCkKICAgICAgICAgICAgICAgIHZhbCBlbmQgPSBzZWdtZW50LmVuZC5jb2VyY2VJbihzdGFydCwgY3VlVGV4dC5sZW5ndGgpCiAgICAgICAgICAgICAgICBpZiAoc3RhcnQgPj0gZW5kKSBudWxsIGVsc2Ugc2VnbWVudC5jb3B5KHN0YXJ0ID0gc3RhcnQsIGVuZCA9IGVuZCkKICAgICAgICAgICAgfQogICAgICAgICAgICAuc29ydGVkV2l0aChjb21wYXJlQnk8QWlSZWFkQWxvdWRSb2xlU2VydmljZS5TZWdtZW50PiB7IGl0LnN0YXJ0IH0udGhlbkJ5IHsgaXQuZW5kIH0pCiAgICAgICAgdmFsIHJlc3VsdCA9IG11dGFibGVMaXN0T2Y8QWlSZWFkQWxvdWRSb2xlU2VydmljZS5TZWdtZW50PigpCiAgICAgICAgdmFyIGN1cnNvciA9IDAKICAgICAgICBub3JtYWxpemVkLmZvckVhY2ggeyBzZWdtZW50IC0+CiAgICAgICAgICAgIGlmIChzZWdtZW50LmVuZCA8PSBjdXJzb3IpIHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgIGlmIChzZWdtZW50LnN0YXJ0ID4gY3Vyc29yKSB7CiAgICAgICAgICAgICAgICByZXN1bHQgKz0gbmFycmF0b3JTZWdtZW50KGN1ZUluZGV4LCBjdXJzb3IsIHNlZ21lbnQuc3RhcnQpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHN0YXJ0ID0gc2VnbWVudC5zdGFydC5jb2VyY2VBdExlYXN0KGN1cnNvcikKICAgICAgICAgICAgaWYgKHN0YXJ0IDwgc2VnbWVudC5lbmQpIHsKICAgICAgICAgICAgICAgIHJlc3VsdCArPSBzZWdtZW50LmNvcHkoc3RhcnQgPSBzdGFydCkKICAgICAgICAgICAgICAgIGN1cnNvciA9IHNlZ21lbnQuZW5kCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKGN1cnNvciA8IGN1ZVRleHQubGVuZ3RoKSB7CiAgICAgICAgICAgIHJlc3VsdCArPSBuYXJyYXRvclNlZ21lbnQoY3VlSW5kZXgsIGN1cnNvciwgY3VlVGV4dC5sZW5ndGgpCiAgICAgICAgfQogICAgICAgIHJldHVybiBtZXJnZUFkamFjZW50U2VnbWVudHMocmVzdWx0KQogICAgfQoKICAgIHByaXZhdGUgZnVuIG5hcnJhdG9yU2VnbWVudCgKICAgICAgICBjdWVJbmRleDogSW50LAogICAgICAgIHN0YXJ0OiBJbnQsCiAgICAgICAgZW5kOiBJbnQKICAgICk6IEFpUmVhZEFsb3VkUm9sZVNlcnZpY2UuU2VnbWVudCB7CiAgICAgICAgcmV0dXJuIEFpUmVhZEFsb3VkUm9sZVNlcnZpY2UuU2VnbWVudCgKICAgICAgICAgICAgcGFyYWdyYXBoSW5kZXggPSBjdWVJbmRleCwKICAgICAgICAgICAgc3RhcnQgPSBzdGFydCwKICAgICAgICAgICAgZW5kID0gZW5kLAogICAgICAgICAgICByb2xlVHlwZSA9ICJuYXJyYXRvciIsCiAgICAgICAgICAgIGNoYXJhY3Rlck5hbWUgPSAi5peB55m9IiwKICAgICAgICAgICAgY29uZmlkZW5jZSA9IDAuNQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBtZXJnZUFkamFjZW50U2VnbWVudHMoCiAgICAgICAgc2VnbWVudHM6IExpc3Q8QWlSZWFkQWxvdWRSb2xlU2VydmljZS5TZWdtZW50PgogICAgKTogTGlzdDxBaVJlYWRBbG91ZFJvbGVTZXJ2aWNlLlNlZ21lbnQ+IHsKICAgICAgICBpZiAoc2VnbWVudHMuc2l6ZSA8PSAxKSByZXR1cm4gc2VnbWVudHMKICAgICAgICB2YWwgcmVzdWx0ID0gbXV0YWJsZUxpc3RPZjxBaVJlYWRBbG91ZFJvbGVTZXJ2aWNlLlNlZ21lbnQ+KCkKICAgICAgICBzZWdtZW50cy5mb3JFYWNoIHsgc2VnbWVudCAtPgogICAgICAgICAgICB2YWwgbGFzdCA9IHJlc3VsdC5sYXN0T3JOdWxsKCkKICAgICAgICAgICAgaWYgKGxhc3QgIT0gbnVsbCAmJgogICAgICAgICAgICAgICAgbGFzdC5lbmQgPT0gc2VnbWVudC5zdGFydCAmJgogICAgICAgICAgICAgICAgbGFzdC5yb2xlVHlwZSA9PSBzZWdtZW50LnJvbGVUeXBlICYmCiAgICAgICAgICAgICAgICBsYXN0LmNoYXJhY3RlcklkID09IHNlZ21lbnQuY2hhcmFjdGVySWQgJiYKICAgICAgICAgICAgICAgIGxhc3QuY2hhcmFjdGVyTmFtZSA9PSBzZWdtZW50LmNoYXJhY3Rlck5hbWUgJiYKICAgICAgICAgICAgICAgIGxhc3QuZW1vdGlvbk5hbWUgPT0gc2VnbWVudC5lbW90aW9uTmFtZSAmJgogICAgICAgICAgICAgICAgbGFzdC5lbW90aW9uVGFnID09IHNlZ21lbnQuZW1vdGlvblRhZwogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIHJlc3VsdFtyZXN1bHQubGFzdEluZGV4XSA9IGxhc3QuY29weShlbmQgPSBzZWdtZW50LmVuZCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHJlc3VsdCArPSBzZWdtZW50CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgfQp9Cg==
+package io.legado.app.help.readaloud
+
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BookCharacter
+import io.legado.app.help.ai.AiReadAloudRoleService
+import io.legado.app.help.readaloud.speech.SpeechRoute
+import io.legado.app.help.readaloud.speech.SpeechRouteSanitizer
+import io.legado.app.ui.book.read.page.entities.ReadAloudCue
+import io.legado.app.ui.book.read.page.entities.TextChapter
+
+data class ReadAloudSpeechPlan(
+    val cues: List<ReadAloudCue>,
+    val routes: List<SpeechRoute?>,
+    val items: List<ReadAloudSpeechPlanItem>
+)
+
+data class ReadAloudSpeechPlanItem(
+    val index: Int,
+    val cue: ReadAloudCue,
+    val route: SpeechRoute?,
+    val roleType: String,
+    val characterId: Long,
+    val characterName: String,
+    val avatar: String,
+    val emotionName: String,
+    val roleLevel: Int = BookCharacter.ROLE_NORMAL,
+    val leftSide: Boolean,
+    val narrator: Boolean,
+    val sourceCueIndex: Int,
+    val sourceStart: Int,
+    val sourceEnd: Int
+)
+
+object ReadAloudSpeechPlanner {
+
+    private const val LOCAL_DIALOGUE_CUE_GAP = 2
+
+    fun planKey(
+        bookUrl: String?,
+        chapter: TextChapter?,
+        cues: List<ReadAloudCue>,
+        roleCacheKey: String? = null
+    ): String {
+        return buildString {
+            append(bookUrl.orEmpty())
+            append('|')
+            append(chapter?.chapter?.index ?: -1)
+            append('|')
+            append(chapter?.chapter?.url.orEmpty())
+            append('|')
+            append(cues.size)
+            append('|')
+            append(cues.firstOrNull()?.key.orEmpty())
+            append('|')
+            append(cues.lastOrNull()?.key.orEmpty())
+            append('|')
+            append(cues.sumOf { it.text.length })
+            append('|')
+            append(roleCacheKey.orEmpty())
+        }
+    }
+
+    fun build(
+        bookUrl: String?,
+        chapter: TextChapter,
+        baseCues: List<ReadAloudCue>,
+        multiRoleEnabled: Boolean,
+        roleCacheKey: String? = null
+    ): ReadAloudSpeechPlan {
+        if (baseCues.isEmpty()) {
+            return ReadAloudSpeechPlan(emptyList(), emptyList(), emptyList())
+        }
+        if (!multiRoleEnabled || bookUrl.isNullOrBlank()) {
+            val items = baseCues.mapIndexed { index, cue ->
+                ReadAloudSpeechPlanItem(
+                    index = index,
+                    cue = cue.copy(index = index),
+                    route = null,
+                    roleType = "narrator",
+                    characterId = 0L,
+                    characterName = "旁白",
+                    avatar = "",
+                    emotionName = "",
+                    roleLevel = BookCharacter.ROLE_NORMAL,
+                    leftSide = false,
+                    narrator = true,
+                    sourceCueIndex = cue.index,
+                    sourceStart = 0,
+                    sourceEnd = cue.text.length
+                )
+            }
+            return ReadAloudSpeechPlan(
+                cues = items.map { it.cue },
+                routes = List(items.size) { null },
+                items = items
+            )
+        }
+
+        val characters = appDb.bookCharacterDao.characters(bookUrl)
+        val byId = characters.associateBy { it.id }
+        val byName = charactersByNormalizedName(characters)
+        val assignedSegmentsByCue = AiReadAloudRoleService.assignedSegmentsByCue(
+            bookUrl = bookUrl,
+            chapterIndex = chapter.chapter.index,
+            cacheKey = roleCacheKey
+        )
+        val plannedItems = arrayListOf<ReadAloudSpeechPlanItem>()
+        baseCues.forEachIndexed { cueIndex, cue ->
+            val beforeSize = plannedItems.size
+            val segments = completeCueSegments(
+                cueIndex = cueIndex,
+                cueText = cue.text,
+                rawSegments = assignedSegmentsByCue[cueIndex].orEmpty()
+            )
+            segments.forEach { segment ->
+                val text = cue.text.substring(segment.start, segment.end)
+                if (text.isEmpty()) return@forEach
+                val chapterPosition = cue.chapterPosition + segment.start
+                val pageIndex = chapter.getPageIndexByCharIndex(chapterPosition)
+                    .takeIf { it >= 0 }
+                    ?: cue.pageIndex
+                val pageStartPos = (chapterPosition - chapter.getReadLength(pageIndex)).coerceAtLeast(0)
+                val character = resolveCharacter(segment, byId, byName)
+                val displayName = when {
+                    segment.roleType == "narrator" -> "旁白"
+                    character != null -> character.displayName()
+                    segment.characterName.isNotBlank() -> segment.characterName
+                    segment.roleType == "thought" -> "心理"
+                    else -> "角色"
+                }
+                val characterId = character?.id ?: segment.characterId
+                val route = routeForSegment(character, segment)
+                val plannedCue = ReadAloudCue(
+                    index = plannedItems.size,
+                    text = text,
+                    chapterPosition = chapterPosition,
+                    pageIndex = pageIndex,
+                    pageStartPos = pageStartPos,
+                    key = "${cue.key}:role:${segment.start}:${segment.end}:${text.hashCode()}"
+                )
+                plannedItems += ReadAloudSpeechPlanItem(
+                    index = plannedItems.size,
+                    cue = plannedCue,
+                    route = route,
+                    roleType = segment.roleType,
+                    characterId = characterId,
+                    characterName = displayName,
+                    avatar = character?.avatar.orEmpty(),
+                    emotionName = segment.emotionName.ifBlank { route?.emotionName.orEmpty() },
+                    roleLevel = character?.roleLevel ?: BookCharacter.ROLE_NORMAL,
+                    leftSide = true,
+                    narrator = segment.roleType == "narrator" || displayName == "旁白",
+                    sourceCueIndex = cueIndex,
+                    sourceStart = segment.start,
+                    sourceEnd = segment.end
+                )
+            }
+            if (plannedItems.size == beforeSize) {
+                val plannedCue = cue.copy(index = plannedItems.size)
+                plannedItems += ReadAloudSpeechPlanItem(
+                    index = plannedItems.size,
+                    cue = plannedCue,
+                    route = null,
+                    roleType = "narrator",
+                    characterId = 0L,
+                    characterName = "旁白",
+                    avatar = "",
+                    emotionName = "",
+                    roleLevel = BookCharacter.ROLE_NORMAL,
+                    leftSide = false,
+                    narrator = true,
+                    sourceCueIndex = cueIndex,
+                    sourceStart = 0,
+                    sourceEnd = cue.text.length
+                )
+            }
+        }
+        val displayItems = assignConversationSides(plannedItems)
+        return ReadAloudSpeechPlan(
+            cues = displayItems.map { it.cue },
+            routes = displayItems.map { it.route },
+            items = displayItems
+        )
+    }
+
+    private fun resolveCharacter(
+        segment: AiReadAloudRoleService.Segment,
+        byId: Map<Long, BookCharacter>,
+        byName: Map<String, BookCharacter>
+    ): BookCharacter? {
+        return when {
+            segment.characterId > 0L -> byId[segment.characterId]
+            segment.characterName.isNotBlank() -> byName[characterNameKey(segment.characterName)]
+            else -> null
+        }
+    }
+
+    private fun charactersByNormalizedName(characters: List<BookCharacter>): Map<String, BookCharacter> {
+        val result = linkedMapOf<String, BookCharacter>()
+        characters.forEach { character ->
+            listOf(character.name, character.displayName())
+                .map(::characterNameKey)
+                .filter { it.isNotBlank() }
+                .forEach { key -> result.putIfAbsent(key, character) }
+        }
+        return result
+    }
+
+    private fun characterNameKey(value: String): String {
+        return value.trim()
+            .replace(Regex("\\s+"), "")
+            .trim('《', '》', '“', '”', '"', '\'', '：', ':')
+            .lowercase()
+    }
+
+    private fun routeForSegment(
+        character: BookCharacter?,
+        segment: AiReadAloudRoleService.Segment
+    ): SpeechRoute? {
+        val route = SpeechRouteSanitizer.validOrNull(SpeechRoute.fromJson(character?.speechRouteJson))
+            ?: return null
+        if (!route.isConfigured) return null
+        val emotionName = segment.emotionName.trim()
+        val emotionTag = segment.emotionTag.trim()
+        return if (emotionName.isNotBlank() || emotionTag.isNotBlank()) {
+            route.copy(emotionName = emotionName, emotionTag = emotionTag)
+        } else {
+            route
+        }
+    }
+
+    private fun assignConversationSides(
+        items: List<ReadAloudSpeechPlanItem>
+    ): List<ReadAloudSpeechPlanItem> {
+        if (items.none { !it.narrator }) return items
+        val result = items.toMutableList()
+        val block = mutableListOf<Int>()
+        var lastSpeechCue = -1
+
+        fun flushBlock() {
+            if (block.isEmpty()) return
+            val speechItems = block.map { result[it] }
+            val rightRoleLevel = when {
+                speechItems.any { it.roleLevel == BookCharacter.ROLE_MAIN } -> BookCharacter.ROLE_MAIN
+                speechItems.any { it.roleLevel == BookCharacter.ROLE_IMPORTANT } -> BookCharacter.ROLE_IMPORTANT
+                else -> BookCharacter.ROLE_NORMAL
+            }
+            val rightSpeakerByLevel = mutableMapOf<Int, String>()
+            val sideBySpeaker = mutableMapOf<String, Boolean>()
+            block.forEach { index ->
+                val item = result[index]
+                val speakerKey = item.speakerKey()
+                val leftSide = sideBySpeaker.getOrPut(speakerKey) {
+                    val roleLevel = item.roleLevel.coerceIn(
+                        BookCharacter.ROLE_NORMAL,
+                        BookCharacter.ROLE_MAIN
+                    )
+                    if (roleLevel != rightRoleLevel) {
+                        true
+                    } else {
+                        val rightSpeaker = rightSpeakerByLevel[roleLevel]
+                        if (rightSpeaker == null || rightSpeaker == speakerKey) {
+                            rightSpeakerByLevel[roleLevel] = speakerKey
+                            false
+                        } else {
+                            true
+                        }
+                    }
+                }
+                result[index] = item.copy(leftSide = leftSide)
+            }
+            block.clear()
+        }
+
+        items.forEachIndexed { index, item ->
+            if (item.narrator) return@forEachIndexed
+            if (block.isNotEmpty() && item.sourceCueIndex - lastSpeechCue > LOCAL_DIALOGUE_CUE_GAP) {
+                flushBlock()
+            }
+            block += index
+            lastSpeechCue = item.sourceCueIndex
+        }
+        flushBlock()
+        return result
+    }
+
+    private fun ReadAloudSpeechPlanItem.speakerKey(): String {
+        return if (characterId > 0L) {
+            "id:$characterId"
+        } else {
+            "name:$roleType:$characterName"
+        }
+    }
+
+    private fun completeCueSegments(
+        cueIndex: Int,
+        cueText: String,
+        rawSegments: List<AiReadAloudRoleService.Segment>
+    ): List<AiReadAloudRoleService.Segment> {
+        if (cueText.isEmpty()) return emptyList()
+        val normalized = rawSegments
+            .mapNotNull { segment ->
+                val start = segment.start.coerceIn(0, cueText.length)
+                val end = segment.end.coerceIn(start, cueText.length)
+                if (start >= end) null else segment.copy(start = start, end = end)
+            }
+            .sortedWith(compareBy<AiReadAloudRoleService.Segment> { it.start }.thenBy { it.end })
+        val result = mutableListOf<AiReadAloudRoleService.Segment>()
+        var cursor = 0
+        normalized.forEach { segment ->
+            if (segment.end <= cursor) return@forEach
+            if (segment.start > cursor) {
+                result += narratorSegment(cueIndex, cursor, segment.start)
+            }
+            val start = segment.start.coerceAtLeast(cursor)
+            if (start < segment.end) {
+                result += segment.copy(start = start)
+                cursor = segment.end
+            }
+        }
+        if (cursor < cueText.length) {
+            result += narratorSegment(cueIndex, cursor, cueText.length)
+        }
+        return mergeAdjacentSegments(result)
+    }
+
+    private fun narratorSegment(
+        cueIndex: Int,
+        start: Int,
+        end: Int
+    ): AiReadAloudRoleService.Segment {
+        return AiReadAloudRoleService.Segment(
+            paragraphIndex = cueIndex,
+            start = start,
+            end = end,
+            roleType = "narrator",
+            characterName = "旁白",
+            confidence = 0.5
+        )
+    }
+
+    private fun mergeAdjacentSegments(
+        segments: List<AiReadAloudRoleService.Segment>
+    ): List<AiReadAloudRoleService.Segment> {
+        if (segments.size <= 1) return segments
+        val result = mutableListOf<AiReadAloudRoleService.Segment>()
+        segments.forEach { segment ->
+            val last = result.lastOrNull()
+            if (last != null &&
+                last.end == segment.start &&
+                last.roleType == segment.roleType &&
+                last.characterId == segment.characterId &&
+                last.characterName == segment.characterName &&
+                last.emotionName == segment.emotionName &&
+                last.emotionTag == segment.emotionTag
+            ) {
+                result[result.lastIndex] = last.copy(end = segment.end)
+            } else {
+                result += segment
+            }
+        }
+        return result
+    }
+}

@@ -1,1 +1,231 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5jb25maWcKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuRGlhbG9nSW50ZXJmYWNlCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlNlZWtCYXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5FdmVudEJ1cwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5EaWFsb2dSZWFkQWxvdWRCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYXBwbHlVaUJvZHlUeXBlZmFjZURlZXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnVpVHlwZWZhY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUmVhZEFsb3VkCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlJlYWRCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLnNlcnZpY2UuQmFzZVJlYWRBbG91ZFNlcnZpY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLlJlYWRCb29rQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2Uuc2hvd0NvbXBvc2VDaG9pY2VMaXN0RGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5zZWVrYmFyLlNlZWtCYXJDaGFuZ2VMaXN0ZW5lcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy4qCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKCgpjbGFzcyBSZWFkQWxvdWREaWFsb2cgOiBCYXNlRGlhbG9nRnJhZ21lbnQoUi5sYXlvdXQuZGlhbG9nX3JlYWRfYWxvdWQpIHsKICAgIHByaXZhdGUgdmFsIGNhbGxCYWNrOiBDYWxsQmFjaz8gZ2V0KCkgPSBhY3Rpdml0eSBhcz8gQ2FsbEJhY2sKICAgIHByaXZhdGUgdmFsIGJpbmRpbmcgYnkgdmlld0JpbmRpbmcoRGlhbG9nUmVhZEFsb3VkQmluZGluZzo6YmluZCkKCiAgICBvdmVycmlkZSBmdW4gb25TdGFydCgpIHsKICAgICAgICBzdXBlci5vblN0YXJ0KCkKICAgICAgICBkaWFsb2c/LndpbmRvdz8uYXBwbHlSZWFkZXJCb3R0b21TaGVldFdpbmRvdygpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRGlzbWlzcyhkaWFsb2c6IERpYWxvZ0ludGVyZmFjZSkgewogICAgICAgIHN1cGVyLm9uRGlzbWlzcyhkaWFsb2cpCiAgICAgICAgKGFjdGl2aXR5IGFzIFJlYWRCb29rQWN0aXZpdHkpLmJvdHRvbURpYWxvZy0tCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRnJhZ21lbnRDcmVhdGVkKHZpZXc6IFZpZXcsIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIHZhbCBib3R0b21EaWFsb2cgPSAoYWN0aXZpdHkgYXMgUmVhZEJvb2tBY3Rpdml0eSkuYm90dG9tRGlhbG9nKysKICAgICAgICBpZiAoYm90dG9tRGlhbG9nID4gMCkgewogICAgICAgICAgICBkaXNtaXNzKCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGJpbmRpbmcucm9vdC5hcHBseVVpQm9keVR5cGVmYWNlRGVlcChyZXF1aXJlQ29udGV4dCgpLnVpVHlwZWZhY2UoKSkKICAgICAgICB2YWwgcGFsZXR0ZSA9IFJlYWRlclNoZWV0U3R5bGUucmVzb2x2ZShyZXF1aXJlQ29udGV4dCgpKQogICAgICAgIHZhbCB0ZXh0Q29sb3IgPSBwYWxldHRlLnRleHRDb2xvcgogICAgICAgIGJpbmRpbmcucnVuIHsKICAgICAgICAgICAgcm9vdFZpZXcuYmFja2dyb3VuZCA9IFJlYWRlclNoZWV0U3R5bGUudG9wU2hlZXREcmF3YWJsZShwYWxldHRlKQogICAgICAgICAgICBwYW5lbFRyYW5zcG9ydC5iYWNrZ3JvdW5kID0gbnVsbAogICAgICAgICAgICBwYW5lbFRpbWVyLmJhY2tncm91bmQgPSBudWxsCiAgICAgICAgICAgIHBhbmVsVHRzLmJhY2tncm91bmQgPSBudWxsCiAgICAgICAgICAgIHBhbmVsQWN0aW9ucy5iYWNrZ3JvdW5kID0gbnVsbAogICAgICAgICAgICB0dlByZS5zZXRUZXh0Q29sb3IodGV4dENvbG9yKQogICAgICAgICAgICB0dk5leHQuc2V0VGV4dENvbG9yKHRleHRDb2xvcikKICAgICAgICAgICAgaXZQbGF5UHJldi5zZXRDb2xvckZpbHRlcih0ZXh0Q29sb3IpCiAgICAgICAgICAgIGl2UGxheVBhdXNlLnNldENvbG9yRmlsdGVyKHRleHRDb2xvcikKICAgICAgICAgICAgaXZQbGF5TmV4dC5zZXRDb2xvckZpbHRlcih0ZXh0Q29sb3IpCiAgICAgICAgICAgIGl2U3RvcC5zZXRDb2xvckZpbHRlcih0ZXh0Q29sb3IpCiAgICAgICAgICAgIGl2VGltZXIuc2V0Q29sb3JGaWx0ZXIodGV4dENvbG9yKQogICAgICAgICAgICB0dlRpbWVyLnNldFRleHRDb2xvcih0ZXh0Q29sb3IpCiAgICAgICAgICAgIGl2VHRzU3BlZWNoUmVkdWNlLnNldENvbG9yRmlsdGVyKHRleHRDb2xvcikKICAgICAgICAgICAgdHZUdHNTcGVlZC5zZXRUZXh0Q29sb3IocGFsZXR0ZS5zZWNvbmRhcnlUZXh0Q29sb3IpCiAgICAgICAgICAgIHR2VHRzU3BlZWRWYWx1ZS5zZXRUZXh0Q29sb3IodGV4dENvbG9yKQogICAgICAgICAgICBpdlR0c1NwZWVjaEFkZC5zZXRDb2xvckZpbHRlcih0ZXh0Q29sb3IpCiAgICAgICAgICAgIGl2Q2F0YWxvZy5zZXRDb2xvckZpbHRlcih0ZXh0Q29sb3IpCiAgICAgICAgICAgIHR2Q2F0YWxvZy5zZXRUZXh0Q29sb3IodGV4dENvbG9yKQogICAgICAgICAgICBpdk1haW5NZW51LnNldENvbG9yRmlsdGVyKHRleHRDb2xvcikKICAgICAgICAgICAgdHZNYWluTWVudS5zZXRUZXh0Q29sb3IodGV4dENvbG9yKQogICAgICAgICAgICBpdlRvQmFja3N0YWdlLnNldENvbG9yRmlsdGVyKHRleHRDb2xvcikKICAgICAgICAgICAgdHZUb0JhY2tzdGFnZS5zZXRUZXh0Q29sb3IodGV4dENvbG9yKQogICAgICAgICAgICBpdlNldHRpbmcuc2V0Q29sb3JGaWx0ZXIodGV4dENvbG9yKQogICAgICAgICAgICB0dlNldHRpbmcuc2V0VGV4dENvbG9yKHRleHRDb2xvcikKICAgICAgICAgICAgY2JUdHNGb2xsb3dTeXMuc2V0VGV4dENvbG9yKHRleHRDb2xvcikKICAgICAgICB9CiAgICAgICAgaW5pdERhdGEoKQogICAgICAgIGluaXRFdmVudCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdERhdGEoKSA9IGJpbmRpbmcucnVuIHsKICAgICAgICB1cFBsYXlTdGF0ZSgpCiAgICAgICAgdXBUaW1lclRleHQoQmFzZVJlYWRBbG91ZFNlcnZpY2UudGltZU1pbnV0ZSkKICAgICAgICBjYlR0c0ZvbGxvd1N5cy5pc0NoZWNrZWQgPSByZXF1aXJlQ29udGV4dCgpLmdldFByZWZCb29sZWFuKCJ0dHNGb2xsb3dTeXMiLCB0cnVlKQogICAgICAgIHVwVHRzU3BlZWNoUmF0ZUVuYWJsZWQoIWNiVHRzRm9sbG93U3lzLmlzQ2hlY2tlZCkKICAgICAgICB1cFNlZWtUaW1lcigpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdEV2ZW50KCkgPSBiaW5kaW5nLnJ1biB7CiAgICAgICAgbGxNYWluTWVudS5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBjYWxsQmFjaz8uc2hvd01lbnVCYXIoKQogICAgICAgICAgICBkaXNtaXNzQWxsb3dpbmdTdGF0ZUxvc3MoKQogICAgICAgIH0KICAgICAgICBsbFNldHRpbmcuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgUmVhZEFsb3VkQ29uZmlnRGlhbG9nKCkuc2hvdyhjaGlsZEZyYWdtZW50TWFuYWdlciwgInJlYWRBbG91ZENvbmZpZ0RpYWxvZyIpCiAgICAgICAgfQogICAgICAgIHR2UHJlLnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIFJlYWRCb29rLm1vdmVUb1ByZXZDaGFwdGVyKAogICAgICAgICAgICAgICAgdXBDb250ZW50ID0gdHJ1ZSwKICAgICAgICAgICAgICAgIHRvTGFzdCA9IGZhbHNlLAogICAgICAgICAgICAgICAgZnJvbVJlYWRBbG91ZCA9IEJhc2VSZWFkQWxvdWRTZXJ2aWNlLmlzUnVuCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgdHZOZXh0LnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIFJlYWRCb29rLm1vdmVUb05leHRDaGFwdGVyKHRydWUsIGZyb21SZWFkQWxvdWQgPSBCYXNlUmVhZEFsb3VkU2VydmljZS5pc1J1bikKICAgICAgICB9CiAgICAgICAgaXZTdG9wLnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIFJlYWRBbG91ZC5zdG9wKHJlcXVpcmVDb250ZXh0KCkpCiAgICAgICAgICAgIGRpc21pc3NBbGxvd2luZ1N0YXRlTG9zcygpCiAgICAgICAgfQogICAgICAgIGl2UGxheVBhdXNlLnNldE9uQ2xpY2tMaXN0ZW5lciB7IGNhbGxCYWNrPy5vbkNsaWNrUmVhZEFsb3VkKCkgfQogICAgICAgIGl2UGxheVByZXYuc2V0T25DbGlja0xpc3RlbmVyIHsgUmVhZEFsb3VkLnByZXZQYXJhZ3JhcGgocmVxdWlyZUNvbnRleHQoKSkgfQogICAgICAgIGl2UGxheU5leHQuc2V0T25DbGlja0xpc3RlbmVyIHsgUmVhZEFsb3VkLm5leHRQYXJhZ3JhcGgocmVxdWlyZUNvbnRleHQoKSkgfQogICAgICAgIGxsQ2F0YWxvZy5zZXRPbkNsaWNrTGlzdGVuZXIgeyBjYWxsQmFjaz8ub3BlbkNoYXB0ZXJMaXN0KCkgfQogICAgICAgIGxsVG9CYWNrc3RhZ2Uuc2V0T25DbGlja0xpc3RlbmVyIHsgY2FsbEJhY2s/LmZpbmlzaCgpIH0KICAgICAgICBjYlR0c0ZvbGxvd1N5cy5zZXRPbkNoZWNrZWRDaGFuZ2VMaXN0ZW5lciB7IF8sIGlzQ2hlY2tlZCAtPgogICAgICAgICAgICBBcHBDb25maWcudHRzRmxvd1N5cyA9IGlzQ2hlY2tlZAogICAgICAgICAgICB1cFR0c1NwZWVjaFJhdGVFbmFibGVkKCFpc0NoZWNrZWQpCiAgICAgICAgICAgIHVwVHRzU3BlZWNoUmF0ZSgpCiAgICAgICAgfQogICAgICAgIGl2VHRzU3BlZWNoUmVkdWNlLnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIHNlZWtUdHNTcGVlY2hSYXRlLnByb2dyZXNzID0gQXBwQ29uZmlnLnR0c1NwZWVjaFJhdGUgLSAxCiAgICAgICAgICAgIEFwcENvbmZpZy50dHNTcGVlY2hSYXRlIC09IDEKICAgICAgICAgICAgdXBUdHNTcGVlY2hSYXRlKCkKICAgICAgICB9CiAgICAgICAgaXZUdHNTcGVlY2hBZGQuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgc2Vla1R0c1NwZWVjaFJhdGUucHJvZ3Jlc3MgPSBBcHBDb25maWcudHRzU3BlZWNoUmF0ZSArIDEKICAgICAgICAgICAgQXBwQ29uZmlnLnR0c1NwZWVjaFJhdGUgKz0gMQogICAgICAgICAgICB1cFR0c1NwZWVjaFJhdGUoKQogICAgICAgIH0KICAgICAgICBpdlRpbWVyLnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIEFwcENvbmZpZy50dHNUaW1lciA9IHNlZWtUaW1lci5wcm9ncmVzcwogICAgICAgICAgICB0b2FzdE9uVWkoIuS/neWtmOiuvuWumuaXtumXtOaIkOWKn++8gSIpCiAgICAgICAgfQogICAgICAgIHR2VGltZXIuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgdmFsIHRpbWVzID0gaW50QXJyYXlPZigwLCA1LCAxMCwgMTUsIDMwLCA2MCwgOTAsIDE4MCkKICAgICAgICAgICAgdmFsIHRpbWVLZXlzID0gdGltZXMubWFwIHsgIiRpdCDliIbpkp8iIH0KICAgICAgICAgICAgc2hvd0NvbXBvc2VDaG9pY2VMaXN0RGlhbG9nKCLorr7lrprml7bpl7QiLCB0aW1lS2V5cykgeyBpbmRleCAtPgogICAgICAgICAgICAgICAgdGltZXMuZ2V0T3JOdWxsKGluZGV4KT8ubGV0IHsgdGltZSAtPgogICAgICAgICAgICAgICAgICAgIFJlYWRBbG91ZC5zZXRUaW1lcihyZXF1aXJlQ29udGV4dCgpLCB0aW1lKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIC8v6K6+572u5L+d5a2Y55qE6buY6K6k5YC8CiAgICAgICAgc2Vla1R0c1NwZWVjaFJhdGUucHJvZ3Jlc3MgPSBBcHBDb25maWcudHRzU3BlZWNoUmF0ZQogICAgICAgIHNlZWtUdHNTcGVlY2hSYXRlLnNldE9uU2Vla0JhckNoYW5nZUxpc3RlbmVyKG9iamVjdCA6IFNlZWtCYXJDaGFuZ2VMaXN0ZW5lciB7CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25Qcm9ncmVzc0NoYW5nZWQoc2Vla0JhcjogU2Vla0JhciwgcHJvZ3Jlc3M6IEludCwgZnJvbVVzZXI6IEJvb2xlYW4pIHsKICAgICAgICAgICAgICAgIHN1cGVyLm9uUHJvZ3Jlc3NDaGFuZ2VkKHNlZWtCYXIsIHByb2dyZXNzLCBmcm9tVXNlcikKICAgICAgICAgICAgICAgIHVwVHRzU3BlZWNoUmF0ZVRleHQocHJvZ3Jlc3MpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblN0b3BUcmFja2luZ1RvdWNoKHNlZWtCYXI6IFNlZWtCYXIpIHsKICAgICAgICAgICAgICAgIEFwcENvbmZpZy50dHNTcGVlY2hSYXRlID0gc2Vla0Jhci5wcm9ncmVzcwogICAgICAgICAgICAgICAgdXBUdHNTcGVlY2hSYXRlKCkKICAgICAgICAgICAgfQogICAgICAgIH0pCiAgICAgICAgc2Vla1RpbWVyLnNldE9uU2Vla0JhckNoYW5nZUxpc3RlbmVyKG9iamVjdCA6IFNlZWtCYXJDaGFuZ2VMaXN0ZW5lciB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblByb2dyZXNzQ2hhbmdlZChzZWVrQmFyOiBTZWVrQmFyLCBwcm9ncmVzczogSW50LCBmcm9tVXNlcjogQm9vbGVhbikgewogICAgICAgICAgICAgICAgdXBUaW1lclRleHQocHJvZ3Jlc3MpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblN0b3BUcmFja2luZ1RvdWNoKHNlZWtCYXI6IFNlZWtCYXIpIHsKICAgICAgICAgICAgICAgIFJlYWRBbG91ZC5zZXRUaW1lcihyZXF1aXJlQ29udGV4dCgpLCBzZWVrVGltZXIucHJvZ3Jlc3MpCiAgICAgICAgICAgIH0KICAgICAgICB9KQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwVHRzU3BlZWNoUmF0ZUVuYWJsZWQoZW5hYmxlZDogQm9vbGVhbikgewogICAgICAgIGJpbmRpbmcucnVuIHsKICAgICAgICAgICAgdXBUdHNTcGVlY2hSYXRlVGV4dChBcHBDb25maWcudHRzU3BlZWNoUmF0ZSkKICAgICAgICAgICAgdHZUdHNTcGVlZFZhbHVlLnZpc2libGUoZW5hYmxlZCkKICAgICAgICAgICAgc2Vla1R0c1NwZWVjaFJhdGUuaXNFbmFibGVkID0gZW5hYmxlZAogICAgICAgICAgICBpdlR0c1NwZWVjaFJlZHVjZS5pc0VuYWJsZWQgPSBlbmFibGVkCiAgICAgICAgICAgIGl2VHRzU3BlZWNoQWRkLmlzRW5hYmxlZCA9IGVuYWJsZWQKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBQbGF5U3RhdGUoKSB7CiAgICAgICAgaWYgKCFCYXNlUmVhZEFsb3VkU2VydmljZS5wYXVzZSkgewogICAgICAgICAgICBiaW5kaW5nLml2UGxheVBhdXNlLnNldEltYWdlUmVzb3VyY2UoUi5kcmF3YWJsZS5pY19wYXVzZV8yNGRwKQogICAgICAgICAgICBiaW5kaW5nLml2UGxheVBhdXNlLmNvbnRlbnREZXNjcmlwdGlvbiA9IGdldFN0cmluZyhSLnN0cmluZy5wYXVzZSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBiaW5kaW5nLml2UGxheVBhdXNlLnNldEltYWdlUmVzb3VyY2UoUi5kcmF3YWJsZS5pY19wbGF5XzI0ZHApCiAgICAgICAgICAgIGJpbmRpbmcuaXZQbGF5UGF1c2UuY29udGVudERlc2NyaXB0aW9uID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmF1ZGlvX3BsYXkpCiAgICAgICAgfQogICAgICAgIGJpbmRpbmcuaXZQbGF5UGF1c2Uuc2V0Q29sb3JGaWx0ZXIoUmVhZGVyU2hlZXRTdHlsZS5yZXNvbHZlKHJlcXVpcmVDb250ZXh0KCkpLnRleHRDb2xvcikKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cFNlZWtUaW1lcigpIHsKICAgICAgICBiaW5kaW5nLnNlZWtUaW1lci5wb3N0IHsKICAgICAgICAgICAgaWYgKEJhc2VSZWFkQWxvdWRTZXJ2aWNlLnRpbWVNaW51dGUgPiAwKSB7CiAgICAgICAgICAgICAgICBiaW5kaW5nLnNlZWtUaW1lci5wcm9ncmVzcyA9IEJhc2VSZWFkQWxvdWRTZXJ2aWNlLnRpbWVNaW51dGUKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGJpbmRpbmcuc2Vla1RpbWVyLnByb2dyZXNzID0gQXBwQ29uZmlnLnR0c1RpbWVyCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBUaW1lclRleHQodGltZU1pbnV0ZTogSW50KSB7CiAgICAgICAgaWYgKHRpbWVNaW51dGUgPCAwKSB7CiAgICAgICAgICAgIGJpbmRpbmcudHZUaW1lci50ZXh0ID0gcmVxdWlyZUNvbnRleHQoKS5nZXRTdHJpbmcoUi5zdHJpbmcudGltZXJfbSwgMCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBiaW5kaW5nLnR2VGltZXIudGV4dCA9IHJlcXVpcmVDb250ZXh0KCkuZ2V0U3RyaW5nKFIuc3RyaW5nLnRpbWVyX20sIHRpbWVNaW51dGUpCiAgICAgICAgfQogICAgfQoKICAgIEBTdXBwcmVzc0xpbnQoIlNldFRleHRJMThuIikKICAgIHByaXZhdGUgZnVuIHVwVHRzU3BlZWNoUmF0ZVRleHQodmFsdWU6IEludCkgewogICAgICAgIGJpbmRpbmcudHZUdHNTcGVlZFZhbHVlLnRleHQgPSAoKHZhbHVlICsgNSkgLyAxMGYpLnRvU3RyaW5nKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cFR0c1NwZWVjaFJhdGUoKSB7CiAgICAgICAgUmVhZEFsb3VkLnVwVHRzU3BlZWNoUmF0ZShyZXF1aXJlQ29udGV4dCgpKQogICAgICAgIGlmICghQmFzZVJlYWRBbG91ZFNlcnZpY2UucGF1c2UpIHsKICAgICAgICAgICAgUmVhZEFsb3VkLnBhdXNlKHJlcXVpcmVDb250ZXh0KCkpCiAgICAgICAgICAgIFJlYWRBbG91ZC5yZXN1bWUocmVxdWlyZUNvbnRleHQoKSkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9ic2VydmVMaXZlQnVzKCkgewogICAgICAgIG9ic2VydmVFdmVudDxJbnQ+KEV2ZW50QnVzLkFMT1VEX1NUQVRFKSB7IHVwUGxheVN0YXRlKCkgfQogICAgICAgIG9ic2VydmVFdmVudDxJbnQ+KEV2ZW50QnVzLlJFQURfQUxPVURfRFMpIHsgYmluZGluZy5zZWVrVGltZXIucHJvZ3Jlc3MgPSBpdCB9CiAgICB9CgogICAgaW50ZXJmYWNlIENhbGxCYWNrIHsKICAgICAgICBmdW4gc2hvd01lbnVCYXIoKQogICAgICAgIGZ1biBvcGVuQ2hhcHRlckxpc3QoKQogICAgICAgIGZ1biBvbkNsaWNrUmVhZEFsb3VkKCkKICAgICAgICBmdW4gZmluaXNoKCkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.config
+
+import android.annotation.SuppressLint
+import android.content.DialogInterface
+import android.os.Bundle
+import android.view.View
+import android.widget.SeekBar
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.constant.EventBus
+import io.legado.app.databinding.DialogReadAloudBinding
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.theme.applyUiBodyTypefaceDeep
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.model.ReadAloud
+import io.legado.app.model.ReadBook
+import io.legado.app.service.BaseReadAloudService
+import io.legado.app.ui.book.read.ReadBookActivity
+import io.legado.app.ui.widget.compose.showComposeChoiceListDialog
+import io.legado.app.ui.widget.seekbar.SeekBarChangeListener
+import io.legado.app.utils.*
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+
+class ReadAloudDialog : BaseDialogFragment(R.layout.dialog_read_aloud) {
+    private val callBack: CallBack? get() = activity as? CallBack
+    private val binding by viewBinding(DialogReadAloudBinding::bind)
+
+    override fun onStart() {
+        super.onStart()
+        dialog?.window?.applyReaderBottomSheetWindow()
+    }
+
+    override fun onDismiss(dialog: DialogInterface) {
+        super.onDismiss(dialog)
+        (activity as ReadBookActivity).bottomDialog--
+    }
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        val bottomDialog = (activity as ReadBookActivity).bottomDialog++
+        if (bottomDialog > 0) {
+            dismiss()
+            return
+        }
+        binding.root.applyUiBodyTypefaceDeep(requireContext().uiTypeface())
+        val palette = ReaderSheetStyle.resolve(requireContext())
+        val textColor = palette.textColor
+        binding.run {
+            rootView.background = ReaderSheetStyle.topSheetDrawable(palette)
+            panelTransport.background = null
+            panelTimer.background = null
+            panelTts.background = null
+            panelActions.background = null
+            tvPre.setTextColor(textColor)
+            tvNext.setTextColor(textColor)
+            ivPlayPrev.setColorFilter(textColor)
+            ivPlayPause.setColorFilter(textColor)
+            ivPlayNext.setColorFilter(textColor)
+            ivStop.setColorFilter(textColor)
+            ivTimer.setColorFilter(textColor)
+            tvTimer.setTextColor(textColor)
+            ivTtsSpeechReduce.setColorFilter(textColor)
+            tvTtsSpeed.setTextColor(palette.secondaryTextColor)
+            tvTtsSpeedValue.setTextColor(textColor)
+            ivTtsSpeechAdd.setColorFilter(textColor)
+            ivCatalog.setColorFilter(textColor)
+            tvCatalog.setTextColor(textColor)
+            ivMainMenu.setColorFilter(textColor)
+            tvMainMenu.setTextColor(textColor)
+            ivToBackstage.setColorFilter(textColor)
+            tvToBackstage.setTextColor(textColor)
+            ivSetting.setColorFilter(textColor)
+            tvSetting.setTextColor(textColor)
+            cbTtsFollowSys.setTextColor(textColor)
+        }
+        initData()
+        initEvent()
+    }
+
+    private fun initData() = binding.run {
+        upPlayState()
+        upTimerText(BaseReadAloudService.timeMinute)
+        cbTtsFollowSys.isChecked = requireContext().getPrefBoolean("ttsFollowSys", true)
+        upTtsSpeechRateEnabled(!cbTtsFollowSys.isChecked)
+        upSeekTimer()
+    }
+
+    private fun initEvent() = binding.run {
+        llMainMenu.setOnClickListener {
+            callBack?.showMenuBar()
+            dismissAllowingStateLoss()
+        }
+        llSetting.setOnClickListener {
+            ReadAloudConfigDialog().show(childFragmentManager, "readAloudConfigDialog")
+        }
+        tvPre.setOnClickListener {
+            ReadBook.moveToPrevChapter(
+                upContent = true,
+                toLast = false,
+                fromReadAloud = BaseReadAloudService.isRun
+            )
+        }
+        tvNext.setOnClickListener {
+            ReadBook.moveToNextChapter(true, fromReadAloud = BaseReadAloudService.isRun)
+        }
+        ivStop.setOnClickListener {
+            ReadAloud.stop(requireContext())
+            dismissAllowingStateLoss()
+        }
+        ivPlayPause.setOnClickListener { callBack?.onClickReadAloud() }
+        ivPlayPrev.setOnClickListener { ReadAloud.prevParagraph(requireContext()) }
+        ivPlayNext.setOnClickListener { ReadAloud.nextParagraph(requireContext()) }
+        llCatalog.setOnClickListener { callBack?.openChapterList() }
+        llToBackstage.setOnClickListener { callBack?.finish() }
+        cbTtsFollowSys.setOnCheckedChangeListener { _, isChecked ->
+            AppConfig.ttsFlowSys = isChecked
+            upTtsSpeechRateEnabled(!isChecked)
+            upTtsSpeechRate()
+        }
+        ivTtsSpeechReduce.setOnClickListener {
+            seekTtsSpeechRate.progress = AppConfig.ttsSpeechRate - 1
+            AppConfig.ttsSpeechRate -= 1
+            upTtsSpeechRate()
+        }
+        ivTtsSpeechAdd.setOnClickListener {
+            seekTtsSpeechRate.progress = AppConfig.ttsSpeechRate + 1
+            AppConfig.ttsSpeechRate += 1
+            upTtsSpeechRate()
+        }
+        ivTimer.setOnClickListener {
+            AppConfig.ttsTimer = seekTimer.progress
+            toastOnUi("保存设定时间成功！")
+        }
+        tvTimer.setOnClickListener {
+            val times = intArrayOf(0, 5, 10, 15, 30, 60, 90, 180)
+            val timeKeys = times.map { "$it 分钟" }
+            showComposeChoiceListDialog("设定时间", timeKeys) { index ->
+                times.getOrNull(index)?.let { time ->
+                    ReadAloud.setTimer(requireContext(), time)
+                }
+            }
+        }
+        //设置保存的默认值
+        seekTtsSpeechRate.progress = AppConfig.ttsSpeechRate
+        seekTtsSpeechRate.setOnSeekBarChangeListener(object : SeekBarChangeListener {
+
+            override fun onProgressChanged(seekBar: SeekBar, progress: Int, fromUser: Boolean) {
+                super.onProgressChanged(seekBar, progress, fromUser)
+                upTtsSpeechRateText(progress)
+            }
+
+            override fun onStopTrackingTouch(seekBar: SeekBar) {
+                AppConfig.ttsSpeechRate = seekBar.progress
+                upTtsSpeechRate()
+            }
+        })
+        seekTimer.setOnSeekBarChangeListener(object : SeekBarChangeListener {
+            override fun onProgressChanged(seekBar: SeekBar, progress: Int, fromUser: Boolean) {
+                upTimerText(progress)
+            }
+
+            override fun onStopTrackingTouch(seekBar: SeekBar) {
+                ReadAloud.setTimer(requireContext(), seekTimer.progress)
+            }
+        })
+    }
+
+    private fun upTtsSpeechRateEnabled(enabled: Boolean) {
+        binding.run {
+            upTtsSpeechRateText(AppConfig.ttsSpeechRate)
+            tvTtsSpeedValue.visible(enabled)
+            seekTtsSpeechRate.isEnabled = enabled
+            ivTtsSpeechReduce.isEnabled = enabled
+            ivTtsSpeechAdd.isEnabled = enabled
+        }
+    }
+
+    private fun upPlayState() {
+        if (!BaseReadAloudService.pause) {
+            binding.ivPlayPause.setImageResource(R.drawable.ic_pause_24dp)
+            binding.ivPlayPause.contentDescription = getString(R.string.pause)
+        } else {
+            binding.ivPlayPause.setImageResource(R.drawable.ic_play_24dp)
+            binding.ivPlayPause.contentDescription = getString(R.string.audio_play)
+        }
+        binding.ivPlayPause.setColorFilter(ReaderSheetStyle.resolve(requireContext()).textColor)
+    }
+
+    private fun upSeekTimer() {
+        binding.seekTimer.post {
+            if (BaseReadAloudService.timeMinute > 0) {
+                binding.seekTimer.progress = BaseReadAloudService.timeMinute
+            } else {
+                binding.seekTimer.progress = AppConfig.ttsTimer
+            }
+        }
+    }
+
+    private fun upTimerText(timeMinute: Int) {
+        if (timeMinute < 0) {
+            binding.tvTimer.text = requireContext().getString(R.string.timer_m, 0)
+        } else {
+            binding.tvTimer.text = requireContext().getString(R.string.timer_m, timeMinute)
+        }
+    }
+
+    @SuppressLint("SetTextI18n")
+    private fun upTtsSpeechRateText(value: Int) {
+        binding.tvTtsSpeedValue.text = ((value + 5) / 10f).toString()
+    }
+
+    private fun upTtsSpeechRate() {
+        ReadAloud.upTtsSpeechRate(requireContext())
+        if (!BaseReadAloudService.pause) {
+            ReadAloud.pause(requireContext())
+            ReadAloud.resume(requireContext())
+        }
+    }
+
+    override fun observeLiveBus() {
+        observeEvent<Int>(EventBus.ALOUD_STATE) { upPlayState() }
+        observeEvent<Int>(EventBus.READ_ALOUD_DS) { binding.seekTimer.progress = it }
+    }
+
+    interface CallBack {
+        fun showMenuBar()
+        fun openChapterList()
+        fun onClickReadAloud()
+        fun finish()
+    }
+}

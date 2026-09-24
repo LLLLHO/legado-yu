@@ -1,1 +1,28 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBjbGFzcyBFcHViRGlyZWN0QWN0aXZhdGlvbkdhdGUgewoKICAgIHByaXZhdGUgdmFyIHBlbmRpbmdUb2tlbjogTG9uZz8gPSBudWxsCgogICAgZnVuIGJlZ2luKHRva2VuOiBMb25nKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKHBlbmRpbmdUb2tlbiAhPSBudWxsKSByZXR1cm4gZmFsc2UKICAgICAgICBwZW5kaW5nVG9rZW4gPSB0b2tlbgogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgZnVuIGNvbXBsZXRlKHRva2VuOiBMb25nKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKHBlbmRpbmdUb2tlbiAhPSB0b2tlbikgcmV0dXJuIGZhbHNlCiAgICAgICAgcGVuZGluZ1Rva2VuID0gbnVsbAogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgZnVuIGNhbmNlbCh0b2tlbjogTG9uZyk6IEJvb2xlYW4gewogICAgICAgIGlmIChwZW5kaW5nVG9rZW4gIT0gdG9rZW4pIHJldHVybiBmYWxzZQogICAgICAgIHBlbmRpbmdUb2tlbiA9IG51bGwKICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIGZ1biBjbGVhcigpIHsKICAgICAgICBwZW5kaW5nVG9rZW4gPSBudWxsCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+internal class EpubDirectActivationGate {
+
+    private var pendingToken: Long? = null
+
+    fun begin(token: Long): Boolean {
+        if (pendingToken != null) return false
+        pendingToken = token
+        return true
+    }
+
+    fun complete(token: Long): Boolean {
+        if (pendingToken != token) return false
+        pendingToken = null
+        return true
+    }
+
+    fun cancel(token: Long): Boolean {
+        if (pendingToken != token) return false
+        pendingToken = null
+        return true
+    }
+
+    fun clear() {
+        pendingToken = null
+    }
+}

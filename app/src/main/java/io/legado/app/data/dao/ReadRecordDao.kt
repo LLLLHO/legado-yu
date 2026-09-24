@@ -1,1 +1,55 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUmVhZFJlY29yZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJlYWRSZWNvcmRTaG93CgpARGFvCmludGVyZmFjZSBSZWFkUmVjb3JkRGFvIHsKCiAgICBAZ2V0OlF1ZXJ5KCJzZWxlY3QgKiBmcm9tIHJlYWRSZWNvcmQiKQogICAgdmFsIGFsbDogTGlzdDxSZWFkUmVjb3JkPgoKICAgIEBnZXQ6UXVlcnkoCiAgICAgICAgIiIiCiAgICAgICAgc2VsZWN0IGJvb2tOYW1lLCBzdW0ocmVhZFRpbWUpIGFzIHJlYWRUaW1lLCBtYXgobGFzdFJlYWQpIGFzIGxhc3RSZWFkIAogICAgICAgIGZyb20gcmVhZFJlY29yZCAKICAgICAgICBncm91cCBieSBib29rTmFtZSAKICAgICAgICBvcmRlciBieSBib29rTmFtZSBjb2xsYXRlIGxvY2FsaXplZCIiIgogICAgKQogICAgdmFsIGFsbFNob3c6IExpc3Q8UmVhZFJlY29yZFNob3c+CgogICAgQGdldDpRdWVyeSgic2VsZWN0IHN1bShyZWFkVGltZSkgZnJvbSByZWFkUmVjb3JkIikKICAgIHZhbCBhbGxUaW1lOiBMb25nCgogICAgQFF1ZXJ5KAogICAgICAgICIiIgogICAgICAgIHNlbGVjdCBib29rTmFtZSwgc3VtKHJlYWRUaW1lKSBhcyByZWFkVGltZSwgbWF4KGxhc3RSZWFkKSBhcyBsYXN0UmVhZCAKICAgICAgICBmcm9tIHJlYWRSZWNvcmQgCiAgICAgICAgd2hlcmUgYm9va05hbWUgbGlrZSAnJScgfHwgOnNlYXJjaEtleSB8fCAnJScKICAgICAgICBncm91cCBieSBib29rTmFtZSAKICAgICAgICBvcmRlciBieSBib29rTmFtZSBjb2xsYXRlIGxvY2FsaXplZCIiIgogICAgKQogICAgZnVuIHNlYXJjaChzZWFyY2hLZXk6IFN0cmluZyk6IExpc3Q8UmVhZFJlY29yZFNob3c+CgogICAgQFF1ZXJ5KCJzZWxlY3Qgc3VtKHJlYWRUaW1lKSBmcm9tIHJlYWRSZWNvcmQgd2hlcmUgYm9va05hbWUgPSA6Ym9va05hbWUiKQogICAgZnVuIGdldFJlYWRUaW1lKGJvb2tOYW1lOiBTdHJpbmcpOiBMb25nPwoKICAgIEBRdWVyeSgic2VsZWN0IHJlYWRUaW1lIGZyb20gcmVhZFJlY29yZCB3aGVyZSBkZXZpY2VJZCA9IDphbmRyb2lkSWQgYW5kIGJvb2tOYW1lID0gOmJvb2tOYW1lIikKICAgIGZ1biBnZXRSZWFkVGltZShhbmRyb2lkSWQ6IFN0cmluZywgYm9va05hbWU6IFN0cmluZyk6IExvbmc/CgogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LlJFUExBQ0UpCiAgICBmdW4gaW5zZXJ0KHZhcmFyZyByZWFkUmVjb3JkOiBSZWFkUmVjb3JkKQoKICAgIEBVcGRhdGUKICAgIGZ1biB1cGRhdGUodmFyYXJnIHJlY29yZDogUmVhZFJlY29yZCkKCiAgICBARGVsZXRlCiAgICBmdW4gZGVsZXRlKHZhcmFyZyByZWNvcmQ6IFJlYWRSZWNvcmQpCgogICAgQFF1ZXJ5KCJkZWxldGUgZnJvbSByZWFkUmVjb3JkIikKICAgIGZ1biBjbGVhcigpCgogICAgQFF1ZXJ5KCJkZWxldGUgZnJvbSByZWFkUmVjb3JkIHdoZXJlIGJvb2tOYW1lID0gOmJvb2tOYW1lIikKICAgIGZ1biBkZWxldGVCeU5hbWUoYm9va05hbWU6IFN0cmluZykKfQ==
+package io.legado.app.data.dao
+
+import androidx.room.*
+import io.legado.app.data.entities.ReadRecord
+import io.legado.app.data.entities.ReadRecordShow
+
+@Dao
+interface ReadRecordDao {
+
+    @get:Query("select * from readRecord")
+    val all: List<ReadRecord>
+
+    @get:Query(
+        """
+        select bookName, sum(readTime) as readTime, max(lastRead) as lastRead 
+        from readRecord 
+        group by bookName 
+        order by bookName collate localized"""
+    )
+    val allShow: List<ReadRecordShow>
+
+    @get:Query("select sum(readTime) from readRecord")
+    val allTime: Long
+
+    @Query(
+        """
+        select bookName, sum(readTime) as readTime, max(lastRead) as lastRead 
+        from readRecord 
+        where bookName like '%' || :searchKey || '%'
+        group by bookName 
+        order by bookName collate localized"""
+    )
+    fun search(searchKey: String): List<ReadRecordShow>
+
+    @Query("select sum(readTime) from readRecord where bookName = :bookName")
+    fun getReadTime(bookName: String): Long?
+
+    @Query("select readTime from readRecord where deviceId = :androidId and bookName = :bookName")
+    fun getReadTime(androidId: String, bookName: String): Long?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg readRecord: ReadRecord)
+
+    @Update
+    fun update(vararg record: ReadRecord)
+
+    @Delete
+    fun delete(vararg record: ReadRecord)
+
+    @Query("delete from readRecord")
+    fun clear()
+
+    @Query("delete from readRecord where bookName = :bookName")
+    fun deleteByName(bookName: String)
+}

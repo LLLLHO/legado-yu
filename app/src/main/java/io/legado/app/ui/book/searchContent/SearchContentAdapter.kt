@@ -1,1 +1,50 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suc2VhcmNoQ29udGVudAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5JdGVtVmlld0hvbGRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLmFkYXB0ZXIuUmVjeWNsZXJBZGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkl0ZW1TZWFyY2hMaXN0QmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYWNjZW50Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnByaW1hcnlUZXh0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaGV4U3RyaW5nCgoKY2xhc3MgU2VhcmNoQ29udGVudEFkYXB0ZXIoY29udGV4dDogQ29udGV4dCwgdmFsIGNhbGxiYWNrOiBDYWxsYmFjaykgOgogICAgUmVjeWNsZXJBZGFwdGVyPFNlYXJjaFJlc3VsdCwgSXRlbVNlYXJjaExpc3RCaW5kaW5nPihjb250ZXh0KSB7CgogICAgdmFsIHRleHRDb2xvciA9IGNvbnRleHQucHJpbWFyeVRleHRDb2xvci5oZXhTdHJpbmcuc3Vic3RyaW5nKDIpCiAgICB2YWwgYWNjZW50Q29sb3IgPSBjb250ZXh0LmFjY2VudENvbG9yLmhleFN0cmluZy5zdWJzdHJpbmcoMikKCiAgICBvdmVycmlkZSBmdW4gZ2V0Vmlld0JpbmRpbmcocGFyZW50OiBWaWV3R3JvdXApOiBJdGVtU2VhcmNoTGlzdEJpbmRpbmcgewogICAgICAgIHJldHVybiBJdGVtU2VhcmNoTGlzdEJpbmRpbmcuaW5mbGF0ZShpbmZsYXRlciwgcGFyZW50LCBmYWxzZSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gY29udmVydCgKICAgICAgICBob2xkZXI6IEl0ZW1WaWV3SG9sZGVyLAogICAgICAgIGJpbmRpbmc6IEl0ZW1TZWFyY2hMaXN0QmluZGluZywKICAgICAgICBpdGVtOiBTZWFyY2hSZXN1bHQsCiAgICAgICAgcGF5bG9hZHM6IE11dGFibGVMaXN0PEFueT4KICAgICkgewogICAgICAgIGJpbmRpbmcucnVuIHsKICAgICAgICAgICAgdmFsIGlzRHVyID0gY2FsbGJhY2suZHVyQ2hhcHRlckluZGV4KCkgPT0gaXRlbS5jaGFwdGVySW5kZXgKICAgICAgICAgICAgaWYgKHBheWxvYWRzLmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgdHZTZWFyY2hSZXN1bHQudGV4dCA9IGl0ZW0uZ2V0SHRtbENvbXBhdCh0ZXh0Q29sb3IsIGFjY2VudENvbG9yKQogICAgICAgICAgICAgICAgdHZTZWFyY2hSZXN1bHQucGFpbnQuaXNGYWtlQm9sZFRleHQgPSBpc0R1cgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biByZWdpc3Rlckxpc3RlbmVyKGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsIGJpbmRpbmc6IEl0ZW1TZWFyY2hMaXN0QmluZGluZykgewogICAgICAgIGhvbGRlci5pdGVtVmlldy5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBnZXRJdGVtKGhvbGRlci5sYXlvdXRQb3NpdGlvbik/LmxldCB7CiAgICAgICAgICAgICAgICBpZiAoaXQucXVlcnkuaXNOb3RCbGFuaygpKSBjYWxsYmFjay5vcGVuU2VhcmNoUmVzdWx0KGl0LCBob2xkZXIubGF5b3V0UG9zaXRpb24pCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgaW50ZXJmYWNlIENhbGxiYWNrIHsKICAgICAgICBmdW4gb3BlblNlYXJjaFJlc3VsdChzZWFyY2hSZXN1bHQ6IFNlYXJjaFJlc3VsdCwgaW5kZXg6IEludCkKICAgICAgICBmdW4gZHVyQ2hhcHRlckluZGV4KCk6IEludAogICAgfQp9Cg==
+package io.legado.app.ui.book.searchContent
+
+import android.content.Context
+import android.view.ViewGroup
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.databinding.ItemSearchListBinding
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.utils.hexString
+
+
+class SearchContentAdapter(context: Context, val callback: Callback) :
+    RecyclerAdapter<SearchResult, ItemSearchListBinding>(context) {
+
+    val textColor = context.primaryTextColor.hexString.substring(2)
+    val accentColor = context.accentColor.hexString.substring(2)
+
+    override fun getViewBinding(parent: ViewGroup): ItemSearchListBinding {
+        return ItemSearchListBinding.inflate(inflater, parent, false)
+    }
+
+    override fun convert(
+        holder: ItemViewHolder,
+        binding: ItemSearchListBinding,
+        item: SearchResult,
+        payloads: MutableList<Any>
+    ) {
+        binding.run {
+            val isDur = callback.durChapterIndex() == item.chapterIndex
+            if (payloads.isEmpty()) {
+                tvSearchResult.text = item.getHtmlCompat(textColor, accentColor)
+                tvSearchResult.paint.isFakeBoldText = isDur
+            }
+        }
+    }
+
+    override fun registerListener(holder: ItemViewHolder, binding: ItemSearchListBinding) {
+        holder.itemView.setOnClickListener {
+            getItem(holder.layoutPosition)?.let {
+                if (it.query.isNotBlank()) callback.openSearchResult(it, holder.layoutPosition)
+            }
+        }
+    }
+
+    interface Callback {
+        fun openSearchResult(searchResult: SearchResult, index: Int)
+        fun durChapterIndex(): Int
+    }
+}

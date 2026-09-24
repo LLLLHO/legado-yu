@@ -1,1 +1,308 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLndlYkJvb2sKCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlNlYXJjaEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5ydWxlLkJvb2tMaXN0UnVsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLnJ1bGUuRXhwbG9yZUtpbmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLk5vU3RhY2tUcmFjZUV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suQm9va0hlbHAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5zb3VyY2UuZXhwbG9yZUtpbmRzSnNvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLnNvdXJjZS5nZXRCb29rVHlwZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5EZWJ1ZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5hbmFseXplUnVsZS5BbmFseXplUnVsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5hbmFseXplUnVsZS5BbmFseXplUnVsZS5Db21wYW5pb24uc2V0Q29yb3V0aW5lQ29udGV4dAppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5hbmFseXplUnVsZS5BbmFseXplUnVsZS5Db21wYW5pb24uc2V0UnVsZURhdGEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuYW5hbHl6ZVJ1bGUuQW5hbHl6ZVVybAppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5hbmFseXplUnVsZS5SdWxlRGF0YQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT05TdHJpY3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuSHRtbEZvcm1hdHRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5OZXR3b3JrVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuU3RyaW5nVXRpbHMud29yZENvdW50Rm9ybWF0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uQXJyYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jdXJyZW50Q29yb3V0aW5lQ29udGV4dAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmVuc3VyZUFjdGl2ZQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgovKioKICog6I635Y+W5Lmm57GN5YiX6KGoCiAqLwpvYmplY3QgQm9va0xpc3QgewoKICAgIEBUaHJvd3MoRXhjZXB0aW9uOjpjbGFzcykKICAgIHN1c3BlbmQgZnVuIGFuYWx5emVCb29rTGlzdCgKICAgICAgICBib29rU291cmNlOiBCb29rU291cmNlLAogICAgICAgIHJ1bGVEYXRhOiBSdWxlRGF0YSwKICAgICAgICBhbmFseXplVXJsOiBBbmFseXplVXJsLAogICAgICAgIGJhc2VVcmw6IFN0cmluZywKICAgICAgICBib2R5OiBTdHJpbmc/LAogICAgICAgIGlzU2VhcmNoOiBCb29sZWFuID0gdHJ1ZSwKICAgICAgICBpc1JlZGlyZWN0OiBCb29sZWFuID0gZmFsc2UsCiAgICAgICAgZmlsdGVyOiAoKG5hbWU6IFN0cmluZywgYXV0aG9yOiBTdHJpbmcsIGtpbmQ6IFN0cmluZz8pIC0+IEJvb2xlYW4pPyA9IG51bGwsCiAgICAgICAgc2hvdWxkQnJlYWs6ICgoc2l6ZTogSW50KSAtPiBCb29sZWFuKT8gPSBudWxsCiAgICApOiBBcnJheUxpc3Q8U2VhcmNoQm9vaz4gewogICAgICAgIGJvZHkgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKAogICAgICAgICAgICBhcHBDdHguZ2V0U3RyaW5nKAogICAgICAgICAgICAgICAgUi5zdHJpbmcuZXJyb3JfZ2V0X3dlYl9jb250ZW50LAogICAgICAgICAgICAgICAgYW5hbHl6ZVVybC5ydWxlVXJsCiAgICAgICAgICAgICkKICAgICAgICApCiAgICAgICAgdmFsIGJvb2tMaXN0ID0gQXJyYXlMaXN0PFNlYXJjaEJvb2s+KCkKICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4omh6I635Y+W5oiQ5YqfOiR7YW5hbHl6ZVVybC5ydWxlVXJsfSIpCiAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgYm9keSwgc3RhdGUgPSAxMCkKICAgICAgICB2YWwgYW5hbHl6ZVJ1bGUgPSBBbmFseXplUnVsZShydWxlRGF0YSwgYm9va1NvdXJjZSkKICAgICAgICBhbmFseXplUnVsZS5zZXRDb250ZW50KGJvZHkpLnNldEJhc2VVcmwoYmFzZVVybCkKICAgICAgICBhbmFseXplUnVsZS5zZXRSZWRpcmVjdFVybChiYXNlVXJsKQogICAgICAgIGFuYWx5emVSdWxlLnNldENvcm91dGluZUNvbnRleHQoY3VycmVudENvcm91dGluZUNvbnRleHQoKSkKICAgICAgICBpZiAoIWlzU2VhcmNoKSB7CiAgICAgICAgICAgIGNoZWNrRXhwbG9yZUpzb24oYm9va1NvdXJjZSkKICAgICAgICB9CiAgICAgICAgaWYgKGlzU2VhcmNoKSBib29rU291cmNlLmJvb2tVcmxQYXR0ZXJuPy5sZXQgewogICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgIGlmIChiYXNlVXJsLm1hdGNoZXMoaXQudG9SZWdleCgpKSkgewogICAgICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKJoemTvuaOpeS4uuivpuaDhemhtSIpCiAgICAgICAgICAgICAgICBnZXRJbmZvSXRlbSgKICAgICAgICAgICAgICAgICAgICBib29rU291cmNlLAogICAgICAgICAgICAgICAgICAgIGFuYWx5emVSdWxlLAogICAgICAgICAgICAgICAgICAgIGFuYWx5emVVcmwsCiAgICAgICAgICAgICAgICAgICAgYm9keSwKICAgICAgICAgICAgICAgICAgICBiYXNlVXJsLAogICAgICAgICAgICAgICAgICAgIHJ1bGVEYXRhLmdldFZhcmlhYmxlKCksCiAgICAgICAgICAgICAgICAgICAgaXNSZWRpcmVjdCwKICAgICAgICAgICAgICAgICAgICBmaWx0ZXIKICAgICAgICAgICAgICAgICk/LmxldCB7IHNlYXJjaEJvb2sgLT4KICAgICAgICAgICAgICAgICAgICBzZWFyY2hCb29rLmluZm9IdG1sID0gYm9keQogICAgICAgICAgICAgICAgICAgIGJvb2tMaXN0LmFkZChzZWFyY2hCb29rKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmV0dXJuIGJvb2tMaXN0CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIGNvbGxlY3Rpb25zOiBMaXN0PEFueT4KICAgICAgICB2YXIgcmV2ZXJzZSA9IGZhbHNlCiAgICAgICAgdmFsIGJvb2tMaXN0UnVsZTogQm9va0xpc3RSdWxlID0gd2hlbiB7CiAgICAgICAgICAgIGlzU2VhcmNoIC0+IGJvb2tTb3VyY2UuZ2V0U2VhcmNoUnVsZSgpCiAgICAgICAgICAgIGJvb2tTb3VyY2UuZ2V0RXhwbG9yZVJ1bGUoKS5ib29rTGlzdC5pc051bGxPckJsYW5rKCkgLT4gYm9va1NvdXJjZS5nZXRTZWFyY2hSdWxlKCkKICAgICAgICAgICAgZWxzZSAtPiBib29rU291cmNlLmdldEV4cGxvcmVSdWxlKCkKICAgICAgICB9CiAgICAgICAgdmFyIHJ1bGVMaXN0OiBTdHJpbmcgPSBib29rTGlzdFJ1bGUuYm9va0xpc3QgPzogIiIKICAgICAgICBpZiAocnVsZUxpc3Quc3RhcnRzV2l0aCgiLSIpKSB7CiAgICAgICAgICAgIHJldmVyc2UgPSB0cnVlCiAgICAgICAgICAgIHJ1bGVMaXN0ID0gcnVsZUxpc3Quc3Vic3RyaW5nKDEpCiAgICAgICAgfQogICAgICAgIGlmIChydWxlTGlzdC5zdGFydHNXaXRoKCIrIikpIHsKICAgICAgICAgICAgcnVsZUxpc3QgPSBydWxlTGlzdC5zdWJzdHJpbmcoMSkKICAgICAgICB9CiAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUjOiOt+WPluS5puexjeWIl+ihqCIpCiAgICAgICAgY29sbGVjdGlvbnMgPSBhbmFseXplUnVsZS5nZXRFbGVtZW50cyhydWxlTGlzdCkKICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgaWYgKGNvbGxlY3Rpb25zLmlzRW1wdHkoKSAmJiBib29rU291cmNlLmJvb2tVcmxQYXR0ZXJuLmlzTnVsbE9yRW1wdHkoKSkgewogICAgICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSU5YiX6KGo5Li656m6LOaMieivpuaDhemhteino+aekCIpCiAgICAgICAgICAgIGdldEluZm9JdGVtKAogICAgICAgICAgICAgICAgYm9va1NvdXJjZSwgYW5hbHl6ZVJ1bGUsIGFuYWx5emVVcmwsIGJvZHksIGJhc2VVcmwsIHJ1bGVEYXRhLmdldFZhcmlhYmxlKCksCiAgICAgICAgICAgICAgICBpc1JlZGlyZWN0LCBmaWx0ZXIKICAgICAgICAgICAgKT8ubGV0IHsgc2VhcmNoQm9vayAtPgogICAgICAgICAgICAgICAgc2VhcmNoQm9vay5pbmZvSHRtbCA9IGJvZHkKICAgICAgICAgICAgICAgIGJvb2tMaXN0LmFkZChzZWFyY2hCb29rKQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIHJ1bGVOYW1lID0gYW5hbHl6ZVJ1bGUuc3BsaXRTb3VyY2VSdWxlKGJvb2tMaXN0UnVsZS5uYW1lKQogICAgICAgICAgICB2YWwgcnVsZUJvb2tVcmwgPSBhbmFseXplUnVsZS5zcGxpdFNvdXJjZVJ1bGUoYm9va0xpc3RSdWxlLmJvb2tVcmwpCiAgICAgICAgICAgIHZhbCBydWxlQXV0aG9yID0gYW5hbHl6ZVJ1bGUuc3BsaXRTb3VyY2VSdWxlKGJvb2tMaXN0UnVsZS5hdXRob3IpCiAgICAgICAgICAgIHZhbCBydWxlQ292ZXJVcmwgPSBhbmFseXplUnVsZS5zcGxpdFNvdXJjZVJ1bGUoYm9va0xpc3RSdWxlLmNvdmVyVXJsKQogICAgICAgICAgICB2YWwgcnVsZUludHJvID0gYW5hbHl6ZVJ1bGUuc3BsaXRTb3VyY2VSdWxlKGJvb2tMaXN0UnVsZS5pbnRybykKICAgICAgICAgICAgdmFsIHJ1bGVLaW5kID0gYW5hbHl6ZVJ1bGUuc3BsaXRTb3VyY2VSdWxlKGJvb2tMaXN0UnVsZS5raW5kKQogICAgICAgICAgICB2YWwgcnVsZUxhc3RDaGFwdGVyID0gYW5hbHl6ZVJ1bGUuc3BsaXRTb3VyY2VSdWxlKGJvb2tMaXN0UnVsZS5sYXN0Q2hhcHRlcikKICAgICAgICAgICAgdmFsIHJ1bGVXb3JkQ291bnQgPSBhbmFseXplUnVsZS5zcGxpdFNvdXJjZVJ1bGUoYm9va0xpc3RSdWxlLndvcmRDb3VudCkKICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUlOWIl+ihqOWkp+Wwjzoke2NvbGxlY3Rpb25zLnNpemV9IikKICAgICAgICAgICAgZm9yICgoaW5kZXgsIGl0ZW0pIGluIGNvbGxlY3Rpb25zLndpdGhJbmRleCgpKSB7CiAgICAgICAgICAgICAgICBnZXRTZWFyY2hJdGVtKAogICAgICAgICAgICAgICAgICAgIGJvb2tTb3VyY2UsIGFuYWx5emVSdWxlLCBpdGVtLCBiYXNlVXJsLCBydWxlRGF0YS5nZXRWYXJpYWJsZSgpLAogICAgICAgICAgICAgICAgICAgIGluZGV4ID09IDAsCiAgICAgICAgICAgICAgICAgICAgZmlsdGVyLAogICAgICAgICAgICAgICAgICAgIHJ1bGVOYW1lID0gcnVsZU5hbWUsCiAgICAgICAgICAgICAgICAgICAgcnVsZUJvb2tVcmwgPSBydWxlQm9va1VybCwKICAgICAgICAgICAgICAgICAgICBydWxlQXV0aG9yID0gcnVsZUF1dGhvciwKICAgICAgICAgICAgICAgICAgICBydWxlQ292ZXJVcmwgPSBydWxlQ292ZXJVcmwsCiAgICAgICAgICAgICAgICAgICAgcnVsZUludHJvID0gcnVsZUludHJvLAogICAgICAgICAgICAgICAgICAgIHJ1bGVLaW5kID0gcnVsZUtpbmQsCiAgICAgICAgICAgICAgICAgICAgcnVsZUxhc3RDaGFwdGVyID0gcnVsZUxhc3RDaGFwdGVyLAogICAgICAgICAgICAgICAgICAgIHJ1bGVXb3JkQ291bnQgPSBydWxlV29yZENvdW50CiAgICAgICAgICAgICAgICApPy5sZXQgeyBzZWFyY2hCb29rIC0+CiAgICAgICAgICAgICAgICAgICAgaWYgKGJhc2VVcmwgPT0gc2VhcmNoQm9vay5ib29rVXJsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNlYXJjaEJvb2suaW5mb0h0bWwgPSBib2R5CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGJvb2tMaXN0LmFkZChzZWFyY2hCb29rKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKHNob3VsZEJyZWFrPy5pbnZva2UoYm9va0xpc3Quc2l6ZSkgPT0gdHJ1ZSkgewogICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGxoID0gTGlua2VkSGFzaFNldChib29rTGlzdCkKICAgICAgICAgICAgYm9va0xpc3QuY2xlYXIoKQogICAgICAgICAgICBib29rTGlzdC5hZGRBbGwobGgpCiAgICAgICAgICAgIGlmIChyZXZlcnNlKSB7CiAgICAgICAgICAgICAgICBib29rTGlzdC5yZXZlcnNlKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4peH5Lmm57GN5oC75pWwOiR7Ym9va0xpc3Quc2l6ZX0iKQogICAgICAgIHJldHVybiBib29rTGlzdAogICAgfQoKICAgIEBUaHJvd3MoRXhjZXB0aW9uOjpjbGFzcykKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gZ2V0SW5mb0l0ZW0oCiAgICAgICAgYm9va1NvdXJjZTogQm9va1NvdXJjZSwKICAgICAgICBhbmFseXplUnVsZTogQW5hbHl6ZVJ1bGUsCiAgICAgICAgYW5hbHl6ZVVybDogQW5hbHl6ZVVybCwKICAgICAgICBib2R5OiBTdHJpbmcsCiAgICAgICAgYmFzZVVybDogU3RyaW5nLAogICAgICAgIHZhcmlhYmxlOiBTdHJpbmc/LAogICAgICAgIGlzUmVkaXJlY3Q6IEJvb2xlYW4sCiAgICAgICAgZmlsdGVyOiAoKG5hbWU6IFN0cmluZywgYXV0aG9yOiBTdHJpbmcsIGtpbmQ6IFN0cmluZz8pIC0+IEJvb2xlYW4pPwogICAgKTogU2VhcmNoQm9vaz8gewogICAgICAgIHZhbCBib29rID0gQm9vayh2YXJpYWJsZSA9IHZhcmlhYmxlKQogICAgICAgIGJvb2suYm9va1VybCA9IGlmIChpc1JlZGlyZWN0KSB7CiAgICAgICAgICAgIGJhc2VVcmwKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBOZXR3b3JrVXRpbHMuZ2V0QWJzb2x1dGVVUkwoYW5hbHl6ZVVybC51cmwsIGFuYWx5emVVcmwucnVsZVVybCkKICAgICAgICB9CiAgICAgICAgYm9vay5vcmlnaW4gPSBib29rU291cmNlLmJvb2tTb3VyY2VVcmwKICAgICAgICBib29rLm9yaWdpbk5hbWUgPSBib29rU291cmNlLmJvb2tTb3VyY2VOYW1lCiAgICAgICAgYm9vay5vcmlnaW5PcmRlciA9IGJvb2tTb3VyY2UuY3VzdG9tT3JkZXIKICAgICAgICBib29rLnR5cGUgPSBib29rU291cmNlLmdldEJvb2tUeXBlKCkKICAgICAgICBhbmFseXplUnVsZS5zZXRSdWxlRGF0YShib29rKQogICAgICAgIEJvb2tJbmZvLmFuYWx5emVCb29rSW5mbygKICAgICAgICAgICAgYm9vaywKICAgICAgICAgICAgYm9keSwKICAgICAgICAgICAgYW5hbHl6ZVJ1bGUsCiAgICAgICAgICAgIGJvb2tTb3VyY2UsCiAgICAgICAgICAgIGJhc2VVcmwsCiAgICAgICAgICAgIGJhc2VVcmwsCiAgICAgICAgICAgIGZhbHNlCiAgICAgICAgKQogICAgICAgIGlmIChmaWx0ZXI/Lmludm9rZShib29rLm5hbWUsIGJvb2suYXV0aG9yLCBib29rLmtpbmQpID09IGZhbHNlKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQogICAgICAgIGlmIChib29rLm5hbWUuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgIHJldHVybiBib29rLnRvU2VhcmNoQm9vaygpCiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgQFRocm93cyhFeGNlcHRpb246OmNsYXNzKQogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBnZXRTZWFyY2hJdGVtKAogICAgICAgIGJvb2tTb3VyY2U6IEJvb2tTb3VyY2UsCiAgICAgICAgYW5hbHl6ZVJ1bGU6IEFuYWx5emVSdWxlLAogICAgICAgIGl0ZW06IEFueSwKICAgICAgICBiYXNlVXJsOiBTdHJpbmcsCiAgICAgICAgdmFyaWFibGU6IFN0cmluZz8sCiAgICAgICAgbG9nOiBCb29sZWFuLAogICAgICAgIGZpbHRlcjogKChuYW1lOiBTdHJpbmcsIGF1dGhvcjogU3RyaW5nLCBraW5kOiBTdHJpbmc/KSAtPiBCb29sZWFuKT8sCiAgICAgICAgcnVsZU5hbWU6IExpc3Q8QW5hbHl6ZVJ1bGUuU291cmNlUnVsZT4sCiAgICAgICAgcnVsZUJvb2tVcmw6IExpc3Q8QW5hbHl6ZVJ1bGUuU291cmNlUnVsZT4sCiAgICAgICAgcnVsZUF1dGhvcjogTGlzdDxBbmFseXplUnVsZS5Tb3VyY2VSdWxlPiwKICAgICAgICBydWxlS2luZDogTGlzdDxBbmFseXplUnVsZS5Tb3VyY2VSdWxlPiwKICAgICAgICBydWxlQ292ZXJVcmw6IExpc3Q8QW5hbHl6ZVJ1bGUuU291cmNlUnVsZT4sCiAgICAgICAgcnVsZVdvcmRDb3VudDogTGlzdDxBbmFseXplUnVsZS5Tb3VyY2VSdWxlPiwKICAgICAgICBydWxlSW50cm86IExpc3Q8QW5hbHl6ZVJ1bGUuU291cmNlUnVsZT4sCiAgICAgICAgcnVsZUxhc3RDaGFwdGVyOiBMaXN0PEFuYWx5emVSdWxlLlNvdXJjZVJ1bGU+CiAgICApOiBTZWFyY2hCb29rPyB7CiAgICAgICAgdmFsIHNlYXJjaEJvb2sgPSBTZWFyY2hCb29rKHZhcmlhYmxlID0gdmFyaWFibGUpCiAgICAgICAgc2VhcmNoQm9vay50eXBlID0gYm9va1NvdXJjZS5nZXRCb29rVHlwZSgpCiAgICAgICAgc2VhcmNoQm9vay5vcmlnaW4gPSBib29rU291cmNlLmJvb2tTb3VyY2VVcmwKICAgICAgICBzZWFyY2hCb29rLm9yaWdpbk5hbWUgPSBib29rU291cmNlLmJvb2tTb3VyY2VOYW1lCiAgICAgICAgc2VhcmNoQm9vay5vcmlnaW5PcmRlciA9IGJvb2tTb3VyY2UuY3VzdG9tT3JkZXIKICAgICAgICBhbmFseXplUnVsZS5zZXRSdWxlRGF0YShzZWFyY2hCb29rKQogICAgICAgIGFuYWx5emVSdWxlLnNldENvbnRlbnQoaXRlbSkKICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUjOiOt+WPluS5puWQjSIsIGxvZykKICAgICAgICBzZWFyY2hCb29rLm5hbWUgPSBCb29rSGVscC5mb3JtYXRCb29rTmFtZShhbmFseXplUnVsZS5nZXRTdHJpbmcocnVsZU5hbWUpKQogICAgICAgIERlYnVnLmxvZyhib29rU291cmNlLmJvb2tTb3VyY2VVcmwsICLilJQke3NlYXJjaEJvb2submFtZX0iLCBsb2cpCiAgICAgICAgaWYgKHNlYXJjaEJvb2submFtZS5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSM6I635Y+W5L2c6ICFIiwgbG9nKQogICAgICAgICAgICBzZWFyY2hCb29rLmF1dGhvciA9IEJvb2tIZWxwLmZvcm1hdEJvb2tBdXRob3IoYW5hbHl6ZVJ1bGUuZ2V0U3RyaW5nKHJ1bGVBdXRob3IpKQogICAgICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSUJHtzZWFyY2hCb29rLmF1dGhvcn0iLCBsb2cpCiAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUjOiOt+WPluWIhuexuyIsIGxvZykKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHNlYXJjaEJvb2sua2luZCA9IGFuYWx5emVSdWxlLmdldFN0cmluZ0xpc3QocnVsZUtpbmQpPy5qb2luVG9TdHJpbmcoIiwiKQogICAgICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUlCR7c2VhcmNoQm9vay5raW5kID86ICIifSIsIGxvZykKICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSUJHtlLmxvY2FsaXplZE1lc3NhZ2V9IiwgbG9nKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChmaWx0ZXI/Lmludm9rZShzZWFyY2hCb29rLm5hbWUsIHNlYXJjaEJvb2suYXV0aG9yLCBzZWFyY2hCb29rLmtpbmQpID09IGZhbHNlKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUjOiOt+WPluWtl+aVsCIsIGxvZykKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHNlYXJjaEJvb2sud29yZENvdW50ID0gd29yZENvdW50Rm9ybWF0KGFuYWx5emVSdWxlLmdldFN0cmluZyhydWxlV29yZENvdW50KSkKICAgICAgICAgICAgICAgIERlYnVnLmxvZyhib29rU291cmNlLmJvb2tTb3VyY2VVcmwsICLilJQke3NlYXJjaEJvb2sud29yZENvdW50fSIsIGxvZykKICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSUJHtlLmxvY2FsaXplZE1lc3NhZ2V9IiwgbG9nKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUjOiOt+WPluacgOaWsOeroOiKgiIsIGxvZykKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHNlYXJjaEJvb2subGF0ZXN0Q2hhcHRlclRpdGxlID0gYW5hbHl6ZVJ1bGUuZ2V0U3RyaW5nKHJ1bGVMYXN0Q2hhcHRlcikKICAgICAgICAgICAgICAgIERlYnVnLmxvZyhib29rU291cmNlLmJvb2tTb3VyY2VVcmwsICLilJQke3NlYXJjaEJvb2subGF0ZXN0Q2hhcHRlclRpdGxlfSIsIGxvZykKICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSUJHtlLmxvY2FsaXplZE1lc3NhZ2V9IiwgbG9nKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUjOiOt+WPlueugOS7iyIsIGxvZykKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHNlYXJjaEJvb2suaW50cm8gPSBIdG1sRm9ybWF0dGVyLmZvcm1hdChhbmFseXplUnVsZS5nZXRTdHJpbmcocnVsZUludHJvKSkKICAgICAgICAgICAgICAgIERlYnVnLmxvZyhib29rU291cmNlLmJvb2tTb3VyY2VVcmwsICLilJQke3NlYXJjaEJvb2suaW50cm99IiwgbG9nKQogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgICAgIERlYnVnLmxvZyhib29rU291cmNlLmJvb2tTb3VyY2VVcmwsICLilJQke2UubG9jYWxpemVkTWVzc2FnZX0iLCBsb2cpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSM6I635Y+W5bCB6Z2i6ZO+5o6lIiwgbG9nKQogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgYW5hbHl6ZVJ1bGUuZ2V0U3RyaW5nKHJ1bGVDb3ZlclVybCkubGV0IHsKICAgICAgICAgICAgICAgICAgICBpZiAoaXQuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNlYXJjaEJvb2suY292ZXJVcmwgPSBOZXR3b3JrVXRpbHMuZ2V0QWJzb2x1dGVVUkwoYmFzZVVybCwgaXQpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUlCR7c2VhcmNoQm9vay5jb3ZlclVybCA/OiAiIn0iLCBsb2cpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUlCR7ZS5sb2NhbGl6ZWRNZXNzYWdlfSIsIGxvZykKICAgICAgICAgICAgfQogICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgIERlYnVnLmxvZyhib29rU291cmNlLmJvb2tTb3VyY2VVcmwsICLilIzojrflj5bor6bmg4XpobXpk77mjqUiLCBsb2cpCiAgICAgICAgICAgIHNlYXJjaEJvb2suYm9va1VybCA9IGFuYWx5emVSdWxlLmdldFN0cmluZyhydWxlQm9va1VybCwgaXNVcmwgPSB0cnVlKQogICAgICAgICAgICBpZiAoc2VhcmNoQm9vay5ib29rVXJsLmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgc2VhcmNoQm9vay5ib29rVXJsID0gYmFzZVVybAogICAgICAgICAgICB9CiAgICAgICAgICAgIERlYnVnLmxvZyhib29rU291cmNlLmJvb2tTb3VyY2VVcmwsICLilJQke3NlYXJjaEJvb2suYm9va1VybH0iLCBsb2cpCiAgICAgICAgICAgIHJldHVybiBzZWFyY2hCb29rCiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2hlY2tFeHBsb3JlSnNvbihib29rU291cmNlOiBCb29rU291cmNlKSB7CiAgICAgICAgaWYgKERlYnVnLmNhbGxiYWNrID09IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHZhbCBqc29uID0gYm9va1NvdXJjZS5leHBsb3JlS2luZHNKc29uKCkKICAgICAgICBpZiAoanNvbi5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHZhbCBraW5kcyA9IEdTT05TdHJpY3QuZnJvbUpzb25BcnJheTxFeHBsb3JlS2luZD4oanNvbikuZ2V0T3JOdWxsKCkKICAgICAgICBpZiAoa2luZHMgIT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgR1NPTi5mcm9tSnNvbkFycmF5PEV4cGxvcmVLaW5kPihqc29uKS5nZXRPck51bGwoKT8ubGV0IHsKICAgICAgICAgICAgRGVidWcubG9nKCLiiaHlj5HnjrDlnLDlnYDop4TliJkgSlNPTiDmoLzlvI/kuI3op4TojIPvvIzor7fmlLnkuLrop4TojIPmoLzlvI8iKQogICAgICAgIH0KICAgIH0KCn0=
+package io.legado.app.model.webBook
+
+import io.legado.app.R
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookSource
+import io.legado.app.data.entities.SearchBook
+import io.legado.app.data.entities.rule.BookListRule
+import io.legado.app.data.entities.rule.ExploreKind
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.book.BookHelp
+import io.legado.app.help.source.exploreKindsJson
+import io.legado.app.help.source.getBookType
+import io.legado.app.model.Debug
+import io.legado.app.model.analyzeRule.AnalyzeRule
+import io.legado.app.model.analyzeRule.AnalyzeRule.Companion.setCoroutineContext
+import io.legado.app.model.analyzeRule.AnalyzeRule.Companion.setRuleData
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import io.legado.app.model.analyzeRule.RuleData
+import io.legado.app.utils.GSON
+import io.legado.app.utils.GSONStrict
+import io.legado.app.utils.HtmlFormatter
+import io.legado.app.utils.NetworkUtils
+import io.legado.app.utils.StringUtils.wordCountFormat
+import io.legado.app.utils.fromJsonArray
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
+import splitties.init.appCtx
+
+/**
+ * 获取书籍列表
+ */
+object BookList {
+
+    @Throws(Exception::class)
+    suspend fun analyzeBookList(
+        bookSource: BookSource,
+        ruleData: RuleData,
+        analyzeUrl: AnalyzeUrl,
+        baseUrl: String,
+        body: String?,
+        isSearch: Boolean = true,
+        isRedirect: Boolean = false,
+        filter: ((name: String, author: String, kind: String?) -> Boolean)? = null,
+        shouldBreak: ((size: Int) -> Boolean)? = null
+    ): ArrayList<SearchBook> {
+        body ?: throw NoStackTraceException(
+            appCtx.getString(
+                R.string.error_get_web_content,
+                analyzeUrl.ruleUrl
+            )
+        )
+        val bookList = ArrayList<SearchBook>()
+        Debug.log(bookSource.bookSourceUrl, "≡获取成功:${analyzeUrl.ruleUrl}")
+        Debug.log(bookSource.bookSourceUrl, body, state = 10)
+        val analyzeRule = AnalyzeRule(ruleData, bookSource)
+        analyzeRule.setContent(body).setBaseUrl(baseUrl)
+        analyzeRule.setRedirectUrl(baseUrl)
+        analyzeRule.setCoroutineContext(currentCoroutineContext())
+        if (!isSearch) {
+            checkExploreJson(bookSource)
+        }
+        if (isSearch) bookSource.bookUrlPattern?.let {
+            currentCoroutineContext().ensureActive()
+            if (baseUrl.matches(it.toRegex())) {
+                Debug.log(bookSource.bookSourceUrl, "≡链接为详情页")
+                getInfoItem(
+                    bookSource,
+                    analyzeRule,
+                    analyzeUrl,
+                    body,
+                    baseUrl,
+                    ruleData.getVariable(),
+                    isRedirect,
+                    filter
+                )?.let { searchBook ->
+                    searchBook.infoHtml = body
+                    bookList.add(searchBook)
+                }
+                return bookList
+            }
+        }
+        val collections: List<Any>
+        var reverse = false
+        val bookListRule: BookListRule = when {
+            isSearch -> bookSource.getSearchRule()
+            bookSource.getExploreRule().bookList.isNullOrBlank() -> bookSource.getSearchRule()
+            else -> bookSource.getExploreRule()
+        }
+        var ruleList: String = bookListRule.bookList ?: ""
+        if (ruleList.startsWith("-")) {
+            reverse = true
+            ruleList = ruleList.substring(1)
+        }
+        if (ruleList.startsWith("+")) {
+            ruleList = ruleList.substring(1)
+        }
+        Debug.log(bookSource.bookSourceUrl, "┌获取书籍列表")
+        collections = analyzeRule.getElements(ruleList)
+        currentCoroutineContext().ensureActive()
+        if (collections.isEmpty() && bookSource.bookUrlPattern.isNullOrEmpty()) {
+            Debug.log(bookSource.bookSourceUrl, "└列表为空,按详情页解析")
+            getInfoItem(
+                bookSource, analyzeRule, analyzeUrl, body, baseUrl, ruleData.getVariable(),
+                isRedirect, filter
+            )?.let { searchBook ->
+                searchBook.infoHtml = body
+                bookList.add(searchBook)
+            }
+        } else {
+            val ruleName = analyzeRule.splitSourceRule(bookListRule.name)
+            val ruleBookUrl = analyzeRule.splitSourceRule(bookListRule.bookUrl)
+            val ruleAuthor = analyzeRule.splitSourceRule(bookListRule.author)
+            val ruleCoverUrl = analyzeRule.splitSourceRule(bookListRule.coverUrl)
+            val ruleIntro = analyzeRule.splitSourceRule(bookListRule.intro)
+            val ruleKind = analyzeRule.splitSourceRule(bookListRule.kind)
+            val ruleLastChapter = analyzeRule.splitSourceRule(bookListRule.lastChapter)
+            val ruleWordCount = analyzeRule.splitSourceRule(bookListRule.wordCount)
+            Debug.log(bookSource.bookSourceUrl, "└列表大小:${collections.size}")
+            for ((index, item) in collections.withIndex()) {
+                getSearchItem(
+                    bookSource, analyzeRule, item, baseUrl, ruleData.getVariable(),
+                    index == 0,
+                    filter,
+                    ruleName = ruleName,
+                    ruleBookUrl = ruleBookUrl,
+                    ruleAuthor = ruleAuthor,
+                    ruleCoverUrl = ruleCoverUrl,
+                    ruleIntro = ruleIntro,
+                    ruleKind = ruleKind,
+                    ruleLastChapter = ruleLastChapter,
+                    ruleWordCount = ruleWordCount
+                )?.let { searchBook ->
+                    if (baseUrl == searchBook.bookUrl) {
+                        searchBook.infoHtml = body
+                    }
+                    bookList.add(searchBook)
+                }
+                if (shouldBreak?.invoke(bookList.size) == true) {
+                    break
+                }
+            }
+            val lh = LinkedHashSet(bookList)
+            bookList.clear()
+            bookList.addAll(lh)
+            if (reverse) {
+                bookList.reverse()
+            }
+        }
+        Debug.log(bookSource.bookSourceUrl, "◇书籍总数:${bookList.size}")
+        return bookList
+    }
+
+    @Throws(Exception::class)
+    private suspend fun getInfoItem(
+        bookSource: BookSource,
+        analyzeRule: AnalyzeRule,
+        analyzeUrl: AnalyzeUrl,
+        body: String,
+        baseUrl: String,
+        variable: String?,
+        isRedirect: Boolean,
+        filter: ((name: String, author: String, kind: String?) -> Boolean)?
+    ): SearchBook? {
+        val book = Book(variable = variable)
+        book.bookUrl = if (isRedirect) {
+            baseUrl
+        } else {
+            NetworkUtils.getAbsoluteURL(analyzeUrl.url, analyzeUrl.ruleUrl)
+        }
+        book.origin = bookSource.bookSourceUrl
+        book.originName = bookSource.bookSourceName
+        book.originOrder = bookSource.customOrder
+        book.type = bookSource.getBookType()
+        analyzeRule.setRuleData(book)
+        BookInfo.analyzeBookInfo(
+            book,
+            body,
+            analyzeRule,
+            bookSource,
+            baseUrl,
+            baseUrl,
+            false
+        )
+        if (filter?.invoke(book.name, book.author, book.kind) == false) {
+            return null
+        }
+        if (book.name.isNotBlank()) {
+            return book.toSearchBook()
+        }
+        return null
+    }
+
+    @Throws(Exception::class)
+    private suspend fun getSearchItem(
+        bookSource: BookSource,
+        analyzeRule: AnalyzeRule,
+        item: Any,
+        baseUrl: String,
+        variable: String?,
+        log: Boolean,
+        filter: ((name: String, author: String, kind: String?) -> Boolean)?,
+        ruleName: List<AnalyzeRule.SourceRule>,
+        ruleBookUrl: List<AnalyzeRule.SourceRule>,
+        ruleAuthor: List<AnalyzeRule.SourceRule>,
+        ruleKind: List<AnalyzeRule.SourceRule>,
+        ruleCoverUrl: List<AnalyzeRule.SourceRule>,
+        ruleWordCount: List<AnalyzeRule.SourceRule>,
+        ruleIntro: List<AnalyzeRule.SourceRule>,
+        ruleLastChapter: List<AnalyzeRule.SourceRule>
+    ): SearchBook? {
+        val searchBook = SearchBook(variable = variable)
+        searchBook.type = bookSource.getBookType()
+        searchBook.origin = bookSource.bookSourceUrl
+        searchBook.originName = bookSource.bookSourceName
+        searchBook.originOrder = bookSource.customOrder
+        analyzeRule.setRuleData(searchBook)
+        analyzeRule.setContent(item)
+        currentCoroutineContext().ensureActive()
+        Debug.log(bookSource.bookSourceUrl, "┌获取书名", log)
+        searchBook.name = BookHelp.formatBookName(analyzeRule.getString(ruleName))
+        Debug.log(bookSource.bookSourceUrl, "└${searchBook.name}", log)
+        if (searchBook.name.isNotEmpty()) {
+            currentCoroutineContext().ensureActive()
+            Debug.log(bookSource.bookSourceUrl, "┌获取作者", log)
+            searchBook.author = BookHelp.formatBookAuthor(analyzeRule.getString(ruleAuthor))
+            Debug.log(bookSource.bookSourceUrl, "└${searchBook.author}", log)
+            currentCoroutineContext().ensureActive()
+            Debug.log(bookSource.bookSourceUrl, "┌获取分类", log)
+            try {
+                searchBook.kind = analyzeRule.getStringList(ruleKind)?.joinToString(",")
+                Debug.log(bookSource.bookSourceUrl, "└${searchBook.kind ?: ""}", log)
+            } catch (e: Exception) {
+                currentCoroutineContext().ensureActive()
+                Debug.log(bookSource.bookSourceUrl, "└${e.localizedMessage}", log)
+            }
+            if (filter?.invoke(searchBook.name, searchBook.author, searchBook.kind) == false) {
+                return null
+            }
+            currentCoroutineContext().ensureActive()
+            Debug.log(bookSource.bookSourceUrl, "┌获取字数", log)
+            try {
+                searchBook.wordCount = wordCountFormat(analyzeRule.getString(ruleWordCount))
+                Debug.log(bookSource.bookSourceUrl, "└${searchBook.wordCount}", log)
+            } catch (e: Exception) {
+                currentCoroutineContext().ensureActive()
+                Debug.log(bookSource.bookSourceUrl, "└${e.localizedMessage}", log)
+            }
+            currentCoroutineContext().ensureActive()
+            Debug.log(bookSource.bookSourceUrl, "┌获取最新章节", log)
+            try {
+                searchBook.latestChapterTitle = analyzeRule.getString(ruleLastChapter)
+                Debug.log(bookSource.bookSourceUrl, "└${searchBook.latestChapterTitle}", log)
+            } catch (e: Exception) {
+                currentCoroutineContext().ensureActive()
+                Debug.log(bookSource.bookSourceUrl, "└${e.localizedMessage}", log)
+            }
+            currentCoroutineContext().ensureActive()
+            Debug.log(bookSource.bookSourceUrl, "┌获取简介", log)
+            try {
+                searchBook.intro = HtmlFormatter.format(analyzeRule.getString(ruleIntro))
+                Debug.log(bookSource.bookSourceUrl, "└${searchBook.intro}", log)
+            } catch (e: Exception) {
+                currentCoroutineContext().ensureActive()
+                Debug.log(bookSource.bookSourceUrl, "└${e.localizedMessage}", log)
+            }
+            currentCoroutineContext().ensureActive()
+            Debug.log(bookSource.bookSourceUrl, "┌获取封面链接", log)
+            try {
+                analyzeRule.getString(ruleCoverUrl).let {
+                    if (it.isNotEmpty()) {
+                        searchBook.coverUrl = NetworkUtils.getAbsoluteURL(baseUrl, it)
+                    }
+                }
+                Debug.log(bookSource.bookSourceUrl, "└${searchBook.coverUrl ?: ""}", log)
+            } catch (e: Exception) {
+                currentCoroutineContext().ensureActive()
+                Debug.log(bookSource.bookSourceUrl, "└${e.localizedMessage}", log)
+            }
+            currentCoroutineContext().ensureActive()
+            Debug.log(bookSource.bookSourceUrl, "┌获取详情页链接", log)
+            searchBook.bookUrl = analyzeRule.getString(ruleBookUrl, isUrl = true)
+            if (searchBook.bookUrl.isEmpty()) {
+                searchBook.bookUrl = baseUrl
+            }
+            Debug.log(bookSource.bookSourceUrl, "└${searchBook.bookUrl}", log)
+            return searchBook
+        }
+        return null
+    }
+
+    private fun checkExploreJson(bookSource: BookSource) {
+        if (Debug.callback == null) {
+            return
+        }
+        val json = bookSource.exploreKindsJson()
+        if (json.isEmpty()) {
+            return
+        }
+        val kinds = GSONStrict.fromJsonArray<ExploreKind>(json).getOrNull()
+        if (kinds != null) {
+            return
+        }
+        GSON.fromJsonArray<ExploreKind>(json).getOrNull()?.let {
+            Debug.log("≡发现地址规则 JSON 格式不规范，请改为规范格式")
+        }
+    }
+
+}

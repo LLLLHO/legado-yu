@@ -1,1 +1,33 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBCRE8gRWxlbWVudCBNb2R1bGUgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1iZG8tMS5tb2QKCiAgICAgICAgIFRoaXMgaXMgWEhUTUwsIGEgcmVmb3JtdWxhdGlvbiBvZiBIVE1MIGFzIGEgbW9kdWxhciBYTUwgYXBwbGljYXRpb24uCiAgICAgICAgIENvcHlyaWdodCAxOTk4LTIwMDUgVzNDIChNSVQsIEVSQ0lNLCBLZWlvKSwgQWxsIFJpZ2h0cyBSZXNlcnZlZC4KICAgICAgICAgUmV2aXNpb246ICRJZDogeGh0bWwtYmRvLTEubW9kLHYgMS4xIDIwMTAvMDcvMjkgMTM6NDI6NDYgYmVydGFpbHMgRXhwICQgU01JCgogICAgICAgICBUaGlzIERURCBtb2R1bGUgaXMgaWRlbnRpZmllZCBieSB0aGUgUFVCTElDIGFuZCBTWVNURU0gaWRlbnRpZmllcnM6CgogICAgICAgICAgIFBVQkxJQyAiLS8vVzNDLy9FTEVNRU5UUyBYSFRNTCBCRE8gRWxlbWVudCAxLjAvL0VOIgogICAgICAgICAgIFNZU1RFTSAiaHR0cDovL3d3dy53My5vcmcvTWFya1VwL0RURC94aHRtbC1iZG8tMS5tb2QiCgogICAgICAgICBSZXZpc2lvbnM6CiAgICAgICAgIChub25lKQogICAgICAgICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tIEJpZGlyZWN0aW9uYWwgT3ZlcnJpZGUgKGJkbykgRWxlbWVudAoKICAgICAgICAgVGhpcyBtb2R1bGVzIGRlY2xhcmVzIHRoZSBlbGVtZW50ICdiZG8nLCB1c2VkIHRvIG92ZXJyaWRlIHRoZQogICAgICAgICBVbmljb2RlIGJpZGlyZWN0aW9uYWwgYWxnb3JpdGhtIGZvciBzZWxlY3RlZCBmcmFnbWVudHMgb2YgdGV4dC4KCiAgICAgICAgIERFUEVOREVOQ0lFUzoKICAgICAgICAgUmVsaWVzIG9uIHRoZSBjb25kaXRpb25hbCBzZWN0aW9uIGtleXdvcmQgJVhIVE1MLmJpZGk7IGRlY2xhcmVkCiAgICAgICAgIGFzICJJTkNMVURFIi4gQmlkaXJlY3Rpb25hbCB0ZXh0IHN1cHBvcnQgaW5jbHVkZXMgYm90aCB0aGUgYmRvCiAgICAgICAgIGVsZW1lbnQgYW5kIHRoZSAnZGlyJyBhdHRyaWJ1dGUuCiAgICAtLT4KCiAgICA8IUVOVElUWSAlIGJkby5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyViZG8uZWxlbWVudDtbPCFFTlRJVFkgJSBiZG8uY29udGVudCIoICNQQ0RBVEEgfCAlSW5saW5lLm1peDsgKSoiPjwhRU5USVRZICUgYmRvLnFuYW1lICAiYmRvIiA+PCFFTEVNRU5UICViZG8ucW5hbWU7ICAlYmRvLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBiZG8uZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIGJkby5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyViZG8uYXR0bGlzdDtbPCFBVFRMSVNUICViZG8ucW5hbWU7JUNvcmUuYXR0cmliOyAgICAlbGFuZy5hdHRyaWI7ZGlyICAgICAgICAgICggbHRyIHwgcnRsICkgICAgICAgICAgICAjUkVRVUlSRUQ+XV0+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtYmRvLTEubW9kIC0tPgo=
+<!-- ...................................................................... -->
+    <!-- XHTML BDO Element Module ............................................. -->
+    <!-- file: xhtml-bdo-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-bdo-1.mod,v 1.1 2010/07/29 13:42:46 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML BDO Element 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-bdo-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Bidirectional Override (bdo) Element
+
+         This modules declares the element 'bdo', used to override the
+         Unicode bidirectional algorithm for selected fragments of text.
+
+         DEPENDENCIES:
+         Relies on the conditional section keyword %XHTML.bidi; declared
+         as "INCLUDE". Bidirectional text support includes both the bdo
+         element and the 'dir' attribute.
+    -->
+
+    <!ENTITY % bdo.element  "INCLUDE" ><![%bdo.element;[<!ENTITY % bdo.content"( #PCDATA | %Inline.mix; )*"><!ENTITY % bdo.qname  "bdo" ><!ELEMENT %bdo.qname;  %bdo.content; ><!-- end of bdo.element -->]]>
+
+    <!ENTITY % bdo.attlist  "INCLUDE" ><![%bdo.attlist;[<!ATTLIST %bdo.qname;%Core.attrib;    %lang.attrib;dir          ( ltr | rtl )            #REQUIRED>]]>
+
+    <!-- end of xhtml-bdo-1.mod -->

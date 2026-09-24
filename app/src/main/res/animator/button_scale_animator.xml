@@ -1,1 +1,54 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNlbGVjdG9yIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+CiAgICA8IS0tIOmAieS4reeKtuaAgSAtLT4KICAgIDxpdGVtIGFuZHJvaWQ6c3RhdGVfc2VsZWN0ZWQ9InRydWUiPgogICAgICAgIDxzZXQ+CiAgICAgICAgICAgIDxvYmplY3RBbmltYXRvcgogICAgICAgICAgICAgICAgYW5kcm9pZDpkdXJhdGlvbj0iMTIwIgogICAgICAgICAgICAgICAgYW5kcm9pZDpwcm9wZXJ0eU5hbWU9InNjYWxlWCIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6dmFsdWVUbz0iMC45MiIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6dmFsdWVUeXBlPSJmbG9hdFR5cGUiCiAgICAgICAgICAgICAgICBhbmRyb2lkOmludGVycG9sYXRvcj0iQGFuZHJvaWQ6aW50ZXJwb2xhdG9yL292ZXJzaG9vdCIgLz4KICAgICAgICAgICAgPG9iamVjdEFuaW1hdG9yCiAgICAgICAgICAgICAgICBhbmRyb2lkOmR1cmF0aW9uPSIxMjAiCiAgICAgICAgICAgICAgICBhbmRyb2lkOnByb3BlcnR5TmFtZT0ic2NhbGVZIgogICAgICAgICAgICAgICAgYW5kcm9pZDp2YWx1ZVRvPSIwLjkyIgogICAgICAgICAgICAgICAgYW5kcm9pZDp2YWx1ZVR5cGU9ImZsb2F0VHlwZSIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6aW50ZXJwb2xhdG9yPSJAYW5kcm9pZDppbnRlcnBvbGF0b3Ivb3ZlcnNob290IiAvPgogICAgICAgIDwvc2V0PgogICAgPC9pdGVtPgogICAgPCEtLSDmjInkuIvnirbmgIEgLS0+CiAgICA8aXRlbSBhbmRyb2lkOnN0YXRlX3ByZXNzZWQ9InRydWUiPgogICAgICAgIDxzZXQ+CiAgICAgICAgICAgIDxvYmplY3RBbmltYXRvcgogICAgICAgICAgICAgICAgYW5kcm9pZDpkdXJhdGlvbj0iMTIwIgogICAgICAgICAgICAgICAgYW5kcm9pZDpwcm9wZXJ0eU5hbWU9InNjYWxlWCIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6dmFsdWVUbz0iMC45MiIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6dmFsdWVUeXBlPSJmbG9hdFR5cGUiCiAgICAgICAgICAgICAgICBhbmRyb2lkOmludGVycG9sYXRvcj0iQGFuZHJvaWQ6aW50ZXJwb2xhdG9yL292ZXJzaG9vdCIgLz4KICAgICAgICAgICAgPG9iamVjdEFuaW1hdG9yCiAgICAgICAgICAgICAgICBhbmRyb2lkOmR1cmF0aW9uPSIxMjAiCiAgICAgICAgICAgICAgICBhbmRyb2lkOnByb3BlcnR5TmFtZT0ic2NhbGVZIgogICAgICAgICAgICAgICAgYW5kcm9pZDp2YWx1ZVRvPSIwLjkyIgogICAgICAgICAgICAgICAgYW5kcm9pZDp2YWx1ZVR5cGU9ImZsb2F0VHlwZSIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6aW50ZXJwb2xhdG9yPSJAYW5kcm9pZDppbnRlcnBvbGF0b3Ivb3ZlcnNob290IiAvPgogICAgICAgIDwvc2V0PgogICAgPC9pdGVtPgogICAgPCEtLSDpu5jorqTnirbmgIEgLS0+CiAgICA8aXRlbT4KICAgICAgICA8c2V0PgogICAgICAgICAgICA8b2JqZWN0QW5pbWF0b3IKICAgICAgICAgICAgICAgIGFuZHJvaWQ6ZHVyYXRpb249IjEyMCIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6cHJvcGVydHlOYW1lPSJzY2FsZVgiCiAgICAgICAgICAgICAgICBhbmRyb2lkOnZhbHVlVG89IjEuMCIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6dmFsdWVUeXBlPSJmbG9hdFR5cGUiCiAgICAgICAgICAgICAgICBhbmRyb2lkOmludGVycG9sYXRvcj0iQGFuZHJvaWQ6aW50ZXJwb2xhdG9yL292ZXJzaG9vdCIgLz4KICAgICAgICAgICAgPG9iamVjdEFuaW1hdG9yCiAgICAgICAgICAgICAgICBhbmRyb2lkOmR1cmF0aW9uPSIxMjAiCiAgICAgICAgICAgICAgICBhbmRyb2lkOnByb3BlcnR5TmFtZT0ic2NhbGVZIgogICAgICAgICAgICAgICAgYW5kcm9pZDp2YWx1ZVRvPSIxLjAiCiAgICAgICAgICAgICAgICBhbmRyb2lkOnZhbHVlVHlwZT0iZmxvYXRUeXBlIgogICAgICAgICAgICAgICAgYW5kcm9pZDppbnRlcnBvbGF0b3I9IkBhbmRyb2lkOmludGVycG9sYXRvci9vdmVyc2hvb3QiIC8+CiAgICAgICAgPC9zZXQ+CiAgICA8L2l0ZW0+Cjwvc2VsZWN0b3I+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 选中状态 -->
+    <item android:state_selected="true">
+        <set>
+            <objectAnimator
+                android:duration="120"
+                android:propertyName="scaleX"
+                android:valueTo="0.92"
+                android:valueType="floatType"
+                android:interpolator="@android:interpolator/overshoot" />
+            <objectAnimator
+                android:duration="120"
+                android:propertyName="scaleY"
+                android:valueTo="0.92"
+                android:valueType="floatType"
+                android:interpolator="@android:interpolator/overshoot" />
+        </set>
+    </item>
+    <!-- 按下状态 -->
+    <item android:state_pressed="true">
+        <set>
+            <objectAnimator
+                android:duration="120"
+                android:propertyName="scaleX"
+                android:valueTo="0.92"
+                android:valueType="floatType"
+                android:interpolator="@android:interpolator/overshoot" />
+            <objectAnimator
+                android:duration="120"
+                android:propertyName="scaleY"
+                android:valueTo="0.92"
+                android:valueType="floatType"
+                android:interpolator="@android:interpolator/overshoot" />
+        </set>
+    </item>
+    <!-- 默认状态 -->
+    <item>
+        <set>
+            <objectAnimator
+                android:duration="120"
+                android:propertyName="scaleX"
+                android:valueTo="1.0"
+                android:valueType="floatType"
+                android:interpolator="@android:interpolator/overshoot" />
+            <objectAnimator
+                android:duration="120"
+                android:propertyName="scaleY"
+                android:valueTo="1.0"
+                android:valueType="floatType"
+                android:interpolator="@android:interpolator/overshoot" />
+        </set>
+    </item>
+</selector>

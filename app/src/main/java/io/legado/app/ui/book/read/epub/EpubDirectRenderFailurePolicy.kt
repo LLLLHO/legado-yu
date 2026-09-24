@@ -1,1 +1,14 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBvYmplY3QgRXB1YkRpcmVjdFJlbmRlckZhaWx1cmVQb2xpY3kgewoKICAgIGVudW0gY2xhc3MgQWN0aW9uIHsKICAgICAgICBLZWVwVmlzaWJsZURvY3VtZW50LAogICAgICAgIFNob3dFcnJvcgogICAgfQoKICAgIGZ1biBkZWNpZGUoaGFzVmlzaWJsZURvY3VtZW50OiBCb29sZWFuKTogQWN0aW9uIHsKICAgICAgICBpZiAoaGFzVmlzaWJsZURvY3VtZW50KSByZXR1cm4gQWN0aW9uLktlZXBWaXNpYmxlRG9jdW1lbnQKICAgICAgICByZXR1cm4gQWN0aW9uLlNob3dFcnJvcgogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+internal object EpubDirectRenderFailurePolicy {
+
+    enum class Action {
+        KeepVisibleDocument,
+        ShowError
+    }
+
+    fun decide(hasVisibleDocument: Boolean): Action {
+        if (hasVisibleDocument) return Action.KeepVisibleDocument
+        return Action.ShowError
+    }
+}

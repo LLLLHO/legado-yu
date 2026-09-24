@@ -1,1 +1,12 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPG1lbnUgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIj4KCiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9leHBvcnQiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9leHBvcnQiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZXhwb3J0X21kIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvZXhwb3J0X21kIiAvPgoKPC9tZW51Pg==
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_export"
+        android:title="@string/export" />
+
+    <item
+        android:id="@+id/menu_export_md"
+        android:title="@string/export_md" />
+
+</menu>

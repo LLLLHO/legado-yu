@@ -1,1 +1,452 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGFsb3VkCgppbXBvcnQgYW5kcm9pZC5tZWRpYS5NZWRpYUNvZGVjCmltcG9ydCBhbmRyb2lkLm1lZGlhLk1lZGlhRXh0cmFjdG9yCmltcG9ydCBhbmRyb2lkLm1lZGlhLk1lZGlhRm9ybWF0CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5yZWFkYWxvdWQuc3BlZWNoLlNwZWVjaFJvdXRlCmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0CmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEubmlvLkJ5dGVCdWZmZXIKaW1wb3J0IGtvdGxpbi5tYXRoLmxvZzEwCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKaW1wb3J0IGtvdGxpbi5tYXRoLnBvdwppbXBvcnQga290bGluLm1hdGguc3FydAoKb2JqZWN0IFJlYWRBbG91ZFNwZWFrZXJMb3VkbmVzc01hbmFnZXIgewoKICAgIHByaXZhdGUgY29uc3QgdmFsIFBFQUtfTElNSVQgPSAwLjk2ZgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUlOX1JNUyA9IDAuMDAxZgogICAgcHJpdmF0ZSBjb25zdCB2YWwgVk9JQ0VfR0FURSA9IDAuMDEyZgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUlOX0FOQUxZU0lTX1NBTVBMRVMgPSA0XzAwMAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0FOQUxZU0lTX1NBTVBMRVMgPSA5NjBfMDAwCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfTEVBUk5FRF9TQU1QTEVTX1BFUl9TUEVBS0VSID0gMzIKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9TVEFUUyA9IDI0MAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUlOX01FRElBTl9TUEVBS0VSUyA9IDIKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9BVFRFTlVBVElPTl9EQiA9IDlmCgogICAgcHJpdmF0ZSB2YWwgbG9jayA9IEFueSgpCiAgICBwcml2YXRlIHZhciBjYWNoZWRSYXcgPSAiIgogICAgcHJpdmF0ZSB2YXIgY2FjaGVkU3RhdHM6IE11dGFibGVNYXA8U3RyaW5nLCBMb3VkbmVzc1N0YXQ+ID0gbGlua2VkTWFwT2YoKQogICAgcHJpdmF0ZSB2YWwgYW5hbHl6aW5nS2V5cyA9IG11dGFibGVTZXRPZjxTdHJpbmc+KCkKCiAgICBkYXRhIGNsYXNzIExvdWRuZXNzSW5mbygKICAgICAgICB2YWwgc3BlYWtlcktleTogU3RyaW5nLAogICAgICAgIHZhbCBnYWluOiBGbG9hdCwKICAgICAgICB2YWwgbGVhcm5lZDogQm9vbGVhbgogICAgKQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBMb3VkbmVzc1N0YXQoCiAgICAgICAgdmFsIGNvdW50OiBJbnQsCiAgICAgICAgdmFsIGFjdGl2ZVJtc0RiOiBGbG9hdCwKICAgICAgICB2YWwgZnVsbFJtc0RiOiBGbG9hdCwKICAgICAgICB2YWwgcGVhazogRmxvYXQsCiAgICAgICAgdmFsIHZvaWNlZFJhdGlvOiBGbG9hdCwKICAgICAgICB2YWwgdXBkYXRlZEF0OiBMb25nLAogICAgICAgIHZhbCBuYXJyYXRvcjogQm9vbGVhbgogICAgKQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBBdWRpb0FuYWx5c2lzKAogICAgICAgIHZhbCBhY3RpdmVSbXM6IEZsb2F0LAogICAgICAgIHZhbCBmdWxsUm1zOiBGbG9hdCwKICAgICAgICB2YWwgcGVhazogRmxvYXQsCiAgICAgICAgdmFsIHZvaWNlZFJhdGlvOiBGbG9hdCwKICAgICAgICB2YWwgc2FtcGxlczogSW50CiAgICApCgogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIFBjbVN0YXRzKAogICAgICAgIHZhbCBmdWxsU3VtU3F1YXJlczogRG91YmxlLAogICAgICAgIHZhbCBhY3RpdmVTdW1TcXVhcmVzOiBEb3VibGUsCiAgICAgICAgdmFsIHBlYWs6IEZsb2F0LAogICAgICAgIHZhbCBzYW1wbGVzOiBJbnQsCiAgICAgICAgdmFsIGFjdGl2ZVNhbXBsZXM6IEludAogICAgKQoKICAgIGZ1biBpbmZvRm9yKAogICAgICAgIGl0ZW06IFJlYWRBbG91ZFNwZWVjaFBsYW5JdGVtPywKICAgICAgICByb3V0ZTogU3BlZWNoUm91dGU/CiAgICApOiBMb3VkbmVzc0luZm8gewogICAgICAgIGlmICghQXBwQ29uZmlnLnJlYWRBbG91ZFNwZWFrZXJMb3VkbmVzc0VuYWJsZWQpIHsKICAgICAgICAgICAgcmV0dXJuIExvdWRuZXNzSW5mbyhzcGVha2VyS2V5KGl0ZW0sIHJvdXRlKSwgMWYsIGZhbHNlKQogICAgICAgIH0KICAgICAgICB2YWwga2V5ID0gc3BlYWtlcktleShpdGVtLCByb3V0ZSkKICAgICAgICB2YWwgc25hcHNob3QgPSBzdGF0cygpCiAgICAgICAgdmFsIHN0YXQgPSBzbmFwc2hvdFtrZXldCiAgICAgICAgdmFsIG1heEdhaW4gPSAoQXBwQ29uZmlnLnJlYWRBbG91ZE1heFNwZWFrZXJHYWluIC8gMTAwZikuY29lcmNlSW4oMS4wNWYsIDIuNGYpCiAgICAgICAgdmFsIG1pbkdhaW4gPSAoMWYgLyBtYXhHYWluKS5jb2VyY2VJbigwLjM1ZiwgMWYpCiAgICAgICAgdmFsIHRhcmdldERiID0gbWVkaWFuRGIoc25hcHNob3QudmFsdWVzKQogICAgICAgIHZhbCBsZWFybmVkR2FpbiA9IGlmIChzdGF0ICE9IG51bGwgJiYgdGFyZ2V0RGIgIT0gbnVsbCkgewogICAgICAgICAgICB2YWwgc3BlYWtlckRiID0gc3RhdC5kYkZvckdhaW4oKQogICAgICAgICAgICB2YWwgc2FtcGxlQ29uZmlkZW5jZSA9IHN0YXQuY291bnQudG9GbG9hdCgpIC8gKHN0YXQuY291bnQgKyA0ZikKICAgICAgICAgICAgdmFsIHBvcHVsYXRpb25Db25maWRlbmNlID0gKChzbmFwc2hvdC5zaXplIC0gMSkudG9GbG9hdCgpIC8gNWYpLmNvZXJjZUluKDAuMzVmLCAxZikKICAgICAgICAgICAgdmFsIGNvcnJlY3Rpb25EYiA9ICgodGFyZ2V0RGIgLSBzcGVha2VyRGIpICogc2FtcGxlQ29uZmlkZW5jZSAqIHBvcHVsYXRpb25Db25maWRlbmNlKQogICAgICAgICAgICAgICAgLmNvZXJjZUluKC1NQVhfQVRURU5VQVRJT05fREIsIGRiRm9yR2FpbihtYXhHYWluKSkKICAgICAgICAgICAgdmFsIHBlYWtHdWFyZCA9IGlmIChzdGF0LnBlYWsgPiBNSU5fUk1TKSBQRUFLX0xJTUlUIC8gc3RhdC5wZWFrIGVsc2UgbWF4R2FpbgogICAgICAgICAgICBkYlRvR2Fpbihjb3JyZWN0aW9uRGIpLmNvZXJjZUF0TW9zdChwZWFrR3VhcmQpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgMWYKICAgICAgICB9CiAgICAgICAgdmFsIGdhaW4gPSBsZWFybmVkR2Fpbi5jb2VyY2VJbihtaW5HYWluLCBtYXhHYWluKQogICAgICAgIHJldHVybiBMb3VkbmVzc0luZm8oa2V5LCBnYWluLCBzdGF0ICE9IG51bGwpCiAgICB9CgogICAgZnVuIGdhaW5Gb3IoCiAgICAgICAgaXRlbTogUmVhZEFsb3VkU3BlZWNoUGxhbkl0ZW0/LAogICAgICAgIHJvdXRlOiBTcGVlY2hSb3V0ZT8KICAgICk6IEZsb2F0IHsKICAgICAgICByZXR1cm4gaW5mb0ZvcihpdGVtLCByb3V0ZSkuZ2FpbgogICAgfQoKICAgIGZ1biBsZWFybmVkU3BlYWtlckNvdW50KCk6IEludCA9IHN0YXRzKCkuc2l6ZQoKICAgIGZ1biBuZWVkc0FuYWx5c2lzKAogICAgICAgIGl0ZW06IFJlYWRBbG91ZFNwZWVjaFBsYW5JdGVtPywKICAgICAgICByb3V0ZTogU3BlZWNoUm91dGU/CiAgICApOiBCb29sZWFuIHsKICAgICAgICBpZiAoIUFwcENvbmZpZy5yZWFkQWxvdWRTcGVha2VyTG91ZG5lc3NFbmFibGVkKSByZXR1cm4gZmFsc2UKICAgICAgICB2YWwga2V5ID0gc3BlYWtlcktleShpdGVtLCByb3V0ZSkKICAgICAgICByZXR1cm4gc3luY2hyb25pemVkKGxvY2spIHsKICAgICAgICAgICAgdmFsIHN0YXQgPSBzdGF0cygpW2tleV0KICAgICAgICAgICAgc3RhdCA9PSBudWxsIHx8IHN0YXQuY291bnQgPCBNQVhfTEVBUk5FRF9TQU1QTEVTX1BFUl9TUEVBS0VSCiAgICAgICAgfQogICAgfQoKICAgIGZ1biByZXNldCgpIHsKICAgICAgICBzeW5jaHJvbml6ZWQobG9jaykgewogICAgICAgICAgICBjYWNoZWRSYXcgPSAiIgogICAgICAgICAgICBjYWNoZWRTdGF0cyA9IGxpbmtlZE1hcE9mKCkKICAgICAgICAgICAgQXBwQ29uZmlnLnJlYWRBbG91ZFNwZWFrZXJMb3VkbmVzc1N0YXRzID0gIiIKICAgICAgICB9CiAgICB9CgogICAgZnVuIGFuYWx5emVBbmRSZWNvcmQoCiAgICAgICAgZmlsZTogRmlsZSwKICAgICAgICBpdGVtOiBSZWFkQWxvdWRTcGVlY2hQbGFuSXRlbT8sCiAgICAgICAgcm91dGU6IFNwZWVjaFJvdXRlPwogICAgKSB7CiAgICAgICAgaWYgKCFBcHBDb25maWcucmVhZEFsb3VkU3BlYWtlckxvdWRuZXNzRW5hYmxlZCB8fCAhZmlsZS5leGlzdHMoKSB8fCBmaWxlLmxlbmd0aCgpIDw9IDBMKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwga2V5ID0gc3BlYWtlcktleShpdGVtLCByb3V0ZSkKICAgICAgICBpZiAoIWJlZ2luQW5hbHlzaXMoa2V5KSkgcmV0dXJuCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIGFuYWx5c2lzID0gcnVuQ2F0Y2hpbmcgeyBhbmFseXplKGZpbGUpIH0KICAgICAgICAgICAgICAgIC5vbkZhaWx1cmUgeyBBcHBMb2cucHV0RGVidWcoIuWPkeiogOS6uuWTjeW6puWIhuaekOWksei0pTogJHtpdC5sb2NhbGl6ZWRNZXNzYWdlID86IGl0LmphdmFDbGFzcy5zaW1wbGVOYW1lfSIpIH0KICAgICAgICAgICAgICAgIC5nZXRPck51bGwoKQogICAgICAgICAgICAgICAgPzogcmV0dXJuCiAgICAgICAgICAgIGlmIChhbmFseXNpcy5zYW1wbGVzIDwgTUlOX0FOQUxZU0lTX1NBTVBMRVMgfHwKICAgICAgICAgICAgICAgIChhbmFseXNpcy5hY3RpdmVSbXMgPD0gTUlOX1JNUyAmJiBhbmFseXNpcy5mdWxsUm1zIDw9IE1JTl9STVMpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgc3luY2hyb25pemVkKGxvY2spIHsKICAgICAgICAgICAgICAgIHZhbCBtYXAgPSBzdGF0cygpLnRvTXV0YWJsZU1hcCgpCiAgICAgICAgICAgICAgICB2YWwgb2xkID0gbWFwW2tleV0KICAgICAgICAgICAgICAgIHZhbCBvbGRXZWlnaHQgPSBvbGQ/LmNvdW50Py5jb2VyY2VBdE1vc3QoNDgpID86IDAKICAgICAgICAgICAgICAgIHZhbCBuZXdDb3VudCA9ICgob2xkPy5jb3VudCA/OiAwKSArIDEpLmNvZXJjZUF0TW9zdCg5OTkpCiAgICAgICAgICAgICAgICB2YWwgYWN0aXZlUm1zRGIgPSBpZiAob2xkID09IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICBybXNUb0RiKGFuYWx5c2lzLmFjdGl2ZVJtcykKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgKChvbGQuYWN0aXZlUm1zRGIgKiBvbGRXZWlnaHQpICsgcm1zVG9EYihhbmFseXNpcy5hY3RpdmVSbXMpKSAvIChvbGRXZWlnaHQgKyAxKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIGZ1bGxSbXNEYiA9IGlmIChvbGQgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIHJtc1RvRGIoYW5hbHlzaXMuZnVsbFJtcykKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgKChvbGQuZnVsbFJtc0RiICogb2xkV2VpZ2h0KSArIHJtc1RvRGIoYW5hbHlzaXMuZnVsbFJtcykpIC8gKG9sZFdlaWdodCArIDEpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgcGVhayA9IGlmIChvbGQgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIGFuYWx5c2lzLnBlYWsKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgKChvbGQucGVhayAqIG9sZFdlaWdodCkgKyBhbmFseXNpcy5wZWFrKSAvIChvbGRXZWlnaHQgKyAxKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIHZvaWNlZFJhdGlvID0gaWYgKG9sZCA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgYW5hbHlzaXMudm9pY2VkUmF0aW8KICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgKChvbGQudm9pY2VkUmF0aW8gKiBvbGRXZWlnaHQpICsgYW5hbHlzaXMudm9pY2VkUmF0aW8pIC8gKG9sZFdlaWdodCArIDEpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBtYXBba2V5XSA9IExvdWRuZXNzU3RhdCgKICAgICAgICAgICAgICAgICAgICBjb3VudCA9IG5ld0NvdW50LAogICAgICAgICAgICAgICAgICAgIGFjdGl2ZVJtc0RiID0gYWN0aXZlUm1zRGIsCiAgICAgICAgICAgICAgICAgICAgZnVsbFJtc0RiID0gZnVsbFJtc0RiLAogICAgICAgICAgICAgICAgICAgIHBlYWsgPSBwZWFrLmNvZXJjZUluKDBmLCAxZiksCiAgICAgICAgICAgICAgICAgICAgdm9pY2VkUmF0aW8gPSB2b2ljZWRSYXRpby5jb2VyY2VJbigwZiwgMWYpLAogICAgICAgICAgICAgICAgICAgIHVwZGF0ZWRBdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgICAgICAgICAgICAgICAgIG5hcnJhdG9yID0gaXRlbT8ubmFycmF0b3IgIT0gZmFsc2UKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGNhY2hlZFN0YXRzID0gbWFwLmVudHJpZXMKICAgICAgICAgICAgICAgICAgICAuc29ydGVkQnlEZXNjZW5kaW5nIHsgaXQudmFsdWUudXBkYXRlZEF0IH0KICAgICAgICAgICAgICAgICAgICAudGFrZShNQVhfU1RBVFMpCiAgICAgICAgICAgICAgICAgICAgLmFzc29jaWF0ZSB7IGl0LmtleSB0byBpdC52YWx1ZSB9CiAgICAgICAgICAgICAgICAgICAgLnRvTXV0YWJsZU1hcCgpCiAgICAgICAgICAgICAgICBwZXJzaXN0TG9ja2VkKCkKICAgICAgICAgICAgfQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHN5bmNocm9uaXplZChsb2NrKSB7CiAgICAgICAgICAgICAgICBhbmFseXppbmdLZXlzLnJlbW92ZShrZXkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYmVnaW5BbmFseXNpcyhrZXk6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBzeW5jaHJvbml6ZWQobG9jaykgewogICAgICAgICAgICB2YWwgb2xkID0gc3RhdHMoKVtrZXldCiAgICAgICAgICAgIGlmIChvbGQgIT0gbnVsbCAmJiBvbGQuY291bnQgPj0gTUFYX0xFQVJORURfU0FNUExFU19QRVJfU1BFQUtFUikgewogICAgICAgICAgICAgICAgZmFsc2UKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGFuYWx5emluZ0tleXMuYWRkKGtleSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzcGVha2VyS2V5KAogICAgICAgIGl0ZW06IFJlYWRBbG91ZFNwZWVjaFBsYW5JdGVtPywKICAgICAgICByb3V0ZTogU3BlZWNoUm91dGU/CiAgICApOiBTdHJpbmcgewogICAgICAgIHZhbCByZXNvbHZlZFJvdXRlID0gcm91dGUgPzogaXRlbT8ucm91dGUKICAgICAgICByZXNvbHZlZFJvdXRlPy50YWtlSWYgeyBpdC5pc0NvbmZpZ3VyZWQgfT8ubGV0IHsKICAgICAgICAgICAgcmV0dXJuIGxpc3RPZigKICAgICAgICAgICAgICAgICJ2b2ljZSIsCiAgICAgICAgICAgICAgICBpdC5lbmdpbmVUeXBlLAogICAgICAgICAgICAgICAgaXQuZW5naW5lVmFsdWUsCiAgICAgICAgICAgICAgICBpdC50b25lSUQsCiAgICAgICAgICAgICAgICBpdC5zcGVha2VyTmFtZQogICAgICAgICAgICApLmpvaW5Ub1N0cmluZygifCIpCiAgICAgICAgfQogICAgICAgIGlmIChpdGVtPy5uYXJyYXRvciAhPSBmYWxzZSkgcmV0dXJuICJuYXJyYXRvcnxkZWZhdWx0IgogICAgICAgIGlmICgoaXRlbT8uY2hhcmFjdGVySWQgPzogMEwpID4gMEwpIHJldHVybiAiY2hhcmFjdGVyOiR7aXRlbT8uY2hhcmFjdGVySWR9IgogICAgICAgIHJldHVybiBsaXN0T2YoCiAgICAgICAgICAgICJyb2xlIiwKICAgICAgICAgICAgaXRlbT8ucm9sZVR5cGUub3JFbXB0eSgpLAogICAgICAgICAgICBpdGVtPy5jaGFyYWN0ZXJOYW1lLm9yRW1wdHkoKQogICAgICAgICkuam9pblRvU3RyaW5nKCJ8IikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzdGF0cygpOiBNdXRhYmxlTWFwPFN0cmluZywgTG91ZG5lc3NTdGF0PiB7CiAgICAgICAgdmFsIHJhdyA9IEFwcENvbmZpZy5yZWFkQWxvdWRTcGVha2VyTG91ZG5lc3NTdGF0cwogICAgICAgIHN5bmNocm9uaXplZChsb2NrKSB7CiAgICAgICAgICAgIGlmIChyYXcgPT0gY2FjaGVkUmF3KSByZXR1cm4gY2FjaGVkU3RhdHMKICAgICAgICAgICAgY2FjaGVkUmF3ID0gcmF3CiAgICAgICAgICAgIGNhY2hlZFN0YXRzID0gcGFyc2UocmF3KQogICAgICAgICAgICByZXR1cm4gY2FjaGVkU3RhdHMKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGFyc2UocmF3OiBTdHJpbmcpOiBNdXRhYmxlTWFwPFN0cmluZywgTG91ZG5lc3NTdGF0PiB7CiAgICAgICAgaWYgKHJhdy5pc0JsYW5rKCkpIHJldHVybiBsaW5rZWRNYXBPZigpCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIHJvb3QgPSBKU09OT2JqZWN0KHJhdykKICAgICAgICAgICAgdmFsIHJlc3VsdCA9IGxpbmtlZE1hcE9mPFN0cmluZywgTG91ZG5lc3NTdGF0PigpCiAgICAgICAgICAgIHJvb3Qua2V5cygpLmZvckVhY2ggeyBrZXkgLT4KICAgICAgICAgICAgICAgIHZhbCBvYmogPSByb290Lm9wdEpTT05PYmplY3Qoa2V5KSA/OiByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICAgICAgdmFsIGNvdW50ID0gb2JqLm9wdEludCgiY291bnQiLCAwKQogICAgICAgICAgICAgICAgdmFsIGxlZ2FjeVJtcyA9IG9iai5vcHREb3VibGUoInJtcyIsIDAuMCkudG9GbG9hdCgpCiAgICAgICAgICAgICAgICB2YWwgYWN0aXZlUm1zID0gb2JqLm9wdERvdWJsZSgiYWN0aXZlUm1zIiwgbGVnYWN5Um1zLnRvRG91YmxlKCkpLnRvRmxvYXQoKQogICAgICAgICAgICAgICAgdmFsIGZ1bGxSbXMgPSBvYmoub3B0RG91YmxlKCJmdWxsUm1zIiwgbGVnYWN5Um1zLnRvRG91YmxlKCkpLnRvRmxvYXQoKQogICAgICAgICAgICAgICAgdmFsIGFjdGl2ZVJtc0RiID0gb2JqLm9wdERvdWJsZSgKICAgICAgICAgICAgICAgICAgICAiYWN0aXZlUm1zRGIiLAogICAgICAgICAgICAgICAgICAgIHJtc1RvRGIoYWN0aXZlUm1zKS50b0RvdWJsZSgpCiAgICAgICAgICAgICAgICApLnRvRmxvYXQoKQogICAgICAgICAgICAgICAgdmFsIGZ1bGxSbXNEYiA9IG9iai5vcHREb3VibGUoCiAgICAgICAgICAgICAgICAgICAgImZ1bGxSbXNEYiIsCiAgICAgICAgICAgICAgICAgICAgcm1zVG9EYihmdWxsUm1zKS50b0RvdWJsZSgpCiAgICAgICAgICAgICAgICApLnRvRmxvYXQoKQogICAgICAgICAgICAgICAgdmFsIHBlYWsgPSBvYmoub3B0RG91YmxlKCJwZWFrIiwgMC4wKS50b0Zsb2F0KCkKICAgICAgICAgICAgICAgIHZhbCB2b2ljZWRSYXRpbyA9IG9iai5vcHREb3VibGUoInZvaWNlZFJhdGlvIiwgMS4wKS50b0Zsb2F0KCkKICAgICAgICAgICAgICAgIHZhbCB1cGRhdGVkQXQgPSBvYmoub3B0TG9uZygidXBkYXRlZEF0IiwgMEwpCiAgICAgICAgICAgICAgICB2YWwgbmFycmF0b3IgPSBvYmoub3B0Qm9vbGVhbigibmFycmF0b3IiLCBrZXkuc3RhcnRzV2l0aCgibmFycmF0b3IiKSkKICAgICAgICAgICAgICAgIGlmIChjb3VudCA+IDAgJiYgYWN0aXZlUm1zRGIuaXNGaW5pdGUoKSAmJiBmdWxsUm1zRGIuaXNGaW5pdGUoKSkgewogICAgICAgICAgICAgICAgICAgIHJlc3VsdFtrZXldID0gTG91ZG5lc3NTdGF0KAogICAgICAgICAgICAgICAgICAgICAgICBjb3VudCwKICAgICAgICAgICAgICAgICAgICAgICAgYWN0aXZlUm1zRGIsCiAgICAgICAgICAgICAgICAgICAgICAgIGZ1bGxSbXNEYiwKICAgICAgICAgICAgICAgICAgICAgICAgcGVhaywKICAgICAgICAgICAgICAgICAgICAgICAgdm9pY2VkUmF0aW8sCiAgICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZWRBdCwKICAgICAgICAgICAgICAgICAgICAgICAgbmFycmF0b3IKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmVzdWx0CiAgICAgICAgfS5nZXRPckRlZmF1bHQobGlua2VkTWFwT2YoKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwZXJzaXN0TG9ja2VkKCkgewogICAgICAgIHZhbCByb290ID0gSlNPTk9iamVjdCgpCiAgICAgICAgY2FjaGVkU3RhdHMuZm9yRWFjaCB7IChrZXksIHN0YXQpIC0+CiAgICAgICAgICAgIHJvb3QucHV0KGtleSwgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHB1dCgiY291bnQiLCBzdGF0LmNvdW50KQogICAgICAgICAgICAgICAgcHV0KCJybXMiLCBkYlRvUm1zKHN0YXQuZnVsbFJtc0RiKSkKICAgICAgICAgICAgICAgIHB1dCgiYWN0aXZlUm1zIiwgZGJUb1JtcyhzdGF0LmFjdGl2ZVJtc0RiKSkKICAgICAgICAgICAgICAgIHB1dCgiZnVsbFJtcyIsIGRiVG9SbXMoc3RhdC5mdWxsUm1zRGIpKQogICAgICAgICAgICAgICAgcHV0KCJhY3RpdmVSbXNEYiIsIHN0YXQuYWN0aXZlUm1zRGIpCiAgICAgICAgICAgICAgICBwdXQoImZ1bGxSbXNEYiIsIHN0YXQuZnVsbFJtc0RiKQogICAgICAgICAgICAgICAgcHV0KCJwZWFrIiwgc3RhdC5wZWFrKQogICAgICAgICAgICAgICAgcHV0KCJ2b2ljZWRSYXRpbyIsIHN0YXQudm9pY2VkUmF0aW8pCiAgICAgICAgICAgICAgICBwdXQoInVwZGF0ZWRBdCIsIHN0YXQudXBkYXRlZEF0KQogICAgICAgICAgICAgICAgcHV0KCJuYXJyYXRvciIsIHN0YXQubmFycmF0b3IpCiAgICAgICAgICAgIH0pCiAgICAgICAgfQogICAgICAgIGNhY2hlZFJhdyA9IHJvb3QudG9TdHJpbmcoKQogICAgICAgIEFwcENvbmZpZy5yZWFkQWxvdWRTcGVha2VyTG91ZG5lc3NTdGF0cyA9IGNhY2hlZFJhdwogICAgfQoKICAgIHByaXZhdGUgZnVuIGFuYWx5emUoZmlsZTogRmlsZSk6IEF1ZGlvQW5hbHlzaXM/IHsKICAgICAgICB2YWwgZXh0cmFjdG9yID0gTWVkaWFFeHRyYWN0b3IoKQogICAgICAgIHZhciBjb2RlYzogTWVkaWFDb2RlYz8gPSBudWxsCiAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgIGV4dHJhY3Rvci5zZXREYXRhU291cmNlKGZpbGUuYWJzb2x1dGVQYXRoKQogICAgICAgICAgICB2YXIgdHJhY2tJbmRleCA9IC0xCiAgICAgICAgICAgIHZhciBmb3JtYXQ6IE1lZGlhRm9ybWF0PyA9IG51bGwKICAgICAgICAgICAgZm9yIChpIGluIDAgdW50aWwgZXh0cmFjdG9yLnRyYWNrQ291bnQpIHsKICAgICAgICAgICAgICAgIHZhbCBjYW5kaWRhdGUgPSBleHRyYWN0b3IuZ2V0VHJhY2tGb3JtYXQoaSkKICAgICAgICAgICAgICAgIHZhbCBtaW1lID0gY2FuZGlkYXRlLmdldFN0cmluZyhNZWRpYUZvcm1hdC5LRVlfTUlNRSkub3JFbXB0eSgpCiAgICAgICAgICAgICAgICBpZiAobWltZS5zdGFydHNXaXRoKCJhdWRpby8iKSkgewogICAgICAgICAgICAgICAgICAgIHRyYWNrSW5kZXggPSBpCiAgICAgICAgICAgICAgICAgICAgZm9ybWF0ID0gY2FuZGlkYXRlCiAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAodHJhY2tJbmRleCA8IDAgfHwgZm9ybWF0ID09IG51bGwpIHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCBtaW1lID0gZm9ybWF0LmdldFN0cmluZyhNZWRpYUZvcm1hdC5LRVlfTUlNRSkgPzogcmV0dXJuIG51bGwKICAgICAgICAgICAgZXh0cmFjdG9yLnNlbGVjdFRyYWNrKHRyYWNrSW5kZXgpCiAgICAgICAgICAgIGNvZGVjID0gTWVkaWFDb2RlYy5jcmVhdGVEZWNvZGVyQnlUeXBlKG1pbWUpCiAgICAgICAgICAgIGNvZGVjLmNvbmZpZ3VyZShmb3JtYXQsIG51bGwsIG51bGwsIDApCiAgICAgICAgICAgIGNvZGVjLnN0YXJ0KCkKICAgICAgICAgICAgZGVjb2RlKGNvZGVjLCBleHRyYWN0b3IpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyBjb2RlYz8uc3RvcCgpIH0KICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyBjb2RlYz8ucmVsZWFzZSgpIH0KICAgICAgICAgICAgZXh0cmFjdG9yLnJlbGVhc2UoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWNvZGUoCiAgICAgICAgY29kZWM6IE1lZGlhQ29kZWMsCiAgICAgICAgZXh0cmFjdG9yOiBNZWRpYUV4dHJhY3RvcgogICAgKTogQXVkaW9BbmFseXNpcz8gewogICAgICAgIHZhbCBpbmZvID0gTWVkaWFDb2RlYy5CdWZmZXJJbmZvKCkKICAgICAgICB2YXIgaW5wdXRFbmRlZCA9IGZhbHNlCiAgICAgICAgdmFyIG91dHB1dEVuZGVkID0gZmFsc2UKICAgICAgICB2YXIgZnVsbFN1bVNxdWFyZXMgPSAwLjAKICAgICAgICB2YXIgYWN0aXZlU3VtU3F1YXJlcyA9IDAuMAogICAgICAgIHZhciBwZWFrID0gMGYKICAgICAgICB2YXIgc2FtcGxlcyA9IDAKICAgICAgICB2YXIgYWN0aXZlU2FtcGxlcyA9IDAKICAgICAgICB3aGlsZSAoIW91dHB1dEVuZGVkICYmIHNhbXBsZXMgPCBNQVhfQU5BTFlTSVNfU0FNUExFUykgewogICAgICAgICAgICBpZiAoIWlucHV0RW5kZWQpIHsKICAgICAgICAgICAgICAgIHZhbCBpbnB1dEluZGV4ID0gY29kZWMuZGVxdWV1ZUlucHV0QnVmZmVyKDEwXzAwMCkKICAgICAgICAgICAgICAgIGlmIChpbnB1dEluZGV4ID49IDApIHsKICAgICAgICAgICAgICAgICAgICB2YWwgaW5wdXQgPSBjb2RlYy5nZXRJbnB1dEJ1ZmZlcihpbnB1dEluZGV4KQogICAgICAgICAgICAgICAgICAgIGlucHV0Py5jbGVhcigpCiAgICAgICAgICAgICAgICAgICAgdmFsIHNpemUgPSBpbnB1dD8ubGV0IHsgZXh0cmFjdG9yLnJlYWRTYW1wbGVEYXRhKGl0LCAwKSB9ID86IC0xCiAgICAgICAgICAgICAgICAgICAgaWYgKHNpemUgPCAwKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNvZGVjLnF1ZXVlSW5wdXRCdWZmZXIoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnB1dEluZGV4LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgMCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAwTCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIE1lZGlhQ29kZWMuQlVGRkVSX0ZMQUdfRU5EX09GX1NUUkVBTQogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIGlucHV0RW5kZWQgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgY29kZWMucXVldWVJbnB1dEJ1ZmZlcihpbnB1dEluZGV4LCAwLCBzaXplLCBleHRyYWN0b3Iuc2FtcGxlVGltZSwgMCkKICAgICAgICAgICAgICAgICAgICAgICAgZXh0cmFjdG9yLmFkdmFuY2UoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB3aGVuICh2YWwgb3V0cHV0SW5kZXggPSBjb2RlYy5kZXF1ZXVlT3V0cHV0QnVmZmVyKGluZm8sIDEwXzAwMCkpIHsKICAgICAgICAgICAgICAgIE1lZGlhQ29kZWMuSU5GT19UUllfQUdBSU5fTEFURVIgLT4gVW5pdAogICAgICAgICAgICAgICAgTWVkaWFDb2RlYy5JTkZPX09VVFBVVF9GT1JNQVRfQ0hBTkdFRCAtPiBVbml0CiAgICAgICAgICAgICAgICBlbHNlIC0+IGlmIChvdXRwdXRJbmRleCA+PSAwKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGJ1ZmZlciA9IGNvZGVjLmdldE91dHB1dEJ1ZmZlcihvdXRwdXRJbmRleCkKICAgICAgICAgICAgICAgICAgICBpZiAoYnVmZmVyICE9IG51bGwgJiYgaW5mby5zaXplID4gMCkgewogICAgICAgICAgICAgICAgICAgICAgICBidWZmZXIucG9zaXRpb24oaW5mby5vZmZzZXQpCiAgICAgICAgICAgICAgICAgICAgICAgIGJ1ZmZlci5saW1pdChpbmZvLm9mZnNldCArIGluZm8uc2l6ZSkKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHJlc3VsdCA9IHJlYWRQY20xNihidWZmZXIsIE1BWF9BTkFMWVNJU19TQU1QTEVTIC0gc2FtcGxlcykKICAgICAgICAgICAgICAgICAgICAgICAgZnVsbFN1bVNxdWFyZXMgKz0gcmVzdWx0LmZ1bGxTdW1TcXVhcmVzCiAgICAgICAgICAgICAgICAgICAgICAgIGFjdGl2ZVN1bVNxdWFyZXMgKz0gcmVzdWx0LmFjdGl2ZVN1bVNxdWFyZXMKICAgICAgICAgICAgICAgICAgICAgICAgcGVhayA9IG1heChwZWFrLCByZXN1bHQucGVhaykKICAgICAgICAgICAgICAgICAgICAgICAgc2FtcGxlcyArPSByZXN1bHQuc2FtcGxlcwogICAgICAgICAgICAgICAgICAgICAgICBhY3RpdmVTYW1wbGVzICs9IHJlc3VsdC5hY3RpdmVTYW1wbGVzCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIG91dHB1dEVuZGVkID0gaW5mby5mbGFncyBhbmQgTWVkaWFDb2RlYy5CVUZGRVJfRkxBR19FTkRfT0ZfU1RSRUFNICE9IDAKICAgICAgICAgICAgICAgICAgICBjb2RlYy5yZWxlYXNlT3V0cHV0QnVmZmVyKG91dHB1dEluZGV4LCBmYWxzZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoc2FtcGxlcyA8PSAwKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCB1c2FibGVBY3RpdmVTYW1wbGVzID0gYWN0aXZlU2FtcGxlcy50YWtlSWYgeyBpdCA+PSBNSU5fQU5BTFlTSVNfU0FNUExFUyAvIDYgfSA/OiAwCiAgICAgICAgdmFsIGZ1bGxSbXMgPSBzcXJ0KGZ1bGxTdW1TcXVhcmVzIC8gc2FtcGxlcykudG9GbG9hdCgpCiAgICAgICAgdmFsIGFjdGl2ZVJtcyA9IGlmICh1c2FibGVBY3RpdmVTYW1wbGVzID4gMCkgewogICAgICAgICAgICBzcXJ0KGFjdGl2ZVN1bVNxdWFyZXMgLyB1c2FibGVBY3RpdmVTYW1wbGVzKS50b0Zsb2F0KCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBmdWxsUm1zCiAgICAgICAgfQogICAgICAgIHJldHVybiBBdWRpb0FuYWx5c2lzKAogICAgICAgICAgICBhY3RpdmVSbXMgPSBhY3RpdmVSbXMsCiAgICAgICAgICAgIGZ1bGxSbXMgPSBmdWxsUm1zLAogICAgICAgICAgICBwZWFrID0gcGVhaywKICAgICAgICAgICAgdm9pY2VkUmF0aW8gPSAoYWN0aXZlU2FtcGxlcy50b0Zsb2F0KCkgLyBzYW1wbGVzLnRvRmxvYXQoKSkuY29lcmNlSW4oMGYsIDFmKSwKICAgICAgICAgICAgc2FtcGxlcyA9IHNhbXBsZXMKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZFBjbTE2KAogICAgICAgIGJ1ZmZlcjogQnl0ZUJ1ZmZlciwKICAgICAgICBtYXhTYW1wbGVzOiBJbnQKICAgICk6IFBjbVN0YXRzIHsKICAgICAgICB2YXIgZnVsbFN1bVNxdWFyZXMgPSAwLjAKICAgICAgICB2YXIgYWN0aXZlU3VtU3F1YXJlcyA9IDAuMAogICAgICAgIHZhciBwZWFrID0gMGYKICAgICAgICB2YXIgc2FtcGxlcyA9IDAKICAgICAgICB2YXIgYWN0aXZlU2FtcGxlcyA9IDAKICAgICAgICB3aGlsZSAoYnVmZmVyLnJlbWFpbmluZygpID49IDIgJiYgc2FtcGxlcyA8IG1heFNhbXBsZXMpIHsKICAgICAgICAgICAgdmFsIGxvID0gYnVmZmVyLmdldCgpLnRvSW50KCkgYW5kIDB4RkYKICAgICAgICAgICAgdmFsIGhpID0gYnVmZmVyLmdldCgpLnRvSW50KCkKICAgICAgICAgICAgdmFsIHZhbHVlID0gKChoaSBzaGwgOCkgb3IgbG8pLnRvU2hvcnQoKS50b0ludCgpIC8gMzI3NjhmCiAgICAgICAgICAgIHZhbCBhYnMgPSBrb3RsaW4ubWF0aC5hYnModmFsdWUpCiAgICAgICAgICAgIHBlYWsgPSBtYXgocGVhaywgYWJzKQogICAgICAgICAgICBmdWxsU3VtU3F1YXJlcyArPSAodmFsdWUgKiB2YWx1ZSkudG9Eb3VibGUoKQogICAgICAgICAgICBpZiAoYWJzID49IFZPSUNFX0dBVEUpIHsKICAgICAgICAgICAgICAgIGFjdGl2ZVN1bVNxdWFyZXMgKz0gKHZhbHVlICogdmFsdWUpLnRvRG91YmxlKCkKICAgICAgICAgICAgICAgIGFjdGl2ZVNhbXBsZXMgKz0gMQogICAgICAgICAgICB9CiAgICAgICAgICAgIHNhbXBsZXMgKz0gMQogICAgICAgIH0KICAgICAgICByZXR1cm4gUGNtU3RhdHMoZnVsbFN1bVNxdWFyZXMsIGFjdGl2ZVN1bVNxdWFyZXMsIHBlYWssIHNhbXBsZXMsIGFjdGl2ZVNhbXBsZXMpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gTG91ZG5lc3NTdGF0LmRiRm9yR2FpbigpOiBGbG9hdCB7CiAgICAgICAgcmV0dXJuIGFjdGl2ZVJtc0RiLnRha2VJZiB7IGl0LmlzRmluaXRlKCkgfSA/OiBmdWxsUm1zRGIKICAgIH0KCiAgICBwcml2YXRlIGZ1biBtZWRpYW5EYih2YWx1ZXM6IENvbGxlY3Rpb248TG91ZG5lc3NTdGF0Pik6IEZsb2F0PyB7CiAgICAgICAgdmFsIGxlYXJuZWQgPSB2YWx1ZXMKICAgICAgICAgICAgLm1hcE5vdE51bGwgeyBpdC5kYkZvckdhaW4oKS50YWtlSWYoRmxvYXQ6OmlzRmluaXRlKSB9CiAgICAgICAgICAgIC5zb3J0ZWQoKQogICAgICAgIGlmIChsZWFybmVkLnNpemUgPCBNSU5fTUVESUFOX1NQRUFLRVJTKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBtaWQgPSBsZWFybmVkLnNpemUgLyAyCiAgICAgICAgcmV0dXJuIGlmIChsZWFybmVkLnNpemUgJSAyID09IDApIHsKICAgICAgICAgICAgKGxlYXJuZWRbbWlkIC0gMV0gKyBsZWFybmVkW21pZF0pIC8gMmYKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBsZWFybmVkW21pZF0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcm1zVG9EYihybXM6IEZsb2F0KTogRmxvYXQgewogICAgICAgIHJldHVybiAyMGYgKiBsb2cxMChybXMuY29lcmNlQXRMZWFzdChNSU5fUk1TKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkYlRvUm1zKGRiOiBGbG9hdCk6IEZsb2F0IHsKICAgICAgICByZXR1cm4gMTBmLnBvdyhkYiAvIDIwZikuY29lcmNlSW4oMGYsIDFmKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRiVG9HYWluKGRiOiBGbG9hdCk6IEZsb2F0IHsKICAgICAgICByZXR1cm4gMTBmLnBvdyhkYiAvIDIwZikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkYkZvckdhaW4oZ2FpbjogRmxvYXQpOiBGbG9hdCB7CiAgICAgICAgcmV0dXJuIDIwZiAqIGxvZzEwKGdhaW4uY29lcmNlQXRMZWFzdCgwLjAxZikpCiAgICB9Cn0K
+package io.legado.app.help.readaloud
+
+import android.media.MediaCodec
+import android.media.MediaExtractor
+import android.media.MediaFormat
+import io.legado.app.constant.AppLog
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.readaloud.speech.SpeechRoute
+import org.json.JSONObject
+import java.io.File
+import java.nio.ByteBuffer
+import kotlin.math.log10
+import kotlin.math.max
+import kotlin.math.pow
+import kotlin.math.sqrt
+
+object ReadAloudSpeakerLoudnessManager {
+
+    private const val PEAK_LIMIT = 0.96f
+    private const val MIN_RMS = 0.001f
+    private const val VOICE_GATE = 0.012f
+    private const val MIN_ANALYSIS_SAMPLES = 4_000
+    private const val MAX_ANALYSIS_SAMPLES = 960_000
+    private const val MAX_LEARNED_SAMPLES_PER_SPEAKER = 32
+    private const val MAX_STATS = 240
+    private const val MIN_MEDIAN_SPEAKERS = 2
+    private const val MAX_ATTENUATION_DB = 9f
+
+    private val lock = Any()
+    private var cachedRaw = ""
+    private var cachedStats: MutableMap<String, LoudnessStat> = linkedMapOf()
+    private val analyzingKeys = mutableSetOf<String>()
+
+    data class LoudnessInfo(
+        val speakerKey: String,
+        val gain: Float,
+        val learned: Boolean
+    )
+
+    private data class LoudnessStat(
+        val count: Int,
+        val activeRmsDb: Float,
+        val fullRmsDb: Float,
+        val peak: Float,
+        val voicedRatio: Float,
+        val updatedAt: Long,
+        val narrator: Boolean
+    )
+
+    private data class AudioAnalysis(
+        val activeRms: Float,
+        val fullRms: Float,
+        val peak: Float,
+        val voicedRatio: Float,
+        val samples: Int
+    )
+
+    private data class PcmStats(
+        val fullSumSquares: Double,
+        val activeSumSquares: Double,
+        val peak: Float,
+        val samples: Int,
+        val activeSamples: Int
+    )
+
+    fun infoFor(
+        item: ReadAloudSpeechPlanItem?,
+        route: SpeechRoute?
+    ): LoudnessInfo {
+        if (!AppConfig.readAloudSpeakerLoudnessEnabled) {
+            return LoudnessInfo(speakerKey(item, route), 1f, false)
+        }
+        val key = speakerKey(item, route)
+        val snapshot = stats()
+        val stat = snapshot[key]
+        val maxGain = (AppConfig.readAloudMaxSpeakerGain / 100f).coerceIn(1.05f, 2.4f)
+        val minGain = (1f / maxGain).coerceIn(0.35f, 1f)
+        val targetDb = medianDb(snapshot.values)
+        val learnedGain = if (stat != null && targetDb != null) {
+            val speakerDb = stat.dbForGain()
+            val sampleConfidence = stat.count.toFloat() / (stat.count + 4f)
+            val populationConfidence = ((snapshot.size - 1).toFloat() / 5f).coerceIn(0.35f, 1f)
+            val correctionDb = ((targetDb - speakerDb) * sampleConfidence * populationConfidence)
+                .coerceIn(-MAX_ATTENUATION_DB, dbForGain(maxGain))
+            val peakGuard = if (stat.peak > MIN_RMS) PEAK_LIMIT / stat.peak else maxGain
+            dbToGain(correctionDb).coerceAtMost(peakGuard)
+        } else {
+            1f
+        }
+        val gain = learnedGain.coerceIn(minGain, maxGain)
+        return LoudnessInfo(key, gain, stat != null)
+    }
+
+    fun gainFor(
+        item: ReadAloudSpeechPlanItem?,
+        route: SpeechRoute?
+    ): Float {
+        return infoFor(item, route).gain
+    }
+
+    fun learnedSpeakerCount(): Int = stats().size
+
+    fun needsAnalysis(
+        item: ReadAloudSpeechPlanItem?,
+        route: SpeechRoute?
+    ): Boolean {
+        if (!AppConfig.readAloudSpeakerLoudnessEnabled) return false
+        val key = speakerKey(item, route)
+        return synchronized(lock) {
+            val stat = stats()[key]
+            stat == null || stat.count < MAX_LEARNED_SAMPLES_PER_SPEAKER
+        }
+    }
+
+    fun reset() {
+        synchronized(lock) {
+            cachedRaw = ""
+            cachedStats = linkedMapOf()
+            AppConfig.readAloudSpeakerLoudnessStats = ""
+        }
+    }
+
+    fun analyzeAndRecord(
+        file: File,
+        item: ReadAloudSpeechPlanItem?,
+        route: SpeechRoute?
+    ) {
+        if (!AppConfig.readAloudSpeakerLoudnessEnabled || !file.exists() || file.length() <= 0L) {
+            return
+        }
+        val key = speakerKey(item, route)
+        if (!beginAnalysis(key)) return
+        try {
+            val analysis = runCatching { analyze(file) }
+                .onFailure { AppLog.putDebug("发言人响度分析失败: ${it.localizedMessage ?: it.javaClass.simpleName}") }
+                .getOrNull()
+                ?: return
+            if (analysis.samples < MIN_ANALYSIS_SAMPLES ||
+                (analysis.activeRms <= MIN_RMS && analysis.fullRms <= MIN_RMS)
+            ) {
+                return
+            }
+            synchronized(lock) {
+                val map = stats().toMutableMap()
+                val old = map[key]
+                val oldWeight = old?.count?.coerceAtMost(48) ?: 0
+                val newCount = ((old?.count ?: 0) + 1).coerceAtMost(999)
+                val activeRmsDb = if (old == null) {
+                    rmsToDb(analysis.activeRms)
+                } else {
+                    ((old.activeRmsDb * oldWeight) + rmsToDb(analysis.activeRms)) / (oldWeight + 1)
+                }
+                val fullRmsDb = if (old == null) {
+                    rmsToDb(analysis.fullRms)
+                } else {
+                    ((old.fullRmsDb * oldWeight) + rmsToDb(analysis.fullRms)) / (oldWeight + 1)
+                }
+                val peak = if (old == null) {
+                    analysis.peak
+                } else {
+                    ((old.peak * oldWeight) + analysis.peak) / (oldWeight + 1)
+                }
+                val voicedRatio = if (old == null) {
+                    analysis.voicedRatio
+                } else {
+                    ((old.voicedRatio * oldWeight) + analysis.voicedRatio) / (oldWeight + 1)
+                }
+                map[key] = LoudnessStat(
+                    count = newCount,
+                    activeRmsDb = activeRmsDb,
+                    fullRmsDb = fullRmsDb,
+                    peak = peak.coerceIn(0f, 1f),
+                    voicedRatio = voicedRatio.coerceIn(0f, 1f),
+                    updatedAt = System.currentTimeMillis(),
+                    narrator = item?.narrator != false
+                )
+                cachedStats = map.entries
+                    .sortedByDescending { it.value.updatedAt }
+                    .take(MAX_STATS)
+                    .associate { it.key to it.value }
+                    .toMutableMap()
+                persistLocked()
+            }
+        } finally {
+            synchronized(lock) {
+                analyzingKeys.remove(key)
+            }
+        }
+    }
+
+    private fun beginAnalysis(key: String): Boolean {
+        return synchronized(lock) {
+            val old = stats()[key]
+            if (old != null && old.count >= MAX_LEARNED_SAMPLES_PER_SPEAKER) {
+                false
+            } else {
+                analyzingKeys.add(key)
+            }
+        }
+    }
+
+    private fun speakerKey(
+        item: ReadAloudSpeechPlanItem?,
+        route: SpeechRoute?
+    ): String {
+        val resolvedRoute = route ?: item?.route
+        resolvedRoute?.takeIf { it.isConfigured }?.let {
+            return listOf(
+                "voice",
+                it.engineType,
+                it.engineValue,
+                it.toneID,
+                it.speakerName
+            ).joinToString("|")
+        }
+        if (item?.narrator != false) return "narrator|default"
+        if ((item?.characterId ?: 0L) > 0L) return "character:${item?.characterId}"
+        return listOf(
+            "role",
+            item?.roleType.orEmpty(),
+            item?.characterName.orEmpty()
+        ).joinToString("|")
+    }
+
+    private fun stats(): MutableMap<String, LoudnessStat> {
+        val raw = AppConfig.readAloudSpeakerLoudnessStats
+        synchronized(lock) {
+            if (raw == cachedRaw) return cachedStats
+            cachedRaw = raw
+            cachedStats = parse(raw)
+            return cachedStats
+        }
+    }
+
+    private fun parse(raw: String): MutableMap<String, LoudnessStat> {
+        if (raw.isBlank()) return linkedMapOf()
+        return runCatching {
+            val root = JSONObject(raw)
+            val result = linkedMapOf<String, LoudnessStat>()
+            root.keys().forEach { key ->
+                val obj = root.optJSONObject(key) ?: return@forEach
+                val count = obj.optInt("count", 0)
+                val legacyRms = obj.optDouble("rms", 0.0).toFloat()
+                val activeRms = obj.optDouble("activeRms", legacyRms.toDouble()).toFloat()
+                val fullRms = obj.optDouble("fullRms", legacyRms.toDouble()).toFloat()
+                val activeRmsDb = obj.optDouble(
+                    "activeRmsDb",
+                    rmsToDb(activeRms).toDouble()
+                ).toFloat()
+                val fullRmsDb = obj.optDouble(
+                    "fullRmsDb",
+                    rmsToDb(fullRms).toDouble()
+                ).toFloat()
+                val peak = obj.optDouble("peak", 0.0).toFloat()
+                val voicedRatio = obj.optDouble("voicedRatio", 1.0).toFloat()
+                val updatedAt = obj.optLong("updatedAt", 0L)
+                val narrator = obj.optBoolean("narrator", key.startsWith("narrator"))
+                if (count > 0 && activeRmsDb.isFinite() && fullRmsDb.isFinite()) {
+                    result[key] = LoudnessStat(
+                        count,
+                        activeRmsDb,
+                        fullRmsDb,
+                        peak,
+                        voicedRatio,
+                        updatedAt,
+                        narrator
+                    )
+                }
+            }
+            result
+        }.getOrDefault(linkedMapOf())
+    }
+
+    private fun persistLocked() {
+        val root = JSONObject()
+        cachedStats.forEach { (key, stat) ->
+            root.put(key, JSONObject().apply {
+                put("count", stat.count)
+                put("rms", dbToRms(stat.fullRmsDb))
+                put("activeRms", dbToRms(stat.activeRmsDb))
+                put("fullRms", dbToRms(stat.fullRmsDb))
+                put("activeRmsDb", stat.activeRmsDb)
+                put("fullRmsDb", stat.fullRmsDb)
+                put("peak", stat.peak)
+                put("voicedRatio", stat.voicedRatio)
+                put("updatedAt", stat.updatedAt)
+                put("narrator", stat.narrator)
+            })
+        }
+        cachedRaw = root.toString()
+        AppConfig.readAloudSpeakerLoudnessStats = cachedRaw
+    }
+
+    private fun analyze(file: File): AudioAnalysis? {
+        val extractor = MediaExtractor()
+        var codec: MediaCodec? = null
+        return try {
+            extractor.setDataSource(file.absolutePath)
+            var trackIndex = -1
+            var format: MediaFormat? = null
+            for (i in 0 until extractor.trackCount) {
+                val candidate = extractor.getTrackFormat(i)
+                val mime = candidate.getString(MediaFormat.KEY_MIME).orEmpty()
+                if (mime.startsWith("audio/")) {
+                    trackIndex = i
+                    format = candidate
+                    break
+                }
+            }
+            if (trackIndex < 0 || format == null) return null
+            val mime = format.getString(MediaFormat.KEY_MIME) ?: return null
+            extractor.selectTrack(trackIndex)
+            codec = MediaCodec.createDecoderByType(mime)
+            codec.configure(format, null, null, 0)
+            codec.start()
+            decode(codec, extractor)
+        } finally {
+            runCatching { codec?.stop() }
+            runCatching { codec?.release() }
+            extractor.release()
+        }
+    }
+
+    private fun decode(
+        codec: MediaCodec,
+        extractor: MediaExtractor
+    ): AudioAnalysis? {
+        val info = MediaCodec.BufferInfo()
+        var inputEnded = false
+        var outputEnded = false
+        var fullSumSquares = 0.0
+        var activeSumSquares = 0.0
+        var peak = 0f
+        var samples = 0
+        var activeSamples = 0
+        while (!outputEnded && samples < MAX_ANALYSIS_SAMPLES) {
+            if (!inputEnded) {
+                val inputIndex = codec.dequeueInputBuffer(10_000)
+                if (inputIndex >= 0) {
+                    val input = codec.getInputBuffer(inputIndex)
+                    input?.clear()
+                    val size = input?.let { extractor.readSampleData(it, 0) } ?: -1
+                    if (size < 0) {
+                        codec.queueInputBuffer(
+                            inputIndex,
+                            0,
+                            0,
+                            0L,
+                            MediaCodec.BUFFER_FLAG_END_OF_STREAM
+                        )
+                        inputEnded = true
+                    } else {
+                        codec.queueInputBuffer(inputIndex, 0, size, extractor.sampleTime, 0)
+                        extractor.advance()
+                    }
+                }
+            }
+            when (val outputIndex = codec.dequeueOutputBuffer(info, 10_000)) {
+                MediaCodec.INFO_TRY_AGAIN_LATER -> Unit
+                MediaCodec.INFO_OUTPUT_FORMAT_CHANGED -> Unit
+                else -> if (outputIndex >= 0) {
+                    val buffer = codec.getOutputBuffer(outputIndex)
+                    if (buffer != null && info.size > 0) {
+                        buffer.position(info.offset)
+                        buffer.limit(info.offset + info.size)
+                        val result = readPcm16(buffer, MAX_ANALYSIS_SAMPLES - samples)
+                        fullSumSquares += result.fullSumSquares
+                        activeSumSquares += result.activeSumSquares
+                        peak = max(peak, result.peak)
+                        samples += result.samples
+                        activeSamples += result.activeSamples
+                    }
+                    outputEnded = info.flags and MediaCodec.BUFFER_FLAG_END_OF_STREAM != 0
+                    codec.releaseOutputBuffer(outputIndex, false)
+                }
+            }
+        }
+        if (samples <= 0) return null
+        val usableActiveSamples = activeSamples.takeIf { it >= MIN_ANALYSIS_SAMPLES / 6 } ?: 0
+        val fullRms = sqrt(fullSumSquares / samples).toFloat()
+        val activeRms = if (usableActiveSamples > 0) {
+            sqrt(activeSumSquares / usableActiveSamples).toFloat()
+        } else {
+            fullRms
+        }
+        return AudioAnalysis(
+            activeRms = activeRms,
+            fullRms = fullRms,
+            peak = peak,
+            voicedRatio = (activeSamples.toFloat() / samples.toFloat()).coerceIn(0f, 1f),
+            samples = samples
+        )
+    }
+
+    private fun readPcm16(
+        buffer: ByteBuffer,
+        maxSamples: Int
+    ): PcmStats {
+        var fullSumSquares = 0.0
+        var activeSumSquares = 0.0
+        var peak = 0f
+        var samples = 0
+        var activeSamples = 0
+        while (buffer.remaining() >= 2 && samples < maxSamples) {
+            val lo = buffer.get().toInt() and 0xFF
+            val hi = buffer.get().toInt()
+            val value = ((hi shl 8) or lo).toShort().toInt() / 32768f
+            val abs = kotlin.math.abs(value)
+            peak = max(peak, abs)
+            fullSumSquares += (value * value).toDouble()
+            if (abs >= VOICE_GATE) {
+                activeSumSquares += (value * value).toDouble()
+                activeSamples += 1
+            }
+            samples += 1
+        }
+        return PcmStats(fullSumSquares, activeSumSquares, peak, samples, activeSamples)
+    }
+
+    private fun LoudnessStat.dbForGain(): Float {
+        return activeRmsDb.takeIf { it.isFinite() } ?: fullRmsDb
+    }
+
+    private fun medianDb(values: Collection<LoudnessStat>): Float? {
+        val learned = values
+            .mapNotNull { it.dbForGain().takeIf(Float::isFinite) }
+            .sorted()
+        if (learned.size < MIN_MEDIAN_SPEAKERS) return null
+        val mid = learned.size / 2
+        return if (learned.size % 2 == 0) {
+            (learned[mid - 1] + learned[mid]) / 2f
+        } else {
+            learned[mid]
+        }
+    }
+
+    private fun rmsToDb(rms: Float): Float {
+        return 20f * log10(rms.coerceAtLeast(MIN_RMS))
+    }
+
+    private fun dbToRms(db: Float): Float {
+        return 10f.pow(db / 20f).coerceIn(0f, 1f)
+    }
+
+    private fun dbToGain(db: Float): Float {
+        return 10f.pow(db / 20f)
+    }
+
+    private fun dbForGain(gain: Float): Float {
+        return 20f * log10(gain.coerceAtLeast(0.01f))
+    }
+}

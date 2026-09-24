@@ -1,1 +1,62 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUucHJvZ3Jlc3MKCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVVcmwKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkNvbmN1cnJlbnRIYXNoTWFwCgovKioKICog6L+b5bqm55uR5ZCs5Zmo566h55CG57G7CiAqIOWKoOWFpeWbvueJh+WKoOi9vei/m+W6puebkeWQrO+8jOWKoOWFpUh0dHBz5pSv5oyBCiAqLwpvYmplY3QgUHJvZ3Jlc3NNYW5hZ2VyIHsKICAgIHByaXZhdGUgdmFsIGxpc3RlbmVyc01hcCA9IENvbmN1cnJlbnRIYXNoTWFwPFN0cmluZywgT25Qcm9ncmVzc0xpc3RlbmVyPigpCgogICAgdmFsIExJU1RFTkVSID0gb2JqZWN0IDogUHJvZ3Jlc3NSZXNwb25zZUJvZHkuSW50ZXJuYWxQcm9ncmVzc0xpc3RlbmVyIHsKICAgICAgICBvdmVycmlkZSBmdW4gb25Qcm9ncmVzcyh1cmw6IFN0cmluZywgYnl0ZXNSZWFkOiBMb25nLCB0b3RhbEJ5dGVzOiBMb25nKSB7CiAgICAgICAgICAgIGdldFByb2dyZXNzTGlzdGVuZXIodXJsKT8ubGV0IHsKICAgICAgICAgICAgICAgIHZhciBwZXJjZW50YWdlID0gKGJ5dGVzUmVhZCAqIDFmIC8gdG90YWxCeXRlcyAqIDEwMGYpLnRvSW50KCkKICAgICAgICAgICAgICAgIHZhciBpc0NvbXBsZXRlID0gcGVyY2VudGFnZSA+PSAxMDAKICAgICAgICAgICAgICAgIGlmIChwZXJjZW50YWdlIDw9IC0xMDApIHsKICAgICAgICAgICAgICAgICAgICBwZXJjZW50YWdlID0gMAogICAgICAgICAgICAgICAgICAgIGlzQ29tcGxldGUgPSB0cnVlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpdC5pbnZva2UoaXNDb21wbGV0ZSwgcGVyY2VudGFnZSwgYnl0ZXNSZWFkLCB0b3RhbEJ5dGVzKQogICAgICAgICAgICAgICAgaWYgKGlzQ29tcGxldGUpIHsKICAgICAgICAgICAgICAgICAgICByZW1vdmVMaXN0ZW5lcih1cmwpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIGFkZExpc3RlbmVyKHVybDogU3RyaW5nLCBsaXN0ZW5lcjogT25Qcm9ncmVzc0xpc3RlbmVyKSB7CiAgICAgICAgaWYgKHVybC5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgdmFsIHVybCA9IGdldFVybE5vT3B0aW9uKHVybCkKICAgICAgICAgICAgbGlzdGVuZXJzTWFwW3VybF0gPSBsaXN0ZW5lcgogICAgICAgICAgICBsaXN0ZW5lci5pbnZva2UoZmFsc2UsIDEsIDAsIDApCiAgICAgICAgfQogICAgfQoKICAgIGZ1biByZW1vdmVMaXN0ZW5lcih1cmw6IFN0cmluZykgewogICAgICAgIGlmICh1cmwuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIHZhbCB1cmwgPSBnZXRVcmxOb09wdGlvbih1cmwpCiAgICAgICAgICAgIGxpc3RlbmVyc01hcC5yZW1vdmUodXJsKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZ2V0UHJvZ3Jlc3NMaXN0ZW5lcih1cmw6IFN0cmluZyk6IE9uUHJvZ3Jlc3NMaXN0ZW5lcj8gewogICAgICAgIHJldHVybiBpZiAodXJsLmlzRW1wdHkoKSB8fCBsaXN0ZW5lcnNNYXAuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgIG51bGwKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBsaXN0ZW5lcnNNYXBbdXJsXQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXRVcmxOb09wdGlvbih1cmw6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIHVybE1hdGNoZXIgPSBBbmFseXplVXJsLnBhcmFtUGF0dGVybi5tYXRjaGVyKHVybCkKICAgICAgICByZXR1cm4gaWYgKHVybE1hdGNoZXIuZmluZCgpKSB7CiAgICAgICAgICAgIHVybC50YWtlKHVybE1hdGNoZXIuc3RhcnQoKSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB1cmwKICAgICAgICB9CiAgICB9Cgp9
+package io.legado.app.help.glide.progress
+
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import java.util.concurrent.ConcurrentHashMap
+
+/**
+ * 进度监听器管理类
+ * 加入图片加载进度监听，加入Https支持
+ */
+object ProgressManager {
+    private val listenersMap = ConcurrentHashMap<String, OnProgressListener>()
+
+    val LISTENER = object : ProgressResponseBody.InternalProgressListener {
+        override fun onProgress(url: String, bytesRead: Long, totalBytes: Long) {
+            getProgressListener(url)?.let {
+                var percentage = (bytesRead * 1f / totalBytes * 100f).toInt()
+                var isComplete = percentage >= 100
+                if (percentage <= -100) {
+                    percentage = 0
+                    isComplete = true
+                }
+                it.invoke(isComplete, percentage, bytesRead, totalBytes)
+                if (isComplete) {
+                    removeListener(url)
+                }
+            }
+        }
+    }
+
+    fun addListener(url: String, listener: OnProgressListener) {
+        if (url.isNotEmpty()) {
+            val url = getUrlNoOption(url)
+            listenersMap[url] = listener
+            listener.invoke(false, 1, 0, 0)
+        }
+    }
+
+    fun removeListener(url: String) {
+        if (url.isNotEmpty()) {
+            val url = getUrlNoOption(url)
+            listenersMap.remove(url)
+        }
+    }
+
+    fun getProgressListener(url: String): OnProgressListener? {
+        return if (url.isEmpty() || listenersMap.isEmpty()) {
+            null
+        } else {
+            listenersMap[url]
+        }
+    }
+
+    private fun getUrlNoOption(url: String): String {
+        val urlMatcher = AnalyzeUrl.paramPattern.matcher(url)
+        return if (urlMatcher.find()) {
+            url.take(urlMatcher.start())
+        } else {
+            url
+        }
+    }
+
+}

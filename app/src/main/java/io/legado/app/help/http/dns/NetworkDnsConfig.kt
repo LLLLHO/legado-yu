@@ -1,1 +1,157 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMKCmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvbkFycmF5CmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvbk9iamVjdAppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25QYXJzZXIKaW1wb3J0IG9raHR0cDMuSHR0cFVybC5Db21wYW5pb24udG9IdHRwVXJsT3JOdWxsCmltcG9ydCBqYXZhLm5ldC5JRE4KaW1wb3J0IGphdmEubmV0LkluZXRBZGRyZXNzCmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCgplbnVtIGNsYXNzIERuc1Njb3BlKHZhbCBrZXk6IFN0cmluZywgdmFsIHRpdGxlOiBTdHJpbmcpIHsKICAgIFJFQURJTkcoInJlYWRpbmciLCAi5Lmm5rqQ44CB5pCc57Si5LiO5q2j5paHIiksCiAgICBJTUFHRSgiaW1hZ2UiLCAi5bCB6Z2i44CB5ryr55S75LiO5q2j5paH5Zu+54mHIiksCiAgICBBSSgiYWkiLCAiQUnjgIFNQ1Ag5LiOIEFJIOW3peWFtyIpLAogICAgTUVESUEoIm1lZGlhIiwgIkhUVFAg5pyX6K+75LiO6Z+z6KeG6aKRIiksCiAgICBXRUJTT0NLRVQoIndlYnNvY2tldCIsICLohJrmnKwgV2ViU29ja2V0IiksCiAgICBTWU5DKCJzeW5jIiwgIldlYkRBViDkuI7kupHlkIzmraUiKSwKICAgIElNUE9SVCgiaW1wb3J0IiwgIuWcqOe6v+WvvOWFpSIpLAogICAgUkVMQVkoInJlbGF5IiwgIui/nOeoi+WIhuS6q+S4juS4ree7pyIpLAogICAgT1RIRVIoIm90aGVyIiwgIuWFtuWug+W6lOeUqOivt+axgiIpCn0KCmRhdGEgY2xhc3MgRG5zRG9tYWluUnVsZSh2YWwgcGF0dGVybjogU3RyaW5nLCB2YWwgZG9oOiBCb29sZWFuKSB7CiAgICBmdW4gbWF0Y2hlcyhob3N0OiBTdHJpbmcpOiBCb29sZWFuID0gaWYgKHBhdHRlcm4uc3RhcnRzV2l0aCgiKi4iKSkgewogICAgICAgIGhvc3QuZW5kc1dpdGgocGF0dGVybi5zdWJzdHJpbmcoMSkpICYmIGhvc3QgIT0gcGF0dGVybi5zdWJzdHJpbmcoMikKICAgIH0gZWxzZSBob3N0ID09IHBhdHRlcm4KCiAgICBmdW4gbm9ybWFsaXplZCgpOiBEbnNEb21haW5SdWxlIHsKICAgICAgICB2YWwgd2lsZGNhcmQgPSBwYXR0ZXJuLnRyaW0oKS5zdGFydHNXaXRoKCIqLiIpCiAgICAgICAgdmFsIHZhbHVlID0gRG5zTmFtZXMuaG9zdChwYXR0ZXJuLnRyaW0oKS5yZW1vdmVQcmVmaXgoIiouIikpCiAgICAgICAgcmVxdWlyZSh2YWx1ZSAhPSBudWxsICYmIERuc05hbWVzLmxpdGVyYWwodmFsdWUpID09IG51bGwpIHsgIuivt+i+k+WFpeWfn+WQje+8jOS+i+WmgiBleGFtcGxlLmNvbSDmiJYgKi5leGFtcGxlLmNvbSIgfQogICAgICAgIHJldHVybiBjb3B5KHBhdHRlcm4gPSBpZiAod2lsZGNhcmQpICIqLiR2YWx1ZSIgZWxzZSB2YWx1ZSkKICAgIH0KfQoKZGF0YSBjbGFzcyBEb2hQcm92aWRlcih2YWwgaWQ6IFN0cmluZywgdmFsIG5hbWU6IFN0cmluZywgdmFsIHVybDogU3RyaW5nLCB2YWwgYm9vdHN0cmFwOiBMaXN0PFN0cmluZz4pIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBwcmVzZXRzID0gbGlzdE9mKAogICAgICAgICAgICBEb2hQcm92aWRlcigiYWxpZG5zIiwgIumYv+mHjCBETlMiLCAiaHR0cHM6Ly9kbnMuYWxpZG5zLmNvbS9kbnMtcXVlcnkiLCBsaXN0T2YoIjIyMy41LjUuNSIsICIyMjMuNi42LjYiKSksCiAgICAgICAgICAgIERvaFByb3ZpZGVyKCJkbnNwb2QiLCAi6IW+6K6vIEROU1BvZCIsICJodHRwczovL2RvaC5wdWIvZG5zLXF1ZXJ5IiwgbGlzdE9mKCIxLjEyLjEyLjEyIiwgIjEyMC41My41My41MyIpKSwKICAgICAgICAgICAgRG9oUHJvdmlkZXIoImNsb3VkZmxhcmUiLCAiQ2xvdWRmbGFyZSIsICJodHRwczovL2Nsb3VkZmxhcmUtZG5zLmNvbS9kbnMtcXVlcnkiLCBsaXN0T2YoIjEuMS4xLjEiLCAiMS4wLjAuMSIpKSwKICAgICAgICAgICAgRG9oUHJvdmlkZXIoImdvb2dsZSIsICJHb29nbGUiLCAiaHR0cHM6Ly9kbnMuZ29vZ2xlL2Rucy1xdWVyeSIsIGxpc3RPZigiOC44LjguOCIsICI4LjguNC40IikpCiAgICAgICAgKQogICAgfQp9CgpkYXRhIGNsYXNzIE5ldHdvcmtEbnNDb25maWcoCiAgICB2YWwgZW5hYmxlZDogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGVuZHBvaW50OiBTdHJpbmcgPSBEb2hQcm92aWRlci5wcmVzZXRzLmZpcnN0KCkudXJsLAogICAgdmFsIGJvb3RzdHJhcDogTGlzdDxTdHJpbmc+ID0gRG9oUHJvdmlkZXIucHJlc2V0cy5maXJzdCgpLmJvb3RzdHJhcCwKICAgIHZhbCBzY29wZXM6IFNldDxEbnNTY29wZT4gPSBEbnNTY29wZS5lbnRyaWVzLnRvU2V0KCksCiAgICB2YWwgcnVsZXM6IExpc3Q8RG5zRG9tYWluUnVsZT4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCBmYWxsYmFja1RvU3lzdGVtOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgaW5jbHVkZUlwdjY6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIGxvY2FsTmFtZXNVc2VTeXN0ZW06IEJvb2xlYW4gPSB0cnVlCikgewogICAgZnVuIHVzZXNEb2goc2NvcGU6IERuc1Njb3BlLCBob3N0bmFtZTogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKCFlbmFibGVkKSByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgaG9zdCA9IERuc05hbWVzLmhvc3QoaG9zdG5hbWUpID86IHJldHVybiBmYWxzZQogICAgICAgIGlmIChEbnNOYW1lcy5saXRlcmFsKGhvc3QpICE9IG51bGwpIHJldHVybiBmYWxzZQogICAgICAgIC8vIEV4YWN0IHJ1bGVzIHdpbjsgb3RoZXJ3aXNlIHRoZSBsb25nZXN0IG1hdGNoaW5nIHN1ZmZpeCB3aW5zLiBBIGxvY2FsCiAgICAgICAgLy8gZG9tYWluIG1heSBleHBsaWNpdGx5IHVzZSBhIHByaXZhdGUgRG9IIHNlcnZpY2UgdGhyb3VnaCBhbiBleGFjdCBydWxlLgogICAgICAgIHJ1bGVzLmZpbHRlciB7IGl0Lm1hdGNoZXMoaG9zdCkgfQogICAgICAgICAgICAubWF4V2l0aE9yTnVsbChjb21wYXJlQnk8RG5zRG9tYWluUnVsZT4geyAhaXQucGF0dGVybi5zdGFydHNXaXRoKCIqLiIpIH0udGhlbkJ5IHsgaXQucGF0dGVybi5sZW5ndGggfSkKICAgICAgICAgICAgPy5sZXQgeyByZXR1cm4gaXQuZG9oIH0KICAgICAgICBpZiAobG9jYWxOYW1lc1VzZVN5c3RlbSAmJiBEbnNOYW1lcy5pc0xvY2FsTmFtZShob3N0KSkgcmV0dXJuIGZhbHNlCiAgICAgICAgcmV0dXJuIHNjb3BlIGluIHNjb3BlcwogICAgfQoKICAgIGZ1biBtYXlVc2VEb2goc2NvcGU6IERuc1Njb3BlKTogQm9vbGVhbiA9IGVuYWJsZWQgJiYgKHNjb3BlIGluIHNjb3BlcyB8fCBydWxlcy5hbnkgeyBpdC5kb2ggfSkKCiAgICBmdW4gdmFsaWRhdGVkKCk6IE5ldHdvcmtEbnNDb25maWcgewogICAgICAgIHZhbCB1cmwgPSBlbmRwb2ludC50cmltKCkudG9IdHRwVXJsT3JOdWxsKCkKICAgICAgICByZXF1aXJlKHVybCAhPSBudWxsICYmIHVybC5pc0h0dHBzICYmIHVybC51c2VybmFtZS5pc0VtcHR5KCkgJiYgdXJsLnBhc3N3b3JkLmlzRW1wdHkoKSAmJiB1cmwuZnJhZ21lbnQgPT0gbnVsbCkgewogICAgICAgICAgICAiRG9IIOWcsOWdgOW/hemhu+aYryBIVFRQUyDlnLDlnYDvvIzkuI3og73ljIXlkKvnlKjmiLflkI3jgIHlr4bnoIHmiJbniYfmrrUiCiAgICAgICAgfQogICAgICAgIHJlcXVpcmUoImRucyIgIWluIHVybC5xdWVyeVBhcmFtZXRlck5hbWVzKSB7ICJEb0gg5Zyw5Z2A5LiN6IO96aKE5aGrIGRucyDmn6Xor6Llj4LmlbAiIH0KICAgICAgICByZXF1aXJlKGJvb3RzdHJhcC5zaXplIDw9IDgpIHsgIuWQr+WKqCBJUCDmnIDlpJogOCDkuKoiIH0KICAgICAgICB2YWwgaXBzID0gYm9vdHN0cmFwLm1hcCB7IHZhbHVlIC0+CiAgICAgICAgICAgIHZhbCBhZGRyZXNzID0gRG5zTmFtZXMubGl0ZXJhbCh2YWx1ZS50cmltKCkpCiAgICAgICAgICAgIHJlcXVpcmUoYWRkcmVzcyAhPSBudWxsKSB7ICLlkK/liqjlnLDlnYDlj6rmjqXlj5cgSVB2NCDmiJYgSVB2Nu+8jOS4jeaOpeWPl+Wfn+WQjSIgfQogICAgICAgICAgICBhZGRyZXNzLmhvc3RBZGRyZXNzID86IGVycm9yKCLml6DmlYjlkK/liqggSVAiKQogICAgICAgIH0uZGlzdGluY3QoKQogICAgICAgIHJlcXVpcmUocnVsZXMuc2l6ZSA8PSAxMjgpIHsgIuWfn+WQjeinhOWImeacgOWkmiAxMjgg5p2hIiB9CiAgICAgICAgdmFsIG5vcm1hbGl6ZWRSdWxlcyA9IHJ1bGVzLm1hcCB7IGl0Lm5vcm1hbGl6ZWQoKSB9CiAgICAgICAgcmVxdWlyZShub3JtYWxpemVkUnVsZXMuZGlzdGluY3RCeSB7IGl0LnBhdHRlcm4gfS5zaXplID09IG5vcm1hbGl6ZWRSdWxlcy5zaXplKSB7ICLln5/lkI3op4TliJnph43lpI0iIH0KICAgICAgICByZXR1cm4gY29weShlbmRwb2ludCA9IHVybC50b1N0cmluZygpLCBib290c3RyYXAgPSBpcHMsIHJ1bGVzID0gbm9ybWFsaXplZFJ1bGVzKQogICAgfQoKICAgIGZ1biBlbmNvZGUoKTogU3RyaW5nID0gSnNvbk9iamVjdCgpLmFwcGx5IHsKICAgICAgICBhZGRQcm9wZXJ0eSgidmVyc2lvbiIsIDEpCiAgICAgICAgYWRkUHJvcGVydHkoImVuYWJsZWQiLCBlbmFibGVkKQogICAgICAgIGFkZFByb3BlcnR5KCJlbmRwb2ludCIsIGVuZHBvaW50KQogICAgICAgIGFkZCgiYm9vdHN0cmFwIiwgSnNvbkFycmF5KCkuYWxzbyB7IGFycmF5IC0+IGJvb3RzdHJhcC5mb3JFYWNoKGFycmF5OjphZGQpIH0pCiAgICAgICAgYWRkKCJzY29wZXMiLCBKc29uQXJyYXkoKS5hbHNvIHsgYXJyYXkgLT4gc2NvcGVzLmZvckVhY2ggeyBhcnJheS5hZGQoaXQua2V5KSB9IH0pCiAgICAgICAgYWRkKCJydWxlcyIsIEpzb25BcnJheSgpLmFsc28geyBhcnJheSAtPiBydWxlcy5mb3JFYWNoIHsgcnVsZSAtPgogICAgICAgICAgICBhcnJheS5hZGQoSnNvbk9iamVjdCgpLmFwcGx5IHsgYWRkUHJvcGVydHkoInBhdHRlcm4iLCBydWxlLnBhdHRlcm4pOyBhZGRQcm9wZXJ0eSgiZG9oIiwgcnVsZS5kb2gpIH0pCiAgICAgICAgfSB9KQogICAgICAgIGFkZFByb3BlcnR5KCJmYWxsYmFja1RvU3lzdGVtIiwgZmFsbGJhY2tUb1N5c3RlbSkKICAgICAgICBhZGRQcm9wZXJ0eSgiaW5jbHVkZUlwdjYiLCBpbmNsdWRlSXB2NikKICAgICAgICBhZGRQcm9wZXJ0eSgibG9jYWxOYW1lc1VzZVN5c3RlbSIsIGxvY2FsTmFtZXNVc2VTeXN0ZW0pCiAgICB9LnRvU3RyaW5nKCkKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gZGVjb2RlKHJhdzogU3RyaW5nPyk6IE5ldHdvcmtEbnNDb25maWcgewogICAgICAgICAgICBpZiAocmF3LmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuIE5ldHdvcmtEbnNDb25maWcoKQogICAgICAgICAgICByZXF1aXJlKHJhdy5sZW5ndGggPD0gNjQgKiAxMDI0KSB7ICJETlMg6YWN572u6L+H5aSnIiB9CiAgICAgICAgICAgIHZhbCBqc29uID0gSnNvblBhcnNlci5wYXJzZVN0cmluZyhyYXcpLmFzSnNvbk9iamVjdAogICAgICAgICAgICByZXF1aXJlKGpzb24uZ2V0KCJ2ZXJzaW9uIik/LmFzSW50ID09IDEpIHsgIuS4jeaUr+aMgeeahCBETlMg6YWN572u54mI5pysIiB9CiAgICAgICAgICAgIHZhbCBkZWZhdWx0cyA9IE5ldHdvcmtEbnNDb25maWcoKQogICAgICAgICAgICByZXR1cm4gTmV0d29ya0Ruc0NvbmZpZygKICAgICAgICAgICAgICAgIGVuYWJsZWQgPSBqc29uLmdldCgiZW5hYmxlZCIpPy5hc0Jvb2xlYW4gPzogZmFsc2UsCiAgICAgICAgICAgICAgICBlbmRwb2ludCA9IGpzb24uZ2V0KCJlbmRwb2ludCIpPy5hc1N0cmluZyA/OiBkZWZhdWx0cy5lbmRwb2ludCwKICAgICAgICAgICAgICAgIGJvb3RzdHJhcCA9IGpzb24uZ2V0QXNKc29uQXJyYXkoImJvb3RzdHJhcCIpPy5tYXAgeyBpdC5hc1N0cmluZyB9ID86IGRlZmF1bHRzLmJvb3RzdHJhcCwKICAgICAgICAgICAgICAgIHNjb3BlcyA9IGpzb24uZ2V0QXNKc29uQXJyYXkoInNjb3BlcyIpPy5tYXBOb3ROdWxsIHsgaXRlbSAtPiBEbnNTY29wZS5lbnRyaWVzLmZpbmQgeyBpdC5rZXkgPT0gaXRlbS5hc1N0cmluZyB9IH0/LnRvU2V0KCkgPzogZGVmYXVsdHMuc2NvcGVzLAogICAgICAgICAgICAgICAgcnVsZXMgPSBqc29uLmdldEFzSnNvbkFycmF5KCJydWxlcyIpPy5tYXAgeyBpdGVtIC0+CiAgICAgICAgICAgICAgICAgICAgdmFsIHJ1bGUgPSBpdGVtLmFzSnNvbk9iamVjdAogICAgICAgICAgICAgICAgICAgIERuc0RvbWFpblJ1bGUocnVsZS5nZXQoInBhdHRlcm4iKS5hc1N0cmluZywgcnVsZS5nZXQoImRvaCIpLmFzQm9vbGVhbikKICAgICAgICAgICAgICAgIH0gPzogZW1wdHlMaXN0KCksCiAgICAgICAgICAgICAgICBmYWxsYmFja1RvU3lzdGVtID0ganNvbi5nZXQoImZhbGxiYWNrVG9TeXN0ZW0iKT8uYXNCb29sZWFuID86IGZhbHNlLAogICAgICAgICAgICAgICAgaW5jbHVkZUlwdjYgPSBqc29uLmdldCgiaW5jbHVkZUlwdjYiKT8uYXNCb29sZWFuID86IHRydWUsCiAgICAgICAgICAgICAgICBsb2NhbE5hbWVzVXNlU3lzdGVtID0ganNvbi5nZXQoImxvY2FsTmFtZXNVc2VTeXN0ZW0iKT8uYXNCb29sZWFuID86IHRydWUKICAgICAgICAgICAgKS52YWxpZGF0ZWQoKQogICAgICAgIH0KICAgIH0KfQoKb2JqZWN0IERuc05hbWVzIHsKICAgIGZ1biBob3N0KHZhbHVlOiBTdHJpbmcpOiBTdHJpbmc/ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIHZhbCBob3N0ID0gdmFsdWUudHJpbSgpLnRyaW1FbmQoJy4nKS5yZW1vdmVTdXJyb3VuZGluZygiWyIsICJdIikKICAgICAgICBpZiAobGl0ZXJhbChob3N0KSAhPSBudWxsKSByZXR1cm5AcnVuQ2F0Y2hpbmcgaG9zdC5sb3dlcmNhc2UoTG9jYWxlLlJPT1QpCiAgICAgICAgcmVxdWlyZShob3N0LmlzTm90RW1wdHkoKSAmJiBob3N0Lmxlbmd0aCA8PSAyNTMgJiYgaG9zdC5ub25lIHsgaXQgaW4gIi86QD8jKlxcJSIgfHwgaXQuaXNXaGl0ZXNwYWNlKCkgfSkKICAgICAgICAvLyBBY2NlcHQgbGVnYWN5IHdlYiBob3N0cyBjb250YWluaW5nIHVuZGVyc2NvcmVzLCBhcyBPa0h0dHAgYW5kIHRoZQogICAgICAgIC8vIHByZXZpb3VzIHN5c3RlbSByZXNvbHZlciBkby4gU3RpbGwgcmVqZWN0IFVSTCBkZWxpbWl0ZXJzIGFuZCBjb250cm9scy4KICAgICAgICBJRE4udG9BU0NJSShob3N0KS5sb3dlcmNhc2UoTG9jYWxlLlJPT1QpLmFsc28geyBhc2NpaSAtPgogICAgICAgICAgICByZXF1aXJlKGFzY2lpLmxlbmd0aCA8PSAyNTMgJiYgYXNjaWkuc3BsaXQoJy4nKS5hbGwgeyBsYWJlbCAtPgogICAgICAgICAgICAgICAgbGFiZWwuaXNOb3RFbXB0eSgpICYmIGxhYmVsLmxlbmd0aCA8PSA2MyAmJiBsYWJlbC5hbGwgeyBpdCBpbiAnYScuLid6JyB8fCBpdCBpbiAnMCcuLic5JyB8fCBpdCBpbiAiXy0iIH0KICAgICAgICAgICAgfSkKICAgICAgICB9CiAgICB9LmdldE9yTnVsbCgpCgogICAgZnVuIGxpdGVyYWwodmFsdWU6IFN0cmluZyk6IEluZXRBZGRyZXNzPyB7CiAgICAgICAgdmFsIHRleHQgPSB2YWx1ZS5yZW1vdmVTdXJyb3VuZGluZygiWyIsICJdIikKICAgICAgICBpZiAodGV4dC5jb250YWlucygnOicpKSB7CiAgICAgICAgICAgIGlmICh0ZXh0LmFueSB7IGl0ICFpbiAiMDEyMzQ1Njc4OWFiY2RlZkFCQ0RFRjouIiB9KSByZXR1cm4gbnVsbAogICAgICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgeyBJbmV0QWRkcmVzcy5nZXRCeU5hbWUodGV4dCkgfS5nZXRPck51bGwoKQogICAgICAgIH0KICAgICAgICB2YWwgcGFydHMgPSB0ZXh0LnNwbGl0KCcuJykKICAgICAgICBpZiAocGFydHMuc2l6ZSAhPSA0IHx8IHBhcnRzLmFueSB7IGl0LmlzRW1wdHkoKSB8fCBpdC5sZW5ndGggPiAzIHx8IGl0LmFueSB7IGNoIC0+IGNoICFpbiAnMCcuLic5JyB9IH0pIHJldHVybiBudWxsCiAgICAgICAgdmFsIG51bWJlcnMgPSBwYXJ0cy5tYXAgeyBpdC50b0ludE9yTnVsbCgpID86IHJldHVybiBudWxsIH0KICAgICAgICBpZiAobnVtYmVycy5hbnkgeyBpdCAhaW4gMC4uMjU1IH0pIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIEluZXRBZGRyZXNzLmdldEJ5QWRkcmVzcyhudW1iZXJzLm1hcCB7IGl0LnRvQnl0ZSgpIH0udG9CeXRlQXJyYXkoKSkKICAgIH0KCiAgICBmdW4gaXNMb2NhbE5hbWUoaG9zdDogU3RyaW5nKTogQm9vbGVhbiA9ICFob3N0LmNvbnRhaW5zKCcuJykgfHwgaG9zdCA9PSAibG9jYWxob3N0IiB8fAogICAgICAgIGxpc3RPZigiLmxvY2FsaG9zdCIsICIubG9jYWwiLCAiLmxhbiIsICIuaW50ZXJuYWwiLCAiLmhvbWUuYXJwYSIsICIudGVzdCIsICIuaW52YWxpZCIpLmFueShob3N0OjplbmRzV2l0aCkKfQo=
+package io.legado.app.help.http.dns
+
+import com.google.gson.JsonArray
+import com.google.gson.JsonObject
+import com.google.gson.JsonParser
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import java.net.IDN
+import java.net.InetAddress
+import java.util.Locale
+
+enum class DnsScope(val key: String, val title: String) {
+    READING("reading", "书源、搜索与正文"),
+    IMAGE("image", "封面、漫画与正文图片"),
+    AI("ai", "AI、MCP 与 AI 工具"),
+    MEDIA("media", "HTTP 朗读与音视频"),
+    WEBSOCKET("websocket", "脚本 WebSocket"),
+    SYNC("sync", "WebDAV 与云同步"),
+    IMPORT("import", "在线导入"),
+    RELAY("relay", "远程分享与中继"),
+    OTHER("other", "其它应用请求")
+}
+
+data class DnsDomainRule(val pattern: String, val doh: Boolean) {
+    fun matches(host: String): Boolean = if (pattern.startsWith("*.")) {
+        host.endsWith(pattern.substring(1)) && host != pattern.substring(2)
+    } else host == pattern
+
+    fun normalized(): DnsDomainRule {
+        val wildcard = pattern.trim().startsWith("*.")
+        val value = DnsNames.host(pattern.trim().removePrefix("*."))
+        require(value != null && DnsNames.literal(value) == null) { "请输入域名，例如 example.com 或 *.example.com" }
+        return copy(pattern = if (wildcard) "*.$value" else value)
+    }
+}
+
+data class DohProvider(val id: String, val name: String, val url: String, val bootstrap: List<String>) {
+    companion object {
+        val presets = listOf(
+            DohProvider("alidns", "阿里 DNS", "https://dns.alidns.com/dns-query", listOf("223.5.5.5", "223.6.6.6")),
+            DohProvider("dnspod", "腾讯 DNSPod", "https://doh.pub/dns-query", listOf("1.12.12.12", "120.53.53.53")),
+            DohProvider("cloudflare", "Cloudflare", "https://cloudflare-dns.com/dns-query", listOf("1.1.1.1", "1.0.0.1")),
+            DohProvider("google", "Google", "https://dns.google/dns-query", listOf("8.8.8.8", "8.8.4.4"))
+        )
+    }
+}
+
+data class NetworkDnsConfig(
+    val enabled: Boolean = false,
+    val endpoint: String = DohProvider.presets.first().url,
+    val bootstrap: List<String> = DohProvider.presets.first().bootstrap,
+    val scopes: Set<DnsScope> = DnsScope.entries.toSet(),
+    val rules: List<DnsDomainRule> = emptyList(),
+    val fallbackToSystem: Boolean = false,
+    val includeIpv6: Boolean = true,
+    val localNamesUseSystem: Boolean = true
+) {
+    fun usesDoh(scope: DnsScope, hostname: String): Boolean {
+        if (!enabled) return false
+        val host = DnsNames.host(hostname) ?: return false
+        if (DnsNames.literal(host) != null) return false
+        // Exact rules win; otherwise the longest matching suffix wins. A local
+        // domain may explicitly use a private DoH service through an exact rule.
+        rules.filter { it.matches(host) }
+            .maxWithOrNull(compareBy<DnsDomainRule> { !it.pattern.startsWith("*.") }.thenBy { it.pattern.length })
+            ?.let { return it.doh }
+        if (localNamesUseSystem && DnsNames.isLocalName(host)) return false
+        return scope in scopes
+    }
+
+    fun mayUseDoh(scope: DnsScope): Boolean = enabled && (scope in scopes || rules.any { it.doh })
+
+    fun validated(): NetworkDnsConfig {
+        val url = endpoint.trim().toHttpUrlOrNull()
+        require(url != null && url.isHttps && url.username.isEmpty() && url.password.isEmpty() && url.fragment == null) {
+            "DoH 地址必须是 HTTPS 地址，不能包含用户名、密码或片段"
+        }
+        require("dns" !in url.queryParameterNames) { "DoH 地址不能预填 dns 查询参数" }
+        require(bootstrap.size <= 8) { "启动 IP 最多 8 个" }
+        val ips = bootstrap.map { value ->
+            val address = DnsNames.literal(value.trim())
+            require(address != null) { "启动地址只接受 IPv4 或 IPv6，不接受域名" }
+            address.hostAddress ?: error("无效启动 IP")
+        }.distinct()
+        require(rules.size <= 128) { "域名规则最多 128 条" }
+        val normalizedRules = rules.map { it.normalized() }
+        require(normalizedRules.distinctBy { it.pattern }.size == normalizedRules.size) { "域名规则重复" }
+        return copy(endpoint = url.toString(), bootstrap = ips, rules = normalizedRules)
+    }
+
+    fun encode(): String = JsonObject().apply {
+        addProperty("version", 1)
+        addProperty("enabled", enabled)
+        addProperty("endpoint", endpoint)
+        add("bootstrap", JsonArray().also { array -> bootstrap.forEach(array::add) })
+        add("scopes", JsonArray().also { array -> scopes.forEach { array.add(it.key) } })
+        add("rules", JsonArray().also { array -> rules.forEach { rule ->
+            array.add(JsonObject().apply { addProperty("pattern", rule.pattern); addProperty("doh", rule.doh) })
+        } })
+        addProperty("fallbackToSystem", fallbackToSystem)
+        addProperty("includeIpv6", includeIpv6)
+        addProperty("localNamesUseSystem", localNamesUseSystem)
+    }.toString()
+
+    companion object {
+        fun decode(raw: String?): NetworkDnsConfig {
+            if (raw.isNullOrBlank()) return NetworkDnsConfig()
+            require(raw.length <= 64 * 1024) { "DNS 配置过大" }
+            val json = JsonParser.parseString(raw).asJsonObject
+            require(json.get("version")?.asInt == 1) { "不支持的 DNS 配置版本" }
+            val defaults = NetworkDnsConfig()
+            return NetworkDnsConfig(
+                enabled = json.get("enabled")?.asBoolean ?: false,
+                endpoint = json.get("endpoint")?.asString ?: defaults.endpoint,
+                bootstrap = json.getAsJsonArray("bootstrap")?.map { it.asString } ?: defaults.bootstrap,
+                scopes = json.getAsJsonArray("scopes")?.mapNotNull { item -> DnsScope.entries.find { it.key == item.asString } }?.toSet() ?: defaults.scopes,
+                rules = json.getAsJsonArray("rules")?.map { item ->
+                    val rule = item.asJsonObject
+                    DnsDomainRule(rule.get("pattern").asString, rule.get("doh").asBoolean)
+                } ?: emptyList(),
+                fallbackToSystem = json.get("fallbackToSystem")?.asBoolean ?: false,
+                includeIpv6 = json.get("includeIpv6")?.asBoolean ?: true,
+                localNamesUseSystem = json.get("localNamesUseSystem")?.asBoolean ?: true
+            ).validated()
+        }
+    }
+}
+
+object DnsNames {
+    fun host(value: String): String? = runCatching {
+        val host = value.trim().trimEnd('.').removeSurrounding("[", "]")
+        if (literal(host) != null) return@runCatching host.lowercase(Locale.ROOT)
+        require(host.isNotEmpty() && host.length <= 253 && host.none { it in "/:@?#*\\%" || it.isWhitespace() })
+        // Accept legacy web hosts containing underscores, as OkHttp and the
+        // previous system resolver do. Still reject URL delimiters and controls.
+        IDN.toASCII(host).lowercase(Locale.ROOT).also { ascii ->
+            require(ascii.length <= 253 && ascii.split('.').all { label ->
+                label.isNotEmpty() && label.length <= 63 && label.all { it in 'a'..'z' || it in '0'..'9' || it in "_-" }
+            })
+        }
+    }.getOrNull()
+
+    fun literal(value: String): InetAddress? {
+        val text = value.removeSurrounding("[", "]")
+        if (text.contains(':')) {
+            if (text.any { it !in "0123456789abcdefABCDEF:." }) return null
+            return runCatching { InetAddress.getByName(text) }.getOrNull()
+        }
+        val parts = text.split('.')
+        if (parts.size != 4 || parts.any { it.isEmpty() || it.length > 3 || it.any { ch -> ch !in '0'..'9' } }) return null
+        val numbers = parts.map { it.toIntOrNull() ?: return null }
+        if (numbers.any { it !in 0..255 }) return null
+        return InetAddress.getByAddress(numbers.map { it.toByte() }.toByteArray())
+    }
+
+    fun isLocalName(host: String): Boolean = !host.contains('.') || host == "localhost" ||
+        listOf(".localhost", ".local", ".lan", ".internal", ".home.arpa", ".test", ".invalid").any(host::endsWith)
+}

@@ -1,1 +1,27 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmJhc2UKCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLlZpZXdNb2RlbAppbXBvcnQgYW5kcm9pZHgudmlld2JpbmRpbmcuVmlld0JpbmRpbmcKaW1wb3J0IGNvbS5nb29nbGUuYW5kcm9pZC5tYXRlcmlhbC50ZXh0ZmllbGQuVGV4dElucHV0TGF5b3V0CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlRoZW1lCgphYnN0cmFjdCBjbGFzcyBWTUJhc2VBY3Rpdml0eTxWQiA6IFZpZXdCaW5kaW5nLCBWTSA6IFZpZXdNb2RlbD4oCiAgICBmdWxsU2NyZWVuOiBCb29sZWFuID0gdHJ1ZSwKICAgIHRoZW1lOiBUaGVtZSA9IFRoZW1lLkF1dG8sCiAgICB0b29sQmFyVGhlbWU6IFRoZW1lID0gVGhlbWUuQXV0bywKICAgIHRyYW5zcGFyZW50OiBCb29sZWFuID0gZmFsc2UsCiAgICBpbWFnZUJnOiBCb29sZWFuID0gdHJ1ZSwKICAgIHNob3dPcGVuTWVudUljb246IEJvb2xlYW4gPSB0cnVlCikgOiBCYXNlQWN0aXZpdHk8VkI+KGZ1bGxTY3JlZW4sIHRoZW1lLCB0b29sQmFyVGhlbWUsIHRyYW5zcGFyZW50LCBpbWFnZUJnLCBzaG93T3Blbk1lbnVJY29uKSB7CgogICAgcHJvdGVjdGVkIGFic3RyYWN0IHZhbCB2aWV3TW9kZWw6IFZNCgogICAgZnVuIGZpbmRQYXJlbnRUZXh0SW5wdXRMYXlvdXQodmlldzogVmlldyk6IFRleHRJbnB1dExheW91dD8gewogICAgICAgIHZhciBwYXJlbnQgPSB2aWV3LnBhcmVudAogICAgICAgIHdoaWxlIChwYXJlbnQgIT0gbnVsbCAmJiBwYXJlbnQgIWlzIFRleHRJbnB1dExheW91dCkgewogICAgICAgICAgICBwYXJlbnQgPSBwYXJlbnQucGFyZW50CiAgICAgICAgfQogICAgICAgIHJldHVybiBwYXJlbnQKICAgIH0KfQ==
+package io.legado.app.base
+
+import android.view.View
+import androidx.lifecycle.ViewModel
+import androidx.viewbinding.ViewBinding
+import com.google.android.material.textfield.TextInputLayout
+import io.legado.app.constant.Theme
+
+abstract class VMBaseActivity<VB : ViewBinding, VM : ViewModel>(
+    fullScreen: Boolean = true,
+    theme: Theme = Theme.Auto,
+    toolBarTheme: Theme = Theme.Auto,
+    transparent: Boolean = false,
+    imageBg: Boolean = true,
+    showOpenMenuIcon: Boolean = true
+) : BaseActivity<VB>(fullScreen, theme, toolBarTheme, transparent, imageBg, showOpenMenuIcon) {
+
+    protected abstract val viewModel: VM
+
+    fun findParentTextInputLayout(view: View): TextInputLayout? {
+        var parent = view.parent
+        while (parent != null && parent !is TextInputLayout) {
+            parent = parent.parent
+        }
+        return parent
+    }
+}

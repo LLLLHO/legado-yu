@@ -1,1 +1,172 @@
-IyBBZGQgcHJvamVjdCBzcGVjaWZpYyBQcm9HdWFyZCBydWxlcyBoZXJlLgojIFlvdSBjYW4gY29udHJvbCB0aGUgc2V0IG9mIGFwcGxpZWQgY29uZmlndXJhdGlvbiBmaWxlcyB1c2luZyB0aGUKIyBwcm9ndWFyZEZpbGVzIHNldHRpbmcgaW4gYnVpbGQuZ3JhZGxlLgojCiMgRm9yIG1vcmUgZGV0YWlscywgc2VlCiMgICBodHRwOi8vZGV2ZWxvcGVyLmFuZHJvaWQuY29tL2d1aWRlL2RldmVsb3BpbmcvdG9vbHMvcHJvZ3VhcmQuaHRtbAoKIyBJZiB5b3VyIHByb2plY3QgdXNlcyBXZWJWaWV3IHdpdGggSlMsIHVuY29tbWVudCB0aGUgZm9sbG93aW5nCiMgYW5kIHNwZWNpZnkgdGhlIGZ1bGx5IHF1YWxpZmllZCBjbGFzcyBuYW1lIHRvIHRoZSBKYXZhU2NyaXB0IGludGVyZmFjZQojIGNsYXNzOgojLWtlZXBjbGFzc21lbWJlcnMgY2xhc3MgZnFjbi5vZi5qYXZhc2NyaXB0LmludGVyZmFjZS5mb3Iud2VidmlldyB7CiMgICBwdWJsaWMgKjsKI30KCiMgVW5jb21tZW50IHRoaXMgdG8gcHJlc2VydmUgdGhlIGxpbmUgbnVtYmVyIGluZm9ybWF0aW9uIGZvcgojIGRlYnVnZ2luZyBzdGFjayB0cmFjZXMuCiMta2VlcGF0dHJpYnV0ZXMgU291cmNlRmlsZSxMaW5lTnVtYmVyVGFibGUKCiMgSWYgeW91IGtlZXAgdGhlIGxpbmUgbnVtYmVyIGluZm9ybWF0aW9uLCB1bmNvbW1lbnQgdGhpcyB0bwojIGhpZGUgdGhlIG9yaWdpbmFsIHNvdXJjZSBmaWxlIG5hbWUuCiMtcmVuYW1lc291cmNlZmlsZWF0dHJpYnV0ZSBTb3VyY2VGaWxlCiMg5re35ZCI5pe25LiN5L2/55So5aSn5bCP5YaZ5re35ZCI77yM5re35ZCI5ZCO55qE57G75ZCN5Li65bCP5YaZCi1kb250dXNlbWl4ZWRjYXNlY2xhc3NuYW1lcwoKIyDov5nlj6Xor53og73lpJ/kvb/miJHku6znmoTpobnnm67mt7fmt4blkI7kuqfnlJ/mmKDlsITmlofku7YKIyDljIXlkKvmnInnsbvlkI0tPua3t+a3huWQjuexu+WQjeeahOaYoOWwhOWFs+ezuwotdmVyYm9zZQoKIyDkv53nlZlBbm5vdGF0aW9u5LiN5re35reGCi1rZWVwYXR0cmlidXRlcyAqQW5ub3RhdGlvbiosSW5uZXJDbGFzc2VzCgojIOmBv+WFjea3t+a3huazm+Weiwota2VlcGF0dHJpYnV0ZXMgU2lnbmF0dXJlCgojIOaMh+Wumua3t+a3huaYr+mHh+eUqOeahOeul+azle+8jOWQjumdoueahOWPguaVsOaYr+S4gOS4qui/h+a7pOWZqAojIOi/meS4qui/h+a7pOWZqOaYr+iwt+atjOaOqOiNkOeahOeul+azle+8jOS4gOiIrOS4jeWBmuabtOaUuQotb3B0aW1pemF0aW9ucyAhY29kZS9zaW1wbGlmaWNhdGlvbi9jYXN0LCFmaWVsZC8qLCFjbGFzcy9tZXJnaW5nLyoKCi1mbGF0dGVucGFja2FnZWhpZXJhcmNoeQoKIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjCiMKIyBBbmRyb2lk5byA5Y+R5Lit5LiA5Lqb6ZyA6KaB5L+d55WZ55qE5YWs5YWx6YOo5YiGCiMKIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjCiMg5bGP6JS96ZSZ6K+vVW5yZXNvbHZlZCBjbGFzcyBuYW1lCiNub2luc3BlY3Rpb24gU2hyaW5rZXJVbnJlc29sdmVkUmVmZXJlbmNlCgojIOenu+mZpExvZ+exu+aJk+WNsOWQhOS4quetiee6p+aXpeW/l+eahOS7o+egge+8jOaJk+ato+W8j+WMheeahOaXtuWAmeWPr+S7peWBmuS4uuemgWxvZ+S9v+eUqO+8jOi/memHjOWPr+S7peS9nOS4uuemgeatomxvZ+aJk+WNsOeahOWKn+iDveS9v+eUqAojIOiusOW+l3Byb2d1YXJkLWFuZHJvaWQudHh05Lit5LiA5a6a5LiN6KaB5YqgLWRvbnRvcHRpbWl6ZeaJjei1t+S9nOeUqAojIOWPpuWklueahOS4gOenjeWunueOsOaWueahiOaYr+mAmui/h0J1aWxkQ29uZmlnLkRFQlVH55qE5Y+Y6YeP5p2l5o6n5Yi2Ci1hc3N1bWVub3NpZGVlZmZlY3RzIGNsYXNzIGFuZHJvaWQudXRpbC5Mb2cgewogICAgcHVibGljIHN0YXRpYyBpbnQgdiguLi4pOwogICAgcHVibGljIHN0YXRpYyBpbnQgaSguLi4pOwogICAgcHVibGljIHN0YXRpYyBpbnQgdyguLi4pOwogICAgcHVibGljIHN0YXRpYyBpbnQgZCguLi4pOwogICAgcHVibGljIHN0YXRpYyBpbnQgZSguLi4pOwp9CgojIOS/neaMgWpz5byV5pOO6LCD55So55qEamF2Yeexuwota2VlcCBjbGFzcyAqIGV4dGVuZHMgaW8ubGVnYWRvLmFwcC5oZWxwLkpzRXh0ZW5zaW9uc3sqO30KIyDmlbDmja7nsbsKLWtlZXAgY2xhc3MgKiouZGF0YS5lbnRpdGllcy4qKnsqO30KIyBodXRvb2wtY29yZSBodXRvb2wtY3J5cHRvCi1rZWVwIGNsYXNzCiFjbi5odXRvb2wuY29yZS51dGlsLlJ1bnRpbWVVdGlsLAohY24uaHV0b29sLmNvcmUudXRpbC5DbGFzc0xvYWRlclV0aWwsCiFjbi5odXRvb2wuY29yZS51dGlsLlJlZmxlY3RVdGlsLAohY24uaHV0b29sLmNvcmUudXRpbC5TZXJpYWxpemVVdGlsLAohY24uaHV0b29sLmNvcmUudXRpbC5DbGFzc1V0aWwsCmNuLmh1dG9vbC5jb3JlLmNvZGVjLioqLApjbi5odXRvb2wuY29yZS51dGlsLioqeyo7fQota2VlcCBjbGFzcyBjbi5odXRvb2wuY3J5cHRvLioqeyo7fQotZG9udHdhcm4gY24uaHV0b29sLioqCiMg57yT5a2YIENvb2tpZQota2VlcCBjbGFzcyAqKi5oZWxwLmh0dHAuQ29va2llU3RvcmV7Kjt9Ci1rZWVwIGNsYXNzICoqLmhlbHAuQ2FjaGVNYW5hZ2Vyeyo7fQojIFN0clJlc3BvbnNlCi1rZWVwIGNsYXNzICoqLmhlbHAuaHR0cC5TdHJSZXNwb25zZXsqO30KCiMgbWFya3dvbgotZG9udHdhcm4gb3JnLmNvbW1vbm1hcmsuZXh0LmdmbS4qKgoKLWtlZXAgY2xhc3Mgb2todHRwMy4qeyo7fQota2VlcCBjbGFzcyBva2lvLip7Kjt9Ci1rZWVwIGNsYXNzIGNvbS5qYXl3YXkuanNvbnBhdGguKnsqO30KCiMgTGl2ZUV2ZW50QnVzCi1rZWVwY2xhc3NtZW1iZXJzIGNsYXNzIGFuZHJvaWR4LmxpZmVjeWNsZS5MaXZlRGF0YSB7CiAgICAqKiogbU9ic2VydmVyczsKICAgICoqKiBtQWN0aXZlQ291bnQ7Cn0KLWtlZXBjbGFzc21lbWJlcnMgY2xhc3MgYW5kcm9pZHguYXJjaC5jb3JlLmludGVybmFsLlNhZmVJdGVyYWJsZU1hcCB7CiAgICAqKiogc2l6ZSgpOwogICAgKioqIHB1dElmQWJzZW50KC4uLik7Cn0KCiMjIENoYW5nZUJvb2tTb3VyY2VEaWFsb2cgaW5pdE5hdmlnYXRpb25WaWV3Ci1rZWVwY2xhc3NtZW1iZXJzIGNsYXNzIGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuVG9vbGJhciB7CiAgICAqKiogbU5hdkJ1dHRvblZpZXc7Cn0KCiMgTWVudUV4dGVuc2lvbnMgYXBwbHlPcGVuVGludAota2VlcG5hbWVzIGNsYXNzIGFuZHJvaWR4LmFwcGNvbXBhdC52aWV3Lm1lbnUuU3ViTWVudUJ1aWxkZXIKLWtlZXAgY2xhc3MgYW5kcm9pZHguYXBwY29tcGF0LnZpZXcubWVudS5NZW51QnVpbGRlciB7CiAgICAqKiogc2V0T3B0aW9uYWxJY29uc1Zpc2libGUoLi4uKTsKICAgICoqKiBnZXROb25BY3Rpb25JdGVtcygpOwp9CgojIEZpbGVEb2NFeHRlbnNpb25zLmt0IHRyZWVEb2N1bWVudEZpbGVDb25zdHJ1Y3Rvcgota2VlcCBjbGFzcyBhbmRyb2lkeC5kb2N1bWVudGZpbGUucHJvdmlkZXIuVHJlZURvY3VtZW50RmlsZSB7CiAgICA8aW5pdD4oLi4uKTsKfQoKIyBKc291cFhwYXRoCi1rZWVwLGFsbG93b2JmdXNjYXRpb24gY2xhc3MgKiBpbXBsZW1lbnRzIG9yZy5zZWltaWNyYXdsZXIueHBhdGguY29yZS5BeGlzU2VsZWN0b3J7Kjt9Ci1rZWVwLGFsbG93b2JmdXNjYXRpb24gY2xhc3MgKiBpbXBsZW1lbnRzIG9yZy5zZWltaWNyYXdsZXIueHBhdGguY29yZS5Ob2RlVGVzdHsqO30KLWtlZXAsYWxsb3dvYmZ1c2NhdGlvbiBjbGFzcyAqIGltcGxlbWVudHMgb3JnLnNlaW1pY3Jhd2xlci54cGF0aC5jb3JlLkZ1bmN0aW9ueyo7fQoKIyMgSlNPVVAKLWtlZXAgY2xhc3Mgb3JnLmpzb3VwLioqeyo7fQotZG9udHdhcm4gb3JnLmpzcGVjaWZ5LmFubm90YXRpb25zLk51bGxNYXJrZWQKCiMjIEV4b1BsYXllciDlj43lsITorr7nva51YSDkv53or4Hor6Xnp4HmnInlj5jph4/kuI3ooqvmt7fmt4YKLWtlZXBjbGFzc21lbWJlcnMgY2xhc3MgYW5kcm9pZHgubWVkaWEzLmRhdGFzb3VyY2UuY2FjaGUuQ2FjaGVEYXRhU291cmNlJEZhY3RvcnkgewogICAgKioqIHVwc3RyZWFtRGF0YVNvdXJjZUZhY3Rvcnk7Cn0KIyMgRXhvUGxheWVyIOWmguaenOi/mOS4jeiDveaSreaUvuWwseWPlua2iOazqOmHiui/meS4qgojIC1rZWVwIGNsYXNzIGNvbS5nb29nbGUuYW5kcm9pZC5leG9wbGF5ZXIyLioqIHsqO30KCiMjIOWvueWkluaPkOS+m2FwaQota2VlcCBjbGFzcyBpby5sZWdhZG8uYXBwLmFwaS5SZXR1cm5EYXRheyo7fQoKIyBDcm9uZXQKLWtlZXBjbGFzc21lbWJlcnMgY2xhc3Mgb3JnLmNocm9taXVtLm5ldC5YNTA5VXRpbCB7CiAgICAqKiogc0RlZmF1bHRUcnVzdE1hbmFnZXI7CiAgICAqKiogc1Rlc3RUcnVzdE1hbmFnZXI7Cn0KCiMgVGhyb3dhYmxlCi1rZWVwbmFtZXMgY2xhc3MgKiBleHRlbmRzIGphdmEubGFuZy5UaHJvd2FibGUKLWtlZXBjbGFzc21lbWJlcm5hbWVzLGFsbG93b2JmdXNjYXRpb24gY2xhc3MgKiBleHRlbmRzIGphdmEubGFuZy5UaHJvd2FibGV7Kjt9CgojIFNvcmEgRWRpdG9yCi1rZWVwIGNsYXNzIG9yZy5lY2xpcHNlLnRtNGUuKiogeyAqOyB9Ci1rZWVwIGNsYXNzIG9yZy5qb25pLioqIHsgKjsgfQoKIyBHU1lWaWRlb1BsYXllcgota2VlcCBjbGFzcyBjb20uc2h1eXUuZ3N5dmlkZW9wbGF5ZXIuKiogeyAqOyB9Ci1kb250d2FybiBjb20uc2h1eXUuZ3N5dmlkZW9wbGF5ZXIuKioKIy1rZWVwIGNsYXNzIGNvbS5zaHV5dS5nc3l2aWRlb3BsYXllci52aWRlby4qKiB7ICo7IH0KIy1kb250d2FybiBjb20uc2h1eXUuZ3N5dmlkZW9wbGF5ZXIudmlkZW8uKioKIy1rZWVwIGNsYXNzIGNvbS5zaHV5dS5nc3l2aWRlb3BsYXllci52aWRlby5iYXNlLioqIHsgKjsgfQojLWRvbnR3YXJuIGNvbS5zaHV5dS5nc3l2aWRlb3BsYXllci52aWRlby5iYXNlLioqCiMta2VlcCBjbGFzcyBjb20uc2h1eXUuZ3N5dmlkZW9wbGF5ZXIudXRpbHMuKiogeyAqOyB9CiMtZG9udHdhcm4gY29tLnNodXl1LmdzeXZpZGVvcGxheWVyLnV0aWxzLioqCiMta2VlcCBjbGFzcyBjb20uc2h1eXUuZ3N5dmlkZW9wbGF5ZXIucGxheWVyLioqIHsqO30KIy1kb250d2FybiBjb20uc2h1eXUuZ3N5dmlkZW9wbGF5ZXIucGxheWVyLioqCiMta2VlcCBjbGFzcyB0di5kYW5tYWt1Lmlqay4qKiB7ICo7IH0KIy1kb250d2FybiB0di5kYW5tYWt1Lmlqay4qKgojLWtlZXAgY2xhc3MgYW5kcm9pZHgubWVkaWEzLioqIHsqO30KIy1rZWVwIGludGVyZmFjZSBhbmRyb2lkeC5tZWRpYTMuKioKIy1rZWVwIGNsYXNzIGNvbS5zaHV5dS5hbGlwYXkuKiogeyo7fQojLWtlZXAgaW50ZXJmYWNlIGNvbS5zaHV5dS5hbGlwYXkuKioKLWtlZXAgcHVibGljIGNsYXNzICogZXh0ZW5kcyBhbmRyb2lkLnZpZXcuVmlld3sKICAgICoqKiBnZXQqKCk7CiAgICB2b2lkIHNldCooKioqKTsKICAgIHB1YmxpYyA8aW5pdD4oYW5kcm9pZC5jb250ZW50LkNvbnRleHQpOwogICAgcHVibGljIDxpbml0PihhbmRyb2lkLmNvbnRlbnQuQ29udGV4dCwgamF2YS5sYW5nLkJvb2xlYW4pOwogICAgcHVibGljIDxpbml0PihhbmRyb2lkLmNvbnRlbnQuQ29udGV4dCwgYW5kcm9pZC51dGlsLkF0dHJpYnV0ZVNldCk7CiAgICBwdWJsaWMgPGluaXQ+KGFuZHJvaWQuY29udGVudC5Db250ZXh0LCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0LCBpbnQpOwp9Cg==
+# Add project specific ProGuard rules here.
+# You can control the set of applied configuration files using the
+# proguardFiles setting in build.gradle.
+#
+# For more details, see
+#   http://developer.android.com/guide/developing/tools/proguard.html
+
+# If your project uses WebView with JS, uncomment the following
+# and specify the fully qualified class name to the JavaScript interface
+# class:
+#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
+#   public *;
+#}
+
+# Uncomment this to preserve the line number information for
+# debugging stack traces.
+#-keepattributes SourceFile,LineNumberTable
+
+# If you keep the line number information, uncomment this to
+# hide the original source file name.
+#-renamesourcefileattribute SourceFile
+# 混合时不使用大小写混合，混合后的类名为小写
+-dontusemixedcaseclassnames
+
+# 这句话能够使我们的项目混淆后产生映射文件
+# 包含有类名->混淆后类名的映射关系
+-verbose
+
+# 保留Annotation不混淆
+-keepattributes *Annotation*,InnerClasses
+
+# 避免混淆泛型
+-keepattributes Signature
+
+# 指定混淆是采用的算法，后面的参数是一个过滤器
+# 这个过滤器是谷歌推荐的算法，一般不做更改
+-optimizations !code/simplification/cast,!field/*,!class/merging/*
+
+-flattenpackagehierarchy
+
+#############################################
+#
+# Android开发中一些需要保留的公共部分
+#
+#############################################
+# 屏蔽错误Unresolved class name
+#noinspection ShrinkerUnresolvedReference
+
+# 移除Log类打印各个等级日志的代码，打正式包的时候可以做为禁log使用，这里可以作为禁止log打印的功能使用
+# 记得proguard-android.txt中一定不要加-dontoptimize才起作用
+# 另外的一种实现方案是通过BuildConfig.DEBUG的变量来控制
+-assumenosideeffects class android.util.Log {
+    public static int v(...);
+    public static int i(...);
+    public static int w(...);
+    public static int d(...);
+    public static int e(...);
+}
+
+# 保持js引擎调用的java类
+-keep class * extends io.legado.app.help.JsExtensions{*;}
+# 数据类
+-keep class **.data.entities.**{*;}
+# hutool-core hutool-crypto
+-keep class
+!cn.hutool.core.util.RuntimeUtil,
+!cn.hutool.core.util.ClassLoaderUtil,
+!cn.hutool.core.util.ReflectUtil,
+!cn.hutool.core.util.SerializeUtil,
+!cn.hutool.core.util.ClassUtil,
+cn.hutool.core.codec.**,
+cn.hutool.core.util.**{*;}
+-keep class cn.hutool.crypto.**{*;}
+-dontwarn cn.hutool.**
+# 缓存 Cookie
+-keep class **.help.http.CookieStore{*;}
+-keep class **.help.CacheManager{*;}
+# StrResponse
+-keep class **.help.http.StrResponse{*;}
+
+# markwon
+-dontwarn org.commonmark.ext.gfm.**
+
+-keep class okhttp3.*{*;}
+-keep class okio.*{*;}
+-keep class com.jayway.jsonpath.*{*;}
+
+# LiveEventBus
+-keepclassmembers class androidx.lifecycle.LiveData {
+    *** mObservers;
+    *** mActiveCount;
+}
+-keepclassmembers class androidx.arch.core.internal.SafeIterableMap {
+    *** size();
+    *** putIfAbsent(...);
+}
+
+## ChangeBookSourceDialog initNavigationView
+-keepclassmembers class androidx.appcompat.widget.Toolbar {
+    *** mNavButtonView;
+}
+
+# MenuExtensions applyOpenTint
+-keepnames class androidx.appcompat.view.menu.SubMenuBuilder
+-keep class androidx.appcompat.view.menu.MenuBuilder {
+    *** setOptionalIconsVisible(...);
+    *** getNonActionItems();
+}
+
+# FileDocExtensions.kt treeDocumentFileConstructor
+-keep class androidx.documentfile.provider.TreeDocumentFile {
+    <init>(...);
+}
+
+# JsoupXpath
+-keep,allowobfuscation class * implements org.seimicrawler.xpath.core.AxisSelector{*;}
+-keep,allowobfuscation class * implements org.seimicrawler.xpath.core.NodeTest{*;}
+-keep,allowobfuscation class * implements org.seimicrawler.xpath.core.Function{*;}
+
+## JSOUP
+-keep class org.jsoup.**{*;}
+-dontwarn org.jspecify.annotations.NullMarked
+
+## ExoPlayer 反射设置ua 保证该私有变量不被混淆
+-keepclassmembers class androidx.media3.datasource.cache.CacheDataSource$Factory {
+    *** upstreamDataSourceFactory;
+}
+## ExoPlayer 如果还不能播放就取消注释这个
+# -keep class com.google.android.exoplayer2.** {*;}
+
+## 对外提供api
+-keep class io.legado.app.api.ReturnData{*;}
+
+# Cronet
+-keepclassmembers class org.chromium.net.X509Util {
+    *** sDefaultTrustManager;
+    *** sTestTrustManager;
+}
+
+# Throwable
+-keepnames class * extends java.lang.Throwable
+-keepclassmembernames,allowobfuscation class * extends java.lang.Throwable{*;}
+
+# Sora Editor
+-keep class org.eclipse.tm4e.** { *; }
+-keep class org.joni.** { *; }
+
+# GSYVideoPlayer
+-keep class com.shuyu.gsyvideoplayer.** { *; }
+-dontwarn com.shuyu.gsyvideoplayer.**
+#-keep class com.shuyu.gsyvideoplayer.video.** { *; }
+#-dontwarn com.shuyu.gsyvideoplayer.video.**
+#-keep class com.shuyu.gsyvideoplayer.video.base.** { *; }
+#-dontwarn com.shuyu.gsyvideoplayer.video.base.**
+#-keep class com.shuyu.gsyvideoplayer.utils.** { *; }
+#-dontwarn com.shuyu.gsyvideoplayer.utils.**
+#-keep class com.shuyu.gsyvideoplayer.player.** {*;}
+#-dontwarn com.shuyu.gsyvideoplayer.player.**
+#-keep class tv.danmaku.ijk.** { *; }
+#-dontwarn tv.danmaku.ijk.**
+#-keep class androidx.media3.** {*;}
+#-keep interface androidx.media3.**
+#-keep class com.shuyu.alipay.** {*;}
+#-keep interface com.shuyu.alipay.**
+-keep public class * extends android.view.View{
+    *** get*();
+    void set*(***);
+    public <init>(android.content.Context);
+    public <init>(android.content.Context, java.lang.Boolean);
+    public <init>(android.content.Context, android.util.AttributeSet);
+    public <init>(android.content.Context, android.util.AttributeSet, int);
+}

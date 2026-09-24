@@ -1,1 +1,216 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ2FuY2VsbGF0aW9uRXhjZXB0aW9uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29tcGxldGFibGVEZWZlcnJlZAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLk5vbkNhbmNlbGxhYmxlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuYXN5bmMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5hd2FpdENhbmNlbGxhdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmN1cnJlbnRDb3JvdXRpbmVDb250ZXh0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5lbnN1cmVBY3RpdmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5ydW5CbG9ja2luZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LioKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheUlucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLnV0aWwuQmFzZTY0CgpjbGFzcyBUZXh0UmVhZGVyQnViYmxlUHJlcGFyYXRpb25UZXN0IHsKICAgIHByaXZhdGUgdmFsIHBuZyA9IEJhc2U2NC5nZXREZWNvZGVyKCkuZGVjb2RlKAogICAgICAgICJpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBQUVBQUFBQkNBUUFBQUMxSEF3Q0FBQUFDMGxFUVZSNDJtUDgveDhBQXdNQ0FPK2o5bDhBQUFBQVNVVk9SSzVDWUlJPSIKICAgICkKICAgIHByaXZhdGUgdmFsIHN2ZyA9ICJkYXRhOmltYWdlL3N2Zyt4bWwsIiArCiAgICAgICAgIiUzQ3N2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc2NCcgaGVpZ2h0PScyNCclM0UlM0N0ZXh0IHk9JzIwJyUzRTEyJTNDL3RleHQlM0UlM0Mvc3ZnJTNFIgoKICAgIHByaXZhdGUgZnVuIGltYWdlKGlkOiBTdHJpbmcsIHJhdzogU3RyaW5nLCBjbGljazogU3RyaW5nPyA9IG51bGwsIHN0eWxlOiBTdHJpbmcgPSAidGV4dCIpOiBUZXh0UmVhZGVySW1hZ2UgPQogICAgICAgIHJlcXVpcmVOb3ROdWxsKFRleHRSZWFkZXJJbWFnZS5mcm9tQXR0cmlidXRlcyhpZCwgYnVpbGRNYXAgewogICAgICAgICAgICBwdXQoInNyYyIsIHJhdykKICAgICAgICAgICAgcHV0KCJzdHlsZSIsIHN0eWxlKQogICAgICAgICAgICBjbGljaz8ubGV0IHsgcHV0KCJjbGljayIsIGl0KSB9CiAgICAgICAgfSkpCgogICAgcHJpdmF0ZSBmdW4gcGl4ZWxzKHNjYWxlOiBGbG9hdCA9IDEuMjVmKSA9IFRleHRSZWFkZXJJbWFnZVJlc291cmNlLmJ5dGVzKHBuZywgc2NhbGUsIGlzQnViYmxlID0gdHJ1ZSkKCiAgICBAVGVzdCBmdW4gYHN0YXRpYyBtYW5hZ2VkIGRhdGEgU1ZHIGJlY29tZXMgZmluYWwgUE5HIHdpdGggc2NhbGUgYW5kIG9yaWdpbmFsIGFjdGlvbiB1bmNoYW5nZWRgKCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgdmFsIGlucHV0ID0gaW1hZ2UoImltYWdlLTAiLCBzdmcsICJvcGVuUmV2aWV3KCkiKQogICAgICAgIHZhbCByZW5kZXJlZCA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIHByZXBhcmVkID0gVGV4dFJlYWRlckJ1YmJsZVByZXBhcmF0aW9uKHJlbmRlciA9IHsgY2Fub25pY2FsIC0+CiAgICAgICAgICAgIHJlbmRlcmVkLmFkZChjYW5vbmljYWwpCiAgICAgICAgICAgIHBpeGVscygpCiAgICAgICAgfSkucHJlcGFyZShsaXN0T2YoaW5wdXQpLCBtYW5hZ2VkQnViYmxlID0gdHJ1ZSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJidWJibGU6Ly9wYXJhZ3JhcGg/ZGlzcGxheVRleHQ9MTImbnVtPTEyJnN0YXR1cz1ub3JtYWwiKSwgcmVuZGVyZWQpCiAgICAgICAgdmFsIHJlc3VsdCA9IHByZXBhcmVkLmdldFZhbHVlKGlucHV0LmlkKQogICAgICAgIGFzc2VydFRydWUocmVzdWx0LmRhdGFVcmkuc3RhcnRzV2l0aCgiZGF0YTppbWFnZS9wbmc7YmFzZTY0LCIpKQogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKHBuZywgQmFzZTY0LmdldERlY29kZXIoKS5kZWNvZGUocmVzdWx0LmRhdGFVcmkuc3Vic3RyaW5nQWZ0ZXIoJywnKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEuMjVmLCByZXN1bHQuc2NhbGUsIDBmKQogICAgICAgIGFzc2VydFRydWUocmVzdWx0LmlzQnViYmxlKQogICAgICAgIGFzc2VydEVxdWFscyhzdmcsIGlucHV0LnNvdXJjZSkKICAgICAgICBhc3NlcnRFcXVhbHMoIm9wZW5SZXZpZXcoKSIsIGlucHV0LmNsaWNrKQogICAgICAgIGFzc2VydEVxdWFscygiaW1hZ2UtMCIsIGlucHV0LmlkKQogICAgfQoKICAgIEBUZXN0IGZ1biBgZGlzYWJsZWQgc29mdHdhcmUgc3R5bGluZyBwcmVzZXJ2ZXMgc291cmNlIFNWRyBidXQgZXhwbGljaXQgdmlydHVhbCBidWJibGVzIHN0aWxsIHByZXBhcmVgKCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgdmFsIHJlbmRlcmVkID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB2YWwgcHJlcGFyYXRpb24gPSBUZXh0UmVhZGVyQnViYmxlUHJlcGFyYXRpb24ocmVuZGVyID0geyByZW5kZXJlZC5hZGQoaXQpOyBwaXhlbHMoKSB9KQogICAgICAgIHZhbCByZXN1bHQgPSBwcmVwYXJhdGlvbi5wcmVwYXJlKGxpc3RPZihpbWFnZSgiZGF0YSIsIHN2ZyksIGltYWdlKCJ2aXJ0dWFsIiwgImRwOjciKSksIG1hbmFnZWRCdWJibGUgPSBmYWxzZSkKICAgICAgICBhc3NlcnRFcXVhbHMoc2V0T2YoInZpcnR1YWwiKSwgcmVzdWx0LmtleXMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiYnViYmxlOi8vcGFyYWdyYXBoP2Rpc3BsYXlUZXh0PTcmbnVtPTcmc3RhdHVzPW5vcm1hbCIpLCByZW5kZXJlZCkKICAgIH0KCiAgICBAVGVzdCBmdW4gYG9yZGluYXJ5IHJlbW90ZSBsb2NhbCBhbmQgcmFzdGVyIGltYWdlcyBkbyBub3Qgc3RhcnQgcHJlcGFyYXRpb24gd29ya2AoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YWwgcHJlcGFyYXRpb24gPSBUZXh0UmVhZGVyQnViYmxlUHJlcGFyYXRpb24ocmVuZGVyID0geyBlcnJvcigiT3JkaW5hcnkgaW1hZ2VzIGNhbm5vdCBlbnRlciB0aGUgYnViYmxlIHJlbmRlcmVyIikgfSkKICAgICAgICB2YWwgcmVzdWx0ID0gcHJlcGFyYXRpb24ucHJlcGFyZShsaXN0T2YoCiAgICAgICAgICAgIGltYWdlKCJyZW1vdGUiLCAiaHR0cHM6Ly9zb3VyY2UuZXhhbXBsZS9waG90by5wbmciKSwKICAgICAgICAgICAgaW1hZ2UoInJlbW90ZS1zdmciLCAiaHR0cHM6Ly9zb3VyY2UuZXhhbXBsZS9kaWFncmFtLnN2ZyIsICJqYXZhLnRvYXN0KDEpIiksCiAgICAgICAgICAgIGltYWdlKCJsb2NhbCIsICJmaWxlOi8vL3N0b3JhZ2UvZW11bGF0ZWQvMC9waG90by5wbmciKSwKICAgICAgICAgICAgaW1hZ2UoInJhc3RlciIsICJkYXRhOmltYWdlL3BuZztiYXNlNjQsIiArIEJhc2U2NC5nZXRFbmNvZGVyKCkuZW5jb2RlVG9TdHJpbmcocG5nKSksCiAgICAgICAgICAgIGltYWdlKCJzdGFuZGFsb25lLXN2ZyIsIHN2Zywgc3R5bGUgPSAiY2VudGVyIikKICAgICAgICApLCBtYW5hZ2VkQnViYmxlID0gdHJ1ZSkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5pc0VtcHR5KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBsb2FkaW5nIHNjcmlwdHMgYXJlIGNoZWNrZWQgYmVmb3JlIGRhdGEgYW5kIGV4cGxpY2l0IGJ1YmJsZSByZWNvZ25pdGlvbmAoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YWwgcHJlcGFyYXRpb24gPSBUZXh0UmVhZGVyQnViYmxlUHJlcGFyYXRpb24ocmVuZGVyID0geyBlcnJvcigiTG9hZGluZyBzY3JpcHRzIG11c3Qga2VlcCB0aGVpciBub3JtYWwgYW5hbHlzaXMgcGF0aCIpIH0pCiAgICAgICAgdmFsIHJlc3VsdCA9IHByZXBhcmF0aW9uLnByZXBhcmUobGlzdE9mKAogICAgICAgICAgICBpbWFnZSgiZGF0YSIsIHN2ZyArICIse1wianNcIjpcIm1ha2VJbWFnZShib29rLm5hbWUpXCJ9IiksCiAgICAgICAgICAgIGltYWdlKCJ2aXJ0dWFsIiwgImJ1YmJsZTovL3BhcmFncmFwaD9udW09Nyx7XCJqc1wiOlwiY2hhbmdlQ291bnQoKVwifSIpLAogICAgICAgICAgICBpbWFnZSgiZHAiLCAiZHA6Nyx7XCJqc1wiOlwiY2hhbmdlQ291bnQoKVwifSIpLAogICAgICAgICAgICBpbWFnZSgicmVxdWVzdCIsICJodHRwczovL3NvdXJjZS5leGFtcGxlL2JhZGdlP251bT03LHtcInR5cGVcIjpcImNvbW1lbnRcIixcImhlYWRlcnNcIjp7XCJYXCI6XCJ7e2Jvb2submFtZX19XCJ9fSIpCiAgICAgICAgKSwgbWFuYWdlZEJ1YmJsZSA9IHRydWUpCiAgICAgICAgYXNzZXJ0VHJ1ZShyZXN1bHQuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgYSBzdGF0aWMgY291bnQgb24gYSByZW1vdGUtbG9va2luZyBzb3VyY2UgZm9sbG93cyB0aGUgZXhpc3RpbmcgbWFuYWdlZCBzcGVjaWFsIHJvdXRlYCgpID0gcnVuQmxvY2tpbmcgewogICAgICAgIHZhbCByZW5kZXJlZCA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIHJlc3VsdCA9IFRleHRSZWFkZXJCdWJibGVQcmVwYXJhdGlvbihyZW5kZXIgPSB7IHJlbmRlcmVkLmFkZChpdCk7IHBpeGVscygpIH0pLnByZXBhcmUobGlzdE9mKAogICAgICAgICAgICBpbWFnZSgiYmFkZ2UiLCAiaHR0cHM6Ly9zb3VyY2UuZXhhbXBsZS9iYWRnZT9udW09OSx7XCJ0eXBlXCI6XCJjb21tZW50XCJ9IikKICAgICAgICApLCBtYW5hZ2VkQnViYmxlID0gdHJ1ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoc2V0T2YoImJhZGdlIiksIHJlc3VsdC5rZXlzKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImJ1YmJsZTovL3BhcmFncmFwaD9kaXNwbGF5VGV4dD05Jm51bT05JnN0YXR1cz1ub3JtYWwiKSwgcmVuZGVyZWQpCiAgICB9CgogICAgQFRlc3QgZnVuIGBpZGVudGljYWwgY2Fub25pY2FsIGJhZGdlcyBzaGFyZSBwaXhlbHMgd2hpbGUga2VlcGluZyBzZXBhcmF0ZSBpbWFnZSBpZGVudGl0aWVzYCgpID0gcnVuQmxvY2tpbmcgewogICAgICAgIHZhciBjYWxscyA9IDAKICAgICAgICB2YWwgZmlyc3QgPSBpbWFnZSgiZmlyc3QiLCAiZHA6NyIsICJvcGVuRmlyc3QoKSIpCiAgICAgICAgdmFsIHNlY29uZCA9IGltYWdlKCJzZWNvbmQiLCAiZHA6NyIsICJvcGVuU2Vjb25kKCkiKQogICAgICAgIHZhbCByZXN1bHQgPSBUZXh0UmVhZGVyQnViYmxlUHJlcGFyYXRpb24ocmVuZGVyID0geyBjYWxscysrOyBwaXhlbHMoKSB9KQogICAgICAgICAgICAucHJlcGFyZShsaXN0T2YoZmlyc3QsIHNlY29uZCksIG1hbmFnZWRCdWJibGUgPSB0cnVlKQogICAgICAgIGFzc2VydEVxdWFscygxLCBjYWxscykKICAgICAgICBhc3NlcnRFcXVhbHMoc2V0T2YoImZpcnN0IiwgInNlY29uZCIpLCByZXN1bHQua2V5cykKICAgICAgICBhc3NlcnRTYW1lKHJlc3VsdFsiZmlyc3QiXSwgcmVzdWx0WyJzZWNvbmQiXSkKICAgICAgICBhc3NlcnRFcXVhbHMoIm9wZW5GaXJzdCgpIiwgZmlyc3QuY2xpY2spCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJvcGVuU2Vjb25kKCkiLCBzZWNvbmQuY2xpY2spCiAgICB9CgogICAgQFRlc3QgZnVuIGBhIGZhaWxlZCBjYW5vbmljYWwgYmFkZ2UgaXMgcmVwb3J0ZWQgb25jZSBhbmQgZG9lcyBub3QgYmxvY2sgb3RoZXIgYmFkZ2VzYCgpID0gcnVuQmxvY2tpbmcgewogICAgICAgIHZhbCByZW5kZXJlZCA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIGZhaWx1cmVzID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB2YWwgcmVzdWx0ID0gVGV4dFJlYWRlckJ1YmJsZVByZXBhcmF0aW9uKHJlbmRlciA9IHsKICAgICAgICAgICAgcmVuZGVyZWQuYWRkKGl0KQogICAgICAgICAgICBpZiAoaXQuY29udGFpbnMoImRpc3BsYXlUZXh0PTciKSkgdGhyb3cgSU9FeGNlcHRpb24oImJyb2tlbiB0ZW1wbGF0ZSIpCiAgICAgICAgICAgIHBpeGVscygpCiAgICAgICAgfSwgb25GYWlsdXJlID0geyBjYW5vbmljYWwsIF8gLT4gZmFpbHVyZXMuYWRkKGNhbm9uaWNhbCkgfSkucHJlcGFyZShsaXN0T2YoCiAgICAgICAgICAgIGltYWdlKCJiYWQtZmlyc3QiLCAiZHA6NyIpLCBpbWFnZSgiYmFkLXNlY29uZCIsICJkcDo3IiksIGltYWdlKCJnb29kIiwgImRwOjgiKQogICAgICAgICksIG1hbmFnZWRCdWJibGUgPSB0cnVlKQogICAgICAgIGFzc2VydEVxdWFscygyLCByZW5kZXJlZC5zaXplKQogICAgICAgIGFzc2VydEVxdWFscygxLCBmYWlsdXJlcy5zaXplKQogICAgICAgIGFzc2VydEVxdWFscyhzZXRPZigiZ29vZCIpLCByZXN1bHQua2V5cykKICAgIH0KCiAgICBAVGVzdCBmdW4gYHRoZSB1bmlxdWUgc291cmNlIGJ1ZGdldCBzdGlsbCBwZXJtaXRzIGxhdGVyIHJlcGV0aXRpb25zIG9mIGEgY29tcGxldGVkIGJhZGdlYCgpID0gcnVuQmxvY2tpbmcgewogICAgICAgIHZhciBjYWxscyA9IDAKICAgICAgICB2YWwgcmVzdWx0ID0gVGV4dFJlYWRlckJ1YmJsZVByZXBhcmF0aW9uKHJlbmRlciA9IHsgY2FsbHMrKzsgcGl4ZWxzKCkgfSwgbWF4VW5pcXVlQnViYmxlcyA9IDEpLnByZXBhcmUobGlzdE9mKAogICAgICAgICAgICBpbWFnZSgib25lIiwgImRwOjEiKSwgaW1hZ2UoIm5ldyIsICJkcDoyIiksIGltYWdlKCJyZXBlYXQiLCAiZHA6MSIpCiAgICAgICAgKSwgbWFuYWdlZEJ1YmJsZSA9IHRydWUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIGNhbGxzKQogICAgICAgIGFzc2VydEVxdWFscyhzZXRPZigib25lIiwgInJlcGVhdCIpLCByZXN1bHQua2V5cykKICAgIH0KCiAgICBAVGVzdCBmdW4gYG92ZXJzaXplZCBzaW5nbGUgaW1hZ2VzIGZhbGwgYmFjayB3aXRob3V0IHJlcGVhdGluZyBnZW5lcmF0aW9uIGZvciB0aGUgc2FtZSBiYWRnZWAoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YXIgY2FsbHMgPSAwCiAgICAgICAgdmFsIHJlc3VsdCA9IFRleHRSZWFkZXJCdWJibGVQcmVwYXJhdGlvbihyZW5kZXIgPSB7IGNhbGxzKys7IHBpeGVscygpIH0sIG1heEltYWdlQnl0ZXMgPSBwbmcuc2l6ZSAtIDEpCiAgICAgICAgICAgIC5wcmVwYXJlKGxpc3RPZihpbWFnZSgib25lIiwgImRwOjEiKSwgaW1hZ2UoInJlcGVhdCIsICJkcDoxIikpLCBtYW5hZ2VkQnViYmxlID0gdHJ1ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgY2FsbHMpCiAgICAgICAgYXNzZXJ0VHJ1ZShyZXN1bHQuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgdG90YWwgYnl0ZSBhbmQgSFRNTCBidWRnZXRzIGNvdW50IHJlcGVhdGVkIG9jY3VycmVuY2VzIG9mIHNoYXJlZCBwaXhlbHNgKCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgdmFsIGlucHV0cyA9IGxpc3RPZihpbWFnZSgib25lIiwgImRwOjEiKSwgaW1hZ2UoInJlcGVhdCIsICJkcDoxIikpCiAgICAgICAgdmFyIGJ5dGVDYWxscyA9IDAKICAgICAgICB2YWwgYnl0ZXMgPSBUZXh0UmVhZGVyQnViYmxlUHJlcGFyYXRpb24ocmVuZGVyID0geyBieXRlQ2FsbHMrKzsgcGl4ZWxzKCkgfSwgbWF4SW5saW5lQnl0ZXMgPSBwbmcuc2l6ZS50b0xvbmcoKSkKICAgICAgICAgICAgLnByZXBhcmUoaW5wdXRzLCBtYW5hZ2VkQnViYmxlID0gdHJ1ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoc2V0T2YoIm9uZSIpLCBieXRlcy5rZXlzKQogICAgICAgIGFzc2VydEVxdWFscygxLCBieXRlQ2FsbHMpCiAgICAgICAgdmFyIGNoYXJDYWxscyA9IDAKICAgICAgICB2YWwgY2hhcnMgPSBUZXh0UmVhZGVyQnViYmxlUHJlcGFyYXRpb24ocmVuZGVyID0geyBjaGFyQ2FsbHMrKzsgcGl4ZWxzKCkgfSwKICAgICAgICAgICAgbWF4SW5saW5lQ2hhcnMgPSByZXF1aXJlTm90TnVsbChwaXhlbHMoKS5kYXRhVXJpKHBuZy5zaXplKSkubGVuZ3RoLnRvTG9uZygpKQogICAgICAgICAgICAucHJlcGFyZShpbnB1dHMsIG1hbmFnZWRCdWJibGUgPSB0cnVlKQogICAgICAgIGFzc2VydEVxdWFscyhzZXRPZigib25lIiksIGNoYXJzLmtleXMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIGNoYXJDYWxscykKICAgIH0KCiAgICBAVGVzdCBmdW4gYGJhdGNoIHRpbWVvdXQgcHJlc2VydmVzIGNvbXBsZXRlZCBiYWRnZXMgYW5kIGxlYXZlcyByZW1haW5pbmcgd29yayBkZWZlcnJlZGAoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YWwgZmFpbHVyZXMgPSBtdXRhYmxlTGlzdE9mPFRocm93YWJsZT4oKQogICAgICAgIHZhbCByZXN1bHQgPSBUZXh0UmVhZGVyQnViYmxlUHJlcGFyYXRpb24ocmVuZGVyID0gewogICAgICAgICAgICBpZiAoaXQuY29udGFpbnMoImRpc3BsYXlUZXh0PTIiKSkgZGVsYXkoMTBfMDAwKQogICAgICAgICAgICBwaXhlbHMoKQogICAgICAgIH0sIHRpbWVvdXRNcyA9IDUwMEwsIG9uRmFpbHVyZSA9IHsgXywgZXJyb3IgLT4gZmFpbHVyZXMuYWRkKGVycm9yKSB9KS5wcmVwYXJlKGxpc3RPZigKICAgICAgICAgICAgaW1hZ2UoInJlYWR5IiwgImRwOjEiKSwgaW1hZ2UoInNsb3ciLCAiZHA6MiIpLCBpbWFnZSgibGF0ZXIiLCAiZHA6MyIpCiAgICAgICAgKSwgbWFuYWdlZEJ1YmJsZSA9IHRydWUpCiAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgIGFzc2VydEVxdWFscyhzZXRPZigicmVhZHkiKSwgcmVzdWx0LmtleXMpCiAgICAgICAgYXNzZXJ0VHJ1ZShmYWlsdXJlcy5pc0VtcHR5KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBwaXhlbHMgcmV0dXJuZWQgYWZ0ZXIgYSBub25jb29wZXJhdGl2ZSByZW5kZXIgZXhjZWVkcyBpdHMgYmF0Y2ggYnVkZ2V0IGFyZSBub3QgcHVibGlzaGVkYCgpID0gcnVuQmxvY2tpbmcgewogICAgICAgIHZhbCByZXN1bHQgPSBUZXh0UmVhZGVyQnViYmxlUHJlcGFyYXRpb24ocmVuZGVyID0gewogICAgICAgICAgICB3aXRoQ29udGV4dChOb25DYW5jZWxsYWJsZSkgeyBkZWxheSgyNTBMKSB9CiAgICAgICAgICAgIHBpeGVscygpCiAgICAgICAgfSwgdGltZW91dE1zID0gNTBMKS5wcmVwYXJlKGxpc3RPZihpbWFnZSgibGF0ZSIsICJkcDoxIikpLCBtYW5hZ2VkQnViYmxlID0gdHJ1ZSkKICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgYXNzZXJ0VHJ1ZShyZXN1bHQuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgY2FsbGVyIGNhbmNlbGxhdGlvbiBwcm9wYWdhdGVzIGluc3RlYWQgb2YgcmV0dXJuaW5nIGEgZmFsbGJhY2sgbWFwYCgpID0gcnVuQmxvY2tpbmcgewogICAgICAgIHZhbCBlbnRlcmVkID0gQ29tcGxldGFibGVEZWZlcnJlZDxVbml0PigpCiAgICAgICAgdmFyIHJldHVybmVkID0gZmFsc2UKICAgICAgICB2YXIgZmFpbHVyZXMgPSAwCiAgICAgICAgdmFsIHByZXBhcmF0aW9uID0gVGV4dFJlYWRlckJ1YmJsZVByZXBhcmF0aW9uKHJlbmRlciA9IHsKICAgICAgICAgICAgZW50ZXJlZC5jb21wbGV0ZShVbml0KQogICAgICAgICAgICBhd2FpdENhbmNlbGxhdGlvbigpCiAgICAgICAgfSwgb25GYWlsdXJlID0geyBfLCBfIC0+IGZhaWx1cmVzKysgfSkKICAgICAgICB2YWwgdGFzayA9IGFzeW5jIHsKICAgICAgICAgICAgcHJlcGFyYXRpb24ucHJlcGFyZShsaXN0T2YoaW1hZ2UoImNhbmNlbGxlZCIsICJkcDoxIikpLCBtYW5hZ2VkQnViYmxlID0gdHJ1ZSkuYWxzbyB7IHJldHVybmVkID0gdHJ1ZSB9CiAgICAgICAgfQogICAgICAgIGVudGVyZWQuYXdhaXQoKQogICAgICAgIHRhc2suY2FuY2VsKCkKICAgICAgICB0cnkgewogICAgICAgICAgICB0YXNrLmF3YWl0KCkKICAgICAgICAgICAgZmFpbCgiQ2FsbGVyIGNhbmNlbGxhdGlvbiBtdXN0IHByb3BhZ2F0ZSIpCiAgICAgICAgfSBjYXRjaCAoXzogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgfQogICAgICAgIGFzc2VydEZhbHNlKHJldHVybmVkKQogICAgICAgIGFzc2VydEVxdWFscygwLCBmYWlsdXJlcykKICAgIH0KCiAgICBAVGVzdCBmdW4gYGJvdW5kZWQgZGF0YSBVUkkgZXhwb3J0IGNoZWNrcyBib3RoIGRlY2xhcmVkIGFuZCBzdHJlYW1lZCBieXRlIGNvdW50c2AoKSB7CiAgICAgICAgdmFyIG9wZW5lZCA9IGZhbHNlCiAgICAgICAgdmFsIHRvb0xhcmdlID0gVGV4dFJlYWRlckltYWdlUmVzb3VyY2UoImltYWdlL3BuZyIsIDEwMDBMKSB7CiAgICAgICAgICAgIG9wZW5lZCA9IHRydWUKICAgICAgICAgICAgQnl0ZUFycmF5SW5wdXRTdHJlYW0ocG5nKQogICAgICAgIH0KICAgICAgICBhc3NlcnROdWxsKHRvb0xhcmdlLmRhdGFVcmkoOCkpCiAgICAgICAgYXNzZXJ0RmFsc2Uob3BlbmVkKQogICAgICAgIHZhciBjbG9zZWQgPSBmYWxzZQogICAgICAgIHZhbCBjaGFuZ2VkID0gVGV4dFJlYWRlckltYWdlUmVzb3VyY2UoImltYWdlL3BuZyIsIDFMKSB7CiAgICAgICAgICAgIG9iamVjdCA6IEJ5dGVBcnJheUlucHV0U3RyZWFtKEJ5dGVBcnJheSgzMikpIHsKICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpIHsgY2xvc2VkID0gdHJ1ZTsgc3VwZXIuY2xvc2UoKSB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgYXNzZXJ0TnVsbChjaGFuZ2VkLmRhdGFVcmkoOCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShjbG9zZWQpCiAgICAgICAgdmFsIHRydW5jYXRlZCA9IFRleHRSZWFkZXJJbWFnZVJlc291cmNlKCJpbWFnZS9wbmciLCA0TCkgeyBCeXRlQXJyYXlJbnB1dFN0cmVhbShieXRlQXJyYXlPZigxLCAyKSkgfQogICAgICAgIGFzc2VydE51bGwodHJ1bmNhdGVkLmRhdGFVcmkoOCkpCiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.direct
+
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitCancellation
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withContext
+import org.junit.Assert.*
+import org.junit.Test
+import java.io.ByteArrayInputStream
+import java.io.IOException
+import java.util.Base64
+
+class TextReaderBubblePreparationTest {
+    private val png = Base64.getDecoder().decode(
+        "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j9l8AAAAASUVORK5CYII="
+    )
+    private val svg = "data:image/svg+xml," +
+        "%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='24'%3E%3Ctext y='20'%3E12%3C/text%3E%3C/svg%3E"
+
+    private fun image(id: String, raw: String, click: String? = null, style: String = "text"): TextReaderImage =
+        requireNotNull(TextReaderImage.fromAttributes(id, buildMap {
+            put("src", raw)
+            put("style", style)
+            click?.let { put("click", it) }
+        }))
+
+    private fun pixels(scale: Float = 1.25f) = TextReaderImageResource.bytes(png, scale, isBubble = true)
+
+    @Test fun `static managed data SVG becomes final PNG with scale and original action unchanged`() = runBlocking {
+        val input = image("image-0", svg, "openReview()")
+        val rendered = mutableListOf<String>()
+        val prepared = TextReaderBubblePreparation(render = { canonical ->
+            rendered.add(canonical)
+            pixels()
+        }).prepare(listOf(input), managedBubble = true)
+        assertEquals(listOf("bubble://paragraph?displayText=12&num=12&status=normal"), rendered)
+        val result = prepared.getValue(input.id)
+        assertTrue(result.dataUri.startsWith("data:image/png;base64,"))
+        assertArrayEquals(png, Base64.getDecoder().decode(result.dataUri.substringAfter(',')))
+        assertEquals(1.25f, result.scale, 0f)
+        assertTrue(result.isBubble)
+        assertEquals(svg, input.source)
+        assertEquals("openReview()", input.click)
+        assertEquals("image-0", input.id)
+    }
+
+    @Test fun `disabled software styling preserves source SVG but explicit virtual bubbles still prepare`() = runBlocking {
+        val rendered = mutableListOf<String>()
+        val preparation = TextReaderBubblePreparation(render = { rendered.add(it); pixels() })
+        val result = preparation.prepare(listOf(image("data", svg), image("virtual", "dp:7")), managedBubble = false)
+        assertEquals(setOf("virtual"), result.keys)
+        assertEquals(listOf("bubble://paragraph?displayText=7&num=7&status=normal"), rendered)
+    }
+
+    @Test fun `ordinary remote local and raster images do not start preparation work`() = runBlocking {
+        val preparation = TextReaderBubblePreparation(render = { error("Ordinary images cannot enter the bubble renderer") })
+        val result = preparation.prepare(listOf(
+            image("remote", "https://source.example/photo.png"),
+            image("remote-svg", "https://source.example/diagram.svg", "java.toast(1)"),
+            image("local", "file:///storage/emulated/0/photo.png"),
+            image("raster", "data:image/png;base64," + Base64.getEncoder().encodeToString(png)),
+            image("standalone-svg", svg, style = "center")
+        ), managedBubble = true)
+        assertTrue(result.isEmpty())
+    }
+
+    @Test fun `loading scripts are checked before data and explicit bubble recognition`() = runBlocking {
+        val preparation = TextReaderBubblePreparation(render = { error("Loading scripts must keep their normal analysis path") })
+        val result = preparation.prepare(listOf(
+            image("data", svg + ",{\"js\":\"makeImage(book.name)\"}"),
+            image("virtual", "bubble://paragraph?num=7,{\"js\":\"changeCount()\"}"),
+            image("dp", "dp:7,{\"js\":\"changeCount()\"}"),
+            image("request", "https://source.example/badge?num=7,{\"type\":\"comment\",\"headers\":{\"X\":\"{{book.name}}\"}}")
+        ), managedBubble = true)
+        assertTrue(result.isEmpty())
+    }
+
+    @Test fun `a static count on a remote-looking source follows the existing managed special route`() = runBlocking {
+        val rendered = mutableListOf<String>()
+        val result = TextReaderBubblePreparation(render = { rendered.add(it); pixels() }).prepare(listOf(
+            image("badge", "https://source.example/badge?num=9,{\"type\":\"comment\"}")
+        ), managedBubble = true)
+        assertEquals(setOf("badge"), result.keys)
+        assertEquals(listOf("bubble://paragraph?displayText=9&num=9&status=normal"), rendered)
+    }
+
+    @Test fun `identical canonical badges share pixels while keeping separate image identities`() = runBlocking {
+        var calls = 0
+        val first = image("first", "dp:7", "openFirst()")
+        val second = image("second", "dp:7", "openSecond()")
+        val result = TextReaderBubblePreparation(render = { calls++; pixels() })
+            .prepare(listOf(first, second), managedBubble = true)
+        assertEquals(1, calls)
+        assertEquals(setOf("first", "second"), result.keys)
+        assertSame(result["first"], result["second"])
+        assertEquals("openFirst()", first.click)
+        assertEquals("openSecond()", second.click)
+    }
+
+    @Test fun `a failed canonical badge is reported once and does not block other badges`() = runBlocking {
+        val rendered = mutableListOf<String>()
+        val failures = mutableListOf<String>()
+        val result = TextReaderBubblePreparation(render = {
+            rendered.add(it)
+            if (it.contains("displayText=7")) throw IOException("broken template")
+            pixels()
+        }, onFailure = { canonical, _ -> failures.add(canonical) }).prepare(listOf(
+            image("bad-first", "dp:7"), image("bad-second", "dp:7"), image("good", "dp:8")
+        ), managedBubble = true)
+        assertEquals(2, rendered.size)
+        assertEquals(1, failures.size)
+        assertEquals(setOf("good"), result.keys)
+    }
+
+    @Test fun `the unique source budget still permits later repetitions of a completed badge`() = runBlocking {
+        var calls = 0
+        val result = TextReaderBubblePreparation(render = { calls++; pixels() }, maxUniqueBubbles = 1).prepare(listOf(
+            image("one", "dp:1"), image("new", "dp:2"), image("repeat", "dp:1")
+        ), managedBubble = true)
+        assertEquals(1, calls)
+        assertEquals(setOf("one", "repeat"), result.keys)
+    }
+
+    @Test fun `oversized single images fall back without repeating generation for the same badge`() = runBlocking {
+        var calls = 0
+        val result = TextReaderBubblePreparation(render = { calls++; pixels() }, maxImageBytes = png.size - 1)
+            .prepare(listOf(image("one", "dp:1"), image("repeat", "dp:1")), managedBubble = true)
+        assertEquals(1, calls)
+        assertTrue(result.isEmpty())
+    }
+
+    @Test fun `total byte and HTML budgets count repeated occurrences of shared pixels`() = runBlocking {
+        val inputs = listOf(image("one", "dp:1"), image("repeat", "dp:1"))
+        var byteCalls = 0
+        val bytes = TextReaderBubblePreparation(render = { byteCalls++; pixels() }, maxInlineBytes = png.size.toLong())
+            .prepare(inputs, managedBubble = true)
+        assertEquals(setOf("one"), bytes.keys)
+        assertEquals(1, byteCalls)
+        var charCalls = 0
+        val chars = TextReaderBubblePreparation(render = { charCalls++; pixels() },
+            maxInlineChars = requireNotNull(pixels().dataUri(png.size)).length.toLong())
+            .prepare(inputs, managedBubble = true)
+        assertEquals(setOf("one"), chars.keys)
+        assertEquals(1, charCalls)
+    }
+
+    @Test fun `batch timeout preserves completed badges and leaves remaining work deferred`() = runBlocking {
+        val failures = mutableListOf<Throwable>()
+        val result = TextReaderBubblePreparation(render = {
+            if (it.contains("displayText=2")) delay(10_000)
+            pixels()
+        }, timeoutMs = 500L, onFailure = { _, error -> failures.add(error) }).prepare(listOf(
+            image("ready", "dp:1"), image("slow", "dp:2"), image("later", "dp:3")
+        ), managedBubble = true)
+        currentCoroutineContext().ensureActive()
+        assertEquals(setOf("ready"), result.keys)
+        assertTrue(failures.isEmpty())
+    }
+
+    @Test fun `pixels returned after a noncooperative render exceeds its batch budget are not published`() = runBlocking {
+        val result = TextReaderBubblePreparation(render = {
+            withContext(NonCancellable) { delay(250L) }
+            pixels()
+        }, timeoutMs = 50L).prepare(listOf(image("late", "dp:1")), managedBubble = true)
+        currentCoroutineContext().ensureActive()
+        assertTrue(result.isEmpty())
+    }
+
+    @Test fun `caller cancellation propagates instead of returning a fallback map`() = runBlocking {
+        val entered = CompletableDeferred<Unit>()
+        var returned = false
+        var failures = 0
+        val preparation = TextReaderBubblePreparation(render = {
+            entered.complete(Unit)
+            awaitCancellation()
+        }, onFailure = { _, _ -> failures++ })
+        val task = async {
+            preparation.prepare(listOf(image("cancelled", "dp:1")), managedBubble = true).also { returned = true }
+        }
+        entered.await()
+        task.cancel()
+        try {
+            task.await()
+            fail("Caller cancellation must propagate")
+        } catch (_: CancellationException) {
+        }
+        assertFalse(returned)
+        assertEquals(0, failures)
+    }
+
+    @Test fun `bounded data URI export checks both declared and streamed byte counts`() {
+        var opened = false
+        val tooLarge = TextReaderImageResource("image/png", 1000L) {
+            opened = true
+            ByteArrayInputStream(png)
+        }
+        assertNull(tooLarge.dataUri(8))
+        assertFalse(opened)
+        var closed = false
+        val changed = TextReaderImageResource("image/png", 1L) {
+            object : ByteArrayInputStream(ByteArray(32)) {
+                override fun close() { closed = true; super.close() }
+            }
+        }
+        assertNull(changed.dataUri(8))
+        assertTrue(closed)
+        val truncated = TextReaderImageResource("image/png", 4L) { ByteArrayInputStream(byteArrayOf(1, 2)) }
+        assertNull(truncated.dataUri(8))
+    }
+}

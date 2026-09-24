@@ -1,1 +1,20 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5Cb29rVHlwZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmFkZFR5cGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmlzTm90U2hlbGYKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLnJlbW92ZVR5cGUKCmludGVybmFsIGZ1biBCb29rLmluaGVyaXROb3RTaGVsZlN0YXRlRnJvbShzb3VyY2U6IEJvb2s/KTogQm9vayB7CiAgICB3aGVuIChzb3VyY2U/LmlzTm90U2hlbGYpIHsKICAgICAgICB0cnVlIC0+IGFkZFR5cGUoQm9va1R5cGUubm90U2hlbGYpCiAgICAgICAgZmFsc2UgLT4gcmVtb3ZlVHlwZShCb29rVHlwZS5ub3RTaGVsZikKICAgICAgICBudWxsIC0+IFVuaXQKICAgIH0KICAgIHJldHVybiB0aGlzCn0KCmludGVybmFsIGZ1biByZXNvbHZlU3RvcmVkQm9va3NoZWxmU3RhdGUoc3RvcmVkQm9vazogQm9vaz8pOiBCb29sZWFuIHsKICAgIHJldHVybiBzdG9yZWRCb29rPy5pc05vdFNoZWxmID09IGZhbHNlCn0K
+package io.legado.app.model
+
+import io.legado.app.constant.BookType
+import io.legado.app.data.entities.Book
+import io.legado.app.help.book.addType
+import io.legado.app.help.book.isNotShelf
+import io.legado.app.help.book.removeType
+
+internal fun Book.inheritNotShelfStateFrom(source: Book?): Book {
+    when (source?.isNotShelf) {
+        true -> addType(BookType.notShelf)
+        false -> removeType(BookType.notShelf)
+        null -> Unit
+    }
+    return this
+}
+
+internal fun resolveStoredBookshelfState(storedBook: Book?): Boolean {
+    return storedBook?.isNotShelf == false
+}

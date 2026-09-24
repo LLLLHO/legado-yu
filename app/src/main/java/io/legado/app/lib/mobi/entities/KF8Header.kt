@@ -1,1 +1,9 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIEtGOEhlYWRlcigKICAgIHZhbCBmZHN0OiBJbnQsCiAgICB2YWwgbnVtRmRzdDogSW50LAogICAgdmFsIGZyYWc6IEludCwKICAgIHZhbCBza2VsOiBJbnQsCiAgICB2YWwgZ3VpZGU6IEludCwKKQo=
+package io.legado.app.lib.mobi.entities
+
+data class KF8Header(
+    val fdst: Int,
+    val numFdst: Int,
+    val frag: Int,
+    val skel: Int,
+    val guide: Int,
+)

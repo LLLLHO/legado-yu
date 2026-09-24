@@ -1,1 +1,23 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX2tpY2tlciI+5Y2z5bCG6L+b5YWl6ZiF6K+7PC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ190aXRsZSI+57+75byA5paw55qE5pWF5LqLPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ19jb250ZW50Ij7mraPlnKjlh4blpIfmraPmlofigKY8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX2ludGVycnVwdGVkIj7liqDovb3mnKrlrozmiJA8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX21lbnVfaGludCI+6L276Kem6aG16Z2i5Y+v5omT5byA6ZiF6K+76I+c5Y2VPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ190ZW1wbGF0ZXMiPkVQVUIg5Yqg6L295qih5p2/PC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ190ZW1wbGF0ZXNfc3VtbWFyeSI+6YCJ5oup5q2j5paH5Yqg6L295pe255qE5o+S55S744CB5p6E5Zu+5LiO6YWN6ImyPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ190ZW1wbGF0ZXNfaGVscCI+5Li66ZiF6K+75oyR6YCJ5LiA5bmV5byA5Zy644CC5pel5aSc5YiH5o2i5LuF55So5LqO6aKE6KeI77yM5Yqg6L295pe26Lef6ZqP5bqU55So5pel5aSc5qih5byP44CC5Y+v5aSN5Yi25qih5p2/77yM6Ieq5a6a5LmJ5L2g5Zac5qyi55qE55S76Z2i44CCPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ19zZWxlY3RlZCI+5b2T5YmN5L2/55So77yaJTEkczwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcHViX2xvYWRpbmdfcHJldmlldyI+5YWo5bGP6aKE6KeIPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ19wcmV2aWV3X2Jvb2siPuaVheS6i++8jOS7jui/memHjOW8gOWnizwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcHViX2xvYWRpbmdfcHJldmlld19jbG9zZSI+6L276Kem6aG16Z2i6L+U5Zue5qih5p2/5YiX6KGoPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ19hZGQiPua3u+WKoOWKoOi9veaooeadvzwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcHViX2xvYWRpbmdfY29weSI+5aSN5Yi25bm257yW6L6RPC9zdHJpbmc+CiAgICA8c3RyaW5nIG5hbWU9ImVwdWJfbG9hZGluZ19pbXBvcnQiPuWvvOWFpeaooeadvzwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcHViX2xvYWRpbmdfZXhwb3J0Ij7lr7zlh7rmqKHmnb88L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX2J1aWx0aW4iPuWGhee9rjwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJlcHViX2xvYWRpbmdfY3VzdG9tIj7oh6rlrprkuYk8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX2NvcHlfbmFtZSI+JTEkcyDCtyDlia/mnKw8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0iZXB1Yl9sb2FkaW5nX2VkaXRvcl9oaW50Ij7lj6/kv67mlLnmnoTlm77jgIHmlofmoYjjgIHlrZfkvZPlkozml6XlpJzphY3oibI8L3N0cmluZz4KPC9yZXNvdXJjZXM+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="epub_loading_kicker">即将进入阅读</string>
+    <string name="epub_loading_title">翻开新的故事</string>
+    <string name="epub_loading_content">正在准备正文…</string>
+    <string name="epub_loading_interrupted">加载未完成</string>
+    <string name="epub_loading_menu_hint">轻触页面可打开阅读菜单</string>
+    <string name="epub_loading_templates">EPUB 加载模板</string>
+    <string name="epub_loading_templates_summary">选择正文加载时的插画、构图与配色</string>
+    <string name="epub_loading_templates_help">为阅读挑选一幕开场。日夜切换仅用于预览，加载时跟随应用日夜模式。可复制模板，自定义你喜欢的画面。</string>
+    <string name="epub_loading_selected">当前使用：%1$s</string>
+    <string name="epub_loading_preview">全屏预览</string>
+    <string name="epub_loading_preview_book">故事，从这里开始</string>
+    <string name="epub_loading_preview_close">轻触页面返回模板列表</string>
+    <string name="epub_loading_add">添加加载模板</string>
+    <string name="epub_loading_copy">复制并编辑</string>
+    <string name="epub_loading_import">导入模板</string>
+    <string name="epub_loading_export">导出模板</string>
+    <string name="epub_loading_builtin">内置</string>
+    <string name="epub_loading_custom">自定义</string>
+    <string name="epub_loading_copy_name">%1$s · 副本</string>
+    <string name="epub_loading_editor_hint">可修改构图、文案、字体和日夜配色</string>
+</resources>

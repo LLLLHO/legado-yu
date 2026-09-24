@@ -1,1 +1,18 @@
-aW1wb3J0IHR5cGUgeyBTb3VyY2UgfSBmcm9tICdAL3NvdXJjZScKaW1wb3J0IGJvb2tTb3VyY2VFZGl0Q29uZmlnIGZyb20gJy4vYm9va1NvdXJjZUVkaXRDb25maWcnCmltcG9ydCByc3NTb3VyY2VFZGl0Q29uZmlnIGZyb20gJy4vcnNzU291cmNlRWRpdENvbmZpZycKCnR5cGUgU291cmNlQ29uZmlnS2V5ID0KICB8IGtleW9mIHR5cGVvZiBib29rU291cmNlRWRpdENvbmZpZwogIHwga2V5b2YgdHlwZW9mIHJzc1NvdXJjZUVkaXRDb25maWcKdHlwZSBTb3VyY2VDb25maWdSZWNvcmQgPSB7CiAgdGl0bGU6IHN0cmluZwogIHR5cGU6IHN0cmluZyAvLyJhcnJheSIgfCAiU3RyaW5nIiB8ICJCb29sZWFuIgogIGFycmF5Pzogc3RyaW5nW10KICBoaW50Pzogc3RyaW5nCiAgcmVxdWlyZWQ/OiBib29sZWFuCiAgbmFtZXNwYWNlPzogUGFydGlhbDxrZXlvZiBTb3VyY2U+CiAgaWQ6IFBhcnRpYWw8a2V5b2YgU291cmNlPgp9CnR5cGUgU291cmNlQ29uZmlnVmFsdWUgPSB7IG5hbWU6IHN0cmluZzsgY2hpbGRyZW46IFNvdXJjZUNvbmZpZ1JlY29yZFtdIH0KZXhwb3J0IHR5cGUgU291cmNlQ29uZmlnID0gUGFydGlhbDxSZWNvcmQ8U291cmNlQ29uZmlnS2V5LCBTb3VyY2VDb25maWdWYWx1ZT4+Cg==
+import type { Source } from '@/source'
+import bookSourceEditConfig from './bookSourceEditConfig'
+import rssSourceEditConfig from './rssSourceEditConfig'
+
+type SourceConfigKey =
+  | keyof typeof bookSourceEditConfig
+  | keyof typeof rssSourceEditConfig
+type SourceConfigRecord = {
+  title: string
+  type: string //"array" | "String" | "Boolean"
+  array?: string[]
+  hint?: string
+  required?: boolean
+  namespace?: Partial<keyof Source>
+  id: Partial<keyof Source>
+}
+type SourceConfigValue = { name: string; children: SourceConfigRecord[] }
+export type SourceConfig = Partial<Record<SourceConfigKey, SourceConfigValue>>

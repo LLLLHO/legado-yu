@@ -1,1 +1,5 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmNvbnN0YW50CgplbnVtIGNsYXNzIFRoZW1lIHsKICAgIERhcmssIExpZ2h0LCBBdXRvLCBUcmFuc3BhcmVudCwgRUluazsKfQ==
+package io.legado.app.constant
+
+enum class Theme {
+    Dark, Light, Auto, Transparent, EInk;
+}

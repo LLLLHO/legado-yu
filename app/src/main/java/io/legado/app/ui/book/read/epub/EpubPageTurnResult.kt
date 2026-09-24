@@ -1,1 +1,12 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgplbnVtIGNsYXNzIEVwdWJQYWdlVHVyblJlc3VsdCB7CiAgICBNb3ZlZFdpdGhpbkNoYXB0ZXIsCiAgICBCb3VuZGFyeVJlcXVpcmVkLAogICAgUXVldWVkLAogICAgUmVqZWN0ZWQsCiAgICBVbmF2YWlsYWJsZTsKCiAgICB2YWwgcmVxdWlyZXNCb3VuZGFyeU5hdmlnYXRpb246IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IHRoaXMgPT0gQm91bmRhcnlSZXF1aXJlZAp9Cg==
+package io.legado.app.ui.book.read.epub
+
+enum class EpubPageTurnResult {
+    MovedWithinChapter,
+    BoundaryRequired,
+    Queued,
+    Rejected,
+    Unavailable;
+
+    val requiresBoundaryNavigation: Boolean
+        get() = this == BoundaryRequired
+}

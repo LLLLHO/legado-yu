@@ -1,1 +1,66 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29tcG9uZW50TmFtZQppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlBhY2thZ2VNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2VsY29tZS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgovKioKICogQ3JlYXRlZCBieSBHS0Ygb24gMjAxOC8yLzI3LgogKiDmm7TmjaLlm77moIcKICovCm9iamVjdCBMYXVuY2hlckljb25IZWxwIHsKICAgIHByaXZhdGUgdmFsIHBhY2thZ2VNYW5hZ2VyOiBQYWNrYWdlTWFuYWdlciA9IGFwcEN0eC5wYWNrYWdlTWFuYWdlcgogICAgcHJpdmF0ZSB2YWwgY29tcG9uZW50TmFtZXMgPSBhcnJheUxpc3RPZigKICAgICAgICBDb21wb25lbnROYW1lKGFwcEN0eCwgTGF1bmNoZXIxOjpjbGFzcy5qYXZhLm5hbWUpLAogICAgICAgIENvbXBvbmVudE5hbWUoYXBwQ3R4LCBMYXVuY2hlcjI6OmNsYXNzLmphdmEubmFtZSksCiAgICAgICAgQ29tcG9uZW50TmFtZShhcHBDdHgsIExhdW5jaGVyMzo6Y2xhc3MuamF2YS5uYW1lKSwKICAgICAgICBDb21wb25lbnROYW1lKGFwcEN0eCwgTGF1bmNoZXI0OjpjbGFzcy5qYXZhLm5hbWUpLAogICAgICAgIENvbXBvbmVudE5hbWUoYXBwQ3R4LCBMYXVuY2hlcjU6OmNsYXNzLmphdmEubmFtZSksCiAgICAgICAgQ29tcG9uZW50TmFtZShhcHBDdHgsIExhdW5jaGVyNjo6Y2xhc3MuamF2YS5uYW1lKSwKICAgICAgICBDb21wb25lbnROYW1lKGFwcEN0eCwgTGF1bmNoZXI3OjpjbGFzcy5qYXZhLm5hbWUpCiAgICApCgogICAgZnVuIGNoYW5nZUljb24oaWNvbjogU3RyaW5nPykgewogICAgICAgIGlmIChpY29uLmlzTnVsbE9yRW1wdHkoKSkgcmV0dXJuCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA8IDI2KSB7CiAgICAgICAgICAgIGFwcEN0eC50b2FzdE9uVWkoUi5zdHJpbmcuY2hhbmdlX2ljb25fZXJyb3IpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YXIgaGFzRW5hYmxlZCA9IGZhbHNlCiAgICAgICAgY29tcG9uZW50TmFtZXMuZm9yRWFjaCB7CiAgICAgICAgICAgIGlmIChpY29uLmVxdWFscyhpdC5jbGFzc05hbWUuc3Vic3RyaW5nQWZ0ZXJMYXN0KCIuIiksIHRydWUpKSB7CiAgICAgICAgICAgICAgICBoYXNFbmFibGVkID0gdHJ1ZQogICAgICAgICAgICAgICAgLy/lkK/nlKgKICAgICAgICAgICAgICAgIHBhY2thZ2VNYW5hZ2VyLnNldENvbXBvbmVudEVuYWJsZWRTZXR0aW5nKAogICAgICAgICAgICAgICAgICAgIGl0LAogICAgICAgICAgICAgICAgICAgIFBhY2thZ2VNYW5hZ2VyLkNPTVBPTkVOVF9FTkFCTEVEX1NUQVRFX0VOQUJMRUQsCiAgICAgICAgICAgICAgICAgICAgUGFja2FnZU1hbmFnZXIuRE9OVF9LSUxMX0FQUAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgLy/npoHnlKgKICAgICAgICAgICAgICAgIHBhY2thZ2VNYW5hZ2VyLnNldENvbXBvbmVudEVuYWJsZWRTZXR0aW5nKAogICAgICAgICAgICAgICAgICAgIGl0LAogICAgICAgICAgICAgICAgICAgIFBhY2thZ2VNYW5hZ2VyLkNPTVBPTkVOVF9FTkFCTEVEX1NUQVRFX0RJU0FCTEVELAogICAgICAgICAgICAgICAgICAgIFBhY2thZ2VNYW5hZ2VyLkRPTlRfS0lMTF9BUFAKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoaGFzRW5hYmxlZCkgewogICAgICAgICAgICBwYWNrYWdlTWFuYWdlci5zZXRDb21wb25lbnRFbmFibGVkU2V0dGluZygKICAgICAgICAgICAgICAgIENvbXBvbmVudE5hbWUoYXBwQ3R4LCBXZWxjb21lQWN0aXZpdHk6OmNsYXNzLmphdmEubmFtZSksCiAgICAgICAgICAgICAgICBQYWNrYWdlTWFuYWdlci5DT01QT05FTlRfRU5BQkxFRF9TVEFURV9ESVNBQkxFRCwKICAgICAgICAgICAgICAgIFBhY2thZ2VNYW5hZ2VyLkRPTlRfS0lMTF9BUFAKICAgICAgICAgICAgKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHBhY2thZ2VNYW5hZ2VyLnNldENvbXBvbmVudEVuYWJsZWRTZXR0aW5nKAogICAgICAgICAgICAgICAgQ29tcG9uZW50TmFtZShhcHBDdHgsIFdlbGNvbWVBY3Rpdml0eTo6Y2xhc3MuamF2YS5uYW1lKSwKICAgICAgICAgICAgICAgIFBhY2thZ2VNYW5hZ2VyLkNPTVBPTkVOVF9FTkFCTEVEX1NUQVRFX0VOQUJMRUQsCiAgICAgICAgICAgICAgICBQYWNrYWdlTWFuYWdlci5ET05UX0tJTExfQVBQCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0=
+package io.legado.app.help
+
+import android.content.ComponentName
+import android.content.pm.PackageManager
+import android.os.Build
+import io.legado.app.R
+import io.legado.app.ui.welcome.*
+import io.legado.app.utils.toastOnUi
+import splitties.init.appCtx
+
+/**
+ * Created by GKF on 2018/2/27.
+ * 更换图标
+ */
+object LauncherIconHelp {
+    private val packageManager: PackageManager = appCtx.packageManager
+    private val componentNames = arrayListOf(
+        ComponentName(appCtx, Launcher1::class.java.name),
+        ComponentName(appCtx, Launcher2::class.java.name),
+        ComponentName(appCtx, Launcher3::class.java.name),
+        ComponentName(appCtx, Launcher4::class.java.name),
+        ComponentName(appCtx, Launcher5::class.java.name),
+        ComponentName(appCtx, Launcher6::class.java.name),
+        ComponentName(appCtx, Launcher7::class.java.name)
+    )
+
+    fun changeIcon(icon: String?) {
+        if (icon.isNullOrEmpty()) return
+        if (Build.VERSION.SDK_INT < 26) {
+            appCtx.toastOnUi(R.string.change_icon_error)
+            return
+        }
+        var hasEnabled = false
+        componentNames.forEach {
+            if (icon.equals(it.className.substringAfterLast("."), true)) {
+                hasEnabled = true
+                //启用
+                packageManager.setComponentEnabledSetting(
+                    it,
+                    PackageManager.COMPONENT_ENABLED_STATE_ENABLED,
+                    PackageManager.DONT_KILL_APP
+                )
+            } else {
+                //禁用
+                packageManager.setComponentEnabledSetting(
+                    it,
+                    PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
+                    PackageManager.DONT_KILL_APP
+                )
+            }
+        }
+        if (hasEnabled) {
+            packageManager.setComponentEnabledSetting(
+                ComponentName(appCtx, WelcomeActivity::class.java.name),
+                PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
+                PackageManager.DONT_KILL_APP
+            )
+        } else {
+            packageManager.setComponentEnabledSetting(
+                ComponentName(appCtx, WelcomeActivity::class.java.name),
+                PackageManager.COMPONENT_ENABLED_STATE_ENABLED,
+                PackageManager.DONT_KILL_APP
+            )
+        }
+    }
+}

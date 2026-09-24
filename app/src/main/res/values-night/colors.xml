@@ -1,1 +1,54 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxjb2xvciBuYW1lPSJwcmltYXJ5Ij4jNUU5REZGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJwcmltYXJ5RGFyayI+IzNGN0ZFMDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0iYWNjZW50Ij4jMEE4NEZGPC9jb2xvcj4KCiAgICA8Y29sb3IgbmFtZT0iZGlzYWJsZWQiPkBjb2xvci9tZF9kYXJrX2Rpc2FibGVkPC9jb2xvcj4KCiAgICA8Y29sb3IgbmFtZT0iYmFja2dyb3VuZCI+IzExMTExMzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0iYmFja2dyb3VuZF9jYXJkIj4jMUMxQzFFPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJiYWNrZ3JvdW5kX21lbnUiPiMyNTI1Mjg8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9ImRpYWxvZ19zdXJmYWNlIj4jMUMxQzFFPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJib29rX2luZm9fZnJvc3QiPiNERDI1MjUyODwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0iYmFja2dyb3VuZF9wcmVmcyI+IzI0MUMxQzFFPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJnbGFzc19iYXIiPiNBODFGMjQyQzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0iZ2xhc3NfYmFyX3NoYWRvdyI+IzY2MDAwMDAwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJnbGFzc19iYXJfaGlnaGxpZ2h0Ij4jMjZGRkZGRkY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9ImdsYXNzX2J1dHRvbiI+I0I1MkEzMDNBPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJnbGFzc19idXR0b25fcHJlc3NlZCI+I0QwMkQ2RkQ2PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJnbGFzc19vdmVybGF5Ij4jMTgwMDAwMDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9ImdsYXNzX3N0cm9rZSI+IzREOEVBNkM4PC9jb2xvcj4KCiAgICA8Y29sb3IgbmFtZT0ibmlnaHRfbWFzayI+IzY5MDAwMDAwPC9jb2xvcj4KCiAgICA8Y29sb3IgbmFtZT0idHJhbnNwYXJlbnQxMCI+IzEwZmZmZmZmPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJ0cmFuc3BhcmVudDIwIj4jMjBmZmZmZmY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9InRyYW5zcGFyZW50MzAiPiMzMGZmZmZmZjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0idHJhbnNwYXJlbnQ1MCI+IzUwZmZmZmZmPC9jb2xvcj4KCiAgICA8Y29sb3IgbmFtZT0iYmdfZGl2aWRlcl9saW5lIj4jMkMyQzJFPC9jb2xvcj4KCiAgICA8Y29sb3IgbmFtZT0iYnRuX2JnX3ByZXNzIj4jMzMwQTg0RkY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9ImJ0bl9iZ19wcmVzc18yIj4jMjRGRkZGRkY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9ImJ0bl9iZ19wcmVzc190cCI+IzYzQzdDN0M3PC9jb2xvcj4KCiAgICA8Y29sb3IgbmFtZT0iY2FyZF9iZ193YXRlciI+I0U2MUMxQzFFPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJjYXJkX2JvcmRlcl93YXRlciI+IzI0RkZGRkZGPC9jb2xvcj4KCiAgICA8Y29sb3IgbmFtZT0iZGFya2VyX2dyYXkiPiM2NjY2NjY2NjwvY29sb3I+CgogICAgPGNvbG9yIG5hbWU9InR2X2J0bl9ub3JtYWxfYmxhY2siPiM3MzczNzM8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9InR2X2J0bl9wcmVzc19ibGFjayI+IzU2NTY1NjwvY29sb3I+CgogICAgPGNvbG9yIG5hbWU9InByaW1hcnlUZXh0Ij4jZmZmZmZmZmY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9InNlY29uZGFyeVRleHQiPiNiM2ZmZmZmZjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0idHZfdGV4dF9zdW1tYXJ5Ij4jQjNCM0IzPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZW51X2NvbG9yX2RlZmF1bHQiPiNiN2I3Yjc8L2NvbG9yPgoKCiAgICA8Y29sb3IgbmFtZT0idHZfdGV4dF9idXR0b25fbm9yIj4jMzAzMDMwPC9jb2xvcj4KCiAgICA8IS0tc3RhdHVzQmFyQmFja2dyb3VuZC0tPgogICAgPGNvbG9yIG5hbWU9Im5hdmlnYXRpb25fYmFyX2JhZyI+IzIyMjIyMjwvY29sb3I+CjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#5E9DFF</color>
+    <color name="primaryDark">#3F7FE0</color>
+    <color name="accent">#0A84FF</color>
+
+    <color name="disabled">@color/md_dark_disabled</color>
+
+    <color name="background">#111113</color>
+    <color name="background_card">#1C1C1E</color>
+    <color name="background_menu">#252528</color>
+    <color name="dialog_surface">#1C1C1E</color>
+    <color name="book_info_frost">#DD252528</color>
+    <color name="background_prefs">#241C1C1E</color>
+    <color name="glass_bar">#A81F242C</color>
+    <color name="glass_bar_shadow">#66000000</color>
+    <color name="glass_bar_highlight">#26FFFFFF</color>
+    <color name="glass_button">#B52A303A</color>
+    <color name="glass_button_pressed">#D02D6FD6</color>
+    <color name="glass_overlay">#18000000</color>
+    <color name="glass_stroke">#4D8EA6C8</color>
+
+    <color name="night_mask">#69000000</color>
+
+    <color name="transparent10">#10ffffff</color>
+    <color name="transparent20">#20ffffff</color>
+    <color name="transparent30">#30ffffff</color>
+    <color name="transparent50">#50ffffff</color>
+
+    <color name="bg_divider_line">#2C2C2E</color>
+
+    <color name="btn_bg_press">#330A84FF</color>
+    <color name="btn_bg_press_2">#24FFFFFF</color>
+    <color name="btn_bg_press_tp">#63C7C7C7</color>
+
+    <color name="card_bg_water">#E61C1C1E</color>
+    <color name="card_border_water">#24FFFFFF</color>
+
+    <color name="darker_gray">#66666666</color>
+
+    <color name="tv_btn_normal_black">#737373</color>
+    <color name="tv_btn_press_black">#565656</color>
+
+    <color name="primaryText">#ffffffff</color>
+    <color name="secondaryText">#b3ffffff</color>
+    <color name="tv_text_summary">#B3B3B3</color>
+    <color name="menu_color_default">#b7b7b7</color>
+
+
+    <color name="tv_text_button_nor">#303030</color>
+
+    <!--statusBarBackground-->
+    <color name="navigation_bar_bag">#222222</color>
+</resources>

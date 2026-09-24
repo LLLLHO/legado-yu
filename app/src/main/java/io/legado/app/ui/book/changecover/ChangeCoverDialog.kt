@@ -1,1 +1,125 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suY2hhbmdlY292ZXIKCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3Lk1lbnVJdGVtCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LndpZGdldC5Ub29sYmFyCmltcG9ydCBhbmRyb2lkeC5mcmFnbWVudC5hcHAudmlld01vZGVscwppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZS5TdGF0ZS5TVEFSVEVECmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUubGlmZWN5Y2xlU2NvcGUKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuR3JpZExheW91dE1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5EaWFsb2dDaGFuZ2VDb3ZlckJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnByaW1hcnlDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hcHBseVRpbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2V0TGF5b3V0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5kZWxheQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuY29uZmxhdGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpcnN0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCgovKioKICog5o2i5bCB6Z2iCiAqLwpjbGFzcyBDaGFuZ2VDb3ZlckRpYWxvZygpIDogQmFzZURpYWxvZ0ZyYWdtZW50KFIubGF5b3V0LmRpYWxvZ19jaGFuZ2VfY292ZXIpLAogICAgVG9vbGJhci5Pbk1lbnVJdGVtQ2xpY2tMaXN0ZW5lciwKICAgIENvdmVyQWRhcHRlci5DYWxsQmFjayB7CgogICAgY29uc3RydWN0b3IobmFtZTogU3RyaW5nLCBhdXRob3I6IFN0cmluZykgOiB0aGlzKCkgewogICAgICAgIGFyZ3VtZW50cyA9IEJ1bmRsZSgpLmFwcGx5IHsKICAgICAgICAgICAgcHV0U3RyaW5nKCJuYW1lIiwgbmFtZSkKICAgICAgICAgICAgcHV0U3RyaW5nKCJhdXRob3IiLCBhdXRob3IpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgdmFsIGJpbmRpbmcgYnkgdmlld0JpbmRpbmcoRGlhbG9nQ2hhbmdlQ292ZXJCaW5kaW5nOjpiaW5kKQogICAgcHJpdmF0ZSB2YWwgY2FsbEJhY2s6IENhbGxCYWNrPyBnZXQoKSA9IGFjdGl2aXR5IGFzPyBDYWxsQmFjawogICAgcHJpdmF0ZSB2YWwgdmlld01vZGVsOiBDaGFuZ2VDb3ZlclZpZXdNb2RlbCBieSB2aWV3TW9kZWxzKCkKICAgIHByaXZhdGUgdmFsIGFkYXB0ZXIgYnkgbGF6eSB7IENvdmVyQWRhcHRlcihyZXF1aXJlQ29udGV4dCgpLCB0aGlzKSB9CgogICAgcHJpdmF0ZSB2YWwgc3RhcnRTdG9wTWVudUl0ZW06IE1lbnVJdGVtPwogICAgICAgIGdldCgpID0gYmluZGluZy50b29sQmFyLm1lbnUuZmluZEl0ZW0oUi5pZC5tZW51X3N0YXJ0X3N0b3ApCgogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnQoKSB7CiAgICAgICAgc3VwZXIub25TdGFydCgpCiAgICAgICAgc2V0TGF5b3V0KDFmLCBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25GcmFnbWVudENyZWF0ZWQodmlldzogVmlldywgc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgYmluZGluZy50b29sQmFyLnNldEJhY2tncm91bmRDb2xvcihwcmltYXJ5Q29sb3IpCiAgICAgICAgYmluZGluZy50b29sQmFyLnNldFRpdGxlKFIuc3RyaW5nLmNoYW5nZV9jb3Zlcl9zb3VyY2UpCiAgICAgICAgdmlld01vZGVsLmluaXREYXRhKGFyZ3VtZW50cykKICAgICAgICBpbml0TWVudSgpCiAgICAgICAgaW5pdFZpZXcoKQogICAgICAgIGluaXREYXRhKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbml0TWVudSgpIHsKICAgICAgICBiaW5kaW5nLnRvb2xCYXIuaW5mbGF0ZU1lbnUoUi5tZW51LmNoYW5nZV9jb3ZlcikKICAgICAgICBiaW5kaW5nLnRvb2xCYXIubWVudS5hcHBseVRpbnQocmVxdWlyZUNvbnRleHQoKSkKICAgICAgICBiaW5kaW5nLnRvb2xCYXIuc2V0T25NZW51SXRlbUNsaWNrTGlzdGVuZXIodGhpcykKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbml0VmlldygpIHsKICAgICAgICBiaW5kaW5nLnJlY3ljbGVyVmlldy5sYXlvdXRNYW5hZ2VyID0gR3JpZExheW91dE1hbmFnZXIocmVxdWlyZUNvbnRleHQoKSwgMykKICAgICAgICBiaW5kaW5nLnJlY3ljbGVyVmlldy5hZGFwdGVyID0gYWRhcHRlcgogICAgfQoKICAgIHByaXZhdGUgZnVuIGluaXREYXRhKCkgewogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIGxpZmVjeWNsZS5jdXJyZW50U3RhdGVGbG93LmZpcnN0IHsgaXQuaXNBdExlYXN0KFNUQVJURUQpIH0KICAgICAgICAgICAgdmlld01vZGVsLmRhdGFGbG93LmNvbmZsYXRlKCkuY29sbGVjdCB7CiAgICAgICAgICAgICAgICBhZGFwdGVyLnNldEl0ZW1zKGl0KQogICAgICAgICAgICAgICAgZGVsYXkoMTAwMCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb2JzZXJ2ZUxpdmVCdXMoKSB7CiAgICAgICAgc3VwZXIub2JzZXJ2ZUxpdmVCdXMoKQogICAgICAgIHZpZXdNb2RlbC5zZWFyY2hTdGF0ZURhdGEub2JzZXJ2ZSh2aWV3TGlmZWN5Y2xlT3duZXIpIHsKICAgICAgICAgICAgYmluZGluZy5yZWZyZXNoUHJvZ3Jlc3NCYXIuaXNBdXRvTG9hZGluZyA9IGl0ID09IDEKICAgICAgICAgICAgd2hlbiAoaXQpIHsKICAgICAgICAgICAgICAgIDEgLT4gewogICAgICAgICAgICAgICAgICAgIHN0YXJ0U3RvcE1lbnVJdGVtPy5sZXQgeyBpdGVtIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW0uc2V0SWNvbihSLmRyYXdhYmxlLmljX3N0b3BfYmxhY2tfMjRkcCkKICAgICAgICAgICAgICAgICAgICAgICAgaXRlbS5zZXRUaXRsZShSLnN0cmluZy5zdG9wKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIDAgLT4gewogICAgICAgICAgICAgICAgICAgIHN0YXJ0U3RvcE1lbnVJdGVtPy5sZXQgeyBpdGVtIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW0uc2V0SWNvbihSLmRyYXdhYmxlLmljX3JlZnJlc2hfYmxhY2tfMjRkcCkKICAgICAgICAgICAgICAgICAgICAgICAgaXRlbS5zZXRUaXRsZShSLnN0cmluZy5yZWZyZXNoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIDIgLT4gewogICAgICAgICAgICAgICAgICAgIHN0YXJ0U3RvcE1lbnVJdGVtPy5sZXQgeyBpdGVtIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW0uc2V0SWNvbihSLmRyYXdhYmxlLmljX3BsYXlfb3V0bGluZV8yNGRwKQogICAgICAgICAgICAgICAgICAgICAgICBpdGVtLnNldFRpdGxlKFIuc3RyaW5nLnJlc3VtZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYmluZGluZy50b29sQmFyLm1lbnUuYXBwbHlUaW50KHJlcXVpcmVDb250ZXh0KCkpCiAgICAgICAgfQoKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25NZW51SXRlbUNsaWNrKGl0ZW06IE1lbnVJdGVtPyk6IEJvb2xlYW4gewogICAgICAgIHdoZW4gKGl0ZW0/Lml0ZW1JZCkgewogICAgICAgICAgICBSLmlkLm1lbnVfc3RhcnRfc3RvcCAtPiB2aWV3TW9kZWwuc3RhcnRPclN0b3BTZWFyY2goKQogICAgICAgIH0KICAgICAgICByZXR1cm4gZmFsc2UKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gY2hhbmdlVG8oY292ZXJVcmw6IFN0cmluZykgewogICAgICAgIGNhbGxCYWNrPy5jb3ZlckNoYW5nZVRvKGNvdmVyVXJsKQogICAgICAgIGRpc21pc3NBbGxvd2luZ1N0YXRlTG9zcygpCiAgICB9CgogICAgaW50ZXJmYWNlIENhbGxCYWNrIHsKICAgICAgICBmdW4gY292ZXJDaGFuZ2VUbyhjb3ZlclVybDogU3RyaW5nKQogICAgfQp9
+package io.legado.app.ui.book.changecover
+
+import android.os.Bundle
+import android.view.MenuItem
+import android.view.View
+import android.view.ViewGroup
+import androidx.appcompat.widget.Toolbar
+import androidx.fragment.app.viewModels
+import androidx.lifecycle.Lifecycle.State.STARTED
+import androidx.lifecycle.lifecycleScope
+import androidx.recyclerview.widget.GridLayoutManager
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.databinding.DialogChangeCoverBinding
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.utils.applyTint
+import io.legado.app.utils.setLayout
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.conflate
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+
+/**
+ * 换封面
+ */
+class ChangeCoverDialog() : BaseDialogFragment(R.layout.dialog_change_cover),
+    Toolbar.OnMenuItemClickListener,
+    CoverAdapter.CallBack {
+
+    constructor(name: String, author: String) : this() {
+        arguments = Bundle().apply {
+            putString("name", name)
+            putString("author", author)
+        }
+    }
+
+    private val binding by viewBinding(DialogChangeCoverBinding::bind)
+    private val callBack: CallBack? get() = activity as? CallBack
+    private val viewModel: ChangeCoverViewModel by viewModels()
+    private val adapter by lazy { CoverAdapter(requireContext(), this) }
+
+    private val startStopMenuItem: MenuItem?
+        get() = binding.toolBar.menu.findItem(R.id.menu_start_stop)
+
+    override fun onStart() {
+        super.onStart()
+        setLayout(1f, ViewGroup.LayoutParams.MATCH_PARENT)
+    }
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        binding.toolBar.setBackgroundColor(primaryColor)
+        binding.toolBar.setTitle(R.string.change_cover_source)
+        viewModel.initData(arguments)
+        initMenu()
+        initView()
+        initData()
+    }
+
+    private fun initMenu() {
+        binding.toolBar.inflateMenu(R.menu.change_cover)
+        binding.toolBar.menu.applyTint(requireContext())
+        binding.toolBar.setOnMenuItemClickListener(this)
+    }
+
+    private fun initView() {
+        binding.recyclerView.layoutManager = GridLayoutManager(requireContext(), 3)
+        binding.recyclerView.adapter = adapter
+    }
+
+    private fun initData() {
+        lifecycleScope.launch {
+            lifecycle.currentStateFlow.first { it.isAtLeast(STARTED) }
+            viewModel.dataFlow.conflate().collect {
+                adapter.setItems(it)
+                delay(1000)
+            }
+        }
+    }
+
+    override fun observeLiveBus() {
+        super.observeLiveBus()
+        viewModel.searchStateData.observe(viewLifecycleOwner) {
+            binding.refreshProgressBar.isAutoLoading = it == 1
+            when (it) {
+                1 -> {
+                    startStopMenuItem?.let { item ->
+                        item.setIcon(R.drawable.ic_stop_black_24dp)
+                        item.setTitle(R.string.stop)
+                    }
+                }
+                0 -> {
+                    startStopMenuItem?.let { item ->
+                        item.setIcon(R.drawable.ic_refresh_black_24dp)
+                        item.setTitle(R.string.refresh)
+                    }
+                }
+                2 -> {
+                    startStopMenuItem?.let { item ->
+                        item.setIcon(R.drawable.ic_play_outline_24dp)
+                        item.setTitle(R.string.resume)
+                    }
+                }
+            }
+            binding.toolBar.menu.applyTint(requireContext())
+        }
+
+    }
+
+    override fun onMenuItemClick(item: MenuItem?): Boolean {
+        when (item?.itemId) {
+            R.id.menu_start_stop -> viewModel.startOrStopSearch()
+        }
+        return false
+    }
+
+    override fun changeTo(coverUrl: String) {
+        callBack?.coverChangeTo(coverUrl)
+        dismissAllowingStateLoss()
+    }
+
+    interface CallBack {
+        fun coverChangeTo(coverUrl: String)
+    }
+}

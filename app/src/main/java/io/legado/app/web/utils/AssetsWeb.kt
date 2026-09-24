@@ -1,1 +1,45 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLndlYi51dGlscwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5yZXMuQXNzZXRNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLnRleHQuVGV4dFV0aWxzCmltcG9ydCBmaS5pa2kuZWxvbmVuLk5hbm9IVFRQRAppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KCgpjbGFzcyBBc3NldHNXZWIocm9vdFBhdGg6IFN0cmluZykgewogICAgcHJpdmF0ZSB2YWwgYXNzZXRNYW5hZ2VyOiBBc3NldE1hbmFnZXIgPSBhcHBDdHguYXNzZXRzCiAgICBwcml2YXRlIHZhciByb290UGF0aCA9ICJ3ZWIiCgogICAgaW5pdCB7CiAgICAgICAgaWYgKCFUZXh0VXRpbHMuaXNFbXB0eShyb290UGF0aCkpIHsKICAgICAgICAgICAgdGhpcy5yb290UGF0aCA9IHJvb3RQYXRoCiAgICAgICAgfQogICAgfQoKICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgZnVuIGdldFJlc3BvbnNlKHBhdGg6IFN0cmluZyk6IE5hbm9IVFRQRC5SZXNwb25zZSB7CiAgICAgICAgdmFyIHBhdGgxID0gcGF0aAogICAgICAgIHBhdGgxID0gKHJvb3RQYXRoICsgcGF0aDEpLnJlcGxhY2UoIi8rIi50b1JlZ2V4KCksIEZpbGUuc2VwYXJhdG9yKQogICAgICAgIHZhbCBpbnB1dFN0cmVhbSA9IGFzc2V0TWFuYWdlci5vcGVuKHBhdGgxKQogICAgICAgIHJldHVybiBOYW5vSFRUUEQubmV3Q2h1bmtlZFJlc3BvbnNlKAogICAgICAgICAgICBOYW5vSFRUUEQuUmVzcG9uc2UuU3RhdHVzLk9LLAogICAgICAgICAgICBnZXRNaW1lVHlwZShwYXRoMSksCiAgICAgICAgICAgIGlucHV0U3RyZWFtCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldE1pbWVUeXBlKHBhdGg6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIHN1ZmZpeCA9IHBhdGguc3Vic3RyaW5nKHBhdGgubGFzdEluZGV4T2YoIi4iKSkKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIHN1ZmZpeC5lcXVhbHMoIi5odG1sIiwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgICAgICAgICAgICAgfHwgc3VmZml4LmVxdWFscygiLmh0bSIsIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiAidGV4dC9odG1sIgogICAgICAgICAgICBzdWZmaXguZXF1YWxzKCIuanMiLCBpZ25vcmVDYXNlID0gdHJ1ZSkgLT4gInRleHQvamF2YXNjcmlwdCIKICAgICAgICAgICAgc3VmZml4LmVxdWFscygiLmNzcyIsIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiAidGV4dC9jc3MiCiAgICAgICAgICAgIHN1ZmZpeC5lcXVhbHMoIi5pY28iLCBpZ25vcmVDYXNlID0gdHJ1ZSkgLT4gImltYWdlL3gtaWNvbiIKICAgICAgICAgICAgc3VmZml4LmVxdWFscygiLmpwZyIsIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiAiaW1hZ2UvanBnIgogICAgICAgICAgICBlbHNlIC0+ICJ0ZXh0L2h0bWwiCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.web.utils
+
+import android.content.res.AssetManager
+import android.text.TextUtils
+import fi.iki.elonen.NanoHTTPD
+import splitties.init.appCtx
+import java.io.File
+import java.io.IOException
+
+
+class AssetsWeb(rootPath: String) {
+    private val assetManager: AssetManager = appCtx.assets
+    private var rootPath = "web"
+
+    init {
+        if (!TextUtils.isEmpty(rootPath)) {
+            this.rootPath = rootPath
+        }
+    }
+
+    @Throws(IOException::class)
+    fun getResponse(path: String): NanoHTTPD.Response {
+        var path1 = path
+        path1 = (rootPath + path1).replace("/+".toRegex(), File.separator)
+        val inputStream = assetManager.open(path1)
+        return NanoHTTPD.newChunkedResponse(
+            NanoHTTPD.Response.Status.OK,
+            getMimeType(path1),
+            inputStream
+        )
+    }
+
+    private fun getMimeType(path: String): String {
+        val suffix = path.substring(path.lastIndexOf("."))
+        return when {
+            suffix.equals(".html", ignoreCase = true)
+                    || suffix.equals(".htm", ignoreCase = true) -> "text/html"
+            suffix.equals(".js", ignoreCase = true) -> "text/javascript"
+            suffix.equals(".css", ignoreCase = true) -> "text/css"
+            suffix.equals(".ico", ignoreCase = true) -> "image/x-icon"
+            suffix.equals(".jpg", ignoreCase = true) -> "image/jpg"
+            else -> "text/html"
+        }
+    }
+}

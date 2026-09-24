@@ -1,1 +1,27 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Xb3JrZXJUaHJlYWQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5lZGl0CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5kZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMKCm9iamVjdCBOZXR3b3JrRG5zU3RvcmUgewogICAgZnVuIGxvYWQoY29udGV4dDogQ29udGV4dCk6IE5ldHdvcmtEbnNDb25maWcgPSBydW5DYXRjaGluZyB7CiAgICAgICAgTmV0d29ya0Ruc0NvbmZpZy5kZWNvZGUoY29udGV4dC5kZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMuZ2V0U3RyaW5nKFByZWZlcktleS5uZXR3b3JrRG5zQ29uZmlnLCBudWxsKSkKICAgIH0uZ2V0T3JEZWZhdWx0KE5ldHdvcmtEbnNDb25maWcoKSkKCiAgICBmdW4gaGFzSW52YWxpZFNldHRpbmdzKGNvbnRleHQ6IENvbnRleHQpOiBCb29sZWFuID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIE5ldHdvcmtEbnNDb25maWcuZGVjb2RlKGNvbnRleHQuZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmdldFN0cmluZyhQcmVmZXJLZXkubmV0d29ya0Ruc0NvbmZpZywgbnVsbCkpCiAgICB9LmlzRmFpbHVyZQoKICAgIGZ1biBzYXZlKGNvbnRleHQ6IENvbnRleHQsIGNvbmZpZzogTmV0d29ya0Ruc0NvbmZpZykgewogICAgICAgIHZhbCBlbmNvZGVkID0gY29uZmlnLnZhbGlkYXRlZCgpLmVuY29kZSgpCiAgICAgICAgY29udGV4dC5kZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMuZWRpdCB7IHB1dFN0cmluZyhQcmVmZXJLZXkubmV0d29ya0Ruc0NvbmZpZywgZW5jb2RlZCkgfQogICAgfQoKICAgIC8qKiBBIGNvbW1pdCB3YWl0cyBmb3IgcGVuZGluZyBhcHBseSgpIHdyaXRlcyBvbiB0aGUgc2FtZSBwcmVmZXJlbmNlcyBmaWxlLgogICAgICogRmluaXNoIHRoaXMgb2ZmIHRoZSBVSSB0aHJlYWQgYmVmb3JlIHJlc3RhcnQoKSBraWxscyB0aGUgcHJvY2Vzcy4gKi8KICAgIEBXb3JrZXJUaHJlYWQKICAgIGZ1biBwZXJzaXN0QmVmb3JlUmVzdGFydChjb250ZXh0OiBDb250ZXh0KTogQm9vbGVhbiA9IGNvbnRleHQuZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmVkaXQoKS5jb21taXQoKQp9Cg==
+package io.legado.app.help.http.dns
+
+import android.content.Context
+import androidx.annotation.WorkerThread
+import androidx.core.content.edit
+import io.legado.app.constant.PreferKey
+import io.legado.app.utils.defaultSharedPreferences
+
+object NetworkDnsStore {
+    fun load(context: Context): NetworkDnsConfig = runCatching {
+        NetworkDnsConfig.decode(context.defaultSharedPreferences.getString(PreferKey.networkDnsConfig, null))
+    }.getOrDefault(NetworkDnsConfig())
+
+    fun hasInvalidSettings(context: Context): Boolean = runCatching {
+        NetworkDnsConfig.decode(context.defaultSharedPreferences.getString(PreferKey.networkDnsConfig, null))
+    }.isFailure
+
+    fun save(context: Context, config: NetworkDnsConfig) {
+        val encoded = config.validated().encode()
+        context.defaultSharedPreferences.edit { putString(PreferKey.networkDnsConfig, encoded) }
+    }
+
+    /** A commit waits for pending apply() writes on the same preferences file.
+     * Finish this off the UI thread before restart() kills the process. */
+    @WorkerThread
+    fun persistBeforeRestart(context: Context): Boolean = context.defaultSharedPreferences.edit().commit()
+}

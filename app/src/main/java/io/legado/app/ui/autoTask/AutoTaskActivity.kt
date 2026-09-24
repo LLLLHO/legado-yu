@@ -1,1 +1,328 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmF1dG9UYXNrCgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnZpZXdNb2RlbHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVMaXN0T2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5WaWV3Q29tcG9zaXRpb25TdHJhdGVneQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUucmVwZWF0T25MaWZlY3ljbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLlZNQmFzZUFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkFjdGl2aXR5QXV0b1Rhc2tCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLkF1dG9UYXNrCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLkF1dG9UYXNrUnVsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuZGlhbG9nLlRleHREaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuQXBwTWFuYWdlbWVudEFjdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBNYW5hZ2VtZW50TWVudUFjdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBNYW5hZ2VtZW50U2NhZmZvbGQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2Uuc2hvd0NvbXBvc2VDb25maXJtRGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnNob3dDb21wb3NlVGV4dElucHV0RGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmZpbGUuSGFuZGxlRmlsZUNvbnRyYWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmxvZ2luLlNvdXJjZUxvZ2luQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhcnRBY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zaG93RGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2hvd0hlbHAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaXNBYnNVcmwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2VuZFRvQ2xpcAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlld2JpbmRpbmdkZWxlZ2F0ZS52aWV3QmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5Dcm9uU2NoZWR1bGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKCmNsYXNzIEF1dG9UYXNrQWN0aXZpdHkgOiBWTUJhc2VBY3Rpdml0eTxBY3Rpdml0eUF1dG9UYXNrQmluZGluZywgQXV0b1Rhc2tWaWV3TW9kZWw+KCkgewoKICAgIG92ZXJyaWRlIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKEFjdGl2aXR5QXV0b1Rhc2tCaW5kaW5nOjppbmZsYXRlKQogICAgb3ZlcnJpZGUgdmFsIHZpZXdNb2RlbCBieSB2aWV3TW9kZWxzPEF1dG9UYXNrVmlld01vZGVsPigpCgogICAgcHJpdmF0ZSB2YWwgcnVsZXNTdGF0ZSA9IG11dGFibGVTdGF0ZUxpc3RPZjxBdXRvVGFza1J1bGU+KCkKICAgIHByaXZhdGUgdmFsIHNlbGVjdGVkSWRzID0gbXV0YWJsZVN0YXRlT2Y8U2V0PFN0cmluZz4+KGVtcHR5U2V0KCkpCiAgICBwcml2YXRlIHZhbCBzZWFyY2hRdWVyeSA9IG11dGFibGVTdGF0ZU9mKCIiKQoKICAgIHByaXZhdGUgdmFsIGltcG9ydERvYyA9IHJlZ2lzdGVyRm9yQWN0aXZpdHlSZXN1bHQoSGFuZGxlRmlsZUNvbnRyYWN0KCkpIHsgcmVzdWx0IC0+CiAgICAgICAgcmVzdWx0LnVyaT8ubGV0IHsgdXJpIC0+IHNob3dEaWFsb2dGcmFnbWVudChJbXBvcnRBdXRvVGFza0RpYWxvZyh1cmkudG9TdHJpbmcoKSkpIH0KICAgIH0KCiAgICBwcml2YXRlIHZhbCBleHBvcnRSZXN1bHQgPSByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0KEhhbmRsZUZpbGVDb250cmFjdCgpKSB7IHJlc3VsdCAtPgogICAgICAgIHJlc3VsdC51cmk/LmxldCB7IHVyaSAtPgogICAgICAgICAgICBzaG93Q29tcG9zZUNvbmZpcm1EaWFsb2coCiAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5leHBvcnRfc3VjY2VzcyksCiAgICAgICAgICAgICAgICBtZXNzYWdlID0gdXJpLnRvU3RyaW5nKCksCiAgICAgICAgICAgICAgICBwb3NpdGl2ZVRleHQgPSBnZXRTdHJpbmcoUi5zdHJpbmcuY29weV90ZXh0KSwKICAgICAgICAgICAgICAgIG5lZ2F0aXZlVGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5vayksCiAgICAgICAgICAgICAgICBvblBvc2l0aXZlID0geyBzZW5kVG9DbGlwKHVyaS50b1N0cmluZygpKSB9LAogICAgICAgICAgICAgICAgb25OZWdhdGl2ZSA9IHt9CiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlDcmVhdGVkKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIGJpbmRpbmcuY29tcG9zZVJvb3Quc2V0Vmlld0NvbXBvc2l0aW9uU3RyYXRlZ3koCiAgICAgICAgICAgIFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5LkRpc3Bvc2VPblZpZXdUcmVlTGlmZWN5Y2xlRGVzdHJveWVkCiAgICAgICAgKQogICAgICAgIGJpbmRpbmcuY29tcG9zZVJvb3Quc2V0Q29udGVudCB7CiAgICAgICAgICAgIEFwcE1hbmFnZW1lbnRTY2FmZm9sZCgKICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmF1dG9fdGFza19tYW5hZ2UpLAogICAgICAgICAgICAgICAgc2VsZWN0ZWRDb3VudCA9IHNlbGVjdGVkSWRzLnZhbHVlLnNpemUsCiAgICAgICAgICAgICAgICB0b3RhbENvdW50ID0gZmlsdGVyZWRSdWxlcygpLnNpemUsCiAgICAgICAgICAgICAgICBzZWFyY2hRdWVyeSA9IHNlYXJjaFF1ZXJ5LnZhbHVlLAogICAgICAgICAgICAgICAgc2VhcmNoSGludCA9IGdldFN0cmluZyhSLnN0cmluZy5zZWFyY2gpLAogICAgICAgICAgICAgICAgb25TZWFyY2hDaGFuZ2UgPSA6OnVwZGF0ZVNlYXJjaFF1ZXJ5LAogICAgICAgICAgICAgICAgdG9wQWN0aW9ucyA9IGxpc3RPZigKICAgICAgICAgICAgICAgICAgICBBcHBNYW5hZ2VtZW50QWN0aW9uKAogICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmF1dG9fdGFza19hZGQpLAogICAgICAgICAgICAgICAgICAgICAgICBpY29uUmVzID0gUi5kcmF3YWJsZS5pY19hZGQsCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IHN0YXJ0QWN0aXZpdHk8QXV0b1Rhc2tFZGl0QWN0aXZpdHk+KCkgfQogICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgQXBwTWFuYWdlbWVudEFjdGlvbigKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5tb3JlX21lbnUpLAogICAgICAgICAgICAgICAgICAgICAgICBpY29uUmVzID0gUi5kcmF3YWJsZS5pY19tb3JlX3ZlcnQsCiAgICAgICAgICAgICAgICAgICAgICAgIG1lbnVBY3Rpb25zID0gOjpwYWdlTWVudUFjdGlvbnMKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgYm90dG9tQWN0aW9ucyA9IGxpc3RPZigKICAgICAgICAgICAgICAgICAgICBBcHBNYW5hZ2VtZW50QWN0aW9uKAogICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmVuYWJsZV9zZWxlY3Rpb24pLAogICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyB2aWV3TW9kZWwudXBkYXRlRW5hYmxlZChzZWxlY3RlZElkcy52YWx1ZSwgdHJ1ZSkgfQogICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgQXBwTWFuYWdlbWVudEFjdGlvbigKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5kaXNhYmxlX3NlbGVjdGlvbiksCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IHZpZXdNb2RlbC51cGRhdGVFbmFibGVkKHNlbGVjdGVkSWRzLnZhbHVlLCBmYWxzZSkgfQogICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgQXBwTWFuYWdlbWVudEFjdGlvbigKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5hdXRvX3Rhc2tfYmF0Y2hfY3JvbiksCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSA6OnNob3dCYXRjaENyb25EaWFsb2cKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgIEFwcE1hbmFnZW1lbnRBY3Rpb24oCiAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZGVsZXRlKSwKICAgICAgICAgICAgICAgICAgICAgICAgZGFuZ2VyID0gdHJ1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IDo6ZGVsZXRlU2VsZWN0ZWQKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgIEFwcE1hbmFnZW1lbnRBY3Rpb24oCiAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZXhwb3J0X3NlbGVjdGlvbiksCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSA6OmV4cG9ydFNlbGVjdGVkCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgIG9uQmFjayA9IHsgZmluaXNoKCkgfSwKICAgICAgICAgICAgICAgIG9uU2VsZWN0QWxsID0geyBzZWxlY3RBbGwoKSB9LAogICAgICAgICAgICAgICAgb25JbnZlcnRTZWxlY3Rpb24gPSA6OmludmVydFNlbGVjdGlvbgogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIEF1dG9UYXNrU2NyZWVuKAogICAgICAgICAgICAgICAgICAgIHJ1bGVzID0gZmlsdGVyZWRSdWxlcygpLAogICAgICAgICAgICAgICAgICAgIGVtcHR5VGV4dCA9IGdldFN0cmluZygKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHJ1bGVzU3RhdGUuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBSLnN0cmluZy5hdXRvX3Rhc2tfbm9fdGFzawogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgUi5zdHJpbmcuYXV0b190YXNrX25vX3NlYXJjaF9yZXN1bHQKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWRJZHMgPSBzZWxlY3RlZElkcy52YWx1ZSwKICAgICAgICAgICAgICAgICAgICBpc1NlbGVjdE1vZGUgPSBzZWxlY3RlZElkcy52YWx1ZS5pc05vdEVtcHR5KCksCiAgICAgICAgICAgICAgICAgICAgcmVvcmRlckVuYWJsZWQgPSBzZWFyY2hRdWVyeS52YWx1ZS5pc0JsYW5rKCkgJiYgc2VsZWN0ZWRJZHMudmFsdWUuaXNFbXB0eSgpLAogICAgICAgICAgICAgICAgICAgIG9uUmVvcmRlciA9IHZpZXdNb2RlbDo6cmVvcmRlciwKICAgICAgICAgICAgICAgICAgICBvblRvZ2dsZVNlbGVjdGlvbiA9IDo6dG9nZ2xlU2VsZWN0aW9uLAogICAgICAgICAgICAgICAgICAgIG9uVG9nZ2xlRW5hYmxlZCA9IHsgcnVsZSwgZW5hYmxlZCAtPgogICAgICAgICAgICAgICAgICAgICAgICB2aWV3TW9kZWwudG9nZ2xlRW5hYmxlZChydWxlLmlkLCBlbmFibGVkKQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgb25FZGl0ID0geyBydWxlIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIHN0YXJ0QWN0aXZpdHk8QXV0b1Rhc2tFZGl0QWN0aXZpdHk+IHsgcHV0RXh0cmEoRVhUUkFfVEFTS19JRCwgcnVsZS5pZCkgfQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgb25Mb2dpbiA9IDo6b3BlbkxvZ2luLAogICAgICAgICAgICAgICAgICAgIG9uUnVuTm93ID0geyBydWxlIC0+IHZpZXdNb2RlbC5ydW5Ob3cocnVsZS5pZCkgfSwKICAgICAgICAgICAgICAgICAgICBvblNob3dMb2cgPSB7IHJ1bGUgLT4gc2hvd1Rhc2tMb2cocnVsZSkgfSwKICAgICAgICAgICAgICAgICAgICBvbkRlbGV0ZSA9IDo6Y29uZmlybURlbGV0ZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIG9ic2VydmVSdWxlcygpCiAgICAgICAgc3VwcG9ydEZyYWdtZW50TWFuYWdlci5zZXRGcmFnbWVudFJlc3VsdExpc3RlbmVyKAogICAgICAgICAgICBJbXBvcnRBdXRvVGFza0RpYWxvZy5SRVNVTFRfS0VZLAogICAgICAgICAgICB0aGlzCiAgICAgICAgKSB7IF8sIF8gLT4gdmlld01vZGVsLnJlZnJlc2goKSB9CiAgICAgICAgdmlld01vZGVsLnJlZnJlc2goKQogICAgfQoKICAgIHByaXZhdGUgZnVuIG9ic2VydmVSdWxlcygpIHsKICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICByZXBlYXRPbkxpZmVjeWNsZShMaWZlY3ljbGUuU3RhdGUuU1RBUlRFRCkgewogICAgICAgICAgICAgICAgdmlld01vZGVsLnJ1bGVzRmxvdy5jb2xsZWN0IHsgcnVsZXMgLT4KICAgICAgICAgICAgICAgICAgICBydWxlc1N0YXRlLmNsZWFyKCkKICAgICAgICAgICAgICAgICAgICBydWxlc1N0YXRlLmFkZEFsbChydWxlcykKICAgICAgICAgICAgICAgICAgICB2YWwgaWRzID0gcnVsZXMubWFwVG8oSGFzaFNldCgpLCBBdXRvVGFza1J1bGU6OmlkKQogICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkSWRzLnZhbHVlID0gc2VsZWN0ZWRJZHMudmFsdWUuZmlsdGVyVG8obGlua2VkU2V0T2YoKSkgeyBpdCBpbiBpZHMgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGZpbHRlcmVkUnVsZXMoKTogTGlzdDxBdXRvVGFza1J1bGU+IHsKICAgICAgICB2YWwgcXVlcnkgPSBzZWFyY2hRdWVyeS52YWx1ZS50cmltKCkKICAgICAgICBpZiAocXVlcnkuaXNCbGFuaygpKSByZXR1cm4gcnVsZXNTdGF0ZS50b0xpc3QoKQogICAgICAgIHJldHVybiBydWxlc1N0YXRlLmZpbHRlciB7IHJ1bGUgLT4KICAgICAgICAgICAgcnVsZS5uYW1lLmNvbnRhaW5zKHF1ZXJ5LCBpZ25vcmVDYXNlID0gdHJ1ZSkgfHwKICAgICAgICAgICAgICAgIHJ1bGUuY3Jvbi5vckVtcHR5KCkuY29udGFpbnMocXVlcnksIGlnbm9yZUNhc2UgPSB0cnVlKSB8fAogICAgICAgICAgICAgICAgcnVsZS5sYXN0RXJyb3Iub3JFbXB0eSgpLmNvbnRhaW5zKHF1ZXJ5LCBpZ25vcmVDYXNlID0gdHJ1ZSkgfHwKICAgICAgICAgICAgICAgIHJ1bGUuY29tbWVudC5vckVtcHR5KCkuY29udGFpbnMocXVlcnksIGlnbm9yZUNhc2UgPSB0cnVlKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cGRhdGVTZWFyY2hRdWVyeShxdWVyeTogU3RyaW5nKSB7CiAgICAgICAgc2VhcmNoUXVlcnkudmFsdWUgPSBxdWVyeQogICAgICAgIHNlbGVjdGVkSWRzLnZhbHVlID0gZW1wdHlTZXQoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHRvZ2dsZVNlbGVjdGlvbihydWxlOiBBdXRvVGFza1J1bGUpIHsKICAgICAgICBzZWxlY3RlZElkcy52YWx1ZSA9IHNlbGVjdGVkSWRzLnZhbHVlLnRvTXV0YWJsZVNldCgpLmFwcGx5IHsKICAgICAgICAgICAgaWYgKCFhZGQocnVsZS5pZCkpIHJlbW92ZShydWxlLmlkKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzZWxlY3RBbGwoKSB7CiAgICAgICAgc2VsZWN0ZWRJZHMudmFsdWUgPSBmaWx0ZXJlZFJ1bGVzKCkubWFwVG8obGlua2VkU2V0T2YoKSwgQXV0b1Rhc2tSdWxlOjppZCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbnZlcnRTZWxlY3Rpb24oKSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBzZWxlY3RlZElkcy52YWx1ZQogICAgICAgIHNlbGVjdGVkSWRzLnZhbHVlID0gZmlsdGVyZWRSdWxlcygpCiAgICAgICAgICAgIC5tYXBOb3ROdWxsVG8obGlua2VkU2V0T2YoKSkgeyBydWxlIC0+IHJ1bGUuaWQudGFrZVVubGVzcyB7IGl0IGluIGN1cnJlbnQgfSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVsZXRlU2VsZWN0ZWQoKSB7CiAgICAgICAgdmFsIGlkcyA9IHNlbGVjdGVkSWRzLnZhbHVlLnRvTGlzdCgpCiAgICAgICAgaWYgKGlkcy5pc0VtcHR5KCkpIHJldHVybgogICAgICAgIHNob3dDb21wb3NlQ29uZmlybURpYWxvZygKICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZGVsZXRlKSwKICAgICAgICAgICAgbWVzc2FnZSA9IGdldFN0cmluZyhSLnN0cmluZy5zdXJlX2RlbCksCiAgICAgICAgICAgIHBvc2l0aXZlVGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5vayksCiAgICAgICAgICAgIG5lZ2F0aXZlVGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5jYW5jZWwpLAogICAgICAgICAgICBkYW5nZXJQb3NpdGl2ZSA9IHRydWUsCiAgICAgICAgICAgIG9uUG9zaXRpdmUgPSB7CiAgICAgICAgICAgICAgICB2aWV3TW9kZWwuZGVsZXRlKGlkcykKICAgICAgICAgICAgICAgIHNlbGVjdGVkSWRzLnZhbHVlID0gZW1wdHlTZXQoKQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvbmZpcm1EZWxldGUocnVsZTogQXV0b1Rhc2tSdWxlKSB7CiAgICAgICAgc2hvd0NvbXBvc2VDb25maXJtRGlhbG9nKAogICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5hdXRvX3Rhc2tfZGVsZXRlKSwKICAgICAgICAgICAgbWVzc2FnZSA9IHJ1bGUubmFtZS5pZkJsYW5rIHsgcnVsZS5pZCB9LAogICAgICAgICAgICBwb3NpdGl2ZVRleHQgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZGVsZXRlKSwKICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNhbmNlbCksCiAgICAgICAgICAgIGRhbmdlclBvc2l0aXZlID0gdHJ1ZSwKICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IHsgdmlld01vZGVsLmRlbGV0ZShsaXN0T2YocnVsZS5pZCkpIH0KICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2hvd0JhdGNoQ3JvbkRpYWxvZygpIHsKICAgICAgICBzaG93Q29tcG9zZVRleHRJbnB1dERpYWxvZygKICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuYXV0b190YXNrX2JhdGNoX2Nyb24pLAogICAgICAgICAgICBoaW50ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmF1dG9fdGFza19jcm9uKSwKICAgICAgICAgICAgaW5pdGlhbFZhbHVlID0gIiIsCiAgICAgICAgICAgIHBvc2l0aXZlVGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5vayksCiAgICAgICAgICAgIG5lZ2F0aXZlVGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5jYW5jZWwpLAogICAgICAgICAgICB2YWxpZGF0ZUlucHV0ID0geyBDcm9uU2NoZWR1bGUucGFyc2UoaXQudHJpbSgpKSAhPSBudWxsIH0sCiAgICAgICAgICAgIG9uUG9zaXRpdmUgPSB7IGNyb24gLT4KICAgICAgICAgICAgICAgIGlmIChDcm9uU2NoZWR1bGUucGFyc2UoY3Jvbi50cmltKCkpID09IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICB0b2FzdE9uVWkoUi5zdHJpbmcuYXV0b190YXNrX2Nyb25faW52YWxpZCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgdmlld01vZGVsLnVwZGF0ZUNyb24oc2VsZWN0ZWRJZHMudmFsdWUsIGNyb24udHJpbSgpKQogICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkSWRzLnZhbHVlID0gZW1wdHlTZXQoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNob3dUYXNrTG9nKHJ1bGU6IEF1dG9UYXNrUnVsZSkgewogICAgICAgIHZhbCBjb250ZW50ID0gcnVsZS5sYXN0TG9nCiAgICAgICAgICAgID8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgPzogcnVsZS5sYXN0RXJyb3IKICAgICAgICAgICAgPzogZ2V0U3RyaW5nKFIuc3RyaW5nLmF1dG9fdGFza19ub3RfcnVuKQogICAgICAgIHNob3dEaWFsb2dGcmFnbWVudChUZXh0RGlhbG9nKHJ1bGUubmFtZS5pZkJsYW5rIHsgcnVsZS5pZCB9LCBjb250ZW50KSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBvcGVuTG9naW4ocnVsZTogQXV0b1Rhc2tSdWxlKSB7CiAgICAgICAgaWYgKHJ1bGUubG9naW5VcmwuaXNOdWxsT3JCbGFuaygpICYmIHJ1bGUubG9naW5VaS5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLnNvdXJjZV9ub19sb2dpbikKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHN0YXJ0QWN0aXZpdHk8U291cmNlTG9naW5BY3Rpdml0eT4gewogICAgICAgICAgICB2YWwgc291cmNlS2V5ID0gQXV0b1Rhc2suc291cmNlS2V5KHJ1bGUuaWQpCiAgICAgICAgICAgIHB1dEV4dHJhKCJ0eXBlIiwgQXV0b1Rhc2suU09VUkNFX1RZUEUpCiAgICAgICAgICAgIHB1dEV4dHJhKCJrZXkiLCBzb3VyY2VLZXkpCiAgICAgICAgICAgIHB1dEV4dHJhKCJ0YXNrSWQiLCBydWxlLmlkKQogICAgICAgICAgICBwdXRFeHRyYShBdXRvVGFzay5FWFRSQV9UQVNLX0lELCBydWxlLmlkKQogICAgICAgICAgICBwdXRFeHRyYShBdXRvVGFzay5FWFRSQV9TT1VSQ0VfS0VZLCBzb3VyY2VLZXkpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhZ2VNZW51QWN0aW9ucygpOiBMaXN0PEFwcE1hbmFnZW1lbnRNZW51QWN0aW9uPiA9IGxpc3RPZigKICAgICAgICBBcHBNYW5hZ2VtZW50TWVudUFjdGlvbihnZXRTdHJpbmcoUi5zdHJpbmcuaW1wb3J0X2xvY2FsKSkgewogICAgICAgICAgICBpbXBvcnREb2MubGF1bmNoIHsKICAgICAgICAgICAgICAgIG1vZGUgPSBIYW5kbGVGaWxlQ29udHJhY3QuRklMRQogICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuaW1wb3J0X2F1dG9fdGFzaykKICAgICAgICAgICAgICAgIGFsbG93RXh0ZW5zaW9ucyA9IGFycmF5T2YoImpzb24iLCAidHh0IikKICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAgQXBwTWFuYWdlbWVudE1lbnVBY3Rpb24oZ2V0U3RyaW5nKFIuc3RyaW5nLmltcG9ydF9vbl9saW5lKSkgewogICAgICAgICAgICBzaG93T25saW5lSW1wb3J0RGlhbG9nKCkKICAgICAgICB9LAogICAgICAgIEFwcE1hbmFnZW1lbnRNZW51QWN0aW9uKGdldFN0cmluZyhSLnN0cmluZy5leHBvcnRfYWxsKSkgewogICAgICAgICAgICBleHBvcnRSdWxlcyhydWxlc1N0YXRlLnRvTGlzdCgpLCAiYXV0b1Rhc2suanNvbiIpCiAgICAgICAgfSwKICAgICAgICBBcHBNYW5hZ2VtZW50TWVudUFjdGlvbihnZXRTdHJpbmcoUi5zdHJpbmcubG9nKSkgewogICAgICAgICAgICB2YWwgY29udGVudCA9IHJ1bGVzU3RhdGUuam9pblRvU3RyaW5nKCJcblxuIikgeyBydWxlIC0+CiAgICAgICAgICAgICAgICB2YWwgbG9nID0gcnVsZS5sYXN0TG9nID86IHJ1bGUubGFzdEVycm9yID86IGdldFN0cmluZyhSLnN0cmluZy5hdXRvX3Rhc2tfbm90X3J1bikKICAgICAgICAgICAgICAgICIke3J1bGUubmFtZS5pZkJsYW5rIHsgcnVsZS5pZCB9fVxuJGxvZyIKICAgICAgICAgICAgfS5pZkJsYW5rIHsgZ2V0U3RyaW5nKFIuc3RyaW5nLmF1dG9fdGFza19ub190YXNrKSB9CiAgICAgICAgICAgIHNob3dEaWFsb2dGcmFnbWVudChUZXh0RGlhbG9nKGdldFN0cmluZyhSLnN0cmluZy5sb2cpLCBjb250ZW50KSkKICAgICAgICB9LAogICAgICAgIEFwcE1hbmFnZW1lbnRNZW51QWN0aW9uKGdldFN0cmluZyhSLnN0cmluZy5oZWxwKSkgewogICAgICAgICAgICBzaG93SGVscCgiYXV0b1Rhc2tIZWxwIikKICAgICAgICB9CiAgICApCgogICAgcHJpdmF0ZSBmdW4gc2hvd09ubGluZUltcG9ydERpYWxvZygpIHsKICAgICAgICBzaG93Q29tcG9zZVRleHRJbnB1dERpYWxvZygKICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuaW1wb3J0X29uX2xpbmUpLAogICAgICAgICAgICBoaW50ID0gImh0dHBzOi8vLi4uIiwKICAgICAgICAgICAgcG9zaXRpdmVUZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLm9rKSwKICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNhbmNlbCksCiAgICAgICAgICAgIHZhbGlkYXRlSW5wdXQgPSB7IGl0LnRyaW0oKS5pc0Fic1VybCgpIH0sCiAgICAgICAgICAgIG9uUG9zaXRpdmUgPSB7IHZhbHVlIC0+CiAgICAgICAgICAgICAgICB2YWwgdXJsID0gdmFsdWUudHJpbSgpCiAgICAgICAgICAgICAgICBpZiAodXJsLmlzQWJzVXJsKCkpIHsKICAgICAgICAgICAgICAgICAgICBzaG93RGlhbG9nRnJhZ21lbnQoSW1wb3J0QXV0b1Rhc2tEaWFsb2codXJsKSkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLndyb25nX2Zvcm1hdCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBleHBvcnRTZWxlY3RlZCgpIHsKICAgICAgICB2YWwgc2VsZWN0ZWQgPSBydWxlc1N0YXRlLmZpbHRlciB7IGl0LmlkIGluIHNlbGVjdGVkSWRzLnZhbHVlIH0KICAgICAgICBleHBvcnRSdWxlcyhzZWxlY3RlZCwgImF1dG9UYXNrU2VsZWN0aW9uLmpzb24iKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGV4cG9ydFJ1bGVzKHJ1bGVzOiBMaXN0PEF1dG9UYXNrUnVsZT4sIGZpbGVOYW1lOiBTdHJpbmcpIHsKICAgICAgICBpZiAocnVsZXMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgIHRvYXN0T25VaShSLnN0cmluZy5hdXRvX3Rhc2tfaW1wb3J0X3NlbGVjdF9ub25lKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgZXhwb3J0UmVzdWx0LmxhdW5jaCB7CiAgICAgICAgICAgIG1vZGUgPSBIYW5kbGVGaWxlQ29udHJhY3QuRVhQT1JUCiAgICAgICAgICAgIGZpbGVEYXRhID0gSGFuZGxlRmlsZUNvbnRyYWN0LkZpbGVEYXRhKAogICAgICAgICAgICAgICAgZmlsZU5hbWUsCiAgICAgICAgICAgICAgICBpby5sZWdhZG8uYXBwLm1vZGVsLkF1dG9UYXNrSW1wb3J0LmV4cG9ydEpzb24ocnVsZXMpCiAgICAgICAgICAgICAgICAgICAgLnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KSwKICAgICAgICAgICAgICAgICJhcHBsaWNhdGlvbi9qc29uIgogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEVYVFJBX1RBU0tfSUQgPSAiaWQiCiAgICB9Cn0K
+package io.legado.app.ui.autoTask
+
+import android.os.Bundle
+import androidx.activity.viewModels
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.repeatOnLifecycle
+import io.legado.app.R
+import io.legado.app.base.VMBaseActivity
+import io.legado.app.databinding.ActivityAutoTaskBinding
+import io.legado.app.model.AutoTask
+import io.legado.app.model.AutoTaskRule
+import io.legado.app.ui.widget.dialog.TextDialog
+import io.legado.app.ui.widget.compose.AppManagementAction
+import io.legado.app.ui.widget.compose.AppManagementMenuAction
+import io.legado.app.ui.widget.compose.AppManagementScaffold
+import io.legado.app.ui.widget.compose.showComposeConfirmDialog
+import io.legado.app.ui.widget.compose.showComposeTextInputDialog
+import io.legado.app.ui.file.HandleFileContract
+import io.legado.app.ui.login.SourceLoginActivity
+import io.legado.app.utils.startActivity
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.showHelp
+import io.legado.app.utils.isAbsUrl
+import io.legado.app.utils.sendToClip
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import io.legado.app.utils.CronSchedule
+import kotlinx.coroutines.launch
+
+class AutoTaskActivity : VMBaseActivity<ActivityAutoTaskBinding, AutoTaskViewModel>() {
+
+    override val binding by viewBinding(ActivityAutoTaskBinding::inflate)
+    override val viewModel by viewModels<AutoTaskViewModel>()
+
+    private val rulesState = mutableStateListOf<AutoTaskRule>()
+    private val selectedIds = mutableStateOf<Set<String>>(emptySet())
+    private val searchQuery = mutableStateOf("")
+
+    private val importDoc = registerForActivityResult(HandleFileContract()) { result ->
+        result.uri?.let { uri -> showDialogFragment(ImportAutoTaskDialog(uri.toString())) }
+    }
+
+    private val exportResult = registerForActivityResult(HandleFileContract()) { result ->
+        result.uri?.let { uri ->
+            showComposeConfirmDialog(
+                title = getString(R.string.export_success),
+                message = uri.toString(),
+                positiveText = getString(R.string.copy_text),
+                negativeText = getString(R.string.ok),
+                onPositive = { sendToClip(uri.toString()) },
+                onNegative = {}
+            )
+        }
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        binding.composeRoot.setViewCompositionStrategy(
+            ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed
+        )
+        binding.composeRoot.setContent {
+            AppManagementScaffold(
+                title = getString(R.string.auto_task_manage),
+                selectedCount = selectedIds.value.size,
+                totalCount = filteredRules().size,
+                searchQuery = searchQuery.value,
+                searchHint = getString(R.string.search),
+                onSearchChange = ::updateSearchQuery,
+                topActions = listOf(
+                    AppManagementAction(
+                        text = getString(R.string.auto_task_add),
+                        iconRes = R.drawable.ic_add,
+                        onClick = { startActivity<AutoTaskEditActivity>() }
+                    ),
+                    AppManagementAction(
+                        text = getString(R.string.more_menu),
+                        iconRes = R.drawable.ic_more_vert,
+                        menuActions = ::pageMenuActions
+                    )
+                ),
+                bottomActions = listOf(
+                    AppManagementAction(
+                        text = getString(R.string.enable_selection),
+                        onClick = { viewModel.updateEnabled(selectedIds.value, true) }
+                    ),
+                    AppManagementAction(
+                        text = getString(R.string.disable_selection),
+                        onClick = { viewModel.updateEnabled(selectedIds.value, false) }
+                    ),
+                    AppManagementAction(
+                        text = getString(R.string.auto_task_batch_cron),
+                        onClick = ::showBatchCronDialog
+                    ),
+                    AppManagementAction(
+                        text = getString(R.string.delete),
+                        danger = true,
+                        onClick = ::deleteSelected
+                    ),
+                    AppManagementAction(
+                        text = getString(R.string.export_selection),
+                        onClick = ::exportSelected
+                    )
+                ),
+                onBack = { finish() },
+                onSelectAll = { selectAll() },
+                onInvertSelection = ::invertSelection
+            ) {
+                AutoTaskScreen(
+                    rules = filteredRules(),
+                    emptyText = getString(
+                        if (rulesState.isEmpty()) {
+                            R.string.auto_task_no_task
+                        } else {
+                            R.string.auto_task_no_search_result
+                        }
+                    ),
+                    selectedIds = selectedIds.value,
+                    isSelectMode = selectedIds.value.isNotEmpty(),
+                    reorderEnabled = searchQuery.value.isBlank() && selectedIds.value.isEmpty(),
+                    onReorder = viewModel::reorder,
+                    onToggleSelection = ::toggleSelection,
+                    onToggleEnabled = { rule, enabled ->
+                        viewModel.toggleEnabled(rule.id, enabled)
+                    },
+                    onEdit = { rule ->
+                        startActivity<AutoTaskEditActivity> { putExtra(EXTRA_TASK_ID, rule.id) }
+                    },
+                    onLogin = ::openLogin,
+                    onRunNow = { rule -> viewModel.runNow(rule.id) },
+                    onShowLog = { rule -> showTaskLog(rule) },
+                    onDelete = ::confirmDelete
+                )
+            }
+        }
+        observeRules()
+        supportFragmentManager.setFragmentResultListener(
+            ImportAutoTaskDialog.RESULT_KEY,
+            this
+        ) { _, _ -> viewModel.refresh() }
+        viewModel.refresh()
+    }
+
+    private fun observeRules() {
+        lifecycleScope.launch {
+            repeatOnLifecycle(Lifecycle.State.STARTED) {
+                viewModel.rulesFlow.collect { rules ->
+                    rulesState.clear()
+                    rulesState.addAll(rules)
+                    val ids = rules.mapTo(HashSet(), AutoTaskRule::id)
+                    selectedIds.value = selectedIds.value.filterTo(linkedSetOf()) { it in ids }
+                }
+            }
+        }
+    }
+
+    private fun filteredRules(): List<AutoTaskRule> {
+        val query = searchQuery.value.trim()
+        if (query.isBlank()) return rulesState.toList()
+        return rulesState.filter { rule ->
+            rule.name.contains(query, ignoreCase = true) ||
+                rule.cron.orEmpty().contains(query, ignoreCase = true) ||
+                rule.lastError.orEmpty().contains(query, ignoreCase = true) ||
+                rule.comment.orEmpty().contains(query, ignoreCase = true)
+        }
+    }
+
+    private fun updateSearchQuery(query: String) {
+        searchQuery.value = query
+        selectedIds.value = emptySet()
+    }
+
+    private fun toggleSelection(rule: AutoTaskRule) {
+        selectedIds.value = selectedIds.value.toMutableSet().apply {
+            if (!add(rule.id)) remove(rule.id)
+        }
+    }
+
+    private fun selectAll() {
+        selectedIds.value = filteredRules().mapTo(linkedSetOf(), AutoTaskRule::id)
+    }
+
+    private fun invertSelection() {
+        val current = selectedIds.value
+        selectedIds.value = filteredRules()
+            .mapNotNullTo(linkedSetOf()) { rule -> rule.id.takeUnless { it in current } }
+    }
+
+    private fun deleteSelected() {
+        val ids = selectedIds.value.toList()
+        if (ids.isEmpty()) return
+        showComposeConfirmDialog(
+            title = getString(R.string.delete),
+            message = getString(R.string.sure_del),
+            positiveText = getString(R.string.ok),
+            negativeText = getString(R.string.cancel),
+            dangerPositive = true,
+            onPositive = {
+                viewModel.delete(ids)
+                selectedIds.value = emptySet()
+            }
+        )
+    }
+
+    private fun confirmDelete(rule: AutoTaskRule) {
+        showComposeConfirmDialog(
+            title = getString(R.string.auto_task_delete),
+            message = rule.name.ifBlank { rule.id },
+            positiveText = getString(R.string.delete),
+            negativeText = getString(R.string.cancel),
+            dangerPositive = true,
+            onPositive = { viewModel.delete(listOf(rule.id)) }
+        )
+    }
+
+    private fun showBatchCronDialog() {
+        showComposeTextInputDialog(
+            title = getString(R.string.auto_task_batch_cron),
+            hint = getString(R.string.auto_task_cron),
+            initialValue = "",
+            positiveText = getString(R.string.ok),
+            negativeText = getString(R.string.cancel),
+            validateInput = { CronSchedule.parse(it.trim()) != null },
+            onPositive = { cron ->
+                if (CronSchedule.parse(cron.trim()) == null) {
+                    toastOnUi(R.string.auto_task_cron_invalid)
+                } else {
+                    viewModel.updateCron(selectedIds.value, cron.trim())
+                    selectedIds.value = emptySet()
+                }
+            }
+        )
+    }
+
+    private fun showTaskLog(rule: AutoTaskRule) {
+        val content = rule.lastLog
+            ?.takeIf { it.isNotBlank() }
+            ?: rule.lastError
+            ?: getString(R.string.auto_task_not_run)
+        showDialogFragment(TextDialog(rule.name.ifBlank { rule.id }, content))
+    }
+
+    private fun openLogin(rule: AutoTaskRule) {
+        if (rule.loginUrl.isNullOrBlank() && rule.loginUi.isNullOrBlank()) {
+            toastOnUi(R.string.source_no_login)
+            return
+        }
+        startActivity<SourceLoginActivity> {
+            val sourceKey = AutoTask.sourceKey(rule.id)
+            putExtra("type", AutoTask.SOURCE_TYPE)
+            putExtra("key", sourceKey)
+            putExtra("taskId", rule.id)
+            putExtra(AutoTask.EXTRA_TASK_ID, rule.id)
+            putExtra(AutoTask.EXTRA_SOURCE_KEY, sourceKey)
+        }
+    }
+
+    private fun pageMenuActions(): List<AppManagementMenuAction> = listOf(
+        AppManagementMenuAction(getString(R.string.import_local)) {
+            importDoc.launch {
+                mode = HandleFileContract.FILE
+                title = getString(R.string.import_auto_task)
+                allowExtensions = arrayOf("json", "txt")
+            }
+        },
+        AppManagementMenuAction(getString(R.string.import_on_line)) {
+            showOnlineImportDialog()
+        },
+        AppManagementMenuAction(getString(R.string.export_all)) {
+            exportRules(rulesState.toList(), "autoTask.json")
+        },
+        AppManagementMenuAction(getString(R.string.log)) {
+            val content = rulesState.joinToString("\n\n") { rule ->
+                val log = rule.lastLog ?: rule.lastError ?: getString(R.string.auto_task_not_run)
+                "${rule.name.ifBlank { rule.id }}\n$log"
+            }.ifBlank { getString(R.string.auto_task_no_task) }
+            showDialogFragment(TextDialog(getString(R.string.log), content))
+        },
+        AppManagementMenuAction(getString(R.string.help)) {
+            showHelp("autoTaskHelp")
+        }
+    )
+
+    private fun showOnlineImportDialog() {
+        showComposeTextInputDialog(
+            title = getString(R.string.import_on_line),
+            hint = "https://...",
+            positiveText = getString(R.string.ok),
+            negativeText = getString(R.string.cancel),
+            validateInput = { it.trim().isAbsUrl() },
+            onPositive = { value ->
+                val url = value.trim()
+                if (url.isAbsUrl()) {
+                    showDialogFragment(ImportAutoTaskDialog(url))
+                } else {
+                    toastOnUi(R.string.wrong_format)
+                }
+            }
+        )
+    }
+
+    private fun exportSelected() {
+        val selected = rulesState.filter { it.id in selectedIds.value }
+        exportRules(selected, "autoTaskSelection.json")
+    }
+
+    private fun exportRules(rules: List<AutoTaskRule>, fileName: String) {
+        if (rules.isEmpty()) {
+            toastOnUi(R.string.auto_task_import_select_none)
+            return
+        }
+        exportResult.launch {
+            mode = HandleFileContract.EXPORT
+            fileData = HandleFileContract.FileData(
+                fileName,
+                io.legado.app.model.AutoTaskImport.exportJson(rules)
+                    .toByteArray(Charsets.UTF_8),
+                "application/json"
+            )
+        }
+    }
+
+    companion object {
+        private const val EXTRA_TASK_ID = "id"
+    }
+}

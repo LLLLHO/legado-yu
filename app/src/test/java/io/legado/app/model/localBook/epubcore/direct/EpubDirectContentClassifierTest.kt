@@ -1,1 +1,377 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJEaXJlY3RDb250ZW50Q2xhc3NpZmllclRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYHNlbWFudGljIHBhZ2VicmVhayBtYXJrZXIgcmVtYWlucyByZWZsb3dhYmxlYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIEVwdWJEaXJlY3RMYXlvdXRNb2RlLlJFRkxPV0FCTEUsCiAgICAgICAgICAgIGNsYXNzaWZ5KCIiIgogICAgICAgICAgICAgICAgPGh0bWwgeG1sbnM6ZXB1Yj0iaHR0cDovL3d3dy5pZHBmLm9yZy8yMDA3L29wcyI+CiAgICAgICAgICAgICAgICA8Ym9keT48cD5SZWFkYWJsZSBjaGFwdGVyIHRleHQuPC9wPjxzcGFuIGVwdWI6dHlwZT0icGFnZWJyZWFrIj4xMjwvc3Bhbj48L2JvZHk+CiAgICAgICAgICAgICAgICA8L2h0bWw+CiAgICAgICAgICAgICIiIi50cmltSW5kZW50KCkpCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG51bWVyaWMgdmlld3BvcnQgYWxvbmUgcmVtYWlucyByZWZsb3dhYmxlYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIEVwdWJEaXJlY3RMYXlvdXRNb2RlLlJFRkxPV0FCTEUsCiAgICAgICAgICAgIGNsYXNzaWZ5KCIiIgogICAgICAgICAgICAgICAgPGh0bWw+PGhlYWQ+PG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPTYwMCxoZWlnaHQ9ODAwIi8+PC9oZWFkPgogICAgICAgICAgICAgICAgPGJvZHk+PHA+JHsiUmVhZGFibGUgcGFyYWdyYXBoLiAiLnJlcGVhdCgyMCl9PC9wPjwvYm9keT48L2h0bWw+CiAgICAgICAgICAgICIiIi50cmltSW5kZW50KCkpCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHNtYWxsIHZpc3VhbCBjYW52YXMgd2l0aCB2aWV3cG9ydCBpcyBmaXhlZCBsYXlvdXRgKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgRXB1YkRpcmVjdExheW91dE1vZGUuRklYRUQsCiAgICAgICAgICAgIGNsYXNzaWZ5KCIiIgogICAgICAgICAgICAgICAgPGh0bWw+PGhlYWQ+PG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPTYwMCxoZWlnaHQ9ODAwIi8+PC9oZWFkPgogICAgICAgICAgICAgICAgPGJvZHk+PHN2ZyB3aWR0aD0iNjAwIiBoZWlnaHQ9IjgwMCI+PHJlY3Qgd2lkdGg9IjYwMCIgaGVpZ2h0PSI4MDAiLz48L3N2Zz48L2JvZHk+PC9odG1sPgogICAgICAgICAgICAiIiIudHJpbUluZGVudCgpKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzaW5nbGUgc3ZnIHZpZXdib3ggaXMgZml4ZWQgZXZlbiB3aXRob3V0IHZpZXdwb3J0IG1ldGFkYXRhYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIEVwdWJEaXJlY3RMYXlvdXRNb2RlLkZJWEVELAogICAgICAgICAgICBjbGFzc2lmeSgiIiI8aHRtbD48Ym9keT48c3ZnIHZpZXdCb3g9IjAgMCA2MDAgODAwIj48cmVjdCB3aWR0aD0iNjAwIiBoZWlnaHQ9IjgwMCIvPjwvc3ZnPjwvYm9keT48L2h0bWw+IiIiKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBpbWFnZSBvbmx5IGNvdmVyIGlzIGEgZml4ZWQgc2luZ2xlIHBhZ2Ugd2l0aG91dCB2aWV3cG9ydCBtZXRhZGF0YWAoKSB7CiAgICAgICAgdmFsIHByb2ZpbGUgPSBhbmFseXplKAogICAgICAgICAgICAiIiI8aHRtbD48Ym9keSBjbGFzcz0iY292ZXIiPjxpbWcgc3JjPSJjb3Zlci5qcGciIGFsdD0iIi8+PC9ib2R5PjwvaHRtbD4iIiIKICAgICAgICApCgogICAgICAgIGFzc2VydEVxdWFscyhFcHViRGlyZWN0TGF5b3V0TW9kZS5GSVhFRCwgcHJvZmlsZS5sYXlvdXRNb2RlKQogICAgICAgIGFzc2VydEVxdWFscyh0cnVlLCBwcm9maWxlLmZ1bGxQYWdlQXJ0d29yaykKICAgICAgICBhc3NlcnRFcXVhbHModHJ1ZSwgcHJvZmlsZS5pbXBsaWNpdFNpbmdsZVBhZ2UpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgaGlkZGVuIGNvdmVyIGhlYWRpbmcgZG9lcyBub3QgdHVybiBzdmcgYXJ0d29yayBpbnRvIHJlZmxvd2FibGUgdGV4dGAoKSB7CiAgICAgICAgdmFsIHByb2ZpbGUgPSBhbmFseXplKAogICAgICAgICAgICAiIiIKICAgICAgICAgICAgICAgIDxodG1sPjxib2R5PgogICAgICAgICAgICAgICAgICA8aDIgc3R5bGU9ImRpc3BsYXk6IG5vbmUiIHRpdGxlPSJDb3ZlciI+Q292ZXI8L2gyPgogICAgICAgICAgICAgICAgICA8ZGl2Pjxzdmcgdmlld0JveD0iMCAwIDU3NjAgNzY4MCI+PGltYWdlIGhyZWY9ImNvdmVyLnBuZyIvPjwvc3ZnPjwvZGl2PgogICAgICAgICAgICAgICAgPC9ib2R5PjwvaHRtbD4KICAgICAgICAgICAgIiIiLnRyaW1JbmRlbnQoKQogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJEaXJlY3RMYXlvdXRNb2RlLkZJWEVELCBwcm9maWxlLmxheW91dE1vZGUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHRydWUsIHByb2ZpbGUuZnVsbFBhZ2VBcnR3b3JrKQogICAgICAgIGFzc2VydEVxdWFscyh0cnVlLCBwcm9maWxlLmltcGxpY2l0U2luZ2xlUGFnZSkKICAgICAgICBhc3NlcnRFcXVhbHMoNTc2MGYsIHByb2ZpbGUudmlld3BvcnRXaWR0aCkKICAgICAgICBhc3NlcnRFcXVhbHMoNzY4MGYsIHByb2ZpbGUudmlld3BvcnRIZWlnaHQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZXhwbGljaXQgcGFja2FnZSBmaXhlZCBsYXlvdXQgaXMgaG9ub3JlZGAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBFcHViRGlyZWN0TGF5b3V0TW9kZS5GSVhFRCwKICAgICAgICAgICAgY2xhc3NpZnkoIjxodG1sPjxib2R5PjxwPlBhZ2U8L3A+PC9ib2R5PjwvaHRtbD4iLCByZW5kaXRpb25MYXlvdXQgPSAicHJlLXBhZ2luYXRlZCIpCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHNwaW5lIHJlZmxvd2FibGUgcHJvcGVydHkgb3ZlcnJpZGVzIHBhY2thZ2UgZml4ZWQgbGF5b3V0IGFuZCBjYW52YXMgaGV1cmlzdGljYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIEVwdWJEaXJlY3RMYXlvdXRNb2RlLlJFRkxPV0FCTEUsCiAgICAgICAgICAgIGNsYXNzaWZ5KAogICAgICAgICAgICAgICAgIiIiCiAgICAgICAgICAgICAgICAgICAgPGh0bWw+PGhlYWQ+PG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPTYwMCxoZWlnaHQ9ODAwIi8+PC9oZWFkPgogICAgICAgICAgICAgICAgICAgIDxib2R5Pjxzdmcgd2lkdGg9IjYwMCIgaGVpZ2h0PSI4MDAiPjwvc3ZnPjwvYm9keT48L2h0bWw+CiAgICAgICAgICAgICAgICAiIiIudHJpbUluZGVudCgpLAogICAgICAgICAgICAgICAgcmVuZGl0aW9uTGF5b3V0ID0gInByZS1wYWdpbmF0ZWQiLAogICAgICAgICAgICAgICAgc3BpbmVQcm9wZXJ0aWVzID0gc2V0T2YoInJlbmRpdGlvbjpsYXlvdXQtcmVmbG93YWJsZSIpCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc2NyaXB0ZWQgcmVmbG93YWJsZSBjb250ZW50IHJlbWFpbnMgcGFnaW5hdGVkYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIEVwdWJEaXJlY3RMYXlvdXRNb2RlLlJFRkxPV0FCTEUsCiAgICAgICAgICAgIGNsYXNzaWZ5KCI8aHRtbD48Ym9keT48cD5RdWl6PC9wPjwvYm9keT48L2h0bWw+Iiwgc3BpbmVQcm9wZXJ0aWVzID0gc2V0T2YoInNjcmlwdGVkIikpCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgRXB1YkRpcmVjdExheW91dE1vZGUuUkVGTE9XQUJMRSwKICAgICAgICAgICAgY2xhc3NpZnkoIjxodG1sPjxib2R5Pjxmb3JtPjxpbnB1dC8+PC9mb3JtPjwvYm9keT48L2h0bWw+IikKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc2NyaXB0ZWQgZml4ZWQgbGF5b3V0IHJlbWFpbnMgYW4gaW50ZXJhY3RpdmUgcGFnZWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBFcHViRGlyZWN0TGF5b3V0TW9kZS5JTlRFUkFDVElWRSwKICAgICAgICAgICAgY2xhc3NpZnkoCiAgICAgICAgICAgICAgICAiPGh0bWw+PGJvZHk+PGJ1dHRvbj5OZXh0PC9idXR0b24+PC9ib2R5PjwvaHRtbD4iLAogICAgICAgICAgICAgICAgcmVuZGl0aW9uTGF5b3V0ID0gInByZS1wYWdpbmF0ZWQiLAogICAgICAgICAgICAgICAgc3BpbmVQcm9wZXJ0aWVzID0gc2V0T2YoInNjcmlwdGVkIikKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBvcmRpbmFyeSBjYW52YXMgYW5kIG1vZGVybiBsYXlvdXQgY3NzIGRvIG5vdCBmb3JjZSBzaW5nbGUgcGFnZSBtb2RlYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIEVwdWJEaXJlY3RMYXlvdXRNb2RlLlJFRkxPV0FCTEUsCiAgICAgICAgICAgIGNsYXNzaWZ5KCIiIjxodG1sPjxoZWFkPjxzdHlsZT4ucm93e2Rpc3BsYXk6ZmxleH0uZ3JpZHtkaXNwbGF5OmdyaWR9PC9zdHlsZT48L2hlYWQ+PGJvZHk+PGNhbnZhcz48L2NhbnZhcz48cD5UZXh0PC9wPjwvYm9keT48L2h0bWw+IiIiKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBkZWNvcmF0aXZlIHRyYW5zZm9ybSBkb2VzIG5vdCBkaXNjYXJkIHJlYWRlciBzdHlsaW5nYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIEVwdWJEaXJlY3RMYXlvdXRNb2RlLlJFRkxPV0FCTEUsCiAgICAgICAgICAgIGNsYXNzaWZ5KCI8aHRtbD48aGVhZD48c3R5bGU+LmFycm93e3RyYW5zZm9ybTpyb3RhdGUoOTBkZWcpfTwvc3R5bGU+PC9oZWFkPjxib2R5PjxwPlRleHQ8L3A+PHNwYW4gY2xhc3M9J2Fycm93Jz4+PC9zcGFuPjwvYm9keT48L2h0bWw+IikKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZGlyZWN0IGltYWdlIGF1ZGlvIGFuZCB2aWRlbyBzcGluZXMgYXJlIG1lZGlhIHBhZ2VzYCgpIHsKICAgICAgICBsaXN0T2YoImltYWdlL2pwZWciLCAiYXVkaW8vbXBlZyIsICJ2aWRlby9tcDQiKS5mb3JFYWNoIHsgbWVkaWFUeXBlIC0+CiAgICAgICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgICAgIG1lZGlhVHlwZSwKICAgICAgICAgICAgICAgIEVwdWJEaXJlY3RMYXlvdXRNb2RlLk1FRElBLAogICAgICAgICAgICAgICAgY2xhc3NpZnkoIiIsIG1lZGlhVHlwZSA9IG1lZGlhVHlwZSkKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBjb21wYWN0IHhodG1sIGF1ZGlvIGFuZCB2aWRlbyBjaGFwdGVycyBhcmUgbWVkaWEgcGFnZXNgKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgRXB1YkRpcmVjdExheW91dE1vZGUuTUVESUEsCiAgICAgICAgICAgIGNsYXNzaWZ5KCI8aHRtbD48Ym9keT48aDE+VHJhY2s8L2gxPjxhdWRpbyBzcmM9J3RyYWNrLm1wMyc+PC9hdWRpbz48L2JvZHk+PC9odG1sPiIpCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgRXB1YkRpcmVjdExheW91dE1vZGUuUkVGTE9XQUJMRSwKICAgICAgICAgICAgY2xhc3NpZnkoIjxodG1sPjxib2R5Pjx2aWRlbyBzcmM9J2NsaXAubXA0Jz48L3ZpZGVvPjxwPiR7IkxvbmcgY29tbWVudGFyeS4gIi5yZXBlYXQoMzApfTwvcD48L2JvZHk+PC9odG1sPiIpCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHB1Ymxpc2hlciBjb250cm9sbGVkIGdlb21ldHJ5IGlzIHB1Ymxpc2hlciBzdHlsZWRgKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgRXB1YkRpcmVjdExheW91dE1vZGUuUFVCTElTSEVSX1NUWUxFRCwKICAgICAgICAgICAgY2xhc3NpZnkoIiIiPGh0bWw+PGhlYWQ+PHN0eWxlPi5zcHJlYWR7cG9zaXRpb246YWJzb2x1dGU7aW5zZXQ6MH08L3N0eWxlPjwvaGVhZD48Ym9keT48ZGl2IGNsYXNzPSJzcHJlYWQiPkxheW91dDwvZGl2PjwvYm9keT48L2h0bWw+IiIiKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBleHRlcm5hbCBwdWJsaXNoZXIgZ2VvbWV0cnkgcGFydGljaXBhdGVzIGluIGNsYXNzaWZpY2F0aW9uYCgpIHsKICAgICAgICB2YWwgcHJvZmlsZSA9IEVwdWJEaXJlY3RDb250ZW50Q2xhc3NpZmllci5hbmFseXplKAogICAgICAgICAgICByZW5kaXRpb25MYXlvdXQgPSBudWxsLAogICAgICAgICAgICBzcGluZVByb3BlcnRpZXMgPSBlbXB0eVNldCgpLAogICAgICAgICAgICBtYW5pZmVzdFByb3BlcnRpZXMgPSBlbXB0eVNldCgpLAogICAgICAgICAgICBtZWRpYVR5cGUgPSAiYXBwbGljYXRpb24veGh0bWwreG1sIiwKICAgICAgICAgICAgc291cmNlSHRtbCA9ICI8aHRtbD48Ym9keT48aGVhZGVyIGNsYXNzPSdjaGFwdGVyLWhlYWRlcic+VGl0bGU8L2hlYWRlcj48cD5UZXh0PC9wPjwvYm9keT48L2h0bWw+IiwKICAgICAgICAgICAgcHVibGlzaGVyQ3NzID0gIi5jaGFwdGVyLWhlYWRlcntwb3NpdGlvbjphYnNvbHV0ZTt0b3A6MDtsZWZ0OjB9IgogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJEaXJlY3RMYXlvdXRNb2RlLlBVQkxJU0hFUl9TVFlMRUQsIHByb2ZpbGUubGF5b3V0TW9kZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwcmludCBvbmx5IGdlb21ldHJ5IGRvZXMgbm90IGNoYW5nZSBzY3JlZW4gbGF5b3V0IGNsYXNzaWZpY2F0aW9uYCgpIHsKICAgICAgICB2YWwgaHRtbCA9ICIiIgogICAgICAgICAgICA8aHRtbD48aGVhZD48c3R5bGU+CiAgICAgICAgICAgICAgQG1lZGlhIHByaW50IHsgLmNoYXB0ZXItaGVhZGVyIHsgcG9zaXRpb246YWJzb2x1dGU7dG9wOjA7bGVmdDowIH0gfQogICAgICAgICAgICA8L3N0eWxlPjwvaGVhZD48Ym9keT48aGVhZGVyIGNsYXNzPSdjaGFwdGVyLWhlYWRlcic+VGl0bGU8L2hlYWRlcj48cD5UZXh0PC9wPjwvYm9keT48L2h0bWw+CiAgICAgICAgIiIiLnRyaW1JbmRlbnQoKQoKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YkRpcmVjdExheW91dE1vZGUuUkVGTE9XQUJMRSwgY2xhc3NpZnkoaHRtbCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBFcHViRGlyZWN0TGF5b3V0TW9kZS5SRUZMT1dBQkxFLAogICAgICAgICAgICBFcHViRGlyZWN0Q29udGVudENsYXNzaWZpZXIuY2xhc3NpZnkoCiAgICAgICAgICAgICAgICByZW5kaXRpb25MYXlvdXQgPSBudWxsLAogICAgICAgICAgICAgICAgc3BpbmVQcm9wZXJ0aWVzID0gZW1wdHlTZXQoKSwKICAgICAgICAgICAgICAgIG1hbmlmZXN0UHJvcGVydGllcyA9IGVtcHR5U2V0KCksCiAgICAgICAgICAgICAgICBtZWRpYVR5cGUgPSAiYXBwbGljYXRpb24veGh0bWwreG1sIiwKICAgICAgICAgICAgICAgIHNvdXJjZUh0bWwgPSAiPGh0bWw+PGJvZHk+PHA+VGV4dDwvcD48L2JvZHk+PC9odG1sPiIsCiAgICAgICAgICAgICAgICBwdWJsaXNoZXJDc3MgPSAiQG1lZGlhIHByaW50ey5wYWdle3Bvc2l0aW9uOmFic29sdXRlO2luc2V0OjB9fSIKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBpbmFjdGl2ZSBzdHlsZSBlbGVtZW50cyBkbyBub3QgY2hhbmdlIHNjcmVlbiBsYXlvdXQgY2xhc3NpZmljYXRpb25gKCkgewogICAgICAgIGxpc3RPZigKICAgICAgICAgICAgIjxzdHlsZSBtZWRpYT0ncHJpbnQnPi5wYWdle3Bvc2l0aW9uOmFic29sdXRlO2luc2V0OjB9PC9zdHlsZT4iLAogICAgICAgICAgICAiPHN0eWxlIG1lZGlhPSdzcGVlY2gnPi5wYWdle3Bvc2l0aW9uOmFic29sdXRlO2luc2V0OjB9PC9zdHlsZT4iLAogICAgICAgICAgICAiPHN0eWxlIG1lZGlhPSd0dic+LnBhZ2V7cG9zaXRpb246YWJzb2x1dGU7aW5zZXQ6MH08L3N0eWxlPiIsCiAgICAgICAgICAgICI8c3R5bGUgZGlzYWJsZWQ9J2Rpc2FibGVkJz4ucGFnZXtwb3NpdGlvbjphYnNvbHV0ZTtpbnNldDowfTwvc3R5bGU+IgogICAgICAgICkuZm9yRWFjaCB7IHN0eWxlIC0+CiAgICAgICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgICAgIHN0eWxlLAogICAgICAgICAgICAgICAgRXB1YkRpcmVjdExheW91dE1vZGUuUkVGTE9XQUJMRSwKICAgICAgICAgICAgICAgIGNsYXNzaWZ5KCI8aHRtbD48aGVhZD4kc3R5bGU8L2hlYWQ+PGJvZHk+PHA+VGV4dDwvcD48L2JvZHk+PC9odG1sPiIpCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc2NyZWVuIGFuZCBub3QgcHJpbnQgbWVkaWEgcmVtYWluIGNsYXNzaWZpY2F0aW9uIGlucHV0c2AoKSB7CiAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAiQG1lZGlhIHNjcmVlbnsucGFnZXtwb3NpdGlvbjphYnNvbHV0ZTtpbnNldDowfX0iLAogICAgICAgICAgICAiQG1lZGlhIG5vdCBwcmludHsucGFnZXtwb3NpdGlvbjphYnNvbHV0ZTtpbnNldDowfX0iLAogICAgICAgICAgICAiQG1lZGlhIChtaW4td2lkdGg6IDFweCl7LnBhZ2V7cG9zaXRpb246YWJzb2x1dGU7aW5zZXQ6MH19IiwKICAgICAgICAgICAgIjxzdHlsZSBtZWRpYT0nbm90IHByaW50Jz4ucGFnZXtwb3NpdGlvbjphYnNvbHV0ZTtpbnNldDowfTwvc3R5bGU+IgogICAgICAgICkuZm9yRWFjaCB7IHB1Ymxpc2hlckNzcyAtPgogICAgICAgICAgICB2YWwgaHRtbCA9IGlmIChwdWJsaXNoZXJDc3Muc3RhcnRzV2l0aCgiPHN0eWxlIikpIHsKICAgICAgICAgICAgICAgICI8aHRtbD48aGVhZD4kcHVibGlzaGVyQ3NzPC9oZWFkPjxib2R5PjxwPlRleHQ8L3A+PC9ib2R5PjwvaHRtbD4iCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAiPGh0bWw+PGJvZHk+PHA+VGV4dDwvcD48L2JvZHk+PC9odG1sPiIKICAgICAgICAgICAgfQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgICAgICBwdWJsaXNoZXJDc3MsCiAgICAgICAgICAgICAgICBFcHViRGlyZWN0TGF5b3V0TW9kZS5QVUJMSVNIRVJfU1RZTEVELAogICAgICAgICAgICAgICAgRXB1YkRpcmVjdENvbnRlbnRDbGFzc2lmaWVyLmNsYXNzaWZ5KAogICAgICAgICAgICAgICAgICAgIHJlbmRpdGlvbkxheW91dCA9IG51bGwsCiAgICAgICAgICAgICAgICAgICAgc3BpbmVQcm9wZXJ0aWVzID0gZW1wdHlTZXQoKSwKICAgICAgICAgICAgICAgICAgICBtYW5pZmVzdFByb3BlcnRpZXMgPSBlbXB0eVNldCgpLAogICAgICAgICAgICAgICAgICAgIG1lZGlhVHlwZSA9ICJhcHBsaWNhdGlvbi94aHRtbCt4bWwiLAogICAgICAgICAgICAgICAgICAgIHNvdXJjZUh0bWwgPSBodG1sLAogICAgICAgICAgICAgICAgICAgIHB1Ymxpc2hlckNzcyA9IHB1Ymxpc2hlckNzcy50YWtlVW5sZXNzIHsgaXQuc3RhcnRzV2l0aCgiPHN0eWxlIikgfS5vckVtcHR5KCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzaG9ydCBzZW1hbnRpYyBub3RpY2UgcHJlc2VydmVzIHB1Ymxpc2hlciBzdHlsaW5nYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIEVwdWJEaXJlY3RMYXlvdXRNb2RlLlBVQkxJU0hFUl9TVFlMRUQsCiAgICAgICAgICAgIGNsYXNzaWZ5KCIiIjxodG1sPjxib2R5PjxzZWN0aW9uIGNsYXNzPSJjb3B5cmlnaHQtY2FyZCI+PHA+Q29weXJpZ2h0IDIwMjY8L3A+PHA+QWxsIHJpZ2h0cyByZXNlcnZlZC48L3A+PC9zZWN0aW9uPjwvYm9keT48L2h0bWw+IiIiKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBvcmRpbmFyeSBzaW5nbGUgd3JhcHBlciByZW1haW5zIHJlZmxvd2FibGVgKCkgewogICAgICAgIHZhbCBwcm9maWxlID0gYW5hbHl6ZSgKICAgICAgICAgICAgIiIiPGh0bWw+PGJvZHk+PHNlY3Rpb24gY2xhc3M9ImNoYXB0ZXIiPjxwPkZpcnN0IHBhcmFncmFwaC48L3A+PHA+U2Vjb25kIHBhcmFncmFwaC48L3A+PC9zZWN0aW9uPjwvYm9keT48L2h0bWw+IiIiCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YkRpcmVjdExheW91dE1vZGUuUkVGTE9XQUJMRSwgcHJvZmlsZS5sYXlvdXRNb2RlKQogICAgICAgIGFzc2VydEVxdWFscyhmYWxzZSwgcHJvZmlsZS5pbXBsaWNpdFNpbmdsZVBhZ2UpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdmlld3BvcnQgdGl0bGUgYXJ0d29yayBpcyB0cmVhdGVkIGFzIGEgc2luZ2xlIGZpeGVkIHBhZ2VgKCkgewogICAgICAgIHZhbCBwcm9maWxlID0gYW5hbHl6ZSgKICAgICAgICAgICAgIiIiCiAgICAgICAgICAgICAgICA8aHRtbD48aGVhZD48bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9NjAwLGhlaWdodD04MDAiLz48L2hlYWQ+CiAgICAgICAgICAgICAgICA8Ym9keSBjbGFzcz0idGl0bGUtcGFnZSI+PGgxPlZvbHVtZSBPbmU8L2gxPjxpbWcgc3JjPSJjb3Zlci5qcGciLz48L2JvZHk+PC9odG1sPgogICAgICAgICAgICAiIiIudHJpbUluZGVudCgpCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YkRpcmVjdExheW91dE1vZGUuRklYRUQsIHByb2ZpbGUubGF5b3V0TW9kZSkKICAgICAgICBhc3NlcnRFcXVhbHModHJ1ZSwgcHJvZmlsZS5pbXBsaWNpdFNpbmdsZVBhZ2UpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYmFja2dyb3VuZCBhcnR3b3JrIHdyYXBwZXIgaXMgYW4gaW1wbGljaXQgc2luZ2xlIHBhZ2VgKCkgewogICAgICAgIHZhbCBwcm9maWxlID0gYW5hbHl6ZSgKICAgICAgICAgICAgIiIiCiAgICAgICAgICAgICAgICA8aHRtbD48aGVhZD48bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9NjAwLGhlaWdodD04MDAiLz48L2hlYWQ+CiAgICAgICAgICAgICAgICA8Ym9keSBjbGFzcz0iY292ZXIiIHN0eWxlPSJiYWNrZ3JvdW5kLWltYWdlOnVybCgnY292ZXIuanBnJykiPgogICAgICAgICAgICAgICAgICA8ZGl2IGNsYXNzPSJpbnRybyI+PHN2ZyB2aWV3Qm94PSIwIDAgNjAwIDgwMCI+PC9zdmc+PC9kaXY+CiAgICAgICAgICAgICAgICA8L2JvZHk+PC9odG1sPgogICAgICAgICAgICAiIiIudHJpbUluZGVudCgpCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YkRpcmVjdExheW91dE1vZGUuRklYRUQsIHByb2ZpbGUubGF5b3V0TW9kZSkKICAgICAgICBhc3NlcnRFcXVhbHModHJ1ZSwgcHJvZmlsZS5pbXBsaWNpdFNpbmdsZVBhZ2UpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcHVibGlzaGVyIHBhZ2UgYmFja2dyb3VuZHMgYXJlIGtlcHQgc2VwYXJhdGUgZnJvbSBvcmRpbmFyeSByZWFkZXIgYmFja2dyb3VuZHNgKCkgewogICAgICAgIHZhbCBpbmxpbmUgPSBhbmFseXplKAogICAgICAgICAgICAiIiI8aHRtbD48Ym9keSBzdHlsZT0iYmFja2dyb3VuZDojMTExIHVybCgncGFwZXIuanBnJykgcmVwZWF0Ij48cD5UZXh0PC9wPjwvYm9keT48L2h0bWw+IiIiCiAgICAgICAgKQogICAgICAgIHZhbCBleHRlcm5hbCA9IEVwdWJEaXJlY3RDb250ZW50Q2xhc3NpZmllci5hbmFseXplKAogICAgICAgICAgICByZW5kaXRpb25MYXlvdXQgPSBudWxsLAogICAgICAgICAgICBzcGluZVByb3BlcnRpZXMgPSBlbXB0eVNldCgpLAogICAgICAgICAgICBtYW5pZmVzdFByb3BlcnRpZXMgPSBlbXB0eVNldCgpLAogICAgICAgICAgICBtZWRpYVR5cGUgPSAiYXBwbGljYXRpb24veGh0bWwreG1sIiwKICAgICAgICAgICAgc291cmNlSHRtbCA9ICI8aHRtbD48Ym9keT48cD5UZXh0PC9wPjwvYm9keT48L2h0bWw+IiwKICAgICAgICAgICAgcHVibGlzaGVyQ3NzID0gIi5jaGFwdGVye2JhY2tncm91bmQtaW1hZ2U6bGluZWFyLWdyYWRpZW50KCNmZmYsI2VlZSl9IgogICAgICAgICkKICAgICAgICB2YWwgb3JkaW5hcnkgPSBhbmFseXplKCI8aHRtbD48Ym9keT48cD5UZXh0PC9wPjwvYm9keT48L2h0bWw+IikKCiAgICAgICAgYXNzZXJ0RXF1YWxzKHRydWUsIGlubGluZS5wdWJsaXNoZXJQYWdlQmFja2dyb3VuZCkKICAgICAgICBhc3NlcnRFcXVhbHModHJ1ZSwgZXh0ZXJuYWwucHVibGlzaGVyUGFnZUJhY2tncm91bmQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGZhbHNlLCBvcmRpbmFyeS5wdWJsaXNoZXJQYWdlQmFja2dyb3VuZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBkdW9rYW4gbXVsdGkgY2VsbCBnYWxsZXJ5IGlzIGludGVyYWN0aXZlYCgpIHsKICAgICAgICB2YWwgaHRtbCA9ICIiIjxodG1sPjxib2R5PjxkaXYgY2xhc3M9ImR1b2thbi1pbWFnZS1nYWxsZXJ5Ij48ZGl2IGNsYXNzPSJkdW9rYW4taW1hZ2UtZ2FsbGVyeS1jZWxsIj48aW1nIHNyYz0iMS5qcGciLz48L2Rpdj48ZGl2IGNsYXNzPSJkdW9rYW4taW1hZ2UtZ2FsbGVyeS1jZWxsIj48aW1nIHNyYz0iMi5qcGciLz48L2Rpdj48L2Rpdj48L2JvZHk+PC9odG1sPiIiIgogICAgICAgIHZhbCBwcm9maWxlID0gRXB1YkRpcmVjdENvbnRlbnRDbGFzc2lmaWVyLmFuYWx5emUoCiAgICAgICAgICAgIHJlbmRpdGlvbkxheW91dCA9IG51bGwsCiAgICAgICAgICAgIHNwaW5lUHJvcGVydGllcyA9IGVtcHR5U2V0KCksCiAgICAgICAgICAgIG1hbmlmZXN0UHJvcGVydGllcyA9IGVtcHR5U2V0KCksCiAgICAgICAgICAgIG1lZGlhVHlwZSA9ICJhcHBsaWNhdGlvbi94aHRtbCt4bWwiLAogICAgICAgICAgICBzb3VyY2VIdG1sID0gaHRtbAogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJEaXJlY3RMYXlvdXRNb2RlLklOVEVSQUNUSVZFLCBwcm9maWxlLmxheW91dE1vZGUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHRydWUsIHByb2ZpbGUuZHVva2FuR2FsbGVyeSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwcm9maWxlIGV4dHJhY3RzIHN2ZyB2aWV3cG9ydCBhbmQgYXJ0d29yayBmbGFnc2AoKSB7CiAgICAgICAgdmFsIHByb2ZpbGUgPSBFcHViRGlyZWN0Q29udGVudENsYXNzaWZpZXIuYW5hbHl6ZSgKICAgICAgICAgICAgcmVuZGl0aW9uTGF5b3V0ID0gInByZS1wYWdpbmF0ZWQiLAogICAgICAgICAgICBzcGluZVByb3BlcnRpZXMgPSBlbXB0eVNldCgpLAogICAgICAgICAgICBtYW5pZmVzdFByb3BlcnRpZXMgPSBlbXB0eVNldCgpLAogICAgICAgICAgICBtZWRpYVR5cGUgPSAiYXBwbGljYXRpb24veGh0bWwreG1sIiwKICAgICAgICAgICAgc291cmNlSHRtbCA9ICIiIjxodG1sPjxib2R5Pjxzdmcgdmlld0JveD0iMCAwIDcyMCAxMjgwIj48aW1hZ2UgaHJlZj0icGFnZS5qcGciLz48L3N2Zz48L2JvZHk+PC9odG1sPiIiIgogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJEaXJlY3RMYXlvdXRNb2RlLkZJWEVELCBwcm9maWxlLmxheW91dE1vZGUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDcyMGYsIHByb2ZpbGUudmlld3BvcnRXaWR0aCkKICAgICAgICBhc3NlcnRFcXVhbHMoMTI4MGYsIHByb2ZpbGUudmlld3BvcnRIZWlnaHQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHRydWUsIHByb2ZpbGUuZnVsbFBhZ2VBcnR3b3JrKQogICAgICAgIGFzc2VydEVxdWFscyh0cnVlLCBwcm9maWxlLmltcGxpY2l0U2luZ2xlUGFnZSkKICAgICAgICBhc3NlcnRFcXVhbHMoZmFsc2UsIHByb2ZpbGUuZHVva2FuR2FsbGVyeSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjbGFzc2lmeSgKICAgICAgICBodG1sOiBTdHJpbmcsCiAgICAgICAgcmVuZGl0aW9uTGF5b3V0OiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBzcGluZVByb3BlcnRpZXM6IFNldDxTdHJpbmc+ID0gZW1wdHlTZXQoKSwKICAgICAgICBtYW5pZmVzdFByb3BlcnRpZXM6IFNldDxTdHJpbmc+ID0gZW1wdHlTZXQoKSwKICAgICAgICBtZWRpYVR5cGU6IFN0cmluZz8gPSAiYXBwbGljYXRpb24veGh0bWwreG1sIgogICAgKTogRXB1YkRpcmVjdExheW91dE1vZGUgewogICAgICAgIHJldHVybiBFcHViRGlyZWN0Q29udGVudENsYXNzaWZpZXIuY2xhc3NpZnkoCiAgICAgICAgICAgIHJlbmRpdGlvbkxheW91dCA9IHJlbmRpdGlvbkxheW91dCwKICAgICAgICAgICAgc3BpbmVQcm9wZXJ0aWVzID0gc3BpbmVQcm9wZXJ0aWVzLAogICAgICAgICAgICBtYW5pZmVzdFByb3BlcnRpZXMgPSBtYW5pZmVzdFByb3BlcnRpZXMsCiAgICAgICAgICAgIG1lZGlhVHlwZSA9IG1lZGlhVHlwZSwKICAgICAgICAgICAgc291cmNlSHRtbCA9IGh0bWwKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYW5hbHl6ZShodG1sOiBTdHJpbmcpOiBFcHViRGlyZWN0Q29udGVudENsYXNzaWZpZXIuUHJvZmlsZSB7CiAgICAgICAgcmV0dXJuIEVwdWJEaXJlY3RDb250ZW50Q2xhc3NpZmllci5hbmFseXplKAogICAgICAgICAgICByZW5kaXRpb25MYXlvdXQgPSBudWxsLAogICAgICAgICAgICBzcGluZVByb3BlcnRpZXMgPSBlbXB0eVNldCgpLAogICAgICAgICAgICBtYW5pZmVzdFByb3BlcnRpZXMgPSBlbXB0eVNldCgpLAogICAgICAgICAgICBtZWRpYVR5cGUgPSAiYXBwbGljYXRpb24veGh0bWwreG1sIiwKICAgICAgICAgICAgc291cmNlSHRtbCA9IGh0bWwKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.direct
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class EpubDirectContentClassifierTest {
+
+    @Test
+    fun `semantic pagebreak marker remains reflowable`() {
+        assertEquals(
+            EpubDirectLayoutMode.REFLOWABLE,
+            classify("""
+                <html xmlns:epub="http://www.idpf.org/2007/ops">
+                <body><p>Readable chapter text.</p><span epub:type="pagebreak">12</span></body>
+                </html>
+            """.trimIndent())
+        )
+    }
+
+    @Test
+    fun `numeric viewport alone remains reflowable`() {
+        assertEquals(
+            EpubDirectLayoutMode.REFLOWABLE,
+            classify("""
+                <html><head><meta name="viewport" content="width=600,height=800"/></head>
+                <body><p>${"Readable paragraph. ".repeat(20)}</p></body></html>
+            """.trimIndent())
+        )
+    }
+
+    @Test
+    fun `small visual canvas with viewport is fixed layout`() {
+        assertEquals(
+            EpubDirectLayoutMode.FIXED,
+            classify("""
+                <html><head><meta name="viewport" content="width=600,height=800"/></head>
+                <body><svg width="600" height="800"><rect width="600" height="800"/></svg></body></html>
+            """.trimIndent())
+        )
+    }
+
+    @Test
+    fun `single svg viewbox is fixed even without viewport metadata`() {
+        assertEquals(
+            EpubDirectLayoutMode.FIXED,
+            classify("""<html><body><svg viewBox="0 0 600 800"><rect width="600" height="800"/></svg></body></html>""")
+        )
+    }
+
+    @Test
+    fun `image only cover is a fixed single page without viewport metadata`() {
+        val profile = analyze(
+            """<html><body class="cover"><img src="cover.jpg" alt=""/></body></html>"""
+        )
+
+        assertEquals(EpubDirectLayoutMode.FIXED, profile.layoutMode)
+        assertEquals(true, profile.fullPageArtwork)
+        assertEquals(true, profile.implicitSinglePage)
+    }
+
+    @Test
+    fun `hidden cover heading does not turn svg artwork into reflowable text`() {
+        val profile = analyze(
+            """
+                <html><body>
+                  <h2 style="display: none" title="Cover">Cover</h2>
+                  <div><svg viewBox="0 0 5760 7680"><image href="cover.png"/></svg></div>
+                </body></html>
+            """.trimIndent()
+        )
+
+        assertEquals(EpubDirectLayoutMode.FIXED, profile.layoutMode)
+        assertEquals(true, profile.fullPageArtwork)
+        assertEquals(true, profile.implicitSinglePage)
+        assertEquals(5760f, profile.viewportWidth)
+        assertEquals(7680f, profile.viewportHeight)
+    }
+
+    @Test
+    fun `explicit package fixed layout is honored`() {
+        assertEquals(
+            EpubDirectLayoutMode.FIXED,
+            classify("<html><body><p>Page</p></body></html>", renditionLayout = "pre-paginated")
+        )
+    }
+
+    @Test
+    fun `spine reflowable property overrides package fixed layout and canvas heuristic`() {
+        assertEquals(
+            EpubDirectLayoutMode.REFLOWABLE,
+            classify(
+                """
+                    <html><head><meta name="viewport" content="width=600,height=800"/></head>
+                    <body><svg width="600" height="800"></svg></body></html>
+                """.trimIndent(),
+                renditionLayout = "pre-paginated",
+                spineProperties = setOf("rendition:layout-reflowable")
+            )
+        )
+    }
+
+    @Test
+    fun `scripted reflowable content remains paginated`() {
+        assertEquals(
+            EpubDirectLayoutMode.REFLOWABLE,
+            classify("<html><body><p>Quiz</p></body></html>", spineProperties = setOf("scripted"))
+        )
+        assertEquals(
+            EpubDirectLayoutMode.REFLOWABLE,
+            classify("<html><body><form><input/></form></body></html>")
+        )
+    }
+
+    @Test
+    fun `scripted fixed layout remains an interactive page`() {
+        assertEquals(
+            EpubDirectLayoutMode.INTERACTIVE,
+            classify(
+                "<html><body><button>Next</button></body></html>",
+                renditionLayout = "pre-paginated",
+                spineProperties = setOf("scripted")
+            )
+        )
+    }
+
+    @Test
+    fun `ordinary canvas and modern layout css do not force single page mode`() {
+        assertEquals(
+            EpubDirectLayoutMode.REFLOWABLE,
+            classify("""<html><head><style>.row{display:flex}.grid{display:grid}</style></head><body><canvas></canvas><p>Text</p></body></html>""")
+        )
+    }
+
+    @Test
+    fun `decorative transform does not discard reader styling`() {
+        assertEquals(
+            EpubDirectLayoutMode.REFLOWABLE,
+            classify("<html><head><style>.arrow{transform:rotate(90deg)}</style></head><body><p>Text</p><span class='arrow'>></span></body></html>")
+        )
+    }
+
+    @Test
+    fun `direct image audio and video spines are media pages`() {
+        listOf("image/jpeg", "audio/mpeg", "video/mp4").forEach { mediaType ->
+            assertEquals(
+                mediaType,
+                EpubDirectLayoutMode.MEDIA,
+                classify("", mediaType = mediaType)
+            )
+        }
+    }
+
+    @Test
+    fun `compact xhtml audio and video chapters are media pages`() {
+        assertEquals(
+            EpubDirectLayoutMode.MEDIA,
+            classify("<html><body><h1>Track</h1><audio src='track.mp3'></audio></body></html>")
+        )
+        assertEquals(
+            EpubDirectLayoutMode.REFLOWABLE,
+            classify("<html><body><video src='clip.mp4'></video><p>${"Long commentary. ".repeat(30)}</p></body></html>")
+        )
+    }
+
+    @Test
+    fun `publisher controlled geometry is publisher styled`() {
+        assertEquals(
+            EpubDirectLayoutMode.PUBLISHER_STYLED,
+            classify("""<html><head><style>.spread{position:absolute;inset:0}</style></head><body><div class="spread">Layout</div></body></html>""")
+        )
+    }
+
+    @Test
+    fun `external publisher geometry participates in classification`() {
+        val profile = EpubDirectContentClassifier.analyze(
+            renditionLayout = null,
+            spineProperties = emptySet(),
+            manifestProperties = emptySet(),
+            mediaType = "application/xhtml+xml",
+            sourceHtml = "<html><body><header class='chapter-header'>Title</header><p>Text</p></body></html>",
+            publisherCss = ".chapter-header{position:absolute;top:0;left:0}"
+        )
+
+        assertEquals(EpubDirectLayoutMode.PUBLISHER_STYLED, profile.layoutMode)
+    }
+
+    @Test
+    fun `print only geometry does not change screen layout classification`() {
+        val html = """
+            <html><head><style>
+              @media print { .chapter-header { position:absolute;top:0;left:0 } }
+            </style></head><body><header class='chapter-header'>Title</header><p>Text</p></body></html>
+        """.trimIndent()
+
+        assertEquals(EpubDirectLayoutMode.REFLOWABLE, classify(html))
+        assertEquals(
+            EpubDirectLayoutMode.REFLOWABLE,
+            EpubDirectContentClassifier.classify(
+                renditionLayout = null,
+                spineProperties = emptySet(),
+                manifestProperties = emptySet(),
+                mediaType = "application/xhtml+xml",
+                sourceHtml = "<html><body><p>Text</p></body></html>",
+                publisherCss = "@media print{.page{position:absolute;inset:0}}"
+            )
+        )
+    }
+
+    @Test
+    fun `inactive style elements do not change screen layout classification`() {
+        listOf(
+            "<style media='print'>.page{position:absolute;inset:0}</style>",
+            "<style media='speech'>.page{position:absolute;inset:0}</style>",
+            "<style media='tv'>.page{position:absolute;inset:0}</style>",
+            "<style disabled='disabled'>.page{position:absolute;inset:0}</style>"
+        ).forEach { style ->
+            assertEquals(
+                style,
+                EpubDirectLayoutMode.REFLOWABLE,
+                classify("<html><head>$style</head><body><p>Text</p></body></html>")
+            )
+        }
+    }
+
+    @Test
+    fun `screen and not print media remain classification inputs`() {
+        listOf(
+            "@media screen{.page{position:absolute;inset:0}}",
+            "@media not print{.page{position:absolute;inset:0}}",
+            "@media (min-width: 1px){.page{position:absolute;inset:0}}",
+            "<style media='not print'>.page{position:absolute;inset:0}</style>"
+        ).forEach { publisherCss ->
+            val html = if (publisherCss.startsWith("<style")) {
+                "<html><head>$publisherCss</head><body><p>Text</p></body></html>"
+            } else {
+                "<html><body><p>Text</p></body></html>"
+            }
+            assertEquals(
+                publisherCss,
+                EpubDirectLayoutMode.PUBLISHER_STYLED,
+                EpubDirectContentClassifier.classify(
+                    renditionLayout = null,
+                    spineProperties = emptySet(),
+                    manifestProperties = emptySet(),
+                    mediaType = "application/xhtml+xml",
+                    sourceHtml = html,
+                    publisherCss = publisherCss.takeUnless { it.startsWith("<style") }.orEmpty()
+                )
+            )
+        }
+    }
+
+    @Test
+    fun `short semantic notice preserves publisher styling`() {
+        assertEquals(
+            EpubDirectLayoutMode.PUBLISHER_STYLED,
+            classify("""<html><body><section class="copyright-card"><p>Copyright 2026</p><p>All rights reserved.</p></section></body></html>""")
+        )
+    }
+
+    @Test
+    fun `ordinary single wrapper remains reflowable`() {
+        val profile = analyze(
+            """<html><body><section class="chapter"><p>First paragraph.</p><p>Second paragraph.</p></section></body></html>"""
+        )
+
+        assertEquals(EpubDirectLayoutMode.REFLOWABLE, profile.layoutMode)
+        assertEquals(false, profile.implicitSinglePage)
+    }
+
+    @Test
+    fun `viewport title artwork is treated as a single fixed page`() {
+        val profile = analyze(
+            """
+                <html><head><meta name="viewport" content="width=600,height=800"/></head>
+                <body class="title-page"><h1>Volume One</h1><img src="cover.jpg"/></body></html>
+            """.trimIndent()
+        )
+
+        assertEquals(EpubDirectLayoutMode.FIXED, profile.layoutMode)
+        assertEquals(true, profile.implicitSinglePage)
+    }
+
+    @Test
+    fun `background artwork wrapper is an implicit single page`() {
+        val profile = analyze(
+            """
+                <html><head><meta name="viewport" content="width=600,height=800"/></head>
+                <body class="cover" style="background-image:url('cover.jpg')">
+                  <div class="intro"><svg viewBox="0 0 600 800"></svg></div>
+                </body></html>
+            """.trimIndent()
+        )
+
+        assertEquals(EpubDirectLayoutMode.FIXED, profile.layoutMode)
+        assertEquals(true, profile.implicitSinglePage)
+    }
+
+    @Test
+    fun `publisher page backgrounds are kept separate from ordinary reader backgrounds`() {
+        val inline = analyze(
+            """<html><body style="background:#111 url('paper.jpg') repeat"><p>Text</p></body></html>"""
+        )
+        val external = EpubDirectContentClassifier.analyze(
+            renditionLayout = null,
+            spineProperties = emptySet(),
+            manifestProperties = emptySet(),
+            mediaType = "application/xhtml+xml",
+            sourceHtml = "<html><body><p>Text</p></body></html>",
+            publisherCss = ".chapter{background-image:linear-gradient(#fff,#eee)}"
+        )
+        val ordinary = analyze("<html><body><p>Text</p></body></html>")
+
+        assertEquals(true, inline.publisherPageBackground)
+        assertEquals(true, external.publisherPageBackground)
+        assertEquals(false, ordinary.publisherPageBackground)
+    }
+
+    @Test
+    fun `duokan multi cell gallery is interactive`() {
+        val html = """<html><body><div class="duokan-image-gallery"><div class="duokan-image-gallery-cell"><img src="1.jpg"/></div><div class="duokan-image-gallery-cell"><img src="2.jpg"/></div></div></body></html>"""
+        val profile = EpubDirectContentClassifier.analyze(
+            renditionLayout = null,
+            spineProperties = emptySet(),
+            manifestProperties = emptySet(),
+            mediaType = "application/xhtml+xml",
+            sourceHtml = html
+        )
+
+        assertEquals(EpubDirectLayoutMode.INTERACTIVE, profile.layoutMode)
+        assertEquals(true, profile.duokanGallery)
+    }
+
+    @Test
+    fun `profile extracts svg viewport and artwork flags`() {
+        val profile = EpubDirectContentClassifier.analyze(
+            renditionLayout = "pre-paginated",
+            spineProperties = emptySet(),
+            manifestProperties = emptySet(),
+            mediaType = "application/xhtml+xml",
+            sourceHtml = """<html><body><svg viewBox="0 0 720 1280"><image href="page.jpg"/></svg></body></html>"""
+        )
+
+        assertEquals(EpubDirectLayoutMode.FIXED, profile.layoutMode)
+        assertEquals(720f, profile.viewportWidth)
+        assertEquals(1280f, profile.viewportHeight)
+        assertEquals(true, profile.fullPageArtwork)
+        assertEquals(true, profile.implicitSinglePage)
+        assertEquals(false, profile.duokanGallery)
+    }
+
+    private fun classify(
+        html: String,
+        renditionLayout: String? = null,
+        spineProperties: Set<String> = emptySet(),
+        manifestProperties: Set<String> = emptySet(),
+        mediaType: String? = "application/xhtml+xml"
+    ): EpubDirectLayoutMode {
+        return EpubDirectContentClassifier.classify(
+            renditionLayout = renditionLayout,
+            spineProperties = spineProperties,
+            manifestProperties = manifestProperties,
+            mediaType = mediaType,
+            sourceHtml = html
+        )
+    }
+
+    private fun analyze(html: String): EpubDirectContentClassifier.Profile {
+        return EpubDirectContentClassifier.analyze(
+            renditionLayout = null,
+            spineProperties = emptySet(),
+            manifestProperties = emptySet(),
+            mediaType = "application/xhtml+xml",
+            sourceHtml = html
+        )
+    }
+}

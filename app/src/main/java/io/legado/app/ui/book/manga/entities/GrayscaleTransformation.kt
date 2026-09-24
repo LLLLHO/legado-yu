@@ -1,1 +1,57 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3JNYXRyaXgKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3JNYXRyaXhDb2xvckZpbHRlcgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYWludAppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLmxvYWQuZW5naW5lLmJpdG1hcF9yZWN5Y2xlLkJpdG1hcFBvb2wKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLnJlc291cmNlLmJpdG1hcC5CaXRtYXBUcmFuc2Zvcm1hdGlvbgppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5TdGFuZGFyZENoYXJzZXRzCmltcG9ydCBqYXZhLnNlY3VyaXR5Lk1lc3NhZ2VEaWdlc3QKCmNsYXNzIEdyYXlzY2FsZVRyYW5zZm9ybWF0aW9uIDogQml0bWFwVHJhbnNmb3JtYXRpb24oKSB7CiAgICBwcml2YXRlIHZhbCBJRCA9ICJpby5sZWdhZG8uYXBwLm1vZGVsLkdyYXlzY2FsZVRyYW5zZm9ybWF0aW9uIgoKICAgIHByaXZhdGUgdmFsIElEX0JZVEVTID0gSUQudG9CeXRlQXJyYXkoU3RhbmRhcmRDaGFyc2V0cy5VVEZfOCkKCiAgICBvdmVycmlkZSBmdW4gdHJhbnNmb3JtKAogICAgICAgIHBvb2w6IEJpdG1hcFBvb2wsCiAgICAgICAgdG9UcmFuc2Zvcm06IEJpdG1hcCwKICAgICAgICBvdXRXaWR0aDogSW50LAogICAgICAgIG91dEhlaWdodDogSW50LAogICAgKTogQml0bWFwIHsKICAgICAgICB2YWwgcmVzdWx0Qml0bWFwID0gcG9vbC5nZXQob3V0V2lkdGgsIG91dEhlaWdodCwgQml0bWFwLkNvbmZpZy5BUkdCXzg4ODgpCgogICAgICAgIHZhbCBjYW52YXMgPSBDYW52YXMocmVzdWx0Qml0bWFwKQogICAgICAgIHZhbCBwYWludCA9IFBhaW50KCkKCiAgICAgICAgdmFsIG1hdHJpeCA9IENvbG9yTWF0cml4KAogICAgICAgICAgICBmbG9hdEFycmF5T2YoCiAgICAgICAgICAgICAgICAwLjI5OWYsIDAuNTg3ZiwgMC4xMTRmLCAwZiwgMGYsCiAgICAgICAgICAgICAgICAwLjI5OWYsIDAuNTg3ZiwgMC4xMTRmLCAwZiwgMGYsCiAgICAgICAgICAgICAgICAwLjI5OWYsIDAuNTg3ZiwgMC4xMTRmLCAwZiwgMGYsCiAgICAgICAgICAgICAgICAwZiwgMGYsIDBmLCAxZiwgMGYKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICB2YWwgZmlsdGVyID0gQ29sb3JNYXRyaXhDb2xvckZpbHRlcihtYXRyaXgpCiAgICAgICAgcGFpbnQuY29sb3JGaWx0ZXIgPSBmaWx0ZXIKICAgICAgICBjYW52YXMuZHJhd0JpdG1hcCh0b1RyYW5zZm9ybSwgMGYsIDBmLCBwYWludCkKICAgICAgICByZXR1cm4gcmVzdWx0Qml0bWFwCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHVwZGF0ZURpc2tDYWNoZUtleShtZXNzYWdlRGlnZXN0OiBNZXNzYWdlRGlnZXN0KSB7CiAgICAgICAgbWVzc2FnZURpZ2VzdC51cGRhdGUoSURfQllURVMpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGVxdWFscyhvdGhlcjogQW55Pyk6IEJvb2xlYW4gewogICAgICAgIGlmICh0aGlzID09PSBvdGhlcikgcmV0dXJuIHRydWUKICAgICAgICBpZiAoamF2YUNsYXNzICE9IG90aGVyPy5qYXZhQ2xhc3MpIHJldHVybiBmYWxzZQogICAgICAgIG90aGVyIGFzIEdyYXlzY2FsZVRyYW5zZm9ybWF0aW9uCiAgICAgICAgcmV0dXJuIElEID09IG90aGVyLklECiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGhhc2hDb2RlKCk6IEludCB7CiAgICAgICAgcmV0dXJuIElELmhhc2hDb2RlKCkKICAgIH0KfQo=
+package io.legado.app.ui.book.manga.entities
+
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.graphics.ColorMatrix
+import android.graphics.ColorMatrixColorFilter
+import android.graphics.Paint
+import com.bumptech.glide.load.engine.bitmap_recycle.BitmapPool
+import com.bumptech.glide.load.resource.bitmap.BitmapTransformation
+import java.nio.charset.StandardCharsets
+import java.security.MessageDigest
+
+class GrayscaleTransformation : BitmapTransformation() {
+    private val ID = "io.legado.app.model.GrayscaleTransformation"
+
+    private val ID_BYTES = ID.toByteArray(StandardCharsets.UTF_8)
+
+    override fun transform(
+        pool: BitmapPool,
+        toTransform: Bitmap,
+        outWidth: Int,
+        outHeight: Int,
+    ): Bitmap {
+        val resultBitmap = pool.get(outWidth, outHeight, Bitmap.Config.ARGB_8888)
+
+        val canvas = Canvas(resultBitmap)
+        val paint = Paint()
+
+        val matrix = ColorMatrix(
+            floatArrayOf(
+                0.299f, 0.587f, 0.114f, 0f, 0f,
+                0.299f, 0.587f, 0.114f, 0f, 0f,
+                0.299f, 0.587f, 0.114f, 0f, 0f,
+                0f, 0f, 0f, 1f, 0f
+            )
+        )
+        val filter = ColorMatrixColorFilter(matrix)
+        paint.colorFilter = filter
+        canvas.drawBitmap(toTransform, 0f, 0f, paint)
+        return resultBitmap
+    }
+
+    override fun updateDiskCacheKey(messageDigest: MessageDigest) {
+        messageDigest.update(ID_BYTES)
+    }
+
+    override fun equals(other: Any?): Boolean {
+        if (this === other) return true
+        if (javaClass != other?.javaClass) return false
+        other as GrayscaleTransformation
+        return ID == other.ID
+    }
+
+    override fun hashCode(): Int {
+        return ID.hashCode()
+    }
+}

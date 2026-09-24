@@ -1,1 +1,58 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBNb2R1bGFyIEZyYW1ld29yayBNb2R1bGUgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1mcmFtZXdvcmstMS5tb2QKCiAgICAgICAgIFRoaXMgaXMgWEhUTUwsIGEgcmVmb3JtdWxhdGlvbiBvZiBIVE1MIGFzIGEgbW9kdWxhciBYTUwgYXBwbGljYXRpb24uCiAgICAgICAgIENvcHlyaWdodCAxOTk4LTIwMDUgVzNDIChNSVQsIEVSQ0lNLCBLZWlvKSwgQWxsIFJpZ2h0cyBSZXNlcnZlZC4KICAgICAgICAgUmV2aXNpb246ICRJZDogeGh0bWwtZnJhbWV3b3JrLTEubW9kLHYgMS4xIDIwMTAvMDcvMjkgMTM6NDI6NDcgYmVydGFpbHMgRXhwICQgU01JCgogICAgICAgICBUaGlzIERURCBtb2R1bGUgaXMgaWRlbnRpZmllZCBieSB0aGUgUFVCTElDIGFuZCBTWVNURU0gaWRlbnRpZmllcnM6CgogICAgICAgICAgIFBVQkxJQyAiLS8vVzNDLy9FTlRJVElFUyBYSFRNTCBNb2R1bGFyIEZyYW1ld29yayAxLjAvL0VOIgogICAgICAgICAgIFNZU1RFTSAiaHR0cDovL3d3dy53My5vcmcvTWFya1VwL0RURC94aHRtbC1mcmFtZXdvcmstMS5tb2QiCgogICAgICAgICBSZXZpc2lvbnM6CiAgICAgICAgIChub25lKQogICAgICAgICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tIE1vZHVsYXIgRnJhbWV3b3JrCgogICAgICAgICBUaGlzIHJlcXVpcmVkIG1vZHVsZSBpbnN0YW50aWF0ZXMgdGhlIG1vZHVsZXMgbmVlZGVkCiAgICAgICAgIHRvIHN1cHBvcnQgdGhlIFhIVE1MIG1vZHVsYXJpemF0aW9uIG1vZGVsLCBpbmNsdWRpbmc6CgogICAgICAgICAgICArICBkYXRhdHlwZXMKICAgICAgICAgICAgKyAgbmFtZXNwYWNlLXF1YWxpZmllZCBuYW1lcwogICAgICAgICAgICArICBjb21tb24gYXR0cmlidXRlcwogICAgICAgICAgICArICBkb2N1bWVudCBtb2RlbAogICAgICAgICAgICArICBjaGFyYWN0ZXIgZW50aXRpZXMKCiAgICAgICAgIFRoZSBJbnRyaW5zaWMgRXZlbnRzIG1vZHVsZSBpcyBpZ25vcmVkIGJ5IGRlZmF1bHQgYnV0CiAgICAgICAgIG9jY3VycyBpbiB0aGlzIG1vZHVsZSBiZWNhdXNlIGl0IG11c3QgYmUgaW5zdGFudGlhdGVkCiAgICAgICAgIHByaW9yIHRvIEF0dHJpYnV0ZXMgYnV0IGFmdGVyIERhdGF0eXBlcy4KICAgIC0tPgoKICAgIDwhRU5USVRZICUgeGh0bWwtYXJjaC5tb2R1bGUgIklHTk9SRSIgPjwhWyV4aHRtbC1hcmNoLm1vZHVsZTtbPCFFTlRJVFkgJSB4aHRtbC1hcmNoLm1vZFBVQkxJQyAiLS8vVzNDLy9FTEVNRU5UUyBYSFRNTCBCYXNlIEFyY2hpdGVjdHVyZSAxLjAvL0VOIiJ4aHRtbC1hcmNoLTEubW9kIiA+JXhodG1sLWFyY2gubW9kO11dPgoKICAgIDwhRU5USVRZICUgeGh0bWwtbm90YXRpb25zLm1vZHVsZSAiSUdOT1JFIiA+PCFbJXhodG1sLW5vdGF0aW9ucy5tb2R1bGU7WzwhRU5USVRZICUgeGh0bWwtbm90YXRpb25zLm1vZFBVQkxJQyAiLS8vVzNDLy9OT1RBVElPTlMgWEhUTUwgTm90YXRpb25zIDEuMC8vRU4iInhodG1sLW5vdGF0aW9ucy0xLm1vZCIgPiV4aHRtbC1ub3RhdGlvbnMubW9kO11dPgoKICAgIDwhRU5USVRZICUgeGh0bWwtZGF0YXR5cGVzLm1vZHVsZSAiSU5DTFVERSIgPjwhWyV4aHRtbC1kYXRhdHlwZXMubW9kdWxlO1s8IUVOVElUWSAlIHhodG1sLWRhdGF0eXBlcy5tb2RQVUJMSUMgIi0vL1czQy8vRU5USVRJRVMgWEhUTUwgRGF0YXR5cGVzIDEuMC8vRU4iInhodG1sLWRhdGF0eXBlcy0xLm1vZCIgPiV4aHRtbC1kYXRhdHlwZXMubW9kO11dPgoKICAgIDwhLS0gcGxhY2Vob2xkZXIgZm9yIFhMaW5rIHN1cHBvcnQgbW9kdWxlIC0tPgogICAgPCFFTlRJVFkgJSB4aHRtbC14bGluay5tb2QgIiIgPiV4aHRtbC14bGluay5tb2Q7CgogICAgPCFFTlRJVFkgJSB4aHRtbC1xbmFtZS5tb2R1bGUgIklOQ0xVREUiID48IVsleGh0bWwtcW5hbWUubW9kdWxlO1s8IUVOVElUWSAlIHhodG1sLXFuYW1lLm1vZFBVQkxJQyAiLS8vVzNDLy9FTlRJVElFUyBYSFRNTCBRdWFsaWZpZWQgTmFtZXMgMS4wLy9FTiIieGh0bWwtcW5hbWUtMS5tb2QiID4leGh0bWwtcW5hbWUubW9kO11dPgoKICAgIDwhRU5USVRZICUgeGh0bWwtZXZlbnRzLm1vZHVsZSAiSUdOT1JFIiA+PCFbJXhodG1sLWV2ZW50cy5tb2R1bGU7WzwhRU5USVRZICUgeGh0bWwtZXZlbnRzLm1vZFBVQkxJQyAiLS8vVzNDLy9FTlRJVElFUyBYSFRNTCBJbnRyaW5zaWMgRXZlbnRzIDEuMC8vRU4iInhodG1sLWV2ZW50cy0xLm1vZCIgPiV4aHRtbC1ldmVudHMubW9kO11dPgoKICAgIDwhRU5USVRZICUgeGh0bWwtYXR0cmlicy5tb2R1bGUgIklOQ0xVREUiID48IVsleGh0bWwtYXR0cmlicy5tb2R1bGU7WzwhRU5USVRZICUgeGh0bWwtYXR0cmlicy5tb2RQVUJMSUMgIi0vL1czQy8vRU5USVRJRVMgWEhUTUwgQ29tbW9uIEF0dHJpYnV0ZXMgMS4wLy9FTiIieGh0bWwtYXR0cmlicy0xLm1vZCIgPiV4aHRtbC1hdHRyaWJzLm1vZDtdXT4KCiAgICA8IS0tIHBsYWNlaG9sZGVyIGZvciBjb250ZW50IG1vZGVsIHJlZGVjbGFyYXRpb25zIC0tPgogICAgPCFFTlRJVFkgJSB4aHRtbC1tb2RlbC5yZWRlY2wgIiIgPiV4aHRtbC1tb2RlbC5yZWRlY2w7CgogICAgPCFFTlRJVFkgJSB4aHRtbC1tb2RlbC5tb2R1bGUgIklOQ0xVREUiID48IVsleGh0bWwtbW9kZWwubW9kdWxlO1s8IS0tIGluc3RhbnRpYXRlIHRoZSBEb2N1bWVudCBNb2RlbCBtb2R1bGUgZGVjbGFyZWQgaW4gdGhlIERURCBkcml2ZXIKLS0+CiAgICAleGh0bWwtbW9kZWwubW9kO11dPgoKICAgIDwhRU5USVRZICUgeGh0bWwtY2hhcmVudC5tb2R1bGUgIklOQ0xVREUiID48IVsleGh0bWwtY2hhcmVudC5tb2R1bGU7WzwhRU5USVRZICUgeGh0bWwtY2hhcmVudC5tb2RQVUJMSUMgIi0vL1czQy8vRU5USVRJRVMgWEhUTUwgQ2hhcmFjdGVyIEVudGl0aWVzIDEuMC8vRU4iInhodG1sLWNoYXJlbnQtMS5tb2QiID4leGh0bWwtY2hhcmVudC5tb2Q7XV0+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtZnJhbWV3b3JrLTEubW9kIC0tPgo=
+<!-- ...................................................................... -->
+    <!-- XHTML Modular Framework Module  ...................................... -->
+    <!-- file: xhtml-framework-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-framework-1.mod,v 1.1 2010/07/29 13:42:47 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ENTITIES XHTML Modular Framework 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-framework-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Modular Framework
+
+         This required module instantiates the modules needed
+         to support the XHTML modularization model, including:
+
+            +  datatypes
+            +  namespace-qualified names
+            +  common attributes
+            +  document model
+            +  character entities
+
+         The Intrinsic Events module is ignored by default but
+         occurs in this module because it must be instantiated
+         prior to Attributes but after Datatypes.
+    -->
+
+    <!ENTITY % xhtml-arch.module "IGNORE" ><![%xhtml-arch.module;[<!ENTITY % xhtml-arch.modPUBLIC "-//W3C//ELEMENTS XHTML Base Architecture 1.0//EN""xhtml-arch-1.mod" >%xhtml-arch.mod;]]>
+
+    <!ENTITY % xhtml-notations.module "IGNORE" ><![%xhtml-notations.module;[<!ENTITY % xhtml-notations.modPUBLIC "-//W3C//NOTATIONS XHTML Notations 1.0//EN""xhtml-notations-1.mod" >%xhtml-notations.mod;]]>
+
+    <!ENTITY % xhtml-datatypes.module "INCLUDE" ><![%xhtml-datatypes.module;[<!ENTITY % xhtml-datatypes.modPUBLIC "-//W3C//ENTITIES XHTML Datatypes 1.0//EN""xhtml-datatypes-1.mod" >%xhtml-datatypes.mod;]]>
+
+    <!-- placeholder for XLink support module -->
+    <!ENTITY % xhtml-xlink.mod "" >%xhtml-xlink.mod;
+
+    <!ENTITY % xhtml-qname.module "INCLUDE" ><![%xhtml-qname.module;[<!ENTITY % xhtml-qname.modPUBLIC "-//W3C//ENTITIES XHTML Qualified Names 1.0//EN""xhtml-qname-1.mod" >%xhtml-qname.mod;]]>
+
+    <!ENTITY % xhtml-events.module "IGNORE" ><![%xhtml-events.module;[<!ENTITY % xhtml-events.modPUBLIC "-//W3C//ENTITIES XHTML Intrinsic Events 1.0//EN""xhtml-events-1.mod" >%xhtml-events.mod;]]>
+
+    <!ENTITY % xhtml-attribs.module "INCLUDE" ><![%xhtml-attribs.module;[<!ENTITY % xhtml-attribs.modPUBLIC "-//W3C//ENTITIES XHTML Common Attributes 1.0//EN""xhtml-attribs-1.mod" >%xhtml-attribs.mod;]]>
+
+    <!-- placeholder for content model redeclarations -->
+    <!ENTITY % xhtml-model.redecl "" >%xhtml-model.redecl;
+
+    <!ENTITY % xhtml-model.module "INCLUDE" ><![%xhtml-model.module;[<!-- instantiate the Document Model module declared in the DTD driver
+-->
+    %xhtml-model.mod;]]>
+
+    <!ENTITY % xhtml-charent.module "INCLUDE" ><![%xhtml-charent.module;[<!ENTITY % xhtml-charent.modPUBLIC "-//W3C//ENTITIES XHTML Character Entities 1.0//EN""xhtml-charent-1.mod" >%xhtml-charent.mod;]]>
+
+    <!-- end of xhtml-framework-1.mod -->

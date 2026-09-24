@@ -1,1 +1,133 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LmFwcC5BcHBDb21wYXRBY3Rpdml0eQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlCmltcG9ydCBjb20uc2NyaXB0LnJoaW5vLnJ1blNjcmlwdFdpdGhDb250ZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rQ2hhcHRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb3JvdXRpbmUuQ29yb3V0aW5lCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmxvZ2luLlNvdXJjZUxvZ2luSnNFeHRlbnNpb25zCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzVHJ1ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycy5JTwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aFRpbWVvdXQKaW1wb3J0IGtvdGxpbi5TdHJpbmcKaW1wb3J0IGtvdGxpbi5vbkZhaWx1cmUKCm9iamVjdCBTb3VyY2VDYWxsQmFjayB7CiAgICBjb25zdCB2YWwgQ0xJQ0tfQVVUSE9SID0gImNsaWNrQXV0aG9yIgogICAgY29uc3QgdmFsIExPTkdfQ0xJQ0tfQVVUSE9SID0gImxvbmdDbGlja0F1dGhvciIKICAgIGNvbnN0IHZhbCBDTElDS19CT09LX05BTUUgPSAiY2xpY2tCb29rTmFtZSIKICAgIGNvbnN0IHZhbCBMT05HX0NMSUNLX0JPT0tfTkFNRSA9ICJsb25nQ2xpY2tCb29rTmFtZSIKICAgIGNvbnN0IHZhbCBDTElDS19DVVNUT01fQlVUVE9OID0gImNsaWNrQ3VzdG9tQnV0dG9uIgogICAgY29uc3QgdmFsIExPTkdfQ0xJQ0tfQ1VTVE9NX0JVVFRPTiA9ICJsb25nQ2xpY2tDdXN0b21CdXR0b24iCiAgICBjb25zdCB2YWwgQ0xJQ0tfU0hBUkVfQk9PSyA9ICJjbGlja1NoYXJlQm9vayIKICAgIGNvbnN0IHZhbCBDTElDS19DTEVBUl9DQUNIRSA9ICJjbGlja0NsZWFyQ2FjaGUiCiAgICBjb25zdCB2YWwgQ0xJQ0tfQ09QWV9CT09LX1VSTCA9ICJjbGlja0NvcHlCb29rVXJsIgogICAgY29uc3QgdmFsIENMSUNLX0NPUFlfVE9DX1VSTCA9ICJjbGlja0NvcHlUb2NVcmwiCiAgICBjb25zdCB2YWwgQ0xJQ0tfQ09QWV9QTEFZX1VSTCA9ICJjbGlja0NvcHlQbGF5VXJsIgogICAgY29uc3QgdmFsIENMSUNLX0JPT0tfTEFCRUwgPSAiY2xpY2tCb29rTGFiZWwiCiAgICBjb25zdCB2YWwgTE9OR19DTElDS19CT09LX0xBQkVMID0gImxvbmdDbGlja0Jvb2tMYWJlbCIKCiAgICBjb25zdCB2YWwgQUREX0JPT0tfU0hFTEYgPSAiYWRkQm9va1NoZWxmIgogICAgY29uc3QgdmFsIERFTF9CT09LX1NIRUxGID0gImRlbEJvb2tTaGVsZiIKICAgIGNvbnN0IHZhbCBTQVZFX1JFQUQgPSAic2F2ZVJlYWQiCiAgICBjb25zdCB2YWwgU1RBUlRfUkVBRCA9ICJzdGFydFJlYWQiCiAgICBjb25zdCB2YWwgRU5EX1JFQUQgPSAiZW5kUmVhZCIKICAgIGNvbnN0IHZhbCBTVEFSVF9TSEVMRl9SRUZSRVNIID0gInN0YXJ0U2hlbGZSZWZyZXNoIgogICAgY29uc3QgdmFsIEVORF9TSEVMRl9SRUZSRVNIID0gImVuZFNoZWxmUmVmcmVzaCIKICAgIGZ1biBjYWxsQmFja0J0bigKICAgICAgICBhY3Rpdml0eTogQXBwQ29tcGF0QWN0aXZpdHksCiAgICAgICAgZXZlbnQ6IFN0cmluZywKICAgICAgICBzb3VyY2U6IEJvb2tTb3VyY2U/LAogICAgICAgIGJvb2s6IEJvb2ssCiAgICAgICAgY2hhcHRlcjogQm9va0NoYXB0ZXI/LAogICAgICAgIGJvb2tUeXBlOiBJbnQgPSAwLAogICAgICAgIHJlc3VsdDogU3RyaW5nPyA9IG51bGwsCiAgICAgICAgbm9DYWxsOiAoKCkgLT4gVW5pdCk/ID0gbnVsbAogICAgKSB7CiAgICAgICAgaWYgKHNvdXJjZSA9PSBudWxsIHx8ICFzb3VyY2UuZXZlbnRMaXN0ZW5lcikgewogICAgICAgICAgICBub0NhbGw/Lmludm9rZSgpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwganNTdHIgPSBzb3VyY2UuZ2V0Q29udGVudFJ1bGUoKS5jYWxsQmFja0pzCiAgICAgICAgaWYgKGpzU3RyLmlzTnVsbE9yRW1wdHkoKSkgewogICAgICAgICAgICBub0NhbGw/Lmludm9rZSgpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBhY3Rpdml0eS5saWZlY3ljbGVTY29wZS5sYXVuY2goSU8pIHsKICAgICAgICAgICAgdmFsIGphdmEgPSBTb3VyY2VMb2dpbkpzRXh0ZW5zaW9ucyhhY3Rpdml0eSwgc291cmNlLCAgYm9va1R5cGUpCiAgICAgICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICB2YWwgcmVzdWx0ID0gcnVuU2NyaXB0V2l0aENvbnRleHQgewogICAgICAgICAgICAgICAgICAgIHNvdXJjZS5ldmFsSlMoanNTdHIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJldmVudCIsIGV2ZW50KQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoImphdmEiLCBqYXZhKQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoInJlc3VsdCIsIHJlc3VsdCkKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJib29rIiwgYm9vaykKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJjaGFwdGVyIiwgY2hhcHRlcikKICAgICAgICAgICAgICAgICAgICB9LnRvU3RyaW5nKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmICghcmVzdWx0LmlzVHJ1ZSgpKSB7CiAgICAgICAgICAgICAgICAgICAgd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuTWFpbikgewogICAgICAgICAgICAgICAgICAgICAgICBub0NhbGw/Lmludm9rZSgpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCIke3NvdXJjZS5ib29rU291cmNlTmFtZX1cbuS5pua6kOaJp+ihjOWbnuiwg+S6i+S7tiR7ZXZlbnR95Ye66ZSZXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQsIHRydWUpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIGNhbGxCYWNrQm9vaygKICAgICAgICBldmVudDogU3RyaW5nLAogICAgICAgIHNvdXJjZTogQm9va1NvdXJjZT8sCiAgICAgICAgYm9vazogQm9vaz8sCiAgICAgICAgY2hhcHRlcjogQm9va0NoYXB0ZXI/ID0gbnVsbCwKICAgICAgICByZXN1bHQ6IFN0cmluZz8gPSBudWxsCiAgICApIHsKICAgICAgICBpZiAoc291cmNlID09IG51bGwgfHwgYm9vayA9PSBudWxsIHx8ICFzb3VyY2UuZXZlbnRMaXN0ZW5lcikgcmV0dXJuCiAgICAgICAgdmFsIGpzU3RyID0gc291cmNlLmdldENvbnRlbnRSdWxlKCkuY2FsbEJhY2tKcwogICAgICAgIGlmIChqc1N0ci5pc051bGxPckVtcHR5KCkpIHJldHVybgogICAgICAgIENvcm91dGluZS5hc3luYyB7CiAgICAgICAgICAgIHdpdGhUaW1lb3V0KDYwMDAwTCkgewogICAgICAgICAgICAgICAgcnVuU2NyaXB0V2l0aENvbnRleHQoY29yb3V0aW5lQ29udGV4dCkgewogICAgICAgICAgICAgICAgICAgIHNvdXJjZS5ldmFsSlMoanNTdHIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJldmVudCIsIGV2ZW50KQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoInJlc3VsdCIsIHJlc3VsdCkKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJib29rIiwgYm9vaykKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJjaGFwdGVyIiwgY2hhcHRlcikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICBBcHBMb2cucHV0KCIke3NvdXJjZS5ib29rU291cmNlTmFtZX1cbuS5pua6kOaJp+ihjOWbnuiwg+S6i+S7tiR7ZXZlbnR95Ye66ZSZXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQsIHRydWUpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBjYWxsQmFja1NvdXJjZShzY29wZTogQ29yb3V0aW5lU2NvcGUsIGV2ZW50OiBTdHJpbmcsIHNvdXJjZTogQm9va1NvdXJjZSkgewogICAgICAgIHZhbCBqc1N0ciA9IHNvdXJjZS5nZXRDb250ZW50UnVsZSgpLmNhbGxCYWNrSnMKICAgICAgICBpZiAoanNTdHIuaXNOdWxsT3JFbXB0eSgpKSByZXR1cm4KICAgICAgICBzY29wZS5sYXVuY2goSU8pIHsKICAgICAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHdpdGhUaW1lb3V0KDMwMDAwTCkgewogICAgICAgICAgICAgICAgICAgIHJ1blNjcmlwdFdpdGhDb250ZXh0IHsKICAgICAgICAgICAgICAgICAgICAgICAgc291cmNlLmV2YWxKUyhqc1N0cikgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJldmVudCIsIGV2ZW50KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJyZXN1bHQiLCBudWxsKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJib29rIiwgbnVsbCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgiY2hhcHRlciIsIG51bGwpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoIiR7c291cmNlLmJvb2tTb3VyY2VOYW1lfVxu5Lmm5rqQ5omn6KGM5Zue6LCD5LqL5Lu2JHtldmVudH3lh7rplJlcbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iLCBpdCwgdHJ1ZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCn0=
+package io.legado.app.model
+
+import androidx.appcompat.app.AppCompatActivity
+import androidx.lifecycle.lifecycleScope
+import com.script.rhino.runScriptWithContext
+import io.legado.app.constant.AppLog
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.data.entities.BookSource
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.ui.login.SourceLoginJsExtensions
+import io.legado.app.utils.isTrue
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeout
+import kotlin.String
+import kotlin.onFailure
+
+object SourceCallBack {
+    const val CLICK_AUTHOR = "clickAuthor"
+    const val LONG_CLICK_AUTHOR = "longClickAuthor"
+    const val CLICK_BOOK_NAME = "clickBookName"
+    const val LONG_CLICK_BOOK_NAME = "longClickBookName"
+    const val CLICK_CUSTOM_BUTTON = "clickCustomButton"
+    const val LONG_CLICK_CUSTOM_BUTTON = "longClickCustomButton"
+    const val CLICK_SHARE_BOOK = "clickShareBook"
+    const val CLICK_CLEAR_CACHE = "clickClearCache"
+    const val CLICK_COPY_BOOK_URL = "clickCopyBookUrl"
+    const val CLICK_COPY_TOC_URL = "clickCopyTocUrl"
+    const val CLICK_COPY_PLAY_URL = "clickCopyPlayUrl"
+    const val CLICK_BOOK_LABEL = "clickBookLabel"
+    const val LONG_CLICK_BOOK_LABEL = "longClickBookLabel"
+
+    const val ADD_BOOK_SHELF = "addBookShelf"
+    const val DEL_BOOK_SHELF = "delBookShelf"
+    const val SAVE_READ = "saveRead"
+    const val START_READ = "startRead"
+    const val END_READ = "endRead"
+    const val START_SHELF_REFRESH = "startShelfRefresh"
+    const val END_SHELF_REFRESH = "endShelfRefresh"
+    fun callBackBtn(
+        activity: AppCompatActivity,
+        event: String,
+        source: BookSource?,
+        book: Book,
+        chapter: BookChapter?,
+        bookType: Int = 0,
+        result: String? = null,
+        noCall: (() -> Unit)? = null
+    ) {
+        if (source == null || !source.eventListener) {
+            noCall?.invoke()
+            return
+        }
+        val jsStr = source.getContentRule().callBackJs
+        if (jsStr.isNullOrEmpty()) {
+            noCall?.invoke()
+            return
+        }
+        activity.lifecycleScope.launch(IO) {
+            val java = SourceLoginJsExtensions(activity, source,  bookType)
+            kotlin.runCatching {
+                val result = runScriptWithContext {
+                    source.evalJS(jsStr) {
+                        put("event", event)
+                        put("java", java)
+                        put("result", result)
+                        put("book", book)
+                        put("chapter", chapter)
+                    }.toString()
+                }
+                if (!result.isTrue()) {
+                    withContext(Dispatchers.Main) {
+                        noCall?.invoke()
+                    }
+                }
+            }.onFailure {
+                AppLog.put("${source.bookSourceName}\n书源执行回调事件${event}出错\n${it.localizedMessage}", it, true)
+            }
+        }
+    }
+
+    fun callBackBook(
+        event: String,
+        source: BookSource?,
+        book: Book?,
+        chapter: BookChapter? = null,
+        result: String? = null
+    ) {
+        if (source == null || book == null || !source.eventListener) return
+        val jsStr = source.getContentRule().callBackJs
+        if (jsStr.isNullOrEmpty()) return
+        Coroutine.async {
+            withTimeout(60000L) {
+                runScriptWithContext(coroutineContext) {
+                    source.evalJS(jsStr) {
+                        put("event", event)
+                        put("result", result)
+                        put("book", book)
+                        put("chapter", chapter)
+                    }
+                }
+            }
+        }.onError {
+            AppLog.put("${source.bookSourceName}\n书源执行回调事件${event}出错\n${it.localizedMessage}", it, true)
+        }
+    }
+
+    fun callBackSource(scope: CoroutineScope, event: String, source: BookSource) {
+        val jsStr = source.getContentRule().callBackJs
+        if (jsStr.isNullOrEmpty()) return
+        scope.launch(IO) {
+            kotlin.runCatching {
+                withTimeout(30000L) {
+                    runScriptWithContext {
+                        source.evalJS(jsStr) {
+                            put("event", event)
+                            put("result", null)
+                            put("book", null)
+                            put("chapter", null)
+                        }
+                    }
+                }
+            }.onFailure {
+                AppLog.put("${source.bookSourceName}\n书源执行回调事件${event}出错\n${it.localizedMessage}", it, true)
+            }
+        }
+    }
+
+}

@@ -1,1 +1,362 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4uYWkKCmltcG9ydCBhbmRyb2lkLm1lZGlhLk1lZGlhUGxheWVyCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC5zcGVlY2gudHRzLlRleHRUb1NwZWVjaAppbXBvcnQgYW5kcm9pZC5zcGVlY2gudHRzLlV0dGVyYW5jZVByb2dyZXNzTGlzdGVuZXIKaW1wb3J0IGNvbS5zY3JpcHQuU2NyaXB0RXhjZXB0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuSHR0cFRUUwppbXBvcnQgaW8ubGVnYWRvLmFwcC5leGNlcHRpb24uTm9TdGFja1RyYWNlRXhjZXB0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGFsb3VkLnNwZWVjaC5TcGVlY2hSb3V0ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRhbG91ZC5zcGVlY2guU3BlZWNoVm9pY2VDYXRhbG9nUmVwb3NpdG9yeQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRhbG91ZC5zcGVlY2guU3BlZWNoVm9pY2VHcm91cFJlcG9zaXRvcnkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuYW5hbHl6ZVJ1bGUuQW5hbHl6ZVVybAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5NRDVVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wcmludE9uRGVidWcKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5DYW5jZWxsYXRpb25FeGNlcHRpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuSm9iCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuU3VwZXJ2aXNvckpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmN1cnJlbnRDb3JvdXRpbmVDb250ZXh0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5lbnN1cmVBY3RpdmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuTXV0YWJsZVN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5hc1N0YXRlRmxvdwppbXBvcnQgb2todHRwMy5SZXNwb25zZQppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5XcmFwcGVkRXhjZXB0aW9uCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5uZXQuQ29ubmVjdEV4Y2VwdGlvbgppbXBvcnQgamF2YS5uZXQuU29ja2V0VGltZW91dEV4Y2VwdGlvbgoKb2JqZWN0IEFpQ2hhdFNwZWVjaFBsYXllciA6IFRleHRUb1NwZWVjaC5PbkluaXRMaXN0ZW5lciB7CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgQUlfQ0hBVF9TUEVFQ0hfU1BFRUQgPSAxMAoKICAgIGRhdGEgY2xhc3MgUGxheWJhY2tTdGF0ZSgKICAgICAgICB2YWwga2V5OiBTdHJpbmcgPSAiIiwKICAgICAgICB2YWwgbG9hZGluZzogQm9vbGVhbiA9IGZhbHNlLAogICAgICAgIHZhbCBwbGF5aW5nOiBCb29sZWFuID0gZmFsc2UKICAgICkgewogICAgICAgIHZhbCBhY3RpdmU6IEJvb2xlYW4gZ2V0KCkgPSBsb2FkaW5nIHx8IHBsYXlpbmcKICAgIH0KCiAgICBwcml2YXRlIHZhbCBzY29wZSA9IENvcm91dGluZVNjb3BlKFN1cGVydmlzb3JKb2IoKSArIERpc3BhdGNoZXJzLk1haW4uaW1tZWRpYXRlKQogICAgcHJpdmF0ZSB2YWwgX3BsYXliYWNrU3RhdGUgPSBNdXRhYmxlU3RhdGVGbG93KFBsYXliYWNrU3RhdGUoKSkKICAgIHByaXZhdGUgdmFyIHR0czogVGV4dFRvU3BlZWNoPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIG1lZGlhUGxheWVyOiBNZWRpYVBsYXllcj8gPSBudWxsCiAgICBwcml2YXRlIHZhciBzcGVha0pvYjogSm9iPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHJlYWR5ID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIHBlbmRpbmdUZXh0OiBTdHJpbmcgPSAiIgogICAgcHJpdmF0ZSB2YXIgcGVuZGluZ1JvdXRlSnNvbjogU3RyaW5nID0gIiIKICAgIHByaXZhdGUgdmFyIHBlbmRpbmdQbGF5YmFja0tleTogU3RyaW5nID0gIiIKICAgIHByaXZhdGUgdmFyIGVuZ2luZVBhY2thZ2U6IFN0cmluZz8gPSBudWxsCgogICAgdmFsIHBsYXliYWNrU3RhdGU6IFN0YXRlRmxvdzxQbGF5YmFja1N0YXRlPiA9IF9wbGF5YmFja1N0YXRlLmFzU3RhdGVGbG93KCkKCiAgICBmdW4gc3RvcElmQWN0aXZlKGtleTogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKGtleS5pc0JsYW5rKCkpIHJldHVybiBmYWxzZQogICAgICAgIHZhbCBzdGF0ZSA9IF9wbGF5YmFja1N0YXRlLnZhbHVlCiAgICAgICAgaWYgKHN0YXRlLmtleSA9PSBrZXkgJiYgc3RhdGUuYWN0aXZlKSB7CiAgICAgICAgICAgIHN0b3AoKQogICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgIH0KICAgICAgICByZXR1cm4gZmFsc2UKICAgIH0KCiAgICBmdW4gc3BlYWsodGV4dDogU3RyaW5nLCByb3V0ZUpzb246IFN0cmluZyA9ICIiLCBwbGF5YmFja0tleTogU3RyaW5nID0gcGxheWJhY2tLZXlGb3IodGV4dCkpIHsKICAgICAgICB2YWwgY2xlYW4gPSBzYW5pdGl6ZSh0ZXh0KQogICAgICAgIGlmIChjbGVhbi5pc0JsYW5rKCkpIHJldHVybgogICAgICAgIHZhbCByb3V0ZSA9IFNwZWVjaFJvdXRlLmZyb21Kc29uKHJvdXRlSnNvbikKICAgICAgICBpZiAocm91dGUuZW5naW5lVHlwZSA9PSBTcGVlY2hSb3V0ZS5FTkdJTkVfSFRUUCkgewogICAgICAgICAgICBzcGVha0h0dHAoY2xlYW4sIHJvdXRlLCBwbGF5YmFja0tleSkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHN0b3BIdHRwUGxheWJhY2soKQogICAgICAgIF9wbGF5YmFja1N0YXRlLnZhbHVlID0gUGxheWJhY2tTdGF0ZShrZXkgPSBwbGF5YmFja0tleSwgbG9hZGluZyA9IHRydWUpCiAgICAgICAgdmFsIHRhcmdldEVuZ2luZVBhY2thZ2UgPSBzeXN0ZW1FbmdpbmVQYWNrYWdlKHJvdXRlSnNvbikKICAgICAgICB2YWwgZW5naW5lID0gdHRzCiAgICAgICAgaWYgKGVuZ2luZSA9PSBudWxsIHx8IGVuZ2luZVBhY2thZ2UgIT0gdGFyZ2V0RW5naW5lUGFja2FnZSkgewogICAgICAgICAgICBwZW5kaW5nVGV4dCA9IGNsZWFuCiAgICAgICAgICAgIHBlbmRpbmdSb3V0ZUpzb24gPSByb3V0ZUpzb24KICAgICAgICAgICAgcGVuZGluZ1BsYXliYWNrS2V5ID0gcGxheWJhY2tLZXkKICAgICAgICAgICAgcmVhZHkgPSBmYWxzZQogICAgICAgICAgICBlbmdpbmU/LnN0b3AoKQogICAgICAgICAgICBlbmdpbmU/LnNodXRkb3duKCkKICAgICAgICAgICAgZW5naW5lUGFja2FnZSA9IHRhcmdldEVuZ2luZVBhY2thZ2UKICAgICAgICAgICAgdHRzID0gaWYgKHRhcmdldEVuZ2luZVBhY2thZ2UuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgICAgICBUZXh0VG9TcGVlY2goYXBwQ3R4LCB0aGlzKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgVGV4dFRvU3BlZWNoKGFwcEN0eCwgdGhpcywgdGFyZ2V0RW5naW5lUGFja2FnZSkKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgaWYgKCFyZWFkeSkgewogICAgICAgICAgICBwZW5kaW5nVGV4dCA9IGNsZWFuCiAgICAgICAgICAgIHBlbmRpbmdSb3V0ZUpzb24gPSByb3V0ZUpzb24KICAgICAgICAgICAgcGVuZGluZ1BsYXliYWNrS2V5ID0gcGxheWJhY2tLZXkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHZhbCB1dHRlcmFuY2VJZCA9ICJhaV9jaGF0XyR7U3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCl9IgogICAgICAgIGVuZ2luZS5zZXRPblV0dGVyYW5jZVByb2dyZXNzTGlzdGVuZXIob2JqZWN0IDogVXR0ZXJhbmNlUHJvZ3Jlc3NMaXN0ZW5lcigpIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnQodXR0ZXJhbmNlSWQ6IFN0cmluZz8pIHsKICAgICAgICAgICAgICAgIF9wbGF5YmFja1N0YXRlLnZhbHVlID0gUGxheWJhY2tTdGF0ZShrZXkgPSBwbGF5YmFja0tleSwgcGxheWluZyA9IHRydWUpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkRvbmUodXR0ZXJhbmNlSWQ6IFN0cmluZz8pIHsKICAgICAgICAgICAgICAgIGNsZWFyUGxheWJhY2tTdGF0ZShwbGF5YmFja0tleSkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgQERlcHJlY2F0ZWQoIkRlcHJlY2F0ZWQgaW4gSmF2YSIpCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkVycm9yKHV0dGVyYW5jZUlkOiBTdHJpbmc/KSB7CiAgICAgICAgICAgICAgICBjbGVhclBsYXliYWNrU3RhdGUocGxheWJhY2tLZXkpCiAgICAgICAgICAgIH0KICAgICAgICB9KQogICAgICAgIHZhbCByZXN1bHQgPSBlbmdpbmUuc3BlYWsoY2xlYW4sIFRleHRUb1NwZWVjaC5RVUVVRV9GTFVTSCwgQnVuZGxlLkVNUFRZLCB1dHRlcmFuY2VJZCkKICAgICAgICBpZiAocmVzdWx0ID09IFRleHRUb1NwZWVjaC5FUlJPUikgewogICAgICAgICAgICBjbGVhclBsYXliYWNrU3RhdGUocGxheWJhY2tLZXkpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzdG9wKCkgewogICAgICAgIHBlbmRpbmdUZXh0ID0gIiIKICAgICAgICBwZW5kaW5nUm91dGVKc29uID0gIiIKICAgICAgICBwZW5kaW5nUGxheWJhY2tLZXkgPSAiIgogICAgICAgIHR0cz8uc3RvcCgpCiAgICAgICAgc3RvcEh0dHBQbGF5YmFjaygpCiAgICAgICAgX3BsYXliYWNrU3RhdGUudmFsdWUgPSBQbGF5YmFja1N0YXRlKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25Jbml0KHN0YXR1czogSW50KSB7CiAgICAgICAgcmVhZHkgPSBzdGF0dXMgPT0gVGV4dFRvU3BlZWNoLlNVQ0NFU1MKICAgICAgICBpZiAoIXJlYWR5KSB7CiAgICAgICAgICAgIHBlbmRpbmdUZXh0ID0gIiIKICAgICAgICAgICAgcGVuZGluZ1JvdXRlSnNvbiA9ICIiCiAgICAgICAgICAgIHBlbmRpbmdQbGF5YmFja0tleSA9ICIiCiAgICAgICAgICAgIF9wbGF5YmFja1N0YXRlLnZhbHVlID0gUGxheWJhY2tTdGF0ZSgpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpZiAocGVuZGluZ1RleHQuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgIHZhbCB0ZXh0ID0gcGVuZGluZ1RleHQKICAgICAgICAgICAgdmFsIHJvdXRlSnNvbiA9IHBlbmRpbmdSb3V0ZUpzb24KICAgICAgICAgICAgdmFsIHBsYXliYWNrS2V5ID0gcGVuZGluZ1BsYXliYWNrS2V5CiAgICAgICAgICAgIHBlbmRpbmdUZXh0ID0gIiIKICAgICAgICAgICAgcGVuZGluZ1JvdXRlSnNvbiA9ICIiCiAgICAgICAgICAgIHBlbmRpbmdQbGF5YmFja0tleSA9ICIiCiAgICAgICAgICAgIHNwZWFrKHRleHQsIHJvdXRlSnNvbiwgcGxheWJhY2tLZXkuaWZCbGFuayB7IHBsYXliYWNrS2V5Rm9yKHRleHQpIH0pCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNhbml0aXplKHRleHQ6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHRleHQKICAgICAgICAgICAgLnJlcGxhY2UoUmVnZXgoIiIiIVxbW15cXV0qXVwoW14pXSpcKSIiIiksICIiKQogICAgICAgICAgICAucmVwbGFjZShSZWdleCgiIiI8aW1nXGJbXj5dKj4iIiIsIFJlZ2V4T3B0aW9uLklHTk9SRV9DQVNFKSwgIiIpCiAgICAgICAgICAgIC5yZXBsYWNlKFJlZ2V4KCIiImBgYFtcc1xTXSo/YGBgIiIiKSwgIiIpCiAgICAgICAgICAgIC5yZXBsYWNlKFJlZ2V4KCIiIlxzKyIiIiksICIgIikKICAgICAgICAgICAgLnRyaW0oKQogICAgICAgICAgICAudGFrZSg0XzAwMCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwbGF5YmFja0tleUZvcih0ZXh0OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBNRDVVdGlscy5tZDVFbmNvZGUoc2FuaXRpemUodGV4dCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3BlYWtIdHRwKHRleHQ6IFN0cmluZywgcm91dGU6IFNwZWVjaFJvdXRlLCBwbGF5YmFja0tleTogU3RyaW5nKSB7CiAgICAgICAgc3RvcEh0dHBQbGF5YmFjaygpCiAgICAgICAgdHRzPy5zdG9wKCkKICAgICAgICBfcGxheWJhY2tTdGF0ZS52YWx1ZSA9IFBsYXliYWNrU3RhdGUoa2V5ID0gcGxheWJhY2tLZXksIGxvYWRpbmcgPSB0cnVlKQogICAgICAgIHNwZWFrSm9iID0gc2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgdmFsIHJlc3VsdCA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgICAgICAgICBzeW50aGVzaXplSHR0cCh0ZXh0LCByb3V0ZSkKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgZmlsZSA9IHJlc3VsdC5maWxlCiAgICAgICAgICAgIGlmIChmaWxlICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIHBsYXlGaWxlKGZpbGUsIHBsYXliYWNrS2V5KQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdmFsIGZhbGxiYWNrID0gcmVzdWx0LmZhbGxiYWNrUm91dGUKICAgICAgICAgICAgICAgIGlmIChmYWxsYmFjayAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgc3BlYWsodGV4dCwgZmFsbGJhY2sudG9Kc29uKCksIHBsYXliYWNrS2V5KQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBjbGVhclBsYXliYWNrU3RhdGUocGxheWJhY2tLZXkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBzeW50aGVzaXplSHR0cCh0ZXh0OiBTdHJpbmcsIHJvdXRlOiBTcGVlY2hSb3V0ZSk6IEh0dHBTeW50aGVzaXNSZXN1bHQgewogICAgICAgIHZhbCBodHRwVHRzID0gaHR0cFR0c0ZvclJvdXRlKHJvdXRlKSA/OiByZXR1cm4gSHR0cFN5bnRoZXNpc1Jlc3VsdChmYWxsYmFja1JvdXRlID0gZmFsbGJhY2tSb3V0ZShyb3V0ZSkpCiAgICAgICAgdmFsIGZpbGUgPSBGaWxlKHNwZWVjaENhY2hlRGlyKCksIHNwZWVjaENhY2hlTmFtZSh0ZXh0LCByb3V0ZSkpCiAgICAgICAgaWYgKGZpbGUuZXhpc3RzKCkgJiYgZmlsZS5sZW5ndGgoKSA+IDBMKSB7CiAgICAgICAgICAgIHJldHVybiBIdHRwU3ludGhlc2lzUmVzdWx0KGZpbGUgPSBmaWxlKQogICAgICAgIH0KICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB2YWwgc3RyZWFtID0gZ2V0U3BlYWtTdHJlYW0oaHR0cFR0cywgdGV4dCwgcm91dGUpCiAgICAgICAgICAgIGlmIChzdHJlYW0gIT0gbnVsbCkgewogICAgICAgICAgICAgICAgZmlsZS5vdXRwdXRTdHJlYW0oKS51c2UgeyBvdXRwdXQgLT4KICAgICAgICAgICAgICAgICAgICBzdHJlYW0udXNlIHsgaW5wdXQgLT4gaW5wdXQuY29weVRvKG91dHB1dCkgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgSHR0cFN5bnRoZXNpc1Jlc3VsdChmaWxlID0gZmlsZSkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIEh0dHBTeW50aGVzaXNSZXN1bHQoZmFsbGJhY2tSb3V0ZSA9IGZhbGxiYWNrUm91dGUocm91dGUpKQogICAgICAgICAgICB9CiAgICAgICAgfS5nZXRPckVsc2UgeyB0aHJvd2FibGUgLT4KICAgICAgICAgICAgaWYgKHRocm93YWJsZSBpcyBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHRocm93IHRocm93YWJsZQogICAgICAgICAgICBTcGVlY2hWb2ljZUdyb3VwUmVwb3NpdG9yeS5tYXJrSW52YWxpZFJvdXRlKHJvdXRlLCByZWFzb24gPSAiQUkg6IGK5aSp5ZCI5oiQ5aSx6LSlIikKICAgICAgICAgICAgQXBwTG9nLnB1dCgiQUkg6IGK5aSpIFRUUyDlkIjmiJDlpLHotKVcbiR7dGhyb3dhYmxlLmxvY2FsaXplZE1lc3NhZ2V9IiwgdGhyb3dhYmxlKQogICAgICAgICAgICBIdHRwU3ludGhlc2lzUmVzdWx0KGZhbGxiYWNrUm91dGUgPSBmYWxsYmFja1JvdXRlKHJvdXRlKSwgZXJyb3IgPSB0aHJvd2FibGUpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gZ2V0U3BlYWtTdHJlYW0oCiAgICAgICAgaHR0cFR0czogSHR0cFRUUywKICAgICAgICBzcGVha1RleHQ6IFN0cmluZywKICAgICAgICByb3V0ZTogU3BlZWNoUm91dGUKICAgICk6IGphdmEuaW8uSW5wdXRTdHJlYW0/IHsKICAgICAgICB2YXIgZXJyb3JDb3VudCA9IDAKICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgdmFsIGFuYWx5emVVcmwgPSBBbmFseXplVXJsKAogICAgICAgICAgICAgICAgICAgIGh0dHBUdHMudXJsLAogICAgICAgICAgICAgICAgICAgIHNwZWFrVGV4dCA9IHNwZWFrVGV4dCwKICAgICAgICAgICAgICAgICAgICBzcGVha1NwZWVkID0gQUlfQ0hBVF9TUEVFQ0hfU1BFRUQsCiAgICAgICAgICAgICAgICAgICAgY3VycmVudFRvbmVJRCA9IHJvdXRlLnRvbmVJRCwKICAgICAgICAgICAgICAgICAgICBjdXJyZW50U3BlYWtlck5hbWUgPSByb3V0ZS5zcGVha2VyTmFtZSwKICAgICAgICAgICAgICAgICAgICBjdXJyZW50RW1vdGlvbk5hbWUgPSByb3V0ZS5lbW90aW9uTmFtZSwKICAgICAgICAgICAgICAgICAgICBjdXJyZW50RW1vdGlvblRhZyA9IHJvdXRlLmVtb3Rpb25UYWcsCiAgICAgICAgICAgICAgICAgICAgY3VycmVudFNwZWVjaFJvdXRlSnNvbiA9IHJvdXRlLnRvSnNvbigpLAogICAgICAgICAgICAgICAgICAgIHNvdXJjZSA9IGh0dHBUdHMsCiAgICAgICAgICAgICAgICAgICAgcmVhZFRpbWVvdXQgPSAzMDBfMDAwTCwKICAgICAgICAgICAgICAgICAgICBjb3JvdXRpbmVDb250ZXh0ID0gY3VycmVudENvcm91dGluZUNvbnRleHQoKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgdmFsIHJlc3BvbnNlID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgICAgIGFuYWx5emVVcmwuZ2V0UmVzcG9uc2VBd2FpdCgpLmxldCB7IHJhdyAtPgogICAgICAgICAgICAgICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgICAgICAgICAgICAgIGh0dHBUdHMubG9naW5DaGVja0pzPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgPy5sZXQgeyBhbmFseXplVXJsLmV2YWxKUyhpdCwgcmF3KSBhcyBSZXNwb25zZSB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICA/OiByYXcKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9LmdldE9yRWxzZSB7IHRocm93YWJsZSAtPgogICAgICAgICAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgICAgICAgICB2YWwgY2hlY2tKcyA9IGh0dHBUdHMubG9naW5DaGVja0pzCiAgICAgICAgICAgICAgICAgICAgaWYgKCFjaGVja0pzLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmFseXplVXJsLmV2YWxKUyhjaGVja0pzLCBhbmFseXplVXJsLmdldEVyclJlc3BvbnNlKHRocm93YWJsZSkpIGFzIFJlc3BvbnNlCiAgICAgICAgICAgICAgICAgICAgICAgIH0uZ2V0T3JFbHNlIHsgdGhyb3cgdGhyb3dhYmxlIH0KICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyB0aHJvd2FibGUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXNwb25zZS5oZWFkZXJzWyJDb250ZW50LVR5cGUiXT8uc3Vic3RyaW5nQmVmb3JlKCI7Iik/LmxldCB7IGNvbnRlbnRUeXBlIC0+CiAgICAgICAgICAgICAgICAgICAgdmFsIGV4cGVjdGVkID0gaHR0cFR0cy5jb250ZW50VHlwZQogICAgICAgICAgICAgICAgICAgIGlmIChjb250ZW50VHlwZSA9PSAiYXBwbGljYXRpb24vanNvbiIgfHwgY29udGVudFR5cGUuc3RhcnRzV2l0aCgidGV4dC8iKSkgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24ocmVzcG9uc2UucGVla0JvZHkoOF8xOTIpLnN0cmluZygpKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAoIWV4cGVjdGVkLmlzTnVsbE9yQmxhbmsoKSAmJiAhY29udGVudFR5cGUubWF0Y2hlcyhleHBlY3RlZC50b1JlZ2V4KCkpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiVFRT5pyN5Yqh5Zmo6L+U5Zue6ZSZ6K+v77yaIiArIHJlc3BvbnNlLnBlZWtCb2R5KDhfMTkyKS5zdHJpbmcoKSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgICAgICByZXR1cm4gcmVzcG9uc2UuYm9keS5ieXRlU3RyZWFtKCkKICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICB3aGVuIChlKSB7CiAgICAgICAgICAgICAgICAgICAgaXMgQ2FuY2VsbGF0aW9uRXhjZXB0aW9uIC0+IHRocm93IGUKICAgICAgICAgICAgICAgICAgICBpcyBTY3JpcHRFeGNlcHRpb24sIGlzIFdyYXBwZWRFeGNlcHRpb24gLT4gewogICAgICAgICAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCJBSSDogYrlpKkgVFRTIEpTIOmUmeivr1xuJHtlLmxvY2FsaXplZE1lc3NhZ2V9IiwgZSwgdHJ1ZSkKICAgICAgICAgICAgICAgICAgICAgICAgZS5wcmludE9uRGVidWcoKQogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBlCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlzIFNvY2tldFRpbWVvdXRFeGNlcHRpb24sIGlzIENvbm5lY3RFeGNlcHRpb24gLT4gewogICAgICAgICAgICAgICAgICAgICAgICBlcnJvckNvdW50KysKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGVycm9yQ291bnQgPiAyKSB0aHJvdyBlCiAgICAgICAgICAgICAgICAgICAgICAgIGRlbGF5KChlcnJvckNvdW50ICogODAwTCkuY29lcmNlQXRNb3N0KDJfNDAwTCkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgICAgICAgICBlcnJvckNvdW50KysKICAgICAgICAgICAgICAgICAgICAgICAgZS5wcmludE9uRGVidWcoKQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoZXJyb3JDb3VudCA+IDIpIHRocm93IGUKICAgICAgICAgICAgICAgICAgICAgICAgZGVsYXkoKGVycm9yQ291bnQgKiA4MDBMKS5jb2VyY2VBdE1vc3QoMl80MDBMKSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGxheUZpbGUoZmlsZTogRmlsZSwgcGxheWJhY2tLZXk6IFN0cmluZykgewogICAgICAgIHN0b3BIdHRwUGxheWJhY2soY2FuY2VsSm9iID0gZmFsc2UsIGNsZWFyU3RhdGUgPSBmYWxzZSkKICAgICAgICBtZWRpYVBsYXllciA9IE1lZGlhUGxheWVyKCkuYXBwbHkgewogICAgICAgICAgICBzZXRPbkNvbXBsZXRpb25MaXN0ZW5lciB7IHN0b3BIdHRwUGxheWJhY2soY2FuY2VsSm9iID0gZmFsc2UpIH0KICAgICAgICAgICAgc2V0T25FcnJvckxpc3RlbmVyIHsgXywgXywgXyAtPgogICAgICAgICAgICAgICAgc3RvcEh0dHBQbGF5YmFjayhjYW5jZWxKb2IgPSBmYWxzZSkKICAgICAgICAgICAgICAgIHRydWUKICAgICAgICAgICAgfQogICAgICAgICAgICBzZXREYXRhU291cmNlKGZpbGUuYWJzb2x1dGVQYXRoKQogICAgICAgICAgICBwcmVwYXJlQXN5bmMoKQogICAgICAgICAgICBzZXRPblByZXBhcmVkTGlzdGVuZXIgewogICAgICAgICAgICAgICAgX3BsYXliYWNrU3RhdGUudmFsdWUgPSBQbGF5YmFja1N0YXRlKGtleSA9IHBsYXliYWNrS2V5LCBwbGF5aW5nID0gdHJ1ZSkKICAgICAgICAgICAgICAgIGl0LnN0YXJ0KCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzdG9wSHR0cFBsYXliYWNrKGNhbmNlbEpvYjogQm9vbGVhbiA9IHRydWUsIGNsZWFyU3RhdGU6IEJvb2xlYW4gPSB0cnVlKSB7CiAgICAgICAgaWYgKGNhbmNlbEpvYikgewogICAgICAgICAgICBzcGVha0pvYj8uY2FuY2VsKCkKICAgICAgICAgICAgc3BlYWtKb2IgPSBudWxsCiAgICAgICAgfQogICAgICAgIG1lZGlhUGxheWVyPy5sZXQgeyBwbGF5ZXIgLT4KICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgcGxheWVyLnN0b3AoKQogICAgICAgICAgICAgICAgcGxheWVyLnJlbGVhc2UoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIG1lZGlhUGxheWVyID0gbnVsbAogICAgICAgIGlmIChjbGVhclN0YXRlKSB7CiAgICAgICAgICAgIF9wbGF5YmFja1N0YXRlLnZhbHVlID0gUGxheWJhY2tTdGF0ZSgpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNsZWFyUGxheWJhY2tTdGF0ZShrZXk6IFN0cmluZykgewogICAgICAgIGlmIChfcGxheWJhY2tTdGF0ZS52YWx1ZS5rZXkgPT0ga2V5KSB7CiAgICAgICAgICAgIF9wbGF5YmFja1N0YXRlLnZhbHVlID0gUGxheWJhY2tTdGF0ZSgpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNwZWVjaENhY2hlRGlyKCk6IEZpbGUgewogICAgICAgIHJldHVybiBGaWxlKGFwcEN0eC5jYWNoZURpciwgImFpQ2hhdFR0cyIpLmFwcGx5IHsgbWtkaXJzKCkgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNwZWVjaENhY2hlTmFtZSh0ZXh0OiBTdHJpbmcsIHJvdXRlOiBTcGVlY2hSb3V0ZSk6IFN0cmluZyB7CiAgICAgICAgdmFsIHJhdyA9IGxpc3RPZih0ZXh0LCByb3V0ZS50b0pzb24oKSkuam9pblRvU3RyaW5nKCJ8IikKICAgICAgICByZXR1cm4gTUQ1VXRpbHMubWQ1RW5jb2RlKHJhdykgKyAiLmF1ZGlvIgogICAgfQoKICAgIHByaXZhdGUgZnVuIGh0dHBUdHNGb3JSb3V0ZShyb3V0ZTogU3BlZWNoUm91dGUpOiBIdHRwVFRTPyB7CiAgICAgICAgdmFsIGlkID0gcm91dGUuZW5naW5lVmFsdWUudG9Mb25nT3JOdWxsKCkgPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gYXBwRGIuaHR0cFRUU0Rhby5nZXQoaWQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmFsbGJhY2tSb3V0ZShyb3V0ZTogU3BlZWNoUm91dGUpOiBTcGVlY2hSb3V0ZT8gewogICAgICAgIHZhbCBvcmlnaW5hbEtleSA9IFNwZWVjaFZvaWNlR3JvdXBSZXBvc2l0b3J5LnJvdXRlS2V5KHJvdXRlKQogICAgICAgIHJldHVybiBTcGVlY2hWb2ljZUdyb3VwUmVwb3NpdG9yeS5hc3NpZ25hYmxlUm91dGVzKCkKICAgICAgICAgICAgLmlmRW1wdHkgeyBTcGVlY2hWb2ljZUNhdGFsb2dSZXBvc2l0b3J5LmFzc2lnbmFibGVSb3V0ZXMoYXBwRGIuaHR0cFRUU0Rhby5hbGwpIH0KICAgICAgICAgICAgLmZpcnN0T3JOdWxsIHsgU3BlZWNoVm9pY2VHcm91cFJlcG9zaXRvcnkucm91dGVLZXkoaXQpICE9IG9yaWdpbmFsS2V5IH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzeXN0ZW1FbmdpbmVQYWNrYWdlKHJvdXRlSnNvbjogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIHJvdXRlID0gU3BlZWNoUm91dGUuZnJvbUpzb24ocm91dGVKc29uKQogICAgICAgIGlmIChyb3V0ZS5lbmdpbmVUeXBlICE9IFNwZWVjaFJvdXRlLkVOR0lORV9TWVNURU0pIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIHJvdXRlLmVuZ2luZVZhbHVlLnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICB9CgogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIEh0dHBTeW50aGVzaXNSZXN1bHQoCiAgICAgICAgdmFsIGZpbGU6IEZpbGU/ID0gbnVsbCwKICAgICAgICB2YWwgZmFsbGJhY2tSb3V0ZTogU3BlZWNoUm91dGU/ID0gbnVsbCwKICAgICAgICB2YWwgZXJyb3I6IFRocm93YWJsZT8gPSBudWxsCiAgICApCn0K
+package io.legado.app.ui.main.ai
+
+import android.media.MediaPlayer
+import android.os.Bundle
+import android.speech.tts.TextToSpeech
+import android.speech.tts.UtteranceProgressListener
+import com.script.ScriptException
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.HttpTTS
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.readaloud.speech.SpeechRoute
+import io.legado.app.help.readaloud.speech.SpeechVoiceCatalogRepository
+import io.legado.app.help.readaloud.speech.SpeechVoiceGroupRepository
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.printOnDebug
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import okhttp3.Response
+import org.mozilla.javascript.WrappedException
+import splitties.init.appCtx
+import java.io.File
+import java.net.ConnectException
+import java.net.SocketTimeoutException
+
+object AiChatSpeechPlayer : TextToSpeech.OnInitListener {
+
+    private const val AI_CHAT_SPEECH_SPEED = 10
+
+    data class PlaybackState(
+        val key: String = "",
+        val loading: Boolean = false,
+        val playing: Boolean = false
+    ) {
+        val active: Boolean get() = loading || playing
+    }
+
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+    private val _playbackState = MutableStateFlow(PlaybackState())
+    private var tts: TextToSpeech? = null
+    private var mediaPlayer: MediaPlayer? = null
+    private var speakJob: Job? = null
+    private var ready = false
+    private var pendingText: String = ""
+    private var pendingRouteJson: String = ""
+    private var pendingPlaybackKey: String = ""
+    private var enginePackage: String? = null
+
+    val playbackState: StateFlow<PlaybackState> = _playbackState.asStateFlow()
+
+    fun stopIfActive(key: String): Boolean {
+        if (key.isBlank()) return false
+        val state = _playbackState.value
+        if (state.key == key && state.active) {
+            stop()
+            return true
+        }
+        return false
+    }
+
+    fun speak(text: String, routeJson: String = "", playbackKey: String = playbackKeyFor(text)) {
+        val clean = sanitize(text)
+        if (clean.isBlank()) return
+        val route = SpeechRoute.fromJson(routeJson)
+        if (route.engineType == SpeechRoute.ENGINE_HTTP) {
+            speakHttp(clean, route, playbackKey)
+            return
+        }
+        stopHttpPlayback()
+        _playbackState.value = PlaybackState(key = playbackKey, loading = true)
+        val targetEnginePackage = systemEnginePackage(routeJson)
+        val engine = tts
+        if (engine == null || enginePackage != targetEnginePackage) {
+            pendingText = clean
+            pendingRouteJson = routeJson
+            pendingPlaybackKey = playbackKey
+            ready = false
+            engine?.stop()
+            engine?.shutdown()
+            enginePackage = targetEnginePackage
+            tts = if (targetEnginePackage.isNullOrBlank()) {
+                TextToSpeech(appCtx, this)
+            } else {
+                TextToSpeech(appCtx, this, targetEnginePackage)
+            }
+            return
+        }
+        if (!ready) {
+            pendingText = clean
+            pendingRouteJson = routeJson
+            pendingPlaybackKey = playbackKey
+            return
+        }
+        val utteranceId = "ai_chat_${System.currentTimeMillis()}"
+        engine.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
+            override fun onStart(utteranceId: String?) {
+                _playbackState.value = PlaybackState(key = playbackKey, playing = true)
+            }
+
+            override fun onDone(utteranceId: String?) {
+                clearPlaybackState(playbackKey)
+            }
+
+            @Deprecated("Deprecated in Java")
+            override fun onError(utteranceId: String?) {
+                clearPlaybackState(playbackKey)
+            }
+        })
+        val result = engine.speak(clean, TextToSpeech.QUEUE_FLUSH, Bundle.EMPTY, utteranceId)
+        if (result == TextToSpeech.ERROR) {
+            clearPlaybackState(playbackKey)
+        }
+    }
+
+    fun stop() {
+        pendingText = ""
+        pendingRouteJson = ""
+        pendingPlaybackKey = ""
+        tts?.stop()
+        stopHttpPlayback()
+        _playbackState.value = PlaybackState()
+    }
+
+    override fun onInit(status: Int) {
+        ready = status == TextToSpeech.SUCCESS
+        if (!ready) {
+            pendingText = ""
+            pendingRouteJson = ""
+            pendingPlaybackKey = ""
+            _playbackState.value = PlaybackState()
+            return
+        }
+        if (pendingText.isNotBlank()) {
+            val text = pendingText
+            val routeJson = pendingRouteJson
+            val playbackKey = pendingPlaybackKey
+            pendingText = ""
+            pendingRouteJson = ""
+            pendingPlaybackKey = ""
+            speak(text, routeJson, playbackKey.ifBlank { playbackKeyFor(text) })
+        }
+    }
+
+    private fun sanitize(text: String): String {
+        return text
+            .replace(Regex("""!\[[^\]]*]\([^)]*\)"""), "")
+            .replace(Regex("""<img\b[^>]*>""", RegexOption.IGNORE_CASE), "")
+            .replace(Regex("""```[\s\S]*?```"""), "")
+            .replace(Regex("""\s+"""), " ")
+            .trim()
+            .take(4_000)
+    }
+
+    private fun playbackKeyFor(text: String): String {
+        return MD5Utils.md5Encode(sanitize(text))
+    }
+
+    private fun speakHttp(text: String, route: SpeechRoute, playbackKey: String) {
+        stopHttpPlayback()
+        tts?.stop()
+        _playbackState.value = PlaybackState(key = playbackKey, loading = true)
+        speakJob = scope.launch {
+            val result = withContext(Dispatchers.IO) {
+                synthesizeHttp(text, route)
+            }
+            val file = result.file
+            if (file != null) {
+                playFile(file, playbackKey)
+            } else {
+                val fallback = result.fallbackRoute
+                if (fallback != null) {
+                    speak(text, fallback.toJson(), playbackKey)
+                } else {
+                    clearPlaybackState(playbackKey)
+                }
+            }
+        }
+    }
+
+    private suspend fun synthesizeHttp(text: String, route: SpeechRoute): HttpSynthesisResult {
+        val httpTts = httpTtsForRoute(route) ?: return HttpSynthesisResult(fallbackRoute = fallbackRoute(route))
+        val file = File(speechCacheDir(), speechCacheName(text, route))
+        if (file.exists() && file.length() > 0L) {
+            return HttpSynthesisResult(file = file)
+        }
+        return runCatching {
+            val stream = getSpeakStream(httpTts, text, route)
+            if (stream != null) {
+                file.outputStream().use { output ->
+                    stream.use { input -> input.copyTo(output) }
+                }
+                HttpSynthesisResult(file = file)
+            } else {
+                HttpSynthesisResult(fallbackRoute = fallbackRoute(route))
+            }
+        }.getOrElse { throwable ->
+            if (throwable is CancellationException) throw throwable
+            SpeechVoiceGroupRepository.markInvalidRoute(route, reason = "AI 聊天合成失败")
+            AppLog.put("AI 聊天 TTS 合成失败\n${throwable.localizedMessage}", throwable)
+            HttpSynthesisResult(fallbackRoute = fallbackRoute(route), error = throwable)
+        }
+    }
+
+    private suspend fun getSpeakStream(
+        httpTts: HttpTTS,
+        speakText: String,
+        route: SpeechRoute
+    ): java.io.InputStream? {
+        var errorCount = 0
+        while (true) {
+            try {
+                val analyzeUrl = AnalyzeUrl(
+                    httpTts.url,
+                    speakText = speakText,
+                    speakSpeed = AI_CHAT_SPEECH_SPEED,
+                    currentToneID = route.toneID,
+                    currentSpeakerName = route.speakerName,
+                    currentEmotionName = route.emotionName,
+                    currentEmotionTag = route.emotionTag,
+                    currentSpeechRouteJson = route.toJson(),
+                    source = httpTts,
+                    readTimeout = 300_000L,
+                    coroutineContext = currentCoroutineContext()
+                )
+                val response = runCatching {
+                    analyzeUrl.getResponseAwait().let { raw ->
+                        currentCoroutineContext().ensureActive()
+                        httpTts.loginCheckJs?.takeIf { it.isNotBlank() }
+                            ?.let { analyzeUrl.evalJS(it, raw) as Response }
+                            ?: raw
+                    }
+                }.getOrElse { throwable ->
+                    currentCoroutineContext().ensureActive()
+                    val checkJs = httpTts.loginCheckJs
+                    if (!checkJs.isNullOrBlank()) {
+                        runCatching {
+                            analyzeUrl.evalJS(checkJs, analyzeUrl.getErrResponse(throwable)) as Response
+                        }.getOrElse { throw throwable }
+                    } else {
+                        throw throwable
+                    }
+                }
+                response.headers["Content-Type"]?.substringBefore(";")?.let { contentType ->
+                    val expected = httpTts.contentType
+                    if (contentType == "application/json" || contentType.startsWith("text/")) {
+                        throw NoStackTraceException(response.peekBody(8_192).string())
+                    }
+                    if (!expected.isNullOrBlank() && !contentType.matches(expected.toRegex())) {
+                        throw NoStackTraceException("TTS服务器返回错误：" + response.peekBody(8_192).string())
+                    }
+                }
+                currentCoroutineContext().ensureActive()
+                return response.body.byteStream()
+            } catch (e: Exception) {
+                when (e) {
+                    is CancellationException -> throw e
+                    is ScriptException, is WrappedException -> {
+                        AppLog.put("AI 聊天 TTS JS 错误\n${e.localizedMessage}", e, true)
+                        e.printOnDebug()
+                        throw e
+                    }
+                    is SocketTimeoutException, is ConnectException -> {
+                        errorCount++
+                        if (errorCount > 2) throw e
+                        delay((errorCount * 800L).coerceAtMost(2_400L))
+                    }
+                    else -> {
+                        errorCount++
+                        e.printOnDebug()
+                        if (errorCount > 2) throw e
+                        delay((errorCount * 800L).coerceAtMost(2_400L))
+                    }
+                }
+            }
+        }
+    }
+
+    private fun playFile(file: File, playbackKey: String) {
+        stopHttpPlayback(cancelJob = false, clearState = false)
+        mediaPlayer = MediaPlayer().apply {
+            setOnCompletionListener { stopHttpPlayback(cancelJob = false) }
+            setOnErrorListener { _, _, _ ->
+                stopHttpPlayback(cancelJob = false)
+                true
+            }
+            setDataSource(file.absolutePath)
+            prepareAsync()
+            setOnPreparedListener {
+                _playbackState.value = PlaybackState(key = playbackKey, playing = true)
+                it.start()
+            }
+        }
+    }
+
+    private fun stopHttpPlayback(cancelJob: Boolean = true, clearState: Boolean = true) {
+        if (cancelJob) {
+            speakJob?.cancel()
+            speakJob = null
+        }
+        mediaPlayer?.let { player ->
+            runCatching {
+                player.stop()
+                player.release()
+            }
+        }
+        mediaPlayer = null
+        if (clearState) {
+            _playbackState.value = PlaybackState()
+        }
+    }
+
+    private fun clearPlaybackState(key: String) {
+        if (_playbackState.value.key == key) {
+            _playbackState.value = PlaybackState()
+        }
+    }
+
+    private fun speechCacheDir(): File {
+        return File(appCtx.cacheDir, "aiChatTts").apply { mkdirs() }
+    }
+
+    private fun speechCacheName(text: String, route: SpeechRoute): String {
+        val raw = listOf(text, route.toJson()).joinToString("|")
+        return MD5Utils.md5Encode(raw) + ".audio"
+    }
+
+    private fun httpTtsForRoute(route: SpeechRoute): HttpTTS? {
+        val id = route.engineValue.toLongOrNull() ?: return null
+        return appDb.httpTTSDao.get(id)
+    }
+
+    private fun fallbackRoute(route: SpeechRoute): SpeechRoute? {
+        val originalKey = SpeechVoiceGroupRepository.routeKey(route)
+        return SpeechVoiceGroupRepository.assignableRoutes()
+            .ifEmpty { SpeechVoiceCatalogRepository.assignableRoutes(appDb.httpTTSDao.all) }
+            .firstOrNull { SpeechVoiceGroupRepository.routeKey(it) != originalKey }
+    }
+
+    private fun systemEnginePackage(routeJson: String): String? {
+        val route = SpeechRoute.fromJson(routeJson)
+        if (route.engineType != SpeechRoute.ENGINE_SYSTEM) return null
+        return route.engineValue.takeIf { it.isNotBlank() }
+    }
+
+    private data class HttpSynthesisResult(
+        val file: File? = null,
+        val fallbackRoute: SpeechRoute? = null,
+        val error: Throwable? = null
+    )
+}

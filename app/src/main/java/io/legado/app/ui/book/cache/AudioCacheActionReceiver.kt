@@ -1,1 +1,14 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suY2FjaGUKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQnJvYWRjYXN0UmVjZWl2ZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CgpjbGFzcyBBdWRpb0NhY2hlQWN0aW9uUmVjZWl2ZXIgOiBCcm9hZGNhc3RSZWNlaXZlcigpIHsKCiAgICBvdmVycmlkZSBmdW4gb25SZWNlaXZlKGNvbnRleHQ6IENvbnRleHQsIGludGVudDogSW50ZW50KSB7CiAgICAgICAgdmFsIGJvb2tVcmwgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoQXVkaW9DYWNoZVRhc2tNYW5hZ2VyLkVYVFJBX0JPT0tfVVJMKSA/OiByZXR1cm4KICAgICAgICBBdWRpb0NhY2hlVGFza01hbmFnZXIudG9nZ2xlUGF1c2UoYm9va1VybCkKICAgIH0KCn0K
+package io.legado.app.ui.book.cache
+
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+
+class AudioCacheActionReceiver : BroadcastReceiver() {
+
+    override fun onReceive(context: Context, intent: Intent) {
+        val bookUrl = intent.getStringExtra(AudioCacheTaskManager.EXTRA_BOOK_URL) ?: return
+        AudioCacheTaskManager.togglePause(bookUrl)
+    }
+
+}

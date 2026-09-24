@@ -1,1 +1,173 @@
-LyoqCiAqIOWFrOWFseWHveaVsAogKi8KLy/lhajlsYDnmoTphY3nva7mlofku7YgCnZhciBjb25maWcgPSB7CglmaWxlVHlwZXM6ICJ0eHR8ZXB1Ynx1bWR8cGRmfG1vYml8YXp3M3xhenciLCAvL+WFgeiuuOS4iuS8oOeahOaWh+S7tuagvOW8jyAidHh0fGVwdWIiIC8vIHxkb2N8ZG9jeHx3cHN8eGxzfHhsc3h8ZXR8cHB0fHBwdHh8ZHBzCgkvL3VybCA6ICJodHRwOi8vIitsb2NhdGlvbi5ob3N0KyI/YWN0aW9uPWFkZEJvb2siLC8vImh0dHA6Ly9sb2NhbGhvc3QvdC9wb3N0LnBocCIsLy8KCXVybDogIi4uL2FkZExvY2FsQm9vayIsCglmaWxlTGltaXRTaXplIDogNTAwICogMTAyNCAqMTAyNAoKfTsKCi8v5paH5Lu25a+55bqU5bqP5Y+3CnZhciBmaWxlTWFwID0ge307CgovKioKICogSFRNTDUg5ZKMIGZsYXNoIOWFrOeUqO+8jOaJgOacieaWh+S7tuWvueixoembhuWQiAogKiBAdmFyIGFycmF5CiAqLwp2YXIgZmlsZXNVcGxvYWQJPSBbXTsgLy8KCi8v5Yid5aeL5YyW6KGo5qC8CmluaXQoKTsKCmZ1bmN0aW9uIGluaXQoKXsKCS8v5Yik5pat5rWP6KeI5Zmo55qE6auY5bqm6aKE55WZ56m66KGo5qC8Cgl2YXIgdHJfbnVtID0gcGFyc2VJbnQoTWF0aC5yb3VuZCgoKHdpbmRvdy5pbm5lckhlaWdodCB8fCBkb2N1bWVudC5kb2N1bWVudEVsZW1lbnQuY2xpZW50SGVpZ2h0KSAqLjUpLzQzKSk7Cgl2YXIgaXRlbSA9ICAnPHRyIGRhdGEtanM9Iml0ZW0iIGRhdGEtc3RhdHVzPSJpbml0Ij4nICsKCQknPHRkPjxzcGFuPjwvc3Bhbj48L3RkPicgKwoJCSc8dGQ+PHNwYW4+PC9zcGFuPjwvdGQ+JyArCgkJJzx0ZD48c3Bhbj48L3NwYW4+PC90ZD4nICsKCQknPHRkPjxzcGFuPjxpPjwvaT48L3NwYW4+PC90ZD4nICsKCQknPC90cj4nOwoJdmFyIGkgPSAwOwoJdmFyIEhUTUwgPSAnJzsKCXdoaWxlKGkgPCB0cl9udW0pewoJCUhUTUwgPSBIVE1MICsgaXRlbTsKCQlpICsrOwoJfQoJJCgnI2RyYWcgdGFibGUgdGJvZHknKS5wcmVwZW5kKEhUTUwpOwp9CgovL+e7n+iuoeaWh+S7tuWkp+WwjwpmdW5jdGlvbiBjb3VudEZpbGVTaXplKGZpbGVTaXplKQp7Cgl2YXIgS0IgID0gMTAyNDsKCXZhciBNQiA9IDEwMjQgKiAxMDI0OwoJaWYoS0IgPj0gZmlsZVNpemUpewoJICAgcmV0dXJuIGZpbGVTaXplKyJCIjsKCX1lbHNlIGlmKE1CID49IGZpbGVTaXplKXsKCQlyZXR1cm4gKGZpbGVTaXplL0tCKS50b0ZpeGVkKDIpKyJLQiI7Cgl9ZWxzZXsKCQlyZXR1cm4gKGZpbGVTaXplL01CKS50b0ZpeGVkKDIpKyJNQiI7Cgl9Cn0KCi8v5aaC5p6c5paH5Lu25aSq6ZW/6L+b6KGM5oiq5Y+WCmZ1bmN0aW9uIHN1YnN0cl9zdHJpbmcobmFtZSkKewoJdmFyIG1heExlbiA9IDMwOwoJdmFyIGxlbiA9IG5hbWUubGVuZ3RoOwoJaWYobGVuIDwgbWF4TGVuIClyZXR1cm4gbmFtZTsKCgl2YXIgbGFzdEluZGV4ID0gbmFtZS5sYXN0SW5kZXhPZigiLiIpOwoJdmFyIHN1ZmZpeCAgICA9IG5hbWUuc3Vic3RyKGxhc3RJbmRleCk7Cgl2YXIgcHJlICAgICAgID0gbmFtZS5zdWJzdHIoMCxsYXN0SW5kZXgpOwoJdmFyIHByZUxlbiAgICA9IHByZS5sZW5ndGg7Cgl2YXIgcHJlU3RhcnQgID0gcHJlTGVuIC0gMjA7CgkvL+WJjemdojEw5LiqICsg5ZCO6Z2iNeS4qgoJdmFyIGZpbGVOYW1lICA9ICBwcmUuc3Vic3RyKDAsMjApICsgIi4uLi4iICsgcHJlLnN1YnN0ciggcHJlU3RhcnQgPiA0ID8gLTQgOiAtcHJlU3RhcnQgLCA0KStzdWZmaXg7CglyZXR1cm4gZmlsZU5hbWUKfQoKCmZ1bmN0aW9uIGNoZWNrRmlsZShmaWxlKSB7CglpZiAoIWZpbGUubmFtZSB8fCAhZmlsZS5uYW1lLnRvTG93ZXJDYXNlKCkubWF0Y2goJygnK2NvbmZpZy5maWxlVHlwZXMrJykkJykpIHsKCQlyZXR1cm4gIuagvOW8j+S4jeaUr+aMgSI7Cgl9CgoJdmFyIGxlbiA9IGZpbGVzVXBsb2FkLmxlbmd0aDsKCWZvcih2YXIgaT0wOyBpPCBsZW47IGkrKyl7CgkJaWYoZmlsZXNVcGxvYWRbaV0ubmFtZSA9PSBmaWxlLm5hbWUpCXsKCQkJcmV0dXJuICLmlofku7blt7LlrZjlnKgiOwoJCX0KCX0KCXJldHVybiBudWxsOwp9CgovKioKICog5re75Yqg5paH5Lu25pe277yM5Zue6LCD55qE5Ye95pWwCiAqIEBwYXJhbSBvYmplY3QgZmlsZSDmlofku7blr7nosaEKICogQHBhcmFtIGludCB0eXBlIDAg5pivc3dmIOS4iuS8oOeahO+8jDEg5pivaHRtbDXkuIrkvKDnmoQKICovCmZ1bmN0aW9uIGZpbGVRdWV1ZWRQQyhmaWxlLCB0eXBlKQp7Cgl2YXIgc2l6ZT0wICxmaWQ9ZmlsZS5pZCwgbmFtZT0iIjsKCXR5cGUgPSB0eXBlIHx8IDA7CgoJaWYoZmlsZSAhPSB1bmRlZmluZWQgKQoJewoJCS8v6K6h566X5paH5Lu25aSn5bCPIOWNleS9jU1CCgkJc2l6ZSA9IGNvdW50RmlsZVNpemUoZmlsZS5zaXplKTsKCQluYW1lID0gc3Vic3RyX3N0cmluZyhmaWxlLm5hbWUpOwoKCQkvL+WmguaenOayoeacieaJvuWIsOi/meS4quiKgueCue+8jOWFiOWIm+W7ugoJCWlmICgkKCcjZHJhZyB0Ym9keSB0cjpsYXN0LWNoaWxkJykucHJldigpLmF0dHIoJ2RhdGEtc3RhdHVzJykgIT0gJ2luaXQnICl7CgkJCXZhciBIVE1MID0gICc8dHIgZGF0YS1qcz0iaXRlbSIgZGF0YS1zdGF0dXM9ImluaXQiPicgKwoJCQkJJzx0ZD48c3Bhbj48L3NwYW4+PC90ZD4nICsKCQkJCSc8dGQ+PHNwYW4+PC9zcGFuPjwvdGQ+JyArCgkJCQknPHRkPjxzcGFuPjwvc3Bhbj48L3RkPicgKwoJCQkJJzx0ZD48c3Bhbj48aT48L2k+PC9zcGFuPjwvdGQ+JyArCgkJCQknPC90cj4nOwoKCQkJJCgiI2RyYWcgdGJvZHkgdHI6bGFzdC1jaGlsZCIpLmJlZm9yZShIVE1MKTsKCQl9CgoJCXZhciBpID0gJCgnI2RyYWcgW2RhdGEtc3RhdHVzPWluaXRdJykuZXEoMCkuaW5kZXgoJyNkcmFnIFtkYXRhLWpzPWl0ZW1dJyk7CgoJCSQoJyNkcmFnIFtkYXRhLWpzPWl0ZW1dJykuZXEoaSkuY2hpbGRyZW4oKS5lcSgwKS5maW5kKCdzcGFuJykuaHRtbChpKzEpOwoJCSQoJyNkcmFnIFtkYXRhLWpzPWl0ZW1dJykuZXEoaSkuY2hpbGRyZW4oKS5lcSgxKS5maW5kKCdzcGFuJykuaHRtbChuYW1lKTsKCQkkKCcjZHJhZyBbZGF0YS1qcz1pdGVtXScpLmVxKGkpLmNoaWxkcmVuKCkuZXEoMikuZmluZCgnc3BhbicpLmh0bWwoc2l6ZSk7CgkJJCgnI2RyYWcgW2RhdGEtanM9aXRlbV0nKS5lcShpKS5jaGlsZHJlbigpLmVxKDMpLmZpbmQoJ3NwYW4gaScpLmFkZENsYXNzKCdyZWQnKS5odG1sKCcwJScpOwoJCSQoJyNkcmFnIFtkYXRhLWpzPWl0ZW1dJykuZXEoaSkuYXR0cignZGF0YS1zdGF0dXMnLCAnZWQnKTsKCgkJZmlsZU1hcFtmaWxlLm5hbWVdID0gJCgnI2RyYWcgW2RhdGEtanM9aXRlbV0nKS5lcShpKS5jaGlsZHJlbigpLmVxKDMpLmZpbmQoJ3NwYW4gaScpOwoKCX0KfQoKLy/kuIrkvKDml7bov5Tlm57nmoTnirbmgIEKZnVuY3Rpb24gdXBsb2FkUHJvZ3Jlc3MoZmlsZSwgYnl0ZXNMb2FkZWQsIGJ5dGVzVG90YWwpCnsKCWZpbGVNYXBbZmlsZS5uYW1lXS5odG1sKHBhcnNlSW50KChieXRlc0xvYWRlZC9ieXRlc1RvdGFsKSoxMDApKyIlIik7Cn0KCgovL+S4iuS8oOaIkOWKnwpmdW5jdGlvbiB1cGxvYWRTdWNjZXNzKGZpbGUsIHNlcnZlckRhdGEsIHJlcykKewoJZmlsZU1hcFtmaWxlLm5hbWVdLnJlbW92ZUNsYXNzKCdyZWQnKS5hZGRDbGFzcygnb3BfcmlnaHQnKS5odG1sKCcnKTsKfQoKLyoqCiAqIOafpeaJvuWcqOaVsOe7hOS4reeahOS9jee9rgogKi8KZnVuY3Rpb24gZmluZE9iamVjdEtleSAob2JqZWN0LCBmaWQpewoJdmFyIGxlbiA9IG9iamVjdC5sZW5ndGg7IAoJZm9yKHZhciBpPTA7IGk8bGVuOyBpKyspewoJCWlmKG9iamVjdFtpXS5pZCA9PSBmaWQpewoJCQlyZXR1cm4gaTsKCQl9Cgl9CglyZXR1cm4gLTE7Cn0KCi8qKgogKiDku47lhajlsYDnmoTmlofku7bpm4blkIjkuK3np7vpmaTmlofku7bvvIzkuIDoiKzkuIrkvKDlpLHotKXml7bkvb/nlKgKICogQHBhcmFtIGFycmF5IGZpbGVzICAg5paH5Lu25a+56LGh6ZuG5ZCIICBbe30se30se31dCiAqIEBwYXJhbSBpbnQgZmlkICDopoHliKDpmaTnmoTmlofku7ZpZAogKiBAcmV0dXJuIOWIoOmZpOWQjueahOaVsOe7hO+8jCAg5YW25a6e5pWw57uE5piv5byV55So57G75Z6L5Y+v5Lul5LiN6L+U5ZueCiAqLwpmdW5jdGlvbiByZW1vdmVGaWxlRnJvbUZpbGVzVXBsb2FkKGZpbGVzLCBmaWQpewoJLy9jb25zb2xlLmxvZyhjdXJyVXBsb2FkZmlsZSk7CgoJdmFyIGZpbGVzVXBsb2FkS2V5ID0gLTE7CgkKCWZpbGVzVXBsb2FkS2V5ID0gZmluZE9iamVjdEtleShmaWxlcywgZmlkKTsKCS8v5LuO5YWo5bGA5paH5Lu25Lit56e76ZmkCglpZihmaWxlc1VwbG9hZEtleSA+IC0xKQoJCSBmaWxlcy5zcGxpY2UoZmlsZXNVcGxvYWRLZXksIDEpOwoKCXJldHVybiBmaWxlczsKfQ==
+/**
+ * 公共函数
+ */
+//全局的配置文件 
+var config = {
+	fileTypes: "txt|epub|umd|pdf|mobi|azw3|azw", //允许上传的文件格式 "txt|epub" // |doc|docx|wps|xls|xlsx|et|ppt|pptx|dps
+	//url : "http://"+location.host+"?action=addBook",//"http://localhost/t/post.php",//
+	url: "../addLocalBook",
+	fileLimitSize : 500 * 1024 *1024
+
+};
+
+//文件对应序号
+var fileMap = {};
+
+/**
+ * HTML5 和 flash 公用，所有文件对象集合
+ * @var array
+ */
+var filesUpload	= []; //
+
+//初始化表格
+init();
+
+function init(){
+	//判断浏览器的高度预留空表格
+	var tr_num = parseInt(Math.round(((window.innerHeight || document.documentElement.clientHeight) *.5)/43));
+	var item =  '<tr data-js="item" data-status="init">' +
+		'<td><span></span></td>' +
+		'<td><span></span></td>' +
+		'<td><span></span></td>' +
+		'<td><span><i></i></span></td>' +
+		'</tr>';
+	var i = 0;
+	var HTML = '';
+	while(i < tr_num){
+		HTML = HTML + item;
+		i ++;
+	}
+	$('#drag table tbody').prepend(HTML);
+}
+
+//统计文件大小
+function countFileSize(fileSize)
+{
+	var KB  = 1024;
+	var MB = 1024 * 1024;
+	if(KB >= fileSize){
+	   return fileSize+"B";
+	}else if(MB >= fileSize){
+		return (fileSize/KB).toFixed(2)+"KB";
+	}else{
+		return (fileSize/MB).toFixed(2)+"MB";
+	}
+}
+
+//如果文件太长进行截取
+function substr_string(name)
+{
+	var maxLen = 30;
+	var len = name.length;
+	if(len < maxLen )return name;
+
+	var lastIndex = name.lastIndexOf(".");
+	var suffix    = name.substr(lastIndex);
+	var pre       = name.substr(0,lastIndex);
+	var preLen    = pre.length;
+	var preStart  = preLen - 20;
+	//前面10个 + 后面5个
+	var fileName  =  pre.substr(0,20) + "...." + pre.substr( preStart > 4 ? -4 : -preStart , 4)+suffix;
+	return fileName
+}
+
+
+function checkFile(file) {
+	if (!file.name || !file.name.toLowerCase().match('('+config.fileTypes+')$')) {
+		return "格式不支持";
+	}
+
+	var len = filesUpload.length;
+	for(var i=0; i< len; i++){
+		if(filesUpload[i].name == file.name)	{
+			return "文件已存在";
+		}
+	}
+	return null;
+}
+
+/**
+ * 添加文件时，回调的函数
+ * @param object file 文件对象
+ * @param int type 0 是swf 上传的，1 是html5上传的
+ */
+function fileQueuedPC(file, type)
+{
+	var size=0 ,fid=file.id, name="";
+	type = type || 0;
+
+	if(file != undefined )
+	{
+		//计算文件大小 单位MB
+		size = countFileSize(file.size);
+		name = substr_string(file.name);
+
+		//如果没有找到这个节点，先创建
+		if ($('#drag tbody tr:last-child').prev().attr('data-status') != 'init' ){
+			var HTML =  '<tr data-js="item" data-status="init">' +
+				'<td><span></span></td>' +
+				'<td><span></span></td>' +
+				'<td><span></span></td>' +
+				'<td><span><i></i></span></td>' +
+				'</tr>';
+
+			$("#drag tbody tr:last-child").before(HTML);
+		}
+
+		var i = $('#drag [data-status=init]').eq(0).index('#drag [data-js=item]');
+
+		$('#drag [data-js=item]').eq(i).children().eq(0).find('span').html(i+1);
+		$('#drag [data-js=item]').eq(i).children().eq(1).find('span').html(name);
+		$('#drag [data-js=item]').eq(i).children().eq(2).find('span').html(size);
+		$('#drag [data-js=item]').eq(i).children().eq(3).find('span i').addClass('red').html('0%');
+		$('#drag [data-js=item]').eq(i).attr('data-status', 'ed');
+
+		fileMap[file.name] = $('#drag [data-js=item]').eq(i).children().eq(3).find('span i');
+
+	}
+}
+
+//上传时返回的状态
+function uploadProgress(file, bytesLoaded, bytesTotal)
+{
+	fileMap[file.name].html(parseInt((bytesLoaded/bytesTotal)*100)+"%");
+}
+
+
+//上传成功
+function uploadSuccess(file, serverData, res)
+{
+	fileMap[file.name].removeClass('red').addClass('op_right').html('');
+}
+
+/**
+ * 查找在数组中的位置
+ */
+function findObjectKey (object, fid){
+	var len = object.length; 
+	for(var i=0; i<len; i++){
+		if(object[i].id == fid){
+			return i;
+		}
+	}
+	return -1;
+}
+
+/**
+ * 从全局的文件集合中移除文件，一般上传失败时使用
+ * @param array files   文件对象集合  [{},{},{}]
+ * @param int fid  要删除的文件id
+ * @return 删除后的数组，  其实数组是引用类型可以不返回
+ */
+function removeFileFromFilesUpload(files, fid){
+	//console.log(currUploadfile);
+
+	var filesUploadKey = -1;
+	
+	filesUploadKey = findObjectKey(files, fid);
+	//从全局文件中移除
+	if(filesUploadKey > -1)
+		 files.splice(filesUploadKey, 1);
+
+	return files;
+}

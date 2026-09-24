@@ -1,1 +1,232 @@
-aW1wb3J0IGNvbnRleHRsaWIKaW1wb3J0IGltcG9ydGxpYi51dGlsCmltcG9ydCBpbwppbXBvcnQganNvbgppbXBvcnQgb3MKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBzdWJwcm9jZXNzCmltcG9ydCBzeXMKaW1wb3J0IHRlbXBmaWxlCmltcG9ydCB1bml0dGVzdApmcm9tIHVuaXR0ZXN0Lm1vY2sgaW1wb3J0IHBhdGNoCmltcG9ydCB1cmxsaWIuZXJyb3IKaW1wb3J0IHppcGZpbGUKCgpTQ1JJUFQgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXSAvICdzeW5jX2dpdGVlX3JlbGVhc2UucHknCnNwZWMgPSBpbXBvcnRsaWIudXRpbC5zcGVjX2Zyb21fZmlsZV9sb2NhdGlvbignYXJjaGl2ZV9naXRlZV9zeW5jJywgU0NSSVBUKQpzeW5jID0gaW1wb3J0bGliLnV0aWwubW9kdWxlX2Zyb21fc3BlYyhzcGVjKQpzcGVjLmxvYWRlci5leGVjX21vZHVsZShzeW5jKQoKCmNsYXNzIEdpdGVlUmVsZWFzZVNhZmV0eVRlc3QodW5pdHRlc3QuVGVzdENhc2UpOgogICAgZGVmIHNldFVwKHNlbGYpOgogICAgICAgIHNlbGYuZGlyZWN0b3J5ID0gdGVtcGZpbGUuVGVtcG9yYXJ5RGlyZWN0b3J5KCkKICAgICAgICBzZWxmLmFkZENsZWFudXAoc2VsZi5kaXJlY3RvcnkuY2xlYW51cCkKICAgICAgICBzZWxmLmFwayA9IFBhdGgoc2VsZi5kaXJlY3RvcnkubmFtZSkgLyAncmVhZGVyXzEyMy5hcGsnCiAgICAgICAgd2l0aCB6aXBmaWxlLlppcEZpbGUoc2VsZi5hcGssICd3JykgYXMgYXJjaGl2ZToKICAgICAgICAgICAgYXJjaGl2ZS53cml0ZXN0cignQW5kcm9pZE1hbmlmZXN0LnhtbCcsIGIndGVzdCBtYW5pZmVzdCcpCiAgICAgICAgICAgIGFyY2hpdmUud3JpdGVzdHIoJ2NsYXNzZXMuZGV4JywgYid0ZXN0IHBheWxvYWQnKQogICAgICAgIHNlbGYub2xkID0geydpZCc6IDExLCAnbmFtZSc6ICdyZWFkZXJfMTIyLmFwaycsCiAgICAgICAgICAgICAgICAgICAgJ2Jyb3dzZXJfZG93bmxvYWRfdXJsJzogJ2h0dHBzOi8vZ2l0ZWUuY29tL3Rlc3QvcmVhZGVyXzEyMi5hcGsnfQogICAgICAgIHNlbGYubmV3ID0geydpZCc6IDEyLCAnbmFtZSc6IHNlbGYuYXBrLm5hbWUsCiAgICAgICAgICAgICAgICAgICAgJ2Jyb3dzZXJfZG93bmxvYWRfdXJsJzogJ2h0dHBzOi8vZ2l0ZWUuY29tL3Rlc3QvcmVhZGVyXzEyMy5hcGsnfQoKICAgIGRlZiB0ZXN0X3Rva2VuX2hhc19ub19lbWJlZGRlZF9mYWxsYmFjayhzZWxmKToKICAgICAgICB3aXRoIHBhdGNoLmRpY3Qob3MuZW52aXJvbiwge30sIGNsZWFyPVRydWUpOgogICAgICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzUmVnZXgoUnVudGltZUVycm9yLCAnR0lURUVfVE9LRU4gaXMgcmVxdWlyZWQnKToKICAgICAgICAgICAgICAgIHN5bmMudG9rZW4oKQoKICAgIGRlZiB0ZXN0X21pc3NpbmdfcmVsZWFzZV9pc19hdmFpbGFibGVfZm9yX2NyZWF0aW9uKHNlbGYpOgogICAgICAgIGZhaWx1cmUgPSB1cmxsaWIuZXJyb3IuSFRUUEVycm9yKCdodHRwczovL2dpdGVlLmNvbS9hcGkvdjUvdGVzdCcsIDQwNCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAnTm90IEZvdW5kJywge30sIGlvLkJ5dGVzSU8oYidub3QgZm91bmQnKSkKICAgICAgICB3aXRoIHBhdGNoLm9iamVjdChzeW5jLCAndG9rZW4nLCByZXR1cm5fdmFsdWU9J3N5bnRoZXRpYycpLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYy51cmxsaWIucmVxdWVzdCwgJ3VybG9wZW4nLCBzaWRlX2VmZmVjdD1mYWlsdXJlKToKICAgICAgICAgICAgc2VsZi5hc3NlcnRJc05vbmUoc3luYy5naXRlZV9nZXRfcmVsZWFzZSgnbmV3LXJlbGVhc2UnKSkKCiAgICBkZWYgdGVzdF9yZWxlYXNlX2F1dGhlbnRpY2F0aW9uX2Vycm9yX2lzX25vdF90cmVhdGVkX2FzX21pc3Npbmcoc2VsZik6CiAgICAgICAgZmFpbHVyZSA9IHVybGxpYi5lcnJvci5IVFRQRXJyb3IoJ2h0dHBzOi8vZ2l0ZWUuY29tL2FwaS92NS90ZXN0JywgNDAxLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICdVbmF1dGhvcml6ZWQnLCB7fSwgaW8uQnl0ZXNJTyhiJ3VuYXV0aG9yaXplZCcpKQogICAgICAgIHdpdGggcGF0Y2gub2JqZWN0KHN5bmMsICd0b2tlbicsIHJldHVybl92YWx1ZT0nc3ludGhldGljJyksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLnVybGxpYi5yZXF1ZXN0LCAndXJsb3BlbicsIHNpZGVfZWZmZWN0PWZhaWx1cmUpOgogICAgICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKHN5bmMuQXBpRXJyb3IpIGFzIHJhaXNlZDoKICAgICAgICAgICAgICAgIHN5bmMuZ2l0ZWVfZ2V0X3JlbGVhc2UoJ25ldy1yZWxlYXNlJykKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJhaXNlZC5leGNlcHRpb24uc3RhdHVzLCA0MDEpCgogICAgZGVmIHRlc3RfaHR0cF9lcnJvcnNfbmV2ZXJfaW5jbHVkZV90b2tlbl9vcl9yZXNwb25zZV9ib2R5KHNlbGYpOgogICAgICAgIHNlY3JldCA9ICdzeW50aGV0aWMtZ2l0ZWUtdGVzdC1zZWNyZXQnCiAgICAgICAgdXJsID0gJ2h0dHBzOi8vZ2l0ZWUuY29tL2FwaS92NS90ZXN0P2FjY2Vzc190b2tlbj0nICsgc2VjcmV0CiAgICAgICAgZmFpbHVyZSA9IHVybGxpYi5lcnJvci5IVFRQRXJyb3IodXJsLCA0MDMsICdkZW5pZWQnLCB7fSwgaW8uQnl0ZXNJTyhzZWNyZXQuZW5jb2RlKCkpKQogICAgICAgIHdpdGggcGF0Y2guZGljdChvcy5lbnZpcm9uLCB7J0dJVEVFX1RPS0VOJzogc2VjcmV0fSksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLnVybGxpYi5yZXF1ZXN0LCAndXJsb3BlbicsIHNpZGVfZWZmZWN0PWZhaWx1cmUpOgogICAgICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKFJ1bnRpbWVFcnJvcikgYXMgcmFpc2VkOgogICAgICAgICAgICAgICAgc3luYy5yZXF1ZXN0X2pzb24oJ0dFVCcsIHVybCkKICAgICAgICBzZWxmLmFzc2VydE5vdEluKHNlY3JldCwgc3RyKHJhaXNlZC5leGNlcHRpb24pKQogICAgICAgIHNlbGYuYXNzZXJ0Tm90SW4oJ2FjY2Vzc190b2tlbicsIHN0cihyYWlzZWQuZXhjZXB0aW9uKSkKICAgICAgICBzZWxmLmFzc2VydEluKCc0MDMnLCBzdHIocmFpc2VkLmV4Y2VwdGlvbikpCgogICAgZGVmIHRlc3RfYXV0aF9oZWxwZXJfcmVhZHNfZW52aXJvbm1lbnRfd2l0aG91dF9zYXZpbmdfdG9rZW4oc2VsZik6CiAgICAgICAgc2VjcmV0ID0gJ3N5bnRoZXRpYy1naXRlZS10ZXN0LXNlY3JldCcKICAgICAgICB3aXRoIHBhdGNoLmRpY3Qob3MuZW52aXJvbiwgeydHSVRFRV9UT0tFTic6IHNlY3JldH0pOgogICAgICAgICAgICB3aXRoIHN5bmMuZ2l0ZWVfZ2l0X2Vudmlyb25tZW50KCkgYXMgZW52aXJvbm1lbnQ6CiAgICAgICAgICAgICAgICB3cmFwcGVyID0gUGF0aChlbnZpcm9ubWVudFsnR0lUX0FTS1BBU1MnXSkKICAgICAgICAgICAgICAgIGhlbHBlciA9IHdyYXBwZXIucGFyZW50IC8gJ2Fza3Bhc3MucHknCiAgICAgICAgICAgICAgICBzZWxmLmFzc2VydE5vdEluKHNlY3JldCwgaGVscGVyLnJlYWRfdGV4dChlbmNvZGluZz0ndXRmLTgnKSkKICAgICAgICAgICAgICAgIHNlbGYuYXNzZXJ0Tm90SW4oc2VjcmV0LCB3cmFwcGVyLnJlYWRfdGV4dChlbmNvZGluZz0ndXRmLTgnKSkKICAgICAgICAgICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoZW52aXJvbm1lbnRbJ0dJVF9URVJNSU5BTF9QUk9NUFQnXSwgJzAnKQogICAgICAgICAgICAgICAgcmVzdWx0ID0gc3VicHJvY2Vzcy5ydW4oW3N5cy5leGVjdXRhYmxlLCBzdHIoaGVscGVyKSwgJ1Bhc3N3b3JkIGZvciBHaXRlZTonXSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVudj1lbnZpcm9ubWVudCwgdGV4dD1UcnVlLCBjYXB0dXJlX291dHB1dD1UcnVlLCBjaGVjaz1UcnVlKQogICAgICAgICAgICAgICAgc2VsZi5hc3NlcnRFcXVhbChyZXN1bHQuc3Rkb3V0LnN0cmlwKCksIHNlY3JldCkKICAgICAgICAgICAgc2VsZi5hc3NlcnRGYWxzZSh3cmFwcGVyLmV4aXN0cygpKQoKICAgIGRlZiBmYWtlX2dpdChzZWxmLCBleGlzdGluZ19zaGE9Tm9uZSk6CiAgICAgICAgY2FsbHMgPSBbXQoKICAgICAgICBkZWYgcnVuKGFyZ3MsIGNoZWNrPVRydWUsIGVudj1Ob25lKToKICAgICAgICAgICAgY2FsbHMuYXBwZW5kKGFyZ3MpCiAgICAgICAgICAgIG91dHB1dCwgY29kZSA9ICcnLCAwCiAgICAgICAgICAgIGlmIGFyZ3NbMF0gPT0gJ3Jldi1wYXJzZSc6CiAgICAgICAgICAgICAgICBvdXRwdXQgPSAnYScgKiA0MCArICdcbicKICAgICAgICAgICAgaWYgJ2xzLXJlbW90ZScgaW4gYXJnczoKICAgICAgICAgICAgICAgIGlmIGV4aXN0aW5nX3NoYSBpcyBOb25lOgogICAgICAgICAgICAgICAgICAgIGNvZGUgPSAyCiAgICAgICAgICAgICAgICBlbHNlOgogICAgICAgICAgICAgICAgICAgIG91dHB1dCA9IGV4aXN0aW5nX3NoYSArICdcdHJlZnMvdGFncy9hcmNoaXZlLXYxNFxuJwogICAgICAgICAgICByZXR1cm4gc3VicHJvY2Vzcy5Db21wbGV0ZWRQcm9jZXNzKGFyZ3MsIGNvZGUsIG91dHB1dCwgJycpCgogICAgICAgIHJldHVybiBjYWxscywgcnVuCgogICAgZGVmIHRlc3RfY29uZmxpY3RpbmdfcmVtb3RlX3RhZ19pc19uZXZlcl9mb3JjZWQoc2VsZik6CiAgICAgICAgY2FsbHMsIHJ1biA9IHNlbGYuZmFrZV9naXQoJ2InICogNDApCiAgICAgICAgd2l0aCBwYXRjaC5vYmplY3Qoc3luYywgJ3J1bl9naXQnLCBzaWRlX2VmZmVjdD1ydW4pLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ2dpdGVlX2dpdF9lbnZpcm9ubWVudCcsIHJldHVybl92YWx1ZT1jb250ZXh0bGliLm51bGxjb250ZXh0KHt9KSk6CiAgICAgICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXNSZWdleChSdW50aW1lRXJyb3IsICdkaWZmZXJlbnQgb2JqZWN0Jyk6CiAgICAgICAgICAgICAgICBzeW5jLmVuc3VyZV9naXRlZV90YWcoJ2FyY2hpdmUtdjE0JykKICAgICAgICBzZWxmLmFzc2VydEZhbHNlKGFueSgncHVzaCcgaW4gYXJncyBmb3IgYXJncyBpbiBjYWxscykpCgogICAgZGVmIHRlc3RfbmV3X3RhZ191c2VzX3B1YmxpY19zb3VyY2Vfd2l0aG91dF9jcmVkZW50aWFsX3VybF9vcl9mb3JjZShzZWxmKToKICAgICAgICBjYWxscywgcnVuID0gc2VsZi5mYWtlX2dpdCgpCiAgICAgICAgd2l0aCBwYXRjaC5vYmplY3Qoc3luYywgJ3J1bl9naXQnLCBzaWRlX2VmZmVjdD1ydW4pLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ2dpdGVlX2dpdF9lbnZpcm9ubWVudCcsIHJldHVybl92YWx1ZT1jb250ZXh0bGliLm51bGxjb250ZXh0KHt9KSksIFwKICAgICAgICAgICAgICAgIGNvbnRleHRsaWIucmVkaXJlY3Rfc3Rkb3V0KGlvLlN0cmluZ0lPKCkpOgogICAgICAgICAgICBzeW5jLmVuc3VyZV9naXRlZV90YWcoJ2FyY2hpdmUtdjE0JykKICAgICAgICBmZXRjaCA9IG5leHQoYXJncyBmb3IgYXJncyBpbiBjYWxscyBpZiBhcmdzWzBdID09ICdmZXRjaCcpCiAgICAgICAgc2VsZi5hc3NlcnRJbignaHR0cHM6Ly9naXRodWIuY29tL1JpbWNoYXJzL2xlZ2Fkby5naXQnLCBmZXRjaCkKICAgICAgICBwdXNoID0gbmV4dChhcmdzIGZvciBhcmdzIGluIGNhbGxzIGlmICdwdXNoJyBpbiBhcmdzKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oJ2h0dHBzOi8vZ2l0ZWUuY29tL3p6aWppL2xlZ2Fkby5naXQnLCBwdXNoKQogICAgICAgIHNlbGYuYXNzZXJ0SW4oJ2EnICogNDAgKyAnOnJlZnMvdGFncy9hcmNoaXZlLXYxNCcsIHB1c2gpCiAgICAgICAgc2VsZi5hc3NlcnRGYWxzZShhbnkoYXJnIGluICgnLWYnLCAnLS1mb3JjZScpIGZvciBhcmdzIGluIGNhbGxzIGZvciBhcmcgaW4gYXJncykpCgogICAgZGVmIHRlc3RfZmFpbGVkX3VwbG9hZF9rZWVwc19wcmV2aW91c19hcGsoc2VsZik6CiAgICAgICAgd2l0aCBwYXRjaC5vYmplY3Qoc3luYywgJ2xpc3RfZ2l0ZWVfYXNzZXRzJywgcmV0dXJuX3ZhbHVlPVtzZWxmLm9sZF0pLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ3JlbGVhc2VfYXNzZXRzJywgcmV0dXJuX3ZhbHVlPVtzZWxmLm9sZF0pLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ3Rva2VuJywgcmV0dXJuX3ZhbHVlPSdzeW50aGV0aWMnKSwgXAogICAgICAgICAgICAgICAgcGF0Y2gub2JqZWN0KHN5bmMsICdyZXF1ZXN0X2pzb24nLCBzaWRlX2VmZmVjdD1SdW50aW1lRXJyb3IoJ3VwbG9hZCBmYWlsZWQnKSksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLCAnZGVsZXRlX29sZF9hcGtzJykgYXMgZGVsZXRlOgogICAgICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzUmVnZXgoUnVudGltZUVycm9yLCAndXBsb2FkIGZhaWxlZCcpOgogICAgICAgICAgICAgICAgc3luYy51cGxvYWRfYXBrcyg0MiwgW3NlbGYuYXBrXSwgcmVwbGFjZV9vbGQ9VHJ1ZSkKICAgICAgICBkZWxldGUuYXNzZXJ0X25vdF9jYWxsZWQoKQoKICAgIGRlZiB0ZXN0X2ZhaWxlZF9yZWFkYmFja19rZWVwc19wcmV2aW91c19hcGsoc2VsZik6CiAgICAgICAgd2l0aCBwYXRjaC5vYmplY3Qoc3luYywgJ2xpc3RfZ2l0ZWVfYXNzZXRzJywgcmV0dXJuX3ZhbHVlPVtzZWxmLm9sZF0pLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ3JlbGVhc2VfYXNzZXRzJywgc2lkZV9lZmZlY3Q9W1tzZWxmLm9sZF0sIFtzZWxmLm9sZCwgc2VsZi5uZXddXSksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLCAndG9rZW4nLCByZXR1cm5fdmFsdWU9J3N5bnRoZXRpYycpLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ3JlcXVlc3RfanNvbicsIHJldHVybl92YWx1ZT17fSksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLCAncmVxdWVzdF9ieXRlcycsIHJldHVybl92YWx1ZT1iJ3dyb25nIEFQSycpLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ2RlbGV0ZV9vbGRfYXBrcycpIGFzIGRlbGV0ZSwgXAogICAgICAgICAgICAgICAgY29udGV4dGxpYi5yZWRpcmVjdF9zdGRvdXQoaW8uU3RyaW5nSU8oKSk6CiAgICAgICAgICAgIHdpdGggc2VsZi5hc3NlcnRSYWlzZXNSZWdleChSdW50aW1lRXJyb3IsICdyZWFkYmFjayBkaWZmZXJzJyk6CiAgICAgICAgICAgICAgICBzeW5jLnVwbG9hZF9hcGtzKDQyLCBbc2VsZi5hcGtdLCByZXBsYWNlX29sZD1UcnVlKQogICAgICAgIGRlbGV0ZS5hc3NlcnRfbm90X2NhbGxlZCgpCgogICAgZGVmIHRlc3Rfb2xkX2Fwa19pc19kZWxldGVkX29ubHlfYWZ0ZXJfdmVyaWZpZWRfcmVhZGJhY2soc2VsZik6CiAgICAgICAgZXZlbnRzID0gW10KCiAgICAgICAgZGVmIHJlYWRiYWNrKHVybCk6CiAgICAgICAgICAgIGV2ZW50cy5hcHBlbmQoJ3JlYWRiYWNrJykKICAgICAgICAgICAgcmV0dXJuIHNlbGYuYXBrLnJlYWRfYnl0ZXMoKQoKICAgICAgICBkZWYgZGVsZXRlKCphcmdzKToKICAgICAgICAgICAgZXZlbnRzLmFwcGVuZCgnZGVsZXRlJykKCiAgICAgICAgd2l0aCBwYXRjaC5vYmplY3Qoc3luYywgJ2xpc3RfZ2l0ZWVfYXNzZXRzJywgcmV0dXJuX3ZhbHVlPVtzZWxmLm9sZF0pLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ3JlbGVhc2VfYXNzZXRzJywgc2lkZV9lZmZlY3Q9W1tzZWxmLm9sZF0sIFtzZWxmLm9sZCwgc2VsZi5uZXddXSksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLCAndG9rZW4nLCByZXR1cm5fdmFsdWU9J3N5bnRoZXRpYycpLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ3JlcXVlc3RfanNvbicsIHJldHVybl92YWx1ZT17fSksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLCAncmVxdWVzdF9ieXRlcycsIHNpZGVfZWZmZWN0PXJlYWRiYWNrKSwgXAogICAgICAgICAgICAgICAgcGF0Y2gub2JqZWN0KHN5bmMsICdkZWxldGVfb2xkX2Fwa3MnLCBzaWRlX2VmZmVjdD1kZWxldGUpIGFzIHJlbW92YWwsIFwKICAgICAgICAgICAgICAgIGNvbnRleHRsaWIucmVkaXJlY3Rfc3Rkb3V0KGlvLlN0cmluZ0lPKCkpOgogICAgICAgICAgICBzeW5jLnVwbG9hZF9hcGtzKDQyLCBbc2VsZi5hcGtdLCByZXBsYWNlX29sZD1UcnVlKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoZXZlbnRzLCBbJ3JlYWRiYWNrJywgJ2RlbGV0ZSddKQogICAgICAgIHJlbW92YWwuYXNzZXJ0X2NhbGxlZF9vbmNlX3dpdGgoNDIsIFtzZWxmLm9sZF0sIHtzZWxmLmFway5uYW1lfSkKCiAgICBkZWYgdGVzdF92ZXJzaW9uZWRfcmVsZWFzZV9wcmVzZXJ2ZXNfb3RoZXJfZXhpc3RpbmdfYXNzZXRzKHNlbGYpOgogICAgICAgIHdpdGggcGF0Y2gub2JqZWN0KHN5bmMsICdsaXN0X2dpdGVlX2Fzc2V0cycsIHJldHVybl92YWx1ZT1bc2VsZi5vbGRdKSwgXAogICAgICAgICAgICAgICAgcGF0Y2gub2JqZWN0KHN5bmMsICdyZWxlYXNlX2Fzc2V0cycsIHNpZGVfZWZmZWN0PVtbc2VsZi5vbGRdLCBbc2VsZi5vbGQsIHNlbGYubmV3XV0pLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ3Rva2VuJywgcmV0dXJuX3ZhbHVlPSdzeW50aGV0aWMnKSwgXAogICAgICAgICAgICAgICAgcGF0Y2gub2JqZWN0KHN5bmMsICdyZXF1ZXN0X2pzb24nLCByZXR1cm5fdmFsdWU9e30pLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ3JlcXVlc3RfYnl0ZXMnLCByZXR1cm5fdmFsdWU9c2VsZi5hcGsucmVhZF9ieXRlcygpKSwgXAogICAgICAgICAgICAgICAgcGF0Y2gub2JqZWN0KHN5bmMsICdkZWxldGVfb2xkX2Fwa3MnKSBhcyBkZWxldGUsIFwKICAgICAgICAgICAgICAgIGNvbnRleHRsaWIucmVkaXJlY3Rfc3Rkb3V0KGlvLlN0cmluZ0lPKCkpOgogICAgICAgICAgICBzeW5jLnVwbG9hZF9hcGtzKDQyLCBbc2VsZi5hcGtdKQogICAgICAgIGRlbGV0ZS5hc3NlcnRfbm90X2NhbGxlZCgpCgogICAgZGVmIHRlc3Rfc2FtZV9uYW1lX2RpZmZlcmVudF9hcGtfaXNfcmVmdXNlZF93aXRob3V0X2RlbGV0aW9uX29yX3VwbG9hZChzZWxmKToKICAgICAgICB3aXRoIHBhdGNoLm9iamVjdChzeW5jLCAnbGlzdF9naXRlZV9hc3NldHMnLCByZXR1cm5fdmFsdWU9W3NlbGYubmV3XSksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLCAncmVsZWFzZV9hc3NldHMnLCByZXR1cm5fdmFsdWU9W3NlbGYubmV3XSksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLCAncmVxdWVzdF9ieXRlcycsIHJldHVybl92YWx1ZT1iJ2RpZmZlcmVudCBBUEsnKSwgXAogICAgICAgICAgICAgICAgcGF0Y2gub2JqZWN0KHN5bmMsICdyZXF1ZXN0X2pzb24nKSBhcyB1cGxvYWQsIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLCAnZGVsZXRlX29sZF9hcGtzJykgYXMgZGVsZXRlOgogICAgICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzUmVnZXgoUnVudGltZUVycm9yLCAncmVhZGJhY2sgZGlmZmVycycpOgogICAgICAgICAgICAgICAgc3luYy51cGxvYWRfYXBrcyg0MiwgW3NlbGYuYXBrXSwgcmVwbGFjZV9vbGQ9VHJ1ZSkKICAgICAgICB1cGxvYWQuYXNzZXJ0X25vdF9jYWxsZWQoKQogICAgICAgIGRlbGV0ZS5hc3NlcnRfbm90X2NhbGxlZCgpCgogICAgZGVmIHRlc3RfbG9jYWxfZGVmYXVsdF9pc19vZmZsaW5lX3ByZXBhcmF0aW9uX3dpdGhvdXRfZ2l0X29yX2NyZWRlbnRpYWxzKHNlbGYpOgogICAgICAgIG91dHB1dCA9IGlvLlN0cmluZ0lPKCkKICAgICAgICBhcmd2ID0gW3N0cihTQ1JJUFQpLCAnLS10YWcnLCAnYXJjaGl2ZS12MTQnLCAnLS1hcGsnLCBzdHIoc2VsZi5hcGspXQogICAgICAgIHdpdGggcGF0Y2gub2JqZWN0KHN5cywgJ2FyZ3YnLCBhcmd2KSwgcGF0Y2guZGljdChvcy5lbnZpcm9uLCB7fSwgY2xlYXI9VHJ1ZSksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLCAncnVuX2dpdCcpIGFzIGdpdCwgXAogICAgICAgICAgICAgICAgcGF0Y2gub2JqZWN0KHN5bmMsICdyZXF1ZXN0X2pzb24nKSBhcyByZW1vdGUsIFwKICAgICAgICAgICAgICAgIGNvbnRleHRsaWIucmVkaXJlY3Rfc3Rkb3V0KG91dHB1dCk6CiAgICAgICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc3luYy5tYWluKCksIDApCiAgICAgICAgZ2l0LmFzc2VydF9ub3RfY2FsbGVkKCkKICAgICAgICByZW1vdGUuYXNzZXJ0X25vdF9jYWxsZWQoKQogICAgICAgIHJlcG9ydCA9IGpzb24ubG9hZHMob3V0cHV0LmdldHZhbHVlKClbb3V0cHV0LmdldHZhbHVlKCkuaW5kZXgoJ3snKTpdKQogICAgICAgIHNlbGYuYXNzZXJ0RmFsc2UocmVwb3J0WydyZW1vdGVXcml0ZXNBdHRlbXB0ZWQnXSkKICAgICAgICBzZWxmLmFzc2VydEVxdWFsKHJlcG9ydFsnYXBrcyddWzBdWydzaGEyNTYnXSwgc3luYy5hcGtfZGlnZXN0KHNlbGYuYXBrKSkKCiAgICBkZWYgdGVzdF9naXRodWJfYXNzZXRfcGF0aF9jYW5ub3RfZXNjYXBlX2Rvd25sb2FkX2RpcmVjdG9yeShzZWxmKToKICAgICAgICByZWxlYXNlID0geydhc3NldHMnOiBbeyduYW1lJzogJy4uL2VzY2FwZS5hcGsnLCAnYnJvd3Nlcl9kb3dubG9hZF91cmwnOiAnaHR0cHM6Ly9naXRodWIuY29tL3Rlc3QnfV19CiAgICAgICAgd2l0aCBwYXRjaC5vYmplY3Qoc3luYywgJ3JlcXVlc3RfYnl0ZXMnKSBhcyBkb3dubG9hZDoKICAgICAgICAgICAgd2l0aCBzZWxmLmFzc2VydFJhaXNlc1JlZ2V4KFJ1bnRpbWVFcnJvciwgJ0ludmFsaWQgR2l0SHViIEFQSyBmaWxlbmFtZScpOgogICAgICAgICAgICAgICAgc3luYy5kb3dubG9hZF9naXRodWJfYXBrcyhyZWxlYXNlLCBQYXRoKHNlbGYuZGlyZWN0b3J5Lm5hbWUpKQogICAgICAgIGRvd25sb2FkLmFzc2VydF9ub3RfY2FsbGVkKCkKCiAgICBkZWYgdGVzdF9naXRlZV9yZWxlYXNlX2Rlc2NyaXB0aW9uX2RlZmF1bHRzX3RvX3RpdGxlX3doZW5fbm90ZXNfYXJlX2VtcHR5KHNlbGYpOgogICAgICAgIHdpdGggcGF0Y2gub2JqZWN0KHN5bmMsICd0b2tlbicsIHJldHVybl92YWx1ZT0nc3ludGhldGljJyksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLCAnZ2l0ZWVfZ2V0X3JlbGVhc2UnLCByZXR1cm5fdmFsdWU9Tm9uZSksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLCAncmVxdWVzdF9qc29uJywgcmV0dXJuX3ZhbHVlPXsnaWQnOiA0Mn0pIGFzIHJlcXVlc3Q6CiAgICAgICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc3luYy51cHNlcnRfZ2l0ZWVfcmVsZWFzZSgndjE0JywgJ1JlbGVhc2UgMTQnLCAnJyksIDQyKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwocmVxdWVzdC5jYWxsX2FyZ3MuYXJnc1syXVsnYm9keSddLCAnUmVsZWFzZSAxNCcpCgogICAgZGVmIHRlc3RfbmV3X3JlbGVhc2VfYW5kX2NoYW5uZWxfaGF2ZV9ub3Rlc193aGVuX2NyZWF0ZWQoc2VsZik6CiAgICAgICAgbm90ZXMgPSBQYXRoKHNlbGYuZGlyZWN0b3J5Lm5hbWUpIC8gJ25vdGVzLm1kJwogICAgICAgIG5vdGVzLndyaXRlX3RleHQoJ1JlbGVhc2Ugbm90ZXMgZm9yIHRoZSBuZXcgQVBLLicsIGVuY29kaW5nPSd1dGYtOCcpCiAgICAgICAgYXJndiA9IFtzdHIoU0NSSVBUKSwgJy0tdGFnJywgJ2FyY2hpdmUtdjE0JywgJy0tYXBrJywgc3RyKHNlbGYuYXBrKSwKICAgICAgICAgICAgICAgICctLWJvZHktZmlsZScsIHN0cihub3RlcyksICctLXB1Ymxpc2gnXQogICAgICAgIHdpdGggcGF0Y2gub2JqZWN0KHN5cywgJ2FyZ3YnLCBhcmd2KSwgXAogICAgICAgICAgICAgICAgcGF0Y2gub2JqZWN0KHN5bmMsICd0b2tlbicsIHJldHVybl92YWx1ZT0nc3ludGhldGljJyksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLCAnZW5zdXJlX2dpdGVlX3RhZycpLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ2dpdGVlX2dldF9yZWxlYXNlJywgcmV0dXJuX3ZhbHVlPU5vbmUpLCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ3Vwc2VydF9naXRlZV9yZWxlYXNlJywgc2lkZV9lZmZlY3Q9WzQxLCA0MSwgNDIsIDQyXSkgYXMgdXBzZXJ0LCBcCiAgICAgICAgICAgICAgICBwYXRjaC5vYmplY3Qoc3luYywgJ3VwbG9hZF9hcGtzJyksIFwKICAgICAgICAgICAgICAgIHBhdGNoLm9iamVjdChzeW5jLCAndmVyaWZ5X2dpdGVlX3JlbGVhc2UnKSwgXAogICAgICAgICAgICAgICAgY29udGV4dGxpYi5yZWRpcmVjdF9zdGRvdXQoaW8uU3RyaW5nSU8oKSk6CiAgICAgICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwoc3luYy5tYWluKCksIDApCiAgICAgICAgc2VsZi5hc3NlcnRFcXVhbCh1cHNlcnQuY2FsbF9hcmdzX2xpc3RbMF0uYXJnc1syXSwgbm90ZXMucmVhZF90ZXh0KGVuY29kaW5nPSd1dGYtOCcpKQogICAgICAgIHNlbGYuYXNzZXJ0RXF1YWwodXBzZXJ0LmNhbGxfYXJnc19saXN0WzJdLmFyZ3NbMl0sIG5vdGVzLnJlYWRfdGV4dChlbmNvZGluZz0ndXRmLTgnKSkKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgdW5pdHRlc3QubWFpbigpCg==
+import contextlib
+import importlib.util
+import io
+import json
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+import urllib.error
+import zipfile
+
+
+SCRIPT = Path(__file__).resolve().parents[1] / 'sync_gitee_release.py'
+spec = importlib.util.spec_from_file_location('archive_gitee_sync', SCRIPT)
+sync = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(sync)
+
+
+class GiteeReleaseSafetyTest(unittest.TestCase):
+    def setUp(self):
+        self.directory = tempfile.TemporaryDirectory()
+        self.addCleanup(self.directory.cleanup)
+        self.apk = Path(self.directory.name) / 'reader_123.apk'
+        with zipfile.ZipFile(self.apk, 'w') as archive:
+            archive.writestr('AndroidManifest.xml', b'test manifest')
+            archive.writestr('classes.dex', b'test payload')
+        self.old = {'id': 11, 'name': 'reader_122.apk',
+                    'browser_download_url': 'https://gitee.com/test/reader_122.apk'}
+        self.new = {'id': 12, 'name': self.apk.name,
+                    'browser_download_url': 'https://gitee.com/test/reader_123.apk'}
+
+    def test_token_has_no_embedded_fallback(self):
+        with patch.dict(os.environ, {}, clear=True):
+            with self.assertRaisesRegex(RuntimeError, 'GITEE_TOKEN is required'):
+                sync.token()
+
+    def test_missing_release_is_available_for_creation(self):
+        failure = urllib.error.HTTPError('https://gitee.com/api/v5/test', 404,
+                                         'Not Found', {}, io.BytesIO(b'not found'))
+        with patch.object(sync, 'token', return_value='synthetic'), \
+                patch.object(sync.urllib.request, 'urlopen', side_effect=failure):
+            self.assertIsNone(sync.gitee_get_release('new-release'))
+
+    def test_release_authentication_error_is_not_treated_as_missing(self):
+        failure = urllib.error.HTTPError('https://gitee.com/api/v5/test', 401,
+                                         'Unauthorized', {}, io.BytesIO(b'unauthorized'))
+        with patch.object(sync, 'token', return_value='synthetic'), \
+                patch.object(sync.urllib.request, 'urlopen', side_effect=failure):
+            with self.assertRaises(sync.ApiError) as raised:
+                sync.gitee_get_release('new-release')
+        self.assertEqual(raised.exception.status, 401)
+
+    def test_http_errors_never_include_token_or_response_body(self):
+        secret = 'synthetic-gitee-test-secret'
+        url = 'https://gitee.com/api/v5/test?access_token=' + secret
+        failure = urllib.error.HTTPError(url, 403, 'denied', {}, io.BytesIO(secret.encode()))
+        with patch.dict(os.environ, {'GITEE_TOKEN': secret}), \
+                patch.object(sync.urllib.request, 'urlopen', side_effect=failure):
+            with self.assertRaises(RuntimeError) as raised:
+                sync.request_json('GET', url)
+        self.assertNotIn(secret, str(raised.exception))
+        self.assertNotIn('access_token', str(raised.exception))
+        self.assertIn('403', str(raised.exception))
+
+    def test_auth_helper_reads_environment_without_saving_token(self):
+        secret = 'synthetic-gitee-test-secret'
+        with patch.dict(os.environ, {'GITEE_TOKEN': secret}):
+            with sync.gitee_git_environment() as environment:
+                wrapper = Path(environment['GIT_ASKPASS'])
+                helper = wrapper.parent / 'askpass.py'
+                self.assertNotIn(secret, helper.read_text(encoding='utf-8'))
+                self.assertNotIn(secret, wrapper.read_text(encoding='utf-8'))
+                self.assertEqual(environment['GIT_TERMINAL_PROMPT'], '0')
+                result = subprocess.run([sys.executable, str(helper), 'Password for Gitee:'],
+                                        env=environment, text=True, capture_output=True, check=True)
+                self.assertEqual(result.stdout.strip(), secret)
+            self.assertFalse(wrapper.exists())
+
+    def fake_git(self, existing_sha=None):
+        calls = []
+
+        def run(args, check=True, env=None):
+            calls.append(args)
+            output, code = '', 0
+            if args[0] == 'rev-parse':
+                output = 'a' * 40 + '\n'
+            if 'ls-remote' in args:
+                if existing_sha is None:
+                    code = 2
+                else:
+                    output = existing_sha + '\trefs/tags/archive-v14\n'
+            return subprocess.CompletedProcess(args, code, output, '')
+
+        return calls, run
+
+    def test_conflicting_remote_tag_is_never_forced(self):
+        calls, run = self.fake_git('b' * 40)
+        with patch.object(sync, 'run_git', side_effect=run), \
+                patch.object(sync, 'gitee_git_environment', return_value=contextlib.nullcontext({})):
+            with self.assertRaisesRegex(RuntimeError, 'different object'):
+                sync.ensure_gitee_tag('archive-v14')
+        self.assertFalse(any('push' in args for args in calls))
+
+    def test_new_tag_uses_public_source_without_credential_url_or_force(self):
+        calls, run = self.fake_git()
+        with patch.object(sync, 'run_git', side_effect=run), \
+                patch.object(sync, 'gitee_git_environment', return_value=contextlib.nullcontext({})), \
+                contextlib.redirect_stdout(io.StringIO()):
+            sync.ensure_gitee_tag('archive-v14')
+        fetch = next(args for args in calls if args[0] == 'fetch')
+        self.assertIn('https://github.com/Rimchars/legado.git', fetch)
+        push = next(args for args in calls if 'push' in args)
+        self.assertIn('https://gitee.com/zziji/legado.git', push)
+        self.assertIn('a' * 40 + ':refs/tags/archive-v14', push)
+        self.assertFalse(any(arg in ('-f', '--force') for args in calls for arg in args))
+
+    def test_failed_upload_keeps_previous_apk(self):
+        with patch.object(sync, 'list_gitee_assets', return_value=[self.old]), \
+                patch.object(sync, 'release_assets', return_value=[self.old]), \
+                patch.object(sync, 'token', return_value='synthetic'), \
+                patch.object(sync, 'request_json', side_effect=RuntimeError('upload failed')), \
+                patch.object(sync, 'delete_old_apks') as delete:
+            with self.assertRaisesRegex(RuntimeError, 'upload failed'):
+                sync.upload_apks(42, [self.apk], replace_old=True)
+        delete.assert_not_called()
+
+    def test_failed_readback_keeps_previous_apk(self):
+        with patch.object(sync, 'list_gitee_assets', return_value=[self.old]), \
+                patch.object(sync, 'release_assets', side_effect=[[self.old], [self.old, self.new]]), \
+                patch.object(sync, 'token', return_value='synthetic'), \
+                patch.object(sync, 'request_json', return_value={}), \
+                patch.object(sync, 'request_bytes', return_value=b'wrong APK'), \
+                patch.object(sync, 'delete_old_apks') as delete, \
+                contextlib.redirect_stdout(io.StringIO()):
+            with self.assertRaisesRegex(RuntimeError, 'readback differs'):
+                sync.upload_apks(42, [self.apk], replace_old=True)
+        delete.assert_not_called()
+
+    def test_old_apk_is_deleted_only_after_verified_readback(self):
+        events = []
+
+        def readback(url):
+            events.append('readback')
+            return self.apk.read_bytes()
+
+        def delete(*args):
+            events.append('delete')
+
+        with patch.object(sync, 'list_gitee_assets', return_value=[self.old]), \
+                patch.object(sync, 'release_assets', side_effect=[[self.old], [self.old, self.new]]), \
+                patch.object(sync, 'token', return_value='synthetic'), \
+                patch.object(sync, 'request_json', return_value={}), \
+                patch.object(sync, 'request_bytes', side_effect=readback), \
+                patch.object(sync, 'delete_old_apks', side_effect=delete) as removal, \
+                contextlib.redirect_stdout(io.StringIO()):
+            sync.upload_apks(42, [self.apk], replace_old=True)
+        self.assertEqual(events, ['readback', 'delete'])
+        removal.assert_called_once_with(42, [self.old], {self.apk.name})
+
+    def test_versioned_release_preserves_other_existing_assets(self):
+        with patch.object(sync, 'list_gitee_assets', return_value=[self.old]), \
+                patch.object(sync, 'release_assets', side_effect=[[self.old], [self.old, self.new]]), \
+                patch.object(sync, 'token', return_value='synthetic'), \
+                patch.object(sync, 'request_json', return_value={}), \
+                patch.object(sync, 'request_bytes', return_value=self.apk.read_bytes()), \
+                patch.object(sync, 'delete_old_apks') as delete, \
+                contextlib.redirect_stdout(io.StringIO()):
+            sync.upload_apks(42, [self.apk])
+        delete.assert_not_called()
+
+    def test_same_name_different_apk_is_refused_without_deletion_or_upload(self):
+        with patch.object(sync, 'list_gitee_assets', return_value=[self.new]), \
+                patch.object(sync, 'release_assets', return_value=[self.new]), \
+                patch.object(sync, 'request_bytes', return_value=b'different APK'), \
+                patch.object(sync, 'request_json') as upload, \
+                patch.object(sync, 'delete_old_apks') as delete:
+            with self.assertRaisesRegex(RuntimeError, 'readback differs'):
+                sync.upload_apks(42, [self.apk], replace_old=True)
+        upload.assert_not_called()
+        delete.assert_not_called()
+
+    def test_local_default_is_offline_preparation_without_git_or_credentials(self):
+        output = io.StringIO()
+        argv = [str(SCRIPT), '--tag', 'archive-v14', '--apk', str(self.apk)]
+        with patch.object(sys, 'argv', argv), patch.dict(os.environ, {}, clear=True), \
+                patch.object(sync, 'run_git') as git, \
+                patch.object(sync, 'request_json') as remote, \
+                contextlib.redirect_stdout(output):
+            self.assertEqual(sync.main(), 0)
+        git.assert_not_called()
+        remote.assert_not_called()
+        report = json.loads(output.getvalue()[output.getvalue().index('{'):])
+        self.assertFalse(report['remoteWritesAttempted'])
+        self.assertEqual(report['apks'][0]['sha256'], sync.apk_digest(self.apk))
+
+    def test_github_asset_path_cannot_escape_download_directory(self):
+        release = {'assets': [{'name': '../escape.apk', 'browser_download_url': 'https://github.com/test'}]}
+        with patch.object(sync, 'request_bytes') as download:
+            with self.assertRaisesRegex(RuntimeError, 'Invalid GitHub APK filename'):
+                sync.download_github_apks(release, Path(self.directory.name))
+        download.assert_not_called()
+
+    def test_gitee_release_description_defaults_to_title_when_notes_are_empty(self):
+        with patch.object(sync, 'token', return_value='synthetic'), \
+                patch.object(sync, 'gitee_get_release', return_value=None), \
+                patch.object(sync, 'request_json', return_value={'id': 42}) as request:
+            self.assertEqual(sync.upsert_gitee_release('v14', 'Release 14', ''), 42)
+        self.assertEqual(request.call_args.args[2]['body'], 'Release 14')
+
+    def test_new_release_and_channel_have_notes_when_created(self):
+        notes = Path(self.directory.name) / 'notes.md'
+        notes.write_text('Release notes for the new APK.', encoding='utf-8')
+        argv = [str(SCRIPT), '--tag', 'archive-v14', '--apk', str(self.apk),
+                '--body-file', str(notes), '--publish']
+        with patch.object(sys, 'argv', argv), \
+                patch.object(sync, 'token', return_value='synthetic'), \
+                patch.object(sync, 'ensure_gitee_tag'), \
+                patch.object(sync, 'gitee_get_release', return_value=None), \
+                patch.object(sync, 'upsert_gitee_release', side_effect=[41, 41, 42, 42]) as upsert, \
+                patch.object(sync, 'upload_apks'), \
+                patch.object(sync, 'verify_gitee_release'), \
+                contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(sync.main(), 0)
+        self.assertEqual(upsert.call_args_list[0].args[2], notes.read_text(encoding='utf-8'))
+        self.assertEqual(upsert.call_args_list[2].args[2], notes.read_text(encoding='utf-8'))
+
+
+if __name__ == '__main__':
+    unittest.main()

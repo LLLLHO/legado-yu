@@ -1,1 +1,359 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QuVGV4dFJlYWRlclJlcGxhY2VtZW50UHJvY2Vzc29yLlJ1bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmRpcmVjdC5UZXh0UmVhZGVyUmVwbGFjZW1lbnRQcm9jZXNzb3IuUnVsZXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmRpcmVjdC5UZXh0UmVhZGVyUmVwbGFjZW1lbnRQcm9jZXNzb3IuU291cmNlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ2FuY2VsbGF0aW9uRXhjZXB0aW9uCmltcG9ydCBvcmcuanNvdXAuSnNvdXAKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkNvdW50RG93bkxhdGNoCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5FeGVjdXRpb25FeGNlcHRpb24KaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkV4ZWN1dG9ycwppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuRnV0dXJlCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5UaW1lVW5pdAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuYXRvbWljLkF0b21pY0ludGVnZXIKCmNsYXNzIFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3NvclRlc3QgewogICAgcHJpdmF0ZSB2YWwgcmVnZXhSZXBsYWNlOiAoUnVsZSwgU3RyaW5nKSAtPiBTdHJpbmcgPSB7IHJ1bGUsIHZhbHVlIC0+IHZhbHVlLnJlcGxhY2UocnVsZS5yZWdleCwgcnVsZS5yZXBsYWNlbWVudCkgfQoKICAgIHByaXZhdGUgZnVuIHNvdXJjZShyYXc6IFN0cmluZywgdGl0bGU6IFN0cmluZyA9ICLmoIfpopgiKSA9IFNvdXJjZSgiYm9vay1hIiwgImNoYXB0ZXItMSIsIDEsIHRpdGxlLCByYXcpCiAgICBwcml2YXRlIGZ1biBsaXRlcmFsKGlkOiBMb25nLCBmcm9tOiBTdHJpbmcsIHRvOiBTdHJpbmcpID0gUnVsZShpZCwgIuinhOWImSRpZCIsIGZyb20sIHRvLCBmYWxzZSkKICAgIHByaXZhdGUgZnVuIHJlZ2V4KGlkOiBMb25nLCBmcm9tOiBTdHJpbmcgPSAiLioiLCB0bzogU3RyaW5nID0gIkBqczpjb3VudGVyKCkiKSA9IFJ1bGUoaWQsICLop4TliJkkaWQiLCBmcm9tLCB0bywgdHJ1ZSkKICAgIHByaXZhdGUgZnVuIHJ1bGVzKHZhcmFyZyBydWxlOiBSdWxlKSA9IFJ1bGVzKGNvbnRlbnQgPSBydWxlLnRvTGlzdCgpKQoKICAgIEBUZXN0IGZ1biBgcmF3IGltZyBhdHRyaWJ1dGVzIGFuZCB1c2VodG1sIHJlbWFpbiBhdmFpbGFibGUgdG8gcmVwbGFjZW1lbnQgcnVsZXNgKCkgewogICAgICAgIHZhbCBwcm9jZXNzb3IgPSBUZXh0UmVhZGVyUmVwbGFjZW1lbnRQcm9jZXNzb3IoKQogICAgICAgIHZhbCBpbnB1dCA9IHNvdXJjZSgiIiI8dXNlaHRtbD48cD7ml6fmraPmloc8aW1nIHNyYz0nb2xkLnBuZycgc3R5bGU9J3RleHQnIGNsaWNrPSdqYXZhLnRvYXN0KDEpJz48L3A+PC91c2VodG1sPiIiIikKICAgICAgICB2YWwgcHJlcGFyZWQgPSBwcm9jZXNzb3IucHJlcGFyZShpbnB1dCwgcnVsZXMoCiAgICAgICAgICAgIGxpdGVyYWwoMSwgIjxpbWcgc3JjPSdvbGQucG5nJyIsICI8aW1nIHNyYz0nbmV3LnBuZyciKSwKICAgICAgICAgICAgbGl0ZXJhbCgyLCAiPHVzZWh0bWw+PHA+5pen5q2j5paHIiwgIjx1c2VodG1sPjxwPuaWsOato+aWhyIpLAogICAgICAgICAgICBsaXRlcmFsKDMsICJjbGljaz0namF2YS50b2FzdCgxKSciLCAiY2xpY2s9J2phdmEudG9hc3QoMiknIikKICAgICAgICApLCB0cnVlLCByZWdleFJlcGxhY2UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigi5paw5q2j5paHIiksIHByZXBhcmVkLmNvbnRlbnQucGFyYWdyYXBocyhmYWxzZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJuZXcucG5nIiwgcHJlcGFyZWQuY29udGVudC5pbWFnZXMoKS5zaW5nbGUoKS5zb3VyY2UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJqYXZhLnRvYXN0KDIpIiwgcHJlcGFyZWQuY29udGVudC5pbWFnZUFjdGlvbnMoKS52YWx1ZXMuc2luZ2xlKCkuY2xpY2spCiAgICAgICAgdmFsIGh0bWwgPSBwcmVwYXJlZC5jb250ZW50Lmh0bWwodHJ1ZSkgeyBpdCB9CiAgICAgICAgYXNzZXJ0RmFsc2UoaHRtbC5jb250YWlucygiamF2YS50b2FzdCIpKQogICAgICAgIGFzc2VydFRydWUoSnNvdXAucGFyc2UoaHRtbCkuc2VsZWN0KCJbY2xpY2tdLFtvbmNsaWNrXSxzY3JpcHQiKS5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHNldE9mKDFMLCAyTCwgM0wpLCBwcmVwYXJlZC5lZmZlY3RpdmVDb250ZW50UnVsZUlkcykKICAgICAgICBhc3NlcnRUcnVlKGlucHV0LnJhdy5jb250YWlucygib2xkLnBuZyIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgcmVnZXggY2FuIHJlbW92ZSBhbiBlbnRpcmUgcmF3IGltYWdlIHdpdGhvdXQgbGVhdmluZyBhIGdhcCBvciBjbGljayBhY3Rpb25gKCkgewogICAgICAgIHZhbCBwcm9jZXNzb3IgPSBUZXh0UmVhZGVyUmVwbGFjZW1lbnRQcm9jZXNzb3IoKQogICAgICAgIHZhbCBpbnB1dCA9IHNvdXJjZSgiPHA+5YmNPGltZyBzcmM9J2ljb24ucG5nJyBzdHlsZT0ndGV4dCcgY2xpY2s9J2phdmEudG9hc3QoMSknPuWQjjwvcD48cD7lsL7mrrU8L3A+IikKICAgICAgICB2YWwgcHJlcGFyZWQgPSBwcm9jZXNzb3IucHJlcGFyZShpbnB1dCwgcnVsZXMocmVnZXgoMSwgIjxpbWdcXGJbXj5dKj4iLCAiIikpLCB0cnVlLCByZWdleFJlcGxhY2UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigi5YmN5ZCOIiwgIuWwvuautSIpLCBwcmVwYXJlZC5jb250ZW50LnBhcmFncmFwaHMoZmFsc2UpKQogICAgICAgIGFzc2VydFRydWUocHJlcGFyZWQuY29udGVudC5pbWFnZXMoKS5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShwcmVwYXJlZC5jb250ZW50LmltYWdlQWN0aW9ucygpLmlzRW1wdHkoKSkKICAgICAgICB2YWwgZG9tID0gSnNvdXAucGFyc2UocHJlcGFyZWQuY29udGVudC5odG1sKHRydWUpIHsgZXJyb3IoIlJlbW92ZWQgaW1hZ2UgbXVzdCBub3QgcmVxdWVzdCBhIHJlc291cmNlIikgfSkKICAgICAgICBhc3NlcnRUcnVlKGRvbS5zZWxlY3QoImltZyxmaWd1cmUsW2RhdGEtbGVnYWRvLWltYWdlLWFjdGlvbl0sW2NsaWNrXSxbb25jbGlja10iKS5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigi5YmN5ZCOIiwgIuWwvuautSIpLCBkb20uc2VsZWN0KCJwIikubWFwIHsgaXQudGV4dCgpIH0pCiAgICAgICAgYXNzZXJ0VHJ1ZShpbnB1dC5yYXcuY29udGFpbnMoIjxpbWciKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYG9yZGVyZWQgcmVwbGFjZW1lbnRzIGFsd2F5cyBzdGFydCBmcm9tIHJhdyBpbnB1dCBhbmQgZGlzYWJsaW5nIHJlc3RvcmVzIGl0YCgpIHsKICAgICAgICB2YWwgcHJvY2Vzc29yID0gVGV4dFJlYWRlclJlcGxhY2VtZW50UHJvY2Vzc29yKCkKICAgICAgICB2YWwgaW5wdXQgPSBzb3VyY2UoIueUsiIpCiAgICAgICAgdmFsIHNlbGVjdGVkID0gcnVsZXMobGl0ZXJhbCgxLCAi55SyIiwgIueUsueUsiIpLCBsaXRlcmFsKDIsICLnlLIiLCAi5LmZIikpCiAgICAgICAgdmFsIGZpcnN0ID0gcHJvY2Vzc29yLnByZXBhcmUoaW5wdXQsIHNlbGVjdGVkLCB0cnVlLCByZWdleFJlcGxhY2UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigi5LmZ5LmZIiksIGZpcnN0LmNvbnRlbnQucGFyYWdyYXBocyhmYWxzZSkpCiAgICAgICAgYXNzZXJ0U2FtZShmaXJzdCwgcHJvY2Vzc29yLnByZXBhcmUoaW5wdXQsIHNlbGVjdGVkLCB0cnVlLCByZWdleFJlcGxhY2UpKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoIueUsiIpLCBwcm9jZXNzb3IucHJlcGFyZShpbnB1dCwgc2VsZWN0ZWQsIGZhbHNlLCByZWdleFJlcGxhY2UpLmNvbnRlbnQucGFyYWdyYXBocyhmYWxzZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigi5LmZ5LmZIiksIHByb2Nlc3Nvci5wcmVwYXJlKGlucHV0LCBzZWxlY3RlZCwgdHJ1ZSwgcmVnZXhSZXBsYWNlKS5jb250ZW50LnBhcmFncmFwaHMoZmFsc2UpKQogICAgICAgIHZhbCBlZGl0ZWQgPSBydWxlcyhsaXRlcmFsKDEsICLnlLIiLCAi5LiZIiksIGxpdGVyYWwoMiwgIuS4mSIsICLkuIEiKS5jb3B5KGVuYWJsZWQgPSBmYWxzZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigi5LiZIiksIHByb2Nlc3Nvci5wcmVwYXJlKGlucHV0LCBlZGl0ZWQsIHRydWUsIHJlZ2V4UmVwbGFjZSkuY29udGVudC5wYXJhZ3JhcGhzKGZhbHNlKSkKICAgICAgICBhc3NlcnRFcXVhbHMoIueUsiIsIGlucHV0LnJhdykKICAgIH0KCiAgICBAVGVzdCBmdW4gYGNvbnRlbnQgY2hhbmdlcyB0byBhbiBvcmlnaW5hbCBsZWFkaW5nIHRpdGxlIGNhbm5vdCBjcmVhdGUgYSBzZWNvbmQgaGVhZGluZ2AoKSB7CiAgICAgICAgdmFsIHByb2Nlc3NvciA9IFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3NvcigpCiAgICAgICAgdmFsIHNlbGVjdGVkID0gcnVsZXMobGl0ZXJhbCgxLCAi5pen5qCH6aKYIiwgIuato+aWh+inhOWImeaUueWGmSIpKQogICAgICAgIGZvciAocmF3IGluIGxpc3RPZigiXHVGRUZG5pen5qCH6aKYXHJcbuWunumZheato+aWhyIsICI8aDI+5pen5qCH6aKYPC9oMj48cD7lrp7pmYXmraPmloc8L3A+IikpIHsKICAgICAgICAgICAgdmFsIHByZXBhcmVkID0gcHJvY2Vzc29yLnByZXBhcmUoc291cmNlKHJhdywgIuaXp+agh+mimCIpLCBzZWxlY3RlZCwgdHJ1ZSwgcmVnZXhSZXBsYWNlKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCLml6fmoIfpopgiLCAi5a6e6ZmF5q2j5paHIiksIHByZXBhcmVkLmNvbnRlbnQucGFyYWdyYXBocyh0cnVlKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBzb3VyY2UgdGl0bGUgaXMgcmVtb3ZlZCBvbmNlIGV2ZW4gd2hlbiB0aGUgbmV4dCByZWFsIHBhcmFncmFwaCBoYXMgdGhlIHNhbWUgdGV4dGAoKSB7CiAgICAgICAgdmFsIHByb2Nlc3NvciA9IFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3NvcigpCiAgICAgICAgdmFsIHNlbGVjdGVkID0gUnVsZXModGl0bGUgPSBsaXN0T2YobGl0ZXJhbCgxLCAi5pen5qCH6aKYIiwgIuaWsOagh+mimCIpKSwgY29udGVudCA9IGxpc3RPZihsaXRlcmFsKDIsICLml6fmoIfpopgiLCAi56ys5LqM5q61IikpKQogICAgICAgIHZhbCBwcmVwYXJlZCA9IHByb2Nlc3Nvci5wcmVwYXJlKHNvdXJjZSgi5pen5qCH6aKYXG7ml6fmoIfpophcbuWwvuautSIsICLml6fmoIfpopgiKSwgc2VsZWN0ZWQsIHRydWUsIHJlZ2V4UmVwbGFjZSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCLmlrDmoIfpopgiLCAi56ys5LqM5q61IiwgIuWwvuautSIpLCBwcmVwYXJlZC5jb250ZW50LnBhcmFncmFwaHModHJ1ZSkpCiAgICAgICAgdmFsIHVuY2hhbmdlZCA9IHByb2Nlc3Nvci5wcmVwYXJlKHNvdXJjZSgi5pen5qCH6aKYXG7ml6fmoIfpophcbuWwvuautSIsICLml6fmoIfpopgiKSwgUnVsZXMoKSwgdHJ1ZSwgcmVnZXhSZXBsYWNlKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoIuaXp+agh+mimCIsICLml6fmoIfpopgiLCAi5bC+5q61IiksIHVuY2hhbmdlZC5jb250ZW50LnBhcmFncmFwaHModHJ1ZSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBhIHJ1bGUgdGhhdCByZW1vdmVzIHRpdGxlIHRleHQgY2Fubm90IGRlbGV0ZSB0aGUgZmlyc3QgcmVhbCBib2R5IHBhcmFncmFwaGAoKSB7CiAgICAgICAgdmFsIHByb2Nlc3NvciA9IFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3NvcigpCiAgICAgICAgdmFsIHNlbGVjdGVkID0gcnVsZXMobGl0ZXJhbCgxLCAi5pen5qCH6aKYIiwgIiIpKQogICAgICAgIHZhbCBwcmVwYXJlZCA9IHByb2Nlc3Nvci5wcmVwYXJlKHNvdXJjZSgi5pen5qCH6aKYXG7mraPmlofkv53nlZkiLCAi5pen5qCH6aKYIiksIHNlbGVjdGVkLCB0cnVlLCByZWdleFJlcGxhY2UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigi5pen5qCH6aKYIiwgIuato+aWh+S/neeVmSIpLCBwcmVwYXJlZC5jb250ZW50LnBhcmFncmFwaHModHJ1ZSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGB0aXRsZSBtYXRjaGluZyBhZnRlciBwdXJpZmljYXRpb24gbmV2ZXIgcmVtb3ZlcyBhbiBpbmxpbmUgaW1hZ2UgYWN0aW9uYCgpIHsKICAgICAgICB2YWwgcHJvY2Vzc29yID0gVGV4dFJlYWRlclJlcGxhY2VtZW50UHJvY2Vzc29yKCkKICAgICAgICB2YWwgc2VsZWN0ZWQgPSBSdWxlcyh0aXRsZSA9IGxpc3RPZihsaXRlcmFsKDEsICLml6fmoIfpopgiLCAi5paw5qCH6aKYIikpKQogICAgICAgIHZhbCBpbnB1dCA9IHNvdXJjZSgiPHA+5paw5qCH6aKYPGltZyBzcmM9J2ljb24uc3ZnJyBzdHlsZT0ndGV4dCcgY2xpY2s9J2phdmEudG9hc3QoMSknPjwvcD4iLCAi5pen5qCH6aKYIikKICAgICAgICB2YWwgcHJlcGFyZWQgPSBwcm9jZXNzb3IucHJlcGFyZShpbnB1dCwgc2VsZWN0ZWQsIHRydWUsIHJlZ2V4UmVwbGFjZSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCLmlrDmoIfpopgiLCAi5paw5qCH6aKYIiksIHByZXBhcmVkLmNvbnRlbnQucGFyYWdyYXBocyh0cnVlKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcHJlcGFyZWQuY29udGVudC5pbWFnZUFjdGlvbnMoKS5zaXplKQogICAgICAgIHZhbCBzaW1wbGUgPSBwcm9jZXNzb3IucHJlcGFyZShzb3VyY2UoIjxwPuaWsOagh+mimDwvcD48cD7mraPmloc8L3A+IiwgIuaXp+agh+mimCIpLCBzZWxlY3RlZCwgdHJ1ZSwgcmVnZXhSZXBsYWNlKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoIuaWsOagh+mimCIsICLmraPmlociKSwgc2ltcGxlLmNvbnRlbnQucGFyYWdyYXBocyh0cnVlKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYHJlbmRlcmVkIHRpdGxlIGFuZCB1bmljb2RlIG9mZnNldHMgdXNlIHRoZSBzYW1lIHB1cmlmaWVkIHRleHQgYXMgcmVhZCBhbG91ZGAoKSB7CiAgICAgICAgdmFsIHByb2Nlc3NvciA9IFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3NvcigpCiAgICAgICAgdmFsIHByZXBhcmVkID0gcHJvY2Vzc29yLnByZXBhcmUoc291cmNlKCI8cD7ml6fmoIfpopg8L3A+PHA+5pen5a2X8J+MhTwvcD48aW1nIHNyYz0neC5wbmcnPjxwPue7k+WwvjwvcD4iLCAi5pen5qCH6aKYIiksCiAgICAgICAgICAgIFJ1bGVzKHRpdGxlID0gbGlzdE9mKGxpdGVyYWwoMSwgIuaXpyIsICLmlrAiKSksIGNvbnRlbnQgPSBsaXN0T2YobGl0ZXJhbCgyLCAi5pen5a2XIiwgIuaWsOWGheWuuSIpKSksIHRydWUsIHJlZ2V4UmVwbGFjZSkKICAgICAgICBhc3NlcnRFcXVhbHMoIuaWsOagh+mimFxu5paw5YaF5a658J+MhVxu57uT5bC+XG4iLCBwcmVwYXJlZC5jb250ZW50LnBsYWluVGV4dCh0cnVlKSkKICAgICAgICBmb3IgKGluY2x1ZGVUaXRsZSBpbiBsaXN0T2YodHJ1ZSwgZmFsc2UpKSB7CiAgICAgICAgICAgIHZhbCBzcG9rZW4gPSBwcmVwYXJlZC5jb250ZW50LnBsYWluVGV4dChpbmNsdWRlVGl0bGUpCiAgICAgICAgICAgIHZhbCBkb20gPSBKc291cC5wYXJzZShwcmVwYXJlZC5jb250ZW50Lmh0bWwoaW5jbHVkZVRpdGxlKSB7IGl0IH0pCiAgICAgICAgICAgIGRvbS5zZWxlY3QoIltkYXRhLWxlZ2Fkby10ZXh0LW9mZnNldF0iKS5mb3JFYWNoIHsgYmxvY2sgLT4KICAgICAgICAgICAgICAgIHZhbCBvZmZzZXQgPSBibG9jay5hdHRyKCJkYXRhLWxlZ2Fkby10ZXh0LW9mZnNldCIpLnRvSW50KCkKICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscyhibG9jay53aG9sZVRleHQoKSwgc3Bva2VuLnN1YnN0cmluZyhvZmZzZXQsIG9mZnNldCArIGJsb2NrLndob2xlVGV4dCgpLmxlbmd0aCkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBhIGZhaWxpbmcgcnVsZSBwcmVzZXJ2ZXMgdGhlIHByaW9yIHZhbHVlIGFuZCBsYXRlciBydWxlcyBzdGlsbCBydW5gKCkgewogICAgICAgIHZhbCBwcm9jZXNzb3IgPSBUZXh0UmVhZGVyUmVwbGFjZW1lbnRQcm9jZXNzb3IoKQogICAgICAgIHZhbCBlcnJvcnMgPSBtdXRhYmxlTGlzdE9mPExvbmc+KCkKICAgICAgICB2YWwgc2VsZWN0ZWQgPSBydWxlcyhsaXRlcmFsKDEsICLnlLIiLCAi5LmZIiksIHJlZ2V4KDIpLCBsaXRlcmFsKDMsICLkuZkiLCAi5LiZIikpCiAgICAgICAgdmFsIHByZXBhcmVkID0gcHJvY2Vzc29yLnByZXBhcmUoc291cmNlKCLnlLIiKSwgc2VsZWN0ZWQsIHRydWUsCiAgICAgICAgICAgIHJlcGxhY2VSZWdleCA9IHsgXywgXyAtPiB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oImJhZCByZXBsYWNlbWVudCIpIH0sCiAgICAgICAgICAgIG9uUnVsZUVycm9yID0geyBydWxlLCBfIC0+IGVycm9ycy5hZGQocnVsZS5pZCkgfSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCLkuJkiKSwgcHJlcGFyZWQuY29udGVudC5wYXJhZ3JhcGhzKGZhbHNlKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDJMKSwgZXJyb3JzKQogICAgICAgIGFzc2VydEVxdWFscyhzZXRPZigxTCwgM0wpLCBwcmVwYXJlZC5lZmZlY3RpdmVDb250ZW50UnVsZUlkcykKICAgIH0KCiAgICBAVGVzdCBmdW4gYGludmFsaWQgdXNlciByZWdleCBpcyBpc29sYXRlZCBmcm9tIGxhdGVyIGNoYXB0ZXJzIGFuZCBib29rc2AoKSB7CiAgICAgICAgdmFsIHByb2Nlc3NvciA9IFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3NvcigpCiAgICAgICAgdmFsIHNlbGVjdGVkID0gcnVsZXMocmVnZXgoMSwgZnJvbSA9ICJbIiksIGxpdGVyYWwoMiwgIuaXpyIsICLmlrAiKSkKICAgICAgICB2YWwgZXJyb3JzID0gbXV0YWJsZUxpc3RPZjxMb25nPigpCiAgICAgICAgZm9yIChpbnB1dCBpbiBsaXN0T2Yoc291cmNlKCLml6fmraPmlociKSwgc291cmNlKCLml6fnq6DoioIiKS5jb3B5KGNoYXB0ZXJVcmwgPSAiY2hhcHRlci0yIiksCiAgICAgICAgICAgIHNvdXJjZSgi5pen5LmmIikuY29weShib29rVXJsID0gImJvb2stYiIpKSkgewogICAgICAgICAgICB2YWwgcHJlcGFyZWQgPSBwcm9jZXNzb3IucHJlcGFyZShpbnB1dCwgc2VsZWN0ZWQsIHRydWUsIHJlZ2V4UmVwbGFjZSwKICAgICAgICAgICAgICAgIG9uUnVsZUVycm9yID0geyBydWxlLCBfIC0+IGVycm9ycy5hZGQocnVsZS5pZCkgfSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihpbnB1dC5yYXcucmVwbGFjZSgi5penIiwgIuaWsCIpKSwgcHJlcGFyZWQuY29udGVudC5wYXJhZ3JhcGhzKGZhbHNlKSkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigxTCwgMUwsIDFMKSwgZXJyb3JzKQogICAgfQoKICAgIEBUZXN0IGZ1biBgY2FuY2VsbGF0aW9uIHByb3BhZ2F0ZXMgd2l0aG91dCBiZWluZyByZXBvcnRlZCBvciBjYWNoZWQgYXMgY29udGVudGAoKSB7CiAgICAgICAgdmFsIHByb2Nlc3NvciA9IFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3NvcigpCiAgICAgICAgdmFsIGNhbGxzID0gQXRvbWljSW50ZWdlcigpCiAgICAgICAgdmFsIGlucHV0ID0gc291cmNlKCLljp/mlociKQogICAgICAgIHZhbCBzZWxlY3RlZCA9IHJ1bGVzKHJlZ2V4KDEpKQogICAgICAgIGFzc2VydENhbmNlbGxlZCB7CiAgICAgICAgICAgIHByb2Nlc3Nvci5wcmVwYXJlKGlucHV0LCBzZWxlY3RlZCwgdHJ1ZSwgcmVwbGFjZVJlZ2V4ID0geyBfLCBfIC0+CiAgICAgICAgICAgICAgICBjYWxscy5pbmNyZW1lbnRBbmRHZXQoKQogICAgICAgICAgICAgICAgdGhyb3cgQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKCJjYW5jZWxsZWQgcHJlbG9hZCIpCiAgICAgICAgICAgIH0sIG9uUnVsZUVycm9yID0geyBfLCBfIC0+IGZhaWwoIkNhbmNlbGxhdGlvbiBpcyBub3QgYSByZXBsYWNlbWVudCBmYWlsdXJlIikgfSkKICAgICAgICB9CiAgICAgICAgdmFsIHByZXBhcmVkID0gcHJvY2Vzc29yLnByZXBhcmUoaW5wdXQsIHNlbGVjdGVkLCB0cnVlLCByZXBsYWNlUmVnZXggPSB7IF8sIF8gLT4KICAgICAgICAgICAgY2FsbHMuaW5jcmVtZW50QW5kR2V0KCkKICAgICAgICAgICAgIuaWsOato+aWhyIKICAgICAgICB9KQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoIuaWsOato+aWhyIpLCBwcmVwYXJlZC5jb250ZW50LnBhcmFncmFwaHMoZmFsc2UpKQogICAgICAgIGFzc2VydEVxdWFscygyLCBjYWxscy5nZXQoKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYHRoZSBjYWNoZSBzZXBhcmF0ZXMgYm9va3MgY2hhcHRlcnMgcmF3IHRleHQgYW5kIGVkaXRlZCBydWxlIGJvZGllc2AoKSB7CiAgICAgICAgdmFsIHByb2Nlc3NvciA9IFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3NvcigpCiAgICAgICAgdmFsIGNhbGxzID0gQXRvbWljSW50ZWdlcigpCiAgICAgICAgdmFsIHJlcGxhY2U6IChSdWxlLCBTdHJpbmcpIC0+IFN0cmluZyA9IHsgXywgXyAtPiAi5q2j5paHJHtjYWxscy5pbmNyZW1lbnRBbmRHZXQoKX0iIH0KICAgICAgICB2YWwgaW5wdXQgPSBzb3VyY2UoIuWOn+aWhyIpCiAgICAgICAgdmFsIHNlbGVjdGVkID0gcnVsZXMocmVnZXgoMSkpCiAgICAgICAgcHJvY2Vzc29yLnByZXBhcmUoaW5wdXQsIHNlbGVjdGVkLCB0cnVlLCByZXBsYWNlKQogICAgICAgIHByb2Nlc3Nvci5wcmVwYXJlKGlucHV0LmNvcHkoYm9va1VybCA9ICJib29rLWIiKSwgc2VsZWN0ZWQsIHRydWUsIHJlcGxhY2UpCiAgICAgICAgcHJvY2Vzc29yLnByZXBhcmUoaW5wdXQuY29weShjaGFwdGVyVXJsID0gImNoYXB0ZXItMiIsIGNoYXB0ZXJJbmRleCA9IDIpLCBzZWxlY3RlZCwgdHJ1ZSwgcmVwbGFjZSkKICAgICAgICBwcm9jZXNzb3IucHJlcGFyZShpbnB1dC5jb3B5KHJhdyA9ICLmlrDljp/mlociKSwgc2VsZWN0ZWQsIHRydWUsIHJlcGxhY2UpCiAgICAgICAgcHJvY2Vzc29yLnByZXBhcmUoaW5wdXQsIHJ1bGVzKHJlZ2V4KDEsIHRvID0gIkBqczplZGl0ZWQoKSIpKSwgdHJ1ZSwgcmVwbGFjZSkKICAgICAgICBhc3NlcnRFcXVhbHMoNSwgY2FsbHMuZ2V0KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBib3RoIGNvdW50IGFuZCBjaGFyYWN0ZXIgYnVkZ2V0cyBsaW1pdCBjYWNoZWQgcmVzdWx0c2AoKSB7CiAgICAgICAgdmFsIGNhbGxzID0gQXRvbWljSW50ZWdlcigpCiAgICAgICAgdmFsIHJlcGxhY2U6IChSdWxlLCBTdHJpbmcpIC0+IFN0cmluZyA9IHsgXywgdGV4dCAtPiBjYWxscy5pbmNyZW1lbnRBbmRHZXQoKTsgdGV4dCB9CiAgICAgICAgdmFsIHNlbGVjdGVkID0gcnVsZXMocmVnZXgoMSkpCiAgICAgICAgdmFsIHByb2Nlc3NvciA9IFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3NvcihtYXhFbnRyaWVzID0gMSkKICAgICAgICBwcm9jZXNzb3IucHJlcGFyZShzb3VyY2UoIueUsiIpLCBzZWxlY3RlZCwgdHJ1ZSwgcmVwbGFjZSkKICAgICAgICBwcm9jZXNzb3IucHJlcGFyZShzb3VyY2UoIuS5mSIpLCBzZWxlY3RlZCwgdHJ1ZSwgcmVwbGFjZSkKICAgICAgICBwcm9jZXNzb3IucHJlcGFyZShzb3VyY2UoIueUsiIpLCBzZWxlY3RlZCwgdHJ1ZSwgcmVwbGFjZSkKICAgICAgICBhc3NlcnRFcXVhbHMoMywgY2FsbHMuZ2V0KCkpCiAgICAgICAgdmFsIHNtYWxsID0gVGV4dFJlYWRlclJlcGxhY2VtZW50UHJvY2Vzc29yKG1heENhY2hlZENoYXJzID0gOCkKICAgICAgICByZXBlYXQoMikgeyBzbWFsbC5wcmVwYXJlKHNvdXJjZSgiMTIzNDU2Nzg5IiksIHNlbGVjdGVkLCB0cnVlLCByZXBsYWNlKSB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKDUsIGNhbGxzLmdldCgpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgc2ltdWx0YW5lb3VzIGh0bWwgYW5kIHJlYWQgYWxvdWQgcmVxdWVzdHMgZXZhbHVhdGUgYSBzdGF0ZWZ1bCByZXBsYWNlbWVudCBvbmNlYCgpIHsKICAgICAgICB2YWwgcHJvY2Vzc29yID0gVGV4dFJlYWRlclJlcGxhY2VtZW50UHJvY2Vzc29yKCkKICAgICAgICB2YWwgcG9vbCA9IEV4ZWN1dG9ycy5uZXdGaXhlZFRocmVhZFBvb2woMikKICAgICAgICB2YWwgc3RhcnRlZCA9IENvdW50RG93bkxhdGNoKDEpCiAgICAgICAgdmFsIGZvbGxvd2VyU3RhcnRlZCA9IENvdW50RG93bkxhdGNoKDEpCiAgICAgICAgdmFsIHJlbGVhc2UgPSBDb3VudERvd25MYXRjaCgxKQogICAgICAgIHZhbCBjYWxscyA9IEF0b21pY0ludGVnZXIoKQogICAgICAgIHZhbCByZXBsYWNlOiAoUnVsZSwgU3RyaW5nKSAtPiBTdHJpbmcgPSB7IHJ1bGUsIF8gLT4KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCJAanM6Y291bnRlcigpIiwgcnVsZS5yZXBsYWNlbWVudCkKICAgICAgICAgICAgdmFsIGNvdW50ID0gY2FsbHMuaW5jcmVtZW50QW5kR2V0KCkKICAgICAgICAgICAgc3RhcnRlZC5jb3VudERvd24oKQogICAgICAgICAgICBhc3NlcnRUcnVlKHJlbGVhc2UuYXdhaXQoNSwgVGltZVVuaXQuU0VDT05EUykpCiAgICAgICAgICAgICLnu5PmnpwkY291bnQiCiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBmaXJzdCA9IHBvb2wuc3VibWl0PFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3Nvci5QcmVwYXJlZD4gewogICAgICAgICAgICAgICAgcHJvY2Vzc29yLnByZXBhcmUoc291cmNlKCLljp/mlociKSwgcnVsZXMocmVnZXgoMSkpLCB0cnVlLCByZXBsYWNlKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFzc2VydFRydWUoc3RhcnRlZC5hd2FpdCg1LCBUaW1lVW5pdC5TRUNPTkRTKSkKICAgICAgICAgICAgdmFsIHNlY29uZCA9IHBvb2wuc3VibWl0PFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3Nvci5QcmVwYXJlZD4gewogICAgICAgICAgICAgICAgcHJvY2Vzc29yLnByZXBhcmUoc291cmNlKCLljp/mlociKSwgcnVsZXMocmVnZXgoMSkpLCB0cnVlLCByZXBsYWNlLAogICAgICAgICAgICAgICAgICAgIGNoZWNrQWN0aXZlID0geyBmb2xsb3dlclN0YXJ0ZWQuY291bnREb3duKCkgfSkKICAgICAgICAgICAgfQogICAgICAgICAgICBhc3NlcnRUcnVlKGZvbGxvd2VyU3RhcnRlZC5hd2FpdCg1LCBUaW1lVW5pdC5TRUNPTkRTKSkKICAgICAgICAgICAgcmVsZWFzZS5jb3VudERvd24oKQogICAgICAgICAgICBhc3NlcnRTYW1lKGZpcnN0LmdldCg1LCBUaW1lVW5pdC5TRUNPTkRTKSwgc2Vjb25kLmdldCg1LCBUaW1lVW5pdC5TRUNPTkRTKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIGNhbGxzLmdldCgpKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJlbGVhc2UuY291bnREb3duKCkKICAgICAgICAgICAgcG9vbC5zaHV0ZG93bk5vdygpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgaW52YWxpZGF0aW5nIGR1cmluZyBhIGxvYWQga2VlcHMgaXRzIGxhdGUgcmVzdWx0IG91dCBvZiB0aGUgbmV3IGNhY2hlYCgpIHsKICAgICAgICB2YWwgcHJvY2Vzc29yID0gVGV4dFJlYWRlclJlcGxhY2VtZW50UHJvY2Vzc29yKCkKICAgICAgICB2YWwgcG9vbCA9IEV4ZWN1dG9ycy5uZXdTaW5nbGVUaHJlYWRFeGVjdXRvcigpCiAgICAgICAgdmFsIHN0YXJ0ZWQgPSBDb3VudERvd25MYXRjaCgxKQogICAgICAgIHZhbCByZWxlYXNlID0gQ291bnREb3duTGF0Y2goMSkKICAgICAgICB2YWwgaW5wdXQgPSBzb3VyY2UoIuWOn+aWhyIpCiAgICAgICAgdmFsIHNlbGVjdGVkID0gcnVsZXMocmVnZXgoMSkpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIG9sZCA9IHBvb2wuc3VibWl0PFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3Nvci5QcmVwYXJlZD4gewogICAgICAgICAgICAgICAgcHJvY2Vzc29yLnByZXBhcmUoaW5wdXQsIHNlbGVjdGVkLCB0cnVlLCByZXBsYWNlUmVnZXggPSB7IF8sIF8gLT4KICAgICAgICAgICAgICAgICAgICBzdGFydGVkLmNvdW50RG93bigpCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0VHJ1ZShyZWxlYXNlLmF3YWl0KDUsIFRpbWVVbml0LlNFQ09ORFMpKQogICAgICAgICAgICAgICAgICAgICLml6fnu5PmnpwiCiAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFzc2VydFRydWUoc3RhcnRlZC5hd2FpdCg1LCBUaW1lVW5pdC5TRUNPTkRTKSkKICAgICAgICAgICAgcHJvY2Vzc29yLmludmFsaWRhdGUoKQogICAgICAgICAgICB2YWwgZnJlc2ggPSBwcm9jZXNzb3IucHJlcGFyZShpbnB1dCwgc2VsZWN0ZWQsIHRydWUsIHJlcGxhY2VSZWdleCA9IHsgXywgXyAtPiAi5paw57uT5p6cIiB9KQogICAgICAgICAgICByZWxlYXNlLmNvdW50RG93bigpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoIuaXp+e7k+aenCIpLCBvbGQuZ2V0KDUsIFRpbWVVbml0LlNFQ09ORFMpLmNvbnRlbnQucGFyYWdyYXBocyhmYWxzZSkpCiAgICAgICAgICAgIGFzc2VydFNhbWUoZnJlc2gsIHByb2Nlc3Nvci5wcmVwYXJlKGlucHV0LCBzZWxlY3RlZCwgdHJ1ZSwgcmVwbGFjZVJlZ2V4ID0geyBfLCBfIC0+IGVycm9yKCJNdXN0IHVzZSBuZXcgY2FjaGUiKSB9KSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigi5paw57uT5p6cIiksIGZyZXNoLmNvbnRlbnQucGFyYWdyYXBocyhmYWxzZSkpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgcmVsZWFzZS5jb3VudERvd24oKQogICAgICAgICAgICBwb29sLnNodXRkb3duTm93KCkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBhIG5ldyBydWxlIHJldmlzaW9uIGNhbmNlbHMgYm90aCBvYnNvbGV0ZSBvd25lciBhbmQgZm9sbG93ZXIgd2l0aG91dCBjYWNoaW5nIHRoZW1gKCkgewogICAgICAgIHZhbCBwcm9jZXNzb3IgPSBUZXh0UmVhZGVyUmVwbGFjZW1lbnRQcm9jZXNzb3IoKQogICAgICAgIHZhbCBwb29sID0gRXhlY3V0b3JzLm5ld0ZpeGVkVGhyZWFkUG9vbCgyKQogICAgICAgIHZhbCByZXZpc2lvbiA9IEF0b21pY0ludGVnZXIoMSkKICAgICAgICB2YWwgc3RhcnRlZCA9IENvdW50RG93bkxhdGNoKDEpCiAgICAgICAgdmFsIGZvbGxvd2VyV2FpdGluZyA9IENvdW50RG93bkxhdGNoKDEpCiAgICAgICAgdmFsIGZvbGxvd2VyQ2hlY2tzID0gQXRvbWljSW50ZWdlcigpCiAgICAgICAgdmFsIHJlbGVhc2UgPSBDb3VudERvd25MYXRjaCgxKQogICAgICAgIHZhbCBjaGVja0N1cnJlbnQgPSB7IGlmIChyZXZpc2lvbi5nZXQoKSAhPSAxKSB0aHJvdyBDYW5jZWxsYXRpb25FeGNlcHRpb24oIlJ1bGVzIGNoYW5nZWQiKSB9CiAgICAgICAgdmFsIGlucHV0ID0gc291cmNlKCLljp/mlociKQogICAgICAgIHZhbCBzZWxlY3RlZCA9IHJ1bGVzKHJlZ2V4KDEpKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBvd25lciA9IHBvb2wuc3VibWl0PFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3Nvci5QcmVwYXJlZD4gewogICAgICAgICAgICAgICAgcHJvY2Vzc29yLnByZXBhcmUoaW5wdXQsIHNlbGVjdGVkLCB0cnVlLCByZXBsYWNlUmVnZXggPSB7IF8sIF8gLT4KICAgICAgICAgICAgICAgICAgICBzdGFydGVkLmNvdW50RG93bigpCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0VHJ1ZShyZWxlYXNlLmF3YWl0KDUsIFRpbWVVbml0LlNFQ09ORFMpKQogICAgICAgICAgICAgICAgICAgICLml6fmraPmlociCiAgICAgICAgICAgICAgICB9LCBjaGVja0FjdGl2ZSA9IGNoZWNrQ3VycmVudCkKICAgICAgICAgICAgfQogICAgICAgICAgICBhc3NlcnRUcnVlKHN0YXJ0ZWQuYXdhaXQoNSwgVGltZVVuaXQuU0VDT05EUykpCiAgICAgICAgICAgIHZhbCBmb2xsb3dlciA9IHBvb2wuc3VibWl0PFRleHRSZWFkZXJSZXBsYWNlbWVudFByb2Nlc3Nvci5QcmVwYXJlZD4gewogICAgICAgICAgICAgICAgcHJvY2Vzc29yLnByZXBhcmUoaW5wdXQsIHNlbGVjdGVkLCB0cnVlLCByZXBsYWNlUmVnZXggPSB7IF8sIF8gLT4gIuS4jeW6lOWPkeW4gyIgfSwgY2hlY2tBY3RpdmUgPSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGZvbGxvd2VyQ2hlY2tzLmluY3JlbWVudEFuZEdldCgpID4gMSkgZm9sbG93ZXJXYWl0aW5nLmNvdW50RG93bigpCiAgICAgICAgICAgICAgICAgICAgY2hlY2tDdXJyZW50KCkKICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXNzZXJ0VHJ1ZShmb2xsb3dlcldhaXRpbmcuYXdhaXQoNSwgVGltZVVuaXQuU0VDT05EUykpCiAgICAgICAgICAgIHJldmlzaW9uLmluY3JlbWVudEFuZEdldCgpCiAgICAgICAgICAgIHByb2Nlc3Nvci5pbnZhbGlkYXRlKCkKICAgICAgICAgICAgcmVsZWFzZS5jb3VudERvd24oKQogICAgICAgICAgICBhc3NlcnRGdXR1cmVDYW5jZWxsZWQob3duZXIpCiAgICAgICAgICAgIGFzc2VydEZ1dHVyZUNhbmNlbGxlZChmb2xsb3dlcikKICAgICAgICAgICAgdmFsIGZyZXNoID0gcHJvY2Vzc29yLnByZXBhcmUoaW5wdXQsIHNlbGVjdGVkLCB0cnVlLCByZXBsYWNlUmVnZXggPSB7IF8sIF8gLT4gIuaWsOato+aWhyIgfSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigi5paw5q2j5paHIiksIGZyZXNoLmNvbnRlbnQucGFyYWdyYXBocyhmYWxzZSkpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgcmVsZWFzZS5jb3VudERvd24oKQogICAgICAgICAgICBwb29sLnNodXRkb3duTm93KCkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBhbiBhY3RpdmUgZm9sbG93ZXIgcmV0cmllcyBhZnRlciBhIHNoYXJlZCBwcmVsb2FkIHdhcyBjYW5jZWxsZWRgKCkgewogICAgICAgIHZhbCBwcm9jZXNzb3IgPSBUZXh0UmVhZGVyUmVwbGFjZW1lbnRQcm9jZXNzb3IoKQogICAgICAgIHZhbCBwb29sID0gRXhlY3V0b3JzLm5ld0ZpeGVkVGhyZWFkUG9vbCgyKQogICAgICAgIHZhbCBzdGFydGVkID0gQ291bnREb3duTGF0Y2goMSkKICAgICAgICB2YWwgZm9sbG93ZXJXYWl0aW5nID0gQ291bnREb3duTGF0Y2goMSkKICAgICAgICB2YWwgZm9sbG93ZXJDaGVja3MgPSBBdG9taWNJbnRlZ2VyKCkKICAgICAgICB2YWwgcmVsZWFzZSA9IENvdW50RG93bkxhdGNoKDEpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIG93bmVyID0gcG9vbC5zdWJtaXQ8VGV4dFJlYWRlclJlcGxhY2VtZW50UHJvY2Vzc29yLlByZXBhcmVkPiB7CiAgICAgICAgICAgICAgICBwcm9jZXNzb3IucHJlcGFyZShzb3VyY2UoIuWOn+aWhyIpLCBydWxlcyhyZWdleCgxKSksIHRydWUsIHJlcGxhY2VSZWdleCA9IHsgXywgXyAtPgogICAgICAgICAgICAgICAgICAgIHN0YXJ0ZWQuY291bnREb3duKCkKICAgICAgICAgICAgICAgICAgICBhc3NlcnRUcnVlKHJlbGVhc2UuYXdhaXQoNSwgVGltZVVuaXQuU0VDT05EUykpCiAgICAgICAgICAgICAgICAgICAgdGhyb3cgQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKCJQcmVsb2FkIGNhbmNlbGxlZCIpCiAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFzc2VydFRydWUoc3RhcnRlZC5hd2FpdCg1LCBUaW1lVW5pdC5TRUNPTkRTKSkKICAgICAgICAgICAgdmFsIGZvbGxvd2VyID0gcG9vbC5zdWJtaXQ8VGV4dFJlYWRlclJlcGxhY2VtZW50UHJvY2Vzc29yLlByZXBhcmVkPiB7CiAgICAgICAgICAgICAgICBwcm9jZXNzb3IucHJlcGFyZShzb3VyY2UoIuWOn+aWhyIpLCBydWxlcyhyZWdleCgxKSksIHRydWUsIHJlcGxhY2VSZWdleCA9IHsgXywgXyAtPiAi5Y+v6KeB5q2j5paHIiB9LCBjaGVja0FjdGl2ZSA9IHsKICAgICAgICAgICAgICAgICAgICBpZiAoZm9sbG93ZXJDaGVja3MuaW5jcmVtZW50QW5kR2V0KCkgPiAxKSBmb2xsb3dlcldhaXRpbmcuY291bnREb3duKCkKICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXNzZXJ0VHJ1ZShmb2xsb3dlcldhaXRpbmcuYXdhaXQoNSwgVGltZVVuaXQuU0VDT05EUykpCiAgICAgICAgICAgIHJlbGVhc2UuY291bnREb3duKCkKICAgICAgICAgICAgYXNzZXJ0RnV0dXJlQ2FuY2VsbGVkKG93bmVyKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCLlj6/op4HmraPmlociKSwgZm9sbG93ZXIuZ2V0KDUsIFRpbWVVbml0LlNFQ09ORFMpLmNvbnRlbnQucGFyYWdyYXBocyhmYWxzZSkpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgcmVsZWFzZS5jb3VudERvd24oKQogICAgICAgICAgICBwb29sLnNodXRkb3duTm93KCkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBvdmVyc2l6ZWQgaW5wdXRzIGFyZSByZWplY3RlZCBiZWZvcmUgcnVsZXMgYW5kIG92ZXJzaXplZCBvdXRwdXRzIHByZXNlcnZlIHRoZSBwcmlvciBib2R5YCgpIHsKICAgICAgICB2YWwgcHJvY2Vzc29yID0gVGV4dFJlYWRlclJlcGxhY2VtZW50UHJvY2Vzc29yKCkKICAgICAgICB2YWwgY2FsbHMgPSBBdG9taWNJbnRlZ2VyKCkKICAgICAgICB0cnkgewogICAgICAgICAgICBwcm9jZXNzb3IucHJlcGFyZShzb3VyY2UoIngiLnJlcGVhdChUZXh0UmVhZGVyRG9jdW1lbnQuTUFYX1NPVVJDRV9DSEFSUyArIDEpKSwgcnVsZXMocmVnZXgoMSkpLCB0cnVlLAogICAgICAgICAgICAgICAgcmVwbGFjZVJlZ2V4ID0geyBfLCB2YWx1ZSAtPiBjYWxscy5pbmNyZW1lbnRBbmRHZXQoKTsgdmFsdWUgfSkKICAgICAgICAgICAgZmFpbCgiT3ZlcnNpemVkIGlucHV0IGFjY2VwdGVkIikKICAgICAgICB9IGNhdGNoIChfOiBJbGxlZ2FsU3RhdGVFeGNlcHRpb24pIHsKICAgICAgICB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIGNhbGxzLmdldCgpKQogICAgICAgIHZhbCBlcnJvcnMgPSBtdXRhYmxlTGlzdE9mPExvbmc+KCkKICAgICAgICB2YWwgcHJlcGFyZWQgPSBwcm9jZXNzb3IucHJlcGFyZShzb3VyY2UoIuWOn+aWhyIpLCBydWxlcyhyZWdleCgxKSwgbGl0ZXJhbCgyLCAi5Y6f5paHIiwgIuS/neeVmeato+aWhyIpKSwgdHJ1ZSwKICAgICAgICAgICAgcmVwbGFjZVJlZ2V4ID0geyBfLCBfIC0+ICJ4Ii5yZXBlYXQoVGV4dFJlYWRlckRvY3VtZW50Lk1BWF9TT1VSQ0VfQ0hBUlMgKyAxKSB9LAogICAgICAgICAgICBvblJ1bGVFcnJvciA9IHsgcnVsZSwgXyAtPiBlcnJvcnMuYWRkKHJ1bGUuaWQpIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigi5L+d55WZ5q2j5paHIiksIHByZXBhcmVkLmNvbnRlbnQucGFyYWdyYXBocyhmYWxzZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigxTCksIGVycm9ycykKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhc3NlcnRDYW5jZWxsZWQoYmxvY2s6ICgpIC0+IFVuaXQpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBibG9jaygpCiAgICAgICAgICAgIGZhaWwoIkV4cGVjdGVkIGNhbmNlbGxhdGlvbiIpCiAgICAgICAgfSBjYXRjaCAoXzogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFzc2VydEZ1dHVyZUNhbmNlbGxlZChmdXR1cmU6IEZ1dHVyZTwqPikgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGZ1dHVyZS5nZXQoNSwgVGltZVVuaXQuU0VDT05EUykKICAgICAgICAgICAgZmFpbCgiRXhwZWN0ZWQgY2FuY2VsbGVkIGNvbXB1dGF0aW9uIikKICAgICAgICB9IGNhdGNoIChlcnJvcjogRXhlY3V0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGFzc2VydFRydWUoZXJyb3IuY2F1c2UgaXMgQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.direct
+
+import io.legado.app.model.localBook.epubcore.direct.TextReaderReplacementProcessor.Rule
+import io.legado.app.model.localBook.epubcore.direct.TextReaderReplacementProcessor.Rules
+import io.legado.app.model.localBook.epubcore.direct.TextReaderReplacementProcessor.Source
+import kotlinx.coroutines.CancellationException
+import org.jsoup.Jsoup
+import org.junit.Assert.*
+import org.junit.Test
+import java.util.concurrent.CountDownLatch
+import java.util.concurrent.ExecutionException
+import java.util.concurrent.Executors
+import java.util.concurrent.Future
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.atomic.AtomicInteger
+
+class TextReaderReplacementProcessorTest {
+    private val regexReplace: (Rule, String) -> String = { rule, value -> value.replace(rule.regex, rule.replacement) }
+
+    private fun source(raw: String, title: String = "标题") = Source("book-a", "chapter-1", 1, title, raw)
+    private fun literal(id: Long, from: String, to: String) = Rule(id, "规则$id", from, to, false)
+    private fun regex(id: Long, from: String = ".*", to: String = "@js:counter()") = Rule(id, "规则$id", from, to, true)
+    private fun rules(vararg rule: Rule) = Rules(content = rule.toList())
+
+    @Test fun `raw img attributes and usehtml remain available to replacement rules`() {
+        val processor = TextReaderReplacementProcessor()
+        val input = source("""<usehtml><p>旧正文<img src='old.png' style='text' click='java.toast(1)'></p></usehtml>""")
+        val prepared = processor.prepare(input, rules(
+            literal(1, "<img src='old.png'", "<img src='new.png'"),
+            literal(2, "<usehtml><p>旧正文", "<usehtml><p>新正文"),
+            literal(3, "click='java.toast(1)'", "click='java.toast(2)'")
+        ), true, regexReplace)
+        assertEquals(listOf("新正文"), prepared.content.paragraphs(false))
+        assertEquals("new.png", prepared.content.images().single().source)
+        assertEquals("java.toast(2)", prepared.content.imageActions().values.single().click)
+        val html = prepared.content.html(true) { it }
+        assertFalse(html.contains("java.toast"))
+        assertTrue(Jsoup.parse(html).select("[click],[onclick],script").isEmpty())
+        assertEquals(setOf(1L, 2L, 3L), prepared.effectiveContentRuleIds)
+        assertTrue(input.raw.contains("old.png"))
+    }
+
+    @Test fun `regex can remove an entire raw image without leaving a gap or click action`() {
+        val processor = TextReaderReplacementProcessor()
+        val input = source("<p>前<img src='icon.png' style='text' click='java.toast(1)'>后</p><p>尾段</p>")
+        val prepared = processor.prepare(input, rules(regex(1, "<img\\b[^>]*>", "")), true, regexReplace)
+        assertEquals(listOf("前后", "尾段"), prepared.content.paragraphs(false))
+        assertTrue(prepared.content.images().isEmpty())
+        assertTrue(prepared.content.imageActions().isEmpty())
+        val dom = Jsoup.parse(prepared.content.html(true) { error("Removed image must not request a resource") })
+        assertTrue(dom.select("img,figure,[data-legado-image-action],[click],[onclick]").isEmpty())
+        assertEquals(listOf("前后", "尾段"), dom.select("p").map { it.text() })
+        assertTrue(input.raw.contains("<img"))
+    }
+
+    @Test fun `ordered replacements always start from raw input and disabling restores it`() {
+        val processor = TextReaderReplacementProcessor()
+        val input = source("甲")
+        val selected = rules(literal(1, "甲", "甲甲"), literal(2, "甲", "乙"))
+        val first = processor.prepare(input, selected, true, regexReplace)
+        assertEquals(listOf("乙乙"), first.content.paragraphs(false))
+        assertSame(first, processor.prepare(input, selected, true, regexReplace))
+        assertEquals(listOf("甲"), processor.prepare(input, selected, false, regexReplace).content.paragraphs(false))
+        assertEquals(listOf("乙乙"), processor.prepare(input, selected, true, regexReplace).content.paragraphs(false))
+        val edited = rules(literal(1, "甲", "丙"), literal(2, "丙", "丁").copy(enabled = false))
+        assertEquals(listOf("丙"), processor.prepare(input, edited, true, regexReplace).content.paragraphs(false))
+        assertEquals("甲", input.raw)
+    }
+
+    @Test fun `content changes to an original leading title cannot create a second heading`() {
+        val processor = TextReaderReplacementProcessor()
+        val selected = rules(literal(1, "旧标题", "正文规则改写"))
+        for (raw in listOf("\uFEFF旧标题\r\n实际正文", "<h2>旧标题</h2><p>实际正文</p>")) {
+            val prepared = processor.prepare(source(raw, "旧标题"), selected, true, regexReplace)
+            assertEquals(listOf("旧标题", "实际正文"), prepared.content.paragraphs(true))
+        }
+    }
+
+    @Test fun `source title is removed once even when the next real paragraph has the same text`() {
+        val processor = TextReaderReplacementProcessor()
+        val selected = Rules(title = listOf(literal(1, "旧标题", "新标题")), content = listOf(literal(2, "旧标题", "第二段")))
+        val prepared = processor.prepare(source("旧标题\n旧标题\n尾段", "旧标题"), selected, true, regexReplace)
+        assertEquals(listOf("新标题", "第二段", "尾段"), prepared.content.paragraphs(true))
+        val unchanged = processor.prepare(source("旧标题\n旧标题\n尾段", "旧标题"), Rules(), true, regexReplace)
+        assertEquals(listOf("旧标题", "旧标题", "尾段"), unchanged.content.paragraphs(true))
+    }
+
+    @Test fun `a rule that removes title text cannot delete the first real body paragraph`() {
+        val processor = TextReaderReplacementProcessor()
+        val selected = rules(literal(1, "旧标题", ""))
+        val prepared = processor.prepare(source("旧标题\n正文保留", "旧标题"), selected, true, regexReplace)
+        assertEquals(listOf("旧标题", "正文保留"), prepared.content.paragraphs(true))
+    }
+
+    @Test fun `title matching after purification never removes an inline image action`() {
+        val processor = TextReaderReplacementProcessor()
+        val selected = Rules(title = listOf(literal(1, "旧标题", "新标题")))
+        val input = source("<p>新标题<img src='icon.svg' style='text' click='java.toast(1)'></p>", "旧标题")
+        val prepared = processor.prepare(input, selected, true, regexReplace)
+        assertEquals(listOf("新标题", "新标题"), prepared.content.paragraphs(true))
+        assertEquals(1, prepared.content.imageActions().size)
+        val simple = processor.prepare(source("<p>新标题</p><p>正文</p>", "旧标题"), selected, true, regexReplace)
+        assertEquals(listOf("新标题", "正文"), simple.content.paragraphs(true))
+    }
+
+    @Test fun `rendered title and unicode offsets use the same purified text as read aloud`() {
+        val processor = TextReaderReplacementProcessor()
+        val prepared = processor.prepare(source("<p>旧标题</p><p>旧字🌅</p><img src='x.png'><p>结尾</p>", "旧标题"),
+            Rules(title = listOf(literal(1, "旧", "新")), content = listOf(literal(2, "旧字", "新内容"))), true, regexReplace)
+        assertEquals("新标题\n新内容🌅\n结尾\n", prepared.content.plainText(true))
+        for (includeTitle in listOf(true, false)) {
+            val spoken = prepared.content.plainText(includeTitle)
+            val dom = Jsoup.parse(prepared.content.html(includeTitle) { it })
+            dom.select("[data-legado-text-offset]").forEach { block ->
+                val offset = block.attr("data-legado-text-offset").toInt()
+                assertEquals(block.wholeText(), spoken.substring(offset, offset + block.wholeText().length))
+            }
+        }
+    }
+
+    @Test fun `a failing rule preserves the prior value and later rules still run`() {
+        val processor = TextReaderReplacementProcessor()
+        val errors = mutableListOf<Long>()
+        val selected = rules(literal(1, "甲", "乙"), regex(2), literal(3, "乙", "丙"))
+        val prepared = processor.prepare(source("甲"), selected, true,
+            replaceRegex = { _, _ -> throw IllegalArgumentException("bad replacement") },
+            onRuleError = { rule, _ -> errors.add(rule.id) })
+        assertEquals(listOf("丙"), prepared.content.paragraphs(false))
+        assertEquals(listOf(2L), errors)
+        assertEquals(setOf(1L, 3L), prepared.effectiveContentRuleIds)
+    }
+
+    @Test fun `invalid user regex is isolated from later chapters and books`() {
+        val processor = TextReaderReplacementProcessor()
+        val selected = rules(regex(1, from = "["), literal(2, "旧", "新"))
+        val errors = mutableListOf<Long>()
+        for (input in listOf(source("旧正文"), source("旧章节").copy(chapterUrl = "chapter-2"),
+            source("旧书").copy(bookUrl = "book-b"))) {
+            val prepared = processor.prepare(input, selected, true, regexReplace,
+                onRuleError = { rule, _ -> errors.add(rule.id) })
+            assertEquals(listOf(input.raw.replace("旧", "新")), prepared.content.paragraphs(false))
+        }
+        assertEquals(listOf(1L, 1L, 1L), errors)
+    }
+
+    @Test fun `cancellation propagates without being reported or cached as content`() {
+        val processor = TextReaderReplacementProcessor()
+        val calls = AtomicInteger()
+        val input = source("原文")
+        val selected = rules(regex(1))
+        assertCancelled {
+            processor.prepare(input, selected, true, replaceRegex = { _, _ ->
+                calls.incrementAndGet()
+                throw CancellationException("cancelled preload")
+            }, onRuleError = { _, _ -> fail("Cancellation is not a replacement failure") })
+        }
+        val prepared = processor.prepare(input, selected, true, replaceRegex = { _, _ ->
+            calls.incrementAndGet()
+            "新正文"
+        })
+        assertEquals(listOf("新正文"), prepared.content.paragraphs(false))
+        assertEquals(2, calls.get())
+    }
+
+    @Test fun `the cache separates books chapters raw text and edited rule bodies`() {
+        val processor = TextReaderReplacementProcessor()
+        val calls = AtomicInteger()
+        val replace: (Rule, String) -> String = { _, _ -> "正文${calls.incrementAndGet()}" }
+        val input = source("原文")
+        val selected = rules(regex(1))
+        processor.prepare(input, selected, true, replace)
+        processor.prepare(input.copy(bookUrl = "book-b"), selected, true, replace)
+        processor.prepare(input.copy(chapterUrl = "chapter-2", chapterIndex = 2), selected, true, replace)
+        processor.prepare(input.copy(raw = "新原文"), selected, true, replace)
+        processor.prepare(input, rules(regex(1, to = "@js:edited()")), true, replace)
+        assertEquals(5, calls.get())
+    }
+
+    @Test fun `both count and character budgets limit cached results`() {
+        val calls = AtomicInteger()
+        val replace: (Rule, String) -> String = { _, text -> calls.incrementAndGet(); text }
+        val selected = rules(regex(1))
+        val processor = TextReaderReplacementProcessor(maxEntries = 1)
+        processor.prepare(source("甲"), selected, true, replace)
+        processor.prepare(source("乙"), selected, true, replace)
+        processor.prepare(source("甲"), selected, true, replace)
+        assertEquals(3, calls.get())
+        val small = TextReaderReplacementProcessor(maxCachedChars = 8)
+        repeat(2) { small.prepare(source("123456789"), selected, true, replace) }
+        assertEquals(5, calls.get())
+    }
+
+    @Test fun `simultaneous html and read aloud requests evaluate a stateful replacement once`() {
+        val processor = TextReaderReplacementProcessor()
+        val pool = Executors.newFixedThreadPool(2)
+        val started = CountDownLatch(1)
+        val followerStarted = CountDownLatch(1)
+        val release = CountDownLatch(1)
+        val calls = AtomicInteger()
+        val replace: (Rule, String) -> String = { rule, _ ->
+            assertEquals("@js:counter()", rule.replacement)
+            val count = calls.incrementAndGet()
+            started.countDown()
+            assertTrue(release.await(5, TimeUnit.SECONDS))
+            "结果$count"
+        }
+        try {
+            val first = pool.submit<TextReaderReplacementProcessor.Prepared> {
+                processor.prepare(source("原文"), rules(regex(1)), true, replace)
+            }
+            assertTrue(started.await(5, TimeUnit.SECONDS))
+            val second = pool.submit<TextReaderReplacementProcessor.Prepared> {
+                processor.prepare(source("原文"), rules(regex(1)), true, replace,
+                    checkActive = { followerStarted.countDown() })
+            }
+            assertTrue(followerStarted.await(5, TimeUnit.SECONDS))
+            release.countDown()
+            assertSame(first.get(5, TimeUnit.SECONDS), second.get(5, TimeUnit.SECONDS))
+            assertEquals(1, calls.get())
+        } finally {
+            release.countDown()
+            pool.shutdownNow()
+        }
+    }
+
+    @Test fun `invalidating during a load keeps its late result out of the new cache`() {
+        val processor = TextReaderReplacementProcessor()
+        val pool = Executors.newSingleThreadExecutor()
+        val started = CountDownLatch(1)
+        val release = CountDownLatch(1)
+        val input = source("原文")
+        val selected = rules(regex(1))
+        try {
+            val old = pool.submit<TextReaderReplacementProcessor.Prepared> {
+                processor.prepare(input, selected, true, replaceRegex = { _, _ ->
+                    started.countDown()
+                    assertTrue(release.await(5, TimeUnit.SECONDS))
+                    "旧结果"
+                })
+            }
+            assertTrue(started.await(5, TimeUnit.SECONDS))
+            processor.invalidate()
+            val fresh = processor.prepare(input, selected, true, replaceRegex = { _, _ -> "新结果" })
+            release.countDown()
+            assertEquals(listOf("旧结果"), old.get(5, TimeUnit.SECONDS).content.paragraphs(false))
+            assertSame(fresh, processor.prepare(input, selected, true, replaceRegex = { _, _ -> error("Must use new cache") }))
+            assertEquals(listOf("新结果"), fresh.content.paragraphs(false))
+        } finally {
+            release.countDown()
+            pool.shutdownNow()
+        }
+    }
+
+    @Test fun `a new rule revision cancels both obsolete owner and follower without caching them`() {
+        val processor = TextReaderReplacementProcessor()
+        val pool = Executors.newFixedThreadPool(2)
+        val revision = AtomicInteger(1)
+        val started = CountDownLatch(1)
+        val followerWaiting = CountDownLatch(1)
+        val followerChecks = AtomicInteger()
+        val release = CountDownLatch(1)
+        val checkCurrent = { if (revision.get() != 1) throw CancellationException("Rules changed") }
+        val input = source("原文")
+        val selected = rules(regex(1))
+        try {
+            val owner = pool.submit<TextReaderReplacementProcessor.Prepared> {
+                processor.prepare(input, selected, true, replaceRegex = { _, _ ->
+                    started.countDown()
+                    assertTrue(release.await(5, TimeUnit.SECONDS))
+                    "旧正文"
+                }, checkActive = checkCurrent)
+            }
+            assertTrue(started.await(5, TimeUnit.SECONDS))
+            val follower = pool.submit<TextReaderReplacementProcessor.Prepared> {
+                processor.prepare(input, selected, true, replaceRegex = { _, _ -> "不应发布" }, checkActive = {
+                    if (followerChecks.incrementAndGet() > 1) followerWaiting.countDown()
+                    checkCurrent()
+                })
+            }
+            assertTrue(followerWaiting.await(5, TimeUnit.SECONDS))
+            revision.incrementAndGet()
+            processor.invalidate()
+            release.countDown()
+            assertFutureCancelled(owner)
+            assertFutureCancelled(follower)
+            val fresh = processor.prepare(input, selected, true, replaceRegex = { _, _ -> "新正文" })
+            assertEquals(listOf("新正文"), fresh.content.paragraphs(false))
+        } finally {
+            release.countDown()
+            pool.shutdownNow()
+        }
+    }
+
+    @Test fun `an active follower retries after a shared preload was cancelled`() {
+        val processor = TextReaderReplacementProcessor()
+        val pool = Executors.newFixedThreadPool(2)
+        val started = CountDownLatch(1)
+        val followerWaiting = CountDownLatch(1)
+        val followerChecks = AtomicInteger()
+        val release = CountDownLatch(1)
+        try {
+            val owner = pool.submit<TextReaderReplacementProcessor.Prepared> {
+                processor.prepare(source("原文"), rules(regex(1)), true, replaceRegex = { _, _ ->
+                    started.countDown()
+                    assertTrue(release.await(5, TimeUnit.SECONDS))
+                    throw CancellationException("Preload cancelled")
+                })
+            }
+            assertTrue(started.await(5, TimeUnit.SECONDS))
+            val follower = pool.submit<TextReaderReplacementProcessor.Prepared> {
+                processor.prepare(source("原文"), rules(regex(1)), true, replaceRegex = { _, _ -> "可见正文" }, checkActive = {
+                    if (followerChecks.incrementAndGet() > 1) followerWaiting.countDown()
+                })
+            }
+            assertTrue(followerWaiting.await(5, TimeUnit.SECONDS))
+            release.countDown()
+            assertFutureCancelled(owner)
+            assertEquals(listOf("可见正文"), follower.get(5, TimeUnit.SECONDS).content.paragraphs(false))
+        } finally {
+            release.countDown()
+            pool.shutdownNow()
+        }
+    }
+
+    @Test fun `oversized inputs are rejected before rules and oversized outputs preserve the prior body`() {
+        val processor = TextReaderReplacementProcessor()
+        val calls = AtomicInteger()
+        try {
+            processor.prepare(source("x".repeat(TextReaderDocument.MAX_SOURCE_CHARS + 1)), rules(regex(1)), true,
+                replaceRegex = { _, value -> calls.incrementAndGet(); value })
+            fail("Oversized input accepted")
+        } catch (_: IllegalStateException) {
+        }
+        assertEquals(0, calls.get())
+        val errors = mutableListOf<Long>()
+        val prepared = processor.prepare(source("原文"), rules(regex(1), literal(2, "原文", "保留正文")), true,
+            replaceRegex = { _, _ -> "x".repeat(TextReaderDocument.MAX_SOURCE_CHARS + 1) },
+            onRuleError = { rule, _ -> errors.add(rule.id) })
+        assertEquals(listOf("保留正文"), prepared.content.paragraphs(false))
+        assertEquals(listOf(1L), errors)
+    }
+
+    private fun assertCancelled(block: () -> Unit) {
+        try {
+            block()
+            fail("Expected cancellation")
+        } catch (_: CancellationException) {
+        }
+    }
+
+    private fun assertFutureCancelled(future: Future<*>) {
+        try {
+            future.get(5, TimeUnit.SECONDS)
+            fail("Expected cancelled computation")
+        } catch (error: ExecutionException) {
+            assertTrue(error.cause is CancellationException)
+        }
+    }
+}

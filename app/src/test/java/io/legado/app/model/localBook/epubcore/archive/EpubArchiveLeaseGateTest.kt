@@ -1,1 +1,98 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VGhyb3dzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheUlucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5Db3VudERvd25MYXRjaAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGltZVVuaXQKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LmF0b21pYy5BdG9taWNCb29sZWFuCgpjbGFzcyBFcHViQXJjaGl2ZUxlYXNlR2F0ZVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYGFyY2hpdmUgY2xvc2Ugd2FpdHMgZm9yIGFjdGl2ZSByZWFkYCgpIHsKICAgICAgICB2YWwgZW50ZXJlZCA9IENvdW50RG93bkxhdGNoKDEpCiAgICAgICAgdmFsIHJlbGVhc2UgPSBDb3VudERvd25MYXRjaCgxKQogICAgICAgIHZhbCBkZWxlZ2F0ZUNsb3NlZCA9IEF0b21pY0Jvb2xlYW4oZmFsc2UpCiAgICAgICAgdmFsIGFyY2hpdmUgPSBFcHViQXJjaGl2ZUxlYXNlR2F0ZShvYmplY3QgOiBTdHViQXJjaGl2ZSgpIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIHJlYWRCeXRlcyhwYXRoOiBTdHJpbmcsIG1heEJ5dGVzOiBMb25nKTogQnl0ZUFycmF5IHsKICAgICAgICAgICAgICAgIGVudGVyZWQuY291bnREb3duKCkKICAgICAgICAgICAgICAgIHJlbGVhc2UuYXdhaXQoKQogICAgICAgICAgICAgICAgcmV0dXJuIGJ5dGVBcnJheU9mKDcpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpIHsKICAgICAgICAgICAgICAgIGRlbGVnYXRlQ2xvc2VkLnNldCh0cnVlKQogICAgICAgICAgICB9CiAgICAgICAgfSkKICAgICAgICB2YWwgcmVhZEZpbmlzaGVkID0gQ291bnREb3duTGF0Y2goMSkKICAgICAgICBUaHJlYWQgewogICAgICAgICAgICBhcmNoaXZlLnJlYWRCeXRlcygiY2hhcHRlci54aHRtbCIpCiAgICAgICAgICAgIHJlYWRGaW5pc2hlZC5jb3VudERvd24oKQogICAgICAgIH0uc3RhcnQoKQogICAgICAgIGFzc2VydFRydWUoZW50ZXJlZC5hd2FpdCgyLCBUaW1lVW5pdC5TRUNPTkRTKSkKICAgICAgICB2YWwgZHJhaW5lZCA9IENvdW50RG93bkxhdGNoKDEpCgogICAgICAgIGFyY2hpdmUuY2xvc2VXaGVuRHJhaW5lZCB7IGRyYWluZWQuY291bnREb3duKCkgfQoKICAgICAgICBhc3NlcnRGYWxzZShkZWxlZ2F0ZUNsb3NlZC5nZXQoKSkKICAgICAgICBhc3NlcnRGYWxzZShkcmFpbmVkLmF3YWl0KDUwLCBUaW1lVW5pdC5NSUxMSVNFQ09ORFMpKQogICAgICAgIHJlbGVhc2UuY291bnREb3duKCkKICAgICAgICBhc3NlcnRUcnVlKHJlYWRGaW5pc2hlZC5hd2FpdCgyLCBUaW1lVW5pdC5TRUNPTkRTKSkKICAgICAgICBhc3NlcnRUcnVlKGRyYWluZWQuYXdhaXQoMiwgVGltZVVuaXQuU0VDT05EUykpCiAgICAgICAgYXNzZXJ0VHJ1ZShkZWxlZ2F0ZUNsb3NlZC5nZXQoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzdHJlYW0ga2VlcHMgYXJjaGl2ZSBsZWFzZWQgdW50aWwgc3RyZWFtIGNsb3NlYCgpIHsKICAgICAgICB2YWwgZGVsZWdhdGVDbG9zZWQgPSBBdG9taWNCb29sZWFuKGZhbHNlKQogICAgICAgIHZhbCBhcmNoaXZlID0gRXB1YkFyY2hpdmVMZWFzZUdhdGUob2JqZWN0IDogU3R1YkFyY2hpdmUoKSB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvcGVuU3RyZWFtKHBhdGg6IFN0cmluZyk6IElucHV0U3RyZWFtID0gQnl0ZUFycmF5SW5wdXRTdHJlYW0oYnl0ZUFycmF5T2YoMSwgMikpCgogICAgICAgICAgICBvdmVycmlkZSBmdW4gY2xvc2UoKSB7CiAgICAgICAgICAgICAgICBkZWxlZ2F0ZUNsb3NlZC5zZXQodHJ1ZSkKICAgICAgICAgICAgfQogICAgICAgIH0pCiAgICAgICAgdmFsIHN0cmVhbSA9IGFyY2hpdmUub3BlblN0cmVhbSgiaW1hZ2UucG5nIikKICAgICAgICB2YWwgZHJhaW5lZCA9IENvdW50RG93bkxhdGNoKDEpCgogICAgICAgIGFyY2hpdmUuY2xvc2VXaGVuRHJhaW5lZCB7IGRyYWluZWQuY291bnREb3duKCkgfQogICAgICAgIGFzc2VydEZhbHNlKGRlbGVnYXRlQ2xvc2VkLmdldCgpKQogICAgICAgIHN0cmVhbS5jbG9zZSgpCgogICAgICAgIGFzc2VydFRydWUoZHJhaW5lZC5hd2FpdCgyLCBUaW1lVW5pdC5TRUNPTkRTKSkKICAgICAgICBhc3NlcnRUcnVlKGRlbGVnYXRlQ2xvc2VkLmdldCgpKQogICAgICAgIHN0cmVhbS5jbG9zZSgpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY2xvc2luZyBhcmNoaXZlIHJlamVjdHMgbmV3IGxlYXNlcyBhbmQgY2xvc2VzIG9uY2VgKCkgewogICAgICAgIHZhciBjbG9zZXMgPSAwCiAgICAgICAgdmFsIGFyY2hpdmUgPSBFcHViQXJjaGl2ZUxlYXNlR2F0ZShvYmplY3QgOiBTdHViQXJjaGl2ZSgpIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGNsb3NlKCkgewogICAgICAgICAgICAgICAgY2xvc2VzKysKICAgICAgICAgICAgfQogICAgICAgIH0pCiAgICAgICAgdmFsIGZpcnN0ID0gQ291bnREb3duTGF0Y2goMSkKICAgICAgICB2YWwgc2Vjb25kID0gQ291bnREb3duTGF0Y2goMSkKCiAgICAgICAgYXJjaGl2ZS5jbG9zZVdoZW5EcmFpbmVkIHsgZmlyc3QuY291bnREb3duKCkgfQogICAgICAgIGFyY2hpdmUuY2xvc2VXaGVuRHJhaW5lZCB7IHNlY29uZC5jb3VudERvd24oKSB9CgogICAgICAgIGFzc2VydFRydWUoZmlyc3QuYXdhaXQoMiwgVGltZVVuaXQuU0VDT05EUykpCiAgICAgICAgYXNzZXJ0VHJ1ZShzZWNvbmQuYXdhaXQoMiwgVGltZVVuaXQuU0VDT05EUykpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIGNsb3NlcykKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbFN0YXRlRXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IGFyY2hpdmUuZXhpc3RzKCJsYXRlIikgfQogICAgfQoKICAgIHByaXZhdGUgb3BlbiBjbGFzcyBTdHViQXJjaGl2ZSA6IEVwdWJBcmNoaXZlIHsKICAgICAgICBvdmVycmlkZSBmdW4gZXhpc3RzKHBhdGg6IFN0cmluZyk6IEJvb2xlYW4gPSB0cnVlCiAgICAgICAgb3ZlcnJpZGUgZnVuIGxpc3QoKTogTGlzdDxTdHJpbmc+ID0gZW1wdHlMaXN0KCkKICAgICAgICBvdmVycmlkZSBmdW4gcmVhZEJ5dGVzKHBhdGg6IFN0cmluZywgbWF4Qnl0ZXM6IExvbmcpOiBCeXRlQXJyYXkgPSBCeXRlQXJyYXkoMCkKICAgICAgICBvdmVycmlkZSBmdW4gY2xvc2UoKSA9IFVuaXQKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.archive
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertThrows
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.ByteArrayInputStream
+import java.io.InputStream
+import java.util.concurrent.CountDownLatch
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.atomic.AtomicBoolean
+
+class EpubArchiveLeaseGateTest {
+
+    @Test
+    fun `archive close waits for active read`() {
+        val entered = CountDownLatch(1)
+        val release = CountDownLatch(1)
+        val delegateClosed = AtomicBoolean(false)
+        val archive = EpubArchiveLeaseGate(object : StubArchive() {
+            override fun readBytes(path: String, maxBytes: Long): ByteArray {
+                entered.countDown()
+                release.await()
+                return byteArrayOf(7)
+            }
+
+            override fun close() {
+                delegateClosed.set(true)
+            }
+        })
+        val readFinished = CountDownLatch(1)
+        Thread {
+            archive.readBytes("chapter.xhtml")
+            readFinished.countDown()
+        }.start()
+        assertTrue(entered.await(2, TimeUnit.SECONDS))
+        val drained = CountDownLatch(1)
+
+        archive.closeWhenDrained { drained.countDown() }
+
+        assertFalse(delegateClosed.get())
+        assertFalse(drained.await(50, TimeUnit.MILLISECONDS))
+        release.countDown()
+        assertTrue(readFinished.await(2, TimeUnit.SECONDS))
+        assertTrue(drained.await(2, TimeUnit.SECONDS))
+        assertTrue(delegateClosed.get())
+    }
+
+    @Test
+    fun `stream keeps archive leased until stream close`() {
+        val delegateClosed = AtomicBoolean(false)
+        val archive = EpubArchiveLeaseGate(object : StubArchive() {
+            override fun openStream(path: String): InputStream = ByteArrayInputStream(byteArrayOf(1, 2))
+
+            override fun close() {
+                delegateClosed.set(true)
+            }
+        })
+        val stream = archive.openStream("image.png")
+        val drained = CountDownLatch(1)
+
+        archive.closeWhenDrained { drained.countDown() }
+        assertFalse(delegateClosed.get())
+        stream.close()
+
+        assertTrue(drained.await(2, TimeUnit.SECONDS))
+        assertTrue(delegateClosed.get())
+        stream.close()
+    }
+
+    @Test
+    fun `closing archive rejects new leases and closes once`() {
+        var closes = 0
+        val archive = EpubArchiveLeaseGate(object : StubArchive() {
+            override fun close() {
+                closes++
+            }
+        })
+        val first = CountDownLatch(1)
+        val second = CountDownLatch(1)
+
+        archive.closeWhenDrained { first.countDown() }
+        archive.closeWhenDrained { second.countDown() }
+
+        assertTrue(first.await(2, TimeUnit.SECONDS))
+        assertTrue(second.await(2, TimeUnit.SECONDS))
+        assertEquals(1, closes)
+        assertThrows(IllegalStateException::class.java) { archive.exists("late") }
+    }
+
+    private open class StubArchive : EpubArchive {
+        override fun exists(path: String): Boolean = true
+        override fun list(): List<String> = emptyList()
+        override fun readBytes(path: String, maxBytes: Long): ByteArray = ByteArray(0)
+        override fun close() = Unit
+    }
+}

@@ -1,1 +1,106 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmJhc2UKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnJlcy5Db25maWd1cmF0aW9uCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucmVzLlJlc291cmNlcwppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5vcy5Mb2NhbGVMaXN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuVGhlbWVSdW50aW1lS2V5cwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRQcmVmSW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZTdHJpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3lzQ29uZmlndXJhdGlvbgppbXBvcnQgamF2YS51dGlsLioKCgpAU3VwcHJlc3MoInVudXNlZCIpCm9iamVjdCBBcHBDb250ZXh0V3JhcHBlciB7CgogICAgQFN1cHByZXNzTGludCgiT2Jzb2xldGVTZGtJbnQiKQogICAgZnVuIHdyYXAoY29udGV4dDogQ29udGV4dCk6IENvbnRleHQgewogICAgICAgIHZhbCByZXNvdXJjZXM6IFJlc291cmNlcyA9IGNvbnRleHQucmVzb3VyY2VzCiAgICAgICAgdmFsIGNvbmZpZ3VyYXRpb246IENvbmZpZ3VyYXRpb24gPSByZXNvdXJjZXMuY29uZmlndXJhdGlvbgogICAgICAgIHZhbCB0YXJnZXRMb2NhbGUgPSBnZXRTZXRMb2NhbGUoY29udGV4dCkKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTikgewogICAgICAgICAgICBjb25maWd1cmF0aW9uLnNldExvY2FsZSh0YXJnZXRMb2NhbGUpCiAgICAgICAgICAgIGNvbmZpZ3VyYXRpb24uc2V0TG9jYWxlcyhMb2NhbGVMaXN0KHRhcmdldExvY2FsZSkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQFN1cHByZXNzKCJERVBSRUNBVElPTiIpCiAgICAgICAgICAgIGNvbmZpZ3VyYXRpb24ubG9jYWxlID0gdGFyZ2V0TG9jYWxlCiAgICAgICAgfQogICAgICAgIGNvbmZpZ3VyYXRpb24uZm9udFNjYWxlID0gZ2V0Rm9udFNjYWxlKGNvbnRleHQpCiAgICAgICAgcmV0dXJuIGNvbnRleHQuY3JlYXRlQ29uZmlndXJhdGlvbkNvbnRleHQoY29uZmlndXJhdGlvbikKICAgIH0KCiAgICBmdW4gZ2V0Rm9udFNjYWxlKGNvbnRleHQ6IENvbnRleHQpOiBGbG9hdCB7CiAgICAgICAgdmFsIGlzTmlnaHRUaGVtZSA9IHdoZW4gKGNvbnRleHQuZ2V0UHJlZlN0cmluZyhQcmVmZXJLZXkudGhlbWVNb2RlLCAiMCIpKSB7CiAgICAgICAgICAgICIxIiwgIjMiIC0+IGZhbHNlCiAgICAgICAgICAgICIyIiAtPiB0cnVlCiAgICAgICAgICAgIGVsc2UgLT4gKGNvbnRleHQucmVzb3VyY2VzLmNvbmZpZ3VyYXRpb24udWlNb2RlIGFuZCBDb25maWd1cmF0aW9uLlVJX01PREVfTklHSFRfTUFTSykgPT0KICAgICAgICAgICAgICAgIENvbmZpZ3VyYXRpb24uVUlfTU9ERV9OSUdIVF9ZRVMKICAgICAgICB9CiAgICAgICAgdmFyIGZvbnRTY2FsZSA9IGNvbnRleHQuZ2V0UHJlZkludChUaGVtZVJ1bnRpbWVLZXlzLmZvbnRTY2FsZShpc05pZ2h0VGhlbWUpKSAvIDEwZgogICAgICAgIGlmIChmb250U2NhbGUgIWluIDAuOGYuLjEuNmYpIHsKICAgICAgICAgICAgZm9udFNjYWxlID0gc3lzQ29uZmlndXJhdGlvbi5mb250U2NhbGUKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZvbnRTY2FsZQogICAgfQoKICAgIC8qKgogICAgICog5b2T5YmN57O757uf6K+t6KiACiAgICAgKi8KICAgIEBTdXBwcmVzc0xpbnQoIk9ic29sZXRlU2RrSW50IikKICAgIHByaXZhdGUgZnVuIGdldFN5c3RlbUxvY2FsZSgpOiBMb2NhbGUgewogICAgICAgIHZhbCBsb2NhbGU6IExvY2FsZQogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5OKSB7IC8vNy4w5pyJ5aSa6K+t6KiA6K6+572u6I635Y+W6aG26YOo55qE6K+t6KiACiAgICAgICAgICAgIGxvY2FsZSA9IHN5c0NvbmZpZ3VyYXRpb24ubG9jYWxlcy5nZXQoMCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgbG9jYWxlID0gc3lzQ29uZmlndXJhdGlvbi5sb2NhbGUKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGxvY2FsZQogICAgfQoKICAgIC8qKgogICAgICog5b2T5YmNQXBw6K+t6KiACiAgICAgKi8KICAgIEBTdXBwcmVzc0xpbnQoIk9ic29sZXRlU2RrSW50IikKICAgIHByaXZhdGUgZnVuIGdldEFwcExvY2FsZShjb250ZXh0OiBDb250ZXh0KTogTG9jYWxlIHsKICAgICAgICB2YWwgbG9jYWxlOiBMb2NhbGUKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTikgewogICAgICAgICAgICBsb2NhbGUgPSBjb250ZXh0LnJlc291cmNlcy5jb25maWd1cmF0aW9uLmxvY2FsZXNbMF0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgbG9jYWxlID0gY29udGV4dC5yZXNvdXJjZXMuY29uZmlndXJhdGlvbi5sb2NhbGUKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGxvY2FsZQoKICAgIH0KCiAgICAvKioKICAgICAqIOW9k+WJjeiuvue9ruivreiogAogICAgICovCiAgICBwcml2YXRlIGZ1biBnZXRTZXRMb2NhbGUoY29udGV4dDogQ29udGV4dCk6IExvY2FsZSB7CiAgICAgICAgcmV0dXJuIHdoZW4gKGNvbnRleHQuZ2V0UHJlZlN0cmluZyhQcmVmZXJLZXkubGFuZ3VhZ2UpKSB7CiAgICAgICAgICAgICJ6aCIgLT4gTG9jYWxlLlNJTVBMSUZJRURfQ0hJTkVTRQogICAgICAgICAgICAidHciIC0+IExvY2FsZS5UUkFESVRJT05BTF9DSElORVNFCiAgICAgICAgICAgICJlbiIgLT4gTG9jYWxlLkVOR0xJU0gKICAgICAgICAgICAgZWxzZSAtPiBnZXRTeXN0ZW1Mb2NhbGUoKQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOWIpOaWrUFwcOivreiogOWSjOiuvue9ruivreiogOaYr+WQpuebuOWQjAogICAgICovCiAgICBmdW4gaXNTYW1lV2l0aFNldHRpbmcoY29udGV4dDogQ29udGV4dCk6IEJvb2xlYW4gewogICAgICAgIHZhbCBsb2NhbGUgPSBnZXRBcHBMb2NhbGUoY29udGV4dCkKICAgICAgICB2YWwgbGFuZ3VhZ2UgPSBsb2NhbGUubGFuZ3VhZ2UKICAgICAgICB2YWwgY291bnRyeSA9IGxvY2FsZS5jb3VudHJ5CiAgICAgICAgdmFsIHBmTG9jYWxlID0gZ2V0U2V0TG9jYWxlKGNvbnRleHQpCiAgICAgICAgdmFsIHBmTGFuZ3VhZ2UgPSBwZkxvY2FsZS5sYW5ndWFnZQogICAgICAgIHZhbCBwZkNvdW50cnkgPSBwZkxvY2FsZS5jb3VudHJ5CiAgICAgICAgcmV0dXJuIGxhbmd1YWdlID09IHBmTGFuZ3VhZ2UgJiYgY291bnRyeSA9PSBwZkNvdW50cnkKICAgIH0KCn0K
+package io.legado.app.base
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.content.res.Configuration
+import android.content.res.Resources
+import android.os.Build
+import android.os.LocaleList
+import io.legado.app.constant.PreferKey
+import io.legado.app.lib.theme.ThemeRuntimeKeys
+import io.legado.app.utils.getPrefInt
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.sysConfiguration
+import java.util.*
+
+
+@Suppress("unused")
+object AppContextWrapper {
+
+    @SuppressLint("ObsoleteSdkInt")
+    fun wrap(context: Context): Context {
+        val resources: Resources = context.resources
+        val configuration: Configuration = resources.configuration
+        val targetLocale = getSetLocale(context)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+            configuration.setLocale(targetLocale)
+            configuration.setLocales(LocaleList(targetLocale))
+        } else {
+            @Suppress("DEPRECATION")
+            configuration.locale = targetLocale
+        }
+        configuration.fontScale = getFontScale(context)
+        return context.createConfigurationContext(configuration)
+    }
+
+    fun getFontScale(context: Context): Float {
+        val isNightTheme = when (context.getPrefString(PreferKey.themeMode, "0")) {
+            "1", "3" -> false
+            "2" -> true
+            else -> (context.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK) ==
+                Configuration.UI_MODE_NIGHT_YES
+        }
+        var fontScale = context.getPrefInt(ThemeRuntimeKeys.fontScale(isNightTheme)) / 10f
+        if (fontScale !in 0.8f..1.6f) {
+            fontScale = sysConfiguration.fontScale
+        }
+        return fontScale
+    }
+
+    /**
+     * 当前系统语言
+     */
+    @SuppressLint("ObsoleteSdkInt")
+    private fun getSystemLocale(): Locale {
+        val locale: Locale
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) { //7.0有多语言设置获取顶部的语言
+            locale = sysConfiguration.locales.get(0)
+        } else {
+            @Suppress("DEPRECATION")
+            locale = sysConfiguration.locale
+        }
+        return locale
+    }
+
+    /**
+     * 当前App语言
+     */
+    @SuppressLint("ObsoleteSdkInt")
+    private fun getAppLocale(context: Context): Locale {
+        val locale: Locale
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+            locale = context.resources.configuration.locales[0]
+        } else {
+            @Suppress("DEPRECATION")
+            locale = context.resources.configuration.locale
+        }
+        return locale
+
+    }
+
+    /**
+     * 当前设置语言
+     */
+    private fun getSetLocale(context: Context): Locale {
+        return when (context.getPrefString(PreferKey.language)) {
+            "zh" -> Locale.SIMPLIFIED_CHINESE
+            "tw" -> Locale.TRADITIONAL_CHINESE
+            "en" -> Locale.ENGLISH
+            else -> getSystemLocale()
+        }
+    }
+
+    /**
+     * 判断App语言和设置语言是否相同
+     */
+    fun isSameWithSetting(context: Context): Boolean {
+        val locale = getAppLocale(context)
+        val language = locale.language
+        val country = locale.country
+        val pfLocale = getSetLocale(context)
+        val pfLanguage = pfLocale.language
+        val pfCountry = pfLocale.country
+        return language == pfLanguage && country == pfCountry
+    }
+
+}

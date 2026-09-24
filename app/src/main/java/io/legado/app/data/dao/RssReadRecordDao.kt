@@ -1,1 +1,36 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUnNzUmVhZFJlY29yZAoKQERhbwppbnRlcmZhY2UgUnNzUmVhZFJlY29yZERhbyB7CgogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LklHTk9SRSkKICAgIGZ1biBpbnNlcnRSZWNvcmQodmFyYXJnIHJzc1JlYWRSZWNvcmQ6IFJzc1JlYWRSZWNvcmQpCgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIHJzc1JlYWRSZWNvcmRzIG9yZGVyIGJ5IHJlYWRUaW1lIGRlc2MiKQogICAgZnVuIGdldFJlY29yZHMoKTogTGlzdDxSc3NSZWFkUmVjb3JkPgoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSByc3NSZWFkUmVjb3JkcyB3aGVyZSBvcmlnaW4gPSA6b3JpZ2luIG9yZGVyIGJ5IHJlYWRUaW1lIGRlc2MiKQogICAgZnVuIGdldFJlY29yZHNCeU9yaWdpbihvcmlnaW46IFN0cmluZyk6IExpc3Q8UnNzUmVhZFJlY29yZD4KCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20gcnNzUmVhZFJlY29yZHMgd2hlcmUgcmVjb3JkID0gOnJlY29yZCBhbmQgb3JpZ2luID0gOm9yaWdpbiIpCiAgICBmdW4gZ2V0UmVjb3JkKCByZWNvcmQ6IFN0cmluZywgb3JpZ2luOiBTdHJpbmcpOiBSc3NSZWFkUmVjb3JkPwoKICAgIEBVcGRhdGUKICAgIGZ1biB1cGRhdGUodmFyYXJnIHJzc1JlY29yZDogUnNzUmVhZFJlY29yZCkKCiAgICBAZ2V0OlF1ZXJ5KCJzZWxlY3QgY291bnQoMSkgZnJvbSByc3NSZWFkUmVjb3JkcyIpCiAgICB2YWwgY291bnRSZWNvcmRzOiBJbnQKCiAgICBAUXVlcnkoInNlbGVjdCBjb3VudCgxKSBmcm9tIHJzc1JlYWRSZWNvcmRzIHdoZXJlIG9yaWdpbiA9IDpvcmlnaW4iKQogICAgZnVuIGNvdW50UmVjb3Jkc0J5T3JpZ2luKG9yaWdpbjogU3RyaW5nKTogSW50CgogICAgQFF1ZXJ5KCJkZWxldGUgZnJvbSByc3NSZWFkUmVjb3JkcyIpCiAgICBmdW4gZGVsZXRlQWxsUmVjb3JkKCkKCiAgICBAUXVlcnkoImRlbGV0ZSBmcm9tIHJzc1JlYWRSZWNvcmRzIHdoZXJlIG9yaWdpbiA9IDpvcmlnaW4iKQogICAgZnVuIGRlbGV0ZVJlY29yZHNCeU9yaWdpbihvcmlnaW46IFN0cmluZykKCn0=
+package io.legado.app.data.dao
+
+import androidx.room.*
+import io.legado.app.data.entities.RssReadRecord
+
+@Dao
+interface RssReadRecordDao {
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    fun insertRecord(vararg rssReadRecord: RssReadRecord)
+
+    @Query("select * from rssReadRecords order by readTime desc")
+    fun getRecords(): List<RssReadRecord>
+
+    @Query("select * from rssReadRecords where origin = :origin order by readTime desc")
+    fun getRecordsByOrigin(origin: String): List<RssReadRecord>
+
+    @Query("select * from rssReadRecords where record = :record and origin = :origin")
+    fun getRecord( record: String, origin: String): RssReadRecord?
+
+    @Update
+    fun update(vararg rssRecord: RssReadRecord)
+
+    @get:Query("select count(1) from rssReadRecords")
+    val countRecords: Int
+
+    @Query("select count(1) from rssReadRecords where origin = :origin")
+    fun countRecordsByOrigin(origin: String): Int
+
+    @Query("delete from rssReadRecords")
+    fun deleteAllRecord()
+
+    @Query("delete from rssReadRecords where origin = :origin")
+    fun deleteRecordsByOrigin(origin: String)
+
+}

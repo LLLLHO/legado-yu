@@ -1,1 +1,33 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgovKiogQSB0dXJuIG1heSBleHBvc2Ugb25seSBhIGNvbXBsZXRlIGNhY2hlZCBwYWdlIG9yIGEgY29tbWl0dGVkIGxpdmUgdmlld3BvcnQuICovCmludGVybmFsIGNsYXNzIEVwdWJQYWdlVHVyblZpc3VhbFN0YXRlKGhhc1ByZXBhcmVkVGFyZ2V0OiBCb29sZWFuKSB7CiAgICB2YXIgaGFzUHJlcGFyZWRUYXJnZXQgPSBoYXNQcmVwYXJlZFRhcmdldAogICAgICAgIHByaXZhdGUgc2V0CiAgICB2YXIgbGl2ZVRhcmdldFJlYWR5ID0gZmFsc2UKICAgICAgICBwcml2YXRlIHNldAogICAgdmFyIGFuaW1hdGlvbkZpbmlzaGVkID0gZmFsc2UKICAgICAgICBwcml2YXRlIHNldAoKICAgIHZhbCBjYW5BbmltYXRlOiBCb29sZWFuIGdldCgpID0gaGFzUHJlcGFyZWRUYXJnZXQgfHwgbGl2ZVRhcmdldFJlYWR5CiAgICB2YWwgY2FuUmVsZWFzZTogQm9vbGVhbiBnZXQoKSA9IGFuaW1hdGlvbkZpbmlzaGVkICYmIGxpdmVUYXJnZXRSZWFkeQoKICAgIGZ1biB2aXNpYmxlUHJvZ3Jlc3MocmVxdWVzdGVkOiBGbG9hdCk6IEZsb2F0ID0KICAgICAgICBpZiAoY2FuQW5pbWF0ZSAmJiByZXF1ZXN0ZWQuaXNGaW5pdGUoKSkgcmVxdWVzdGVkLmNvZXJjZUluKDBmLCAxZikgZWxzZSAwZgoKICAgIGZ1biBwcmVwYXJlVGFyZ2V0KCk6IEJvb2xlYW4gewogICAgICAgIGlmIChjYW5BbmltYXRlIHx8IGFuaW1hdGlvbkZpbmlzaGVkKSByZXR1cm4gZmFsc2UKICAgICAgICBoYXNQcmVwYXJlZFRhcmdldCA9IHRydWUKICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIGZ1biBjb21taXRMaXZlVGFyZ2V0KCk6IEJvb2xlYW4gewogICAgICAgIGxpdmVUYXJnZXRSZWFkeSA9IHRydWUKICAgICAgICByZXR1cm4gY2FuUmVsZWFzZQogICAgfQoKICAgIGZ1biBmaW5pc2hBbmltYXRpb24oKTogQm9vbGVhbiB7CiAgICAgICAgYW5pbWF0aW9uRmluaXNoZWQgPSB0cnVlCiAgICAgICAgcmV0dXJuIGNhblJlbGVhc2UKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+/** A turn may expose only a complete cached page or a committed live viewport. */
+internal class EpubPageTurnVisualState(hasPreparedTarget: Boolean) {
+    var hasPreparedTarget = hasPreparedTarget
+        private set
+    var liveTargetReady = false
+        private set
+    var animationFinished = false
+        private set
+
+    val canAnimate: Boolean get() = hasPreparedTarget || liveTargetReady
+    val canRelease: Boolean get() = animationFinished && liveTargetReady
+
+    fun visibleProgress(requested: Float): Float =
+        if (canAnimate && requested.isFinite()) requested.coerceIn(0f, 1f) else 0f
+
+    fun prepareTarget(): Boolean {
+        if (canAnimate || animationFinished) return false
+        hasPreparedTarget = true
+        return true
+    }
+
+    fun commitLiveTarget(): Boolean {
+        liveTargetReady = true
+        return canRelease
+    }
+
+    fun finishAnimation(): Boolean {
+        animationFinished = true
+        return canRelease
+    }
+}

@@ -1,1 +1,100 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suaGlnaGxpZ2h0LkhpZ2hsaWdodERvY3VtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQuSGlnaGxpZ2h0UnVsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suaGlnaGxpZ2h0LkhpZ2hsaWdodFN0eWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZS5FcHViUmVhZGVyVGVtcGxhdGUKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFJlYWRlckFzc2V0UmVmZXJlbmNlc1Rlc3QgewogICAgcHJpdmF0ZSB2YWwgYSA9ICJhIi5yZXBlYXQoNjQpCiAgICBwcml2YXRlIHZhbCBiID0gImIiLnJlcGVhdCg2NCkKCiAgICBAVGVzdCBmdW4gc2VsZWN0aW9uUmVwbGFjZXNBbGxGb250T3ZlcnJpZGVzQW5kUHJlc2VydmVzT3RoZXJWYWx1ZXMoKSB7CiAgICAgICAgdmFsIGNzcyA9ICJjb2xvcjpyZWQ7Rk9OVC1mYW1pbHk6b2xkO2ZvbnQtZmFtaWx5OidzZWNvbmQnO2JhY2tncm91bmQtaW1hZ2U6dXJsKCdkYXRhOmltYWdlL3BuZztiYXNlNjQsYTtiJyk7cGFkZGluZzpjYWxjKDFlbSArIDJweCkiCiAgICAgICAgdmFsIGNoYW5nZWQgPSBSZWFkZXJBc3NldFJlZmVyZW5jZXMud2l0aEZvbnQoY3NzLCBhKQogICAgICAgIGFzc2VydEVxdWFscyhhLCBSZWFkZXJBc3NldFJlZmVyZW5jZXMuc2VsZWN0ZWRGb250KGNoYW5nZWQpKQogICAgICAgIGFzc2VydEZhbHNlKGNoYW5nZWQuY29udGFpbnMoIm9sZCIpKTsgYXNzZXJ0RmFsc2UoY2hhbmdlZC5jb250YWlucygic2Vjb25kIikpCiAgICAgICAgYXNzZXJ0VHJ1ZShjaGFuZ2VkLmNvbnRhaW5zKCJiYWNrZ3JvdW5kLWltYWdlOnVybCgnZGF0YTppbWFnZS9wbmc7YmFzZTY0LGE7YicpIikpCiAgICAgICAgYXNzZXJ0VHJ1ZShjaGFuZ2VkLmNvbnRhaW5zKCJwYWRkaW5nOmNhbGMoMWVtICsgMnB4KSIpKQogICAgICAgIGFzc2VydEVxdWFscygxLCBSZWdleCgiZm9udC1mYW1pbHkiKS5maW5kQWxsKGNoYW5nZWQpLmNvdW50KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGZvbGxvd2luZ1JlYWRpbmdGb250UmVtb3Zlc1RoZU92ZXJyaWRlV2l0aG91dENoYW5naW5nQ29sb3JPclF1b3RlcygpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoImNvbG9yOmJsdWU7dGV4dC1zaGFkb3c6MCAwIDFweCByZWQiLCBSZWFkZXJBc3NldFJlZmVyZW5jZXMud2l0aEZvbnQoCiAgICAgICAgICAgICJjb2xvcjpibHVlO2ZvbnQtZmFtaWx5OidzZW1pO2NvbG9uJzt0ZXh0LXNoYWRvdzowIDAgMXB4IHJlZCIsIG51bGwpKQogICAgICAgIGFzc2VydE51bGwoUmVhZGVyQXNzZXRSZWZlcmVuY2VzLnNlbGVjdGVkRm9udChSZWFkZXJBc3NldFJlZmVyZW5jZXMud2l0aEZvbnQoIiIsIG51bGwpKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gY29tbWVudGVkRGVjbGFyYXRpb25zQW5kRXNjYXBlZFF1b3Rlc0RvTm90Q29uZnVzZUZvbnRSZXBsYWNlbWVudCgpIHsKICAgICAgICB2YWwgY3NzID0gIi8qIGZvbnQtZmFtaWx5OmZha2U7ICovIGNvbG9yOnJlZDsgZm9udC1mYW1pbHk6IC8qbm90ZSovICdvbGQnOyAtLXg6J2FcXFwnO2InO2JvcmRlcjoxcHggc29saWQgYmx1ZSIKICAgICAgICB2YWwgcmVwbGFjZWQgPSBSZWFkZXJBc3NldFJlZmVyZW5jZXMud2l0aEZvbnQoY3NzLCBiKQogICAgICAgIGFzc2VydEVxdWFscyhiLCBSZWFkZXJBc3NldFJlZmVyZW5jZXMuc2VsZWN0ZWRGb250KHJlcGxhY2VkKSkKICAgICAgICBhc3NlcnRUcnVlKHJlcGxhY2VkLmNvbnRhaW5zKCItLXg6J2FcXFwnO2InIikpCiAgICAgICAgYXNzZXJ0VHJ1ZShyZXBsYWNlZC5jb250YWlucygiYm9yZGVyOjFweCBzb2xpZCBibHVlIikpCiAgICB9CgogICAgQFRlc3QgZnVuIGFzc2V0UmVmZXJlbmNlc0RvTm90TWF0Y2hUcnVuY2F0ZWRJZHNPckZvcmVpZ25Ib3N0cygpIHsKICAgICAgICB2YWwgZm9udCA9IFJlYWRlckFzc2V0UmVmZXJlbmNlcy5mb250RmFtaWx5KGEpCiAgICAgICAgdmFsIHVybCA9IFJlYWRlckFzc2V0UmVmZXJlbmNlcy51cmwoYikKICAgICAgICBhc3NlcnRFcXVhbHMoc2V0T2YoYSwgYiksIFJlYWRlckFzc2V0UmVmZXJlbmNlcy5pZHMoImZvbnQtZmFtaWx5OickZm9udCc7YmFja2dyb3VuZDp1cmwoJyR1cmwnKSIpKQogICAgICAgIGFzc2VydFRydWUoUmVhZGVyQXNzZXRSZWZlcmVuY2VzLmlkcyhmb250ICsgInggIiArIHVybCArICIvdW5leHBlY3RlZCIpLmlzRW1wdHkoKSkKICAgICAgICBmb3IgKGJhZCBpbiBsaXN0T2YoImh0dHA6Ly9yZWFkZXItYXNzZXRzLmVwdWIubG9jYWwvJGEiLCAiaHR0cHM6Ly9yZWFkZXItYXNzZXRzLmVwdWIubG9jYWwuZXZpbC8kYSIsCiAgICAgICAgICAgICJodHRwczovL3VzZXJAcmVhZGVyLWFzc2V0cy5lcHViLmxvY2FsLyRhIiwgImh0dHBzOi8vcmVhZGVyLWFzc2V0cy5lcHViLmxvY2FsOjQ0My8kYSIsCiAgICAgICAgICAgICJodHRwczovL3JlYWRlci1hc3NldHMuZXB1Yi5sb2NhbC8lMmUlMmUvJGEiLCBSZWFkZXJBc3NldFJlZmVyZW5jZXMudXJsKGEpICsgIj9wYXRoPWVsc2V3aGVyZSIpKSB7CiAgICAgICAgICAgIGFzc2VydE51bGwoYmFkLCBSZWFkZXJBc3NldFJlZmVyZW5jZXMuaWRGcm9tVXJsKGJhZCkpCiAgICAgICAgfQogICAgICAgIGFzc2VydEVxdWFscyhhLCBSZWFkZXJBc3NldFJlZmVyZW5jZXMuaWRGcm9tVXJsKFJlYWRlckFzc2V0UmVmZXJlbmNlcy51cmwoYSkpKQogICAgfQoKICAgIEBUZXN0IGZ1biBnZW5lcmF0ZWRGb250RmFjZXNIYXZlT25seUxvY2FsQ29udGVudEFkZHJlc3NlZFVybHMoKSB7CiAgICAgICAgdmFsIGNzcyA9IFJlYWRlckFzc2V0UmVmZXJlbmNlcy5mb250Q3NzKFJlYWRlckFzc2V0UmVmZXJlbmNlcy5mb250RmFtaWx5KGEpKQogICAgICAgIGFzc2VydFRydWUoY3NzLmNvbnRhaW5zKCJzcmM6dXJsKCcke1JlYWRlckFzc2V0UmVmZXJlbmNlcy51cmwoYSl9JykiKSkKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IFJlYWRlckFzc2V0UmVmZXJlbmNlcy5mb250RmFtaWx5KCIuLi9mb250LnR0ZiIpIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gY2hvb3NpbmdGb250S2VlcHNTaW1wbGVIaWdobGlnaHRDb2xvckFuZEV4cG9ydHNBVXNhYmxlRm9udEZhY2UoKSB7CiAgICAgICAgdmFsIHJ1bGUgPSBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAi5q2j5paHIiwgc3R5bGVDc3NUZXh0ID0gUmVhZGVyQXNzZXRSZWZlcmVuY2VzLndpdGhGb250KCIiLCBhKSkKICAgICAgICB2YWwgZGVjbGFyYXRpb25zID0gSGlnaGxpZ2h0U3R5bGUuZGVjbGFyYXRpb25zKHJ1bGUsIEhpZ2hsaWdodFN0eWxlLlBhbGV0dGUoYWNjZW50ID0gIiMxMjM0NTYiKSkgeyAiIiB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKCIjMTIzNDU2IiwgZGVjbGFyYXRpb25zWyJjb2xvciJdKQogICAgICAgIGFzc2VydEVxdWFscygiJyR7UmVhZGVyQXNzZXRSZWZlcmVuY2VzLmZvbnRGYW1pbHkoYSl9JyIsIGRlY2xhcmF0aW9uc1siZm9udC1mYW1pbHkiXSkKICAgICAgICB2YWwgaHRtbCA9IEhpZ2hsaWdodERvY3VtZW50LmFwcGx5KCI8cD7mraPmloc8L3A+IiwgbGlzdE9mKHJ1bGUpKSB7ICIiIH0KICAgICAgICBhc3NlcnRUcnVlKGh0bWwuY29udGFpbnMoIkBmb250LWZhY2UiKSk7IGFzc2VydFRydWUoaHRtbC5jb250YWlucyhSZWFkZXJBc3NldFJlZmVyZW5jZXMudXJsKGEpKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gdGVtcGxhdGVQaWNrc1ByZXNlcnZlQXV0aG9yQ29kZUFuZFJlcGxhY2VPbmx5VGhlaXJPd25TZWN0aW9uKCkgewogICAgICAgIHZhbCBvcmlnaW5hbCA9ICIvKiBhdXRob3IgKi9cbltkYXRhLXJlYWRlci1wYWdlXXtwYWRkaW5nOjFyZW19XG4ueHtjb250ZW50OicvKiByZWFkZXItYXNzZXRzOmZvbnQgKi8geCAvKiAvcmVhZGVyLWFzc2V0czpmb250ICovJ30iCiAgICAgICAgdmFsIGNoYW5nZWQgPSBSZWFkZXJUZW1wbGF0ZUFzc2V0U3R5bGUuYmFja2dyb3VuZChSZWFkZXJUZW1wbGF0ZUFzc2V0U3R5bGUuZm9udChvcmlnaW5hbCwgYSksIGIpCiAgICAgICAgdmFsIHJlcGxhY2VkID0gUmVhZGVyVGVtcGxhdGVBc3NldFN0eWxlLmZvbnQoY2hhbmdlZCwgYikKICAgICAgICBhc3NlcnRUcnVlKHJlcGxhY2VkLnN0YXJ0c1dpdGgob3JpZ2luYWwpKQogICAgICAgIGFzc2VydEZhbHNlKHJlcGxhY2VkLmNvbnRhaW5zKFJlYWRlckFzc2V0UmVmZXJlbmNlcy5mb250RmFtaWx5KGEpKSkKICAgICAgICBhc3NlcnRFcXVhbHMoYiwgUmVhZGVyVGVtcGxhdGVBc3NldFN0eWxlLnNlbGVjdGVkKHJlcGxhY2VkLCAiZm9udCIpKQogICAgICAgIGFzc2VydEVxdWFscyhiLCBSZWFkZXJUZW1wbGF0ZUFzc2V0U3R5bGUuc2VsZWN0ZWQocmVwbGFjZWQsICJiYWNrZ3JvdW5kIikpCiAgICAgICAgYXNzZXJ0RmFsc2UoUmVhZGVyVGVtcGxhdGVBc3NldFN0eWxlLmZvbnQocmVwbGFjZWQsIG51bGwpLmNvbnRhaW5zKFJlYWRlckFzc2V0UmVmZXJlbmNlcy5mb250RmFtaWx5KGIpKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gZGlzYWJsZWRSdWxlc0FuZEFsbFRlbXBsYXRlRmllbGRzU3RpbGxQcm90ZWN0UmVmZXJlbmNlcygpIHsKICAgICAgICB2YWwgcnVsZXMgPSBsaXN0T2YoSGlnaGxpZ2h0UnVsZShuYW1lID0gIuWbvueJhyIsIGFzc2V0ID0gYSwgZW5hYmxlZCA9IGZhbHNlKSwKICAgICAgICAgICAgSGlnaGxpZ2h0UnVsZShuYW1lID0gIuWtl+S9kyIsIHN0eWxlQ3NzVGV4dCA9IFJlYWRlckFzc2V0UmVmZXJlbmNlcy53aXRoRm9udCgiIiwgYSkpKQogICAgICAgIHZhbCB0ZW1wbGF0ZSA9IEVwdWJSZWFkZXJUZW1wbGF0ZShpZCA9ICJ1c2VyLmFzc2V0IiwgbmFtZSA9ICLpobXpnaIiLCBmaXJzdFBhZ2VIdG1sID0gIjxtYWluIGRhdGEtcmVhZGVyLWZsb3c+PC9tYWluPiIsCiAgICAgICAgICAgIG90aGVyUGFnZUh0bWwgPSAiPG1haW4gZGF0YS1yZWFkZXItZmxvdz48L21haW4+IiwgamF2YXNjcmlwdCA9ICJjb25zdCBpbWFnZT0nJHtSZWFkZXJBc3NldFJlZmVyZW5jZXMudXJsKGEpfSc7IikKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCLpq5jkuq7op4TliJkgwrcg5Zu+54mHIiwgIumrmOS6ruinhOWImSDCtyDlrZfkvZMiLCAiRVBVQiDpobXpnaIgwrcg6aG16Z2iIiksIFJlYWRlckFzc2V0VXNhZ2UucmVmZXJlbmNlcyhhLCBydWxlcywgbGlzdE9mKHRlbXBsYXRlKSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShSZWFkZXJBc3NldFVzYWdlLnJlZmVyZW5jZXMoYiwgcnVsZXMsIGxpc3RPZih0ZW1wbGF0ZSkpLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gbWl4ZWRDYXNlTG9jYWxIb3N0c1N0aWxsUHJvdGVjdEFzc2V0c1VzZWRCeVJ1bGVzQW5kVGVtcGxhdGVzKCkgewogICAgICAgIHZhbCB1cmwgPSAiaHR0cHM6Ly9SRUFERVItQVNTRVRTLkVQVUIuTE9DQUwvJGEiCiAgICAgICAgdmFsIHJ1bGUgPSBIaWdobGlnaHRSdWxlKG5hbWUgPSAi5Zu+54mHIiwgc3R5bGVDc3NUZXh0ID0gImJhY2tncm91bmQtaW1hZ2U6dXJsKCckdXJsJykiKQogICAgICAgIHZhbCB0ZW1wbGF0ZSA9IEVwdWJSZWFkZXJUZW1wbGF0ZShpZCA9ICJ1c2VyLmFzc2V0IiwgbmFtZSA9ICLpobXpnaIiLCBmaXJzdFBhZ2VIdG1sID0gIjxtYWluIGRhdGEtcmVhZGVyLWZsb3c+PC9tYWluPiIsCiAgICAgICAgICAgIG90aGVyUGFnZUh0bWwgPSAiPG1haW4gZGF0YS1yZWFkZXItZmxvdz48L21haW4+IiwgY3NzID0gImJvZHl7YmFja2dyb3VuZDp1cmwoJyR1cmwnKX0iKQogICAgICAgIGFzc2VydEVxdWFscyhhLCBSZWFkZXJBc3NldFJlZmVyZW5jZXMuaWRGcm9tVXJsKHVybCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHNldE9mKGEpLCBSZWFkZXJBc3NldFJlZmVyZW5jZXMuaWRzKHJ1bGUuc3R5bGVDc3NUZXh0KSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCLpq5jkuq7op4TliJkgwrcg5Zu+54mHIiwgIkVQVUIg6aG16Z2iIMK3IOmhtemdoiIpLAogICAgICAgICAgICBSZWFkZXJBc3NldFVzYWdlLnJlZmVyZW5jZXMoYSwgbGlzdE9mKHJ1bGUpLCBsaXN0T2YodGVtcGxhdGUpKSkKICAgICAgICBhc3NlcnRFcXVhbHMoYSwgUmVhZGVyQXNzZXRSZWZlcmVuY2VzLmlkRnJvbVVybCgiSFRUUFM6Ly9SZWFkZXItQXNzZXRzLkVwdWIuTG9jYWwvJGEiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoc2V0T2YoYSksIFJlYWRlckFzc2V0UmVmZXJlbmNlcy5pZHMoIkhUVFBTOi8vUmVhZGVyLUFzc2V0cy5FcHViLkxvY2FsLyRhIikpCiAgICAgICAgYXNzZXJ0VHJ1ZShSZWFkZXJBc3NldFJlZmVyZW5jZXMuaWRzKCIkdXJsL2Fub3RoZXIiKS5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0TnVsbChSZWFkZXJBc3NldFJlZmVyZW5jZXMuaWRGcm9tVXJsKCJodHRwczovL1JFQURFUi1BU1NFVFMuRVBVQi5MT0NBTC8ke2EudXBwZXJjYXNlKCl9IikpCiAgICB9Cn0K
+package io.legado.app.help.reader
+
+import io.legado.app.help.book.highlight.HighlightDocument
+import io.legado.app.help.book.highlight.HighlightRule
+import io.legado.app.help.book.highlight.HighlightStyle
+import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplate
+import org.junit.Assert.*
+import org.junit.Test
+
+class ReaderAssetReferencesTest {
+    private val a = "a".repeat(64)
+    private val b = "b".repeat(64)
+
+    @Test fun selectionReplacesAllFontOverridesAndPreservesOtherValues() {
+        val css = "color:red;FONT-family:old;font-family:'second';background-image:url('data:image/png;base64,a;b');padding:calc(1em + 2px)"
+        val changed = ReaderAssetReferences.withFont(css, a)
+        assertEquals(a, ReaderAssetReferences.selectedFont(changed))
+        assertFalse(changed.contains("old")); assertFalse(changed.contains("second"))
+        assertTrue(changed.contains("background-image:url('data:image/png;base64,a;b')"))
+        assertTrue(changed.contains("padding:calc(1em + 2px)"))
+        assertEquals(1, Regex("font-family").findAll(changed).count())
+    }
+
+    @Test fun followingReadingFontRemovesTheOverrideWithoutChangingColorOrQuotes() {
+        assertEquals("color:blue;text-shadow:0 0 1px red", ReaderAssetReferences.withFont(
+            "color:blue;font-family:'semi;colon';text-shadow:0 0 1px red", null))
+        assertNull(ReaderAssetReferences.selectedFont(ReaderAssetReferences.withFont("", null)))
+    }
+
+    @Test fun commentedDeclarationsAndEscapedQuotesDoNotConfuseFontReplacement() {
+        val css = "/* font-family:fake; */ color:red; font-family: /*note*/ 'old'; --x:'a\\\';b';border:1px solid blue"
+        val replaced = ReaderAssetReferences.withFont(css, b)
+        assertEquals(b, ReaderAssetReferences.selectedFont(replaced))
+        assertTrue(replaced.contains("--x:'a\\\';b'"))
+        assertTrue(replaced.contains("border:1px solid blue"))
+    }
+
+    @Test fun assetReferencesDoNotMatchTruncatedIdsOrForeignHosts() {
+        val font = ReaderAssetReferences.fontFamily(a)
+        val url = ReaderAssetReferences.url(b)
+        assertEquals(setOf(a, b), ReaderAssetReferences.ids("font-family:'$font';background:url('$url')"))
+        assertTrue(ReaderAssetReferences.ids(font + "x " + url + "/unexpected").isEmpty())
+        for (bad in listOf("http://reader-assets.epub.local/$a", "https://reader-assets.epub.local.evil/$a",
+            "https://user@reader-assets.epub.local/$a", "https://reader-assets.epub.local:443/$a",
+            "https://reader-assets.epub.local/%2e%2e/$a", ReaderAssetReferences.url(a) + "?path=elsewhere")) {
+            assertNull(bad, ReaderAssetReferences.idFromUrl(bad))
+        }
+        assertEquals(a, ReaderAssetReferences.idFromUrl(ReaderAssetReferences.url(a)))
+    }
+
+    @Test fun generatedFontFacesHaveOnlyLocalContentAddressedUrls() {
+        val css = ReaderAssetReferences.fontCss(ReaderAssetReferences.fontFamily(a))
+        assertTrue(css.contains("src:url('${ReaderAssetReferences.url(a)}')"))
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetReferences.fontFamily("../font.ttf") }
+    }
+
+    @Test fun choosingFontKeepsSimpleHighlightColorAndExportsAUsableFontFace() {
+        val rule = HighlightRule(keyword = "正文", styleCssText = ReaderAssetReferences.withFont("", a))
+        val declarations = HighlightStyle.declarations(rule, HighlightStyle.Palette(accent = "#123456")) { "" }
+        assertEquals("#123456", declarations["color"])
+        assertEquals("'${ReaderAssetReferences.fontFamily(a)}'", declarations["font-family"])
+        val html = HighlightDocument.apply("<p>正文</p>", listOf(rule)) { "" }
+        assertTrue(html.contains("@font-face")); assertTrue(html.contains(ReaderAssetReferences.url(a)))
+    }
+
+    @Test fun templatePicksPreserveAuthorCodeAndReplaceOnlyTheirOwnSection() {
+        val original = "/* author */\n[data-reader-page]{padding:1rem}\n.x{content:'/* reader-assets:font */ x /* /reader-assets:font */'}"
+        val changed = ReaderTemplateAssetStyle.background(ReaderTemplateAssetStyle.font(original, a), b)
+        val replaced = ReaderTemplateAssetStyle.font(changed, b)
+        assertTrue(replaced.startsWith(original))
+        assertFalse(replaced.contains(ReaderAssetReferences.fontFamily(a)))
+        assertEquals(b, ReaderTemplateAssetStyle.selected(replaced, "font"))
+        assertEquals(b, ReaderTemplateAssetStyle.selected(replaced, "background"))
+        assertFalse(ReaderTemplateAssetStyle.font(replaced, null).contains(ReaderAssetReferences.fontFamily(b)))
+    }
+
+    @Test fun disabledRulesAndAllTemplateFieldsStillProtectReferences() {
+        val rules = listOf(HighlightRule(name = "图片", asset = a, enabled = false),
+            HighlightRule(name = "字体", styleCssText = ReaderAssetReferences.withFont("", a)))
+        val template = EpubReaderTemplate(id = "user.asset", name = "页面", firstPageHtml = "<main data-reader-flow></main>",
+            otherPageHtml = "<main data-reader-flow></main>", javascript = "const image='${ReaderAssetReferences.url(a)}';")
+        assertEquals(listOf("高亮规则 · 图片", "高亮规则 · 字体", "EPUB 页面 · 页面"), ReaderAssetUsage.references(a, rules, listOf(template)))
+        assertTrue(ReaderAssetUsage.references(b, rules, listOf(template)).isEmpty())
+    }
+
+    @Test fun mixedCaseLocalHostsStillProtectAssetsUsedByRulesAndTemplates() {
+        val url = "https://READER-ASSETS.EPUB.LOCAL/$a"
+        val rule = HighlightRule(name = "图片", styleCssText = "background-image:url('$url')")
+        val template = EpubReaderTemplate(id = "user.asset", name = "页面", firstPageHtml = "<main data-reader-flow></main>",
+            otherPageHtml = "<main data-reader-flow></main>", css = "body{background:url('$url')}")
+        assertEquals(a, ReaderAssetReferences.idFromUrl(url))
+        assertEquals(setOf(a), ReaderAssetReferences.ids(rule.styleCssText))
+        assertEquals(listOf("高亮规则 · 图片", "EPUB 页面 · 页面"),
+            ReaderAssetUsage.references(a, listOf(rule), listOf(template)))
+        assertEquals(a, ReaderAssetReferences.idFromUrl("HTTPS://Reader-Assets.Epub.Local/$a"))
+        assertEquals(setOf(a), ReaderAssetReferences.ids("HTTPS://Reader-Assets.Epub.Local/$a"))
+        assertTrue(ReaderAssetReferences.ids("$url/another").isEmpty())
+        assertNull(ReaderAssetReferences.idFromUrl("https://READER-ASSETS.EPUB.LOCAL/${a.uppercase()}"))
+    }
+}

@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi53ZWJkYXYKCi8qKgogKiB3ZWJEYXZGaWxlCiAqLwpAU3VwcHJlc3MoInVudXNlZCIpCmNsYXNzIFdlYkRhdkZpbGUoCiAgICB1cmxTdHI6IFN0cmluZywKICAgIGF1dGhvcml6YXRpb246IEF1dGhvcml6YXRpb24sCiAgICB2YWwgZGlzcGxheU5hbWU6IFN0cmluZywKICAgIHZhbCB1cmxOYW1lOiBTdHJpbmcsCiAgICB2YWwgc2l6ZTogTG9uZywKICAgIHZhbCBjb250ZW50VHlwZTogU3RyaW5nLAogICAgdmFsIHJlc291cmNlVHlwZTogU3RyaW5nLAogICAgdmFsIGxhc3RNb2RpZnk6IExvbmcKKSA6IFdlYkRhdih1cmxTdHIsIGF1dGhvcml6YXRpb24pIHsKCiAgICB2YWwgaXNEaXIgYnkgbGF6eSB7CiAgICAgICAgaXNEaXIoY29udGVudFR5cGUsIHJlc291cmNlVHlwZSkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gaXNEaXIoY29udGVudFR5cGU6IFN0cmluZywgcmVzb3VyY2VUeXBlOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICAgICAgcmV0dXJuIGNvbnRlbnRUeXBlID09ICJodHRwZC91bml4LWRpcmVjdG9yeSIKICAgICAgICAgICAgICAgICAgICB8fCByZXNvdXJjZVR5cGUubG93ZXJjYXNlKCkuY29udGFpbnMoImNvbGxlY3Rpb24iKQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.lib.webdav
+
+/**
+ * webDavFile
+ */
+@Suppress("unused")
+class WebDavFile(
+    urlStr: String,
+    authorization: Authorization,
+    val displayName: String,
+    val urlName: String,
+    val size: Long,
+    val contentType: String,
+    val resourceType: String,
+    val lastModify: Long
+) : WebDav(urlStr, authorization) {
+
+    val isDir by lazy {
+        isDir(contentType, resourceType)
+    }
+
+    companion object {
+        fun isDir(contentType: String, resourceType: String): Boolean {
+            return contentType == "httpd/unix-directory"
+                    || resourceType.lowercase().contains("collection")
+        }
+    }
+
+}

@@ -1,1 +1,128 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlOwppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwoKLyoqCiAqIFRoZSBndWlkZSBpcyBhIHNlbGVjdGlvbiBvZiBzcGVjaWFsIHBhZ2VzIG9mIHRoZSBib29rLgogKiBFeGFtcGxlcyBvZiB0aGVzZSBhcmUgdGhlIGNvdmVyLCBsaXN0IG9mIGlsbHVzdHJhdGlvbnMsIGV0Yy4KICogPHA+CiAqIEl0IGlzIGFuIG9wdGlvbmFsIHBhcnQgb2YgYW4gZXB1YiwgYW5kIHN1cHBvcnQgZm9yIHRoZSB2YXJpb3VzIHR5cGVzCiAqIG9mIHJlZmVyZW5jZXMgdmFyaWVzIGJ5IHJlYWRlci4KICogPHA+CiAqIFRoZSBvbmx5IHBhcnQgb2YgdGhpcyB0aGF0IGlzIGhlYXZpbHkgdXNlZCBpcyB0aGUgY292ZXIgcGFnZS4KICoKICogQGF1dGhvciBwYXVsCiAqLwpwdWJsaWMgY2xhc3MgR3VpZGUgaW1wbGVtZW50cyBTZXJpYWxpemFibGUgewoKICAgIC8qKgogICAgICoKICAgICAqLwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBzZXJpYWxWZXJzaW9uVUlEID0gLTYyNTY2NDUzMzk5MTU3NTExODlMOwoKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIERFRkFVTFRfQ09WRVJfVElUTEUgPSBHdWlkZVJlZmVyZW5jZS5DT1ZFUjsKCiAgICBwcml2YXRlIExpc3Q8R3VpZGVSZWZlcmVuY2U+IHJlZmVyZW5jZXMgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBDT1ZFUlBBR0VfTk9UX0ZPVU5EID0gLTE7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBpbnQgQ09WRVJQQUdFX1VOSVRJQUxJWkVEID0gLTI7CgogICAgcHJpdmF0ZSBpbnQgY292ZXJQYWdlSW5kZXggPSAtMTsKCiAgICBwdWJsaWMgTGlzdDxHdWlkZVJlZmVyZW5jZT4gZ2V0UmVmZXJlbmNlcygpIHsKICAgICAgICByZXR1cm4gcmVmZXJlbmNlczsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRSZWZlcmVuY2VzKExpc3Q8R3VpZGVSZWZlcmVuY2U+IHJlZmVyZW5jZXMpIHsKICAgICAgICB0aGlzLnJlZmVyZW5jZXMgPSByZWZlcmVuY2VzOwogICAgICAgIHVuY2hlY2tDb3ZlclBhZ2UoKTsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgdW5jaGVja0NvdmVyUGFnZSgpIHsKICAgICAgICBjb3ZlclBhZ2VJbmRleCA9IENPVkVSUEFHRV9VTklUSUFMSVpFRDsKICAgIH0KCiAgICBwdWJsaWMgR3VpZGVSZWZlcmVuY2UgZ2V0Q292ZXJSZWZlcmVuY2UoKSB7CiAgICAgICAgY2hlY2tDb3ZlclBhZ2UoKTsKICAgICAgICBpZiAoY292ZXJQYWdlSW5kZXggPj0gMCkgewogICAgICAgICAgICByZXR1cm4gcmVmZXJlbmNlcy5nZXQoY292ZXJQYWdlSW5kZXgpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbDsKICAgIH0KCiAgICBAU3VwcHJlc3NXYXJuaW5ncygiVW51c2VkUmV0dXJuVmFsdWUiKQogICAgcHVibGljIGludCBzZXRDb3ZlclJlZmVyZW5jZShHdWlkZVJlZmVyZW5jZSBndWlkZVJlZmVyZW5jZSkgewogICAgICAgIGlmIChjb3ZlclBhZ2VJbmRleCA+PSAwKSB7CiAgICAgICAgICAgIHJlZmVyZW5jZXMuc2V0KGNvdmVyUGFnZUluZGV4LCBndWlkZVJlZmVyZW5jZSk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmVmZXJlbmNlcy5hZGQoMCwgZ3VpZGVSZWZlcmVuY2UpOwogICAgICAgICAgICBjb3ZlclBhZ2VJbmRleCA9IDA7CiAgICAgICAgfQogICAgICAgIHJldHVybiBjb3ZlclBhZ2VJbmRleDsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgY2hlY2tDb3ZlclBhZ2UoKSB7CiAgICAgICAgaWYgKGNvdmVyUGFnZUluZGV4ID09IENPVkVSUEFHRV9VTklUSUFMSVpFRCkgewogICAgICAgICAgICBpbml0Q292ZXJQYWdlKCk7CiAgICAgICAgfQogICAgfQoKCiAgICBwcml2YXRlIHZvaWQgaW5pdENvdmVyUGFnZSgpIHsKICAgICAgICBpbnQgcmVzdWx0ID0gQ09WRVJQQUdFX05PVF9GT1VORDsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHJlZmVyZW5jZXMuc2l6ZSgpOyBpKyspIHsKICAgICAgICAgICAgR3VpZGVSZWZlcmVuY2UgZ3VpZGVSZWZlcmVuY2UgPSByZWZlcmVuY2VzLmdldChpKTsKICAgICAgICAgICAgaWYgKGd1aWRlUmVmZXJlbmNlLmdldFR5cGUoKS5lcXVhbHMoR3VpZGVSZWZlcmVuY2UuQ09WRVIpKSB7CiAgICAgICAgICAgICAgICByZXN1bHQgPSBpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgY292ZXJQYWdlSW5kZXggPSByZXN1bHQ7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgY292ZXJwYWdlIG9mIHRoZSBib29rLgogICAgICoKICAgICAqIEByZXR1cm4gVGhlIGNvdmVycGFnZSBvZiB0aGUgYm9vay4KICAgICAqLwogICAgcHVibGljIFJlc291cmNlIGdldENvdmVyUGFnZSgpIHsKICAgICAgICBHdWlkZVJlZmVyZW5jZSBndWlkZVJlZmVyZW5jZSA9IGdldENvdmVyUmVmZXJlbmNlKCk7CiAgICAgICAgaWYgKGd1aWRlUmVmZXJlbmNlID09IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQogICAgICAgIHJldHVybiBndWlkZVJlZmVyZW5jZS5nZXRSZXNvdXJjZSgpOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldENvdmVyUGFnZShSZXNvdXJjZSBjb3ZlclBhZ2UpIHsKICAgICAgICBHdWlkZVJlZmVyZW5jZSBjb3ZlcnBhZ2VHdWlkZVJlZmVyZW5jZSA9IG5ldyBHdWlkZVJlZmVyZW5jZShjb3ZlclBhZ2UsCiAgICAgICAgICAgICAgICBHdWlkZVJlZmVyZW5jZS5DT1ZFUiwgREVGQVVMVF9DT1ZFUl9USVRMRSk7CiAgICAgICAgc2V0Q292ZXJSZWZlcmVuY2UoY292ZXJwYWdlR3VpZGVSZWZlcmVuY2UpOwogICAgfQoKICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJVbnVzZWRSZXR1cm5WYWx1ZSIpCiAgICBwdWJsaWMgUmVzb3VyY2VSZWZlcmVuY2UgYWRkUmVmZXJlbmNlKEd1aWRlUmVmZXJlbmNlIHJlZmVyZW5jZSkgewogICAgICAgIHRoaXMucmVmZXJlbmNlcy5hZGQocmVmZXJlbmNlKTsKICAgICAgICB1bmNoZWNrQ292ZXJQYWdlKCk7CiAgICAgICAgcmV0dXJuIHJlZmVyZW5jZTsKICAgIH0KCiAgICAvKioKICAgICAqIEEgbGlzdCBvZiBhbGwgR3VpZGVSZWZlcmVuY2VzIHRoYXQgaGF2ZSB0aGUgZ2l2ZW4KICAgICAqIHJlZmVyZW5jZVR5cGVOYW1lIChpZ25vcmluZyBjYXNlKS4KICAgICAqCiAgICAgKiBAcGFyYW0gcmVmZXJlbmNlVHlwZU5hbWUgcmVmZXJlbmNlVHlwZU5hbWUKICAgICAqIEByZXR1cm4gQSBsaXN0IG9mIGFsbCBHdWlkZVJlZmVyZW5jZXMgdGhhdCBoYXZlIHRoZSBnaXZlbgogICAgICogcmVmZXJlbmNlVHlwZU5hbWUgKGlnbm9yaW5nIGNhc2UpLgogICAgICovCiAgICBwdWJsaWMgTGlzdDxHdWlkZVJlZmVyZW5jZT4gZ2V0R3VpZGVSZWZlcmVuY2VzQnlUeXBlKAogICAgICAgICAgICBTdHJpbmcgcmVmZXJlbmNlVHlwZU5hbWUpIHsKICAgICAgICBMaXN0PEd1aWRlUmVmZXJlbmNlPiByZXN1bHQgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBmb3IgKEd1aWRlUmVmZXJlbmNlIGd1aWRlUmVmZXJlbmNlIDogcmVmZXJlbmNlcykgewogICAgICAgICAgICBpZiAocmVmZXJlbmNlVHlwZU5hbWUuZXF1YWxzSWdub3JlQ2FzZShndWlkZVJlZmVyZW5jZS5nZXRUeXBlKCkpKSB7CiAgICAgICAgICAgICAgICByZXN1bHQuYWRkKGd1aWRlUmVmZXJlbmNlKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgfQp9Cg==
+package me.ag2s.epublib.domain;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.List;
+
+/**
+ * The guide is a selection of special pages of the book.
+ * Examples of these are the cover, list of illustrations, etc.
+ * <p>
+ * It is an optional part of an epub, and support for the various types
+ * of references varies by reader.
+ * <p>
+ * The only part of this that is heavily used is the cover page.
+ *
+ * @author paul
+ */
+public class Guide implements Serializable {
+
+    /**
+     *
+     */
+    private static final long serialVersionUID = -6256645339915751189L;
+
+    public static final String DEFAULT_COVER_TITLE = GuideReference.COVER;
+
+    private List<GuideReference> references = new ArrayList<>();
+    private static final int COVERPAGE_NOT_FOUND = -1;
+    private static final int COVERPAGE_UNITIALIZED = -2;
+
+    private int coverPageIndex = -1;
+
+    public List<GuideReference> getReferences() {
+        return references;
+    }
+
+    public void setReferences(List<GuideReference> references) {
+        this.references = references;
+        uncheckCoverPage();
+    }
+
+    private void uncheckCoverPage() {
+        coverPageIndex = COVERPAGE_UNITIALIZED;
+    }
+
+    public GuideReference getCoverReference() {
+        checkCoverPage();
+        if (coverPageIndex >= 0) {
+            return references.get(coverPageIndex);
+        }
+        return null;
+    }
+
+    @SuppressWarnings("UnusedReturnValue")
+    public int setCoverReference(GuideReference guideReference) {
+        if (coverPageIndex >= 0) {
+            references.set(coverPageIndex, guideReference);
+        } else {
+            references.add(0, guideReference);
+            coverPageIndex = 0;
+        }
+        return coverPageIndex;
+    }
+
+    private void checkCoverPage() {
+        if (coverPageIndex == COVERPAGE_UNITIALIZED) {
+            initCoverPage();
+        }
+    }
+
+
+    private void initCoverPage() {
+        int result = COVERPAGE_NOT_FOUND;
+        for (int i = 0; i < references.size(); i++) {
+            GuideReference guideReference = references.get(i);
+            if (guideReference.getType().equals(GuideReference.COVER)) {
+                result = i;
+                break;
+            }
+        }
+        coverPageIndex = result;
+    }
+
+    /**
+     * The coverpage of the book.
+     *
+     * @return The coverpage of the book.
+     */
+    public Resource getCoverPage() {
+        GuideReference guideReference = getCoverReference();
+        if (guideReference == null) {
+            return null;
+        }
+        return guideReference.getResource();
+    }
+
+    public void setCoverPage(Resource coverPage) {
+        GuideReference coverpageGuideReference = new GuideReference(coverPage,
+                GuideReference.COVER, DEFAULT_COVER_TITLE);
+        setCoverReference(coverpageGuideReference);
+    }
+
+    @SuppressWarnings("UnusedReturnValue")
+    public ResourceReference addReference(GuideReference reference) {
+        this.references.add(reference);
+        uncheckCoverPage();
+        return reference;
+    }
+
+    /**
+     * A list of all GuideReferences that have the given
+     * referenceTypeName (ignoring case).
+     *
+     * @param referenceTypeName referenceTypeName
+     * @return A list of all GuideReferences that have the given
+     * referenceTypeName (ignoring case).
+     */
+    public List<GuideReference> getGuideReferencesByType(
+            String referenceTypeName) {
+        List<GuideReference> result = new ArrayList<>();
+        for (GuideReference guideReference : references) {
+            if (referenceTypeName.equalsIgnoreCase(guideReference.getType())) {
+                result.add(guideReference);
+            }
+        }
+        return result;
+    }
+}

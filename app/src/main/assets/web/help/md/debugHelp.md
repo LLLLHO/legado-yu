@@ -1,1 +1,22 @@
-IyDkuabmupDosIPor5UKCiog6LCD6K+V5pCc57SiPj7ovpPlhaXlhbPplK7lrZfvvIzlpoLvvJoKYGBgCuezu+e7nwpgYGAKKiDosIPor5Xlj5HnjrA+Pui+k+WFpeWPkeeOsFVSTO+8jOWmgu+8mgpgYGAK5pyI56Wo5qacOjpodHRwczovL3d3dy5xaWRpYW4uY29tL3JhbmsveXVlcGlhbz9wYWdlPXt7cGFnZX19CmBgYAoqIOiwg+ivleivpuaDhemhtT4+6L6T5YWl6K+m5oOF6aG1VVJM77yM5aaC77yaCmBgYApodHRwczovL20ucWlkaWFuLmNvbS9ib29rLzEwMTU2MDkyMTAKYGBgCiog6LCD6K+V55uu5b2V6aG1Pj7ovpPlhaXnm67lvZXpobVVUkzvvIzlpoLvvJoKYGBgCisraHR0cHM6Ly93d3cuemhhaXNodXl1YW4uY29tL3JlYWQvMzAzOTQKYGBgCiog6LCD6K+V5q2j5paH6aG1Pj7ovpPlhaXmraPmlofpobVVUkzvvIzlpoLvvJoKYGBgCi0taHR0cHM6Ly93d3cuemhhaXNodXl1YW4uY29tL2NoYXB0ZXIvMzAzOTQvMjA5NDA5OTYKYGBgCg==
+# 书源调试
+
+* 调试搜索>>输入关键字，如：
+```
+系统
+```
+* 调试发现>>输入发现URL，如：
+```
+月票榜::https://www.qidian.com/rank/yuepiao?page={{page}}
+```
+* 调试详情页>>输入详情页URL，如：
+```
+https://m.qidian.com/book/1015609210
+```
+* 调试目录页>>输入目录页URL，如：
+```
+++https://www.zhaishuyuan.com/read/30394
+```
+* 调试正文页>>输入正文页URL，如：
+```
+--https://www.zhaishuyuan.com/chapter/30394/20940996
+```

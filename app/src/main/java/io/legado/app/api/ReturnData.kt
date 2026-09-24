@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmFwaQoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uS2VlcAoKQEtlZXAKY2xhc3MgUmV0dXJuRGF0YSB7CgogICAgdmFyIGlzU3VjY2VzczogQm9vbGVhbiA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICB2YXIgZXJyb3JNc2c6IFN0cmluZyA9ICLmnKrnn6XplJnor68s6K+36IGU57O75byA5Y+R6ICFISIKICAgICAgICBwcml2YXRlIHNldAoKICAgIHZhciBkYXRhOiBBbnk/ID0gbnVsbAogICAgICAgIHByaXZhdGUgc2V0CgogICAgZnVuIHNldEVycm9yTXNnKGVycm9yTXNnOiBTdHJpbmcpOiBSZXR1cm5EYXRhIHsKICAgICAgICB0aGlzLmlzU3VjY2VzcyA9IGZhbHNlCiAgICAgICAgdGhpcy5lcnJvck1zZyA9IGVycm9yTXNnCiAgICAgICAgcmV0dXJuIHRoaXMKICAgIH0KCiAgICBmdW4gc2V0RGF0YShkYXRhOiBBbnkpOiBSZXR1cm5EYXRhIHsKICAgICAgICB0aGlzLmlzU3VjY2VzcyA9IHRydWUKICAgICAgICB0aGlzLmVycm9yTXNnID0gIiIKICAgICAgICB0aGlzLmRhdGEgPSBkYXRhCiAgICAgICAgcmV0dXJuIHRoaXMKICAgIH0KfQo=
+package io.legado.app.api
+
+import androidx.annotation.Keep
+
+@Keep
+class ReturnData {
+
+    var isSuccess: Boolean = false
+        private set
+
+    var errorMsg: String = "未知错误,请联系开发者!"
+        private set
+
+    var data: Any? = null
+        private set
+
+    fun setErrorMsg(errorMsg: String): ReturnData {
+        this.isSuccess = false
+        this.errorMsg = errorMsg
+        return this
+    }
+
+    fun setData(data: Any): ReturnData {
+        this.isSuccess = true
+        this.errorMsg = ""
+        this.data = data
+        return this
+    }
+}

@@ -1,1 +1,15 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAoKaW50ZXJuYWwgb2JqZWN0IEVwdWJEaXJlY3RMYXlvdXRQcm9ncmVzc1BvbGljeSB7CgogICAgZnVuIHJlbWFwUGFnZUluZGV4KGN1cnJlbnRQYWdlOiBJbnQsIG9sZFBhZ2VDb3VudDogSW50LCBuZXdQYWdlQ291bnQ6IEludCk6IEludCB7CiAgICAgICAgdmFsIG5ld0xhc3QgPSAobmV3UGFnZUNvdW50IC0gMSkuY29lcmNlQXRMZWFzdCgwKQogICAgICAgIGlmIChuZXdMYXN0ID09IDAgfHwgb2xkUGFnZUNvdW50IDw9IDEpIHJldHVybiAwCiAgICAgICAgcmV0dXJuICgKICAgICAgICAgICAgY3VycmVudFBhZ2UuY29lcmNlSW4oMCwgb2xkUGFnZUNvdW50IC0gMSkudG9GbG9hdCgpIC8KICAgICAgICAgICAgICAgIChvbGRQYWdlQ291bnQgLSAxKS50b0Zsb2F0KCkgKiBuZXdMYXN0CiAgICAgICAgICAgICkucm91bmRUb0ludCgpLmNvZXJjZUluKDAsIG5ld0xhc3QpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import kotlin.math.roundToInt
+
+internal object EpubDirectLayoutProgressPolicy {
+
+    fun remapPageIndex(currentPage: Int, oldPageCount: Int, newPageCount: Int): Int {
+        val newLast = (newPageCount - 1).coerceAtLeast(0)
+        if (newLast == 0 || oldPageCount <= 1) return 0
+        return (
+            currentPage.coerceIn(0, oldPageCount - 1).toFloat() /
+                (oldPageCount - 1).toFloat() * newLast
+            ).roundToInt().coerceIn(0, newLast)
+    }
+}

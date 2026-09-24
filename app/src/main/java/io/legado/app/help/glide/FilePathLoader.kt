@@ -1,1 +1,57 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUKCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUuUHJpb3JpdHkKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLkRhdGFTb3VyY2UKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLmRhdGEuRGF0YUZldGNoZXIKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLm1vZGVsLk1vZGVsTG9hZGVyCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUubG9hZC5tb2RlbC5Nb2RlbExvYWRlckZhY3RvcnkKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLm1vZGVsLk11bHRpTW9kZWxMb2FkZXJGYWN0b3J5CmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUuc2lnbmF0dXJlLk9iamVjdEtleQppbXBvcnQgamF2YS5pby5GaWxlCgpjbGFzcyBGaWxlUGF0aExvYWRlciA6IE1vZGVsTG9hZGVyPFN0cmluZywgRmlsZT4gewogICAgb3ZlcnJpZGUgZnVuIGJ1aWxkTG9hZERhdGEoCiAgICAgICAgbW9kZWw6IFN0cmluZywKICAgICAgICB3aWR0aDogSW50LAogICAgICAgIGhlaWdodDogSW50LAogICAgICAgIG9wdGlvbnM6IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLk9wdGlvbnMKICAgICk6IE1vZGVsTG9hZGVyLkxvYWREYXRhPEZpbGU+PyB7CiAgICAgICAgcmV0dXJuIE1vZGVsTG9hZGVyLkxvYWREYXRhKE9iamVjdEtleShtb2RlbCksIEZpbGVQYXRoRmV0Y2hlcihtb2RlbCkpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGhhbmRsZXMobW9kZWw6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgY2xhc3MgRmlsZVBhdGhGZXRjaGVyKHByaXZhdGUgdmFsIGZpbGVQYXRoOiBTdHJpbmcpIDogRGF0YUZldGNoZXI8RmlsZT4gewogICAgICAgIG92ZXJyaWRlIGZ1biBsb2FkRGF0YSgKICAgICAgICAgICAgcHJpb3JpdHk6IFByaW9yaXR5LAogICAgICAgICAgICBjYWxsYmFjazogRGF0YUZldGNoZXIuRGF0YUNhbGxiYWNrPGluIEZpbGU+CiAgICAgICAgKSB7CiAgICAgICAgICAgIHZhbCBmaWxlID0gRmlsZShmaWxlUGF0aCkKICAgICAgICAgICAgaWYgKGZpbGUuZXhpc3RzKCkgJiYgZmlsZS5pc0ZpbGUpIHsKICAgICAgICAgICAgICAgIGNhbGxiYWNrLm9uRGF0YVJlYWR5KGZpbGUpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBjYWxsYmFjay5vbkxvYWRGYWlsZWQoRXhjZXB0aW9uKCJGaWxlIG5vdCBmb3VuZDogJGZpbGVQYXRoIikpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBjbGVhbnVwKCkge30KCiAgICAgICAgb3ZlcnJpZGUgZnVuIGNhbmNlbCgpIHt9CgogICAgICAgIG92ZXJyaWRlIGZ1biBnZXREYXRhQ2xhc3MoKTogQ2xhc3M8RmlsZT4gPSBGaWxlOjpjbGFzcy5qYXZhCgogICAgICAgIG92ZXJyaWRlIGZ1biBnZXREYXRhU291cmNlKCk6IERhdGFTb3VyY2UgPSBEYXRhU291cmNlLkxPQ0FMCiAgICB9CgogICAgY2xhc3MgRmFjdG9yeSA6IE1vZGVsTG9hZGVyRmFjdG9yeTxTdHJpbmcsIEZpbGU+IHsKICAgICAgICBvdmVycmlkZSBmdW4gYnVpbGQobXVsdGlGYWN0b3J5OiBNdWx0aU1vZGVsTG9hZGVyRmFjdG9yeSk6IE1vZGVsTG9hZGVyPFN0cmluZywgRmlsZT4gewogICAgICAgICAgICByZXR1cm4gRmlsZVBhdGhMb2FkZXIoKQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIHRlYXJkb3duKCkge30KICAgIH0KfQoKCg==
+package io.legado.app.help.glide
+
+import com.bumptech.glide.Priority
+import com.bumptech.glide.load.DataSource
+import com.bumptech.glide.load.data.DataFetcher
+import com.bumptech.glide.load.model.ModelLoader
+import com.bumptech.glide.load.model.ModelLoaderFactory
+import com.bumptech.glide.load.model.MultiModelLoaderFactory
+import com.bumptech.glide.signature.ObjectKey
+import java.io.File
+
+class FilePathLoader : ModelLoader<String, File> {
+    override fun buildLoadData(
+        model: String,
+        width: Int,
+        height: Int,
+        options: com.bumptech.glide.load.Options
+    ): ModelLoader.LoadData<File>? {
+        return ModelLoader.LoadData(ObjectKey(model), FilePathFetcher(model))
+    }
+
+    override fun handles(model: String): Boolean {
+        return true
+    }
+
+    class FilePathFetcher(private val filePath: String) : DataFetcher<File> {
+        override fun loadData(
+            priority: Priority,
+            callback: DataFetcher.DataCallback<in File>
+        ) {
+            val file = File(filePath)
+            if (file.exists() && file.isFile) {
+                callback.onDataReady(file)
+            } else {
+                callback.onLoadFailed(Exception("File not found: $filePath"))
+            }
+        }
+
+        override fun cleanup() {}
+
+        override fun cancel() {}
+
+        override fun getDataClass(): Class<File> = File::class.java
+
+        override fun getDataSource(): DataSource = DataSource.LOCAL
+    }
+
+    class Factory : ModelLoaderFactory<String, File> {
+        override fun build(multiFactory: MultiModelLoaderFactory): ModelLoader<String, File> {
+            return FilePathLoader()
+        }
+
+        override fun teardown() {}
+    }
+}
+
+

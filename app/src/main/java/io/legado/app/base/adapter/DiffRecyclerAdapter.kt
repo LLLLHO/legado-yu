@@ -1,1 +1,223 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlcgoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbGFibGUKaW1wb3J0IGFuZHJvaWQudmlldy5MYXlvdXRJbmZsYXRlcgppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5Bc3luY0xpc3REaWZmZXIKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuRGlmZlV0aWwKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuR3JpZExheW91dE1hbmFnZXIKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuUmVjeWNsZXJWaWV3CmltcG9ydCBhbmRyb2lkeC52aWV3YmluZGluZy5WaWV3QmluZGluZwppbXBvcnQgc3BsaXR0aWVzLnZpZXdzLm9uTG9uZ0NsaWNrCgovKioKICogQ3JlYXRlZCBieSBJbnZpbmNpYmxlIG9uIDIwMTcvMTIvMTUuCiAqLwpAU3VwcHJlc3MoInVudXNlZCIsICJNZW1iZXJWaXNpYmlsaXR5Q2FuQmVQcml2YXRlIikKYWJzdHJhY3QgY2xhc3MgRGlmZlJlY3ljbGVyQWRhcHRlcjxJVEVNLCBWQiA6IFZpZXdCaW5kaW5nPihwcm90ZWN0ZWQgdmFsIGNvbnRleHQ6IENvbnRleHQpIDoKICAgIFJlY3ljbGVyVmlldy5BZGFwdGVyPEl0ZW1WaWV3SG9sZGVyPigpIHsKCiAgICB2YWwgaW5mbGF0ZXI6IExheW91dEluZmxhdGVyID0gTGF5b3V0SW5mbGF0ZXIuZnJvbShjb250ZXh0KQoKICAgIHByaXZhdGUgdmFsIGFzeW5jTGlzdERpZmZlcjogQXN5bmNMaXN0RGlmZmVyPElURU0+IGJ5IGxhenkgewogICAgICAgIEFzeW5jTGlzdERpZmZlcih0aGlzLCBkaWZmSXRlbUNhbGxiYWNrKS5hcHBseSB7CiAgICAgICAgICAgIGFkZExpc3RMaXN0ZW5lciB7IF8sIF8gLT4KICAgICAgICAgICAgICAgIG9uQ3VycmVudExpc3RDaGFuZ2VkKCkKICAgICAgICAgICAgICAgIGlmIChrZWVwU2Nyb2xsUG9zaXRpb24pIHsKICAgICAgICAgICAgICAgICAgICBsYXlvdXRNYW5hZ2VyPy5vblJlc3RvcmVJbnN0YW5jZVN0YXRlKGxheW91dFN0YXRlKQogICAgICAgICAgICAgICAgICAgIGxheW91dFN0YXRlID0gbnVsbAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgdmFyIGl0ZW1DbGlja0xpc3RlbmVyOiAoKGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsIGl0ZW06IElURU0pIC0+IFVuaXQpPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGl0ZW1Mb25nQ2xpY2tMaXN0ZW5lcjogKChob2xkZXI6IEl0ZW1WaWV3SG9sZGVyLCBpdGVtOiBJVEVNKSAtPiBCb29sZWFuKT8gPSBudWxsCgogICAgcHJpdmF0ZSB2YXIgbGF5b3V0TWFuYWdlcjogUmVjeWNsZXJWaWV3LkxheW91dE1hbmFnZXI/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgbGF5b3V0U3RhdGU6IFBhcmNlbGFibGU/ID0gbnVsbAoKICAgIHZhciBpdGVtQW5pbWF0aW9uOiBJdGVtQW5pbWF0aW9uPyA9IG51bGwKCiAgICBhYnN0cmFjdCB2YWwgZGlmZkl0ZW1DYWxsYmFjazogRGlmZlV0aWwuSXRlbUNhbGxiYWNrPElURU0+CgogICAgb3BlbiB2YWwga2VlcFNjcm9sbFBvc2l0aW9uID0gZmFsc2UKCiAgICBmdW4gc2V0T25JdGVtQ2xpY2tMaXN0ZW5lcihsaXN0ZW5lcjogKGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsIGl0ZW06IElURU0pIC0+IFVuaXQpIHsKICAgICAgICBpdGVtQ2xpY2tMaXN0ZW5lciA9IGxpc3RlbmVyCiAgICB9CgogICAgZnVuIHNldE9uSXRlbUxvbmdDbGlja0xpc3RlbmVyKGxpc3RlbmVyOiAoaG9sZGVyOiBJdGVtVmlld0hvbGRlciwgaXRlbTogSVRFTSkgLT4gQm9vbGVhbikgewogICAgICAgIGl0ZW1Mb25nQ2xpY2tMaXN0ZW5lciA9IGxpc3RlbmVyCiAgICB9CgogICAgZnVuIGJpbmRUb1JlY3ljbGVyVmlldyhyZWN5Y2xlclZpZXc6IFJlY3ljbGVyVmlldykgewogICAgICAgIHJlY3ljbGVyVmlldy5hZGFwdGVyID0gdGhpcwogICAgfQoKICAgIGZ1biBzZXRJdGVtcyhpdGVtczogTGlzdDxJVEVNPj8pIHsKICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBpZiAoa2VlcFNjcm9sbFBvc2l0aW9uKSB7CiAgICAgICAgICAgICAgICBsYXlvdXRTdGF0ZSA9IGxheW91dE1hbmFnZXI/Lm9uU2F2ZUluc3RhbmNlU3RhdGUoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFzeW5jTGlzdERpZmZlci5zdWJtaXRMaXN0KGl0ZW1zPy50b011dGFibGVMaXN0KCkpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzZXRJdGVtKHBvc2l0aW9uOiBJbnQsIGl0ZW06IElURU0pIHsKICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBhc3luY0xpc3REaWZmZXIuY3VycmVudExpc3RbcG9zaXRpb25dID0gaXRlbQogICAgICAgICAgICBub3RpZnlJdGVtQ2hhbmdlZChwb3NpdGlvbikKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwZGF0ZUl0ZW0oaXRlbTogSVRFTSkgewogICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBpbmRleCA9IGFzeW5jTGlzdERpZmZlci5jdXJyZW50TGlzdC5pbmRleE9mKGl0ZW0pCiAgICAgICAgICAgIGlmIChpbmRleCA+PSAwKSB7CiAgICAgICAgICAgICAgICBhc3luY0xpc3REaWZmZXIuY3VycmVudExpc3RbaW5kZXhdID0gaXRlbQogICAgICAgICAgICAgICAgbm90aWZ5SXRlbUNoYW5nZWQoaW5kZXgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwZGF0ZUl0ZW0ocG9zaXRpb246IEludCwgcGF5bG9hZDogQW55KSB7CiAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIHNpemUgPSBpdGVtQ291bnQKICAgICAgICAgICAgaWYgKHBvc2l0aW9uIGluIDAgdW50aWwgc2l6ZSkgewogICAgICAgICAgICAgICAgbm90aWZ5SXRlbUNoYW5nZWQocG9zaXRpb24sIHBheWxvYWQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwZGF0ZUl0ZW1zKGZyb21Qb3NpdGlvbjogSW50LCB0b1Bvc2l0aW9uOiBJbnQsIHBheWxvYWRzOiBBbnkpIHsKICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB2YWwgc2l6ZSA9IGl0ZW1Db3VudAogICAgICAgICAgICBpZiAoZnJvbVBvc2l0aW9uIGluIDAgdW50aWwgc2l6ZSAmJiB0b1Bvc2l0aW9uIGluIDAgdW50aWwgc2l6ZSkgewogICAgICAgICAgICAgICAgbm90aWZ5SXRlbVJhbmdlQ2hhbmdlZCgKICAgICAgICAgICAgICAgICAgICBmcm9tUG9zaXRpb24sCiAgICAgICAgICAgICAgICAgICAgdG9Qb3NpdGlvbiAtIGZyb21Qb3NpdGlvbiArIDEsCiAgICAgICAgICAgICAgICAgICAgcGF5bG9hZHMKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gaXNFbXB0eSgpID0gYXN5bmNMaXN0RGlmZmVyLmN1cnJlbnRMaXN0LmlzRW1wdHkoKQoKICAgIGZ1biBpc05vdEVtcHR5KCkgPSBhc3luY0xpc3REaWZmZXIuY3VycmVudExpc3QuaXNOb3RFbXB0eSgpCgogICAgZnVuIGdldEl0ZW0ocG9zaXRpb246IEludCk6IElURU0/ID0gYXN5bmNMaXN0RGlmZmVyLmN1cnJlbnRMaXN0LmdldE9yTnVsbChwb3NpdGlvbikKCiAgICBmdW4gZ2V0SXRlbXMoKTogTGlzdDxJVEVNPiA9IGFzeW5jTGlzdERpZmZlci5jdXJyZW50TGlzdAoKICAgIC8qKgogICAgICogZ3JpZCDmqKHlvI/kuIvkvb/nlKgKICAgICAqLwogICAgcHJvdGVjdGVkIG9wZW4gZnVuIGdldFNwYW5TaXplKHZpZXdUeXBlOiBJbnQsIHBvc2l0aW9uOiBJbnQpID0gMQoKICAgIGZpbmFsIG92ZXJyaWRlIGZ1biBnZXRJdGVtQ291bnQoKSA9IGdldEl0ZW1zKCkuc2l6ZQoKICAgIGZpbmFsIG92ZXJyaWRlIGZ1biBnZXRJdGVtVmlld1R5cGUocG9zaXRpb246IEludCk6IEludCB7CiAgICAgICAgcmV0dXJuIDAKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25DcmVhdGVWaWV3SG9sZGVyKHBhcmVudDogVmlld0dyb3VwLCB2aWV3VHlwZTogSW50KTogSXRlbVZpZXdIb2xkZXIgewogICAgICAgIHJldHVybiBJdGVtVmlld0hvbGRlcihnZXRWaWV3QmluZGluZyhwYXJlbnQpKQogICAgfQoKICAgIHByb3RlY3RlZCBhYnN0cmFjdCBmdW4gZ2V0Vmlld0JpbmRpbmcocGFyZW50OiBWaWV3R3JvdXApOiBWQgoKICAgIGZpbmFsIG92ZXJyaWRlIGZ1biBvbkJpbmRWaWV3SG9sZGVyKGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsIHBvc2l0aW9uOiBJbnQpIHt9CgogICAgb3BlbiBmdW4gb25DdXJyZW50TGlzdENoYW5nZWQoKSB7CiAgICAgICAgLy/lj6/nu6fmib8KICAgIH0KCiAgICBAU3VwcHJlc3MoIlVOQ0hFQ0tFRF9DQVNUIikKICAgIGZpbmFsIG92ZXJyaWRlIGZ1biBvbkJpbmRWaWV3SG9sZGVyKAogICAgICAgIGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsCiAgICAgICAgcG9zaXRpb246IEludCwKICAgICAgICBwYXlsb2FkczogTXV0YWJsZUxpc3Q8QW55PgogICAgKSB7CiAgICAgICAgcmVnaXN0ZXJMaXN0ZW5lcihob2xkZXIsIChob2xkZXIuYmluZGluZyBhcyBWQikpCiAgICAgICAgcmVnaXN0ZXJJdGVtTGlzdGVuZXIoaG9sZGVyKQogICAgICAgIGdldEl0ZW0oaG9sZGVyLmxheW91dFBvc2l0aW9uKT8ubGV0IHsKICAgICAgICAgICAgY29udmVydChob2xkZXIsIGhvbGRlci5iaW5kaW5nLCBpdCwgcGF5bG9hZHMpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlZ2lzdGVySXRlbUxpc3RlbmVyKGhvbGRlcjogSXRlbVZpZXdIb2xkZXIpIHsKICAgICAgICBpZiAoaXRlbUNsaWNrTGlzdGVuZXIgIT0gbnVsbCkgewogICAgICAgICAgICBob2xkZXIuaXRlbVZpZXcuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgICAgIGdldEl0ZW0oaG9sZGVyLmxheW91dFBvc2l0aW9uKT8ubGV0IHsKICAgICAgICAgICAgICAgICAgICBpdGVtQ2xpY2tMaXN0ZW5lcj8uaW52b2tlKGhvbGRlciwgaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGlmIChpdGVtTG9uZ0NsaWNrTGlzdGVuZXIgIT0gbnVsbCkgewogICAgICAgICAgICBob2xkZXIuaXRlbVZpZXcub25Mb25nQ2xpY2sgewogICAgICAgICAgICAgICAgZ2V0SXRlbShob2xkZXIubGF5b3V0UG9zaXRpb24pPy5sZXQgewogICAgICAgICAgICAgICAgICAgIGl0ZW1Mb25nQ2xpY2tMaXN0ZW5lcj8uaW52b2tlKGhvbGRlciwgaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uVmlld0F0dGFjaGVkVG9XaW5kb3coaG9sZGVyOiBJdGVtVmlld0hvbGRlcikgewogICAgICAgIHN1cGVyLm9uVmlld0F0dGFjaGVkVG9XaW5kb3coaG9sZGVyKQogICAgICAgIGFkZEFuaW1hdGlvbihob2xkZXIpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQXR0YWNoZWRUb1JlY3ljbGVyVmlldyhyZWN5Y2xlclZpZXc6IFJlY3ljbGVyVmlldykgewogICAgICAgIHN1cGVyLm9uQXR0YWNoZWRUb1JlY3ljbGVyVmlldyhyZWN5Y2xlclZpZXcpCiAgICAgICAgdmFsIG1hbmFnZXIgPSByZWN5Y2xlclZpZXcubGF5b3V0TWFuYWdlcgogICAgICAgIGxheW91dE1hbmFnZXIgPSBtYW5hZ2VyCiAgICAgICAgaWYgKG1hbmFnZXIgaXMgR3JpZExheW91dE1hbmFnZXIpIHsKICAgICAgICAgICAgbWFuYWdlci5zcGFuU2l6ZUxvb2t1cCA9IG9iamVjdCA6IEdyaWRMYXlvdXRNYW5hZ2VyLlNwYW5TaXplTG9va3VwKCkgewogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGdldFNwYW5TaXplKHBvc2l0aW9uOiBJbnQpOiBJbnQgewogICAgICAgICAgICAgICAgICAgIHJldHVybiBnZXRTcGFuU2l6ZShnZXRJdGVtVmlld1R5cGUocG9zaXRpb24pLCBwb3NpdGlvbikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBhZGRBbmltYXRpb24oaG9sZGVyOiBJdGVtVmlld0hvbGRlcikgewogICAgICAgIGl0ZW1BbmltYXRpb24/LmxldCB7CiAgICAgICAgICAgIGlmIChpdC5pdGVtQW5pbUVuYWJsZWQpIHsKICAgICAgICAgICAgICAgIGlmICghaXQuaXRlbUFuaW1GaXJzdE9ubHkgfHwgaG9sZGVyLmxheW91dFBvc2l0aW9uID4gaXQuaXRlbUFuaW1TdGFydFBvc2l0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgc3RhcnRBbmltYXRpb24oaG9sZGVyLCBpdCkKICAgICAgICAgICAgICAgICAgICBpdC5pdGVtQW5pbVN0YXJ0UG9zaXRpb24gPSBob2xkZXIubGF5b3V0UG9zaXRpb24KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcm90ZWN0ZWQgb3BlbiBmdW4gc3RhcnRBbmltYXRpb24oaG9sZGVyOiBJdGVtVmlld0hvbGRlciwgaXRlbTogSXRlbUFuaW1hdGlvbikgewogICAgICAgIGl0ZW0uaXRlbUFuaW1hdGlvbj8ubGV0IHsKICAgICAgICAgICAgZm9yIChhbmltIGluIGl0LmdldEFuaW1hdG9ycyhob2xkZXIuaXRlbVZpZXcpKSB7CiAgICAgICAgICAgICAgICBhbmltLnNldER1cmF0aW9uKGl0ZW0uaXRlbUFuaW1EdXJhdGlvbikuc3RhcnQoKQogICAgICAgICAgICAgICAgYW5pbS5pbnRlcnBvbGF0b3IgPSBpdGVtLml0ZW1BbmltSW50ZXJwb2xhdG9yCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDlpoLmnpzkvb/nlKjkuobkuovku7blm57osIMs5Zue6LCD6YeM5LiN6KaB55u05o6l5L2/55SoaXRlbSzkvJrlh7rnjrDkuI3mm7TmlrDnmoTpl67popgsCiAgICAgKiDkvb/nlKhnZXRJdGVtKGhvbGRlci5sYXlvdXRQb3NpdGlvbinmnaXojrflj5ZpdGVtCiAgICAgKi8KICAgIGFic3RyYWN0IGZ1biBjb252ZXJ0KAogICAgICAgIGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsCiAgICAgICAgYmluZGluZzogVkIsCiAgICAgICAgaXRlbTogSVRFTSwKICAgICAgICBwYXlsb2FkczogTXV0YWJsZUxpc3Q8QW55PgogICAgKQoKICAgIC8qKgogICAgICog5rOo5YaM5LqL5Lu2CiAgICAgKi8KICAgIGFic3RyYWN0IGZ1biByZWdpc3Rlckxpc3RlbmVyKGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsIGJpbmRpbmc6IFZCKQoKfQ==
+package io.legado.app.base.adapter
+
+import android.content.Context
+import android.os.Parcelable
+import android.view.LayoutInflater
+import android.view.ViewGroup
+import androidx.recyclerview.widget.AsyncListDiffer
+import androidx.recyclerview.widget.DiffUtil
+import androidx.recyclerview.widget.GridLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+import androidx.viewbinding.ViewBinding
+import splitties.views.onLongClick
+
+/**
+ * Created by Invincible on 2017/12/15.
+ */
+@Suppress("unused", "MemberVisibilityCanBePrivate")
+abstract class DiffRecyclerAdapter<ITEM, VB : ViewBinding>(protected val context: Context) :
+    RecyclerView.Adapter<ItemViewHolder>() {
+
+    val inflater: LayoutInflater = LayoutInflater.from(context)
+
+    private val asyncListDiffer: AsyncListDiffer<ITEM> by lazy {
+        AsyncListDiffer(this, diffItemCallback).apply {
+            addListListener { _, _ ->
+                onCurrentListChanged()
+                if (keepScrollPosition) {
+                    layoutManager?.onRestoreInstanceState(layoutState)
+                    layoutState = null
+                }
+            }
+        }
+    }
+
+    private var itemClickListener: ((holder: ItemViewHolder, item: ITEM) -> Unit)? = null
+    private var itemLongClickListener: ((holder: ItemViewHolder, item: ITEM) -> Boolean)? = null
+
+    private var layoutManager: RecyclerView.LayoutManager? = null
+    private var layoutState: Parcelable? = null
+
+    var itemAnimation: ItemAnimation? = null
+
+    abstract val diffItemCallback: DiffUtil.ItemCallback<ITEM>
+
+    open val keepScrollPosition = false
+
+    fun setOnItemClickListener(listener: (holder: ItemViewHolder, item: ITEM) -> Unit) {
+        itemClickListener = listener
+    }
+
+    fun setOnItemLongClickListener(listener: (holder: ItemViewHolder, item: ITEM) -> Boolean) {
+        itemLongClickListener = listener
+    }
+
+    fun bindToRecyclerView(recyclerView: RecyclerView) {
+        recyclerView.adapter = this
+    }
+
+    fun setItems(items: List<ITEM>?) {
+        kotlin.runCatching {
+            if (keepScrollPosition) {
+                layoutState = layoutManager?.onSaveInstanceState()
+            }
+            asyncListDiffer.submitList(items?.toMutableList())
+        }
+    }
+
+    fun setItem(position: Int, item: ITEM) {
+        kotlin.runCatching {
+            asyncListDiffer.currentList[position] = item
+            notifyItemChanged(position)
+        }
+    }
+
+    fun updateItem(item: ITEM) {
+        kotlin.runCatching {
+            val index = asyncListDiffer.currentList.indexOf(item)
+            if (index >= 0) {
+                asyncListDiffer.currentList[index] = item
+                notifyItemChanged(index)
+            }
+        }
+    }
+
+    fun updateItem(position: Int, payload: Any) {
+        kotlin.runCatching {
+            val size = itemCount
+            if (position in 0 until size) {
+                notifyItemChanged(position, payload)
+            }
+        }
+    }
+
+    fun updateItems(fromPosition: Int, toPosition: Int, payloads: Any) {
+        kotlin.runCatching {
+            val size = itemCount
+            if (fromPosition in 0 until size && toPosition in 0 until size) {
+                notifyItemRangeChanged(
+                    fromPosition,
+                    toPosition - fromPosition + 1,
+                    payloads
+                )
+            }
+        }
+    }
+
+    fun isEmpty() = asyncListDiffer.currentList.isEmpty()
+
+    fun isNotEmpty() = asyncListDiffer.currentList.isNotEmpty()
+
+    fun getItem(position: Int): ITEM? = asyncListDiffer.currentList.getOrNull(position)
+
+    fun getItems(): List<ITEM> = asyncListDiffer.currentList
+
+    /**
+     * grid 模式下使用
+     */
+    protected open fun getSpanSize(viewType: Int, position: Int) = 1
+
+    final override fun getItemCount() = getItems().size
+
+    final override fun getItemViewType(position: Int): Int {
+        return 0
+    }
+
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ItemViewHolder {
+        return ItemViewHolder(getViewBinding(parent))
+    }
+
+    protected abstract fun getViewBinding(parent: ViewGroup): VB
+
+    final override fun onBindViewHolder(holder: ItemViewHolder, position: Int) {}
+
+    open fun onCurrentListChanged() {
+        //可继承
+    }
+
+    @Suppress("UNCHECKED_CAST")
+    final override fun onBindViewHolder(
+        holder: ItemViewHolder,
+        position: Int,
+        payloads: MutableList<Any>
+    ) {
+        registerListener(holder, (holder.binding as VB))
+        registerItemListener(holder)
+        getItem(holder.layoutPosition)?.let {
+            convert(holder, holder.binding, it, payloads)
+        }
+    }
+
+    private fun registerItemListener(holder: ItemViewHolder) {
+        if (itemClickListener != null) {
+            holder.itemView.setOnClickListener {
+                getItem(holder.layoutPosition)?.let {
+                    itemClickListener?.invoke(holder, it)
+                }
+            }
+        }
+
+        if (itemLongClickListener != null) {
+            holder.itemView.onLongClick {
+                getItem(holder.layoutPosition)?.let {
+                    itemLongClickListener?.invoke(holder, it)
+                }
+            }
+        }
+    }
+
+    override fun onViewAttachedToWindow(holder: ItemViewHolder) {
+        super.onViewAttachedToWindow(holder)
+        addAnimation(holder)
+    }
+
+    override fun onAttachedToRecyclerView(recyclerView: RecyclerView) {
+        super.onAttachedToRecyclerView(recyclerView)
+        val manager = recyclerView.layoutManager
+        layoutManager = manager
+        if (manager is GridLayoutManager) {
+            manager.spanSizeLookup = object : GridLayoutManager.SpanSizeLookup() {
+                override fun getSpanSize(position: Int): Int {
+                    return getSpanSize(getItemViewType(position), position)
+                }
+            }
+        }
+    }
+
+    private fun addAnimation(holder: ItemViewHolder) {
+        itemAnimation?.let {
+            if (it.itemAnimEnabled) {
+                if (!it.itemAnimFirstOnly || holder.layoutPosition > it.itemAnimStartPosition) {
+                    startAnimation(holder, it)
+                    it.itemAnimStartPosition = holder.layoutPosition
+                }
+            }
+        }
+    }
+
+    protected open fun startAnimation(holder: ItemViewHolder, item: ItemAnimation) {
+        item.itemAnimation?.let {
+            for (anim in it.getAnimators(holder.itemView)) {
+                anim.setDuration(item.itemAnimDuration).start()
+                anim.interpolator = item.itemAnimInterpolator
+            }
+        }
+    }
+
+    /**
+     * 如果使用了事件回调,回调里不要直接使用item,会出现不更新的问题,
+     * 使用getItem(holder.layoutPosition)来获取item
+     */
+    abstract fun convert(
+        holder: ItemViewHolder,
+        binding: VB,
+        item: ITEM,
+        payloads: MutableList<Any>
+    )
+
+    /**
+     * 注册事件
+     */
+    abstract fun registerListener(holder: ItemViewHolder, binding: VB)
+
+}

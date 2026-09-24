@@ -1,1 +1,86 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC53aWRnZXQuVG9hc3QKaW1wb3J0IGFuZHJvaWR4LmZyYWdtZW50LmFwcC5GcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5CdWlsZENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5WaWV3VG9hc3RCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYm90dG9tQmFja2dyb3VuZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuZ2V0UHJpbWFyeVRleHRDb2xvcgppbXBvcnQgc3BsaXR0aWVzLnN5c3RlbXNlcnZpY2VzLmxheW91dEluZmxhdGVyCgpwcml2YXRlIHZhciB0b2FzdDogVG9hc3Q/ID0gbnVsbAoKcHJpdmF0ZSB2YXIgdG9hc3RMZWdhY3k6IFRvYXN0PyA9IG51bGwKCmZ1biBDb250ZXh0LnRvYXN0T25VaShtZXNzYWdlOiBJbnQsIGR1cmF0aW9uOiBJbnQgPSBUb2FzdC5MRU5HVEhfU0hPUlQpIHsKICAgIHRvYXN0T25VaShnZXRTdHJpbmcobWVzc2FnZSksIGR1cmF0aW9uKQp9CgpAU3VwcHJlc3NMaW50KCJJbmZsYXRlUGFyYW1zIikKQFN1cHByZXNzKCJERVBSRUNBVElPTiIpCmZ1biBDb250ZXh0LnRvYXN0T25VaShtZXNzYWdlOiBDaGFyU2VxdWVuY2U/LCBkdXJhdGlvbjogSW50ID0gVG9hc3QuTEVOR1RIX1NIT1JUKSB7CiAgICBydW5PblVJIHsKICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB0b2FzdD8uY2FuY2VsKCkKICAgICAgICAgICAgdG9hc3QgPSBUb2FzdCh0aGlzKQogICAgICAgICAgICB2YWwgaXNMaWdodCA9IENvbG9yVXRpbHMuaXNDb2xvckxpZ2h0KGJvdHRvbUJhY2tncm91bmQpCiAgICAgICAgICAgIFZpZXdUb2FzdEJpbmRpbmcuaW5mbGF0ZShsYXlvdXRJbmZsYXRlcikucnVuIHsKICAgICAgICAgICAgICAgIHRvYXN0Py52aWV3ID0gcm9vdAogICAgICAgICAgICAgICAgY3ZUb2FzdC5zZXRDYXJkQmFja2dyb3VuZENvbG9yKGJvdHRvbUJhY2tncm91bmQpCiAgICAgICAgICAgICAgICB0dlRleHQuc2V0VGV4dENvbG9yKGdldFByaW1hcnlUZXh0Q29sb3IoaXNMaWdodCkpCiAgICAgICAgICAgICAgICB0dlRleHQudGV4dCA9IG1lc3NhZ2UKICAgICAgICAgICAgfQogICAgICAgICAgICB0b2FzdD8uZHVyYXRpb24gPSBkdXJhdGlvbgogICAgICAgICAgICB0b2FzdD8uc2hvdygpCiAgICAgICAgfQogICAgfQp9CgpmdW4gQ29udGV4dC50b2FzdE9uVWlMZWdhY3kobWVzc2FnZTogQ2hhclNlcXVlbmNlKSB7CiAgICBydW5PblVJIHsKICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBpZiAodG9hc3RMZWdhY3kgPT0gbnVsbCB8fCBCdWlsZENvbmZpZy5ERUJVRyB8fCBBcHBDb25maWcucmVjb3JkTG9nKSB7CiAgICAgICAgICAgICAgICB0b2FzdExlZ2FjeSA9IFRvYXN0Lm1ha2VUZXh0KHRoaXMsIG1lc3NhZ2UsIFRvYXN0LkxFTkdUSF9TSE9SVCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHRvYXN0TGVnYWN5Py5zZXRUZXh0KG1lc3NhZ2UpCiAgICAgICAgICAgICAgICB0b2FzdExlZ2FjeT8uZHVyYXRpb24gPSBUb2FzdC5MRU5HVEhfU0hPUlQKICAgICAgICAgICAgfQogICAgICAgICAgICB0b2FzdExlZ2FjeT8uc2hvdygpCiAgICAgICAgfQogICAgfQp9CgpmdW4gQ29udGV4dC5sb25nVG9hc3RPblVpKG1lc3NhZ2U6IEludCkgewogICAgdG9hc3RPblVpKG1lc3NhZ2UsIFRvYXN0LkxFTkdUSF9MT05HKQp9CgpmdW4gQ29udGV4dC5sb25nVG9hc3RPblVpKG1lc3NhZ2U6IENoYXJTZXF1ZW5jZT8pIHsKICAgIHRvYXN0T25VaShtZXNzYWdlLCBUb2FzdC5MRU5HVEhfTE9ORykKfQoKZnVuIENvbnRleHQubG9uZ1RvYXN0T25VaUxlZ2FjeShtZXNzYWdlOiBDaGFyU2VxdWVuY2UpIHsKICAgIHJ1bk9uVUkgewogICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGlmICh0b2FzdExlZ2FjeSA9PSBudWxsIHx8IEJ1aWxkQ29uZmlnLkRFQlVHIHx8IEFwcENvbmZpZy5yZWNvcmRMb2cpIHsKICAgICAgICAgICAgICAgIHRvYXN0TGVnYWN5ID0gVG9hc3QubWFrZVRleHQodGhpcywgbWVzc2FnZSwgVG9hc3QuTEVOR1RIX0xPTkcpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB0b2FzdExlZ2FjeT8uc2V0VGV4dChtZXNzYWdlKQogICAgICAgICAgICAgICAgdG9hc3RMZWdhY3k/LmR1cmF0aW9uID0gVG9hc3QuTEVOR1RIX0xPTkcKICAgICAgICAgICAgfQogICAgICAgICAgICB0b2FzdExlZ2FjeT8uc2hvdygpCiAgICAgICAgfQogICAgfQp9CgpmdW4gRnJhZ21lbnQudG9hc3RPblVpKG1lc3NhZ2U6IEludCkgPSByZXF1aXJlQWN0aXZpdHkoKS50b2FzdE9uVWkobWVzc2FnZSkKCmZ1biBGcmFnbWVudC50b2FzdE9uVWkobWVzc2FnZTogQ2hhclNlcXVlbmNlKSA9IHJlcXVpcmVBY3Rpdml0eSgpLnRvYXN0T25VaShtZXNzYWdlKQoKZnVuIEZyYWdtZW50LmxvbmdUb2FzdChtZXNzYWdlOiBJbnQpID0gcmVxdWlyZUNvbnRleHQoKS5sb25nVG9hc3RPblVpKG1lc3NhZ2UpCgpmdW4gRnJhZ21lbnQubG9uZ1RvYXN0KG1lc3NhZ2U6IENoYXJTZXF1ZW5jZSkgPSByZXF1aXJlQ29udGV4dCgpLmxvbmdUb2FzdE9uVWkobWVzc2FnZSkK
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.widget.Toast
+import androidx.fragment.app.Fragment
+import io.legado.app.BuildConfig
+import io.legado.app.databinding.ViewToastBinding
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.theme.bottomBackground
+import io.legado.app.lib.theme.getPrimaryTextColor
+import splitties.systemservices.layoutInflater
+
+private var toast: Toast? = null
+
+private var toastLegacy: Toast? = null
+
+fun Context.toastOnUi(message: Int, duration: Int = Toast.LENGTH_SHORT) {
+    toastOnUi(getString(message), duration)
+}
+
+@SuppressLint("InflateParams")
+@Suppress("DEPRECATION")
+fun Context.toastOnUi(message: CharSequence?, duration: Int = Toast.LENGTH_SHORT) {
+    runOnUI {
+        kotlin.runCatching {
+            toast?.cancel()
+            toast = Toast(this)
+            val isLight = ColorUtils.isColorLight(bottomBackground)
+            ViewToastBinding.inflate(layoutInflater).run {
+                toast?.view = root
+                cvToast.setCardBackgroundColor(bottomBackground)
+                tvText.setTextColor(getPrimaryTextColor(isLight))
+                tvText.text = message
+            }
+            toast?.duration = duration
+            toast?.show()
+        }
+    }
+}
+
+fun Context.toastOnUiLegacy(message: CharSequence) {
+    runOnUI {
+        kotlin.runCatching {
+            if (toastLegacy == null || BuildConfig.DEBUG || AppConfig.recordLog) {
+                toastLegacy = Toast.makeText(this, message, Toast.LENGTH_SHORT)
+            } else {
+                toastLegacy?.setText(message)
+                toastLegacy?.duration = Toast.LENGTH_SHORT
+            }
+            toastLegacy?.show()
+        }
+    }
+}
+
+fun Context.longToastOnUi(message: Int) {
+    toastOnUi(message, Toast.LENGTH_LONG)
+}
+
+fun Context.longToastOnUi(message: CharSequence?) {
+    toastOnUi(message, Toast.LENGTH_LONG)
+}
+
+fun Context.longToastOnUiLegacy(message: CharSequence) {
+    runOnUI {
+        kotlin.runCatching {
+            if (toastLegacy == null || BuildConfig.DEBUG || AppConfig.recordLog) {
+                toastLegacy = Toast.makeText(this, message, Toast.LENGTH_LONG)
+            } else {
+                toastLegacy?.setText(message)
+                toastLegacy?.duration = Toast.LENGTH_LONG
+            }
+            toastLegacy?.show()
+        }
+    }
+}
+
+fun Fragment.toastOnUi(message: Int) = requireActivity().toastOnUi(message)
+
+fun Fragment.toastOnUi(message: CharSequence) = requireActivity().toastOnUi(message)
+
+fun Fragment.longToast(message: Int) = requireContext().longToastOnUi(message)
+
+fun Fragment.longToast(message: CharSequence) = requireContext().longToastOnUi(message)

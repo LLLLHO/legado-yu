@@ -1,1 +1,36 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJUZW1wbGF0ZVRhcEdhdGVUZXN0IHsKICAgIEBUZXN0IGZ1biBzY3JpcHRzQ2Fubm90R3JhbnRUaGVtc2VsdmVzQVRhcCgpIHsKICAgICAgICB2YWwgZ2F0ZSA9IEVwdWJUZW1wbGF0ZVRhcEdhdGUoKQogICAgICAgIGFzc2VydEZhbHNlKGdhdGUuY29uc3VtZSgxLCAxMDApKQogICAgfQoKICAgIEBUZXN0IGZ1biBvbmVUYXBBbGxvd3NPbmx5T25lQWN0aW9uKCkgewogICAgICAgIHZhbCBnYXRlID0gRXB1YlRlbXBsYXRlVGFwR2F0ZSgpCiAgICAgICAgZ2F0ZS5yZWNvcmQoNywgMTAwKQogICAgICAgIGFzc2VydFRydWUoZ2F0ZS5jb25zdW1lKDcsIDIwMCkpCiAgICAgICAgYXNzZXJ0RmFsc2UoZ2F0ZS5jb25zdW1lKDcsIDIwMSkpCiAgICB9CgogICAgQFRlc3QgZnVuIHN0YWxlQ2hhcHRlcnNBbmREZWxheWVkT3JGdXR1cmVFdmVudHNBcmVSZWplY3RlZCgpIHsKICAgICAgICB2YWwgZ2F0ZSA9IEVwdWJUZW1wbGF0ZVRhcEdhdGUoKQogICAgICAgIGdhdGUucmVjb3JkKDcsIDEwMCkKICAgICAgICBhc3NlcnRGYWxzZShnYXRlLmNvbnN1bWUoOCwgMTIwKSkKICAgICAgICBhc3NlcnRGYWxzZShnYXRlLmNvbnN1bWUoNywgOTkpKQogICAgICAgIGFzc2VydEZhbHNlKGdhdGUuY29uc3VtZSg3LCAxXzYwMSkpCiAgICB9CgogICAgQFRlc3QgZnVuIG5ld0dlc3R1cmVPckNhbmNlbGxhdGlvblJldm9rZXNUaGVQcmV2aW91c1RhcCgpIHsKICAgICAgICB2YWwgZ2F0ZSA9IEVwdWJUZW1wbGF0ZVRhcEdhdGUoKQogICAgICAgIGdhdGUucmVjb3JkKDcsIDEwMCkKICAgICAgICBnYXRlLnJlc2V0KCkKICAgICAgICBhc3NlcnRGYWxzZShnYXRlLmNvbnN1bWUoNywgMTIwKSkKICAgICAgICBnYXRlLnJlY29yZCg4LCAyMDApCiAgICAgICAgYXNzZXJ0VHJ1ZShnYXRlLmNvbnN1bWUoOCwgMjAwKSkKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.template
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubTemplateTapGateTest {
+    @Test fun scriptsCannotGrantThemselvesATap() {
+        val gate = EpubTemplateTapGate()
+        assertFalse(gate.consume(1, 100))
+    }
+
+    @Test fun oneTapAllowsOnlyOneAction() {
+        val gate = EpubTemplateTapGate()
+        gate.record(7, 100)
+        assertTrue(gate.consume(7, 200))
+        assertFalse(gate.consume(7, 201))
+    }
+
+    @Test fun staleChaptersAndDelayedOrFutureEventsAreRejected() {
+        val gate = EpubTemplateTapGate()
+        gate.record(7, 100)
+        assertFalse(gate.consume(8, 120))
+        assertFalse(gate.consume(7, 99))
+        assertFalse(gate.consume(7, 1_601))
+    }
+
+    @Test fun newGestureOrCancellationRevokesThePreviousTap() {
+        val gate = EpubTemplateTapGate()
+        gate.record(7, 100)
+        gate.reset()
+        assertFalse(gate.consume(7, 120))
+        gate.record(8, 200)
+        assertTrue(gate.consume(8, 200))
+    }
+}

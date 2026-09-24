@@ -1,1 +1,212 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPEZyYW1lTGF5b3V0IHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCIKICAgIHhtbG5zOnRvb2xzPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS90b29scyIKICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9Im1hdGNoX3BhcmVudCIKICAgIGFuZHJvaWQ6cGFkZGluZz0iMTZkcCI+CgogICAgPExpbmVhckxheW91dAogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvdndfYmciCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCIKICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCIKICAgICAgICBhbmRyb2lkOmJhY2tncm91bmQ9IkBkcmF3YWJsZS9zaGFwZV9jYXJkX3ZpZXciCiAgICAgICAgYW5kcm9pZDpvcmllbnRhdGlvbj0idmVydGljYWwiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfZ3Jhdml0eT0iY2VudGVyIgogICAgICAgIGFuZHJvaWQ6cGFkZGluZz0iMTZkcCIKICAgICAgICB0b29sczppZ25vcmU9IlVzZWxlc3NQYXJlbnQiPgoKICAgICAgICA8TGluZWFyTGF5b3V0CiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgICAgICBhbmRyb2lkOmdyYXZpdHk9ImNlbnRlcl92ZXJ0aWNhbCIKICAgICAgICAgICAgYW5kcm9pZDpvcmllbnRhdGlvbj0iaG9yaXpvbnRhbCIKICAgICAgICAgICAgYW5kcm9pZDpwYWRkaW5nQm90dG9tPSIxMGRwIj4KCiAgICAgICAgICAgIDxUZXh0VmlldwogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IndyYXBfY29udGVudCIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0PSJAc3RyaW5nL3VybF9vcHRpb24iCiAgICAgICAgICAgICAgICBhbmRyb2lkOnRleHRTaXplPSIxOHNwIgogICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0U3R5bGU9ImJvbGQiIC8+CgogICAgICAgICAgICA8U3BhY2UKICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSIwZHAiCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IjFkcCIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dlaWdodD0iMSIgLz4KCiAgICAgICAgICAgIDxUZXh0VmlldwogICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC90dl9vayIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJ3cmFwX2NvbnRlbnQiCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6YmFja2dyb3VuZD0iP2FuZHJvaWQ6YXR0ci9zZWxlY3RhYmxlSXRlbUJhY2tncm91bmRCb3JkZXJsZXNzIgogICAgICAgICAgICAgICAgYW5kcm9pZDpwYWRkaW5nPSIxMmRwIgogICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0PSJAc3RyaW5nL29rIiAvPgoKICAgICAgICA8L0xpbmVhckxheW91dD4KCiAgICAgICAgPGFuZHJvaWR4LmNvcmUud2lkZ2V0Lk5lc3RlZFNjcm9sbFZpZXcKICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCIKICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiCiAgICAgICAgICAgIGFuZHJvaWQ6b3ZlclNjcm9sbE1vZGU9ImlmQ29udGVudFNjcm9sbHMiPgoKICAgICAgICAgICAgPExpbmVhckxheW91dAogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgICAgICAgICAgYW5kcm9pZDpvcmllbnRhdGlvbj0idmVydGljYWwiPgoKICAgICAgICAgICAgICAgIDxpby5sZWdhZG8uYXBwLmxpYi50aGVtZS52aWV3LlRoZW1lQ2hlY2tCb3gKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2NiX3VzZV93ZWJfdmlldyIKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0id3JhcF9jb250ZW50IgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dD0idXNlV2ViVmlldyIKICAgICAgICAgICAgICAgICAgICB0b29sczppZ25vcmU9IkhhcmRjb2RlZFRleHQiIC8+CgogICAgICAgICAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuVGV4dElucHV0TGF5b3V0CiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9sYXlvdXRfbWV0aG9kIgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiPgoKICAgICAgICAgICAgICAgICAgICA8aW8ubGVnYWRvLmFwcC51aS53aWRnZXQudGV4dC5BdXRvQ29tcGxldGVUZXh0VmlldwogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2VkaXRfbWV0aG9kIgogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCIKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpoaW50PSJtZXRob2QiCiAgICAgICAgICAgICAgICAgICAgICAgIHRvb2xzOmlnbm9yZT0iSGFyZGNvZGVkVGV4dCxTcGVha2FibGVUZXh0UHJlc2VudENoZWNrLFRvdWNoVGFyZ2V0U2l6ZUNoZWNrIiAvPgoKICAgICAgICAgICAgICAgIDwvaW8ubGVnYWRvLmFwcC51aS53aWRnZXQudGV4dC5UZXh0SW5wdXRMYXlvdXQ+CgogICAgICAgICAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuVGV4dElucHV0TGF5b3V0CiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9sYXlvdXRfY2hhcnNldCIKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ij4KCiAgICAgICAgICAgICAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuQXV0b0NvbXBsZXRlVGV4dFZpZXcKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9lZGl0X2NoYXJzZXQiCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmhpbnQ9ImNoYXJzZXQiCiAgICAgICAgICAgICAgICAgICAgICAgIHRvb2xzOmlnbm9yZT0iSGFyZGNvZGVkVGV4dCxTcGVha2FibGVUZXh0UHJlc2VudENoZWNrLFRvdWNoVGFyZ2V0U2l6ZUNoZWNrIiAvPgoKICAgICAgICAgICAgICAgIDwvaW8ubGVnYWRvLmFwcC51aS53aWRnZXQudGV4dC5UZXh0SW5wdXRMYXlvdXQ+CgogICAgICAgICAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuVGV4dElucHV0TGF5b3V0CiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9sYXlvdXRfaGVhZGVycyIKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ij4KCiAgICAgICAgICAgICAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuQXV0b0NvbXBsZXRlVGV4dFZpZXcKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9lZGl0X2hlYWRlcnMiCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmhpbnQ9ImhlYWRlcnMiCiAgICAgICAgICAgICAgICAgICAgICAgIHRvb2xzOmlnbm9yZT0iSGFyZGNvZGVkVGV4dCxTcGVha2FibGVUZXh0UHJlc2VudENoZWNrLFRvdWNoVGFyZ2V0U2l6ZUNoZWNrIiAvPgoKICAgICAgICAgICAgICAgIDwvaW8ubGVnYWRvLmFwcC51aS53aWRnZXQudGV4dC5UZXh0SW5wdXRMYXlvdXQ+CgogICAgICAgICAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuVGV4dElucHV0TGF5b3V0CiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9sYXlvdXRfYm9keSIKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ij4KCiAgICAgICAgICAgICAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuQXV0b0NvbXBsZXRlVGV4dFZpZXcKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9lZGl0X2JvZHkiCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmhpbnQ9ImJvZHkiCiAgICAgICAgICAgICAgICAgICAgICAgIHRvb2xzOmlnbm9yZT0iSGFyZGNvZGVkVGV4dCxTcGVha2FibGVUZXh0UHJlc2VudENoZWNrLFRvdWNoVGFyZ2V0U2l6ZUNoZWNrIiAvPgoKICAgICAgICAgICAgICAgIDwvaW8ubGVnYWRvLmFwcC51aS53aWRnZXQudGV4dC5UZXh0SW5wdXRMYXlvdXQ+CgogICAgICAgICAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuVGV4dElucHV0TGF5b3V0CiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9sYXlvdXRfdHlwZSIKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ij4KCiAgICAgICAgICAgICAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuQXV0b0NvbXBsZXRlVGV4dFZpZXcKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9lZGl0X3R5cGUiCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmhpbnQ9InR5cGUiCiAgICAgICAgICAgICAgICAgICAgICAgIHRvb2xzOmlnbm9yZT0iSGFyZGNvZGVkVGV4dCxTcGVha2FibGVUZXh0UHJlc2VudENoZWNrLFRvdWNoVGFyZ2V0U2l6ZUNoZWNrIiAvPgoKICAgICAgICAgICAgICAgIDwvaW8ubGVnYWRvLmFwcC51aS53aWRnZXQudGV4dC5UZXh0SW5wdXRMYXlvdXQ+CgogICAgICAgICAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuVGV4dElucHV0TGF5b3V0CiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9sYXlvdXRfcmV0cnkiCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCIKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCI+CgogICAgICAgICAgICAgICAgICAgIDxpby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0LkF1dG9Db21wbGV0ZVRleHRWaWV3CiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvZWRpdF9yZXRyeSIKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCIKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aGludD0icmV0cnkiCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aW5wdXRUeXBlPSJudW1iZXIiCiAgICAgICAgICAgICAgICAgICAgICAgIHRvb2xzOmlnbm9yZT0iSGFyZGNvZGVkVGV4dCxTcGVha2FibGVUZXh0UHJlc2VudENoZWNrLFRvdWNoVGFyZ2V0U2l6ZUNoZWNrIiAvPgoKICAgICAgICAgICAgICAgIDwvaW8ubGVnYWRvLmFwcC51aS53aWRnZXQudGV4dC5UZXh0SW5wdXRMYXlvdXQ+CgogICAgICAgICAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuVGV4dElucHV0TGF5b3V0CiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9sYXlvdXRfd2ViX2pzIgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiPgoKICAgICAgICAgICAgICAgICAgICA8aW8ubGVnYWRvLmFwcC51aS53aWRnZXQudGV4dC5BdXRvQ29tcGxldGVUZXh0VmlldwogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2VkaXRfd2ViX2pzIgogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCIKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpoaW50PSJ3ZWJKcyIKICAgICAgICAgICAgICAgICAgICAgICAgdG9vbHM6aWdub3JlPSJIYXJkY29kZWRUZXh0LFNwZWFrYWJsZVRleHRQcmVzZW50Q2hlY2ssVG91Y2hUYXJnZXRTaXplQ2hlY2siIC8+CgogICAgICAgICAgICAgICAgPC9pby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0LlRleHRJbnB1dExheW91dD4KCiAgICAgICAgICAgICAgICA8aW8ubGVnYWRvLmFwcC51aS53aWRnZXQudGV4dC5UZXh0SW5wdXRMYXlvdXQKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2xheW91dF9qcyIKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ij4KCiAgICAgICAgICAgICAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuQXV0b0NvbXBsZXRlVGV4dFZpZXcKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9lZGl0X2pzIgogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCIKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpoaW50PSJqcyIKICAgICAgICAgICAgICAgICAgICAgICAgdG9vbHM6aWdub3JlPSJIYXJkY29kZWRUZXh0LFNwZWFrYWJsZVRleHRQcmVzZW50Q2hlY2ssVG91Y2hUYXJnZXRTaXplQ2hlY2siIC8+CgogICAgICAgICAgICAgICAgPC9pby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0LlRleHRJbnB1dExheW91dD4KCiAgICAgICAgICAgICAgICA8aW8ubGVnYWRvLmFwcC51aS53aWRnZXQudGV4dC5UZXh0SW5wdXRMYXlvdXQKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2xheW91dF9ib2R5X2pzIgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiPgoKICAgICAgICAgICAgICAgICAgICA8aW8ubGVnYWRvLmFwcC51aS53aWRnZXQudGV4dC5BdXRvQ29tcGxldGVUZXh0VmlldwogICAgICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2VkaXRfYm9keV9qcyIKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCIKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aGludD0iYm9keUpzIgogICAgICAgICAgICAgICAgICAgICAgICB0b29sczppZ25vcmU9IkhhcmRjb2RlZFRleHQsU3BlYWthYmxlVGV4dFByZXNlbnRDaGVjayxUb3VjaFRhcmdldFNpemVDaGVjayIgLz4KCiAgICAgICAgICAgICAgICA8L2lvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuVGV4dElucHV0TGF5b3V0PgoKICAgICAgICAgICAgICAgIDxpby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0LlRleHRJbnB1dExheW91dAogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbGF5b3V0X2Ruc19pcCIKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50Ij4KCiAgICAgICAgICAgICAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuQXV0b0NvbXBsZXRlVGV4dFZpZXcKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9lZGl0X2Ruc19pcCIKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCIKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiCiAgICAgICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aGludD0iZG5zSXAiCiAgICAgICAgICAgICAgICAgICAgICAgIHRvb2xzOmlnbm9yZT0iSGFyZGNvZGVkVGV4dCxTcGVha2FibGVUZXh0UHJlc2VudENoZWNrLFRvdWNoVGFyZ2V0U2l6ZUNoZWNrIiAvPgoKICAgICAgICAgICAgICAgIDwvaW8ubGVnYWRvLmFwcC51aS53aWRnZXQudGV4dC5UZXh0SW5wdXRMYXlvdXQ+CgogICAgICAgICAgICA8L0xpbmVhckxheW91dD4KCiAgICAgICAgPC9hbmRyb2lkeC5jb3JlLndpZGdldC5OZXN0ZWRTY3JvbGxWaWV3PgoKCiAgICA8L0xpbmVhckxheW91dD4KCjwvRnJhbWVMYXlvdXQ+
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/vw_bg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/shape_card_view"
+        android:orientation="vertical"
+        android:layout_gravity="center"
+        android:padding="16dp"
+        tools:ignore="UselessParent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingBottom="10dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/url_option"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <Space
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1" />
+
+            <TextView
+                android:id="@+id/tv_ok"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:padding="12dp"
+                android:text="@string/ok" />
+
+        </LinearLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:overScrollMode="ifContentScrolls">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <io.legado.app.lib.theme.view.ThemeCheckBox
+                    android:id="@+id/cb_use_web_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="useWebView"
+                    tools:ignore="HardcodedText" />
+
+                <io.legado.app.ui.widget.text.TextInputLayout
+                    android:id="@+id/layout_method"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <io.legado.app.ui.widget.text.AutoCompleteTextView
+                        android:id="@+id/edit_method"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="method"
+                        tools:ignore="HardcodedText,SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+                </io.legado.app.ui.widget.text.TextInputLayout>
+
+                <io.legado.app.ui.widget.text.TextInputLayout
+                    android:id="@+id/layout_charset"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <io.legado.app.ui.widget.text.AutoCompleteTextView
+                        android:id="@+id/edit_charset"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="charset"
+                        tools:ignore="HardcodedText,SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+                </io.legado.app.ui.widget.text.TextInputLayout>
+
+                <io.legado.app.ui.widget.text.TextInputLayout
+                    android:id="@+id/layout_headers"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <io.legado.app.ui.widget.text.AutoCompleteTextView
+                        android:id="@+id/edit_headers"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="headers"
+                        tools:ignore="HardcodedText,SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+                </io.legado.app.ui.widget.text.TextInputLayout>
+
+                <io.legado.app.ui.widget.text.TextInputLayout
+                    android:id="@+id/layout_body"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <io.legado.app.ui.widget.text.AutoCompleteTextView
+                        android:id="@+id/edit_body"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="body"
+                        tools:ignore="HardcodedText,SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+                </io.legado.app.ui.widget.text.TextInputLayout>
+
+                <io.legado.app.ui.widget.text.TextInputLayout
+                    android:id="@+id/layout_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <io.legado.app.ui.widget.text.AutoCompleteTextView
+                        android:id="@+id/edit_type"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="type"
+                        tools:ignore="HardcodedText,SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+                </io.legado.app.ui.widget.text.TextInputLayout>
+
+                <io.legado.app.ui.widget.text.TextInputLayout
+                    android:id="@+id/layout_retry"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <io.legado.app.ui.widget.text.AutoCompleteTextView
+                        android:id="@+id/edit_retry"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="retry"
+                        android:inputType="number"
+                        tools:ignore="HardcodedText,SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+                </io.legado.app.ui.widget.text.TextInputLayout>
+
+                <io.legado.app.ui.widget.text.TextInputLayout
+                    android:id="@+id/layout_web_js"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <io.legado.app.ui.widget.text.AutoCompleteTextView
+                        android:id="@+id/edit_web_js"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="webJs"
+                        tools:ignore="HardcodedText,SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+                </io.legado.app.ui.widget.text.TextInputLayout>
+
+                <io.legado.app.ui.widget.text.TextInputLayout
+                    android:id="@+id/layout_js"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <io.legado.app.ui.widget.text.AutoCompleteTextView
+                        android:id="@+id/edit_js"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="js"
+                        tools:ignore="HardcodedText,SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+                </io.legado.app.ui.widget.text.TextInputLayout>
+
+                <io.legado.app.ui.widget.text.TextInputLayout
+                    android:id="@+id/layout_body_js"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <io.legado.app.ui.widget.text.AutoCompleteTextView
+                        android:id="@+id/edit_body_js"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="bodyJs"
+                        tools:ignore="HardcodedText,SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+                </io.legado.app.ui.widget.text.TextInputLayout>
+
+                <io.legado.app.ui.widget.text.TextInputLayout
+                    android:id="@+id/layout_dns_ip"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <io.legado.app.ui.widget.text.AutoCompleteTextView
+                        android:id="@+id/edit_dns_ip"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:hint="dnsIp"
+                        tools:ignore="HardcodedText,SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+                </io.legado.app.ui.widget.text.TextInputLayout>
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+
+    </LinearLayout>
+
+</FrameLayout>

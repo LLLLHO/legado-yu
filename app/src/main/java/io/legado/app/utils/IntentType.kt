@@ -1,1 +1,31 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBqYXZhLmlvLkZpbGUKCm9iamVjdCBJbnRlbnRUeXBlIHsKCiAgICBmdW4gZnJvbSh1cmk6IFVyaSk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGZyb20odXJpLnRvU3RyaW5nKCkpCiAgICB9CgogICAgZnVuIGZyb20oZmlsZTogRmlsZSk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGZyb20oZmlsZS5hYnNvbHV0ZVBhdGgpCiAgICB9CgogICAgZnVuIGZyb20ocGF0aDogU3RyaW5nPyk6IFN0cmluZyB7CiAgICAgICAgdmFsIHN1ZmZpeCA9IHBhdGgKICAgICAgICAgICAgPy5zdWJzdHJpbmdBZnRlckxhc3QoRmlsZS5zZXBhcmF0b3IpCiAgICAgICAgICAgID8uc3Vic3RyaW5nQWZ0ZXJMYXN0KCIuIiwgIiIpCiAgICAgICAgICAgID8ubG93ZXJjYXNlKCkKICAgICAgICByZXR1cm4gd2hlbiAoc3VmZml4KSB7CiAgICAgICAgICAgICJtNGEiLCAibXAzIiwgIm1pZCIsICJ4bWYiLCAib2dnIiwgIndhdiIgLT4gInZpZGVvLyoiCiAgICAgICAgICAgICIzZ3AiLCAibXA0IiAtPiAiYXVkaW8vKiIKICAgICAgICAgICAgImpwZyIsICJnaWYiLCAicG5nIiwgImpwZWciLCAiYm1wIiAtPiAiaW1hZ2UvKiIKICAgICAgICAgICAgIiIsICJ0eHQiLCAianNvbiIsICJsb2ciIC0+ICJ0ZXh0L3BsYWluIgogICAgICAgICAgICAiYXBrIiAtPiAiYXBwbGljYXRpb24vdm5kLmFuZHJvaWQucGFja2FnZS1hcmNoaXZlIgogICAgICAgICAgICBlbHNlIC0+ICIqLyoiCiAgICAgICAgfQogICAgfQoKfQ==
+package io.legado.app.utils
+
+import android.net.Uri
+import java.io.File
+
+object IntentType {
+
+    fun from(uri: Uri): String {
+        return from(uri.toString())
+    }
+
+    fun from(file: File): String {
+        return from(file.absolutePath)
+    }
+
+    fun from(path: String?): String {
+        val suffix = path
+            ?.substringAfterLast(File.separator)
+            ?.substringAfterLast(".", "")
+            ?.lowercase()
+        return when (suffix) {
+            "m4a", "mp3", "mid", "xmf", "ogg", "wav" -> "video/*"
+            "3gp", "mp4" -> "audio/*"
+            "jpg", "gif", "png", "jpeg", "bmp" -> "image/*"
+            "", "txt", "json", "log" -> "text/plain"
+            "apk" -> "application/vnd.android.package-archive"
+            else -> "*/*"
+        }
+    }
+
+}

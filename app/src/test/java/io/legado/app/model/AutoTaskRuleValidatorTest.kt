@@ -1,1 +1,42 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEF1dG9UYXNrUnVsZVZhbGlkYXRvclRlc3QgewoKICAgIHByaXZhdGUgZnVuIHZhbGlkUnVsZSgpID0gQXV0b1Rhc2tSdWxlKAogICAgICAgIGlkID0gInRhc2stMSIsCiAgICAgICAgbmFtZSA9ICJSZWZyZXNoIiwKICAgICAgICBjcm9uID0gIiovMTUgKiAqICogKiIsCiAgICAgICAgc2NyaXB0ID0gInJldHVybiB7IGFjdGlvbnM6IFtdIH0iCiAgICApCgogICAgQFRlc3QKICAgIGZ1biBhY2NlcHRzTGVnYWN5U2NyaXB0V3JhcHBlcnNBbmRSYXRlRm9ybXMoKSB7CiAgICAgICAgdmFsIHJ1bGUgPSB2YWxpZFJ1bGUoKS5jb3B5KHNjcmlwdCA9ICJAanM6IHJldHVybiAxIiwgY29uY3VycmVudFJhdGUgPSAiMi8xMDAwIikKICAgICAgICBhc3NlcnRUcnVlKEF1dG9UYXNrUnVsZVZhbGlkYXRvci5pc1ZhbGlkKHJ1bGUpKQogICAgICAgIGFzc2VydEVxdWFscygicmV0dXJuIDEiLCBydWxlLm5vcm1hbGl6ZWRTY3JpcHQoKSkKICAgICAgICBhc3NlcnRUcnVlKEF1dG9UYXNrUnVsZVZhbGlkYXRvci5pc1ZhbGlkQ29uY3VycmVudFJhdGUoIjAiKSkKICAgICAgICBhc3NlcnRUcnVlKEF1dG9UYXNrUnVsZVZhbGlkYXRvci5pc1ZhbGlkQ29uY3VycmVudFJhdGUoIjgiKSkKICAgICAgICBhc3NlcnRGYWxzZShBdXRvVGFza1J1bGVWYWxpZGF0b3IuaXNWYWxpZENvbmN1cnJlbnRSYXRlKCIyLzAiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlcG9ydHNFYWNoSW52YWxpZEZpZWxkV2l0aG91dFRocm93aW5nKCkgewogICAgICAgIHZhbCBlcnJvcnMgPSBBdXRvVGFza1J1bGVWYWxpZGF0b3IudmFsaWRhdGUoCiAgICAgICAgICAgIEF1dG9UYXNrUnVsZShpZCA9ICIiLCBuYW1lID0gIiAiLCBjcm9uID0gIjYxICogKiAqICoiLCBzY3JpcHQgPSAiIikKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBzZXRPZigKICAgICAgICAgICAgICAgIEF1dG9UYXNrUnVsZUZpZWxkLklELAogICAgICAgICAgICAgICAgQXV0b1Rhc2tSdWxlRmllbGQuTkFNRSwKICAgICAgICAgICAgICAgIEF1dG9UYXNrUnVsZUZpZWxkLkNST04sCiAgICAgICAgICAgICAgICBBdXRvVGFza1J1bGVGaWVsZC5TQ1JJUFQKICAgICAgICAgICAgKSwKICAgICAgICAgICAgZXJyb3JzLm1hcCB7IGl0LmZpZWxkIH0udG9TZXQoKQogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.model
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class AutoTaskRuleValidatorTest {
+
+    private fun validRule() = AutoTaskRule(
+        id = "task-1",
+        name = "Refresh",
+        cron = "*/15 * * * *",
+        script = "return { actions: [] }"
+    )
+
+    @Test
+    fun acceptsLegacyScriptWrappersAndRateForms() {
+        val rule = validRule().copy(script = "@js: return 1", concurrentRate = "2/1000")
+        assertTrue(AutoTaskRuleValidator.isValid(rule))
+        assertEquals("return 1", rule.normalizedScript())
+        assertTrue(AutoTaskRuleValidator.isValidConcurrentRate("0"))
+        assertTrue(AutoTaskRuleValidator.isValidConcurrentRate("8"))
+        assertFalse(AutoTaskRuleValidator.isValidConcurrentRate("2/0"))
+    }
+
+    @Test
+    fun reportsEachInvalidFieldWithoutThrowing() {
+        val errors = AutoTaskRuleValidator.validate(
+            AutoTaskRule(id = "", name = " ", cron = "61 * * * *", script = "")
+        )
+        assertEquals(
+            setOf(
+                AutoTaskRuleField.ID,
+                AutoTaskRuleField.NAME,
+                AutoTaskRuleField.CRON,
+                AutoTaskRuleField.SCRIPT
+            ),
+            errors.map { it.field }.toSet()
+        )
+    }
+}

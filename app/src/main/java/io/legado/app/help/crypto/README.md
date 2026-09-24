@@ -1,1 +1,16 @@
-aHR0cHM6Ly9naXRodWIuY29tL2dlZG9vci9sZWdhZG8vcHVsbC8yODgwCgrpnZ7lr7nnp7DliqDlr4bkuIDoiKzlj6rog73nn6XpgZPlhbbkuK3kuIDkuKrlr4bpkqXvvIzogIxSaGlub0pz6LCD55SoamF2YeaWueazleS4jeiDveS8oOWFpW51bGzlkoxLZXlUeXBlLCDlm6DmraTmj5Dkvpvku6XkuIvph43ovb3lh73mlbAKYGBga290bGluCmZ1biBzZXRQdWJsaWNLZXkoa2V5OiBCeXRlQXJyYXkpOiBUCmZ1biBzZXRQdWJsaWNLZXkoa2V5OiBTdHJpbmcpOiBUCmZ1biBzZXRQcml2YXRlS2V5KGtleTogQnl0ZUFycmF5KTogVApmdW4gc2V0UHJpdmF0ZUtleShrZXk6IFN0cmluZyk6IFQKCmZ1biBkZWNyeXB0KGRhdGE6IEFueSwgdXNlUHVibGljS2V5OiBCb29sZWFuPyA9IHRydWUpOiBCeXRlQXJyYXk/CmZ1biBkZWNyeXB0U3RyKGRhdGE6IEFueSwgdXNlUHVibGljS2V5OiBCb29sZWFuPyA9IHRydWUpOiBTdHJpbmc/CgpmdW4gZW5jcnlwdChkYXRhOiBBbnksIHVzZVB1YmxpY0tleTogQm9vbGVhbj8gPSB0cnVlKTogQnl0ZUFycmF5PwpmdW4gZW5jcnlwdEhleChkYXRhOiBBbnksIHVzZVB1YmxpY0tleTogQm9vbGVhbj8gPSB0cnVlKTogU3RyaW5nPwpmdW4gZW5jcnlwdEJhc2U2NChkYXRhOiBBbnksIHVzZVB1YmxpY0tleTogQm9vbGVhbj8gPSB0cnVlKTogU3RyaW5nPwpgYGA=
+https://github.com/gedoor/legado/pull/2880
+
+非对称加密一般只能知道其中一个密钥，而RhinoJs调用java方法不能传入null和KeyType, 因此提供以下重载函数
+```kotlin
+fun setPublicKey(key: ByteArray): T
+fun setPublicKey(key: String): T
+fun setPrivateKey(key: ByteArray): T
+fun setPrivateKey(key: String): T
+
+fun decrypt(data: Any, usePublicKey: Boolean? = true): ByteArray?
+fun decryptStr(data: Any, usePublicKey: Boolean? = true): String?
+
+fun encrypt(data: Any, usePublicKey: Boolean? = true): ByteArray?
+fun encryptHex(data: Any, usePublicKey: Boolean? = true): String?
+fun encryptBase64(data: Any, usePublicKey: Boolean? = true): String?
+```

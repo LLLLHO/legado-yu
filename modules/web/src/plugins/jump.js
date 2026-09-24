@@ -1,1 +1,186 @@
-Y29uc3QgZWFzZUluT3V0UXVhZCA9ICh0LCBiLCBjLCBkKSA9PiB7CiAgdCAvPSBkIC8gMgogIGlmICh0IDwgMSkgcmV0dXJuIChjIC8gMikgKiB0ICogdCArIGIKICB0LS0KICByZXR1cm4gKC1jIC8gMikgKiAodCAqICh0IC0gMikgLSAxKSArIGIKfQoKY29uc3QganVtcGVyID0gKCkgPT4gewogIC8vIHByaXZhdGUgdmFyaWFibGUgY2FjaGUKICAvLyBubyB2YXJpYWJsZXMgYXJlIGNyZWF0ZWQgZHVyaW5nIGEganVtcCwgcHJldmVudGluZyBtZW1vcnkgbGVha3MKCiAgbGV0IGNvbnRhaW5lciAvLyBjb250YWluZXIgZWxlbWVudCB0byBiZSBzY3JvbGxlZCAgICAgICAobm9kZSkKICBsZXQgZWxlbWVudCAvLyBlbGVtZW50IHRvIHNjcm9sbCB0byAgICAgICAgICAgICAgICAgICAobm9kZSkKCiAgbGV0IHN0YXJ0IC8vIHdoZXJlIHNjcm9sbCBzdGFydHMgICAgICAgICAgICAgICAgICAgIChweCkKICBsZXQgc3RvcCAvLyB3aGVyZSBzY3JvbGwgc3RvcHMgICAgICAgICAgICAgICAgICAgICAocHgpCgogIGxldCBvZmZzZXQgLy8gYWRqdXN0bWVudCBmcm9tIHRoZSBzdG9wIHBvc2l0aW9uICAgICAgKHB4KQogIGxldCBlYXNpbmcgLy8gZWFzaW5nIGZ1bmN0aW9uICAgICAgICAgICAgICAgICAgICAgICAgKGZ1bmN0aW9uKQogIGxldCBhMTF5IC8vIGFjY2Vzc2liaWxpdHkgc3VwcG9ydCBmbGFnICAgICAgICAgICAgIChib29sZWFuKQoKICBsZXQgZGlzdGFuY2UgLy8gZGlzdGFuY2Ugb2Ygc2Nyb2xsICAgICAgICAgICAgICAgICAgICAgKHB4KQogIGxldCBkdXJhdGlvbiAvLyBzY3JvbGwgZHVyYXRpb24gICAgICAgICAgICAgICAgICAgICAgICAobXMpCgogIGxldCB0aW1lU3RhcnQgLy8gdGltZSBzY3JvbGwgc3RhcnRlZCAgICAgICAgICAgICAgICAgICAgKG1zKQogIGxldCB0aW1lRWxhcHNlZCAvLyB0aW1lIHNwZW50IHNjcm9sbGluZyB0aHVzIGZhciAgICAgICAgICAobXMpCgogIGxldCBuZXh0IC8vIG5leHQgc2Nyb2xsIHBvc2l0aW9uICAgICAgICAgICAgICAgICAgIChweCkKCiAgbGV0IGNhbGxiYWNrIC8vIHRvIGNhbGwgd2hlbiBkb25lIHNjcm9sbGluZyAgICAgICAgICAgIChmdW5jdGlvbikKCiAgLy8gc2Nyb2xsIHBvc2l0aW9uIGhlbHBlcgoKICBmdW5jdGlvbiBsb2NhdGlvbigpIHsKICAgIGxldCB0b3AgPSBjb250YWluZXIuc2Nyb2xsVG9wIHx8IGNvbnRhaW5lci5zY3JvbGxZIHx8IGNvbnRhaW5lci5wYWdlWU9mZnNldAogICAgdG9wID0gdHlwZW9mIHRvcCA9PT0gJ3VuZGVmaW5lZCcgPyAwIDogdG9wCiAgICByZXR1cm4gdG9wCiAgfQoKICAvLyBlbGVtZW50IG9mZnNldCBoZWxwZXIKCiAgZnVuY3Rpb24gdG9wKGVsZW1lbnQpIHsKICAgIGNvbnN0IGVsZW1lbnRUb3AgPSBlbGVtZW50LmdldEJvdW5kaW5nQ2xpZW50UmVjdCgpLnRvcAogICAgY29uc3QgY29udGFpbmVyVG9wID0gY29udGFpbmVyLmdldEJvdW5kaW5nQ2xpZW50UmVjdAogICAgICA/IGNvbnRhaW5lci5nZXRCb3VuZGluZ0NsaWVudFJlY3QoKS50b3AKICAgICAgOiAwCgogICAgcmV0dXJuIGVsZW1lbnRUb3AgLSBjb250YWluZXJUb3AgKyBzdGFydAogIH0KCiAgLy8gc2Nyb2xsVG8gaGVscGVyCgogIGZ1bmN0aW9uIHNjcm9sbFRvKHRvcCkgewogICAgY29udGFpbmVyLnNjcm9sbFRvCiAgICAgID8gY29udGFpbmVyLnNjcm9sbFRvKDAsIHRvcCkgLy8gd2luZG93CiAgICAgIDogKGNvbnRhaW5lci5zY3JvbGxUb3AgPSB0b3ApIC8vIGN1c3RvbSBjb250YWluZXIKICB9CgogIC8vIHJBRiBsb29wIGhlbHBlcgoKICBmdW5jdGlvbiBsb29wKHRpbWVDdXJyZW50KSB7CiAgICAvLyBzdG9yZSB0aW1lIHNjcm9sbCBzdGFydGVkLCBpZiBub3Qgc3RhcnRlZCBhbHJlYWR5CiAgICBpZiAoIXRpbWVTdGFydCkgewogICAgICB0aW1lU3RhcnQgPSB0aW1lQ3VycmVudAogICAgfQoKICAgIC8vIGRldGVybWluZSB0aW1lIHNwZW50IHNjcm9sbGluZyBzbyBmYXIKICAgIHRpbWVFbGFwc2VkID0gdGltZUN1cnJlbnQgLSB0aW1lU3RhcnQKCiAgICAvLyBjYWxjdWxhdGUgbmV4dCBzY3JvbGwgcG9zaXRpb24KICAgIG5leHQgPSBlYXNpbmcodGltZUVsYXBzZWQsIHN0YXJ0LCBkaXN0YW5jZSwgZHVyYXRpb24pCgogICAgLy8gc2Nyb2xsIHRvIGl0CiAgICBzY3JvbGxUbyhuZXh0KQoKICAgIC8vIGNoZWNrIHByb2dyZXNzCiAgICB0aW1lRWxhcHNlZCA8IGR1cmF0aW9uCiAgICAgID8gcmVxdWVzdEFuaW1hdGlvbkZyYW1lKGxvb3ApIC8vIGNvbnRpbnVlIHNjcm9sbCBsb29wCiAgICAgIDogZG9uZSgpIC8vIHNjcm9sbGluZyBpcyBkb25lCiAgfQoKICAvLyBzY3JvbGwgZmluaXNoZWQgaGVscGVyCgogIGZ1bmN0aW9uIGRvbmUoKSB7CiAgICAvLyBhY2NvdW50IGZvciByQUYgdGltZSByb3VuZGluZyBpbmFjY3VyYWNpZXMKICAgIHNjcm9sbFRvKHN0YXJ0ICsgZGlzdGFuY2UpCgogICAgLy8gaWYgc2Nyb2xsaW5nIHRvIGFuIGVsZW1lbnQsIGFuZCBhY2Nlc3NpYmlsaXR5IGlzIGVuYWJsZWQKICAgIGlmIChlbGVtZW50ICYmIGExMXkpIHsKICAgICAgLy8gYWRkIHRhYmluZGV4IGluZGljYXRpbmcgcHJvZ3JhbW1hdGljIGZvY3VzCiAgICAgIGVsZW1lbnQuc2V0QXR0cmlidXRlKCd0YWJpbmRleCcsICctMScpCgogICAgICAvLyBmb2N1cyB0aGUgZWxlbWVudAogICAgICBlbGVtZW50LmZvY3VzKCkKICAgIH0KCiAgICAvLyBpZiBpdCBleGlzdHMsIGZpcmUgdGhlIGNhbGxiYWNrCiAgICBpZiAodHlwZW9mIGNhbGxiYWNrID09PSAnZnVuY3Rpb24nKSB7CiAgICAgIGNhbGxiYWNrKCkKICAgIH0KCiAgICAvLyByZXNldCB0aW1lIGZvciBuZXh0IGp1bXAKICAgIHRpbWVTdGFydCA9IGZhbHNlCiAgfQoKICAvLyBBUEkKCiAgZnVuY3Rpb24ganVtcCh0YXJnZXQsIG9wdGlvbnMgPSB7fSkgewogICAgLy8gcmVzb2x2ZSBvcHRpb25zLCBvciB1c2UgZGVmYXVsdHMKICAgIGR1cmF0aW9uID0gb3B0aW9ucy5kdXJhdGlvbiB8fCAxMDAwCiAgICBvZmZzZXQgPSBvcHRpb25zLm9mZnNldCB8fCAwCiAgICBjYWxsYmFjayA9IG9wdGlvbnMuY2FsbGJhY2sgLy8gInVuZGVmaW5lZCIgaXMgYSBzdWl0YWJsZSBkZWZhdWx0LCBhbmQgd29uJ3QgYmUgY2FsbGVkCiAgICBlYXNpbmcgPSBvcHRpb25zLmVhc2luZyB8fCBlYXNlSW5PdXRRdWFkCiAgICBhMTF5ID0gb3B0aW9ucy5hMTF5IHx8IGZhbHNlCgogICAgLy8gcmVzb2x2ZSBjb250YWluZXIKICAgIHN3aXRjaCAodHlwZW9mIG9wdGlvbnMuY29udGFpbmVyKSB7CiAgICAgIGNhc2UgJ29iamVjdCc6CiAgICAgICAgLy8gd2UgYXNzdW1lIGNvbnRhaW5lciBpcyBhbiBIVE1MIGVsZW1lbnQgKE5vZGUpCiAgICAgICAgY29udGFpbmVyID0gb3B0aW9ucy5jb250YWluZXIKICAgICAgICBicmVhawoKICAgICAgY2FzZSAnc3RyaW5nJzoKICAgICAgICBjb250YWluZXIgPSBkb2N1bWVudC5xdWVyeVNlbGVjdG9yKG9wdGlvbnMuY29udGFpbmVyKQogICAgICAgIGJyZWFrCgogICAgICBkZWZhdWx0OgogICAgICAgIGNvbnRhaW5lciA9IHdpbmRvdwogICAgfQoKICAgIC8vIGNhY2hlIHN0YXJ0aW5nIHBvc2l0aW9uCiAgICBzdGFydCA9IGxvY2F0aW9uKCkKCiAgICAvLyByZXNvbHZlIHRhcmdldAogICAgc3dpdGNoICh0eXBlb2YgdGFyZ2V0KSB7CiAgICAgIC8vIHNjcm9sbCBmcm9tIGN1cnJlbnQgcG9zaXRpb24KICAgICAgY2FzZSAnbnVtYmVyJzoKICAgICAgICBlbGVtZW50ID0gdW5kZWZpbmVkIC8vIG5vIGVsZW1lbnQgdG8gc2Nyb2xsIHRvCiAgICAgICAgYTExeSA9IGZhbHNlIC8vIG1ha2Ugc3VyZSBhY2Nlc3NpYmlsaXR5IGlzIG9mZgogICAgICAgIHN0b3AgPSBzdGFydCArIHRhcmdldAogICAgICAgIGJyZWFrCgogICAgICAvLyBzY3JvbGwgdG8gZWxlbWVudCAobm9kZSkKICAgICAgLy8gYm91bmRpbmcgcmVjdCBpcyByZWxhdGl2ZSB0byB0aGUgdmlld3BvcnQKICAgICAgY2FzZSAnb2JqZWN0JzoKICAgICAgICBlbGVtZW50ID0gdGFyZ2V0CiAgICAgICAgc3RvcCA9IHRvcChlbGVtZW50KQogICAgICAgIGJyZWFrCgogICAgICAvLyBzY3JvbGwgdG8gZWxlbWVudCAoc2VsZWN0b3IpCiAgICAgIC8vIGJvdW5kaW5nIHJlY3QgaXMgcmVsYXRpdmUgdG8gdGhlIHZpZXdwb3J0CiAgICAgIGNhc2UgJ3N0cmluZyc6CiAgICAgICAgZWxlbWVudCA9IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IodGFyZ2V0KQogICAgICAgIHN0b3AgPSB0b3AoZWxlbWVudCkKICAgICAgICBicmVhawogICAgfQoKICAgIC8vIHJlc29sdmUgc2Nyb2xsIGRpc3RhbmNlLCBhY2NvdW50aW5nIGZvciBvZmZzZXQKICAgIGRpc3RhbmNlID0gc3RvcCAtIHN0YXJ0ICsgb2Zmc2V0CgogICAgLy8gcmVzb2x2ZSBkdXJhdGlvbgogICAgc3dpdGNoICh0eXBlb2Ygb3B0aW9ucy5kdXJhdGlvbikgewogICAgICAvLyBudW1iZXIgaW4gbXMKICAgICAgY2FzZSAnbnVtYmVyJzoKICAgICAgICBkdXJhdGlvbiA9IG9wdGlvbnMuZHVyYXRpb24KICAgICAgICBicmVhawoKICAgICAgLy8gZnVuY3Rpb24gcGFzc2VkIHRoZSBkaXN0YW5jZSBvZiB0aGUgc2Nyb2xsCiAgICAgIGNhc2UgJ2Z1bmN0aW9uJzoKICAgICAgICBkdXJhdGlvbiA9IG9wdGlvbnMuZHVyYXRpb24oZGlzdGFuY2UpCiAgICAgICAgYnJlYWsKICAgIH0KCiAgICAvLyBzdGFydCB0aGUgbG9vcAogICAgcmVxdWVzdEFuaW1hdGlvbkZyYW1lKGxvb3ApCiAgfQoKICAvLyBleHBvc2Ugb25seSB0aGUganVtcCBtZXRob2QKICByZXR1cm4ganVtcAp9CgovLyBleHBvcnQgc2luZ2xldG9uCgpjb25zdCBzaW5nbGV0b24gPSBqdW1wZXIoKQoKZXhwb3J0IGRlZmF1bHQgc2luZ2xldG9uCg==
+const easeInOutQuad = (t, b, c, d) => {
+  t /= d / 2
+  if (t < 1) return (c / 2) * t * t + b
+  t--
+  return (-c / 2) * (t * (t - 2) - 1) + b
+}
+
+const jumper = () => {
+  // private variable cache
+  // no variables are created during a jump, preventing memory leaks
+
+  let container // container element to be scrolled       (node)
+  let element // element to scroll to                   (node)
+
+  let start // where scroll starts                    (px)
+  let stop // where scroll stops                     (px)
+
+  let offset // adjustment from the stop position      (px)
+  let easing // easing function                        (function)
+  let a11y // accessibility support flag             (boolean)
+
+  let distance // distance of scroll                     (px)
+  let duration // scroll duration                        (ms)
+
+  let timeStart // time scroll started                    (ms)
+  let timeElapsed // time spent scrolling thus far          (ms)
+
+  let next // next scroll position                   (px)
+
+  let callback // to call when done scrolling            (function)
+
+  // scroll position helper
+
+  function location() {
+    let top = container.scrollTop || container.scrollY || container.pageYOffset
+    top = typeof top === 'undefined' ? 0 : top
+    return top
+  }
+
+  // element offset helper
+
+  function top(element) {
+    const elementTop = element.getBoundingClientRect().top
+    const containerTop = container.getBoundingClientRect
+      ? container.getBoundingClientRect().top
+      : 0
+
+    return elementTop - containerTop + start
+  }
+
+  // scrollTo helper
+
+  function scrollTo(top) {
+    container.scrollTo
+      ? container.scrollTo(0, top) // window
+      : (container.scrollTop = top) // custom container
+  }
+
+  // rAF loop helper
+
+  function loop(timeCurrent) {
+    // store time scroll started, if not started already
+    if (!timeStart) {
+      timeStart = timeCurrent
+    }
+
+    // determine time spent scrolling so far
+    timeElapsed = timeCurrent - timeStart
+
+    // calculate next scroll position
+    next = easing(timeElapsed, start, distance, duration)
+
+    // scroll to it
+    scrollTo(next)
+
+    // check progress
+    timeElapsed < duration
+      ? requestAnimationFrame(loop) // continue scroll loop
+      : done() // scrolling is done
+  }
+
+  // scroll finished helper
+
+  function done() {
+    // account for rAF time rounding inaccuracies
+    scrollTo(start + distance)
+
+    // if scrolling to an element, and accessibility is enabled
+    if (element && a11y) {
+      // add tabindex indicating programmatic focus
+      element.setAttribute('tabindex', '-1')
+
+      // focus the element
+      element.focus()
+    }
+
+    // if it exists, fire the callback
+    if (typeof callback === 'function') {
+      callback()
+    }
+
+    // reset time for next jump
+    timeStart = false
+  }
+
+  // API
+
+  function jump(target, options = {}) {
+    // resolve options, or use defaults
+    duration = options.duration || 1000
+    offset = options.offset || 0
+    callback = options.callback // "undefined" is a suitable default, and won't be called
+    easing = options.easing || easeInOutQuad
+    a11y = options.a11y || false
+
+    // resolve container
+    switch (typeof options.container) {
+      case 'object':
+        // we assume container is an HTML element (Node)
+        container = options.container
+        break
+
+      case 'string':
+        container = document.querySelector(options.container)
+        break
+
+      default:
+        container = window
+    }
+
+    // cache starting position
+    start = location()
+
+    // resolve target
+    switch (typeof target) {
+      // scroll from current position
+      case 'number':
+        element = undefined // no element to scroll to
+        a11y = false // make sure accessibility is off
+        stop = start + target
+        break
+
+      // scroll to element (node)
+      // bounding rect is relative to the viewport
+      case 'object':
+        element = target
+        stop = top(element)
+        break
+
+      // scroll to element (selector)
+      // bounding rect is relative to the viewport
+      case 'string':
+        element = document.querySelector(target)
+        stop = top(element)
+        break
+    }
+
+    // resolve scroll distance, accounting for offset
+    distance = stop - start + offset
+
+    // resolve duration
+    switch (typeof options.duration) {
+      // number in ms
+      case 'number':
+        duration = options.duration
+        break
+
+      // function passed the distance of the scroll
+      case 'function':
+        duration = options.duration(distance)
+        break
+    }
+
+    // start the loop
+    requestAnimationFrame(loop)
+  }
+
+  // expose only the jump method
+  return jump
+}
+
+// export singleton
+
+const singleton = jumper()
+
+export default singleton

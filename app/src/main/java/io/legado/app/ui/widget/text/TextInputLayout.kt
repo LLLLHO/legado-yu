@@ -1,1 +1,18 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGNvbS5nb29nbGUuYW5kcm9pZC5tYXRlcmlhbC50ZXh0ZmllbGQuVGV4dElucHV0TGF5b3V0CmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5TZWxlY3RvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuVGhlbWVTdG9yZQoKY2xhc3MgVGV4dElucHV0TGF5b3V0KGNvbnRleHQ6IENvbnRleHQsIGF0dHJzOiBBdHRyaWJ1dGVTZXQ/KSA6IFRleHRJbnB1dExheW91dChjb250ZXh0LCBhdHRycykgewoKICAgIGluaXQgewogICAgICAgIGlmICghaXNJbkVkaXRNb2RlKSB7CiAgICAgICAgICAgIGRlZmF1bHRIaW50VGV4dENvbG9yID0KICAgICAgICAgICAgICAgIFNlbGVjdG9yLmNvbG9yQnVpbGQoKS5zZXREZWZhdWx0Q29sb3IoVGhlbWVTdG9yZS5hY2NlbnRDb2xvcihjb250ZXh0KSkuY3JlYXRlKCkKICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.ui.widget.text
+
+import android.content.Context
+import android.util.AttributeSet
+import com.google.android.material.textfield.TextInputLayout
+import io.legado.app.lib.theme.Selector
+import io.legado.app.lib.theme.ThemeStore
+
+class TextInputLayout(context: Context, attrs: AttributeSet?) : TextInputLayout(context, attrs) {
+
+    init {
+        if (!isInEditMode) {
+            defaultHintTextColor =
+                Selector.colorBuild().setDefaultColor(ThemeStore.accentColor(context)).create()
+        }
+    }
+
+}

@@ -1,1 +1,26 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4uZXhwbG9yZQoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVZpZXdNb2RlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va1NvdXJjZVBhcnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuU291cmNlQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuc291cmNlLlNvdXJjZUhlbHAKCmNsYXNzIEV4cGxvcmVWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKCiAgICBmdW4gdG9wU291cmNlKGJvb2tTb3VyY2U6IEJvb2tTb3VyY2VQYXJ0KSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBtaW5YaCA9IGFwcERiLmJvb2tTb3VyY2VEYW8ubWluT3JkZXIKICAgICAgICAgICAgYm9va1NvdXJjZS5jdXN0b21PcmRlciA9IG1pblhoIC0gMQogICAgICAgICAgICBhcHBEYi5ib29rU291cmNlRGFvLnVwT3JkZXIoYm9va1NvdXJjZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRlbGV0ZVNvdXJjZShzb3VyY2U6IEJvb2tTb3VyY2VQYXJ0KSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIFNvdXJjZUhlbHAuZGVsZXRlQm9va1NvdXJjZShzb3VyY2UuYm9va1NvdXJjZVVybCkKICAgICAgICB9CiAgICB9Cgp9
+package io.legado.app.ui.main.explore
+
+import android.app.Application
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BookSourcePart
+import io.legado.app.help.config.SourceConfig
+import io.legado.app.help.source.SourceHelp
+
+class ExploreViewModel(application: Application) : BaseViewModel(application) {
+
+    fun topSource(bookSource: BookSourcePart) {
+        execute {
+            val minXh = appDb.bookSourceDao.minOrder
+            bookSource.customOrder = minXh - 1
+            appDb.bookSourceDao.upOrder(bookSource)
+        }
+    }
+
+    fun deleteSource(source: BookSourcePart) {
+        execute {
+            SourceHelp.deleteBookSource(source.bookSourceUrl)
+        }
+    }
+
+}

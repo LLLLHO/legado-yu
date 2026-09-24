@@ -1,1 +1,145 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBhbmRyb2lkLnNwZWVjaC50dHMuVGV4dFRvU3BlZWNoCmltcG9ydCBhbmRyb2lkLnNwZWVjaC50dHMuVXR0ZXJhbmNlUHJvZ3Jlc3NMaXN0ZW5lcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5idWlsZE1haW5IYW5kbGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNwbGl0Tm90QmxhbmsKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKCmNsYXNzIFRUUyB7CgogICAgcHJpdmF0ZSB2YWwgaGFuZGxlciBieSBsYXp5IHsgYnVpbGRNYWluSGFuZGxlcigpIH0KCiAgICBwcml2YXRlIHZhbCB0YWcgPSAibGVnYWRvX3R0cyIKCiAgICBwcml2YXRlIHZhbCBjbGVhclR0c1J1bm5hYmxlID0gUnVubmFibGUgeyBjbGVhclR0cygpIH0KCiAgICBwcml2YXRlIHZhciBzcGVha1N0YXRlTGlzdGVuZXI6IFNwZWFrU3RhdGVMaXN0ZW5lcj8gPSBudWxsCgogICAgcHJpdmF0ZSB2YXIgdGV4dFRvU3BlZWNoOiBUZXh0VG9TcGVlY2g/ID0gbnVsbAoKICAgIHByaXZhdGUgdmFyIHRleHQ6IFN0cmluZz8gPSBudWxsCgogICAgcHJpdmF0ZSB2YXIgb25Jbml0ID0gZmFsc2UKCiAgICBwcml2YXRlIHZhbCBpbml0TGlzdGVuZXIgYnkgbGF6eSB7CiAgICAgICAgSW5pdExpc3RlbmVyKCkKICAgIH0KCiAgICBwcml2YXRlIHZhbCB1dHRlcmFuY2VMaXN0ZW5lciBieSBsYXp5IHsKICAgICAgICBUVFNVdHRlcmFuY2VMaXN0ZW5lcigpCiAgICB9CgogICAgdmFsIGlzU3BlYWtpbmc6IEJvb2xlYW4KICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIHJldHVybiB0ZXh0VG9TcGVlY2g/LmlzU3BlYWtpbmcgPzogZmFsc2UKICAgICAgICB9CgogICAgQFN1cHByZXNzKCJ1bnVzZWQiKQogICAgZnVuIHNldFNwZWFrU3RhdGVMaXN0ZW5lcihzcGVha1N0YXRlTGlzdGVuZXI6IFNwZWFrU3RhdGVMaXN0ZW5lcikgewogICAgICAgIHRoaXMuc3BlYWtTdGF0ZUxpc3RlbmVyID0gc3BlYWtTdGF0ZUxpc3RlbmVyCiAgICB9CgogICAgQFN1cHByZXNzKCJ1bnVzZWQiKQogICAgZnVuIHJlbW92ZVNwZWFrU3RhdGVMaXN0ZW5lcigpIHsKICAgICAgICBzcGVha1N0YXRlTGlzdGVuZXIgPSBudWxsCiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIHNwZWFrKHRleHQ6IFN0cmluZykgewogICAgICAgIGhhbmRsZXIucmVtb3ZlQ2FsbGJhY2tzKGNsZWFyVHRzUnVubmFibGUpCiAgICAgICAgdGhpcy50ZXh0ID0gdGV4dAogICAgICAgIGlmIChvbkluaXQpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlmICh0ZXh0VG9TcGVlY2ggPT0gbnVsbCkgewogICAgICAgICAgICBvbkluaXQgPSB0cnVlCiAgICAgICAgICAgIHRleHRUb1NwZWVjaCA9IFRleHRUb1NwZWVjaChhcHBDdHgsIGluaXRMaXN0ZW5lcikKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBhZGRUZXh0VG9TcGVha0xpc3QoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc3RvcCgpIHsKICAgICAgICB0ZXh0VG9TcGVlY2g/LnN0b3AoKQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBjbGVhclR0cygpIHsKICAgICAgICB0ZXh0VG9TcGVlY2g/LmxldCB7IHR0cyAtPgogICAgICAgICAgICB0dHMuc3RvcCgpCiAgICAgICAgICAgIHR0cy5zaHV0ZG93bigpCiAgICAgICAgfQogICAgICAgIHRleHRUb1NwZWVjaCA9IG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhZGRUZXh0VG9TcGVha0xpc3QoKSB7CiAgICAgICAgdmFsIHR0cyA9IHRleHRUb1NwZWVjaCA/OiByZXR1cm4KICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB2YXIgcmVzdWx0ID0gdHRzLnNwZWFrKCIiLCBUZXh0VG9TcGVlY2guUVVFVUVfRkxVU0gsIG51bGwsIG51bGwpCiAgICAgICAgICAgIGlmIChyZXN1bHQgPT0gVGV4dFRvU3BlZWNoLkVSUk9SKSB7CiAgICAgICAgICAgICAgICBjbGVhclR0cygpCiAgICAgICAgICAgICAgICB0ZXh0VG9TcGVlY2ggPSBUZXh0VG9TcGVlY2goYXBwQ3R4LCBpbml0TGlzdGVuZXIpCiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQogICAgICAgICAgICB0ZXh0Py5zcGxpdE5vdEJsYW5rKCJcbiIpPy5mb3JFYWNoSW5kZXhlZCB7IGksIHMgLT4KICAgICAgICAgICAgICAgIHJlc3VsdCA9IHR0cy5zcGVhayhzLCBUZXh0VG9TcGVlY2guUVVFVUVfQURELCBudWxsLCB0YWcgKyBpKQogICAgICAgICAgICAgICAgaWYgKHJlc3VsdCA9PSBUZXh0VG9TcGVlY2guRVJST1IpIHsKICAgICAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCJ0dHPmnJfor7vlh7rplJk6JHRleHQiKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICBBcHBMb2cucHV0KCJ0dHPmnJfor7vlh7rplJkiLCBpdCkKICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaShpdC5sb2NhbGl6ZWRNZXNzYWdlKQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOWIneWni+WMluebkeWQrAogICAgICovCiAgICBwcml2YXRlIGlubmVyIGNsYXNzIEluaXRMaXN0ZW5lciA6IFRleHRUb1NwZWVjaC5PbkluaXRMaXN0ZW5lciB7CgogICAgICAgIG92ZXJyaWRlIGZ1biBvbkluaXQoc3RhdHVzOiBJbnQpIHsKICAgICAgICAgICAgaWYgKHN0YXR1cyA9PSBUZXh0VG9TcGVlY2guU1VDQ0VTUykgewogICAgICAgICAgICAgICAgdGV4dFRvU3BlZWNoPy5zZXRPblV0dGVyYW5jZVByb2dyZXNzTGlzdGVuZXIodXR0ZXJhbmNlTGlzdGVuZXIpCiAgICAgICAgICAgICAgICBhZGRUZXh0VG9TcGVha0xpc3QoKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaShSLnN0cmluZy50dHNfaW5pdF9mYWlsZWQpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgb25Jbml0ID0gZmFsc2UKICAgICAgICB9CgogICAgfQoKICAgIC8qKgogICAgICog5pyX6K+755uR5ZCsCiAgICAgKi8KICAgIHByaXZhdGUgaW5uZXIgY2xhc3MgVFRTVXR0ZXJhbmNlTGlzdGVuZXIgOiBVdHRlcmFuY2VQcm9ncmVzc0xpc3RlbmVyKCkgewoKICAgICAgICBvdmVycmlkZSBmdW4gb25TdGFydCh1dHRlcmFuY2VJZDogU3RyaW5nPykgewogICAgICAgICAgICAvL+W8gOWni+acl+ivu+WPlua2iOmHiuaUvui1hOa6kOS7u+WKoQogICAgICAgICAgICBoYW5kbGVyLnJlbW92ZUNhbGxiYWNrcyhjbGVhclR0c1J1bm5hYmxlKQogICAgICAgICAgICBzcGVha1N0YXRlTGlzdGVuZXI/Lm9uU3RhcnQoKQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRG9uZSh1dHRlcmFuY2VJZDogU3RyaW5nPykgewogICAgICAgICAgICAvL+S4gOWIhumSn+ayoeacieacl+ivu+mHiuaUvui1hOa6kAogICAgICAgICAgICBoYW5kbGVyLnBvc3REZWxheWVkKGNsZWFyVHRzUnVubmFibGUsIDYwMDAwTCkKICAgICAgICAgICAgc3BlYWtTdGF0ZUxpc3RlbmVyPy5vbkRvbmUoKQogICAgICAgIH0KCiAgICAgICAgQERlcHJlY2F0ZWQoIkRlcHJlY2F0ZWQgaW4gSmF2YSIpCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRXJyb3IodXR0ZXJhbmNlSWQ6IFN0cmluZz8pIHsKICAgICAgICAgICAgLy9EZXByZWNhdGVkCiAgICAgICAgfQoKICAgIH0KCiAgICBpbnRlcmZhY2UgU3BlYWtTdGF0ZUxpc3RlbmVyIHsKICAgICAgICBmdW4gb25TdGFydCgpCiAgICAgICAgZnVuIG9uRG9uZSgpCiAgICB9Cn0=
+package io.legado.app.help
+
+import android.speech.tts.TextToSpeech
+import android.speech.tts.UtteranceProgressListener
+import io.legado.app.R
+import io.legado.app.constant.AppLog
+import io.legado.app.utils.buildMainHandler
+import io.legado.app.utils.splitNotBlank
+import io.legado.app.utils.toastOnUi
+import splitties.init.appCtx
+
+class TTS {
+
+    private val handler by lazy { buildMainHandler() }
+
+    private val tag = "legado_tts"
+
+    private val clearTtsRunnable = Runnable { clearTts() }
+
+    private var speakStateListener: SpeakStateListener? = null
+
+    private var textToSpeech: TextToSpeech? = null
+
+    private var text: String? = null
+
+    private var onInit = false
+
+    private val initListener by lazy {
+        InitListener()
+    }
+
+    private val utteranceListener by lazy {
+        TTSUtteranceListener()
+    }
+
+    val isSpeaking: Boolean
+        get() {
+            return textToSpeech?.isSpeaking ?: false
+        }
+
+    @Suppress("unused")
+    fun setSpeakStateListener(speakStateListener: SpeakStateListener) {
+        this.speakStateListener = speakStateListener
+    }
+
+    @Suppress("unused")
+    fun removeSpeakStateListener() {
+        speakStateListener = null
+    }
+
+    @Synchronized
+    fun speak(text: String) {
+        handler.removeCallbacks(clearTtsRunnable)
+        this.text = text
+        if (onInit) {
+            return
+        }
+        if (textToSpeech == null) {
+            onInit = true
+            textToSpeech = TextToSpeech(appCtx, initListener)
+        } else {
+            addTextToSpeakList()
+        }
+    }
+
+    fun stop() {
+        textToSpeech?.stop()
+    }
+
+    @Synchronized
+    fun clearTts() {
+        textToSpeech?.let { tts ->
+            tts.stop()
+            tts.shutdown()
+        }
+        textToSpeech = null
+    }
+
+    private fun addTextToSpeakList() {
+        val tts = textToSpeech ?: return
+        kotlin.runCatching {
+            var result = tts.speak("", TextToSpeech.QUEUE_FLUSH, null, null)
+            if (result == TextToSpeech.ERROR) {
+                clearTts()
+                textToSpeech = TextToSpeech(appCtx, initListener)
+                return
+            }
+            text?.splitNotBlank("\n")?.forEachIndexed { i, s ->
+                result = tts.speak(s, TextToSpeech.QUEUE_ADD, null, tag + i)
+                if (result == TextToSpeech.ERROR) {
+                    AppLog.put("tts朗读出错:$text")
+                }
+            }
+        }.onFailure {
+            AppLog.put("tts朗读出错", it)
+            appCtx.toastOnUi(it.localizedMessage)
+        }
+    }
+
+    /**
+     * 初始化监听
+     */
+    private inner class InitListener : TextToSpeech.OnInitListener {
+
+        override fun onInit(status: Int) {
+            if (status == TextToSpeech.SUCCESS) {
+                textToSpeech?.setOnUtteranceProgressListener(utteranceListener)
+                addTextToSpeakList()
+            } else {
+                appCtx.toastOnUi(R.string.tts_init_failed)
+            }
+            onInit = false
+        }
+
+    }
+
+    /**
+     * 朗读监听
+     */
+    private inner class TTSUtteranceListener : UtteranceProgressListener() {
+
+        override fun onStart(utteranceId: String?) {
+            //开始朗读取消释放资源任务
+            handler.removeCallbacks(clearTtsRunnable)
+            speakStateListener?.onStart()
+        }
+
+        override fun onDone(utteranceId: String?) {
+            //一分钟没有朗读释放资源
+            handler.postDelayed(clearTtsRunnable, 60000L)
+            speakStateListener?.onDone()
+        }
+
+        @Deprecated("Deprecated in Java")
+        override fun onError(utteranceId: String?) {
+            //Deprecated
+        }
+
+    }
+
+    interface SpeakStateListener {
+        fun onStart()
+        fun onDone()
+    }
+}

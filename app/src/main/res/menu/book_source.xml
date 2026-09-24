@@ -1,1 +1,147 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPG1lbnUgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgeG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iCiAgICB4bWxuczp0b29scz0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vdG9vbHMiPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9hY3Rpb25fc29ydCIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3NvcnQiCiAgICAgICAgYW5kcm9pZDppY29uPSJAZHJhd2FibGUvaWNfc29ydCIKICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJhbHdheXMiCiAgICAgICAgdG9vbHM6aWdub3JlPSJBbHdheXNTaG93QWN0aW9uIj4KCiAgICAgICAgPG1lbnU+CgogICAgICAgICAgICA8aXRlbQogICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X3NvcnRfZGVzYyIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6Y2hlY2thYmxlPSJ0cnVlIgogICAgICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9zb3J0X2Rlc2MiIC8+CgogICAgICAgICAgICA8Z3JvdXAKICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9ncm91cF9zb3J0IgogICAgICAgICAgICAgICAgYW5kcm9pZDpjaGVja2FibGVCZWhhdmlvcj0ic2luZ2xlIj4KCiAgICAgICAgICAgICAgICA8aXRlbQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9zb3J0X21hbnVhbCIKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmNoZWNrYWJsZT0idHJ1ZSIKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmNoZWNrZWQ9InRydWUiCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9zb3J0X21hbnVhbCIgLz4KCiAgICAgICAgICAgICAgICA8aXRlbQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9zb3J0X2F1dG8iCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDpjaGVja2FibGU9InRydWUiCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9zb3J0X2F1dG8iIC8+CgogICAgICAgICAgICAgICAgPGl0ZW0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfc29ydF9uYW1lIgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6Y2hlY2thYmxlPSJ0cnVlIgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvc29ydF9ieV9uYW1lIiAvPgoKICAgICAgICAgICAgICAgIDxpdGVtCiAgICAgICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X3NvcnRfdXJsIgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6Y2hlY2thYmxlPSJ0cnVlIgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvc29ydF9ieV91cmwiIC8+CgogICAgICAgICAgICAgICAgPGl0ZW0KICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfc29ydF90aW1lIgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6Y2hlY2thYmxlPSJ0cnVlIgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvc29ydF9ieV9sYXN0VXBkYXRlVGltZSIgLz4KCiAgICAgICAgICAgICAgICA8aXRlbQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9zb3J0X3Jlc3BvbmRUaW1lIgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6Y2hlY2thYmxlPSJ0cnVlIgogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvc29ydF9ieV9yZXNwb25kVGltZSIgLz4KCiAgICAgICAgICAgICAgICA8aXRlbQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9zb3J0X2VuYWJsZSIKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOmNoZWNrYWJsZT0idHJ1ZSIKICAgICAgICAgICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2lzX2VuYWJsZWQiIC8+CgogICAgICAgICAgICA8L2dyb3VwPgoKICAgICAgICA8L21lbnU+CgogICAgPC9pdGVtPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2dyb3VwIgogICAgICAgIGFuZHJvaWQ6aWNvbj0iQGRyYXdhYmxlL2ljX2dyb3VwcyIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL21lbnVfYWN0aW9uX2dyb3VwIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249ImFsd2F5cyIKICAgICAgICB0b29sczppZ25vcmU9IkFsd2F5c1Nob3dBY3Rpb24iPgoKICAgICAgICA8bWVudT4KCiAgICAgICAgICAgIDxpdGVtCiAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZ3JvdXBfbWFuYWdlIgogICAgICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9ncm91cF9tYW5hZ2UiIC8+CgogICAgICAgICAgICA8aXRlbQogICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2VuYWJsZWRfZ3JvdXAiCiAgICAgICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2VuYWJsZWQiIC8+CgogICAgICAgICAgICA8aXRlbQogICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2Rpc2FibGVkX2dyb3VwIgogICAgICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9kaXNhYmxlZCIgLz4KCiAgICAgICAgICAgIDxpdGVtCiAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZ3JvdXBfbG9naW4iCiAgICAgICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL25lZWRfbG9naW4iIC8+CgogICAgICAgICAgICA8aXRlbQogICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2dyb3VwX251bGwiCiAgICAgICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL25vX2dyb3VwIiAvPgoKICAgICAgICAgICAgPGl0ZW0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9lbmFibGVkX2V4cGxvcmVfZ3JvdXAiCiAgICAgICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2VuYWJsZWRfZXhwbG9yZSIgLz4KCiAgICAgICAgICAgIDxpdGVtCiAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZGlzYWJsZWRfZXhwbG9yZV9ncm91cCIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvZGlzYWJsZWRfZXhwbG9yZSIgLz4KCiAgICAgICAgICAgIDxncm91cCBhbmRyb2lkOmlkPSJAK2lkL3NvdXJjZV9ncm91cCI+CgogICAgICAgICAgICA8L2dyb3VwPgoKICAgICAgICA8L21lbnU+CgogICAgPC9pdGVtPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2FkZF9ib29rX3NvdXJjZSIKICAgICAgICBhbmRyb2lkOmljb249IkBkcmF3YWJsZS9pY19hZGQiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9hZGRfYm9va19zb3VyY2UiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfaW1wb3J0X2xvY2FsIgogICAgICAgIGFuZHJvaWQ6aWNvbj0iQGRyYXdhYmxlL2ljX2ltcG9ydCIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2ltcG9ydF9sb2NhbCIKICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJuZXZlciIgLz4KCiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9pbXBvcnRfb25MaW5lIgogICAgICAgIGFuZHJvaWQ6aWNvbj0iQGRyYXdhYmxlL2ljX2ltcG9ydCIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2ltcG9ydF9vbl9saW5lIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIiAvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2ltcG9ydF9xciIKICAgICAgICBhbmRyb2lkOmljb249IkBkcmF3YWJsZS9pY19pbXBvcnQiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9pbXBvcnRfYnlfcXJfY29kZSIKICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJuZXZlciIgLz4KCiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9ncm91cF9zb3VyY2VzX2J5X2RvbWFpbiIKICAgICAgICBhbmRyb2lkOmNoZWNrYWJsZT0idHJ1ZSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2dyb3VwX3NvdXJjZXNfYnlfZG9tYWluIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIiAvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2hlbHAiCiAgICAgICAgYW5kcm9pZDppY29uPSJAZHJhd2FibGUvaWNfaGVscCIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2hlbHAiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+Cgo8L21lbnU+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <item
+        android:id="@+id/action_sort"
+        android:title="@string/sort"
+        android:icon="@drawable/ic_sort"
+        app:showAsAction="always"
+        tools:ignore="AlwaysShowAction">
+
+        <menu>
+
+            <item
+                android:id="@+id/menu_sort_desc"
+                android:checkable="true"
+                android:title="@string/sort_desc" />
+
+            <group
+                android:id="@+id/menu_group_sort"
+                android:checkableBehavior="single">
+
+                <item
+                    android:id="@+id/menu_sort_manual"
+                    android:checkable="true"
+                    android:checked="true"
+                    android:title="@string/sort_manual" />
+
+                <item
+                    android:id="@+id/menu_sort_auto"
+                    android:checkable="true"
+                    android:title="@string/sort_auto" />
+
+                <item
+                    android:id="@+id/menu_sort_name"
+                    android:checkable="true"
+                    android:title="@string/sort_by_name" />
+
+                <item
+                    android:id="@+id/menu_sort_url"
+                    android:checkable="true"
+                    android:title="@string/sort_by_url" />
+
+                <item
+                    android:id="@+id/menu_sort_time"
+                    android:checkable="true"
+                    android:title="@string/sort_by_lastUpdateTime" />
+
+                <item
+                    android:id="@+id/menu_sort_respondTime"
+                    android:checkable="true"
+                    android:title="@string/sort_by_respondTime" />
+
+                <item
+                    android:id="@+id/menu_sort_enable"
+                    android:checkable="true"
+                    android:title="@string/is_enabled" />
+
+            </group>
+
+        </menu>
+
+    </item>
+
+    <item
+        android:id="@+id/menu_group"
+        android:icon="@drawable/ic_groups"
+        android:title="@string/menu_action_group"
+        app:showAsAction="always"
+        tools:ignore="AlwaysShowAction">
+
+        <menu>
+
+            <item
+                android:id="@+id/menu_group_manage"
+                android:title="@string/group_manage" />
+
+            <item
+                android:id="@+id/menu_enabled_group"
+                android:title="@string/enabled" />
+
+            <item
+                android:id="@+id/menu_disabled_group"
+                android:title="@string/disabled" />
+
+            <item
+                android:id="@+id/menu_group_login"
+                android:title="@string/need_login" />
+
+            <item
+                android:id="@+id/menu_group_null"
+                android:title="@string/no_group" />
+
+            <item
+                android:id="@+id/menu_enabled_explore_group"
+                android:title="@string/enabled_explore" />
+
+            <item
+                android:id="@+id/menu_disabled_explore_group"
+                android:title="@string/disabled_explore" />
+
+            <group android:id="@+id/source_group">
+
+            </group>
+
+        </menu>
+
+    </item>
+
+    <item
+        android:id="@+id/menu_add_book_source"
+        android:icon="@drawable/ic_add"
+        android:title="@string/add_book_source"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_import_local"
+        android:icon="@drawable/ic_import"
+        android:title="@string/import_local"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_import_onLine"
+        android:icon="@drawable/ic_import"
+        android:title="@string/import_on_line"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_import_qr"
+        android:icon="@drawable/ic_import"
+        android:title="@string/import_by_qr_code"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_group_sources_by_domain"
+        android:checkable="true"
+        android:title="@string/group_sources_by_domain"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_help"
+        android:icon="@drawable/ic_help"
+        android:title="@string/help"
+        app:showAsAction="never" />
+
+</menu>

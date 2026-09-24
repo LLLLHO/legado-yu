@@ -1,1 +1,10 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EuZW50aXRpZXMKCmRhdGEgY2xhc3MgTWFuZ2FQYWdlKAogICAgb3ZlcnJpZGUgdmFsIGNoYXB0ZXJJbmRleDogSW50ID0gMCwvL+aAu+eroOiKguS9jee9rgogICAgdmFsIGNoYXB0ZXJTaXplOiBJbnQsLy/mgLvnq6DoioLmlbDph48KICAgIHZhbCBtSW1hZ2VVcmw6IFN0cmluZyA9ICIiLC8v5b2T5YmNVVJMCiAgICBvdmVycmlkZSB2YWwgaW5kZXg6IEludCA9IDAsLy/lvZPliY3nq6DoioLkvY3nva4KICAgIHZhciBpbWFnZUNvdW50OiBJbnQgPSAwLC8v5b2T5YmN56ug6IqC5YaF5a655oC75pWwCiAgICB2YWwgbUNoYXB0ZXJOYW1lOiBTdHJpbmcgPSAiIiwvL+eroOiKguWQjeensAopIDogQmFzZU1hbmdhUGFnZQo=
+package io.legado.app.ui.book.manga.entities
+
+data class MangaPage(
+    override val chapterIndex: Int = 0,//总章节位置
+    val chapterSize: Int,//总章节数量
+    val mImageUrl: String = "",//当前URL
+    override val index: Int = 0,//当前章节位置
+    var imageCount: Int = 0,//当前章节内容总数
+    val mChapterName: String = "",//章节名称
+) : BaseMangaPage

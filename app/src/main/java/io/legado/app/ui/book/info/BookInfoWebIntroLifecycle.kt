@@ -1,1 +1,32 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXcKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5EZWZhdWx0TGlmZWN5Y2xlT2JzZXJ2ZXIKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5MaWZlY3ljbGVPd25lcgoKLyoqIFBhdXNlcyB0aGlzIGRldGFpbCBwYWdlIHdpdGhvdXQgY2hhbmdpbmcgdGhlIHByb2Nlc3Mtd2lkZSBXZWJWaWV3IHRpbWVyIHN0YXRlLiAqLwppbnRlcm5hbCBjbGFzcyBCb29rSW5mb1dlYkludHJvTGlmZWN5Y2xlKAogICAgcHJpdmF0ZSB2YWwgd2ViVmlldzogV2ViVmlldywKICAgIHByaXZhdGUgdmFsIGNvbnRhaW5lcjogVmlld0dyb3VwLAogICAgcHJpdmF0ZSB2YWwgaGVpZ2h0U2NoZWR1bGVyOiBCb29rSW5mb1dlYkludHJvSGVpZ2h0U2NoZWR1bGVyLAogICAgcHJpdmF0ZSB2YWwgY3VycmVudFRva2VuOiAoKSAtPiBMb25nCikgOiBEZWZhdWx0TGlmZWN5Y2xlT2JzZXJ2ZXIgewogICAgcHJpdmF0ZSB2YXIgcmVzdW1lZDogQm9vbGVhbj8gPSBudWxsCiAgICB2YWwgaXNSZXN1bWVkOiBCb29sZWFuIGdldCgpID0gcmVzdW1lZCA9PSB0cnVlCgogICAgZnVuIHNldFJlc3VtZWQodmFsdWU6IEJvb2xlYW4pIHsKICAgICAgICBpZiAocmVzdW1lZCA9PSB2YWx1ZSkgcmV0dXJuCiAgICAgICAgcmVzdW1lZCA9IHZhbHVlCiAgICAgICAgaGVpZ2h0U2NoZWR1bGVyLnNldEVuYWJsZWQodmFsdWUpCiAgICAgICAgaWYgKHZhbHVlKSB3ZWJWaWV3Lm9uUmVzdW1lKCkgZWxzZSB3ZWJWaWV3Lm9uUGF1c2UoKQogICAgICAgIEJvb2tJbmZvVXNlV2ViSG9zdC5zZXRSZXN1bWVkKGNvbnRhaW5lciwgdmFsdWUpCiAgICAgICAgaWYgKHZhbHVlKSB7CiAgICAgICAgICAgIGhlaWdodFNjaGVkdWxlci5yZXF1ZXN0KGN1cnJlbnRUb2tlbigpLCBsb25nQXJyYXlPZigwTCwgMzYwTCwgMTIwMEwpKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25SZXN1bWUob3duZXI6IExpZmVjeWNsZU93bmVyKSA9IHNldFJlc3VtZWQodHJ1ZSkKICAgIG92ZXJyaWRlIGZ1biBvblBhdXNlKG93bmVyOiBMaWZlY3ljbGVPd25lcikgPSBzZXRSZXN1bWVkKGZhbHNlKQogICAgb3ZlcnJpZGUgZnVuIG9uRGVzdHJveShvd25lcjogTGlmZWN5Y2xlT3duZXIpID0gc2V0UmVzdW1lZChmYWxzZSkKfQo=
+package io.legado.app.ui.book.info
+
+import android.view.ViewGroup
+import android.webkit.WebView
+import androidx.lifecycle.DefaultLifecycleObserver
+import androidx.lifecycle.LifecycleOwner
+
+/** Pauses this detail page without changing the process-wide WebView timer state. */
+internal class BookInfoWebIntroLifecycle(
+    private val webView: WebView,
+    private val container: ViewGroup,
+    private val heightScheduler: BookInfoWebIntroHeightScheduler,
+    private val currentToken: () -> Long
+) : DefaultLifecycleObserver {
+    private var resumed: Boolean? = null
+    val isResumed: Boolean get() = resumed == true
+
+    fun setResumed(value: Boolean) {
+        if (resumed == value) return
+        resumed = value
+        heightScheduler.setEnabled(value)
+        if (value) webView.onResume() else webView.onPause()
+        BookInfoUseWebHost.setResumed(container, value)
+        if (value) {
+            heightScheduler.request(currentToken(), longArrayOf(0L, 360L, 1200L))
+        }
+    }
+
+    override fun onResume(owner: LifecycleOwner) = setResumed(true)
+    override fun onPause(owner: LifecycleOwner) = setResumed(false)
+    override fun onDestroy(owner: LifecycleOwner) = setResumed(false)
+}

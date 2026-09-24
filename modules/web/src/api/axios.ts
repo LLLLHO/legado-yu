@@ -1,1 +1,26 @@
-aW1wb3J0IGF4aW9zIGZyb20gJ2F4aW9zJwppbXBvcnQgeyBnZXRSZWxheUF1dGhvcml6YXRpb24sIGdldFJlbGF5Qm9vdHN0cmFwIH0gZnJvbSAnLi9yZWxheScKCi8qKiBAdHlwZSB7c3RyaW5nfSBsb2NhbFN0b3JhZ2Xkv53lrZjoh6rlrprkuYnpmIXor7todHRw5pyN5Yqh5o6l5Y+j55qE6ZSu5YC8ICovCmV4cG9ydCBjb25zdCBiYXNlVVJMX2xvY2FsU3RvcmFnZV9rZXkgPSAncmVtb3RlVXJsJwpjb25zdCBTRUNPTkQgPSAxMDAwCgpjb25zdCByZWxheUJvb3RzdHJhcCA9IGdldFJlbGF5Qm9vdHN0cmFwKCkKY29uc3QgYWpheCA9IGF4aW9zLmNyZWF0ZSh7CiAgYmFzZVVSTDoKICAgIGltcG9ydC5tZXRhLmVudi5WSVRFX0FQSSB8fAogICAgcmVsYXlCb290c3RyYXA/Lmh0dHBCYXNlIHx8CiAgICBsb2NhbFN0b3JhZ2UuZ2V0SXRlbShiYXNlVVJMX2xvY2FsU3RvcmFnZV9rZXkpIHx8CiAgICBsb2NhdGlvbi5vcmlnaW4sCiAgdGltZW91dDogMTIwICogU0VDT05ELAogIHdpdGhDcmVkZW50aWFsczogcmVsYXlCb290c3RyYXAgIT09IG51bGwsCn0pCgphamF4LmludGVyY2VwdG9ycy5yZXF1ZXN0LnVzZShjb25maWcgPT4gewogIGNvbnN0IHJlcXVlc3RVcmwgPSBuZXcgVVJMKGNvbmZpZy51cmwgfHwgJycsIGNvbmZpZy5iYXNlVVJMIHx8IGxvY2F0aW9uLmhyZWYpCiAgY29uc3QgYXV0aG9yaXphdGlvbiA9IGdldFJlbGF5QXV0aG9yaXphdGlvbihyZXF1ZXN0VXJsKQogIGlmIChhdXRob3JpemF0aW9uKSBjb25maWcuaGVhZGVycy5zZXQoJ0F1dGhvcml6YXRpb24nLCBhdXRob3JpemF0aW9uKQogIHJldHVybiBjb25maWcKfSkKCmV4cG9ydCBkZWZhdWx0IGFqYXgK
+import axios from 'axios'
+import { getRelayAuthorization, getRelayBootstrap } from './relay'
+
+/** @type {string} localStorage保存自定义阅读http服务接口的键值 */
+export const baseURL_localStorage_key = 'remoteUrl'
+const SECOND = 1000
+
+const relayBootstrap = getRelayBootstrap()
+const ajax = axios.create({
+  baseURL:
+    import.meta.env.VITE_API ||
+    relayBootstrap?.httpBase ||
+    localStorage.getItem(baseURL_localStorage_key) ||
+    location.origin,
+  timeout: 120 * SECOND,
+  withCredentials: relayBootstrap !== null,
+})
+
+ajax.interceptors.request.use(config => {
+  const requestUrl = new URL(config.url || '', config.baseURL || location.href)
+  const authorization = getRelayAuthorization(requestUrl)
+  if (authorization) config.headers.set('Authorization', authorization)
+  return config
+})
+
+export default ajax

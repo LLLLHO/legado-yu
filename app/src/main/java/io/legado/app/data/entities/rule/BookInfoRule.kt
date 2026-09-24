@@ -1,1 +1,42 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMucnVsZQoKaW1wb3J0IGFuZHJvaWQub3MuUGFyY2VsYWJsZQppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25EZXNlcmlhbGl6ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuSU5JVElBTF9HU09OCmltcG9ydCBrb3RsaW54LnBhcmNlbGl6ZS5QYXJjZWxpemUKCi8qKgogKiDkuabnsY3or6bmg4XpobXop4TliJkKICovCkBQYXJjZWxpemUKZGF0YSBjbGFzcyBCb29rSW5mb1J1bGUoCiAgICB2YXIgaW5pdDogU3RyaW5nPyA9IG51bGwsCiAgICB2YXIgbmFtZTogU3RyaW5nPyA9IG51bGwsCiAgICB2YXIgYXV0aG9yOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciBpbnRybzogU3RyaW5nPyA9IG51bGwsCiAgICB2YXIga2luZDogU3RyaW5nPyA9IG51bGwsCiAgICB2YXIgbGFzdENoYXB0ZXI6IFN0cmluZz8gPSBudWxsLAogICAgdmFyIHVwZGF0ZVRpbWU6IFN0cmluZz8gPSBudWxsLAogICAgdmFyIGNvdmVyVXJsOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciB0b2NVcmw6IFN0cmluZz8gPSBudWxsLAogICAgdmFyIHdvcmRDb3VudDogU3RyaW5nPyA9IG51bGwsCiAgICB2YXIgY2FuUmVOYW1lOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciBkb3dubG9hZFVybHM6IFN0cmluZz8gPSBudWxsCikgOiBQYXJjZWxhYmxlIHsKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKCiAgICAgICAgdmFsIGpzb25EZXNlcmlhbGl6ZXIgPSBKc29uRGVzZXJpYWxpemVyPEJvb2tJbmZvUnVsZT8+IHsganNvbiwgXywgXyAtPgogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIGpzb24uaXNKc29uT2JqZWN0IC0+IElOSVRJQUxfR1NPTi5mcm9tSnNvbihqc29uLCBCb29rSW5mb1J1bGU6OmNsYXNzLmphdmEpCiAgICAgICAgICAgICAgICBqc29uLmlzSnNvblByaW1pdGl2ZSAtPiBJTklUSUFMX0dTT04uZnJvbUpzb24oCiAgICAgICAgICAgICAgICAgICAganNvbi5hc1N0cmluZywKICAgICAgICAgICAgICAgICAgICBCb29rSW5mb1J1bGU6OmNsYXNzLmphdmEKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIH0KCn0=
+package io.legado.app.data.entities.rule
+
+import android.os.Parcelable
+import com.google.gson.JsonDeserializer
+import io.legado.app.utils.INITIAL_GSON
+import kotlinx.parcelize.Parcelize
+
+/**
+ * 书籍详情页规则
+ */
+@Parcelize
+data class BookInfoRule(
+    var init: String? = null,
+    var name: String? = null,
+    var author: String? = null,
+    var intro: String? = null,
+    var kind: String? = null,
+    var lastChapter: String? = null,
+    var updateTime: String? = null,
+    var coverUrl: String? = null,
+    var tocUrl: String? = null,
+    var wordCount: String? = null,
+    var canReName: String? = null,
+    var downloadUrls: String? = null
+) : Parcelable {
+
+    companion object {
+
+        val jsonDeserializer = JsonDeserializer<BookInfoRule?> { json, _, _ ->
+            when {
+                json.isJsonObject -> INITIAL_GSON.fromJson(json, BookInfoRule::class.java)
+                json.isJsonPrimitive -> INITIAL_GSON.fromJson(
+                    json.asString,
+                    BookInfoRule::class.java
+                )
+                else -> null
+            }
+        }
+
+    }
+
+}

@@ -1,1 +1,48 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucmVzLkNvbG9yU3RhdGVMaXN0CmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLkNvbG9ySW50CmltcG9ydCBjb20uZ29vZ2xlLmFuZHJvaWQubWF0ZXJpYWwuaW50ZXJuYWwuTmF2aWdhdGlvbk1lbnVWaWV3CmltcG9ydCBjb20uZ29vZ2xlLmFuZHJvaWQubWF0ZXJpYWwubmF2aWdhdGlvbi5OYXZpZ2F0aW9uVmlldwoKZnVuIE5hdmlnYXRpb25WaWV3LnNldEl0ZW1JY29uQ29sb3JzKAogICAgQENvbG9ySW50IG5vcm1hbENvbG9yOiBJbnQsCiAgICBAQ29sb3JJbnQgc2VsZWN0ZWRDb2xvcjogSW50CikgewogICAgdmFsIGljb25TbCA9IENvbG9yU3RhdGVMaXN0KAogICAgICAgIGFycmF5T2YoCiAgICAgICAgICAgIGludEFycmF5T2YoLWFuZHJvaWQuUi5hdHRyLnN0YXRlX2NoZWNrZWQpLAogICAgICAgICAgICBpbnRBcnJheU9mKGFuZHJvaWQuUi5hdHRyLnN0YXRlX2NoZWNrZWQpCiAgICAgICAgKSwKICAgICAgICBpbnRBcnJheU9mKG5vcm1hbENvbG9yLCBzZWxlY3RlZENvbG9yKQogICAgKQogICAgaXRlbUljb25UaW50TGlzdCA9IGljb25TbAp9CgpmdW4gTmF2aWdhdGlvblZpZXcuc2V0SXRlbVRleHRDb2xvcnMoCiAgICBAQ29sb3JJbnQgbm9ybWFsQ29sb3I6IEludCwKICAgIEBDb2xvckludCBzZWxlY3RlZENvbG9yOiBJbnQKKSB7CiAgICB2YWwgdGV4dFNsID0gQ29sb3JTdGF0ZUxpc3QoCiAgICAgICAgYXJyYXlPZigKICAgICAgICAgICAgaW50QXJyYXlPZigtYW5kcm9pZC5SLmF0dHIuc3RhdGVfY2hlY2tlZCksCiAgICAgICAgICAgIGludEFycmF5T2YoYW5kcm9pZC5SLmF0dHIuc3RhdGVfY2hlY2tlZCkKICAgICAgICApLAogICAgICAgIGludEFycmF5T2Yobm9ybWFsQ29sb3IsIHNlbGVjdGVkQ29sb3IpCiAgICApCiAgICBpdGVtVGV4dENvbG9yID0gdGV4dFNsCn0KCmZ1biBOYXZpZ2F0aW9uVmlldy5kaXNhYmxlU2Nyb2xsYmFyKCkgewovLyAgICB2YWwgbmF2aWdhdGlvbk1lbnVWaWV3ID0gZ2V0Q2hpbGRBdCgwKSBhcz8gTmF2aWdhdGlvbk1lbnVWaWV3Ci8vICAgIG5hdmlnYXRpb25NZW51Vmlldz8uaXNWZXJ0aWNhbFNjcm9sbEJhckVuYWJsZWQgPSBmYWxzZQogICAgdHJ5IHsKICAgICAgICB2YWwgbmF2aWdhdGlvbk1lbnVWaWV3ID0gZ2V0Q2hpbGRBdCgwKQogICAgICAgIG5hdmlnYXRpb25NZW51Vmlldz8uamF2YUNsYXNzPy5nZXRNZXRob2QoInNldFZlcnRpY2FsU2Nyb2xsQmFyRW5hYmxlZCIsIEJvb2xlYW46OmNsYXNzLmphdmEpCiAgICAgICAgICAgID8uaW52b2tlKG5hdmlnYXRpb25NZW51VmlldywgZmFsc2UpCiAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgIH0KfQoK
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import android.content.res.ColorStateList
+import androidx.annotation.ColorInt
+import com.google.android.material.internal.NavigationMenuView
+import com.google.android.material.navigation.NavigationView
+
+fun NavigationView.setItemIconColors(
+    @ColorInt normalColor: Int,
+    @ColorInt selectedColor: Int
+) {
+    val iconSl = ColorStateList(
+        arrayOf(
+            intArrayOf(-android.R.attr.state_checked),
+            intArrayOf(android.R.attr.state_checked)
+        ),
+        intArrayOf(normalColor, selectedColor)
+    )
+    itemIconTintList = iconSl
+}
+
+fun NavigationView.setItemTextColors(
+    @ColorInt normalColor: Int,
+    @ColorInt selectedColor: Int
+) {
+    val textSl = ColorStateList(
+        arrayOf(
+            intArrayOf(-android.R.attr.state_checked),
+            intArrayOf(android.R.attr.state_checked)
+        ),
+        intArrayOf(normalColor, selectedColor)
+    )
+    itemTextColor = textSl
+}
+
+fun NavigationView.disableScrollbar() {
+//    val navigationMenuView = getChildAt(0) as? NavigationMenuView
+//    navigationMenuView?.isVerticalScrollBarEnabled = false
+    try {
+        val navigationMenuView = getChildAt(0)
+        navigationMenuView?.javaClass?.getMethod("setVerticalScrollBarEnabled", Boolean::class.java)
+            ?.invoke(navigationMenuView, false)
+    } catch (_: Exception) {
+    }
+}
+

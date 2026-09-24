@@ -1,1 +1,383 @@
-LyoKICogTGljZW5zZWQgdG8gdGhlIEFwYWNoZSBTb2Z0d2FyZSBGb3VuZGF0aW9uIChBU0YpIHVuZGVyIG9uZSBvciBtb3JlCiAqIGNvbnRyaWJ1dG9yIGxpY2Vuc2UgYWdyZWVtZW50cy4gIFNlZSB0aGUgTk9USUNFIGZpbGUgZGlzdHJpYnV0ZWQgd2l0aAogKiB0aGlzIHdvcmsgZm9yIGFkZGl0aW9uYWwgaW5mb3JtYXRpb24gcmVnYXJkaW5nIGNvcHlyaWdodCBvd25lcnNoaXAuCiAqIFRoZSBBU0YgbGljZW5zZXMgdGhpcyBmaWxlIHRvIFlvdSB1bmRlciB0aGUgQXBhY2hlIExpY2Vuc2UsIFZlcnNpb24gMi4wCiAqICh0aGUgIkxpY2Vuc2UiKTsgeW91IG1heSBub3QgdXNlIHRoaXMgZmlsZSBleGNlcHQgaW4gY29tcGxpYW5jZSB3aXRoCiAqIHRoZSBMaWNlbnNlLiAgWW91IG1heSBvYnRhaW4gYSBjb3B5IG9mIHRoZSBMaWNlbnNlIGF0CiAqCiAqICAgICAgaHR0cDovL3d3dy5hcGFjaGUub3JnL2xpY2Vuc2VzL0xJQ0VOU0UtMi4wCiAqCiAqIFVubGVzcyByZXF1aXJlZCBieSBhcHBsaWNhYmxlIGxhdyBvciBhZ3JlZWQgdG8gaW4gd3JpdGluZywgc29mdHdhcmUKICogZGlzdHJpYnV0ZWQgdW5kZXIgdGhlIExpY2Vuc2UgaXMgZGlzdHJpYnV0ZWQgb24gYW4gIkFTIElTIiBCQVNJUywKICogV0lUSE9VVCBXQVJSQU5USUVTIE9SIENPTkRJVElPTlMgT0YgQU5ZIEtJTkQsIGVpdGhlciBleHByZXNzIG9yIGltcGxpZWQuCiAqIFNlZSB0aGUgTGljZW5zZSBmb3IgdGhlIHNwZWNpZmljIGxhbmd1YWdlIGdvdmVybmluZyBwZXJtaXNzaW9ucyBhbmQKICogbGltaXRhdGlvbnMgdW5kZXIgdGhlIExpY2Vuc2UuCiAqLwpwYWNrYWdlIG1lLmFnMnMuZXB1YmxpYi51dGlsLmNvbW1vbnMuaW87CgoKaW1wb3J0IHN0YXRpYyBtZS5hZzJzLmVwdWJsaWIudXRpbC5JT1V0aWwuRU9GOwoKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQ7CgppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsKaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW07CmltcG9ydCBqYXZhLnV0aWwuQXJyYXlzOwppbXBvcnQgamF2YS51dGlsLkNvbXBhcmF0b3I7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKCmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC5JT1V0aWw7CgoKLyoqCiAqIFRoaXMgY2xhc3MgaXMgdXNlZCB0byB3cmFwIGEgc3RyZWFtIHRoYXQgaW5jbHVkZXMgYW4gZW5jb2RlZCB7QGxpbmsgQnl0ZU9yZGVyTWFya30gYXMgaXRzIGZpcnN0IGJ5dGVzLgogKiA8cD4KICogVGhpcyBjbGFzcyBkZXRlY3RzIHRoZXNlIGJ5dGVzIGFuZCwgaWYgcmVxdWlyZWQsIGNhbiBhdXRvbWF0aWNhbGx5IHNraXAgdGhlbSBhbmQgcmV0dXJuIHRoZSBzdWJzZXF1ZW50IGJ5dGUgYXMgdGhlCiAqIGZpcnN0IGJ5dGUgaW4gdGhlIHN0cmVhbS4KICogPHA+CiAqIFRoZSB7QGxpbmsgQnl0ZU9yZGVyTWFya30gaW1wbGVtZW50YXRpb24gaGFzIHRoZSBmb2xsb3dpbmcgcHJlLWRlZmluZWQgQk9NczoKICogPHVsPgogKiA8bGk+VVRGLTggLSB7QGxpbmsgQnl0ZU9yZGVyTWFyayNVVEZfOH08L2xpPgogKiA8bGk+VVRGLTE2QkUgLSB7QGxpbmsgQnl0ZU9yZGVyTWFyayNVVEZfMTZMRX08L2xpPgogKiA8bGk+VVRGLTE2TEUgLSB7QGxpbmsgQnl0ZU9yZGVyTWFyayNVVEZfMTZCRX08L2xpPgogKiA8bGk+VVRGLTMyQkUgLSB7QGxpbmsgQnl0ZU9yZGVyTWFyayNVVEZfMzJMRX08L2xpPgogKiA8bGk+VVRGLTMyTEUgLSB7QGxpbmsgQnl0ZU9yZGVyTWFyayNVVEZfMzJCRX08L2xpPgogKiA8L3VsPgogKgogKgogKiA8aDI+RXhhbXBsZSAxIC0gRGV0ZWN0IGFuZCBleGNsdWRlIGEgVVRGLTggQk9NPC9oMj4KICoKICogPHByZT4KICogQk9NSW5wdXRTdHJlYW0gYm9tSW4gPSBuZXcgQk9NSW5wdXRTdHJlYW0oaW4pOwogKiBpZiAoYm9tSW4uaGFzQk9NKCkpIHsKICogICAgIC8vIGhhcyBhIFVURi04IEJPTQogKiB9CiAqIDwvcHJlPgogKgogKiA8aDI+RXhhbXBsZSAyIC0gRGV0ZWN0IGEgVVRGLTggQk9NIChidXQgZG9uJ3QgZXhjbHVkZSBpdCk8L2gyPgogKgogKiA8cHJlPgogKiBib29sZWFuIGluY2x1ZGUgPSB0cnVlOwogKiBCT01JbnB1dFN0cmVhbSBib21JbiA9IG5ldyBCT01JbnB1dFN0cmVhbShpbiwgaW5jbHVkZSk7CiAqIGlmIChib21Jbi5oYXNCT00oKSkgewogKiAgICAgLy8gaGFzIGEgVVRGLTggQk9NCiAqIH0KICogPC9wcmU+CiAqCiAqIDxoMj5FeGFtcGxlIDMgLSBEZXRlY3QgTXVsdGlwbGUgQk9NczwvaDI+CiAqCiAqIDxwcmU+CiAqIEJPTUlucHV0U3RyZWFtIGJvbUluID0gbmV3IEJPTUlucHV0U3RyZWFtKGluLAogKiAgIEJ5dGVPcmRlck1hcmsuVVRGXzE2TEUsIEJ5dGVPcmRlck1hcmsuVVRGXzE2QkUsCiAqICAgQnl0ZU9yZGVyTWFyay5VVEZfMzJMRSwgQnl0ZU9yZGVyTWFyay5VVEZfMzJCRQogKiAgICk7CiAqIGlmIChib21Jbi5oYXNCT00oKSA9PSBmYWxzZSkgewogKiAgICAgLy8gTm8gQk9NIGZvdW5kCiAqIH0gZWxzZSBpZiAoYm9tSW4uaGFzQk9NKEJ5dGVPcmRlck1hcmsuVVRGXzE2TEUpKSB7CiAqICAgICAvLyBoYXMgYSBVVEYtMTZMRSBCT00KICogfSBlbHNlIGlmIChib21Jbi5oYXNCT00oQnl0ZU9yZGVyTWFyay5VVEZfMTZCRSkpIHsKICogICAgIC8vIGhhcyBhIFVURi0xNkJFIEJPTQogKiB9IGVsc2UgaWYgKGJvbUluLmhhc0JPTShCeXRlT3JkZXJNYXJrLlVURl8zMkxFKSkgewogKiAgICAgLy8gaGFzIGEgVVRGLTMyTEUgQk9NCiAqIH0gZWxzZSBpZiAoYm9tSW4uaGFzQk9NKEJ5dGVPcmRlck1hcmsuVVRGXzMyQkUpKSB7CiAqICAgICAvLyBoYXMgYSBVVEYtMzJCRSBCT00KICogfQogKiA8L3ByZT4KICoKICogQHNlZSBCeXRlT3JkZXJNYXJrCiAqIEBzZWUgPGEgaHJlZj0iaHR0cDovL2VuLndpa2lwZWRpYS5vcmcvd2lraS9CeXRlX29yZGVyX21hcmsiPldpa2lwZWRpYSAtIEJ5dGUgT3JkZXIgTWFyazwvYT4KICogQHNpbmNlIDIuMAogKi8KcHVibGljIGNsYXNzIEJPTUlucHV0U3RyZWFtIGV4dGVuZHMgUHJveHlJbnB1dFN0cmVhbSB7CiAgICBwcml2YXRlIGZpbmFsIGJvb2xlYW4gaW5jbHVkZTsKICAgIC8qKgogICAgICogQk9NcyBhcmUgc29ydGVkIGZyb20gbG9uZ2VzdCB0byBzaG9ydGVzdC4KICAgICAqLwogICAgcHJpdmF0ZSBmaW5hbCBMaXN0PEJ5dGVPcmRlck1hcms+IGJvbXM7CiAgICBwcml2YXRlIEJ5dGVPcmRlck1hcmsgYnl0ZU9yZGVyTWFyazsKICAgIHByaXZhdGUgaW50W10gZmlyc3RCeXRlczsKICAgIHByaXZhdGUgaW50IGZiTGVuZ3RoOwogICAgcHJpdmF0ZSBpbnQgZmJJbmRleDsKICAgIHByaXZhdGUgaW50IG1hcmtGYkluZGV4OwogICAgcHJpdmF0ZSBib29sZWFuIG1hcmtlZEF0U3RhcnQ7CgogICAgLyoqCiAgICAgKiBDb25zdHJ1Y3RzIGEgbmV3IEJPTSBJbnB1dFN0cmVhbSB0aGF0IGV4Y2x1ZGVzIGEge0BsaW5rIEJ5dGVPcmRlck1hcmsjVVRGXzh9IEJPTS4KICAgICAqCiAgICAgKiBAcGFyYW0gZGVsZWdhdGUgdGhlIElucHV0U3RyZWFtIHRvIGRlbGVnYXRlIHRvCiAgICAgKi8KICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJ1bnVzZWQiKQogICAgcHVibGljIEJPTUlucHV0U3RyZWFtKGZpbmFsIElucHV0U3RyZWFtIGRlbGVnYXRlKSB7CiAgICAgICAgdGhpcyhkZWxlZ2F0ZSwgZmFsc2UsIEJ5dGVPcmRlck1hcmsuVVRGXzgpOwogICAgfQoKICAgIC8qKgogICAgICogQ29uc3RydWN0cyBhIG5ldyBCT00gSW5wdXRTdHJlYW0gdGhhdCBkZXRlY3RzIGEgYSB7QGxpbmsgQnl0ZU9yZGVyTWFyayNVVEZfOH0gYW5kIG9wdGlvbmFsbHkgaW5jbHVkZXMgaXQuCiAgICAgKgogICAgICogQHBhcmFtIGRlbGVnYXRlIHRoZSBJbnB1dFN0cmVhbSB0byBkZWxlZ2F0ZSB0bwogICAgICogQHBhcmFtIGluY2x1ZGUgIHRydWUgdG8gaW5jbHVkZSB0aGUgVVRGLTggQk9NIG9yIGZhbHNlIHRvIGV4Y2x1ZGUgaXQKICAgICAqLwogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCiAgICBwdWJsaWMgQk9NSW5wdXRTdHJlYW0oZmluYWwgSW5wdXRTdHJlYW0gZGVsZWdhdGUsIGZpbmFsIGJvb2xlYW4gaW5jbHVkZSkgewogICAgICAgIHRoaXMoZGVsZWdhdGUsIGluY2x1ZGUsIEJ5dGVPcmRlck1hcmsuVVRGXzgpOwogICAgfQoKICAgIC8qKgogICAgICogQ29uc3RydWN0cyBhIG5ldyBCT00gSW5wdXRTdHJlYW0gdGhhdCBleGNsdWRlcyB0aGUgc3BlY2lmaWVkIEJPTXMuCiAgICAgKgogICAgICogQHBhcmFtIGRlbGVnYXRlIHRoZSBJbnB1dFN0cmVhbSB0byBkZWxlZ2F0ZSB0bwogICAgICogQHBhcmFtIGJvbXMgICAgIFRoZSBCT01zIHRvIGRldGVjdCBhbmQgZXhjbHVkZQogICAgICovCiAgICBAU3VwcHJlc3NXYXJuaW5ncygidW51c2VkIikKICAgIHB1YmxpYyBCT01JbnB1dFN0cmVhbShmaW5hbCBJbnB1dFN0cmVhbSBkZWxlZ2F0ZSwgZmluYWwgQnl0ZU9yZGVyTWFyay4uLiBib21zKSB7CiAgICAgICAgdGhpcyhkZWxlZ2F0ZSwgZmFsc2UsIGJvbXMpOwogICAgfQoKICAgIC8qKgogICAgICogQ29tcGFyZXMgQnl0ZU9yZGVyTWFyayBvYmplY3RzIGluIGRlc2NlbmRpbmcgbGVuZ3RoIG9yZGVyLgogICAgICovCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBDb21wYXJhdG9yPEJ5dGVPcmRlck1hcms+IEJ5dGVPcmRlck1hcmtMZW5ndGhDb21wYXJhdG9yID0gKGJvbTEsIGJvbTIpIC0+IHsKICAgICAgICBmaW5hbCBpbnQgbGVuMSA9IGJvbTEubGVuZ3RoKCk7CiAgICAgICAgZmluYWwgaW50IGxlbjIgPSBib20yLmxlbmd0aCgpOwogICAgICAgIHJldHVybiBJbnRlZ2VyLmNvbXBhcmUobGVuMiwgbGVuMSk7CiAgICB9OwoKICAgIC8qKgogICAgICogQ29uc3RydWN0cyBhIG5ldyBCT00gSW5wdXRTdHJlYW0gdGhhdCBkZXRlY3RzIHRoZSBzcGVjaWZpZWQgQk9NcyBhbmQgb3B0aW9uYWxseSBpbmNsdWRlcyB0aGVtLgogICAgICoKICAgICAqIEBwYXJhbSBkZWxlZ2F0ZSB0aGUgSW5wdXRTdHJlYW0gdG8gZGVsZWdhdGUgdG8KICAgICAqIEBwYXJhbSBpbmNsdWRlICB0cnVlIHRvIGluY2x1ZGUgdGhlIHNwZWNpZmllZCBCT01zIG9yIGZhbHNlIHRvIGV4Y2x1ZGUgdGhlbQogICAgICogQHBhcmFtIGJvbXMgICAgIFRoZSBCT01zIHRvIGRldGVjdCBhbmQgb3B0aW9uYWxseSBleGNsdWRlCiAgICAgKi8KICAgIHB1YmxpYyBCT01JbnB1dFN0cmVhbShmaW5hbCBJbnB1dFN0cmVhbSBkZWxlZ2F0ZSwgZmluYWwgYm9vbGVhbiBpbmNsdWRlLCBmaW5hbCBCeXRlT3JkZXJNYXJrLi4uIGJvbXMpIHsKICAgICAgICBzdXBlcihkZWxlZ2F0ZSk7CiAgICAgICAgaWYgKElPVXRpbC5sZW5ndGgoYm9tcykgPT0gMCkgewogICAgICAgICAgICB0aHJvdyBuZXcgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJObyBCT01zIHNwZWNpZmllZCIpOwogICAgICAgIH0KICAgICAgICB0aGlzLmluY2x1ZGUgPSBpbmNsdWRlOwogICAgICAgIGZpbmFsIExpc3Q8Qnl0ZU9yZGVyTWFyaz4gbGlzdCA9IEFycmF5cy5hc0xpc3QoYm9tcyk7CiAgICAgICAgLy8gU29ydCB0aGUgQk9NcyB0byBtYXRjaCB0aGUgbG9uZ2VzdCBCT00gZmlyc3QgYmVjYXVzZSBzb21lIEJPTXMgaGF2ZSB0aGUgc2FtZSBzdGFydGluZyB0d28gYnl0ZXMuCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk4pIHsKICAgICAgICAgICAgbGlzdC5zb3J0KEJ5dGVPcmRlck1hcmtMZW5ndGhDb21wYXJhdG9yKTsKICAgICAgICB9CiAgICAgICAgdGhpcy5ib21zID0gbGlzdDsKCiAgICB9CgogICAgLyoqCiAgICAgKiBJbmRpY2F0ZXMgd2hldGhlciB0aGUgc3RyZWFtIGNvbnRhaW5zIG9uZSBvZiB0aGUgc3BlY2lmaWVkIEJPTXMuCiAgICAgKgogICAgICogQHJldHVybiB0cnVlIGlmIHRoZSBzdHJlYW0gaGFzIG9uZSBvZiB0aGUgc3BlY2lmaWVkIEJPTXMsIG90aGVyd2lzZSBmYWxzZSBpZiBpdCBkb2VzIG5vdAogICAgICogQHRocm93cyBJT0V4Y2VwdGlvbiBpZiBhbiBlcnJvciByZWFkaW5nIHRoZSBmaXJzdCBieXRlcyBvZiB0aGUgc3RyZWFtIG9jY3VycwogICAgICovCiAgICBAU3VwcHJlc3NXYXJuaW5ncygidW51c2VkIikKICAgIHB1YmxpYyBib29sZWFuIGhhc0JPTSgpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgcmV0dXJuIGdldEJPTSgpICE9IG51bGw7CiAgICB9CgogICAgLyoqCiAgICAgKiBJbmRpY2F0ZXMgd2hldGhlciB0aGUgc3RyZWFtIGNvbnRhaW5zIHRoZSBzcGVjaWZpZWQgQk9NLgogICAgICoKICAgICAqIEBwYXJhbSBib20gVGhlIEJPTSB0byBjaGVjayBmb3IKICAgICAqIEByZXR1cm4gdHJ1ZSBpZiB0aGUgc3RyZWFtIGhhcyB0aGUgc3BlY2lmaWVkIEJPTSwgb3RoZXJ3aXNlIGZhbHNlIGlmIGl0IGRvZXMgbm90CiAgICAgKiBAdGhyb3dzIElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbiBpZiB0aGUgQk9NIGlzIG5vdCBvbmUgdGhlIHN0cmVhbSBpcyBjb25maWd1cmVkIHRvIGRldGVjdAogICAgICogQHRocm93cyBJT0V4Y2VwdGlvbiAgICAgICAgICAgICAgaWYgYW4gZXJyb3IgcmVhZGluZyB0aGUgZmlyc3QgYnl0ZXMgb2YgdGhlIHN0cmVhbSBvY2N1cnMKICAgICAqLwogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCiAgICBwdWJsaWMgYm9vbGVhbiBoYXNCT00oZmluYWwgQnl0ZU9yZGVyTWFyayBib20pIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgaWYgKCFib21zLmNvbnRhaW5zKGJvbSkpIHsKICAgICAgICAgICAgdGhyb3cgbmV3IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiU3RyZWFtIG5vdCBjb25maWd1cmUgdG8gZGV0ZWN0ICIgKyBib20pOwogICAgICAgIH0KICAgICAgICBnZXRCT00oKTsKICAgICAgICByZXR1cm4gYnl0ZU9yZGVyTWFyayAhPSBudWxsICYmIGJ5dGVPcmRlck1hcmsuZXF1YWxzKGJvbSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBSZXR1cm4gdGhlIEJPTSAoQnl0ZSBPcmRlciBNYXJrKS4KICAgICAqCiAgICAgKiBAcmV0dXJuIFRoZSBCT00gb3IgbnVsbCBpZiBub25lCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uIGlmIGFuIGVycm9yIHJlYWRpbmcgdGhlIGZpcnN0IGJ5dGVzIG9mIHRoZSBzdHJlYW0gb2NjdXJzCiAgICAgKi8KICAgIHB1YmxpYyBCeXRlT3JkZXJNYXJrIGdldEJPTSgpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgaWYgKGZpcnN0Qnl0ZXMgPT0gbnVsbCkgewogICAgICAgICAgICBmYkxlbmd0aCA9IDA7CiAgICAgICAgICAgIC8vIEJPTXMgYXJlIHNvcnRlZCBmcm9tIGxvbmdlc3QgdG8gc2hvcnRlc3QKICAgICAgICAgICAgZmluYWwgaW50IG1heEJvbVNpemUgPSBib21zLmdldCgwKS5sZW5ndGgoKTsKICAgICAgICAgICAgZmlyc3RCeXRlcyA9IG5ldyBpbnRbbWF4Qm9tU2l6ZV07CiAgICAgICAgICAgIC8vIFJlYWQgZmlyc3QgbWF4Qm9tU2l6ZSBieXRlcwogICAgICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IGZpcnN0Qnl0ZXMubGVuZ3RoOyBpKyspIHsKICAgICAgICAgICAgICAgIGZpcnN0Qnl0ZXNbaV0gPSBpbi5yZWFkKCk7CiAgICAgICAgICAgICAgICBmYkxlbmd0aCsrOwogICAgICAgICAgICAgICAgaWYgKGZpcnN0Qnl0ZXNbaV0gPCAwKSB7CiAgICAgICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgLy8gbWF0Y2ggQk9NIGluIGZpcnN0Qnl0ZXMKICAgICAgICAgICAgYnl0ZU9yZGVyTWFyayA9IGZpbmQoKTsKICAgICAgICAgICAgaWYgKGJ5dGVPcmRlck1hcmsgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgaWYgKCFpbmNsdWRlKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGJ5dGVPcmRlck1hcmsubGVuZ3RoKCkgPCBmaXJzdEJ5dGVzLmxlbmd0aCkgewogICAgICAgICAgICAgICAgICAgICAgICBmYkluZGV4ID0gYnl0ZU9yZGVyTWFyay5sZW5ndGgoKTsKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICBmYkxlbmd0aCA9IDA7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBieXRlT3JkZXJNYXJrOwogICAgfQoKICAgIC8qKgogICAgICogUmV0dXJuIHRoZSBCT00gY2hhcnNldCBOYW1lIC0ge0BsaW5rIEJ5dGVPcmRlck1hcmsjZ2V0Q2hhcnNldE5hbWUoKX0uCiAgICAgKgogICAgICogQHJldHVybiBUaGUgQk9NIGNoYXJzZXQgTmFtZSBvciBudWxsIGlmIG5vIEJPTSBmb3VuZAogICAgICogQHRocm93cyBJT0V4Y2VwdGlvbiBpZiBhbiBlcnJvciByZWFkaW5nIHRoZSBmaXJzdCBieXRlcyBvZiB0aGUgc3RyZWFtIG9jY3VycwogICAgICovCiAgICBwdWJsaWMgU3RyaW5nIGdldEJPTUNoYXJzZXROYW1lKCkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBnZXRCT00oKTsKICAgICAgICByZXR1cm4gYnl0ZU9yZGVyTWFyayA9PSBudWxsID8gbnVsbCA6IGJ5dGVPcmRlck1hcmsuZ2V0Q2hhcnNldE5hbWUoKTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoaXMgbWV0aG9kIHJlYWRzIGFuZCBlaXRoZXIgcHJlc2VydmVzIG9yIHNraXBzIHRoZSBmaXJzdCBieXRlcyBpbiB0aGUgc3RyZWFtLiBJdCBiZWhhdmVzIGxpa2UgdGhlIHNpbmdsZS1ieXRlCiAgICAgKiA8Y29kZT5yZWFkKCk8L2NvZGU+IG1ldGhvZCwgZWl0aGVyIHJldHVybmluZyBhIHZhbGlkIGJ5dGUgb3IgLTEgdG8gaW5kaWNhdGUgdGhhdCB0aGUgaW5pdGlhbCBieXRlcyBoYXZlIGJlZW4KICAgICAqIHByb2Nlc3NlZCBhbHJlYWR5LgogICAgICoKICAgICAqIEByZXR1cm4gdGhlIGJ5dGUgcmVhZCAoZXhjbHVkaW5nIEJPTSkgb3IgLTEgaWYgdGhlIGVuZCBvZiBzdHJlYW0KICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gaWYgYW4gSS9PIGVycm9yIG9jY3VycwogICAgICovCiAgICBwcml2YXRlIGludCByZWFkRmlyc3RCeXRlcygpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgZ2V0Qk9NKCk7CiAgICAgICAgcmV0dXJuIGZiSW5kZXggPCBmYkxlbmd0aCA/IGZpcnN0Qnl0ZXNbZmJJbmRleCsrXSA6IEVPRjsKICAgIH0KCiAgICAvKioKICAgICAqIEZpbmQgYSBCT00gd2l0aCB0aGUgc3BlY2lmaWVkIGJ5dGVzLgogICAgICoKICAgICAqIEByZXR1cm4gVGhlIG1hdGNoZWQgQk9NIG9yIG51bGwgaWYgbm9uZSBtYXRjaGVkCiAgICAgKi8KICAgIHByaXZhdGUgQnl0ZU9yZGVyTWFyayBmaW5kKCkgewogICAgICAgIGZvciAoZmluYWwgQnl0ZU9yZGVyTWFyayBib20gOiBib21zKSB7CiAgICAgICAgICAgIGlmIChtYXRjaGVzKGJvbSkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBib207CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGw7CiAgICB9CgogICAgLyoqCiAgICAgKiBDaGVjayBpZiB0aGUgYnl0ZXMgbWF0Y2ggYSBCT00uCiAgICAgKgogICAgICogQHBhcmFtIGJvbSBUaGUgQk9NCiAgICAgKiBAcmV0dXJuIHRydWUgaWYgdGhlIGJ5dGVzIG1hdGNoIHRoZSBib20sIG90aGVyd2lzZSBmYWxzZQogICAgICovCiAgICBwcml2YXRlIGJvb2xlYW4gbWF0Y2hlcyhmaW5hbCBCeXRlT3JkZXJNYXJrIGJvbSkgewogICAgICAgIC8vIGlmIChib20ubGVuZ3RoKCkgIT0gZmJMZW5ndGgpIHsKICAgICAgICAvLyByZXR1cm4gZmFsc2U7CiAgICAgICAgLy8gfQogICAgICAgIC8vIGZpcnN0Qnl0ZXMgbWF5IGJlIGJpZ2dlciB0aGFuIHRoZSBCT00gYnl0ZXMKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IGJvbS5sZW5ndGgoKTsgaSsrKSB7CiAgICAgICAgICAgIGlmIChib20uZ2V0KGkpICE9IGZpcnN0Qnl0ZXNbaV0pIHsKICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KCiAgICAvLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiAgICAvLyBJbXBsZW1lbnRhdGlvbiBvZiBJbnB1dFN0cmVhbQogICAgLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKICAgIC8qKgogICAgICogSW52b2tlcyB0aGUgZGVsZWdhdGUncyA8Y29kZT5yZWFkKCk8L2NvZGU+IG1ldGhvZCwgZGV0ZWN0aW5nIGFuZCBvcHRpb25hbGx5IHNraXBwaW5nIEJPTS4KICAgICAqCiAgICAgKiBAcmV0dXJuIHRoZSBieXRlIHJlYWQgKGV4Y2x1ZGluZyBCT00pIG9yIC0xIGlmIHRoZSBlbmQgb2Ygc3RyZWFtCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uIGlmIGFuIEkvTyBlcnJvciBvY2N1cnMKICAgICAqLwogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgaW50IHJlYWQoKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGZpbmFsIGludCBiID0gcmVhZEZpcnN0Qnl0ZXMoKTsKICAgICAgICByZXR1cm4gYiA+PSAwID8gYiA6IGluLnJlYWQoKTsKICAgIH0KCiAgICAvKioKICAgICAqIEludm9rZXMgdGhlIGRlbGVnYXRlJ3MgPGNvZGU+cmVhZChieXRlW10sIGludCwgaW50KTwvY29kZT4gbWV0aG9kLCBkZXRlY3RpbmcgYW5kIG9wdGlvbmFsbHkgc2tpcHBpbmcgQk9NLgogICAgICoKICAgICAqIEBwYXJhbSBidWYgdGhlIGJ1ZmZlciB0byByZWFkIHRoZSBieXRlcyBpbnRvCiAgICAgKiBAcGFyYW0gb2ZmIFRoZSBzdGFydCBvZmZzZXQKICAgICAqIEBwYXJhbSBsZW4gVGhlIG51bWJlciBvZiBieXRlcyB0byByZWFkIChleGNsdWRpbmcgQk9NKQogICAgICogQHJldHVybiB0aGUgbnVtYmVyIG9mIGJ5dGVzIHJlYWQgb3IgLTEgaWYgdGhlIGVuZCBvZiBzdHJlYW0KICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gaWYgYW4gSS9PIGVycm9yIG9jY3VycwogICAgICovCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBpbnQgcmVhZChmaW5hbCBieXRlW10gYnVmLCBpbnQgb2ZmLCBpbnQgbGVuKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGludCBmaXJzdENvdW50ID0gMDsKICAgICAgICBpbnQgYiA9IDA7CiAgICAgICAgd2hpbGUgKGxlbiA+IDAgJiYgYiA+PSAwKSB7CiAgICAgICAgICAgIGIgPSByZWFkRmlyc3RCeXRlcygpOwogICAgICAgICAgICBpZiAoYiA+PSAwKSB7CiAgICAgICAgICAgICAgICBidWZbb2ZmKytdID0gKGJ5dGUpIChiICYgMHhGRik7CiAgICAgICAgICAgICAgICBsZW4tLTsKICAgICAgICAgICAgICAgIGZpcnN0Q291bnQrKzsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBmaW5hbCBpbnQgc2Vjb25kQ291bnQgPSBpbi5yZWFkKGJ1Ziwgb2ZmLCBsZW4pOwogICAgICAgIHJldHVybiBzZWNvbmRDb3VudCA8IDAgPyBmaXJzdENvdW50ID4gMCA/IGZpcnN0Q291bnQgOiBFT0YgOiBmaXJzdENvdW50ICsgc2Vjb25kQ291bnQ7CiAgICB9CgogICAgLyoqCiAgICAgKiBJbnZva2VzIHRoZSBkZWxlZ2F0ZSdzIDxjb2RlPnJlYWQoYnl0ZVtdKTwvY29kZT4gbWV0aG9kLCBkZXRlY3RpbmcgYW5kIG9wdGlvbmFsbHkgc2tpcHBpbmcgQk9NLgogICAgICoKICAgICAqIEBwYXJhbSBidWYgdGhlIGJ1ZmZlciB0byByZWFkIHRoZSBieXRlcyBpbnRvCiAgICAgKiBAcmV0dXJuIHRoZSBudW1iZXIgb2YgYnl0ZXMgcmVhZCAoZXhjbHVkaW5nIEJPTSkgb3IgLTEgaWYgdGhlIGVuZCBvZiBzdHJlYW0KICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gaWYgYW4gSS9PIGVycm9yIG9jY3VycwogICAgICovCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBpbnQgcmVhZChmaW5hbCBieXRlW10gYnVmKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHJldHVybiByZWFkKGJ1ZiwgMCwgYnVmLmxlbmd0aCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBJbnZva2VzIHRoZSBkZWxlZ2F0ZSdzIDxjb2RlPm1hcmsoaW50KTwvY29kZT4gbWV0aG9kLgogICAgICoKICAgICAqIEBwYXJhbSByZWFkbGltaXQgcmVhZCBhaGVhZCBsaW1pdAogICAgICovCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBzeW5jaHJvbml6ZWQgdm9pZCBtYXJrKGZpbmFsIGludCByZWFkbGltaXQpIHsKICAgICAgICBtYXJrRmJJbmRleCA9IGZiSW5kZXg7CiAgICAgICAgbWFya2VkQXRTdGFydCA9IGZpcnN0Qnl0ZXMgPT0gbnVsbDsKICAgICAgICBpbi5tYXJrKHJlYWRsaW1pdCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBJbnZva2VzIHRoZSBkZWxlZ2F0ZSdzIDxjb2RlPnJlc2V0KCk8L2NvZGU+IG1ldGhvZC4KICAgICAqCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uIGlmIGFuIEkvTyBlcnJvciBvY2N1cnMKICAgICAqLwogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgc3luY2hyb25pemVkIHZvaWQgcmVzZXQoKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGZiSW5kZXggPSBtYXJrRmJJbmRleDsKICAgICAgICBpZiAobWFya2VkQXRTdGFydCkgewogICAgICAgICAgICBmaXJzdEJ5dGVzID0gbnVsbDsKICAgICAgICB9CgogICAgICAgIGluLnJlc2V0KCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBJbnZva2VzIHRoZSBkZWxlZ2F0ZSdzIDxjb2RlPnNraXAobG9uZyk8L2NvZGU+IG1ldGhvZCwgZGV0ZWN0aW5nIGFuZCBvcHRpb25hbGx5IHNraXBwaW5nIEJPTS4KICAgICAqCiAgICAgKiBAcGFyYW0gbiB0aGUgbnVtYmVyIG9mIGJ5dGVzIHRvIHNraXAKICAgICAqIEByZXR1cm4gdGhlIG51bWJlciBvZiBieXRlcyB0byBza2lwcGVkIG9yIC0xIGlmIHRoZSBlbmQgb2Ygc3RyZWFtCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uIGlmIGFuIEkvTyBlcnJvciBvY2N1cnMKICAgICAqLwogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgbG9uZyBza2lwKGZpbmFsIGxvbmcgbikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBpbnQgc2tpcHBlZCA9IDA7CiAgICAgICAgd2hpbGUgKChuID4gc2tpcHBlZCkgJiYgKHJlYWRGaXJzdEJ5dGVzKCkgPj0gMCkpIHsKICAgICAgICAgICAgc2tpcHBlZCsrOwogICAgICAgIH0KICAgICAgICByZXR1cm4gaW4uc2tpcChuIC0gc2tpcHBlZCkgKyBza2lwcGVkOwogICAgfQp9Cg==
+/*
+ * Licensed to the Apache Software Foundation (ASF) under one or more
+ * contributor license agreements.  See the NOTICE file distributed with
+ * this work for additional information regarding copyright ownership.
+ * The ASF licenses this file to You under the Apache License, Version 2.0
+ * (the "License"); you may not use this file except in compliance with
+ * the License.  You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+package me.ag2s.epublib.util.commons.io;
+
+
+import static me.ag2s.epublib.util.IOUtil.EOF;
+
+import android.os.Build;
+
+import java.io.IOException;
+import java.io.InputStream;
+import java.util.Arrays;
+import java.util.Comparator;
+import java.util.List;
+
+import me.ag2s.epublib.util.IOUtil;
+
+
+/**
+ * This class is used to wrap a stream that includes an encoded {@link ByteOrderMark} as its first bytes.
+ * <p>
+ * This class detects these bytes and, if required, can automatically skip them and return the subsequent byte as the
+ * first byte in the stream.
+ * <p>
+ * The {@link ByteOrderMark} implementation has the following pre-defined BOMs:
+ * <ul>
+ * <li>UTF-8 - {@link ByteOrderMark#UTF_8}</li>
+ * <li>UTF-16BE - {@link ByteOrderMark#UTF_16LE}</li>
+ * <li>UTF-16LE - {@link ByteOrderMark#UTF_16BE}</li>
+ * <li>UTF-32BE - {@link ByteOrderMark#UTF_32LE}</li>
+ * <li>UTF-32LE - {@link ByteOrderMark#UTF_32BE}</li>
+ * </ul>
+ *
+ *
+ * <h2>Example 1 - Detect and exclude a UTF-8 BOM</h2>
+ *
+ * <pre>
+ * BOMInputStream bomIn = new BOMInputStream(in);
+ * if (bomIn.hasBOM()) {
+ *     // has a UTF-8 BOM
+ * }
+ * </pre>
+ *
+ * <h2>Example 2 - Detect a UTF-8 BOM (but don't exclude it)</h2>
+ *
+ * <pre>
+ * boolean include = true;
+ * BOMInputStream bomIn = new BOMInputStream(in, include);
+ * if (bomIn.hasBOM()) {
+ *     // has a UTF-8 BOM
+ * }
+ * </pre>
+ *
+ * <h2>Example 3 - Detect Multiple BOMs</h2>
+ *
+ * <pre>
+ * BOMInputStream bomIn = new BOMInputStream(in,
+ *   ByteOrderMark.UTF_16LE, ByteOrderMark.UTF_16BE,
+ *   ByteOrderMark.UTF_32LE, ByteOrderMark.UTF_32BE
+ *   );
+ * if (bomIn.hasBOM() == false) {
+ *     // No BOM found
+ * } else if (bomIn.hasBOM(ByteOrderMark.UTF_16LE)) {
+ *     // has a UTF-16LE BOM
+ * } else if (bomIn.hasBOM(ByteOrderMark.UTF_16BE)) {
+ *     // has a UTF-16BE BOM
+ * } else if (bomIn.hasBOM(ByteOrderMark.UTF_32LE)) {
+ *     // has a UTF-32LE BOM
+ * } else if (bomIn.hasBOM(ByteOrderMark.UTF_32BE)) {
+ *     // has a UTF-32BE BOM
+ * }
+ * </pre>
+ *
+ * @see ByteOrderMark
+ * @see <a href="http://en.wikipedia.org/wiki/Byte_order_mark">Wikipedia - Byte Order Mark</a>
+ * @since 2.0
+ */
+public class BOMInputStream extends ProxyInputStream {
+    private final boolean include;
+    /**
+     * BOMs are sorted from longest to shortest.
+     */
+    private final List<ByteOrderMark> boms;
+    private ByteOrderMark byteOrderMark;
+    private int[] firstBytes;
+    private int fbLength;
+    private int fbIndex;
+    private int markFbIndex;
+    private boolean markedAtStart;
+
+    /**
+     * Constructs a new BOM InputStream that excludes a {@link ByteOrderMark#UTF_8} BOM.
+     *
+     * @param delegate the InputStream to delegate to
+     */
+    @SuppressWarnings("unused")
+    public BOMInputStream(final InputStream delegate) {
+        this(delegate, false, ByteOrderMark.UTF_8);
+    }
+
+    /**
+     * Constructs a new BOM InputStream that detects a a {@link ByteOrderMark#UTF_8} and optionally includes it.
+     *
+     * @param delegate the InputStream to delegate to
+     * @param include  true to include the UTF-8 BOM or false to exclude it
+     */
+    @SuppressWarnings("unused")
+    public BOMInputStream(final InputStream delegate, final boolean include) {
+        this(delegate, include, ByteOrderMark.UTF_8);
+    }
+
+    /**
+     * Constructs a new BOM InputStream that excludes the specified BOMs.
+     *
+     * @param delegate the InputStream to delegate to
+     * @param boms     The BOMs to detect and exclude
+     */
+    @SuppressWarnings("unused")
+    public BOMInputStream(final InputStream delegate, final ByteOrderMark... boms) {
+        this(delegate, false, boms);
+    }
+
+    /**
+     * Compares ByteOrderMark objects in descending length order.
+     */
+    private static final Comparator<ByteOrderMark> ByteOrderMarkLengthComparator = (bom1, bom2) -> {
+        final int len1 = bom1.length();
+        final int len2 = bom2.length();
+        return Integer.compare(len2, len1);
+    };
+
+    /**
+     * Constructs a new BOM InputStream that detects the specified BOMs and optionally includes them.
+     *
+     * @param delegate the InputStream to delegate to
+     * @param include  true to include the specified BOMs or false to exclude them
+     * @param boms     The BOMs to detect and optionally exclude
+     */
+    public BOMInputStream(final InputStream delegate, final boolean include, final ByteOrderMark... boms) {
+        super(delegate);
+        if (IOUtil.length(boms) == 0) {
+            throw new IllegalArgumentException("No BOMs specified");
+        }
+        this.include = include;
+        final List<ByteOrderMark> list = Arrays.asList(boms);
+        // Sort the BOMs to match the longest BOM first because some BOMs have the same starting two bytes.
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+            list.sort(ByteOrderMarkLengthComparator);
+        }
+        this.boms = list;
+
+    }
+
+    /**
+     * Indicates whether the stream contains one of the specified BOMs.
+     *
+     * @return true if the stream has one of the specified BOMs, otherwise false if it does not
+     * @throws IOException if an error reading the first bytes of the stream occurs
+     */
+    @SuppressWarnings("unused")
+    public boolean hasBOM() throws IOException {
+        return getBOM() != null;
+    }
+
+    /**
+     * Indicates whether the stream contains the specified BOM.
+     *
+     * @param bom The BOM to check for
+     * @return true if the stream has the specified BOM, otherwise false if it does not
+     * @throws IllegalArgumentException if the BOM is not one the stream is configured to detect
+     * @throws IOException              if an error reading the first bytes of the stream occurs
+     */
+    @SuppressWarnings("unused")
+    public boolean hasBOM(final ByteOrderMark bom) throws IOException {
+        if (!boms.contains(bom)) {
+            throw new IllegalArgumentException("Stream not configure to detect " + bom);
+        }
+        getBOM();
+        return byteOrderMark != null && byteOrderMark.equals(bom);
+    }
+
+    /**
+     * Return the BOM (Byte Order Mark).
+     *
+     * @return The BOM or null if none
+     * @throws IOException if an error reading the first bytes of the stream occurs
+     */
+    public ByteOrderMark getBOM() throws IOException {
+        if (firstBytes == null) {
+            fbLength = 0;
+            // BOMs are sorted from longest to shortest
+            final int maxBomSize = boms.get(0).length();
+            firstBytes = new int[maxBomSize];
+            // Read first maxBomSize bytes
+            for (int i = 0; i < firstBytes.length; i++) {
+                firstBytes[i] = in.read();
+                fbLength++;
+                if (firstBytes[i] < 0) {
+                    break;
+                }
+            }
+            // match BOM in firstBytes
+            byteOrderMark = find();
+            if (byteOrderMark != null) {
+                if (!include) {
+                    if (byteOrderMark.length() < firstBytes.length) {
+                        fbIndex = byteOrderMark.length();
+                    } else {
+                        fbLength = 0;
+                    }
+                }
+            }
+        }
+        return byteOrderMark;
+    }
+
+    /**
+     * Return the BOM charset Name - {@link ByteOrderMark#getCharsetName()}.
+     *
+     * @return The BOM charset Name or null if no BOM found
+     * @throws IOException if an error reading the first bytes of the stream occurs
+     */
+    public String getBOMCharsetName() throws IOException {
+        getBOM();
+        return byteOrderMark == null ? null : byteOrderMark.getCharsetName();
+    }
+
+    /**
+     * This method reads and either preserves or skips the first bytes in the stream. It behaves like the single-byte
+     * <code>read()</code> method, either returning a valid byte or -1 to indicate that the initial bytes have been
+     * processed already.
+     *
+     * @return the byte read (excluding BOM) or -1 if the end of stream
+     * @throws IOException if an I/O error occurs
+     */
+    private int readFirstBytes() throws IOException {
+        getBOM();
+        return fbIndex < fbLength ? firstBytes[fbIndex++] : EOF;
+    }
+
+    /**
+     * Find a BOM with the specified bytes.
+     *
+     * @return The matched BOM or null if none matched
+     */
+    private ByteOrderMark find() {
+        for (final ByteOrderMark bom : boms) {
+            if (matches(bom)) {
+                return bom;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Check if the bytes match a BOM.
+     *
+     * @param bom The BOM
+     * @return true if the bytes match the bom, otherwise false
+     */
+    private boolean matches(final ByteOrderMark bom) {
+        // if (bom.length() != fbLength) {
+        // return false;
+        // }
+        // firstBytes may be bigger than the BOM bytes
+        for (int i = 0; i < bom.length(); i++) {
+            if (bom.get(i) != firstBytes[i]) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    // ----------------------------------------------------------------------------
+    // Implementation of InputStream
+    // ----------------------------------------------------------------------------
+
+    /**
+     * Invokes the delegate's <code>read()</code> method, detecting and optionally skipping BOM.
+     *
+     * @return the byte read (excluding BOM) or -1 if the end of stream
+     * @throws IOException if an I/O error occurs
+     */
+    @Override
+    public int read() throws IOException {
+        final int b = readFirstBytes();
+        return b >= 0 ? b : in.read();
+    }
+
+    /**
+     * Invokes the delegate's <code>read(byte[], int, int)</code> method, detecting and optionally skipping BOM.
+     *
+     * @param buf the buffer to read the bytes into
+     * @param off The start offset
+     * @param len The number of bytes to read (excluding BOM)
+     * @return the number of bytes read or -1 if the end of stream
+     * @throws IOException if an I/O error occurs
+     */
+    @Override
+    public int read(final byte[] buf, int off, int len) throws IOException {
+        int firstCount = 0;
+        int b = 0;
+        while (len > 0 && b >= 0) {
+            b = readFirstBytes();
+            if (b >= 0) {
+                buf[off++] = (byte) (b & 0xFF);
+                len--;
+                firstCount++;
+            }
+        }
+        final int secondCount = in.read(buf, off, len);
+        return secondCount < 0 ? firstCount > 0 ? firstCount : EOF : firstCount + secondCount;
+    }
+
+    /**
+     * Invokes the delegate's <code>read(byte[])</code> method, detecting and optionally skipping BOM.
+     *
+     * @param buf the buffer to read the bytes into
+     * @return the number of bytes read (excluding BOM) or -1 if the end of stream
+     * @throws IOException if an I/O error occurs
+     */
+    @Override
+    public int read(final byte[] buf) throws IOException {
+        return read(buf, 0, buf.length);
+    }
+
+    /**
+     * Invokes the delegate's <code>mark(int)</code> method.
+     *
+     * @param readlimit read ahead limit
+     */
+    @Override
+    public synchronized void mark(final int readlimit) {
+        markFbIndex = fbIndex;
+        markedAtStart = firstBytes == null;
+        in.mark(readlimit);
+    }
+
+    /**
+     * Invokes the delegate's <code>reset()</code> method.
+     *
+     * @throws IOException if an I/O error occurs
+     */
+    @Override
+    public synchronized void reset() throws IOException {
+        fbIndex = markFbIndex;
+        if (markedAtStart) {
+            firstBytes = null;
+        }
+
+        in.reset();
+    }
+
+    /**
+     * Invokes the delegate's <code>skip(long)</code> method, detecting and optionally skipping BOM.
+     *
+     * @param n the number of bytes to skip
+     * @return the number of bytes to skipped or -1 if the end of stream
+     * @throws IOException if an I/O error occurs
+     */
+    @Override
+    public long skip(final long n) throws IOException {
+        int skipped = 0;
+        while ((n > skipped) && (readFirstBytes() >= 0)) {
+            skipped++;
+        }
+        return in.skip(n - skipped) + skipped;
+    }
+}

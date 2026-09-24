@@ -1,1 +1,11 @@
-PHZlY3RvciBhbmRyb2lkOmF1dG9NaXJyb3JlZD0idHJ1ZSIKICAgIGFuZHJvaWQ6aGVpZ2h0PSIyNGRwIgogICAgYW5kcm9pZDp0aW50PSIjMDAwMDAwIgogICAgYW5kcm9pZDp2aWV3cG9ydEhlaWdodD0iMjQiCiAgICBhbmRyb2lkOnZpZXdwb3J0V2lkdGg9IjI0IgogICAgYW5kcm9pZDp3aWR0aD0iMjRkcCIKICAgIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+CiAgICA8cGF0aAogICAgICAgIGFuZHJvaWQ6ZmlsbENvbG9yPSJAYW5kcm9pZDpjb2xvci93aGl0ZSIKICAgICAgICBhbmRyb2lkOnBhdGhEYXRhPSJNMTcsN2wtMS40MSwxLjQxTDE4LjE3LDExSDh2MmgxMC4xN2wtMi41OCwyLjU4TDE3LDE3bDUsLTV6TTQsNWg4VjNINGMtMS4xLDAgLTIsMC45IC0yLDJ2MTRjMCwxLjEgMC45LDIgMiwyaDh2LTJINFY1eiIgLz4KPC92ZWN0b3I+
+<vector android:autoMirrored="true"
+    android:height="24dp"
+    android:tint="#000000"
+    android:viewportHeight="24"
+    android:viewportWidth="24"
+    android:width="24dp"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M17,7l-1.41,1.41L18.17,11H8v2h10.17l-2.58,2.58L17,17l5,-5zM4,5h8V3H4c-1.1,0 -2,0.9 -2,2v14c0,1.1 0.9,2 2,2h8v-2H4V5z" />
+</vector>

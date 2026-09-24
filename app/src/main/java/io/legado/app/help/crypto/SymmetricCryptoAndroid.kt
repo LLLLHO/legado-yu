@@ -1,1 +1,47 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY3J5cHRvCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBjbi5odXRvb2wuY29yZS5jb2RlYy5CYXNlNjQKaW1wb3J0IGNuLmh1dG9vbC5jb3JlLnV0aWwuSGV4VXRpbAppbXBvcnQgY24uaHV0b29sLmNyeXB0by5zeW1tZXRyaWMuU3ltbWV0cmljQ3J5cHRvCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkVuY29kZXJVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc0hleAppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5DaGFyc2V0CgpAS2VlcApjbGFzcyBTeW1tZXRyaWNDcnlwdG9BbmRyb2lkKAogICAgYWxnb3JpdGhtOiBTdHJpbmcsCiAgICBrZXk6IEJ5dGVBcnJheT8sCikgOiBTeW1tZXRyaWNDcnlwdG8oYWxnb3JpdGhtLCBrZXkpIHsKCiAgICBvdmVycmlkZSBmdW4gZW5jcnlwdEJhc2U2NChkYXRhOiBCeXRlQXJyYXkpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBFbmNvZGVyVXRpbHMuYmFzZTY0RW5jb2RlKGVuY3J5cHQoZGF0YSkpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGVuY3J5cHRCYXNlNjQoZGF0YTogU3RyaW5nLCBjaGFyc2V0OiBTdHJpbmc/KTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gRW5jb2RlclV0aWxzLmJhc2U2NEVuY29kZShlbmNyeXB0KGRhdGEsIGNoYXJzZXQpKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBlbmNyeXB0QmFzZTY0KGRhdGE6IFN0cmluZywgY2hhcnNldDogQ2hhcnNldD8pOiBTdHJpbmcgewogICAgICAgIHJldHVybiBFbmNvZGVyVXRpbHMuYmFzZTY0RW5jb2RlKGVuY3J5cHQoZGF0YSwgY2hhcnNldCkpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGVuY3J5cHRCYXNlNjQoZGF0YTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gRW5jb2RlclV0aWxzLmJhc2U2NEVuY29kZShlbmNyeXB0KGRhdGEpKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBlbmNyeXB0QmFzZTY0KGRhdGE6IElucHV0U3RyZWFtKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gRW5jb2RlclV0aWxzLmJhc2U2NEVuY29kZShlbmNyeXB0KGRhdGEpKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBkZWNyeXB0KGRhdGE6IFN0cmluZyk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIGJ5dGVzID0gaWYgKGRhdGEuaXNIZXgoKSkgewogICAgICAgICAgICBIZXhVdGlsLmRlY29kZUhleChkYXRhKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIEJhc2U2NC5kZWNvZGUoZGF0YSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGRlY3J5cHQoYnl0ZXMpCiAgICB9Cgp9Cg==
+package io.legado.app.help.crypto
+
+import androidx.annotation.Keep
+import cn.hutool.core.codec.Base64
+import cn.hutool.core.util.HexUtil
+import cn.hutool.crypto.symmetric.SymmetricCrypto
+import io.legado.app.utils.EncoderUtils
+import io.legado.app.utils.isHex
+import java.io.InputStream
+import java.nio.charset.Charset
+
+@Keep
+class SymmetricCryptoAndroid(
+    algorithm: String,
+    key: ByteArray?,
+) : SymmetricCrypto(algorithm, key) {
+
+    override fun encryptBase64(data: ByteArray): String {
+        return EncoderUtils.base64Encode(encrypt(data))
+    }
+
+    override fun encryptBase64(data: String, charset: String?): String {
+        return EncoderUtils.base64Encode(encrypt(data, charset))
+    }
+
+    override fun encryptBase64(data: String, charset: Charset?): String {
+        return EncoderUtils.base64Encode(encrypt(data, charset))
+    }
+
+    override fun encryptBase64(data: String): String {
+        return EncoderUtils.base64Encode(encrypt(data))
+    }
+
+    override fun encryptBase64(data: InputStream): String {
+        return EncoderUtils.base64Encode(encrypt(data))
+    }
+
+    override fun decrypt(data: String): ByteArray {
+        val bytes = if (data.isHex()) {
+            HexUtil.decodeHex(data)
+        } else {
+            Base64.decode(data)
+        }
+        return decrypt(bytes)
+    }
+
+}

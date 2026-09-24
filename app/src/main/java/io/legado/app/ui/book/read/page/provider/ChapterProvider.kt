@@ -1,1 +1,410 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLnByb3ZpZGVyCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYWludC5Gb250TWV0cmljcwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0RgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5UeXBlZmFjZQppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5vcy5TeXN0ZW1DbG9jawppbXBvcnQgYW5kcm9pZC50ZXh0LlN0YXRpY0xheW91dAppbXBvcnQgYW5kcm9pZC50ZXh0LlRleHRQYWludAppbXBvcnQgYW5kcm9pZHguY29yZS5vcy5wb3N0RGVsYXllZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuRXZlbnRCdXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLkJvb2tDb250ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5pc0VwdWIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5BcHBGb250CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5SZWFkQm9va0NvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5SZWFkZXJGb250V2VpZ2h0CmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlJlYWRCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLlRleHRDaGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLlJlYWxQYXRoVXRpbAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5idWlsZE1haW5IYW5kbGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRwVG9QeAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc0NvbnRlbnRTY2hlbWUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaXNQYWQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucG9zdEV2ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNwVG9QeAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50ZXh0SGVpZ2h0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgYW5kcm9pZHguY29yZS5uZXQudG9VcmkKCi8qKgogKiDop6PmnpDlhoXlrrnnlJ/miJDnq6DoioLlkozpobXpnaIKICovCkBTdXBwcmVzcygiREVQUkVDQVRJT04iLCAiQ29uc3RQcm9wZXJ0eU5hbWUiKQpvYmplY3QgQ2hhcHRlclByb3ZpZGVyIHsKICAgIC8v55So5LqO5Zu+54mH5a2X55qE5pu/5o2iCiAgICBjb25zdCB2YWwgc3JjUmVwbGFjZVN0ciA9ICLooq4iIC8v4pap4pajIC8v6L+Z5piv5LiN5bqU6K+l5a2Y5Zyo55qE5rGJ5a2XLOS8muabv+aNouS4uuelou+8jOi/meS4quWtl+espueUqOadpeagh+iusAogICAgY29uc3QgdmFsIHNyY1JlcGxhY2VDaGFyID0gJ+iiricKICAgIGNvbnN0IHZhbCBzcmNSZXBsYWNlbWVudENoYXIgPSAn56WiJwogICAgLy/nlKjkuo7or4TorrrmjInpkq7nmoTmm7/mjaIKICAgIGNvbnN0IHZhbCByZXZpZXdTdHIgPSAi6qeBIgogICAgY29uc3QgdmFsIHJldmlld0NoYXIgPSAn6qeBJwogICAgY29uc3QgdmFsIGluZGVudENoYXIgPSAi44CAIgoKICAgIEBKdm1TdGF0aWMKICAgIHZhciB2aWV3V2lkdGggPSAwCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICBASnZtU3RhdGljCiAgICB2YXIgdmlld0hlaWdodCA9IDAKICAgICAgICBwcml2YXRlIHNldAoKICAgIEBKdm1TdGF0aWMKICAgIHZhciBwYWRkaW5nTGVmdCA9IDAKICAgICAgICBwcml2YXRlIHNldAoKICAgIEBKdm1TdGF0aWMKICAgIHZhciBwYWRkaW5nVG9wID0gMAogICAgICAgIHByaXZhdGUgc2V0CgogICAgQEp2bVN0YXRpYwogICAgdmFyIHBhZGRpbmdSaWdodCA9IDAKICAgICAgICBwcml2YXRlIHNldAoKICAgIEBKdm1TdGF0aWMKICAgIHZhciBwYWRkaW5nQm90dG9tID0gMAogICAgICAgIHByaXZhdGUgc2V0CgogICAgQEp2bVN0YXRpYwogICAgdmFyIHZpc2libGVXaWR0aCA9IDAKICAgICAgICBwcml2YXRlIHNldAoKICAgIEBKdm1TdGF0aWMKICAgIHZhciB2aXNpYmxlSGVpZ2h0ID0gMAogICAgICAgIHByaXZhdGUgc2V0CgogICAgQEp2bVN0YXRpYwogICAgdmFyIHZpc2libGVSaWdodCA9IDAKICAgICAgICBwcml2YXRlIHNldAoKICAgIEBKdm1TdGF0aWMKICAgIHZhciB2aXNpYmxlQm90dG9tID0gMAogICAgICAgIHByaXZhdGUgc2V0CgogICAgQEp2bVN0YXRpYwogICAgdmFyIGxpbmVTcGFjaW5nRXh0cmEgPSAwZgogICAgICAgIHByaXZhdGUgc2V0CgogICAgQEp2bVN0YXRpYwogICAgdmFyIHBhcmFncmFwaFNwYWNpbmcgPSAwCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICBASnZtU3RhdGljCiAgICB2YXIgdGl0bGVUb3BTcGFjaW5nID0gMAogICAgICAgIHByaXZhdGUgc2V0CgogICAgQEp2bVN0YXRpYwogICAgdmFyIHRpdGxlQm90dG9tU3BhY2luZyA9IDAKICAgICAgICBwcml2YXRlIHNldAoKICAgIEBKdm1TdGF0aWMKICAgIHZhciBpbmRlbnRDaGFyV2lkdGggPSAwZgogICAgICAgIHByaXZhdGUgc2V0CgogICAgQEp2bVN0YXRpYwogICAgdmFyIHRpdGxlUGFpbnRUZXh0SGVpZ2h0ID0gMGYKICAgICAgICBwcml2YXRlIHNldAoKICAgIEBKdm1TdGF0aWMKICAgIHZhciBjb250ZW50UGFpbnRUZXh0SGVpZ2h0ID0gMGYKICAgICAgICBwcml2YXRlIHNldAoKICAgIEBKdm1TdGF0aWMKICAgIHZhciB0aXRsZVBhaW50Rm9udE1ldHJpY3MgPSBGb250TWV0cmljcygpCgogICAgQEp2bVN0YXRpYwogICAgdmFyIGNvbnRlbnRQYWludEZvbnRNZXRyaWNzID0gRm9udE1ldHJpY3MoKQoKICAgIEBKdm1TdGF0aWMKICAgIHZhciB0eXBlZmFjZTogVHlwZWZhY2U/ID0gVHlwZWZhY2UuREVGQVVMVAogICAgICAgIHByaXZhdGUgc2V0CgogICAgQEp2bVN0YXRpYwogICAgdmFyIHRpdGxlUGFpbnQ6IFRleHRQYWludCA9IFRleHRQYWludCgpCgogICAgQEp2bVN0YXRpYwogICAgdmFyIGNvbnRlbnRQYWludDogVGV4dFBhaW50ID0gVGV4dFBhaW50KCkKCiAgICBASnZtU3RhdGljCiAgICB2YXIgcmV2aWV3UGFpbnQ6IFRleHRQYWludCA9IFRleHRQYWludCgpCgogICAgQEp2bVN0YXRpYwogICAgdmFyIGRvdWJsZVBhZ2UgPSBmYWxzZQogICAgICAgIHByaXZhdGUgc2V0CgogICAgQEp2bVN0YXRpYwogICAgdmFyIHZpc2libGVSZWN0ID0gUmVjdEYoKQoKICAgIHByaXZhdGUgdmFsIGhhbmRsZXIgYnkgbGF6eSB7CiAgICAgICAgYnVpbGRNYWluSGFuZGxlcigpCiAgICB9CgogICAgcHJpdmF0ZSB2YXIgdXBWaWV3U2l6ZVJ1bm5hYmxlOiBSdW5uYWJsZT8gPSBudWxsCgogICAgLyoqCiAgICAgKiBEZWFkbGluZSB1bnRpbCB3aGljaCByZXBvcnRlZCB2aWV3IHNpemVzIGFyZSBhZG9wdGVkIGltbWVkaWF0ZWx5LgogICAgICoKICAgICAqIFRoaXMgb2JqZWN0IG91dGxpdmVzIHRoZSByZWFkZXIsIHNvIFt2aWV3V2lkdGhdL1t2aWV3SGVpZ2h0XSBzdGlsbCBob2xkIHRoZSBzaXplCiAgICAgKiBmcm9tIHRoZSBwcmV2aW91cyB2aXNpdCB3aGVuIGEgYm9vayBpcyBvcGVuZWQgYWdhaW4uIE9wZW5pbmcgYWx3YXlzIHJlcG9ydHMgdHdvCiAgICAgKiBzaXplcyDigJQgZmlyc3QgdGhlIGZ1bGwgaGVpZ2h0LCB0aGVuIHRoZSBzaG9ydGVyIG9uZSBvbmNlIHRoZSBuYXZpZ2F0aW9uLWJhciBpbnNldHMKICAgICAqIGFycml2ZSBhbmQgdGhlIGJvdHRvbSBzcGFjZXIgZXhwYW5kcyDigJQgYW5kIHRoZSBoZWlnaHQtb25seSBkZWJvdW5jZSBiZWxvdyBtYWRlCiAgICAgKiB3aGljaCBvZiB0aGVtIHdvbiBkZXBlbmQgb24gaG93IHRob3NlIHBhc3NlcyBpbnRlcmxlYXZlZCB3aXRoIHRoZSBzdGFsZSB2YWx1ZSwKICAgICAqIHNvIGNvbnNlY3V0aXZlIHZpc2l0cyBhbHRlcm5hdGVkIGJldHdlZW4gdGV4dCBydW5uaW5nIHRvIHRoZSBib3R0b20gZWRnZSBhbmQgdGV4dAogICAgICogc3RvcHBpbmcgYWJvdmUgdGhlIG5hdmlnYXRpb24gYmFyLiBXaGlsZSB0aGUgcmVhZGVyIGlzIHN0aWxsIHNldHRsaW5nIHRoZXJlIGlzCiAgICAgKiBub3RoaW5nIGxhaWQgb3V0IHRvIHByb3RlY3QgZnJvbSBjaHVybiwgc28gYWRvcHQgZXZlcnkgc2l6ZSBhcyBpdCBhcnJpdmVzLgogICAgICovCiAgICBwcml2YXRlIHZhciB2aWV3U2l6ZVNldHRsZURlYWRsaW5lID0gMEwKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBWSUVXX1NJWkVfU0VUVExFX1dJTkRPVyA9IDE1MDBMCgogICAgcHJpdmF0ZSB2YWwgaXNWaWV3U2l6ZVNldHRsaW5nOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBTeXN0ZW1DbG9jay51cHRpbWVNaWxsaXMoKSA8IHZpZXdTaXplU2V0dGxlRGVhZGxpbmUKCiAgICAvKiogQ2FsbGVkIHdoZW4gYSByZWFkZXIgdmlldyBpcyBhdHRhY2hlZCwgaS5lLiBhIGZyZXNoIHJvdW5kIG9mIHNpemluZyBiZWdpbnMuICovCiAgICBmdW4gbWFya1ZpZXdTaXplVW5zZXR0bGVkKCkgewogICAgICAgIHZpZXdTaXplU2V0dGxlRGVhZGxpbmUgPSBTeXN0ZW1DbG9jay51cHRpbWVNaWxsaXMoKSArIFZJRVdfU0laRV9TRVRUTEVfV0lORE9XCiAgICAgICAgdXBWaWV3U2l6ZVJ1bm5hYmxlPy5sZXQoaGFuZGxlcjo6cmVtb3ZlQ2FsbGJhY2tzKQogICAgICAgIHVwVmlld1NpemVSdW5uYWJsZSA9IG51bGwKICAgIH0KCiAgICBpbml0IHsKICAgICAgICB1cFN0eWxlKCkKICAgIH0KCiAgICBmdW4gZ2V0VGV4dENoYXB0ZXJBc3luYygKICAgICAgICBzY29wZTogQ29yb3V0aW5lU2NvcGUsCiAgICAgICAgYm9vazogQm9vaywKICAgICAgICBib29rQ2hhcHRlcjogQm9va0NoYXB0ZXIsCiAgICAgICAgZGlzcGxheVRpdGxlOiBTdHJpbmcsCiAgICAgICAgYm9va0NvbnRlbnQ6IEJvb2tDb250ZW50LAogICAgICAgIGNoYXB0ZXJTaXplOiBJbnQsCiAgICApOiBUZXh0Q2hhcHRlciB7CgogICAgICAgIHZhbCB0ZXh0Q2hhcHRlciA9IFRleHRDaGFwdGVyKAogICAgICAgICAgICBib29rQ2hhcHRlciwKICAgICAgICAgICAgYm9va0NoYXB0ZXIuaW5kZXgsIGRpc3BsYXlUaXRsZSwKICAgICAgICAgICAgY2hhcHRlclNpemUsCiAgICAgICAgICAgIGJvb2tDb250ZW50LnNhbWVUaXRsZVJlbW92ZWQsCiAgICAgICAgICAgIGJvb2tDaGFwdGVyLmlzVmlwLAogICAgICAgICAgICBib29rQ2hhcHRlci5pc1BheSwKICAgICAgICAgICAgYm9va0NvbnRlbnQuZWZmZWN0aXZlUmVwbGFjZVJ1bGVzCiAgICAgICAgKS5hcHBseSB7CiAgICAgICAgICAgIGNyZWF0ZUxheW91dChzY29wZSwgYm9vaywgYm9va0NvbnRlbnQpCiAgICAgICAgfQoKICAgICAgICByZXR1cm4gdGV4dENoYXB0ZXIKICAgIH0KCiAgICAvKioKICAgICAqIOabtOaWsOagt+W8jwogICAgICovCiAgICBmdW4gdXBTdHlsZSgpIHsKICAgICAgICBBcHBGb250Lm9uUmVhZGVyRm9udENoYW5nZWQoKQogICAgICAgIHR5cGVmYWNlID0gZ2V0VHlwZWZhY2UoUmVhZEJvb2tDb25maWcudGV4dEZvbnQpCiAgICAgICAgZ2V0UGFpbnRzKHR5cGVmYWNlKS5sZXQgewogICAgICAgICAgICB0aXRsZVBhaW50ID0gaXQuZmlyc3QKICAgICAgICAgICAgY29udGVudFBhaW50ID0gaXQuc2Vjb25kCi8vICAgICAgICAgICAgcmV2aWV3UGFpbnQuY29sb3IgPSBjb250ZW50UGFpbnQuY29sb3IKLy8gICAgICAgICAgICByZXZpZXdQYWludC50ZXh0U2l6ZSA9IGNvbnRlbnRQYWludC50ZXh0U2l6ZSAqIDAuNDVmCi8vICAgICAgICAgICAgcmV2aWV3UGFpbnQudGV4dEFsaWduID0gUGFpbnQuQWxpZ24uQ0VOVEVSCiAgICAgICAgfQogICAgICAgIC8v6Ze06LedCiAgICAgICAgbGluZVNwYWNpbmdFeHRyYSA9IFJlYWRCb29rQ29uZmlnLmxpbmVTcGFjaW5nRXh0cmEgLyAxMGYKICAgICAgICBwYXJhZ3JhcGhTcGFjaW5nID0gUmVhZEJvb2tDb25maWcucGFyYWdyYXBoU3BhY2luZwogICAgICAgIHRpdGxlVG9wU3BhY2luZyA9IFJlYWRCb29rQ29uZmlnLnRpdGxlVG9wU3BhY2luZy5kcFRvUHgoKQogICAgICAgIHRpdGxlQm90dG9tU3BhY2luZyA9IFJlYWRCb29rQ29uZmlnLnRpdGxlQm90dG9tU3BhY2luZy5kcFRvUHgoKQogICAgICAgIHZhbCBib2R5SW5kZW50ID0gUmVhZEJvb2tDb25maWcucGFyYWdyYXBoSW5kZW50CiAgICAgICAgaW5kZW50Q2hhcldpZHRoID0gaWYgKGJvZHlJbmRlbnQuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIHZhciBpbmRlbnRXaWR0aCA9IFN0YXRpY0xheW91dC5nZXREZXNpcmVkV2lkdGgoYm9keUluZGVudCwgY29udGVudFBhaW50KQogICAgICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuVkFOSUxMQV9JQ0VfQ1JFQU0pIHsKICAgICAgICAgICAgICAgIGluZGVudFdpZHRoICs9IGNvbnRlbnRQYWludC5sZXR0ZXJTcGFjaW5nICogY29udGVudFBhaW50LnRleHRTaXplCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaW5kZW50V2lkdGggLyBib2R5SW5kZW50Lmxlbmd0aAogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIDBmCiAgICAgICAgfQogICAgICAgIHRpdGxlUGFpbnRUZXh0SGVpZ2h0ID0gdGl0bGVQYWludC50ZXh0SGVpZ2h0CiAgICAgICAgY29udGVudFBhaW50VGV4dEhlaWdodCA9IGNvbnRlbnRQYWludC50ZXh0SGVpZ2h0CiAgICAgICAgdGl0bGVQYWludEZvbnRNZXRyaWNzID0gdGl0bGVQYWludC5mb250TWV0cmljcwogICAgICAgIGNvbnRlbnRQYWludEZvbnRNZXRyaWNzID0gY29udGVudFBhaW50LmZvbnRNZXRyaWNzCiAgICAgICAgdXBMYXlvdXQoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldFR5cGVmYWNlKGZvbnRQYXRoOiBTdHJpbmcpOiBUeXBlZmFjZT8gewogICAgICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIGZvbnRQYXRoLmlzQ29udGVudFNjaGVtZSgpICYmIEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk8gLT4gewogICAgICAgICAgICAgICAgICAgIGFwcEN0eC5jb250ZW50UmVzb2x2ZXIKICAgICAgICAgICAgICAgICAgICAgICAgLm9wZW5GaWxlRGVzY3JpcHRvcihmb250UGF0aC50b1VyaSgpLCAiciIpISEKICAgICAgICAgICAgICAgICAgICAgICAgLnVzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBUeXBlZmFjZS5CdWlsZGVyKGl0LmZpbGVEZXNjcmlwdG9yKS5idWlsZCgpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBmb250UGF0aC5pc0NvbnRlbnRTY2hlbWUoKSAtPiB7CiAgICAgICAgICAgICAgICAgICAgVHlwZWZhY2UuY3JlYXRlRnJvbUZpbGUoUmVhbFBhdGhVdGlsLmdldFBhdGgoYXBwQ3R4LCBmb250UGF0aC50b1VyaSgpKSkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBmb250UGF0aC5pc05vdEVtcHR5KCkgLT4gVHlwZWZhY2UuY3JlYXRlRnJvbUZpbGUoZm9udFBhdGgpCiAgICAgICAgICAgICAgICBlbHNlIC0+IHdoZW4gKEFwcENvbmZpZy5zeXN0ZW1UeXBlZmFjZXMpIHsKICAgICAgICAgICAgICAgICAgICAxIC0+IFR5cGVmYWNlLlNFUklGCiAgICAgICAgICAgICAgICAgICAgMiAtPiBUeXBlZmFjZS5NT05PU1BBQ0UKICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IFR5cGVmYWNlLlNBTlNfU0VSSUYKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0uZ2V0T3JFbHNlIHsKICAgICAgICAgICAgUmVhZEJvb2tDb25maWcudGV4dEZvbnQgPSAiIgogICAgICAgICAgICBSZWFkQm9va0NvbmZpZy5zYXZlKCkKICAgICAgICAgICAgVHlwZWZhY2UuU0FOU19TRVJJRgogICAgICAgIH0gPzogVHlwZWZhY2UuREVGQVVMVAogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldFBhaW50cyh0eXBlZmFjZTogVHlwZWZhY2U/KTogUGFpcjxUZXh0UGFpbnQsIFRleHRQYWludD4gewogICAgICAgIC8vIOWtl+S9k+e7n+S4gOWkhOeQhgogICAgICAgIHZhbCBib2xkID0gVHlwZWZhY2UuY3JlYXRlKHR5cGVmYWNlLCBUeXBlZmFjZS5CT0xEKQogICAgICAgIHZhbCBub3JtYWwgPSBUeXBlZmFjZS5jcmVhdGUodHlwZWZhY2UsIFR5cGVmYWNlLk5PUk1BTCkKICAgICAgICB2YWwgdGV4dFdlaWdodCA9IFJlYWRCb29rQ29uZmlnLnRleHRXZWlnaHQKICAgICAgICB2YWwgdGl0bGVXZWlnaHQgPSBSZWFkZXJGb250V2VpZ2h0LnRpdGxlV2VpZ2h0KHRleHRXZWlnaHQpCiAgICAgICAgdmFsICh0aXRsZUZvbnQsIHRleHRGb250KSA9IGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5QKSB7CiAgICAgICAgICAgIFBhaXIoCiAgICAgICAgICAgICAgICBUeXBlZmFjZS5jcmVhdGUodHlwZWZhY2UsIHRpdGxlV2VpZ2h0LCBmYWxzZSksCiAgICAgICAgICAgICAgICBUeXBlZmFjZS5jcmVhdGUodHlwZWZhY2UsIHRleHRXZWlnaHQsIGZhbHNlKQogICAgICAgICAgICApCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgUGFpcigKICAgICAgICAgICAgICAgIGlmICh0aXRsZVdlaWdodCA+PSA2MDApIGJvbGQgZWxzZSBub3JtYWwsCiAgICAgICAgICAgICAgICBpZiAodGV4dFdlaWdodCA+PSA2MDApIGJvbGQgZWxzZSBub3JtYWwKICAgICAgICAgICAgKQogICAgICAgIH0KCiAgICAgICAgLy/moIfpopgKICAgICAgICB2YWwgdFBhaW50ID0gVGV4dFBhaW50KCkKICAgICAgICB0UGFpbnQuY29sb3IgPSBSZWFkQm9va0NvbmZpZy50ZXh0Q29sb3IKICAgICAgICB0UGFpbnQubGV0dGVyU3BhY2luZyA9IFJlYWRCb29rQ29uZmlnLmxldHRlclNwYWNpbmcKICAgICAgICB0UGFpbnQudHlwZWZhY2UgPSB0aXRsZUZvbnQKICAgICAgICB0UGFpbnQudGV4dFNpemUgPSB3aXRoKFJlYWRCb29rQ29uZmlnKSB7IHRleHRTaXplICsgdGl0bGVTaXplIH0udG9GbG9hdCgpLnNwVG9QeCgpCiAgICAgICAgdFBhaW50LmlzQW50aUFsaWFzID0gdHJ1ZQogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPD0gQnVpbGQuVkVSU0lPTl9DT0RFUy5RICYmIEFwcENvbmZpZy5vcHRpbWl6ZVJlbmRlcikgewogICAgICAgICAgICB0UGFpbnQuaXNMaW5lYXJUZXh0ID0gdHJ1ZQogICAgICAgIH0KICAgICAgICAvL+ato+aWhwogICAgICAgIHZhbCBjUGFpbnQgPSBUZXh0UGFpbnQoKQogICAgICAgIGNQYWludC5jb2xvciA9IFJlYWRCb29rQ29uZmlnLnRleHRDb2xvcgogICAgICAgIGNQYWludC5sZXR0ZXJTcGFjaW5nID0gUmVhZEJvb2tDb25maWcubGV0dGVyU3BhY2luZwogICAgICAgIGNQYWludC50eXBlZmFjZSA9IHRleHRGb250CiAgICAgICAgY1BhaW50LnRleHRTaXplID0gUmVhZEJvb2tDb25maWcudGV4dFNpemUudG9GbG9hdCgpLnNwVG9QeCgpCiAgICAgICAgY1BhaW50LmlzQW50aUFsaWFzID0gdHJ1ZQogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPD0gQnVpbGQuVkVSU0lPTl9DT0RFUy5RICYmIEFwcENvbmZpZy5vcHRpbWl6ZVJlbmRlcikgewogICAgICAgICAgICBjUGFpbnQuaXNMaW5lYXJUZXh0ID0gdHJ1ZQogICAgICAgIH0KICAgICAgICByZXR1cm4gUGFpcih0UGFpbnQsIGNQYWludCkKICAgIH0KCiAgICAvKioKICAgICAqIOabtOaWsFZpZXflsLrlr7gKICAgICAqLwogICAgZnVuIHVwVmlld1NpemUod2lkdGg6IEludCwgaGVpZ2h0OiBJbnQpIHsKICAgICAgICBpZiAod2lkdGggPD0gMCB8fCBoZWlnaHQgPD0gMCkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgaWYgKHdpZHRoICE9IHZpZXdXaWR0aCB8fCBoZWlnaHQgIT0gdmlld0hlaWdodCkgewogICAgICAgICAgICAvLyBBbHdheXMgZHJvcCBhIHNjaGVkdWxlZCB1cGRhdGUgZmlyc3Q6IHdpdGhvdXQgdGhpcyBhIHNlY29uZCBzaXplIHJlcG9ydAogICAgICAgICAgICAvLyBsZWF2ZXMgdGhlIGZpcnN0IG9uZSBwZW5kaW5nIGFzIHdlbGwsIGFuZCB0aGUgdHdvIGxhbmQgaW4gd2hhdGV2ZXIgb3JkZXIKICAgICAgICAgICAgLy8gdGhlIGxvb3BlciBnZXRzIHRvIHRoZW0uCiAgICAgICAgICAgIHVwVmlld1NpemVSdW5uYWJsZT8ubGV0KGhhbmRsZXI6OnJlbW92ZUNhbGxiYWNrcykKICAgICAgICAgICAgdXBWaWV3U2l6ZVJ1bm5hYmxlID0gbnVsbAogICAgICAgICAgICBpZiAoUmVhZEJvb2suYm9vaz8uaXNFcHViID09IHRydWUpIHsKICAgICAgICAgICAgICAgIG5vdGlmeVZpZXdTaXplQ2hhbmdlKHdpZHRoLCBoZWlnaHQpCiAgICAgICAgICAgIH0gZWxzZSBpZiAod2lkdGggPT0gdmlld1dpZHRoICYmICFpc1ZpZXdTaXplU2V0dGxpbmcpIHsKICAgICAgICAgICAgICAgIHVwVmlld1NpemVSdW5uYWJsZSA9IGhhbmRsZXIucG9zdERlbGF5ZWQoMzAwKSB7CiAgICAgICAgICAgICAgICAgICAgdXBWaWV3U2l6ZVJ1bm5hYmxlID0gbnVsbAogICAgICAgICAgICAgICAgICAgIG5vdGlmeVZpZXdTaXplQ2hhbmdlKHdpZHRoLCBoZWlnaHQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBub3RpZnlWaWV3U2l6ZUNoYW5nZSh3aWR0aCwgaGVpZ2h0KQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIGlmICh1cFZpZXdTaXplUnVubmFibGUgIT0gbnVsbCkgewogICAgICAgICAgICBoYW5kbGVyLnJlbW92ZUNhbGxiYWNrcyh1cFZpZXdTaXplUnVubmFibGUhISkKICAgICAgICAgICAgdXBWaWV3U2l6ZVJ1bm5hYmxlID0gbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBub3RpZnlWaWV3U2l6ZUNoYW5nZSh3aWR0aDogSW50LCBoZWlnaHQ6IEludCkgewogICAgICAgIHZpZXdXaWR0aCA9IHdpZHRoCiAgICAgICAgdmlld0hlaWdodCA9IGhlaWdodAogICAgICAgIHVwTGF5b3V0KCkKICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuVVBfQ09ORklHLCBhcnJheUxpc3RPZig1KSkKICAgIH0KCiAgICAvKioKICAgICAqIOabtOaWsOe7mOWItuWwuuWvuAogICAgICovCiAgICBmdW4gdXBMYXlvdXQoKSB7CiAgICAgICAgd2hlbiAoQXBwQ29uZmlnLmRvdWJsZVBhZ2VIb3Jpem9udGFsKSB7CiAgICAgICAgICAgICIwIiAtPiBkb3VibGVQYWdlID0gZmFsc2UKICAgICAgICAgICAgIjEiIC0+IGRvdWJsZVBhZ2UgPSB0cnVlCiAgICAgICAgICAgICIyIiAtPiB7CiAgICAgICAgICAgICAgICBkb3VibGVQYWdlID0gKHZpZXdXaWR0aCA+IHZpZXdIZWlnaHQpCiAgICAgICAgICAgICAgICAgICAgICAgICYmIFJlYWRCb29rLnBhZ2VBbmltKCkgIT0gMwogICAgICAgICAgICB9CgogICAgICAgICAgICAiMyIgLT4gewogICAgICAgICAgICAgICAgZG91YmxlUGFnZSA9ICh2aWV3V2lkdGggPiB2aWV3SGVpZ2h0IHx8IGFwcEN0eC5pc1BhZCkKICAgICAgICAgICAgICAgICAgICAgICAgJiYgUmVhZEJvb2sucGFnZUFuaW0oKSAhPSAzCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGlmICh2aWV3V2lkdGggPD0gMCB8fCB2aWV3SGVpZ2h0IDw9IDApIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQoKICAgICAgICBwYWRkaW5nTGVmdCA9IFJlYWRCb29rQ29uZmlnLnBhZGRpbmdMZWZ0LmRwVG9QeCgpCiAgICAgICAgcGFkZGluZ1RvcCA9IFJlYWRCb29rQ29uZmlnLnBhZGRpbmdUb3AuZHBUb1B4KCkKICAgICAgICBwYWRkaW5nUmlnaHQgPSBSZWFkQm9va0NvbmZpZy5wYWRkaW5nUmlnaHQuZHBUb1B4KCkKICAgICAgICBwYWRkaW5nQm90dG9tID0gUmVhZEJvb2tDb25maWcucGFkZGluZ0JvdHRvbS5kcFRvUHgoKQogICAgICAgIHZpc2libGVXaWR0aCA9IGlmIChkb3VibGVQYWdlKSB7CiAgICAgICAgICAgIHZpZXdXaWR0aCAvIDIgLSBwYWRkaW5nTGVmdCAtIHBhZGRpbmdSaWdodAogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZpZXdXaWR0aCAtIHBhZGRpbmdMZWZ0IC0gcGFkZGluZ1JpZ2h0CiAgICAgICAgfQogICAgICAgIC8v55WZMWRw55S75pyA5ZCO5LiA6KGM5LiL5YiS57q/CiAgICAgICAgdmlzaWJsZUhlaWdodCA9IHZpZXdIZWlnaHQgLSBwYWRkaW5nVG9wIC0gcGFkZGluZ0JvdHRvbQogICAgICAgIHZpc2libGVSaWdodCA9IHZpZXdXaWR0aCAtIHBhZGRpbmdSaWdodAogICAgICAgIHZpc2libGVCb3R0b20gPSBwYWRkaW5nVG9wICsgdmlzaWJsZUhlaWdodAoKICAgICAgICBpZiAocGFkZGluZ0xlZnQgPj0gdmlzaWJsZVJpZ2h0IHx8IHBhZGRpbmdUb3AgPj0gdmlzaWJsZUJvdHRvbSkgewogICAgICAgICAgICBBcHBMb2cucHV0KCLovrnot53orr7nva7ov4flpKfvvIzor7fph43mlrDorr7nva4iLCB0b2FzdCA9IHRydWUpCiAgICAgICAgICAgIHNldEZhbGxiYWNrTGF5b3V0KCkKICAgICAgICB9CgogICAgICAgIHZpc2libGVSZWN0LnNldCggLy/nlZnkvZnvvIzorqnmuqLlh7rml7bkuZ/mmL7npLoKICAgICAgICAgICAgcGFkZGluZ0xlZnQudG9GbG9hdCgpIC0gMTAsCiAgICAgICAgICAgIHBhZGRpbmdUb3AudG9GbG9hdCgpIC0gMTAsCiAgICAgICAgICAgIHZpc2libGVSaWdodC50b0Zsb2F0KCkgKyAxMCwKICAgICAgICAgICAgdmlzaWJsZUJvdHRvbS50b0Zsb2F0KCkgKyAxMGYuZHBUb1B4KCkgLy/kuIvliJLnur/mnIDov5wxMGRwCiAgICAgICAgKQoKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzZXRGYWxsYmFja0xheW91dCgpIHsKICAgICAgICBwYWRkaW5nTGVmdCA9IDIwLmRwVG9QeCgpCiAgICAgICAgcGFkZGluZ1RvcCA9IDUuZHBUb1B4KCkKICAgICAgICBwYWRkaW5nUmlnaHQgPSAyMC5kcFRvUHgoKQogICAgICAgIHBhZGRpbmdCb3R0b20gPSA1LmRwVG9QeCgpCiAgICAgICAgdmlzaWJsZVdpZHRoID0gaWYgKGRvdWJsZVBhZ2UpIHsKICAgICAgICAgICAgdmlld1dpZHRoIC8gMiAtIHBhZGRpbmdMZWZ0IC0gcGFkZGluZ1JpZ2h0CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmlld1dpZHRoIC0gcGFkZGluZ0xlZnQgLSBwYWRkaW5nUmlnaHQKICAgICAgICB9CiAgICAgICAgLy/nlZkxZHDnlLvmnIDlkI7kuIDooYzkuIvliJLnur8KICAgICAgICB2aXNpYmxlSGVpZ2h0ID0gdmlld0hlaWdodCAtIHBhZGRpbmdUb3AgLSBwYWRkaW5nQm90dG9tCiAgICAgICAgdmlzaWJsZVJpZ2h0ID0gdmlld1dpZHRoIC0gcGFkZGluZ1JpZ2h0CiAgICAgICAgdmlzaWJsZUJvdHRvbSA9IHBhZGRpbmdUb3AgKyB2aXNpYmxlSGVpZ2h0CiAgICB9Cgp9Cg==
+package io.legado.app.ui.book.read.page.provider
+
+import android.graphics.Paint.FontMetrics
+import android.graphics.RectF
+import android.graphics.Typeface
+import android.os.Build
+import android.os.SystemClock
+import android.text.StaticLayout
+import android.text.TextPaint
+import androidx.core.os.postDelayed
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.EventBus
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.help.book.BookContent
+import io.legado.app.help.book.isEpub
+import io.legado.app.help.AppFont
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.ReadBookConfig
+import io.legado.app.help.config.ReaderFontWeight
+import io.legado.app.model.ReadBook
+import io.legado.app.ui.book.read.page.entities.TextChapter
+import io.legado.app.utils.RealPathUtil
+import io.legado.app.utils.buildMainHandler
+import io.legado.app.utils.dpToPx
+import io.legado.app.utils.isContentScheme
+import io.legado.app.utils.isPad
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.spToPx
+import io.legado.app.utils.textHeight
+import kotlinx.coroutines.CoroutineScope
+import splitties.init.appCtx
+import androidx.core.net.toUri
+
+/**
+ * 解析内容生成章节和页面
+ */
+@Suppress("DEPRECATION", "ConstPropertyName")
+object ChapterProvider {
+    //用于图片字的替换
+    const val srcReplaceStr = "袮" //▩▣ //这是不应该存在的汉字,会替换为祢，这个字符用来标记
+    const val srcReplaceChar = '袮'
+    const val srcReplacementChar = '祢'
+    //用于评论按钮的替换
+    const val reviewStr = "꧁"
+    const val reviewChar = '꧁'
+    const val indentChar = "　"
+
+    @JvmStatic
+    var viewWidth = 0
+        private set
+
+    @JvmStatic
+    var viewHeight = 0
+        private set
+
+    @JvmStatic
+    var paddingLeft = 0
+        private set
+
+    @JvmStatic
+    var paddingTop = 0
+        private set
+
+    @JvmStatic
+    var paddingRight = 0
+        private set
+
+    @JvmStatic
+    var paddingBottom = 0
+        private set
+
+    @JvmStatic
+    var visibleWidth = 0
+        private set
+
+    @JvmStatic
+    var visibleHeight = 0
+        private set
+
+    @JvmStatic
+    var visibleRight = 0
+        private set
+
+    @JvmStatic
+    var visibleBottom = 0
+        private set
+
+    @JvmStatic
+    var lineSpacingExtra = 0f
+        private set
+
+    @JvmStatic
+    var paragraphSpacing = 0
+        private set
+
+    @JvmStatic
+    var titleTopSpacing = 0
+        private set
+
+    @JvmStatic
+    var titleBottomSpacing = 0
+        private set
+
+    @JvmStatic
+    var indentCharWidth = 0f
+        private set
+
+    @JvmStatic
+    var titlePaintTextHeight = 0f
+        private set
+
+    @JvmStatic
+    var contentPaintTextHeight = 0f
+        private set
+
+    @JvmStatic
+    var titlePaintFontMetrics = FontMetrics()
+
+    @JvmStatic
+    var contentPaintFontMetrics = FontMetrics()
+
+    @JvmStatic
+    var typeface: Typeface? = Typeface.DEFAULT
+        private set
+
+    @JvmStatic
+    var titlePaint: TextPaint = TextPaint()
+
+    @JvmStatic
+    var contentPaint: TextPaint = TextPaint()
+
+    @JvmStatic
+    var reviewPaint: TextPaint = TextPaint()
+
+    @JvmStatic
+    var doublePage = false
+        private set
+
+    @JvmStatic
+    var visibleRect = RectF()
+
+    private val handler by lazy {
+        buildMainHandler()
+    }
+
+    private var upViewSizeRunnable: Runnable? = null
+
+    /**
+     * Deadline until which reported view sizes are adopted immediately.
+     *
+     * This object outlives the reader, so [viewWidth]/[viewHeight] still hold the size
+     * from the previous visit when a book is opened again. Opening always reports two
+     * sizes — first the full height, then the shorter one once the navigation-bar insets
+     * arrive and the bottom spacer expands — and the height-only debounce below made
+     * which of them won depend on how those passes interleaved with the stale value,
+     * so consecutive visits alternated between text running to the bottom edge and text
+     * stopping above the navigation bar. While the reader is still settling there is
+     * nothing laid out to protect from churn, so adopt every size as it arrives.
+     */
+    private var viewSizeSettleDeadline = 0L
+
+    private const val VIEW_SIZE_SETTLE_WINDOW = 1500L
+
+    private val isViewSizeSettling: Boolean
+        get() = SystemClock.uptimeMillis() < viewSizeSettleDeadline
+
+    /** Called when a reader view is attached, i.e. a fresh round of sizing begins. */
+    fun markViewSizeUnsettled() {
+        viewSizeSettleDeadline = SystemClock.uptimeMillis() + VIEW_SIZE_SETTLE_WINDOW
+        upViewSizeRunnable?.let(handler::removeCallbacks)
+        upViewSizeRunnable = null
+    }
+
+    init {
+        upStyle()
+    }
+
+    fun getTextChapterAsync(
+        scope: CoroutineScope,
+        book: Book,
+        bookChapter: BookChapter,
+        displayTitle: String,
+        bookContent: BookContent,
+        chapterSize: Int,
+    ): TextChapter {
+
+        val textChapter = TextChapter(
+            bookChapter,
+            bookChapter.index, displayTitle,
+            chapterSize,
+            bookContent.sameTitleRemoved,
+            bookChapter.isVip,
+            bookChapter.isPay,
+            bookContent.effectiveReplaceRules
+        ).apply {
+            createLayout(scope, book, bookContent)
+        }
+
+        return textChapter
+    }
+
+    /**
+     * 更新样式
+     */
+    fun upStyle() {
+        AppFont.onReaderFontChanged()
+        typeface = getTypeface(ReadBookConfig.textFont)
+        getPaints(typeface).let {
+            titlePaint = it.first
+            contentPaint = it.second
+//            reviewPaint.color = contentPaint.color
+//            reviewPaint.textSize = contentPaint.textSize * 0.45f
+//            reviewPaint.textAlign = Paint.Align.CENTER
+        }
+        //间距
+        lineSpacingExtra = ReadBookConfig.lineSpacingExtra / 10f
+        paragraphSpacing = ReadBookConfig.paragraphSpacing
+        titleTopSpacing = ReadBookConfig.titleTopSpacing.dpToPx()
+        titleBottomSpacing = ReadBookConfig.titleBottomSpacing.dpToPx()
+        val bodyIndent = ReadBookConfig.paragraphIndent
+        indentCharWidth = if (bodyIndent.isNotEmpty()) {
+            var indentWidth = StaticLayout.getDesiredWidth(bodyIndent, contentPaint)
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.VANILLA_ICE_CREAM) {
+                indentWidth += contentPaint.letterSpacing * contentPaint.textSize
+            }
+            indentWidth / bodyIndent.length
+        } else {
+            0f
+        }
+        titlePaintTextHeight = titlePaint.textHeight
+        contentPaintTextHeight = contentPaint.textHeight
+        titlePaintFontMetrics = titlePaint.fontMetrics
+        contentPaintFontMetrics = contentPaint.fontMetrics
+        upLayout()
+    }
+
+    private fun getTypeface(fontPath: String): Typeface? {
+        return kotlin.runCatching {
+            when {
+                fontPath.isContentScheme() && Build.VERSION.SDK_INT >= Build.VERSION_CODES.O -> {
+                    appCtx.contentResolver
+                        .openFileDescriptor(fontPath.toUri(), "r")!!
+                        .use {
+                            Typeface.Builder(it.fileDescriptor).build()
+                        }
+                }
+
+                fontPath.isContentScheme() -> {
+                    Typeface.createFromFile(RealPathUtil.getPath(appCtx, fontPath.toUri()))
+                }
+
+                fontPath.isNotEmpty() -> Typeface.createFromFile(fontPath)
+                else -> when (AppConfig.systemTypefaces) {
+                    1 -> Typeface.SERIF
+                    2 -> Typeface.MONOSPACE
+                    else -> Typeface.SANS_SERIF
+                }
+            }
+        }.getOrElse {
+            ReadBookConfig.textFont = ""
+            ReadBookConfig.save()
+            Typeface.SANS_SERIF
+        } ?: Typeface.DEFAULT
+    }
+
+    private fun getPaints(typeface: Typeface?): Pair<TextPaint, TextPaint> {
+        // 字体统一处理
+        val bold = Typeface.create(typeface, Typeface.BOLD)
+        val normal = Typeface.create(typeface, Typeface.NORMAL)
+        val textWeight = ReadBookConfig.textWeight
+        val titleWeight = ReaderFontWeight.titleWeight(textWeight)
+        val (titleFont, textFont) = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+            Pair(
+                Typeface.create(typeface, titleWeight, false),
+                Typeface.create(typeface, textWeight, false)
+            )
+        } else {
+            Pair(
+                if (titleWeight >= 600) bold else normal,
+                if (textWeight >= 600) bold else normal
+            )
+        }
+
+        //标题
+        val tPaint = TextPaint()
+        tPaint.color = ReadBookConfig.textColor
+        tPaint.letterSpacing = ReadBookConfig.letterSpacing
+        tPaint.typeface = titleFont
+        tPaint.textSize = with(ReadBookConfig) { textSize + titleSize }.toFloat().spToPx()
+        tPaint.isAntiAlias = true
+        if (Build.VERSION.SDK_INT <= Build.VERSION_CODES.Q && AppConfig.optimizeRender) {
+            tPaint.isLinearText = true
+        }
+        //正文
+        val cPaint = TextPaint()
+        cPaint.color = ReadBookConfig.textColor
+        cPaint.letterSpacing = ReadBookConfig.letterSpacing
+        cPaint.typeface = textFont
+        cPaint.textSize = ReadBookConfig.textSize.toFloat().spToPx()
+        cPaint.isAntiAlias = true
+        if (Build.VERSION.SDK_INT <= Build.VERSION_CODES.Q && AppConfig.optimizeRender) {
+            cPaint.isLinearText = true
+        }
+        return Pair(tPaint, cPaint)
+    }
+
+    /**
+     * 更新View尺寸
+     */
+    fun upViewSize(width: Int, height: Int) {
+        if (width <= 0 || height <= 0) {
+            return
+        }
+        if (width != viewWidth || height != viewHeight) {
+            // Always drop a scheduled update first: without this a second size report
+            // leaves the first one pending as well, and the two land in whatever order
+            // the looper gets to them.
+            upViewSizeRunnable?.let(handler::removeCallbacks)
+            upViewSizeRunnable = null
+            if (ReadBook.book?.isEpub == true) {
+                notifyViewSizeChange(width, height)
+            } else if (width == viewWidth && !isViewSizeSettling) {
+                upViewSizeRunnable = handler.postDelayed(300) {
+                    upViewSizeRunnable = null
+                    notifyViewSizeChange(width, height)
+                }
+            } else {
+                notifyViewSizeChange(width, height)
+            }
+        } else if (upViewSizeRunnable != null) {
+            handler.removeCallbacks(upViewSizeRunnable!!)
+            upViewSizeRunnable = null
+        }
+    }
+
+    private fun notifyViewSizeChange(width: Int, height: Int) {
+        viewWidth = width
+        viewHeight = height
+        upLayout()
+        postEvent(EventBus.UP_CONFIG, arrayListOf(5))
+    }
+
+    /**
+     * 更新绘制尺寸
+     */
+    fun upLayout() {
+        when (AppConfig.doublePageHorizontal) {
+            "0" -> doublePage = false
+            "1" -> doublePage = true
+            "2" -> {
+                doublePage = (viewWidth > viewHeight)
+                        && ReadBook.pageAnim() != 3
+            }
+
+            "3" -> {
+                doublePage = (viewWidth > viewHeight || appCtx.isPad)
+                        && ReadBook.pageAnim() != 3
+            }
+        }
+
+        if (viewWidth <= 0 || viewHeight <= 0) {
+            return
+        }
+
+        paddingLeft = ReadBookConfig.paddingLeft.dpToPx()
+        paddingTop = ReadBookConfig.paddingTop.dpToPx()
+        paddingRight = ReadBookConfig.paddingRight.dpToPx()
+        paddingBottom = ReadBookConfig.paddingBottom.dpToPx()
+        visibleWidth = if (doublePage) {
+            viewWidth / 2 - paddingLeft - paddingRight
+        } else {
+            viewWidth - paddingLeft - paddingRight
+        }
+        //留1dp画最后一行下划线
+        visibleHeight = viewHeight - paddingTop - paddingBottom
+        visibleRight = viewWidth - paddingRight
+        visibleBottom = paddingTop + visibleHeight
+
+        if (paddingLeft >= visibleRight || paddingTop >= visibleBottom) {
+            AppLog.put("边距设置过大，请重新设置", toast = true)
+            setFallbackLayout()
+        }
+
+        visibleRect.set( //留余，让溢出时也显示
+            paddingLeft.toFloat() - 10,
+            paddingTop.toFloat() - 10,
+            visibleRight.toFloat() + 10,
+            visibleBottom.toFloat() + 10f.dpToPx() //下划线最远10dp
+        )
+
+    }
+
+    private fun setFallbackLayout() {
+        paddingLeft = 20.dpToPx()
+        paddingTop = 5.dpToPx()
+        paddingRight = 20.dpToPx()
+        paddingBottom = 5.dpToPx()
+        visibleWidth = if (doublePage) {
+            viewWidth / 2 - paddingLeft - paddingRight
+        } else {
+            viewWidth - paddingLeft - paddingRight
+        }
+        //留1dp画最后一行下划线
+        visibleHeight = viewHeight - paddingTop - paddingBottom
+        visibleRight = viewWidth - paddingRight
+        visibleBottom = paddingTop + visibleHeight
+    }
+
+}

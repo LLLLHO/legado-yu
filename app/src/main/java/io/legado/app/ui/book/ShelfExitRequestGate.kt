@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sKCi8qKiBQcmV2ZW50cyByZXBlYXRlZCBiYWNrIGV2ZW50cyBmcm9tIGNyZWF0aW5nIGNvbXBldGluZyBhZGQtdG8tc2hlbGYgZGVjaXNpb25zLiAqLwppbnRlcm5hbCBjbGFzcyBTaGVsZkV4aXRSZXF1ZXN0R2F0ZSB7CgogICAgcHJpdmF0ZSB2YXIgcGVuZGluZyA9IGZhbHNlCgogICAgZnVuIHRyeUJlZ2luKCk6IEJvb2xlYW4gewogICAgICAgIGlmIChwZW5kaW5nKSByZXR1cm4gZmFsc2UKICAgICAgICBwZW5kaW5nID0gdHJ1ZQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgZnVuIGNhbmNlbCgpIHsKICAgICAgICBwZW5kaW5nID0gZmFsc2UKICAgIH0KfQo=
+package io.legado.app.ui.book
+
+/** Prevents repeated back events from creating competing add-to-shelf decisions. */
+internal class ShelfExitRequestGate {
+
+    private var pending = false
+
+    fun tryBegin(): Boolean {
+        if (pending) return false
+        pending = true
+        return true
+    }
+
+    fun cancel() {
+        pending = false
+    }
+}

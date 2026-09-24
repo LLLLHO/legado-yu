@@ -1,1 +1,208 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmF1dG9UYXNrCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnJlbWVtYmVyU2Nyb2xsU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi52ZXJ0aWNhbFNjcm9sbAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuV2luZG93SW5zZXRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5uYXZpZ2F0aW9uQmFycwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndpbmRvd0luc2V0c1BhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLlN0cmluZ1JlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LktleWJvYXJkVHlwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LlRleHRGaWVsZFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBEaWFsb2dTdHlsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBSdWxlRmllbGRTcGFjZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuQXBwUnVsZVN3aXRjaFJvdwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBSdWxlVGV4dEZpZWxkCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkxlZ2Fkb01pdWl4QWN0aW9uQnV0dG9uCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnRvTWl1aXhQYWxldHRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQoKaW50ZXJuYWwgZW51bSBjbGFzcyBBdXRvVGFza0VkaXRvckZpZWxkKAogICAgQHBhcmFtOlN0cmluZ1JlcyB2YWwgbGFiZWxSZXM6IEludCwKICAgIHZhbCBsYW5ndWFnZU5hbWU6IFN0cmluZyA9ICJzb3VyY2UuanMiCikgewogICAgQ09NTUVOVChSLnN0cmluZy5hdXRvX3Rhc2tfY29tbWVudCksCiAgICBTQ1JJUFQoUi5zdHJpbmcuYXV0b190YXNrX3NjcmlwdCksCiAgICBIRUFERVIoUi5zdHJpbmcuYXV0b190YXNrX2hlYWRlciksCiAgICBKU19MSUIoUi5zdHJpbmcuYXV0b190YXNrX2pzbGliKSwKICAgIExPR0lOX1VJKFIuc3RyaW5nLmxvZ2luX3VpKSwKICAgIExPR0lOX0NIRUNLX0pTKFIuc3RyaW5nLmxvZ2luX2NoZWNrX2pzKQp9CgppbnRlcm5hbCBkYXRhIGNsYXNzIEF1dG9UYXNrRWRpdG9yU3RhdGUoCiAgICB2YWwgbmFtZTogVGV4dEZpZWxkVmFsdWUgPSBUZXh0RmllbGRWYWx1ZSgpLAogICAgdmFsIGNyb246IFRleHRGaWVsZFZhbHVlID0gVGV4dEZpZWxkVmFsdWUoKSwKICAgIHZhbCBjb21tZW50OiBUZXh0RmllbGRWYWx1ZSA9IFRleHRGaWVsZFZhbHVlKCksCiAgICB2YWwgc2NyaXB0OiBUZXh0RmllbGRWYWx1ZSA9IFRleHRGaWVsZFZhbHVlKCksCiAgICB2YWwgaGVhZGVyOiBUZXh0RmllbGRWYWx1ZSA9IFRleHRGaWVsZFZhbHVlKCksCiAgICB2YWwganNMaWI6IFRleHRGaWVsZFZhbHVlID0gVGV4dEZpZWxkVmFsdWUoKSwKICAgIHZhbCBjb25jdXJyZW50UmF0ZTogVGV4dEZpZWxkVmFsdWUgPSBUZXh0RmllbGRWYWx1ZSgpLAogICAgdmFsIGxvZ2luVXJsOiBUZXh0RmllbGRWYWx1ZSA9IFRleHRGaWVsZFZhbHVlKCksCiAgICB2YWwgbG9naW5VaTogVGV4dEZpZWxkVmFsdWUgPSBUZXh0RmllbGRWYWx1ZSgpLAogICAgdmFsIGxvZ2luQ2hlY2tKczogVGV4dEZpZWxkVmFsdWUgPSBUZXh0RmllbGRWYWx1ZSgpLAogICAgdmFsIGVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIGNvb2tpZUphcjogQm9vbGVhbiA9IHRydWUKKQoKQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIEF1dG9UYXNrRWRpdFNjcmVlbigKICAgIHN0YXRlOiBBdXRvVGFza0VkaXRvclN0YXRlLAogICAgb25TdGF0ZUNoYW5nZTogKEF1dG9UYXNrRWRpdG9yU3RhdGUpIC0+IFVuaXQsCiAgICBzdHlsZTogQXBwRGlhbG9nU3R5bGUsCiAgICBvbk9wZW5FZGl0b3I6ICgoQXV0b1Rhc2tFZGl0b3JGaWVsZCkgLT4gVW5pdCk/ID0gbnVsbCwKICAgIG9uTG9naW46ICgoKSAtPiBVbml0KT8gPSBudWxsCikgewogICAgQ29sdW1uKAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhTaXplKCkKICAgICAgICAgICAgLnZlcnRpY2FsU2Nyb2xsKHJlbWVtYmVyU2Nyb2xsU3RhdGUoKSkKICAgICAgICAgICAgLndpbmRvd0luc2V0c1BhZGRpbmcoV2luZG93SW5zZXRzLm5hdmlnYXRpb25CYXJzKQogICAgICAgICAgICAucGFkZGluZyhob3Jpem9udGFsID0gMTIuZHAsIHZlcnRpY2FsID0gMTAuZHApCiAgICApIHsKICAgICAgICBBcHBSdWxlU3dpdGNoUm93KAogICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuaXNfZW5hYmxlKSwKICAgICAgICAgICAgY2hlY2tlZCA9IHN0YXRlLmVuYWJsZWQsCiAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsgb25TdGF0ZUNoYW5nZShzdGF0ZS5jb3B5KGVuYWJsZWQgPSBpdCkpIH0sCiAgICAgICAgICAgIHN0eWxlID0gc3R5bGUKICAgICAgICApCiAgICAgICAgQXBwUnVsZUZpZWxkU3BhY2VyKCkKICAgICAgICBBcHBSdWxlU3dpdGNoUm93KAogICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYXV0b190YXNrX2Nvb2tpZV9qYXIpLAogICAgICAgICAgICBjaGVja2VkID0gc3RhdGUuY29va2llSmFyLAogICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7IG9uU3RhdGVDaGFuZ2Uoc3RhdGUuY29weShjb29raWVKYXIgPSBpdCkpIH0sCiAgICAgICAgICAgIHN0eWxlID0gc3R5bGUKICAgICAgICApCiAgICAgICAgQXBwUnVsZUZpZWxkU3BhY2VyKCkKICAgICAgICBFZGl0b3JGaWVsZCgKICAgICAgICAgICAgdmFsdWUgPSBzdGF0ZS5uYW1lLAogICAgICAgICAgICBsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm5hbWUpLAogICAgICAgICAgICBzaW5nbGVMaW5lID0gdHJ1ZSwKICAgICAgICAgICAgc3R5bGUgPSBzdHlsZSwKICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgb25TdGF0ZUNoYW5nZShzdGF0ZS5jb3B5KG5hbWUgPSBpdCkpIH0KICAgICAgICApCiAgICAgICAgQXBwUnVsZUZpZWxkU3BhY2VyKCkKICAgICAgICBFZGl0b3JGaWVsZCgKICAgICAgICAgICAgdmFsdWUgPSBzdGF0ZS5jcm9uLAogICAgICAgICAgICBsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmF1dG9fdGFza19jcm9uKSwKICAgICAgICAgICAgc2luZ2xlTGluZSA9IHRydWUsCiAgICAgICAgICAgIHN0eWxlID0gc3R5bGUsCiAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IG9uU3RhdGVDaGFuZ2Uoc3RhdGUuY29weShjcm9uID0gaXQpKSB9CiAgICAgICAgKQogICAgICAgIEFwcFJ1bGVGaWVsZFNwYWNlcigpCiAgICAgICAgRWRpdG9yRmllbGQoCiAgICAgICAgICAgIHZhbHVlID0gc3RhdGUuY29tbWVudCwKICAgICAgICAgICAgbGFiZWwgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5hdXRvX3Rhc2tfY29tbWVudCksCiAgICAgICAgICAgIHN0eWxlID0gc3R5bGUsCiAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IG9uU3RhdGVDaGFuZ2Uoc3RhdGUuY29weShjb21tZW50ID0gaXQpKSB9LAogICAgICAgICAgICBvbk9wZW5FZGl0b3IgPSBvbk9wZW5FZGl0b3I/LmxldCB7IG9wZW4gLT4geyBvcGVuKEF1dG9UYXNrRWRpdG9yRmllbGQuQ09NTUVOVCkgfSB9CiAgICAgICAgKQogICAgICAgIEFwcFJ1bGVGaWVsZFNwYWNlcigpCiAgICAgICAgRWRpdG9yRmllbGQoCiAgICAgICAgICAgIHZhbHVlID0gc3RhdGUuc2NyaXB0LAogICAgICAgICAgICBsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmF1dG9fdGFza19zY3JpcHQpLAogICAgICAgICAgICBtaW5MaW5lcyA9IDYsCiAgICAgICAgICAgIG1heExpbmVzID0gMTQsCiAgICAgICAgICAgIHN0eWxlID0gc3R5bGUsCiAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IG9uU3RhdGVDaGFuZ2Uoc3RhdGUuY29weShzY3JpcHQgPSBpdCkpIH0sCiAgICAgICAgICAgIG9uT3BlbkVkaXRvciA9IG9uT3BlbkVkaXRvcj8ubGV0IHsgb3BlbiAtPiB7IG9wZW4oQXV0b1Rhc2tFZGl0b3JGaWVsZC5TQ1JJUFQpIH0gfQogICAgICAgICkKICAgICAgICBBcHBSdWxlRmllbGRTcGFjZXIoKQogICAgICAgIEVkaXRvckZpZWxkKAogICAgICAgICAgICB2YWx1ZSA9IHN0YXRlLmhlYWRlciwKICAgICAgICAgICAgbGFiZWwgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5hdXRvX3Rhc2tfaGVhZGVyKSwKICAgICAgICAgICAgbWluTGluZXMgPSAyLAogICAgICAgICAgICBzdHlsZSA9IHN0eWxlLAogICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyBvblN0YXRlQ2hhbmdlKHN0YXRlLmNvcHkoaGVhZGVyID0gaXQpKSB9LAogICAgICAgICAgICBvbk9wZW5FZGl0b3IgPSBvbk9wZW5FZGl0b3I/LmxldCB7IG9wZW4gLT4geyBvcGVuKEF1dG9UYXNrRWRpdG9yRmllbGQuSEVBREVSKSB9IH0KICAgICAgICApCiAgICAgICAgQXBwUnVsZUZpZWxkU3BhY2VyKCkKICAgICAgICBFZGl0b3JGaWVsZCgKICAgICAgICAgICAgdmFsdWUgPSBzdGF0ZS5qc0xpYiwKICAgICAgICAgICAgbGFiZWwgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5hdXRvX3Rhc2tfanNsaWIpLAogICAgICAgICAgICBtaW5MaW5lcyA9IDIsCiAgICAgICAgICAgIHN0eWxlID0gc3R5bGUsCiAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IG9uU3RhdGVDaGFuZ2Uoc3RhdGUuY29weShqc0xpYiA9IGl0KSkgfSwKICAgICAgICAgICAgb25PcGVuRWRpdG9yID0gb25PcGVuRWRpdG9yPy5sZXQgeyBvcGVuIC0+IHsgb3BlbihBdXRvVGFza0VkaXRvckZpZWxkLkpTX0xJQikgfSB9CiAgICAgICAgKQogICAgICAgIEFwcFJ1bGVGaWVsZFNwYWNlcigpCiAgICAgICAgRWRpdG9yRmllbGQoCiAgICAgICAgICAgIHZhbHVlID0gc3RhdGUuY29uY3VycmVudFJhdGUsCiAgICAgICAgICAgIGxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYXV0b190YXNrX2NvbmN1cnJlbnRfcmF0ZSksCiAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICBrZXlib2FyZFR5cGUgPSBLZXlib2FyZFR5cGUuQXNjaWksCiAgICAgICAgICAgIHN0eWxlID0gc3R5bGUsCiAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IG9uU3RhdGVDaGFuZ2Uoc3RhdGUuY29weShjb25jdXJyZW50UmF0ZSA9IGl0KSkgfQogICAgICAgICkKICAgICAgICBBcHBSdWxlRmllbGRTcGFjZXIoKQogICAgICAgIEVkaXRvckZpZWxkKAogICAgICAgICAgICB2YWx1ZSA9IHN0YXRlLmxvZ2luVXJsLAogICAgICAgICAgICBsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmxvZ2luX3VybCksCiAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICBzdHlsZSA9IHN0eWxlLAogICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyBvblN0YXRlQ2hhbmdlKHN0YXRlLmNvcHkobG9naW5VcmwgPSBpdCkpIH0KICAgICAgICApCiAgICAgICAgQXBwUnVsZUZpZWxkU3BhY2VyKCkKICAgICAgICBFZGl0b3JGaWVsZCgKICAgICAgICAgICAgdmFsdWUgPSBzdGF0ZS5sb2dpblVpLAogICAgICAgICAgICBsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmxvZ2luX3VpKSwKICAgICAgICAgICAgbWluTGluZXMgPSAyLAogICAgICAgICAgICBzdHlsZSA9IHN0eWxlLAogICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyBvblN0YXRlQ2hhbmdlKHN0YXRlLmNvcHkobG9naW5VaSA9IGl0KSkgfSwKICAgICAgICAgICAgb25PcGVuRWRpdG9yID0gb25PcGVuRWRpdG9yPy5sZXQgeyBvcGVuIC0+IHsgb3BlbihBdXRvVGFza0VkaXRvckZpZWxkLkxPR0lOX1VJKSB9IH0KICAgICAgICApCiAgICAgICAgQXBwUnVsZUZpZWxkU3BhY2VyKCkKICAgICAgICBFZGl0b3JGaWVsZCgKICAgICAgICAgICAgdmFsdWUgPSBzdGF0ZS5sb2dpbkNoZWNrSnMsCiAgICAgICAgICAgIGxhYmVsID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcubG9naW5fY2hlY2tfanMpLAogICAgICAgICAgICBtaW5MaW5lcyA9IDIsCiAgICAgICAgICAgIHN0eWxlID0gc3R5bGUsCiAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IG9uU3RhdGVDaGFuZ2Uoc3RhdGUuY29weShsb2dpbkNoZWNrSnMgPSBpdCkpIH0sCiAgICAgICAgICAgIG9uT3BlbkVkaXRvciA9IG9uT3BlbkVkaXRvcj8ubGV0IHsgb3BlbiAtPiB7IG9wZW4oQXV0b1Rhc2tFZGl0b3JGaWVsZC5MT0dJTl9DSEVDS19KUykgfSB9CiAgICAgICAgKQogICAgICAgIG9uTG9naW4/LmxldCB7IGxvZ2luIC0+CiAgICAgICAgICAgIEFwcFJ1bGVGaWVsZFNwYWNlcigpCiAgICAgICAgICAgIExlZ2Fkb01pdWl4QWN0aW9uQnV0dG9uKAogICAgICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmxvZ2luKSwKICAgICAgICAgICAgICAgIHBhbGV0dGUgPSBzdHlsZS50b01pdWl4UGFsZXR0ZSgpLAogICAgICAgICAgICAgICAgb25DbGljayA9IGxvZ2luLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKHZlcnRpY2FsID0gNC5kcCksCiAgICAgICAgICAgICAgICBwcmltYXJ5ID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IHN0eWxlLmFjdGlvblJhZGl1cwogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBFZGl0b3JGaWVsZCgKICAgIHZhbHVlOiBUZXh0RmllbGRWYWx1ZSwKICAgIGxhYmVsOiBTdHJpbmcsCiAgICBzdHlsZTogQXBwRGlhbG9nU3R5bGUsCiAgICBvblZhbHVlQ2hhbmdlOiAoVGV4dEZpZWxkVmFsdWUpIC0+IFVuaXQsCiAgICBzaW5nbGVMaW5lOiBCb29sZWFuID0gZmFsc2UsCiAgICBtaW5MaW5lczogSW50ID0gMSwKICAgIG1heExpbmVzOiBJbnQgPSBpZiAoc2luZ2xlTGluZSkgMSBlbHNlIDYsCiAgICBrZXlib2FyZFR5cGU6IEtleWJvYXJkVHlwZSA9IEtleWJvYXJkVHlwZS5UZXh0LAogICAgb25PcGVuRWRpdG9yOiAoKCkgLT4gVW5pdCk/ID0gbnVsbAopIHsKICAgIEFwcFJ1bGVUZXh0RmllbGQoCiAgICAgICAgdmFsdWUgPSB2YWx1ZSwKICAgICAgICBvblZhbHVlQ2hhbmdlID0gb25WYWx1ZUNoYW5nZSwKICAgICAgICBsYWJlbCA9IGxhYmVsLAogICAgICAgIHNpbmdsZUxpbmUgPSBzaW5nbGVMaW5lLAogICAgICAgIG1pbkxpbmVzID0gbWluTGluZXMsCiAgICAgICAgbWF4TGluZXMgPSBtYXhMaW5lcywKICAgICAgICBrZXlib2FyZFR5cGUgPSBrZXlib2FyZFR5cGUsCiAgICAgICAgc3R5bGUgPSBzdHlsZSwKICAgICAgICBvbk9wZW5FZGl0b3IgPSBvbk9wZW5FZGl0b3IKICAgICkKfQo=
+package io.legado.app.ui.autoTask
+
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.annotation.StringRes
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.TextFieldValue
+import androidx.compose.ui.unit.dp
+import io.legado.app.R
+import io.legado.app.ui.widget.compose.AppDialogStyle
+import io.legado.app.ui.widget.compose.AppRuleFieldSpacer
+import io.legado.app.ui.widget.compose.AppRuleSwitchRow
+import io.legado.app.ui.widget.compose.AppRuleTextField
+import io.legado.app.ui.widget.compose.LegadoMiuixActionButton
+import io.legado.app.ui.widget.compose.toMiuixPalette
+import androidx.compose.ui.res.stringResource
+
+internal enum class AutoTaskEditorField(
+    @param:StringRes val labelRes: Int,
+    val languageName: String = "source.js"
+) {
+    COMMENT(R.string.auto_task_comment),
+    SCRIPT(R.string.auto_task_script),
+    HEADER(R.string.auto_task_header),
+    JS_LIB(R.string.auto_task_jslib),
+    LOGIN_UI(R.string.login_ui),
+    LOGIN_CHECK_JS(R.string.login_check_js)
+}
+
+internal data class AutoTaskEditorState(
+    val name: TextFieldValue = TextFieldValue(),
+    val cron: TextFieldValue = TextFieldValue(),
+    val comment: TextFieldValue = TextFieldValue(),
+    val script: TextFieldValue = TextFieldValue(),
+    val header: TextFieldValue = TextFieldValue(),
+    val jsLib: TextFieldValue = TextFieldValue(),
+    val concurrentRate: TextFieldValue = TextFieldValue(),
+    val loginUrl: TextFieldValue = TextFieldValue(),
+    val loginUi: TextFieldValue = TextFieldValue(),
+    val loginCheckJs: TextFieldValue = TextFieldValue(),
+    val enabled: Boolean = true,
+    val cookieJar: Boolean = true
+)
+
+@Composable
+internal fun AutoTaskEditScreen(
+    state: AutoTaskEditorState,
+    onStateChange: (AutoTaskEditorState) -> Unit,
+    style: AppDialogStyle,
+    onOpenEditor: ((AutoTaskEditorField) -> Unit)? = null,
+    onLogin: (() -> Unit)? = null
+) {
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
+            .verticalScroll(rememberScrollState())
+            .windowInsetsPadding(WindowInsets.navigationBars)
+            .padding(horizontal = 12.dp, vertical = 10.dp)
+    ) {
+        AppRuleSwitchRow(
+            text = stringResource(R.string.is_enable),
+            checked = state.enabled,
+            onCheckedChange = { onStateChange(state.copy(enabled = it)) },
+            style = style
+        )
+        AppRuleFieldSpacer()
+        AppRuleSwitchRow(
+            text = stringResource(R.string.auto_task_cookie_jar),
+            checked = state.cookieJar,
+            onCheckedChange = { onStateChange(state.copy(cookieJar = it)) },
+            style = style
+        )
+        AppRuleFieldSpacer()
+        EditorField(
+            value = state.name,
+            label = stringResource(R.string.name),
+            singleLine = true,
+            style = style,
+            onValueChange = { onStateChange(state.copy(name = it)) }
+        )
+        AppRuleFieldSpacer()
+        EditorField(
+            value = state.cron,
+            label = stringResource(R.string.auto_task_cron),
+            singleLine = true,
+            style = style,
+            onValueChange = { onStateChange(state.copy(cron = it)) }
+        )
+        AppRuleFieldSpacer()
+        EditorField(
+            value = state.comment,
+            label = stringResource(R.string.auto_task_comment),
+            style = style,
+            onValueChange = { onStateChange(state.copy(comment = it)) },
+            onOpenEditor = onOpenEditor?.let { open -> { open(AutoTaskEditorField.COMMENT) } }
+        )
+        AppRuleFieldSpacer()
+        EditorField(
+            value = state.script,
+            label = stringResource(R.string.auto_task_script),
+            minLines = 6,
+            maxLines = 14,
+            style = style,
+            onValueChange = { onStateChange(state.copy(script = it)) },
+            onOpenEditor = onOpenEditor?.let { open -> { open(AutoTaskEditorField.SCRIPT) } }
+        )
+        AppRuleFieldSpacer()
+        EditorField(
+            value = state.header,
+            label = stringResource(R.string.auto_task_header),
+            minLines = 2,
+            style = style,
+            onValueChange = { onStateChange(state.copy(header = it)) },
+            onOpenEditor = onOpenEditor?.let { open -> { open(AutoTaskEditorField.HEADER) } }
+        )
+        AppRuleFieldSpacer()
+        EditorField(
+            value = state.jsLib,
+            label = stringResource(R.string.auto_task_jslib),
+            minLines = 2,
+            style = style,
+            onValueChange = { onStateChange(state.copy(jsLib = it)) },
+            onOpenEditor = onOpenEditor?.let { open -> { open(AutoTaskEditorField.JS_LIB) } }
+        )
+        AppRuleFieldSpacer()
+        EditorField(
+            value = state.concurrentRate,
+            label = stringResource(R.string.auto_task_concurrent_rate),
+            singleLine = true,
+            keyboardType = KeyboardType.Ascii,
+            style = style,
+            onValueChange = { onStateChange(state.copy(concurrentRate = it)) }
+        )
+        AppRuleFieldSpacer()
+        EditorField(
+            value = state.loginUrl,
+            label = stringResource(R.string.login_url),
+            singleLine = true,
+            style = style,
+            onValueChange = { onStateChange(state.copy(loginUrl = it)) }
+        )
+        AppRuleFieldSpacer()
+        EditorField(
+            value = state.loginUi,
+            label = stringResource(R.string.login_ui),
+            minLines = 2,
+            style = style,
+            onValueChange = { onStateChange(state.copy(loginUi = it)) },
+            onOpenEditor = onOpenEditor?.let { open -> { open(AutoTaskEditorField.LOGIN_UI) } }
+        )
+        AppRuleFieldSpacer()
+        EditorField(
+            value = state.loginCheckJs,
+            label = stringResource(R.string.login_check_js),
+            minLines = 2,
+            style = style,
+            onValueChange = { onStateChange(state.copy(loginCheckJs = it)) },
+            onOpenEditor = onOpenEditor?.let { open -> { open(AutoTaskEditorField.LOGIN_CHECK_JS) } }
+        )
+        onLogin?.let { login ->
+            AppRuleFieldSpacer()
+            LegadoMiuixActionButton(
+                text = stringResource(R.string.login),
+                palette = style.toMiuixPalette(),
+                onClick = login,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(vertical = 4.dp),
+                primary = true,
+                cornerRadius = style.actionRadius
+            )
+        }
+    }
+}
+
+@Composable
+private fun EditorField(
+    value: TextFieldValue,
+    label: String,
+    style: AppDialogStyle,
+    onValueChange: (TextFieldValue) -> Unit,
+    singleLine: Boolean = false,
+    minLines: Int = 1,
+    maxLines: Int = if (singleLine) 1 else 6,
+    keyboardType: KeyboardType = KeyboardType.Text,
+    onOpenEditor: (() -> Unit)? = null
+) {
+    AppRuleTextField(
+        value = value,
+        onValueChange = onValueChange,
+        label = label,
+        singleLine = singleLine,
+        minLines = minLines,
+        maxLines = maxLines,
+        keyboardType = keyboardType,
+        style = style,
+        onOpenEditor = onOpenEditor
+    )
+}

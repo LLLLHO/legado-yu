@@ -1,1 +1,63 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmFwaQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQucG0uU2hvcnRjdXRJbmZvQ29tcGF0CmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQucG0uU2hvcnRjdXRNYW5hZ2VyQ29tcGF0CmltcG9ydCBhbmRyb2lkeC5jb3JlLmdyYXBoaWNzLmRyYXdhYmxlLkljb25Db21wYXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5yZWNlaXZlci5TaGFyZWRSZWNlaXZlckFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5SZWFkQm9va0FjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLm1haW4uTWFpbkFjdGl2aXR5CgpvYmplY3QgU2hvcnRDdXRzIHsKCiAgICBwcml2YXRlIGlubGluZSBmdW4gPHJlaWZpZWQgVD4gYnVpbGRJbnRlbnQoY29udGV4dDogQ29udGV4dCk6IEludGVudCB7CiAgICAgICAgdmFsIGludGVudCA9IEludGVudChjb250ZXh0LCBUOjpjbGFzcy5qYXZhKQogICAgICAgIGludGVudC5hY3Rpb24gPSBJbnRlbnQuQUNUSU9OX1ZJRVcKICAgICAgICByZXR1cm4gaW50ZW50CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYnVpbGRCb29rU2hlbGZTaG9ydEN1dEluZm8oY29udGV4dDogQ29udGV4dCk6IFNob3J0Y3V0SW5mb0NvbXBhdCB7CiAgICAgICAgdmFsIGJvb2tTaGVsZkludGVudCA9IGJ1aWxkSW50ZW50PE1haW5BY3Rpdml0eT4oY29udGV4dCkKICAgICAgICByZXR1cm4gU2hvcnRjdXRJbmZvQ29tcGF0LkJ1aWxkZXIoY29udGV4dCwgImJvb2tzaGVsZiIpCiAgICAgICAgICAgIC5zZXRTaG9ydExhYmVsKGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmJvb2tzaGVsZikpCiAgICAgICAgICAgIC5zZXRMb25nTGFiZWwoY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuYm9va3NoZWxmKSkKICAgICAgICAgICAgLnNldEljb24oSWNvbkNvbXBhdC5jcmVhdGVXaXRoUmVzb3VyY2UoY29udGV4dCwgUi5kcmF3YWJsZS5pY29uX3JlYWRfYm9vaykpCiAgICAgICAgICAgIC5zZXRJbnRlbnQoYm9va1NoZWxmSW50ZW50KQogICAgICAgICAgICAuYnVpbGQoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGJ1aWxkUmVhZEJvb2tTaG9ydEN1dEluZm8oY29udGV4dDogQ29udGV4dCk6IFNob3J0Y3V0SW5mb0NvbXBhdCB7CiAgICAgICAgdmFsIGJvb2tTaGVsZkludGVudCA9IGJ1aWxkSW50ZW50PE1haW5BY3Rpdml0eT4oY29udGV4dCkKICAgICAgICB2YWwgcmVhZEJvb2tJbnRlbnQgPSBidWlsZEludGVudDxSZWFkQm9va0FjdGl2aXR5Pihjb250ZXh0KQogICAgICAgIHJldHVybiBTaG9ydGN1dEluZm9Db21wYXQuQnVpbGRlcihjb250ZXh0LCAibGFzdFJlYWQiKQogICAgICAgICAgICAuc2V0U2hvcnRMYWJlbChjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5sYXN0X3JlYWQpKQogICAgICAgICAgICAuc2V0TG9uZ0xhYmVsKGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmxhc3RfcmVhZCkpCiAgICAgICAgICAgIC5zZXRJY29uKEljb25Db21wYXQuY3JlYXRlV2l0aFJlc291cmNlKGNvbnRleHQsIFIuZHJhd2FibGUuaWNvbl9yZWFkX2Jvb2spKQogICAgICAgICAgICAuc2V0SW50ZW50cyhhcnJheU9mKGJvb2tTaGVsZkludGVudCwgcmVhZEJvb2tJbnRlbnQpKQogICAgICAgICAgICAuYnVpbGQoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGJ1aWxkUmVhZEFsb3VkU2hvcnRDdXRJbmZvKGNvbnRleHQ6IENvbnRleHQpOiBTaG9ydGN1dEluZm9Db21wYXQgewogICAgICAgIHZhbCByZWFkQWxvdWRJbnRlbnQgPSBidWlsZEludGVudDxTaGFyZWRSZWNlaXZlckFjdGl2aXR5Pihjb250ZXh0KQogICAgICAgIHJlYWRBbG91ZEludGVudC5wdXRFeHRyYSgiYWN0aW9uIiwgInJlYWRBbG91ZCIpCiAgICAgICAgcmV0dXJuIFNob3J0Y3V0SW5mb0NvbXBhdC5CdWlsZGVyKGNvbnRleHQsICJyZWFkQWxvdWQiKQogICAgICAgICAgICAuc2V0U2hvcnRMYWJlbChjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5yZWFkX2Fsb3VkKSkKICAgICAgICAgICAgLnNldExvbmdMYWJlbChjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5yZWFkX2Fsb3VkKSkKICAgICAgICAgICAgLnNldEljb24oSWNvbkNvbXBhdC5jcmVhdGVXaXRoUmVzb3VyY2UoY29udGV4dCwgUi5kcmF3YWJsZS5pY29uX3JlYWRfYm9vaykpCiAgICAgICAgICAgIC5zZXRJbnRlbnQocmVhZEFsb3VkSW50ZW50KQogICAgICAgICAgICAuYnVpbGQoKQogICAgfQoKICAgIGZ1biBidWlsZFNob3J0Q3V0cyhjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgU2hvcnRjdXRNYW5hZ2VyQ29tcGF0LnNldER5bmFtaWNTaG9ydGN1dHMoCiAgICAgICAgICAgIGNvbnRleHQsIGxpc3RPZigKICAgICAgICAgICAgICAgIGJ1aWxkUmVhZEJvb2tTaG9ydEN1dEluZm8oY29udGV4dCksCiAgICAgICAgICAgICAgICBidWlsZFJlYWRBbG91ZFNob3J0Q3V0SW5mbyhjb250ZXh0KSwKICAgICAgICAgICAgICAgIGJ1aWxkQm9va1NoZWxmU2hvcnRDdXRJbmZvKGNvbnRleHQpCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9Cgp9
+package io.legado.app.api
+
+import android.content.Context
+import android.content.Intent
+import androidx.core.content.pm.ShortcutInfoCompat
+import androidx.core.content.pm.ShortcutManagerCompat
+import androidx.core.graphics.drawable.IconCompat
+import io.legado.app.R
+import io.legado.app.receiver.SharedReceiverActivity
+import io.legado.app.ui.book.read.ReadBookActivity
+import io.legado.app.ui.main.MainActivity
+
+object ShortCuts {
+
+    private inline fun <reified T> buildIntent(context: Context): Intent {
+        val intent = Intent(context, T::class.java)
+        intent.action = Intent.ACTION_VIEW
+        return intent
+    }
+
+    private fun buildBookShelfShortCutInfo(context: Context): ShortcutInfoCompat {
+        val bookShelfIntent = buildIntent<MainActivity>(context)
+        return ShortcutInfoCompat.Builder(context, "bookshelf")
+            .setShortLabel(context.getString(R.string.bookshelf))
+            .setLongLabel(context.getString(R.string.bookshelf))
+            .setIcon(IconCompat.createWithResource(context, R.drawable.icon_read_book))
+            .setIntent(bookShelfIntent)
+            .build()
+    }
+
+    private fun buildReadBookShortCutInfo(context: Context): ShortcutInfoCompat {
+        val bookShelfIntent = buildIntent<MainActivity>(context)
+        val readBookIntent = buildIntent<ReadBookActivity>(context)
+        return ShortcutInfoCompat.Builder(context, "lastRead")
+            .setShortLabel(context.getString(R.string.last_read))
+            .setLongLabel(context.getString(R.string.last_read))
+            .setIcon(IconCompat.createWithResource(context, R.drawable.icon_read_book))
+            .setIntents(arrayOf(bookShelfIntent, readBookIntent))
+            .build()
+    }
+
+    private fun buildReadAloudShortCutInfo(context: Context): ShortcutInfoCompat {
+        val readAloudIntent = buildIntent<SharedReceiverActivity>(context)
+        readAloudIntent.putExtra("action", "readAloud")
+        return ShortcutInfoCompat.Builder(context, "readAloud")
+            .setShortLabel(context.getString(R.string.read_aloud))
+            .setLongLabel(context.getString(R.string.read_aloud))
+            .setIcon(IconCompat.createWithResource(context, R.drawable.icon_read_book))
+            .setIntent(readAloudIntent)
+            .build()
+    }
+
+    fun buildShortCuts(context: Context) {
+        ShortcutManagerCompat.setDynamicShortcuts(
+            context, listOf(
+                buildReadBookShortCutInfo(context),
+                buildReadAloudShortCutInfo(context),
+                buildBookShelfShortCutInfo(context)
+            )
+        )
+    }
+
+}

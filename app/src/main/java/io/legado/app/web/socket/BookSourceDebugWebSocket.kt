@@ -1,1 +1,102 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLndlYi5zb2NrZXQKCgppbXBvcnQgZmkuaWtpLmVsb25lbi5OYW5vSFRUUEQKaW1wb3J0IGZpLmlraS5lbG9uZW4uTmFub1dTRAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuRGVidWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuKgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLioKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycy5JTwppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgoKLyoqCiAqIHdlYuerr+S5pua6kOiwg+ivlQogKi8KY2xhc3MgQm9va1NvdXJjZURlYnVnV2ViU29ja2V0KGhhbmRzaGFrZVJlcXVlc3Q6IE5hbm9IVFRQRC5JSFRUUFNlc3Npb24pIDoKICAgIE5hbm9XU0QuV2ViU29ja2V0KGhhbmRzaGFrZVJlcXVlc3QpLAogICAgQ29yb3V0aW5lU2NvcGUgYnkgTWFpblNjb3BlKCksCiAgICBEZWJ1Zy5DYWxsYmFjayB7CgogICAgcHJpdmF0ZSB2YWwgbm90UHJpbnRTdGF0ZSA9IGFycmF5T2YoMTAsIDIwLCAzMCwgNDApCgogICAgb3ZlcnJpZGUgZnVuIG9uT3BlbigpIHsKICAgICAgICBsYXVuY2goSU8pIHsKICAgICAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHdoaWxlIChpc09wZW4pIHsKICAgICAgICAgICAgICAgICAgICBwaW5nKCJwaW5nIi50b0J5dGVBcnJheSgpKQogICAgICAgICAgICAgICAgICAgIGRlbGF5KDMwMDAwKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkNsb3NlKAogICAgICAgIGNvZGU6IE5hbm9XU0QuV2ViU29ja2V0RnJhbWUuQ2xvc2VDb2RlLAogICAgICAgIHJlYXNvbjogU3RyaW5nLAogICAgICAgIGluaXRpYXRlZEJ5UmVtb3RlOiBCb29sZWFuCiAgICApIHsKICAgICAgICBjYW5jZWwoKQogICAgICAgIERlYnVnLmNhbmNlbERlYnVnKHRydWUpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uTWVzc2FnZShtZXNzYWdlOiBOYW5vV1NELldlYlNvY2tldEZyYW1lKSB7CiAgICAgICAgbGF1bmNoKElPKSB7CiAgICAgICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICBpZiAoIW1lc3NhZ2UudGV4dFBheWxvYWQuaXNKc29uKCkpIHsKICAgICAgICAgICAgICAgICAgICBzZW5kKCLmlbDmja7lv4XpobvkuLpKc29u5qC85byPIikKICAgICAgICAgICAgICAgICAgICBjbG9zZShOYW5vV1NELldlYlNvY2tldEZyYW1lLkNsb3NlQ29kZS5Ob3JtYWxDbG9zdXJlLCAi6LCD6K+V57uT5p2fIiwgZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuQGxhdW5jaAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIGRlYnVnQmVhbiA9CiAgICAgICAgICAgICAgICAgICAgR1NPTi5mcm9tSnNvbk9iamVjdDxNYXA8U3RyaW5nLCBTdHJpbmc+PihtZXNzYWdlLnRleHRQYXlsb2FkKS5nZXRPck51bGwoKQogICAgICAgICAgICAgICAgaWYgKGRlYnVnQmVhbiAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHRhZyA9IGRlYnVnQmVhblsidGFnIl0KICAgICAgICAgICAgICAgICAgICB2YWwga2V5ID0gZGVidWdCZWFuWyJrZXkiXQogICAgICAgICAgICAgICAgICAgIGlmICh0YWcuaXNOdWxsT3JCbGFuaygpIHx8IGtleS5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgc2VuZChhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmNhbm5vdF9lbXB0eSkpCiAgICAgICAgICAgICAgICAgICAgICAgIGNsb3NlKE5hbm9XU0QuV2ViU29ja2V0RnJhbWUuQ2xvc2VDb2RlLk5vcm1hbENsb3N1cmUsICLosIPor5Xnu5PmnZ8iLCBmYWxzZSkKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuQGxhdW5jaAogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBhcHBEYi5ib29rU291cmNlRGFvLmdldEJvb2tTb3VyY2UodGFnKT8ubGV0IHsKICAgICAgICAgICAgICAgICAgICAgICAgRGVidWcuY2FsbGJhY2sgPSB0aGlzQEJvb2tTb3VyY2VEZWJ1Z1dlYlNvY2tldAogICAgICAgICAgICAgICAgICAgICAgICBEZWJ1Zy5zdGFydERlYnVnKHRoaXMsIGl0LCBrZXkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBzZW5kKCLmlbDmja7lv4XpobvkuLpKc29u5qC85byPIikKICAgICAgICAgICAgICAgICAgICBjbG9zZShOYW5vV1NELldlYlNvY2tldEZyYW1lLkNsb3NlQ29kZS5Ob3JtYWxDbG9zdXJlLCAi6LCD6K+V57uT5p2fIiwgZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuQGxhdW5jaAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblBvbmcocG9uZzogTmFub1dTRC5XZWJTb2NrZXRGcmFtZSkgewoKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25FeGNlcHRpb24oZXhjZXB0aW9uOiBJT0V4Y2VwdGlvbikgewogICAgICAgIERlYnVnLmNhbmNlbERlYnVnKHRydWUpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHByaW50TG9nKHN0YXRlOiBJbnQsIG1zZzogU3RyaW5nKSB7CiAgICAgICAgaWYgKHN0YXRlIGluIG5vdFByaW50U3RhdGUpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHJ1bk9uSU8gewogICAgICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICBzZW5kKG1zZykKICAgICAgICAgICAgICAgIGlmIChzdGF0ZSA9PSAtMSB8fCBzdGF0ZSA9PSAxMDAwKSB7CiAgICAgICAgICAgICAgICAgICAgRGVidWcuY2FuY2VsRGVidWcodHJ1ZSkKICAgICAgICAgICAgICAgICAgICBjbG9zZShOYW5vV1NELldlYlNvY2tldEZyYW1lLkNsb3NlQ29kZS5Ob3JtYWxDbG9zdXJlLCAi6LCD6K+V57uT5p2fIiwgZmFsc2UpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgIGl0LnByaW50T25EZWJ1ZygpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.web.socket
+
+
+import fi.iki.elonen.NanoHTTPD
+import fi.iki.elonen.NanoWSD
+import io.legado.app.R
+import io.legado.app.data.appDb
+import io.legado.app.model.Debug
+import io.legado.app.utils.*
+import kotlinx.coroutines.*
+import kotlinx.coroutines.Dispatchers.IO
+import splitties.init.appCtx
+
+import java.io.IOException
+
+/**
+ * web端书源调试
+ */
+class BookSourceDebugWebSocket(handshakeRequest: NanoHTTPD.IHTTPSession) :
+    NanoWSD.WebSocket(handshakeRequest),
+    CoroutineScope by MainScope(),
+    Debug.Callback {
+
+    private val notPrintState = arrayOf(10, 20, 30, 40)
+
+    override fun onOpen() {
+        launch(IO) {
+            kotlin.runCatching {
+                while (isOpen) {
+                    ping("ping".toByteArray())
+                    delay(30000)
+                }
+            }
+        }
+    }
+
+    override fun onClose(
+        code: NanoWSD.WebSocketFrame.CloseCode,
+        reason: String,
+        initiatedByRemote: Boolean
+    ) {
+        cancel()
+        Debug.cancelDebug(true)
+    }
+
+    override fun onMessage(message: NanoWSD.WebSocketFrame) {
+        launch(IO) {
+            kotlin.runCatching {
+                if (!message.textPayload.isJson()) {
+                    send("数据必须为Json格式")
+                    close(NanoWSD.WebSocketFrame.CloseCode.NormalClosure, "调试结束", false)
+                    return@launch
+                }
+                val debugBean =
+                    GSON.fromJsonObject<Map<String, String>>(message.textPayload).getOrNull()
+                if (debugBean != null) {
+                    val tag = debugBean["tag"]
+                    val key = debugBean["key"]
+                    if (tag.isNullOrBlank() || key.isNullOrBlank()) {
+                        send(appCtx.getString(R.string.cannot_empty))
+                        close(NanoWSD.WebSocketFrame.CloseCode.NormalClosure, "调试结束", false)
+                        return@launch
+                    }
+                    appDb.bookSourceDao.getBookSource(tag)?.let {
+                        Debug.callback = this@BookSourceDebugWebSocket
+                        Debug.startDebug(this, it, key)
+                    }
+                } else {
+                    send("数据必须为Json格式")
+                    close(NanoWSD.WebSocketFrame.CloseCode.NormalClosure, "调试结束", false)
+                    return@launch
+                }
+            }
+        }
+    }
+
+    override fun onPong(pong: NanoWSD.WebSocketFrame) {
+
+    }
+
+    override fun onException(exception: IOException) {
+        Debug.cancelDebug(true)
+    }
+
+    override fun printLog(state: Int, msg: String) {
+        if (state in notPrintState) {
+            return
+        }
+        runOnIO {
+            runCatching {
+                send(msg)
+                if (state == -1 || state == 1000) {
+                    Debug.cancelDebug(true)
+                    close(NanoWSD.WebSocketFrame.CloseCode.NormalClosure, "调试结束", false)
+                }
+            }.onFailure {
+                it.printOnDebug()
+            }
+        }
+    }
+
+}

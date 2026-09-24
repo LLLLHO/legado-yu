@@ -1,1 +1,96 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZXB1YjsKCgovKioKICogRnVuY3Rpb25hbGl0eSBzaGFyZWQgYnkgdGhlIFBhY2thZ2VEb2N1bWVudFJlYWRlciBhbmQgdGhlIFBhY2thZ2VEb2N1bWVudFdyaXRlcgogKgogKiBAYXV0aG9yIHBhdWwKICovCnB1YmxpYyBjbGFzcyBQYWNrYWdlRG9jdW1lbnRCYXNlIHsKCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBCT09LX0lEX0lEID0gImR1b2thbi1ib29rLWlkIjsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIE5BTUVTUEFDRV9PUEYgPSAiaHR0cDovL3d3dy5pZHBmLm9yZy8yMDA3L29wZiI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBOQU1FU1BBQ0VfRFVCTElOX0NPUkUgPSAiaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgUFJFRklYX0RVQkxJTl9DT1JFID0gImRjIjsKICAgIC8vcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgUFJFRklYX09QRiA9ICJvcGYiOwogICAgLy/lnKhFUFVCM+agh+WHhuS4re+8jHBhY2tnZeWJjemdouayoeaciW9wZuWktO+8jOS4gOS6m2VwdWLpmIXor7vlmajkuZ/kuI3mlK/mjIFvcGblpLTjgIIKICAgIC8vU29tZSBFcHViIFJlYWRlciBub3QgcmVjb25pemUgb3A6cGFja2dlLFNvIGp1c3QgbGV0IGl0IGVtcHR5OwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgUFJFRklYX09QRiA9ICIiOwogICAgLy/mt7vliqAgdmVyc2lvbiDlj5jph4/mnaXljLrliIZFcHVi5paH5Lu255qE54mI5pysCiAgICAvL0FkZCB0aGUgdmVyc2lvbiBmaWVsZCB0byBkaXN0aW5ndWlzaCB0aGUgdmVyc2lvbiBvZiBFUFVCIGZpbGUKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIHZlcnNpb24gPSAidmVyc2lvbiI7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBkYXRlRm9ybWF0ID0gInl5eXktTU0tZGQiOwoKICAgIHByb3RlY3RlZCBpbnRlcmZhY2UgRENUYWdzIHsKCiAgICAgICAgU3RyaW5nIHRpdGxlID0gInRpdGxlIjsKICAgICAgICBTdHJpbmcgY3JlYXRvciA9ICJjcmVhdG9yIjsKICAgICAgICBTdHJpbmcgc3ViamVjdCA9ICJzdWJqZWN0IjsKICAgICAgICBTdHJpbmcgZGVzY3JpcHRpb24gPSAiZGVzY3JpcHRpb24iOwogICAgICAgIFN0cmluZyBwdWJsaXNoZXIgPSAicHVibGlzaGVyIjsKICAgICAgICBTdHJpbmcgY29udHJpYnV0b3IgPSAiY29udHJpYnV0b3IiOwogICAgICAgIFN0cmluZyBkYXRlID0gImRhdGUiOwogICAgICAgIFN0cmluZyB0eXBlID0gInR5cGUiOwogICAgICAgIFN0cmluZyBmb3JtYXQgPSAiZm9ybWF0IjsKICAgICAgICBTdHJpbmcgaWRlbnRpZmllciA9ICJpZGVudGlmaWVyIjsKICAgICAgICBTdHJpbmcgc291cmNlID0gInNvdXJjZSI7CiAgICAgICAgU3RyaW5nIGxhbmd1YWdlID0gImxhbmd1YWdlIjsKICAgICAgICBTdHJpbmcgcmVsYXRpb24gPSAicmVsYXRpb24iOwogICAgICAgIFN0cmluZyBjb3ZlcmFnZSA9ICJjb3ZlcmFnZSI7CiAgICAgICAgU3RyaW5nIHJpZ2h0cyA9ICJyaWdodHMiOwogICAgfQoKICAgIHByb3RlY3RlZCBpbnRlcmZhY2UgRENBdHRyaWJ1dGVzIHsKCiAgICAgICAgU3RyaW5nIHNjaGVtZSA9ICJzY2hlbWUiOwogICAgICAgIFN0cmluZyBpZCA9ICJpZCI7CiAgICB9CgogICAgcHJvdGVjdGVkIGludGVyZmFjZSBPUEZUYWdzIHsKCiAgICAgICAgU3RyaW5nIG1ldGFkYXRhID0gIm1ldGFkYXRhIjsKICAgICAgICBTdHJpbmcgbWV0YSA9ICJtZXRhIjsKICAgICAgICBTdHJpbmcgbWFuaWZlc3QgPSAibWFuaWZlc3QiOwogICAgICAgIFN0cmluZyBwYWNrYWdlVGFnID0gInBhY2thZ2UiOwogICAgICAgIFN0cmluZyBpdGVtcmVmID0gIml0ZW1yZWYiOwogICAgICAgIFN0cmluZyBzcGluZSA9ICJzcGluZSI7CiAgICAgICAgU3RyaW5nIHJlZmVyZW5jZSA9ICJyZWZlcmVuY2UiOwogICAgICAgIFN0cmluZyBndWlkZSA9ICJndWlkZSI7CiAgICAgICAgU3RyaW5nIGl0ZW0gPSAiaXRlbSI7CiAgICB9CgogICAgcHJvdGVjdGVkIGludGVyZmFjZSBPUEZBdHRyaWJ1dGVzIHsKCiAgICAgICAgU3RyaW5nIHVuaXF1ZUlkZW50aWZpZXIgPSAidW5pcXVlLWlkZW50aWZpZXIiOwogICAgICAgIFN0cmluZyBpZHJlZiA9ICJpZHJlZiI7CiAgICAgICAgU3RyaW5nIG5hbWUgPSAibmFtZSI7CiAgICAgICAgU3RyaW5nIGNvbnRlbnQgPSAiY29udGVudCI7CiAgICAgICAgU3RyaW5nIHR5cGUgPSAidHlwZSI7CiAgICAgICAgU3RyaW5nIGhyZWYgPSAiaHJlZiI7CiAgICAgICAgU3RyaW5nIGxpbmVhciA9ICJsaW5lYXIiOwogICAgICAgIFN0cmluZyBldmVudCA9ICJldmVudCI7CiAgICAgICAgU3RyaW5nIHJvbGUgPSAicm9sZSI7CiAgICAgICAgU3RyaW5nIGZpbGVfYXMgPSAiZmlsZS1hcyI7CiAgICAgICAgU3RyaW5nIGlkID0gImlkIjsKICAgICAgICBTdHJpbmcgbWVkaWFfdHlwZSA9ICJtZWRpYS10eXBlIjsKICAgICAgICBTdHJpbmcgdGl0bGUgPSAidGl0bGUiOwogICAgICAgIFN0cmluZyB0b2MgPSAidG9jIjsKICAgICAgICBTdHJpbmcgdmVyc2lvbiA9ICJ2ZXJzaW9uIjsKICAgICAgICBTdHJpbmcgc2NoZW1lID0gInNjaGVtZSI7CiAgICAgICAgU3RyaW5nIHByb3BlcnR5ID0gInByb3BlcnR5IjsKICAgICAgICAvL2FkZCBmb3IgZXB1YjMKICAgICAgICAvKioKICAgICAgICAgKiBhZGQgZm9yIGVwdWIzCiAgICAgICAgICovCiAgICAgICAgU3RyaW5nIHByb3BlcnRpZXMgPSAicHJvcGVydGllcyI7CiAgICB9CgogICAgcHJvdGVjdGVkIGludGVyZmFjZSBPUEZWYWx1ZXMgewoKICAgICAgICBTdHJpbmcgbWV0YV9jb3ZlciA9ICJjb3ZlciI7CiAgICAgICAgU3RyaW5nIHJlZmVyZW5jZV9jb3ZlciA9ICJjb3ZlciI7CiAgICAgICAgU3RyaW5nIG5vID0gIm5vIjsKICAgICAgICBTdHJpbmcgZ2VuZXJhdG9yID0gImdlbmVyYXRvciI7CiAgICAgICAgU3RyaW5nIGR1b2thbiA9ICJkdW9rYW4tYm9keS1mb250IjsKICAgIH0KfQ==
+package me.ag2s.epublib.epub;
+
+
+/**
+ * Functionality shared by the PackageDocumentReader and the PackageDocumentWriter
+ *
+ * @author paul
+ */
+public class PackageDocumentBase {
+
+    public static final String BOOK_ID_ID = "duokan-book-id";
+    public static final String NAMESPACE_OPF = "http://www.idpf.org/2007/opf";
+    public static final String NAMESPACE_DUBLIN_CORE = "http://purl.org/dc/elements/1.1/";
+    public static final String PREFIX_DUBLIN_CORE = "dc";
+    //public static final String PREFIX_OPF = "opf";
+    //在EPUB3标准中，packge前面没有opf头，一些epub阅读器也不支持opf头。
+    //Some Epub Reader not reconize op:packge,So just let it empty;
+    public static final String PREFIX_OPF = "";
+    //添加 version 变量来区分Epub文件的版本
+    //Add the version field to distinguish the version of EPUB file
+    public static final String version = "version";
+    public static final String dateFormat = "yyyy-MM-dd";
+
+    protected interface DCTags {
+
+        String title = "title";
+        String creator = "creator";
+        String subject = "subject";
+        String description = "description";
+        String publisher = "publisher";
+        String contributor = "contributor";
+        String date = "date";
+        String type = "type";
+        String format = "format";
+        String identifier = "identifier";
+        String source = "source";
+        String language = "language";
+        String relation = "relation";
+        String coverage = "coverage";
+        String rights = "rights";
+    }
+
+    protected interface DCAttributes {
+
+        String scheme = "scheme";
+        String id = "id";
+    }
+
+    protected interface OPFTags {
+
+        String metadata = "metadata";
+        String meta = "meta";
+        String manifest = "manifest";
+        String packageTag = "package";
+        String itemref = "itemref";
+        String spine = "spine";
+        String reference = "reference";
+        String guide = "guide";
+        String item = "item";
+    }
+
+    protected interface OPFAttributes {
+
+        String uniqueIdentifier = "unique-identifier";
+        String idref = "idref";
+        String name = "name";
+        String content = "content";
+        String type = "type";
+        String href = "href";
+        String linear = "linear";
+        String event = "event";
+        String role = "role";
+        String file_as = "file-as";
+        String id = "id";
+        String media_type = "media-type";
+        String title = "title";
+        String toc = "toc";
+        String version = "version";
+        String scheme = "scheme";
+        String property = "property";
+        //add for epub3
+        /**
+         * add for epub3
+         */
+        String properties = "properties";
+    }
+
+    protected interface OPFValues {
+
+        String meta_cover = "cover";
+        String reference_cover = "cover";
+        String no = "no";
+        String generator = "generator";
+        String duokan = "duokan-body-font";
+    }
+}

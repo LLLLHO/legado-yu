@@ -1,1 +1,3 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLm9iamVjdHBvb2wKCmZ1biA8VD4gT2JqZWN0UG9vbDxUPi5zeW5jaHJvbml6ZWQoKTogT2JqZWN0UG9vbDxUPiA9IE9iamVjdFBvb2xMb2NrZWQodGhpcykK
+package io.legado.app.utils.objectpool
+
+fun <T> ObjectPool<T>.synchronized(): ObjectPool<T> = ObjectPoolLocked(this)

@@ -1,1 +1,78 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgb3JnLmpzb3VwLmludGVybmFsLlN0cmluZ1V0aWwKaW1wb3J0IG9yZy5qc291cC5ub2Rlcy5DRGF0YU5vZGUKaW1wb3J0IG9yZy5qc291cC5ub2Rlcy5FbGVtZW50CmltcG9ydCBvcmcuanNvdXAubm9kZXMuTm9kZQppbXBvcnQgb3JnLmpzb3VwLm5vZGVzLlRleHROb2RlCmltcG9ydCBvcmcuanNvdXAuc2VsZWN0LkVsZW1lbnRzCmltcG9ydCBvcmcuanNvdXAuc2VsZWN0Lk5vZGVUcmF2ZXJzb3IKaW1wb3J0IG9yZy5qc291cC5zZWxlY3QuTm9kZVZpc2l0b3IKCgpmdW4gRWxlbWVudC50ZXh0QXJyYXkoKTogQXJyYXk8U3RyaW5nPiB7CiAgICB2YWwgc2IgPSBTdHJpbmdVdGlsLmJvcnJvd0J1aWxkZXIoKQogICAgTm9kZVRyYXZlcnNvci50cmF2ZXJzZShvYmplY3QgOiBOb2RlVmlzaXRvciB7CiAgICAgICAgb3ZlcnJpZGUgZnVuIGhlYWQobm9kZTogTm9kZSwgZGVwdGg6IEludCkgewogICAgICAgICAgICBpZiAobm9kZSBpcyBUZXh0Tm9kZSkgewogICAgICAgICAgICAgICAgYXBwZW5kTm9ybWFsaXNlZFRleHQoc2IsIG5vZGUpCiAgICAgICAgICAgIH0gZWxzZSBpZiAobm9kZSBpcyBFbGVtZW50KSB7CiAgICAgICAgICAgICAgICBpZiAoc2IuaXNOb3RFbXB0eSgpICYmCiAgICAgICAgICAgICAgICAgICAgKG5vZGUuaXNCbG9jayB8fCBub2RlLnRhZygpLm5hbWUgPT0gImJyIikgJiYKICAgICAgICAgICAgICAgICAgICAhbGFzdENoYXJJc1doaXRlc3BhY2Uoc2IpCiAgICAgICAgICAgICAgICApIHNiLmFwcGVuZCgiXG4iKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gdGFpbChub2RlOiBOb2RlLCBkZXB0aDogSW50KSB7CiAgICAgICAgICAgIGlmIChub2RlIGlzIEVsZW1lbnQpIHsKICAgICAgICAgICAgICAgIGlmIChub2RlLmlzQmxvY2sgJiYgbm9kZS5uZXh0U2libGluZygpIGlzIFRleHROb2RlCiAgICAgICAgICAgICAgICAgICAgJiYgIWxhc3RDaGFySXNXaGl0ZXNwYWNlKHNiKQogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgc2IuYXBwZW5kKCJcbiIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9LCB0aGlzKQogICAgdmFsIHRleHQgPSBTdHJpbmdVdGlsLnJlbGVhc2VCdWlsZGVyKHNiKS50cmltIHsgaXQgPD0gJyAnIH0KICAgIHJldHVybiB0ZXh0LnNwbGl0Tm90QmxhbmsoIlxuIikKfQoKZnVuIEVsZW1lbnQuZmluZE5TKHRhZzogU3RyaW5nLCBuYW1lc3BhY2U6IEhhc2hTZXQ8U3RyaW5nPik6IEVsZW1lbnRzIHsKICAgIHJldHVybiBzZWxlY3QoIip8JHRhZyIpLmZpbHRlciB7IGVsIC0+CiAgICAgICAgbmFtZXNwYWNlLmNvbnRhaW5zKGVsLnRhZ05hbWUoKS5zdWJzdHJpbmdCZWZvcmUoIjoiKSkKICAgIH0udG9FbGVtZW50cygpCn0KCmZ1biBFbGVtZW50LmZpbmROU1ByZWZpeChuYW1lc3BhY2VVUkk6IFN0cmluZyk6IEhhc2hTZXQ8U3RyaW5nPiB7CiAgICByZXR1cm4gc2VsZWN0KCJbXnhtbG5zOl0iKS5tYXAgeyBlbGVtZW50IC0+CiAgICAgICAgZWxlbWVudC5hdHRyaWJ1dGVzKCkuZmlsdGVyIHsgaXQudmFsdWUgPT0gbmFtZXNwYWNlVVJJIH0ubWFwIHsgaXQua2V5LnN1YnN0cmluZyg2KSB9CiAgICB9LmZsYXR0ZW4oKS50b0hhc2hTZXQoKQp9CgpmdW4gTGlzdDxFbGVtZW50Pi50b0VsZW1lbnRzKCkgPSBFbGVtZW50cyh0aGlzKQoKcHJpdmF0ZSBmdW4gYXBwZW5kTm9ybWFsaXNlZFRleHQoc2I6IFN0cmluZ0J1aWxkZXIsIHRleHROb2RlOiBUZXh0Tm9kZSkgewogICAgdmFsIHRleHQgPSB0ZXh0Tm9kZS53aG9sZVRleHQKICAgIGlmIChwcmVzZXJ2ZVdoaXRlc3BhY2UodGV4dE5vZGUucGFyZW50Tm9kZSgpKSB8fCB0ZXh0Tm9kZSBpcyBDRGF0YU5vZGUpCiAgICAgICAgc2IuYXBwZW5kKHRleHQpCiAgICBlbHNlIFN0cmluZ1V0aWwuYXBwZW5kTm9ybWFsaXNlZFdoaXRlc3BhY2Uoc2IsIHRleHQsIGxhc3RDaGFySXNXaGl0ZXNwYWNlKHNiKSkKfQoKcHJpdmF0ZSBmdW4gcHJlc2VydmVXaGl0ZXNwYWNlKG5vZGU6IE5vZGU/KTogQm9vbGVhbiB7CiAgICBpZiAobm9kZSBpcyBFbGVtZW50KSB7CiAgICAgICAgdmFyIGVsID0gbm9kZSBhcyBFbGVtZW50PwogICAgICAgIHZhciBpID0gMAogICAgICAgIGRvIHsKICAgICAgICAgICAgaWYgKGVsISEudGFnKCkucHJlc2VydmVXaGl0ZXNwYWNlKCkpIHJldHVybiB0cnVlCiAgICAgICAgICAgIGVsID0gZWwucGFyZW50KCkKICAgICAgICAgICAgaSsrCiAgICAgICAgfSB3aGlsZSAoaSA8IDYgJiYgZWwgIT0gbnVsbCkKICAgIH0KICAgIHJldHVybiBmYWxzZQp9Cgpwcml2YXRlIGZ1biBsYXN0Q2hhcklzV2hpdGVzcGFjZShzYjogamF2YS5sYW5nLlN0cmluZ0J1aWxkZXIpOiBCb29sZWFuIHsKICAgIHJldHVybiBzYi5pc05vdEVtcHR5KCkgJiYgc2Jbc2IubGVuZ3RoIC0gMV0gPT0gJyAnCn0KCg==
+package io.legado.app.utils
+
+import org.jsoup.internal.StringUtil
+import org.jsoup.nodes.CDataNode
+import org.jsoup.nodes.Element
+import org.jsoup.nodes.Node
+import org.jsoup.nodes.TextNode
+import org.jsoup.select.Elements
+import org.jsoup.select.NodeTraversor
+import org.jsoup.select.NodeVisitor
+
+
+fun Element.textArray(): Array<String> {
+    val sb = StringUtil.borrowBuilder()
+    NodeTraversor.traverse(object : NodeVisitor {
+        override fun head(node: Node, depth: Int) {
+            if (node is TextNode) {
+                appendNormalisedText(sb, node)
+            } else if (node is Element) {
+                if (sb.isNotEmpty() &&
+                    (node.isBlock || node.tag().name == "br") &&
+                    !lastCharIsWhitespace(sb)
+                ) sb.append("\n")
+            }
+        }
+
+        override fun tail(node: Node, depth: Int) {
+            if (node is Element) {
+                if (node.isBlock && node.nextSibling() is TextNode
+                    && !lastCharIsWhitespace(sb)
+                ) {
+                    sb.append("\n")
+                }
+            }
+        }
+    }, this)
+    val text = StringUtil.releaseBuilder(sb).trim { it <= ' ' }
+    return text.splitNotBlank("\n")
+}
+
+fun Element.findNS(tag: String, namespace: HashSet<String>): Elements {
+    return select("*|$tag").filter { el ->
+        namespace.contains(el.tagName().substringBefore(":"))
+    }.toElements()
+}
+
+fun Element.findNSPrefix(namespaceURI: String): HashSet<String> {
+    return select("[^xmlns:]").map { element ->
+        element.attributes().filter { it.value == namespaceURI }.map { it.key.substring(6) }
+    }.flatten().toHashSet()
+}
+
+fun List<Element>.toElements() = Elements(this)
+
+private fun appendNormalisedText(sb: StringBuilder, textNode: TextNode) {
+    val text = textNode.wholeText
+    if (preserveWhitespace(textNode.parentNode()) || textNode is CDataNode)
+        sb.append(text)
+    else StringUtil.appendNormalisedWhitespace(sb, text, lastCharIsWhitespace(sb))
+}
+
+private fun preserveWhitespace(node: Node?): Boolean {
+    if (node is Element) {
+        var el = node as Element?
+        var i = 0
+        do {
+            if (el!!.tag().preserveWhitespace()) return true
+            el = el.parent()
+            i++
+        } while (i < 6 && el != null)
+    }
+    return false
+}
+
+private fun lastCharIsWhitespace(sb: java.lang.StringBuilder): Boolean {
+    return sb.isNotEmpty() && sb[sb.length - 1] == ' '
+}
+

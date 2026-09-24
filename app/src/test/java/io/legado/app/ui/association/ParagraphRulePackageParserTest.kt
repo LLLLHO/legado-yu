@@ -1,1 +1,120 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFBhcmFncmFwaFJ1bGVQYWNrYWdlUGFyc2VyVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBwYXJzZXNMZWdhY3lTaW5nbGVSdWxlKCkgewogICAgICAgIHZhbCBwYXJzZWQgPSBQYXJhZ3JhcGhSdWxlUGFja2FnZVBhcnNlci5wYXJzZShydWxlSnNvbigiU2luZ2xlIikpCgogICAgICAgIGFzc2VydEVxdWFscygxLCBwYXJzZWQuZW50cmllcy5zaXplKQogICAgICAgIGFzc2VydEVxdWFscygiU2luZ2xlIiwgcGFyc2VkLmVudHJpZXMuc2luZ2xlKCkucnVsZS5uYW1lKQogICAgICAgIGFzc2VydFRydWUocGFyc2VkLmVudHJpZXMuc2luZ2xlKCkudmFycy5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0RmFsc2UocGFyc2VkLmVudHJpZXMuc2luZ2xlKCkudmFyc0luY2x1ZGVkKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcGFyc2VzTGVnYWN5UnVsZUFycmF5KCkgewogICAgICAgIHZhbCBwYXJzZWQgPSBQYXJhZ3JhcGhSdWxlUGFja2FnZVBhcnNlci5wYXJzZSgKICAgICAgICAgICAgIlske3J1bGVKc29uKCJGaXJzdCIpfSwke3J1bGVKc29uKCJTZWNvbmQiKX1dIgogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiRmlyc3QiLCAiU2Vjb25kIiksIHBhcnNlZC5lbnRyaWVzLm1hcCB7IGl0LnJ1bGUubmFtZSB9KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcGFyc2VzVmVyc2lvbmVkUGFja2FnZVdpdGhWYXJzKCkgewogICAgICAgIHZhbCBwYXJzZWQgPSBQYXJhZ3JhcGhSdWxlUGFja2FnZVBhcnNlci5wYXJzZSgKICAgICAgICAgICAgIiIiCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAiZm9ybWF0IjogImxlZ2Fkby5wYXJhZ3JhcGgtcnVsZXMiLAogICAgICAgICAgICAgICJzY2hlbWFWZXJzaW9uIjogMSwKICAgICAgICAgICAgICAicnVsZXMiOiBbewogICAgICAgICAgICAgICAgImV4cG9ydElkIjogInN0YWJsZS1vbmUiLAogICAgICAgICAgICAgICAgInJ1bGUiOiAke3J1bGVKc29uKCJQYWNrYWdlZCIpfSwKICAgICAgICAgICAgICAgICJ2YXJzIjogeyJ0b2tlbiI6ICJ2YWx1ZSJ9CiAgICAgICAgICAgICAgfV0KICAgICAgICAgICAgfQogICAgICAgICAgICAiIiIudHJpbUluZGVudCgpCiAgICAgICAgKQoKICAgICAgICB2YWwgZW50cnkgPSBwYXJzZWQuZW50cmllcy5zaW5nbGUoKQogICAgICAgIGFzc2VydEVxdWFscygic3RhYmxlLW9uZSIsIGVudHJ5LmV4cG9ydElkKQogICAgICAgIGFzc2VydEVxdWFscyhtYXBPZigidG9rZW4iIHRvICJ2YWx1ZSIpLCBlbnRyeS52YXJzKQogICAgICAgIGFzc2VydFRydWUoZW50cnkudmFyc0luY2x1ZGVkKQogICAgfQoKICAgIEBUZXN0KGV4cGVjdGVkID0gamF2YS5pby5JT0V4Y2VwdGlvbjo6Y2xhc3MpCiAgICBmdW4gcmVqZWN0c1Vuc3VwcG9ydGVkU2NoZW1hKCkgewogICAgICAgIFBhcmFncmFwaFJ1bGVQYWNrYWdlUGFyc2VyLnBhcnNlKAogICAgICAgICAgICAiIiJ7ImZvcm1hdCI6ImxlZ2Fkby5wYXJhZ3JhcGgtcnVsZXMiLCJzY2hlbWFWZXJzaW9uIjoyLCJydWxlcyI6W119IiIiCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4ga2VlcHNEdXBsaWNhdGVOYW1lc0ZvckNvbmZsaWN0UmVzb2x1dGlvbigpIHsKICAgICAgICB2YWwgcGFyc2VkID0gUGFyYWdyYXBoUnVsZVBhY2thZ2VQYXJzZXIucGFyc2UoCiAgICAgICAgICAgICJbJHtydWxlSnNvbigiRHVwbGljYXRlIil9LCR7cnVsZUpzb24oImR1cGxpY2F0ZSIpfV0iCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJEdXBsaWNhdGUiLCAiZHVwbGljYXRlIiksIHBhcnNlZC5lbnRyaWVzLm1hcCB7IGl0LnJ1bGUubmFtZSB9KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYWNjZXB0c011bHRpbGluZUxvZ2luU2NyaXB0KCkgewogICAgICAgIHZhbCBwYXJzZWQgPSBQYXJhZ3JhcGhSdWxlUGFja2FnZVBhcnNlci5wYXJzZSgKICAgICAgICAgICAgIiIieyJuYW1lIjoiTG9naW4iLCJzY3JpcHQiOiJyZXR1cm4gY29udGVudCIsImxvZ2luVXJsIjoiQGpzOlxubGV0IHRva2VuID0gJ2EgYic7XG5yZXR1cm4gdG9rZW47IiwidGltZW91dE1pbGxpc2Vjb25kIjozMDAwfSIiIgogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJAanM6XG5sZXQgdG9rZW4gPSAnYSBiJztcbnJldHVybiB0b2tlbjsiLCBwYXJzZWQuZW50cmllcy5zaW5nbGUoKS5ydWxlLmxvZ2luVXJsKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcHJlc2VydmVzTm9uUG9zaXRpdmVUaW1lb3V0VXNlZEFzRGVmYXVsdCgpIHsKICAgICAgICB2YWwgcGFyc2VkID0gUGFyYWdyYXBoUnVsZVBhY2thZ2VQYXJzZXIucGFyc2UoCiAgICAgICAgICAgICIiInsibmFtZSI6IkRlZmF1bHQgdGltZW91dCIsInNjcmlwdCI6InJldHVybiBjb250ZW50IiwidGltZW91dE1pbGxpc2Vjb25kIjowfSIiIgogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDBMLCBwYXJzZWQuZW50cmllcy5zaW5nbGUoKS5ydWxlLnRpbWVvdXRNaWxsaXNlY29uZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGFjY2VwdHNXaGl0ZXNwYWNlVmFyaWFibGVOYW1lc1VzZWRCeVJ1bnRpbWVBcGkoKSB7CiAgICAgICAgdmFsIHBhcnNlZCA9IFBhcmFncmFwaFJ1bGVQYWNrYWdlUGFyc2VyLnBhcnNlKAogICAgICAgICAgICAiIiIKICAgICAgICAgICAgewogICAgICAgICAgICAgICJmb3JtYXQiOiAibGVnYWRvLnBhcmFncmFwaC1ydWxlcyIsCiAgICAgICAgICAgICAgInNjaGVtYVZlcnNpb24iOiAxLAogICAgICAgICAgICAgICJydWxlcyI6IFt7InJ1bGUiOiAke3J1bGVKc29uKCJWYXJzIil9LCAidmFycyI6IHsiZGlzcGxheSBuYW1lIjogInZhbHVlIn19XQogICAgICAgICAgICB9CiAgICAgICAgICAgICIiIi50cmltSW5kZW50KCkKICAgICAgICApCgogICAgICAgIGFzc2VydEVxdWFscygidmFsdWUiLCBwYXJzZWQuZW50cmllcy5zaW5nbGUoKS52YXJzWyJkaXNwbGF5IG5hbWUiXSkKICAgIH0KCiAgICBAVGVzdChleHBlY3RlZCA9IGphdmEuaW8uSU9FeGNlcHRpb246OmNsYXNzKQogICAgZnVuIHJlamVjdHNOb25TdHJpbmdWYXJzKCkgewogICAgICAgIFBhcmFncmFwaFJ1bGVQYWNrYWdlUGFyc2VyLnBhcnNlKAogICAgICAgICAgICAiIiIKICAgICAgICAgICAgewogICAgICAgICAgICAgICJmb3JtYXQiOiAibGVnYWRvLnBhcmFncmFwaC1ydWxlcyIsCiAgICAgICAgICAgICAgInNjaGVtYVZlcnNpb24iOiAxLAogICAgICAgICAgICAgICJydWxlcyI6IFt7InJ1bGUiOiAke3J1bGVKc29uKCJWYXJzIil9LCAidmFycyI6IHsiYmFkIjogMX19XQogICAgICAgICAgICB9CiAgICAgICAgICAgICIiIi50cmltSW5kZW50KCkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QoZXhwZWN0ZWQgPSBqYXZhLmlvLklPRXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biByZWplY3RzQmxhbmtTY3JpcHQoKSB7CiAgICAgICAgUGFyYWdyYXBoUnVsZVBhY2thZ2VQYXJzZXIucGFyc2UocnVsZUpzb24oIkJsYW5rIiwgc2NyaXB0ID0gIiIpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJ1bGVKc29uKG5hbWU6IFN0cmluZywgc2NyaXB0OiBTdHJpbmcgPSAicmV0dXJuIGNvbnRlbnQiKSA9CiAgICAgICAgIiIieyJuYW1lIjoiJG5hbWUiLCJzY3JpcHQiOiIkc2NyaXB0IiwidGltZW91dE1pbGxpc2Vjb25kIjozMDAwfSIiIgp9Cg==
+package io.legado.app.ui.association
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ParagraphRulePackageParserTest {
+
+    @Test
+    fun parsesLegacySingleRule() {
+        val parsed = ParagraphRulePackageParser.parse(ruleJson("Single"))
+
+        assertEquals(1, parsed.entries.size)
+        assertEquals("Single", parsed.entries.single().rule.name)
+        assertTrue(parsed.entries.single().vars.isEmpty())
+        assertFalse(parsed.entries.single().varsIncluded)
+    }
+
+    @Test
+    fun parsesLegacyRuleArray() {
+        val parsed = ParagraphRulePackageParser.parse(
+            "[${ruleJson("First")},${ruleJson("Second")}]"
+        )
+
+        assertEquals(listOf("First", "Second"), parsed.entries.map { it.rule.name })
+    }
+
+    @Test
+    fun parsesVersionedPackageWithVars() {
+        val parsed = ParagraphRulePackageParser.parse(
+            """
+            {
+              "format": "legado.paragraph-rules",
+              "schemaVersion": 1,
+              "rules": [{
+                "exportId": "stable-one",
+                "rule": ${ruleJson("Packaged")},
+                "vars": {"token": "value"}
+              }]
+            }
+            """.trimIndent()
+        )
+
+        val entry = parsed.entries.single()
+        assertEquals("stable-one", entry.exportId)
+        assertEquals(mapOf("token" to "value"), entry.vars)
+        assertTrue(entry.varsIncluded)
+    }
+
+    @Test(expected = java.io.IOException::class)
+    fun rejectsUnsupportedSchema() {
+        ParagraphRulePackageParser.parse(
+            """{"format":"legado.paragraph-rules","schemaVersion":2,"rules":[]}"""
+        )
+    }
+
+    @Test
+    fun keepsDuplicateNamesForConflictResolution() {
+        val parsed = ParagraphRulePackageParser.parse(
+            "[${ruleJson("Duplicate")},${ruleJson("duplicate")}]"
+        )
+
+        assertEquals(listOf("Duplicate", "duplicate"), parsed.entries.map { it.rule.name })
+    }
+
+    @Test
+    fun acceptsMultilineLoginScript() {
+        val parsed = ParagraphRulePackageParser.parse(
+            """{"name":"Login","script":"return content","loginUrl":"@js:\nlet token = 'a b';\nreturn token;","timeoutMillisecond":3000}"""
+        )
+
+        assertEquals("@js:\nlet token = 'a b';\nreturn token;", parsed.entries.single().rule.loginUrl)
+    }
+
+    @Test
+    fun preservesNonPositiveTimeoutUsedAsDefault() {
+        val parsed = ParagraphRulePackageParser.parse(
+            """{"name":"Default timeout","script":"return content","timeoutMillisecond":0}"""
+        )
+
+        assertEquals(0L, parsed.entries.single().rule.timeoutMillisecond)
+    }
+
+    @Test
+    fun acceptsWhitespaceVariableNamesUsedByRuntimeApi() {
+        val parsed = ParagraphRulePackageParser.parse(
+            """
+            {
+              "format": "legado.paragraph-rules",
+              "schemaVersion": 1,
+              "rules": [{"rule": ${ruleJson("Vars")}, "vars": {"display name": "value"}}]
+            }
+            """.trimIndent()
+        )
+
+        assertEquals("value", parsed.entries.single().vars["display name"])
+    }
+
+    @Test(expected = java.io.IOException::class)
+    fun rejectsNonStringVars() {
+        ParagraphRulePackageParser.parse(
+            """
+            {
+              "format": "legado.paragraph-rules",
+              "schemaVersion": 1,
+              "rules": [{"rule": ${ruleJson("Vars")}, "vars": {"bad": 1}}]
+            }
+            """.trimIndent()
+        )
+    }
+
+    @Test(expected = java.io.IOException::class)
+    fun rejectsBlankScript() {
+        ParagraphRulePackageParser.parse(ruleJson("Blank", script = ""))
+    }
+
+    private fun ruleJson(name: String, script: String = "return content") =
+        """{"name":"$name","script":"$script","timeoutMillisecond":3000}"""
+}

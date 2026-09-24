@@ -1,1 +1,214 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbGFibGUKaW1wb3J0IGFuZHJvaWQudGV4dC5UZXh0VXRpbHMKaW1wb3J0IGFuZHJvaWQud2Via2l0LkphdmFzY3JpcHRJbnRlcmZhY2UKaW1wb3J0IGFuZHJvaWR4LnJvb20uQ29sdW1uSW5mbwppbXBvcnQgYW5kcm9pZHgucm9vbS5FbnRpdHkKaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5kZXgKaW1wb3J0IGFuZHJvaWR4LnJvb20uUHJpbWFyeUtleQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBQYXR0ZXJuCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNwbGl0Tm90QmxhbmsKaW1wb3J0IGtvdGxpbngucGFyY2VsaXplLlBhcmNlbGl6ZQoKQFBhcmNlbGl6ZQpARW50aXR5KHRhYmxlTmFtZSA9ICJyc3NTb3VyY2VzIiwgaW5kaWNlcyA9IFsoSW5kZXgodmFsdWUgPSBbInNvdXJjZVVybCJdLCB1bmlxdWUgPSBmYWxzZSkpXSkKZGF0YSBjbGFzcyBSc3NTb3VyY2UoCiAgICBAUHJpbWFyeUtleQogICAgdmFyIHNvdXJjZVVybDogU3RyaW5nID0gIiIsCiAgICAvLyDlkI3np7AKICAgIHZhciBzb3VyY2VOYW1lOiBTdHJpbmcgPSAiIiwKICAgIC8vIOWbvuaghwogICAgdmFyIHNvdXJjZUljb246IFN0cmluZyA9ICIiLAogICAgLy8g5YiG57uECiAgICB2YXIgc291cmNlR3JvdXA6IFN0cmluZz8gPSBudWxsLAogICAgLy8g5rOo6YeKCiAgICB2YXIgc291cmNlQ29tbWVudDogU3RyaW5nPyA9IG51bGwsCiAgICAvLyDmmK/lkKblkK/nlKgKICAgIHZhciBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIC8vIOiHquWumuS5ieWPmOmHj+ivtOaYjgogICAgdmFyIHZhcmlhYmxlQ29tbWVudDogU3RyaW5nPyA9IG51bGwsCiAgICAvLyBqc+W6kwogICAgb3ZlcnJpZGUgdmFyIGpzTGliOiBTdHJpbmc/ID0gbnVsbCwKICAgIC8vIOWQr+eUqG9raHR0cCBDb29raWVKQXIg6Ieq5Yqo5L+d5a2Y5q+P5qyh6K+35rGC55qEY29va2llCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICBvdmVycmlkZSB2YXIgZW5hYmxlZENvb2tpZUphcjogQm9vbGVhbj8gPSB0cnVlLAogICAgLyoq5bm25Y+R546HKiovCiAgICBvdmVycmlkZSB2YXIgY29uY3VycmVudFJhdGU6IFN0cmluZz8gPSBudWxsLAogICAgLyoq6K+35rGC5aS0KiovCiAgICBvdmVycmlkZSB2YXIgaGVhZGVyOiBTdHJpbmc/ID0gbnVsbCwKICAgIC8qKueZu+W9leWcsOWdgCoqLwogICAgb3ZlcnJpZGUgdmFyIGxvZ2luVXJsOiBTdHJpbmc/ID0gbnVsbCwKICAgIC8qKueZu+W9lVVpKiovCiAgICBvdmVycmlkZSB2YXIgbG9naW5VaTogU3RyaW5nPyA9IG51bGwsCiAgICAvKirnmbvlvZXmo4DmtYtqcyoqLwogICAgdmFyIGxvZ2luQ2hlY2tKczogU3RyaW5nPyA9IG51bGwsCiAgICAvKirlsIHpnaLop6Plr4ZqcyoqLwogICAgdmFyIGNvdmVyRGVjb2RlSnM6IFN0cmluZz8gPSBudWxsLAogICAgLyoq5YiG57G7VXJsKiovCiAgICB2YXIgc29ydFVybDogU3RyaW5nPyA9IG51bGwsCiAgICAvKirmmK/lkKbljZV1cmzmupAqKi8KICAgIHZhciBzaW5nbGVVcmw6IEJvb2xlYW4gPSBmYWxzZSwKICAgIC8q5YiX6KGo6KeE5YiZKi8KICAgIC8qKuWIl+ihqOagt+W8jywwLDEsMiwzLDQqKi8KICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhciBhcnRpY2xlU3R5bGU6IEludCA9IDAsCiAgICAvKirliJfooajop4TliJkqKi8KICAgIHZhciBydWxlQXJ0aWNsZXM6IFN0cmluZz8gPSBudWxsLAogICAgLyoq5LiL5LiA6aG16KeE5YiZKiovCiAgICB2YXIgcnVsZU5leHRQYWdlOiBTdHJpbmc/ID0gbnVsbCwKICAgIC8qKuagh+mimOinhOWImSoqLwogICAgdmFyIHJ1bGVUaXRsZTogU3RyaW5nPyA9IG51bGwsCiAgICAvKirlj5HluIPml6XmnJ/op4TliJkqKi8KICAgIHZhciBydWxlUHViRGF0ZTogU3RyaW5nPyA9IG51bGwsCiAgICAvKndlYlZpZXfop4TliJkqLwogICAgLyoq5o+P6L+w6KeE5YiZKiovCiAgICB2YXIgcnVsZURlc2NyaXB0aW9uOiBTdHJpbmc/ID0gbnVsbCwKICAgIC8qKuWbvueJh+inhOWImSoqLwogICAgdmFyIHJ1bGVJbWFnZTogU3RyaW5nPyA9IG51bGwsCiAgICAvKirpk77mjqXop4TliJkqKi8KICAgIHZhciBydWxlTGluazogU3RyaW5nPyA9IG51bGwsCiAgICAvKirmraPmlofop4TliJkqKi8KICAgIHZhciBydWxlQ29udGVudDogU3RyaW5nPyA9IG51bGwsCiAgICAvKirmraPmlod1cmznmb3lkI3ljZUqKi8KICAgIHZhciBjb250ZW50V2hpdGVsaXN0OiBTdHJpbmc/ID0gbnVsbCwKICAgIC8qKuato+aWh3VybOm7keWQjeWNlSoqLwogICAgdmFyIGNvbnRlbnRCbGFja2xpc3Q6IFN0cmluZz8gPSBudWxsLAogICAgLyoqCiAgICAgKiDot7Povax1cmzmi6bmiKosCiAgICAgKiBqcywg6L+U5ZuedHJ1ZeaLpuaIqixqc+WPmOmHj3VybCzlj6/ku6XpgJrov4dqc+aJk+W8gHVybCzmr5TlpoLosIPnlKjpmIXor7vmkJzntKIs5re75Yqg5Lmm5p62562JLOeugOWMluinhOWImeWGmeazlSzkuI3nlKh3ZWJWaWV3IGpz5rOo5YWlCiAgICAgKiAqKi8KICAgIHZhciBzaG91bGRPdmVycmlkZVVybExvYWRpbmc6IFN0cmluZz8gPSBudWxsLAogICAgLyoqd2ViVmlld+agt+W8jyoqLwogICAgdmFyIHN0eWxlOiBTdHJpbmc/ID0gbnVsbCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIxIikKICAgIHZhciBlbmFibGVKczogQm9vbGVhbiA9IHRydWUsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMSIpCiAgICB2YXIgbG9hZFdpdGhCYXNlVXJsOiBCb29sZWFuID0gdHJ1ZSwKICAgIC8qKuazqOWFpWpzKiovCiAgICB2YXIgaW5qZWN0SnM6IFN0cmluZz8gPSBudWxsLAogICAgLyoq5o+Q5YmN6aKE5rOo5YWlanMqKi8KICAgIHZhciBwcmVsb2FkSnM6IFN0cmluZz8gPSBudWxsLAogICAgLyoqd2Vi5b2i5byP6LW35aeL6aG1KiovCiAgICB2YXIgc3RhcnRIdG1sOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciBzdGFydFN0eWxlOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciBzdGFydEpzOiBTdHJpbmc/ID0gbnVsbCwKICAgIC8qKuaYr+WQpui+k+WHundlYue9kemhteaXpeW/lyoqLwogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFyIHNob3dXZWJMb2c6IEJvb2xlYW4gPSBmYWxzZSwKICAgIC8q5YW25a6D6KeE5YiZKi8KICAgIC8qKuacgOWQjuabtOaWsOaXtumXtO+8jOeUqOS6juaOkuW6jyoqLwogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFyIGxhc3RVcGRhdGVUaW1lOiBMb25nID0gMCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhciBjdXN0b21PcmRlcjogSW50ID0gMCwKICAgIC8qKuexu+WeiyAw572R6aG177yMMeWbvueJh++8jDLop4bpopEqKi8KICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhciB0eXBlOiBJbnQgPSAwLAogICAgLyoq5piv5ZCm5ZCv55So6aKE5Yqg6L29KiovCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgcHJlbG9hZDogQm9vbGVhbiA9IGZhbHNlLAogICAgLyoq5piv5ZCm5LyY5YWI5Yqg6L2957yT5a2YKiovCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgY2FjaGVGaXJzdDogQm9vbGVhbiA9IGZhbHNlLAogICAgLyoq5pCc57SidXJsKiovCiAgICB2YXIgc2VhcmNoVXJsOiBTdHJpbmc/ID0gbnVsbAopIDogUGFyY2VsYWJsZSwgQmFzZVNvdXJjZSB7CgogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIG92ZXJyaWRlIGZ1biBnZXRUYWcoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gc291cmNlTmFtZQogICAgfQoKICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBvdmVycmlkZSBmdW4gZ2V0S2V5KCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHNvdXJjZVVybAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBlcXVhbHMob3RoZXI6IEFueT8pOiBCb29sZWFuIHsKICAgICAgICBpZiAob3RoZXIgaXMgUnNzU291cmNlKSB7CiAgICAgICAgICAgIHJldHVybiBvdGhlci5zb3VyY2VVcmwgPT0gc291cmNlVXJsCiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBoYXNoQ29kZSgpID0gc291cmNlVXJsLmhhc2hDb2RlKCkKCiAgICBmdW4gZXF1YWwoc291cmNlOiBSc3NTb3VyY2UpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gZXF1YWwoc291cmNlVXJsLCBzb3VyY2Uuc291cmNlVXJsKQogICAgICAgICAgICAgICAgJiYgZXF1YWwoc291cmNlTmFtZSwgc291cmNlLnNvdXJjZU5hbWUpCiAgICAgICAgICAgICAgICAmJiBlcXVhbChzb3VyY2VJY29uLCBzb3VyY2Uuc291cmNlSWNvbikKICAgICAgICAgICAgICAgICYmIGVuYWJsZWQgPT0gc291cmNlLmVuYWJsZWQKICAgICAgICAgICAgICAgICYmIGVxdWFsKHNvdXJjZUdyb3VwLCBzb3VyY2Uuc291cmNlR3JvdXApCiAgICAgICAgICAgICAgICAmJiBlbmFibGVkQ29va2llSmFyID09IHNvdXJjZS5lbmFibGVkQ29va2llSmFyCiAgICAgICAgICAgICAgICAmJiBlcXVhbChzb3VyY2VDb21tZW50LCBzb3VyY2Uuc291cmNlQ29tbWVudCkKICAgICAgICAgICAgICAgICYmIGVxdWFsKGNvbmN1cnJlbnRSYXRlLCBzb3VyY2UuY29uY3VycmVudFJhdGUpCiAgICAgICAgICAgICAgICAmJiBlcXVhbChoZWFkZXIsIHNvdXJjZS5oZWFkZXIpCiAgICAgICAgICAgICAgICAmJiBlcXVhbChsb2dpblVybCwgc291cmNlLmxvZ2luVXJsKQogICAgICAgICAgICAgICAgJiYgZXF1YWwobG9naW5VaSwgc291cmNlLmxvZ2luVWkpCiAgICAgICAgICAgICAgICAmJiBlcXVhbChsb2dpbkNoZWNrSnMsIHNvdXJjZS5sb2dpbkNoZWNrSnMpCiAgICAgICAgICAgICAgICAmJiBlcXVhbChjb3ZlckRlY29kZUpzLCBzb3VyY2UuY292ZXJEZWNvZGVKcykKICAgICAgICAgICAgICAgICYmIGVxdWFsKHNvcnRVcmwsIHNvdXJjZS5zb3J0VXJsKQogICAgICAgICAgICAgICAgJiYgc2luZ2xlVXJsID09IHNvdXJjZS5zaW5nbGVVcmwKICAgICAgICAgICAgICAgICYmIGFydGljbGVTdHlsZSA9PSBzb3VyY2UuYXJ0aWNsZVN0eWxlCiAgICAgICAgICAgICAgICAmJiBlcXVhbChydWxlQXJ0aWNsZXMsIHNvdXJjZS5ydWxlQXJ0aWNsZXMpCiAgICAgICAgICAgICAgICAmJiBlcXVhbChydWxlTmV4dFBhZ2UsIHNvdXJjZS5ydWxlTmV4dFBhZ2UpCiAgICAgICAgICAgICAgICAmJiBlcXVhbChydWxlVGl0bGUsIHNvdXJjZS5ydWxlVGl0bGUpCiAgICAgICAgICAgICAgICAmJiBlcXVhbChydWxlUHViRGF0ZSwgc291cmNlLnJ1bGVQdWJEYXRlKQogICAgICAgICAgICAgICAgJiYgZXF1YWwocnVsZURlc2NyaXB0aW9uLCBzb3VyY2UucnVsZURlc2NyaXB0aW9uKQogICAgICAgICAgICAgICAgJiYgZXF1YWwocnVsZUxpbmssIHNvdXJjZS5ydWxlTGluaykKICAgICAgICAgICAgICAgICYmIGVxdWFsKHJ1bGVDb250ZW50LCBzb3VyY2UucnVsZUNvbnRlbnQpCiAgICAgICAgICAgICAgICAmJiBlbmFibGVKcyA9PSBzb3VyY2UuZW5hYmxlSnMKICAgICAgICAgICAgICAgICYmIGxvYWRXaXRoQmFzZVVybCA9PSBzb3VyY2UubG9hZFdpdGhCYXNlVXJsCiAgICAgICAgICAgICAgICAmJiBlcXVhbCh2YXJpYWJsZUNvbW1lbnQsIHNvdXJjZS52YXJpYWJsZUNvbW1lbnQpCiAgICAgICAgICAgICAgICAmJiBlcXVhbChzdHlsZSwgc291cmNlLnN0eWxlKQogICAgICAgICAgICAgICAgJiYgZXF1YWwoaW5qZWN0SnMsIHNvdXJjZS5pbmplY3RKcykKICAgICAgICAgICAgICAgICYmIGVxdWFsKHByZWxvYWRKcywgc291cmNlLnByZWxvYWRKcykKICAgICAgICAgICAgICAgICYmIGVxdWFsKHN0YXJ0SHRtbCwgc291cmNlLnN0YXJ0SHRtbCkKICAgICAgICAgICAgICAgICYmIGVxdWFsKHN0YXJ0U3R5bGUsIHNvdXJjZS5zdGFydFN0eWxlKQogICAgICAgICAgICAgICAgJiYgZXF1YWwoc3RhcnRKcywgc291cmNlLnN0YXJ0SnMpCiAgICAgICAgICAgICAgICAmJiBzaG93V2ViTG9nID09IHNvdXJjZS5zaG93V2ViTG9nCiAgICAgICAgICAgICAgICAmJiB0eXBlID09IHNvdXJjZS50eXBlCiAgICAgICAgICAgICAgICAmJiBwcmVsb2FkID09IHNvdXJjZS5wcmVsb2FkCiAgICAgICAgICAgICAgICAmJiBjYWNoZUZpcnN0ID09IHNvdXJjZS5jYWNoZUZpcnN0CiAgICAgICAgICAgICAgICAmJiBlcXVhbChzZWFyY2hVcmwsIHNvdXJjZS5zZWFyY2hVcmwpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZXF1YWwoYTogU3RyaW5nPywgYjogU3RyaW5nPyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBhID09IGIgfHwgKGEuaXNOdWxsT3JFbXB0eSgpICYmIGIuaXNOdWxsT3JFbXB0eSgpKQogICAgfQoKICAgIGZ1biBnZXREaXNwbGF5TmFtZUdyb3VwKCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGlmIChzb3VyY2VHcm91cC5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgc291cmNlTmFtZQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIFN0cmluZy5mb3JtYXQoIiVzICglcykiLCBzb3VyY2VOYW1lLCBzb3VyY2VHcm91cCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGFkZEdyb3VwKGdyb3VwczogU3RyaW5nKTogUnNzU291cmNlIHsKICAgICAgICBzb3VyY2VHcm91cD8uc3BsaXROb3RCbGFuayhBcHBQYXR0ZXJuLnNwbGl0R3JvdXBSZWdleCk/LnRvSGFzaFNldCgpPy5sZXQgewogICAgICAgICAgICBpdC5hZGRBbGwoZ3JvdXBzLnNwbGl0Tm90QmxhbmsoQXBwUGF0dGVybi5zcGxpdEdyb3VwUmVnZXgpKQogICAgICAgICAgICBzb3VyY2VHcm91cCA9IFRleHRVdGlscy5qb2luKCIsIiwgaXQpCiAgICAgICAgfQogICAgICAgIGlmIChzb3VyY2VHcm91cC5pc051bGxPckJsYW5rKCkpIHNvdXJjZUdyb3VwID0gZ3JvdXBzCiAgICAgICAgcmV0dXJuIHRoaXMKICAgIH0KCiAgICBmdW4gcmVtb3ZlR3JvdXAoZ3JvdXBzOiBTdHJpbmcpOiBSc3NTb3VyY2UgewogICAgICAgIHNvdXJjZUdyb3VwPy5zcGxpdE5vdEJsYW5rKEFwcFBhdHRlcm4uc3BsaXRHcm91cFJlZ2V4KT8udG9IYXNoU2V0KCk/LmxldCB7CiAgICAgICAgICAgIGl0LnJlbW92ZUFsbChncm91cHMuc3BsaXROb3RCbGFuayhBcHBQYXR0ZXJuLnNwbGl0R3JvdXBSZWdleCkudG9TZXQoKSkKICAgICAgICAgICAgc291cmNlR3JvdXAgPSBUZXh0VXRpbHMuam9pbigiLCIsIGl0KQogICAgICAgIH0KICAgICAgICByZXR1cm4gdGhpcwogICAgfQoKICAgIGZ1biBnZXREaXNwbGF5VmFyaWFibGVDb21tZW50KG90aGVyQ29tbWVudDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gaWYgKHZhcmlhYmxlQ29tbWVudC5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgb3RoZXJDb21tZW50CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgIiR7dmFyaWFibGVDb21tZW50fVxuJG90aGVyQ29tbWVudCIKICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.data.entities
+
+import android.os.Parcelable
+import android.text.TextUtils
+import android.webkit.JavascriptInterface
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+import io.legado.app.constant.AppPattern
+import io.legado.app.utils.splitNotBlank
+import kotlinx.parcelize.Parcelize
+
+@Parcelize
+@Entity(tableName = "rssSources", indices = [(Index(value = ["sourceUrl"], unique = false))])
+data class RssSource(
+    @PrimaryKey
+    var sourceUrl: String = "",
+    // 名称
+    var sourceName: String = "",
+    // 图标
+    var sourceIcon: String = "",
+    // 分组
+    var sourceGroup: String? = null,
+    // 注释
+    var sourceComment: String? = null,
+    // 是否启用
+    var enabled: Boolean = true,
+    // 自定义变量说明
+    var variableComment: String? = null,
+    // js库
+    override var jsLib: String? = null,
+    // 启用okhttp CookieJAr 自动保存每次请求的cookie
+    @ColumnInfo(defaultValue = "0")
+    override var enabledCookieJar: Boolean? = true,
+    /**并发率**/
+    override var concurrentRate: String? = null,
+    /**请求头**/
+    override var header: String? = null,
+    /**登录地址**/
+    override var loginUrl: String? = null,
+    /**登录Ui**/
+    override var loginUi: String? = null,
+    /**登录检测js**/
+    var loginCheckJs: String? = null,
+    /**封面解密js**/
+    var coverDecodeJs: String? = null,
+    /**分类Url**/
+    var sortUrl: String? = null,
+    /**是否单url源**/
+    var singleUrl: Boolean = false,
+    /*列表规则*/
+    /**列表样式,0,1,2,3,4**/
+    @ColumnInfo(defaultValue = "0")
+    var articleStyle: Int = 0,
+    /**列表规则**/
+    var ruleArticles: String? = null,
+    /**下一页规则**/
+    var ruleNextPage: String? = null,
+    /**标题规则**/
+    var ruleTitle: String? = null,
+    /**发布日期规则**/
+    var rulePubDate: String? = null,
+    /*webView规则*/
+    /**描述规则**/
+    var ruleDescription: String? = null,
+    /**图片规则**/
+    var ruleImage: String? = null,
+    /**链接规则**/
+    var ruleLink: String? = null,
+    /**正文规则**/
+    var ruleContent: String? = null,
+    /**正文url白名单**/
+    var contentWhitelist: String? = null,
+    /**正文url黑名单**/
+    var contentBlacklist: String? = null,
+    /**
+     * 跳转url拦截,
+     * js, 返回true拦截,js变量url,可以通过js打开url,比如调用阅读搜索,添加书架等,简化规则写法,不用webView js注入
+     * **/
+    var shouldOverrideUrlLoading: String? = null,
+    /**webView样式**/
+    var style: String? = null,
+    @ColumnInfo(defaultValue = "1")
+    var enableJs: Boolean = true,
+    @ColumnInfo(defaultValue = "1")
+    var loadWithBaseUrl: Boolean = true,
+    /**注入js**/
+    var injectJs: String? = null,
+    /**提前预注入js**/
+    var preloadJs: String? = null,
+    /**web形式起始页**/
+    var startHtml: String? = null,
+    var startStyle: String? = null,
+    var startJs: String? = null,
+    /**是否输出web网页日志**/
+    @ColumnInfo(defaultValue = "0")
+    var showWebLog: Boolean = false,
+    /*其它规则*/
+    /**最后更新时间，用于排序**/
+    @ColumnInfo(defaultValue = "0")
+    var lastUpdateTime: Long = 0,
+    @ColumnInfo(defaultValue = "0")
+    var customOrder: Int = 0,
+    /**类型 0网页，1图片，2视频**/
+    @ColumnInfo(defaultValue = "0")
+    var type: Int = 0,
+    /**是否启用预加载**/
+    @ColumnInfo(defaultValue = "0")
+    var preload: Boolean = false,
+    /**是否优先加载缓存**/
+    @ColumnInfo(defaultValue = "0")
+    var cacheFirst: Boolean = false,
+    /**搜索url**/
+    var searchUrl: String? = null
+) : Parcelable, BaseSource {
+
+    @JavascriptInterface
+    override fun getTag(): String {
+        return sourceName
+    }
+
+    @JavascriptInterface
+    override fun getKey(): String {
+        return sourceUrl
+    }
+
+    override fun equals(other: Any?): Boolean {
+        if (other is RssSource) {
+            return other.sourceUrl == sourceUrl
+        }
+        return false
+    }
+
+    override fun hashCode() = sourceUrl.hashCode()
+
+    fun equal(source: RssSource): Boolean {
+        return equal(sourceUrl, source.sourceUrl)
+                && equal(sourceName, source.sourceName)
+                && equal(sourceIcon, source.sourceIcon)
+                && enabled == source.enabled
+                && equal(sourceGroup, source.sourceGroup)
+                && enabledCookieJar == source.enabledCookieJar
+                && equal(sourceComment, source.sourceComment)
+                && equal(concurrentRate, source.concurrentRate)
+                && equal(header, source.header)
+                && equal(loginUrl, source.loginUrl)
+                && equal(loginUi, source.loginUi)
+                && equal(loginCheckJs, source.loginCheckJs)
+                && equal(coverDecodeJs, source.coverDecodeJs)
+                && equal(sortUrl, source.sortUrl)
+                && singleUrl == source.singleUrl
+                && articleStyle == source.articleStyle
+                && equal(ruleArticles, source.ruleArticles)
+                && equal(ruleNextPage, source.ruleNextPage)
+                && equal(ruleTitle, source.ruleTitle)
+                && equal(rulePubDate, source.rulePubDate)
+                && equal(ruleDescription, source.ruleDescription)
+                && equal(ruleLink, source.ruleLink)
+                && equal(ruleContent, source.ruleContent)
+                && enableJs == source.enableJs
+                && loadWithBaseUrl == source.loadWithBaseUrl
+                && equal(variableComment, source.variableComment)
+                && equal(style, source.style)
+                && equal(injectJs, source.injectJs)
+                && equal(preloadJs, source.preloadJs)
+                && equal(startHtml, source.startHtml)
+                && equal(startStyle, source.startStyle)
+                && equal(startJs, source.startJs)
+                && showWebLog == source.showWebLog
+                && type == source.type
+                && preload == source.preload
+                && cacheFirst == source.cacheFirst
+                && equal(searchUrl, source.searchUrl)
+    }
+
+    private fun equal(a: String?, b: String?): Boolean {
+        return a == b || (a.isNullOrEmpty() && b.isNullOrEmpty())
+    }
+
+    fun getDisplayNameGroup(): String {
+        return if (sourceGroup.isNullOrBlank()) {
+            sourceName
+        } else {
+            String.format("%s (%s)", sourceName, sourceGroup)
+        }
+    }
+
+    fun addGroup(groups: String): RssSource {
+        sourceGroup?.splitNotBlank(AppPattern.splitGroupRegex)?.toHashSet()?.let {
+            it.addAll(groups.splitNotBlank(AppPattern.splitGroupRegex))
+            sourceGroup = TextUtils.join(",", it)
+        }
+        if (sourceGroup.isNullOrBlank()) sourceGroup = groups
+        return this
+    }
+
+    fun removeGroup(groups: String): RssSource {
+        sourceGroup?.splitNotBlank(AppPattern.splitGroupRegex)?.toHashSet()?.let {
+            it.removeAll(groups.splitNotBlank(AppPattern.splitGroupRegex).toSet())
+            sourceGroup = TextUtils.join(",", it)
+        }
+        return this
+    }
+
+    fun getDisplayVariableComment(otherComment: String): String {
+        return if (variableComment.isNullOrBlank()) {
+            otherComment
+        } else {
+            "${variableComment}\n$otherComment"
+        }
+    }
+
+}

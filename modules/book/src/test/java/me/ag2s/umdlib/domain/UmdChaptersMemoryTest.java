@@ -1,1 +1,106 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi5kb21haW47CgppbXBvcnQgb3JnLmp1bml0LlRlc3Q7CgppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlPdXRwdXRTdHJlYW07CgppbXBvcnQgbWUuYWcycy51bWRsaWIudG9vbC5XcmFwT3V0cHV0U3RyZWFtOwoKaW1wb3J0IHN0YXRpYyBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEFycmF5RXF1YWxzOwppbXBvcnQgc3RhdGljIG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzOwppbXBvcnQgc3RhdGljIG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZTsKCnB1YmxpYyBjbGFzcyBVbWRDaGFwdGVyc01lbW9yeVRlc3QgewoKICAgIEBUZXN0CiAgICBwdWJsaWMgdm9pZCBnZXRDb250ZW50Q29waWVzT25seVJlcXVlc3RlZFJhbmdlV2l0aG91dEZ1bGxTbmFwc2hvdCgpIHRocm93cyBFeGNlcHRpb24gewogICAgICAgIFVtZENoYXB0ZXJzIGNoYXB0ZXJzID0gbmV3IFVtZENoYXB0ZXJzKCk7CiAgICAgICAgU25hcHNob3RSZWplY3RpbmdCdWZmZXIgY29udGVudHMgPSBuZXcgU25hcHNob3RSZWplY3RpbmdCdWZmZXIoKTsKICAgICAgICBjb250ZW50cy53cml0ZShuZXcgYnl0ZVtdezEsIDIsIDMsIDQsIDUsIDYsIDcsIDh9KTsKICAgICAgICBjaGFwdGVycy5jb250ZW50cyA9IGNvbnRlbnRzOwogICAgICAgIGNoYXB0ZXJzLmFkZENvbnRlbnRMZW5ndGgoMCk7CiAgICAgICAgY2hhcHRlcnMuYWRkQ29udGVudExlbmd0aCg0KTsKICAgICAgICBjaGFwdGVycy5zZXRUb3RhbENvbnRlbnRMZW4oOCk7CgogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKG5ldyBieXRlW117NSwgNiwgNywgOH0sIGNoYXB0ZXJzLmdldENvbnRlbnQoMSkpOwogICAgfQoKICAgIEBUZXN0CiAgICBwdWJsaWMgdm9pZCBnZXRDb250ZW50U3RyaW5nRGVjb2Rlc1JlcXVlc3RlZFJhbmdlV2l0aG91dEludGVybWVkaWF0ZUJ5dGVBcnJheSgpIHRocm93cyBFeGNlcHRpb24gewogICAgICAgIFVtZENoYXB0ZXJzIGNoYXB0ZXJzID0gbmV3IFVtZENoYXB0ZXJzKCk7CiAgICAgICAgU25hcHNob3RSZWplY3RpbmdCdWZmZXIgY29udGVudHMgPSBuZXcgU25hcHNob3RSZWplY3RpbmdCdWZmZXIoKTsKICAgICAgICBieXRlW10gZmlyc3QgPSAiZmlyc3QiLmdldEJ5dGVzKGphdmEubmlvLmNoYXJzZXQuU3RhbmRhcmRDaGFyc2V0cy5VVEZfMTZMRSk7CiAgICAgICAgYnl0ZVtdIHNlY29uZCA9ICJsaW5lMVx1MjAyOWxpbmUyIi5nZXRCeXRlcyhqYXZhLm5pby5jaGFyc2V0LlN0YW5kYXJkQ2hhcnNldHMuVVRGXzE2TEUpOwogICAgICAgIGNvbnRlbnRzLndyaXRlKGZpcnN0KTsKICAgICAgICBjb250ZW50cy53cml0ZShzZWNvbmQpOwogICAgICAgIGNoYXB0ZXJzLmNvbnRlbnRzID0gY29udGVudHM7CiAgICAgICAgY2hhcHRlcnMuYWRkQ29udGVudExlbmd0aCgwKTsKICAgICAgICBjaGFwdGVycy5hZGRDb250ZW50TGVuZ3RoKGZpcnN0Lmxlbmd0aCk7CiAgICAgICAgY2hhcHRlcnMuc2V0VG90YWxDb250ZW50TGVuKGZpcnN0Lmxlbmd0aCArIHNlY29uZC5sZW5ndGgpOwoKICAgICAgICBhc3NlcnRFcXVhbHMoImxpbmUxXG5saW5lMiIsIGNoYXB0ZXJzLmdldENvbnRlbnRTdHJpbmcoMSkpOwogICAgfQoKICAgIEBUZXN0CiAgICBwdWJsaWMgdm9pZCBidWlsZENoYXB0ZXJzQ29tcHJlc3Nlc1Jhbmdlc1dpdGhvdXRGdWxsU25hcHNob3QoKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBVbWRDaGFwdGVycyBjaGFwdGVycyA9IG5ldyBVbWRDaGFwdGVycygpOwogICAgICAgIFNuYXBzaG90UmVqZWN0aW5nQnVmZmVyIGNvbnRlbnRzID0gbmV3IFNuYXBzaG90UmVqZWN0aW5nQnVmZmVyKCk7CiAgICAgICAgYnl0ZVtdIGRhdGEgPSBuZXcgYnl0ZVs3MF8wMDBdOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgZGF0YS5sZW5ndGg7IGkrKykgewogICAgICAgICAgICBkYXRhW2ldID0gKGJ5dGUpIGk7CiAgICAgICAgfQogICAgICAgIGNvbnRlbnRzLndyaXRlKGRhdGEpOwogICAgICAgIGNoYXB0ZXJzLmNvbnRlbnRzID0gY29udGVudHM7CiAgICAgICAgY2hhcHRlcnMuYWRkVGl0bGUoIm9uZSIpOwogICAgICAgIGNoYXB0ZXJzLmFkZFRpdGxlKCJ0d28iKTsKICAgICAgICBjaGFwdGVycy5hZGRDb250ZW50TGVuZ3RoKDM1XzAwMCk7CiAgICAgICAgY2hhcHRlcnMuYWRkQ29udGVudExlbmd0aCgzNV8wMDApOwoKICAgICAgICBCeXRlQXJyYXlPdXRwdXRTdHJlYW0gb3V0cHV0ID0gbmV3IEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpOwogICAgICAgIGNoYXB0ZXJzLmJ1aWxkQ2hhcHRlcnMobmV3IFdyYXBPdXRwdXRTdHJlYW0ob3V0cHV0KSk7CgogICAgICAgIGFzc2VydFRydWUob3V0cHV0LnNpemUoKSA+IDApOwogICAgfQoKICAgIEBUZXN0CiAgICBwdWJsaWMgdm9pZCBidWlsZENoYXB0ZXJzU25hcHNob3RzUmVwbGFjZW1lbnRCdWZmZXJPbmx5T25jZSgpIHRocm93cyBFeGNlcHRpb24gewogICAgICAgIFVtZENoYXB0ZXJzIGNoYXB0ZXJzID0gbmV3IFVtZENoYXB0ZXJzKCk7CiAgICAgICAgQ291bnRpbmdTbmFwc2hvdEJ1ZmZlciBjb250ZW50cyA9IG5ldyBDb3VudGluZ1NuYXBzaG90QnVmZmVyKCk7CiAgICAgICAgY29udGVudHMud3JpdGUobmV3IGJ5dGVbNzBfMDAwXSk7CiAgICAgICAgY2hhcHRlcnMuY29udGVudHMgPSBjb250ZW50czsKICAgICAgICBjaGFwdGVycy5hZGRUaXRsZSgib25lIik7CiAgICAgICAgY2hhcHRlcnMuYWRkQ29udGVudExlbmd0aCg3MF8wMDApOwoKICAgICAgICBjaGFwdGVycy5idWlsZENoYXB0ZXJzKG5ldyBXcmFwT3V0cHV0U3RyZWFtKG5ldyBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKSkpOwoKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgY29udGVudHMuc25hcHNob3RDb3VudCk7CiAgICB9CgogICAgQFRlc3QoZXhwZWN0ZWQgPSBBcnJheUluZGV4T3V0T2ZCb3VuZHNFeGNlcHRpb24uY2xhc3MpCiAgICBwdWJsaWMgdm9pZCByZXBsYWNlbWVudEJ1ZmZlckRvZXNOb3RTaWxlbnRseVBhZEludmFsaWRDb250ZW50UmFuZ2UoKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBVbWRDaGFwdGVycyBjaGFwdGVycyA9IG5ldyBVbWRDaGFwdGVycygpOwogICAgICAgIGNoYXB0ZXJzLmNvbnRlbnRzID0gbmV3IEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpOwogICAgICAgIGNoYXB0ZXJzLmNvbnRlbnRzLndyaXRlKG5ldyBieXRlW117MSwgMn0pOwogICAgICAgIGNoYXB0ZXJzLmFkZENvbnRlbnRMZW5ndGgoMCk7CiAgICAgICAgY2hhcHRlcnMuc2V0VG90YWxDb250ZW50TGVuKDQpOwoKICAgICAgICBjaGFwdGVycy5nZXRDb250ZW50KDApOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGNsYXNzIFNuYXBzaG90UmVqZWN0aW5nQnVmZmVyIGV4dGVuZHMgU2xpY2VhYmxlQnl0ZUFycmF5T3V0cHV0U3RyZWFtIHsKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBwdWJsaWMgc3luY2hyb25pemVkIGJ5dGVbXSB0b0J5dGVBcnJheSgpIHsKICAgICAgICAgICAgdGhyb3cgbmV3IEFzc2VydGlvbkVycm9yKCJBIGNvbXBsZXRlIGNvbnRlbnQgc25hcHNob3QgbXVzdCBub3QgYmUgY3JlYXRlZCIpOwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBjbGFzcyBDb3VudGluZ1NuYXBzaG90QnVmZmVyIGV4dGVuZHMgQnl0ZUFycmF5T3V0cHV0U3RyZWFtIHsKICAgICAgICBwcml2YXRlIGludCBzbmFwc2hvdENvdW50OwoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBwdWJsaWMgc3luY2hyb25pemVkIGJ5dGVbXSB0b0J5dGVBcnJheSgpIHsKICAgICAgICAgICAgc25hcHNob3RDb3VudCsrOwogICAgICAgICAgICByZXR1cm4gc3VwZXIudG9CeXRlQXJyYXkoKTsKICAgICAgICB9CiAgICB9Cn0K
+package me.ag2s.umdlib.domain;
+
+import org.junit.Test;
+
+import java.io.ByteArrayOutputStream;
+
+import me.ag2s.umdlib.tool.WrapOutputStream;
+
+import static org.junit.Assert.assertArrayEquals;
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertTrue;
+
+public class UmdChaptersMemoryTest {
+
+    @Test
+    public void getContentCopiesOnlyRequestedRangeWithoutFullSnapshot() throws Exception {
+        UmdChapters chapters = new UmdChapters();
+        SnapshotRejectingBuffer contents = new SnapshotRejectingBuffer();
+        contents.write(new byte[]{1, 2, 3, 4, 5, 6, 7, 8});
+        chapters.contents = contents;
+        chapters.addContentLength(0);
+        chapters.addContentLength(4);
+        chapters.setTotalContentLen(8);
+
+        assertArrayEquals(new byte[]{5, 6, 7, 8}, chapters.getContent(1));
+    }
+
+    @Test
+    public void getContentStringDecodesRequestedRangeWithoutIntermediateByteArray() throws Exception {
+        UmdChapters chapters = new UmdChapters();
+        SnapshotRejectingBuffer contents = new SnapshotRejectingBuffer();
+        byte[] first = "first".getBytes(java.nio.charset.StandardCharsets.UTF_16LE);
+        byte[] second = "line1\u2029line2".getBytes(java.nio.charset.StandardCharsets.UTF_16LE);
+        contents.write(first);
+        contents.write(second);
+        chapters.contents = contents;
+        chapters.addContentLength(0);
+        chapters.addContentLength(first.length);
+        chapters.setTotalContentLen(first.length + second.length);
+
+        assertEquals("line1\nline2", chapters.getContentString(1));
+    }
+
+    @Test
+    public void buildChaptersCompressesRangesWithoutFullSnapshot() throws Exception {
+        UmdChapters chapters = new UmdChapters();
+        SnapshotRejectingBuffer contents = new SnapshotRejectingBuffer();
+        byte[] data = new byte[70_000];
+        for (int i = 0; i < data.length; i++) {
+            data[i] = (byte) i;
+        }
+        contents.write(data);
+        chapters.contents = contents;
+        chapters.addTitle("one");
+        chapters.addTitle("two");
+        chapters.addContentLength(35_000);
+        chapters.addContentLength(35_000);
+
+        ByteArrayOutputStream output = new ByteArrayOutputStream();
+        chapters.buildChapters(new WrapOutputStream(output));
+
+        assertTrue(output.size() > 0);
+    }
+
+    @Test
+    public void buildChaptersSnapshotsReplacementBufferOnlyOnce() throws Exception {
+        UmdChapters chapters = new UmdChapters();
+        CountingSnapshotBuffer contents = new CountingSnapshotBuffer();
+        contents.write(new byte[70_000]);
+        chapters.contents = contents;
+        chapters.addTitle("one");
+        chapters.addContentLength(70_000);
+
+        chapters.buildChapters(new WrapOutputStream(new ByteArrayOutputStream()));
+
+        assertEquals(1, contents.snapshotCount);
+    }
+
+    @Test(expected = ArrayIndexOutOfBoundsException.class)
+    public void replacementBufferDoesNotSilentlyPadInvalidContentRange() throws Exception {
+        UmdChapters chapters = new UmdChapters();
+        chapters.contents = new ByteArrayOutputStream();
+        chapters.contents.write(new byte[]{1, 2});
+        chapters.addContentLength(0);
+        chapters.setTotalContentLen(4);
+
+        chapters.getContent(0);
+    }
+
+    private static final class SnapshotRejectingBuffer extends SliceableByteArrayOutputStream {
+        @Override
+        public synchronized byte[] toByteArray() {
+            throw new AssertionError("A complete content snapshot must not be created");
+        }
+    }
+
+    private static final class CountingSnapshotBuffer extends ByteArrayOutputStream {
+        private int snapshotCount;
+
+        @Override
+        public synchronized byte[] toByteArray() {
+            snapshotCount++;
+            return super.toByteArray();
+        }
+    }
+}

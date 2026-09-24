@@ -1,1 +1,9 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIFNrZWxldG9uKAogICAgdmFsIGluZGV4OiBJbnQsCiAgICB2YWwgbmFtZTogU3RyaW5nLAogICAgdmFsIG51bUZyYWc6IEludCwKICAgIHZhbCBvZmZzZXQ6IEludCwKICAgIHZhbCBsZW5ndGg6IEludAopCg==
+package io.legado.app.lib.mobi.entities
+
+data class Skeleton(
+    val index: Int,
+    val name: String,
+    val numFrag: Int,
+    val offset: Int,
+    val length: Int
+)

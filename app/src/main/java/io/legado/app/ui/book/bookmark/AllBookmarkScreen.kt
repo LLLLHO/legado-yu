@@ -1,1 +1,147 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suYm9va21hcmsKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uRXhwZXJpbWVudGFsRm91bmRhdGlvbkFwaQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5jb21iaW5lZENsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUGFkZGluZ1ZhbHVlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LldpbmRvd0luc2V0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0Lm5hdmlnYXRpb25CYXJzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2luZG93SW5zZXRzUGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuTGF6eUNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuaXRlbXNJbmRleGVkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0T3ZlcmZsb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LnNwCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va21hcmsKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmFjY2VudENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5iYWNrZ3JvdW5kQ29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UucmVtZW1iZXJBcHBTZXR0aW5nUGFsZXR0ZQoKQE9wdEluKEV4cGVyaW1lbnRhbEZvdW5kYXRpb25BcGk6OmNsYXNzKQpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gQWxsQm9va21hcmtTY3JlZW4oCiAgICBib29rbWFya3M6IExpc3Q8Qm9va21hcms+LAogICAgb25JdGVtQ2xpY2s6IChCb29rbWFyaywgSW50KSAtPiBVbml0LAogICAgb25JdGVtTG9uZ0NsaWNrOiAoQm9va21hcmssIEludCkgLT4gVW5pdAopIHsKICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQKICAgIHZhbCBwYWxldHRlID0gcmVtZW1iZXJBcHBTZXR0aW5nUGFsZXR0ZSgpCiAgICB2YWwgaGVhZGVyQmcgPSBDb2xvcihjb250ZXh0LmJhY2tncm91bmRDb2xvcikKICAgIHZhbCBoZWFkZXJUZXh0Q29sb3IgPSBDb2xvcihjb250ZXh0LmFjY2VudENvbG9yKQoKICAgIHZhbCBncm91cGVkID0gcmVtZW1iZXIoYm9va21hcmtzKSB7CiAgICAgICAgYm9va21hcmtzLmdyb3VwQnkgeyAiJHtpdC5ib29rTmFtZX1cdTAwMDAke2l0LmJvb2tBdXRob3J9IiB9CiAgICB9CiAgICB2YWwgaW5kZXhNYXAgPSByZW1lbWJlcihib29rbWFya3MpIHsKICAgICAgICBib29rbWFya3Mud2l0aEluZGV4KCkuYXNzb2NpYXRlIHsgKGluZGV4LCBpdGVtKSAtPiBpdGVtLnRpbWUgdG8gaW5kZXggfQogICAgfQoKICAgIExhenlDb2x1bW4oCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFNpemUoKQogICAgICAgICAgICAuYmFja2dyb3VuZChwYWxldHRlLnBhZ2UpCiAgICAgICAgICAgIC53aW5kb3dJbnNldHNQYWRkaW5nKFdpbmRvd0luc2V0cy5uYXZpZ2F0aW9uQmFycyksCiAgICAgICAgY29udGVudFBhZGRpbmcgPSBQYWRkaW5nVmFsdWVzKGJvdHRvbSA9IDI0LmRwKQogICAgKSB7CiAgICAgICAgZ3JvdXBlZC5mb3JFYWNoIHsgKF8sIGl0ZW1zKSAtPgogICAgICAgICAgICB2YWwgaGVhZGVyVGV4dCA9IGl0ZW1zLmZpcnN0T3JOdWxsKCkKICAgICAgICAgICAgICAgID8ubGV0IHsgIiR7aXQuYm9va05hbWV9KCR7aXQuYm9va0F1dGhvcn0pIiB9CiAgICAgICAgICAgICAgICAub3JFbXB0eSgpCiAgICAgICAgICAgIHZhbCBncm91cEtleSA9IGl0ZW1zLmZpcnN0T3JOdWxsKCkKICAgICAgICAgICAgICAgID8ubGV0IHsgIiR7aXQuYm9va05hbWV9XHUwMDAwJHtpdC5ib29rQXV0aG9yfSIgfQogICAgICAgICAgICAgICAgLm9yRW1wdHkoKQoKICAgICAgICAgICAgc3RpY2t5SGVhZGVyKGtleSA9ICJoZWFkZXJfJGdyb3VwS2V5IikgewogICAgICAgICAgICAgICAgUm93KAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgICAgIC5iYWNrZ3JvdW5kKGhlYWRlckJnKQogICAgICAgICAgICAgICAgICAgICAgICAucGFkZGluZyhob3Jpem9udGFsID0gMTYuZHAsIHZlcnRpY2FsID0gOC5kcCksCiAgICAgICAgICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseQogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IGhlYWRlclRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gaGVhZGVyVGV4dENvbG9yLAogICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDE0LnNwLAogICAgICAgICAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5NZWRpdW0sCiAgICAgICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMSwKICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGl0ZW1zSW5kZXhlZChpdGVtcywga2V5ID0geyBfLCBpdGVtIC0+CiAgICAgICAgICAgICAgICAiJHtpdGVtLnRpbWV9XyR7aXRlbS5ib29rTmFtZX1fJHtpdGVtLmNoYXB0ZXJJbmRleH1fJHtpdGVtLmNoYXB0ZXJQb3N9IgogICAgICAgICAgICB9KSB7IF8sIGJvb2ttYXJrIC0+CiAgICAgICAgICAgICAgICB2YWwgZ2xvYmFsSW5kZXggPSBpbmRleE1hcFtib29rbWFyay50aW1lXSA/OiAwCiAgICAgICAgICAgICAgICBCb29rbWFya0l0ZW1Sb3coCiAgICAgICAgICAgICAgICAgICAgYm9va21hcmsgPSBib29rbWFyaywKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBvbkl0ZW1DbGljayhib29rbWFyaywgZ2xvYmFsSW5kZXgpIH0sCiAgICAgICAgICAgICAgICAgICAgb25Mb25nQ2xpY2sgPSB7IG9uSXRlbUxvbmdDbGljayhib29rbWFyaywgZ2xvYmFsSW5kZXgpIH0KICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gQm9va21hcmtJdGVtUm93KAogICAgYm9va21hcms6IEJvb2ttYXJrLAogICAgb25DbGljazogKCkgLT4gVW5pdCwKICAgIG9uTG9uZ0NsaWNrOiAoKSAtPiBVbml0CikgewogICAgdmFsIHBhbGV0dGUgPSByZW1lbWJlckFwcFNldHRpbmdQYWxldHRlKCkKICAgIENvbHVtbigKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAuYmFja2dyb3VuZChDb2xvcihwYWxldHRlLnJvdykpCiAgICAgICAgICAgIC5jb21iaW5lZENsaWNrYWJsZSgKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSBvbkNsaWNrLAogICAgICAgICAgICAgICAgb25Mb25nQ2xpY2sgPSBvbkxvbmdDbGljawogICAgICAgICAgICApCiAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCwgdmVydGljYWwgPSAxMC5kcCkKICAgICkgewogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSBib29rbWFyay5jaGFwdGVyTmFtZSwKICAgICAgICAgICAgY29sb3IgPSBwYWxldHRlLnByaW1hcnlUZXh0LAogICAgICAgICAgICBmb250U2l6ZSA9IDE1LnNwLAogICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzCiAgICAgICAgKQogICAgICAgIGlmIChib29rbWFyay5ib29rVGV4dC5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDQuZHApKQogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgdGV4dCA9IGJvb2ttYXJrLmJvb2tUZXh0LAogICAgICAgICAgICAgICAgY29sb3IgPSBwYWxldHRlLnNlY29uZGFyeVRleHQsCiAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEyLnNwLAogICAgICAgICAgICAgICAgbWF4TGluZXMgPSAxLAogICAgICAgICAgICAgICAgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICBpZiAoYm9va21hcmsuY29udGVudC5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDQuZHApKQogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgdGV4dCA9IGJvb2ttYXJrLmNvbnRlbnQsCiAgICAgICAgICAgICAgICBjb2xvciA9IHBhbGV0dGUuc2Vjb25kYXJ5VGV4dCwKICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTIuc3AsCiAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcwogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.ui.book.bookmark
+
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.background
+import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBars
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import io.legado.app.data.entities.Bookmark
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.backgroundColor
+import io.legado.app.ui.widget.compose.rememberAppSettingPalette
+
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+internal fun AllBookmarkScreen(
+    bookmarks: List<Bookmark>,
+    onItemClick: (Bookmark, Int) -> Unit,
+    onItemLongClick: (Bookmark, Int) -> Unit
+) {
+    val context = LocalContext.current
+    val palette = rememberAppSettingPalette()
+    val headerBg = Color(context.backgroundColor)
+    val headerTextColor = Color(context.accentColor)
+
+    val grouped = remember(bookmarks) {
+        bookmarks.groupBy { "${it.bookName}\u0000${it.bookAuthor}" }
+    }
+    val indexMap = remember(bookmarks) {
+        bookmarks.withIndex().associate { (index, item) -> item.time to index }
+    }
+
+    LazyColumn(
+        modifier = Modifier
+            .fillMaxSize()
+            .background(palette.page)
+            .windowInsetsPadding(WindowInsets.navigationBars),
+        contentPadding = PaddingValues(bottom = 24.dp)
+    ) {
+        grouped.forEach { (_, items) ->
+            val headerText = items.firstOrNull()
+                ?.let { "${it.bookName}(${it.bookAuthor})" }
+                .orEmpty()
+            val groupKey = items.firstOrNull()
+                ?.let { "${it.bookName}\u0000${it.bookAuthor}" }
+                .orEmpty()
+
+            stickyHeader(key = "header_$groupKey") {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .background(headerBg)
+                        .padding(horizontal = 16.dp, vertical = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(
+                        text = headerText,
+                        color = headerTextColor,
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.Medium,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+            }
+
+            itemsIndexed(items, key = { _, item ->
+                "${item.time}_${item.bookName}_${item.chapterIndex}_${item.chapterPos}"
+            }) { _, bookmark ->
+                val globalIndex = indexMap[bookmark.time] ?: 0
+                BookmarkItemRow(
+                    bookmark = bookmark,
+                    onClick = { onItemClick(bookmark, globalIndex) },
+                    onLongClick = { onItemLongClick(bookmark, globalIndex) }
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun BookmarkItemRow(
+    bookmark: Bookmark,
+    onClick: () -> Unit,
+    onLongClick: () -> Unit
+) {
+    val palette = rememberAppSettingPalette()
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(Color(palette.row))
+            .combinedClickable(
+                onClick = onClick,
+                onLongClick = onLongClick
+            )
+            .padding(horizontal = 16.dp, vertical = 10.dp)
+    ) {
+        Text(
+            text = bookmark.chapterName,
+            color = palette.primaryText,
+            fontSize = 15.sp,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis
+        )
+        if (bookmark.bookText.isNotBlank()) {
+            Spacer(modifier = Modifier.height(4.dp))
+            Text(
+                text = bookmark.bookText,
+                color = palette.secondaryText,
+                fontSize = 12.sp,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+        }
+        if (bookmark.content.isNotBlank()) {
+            Spacer(modifier = Modifier.height(4.dp))
+            Text(
+                text = bookmark.content,
+                color = palette.secondaryText,
+                fontSize = 12.sp,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+        }
+    }
+}

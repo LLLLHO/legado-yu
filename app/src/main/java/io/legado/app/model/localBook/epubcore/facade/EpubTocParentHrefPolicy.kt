@@ -1,1 +1,23 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlLkVwdWJQYXRoCgppbnRlcm5hbCBvYmplY3QgRXB1YlRvY1BhcmVudEhyZWZQb2xpY3kgewoKICAgIGZ1biBzaGFyZXNSZXNvdXJjZShmaXJzdFVybDogU3RyaW5nLCBzZWNvbmRVcmw6IFN0cmluZz8pOiBCb29sZWFuIHsKICAgICAgICBpZiAoc2Vjb25kVXJsLmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuIGZhbHNlCiAgICAgICAgaWYgKGZpcnN0VXJsLnN0YXJ0c1dpdGgoInNraXA6IikgfHwgc2Vjb25kVXJsLnN0YXJ0c1dpdGgoInNraXA6IikpIHJldHVybiBmYWxzZQogICAgICAgIHZhbCBmaXJzdCA9IEVwdWJQYXRoLnN0cmlwRnJhZ21lbnQoZmlyc3RVcmwpCiAgICAgICAgdmFsIHNlY29uZCA9IEVwdWJQYXRoLnN0cmlwRnJhZ21lbnQoc2Vjb25kVXJsKQogICAgICAgIHJldHVybiBmaXJzdC5pc05vdEJsYW5rKCkgJiYgZmlyc3QgPT0gc2Vjb25kCiAgICB9CgogICAgZnVuIHNob3VsZEJlY29tZVN0cnVjdHVyYWwoCiAgICAgICAgaXNWb2x1bWU6IEJvb2xlYW4sCiAgICAgICAgcGFyZW50VXJsOiBTdHJpbmcsCiAgICAgICAgbmV4dENoYXB0ZXJVcmw6IFN0cmluZz8KICAgICk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBpc1ZvbHVtZSAmJgogICAgICAgICAgICBzaGFyZXNSZXNvdXJjZShwYXJlbnRVcmwsIG5leHRDaGFwdGVyVXJsKQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.facade
+
+import io.legado.app.model.localBook.epubcore.archive.EpubPath
+
+internal object EpubTocParentHrefPolicy {
+
+    fun sharesResource(firstUrl: String, secondUrl: String?): Boolean {
+        if (secondUrl.isNullOrBlank()) return false
+        if (firstUrl.startsWith("skip:") || secondUrl.startsWith("skip:")) return false
+        val first = EpubPath.stripFragment(firstUrl)
+        val second = EpubPath.stripFragment(secondUrl)
+        return first.isNotBlank() && first == second
+    }
+
+    fun shouldBecomeStructural(
+        isVolume: Boolean,
+        parentUrl: String,
+        nextChapterUrl: String?
+    ): Boolean {
+        return isVolume &&
+            sharesResource(parentUrl, nextChapterUrl)
+    }
+}

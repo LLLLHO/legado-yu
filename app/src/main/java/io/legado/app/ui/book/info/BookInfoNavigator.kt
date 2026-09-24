@@ -1,1 +1,103 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5yZXN1bHQuQWN0aXZpdHlSZXN1bHQKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3VsdC5jb250cmFjdC5BY3Rpdml0eVJlc3VsdENvbnRyYWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlNlYXJjaEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQm9va0luZm9Db21wb25lbnRDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQm9va0luZm9QYWdlU3R5bGUKCm9iamVjdCBCb29rSW5mb05hdmlnYXRvciB7CgogICAgZnVuIG9wZW4oY29udGV4dDogQ29udGV4dCwgYm9vazogQm9vaykgewogICAgICAgIGNvbnRleHQuc3RhcnRBY3Rpdml0eShpbnRlbnQoY29udGV4dCwgYm9vaykpCiAgICB9CgogICAgZnVuIG9wZW4oCiAgICAgICAgY29udGV4dDogQ29udGV4dCwKICAgICAgICBuYW1lOiBTdHJpbmcsCiAgICAgICAgYXV0aG9yOiBTdHJpbmcsCiAgICAgICAgYm9va1VybDogU3RyaW5nPyA9IG51bGwsCiAgICAgICAgb3JpZ2luOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBvcmlnaW5OYW1lOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBjb3ZlclVybDogU3RyaW5nPyA9IG51bGwKICAgICkgewogICAgICAgIGNvbnRleHQuc3RhcnRBY3Rpdml0eSgKICAgICAgICAgICAgYmFzZUludGVudChjb250ZXh0KS5hcHBseSB7CiAgICAgICAgICAgICAgICBwdXRCb29rRXh0cmFzKG5hbWUsIGF1dGhvciwgYm9va1VybCwgb3JpZ2luLCBvcmlnaW5OYW1lLCBjb3ZlclVybCkKICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KCiAgICBmdW4gaW50ZW50KGNvbnRleHQ6IENvbnRleHQsIGJvb2s6IEJvb2spOiBJbnRlbnQgewogICAgICAgIHJldHVybiBiYXNlSW50ZW50KGNvbnRleHQpLmFwcGx5IHsKICAgICAgICAgICAgcHV0Qm9va0V4dHJhcygKICAgICAgICAgICAgICAgIG5hbWUgPSBib29rLm5hbWUsCiAgICAgICAgICAgICAgICBhdXRob3IgPSBib29rLmF1dGhvciwKICAgICAgICAgICAgICAgIGJvb2tVcmwgPSBib29rLmJvb2tVcmwsCiAgICAgICAgICAgICAgICBvcmlnaW4gPSBib29rLm9yaWdpbiwKICAgICAgICAgICAgICAgIG9yaWdpbk5hbWUgPSBib29rLm9yaWdpbk5hbWUsCiAgICAgICAgICAgICAgICBjb3ZlclVybCA9IGJvb2suY292ZXJVcmwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gaW50ZW50KGNvbnRleHQ6IENvbnRleHQsIGJvb2s6IFNlYXJjaEJvb2spOiBJbnRlbnQgewogICAgICAgIHJldHVybiBiYXNlSW50ZW50KGNvbnRleHQpLmFwcGx5IHsKICAgICAgICAgICAgcHV0Qm9va0V4dHJhcygKICAgICAgICAgICAgICAgIG5hbWUgPSBib29rLm5hbWUsCiAgICAgICAgICAgICAgICBhdXRob3IgPSBib29rLmF1dGhvciwKICAgICAgICAgICAgICAgIGJvb2tVcmwgPSBib29rLmJvb2tVcmwsCiAgICAgICAgICAgICAgICBvcmlnaW4gPSBib29rLm9yaWdpbiwKICAgICAgICAgICAgICAgIG9yaWdpbk5hbWUgPSBib29rLm9yaWdpbk5hbWUsCiAgICAgICAgICAgICAgICBjb3ZlclVybCA9IGJvb2suY292ZXJVcmwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gdGFyZ2V0Q2xhc3MoKTogQ2xhc3M8Kj4gewogICAgICAgIHJldHVybiBpZiAoQm9va0luZm9Db21wb25lbnRDb25maWcubG9hZFN0eWxlKCkgPT0gQm9va0luZm9QYWdlU3R5bGUuSU1NRVJTSVZFX0NPTVBPU0UpIHsKICAgICAgICAgICAgQm9va0luZm9Db21wb3NlQWN0aXZpdHk6OmNsYXNzLmphdmEKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBCb29rSW5mb0FjdGl2aXR5OjpjbGFzcy5qYXZhCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGJhc2VJbnRlbnQoY29udGV4dDogQ29udGV4dCk6IEludGVudCB7CiAgICAgICAgcmV0dXJuIEludGVudChjb250ZXh0LCB0YXJnZXRDbGFzcygpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIEludGVudC5wdXRCb29rRXh0cmFzKAogICAgICAgIG5hbWU6IFN0cmluZywKICAgICAgICBhdXRob3I6IFN0cmluZywKICAgICAgICBib29rVXJsOiBTdHJpbmc/LAogICAgICAgIG9yaWdpbjogU3RyaW5nPywKICAgICAgICBvcmlnaW5OYW1lOiBTdHJpbmc/LAogICAgICAgIGNvdmVyVXJsOiBTdHJpbmc/CiAgICApIHsKICAgICAgICBwdXRFeHRyYSgibmFtZSIsIG5hbWUpCiAgICAgICAgcHV0RXh0cmEoImF1dGhvciIsIGF1dGhvcikKICAgICAgICBwdXRFeHRyYSgiYm9va1VybCIsIGJvb2tVcmwub3JFbXB0eSgpKQogICAgICAgIHB1dEV4dHJhKCJvcmlnaW4iLCBvcmlnaW4ub3JFbXB0eSgpKQogICAgICAgIHB1dEV4dHJhKCJvcmlnaW5OYW1lIiwgb3JpZ2luTmFtZS5vckVtcHR5KCkpCiAgICAgICAgcHV0RXh0cmEoU2VhcmNoQm9va09wZW5Db3ZlckV4dHJhLCBjb3ZlclVybC5vckVtcHR5KCkpCiAgICB9CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgU2VhcmNoQm9va09wZW5Db3ZlckV4dHJhID0gImNvdmVyVXJsIgp9CgpjbGFzcyBCb29rSW5mb1N0YXJ0QWN0aXZpdHlDb250cmFjdCA6CiAgICBBY3Rpdml0eVJlc3VsdENvbnRyYWN0PChJbnRlbnQuKCkgLT4gVW5pdCk/LCBBY3Rpdml0eVJlc3VsdD4oKSB7CgogICAgb3ZlcnJpZGUgZnVuIGNyZWF0ZUludGVudChjb250ZXh0OiBDb250ZXh0LCBpbnB1dDogKEludGVudC4oKSAtPiBVbml0KT8pOiBJbnRlbnQgewogICAgICAgIHJldHVybiBJbnRlbnQoY29udGV4dCwgQm9va0luZm9OYXZpZ2F0b3IudGFyZ2V0Q2xhc3MoKSkuYXBwbHkgewogICAgICAgICAgICBpbnB1dD8uaW52b2tlKHRoaXMpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBwYXJzZVJlc3VsdChyZXN1bHRDb2RlOiBJbnQsIGludGVudDogSW50ZW50Pyk6IEFjdGl2aXR5UmVzdWx0IHsKICAgICAgICByZXR1cm4gQWN0aXZpdHlSZXN1bHQocmVzdWx0Q29kZSwgaW50ZW50KQogICAgfQp9Cg==
+package io.legado.app.ui.book.info
+
+import android.content.Context
+import android.content.Intent
+import androidx.activity.result.ActivityResult
+import androidx.activity.result.contract.ActivityResultContract
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.SearchBook
+import io.legado.app.help.config.BookInfoComponentConfig
+import io.legado.app.help.config.BookInfoPageStyle
+
+object BookInfoNavigator {
+
+    fun open(context: Context, book: Book) {
+        context.startActivity(intent(context, book))
+    }
+
+    fun open(
+        context: Context,
+        name: String,
+        author: String,
+        bookUrl: String? = null,
+        origin: String? = null,
+        originName: String? = null,
+        coverUrl: String? = null
+    ) {
+        context.startActivity(
+            baseIntent(context).apply {
+                putBookExtras(name, author, bookUrl, origin, originName, coverUrl)
+            }
+        )
+    }
+
+    fun intent(context: Context, book: Book): Intent {
+        return baseIntent(context).apply {
+            putBookExtras(
+                name = book.name,
+                author = book.author,
+                bookUrl = book.bookUrl,
+                origin = book.origin,
+                originName = book.originName,
+                coverUrl = book.coverUrl
+            )
+        }
+    }
+
+    fun intent(context: Context, book: SearchBook): Intent {
+        return baseIntent(context).apply {
+            putBookExtras(
+                name = book.name,
+                author = book.author,
+                bookUrl = book.bookUrl,
+                origin = book.origin,
+                originName = book.originName,
+                coverUrl = book.coverUrl
+            )
+        }
+    }
+
+    fun targetClass(): Class<*> {
+        return if (BookInfoComponentConfig.loadStyle() == BookInfoPageStyle.IMMERSIVE_COMPOSE) {
+            BookInfoComposeActivity::class.java
+        } else {
+            BookInfoActivity::class.java
+        }
+    }
+
+    private fun baseIntent(context: Context): Intent {
+        return Intent(context, targetClass())
+    }
+
+    private fun Intent.putBookExtras(
+        name: String,
+        author: String,
+        bookUrl: String?,
+        origin: String?,
+        originName: String?,
+        coverUrl: String?
+    ) {
+        putExtra("name", name)
+        putExtra("author", author)
+        putExtra("bookUrl", bookUrl.orEmpty())
+        putExtra("origin", origin.orEmpty())
+        putExtra("originName", originName.orEmpty())
+        putExtra(SearchBookOpenCoverExtra, coverUrl.orEmpty())
+    }
+
+    private const val SearchBookOpenCoverExtra = "coverUrl"
+}
+
+class BookInfoStartActivityContract :
+    ActivityResultContract<(Intent.() -> Unit)?, ActivityResult>() {
+
+    override fun createIntent(context: Context, input: (Intent.() -> Unit)?): Intent {
+        return Intent(context, BookInfoNavigator.targetClass()).apply {
+            input?.invoke(this)
+        }
+    }
+
+    override fun parseResult(resultCode: Int, intent: Intent?): ActivityResult {
+        return ActivityResult(resultCode, intent)
+    }
+}

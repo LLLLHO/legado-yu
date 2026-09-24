@@ -1,1 +1,7 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmNvbnN0YW50CgpvYmplY3QgU3RhdHVzIHsKICAgIGNvbnN0IHZhbCBTVE9QID0gMAogICAgY29uc3QgdmFsIFBMQVkgPSAxCiAgICBjb25zdCB2YWwgUEFVU0UgPSAzCn0=
+package io.legado.app.constant
+
+object Status {
+    const val STOP = 0
+    const val PLAY = 1
+    const val PAUSE = 3
+}

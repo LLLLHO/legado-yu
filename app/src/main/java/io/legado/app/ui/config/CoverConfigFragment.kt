@@ -1,1 +1,247 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5saWZlY3ljbGVTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkV2ZW50QnVzCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBlYXJhbmNlS2l0TWFuYWdlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5Db3ZlckNvbGxlY3Rpb25NYW5hZ2VyCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLkJvb2tDb3ZlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuY29tcG9zZS5Db21wb3NlU2V0dGluZ0ZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLlNldHRpbmdBY3Rpb25TcGVjCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLlNldHRpbmdDaG9pY2VPcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ0Nob2ljZVNwZWMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ1BhZ2VTcGVjCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLlNldHRpbmdTZWN0aW9uU3BlYwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuY29tcG9zZS5TZXR0aW5nU3dpdGNoU3BlYwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5zaG93Q29tcG9zZUNob2ljZUxpc3REaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucG9zdEV2ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNob3dEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zdGFydEFjdGl2aXR5CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBqYXZhLnV0aWwuVVVJRAoKY2xhc3MgQ292ZXJDb25maWdGcmFnbWVudCA6IENvbXBvc2VTZXR0aW5nRnJhZ21lbnQoKSB7CgogICAgb3ZlcnJpZGUgdmFsIHRpdGxlUmVzOiBJbnQgPSBSLnN0cmluZy5jb3Zlcl9jb25maWcKCiAgICBvdmVycmlkZSBmdW4gb25SZXN1bWUoKSB7CiAgICAgICAgc3VwZXIub25SZXN1bWUoKQogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIENvdmVyQ29sbGVjdGlvbk1hbmFnZXIubG9hZChmYWxzZSkKICAgICAgICAgICAgQ292ZXJDb2xsZWN0aW9uTWFuYWdlci5sb2FkKHRydWUpCiAgICAgICAgICAgIHJlZnJlc2hTZXR0aW5ncygpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBidWlsZFBhZ2VTcGVjKCk6IFNldHRpbmdQYWdlU3BlYyB7CiAgICAgICAgcmV0dXJuIFNldHRpbmdQYWdlU3BlYygKICAgICAgICAgICAgdGl0bGVSZXMgPSB0aXRsZVJlcywKICAgICAgICAgICAgc2VjdGlvbnMgPSBsaXN0T2YoCiAgICAgICAgICAgICAgICBTZXR0aW5nU2VjdGlvblNwZWMoCiAgICAgICAgICAgICAgICAgICAgaXRlbXMgPSBsaXN0T2YoCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdTd2l0Y2hTcGVjKAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gImxvYWRDb3Zlck9ubHlXaWZpIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLm9ubHlfd2lmaSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLm9ubHlfd2lmaV9zdW1tYXJ5KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNoZWNrZWQgPSBib29sZWFuU2V0dGluZygibG9hZENvdmVyT25seVdpZmkiLCBmYWxzZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdXBkYXRlQm9vbGVhblNldHRpbmcoImxvYWRDb3Zlck9ubHlXaWZpIiwgaXQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdTd2l0Y2hTcGVjKAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gImxvYWRDb3ZlckhpZ2hRdWFsaXR5IiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmxvYWRfY292ZXJfaGlnaF9xdWFsaXR5KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1bW1hcnkgPSBnZXRTdHJpbmcoUi5zdHJpbmcubG9hZF9jb3Zlcl9oaWdoX3F1YWxpdHlfc3VtbWFyeSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjaGVja2VkID0gYm9vbGVhblNldHRpbmcoImxvYWRDb3ZlckhpZ2hRdWFsaXR5IiwgZmFsc2UpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZUJvb2xlYW5TZXR0aW5nKCJsb2FkQ292ZXJIaWdoUXVhbGl0eSIsIGl0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICBTZXR0aW5nU3dpdGNoU3BlYygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS5ib29rQ292ZXJTaGFkb3csCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5ib29rX2NvdmVyX3NoYWRvdyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmJvb2tfY292ZXJfc2hhZG93X3N1bW1hcnkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY2hlY2tlZCA9IGJvb2xlYW5TZXR0aW5nKFByZWZlcktleS5ib29rQ292ZXJTaGFkb3csIHRydWUpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VhcmNoS2V5cyA9IGxpc3RPZigiY292ZXJTaGFkb3ciLCAiY292ZXJfc2hhZG93IiwgInNoYWRvdyIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZUJvb2xlYW5TZXR0aW5nKFByZWZlcktleS5ib29rQ292ZXJTaGFkb3csIGl0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICBTZXR0aW5nQWN0aW9uU3BlYygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IEtFWV9DT1ZFUl9SVUxFLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuY292ZXJfcnVsZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNvdmVyX3J1bGVfc3VtbWFyeSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNob3dEaWFsb2dGcmFnbWVudChDb3ZlclJ1bGVDb25maWdEaWFsb2coKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ1N3aXRjaFNwZWMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSAidXNlRGVmYXVsdENvdmVyIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLnVzZV9kZWZhdWx0X2NvdmVyKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1bW1hcnkgPSBnZXRTdHJpbmcoUi5zdHJpbmcudXNlX2RlZmF1bHRfY292ZXJfcyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjaGVja2VkID0gYm9vbGVhblNldHRpbmcoInVzZURlZmF1bHRDb3ZlciIsIGZhbHNlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1cGRhdGVCb29sZWFuU2V0dGluZygidXNlRGVmYXVsdENvdmVyIiwgaXQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdBY3Rpb25TcGVjKAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gS0VZX0NPVkVSX0NPTExFQ1RJT05fTUFOQUdFLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuY292ZXJfY29sbGVjdGlvbl9tYW5hZ2UpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGFydEFjdGl2aXR5PENvdmVyQ29sbGVjdGlvbk1hbmFnZUFjdGl2aXR5PigpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgY292ZXJDb2xsZWN0aW9uU2VjdGlvbihpc05pZ2h0ID0gZmFsc2UpLAogICAgICAgICAgICAgICAgY292ZXJDb2xsZWN0aW9uU2VjdGlvbihpc05pZ2h0ID0gdHJ1ZSkKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TZXR0aW5nUHJlZmVyZW5jZUNoYW5nZWQoa2V5OiBTdHJpbmcpIHsKICAgICAgICB3aGVuIChrZXkpIHsKICAgICAgICAgICAgUHJlZmVyS2V5LmNvdmVyQ29sbGVjdGlvbkRheSwKICAgICAgICAgICAgUHJlZmVyS2V5LmNvdmVyQ29sbGVjdGlvbk5pZ2h0IC0+IHJlZnJlc2hTZXR0aW5ncygpCgogICAgICAgICAgICBQcmVmZXJLZXkuY292ZXJTaG93TmFtZSwKICAgICAgICAgICAgUHJlZmVyS2V5LmNvdmVyU2hvd05hbWVOIC0+IHsKICAgICAgICAgICAgICAgIEJvb2tDb3Zlci51cERlZmF1bHRDb3ZlcigpCiAgICAgICAgICAgICAgICByZWZyZXNoU2V0dGluZ3MoKQogICAgICAgICAgICB9CgogICAgICAgICAgICBQcmVmZXJLZXkuY292ZXJTaG93QXV0aG9yLAogICAgICAgICAgICBQcmVmZXJLZXkuY292ZXJTaG93QXV0aG9yTiwKICAgICAgICAgICAgUHJlZmVyS2V5LmNvdmVyQ29sbGVjdGlvbk1vZGVEYXksCiAgICAgICAgICAgIFByZWZlcktleS5jb3ZlckNvbGxlY3Rpb25Nb2RlTmlnaHQsCiAgICAgICAgICAgIFByZWZlcktleS5ib29rQ292ZXJTaGFkb3cgLT4gcmVmcmVzaENvdmVyQ29sbGVjdGlvbigpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvdmVyQ29sbGVjdGlvblNlY3Rpb24oaXNOaWdodDogQm9vbGVhbik6IFNldHRpbmdTZWN0aW9uU3BlYyB7CiAgICAgICAgdmFsIGNvbGxlY3Rpb25LZXkgPSBpZiAoaXNOaWdodCkgewogICAgICAgICAgICBQcmVmZXJLZXkuY292ZXJDb2xsZWN0aW9uTmlnaHQKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBQcmVmZXJLZXkuY292ZXJDb2xsZWN0aW9uRGF5CiAgICAgICAgfQogICAgICAgIHZhbCBtb2RlS2V5ID0gaWYgKGlzTmlnaHQpIHsKICAgICAgICAgICAgUHJlZmVyS2V5LmNvdmVyQ29sbGVjdGlvbk1vZGVOaWdodAogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIFByZWZlcktleS5jb3ZlckNvbGxlY3Rpb25Nb2RlRGF5CiAgICAgICAgfQogICAgICAgIHZhbCBzaG93TmFtZUtleSA9IGlmIChpc05pZ2h0KSBQcmVmZXJLZXkuY292ZXJTaG93TmFtZU4gZWxzZSBQcmVmZXJLZXkuY292ZXJTaG93TmFtZQogICAgICAgIHZhbCBzaG93QXV0aG9yS2V5ID0gaWYgKGlzTmlnaHQpIFByZWZlcktleS5jb3ZlclNob3dBdXRob3JOIGVsc2UgUHJlZmVyS2V5LmNvdmVyU2hvd0F1dGhvcgogICAgICAgIHZhbCBzaG93TmFtZSA9IGJvb2xlYW5TZXR0aW5nKHNob3dOYW1lS2V5LCB0cnVlKQogICAgICAgIHZhbCBtb2RlID0gc3RyaW5nU2V0dGluZyhtb2RlS2V5LCBDb3ZlckNvbGxlY3Rpb25NYW5hZ2VyLk1PREVfUkFORE9NKQogICAgICAgIHJldHVybiBTZXR0aW5nU2VjdGlvblNwZWMoCiAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKGlmIChpc05pZ2h0KSBSLnN0cmluZy5uaWdodCBlbHNlIFIuc3RyaW5nLmRheSksCiAgICAgICAgICAgIGl0ZW1zID0gbGlzdE9mKAogICAgICAgICAgICAgICAgU2V0dGluZ0FjdGlvblNwZWMoCiAgICAgICAgICAgICAgICAgICAga2V5ID0gY29sbGVjdGlvbktleSwKICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5jb3Zlcl9jb2xsZWN0aW9uX3NlbGVjdCksCiAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGNvdmVyQ29sbGVjdGlvblN1bW1hcnkoaXNOaWdodCwgc3RyaW5nU2V0dGluZyhjb2xsZWN0aW9uS2V5LCAiIikpLAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IHNlbGVjdENvdmVyQ29sbGVjdGlvbihpc05pZ2h0KSB9CiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgU2V0dGluZ0Nob2ljZVNwZWMoCiAgICAgICAgICAgICAgICAgICAga2V5ID0gbW9kZUtleSwKICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5jb3Zlcl9jb2xsZWN0aW9uX21vZGUpLAogICAgICAgICAgICAgICAgICAgIG9wdGlvbnMgPSBjb3Zlck1vZGVPcHRpb25zKCksCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWRWYWx1ZSA9IG1vZGUsCiAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGNvdmVyTW9kZUxhYmVsKG1vZGUpLAogICAgICAgICAgICAgICAgICAgIG9uU2VsZWN0ZWQgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZVN0cmluZ1NldHRpbmcobW9kZUtleSwgaXQpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgIFNldHRpbmdTd2l0Y2hTcGVjKAogICAgICAgICAgICAgICAgICAgIGtleSA9IHNob3dOYW1lS2V5LAogICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNvdmVyX3Nob3dfbmFtZSksCiAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGdldFN0cmluZyhSLnN0cmluZy5jb3Zlcl9zaG93X25hbWVfc3VtbWFyeSksCiAgICAgICAgICAgICAgICAgICAgY2hlY2tlZCA9IHNob3dOYW1lLAogICAgICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgdXBkYXRlQm9vbGVhblNldHRpbmcoc2hvd05hbWVLZXksIGl0KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICBTZXR0aW5nU3dpdGNoU3BlYygKICAgICAgICAgICAgICAgICAgICBrZXkgPSBzaG93QXV0aG9yS2V5LAogICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNvdmVyX3Nob3dfYXV0aG9yKSwKICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNvdmVyX3Nob3dfYXV0aG9yX3N1bW1hcnkpLAogICAgICAgICAgICAgICAgICAgIGNoZWNrZWQgPSBib29sZWFuU2V0dGluZyhzaG93QXV0aG9yS2V5LCB0cnVlKSwKICAgICAgICAgICAgICAgICAgICBlbmFibGVkID0gc2hvd05hbWUsCiAgICAgICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0gewogICAgICAgICAgICAgICAgICAgICAgICB1cGRhdGVCb29sZWFuU2V0dGluZyhzaG93QXV0aG9yS2V5LCBpdCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY292ZXJNb2RlT3B0aW9ucygpOiBMaXN0PFNldHRpbmdDaG9pY2VPcHRpb24+IHsKICAgICAgICB2YWwgZW50cmllcyA9IHJlc291cmNlcy5nZXRTdHJpbmdBcnJheShSLmFycmF5LmNvdmVyX2NvbGxlY3Rpb25fbW9kZV9lbnRyaWVzKQogICAgICAgIHZhbCB2YWx1ZXMgPSByZXNvdXJjZXMuZ2V0U3RyaW5nQXJyYXkoUi5hcnJheS5jb3Zlcl9jb2xsZWN0aW9uX21vZGVfdmFsdWVzKQogICAgICAgIHJldHVybiB2YWx1ZXMubWFwSW5kZXhlZCB7IGluZGV4LCB2YWx1ZSAtPgogICAgICAgICAgICBTZXR0aW5nQ2hvaWNlT3B0aW9uKAogICAgICAgICAgICAgICAgdmFsdWUgPSB2YWx1ZSwKICAgICAgICAgICAgICAgIGxhYmVsID0gZW50cmllcy5nZXRPckVsc2UoaW5kZXgpIHsgdmFsdWUgfQogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvdmVyTW9kZUxhYmVsKHZhbHVlOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBjb3Zlck1vZGVPcHRpb25zKCkKICAgICAgICAgICAgLmZpcnN0T3JOdWxsIHsgaXQudmFsdWUgPT0gdmFsdWUgfQogICAgICAgICAgICA/LmxhYmVsCiAgICAgICAgICAgID8udG9TdHJpbmcoKQogICAgICAgICAgICAub3JFbXB0eSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY292ZXJDb2xsZWN0aW9uU3VtbWFyeSgKICAgICAgICBpc05pZ2h0OiBCb29sZWFuLAogICAgICAgIHNlbGVjdGVkSWQ6IFN0cmluZz8KICAgICk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIENvdmVyQ29sbGVjdGlvbk1hbmFnZXIuY2FjaGVkTmFtZShpc05pZ2h0LCBzZWxlY3RlZElkKQogICAgICAgICAgICA/OiBnZXRTdHJpbmcoUi5zdHJpbmcuY292ZXJfY29sbGVjdGlvbl9ub25lKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNlbGVjdENvdmVyQ29sbGVjdGlvbihpc05pZ2h0OiBCb29sZWFuKSB7CiAgICAgICAgbGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgdmFsIGNvbGxlY3Rpb25zID0gQ292ZXJDb2xsZWN0aW9uTWFuYWdlci5sb2FkKGlzTmlnaHQpCiAgICAgICAgICAgIHZhbCBsYWJlbHMgPSBsaXN0T2YoZ2V0U3RyaW5nKFIuc3RyaW5nLmNvdmVyX2NvbGxlY3Rpb25fbm9uZSkpICsKICAgICAgICAgICAgICAgIGNvbGxlY3Rpb25zLm1hcCB7ICIke2l0Lm5hbWV9ICgke2l0LmltYWdlcy5zaXplfSkiIH0KICAgICAgICAgICAgdmFsIHNlbGVjdGVkSWQgPSBzdHJpbmdTZXR0aW5nKAogICAgICAgICAgICAgICAgaWYgKGlzTmlnaHQpIFByZWZlcktleS5jb3ZlckNvbGxlY3Rpb25OaWdodCBlbHNlIFByZWZlcktleS5jb3ZlckNvbGxlY3Rpb25EYXksCiAgICAgICAgICAgICAgICAiIgogICAgICAgICAgICApCiAgICAgICAgICAgIHNob3dDb21wb3NlQ2hvaWNlTGlzdERpYWxvZygKICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNvdmVyX2NvbGxlY3Rpb25fc2VsZWN0KSwKICAgICAgICAgICAgICAgIGxhYmVscyA9IGxhYmVscywKICAgICAgICAgICAgICAgIHNlbGVjdGVkSW5kZXggPSBpZiAoc2VsZWN0ZWRJZC5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICAwCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGNvbGxlY3Rpb25zLmluZGV4T2ZGaXJzdCB7IGl0LmlkID09IHNlbGVjdGVkSWQgfS50YWtlSWYgeyBpdCA+PSAwIH0KICAgICAgICAgICAgICAgICAgICAgICAgPy5wbHVzKDEpCiAgICAgICAgICAgICAgICAgICAgICAgID86IC0xCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkgeyBpbmRleCAtPgogICAgICAgICAgICAgICAgdmFsIHNlbGVjdGVkID0gaWYgKGluZGV4IDw9IDApIG51bGwgZWxzZSBjb2xsZWN0aW9ucy5nZXRPck51bGwoaW5kZXggLSAxKQogICAgICAgICAgICAgICAgQ292ZXJDb2xsZWN0aW9uTWFuYWdlci5zZXRTZWxlY3RlZChpc05pZ2h0LCBzZWxlY3RlZD8uaWQpCiAgICAgICAgICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAgICAgIEFwcGVhcmFuY2VLaXRNYW5hZ2VyLnN5bmNDdXJyZW50Q292ZXJDb2xsZWN0aW9uUmVmKGlzTmlnaHQsIHNlbGVjdGVkKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmVmcmVzaFNldHRpbmdzKCkKICAgICAgICAgICAgICAgIHJlZnJlc2hDb3ZlckNvbGxlY3Rpb24oKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlZnJlc2hDb3ZlckNvbGxlY3Rpb24oKSB7CiAgICAgICAgQm9va0NvdmVyLnVwRGVmYXVsdENvdmVyKCkKICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuQk9PS1NIRUxGX1JFRlJFU0gsIFVVSUQucmFuZG9tVVVJRCgpLnRvU3RyaW5nKCkpCiAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLlJFRlJFU0hfQk9PS19JTkZPLCBmYWxzZSkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBLRVlfQ09WRVJfUlVMRSA9ICJjb3ZlclJ1bGUiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgS0VZX0NPVkVSX0NPTExFQ1RJT05fTUFOQUdFID0gImNvdmVyQ29sbGVjdGlvbk1hbmFnZSIKICAgIH0KfQo=
+package io.legado.app.ui.config
+
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.constant.EventBus
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AppearanceKitManager
+import io.legado.app.help.config.CoverCollectionManager
+import io.legado.app.model.BookCover
+import io.legado.app.ui.config.compose.ComposeSettingFragment
+import io.legado.app.ui.config.compose.SettingActionSpec
+import io.legado.app.ui.config.compose.SettingChoiceOption
+import io.legado.app.ui.config.compose.SettingChoiceSpec
+import io.legado.app.ui.config.compose.SettingPageSpec
+import io.legado.app.ui.config.compose.SettingSectionSpec
+import io.legado.app.ui.config.compose.SettingSwitchSpec
+import io.legado.app.ui.widget.compose.showComposeChoiceListDialog
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.startActivity
+import kotlinx.coroutines.launch
+import java.util.UUID
+
+class CoverConfigFragment : ComposeSettingFragment() {
+
+    override val titleRes: Int = R.string.cover_config
+
+    override fun onResume() {
+        super.onResume()
+        lifecycleScope.launch {
+            CoverCollectionManager.load(false)
+            CoverCollectionManager.load(true)
+            refreshSettings()
+        }
+    }
+
+    override fun buildPageSpec(): SettingPageSpec {
+        return SettingPageSpec(
+            titleRes = titleRes,
+            sections = listOf(
+                SettingSectionSpec(
+                    items = listOf(
+                        SettingSwitchSpec(
+                            key = "loadCoverOnlyWifi",
+                            title = getString(R.string.only_wifi),
+                            summary = getString(R.string.only_wifi_summary),
+                            checked = booleanSetting("loadCoverOnlyWifi", false),
+                            onCheckedChange = {
+                                updateBooleanSetting("loadCoverOnlyWifi", it)
+                            }
+                        ),
+                        SettingSwitchSpec(
+                            key = "loadCoverHighQuality",
+                            title = getString(R.string.load_cover_high_quality),
+                            summary = getString(R.string.load_cover_high_quality_summary),
+                            checked = booleanSetting("loadCoverHighQuality", false),
+                            onCheckedChange = {
+                                updateBooleanSetting("loadCoverHighQuality", it)
+                            }
+                        ),
+                        SettingSwitchSpec(
+                            key = PreferKey.bookCoverShadow,
+                            title = getString(R.string.book_cover_shadow),
+                            summary = getString(R.string.book_cover_shadow_summary),
+                            checked = booleanSetting(PreferKey.bookCoverShadow, true),
+                            searchKeys = listOf("coverShadow", "cover_shadow", "shadow"),
+                            onCheckedChange = {
+                                updateBooleanSetting(PreferKey.bookCoverShadow, it)
+                            }
+                        ),
+                        SettingActionSpec(
+                            key = KEY_COVER_RULE,
+                            title = getString(R.string.cover_rule),
+                            summary = getString(R.string.cover_rule_summary),
+                            onClick = {
+                                showDialogFragment(CoverRuleConfigDialog())
+                            }
+                        ),
+                        SettingSwitchSpec(
+                            key = "useDefaultCover",
+                            title = getString(R.string.use_default_cover),
+                            summary = getString(R.string.use_default_cover_s),
+                            checked = booleanSetting("useDefaultCover", false),
+                            onCheckedChange = {
+                                updateBooleanSetting("useDefaultCover", it)
+                            }
+                        ),
+                        SettingActionSpec(
+                            key = KEY_COVER_COLLECTION_MANAGE,
+                            title = getString(R.string.cover_collection_manage),
+                            onClick = {
+                                startActivity<CoverCollectionManageActivity>()
+                            }
+                        )
+                    )
+                ),
+                coverCollectionSection(isNight = false),
+                coverCollectionSection(isNight = true)
+            )
+        )
+    }
+
+    override fun onSettingPreferenceChanged(key: String) {
+        when (key) {
+            PreferKey.coverCollectionDay,
+            PreferKey.coverCollectionNight -> refreshSettings()
+
+            PreferKey.coverShowName,
+            PreferKey.coverShowNameN -> {
+                BookCover.upDefaultCover()
+                refreshSettings()
+            }
+
+            PreferKey.coverShowAuthor,
+            PreferKey.coverShowAuthorN,
+            PreferKey.coverCollectionModeDay,
+            PreferKey.coverCollectionModeNight,
+            PreferKey.bookCoverShadow -> refreshCoverCollection()
+        }
+    }
+
+    private fun coverCollectionSection(isNight: Boolean): SettingSectionSpec {
+        val collectionKey = if (isNight) {
+            PreferKey.coverCollectionNight
+        } else {
+            PreferKey.coverCollectionDay
+        }
+        val modeKey = if (isNight) {
+            PreferKey.coverCollectionModeNight
+        } else {
+            PreferKey.coverCollectionModeDay
+        }
+        val showNameKey = if (isNight) PreferKey.coverShowNameN else PreferKey.coverShowName
+        val showAuthorKey = if (isNight) PreferKey.coverShowAuthorN else PreferKey.coverShowAuthor
+        val showName = booleanSetting(showNameKey, true)
+        val mode = stringSetting(modeKey, CoverCollectionManager.MODE_RANDOM)
+        return SettingSectionSpec(
+            title = getString(if (isNight) R.string.night else R.string.day),
+            items = listOf(
+                SettingActionSpec(
+                    key = collectionKey,
+                    title = getString(R.string.cover_collection_select),
+                    summary = coverCollectionSummary(isNight, stringSetting(collectionKey, "")),
+                    onClick = { selectCoverCollection(isNight) }
+                ),
+                SettingChoiceSpec(
+                    key = modeKey,
+                    title = getString(R.string.cover_collection_mode),
+                    options = coverModeOptions(),
+                    selectedValue = mode,
+                    summary = coverModeLabel(mode),
+                    onSelected = {
+                        updateStringSetting(modeKey, it)
+                    }
+                ),
+                SettingSwitchSpec(
+                    key = showNameKey,
+                    title = getString(R.string.cover_show_name),
+                    summary = getString(R.string.cover_show_name_summary),
+                    checked = showName,
+                    onCheckedChange = {
+                        updateBooleanSetting(showNameKey, it)
+                    }
+                ),
+                SettingSwitchSpec(
+                    key = showAuthorKey,
+                    title = getString(R.string.cover_show_author),
+                    summary = getString(R.string.cover_show_author_summary),
+                    checked = booleanSetting(showAuthorKey, true),
+                    enabled = showName,
+                    onCheckedChange = {
+                        updateBooleanSetting(showAuthorKey, it)
+                    }
+                )
+            )
+        )
+    }
+
+    private fun coverModeOptions(): List<SettingChoiceOption> {
+        val entries = resources.getStringArray(R.array.cover_collection_mode_entries)
+        val values = resources.getStringArray(R.array.cover_collection_mode_values)
+        return values.mapIndexed { index, value ->
+            SettingChoiceOption(
+                value = value,
+                label = entries.getOrElse(index) { value }
+            )
+        }
+    }
+
+    private fun coverModeLabel(value: String): String {
+        return coverModeOptions()
+            .firstOrNull { it.value == value }
+            ?.label
+            ?.toString()
+            .orEmpty()
+    }
+
+    private fun coverCollectionSummary(
+        isNight: Boolean,
+        selectedId: String?
+    ): String {
+        return CoverCollectionManager.cachedName(isNight, selectedId)
+            ?: getString(R.string.cover_collection_none)
+    }
+
+    private fun selectCoverCollection(isNight: Boolean) {
+        lifecycleScope.launch {
+            val collections = CoverCollectionManager.load(isNight)
+            val labels = listOf(getString(R.string.cover_collection_none)) +
+                collections.map { "${it.name} (${it.images.size})" }
+            val selectedId = stringSetting(
+                if (isNight) PreferKey.coverCollectionNight else PreferKey.coverCollectionDay,
+                ""
+            )
+            showComposeChoiceListDialog(
+                title = getString(R.string.cover_collection_select),
+                labels = labels,
+                selectedIndex = if (selectedId.isBlank()) {
+                    0
+                } else {
+                    collections.indexOfFirst { it.id == selectedId }.takeIf { it >= 0 }
+                        ?.plus(1)
+                        ?: -1
+                }
+            ) { index ->
+                val selected = if (index <= 0) null else collections.getOrNull(index - 1)
+                CoverCollectionManager.setSelected(isNight, selected?.id)
+                lifecycleScope.launch {
+                    AppearanceKitManager.syncCurrentCoverCollectionRef(isNight, selected)
+                }
+                refreshSettings()
+                refreshCoverCollection()
+            }
+        }
+    }
+
+    private fun refreshCoverCollection() {
+        BookCover.upDefaultCover()
+        postEvent(EventBus.BOOKSHELF_REFRESH, UUID.randomUUID().toString())
+        postEvent(EventBus.REFRESH_BOOK_INFO, false)
+    }
+
+    companion object {
+        private const val KEY_COVER_RULE = "coverRule"
+        private const val KEY_COVER_COLLECTION_MANAGE = "coverCollectionManage"
+    }
+}

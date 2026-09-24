@@ -1,1 +1,111 @@
-LyoKICogQ29weXJpZ2h0IChjKSAyMDA1LCAyMDEwLCBPcmFjbGUgYW5kL29yIGl0cyBhZmZpbGlhdGVzLiBBbGwgcmlnaHRzIHJlc2VydmVkLgogKiBETyBOT1QgQUxURVIgT1IgUkVNT1ZFIENPUFlSSUdIVCBOT1RJQ0VTIE9SIFRISVMgRklMRSBIRUFERVIuCiAqCiAqIFRoaXMgY29kZSBpcyBmcmVlIHNvZnR3YXJlOyB5b3UgY2FuIHJlZGlzdHJpYnV0ZSBpdCBhbmQvb3IgbW9kaWZ5IGl0CiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgdmVyc2lvbiAyIG9ubHksIGFzCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLiAgT3JhY2xlIGRlc2lnbmF0ZXMgdGhpcwogKiBwYXJ0aWN1bGFyIGZpbGUgYXMgc3ViamVjdCB0byB0aGUgIkNsYXNzcGF0aCIgZXhjZXB0aW9uIGFzIHByb3ZpZGVkCiAqIGJ5IE9yYWNsZSBpbiB0aGUgTElDRU5TRSBmaWxlIHRoYXQgYWNjb21wYW5pZWQgdGhpcyBjb2RlLgogKgogKiBUaGlzIGNvZGUgaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQKICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yCiAqIEZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFLiAgU2VlIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZQogKiB2ZXJzaW9uIDIgZm9yIG1vcmUgZGV0YWlscyAoYSBjb3B5IGlzIGluY2x1ZGVkIGluIHRoZSBMSUNFTlNFIGZpbGUgdGhhdAogKiBhY2NvbXBhbmllZCB0aGlzIGNvZGUpLgogKgogKiBZb3Ugc2hvdWxkIGhhdmUgcmVjZWl2ZWQgYSBjb3B5IG9mIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZSB2ZXJzaW9uCiAqIDIgYWxvbmcgd2l0aCB0aGlzIHdvcms7IGlmIG5vdCwgd3JpdGUgdG8gdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbiwKICogSW5jLiwgNTEgRnJhbmtsaW4gU3QsIEZpZnRoIEZsb29yLCBCb3N0b24sIE1BIDAyMTEwLTEzMDEgVVNBLgogKgogKiBQbGVhc2UgY29udGFjdCBPcmFjbGUsIDUwMCBPcmFjbGUgUGFya3dheSwgUmVkd29vZCBTaG9yZXMsIENBIDk0MDY1IFVTQQogKiBvciB2aXNpdCB3d3cub3JhY2xlLmNvbSBpZiB5b3UgbmVlZCBhZGRpdGlvbmFsIGluZm9ybWF0aW9uIG9yIGhhdmUgYW55CiAqIHF1ZXN0aW9ucy4KICovCnBhY2thZ2UgY29tLnNjcmlwdC5yaGlubwoKaW1wb3J0IGNvbS5zY3JpcHQuQmluZGluZ3MKaW1wb3J0IGNvbS5zY3JpcHQuU2NyaXB0Q29udGV4dAppbXBvcnQgY29tLnNjcmlwdC5TaW1wbGVTY3JpcHRDb250ZXh0CmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0LkNvbnRleHQKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuRnVuY3Rpb24KaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuSW1wb3J0ZXJUb3BMZXZlbAppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5TY3JpcHRhYmxlCmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0LlN5bmNocm9uaXplcgppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5XcmFwcGVyCmltcG9ydCBqYXZhLnNlY3VyaXR5LkFjY2Vzc0NvbnRyb2xDb250ZXh0CgovKioKICogVGhpcyBjbGFzcyBzZXJ2ZXMgYXMgdG9wIGxldmVsIHNjb3BlIGZvciBSaGluby4gVGhpcyBjbGFzcyBhZGRzCiAqIDMgdG9wIGxldmVsIGZ1bmN0aW9ucyAoYmluZGluZ3MsIHNjb3BlLCBzeW5jKSBhbmQgdHdvIGNvbnN0cnVjdG9ycwogKiAoSlNBZGFwdGVyLCBKYXZhQWRhcHRlcikuCiAqCiAqIEBhdXRob3IgQS4gU3VuZGFyYXJhamFuCiAqIEBzaW5jZSAxLjYKICovCkBTdXBwcmVzcygiVU5VU0VEX1BBUkFNRVRFUiIsICJ1bnVzZWQiKQpjbGFzcyBSaGlub1RvcExldmVsKGN4OiBDb250ZXh0LCB2YWwgc2NyaXB0RW5naW5lOiBSaGlub1NjcmlwdEVuZ2luZSkgOgogICAgSW1wb3J0ZXJUb3BMZXZlbChjeCwgU3lzdGVtLmdldFNlY3VyaXR5TWFuYWdlcigpICE9IG51bGwpIHsKCiAgICBpbml0IHsKLy8gICAgICAgIExhemlseUxvYWRlZEN0b3IodGhpcywgIkpTQWRhcHRlciIsICJjb20uc2NyaXB0LnJoaW5vLkpTQWRhcHRlciIsIGZhbHNlKQovLyAgICAgICAgSmF2YUFkYXB0ZXIuaW5pdChjeCwgdGhpcywgZmFsc2UpCi8vICAgICAgICB2YWwgbmFtZXMgPSBhcnJheU9mKCJiaW5kaW5ncyIsICJzY29wZSIsICJzeW5jIikKLy8gICAgICAgIGRlZmluZUZ1bmN0aW9uUHJvcGVydGllcyhuYW1lcywgUmhpbm9Ub3BMZXZlbDo6Y2xhc3MuamF2YSwgMikKICAgIH0KCiAgICB2YWwgYWNjZXNzQ29udGV4dDogQWNjZXNzQ29udHJvbENvbnRleHQ/CiAgICAgICAgZ2V0KCkgPSBzY3JpcHRFbmdpbmUuYWNjZXNzQ29udGV4dAoKICAgIGNvbXBhbmlvbiBvYmplY3QgewoKICAgICAgICBASnZtU3RhdGljCiAgICAgICAgZnVuIGJpbmRpbmdzKAogICAgICAgICAgICBjeDogQ29udGV4dCwKICAgICAgICAgICAgdGhpc09iajogU2NyaXB0YWJsZT8sCiAgICAgICAgICAgIGFyZ3M6IEFycmF5PEFueT8+LAogICAgICAgICAgICBmdW5PYmo6IEZ1bmN0aW9uPwogICAgICAgICk6IEFueSB7CiAgICAgICAgICAgIGlmIChhcmdzLnNpemUgPT0gMSkgewogICAgICAgICAgICAgICAgdmFyIGFyZyA9IGFyZ3NbMF0KICAgICAgICAgICAgICAgIGlmIChhcmcgaXMgV3JhcHBlcikgewogICAgICAgICAgICAgICAgICAgIGFyZyA9IGFyZy51bndyYXAoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGFyZyBpcyBFeHRlcm5hbFNjcmlwdGFibGUpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgY3R4ID0gYXJnLmNvbnRleHQKICAgICAgICAgICAgICAgICAgICB2YWwgYmluZCA9IGN0eC5nZXRCaW5kaW5ncygxMDApCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIENvbnRleHQuamF2YVRvSlMoYmluZCwgZ2V0VG9wTGV2ZWxTY29wZSh0aGlzT2JqKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gQ29udGV4dC5nZXRVbmRlZmluZWRWYWx1ZSgpCiAgICAgICAgfQoKICAgICAgICBASnZtU3RhdGljCiAgICAgICAgZnVuIHNjb3BlKGN4OiBDb250ZXh0LCB0aGlzT2JqOiBTY3JpcHRhYmxlPywgYXJnczogQXJyYXk8QW55Pz4sIGZ1bk9iajogRnVuY3Rpb24/KTogQW55IHsKICAgICAgICAgICAgaWYgKGFyZ3Muc2l6ZSA9PSAxKSB7CiAgICAgICAgICAgICAgICB2YXIgYXJnID0gYXJnc1swXQogICAgICAgICAgICAgICAgaWYgKGFyZyBpcyBXcmFwcGVyKSB7CiAgICAgICAgICAgICAgICAgICAgYXJnID0gYXJnLnVud3JhcCgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoYXJnIGlzIEJpbmRpbmdzKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGN0eDogU2NyaXB0Q29udGV4dCA9IFNpbXBsZVNjcmlwdENvbnRleHQoKQogICAgICAgICAgICAgICAgICAgIGN0eC5zZXRCaW5kaW5ncyhhcmcgYXMgQmluZGluZ3M/LCAxMDApCiAgICAgICAgICAgICAgICAgICAgdmFsIHJlczogU2NyaXB0YWJsZSA9IEV4dGVybmFsU2NyaXB0YWJsZShjdHgpCiAgICAgICAgICAgICAgICAgICAgcmVzLnByb3RvdHlwZSA9IGdldE9iamVjdFByb3RvdHlwZSh0aGlzT2JqKQogICAgICAgICAgICAgICAgICAgIHJlcy5wYXJlbnRTY29wZSA9IGdldFRvcExldmVsU2NvcGUodGhpc09iaikKICAgICAgICAgICAgICAgICAgICByZXR1cm4gcmVzCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIENvbnRleHQuZ2V0VW5kZWZpbmVkVmFsdWUoKQogICAgICAgIH0KCiAgICAgICAgQEp2bVN0YXRpYwogICAgICAgIGZ1biBzeW5jKGN4OiBDb250ZXh0LCB0aGlzT2JqOiBTY3JpcHRhYmxlPywgYXJnczogQXJyYXk8QW55Pz4sIGZ1bk9iajogRnVuY3Rpb24/KTogQW55IHsKICAgICAgICAgICAgcmV0dXJuIGlmIChhcmdzLnNpemUgPT0gMSAmJiBhcmdzWzBdIGlzIEZ1bmN0aW9uKSB7CiAgICAgICAgICAgICAgICBTeW5jaHJvbml6ZXIoYXJnc1swXSBhcyBGdW5jdGlvbj8pCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB0aHJvdyBDb250ZXh0LnJlcG9ydFJ1bnRpbWVFcnJvcigid3JvbmcgYXJndW1lbnQocykgZm9yIHN5bmMiKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9
+/*
+ * Copyright (c) 2005, 2010, Oracle and/or its affiliates. All rights reserved.
+ * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
+ *
+ * This code is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU General Public License version 2 only, as
+ * published by the Free Software Foundation.  Oracle designates this
+ * particular file as subject to the "Classpath" exception as provided
+ * by Oracle in the LICENSE file that accompanied this code.
+ *
+ * This code is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
+ * version 2 for more details (a copy is included in the LICENSE file that
+ * accompanied this code).
+ *
+ * You should have received a copy of the GNU General Public License version
+ * 2 along with this work; if not, write to the Free Software Foundation,
+ * Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA.
+ *
+ * Please contact Oracle, 500 Oracle Parkway, Redwood Shores, CA 94065 USA
+ * or visit www.oracle.com if you need additional information or have any
+ * questions.
+ */
+package com.script.rhino
+
+import com.script.Bindings
+import com.script.ScriptContext
+import com.script.SimpleScriptContext
+import org.mozilla.javascript.Context
+import org.mozilla.javascript.Function
+import org.mozilla.javascript.ImporterTopLevel
+import org.mozilla.javascript.Scriptable
+import org.mozilla.javascript.Synchronizer
+import org.mozilla.javascript.Wrapper
+import java.security.AccessControlContext
+
+/**
+ * This class serves as top level scope for Rhino. This class adds
+ * 3 top level functions (bindings, scope, sync) and two constructors
+ * (JSAdapter, JavaAdapter).
+ *
+ * @author A. Sundararajan
+ * @since 1.6
+ */
+@Suppress("UNUSED_PARAMETER", "unused")
+class RhinoTopLevel(cx: Context, val scriptEngine: RhinoScriptEngine) :
+    ImporterTopLevel(cx, System.getSecurityManager() != null) {
+
+    init {
+//        LazilyLoadedCtor(this, "JSAdapter", "com.script.rhino.JSAdapter", false)
+//        JavaAdapter.init(cx, this, false)
+//        val names = arrayOf("bindings", "scope", "sync")
+//        defineFunctionProperties(names, RhinoTopLevel::class.java, 2)
+    }
+
+    val accessContext: AccessControlContext?
+        get() = scriptEngine.accessContext
+
+    companion object {
+
+        @JvmStatic
+        fun bindings(
+            cx: Context,
+            thisObj: Scriptable?,
+            args: Array<Any?>,
+            funObj: Function?
+        ): Any {
+            if (args.size == 1) {
+                var arg = args[0]
+                if (arg is Wrapper) {
+                    arg = arg.unwrap()
+                }
+                if (arg is ExternalScriptable) {
+                    val ctx = arg.context
+                    val bind = ctx.getBindings(100)
+                    return Context.javaToJS(bind, getTopLevelScope(thisObj))
+                }
+            }
+            return Context.getUndefinedValue()
+        }
+
+        @JvmStatic
+        fun scope(cx: Context, thisObj: Scriptable?, args: Array<Any?>, funObj: Function?): Any {
+            if (args.size == 1) {
+                var arg = args[0]
+                if (arg is Wrapper) {
+                    arg = arg.unwrap()
+                }
+                if (arg is Bindings) {
+                    val ctx: ScriptContext = SimpleScriptContext()
+                    ctx.setBindings(arg as Bindings?, 100)
+                    val res: Scriptable = ExternalScriptable(ctx)
+                    res.prototype = getObjectPrototype(thisObj)
+                    res.parentScope = getTopLevelScope(thisObj)
+                    return res
+                }
+            }
+            return Context.getUndefinedValue()
+        }
+
+        @JvmStatic
+        fun sync(cx: Context, thisObj: Scriptable?, args: Array<Any?>, funObj: Function?): Any {
+            return if (args.size == 1 && args[0] is Function) {
+                Synchronizer(args[0] as Function?)
+            } else {
+                throw Context.reportRuntimeError("wrong argument(s) for sync")
+            }
+        }
+    }
+}

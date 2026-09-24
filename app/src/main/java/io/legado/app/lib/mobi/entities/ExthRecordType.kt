@@ -1,1 +1,7 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIEV4dGhSZWNvcmRUeXBlKAogICAgdmFsIG5hbWU6IFN0cmluZywKICAgIHZhbCB0eXBlOiBTdHJpbmcgPSAic3RyaW5nIiwKICAgIHZhbCBtYW55OiBCb29sZWFuID0gZmFsc2UKKQo=
+package io.legado.app.lib.mobi.entities
+
+data class ExthRecordType(
+    val name: String,
+    val type: String = "string",
+    val many: Boolean = false
+)

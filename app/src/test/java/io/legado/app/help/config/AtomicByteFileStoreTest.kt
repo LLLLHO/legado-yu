@@ -1,1 +1,173 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRBcnJheUVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VGhyb3dzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5SdWxlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgb3JnLmp1bml0LnJ1bGVzLlRlbXBvcmFyeUZvbGRlcgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLnV0aWwuQ29sbGVjdGlvbnMKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkNvdW50RG93bkxhdGNoCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5UaW1lVW5pdAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuYXRvbWljLkF0b21pY0Jvb2xlYW4KCmNsYXNzIEF0b21pY0J5dGVGaWxlU3RvcmVUZXN0IHsKCiAgICBAZ2V0OlJ1bGUKICAgIHZhbCB0ZW1wb3JhcnlGb2xkZXIgPSBUZW1wb3JhcnlGb2xkZXIoKQoKICAgIEBUZXN0CiAgICBmdW4gaW5zdGFsbEZhaWx1cmVSZXN0b3Jlc09sZEJpbmFyeUNvbnRlbnQoKSB7CiAgICAgICAgdmFsIG9sZEJ5dGVzID0gYnl0ZUFycmF5T2YoMCwgMSwgMHg4MC50b0J5dGUoKSwgMHhmZi50b0J5dGUoKSkKICAgICAgICB2YWwgbmV3Qnl0ZXMgPSBieXRlQXJyYXlPZig5LCA4LCA3LCA2KQogICAgICAgIHZhbCB0YXJnZXQgPSB0ZW1wb3JhcnlGb2xkZXIubmV3RmlsZSgiYXNzZXQuYmluIikuYXBwbHkgeyB3cml0ZUJ5dGVzKG9sZEJ5dGVzKSB9CiAgICAgICAgdmFsIGV4Y2hhbmdlID0gRmFpbGluZ0V4Y2hhbmdlKHRhcmdldC5uYW1lLCBmYWlsTW92ZVRvVGFyZ2V0Q291bnQgPSAxKQoKICAgICAgICBhc3NlcnRUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgQXRvbWljQnl0ZUZpbGVTdG9yZSh0YXJnZXQsIGV4Y2hhbmdlKS53cml0ZVZlcmlmaWVkKG5ld0J5dGVzKSB7IHRydWUgfQogICAgICAgIH0KCiAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMob2xkQnl0ZXMsIHRhcmdldC5yZWFkQnl0ZXMoKSkKICAgICAgICBhc3NlcnRGYWxzZShiYWNrdXBPZih0YXJnZXQpLmV4aXN0cygpKQogICAgICAgIGFzc2VydEZhbHNlKHN0YWdpbmdPZih0YXJnZXQpLmV4aXN0cygpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcmVzdG9yZUZhaWx1cmVQcmVzZXJ2ZXNCaW5hcnlCYWNrdXAoKSB7CiAgICAgICAgdmFsIG9sZEJ5dGVzID0gYnl0ZUFycmF5T2YoMHg4OS50b0J5dGUoKSwgMHg1MCwgMHg0ZSwgMHg0NywgMCwgMHhmZi50b0J5dGUoKSkKICAgICAgICB2YWwgdGFyZ2V0ID0gdGVtcG9yYXJ5Rm9sZGVyLm5ld0ZpbGUoImFzc2V0LmJpbiIpLmFwcGx5IHsgd3JpdGVCeXRlcyhvbGRCeXRlcykgfQogICAgICAgIHZhbCBleGNoYW5nZSA9IEZhaWxpbmdFeGNoYW5nZSh0YXJnZXQubmFtZSwgZmFpbE1vdmVUb1RhcmdldENvdW50ID0gMikKCiAgICAgICAgdmFsIGVycm9yID0gYXNzZXJ0VGhyb3dzKEF0b21pY0ZpbGVSZXN0b3JlRXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7CiAgICAgICAgICAgIEF0b21pY0J5dGVGaWxlU3RvcmUodGFyZ2V0LCBleGNoYW5nZSkud3JpdGVWZXJpZmllZChieXRlQXJyYXlPZig0LCAzLCAyLCAxKSkgeyB0cnVlIH0KICAgICAgICB9CgogICAgICAgIGFzc2VydEVxdWFscyhiYWNrdXBPZih0YXJnZXQpLmFic29sdXRlUGF0aCwgZXJyb3IuYmFja3VwRmlsZS5hYnNvbHV0ZVBhdGgpCiAgICAgICAgYXNzZXJ0VHJ1ZShiYWNrdXBPZih0YXJnZXQpLmV4aXN0cygpKQogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKG9sZEJ5dGVzLCBiYWNrdXBPZih0YXJnZXQpLnJlYWRCeXRlcygpKQogICAgICAgIGFzc2VydEZhbHNlKHRhcmdldC5leGlzdHMoKSkKICAgICAgICBhc3NlcnRGYWxzZShzdGFnaW5nT2YodGFyZ2V0KS5leGlzdHMoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHZlcmlmaWNhdGlvbkZhaWx1cmVLZWVwc09sZEJpbmFyeUNvbnRlbnQoKSB7CiAgICAgICAgdmFsIG9sZEJ5dGVzID0gYnl0ZUFycmF5T2YoMCwgMHhmZi50b0J5dGUoKSwgMCwgMHg3ZikKICAgICAgICB2YWwgcmVqZWN0ZWRCeXRlcyA9IGJ5dGVBcnJheU9mKDUsIDQsIDMsIDIsIDEpCiAgICAgICAgdmFsIHRhcmdldCA9IHRlbXBvcmFyeUZvbGRlci5uZXdGaWxlKCJhc3NldC5iaW4iKS5hcHBseSB7IHdyaXRlQnl0ZXMob2xkQnl0ZXMpIH0KCiAgICAgICAgYXNzZXJ0VGhyb3dzKElsbGVnYWxTdGF0ZUV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgewogICAgICAgICAgICBBdG9taWNCeXRlRmlsZVN0b3JlKHRhcmdldCkud3JpdGVWZXJpZmllZChyZWplY3RlZEJ5dGVzKSB7IHN0YWdpbmcgLT4KICAgICAgICAgICAgICAgIGFzc2VydEFycmF5RXF1YWxzKHJlamVjdGVkQnl0ZXMsIHN0YWdpbmcucmVhZEJ5dGVzKCkpCiAgICAgICAgICAgICAgICBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhvbGRCeXRlcywgdGFyZ2V0LnJlYWRCeXRlcygpKQogICAgICAgIGFzc2VydEZhbHNlKGJhY2t1cE9mKHRhcmdldCkuZXhpc3RzKCkpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhZ2luZ09mKHRhcmdldCkuZXhpc3RzKCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBpbnRlcnJ1cHRlZENvbW1pdFdpdGhPbmx5QmFja3VwUmVzdG9yZXNCaW5hcnlUYXJnZXQoKSB7CiAgICAgICAgdmFsIG9sZEJ5dGVzID0gYnl0ZUFycmF5T2YoMHgxMywgMHgzNywgMCwgMHhmZi50b0J5dGUoKSkKICAgICAgICB2YWwgdGFyZ2V0ID0gRmlsZSh0ZW1wb3JhcnlGb2xkZXIucm9vdCwgImFzc2V0LmJpbiIpCiAgICAgICAgYmFja3VwT2YodGFyZ2V0KS53cml0ZUJ5dGVzKG9sZEJ5dGVzKQoKICAgICAgICBBdG9taWNCeXRlRmlsZVN0b3JlKHRhcmdldCkucmVjb3ZlckludGVycnVwdGVkQ29tbWl0KCkKCiAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMob2xkQnl0ZXMsIHRhcmdldC5yZWFkQnl0ZXMoKSkKICAgICAgICBhc3NlcnRGYWxzZShiYWNrdXBPZih0YXJnZXQpLmV4aXN0cygpKQogICAgICAgIGFzc2VydEZhbHNlKHN0YWdpbmdPZih0YXJnZXQpLmV4aXN0cygpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gc2VwYXJhdGVJbnN0YW5jZXNTZXJpYWxpemVXcml0ZXNUb1NhbWVCaW5hcnlUYXJnZXQoKSB7CiAgICAgICAgdmFsIHRhcmdldCA9IHRlbXBvcmFyeUZvbGRlci5uZXdGaWxlKCJhc3NldC5iaW4iKS5hcHBseSB7IHdyaXRlQnl0ZXMoYnl0ZUFycmF5T2YoMCkpIH0KICAgICAgICB2YWwgZmlyc3RCeXRlcyA9IGJ5dGVBcnJheU9mKDEsIDB4ZmYudG9CeXRlKCksIDIpCiAgICAgICAgdmFsIHNlY29uZEJ5dGVzID0gYnl0ZUFycmF5T2YoMywgMCwgNCkKICAgICAgICB2YWwgZmlyc3RJbnN0YWxsU3RhcnRlZCA9IENvdW50RG93bkxhdGNoKDEpCiAgICAgICAgdmFsIGFsbG93Rmlyc3RJbnN0YWxsID0gQ291bnREb3duTGF0Y2goMSkKICAgICAgICB2YWwgc2Vjb25kU3RhcnRlZCA9IENvdW50RG93bkxhdGNoKDEpCiAgICAgICAgdmFsIGV4Y2hhbmdlID0gQmxvY2tpbmdFeGNoYW5nZSgKICAgICAgICAgICAgdGFyZ2V0TmFtZSA9IHRhcmdldC5uYW1lLAogICAgICAgICAgICBmaXJzdEluc3RhbGxTdGFydGVkID0gZmlyc3RJbnN0YWxsU3RhcnRlZCwKICAgICAgICAgICAgYWxsb3dGaXJzdEluc3RhbGwgPSBhbGxvd0ZpcnN0SW5zdGFsbAogICAgICAgICkKICAgICAgICB2YWwgZmFpbHVyZXMgPSBDb2xsZWN0aW9ucy5zeW5jaHJvbml6ZWRMaXN0KG11dGFibGVMaXN0T2Y8VGhyb3dhYmxlPigpKQoKICAgICAgICB2YWwgZmlyc3QgPSBUaHJlYWQgewogICAgICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICBBdG9taWNCeXRlRmlsZVN0b3JlKHRhcmdldCwgZXhjaGFuZ2UpLndyaXRlVmVyaWZpZWQoZmlyc3RCeXRlcykgeyB0cnVlIH0KICAgICAgICAgICAgfS5leGNlcHRpb25Pck51bGwoKT8ubGV0KGZhaWx1cmVzOjphZGQpCiAgICAgICAgfQogICAgICAgIHZhbCBzZWNvbmQgPSBUaHJlYWQgewogICAgICAgICAgICBzZWNvbmRTdGFydGVkLmNvdW50RG93bigpCiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIEF0b21pY0J5dGVGaWxlU3RvcmUodGFyZ2V0LCBleGNoYW5nZSkud3JpdGVWZXJpZmllZChzZWNvbmRCeXRlcykgeyB0cnVlIH0KICAgICAgICAgICAgfS5leGNlcHRpb25Pck51bGwoKT8ubGV0KGZhaWx1cmVzOjphZGQpCiAgICAgICAgfQoKICAgICAgICBmaXJzdC5zdGFydCgpCiAgICAgICAgYXNzZXJ0VHJ1ZShmaXJzdEluc3RhbGxTdGFydGVkLmF3YWl0KDUsIFRpbWVVbml0LlNFQ09ORFMpKQogICAgICAgIHNlY29uZC5zdGFydCgpCiAgICAgICAgYXNzZXJ0VHJ1ZShzZWNvbmRTdGFydGVkLmF3YWl0KDUsIFRpbWVVbml0LlNFQ09ORFMpKQogICAgICAgIGFsbG93Rmlyc3RJbnN0YWxsLmNvdW50RG93bigpCiAgICAgICAgZmlyc3Quam9pbig1XzAwMCkKICAgICAgICBzZWNvbmQuam9pbig1XzAwMCkKCiAgICAgICAgYXNzZXJ0RmFsc2UoZmlyc3QuaXNBbGl2ZSkKICAgICAgICBhc3NlcnRGYWxzZShzZWNvbmQuaXNBbGl2ZSkKICAgICAgICBhc3NlcnRUcnVlKGZhaWx1cmVzLnRvU3RyaW5nKCksIGZhaWx1cmVzLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhzZWNvbmRCeXRlcywgdGFyZ2V0LnJlYWRCeXRlcygpKQogICAgICAgIGFzc2VydEZhbHNlKGJhY2t1cE9mKHRhcmdldCkuZXhpc3RzKCkpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhZ2luZ09mKHRhcmdldCkuZXhpc3RzKCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYmFja3VwT2YodGFyZ2V0OiBGaWxlKSA9IEZpbGUodGFyZ2V0LnBhcmVudEZpbGUsICIuJHt0YXJnZXQubmFtZX0uYmFja3VwIikKCiAgICBwcml2YXRlIGZ1biBzdGFnaW5nT2YodGFyZ2V0OiBGaWxlKSA9IEZpbGUodGFyZ2V0LnBhcmVudEZpbGUsICIuJHt0YXJnZXQubmFtZX0uc3RhZ2luZyIpCgogICAgcHJpdmF0ZSBjbGFzcyBGYWlsaW5nRXhjaGFuZ2UoCiAgICAgICAgcHJpdmF0ZSB2YWwgdGFyZ2V0TmFtZTogU3RyaW5nLAogICAgICAgIHByaXZhdGUgdmFyIGZhaWxNb3ZlVG9UYXJnZXRDb3VudDogSW50CiAgICApIDogRmlsZUV4Y2hhbmdlIHsKICAgICAgICBvdmVycmlkZSBmdW4gbW92ZShzb3VyY2U6IEZpbGUsIHRhcmdldDogRmlsZSkgewogICAgICAgICAgICBpZiAodGFyZ2V0Lm5hbWUgPT0gdGFyZ2V0TmFtZSAmJiBmYWlsTW92ZVRvVGFyZ2V0Q291bnQgPiAwKSB7CiAgICAgICAgICAgICAgICBmYWlsTW92ZVRvVGFyZ2V0Q291bnQtLQogICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oImluamVjdGVkIG1vdmUgZmFpbHVyZSIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgTmlvRmlsZUV4Y2hhbmdlLm1vdmUoc291cmNlLCB0YXJnZXQpCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gZGVsZXRlKGZpbGU6IEZpbGUpIHsKICAgICAgICAgICAgTmlvRmlsZUV4Y2hhbmdlLmRlbGV0ZShmaWxlKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGNsYXNzIEJsb2NraW5nRXhjaGFuZ2UoCiAgICAgICAgcHJpdmF0ZSB2YWwgdGFyZ2V0TmFtZTogU3RyaW5nLAogICAgICAgIHByaXZhdGUgdmFsIGZpcnN0SW5zdGFsbFN0YXJ0ZWQ6IENvdW50RG93bkxhdGNoLAogICAgICAgIHByaXZhdGUgdmFsIGFsbG93Rmlyc3RJbnN0YWxsOiBDb3VudERvd25MYXRjaAogICAgKSA6IEZpbGVFeGNoYW5nZSB7CiAgICAgICAgcHJpdmF0ZSB2YWwgYmxvY2tlZCA9IEF0b21pY0Jvb2xlYW4oZmFsc2UpCgogICAgICAgIG92ZXJyaWRlIGZ1biBtb3ZlKHNvdXJjZTogRmlsZSwgdGFyZ2V0OiBGaWxlKSB7CiAgICAgICAgICAgIGlmIChzb3VyY2UubmFtZS5lbmRzV2l0aCgiLnN0YWdpbmciKSAmJgogICAgICAgICAgICAgICAgdGFyZ2V0Lm5hbWUgPT0gdGFyZ2V0TmFtZSAmJgogICAgICAgICAgICAgICAgYmxvY2tlZC5jb21wYXJlQW5kU2V0KGZhbHNlLCB0cnVlKQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIGZpcnN0SW5zdGFsbFN0YXJ0ZWQuY291bnREb3duKCkKICAgICAgICAgICAgICAgIGNoZWNrKGFsbG93Rmlyc3RJbnN0YWxsLmF3YWl0KDUsIFRpbWVVbml0LlNFQ09ORFMpKQogICAgICAgICAgICB9CiAgICAgICAgICAgIE5pb0ZpbGVFeGNoYW5nZS5tb3ZlKHNvdXJjZSwgdGFyZ2V0KQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIGRlbGV0ZShmaWxlOiBGaWxlKSB7CiAgICAgICAgICAgIE5pb0ZpbGVFeGNoYW5nZS5kZWxldGUoZmlsZSkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.help.config
+
+import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertThrows
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.io.File
+import java.io.IOException
+import java.util.Collections
+import java.util.concurrent.CountDownLatch
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.atomic.AtomicBoolean
+
+class AtomicByteFileStoreTest {
+
+    @get:Rule
+    val temporaryFolder = TemporaryFolder()
+
+    @Test
+    fun installFailureRestoresOldBinaryContent() {
+        val oldBytes = byteArrayOf(0, 1, 0x80.toByte(), 0xff.toByte())
+        val newBytes = byteArrayOf(9, 8, 7, 6)
+        val target = temporaryFolder.newFile("asset.bin").apply { writeBytes(oldBytes) }
+        val exchange = FailingExchange(target.name, failMoveToTargetCount = 1)
+
+        assertThrows(IOException::class.java) {
+            AtomicByteFileStore(target, exchange).writeVerified(newBytes) { true }
+        }
+
+        assertArrayEquals(oldBytes, target.readBytes())
+        assertFalse(backupOf(target).exists())
+        assertFalse(stagingOf(target).exists())
+    }
+
+    @Test
+    fun restoreFailurePreservesBinaryBackup() {
+        val oldBytes = byteArrayOf(0x89.toByte(), 0x50, 0x4e, 0x47, 0, 0xff.toByte())
+        val target = temporaryFolder.newFile("asset.bin").apply { writeBytes(oldBytes) }
+        val exchange = FailingExchange(target.name, failMoveToTargetCount = 2)
+
+        val error = assertThrows(AtomicFileRestoreException::class.java) {
+            AtomicByteFileStore(target, exchange).writeVerified(byteArrayOf(4, 3, 2, 1)) { true }
+        }
+
+        assertEquals(backupOf(target).absolutePath, error.backupFile.absolutePath)
+        assertTrue(backupOf(target).exists())
+        assertArrayEquals(oldBytes, backupOf(target).readBytes())
+        assertFalse(target.exists())
+        assertFalse(stagingOf(target).exists())
+    }
+
+    @Test
+    fun verificationFailureKeepsOldBinaryContent() {
+        val oldBytes = byteArrayOf(0, 0xff.toByte(), 0, 0x7f)
+        val rejectedBytes = byteArrayOf(5, 4, 3, 2, 1)
+        val target = temporaryFolder.newFile("asset.bin").apply { writeBytes(oldBytes) }
+
+        assertThrows(IllegalStateException::class.java) {
+            AtomicByteFileStore(target).writeVerified(rejectedBytes) { staging ->
+                assertArrayEquals(rejectedBytes, staging.readBytes())
+                false
+            }
+        }
+
+        assertArrayEquals(oldBytes, target.readBytes())
+        assertFalse(backupOf(target).exists())
+        assertFalse(stagingOf(target).exists())
+    }
+
+    @Test
+    fun interruptedCommitWithOnlyBackupRestoresBinaryTarget() {
+        val oldBytes = byteArrayOf(0x13, 0x37, 0, 0xff.toByte())
+        val target = File(temporaryFolder.root, "asset.bin")
+        backupOf(target).writeBytes(oldBytes)
+
+        AtomicByteFileStore(target).recoverInterruptedCommit()
+
+        assertArrayEquals(oldBytes, target.readBytes())
+        assertFalse(backupOf(target).exists())
+        assertFalse(stagingOf(target).exists())
+    }
+
+    @Test
+    fun separateInstancesSerializeWritesToSameBinaryTarget() {
+        val target = temporaryFolder.newFile("asset.bin").apply { writeBytes(byteArrayOf(0)) }
+        val firstBytes = byteArrayOf(1, 0xff.toByte(), 2)
+        val secondBytes = byteArrayOf(3, 0, 4)
+        val firstInstallStarted = CountDownLatch(1)
+        val allowFirstInstall = CountDownLatch(1)
+        val secondStarted = CountDownLatch(1)
+        val exchange = BlockingExchange(
+            targetName = target.name,
+            firstInstallStarted = firstInstallStarted,
+            allowFirstInstall = allowFirstInstall
+        )
+        val failures = Collections.synchronizedList(mutableListOf<Throwable>())
+
+        val first = Thread {
+            runCatching {
+                AtomicByteFileStore(target, exchange).writeVerified(firstBytes) { true }
+            }.exceptionOrNull()?.let(failures::add)
+        }
+        val second = Thread {
+            secondStarted.countDown()
+            runCatching {
+                AtomicByteFileStore(target, exchange).writeVerified(secondBytes) { true }
+            }.exceptionOrNull()?.let(failures::add)
+        }
+
+        first.start()
+        assertTrue(firstInstallStarted.await(5, TimeUnit.SECONDS))
+        second.start()
+        assertTrue(secondStarted.await(5, TimeUnit.SECONDS))
+        allowFirstInstall.countDown()
+        first.join(5_000)
+        second.join(5_000)
+
+        assertFalse(first.isAlive)
+        assertFalse(second.isAlive)
+        assertTrue(failures.toString(), failures.isEmpty())
+        assertArrayEquals(secondBytes, target.readBytes())
+        assertFalse(backupOf(target).exists())
+        assertFalse(stagingOf(target).exists())
+    }
+
+    private fun backupOf(target: File) = File(target.parentFile, ".${target.name}.backup")
+
+    private fun stagingOf(target: File) = File(target.parentFile, ".${target.name}.staging")
+
+    private class FailingExchange(
+        private val targetName: String,
+        private var failMoveToTargetCount: Int
+    ) : FileExchange {
+        override fun move(source: File, target: File) {
+            if (target.name == targetName && failMoveToTargetCount > 0) {
+                failMoveToTargetCount--
+                throw IOException("injected move failure")
+            }
+            NioFileExchange.move(source, target)
+        }
+
+        override fun delete(file: File) {
+            NioFileExchange.delete(file)
+        }
+    }
+
+    private class BlockingExchange(
+        private val targetName: String,
+        private val firstInstallStarted: CountDownLatch,
+        private val allowFirstInstall: CountDownLatch
+    ) : FileExchange {
+        private val blocked = AtomicBoolean(false)
+
+        override fun move(source: File, target: File) {
+            if (source.name.endsWith(".staging") &&
+                target.name == targetName &&
+                blocked.compareAndSet(false, true)
+            ) {
+                firstInstallStarted.countDown()
+                check(allowFirstInstall.await(5, TimeUnit.SECONDS))
+            }
+            NioFileExchange.move(source, target)
+        }
+
+        override fun delete(file: File) {
+            NioFileExchange.delete(file)
+        }
+    }
+}

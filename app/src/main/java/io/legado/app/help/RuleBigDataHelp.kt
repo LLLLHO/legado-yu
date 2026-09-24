@@ -1,1 +1,157 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuRmlsZVV0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLk1ENVV0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmV4dGVybmFsRmlsZXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0RmlsZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzLklPCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgamF2YS5pby5GaWxlCgpvYmplY3QgUnVsZUJpZ0RhdGFIZWxwIHsKCiAgICBwcml2YXRlIHZhbCBydWxlRGF0YURpciA9IEZpbGVVdGlscy5jcmVhdGVGb2xkZXJJZk5vdEV4aXN0KGFwcEN0eC5leHRlcm5hbEZpbGVzLCAicnVsZURhdGEiKQogICAgcHJpdmF0ZSB2YWwgYm9va0RhdGEgPSBGaWxlVXRpbHMuY3JlYXRlRm9sZGVySWZOb3RFeGlzdChydWxlRGF0YURpciwgImJvb2siKQogICAgcHJpdmF0ZSB2YWwgcnNzRGF0YSA9IEZpbGVVdGlscy5jcmVhdGVGb2xkZXJJZk5vdEV4aXN0KHJ1bGVEYXRhRGlyLCAicnNzIikKCiAgICBzdXNwZW5kIGZ1biBjbGVhckludmFsaWQoKSB7CiAgICAgICAgd2l0aENvbnRleHQoSU8pIHsKICAgICAgICAgICAgYm9va0RhdGEubGlzdEZpbGVzKCk/LmZvckVhY2ggewogICAgICAgICAgICAgICAgaWYgKGl0LmlzRmlsZSkgewogICAgICAgICAgICAgICAgICAgIEZpbGVVdGlscy5kZWxldGUoaXQpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHZhbCBib29rVXJsRmlsZSA9IGl0LmdldEZpbGUoImJvb2tVcmwudHh0IikKICAgICAgICAgICAgICAgICAgICBpZiAoIWJvb2tVcmxGaWxlLmV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEZpbGVVdGlscy5kZWxldGUoaXQpCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGJvb2tVcmwgPSBib29rVXJsRmlsZS5yZWFkVGV4dCgpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghYXBwRGIuYm9va0Rhby5oYXMoYm9va1VybCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEZpbGVVdGlscy5kZWxldGUoaXQpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcnNzRGF0YS5saXN0RmlsZXMoKT8uZm9yRWFjaCB7CiAgICAgICAgICAgICAgICBpZiAoaXQuaXNGaWxlKSB7CiAgICAgICAgICAgICAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZShpdCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIG9yaWdpbkZpbGUgPSBpdC5nZXRGaWxlKCJvcmlnaW4udHh0IikKICAgICAgICAgICAgICAgICAgICBpZiAoIW9yaWdpbkZpbGUuZXhpc3RzKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZShpdCkKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgb3JpZ2luID0gb3JpZ2luRmlsZS5yZWFkVGV4dCgpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghYXBwRGIucnNzU291cmNlRGFvLmhhcyhvcmlnaW4pKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBGaWxlVXRpbHMuZGVsZXRlKGl0KQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBwdXRCb29rVmFyaWFibGUoYm9va1VybDogU3RyaW5nLCBrZXk6IFN0cmluZywgdmFsdWU6IFN0cmluZz8pIHsKICAgICAgICB2YWwgbWQ1Qm9va1VybCA9IE1ENVV0aWxzLm1kNUVuY29kZShib29rVXJsKQogICAgICAgIHZhbCBtZDVLZXkgPSBNRDVVdGlscy5tZDVFbmNvZGUoa2V5KQogICAgICAgIGlmICh2YWx1ZSA9PSBudWxsKSB7CiAgICAgICAgICAgIEZpbGVVdGlscy5kZWxldGUoRmlsZVV0aWxzLmdldFBhdGgoYm9va0RhdGEsIG1kNUJvb2tVcmwsICIkbWQ1S2V5LnR4dCIpLCB0cnVlKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCB2YWx1ZUZpbGUgPSBGaWxlVXRpbHMuY3JlYXRlRmlsZUlmTm90RXhpc3QoYm9va0RhdGEsIG1kNUJvb2tVcmwsICIkbWQ1S2V5LnR4dCIpCiAgICAgICAgICAgIHZhbHVlRmlsZS53cml0ZVRleHQodmFsdWUpCiAgICAgICAgICAgIHZhbCBib29rVXJsRmlsZSA9IEZpbGUoRmlsZVV0aWxzLmdldFBhdGgoYm9va0RhdGEsIG1kNUJvb2tVcmwsICJib29rVXJsLnR4dCIpKQogICAgICAgICAgICBpZiAoIWJvb2tVcmxGaWxlLmV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICBib29rVXJsRmlsZS53cml0ZVRleHQoYm9va1VybCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZ2V0Qm9va1ZhcmlhYmxlKGJvb2tVcmw6IFN0cmluZywga2V5OiBTdHJpbmc/KTogU3RyaW5nPyB7CiAgICAgICAgdmFsIG1kNUJvb2tVcmwgPSBNRDVVdGlscy5tZDVFbmNvZGUoYm9va1VybCkKICAgICAgICB2YWwgbWQ1S2V5ID0gTUQ1VXRpbHMubWQ1RW5jb2RlKGtleSkKICAgICAgICB2YWwgZmlsZSA9IEZpbGUoRmlsZVV0aWxzLmdldFBhdGgoYm9va0RhdGEsIG1kNUJvb2tVcmwsICIkbWQ1S2V5LnR4dCIpKQogICAgICAgIGlmIChmaWxlLmV4aXN0cygpKSB7CiAgICAgICAgICAgIHJldHVybiBmaWxlLnJlYWRUZXh0KCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBmdW4gaGFzQm9va1ZhcmlhYmxlKGJvb2tVcmw6IFN0cmluZywga2V5OiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgbWQ1Qm9va1VybCA9IE1ENVV0aWxzLm1kNUVuY29kZShib29rVXJsKQogICAgICAgIHZhbCBtZDVLZXkgPSBNRDVVdGlscy5tZDVFbmNvZGUoa2V5KQogICAgICAgIHZhbCBmaWxlID0gRmlsZShGaWxlVXRpbHMuZ2V0UGF0aChib29rRGF0YSwgbWQ1Qm9va1VybCwgIiRtZDVLZXkudHh0IikpCiAgICAgICAgcmV0dXJuIGZpbGUuZXhpc3RzKCkKICAgIH0KCiAgICBmdW4gcHV0Q2hhcHRlclZhcmlhYmxlKGJvb2tVcmw6IFN0cmluZywgY2hhcHRlclVybDogU3RyaW5nLCBrZXk6IFN0cmluZywgdmFsdWU6IFN0cmluZz8pIHsKICAgICAgICB2YWwgbWQ1Qm9va1VybCA9IE1ENVV0aWxzLm1kNUVuY29kZShib29rVXJsKQogICAgICAgIHZhbCBtZDVDaGFwdGVyVXJsID0gTUQ1VXRpbHMubWQ1RW5jb2RlKGNoYXB0ZXJVcmwpCiAgICAgICAgdmFsIG1kNUtleSA9IE1ENVV0aWxzLm1kNUVuY29kZShrZXkpCiAgICAgICAgaWYgKHZhbHVlID09IG51bGwpIHsKICAgICAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZShGaWxlVXRpbHMuZ2V0UGF0aChib29rRGF0YSwgbWQ1Qm9va1VybCwgbWQ1Q2hhcHRlclVybCwgIiRtZDVLZXkudHh0IikpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIHZhbHVlRmlsZSA9CiAgICAgICAgICAgICAgICBGaWxlVXRpbHMuY3JlYXRlRmlsZUlmTm90RXhpc3QoYm9va0RhdGEsIG1kNUJvb2tVcmwsIG1kNUNoYXB0ZXJVcmwsICIkbWQ1S2V5LnR4dCIpCiAgICAgICAgICAgIHZhbHVlRmlsZS53cml0ZVRleHQodmFsdWUpCiAgICAgICAgICAgIHZhbCBib29rVXJsRmlsZSA9IEZpbGUoRmlsZVV0aWxzLmdldFBhdGgoYm9va0RhdGEsIG1kNUJvb2tVcmwsICJib29rVXJsLnR4dCIpKQogICAgICAgICAgICBpZiAoIWJvb2tVcmxGaWxlLmV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICBib29rVXJsRmlsZS53cml0ZVRleHQoYm9va1VybCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZ2V0Q2hhcHRlclZhcmlhYmxlKGJvb2tVcmw6IFN0cmluZywgY2hhcHRlclVybDogU3RyaW5nLCBrZXk6IFN0cmluZyk6IFN0cmluZz8gewogICAgICAgIHZhbCBtZDVCb29rVXJsID0gTUQ1VXRpbHMubWQ1RW5jb2RlKGJvb2tVcmwpCiAgICAgICAgdmFsIG1kNUNoYXB0ZXJVcmwgPSBNRDVVdGlscy5tZDVFbmNvZGUoY2hhcHRlclVybCkKICAgICAgICB2YWwgbWQ1S2V5ID0gTUQ1VXRpbHMubWQ1RW5jb2RlKGtleSkKICAgICAgICB2YWwgZmlsZSA9IEZpbGUoRmlsZVV0aWxzLmdldFBhdGgoYm9va0RhdGEsIG1kNUJvb2tVcmwsIG1kNUNoYXB0ZXJVcmwsICIkbWQ1S2V5LnR4dCIpKQogICAgICAgIGlmIChmaWxlLmV4aXN0cygpKSB7CiAgICAgICAgICAgIHJldHVybiBmaWxlLnJlYWRUZXh0KCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBmdW4gZ2V0RGFubWFrdUZpbGUoYm9va1VybDogU3RyaW5nLCBjaGFwdGVyVXJsOiBTdHJpbmcpOkZpbGU/IHsKICAgICAgICB2YWwgbWQ1Qm9va1VybCA9IE1ENVV0aWxzLm1kNUVuY29kZShib29rVXJsKQogICAgICAgIHZhbCBtZDVDaGFwdGVyVXJsID0gTUQ1VXRpbHMubWQ1RW5jb2RlKGNoYXB0ZXJVcmwpCiAgICAgICAgdmFsIG1kNUtleSA9IE1ENVV0aWxzLm1kNUVuY29kZSgiZGFubWFrdSIpCiAgICAgICAgdmFsIGZpbGUgPSBGaWxlKEZpbGVVdGlscy5nZXRQYXRoKGJvb2tEYXRhLCBtZDVCb29rVXJsLCBtZDVDaGFwdGVyVXJsLCAiJG1kNUtleS50eHQiKSkKICAgICAgICBpZiAoZmlsZS5leGlzdHMoKSkgewogICAgICAgICAgICByZXR1cm4gZmlsZQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKICAgIGZ1biBwdXRSc3NWYXJpYWJsZShvcmlnaW46IFN0cmluZywgbGluazogU3RyaW5nLCBrZXk6IFN0cmluZywgdmFsdWU6IFN0cmluZz8pIHsKICAgICAgICB2YWwgbWQ1T3JpZ2luID0gTUQ1VXRpbHMubWQ1RW5jb2RlKG9yaWdpbikKICAgICAgICB2YWwgbWQ1TGluayA9IE1ENVV0aWxzLm1kNUVuY29kZShsaW5rKQogICAgICAgIHZhbCBtZDVLZXkgPSBNRDVVdGlscy5tZDVFbmNvZGUoa2V5KQogICAgICAgIHZhbCBmaWxlUGF0aCA9IEZpbGVVdGlscy5nZXRQYXRoKHJzc0RhdGEsIG1kNU9yaWdpbiwgbWQ1TGluaywgIiRtZDVLZXkudHh0IikKICAgICAgICBpZiAodmFsdWUgPT0gbnVsbCkgewogICAgICAgICAgICBGaWxlVXRpbHMuZGVsZXRlKGZpbGVQYXRoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCB2YWx1ZUZpbGUgPSBGaWxlVXRpbHMuY3JlYXRlRmlsZUlmTm90RXhpc3QoZmlsZVBhdGgpCiAgICAgICAgICAgIHZhbHVlRmlsZS53cml0ZVRleHQodmFsdWUpCiAgICAgICAgICAgIHZhbCBvcmlnaW5GaWxlID0gRmlsZShGaWxlVXRpbHMuZ2V0UGF0aChyc3NEYXRhLCBtZDVPcmlnaW4sICJvcmlnaW4udHh0IikpCiAgICAgICAgICAgIGlmICghb3JpZ2luRmlsZS5leGlzdHMoKSkgewogICAgICAgICAgICAgICAgb3JpZ2luRmlsZS53cml0ZVRleHQob3JpZ2luKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBsaW5GaWxlID0gRmlsZShGaWxlVXRpbHMuZ2V0UGF0aChyc3NEYXRhLCBtZDVPcmlnaW4sIG1kNUxpbmssICJvcmlnaW4udHh0IikpCiAgICAgICAgICAgIGlmICghbGluRmlsZS5leGlzdHMoKSkgewogICAgICAgICAgICAgICAgbGluRmlsZS53cml0ZVRleHQobGluaykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZ2V0UnNzVmFyaWFibGUob3JpZ2luOiBTdHJpbmcsIGxpbms6IFN0cmluZywga2V5OiBTdHJpbmcpOiBTdHJpbmc/IHsKICAgICAgICB2YWwgbWQ1T3JpZ2luID0gTUQ1VXRpbHMubWQ1RW5jb2RlKG9yaWdpbikKICAgICAgICB2YWwgbWQ1TGluayA9IE1ENVV0aWxzLm1kNUVuY29kZShsaW5rKQogICAgICAgIHZhbCBtZDVLZXkgPSBNRDVVdGlscy5tZDVFbmNvZGUoa2V5KQogICAgICAgIHZhbCBmaWxlUGF0aCA9IEZpbGVVdGlscy5nZXRQYXRoKHJzc0RhdGEsIG1kNU9yaWdpbiwgbWQ1TGluaywgIiRtZDVLZXkudHh0IikKICAgICAgICB2YWwgZmlsZSA9IEZpbGUoZmlsZVBhdGgpCiAgICAgICAgaWYgKGZpbGUuZXhpc3RzKCkpIHsKICAgICAgICAgICAgcmV0dXJuIGZpbGUucmVhZFRleHQoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQp9
+package io.legado.app.help
+
+import io.legado.app.data.appDb
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.externalFiles
+import io.legado.app.utils.getFile
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.withContext
+import splitties.init.appCtx
+import java.io.File
+
+object RuleBigDataHelp {
+
+    private val ruleDataDir = FileUtils.createFolderIfNotExist(appCtx.externalFiles, "ruleData")
+    private val bookData = FileUtils.createFolderIfNotExist(ruleDataDir, "book")
+    private val rssData = FileUtils.createFolderIfNotExist(ruleDataDir, "rss")
+
+    suspend fun clearInvalid() {
+        withContext(IO) {
+            bookData.listFiles()?.forEach {
+                if (it.isFile) {
+                    FileUtils.delete(it)
+                } else {
+                    val bookUrlFile = it.getFile("bookUrl.txt")
+                    if (!bookUrlFile.exists()) {
+                        FileUtils.delete(it)
+                    } else {
+                        val bookUrl = bookUrlFile.readText()
+                        if (!appDb.bookDao.has(bookUrl)) {
+                            FileUtils.delete(it)
+                        }
+                    }
+                }
+            }
+            rssData.listFiles()?.forEach {
+                if (it.isFile) {
+                    FileUtils.delete(it)
+                } else {
+                    val originFile = it.getFile("origin.txt")
+                    if (!originFile.exists()) {
+                        FileUtils.delete(it)
+                    } else {
+                        val origin = originFile.readText()
+                        if (!appDb.rssSourceDao.has(origin)) {
+                            FileUtils.delete(it)
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    fun putBookVariable(bookUrl: String, key: String, value: String?) {
+        val md5BookUrl = MD5Utils.md5Encode(bookUrl)
+        val md5Key = MD5Utils.md5Encode(key)
+        if (value == null) {
+            FileUtils.delete(FileUtils.getPath(bookData, md5BookUrl, "$md5Key.txt"), true)
+        } else {
+            val valueFile = FileUtils.createFileIfNotExist(bookData, md5BookUrl, "$md5Key.txt")
+            valueFile.writeText(value)
+            val bookUrlFile = File(FileUtils.getPath(bookData, md5BookUrl, "bookUrl.txt"))
+            if (!bookUrlFile.exists()) {
+                bookUrlFile.writeText(bookUrl)
+            }
+        }
+    }
+
+    fun getBookVariable(bookUrl: String, key: String?): String? {
+        val md5BookUrl = MD5Utils.md5Encode(bookUrl)
+        val md5Key = MD5Utils.md5Encode(key)
+        val file = File(FileUtils.getPath(bookData, md5BookUrl, "$md5Key.txt"))
+        if (file.exists()) {
+            return file.readText()
+        }
+        return null
+    }
+
+    fun hasBookVariable(bookUrl: String, key: String): Boolean {
+        val md5BookUrl = MD5Utils.md5Encode(bookUrl)
+        val md5Key = MD5Utils.md5Encode(key)
+        val file = File(FileUtils.getPath(bookData, md5BookUrl, "$md5Key.txt"))
+        return file.exists()
+    }
+
+    fun putChapterVariable(bookUrl: String, chapterUrl: String, key: String, value: String?) {
+        val md5BookUrl = MD5Utils.md5Encode(bookUrl)
+        val md5ChapterUrl = MD5Utils.md5Encode(chapterUrl)
+        val md5Key = MD5Utils.md5Encode(key)
+        if (value == null) {
+            FileUtils.delete(FileUtils.getPath(bookData, md5BookUrl, md5ChapterUrl, "$md5Key.txt"))
+        } else {
+            val valueFile =
+                FileUtils.createFileIfNotExist(bookData, md5BookUrl, md5ChapterUrl, "$md5Key.txt")
+            valueFile.writeText(value)
+            val bookUrlFile = File(FileUtils.getPath(bookData, md5BookUrl, "bookUrl.txt"))
+            if (!bookUrlFile.exists()) {
+                bookUrlFile.writeText(bookUrl)
+            }
+        }
+    }
+
+    fun getChapterVariable(bookUrl: String, chapterUrl: String, key: String): String? {
+        val md5BookUrl = MD5Utils.md5Encode(bookUrl)
+        val md5ChapterUrl = MD5Utils.md5Encode(chapterUrl)
+        val md5Key = MD5Utils.md5Encode(key)
+        val file = File(FileUtils.getPath(bookData, md5BookUrl, md5ChapterUrl, "$md5Key.txt"))
+        if (file.exists()) {
+            return file.readText()
+        }
+        return null
+    }
+
+    fun getDanmakuFile(bookUrl: String, chapterUrl: String):File? {
+        val md5BookUrl = MD5Utils.md5Encode(bookUrl)
+        val md5ChapterUrl = MD5Utils.md5Encode(chapterUrl)
+        val md5Key = MD5Utils.md5Encode("danmaku")
+        val file = File(FileUtils.getPath(bookData, md5BookUrl, md5ChapterUrl, "$md5Key.txt"))
+        if (file.exists()) {
+            return file
+        }
+        return null
+    }
+
+    fun putRssVariable(origin: String, link: String, key: String, value: String?) {
+        val md5Origin = MD5Utils.md5Encode(origin)
+        val md5Link = MD5Utils.md5Encode(link)
+        val md5Key = MD5Utils.md5Encode(key)
+        val filePath = FileUtils.getPath(rssData, md5Origin, md5Link, "$md5Key.txt")
+        if (value == null) {
+            FileUtils.delete(filePath)
+        } else {
+            val valueFile = FileUtils.createFileIfNotExist(filePath)
+            valueFile.writeText(value)
+            val originFile = File(FileUtils.getPath(rssData, md5Origin, "origin.txt"))
+            if (!originFile.exists()) {
+                originFile.writeText(origin)
+            }
+            val linFile = File(FileUtils.getPath(rssData, md5Origin, md5Link, "origin.txt"))
+            if (!linFile.exists()) {
+                linFile.writeText(link)
+            }
+        }
+    }
+
+    fun getRssVariable(origin: String, link: String, key: String): String? {
+        val md5Origin = MD5Utils.md5Encode(origin)
+        val md5Link = MD5Utils.md5Encode(link)
+        val md5Key = MD5Utils.md5Encode(key)
+        val filePath = FileUtils.getPath(rssData, md5Origin, md5Link, "$md5Key.txt")
+        val file = File(filePath)
+        if (file.exists()) {
+            return file.readText()
+        }
+        return null
+    }
+}

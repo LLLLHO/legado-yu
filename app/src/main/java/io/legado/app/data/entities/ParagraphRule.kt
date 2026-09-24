@@ -1,1 +1,42 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbGFibGUKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5jb21tb24uQwppbXBvcnQgYW5kcm9pZHgucm9vbS5Db2x1bW5JbmZvCmltcG9ydCBhbmRyb2lkeC5yb29tLkVudGl0eQppbXBvcnQgYW5kcm9pZHgucm9vbS5JbmRleAppbXBvcnQgYW5kcm9pZHgucm9vbS5QcmltYXJ5S2V5CmltcG9ydCBrb3RsaW54LnBhcmNlbGl6ZS5QYXJjZWxpemUKCkBQYXJjZWxpemUKQEVudGl0eSgKICAgIHRhYmxlTmFtZSA9ICJwYXJhZ3JhcGhfcnVsZXMiLAogICAgaW5kaWNlcyA9IFtJbmRleCh2YWx1ZSA9IFsiaWQiXSldCikKZGF0YSBjbGFzcyBQYXJhZ3JhcGhSdWxlKAogICAgQFByaW1hcnlLZXkoYXV0b0dlbmVyYXRlID0gdHJ1ZSkKICAgIHZhciBpZDogTG9uZyA9IDBMLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YXIgbmFtZTogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhciBqc0xpYjogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhciBsb2dpblVybDogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhciBsb2dpblVpOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhciBlbmFibGVkQ29va2llSmFyOiBCb29sZWFuID0gZmFsc2UsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhciBzY3JpcHQ6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjMwMDAiKQogICAgdmFyIHRpbWVvdXRNaWxsaXNlY29uZDogTG9uZyA9IDMwMDBMLAogICAgQENvbHVtbkluZm8obmFtZSA9ICJzb3J0T3JkZXIiLCBkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgb3JkZXI6IEludCA9IDAsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgdXBkYXRlVGltZTogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCikgOiBQYXJjZWxhYmxlIHsKCiAgICBmdW4gZGlzcGxheU5hbWUoKTogU3RyaW5nID0gbmFtZS5pZkJsYW5rIHsgIuauteiQveinhOWImSIgfQoKICAgIGZ1biB2YWxpZFRpbWVvdXQoKTogTG9uZyA9IHRpbWVvdXRNaWxsaXNlY29uZC50YWtlSWYgeyBpdCA+IDAgfSA/OiBDLkRFRkFVTFRfTUFYX1NFRUtfVE9fUFJFVklPVVNfUE9TSVRJT05fTVMKfQo=
+package io.legado.app.data.entities
+
+import android.os.Parcelable
+import androidx.media3.common.C
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+import kotlinx.parcelize.Parcelize
+
+@Parcelize
+@Entity(
+    tableName = "paragraph_rules",
+    indices = [Index(value = ["id"])]
+)
+data class ParagraphRule(
+    @PrimaryKey(autoGenerate = true)
+    var id: Long = 0L,
+    @ColumnInfo(defaultValue = "")
+    var name: String = "",
+    @ColumnInfo(defaultValue = "")
+    var jsLib: String = "",
+    @ColumnInfo(defaultValue = "")
+    var loginUrl: String = "",
+    @ColumnInfo(defaultValue = "")
+    var loginUi: String = "",
+    @ColumnInfo(defaultValue = "0")
+    var enabledCookieJar: Boolean = false,
+    @ColumnInfo(defaultValue = "")
+    var script: String = "",
+    @ColumnInfo(defaultValue = "3000")
+    var timeoutMillisecond: Long = 3000L,
+    @ColumnInfo(name = "sortOrder", defaultValue = "0")
+    var order: Int = 0,
+    @ColumnInfo(defaultValue = "0")
+    var updateTime: Long = System.currentTimeMillis()
+) : Parcelable {
+
+    fun displayName(): String = name.ifBlank { "段落规则" }
+
+    fun validTimeout(): Long = timeoutMillisecond.takeIf { it > 0 } ?: C.DEFAULT_MAX_SEEK_TO_PREVIOUS_POSITION_MS
+}

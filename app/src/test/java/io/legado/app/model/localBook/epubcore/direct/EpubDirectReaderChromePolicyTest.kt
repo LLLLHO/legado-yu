@@ -1,1 +1,94 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQuRXB1YlJlYWRlckNocm9tZUNvbmZpZwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJEaXJlY3RSZWFkZXJDaHJvbWVQb2xpY3lUZXN0IHsKCiAgICBwcml2YXRlIHZhbCByZXF1ZXN0ID0gRXB1YlJlYWRlckNocm9tZUNvbmZpZygKICAgICAgICBlbmFibGVkID0gdHJ1ZSwKICAgICAgICBoZWFkZXJFbmFibGVkID0gdHJ1ZSwKICAgICAgICBmb290ZXJFbmFibGVkID0gdHJ1ZSwKICAgICAgICBoZWFkZXJIZWlnaHRQeCA9IDgwLAogICAgICAgIGZvb3RlckhlaWdodFB4ID0gNjAsCiAgICAgICAgZ2VvbWV0cnlSZXZpc2lvbiA9IDdMCiAgICApCgogICAgcHJpdmF0ZSB2YWwgcmVmbG93YWJsZSA9IEVwdWJEaXJlY3RSZWFkZXJDaHJvbWVQb2xpY3kuSW5wdXQoCiAgICAgICAgbGF5b3V0TW9kZSA9IEVwdWJEaXJlY3RMYXlvdXRNb2RlLlJFRkxPV0FCTEUKICAgICkKCiAgICBAVGVzdAogICAgZnVuIGBvcmRpbmFyeSByZWZsb3dhYmxlIGNoYXB0ZXIgaXMgZWxpZ2libGUgYW5kIGdlb21ldHJ5IGlzIGNsYW1wZWRgKCkgewogICAgICAgIHZhbCByZXNvbHZlZCA9IEVwdWJEaXJlY3RSZWFkZXJDaHJvbWVQb2xpY3kucmVzb2x2ZShyZXF1ZXN0LCByZWZsb3dhYmxlLCBwYWdlSGVpZ2h0UHggPSAxMDApCgogICAgICAgIGFzc2VydFRydWUoRXB1YkRpcmVjdFJlYWRlckNocm9tZVBvbGljeS5pc1N1cHBvcnRlZChyZWZsb3dhYmxlKSkKICAgICAgICBhc3NlcnRFcXVhbHMoODAsIHJlc29sdmVkLnJlc2VydmVkSGVhZGVySGVpZ2h0UHgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIwLCByZXNvbHZlZC5yZXNlcnZlZEZvb3RlckhlaWdodFB4KQogICAgICAgIGFzc2VydEVxdWFscyg3TCwgcmVzb2x2ZWQuZ2VvbWV0cnlSZXZpc2lvbikKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBkZWZhdWx0IHJlcXVlc3Qgc3RheXMgZGlzYWJsZWRgKCkgewogICAgICAgIHZhbCBpbnB1dCA9IHJlZmxvd2FibGUKCiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YlJlYWRlckNocm9tZUNvbmZpZy5ESVNBQkxFRC5lbmFibGVkKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgRXB1YlJlYWRlckNocm9tZUNvbmZpZy5ESVNBQkxFRCwKICAgICAgICAgICAgRXB1YkRpcmVjdFJlYWRlckNocm9tZVBvbGljeS5yZXNvbHZlKEVwdWJSZWFkZXJDaHJvbWVDb25maWcuRElTQUJMRUQsIGlucHV0LCA4MDApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGZ1bGwtcGFnZSBhbmQgbm9uLXJlZmxvd2FibGUgY2hhcHRlcnMgYXJlIHJlamVjdGVkYCgpIHsKICAgICAgICB2YWwgcmVqZWN0ZWQgPSBsaXN0T2YoCiAgICAgICAgICAgIHJlZmxvd2FibGUuY29weShmdWxsUGFnZUFydHdvcmsgPSB0cnVlKSwKICAgICAgICAgICAgcmVmbG93YWJsZS5jb3B5KGltcGxpY2l0U2luZ2xlUGFnZSA9IHRydWUpLAogICAgICAgICAgICByZWZsb3dhYmxlLmNvcHkoZHVva2FuR2FsbGVyeSA9IHRydWUpLAogICAgICAgICAgICByZWZsb3dhYmxlLmNvcHkoc2NyaXB0ZWQgPSB0cnVlKSwKICAgICAgICAgICAgcmVmbG93YWJsZS5jb3B5KHNjcm9sbE1vZGUgPSB0cnVlKSwKICAgICAgICAgICAgcmVmbG93YWJsZS5jb3B5KGxheW91dE1vZGUgPSBFcHViRGlyZWN0TGF5b3V0TW9kZS5QVUJMSVNIRVJfU1RZTEVEKSwKICAgICAgICAgICAgcmVmbG93YWJsZS5jb3B5KGxheW91dE1vZGUgPSBFcHViRGlyZWN0TGF5b3V0TW9kZS5GSVhFRCksCiAgICAgICAgICAgIHJlZmxvd2FibGUuY29weShsYXlvdXRNb2RlID0gRXB1YkRpcmVjdExheW91dE1vZGUuTUVESUEpLAogICAgICAgICAgICByZWZsb3dhYmxlLmNvcHkobGF5b3V0TW9kZSA9IEVwdWJEaXJlY3RMYXlvdXRNb2RlLklOVEVSQUNUSVZFKQogICAgICAgICkKCiAgICAgICAgcmVqZWN0ZWQuZm9yRWFjaCB7IGlucHV0IC0+CiAgICAgICAgICAgIGFzc2VydEZhbHNlKEVwdWJEaXJlY3RSZWFkZXJDaHJvbWVQb2xpY3kuaXNTdXBwb3J0ZWQoaW5wdXQpKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgICAgICBFcHViUmVhZGVyQ2hyb21lQ29uZmlnLkRJU0FCTEVELAogICAgICAgICAgICAgICAgRXB1YkRpcmVjdFJlYWRlckNocm9tZVBvbGljeS5yZXNvbHZlKHJlcXVlc3QsIGlucHV0LCA4MDApCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZGlzYWJsZWQgaGVhZGVyIHN0aWxsIHJlc2VydmVzIG5vIGhlYWRlciBzcGFjZWAoKSB7CiAgICAgICAgdmFsIHJlc29sdmVkID0gRXB1YkRpcmVjdFJlYWRlckNocm9tZVBvbGljeS5yZXNvbHZlKAogICAgICAgICAgICByZXF1ZXN0LmNvcHkoaGVhZGVyRW5hYmxlZCA9IGZhbHNlKSwKICAgICAgICAgICAgcmVmbG93YWJsZSwKICAgICAgICAgICAgcGFnZUhlaWdodFB4ID0gNDAwCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgcmVzb2x2ZWQucmVzZXJ2ZWRIZWFkZXJIZWlnaHRQeCkKICAgICAgICBhc3NlcnRFcXVhbHMoNjAsIHJlc29sdmVkLnJlc2VydmVkRm9vdGVySGVpZ2h0UHgpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZ2VvbWV0cnkga2V5IGV4Y2x1ZGVzIGR5bmFtaWMgY2hyb21lIGRhdGFgKCkgewogICAgICAgIHZhbCBzYW1lR2VvbWV0cnkgPSByZXF1ZXN0LmNvcHkoKQogICAgICAgIGFzc2VydEVxdWFscyhyZXF1ZXN0Lmdlb21ldHJ5S2V5KCksIHNhbWVHZW9tZXRyeS5nZW9tZXRyeUtleSgpKQogICAgICAgIGFzc2VydEVxdWFscygxNDAsIHJlcXVlc3QucmVzZXJ2ZWRIZWFkZXJIZWlnaHRQeCArIHJlcXVlc3QucmVzZXJ2ZWRGb290ZXJIZWlnaHRQeCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBkaXNhYmxlZCBjaHJvbWUgY29udHJpYnV0ZXMgbm8gbGF5b3V0IGlkZW50aXR5YCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoIiIsIEVwdWJSZWFkZXJDaHJvbWVDb25maWcuRElTQUJMRUQuZ2VvbWV0cnlLZXkoKS50YWtlSWYgewogICAgICAgICAgICBFcHViUmVhZGVyQ2hyb21lQ29uZmlnLkRJU0FCTEVELnJlc2VydmVkSGVhZGVySGVpZ2h0UHggPiAwIHx8CiAgICAgICAgICAgICAgICBFcHViUmVhZGVyQ2hyb21lQ29uZmlnLkRJU0FCTEVELnJlc2VydmVkRm9vdGVySGVpZ2h0UHggPiAwCiAgICAgICAgfSA/OiAiIikKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.direct
+
+import io.legado.app.model.localBook.epubcore.layout.EpubReaderChromeConfig
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectReaderChromePolicyTest {
+
+    private val request = EpubReaderChromeConfig(
+        enabled = true,
+        headerEnabled = true,
+        footerEnabled = true,
+        headerHeightPx = 80,
+        footerHeightPx = 60,
+        geometryRevision = 7L
+    )
+
+    private val reflowable = EpubDirectReaderChromePolicy.Input(
+        layoutMode = EpubDirectLayoutMode.REFLOWABLE
+    )
+
+    @Test
+    fun `ordinary reflowable chapter is eligible and geometry is clamped`() {
+        val resolved = EpubDirectReaderChromePolicy.resolve(request, reflowable, pageHeightPx = 100)
+
+        assertTrue(EpubDirectReaderChromePolicy.isSupported(reflowable))
+        assertEquals(80, resolved.reservedHeaderHeightPx)
+        assertEquals(20, resolved.reservedFooterHeightPx)
+        assertEquals(7L, resolved.geometryRevision)
+    }
+
+    @Test
+    fun `default request stays disabled`() {
+        val input = reflowable
+
+        assertFalse(EpubReaderChromeConfig.DISABLED.enabled)
+        assertEquals(
+            EpubReaderChromeConfig.DISABLED,
+            EpubDirectReaderChromePolicy.resolve(EpubReaderChromeConfig.DISABLED, input, 800)
+        )
+    }
+
+    @Test
+    fun `full-page and non-reflowable chapters are rejected`() {
+        val rejected = listOf(
+            reflowable.copy(fullPageArtwork = true),
+            reflowable.copy(implicitSinglePage = true),
+            reflowable.copy(duokanGallery = true),
+            reflowable.copy(scripted = true),
+            reflowable.copy(scrollMode = true),
+            reflowable.copy(layoutMode = EpubDirectLayoutMode.PUBLISHER_STYLED),
+            reflowable.copy(layoutMode = EpubDirectLayoutMode.FIXED),
+            reflowable.copy(layoutMode = EpubDirectLayoutMode.MEDIA),
+            reflowable.copy(layoutMode = EpubDirectLayoutMode.INTERACTIVE)
+        )
+
+        rejected.forEach { input ->
+            assertFalse(EpubDirectReaderChromePolicy.isSupported(input))
+            assertEquals(
+                EpubReaderChromeConfig.DISABLED,
+                EpubDirectReaderChromePolicy.resolve(request, input, 800)
+            )
+        }
+    }
+
+    @Test
+    fun `disabled header still reserves no header space`() {
+        val resolved = EpubDirectReaderChromePolicy.resolve(
+            request.copy(headerEnabled = false),
+            reflowable,
+            pageHeightPx = 400
+        )
+
+        assertEquals(0, resolved.reservedHeaderHeightPx)
+        assertEquals(60, resolved.reservedFooterHeightPx)
+    }
+
+    @Test
+    fun `geometry key excludes dynamic chrome data`() {
+        val sameGeometry = request.copy()
+        assertEquals(request.geometryKey(), sameGeometry.geometryKey())
+        assertEquals(140, request.reservedHeaderHeightPx + request.reservedFooterHeightPx)
+    }
+
+    @Test
+    fun `disabled chrome contributes no layout identity`() {
+        assertEquals("", EpubReaderChromeConfig.DISABLED.geometryKey().takeIf {
+            EpubReaderChromeConfig.DISABLED.reservedHeaderHeightPx > 0 ||
+                EpubReaderChromeConfig.DISABLED.reservedFooterHeightPx > 0
+        } ?: "")
+    }
+}

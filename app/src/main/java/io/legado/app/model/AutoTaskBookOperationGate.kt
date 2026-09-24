@@ -1,1 +1,25 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMuTXV0ZXgKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkNvbmN1cnJlbnRIYXNoTWFwCgovKioKICogU2VyaWFsaXplcyB0YXNrIG9wZXJhdGlvbnMgZm9yIG9uZSBib29rIHdoaWxlIGFsbG93aW5nIHVucmVsYXRlZCBib29rcyB0bwogKiBwcm9jZWVkIGluZGVwZW5kZW50bHkuICBUaGUgZ2F0ZSBpcyBkZWxpYmVyYXRlbHkgc21hbGw7IGNhbGxlcnMgb3duIHRoZQogKiBhY3R1YWwgcmVmcmVzaC9jYWNoZSB3b3JrIGFuZCBjYW5jZWxsYXRpb24gcmVtYWlucyBzdHJ1Y3R1cmVkLgogKi8Kb2JqZWN0IEF1dG9UYXNrQm9va09wZXJhdGlvbkdhdGUgewogICAgcHJpdmF0ZSB2YWwgbG9ja3MgPSBDb25jdXJyZW50SGFzaE1hcDxTdHJpbmcsIE11dGV4PigpCgogICAgc3VzcGVuZCBmdW4gPFQ+IHdpdGhCb29rKGJvb2tVcmw6IFN0cmluZywgYmxvY2s6IHN1c3BlbmQgKCkgLT4gVCk6IFQgewogICAgICAgIHZhbCBub3JtYWxpemVkID0gYm9va1VybC50cmltKCkKICAgICAgICByZXF1aXJlKG5vcm1hbGl6ZWQuaXNOb3RFbXB0eSgpKSB7ICJib29rVXJsIGlzIGJsYW5rIiB9CiAgICAgICAgdmFsIGxvY2sgPSBsb2Nrcy5jb21wdXRlSWZBYnNlbnQobm9ybWFsaXplZCkgeyBNdXRleCgpIH0KICAgICAgICBsb2NrLmxvY2soKQogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICBibG9jaygpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgbG9jay51bmxvY2soKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.model
+
+import kotlinx.coroutines.sync.Mutex
+import java.util.concurrent.ConcurrentHashMap
+
+/**
+ * Serializes task operations for one book while allowing unrelated books to
+ * proceed independently.  The gate is deliberately small; callers own the
+ * actual refresh/cache work and cancellation remains structured.
+ */
+object AutoTaskBookOperationGate {
+    private val locks = ConcurrentHashMap<String, Mutex>()
+
+    suspend fun <T> withBook(bookUrl: String, block: suspend () -> T): T {
+        val normalized = bookUrl.trim()
+        require(normalized.isNotEmpty()) { "bookUrl is blank" }
+        val lock = locks.computeIfAbsent(normalized) { Mutex() }
+        lock.lock()
+        return try {
+            block()
+        } finally {
+            lock.unlock()
+        }
+    }
+}

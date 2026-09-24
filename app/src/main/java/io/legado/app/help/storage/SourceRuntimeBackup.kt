@@ -1,1 +1,14 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuc3RvcmFnZQoKZGF0YSBjbGFzcyBTb3VyY2VSdW50aW1lQmFja3VwKAogICAgdmFsIHZlcnNpb246IEludCA9IDEsCiAgICB2YWwgaXRlbXM6IExpc3Q8U291cmNlUnVudGltZUJhY2t1cEl0ZW0+ID0gZW1wdHlMaXN0KCkKKQoKZGF0YSBjbGFzcyBTb3VyY2VSdW50aW1lQmFja3VwSXRlbSgKICAgIHZhbCBzb3VyY2VUeXBlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzb3VyY2VLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIGxvZ2luSW5mbzogTWFwPFN0cmluZywgU3RyaW5nPj8gPSBudWxsLAogICAgdmFsIHNvdXJjZVZhcmlhYmxlOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBzb3VyY2VWYWx1ZXM6IE1hcDxTdHJpbmcsIFN0cmluZz4gPSBlbXB0eU1hcCgpCikK
+package io.legado.app.help.storage
+
+data class SourceRuntimeBackup(
+    val version: Int = 1,
+    val items: List<SourceRuntimeBackupItem> = emptyList()
+)
+
+data class SourceRuntimeBackupItem(
+    val sourceType: String = "",
+    val sourceKey: String = "",
+    val loginInfo: Map<String, String>? = null,
+    val sourceVariable: String? = null,
+    val sourceValues: Map<String, String> = emptyMap()
+)

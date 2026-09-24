@@ -1,1 +1,18 @@
-IyDlrZjlgqjmlbDmja7nlKgKCiogZGFvIOaVsOaNruaTjeS9nAoqIGVudGl0aWVzIOaVsOaNruaooeWeiwoqIFxCb29rIOS5puexjeS/oeaBrwoqIFxCb29rQ2hhcHRlciDnm67lvZXkv6Hmga8KKiBcQm9va0dyb3VwIOS5puexjeWIhue7hAoqIFxCb29rbWFyayDkuabnrb4KKiBcQm9va1NvdXJjZSDkuabmupAKKiBcQ29va2llIGh0dHAgY29va2llCiogXFJlcGxhY2VSdWxlIOabv+aNouinhOWImQoqIFxSc3NBcnRpY2xlIHJzc+adoeebrgoqIFxSc3NSZWFkUmVjb3JkIHJzc+mYheivu+iusOW9lQoqIFxSc3NTb3VyY2UgcnNz5rqQCiogXFJzc1N0YXIgcnNz5pS26JePCiogXFNlYXJjaEJvb2sg5pCc57Si57uT5p6cCiogXFNlYXJjaEtleXdvcmQg5pCc57Si5YWz6ZSu5a2XCiogXFR4dFRvY1J1bGUgdHh05paH5Lu255uu5b2V6KeE5YiZCg==
+# 存储数据用
+
+* dao 数据操作
+* entities 数据模型
+* \Book 书籍信息
+* \BookChapter 目录信息
+* \BookGroup 书籍分组
+* \Bookmark 书签
+* \BookSource 书源
+* \Cookie http cookie
+* \ReplaceRule 替换规则
+* \RssArticle rss条目
+* \RssReadRecord rss阅读记录
+* \RssSource rss源
+* \RssStar rss收藏
+* \SearchBook 搜索结果
+* \SearchKeyword 搜索关键字
+* \TxtTocRule txt文件目录规则

@@ -1,1 +1,56 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5DYW5jZWxsYXRpb25FeGNlcHRpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVN0YXJ0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuTm9uQ2FuY2VsbGFibGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5lbnN1cmVBY3RpdmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5pc0FjdGl2ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMuTXV0ZXgKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zeW5jLndpdGhMb2NrCmltcG9ydCBrb3RsaW4uY29yb3V0aW5lcy5FbXB0eUNvcm91dGluZUNvbnRleHQKCi8qKgogKiBTZXJpYWxpemVzIHRoaXMgc2hlZXQncyBvcGVyYXRpb25zIG9uIGl0cyBvd25lciBkaXNwYXRjaGVyLiBTdWJtaXQgZnJvbSB0aGF0IHNhbWUgZGlzcGF0Y2hlci4KICogQSBkZWxpdmVyZWQgZmlsZSByZXN1bHQgbWF5IHF1ZXVlIGJlaGluZCBsb2FkaW5nIGFuZCByZW1haW5zIGFjY2VwdGVkIGlmIHRoZSBzaGVldCBpcyBkaXNtaXNzZWQuCiAqLwppbnRlcm5hbCBjbGFzcyBSZWFkZXJUZW1wbGF0ZU9wZXJhdGlvblF1ZXVlKAogICAgcHJpdmF0ZSB2YWwgc2NvcGU6IENvcm91dGluZVNjb3BlLAogICAgcHJpdmF0ZSB2YWwgb25CdXN5Q2hhbmdlZDogKEJvb2xlYW4pIC0+IFVuaXQsCiAgICBwcml2YXRlIHZhbCBvblN0YXJ0OiAoKSAtPiBVbml0LAogICAgcHJpdmF0ZSB2YWwgb25FcnJvcjogKFRocm93YWJsZSkgLT4gVW5pdAopIHsKICAgIHByaXZhdGUgdmFsIG11dGV4ID0gTXV0ZXgoKQogICAgcHJpdmF0ZSB2YXIgcGVuZGluZ09wZXJhdGlvbnMgPSAwCgogICAgZnVuIHN1Ym1pdChlbnF1ZXVlOiBCb29sZWFuID0gZmFsc2UsIGFjdGlvbjogc3VzcGVuZCAoKSAtPiBVbml0KTogQm9vbGVhbiB7CiAgICAgICAgaWYgKCFlbnF1ZXVlICYmIChwZW5kaW5nT3BlcmF0aW9ucyA+IDAgfHwgIXNjb3BlLmlzQWN0aXZlKSkgcmV0dXJuIGZhbHNlCiAgICAgICAgcGVuZGluZ09wZXJhdGlvbnMrKwogICAgICAgIGlmIChwZW5kaW5nT3BlcmF0aW9ucyA9PSAxKSBvbkJ1c3lDaGFuZ2VkKHRydWUpCiAgICAgICAgLy8gRW50ZXIgdGhlIHRyeS9maW5hbGx5IGltbWVkaWF0ZWx5IHNvIGNhbmNlbGxpbmcgYmVmb3JlIGRpc3BhdGNoIGNhbm5vdCBzdHJhbmQgYnVzeS4KICAgICAgICBzY29wZS5sYXVuY2goCiAgICAgICAgICAgIGNvbnRleHQgPSBpZiAoZW5xdWV1ZSkgTm9uQ2FuY2VsbGFibGUgZWxzZSBFbXB0eUNvcm91dGluZUNvbnRleHQsCiAgICAgICAgICAgIHN0YXJ0ID0gQ29yb3V0aW5lU3RhcnQuVU5ESVNQQVRDSEVECiAgICAgICAgKSB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBtdXRleC53aXRoTG9jayB7CiAgICAgICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICAgICAgZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgICAgICAgICAgICAgb25TdGFydCgpCiAgICAgICAgICAgICAgICAgICAgICAgIGFjdGlvbigpCiAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoY2FuY2VsbGVkOiBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgY2FuY2VsbGVkCiAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoZXJyb3I6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgICAgICAvLyBSZXBvcnQgYmVmb3JlIHVubG9ja2luZzogYSBsYXRlciBvcGVyYXRpb24gbXVzdCBjbGVhciB0aGUgZWFybGllciBlcnJvci4KICAgICAgICAgICAgICAgICAgICAgICAgb25FcnJvcihlcnJvcikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgICAgICBwZW5kaW5nT3BlcmF0aW9ucy0tCiAgICAgICAgICAgICAgICBpZiAocGVuZGluZ09wZXJhdGlvbnMgPT0gMCkgb25CdXN5Q2hhbmdlZChmYWxzZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.template
+
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.CoroutineStart
+import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlin.coroutines.EmptyCoroutineContext
+
+/**
+ * Serializes this sheet's operations on its owner dispatcher. Submit from that same dispatcher.
+ * A delivered file result may queue behind loading and remains accepted if the sheet is dismissed.
+ */
+internal class ReaderTemplateOperationQueue(
+    private val scope: CoroutineScope,
+    private val onBusyChanged: (Boolean) -> Unit,
+    private val onStart: () -> Unit,
+    private val onError: (Throwable) -> Unit
+) {
+    private val mutex = Mutex()
+    private var pendingOperations = 0
+
+    fun submit(enqueue: Boolean = false, action: suspend () -> Unit): Boolean {
+        if (!enqueue && (pendingOperations > 0 || !scope.isActive)) return false
+        pendingOperations++
+        if (pendingOperations == 1) onBusyChanged(true)
+        // Enter the try/finally immediately so cancelling before dispatch cannot strand busy.
+        scope.launch(
+            context = if (enqueue) NonCancellable else EmptyCoroutineContext,
+            start = CoroutineStart.UNDISPATCHED
+        ) {
+            try {
+                mutex.withLock {
+                    try {
+                        ensureActive()
+                        onStart()
+                        action()
+                    } catch (cancelled: CancellationException) {
+                        throw cancelled
+                    } catch (error: Exception) {
+                        // Report before unlocking: a later operation must clear the earlier error.
+                        onError(error)
+                    }
+                }
+            } finally {
+                pendingOperations--
+                if (pendingOperations == 0) onBusyChanged(false)
+            }
+        }
+        return true
+    }
+}

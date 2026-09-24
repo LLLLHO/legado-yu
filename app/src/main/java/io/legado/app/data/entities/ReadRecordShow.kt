@@ -1,1 +1,7 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmRhdGEgY2xhc3MgUmVhZFJlY29yZFNob3coCiAgICB2YXIgYm9va05hbWU6IFN0cmluZywKICAgIHZhciByZWFkVGltZTogTG9uZywKICAgIHZhciBsYXN0UmVhZDogTG9uZwop
+package io.legado.app.data.entities
+
+data class ReadRecordShow(
+    var bookName: String,
+    var readTime: Long,
+    var lastRead: Long
+)

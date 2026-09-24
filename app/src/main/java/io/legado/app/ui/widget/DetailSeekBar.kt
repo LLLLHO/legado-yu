@@ -1,1 +1,96 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBvcnRlckR1ZmYKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWQudmlldy5MYXlvdXRJbmZsYXRlcgppbXBvcnQgYW5kcm9pZC53aWRnZXQuRnJhbWVMYXlvdXQKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlNlZWtCYXIKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuVG9vbHRpcENvbXBhdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLlZpZXdEZXRhaWxTZWVrQmFyQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUucHJpbWFyeVRleHRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudWlUeXBlZmFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuc2Vla2Jhci5TZWVrQmFyQ2hhbmdlTGlzdGVuZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHJvZ3Jlc3NBZGQKCgpjbGFzcyBEZXRhaWxTZWVrQmFyIEBKdm1PdmVybG9hZHMgY29uc3RydWN0b3IoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgYXR0cnM6IEF0dHJpYnV0ZVNldD8gPSBudWxsCikgOiBGcmFtZUxheW91dChjb250ZXh0LCBhdHRycyksCiAgICBTZWVrQmFyQ2hhbmdlTGlzdGVuZXIgewogICAgcHJpdmF0ZSB2YXIgYmluZGluZzogVmlld0RldGFpbFNlZWtCYXJCaW5kaW5nID0KICAgICAgICBWaWV3RGV0YWlsU2Vla0JhckJpbmRpbmcuaW5mbGF0ZShMYXlvdXRJbmZsYXRlci5mcm9tKGNvbnRleHQpLCB0aGlzLCB0cnVlKQogICAgcHJpdmF0ZSB2YWwgaXNCb3R0b21CYWNrZ3JvdW5kOiBCb29sZWFuCgogICAgdmFyIHZhbHVlRm9ybWF0OiAoKHByb2dyZXNzOiBJbnQpIC0+IFN0cmluZyk/ID0gbnVsbAogICAgdmFyIG9uQ2hhbmdpbmc6ICgocHJvZ3Jlc3M6IEludCkgLT4gVW5pdCk/ID0gbnVsbAogICAgdmFyIG9uQ2hhbmdlZDogKChwcm9ncmVzczogSW50KSAtPiBVbml0KT8gPSBudWxsCiAgICB2YXIgcHJvZ3Jlc3M6IEludAogICAgICAgIGdldCgpID0gYmluZGluZy5zZWVrQmFyLnByb2dyZXNzCiAgICAgICAgc2V0KHZhbHVlKSB7CiAgICAgICAgICAgIGJpbmRpbmcuc2Vla0Jhci5wcm9ncmVzcyA9IHZhbHVlCiAgICAgICAgICAgIHVwVmFsdWUoKQogICAgICAgIH0KICAgIHZhciBtYXg6IEludAogICAgICAgIGdldCgpID0gYmluZGluZy5zZWVrQmFyLm1heAogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICBiaW5kaW5nLnNlZWtCYXIubWF4ID0gdmFsdWUKICAgICAgICB9CgogICAgaW5pdCB7CiAgICAgICAgdmFsIHR5cGVkQXJyYXkgPSBjb250ZXh0Lm9idGFpblN0eWxlZEF0dHJpYnV0ZXMoYXR0cnMsIFIuc3R5bGVhYmxlLkRldGFpbFNlZWtCYXIpCiAgICAgICAgaXNCb3R0b21CYWNrZ3JvdW5kID0KICAgICAgICAgICAgdHlwZWRBcnJheS5nZXRCb29sZWFuKFIuc3R5bGVhYmxlLkRldGFpbFNlZWtCYXJfaXNCb3R0b21CYWNrZ3JvdW5kLCBmYWxzZSkKICAgICAgICB2YWwgdGl0bGUgPSB0eXBlZEFycmF5LmdldFRleHQoUi5zdHlsZWFibGUuRGV0YWlsU2Vla0Jhcl90aXRsZSkKICAgICAgICBiaW5kaW5nLnR2U2Vla1RpdGxlLmFwcGx5IHsKICAgICAgICAgICAgdGV4dCA9IHRpdGxlCiAgICAgICAgICAgIHR5cGVmYWNlID0gY29udGV4dC51aVR5cGVmYWNlKCkKICAgICAgICAgICAgVG9vbHRpcENvbXBhdC5zZXRUb29sdGlwVGV4dCh0aGlzLCB0aXRsZSkKICAgICAgICB9CiAgICAgICAgYmluZGluZy50dlNlZWtWYWx1ZS50eXBlZmFjZSA9IGNvbnRleHQudWlUeXBlZmFjZSgpCiAgICAgICAgYmluZGluZy5zZWVrQmFyLm1heCA9IHR5cGVkQXJyYXkuZ2V0SW50ZWdlcihSLnN0eWxlYWJsZS5EZXRhaWxTZWVrQmFyX21heCwgMCkKICAgICAgICB0eXBlZEFycmF5LnJlY3ljbGUoKQogICAgICAgIGlmIChpc0JvdHRvbUJhY2tncm91bmQgJiYgIWlzSW5FZGl0TW9kZSkgewogICAgICAgICAgICB2YWwgdGV4dENvbG9yID0gY29udGV4dC5wcmltYXJ5VGV4dENvbG9yCiAgICAgICAgICAgIGJpbmRpbmcudHZTZWVrVGl0bGUuc2V0VGV4dENvbG9yKHRleHRDb2xvcikKICAgICAgICAgICAgYmluZGluZy5pdlNlZWtQbHVzLnNldENvbG9yRmlsdGVyKHRleHRDb2xvciwgUG9ydGVyRHVmZi5Nb2RlLlNSQ19JTikKICAgICAgICAgICAgYmluZGluZy5pdlNlZWtSZWR1Y2Uuc2V0Q29sb3JGaWx0ZXIodGV4dENvbG9yLCBQb3J0ZXJEdWZmLk1vZGUuU1JDX0lOKQogICAgICAgICAgICBiaW5kaW5nLnR2U2Vla1ZhbHVlLnNldFRleHRDb2xvcih0ZXh0Q29sb3IpCiAgICAgICAgfQogICAgICAgIGJpbmRpbmcuaXZTZWVrUGx1cy5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBiaW5kaW5nLnNlZWtCYXIucHJvZ3Jlc3NBZGQoMSkKICAgICAgICAgICAgb25DaGFuZ2VkPy5pbnZva2UoYmluZGluZy5zZWVrQmFyLnByb2dyZXNzKQogICAgICAgIH0KICAgICAgICBiaW5kaW5nLml2U2Vla1JlZHVjZS5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBiaW5kaW5nLnNlZWtCYXIucHJvZ3Jlc3NBZGQoLTEpCiAgICAgICAgICAgIG9uQ2hhbmdlZD8uaW52b2tlKGJpbmRpbmcuc2Vla0Jhci5wcm9ncmVzcykKICAgICAgICB9CiAgICAgICAgYmluZGluZy5zZWVrQmFyLnNldE9uU2Vla0JhckNoYW5nZUxpc3RlbmVyKHRoaXMpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBWYWx1ZShwcm9ncmVzczogSW50ID0gYmluZGluZy5zZWVrQmFyLnByb2dyZXNzKSB7CiAgICAgICAgdmFsdWVGb3JtYXQ/LmxldCB7CiAgICAgICAgICAgIGJpbmRpbmcudHZTZWVrVmFsdWUudGV4dCA9IGl0Lmludm9rZShwcm9ncmVzcykKICAgICAgICB9ID86IGxldCB7CiAgICAgICAgICAgIGJpbmRpbmcudHZTZWVrVmFsdWUudGV4dCA9IHByb2dyZXNzLnRvU3RyaW5nKCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uUHJvZ3Jlc3NDaGFuZ2VkKHNlZWtCYXI6IFNlZWtCYXIsIHByb2dyZXNzOiBJbnQsIGZyb21Vc2VyOiBCb29sZWFuKSB7CiAgICAgICAgdXBWYWx1ZShwcm9ncmVzcykKICAgICAgICBpZiAoZnJvbVVzZXIpIHsKICAgICAgICAgICAgb25DaGFuZ2luZz8uaW52b2tlKHByb2dyZXNzKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TdGFydFRyYWNraW5nVG91Y2goc2Vla0JhcjogU2Vla0JhcikgewoKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TdG9wVHJhY2tpbmdUb3VjaChzZWVrQmFyOiBTZWVrQmFyKSB7CiAgICAgICAgb25DaGFuZ2VkPy5pbnZva2UoYmluZGluZy5zZWVrQmFyLnByb2dyZXNzKQogICAgfQoKfQo=
+package io.legado.app.ui.widget
+
+import android.content.Context
+import android.graphics.PorterDuff
+import android.util.AttributeSet
+import android.view.LayoutInflater
+import android.widget.FrameLayout
+import android.widget.SeekBar
+import androidx.appcompat.widget.TooltipCompat
+import io.legado.app.R
+import io.legado.app.databinding.ViewDetailSeekBarBinding
+import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.ui.widget.seekbar.SeekBarChangeListener
+import io.legado.app.utils.progressAdd
+
+
+class DetailSeekBar @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : FrameLayout(context, attrs),
+    SeekBarChangeListener {
+    private var binding: ViewDetailSeekBarBinding =
+        ViewDetailSeekBarBinding.inflate(LayoutInflater.from(context), this, true)
+    private val isBottomBackground: Boolean
+
+    var valueFormat: ((progress: Int) -> String)? = null
+    var onChanging: ((progress: Int) -> Unit)? = null
+    var onChanged: ((progress: Int) -> Unit)? = null
+    var progress: Int
+        get() = binding.seekBar.progress
+        set(value) {
+            binding.seekBar.progress = value
+            upValue()
+        }
+    var max: Int
+        get() = binding.seekBar.max
+        set(value) {
+            binding.seekBar.max = value
+        }
+
+    init {
+        val typedArray = context.obtainStyledAttributes(attrs, R.styleable.DetailSeekBar)
+        isBottomBackground =
+            typedArray.getBoolean(R.styleable.DetailSeekBar_isBottomBackground, false)
+        val title = typedArray.getText(R.styleable.DetailSeekBar_title)
+        binding.tvSeekTitle.apply {
+            text = title
+            typeface = context.uiTypeface()
+            TooltipCompat.setTooltipText(this, title)
+        }
+        binding.tvSeekValue.typeface = context.uiTypeface()
+        binding.seekBar.max = typedArray.getInteger(R.styleable.DetailSeekBar_max, 0)
+        typedArray.recycle()
+        if (isBottomBackground && !isInEditMode) {
+            val textColor = context.primaryTextColor
+            binding.tvSeekTitle.setTextColor(textColor)
+            binding.ivSeekPlus.setColorFilter(textColor, PorterDuff.Mode.SRC_IN)
+            binding.ivSeekReduce.setColorFilter(textColor, PorterDuff.Mode.SRC_IN)
+            binding.tvSeekValue.setTextColor(textColor)
+        }
+        binding.ivSeekPlus.setOnClickListener {
+            binding.seekBar.progressAdd(1)
+            onChanged?.invoke(binding.seekBar.progress)
+        }
+        binding.ivSeekReduce.setOnClickListener {
+            binding.seekBar.progressAdd(-1)
+            onChanged?.invoke(binding.seekBar.progress)
+        }
+        binding.seekBar.setOnSeekBarChangeListener(this)
+    }
+
+    private fun upValue(progress: Int = binding.seekBar.progress) {
+        valueFormat?.let {
+            binding.tvSeekValue.text = it.invoke(progress)
+        } ?: let {
+            binding.tvSeekValue.text = progress.toString()
+        }
+    }
+
+    override fun onProgressChanged(seekBar: SeekBar, progress: Int, fromUser: Boolean) {
+        upValue(progress)
+        if (fromUser) {
+            onChanging?.invoke(progress)
+        }
+    }
+
+    override fun onStartTrackingTouch(seekBar: SeekBar) {
+
+    }
+
+    override fun onStopTrackingTouch(seekBar: SeekBar) {
+        onChanged?.invoke(binding.seekBar.progress)
+    }
+
+}

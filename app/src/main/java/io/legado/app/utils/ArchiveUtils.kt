@@ -1,1 +1,110 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkeC5kb2N1bWVudGZpbGUucHJvdmlkZXIuRG9jdW1lbnRGaWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcFBhdHRlcm4uYXJjaGl2ZUZpbGVSZWdleAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5jb21wcmVzcy5MaWJBcmNoaXZlVXRpbHMKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgamF2YS5pby5GaWxlCgovKiDoh6rliqjliKTmlq3ljovnvKnmlofku7blkI7nvIAg54S25ZCO5YaN6LCD55So5YW35L2T55qE5a6e546wICovCkBTdXBwcmVzcygidW51c2VkIiwgIk1lbWJlclZpc2liaWxpdHlDYW5CZVByaXZhdGUiKQpvYmplY3QgQXJjaGl2ZVV0aWxzIHsKCiAgICBjb25zdCB2YWwgVEVNUF9GT0xERVJfTkFNRSA9ICJBcmNoaXZlVGVtcCIKCiAgICAvLyDkuLTml7bnm67lvZUg5LiL5qyh5ZCv5Yqo6Ieq5Yqo5Yig6ZmkCiAgICB2YWwgVEVNUF9QQVRIOiBTdHJpbmcgYnkgbGF6eSB7CiAgICAgICAgYXBwQ3R4LmV4dGVybmFsQ2FjaGUuZ2V0RmlsZShURU1QX0ZPTERFUl9OQU1FKS5jcmVhdGVGb2xkZXJSZXBsYWNlKCkuYWJzb2x1dGVQYXRoCiAgICB9CgogICAgZnVuIGRlQ29tcHJlc3MoCiAgICAgICAgYXJjaGl2ZVVyaTogVXJpLAogICAgICAgIHBhdGg6IFN0cmluZyA9IFRFTVBfUEFUSCwKICAgICAgICBmaWx0ZXI6ICgoU3RyaW5nKSAtPiBCb29sZWFuKT8gPSBudWxsCiAgICApOiBMaXN0PEZpbGU+IHsKICAgICAgICByZXR1cm4gZGVDb21wcmVzcyhGaWxlRG9jLmZyb21VcmkoYXJjaGl2ZVVyaSwgZmFsc2UpLCBwYXRoLCBmaWx0ZXIpCiAgICB9CgogICAgZnVuIGRlQ29tcHJlc3MoCiAgICAgICAgYXJjaGl2ZVBhdGg6IFN0cmluZywKICAgICAgICBwYXRoOiBTdHJpbmcgPSBURU1QX1BBVEgsCiAgICAgICAgZmlsdGVyOiAoKFN0cmluZykgLT4gQm9vbGVhbik/ID0gbnVsbAogICAgKTogTGlzdDxGaWxlPiB7CiAgICAgICAgcmV0dXJuIGRlQ29tcHJlc3MoVXJpLnBhcnNlKGFyY2hpdmVQYXRoKSwgcGF0aCwgZmlsdGVyKQogICAgfQoKICAgIGZ1biBkZUNvbXByZXNzKAogICAgICAgIGFyY2hpdmVGaWxlOiBGaWxlLAogICAgICAgIHBhdGg6IFN0cmluZyA9IFRFTVBfUEFUSCwKICAgICAgICBmaWx0ZXI6ICgoU3RyaW5nKSAtPiBCb29sZWFuKT8gPSBudWxsCiAgICApOiBMaXN0PEZpbGU+IHsKICAgICAgICByZXR1cm4gZGVDb21wcmVzcyhGaWxlRG9jLmZyb21GaWxlKGFyY2hpdmVGaWxlKSwgcGF0aCwgZmlsdGVyKQogICAgfQoKICAgIGZ1biBkZUNvbXByZXNzKAogICAgICAgIGFyY2hpdmVEb2M6IERvY3VtZW50RmlsZSwKICAgICAgICBwYXRoOiBTdHJpbmcgPSBURU1QX1BBVEgsCiAgICAgICAgZmlsdGVyOiAoKFN0cmluZykgLT4gQm9vbGVhbik/ID0gbnVsbAogICAgKTogTGlzdDxGaWxlPiB7CiAgICAgICAgcmV0dXJuIGRlQ29tcHJlc3MoRmlsZURvYy5mcm9tRG9jdW1lbnRGaWxlKGFyY2hpdmVEb2MpLCBwYXRoLCBmaWx0ZXIpCiAgICB9CgogICAgZnVuIGRlQ29tcHJlc3MoCiAgICAgICAgYXJjaGl2ZUZpbGVEb2M6IEZpbGVEb2MsCiAgICAgICAgcGF0aDogU3RyaW5nID0gVEVNUF9QQVRILAogICAgICAgIGZpbHRlcjogKChTdHJpbmcpIC0+IEJvb2xlYW4pPyA9IG51bGwKICAgICk6IExpc3Q8RmlsZT4gewogICAgICAgIGlmIChhcmNoaXZlRmlsZURvYy5pc0RpcikgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJVbmV4cGVjdGVkIEZvbGRlciBpbnB1dCIpCiAgICAgICAgdmFsIG5hbWUgPSBhcmNoaXZlRmlsZURvYy5uYW1lCiAgICAgICAgY2hlY2tBY2hpZXZlKG5hbWUpCiAgICAgICAgdmFsIHdvcmtQYXRoRmlsZURvYyA9IGdldENhY2hlRm9sZGVyRmlsZURvYyhuYW1lLCBwYXRoKQogICAgICAgIHZhbCB3b3JrUGF0aCA9IHdvcmtQYXRoRmlsZURvYy50b1N0cmluZygpCgogICAgICAgIHJldHVybiBhcmNoaXZlRmlsZURvYy5vcGVuUmVhZFBmZCgpLmdldE9yVGhyb3coKS51c2UgewogICAgICAgICAgICBMaWJBcmNoaXZlVXRpbHMudW5BcmNoaXZlKGl0LCBGaWxlKHdvcmtQYXRoKSwgZmlsdGVyKQogICAgICAgIH0KCiAgICB9CgogICAgLyog6YGN5Y6G55uu5b2V6I635Y+W5paH5Lu25ZCNICovCiAgICBmdW4gZ2V0QXJjaGl2ZUZpbGVzTmFtZShmaWxlVXJpOiBVcmksIGZpbHRlcjogKChTdHJpbmcpIC0+IEJvb2xlYW4pPyA9IG51bGwpOiBMaXN0PFN0cmluZz4gPQogICAgICAgIGdldEFyY2hpdmVGaWxlc05hbWUoRmlsZURvYy5mcm9tVXJpKGZpbGVVcmksIGZhbHNlKSwgZmlsdGVyKQoKCiAgICBmdW4gZ2V0QXJjaGl2ZUZpbGVzTmFtZSgKICAgICAgICBmaWxlRG9jOiBGaWxlRG9jLAogICAgICAgIGZpbHRlcjogKChTdHJpbmcpIC0+IEJvb2xlYW4pPyA9IG51bGwKICAgICk6IExpc3Q8U3RyaW5nPiB7CiAgICAgICAgdmFsIG5hbWUgPSBmaWxlRG9jLm5hbWUKICAgICAgICBjaGVja0FjaGlldmUobmFtZSkKCiAgICAgICAgcmV0dXJuIGZpbGVEb2Mub3BlblJlYWRQZmQoKS5nZXRPclRocm93KCkudXNlIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIExpYkFyY2hpdmVVdGlscy5nZXRGaWxlc05hbWUoaXQsIGZpbHRlcikKICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBlbXB0eUxpc3QoKQogICAgICAgICAgICB9CgogICAgICAgIH0KCgogICAgfQoKICAgIGZ1biBpc0FyY2hpdmUobmFtZTogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGFyY2hpdmVGaWxlUmVnZXgubWF0Y2hlcyhuYW1lKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNoZWNrQWNoaWV2ZShuYW1lOiBTdHJpbmcpIHsKICAgICAgICBpZiAoIWlzQXJjaGl2ZShuYW1lKSkKICAgICAgICAgICAgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJVbmV4cGVjdGVkIGZpbGUgc3VmZml4OiBPbmx5IDd6IHJhciB6aXAgQWNjZXB0ZWQiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldENhY2hlRm9sZGVyRmlsZURvYygKICAgICAgICBhcmNoaXZlTmFtZTogU3RyaW5nLAogICAgICAgIHdvcmtQYXRoOiBTdHJpbmcKICAgICk6IEZpbGVEb2MgewogICAgICAgIHJldHVybiBGaWxlRG9jLmZyb21VcmkoVXJpLnBhcnNlKHdvcmtQYXRoKSwgdHJ1ZSkKICAgICAgICAgICAgLmNyZWF0ZUZvbGRlcklmTm90RXhpc3QoTUQ1VXRpbHMubWQ1RW5jb2RlMTYoYXJjaGl2ZU5hbWUpKQogICAgfQp9
+package io.legado.app.utils
+
+import android.net.Uri
+import androidx.documentfile.provider.DocumentFile
+import io.legado.app.constant.AppPattern.archiveFileRegex
+import io.legado.app.utils.compress.LibArchiveUtils
+import splitties.init.appCtx
+import java.io.File
+
+/* 自动判断压缩文件后缀 然后再调用具体的实现 */
+@Suppress("unused", "MemberVisibilityCanBePrivate")
+object ArchiveUtils {
+
+    const val TEMP_FOLDER_NAME = "ArchiveTemp"
+
+    // 临时目录 下次启动自动删除
+    val TEMP_PATH: String by lazy {
+        appCtx.externalCache.getFile(TEMP_FOLDER_NAME).createFolderReplace().absolutePath
+    }
+
+    fun deCompress(
+        archiveUri: Uri,
+        path: String = TEMP_PATH,
+        filter: ((String) -> Boolean)? = null
+    ): List<File> {
+        return deCompress(FileDoc.fromUri(archiveUri, false), path, filter)
+    }
+
+    fun deCompress(
+        archivePath: String,
+        path: String = TEMP_PATH,
+        filter: ((String) -> Boolean)? = null
+    ): List<File> {
+        return deCompress(Uri.parse(archivePath), path, filter)
+    }
+
+    fun deCompress(
+        archiveFile: File,
+        path: String = TEMP_PATH,
+        filter: ((String) -> Boolean)? = null
+    ): List<File> {
+        return deCompress(FileDoc.fromFile(archiveFile), path, filter)
+    }
+
+    fun deCompress(
+        archiveDoc: DocumentFile,
+        path: String = TEMP_PATH,
+        filter: ((String) -> Boolean)? = null
+    ): List<File> {
+        return deCompress(FileDoc.fromDocumentFile(archiveDoc), path, filter)
+    }
+
+    fun deCompress(
+        archiveFileDoc: FileDoc,
+        path: String = TEMP_PATH,
+        filter: ((String) -> Boolean)? = null
+    ): List<File> {
+        if (archiveFileDoc.isDir) throw IllegalArgumentException("Unexpected Folder input")
+        val name = archiveFileDoc.name
+        checkAchieve(name)
+        val workPathFileDoc = getCacheFolderFileDoc(name, path)
+        val workPath = workPathFileDoc.toString()
+
+        return archiveFileDoc.openReadPfd().getOrThrow().use {
+            LibArchiveUtils.unArchive(it, File(workPath), filter)
+        }
+
+    }
+
+    /* 遍历目录获取文件名 */
+    fun getArchiveFilesName(fileUri: Uri, filter: ((String) -> Boolean)? = null): List<String> =
+        getArchiveFilesName(FileDoc.fromUri(fileUri, false), filter)
+
+
+    fun getArchiveFilesName(
+        fileDoc: FileDoc,
+        filter: ((String) -> Boolean)? = null
+    ): List<String> {
+        val name = fileDoc.name
+        checkAchieve(name)
+
+        return fileDoc.openReadPfd().getOrThrow().use {
+            try {
+                LibArchiveUtils.getFilesName(it, filter)
+            } catch (e: Exception) {
+                emptyList()
+            }
+
+        }
+
+
+    }
+
+    fun isArchive(name: String): Boolean {
+        return archiveFileRegex.matches(name)
+    }
+
+    private fun checkAchieve(name: String) {
+        if (!isArchive(name))
+            throw IllegalArgumentException("Unexpected file suffix: Only 7z rar zip Accepted")
+    }
+
+    private fun getCacheFolderFileDoc(
+        archiveName: String,
+        workPath: String
+    ): FileDoc {
+        return FileDoc.fromUri(Uri.parse(workPath), true)
+            .createFolderIfNotExist(MD5Utils.md5Encode16(archiveName))
+    }
+}

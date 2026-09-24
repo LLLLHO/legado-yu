@@ -1,1 +1,193 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnJlY2VpdmVyCgppbXBvcnQgYW5kcm9pZC5hcHAuUGVuZGluZ0ludGVudAppbXBvcnQgYW5kcm9pZC5hcHAuVGFza1N0YWNrQnVpbGRlcgppbXBvcnQgYW5kcm9pZC5hcHB3aWRnZXQuQXBwV2lkZ2V0TWFuYWdlcgppbXBvcnQgYW5kcm9pZC5hcHB3aWRnZXQuQXBwV2lkZ2V0UHJvdmlkZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db21wb25lbnROYW1lCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBvcnRlckR1ZmYKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUG9ydGVyRHVmZlhmZXJtb2RlCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3RGCmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlJlbW90ZVZpZXdzCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5hYm91dC5SZWFkUmVjb3JkQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYWJvdXQuUmVhZFJlY29yZFdpZGdldFN0b3JlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLm1haW4uTWFpbkFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkJpdG1hcFV0aWxzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLlN1cGVydmlzb3JKb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS50aW1lLkluc3RhbnQKaW1wb3J0IGphdmEudGltZS5ab25lSWQKaW1wb3J0IGphdmEudGltZS5mb3JtYXQuRGF0ZVRpbWVGb3JtYXR0ZXIKaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9JbnQKCmNsYXNzIFJlYWRHb2FsV2lkZ2V0UHJvdmlkZXIgOiBBcHBXaWRnZXRQcm92aWRlcigpIHsKCiAgICBvdmVycmlkZSBmdW4gb25VcGRhdGUoY29udGV4dDogQ29udGV4dCwgbWFuYWdlcjogQXBwV2lkZ2V0TWFuYWdlciwgYXBwV2lkZ2V0SWRzOiBJbnRBcnJheSkgewogICAgICAgIHVwZGF0ZVdpZGdldHMoY29udGV4dCwgbWFuYWdlciwgYXBwV2lkZ2V0SWRzKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblJlY2VpdmUoY29udGV4dDogQ29udGV4dCwgaW50ZW50OiBJbnRlbnQpIHsKICAgICAgICBzdXBlci5vblJlY2VpdmUoY29udGV4dCwgaW50ZW50KQogICAgICAgIGlmIChpbnRlbnQuYWN0aW9uID09IEFDVElPTl9VUERBVEUpIHsKICAgICAgICAgICAgdXBkYXRlQWxsKGNvbnRleHQsIGZvcmNlID0gdHJ1ZSkKICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQUNUSU9OX1VQREFURSA9ICJpby5sZWdhZG8uYXBwLmFjdGlvbi5VUERBVEVfUkVBRF9HT0FMX1dJREdFVCIKICAgICAgICBwcml2YXRlIHZhbCBzY29wZSA9IENvcm91dGluZVNjb3BlKFN1cGVydmlzb3JKb2IoKSArIERpc3BhdGNoZXJzLklPKQogICAgICAgIHByaXZhdGUgdmFsIGRhdGVGb3JtYXR0ZXI6IERhdGVUaW1lRm9ybWF0dGVyID0gRGF0ZVRpbWVGb3JtYXR0ZXIuSVNPX0xPQ0FMX0RBVEUKICAgICAgICBAVm9sYXRpbGUKICAgICAgICBwcml2YXRlIHZhciBsYXN0UmVmcmVzaFRpbWUgPSAwTAoKICAgICAgICBmdW4gdXBkYXRlQWxsKGNvbnRleHQ6IENvbnRleHQsIGZvcmNlOiBCb29sZWFuID0gZmFsc2UpIHsKICAgICAgICAgICAgdmFsIG5vdyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgICAgIGlmICghZm9yY2UgJiYgbm93IC0gbGFzdFJlZnJlc2hUaW1lIDwgMzBfMDAwTCkgcmV0dXJuCiAgICAgICAgICAgIGxhc3RSZWZyZXNoVGltZSA9IG5vdwogICAgICAgICAgICB2YWwgYXBwQ29udGV4dCA9IGNvbnRleHQuYXBwbGljYXRpb25Db250ZXh0CiAgICAgICAgICAgIHZhbCBtYW5hZ2VyID0gQXBwV2lkZ2V0TWFuYWdlci5nZXRJbnN0YW5jZShhcHBDb250ZXh0KQogICAgICAgICAgICB2YWwgaWRzID0gbWFuYWdlci5nZXRBcHBXaWRnZXRJZHMoQ29tcG9uZW50TmFtZShhcHBDb250ZXh0LCBSZWFkR29hbFdpZGdldFByb3ZpZGVyOjpjbGFzcy5qYXZhKSkKICAgICAgICAgICAgaWYgKGlkcy5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIHVwZGF0ZVdpZGdldHMoYXBwQ29udGV4dCwgbWFuYWdlciwgaWRzKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biB1cGRhdGVXaWRnZXRzKGNvbnRleHQ6IENvbnRleHQsIG1hbmFnZXI6IEFwcFdpZGdldE1hbmFnZXIsIGFwcFdpZGdldElkczogSW50QXJyYXkpIHsKICAgICAgICAgICAgc2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgICAgIHZhbCB2aWV3cyA9IGJ1aWxkUmVtb3RlVmlld3MoY29udGV4dCkKICAgICAgICAgICAgICAgIGFwcFdpZGdldElkcy5mb3JFYWNoIHsgaWQgLT4KICAgICAgICAgICAgICAgICAgICBtYW5hZ2VyLnVwZGF0ZUFwcFdpZGdldChpZCwgdmlld3MpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGJ1aWxkUmVtb3RlVmlld3MoY29udGV4dDogQ29udGV4dCk6IFJlbW90ZVZpZXdzIHsKICAgICAgICAgICAgdmFsIGNvbmZpZyA9IFJlYWRSZWNvcmRXaWRnZXRTdG9yZS5sb2FkR29hbENvbmZpZygpCiAgICAgICAgICAgIHZhbCB0b2RheUtleSA9IEluc3RhbnQub2ZFcG9jaE1pbGxpKFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpKQogICAgICAgICAgICAgICAgLmF0Wm9uZShab25lSWQuc3lzdGVtRGVmYXVsdCgpKQogICAgICAgICAgICAgICAgLnRvTG9jYWxEYXRlKCkKICAgICAgICAgICAgICAgIC5mb3JtYXQoZGF0ZUZvcm1hdHRlcikKICAgICAgICAgICAgdmFsIHRvZGF5VGltZSA9IGFwcERiLnJlYWRSZWNvcmREYWlseURhby5nZXQodG9kYXlLZXkpPy5yZWFkVGltZSA/OiAwTAogICAgICAgICAgICB2YWwgdG90YWxUaW1lID0gYXBwRGIucmVhZFJlY29yZERhby5hbGxUaW1lCiAgICAgICAgICAgIHZhbCByZWFkQm9va0NvdW50ID0gYXBwRGIucmVhZFJlY29yZERhby5hbGxTaG93LnNpemUKICAgICAgICAgICAgdmFsIGdvYWxNcyA9IGNvbmZpZy5kYWlseUdvYWxNaW51dGVzLmNvZXJjZUF0TGVhc3QoMSkgKiA2MEwgKiAxMDAwTAogICAgICAgICAgICB2YWwgcHJvZ3Jlc3MgPSAoKHRvZGF5VGltZS50b0RvdWJsZSgpIC8gZ29hbE1zKSAqIDEwMCkucm91bmRUb0ludCgpLmNvZXJjZUluKDAsIDEwMCkKICAgICAgICAgICAgcmV0dXJuIFJlbW90ZVZpZXdzKGNvbnRleHQucGFja2FnZU5hbWUsIFIubGF5b3V0LndpZGdldF9yZWFkX2dvYWwpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHNldFRleHRWaWV3VGV4dCgKICAgICAgICAgICAgICAgICAgICBSLmlkLnR2V2lkZ2V0R29hbFRpdGxlLAogICAgICAgICAgICAgICAgICAgIGNvbmZpZy51c2VyTmFtZT8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0gPzogY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcucmVhZF9yZWNvcmRfZ29hbF9jYXJkKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgc2V0VGV4dFZpZXdUZXh0KFIuaWQudHZXaWRnZXRHb2FsVG9kYXksIGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLnJlYWRfcmVjb3JkX2dvYWxfdG9kYXksIGZvcm1hdER1cmluZyhjb250ZXh0LCB0b2RheVRpbWUpKSkKICAgICAgICAgICAgICAgIHNldFRleHRWaWV3VGV4dChSLmlkLnR2V2lkZ2V0R29hbFRvdGFsLCBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5yZWFkX3JlY29yZF9nb2FsX3RvdGFsLCBmb3JtYXREdXJpbmcoY29udGV4dCwgdG90YWxUaW1lKSkpCiAgICAgICAgICAgICAgICBzZXRUZXh0Vmlld1RleHQoUi5pZC50dldpZGdldEdvYWxCb29rcywgY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcucmVhZF9yZWNvcmRfZ29hbF9ib29rcywgcmVhZEJvb2tDb3VudCkpCiAgICAgICAgICAgICAgICBzZXRUZXh0Vmlld1RleHQoCiAgICAgICAgICAgICAgICAgICAgUi5pZC50dldpZGdldEdvYWxQcm9ncmVzcywKICAgICAgICAgICAgICAgICAgICBjb250ZXh0LmdldFN0cmluZygKICAgICAgICAgICAgICAgICAgICAgICAgUi5zdHJpbmcucmVhZF9yZWNvcmRfZ29hbF90YXJnZXRfcHJvZ3Jlc3MsCiAgICAgICAgICAgICAgICAgICAgICAgIGZvcm1hdER1cmluZyhjb250ZXh0LCB0b2RheVRpbWUpLAogICAgICAgICAgICAgICAgICAgICAgICBmb3JtYXREdXJpbmcoY29udGV4dCwgZ29hbE1zKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIHNldFByb2dyZXNzQmFyKFIuaWQucHJvZ3Jlc3NXaWRnZXRHb2FsLCAxMDAsIHByb2dyZXNzLCBmYWxzZSkKICAgICAgICAgICAgICAgIGJpbmRBdmF0YXIoY29udGV4dCwgY29uZmlnLmF2YXRhcikKICAgICAgICAgICAgICAgIHNldE9uQ2xpY2tQZW5kaW5nSW50ZW50KFIuaWQucmVhZEdvYWxXaWRnZXRSb290LCBvcGVuUmVhZFJlY29yZEludGVudChjb250ZXh0KSkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gUmVtb3RlVmlld3MuYmluZEF2YXRhcihjb250ZXh0OiBDb250ZXh0LCBwYXRoOiBTdHJpbmc/KSB7CiAgICAgICAgICAgIHZhbCB2YWx1ZSA9IHBhdGg/LnRyaW0oKS5vckVtcHR5KCkKICAgICAgICAgICAgdmFsIGJpdG1hcCA9IGRlY29kZUF2YXRhckJpdG1hcChjb250ZXh0LCB2YWx1ZSkKICAgICAgICAgICAgaWYgKGJpdG1hcCAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBzZXRJbWFnZVZpZXdCaXRtYXAoUi5pZC5pdldpZGdldEdvYWxBdmF0YXIsIGJpdG1hcCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHNldEltYWdlVmlld1Jlc291cmNlKFIuaWQuaXZXaWRnZXRHb2FsQXZhdGFyLCBSLmRyYXdhYmxlLmljX3JlYWRfcmVjb3JkX2RlZmF1bHRfYXZhdGFyKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBkZWNvZGVBdmF0YXJCaXRtYXAoY29udGV4dDogQ29udGV4dCwgcGF0aDogU3RyaW5nKTogQml0bWFwPyB7CiAgICAgICAgICAgIGlmIChwYXRoLmlzQmxhbmsoKSkgcmV0dXJuIG51bGwKICAgICAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHZhbCBzaXplID0gNDIuZHAoY29udGV4dCkKICAgICAgICAgICAgICAgIEJpdG1hcFV0aWxzLmRlY29kZUJpdG1hcCgKICAgICAgICAgICAgICAgICAgICBpbnB1dEZhY3RvcnkgPSB7IG9wZW5BdmF0YXJJbnB1dFN0cmVhbShjb250ZXh0LCBwYXRoKSB9LAogICAgICAgICAgICAgICAgICAgIHdpZHRoID0gc2l6ZSwKICAgICAgICAgICAgICAgICAgICBoZWlnaHQgPSBzaXplCiAgICAgICAgICAgICAgICApPy5jZW50ZXJDaXJjbGVDcm9wKHNpemUpCiAgICAgICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIG9wZW5BdmF0YXJJbnB1dFN0cmVhbShjb250ZXh0OiBDb250ZXh0LCBwYXRoOiBTdHJpbmcpID0gd2hlbiB7CiAgICAgICAgICAgIHBhdGguc3RhcnRzV2l0aCgiY29udGVudDovLyIsIGlnbm9yZUNhc2UgPSB0cnVlKSB8fAogICAgICAgICAgICAgICAgICAgIHBhdGguc3RhcnRzV2l0aCgiZmlsZTovLyIsIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiB7CiAgICAgICAgICAgICAgICBjb250ZXh0LmNvbnRlbnRSZXNvbHZlci5vcGVuSW5wdXRTdHJlYW0oVXJpLnBhcnNlKHBhdGgpKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGVsc2UgLT4gRmlsZShwYXRoKS50YWtlSWYgeyBpdC5leGlzdHMoKSB9Py5pbnB1dFN0cmVhbSgpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBCaXRtYXAuY2VudGVyQ2lyY2xlQ3JvcChzaXplOiBJbnQpOiBCaXRtYXAgewogICAgICAgICAgICB2YWwgc2lkZSA9IG1pbk9mKHdpZHRoLCBoZWlnaHQpLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICAgICAgdmFsIGxlZnQgPSAoKHdpZHRoIC0gc2lkZSkgLyAyKS5jb2VyY2VBdExlYXN0KDApCiAgICAgICAgICAgIHZhbCB0b3AgPSAoKGhlaWdodCAtIHNpZGUpIC8gMikuY29lcmNlQXRMZWFzdCgwKQogICAgICAgICAgICB2YWwgc3F1YXJlID0gQml0bWFwLmNyZWF0ZUJpdG1hcCh0aGlzLCBsZWZ0LCB0b3AsIHNpZGUsIHNpZGUpCiAgICAgICAgICAgIHZhbCBvdXRwdXQgPSBCaXRtYXAuY3JlYXRlQml0bWFwKHNpemUsIHNpemUsIEJpdG1hcC5Db25maWcuQVJHQl84ODg4KQogICAgICAgICAgICB2YWwgY2FudmFzID0gQ2FudmFzKG91dHB1dCkKICAgICAgICAgICAgdmFsIHBhaW50ID0gUGFpbnQoUGFpbnQuQU5USV9BTElBU19GTEFHKQogICAgICAgICAgICBjYW52YXMuZHJhd092YWwoUmVjdEYoMGYsIDBmLCBzaXplLnRvRmxvYXQoKSwgc2l6ZS50b0Zsb2F0KCkpLCBwYWludCkKICAgICAgICAgICAgcGFpbnQueGZlcm1vZGUgPSBQb3J0ZXJEdWZmWGZlcm1vZGUoUG9ydGVyRHVmZi5Nb2RlLlNSQ19JTikKICAgICAgICAgICAgY2FudmFzLmRyYXdCaXRtYXAoc3F1YXJlLCBudWxsLCBSZWN0RigwZiwgMGYsIHNpemUudG9GbG9hdCgpLCBzaXplLnRvRmxvYXQoKSksIHBhaW50KQogICAgICAgICAgICBwYWludC54ZmVybW9kZSA9IG51bGwKICAgICAgICAgICAgaWYgKHNxdWFyZSAhPSB0aGlzKSB7CiAgICAgICAgICAgICAgICBzcXVhcmUucmVjeWNsZSgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIG91dHB1dAogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gSW50LmRwKGNvbnRleHQ6IENvbnRleHQpOiBJbnQgewogICAgICAgICAgICByZXR1cm4gKHRoaXMgKiBjb250ZXh0LnJlc291cmNlcy5kaXNwbGF5TWV0cmljcy5kZW5zaXR5ICsgMC41ZikudG9JbnQoKQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gb3BlblJlYWRSZWNvcmRJbnRlbnQoY29udGV4dDogQ29udGV4dCk6IFBlbmRpbmdJbnRlbnQgewogICAgICAgICAgICB2YWwgbWFpbkludGVudCA9IEludGVudChjb250ZXh0LCBNYWluQWN0aXZpdHk6OmNsYXNzLmphdmEpCiAgICAgICAgICAgIHZhbCByZWNvcmRJbnRlbnQgPSBJbnRlbnQoY29udGV4dCwgUmVhZFJlY29yZEFjdGl2aXR5OjpjbGFzcy5qYXZhKQogICAgICAgICAgICByZXR1cm4gVGFza1N0YWNrQnVpbGRlci5jcmVhdGUoY29udGV4dCkKICAgICAgICAgICAgICAgIC5hZGROZXh0SW50ZW50KG1haW5JbnRlbnQpCiAgICAgICAgICAgICAgICAuYWRkTmV4dEludGVudChyZWNvcmRJbnRlbnQpCiAgICAgICAgICAgICAgICAuZ2V0UGVuZGluZ0ludGVudCgKICAgICAgICAgICAgICAgICAgICAwLAogICAgICAgICAgICAgICAgICAgIFBlbmRpbmdJbnRlbnQuRkxBR19VUERBVEVfQ1VSUkVOVCBvciBQZW5kaW5nSW50ZW50LkZMQUdfSU1NVVRBQkxFCiAgICAgICAgICAgICAgICApID86IFBlbmRpbmdJbnRlbnQuZ2V0QWN0aXZpdHkoCiAgICAgICAgICAgICAgICAgICAgY29udGV4dCwKICAgICAgICAgICAgICAgICAgICAwLAogICAgICAgICAgICAgICAgICAgIHJlY29yZEludGVudCwKICAgICAgICAgICAgICAgICAgICBQZW5kaW5nSW50ZW50LkZMQUdfVVBEQVRFX0NVUlJFTlQgb3IgUGVuZGluZ0ludGVudC5GTEFHX0lNTVVUQUJMRQogICAgICAgICAgICAgICAgKQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gZm9ybWF0RHVyaW5nKGNvbnRleHQ6IENvbnRleHQsIG1zczogTG9uZyk6IFN0cmluZyB7CiAgICAgICAgICAgIHZhbCBkYXlzID0gbXNzIC8gKDEwMDAgKiA2MCAqIDYwICogMjQpCiAgICAgICAgICAgIHZhbCBob3VycyA9IChtc3MgJSAoMTAwMCAqIDYwICogNjAgKiAyNCkpIC8gKDEwMDAgKiA2MCAqIDYwKQogICAgICAgICAgICB2YWwgbWludXRlcyA9IChtc3MgJSAoMTAwMCAqIDYwICogNjApKSAvICgxMDAwICogNjApCiAgICAgICAgICAgIHZhbCBzZWNvbmRzID0gKG1zcyAlICgxMDAwICogNjApKSAvIDEwMDAKICAgICAgICAgICAgdmFsIGQgPSBpZiAoZGF5cyA+IDApIGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmR1cmF0aW9uX2RheSwgZGF5cykgZWxzZSAiIgogICAgICAgICAgICB2YWwgaCA9IGlmIChob3VycyA+IDApIGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmR1cmF0aW9uX2hvdXIsIGhvdXJzKSBlbHNlICIiCiAgICAgICAgICAgIHZhbCBtID0gaWYgKG1pbnV0ZXMgPiAwKSBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5kdXJhdGlvbl9taW51dGUsIG1pbnV0ZXMpIGVsc2UgIiIKICAgICAgICAgICAgdmFsIHMgPSBpZiAoc2Vjb25kcyA+IDAgJiYgZGF5cyA9PSAwTCAmJiBob3VycyA9PSAwTCkgewogICAgICAgICAgICAgICAgY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuZHVyYXRpb25fc2Vjb25kLCBzZWNvbmRzKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgIiIKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gIiRkJGgkbSRzIi5pZkJsYW5rIHsgY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuZHVyYXRpb25femVybykgfQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.receiver
+
+import android.app.PendingIntent
+import android.app.TaskStackBuilder
+import android.appwidget.AppWidgetManager
+import android.appwidget.AppWidgetProvider
+import android.content.ComponentName
+import android.content.Context
+import android.content.Intent
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.graphics.PorterDuff
+import android.graphics.PorterDuffXfermode
+import android.graphics.RectF
+import android.net.Uri
+import android.widget.RemoteViews
+import io.legado.app.R
+import io.legado.app.data.appDb
+import io.legado.app.ui.about.ReadRecordActivity
+import io.legado.app.ui.about.ReadRecordWidgetStore
+import io.legado.app.ui.main.MainActivity
+import io.legado.app.utils.BitmapUtils
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
+import java.io.File
+import java.time.Instant
+import java.time.ZoneId
+import java.time.format.DateTimeFormatter
+import kotlin.math.roundToInt
+
+class ReadGoalWidgetProvider : AppWidgetProvider() {
+
+    override fun onUpdate(context: Context, manager: AppWidgetManager, appWidgetIds: IntArray) {
+        updateWidgets(context, manager, appWidgetIds)
+    }
+
+    override fun onReceive(context: Context, intent: Intent) {
+        super.onReceive(context, intent)
+        if (intent.action == ACTION_UPDATE) {
+            updateAll(context, force = true)
+        }
+    }
+
+    companion object {
+        private const val ACTION_UPDATE = "io.legado.app.action.UPDATE_READ_GOAL_WIDGET"
+        private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+        private val dateFormatter: DateTimeFormatter = DateTimeFormatter.ISO_LOCAL_DATE
+        @Volatile
+        private var lastRefreshTime = 0L
+
+        fun updateAll(context: Context, force: Boolean = false) {
+            val now = System.currentTimeMillis()
+            if (!force && now - lastRefreshTime < 30_000L) return
+            lastRefreshTime = now
+            val appContext = context.applicationContext
+            val manager = AppWidgetManager.getInstance(appContext)
+            val ids = manager.getAppWidgetIds(ComponentName(appContext, ReadGoalWidgetProvider::class.java))
+            if (ids.isNotEmpty()) {
+                updateWidgets(appContext, manager, ids)
+            }
+        }
+
+        private fun updateWidgets(context: Context, manager: AppWidgetManager, appWidgetIds: IntArray) {
+            scope.launch {
+                val views = buildRemoteViews(context)
+                appWidgetIds.forEach { id ->
+                    manager.updateAppWidget(id, views)
+                }
+            }
+        }
+
+        private fun buildRemoteViews(context: Context): RemoteViews {
+            val config = ReadRecordWidgetStore.loadGoalConfig()
+            val todayKey = Instant.ofEpochMilli(System.currentTimeMillis())
+                .atZone(ZoneId.systemDefault())
+                .toLocalDate()
+                .format(dateFormatter)
+            val todayTime = appDb.readRecordDailyDao.get(todayKey)?.readTime ?: 0L
+            val totalTime = appDb.readRecordDao.allTime
+            val readBookCount = appDb.readRecordDao.allShow.size
+            val goalMs = config.dailyGoalMinutes.coerceAtLeast(1) * 60L * 1000L
+            val progress = ((todayTime.toDouble() / goalMs) * 100).roundToInt().coerceIn(0, 100)
+            return RemoteViews(context.packageName, R.layout.widget_read_goal).apply {
+                setTextViewText(
+                    R.id.tvWidgetGoalTitle,
+                    config.userName?.takeIf { it.isNotBlank() } ?: context.getString(R.string.read_record_goal_card)
+                )
+                setTextViewText(R.id.tvWidgetGoalToday, context.getString(R.string.read_record_goal_today, formatDuring(context, todayTime)))
+                setTextViewText(R.id.tvWidgetGoalTotal, context.getString(R.string.read_record_goal_total, formatDuring(context, totalTime)))
+                setTextViewText(R.id.tvWidgetGoalBooks, context.getString(R.string.read_record_goal_books, readBookCount))
+                setTextViewText(
+                    R.id.tvWidgetGoalProgress,
+                    context.getString(
+                        R.string.read_record_goal_target_progress,
+                        formatDuring(context, todayTime),
+                        formatDuring(context, goalMs)
+                    )
+                )
+                setProgressBar(R.id.progressWidgetGoal, 100, progress, false)
+                bindAvatar(context, config.avatar)
+                setOnClickPendingIntent(R.id.readGoalWidgetRoot, openReadRecordIntent(context))
+            }
+        }
+
+        private fun RemoteViews.bindAvatar(context: Context, path: String?) {
+            val value = path?.trim().orEmpty()
+            val bitmap = decodeAvatarBitmap(context, value)
+            if (bitmap != null) {
+                setImageViewBitmap(R.id.ivWidgetGoalAvatar, bitmap)
+            } else {
+                setImageViewResource(R.id.ivWidgetGoalAvatar, R.drawable.ic_read_record_default_avatar)
+            }
+        }
+
+        private fun decodeAvatarBitmap(context: Context, path: String): Bitmap? {
+            if (path.isBlank()) return null
+            return runCatching {
+                val size = 42.dp(context)
+                BitmapUtils.decodeBitmap(
+                    inputFactory = { openAvatarInputStream(context, path) },
+                    width = size,
+                    height = size
+                )?.centerCircleCrop(size)
+            }.getOrNull()
+        }
+
+        private fun openAvatarInputStream(context: Context, path: String) = when {
+            path.startsWith("content://", ignoreCase = true) ||
+                    path.startsWith("file://", ignoreCase = true) -> {
+                context.contentResolver.openInputStream(Uri.parse(path))
+            }
+            else -> File(path).takeIf { it.exists() }?.inputStream()
+        }
+
+        private fun Bitmap.centerCircleCrop(size: Int): Bitmap {
+            val side = minOf(width, height).coerceAtLeast(1)
+            val left = ((width - side) / 2).coerceAtLeast(0)
+            val top = ((height - side) / 2).coerceAtLeast(0)
+            val square = Bitmap.createBitmap(this, left, top, side, side)
+            val output = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
+            val canvas = Canvas(output)
+            val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+            canvas.drawOval(RectF(0f, 0f, size.toFloat(), size.toFloat()), paint)
+            paint.xfermode = PorterDuffXfermode(PorterDuff.Mode.SRC_IN)
+            canvas.drawBitmap(square, null, RectF(0f, 0f, size.toFloat(), size.toFloat()), paint)
+            paint.xfermode = null
+            if (square != this) {
+                square.recycle()
+            }
+            return output
+        }
+
+        private fun Int.dp(context: Context): Int {
+            return (this * context.resources.displayMetrics.density + 0.5f).toInt()
+        }
+
+        private fun openReadRecordIntent(context: Context): PendingIntent {
+            val mainIntent = Intent(context, MainActivity::class.java)
+            val recordIntent = Intent(context, ReadRecordActivity::class.java)
+            return TaskStackBuilder.create(context)
+                .addNextIntent(mainIntent)
+                .addNextIntent(recordIntent)
+                .getPendingIntent(
+                    0,
+                    PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+                ) ?: PendingIntent.getActivity(
+                    context,
+                    0,
+                    recordIntent,
+                    PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+                )
+        }
+
+        private fun formatDuring(context: Context, mss: Long): String {
+            val days = mss / (1000 * 60 * 60 * 24)
+            val hours = (mss % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+            val minutes = (mss % (1000 * 60 * 60)) / (1000 * 60)
+            val seconds = (mss % (1000 * 60)) / 1000
+            val d = if (days > 0) context.getString(R.string.duration_day, days) else ""
+            val h = if (hours > 0) context.getString(R.string.duration_hour, hours) else ""
+            val m = if (minutes > 0) context.getString(R.string.duration_minute, minutes) else ""
+            val s = if (seconds > 0 && days == 0L && hours == 0L) {
+                context.getString(R.string.duration_second, seconds)
+            } else {
+                ""
+            }
+            return "$d$h$m$s".ifBlank { context.getString(R.string.duration_zero) }
+        }
+    }
+}

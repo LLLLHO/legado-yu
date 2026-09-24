@@ -1,1 +1,91 @@
-LyoKICogQ29weXJpZ2h0IChjKSAyMDA1LCAyMDA2LCBPcmFjbGUgYW5kL29yIGl0cyBhZmZpbGlhdGVzLiBBbGwgcmlnaHRzIHJlc2VydmVkLgogKiBETyBOT1QgQUxURVIgT1IgUkVNT1ZFIENPUFlSSUdIVCBOT1RJQ0VTIE9SIFRISVMgRklMRSBIRUFERVIuCiAqCiAqIFRoaXMgY29kZSBpcyBmcmVlIHNvZnR3YXJlOyB5b3UgY2FuIHJlZGlzdHJpYnV0ZSBpdCBhbmQvb3IgbW9kaWZ5IGl0CiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgdmVyc2lvbiAyIG9ubHksIGFzCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLiAgT3JhY2xlIGRlc2lnbmF0ZXMgdGhpcwogKiBwYXJ0aWN1bGFyIGZpbGUgYXMgc3ViamVjdCB0byB0aGUgIkNsYXNzcGF0aCIgZXhjZXB0aW9uIGFzIHByb3ZpZGVkCiAqIGJ5IE9yYWNsZSBpbiB0aGUgTElDRU5TRSBmaWxlIHRoYXQgYWNjb21wYW5pZWQgdGhpcyBjb2RlLgogKgogKiBUaGlzIGNvZGUgaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQKICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yCiAqIEZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFLiAgU2VlIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZQogKiB2ZXJzaW9uIDIgZm9yIG1vcmUgZGV0YWlscyAoYSBjb3B5IGlzIGluY2x1ZGVkIGluIHRoZSBMSUNFTlNFIGZpbGUgdGhhdAogKiBhY2NvbXBhbmllZCB0aGlzIGNvZGUpLgogKgogKiBZb3Ugc2hvdWxkIGhhdmUgcmVjZWl2ZWQgYSBjb3B5IG9mIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZSB2ZXJzaW9uCiAqIDIgYWxvbmcgd2l0aCB0aGlzIHdvcms7IGlmIG5vdCwgd3JpdGUgdG8gdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbiwKICogSW5jLiwgNTEgRnJhbmtsaW4gU3QsIEZpZnRoIEZsb29yLCBCb3N0b24sIE1BIDAyMTEwLTEzMDEgVVNBLgogKgogKiBQbGVhc2UgY29udGFjdCBPcmFjbGUsIDUwMCBPcmFjbGUgUGFya3dheSwgUmVkd29vZCBTaG9yZXMsIENBIDk0MDY1IFVTQQogKiBvciB2aXNpdCB3d3cub3JhY2xlLmNvbSBpZiB5b3UgbmVlZCBhZGRpdGlvbmFsIGluZm9ybWF0aW9uIG9yIGhhdmUgYW55CiAqIHF1ZXN0aW9ucy4KICovCnBhY2thZ2UgY29tLnNjcmlwdC5yaGlubwoKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuQ29udGV4dAppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5OYXRpdmVKYXZhUGFja2FnZQppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5TY3JpcHRSdW50aW1lCmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0LlNjcmlwdGFibGUKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuV3JhcEZhY3RvcnkKCi8qKgogKiBUaGlzIHdyYXAgZmFjdG9yeSBpcyB1c2VkIGZvciBzZWN1cml0eSByZWFzb25zLiBKU1IgMjIzIHNjcmlwdAogKiBlbmdpbmUgaW50ZXJmYWNlIGFuZCBKYXZhU2NyaXB0IGVuZ2luZSBjbGFzc2VzIGFyZSBydW4gYXMgYm9vdHN0cmFwCiAqIGNsYXNzZXMuIEZvciBleGFtcGxlLCBqYXZhLmxhbmcuQ2xhc3MuZm9yTmFtZSBtZXRob2QgKHdoZW4gY2FsbGVkIHdpdGhvdXQKICogY2xhc3MgbG9hZGVyKSB1c2VzIGNhbGxlcidzIGNsYXNzIGxvYWRlci4gVGhpcyBtYXkgYmUgZXhwbG9pdGVkIGJ5IHNjcmlwdAogKiBhdXRob3JzIHRvIGFjY2VzcyBjbGFzc2VzIG90aGVyd2lzZSBub3QgYWNjZXNzaWJsZS4gRm9yIGV4YW1wbGUsCiAqIGNsYXNzZXMgaW4gc3VuLiogbmFtZXNwYWNlIGFyZSBub3JtYWxseSBub3QgYWNjZXNzaWJsZSB0byB1bnRydXN0ZWQKICogY29kZSBhbmQgaGVuY2Ugc2hvdWxkIG5vdCBiZSBhY2Nlc3NpYmxlIHRvIEphdmFTY3JpcHQgcnVuIGZyb20KICogdW50cnVzdGVkIGNvZGUuCiAqCiAqIEBhdXRob3IgQS4gU3VuZGFyYXJhamFuCiAqIEBzaW5jZSAxLjYKICovCm9iamVjdCBSaGlub1dyYXBGYWN0b3J5IDogV3JhcEZhY3RvcnkoKSB7CgogICAgcHJpdmF0ZSB2YWwgZmFjdG9yaWVzID0gaGFzaE1hcE9mPENsYXNzPCo+LCBKYXZhT2JqZWN0V3JhcEZhY3Rvcnk+KCkKCiAgICBvdmVycmlkZSBmdW4gd3JhcEFzSmF2YU9iamVjdCgKICAgICAgICBjeDogQ29udGV4dCwKICAgICAgICBzY29wZTogU2NyaXB0YWJsZT8sCiAgICAgICAgamF2YU9iamVjdDogQW55LAogICAgICAgIHN0YXRpY1R5cGU6IENsYXNzPCo+PwogICAgKTogU2NyaXB0YWJsZT8gewogICAgICAgIGlmICghUmhpbm9DbGFzc1NodXR0ZXIudmlzaWJsZVRvU2NyaXB0cyhqYXZhT2JqZWN0KSkgewogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgICByZXR1cm4gd3JhcE9yTnVsbChzY29wZSwgamF2YU9iamVjdCwgc3RhdGljVHlwZSkKICAgICAgICAgICAgPzogc3VwZXIud3JhcEFzSmF2YU9iamVjdChjeCwgc2NvcGUsIGphdmFPYmplY3QsIHN0YXRpY1R5cGUpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHdyYXBKYXZhQ2xhc3MoCiAgICAgICAgY3g6IENvbnRleHQsCiAgICAgICAgc2NvcGU6IFNjcmlwdGFibGUsCiAgICAgICAgamF2YUNsYXNzOiBDbGFzczwqPgogICAgKTogU2NyaXB0YWJsZSB7CiAgICAgICAgaWYgKCFSaGlub0NsYXNzU2h1dHRlci52aXNpYmxlVG9TY3JpcHRzKGphdmFDbGFzcykpIHsKICAgICAgICAgICAgQFN1cHByZXNzKCJERVBSRUNBVElPTiIpCiAgICAgICAgICAgIHZhbCBwa2cgPSBOYXRpdmVKYXZhUGFja2FnZShqYXZhQ2xhc3MubmFtZSwgbnVsbCkKICAgICAgICAgICAgU2NyaXB0UnVudGltZS5zZXRPYmplY3RQcm90b0FuZFBhcmVudChwa2csIHNjb3BlKQogICAgICAgICAgICByZXR1cm4gcGtnCiAgICAgICAgfQogICAgICAgIHJldHVybiBSaGlub0NsYXNzU2h1dHRlci53cmFwSmF2YUNsYXNzKHNjb3BlLCBqYXZhQ2xhc3MpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gd3JhcE9yTnVsbCgKICAgICAgICBzY29wZTogU2NyaXB0YWJsZT8sCiAgICAgICAgamF2YU9iamVjdDogQW55LAogICAgICAgIHN0YXRpY1R5cGU6IENsYXNzPCo+PwogICAgKTogU2NyaXB0YWJsZT8gewogICAgICAgIHJldHVybiBmYWN0b3JpZXNbamF2YU9iamVjdC5qYXZhQ2xhc3NdPy53cmFwKHNjb3BlLCBqYXZhT2JqZWN0LCBzdGF0aWNUeXBlKQogICAgfQoKICAgIGZ1biByZWdpc3RlcihjbGF6ejogQ2xhc3M8Kj4sIGZhY3Rvcnk6IEphdmFPYmplY3RXcmFwRmFjdG9yeSkgewogICAgICAgIGlmICghZmFjdG9yaWVzLmNvbnRhaW5zKGNsYXp6KSkgewogICAgICAgICAgICBmYWN0b3JpZXMucHV0KGNsYXp6LCBmYWN0b3J5KQogICAgICAgIH0KICAgIH0KCn0=
+/*
+ * Copyright (c) 2005, 2006, Oracle and/or its affiliates. All rights reserved.
+ * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
+ *
+ * This code is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU General Public License version 2 only, as
+ * published by the Free Software Foundation.  Oracle designates this
+ * particular file as subject to the "Classpath" exception as provided
+ * by Oracle in the LICENSE file that accompanied this code.
+ *
+ * This code is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
+ * version 2 for more details (a copy is included in the LICENSE file that
+ * accompanied this code).
+ *
+ * You should have received a copy of the GNU General Public License version
+ * 2 along with this work; if not, write to the Free Software Foundation,
+ * Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA.
+ *
+ * Please contact Oracle, 500 Oracle Parkway, Redwood Shores, CA 94065 USA
+ * or visit www.oracle.com if you need additional information or have any
+ * questions.
+ */
+package com.script.rhino
+
+import org.mozilla.javascript.Context
+import org.mozilla.javascript.NativeJavaPackage
+import org.mozilla.javascript.ScriptRuntime
+import org.mozilla.javascript.Scriptable
+import org.mozilla.javascript.WrapFactory
+
+/**
+ * This wrap factory is used for security reasons. JSR 223 script
+ * engine interface and JavaScript engine classes are run as bootstrap
+ * classes. For example, java.lang.Class.forName method (when called without
+ * class loader) uses caller's class loader. This may be exploited by script
+ * authors to access classes otherwise not accessible. For example,
+ * classes in sun.* namespace are normally not accessible to untrusted
+ * code and hence should not be accessible to JavaScript run from
+ * untrusted code.
+ *
+ * @author A. Sundararajan
+ * @since 1.6
+ */
+object RhinoWrapFactory : WrapFactory() {
+
+    private val factories = hashMapOf<Class<*>, JavaObjectWrapFactory>()
+
+    override fun wrapAsJavaObject(
+        cx: Context,
+        scope: Scriptable?,
+        javaObject: Any,
+        staticType: Class<*>?
+    ): Scriptable? {
+        if (!RhinoClassShutter.visibleToScripts(javaObject)) {
+            return null
+        }
+        return wrapOrNull(scope, javaObject, staticType)
+            ?: super.wrapAsJavaObject(cx, scope, javaObject, staticType)
+    }
+
+    override fun wrapJavaClass(
+        cx: Context,
+        scope: Scriptable,
+        javaClass: Class<*>
+    ): Scriptable {
+        if (!RhinoClassShutter.visibleToScripts(javaClass)) {
+            @Suppress("DEPRECATION")
+            val pkg = NativeJavaPackage(javaClass.name, null)
+            ScriptRuntime.setObjectProtoAndParent(pkg, scope)
+            return pkg
+        }
+        return RhinoClassShutter.wrapJavaClass(scope, javaClass)
+    }
+
+    private fun wrapOrNull(
+        scope: Scriptable?,
+        javaObject: Any,
+        staticType: Class<*>?
+    ): Scriptable? {
+        return factories[javaObject.javaClass]?.wrap(scope, javaObject, staticType)
+    }
+
+    fun register(clazz: Class<*>, factory: JavaObjectWrapFactory) {
+        if (!factories.contains(clazz)) {
+            factories.put(clazz, factory)
+        }
+    }
+
+}

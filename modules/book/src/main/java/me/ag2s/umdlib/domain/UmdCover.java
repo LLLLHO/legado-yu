@@ -1,1 +1,97 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi5kb21haW47CgoKaW1wb3J0IGphdmEuaW8uRmlsZTsKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb247CgppbXBvcnQgbWUuYWcycy51bWRsaWIudG9vbC5VbWRVdGlsczsKaW1wb3J0IG1lLmFnMnMudW1kbGliLnRvb2wuV3JhcE91dHB1dFN0cmVhbTsKCgovKioKICogVGhpcyBpcyB0aGUgY292ZXIgcGFydCBvZiB0aGUgVU1EIGZpbGUuCiAqIDxwPgogKiBOT1RJQ0U6IGlmIHRoZSAiY292ZXJEYXRhIiBpcyBlbXB0eSwgaXQgd2lsbCBiZSBza2lwcGVkIHdoZW4gYnVpbGRpbmcgVU1EIGZpbGUuCiAqIDwvUD4KICogVGhlcmUgYXJlIDMgd2F5cyB0byBsb2FkIHRoZSBpbWFnZSBkYXRhOgogKiA8b2w+CiAqICAgICA8bGk+bmV3IGNvbnN0cnVjdG9yIGZ1bmN0aW9uIG9mIFVtZENvdmVyLjwvbGk+CiAqICAgICA8bGk+dXNlIFVtZENvdmVyLmxvYWQgZnVuY3Rpb24uPC9saT4KICogICAgIDxsaT51c2UgVW1kQ292ZXIuaW5pdERlZmF1bHRDb3ZlciwgaXQgd2lsbCBnZW5lcmF0ZSBhIHNpbXBsZSBpbWFnZSB3aXRoIHRleHQuPC9saT4KICogPC9vbD4KICoKICogQGF1dGhvciBSYXkgTGlhbmcgKGxpYW5nZ3Vhbmh1aUBxcS5jb20pCiAqIDIwMDktMTItMjAKICovCnB1YmxpYyBjbGFzcyBVbWRDb3ZlciB7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgaW50IERFRkFVTFRfQ09WRVJfV0lEVEggPSAxMjA7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBpbnQgREVGQVVMVF9DT1ZFUl9IRUlHSFQgPSAxNjA7CgogICAgcHJpdmF0ZSBieXRlW10gY292ZXJEYXRhOwoKICAgIHB1YmxpYyBVbWRDb3ZlcigpIHsKICAgIH0KCiAgICBwdWJsaWMgVW1kQ292ZXIoYnl0ZVtdIGNvdmVyRGF0YSkgewogICAgICAgIHRoaXMuY292ZXJEYXRhID0gY292ZXJEYXRhOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIGxvYWQoRmlsZSBmKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHRoaXMuY292ZXJEYXRhID0gVW1kVXRpbHMucmVhZEZpbGUoZik7CiAgICB9CgogICAgcHVibGljIHZvaWQgbG9hZChTdHJpbmcgZmlsZU5hbWUpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgbG9hZChuZXcgRmlsZShmaWxlTmFtZSkpOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIGluaXREZWZhdWx0Q292ZXIoU3RyaW5nIHRpdGxlKSB0aHJvd3MgSU9FeGNlcHRpb24gewovLwkJQnVmZmVyZWRJbWFnZSBpbWcgPSBuZXcgQnVmZmVyZWRJbWFnZShERUZBVUxUX0NPVkVSX1dJRFRILCBERUZBVUxUX0NPVkVSX0hFSUdIVCwgQnVmZmVyZWRJbWFnZS5UWVBFX0lOVF9SR0IpOwovLwkJR3JhcGhpY3MgZyA9IGltZy5nZXRHcmFwaGljcygpOwovLwkJZy5zZXRDb2xvcihDb2xvci5CTEFDSyk7Ci8vCQlnLmZpbGxSZWN0KDAsIDAsIGltZy5nZXRXaWR0aCgpLCBpbWcuZ2V0SGVpZ2h0KCkpOwovLwkJZy5zZXRDb2xvcihDb2xvci5XSElURSk7Ci8vCQlnLnNldEZvbnQobmV3IEZvbnQoIu+/ve+/ve+/ve+/vSIsIEZvbnQuUExBSU4sIDEyKSk7Ci8vCi8vCQlGb250TWV0cmljcyBmbSA9IGcuZ2V0Rm9udE1ldHJpY3MoKTsKLy8JCWludCBhc2NlbnQgPSBmbS5nZXRBc2NlbnQoKTsKLy8JCWludCBkZXNjZW50ID0gZm0uZ2V0RGVzY2VudCgpOwovLwkJaW50IHN0cldpZHRoID0gZm0uc3RyaW5nV2lkdGgodGl0bGUpOwovLwkJaW50IHggPSAoaW1nLmdldFdpZHRoKCkgLSBzdHJXaWR0aCkgLyAyOwovLwkJaW50IHkgPSAoaW1nLmdldEhlaWdodCgpIC0gYXNjZW50IC0gZGVzY2VudCkgLyAyOwovLwkJZy5kcmF3U3RyaW5nKHRpdGxlLCB4LCB5KTsKLy8JCWcuZGlzcG9zZSgpOwovLwovLwkJQnl0ZUFycmF5T3V0cHV0U3RyZWFtIGJhb3MgPSBuZXcgQnl0ZUFycmF5T3V0cHV0U3RyZWFtKCk7Ci8vCi8vCQlKUEVHSW1hZ2VFbmNvZGVyIGVuY29kZXIgPSBKUEVHQ29kZWMuY3JlYXRlSlBFR0VuY29kZXIoYmFvcyk7Ci8vCQlKUEVHRW5jb2RlUGFyYW0gcGFyYW0gPSBlbmNvZGVyLmdldERlZmF1bHRKUEVHRW5jb2RlUGFyYW0oaW1nKTsKLy8JCXBhcmFtLnNldFF1YWxpdHkoMC41ZiwgZmFsc2UpOwovLwkJZW5jb2Rlci5zZXRKUEVHRW5jb2RlUGFyYW0ocGFyYW0pOwovLwkJZW5jb2Rlci5lbmNvZGUoaW1nKTsKLy8KLy8JCWNvdmVyRGF0YSA9IGJhb3MudG9CeXRlQXJyYXkoKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBidWlsZENvdmVyKFdyYXBPdXRwdXRTdHJlYW0gd29zKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGlmIChjb3ZlckRhdGEgPT0gbnVsbCB8fCBjb3ZlckRhdGEubGVuZ3RoID09IDApIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICB3b3Mud3JpdGVCeXRlcygnIycsIDB4ODIsIDAsIDB4MDEsIDB4MEEsIDB4MDEpOwogICAgICAgIGJ5dGVbXSByYiA9IFVtZFV0aWxzLmdlblJhbmRvbUJ5dGVzKDQpOwogICAgICAgIHdvcy53cml0ZUJ5dGVzKHJiKTsgLy9yYW5kb20gbnVtYmVycwogICAgICAgIHdvcy53cml0ZSgnJCcpOwogICAgICAgIHdvcy53cml0ZUJ5dGVzKHJiKTsgLy9yYW5kb20gbnVtYmVycwogICAgICAgIHdvcy53cml0ZUludChjb3ZlckRhdGEubGVuZ3RoICsgOSk7CiAgICAgICAgd29zLndyaXRlKGNvdmVyRGF0YSk7CiAgICB9CgogICAgcHVibGljIGJ5dGVbXSBnZXRDb3ZlckRhdGEoKSB7CiAgICAgICAgcmV0dXJuIGNvdmVyRGF0YTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRDb3ZlckRhdGEoYnl0ZVtdIGNvdmVyRGF0YSkgewogICAgICAgIHRoaXMuY292ZXJEYXRhID0gY292ZXJEYXRhOwogICAgfQoKfQo=
+package me.ag2s.umdlib.domain;
+
+
+import java.io.File;
+import java.io.IOException;
+
+import me.ag2s.umdlib.tool.UmdUtils;
+import me.ag2s.umdlib.tool.WrapOutputStream;
+
+
+/**
+ * This is the cover part of the UMD file.
+ * <p>
+ * NOTICE: if the "coverData" is empty, it will be skipped when building UMD file.
+ * </P>
+ * There are 3 ways to load the image data:
+ * <ol>
+ *     <li>new constructor function of UmdCover.</li>
+ *     <li>use UmdCover.load function.</li>
+ *     <li>use UmdCover.initDefaultCover, it will generate a simple image with text.</li>
+ * </ol>
+ *
+ * @author Ray Liang (liangguanhui@qq.com)
+ * 2009-12-20
+ */
+public class UmdCover {
+
+    private static final int DEFAULT_COVER_WIDTH = 120;
+    private static final int DEFAULT_COVER_HEIGHT = 160;
+
+    private byte[] coverData;
+
+    public UmdCover() {
+    }
+
+    public UmdCover(byte[] coverData) {
+        this.coverData = coverData;
+    }
+
+    public void load(File f) throws IOException {
+        this.coverData = UmdUtils.readFile(f);
+    }
+
+    public void load(String fileName) throws IOException {
+        load(new File(fileName));
+    }
+
+    public void initDefaultCover(String title) throws IOException {
+//		BufferedImage img = new BufferedImage(DEFAULT_COVER_WIDTH, DEFAULT_COVER_HEIGHT, BufferedImage.TYPE_INT_RGB);
+//		Graphics g = img.getGraphics();
+//		g.setColor(Color.BLACK);
+//		g.fillRect(0, 0, img.getWidth(), img.getHeight());
+//		g.setColor(Color.WHITE);
+//		g.setFont(new Font("����", Font.PLAIN, 12));
+//
+//		FontMetrics fm = g.getFontMetrics();
+//		int ascent = fm.getAscent();
+//		int descent = fm.getDescent();
+//		int strWidth = fm.stringWidth(title);
+//		int x = (img.getWidth() - strWidth) / 2;
+//		int y = (img.getHeight() - ascent - descent) / 2;
+//		g.drawString(title, x, y);
+//		g.dispose();
+//
+//		ByteArrayOutputStream baos = new ByteArrayOutputStream();
+//
+//		JPEGImageEncoder encoder = JPEGCodec.createJPEGEncoder(baos);
+//		JPEGEncodeParam param = encoder.getDefaultJPEGEncodeParam(img);
+//		param.setQuality(0.5f, false);
+//		encoder.setJPEGEncodeParam(param);
+//		encoder.encode(img);
+//
+//		coverData = baos.toByteArray();
+    }
+
+    public void buildCover(WrapOutputStream wos) throws IOException {
+        if (coverData == null || coverData.length == 0) {
+            return;
+        }
+        wos.writeBytes('#', 0x82, 0, 0x01, 0x0A, 0x01);
+        byte[] rb = UmdUtils.genRandomBytes(4);
+        wos.writeBytes(rb); //random numbers
+        wos.write('$');
+        wos.writeBytes(rb); //random numbers
+        wos.writeInt(coverData.length + 9);
+        wos.write(coverData);
+    }
+
+    public byte[] getCoverData() {
+        return coverData;
+    }
+
+    public void setCoverData(byte[] coverData) {
+        this.coverData = coverData;
+    }
+
+}

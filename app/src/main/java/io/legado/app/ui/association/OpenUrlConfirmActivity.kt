@@ -1,1 +1,25 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuU291cmNlVHlwZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5BY3Rpdml0eVRyYW5zbHVjZW5jZUJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2hvd0RpYWxvZ0ZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKCmNsYXNzIE9wZW5VcmxDb25maXJtQWN0aXZpdHkgOgogICAgQmFzZUFjdGl2aXR5PEFjdGl2aXR5VHJhbnNsdWNlbmNlQmluZGluZz4oKSB7CgogICAgb3ZlcnJpZGUgdmFsIGJpbmRpbmcgYnkgdmlld0JpbmRpbmcoQWN0aXZpdHlUcmFuc2x1Y2VuY2VCaW5kaW5nOjppbmZsYXRlKQoKICAgIG92ZXJyaWRlIGZ1biBvbkFjdGl2aXR5Q3JlYXRlZChzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoInVyaSIpPy5sZXQgewogICAgICAgICAgICB2YWwgbWltZVR5cGUgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoIm1pbWVUeXBlIikKICAgICAgICAgICAgdmFsIHNvdXJjZU9yaWdpbiA9IGludGVudC5nZXRTdHJpbmdFeHRyYSgic291cmNlT3JpZ2luIikKICAgICAgICAgICAgdmFsIHNvdXJjZU5hbWUgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoInNvdXJjZU5hbWUiKQogICAgICAgICAgICB2YWwgc291cmNlVHlwZSA9IGludGVudC5nZXRJbnRFeHRyYSgic291cmNlVHlwZSIsIFNvdXJjZVR5cGUuYm9vaykKICAgICAgICAgICAgc2hvd0RpYWxvZ0ZyYWdtZW50KE9wZW5VcmxDb25maXJtRGlhbG9nKGl0LCBtaW1lVHlwZSwgc291cmNlT3JpZ2luLCBzb3VyY2VOYW1lLCBzb3VyY2VUeXBlKSkKICAgICAgICB9ID86IGZpbmlzaCgpCiAgICB9Cgp9Cg==
+package io.legado.app.ui.association
+
+import android.os.Bundle
+import io.legado.app.base.BaseActivity
+import io.legado.app.constant.SourceType
+import io.legado.app.databinding.ActivityTranslucenceBinding
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+class OpenUrlConfirmActivity :
+    BaseActivity<ActivityTranslucenceBinding>() {
+
+    override val binding by viewBinding(ActivityTranslucenceBinding::inflate)
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        intent.getStringExtra("uri")?.let {
+            val mimeType = intent.getStringExtra("mimeType")
+            val sourceOrigin = intent.getStringExtra("sourceOrigin")
+            val sourceName = intent.getStringExtra("sourceName")
+            val sourceType = intent.getIntExtra("sourceType", SourceType.book)
+            showDialogFragment(OpenUrlConfirmDialog(it, mimeType, sourceOrigin, sourceName, sourceType))
+        } ?: finish()
+    }
+
+}

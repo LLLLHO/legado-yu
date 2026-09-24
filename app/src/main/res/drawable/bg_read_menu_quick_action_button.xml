@@ -1,1 +1,19 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJpcHBsZSB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICBhbmRyb2lkOmNvbG9yPSI/YXR0ci9jb2xvckNvbnRyb2xIaWdobGlnaHQiPgoKICAgIDxpdGVtIGFuZHJvaWQ6aWQ9IkBhbmRyb2lkOmlkL21hc2siPgogICAgICAgIDxzaGFwZSBhbmRyb2lkOnNoYXBlPSJyZWN0YW5nbGUiPgogICAgICAgICAgICA8Y29ybmVycyBhbmRyb2lkOnJhZGl1cz0iQGRpbWVuL3VpX2FjdGlvbl9yYWRpdXMiIC8+CiAgICAgICAgICAgIDxzb2xpZCBhbmRyb2lkOmNvbG9yPSJAYW5kcm9pZDpjb2xvci93aGl0ZSIgLz4KICAgICAgICA8L3NoYXBlPgogICAgPC9pdGVtPgoKICAgIDxpdGVtPgogICAgICAgIDxzaGFwZSBhbmRyb2lkOnNoYXBlPSJyZWN0YW5nbGUiPgogICAgICAgICAgICA8Y29ybmVycyBhbmRyb2lkOnJhZGl1cz0iQGRpbWVuL3VpX2FjdGlvbl9yYWRpdXMiIC8+CiAgICAgICAgICAgIDxzb2xpZCBhbmRyb2lkOmNvbG9yPSJAYW5kcm9pZDpjb2xvci90cmFuc3BhcmVudCIgLz4KICAgICAgICA8L3NoYXBlPgogICAgPC9pdGVtPgoKPC9yaXBwbGU+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="?attr/colorControlHighlight">
+
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/ui_action_radius" />
+            <solid android:color="@android:color/white" />
+        </shape>
+    </item>
+
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/ui_action_radius" />
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+
+</ripple>

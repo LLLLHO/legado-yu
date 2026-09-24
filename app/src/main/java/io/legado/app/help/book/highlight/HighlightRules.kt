@@ -1,1 +1,57 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5SZWFkQm9va0NvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRlci5SZWFkZXJBc3NldHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmRpcmVjdC5FcHViRGlyZWN0UmVzb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmRpcmVjdC5FcHViRGlyZWN0U2Vzc2lvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUubGF5b3V0LkVwdWJDb3JlTGF5b3V0Q29uZmlnCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5SW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKb2JqZWN0IEhpZ2hsaWdodFJ1bGVzIHsKICAgIGNvbnN0IHZhbCBCQUNLVVBfRElSID0gImhpZ2hsaWdodFJ1bGVzIgogICAgdmFsIHN0b3JlIGJ5IGxhenkgeyBIaWdobGlnaHRSdWxlU3RvcmUoRmlsZShhcHBDdHguZmlsZXNEaXIsIEJBQ0tVUF9ESVIpLCBSZWFkZXJBc3NldHMuc3RvcmUpIH0KCiAgICBmdW4gcGFsZXR0ZShjb25maWc6IEVwdWJDb3JlTGF5b3V0Q29uZmlnPyA9IG51bGwpID0gSGlnaGxpZ2h0U3R5bGUuUGFsZXR0ZSgKICAgICAgICB0ZXh0ID0gY3NzQ29sb3IoY29uZmlnPy50ZXh0UGFpbnQ/LmNvbG9yID86IFJlYWRCb29rQ29uZmlnLnRleHRDb2xvciksCiAgICAgICAgYWNjZW50ID0gY3NzQ29sb3IoUmVhZEJvb2tDb25maWcudGV4dEFjY2VudENvbG9yKSwKICAgICAgICBiYWNrZ3JvdW5kID0gY3NzQ29sb3IoY29uZmlnPy5iYWNrZ3JvdW5kQ29sb3IgPzogUmVhZEJvb2tDb25maWcuYmdNZWFuQ29sb3IpLAogICAgICAgIG5pZ2h0ID0gQXBwQ29uZmlnLmlzTmlnaHRUaGVtZQogICAgKQoKICAgIGZ1biBkZWNvcmF0ZShodG1sOiBTdHJpbmcsIGJvb2tVcmw6IFN0cmluZywgc3R5bGVkOiBCb29sZWFuLCBob3N0OiBTdHJpbmcsIGNvbmZpZzogRXB1YkNvcmVMYXlvdXRDb25maWcpOiBTdHJpbmcgPQogICAgICAgIEhpZ2hsaWdodERvY3VtZW50LmFwcGx5KGh0bWwsIHN0b3JlLmFjdGl2ZShib29rVXJsLCBzdHlsZWQpLCBwYWxldHRlKGNvbmZpZykpIHsgaWQgLT4KICAgICAgICAgICAgRXB1YkRpcmVjdFNlc3Npb24uYmFzZVVybCgiaGlnaGxpZ2h0LWFzc2V0LyIgKyBpZCwgaG9zdCkKICAgICAgICB9CgogICAgZnVuIGRlY29yYXRlVGVtcGxhdGUoaHRtbDogU3RyaW5nLCBib29rVXJsOiBTdHJpbmcsIGhvc3Q6IFN0cmluZyk6IFN0cmluZyA9CiAgICAgICAgSGlnaGxpZ2h0RG9jdW1lbnQuYXBwbHkoaHRtbCwgc3RvcmUuYWN0aXZlKGJvb2tVcmwsIGZhbHNlKSwgSGlnaGxpZ2h0U3R5bGUuUGFsZXR0ZSgKICAgICAgICAgICAgdGV4dCA9ICJ2YXIoLS1yZWFkZXItdGV4dC1jb2xvciwjMjIyKSIsIGFjY2VudCA9ICJ2YXIoLS1yZWFkZXItYWNjZW50LCM1NTUpIiwKICAgICAgICAgICAgYmFja2dyb3VuZCA9ICJ2YXIoLS1yZWFkZXItcGFnZS1iYWNrZ3JvdW5kLCNmZmYpIgogICAgICAgICkpIHsgaWQgLT4gRXB1YkRpcmVjdFNlc3Npb24uYmFzZVVybCgiaGlnaGxpZ2h0LWFzc2V0LyIgKyBpZCwgaG9zdCkgfQoKICAgIGZ1biByZXNvdXJjZShwYXRoOiBTdHJpbmcsIGhlYWRPbmx5OiBCb29sZWFuID0gZmFsc2UpOiBFcHViRGlyZWN0UmVzb3VyY2U/IHsKICAgICAgICBpZiAoIXBhdGguc3RhcnRzV2l0aCgiaGlnaGxpZ2h0LWFzc2V0LyIpKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBpZCA9IHBhdGgucmVtb3ZlUHJlZml4KCJoaWdobGlnaHQtYXNzZXQvIikKICAgICAgICB2YWwgZmlsZSA9IHN0b3JlLmFzc2V0RmlsZShpZCkgPzogcmV0dXJuIFJlYWRlckFzc2V0cy5yZXNvdXJjZSgKICAgICAgICAgICAgaW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRlci5SZWFkZXJBc3NldFJlZmVyZW5jZXMuVVJMX1BSRUZJWCArIGlkLCBoZWFkT25seSkKICAgICAgICB2YWwgcHJlZml4ID0gZmlsZS5pbnB1dFN0cmVhbSgpLnVzZSB7IGlucHV0IC0+CiAgICAgICAgICAgIHZhbCBieXRlcyA9IEJ5dGVBcnJheSgyNCkKICAgICAgICAgICAgdmFsIGNvdW50ID0gaW5wdXQucmVhZChieXRlcykKICAgICAgICAgICAgaWYgKGNvdW50ID4gMCkgYnl0ZXMuY29weU9mKGNvdW50KSBlbHNlIGJ5dGVBcnJheU9mKCkKICAgICAgICB9CiAgICAgICAgdmFsIG1pbWUgPSBIaWdobGlnaHRQYWNrYWdlUGFyc2VyLmltYWdlTWltZShwcmVmaXgpID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIEVwdWJEaXJlY3RSZXNvdXJjZSgKICAgICAgICAgICAgbWltZVR5cGUgPSBtaW1lLCBlbmNvZGluZyA9IG51bGwsIHN0YXR1c0NvZGUgPSAyMDAsIHJlYXNvblBocmFzZSA9ICJPSyIsCiAgICAgICAgICAgIGhlYWRlcnMgPSBtYXBPZigiQ29udGVudC1MZW5ndGgiIHRvIGZpbGUubGVuZ3RoKCkudG9TdHJpbmcoKSwgIkNhY2hlLUNvbnRyb2wiIHRvICJwcml2YXRlLCBtYXgtYWdlPTMxNTM2MDAwIiwKICAgICAgICAgICAgICAgICJBY2Nlc3MtQ29udHJvbC1BbGxvdy1PcmlnaW4iIHRvICIqIiksCiAgICAgICAgICAgIHN0cmVhbSA9IGlmIChoZWFkT25seSkgQnl0ZUFycmF5SW5wdXRTdHJlYW0oYnl0ZUFycmF5T2YoKSkgZWxzZSBmaWxlLmlucHV0U3RyZWFtKCkKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY3NzQ29sb3IodmFsdWU6IEludCk6IFN0cmluZyA9IFN0cmluZy5mb3JtYXQoTG9jYWxlLlJPT1QsICJyZ2JhKCVkLCVkLCVkLCUuM2YpIiwKICAgICAgICB2YWx1ZSB1c2hyIDE2IGFuZCAyNTUsIHZhbHVlIHVzaHIgOCBhbmQgMjU1LCB2YWx1ZSBhbmQgMjU1LCAodmFsdWUgdXNociAyNCBhbmQgMjU1KSAvIDI1NS4wKQp9Cg==
+package io.legado.app.help.book.highlight
+
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.ReadBookConfig
+import io.legado.app.help.reader.ReaderAssets
+import io.legado.app.model.localBook.epubcore.direct.EpubDirectResource
+import io.legado.app.model.localBook.epubcore.direct.EpubDirectSession
+import io.legado.app.model.localBook.epubcore.layout.EpubCoreLayoutConfig
+import splitties.init.appCtx
+import java.io.ByteArrayInputStream
+import java.io.File
+import java.util.Locale
+
+object HighlightRules {
+    const val BACKUP_DIR = "highlightRules"
+    val store by lazy { HighlightRuleStore(File(appCtx.filesDir, BACKUP_DIR), ReaderAssets.store) }
+
+    fun palette(config: EpubCoreLayoutConfig? = null) = HighlightStyle.Palette(
+        text = cssColor(config?.textPaint?.color ?: ReadBookConfig.textColor),
+        accent = cssColor(ReadBookConfig.textAccentColor),
+        background = cssColor(config?.backgroundColor ?: ReadBookConfig.bgMeanColor),
+        night = AppConfig.isNightTheme
+    )
+
+    fun decorate(html: String, bookUrl: String, styled: Boolean, host: String, config: EpubCoreLayoutConfig): String =
+        HighlightDocument.apply(html, store.active(bookUrl, styled), palette(config)) { id ->
+            EpubDirectSession.baseUrl("highlight-asset/" + id, host)
+        }
+
+    fun decorateTemplate(html: String, bookUrl: String, host: String): String =
+        HighlightDocument.apply(html, store.active(bookUrl, false), HighlightStyle.Palette(
+            text = "var(--reader-text-color,#222)", accent = "var(--reader-accent,#555)",
+            background = "var(--reader-page-background,#fff)"
+        )) { id -> EpubDirectSession.baseUrl("highlight-asset/" + id, host) }
+
+    fun resource(path: String, headOnly: Boolean = false): EpubDirectResource? {
+        if (!path.startsWith("highlight-asset/")) return null
+        val id = path.removePrefix("highlight-asset/")
+        val file = store.assetFile(id) ?: return ReaderAssets.resource(
+            io.legado.app.help.reader.ReaderAssetReferences.URL_PREFIX + id, headOnly)
+        val prefix = file.inputStream().use { input ->
+            val bytes = ByteArray(24)
+            val count = input.read(bytes)
+            if (count > 0) bytes.copyOf(count) else byteArrayOf()
+        }
+        val mime = HighlightPackageParser.imageMime(prefix) ?: return null
+        return EpubDirectResource(
+            mimeType = mime, encoding = null, statusCode = 200, reasonPhrase = "OK",
+            headers = mapOf("Content-Length" to file.length().toString(), "Cache-Control" to "private, max-age=31536000",
+                "Access-Control-Allow-Origin" to "*"),
+            stream = if (headOnly) ByteArrayInputStream(byteArrayOf()) else file.inputStream()
+        )
+    }
+
+    private fun cssColor(value: Int): String = String.format(Locale.ROOT, "rgba(%d,%d,%d,%.3f)",
+        value ushr 16 and 255, value ushr 8 and 255, value and 255, (value ushr 24 and 255) / 255.0)
+}

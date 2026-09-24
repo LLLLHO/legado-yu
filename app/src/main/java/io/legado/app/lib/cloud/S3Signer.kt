@@ -1,1 +1,123 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZAoKaW1wb3J0IG9raHR0cDMuSHR0cFVybAppbXBvcnQgb2todHRwMy5SZXF1ZXN0CmltcG9ydCBva2lvLkJ1ZmZlcgppbXBvcnQgamF2YS5uZXQuVVJMRW5jb2RlcgppbXBvcnQgamF2YS5zZWN1cml0eS5NZXNzYWdlRGlnZXN0CmltcG9ydCBqYXZhLnRpbWUuSW5zdGFudAppbXBvcnQgamF2YS50aW1lLlpvbmVPZmZzZXQKaW1wb3J0IGphdmEudGltZS5mb3JtYXQuRGF0ZVRpbWVGb3JtYXR0ZXIKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKaW1wb3J0IGphdmF4LmNyeXB0by5NYWMKaW1wb3J0IGphdmF4LmNyeXB0by5zcGVjLlNlY3JldEtleVNwZWMKCm9iamVjdCBTM1NpZ25lciB7CgogICAgcHJpdmF0ZSB2YWwgZGF0ZVRpbWVGb3JtYXR0ZXIgPSBEYXRlVGltZUZvcm1hdHRlcgogICAgICAgIC5vZlBhdHRlcm4oInl5eXlNTWRkJ1QnSEhtbXNzJ1onIiwgTG9jYWxlLlJPT1QpCiAgICAgICAgLndpdGhab25lKFpvbmVPZmZzZXQuVVRDKQogICAgcHJpdmF0ZSB2YWwgZGF0ZUZvcm1hdHRlciA9IERhdGVUaW1lRm9ybWF0dGVyCiAgICAgICAgLm9mUGF0dGVybigieXl5eU1NZGQiLCBMb2NhbGUuUk9PVCkKICAgICAgICAud2l0aFpvbmUoWm9uZU9mZnNldC5VVEMpCgogICAgZnVuIHNpZ24oYnVpbGRlcjogUmVxdWVzdC5CdWlsZGVyLCBjb25maWc6IFMzQ29uZmlnLCBtZXRob2Q6IFN0cmluZywgdXJsOiBIdHRwVXJsLCBwYXlsb2FkSGFzaDogU3RyaW5nKSB7CiAgICAgICAgdmFsIG5vdyA9IEluc3RhbnQubm93KCkKICAgICAgICB2YWwgYW16RGF0ZSA9IGRhdGVUaW1lRm9ybWF0dGVyLmZvcm1hdChub3cpCiAgICAgICAgdmFsIGRhdGUgPSBkYXRlRm9ybWF0dGVyLmZvcm1hdChub3cpCiAgICAgICAgdmFsIGhvc3QgPSB1cmwuaG9zdCArIHdoZW4gewogICAgICAgICAgICB1cmwucG9ydCA9PSA4MCAmJiB1cmwuc2NoZW1lID09ICJodHRwIiAtPiAiIgogICAgICAgICAgICB1cmwucG9ydCA9PSA0NDMgJiYgdXJsLnNjaGVtZSA9PSAiaHR0cHMiIC0+ICIiCiAgICAgICAgICAgIGVsc2UgLT4gIjoke3VybC5wb3J0fSIKICAgICAgICB9CiAgICAgICAgdmFsIHRva2VuID0gY29uZmlnLnNlc3Npb25Ub2tlbj8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICB2YWwgaGVhZGVyTWFwID0gbGlua2VkTWFwT2YoCiAgICAgICAgICAgICJob3N0IiB0byBob3N0LAogICAgICAgICAgICAieC1hbXotY29udGVudC1zaGEyNTYiIHRvIHBheWxvYWRIYXNoLAogICAgICAgICAgICAieC1hbXotZGF0ZSIgdG8gYW16RGF0ZQogICAgICAgICkKICAgICAgICB0b2tlbj8ubGV0IHsgaGVhZGVyTWFwWyJ4LWFtei1zZWN1cml0eS10b2tlbiJdID0gaXQgfQogICAgICAgIHZhbCBzaWduZWRIZWFkZXJzID0gaGVhZGVyTWFwLmtleXMuam9pblRvU3RyaW5nKCI7IikKICAgICAgICB2YWwgY2Fub25pY2FsSGVhZGVycyA9IGhlYWRlck1hcC5lbnRyaWVzLmpvaW5Ub1N0cmluZygiIikgeyAiJHtpdC5rZXl9OiR7aXQudmFsdWUudHJpbSgpfVxuIiB9CiAgICAgICAgdmFsIGNhbm9uaWNhbFJlcXVlc3QgPSBsaXN0T2YoCiAgICAgICAgICAgIG1ldGhvZC51cHBlcmNhc2UoTG9jYWxlLlJPT1QpLAogICAgICAgICAgICBjYW5vbmljYWxVcmkodXJsKSwKICAgICAgICAgICAgY2Fub25pY2FsUXVlcnkodXJsKSwKICAgICAgICAgICAgY2Fub25pY2FsSGVhZGVycywKICAgICAgICAgICAgc2lnbmVkSGVhZGVycywKICAgICAgICAgICAgcGF5bG9hZEhhc2gKICAgICAgICApLmpvaW5Ub1N0cmluZygiXG4iKQogICAgICAgIHZhbCBjcmVkZW50aWFsU2NvcGUgPSAiJGRhdGUvJHtjb25maWcubm9ybWFsaXplZFJlZ2lvbn0vczMvYXdzNF9yZXF1ZXN0IgogICAgICAgIHZhbCBzdHJpbmdUb1NpZ24gPSBsaXN0T2YoCiAgICAgICAgICAgICJBV1M0LUhNQUMtU0hBMjU2IiwKICAgICAgICAgICAgYW16RGF0ZSwKICAgICAgICAgICAgY3JlZGVudGlhbFNjb3BlLAogICAgICAgICAgICBzaGEyNTZIZXgoY2Fub25pY2FsUmVxdWVzdC50b0J5dGVBcnJheSgpKQogICAgICAgICkuam9pblRvU3RyaW5nKCJcbiIpCiAgICAgICAgdmFsIHNpZ25hdHVyZSA9IGhtYWNTaGEyNTZIZXgoc2lnbmluZ0tleShjb25maWcuc2VjcmV0S2V5LCBkYXRlLCBjb25maWcubm9ybWFsaXplZFJlZ2lvbiksIHN0cmluZ1RvU2lnbikKICAgICAgICB2YWwgYXV0aG9yaXphdGlvbiA9ICJBV1M0LUhNQUMtU0hBMjU2IENyZWRlbnRpYWw9JHtjb25maWcuYWNjZXNzS2V5fS8kY3JlZGVudGlhbFNjb3BlLCBTaWduZWRIZWFkZXJzPSRzaWduZWRIZWFkZXJzLCBTaWduYXR1cmU9JHNpZ25hdHVyZSIKICAgICAgICBoZWFkZXJNYXAuZm9yRWFjaCB7IChuYW1lLCB2YWx1ZSkgLT4gYnVpbGRlci5oZWFkZXIobmFtZSwgdmFsdWUpIH0KICAgICAgICBidWlsZGVyLmhlYWRlcigiQXV0aG9yaXphdGlvbiIsIGF1dGhvcml6YXRpb24pCiAgICB9CgogICAgZnVuIHBheWxvYWRIYXNoKHJlcXVlc3Q6IFJlcXVlc3QpOiBTdHJpbmcgewogICAgICAgIHZhbCBib2R5ID0gcmVxdWVzdC5ib2R5ID86IHJldHVybiBzaGEyNTZIZXgoQnl0ZUFycmF5KDApKQogICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBidWZmZXIgPSBCdWZmZXIoKQogICAgICAgICAgICBib2R5LndyaXRlVG8oYnVmZmVyKQogICAgICAgICAgICBzaGEyNTZIZXgoYnVmZmVyLnJlYWRCeXRlQXJyYXkoKSkKICAgICAgICB9LmdldE9yRWxzZSB7CiAgICAgICAgICAgICJVTlNJR05FRC1QQVlMT0FEIgogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2hhMjU2SGV4KGJ5dGVzOiBCeXRlQXJyYXkpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBNZXNzYWdlRGlnZXN0LmdldEluc3RhbmNlKCJTSEEtMjU2IikKICAgICAgICAgICAgLmRpZ2VzdChieXRlcykKICAgICAgICAgICAgLmpvaW5Ub1N0cmluZygiIikgeyAiJTAyeCIuZm9ybWF0KGl0KSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2Fub25pY2FsVXJpKHVybDogSHR0cFVybCk6IFN0cmluZyB7CiAgICAgICAgdmFsIHBhdGggPSB1cmwuZW5jb2RlZFBhdGgKICAgICAgICByZXR1cm4gaWYgKHBhdGguaXNCbGFuaygpKSAiLyIgZWxzZSBwYXRoCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2Fub25pY2FsUXVlcnkodXJsOiBIdHRwVXJsKTogU3RyaW5nIHsKICAgICAgICB2YWwgcGFyYW1zID0gbXV0YWJsZUxpc3RPZjxQYWlyPFN0cmluZywgU3RyaW5nPj4oKQogICAgICAgIGZvciAoaSBpbiAwIHVudGlsIHVybC5xdWVyeVNpemUpIHsKICAgICAgICAgICAgcGFyYW1zICs9IHVybC5xdWVyeVBhcmFtZXRlck5hbWUoaSkuZW5jb2RlQXdzUXVlcnkoKSB0byAodXJsLnF1ZXJ5UGFyYW1ldGVyVmFsdWUoaSkgPzogIiIpLmVuY29kZUF3c1F1ZXJ5KCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHBhcmFtcy5zb3J0ZWRXaXRoKGNvbXBhcmVCeTxQYWlyPFN0cmluZywgU3RyaW5nPj4geyBpdC5maXJzdCB9LnRoZW5CeSB7IGl0LnNlY29uZCB9KQogICAgICAgICAgICAuam9pblRvU3RyaW5nKCImIikgeyAiJHtpdC5maXJzdH09JHtpdC5zZWNvbmR9IiB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2lnbmluZ0tleShzZWNyZXRLZXk6IFN0cmluZywgZGF0ZTogU3RyaW5nLCByZWdpb246IFN0cmluZyk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIGtEYXRlID0gaG1hY1NoYTI1NigoIkFXUzQkc2VjcmV0S2V5IikudG9CeXRlQXJyYXkoKSwgZGF0ZSkKICAgICAgICB2YWwga1JlZ2lvbiA9IGhtYWNTaGEyNTYoa0RhdGUsIHJlZ2lvbikKICAgICAgICB2YWwga1NlcnZpY2UgPSBobWFjU2hhMjU2KGtSZWdpb24sICJzMyIpCiAgICAgICAgcmV0dXJuIGhtYWNTaGEyNTYoa1NlcnZpY2UsICJhd3M0X3JlcXVlc3QiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGhtYWNTaGEyNTYoa2V5OiBCeXRlQXJyYXksIGRhdGE6IFN0cmluZyk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIG1hYyA9IE1hYy5nZXRJbnN0YW5jZSgiSG1hY1NIQTI1NiIpCiAgICAgICAgbWFjLmluaXQoU2VjcmV0S2V5U3BlYyhrZXksICJIbWFjU0hBMjU2IikpCiAgICAgICAgcmV0dXJuIG1hYy5kb0ZpbmFsKGRhdGEudG9CeXRlQXJyYXkoKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBobWFjU2hhMjU2SGV4KGtleTogQnl0ZUFycmF5LCBkYXRhOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBobWFjU2hhMjU2KGtleSwgZGF0YSkuam9pblRvU3RyaW5nKCIiKSB7ICIlMDJ4Ii5mb3JtYXQoaXQpIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBTdHJpbmcuZW5jb2RlQXdzUGF0aCgpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBVUkxFbmNvZGVyLmVuY29kZSh0aGlzLCAiVVRGLTgiKQogICAgICAgICAgICAucmVwbGFjZSgiKyIsICIlMjAiKQogICAgICAgICAgICAucmVwbGFjZSgiJTdFIiwgIn4iKQogICAgfQoKICAgIHByaXZhdGUgZnVuIFN0cmluZy5lbmNvZGVBd3NRdWVyeSgpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBVUkxFbmNvZGVyLmVuY29kZSh0aGlzLCAiVVRGLTgiKQogICAgICAgICAgICAucmVwbGFjZSgiKyIsICIlMjAiKQogICAgICAgICAgICAucmVwbGFjZSgiJTdFIiwgIn4iKQogICAgfQp9Cgo=
+package io.legado.app.lib.cloud
+
+import okhttp3.HttpUrl
+import okhttp3.Request
+import okio.Buffer
+import java.net.URLEncoder
+import java.security.MessageDigest
+import java.time.Instant
+import java.time.ZoneOffset
+import java.time.format.DateTimeFormatter
+import java.util.Locale
+import javax.crypto.Mac
+import javax.crypto.spec.SecretKeySpec
+
+object S3Signer {
+
+    private val dateTimeFormatter = DateTimeFormatter
+        .ofPattern("yyyyMMdd'T'HHmmss'Z'", Locale.ROOT)
+        .withZone(ZoneOffset.UTC)
+    private val dateFormatter = DateTimeFormatter
+        .ofPattern("yyyyMMdd", Locale.ROOT)
+        .withZone(ZoneOffset.UTC)
+
+    fun sign(builder: Request.Builder, config: S3Config, method: String, url: HttpUrl, payloadHash: String) {
+        val now = Instant.now()
+        val amzDate = dateTimeFormatter.format(now)
+        val date = dateFormatter.format(now)
+        val host = url.host + when {
+            url.port == 80 && url.scheme == "http" -> ""
+            url.port == 443 && url.scheme == "https" -> ""
+            else -> ":${url.port}"
+        }
+        val token = config.sessionToken?.takeIf { it.isNotBlank() }
+        val headerMap = linkedMapOf(
+            "host" to host,
+            "x-amz-content-sha256" to payloadHash,
+            "x-amz-date" to amzDate
+        )
+        token?.let { headerMap["x-amz-security-token"] = it }
+        val signedHeaders = headerMap.keys.joinToString(";")
+        val canonicalHeaders = headerMap.entries.joinToString("") { "${it.key}:${it.value.trim()}\n" }
+        val canonicalRequest = listOf(
+            method.uppercase(Locale.ROOT),
+            canonicalUri(url),
+            canonicalQuery(url),
+            canonicalHeaders,
+            signedHeaders,
+            payloadHash
+        ).joinToString("\n")
+        val credentialScope = "$date/${config.normalizedRegion}/s3/aws4_request"
+        val stringToSign = listOf(
+            "AWS4-HMAC-SHA256",
+            amzDate,
+            credentialScope,
+            sha256Hex(canonicalRequest.toByteArray())
+        ).joinToString("\n")
+        val signature = hmacSha256Hex(signingKey(config.secretKey, date, config.normalizedRegion), stringToSign)
+        val authorization = "AWS4-HMAC-SHA256 Credential=${config.accessKey}/$credentialScope, SignedHeaders=$signedHeaders, Signature=$signature"
+        headerMap.forEach { (name, value) -> builder.header(name, value) }
+        builder.header("Authorization", authorization)
+    }
+
+    fun payloadHash(request: Request): String {
+        val body = request.body ?: return sha256Hex(ByteArray(0))
+        return runCatching {
+            val buffer = Buffer()
+            body.writeTo(buffer)
+            sha256Hex(buffer.readByteArray())
+        }.getOrElse {
+            "UNSIGNED-PAYLOAD"
+        }
+    }
+
+    fun sha256Hex(bytes: ByteArray): String {
+        return MessageDigest.getInstance("SHA-256")
+            .digest(bytes)
+            .joinToString("") { "%02x".format(it) }
+    }
+
+    private fun canonicalUri(url: HttpUrl): String {
+        val path = url.encodedPath
+        return if (path.isBlank()) "/" else path
+    }
+
+    private fun canonicalQuery(url: HttpUrl): String {
+        val params = mutableListOf<Pair<String, String>>()
+        for (i in 0 until url.querySize) {
+            params += url.queryParameterName(i).encodeAwsQuery() to (url.queryParameterValue(i) ?: "").encodeAwsQuery()
+        }
+        return params.sortedWith(compareBy<Pair<String, String>> { it.first }.thenBy { it.second })
+            .joinToString("&") { "${it.first}=${it.second}" }
+    }
+
+    private fun signingKey(secretKey: String, date: String, region: String): ByteArray {
+        val kDate = hmacSha256(("AWS4$secretKey").toByteArray(), date)
+        val kRegion = hmacSha256(kDate, region)
+        val kService = hmacSha256(kRegion, "s3")
+        return hmacSha256(kService, "aws4_request")
+    }
+
+    private fun hmacSha256(key: ByteArray, data: String): ByteArray {
+        val mac = Mac.getInstance("HmacSHA256")
+        mac.init(SecretKeySpec(key, "HmacSHA256"))
+        return mac.doFinal(data.toByteArray())
+    }
+
+    private fun hmacSha256Hex(key: ByteArray, data: String): String {
+        return hmacSha256(key, data).joinToString("") { "%02x".format(it) }
+    }
+
+    private fun String.encodeAwsPath(): String {
+        return URLEncoder.encode(this, "UTF-8")
+            .replace("+", "%20")
+            .replace("%7E", "~")
+    }
+
+    private fun String.encodeAwsQuery(): String {
+        return URLEncoder.encode(this, "UTF-8")
+            .replace("+", "%20")
+            .replace("%7E", "~")
+    }
+}
+

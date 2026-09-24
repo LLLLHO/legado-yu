@@ -1,1 +1,25 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZQoKLyoqIEtlZXBzIGFuIG9wdGlvbmFsIEVQVUIgcnVsZSBmcm9tIHBvaXNvbmluZyBpdHMgb3duaW5nIGNsYXNzIGR1cmluZyBpbml0aWFsaXphdGlvbi4gKi8KaW50ZXJuYWwgb2JqZWN0IEVwdWJSZWdleCB7CgogICAgZnVuIGNvbXBpbGUocGF0dGVybjogU3RyaW5nKTogUmVnZXggewogICAgICAgIHJldHVybiBjb21waWxlKHBhdHRlcm4sIGVtcHR5U2V0KCkpCiAgICB9CgogICAgZnVuIGNvbXBpbGUocGF0dGVybjogU3RyaW5nLCBvcHRpb246IFJlZ2V4T3B0aW9uKTogUmVnZXggewogICAgICAgIHJldHVybiBjb21waWxlKHBhdHRlcm4sIHNldE9mKG9wdGlvbikpCiAgICB9CgogICAgZnVuIGNvbXBpbGUocGF0dGVybjogU3RyaW5nLCBvcHRpb25zOiBTZXQ8UmVnZXhPcHRpb24+KTogUmVnZXggewogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICBSZWdleChwYXR0ZXJuLCBvcHRpb25zKQogICAgICAgIH0gY2F0Y2ggKF86IExpbmthZ2VFcnJvcikgewogICAgICAgICAgICBuZXZlck1hdGNoKCkKICAgICAgICB9IGNhdGNoIChfOiBSdW50aW1lRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIG5ldmVyTWF0Y2goKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBuZXZlck1hdGNoKCk6IFJlZ2V4ID0gUmVnZXgoImFcXEEiKQp9Cg==
+package io.legado.app.model.localBook.epubcore
+
+/** Keeps an optional EPUB rule from poisoning its owning class during initialization. */
+internal object EpubRegex {
+
+    fun compile(pattern: String): Regex {
+        return compile(pattern, emptySet())
+    }
+
+    fun compile(pattern: String, option: RegexOption): Regex {
+        return compile(pattern, setOf(option))
+    }
+
+    fun compile(pattern: String, options: Set<RegexOption>): Regex {
+        return try {
+            Regex(pattern, options)
+        } catch (_: LinkageError) {
+            neverMatch()
+        } catch (_: RuntimeException) {
+            neverMatch()
+        }
+    }
+
+    private fun neverMatch(): Regex = Regex("a\\A")
+}

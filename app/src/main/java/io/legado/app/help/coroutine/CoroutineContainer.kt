@@ -1,1 +1,15 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29yb3V0aW5lCgppbnRlcm5hbCBpbnRlcmZhY2UgQ29yb3V0aW5lQ29udGFpbmVyIHsKCiAgICBmdW4gYWRkKGNvcm91dGluZTogQ29yb3V0aW5lPCo+KTogQm9vbGVhbgoKICAgIGZ1biBhZGRBbGwodmFyYXJnIGNvcm91dGluZXM6IENvcm91dGluZTwqPik6IEJvb2xlYW4KCiAgICBmdW4gcmVtb3ZlKGNvcm91dGluZTogQ29yb3V0aW5lPCo+KTogQm9vbGVhbgoKICAgIGZ1biBkZWxldGUoY29yb3V0aW5lOiBDb3JvdXRpbmU8Kj4pOiBCb29sZWFuCgogICAgZnVuIGNsZWFyKCkKCn0K
+package io.legado.app.help.coroutine
+
+internal interface CoroutineContainer {
+
+    fun add(coroutine: Coroutine<*>): Boolean
+
+    fun addAll(vararg coroutines: Coroutine<*>): Boolean
+
+    fun remove(coroutine: Coroutine<*>): Boolean
+
+    fun delete(coroutine: Coroutine<*>): Boolean
+
+    fun clear()
+
+}

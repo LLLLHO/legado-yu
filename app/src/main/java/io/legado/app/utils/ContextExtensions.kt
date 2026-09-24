@@ -1,1 +1,499 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIsICJVbnVzZWRSZWNlaXZlclBhcmFtZXRlciIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmFwcC5BY3Rpdml0eQppbXBvcnQgYW5kcm9pZC5hcHAuUGVuZGluZ0ludGVudAppbXBvcnQgYW5kcm9pZC5hcHAuUGVuZGluZ0ludGVudC5GTEFHX01VVEFCTEUKaW1wb3J0IGFuZHJvaWQuYXBwLlBlbmRpbmdJbnRlbnQuRkxBR19VUERBVEVfQ1VSUkVOVAppbXBvcnQgYW5kcm9pZC5hcHAuUGVuZGluZ0ludGVudC5nZXRBY3Rpdml0eQppbXBvcnQgYW5kcm9pZC5hcHAuUGVuZGluZ0ludGVudC5nZXRCcm9hZGNhc3QKaW1wb3J0IGFuZHJvaWQuYXBwLlBlbmRpbmdJbnRlbnQuZ2V0U2VydmljZQppbXBvcnQgYW5kcm9pZC5hcHAuU2VydmljZQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkJyb2FkY2FzdFJlY2VpdmVyCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ2xpcERhdGEKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50RmlsdGVyCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuU2hhcmVkUHJlZmVyZW5jZXMKaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5BcHBsaWNhdGlvbkluZm8KaW1wb3J0IGFuZHJvaWQuY29udGVudC5wbS5QYWNrYWdlTWFuYWdlcgppbXBvcnQgYW5kcm9pZC5jb250ZW50LnJlcy5Db2xvclN0YXRlTGlzdAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnJlcy5Db25maWd1cmF0aW9uCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5EcmF3YWJsZQppbXBvcnQgYW5kcm9pZC5uZXQuQ29ubmVjdGl2aXR5TWFuYWdlcgppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkLm9zLkJhdHRlcnlNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLm9zLlByb2Nlc3MKaW1wb3J0IGFuZHJvaWQucHJvdmlkZXIuU2V0dGluZ3MKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uQ29sb3JSZXMKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uRHJhd2FibGVSZXMKaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5Db250ZXh0Q29tcGF0CmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuRmlsZVByb3ZpZGVyCmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuZWRpdAppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlTWFuYWdlcgppbXBvcnQgY29tLmdvb2dsZS56eGluZy5xcmNvZGUuZGVjb2Rlci5FcnJvckNvcnJlY3Rpb25MZXZlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcENvbnN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLkludGVudEhlbHAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmlzQXVkaW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmlzSW1hZ2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmlzTG9jYWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmlzVmlkZW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2suYXVkaW8uQXVkaW9QbGF5QWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkudmlkZW8uVmlkZW9QbGF5ZXJBY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLm1hbmdhLlJlYWRNYW5nYUFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5SZWFkQm9va0FjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLm1haW4uTWFpbkFjdGl2aXR5CmltcG9ydCBzcGxpdHRpZXMuc3lzdGVtc2VydmljZXMuY2xpcGJvYXJkTWFuYWdlcgppbXBvcnQgc3BsaXR0aWVzLnN5c3RlbXNlcnZpY2VzLmNvbm5lY3Rpdml0eU1hbmFnZXIKaW1wb3J0IHNwbGl0dGllcy5zeXN0ZW1zZXJ2aWNlcy51aU1vZGVNYW5hZ2VyCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbQppbXBvcnQga290bGluLnN5c3RlbS5leGl0UHJvY2VzcwoKaW5saW5lIGZ1biA8cmVpZmllZCBBIDogQWN0aXZpdHk+IENvbnRleHQuc3RhcnRBY3Rpdml0eShjb25maWdJbnRlbnQ6IEludGVudC4oKSAtPiBVbml0ID0ge30pIHsKICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQodGhpcywgQTo6Y2xhc3MuamF2YSkKICAgIGludGVudC5hZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSykKICAgIGludGVudC5hcHBseShjb25maWdJbnRlbnQpCiAgICBzdGFydEFjdGl2aXR5KGludGVudCkKfQoKZnVuIENvbnRleHQuc3RhcnRBY3Rpdml0eUZvckJvb2soCiAgICBib29rOiBCb29rLAogICAgY29uZmlnSW50ZW50OiBJbnRlbnQuKCkgLT4gVW5pdCA9IHt9LAopIHsKICAgIHZhbCBjbHMgPSB3aGVuIHsKICAgICAgICBib29rLmlzVmlkZW8gLT4gVmlkZW9QbGF5ZXJBY3Rpdml0eTo6Y2xhc3MuamF2YQogICAgICAgIGJvb2suaXNBdWRpbyAtPiBBdWRpb1BsYXlBY3Rpdml0eTo6Y2xhc3MuamF2YQogICAgICAgICFib29rLmlzTG9jYWwgJiYgYm9vay5pc0ltYWdlICYmIEFwcENvbmZpZy5zaG93TWFuZ2FVaSAtPiBSZWFkTWFuZ2FBY3Rpdml0eTo6Y2xhc3MuamF2YQogICAgICAgIGVsc2UgLT4gUmVhZEJvb2tBY3Rpdml0eTo6Y2xhc3MuamF2YQogICAgfQogICAgdmFsIGludGVudCA9IEludGVudCh0aGlzLCBjbHMpCiAgICBpbnRlbnQuYWRkRmxhZ3MoSW50ZW50LkZMQUdfQUNUSVZJVFlfTkVXX1RBU0spCiAgICBpbnRlbnQucHV0RXh0cmEoImJvb2tVcmwiLCBib29rLmJvb2tVcmwpCiAgICBpbnRlbnQuYXBwbHkoY29uZmlnSW50ZW50KQogICAgc3RhcnRBY3Rpdml0eShpbnRlbnQpCn0KCmZ1biBDb250ZXh0Lm9wZW5Cb29rc2hlbGYoKSB7CiAgICBNYWluQWN0aXZpdHkub3BlbkJvb2tzaGVsZih0aGlzKQp9CgoKaW5saW5lIGZ1biA8cmVpZmllZCBUIDogU2VydmljZT4gQ29udGV4dC5zdGFydFNlcnZpY2UoY29uZmlnSW50ZW50OiBJbnRlbnQuKCkgLT4gVW5pdCA9IHt9KSB7CiAgICBzdGFydFNlcnZpY2UoSW50ZW50KHRoaXMsIFQ6OmNsYXNzLmphdmEpLmFwcGx5KGNvbmZpZ0ludGVudCkpCn0KCmlubGluZSBmdW4gPHJlaWZpZWQgVCA6IFNlcnZpY2U+IENvbnRleHQuc3RvcFNlcnZpY2UoKSB7CiAgICBzdG9wU2VydmljZShJbnRlbnQodGhpcywgVDo6Y2xhc3MuamF2YSkpCn0KCkBTdXBwcmVzc0xpbnQoIlVuc3BlY2lmaWVkSW1tdXRhYmxlRmxhZyIpCmlubGluZSBmdW4gPHJlaWZpZWQgVCA6IFNlcnZpY2U+IENvbnRleHQuc2VydmljZVBlbmRpbmdJbnRlbnQoCiAgICBhY3Rpb246IFN0cmluZywKICAgIHJlcXVlc3RDb2RlOiBJbnQgPSAwLAogICAgY29uZmlnSW50ZW50OiBJbnRlbnQuKCkgLT4gVW5pdCA9IHt9LAopOiBQZW5kaW5nSW50ZW50PyB7CiAgICB2YWwgaW50ZW50ID0gSW50ZW50KHRoaXMsIFQ6OmNsYXNzLmphdmEpCiAgICBpbnRlbnQuYWN0aW9uID0gYWN0aW9uCiAgICBjb25maWdJbnRlbnQuaW52b2tlKGludGVudCkKICAgIHZhbCBmbGFncyA9IGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5TKSB7CiAgICAgICAgRkxBR19VUERBVEVfQ1VSUkVOVCBvciBGTEFHX01VVEFCTEUKICAgIH0gZWxzZSB7CiAgICAgICAgRkxBR19VUERBVEVfQ1VSUkVOVAogICAgfQogICAgcmV0dXJuIGdldFNlcnZpY2UodGhpcywgcmVxdWVzdENvZGUsIGludGVudCwgZmxhZ3MpCn0KCkBTdXBwcmVzc0xpbnQoIlVuc3BlY2lmaWVkSW1tdXRhYmxlRmxhZyIpCmZ1biBDb250ZXh0LmFjdGl2aXR5UGVuZGluZ0ludGVudCgKICAgIGludGVudDogSW50ZW50LAogICAgYWN0aW9uOiBTdHJpbmcsCik6IFBlbmRpbmdJbnRlbnQ/IHsKICAgIGludGVudC5hY3Rpb24gPSBhY3Rpb24KICAgIHZhbCBmbGFncyA9IGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5TKSB7CiAgICAgICAgRkxBR19VUERBVEVfQ1VSUkVOVCBvciBGTEFHX01VVEFCTEUKICAgIH0gZWxzZSB7CiAgICAgICAgRkxBR19VUERBVEVfQ1VSUkVOVAogICAgfQogICAgcmV0dXJuIGdldEFjdGl2aXR5KHRoaXMsIDAsIGludGVudCwgZmxhZ3MpCn0KCkBTdXBwcmVzc0xpbnQoIlVuc3BlY2lmaWVkSW1tdXRhYmxlRmxhZyIpCmlubGluZSBmdW4gPHJlaWZpZWQgVCA6IEFjdGl2aXR5PiBDb250ZXh0LmFjdGl2aXR5UGVuZGluZ0ludGVudCgKICAgIGFjdGlvbjogU3RyaW5nLAogICAgY29uZmlnSW50ZW50OiBJbnRlbnQuKCkgLT4gVW5pdCA9IHt9LAopOiBQZW5kaW5nSW50ZW50PyB7CiAgICB2YWwgaW50ZW50ID0gSW50ZW50KHRoaXMsIFQ6OmNsYXNzLmphdmEpCiAgICBpbnRlbnQuYWN0aW9uID0gYWN0aW9uCiAgICBjb25maWdJbnRlbnQuaW52b2tlKGludGVudCkKICAgIHZhbCBmbGFncyA9IGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5TKSB7CiAgICAgICAgRkxBR19VUERBVEVfQ1VSUkVOVCBvciBGTEFHX01VVEFCTEUKICAgIH0gZWxzZSB7CiAgICAgICAgRkxBR19VUERBVEVfQ1VSUkVOVAogICAgfQogICAgcmV0dXJuIGdldEFjdGl2aXR5KHRoaXMsIDAsIGludGVudCwgZmxhZ3MpCn0KCkBTdXBwcmVzc0xpbnQoIlVuc3BlY2lmaWVkSW1tdXRhYmxlRmxhZyIpCmlubGluZSBmdW4gPHJlaWZpZWQgVCA6IEJyb2FkY2FzdFJlY2VpdmVyPiBDb250ZXh0LmJyb2FkY2FzdFBlbmRpbmdJbnRlbnQoCiAgICBhY3Rpb246IFN0cmluZywKICAgIGNvbmZpZ0ludGVudDogSW50ZW50LigpIC0+IFVuaXQgPSB7fSwKKTogUGVuZGluZ0ludGVudD8gewogICAgdmFsIGludGVudCA9IEludGVudCh0aGlzLCBUOjpjbGFzcy5qYXZhKQogICAgaW50ZW50LmFjdGlvbiA9IGFjdGlvbgogICAgY29uZmlnSW50ZW50Lmludm9rZShpbnRlbnQpCiAgICB2YWwgZmxhZ3MgPSBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuUykgewogICAgICAgIEZMQUdfVVBEQVRFX0NVUlJFTlQgb3IgRkxBR19NVVRBQkxFCiAgICB9IGVsc2UgewogICAgICAgIEZMQUdfVVBEQVRFX0NVUlJFTlQKICAgIH0KICAgIHJldHVybiBnZXRCcm9hZGNhc3QodGhpcywgMCwgaW50ZW50LCBmbGFncykKfQoKZnVuIENvbnRleHQuc3RhcnRGb3JlZ3JvdW5kU2VydmljZUNvbXBhdChpbnRlbnQ6IEludGVudCkgewogICAgdHJ5IHsKICAgICAgICBzdGFydFNlcnZpY2UoaW50ZW50KQogICAgfSBjYXRjaCAoZTogSWxsZWdhbFN0YXRlRXhjZXB0aW9uKSB7CiAgICAgICAgQ29udGV4dENvbXBhdC5zdGFydEZvcmVncm91bmRTZXJ2aWNlKHRoaXMsIGludGVudCkKICAgIH0KfQoKdmFsIENvbnRleHQuZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzOiBTaGFyZWRQcmVmZXJlbmNlcwogICAgZ2V0KCkgPSBQcmVmZXJlbmNlTWFuYWdlci5nZXREZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXModGhpcykKCmZ1biBDb250ZXh0LmdldFByZWZCb29sZWFuKGtleTogU3RyaW5nLCBkZWZWYWx1ZTogQm9vbGVhbiA9IGZhbHNlKTogQm9vbGVhbiB7CiAgICByZXR1cm4gdHJ5IHsKICAgICAgICBkZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMuZ2V0Qm9vbGVhbihrZXksIGRlZlZhbHVlKQogICAgfSBjYXRjaCAoXzogQ2xhc3NDYXN0RXhjZXB0aW9uKSB7CiAgICAgICAgdmFsIHZhbHVlID0gd2hlbiAodmFsIHJhdyA9IGRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcy5hbGxba2V5XSkgewogICAgICAgICAgICBpcyBTdHJpbmcgLT4gcmF3LnRvQm9vbGVhblN0cmljdE9yTnVsbCgpCiAgICAgICAgICAgIGlzIE51bWJlciAtPiByYXcudG9JbnQoKSAhPSAwCiAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgIH0gPzogcmV0dXJuIGRlZlZhbHVlCiAgICAgICAgZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmVkaXQgeyBwdXRCb29sZWFuKGtleSwgdmFsdWUpIH0KICAgICAgICB2YWx1ZQogICAgfQp9CgpmdW4gQ29udGV4dC5wdXRQcmVmQm9vbGVhbihrZXk6IFN0cmluZywgdmFsdWU6IEJvb2xlYW4gPSBmYWxzZSkgPQogICAgZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmVkaXQgeyBwdXRCb29sZWFuKGtleSwgdmFsdWUpIH0KCmZ1biBDb250ZXh0LmdldFByZWZJbnQoa2V5OiBTdHJpbmcsIGRlZlZhbHVlOiBJbnQgPSAwKTogSW50IHsKICAgIHJldHVybiB0cnkgewogICAgICAgIGRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcy5nZXRJbnQoa2V5LCBkZWZWYWx1ZSkKICAgIH0gY2F0Y2ggKF86IENsYXNzQ2FzdEV4Y2VwdGlvbikgewogICAgICAgIHZhbCB2YWx1ZSA9IHdoZW4gKHZhbCByYXcgPSBkZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMuYWxsW2tleV0pIHsKICAgICAgICAgICAgaXMgTnVtYmVyIC0+IHJhdy50b0ludCgpCiAgICAgICAgICAgIGlzIFN0cmluZyAtPiByYXcudG9JbnRPck51bGwoKQogICAgICAgICAgICBpcyBCb29sZWFuIC0+IGlmIChyYXcpIDEgZWxzZSAwCiAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgIH0gPzogcmV0dXJuIGRlZlZhbHVlCiAgICAgICAgZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmVkaXQgeyBwdXRJbnQoa2V5LCB2YWx1ZSkgfQogICAgICAgIHZhbHVlCiAgICB9Cn0KCmZ1biBDb250ZXh0LnB1dFByZWZJbnQoa2V5OiBTdHJpbmcsIHZhbHVlOiBJbnQpID0KICAgIGRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcy5lZGl0IHsgcHV0SW50KGtleSwgdmFsdWUpIH0KCmZ1biBDb250ZXh0LmdldFByZWZMb25nKGtleTogU3RyaW5nLCBkZWZWYWx1ZTogTG9uZyA9IDBMKTogTG9uZyB7CiAgICByZXR1cm4gdHJ5IHsKICAgICAgICBkZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMuZ2V0TG9uZyhrZXksIGRlZlZhbHVlKQogICAgfSBjYXRjaCAoXzogQ2xhc3NDYXN0RXhjZXB0aW9uKSB7CiAgICAgICAgdmFsIHZhbHVlID0gd2hlbiAodmFsIHJhdyA9IGRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcy5hbGxba2V5XSkgewogICAgICAgICAgICBpcyBOdW1iZXIgLT4gcmF3LnRvTG9uZygpCiAgICAgICAgICAgIGlzIFN0cmluZyAtPiByYXcudG9Mb25nT3JOdWxsKCkKICAgICAgICAgICAgaXMgQm9vbGVhbiAtPiBpZiAocmF3KSAxTCBlbHNlIDBMCiAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgIH0gPzogcmV0dXJuIGRlZlZhbHVlCiAgICAgICAgZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmVkaXQgeyBwdXRMb25nKGtleSwgdmFsdWUpIH0KICAgICAgICB2YWx1ZQogICAgfQp9CgpmdW4gQ29udGV4dC5wdXRQcmVmTG9uZyhrZXk6IFN0cmluZywgdmFsdWU6IExvbmcpID0KICAgIGRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcy5lZGl0IHsgcHV0TG9uZyhrZXksIHZhbHVlKSB9CgpmdW4gQ29udGV4dC5nZXRQcmVmU3RyaW5nKGtleTogU3RyaW5nLCBkZWZWYWx1ZTogU3RyaW5nPyA9IG51bGwpOiBTdHJpbmc/IHsKICAgIHJldHVybiB0cnkgewogICAgICAgIGRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcy5nZXRTdHJpbmcoa2V5LCBkZWZWYWx1ZSkKICAgIH0gY2F0Y2ggKF86IENsYXNzQ2FzdEV4Y2VwdGlvbikgewogICAgICAgIHZhbCB2YWx1ZSA9IGRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcy5hbGxba2V5XT8udG9TdHJpbmcoKSA/OiByZXR1cm4gZGVmVmFsdWUKICAgICAgICBkZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMuZWRpdCB7IHB1dFN0cmluZyhrZXksIHZhbHVlKSB9CiAgICAgICAgdmFsdWUKICAgIH0KfQoKZnVuIENvbnRleHQucHV0UHJlZlN0cmluZyhrZXk6IFN0cmluZywgdmFsdWU6IFN0cmluZz8pID0KICAgIGRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcy5lZGl0IHsgcHV0U3RyaW5nKGtleSwgdmFsdWUpIH0KCmZ1biBDb250ZXh0LmdldFByZWZTdHJpbmdTZXQoCiAgICBrZXk6IFN0cmluZywKICAgIGRlZlZhbHVlOiBNdXRhYmxlU2V0PFN0cmluZz4/ID0gbnVsbCwKKTogTXV0YWJsZVNldDxTdHJpbmc+PyB7CiAgICByZXR1cm4gdHJ5IHsKICAgICAgICBkZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMuZ2V0U3RyaW5nU2V0KGtleSwgZGVmVmFsdWUpCiAgICB9IGNhdGNoIChfOiBDbGFzc0Nhc3RFeGNlcHRpb24pIHsKICAgICAgICB2YWwgdmFsdWUgPSBkZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMuYWxsW2tleV0gPzogcmV0dXJuIGRlZlZhbHVlCiAgICAgICAgdmFsIHNldCA9IHZhbHVlLnRvQ29tcGF0U3RyaW5nU2V0KCkgPzogcmV0dXJuIGRlZlZhbHVlCiAgICAgICAgZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmVkaXQgeyBwdXRTdHJpbmdTZXQoa2V5LCBzZXQpIH0KICAgICAgICBzZXQKICAgIH0KfQoKZnVuIENvbnRleHQucHV0UHJlZlN0cmluZ1NldChrZXk6IFN0cmluZywgdmFsdWU6IE11dGFibGVTZXQ8U3RyaW5nPikgPQogICAgZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmVkaXQgeyBwdXRTdHJpbmdTZXQoa2V5LCB2YWx1ZSkgfQoKcHJpdmF0ZSBmdW4gQW55LnRvQ29tcGF0U3RyaW5nU2V0KCk6IE11dGFibGVTZXQ8U3RyaW5nPj8gewogICAgcmV0dXJuIHdoZW4gKHRoaXMpIHsKICAgICAgICBpcyBTZXQ8Kj4gLT4gbWFwTm90TnVsbCB7IGl0Py50b1N0cmluZygpPy50YWtlSWYoU3RyaW5nOjppc05vdEJsYW5rKSB9LnRvTXV0YWJsZVNldCgpCiAgICAgICAgaXMgU3RyaW5nIC0+IHRyaW0oKQogICAgICAgICAgICAucmVtb3ZlU3Vycm91bmRpbmcoIlsiLCAiXSIpCiAgICAgICAgICAgIC5zcGxpdCgnLCcsICc7JywgJ3wnLCAnXG4nKQogICAgICAgICAgICAubWFwIHsgaXQudHJpbSgpLnJlbW92ZVN1cnJvdW5kaW5nKCJcIiIpLnJlbW92ZVN1cnJvdW5kaW5nKCInIikgfQogICAgICAgICAgICAuZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgLnRvTXV0YWJsZVNldCgpCiAgICAgICAgZWxzZSAtPiBudWxsCiAgICB9Cn0KCmZ1biBDb250ZXh0LnJlbW92ZVByZWYoa2V5OiBTdHJpbmcpID0KICAgIGRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcy5lZGl0IHsgcmVtb3ZlKGtleSkgfQoKCmZ1biBDb250ZXh0LmdldENvbXBhdENvbG9yKEBDb2xvclJlcyBpZDogSW50KTogSW50IHsKICAgIHJldHVybiBDb250ZXh0Q29tcGF0LmdldENvbG9yKHRoaXMsIGlkKQp9CgpmdW4gQ29udGV4dC5nZXRDb21wYXREcmF3YWJsZShARHJhd2FibGVSZXMgaWQ6IEludCk6IERyYXdhYmxlPyA9IENvbnRleHRDb21wYXQuZ2V0RHJhd2FibGUodGhpcywgaWQpCgpmdW4gQ29udGV4dC5nZXRDb21wYXRDb2xvclN0YXRlTGlzdChAQ29sb3JSZXMgaWQ6IEludCk6IENvbG9yU3RhdGVMaXN0PyA9CiAgICBDb250ZXh0Q29tcGF0LmdldENvbG9yU3RhdGVMaXN0KHRoaXMsIGlkKQoKZnVuIENvbnRleHQuY2hlY2tTZWxmVXJpUGVybWlzc2lvbih1cmk6IFVyaSwgbW9kZUZsYWdzOiBJbnQpOiBJbnQgPQogICAgY2hlY2tVcmlQZXJtaXNzaW9uKHVyaSwgUHJvY2Vzcy5teVBpZCgpLCBQcm9jZXNzLm15VWlkKCksIG1vZGVGbGFncykKCmZ1biBDb250ZXh0LnJlc3RhcnQoKSB7CiAgICB2YWwgaW50ZW50OiBJbnRlbnQ/ID0gcGFja2FnZU1hbmFnZXIuZ2V0TGF1bmNoSW50ZW50Rm9yUGFja2FnZShwYWNrYWdlTmFtZSkKICAgIGludGVudD8ubGV0IHsKICAgICAgICBpbnRlbnQuYWRkRmxhZ3MoCiAgICAgICAgICAgIEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLCiAgICAgICAgICAgICAgICAgICAgb3IgSW50ZW50LkZMQUdfQUNUSVZJVFlfQ0xFQVJfVEFTSwogICAgICAgICAgICAgICAgICAgIG9yIEludGVudC5GTEFHX0FDVElWSVRZX0NMRUFSX1RPUAogICAgICAgICkKICAgICAgICBzdGFydEFjdGl2aXR5KGludGVudCkKICAgICAgICAvL+adgOaOieS7peWJjei/m+eoiwogICAgICAgIFByb2Nlc3Mua2lsbFByb2Nlc3MoUHJvY2Vzcy5teVBpZCgpKQogICAgICAgIGV4aXRQcm9jZXNzKDApCiAgICB9Cn0KCi8qKgogKiDns7vnu5/mga/lsY/ml7bpl7QKICovCnZhbCBDb250ZXh0LnN5c1NjcmVlbk9mZlRpbWU6IEludAogICAgZ2V0KCkgewogICAgICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBTZXR0aW5ncy5TeXN0ZW0uZ2V0SW50KGNvbnRlbnRSZXNvbHZlciwgU2V0dGluZ3MuU3lzdGVtLlNDUkVFTl9PRkZfVElNRU9VVCkKICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgIGl0LnByaW50T25EZWJ1ZygpCiAgICAgICAgfS5nZXRPckRlZmF1bHQoMCkKICAgIH0KCnZhbCBDb250ZXh0LnN0YXR1c0JhckhlaWdodDogSW50CiAgICBAU3VwcHJlc3NMaW50KCJEaXNjb3VyYWdlZEFwaSIsICJJbnRlcm5hbEluc2V0UmVzb3VyY2UiKQogICAgZ2V0KCkgewogICAgICAgIGlmIChCdWlsZC5CT0FSRCA9PSAid2luZG93cyIpIHsKICAgICAgICAgICAgcmV0dXJuIDAKICAgICAgICB9CiAgICAgICAgdmFsIHJlc291cmNlSWQgPSByZXNvdXJjZXMuZ2V0SWRlbnRpZmllcigic3RhdHVzX2Jhcl9oZWlnaHQiLCAiZGltZW4iLCAiYW5kcm9pZCIpCiAgICAgICAgcmV0dXJuIHJlc291cmNlcy5nZXREaW1lbnNpb25QaXhlbFNpemUocmVzb3VyY2VJZCkKICAgIH0KCnZhbCBDb250ZXh0Lm5hdmlnYXRpb25CYXJIZWlnaHQ6IEludAogICAgQFN1cHByZXNzTGludCgiRGlzY291cmFnZWRBcGkiLCAiSW50ZXJuYWxJbnNldFJlc291cmNlIikKICAgIGdldCgpIHsKICAgICAgICB2YWwgcmVzb3VyY2VJZCA9IHJlc291cmNlcy5nZXRJZGVudGlmaWVyKCJuYXZpZ2F0aW9uX2Jhcl9oZWlnaHQiLCAiZGltZW4iLCAiYW5kcm9pZCIpCiAgICAgICAgcmV0dXJuIHJlc291cmNlcy5nZXREaW1lbnNpb25QaXhlbFNpemUocmVzb3VyY2VJZCkKICAgIH0KCmZ1biBDb250ZXh0LnNoYXJlKHRleHQ6IFN0cmluZywgdGl0bGU6IFN0cmluZyA9IGdldFN0cmluZyhSLnN0cmluZy5zaGFyZSkpIHsKICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgdmFsIGludGVudCA9IEludGVudChJbnRlbnQuQUNUSU9OX1NFTkQpCiAgICAgICAgaW50ZW50LmFkZEZsYWdzKEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLKQogICAgICAgIGludGVudC5wdXRFeHRyYShJbnRlbnQuRVhUUkFfU1VCSkVDVCwgdGl0bGUpCiAgICAgICAgaW50ZW50LnB1dEV4dHJhKEludGVudC5FWFRSQV9URVhULCB0ZXh0KQogICAgICAgIGludGVudC50eXBlID0gInRleHQvcGxhaW4iCiAgICAgICAgc3RhcnRBY3Rpdml0eShJbnRlbnQuY3JlYXRlQ2hvb3NlcihpbnRlbnQsIHRpdGxlKSkKICAgIH0KfQoKZnVuIENvbnRleHQuc2hhcmUoZmlsZTogRmlsZSwgdHlwZTogU3RyaW5nID0gInRleHQvKiIpIHsKICAgIHZhbCBmaWxlVXJpID0gRmlsZVByb3ZpZGVyLmdldFVyaUZvckZpbGUodGhpcywgQXBwQ29uc3QuYXV0aG9yaXR5LCBmaWxlKQogICAgdmFsIGludGVudCA9IEludGVudChJbnRlbnQuQUNUSU9OX1NFTkQpCiAgICBpbnRlbnQudHlwZSA9IHR5cGUKICAgIGludGVudC5wdXRFeHRyYShJbnRlbnQuRVhUUkFfU1RSRUFNLCBmaWxlVXJpKQogICAgaW50ZW50LmZsYWdzID0gSW50ZW50LkZMQUdfR1JBTlRfUkVBRF9VUklfUEVSTUlTU0lPTgogICAgaW50ZW50LmFkZEZsYWdzKEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLKQogICAgc3RhcnRBY3Rpdml0eSgKICAgICAgICBJbnRlbnQuY3JlYXRlQ2hvb3NlcigKICAgICAgICAgICAgaW50ZW50LAogICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuc2hhcmVfc2VsZWN0ZWRfc291cmNlKQogICAgICAgICkKICAgICkKfQoKQFN1cHByZXNzTGludCgiU2V0V29ybGRSZWFkYWJsZSIpCmZ1biBDb250ZXh0LnNoYXJlV2l0aFFyKAogICAgdGV4dDogU3RyaW5nLAogICAgdGl0bGU6IFN0cmluZyA9IGdldFN0cmluZyhSLnN0cmluZy5zaGFyZSksCiAgICBlcnJvckNvcnJlY3Rpb25MZXZlbDogRXJyb3JDb3JyZWN0aW9uTGV2ZWwgPSBFcnJvckNvcnJlY3Rpb25MZXZlbC5ILAopIHsKICAgIHZhbCBiaXRtYXAgPSBRUkNvZGVVdGlscy5jcmVhdGVRUkNvZGUodGV4dCwgZXJyb3JDb3JyZWN0aW9uTGV2ZWwgPSBlcnJvckNvcnJlY3Rpb25MZXZlbCkKICAgIGlmIChiaXRtYXAgPT0gbnVsbCkgewogICAgICAgIHRvYXN0T25VaShSLnN0cmluZy50ZXh0X3Rvb19sb25nX3FyX2Vycm9yKQogICAgfSBlbHNlIHsKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgZmlsZSA9IEZpbGUoZXh0ZXJuYWxDYWNoZURpciwgInFyLnBuZyIpCiAgICAgICAgICAgIHZhbCBmT3V0ID0gRmlsZU91dHB1dFN0cmVhbShmaWxlKQogICAgICAgICAgICBiaXRtYXAuY29tcHJlc3MoQml0bWFwLkNvbXByZXNzRm9ybWF0LlBORywgMTAwLCBmT3V0KQogICAgICAgICAgICBmT3V0LmZsdXNoKCkKICAgICAgICAgICAgZk91dC5jbG9zZSgpCiAgICAgICAgICAgIGZpbGUuc2V0UmVhZGFibGUodHJ1ZSwgZmFsc2UpCiAgICAgICAgICAgIHZhbCBjb250ZW50VXJpID0gRmlsZVByb3ZpZGVyLmdldFVyaUZvckZpbGUodGhpcywgQXBwQ29uc3QuYXV0aG9yaXR5LCBmaWxlKQogICAgICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KEludGVudC5BQ1RJT05fU0VORCkKICAgICAgICAgICAgaW50ZW50LmFkZEZsYWdzKEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLKQogICAgICAgICAgICBpbnRlbnQucHV0RXh0cmEoSW50ZW50LkVYVFJBX1NUUkVBTSwgY29udGVudFVyaSkKICAgICAgICAgICAgaW50ZW50LnR5cGUgPSAiaW1hZ2UvcG5nIgogICAgICAgICAgICBzdGFydEFjdGl2aXR5KEludGVudC5jcmVhdGVDaG9vc2VyKGludGVudCwgdGl0bGUpKQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICB0b2FzdE9uVWkoZS5sb2NhbGl6ZWRNZXNzYWdlID86ICJFUlJPUiIpCiAgICAgICAgfQogICAgfQp9CgpmdW4gQ29udGV4dC5zZW5kVG9DbGlwKHRleHQ6IFN0cmluZykgewogICAgdmFsIGNsaXBEYXRhID0gQ2xpcERhdGEubmV3UGxhaW5UZXh0KG51bGwsIHRleHQpCiAgICBjbGlwYm9hcmRNYW5hZ2VyLnNldFByaW1hcnlDbGlwKGNsaXBEYXRhKQogICAgbG9uZ1RvYXN0T25VaShSLnN0cmluZy5jb3B5X2NvbXBsZXRlKQp9CgpmdW4gQ29udGV4dC5nZXRDbGlwVGV4dCgpOiBTdHJpbmc/IHsKICAgIGNsaXBib2FyZE1hbmFnZXIucHJpbWFyeUNsaXA/LmxldCB7CiAgICAgICAgaWYgKGl0Lml0ZW1Db3VudCA+IDApIHsKICAgICAgICAgICAgcmV0dXJuIGl0LmdldEl0ZW1BdCgwKS50ZXh0Py50b1N0cmluZygpPy50cmltKCkKICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gbnVsbAp9CgpmdW4gQ29udGV4dC5jbGVhckNsaXAoKSB7CiAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuUCkgewogICAgICAgIGNsaXBib2FyZE1hbmFnZXIuY2xlYXJQcmltYXJ5Q2xpcCgpCiAgICB9IGVsc2UgewogICAgICAgIGNsaXBib2FyZE1hbmFnZXIuc2V0UHJpbWFyeUNsaXAoQ2xpcERhdGEubmV3UGxhaW5UZXh0KG51bGwsICIiKSkKICAgIH0KfQoKZnVuIENvbnRleHQuc2VuZE1haWwobWFpbDogU3RyaW5nKSB7CiAgICB0cnkgewogICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoSW50ZW50LkFDVElPTl9TRU5EVE8pCiAgICAgICAgaW50ZW50LmRhdGEgPSBVcmkucGFyc2UoIm1haWx0bzokbWFpbCIpCiAgICAgICAgaW50ZW50LmFkZEZsYWdzKEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLKQogICAgICAgIHN0YXJ0QWN0aXZpdHkoaW50ZW50KQogICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgdG9hc3RPblVpKGUubG9jYWxpemVkTWVzc2FnZSA/OiAiRXJyb3IiKQogICAgfQp9CgovKioKICog6I635Y+W55S16YePCiAqLwp2YWwgQ29udGV4dC5zeXNCYXR0ZXJ5OiBJbnQKICAgIGdldCgpIHsKICAgICAgICB2YWwgaUZpbHRlciA9IEludGVudEZpbHRlcihJbnRlbnQuQUNUSU9OX0JBVFRFUllfQ0hBTkdFRCkKICAgICAgICB2YWwgYmF0dGVyeVN0YXR1cyA9IHJlZ2lzdGVyUmVjZWl2ZXIobnVsbCwgaUZpbHRlcikKICAgICAgICByZXR1cm4gYmF0dGVyeVN0YXR1cz8uZ2V0SW50RXh0cmEoQmF0dGVyeU1hbmFnZXIuRVhUUkFfTEVWRUwsIC0xKSA/OiAtMQogICAgfQoKdmFsIENvbnRleHQuZXh0ZXJuYWxGaWxlczogRmlsZQogICAgZ2V0KCkgPSB0aGlzLmdldEV4dGVybmFsRmlsZXNEaXIobnVsbCkgPzogdGhpcy5maWxlc0RpcgoKdmFsIENvbnRleHQuZXh0ZXJuYWxDYWNoZTogRmlsZQogICAgZ2V0KCkgPSB0aGlzLmV4dGVybmFsQ2FjaGVEaXIgPzogdGhpcy5jYWNoZURpcgoKZnVuIENvbnRleHQub3BlblVybCh1cmw6IFN0cmluZykgewogICAgdHJ5IHsKICAgICAgICBzdGFydEFjdGl2aXR5KEludGVudEhlbHAuZ2V0QnJvd3NlckludGVudCh1cmwpKQogICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgdG9hc3RPblVpKGUubG9jYWxpemVkTWVzc2FnZSA/OiAib3BlbiB1cmwgZXJyb3IiKQogICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgIH0KfQoKZnVuIENvbnRleHQub3BlblVybCh1cmk6IFVyaSkgewogICAgdHJ5IHsKICAgICAgICBzdGFydEFjdGl2aXR5KEludGVudEhlbHAuZ2V0QnJvd3NlckludGVudCh1cmkpKQogICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgdG9hc3RPblVpKGUubG9jYWxpemVkTWVzc2FnZSA/OiAib3BlbiB1cmwgZXJyb3IiKQogICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgIH0KfQoKQFN1cHByZXNzTGludCgiT2Jzb2xldGVTZGtJbnQiKQpmdW4gQ29udGV4dC5vcGVuRmlsZVVyaSh1cmk6IFVyaSwgdHlwZTogU3RyaW5nPyA9IG51bGwpIHsKICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoKQogICAgaW50ZW50LmFjdGlvbiA9IEludGVudC5BQ1RJT05fVklFVwogICAgaW50ZW50LmFkZEZsYWdzKEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLKQogICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk4pIHsKICAgICAgICAvLzcuMOeJiOacrOS7peS4igogICAgICAgIGludGVudC5hZGRGbGFncyhJbnRlbnQuRkxBR19HUkFOVF9SRUFEX1VSSV9QRVJNSVNTSU9OKQogICAgfQogICAgdmFsIHVyaSA9IGlmICh1cmkuaXNDb250ZW50U2NoZW1lKCkpIHVyaQogICAgZWxzZSBGaWxlUHJvdmlkZXIuZ2V0VXJpRm9yRmlsZSh0aGlzLCBBcHBDb25zdC5hdXRob3JpdHksIEZpbGUodXJpLnBhdGghISkpCiAgICBpbnRlbnQuc2V0RGF0YUFuZFR5cGUodXJpLCB0eXBlID86IEludGVudFR5cGUuZnJvbSh1cmkpKQogICAgdHJ5IHsKICAgICAgICBzdGFydEFjdGl2aXR5KGludGVudCkKICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgIHRvYXN0T25VaShlLnN0YWNrVHJhY2VTdHIpCiAgICAgICAgZS5wcmludE9uRGVidWcoKQogICAgfQp9CgpAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKdmFsIENvbnRleHQuaXNXaWZpQ29ubmVjdDogQm9vbGVhbgogICAgQFN1cHByZXNzTGludCgiTWlzc2luZ1Blcm1pc3Npb24iKQogICAgZ2V0KCkgewogICAgICAgIHZhbCBpbmZvID0gY29ubmVjdGl2aXR5TWFuYWdlci5nZXROZXR3b3JrSW5mbyhDb25uZWN0aXZpdHlNYW5hZ2VyLlRZUEVfV0lGSSkKICAgICAgICByZXR1cm4gaW5mbz8uaXNDb25uZWN0ZWQgPT0gdHJ1ZQogICAgfQoKdmFsIENvbnRleHQuaXNQYWQ6IEJvb2xlYW4KICAgIGdldCgpIHsKICAgICAgICByZXR1cm4gKHJlc291cmNlcy5jb25maWd1cmF0aW9uLnNjcmVlbkxheW91dCBhbmQgQ29uZmlndXJhdGlvbi5TQ1JFRU5MQVlPVVRfU0laRV9NQVNLKSA+PSBDb25maWd1cmF0aW9uLlNDUkVFTkxBWU9VVF9TSVpFX0xBUkdFCiAgICB9Cgp2YWwgQ29udGV4dC5pc1R2OiBCb29sZWFuCiAgICBnZXQoKSA9IHVpTW9kZU1hbmFnZXIuY3VycmVudE1vZGVUeXBlID09IENvbmZpZ3VyYXRpb24uVUlfTU9ERV9UWVBFX1RFTEVWSVNJT04KCnZhbCBDb250ZXh0LmNoYW5uZWw6IFN0cmluZwogICAgZ2V0KCkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBwbSA9IHBhY2thZ2VNYW5hZ2VyCiAgICAgICAgICAgIHZhbCBhcHBJbmZvID0gcG0uZ2V0QXBwbGljYXRpb25JbmZvKHBhY2thZ2VOYW1lLCBQYWNrYWdlTWFuYWdlci5HRVRfTUVUQV9EQVRBKQogICAgICAgICAgICByZXR1cm4gYXBwSW5mby5tZXRhRGF0YS5nZXRTdHJpbmcoImNoYW5uZWwiKSA/OiAiIgogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgfQogICAgICAgIHJldHVybiAiIgogICAgfQoKdmFsIENvbnRleHQuaXNEZWJ1Z2dhYmxlOiBCb29sZWFuCiAgICBnZXQoKSA9IGFwcGxpY2F0aW9uSW5mby5mbGFncyBhbmQgQXBwbGljYXRpb25JbmZvLkZMQUdfREVCVUdHQUJMRSAhPSAwCg==
+@file:Suppress("unused", "UnusedReceiverParameter")
+
+package io.legado.app.utils
+
+import android.annotation.SuppressLint
+import android.app.Activity
+import android.app.PendingIntent
+import android.app.PendingIntent.FLAG_MUTABLE
+import android.app.PendingIntent.FLAG_UPDATE_CURRENT
+import android.app.PendingIntent.getActivity
+import android.app.PendingIntent.getBroadcast
+import android.app.PendingIntent.getService
+import android.app.Service
+import android.content.BroadcastReceiver
+import android.content.ClipData
+import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
+import android.content.SharedPreferences
+import android.content.pm.ApplicationInfo
+import android.content.pm.PackageManager
+import android.content.res.ColorStateList
+import android.content.res.Configuration
+import android.graphics.Bitmap
+import android.graphics.drawable.Drawable
+import android.net.ConnectivityManager
+import android.net.Uri
+import android.os.BatteryManager
+import android.os.Build
+import android.os.Process
+import android.provider.Settings
+import androidx.annotation.ColorRes
+import androidx.annotation.DrawableRes
+import androidx.core.content.ContextCompat
+import androidx.core.content.FileProvider
+import androidx.core.content.edit
+import androidx.preference.PreferenceManager
+import com.google.zxing.qrcode.decoder.ErrorCorrectionLevel
+import io.legado.app.R
+import io.legado.app.constant.AppConst
+import io.legado.app.data.entities.Book
+import io.legado.app.help.IntentHelp
+import io.legado.app.help.book.isAudio
+import io.legado.app.help.book.isImage
+import io.legado.app.help.book.isLocal
+import io.legado.app.help.book.isVideo
+import io.legado.app.help.config.AppConfig
+import io.legado.app.ui.book.audio.AudioPlayActivity
+import io.legado.app.ui.video.VideoPlayerActivity
+import io.legado.app.ui.book.manga.ReadMangaActivity
+import io.legado.app.ui.book.read.ReadBookActivity
+import io.legado.app.ui.main.MainActivity
+import splitties.systemservices.clipboardManager
+import splitties.systemservices.connectivityManager
+import splitties.systemservices.uiModeManager
+import java.io.File
+import java.io.FileOutputStream
+import kotlin.system.exitProcess
+
+inline fun <reified A : Activity> Context.startActivity(configIntent: Intent.() -> Unit = {}) {
+    val intent = Intent(this, A::class.java)
+    intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    intent.apply(configIntent)
+    startActivity(intent)
+}
+
+fun Context.startActivityForBook(
+    book: Book,
+    configIntent: Intent.() -> Unit = {},
+) {
+    val cls = when {
+        book.isVideo -> VideoPlayerActivity::class.java
+        book.isAudio -> AudioPlayActivity::class.java
+        !book.isLocal && book.isImage && AppConfig.showMangaUi -> ReadMangaActivity::class.java
+        else -> ReadBookActivity::class.java
+    }
+    val intent = Intent(this, cls)
+    intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    intent.putExtra("bookUrl", book.bookUrl)
+    intent.apply(configIntent)
+    startActivity(intent)
+}
+
+fun Context.openBookshelf() {
+    MainActivity.openBookshelf(this)
+}
+
+
+inline fun <reified T : Service> Context.startService(configIntent: Intent.() -> Unit = {}) {
+    startService(Intent(this, T::class.java).apply(configIntent))
+}
+
+inline fun <reified T : Service> Context.stopService() {
+    stopService(Intent(this, T::class.java))
+}
+
+@SuppressLint("UnspecifiedImmutableFlag")
+inline fun <reified T : Service> Context.servicePendingIntent(
+    action: String,
+    requestCode: Int = 0,
+    configIntent: Intent.() -> Unit = {},
+): PendingIntent? {
+    val intent = Intent(this, T::class.java)
+    intent.action = action
+    configIntent.invoke(intent)
+    val flags = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+        FLAG_UPDATE_CURRENT or FLAG_MUTABLE
+    } else {
+        FLAG_UPDATE_CURRENT
+    }
+    return getService(this, requestCode, intent, flags)
+}
+
+@SuppressLint("UnspecifiedImmutableFlag")
+fun Context.activityPendingIntent(
+    intent: Intent,
+    action: String,
+): PendingIntent? {
+    intent.action = action
+    val flags = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+        FLAG_UPDATE_CURRENT or FLAG_MUTABLE
+    } else {
+        FLAG_UPDATE_CURRENT
+    }
+    return getActivity(this, 0, intent, flags)
+}
+
+@SuppressLint("UnspecifiedImmutableFlag")
+inline fun <reified T : Activity> Context.activityPendingIntent(
+    action: String,
+    configIntent: Intent.() -> Unit = {},
+): PendingIntent? {
+    val intent = Intent(this, T::class.java)
+    intent.action = action
+    configIntent.invoke(intent)
+    val flags = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+        FLAG_UPDATE_CURRENT or FLAG_MUTABLE
+    } else {
+        FLAG_UPDATE_CURRENT
+    }
+    return getActivity(this, 0, intent, flags)
+}
+
+@SuppressLint("UnspecifiedImmutableFlag")
+inline fun <reified T : BroadcastReceiver> Context.broadcastPendingIntent(
+    action: String,
+    configIntent: Intent.() -> Unit = {},
+): PendingIntent? {
+    val intent = Intent(this, T::class.java)
+    intent.action = action
+    configIntent.invoke(intent)
+    val flags = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+        FLAG_UPDATE_CURRENT or FLAG_MUTABLE
+    } else {
+        FLAG_UPDATE_CURRENT
+    }
+    return getBroadcast(this, 0, intent, flags)
+}
+
+fun Context.startForegroundServiceCompat(intent: Intent) {
+    try {
+        startService(intent)
+    } catch (e: IllegalStateException) {
+        ContextCompat.startForegroundService(this, intent)
+    }
+}
+
+val Context.defaultSharedPreferences: SharedPreferences
+    get() = PreferenceManager.getDefaultSharedPreferences(this)
+
+fun Context.getPrefBoolean(key: String, defValue: Boolean = false): Boolean {
+    return try {
+        defaultSharedPreferences.getBoolean(key, defValue)
+    } catch (_: ClassCastException) {
+        val value = when (val raw = defaultSharedPreferences.all[key]) {
+            is String -> raw.toBooleanStrictOrNull()
+            is Number -> raw.toInt() != 0
+            else -> null
+        } ?: return defValue
+        defaultSharedPreferences.edit { putBoolean(key, value) }
+        value
+    }
+}
+
+fun Context.putPrefBoolean(key: String, value: Boolean = false) =
+    defaultSharedPreferences.edit { putBoolean(key, value) }
+
+fun Context.getPrefInt(key: String, defValue: Int = 0): Int {
+    return try {
+        defaultSharedPreferences.getInt(key, defValue)
+    } catch (_: ClassCastException) {
+        val value = when (val raw = defaultSharedPreferences.all[key]) {
+            is Number -> raw.toInt()
+            is String -> raw.toIntOrNull()
+            is Boolean -> if (raw) 1 else 0
+            else -> null
+        } ?: return defValue
+        defaultSharedPreferences.edit { putInt(key, value) }
+        value
+    }
+}
+
+fun Context.putPrefInt(key: String, value: Int) =
+    defaultSharedPreferences.edit { putInt(key, value) }
+
+fun Context.getPrefLong(key: String, defValue: Long = 0L): Long {
+    return try {
+        defaultSharedPreferences.getLong(key, defValue)
+    } catch (_: ClassCastException) {
+        val value = when (val raw = defaultSharedPreferences.all[key]) {
+            is Number -> raw.toLong()
+            is String -> raw.toLongOrNull()
+            is Boolean -> if (raw) 1L else 0L
+            else -> null
+        } ?: return defValue
+        defaultSharedPreferences.edit { putLong(key, value) }
+        value
+    }
+}
+
+fun Context.putPrefLong(key: String, value: Long) =
+    defaultSharedPreferences.edit { putLong(key, value) }
+
+fun Context.getPrefString(key: String, defValue: String? = null): String? {
+    return try {
+        defaultSharedPreferences.getString(key, defValue)
+    } catch (_: ClassCastException) {
+        val value = defaultSharedPreferences.all[key]?.toString() ?: return defValue
+        defaultSharedPreferences.edit { putString(key, value) }
+        value
+    }
+}
+
+fun Context.putPrefString(key: String, value: String?) =
+    defaultSharedPreferences.edit { putString(key, value) }
+
+fun Context.getPrefStringSet(
+    key: String,
+    defValue: MutableSet<String>? = null,
+): MutableSet<String>? {
+    return try {
+        defaultSharedPreferences.getStringSet(key, defValue)
+    } catch (_: ClassCastException) {
+        val value = defaultSharedPreferences.all[key] ?: return defValue
+        val set = value.toCompatStringSet() ?: return defValue
+        defaultSharedPreferences.edit { putStringSet(key, set) }
+        set
+    }
+}
+
+fun Context.putPrefStringSet(key: String, value: MutableSet<String>) =
+    defaultSharedPreferences.edit { putStringSet(key, value) }
+
+private fun Any.toCompatStringSet(): MutableSet<String>? {
+    return when (this) {
+        is Set<*> -> mapNotNull { it?.toString()?.takeIf(String::isNotBlank) }.toMutableSet()
+        is String -> trim()
+            .removeSurrounding("[", "]")
+            .split(',', ';', '|', '\n')
+            .map { it.trim().removeSurrounding("\"").removeSurrounding("'") }
+            .filter { it.isNotBlank() }
+            .toMutableSet()
+        else -> null
+    }
+}
+
+fun Context.removePref(key: String) =
+    defaultSharedPreferences.edit { remove(key) }
+
+
+fun Context.getCompatColor(@ColorRes id: Int): Int {
+    return ContextCompat.getColor(this, id)
+}
+
+fun Context.getCompatDrawable(@DrawableRes id: Int): Drawable? = ContextCompat.getDrawable(this, id)
+
+fun Context.getCompatColorStateList(@ColorRes id: Int): ColorStateList? =
+    ContextCompat.getColorStateList(this, id)
+
+fun Context.checkSelfUriPermission(uri: Uri, modeFlags: Int): Int =
+    checkUriPermission(uri, Process.myPid(), Process.myUid(), modeFlags)
+
+fun Context.restart() {
+    val intent: Intent? = packageManager.getLaunchIntentForPackage(packageName)
+    intent?.let {
+        intent.addFlags(
+            Intent.FLAG_ACTIVITY_NEW_TASK
+                    or Intent.FLAG_ACTIVITY_CLEAR_TASK
+                    or Intent.FLAG_ACTIVITY_CLEAR_TOP
+        )
+        startActivity(intent)
+        //杀掉以前进程
+        Process.killProcess(Process.myPid())
+        exitProcess(0)
+    }
+}
+
+/**
+ * 系统息屏时间
+ */
+val Context.sysScreenOffTime: Int
+    get() {
+        return kotlin.runCatching {
+            Settings.System.getInt(contentResolver, Settings.System.SCREEN_OFF_TIMEOUT)
+        }.onFailure {
+            it.printOnDebug()
+        }.getOrDefault(0)
+    }
+
+val Context.statusBarHeight: Int
+    @SuppressLint("DiscouragedApi", "InternalInsetResource")
+    get() {
+        if (Build.BOARD == "windows") {
+            return 0
+        }
+        val resourceId = resources.getIdentifier("status_bar_height", "dimen", "android")
+        return resources.getDimensionPixelSize(resourceId)
+    }
+
+val Context.navigationBarHeight: Int
+    @SuppressLint("DiscouragedApi", "InternalInsetResource")
+    get() {
+        val resourceId = resources.getIdentifier("navigation_bar_height", "dimen", "android")
+        return resources.getDimensionPixelSize(resourceId)
+    }
+
+fun Context.share(text: String, title: String = getString(R.string.share)) {
+    kotlin.runCatching {
+        val intent = Intent(Intent.ACTION_SEND)
+        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        intent.putExtra(Intent.EXTRA_SUBJECT, title)
+        intent.putExtra(Intent.EXTRA_TEXT, text)
+        intent.type = "text/plain"
+        startActivity(Intent.createChooser(intent, title))
+    }
+}
+
+fun Context.share(file: File, type: String = "text/*") {
+    val fileUri = FileProvider.getUriForFile(this, AppConst.authority, file)
+    val intent = Intent(Intent.ACTION_SEND)
+    intent.type = type
+    intent.putExtra(Intent.EXTRA_STREAM, fileUri)
+    intent.flags = Intent.FLAG_GRANT_READ_URI_PERMISSION
+    intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    startActivity(
+        Intent.createChooser(
+            intent,
+            getString(R.string.share_selected_source)
+        )
+    )
+}
+
+@SuppressLint("SetWorldReadable")
+fun Context.shareWithQr(
+    text: String,
+    title: String = getString(R.string.share),
+    errorCorrectionLevel: ErrorCorrectionLevel = ErrorCorrectionLevel.H,
+) {
+    val bitmap = QRCodeUtils.createQRCode(text, errorCorrectionLevel = errorCorrectionLevel)
+    if (bitmap == null) {
+        toastOnUi(R.string.text_too_long_qr_error)
+    } else {
+        try {
+            val file = File(externalCacheDir, "qr.png")
+            val fOut = FileOutputStream(file)
+            bitmap.compress(Bitmap.CompressFormat.PNG, 100, fOut)
+            fOut.flush()
+            fOut.close()
+            file.setReadable(true, false)
+            val contentUri = FileProvider.getUriForFile(this, AppConst.authority, file)
+            val intent = Intent(Intent.ACTION_SEND)
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            intent.putExtra(Intent.EXTRA_STREAM, contentUri)
+            intent.type = "image/png"
+            startActivity(Intent.createChooser(intent, title))
+        } catch (e: Exception) {
+            toastOnUi(e.localizedMessage ?: "ERROR")
+        }
+    }
+}
+
+fun Context.sendToClip(text: String) {
+    val clipData = ClipData.newPlainText(null, text)
+    clipboardManager.setPrimaryClip(clipData)
+    longToastOnUi(R.string.copy_complete)
+}
+
+fun Context.getClipText(): String? {
+    clipboardManager.primaryClip?.let {
+        if (it.itemCount > 0) {
+            return it.getItemAt(0).text?.toString()?.trim()
+        }
+    }
+    return null
+}
+
+fun Context.clearClip() {
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+        clipboardManager.clearPrimaryClip()
+    } else {
+        clipboardManager.setPrimaryClip(ClipData.newPlainText(null, ""))
+    }
+}
+
+fun Context.sendMail(mail: String) {
+    try {
+        val intent = Intent(Intent.ACTION_SENDTO)
+        intent.data = Uri.parse("mailto:$mail")
+        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        startActivity(intent)
+    } catch (e: Exception) {
+        toastOnUi(e.localizedMessage ?: "Error")
+    }
+}
+
+/**
+ * 获取电量
+ */
+val Context.sysBattery: Int
+    get() {
+        val iFilter = IntentFilter(Intent.ACTION_BATTERY_CHANGED)
+        val batteryStatus = registerReceiver(null, iFilter)
+        return batteryStatus?.getIntExtra(BatteryManager.EXTRA_LEVEL, -1) ?: -1
+    }
+
+val Context.externalFiles: File
+    get() = this.getExternalFilesDir(null) ?: this.filesDir
+
+val Context.externalCache: File
+    get() = this.externalCacheDir ?: this.cacheDir
+
+fun Context.openUrl(url: String) {
+    try {
+        startActivity(IntentHelp.getBrowserIntent(url))
+    } catch (e: Exception) {
+        toastOnUi(e.localizedMessage ?: "open url error")
+        e.printOnDebug()
+    }
+}
+
+fun Context.openUrl(uri: Uri) {
+    try {
+        startActivity(IntentHelp.getBrowserIntent(uri))
+    } catch (e: Exception) {
+        toastOnUi(e.localizedMessage ?: "open url error")
+        e.printOnDebug()
+    }
+}
+
+@SuppressLint("ObsoleteSdkInt")
+fun Context.openFileUri(uri: Uri, type: String? = null) {
+    val intent = Intent()
+    intent.action = Intent.ACTION_VIEW
+    intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+        //7.0版本以上
+        intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+    }
+    val uri = if (uri.isContentScheme()) uri
+    else FileProvider.getUriForFile(this, AppConst.authority, File(uri.path!!))
+    intent.setDataAndType(uri, type ?: IntentType.from(uri))
+    try {
+        startActivity(intent)
+    } catch (e: Exception) {
+        toastOnUi(e.stackTraceStr)
+        e.printOnDebug()
+    }
+}
+
+@Suppress("DEPRECATION")
+val Context.isWifiConnect: Boolean
+    @SuppressLint("MissingPermission")
+    get() {
+        val info = connectivityManager.getNetworkInfo(ConnectivityManager.TYPE_WIFI)
+        return info?.isConnected == true
+    }
+
+val Context.isPad: Boolean
+    get() {
+        return (resources.configuration.screenLayout and Configuration.SCREENLAYOUT_SIZE_MASK) >= Configuration.SCREENLAYOUT_SIZE_LARGE
+    }
+
+val Context.isTv: Boolean
+    get() = uiModeManager.currentModeType == Configuration.UI_MODE_TYPE_TELEVISION
+
+val Context.channel: String
+    get() {
+        try {
+            val pm = packageManager
+            val appInfo = pm.getApplicationInfo(packageName, PackageManager.GET_META_DATA)
+            return appInfo.metaData.getString("channel") ?: ""
+        } catch (e: Exception) {
+            e.printOnDebug()
+        }
+        return ""
+    }
+
+val Context.isDebuggable: Boolean
+    get() = applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE != 0

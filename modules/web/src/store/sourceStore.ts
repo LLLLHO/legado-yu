@@ -1,1 +1,134 @@
-aW1wb3J0IHsgZGVmaW5lU3RvcmUgfSBmcm9tICdwaW5pYScKaW1wb3J0IHsKICBlbXB0eUJvb2tTb3VyY2UsCiAgZW1wdHlSc3NTb3VyY2UsCiAgZ2V0U291cmNlVW5pcXVlS2V5LAogIGNvbnZlcnRTb3VyY2VzVG9NYXAsCn0gZnJvbSAnQHV0aWxzL3NvdWNlJwppbXBvcnQgdHlwZSB7IEJvb2tTb3VyZSwgUnNzU291cmNlLCBTb3VyY2UgfSBmcm9tICdAL3NvdXJjZScKCmNvbnN0IGlzQm9va1NvdXJjZSA9IC9ib29rU291cmNlL2kudGVzdChsb2NhdGlvbi5ocmVmKQpjb25zdCBlbXB0eVNvdXJjZSA9IGlzQm9va1NvdXJjZSA/IGVtcHR5Qm9va1NvdXJjZSA6IGVtcHR5UnNzU291cmNlCgpleHBvcnQgY29uc3QgdXNlU291cmNlU3RvcmUgPSBkZWZpbmVTdG9yZSgnc291cmNlJywgewogIHN0YXRlOiAoKSA9PiB7CiAgICByZXR1cm4gewogICAgICBib29rU291cmNlczogc2hhbGxvd1JlZihbXSBhcyBCb29rU291cmVbXSksIC8vIOS4tOaXtuWtmOaUvuaJgOacieS5pua6kCwKICAgICAgcnNzU291cmNlczogc2hhbGxvd1JlZihbXSBhcyBSc3NTb3VyY2VbXSksIC8vIOS4tOaXtuWtmOaUvuaJgOacieiuoumYhea6kAogICAgICBzYXZlZFNvdXJjZXM6IFtdIGFzIFNvdXJjZVtdLCAvLyDmibnph4/kv53lrZjliLDpmIXor7thcHDmiJDlip/nmoTmupAKICAgICAgY3VycmVudFNvdXJjZTogSlNPTi5wYXJzZShKU09OLnN0cmluZ2lmeShlbXB0eVNvdXJjZSkpIGFzIFNvdXJjZSwgLy8g5b2T5YmN57yW6L6R55qE5rqQCiAgICAgIGN1cnJlbnRUYWI6IGxvY2FsU3RvcmFnZS5nZXRJdGVtKCd0YWJOYW1lJykgfHwgJ2VkaXRUYWInLAogICAgICBlZGl0VGFiU291cmNlOiB7fSBhcyBTb3VyY2UsIC8vIOeUn+aIkOW6j+WIl+WMlueahGpzb27mlbDmja4KICAgICAgaXNEZWJ1Z2luZzogZmFsc2UsCiAgICB9CiAgfSwKICBnZXR0ZXJzOiB7CiAgICBzb3VyY2VzOiAoc3RhdGUpOiBTb3VyY2VbXSA9PgogICAgICBpc0Jvb2tTb3VyY2UgPyBzdGF0ZS5ib29rU291cmNlcyA6IHN0YXRlLnJzc1NvdXJjZXMsCiAgICBzb3VyY2VzTWFwOiBmdW5jdGlvbiAoKTogTWFwPHN0cmluZywgU291cmNlPiB7CiAgICAgIHJldHVybiBjb252ZXJ0U291cmNlc1RvTWFwKHRoaXMuc291cmNlcykKICAgIH0sCiAgICBzYXZlZFNvdXJjZXNNYXA6IChzdGF0ZSk6IE1hcDxzdHJpbmcsIFNvdXJjZT4gPT4KICAgICAgY29udmVydFNvdXJjZXNUb01hcChzdGF0ZS5zYXZlZFNvdXJjZXMpLAogICAgY3VycmVudFNvdXJjZVVybDogc3RhdGUgPT4KICAgICAgaXNCb29rU291cmNlCiAgICAgICAgPyAoc3RhdGUuY3VycmVudFNvdXJjZSBhcyBCb29rU291cmUpLmJvb2tTb3VyY2VVcmwKICAgICAgICA6IChzdGF0ZS5jdXJyZW50U291cmNlIGFzIFJzc1NvdXJjZSkuc291cmNlVXJsLAogICAgc2VhcmNoS2V5OiAoc3RhdGUpOiBzdHJpbmcgPT4KICAgICAgaXNCb29rU291cmNlCiAgICAgICAgPyAoc3RhdGUuY3VycmVudFNvdXJjZSBhcyBCb29rU291cmUpPy5ydWxlU2VhcmNoPy5jaGVja0tleVdvcmQgfHwgJ+aIkeeahCcKICAgICAgICA6ICcnLAogIH0sCiAgYWN0aW9uczogewogICAgc3RhcnREZWJ1ZygpIHsKICAgICAgdGhpcy5jdXJyZW50VGFiID0gJ2VkaXREZWJ1ZycKICAgICAgdGhpcy5pc0RlYnVnaW5nID0gdHJ1ZQogICAgfSwKICAgIGRlYnVnRmluaXNoKCkgewogICAgICB0aGlzLmlzRGVidWdpbmcgPSBmYWxzZQogICAgfSwKCiAgICAvL+aLieWPlua6kOWQjuS/neWtmAogICAgc2F2ZVNvdXJjZXMoZGF0YTogU291cmNlW10pIHsKICAgICAgaWYgKGlzQm9va1NvdXJjZSkgewogICAgICAgIHRoaXMuYm9va1NvdXJjZXMgPSBtYXJrUmF3KGRhdGEpIGFzIEJvb2tTb3VyZVtdCiAgICAgIH0gZWxzZSB7CiAgICAgICAgdGhpcy5yc3NTb3VyY2VzID0gbWFya1JhdyhkYXRhKSBhcyBSc3NTb3VyY2VbXQogICAgICB9CiAgICB9LAogICAgLy/mibnph4/mjqjpgIEKICAgIHNldFB1c2hSZXR1cm5Tb3VyY2VzKHJldHVyblNvdXJlczogU291cmNlW10pIHsKICAgICAgdGhpcy5zYXZlZFNvdXJjZXMgPSByZXR1cm5Tb3VyZXMKICAgIH0sCiAgICAvL+WIoOmZpOa6kAogICAgZGVsZXRlU291cmNlcyhkYXRhOiBTb3VyY2VbXSkgewogICAgICBjb25zdCBzb3VyY2VzOiBTb3VyY2VbXSA9IGlzQm9va1NvdXJjZQogICAgICAgID8gdGhpcy5ib29rU291cmNlcwogICAgICAgIDogdGhpcy5yc3NTb3VyY2VzCiAgICAgIGRhdGEuZm9yRWFjaChzb3VyY2UgPT4gewogICAgICAgIGNvbnN0IGluZGV4ID0gc291cmNlcy5pbmRleE9mKHNvdXJjZSkKICAgICAgICBpZiAoaW5kZXggPiAtMSkgc291cmNlcy5zcGxpY2UoaW5kZXgsIDEpCiAgICAgIH0pCiAgICB9LAogICAgLy/kv53lrZjlvZPliY3nvJbovpHmupAKICAgIHNhdmVDdXJyZW50U291cmNlKCkgewogICAgICBjb25zdCBzb3VyY2UgPSB0aGlzLmN1cnJlbnRTb3VyY2UsCiAgICAgICAgbWFwID0gdGhpcy5zb3VyY2VzTWFwCiAgICAgIG1hcC5zZXQoZ2V0U291cmNlVW5pcXVlS2V5KHNvdXJjZSksIEpTT04ucGFyc2UoSlNPTi5zdHJpbmdpZnkoc291cmNlKSkpCiAgICAgIHRoaXMuc2F2ZVNvdXJjZXMoQXJyYXkuZnJvbShtYXAudmFsdWVzKCkpKQogICAgfSwKICAgIC8vIOabtOaUueW9k+WJjee8lui+keeahOa6kHFxCiAgICBjaGFuZ2VDdXJyZW50U291cmNlKHNvdXJjZTogU291cmNlKSB7CiAgICAgIHRoaXMuY3VycmVudFNvdXJjZSA9IEpTT04ucGFyc2UoSlNPTi5zdHJpbmdpZnkoc291cmNlKSkKICAgIH0sCiAgICAvLyB1cGRhdGUgZWRpdFRhYiB0YWJOYW1lIGFuZCBlZGl0VGFiIGluZm8KICAgIGNoYW5nZVRhYk5hbWUodGFiTmFtZTogc3RyaW5nKSB7CiAgICAgIHRoaXMuY3VycmVudFRhYiA9IHRhYk5hbWUKICAgICAgbG9jYWxTdG9yYWdlLnNldEl0ZW0oJ3RhYk5hbWUnLCB0YWJOYW1lKQogICAgfSwKICAgIGNoYW5nZUVkaXRUYWJTb3VyY2Uoc291cmNlOiBTb3VyY2UpIHsKICAgICAgdGhpcy5lZGl0VGFiU291cmNlID0gSlNPTi5wYXJzZShKU09OLnN0cmluZ2lmeShzb3VyY2UpKQogICAgfSwKICAgIGVkaXRIaXN0b3J5KGhpc3Rvcnk6IFNvdXJjZSkgewogICAgICBsZXQgaGlzdG9yeU9iagogICAgICBpZiAobG9jYWxTdG9yYWdlLmdldEl0ZW0oJ2hpc3RvcnknKSkgewogICAgICAgIGhpc3RvcnlPYmogPSBKU09OLnBhcnNlKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCdoaXN0b3J5JykhKQogICAgICAgIGhpc3RvcnlPYmoubmV3LnB1c2goaGlzdG9yeSkKICAgICAgICBpZiAoaGlzdG9yeU9iai5uZXcubGVuZ3RoID4gNTApIHsKICAgICAgICAgIGhpc3RvcnlPYmoubmV3LnNoaWZ0KCkKICAgICAgICB9CiAgICAgICAgaWYgKGhpc3RvcnlPYmoub2xkLmxlbmd0aCA+IDUwKSB7CiAgICAgICAgICBoaXN0b3J5T2JqLm9sZC5zaGlmdCgpCiAgICAgICAgfQogICAgICAgIGxvY2FsU3RvcmFnZS5zZXRJdGVtKCdoaXN0b3J5JywgSlNPTi5zdHJpbmdpZnkoaGlzdG9yeU9iaikpCiAgICAgIH0gZWxzZSB7CiAgICAgICAgY29uc3QgYXJyID0geyBuZXc6IFtoaXN0b3J5XSwgb2xkOiBbXSB9CiAgICAgICAgbG9jYWxTdG9yYWdlLnNldEl0ZW0oJ2hpc3RvcnknLCBKU09OLnN0cmluZ2lmeShhcnIpKQogICAgICB9CiAgICB9LAogICAgZWRpdEhpc3RvcnlVbmRvKCkgewogICAgICBpZiAobG9jYWxTdG9yYWdlLmdldEl0ZW0oJ2hpc3RvcnknKSkgewogICAgICAgIGNvbnN0IGhpc3RvcnlPYmogPSBKU09OLnBhcnNlKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCdoaXN0b3J5JykhKQogICAgICAgIGhpc3RvcnlPYmoub2xkLnB1c2godGhpcy5jdXJyZW50U291cmNlKQogICAgICAgIGlmIChoaXN0b3J5T2JqLm5ldy5sZW5ndGgpIHsKICAgICAgICAgIHRoaXMuY3VycmVudFNvdXJjZSA9IGhpc3RvcnlPYmoubmV3LnBvcCgpCiAgICAgICAgfQogICAgICAgIGxvY2FsU3RvcmFnZS5zZXRJdGVtKCdoaXN0b3J5JywgSlNPTi5zdHJpbmdpZnkoaGlzdG9yeU9iaikpCiAgICAgIH0KICAgIH0sCiAgICBjbGVhckFsbEhpc3RvcnkoKSB7CiAgICAgIGxvY2FsU3RvcmFnZS5zZXRJdGVtKCdoaXN0b3J5JywgSlNPTi5zdHJpbmdpZnkoeyBuZXc6IFtdLCBvbGQ6IFtdIH0pKQogICAgfSwKICAgIGNsZWFyRWRpdCgpIHsKICAgICAgdGhpcy5lZGl0VGFiU291cmNlID0ge30gYXMgU291cmNlCiAgICAgIHRoaXMuY3VycmVudFNvdXJjZSA9IEpTT04ucGFyc2UoSlNPTi5zdHJpbmdpZnkoZW1wdHlTb3VyY2UpKSAvL+WkjeWItuS4gOS7veaWsOWvueixoQogICAgfSwKCiAgICAvLyBjbGVhciBhbGwgc291cmNlCiAgICBjbGVhckFsbFNvdXJjZSgpIHsKICAgICAgdGhpcy5ib29rU291cmNlcyA9IFtdCiAgICAgIHRoaXMucnNzU291cmNlcyA9IFtdCiAgICAgIHRoaXMuc2F2ZWRTb3VyY2VzID0gW10KICAgIH0sCiAgfSwKfSkK
+import { defineStore } from 'pinia'
+import {
+  emptyBookSource,
+  emptyRssSource,
+  getSourceUniqueKey,
+  convertSourcesToMap,
+} from '@utils/souce'
+import type { BookSoure, RssSource, Source } from '@/source'
+
+const isBookSource = /bookSource/i.test(location.href)
+const emptySource = isBookSource ? emptyBookSource : emptyRssSource
+
+export const useSourceStore = defineStore('source', {
+  state: () => {
+    return {
+      bookSources: shallowRef([] as BookSoure[]), // 临时存放所有书源,
+      rssSources: shallowRef([] as RssSource[]), // 临时存放所有订阅源
+      savedSources: [] as Source[], // 批量保存到阅读app成功的源
+      currentSource: JSON.parse(JSON.stringify(emptySource)) as Source, // 当前编辑的源
+      currentTab: localStorage.getItem('tabName') || 'editTab',
+      editTabSource: {} as Source, // 生成序列化的json数据
+      isDebuging: false,
+    }
+  },
+  getters: {
+    sources: (state): Source[] =>
+      isBookSource ? state.bookSources : state.rssSources,
+    sourcesMap: function (): Map<string, Source> {
+      return convertSourcesToMap(this.sources)
+    },
+    savedSourcesMap: (state): Map<string, Source> =>
+      convertSourcesToMap(state.savedSources),
+    currentSourceUrl: state =>
+      isBookSource
+        ? (state.currentSource as BookSoure).bookSourceUrl
+        : (state.currentSource as RssSource).sourceUrl,
+    searchKey: (state): string =>
+      isBookSource
+        ? (state.currentSource as BookSoure)?.ruleSearch?.checkKeyWord || '我的'
+        : '',
+  },
+  actions: {
+    startDebug() {
+      this.currentTab = 'editDebug'
+      this.isDebuging = true
+    },
+    debugFinish() {
+      this.isDebuging = false
+    },
+
+    //拉取源后保存
+    saveSources(data: Source[]) {
+      if (isBookSource) {
+        this.bookSources = markRaw(data) as BookSoure[]
+      } else {
+        this.rssSources = markRaw(data) as RssSource[]
+      }
+    },
+    //批量推送
+    setPushReturnSources(returnSoures: Source[]) {
+      this.savedSources = returnSoures
+    },
+    //删除源
+    deleteSources(data: Source[]) {
+      const sources: Source[] = isBookSource
+        ? this.bookSources
+        : this.rssSources
+      data.forEach(source => {
+        const index = sources.indexOf(source)
+        if (index > -1) sources.splice(index, 1)
+      })
+    },
+    //保存当前编辑源
+    saveCurrentSource() {
+      const source = this.currentSource,
+        map = this.sourcesMap
+      map.set(getSourceUniqueKey(source), JSON.parse(JSON.stringify(source)))
+      this.saveSources(Array.from(map.values()))
+    },
+    // 更改当前编辑的源qq
+    changeCurrentSource(source: Source) {
+      this.currentSource = JSON.parse(JSON.stringify(source))
+    },
+    // update editTab tabName and editTab info
+    changeTabName(tabName: string) {
+      this.currentTab = tabName
+      localStorage.setItem('tabName', tabName)
+    },
+    changeEditTabSource(source: Source) {
+      this.editTabSource = JSON.parse(JSON.stringify(source))
+    },
+    editHistory(history: Source) {
+      let historyObj
+      if (localStorage.getItem('history')) {
+        historyObj = JSON.parse(localStorage.getItem('history')!)
+        historyObj.new.push(history)
+        if (historyObj.new.length > 50) {
+          historyObj.new.shift()
+        }
+        if (historyObj.old.length > 50) {
+          historyObj.old.shift()
+        }
+        localStorage.setItem('history', JSON.stringify(historyObj))
+      } else {
+        const arr = { new: [history], old: [] }
+        localStorage.setItem('history', JSON.stringify(arr))
+      }
+    },
+    editHistoryUndo() {
+      if (localStorage.getItem('history')) {
+        const historyObj = JSON.parse(localStorage.getItem('history')!)
+        historyObj.old.push(this.currentSource)
+        if (historyObj.new.length) {
+          this.currentSource = historyObj.new.pop()
+        }
+        localStorage.setItem('history', JSON.stringify(historyObj))
+      }
+    },
+    clearAllHistory() {
+      localStorage.setItem('history', JSON.stringify({ new: [], old: [] }))
+    },
+    clearEdit() {
+      this.editTabSource = {} as Source
+      this.currentSource = JSON.parse(JSON.stringify(emptySource)) //复制一份新对象
+    },
+
+    // clear all source
+    clearAllSource() {
+      this.bookSources = []
+      this.rssSources = []
+      this.savedSources = []
+    },
+  },
+})

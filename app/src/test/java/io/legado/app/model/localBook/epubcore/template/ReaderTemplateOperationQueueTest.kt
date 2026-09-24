@@ -1,1 +1,182 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db21wbGV0YWJsZURlZmVycmVkCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLk5vbkNhbmNlbGxhYmxlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuU3VwZXJ2aXNvckpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmNhbmNlbAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmlzQWN0aXZlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMucnVuQmxvY2tpbmcKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhUaW1lb3V0CmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRTYW1lCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBSZWFkZXJUZW1wbGF0ZU9wZXJhdGlvblF1ZXVlVGVzdCB7CiAgICBAVGVzdAogICAgZnVuIGRlbGl2ZXJlZEltcG9ydFdhaXRzRm9ySW5pdGlhbExvYWRXaXRob3V0QW5JZGxlR2FwKCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgdmFsIG93bmVyID0gQ29yb3V0aW5lU2NvcGUoU3VwZXJ2aXNvckpvYigpICsgRGlzcGF0Y2hlcnMuVW5jb25maW5lZCkKICAgICAgICB2YWwgcmVsZWFzZUxvYWQgPSBDb21wbGV0YWJsZURlZmVycmVkPFVuaXQ+KCkKICAgICAgICB2YWwgcHJvYmUgPSBQcm9iZShvd25lcikKICAgICAgICB2YWwgb3JkZXIgPSBhcnJheUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB0cnkgewogICAgICAgICAgICBhc3NlcnRUcnVlKHByb2JlLnF1ZXVlLnN1Ym1pdCB7CiAgICAgICAgICAgICAgICBvcmRlci5hZGQoImxvYWRpbmciKQogICAgICAgICAgICAgICAgcmVsZWFzZUxvYWQuYXdhaXQoKQogICAgICAgICAgICAgICAgb3JkZXIuYWRkKCJsb2FkZWQiKQogICAgICAgICAgICB9KQogICAgICAgICAgICBhc3NlcnRUcnVlKHByb2JlLnF1ZXVlLnN1Ym1pdChlbnF1ZXVlID0gdHJ1ZSkgeyBvcmRlci5hZGQoImltcG9ydGVkIikgfSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigibG9hZGluZyIpLCBvcmRlcikKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZih0cnVlKSwgcHJvYmUuYnVzeUNoYW5nZXMpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoInN0YXJ0IiksIHByb2JlLmNhbGxiYWNrcykKCiAgICAgICAgICAgIHJlbGVhc2VMb2FkLmNvbXBsZXRlKFVuaXQpCiAgICAgICAgICAgIHdpdGhUaW1lb3V0KDVfMDAwKSB7IHByb2JlLmlkbGUuYXdhaXQoKSB9CgogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJsb2FkaW5nIiwgImxvYWRlZCIsICJpbXBvcnRlZCIpLCBvcmRlcikKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZih0cnVlLCBmYWxzZSksIHByb2JlLmJ1c3lDaGFuZ2VzKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJzdGFydCIsICJzdGFydCIpLCBwcm9iZS5jYWxsYmFja3MpCiAgICAgICAgICAgIGFzc2VydFRydWUocHJvYmUuZXJyb3JzLmlzRW1wdHkoKSkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICByZWxlYXNlTG9hZC5jb21wbGV0ZShVbml0KQogICAgICAgICAgICBvd25lci5jYW5jZWwoKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlcGVhdGVkVXNlckFjdGlvbnNBcmVSZWplY3RlZFVudGlsQWNjZXB0ZWRXb3JrRmluaXNoZXMoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YWwgb3duZXIgPSBDb3JvdXRpbmVTY29wZShTdXBlcnZpc29ySm9iKCkgKyBEaXNwYXRjaGVycy5VbmNvbmZpbmVkKQogICAgICAgIHZhbCByZWxlYXNlU2F2ZSA9IENvbXBsZXRhYmxlRGVmZXJyZWQ8VW5pdD4oKQogICAgICAgIHZhbCBwcm9iZSA9IFByb2JlKG93bmVyKQogICAgICAgIHZhciB3cml0ZXMgPSAwCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShwcm9iZS5xdWV1ZS5zdWJtaXQgeyByZWxlYXNlU2F2ZS5hd2FpdCgpOyB3cml0ZXMrKyB9KQogICAgICAgICAgICBhc3NlcnRGYWxzZShwcm9iZS5xdWV1ZS5zdWJtaXQgeyB3cml0ZXMrKyB9KQogICAgICAgICAgICBhc3NlcnRGYWxzZShwcm9iZS5xdWV1ZS5zdWJtaXQgeyB3cml0ZXMrKyB9KQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMCwgd3JpdGVzKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJzdGFydCIpLCBwcm9iZS5jYWxsYmFja3MpCgogICAgICAgICAgICByZWxlYXNlU2F2ZS5jb21wbGV0ZShVbml0KQogICAgICAgICAgICB3aXRoVGltZW91dCg1XzAwMCkgeyBwcm9iZS5pZGxlLmF3YWl0KCkgfQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMSwgd3JpdGVzKQogICAgICAgICAgICBhc3NlcnRUcnVlKHByb2JlLnF1ZXVlLnN1Ym1pdCB7IHdyaXRlcysrIH0pCiAgICAgICAgICAgIGFzc2VydEVxdWFscygyLCB3cml0ZXMpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YodHJ1ZSwgZmFsc2UsIHRydWUsIGZhbHNlKSwgcHJvYmUuYnVzeUNoYW5nZXMpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgcmVsZWFzZVNhdmUuY29tcGxldGUoVW5pdCkKICAgICAgICAgICAgb3duZXIuY2FuY2VsKCkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBxdWV1ZWRGaWxlUmVzdWx0U3Vydml2ZXNPd25lckNhbmNlbGxhdGlvbldoaWxlV2FpdGluZ0ZvckFDb21taXQoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YWwgb3duZXIgPSBDb3JvdXRpbmVTY29wZShTdXBlcnZpc29ySm9iKCkgKyBEaXNwYXRjaGVycy5VbmNvbmZpbmVkKQogICAgICAgIHZhbCByZWxlYXNlQ29tbWl0ID0gQ29tcGxldGFibGVEZWZlcnJlZDxVbml0PigpCiAgICAgICAgdmFsIHByb2JlID0gUHJvYmUob3duZXIpCiAgICAgICAgdmFsIG9yZGVyID0gYXJyYXlMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShwcm9iZS5xdWV1ZS5zdWJtaXQgewogICAgICAgICAgICAgICAgd2l0aENvbnRleHQoTm9uQ2FuY2VsbGFibGUpIHsKICAgICAgICAgICAgICAgICAgICBvcmRlci5hZGQoInNhdmluZyIpCiAgICAgICAgICAgICAgICAgICAgcmVsZWFzZUNvbW1pdC5hd2FpdCgpCiAgICAgICAgICAgICAgICAgICAgb3JkZXIuYWRkKCJzYXZlZCIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0pCiAgICAgICAgICAgIGFzc2VydFRydWUocHJvYmUucXVldWUuc3VibWl0KGVucXVldWUgPSB0cnVlKSB7IG9yZGVyLmFkZCgiaW1wb3J0ZWQiKSB9KQogICAgICAgICAgICBvd25lci5jYW5jZWwoKQogICAgICAgICAgICBhc3NlcnRGYWxzZShvd25lci5pc0FjdGl2ZSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigic2F2aW5nIiksIG9yZGVyKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKHRydWUpLCBwcm9iZS5idXN5Q2hhbmdlcykKCiAgICAgICAgICAgIHJlbGVhc2VDb21taXQuY29tcGxldGUoVW5pdCkKICAgICAgICAgICAgd2l0aFRpbWVvdXQoNV8wMDApIHsgcHJvYmUuaWRsZS5hd2FpdCgpIH0KCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoInNhdmluZyIsICJzYXZlZCIsICJpbXBvcnRlZCIpLCBvcmRlcikKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZih0cnVlLCBmYWxzZSksIHByb2JlLmJ1c3lDaGFuZ2VzKQogICAgICAgICAgICBhc3NlcnRUcnVlKHByb2JlLmVycm9ycy5pc0VtcHR5KCkpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgcmVsZWFzZUNvbW1pdC5jb21wbGV0ZShVbml0KQogICAgICAgICAgICBvd25lci5jYW5jZWwoKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGZhaWxlZExvYWRSZXBvcnRzQmVmb3JlVGhlUXVldWVkSW1wb3J0U3RhcnRzQW5kRG9lc05vdERyb3BJdCgpID0gcnVuQmxvY2tpbmcgewogICAgICAgIHZhbCBvd25lciA9IENvcm91dGluZVNjb3BlKFN1cGVydmlzb3JKb2IoKSArIERpc3BhdGNoZXJzLlVuY29uZmluZWQpCiAgICAgICAgdmFsIHJlbGVhc2VMb2FkID0gQ29tcGxldGFibGVEZWZlcnJlZDxVbml0PigpCiAgICAgICAgdmFsIGZhaWx1cmUgPSBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oImludmFsaWQgc2F2ZWQgbGlicmFyeSIpCiAgICAgICAgdmFsIHByb2JlID0gUHJvYmUob3duZXIpCiAgICAgICAgdmFyIGltcG9ydGVkID0gZmFsc2UKICAgICAgICB0cnkgewogICAgICAgICAgICBhc3NlcnRUcnVlKHByb2JlLnF1ZXVlLnN1Ym1pdCB7IHJlbGVhc2VMb2FkLmF3YWl0KCk7IHRocm93IGZhaWx1cmUgfSkKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShwcm9iZS5xdWV1ZS5zdWJtaXQoZW5xdWV1ZSA9IHRydWUpIHsgaW1wb3J0ZWQgPSB0cnVlIH0pCiAgICAgICAgICAgIHJlbGVhc2VMb2FkLmNvbXBsZXRlKFVuaXQpCiAgICAgICAgICAgIHdpdGhUaW1lb3V0KDVfMDAwKSB7IHByb2JlLmlkbGUuYXdhaXQoKSB9CgogICAgICAgICAgICBhc3NlcnRUcnVlKGltcG9ydGVkKQogICAgICAgICAgICBhc3NlcnRTYW1lKGZhaWx1cmUsIHByb2JlLmVycm9ycy5zaW5nbGUoKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigic3RhcnQiLCAiZXJyb3IiLCAic3RhcnQiKSwgcHJvYmUuY2FsbGJhY2tzKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKHRydWUsIGZhbHNlKSwgcHJvYmUuYnVzeUNoYW5nZXMpCiAgICAgICAgICAgIGFzc2VydFRydWUob3duZXIuaXNBY3RpdmUpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgcmVsZWFzZUxvYWQuY29tcGxldGUoVW5pdCkKICAgICAgICAgICAgb3duZXIuY2FuY2VsKCkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBjYW5jZWxsYXRpb25PZk9yZGluYXJ5TG9hZGluZ1JlbGVhc2VzVGhlTmV4dEFjY2VwdGVkUmVzdWx0KCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgdmFsIG93bmVyID0gQ29yb3V0aW5lU2NvcGUoU3VwZXJ2aXNvckpvYigpICsgRGlzcGF0Y2hlcnMuVW5jb25maW5lZCkKICAgICAgICB2YWwgbmV2ZXJMb2FkZWQgPSBDb21wbGV0YWJsZURlZmVycmVkPFVuaXQ+KCkKICAgICAgICB2YWwgcHJvYmUgPSBQcm9iZShvd25lcikKICAgICAgICB2YXIgaW1wb3J0ZWQgPSBmYWxzZQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGFzc2VydFRydWUocHJvYmUucXVldWUuc3VibWl0IHsgbmV2ZXJMb2FkZWQuYXdhaXQoKSB9KQogICAgICAgICAgICBhc3NlcnRUcnVlKHByb2JlLnF1ZXVlLnN1Ym1pdChlbnF1ZXVlID0gdHJ1ZSkgeyBpbXBvcnRlZCA9IHRydWUgfSkKICAgICAgICAgICAgb3duZXIuY2FuY2VsKCkKICAgICAgICAgICAgd2l0aFRpbWVvdXQoNV8wMDApIHsgcHJvYmUuaWRsZS5hd2FpdCgpIH0KCiAgICAgICAgICAgIGFzc2VydFRydWUoaW1wb3J0ZWQpCiAgICAgICAgICAgIGFzc2VydFRydWUocHJvYmUuZXJyb3JzLmlzRW1wdHkoKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZih0cnVlLCBmYWxzZSksIHByb2JlLmJ1c3lDaGFuZ2VzKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIG93bmVyLmNhbmNlbCgpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gY2xlYXJlZE93bmVyUmVqZWN0c05ld1VpV29ya0J1dENhbkZpbmlzaEFuQWxyZWFkeURlbGl2ZXJlZEZpbGVSZXN1bHQoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YWwgb3duZXIgPSBDb3JvdXRpbmVTY29wZShTdXBlcnZpc29ySm9iKCkgKyBEaXNwYXRjaGVycy5VbmNvbmZpbmVkKQogICAgICAgIHZhbCBwcm9iZSA9IFByb2JlKG93bmVyKQogICAgICAgIHZhciBleGVjdXRlZCA9IDAKICAgICAgICBvd25lci5jYW5jZWwoKQoKICAgICAgICBhc3NlcnRGYWxzZShwcm9iZS5xdWV1ZS5zdWJtaXQgeyBleGVjdXRlZCsrIH0pCiAgICAgICAgYXNzZXJ0VHJ1ZShwcm9iZS5xdWV1ZS5zdWJtaXQoZW5xdWV1ZSA9IHRydWUpIHsgZXhlY3V0ZWQrKyB9KQogICAgICAgIHdpdGhUaW1lb3V0KDVfMDAwKSB7IHByb2JlLmlkbGUuYXdhaXQoKSB9CgogICAgICAgIGFzc2VydEVxdWFscygxLCBleGVjdXRlZCkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKHRydWUsIGZhbHNlKSwgcHJvYmUuYnVzeUNoYW5nZXMpCiAgICAgICAgYXNzZXJ0VHJ1ZShwcm9iZS5lcnJvcnMuaXNFbXB0eSgpKQogICAgfQoKICAgIHByaXZhdGUgY2xhc3MgUHJvYmUoc2NvcGU6IENvcm91dGluZVNjb3BlKSB7CiAgICAgICAgdmFsIGJ1c3lDaGFuZ2VzID0gYXJyYXlMaXN0T2Y8Qm9vbGVhbj4oKQogICAgICAgIHZhbCBjYWxsYmFja3MgPSBhcnJheUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB2YWwgZXJyb3JzID0gYXJyYXlMaXN0T2Y8VGhyb3dhYmxlPigpCiAgICAgICAgdmFsIGlkbGUgPSBDb21wbGV0YWJsZURlZmVycmVkPFVuaXQ+KCkKICAgICAgICB2YWwgcXVldWUgPSBSZWFkZXJUZW1wbGF0ZU9wZXJhdGlvblF1ZXVlKAogICAgICAgICAgICBzY29wZSA9IHNjb3BlLAogICAgICAgICAgICBvbkJ1c3lDaGFuZ2VkID0geyBidXN5IC0+CiAgICAgICAgICAgICAgICBidXN5Q2hhbmdlcy5hZGQoYnVzeSkKICAgICAgICAgICAgICAgIGlmICghYnVzeSkgaWRsZS5jb21wbGV0ZShVbml0KQogICAgICAgICAgICB9LAogICAgICAgICAgICBvblN0YXJ0ID0geyBjYWxsYmFja3MuYWRkKCJzdGFydCIpIH0sCiAgICAgICAgICAgIG9uRXJyb3IgPSB7IGVycm9yIC0+IGVycm9ycy5hZGQoZXJyb3IpOyBjYWxsYmFja3MuYWRkKCJlcnJvciIpIH0KICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.template
+
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeout
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertSame
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ReaderTemplateOperationQueueTest {
+    @Test
+    fun deliveredImportWaitsForInitialLoadWithoutAnIdleGap() = runBlocking {
+        val owner = CoroutineScope(SupervisorJob() + Dispatchers.Unconfined)
+        val releaseLoad = CompletableDeferred<Unit>()
+        val probe = Probe(owner)
+        val order = arrayListOf<String>()
+        try {
+            assertTrue(probe.queue.submit {
+                order.add("loading")
+                releaseLoad.await()
+                order.add("loaded")
+            })
+            assertTrue(probe.queue.submit(enqueue = true) { order.add("imported") })
+            assertEquals(listOf("loading"), order)
+            assertEquals(listOf(true), probe.busyChanges)
+            assertEquals(listOf("start"), probe.callbacks)
+
+            releaseLoad.complete(Unit)
+            withTimeout(5_000) { probe.idle.await() }
+
+            assertEquals(listOf("loading", "loaded", "imported"), order)
+            assertEquals(listOf(true, false), probe.busyChanges)
+            assertEquals(listOf("start", "start"), probe.callbacks)
+            assertTrue(probe.errors.isEmpty())
+        } finally {
+            releaseLoad.complete(Unit)
+            owner.cancel()
+        }
+    }
+
+    @Test
+    fun repeatedUserActionsAreRejectedUntilAcceptedWorkFinishes() = runBlocking {
+        val owner = CoroutineScope(SupervisorJob() + Dispatchers.Unconfined)
+        val releaseSave = CompletableDeferred<Unit>()
+        val probe = Probe(owner)
+        var writes = 0
+        try {
+            assertTrue(probe.queue.submit { releaseSave.await(); writes++ })
+            assertFalse(probe.queue.submit { writes++ })
+            assertFalse(probe.queue.submit { writes++ })
+            assertEquals(0, writes)
+            assertEquals(listOf("start"), probe.callbacks)
+
+            releaseSave.complete(Unit)
+            withTimeout(5_000) { probe.idle.await() }
+            assertEquals(1, writes)
+            assertTrue(probe.queue.submit { writes++ })
+            assertEquals(2, writes)
+            assertEquals(listOf(true, false, true, false), probe.busyChanges)
+        } finally {
+            releaseSave.complete(Unit)
+            owner.cancel()
+        }
+    }
+
+    @Test
+    fun queuedFileResultSurvivesOwnerCancellationWhileWaitingForACommit() = runBlocking {
+        val owner = CoroutineScope(SupervisorJob() + Dispatchers.Unconfined)
+        val releaseCommit = CompletableDeferred<Unit>()
+        val probe = Probe(owner)
+        val order = arrayListOf<String>()
+        try {
+            assertTrue(probe.queue.submit {
+                withContext(NonCancellable) {
+                    order.add("saving")
+                    releaseCommit.await()
+                    order.add("saved")
+                }
+            })
+            assertTrue(probe.queue.submit(enqueue = true) { order.add("imported") })
+            owner.cancel()
+            assertFalse(owner.isActive)
+            assertEquals(listOf("saving"), order)
+            assertEquals(listOf(true), probe.busyChanges)
+
+            releaseCommit.complete(Unit)
+            withTimeout(5_000) { probe.idle.await() }
+
+            assertEquals(listOf("saving", "saved", "imported"), order)
+            assertEquals(listOf(true, false), probe.busyChanges)
+            assertTrue(probe.errors.isEmpty())
+        } finally {
+            releaseCommit.complete(Unit)
+            owner.cancel()
+        }
+    }
+
+    @Test
+    fun failedLoadReportsBeforeTheQueuedImportStartsAndDoesNotDropIt() = runBlocking {
+        val owner = CoroutineScope(SupervisorJob() + Dispatchers.Unconfined)
+        val releaseLoad = CompletableDeferred<Unit>()
+        val failure = IllegalArgumentException("invalid saved library")
+        val probe = Probe(owner)
+        var imported = false
+        try {
+            assertTrue(probe.queue.submit { releaseLoad.await(); throw failure })
+            assertTrue(probe.queue.submit(enqueue = true) { imported = true })
+            releaseLoad.complete(Unit)
+            withTimeout(5_000) { probe.idle.await() }
+
+            assertTrue(imported)
+            assertSame(failure, probe.errors.single())
+            assertEquals(listOf("start", "error", "start"), probe.callbacks)
+            assertEquals(listOf(true, false), probe.busyChanges)
+            assertTrue(owner.isActive)
+        } finally {
+            releaseLoad.complete(Unit)
+            owner.cancel()
+        }
+    }
+
+    @Test
+    fun cancellationOfOrdinaryLoadingReleasesTheNextAcceptedResult() = runBlocking {
+        val owner = CoroutineScope(SupervisorJob() + Dispatchers.Unconfined)
+        val neverLoaded = CompletableDeferred<Unit>()
+        val probe = Probe(owner)
+        var imported = false
+        try {
+            assertTrue(probe.queue.submit { neverLoaded.await() })
+            assertTrue(probe.queue.submit(enqueue = true) { imported = true })
+            owner.cancel()
+            withTimeout(5_000) { probe.idle.await() }
+
+            assertTrue(imported)
+            assertTrue(probe.errors.isEmpty())
+            assertEquals(listOf(true, false), probe.busyChanges)
+        } finally {
+            owner.cancel()
+        }
+    }
+
+    @Test
+    fun clearedOwnerRejectsNewUiWorkButCanFinishAnAlreadyDeliveredFileResult() = runBlocking {
+        val owner = CoroutineScope(SupervisorJob() + Dispatchers.Unconfined)
+        val probe = Probe(owner)
+        var executed = 0
+        owner.cancel()
+
+        assertFalse(probe.queue.submit { executed++ })
+        assertTrue(probe.queue.submit(enqueue = true) { executed++ })
+        withTimeout(5_000) { probe.idle.await() }
+
+        assertEquals(1, executed)
+        assertEquals(listOf(true, false), probe.busyChanges)
+        assertTrue(probe.errors.isEmpty())
+    }
+
+    private class Probe(scope: CoroutineScope) {
+        val busyChanges = arrayListOf<Boolean>()
+        val callbacks = arrayListOf<String>()
+        val errors = arrayListOf<Throwable>()
+        val idle = CompletableDeferred<Unit>()
+        val queue = ReaderTemplateOperationQueue(
+            scope = scope,
+            onBusyChanged = { busy ->
+                busyChanges.add(busy)
+                if (!busy) idle.complete(Unit)
+            },
+            onStart = { callbacks.add("start") },
+            onError = { error -> errors.add(error); callbacks.add("error") }
+        )
+    }
+}

@@ -1,1 +1,115 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLkZpbGVPdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKaW1wb3J0IGphdmEudXRpbC56aXAuWmlwRmlsZQoKaW50ZXJuYWwgZGF0YSBjbGFzcyBFeHRyYWN0ZWRCdWJibGVQYWNrYWdlKAogICAgdmFsIG1hbmlmZXN0RmlsZTogRmlsZSwKICAgIHZhbCBlbnRyeUNvdW50OiBJbnQsCiAgICB2YWwgZXh0cmFjdGVkQnl0ZXM6IExvbmcKKQoKaW50ZXJuYWwgb2JqZWN0IEJ1YmJsZVBhY2thZ2VBcmNoaXZlIHsKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BTklGRVNUX05BTUUgPSAiYnViYmxlLmpzb24iCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfQVJDSElWRV9CWVRFUyA9IDI1NkwgKiAxMDI0TCAqIDEwMjRMCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfRU5UUklFUyA9IDJfMDQ4CiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfU0lOR0xFX0ZJTEVfQllURVMgPSAxMjhMICogMTAyNEwgKiAxMDI0TAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1RPVEFMX0JZVEVTID0gNTEyTCAqIDEwMjRMICogMTAyNEwKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9NQU5JRkVTVF9CWVRFUyA9IDUxMkwgKiAxMDI0TAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0NPTVBSRVNTSU9OX1JBVElPID0gMjUwTAoKICAgIGZ1biBleHRyYWN0KHppcEZpbGU6IEZpbGUsIGRlc3RpbmF0aW9uOiBGaWxlKTogRXh0cmFjdGVkQnViYmxlUGFja2FnZSB7CiAgICAgICAgcmVxdWlyZSh6aXBGaWxlLmlzRmlsZSkgeyAiYnViYmxlIHBhY2thZ2UgWklQIGRvZXMgbm90IGV4aXN0IiB9CiAgICAgICAgaWYgKHppcEZpbGUubGVuZ3RoKCkgPiBNQVhfQVJDSElWRV9CWVRFUykgewogICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiYnViYmxlIHBhY2thZ2UgZXhjZWVkcyB0aGUgMjU2IE1pQiBzYWZldHkgbGltaXQiKQogICAgICAgIH0KICAgICAgICByZXF1aXJlKCFkZXN0aW5hdGlvbi5leGlzdHMoKSkgeyAiYnViYmxlIGV4dHJhY3Rpb24gZGlyZWN0b3J5IGFscmVhZHkgZXhpc3RzIiB9CiAgICAgICAgY2hlY2soZGVzdGluYXRpb24ubWtkaXJzKCkpIHsgImZhaWxlZCB0byBjcmVhdGUgYnViYmxlIGV4dHJhY3Rpb24gZGlyZWN0b3J5IiB9CgogICAgICAgIHZhciBlbnRyeUNvdW50ID0gMAogICAgICAgIHZhciB0b3RhbEJ5dGVzID0gMEwKICAgICAgICB2YXIgbWFuaWZlc3Q6IEZpbGU/ID0gbnVsbAogICAgICAgIHZhbCBwYXRocyA9IEhhc2hTZXQ8U3RyaW5nPigpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgWmlwRmlsZSh6aXBGaWxlKS51c2UgeyB6aXAgLT4KICAgICAgICAgICAgICAgIHZhbCBlbnRyaWVzID0gemlwLmVudHJpZXMoKQogICAgICAgICAgICAgICAgd2hpbGUgKGVudHJpZXMuaGFzTW9yZUVsZW1lbnRzKCkpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgZW50cnkgPSBlbnRyaWVzLm5leHRFbGVtZW50KCkKICAgICAgICAgICAgICAgICAgICBlbnRyeUNvdW50KysKICAgICAgICAgICAgICAgICAgICBpZiAoZW50cnlDb3VudCA+IE1BWF9FTlRSSUVTKSB0aHJvdyBJT0V4Y2VwdGlvbigiYnViYmxlIHBhY2thZ2UgY29udGFpbnMgdG9vIG1hbnkgZW50cmllcyIpCiAgICAgICAgICAgICAgICAgICAgdmFsIHJlbGF0aXZlUGF0aCA9IHZhbGlkYXRlRW50cnlOYW1lKGVudHJ5Lm5hbWUpCiAgICAgICAgICAgICAgICAgICAgdmFsIHBhdGhLZXkgPSByZWxhdGl2ZVBhdGgubG93ZXJjYXNlKExvY2FsZS5ST09UKQogICAgICAgICAgICAgICAgICAgIGlmICghcGF0aHMuYWRkKHBhdGhLZXkpKSB0aHJvdyBJT0V4Y2VwdGlvbigiYnViYmxlIHBhY2thZ2UgY29udGFpbnMgZHVwbGljYXRlIHBhdGhzIikKICAgICAgICAgICAgICAgICAgICB2YWwgdGFyZ2V0ID0gRmlsZShkZXN0aW5hdGlvbiwgcmVsYXRpdmVQYXRoKS5jYW5vbmljYWxGaWxlCiAgICAgICAgICAgICAgICAgICAgdmFsIHJvb3QgPSBkZXN0aW5hdGlvbi5jYW5vbmljYWxGaWxlCiAgICAgICAgICAgICAgICAgICAgaWYgKHRhcmdldCAhPSByb290ICYmIHRhcmdldC5wYXJlbnRGaWxlICE9IHJvb3QgJiYgIXRhcmdldC50b1BhdGgoKS5zdGFydHNXaXRoKHJvb3QudG9QYXRoKCkpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJidWJibGUgcGFja2FnZSBlbnRyeSBlc2NhcGVzIGV4dHJhY3Rpb24gZGlyZWN0b3J5IikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaWYgKGVudHJ5LmlzRGlyZWN0b3J5KSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNoZWNrKHRhcmdldC5ta2RpcnMoKSB8fCB0YXJnZXQuaXNEaXJlY3RvcnkpIHsgImZhaWxlZCB0byBjcmVhdGUgYnViYmxlIHBhY2thZ2UgZGlyZWN0b3J5IiB9CiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHRhcmdldC5wYXJlbnRGaWxlPy5sZXQgeyBwYXJlbnQgLT4KICAgICAgICAgICAgICAgICAgICAgICAgY2hlY2socGFyZW50Lm1rZGlycygpIHx8IHBhcmVudC5pc0RpcmVjdG9yeSkgeyAiZmFpbGVkIHRvIGNyZWF0ZSBidWJibGUgcGFja2FnZSBkaXJlY3RvcnkiIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgdmFyIGZpbGVCeXRlcyA9IDBMCiAgICAgICAgICAgICAgICAgICAgemlwLmdldElucHV0U3RyZWFtKGVudHJ5KS51c2UgeyBpbnB1dCAtPgogICAgICAgICAgICAgICAgICAgICAgICBGaWxlT3V0cHV0U3RyZWFtKHRhcmdldCkudXNlIHsgb3V0cHV0IC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgYnVmZmVyID0gQnl0ZUFycmF5KERFRkFVTFRfQlVGRkVSX1NJWkUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBjb3VudCA9IGlucHV0LnJlYWQoYnVmZmVyKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChjb3VudCA8IDApIGJyZWFrCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZmlsZUJ5dGVzICs9IGNvdW50LnRvTG9uZygpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdG90YWxCeXRlcyArPSBjb3VudC50b0xvbmcoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChmaWxlQnl0ZXMgPiBNQVhfU0lOR0xFX0ZJTEVfQllURVMpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oImJ1YmJsZSBwYWNrYWdlIGVudHJ5IGlzIHRvbyBsYXJnZSIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmICh0b3RhbEJ5dGVzID4gTUFYX1RPVEFMX0JZVEVTKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJidWJibGUgcGFja2FnZSBleHBhbmRzIGJleW9uZCB0aGUgYWxsb3dlZCBzaXplIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb3V0cHV0LndyaXRlKGJ1ZmZlciwgMCwgY291bnQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgdmFsIGNvbXByZXNzZWRTaXplID0gZW50cnkuY29tcHJlc3NlZFNpemUKICAgICAgICAgICAgICAgICAgICBpZiAoZmlsZUJ5dGVzID4gMEwgJiYgY29tcHJlc3NlZFNpemUgPj0gMEwgJiYKICAgICAgICAgICAgICAgICAgICAgICAgZmlsZUJ5dGVzIC8gY29tcHJlc3NlZFNpemUuY29lcmNlQXRMZWFzdCgxTCkgPiBNQVhfQ09NUFJFU1NJT05fUkFUSU8KICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oImJ1YmJsZSBwYWNrYWdlIGVudHJ5IGhhcyBhbiB1bnNhZmUgY29tcHJlc3Npb24gcmF0aW8iKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAodGFyZ2V0Lm5hbWUuZXF1YWxzKE1BTklGRVNUX05BTUUsIGlnbm9yZUNhc2UgPSBmYWxzZSkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKG1hbmlmZXN0ICE9IG51bGwpIHRocm93IElPRXhjZXB0aW9uKCJidWJibGUgcGFja2FnZSBjb250YWlucyBtdWx0aXBsZSAkTUFOSUZFU1RfTkFNRSBmaWxlcyIpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChmaWxlQnl0ZXMgPiBNQVhfTUFOSUZFU1RfQllURVMpIHRocm93IElPRXhjZXB0aW9uKCJidWJibGUgcGFja2FnZSBtYW5pZmVzdCBpcyB0b28gbGFyZ2UiKQogICAgICAgICAgICAgICAgICAgICAgICBtYW5pZmVzdCA9IHRhcmdldAogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgbWFuaWZlc3RGaWxlID0gbWFuaWZlc3QgPzogdGhyb3cgSU9FeGNlcHRpb24oImJ1YmJsZSBwYWNrYWdlIGlzIG1pc3NpbmcgJE1BTklGRVNUX05BTUUiKQogICAgICAgICAgICByZXR1cm4gRXh0cmFjdGVkQnViYmxlUGFja2FnZShtYW5pZmVzdEZpbGUsIGVudHJ5Q291bnQsIHRvdGFsQnl0ZXMpCiAgICAgICAgfSBjYXRjaCAoZXJyb3I6IFRocm93YWJsZSkgewogICAgICAgICAgICBkZXN0aW5hdGlvbi5kZWxldGVSZWN1cnNpdmVseSgpCiAgICAgICAgICAgIHRocm93IGVycm9yCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHZhbGlkYXRlRW50cnlOYW1lKHJhd05hbWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgaWYgKHJhd05hbWUuaXNCbGFuaygpIHx8ICdcdTAwMDAnIGluIHJhd05hbWUgfHwgJ1xcJyBpbiByYXdOYW1lKSB7CiAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJidWJibGUgcGFja2FnZSBjb250YWlucyBhbiBpbnZhbGlkIHBhdGgiKQogICAgICAgIH0KICAgICAgICBpZiAocmF3TmFtZS5zdGFydHNXaXRoKCcvJykgfHwgRFJJVkVfUFJFRklYLm1hdGNoZXMocmF3TmFtZSkpIHsKICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oImJ1YmJsZSBwYWNrYWdlIGNvbnRhaW5zIGFuIGFic29sdXRlIHBhdGgiKQogICAgICAgIH0KICAgICAgICB2YWwgaXNEaXJlY3RvcnkgPSByYXdOYW1lLmVuZHNXaXRoKCcvJykKICAgICAgICB2YWwgbm9ybWFsaXplZCA9IHJhd05hbWUudHJpbUVuZCgnLycpCiAgICAgICAgdmFsIHNlZ21lbnRzID0gbm9ybWFsaXplZC5zcGxpdCgnLycpCiAgICAgICAgaWYgKHNlZ21lbnRzLmFueSB7IGl0LmlzRW1wdHkoKSB8fCBpdCA9PSAiLiIgfHwgaXQgPT0gIi4uIiB9KSB7CiAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJidWJibGUgcGFja2FnZSBjb250YWlucyBhbiB1bnNhZmUgcGF0aCIpCiAgICAgICAgfQogICAgICAgIHJldHVybiBpZiAoaXNEaXJlY3RvcnkpICIkbm9ybWFsaXplZC8iIGVsc2Ugbm9ybWFsaXplZAogICAgfQoKICAgIHByaXZhdGUgdmFsIERSSVZFX1BSRUZJWCA9IFJlZ2V4KCJeW0EtWmEtel06LioiKQp9Cg==
+package io.legado.app.help.config
+
+import java.io.File
+import java.io.FileOutputStream
+import java.io.IOException
+import java.util.Locale
+import java.util.zip.ZipFile
+
+internal data class ExtractedBubblePackage(
+    val manifestFile: File,
+    val entryCount: Int,
+    val extractedBytes: Long
+)
+
+internal object BubblePackageArchive {
+    private const val MANIFEST_NAME = "bubble.json"
+    private const val MAX_ARCHIVE_BYTES = 256L * 1024L * 1024L
+    private const val MAX_ENTRIES = 2_048
+    private const val MAX_SINGLE_FILE_BYTES = 128L * 1024L * 1024L
+    private const val MAX_TOTAL_BYTES = 512L * 1024L * 1024L
+    private const val MAX_MANIFEST_BYTES = 512L * 1024L
+    private const val MAX_COMPRESSION_RATIO = 250L
+
+    fun extract(zipFile: File, destination: File): ExtractedBubblePackage {
+        require(zipFile.isFile) { "bubble package ZIP does not exist" }
+        if (zipFile.length() > MAX_ARCHIVE_BYTES) {
+            throw IOException("bubble package exceeds the 256 MiB safety limit")
+        }
+        require(!destination.exists()) { "bubble extraction directory already exists" }
+        check(destination.mkdirs()) { "failed to create bubble extraction directory" }
+
+        var entryCount = 0
+        var totalBytes = 0L
+        var manifest: File? = null
+        val paths = HashSet<String>()
+        try {
+            ZipFile(zipFile).use { zip ->
+                val entries = zip.entries()
+                while (entries.hasMoreElements()) {
+                    val entry = entries.nextElement()
+                    entryCount++
+                    if (entryCount > MAX_ENTRIES) throw IOException("bubble package contains too many entries")
+                    val relativePath = validateEntryName(entry.name)
+                    val pathKey = relativePath.lowercase(Locale.ROOT)
+                    if (!paths.add(pathKey)) throw IOException("bubble package contains duplicate paths")
+                    val target = File(destination, relativePath).canonicalFile
+                    val root = destination.canonicalFile
+                    if (target != root && target.parentFile != root && !target.toPath().startsWith(root.toPath())) {
+                        throw IOException("bubble package entry escapes extraction directory")
+                    }
+                    if (entry.isDirectory) {
+                        check(target.mkdirs() || target.isDirectory) { "failed to create bubble package directory" }
+                        continue
+                    }
+                    target.parentFile?.let { parent ->
+                        check(parent.mkdirs() || parent.isDirectory) { "failed to create bubble package directory" }
+                    }
+                    var fileBytes = 0L
+                    zip.getInputStream(entry).use { input ->
+                        FileOutputStream(target).use { output ->
+                            val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
+                            while (true) {
+                                val count = input.read(buffer)
+                                if (count < 0) break
+                                fileBytes += count.toLong()
+                                totalBytes += count.toLong()
+                                if (fileBytes > MAX_SINGLE_FILE_BYTES) {
+                                    throw IOException("bubble package entry is too large")
+                                }
+                                if (totalBytes > MAX_TOTAL_BYTES) {
+                                    throw IOException("bubble package expands beyond the allowed size")
+                                }
+                                output.write(buffer, 0, count)
+                            }
+                        }
+                    }
+                    val compressedSize = entry.compressedSize
+                    if (fileBytes > 0L && compressedSize >= 0L &&
+                        fileBytes / compressedSize.coerceAtLeast(1L) > MAX_COMPRESSION_RATIO
+                    ) {
+                        throw IOException("bubble package entry has an unsafe compression ratio")
+                    }
+                    if (target.name.equals(MANIFEST_NAME, ignoreCase = false)) {
+                        if (manifest != null) throw IOException("bubble package contains multiple $MANIFEST_NAME files")
+                        if (fileBytes > MAX_MANIFEST_BYTES) throw IOException("bubble package manifest is too large")
+                        manifest = target
+                    }
+                }
+            }
+            val manifestFile = manifest ?: throw IOException("bubble package is missing $MANIFEST_NAME")
+            return ExtractedBubblePackage(manifestFile, entryCount, totalBytes)
+        } catch (error: Throwable) {
+            destination.deleteRecursively()
+            throw error
+        }
+    }
+
+    private fun validateEntryName(rawName: String): String {
+        if (rawName.isBlank() || '\u0000' in rawName || '\\' in rawName) {
+            throw IOException("bubble package contains an invalid path")
+        }
+        if (rawName.startsWith('/') || DRIVE_PREFIX.matches(rawName)) {
+            throw IOException("bubble package contains an absolute path")
+        }
+        val isDirectory = rawName.endsWith('/')
+        val normalized = rawName.trimEnd('/')
+        val segments = normalized.split('/')
+        if (segments.any { it.isEmpty() || it == "." || it == ".." }) {
+            throw IOException("bubble package contains an unsafe path")
+        }
+        return if (isDirectory) "$normalized/" else normalized
+    }
+
+    private val DRIVE_PREFIX = Regex("^[A-Za-z]:.*")
+}

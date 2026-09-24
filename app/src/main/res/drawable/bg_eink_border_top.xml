@@ -1,1 +1,16 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGxheWVyLWxpc3QgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIj4KICAgIDxpdGVtPgogICAgICAgIDxzaGFwZT4KICAgICAgICAgICAgPCEtLSAgICDovrnmoYbpopzoibIgICAgLS0+CiAgICAgICAgICAgIDxzb2xpZCBhbmRyb2lkOmNvbG9yPSJAY29sb3IvZGl2aWRlciIgLz4KICAgICAgICA8L3NoYXBlPgogICAgPC9pdGVtPgogICAgPCEtLSAgICDovrnmoYbkvY3nva7lkoznspfnu4YgICAgLS0+CiAgICA8aXRlbSBhbmRyb2lkOnRvcD0iMWRwIj4KICAgICAgICA8c2hhcGU+CiAgICAgICAgICAgIDwhLS0gICAg6IOM5pmv6aKc6ImyICAgIC0tPgogICAgICAgICAgICA8c29saWQgYW5kcm9pZDpjb2xvcj0iQGNvbG9yL3doaXRlIiAvPgogICAgICAgIDwvc2hhcGU+CiAgICA8L2l0ZW0+CjwvbGF5ZXItbGlzdD4=
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <!--    边框颜色    -->
+            <solid android:color="@color/divider" />
+        </shape>
+    </item>
+    <!--    边框位置和粗细    -->
+    <item android:top="1dp">
+        <shape>
+            <!--    背景颜色    -->
+            <solid android:color="@color/white" />
+        </shape>
+    </item>
+</layer-list>

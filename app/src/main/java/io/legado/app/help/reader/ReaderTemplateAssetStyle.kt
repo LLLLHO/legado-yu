@@ -1,1 +1,22 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyCgovKiogT25seSByZXBsYWNlIHRoZSBzbWFsbCBDU1Mgc2VjdGlvbiBjcmVhdGVkIGJ5IHRoZSByZXNvdXJjZSBwaWNrZXI7IHJldGFpbiBhdXRob3IgY29kZS4gKi8Kb2JqZWN0IFJlYWRlclRlbXBsYXRlQXNzZXRTdHlsZSB7CiAgICBmdW4gZm9udChjc3M6IFN0cmluZywgaWQ6IFN0cmluZz8pOiBTdHJpbmcgPSByZXBsYWNlKGNzcywgImZvbnQiLCBpZD8ubGV0IHsKICAgICAgICAiYm9keSxbZGF0YS1yZWFkZXItZmxvd117Zm9udC1mYW1pbHk6JyR7UmVhZGVyQXNzZXRSZWZlcmVuY2VzLmZvbnRGYW1pbHkoaXQpfScgIWltcG9ydGFudDt9IgogICAgfSkKCiAgICBmdW4gYmFja2dyb3VuZChjc3M6IFN0cmluZywgaWQ6IFN0cmluZz8pOiBTdHJpbmcgPSByZXBsYWNlKGNzcywgImJhY2tncm91bmQiLCBpZD8ubGV0IHsKICAgICAgICAiW2RhdGEtcmVhZGVyLXBhZ2Vde2JhY2tncm91bmQtaW1hZ2U6dXJsKCcke1JlYWRlckFzc2V0UmVmZXJlbmNlcy51cmwoaXQpfScpO2JhY2tncm91bmQtc2l6ZTpjb3ZlcjtiYWNrZ3JvdW5kLXBvc2l0aW9uOmNlbnRlcjt9IgogICAgfSkKCiAgICBmdW4gc2VsZWN0ZWQoY3NzOiBTdHJpbmcsIGtpbmQ6IFN0cmluZyk6IFN0cmluZz8gPSBzZWN0aW9uKGtpbmQpLmZpbmRBbGwoY3NzKS5sYXN0T3JOdWxsKCk/LnZhbHVlPy5sZXQgewogICAgICAgIFJlYWRlckFzc2V0UmVmZXJlbmNlcy5pZHMoaXQpLmZpcnN0T3JOdWxsKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzZWN0aW9uKGtpbmQ6IFN0cmluZykgPSBSZWdleCgiXi9cXCogcmVhZGVyLWFzc2V0czoka2luZCBcXCovXFxyP1xcbltcXHNcXFNdKj9eL1xcKiAvcmVhZGVyLWFzc2V0czoka2luZCBcXCovIiwgUmVnZXhPcHRpb24uTVVMVElMSU5FKQogICAgcHJpdmF0ZSBmdW4gcmVwbGFjZShjc3M6IFN0cmluZywga2luZDogU3RyaW5nLCB2YWx1ZTogU3RyaW5nPyk6IFN0cmluZyB7CiAgICAgICAgdmFsIG9yaWdpbmFsID0gc2VjdGlvbihraW5kKS5yZXBsYWNlKGNzcywgIiIpCiAgICAgICAgcmV0dXJuIGlmICh2YWx1ZSA9PSBudWxsKSBvcmlnaW5hbCBlbHNlIG9yaWdpbmFsICsgIlxuLyogcmVhZGVyLWFzc2V0czoka2luZCAqL1xuJHZhbHVlXG4vKiAvcmVhZGVyLWFzc2V0czoka2luZCAqLyIKICAgIH0KfQo=
+package io.legado.app.help.reader
+
+/** Only replace the small CSS section created by the resource picker; retain author code. */
+object ReaderTemplateAssetStyle {
+    fun font(css: String, id: String?): String = replace(css, "font", id?.let {
+        "body,[data-reader-flow]{font-family:'${ReaderAssetReferences.fontFamily(it)}' !important;}"
+    })
+
+    fun background(css: String, id: String?): String = replace(css, "background", id?.let {
+        "[data-reader-page]{background-image:url('${ReaderAssetReferences.url(it)}');background-size:cover;background-position:center;}"
+    })
+
+    fun selected(css: String, kind: String): String? = section(kind).findAll(css).lastOrNull()?.value?.let {
+        ReaderAssetReferences.ids(it).firstOrNull()
+    }
+
+    private fun section(kind: String) = Regex("^/\\* reader-assets:$kind \\*/\\r?\\n[\\s\\S]*?^/\\* /reader-assets:$kind \\*/", RegexOption.MULTILINE)
+    private fun replace(css: String, kind: String, value: String?): String {
+        val original = section(kind).replace(css, "")
+        return if (value == null) original else original + "\n/* reader-assets:$kind */\n$value\n/* /reader-assets:$kind */"
+    }
+}

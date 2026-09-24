@@ -1,1 +1,19 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHZlY3RvciB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICBhbmRyb2lkOndpZHRoPSIyNGRwIgogICAgYW5kcm9pZDpoZWlnaHQ9IjI0ZHAiCiAgICBhbmRyb2lkOnZpZXdwb3J0V2lkdGg9IjY0IgogICAgYW5kcm9pZDp2aWV3cG9ydEhlaWdodD0iNjQiPgogICAgPHBhdGgKICAgICAgICBhbmRyb2lkOmZpbGxDb2xvcj0iQGFuZHJvaWQ6Y29sb3IvdHJhbnNwYXJlbnQiCiAgICAgICAgYW5kcm9pZDpwYXRoRGF0YT0iTTE2LDE2bDMyLDMyIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlQ29sb3I9IiMzMzMzMzMiCiAgICAgICAgYW5kcm9pZDpzdHJva2VMaW5lQ2FwPSJyb3VuZCIKICAgICAgICBhbmRyb2lkOnN0cm9rZVdpZHRoPSI2IiAvPgogICAgPHBhdGgKICAgICAgICBhbmRyb2lkOmZpbGxDb2xvcj0iQGFuZHJvaWQ6Y29sb3IvdHJhbnNwYXJlbnQiCiAgICAgICAgYW5kcm9pZDpwYXRoRGF0YT0iTTQ4LDE2bC0zMiwzMiIKICAgICAgICBhbmRyb2lkOnN0cm9rZUNvbG9yPSIjMzMzMzMzIgogICAgICAgIGFuZHJvaWQ6c3Ryb2tlTGluZUNhcD0icm91bmQiCiAgICAgICAgYW5kcm9pZDpzdHJva2VXaWR0aD0iNiIgLz4KPC92ZWN0b3I+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M16,16l32,32"
+        android:strokeColor="#333333"
+        android:strokeLineCap="round"
+        android:strokeWidth="6" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M48,16l-32,32"
+        android:strokeColor="#333333"
+        android:strokeLineCap="round"
+        android:strokeWidth="6" />
+</vector>

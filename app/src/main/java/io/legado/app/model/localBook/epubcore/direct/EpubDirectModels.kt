@@ -1,1 +1,479 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmFyY2hpdmUuRXB1YlBhdGgKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLnRlbXBsYXRlLkVwdWJSZWFkZXJUZW1wbGF0ZQppbXBvcnQgamF2YS5pby5DbG9zZWFibGUKaW1wb3J0IGphdmEuaW8uRmlsdGVySW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEudXRpbC5MaW5rZWRIYXNoTWFwCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5Db3VudERvd25MYXRjaAoKZW51bSBjbGFzcyBFcHViRGlyZWN0TGF5b3V0TW9kZSgKICAgIHZhbCBzaW5nbGVQYWdlOiBCb29sZWFuLAogICAgdmFsIHNjYWxlc1B1Ymxpc2hlclZpZXdwb3J0OiBCb29sZWFuLAogICAgdmFsIGludGVyYWN0aXZlOiBCb29sZWFuCikgewogICAgUkVGTE9XQUJMRShmYWxzZSwgZmFsc2UsIGZhbHNlKSwKICAgIFBVQkxJU0hFUl9TVFlMRUQoZmFsc2UsIGZhbHNlLCBmYWxzZSksCiAgICBGSVhFRCh0cnVlLCB0cnVlLCBmYWxzZSksCiAgICBNRURJQSh0cnVlLCBmYWxzZSwgdHJ1ZSksCiAgICBJTlRFUkFDVElWRSh0cnVlLCBmYWxzZSwgdHJ1ZSkKfQoKZGF0YSBjbGFzcyBFcHViRGlyZWN0Q2hhcHRlcigKICAgIHZhbCBjaGFwdGVySW5kZXg6IEludCwKICAgIHZhbCBocmVmOiBTdHJpbmcsCiAgICB2YWwgdGl0bGU6IFN0cmluZywKICAgIHZhbCBiYXNlVXJsOiBTdHJpbmcsCiAgICB2YWwgaHRtbDogU3RyaW5nLAogICAgdmFsIHBsYWluVGV4dDogU3RyaW5nLAogICAgdmFsIHN0YXJ0RnJhZ21lbnRJZDogU3RyaW5nPywKICAgIHZhbCBlbmRGcmFnbWVudElkOiBTdHJpbmc/LAogICAgdmFsIGxheW91dE1vZGU6IEVwdWJEaXJlY3RMYXlvdXRNb2RlLAogICAgdmFsIHZpZXdwb3J0V2lkdGg6IEZsb2F0PywKICAgIHZhbCB2aWV3cG9ydEhlaWdodDogRmxvYXQ/LAogICAgdmFsIHB1Ymxpc2hlck9yaWVudGF0aW9uOiBTdHJpbmcsCiAgICB2YWwgcHVibGlzaGVyU3ByZWFkOiBTdHJpbmcsCiAgICB2YWwgcHVibGlzaGVyRnVsbHNjcmVlbjogQm9vbGVhbiwKICAgIHZhbCBmdWxsUGFnZUFydHdvcms6IEJvb2xlYW4sCiAgICB2YWwgaW1wbGljaXRTaW5nbGVQYWdlOiBCb29sZWFuLAogICAgdmFsIGR1b2thbkdhbGxlcnk6IEJvb2xlYW4sCiAgICB2YWwgc2NyaXB0ZWQ6IEJvb2xlYW4sCiAgICB2YWwgcGFnZVByb2dyZXNzaW9uRGlyZWN0aW9uOiBTdHJpbmc/LAogICAgdmFsIHBhZ2VMYXlvdXREaXJlY3Rpb246IFN0cmluZz8gPSBwYWdlUHJvZ3Jlc3Npb25EaXJlY3Rpb24sCiAgICB2YWwgcHVibGlzaGVyUGFnZUJhY2tncm91bmQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBzb3VyY2VDaGFwdGVyVXJsOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBzb3VyY2VJbWFnZXM6IFRleHRSZWFkZXJTb3VyY2VJbWFnZXM/ID0gbnVsbCwKICAgIHZhbCByZWFkZXJUZW1wbGF0ZTogRXB1YlJlYWRlclRlbXBsYXRlPyA9IG51bGwsCiAgICB2YWwgdGVtcGxhdGVTb3VyY2VIdG1sOiBTdHJpbmc/ID0gbnVsbAopCgpkYXRhIGNsYXNzIEVwdWJEaXJlY3RQb3NpdGlvbigKICAgIHZhbCBjaGFwdGVySW5kZXg6IEludCwKICAgIHZhbCBjaGFwdGVySHJlZjogU3RyaW5nLAogICAgdmFsIHBhZ2VJbmRleDogSW50LAogICAgdmFsIHBhZ2VDb3VudDogSW50LAogICAgdmFsIHByb2dyZXNzOiBGbG9hdCwKICAgIHZhbCBjaGFyYWN0ZXJQb3NpdGlvbjogSW50PyA9IG51bGwKKQoKZGF0YSBjbGFzcyBFcHViRGlyZWN0TGlua1RhcmdldCgKICAgIHZhbCBjaGFwdGVySW5kZXg6IEludCwKICAgIHZhbCBmcmFnbWVudElkOiBTdHJpbmc/CikKCmRhdGEgY2xhc3MgRXB1YkRpcmVjdFJlc291cmNlKAogICAgdmFsIG1pbWVUeXBlOiBTdHJpbmcsCiAgICB2YWwgZW5jb2Rpbmc6IFN0cmluZz8sCiAgICB2YWwgc3RhdHVzQ29kZTogSW50LAogICAgdmFsIHJlYXNvblBocmFzZTogU3RyaW5nLAogICAgdmFsIGhlYWRlcnM6IE1hcDxTdHJpbmcsIFN0cmluZz4sCiAgICB2YWwgc3RyZWFtOiBJbnB1dFN0cmVhbQopCgpjbGFzcyBFcHViRGlyZWN0U2Vzc2lvbiBpbnRlcm5hbCBjb25zdHJ1Y3RvcigKICAgIHZhbCBib29rVXJsOiBTdHJpbmcsCiAgICB2YWwgcmVzb3VyY2VIb3N0OiBTdHJpbmcgPSBIT1NULAogICAgcHJpdmF0ZSB2YWwgY2hhcHRlckxvYWRlcjogKEludCwgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUubGF5b3V0LkVwdWJDb3JlTGF5b3V0Q29uZmlnKSAtPiBFcHViRGlyZWN0Q2hhcHRlciwKICAgIHByaXZhdGUgdmFsIHJlc291cmNlTG9hZGVyOiAoU3RyaW5nLCBTdHJpbmc/KSAtPiBFcHViRGlyZWN0UmVzb3VyY2U/LAogICAgcHJpdmF0ZSB2YWwgaGVhZFJlc291cmNlTG9hZGVyOiAoU3RyaW5nLCBTdHJpbmc/KSAtPiBFcHViRGlyZWN0UmVzb3VyY2U/ID0gcmVzb3VyY2VMb2FkZXIsCiAgICBwcml2YXRlIHZhbCBsaW5rUmVzb2x2ZXI6IChTdHJpbmcsIEludCkgLT4gRXB1YkRpcmVjdExpbmtUYXJnZXQ/LAogICAgcHJpdmF0ZSB2YWwgcmVhZGFibGVDaGFwdGVyUmVzb2x2ZXI6IChJbnQsIEludCkgLT4gSW50PyA9IHsgaW5kZXgsIF8gLT4gaW5kZXggfSwKICAgIHByaXZhdGUgdmFsIGFkamFjZW50Q2hhcHRlclJlc29sdmVyOiAoSW50LCBJbnQpIC0+IEludD8gPSB7IGluZGV4LCBkaXJlY3Rpb24gLT4KICAgICAgICBpbmRleCArIGlmIChkaXJlY3Rpb24gPCAwKSAtMSBlbHNlIDEKICAgIH0sCiAgICBwcml2YXRlIHZhbCBhZGphY2VudExvZ2ljYWxDaGFwdGVyUmVzb2x2ZXI6IChJbnQsIEludCkgLT4gSW50PyA9IGFkamFjZW50Q2hhcHRlclJlc29sdmVyLAogICAgcHJpdmF0ZSB2YWwgY2xvc2VBY3Rpb246ICgpIC0+IFVuaXQsCiAgICBwcml2YXRlIHZhbCBtYXhDYWNoZWRDaGFwdGVyczogSW50ID0gREVGQVVMVF9NQVhfQ0FDSEVEX0NIQVBURVJTLAogICAgcHJpdmF0ZSB2YWwgbWF4Q2FjaGVkQ2hhcHRlckNoYXJzOiBJbnQgPSBERUZBVUxUX01BWF9DQUNIRURfQ0hBUFRFUl9DSEFSUywKICAgIHZhbCBzb3VyY2VSZXZpc2lvbjogTG9uZyA9IDBMLAogICAgcHJpdmF0ZSB2YWwgb25DbG9zZVJlcXVlc3RlZDogKCkgLT4gVW5pdCA9IHt9LAogICAgcHJpdmF0ZSB2YWwgY2hhcHRlclJldmlzaW9uUHJvdmlkZXI6ICgpIC0+IFN0cmluZyA9IHsgIiIgfQopIDogQ2xvc2VhYmxlIHsKCiAgICBAVm9sYXRpbGUKICAgIHByaXZhdGUgdmFyIGNsb3NlZCA9IGZhbHNlCgogICAgdmFsIGlzQ2xvc2VkOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBjbG9zZWQKCiAgICBwcml2YXRlIHZhciBhY3RpdmVMZWFzZXMgPSAwCiAgICBwcml2YXRlIHZhciBjbG9zZUFjdGlvbkludm9rZWQgPSBmYWxzZQogICAgcHJpdmF0ZSB2YWwgY2hhcHRlckxvYWRzID0gSGFzaE1hcDxTdHJpbmcsIFBlbmRpbmdDaGFwdGVyPigpCiAgICBwcml2YXRlIHZhciBjaGFwdGVyQ2FjaGVTZXF1ZW5jZSA9IDBMCiAgICBwcml2YXRlIHZhbCBjaGFwdGVyQ2FjaGVHcm91cHMgPSBIYXNoTWFwPFN0cmluZywgTG9uZz4oKQogICAgcHJpdmF0ZSB2YWwgY2hhcHRlckNhY2hlID0gTGlua2VkSGFzaE1hcDxTdHJpbmcsIENhY2hlZENoYXB0ZXI+KDQsIDAuNzVmLCB0cnVlKQogICAgcHJpdmF0ZSB2YXIgY2hhcHRlckNhY2hlQ2hhcnMgPSAwCgogICAgaW5pdCB7CiAgICAgICAgcmVxdWlyZShtYXhDYWNoZWRDaGFwdGVycyA+IDApCiAgICAgICAgcmVxdWlyZShtYXhDYWNoZWRDaGFwdGVyQ2hhcnMgPiAwKQogICAgfQoKICAgIGZ1biBwcmVwYXJlQ2hhcHRlcigKICAgICAgICBjaGFwdGVySW5kZXg6IEludCwKICAgICAgICBjb25maWc6IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmxheW91dC5FcHViQ29yZUxheW91dENvbmZpZwogICAgKTogRXB1YkRpcmVjdENoYXB0ZXIgewogICAgICAgIHZhbCBrZXkgPSBjaGFwdGVyQ2FjaGVLZXkoY2hhcHRlckluZGV4LCBjb25maWcpICsgY2hhcHRlclJldmlzaW9uUHJvdmlkZXIoKS5sZXQgewogICAgICAgICAgICBpZiAoaXQuaXNFbXB0eSgpKSAiIiBlbHNlICJ8c291cmNlLWltYWdlczokaXQiCiAgICAgICAgfQogICAgICAgIHJldHVybiBwcmVwYXJlQ2hhcHRlckZvcktleShrZXksIGNoYXB0ZXJJbmRleC50b1N0cmluZygpKSB7CiAgICAgICAgICAgIGNoYXB0ZXJMb2FkZXIoY2hhcHRlckluZGV4LCBjb25maWcpLmxldCB7IGxvYWRlZCAtPgogICAgICAgICAgICAgICAgaWYgKGxvYWRlZC5jaGFwdGVySW5kZXggPT0gY2hhcHRlckluZGV4KSBsb2FkZWQgZWxzZSBsb2FkZWQuY29weShjaGFwdGVySW5kZXggPSBjaGFwdGVySW5kZXgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlc29sdmVSZWFkYWJsZUNoYXB0ZXJJbmRleChpbmRleDogSW50LCBwcmVmZXJyZWREaXJlY3Rpb246IEludCA9IDEpOiBJbnQ/IHsKICAgICAgICBjaGVjayghY2xvc2VkKSB7ICJFUFVCIGRpcmVjdCBzZXNzaW9uIGlzIGNsb3NlZCIgfQogICAgICAgIHJldHVybiByZWFkYWJsZUNoYXB0ZXJSZXNvbHZlcihpbmRleCwgcHJlZmVycmVkRGlyZWN0aW9uKQogICAgfQoKICAgIGZ1biBhZGphY2VudENoYXB0ZXJJbmRleChpbmRleDogSW50LCBkaXJlY3Rpb246IEludCk6IEludD8gewogICAgICAgIGNoZWNrKCFjbG9zZWQpIHsgIkVQVUIgZGlyZWN0IHNlc3Npb24gaXMgY2xvc2VkIiB9CiAgICAgICAgcmV0dXJuIGFkamFjZW50Q2hhcHRlclJlc29sdmVyKGluZGV4LCBkaXJlY3Rpb24pCiAgICB9CgogICAgZnVuIGFkamFjZW50TG9naWNhbENoYXB0ZXJJbmRleChpbmRleDogSW50LCBkaXJlY3Rpb246IEludCk6IEludD8gewogICAgICAgIGNoZWNrKCFjbG9zZWQpIHsgIkVQVUIgZGlyZWN0IHNlc3Npb24gaXMgY2xvc2VkIiB9CiAgICAgICAgcmV0dXJuIGFkamFjZW50TG9naWNhbENoYXB0ZXJSZXNvbHZlcihpbmRleCwgZGlyZWN0aW9uKQogICAgfQoKICAgIGludGVybmFsIGZ1biBwcmVwYXJlQ2hhcHRlckZvcktleSgKICAgICAgICBrZXk6IFN0cmluZywKICAgICAgICBjYWNoZUdyb3VwOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBsb2FkZXI6ICgpIC0+IEVwdWJEaXJlY3RDaGFwdGVyCiAgICApOiBFcHViRGlyZWN0Q2hhcHRlciB7CiAgICAgICAgdmFsIHBlbmRpbmc6IFBlbmRpbmdDaGFwdGVyCiAgICAgICAgdmFsIG93bnNMb2FkOiBCb29sZWFuCiAgICAgICAgc3luY2hyb25pemVkKHRoaXMpIHsKICAgICAgICAgICAgY2hlY2soIWNsb3NlZCkgeyAiRVBVQiBkaXJlY3Qgc2Vzc2lvbiBpcyBjbG9zZWQiIH0KICAgICAgICAgICAgY2hhcHRlckNhY2hlW2tleV0/LmNoYXB0ZXI/LmxldCB7CiAgICAgICAgICAgICAgICBjYWNoZUdyb3VwPy5sZXQgeyBncm91cCAtPgogICAgICAgICAgICAgICAgICAgIGNoYXB0ZXJDYWNoZUdyb3Vwc1tncm91cF0gPSArK2NoYXB0ZXJDYWNoZVNlcXVlbmNlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXR1cm4gaXQKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgZXhpc3RpbmcgPSBjaGFwdGVyTG9hZHNba2V5XQogICAgICAgICAgICBpZiAoZXhpc3RpbmcgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgY2FjaGVHcm91cD8ubGV0IHsgZ3JvdXAgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgZ2VuZXJhdGlvbiA9ICsrY2hhcHRlckNhY2hlU2VxdWVuY2UKICAgICAgICAgICAgICAgICAgICBjaGFwdGVyQ2FjaGVHcm91cHNbZ3JvdXBdID0gZ2VuZXJhdGlvbgogICAgICAgICAgICAgICAgICAgIGlmIChleGlzdGluZy5jYWNoZUdyb3VwID09IGdyb3VwKSBleGlzdGluZy5jYWNoZUdlbmVyYXRpb24gPSBnZW5lcmF0aW9uCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBwZW5kaW5nID0gZXhpc3RpbmcKICAgICAgICAgICAgICAgIG93bnNMb2FkID0gZmFsc2UKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHZhbCBjYWNoZUdlbmVyYXRpb24gPSBpZiAoY2FjaGVHcm91cCA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgMEwKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgKCsrY2hhcHRlckNhY2hlU2VxdWVuY2UpLmFsc28geyBjaGFwdGVyQ2FjaGVHcm91cHNbY2FjaGVHcm91cF0gPSBpdCB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBwZW5kaW5nID0gUGVuZGluZ0NoYXB0ZXIoY2FjaGVHcm91cCwgY2FjaGVHZW5lcmF0aW9uKQogICAgICAgICAgICAgICAgY2hhcHRlckxvYWRzW2tleV0gPSBwZW5kaW5nCiAgICAgICAgICAgICAgICBhY3RpdmVMZWFzZXMrKwogICAgICAgICAgICAgICAgb3duc0xvYWQgPSB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKCFvd25zTG9hZCkgcmV0dXJuIHBlbmRpbmcuYXdhaXQoKQoKICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgdmFsIGxvYWRlZCA9IGxvYWRlcigpCiAgICAgICAgICAgIHZhbCByZXN1bHQgPSBzeW5jaHJvbml6ZWQodGhpcykgewogICAgICAgICAgICAgICAgdmFsIGN1cnJlbnQgPSBjaGFwdGVyQ2FjaGVba2V5XT8uY2hhcHRlcgogICAgICAgICAgICAgICAgdmFsIG1heUNhY2hlID0gcGVuZGluZy5jYWNoZUdyb3VwID09IG51bGwgfHwKICAgICAgICAgICAgICAgICAgICBjaGFwdGVyQ2FjaGVHcm91cHNbcGVuZGluZy5jYWNoZUdyb3VwXSA9PSBwZW5kaW5nLmNhY2hlR2VuZXJhdGlvbgogICAgICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICAgICAgY2xvc2VkIC0+IGxvYWRlZAogICAgICAgICAgICAgICAgICAgIGN1cnJlbnQgIT0gbnVsbCAtPiBjdXJyZW50CiAgICAgICAgICAgICAgICAgICAgIW1heUNhY2hlIC0+IGxvYWRlZAogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gbG9hZGVkLmFsc28gewogICAgICAgICAgICAgICAgICAgICAgICBwZW5kaW5nLmNhY2hlR3JvdXA/LmxldCB7IGdyb3VwIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjaGFwdGVyQ2FjaGUuZW50cmllcwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5maWx0ZXIgeyBlbnRyeSAtPiBlbnRyeS5rZXkgIT0ga2V5ICYmIGVudHJ5LnZhbHVlLmdyb3VwID09IGdyb3VwIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAubWFwIHsgZW50cnkgLT4gZW50cnkua2V5IH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZm9yRWFjaCg6OnJlbW92ZUNhY2hlZENoYXB0ZXJMb2NrZWQpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgcHV0Q2FjaGVkQ2hhcHRlckxvY2tlZChrZXksIHBlbmRpbmcuY2FjaGVHcm91cCwgaXQpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHBlbmRpbmcuY29tcGxldGUocmVzdWx0KQogICAgICAgICAgICByZXN1bHQKICAgICAgICB9IGNhdGNoICh0aHJvd2FibGU6IFRocm93YWJsZSkgewogICAgICAgICAgICBwZW5kaW5nLmZhaWwodGhyb3dhYmxlKQogICAgICAgICAgICB0aHJvdyB0aHJvd2FibGUKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBzeW5jaHJvbml6ZWQodGhpcykgewogICAgICAgICAgICAgICAgaWYgKGNoYXB0ZXJMb2Fkc1trZXldID09PSBwZW5kaW5nKSBjaGFwdGVyTG9hZHMucmVtb3ZlKGtleSkKICAgICAgICAgICAgfQogICAgICAgICAgICByZWxlYXNlTGVhc2UoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gb3BlblJlc291cmNlKHVybDogU3RyaW5nLCByYW5nZUhlYWRlcjogU3RyaW5nPyk6IEVwdWJEaXJlY3RSZXNvdXJjZT8gewogICAgICAgIHJldHVybiBvcGVuUmVzb3VyY2UodXJsLCByYW5nZUhlYWRlciwgcmVzb3VyY2VMb2FkZXIpCiAgICB9CgogICAgZnVuIG9wZW5IZWFkUmVzb3VyY2UodXJsOiBTdHJpbmcsIHJhbmdlSGVhZGVyOiBTdHJpbmc/KTogRXB1YkRpcmVjdFJlc291cmNlPyB7CiAgICAgICAgcmV0dXJuIG9wZW5SZXNvdXJjZSh1cmwsIHJhbmdlSGVhZGVyLCBoZWFkUmVzb3VyY2VMb2FkZXIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb3BlblJlc291cmNlKAogICAgICAgIHVybDogU3RyaW5nLAogICAgICAgIHJhbmdlSGVhZGVyOiBTdHJpbmc/LAogICAgICAgIGxvYWRlcjogKFN0cmluZywgU3RyaW5nPykgLT4gRXB1YkRpcmVjdFJlc291cmNlPwogICAgKTogRXB1YkRpcmVjdFJlc291cmNlPyB7CiAgICAgICAgdmFsIHVyaSA9IHJ1bkNhdGNoaW5nIHsgVXJpLnBhcnNlKHVybCkgfS5nZXRPck51bGwoKSA/OiByZXR1cm4gbnVsbAogICAgICAgIGlmICghdXJpLnNjaGVtZS5lcXVhbHMoU0NIRU1FLCB0cnVlKSB8fCAhdXJpLmhvc3QuZXF1YWxzKHJlc291cmNlSG9zdCwgdHJ1ZSkpIHJldHVybiBudWxsCiAgICAgICAgdmFsIGVuY29kZWRQYXRoID0gdXJpLmVuY29kZWRQYXRoPy5yZW1vdmVQcmVmaXgoIi8iKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBwYXRoID0gRXB1YlBhdGgubm9ybWFsaXplKFVyaS5kZWNvZGUoZW5jb2RlZFBhdGgpKQogICAgICAgIGlmIChwYXRoLmlzQmxhbmsoKSkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gb3BlblJlc291cmNlUGF0aChwYXRoLCByYW5nZUhlYWRlciwgbG9hZGVyKQogICAgfQoKICAgIGludGVybmFsIGZ1biBvcGVuUmVzb3VyY2VQYXRoKHBhdGg6IFN0cmluZywgcmFuZ2VIZWFkZXI6IFN0cmluZz8pOiBFcHViRGlyZWN0UmVzb3VyY2U/IHsKICAgICAgICByZXR1cm4gb3BlblJlc291cmNlUGF0aChwYXRoLCByYW5nZUhlYWRlciwgcmVzb3VyY2VMb2FkZXIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb3BlblJlc291cmNlUGF0aCgKICAgICAgICBwYXRoOiBTdHJpbmcsCiAgICAgICAgcmFuZ2VIZWFkZXI6IFN0cmluZz8sCiAgICAgICAgbG9hZGVyOiAoU3RyaW5nLCBTdHJpbmc/KSAtPiBFcHViRGlyZWN0UmVzb3VyY2U/CiAgICApOiBFcHViRGlyZWN0UmVzb3VyY2U/IHsKICAgICAgICBzeW5jaHJvbml6ZWQodGhpcykgewogICAgICAgICAgICBpZiAoY2xvc2VkKSByZXR1cm4gbnVsbAogICAgICAgICAgICBhY3RpdmVMZWFzZXMrKwogICAgICAgIH0KICAgICAgICB2YWwgcmVzb3VyY2UgPSB0cnkgewogICAgICAgICAgICBsb2FkZXIocGF0aCwgcmFuZ2VIZWFkZXIpCiAgICAgICAgfSBjYXRjaCAodGhyb3dhYmxlOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgcmVsZWFzZUxlYXNlKCkKICAgICAgICAgICAgdGhyb3cgdGhyb3dhYmxlCiAgICAgICAgfQogICAgICAgIGlmIChyZXNvdXJjZSA9PSBudWxsKSB7CiAgICAgICAgICAgIHJlbGVhc2VMZWFzZSgpCiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQogICAgICAgIHJldHVybiByZXNvdXJjZS5jb3B5KAogICAgICAgICAgICBzdHJlYW0gPSBNYW5hZ2VkUmVzb3VyY2VJbnB1dFN0cmVhbShyZXNvdXJjZS5zdHJlYW0sIDo6cmVsZWFzZUxlYXNlKQogICAgICAgICkKICAgIH0KCiAgICBmdW4gcmVzb2x2ZUxpbmsodXJsOiBTdHJpbmcsIGN1cnJlbnRDaGFwdGVySW5kZXg6IEludCk6IEVwdWJEaXJlY3RMaW5rVGFyZ2V0PyB7CiAgICAgICAgc3luY2hyb25pemVkKHRoaXMpIHsKICAgICAgICAgICAgaWYgKGNsb3NlZCkgcmV0dXJuIG51bGwKICAgICAgICAgICAgYWN0aXZlTGVhc2VzKysKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgIGxpbmtSZXNvbHZlcih1cmwsIGN1cnJlbnRDaGFwdGVySW5kZXgpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgcmVsZWFzZUxlYXNlKCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGNsb3NlKCkgewogICAgICAgIHZhbCBpbnZva2VDbG9zZUFjdGlvbiA9IHN5bmNocm9uaXplZCh0aGlzKSB7CiAgICAgICAgICAgIGlmIChjbG9zZWQpIHJldHVybgogICAgICAgICAgICBjbG9zZWQgPSB0cnVlCiAgICAgICAgICAgIGNoYXB0ZXJDYWNoZS5jbGVhcigpCiAgICAgICAgICAgIGNoYXB0ZXJDYWNoZUNoYXJzID0gMAogICAgICAgICAgICBjaGFwdGVyQ2FjaGVHcm91cHMuY2xlYXIoKQogICAgICAgICAgICBjbGFpbUNsb3NlQWN0aW9uTG9ja2VkKCkKICAgICAgICB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgb25DbG9zZVJlcXVlc3RlZCgpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgaWYgKGludm9rZUNsb3NlQWN0aW9uKSBjbG9zZUFjdGlvbigpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlbGVhc2VMZWFzZSgpIHsKICAgICAgICB2YWwgaW52b2tlQ2xvc2VBY3Rpb24gPSBzeW5jaHJvbml6ZWQodGhpcykgewogICAgICAgICAgICBjaGVjayhhY3RpdmVMZWFzZXMgPiAwKSB7ICJFUFVCIHNlc3Npb24gbGVhc2UgdW5kZXJmbG93IiB9CiAgICAgICAgICAgIGFjdGl2ZUxlYXNlcy0tCiAgICAgICAgICAgIGNsYWltQ2xvc2VBY3Rpb25Mb2NrZWQoKQogICAgICAgIH0KICAgICAgICBpZiAoaW52b2tlQ2xvc2VBY3Rpb24pIGNsb3NlQWN0aW9uKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjbGFpbUNsb3NlQWN0aW9uTG9ja2VkKCk6IEJvb2xlYW4gewogICAgICAgIGlmICghY2xvc2VkIHx8IGFjdGl2ZUxlYXNlcyA+IDAgfHwgY2xvc2VBY3Rpb25JbnZva2VkKSByZXR1cm4gZmFsc2UKICAgICAgICBjbG9zZUFjdGlvbkludm9rZWQgPSB0cnVlCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwdXRDYWNoZWRDaGFwdGVyTG9ja2VkKAogICAgICAgIGtleTogU3RyaW5nLAogICAgICAgIGdyb3VwOiBTdHJpbmc/LAogICAgICAgIGNoYXB0ZXI6IEVwdWJEaXJlY3RDaGFwdGVyCiAgICApIHsKICAgICAgICByZW1vdmVDYWNoZWRDaGFwdGVyTG9ja2VkKGtleSkKICAgICAgICB2YWwgd2VpZ2h0ID0gY2hhcHRlci5jYWNoZVdlaWdodENoYXJzKCkKICAgICAgICBpZiAod2VpZ2h0ID4gbWF4Q2FjaGVkQ2hhcHRlckNoYXJzKSByZXR1cm4KICAgICAgICB3aGlsZSAoY2hhcHRlckNhY2hlLmlzTm90RW1wdHkoKSAmJgogICAgICAgICAgICAoY2hhcHRlckNhY2hlLnNpemUgPj0gbWF4Q2FjaGVkQ2hhcHRlcnMgfHwgY2hhcHRlckNhY2hlQ2hhcnMgKyB3ZWlnaHQgPiBtYXhDYWNoZWRDaGFwdGVyQ2hhcnMpCiAgICAgICAgKSB7CiAgICAgICAgICAgIHJlbW92ZUNhY2hlZENoYXB0ZXJMb2NrZWQoY2hhcHRlckNhY2hlLmVudHJpZXMuZmlyc3QoKS5rZXkpCiAgICAgICAgfQogICAgICAgIGNoYXB0ZXJDYWNoZVtrZXldID0gQ2FjaGVkQ2hhcHRlcihncm91cCwgY2hhcHRlciwgd2VpZ2h0KQogICAgICAgIGNoYXB0ZXJDYWNoZUNoYXJzICs9IHdlaWdodAogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlbW92ZUNhY2hlZENoYXB0ZXJMb2NrZWQoa2V5OiBTdHJpbmcpIHsKICAgICAgICBjaGFwdGVyQ2FjaGUucmVtb3ZlKGtleSk/LmxldCB7IGNhY2hlZCAtPgogICAgICAgICAgICBjaGFwdGVyQ2FjaGVDaGFycyAtPSBjYWNoZWQud2VpZ2h0Q2hhcnMKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gRXB1YkRpcmVjdENoYXB0ZXIuY2FjaGVXZWlnaHRDaGFycygpOiBJbnQgewogICAgICAgIHZhbCBpbWFnZUFjdGlvbkNoYXJzID0gc291cmNlSW1hZ2VzPy5hY3Rpb25zPy5lbnRyaWVzPy5zdW1PZiB7IChpZCwgYWN0aW9uKSAtPgogICAgICAgICAgICBpZC5sZW5ndGgudG9Mb25nKCkgKyBhY3Rpb24uc291cmNlLmxlbmd0aCArIGFjdGlvbi5jbGljay5sZW5ndGgKICAgICAgICB9ID86IDBMCiAgICAgICAgdmFsIGltYWdlUmVzb3VyY2VDaGFycyA9IHNvdXJjZUltYWdlcz8ucmVzb3VyY2VzPy5lbnRyaWVzPy5zdW1PZiB7IChwYXRoLCByZXF1ZXN0KSAtPgogICAgICAgICAgICB2YWwgaW1hZ2UgPSByZXF1ZXN0LmltYWdlCiAgICAgICAgICAgIHBhdGgubGVuZ3RoLnRvTG9uZygpICsgcmVxdWVzdC5jaGFwdGVyVXJsLmxlbmd0aCArIHJlcXVlc3QucmVuZGVyUmV2aXNpb24ubGVuZ3RoICsKICAgICAgICAgICAgICAgIGltYWdlLnNvdXJjZS5sZW5ndGggKyBpbWFnZS5yZW5kZXJTb3VyY2UubGVuZ3RoICsgKGltYWdlLmNsaWNrPy5sZW5ndGggPzogMCkKICAgICAgICB9ID86IDBMCiAgICAgICAgcmV0dXJuIGh0bWwubGVuZ3RoLnRvTG9uZygpCiAgICAgICAgICAgIC5wbHVzKHBsYWluVGV4dC5sZW5ndGgpCiAgICAgICAgICAgIC5wbHVzKHRlbXBsYXRlU291cmNlSHRtbD8ubGVuZ3RoID86IDApCiAgICAgICAgICAgIC5wbHVzKHJlYWRlclRlbXBsYXRlPy5sZXQgeyBpdC5maXJzdFBhZ2VIdG1sLmxlbmd0aC50b0xvbmcoKSArIGl0Lm90aGVyUGFnZUh0bWwubGVuZ3RoICsgaXQuc2Nyb2xsSHRtbC5sZW5ndGggKyBpdC5jc3MubGVuZ3RoICsgaXQuamF2YXNjcmlwdC5sZW5ndGggfSA/OiAwTCkKICAgICAgICAgICAgLnBsdXMoaW1hZ2VBY3Rpb25DaGFycykKICAgICAgICAgICAgLnBsdXMoaW1hZ2VSZXNvdXJjZUNoYXJzKQogICAgICAgICAgICAucGx1cyhzb3VyY2VJbWFnZXM/LnNvdXJjZUtleT8ubGVuZ3RoID86IDApCiAgICAgICAgICAgIC5jb2VyY2VBdE1vc3QoSW50Lk1BWF9WQUxVRS50b0xvbmcoKSkKICAgICAgICAgICAgLnRvSW50KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjaGFwdGVyQ2FjaGVLZXkoCiAgICAgICAgY2hhcHRlckluZGV4OiBJbnQsCiAgICAgICAgY29uZmlnOiBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQuRXB1YkNvcmVMYXlvdXRDb25maWcKICAgICk6IFN0cmluZyA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICBhcHBlbmQoY2hhcHRlckluZGV4KS5hcHBlbmQoJ3wnKQogICAgICAgIGFwcGVuZChjb25maWcucGFnZVdpZHRoUHgpLmFwcGVuZCgneCcpLmFwcGVuZChjb25maWcucGFnZUhlaWdodFB4KS5hcHBlbmQoJ3wnKQogICAgICAgIGFwcGVuZChjb25maWcucmVhZGVyUGFkZGluZ0xlZnRQeCkuYXBwZW5kKCcsJykuYXBwZW5kKGNvbmZpZy5yZWFkZXJQYWRkaW5nVG9wUHgpLmFwcGVuZCgnLCcpCiAgICAgICAgYXBwZW5kKGNvbmZpZy5yZWFkZXJQYWRkaW5nUmlnaHRQeCkuYXBwZW5kKCcsJykuYXBwZW5kKGNvbmZpZy5yZWFkZXJQYWRkaW5nQm90dG9tUHgpLmFwcGVuZCgnfCcpCiAgICAgICAgYXBwZW5kKGNvbmZpZy5yZWFkZXJTYWZlSW5zZXRMZWZ0UHgpLmFwcGVuZCgnLCcpLmFwcGVuZChjb25maWcucmVhZGVyU2FmZUluc2V0VG9wUHgpLmFwcGVuZCgnLCcpCiAgICAgICAgYXBwZW5kKGNvbmZpZy5yZWFkZXJTYWZlSW5zZXRSaWdodFB4KS5hcHBlbmQoJywnKS5hcHBlbmQoY29uZmlnLnJlYWRlclNhZmVJbnNldEJvdHRvbVB4KS5hcHBlbmQoJ3wnKQogICAgICAgIGFwcGVuZChjb25maWcudGV4dFBhaW50LnRleHRTaXplKS5hcHBlbmQoJ3wnKS5hcHBlbmQoY29uZmlnLnRleHRQYWludC5jb2xvcikuYXBwZW5kKCd8JykKICAgICAgICBhcHBlbmQoY29uZmlnLnRleHRQYWludC5sZXR0ZXJTcGFjaW5nKS5hcHBlbmQoJ3wnKS5hcHBlbmQoY29uZmlnLmxpbmVIZWlnaHRQeCkuYXBwZW5kKCd8JykKICAgICAgICBhcHBlbmQoY29uZmlnLnBhcmFncmFwaFNwYWNpbmdQeCkuYXBwZW5kKCd8JykuYXBwZW5kKGNvbmZpZy5wYXJhZ3JhcGhJbmRlbnRQeCkuYXBwZW5kKCd8JykKICAgICAgICBhcHBlbmQoY29uZmlnLnRleHRGb250V2VpZ2h0KS5hcHBlbmQoJ3wnKS5hcHBlbmQoY29uZmlnLnRleHRGb250SXRhbGljKS5hcHBlbmQoJ3wnKQogICAgICAgIGFwcGVuZChjb25maWcucmVhZGVyRm9udEZhbWlseSkuYXBwZW5kKCd8JykuYXBwZW5kKGNvbmZpZy5yZWFkZXJGb250VXJsKS5hcHBlbmQoJ3wnKQogICAgICAgIGFwcGVuZChjb25maWcucmVhZGVyRm9udFJldmlzaW9uKS5hcHBlbmQoJ3wnKS5hcHBlbmQoY29uZmlnLnJlYWRlckZvbnRMZW5ndGgpLmFwcGVuZCgnfCcpCiAgICAgICAgYXBwZW5kKGNvbmZpZy5yZWFkZXJGb250T3ZlcnJpZGVQdWJsaXNoZXIpLmFwcGVuZCgnfCcpCiAgICAgICAgYXBwZW5kKGNvbmZpZy5hbGlnbm1lbnQpLmFwcGVuZCgnfCcpLmFwcGVuZChjb25maWcudGV4dEZ1bGxKdXN0aWZ5KS5hcHBlbmQoJ3wnKQogICAgICAgIGFwcGVuZChjb25maWcudGV4dEJvdHRvbUp1c3RpZnkpLmFwcGVuZCgnfCcpCiAgICAgICAgYXBwZW5kKGNvbmZpZy5zY3JvbGxNb2RlKS5hcHBlbmQoJ3wnKS5hcHBlbmQoY29uZmlnLmJhY2tncm91bmRDb2xvcikuYXBwZW5kKCd8JykKICAgICAgICBhcHBlbmQoY29uZmlnLnJlYWRlckJhY2tncm91bmRJbWFnZSkKICAgICAgICBjb25maWcucmVhZGVyQ2hyb21lR2VvbWV0cnlLZXkudGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0/LmxldCB7CiAgICAgICAgICAgIGFwcGVuZCgnfCcpLmFwcGVuZChpdCkKICAgICAgICB9CiAgICAgICAgY29uZmlnLnJlYWRlclRlbXBsYXRlS2V5LnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9Py5sZXQgewogICAgICAgICAgICBhcHBlbmQoInx0ZW1wbGF0ZToiKS5hcHBlbmQoaXQpCiAgICAgICAgfQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIERFRkFVTFRfTUFYX0NBQ0hFRF9DSEFQVEVSUyA9IDQKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERUZBVUxUX01BWF9DQUNIRURfQ0hBUFRFUl9DSEFSUyA9IDggKiAxMDI0ICogMTAyNAogICAgICAgIGNvbnN0IHZhbCBTQ0hFTUUgPSAiaHR0cHMiCiAgICAgICAgY29uc3QgdmFsIEhPU1QgPSAiZXB1Yi5sb2NhbCIKCiAgICAgICAgZnVuIGJhc2VVcmwoaHJlZjogU3RyaW5nLCBob3N0OiBTdHJpbmcgPSBIT1NUKTogU3RyaW5nIHsKICAgICAgICAgICAgdmFsIGVuY29kZWQgPSBFcHViUGF0aC5ub3JtYWxpemUoaHJlZikKICAgICAgICAgICAgICAgIC5zcGxpdCgnLycpCiAgICAgICAgICAgICAgICAuam9pblRvU3RyaW5nKCIvIikgeyBFcHViUGF0aC5lbmNvZGVQYXRoU2VnbWVudChpdCkgfQogICAgICAgICAgICByZXR1cm4gIiRTQ0hFTUU6Ly8kaG9zdC8kZW5jb2RlZCIKICAgICAgICB9CgogICAgICAgIGZ1biBpc0xvY2FsSG9zdChob3N0OiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgICAgIHJldHVybiBob3N0LmVxdWFscyhIT1NULCB0cnVlKQogICAgICAgIH0KCiAgICAgICAgZnVuIGlzTG9jYWxVcmwodXJsOiBTdHJpbmcpOiBCb29sZWFuID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB2YWwgdXJpID0gVXJpLnBhcnNlKHVybCkKICAgICAgICAgICAgdXJpLnNjaGVtZS5lcXVhbHMoU0NIRU1FLCB0cnVlKSAmJiBpc0xvY2FsSG9zdCh1cmkuaG9zdCkKICAgICAgICB9LmdldE9yRGVmYXVsdChmYWxzZSkKICAgIH0KCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgQ2FjaGVkQ2hhcHRlcigKICAgICAgICB2YWwgZ3JvdXA6IFN0cmluZz8sCiAgICAgICAgdmFsIGNoYXB0ZXI6IEVwdWJEaXJlY3RDaGFwdGVyLAogICAgICAgIHZhbCB3ZWlnaHRDaGFyczogSW50CiAgICApCgogICAgcHJpdmF0ZSBjbGFzcyBQZW5kaW5nQ2hhcHRlcigKICAgICAgICB2YWwgY2FjaGVHcm91cDogU3RyaW5nPywKICAgICAgICB2YXIgY2FjaGVHZW5lcmF0aW9uOiBMb25nCiAgICApIHsKICAgICAgICBwcml2YXRlIHZhbCBsYXRjaCA9IENvdW50RG93bkxhdGNoKDEpCiAgICAgICAgQFZvbGF0aWxlCiAgICAgICAgcHJpdmF0ZSB2YXIgcmVzdWx0OiBFcHViRGlyZWN0Q2hhcHRlcj8gPSBudWxsCiAgICAgICAgQFZvbGF0aWxlCiAgICAgICAgcHJpdmF0ZSB2YXIgZmFpbHVyZTogVGhyb3dhYmxlPyA9IG51bGwKCiAgICAgICAgZnVuIGNvbXBsZXRlKHZhbHVlOiBFcHViRGlyZWN0Q2hhcHRlcikgewogICAgICAgICAgICByZXN1bHQgPSB2YWx1ZQogICAgICAgICAgICBsYXRjaC5jb3VudERvd24oKQogICAgICAgIH0KCiAgICAgICAgZnVuIGZhaWwodGhyb3dhYmxlOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgZmFpbHVyZSA9IHRocm93YWJsZQogICAgICAgICAgICBsYXRjaC5jb3VudERvd24oKQogICAgICAgIH0KCiAgICAgICAgZnVuIGF3YWl0KCk6IEVwdWJEaXJlY3RDaGFwdGVyIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIGxhdGNoLmF3YWl0KCkKICAgICAgICAgICAgfSBjYXRjaCAoaW50ZXJydXB0ZWQ6IEludGVycnVwdGVkRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBUaHJlYWQuY3VycmVudFRocmVhZCgpLmludGVycnVwdCgpCiAgICAgICAgICAgICAgICB0aHJvdyBpbnRlcnJ1cHRlZAogICAgICAgICAgICB9CiAgICAgICAgICAgIGZhaWx1cmU/LmxldCB7IHRocm93IGl0IH0KICAgICAgICAgICAgcmV0dXJuIGNoZWNrTm90TnVsbChyZXN1bHQpIHsgIkVQVUIgY2hhcHRlciBsb2FkIGNvbXBsZXRlZCB3aXRob3V0IGEgcmVzdWx0IiB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgY2xhc3MgTWFuYWdlZFJlc291cmNlSW5wdXRTdHJlYW0oCiAgICAgICAgc291cmNlOiBJbnB1dFN0cmVhbSwKICAgICAgICBwcml2YXRlIHZhbCBvbkZpbmlzaGVkOiAoKSAtPiBVbml0CiAgICApIDogRmlsdGVySW5wdXRTdHJlYW0oc291cmNlKSB7CiAgICAgICAgcHJpdmF0ZSB2YXIgZmluaXNoZWQgPSBmYWxzZQoKICAgICAgICBvdmVycmlkZSBmdW4gcmVhZCgpOiBJbnQgewogICAgICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgICAgIHN1cGVyLnJlYWQoKS5hbHNvIHsgaWYgKGl0IDwgMCkgZmluaXNoKCkgfQogICAgICAgICAgICB9IGNhdGNoICh0aHJvd2FibGU6IFRocm93YWJsZSkgewogICAgICAgICAgICAgICAgZmluaXNoKCkKICAgICAgICAgICAgICAgIHRocm93IHRocm93YWJsZQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gcmVhZChidWZmZXI6IEJ5dGVBcnJheSwgb2Zmc2V0OiBJbnQsIGxlbmd0aDogSW50KTogSW50IHsKICAgICAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgICAgICBzdXBlci5yZWFkKGJ1ZmZlciwgb2Zmc2V0LCBsZW5ndGgpLmFsc28geyBpZiAoaXQgPCAwKSBmaW5pc2goKSB9CiAgICAgICAgICAgIH0gY2F0Y2ggKHRocm93YWJsZTogVGhyb3dhYmxlKSB7CiAgICAgICAgICAgICAgICBmaW5pc2goKQogICAgICAgICAgICAgICAgdGhyb3cgdGhyb3dhYmxlCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpIHsKICAgICAgICAgICAgZmluaXNoKCkKICAgICAgICB9CgogICAgICAgIEBTeW5jaHJvbml6ZWQKICAgICAgICBwcml2YXRlIGZ1biBmaW5pc2goKSB7CiAgICAgICAgICAgIGlmIChmaW5pc2hlZCkgcmV0dXJuCiAgICAgICAgICAgIGZpbmlzaGVkID0gdHJ1ZQogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgc3VwZXIuY2xvc2UoKQogICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgb25GaW5pc2hlZCgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.direct
+
+import android.net.Uri
+import io.legado.app.model.localBook.epubcore.archive.EpubPath
+import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplate
+import java.io.Closeable
+import java.io.FilterInputStream
+import java.io.InputStream
+import java.util.LinkedHashMap
+import java.util.concurrent.CountDownLatch
+
+enum class EpubDirectLayoutMode(
+    val singlePage: Boolean,
+    val scalesPublisherViewport: Boolean,
+    val interactive: Boolean
+) {
+    REFLOWABLE(false, false, false),
+    PUBLISHER_STYLED(false, false, false),
+    FIXED(true, true, false),
+    MEDIA(true, false, true),
+    INTERACTIVE(true, false, true)
+}
+
+data class EpubDirectChapter(
+    val chapterIndex: Int,
+    val href: String,
+    val title: String,
+    val baseUrl: String,
+    val html: String,
+    val plainText: String,
+    val startFragmentId: String?,
+    val endFragmentId: String?,
+    val layoutMode: EpubDirectLayoutMode,
+    val viewportWidth: Float?,
+    val viewportHeight: Float?,
+    val publisherOrientation: String,
+    val publisherSpread: String,
+    val publisherFullscreen: Boolean,
+    val fullPageArtwork: Boolean,
+    val implicitSinglePage: Boolean,
+    val duokanGallery: Boolean,
+    val scripted: Boolean,
+    val pageProgressionDirection: String?,
+    val pageLayoutDirection: String? = pageProgressionDirection,
+    val publisherPageBackground: Boolean = false,
+    val sourceChapterUrl: String? = null,
+    val sourceImages: TextReaderSourceImages? = null,
+    val readerTemplate: EpubReaderTemplate? = null,
+    val templateSourceHtml: String? = null
+)
+
+data class EpubDirectPosition(
+    val chapterIndex: Int,
+    val chapterHref: String,
+    val pageIndex: Int,
+    val pageCount: Int,
+    val progress: Float,
+    val characterPosition: Int? = null
+)
+
+data class EpubDirectLinkTarget(
+    val chapterIndex: Int,
+    val fragmentId: String?
+)
+
+data class EpubDirectResource(
+    val mimeType: String,
+    val encoding: String?,
+    val statusCode: Int,
+    val reasonPhrase: String,
+    val headers: Map<String, String>,
+    val stream: InputStream
+)
+
+class EpubDirectSession internal constructor(
+    val bookUrl: String,
+    val resourceHost: String = HOST,
+    private val chapterLoader: (Int, io.legado.app.model.localBook.epubcore.layout.EpubCoreLayoutConfig) -> EpubDirectChapter,
+    private val resourceLoader: (String, String?) -> EpubDirectResource?,
+    private val headResourceLoader: (String, String?) -> EpubDirectResource? = resourceLoader,
+    private val linkResolver: (String, Int) -> EpubDirectLinkTarget?,
+    private val readableChapterResolver: (Int, Int) -> Int? = { index, _ -> index },
+    private val adjacentChapterResolver: (Int, Int) -> Int? = { index, direction ->
+        index + if (direction < 0) -1 else 1
+    },
+    private val adjacentLogicalChapterResolver: (Int, Int) -> Int? = adjacentChapterResolver,
+    private val closeAction: () -> Unit,
+    private val maxCachedChapters: Int = DEFAULT_MAX_CACHED_CHAPTERS,
+    private val maxCachedChapterChars: Int = DEFAULT_MAX_CACHED_CHAPTER_CHARS,
+    val sourceRevision: Long = 0L,
+    private val onCloseRequested: () -> Unit = {},
+    private val chapterRevisionProvider: () -> String = { "" }
+) : Closeable {
+
+    @Volatile
+    private var closed = false
+
+    val isClosed: Boolean
+        get() = closed
+
+    private var activeLeases = 0
+    private var closeActionInvoked = false
+    private val chapterLoads = HashMap<String, PendingChapter>()
+    private var chapterCacheSequence = 0L
+    private val chapterCacheGroups = HashMap<String, Long>()
+    private val chapterCache = LinkedHashMap<String, CachedChapter>(4, 0.75f, true)
+    private var chapterCacheChars = 0
+
+    init {
+        require(maxCachedChapters > 0)
+        require(maxCachedChapterChars > 0)
+    }
+
+    fun prepareChapter(
+        chapterIndex: Int,
+        config: io.legado.app.model.localBook.epubcore.layout.EpubCoreLayoutConfig
+    ): EpubDirectChapter {
+        val key = chapterCacheKey(chapterIndex, config) + chapterRevisionProvider().let {
+            if (it.isEmpty()) "" else "|source-images:$it"
+        }
+        return prepareChapterForKey(key, chapterIndex.toString()) {
+            chapterLoader(chapterIndex, config).let { loaded ->
+                if (loaded.chapterIndex == chapterIndex) loaded else loaded.copy(chapterIndex = chapterIndex)
+            }
+        }
+    }
+
+    fun resolveReadableChapterIndex(index: Int, preferredDirection: Int = 1): Int? {
+        check(!closed) { "EPUB direct session is closed" }
+        return readableChapterResolver(index, preferredDirection)
+    }
+
+    fun adjacentChapterIndex(index: Int, direction: Int): Int? {
+        check(!closed) { "EPUB direct session is closed" }
+        return adjacentChapterResolver(index, direction)
+    }
+
+    fun adjacentLogicalChapterIndex(index: Int, direction: Int): Int? {
+        check(!closed) { "EPUB direct session is closed" }
+        return adjacentLogicalChapterResolver(index, direction)
+    }
+
+    internal fun prepareChapterForKey(
+        key: String,
+        cacheGroup: String? = null,
+        loader: () -> EpubDirectChapter
+    ): EpubDirectChapter {
+        val pending: PendingChapter
+        val ownsLoad: Boolean
+        synchronized(this) {
+            check(!closed) { "EPUB direct session is closed" }
+            chapterCache[key]?.chapter?.let {
+                cacheGroup?.let { group ->
+                    chapterCacheGroups[group] = ++chapterCacheSequence
+                }
+                return it
+            }
+            val existing = chapterLoads[key]
+            if (existing != null) {
+                cacheGroup?.let { group ->
+                    val generation = ++chapterCacheSequence
+                    chapterCacheGroups[group] = generation
+                    if (existing.cacheGroup == group) existing.cacheGeneration = generation
+                }
+                pending = existing
+                ownsLoad = false
+            } else {
+                val cacheGeneration = if (cacheGroup == null) {
+                    0L
+                } else {
+                    (++chapterCacheSequence).also { chapterCacheGroups[cacheGroup] = it }
+                }
+                pending = PendingChapter(cacheGroup, cacheGeneration)
+                chapterLoads[key] = pending
+                activeLeases++
+                ownsLoad = true
+            }
+        }
+        if (!ownsLoad) return pending.await()
+
+        return try {
+            val loaded = loader()
+            val result = synchronized(this) {
+                val current = chapterCache[key]?.chapter
+                val mayCache = pending.cacheGroup == null ||
+                    chapterCacheGroups[pending.cacheGroup] == pending.cacheGeneration
+                when {
+                    closed -> loaded
+                    current != null -> current
+                    !mayCache -> loaded
+                    else -> loaded.also {
+                        pending.cacheGroup?.let { group ->
+                            chapterCache.entries
+                                .filter { entry -> entry.key != key && entry.value.group == group }
+                                .map { entry -> entry.key }
+                                .forEach(::removeCachedChapterLocked)
+                        }
+                        putCachedChapterLocked(key, pending.cacheGroup, it)
+                    }
+                }
+            }
+            pending.complete(result)
+            result
+        } catch (throwable: Throwable) {
+            pending.fail(throwable)
+            throw throwable
+        } finally {
+            synchronized(this) {
+                if (chapterLoads[key] === pending) chapterLoads.remove(key)
+            }
+            releaseLease()
+        }
+    }
+
+    fun openResource(url: String, rangeHeader: String?): EpubDirectResource? {
+        return openResource(url, rangeHeader, resourceLoader)
+    }
+
+    fun openHeadResource(url: String, rangeHeader: String?): EpubDirectResource? {
+        return openResource(url, rangeHeader, headResourceLoader)
+    }
+
+    private fun openResource(
+        url: String,
+        rangeHeader: String?,
+        loader: (String, String?) -> EpubDirectResource?
+    ): EpubDirectResource? {
+        val uri = runCatching { Uri.parse(url) }.getOrNull() ?: return null
+        if (!uri.scheme.equals(SCHEME, true) || !uri.host.equals(resourceHost, true)) return null
+        val encodedPath = uri.encodedPath?.removePrefix("/") ?: return null
+        val path = EpubPath.normalize(Uri.decode(encodedPath))
+        if (path.isBlank()) return null
+        return openResourcePath(path, rangeHeader, loader)
+    }
+
+    internal fun openResourcePath(path: String, rangeHeader: String?): EpubDirectResource? {
+        return openResourcePath(path, rangeHeader, resourceLoader)
+    }
+
+    private fun openResourcePath(
+        path: String,
+        rangeHeader: String?,
+        loader: (String, String?) -> EpubDirectResource?
+    ): EpubDirectResource? {
+        synchronized(this) {
+            if (closed) return null
+            activeLeases++
+        }
+        val resource = try {
+            loader(path, rangeHeader)
+        } catch (throwable: Throwable) {
+            releaseLease()
+            throw throwable
+        }
+        if (resource == null) {
+            releaseLease()
+            return null
+        }
+        return resource.copy(
+            stream = ManagedResourceInputStream(resource.stream, ::releaseLease)
+        )
+    }
+
+    fun resolveLink(url: String, currentChapterIndex: Int): EpubDirectLinkTarget? {
+        synchronized(this) {
+            if (closed) return null
+            activeLeases++
+        }
+        return try {
+            linkResolver(url, currentChapterIndex)
+        } finally {
+            releaseLease()
+        }
+    }
+
+    override fun close() {
+        val invokeCloseAction = synchronized(this) {
+            if (closed) return
+            closed = true
+            chapterCache.clear()
+            chapterCacheChars = 0
+            chapterCacheGroups.clear()
+            claimCloseActionLocked()
+        }
+        try {
+            onCloseRequested()
+        } finally {
+            if (invokeCloseAction) closeAction()
+        }
+    }
+
+    private fun releaseLease() {
+        val invokeCloseAction = synchronized(this) {
+            check(activeLeases > 0) { "EPUB session lease underflow" }
+            activeLeases--
+            claimCloseActionLocked()
+        }
+        if (invokeCloseAction) closeAction()
+    }
+
+    private fun claimCloseActionLocked(): Boolean {
+        if (!closed || activeLeases > 0 || closeActionInvoked) return false
+        closeActionInvoked = true
+        return true
+    }
+
+    private fun putCachedChapterLocked(
+        key: String,
+        group: String?,
+        chapter: EpubDirectChapter
+    ) {
+        removeCachedChapterLocked(key)
+        val weight = chapter.cacheWeightChars()
+        if (weight > maxCachedChapterChars) return
+        while (chapterCache.isNotEmpty() &&
+            (chapterCache.size >= maxCachedChapters || chapterCacheChars + weight > maxCachedChapterChars)
+        ) {
+            removeCachedChapterLocked(chapterCache.entries.first().key)
+        }
+        chapterCache[key] = CachedChapter(group, chapter, weight)
+        chapterCacheChars += weight
+    }
+
+    private fun removeCachedChapterLocked(key: String) {
+        chapterCache.remove(key)?.let { cached ->
+            chapterCacheChars -= cached.weightChars
+        }
+    }
+
+    private fun EpubDirectChapter.cacheWeightChars(): Int {
+        val imageActionChars = sourceImages?.actions?.entries?.sumOf { (id, action) ->
+            id.length.toLong() + action.source.length + action.click.length
+        } ?: 0L
+        val imageResourceChars = sourceImages?.resources?.entries?.sumOf { (path, request) ->
+            val image = request.image
+            path.length.toLong() + request.chapterUrl.length + request.renderRevision.length +
+                image.source.length + image.renderSource.length + (image.click?.length ?: 0)
+        } ?: 0L
+        return html.length.toLong()
+            .plus(plainText.length)
+            .plus(templateSourceHtml?.length ?: 0)
+            .plus(readerTemplate?.let { it.firstPageHtml.length.toLong() + it.otherPageHtml.length + it.scrollHtml.length + it.css.length + it.javascript.length } ?: 0L)
+            .plus(imageActionChars)
+            .plus(imageResourceChars)
+            .plus(sourceImages?.sourceKey?.length ?: 0)
+            .coerceAtMost(Int.MAX_VALUE.toLong())
+            .toInt()
+    }
+
+    private fun chapterCacheKey(
+        chapterIndex: Int,
+        config: io.legado.app.model.localBook.epubcore.layout.EpubCoreLayoutConfig
+    ): String = buildString {
+        append(chapterIndex).append('|')
+        append(config.pageWidthPx).append('x').append(config.pageHeightPx).append('|')
+        append(config.readerPaddingLeftPx).append(',').append(config.readerPaddingTopPx).append(',')
+        append(config.readerPaddingRightPx).append(',').append(config.readerPaddingBottomPx).append('|')
+        append(config.readerSafeInsetLeftPx).append(',').append(config.readerSafeInsetTopPx).append(',')
+        append(config.readerSafeInsetRightPx).append(',').append(config.readerSafeInsetBottomPx).append('|')
+        append(config.textPaint.textSize).append('|').append(config.textPaint.color).append('|')
+        append(config.textPaint.letterSpacing).append('|').append(config.lineHeightPx).append('|')
+        append(config.paragraphSpacingPx).append('|').append(config.paragraphIndentPx).append('|')
+        append(config.textFontWeight).append('|').append(config.textFontItalic).append('|')
+        append(config.readerFontFamily).append('|').append(config.readerFontUrl).append('|')
+        append(config.readerFontRevision).append('|').append(config.readerFontLength).append('|')
+        append(config.readerFontOverridePublisher).append('|')
+        append(config.alignment).append('|').append(config.textFullJustify).append('|')
+        append(config.textBottomJustify).append('|')
+        append(config.scrollMode).append('|').append(config.backgroundColor).append('|')
+        append(config.readerBackgroundImage)
+        config.readerChromeGeometryKey.takeIf { it.isNotEmpty() }?.let {
+            append('|').append(it)
+        }
+        config.readerTemplateKey.takeIf { it.isNotEmpty() }?.let {
+            append("|template:").append(it)
+        }
+    }
+
+    companion object {
+        private const val DEFAULT_MAX_CACHED_CHAPTERS = 4
+        private const val DEFAULT_MAX_CACHED_CHAPTER_CHARS = 8 * 1024 * 1024
+        const val SCHEME = "https"
+        const val HOST = "epub.local"
+
+        fun baseUrl(href: String, host: String = HOST): String {
+            val encoded = EpubPath.normalize(href)
+                .split('/')
+                .joinToString("/") { EpubPath.encodePathSegment(it) }
+            return "$SCHEME://$host/$encoded"
+        }
+
+        fun isLocalHost(host: String?): Boolean {
+            return host.equals(HOST, true)
+        }
+
+        fun isLocalUrl(url: String): Boolean = runCatching {
+            val uri = Uri.parse(url)
+            uri.scheme.equals(SCHEME, true) && isLocalHost(uri.host)
+        }.getOrDefault(false)
+    }
+
+    private data class CachedChapter(
+        val group: String?,
+        val chapter: EpubDirectChapter,
+        val weightChars: Int
+    )
+
+    private class PendingChapter(
+        val cacheGroup: String?,
+        var cacheGeneration: Long
+    ) {
+        private val latch = CountDownLatch(1)
+        @Volatile
+        private var result: EpubDirectChapter? = null
+        @Volatile
+        private var failure: Throwable? = null
+
+        fun complete(value: EpubDirectChapter) {
+            result = value
+            latch.countDown()
+        }
+
+        fun fail(throwable: Throwable) {
+            failure = throwable
+            latch.countDown()
+        }
+
+        fun await(): EpubDirectChapter {
+            try {
+                latch.await()
+            } catch (interrupted: InterruptedException) {
+                Thread.currentThread().interrupt()
+                throw interrupted
+            }
+            failure?.let { throw it }
+            return checkNotNull(result) { "EPUB chapter load completed without a result" }
+        }
+    }
+
+    private class ManagedResourceInputStream(
+        source: InputStream,
+        private val onFinished: () -> Unit
+    ) : FilterInputStream(source) {
+        private var finished = false
+
+        override fun read(): Int {
+            return try {
+                super.read().also { if (it < 0) finish() }
+            } catch (throwable: Throwable) {
+                finish()
+                throw throwable
+            }
+        }
+
+        override fun read(buffer: ByteArray, offset: Int, length: Int): Int {
+            return try {
+                super.read(buffer, offset, length).also { if (it < 0) finish() }
+            } catch (throwable: Throwable) {
+                finish()
+                throw throwable
+            }
+        }
+
+        override fun close() {
+            finish()
+        }
+
+        @Synchronized
+        private fun finish() {
+            if (finished) return
+            finished = true
+            try {
+                super.close()
+            } finally {
+                onFinished()
+            }
+        }
+    }
+}

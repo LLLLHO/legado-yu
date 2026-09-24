@@ -1,1 +1,212 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5rZXlib2FyZAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3Lk1lbnVJdGVtCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LndpZGdldC5Ub29sYmFyCmltcG9ydCBhbmRyb2lkeC5jb3JlLnZpZXcuc2V0UGFkZGluZwppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlCmltcG9ydCBhbmRyb2lkeC5yZWN5Y2xlcnZpZXcud2lkZ2V0Lkl0ZW1Ub3VjaEhlbHBlcgppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5MaW5lYXJMYXlvdXRNYW5hZ2VyCmltcG9ydCBhbmRyb2lkeC5yZWN5Y2xlcnZpZXcud2lkZ2V0LlJlY3ljbGVyVmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZURpYWxvZ0ZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5JdGVtVmlld0hvbGRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLmFkYXB0ZXIuUmVjeWNsZXJBZGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLktleWJvYXJkQXNzaXN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkRpYWxvZ011bHRpcGxlRWRpdFRleHRCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkRpYWxvZ1JlY3ljbGVyVmlld0JpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuSXRlbTFsaW5lVGV4dEFuZERlbEJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5kaWFsb2dzLmFsZXJ0CmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hcHBseVVpQm9keVR5cGVmYWNlRGVlcAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYmFja2dyb3VuZENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5wcmltYXJ5Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnVpVHlwZWZhY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0Lm51bWJlci5OdW1iZXJQaWNrZXJEaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnJlY3ljbGVyLkl0ZW1Ub3VjaENhbGxiYWNrCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5yZWN5Y2xlci5WZXJ0aWNhbERpdmlkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuYXBwbHlUaW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRwVG9QeAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wdXRQcmVmSW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNldExheW91dAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpc2libGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycy5JTwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuY2F0Y2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZsb3dPbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAoKLyoqCiAqIOi+heWKqeaMiemUrumFjee9rgogKi8KY2xhc3MgS2V5Ym9hcmRBc3Npc3RzQ29uZmlnKHByaXZhdGUgdmFsIGNhbGxCYWNrOiBDYWxsQmFjaykgOiBCYXNlRGlhbG9nRnJhZ21lbnQoUi5sYXlvdXQuZGlhbG9nX3JlY3ljbGVyX3ZpZXcpLAogICAgVG9vbGJhci5Pbk1lbnVJdGVtQ2xpY2tMaXN0ZW5lciB7CgogICAgcHJpdmF0ZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhEaWFsb2dSZWN5Y2xlclZpZXdCaW5kaW5nOjpiaW5kKQogICAgcHJpdmF0ZSB2YWwgYWRhcHRlciBieSBsYXp5IHsgS2V5QWRhcHRlcihyZXF1aXJlQ29udGV4dCgpKSB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnQoKSB7CiAgICAgICAgc3VwZXIub25TdGFydCgpCiAgICAgICAgc2V0TGF5b3V0KDAuOWYsIDAuOWYpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRnJhZ21lbnRDcmVhdGVkKHZpZXc6IFZpZXcsIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIGluaXRWaWV3KCkKICAgICAgICBpbml0TWVudSgpCiAgICAgICAgaW5pdERhdGEoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGluaXRWaWV3KCkgewogICAgICAgIGJpbmRpbmcudG9vbEJhci5ydW4gewogICAgICAgICAgICBzZXRCYWNrZ3JvdW5kQ29sb3IocHJpbWFyeUNvbG9yKQogICAgICAgICAgICBzZXRUaXRsZShSLnN0cmluZy5hc3Npc3RzX2tleV9jb25maWcpCiAgICAgICAgICAgIHN1YnRpdGxlID0gQXBwQ29uZmlnLnNob3dCb2FyZExpbmUudG9MaW5lU3RyKGNvbnRleHQpCiAgICAgICAgICAgIHNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgICAgICBOdW1iZXJQaWNrZXJEaWFsb2cocmVxdWlyZUNvbnRleHQoKSkKICAgICAgICAgICAgICAgICAgICAuc2V0VGl0bGUoZ2V0U3RyaW5nKFIuc3RyaW5nLnNldHRpbmdfc2hvd19saW5lX251bWJlcikpCiAgICAgICAgICAgICAgICAgICAgLnNldE1heFZhbHVlKDUpCiAgICAgICAgICAgICAgICAgICAgLnNldE1pblZhbHVlKDEpCiAgICAgICAgICAgICAgICAgICAgLnNldFZhbHVlKEFwcENvbmZpZy5zaG93Qm9hcmRMaW5lKQogICAgICAgICAgICAgICAgICAgIC5zaG93IHsKICAgICAgICAgICAgICAgICAgICAgICAgcHV0UHJlZkludChQcmVmZXJLZXkuc2hvd0JvYXJkTGluZSwgaXQpCiAgICAgICAgICAgICAgICAgICAgICAgIHN1YnRpdGxlID0gaXQudG9MaW5lU3RyKGNvbnRleHQpCiAgICAgICAgICAgICAgICAgICAgICAgIGNhbGxCYWNrLnJlcXVlc3RMYXlvdXQoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBiaW5kaW5nLnJlY3ljbGVyVmlldy5sYXlvdXRNYW5hZ2VyID0gTGluZWFyTGF5b3V0TWFuYWdlcihyZXF1aXJlQ29udGV4dCgpKQogICAgICAgIGJpbmRpbmcucmVjeWNsZXJWaWV3LmFkZEl0ZW1EZWNvcmF0aW9uKFZlcnRpY2FsRGl2aWRlcihyZXF1aXJlQ29udGV4dCgpKSkKICAgICAgICBiaW5kaW5nLnJlY3ljbGVyVmlldy5hZGFwdGVyID0gYWRhcHRlcgogICAgICAgIHZhbCBpdGVtVG91Y2hDYWxsYmFjayA9IEl0ZW1Ub3VjaENhbGxiYWNrKGFkYXB0ZXIpCiAgICAgICAgaXRlbVRvdWNoQ2FsbGJhY2suaXNDYW5EcmFnID0gdHJ1ZQogICAgICAgIEl0ZW1Ub3VjaEhlbHBlcihpdGVtVG91Y2hDYWxsYmFjaykuYXR0YWNoVG9SZWN5Y2xlclZpZXcoYmluZGluZy5yZWN5Y2xlclZpZXcpCgogICAgfQoKICAgIHByaXZhdGUgZnVuIGluaXRNZW51KCkgewogICAgICAgIGJpbmRpbmcudG9vbEJhci5zZXRPbk1lbnVJdGVtQ2xpY2tMaXN0ZW5lcih0aGlzKQogICAgICAgIGJpbmRpbmcudG9vbEJhci5pbmZsYXRlTWVudShSLm1lbnUua2V5Ym9hcmRfYXNzaXN0c19jb25maWcpCiAgICAgICAgYmluZGluZy50b29sQmFyLm1lbnUuYXBwbHlUaW50KHJlcXVpcmVDb250ZXh0KCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdERhdGEoKSB7CiAgICAgICAgbGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgYXBwRGIua2V5Ym9hcmRBc3Npc3RzRGFvLmZsb3dBbGwuY2F0Y2ggewogICAgICAgICAgICAgICAgQXBwTG9nLnB1dCgi6L6F5Yqp5oyJ6ZSu6YWN572u6I635Y+W5pWw5o2u5aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgICAgIH0uZmxvd09uKElPKS5jb2xsZWN0IHsKICAgICAgICAgICAgICAgIGFkYXB0ZXIuc2V0SXRlbXMoaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uTWVudUl0ZW1DbGljayhpdGVtOiBNZW51SXRlbT8pOiBCb29sZWFuIHsKICAgICAgICB3aGVuIChpdGVtPy5pdGVtSWQpIHsKICAgICAgICAgICAgUi5pZC5tZW51X2FkZCAtPiBlZGl0S2V5KG51bGwpCiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVkaXRLZXkoa2V5Ym9hcmRBc3Npc3Q6IEtleWJvYXJkQXNzaXN0PykgewogICAgICAgIGFsZXJ0IHsKICAgICAgICAgICAgc2V0VGl0bGUoIui+heWKqeaMiemUriIpCiAgICAgICAgICAgIHZhbCBhbGVydEJpbmRpbmcgPSBEaWFsb2dNdWx0aXBsZUVkaXRUZXh0QmluZGluZy5pbmZsYXRlKGxheW91dEluZmxhdGVyKS5hcHBseSB7CiAgICAgICAgICAgICAgICBsYXlvdXQxLmhpbnQgPSAia2V5IgogICAgICAgICAgICAgICAgZWRpdDEuc2V0VGV4dChrZXlib2FyZEFzc2lzdD8ua2V5KQogICAgICAgICAgICAgICAgbGF5b3V0Mi5oaW50ID0gInZhbHVlIgogICAgICAgICAgICAgICAgbGF5b3V0Mi52aXNpYmxlKCkKICAgICAgICAgICAgICAgIGVkaXQyLnNldFRleHQoa2V5Ym9hcmRBc3Npc3Q/LnZhbHVlKQogICAgICAgICAgICAgICAgcm9vdC5hcHBseVVpQm9keVR5cGVmYWNlRGVlcChyZXF1aXJlQ29udGV4dCgpLnVpVHlwZWZhY2UoKSkKICAgICAgICAgICAgfQogICAgICAgICAgICBzZXRDdXN0b21WaWV3KGFsZXJ0QmluZGluZy5yb290KQogICAgICAgICAgICBjYW5jZWxCdXR0b24oKQogICAgICAgICAgICBva0J1dHRvbiB7CiAgICAgICAgICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2goSU8pIHsKICAgICAgICAgICAgICAgICAgICB2YWwgbmV3S2V5Ym9hcmRBc3Npc3QgPSBLZXlib2FyZEFzc2lzdCgKICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gYWxlcnRCaW5kaW5nLmVkaXQxLnRleHQudG9TdHJpbmcoKSwKICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBhbGVydEJpbmRpbmcuZWRpdDIudGV4dC50b1N0cmluZygpCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIGlmIChrZXlib2FyZEFzc2lzdCA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG5ld0tleWJvYXJkQXNzaXN0LnNlcmlhbE5vID0gYXBwRGIua2V5Ym9hcmRBc3Npc3RzRGFvLm1heFNlcmlhbE5vICsgMQogICAgICAgICAgICAgICAgICAgICAgICBhcHBEYi5rZXlib2FyZEFzc2lzdHNEYW8uaW5zZXJ0KG5ld0tleWJvYXJkQXNzaXN0KQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG5ld0tleWJvYXJkQXNzaXN0LnNlcmlhbE5vID0ga2V5Ym9hcmRBc3Npc3Quc2VyaWFsTm8KICAgICAgICAgICAgICAgICAgICAgICAgYXBwRGIua2V5Ym9hcmRBc3Npc3RzRGFvLmRlbGV0ZShrZXlib2FyZEFzc2lzdCkKICAgICAgICAgICAgICAgICAgICAgICAgYXBwRGIua2V5Ym9hcmRBc3Npc3RzRGFvLmluc2VydChuZXdLZXlib2FyZEFzc2lzdCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBpbm5lciBjbGFzcyBLZXlBZGFwdGVyKGNvbnRleHQ6IENvbnRleHQpIDoKICAgICAgICBSZWN5Y2xlckFkYXB0ZXI8S2V5Ym9hcmRBc3Npc3QsIEl0ZW0xbGluZVRleHRBbmREZWxCaW5kaW5nPihjb250ZXh0KSwKICAgICAgICBJdGVtVG91Y2hDYWxsYmFjay5DYWxsYmFjayB7CgogICAgICAgIHByaXZhdGUgdmFyIGlzTW92ZWQgPSBmYWxzZQoKICAgICAgICBvdmVycmlkZSBmdW4gZ2V0Vmlld0JpbmRpbmcocGFyZW50OiBWaWV3R3JvdXApOiBJdGVtMWxpbmVUZXh0QW5kRGVsQmluZGluZyB7CiAgICAgICAgICAgIHJldHVybiBJdGVtMWxpbmVUZXh0QW5kRGVsQmluZGluZy5pbmZsYXRlKGluZmxhdGVyLCBwYXJlbnQsIGZhbHNlKS5hcHBseSB7CiAgICAgICAgICAgICAgICByb290LnNldFBhZGRpbmcoMTYuZHBUb1B4KCkpCiAgICAgICAgICAgICAgICBpdkRlbGV0ZS52aXNpYmxlKCkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIGNvbnZlcnQoCiAgICAgICAgICAgIGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsCiAgICAgICAgICAgIGJpbmRpbmc6IEl0ZW0xbGluZVRleHRBbmREZWxCaW5kaW5nLAogICAgICAgICAgICBpdGVtOiBLZXlib2FyZEFzc2lzdCwKICAgICAgICAgICAgcGF5bG9hZHM6IE11dGFibGVMaXN0PEFueT4KICAgICAgICApIHsKICAgICAgICAgICAgYmluZGluZy5yb290LnNldEJhY2tncm91bmRDb2xvcihjb250ZXh0LmJhY2tncm91bmRDb2xvcikKICAgICAgICAgICAgYmluZGluZy50ZXh0Vmlldy50ZXh0ID0gaXRlbS5rZXkKICAgICAgICAgICAgYmluZGluZy50ZXh0Vmlldy50eXBlZmFjZSA9IGNvbnRleHQudWlUeXBlZmFjZSgpCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gcmVnaXN0ZXJMaXN0ZW5lcihob2xkZXI6IEl0ZW1WaWV3SG9sZGVyLCBiaW5kaW5nOiBJdGVtMWxpbmVUZXh0QW5kRGVsQmluZGluZykgewogICAgICAgICAgICBiaW5kaW5nLnJvb3Quc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgICAgIGdldEl0ZW1CeUxheW91dFBvc2l0aW9uKGhvbGRlci5sYXlvdXRQb3NpdGlvbik/LmxldCB7IGtleWJvYXJkQXNzaXN0IC0+CiAgICAgICAgICAgICAgICAgICAgZWRpdEtleShrZXlib2FyZEFzc2lzdCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBiaW5kaW5nLml2RGVsZXRlLnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgICAgICBnZXRJdGVtQnlMYXlvdXRQb3NpdGlvbihob2xkZXIubGF5b3V0UG9zaXRpb24pPy5sZXQgeyBrZXlib2FyZEFzc2lzdCAtPgogICAgICAgICAgICAgICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaChJTykgewogICAgICAgICAgICAgICAgICAgICAgICBhcHBEYi5rZXlib2FyZEFzc2lzdHNEYW8uZGVsZXRlKGtleWJvYXJkQXNzaXN0KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIHN3YXAoc3JjUG9zaXRpb246IEludCwgdGFyZ2V0UG9zaXRpb246IEludCk6IEJvb2xlYW4gewogICAgICAgICAgICBzd2FwSXRlbShzcmNQb3NpdGlvbiwgdGFyZ2V0UG9zaXRpb24pCiAgICAgICAgICAgIGlzTW92ZWQgPSB0cnVlCiAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gb25DbGVhclZpZXcocmVjeWNsZXJWaWV3OiBSZWN5Y2xlclZpZXcsIHZpZXdIb2xkZXI6IFJlY3ljbGVyVmlldy5WaWV3SG9sZGVyKSB7CiAgICAgICAgICAgIGlmIChpc01vdmVkKSB7CiAgICAgICAgICAgICAgICBmb3IgKChpbmRleCwgaXRlbSkgaW4gZ2V0SXRlbXMoKS53aXRoSW5kZXgoKSkgewogICAgICAgICAgICAgICAgICAgIGl0ZW0uc2VyaWFsTm8gPSBpbmRleCArIDEKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaChJTykgewogICAgICAgICAgICAgICAgICAgIGFwcERiLmtleWJvYXJkQXNzaXN0c0Rhby51cGRhdGUoKmdldEl0ZW1zKCkudG9UeXBlZEFycmF5KCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaXNNb3ZlZCA9IGZhbHNlCiAgICAgICAgfQogICAgfQogICAgaW50ZXJmYWNlIENhbGxCYWNrIHsKICAgICAgICAgLyoq6YCa55+l5biD5bGA566h55CG5Zmo6YeN5paw5biD5bGAKi8KICAgICAgICBmdW4gcmVxdWVzdExheW91dCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gSW50LnRvTGluZVN0cihjb250ZXh0OiBDb250ZXh0KTogU3RyaW5nIHsKICAgICAgcmV0dXJuIGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLnNob3dfbGluZV9udW1iZXIsIHRoaXMpCiAgICB9Cn0K
+package io.legado.app.ui.widget.keyboard
+
+import android.content.Context
+import android.os.Bundle
+import android.view.MenuItem
+import android.view.View
+import android.view.ViewGroup
+import androidx.appcompat.widget.Toolbar
+import androidx.core.view.setPadding
+import androidx.lifecycle.lifecycleScope
+import androidx.recyclerview.widget.ItemTouchHelper
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.PreferKey
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.KeyboardAssist
+import io.legado.app.databinding.DialogMultipleEditTextBinding
+import io.legado.app.databinding.DialogRecyclerViewBinding
+import io.legado.app.databinding.Item1lineTextAndDelBinding
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.dialogs.alert
+import io.legado.app.lib.theme.applyUiBodyTypefaceDeep
+import io.legado.app.lib.theme.backgroundColor
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.ui.widget.number.NumberPickerDialog
+import io.legado.app.ui.widget.recycler.ItemTouchCallback
+import io.legado.app.ui.widget.recycler.VerticalDivider
+import io.legado.app.utils.applyTint
+import io.legado.app.utils.dpToPx
+import io.legado.app.utils.putPrefInt
+import io.legado.app.utils.setLayout
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import io.legado.app.utils.visible
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.launch
+
+/**
+ * 辅助按键配置
+ */
+class KeyboardAssistsConfig(private val callBack: CallBack) : BaseDialogFragment(R.layout.dialog_recycler_view),
+    Toolbar.OnMenuItemClickListener {
+
+    private val binding by viewBinding(DialogRecyclerViewBinding::bind)
+    private val adapter by lazy { KeyAdapter(requireContext()) }
+
+    override fun onStart() {
+        super.onStart()
+        setLayout(0.9f, 0.9f)
+    }
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        initView()
+        initMenu()
+        initData()
+    }
+
+    private fun initView() {
+        binding.toolBar.run {
+            setBackgroundColor(primaryColor)
+            setTitle(R.string.assists_key_config)
+            subtitle = AppConfig.showBoardLine.toLineStr(context)
+            setOnClickListener {
+                NumberPickerDialog(requireContext())
+                    .setTitle(getString(R.string.setting_show_line_number))
+                    .setMaxValue(5)
+                    .setMinValue(1)
+                    .setValue(AppConfig.showBoardLine)
+                    .show {
+                        putPrefInt(PreferKey.showBoardLine, it)
+                        subtitle = it.toLineStr(context)
+                        callBack.requestLayout()
+                    }
+            }
+        }
+        binding.recyclerView.layoutManager = LinearLayoutManager(requireContext())
+        binding.recyclerView.addItemDecoration(VerticalDivider(requireContext()))
+        binding.recyclerView.adapter = adapter
+        val itemTouchCallback = ItemTouchCallback(adapter)
+        itemTouchCallback.isCanDrag = true
+        ItemTouchHelper(itemTouchCallback).attachToRecyclerView(binding.recyclerView)
+
+    }
+
+    private fun initMenu() {
+        binding.toolBar.setOnMenuItemClickListener(this)
+        binding.toolBar.inflateMenu(R.menu.keyboard_assists_config)
+        binding.toolBar.menu.applyTint(requireContext())
+    }
+
+    private fun initData() {
+        lifecycleScope.launch {
+            appDb.keyboardAssistsDao.flowAll.catch {
+                AppLog.put("辅助按键配置获取数据失败\n${it.localizedMessage}", it)
+            }.flowOn(IO).collect {
+                adapter.setItems(it)
+            }
+        }
+    }
+
+    override fun onMenuItemClick(item: MenuItem?): Boolean {
+        when (item?.itemId) {
+            R.id.menu_add -> editKey(null)
+        }
+        return false
+    }
+
+    private fun editKey(keyboardAssist: KeyboardAssist?) {
+        alert {
+            setTitle("辅助按键")
+            val alertBinding = DialogMultipleEditTextBinding.inflate(layoutInflater).apply {
+                layout1.hint = "key"
+                edit1.setText(keyboardAssist?.key)
+                layout2.hint = "value"
+                layout2.visible()
+                edit2.setText(keyboardAssist?.value)
+                root.applyUiBodyTypefaceDeep(requireContext().uiTypeface())
+            }
+            setCustomView(alertBinding.root)
+            cancelButton()
+            okButton {
+                lifecycleScope.launch(IO) {
+                    val newKeyboardAssist = KeyboardAssist(
+                        key = alertBinding.edit1.text.toString(),
+                        value = alertBinding.edit2.text.toString()
+                    )
+                    if (keyboardAssist == null) {
+                        newKeyboardAssist.serialNo = appDb.keyboardAssistsDao.maxSerialNo + 1
+                        appDb.keyboardAssistsDao.insert(newKeyboardAssist)
+                    } else {
+                        newKeyboardAssist.serialNo = keyboardAssist.serialNo
+                        appDb.keyboardAssistsDao.delete(keyboardAssist)
+                        appDb.keyboardAssistsDao.insert(newKeyboardAssist)
+                    }
+                }
+            }
+        }
+    }
+
+    private inner class KeyAdapter(context: Context) :
+        RecyclerAdapter<KeyboardAssist, Item1lineTextAndDelBinding>(context),
+        ItemTouchCallback.Callback {
+
+        private var isMoved = false
+
+        override fun getViewBinding(parent: ViewGroup): Item1lineTextAndDelBinding {
+            return Item1lineTextAndDelBinding.inflate(inflater, parent, false).apply {
+                root.setPadding(16.dpToPx())
+                ivDelete.visible()
+            }
+        }
+
+        override fun convert(
+            holder: ItemViewHolder,
+            binding: Item1lineTextAndDelBinding,
+            item: KeyboardAssist,
+            payloads: MutableList<Any>
+        ) {
+            binding.root.setBackgroundColor(context.backgroundColor)
+            binding.textView.text = item.key
+            binding.textView.typeface = context.uiTypeface()
+        }
+
+        override fun registerListener(holder: ItemViewHolder, binding: Item1lineTextAndDelBinding) {
+            binding.root.setOnClickListener {
+                getItemByLayoutPosition(holder.layoutPosition)?.let { keyboardAssist ->
+                    editKey(keyboardAssist)
+                }
+            }
+            binding.ivDelete.setOnClickListener {
+                getItemByLayoutPosition(holder.layoutPosition)?.let { keyboardAssist ->
+                    lifecycleScope.launch(IO) {
+                        appDb.keyboardAssistsDao.delete(keyboardAssist)
+                    }
+                }
+            }
+        }
+
+        override fun swap(srcPosition: Int, targetPosition: Int): Boolean {
+            swapItem(srcPosition, targetPosition)
+            isMoved = true
+            return true
+        }
+
+        override fun onClearView(recyclerView: RecyclerView, viewHolder: RecyclerView.ViewHolder) {
+            if (isMoved) {
+                for ((index, item) in getItems().withIndex()) {
+                    item.serialNo = index + 1
+                }
+                lifecycleScope.launch(IO) {
+                    appDb.keyboardAssistsDao.update(*getItems().toTypedArray())
+                }
+            }
+            isMoved = false
+        }
+    }
+    interface CallBack {
+         /**通知布局管理器重新布局*/
+        fun requestLayout()
+    }
+
+    private fun Int.toLineStr(context: Context): String {
+      return context.getString(R.string.show_line_number, this)
+    }
+}

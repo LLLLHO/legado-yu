@@ -1,1 +1,6 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCi8qKiBUaGUgZGV0YWlsIHBhZ2UgZG9lcyBub3QgbmVlZCBwcm9tcHRzLCBwcm92aWRlciBzZXR0aW5ncywgb3Igc291cmNlIHRleHQuICovCmRhdGEgY2xhc3MgQWlJbWFnZVByZXZpZXcodmFsIGlkOiBTdHJpbmcsIHZhbCBsb2NhbFBhdGg6IFN0cmluZykKCmRhdGEgY2xhc3MgQWlCb29rSW1hZ2VQcmV2aWV3KHZhbCBjb3VudDogSW50LCB2YWwgaW1hZ2VzOiBMaXN0PEFpSW1hZ2VQcmV2aWV3PikK
+package io.legado.app.data.entities
+
+/** The detail page does not need prompts, provider settings, or source text. */
+data class AiImagePreview(val id: String, val localPath: String)
+
+data class AiBookImagePreview(val count: Int, val images: List<AiImagePreview>)

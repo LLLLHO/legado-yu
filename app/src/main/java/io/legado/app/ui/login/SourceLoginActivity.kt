@@ -1,1 +1,36 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmxvZ2luCgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnZpZXdNb2RlbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLlZNQmFzZUFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQmFzZVNvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5BY3Rpdml0eVNvdXJjZUxvZ2luQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zaG93RGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlld2JpbmRpbmdkZWxlZ2F0ZS52aWV3QmluZGluZwoKCmNsYXNzIFNvdXJjZUxvZ2luQWN0aXZpdHkgOiBWTUJhc2VBY3Rpdml0eTxBY3Rpdml0eVNvdXJjZUxvZ2luQmluZGluZywgU291cmNlTG9naW5WaWV3TW9kZWw+KCkgewoKICAgIG92ZXJyaWRlIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKEFjdGl2aXR5U291cmNlTG9naW5CaW5kaW5nOjppbmZsYXRlKQogICAgb3ZlcnJpZGUgdmFsIHZpZXdNb2RlbCBieSB2aWV3TW9kZWxzPFNvdXJjZUxvZ2luVmlld01vZGVsPigpCgogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlDcmVhdGVkKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIHZpZXdNb2RlbC5pbml0RGF0YShpbnRlbnQsIHN1Y2Nlc3MgPSB7IHNvdXJjZSAtPgogICAgICAgICAgICBpbml0Vmlldyhzb3VyY2UpCiAgICAgICAgfSwgZXJyb3IgPSB7CiAgICAgICAgICAgIGZpbmlzaCgpCiAgICAgICAgfSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbml0Vmlldyhzb3VyY2U6IEJhc2VTb3VyY2UpIHsKICAgICAgICBpZiAoc291cmNlLmxvZ2luVWkuaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgIHN1cHBvcnRGcmFnbWVudE1hbmFnZXIuYmVnaW5UcmFuc2FjdGlvbigpCiAgICAgICAgICAgICAgICAucmVwbGFjZShSLmlkLmZsX2ZyYWdtZW50LCBXZWJWaWV3TG9naW5GcmFnbWVudCgpLCAid2ViVmlld0xvZ2luIikKICAgICAgICAgICAgICAgIC5jb21taXQoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHNob3dEaWFsb2dGcmFnbWVudDxTb3VyY2VMb2dpbkRpYWxvZz4oKQogICAgICAgIH0KICAgIH0KCn0=
+package io.legado.app.ui.login
+
+import android.os.Bundle
+import androidx.activity.viewModels
+import io.legado.app.R
+import io.legado.app.base.VMBaseActivity
+import io.legado.app.data.entities.BaseSource
+import io.legado.app.databinding.ActivitySourceLoginBinding
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+
+class SourceLoginActivity : VMBaseActivity<ActivitySourceLoginBinding, SourceLoginViewModel>() {
+
+    override val binding by viewBinding(ActivitySourceLoginBinding::inflate)
+    override val viewModel by viewModels<SourceLoginViewModel>()
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        viewModel.initData(intent, success = { source ->
+            initView(source)
+        }, error = {
+            finish()
+        })
+    }
+
+    private fun initView(source: BaseSource) {
+        if (source.loginUi.isNullOrEmpty()) {
+            supportFragmentManager.beginTransaction()
+                .replace(R.id.fl_fragment, WebViewLoginFragment(), "webViewLogin")
+                .commit()
+        } else {
+            showDialogFragment<SourceLoginDialog>()
+        }
+    }
+
+}

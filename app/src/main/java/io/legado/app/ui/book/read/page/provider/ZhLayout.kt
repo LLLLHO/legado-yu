@@ -1,1 +1,267 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLnByb3ZpZGVyCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYWludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0CmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLnRleHQuTGF5b3V0CmltcG9ydCBhbmRyb2lkLnRleHQuVGV4dFBhaW50CmltcG9ydCBqYXZhLnV0aWwuV2Vha0hhc2hNYXAKaW1wb3J0IGtvdGxpbi5tYXRoLm1heAoKLyoqCiAqIOmSiOWvueS4reaWh+eahOaWreihjOaOkueJiOWkhOeQhi1ieSBob29kaWUxMwogKiDlm6DkuLpTdGF0aWNMYXlvdXTlr7nmoIfngrnlpITnkIbkuI3nrKblkIjlm73kurrkuaDmg6/vvIznu6fmib9MYXlvdXQKICogKi8KQFN1cHByZXNzKCJNZW1iZXJWaXNpYmlsaXR5Q2FuQmVQcml2YXRlIiwgInVudXNlZCIpCmNsYXNzIFpoTGF5b3V0KAogICAgdGV4dDogQ2hhclNlcXVlbmNlLAogICAgdGV4dFBhaW50OiBUZXh0UGFpbnQsCiAgICB3aWR0aDogSW50LAogICAgd29yZHM6IExpc3Q8U3RyaW5nPiwKICAgIHdpZHRoczogTGlzdDxGbG9hdD4sCiAgICBpbmRlbnRTaXplOiBJbnQKKSA6IExheW91dCh0ZXh0LCB0ZXh0UGFpbnQsIHdpZHRoLCBBbGlnbm1lbnQuQUxJR05fTk9STUFMLCAwZiwgMGYpIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgdmFsIHBvc3RQYW5jID0gaGFzaFNldE9mKAogICAgICAgICAgICAi77yMIiwgIuOAgiIsICLvvJoiLCAi77yfIiwgIu+8gSIsICLjgIEiLCAi4oCdIiwgIuKAmSIsICLvvIkiLCAi44CLIiwgIn0iLAogICAgICAgICAgICAi44CRIiwgIikiLCAiPiIsICJdIiwgIn0iLCAiLCIsICIuIiwgIj8iLCAiISIsICI6IiwgIuOAjSIsICLvvJsiLCAiOyIKICAgICAgICApCiAgICAgICAgcHJpdmF0ZSB2YWwgcHJlUGFuYyA9IGhhc2hTZXRPZigi4oCcIiwgIu+8iCIsICLjgIoiLCAi44CQIiwgIuKAmCIsICLigJgiLCAiKCIsICI8IiwgIlsiLCAieyIsICLjgIwiKQogICAgICAgIHByaXZhdGUgdmFsIGNuQ2hhcldpZHRoQ2FjaGUgPSBXZWFrSGFzaE1hcDxQYWludCwgRmxvYXQ+KCkKICAgIH0KCiAgICBwcml2YXRlIHZhbCBkZWZhdWx0Q2FwYWNpdHkgPSAxMAogICAgdmFyIGxpbmVTdGFydCA9IEludEFycmF5KGRlZmF1bHRDYXBhY2l0eSkKICAgIHZhciBsaW5lV2lkdGggPSBGbG9hdEFycmF5KGRlZmF1bHRDYXBhY2l0eSkKICAgIHByaXZhdGUgdmFyIGxpbmVDb3VudCA9IDAKICAgIHByaXZhdGUgdmFsIGN1clBhaW50ID0gdGV4dFBhaW50CiAgICBwcml2YXRlIHZhbCBjbkNoYXJXaWR0aCA9IGNuQ2hhcldpZHRoQ2FjaGVbdGV4dFBhaW50XQogICAgICAgID86IGdldERlc2lyZWRXaWR0aCgi5oiRIiwgdGV4dFBhaW50KS5hbHNvIHsKICAgICAgICAgICAgY25DaGFyV2lkdGhDYWNoZVt0ZXh0UGFpbnRdID0gaXQKICAgICAgICB9CgogICAgZW51bSBjbGFzcyBCcmVha01vZCB7IE5PUk1BTCwgQlJFQUtfT05FX0NIQVIsIEJSRUFLX01PUkVfQ0hBUiwgQ1BTXzEsIENQU18yLCBDUFNfMywgfQogICAgY2xhc3MgTG9jYXRlIHsKICAgICAgICB2YXIgc3RhcnQ6IEZsb2F0ID0gMGYKICAgICAgICB2YXIgZW5kOiBGbG9hdCA9IDBmCiAgICB9CgogICAgY2xhc3MgSW50ZXJ2YWwgewogICAgICAgIHZhciB0b3RhbDogRmxvYXQgPSAwZgogICAgICAgIHZhciBzaW5nbGU6IEZsb2F0ID0gMGYKICAgIH0KCiAgICBpbml0IHsKICAgICAgICB2YXIgbGluZSA9IDAKICAgICAgICB2YXIgbGluZVcgPSAwZgogICAgICAgIHZhciBjd1ByZSA9IDBmCiAgICAgICAgdmFyIGxlbmd0aCA9IDAKICAgICAgICB3b3Jkcy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBzIC0+CiAgICAgICAgICAgIHZhbCBjdyA9IHdpZHRoc1tpbmRleF0KICAgICAgICAgICAgdmFyIGJyZWFrTW9kOiBCcmVha01vZAogICAgICAgICAgICB2YXIgYnJlYWtMaW5lID0gZmFsc2UKICAgICAgICAgICAgbGluZVcgKz0gY3cKICAgICAgICAgICAgdmFyIG9mZnNldCA9IDBmCiAgICAgICAgICAgIHZhciBicmVha0NoYXJDbnQgPSAwCgogICAgICAgICAgICBpZiAobGluZVcgPiB3aWR0aCkgewogICAgICAgICAgICAgICAgLyrnpoHmraLlnKjooYzlsL7nmoTmoIfngrnlpITnkIYqLwogICAgICAgICAgICAgICAgYnJlYWtNb2QgPSBpZiAoaW5kZXggPj0gMSAmJiBpc1ByZVBhbmMod29yZHNbaW5kZXggLSAxXSkpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoaW5kZXggPj0gMiAmJiBpc1ByZVBhbmMod29yZHNbaW5kZXggLSAyXSkpIEJyZWFrTW9kLkNQU18yLy/lpoLmnpzlkI7pnaLov5jmnInkuIDkuKrnpoHpppbmoIfngrnliJnlvILluLgKICAgICAgICAgICAgICAgICAgICBlbHNlIEJyZWFrTW9kLkJSRUFLX09ORV9DSEFSIC8v5peg5byC5bi45Zy65pmvCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAvKuemgeatouWcqOihjOmmlueahOagh+eCueWkhOeQhiovCiAgICAgICAgICAgICAgICBlbHNlIGlmIChpc1Bvc3RQYW5jKHdvcmRzW2luZGV4XSkpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoaW5kZXggPj0gMSAmJiBpc1Bvc3RQYW5jKHdvcmRzW2luZGV4IC0gMV0pKSBCcmVha01vZC5DUFNfMS8v5aaC5p6c5ZCO6Z2i6L+Y5pyJ5LiA5Liq56aB6aaW5qCH54K55YiZ5byC5bi477yM5LiN6L+H5LiJ5Liq6L+e57ut6KGM5bC+5qCH54K555qE55So5rOV5LiN6YCa55SoCiAgICAgICAgICAgICAgICAgICAgZWxzZSBpZiAoaW5kZXggPj0gMiAmJiBpc1ByZVBhbmMod29yZHNbaW5kZXggLSAyXSkpIEJyZWFrTW9kLkNQU18zLy/lpoLmnpzlkI7pnaLov5jmnInkuIDkuKrnpoHpppbmoIfngrnliJnlvILluLgKICAgICAgICAgICAgICAgICAgICBlbHNlIEJyZWFrTW9kLkJSRUFLX09ORV9DSEFSIC8v5peg5byC5bi45Zy65pmvCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIEJyZWFrTW9kLk5PUk1BTCAvL+aXoOW8guW4uOWcuuaZrwogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIC8q5Yik5pat5LiK6L+w6YC76L6R6Kej5Yaz5LiN5LqG55qE54m55q6K5oOF5Ya1Ki8KICAgICAgICAgICAgICAgIHZhciByZUNoZWNrID0gZmFsc2UKICAgICAgICAgICAgICAgIHZhciBicmVha0luZGV4ID0gMAogICAgICAgICAgICAgICAgaWYgKGJyZWFrTW9kID09IEJyZWFrTW9kLkNQU18xICYmCiAgICAgICAgICAgICAgICAgICAgKGluQ29tcHJlc3NpYmxlKHdpZHRoc1tpbmRleF0pIHx8IGluQ29tcHJlc3NpYmxlKHdpZHRoc1tpbmRleCAtIDFdKSkKICAgICAgICAgICAgICAgICkgcmVDaGVjayA9IHRydWUKICAgICAgICAgICAgICAgIGlmIChicmVha01vZCA9PSBCcmVha01vZC5DUFNfMiAmJgogICAgICAgICAgICAgICAgICAgIChpbkNvbXByZXNzaWJsZSh3aWR0aHNbaW5kZXggLSAxXSkgfHwgaW5Db21wcmVzc2libGUod2lkdGhzW2luZGV4IC0gMl0pKQogICAgICAgICAgICAgICAgKSByZUNoZWNrID0gdHJ1ZQogICAgICAgICAgICAgICAgaWYgKGJyZWFrTW9kID09IEJyZWFrTW9kLkNQU18zICYmCiAgICAgICAgICAgICAgICAgICAgKGluQ29tcHJlc3NpYmxlKHdpZHRoc1tpbmRleF0pIHx8IGluQ29tcHJlc3NpYmxlKHdpZHRoc1tpbmRleCAtIDJdKSkKICAgICAgICAgICAgICAgICkgcmVDaGVjayA9IHRydWUKICAgICAgICAgICAgICAgIGlmIChicmVha01vZCA+IEJyZWFrTW9kLkJSRUFLX01PUkVfQ0hBUgogICAgICAgICAgICAgICAgICAgICYmIGluZGV4IDwgd29yZHMubGFzdEluZGV4ICYmIGlzUG9zdFBhbmMod29yZHNbaW5kZXggKyAxXSkKICAgICAgICAgICAgICAgICkgcmVDaGVjayA9IHRydWUKCiAgICAgICAgICAgICAgICAvKueJueauiuagh+eCueS9v+eUqOmavuS/neivgeaYvuekuuaViOaenO+8jOaJgOS7peS4jeiAg+iZkemXtOmalO+8jOebtOaOpeafpeaJvuWIsOiDvea7oei2s+adoeS7tueahOWIhuWJsuWtlyovCiAgICAgICAgICAgICAgICB2YXIgYnJlYWtMZW5ndGggPSAwCiAgICAgICAgICAgICAgICBpZiAocmVDaGVjayAmJiBpbmRleCA+IDIpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgc3RhcnRQb3MgPSBpZiAobGluZSA9PSAwKSBpbmRlbnRTaXplIGVsc2UgZ2V0TGluZVN0YXJ0KGxpbmUpCiAgICAgICAgICAgICAgICAgICAgYnJlYWtNb2QgPSBCcmVha01vZC5OT1JNQUwKICAgICAgICAgICAgICAgICAgICBmb3IgKGkgaW4gKGluZGV4KSBkb3duVG8gMSArIHN0YXJ0UG9zKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpID09IGluZGV4KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBicmVha0luZGV4ID0gMAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3dQcmUgPSAwZgogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWtJbmRleCsrCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBicmVha0xlbmd0aCArPSB3b3Jkc1tpXS5sZW5ndGgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGN3UHJlICs9IHdpZHRoc1tpXQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghaXNQb3N0UGFuYyh3b3Jkc1tpXSkgJiYgIWlzUHJlUGFuYyh3b3Jkc1tpIC0gMV0pKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBicmVha01vZCA9IEJyZWFrTW9kLkJSRUFLX01PUkVfQ0hBUgogICAgICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICB3aGVuIChicmVha01vZCkgewogICAgICAgICAgICAgICAgICAgIEJyZWFrTW9kLk5PUk1BTCAtPiB7Ly/mqKHlvI8wIOato+W4uOaWreihjAogICAgICAgICAgICAgICAgICAgICAgICBvZmZzZXQgPSBjdwogICAgICAgICAgICAgICAgICAgICAgICBsaW5lU3RhcnRbbGluZSArIDFdID0gbGVuZ3RoCiAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrQ2hhckNudCA9IDEKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIEJyZWFrTW9kLkJSRUFLX09ORV9DSEFSIC0+IHsvL+aooeW8jzEg5b2T5YmN6KGM5LiL56e75LiA5Liq5a2XCiAgICAgICAgICAgICAgICAgICAgICAgIG9mZnNldCA9IGN3ICsgY3dQcmUKICAgICAgICAgICAgICAgICAgICAgICAgbGluZVN0YXJ0W2xpbmUgKyAxXSA9IGxlbmd0aCAtIHdvcmRzW2luZGV4IC0gMV0ubGVuZ3RoCiAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrQ2hhckNudCA9IDIKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIEJyZWFrTW9kLkJSRUFLX01PUkVfQ0hBUiAtPiB7Ly/mqKHlvI8yIOW9k+WJjeihjOS4i+enu+WkmuS4quWtlwogICAgICAgICAgICAgICAgICAgICAgICBvZmZzZXQgPSBjdyArIGN3UHJlCiAgICAgICAgICAgICAgICAgICAgICAgIGxpbmVTdGFydFtsaW5lICsgMV0gPSBsZW5ndGggLSBicmVha0xlbmd0aAogICAgICAgICAgICAgICAgICAgICAgICBicmVha0NoYXJDbnQgPSBicmVha0luZGV4ICsgMQogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgQnJlYWtNb2QuQ1BTXzEgLT4gey8v5qih5byPMyDkuKTkuKrlkI7nva7moIfngrnljovnvKkKICAgICAgICAgICAgICAgICAgICAgICAgb2Zmc2V0ID0gMGYKICAgICAgICAgICAgICAgICAgICAgICAgbGluZVN0YXJ0W2xpbmUgKyAxXSA9IGxlbmd0aCArIHMubGVuZ3RoCiAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrQ2hhckNudCA9IDAKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIEJyZWFrTW9kLkNQU18yIC0+IHsgLy/mqKHlvI80IOWJjee9ruagh+eCueWOi+e8qSvliY3nva7moIfngrnljovnvKkr5a2XCiAgICAgICAgICAgICAgICAgICAgICAgIG9mZnNldCA9IDBmCiAgICAgICAgICAgICAgICAgICAgICAgIGxpbmVTdGFydFtsaW5lICsgMV0gPSBsZW5ndGggKyBzLmxlbmd0aAogICAgICAgICAgICAgICAgICAgICAgICBicmVha0NoYXJDbnQgPSAwCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICBCcmVha01vZC5DUFNfMyAtPiB7Ly/mqKHlvI81IOWJjee9ruagh+eCueWOi+e8qSvlrZcr5ZCO572u5qCH54K55Y6L57ypCiAgICAgICAgICAgICAgICAgICAgICAgIG9mZnNldCA9IDBmCiAgICAgICAgICAgICAgICAgICAgICAgIGxpbmVTdGFydFtsaW5lICsgMV0gPSBsZW5ndGggKyBzLmxlbmd0aAogICAgICAgICAgICAgICAgICAgICAgICBicmVha0NoYXJDbnQgPSAwCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYnJlYWtMaW5lID0gdHJ1ZQogICAgICAgICAgICB9CgogICAgICAgICAgICAvKuW9k+WJjeihjOWGmea7oeaDheWGteS4i+eahOaWreihjCovCiAgICAgICAgICAgIGlmIChicmVha0xpbmUpIHsKICAgICAgICAgICAgICAgIGxpbmVXaWR0aFtsaW5lXSA9IGxpbmVXIC0gb2Zmc2V0CiAgICAgICAgICAgICAgICBsaW5lVyA9IG9mZnNldAogICAgICAgICAgICAgICAgYWRkTGluZUFycmF5KCsrbGluZSkKICAgICAgICAgICAgfQogICAgICAgICAgICAvKuW3suWIsOacgOWQjuS4gOS4quWtl+espiovCiAgICAgICAgICAgIGlmICgod29yZHMubGFzdEluZGV4KSA9PSBpbmRleCkgewogICAgICAgICAgICAgICAgaWYgKCFicmVha0xpbmUpIHsKICAgICAgICAgICAgICAgICAgICBvZmZzZXQgPSAwZgogICAgICAgICAgICAgICAgICAgIGxpbmVTdGFydFtsaW5lICsgMV0gPSBsZW5ndGggKyBzLmxlbmd0aAogICAgICAgICAgICAgICAgICAgIGxpbmVXaWR0aFtsaW5lXSA9IGxpbmVXIC0gb2Zmc2V0CiAgICAgICAgICAgICAgICAgICAgbGluZVcgPSBvZmZzZXQKICAgICAgICAgICAgICAgICAgICBhZGRMaW5lQXJyYXkoKytsaW5lKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLyrlhpnmu6Hmlq3ooYzjgIHmrrXokL3mnKvlsL7jgIHkuJTpnIDopoHkuIvnp7vlrZfnrKbvvIzov5nnp43nibnmrormg4XlhrXkuIvopoHpop3lpJblpJrkuIDooYwqLwogICAgICAgICAgICAgICAgZWxzZSBpZiAoYnJlYWtDaGFyQ250ID4gMCkgewogICAgICAgICAgICAgICAgICAgIGxpbmVTdGFydFtsaW5lICsgMV0gPSBsaW5lU3RhcnRbbGluZV0gKyBicmVha0NoYXJDbnQKICAgICAgICAgICAgICAgICAgICBsaW5lV2lkdGhbbGluZV0gPSBsaW5lVwogICAgICAgICAgICAgICAgICAgIGFkZExpbmVBcnJheSgrK2xpbmUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgbGVuZ3RoICs9IHMubGVuZ3RoCiAgICAgICAgICAgIGN3UHJlID0gY3cKICAgICAgICB9CgogICAgICAgIGxpbmVDb3VudCA9IGxpbmUKCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYWRkTGluZUFycmF5KGxpbmU6IEludCkgewogICAgICAgIGlmIChsaW5lU3RhcnQuc2l6ZSA8PSBsaW5lICsgMSkgewogICAgICAgICAgICBsaW5lU3RhcnQgPSBsaW5lU3RhcnQuY29weU9mKGxpbmUgKyBkZWZhdWx0Q2FwYWNpdHkpCiAgICAgICAgICAgIGxpbmVXaWR0aCA9IGxpbmVXaWR0aC5jb3B5T2YobGluZSArIGRlZmF1bHRDYXBhY2l0eSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNQb3N0UGFuYyhzdHJpbmc6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBwb3N0UGFuYy5jb250YWlucyhzdHJpbmcpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNQcmVQYW5jKHN0cmluZzogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHByZVBhbmMuY29udGFpbnMoc3RyaW5nKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGluQ29tcHJlc3NpYmxlKHdpZHRoOiBGbG9hdCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB3aWR0aCA8IGNuQ2hhcldpZHRoCiAgICB9CgogICAgcHJpdmF0ZSB2YWwgZ2FwID0gKGNuQ2hhcldpZHRoIC8gMTIuNzUpLnRvRmxvYXQoKQoKCiAgICBmdW4gZ2V0RGVzaXJlZFdpZHRoKHN0cmluZzogU3RyaW5nLCBwYWludDogVGV4dFBhaW50KTogRmxvYXQgewogICAgICAgIHZhciB3aWR0aCA9IHBhaW50Lm1lYXN1cmVUZXh0KHN0cmluZykKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuVkFOSUxMQV9JQ0VfQ1JFQU0pIHsKICAgICAgICAgICAgd2lkdGggKz0gcGFpbnQubGV0dGVyU3BhY2luZyAqIHBhaW50LnRleHRTaXplCiAgICAgICAgfQogICAgICAgIHJldHVybiB3aWR0aAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRMaW5lQ291bnQoKTogSW50IHsKICAgICAgICByZXR1cm4gbGluZUNvdW50CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldExpbmVUb3AobGluZTogSW50KTogSW50IHsKICAgICAgICByZXR1cm4gMAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRMaW5lRGVzY2VudChsaW5lOiBJbnQpOiBJbnQgewogICAgICAgIHJldHVybiAwCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldExpbmVTdGFydChsaW5lOiBJbnQpOiBJbnQgewogICAgICAgIHJldHVybiBsaW5lU3RhcnRbbGluZV0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0UGFyYWdyYXBoRGlyZWN0aW9uKGxpbmU6IEludCk6IEludCB7CiAgICAgICAgcmV0dXJuIDAKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0TGluZUNvbnRhaW5zVGFiKGxpbmU6IEludCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldExpbmVEaXJlY3Rpb25zKGxpbmU6IEludCk6IERpcmVjdGlvbnM/IHsKICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRUb3BQYWRkaW5nKCk6IEludCB7CiAgICAgICAgcmV0dXJuIDAKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0Qm90dG9tUGFkZGluZygpOiBJbnQgewogICAgICAgIHJldHVybiAwCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldExpbmVXaWR0aChsaW5lOiBJbnQpOiBGbG9hdCB7CiAgICAgICAgcmV0dXJuIGxpbmVXaWR0aFtsaW5lXQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRFbGxpcHNpc1N0YXJ0KGxpbmU6IEludCk6IEludCB7CiAgICAgICAgcmV0dXJuIDAKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0RWxsaXBzaXNDb3VudChsaW5lOiBJbnQpOiBJbnQgewogICAgICAgIHJldHVybiAwCiAgICB9Cgp9
+package io.legado.app.ui.book.read.page.provider
+
+import android.graphics.Paint
+import android.graphics.Rect
+import android.os.Build
+import android.text.Layout
+import android.text.TextPaint
+import java.util.WeakHashMap
+import kotlin.math.max
+
+/**
+ * 针对中文的断行排版处理-by hoodie13
+ * 因为StaticLayout对标点处理不符合国人习惯，继承Layout
+ * */
+@Suppress("MemberVisibilityCanBePrivate", "unused")
+class ZhLayout(
+    text: CharSequence,
+    textPaint: TextPaint,
+    width: Int,
+    words: List<String>,
+    widths: List<Float>,
+    indentSize: Int
+) : Layout(text, textPaint, width, Alignment.ALIGN_NORMAL, 0f, 0f) {
+    companion object {
+        private val postPanc = hashSetOf(
+            "，", "。", "：", "？", "！", "、", "”", "’", "）", "》", "}",
+            "】", ")", ">", "]", "}", ",", ".", "?", "!", ":", "」", "；", ";"
+        )
+        private val prePanc = hashSetOf("“", "（", "《", "【", "‘", "‘", "(", "<", "[", "{", "「")
+        private val cnCharWidthCache = WeakHashMap<Paint, Float>()
+    }
+
+    private val defaultCapacity = 10
+    var lineStart = IntArray(defaultCapacity)
+    var lineWidth = FloatArray(defaultCapacity)
+    private var lineCount = 0
+    private val curPaint = textPaint
+    private val cnCharWidth = cnCharWidthCache[textPaint]
+        ?: getDesiredWidth("我", textPaint).also {
+            cnCharWidthCache[textPaint] = it
+        }
+
+    enum class BreakMod { NORMAL, BREAK_ONE_CHAR, BREAK_MORE_CHAR, CPS_1, CPS_2, CPS_3, }
+    class Locate {
+        var start: Float = 0f
+        var end: Float = 0f
+    }
+
+    class Interval {
+        var total: Float = 0f
+        var single: Float = 0f
+    }
+
+    init {
+        var line = 0
+        var lineW = 0f
+        var cwPre = 0f
+        var length = 0
+        words.forEachIndexed { index, s ->
+            val cw = widths[index]
+            var breakMod: BreakMod
+            var breakLine = false
+            lineW += cw
+            var offset = 0f
+            var breakCharCnt = 0
+
+            if (lineW > width) {
+                /*禁止在行尾的标点处理*/
+                breakMod = if (index >= 1 && isPrePanc(words[index - 1])) {
+                    if (index >= 2 && isPrePanc(words[index - 2])) BreakMod.CPS_2//如果后面还有一个禁首标点则异常
+                    else BreakMod.BREAK_ONE_CHAR //无异常场景
+                }
+                /*禁止在行首的标点处理*/
+                else if (isPostPanc(words[index])) {
+                    if (index >= 1 && isPostPanc(words[index - 1])) BreakMod.CPS_1//如果后面还有一个禁首标点则异常，不过三个连续行尾标点的用法不通用
+                    else if (index >= 2 && isPrePanc(words[index - 2])) BreakMod.CPS_3//如果后面还有一个禁首标点则异常
+                    else BreakMod.BREAK_ONE_CHAR //无异常场景
+                } else {
+                    BreakMod.NORMAL //无异常场景
+                }
+
+                /*判断上述逻辑解决不了的特殊情况*/
+                var reCheck = false
+                var breakIndex = 0
+                if (breakMod == BreakMod.CPS_1 &&
+                    (inCompressible(widths[index]) || inCompressible(widths[index - 1]))
+                ) reCheck = true
+                if (breakMod == BreakMod.CPS_2 &&
+                    (inCompressible(widths[index - 1]) || inCompressible(widths[index - 2]))
+                ) reCheck = true
+                if (breakMod == BreakMod.CPS_3 &&
+                    (inCompressible(widths[index]) || inCompressible(widths[index - 2]))
+                ) reCheck = true
+                if (breakMod > BreakMod.BREAK_MORE_CHAR
+                    && index < words.lastIndex && isPostPanc(words[index + 1])
+                ) reCheck = true
+
+                /*特殊标点使用难保证显示效果，所以不考虑间隔，直接查找到能满足条件的分割字*/
+                var breakLength = 0
+                if (reCheck && index > 2) {
+                    val startPos = if (line == 0) indentSize else getLineStart(line)
+                    breakMod = BreakMod.NORMAL
+                    for (i in (index) downTo 1 + startPos) {
+                        if (i == index) {
+                            breakIndex = 0
+                            cwPre = 0f
+                        } else {
+                            breakIndex++
+                            breakLength += words[i].length
+                            cwPre += widths[i]
+                        }
+                        if (!isPostPanc(words[i]) && !isPrePanc(words[i - 1])) {
+                            breakMod = BreakMod.BREAK_MORE_CHAR
+                            break
+                        }
+                    }
+                }
+
+                when (breakMod) {
+                    BreakMod.NORMAL -> {//模式0 正常断行
+                        offset = cw
+                        lineStart[line + 1] = length
+                        breakCharCnt = 1
+                    }
+
+                    BreakMod.BREAK_ONE_CHAR -> {//模式1 当前行下移一个字
+                        offset = cw + cwPre
+                        lineStart[line + 1] = length - words[index - 1].length
+                        breakCharCnt = 2
+                    }
+
+                    BreakMod.BREAK_MORE_CHAR -> {//模式2 当前行下移多个字
+                        offset = cw + cwPre
+                        lineStart[line + 1] = length - breakLength
+                        breakCharCnt = breakIndex + 1
+                    }
+
+                    BreakMod.CPS_1 -> {//模式3 两个后置标点压缩
+                        offset = 0f
+                        lineStart[line + 1] = length + s.length
+                        breakCharCnt = 0
+                    }
+
+                    BreakMod.CPS_2 -> { //模式4 前置标点压缩+前置标点压缩+字
+                        offset = 0f
+                        lineStart[line + 1] = length + s.length
+                        breakCharCnt = 0
+                    }
+
+                    BreakMod.CPS_3 -> {//模式5 前置标点压缩+字+后置标点压缩
+                        offset = 0f
+                        lineStart[line + 1] = length + s.length
+                        breakCharCnt = 0
+                    }
+                }
+                breakLine = true
+            }
+
+            /*当前行写满情况下的断行*/
+            if (breakLine) {
+                lineWidth[line] = lineW - offset
+                lineW = offset
+                addLineArray(++line)
+            }
+            /*已到最后一个字符*/
+            if ((words.lastIndex) == index) {
+                if (!breakLine) {
+                    offset = 0f
+                    lineStart[line + 1] = length + s.length
+                    lineWidth[line] = lineW - offset
+                    lineW = offset
+                    addLineArray(++line)
+                }
+                /*写满断行、段落末尾、且需要下移字符，这种特殊情况下要额外多一行*/
+                else if (breakCharCnt > 0) {
+                    lineStart[line + 1] = lineStart[line] + breakCharCnt
+                    lineWidth[line] = lineW
+                    addLineArray(++line)
+                }
+            }
+            length += s.length
+            cwPre = cw
+        }
+
+        lineCount = line
+
+    }
+
+    private fun addLineArray(line: Int) {
+        if (lineStart.size <= line + 1) {
+            lineStart = lineStart.copyOf(line + defaultCapacity)
+            lineWidth = lineWidth.copyOf(line + defaultCapacity)
+        }
+    }
+
+    private fun isPostPanc(string: String): Boolean {
+        return postPanc.contains(string)
+    }
+
+    private fun isPrePanc(string: String): Boolean {
+        return prePanc.contains(string)
+    }
+
+    private fun inCompressible(width: Float): Boolean {
+        return width < cnCharWidth
+    }
+
+    private val gap = (cnCharWidth / 12.75).toFloat()
+
+
+    fun getDesiredWidth(string: String, paint: TextPaint): Float {
+        var width = paint.measureText(string)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.VANILLA_ICE_CREAM) {
+            width += paint.letterSpacing * paint.textSize
+        }
+        return width
+    }
+
+    override fun getLineCount(): Int {
+        return lineCount
+    }
+
+    override fun getLineTop(line: Int): Int {
+        return 0
+    }
+
+    override fun getLineDescent(line: Int): Int {
+        return 0
+    }
+
+    override fun getLineStart(line: Int): Int {
+        return lineStart[line]
+    }
+
+    override fun getParagraphDirection(line: Int): Int {
+        return 0
+    }
+
+    override fun getLineContainsTab(line: Int): Boolean {
+        return true
+    }
+
+    override fun getLineDirections(line: Int): Directions? {
+        return null
+    }
+
+    override fun getTopPadding(): Int {
+        return 0
+    }
+
+    override fun getBottomPadding(): Int {
+        return 0
+    }
+
+    override fun getLineWidth(line: Int): Float {
+        return lineWidth[line]
+    }
+
+    override fun getEllipsisStart(line: Int): Int {
+        return 0
+    }
+
+    override fun getEllipsisCount(line: Int): Int {
+        return 0
+    }
+
+}

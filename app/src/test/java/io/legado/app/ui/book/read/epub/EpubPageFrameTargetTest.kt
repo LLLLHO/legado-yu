@@ -1,1 +1,36 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROb3RFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViUGFnZUZyYW1lVGFyZ2V0VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgZnJhbWUgY2FjaGUgaWRlbnRpdHkgY292ZXJzIGNoYXB0ZXIgcGFnZSBib3VuZGFyeSBsYXlvdXQgYW5kIGNocm9tZSBjb250ZW50YCgpIHsKICAgICAgICB2YWwgdGFyZ2V0ID0gRXB1YlBhZ2VGcmFtZVRhcmdldCgKICAgICAgICAgICAgc2Vzc2lvbkdlbmVyYXRpb24gPSAxTCwKICAgICAgICAgICAgY2hhcHRlckluZGV4ID0gMiwKICAgICAgICAgICAgY2hhcHRlckhyZWYgPSAiY2hhcHRlci54aHRtbCIsCiAgICAgICAgICAgIGNoYXB0ZXJSZXZpc2lvbiA9IDMxLAogICAgICAgICAgICByZXF1ZXN0ZWRQYWdlSW5kZXggPSA0LAogICAgICAgICAgICBvcGVuQXRFbmQgPSBmYWxzZSwKICAgICAgICAgICAgbGF5b3V0U2lnbmF0dXJlID0gImxheW91dC13aXRoLWhlYWRlci00MCIsCiAgICAgICAgICAgIHJlYWRlckNocm9tZUNvbnRlbnRSZXZpc2lvbiA9IDdMCiAgICAgICAgKQoKICAgICAgICBhc3NlcnROb3RFcXVhbHModGFyZ2V0LmNhY2hlS2V5LCB0YXJnZXQuY29weShzZXNzaW9uR2VuZXJhdGlvbiA9IDJMKS5jYWNoZUtleSkKICAgICAgICBhc3NlcnROb3RFcXVhbHModGFyZ2V0LmNhY2hlS2V5LCB0YXJnZXQuY29weShjaGFwdGVySW5kZXggPSAzKS5jYWNoZUtleSkKICAgICAgICBhc3NlcnROb3RFcXVhbHModGFyZ2V0LmNhY2hlS2V5LCB0YXJnZXQuY29weShjaGFwdGVySHJlZiA9ICJuZXh0LnhodG1sIikuY2FjaGVLZXkpCiAgICAgICAgYXNzZXJ0Tm90RXF1YWxzKHRhcmdldC5jYWNoZUtleSwgdGFyZ2V0LmNvcHkoY2hhcHRlclJldmlzaW9uID0gMzIpLmNhY2hlS2V5KQogICAgICAgIGFzc2VydE5vdEVxdWFscyh0YXJnZXQuY2FjaGVLZXksIHRhcmdldC5jb3B5KHJlcXVlc3RlZFBhZ2VJbmRleCA9IDUpLmNhY2hlS2V5KQogICAgICAgIGFzc2VydE5vdEVxdWFscyh0YXJnZXQuY2FjaGVLZXksIHRhcmdldC5jb3B5KG9wZW5BdEVuZCA9IHRydWUpLmNhY2hlS2V5KQogICAgICAgIGFzc2VydE5vdEVxdWFscygKICAgICAgICAgICAgdGFyZ2V0LmNhY2hlS2V5LAogICAgICAgICAgICB0YXJnZXQuY29weShsYXlvdXRTaWduYXR1cmUgPSAibGF5b3V0LXdpdGgtaGVhZGVyLTUyIikuY2FjaGVLZXkKICAgICAgICApCiAgICAgICAgYXNzZXJ0Tm90RXF1YWxzKAogICAgICAgICAgICB0YXJnZXQuY2FjaGVLZXksCiAgICAgICAgICAgIHRhcmdldC5jb3B5KHJlYWRlckNocm9tZUNvbnRlbnRSZXZpc2lvbiA9IDhMKS5jYWNoZUtleQogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertNotEquals
+import org.junit.Test
+
+class EpubPageFrameTargetTest {
+
+    @Test
+    fun `frame cache identity covers chapter page boundary layout and chrome content`() {
+        val target = EpubPageFrameTarget(
+            sessionGeneration = 1L,
+            chapterIndex = 2,
+            chapterHref = "chapter.xhtml",
+            chapterRevision = 31,
+            requestedPageIndex = 4,
+            openAtEnd = false,
+            layoutSignature = "layout-with-header-40",
+            readerChromeContentRevision = 7L
+        )
+
+        assertNotEquals(target.cacheKey, target.copy(sessionGeneration = 2L).cacheKey)
+        assertNotEquals(target.cacheKey, target.copy(chapterIndex = 3).cacheKey)
+        assertNotEquals(target.cacheKey, target.copy(chapterHref = "next.xhtml").cacheKey)
+        assertNotEquals(target.cacheKey, target.copy(chapterRevision = 32).cacheKey)
+        assertNotEquals(target.cacheKey, target.copy(requestedPageIndex = 5).cacheKey)
+        assertNotEquals(target.cacheKey, target.copy(openAtEnd = true).cacheKey)
+        assertNotEquals(
+            target.cacheKey,
+            target.copy(layoutSignature = "layout-with-header-52").cacheKey
+        )
+        assertNotEquals(
+            target.cacheKey,
+            target.copy(readerChromeContentRevision = 8L).cacheKey
+        )
+    }
+}

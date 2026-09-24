@@ -1,1 +1,6 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EuZW50aXRpZXMKCmludGVyZmFjZSBCYXNlTWFuZ2FQYWdlIHsKICAgIHZhbCBjaGFwdGVySW5kZXg6IEludAogICAgdmFsIGluZGV4OiBJbnQKfQo=
+package io.legado.app.ui.book.manga.entities
+
+interface BaseMangaPage {
+    val chapterIndex: Int
+    val index: Int
+}

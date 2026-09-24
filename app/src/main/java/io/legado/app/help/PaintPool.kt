@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLm9iamVjdHBvb2wuQmFzZVNhZmVPYmplY3RQb29sCgpvYmplY3QgUGFpbnRQb29sIDogQmFzZVNhZmVPYmplY3RQb29sPFBhaW50Pig4KSB7CgogICAgcHJpdmF0ZSB2YWwgZW1wdHlQYWludCA9IFBhaW50KCkKCiAgICBvdmVycmlkZSBmdW4gY3JlYXRlKCk6IFBhaW50ID0gUGFpbnQoKQoKICAgIG92ZXJyaWRlIGZ1biByZWN5Y2xlKHRhcmdldDogUGFpbnQpIHsKICAgICAgICB0YXJnZXQuc2V0KGVtcHR5UGFpbnQpCiAgICAgICAgc3VwZXIucmVjeWNsZSh0YXJnZXQpCiAgICB9Cgp9Cg==
+package io.legado.app.help
+
+import android.graphics.Paint
+import io.legado.app.utils.objectpool.BaseSafeObjectPool
+
+object PaintPool : BaseSafeObjectPool<Paint>(8) {
+
+    private val emptyPaint = Paint()
+
+    override fun create(): Paint = Paint()
+
+    override fun recycle(target: Paint) {
+        target.set(emptyPaint)
+        super.recycle(target)
+    }
+
+}

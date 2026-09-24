@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJEaXJlY3RJbml0aWFsRnJhZ21lbnRQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGV4cGxpY2l0TGlua1RhcmdldFdpbnNPdmVyTG9naWNhbENoYXB0ZXJTdGFydCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgICJub3RlLTQiLAogICAgICAgICAgICBFcHViRGlyZWN0SW5pdGlhbEZyYWdtZW50UG9saWN5LnJlc29sdmUoIm5vdGUtNCIsICJjaGFwdGVyLTIiLCB0cnVlKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHRvY05hdmlnYXRpb25Vc2VzTG9naWNhbENoYXB0ZXJTdGFydEFzRmFsbGJhY2soKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAiY2hhcHRlci0yIiwKICAgICAgICAgICAgRXB1YkRpcmVjdEluaXRpYWxGcmFnbWVudFBvbGljeS5yZXNvbHZlKG51bGwsICJjaGFwdGVyLTIiLCB0cnVlKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHByb2dyZXNzUmVzdG9yZURvZXNOb3RGb3JjZUNoYXB0ZXJTdGFydCgpIHsKICAgICAgICBhc3NlcnROdWxsKEVwdWJEaXJlY3RJbml0aWFsRnJhZ21lbnRQb2xpY3kucmVzb2x2ZShudWxsLCAiY2hhcHRlci0yIiwgZmFsc2UpKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class EpubDirectInitialFragmentPolicyTest {
+
+    @Test
+    fun explicitLinkTargetWinsOverLogicalChapterStart() {
+        assertEquals(
+            "note-4",
+            EpubDirectInitialFragmentPolicy.resolve("note-4", "chapter-2", true)
+        )
+    }
+
+    @Test
+    fun tocNavigationUsesLogicalChapterStartAsFallback() {
+        assertEquals(
+            "chapter-2",
+            EpubDirectInitialFragmentPolicy.resolve(null, "chapter-2", true)
+        )
+    }
+
+    @Test
+    fun progressRestoreDoesNotForceChapterStart() {
+        assertNull(EpubDirectInitialFragmentPolicy.resolve(null, "chapter-2", false))
+    }
+}

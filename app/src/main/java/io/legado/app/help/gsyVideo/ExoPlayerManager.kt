@@ -1,1 +1,277 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ3N5VmlkZW8KCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5tZWRpYS5BdWRpb01hbmFnZXIKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWQub3MuTWVzc2FnZQppbXBvcnQgYW5kcm9pZC52aWV3LlN1cmZhY2UKaW1wb3J0IGFuZHJvaWQudmlldy5TdXJmYWNlQ29udHJvbAppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5SZXF1aXJlc0FwaQppbXBvcnQgYW5kcm9pZHguY29yZS5uZXQudG9VcmkKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5jb21tb24udXRpbC5VbnN0YWJsZUFwaQppbXBvcnQgYW5kcm9pZHgubWVkaWEzLmV4b3BsYXllci52aWRlby5QbGFjZWhvbGRlclN1cmZhY2UKaW1wb3J0IGNvbS5zaHV5dS5nc3l2aWRlb3BsYXllci5jYWNoZS5JQ2FjaGVNYW5hZ2VyCmltcG9ydCBjb20uc2h1eXUuZ3N5dmlkZW9wbGF5ZXIubW9kZWwuR1NZTW9kZWwKaW1wb3J0IGNvbS5zaHV5dS5nc3l2aWRlb3BsYXllci5tb2RlbC5WaWRlb09wdGlvbk1vZGVsCmltcG9ydCBjb20uc2h1eXUuZ3N5dmlkZW9wbGF5ZXIucGxheWVyLkJhc2VQbGF5ZXJNYW5hZ2VyCmltcG9ydCB0di5kYW5tYWt1Lmlqay5tZWRpYS5wbGF5ZXIuSU1lZGlhUGxheWVyCgoKLyoqCiAqIOaSreaUvuWZqOW3ruW8gueuoeeQhuaOpeWPowogKi8KQFVuc3RhYmxlQXBpCmNsYXNzIEV4b1BsYXllck1hbmFnZXIgOiBCYXNlUGxheWVyTWFuYWdlcigpIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFNVUkZBQ0VfQ09OVFJPTF9OQU1FID0gInN1cmZhY2VkZW1vIgogICAgfQogICAgcHJpdmF0ZSB2YXIgc3VyZmFjZTogU3VyZmFjZT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBkdW1teVN1cmZhY2U6IFBsYWNlaG9sZGVyU3VyZmFjZT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBzdXJmYWNlQ29udHJvbDogU3VyZmFjZUNvbnRyb2w/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgdmlkZW9TdXJmYWNlOiBTdXJmYWNlPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIG1lZGlhUGxheWVyOiBFeG8yTWVkaWFQbGF5ZXI/ID0gbnVsbAogICAgb3ZlcnJpZGUgZnVuIGdldE1lZGlhUGxheWVyKCk6IElNZWRpYVBsYXllcj8gewogICAgICAgIHJldHVybiBtZWRpYVBsYXllcgogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBpbml0VmlkZW9QbGF5ZXIoCiAgICAgICAgY29udGV4dDogQ29udGV4dCwKICAgICAgICBtc2c6IE1lc3NhZ2UsCiAgICAgICAgb3B0aW9uTW9kZWxMaXN0OiBMaXN0PFZpZGVvT3B0aW9uTW9kZWw+PywKICAgICAgICBjYWNoZU1hbmFnZXI6IElDYWNoZU1hbmFnZXIKICAgICkgewogICAgICAgIG1lZGlhUGxheWVyID0gRXhvMk1lZGlhUGxheWVyKGNvbnRleHQpCiAgICAgICAgbWVkaWFQbGF5ZXIhIS5zZXRBdWRpb1N0cmVhbVR5cGUoQXVkaW9NYW5hZ2VyLlNUUkVBTV9NVVNJQykKICAgICAgICBpZiAoZHVtbXlTdXJmYWNlID09IG51bGwpIHsKICAgICAgICAgICAgZHVtbXlTdXJmYWNlID0gUGxhY2Vob2xkZXJTdXJmYWNlLm5ld0luc3RhbmNlKGNvbnRleHQsIGZhbHNlKQogICAgICAgIH0KICAgICAgICB2YWwgbW9kZWwgPSBtc2cub2JqIGFzIEdTWU1vZGVsCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgaWYgKG1vZGVsLnVybC5pc051bGxPckVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIC8vIOWkhOeQhlVSTOS4uuepuueahOaDheWGtQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgbWVkaWFQbGF5ZXIhIS5zZXRMb29waW5nKG1vZGVsLmlzTG9vcGluZykKICAgICAgICAgICAgbWVkaWFQbGF5ZXIhIS5zZXRQcmV2aWV3KCFtb2RlbC5nZXRNYXBIZWFkRGF0YSgpLmlzTnVsbE9yRW1wdHkoKSkKICAgICAgICAgICAgaWYgKG1vZGVsLmlzQ2FjaGUoKSkgewogICAgICAgICAgICAgICAgLy/pgJrov4fnrqHnkIblmajlpITnkIYKICAgICAgICAgICAgICAgIGNhY2hlTWFuYWdlci5kb0NhY2hlTG9naWMoCiAgICAgICAgICAgICAgICAgICAgY29udGV4dCwKICAgICAgICAgICAgICAgICAgICBtZWRpYVBsYXllciwKICAgICAgICAgICAgICAgICAgICBtb2RlbC5nZXRVcmwoKSwKICAgICAgICAgICAgICAgICAgICBtb2RlbC5nZXRNYXBIZWFkRGF0YSgpLAogICAgICAgICAgICAgICAgICAgIG1vZGVsLmNhY2hlUGF0aAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgLy/pgJrov4foh6rlt7HnmoTlhoXpg6jnvJPlrZjmnLrliLYKICAgICAgICAgICAgICAgIG1lZGlhUGxheWVyISEuc2V0Q2FjaGUobW9kZWwuaXNDYWNoZSgpKQogICAgICAgICAgICAgICAgbWVkaWFQbGF5ZXIhIS5zZXRDYWNoZURpcihtb2RlbC5jYWNoZVBhdGgpCiAgICAgICAgICAgICAgICBtZWRpYVBsYXllciEhLnNldE92ZXJyaWRlRXh0ZW5zaW9uKG1vZGVsLmdldE92ZXJyaWRlRXh0ZW5zaW9uKCkpCiAgICAgICAgICAgICAgICBtZWRpYVBsYXllciEhLnNldERhdGFTb3VyY2UoCiAgICAgICAgICAgICAgICAgICAgY29udGV4dCwKICAgICAgICAgICAgICAgICAgICBtb2RlbC5nZXRVcmwoKS50b1VyaSgpLAogICAgICAgICAgICAgICAgICAgIG1vZGVsLmdldE1hcEhlYWREYXRhKCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICAvL+W+iOmBl+aGvu+8jEVYTzLnmoRzZXRTcGVlZOWPquiDveWcqOaSreaUvuWJjeeUn+aViAogICAgICAgICAgICBpZiAobW9kZWwuZ2V0U3BlZWQoKSAhPSAxZiAmJiBtb2RlbC5nZXRTcGVlZCgpID4gMCkgewogICAgICAgICAgICAgICAgbWVkaWFQbGF5ZXIhIS5zZXRTcGVlZChtb2RlbC5nZXRTcGVlZCgpLCAxZikKICAgICAgICAgICAgfQogICAgICAgICAgICAvLyDku4XlnKggQVBJIDI5KyDkvb/nlKggU3VyZmFjZUNvbnRyb2wKICAgICAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlEpIHsKICAgICAgICAgICAgICAgIHN1cmZhY2VDb250cm9sID0gU3VyZmFjZUNvbnRyb2wuQnVpbGRlcigpCiAgICAgICAgICAgICAgICAgICAgLnNldE5hbWUoU1VSRkFDRV9DT05UUk9MX05BTUUpCiAgICAgICAgICAgICAgICAgICAgLnNldEJ1ZmZlclNpemUoMCwgMCkKICAgICAgICAgICAgICAgICAgICAuYnVpbGQoKQogICAgICAgICAgICAgICAgdmlkZW9TdXJmYWNlID0gU3VyZmFjZShzdXJmYWNlQ29udHJvbCEhKQogICAgICAgICAgICAgICAgbWVkaWFQbGF5ZXIhIS5zZXRTdXJmYWNlKHZpZGVvU3VyZmFjZSkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIG1lZGlhUGxheWVyISEuc2V0U3VyZmFjZShkdW1teVN1cmZhY2UpCiAgICAgICAgICAgIH0KICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgZS5wcmludFN0YWNrVHJhY2UoKQogICAgICAgIH0KICAgICAgICBpbml0U3VjY2Vzcyhtb2RlbCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2hvd0Rpc3BsYXkobXNnOiBNZXNzYWdlKSB7CiAgICAgICAgaWYgKG1lZGlhUGxheWVyID09IG51bGwpIHJldHVybgogICAgICAgIGlmIChtc2cub2JqID09IG51bGwpIHsKICAgICAgICAgICAgbWVkaWFQbGF5ZXIhIS5zZXRTdXJmYWNlKGR1bW15U3VyZmFjZSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwgaG9sZGVyOiBTdXJmYWNlPyA9IG1zZy5vYmogYXM/IFN1cmZhY2UKICAgICAgICAgICAgc3VyZmFjZSA9IGhvbGRlcgogICAgICAgICAgICBtZWRpYVBsYXllciEhLnNldFN1cmZhY2UoaG9sZGVyKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2V0U3BlZWQoc3BlZWQ6IEZsb2F0LCBzb3VuZFRvdWNoOiBCb29sZWFuKSB7CiAgICAgICAgLy/lvojpgZfmhr7vvIxFWE8y55qEc2V0U3BlZWTlj6rog73lnKjmkq3mlL7liY3nlJ/mlYgKICAgICAgICAvL0RlYnVnZXIucHJpbnRmRXJyb3IoIuW+iOmBl+aGvu+8jOebruWJjUVYTzLnmoRzZXRTcGVlZOWPquiDveWcqOaSreaUvuWJjeiuvue9rueUn+aViCIpOwogICAgICAgIGlmIChtZWRpYVBsYXllciAhPSBudWxsKSB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBtZWRpYVBsYXllciEhLnNldFNwZWVkKHNwZWVkLCAxZikKICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldE5lZWRNdXRlKG5lZWRNdXRlOiBCb29sZWFuKSB7CiAgICAgICAgaWYgKG1lZGlhUGxheWVyICE9IG51bGwpIHsKICAgICAgICAgICAgaWYgKG5lZWRNdXRlKSB7CiAgICAgICAgICAgICAgICBtZWRpYVBsYXllciEhLnNldFZvbHVtZSgwZiwgMGYpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBtZWRpYVBsYXllciEhLnNldFZvbHVtZSgxZiwgMWYpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldFZvbHVtZShsZWZ0OiBGbG9hdCwgcmlnaHQ6IEZsb2F0KSB7CiAgICAgICAgaWYgKG1lZGlhUGxheWVyICE9IG51bGwpIHsKICAgICAgICAgICAgbWVkaWFQbGF5ZXIhIS5zZXRWb2x1bWUobGVmdCwgcmlnaHQpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biByZWxlYXNlU3VyZmFjZSgpIHsKICAgICAgICBpZiAoc3VyZmFjZSAhPSBudWxsKSB7CiAgICAgICAgICAgIC8vc3VyZmFjZS5yZWxlYXNlKCk7CiAgICAgICAgICAgIHN1cmZhY2UgPSBudWxsCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog5rWL6K+V5byC5q2l6YeK5pS+CiAgICAgKi8KICAgIEBTdXBwcmVzc0xpbnQoIk5ld0FwaSIpCiAgICBvdmVycmlkZSBmdW4gcmVsZWFzZSgpIHsKICAgICAgICBpZiAobWVkaWFQbGF5ZXIgIT0gbnVsbCkgewogICAgICAgICAgICBtZWRpYVBsYXllciEhLnNldFN1cmZhY2UobnVsbCkKICAgICAgICAgICAgbWVkaWFQbGF5ZXIhIS5yZWxlYXNlKCkKICAgICAgICAgICAgbWVkaWFQbGF5ZXIgPSBudWxsCiAgICAgICAgfQogICAgICAgIGlmIChkdW1teVN1cmZhY2UgIT0gbnVsbCkgewogICAgICAgICAgICBkdW1teVN1cmZhY2UhIS5yZWxlYXNlKCkKICAgICAgICAgICAgZHVtbXlTdXJmYWNlID0gbnVsbAogICAgICAgIH0KICAgICAgICBpZiAoc3VyZmFjZUNvbnRyb2wgIT0gbnVsbCkgewogICAgICAgICAgICBzdXJmYWNlQ29udHJvbCEhLnJlbGVhc2UoKQogICAgICAgICAgICBzdXJmYWNlQ29udHJvbCA9IG51bGwKICAgICAgICB9CiAgICAgICAgaWYgKHZpZGVvU3VyZmFjZSAhPSBudWxsKSB7CiAgICAgICAgICAgIHZpZGVvU3VyZmFjZSEhLnJlbGVhc2UoKQogICAgICAgICAgICB2aWRlb1N1cmZhY2UgPSBudWxsCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRCdWZmZXJlZFBlcmNlbnRhZ2UoKTogSW50IHsKICAgICAgICByZXR1cm4gLTEKICAgIH0KCiAgICAvKioKICAgICAqIOS4iuS4gOmbhgogICAgICovCiAgICBmdW4gcHJldmlvdXMoKSB7CiAgICAgICAgaWYgKG1lZGlhUGxheWVyID09IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIG1lZGlhUGxheWVyISEucHJldmlvdXMoKQogICAgfQoKICAgIC8qKgogICAgICog5LiL5LiA6ZuGCiAgICAgKi8KICAgIGZ1biBuZXh0KCkgewogICAgICAgIGlmIChtZWRpYVBsYXllciA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBtZWRpYVBsYXllciEhLm5leHQoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXROZXRTcGVlZCgpOiBMb25nIHsKICAgICAgICByZXR1cm4gMAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRTcGVlZFBsYXlpbmcoc3BlZWQ6IEZsb2F0LCBzb3VuZFRvdWNoOiBCb29sZWFuKSB7CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHN0YXJ0KCkgewogICAgICAgIGlmIChtZWRpYVBsYXllciAhPSBudWxsKSB7CiAgICAgICAgICAgIG1lZGlhUGxheWVyISEuc3RhcnQoKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc3RvcCgpIHsKICAgICAgICBpZiAobWVkaWFQbGF5ZXIgIT0gbnVsbCkgewogICAgICAgICAgICBtZWRpYVBsYXllciEhLnN0b3AoKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcGF1c2UoKSB7CiAgICAgICAgaWYgKG1lZGlhUGxheWVyICE9IG51bGwpIHsKICAgICAgICAgICAgbWVkaWFQbGF5ZXIhIS5wYXVzZSgpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRWaWRlb1dpZHRoKCk6IEludCB7CiAgICAgICAgaWYgKG1lZGlhUGxheWVyICE9IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuIG1lZGlhUGxheWVyISEudmlkZW9XaWR0aAogICAgICAgIH0KICAgICAgICByZXR1cm4gMAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRWaWRlb0hlaWdodCgpOiBJbnQgewogICAgICAgIGlmIChtZWRpYVBsYXllciAhPSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBtZWRpYVBsYXllciEhLnZpZGVvSGVpZ2h0CiAgICAgICAgfQogICAgICAgIHJldHVybiAwCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGlzUGxheWluZygpOiBCb29sZWFuIHsKICAgICAgICBpZiAobWVkaWFQbGF5ZXIgIT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gbWVkaWFQbGF5ZXIhIS5pc1BsYXlpbmcoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gZmFsc2UKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2Vla1RvKHRpbWU6IExvbmcpIHsKICAgICAgICBpZiAobWVkaWFQbGF5ZXIgIT0gbnVsbCkgewogICAgICAgICAgICBtZWRpYVBsYXllciEhLnNlZWtUbyh0aW1lKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0Q3VycmVudFBvc2l0aW9uKCk6IExvbmcgewogICAgICAgIGlmIChtZWRpYVBsYXllciAhPSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBtZWRpYVBsYXllciEhLmdldEN1cnJlbnRQb3NpdGlvbigpCiAgICAgICAgfQogICAgICAgIHJldHVybiAwCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldER1cmF0aW9uKCk6IExvbmcgewogICAgICAgIGlmIChtZWRpYVBsYXllciAhPSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBtZWRpYVBsYXllciEhLmdldER1cmF0aW9uKCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIDAKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0VmlkZW9TYXJOdW0oKTogSW50IHsKICAgICAgICBpZiAobWVkaWFQbGF5ZXIgIT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gbWVkaWFQbGF5ZXIhIS52aWRlb1Nhck51bQogICAgICAgIH0KICAgICAgICByZXR1cm4gMQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRWaWRlb1NhckRlbigpOiBJbnQgewogICAgICAgIGlmIChtZWRpYVBsYXllciAhPSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBtZWRpYVBsYXllciEhLnZpZGVvU2FyRGVuCiAgICAgICAgfQogICAgICAgIHJldHVybiAxCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGlzU3VyZmFjZVN1cHBvcnRMb2NrQ2FudmFzKCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBmYWxzZQogICAgfQoKCn0K
+package io.legado.app.help.gsyVideo
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.media.AudioManager
+import android.os.Build
+import android.os.Message
+import android.view.Surface
+import android.view.SurfaceControl
+import androidx.annotation.RequiresApi
+import androidx.core.net.toUri
+import androidx.media3.common.util.UnstableApi
+import androidx.media3.exoplayer.video.PlaceholderSurface
+import com.shuyu.gsyvideoplayer.cache.ICacheManager
+import com.shuyu.gsyvideoplayer.model.GSYModel
+import com.shuyu.gsyvideoplayer.model.VideoOptionModel
+import com.shuyu.gsyvideoplayer.player.BasePlayerManager
+import tv.danmaku.ijk.media.player.IMediaPlayer
+
+
+/**
+ * 播放器差异管理接口
+ */
+@UnstableApi
+class ExoPlayerManager : BasePlayerManager() {
+    companion object {
+        private const val SURFACE_CONTROL_NAME = "surfacedemo"
+    }
+    private var surface: Surface? = null
+    private var dummySurface: PlaceholderSurface? = null
+    private var surfaceControl: SurfaceControl? = null
+    private var videoSurface: Surface? = null
+    private var mediaPlayer: Exo2MediaPlayer? = null
+    override fun getMediaPlayer(): IMediaPlayer? {
+        return mediaPlayer
+    }
+
+    override fun initVideoPlayer(
+        context: Context,
+        msg: Message,
+        optionModelList: List<VideoOptionModel>?,
+        cacheManager: ICacheManager
+    ) {
+        mediaPlayer = Exo2MediaPlayer(context)
+        mediaPlayer!!.setAudioStreamType(AudioManager.STREAM_MUSIC)
+        if (dummySurface == null) {
+            dummySurface = PlaceholderSurface.newInstance(context, false)
+        }
+        val model = msg.obj as GSYModel
+        try {
+            if (model.url.isNullOrEmpty()) {
+                // 处理URL为空的情况
+                return
+            }
+            mediaPlayer!!.setLooping(model.isLooping)
+            mediaPlayer!!.setPreview(!model.getMapHeadData().isNullOrEmpty())
+            if (model.isCache()) {
+                //通过管理器处理
+                cacheManager.doCacheLogic(
+                    context,
+                    mediaPlayer,
+                    model.getUrl(),
+                    model.getMapHeadData(),
+                    model.cachePath
+                )
+            } else {
+                //通过自己的内部缓存机制
+                mediaPlayer!!.setCache(model.isCache())
+                mediaPlayer!!.setCacheDir(model.cachePath)
+                mediaPlayer!!.setOverrideExtension(model.getOverrideExtension())
+                mediaPlayer!!.setDataSource(
+                    context,
+                    model.getUrl().toUri(),
+                    model.getMapHeadData()
+                )
+            }
+            //很遗憾，EXO2的setSpeed只能在播放前生效
+            if (model.getSpeed() != 1f && model.getSpeed() > 0) {
+                mediaPlayer!!.setSpeed(model.getSpeed(), 1f)
+            }
+            // 仅在 API 29+ 使用 SurfaceControl
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+                surfaceControl = SurfaceControl.Builder()
+                    .setName(SURFACE_CONTROL_NAME)
+                    .setBufferSize(0, 0)
+                    .build()
+                videoSurface = Surface(surfaceControl!!)
+                mediaPlayer!!.setSurface(videoSurface)
+            } else {
+                mediaPlayer!!.setSurface(dummySurface)
+            }
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+        initSuccess(model)
+    }
+
+    override fun showDisplay(msg: Message) {
+        if (mediaPlayer == null) return
+        if (msg.obj == null) {
+            mediaPlayer!!.setSurface(dummySurface)
+        } else {
+            val holder: Surface? = msg.obj as? Surface
+            surface = holder
+            mediaPlayer!!.setSurface(holder)
+        }
+    }
+
+    override fun setSpeed(speed: Float, soundTouch: Boolean) {
+        //很遗憾，EXO2的setSpeed只能在播放前生效
+        //Debuger.printfError("很遗憾，目前EXO2的setSpeed只能在播放前设置生效");
+        if (mediaPlayer != null) {
+            try {
+                mediaPlayer!!.setSpeed(speed, 1f)
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
+        }
+    }
+
+    override fun setNeedMute(needMute: Boolean) {
+        if (mediaPlayer != null) {
+            if (needMute) {
+                mediaPlayer!!.setVolume(0f, 0f)
+            } else {
+                mediaPlayer!!.setVolume(1f, 1f)
+            }
+        }
+    }
+
+    override fun setVolume(left: Float, right: Float) {
+        if (mediaPlayer != null) {
+            mediaPlayer!!.setVolume(left, right)
+        }
+    }
+
+    override fun releaseSurface() {
+        if (surface != null) {
+            //surface.release();
+            surface = null
+        }
+    }
+
+    /**
+     * 测试异步释放
+     */
+    @SuppressLint("NewApi")
+    override fun release() {
+        if (mediaPlayer != null) {
+            mediaPlayer!!.setSurface(null)
+            mediaPlayer!!.release()
+            mediaPlayer = null
+        }
+        if (dummySurface != null) {
+            dummySurface!!.release()
+            dummySurface = null
+        }
+        if (surfaceControl != null) {
+            surfaceControl!!.release()
+            surfaceControl = null
+        }
+        if (videoSurface != null) {
+            videoSurface!!.release()
+            videoSurface = null
+        }
+    }
+
+    override fun getBufferedPercentage(): Int {
+        return -1
+    }
+
+    /**
+     * 上一集
+     */
+    fun previous() {
+        if (mediaPlayer == null) {
+            return
+        }
+        mediaPlayer!!.previous()
+    }
+
+    /**
+     * 下一集
+     */
+    fun next() {
+        if (mediaPlayer == null) {
+            return
+        }
+        mediaPlayer!!.next()
+    }
+
+    override fun getNetSpeed(): Long {
+        return 0
+    }
+
+    override fun setSpeedPlaying(speed: Float, soundTouch: Boolean) {
+    }
+
+    override fun start() {
+        if (mediaPlayer != null) {
+            mediaPlayer!!.start()
+        }
+    }
+
+    override fun stop() {
+        if (mediaPlayer != null) {
+            mediaPlayer!!.stop()
+        }
+    }
+
+    override fun pause() {
+        if (mediaPlayer != null) {
+            mediaPlayer!!.pause()
+        }
+    }
+
+    override fun getVideoWidth(): Int {
+        if (mediaPlayer != null) {
+            return mediaPlayer!!.videoWidth
+        }
+        return 0
+    }
+
+    override fun getVideoHeight(): Int {
+        if (mediaPlayer != null) {
+            return mediaPlayer!!.videoHeight
+        }
+        return 0
+    }
+
+    override fun isPlaying(): Boolean {
+        if (mediaPlayer != null) {
+            return mediaPlayer!!.isPlaying()
+        }
+        return false
+    }
+
+    override fun seekTo(time: Long) {
+        if (mediaPlayer != null) {
+            mediaPlayer!!.seekTo(time)
+        }
+    }
+
+    override fun getCurrentPosition(): Long {
+        if (mediaPlayer != null) {
+            return mediaPlayer!!.getCurrentPosition()
+        }
+        return 0
+    }
+
+    override fun getDuration(): Long {
+        if (mediaPlayer != null) {
+            return mediaPlayer!!.getDuration()
+        }
+        return 0
+    }
+
+    override fun getVideoSarNum(): Int {
+        if (mediaPlayer != null) {
+            return mediaPlayer!!.videoSarNum
+        }
+        return 1
+    }
+
+    override fun getVideoSarDen(): Int {
+        if (mediaPlayer != null) {
+            return mediaPlayer!!.videoSarDen
+        }
+        return 1
+    }
+
+    override fun isSurfaceSupportLockCanvas(): Boolean {
+        return false
+    }
+
+
+}

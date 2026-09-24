@@ -1,1 +1,54 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBJbmxpbmUgUHJlc2VudGF0aW9uIE1vZHVsZSAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1pbmxwcmVzLTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDA1IFczQyAoTUlULCBFUkNJTSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLWlubHByZXMtMS5tb2QsdiAxLjEgMjAxMC8wNy8yOSAxMzo0Mjo0NyBiZXJ0YWlscyBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VMRU1FTlRTIFhIVE1MIElubGluZSBQcmVzZW50YXRpb24gMS4wLy9FTiIKICAgICAgICAgICBTWVNURU0gImh0dHA6Ly93d3cudzMub3JnL01hcmtVcC9EVEQveGh0bWwtaW5scHJlcy0xLm1vZCIKCiAgICAgICAgIFJldmlzaW9uczoKICAgICAgICAgKG5vbmUpCiAgICAgICAgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gSW5saW5lIFByZXNlbnRhdGlvbmFsIEVsZW1lbnRzCgogICAgICAgICAgICBiLCBiaWcsIGksIHNtYWxsLCBzdWIsIHN1cCwgdHQKCiAgICAgICAgIFRoaXMgbW9kdWxlIGRlY2xhcmVzIHRoZSBlbGVtZW50cyBhbmQgdGhlaXIgYXR0cmlidXRlcyB1c2VkIHRvCiAgICAgICAgIHN1cHBvcnQgaW5saW5lLWxldmVsIHByZXNlbnRhdGlvbmFsIG1hcmt1cC4KICAgIC0tPgoKICAgIDwhRU5USVRZICUgYi5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyViLmVsZW1lbnQ7WzwhRU5USVRZICUgYi5jb250ZW50IiggI1BDREFUQSB8ICVJbmxpbmUubWl4OyApKiI+PCFFTlRJVFkgJSBiLnFuYW1lICAiYiIgPjwhRUxFTUVOVCAlYi5xbmFtZTsgICViLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBiLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBiLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJWIuYXR0bGlzdDtbPCFBVFRMSVNUICViLnFuYW1lOyVDb21tb24uYXR0cmliOz48IS0tIGVuZCBvZiBiLmF0dGxpc3QgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBiaWcuZWxlbWVudCAgIklOQ0xVREUiID48IVslYmlnLmVsZW1lbnQ7WzwhRU5USVRZICUgYmlnLmNvbnRlbnQiKCAjUENEQVRBIHwgJUlubGluZS5taXg7ICkqIj48IUVOVElUWSAlIGJpZy5xbmFtZSAgImJpZyIgPjwhRUxFTUVOVCAlYmlnLnFuYW1lOyAgJWJpZy5jb250ZW50OyA+PCEtLSBlbmQgb2YgYmlnLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBiaWcuYXR0bGlzdCAgIklOQ0xVREUiID48IVslYmlnLmF0dGxpc3Q7WzwhQVRUTElTVCAlYmlnLnFuYW1lOyVDb21tb24uYXR0cmliOz48IS0tIGVuZCBvZiBiaWcuYXR0bGlzdCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIGkuZWxlbWVudCAgIklOQ0xVREUiID48IVslaS5lbGVtZW50O1s8IUVOVElUWSAlIGkuY29udGVudCIoICNQQ0RBVEEgfCAlSW5saW5lLm1peDsgKSoiPjwhRU5USVRZICUgaS5xbmFtZSAgImkiID48IUVMRU1FTlQgJWkucW5hbWU7ICAlaS5jb250ZW50OyA+PCEtLSBlbmQgb2YgaS5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgaS5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVpLmF0dGxpc3Q7WzwhQVRUTElTVCAlaS5xbmFtZTslQ29tbW9uLmF0dHJpYjs+PCEtLSBlbmQgb2YgaS5hdHRsaXN0IC0tPl1dPgoKICAgIDwhRU5USVRZICUgc21hbGwuZWxlbWVudCAgIklOQ0xVREUiID48IVslc21hbGwuZWxlbWVudDtbPCFFTlRJVFkgJSBzbWFsbC5jb250ZW50IiggI1BDREFUQSB8ICVJbmxpbmUubWl4OyApKiI+PCFFTlRJVFkgJSBzbWFsbC5xbmFtZSAgInNtYWxsIiA+PCFFTEVNRU5UICVzbWFsbC5xbmFtZTsgICVzbWFsbC5jb250ZW50OyA+PCEtLSBlbmQgb2Ygc21hbGwuZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIHNtYWxsLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJXNtYWxsLmF0dGxpc3Q7WzwhQVRUTElTVCAlc21hbGwucW5hbWU7JUNvbW1vbi5hdHRyaWI7PjwhLS0gZW5kIG9mIHNtYWxsLmF0dGxpc3QgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBzdWIuZWxlbWVudCAgIklOQ0xVREUiID48IVslc3ViLmVsZW1lbnQ7WzwhRU5USVRZICUgc3ViLmNvbnRlbnQiKCAjUENEQVRBIHwgJUlubGluZS5taXg7ICkqIj48IUVOVElUWSAlIHN1Yi5xbmFtZSAgInN1YiIgPjwhRUxFTUVOVCAlc3ViLnFuYW1lOyAgJXN1Yi5jb250ZW50OyA+PCEtLSBlbmQgb2Ygc3ViLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBzdWIuYXR0bGlzdCAgIklOQ0xVREUiID48IVslc3ViLmF0dGxpc3Q7WzwhQVRUTElTVCAlc3ViLnFuYW1lOyVDb21tb24uYXR0cmliOz48IS0tIGVuZCBvZiBzdWIuYXR0bGlzdCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIHN1cC5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVzdXAuZWxlbWVudDtbPCFFTlRJVFkgJSBzdXAuY29udGVudCIoICNQQ0RBVEEgfCAlSW5saW5lLm1peDsgKSoiPjwhRU5USVRZICUgc3VwLnFuYW1lICAic3VwIiA+PCFFTEVNRU5UICVzdXAucW5hbWU7ICAlc3VwLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBzdXAuZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIHN1cC5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVzdXAuYXR0bGlzdDtbPCFBVFRMSVNUICVzdXAucW5hbWU7JUNvbW1vbi5hdHRyaWI7PjwhLS0gZW5kIG9mIHN1cC5hdHRsaXN0IC0tPl1dPgoKICAgIDwhRU5USVRZICUgdHQuZWxlbWVudCAgIklOQ0xVREUiID48IVsldHQuZWxlbWVudDtbPCFFTlRJVFkgJSB0dC5jb250ZW50IiggI1BDREFUQSB8ICVJbmxpbmUubWl4OyApKiI+PCFFTlRJVFkgJSB0dC5xbmFtZSAgInR0IiA+PCFFTEVNRU5UICV0dC5xbmFtZTsgICV0dC5jb250ZW50OyA+PCEtLSBlbmQgb2YgdHQuZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIHR0LmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJXR0LmF0dGxpc3Q7WzwhQVRUTElTVCAldHQucW5hbWU7JUNvbW1vbi5hdHRyaWI7PjwhLS0gZW5kIG9mIHR0LmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtaW5scHJlcy0xLm1vZCAtLT4K
+<!-- ...................................................................... -->
+    <!-- XHTML Inline Presentation Module  .................................... -->
+    <!-- file: xhtml-inlpres-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-inlpres-1.mod,v 1.1 2010/07/29 13:42:47 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Inline Presentation 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-inlpres-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Inline Presentational Elements
+
+            b, big, i, small, sub, sup, tt
+
+         This module declares the elements and their attributes used to
+         support inline-level presentational markup.
+    -->
+
+    <!ENTITY % b.element  "INCLUDE" ><![%b.element;[<!ENTITY % b.content"( #PCDATA | %Inline.mix; )*"><!ENTITY % b.qname  "b" ><!ELEMENT %b.qname;  %b.content; ><!-- end of b.element -->]]>
+
+    <!ENTITY % b.attlist  "INCLUDE" ><![%b.attlist;[<!ATTLIST %b.qname;%Common.attrib;><!-- end of b.attlist -->]]>
+
+    <!ENTITY % big.element  "INCLUDE" ><![%big.element;[<!ENTITY % big.content"( #PCDATA | %Inline.mix; )*"><!ENTITY % big.qname  "big" ><!ELEMENT %big.qname;  %big.content; ><!-- end of big.element -->]]>
+
+    <!ENTITY % big.attlist  "INCLUDE" ><![%big.attlist;[<!ATTLIST %big.qname;%Common.attrib;><!-- end of big.attlist -->]]>
+
+    <!ENTITY % i.element  "INCLUDE" ><![%i.element;[<!ENTITY % i.content"( #PCDATA | %Inline.mix; )*"><!ENTITY % i.qname  "i" ><!ELEMENT %i.qname;  %i.content; ><!-- end of i.element -->]]>
+
+    <!ENTITY % i.attlist  "INCLUDE" ><![%i.attlist;[<!ATTLIST %i.qname;%Common.attrib;><!-- end of i.attlist -->]]>
+
+    <!ENTITY % small.element  "INCLUDE" ><![%small.element;[<!ENTITY % small.content"( #PCDATA | %Inline.mix; )*"><!ENTITY % small.qname  "small" ><!ELEMENT %small.qname;  %small.content; ><!-- end of small.element -->]]>
+
+    <!ENTITY % small.attlist  "INCLUDE" ><![%small.attlist;[<!ATTLIST %small.qname;%Common.attrib;><!-- end of small.attlist -->]]>
+
+    <!ENTITY % sub.element  "INCLUDE" ><![%sub.element;[<!ENTITY % sub.content"( #PCDATA | %Inline.mix; )*"><!ENTITY % sub.qname  "sub" ><!ELEMENT %sub.qname;  %sub.content; ><!-- end of sub.element -->]]>
+
+    <!ENTITY % sub.attlist  "INCLUDE" ><![%sub.attlist;[<!ATTLIST %sub.qname;%Common.attrib;><!-- end of sub.attlist -->]]>
+
+    <!ENTITY % sup.element  "INCLUDE" ><![%sup.element;[<!ENTITY % sup.content"( #PCDATA | %Inline.mix; )*"><!ENTITY % sup.qname  "sup" ><!ELEMENT %sup.qname;  %sup.content; ><!-- end of sup.element -->]]>
+
+    <!ENTITY % sup.attlist  "INCLUDE" ><![%sup.attlist;[<!ATTLIST %sup.qname;%Common.attrib;><!-- end of sup.attlist -->]]>
+
+    <!ENTITY % tt.element  "INCLUDE" ><![%tt.element;[<!ENTITY % tt.content"( #PCDATA | %Inline.mix; )*"><!ENTITY % tt.qname  "tt" ><!ELEMENT %tt.qname;  %tt.content; ><!-- end of tt.element -->]]>
+
+    <!ENTITY % tt.attlist  "INCLUDE" ><![%tt.attlist;[<!ATTLIST %tt.qname;%Common.attrib;><!-- end of tt.attlist -->]]>
+
+    <!-- end of xhtml-inlpres-1.mod -->

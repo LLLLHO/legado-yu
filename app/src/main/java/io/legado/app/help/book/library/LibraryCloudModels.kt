@@ -1,1 +1,484 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5saWJyYXJ5CgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rQ2hhcHRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuY2xvdWQuUzNDb250YWluZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTUQ1VXRpbHMKaW1wb3J0IGphdmEudGV4dC5Ob3JtYWxpemVyCmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCgpkYXRhIGNsYXNzIExpYnJhcnlDb250YWluZXJDb25maWcoCiAgICB2YWwgY29udGFpbmVyOiBTM0NvbnRhaW5lciA9IFMzQ29udGFpbmVyKHByZWZpeCA9IExpYnJhcnlDbG91ZFBhdGhzLlJPT1RfRElSKSwKICAgIHZhbCBwYXNzd29yZDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgc291cmNlVXJsczogU2V0PFN0cmluZz4gPSBlbXB0eVNldCgpLAogICAgdmFsIG1pblVwbG9hZENoYXJzOiBJbnQgPSAxNTAwLAogICAgdmFsIGRhaWx5VXBsb2FkTGltaXQ6IEludCA9IDAsCiAgICB2YWwgbG9ja2VkSW1wb3J0ZWQ6IEJvb2xlYW4gPSBmYWxzZQopIHsKICAgIHZhbCBpZDogU3RyaW5nIGdldCgpID0gY29udGFpbmVyLmlkCgogICAgZnVuIG5vcm1hbGl6ZWQoKTogTGlicmFyeUNvbnRhaW5lckNvbmZpZyB7CiAgICAgICAgcmV0dXJuIGNvcHkoCiAgICAgICAgICAgIGNvbnRhaW5lciA9IGNvbnRhaW5lci5ub3JtYWxpemVkKCkuY29weSgKICAgICAgICAgICAgICAgIHByZWZpeCA9IGNvbnRhaW5lci5wcmVmaXgudHJpbSgpLnRyaW0oJy8nKS5pZkJsYW5rIHsgTGlicmFyeUNsb3VkUGF0aHMuUk9PVF9ESVIgfQogICAgICAgICAgICApLAogICAgICAgICAgICBwYXNzd29yZCA9IHBhc3N3b3JkPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfSwKICAgICAgICAgICAgc291cmNlVXJscyA9IHNvdXJjZVVybHMuZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0udG9TZXQoKSwKICAgICAgICAgICAgbWluVXBsb2FkQ2hhcnMgPSBtaW5VcGxvYWRDaGFycy5jb2VyY2VBdExlYXN0KDApLAogICAgICAgICAgICBkYWlseVVwbG9hZExpbWl0ID0gZGFpbHlVcGxvYWRMaW1pdC5jb2VyY2VBdExlYXN0KDApLAogICAgICAgICAgICBsb2NrZWRJbXBvcnRlZCA9IGxvY2tlZEltcG9ydGVkCiAgICAgICAgKQogICAgfQoKICAgIGZ1biBtYXRjaGVzU291cmNlKHNvdXJjZVVybDogU3RyaW5nPyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiAhc291cmNlVXJsLmlzTnVsbE9yQmxhbmsoKSAmJiBzb3VyY2VVcmxzLmNvbnRhaW5zKHNvdXJjZVVybCkKICAgIH0KfQoKZGF0YSBjbGFzcyBMaWJyYXJ5Q2hhcHRlclBheWxvYWRWMigKICAgIHZhbCB2ZXJzaW9uOiBJbnQgPSAyLAogICAgdmFsIGJvb2tLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIGNoYXB0ZXJLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIHRpdGxlS2V5OiBTdHJpbmcgPSAiIiwKICAgIHZhbCByZWxheGVkVGl0bGVLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIHNvdXJjZUtleTogU3RyaW5nID0gIiIsCiAgICB2YWwgbmFtZTogU3RyaW5nID0gIiIsCiAgICB2YWwgYXV0aG9yOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBub3JtYWxpemVkTmFtZTogU3RyaW5nID0gIiIsCiAgICB2YWwgbm9ybWFsaXplZEF1dGhvcjogU3RyaW5nID0gIiIsCiAgICB2YWwgdGl0bGU6IFN0cmluZyA9ICIiLAogICAgdmFsIG5vcm1hbGl6ZWRUaXRsZTogU3RyaW5nID0gIiIsCiAgICB2YWwgcmVsYXhlZFRpdGxlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBvcmRpbmFsVGl0bGU6IFN0cmluZyA9ICIiLAogICAgdmFsIGNoYXB0ZXJJbmRleDogSW50ID0gLTEsCiAgICB2YWwgc291cmNlVXJsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzb3VyY2VOYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzb3VyY2VCb29rVXJsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzb3VyY2VDaGFwdGVySWRlbnRpdHk6IFN0cmluZyA9ICIiLAogICAgdmFsIGNvbnRlbnRIYXNoOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjb250ZW50OiBTdHJpbmcgPSAiIiwKICAgIHZhbCB1cGRhdGVkQXQ6IExvbmcgPSAwTAopCgpkYXRhIGNsYXNzIExpYnJhcnlDaGFwdGVyTWFuaWZlc3RWMygKICAgIHZhbCB2ZXJzaW9uOiBJbnQgPSAzLAogICAgdmFsIGJvb2tLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIG5hbWU6IFN0cmluZyA9ICIiLAogICAgdmFsIGF1dGhvcjogU3RyaW5nID0gIiIsCiAgICB2YWwgbm9ybWFsaXplZE5hbWU6IFN0cmluZyA9ICIiLAogICAgdmFsIG5vcm1hbGl6ZWRBdXRob3I6IFN0cmluZyA9ICIiLAogICAgdmFsIGNoYXB0ZXJLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIHRpdGxlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBub3JtYWxpemVkVGl0bGU6IFN0cmluZyA9ICIiLAogICAgdmFsIHJlbGF4ZWRUaXRsZTogU3RyaW5nID0gIiIsCiAgICB2YWwgb3JkaW5hbFRpdGxlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCB2YXJpYW50czogTGlzdDxMaWJyYXJ5Q2hhcHRlclZhcmlhbnRWMz4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCB1cGRhdGVkQXQ6IExvbmcgPSAwTAopCgpkYXRhIGNsYXNzIExpYnJhcnlDaGFwdGVyVmFyaWFudFYzKAogICAgdmFsIHNvdXJjZUtleTogU3RyaW5nID0gIiIsCiAgICB2YWwgc291cmNlVXJsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzb3VyY2VOYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzb3VyY2VCb29rVXJsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzb3VyY2VDaGFwdGVySWRlbnRpdHk6IFN0cmluZyA9ICIiLAogICAgdmFsIGNoYXB0ZXJJbmRleDogSW50ID0gLTEsCiAgICB2YWwgdGl0bGU6IFN0cmluZyA9ICIiLAogICAgdmFsIG5vcm1hbGl6ZWRUaXRsZTogU3RyaW5nID0gIiIsCiAgICB2YWwgcmVsYXhlZFRpdGxlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBvcmRpbmFsVGl0bGU6IFN0cmluZyA9ICIiLAogICAgdmFsIGNvbnRlbnRIYXNoOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBwYXlsb2FkUGF0aDogU3RyaW5nID0gIiIsCiAgICB2YWwgdXBkYXRlZEF0OiBMb25nID0gMEwKKQoKZGF0YSBjbGFzcyBMaWJyYXJ5Q2hhcHRlclBheWxvYWRWMygKICAgIHZhbCB2ZXJzaW9uOiBJbnQgPSAzLAogICAgdmFsIGJvb2tLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIGNoYXB0ZXJLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIHNvdXJjZUtleTogU3RyaW5nID0gIiIsCiAgICB2YWwgbmFtZTogU3RyaW5nID0gIiIsCiAgICB2YWwgYXV0aG9yOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBub3JtYWxpemVkTmFtZTogU3RyaW5nID0gIiIsCiAgICB2YWwgbm9ybWFsaXplZEF1dGhvcjogU3RyaW5nID0gIiIsCiAgICB2YWwgdGl0bGU6IFN0cmluZyA9ICIiLAogICAgdmFsIG5vcm1hbGl6ZWRUaXRsZTogU3RyaW5nID0gIiIsCiAgICB2YWwgcmVsYXhlZFRpdGxlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBvcmRpbmFsVGl0bGU6IFN0cmluZyA9ICIiLAogICAgdmFsIGNoYXB0ZXJJbmRleDogSW50ID0gLTEsCiAgICB2YWwgc291cmNlVXJsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzb3VyY2VOYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzb3VyY2VCb29rVXJsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzb3VyY2VDaGFwdGVySWRlbnRpdHk6IFN0cmluZyA9ICIiLAogICAgdmFsIGNvbnRlbnRIYXNoOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjb250ZW50OiBTdHJpbmcgPSAiIiwKICAgIHZhbCB1cGRhdGVkQXQ6IExvbmcgPSAwTAopCgpkYXRhIGNsYXNzIExpYnJhcnlDbG91ZE1hdGNoS2V5KAogICAgdmFsIGtpbmQ6IFN0cmluZywKICAgIHZhbCBrZXk6IFN0cmluZwopCgpkYXRhIGNsYXNzIExpYnJhcnlDbG91ZENoYXB0ZXJWZXJzaW9uKAogICAgdmFsIHBhdGg6IFN0cmluZywKICAgIHZhbCBwYXlsb2FkOiBMaWJyYXJ5Q2hhcHRlclBheWxvYWRWMiwKICAgIHZhbCBtYXRjaEtpbmQ6IFN0cmluZywKICAgIHZhbCBzY2hlbWFWZXJzaW9uOiBJbnQgPSAyCikKCm9iamVjdCBMaWJyYXJ5Q2xvdWRQYXRocyB7CiAgICBjb25zdCB2YWwgUk9PVF9ESVIgPSAiTGlicmFyeSIKICAgIGNvbnN0IHZhbCBWMl9ESVIgPSAidjIiCiAgICBjb25zdCB2YWwgVjNfRElSID0gInYzIgoKICAgIGZ1biBjdXJyZW50Q2hhcHRlclBhdGgoYm9va0tleTogU3RyaW5nLCBtYXRjaEtleTogTGlicmFyeUNsb3VkTWF0Y2hLZXkpOiBTdHJpbmcgewogICAgICAgIHJldHVybiAiJFYyX0RJUi9ib29rcy8kYm9va0tleS9jaGFwdGVycy8ke21hdGNoS2V5LmtpbmR9LyR7bWF0Y2hLZXkua2V5fS9jdXJyZW50Lmpzb24uZ3oiCiAgICB9CgogICAgZnVuIHZhcmlhbnRDaGFwdGVyUGF0aCgKICAgICAgICBib29rS2V5OiBTdHJpbmcsCiAgICAgICAgbWF0Y2hLZXk6IExpYnJhcnlDbG91ZE1hdGNoS2V5LAogICAgICAgIHNvdXJjZUtleTogU3RyaW5nCiAgICApOiBTdHJpbmcgewogICAgICAgIHJldHVybiAiJFYyX0RJUi9ib29rcy8kYm9va0tleS9jaGFwdGVycy8ke21hdGNoS2V5LmtpbmR9LyR7bWF0Y2hLZXkua2V5fS92YXJpYW50cy8kc291cmNlS2V5L2N1cnJlbnQuanNvbi5neiIKICAgIH0KCiAgICBmdW4gdmFyaWFudHNQcmVmaXgoYm9va0tleTogU3RyaW5nLCBtYXRjaEtleTogTGlicmFyeUNsb3VkTWF0Y2hLZXkpOiBTdHJpbmcgewogICAgICAgIHJldHVybiAiJFYyX0RJUi9ib29rcy8kYm9va0tleS9jaGFwdGVycy8ke21hdGNoS2V5LmtpbmR9LyR7bWF0Y2hLZXkua2V5fS92YXJpYW50cy8iCiAgICB9CgogICAgZnVuIHYzTWFuaWZlc3RQYXRoKGJvb2tLZXk6IFN0cmluZywgY2hhcHRlcktleTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gIiRWM19ESVIvYm9va3MvJGJvb2tLZXkvY2hhcHRlcnMvJGNoYXB0ZXJLZXkvbWFuaWZlc3QuanNvbi5neiIKICAgIH0KCiAgICBmdW4gdjNDdXJyZW50UGF0aChib29rS2V5OiBTdHJpbmcsIGNoYXB0ZXJLZXk6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuICIkVjNfRElSL2Jvb2tzLyRib29rS2V5L2NoYXB0ZXJzLyRjaGFwdGVyS2V5L2N1cnJlbnQuanNvbi5neiIKICAgIH0KCiAgICBmdW4gdjNQYXlsb2FkUGF0aChib29rS2V5OiBTdHJpbmcsIGNoYXB0ZXJLZXk6IFN0cmluZywgc291cmNlS2V5OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiAiJFYzX0RJUi9ib29rcy8kYm9va0tleS9jaGFwdGVycy8kY2hhcHRlcktleS9zb3VyY2VzLyRzb3VyY2VLZXkuanNvbi5neiIKICAgIH0KfQoKb2JqZWN0IExpYnJhcnlDbG91ZEtleXMgewogICAgZnVuIG5vcm1hbGl6ZSh2YWx1ZTogU3RyaW5nPyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGNhbm9uaWNhbFRleHRGb3JLZXkodmFsdWUpCiAgICB9CgogICAgZnVuIGNhbm9uaWNhbFRleHRGb3JLZXkodmFsdWU6IFN0cmluZz8pOiBTdHJpbmcgewogICAgICAgIHZhbCBub3JtYWxpemVkID0gTm9ybWFsaXplci5ub3JtYWxpemUodmFsdWUub3JFbXB0eSgpLCBOb3JtYWxpemVyLkZvcm0uTkZLQykKICAgICAgICB2YWwgYnVpbGRlciA9IFN0cmluZ0J1aWxkZXIobm9ybWFsaXplZC5sZW5ndGgpCiAgICAgICAgdmFyIGluZGV4ID0gMAogICAgICAgIHdoaWxlIChpbmRleCA8IG5vcm1hbGl6ZWQubGVuZ3RoKSB7CiAgICAgICAgICAgIHZhbCBjb2RlUG9pbnQgPSBub3JtYWxpemVkLmNvZGVQb2ludEF0KGluZGV4KQogICAgICAgICAgICBpbmRleCArPSBDaGFyYWN0ZXIuY2hhckNvdW50KGNvZGVQb2ludCkKICAgICAgICAgICAgaWYgKHNob3VsZERyb3BGcm9tS2V5KGNvZGVQb2ludCkpIGNvbnRpbnVlCiAgICAgICAgICAgIGJ1aWxkZXIuYXBwZW5kQ29kZVBvaW50KENoYXJhY3Rlci50b0xvd2VyQ2FzZShjb2RlUG9pbnQpKQogICAgICAgIH0KICAgICAgICByZXR1cm4gYnVpbGRlci50b1N0cmluZygpCiAgICB9CgogICAgZnVuIGJvb2tLZXkoYm9vazogQm9vayk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGJvb2tLZXkoYm9vay5uYW1lLCBib29rLmdldFJlYWxBdXRob3IoKSkKICAgIH0KCiAgICBmdW4gYm9va0tleShuYW1lOiBTdHJpbmcsIGF1dGhvcjogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gTUQ1VXRpbHMubWQ1RW5jb2RlKCIke25vcm1hbGl6ZShuYW1lKX1cdTAwMUYke25vcm1hbGl6ZShhdXRob3IpfSIpCiAgICB9CgogICAgZnVuIHNoYXJlZEJvb2tLZXkoYm9vazogQm9vayk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHNoYXJlZEJvb2tLZXkoYm9vay5uYW1lKQogICAgfQoKICAgIGZ1biBzaGFyZWRCb29rS2V5KG5hbWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIE1ENVV0aWxzLm1kNUVuY29kZSgibmFtZVx1MDAxRiR7bm9ybWFsaXplQm9va05hbWUobmFtZSl9IikKICAgIH0KCiAgICBmdW4gYm9va0tleXMoYm9vazogQm9vayk6IExpc3Q8U3RyaW5nPiB7CiAgICAgICAgcmV0dXJuIGxpc3RPZihib29rS2V5KGJvb2spLCBzaGFyZWRCb29rS2V5KGJvb2spKS5kaXN0aW5jdCgpCiAgICB9CgogICAgZnVuIGNoYXB0ZXJLZXkoY2hhcHRlcjogQm9va0NoYXB0ZXIpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBNRDVVdGlscy5tZDVFbmNvZGUoCiAgICAgICAgICAgIGxpc3RPZigKICAgICAgICAgICAgICAgIGNoYXB0ZXIuaW5kZXgudG9TdHJpbmcoKSwKICAgICAgICAgICAgICAgIG5vcm1hbGl6ZShjaGFwdGVyLnRpdGxlKSwKICAgICAgICAgICAgICAgIGNoYXB0ZXIuY29udGVudENhY2hlSWRlbnRpdHkoKQogICAgICAgICAgICApLmpvaW5Ub1N0cmluZygiXHUwMDFGIikKICAgICAgICApCiAgICB9CgogICAgZnVuIHRpdGxlS2V5KGNoYXB0ZXI6IEJvb2tDaGFwdGVyKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gTUQ1VXRpbHMubWQ1RW5jb2RlKG5vcm1hbGl6ZShjaGFwdGVyLnRpdGxlKSkKICAgIH0KCiAgICBmdW4gcmVsYXhlZFRpdGxlS2V5KGNoYXB0ZXI6IEJvb2tDaGFwdGVyKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gTUQ1VXRpbHMubWQ1RW5jb2RlKHJlbGF4ZWRUaXRsZShjaGFwdGVyLnRpdGxlKSkKICAgIH0KCiAgICBmdW4gb3JkaW5hbFRpdGxlS2V5KGNoYXB0ZXI6IEJvb2tDaGFwdGVyKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIGNoYXB0ZXJPcmRpbmFsKGNoYXB0ZXIudGl0bGUpPy5sZXQgeyBNRDVVdGlscy5tZDVFbmNvZGUoaXQpIH0KICAgIH0KCiAgICBmdW4gbGlicmFyeUNoYXB0ZXJLZXkoY2hhcHRlcjogQm9va0NoYXB0ZXIpOiBTdHJpbmcgewogICAgICAgIHZhbCByZWxheGVkID0gcmVsYXhlZFRpdGxlKGNoYXB0ZXIudGl0bGUpCiAgICAgICAgdmFsIG9yZGluYWwgPSBjaGFwdGVyT3JkaW5hbChjaGFwdGVyLnRpdGxlKS5vckVtcHR5KCkKICAgICAgICB2YWwgc2VlZCA9IGxpc3RPZihyZWxheGVkLCBvcmRpbmFsKQogICAgICAgICAgICAuZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgLmpvaW5Ub1N0cmluZygiXHUwMDFGIikKICAgICAgICAgICAgLmlmQmxhbmsgeyBub3JtYWxpemUoY2hhcHRlci50aXRsZSkuaWZCbGFuayB7IGNoYXB0ZXIuaW5kZXgudG9TdHJpbmcoKSB9IH0KICAgICAgICByZXR1cm4gTUQ1VXRpbHMubWQ1RW5jb2RlKHNlZWQpCiAgICB9CgogICAgZnVuIHNvdXJjZUtleShzb3VyY2VVcmw6IFN0cmluZz8pOiBTdHJpbmcgewogICAgICAgIHJldHVybiBNRDVVdGlscy5tZDVFbmNvZGUobm9ybWFsaXplKHNvdXJjZVVybCkpCiAgICB9CgogICAgZnVuIG1hdGNoS2V5cyhjaGFwdGVyOiBCb29rQ2hhcHRlcik6IExpc3Q8TGlicmFyeUNsb3VkTWF0Y2hLZXk+IHsKICAgICAgICB2YWwgcmVsYXhlZCA9IExpYnJhcnlDbG91ZE1hdGNoS2V5KCJyZWxheGVkIiwgcmVsYXhlZFRpdGxlS2V5KGNoYXB0ZXIpKQogICAgICAgIHZhbCBzdHJpY3QgPSBMaWJyYXJ5Q2xvdWRNYXRjaEtleSgidGl0bGUiLCB0aXRsZUtleShjaGFwdGVyKSkKICAgICAgICB2YWwgb3JkaW5hbCA9IG9yZGluYWxUaXRsZUtleShjaGFwdGVyKT8ubGV0IHsgTGlicmFyeUNsb3VkTWF0Y2hLZXkoIm9yZGluYWwiLCBpdCkgfQogICAgICAgIHJldHVybiBsaXN0T2ZOb3ROdWxsKHJlbGF4ZWQsIHN0cmljdCwgb3JkaW5hbCkKICAgICAgICAgICAgLmRpc3RpbmN0QnkgeyAiJHtpdC5raW5kfVx1MDAxRiR7aXQua2V5fSIgfQogICAgfQoKICAgIGZ1biB2YXJpYW50TWF0Y2hLZXlzKGNoYXB0ZXI6IEJvb2tDaGFwdGVyKTogTGlzdDxMaWJyYXJ5Q2xvdWRNYXRjaEtleT4gewogICAgICAgIHZhbCByZWxheGVkID0gTGlicmFyeUNsb3VkTWF0Y2hLZXkoInJlbGF4ZWQiLCByZWxheGVkVGl0bGVLZXkoY2hhcHRlcikpCiAgICAgICAgdmFsIG9yZGluYWwgPSBvcmRpbmFsVGl0bGVLZXkoY2hhcHRlcik/LmxldCB7IExpYnJhcnlDbG91ZE1hdGNoS2V5KCJvcmRpbmFsIiwgaXQpIH0KICAgICAgICByZXR1cm4gbGlzdE9mTm90TnVsbChyZWxheGVkLCBvcmRpbmFsKQogICAgICAgICAgICAuZGlzdGluY3RCeSB7ICIke2l0LmtpbmR9XHUwMDFGJHtpdC5rZXl9IiB9CiAgICB9CgogICAgZnVuIHNvdXJjZUNoYXB0ZXJLZXkoc291cmNlVXJsOiBTdHJpbmcsIGNoYXB0ZXJLZXk6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIE1ENVV0aWxzLm1kNUVuY29kZSgiJHtub3JtYWxpemUoc291cmNlVXJsKX1cdTAwMUYkY2hhcHRlcktleSIpCiAgICB9CgogICAgZnVuIHVybEhhc2goY2hhcHRlcjogQm9va0NoYXB0ZXIpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBNRDVVdGlscy5tZDVFbmNvZGUocnVuQ2F0Y2hpbmcgeyBjaGFwdGVyLmdldEFic29sdXRlVVJMKCkgfS5nZXRPckVsc2UgeyBjaGFwdGVyLnVybCB9KQogICAgfQoKICAgIGZ1biBpZGVudGl0eUhhc2goY2hhcHRlcjogQm9va0NoYXB0ZXIpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBNRDVVdGlscy5tZDVFbmNvZGUoY2hhcHRlci5jb250ZW50Q2FjaGVJZGVudGl0eSgpKQogICAgfQoKICAgIGZ1biBjb250ZW50SGFzaChjb250ZW50OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBNRDVVdGlscy5tZDVFbmNvZGUoY29udGVudCkKICAgIH0KCiAgICBmdW4gcmVsYXhlZFRpdGxlKHZhbHVlOiBTdHJpbmc/KTogU3RyaW5nIHsKICAgICAgICB2YWwgbm9ybWFsaXplZCA9IG5vcm1hbGl6ZSh2YWx1ZSkKICAgICAgICB2YWwgY29udmVydGVkID0gY2hpbmVzZU51bWJlclJlZ2V4LnJlcGxhY2Uobm9ybWFsaXplZCkgewogICAgICAgICAgICBjaGluZXNlTnVtYmVyVG9Mb25nKGl0LnZhbHVlKT8udG9TdHJpbmcoKSA/OiBpdC52YWx1ZQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVtb3ZlUHVuY3R1YXRpb24oY29udmVydGVkCiAgICAgICAgICAgIC5yZXBsYWNlKFJlZ2V4KCIoY2hhcHRlcnxjaGFwfHZvbHVtZXx2b2x85q2j5paHfOeroOiKgnznrKx856ugfOWbnnzoioJ85Y23fOmbhnzpg6h856+HKSIpLCAiIikKICAgICAgICApCiAgICB9CgogICAgZnVuIGNoYXB0ZXJPcmRpbmFsKHZhbHVlOiBTdHJpbmc/KTogU3RyaW5nPyB7CiAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBub3JtYWxpemUodmFsdWUpCiAgICAgICAgaWYgKG5vcm1hbGl6ZWQuaXNCbGFuaygpKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBjb252ZXJ0ZWQgPSBjaGluZXNlTnVtYmVyUmVnZXgucmVwbGFjZShub3JtYWxpemVkKSB7CiAgICAgICAgICAgIGNoaW5lc2VOdW1iZXJUb0xvbmcoaXQudmFsdWUpPy50b1N0cmluZygpID86IGl0LnZhbHVlCiAgICAgICAgfQogICAgICAgIHZhbCBvcmRpbmFsID0gb3JkaW5hbFJlZ2V4ZXMuZmlyc3ROb3ROdWxsT2ZPck51bGwgeyByZWdleCAtPgogICAgICAgICAgICByZWdleC5maW5kKGNvbnZlcnRlZCk/Lmdyb3VwVmFsdWVzPy5nZXRPck51bGwoMSkKICAgICAgICB9ID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIG9yZGluYWwudHJpbVN0YXJ0KCcwJykuaWZCbGFuayB7ICIwIiB9CiAgICB9CgogICAgZnVuIG5vcm1hbGl6ZUJvb2tOYW1lKHZhbHVlOiBTdHJpbmc/KTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gcmVtb3ZlUHVuY3R1YXRpb24obm9ybWFsaXplKHZhbHVlKSkKICAgIH0KCiAgICBmdW4gcGF5bG9hZE1hdGNoZXMoYm9vazogQm9vaywgY2hhcHRlcjogQm9va0NoYXB0ZXIsIHBheWxvYWQ6IExpYnJhcnlDaGFwdGVyUGF5bG9hZFYyKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKHBheWxvYWQuY29udGVudC5pc0JsYW5rKCkpIHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiBib29rTWF0Y2hlcyhib29rLCBwYXlsb2FkLm5hbWUsIHBheWxvYWQuYXV0aG9yLCBwYXlsb2FkLm5vcm1hbGl6ZWRBdXRob3IpICYmCiAgICAgICAgICAgIHRpdGxlTWF0Y2hlcygKICAgICAgICAgICAgICAgIGNoYXB0ZXIgPSBjaGFwdGVyLAogICAgICAgICAgICAgICAgdGl0bGUgPSBwYXlsb2FkLnRpdGxlLAogICAgICAgICAgICAgICAgbm9ybWFsaXplZFRpdGxlID0gcGF5bG9hZC5ub3JtYWxpemVkVGl0bGUsCiAgICAgICAgICAgICAgICBwYXlsb2FkUmVsYXhlZFRpdGxlID0gcGF5bG9hZC5yZWxheGVkVGl0bGUsCiAgICAgICAgICAgICAgICBvcmRpbmFsVGl0bGUgPSBwYXlsb2FkLm9yZGluYWxUaXRsZQogICAgICAgICAgICApCiAgICB9CgogICAgZnVuIHBheWxvYWRNYXRjaGVzKGJvb2s6IEJvb2ssIGNoYXB0ZXI6IEJvb2tDaGFwdGVyLCBwYXlsb2FkOiBMaWJyYXJ5Q2hhcHRlclBheWxvYWRWMyk6IEJvb2xlYW4gewogICAgICAgIGlmIChwYXlsb2FkLmNvbnRlbnQuaXNCbGFuaygpKSByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gYm9va01hdGNoZXMoYm9vaywgcGF5bG9hZC5uYW1lLCBwYXlsb2FkLmF1dGhvciwgcGF5bG9hZC5ub3JtYWxpemVkQXV0aG9yKSAmJgogICAgICAgICAgICB0aXRsZU1hdGNoZXMoCiAgICAgICAgICAgICAgICBjaGFwdGVyID0gY2hhcHRlciwKICAgICAgICAgICAgICAgIHRpdGxlID0gcGF5bG9hZC50aXRsZSwKICAgICAgICAgICAgICAgIG5vcm1hbGl6ZWRUaXRsZSA9IHBheWxvYWQubm9ybWFsaXplZFRpdGxlLAogICAgICAgICAgICAgICAgcGF5bG9hZFJlbGF4ZWRUaXRsZSA9IHBheWxvYWQucmVsYXhlZFRpdGxlLAogICAgICAgICAgICAgICAgb3JkaW5hbFRpdGxlID0gcGF5bG9hZC5vcmRpbmFsVGl0bGUKICAgICAgICAgICAgKQogICAgfQoKICAgIGZ1biBtYW5pZmVzdE1hdGNoZXMoYm9vazogQm9vaywgY2hhcHRlcjogQm9va0NoYXB0ZXIsIG1hbmlmZXN0OiBMaWJyYXJ5Q2hhcHRlck1hbmlmZXN0VjMpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gYm9va01hdGNoZXMoYm9vaywgbWFuaWZlc3QubmFtZSwgbWFuaWZlc3QuYXV0aG9yLCBtYW5pZmVzdC5ub3JtYWxpemVkQXV0aG9yKSAmJgogICAgICAgICAgICB0aXRsZU1hdGNoZXMoCiAgICAgICAgICAgICAgICBjaGFwdGVyID0gY2hhcHRlciwKICAgICAgICAgICAgICAgIHRpdGxlID0gbWFuaWZlc3QudGl0bGUsCiAgICAgICAgICAgICAgICBub3JtYWxpemVkVGl0bGUgPSBtYW5pZmVzdC5ub3JtYWxpemVkVGl0bGUsCiAgICAgICAgICAgICAgICBwYXlsb2FkUmVsYXhlZFRpdGxlID0gbWFuaWZlc3QucmVsYXhlZFRpdGxlLAogICAgICAgICAgICAgICAgb3JkaW5hbFRpdGxlID0gbWFuaWZlc3Qub3JkaW5hbFRpdGxlCiAgICAgICAgICAgICkKICAgIH0KCiAgICBmdW4gdmFyaWFudE1hdGNoZXMoY2hhcHRlcjogQm9va0NoYXB0ZXIsIHZhcmlhbnQ6IExpYnJhcnlDaGFwdGVyVmFyaWFudFYzKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHRpdGxlTWF0Y2hlcygKICAgICAgICAgICAgY2hhcHRlciA9IGNoYXB0ZXIsCiAgICAgICAgICAgIHRpdGxlID0gdmFyaWFudC50aXRsZSwKICAgICAgICAgICAgbm9ybWFsaXplZFRpdGxlID0gdmFyaWFudC5ub3JtYWxpemVkVGl0bGUsCiAgICAgICAgICAgIHBheWxvYWRSZWxheGVkVGl0bGUgPSB2YXJpYW50LnJlbGF4ZWRUaXRsZSwKICAgICAgICAgICAgb3JkaW5hbFRpdGxlID0gdmFyaWFudC5vcmRpbmFsVGl0bGUKICAgICAgICApCiAgICB9CgogICAgZnVuIGRlYnVnQ29kZVBvaW50cyh2YWx1ZTogU3RyaW5nPyk6IFN0cmluZyB7CiAgICAgICAgdmFsIHRleHQgPSB2YWx1ZS5vckVtcHR5KCkKICAgICAgICBpZiAodGV4dC5pc0JsYW5rKCkpIHJldHVybiAiIgogICAgICAgIHZhbCBwYXJ0cyA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFyIGluZGV4ID0gMAogICAgICAgIHdoaWxlIChpbmRleCA8IHRleHQubGVuZ3RoKSB7CiAgICAgICAgICAgIHZhbCBjb2RlUG9pbnQgPSB0ZXh0LmNvZGVQb2ludEF0KGluZGV4KQogICAgICAgICAgICBpbmRleCArPSBDaGFyYWN0ZXIuY2hhckNvdW50KGNvZGVQb2ludCkKICAgICAgICAgICAgcGFydHMgKz0gIlUrJHtjb2RlUG9pbnQudG9TdHJpbmcoMTYpLnVwcGVyY2FzZShMb2NhbGUuUk9PVCkucGFkU3RhcnQoNCwgJzAnKX0iCiAgICAgICAgfQogICAgICAgIHJldHVybiBwYXJ0cy5qb2luVG9TdHJpbmcoIiAiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlbW92ZVB1bmN0dWF0aW9uKHZhbHVlOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBidWlsZGVyID0gU3RyaW5nQnVpbGRlcih2YWx1ZS5sZW5ndGgpCiAgICAgICAgdmFyIGluZGV4ID0gMAogICAgICAgIHdoaWxlIChpbmRleCA8IHZhbHVlLmxlbmd0aCkgewogICAgICAgICAgICB2YWwgY29kZVBvaW50ID0gdmFsdWUuY29kZVBvaW50QXQoaW5kZXgpCiAgICAgICAgICAgIGluZGV4ICs9IENoYXJhY3Rlci5jaGFyQ291bnQoY29kZVBvaW50KQogICAgICAgICAgICBpZiAoaXNQdW5jdHVhdGlvbihjb2RlUG9pbnQpKSBjb250aW51ZQogICAgICAgICAgICBidWlsZGVyLmFwcGVuZENvZGVQb2ludChjb2RlUG9pbnQpCiAgICAgICAgfQogICAgICAgIHJldHVybiBidWlsZGVyLnRvU3RyaW5nKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG91bGREcm9wRnJvbUtleShjb2RlUG9pbnQ6IEludCk6IEJvb2xlYW4gewogICAgICAgIGlmIChDaGFyYWN0ZXIuaXNXaGl0ZXNwYWNlKGNvZGVQb2ludCkgfHwgQ2hhcmFjdGVyLmlzU3BhY2VDaGFyKGNvZGVQb2ludCkpIHJldHVybiB0cnVlCiAgICAgICAgaWYgKENoYXJhY3Rlci5pc0lTT0NvbnRyb2woY29kZVBvaW50KSkgcmV0dXJuIHRydWUKICAgICAgICByZXR1cm4gd2hlbiAoQ2hhcmFjdGVyLmdldFR5cGUoY29kZVBvaW50KSkgewogICAgICAgICAgICBDaGFyYWN0ZXIuQ09OVFJPTC50b0ludCgpLAogICAgICAgICAgICBDaGFyYWN0ZXIuRk9STUFULnRvSW50KCksCiAgICAgICAgICAgIENoYXJhY3Rlci5QUklWQVRFX1VTRS50b0ludCgpLAogICAgICAgICAgICBDaGFyYWN0ZXIuU1VSUk9HQVRFLnRvSW50KCksCiAgICAgICAgICAgIENoYXJhY3Rlci5VTkFTU0lHTkVELnRvSW50KCkgLT4gdHJ1ZQogICAgICAgICAgICBlbHNlIC0+IGlzRGVjb3JhdGl2ZVN5bWJvbEJsb2NrKGNvZGVQb2ludCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNEZWNvcmF0aXZlU3ltYm9sQmxvY2soY29kZVBvaW50OiBJbnQpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gd2hlbiAoQ2hhcmFjdGVyLlVuaWNvZGVCbG9jay5vZihjb2RlUG9pbnQpPy50b1N0cmluZygpKSB7CiAgICAgICAgICAgICJWQVJJQVRJT05fU0VMRUNUT1JTIiwKICAgICAgICAgICAgIlZBUklBVElPTl9TRUxFQ1RPUlNfU1VQUExFTUVOVCIsCiAgICAgICAgICAgICJFTU9USUNPTlMiLAogICAgICAgICAgICAiTUlTQ0VMTEFORU9VU19TWU1CT0xTIiwKICAgICAgICAgICAgIk1JU0NFTExBTkVPVVNfU1lNQk9MU19BTkRfUElDVE9HUkFQSFMiLAogICAgICAgICAgICAiVFJBTlNQT1JUX0FORF9NQVBfU1lNQk9MUyIsCiAgICAgICAgICAgICJTVVBQTEVNRU5UQUxfU1lNQk9MU19BTkRfUElDVE9HUkFQSFMiLAogICAgICAgICAgICAiU1lNQk9MU19BTkRfUElDVE9HUkFQSFNfRVhURU5ERURfQSIsCiAgICAgICAgICAgICJESU5HQkFUUyIgLT4gdHJ1ZQogICAgICAgICAgICBlbHNlIC0+IGZhbHNlCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGlzUHVuY3R1YXRpb24oY29kZVBvaW50OiBJbnQpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gd2hlbiAoQ2hhcmFjdGVyLmdldFR5cGUoY29kZVBvaW50KSkgewogICAgICAgICAgICBDaGFyYWN0ZXIuQ09OTkVDVE9SX1BVTkNUVUFUSU9OLnRvSW50KCksCiAgICAgICAgICAgIENoYXJhY3Rlci5EQVNIX1BVTkNUVUFUSU9OLnRvSW50KCksCiAgICAgICAgICAgIENoYXJhY3Rlci5TVEFSVF9QVU5DVFVBVElPTi50b0ludCgpLAogICAgICAgICAgICBDaGFyYWN0ZXIuRU5EX1BVTkNUVUFUSU9OLnRvSW50KCksCiAgICAgICAgICAgIENoYXJhY3Rlci5JTklUSUFMX1FVT1RFX1BVTkNUVUFUSU9OLnRvSW50KCksCiAgICAgICAgICAgIENoYXJhY3Rlci5GSU5BTF9RVU9URV9QVU5DVFVBVElPTi50b0ludCgpLAogICAgICAgICAgICBDaGFyYWN0ZXIuT1RIRVJfUFVOQ1RVQVRJT04udG9JbnQoKSAtPiB0cnVlCiAgICAgICAgICAgIGVsc2UgLT4gZmFsc2UKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYm9va01hdGNoZXMoCiAgICAgICAgYm9vazogQm9vaywKICAgICAgICBuYW1lOiBTdHJpbmcsCiAgICAgICAgYXV0aG9yOiBTdHJpbmcsCiAgICAgICAgbm9ybWFsaXplZEF1dGhvcjogU3RyaW5nCiAgICApOiBCb29sZWFuIHsKICAgICAgICBpZiAobmFtZS5pc05vdEJsYW5rKCkgJiYgbm9ybWFsaXplQm9va05hbWUobmFtZSkgIT0gbm9ybWFsaXplQm9va05hbWUoYm9vay5uYW1lKSkgewogICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICB9CiAgICAgICAgdmFsIGJvb2tBdXRob3IgPSBub3JtYWxpemUoYm9vay5nZXRSZWFsQXV0aG9yKCkpCiAgICAgICAgdmFsIHBheWxvYWRBdXRob3IgPSBub3JtYWxpemVkQXV0aG9yLmlmQmxhbmsgeyBub3JtYWxpemUoYXV0aG9yKSB9CiAgICAgICAgcmV0dXJuIGJvb2tBdXRob3IuaXNCbGFuaygpIHx8IHBheWxvYWRBdXRob3IuaXNCbGFuaygpIHx8IGJvb2tBdXRob3IgPT0gcGF5bG9hZEF1dGhvcgogICAgfQoKICAgIHByaXZhdGUgZnVuIHRpdGxlTWF0Y2hlcygKICAgICAgICBjaGFwdGVyOiBCb29rQ2hhcHRlciwKICAgICAgICB0aXRsZTogU3RyaW5nLAogICAgICAgIG5vcm1hbGl6ZWRUaXRsZTogU3RyaW5nLAogICAgICAgIHBheWxvYWRSZWxheGVkVGl0bGU6IFN0cmluZywKICAgICAgICBvcmRpbmFsVGl0bGU6IFN0cmluZwogICAgKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIHN0cmljdCA9IG5vcm1hbGl6ZShjaGFwdGVyLnRpdGxlKQogICAgICAgIHZhbCByZWxheGVkID0gcmVsYXhlZFRpdGxlKGNoYXB0ZXIudGl0bGUpCiAgICAgICAgdmFsIG9yZGluYWwgPSBjaGFwdGVyT3JkaW5hbChjaGFwdGVyLnRpdGxlKS5vckVtcHR5KCkKICAgICAgICB2YWwgcGF5bG9hZFN0cmljdCA9IG5vcm1hbGl6ZWRUaXRsZS5pZkJsYW5rIHsgbm9ybWFsaXplKHRpdGxlKSB9CiAgICAgICAgdmFsIHBheWxvYWRSZWxheGVkID0gcGF5bG9hZFJlbGF4ZWRUaXRsZS5pZkJsYW5rIHsgcmVsYXhlZFRpdGxlKHRpdGxlKSB9CiAgICAgICAgdmFsIHBheWxvYWRPcmRpbmFsID0gb3JkaW5hbFRpdGxlLmlmQmxhbmsgeyBjaGFwdGVyT3JkaW5hbCh0aXRsZSkub3JFbXB0eSgpIH0KICAgICAgICByZXR1cm4gKHN0cmljdC5pc05vdEJsYW5rKCkgJiYgc3RyaWN0ID09IHBheWxvYWRTdHJpY3QpIHx8CiAgICAgICAgICAgIChyZWxheGVkLmlzTm90QmxhbmsoKSAmJiByZWxheGVkID09IHBheWxvYWRSZWxheGVkKSB8fAogICAgICAgICAgICAob3JkaW5hbC5pc05vdEJsYW5rKCkgJiYgb3JkaW5hbCA9PSBwYXlsb2FkT3JkaW5hbCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjaGluZXNlTnVtYmVyVG9Mb25nKHZhbHVlOiBTdHJpbmcpOiBMb25nPyB7CiAgICAgICAgaWYgKHZhbHVlLmlzQmxhbmsoKSkgcmV0dXJuIG51bGwKICAgICAgICB2YXIgcmVzdWx0ID0gMEwKICAgICAgICB2YXIgc2VjdGlvbiA9IDBMCiAgICAgICAgdmFyIG51bWJlciA9IDBMCiAgICAgICAgdmFsdWUuZm9yRWFjaCB7IGNoYXIgLT4KICAgICAgICAgICAgd2hlbiAoY2hhcikgewogICAgICAgICAgICAgICAgJ+mbticsICfjgIcnIC0+IG51bWJlciA9IDAKICAgICAgICAgICAgICAgICfkuIAnIC0+IG51bWJlciA9IDEKICAgICAgICAgICAgICAgICfkuownLCAn5LikJyAtPiBudW1iZXIgPSAyCiAgICAgICAgICAgICAgICAn5LiJJyAtPiBudW1iZXIgPSAzCiAgICAgICAgICAgICAgICAn5ZubJyAtPiBudW1iZXIgPSA0CiAgICAgICAgICAgICAgICAn5LqUJyAtPiBudW1iZXIgPSA1CiAgICAgICAgICAgICAgICAn5YWtJyAtPiBudW1iZXIgPSA2CiAgICAgICAgICAgICAgICAn5LiDJyAtPiBudW1iZXIgPSA3CiAgICAgICAgICAgICAgICAn5YWrJyAtPiBudW1iZXIgPSA4CiAgICAgICAgICAgICAgICAn5LmdJyAtPiBudW1iZXIgPSA5CiAgICAgICAgICAgICAgICAn5Y2BJyAtPiB7CiAgICAgICAgICAgICAgICAgICAgc2VjdGlvbiArPSAobnVtYmVyLnRha2VJZiB7IGl0ID4gMCB9ID86IDEpICogMTAKICAgICAgICAgICAgICAgICAgICBudW1iZXIgPSAwCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAn55m+JyAtPiB7CiAgICAgICAgICAgICAgICAgICAgc2VjdGlvbiArPSAobnVtYmVyLnRha2VJZiB7IGl0ID4gMCB9ID86IDEpICogMTAwCiAgICAgICAgICAgICAgICAgICAgbnVtYmVyID0gMAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgJ+WNgycgLT4gewogICAgICAgICAgICAgICAgICAgIHNlY3Rpb24gKz0gKG51bWJlci50YWtlSWYgeyBpdCA+IDAgfSA/OiAxKSAqIDEwMDAKICAgICAgICAgICAgICAgICAgICBudW1iZXIgPSAwCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAn5LiHJyAtPiB7CiAgICAgICAgICAgICAgICAgICAgcmVzdWx0ICs9IChzZWN0aW9uICsgbnVtYmVyKS5jb2VyY2VBdExlYXN0KDEpICogMTAwMDAKICAgICAgICAgICAgICAgICAgICBzZWN0aW9uID0gMAogICAgICAgICAgICAgICAgICAgIG51bWJlciA9IDAKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGVsc2UgLT4gcmV0dXJuIG51bGwKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0ICsgc2VjdGlvbiArIG51bWJlcgogICAgfQoKICAgIHByaXZhdGUgdmFsIGNoaW5lc2VOdW1iZXJSZWdleCA9IFJlZ2V4KCJb6Zu244CH5LiA5LqM5Lik5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2B55m+5Y2D5LiHXSsiKQogICAgcHJpdmF0ZSB2YWwgb3JkaW5hbFJlZ2V4ZXMgPSBsaXN0T2YoCiAgICAgICAgUmVnZXgoIig/OuesrCk/KFswLTldezEsN30pKD8656ugfOWbnnzoioJ85Y23fOmbhnzpg6h856+HfOivnSkiKSwKICAgICAgICBSZWdleCgiKD86Y2hhcHRlcnxjaGFwfHZvbHVtZXx2b2wpKFswLTldezEsN30pIiksCiAgICAgICAgUmVnZXgoIl5cXER7MCw4fT8oWzAtOV17MSw3fSkiKQogICAgKQp9Cg==
+package io.legado.app.help.book.library
+
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.lib.cloud.S3Container
+import io.legado.app.utils.MD5Utils
+import java.text.Normalizer
+import java.util.Locale
+
+data class LibraryContainerConfig(
+    val container: S3Container = S3Container(prefix = LibraryCloudPaths.ROOT_DIR),
+    val password: String? = null,
+    val sourceUrls: Set<String> = emptySet(),
+    val minUploadChars: Int = 1500,
+    val dailyUploadLimit: Int = 0,
+    val lockedImported: Boolean = false
+) {
+    val id: String get() = container.id
+
+    fun normalized(): LibraryContainerConfig {
+        return copy(
+            container = container.normalized().copy(
+                prefix = container.prefix.trim().trim('/').ifBlank { LibraryCloudPaths.ROOT_DIR }
+            ),
+            password = password?.takeIf { it.isNotBlank() },
+            sourceUrls = sourceUrls.filter { it.isNotBlank() }.toSet(),
+            minUploadChars = minUploadChars.coerceAtLeast(0),
+            dailyUploadLimit = dailyUploadLimit.coerceAtLeast(0),
+            lockedImported = lockedImported
+        )
+    }
+
+    fun matchesSource(sourceUrl: String?): Boolean {
+        return !sourceUrl.isNullOrBlank() && sourceUrls.contains(sourceUrl)
+    }
+}
+
+data class LibraryChapterPayloadV2(
+    val version: Int = 2,
+    val bookKey: String = "",
+    val chapterKey: String = "",
+    val titleKey: String = "",
+    val relaxedTitleKey: String = "",
+    val sourceKey: String = "",
+    val name: String = "",
+    val author: String = "",
+    val normalizedName: String = "",
+    val normalizedAuthor: String = "",
+    val title: String = "",
+    val normalizedTitle: String = "",
+    val relaxedTitle: String = "",
+    val ordinalTitle: String = "",
+    val chapterIndex: Int = -1,
+    val sourceUrl: String = "",
+    val sourceName: String = "",
+    val sourceBookUrl: String = "",
+    val sourceChapterIdentity: String = "",
+    val contentHash: String = "",
+    val content: String = "",
+    val updatedAt: Long = 0L
+)
+
+data class LibraryChapterManifestV3(
+    val version: Int = 3,
+    val bookKey: String = "",
+    val name: String = "",
+    val author: String = "",
+    val normalizedName: String = "",
+    val normalizedAuthor: String = "",
+    val chapterKey: String = "",
+    val title: String = "",
+    val normalizedTitle: String = "",
+    val relaxedTitle: String = "",
+    val ordinalTitle: String = "",
+    val variants: List<LibraryChapterVariantV3> = emptyList(),
+    val updatedAt: Long = 0L
+)
+
+data class LibraryChapterVariantV3(
+    val sourceKey: String = "",
+    val sourceUrl: String = "",
+    val sourceName: String = "",
+    val sourceBookUrl: String = "",
+    val sourceChapterIdentity: String = "",
+    val chapterIndex: Int = -1,
+    val title: String = "",
+    val normalizedTitle: String = "",
+    val relaxedTitle: String = "",
+    val ordinalTitle: String = "",
+    val contentHash: String = "",
+    val payloadPath: String = "",
+    val updatedAt: Long = 0L
+)
+
+data class LibraryChapterPayloadV3(
+    val version: Int = 3,
+    val bookKey: String = "",
+    val chapterKey: String = "",
+    val sourceKey: String = "",
+    val name: String = "",
+    val author: String = "",
+    val normalizedName: String = "",
+    val normalizedAuthor: String = "",
+    val title: String = "",
+    val normalizedTitle: String = "",
+    val relaxedTitle: String = "",
+    val ordinalTitle: String = "",
+    val chapterIndex: Int = -1,
+    val sourceUrl: String = "",
+    val sourceName: String = "",
+    val sourceBookUrl: String = "",
+    val sourceChapterIdentity: String = "",
+    val contentHash: String = "",
+    val content: String = "",
+    val updatedAt: Long = 0L
+)
+
+data class LibraryCloudMatchKey(
+    val kind: String,
+    val key: String
+)
+
+data class LibraryCloudChapterVersion(
+    val path: String,
+    val payload: LibraryChapterPayloadV2,
+    val matchKind: String,
+    val schemaVersion: Int = 2
+)
+
+object LibraryCloudPaths {
+    const val ROOT_DIR = "Library"
+    const val V2_DIR = "v2"
+    const val V3_DIR = "v3"
+
+    fun currentChapterPath(bookKey: String, matchKey: LibraryCloudMatchKey): String {
+        return "$V2_DIR/books/$bookKey/chapters/${matchKey.kind}/${matchKey.key}/current.json.gz"
+    }
+
+    fun variantChapterPath(
+        bookKey: String,
+        matchKey: LibraryCloudMatchKey,
+        sourceKey: String
+    ): String {
+        return "$V2_DIR/books/$bookKey/chapters/${matchKey.kind}/${matchKey.key}/variants/$sourceKey/current.json.gz"
+    }
+
+    fun variantsPrefix(bookKey: String, matchKey: LibraryCloudMatchKey): String {
+        return "$V2_DIR/books/$bookKey/chapters/${matchKey.kind}/${matchKey.key}/variants/"
+    }
+
+    fun v3ManifestPath(bookKey: String, chapterKey: String): String {
+        return "$V3_DIR/books/$bookKey/chapters/$chapterKey/manifest.json.gz"
+    }
+
+    fun v3CurrentPath(bookKey: String, chapterKey: String): String {
+        return "$V3_DIR/books/$bookKey/chapters/$chapterKey/current.json.gz"
+    }
+
+    fun v3PayloadPath(bookKey: String, chapterKey: String, sourceKey: String): String {
+        return "$V3_DIR/books/$bookKey/chapters/$chapterKey/sources/$sourceKey.json.gz"
+    }
+}
+
+object LibraryCloudKeys {
+    fun normalize(value: String?): String {
+        return canonicalTextForKey(value)
+    }
+
+    fun canonicalTextForKey(value: String?): String {
+        val normalized = Normalizer.normalize(value.orEmpty(), Normalizer.Form.NFKC)
+        val builder = StringBuilder(normalized.length)
+        var index = 0
+        while (index < normalized.length) {
+            val codePoint = normalized.codePointAt(index)
+            index += Character.charCount(codePoint)
+            if (shouldDropFromKey(codePoint)) continue
+            builder.appendCodePoint(Character.toLowerCase(codePoint))
+        }
+        return builder.toString()
+    }
+
+    fun bookKey(book: Book): String {
+        return bookKey(book.name, book.getRealAuthor())
+    }
+
+    fun bookKey(name: String, author: String): String {
+        return MD5Utils.md5Encode("${normalize(name)}\u001F${normalize(author)}")
+    }
+
+    fun sharedBookKey(book: Book): String {
+        return sharedBookKey(book.name)
+    }
+
+    fun sharedBookKey(name: String): String {
+        return MD5Utils.md5Encode("name\u001F${normalizeBookName(name)}")
+    }
+
+    fun bookKeys(book: Book): List<String> {
+        return listOf(bookKey(book), sharedBookKey(book)).distinct()
+    }
+
+    fun chapterKey(chapter: BookChapter): String {
+        return MD5Utils.md5Encode(
+            listOf(
+                chapter.index.toString(),
+                normalize(chapter.title),
+                chapter.contentCacheIdentity()
+            ).joinToString("\u001F")
+        )
+    }
+
+    fun titleKey(chapter: BookChapter): String {
+        return MD5Utils.md5Encode(normalize(chapter.title))
+    }
+
+    fun relaxedTitleKey(chapter: BookChapter): String {
+        return MD5Utils.md5Encode(relaxedTitle(chapter.title))
+    }
+
+    fun ordinalTitleKey(chapter: BookChapter): String? {
+        return chapterOrdinal(chapter.title)?.let { MD5Utils.md5Encode(it) }
+    }
+
+    fun libraryChapterKey(chapter: BookChapter): String {
+        val relaxed = relaxedTitle(chapter.title)
+        val ordinal = chapterOrdinal(chapter.title).orEmpty()
+        val seed = listOf(relaxed, ordinal)
+            .filter { it.isNotBlank() }
+            .joinToString("\u001F")
+            .ifBlank { normalize(chapter.title).ifBlank { chapter.index.toString() } }
+        return MD5Utils.md5Encode(seed)
+    }
+
+    fun sourceKey(sourceUrl: String?): String {
+        return MD5Utils.md5Encode(normalize(sourceUrl))
+    }
+
+    fun matchKeys(chapter: BookChapter): List<LibraryCloudMatchKey> {
+        val relaxed = LibraryCloudMatchKey("relaxed", relaxedTitleKey(chapter))
+        val strict = LibraryCloudMatchKey("title", titleKey(chapter))
+        val ordinal = ordinalTitleKey(chapter)?.let { LibraryCloudMatchKey("ordinal", it) }
+        return listOfNotNull(relaxed, strict, ordinal)
+            .distinctBy { "${it.kind}\u001F${it.key}" }
+    }
+
+    fun variantMatchKeys(chapter: BookChapter): List<LibraryCloudMatchKey> {
+        val relaxed = LibraryCloudMatchKey("relaxed", relaxedTitleKey(chapter))
+        val ordinal = ordinalTitleKey(chapter)?.let { LibraryCloudMatchKey("ordinal", it) }
+        return listOfNotNull(relaxed, ordinal)
+            .distinctBy { "${it.kind}\u001F${it.key}" }
+    }
+
+    fun sourceChapterKey(sourceUrl: String, chapterKey: String): String {
+        return MD5Utils.md5Encode("${normalize(sourceUrl)}\u001F$chapterKey")
+    }
+
+    fun urlHash(chapter: BookChapter): String {
+        return MD5Utils.md5Encode(runCatching { chapter.getAbsoluteURL() }.getOrElse { chapter.url })
+    }
+
+    fun identityHash(chapter: BookChapter): String {
+        return MD5Utils.md5Encode(chapter.contentCacheIdentity())
+    }
+
+    fun contentHash(content: String): String {
+        return MD5Utils.md5Encode(content)
+    }
+
+    fun relaxedTitle(value: String?): String {
+        val normalized = normalize(value)
+        val converted = chineseNumberRegex.replace(normalized) {
+            chineseNumberToLong(it.value)?.toString() ?: it.value
+        }
+        return removePunctuation(converted
+            .replace(Regex("(chapter|chap|volume|vol|正文|章节|第|章|回|节|卷|集|部|篇)"), "")
+        )
+    }
+
+    fun chapterOrdinal(value: String?): String? {
+        val normalized = normalize(value)
+        if (normalized.isBlank()) return null
+        val converted = chineseNumberRegex.replace(normalized) {
+            chineseNumberToLong(it.value)?.toString() ?: it.value
+        }
+        val ordinal = ordinalRegexes.firstNotNullOfOrNull { regex ->
+            regex.find(converted)?.groupValues?.getOrNull(1)
+        } ?: return null
+        return ordinal.trimStart('0').ifBlank { "0" }
+    }
+
+    fun normalizeBookName(value: String?): String {
+        return removePunctuation(normalize(value))
+    }
+
+    fun payloadMatches(book: Book, chapter: BookChapter, payload: LibraryChapterPayloadV2): Boolean {
+        if (payload.content.isBlank()) return false
+        return bookMatches(book, payload.name, payload.author, payload.normalizedAuthor) &&
+            titleMatches(
+                chapter = chapter,
+                title = payload.title,
+                normalizedTitle = payload.normalizedTitle,
+                payloadRelaxedTitle = payload.relaxedTitle,
+                ordinalTitle = payload.ordinalTitle
+            )
+    }
+
+    fun payloadMatches(book: Book, chapter: BookChapter, payload: LibraryChapterPayloadV3): Boolean {
+        if (payload.content.isBlank()) return false
+        return bookMatches(book, payload.name, payload.author, payload.normalizedAuthor) &&
+            titleMatches(
+                chapter = chapter,
+                title = payload.title,
+                normalizedTitle = payload.normalizedTitle,
+                payloadRelaxedTitle = payload.relaxedTitle,
+                ordinalTitle = payload.ordinalTitle
+            )
+    }
+
+    fun manifestMatches(book: Book, chapter: BookChapter, manifest: LibraryChapterManifestV3): Boolean {
+        return bookMatches(book, manifest.name, manifest.author, manifest.normalizedAuthor) &&
+            titleMatches(
+                chapter = chapter,
+                title = manifest.title,
+                normalizedTitle = manifest.normalizedTitle,
+                payloadRelaxedTitle = manifest.relaxedTitle,
+                ordinalTitle = manifest.ordinalTitle
+            )
+    }
+
+    fun variantMatches(chapter: BookChapter, variant: LibraryChapterVariantV3): Boolean {
+        return titleMatches(
+            chapter = chapter,
+            title = variant.title,
+            normalizedTitle = variant.normalizedTitle,
+            payloadRelaxedTitle = variant.relaxedTitle,
+            ordinalTitle = variant.ordinalTitle
+        )
+    }
+
+    fun debugCodePoints(value: String?): String {
+        val text = value.orEmpty()
+        if (text.isBlank()) return ""
+        val parts = mutableListOf<String>()
+        var index = 0
+        while (index < text.length) {
+            val codePoint = text.codePointAt(index)
+            index += Character.charCount(codePoint)
+            parts += "U+${codePoint.toString(16).uppercase(Locale.ROOT).padStart(4, '0')}"
+        }
+        return parts.joinToString(" ")
+    }
+
+    private fun removePunctuation(value: String): String {
+        val builder = StringBuilder(value.length)
+        var index = 0
+        while (index < value.length) {
+            val codePoint = value.codePointAt(index)
+            index += Character.charCount(codePoint)
+            if (isPunctuation(codePoint)) continue
+            builder.appendCodePoint(codePoint)
+        }
+        return builder.toString()
+    }
+
+    private fun shouldDropFromKey(codePoint: Int): Boolean {
+        if (Character.isWhitespace(codePoint) || Character.isSpaceChar(codePoint)) return true
+        if (Character.isISOControl(codePoint)) return true
+        return when (Character.getType(codePoint)) {
+            Character.CONTROL.toInt(),
+            Character.FORMAT.toInt(),
+            Character.PRIVATE_USE.toInt(),
+            Character.SURROGATE.toInt(),
+            Character.UNASSIGNED.toInt() -> true
+            else -> isDecorativeSymbolBlock(codePoint)
+        }
+    }
+
+    private fun isDecorativeSymbolBlock(codePoint: Int): Boolean {
+        return when (Character.UnicodeBlock.of(codePoint)?.toString()) {
+            "VARIATION_SELECTORS",
+            "VARIATION_SELECTORS_SUPPLEMENT",
+            "EMOTICONS",
+            "MISCELLANEOUS_SYMBOLS",
+            "MISCELLANEOUS_SYMBOLS_AND_PICTOGRAPHS",
+            "TRANSPORT_AND_MAP_SYMBOLS",
+            "SUPPLEMENTAL_SYMBOLS_AND_PICTOGRAPHS",
+            "SYMBOLS_AND_PICTOGRAPHS_EXTENDED_A",
+            "DINGBATS" -> true
+            else -> false
+        }
+    }
+
+    private fun isPunctuation(codePoint: Int): Boolean {
+        return when (Character.getType(codePoint)) {
+            Character.CONNECTOR_PUNCTUATION.toInt(),
+            Character.DASH_PUNCTUATION.toInt(),
+            Character.START_PUNCTUATION.toInt(),
+            Character.END_PUNCTUATION.toInt(),
+            Character.INITIAL_QUOTE_PUNCTUATION.toInt(),
+            Character.FINAL_QUOTE_PUNCTUATION.toInt(),
+            Character.OTHER_PUNCTUATION.toInt() -> true
+            else -> false
+        }
+    }
+
+    private fun bookMatches(
+        book: Book,
+        name: String,
+        author: String,
+        normalizedAuthor: String
+    ): Boolean {
+        if (name.isNotBlank() && normalizeBookName(name) != normalizeBookName(book.name)) {
+            return false
+        }
+        val bookAuthor = normalize(book.getRealAuthor())
+        val payloadAuthor = normalizedAuthor.ifBlank { normalize(author) }
+        return bookAuthor.isBlank() || payloadAuthor.isBlank() || bookAuthor == payloadAuthor
+    }
+
+    private fun titleMatches(
+        chapter: BookChapter,
+        title: String,
+        normalizedTitle: String,
+        payloadRelaxedTitle: String,
+        ordinalTitle: String
+    ): Boolean {
+        val strict = normalize(chapter.title)
+        val relaxed = relaxedTitle(chapter.title)
+        val ordinal = chapterOrdinal(chapter.title).orEmpty()
+        val payloadStrict = normalizedTitle.ifBlank { normalize(title) }
+        val payloadRelaxed = payloadRelaxedTitle.ifBlank { relaxedTitle(title) }
+        val payloadOrdinal = ordinalTitle.ifBlank { chapterOrdinal(title).orEmpty() }
+        return (strict.isNotBlank() && strict == payloadStrict) ||
+            (relaxed.isNotBlank() && relaxed == payloadRelaxed) ||
+            (ordinal.isNotBlank() && ordinal == payloadOrdinal)
+    }
+
+    private fun chineseNumberToLong(value: String): Long? {
+        if (value.isBlank()) return null
+        var result = 0L
+        var section = 0L
+        var number = 0L
+        value.forEach { char ->
+            when (char) {
+                '零', '〇' -> number = 0
+                '一' -> number = 1
+                '二', '两' -> number = 2
+                '三' -> number = 3
+                '四' -> number = 4
+                '五' -> number = 5
+                '六' -> number = 6
+                '七' -> number = 7
+                '八' -> number = 8
+                '九' -> number = 9
+                '十' -> {
+                    section += (number.takeIf { it > 0 } ?: 1) * 10
+                    number = 0
+                }
+                '百' -> {
+                    section += (number.takeIf { it > 0 } ?: 1) * 100
+                    number = 0
+                }
+                '千' -> {
+                    section += (number.takeIf { it > 0 } ?: 1) * 1000
+                    number = 0
+                }
+                '万' -> {
+                    result += (section + number).coerceAtLeast(1) * 10000
+                    section = 0
+                    number = 0
+                }
+                else -> return null
+            }
+        }
+        return result + section + number
+    }
+
+    private val chineseNumberRegex = Regex("[零〇一二两三四五六七八九十百千万]+")
+    private val ordinalRegexes = listOf(
+        Regex("(?:第)?([0-9]{1,7})(?:章|回|节|卷|集|部|篇|话)"),
+        Regex("(?:chapter|chap|volume|vol)([0-9]{1,7})"),
+        Regex("^\\D{0,8}?([0-9]{1,7})")
+    )
+}

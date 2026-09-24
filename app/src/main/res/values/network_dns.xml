@@ -1,1 +1,5 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxzdHJpbmcgbmFtZT0ibmV0d29ya19kbnNfdGl0bGUiPue9kee7nOS4jiBETlM8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0ibmV0d29ya19kbnNfc3VtbWFyeSI+RG9IIOWIhua1geOAgeWfn+WQjeinhOWImeOAgUhvc3RzIOS4jiBETlMg5rWL6YCfPC9zdHJpbmc+CjwvcmVzb3VyY2VzPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="network_dns_title">网络与 DNS</string>
+    <string name="network_dns_summary">DoH 分流、域名规则、Hosts 与 DNS 测速</string>
+</resources>

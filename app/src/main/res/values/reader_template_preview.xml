@@ -1,1 +1,10 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxzdHJpbmcgbmFtZT0icmVhZGVyX3RlbXBsYXRlX3ByZXZpZXdfdGl0bGUiPuaooeadv+mihOiniDwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJyZWFkZXJfdGVtcGxhdGVfcHJldmlld19wb3NpdGlvbiI+5b2T5YmN56ug6IqC77ya56ysICUxJGQgLyAlMiRkIOmhtTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJyZWFkZXJfdGVtcGxhdGVfcHJldmlld19sb2FkaW5nIj7mraPlnKjmjpLniYjlvZPliY3nq6DoioLigKY8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0icmVhZGVyX3RlbXBsYXRlX3ByZXZpZXdfcHJldmlvdXMiPuS4iuS4gOmhtTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJyZWFkZXJfdGVtcGxhdGVfcHJldmlld19uZXh0Ij7kuIvkuIDpobU8L3N0cmluZz4KICAgIDxzdHJpbmcgbmFtZT0icmVhZGVyX3RlbXBsYXRlX3ByZXZpZXdfY2xvc2UiPuWFs+mXrTwvc3RyaW5nPgogICAgPHN0cmluZyBuYW1lPSJyZWFkZXJfdGVtcGxhdGVfcHJldmlld19zZXNzaW9uX21pc3NpbmciPumYheivu+S8muivneW3suWkseaViO+8jOivt+mHjeaWsOaJk+W8gOato+aWh+WQjuWGjemihOiniOOAgjwvc3RyaW5nPgo8L3Jlc291cmNlcz4K
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="reader_template_preview_title">模板预览</string>
+    <string name="reader_template_preview_position">当前章节：第 %1$d / %2$d 页</string>
+    <string name="reader_template_preview_loading">正在排版当前章节…</string>
+    <string name="reader_template_preview_previous">上一页</string>
+    <string name="reader_template_preview_next">下一页</string>
+    <string name="reader_template_preview_close">关闭</string>
+    <string name="reader_template_preview_session_missing">阅读会话已失效，请重新打开正文后再预览。</string>
+</resources>

@@ -1,1 +1,26 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuYW5hbHl6ZVJ1bGUuQW5hbHl6ZVVybAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnJ1bkJsb2NraW5nCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgSHR0cFR0c1Rlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gdGVzdCgpIHsKICAgICAgICB2YWwgdXJsID0gIiIiCiAgICAgICAgICAgIGh0dHA6Ly90c24uYmFpZHUuY29tL3RleHQyYXVkaW8sewogICAgICAgICAgICAgICAgIm1ldGhvZCI6ICJQT1NUIiwKICAgICAgICAgICAgICAgICJib2R5IjogInRleD17e2phdmEuZW5jb2RlVVJJKGphdmEuZW5jb2RlVVJJKHNwZWFrVGV4dCkpfX0mc3BkPXt7KHNwZWFrU3BlZWQgKyA1KSAvIDEwICsgNH19JnBlcj00MTE0JmN1aWQ9YmFpZHVfc3BlZWNoX2RlbW8maWR4PTEmY29kPTImbGFuPXpoJmN0cD0xJnBkdD0yMjAmdm9sPTUmYXVlPTYmcGl0PTUmX3Jlc190YWdfPWF1ZGlvIgogICAgICAgICAgICB9CiAgICAgICAgIiIiLnRyaW1JbmRlbnQoKQogICAgICAgIHZhbCBhbmFseXplVXJsID0KICAgICAgICAgICAgQW5hbHl6ZVVybCh1cmwsIHNwZWFrVGV4dCA9ICLprZTnpZ4iLCBzcGVha1NwZWVkID0gQXBwQ29uZmlnLnNwZWVjaFJhdGVQbGF5ICsgNSkKICAgICAgICBydW5CbG9ja2luZyB7CiAgICAgICAgICAgIHZhbCByZXNwb25zZSA9IGFuYWx5emVVcmwuZ2V0UmVzcG9uc2VBd2FpdCgpCiAgICAgICAgICAgIHJlc3BvbnNlLmhlYWRlcnMKICAgICAgICB9CiAgICB9Cgp9
+package io.legado.app
+
+import io.legado.app.help.config.AppConfig
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import kotlinx.coroutines.runBlocking
+import org.junit.Test
+
+class HttpTtsTest {
+
+    @Test
+    fun test() {
+        val url = """
+            http://tsn.baidu.com/text2audio,{
+                "method": "POST",
+                "body": "tex={{java.encodeURI(java.encodeURI(speakText))}}&spd={{(speakSpeed + 5) / 10 + 4}}&per=4114&cuid=baidu_speech_demo&idx=1&cod=2&lan=zh&ctp=1&pdt=220&vol=5&aue=6&pit=5&_res_tag_=audio"
+            }
+        """.trimIndent()
+        val analyzeUrl =
+            AnalyzeUrl(url, speakText = "魔神", speakSpeed = AppConfig.speechRatePlay + 5)
+        runBlocking {
+            val response = analyzeUrl.getResponseAwait()
+            response.headers
+        }
+    }
+
+}

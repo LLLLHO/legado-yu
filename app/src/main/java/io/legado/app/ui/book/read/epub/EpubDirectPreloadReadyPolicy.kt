@@ -1,1 +1,18 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBvYmplY3QgRXB1YkRpcmVjdFByZWxvYWRSZWFkeVBvbGljeSB7CgogICAgZnVuIGNhbkNhY2hlKAogICAgICAgIGxvYWRDb21wbGV0ZTogQm9vbGVhbiwKICAgICAgICBydW50aW1lSW5zdGFsbGVkOiBCb29sZWFuLAogICAgICAgIHN0YWJsZTogQm9vbGVhbiwKICAgICAgICBjaHJvbWVBcHBsaWVkOiBCb29sZWFuLAogICAgICAgIG1ldHJpY3NBdmFpbGFibGU6IEJvb2xlYW4sCiAgICAgICAgcmVxdWlyZXNSZW5kZXJhYmxlQ29udGVudDogQm9vbGVhbiwKICAgICAgICBoYXNSZW5kZXJhYmxlQ29udGVudDogQm9vbGVhbiwKICAgICAgICBoYXNWaWV3cG9ydENvbnRlbnQ6IEJvb2xlYW4KICAgICk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBsb2FkQ29tcGxldGUgJiYgcnVudGltZUluc3RhbGxlZCAmJiBzdGFibGUgJiYgY2hyb21lQXBwbGllZCAmJiBtZXRyaWNzQXZhaWxhYmxlICYmCiAgICAgICAgICAgICghcmVxdWlyZXNSZW5kZXJhYmxlQ29udGVudCB8fCAoaGFzUmVuZGVyYWJsZUNvbnRlbnQgJiYgaGFzVmlld3BvcnRDb250ZW50KSkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+internal object EpubDirectPreloadReadyPolicy {
+
+    fun canCache(
+        loadComplete: Boolean,
+        runtimeInstalled: Boolean,
+        stable: Boolean,
+        chromeApplied: Boolean,
+        metricsAvailable: Boolean,
+        requiresRenderableContent: Boolean,
+        hasRenderableContent: Boolean,
+        hasViewportContent: Boolean
+    ): Boolean {
+        return loadComplete && runtimeInstalled && stable && chromeApplied && metricsAvailable &&
+            (!requiresRenderableContent || (hasRenderableContent && hasViewportContent))
+    }
+}

@@ -1,1 +1,162 @@
-WwogIHsKICAgICJrZXkiOiAiQGNzczoiLAogICAgInZhbHVlIjogIkBjc3M6IiwKICAgICJzZXJpYWxObyI6IDAKICB9LAogIHsKICAgICJrZXkiOiAiPGpzPiIsCiAgICAidmFsdWUiOiAiPGpzPjwvanM+IiwKICAgICJzZXJpYWxObyI6IDEKICB9LAogIHsKICAgICJrZXkiOiAie3t9fSIsCiAgICAidmFsdWUiOiAie3t9fSIsCiAgICAic2VyaWFsTm8iOiAyCiAgfSwKICB7CiAgICAia2V5IjogIiMjIiwKICAgICJ2YWx1ZSI6ICIjIyIsCiAgICAic2VyaWFsTm8iOiAzCiAgfSwKICB7CiAgICAia2V5IjogIiYmIiwKICAgICJ2YWx1ZSI6ICImJiIsCiAgICAic2VyaWFsTm8iOiA0CiAgfSwKICB7CiAgICAia2V5IjogIiUlIiwKICAgICJ2YWx1ZSI6ICIlJSIsCiAgICAic2VyaWFsTm8iOiA1CiAgfSwKICB7CiAgICAia2V5IjogInx8IiwKICAgICJ2YWx1ZSI6ICJ8fCIsCiAgICAic2VyaWFsTm8iOiA2CiAgfSwKICB7CiAgICAia2V5IjogIi8vIiwKICAgICJ2YWx1ZSI6ICIvLyIsCiAgICAic2VyaWFsTm8iOiA3CiAgfSwKICB7CiAgICAia2V5IjogIlxcIiwKICAgICJ2YWx1ZSI6ICJcXCIsCiAgICAic2VyaWFsTm8iOiA4CiAgfSwKICB7CiAgICAia2V5IjogIiQuIiwKICAgICJ2YWx1ZSI6ICIkLiIsCiAgICAic2VyaWFsTm8iOiA5CiAgfSwKICB7CiAgICAia2V5IjogIkAiLAogICAgInZhbHVlIjogIkAiLAogICAgInNlcmlhbE5vIjogMTAKICB9LAogIHsKICAgICJrZXkiOiAiOiIsCiAgICAidmFsdWUiOiAiOiIsCiAgICAic2VyaWFsTm8iOiAxMQogIH0sCiAgewogICAgImtleSI6ICJjbGFzcyIsCiAgICAidmFsdWUiOiAiY2xhc3MiLAogICAgInNlcmlhbE5vIjogMTIKICB9LAogIHsKICAgICJrZXkiOiAidGV4dCIsCiAgICAidmFsdWUiOiAidGV4dCIsCiAgICAic2VyaWFsTm8iOiAxMwogIH0sCiAgewogICAgImtleSI6ICJocmVmIiwKICAgICJ2YWx1ZSI6ICJocmVmIiwKICAgICJzZXJpYWxObyI6IDE0CiAgfSwKICB7CiAgICAia2V5IjogInRleHROb2RlcyIsCiAgICAidmFsdWUiOiAidGV4dE5vZGVzIiwKICAgICJzZXJpYWxObyI6IDE1CiAgfSwKICB7CiAgICAia2V5IjogIm93blRleHQiLAogICAgInZhbHVlIjogIm93blRleHQiLAogICAgInNlcmlhbE5vIjogMTYKICB9LAogIHsKICAgICJrZXkiOiAiYWxsIiwKICAgICJ2YWx1ZSI6ICJhbGwiLAogICAgInNlcmlhbE5vIjogMTcKICB9LAogIHsKICAgICJrZXkiOiAiaHRtbCIsCiAgICAidmFsdWUiOiAiaHRtbCIsCiAgICAic2VyaWFsTm8iOiAxOAogIH0sCiAgewogICAgImtleSI6ICJbIiwKICAgICJ2YWx1ZSI6ICJbIiwKICAgICJzZXJpYWxObyI6IDE5CiAgfSwKICB7CiAgICAia2V5IjogIl0iLAogICAgInZhbHVlIjogIl0iLAogICAgInNlcmlhbE5vIjogMjAKICB9LAogIHsKICAgICJrZXkiOiAiPCIsCiAgICAidmFsdWUiOiAiPCIsCiAgICAic2VyaWFsTm8iOiAyMQogIH0sCiAgewogICAgImtleSI6ICI+IiwKICAgICJ2YWx1ZSI6ICI+IiwKICAgICJzZXJpYWxObyI6IDIyCiAgfSwKICB7CiAgICAia2V5IjogIiMiLAogICAgInZhbHVlIjogIiMiLAogICAgInNlcmlhbE5vIjogMjMKICB9LAogIHsKICAgICJrZXkiOiAiISIsCiAgICAidmFsdWUiOiAiISIsCiAgICAic2VyaWFsTm8iOiAyNAogIH0sCiAgewogICAgImtleSI6ICIuIiwKICAgICJ2YWx1ZSI6ICIuIiwKICAgICJzZXJpYWxObyI6IDI1CiAgfSwKICB7CiAgICAia2V5IjogIisiLAogICAgInZhbHVlIjogIisiLAogICAgInNlcmlhbE5vIjogMjYKICB9LAogIHsKICAgICJrZXkiOiAiLSIsCiAgICAidmFsdWUiOiAiLSIsCiAgICAic2VyaWFsTm8iOiAyNwogIH0sCiAgewogICAgImtleSI6ICIqIiwKICAgICJ2YWx1ZSI6ICIqIiwKICAgICJzZXJpYWxObyI6IDI4CiAgfSwKICB7CiAgICAia2V5IjogIi8iLAogICAgInZhbHVlIjogIi8iLAogICAgInNlcmlhbE5vIjogMjkKICB9LAogIHsKICAgICJrZXkiOiAiPSIsCiAgICAidmFsdWUiOiAiPSIsCiAgICAic2VyaWFsTm8iOiAzMAogIH0sCiAgewogICAgImtleSI6ICJ1c2VXZWJWaWV3IiwKICAgICJ2YWx1ZSI6ICIse1wid2ViVmlld1wiOiB0cnVlfSIsCiAgICAic2VyaWFsTm8iOiAzMQogIH0KXQ==
+[
+  {
+    "key": "@css:",
+    "value": "@css:",
+    "serialNo": 0
+  },
+  {
+    "key": "<js>",
+    "value": "<js></js>",
+    "serialNo": 1
+  },
+  {
+    "key": "{{}}",
+    "value": "{{}}",
+    "serialNo": 2
+  },
+  {
+    "key": "##",
+    "value": "##",
+    "serialNo": 3
+  },
+  {
+    "key": "&&",
+    "value": "&&",
+    "serialNo": 4
+  },
+  {
+    "key": "%%",
+    "value": "%%",
+    "serialNo": 5
+  },
+  {
+    "key": "||",
+    "value": "||",
+    "serialNo": 6
+  },
+  {
+    "key": "//",
+    "value": "//",
+    "serialNo": 7
+  },
+  {
+    "key": "\\",
+    "value": "\\",
+    "serialNo": 8
+  },
+  {
+    "key": "$.",
+    "value": "$.",
+    "serialNo": 9
+  },
+  {
+    "key": "@",
+    "value": "@",
+    "serialNo": 10
+  },
+  {
+    "key": ":",
+    "value": ":",
+    "serialNo": 11
+  },
+  {
+    "key": "class",
+    "value": "class",
+    "serialNo": 12
+  },
+  {
+    "key": "text",
+    "value": "text",
+    "serialNo": 13
+  },
+  {
+    "key": "href",
+    "value": "href",
+    "serialNo": 14
+  },
+  {
+    "key": "textNodes",
+    "value": "textNodes",
+    "serialNo": 15
+  },
+  {
+    "key": "ownText",
+    "value": "ownText",
+    "serialNo": 16
+  },
+  {
+    "key": "all",
+    "value": "all",
+    "serialNo": 17
+  },
+  {
+    "key": "html",
+    "value": "html",
+    "serialNo": 18
+  },
+  {
+    "key": "[",
+    "value": "[",
+    "serialNo": 19
+  },
+  {
+    "key": "]",
+    "value": "]",
+    "serialNo": 20
+  },
+  {
+    "key": "<",
+    "value": "<",
+    "serialNo": 21
+  },
+  {
+    "key": ">",
+    "value": ">",
+    "serialNo": 22
+  },
+  {
+    "key": "#",
+    "value": "#",
+    "serialNo": 23
+  },
+  {
+    "key": "!",
+    "value": "!",
+    "serialNo": 24
+  },
+  {
+    "key": ".",
+    "value": ".",
+    "serialNo": 25
+  },
+  {
+    "key": "+",
+    "value": "+",
+    "serialNo": 26
+  },
+  {
+    "key": "-",
+    "value": "-",
+    "serialNo": 27
+  },
+  {
+    "key": "*",
+    "value": "*",
+    "serialNo": 28
+  },
+  {
+    "key": "/",
+    "value": "/",
+    "serialNo": 29
+  },
+  {
+    "key": "=",
+    "value": "=",
+    "serialNo": 30
+  },
+  {
+    "key": "useWebView",
+    "value": ",{\"webView\": true}",
+    "serialNo": 31
+  }
+]

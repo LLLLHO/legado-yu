@@ -1,1 +1,58 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vawoKaW50ZXJuYWwgZGF0YSBjbGFzcyBFcHViQm94RG9jdW1lbnQoCiAgICB2YWwgaHJlZjogU3RyaW5nLAogICAgdmFsIHRpdGxlOiBTdHJpbmc/LAogICAgdmFsIHJvb3Q6IEVwdWJCbG9ja05vZGUKKQoKaW50ZXJuYWwgc2VhbGVkIGNsYXNzIEVwdWJCb3hOb2RlIHsKICAgIGFic3RyYWN0IHZhbCBzdHlsZTogRXB1YkNvbXB1dGVkU3R5bGUKICAgIGFic3RyYWN0IHZhbCBzb3VyY2VQYXRoOiBTdHJpbmcKfQoKaW50ZXJuYWwgZGF0YSBjbGFzcyBFcHViQmxvY2tOb2RlKAogICAgdmFsIHRhZ05hbWU6IFN0cmluZywKICAgIHZhbCBhdHRyaWJ1dGVzOiBNYXA8U3RyaW5nLCBTdHJpbmc+LAogICAgb3ZlcnJpZGUgdmFsIHN0eWxlOiBFcHViQ29tcHV0ZWRTdHlsZSwKICAgIHZhbCBjaGlsZHJlbjogTGlzdDxFcHViQm94Tm9kZT4sCiAgICBvdmVycmlkZSB2YWwgc291cmNlUGF0aDogU3RyaW5nCikgOiBFcHViQm94Tm9kZSgpCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJJbmxpbmVOb2RlKAogICAgdmFsIHRhZ05hbWU6IFN0cmluZywKICAgIHZhbCBhdHRyaWJ1dGVzOiBNYXA8U3RyaW5nLCBTdHJpbmc+LAogICAgb3ZlcnJpZGUgdmFsIHN0eWxlOiBFcHViQ29tcHV0ZWRTdHlsZSwKICAgIHZhbCBjaGlsZHJlbjogTGlzdDxFcHViQm94Tm9kZT4sCiAgICBvdmVycmlkZSB2YWwgc291cmNlUGF0aDogU3RyaW5nCikgOiBFcHViQm94Tm9kZSgpCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJUZXh0Tm9kZSgKICAgIHZhbCB0ZXh0OiBTdHJpbmcsCiAgICBvdmVycmlkZSB2YWwgc3R5bGU6IEVwdWJDb21wdXRlZFN0eWxlLAogICAgb3ZlcnJpZGUgdmFsIHNvdXJjZVBhdGg6IFN0cmluZwopIDogRXB1YkJveE5vZGUoKQoKaW50ZXJuYWwgZGF0YSBjbGFzcyBFcHViSW1hZ2VOb2RlKAogICAgdmFsIHNyYzogU3RyaW5nLAogICAgdmFsIGF0dHJpYnV0ZXM6IE1hcDxTdHJpbmcsIFN0cmluZz4sCiAgICBvdmVycmlkZSB2YWwgc3R5bGU6IEVwdWJDb21wdXRlZFN0eWxlLAogICAgdmFsIGlzQmFja2dyb3VuZDogQm9vbGVhbiwKICAgIG92ZXJyaWRlIHZhbCBzb3VyY2VQYXRoOiBTdHJpbmcKKSA6IEVwdWJCb3hOb2RlKCkKCmludGVybmFsIGRhdGEgY2xhc3MgRXB1YkJyZWFrTm9kZSgKICAgIG92ZXJyaWRlIHZhbCBzdHlsZTogRXB1YkNvbXB1dGVkU3R5bGUsCiAgICBvdmVycmlkZSB2YWwgc291cmNlUGF0aDogU3RyaW5nCikgOiBFcHViQm94Tm9kZSgpCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJSdWxlTm9kZSgKICAgIG92ZXJyaWRlIHZhbCBzdHlsZTogRXB1YkNvbXB1dGVkU3R5bGUsCiAgICBvdmVycmlkZSB2YWwgc291cmNlUGF0aDogU3RyaW5nCikgOiBFcHViQm94Tm9kZSgpCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJQYWdlQ29sb3JOb2RlKAogICAgdmFsIGNvbG9yVmFsdWU6IFN0cmluZywKICAgIG92ZXJyaWRlIHZhbCBzdHlsZTogRXB1YkNvbXB1dGVkU3R5bGUsCiAgICBvdmVycmlkZSB2YWwgc291cmNlUGF0aDogU3RyaW5nCikgOiBFcHViQm94Tm9kZSgpCg==
+package io.legado.app.model.localBook
+
+internal data class EpubBoxDocument(
+    val href: String,
+    val title: String?,
+    val root: EpubBlockNode
+)
+
+internal sealed class EpubBoxNode {
+    abstract val style: EpubComputedStyle
+    abstract val sourcePath: String
+}
+
+internal data class EpubBlockNode(
+    val tagName: String,
+    val attributes: Map<String, String>,
+    override val style: EpubComputedStyle,
+    val children: List<EpubBoxNode>,
+    override val sourcePath: String
+) : EpubBoxNode()
+
+internal data class EpubInlineNode(
+    val tagName: String,
+    val attributes: Map<String, String>,
+    override val style: EpubComputedStyle,
+    val children: List<EpubBoxNode>,
+    override val sourcePath: String
+) : EpubBoxNode()
+
+internal data class EpubTextNode(
+    val text: String,
+    override val style: EpubComputedStyle,
+    override val sourcePath: String
+) : EpubBoxNode()
+
+internal data class EpubImageNode(
+    val src: String,
+    val attributes: Map<String, String>,
+    override val style: EpubComputedStyle,
+    val isBackground: Boolean,
+    override val sourcePath: String
+) : EpubBoxNode()
+
+internal data class EpubBreakNode(
+    override val style: EpubComputedStyle,
+    override val sourcePath: String
+) : EpubBoxNode()
+
+internal data class EpubRuleNode(
+    override val style: EpubComputedStyle,
+    override val sourcePath: String
+) : EpubBoxNode()
+
+internal data class EpubPageColorNode(
+    val colorValue: String,
+    override val style: EpubComputedStyle,
+    override val sourcePath: String
+) : EpubBoxNode()

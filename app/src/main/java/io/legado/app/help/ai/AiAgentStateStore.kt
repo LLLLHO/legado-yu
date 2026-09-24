@@ -1,1 +1,222 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5BaUFnZW50Sm9iCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQWlBZ2VudFNlc3Npb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5BaUFnZW50VHJhY2UKaW1wb3J0IG9yZy5qc29uLkpTT05PYmplY3QKaW1wb3J0IGphdmEudXRpbC5VVUlECgpvYmplY3QgQWlBZ2VudFN0YXRlU3RvcmUgewoKICAgIHByaXZhdGUgY29uc3QgdmFsIERFRkFVTFRfTEVBU0VfTUlMTElTID0gMTAgKiA2MCAqIDEwMDBMCgogICAgZGF0YSBjbGFzcyBSdW4oCiAgICAgICAgdmFsIHNlc3Npb25JZDogU3RyaW5nLAogICAgICAgIHZhbCBqb2JJZDogU3RyaW5nLAogICAgICAgIHZhbCBzY29wZTogU3RyaW5nLAogICAgICAgIHZhbCB0eXBlOiBTdHJpbmcKICAgICkKCiAgICBmdW4gc3RhcnRSdW4oCiAgICAgICAgc2Vzc2lvbklkOiBTdHJpbmcgPSBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpLAogICAgICAgIHNjb3BlOiBTdHJpbmcsCiAgICAgICAgdHlwZTogU3RyaW5nLAogICAgICAgIGN1cnJlbnRHb2FsOiBTdHJpbmcgPSAiIiwKICAgICAgICBjdXJyZW50VGFzazogU3RyaW5nID0gIiIsCiAgICAgICAgaW5wdXRKc29uOiBTdHJpbmcgPSAiIgogICAgKTogUnVuIHsKICAgICAgICBtYXJrRXhwaXJlZFJ1bm5pbmdKb2JzKCkKICAgICAgICB2YWwgbm93ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICB2YWwgam9iSWQgPSBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpCiAgICAgICAgYXBwRGIuYWlBZ2VudERhby51cHNlcnRTZXNzaW9uKAogICAgICAgICAgICBBaUFnZW50U2Vzc2lvbigKICAgICAgICAgICAgICAgIHNlc3Npb25JZCA9IHNlc3Npb25JZCwKICAgICAgICAgICAgICAgIHNjb3BlID0gc2NvcGUsCiAgICAgICAgICAgICAgICBzdGF0dXMgPSBBaUFnZW50U2Vzc2lvbi5TVEFUVVNfUlVOTklORywKICAgICAgICAgICAgICAgIGN1cnJlbnRHb2FsID0gY3VycmVudEdvYWwudGFrZSgyXzAwMCksCiAgICAgICAgICAgICAgICBjdXJyZW50VGFzayA9IGN1cnJlbnRUYXNrLnRha2UoMl8wMDApLAogICAgICAgICAgICAgICAgY3VycmVudFN0ZXAgPSAic3RhcnQiLAogICAgICAgICAgICAgICAgY3JlYXRlZEF0ID0gYXBwRGIuYWlBZ2VudERhby5zZXNzaW9uKHNlc3Npb25JZCk/LmNyZWF0ZWRBdCA/OiBub3csCiAgICAgICAgICAgICAgICB1cGRhdGVkQXQgPSBub3cKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICBhcHBEYi5haUFnZW50RGFvLnVwc2VydEpvYigKICAgICAgICAgICAgQWlBZ2VudEpvYigKICAgICAgICAgICAgICAgIGpvYklkID0gam9iSWQsCiAgICAgICAgICAgICAgICBzZXNzaW9uSWQgPSBzZXNzaW9uSWQsCiAgICAgICAgICAgICAgICB0eXBlID0gdHlwZSwKICAgICAgICAgICAgICAgIHN0YXR1cyA9IEFpQWdlbnRKb2IuU1RBVFVTX1JVTk5JTkcsCiAgICAgICAgICAgICAgICBpbnB1dEpzb24gPSBpbnB1dEpzb24udGFrZSgxNl8wMDApLAogICAgICAgICAgICAgICAgbGVhc2VVbnRpbCA9IG5vdyArIERFRkFVTFRfTEVBU0VfTUlMTElTLAogICAgICAgICAgICAgICAgY3JlYXRlZEF0ID0gbm93LAogICAgICAgICAgICAgICAgdXBkYXRlZEF0ID0gbm93CiAgICAgICAgICAgICkKICAgICAgICApCiAgICAgICAgdmFsIHJ1biA9IFJ1bihzZXNzaW9uSWQsIGpvYklkLCBzY29wZSwgdHlwZSkKICAgICAgICB0cmFjZShydW4sIEFpQWdlbnRUcmFjZS5FVkVOVF9TVEFUVVMsIEpTT05PYmplY3QoKS5wdXQoInN0YWdlIiwgInN0YXJ0IikpCiAgICAgICAgcmV0dXJuIHJ1bgogICAgfQoKICAgIGZ1biB0cmFjZSgKICAgICAgICBydW46IFJ1bj8sCiAgICAgICAgZXZlbnRUeXBlOiBTdHJpbmcsCiAgICAgICAgcGF5bG9hZDogSlNPTk9iamVjdCwKICAgICAgICByb3VuZDogSW50ID0gMCwKICAgICAgICBzdWNjZXNzOiBCb29sZWFuID0gdHJ1ZSwKICAgICAgICB1c2FnZTogQWlVc2FnZVN0YXRzPyA9IG51bGwsCiAgICAgICAgY2hlY2twb2ludFBheWxvYWQ6IEpTT05PYmplY3Q/ID0gbnVsbAogICAgKSB7CiAgICAgICAgaWYgKHJ1biA9PSBudWxsKSByZXR1cm4KICAgICAgICB2YWwgbm93ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICBhcHBEYi5haUFnZW50RGFvLmluc2VydFRyYWNlKAogICAgICAgICAgICBBaUFnZW50VHJhY2UoCiAgICAgICAgICAgICAgICBzZXNzaW9uSWQgPSBydW4uc2Vzc2lvbklkLAogICAgICAgICAgICAgICAgam9iSWQgPSBydW4uam9iSWQsCiAgICAgICAgICAgICAgICByb3VuZCA9IHJvdW5kLAogICAgICAgICAgICAgICAgZXZlbnRUeXBlID0gZXZlbnRUeXBlLAogICAgICAgICAgICAgICAgcGF5bG9hZEpzb24gPSBwYXlsb2FkLnRvU3RyaW5nKCkudGFrZSgxNl8wMDApLAogICAgICAgICAgICAgICAgdXNhZ2VKc29uID0gdXNhZ2U/LnRvSnNvbigpPy50b1N0cmluZygpLm9yRW1wdHkoKSwKICAgICAgICAgICAgICAgIHN1Y2Nlc3MgPSBzdWNjZXNzLAogICAgICAgICAgICAgICAgY3JlYXRlZEF0ID0gbm93CiAgICAgICAgICAgICkKICAgICAgICApCiAgICAgICAgdmFsIGNoZWNrcG9pbnQgPSBidWlsZENoZWNrcG9pbnQoCiAgICAgICAgICAgIGV2ZW50VHlwZSA9IGV2ZW50VHlwZSwKICAgICAgICAgICAgcGF5bG9hZCA9IHBheWxvYWQsCiAgICAgICAgICAgIHJvdW5kID0gcm91bmQsCiAgICAgICAgICAgIHN1Y2Nlc3MgPSBzdWNjZXNzLAogICAgICAgICAgICB1cGRhdGVkQXQgPSBub3csCiAgICAgICAgICAgIGNoZWNrcG9pbnRQYXlsb2FkID0gY2hlY2twb2ludFBheWxvYWQKICAgICAgICApCiAgICAgICAgYXBwRGIuYWlBZ2VudERhby51cGRhdGVKb2JDaGVja3BvaW50KAogICAgICAgICAgICBqb2JJZCA9IHJ1bi5qb2JJZCwKICAgICAgICAgICAgc3RhdHVzID0gQWlBZ2VudEpvYi5TVEFUVVNfUlVOTklORywKICAgICAgICAgICAgY2hlY2twb2ludEpzb24gPSBjaGVja3BvaW50LnRvU3RyaW5nKCksCiAgICAgICAgICAgIGxlYXNlVW50aWwgPSBub3cgKyBERUZBVUxUX0xFQVNFX01JTExJUywKICAgICAgICAgICAgdXBkYXRlZEF0ID0gbm93CiAgICAgICAgKQogICAgfQoKICAgIGZ1biBtYXJrV2FpdGluZ1Jlc3VtZSgKICAgICAgICBydW46IFJ1bj8sCiAgICAgICAgcmVhc29uOiBTdHJpbmcsCiAgICAgICAgZGVsYXlNaWxsaXM6IExvbmcgPSA1XzAwMEwKICAgICkgewogICAgICAgIGlmIChydW4gPT0gbnVsbCkgcmV0dXJuCiAgICAgICAgdmFsIG5vdyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgdmFsIG5leHRSdW5BdCA9IG5vdyArIGRlbGF5TWlsbGlzLmNvZXJjZUF0TGVhc3QoMEwpCiAgICAgICAgYXBwRGIuYWlBZ2VudERhby5tYXJrSm9iV2FpdGluZ1Jlc3VtZSgKICAgICAgICAgICAgam9iSWQgPSBydW4uam9iSWQsCiAgICAgICAgICAgIGVycm9yID0gcmVhc29uLnRha2UoNF8wMDApLAogICAgICAgICAgICBuZXh0UnVuQXQgPSBuZXh0UnVuQXQsCiAgICAgICAgICAgIHVwZGF0ZWRBdCA9IG5vdwogICAgICAgICkKICAgICAgICBhcHBEYi5haUFnZW50RGFvLnVwZGF0ZVNlc3Npb25TdGF0dXMoCiAgICAgICAgICAgIHNlc3Npb25JZCA9IHJ1bi5zZXNzaW9uSWQsCiAgICAgICAgICAgIHN0YXR1cyA9IEFpQWdlbnRTZXNzaW9uLlNUQVRVU19XQUlUSU5HX1JFU1VNRSwKICAgICAgICAgICAgZXJyb3IgPSByZWFzb24udGFrZSg0XzAwMCksCiAgICAgICAgICAgIHVwZGF0ZWRBdCA9IG5vdwogICAgICAgICkKICAgIH0KCiAgICBmdW4gZmluaXNoKHJ1bjogUnVuPywgc3VjY2VzczogQm9vbGVhbiwgb3V0cHV0SnNvbjogU3RyaW5nID0gIiIsIGVycm9yOiBTdHJpbmcgPSAiIikgewogICAgICAgIGlmIChydW4gPT0gbnVsbCkgcmV0dXJuCiAgICAgICAgdmFsIHN0YXR1cyA9IGlmIChzdWNjZXNzKSBBaUFnZW50Sm9iLlNUQVRVU19ET05FIGVsc2UgQWlBZ2VudEpvYi5TVEFUVVNfRkFJTEVECiAgICAgICAgdmFsIHNlc3Npb25TdGF0dXMgPSBpZiAoc3VjY2VzcykgQWlBZ2VudFNlc3Npb24uU1RBVFVTX0RPTkUgZWxzZSBBaUFnZW50U2Vzc2lvbi5TVEFUVVNfRkFJTEVECiAgICAgICAgdmFsIG5vdyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgdHJhY2UoCiAgICAgICAgICAgIHJ1biA9IHJ1biwKICAgICAgICAgICAgZXZlbnRUeXBlID0gaWYgKHN1Y2Nlc3MpIEFpQWdlbnRUcmFjZS5FVkVOVF9TVEFUVVMgZWxzZSBBaUFnZW50VHJhY2UuRVZFTlRfRVJST1IsCiAgICAgICAgICAgIHBheWxvYWQgPSBKU09OT2JqZWN0KCkKICAgICAgICAgICAgICAgIC5wdXQoInN0YWdlIiwgaWYgKHN1Y2Nlc3MpICJmaW5pc2giIGVsc2UgImZhaWxlZCIpCiAgICAgICAgICAgICAgICAucHV0KCJlcnJvciIsIGVycm9yLnRha2UoNF8wMDApKSwKICAgICAgICAgICAgc3VjY2VzcyA9IHN1Y2Nlc3MKICAgICAgICApCiAgICAgICAgYXBwRGIuYWlBZ2VudERhby5maW5pc2hKb2IoCiAgICAgICAgICAgIGpvYklkID0gcnVuLmpvYklkLAogICAgICAgICAgICBzdGF0dXMgPSBzdGF0dXMsCiAgICAgICAgICAgIGVycm9yID0gZXJyb3IudGFrZSg0XzAwMCksCiAgICAgICAgICAgIG91dHB1dEpzb24gPSBvdXRwdXRKc29uLnRha2UoMTZfMDAwKSwKICAgICAgICAgICAgdXBkYXRlZEF0ID0gbm93CiAgICAgICAgKQogICAgICAgIGFwcERiLmFpQWdlbnREYW8udXBkYXRlU2Vzc2lvblN0YXR1cygKICAgICAgICAgICAgc2Vzc2lvbklkID0gcnVuLnNlc3Npb25JZCwKICAgICAgICAgICAgc3RhdHVzID0gc2Vzc2lvblN0YXR1cywKICAgICAgICAgICAgZXJyb3IgPSBlcnJvci50YWtlKDRfMDAwKSwKICAgICAgICAgICAgdXBkYXRlZEF0ID0gbm93CiAgICAgICAgKQogICAgfQoKICAgIGZ1biBjYW5jZWwocnVuOiBSdW4/LCByZWFzb246IFN0cmluZyA9ICIiKSB7CiAgICAgICAgaWYgKHJ1biA9PSBudWxsKSByZXR1cm4KICAgICAgICB2YWwgbm93ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICBhcHBEYi5haUFnZW50RGFvLmZpbmlzaEpvYigKICAgICAgICAgICAgam9iSWQgPSBydW4uam9iSWQsCiAgICAgICAgICAgIHN0YXR1cyA9IEFpQWdlbnRKb2IuU1RBVFVTX0NBTkNFTExFRCwKICAgICAgICAgICAgZXJyb3IgPSByZWFzb24udGFrZSg0XzAwMCksCiAgICAgICAgICAgIHVwZGF0ZWRBdCA9IG5vdwogICAgICAgICkKICAgICAgICBhcHBEYi5haUFnZW50RGFvLnVwZGF0ZVNlc3Npb25TdGF0dXMoCiAgICAgICAgICAgIHNlc3Npb25JZCA9IHJ1bi5zZXNzaW9uSWQsCiAgICAgICAgICAgIHN0YXR1cyA9IEFpQWdlbnRTZXNzaW9uLlNUQVRVU19DQU5DRUxMRUQsCiAgICAgICAgICAgIGVycm9yID0gcmVhc29uLnRha2UoNF8wMDApLAogICAgICAgICAgICB1cGRhdGVkQXQgPSBub3cKICAgICAgICApCiAgICB9CgogICAgZnVuIGFjdGl2ZUpvYnMoKTogTGlzdDxBaUFnZW50Sm9iPiB7CiAgICAgICAgbWFya0V4cGlyZWRSdW5uaW5nSm9icygpCiAgICAgICAgcmV0dXJuIGFwcERiLmFpQWdlbnREYW8uYWN0aXZlSm9icygpCiAgICB9CgogICAgZnVuIG1hcmtFeHBpcmVkUnVubmluZ0pvYnMobm93OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkpIHsKICAgICAgICBhcHBEYi5haUFnZW50RGFvLmV4cGlyZWRSdW5uaW5nSm9icyhub3cpLmZvckVhY2ggeyBqb2IgLT4KICAgICAgICAgICAgdmFsIHJlYXNvbiA9ICLku7vliqHooqvns7vnu5/kuK3mlq3vvIznrYnlvoXmgaLlpI0iCiAgICAgICAgICAgIGFwcERiLmFpQWdlbnREYW8ubWFya0pvYldhaXRpbmdSZXN1bWUoCiAgICAgICAgICAgICAgICBqb2JJZCA9IGpvYi5qb2JJZCwKICAgICAgICAgICAgICAgIGVycm9yID0gcmVhc29uLAogICAgICAgICAgICAgICAgbmV4dFJ1bkF0ID0gbm93ICsgNV8wMDBMLAogICAgICAgICAgICAgICAgdXBkYXRlZEF0ID0gbm93CiAgICAgICAgICAgICkKICAgICAgICAgICAgYXBwRGIuYWlBZ2VudERhby51cGRhdGVTZXNzaW9uU3RhdHVzKAogICAgICAgICAgICAgICAgc2Vzc2lvbklkID0gam9iLnNlc3Npb25JZCwKICAgICAgICAgICAgICAgIHN0YXR1cyA9IEFpQWdlbnRTZXNzaW9uLlNUQVRVU19XQUlUSU5HX1JFU1VNRSwKICAgICAgICAgICAgICAgIGVycm9yID0gcmVhc29uLAogICAgICAgICAgICAgICAgdXBkYXRlZEF0ID0gbm93CiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYnVpbGRDaGVja3BvaW50KAogICAgICAgIGV2ZW50VHlwZTogU3RyaW5nLAogICAgICAgIHBheWxvYWQ6IEpTT05PYmplY3QsCiAgICAgICAgcm91bmQ6IEludCwKICAgICAgICBzdWNjZXNzOiBCb29sZWFuLAogICAgICAgIHVwZGF0ZWRBdDogTG9uZywKICAgICAgICBjaGVja3BvaW50UGF5bG9hZDogSlNPTk9iamVjdD8KICAgICk6IEpTT05PYmplY3QgewogICAgICAgIHZhbCBjaGVja3BvaW50ID0gY2hlY2twb2ludFBheWxvYWQ/LmxldCB7CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgSlNPTk9iamVjdChpdC50b1N0cmluZygpKSB9LmdldE9yTnVsbCgpCiAgICAgICAgfSA/OiBKU09OT2JqZWN0KCkKICAgICAgICBjaGVja3BvaW50LnB1dCgiZXZlbnRUeXBlIiwgZXZlbnRUeXBlKQogICAgICAgIGNoZWNrcG9pbnQucHV0KCJyb3VuZCIsIGNoZWNrcG9pbnQub3B0SW50KCJyb3VuZCIsIHJvdW5kKSkKICAgICAgICBpZiAoIWNoZWNrcG9pbnQuaGFzKCJzdGFnZSIpKSB7CiAgICAgICAgICAgIGNoZWNrcG9pbnQucHV0KCJzdGFnZSIsIHBheWxvYWQub3B0U3RyaW5nKCJzdGFnZSIpKQogICAgICAgIH0KICAgICAgICBpZiAoIWNoZWNrcG9pbnQuaGFzKCJ0b29sTmFtZSIpKSB7CiAgICAgICAgICAgIGNoZWNrcG9pbnQucHV0KCJ0b29sTmFtZSIsIHBheWxvYWQub3B0U3RyaW5nKCJuYW1lIikpCiAgICAgICAgfQogICAgICAgIGNoZWNrcG9pbnQucHV0KCJzdWNjZXNzIiwgc3VjY2VzcykKICAgICAgICBjaGVja3BvaW50LnB1dCgidXBkYXRlZEF0IiwgdXBkYXRlZEF0KQogICAgICAgIHJldHVybiBjaGVja3BvaW50CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gQWlVc2FnZVN0YXRzLnRvSnNvbigpOiBKU09OT2JqZWN0IHsKICAgICAgICByZXR1cm4gSlNPTk9iamVjdCgpCiAgICAgICAgICAgIC5wdXQoImlucHV0VG9rZW5zIiwgaW5wdXRUb2tlbnMpCiAgICAgICAgICAgIC5wdXQoImNhY2hlZElucHV0VG9rZW5zIiwgY2FjaGVkSW5wdXRUb2tlbnMpCiAgICAgICAgICAgIC5wdXQoIm91dHB1dFRva2VucyIsIG91dHB1dFRva2VucykKICAgICAgICAgICAgLnB1dCgidG90YWxUb2tlbnMiLCB0b3RhbFRva2VucykKICAgIH0KfQo=
+package io.legado.app.help.ai
+
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.AiAgentJob
+import io.legado.app.data.entities.AiAgentSession
+import io.legado.app.data.entities.AiAgentTrace
+import org.json.JSONObject
+import java.util.UUID
+
+object AiAgentStateStore {
+
+    private const val DEFAULT_LEASE_MILLIS = 10 * 60 * 1000L
+
+    data class Run(
+        val sessionId: String,
+        val jobId: String,
+        val scope: String,
+        val type: String
+    )
+
+    fun startRun(
+        sessionId: String = UUID.randomUUID().toString(),
+        scope: String,
+        type: String,
+        currentGoal: String = "",
+        currentTask: String = "",
+        inputJson: String = ""
+    ): Run {
+        markExpiredRunningJobs()
+        val now = System.currentTimeMillis()
+        val jobId = UUID.randomUUID().toString()
+        appDb.aiAgentDao.upsertSession(
+            AiAgentSession(
+                sessionId = sessionId,
+                scope = scope,
+                status = AiAgentSession.STATUS_RUNNING,
+                currentGoal = currentGoal.take(2_000),
+                currentTask = currentTask.take(2_000),
+                currentStep = "start",
+                createdAt = appDb.aiAgentDao.session(sessionId)?.createdAt ?: now,
+                updatedAt = now
+            )
+        )
+        appDb.aiAgentDao.upsertJob(
+            AiAgentJob(
+                jobId = jobId,
+                sessionId = sessionId,
+                type = type,
+                status = AiAgentJob.STATUS_RUNNING,
+                inputJson = inputJson.take(16_000),
+                leaseUntil = now + DEFAULT_LEASE_MILLIS,
+                createdAt = now,
+                updatedAt = now
+            )
+        )
+        val run = Run(sessionId, jobId, scope, type)
+        trace(run, AiAgentTrace.EVENT_STATUS, JSONObject().put("stage", "start"))
+        return run
+    }
+
+    fun trace(
+        run: Run?,
+        eventType: String,
+        payload: JSONObject,
+        round: Int = 0,
+        success: Boolean = true,
+        usage: AiUsageStats? = null,
+        checkpointPayload: JSONObject? = null
+    ) {
+        if (run == null) return
+        val now = System.currentTimeMillis()
+        appDb.aiAgentDao.insertTrace(
+            AiAgentTrace(
+                sessionId = run.sessionId,
+                jobId = run.jobId,
+                round = round,
+                eventType = eventType,
+                payloadJson = payload.toString().take(16_000),
+                usageJson = usage?.toJson()?.toString().orEmpty(),
+                success = success,
+                createdAt = now
+            )
+        )
+        val checkpoint = buildCheckpoint(
+            eventType = eventType,
+            payload = payload,
+            round = round,
+            success = success,
+            updatedAt = now,
+            checkpointPayload = checkpointPayload
+        )
+        appDb.aiAgentDao.updateJobCheckpoint(
+            jobId = run.jobId,
+            status = AiAgentJob.STATUS_RUNNING,
+            checkpointJson = checkpoint.toString(),
+            leaseUntil = now + DEFAULT_LEASE_MILLIS,
+            updatedAt = now
+        )
+    }
+
+    fun markWaitingResume(
+        run: Run?,
+        reason: String,
+        delayMillis: Long = 5_000L
+    ) {
+        if (run == null) return
+        val now = System.currentTimeMillis()
+        val nextRunAt = now + delayMillis.coerceAtLeast(0L)
+        appDb.aiAgentDao.markJobWaitingResume(
+            jobId = run.jobId,
+            error = reason.take(4_000),
+            nextRunAt = nextRunAt,
+            updatedAt = now
+        )
+        appDb.aiAgentDao.updateSessionStatus(
+            sessionId = run.sessionId,
+            status = AiAgentSession.STATUS_WAITING_RESUME,
+            error = reason.take(4_000),
+            updatedAt = now
+        )
+    }
+
+    fun finish(run: Run?, success: Boolean, outputJson: String = "", error: String = "") {
+        if (run == null) return
+        val status = if (success) AiAgentJob.STATUS_DONE else AiAgentJob.STATUS_FAILED
+        val sessionStatus = if (success) AiAgentSession.STATUS_DONE else AiAgentSession.STATUS_FAILED
+        val now = System.currentTimeMillis()
+        trace(
+            run = run,
+            eventType = if (success) AiAgentTrace.EVENT_STATUS else AiAgentTrace.EVENT_ERROR,
+            payload = JSONObject()
+                .put("stage", if (success) "finish" else "failed")
+                .put("error", error.take(4_000)),
+            success = success
+        )
+        appDb.aiAgentDao.finishJob(
+            jobId = run.jobId,
+            status = status,
+            error = error.take(4_000),
+            outputJson = outputJson.take(16_000),
+            updatedAt = now
+        )
+        appDb.aiAgentDao.updateSessionStatus(
+            sessionId = run.sessionId,
+            status = sessionStatus,
+            error = error.take(4_000),
+            updatedAt = now
+        )
+    }
+
+    fun cancel(run: Run?, reason: String = "") {
+        if (run == null) return
+        val now = System.currentTimeMillis()
+        appDb.aiAgentDao.finishJob(
+            jobId = run.jobId,
+            status = AiAgentJob.STATUS_CANCELLED,
+            error = reason.take(4_000),
+            updatedAt = now
+        )
+        appDb.aiAgentDao.updateSessionStatus(
+            sessionId = run.sessionId,
+            status = AiAgentSession.STATUS_CANCELLED,
+            error = reason.take(4_000),
+            updatedAt = now
+        )
+    }
+
+    fun activeJobs(): List<AiAgentJob> {
+        markExpiredRunningJobs()
+        return appDb.aiAgentDao.activeJobs()
+    }
+
+    fun markExpiredRunningJobs(now: Long = System.currentTimeMillis()) {
+        appDb.aiAgentDao.expiredRunningJobs(now).forEach { job ->
+            val reason = "任务被系统中断，等待恢复"
+            appDb.aiAgentDao.markJobWaitingResume(
+                jobId = job.jobId,
+                error = reason,
+                nextRunAt = now + 5_000L,
+                updatedAt = now
+            )
+            appDb.aiAgentDao.updateSessionStatus(
+                sessionId = job.sessionId,
+                status = AiAgentSession.STATUS_WAITING_RESUME,
+                error = reason,
+                updatedAt = now
+            )
+        }
+    }
+
+    private fun buildCheckpoint(
+        eventType: String,
+        payload: JSONObject,
+        round: Int,
+        success: Boolean,
+        updatedAt: Long,
+        checkpointPayload: JSONObject?
+    ): JSONObject {
+        val checkpoint = checkpointPayload?.let {
+            runCatching { JSONObject(it.toString()) }.getOrNull()
+        } ?: JSONObject()
+        checkpoint.put("eventType", eventType)
+        checkpoint.put("round", checkpoint.optInt("round", round))
+        if (!checkpoint.has("stage")) {
+            checkpoint.put("stage", payload.optString("stage"))
+        }
+        if (!checkpoint.has("toolName")) {
+            checkpoint.put("toolName", payload.optString("name"))
+        }
+        checkpoint.put("success", success)
+        checkpoint.put("updatedAt", updatedAt)
+        return checkpoint
+    }
+
+    private fun AiUsageStats.toJson(): JSONObject {
+        return JSONObject()
+            .put("inputTokens", inputTokens)
+            .put("cachedInputTokens", cachedInputTokens)
+            .put("outputTokens", outputTokens)
+            .put("totalTokens", totalTokens)
+    }
+}

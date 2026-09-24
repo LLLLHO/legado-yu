@@ -1,1 +1,11 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZXB1YjsKCmltcG9ydCBqYXZhLmlvLk91dHB1dFN0cmVhbTsKCmltcG9ydCBtZS5hZzJzLmVwdWJsaWIuZG9tYWluLlJlc291cmNlOwoKQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCnB1YmxpYyBpbnRlcmZhY2UgSHRtbFByb2Nlc3NvciB7CgogICAgdm9pZCBwcm9jZXNzSHRtbFJlc291cmNlKFJlc291cmNlIHJlc291cmNlLCBPdXRwdXRTdHJlYW0gb3V0KTsKfQo=
+package me.ag2s.epublib.epub;
+
+import java.io.OutputStream;
+
+import me.ag2s.epublib.domain.Resource;
+
+@SuppressWarnings("unused")
+public interface HtmlProcessor {
+
+    void processHtmlResource(Resource resource, OutputStream out);
+}

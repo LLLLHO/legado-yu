@@ -1,1 +1,116 @@
-LyoKICogRGVjb21waWxlZCB3aXRoIENGUiAwLjE1Mi4KICovCnBhY2thZ2UgY29tLnNjcmlwdAoKaW1wb3J0IGNvbS5zY3JpcHQuU2NyaXB0Q29udGV4dC5Db21wYW5pb24uRU5HSU5FX1NDT1BFCmltcG9ydCBjb20uc2NyaXB0LlNjcmlwdENvbnRleHQuQ29tcGFuaW9uLkdMT0JBTF9TQ09QRQppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5TY3JpcHRhYmxlCmltcG9ydCBqYXZhLmlvLlJlYWRlcgppbXBvcnQgamF2YS5pby5TdHJpbmdSZWFkZXIKaW1wb3J0IGtvdGxpbi5jb3JvdXRpbmVzLkNvcm91dGluZUNvbnRleHQKCmFic3RyYWN0IGNsYXNzIEFic3RyYWN0U2NyaXB0RW5naW5lKHZhbCBiaW5kaW5nczogQmluZGluZ3M/ID0gbnVsbCkgOiBTY3JpcHRFbmdpbmUgewoKICAgIG92ZXJyaWRlIHZhciBjb250ZXh0OiBTY3JpcHRDb250ZXh0ID0gU2ltcGxlU2NyaXB0Q29udGV4dCgpCgogICAgaW5pdCB7CiAgICAgICAgYmluZGluZ3M/LmxldCB7CiAgICAgICAgICAgIGNvbnRleHQuc2V0QmluZGluZ3MoYmluZGluZ3MsIEVOR0lORV9TQ09QRSkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldEJpbmRpbmdzKHNjb3BlOiBJbnQpOiBCaW5kaW5ncz8gewogICAgICAgIGlmIChzY29wZSA9PSBHTE9CQUxfU0NPUEUpIHsKICAgICAgICAgICAgcmV0dXJuIGNvbnRleHQuZ2V0QmluZGluZ3MoR0xPQkFMX1NDT1BFKQogICAgICAgIH0KICAgICAgICBpZiAoc2NvcGUgPT0gRU5HSU5FX1NDT1BFKSB7CiAgICAgICAgICAgIHJldHVybiBjb250ZXh0LmdldEJpbmRpbmdzKEVOR0lORV9TQ09QRSkKICAgICAgICB9CiAgICAgICAgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJJbnZhbGlkIHNjb3BlIHZhbHVlLiIpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldEJpbmRpbmdzKGJpbmRpbmdzOiBCaW5kaW5ncz8sIHNjb3BlOiBJbnQpIHsKICAgICAgICB3aGVuIChzY29wZSkgewogICAgICAgICAgICBHTE9CQUxfU0NPUEUgLT4gewogICAgICAgICAgICAgICAgY29udGV4dC5zZXRCaW5kaW5ncyhiaW5kaW5ncywgR0xPQkFMX1NDT1BFKQogICAgICAgICAgICB9CgogICAgICAgICAgICBFTkdJTkVfU0NPUEUgLT4gewogICAgICAgICAgICAgICAgY29udGV4dC5zZXRCaW5kaW5ncyhiaW5kaW5ncywgRU5HSU5FX1NDT1BFKQogICAgICAgICAgICB9CgogICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgIHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiSW52YWxpZCBzY29wZSB2YWx1ZS4iKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBwdXQoa2V5OiBTdHJpbmcsIHZhbHVlOiBBbnk/KSB7CiAgICAgICAgZ2V0QmluZGluZ3MoRU5HSU5FX1NDT1BFKT8ucHV0KGtleSwgdmFsdWUpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldChrZXk6IFN0cmluZyk6IEFueT8gewogICAgICAgIHJldHVybiBnZXRCaW5kaW5ncyhFTkdJTkVfU0NPUEUpPy5nZXQoa2V5KQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBldmFsKHJlYWRlcjogUmVhZGVyLCBzY29wZTogU2NyaXB0YWJsZSk6IEFueT8gewogICAgICAgIHJldHVybiBldmFsKHJlYWRlciwgc2NvcGUsIG51bGwpCiAgICB9CgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gZXZhbFN1c3BlbmQoc2NyaXB0OiBTdHJpbmcsIHNjb3BlOiBTY3JpcHRhYmxlKTogQW55PyB7CiAgICAgICAgcmV0dXJuIHRoaXMuZXZhbFN1c3BlbmQoU3RyaW5nUmVhZGVyKHNjcmlwdCksIHNjb3BlKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBldmFsKHNjcmlwdDogU3RyaW5nLCBzY29wZTogU2NyaXB0YWJsZSk6IEFueT8gewogICAgICAgIHJldHVybiB0aGlzLmV2YWwoU3RyaW5nUmVhZGVyKHNjcmlwdCksIHNjb3BlKQogICAgfQoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcykKICAgIG92ZXJyaWRlIGZ1biBldmFsKHJlYWRlcjogUmVhZGVyLCBjb250ZXh0OiBTY3JpcHRDb250ZXh0KTogQW55PyB7CiAgICAgICAgcmV0dXJuIHRoaXMuZXZhbChyZWFkZXIsIGdldFJ1bnRpbWVTY29wZShjb250ZXh0KSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZXZhbChzY3JpcHQ6IFN0cmluZywgc2NvcGU6IFNjcmlwdGFibGUsIGNvcm91dGluZUNvbnRleHQ6IENvcm91dGluZUNvbnRleHQ/KTogQW55PyB7CiAgICAgICAgcmV0dXJuIHRoaXMuZXZhbChTdHJpbmdSZWFkZXIoc2NyaXB0KSwgc2NvcGUsIGNvcm91dGluZUNvbnRleHQpCiAgICB9CgogICAgQFRocm93cyhTY3JpcHRFeGNlcHRpb246OmNsYXNzKQogICAgb3ZlcnJpZGUgZnVuIGV2YWwocmVhZGVyOiBSZWFkZXIsIGJpbmRpbmdzOiBCaW5kaW5ncyk6IEFueT8gewogICAgICAgIHJldHVybiB0aGlzLmV2YWwocmVhZGVyLCBnZXRTY3JpcHRDb250ZXh0KGJpbmRpbmdzKSkKICAgIH0KCiAgICBAVGhyb3dzKFNjcmlwdEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBvdmVycmlkZSBmdW4gZXZhbChzY3JpcHQ6IFN0cmluZywgYmluZGluZ3M6IEJpbmRpbmdzKTogQW55PyB7CiAgICAgICAgcmV0dXJuIHRoaXMuZXZhbChzY3JpcHQsIGdldFNjcmlwdENvbnRleHQoYmluZGluZ3MpKQogICAgfQoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcykKICAgIG92ZXJyaWRlIGZ1biBldmFsKHNjcmlwdDogU3RyaW5nLCBiaW5kaW5nczogU2NyaXB0QmluZGluZ3MpOiBBbnk/IHsKICAgICAgICByZXR1cm4gdGhpcy5ldmFsKHNjcmlwdCwgZ2V0UnVudGltZVNjb3BlKGJpbmRpbmdzKSkKICAgIH0KCiAgICBAVGhyb3dzKFNjcmlwdEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBvdmVycmlkZSBmdW4gZXZhbChyZWFkZXI6IFJlYWRlcik6IEFueT8gewogICAgICAgIHJldHVybiB0aGlzLmV2YWwocmVhZGVyLCBjb250ZXh0KQogICAgfQoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcykKICAgIG92ZXJyaWRlIGZ1biBldmFsKHNjcmlwdDogU3RyaW5nKTogQW55PyB7CiAgICAgICAgcmV0dXJuIHRoaXMuZXZhbChzY3JpcHQsIGNvbnRleHQpCiAgICB9CgogICAgQFRocm93cyhTY3JpcHRFeGNlcHRpb246OmNsYXNzKQogICAgb3ZlcnJpZGUgZnVuIGV2YWwoc2NyaXB0OiBTdHJpbmcsIGNvbnRleHQ6IFNjcmlwdENvbnRleHQpOiBBbnk/IHsKICAgICAgICByZXR1cm4gdGhpcy5ldmFsKFN0cmluZ1JlYWRlcihzY3JpcHQpLCBjb250ZXh0KQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRTY3JpcHRDb250ZXh0KGJpbmRpbmdzOiBCaW5kaW5ncyk6IFNjcmlwdENvbnRleHQgewogICAgICAgIHZhbCBjdHggPSBTaW1wbGVTY3JpcHRDb250ZXh0KGJpbmRpbmdzLCBjb250ZXh0LmVycm9yV3JpdGVyLCBjb250ZXh0LnJlYWRlciwgY29udGV4dC53cml0ZXIpCiAgICAgICAgdmFsIGdzID0gZ2V0QmluZGluZ3MoR0xPQkFMX1NDT1BFKQogICAgICAgIGlmIChncyAhPSBudWxsKSB7CiAgICAgICAgICAgIGN0eC5zZXRCaW5kaW5ncyhncywgR0xPQkFMX1NDT1BFKQogICAgICAgIH0KICAgICAgICByZXR1cm4gY3R4CiAgICB9Cn0K
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.script
+
+import com.script.ScriptContext.Companion.ENGINE_SCOPE
+import com.script.ScriptContext.Companion.GLOBAL_SCOPE
+import org.mozilla.javascript.Scriptable
+import java.io.Reader
+import java.io.StringReader
+import kotlin.coroutines.CoroutineContext
+
+abstract class AbstractScriptEngine(val bindings: Bindings? = null) : ScriptEngine {
+
+    override var context: ScriptContext = SimpleScriptContext()
+
+    init {
+        bindings?.let {
+            context.setBindings(bindings, ENGINE_SCOPE)
+        }
+    }
+
+    override fun getBindings(scope: Int): Bindings? {
+        if (scope == GLOBAL_SCOPE) {
+            return context.getBindings(GLOBAL_SCOPE)
+        }
+        if (scope == ENGINE_SCOPE) {
+            return context.getBindings(ENGINE_SCOPE)
+        }
+        throw IllegalArgumentException("Invalid scope value.")
+    }
+
+    override fun setBindings(bindings: Bindings?, scope: Int) {
+        when (scope) {
+            GLOBAL_SCOPE -> {
+                context.setBindings(bindings, GLOBAL_SCOPE)
+            }
+
+            ENGINE_SCOPE -> {
+                context.setBindings(bindings, ENGINE_SCOPE)
+            }
+
+            else -> {
+                throw IllegalArgumentException("Invalid scope value.")
+            }
+        }
+    }
+
+    override fun put(key: String, value: Any?) {
+        getBindings(ENGINE_SCOPE)?.put(key, value)
+    }
+
+    override fun get(key: String): Any? {
+        return getBindings(ENGINE_SCOPE)?.get(key)
+    }
+
+    override fun eval(reader: Reader, scope: Scriptable): Any? {
+        return eval(reader, scope, null)
+    }
+
+    override suspend fun evalSuspend(script: String, scope: Scriptable): Any? {
+        return this.evalSuspend(StringReader(script), scope)
+    }
+
+    override fun eval(script: String, scope: Scriptable): Any? {
+        return this.eval(StringReader(script), scope)
+    }
+
+    @Throws(ScriptException::class)
+    override fun eval(reader: Reader, context: ScriptContext): Any? {
+        return this.eval(reader, getRuntimeScope(context))
+    }
+
+    override fun eval(script: String, scope: Scriptable, coroutineContext: CoroutineContext?): Any? {
+        return this.eval(StringReader(script), scope, coroutineContext)
+    }
+
+    @Throws(ScriptException::class)
+    override fun eval(reader: Reader, bindings: Bindings): Any? {
+        return this.eval(reader, getScriptContext(bindings))
+    }
+
+    @Throws(ScriptException::class)
+    override fun eval(script: String, bindings: Bindings): Any? {
+        return this.eval(script, getScriptContext(bindings))
+    }
+
+    @Throws(ScriptException::class)
+    override fun eval(script: String, bindings: ScriptBindings): Any? {
+        return this.eval(script, getRuntimeScope(bindings))
+    }
+
+    @Throws(ScriptException::class)
+    override fun eval(reader: Reader): Any? {
+        return this.eval(reader, context)
+    }
+
+    @Throws(ScriptException::class)
+    override fun eval(script: String): Any? {
+        return this.eval(script, context)
+    }
+
+    @Throws(ScriptException::class)
+    override fun eval(script: String, context: ScriptContext): Any? {
+        return this.eval(StringReader(script), context)
+    }
+
+    override fun getScriptContext(bindings: Bindings): ScriptContext {
+        val ctx = SimpleScriptContext(bindings, context.errorWriter, context.reader, context.writer)
+        val gs = getBindings(GLOBAL_SCOPE)
+        if (gs != null) {
+            ctx.setBindings(gs, GLOBAL_SCOPE)
+        }
+        return ctx
+    }
+}

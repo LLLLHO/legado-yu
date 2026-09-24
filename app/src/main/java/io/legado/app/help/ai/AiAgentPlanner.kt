@@ -1,1 +1,137 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLm1haW4uYWkuQWlDaGF0TWVzc2FnZQppbXBvcnQgb3JnLmpzb24uSlNPTkFycmF5CmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0CgpkYXRhIGNsYXNzIEFpQWdlbnRQbGFuU3RlcCgKICAgIHZhbCBpZDogU3RyaW5nLAogICAgdmFsIHRpdGxlOiBTdHJpbmcsCiAgICB2YWwgc3RhdHVzOiBTdHJpbmcgPSBTVEFUVVNfUEVORElORywKICAgIHZhbCBkZXBlbmRzT246IExpc3Q8U3RyaW5nPiA9IGVtcHR5TGlzdCgpLAogICAgdmFsIHZhbGlkYXRvcjogU3RyaW5nID0gIiIKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgU1RBVFVTX1BFTkRJTkcgPSAicGVuZGluZyIKICAgIH0KfQoKZGF0YSBjbGFzcyBBaUFnZW50UGxhbigKICAgIHZhbCBnb2FsOiBTdHJpbmcsCiAgICB2YWwgc3RlcHM6IExpc3Q8QWlBZ2VudFBsYW5TdGVwPgopIHsKICAgIGZ1biB0b1N5c3RlbVByb21wdCgpOiBTdHJpbmcgewogICAgICAgIGlmIChnb2FsLmlzQmxhbmsoKSB8fCBzdGVwcy5pc0VtcHR5KCkpIHJldHVybiAiIgogICAgICAgIHJldHVybiBidWlsZFN0cmluZyB7CiAgICAgICAgICAgIGFwcGVuZCgi5pys6L2uIEFnZW50IOaJp+ihjOiuoeWIkueUseWuouaIt+err+eUn+aIkO+8jOeUqOS6jue6puadn+aJp+ihjOmhuuW6j++8mlxuIikKICAgICAgICAgICAgYXBwZW5kKCLnm67moIfvvJoiKS5hcHBlbmQoZ29hbC50YWtlKDFfMDAwKSkuYXBwZW5kKCdcbicpCiAgICAgICAgICAgIHN0ZXBzLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIHN0ZXAgLT4KICAgICAgICAgICAgICAgIGFwcGVuZChpbmRleCArIDEpCiAgICAgICAgICAgICAgICBhcHBlbmQoIi4gIikKICAgICAgICAgICAgICAgIGFwcGVuZChzdGVwLnRpdGxlKQogICAgICAgICAgICAgICAgaWYgKHN0ZXAuZGVwZW5kc09uLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgIGFwcGVuZCgi77yb5L6d6LWW77yaIikKICAgICAgICAgICAgICAgICAgICBhcHBlbmQoc3RlcC5kZXBlbmRzT24uam9pblRvU3RyaW5nKCIsIikpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoc3RlcC52YWxpZGF0b3IuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgICAgICAgICAgYXBwZW5kKCLvvJvmoKHpqozvvJoiKQogICAgICAgICAgICAgICAgICAgIGFwcGVuZChzdGVwLnZhbGlkYXRvcikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGFwcGVuZCgnXG4nKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcGVuZCgi5pyA57uI5Zue5aSN5YmN5b+F6aG756Gu6K6k77ya5bel5YW357uT5p6c5bey5ruh6Laz55uu5qCH77yM5YaZ5YWl57G75bel5YW36L+U5ZueIG9rPXRydWXvvIzlpJrmraXpqqTku7vliqHmsqHmnInpgZfmvI/vvJvlpoLmnpzmoKHpqozlpLHotKXvvIzlhYjph43or5XmiJbor7TmmI7lpLHotKXljp/lm6DjgIIiKQogICAgICAgIH0udHJpbSgpCiAgICB9CgogICAgZnVuIHRvVHJhY2VKc29uKCk6IEpTT05PYmplY3QgewogICAgICAgIHZhbCBhcnJheSA9IEpTT05BcnJheSgpCiAgICAgICAgc3RlcHMuZm9yRWFjaCB7IHN0ZXAgLT4KICAgICAgICAgICAgYXJyYXkucHV0KAogICAgICAgICAgICAgICAgSlNPTk9iamVjdCgpCiAgICAgICAgICAgICAgICAgICAgLnB1dCgiaWQiLCBzdGVwLmlkKQogICAgICAgICAgICAgICAgICAgIC5wdXQoInRpdGxlIiwgc3RlcC50aXRsZSkKICAgICAgICAgICAgICAgICAgICAucHV0KCJzdGF0dXMiLCBzdGVwLnN0YXR1cykKICAgICAgICAgICAgICAgICAgICAucHV0KCJkZXBlbmRzT24iLCBKU09OQXJyYXkoc3RlcC5kZXBlbmRzT24pKQogICAgICAgICAgICAgICAgICAgIC5wdXQoInZhbGlkYXRvciIsIHN0ZXAudmFsaWRhdG9yKQogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIHJldHVybiBKU09OT2JqZWN0KCkKICAgICAgICAgICAgLnB1dCgiZ29hbCIsIGdvYWwpCiAgICAgICAgICAgIC5wdXQoInN0ZXBzIiwgYXJyYXkpCiAgICB9Cn0KCm9iamVjdCBBaUFnZW50UGxhbm5lciB7CgogICAgZnVuIGNyZWF0ZSgKICAgICAgICBtZXNzYWdlczogTGlzdDxBaUNoYXRNZXNzYWdlPiwKICAgICAgICB0b29sczogTGlzdDxBaVJlc29sdmVkVG9vbD4KICAgICk6IEFpQWdlbnRQbGFuIHsKICAgICAgICB2YWwgZ29hbCA9IG1lc3NhZ2VzLmxhc3RPck51bGwgeyBpdC5yb2xlID09IEFpQ2hhdE1lc3NhZ2UuUm9sZS5VU0VSIH0KICAgICAgICAgICAgPy5jb250ZW50CiAgICAgICAgICAgID8ucmVwbGFjZShSZWdleCgiXFxzKyIpLCAiICIpCiAgICAgICAgICAgID8udHJpbSgpCiAgICAgICAgICAgIC5vckVtcHR5KCkKICAgICAgICBpZiAoZ29hbC5pc0JsYW5rKCkpIHJldHVybiBBaUFnZW50UGxhbigiIiwgZW1wdHlMaXN0KCkpCiAgICAgICAgdmFsIHRvb2xOYW1lcyA9IHRvb2xzLm1hcFRvKGhhc2hTZXRPZigpKSB7IGl0Lm5hbWUgfQogICAgICAgIHZhbCBzdGVwcyA9IG11dGFibGVMaXN0T2YoCiAgICAgICAgICAgIEFpQWdlbnRQbGFuU3RlcCgKICAgICAgICAgICAgICAgIGlkID0gInVuZGVyc3RhbmRfZ29hbCIsCiAgICAgICAgICAgICAgICB0aXRsZSA9ICLnkIbop6PnlKjmiLfnm67moIfjgIHnuqbmnZ/lkozlvZPliY3kuIrkuIvmlociLAogICAgICAgICAgICAgICAgdmFsaWRhdG9yID0gIuebruagh+WSjOe6puadn+W/hemhu+WcqOacgOe7iOWbnuWkjeS4reiiq+imhuebliIKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICBpZiAobmVlZHNMb2NhbERhdGEoZ29hbCkgJiYgdG9vbE5hbWVzLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICBzdGVwcyArPSBBaUFnZW50UGxhblN0ZXAoCiAgICAgICAgICAgICAgICBpZCA9ICJyZWFkX2xvY2FsX2NvbnRleHQiLAogICAgICAgICAgICAgICAgdGl0bGUgPSAi6LCD55So5pys5Zyw5bel5YW36K+75Y+W5b+F6KaB5pWw5o2u77yM5LiN5Yet56m65o6o5patIiwKICAgICAgICAgICAgICAgIGRlcGVuZHNPbiA9IGxpc3RPZigidW5kZXJzdGFuZF9nb2FsIiksCiAgICAgICAgICAgICAgICB2YWxpZGF0b3IgPSAi5bel5YW357uT5p6c5b+F6aG75Li6IG9rPXRydWUg5oiW57uZ5Ye65piO56Gu5aSx6LSl5Y6f5ZugIgogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIGlmIChuZWVkc1dyaXRlKGdvYWwpICYmIHRvb2xOYW1lcy5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgc3RlcHMgKz0gQWlBZ2VudFBsYW5TdGVwKAogICAgICAgICAgICAgICAgaWQgPSAiYXBwbHlfY2hhbmdlcyIsCiAgICAgICAgICAgICAgICB0aXRsZSA9ICLmiafooYzliJvlu7rjgIHkv67mlLnjgIHliKDpmaTmiJbmibnph4/lhpnlhaXmk43kvZwiLAogICAgICAgICAgICAgICAgZGVwZW5kc09uID0gbGlzdE9mKGlmIChuZWVkc0xvY2FsRGF0YShnb2FsKSkgInJlYWRfbG9jYWxfY29udGV4dCIgZWxzZSAidW5kZXJzdGFuZF9nb2FsIiksCiAgICAgICAgICAgICAgICB2YWxpZGF0b3IgPSAi5YaZ5YWl57G75bel5YW35b+F6aG76L+U5ZueIG9rPXRydWXvvIzlubbkuJTmlbDph4/jgIFpZCDmiJbnm67moIflrZfmrrXlj6/moLjlr7kiCiAgICAgICAgICAgICkKICAgICAgICB9IGVsc2UgaWYgKHRvb2xOYW1lcy5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgc3RlcHMgKz0gQWlBZ2VudFBsYW5TdGVwKAogICAgICAgICAgICAgICAgaWQgPSAiZXhlY3V0ZV90b29scyIsCiAgICAgICAgICAgICAgICB0aXRsZSA9ICLmjInpnIDosIPnlKjlt6Xlhbfojrflj5bkuovlrp7jgIHnlJ/miJDlhoXlrrnmiJbmiafooYznlKjmiLfor7fmsYIiLAogICAgICAgICAgICAgICAgZGVwZW5kc09uID0gbGlzdE9mKCJ1bmRlcnN0YW5kX2dvYWwiKSwKICAgICAgICAgICAgICAgIHZhbGlkYXRvciA9ICLlt6Xlhbfnu5PmnpwgSlNPTiDlv4XpobvlrozmlbTvvIzlpLHotKXml7blhYjph43or5XmiJbor7TmmI7pmZDliLYiCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgc3RlcHMgKz0gQWlBZ2VudFBsYW5TdGVwKAogICAgICAgICAgICBpZCA9ICJ2YWxpZGF0ZV9yZXN1bHQiLAogICAgICAgICAgICB0aXRsZSA9ICLmoKHpqozlt6Xlhbfnu5PmnpzmmK/lkKbmu6HotrPnm67moIfvvIzlubbmo4Dmn6XlpJrmraXpqqTku7vliqHmmK/lkKbpgZfmvI8iLAogICAgICAgICAgICBkZXBlbmRzT24gPSBzdGVwcy5sYXN0T3JOdWxsKCk/LmxldCB7IGxpc3RPZihpdC5pZCkgfSA/OiBlbXB0eUxpc3QoKSwKICAgICAgICAgICAgdmFsaWRhdG9yID0gIuagoemqjOWksei0peaXtuS4jeimgeebtOaOpee7meaIkOWKn+e7k+iuuiIKICAgICAgICApCiAgICAgICAgc3RlcHMgKz0gQWlBZ2VudFBsYW5TdGVwKAogICAgICAgICAgICBpZCA9ICJmaW5hbF9yZXNwb25zZSIsCiAgICAgICAgICAgIHRpdGxlID0gIui+k+WHuueugOa0gee7k+iuuuOAgee7k+aenOWSjOW/heimgeeahOmjjumZqeivtOaYjiIsCiAgICAgICAgICAgIGRlcGVuZHNPbiA9IGxpc3RPZigidmFsaWRhdGVfcmVzdWx0IiksCiAgICAgICAgICAgIHZhbGlkYXRvciA9ICLmnIDnu4jlm57lpI3lv4Xpobvln7rkuo7lt7Lpqozor4Hnu5PmnpwiCiAgICAgICAgKQogICAgICAgIHJldHVybiBBaUFnZW50UGxhbihnb2FsLCBzdGVwcykKICAgIH0KCiAgICBwcml2YXRlIGZ1biBuZWVkc0xvY2FsRGF0YShnb2FsOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwga2V5d29yZHMgPSBsaXN0T2YoCiAgICAgICAgICAgICLkuabmnrYiLCAi5Lmm57GNIiwgIueroOiKgiIsICLpmIXor7vorrDlvZUiLCAi5Lmm5rqQIiwgIuinkuiJsiIsICLphY3pn7MiLCAi5bel5YW3IiwKICAgICAgICAgICAgIuiuvue9riIsICLmn6Xor6IiLCAi5p+l55yLIiwgIuivu+WPliIsICLmkJzntKIiLCAi6LCD6K+VIiwgIueUn+aIkOWbvueJhyIsICLnlJ/lm74iCiAgICAgICAgKQogICAgICAgIHJldHVybiBrZXl3b3Jkcy5hbnkgeyBnb2FsLmNvbnRhaW5zKGl0LCBpZ25vcmVDYXNlID0gdHJ1ZSkgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIG5lZWRzV3JpdGUoZ29hbDogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGtleXdvcmRzID0gbGlzdE9mKAogICAgICAgICAgICAi5Yib5bu6IiwgIuaWsOWiniIsICLkv67mlLkiLCAi5pu05pawIiwgIuWIoOmZpCIsICLnp7vpmaQiLCAi6K6+572uIiwgIuWIhumFjSIsICLlr7zlhaUiLAogICAgICAgICAgICAi5L+d5a2YIiwgIua4heepuiIsICLmibnph48iLCAi55Sf5oiQ5aS05YOPIiwgIueUn+aIkOWbvueJhyIsICLph43nu5giCiAgICAgICAgKQogICAgICAgIHJldHVybiBrZXl3b3Jkcy5hbnkgeyBnb2FsLmNvbnRhaW5zKGl0LCBpZ25vcmVDYXNlID0gdHJ1ZSkgfQogICAgfQp9Cg==
+package io.legado.app.help.ai
+
+import io.legado.app.ui.main.ai.AiChatMessage
+import org.json.JSONArray
+import org.json.JSONObject
+
+data class AiAgentPlanStep(
+    val id: String,
+    val title: String,
+    val status: String = STATUS_PENDING,
+    val dependsOn: List<String> = emptyList(),
+    val validator: String = ""
+) {
+    companion object {
+        const val STATUS_PENDING = "pending"
+    }
+}
+
+data class AiAgentPlan(
+    val goal: String,
+    val steps: List<AiAgentPlanStep>
+) {
+    fun toSystemPrompt(): String {
+        if (goal.isBlank() || steps.isEmpty()) return ""
+        return buildString {
+            append("本轮 Agent 执行计划由客户端生成，用于约束执行顺序：\n")
+            append("目标：").append(goal.take(1_000)).append('\n')
+            steps.forEachIndexed { index, step ->
+                append(index + 1)
+                append(". ")
+                append(step.title)
+                if (step.dependsOn.isNotEmpty()) {
+                    append("；依赖：")
+                    append(step.dependsOn.joinToString(","))
+                }
+                if (step.validator.isNotBlank()) {
+                    append("；校验：")
+                    append(step.validator)
+                }
+                append('\n')
+            }
+            append("最终回复前必须确认：工具结果已满足目标，写入类工具返回 ok=true，多步骤任务没有遗漏；如果校验失败，先重试或说明失败原因。")
+        }.trim()
+    }
+
+    fun toTraceJson(): JSONObject {
+        val array = JSONArray()
+        steps.forEach { step ->
+            array.put(
+                JSONObject()
+                    .put("id", step.id)
+                    .put("title", step.title)
+                    .put("status", step.status)
+                    .put("dependsOn", JSONArray(step.dependsOn))
+                    .put("validator", step.validator)
+            )
+        }
+        return JSONObject()
+            .put("goal", goal)
+            .put("steps", array)
+    }
+}
+
+object AiAgentPlanner {
+
+    fun create(
+        messages: List<AiChatMessage>,
+        tools: List<AiResolvedTool>
+    ): AiAgentPlan {
+        val goal = messages.lastOrNull { it.role == AiChatMessage.Role.USER }
+            ?.content
+            ?.replace(Regex("\\s+"), " ")
+            ?.trim()
+            .orEmpty()
+        if (goal.isBlank()) return AiAgentPlan("", emptyList())
+        val toolNames = tools.mapTo(hashSetOf()) { it.name }
+        val steps = mutableListOf(
+            AiAgentPlanStep(
+                id = "understand_goal",
+                title = "理解用户目标、约束和当前上下文",
+                validator = "目标和约束必须在最终回复中被覆盖"
+            )
+        )
+        if (needsLocalData(goal) && toolNames.isNotEmpty()) {
+            steps += AiAgentPlanStep(
+                id = "read_local_context",
+                title = "调用本地工具读取必要数据，不凭空推断",
+                dependsOn = listOf("understand_goal"),
+                validator = "工具结果必须为 ok=true 或给出明确失败原因"
+            )
+        }
+        if (needsWrite(goal) && toolNames.isNotEmpty()) {
+            steps += AiAgentPlanStep(
+                id = "apply_changes",
+                title = "执行创建、修改、删除或批量写入操作",
+                dependsOn = listOf(if (needsLocalData(goal)) "read_local_context" else "understand_goal"),
+                validator = "写入类工具必须返回 ok=true，并且数量、id 或目标字段可核对"
+            )
+        } else if (toolNames.isNotEmpty()) {
+            steps += AiAgentPlanStep(
+                id = "execute_tools",
+                title = "按需调用工具获取事实、生成内容或执行用户请求",
+                dependsOn = listOf("understand_goal"),
+                validator = "工具结果 JSON 必须完整，失败时先重试或说明限制"
+            )
+        }
+        steps += AiAgentPlanStep(
+            id = "validate_result",
+            title = "校验工具结果是否满足目标，并检查多步骤任务是否遗漏",
+            dependsOn = steps.lastOrNull()?.let { listOf(it.id) } ?: emptyList(),
+            validator = "校验失败时不要直接给成功结论"
+        )
+        steps += AiAgentPlanStep(
+            id = "final_response",
+            title = "输出简洁结论、结果和必要的风险说明",
+            dependsOn = listOf("validate_result"),
+            validator = "最终回复必须基于已验证结果"
+        )
+        return AiAgentPlan(goal, steps)
+    }
+
+    private fun needsLocalData(goal: String): Boolean {
+        val keywords = listOf(
+            "书架", "书籍", "章节", "阅读记录", "书源", "角色", "配音", "工具",
+            "设置", "查询", "查看", "读取", "搜索", "调试", "生成图片", "生图"
+        )
+        return keywords.any { goal.contains(it, ignoreCase = true) }
+    }
+
+    private fun needsWrite(goal: String): Boolean {
+        val keywords = listOf(
+            "创建", "新增", "修改", "更新", "删除", "移除", "设置", "分配", "导入",
+            "保存", "清空", "批量", "生成头像", "生成图片", "重绘"
+        )
+        return keywords.any { goal.contains(it, ignoreCase = true) }
+    }
+}

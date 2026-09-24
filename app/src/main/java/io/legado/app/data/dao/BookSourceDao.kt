@@ -1,1 +1,372 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRGVsZXRlCmltcG9ydCBhbmRyb2lkeC5yb29tLkluc2VydAppbXBvcnQgYW5kcm9pZHgucm9vbS5PbkNvbmZsaWN0U3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LnJvb20uUXVlcnkKaW1wb3J0IGFuZHJvaWR4LnJvb20uVHJhbnNhY3Rpb24KaW1wb3J0IGFuZHJvaWR4LnJvb20uVXBkYXRlCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcFBhdHRlcm4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va1NvdXJjZVBhcnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuY25Db21wYXJlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNwbGl0Tm90QmxhbmsKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycy5JTwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmxvd09uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5tYXAKCkBEYW8KaW50ZXJmYWNlIEJvb2tTb3VyY2VEYW8gewoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSBib29rX3NvdXJjZXNfcGFydCBvcmRlciBieSBjdXN0b21PcmRlciBhc2MiKQogICAgZnVuIGZsb3dBbGwoKTogRmxvdzxMaXN0PEJvb2tTb3VyY2VQYXJ0Pj4KCiAgICBAUXVlcnkoCiAgICAgICAgIiIic2VsZWN0IGJwLioKICAgICAgICBmcm9tIGJvb2tfc291cmNlcyBiIGpvaW4gYm9va19zb3VyY2VzX3BhcnQgYnAgb24gYi5ib29rU291cmNlVXJsID0gYnAuYm9va1NvdXJjZVVybCAKICAgICAgICB3aGVyZSBiLmJvb2tTb3VyY2VOYW1lIGxpa2UgJyUnIHx8IDpzZWFyY2hLZXkgfHwgJyUnCiAgICAgICAgb3IgYi5ib29rU291cmNlR3JvdXAgbGlrZSAnJScgfHwgOnNlYXJjaEtleSB8fCAnJScKICAgICAgICBvciBiLmJvb2tTb3VyY2VVcmwgbGlrZSAnJScgfHwgOnNlYXJjaEtleSB8fCAnJScKICAgICAgICBvciBiLmJvb2tTb3VyY2VDb21tZW50IGxpa2UgJyUnIHx8IDpzZWFyY2hLZXkgfHwgJyUnIAogICAgICAgIG9yZGVyIGJ5IGIuY3VzdG9tT3JkZXIgYXNjIiIiCiAgICApCiAgICBmdW4gZmxvd1NlYXJjaChzZWFyY2hLZXk6IFN0cmluZyk6IEZsb3c8TGlzdDxCb29rU291cmNlUGFydD4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiInNlbGVjdCAqIGZyb20gYm9va19zb3VyY2VzIAogICAgICAgIHdoZXJlIGJvb2tTb3VyY2VOYW1lIGxpa2UgJyUnIHx8IDpzZWFyY2hLZXkgfHwgJyUnCiAgICAgICAgb3IgYm9va1NvdXJjZUdyb3VwIGxpa2UgJyUnIHx8IDpzZWFyY2hLZXkgfHwgJyUnCiAgICAgICAgb3IgYm9va1NvdXJjZVVybCBsaWtlICclJyB8fCA6c2VhcmNoS2V5IHx8ICclJwogICAgICAgIG9yIGJvb2tTb3VyY2VDb21tZW50IGxpa2UgJyUnIHx8IDpzZWFyY2hLZXkgfHwgJyUnIAogICAgICAgIG9yZGVyIGJ5IGN1c3RvbU9yZGVyIGFzYyIiIgogICAgKQogICAgZnVuIHNlYXJjaChzZWFyY2hLZXk6IFN0cmluZyk6IExpc3Q8Qm9va1NvdXJjZT4KCiAgICBAUXVlcnkoCiAgICAgICAgIiIic2VsZWN0IGJwLioKICAgICAgICBmcm9tIGJvb2tfc291cmNlcyBiIGpvaW4gYm9va19zb3VyY2VzX3BhcnQgYnAgb24gYi5ib29rU291cmNlVXJsID0gYnAuYm9va1NvdXJjZVVybCAKICAgICAgICB3aGVyZSBiLmVuYWJsZWQgPSAxIAogICAgICAgIGFuZCAoYi5ib29rU291cmNlTmFtZSBsaWtlICclJyB8fCA6c2VhcmNoS2V5IHx8ICclJyAKICAgICAgICBvciBiLmJvb2tTb3VyY2VHcm91cCBsaWtlICclJyB8fCA6c2VhcmNoS2V5IHx8ICclJyAKICAgICAgICBvciBiLmJvb2tTb3VyY2VVcmwgbGlrZSAnJScgfHwgOnNlYXJjaEtleSB8fCAnJScgIAogICAgICAgIG9yIGIuYm9va1NvdXJjZUNvbW1lbnQgbGlrZSAnJScgfHwgOnNlYXJjaEtleSB8fCAnJScpCiAgICAgICAgb3JkZXIgYnkgYi5jdXN0b21PcmRlciBhc2MiIiIKICAgICkKICAgIGZ1biBmbG93U2VhcmNoRW5hYmxlZChzZWFyY2hLZXk6IFN0cmluZyk6IEZsb3c8TGlzdDxCb29rU291cmNlUGFydD4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiInNlbGVjdCAqIGZyb20gYm9va19zb3VyY2VzX3BhcnQgCiAgICAgICAgd2hlcmUgYm9va1NvdXJjZUdyb3VwID0gOnNlYXJjaEtleQogICAgICAgIG9yIGJvb2tTb3VyY2VHcm91cCBsaWtlIDpzZWFyY2hLZXkgfHwgJywlJyAKICAgICAgICBvciBib29rU291cmNlR3JvdXAgbGlrZSAgJyUsJyB8fCA6c2VhcmNoS2V5CiAgICAgICAgb3IgYm9va1NvdXJjZUdyb3VwIGxpa2UgICclLCcgfHwgOnNlYXJjaEtleSB8fCAnLCUnIAogICAgICAgIG9yZGVyIGJ5IGN1c3RvbU9yZGVyIGFzYyIiIgogICAgKQogICAgZnVuIGZsb3dHcm91cFNlYXJjaChzZWFyY2hLZXk6IFN0cmluZyk6IEZsb3c8TGlzdDxCb29rU291cmNlUGFydD4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiInNlbGVjdCAqIGZyb20gYm9va19zb3VyY2VzIAogICAgICAgIHdoZXJlIGJvb2tTb3VyY2VHcm91cCA9IDpzZWFyY2hLZXkKICAgICAgICBvciBib29rU291cmNlR3JvdXAgbGlrZSA6c2VhcmNoS2V5IHx8ICcsJScgCiAgICAgICAgb3IgYm9va1NvdXJjZUdyb3VwIGxpa2UgICclLCcgfHwgOnNlYXJjaEtleQogICAgICAgIG9yIGJvb2tTb3VyY2VHcm91cCBsaWtlICAnJSwnIHx8IDpzZWFyY2hLZXkgfHwgJywlJyAKICAgICAgICBvcmRlciBieSBjdXN0b21PcmRlciBhc2MiIiIKICAgICkKICAgIGZ1biBncm91cFNlYXJjaChzZWFyY2hLZXk6IFN0cmluZyk6IExpc3Q8Qm9va1NvdXJjZT4KCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20gYm9va19zb3VyY2VzX3BhcnQgd2hlcmUgZW5hYmxlZCA9IDEgb3JkZXIgYnkgY3VzdG9tT3JkZXIgYXNjIikKICAgIGZ1biBmbG93RW5hYmxlZCgpOiBGbG93PExpc3Q8Qm9va1NvdXJjZVBhcnQ+PgoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSBib29rX3NvdXJjZXNfcGFydCB3aGVyZSBlbmFibGVkID0gMCBvcmRlciBieSBjdXN0b21PcmRlciBhc2MiKQogICAgZnVuIGZsb3dEaXNhYmxlZCgpOiBGbG93PExpc3Q8Qm9va1NvdXJjZVBhcnQ+PgoKICAgIEBRdWVyeSgKICAgICAgICAiIiJzZWxlY3QgKiBmcm9tIGJvb2tfc291cmNlc19wYXJ0IAogICAgICAgIHdoZXJlIGVuYWJsZWRFeHBsb3JlID0gMSBhbmQgaGFzRXhwbG9yZVVybCA9IDEgb3JkZXIgYnkgY3VzdG9tT3JkZXIgYXNjIiIiCiAgICApCiAgICBmdW4gZmxvd0V4cGxvcmUoKTogRmxvdzxMaXN0PEJvb2tTb3VyY2VQYXJ0Pj4KCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20gYm9va19zb3VyY2VzX3BhcnQgd2hlcmUgaGFzTG9naW5VcmwgPSAxIG9yZGVyIGJ5IGN1c3RvbU9yZGVyIGFzYyIpCiAgICBmdW4gZmxvd0xvZ2luKCk6IEZsb3c8TGlzdDxCb29rU291cmNlUGFydD4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiInNlbGVjdCAqIGZyb20gYm9va19zb3VyY2VzX3BhcnQgCiAgICAgICAgd2hlcmUgYm9va1NvdXJjZUdyb3VwIGlzIG51bGwgb3IgYm9va1NvdXJjZUdyb3VwID0gJycgb3IgYm9va1NvdXJjZUdyb3VwIGxpa2UgJyXmnKrliIbnu4QlJwogICAgICAgIG9yZGVyIGJ5IGN1c3RvbU9yZGVyIGFzYyIiIgogICAgKQogICAgZnVuIGZsb3dOb0dyb3VwKCk6IEZsb3c8TGlzdDxCb29rU291cmNlUGFydD4+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGJvb2tfc291cmNlc19wYXJ0IHdoZXJlIGVuYWJsZWRFeHBsb3JlID0gMSBvcmRlciBieSBjdXN0b21PcmRlciBhc2MiKQogICAgZnVuIGZsb3dFbmFibGVkRXhwbG9yZSgpOiBGbG93PExpc3Q8Qm9va1NvdXJjZVBhcnQ+PgoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSBib29rX3NvdXJjZXNfcGFydCB3aGVyZSBlbmFibGVkRXhwbG9yZSA9IDAgb3JkZXIgYnkgY3VzdG9tT3JkZXIgYXNjIikKICAgIGZ1biBmbG93RGlzYWJsZWRFeHBsb3JlKCk6IEZsb3c8TGlzdDxCb29rU291cmNlUGFydD4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiInNlbGVjdCAqIGZyb20gYm9va19zb3VyY2VzX3BhcnQgCiAgICAgICAgd2hlcmUgZW5hYmxlZEV4cGxvcmUgPSAxIAogICAgICAgIGFuZCBoYXNFeHBsb3JlVXJsID0gMSAKICAgICAgICBhbmQgKGJvb2tTb3VyY2VHcm91cCBsaWtlICclJyB8fCA6a2V5IHx8ICclJyAKICAgICAgICAgICAgb3IgYm9va1NvdXJjZU5hbWUgbGlrZSAnJScgfHwgOmtleSB8fCAnJScpIAogICAgICAgIG9yZGVyIGJ5IGN1c3RvbU9yZGVyIGFzYyIiIgogICAgKQogICAgZnVuIGZsb3dFeHBsb3JlKGtleTogU3RyaW5nKTogRmxvdzxMaXN0PEJvb2tTb3VyY2VQYXJ0Pj4KCiAgICBAUXVlcnkoCiAgICAgICAgIiIic2VsZWN0ICogZnJvbSBib29rX3NvdXJjZXNfcGFydCAKICAgICAgICB3aGVyZSBlbmFibGVkRXhwbG9yZSA9IDEgCiAgICAgICAgYW5kIGhhc0V4cGxvcmVVcmwgPSAxIAogICAgICAgIGFuZCAoYm9va1NvdXJjZUdyb3VwID0gOmtleQogICAgICAgICAgICBvciBib29rU291cmNlR3JvdXAgbGlrZSA6a2V5IHx8ICcsJScgCiAgICAgICAgICAgIG9yIGJvb2tTb3VyY2VHcm91cCBsaWtlICAnJSwnIHx8IDprZXkKICAgICAgICAgICAgb3IgYm9va1NvdXJjZUdyb3VwIGxpa2UgICclLCcgfHwgOmtleSB8fCAnLCUnKSAKICAgICAgICBvcmRlciBieSBjdXN0b21PcmRlciBhc2MiIiIKICAgICkKICAgIGZ1biBmbG93R3JvdXBFeHBsb3JlKGtleTogU3RyaW5nKTogRmxvdzxMaXN0PEJvb2tTb3VyY2VQYXJ0Pj4KCiAgICBAUXVlcnkoInNlbGVjdCBkaXN0aW5jdCBib29rU291cmNlR3JvdXAgZnJvbSBib29rX3NvdXJjZXMgd2hlcmUgdHJpbShib29rU291cmNlR3JvdXApIDw+ICcnIikKICAgIGZ1biBmbG93R3JvdXBzVW5Qcm9jZXNzZWQoKTogRmxvdzxMaXN0PFN0cmluZz4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiInNlbGVjdCBkaXN0aW5jdCBib29rU291cmNlR3JvdXAgZnJvbSBib29rX3NvdXJjZXMgCiAgICAgICAgd2hlcmUgZW5hYmxlZCA9IDEgYW5kIHRyaW0oYm9va1NvdXJjZUdyb3VwKSA8PiAnJyIiIgogICAgKQogICAgZnVuIGZsb3dFbmFibGVkR3JvdXBzVW5Qcm9jZXNzZWQoKTogRmxvdzxMaXN0PFN0cmluZz4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiInNlbGVjdCBkaXN0aW5jdCBib29rU291cmNlR3JvdXAgZnJvbSBib29rX3NvdXJjZXMgCiAgICAgICAgd2hlcmUgZW5hYmxlZEV4cGxvcmUgPSAxIAogICAgICAgIGFuZCB0cmltKGV4cGxvcmVVcmwpIDw+ICcnIAogICAgICAgIGFuZCB0cmltKGJvb2tTb3VyY2VHcm91cCkgPD4gJycKICAgICAgICBvcmRlciBieSBjdXN0b21PcmRlciIiIgogICAgKQogICAgZnVuIGZsb3dFeHBsb3JlR3JvdXBzVW5Qcm9jZXNzZWQoKTogRmxvdzxMaXN0PFN0cmluZz4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiInNlbGVjdCAqIGZyb20gYm9va19zb3VyY2VzIAogICAgICAgIHdoZXJlIGJvb2tTb3VyY2VHcm91cCBsaWtlICclJyB8fCA6Z3JvdXAgfHwgJyUnIG9yZGVyIGJ5IGN1c3RvbU9yZGVyIGFzYyIiIgogICAgKQogICAgZnVuIGdldEJ5R3JvdXAoZ3JvdXA6IFN0cmluZyk6IExpc3Q8Qm9va1NvdXJjZT4KCiAgICBAUXVlcnkoCiAgICAgICAgIiIic2VsZWN0ICogZnJvbSBib29rX3NvdXJjZXMgCiAgICAgICAgd2hlcmUgZW5hYmxlZCA9IDEgCiAgICAgICAgYW5kIChib29rU291cmNlR3JvdXAgPSA6Z3JvdXAKICAgICAgICAgICAgb3IgYm9va1NvdXJjZUdyb3VwIGxpa2UgOmdyb3VwIHx8ICcsJScgCiAgICAgICAgICAgIG9yIGJvb2tTb3VyY2VHcm91cCBsaWtlICAnJSwnIHx8IDpncm91cAogICAgICAgICAgICBvciBib29rU291cmNlR3JvdXAgbGlrZSAgJyUsJyB8fCA6Z3JvdXAgfHwgJywlJykKICAgICAgICBvcmRlciBieSBjdXN0b21PcmRlciBhc2MiIiIKICAgICkKICAgIGZ1biBnZXRFbmFibGVkQnlHcm91cChncm91cDogU3RyaW5nKTogTGlzdDxCb29rU291cmNlPgoKICAgIEBRdWVyeSgKICAgICAgICAiIiJzZWxlY3QgKiBmcm9tIGJvb2tfc291cmNlc19wYXJ0IAogICAgICAgIHdoZXJlIGVuYWJsZWQgPSAxIAogICAgICAgIGFuZCAoYm9va1NvdXJjZUdyb3VwID0gOmdyb3VwCiAgICAgICAgICAgIG9yIGJvb2tTb3VyY2VHcm91cCBsaWtlIDpncm91cCB8fCAnLCUnIAogICAgICAgICAgICBvciBib29rU291cmNlR3JvdXAgbGlrZSAgJyUsJyB8fCA6Z3JvdXAKICAgICAgICAgICAgb3IgYm9va1NvdXJjZUdyb3VwIGxpa2UgICclLCcgfHwgOmdyb3VwIHx8ICcsJScpCiAgICAgICAgb3JkZXIgYnkgY3VzdG9tT3JkZXIgYXNjIiIiCiAgICApCiAgICBmdW4gZ2V0RW5hYmxlZFBhcnRCeUdyb3VwKGdyb3VwOiBTdHJpbmcpOiBMaXN0PEJvb2tTb3VyY2VQYXJ0PgoKICAgIEBRdWVyeSgKICAgICAgICAiIiJzZWxlY3QgKiBmcm9tIGJvb2tfc291cmNlcyAKICAgICAgICB3aGVyZSBib29rVXJsUGF0dGVybiAhPSAnTk9ORScgYW5kIGJvb2tTb3VyY2VUeXBlID0gOnR5cGUgb3JkZXIgYnkgY3VzdG9tT3JkZXIgYXNjIiIiCiAgICApCiAgICBmdW4gZ2V0RW5hYmxlZEJ5VHlwZSh0eXBlOiBJbnQpOiBMaXN0PEJvb2tTb3VyY2U+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGJvb2tfc291cmNlcyB3aGVyZSBlbmFibGVkID0gMSBhbmQgYm9va1NvdXJjZVVybCA9IDpiYXNlVXJsIikKICAgIGZ1biBnZXRCb29rU291cmNlQWRkQm9vayhiYXNlVXJsOiBTdHJpbmcpOiBCb29rU291cmNlPwoKICAgIEBnZXQ6UXVlcnkoCiAgICAgICAgIiIic2VsZWN0IGJwLiogCiAgICAgICAgZnJvbSBib29rX3NvdXJjZXMgYiBqb2luIGJvb2tfc291cmNlc19wYXJ0IGJwIG9uIGIuYm9va1NvdXJjZVVybCA9IGJwLmJvb2tTb3VyY2VVcmwKICAgICAgICB3aGVyZSBiLmVuYWJsZWQgPSAxIAogICAgICAgIGFuZCB0cmltKGIuYm9va1VybFBhdHRlcm4pIDw+ICcnIAogICAgICAgIGFuZCB0cmltKGIuYm9va1VybFBhdHRlcm4pIDw+ICdOT05FJyAKICAgICAgICBvcmRlciBieSBiLmN1c3RvbU9yZGVyIiIiCiAgICApCiAgICB2YWwgaGFzQm9va1VybFBhdHRlcm46IExpc3Q8Qm9va1NvdXJjZVBhcnQ+CgogICAgQGdldDpRdWVyeSgic2VsZWN0ICogZnJvbSBib29rX3NvdXJjZXMgd2hlcmUgYm9va1NvdXJjZUdyb3VwIGlzIG51bGwgb3IgYm9va1NvdXJjZUdyb3VwID0gJyciKQogICAgdmFsIG5vR3JvdXA6IExpc3Q8Qm9va1NvdXJjZT4KCiAgICBAZ2V0OlF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGJvb2tfc291cmNlcyBvcmRlciBieSBjdXN0b21PcmRlciBhc2MiKQogICAgdmFsIGFsbDogTGlzdDxCb29rU291cmNlPgoKICAgIEBnZXQ6UXVlcnkoInNlbGVjdCAqIGZyb20gYm9va19zb3VyY2VzX3BhcnQgb3JkZXIgYnkgY3VzdG9tT3JkZXIgYXNjIikKICAgIHZhbCBhbGxQYXJ0OiBMaXN0PEJvb2tTb3VyY2VQYXJ0PgoKICAgIEBnZXQ6UXVlcnkoInNlbGVjdCAqIGZyb20gYm9va19zb3VyY2VzIHdoZXJlIGVuYWJsZWQgPSAxIG9yZGVyIGJ5IGN1c3RvbU9yZGVyIikKICAgIHZhbCBhbGxFbmFibGVkOiBMaXN0PEJvb2tTb3VyY2U+CgogICAgQGdldDpRdWVyeSgic2VsZWN0ICogZnJvbSBib29rX3NvdXJjZXNfcGFydCB3aGVyZSBlbmFibGVkID0gMSBvcmRlciBieSBjdXN0b21PcmRlciBhc2MiKQogICAgdmFsIGFsbEVuYWJsZWRQYXJ0OiBMaXN0PEJvb2tTb3VyY2VQYXJ0PgoKICAgIEBnZXQ6UXVlcnkoInNlbGVjdCAqIGZyb20gYm9va19zb3VyY2VzIHdoZXJlIGVuYWJsZWQgPSAwIG9yZGVyIGJ5IGN1c3RvbU9yZGVyIikKICAgIHZhbCBhbGxEaXNhYmxlZDogTGlzdDxCb29rU291cmNlPgoKICAgIEBnZXQ6UXVlcnkoCiAgICAgICAgIiIic2VsZWN0ICogZnJvbSBib29rX3NvdXJjZXMgCiAgICAgICAgd2hlcmUgYm9va1NvdXJjZUdyb3VwIGlzIG51bGwgb3IgYm9va1NvdXJjZUdyb3VwID0gJycgb3IgYm9va1NvdXJjZUdyb3VwIGxpa2UgJyXmnKrliIbnu4QlJyIiIgogICAgKQogICAgdmFsIGFsbE5vR3JvdXA6IExpc3Q8Qm9va1NvdXJjZT4KCiAgICBAZ2V0OlF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGJvb2tfc291cmNlcyB3aGVyZSBlbmFibGVkRXhwbG9yZSA9IDEgb3JkZXIgYnkgY3VzdG9tT3JkZXIiKQogICAgdmFsIGFsbEVuYWJsZWRFeHBsb3JlOiBMaXN0PEJvb2tTb3VyY2U+CgogICAgQGdldDpRdWVyeSgic2VsZWN0ICogZnJvbSBib29rX3NvdXJjZXMgd2hlcmUgZW5hYmxlZEV4cGxvcmUgPSAwIG9yZGVyIGJ5IGN1c3RvbU9yZGVyIikKICAgIHZhbCBhbGxEaXNhYmxlZEV4cGxvcmU6IExpc3Q8Qm9va1NvdXJjZT4KCiAgICBAZ2V0OlF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGJvb2tfc291cmNlcyB3aGVyZSBsb2dpblVybCBpcyBub3QgbnVsbCBhbmQgbG9naW5VcmwgIT0gJyciKQogICAgdmFsIGFsbExvZ2luOiBMaXN0PEJvb2tTb3VyY2U+CgogICAgQGdldDpRdWVyeSgKICAgICAgICAiIiJzZWxlY3QgYnAuKgogICAgICAgIGZyb20gYm9va19zb3VyY2VzIGIgam9pbiBib29rX3NvdXJjZXNfcGFydCBicCBvbiBiLmJvb2tTb3VyY2VVcmwgPSBicC5ib29rU291cmNlVXJsIAogICAgICAgIHdoZXJlIGIuZW5hYmxlZCA9IDEgYW5kIGIuYm9va1NvdXJjZVR5cGUgPSAwIG9yZGVyIGJ5IGIuY3VzdG9tT3JkZXIiIiIKICAgICkKICAgIHZhbCBhbGxUZXh0RW5hYmxlZFBhcnQ6IExpc3Q8Qm9va1NvdXJjZVBhcnQ+CgogICAgQGdldDpRdWVyeSgKICAgICAgICAiIiJzZWxlY3QgZGlzdGluY3QgYm9va1NvdXJjZUdyb3VwIGZyb20gYm9va19zb3VyY2VzIAogICAgICAgIHdoZXJlIHRyaW0oYm9va1NvdXJjZUdyb3VwKSA8PiAnJyIiIgogICAgKQogICAgdmFsIGFsbEdyb3Vwc1VuUHJvY2Vzc2VkOiBMaXN0PFN0cmluZz4KCiAgICBAZ2V0OlF1ZXJ5KAogICAgICAgICIiInNlbGVjdCBkaXN0aW5jdCBib29rU291cmNlR3JvdXAgZnJvbSBib29rX3NvdXJjZXMgCiAgICAgICAgd2hlcmUgZW5hYmxlZCA9IDEgYW5kIHRyaW0oYm9va1NvdXJjZUdyb3VwKSA8PiAnJyIiIgogICAgKQogICAgdmFsIGFsbEVuYWJsZWRHcm91cHNVblByb2Nlc3NlZDogTGlzdDxTdHJpbmc+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGJvb2tfc291cmNlcyB3aGVyZSBib29rU291cmNlVXJsID0gOmtleSIpCiAgICBmdW4gZ2V0Qm9va1NvdXJjZShrZXk6IFN0cmluZyk6IEJvb2tTb3VyY2U/CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGJvb2tfc291cmNlc19wYXJ0IHdoZXJlIGJvb2tTb3VyY2VVcmwgPSA6a2V5IikKICAgIGZ1biBnZXRCb29rU291cmNlUGFydChrZXk6IFN0cmluZyk6IEJvb2tTb3VyY2VQYXJ0PwoKICAgIEBRdWVyeSgic2VsZWN0IGNvdW50KCopIGZyb20gYm9va19zb3VyY2VzIikKICAgIGZ1biBhbGxDb3VudCgpOiBJbnQKCiAgICBAUXVlcnkoIlNFTEVDVCBFWElTVFMoc2VsZWN0IDEgZnJvbSBib29rX3NvdXJjZXMgd2hlcmUgYm9va1NvdXJjZVVybCA9IDprZXkpIikKICAgIGZ1biBoYXMoa2V5OiBTdHJpbmcpOiBCb29sZWFuCgogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LlJFUExBQ0UpCiAgICBmdW4gaW5zZXJ0KHZhcmFyZyBib29rU291cmNlOiBCb29rU291cmNlKQoKICAgIEBVcGRhdGUKICAgIGZ1biB1cGRhdGUodmFyYXJnIGJvb2tTb3VyY2U6IEJvb2tTb3VyY2UpCgogICAgQERlbGV0ZQogICAgZnVuIGRlbGV0ZSh2YXJhcmcgYm9va1NvdXJjZTogQm9va1NvdXJjZSkKCiAgICBAUXVlcnkoImRlbGV0ZSBmcm9tIGJvb2tfc291cmNlcyB3aGVyZSBib29rU291cmNlVXJsID0gOmtleSIpCiAgICBmdW4gZGVsZXRlKGtleTogU3RyaW5nKQoKICAgIEBUcmFuc2FjdGlvbgogICAgZnVuIGRlbGV0ZShib29rU291cmNlczogTGlzdDxCb29rU291cmNlUGFydD4pIHsKICAgICAgICBmb3IgKGJzIGluIGJvb2tTb3VyY2VzKSB7CiAgICAgICAgICAgIGRlbGV0ZShicy5ib29rU291cmNlVXJsKQogICAgICAgIH0KICAgIH0KCiAgICBAZ2V0OlF1ZXJ5KCJzZWxlY3QgbWluKGN1c3RvbU9yZGVyKSBmcm9tIGJvb2tfc291cmNlcyIpCiAgICB2YWwgbWluT3JkZXI6IEludAoKICAgIEBnZXQ6UXVlcnkoInNlbGVjdCBtYXgoY3VzdG9tT3JkZXIpIGZyb20gYm9va19zb3VyY2VzIikKICAgIHZhbCBtYXhPcmRlcjogSW50CgogICAgQGdldDpRdWVyeSgKICAgICAgICAiIiJzZWxlY3QgZXhpc3RzIChzZWxlY3QgMSAKICAgICAgICBmcm9tIGJvb2tfc291cmNlcyBncm91cCBieSBjdXN0b21PcmRlciBoYXZpbmcgY291bnQoY3VzdG9tT3JkZXIpID4gMSkiIiIKICAgICkKICAgIHZhbCBoYXNEdXBsaWNhdGVPcmRlcjogQm9vbGVhbgoKICAgIEBRdWVyeSgidXBkYXRlIGJvb2tfc291cmNlcyBzZXQgZW5hYmxlZCA9IDplbmFibGUgd2hlcmUgYm9va1NvdXJjZVVybCA9IDpib29rU291cmNlVXJsIikKICAgIGZ1biBlbmFibGUoYm9va1NvdXJjZVVybDogU3RyaW5nLCBlbmFibGU6IEJvb2xlYW4pCgogICAgQFRyYW5zYWN0aW9uCiAgICBmdW4gZW5hYmxlKGVuYWJsZTogQm9vbGVhbiwgYm9va1NvdXJjZXM6IExpc3Q8Qm9va1NvdXJjZVBhcnQ+KSB7CiAgICAgICAgZm9yIChicyBpbiBib29rU291cmNlcykgewogICAgICAgICAgICBlbmFibGUoYnMuYm9va1NvdXJjZVVybCwgZW5hYmxlKQogICAgICAgIH0KICAgIH0KCiAgICBAUXVlcnkoInVwZGF0ZSBib29rX3NvdXJjZXMgc2V0IGVuYWJsZWRFeHBsb3JlID0gOmVuYWJsZSB3aGVyZSBib29rU291cmNlVXJsID0gOmJvb2tTb3VyY2VVcmwiKQogICAgZnVuIGVuYWJsZUV4cGxvcmUoYm9va1NvdXJjZVVybDogU3RyaW5nLCBlbmFibGU6IEJvb2xlYW4pCgogICAgQFRyYW5zYWN0aW9uCiAgICBmdW4gZW5hYmxlRXhwbG9yZShlbmFibGU6IEJvb2xlYW4sIGJvb2tTb3VyY2VzOiBMaXN0PEJvb2tTb3VyY2VQYXJ0PikgewogICAgICAgIGZvciAoYnMgaW4gYm9va1NvdXJjZXMpIHsKICAgICAgICAgICAgZW5hYmxlRXhwbG9yZShicy5ib29rU291cmNlVXJsLCBlbmFibGUpCiAgICAgICAgfQogICAgfQoKICAgIEBRdWVyeSgKICAgICAgICAiIiJ1cGRhdGUgYm9va19zb3VyY2VzIAogICAgICAgIHNldCBjdXN0b21PcmRlciA9IDpjdXN0b21PcmRlciB3aGVyZSBib29rU291cmNlVXJsID0gOmJvb2tTb3VyY2VVcmwiIiIKICAgICkKICAgIGZ1biB1cE9yZGVyKGJvb2tTb3VyY2VVcmw6IFN0cmluZywgY3VzdG9tT3JkZXI6IEludCkKCiAgICBAVHJhbnNhY3Rpb24KICAgIGZ1biB1cE9yZGVyKGJvb2tTb3VyY2VzOiBMaXN0PEJvb2tTb3VyY2VQYXJ0PikgewogICAgICAgIGZvciAoYnMgaW4gYm9va1NvdXJjZXMpIHsKICAgICAgICAgICAgdXBPcmRlcihicy5ib29rU291cmNlVXJsLCBicy5jdXN0b21PcmRlcikKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwT3JkZXIoYm9va1NvdXJjZTogQm9va1NvdXJjZVBhcnQpIHsKICAgICAgICB1cE9yZGVyKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgYm9va1NvdXJjZS5jdXN0b21PcmRlcikKICAgIH0KCiAgICBAUXVlcnkoCiAgICAgICAgIiIidXBkYXRlIGJvb2tfc291cmNlcyAKICAgICAgICBzZXQgYm9va1NvdXJjZUdyb3VwID0gOmJvb2tTb3VyY2VHcm91cCB3aGVyZSBib29rU291cmNlVXJsID0gOmJvb2tTb3VyY2VVcmwiIiIKICAgICkKICAgIGZ1biB1cEdyb3VwKGJvb2tTb3VyY2VVcmw6IFN0cmluZywgYm9va1NvdXJjZUdyb3VwOiBTdHJpbmcpCgogICAgQFRyYW5zYWN0aW9uCiAgICBmdW4gdXBHcm91cChib29rU291cmNlczogTGlzdDxCb29rU291cmNlUGFydD4pIHsKICAgICAgICBmb3IgKGJzIGluIGJvb2tTb3VyY2VzKSB7CiAgICAgICAgICAgIGJzLmJvb2tTb3VyY2VHcm91cD8ubGV0IHsgdXBHcm91cChicy5ib29rU291cmNlVXJsLCBpdCkgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWFsR3JvdXBzKGxpc3Q6IExpc3Q8U3RyaW5nPik6IExpc3Q8U3RyaW5nPiB7CiAgICAgICAgdmFsIGdyb3VwcyA9IGxpbmtlZFNldE9mPFN0cmluZz4oKQogICAgICAgIGxpc3QuZm9yRWFjaCB7CiAgICAgICAgICAgIGl0LnNwbGl0Tm90QmxhbmsoQXBwUGF0dGVybi5zcGxpdEdyb3VwUmVnZXgpLmZvckVhY2ggeyBncm91cCAtPgogICAgICAgICAgICAgICAgZ3JvdXBzLmFkZChncm91cCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gZ3JvdXBzLnNvcnRlZFdpdGggeyBvMSwgbzIgLT4KICAgICAgICAgICAgbzEuY25Db21wYXJlKG8yKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYWxsR3JvdXBzKCk6IExpc3Q8U3RyaW5nPiA9IGRlYWxHcm91cHMoYWxsR3JvdXBzVW5Qcm9jZXNzZWQpCgogICAgZnVuIGFsbEVuYWJsZWRHcm91cHMoKTogTGlzdDxTdHJpbmc+ID0gZGVhbEdyb3VwcyhhbGxFbmFibGVkR3JvdXBzVW5Qcm9jZXNzZWQpCgogICAgZnVuIGZsb3dHcm91cHMoKTogRmxvdzxMaXN0PFN0cmluZz4+IHsKICAgICAgICByZXR1cm4gZmxvd0dyb3Vwc1VuUHJvY2Vzc2VkKCkubWFwIHsgbGlzdCAtPgogICAgICAgICAgICBkZWFsR3JvdXBzKGxpc3QpCiAgICAgICAgfS5mbG93T24oSU8pCiAgICB9CgogICAgZnVuIGZsb3dFeHBsb3JlR3JvdXBzKCk6IEZsb3c8TGlzdDxTdHJpbmc+PiB7CiAgICAgICAgcmV0dXJuIGZsb3dFeHBsb3JlR3JvdXBzVW5Qcm9jZXNzZWQoKS5tYXAgeyBsaXN0IC0+CiAgICAgICAgICAgIGRlYWxHcm91cHMobGlzdCkKICAgICAgICB9LmZsb3dPbihJTykKICAgIH0KCiAgICBmdW4gZmxvd0VuYWJsZWRHcm91cHMoKTogRmxvdzxMaXN0PFN0cmluZz4+IHsKICAgICAgICByZXR1cm4gZmxvd0VuYWJsZWRHcm91cHNVblByb2Nlc3NlZCgpLm1hcCB7IGxpc3QgLT4KICAgICAgICAgICAgZGVhbEdyb3VwcyhsaXN0KQogICAgICAgIH0uZmxvd09uKElPKQogICAgfQp9
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Delete
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import androidx.room.Transaction
+import androidx.room.Update
+import io.legado.app.constant.AppPattern
+import io.legado.app.data.entities.BookSource
+import io.legado.app.data.entities.BookSourcePart
+import io.legado.app.utils.cnCompare
+import io.legado.app.utils.splitNotBlank
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.map
+
+@Dao
+interface BookSourceDao {
+
+    @Query("select * from book_sources_part order by customOrder asc")
+    fun flowAll(): Flow<List<BookSourcePart>>
+
+    @Query(
+        """select bp.*
+        from book_sources b join book_sources_part bp on b.bookSourceUrl = bp.bookSourceUrl 
+        where b.bookSourceName like '%' || :searchKey || '%'
+        or b.bookSourceGroup like '%' || :searchKey || '%'
+        or b.bookSourceUrl like '%' || :searchKey || '%'
+        or b.bookSourceComment like '%' || :searchKey || '%' 
+        order by b.customOrder asc"""
+    )
+    fun flowSearch(searchKey: String): Flow<List<BookSourcePart>>
+
+    @Query(
+        """select * from book_sources 
+        where bookSourceName like '%' || :searchKey || '%'
+        or bookSourceGroup like '%' || :searchKey || '%'
+        or bookSourceUrl like '%' || :searchKey || '%'
+        or bookSourceComment like '%' || :searchKey || '%' 
+        order by customOrder asc"""
+    )
+    fun search(searchKey: String): List<BookSource>
+
+    @Query(
+        """select bp.*
+        from book_sources b join book_sources_part bp on b.bookSourceUrl = bp.bookSourceUrl 
+        where b.enabled = 1 
+        and (b.bookSourceName like '%' || :searchKey || '%' 
+        or b.bookSourceGroup like '%' || :searchKey || '%' 
+        or b.bookSourceUrl like '%' || :searchKey || '%'  
+        or b.bookSourceComment like '%' || :searchKey || '%')
+        order by b.customOrder asc"""
+    )
+    fun flowSearchEnabled(searchKey: String): Flow<List<BookSourcePart>>
+
+    @Query(
+        """select * from book_sources_part 
+        where bookSourceGroup = :searchKey
+        or bookSourceGroup like :searchKey || ',%' 
+        or bookSourceGroup like  '%,' || :searchKey
+        or bookSourceGroup like  '%,' || :searchKey || ',%' 
+        order by customOrder asc"""
+    )
+    fun flowGroupSearch(searchKey: String): Flow<List<BookSourcePart>>
+
+    @Query(
+        """select * from book_sources 
+        where bookSourceGroup = :searchKey
+        or bookSourceGroup like :searchKey || ',%' 
+        or bookSourceGroup like  '%,' || :searchKey
+        or bookSourceGroup like  '%,' || :searchKey || ',%' 
+        order by customOrder asc"""
+    )
+    fun groupSearch(searchKey: String): List<BookSource>
+
+    @Query("select * from book_sources_part where enabled = 1 order by customOrder asc")
+    fun flowEnabled(): Flow<List<BookSourcePart>>
+
+    @Query("select * from book_sources_part where enabled = 0 order by customOrder asc")
+    fun flowDisabled(): Flow<List<BookSourcePart>>
+
+    @Query(
+        """select * from book_sources_part 
+        where enabledExplore = 1 and hasExploreUrl = 1 order by customOrder asc"""
+    )
+    fun flowExplore(): Flow<List<BookSourcePart>>
+
+    @Query("select * from book_sources_part where hasLoginUrl = 1 order by customOrder asc")
+    fun flowLogin(): Flow<List<BookSourcePart>>
+
+    @Query(
+        """select * from book_sources_part 
+        where bookSourceGroup is null or bookSourceGroup = '' or bookSourceGroup like '%未分组%'
+        order by customOrder asc"""
+    )
+    fun flowNoGroup(): Flow<List<BookSourcePart>>
+
+    @Query("select * from book_sources_part where enabledExplore = 1 order by customOrder asc")
+    fun flowEnabledExplore(): Flow<List<BookSourcePart>>
+
+    @Query("select * from book_sources_part where enabledExplore = 0 order by customOrder asc")
+    fun flowDisabledExplore(): Flow<List<BookSourcePart>>
+
+    @Query(
+        """select * from book_sources_part 
+        where enabledExplore = 1 
+        and hasExploreUrl = 1 
+        and (bookSourceGroup like '%' || :key || '%' 
+            or bookSourceName like '%' || :key || '%') 
+        order by customOrder asc"""
+    )
+    fun flowExplore(key: String): Flow<List<BookSourcePart>>
+
+    @Query(
+        """select * from book_sources_part 
+        where enabledExplore = 1 
+        and hasExploreUrl = 1 
+        and (bookSourceGroup = :key
+            or bookSourceGroup like :key || ',%' 
+            or bookSourceGroup like  '%,' || :key
+            or bookSourceGroup like  '%,' || :key || ',%') 
+        order by customOrder asc"""
+    )
+    fun flowGroupExplore(key: String): Flow<List<BookSourcePart>>
+
+    @Query("select distinct bookSourceGroup from book_sources where trim(bookSourceGroup) <> ''")
+    fun flowGroupsUnProcessed(): Flow<List<String>>
+
+    @Query(
+        """select distinct bookSourceGroup from book_sources 
+        where enabled = 1 and trim(bookSourceGroup) <> ''"""
+    )
+    fun flowEnabledGroupsUnProcessed(): Flow<List<String>>
+
+    @Query(
+        """select distinct bookSourceGroup from book_sources 
+        where enabledExplore = 1 
+        and trim(exploreUrl) <> '' 
+        and trim(bookSourceGroup) <> ''
+        order by customOrder"""
+    )
+    fun flowExploreGroupsUnProcessed(): Flow<List<String>>
+
+    @Query(
+        """select * from book_sources 
+        where bookSourceGroup like '%' || :group || '%' order by customOrder asc"""
+    )
+    fun getByGroup(group: String): List<BookSource>
+
+    @Query(
+        """select * from book_sources 
+        where enabled = 1 
+        and (bookSourceGroup = :group
+            or bookSourceGroup like :group || ',%' 
+            or bookSourceGroup like  '%,' || :group
+            or bookSourceGroup like  '%,' || :group || ',%')
+        order by customOrder asc"""
+    )
+    fun getEnabledByGroup(group: String): List<BookSource>
+
+    @Query(
+        """select * from book_sources_part 
+        where enabled = 1 
+        and (bookSourceGroup = :group
+            or bookSourceGroup like :group || ',%' 
+            or bookSourceGroup like  '%,' || :group
+            or bookSourceGroup like  '%,' || :group || ',%')
+        order by customOrder asc"""
+    )
+    fun getEnabledPartByGroup(group: String): List<BookSourcePart>
+
+    @Query(
+        """select * from book_sources 
+        where bookUrlPattern != 'NONE' and bookSourceType = :type order by customOrder asc"""
+    )
+    fun getEnabledByType(type: Int): List<BookSource>
+
+    @Query("select * from book_sources where enabled = 1 and bookSourceUrl = :baseUrl")
+    fun getBookSourceAddBook(baseUrl: String): BookSource?
+
+    @get:Query(
+        """select bp.* 
+        from book_sources b join book_sources_part bp on b.bookSourceUrl = bp.bookSourceUrl
+        where b.enabled = 1 
+        and trim(b.bookUrlPattern) <> '' 
+        and trim(b.bookUrlPattern) <> 'NONE' 
+        order by b.customOrder"""
+    )
+    val hasBookUrlPattern: List<BookSourcePart>
+
+    @get:Query("select * from book_sources where bookSourceGroup is null or bookSourceGroup = ''")
+    val noGroup: List<BookSource>
+
+    @get:Query("select * from book_sources order by customOrder asc")
+    val all: List<BookSource>
+
+    @get:Query("select * from book_sources_part order by customOrder asc")
+    val allPart: List<BookSourcePart>
+
+    @get:Query("select * from book_sources where enabled = 1 order by customOrder")
+    val allEnabled: List<BookSource>
+
+    @get:Query("select * from book_sources_part where enabled = 1 order by customOrder asc")
+    val allEnabledPart: List<BookSourcePart>
+
+    @get:Query("select * from book_sources where enabled = 0 order by customOrder")
+    val allDisabled: List<BookSource>
+
+    @get:Query(
+        """select * from book_sources 
+        where bookSourceGroup is null or bookSourceGroup = '' or bookSourceGroup like '%未分组%'"""
+    )
+    val allNoGroup: List<BookSource>
+
+    @get:Query("select * from book_sources where enabledExplore = 1 order by customOrder")
+    val allEnabledExplore: List<BookSource>
+
+    @get:Query("select * from book_sources where enabledExplore = 0 order by customOrder")
+    val allDisabledExplore: List<BookSource>
+
+    @get:Query("select * from book_sources where loginUrl is not null and loginUrl != ''")
+    val allLogin: List<BookSource>
+
+    @get:Query(
+        """select bp.*
+        from book_sources b join book_sources_part bp on b.bookSourceUrl = bp.bookSourceUrl 
+        where b.enabled = 1 and b.bookSourceType = 0 order by b.customOrder"""
+    )
+    val allTextEnabledPart: List<BookSourcePart>
+
+    @get:Query(
+        """select distinct bookSourceGroup from book_sources 
+        where trim(bookSourceGroup) <> ''"""
+    )
+    val allGroupsUnProcessed: List<String>
+
+    @get:Query(
+        """select distinct bookSourceGroup from book_sources 
+        where enabled = 1 and trim(bookSourceGroup) <> ''"""
+    )
+    val allEnabledGroupsUnProcessed: List<String>
+
+    @Query("select * from book_sources where bookSourceUrl = :key")
+    fun getBookSource(key: String): BookSource?
+
+    @Query("select * from book_sources_part where bookSourceUrl = :key")
+    fun getBookSourcePart(key: String): BookSourcePart?
+
+    @Query("select count(*) from book_sources")
+    fun allCount(): Int
+
+    @Query("SELECT EXISTS(select 1 from book_sources where bookSourceUrl = :key)")
+    fun has(key: String): Boolean
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg bookSource: BookSource)
+
+    @Update
+    fun update(vararg bookSource: BookSource)
+
+    @Delete
+    fun delete(vararg bookSource: BookSource)
+
+    @Query("delete from book_sources where bookSourceUrl = :key")
+    fun delete(key: String)
+
+    @Transaction
+    fun delete(bookSources: List<BookSourcePart>) {
+        for (bs in bookSources) {
+            delete(bs.bookSourceUrl)
+        }
+    }
+
+    @get:Query("select min(customOrder) from book_sources")
+    val minOrder: Int
+
+    @get:Query("select max(customOrder) from book_sources")
+    val maxOrder: Int
+
+    @get:Query(
+        """select exists (select 1 
+        from book_sources group by customOrder having count(customOrder) > 1)"""
+    )
+    val hasDuplicateOrder: Boolean
+
+    @Query("update book_sources set enabled = :enable where bookSourceUrl = :bookSourceUrl")
+    fun enable(bookSourceUrl: String, enable: Boolean)
+
+    @Transaction
+    fun enable(enable: Boolean, bookSources: List<BookSourcePart>) {
+        for (bs in bookSources) {
+            enable(bs.bookSourceUrl, enable)
+        }
+    }
+
+    @Query("update book_sources set enabledExplore = :enable where bookSourceUrl = :bookSourceUrl")
+    fun enableExplore(bookSourceUrl: String, enable: Boolean)
+
+    @Transaction
+    fun enableExplore(enable: Boolean, bookSources: List<BookSourcePart>) {
+        for (bs in bookSources) {
+            enableExplore(bs.bookSourceUrl, enable)
+        }
+    }
+
+    @Query(
+        """update book_sources 
+        set customOrder = :customOrder where bookSourceUrl = :bookSourceUrl"""
+    )
+    fun upOrder(bookSourceUrl: String, customOrder: Int)
+
+    @Transaction
+    fun upOrder(bookSources: List<BookSourcePart>) {
+        for (bs in bookSources) {
+            upOrder(bs.bookSourceUrl, bs.customOrder)
+        }
+    }
+
+    fun upOrder(bookSource: BookSourcePart) {
+        upOrder(bookSource.bookSourceUrl, bookSource.customOrder)
+    }
+
+    @Query(
+        """update book_sources 
+        set bookSourceGroup = :bookSourceGroup where bookSourceUrl = :bookSourceUrl"""
+    )
+    fun upGroup(bookSourceUrl: String, bookSourceGroup: String)
+
+    @Transaction
+    fun upGroup(bookSources: List<BookSourcePart>) {
+        for (bs in bookSources) {
+            bs.bookSourceGroup?.let { upGroup(bs.bookSourceUrl, it) }
+        }
+    }
+
+    private fun dealGroups(list: List<String>): List<String> {
+        val groups = linkedSetOf<String>()
+        list.forEach {
+            it.splitNotBlank(AppPattern.splitGroupRegex).forEach { group ->
+                groups.add(group)
+            }
+        }
+        return groups.sortedWith { o1, o2 ->
+            o1.cnCompare(o2)
+        }
+    }
+
+    fun allGroups(): List<String> = dealGroups(allGroupsUnProcessed)
+
+    fun allEnabledGroups(): List<String> = dealGroups(allEnabledGroupsUnProcessed)
+
+    fun flowGroups(): Flow<List<String>> {
+        return flowGroupsUnProcessed().map { list ->
+            dealGroups(list)
+        }.flowOn(IO)
+    }
+
+    fun flowExploreGroups(): Flow<List<String>> {
+        return flowExploreGroupsUnProcessed().map { list ->
+            dealGroups(list)
+        }.flowOn(IO)
+    }
+
+    fun flowEnabledGroups(): Flow<List<String>> {
+        return flowEnabledGroupsUnProcessed().map { list ->
+            dealGroups(list)
+        }.flowOn(IO)
+    }
+}

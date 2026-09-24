@@ -1,1 +1,16 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5yZWFkCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXcKCmNsYXNzIFZpc2libGVXZWJWaWV3KAogICAgY29udGV4dDogQ29udGV4dCwKICAgIGF0dHJzOiBBdHRyaWJ1dGVTZXQ/ID0gbnVsbAopIDogV2ViVmlldyhjb250ZXh0LCBhdHRycykgewoKICAgIG92ZXJyaWRlIGZ1biBvbldpbmRvd1Zpc2liaWxpdHlDaGFuZ2VkKHZpc2liaWxpdHk6IEludCkgewogICAgICAgIHN1cGVyLm9uV2luZG93VmlzaWJpbGl0eUNoYW5nZWQoVklTSUJMRSkKICAgIH0KCn0=
+package io.legado.app.ui.rss.read
+
+import android.content.Context
+import android.util.AttributeSet
+import android.webkit.WebView
+
+class VisibleWebView(
+    context: Context,
+    attrs: AttributeSet? = null
+) : WebView(context, attrs) {
+
+    override fun onWindowVisibilityChanged(visibility: Int) {
+        super.onWindowVisibilityChanged(VISIBLE)
+    }
+
+}

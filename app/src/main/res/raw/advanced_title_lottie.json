@@ -1,1 +1,163 @@
-ewogICJ2IjogIjUuOS42IiwKICAiZnIiOiA2MCwKICAiaXAiOiAwLAogICJvcCI6IDEyMCwKICAidyI6IDcyMCwKICAiaCI6IDIxMCwKICAibm0iOiAibGVnYWRvX2J1aWx0aW5fYWR2YW5jZWRfdGl0bGUiLAogICJkZGQiOiAwLAogICJhc3NldHMiOiBbXSwKICAiZm9udHMiOiB7CiAgICAibGlzdCI6IFsKICAgICAgewogICAgICAgICJmTmFtZSI6ICJsZWdhZG9fZGVmYXVsdF9mb250IiwKICAgICAgICAiZkZhbWlseSI6ICJzYW5zLXNlcmlmIiwKICAgICAgICAiZlN0eWxlIjogIlJlZ3VsYXIiLAogICAgICAgICJhc2NlbnQiOiA3NQogICAgICB9CiAgICBdCiAgfSwKICAibGF5ZXJzIjogWwogICAgewogICAgICAiZGRkIjogMCwKICAgICAgImluZCI6IDEsCiAgICAgICJ0eSI6IDUsCiAgICAgICJubSI6ICJjaGFwdGVyX251bWJlciIsCiAgICAgICJzciI6IDEsCiAgICAgICJrcyI6IHsKICAgICAgICAibyI6IHsgImEiOiAwLCAiayI6IDcyIH0sCiAgICAgICAgInIiOiB7ICJhIjogMCwgImsiOiAwIH0sCiAgICAgICAgInAiOiB7ICJhIjogMCwgImsiOiBbMzYwLCA1OCwgMF0gfSwKICAgICAgICAiYSI6IHsgImEiOiAwLCAiayI6IFswLCAwLCAwXSB9LAogICAgICAgICJzIjogeyAiYSI6IDAsICJrIjogWzEwMCwgMTAwLCAxMDBdIH0KICAgICAgfSwKICAgICAgInQiOiB7CiAgICAgICAgImQiOiB7CiAgICAgICAgICAiayI6IFsKICAgICAgICAgICAgewogICAgICAgICAgICAgICJzIjogewogICAgICAgICAgICAgICAgInMiOiAyOCwKICAgICAgICAgICAgICAgICJmIjogImxlZ2Fkb19kZWZhdWx0X2ZvbnQiLAogICAgICAgICAgICAgICAgInQiOiAiJHtzMX0iLAogICAgICAgICAgICAgICAgImoiOiAyLAogICAgICAgICAgICAgICAgInRyIjogOTAsCiAgICAgICAgICAgICAgICAibGgiOiAzNCwKICAgICAgICAgICAgICAgICJscyI6IDAsCiAgICAgICAgICAgICAgICAiZmMiOiBbMC40OCwgMC40OCwgMC40OF0KICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICJ0IjogMAogICAgICAgICAgICB9CiAgICAgICAgICBdCiAgICAgICAgfSwKICAgICAgICAicCI6IHt9LAogICAgICAgICJtIjogewogICAgICAgICAgImciOiAxLAogICAgICAgICAgImEiOiB7ICJhIjogMCwgImsiOiBbMCwgMF0gfQogICAgICAgIH0KICAgICAgfSwKICAgICAgImlwIjogMCwKICAgICAgIm9wIjogMTIwLAogICAgICAic3QiOiAwLAogICAgICAiYm0iOiAwCiAgICB9LAogICAgewogICAgICAiZGRkIjogMCwKICAgICAgImluZCI6IDIsCiAgICAgICJ0eSI6IDUsCiAgICAgICJubSI6ICJjaGFwdGVyX3RpdGxlIiwKICAgICAgInNyIjogMSwKICAgICAgImtzIjogewogICAgICAgICJvIjogeyAiYSI6IDAsICJrIjogMTAwIH0sCiAgICAgICAgInIiOiB7ICJhIjogMCwgImsiOiAwIH0sCiAgICAgICAgInAiOiB7ICJhIjogMCwgImsiOiBbMzYwLCAxMjQsIDBdIH0sCiAgICAgICAgImEiOiB7ICJhIjogMCwgImsiOiBbMCwgMCwgMF0gfSwKICAgICAgICAicyI6IHsgImEiOiAwLCAiayI6IFsxMDAsIDEwMCwgMTAwXSB9CiAgICAgIH0sCiAgICAgICJ0IjogewogICAgICAgICJkIjogewogICAgICAgICAgImsiOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAicyI6IHsKICAgICAgICAgICAgICAgICJzIjogNDgsCiAgICAgICAgICAgICAgICAiZiI6ICJsZWdhZG9fZGVmYXVsdF9mb250IiwKICAgICAgICAgICAgICAgICJ0IjogIiR7czJ9IiwKICAgICAgICAgICAgICAgICJqIjogMiwKICAgICAgICAgICAgICAgICJ0ciI6IDEwLAogICAgICAgICAgICAgICAgImxoIjogNTgsCiAgICAgICAgICAgICAgICAibHMiOiAwLAogICAgICAgICAgICAgICAgImZjIjogWzAuMzYsIDAuMzYsIDAuMzZdCiAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAidCI6IDAKICAgICAgICAgICAgfQogICAgICAgICAgXQogICAgICAgIH0sCiAgICAgICAgInAiOiB7fSwKICAgICAgICAibSI6IHsKICAgICAgICAgICJnIjogMSwKICAgICAgICAgICJhIjogeyAiYSI6IDAsICJrIjogWzAsIDBdIH0KICAgICAgICB9CiAgICAgIH0sCiAgICAgICJpcCI6IDAsCiAgICAgICJvcCI6IDEyMCwKICAgICAgInN0IjogMCwKICAgICAgImJtIjogMAogICAgfSwKICAgIHsKICAgICAgImRkZCI6IDAsCiAgICAgICJpbmQiOiAzLAogICAgICAidHkiOiA1LAogICAgICAibm0iOiAib3JuYW1lbnQiLAogICAgICAic3IiOiAxLAogICAgICAia3MiOiB7CiAgICAgICAgIm8iOiB7CiAgICAgICAgICAiYSI6IDEsCiAgICAgICAgICAiayI6IFsKICAgICAgICAgICAgeyAidCI6IDAsICJzIjogWzM0XSB9LAogICAgICAgICAgICB7ICJ0IjogNjAsICJzIjogWzYyXSB9LAogICAgICAgICAgICB7ICJ0IjogMTIwLCAicyI6IFszNF0gfQogICAgICAgICAgXQogICAgICAgIH0sCiAgICAgICAgInIiOiB7ICJhIjogMCwgImsiOiAwIH0sCiAgICAgICAgInAiOiB7ICJhIjogMCwgImsiOiBbMzYwLCAxODAsIDBdIH0sCiAgICAgICAgImEiOiB7ICJhIjogMCwgImsiOiBbMCwgMCwgMF0gfSwKICAgICAgICAicyI6IHsKICAgICAgICAgICJhIjogMSwKICAgICAgICAgICJrIjogWwogICAgICAgICAgICB7ICJ0IjogMCwgInMiOiBbOTQsIDk0LCAxMDBdIH0sCiAgICAgICAgICAgIHsgInQiOiA2MCwgInMiOiBbMTA0LCAxMDQsIDEwMF0gfSwKICAgICAgICAgICAgeyAidCI6IDEyMCwgInMiOiBbOTQsIDk0LCAxMDBdIH0KICAgICAgICAgIF0KICAgICAgICB9CiAgICAgIH0sCiAgICAgICJ0IjogewogICAgICAgICJkIjogewogICAgICAgICAgImsiOiBbCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAicyI6IHsKICAgICAgICAgICAgICAgICJzIjogMTgsCiAgICAgICAgICAgICAgICAiZiI6ICJsZWdhZG9fZGVmYXVsdF9mb250IiwKICAgICAgICAgICAgICAgICJ0IjogIuKAlCAgIOKXhiAgIOKAlCIsCiAgICAgICAgICAgICAgICAiaiI6IDIsCiAgICAgICAgICAgICAgICAidHIiOiAzMCwKICAgICAgICAgICAgICAgICJsaCI6IDIyLAogICAgICAgICAgICAgICAgImxzIjogMCwKICAgICAgICAgICAgICAgICJmYyI6IFswLjQ4LCAwLjQ4LCAwLjQ4XQogICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgInQiOiAwCiAgICAgICAgICAgIH0KICAgICAgICAgIF0KICAgICAgICB9LAogICAgICAgICJwIjoge30sCiAgICAgICAgIm0iOiB7CiAgICAgICAgICAiZyI6IDEsCiAgICAgICAgICAiYSI6IHsgImEiOiAwLCAiayI6IFswLCAwXSB9CiAgICAgICAgfQogICAgICB9LAogICAgICAiaXAiOiAwLAogICAgICAib3AiOiAxMjAsCiAgICAgICJzdCI6IDAsCiAgICAgICJibSI6IDAKICAgIH0KICBdCn0K
+{
+  "v": "5.9.6",
+  "fr": 60,
+  "ip": 0,
+  "op": 120,
+  "w": 720,
+  "h": 210,
+  "nm": "legado_builtin_advanced_title",
+  "ddd": 0,
+  "assets": [],
+  "fonts": {
+    "list": [
+      {
+        "fName": "legado_default_font",
+        "fFamily": "sans-serif",
+        "fStyle": "Regular",
+        "ascent": 75
+      }
+    ]
+  },
+  "layers": [
+    {
+      "ddd": 0,
+      "ind": 1,
+      "ty": 5,
+      "nm": "chapter_number",
+      "sr": 1,
+      "ks": {
+        "o": { "a": 0, "k": 72 },
+        "r": { "a": 0, "k": 0 },
+        "p": { "a": 0, "k": [360, 58, 0] },
+        "a": { "a": 0, "k": [0, 0, 0] },
+        "s": { "a": 0, "k": [100, 100, 100] }
+      },
+      "t": {
+        "d": {
+          "k": [
+            {
+              "s": {
+                "s": 28,
+                "f": "legado_default_font",
+                "t": "${s1}",
+                "j": 2,
+                "tr": 90,
+                "lh": 34,
+                "ls": 0,
+                "fc": [0.48, 0.48, 0.48]
+              },
+              "t": 0
+            }
+          ]
+        },
+        "p": {},
+        "m": {
+          "g": 1,
+          "a": { "a": 0, "k": [0, 0] }
+        }
+      },
+      "ip": 0,
+      "op": 120,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 2,
+      "ty": 5,
+      "nm": "chapter_title",
+      "sr": 1,
+      "ks": {
+        "o": { "a": 0, "k": 100 },
+        "r": { "a": 0, "k": 0 },
+        "p": { "a": 0, "k": [360, 124, 0] },
+        "a": { "a": 0, "k": [0, 0, 0] },
+        "s": { "a": 0, "k": [100, 100, 100] }
+      },
+      "t": {
+        "d": {
+          "k": [
+            {
+              "s": {
+                "s": 48,
+                "f": "legado_default_font",
+                "t": "${s2}",
+                "j": 2,
+                "tr": 10,
+                "lh": 58,
+                "ls": 0,
+                "fc": [0.36, 0.36, 0.36]
+              },
+              "t": 0
+            }
+          ]
+        },
+        "p": {},
+        "m": {
+          "g": 1,
+          "a": { "a": 0, "k": [0, 0] }
+        }
+      },
+      "ip": 0,
+      "op": 120,
+      "st": 0,
+      "bm": 0
+    },
+    {
+      "ddd": 0,
+      "ind": 3,
+      "ty": 5,
+      "nm": "ornament",
+      "sr": 1,
+      "ks": {
+        "o": {
+          "a": 1,
+          "k": [
+            { "t": 0, "s": [34] },
+            { "t": 60, "s": [62] },
+            { "t": 120, "s": [34] }
+          ]
+        },
+        "r": { "a": 0, "k": 0 },
+        "p": { "a": 0, "k": [360, 180, 0] },
+        "a": { "a": 0, "k": [0, 0, 0] },
+        "s": {
+          "a": 1,
+          "k": [
+            { "t": 0, "s": [94, 94, 100] },
+            { "t": 60, "s": [104, 104, 100] },
+            { "t": 120, "s": [94, 94, 100] }
+          ]
+        }
+      },
+      "t": {
+        "d": {
+          "k": [
+            {
+              "s": {
+                "s": 18,
+                "f": "legado_default_font",
+                "t": "—   ◆   —",
+                "j": 2,
+                "tr": 30,
+                "lh": 22,
+                "ls": 0,
+                "fc": [0.48, 0.48, 0.48]
+              },
+              "t": 0
+            }
+          ]
+        },
+        "p": {},
+        "m": {
+          "g": 1,
+          "a": { "a": 0, "k": [0, 0] }
+        }
+      },
+      "ip": 0,
+      "op": 120,
+      "st": 0,
+      "bm": 0
+    }
+  ]
+}

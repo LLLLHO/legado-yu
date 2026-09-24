@@ -1,1 +1,85 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5wa2cKCmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheUlucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLlN0cmluZ1JlYWRlcgppbXBvcnQgamF2YXgueG1sLnBhcnNlcnMuRG9jdW1lbnRCdWlsZGVyRmFjdG9yeQppbXBvcnQgb3JnLnczYy5kb20uRG9jdW1lbnQKaW1wb3J0IG9yZy53M2MuZG9tLkVsZW1lbnQKaW1wb3J0IG9yZy53M2MuZG9tLk5vZGUKaW1wb3J0IG9yZy54bWwuc2F4LkVudGl0eVJlc29sdmVyCmltcG9ydCBvcmcueG1sLnNheC5JbnB1dFNvdXJjZQoKaW50ZXJuYWwgb2JqZWN0IFhtbFRvb2xzIHsKCiAgICBmdW4gcGFyc2UoYnl0ZXM6IEJ5dGVBcnJheSk6IERvY3VtZW50IHsKICAgICAgICByZXR1cm4gZmFjdG9yeSgpLm5ld0RvY3VtZW50QnVpbGRlcigpLmFwcGx5IHsKICAgICAgICAgICAgLy8gRVBVQiBuYXZpZ2F0aW9uIGZpbGVzIGZyZXF1ZW50bHkgY2FycnkgdGhlIHN0YW5kYXJkIE5DWC9YSFRNTAogICAgICAgICAgICAvLyBET0NUWVBFLiBLZWVwIGV4dGVybmFsIGVudGl0aWVzIGRpc2FibGVkIHdoaWxlIGFsbG93aW5nIHRoYXQKICAgICAgICAgICAgLy8gaGFybWxlc3MgZGVjbGFyYXRpb24gdG8gYmUgcGFyc2VkOyBvdGhlcndpc2UgYSB2YWxpZCBwYWNrYWdlCiAgICAgICAgICAgIC8vIGZhaWxzIGJlZm9yZSBpdHMgY292ZXIgb3IgdGFibGUgb2YgY29udGVudHMgY2FuIGJlIGluc3BlY3RlZC4KICAgICAgICAgICAgc2V0RW50aXR5UmVzb2x2ZXIoRW50aXR5UmVzb2x2ZXIgeyBfLCBfIC0+CiAgICAgICAgICAgICAgICBJbnB1dFNvdXJjZShTdHJpbmdSZWFkZXIoIiIpKQogICAgICAgICAgICB9KQogICAgICAgIH0ucGFyc2UoQnl0ZUFycmF5SW5wdXRTdHJlYW0oYnl0ZXMpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGZhY3RvcnkoKTogRG9jdW1lbnRCdWlsZGVyRmFjdG9yeSB7CiAgICAgICAgcmV0dXJuIERvY3VtZW50QnVpbGRlckZhY3RvcnkubmV3SW5zdGFuY2UoKS5hcHBseSB7CiAgICAgICAgICAgIGlzTmFtZXNwYWNlQXdhcmUgPSB0cnVlCiAgICAgICAgICAgIGlzRXhwYW5kRW50aXR5UmVmZXJlbmNlcyA9IGZhbHNlCiAgICAgICAgICAgIHNldEZlYXR1cmVJZlN1cHBvcnRlZCgiaHR0cDovL2FwYWNoZS5vcmcveG1sL2ZlYXR1cmVzL2Rpc2FsbG93LWRvY3R5cGUtZGVjbCIsIGZhbHNlKQogICAgICAgICAgICBzZXRGZWF0dXJlSWZTdXBwb3J0ZWQoImh0dHA6Ly94bWwub3JnL3NheC9mZWF0dXJlcy9leHRlcm5hbC1nZW5lcmFsLWVudGl0aWVzIiwgZmFsc2UpCiAgICAgICAgICAgIHNldEZlYXR1cmVJZlN1cHBvcnRlZCgiaHR0cDovL3htbC5vcmcvc2F4L2ZlYXR1cmVzL2V4dGVybmFsLXBhcmFtZXRlci1lbnRpdGllcyIsIGZhbHNlKQogICAgICAgICAgICBzZXRGZWF0dXJlSWZTdXBwb3J0ZWQoImh0dHA6Ly9hcGFjaGUub3JnL3htbC9mZWF0dXJlcy9ub252YWxpZGF0aW5nL2xvYWQtZXh0ZXJuYWwtZHRkIiwgZmFsc2UpCiAgICAgICAgICAgIHNldEF0dHJpYnV0ZUlmU3VwcG9ydGVkKCJodHRwOi8vamF2YXgueG1sLlhNTENvbnN0YW50cy9wcm9wZXJ0eS9hY2Nlc3NFeHRlcm5hbERURCIsICIiKQogICAgICAgICAgICBzZXRBdHRyaWJ1dGVJZlN1cHBvcnRlZCgiaHR0cDovL2phdmF4LnhtbC5YTUxDb25zdGFudHMvcHJvcGVydHkvYWNjZXNzRXh0ZXJuYWxTY2hlbWEiLCAiIikKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gRG9jdW1lbnRCdWlsZGVyRmFjdG9yeS5zZXRGZWF0dXJlSWZTdXBwb3J0ZWQobmFtZTogU3RyaW5nLCB2YWx1ZTogQm9vbGVhbikgewogICAgICAgIHJ1bkNhdGNoaW5nIHsgc2V0RmVhdHVyZShuYW1lLCB2YWx1ZSkgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIERvY3VtZW50QnVpbGRlckZhY3Rvcnkuc2V0QXR0cmlidXRlSWZTdXBwb3J0ZWQobmFtZTogU3RyaW5nLCB2YWx1ZTogQW55KSB7CiAgICAgICAgcnVuQ2F0Y2hpbmcgeyBzZXRBdHRyaWJ1dGUobmFtZSwgdmFsdWUpIH0KICAgIH0KfQoKaW50ZXJuYWwgZnVuIERvY3VtZW50LmVsZW1lbnRzKGxvY2FsTmFtZTogU3RyaW5nKTogTGlzdDxFbGVtZW50PiB7CiAgICByZXR1cm4gZG9jdW1lbnRFbGVtZW50LmVsZW1lbnRzKGxvY2FsTmFtZSkKfQoKaW50ZXJuYWwgZnVuIEVsZW1lbnQuZWxlbWVudHMobG9jYWxOYW1lOiBTdHJpbmcpOiBMaXN0PEVsZW1lbnQ+IHsKICAgIHZhbCByZXN1bHQgPSBBcnJheUxpc3Q8RWxlbWVudD4oKQogICAgZnVuIHZpc2l0KG5vZGU6IE5vZGUpIHsKICAgICAgICBpZiAobm9kZSBpcyBFbGVtZW50ICYmIG5vZGUubWF0Y2hlc05hbWUobG9jYWxOYW1lKSkgcmVzdWx0LmFkZChub2RlKQogICAgICAgIHZhbCBjaGlsZHJlbiA9IG5vZGUuY2hpbGROb2RlcwogICAgICAgIGZvciAoaSBpbiAwIHVudGlsIGNoaWxkcmVuLmxlbmd0aCkgdmlzaXQoY2hpbGRyZW4uaXRlbShpKSkKICAgIH0KICAgIHZpc2l0KHRoaXMpCiAgICByZXR1cm4gcmVzdWx0Cn0KCmludGVybmFsIGZ1biBFbGVtZW50LmNoaWxkcmVuKGxvY2FsTmFtZTogU3RyaW5nKTogTGlzdDxFbGVtZW50PiB7CiAgICB2YWwgcmVzdWx0ID0gQXJyYXlMaXN0PEVsZW1lbnQ+KCkKICAgIHZhbCBub2RlcyA9IGNoaWxkTm9kZXMKICAgIGZvciAoaSBpbiAwIHVudGlsIG5vZGVzLmxlbmd0aCkgewogICAgICAgIHZhbCBub2RlID0gbm9kZXMuaXRlbShpKQogICAgICAgIGlmIChub2RlIGlzIEVsZW1lbnQgJiYgbm9kZS5tYXRjaGVzTmFtZShsb2NhbE5hbWUpKSByZXN1bHQuYWRkKG5vZGUpCiAgICB9CiAgICByZXR1cm4gcmVzdWx0Cn0KCmludGVybmFsIGZ1biBFbGVtZW50LmF0dHIobmFtZTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICBpZiAoaGFzQXR0cmlidXRlKG5hbWUpKSByZXR1cm4gZ2V0QXR0cmlidXRlKG5hbWUpCiAgICB2YWwgbG9jYWwgPSBuYW1lLnN1YnN0cmluZ0FmdGVyKCc6JykKICAgIHJldHVybiBpZiAoaGFzQXR0cmlidXRlKGxvY2FsKSkgZ2V0QXR0cmlidXRlKGxvY2FsKSBlbHNlIG51bGwKfQoKaW50ZXJuYWwgZnVuIEVsZW1lbnQuZmlyc3RUZXh0KGxvY2FsTmFtZTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICByZXR1cm4gZWxlbWVudHMobG9jYWxOYW1lKS5maXJzdE9yTnVsbCgpPy50ZXh0Q29udGVudD8udHJpbSgpPy50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfQp9Cgpwcml2YXRlIGZ1biBFbGVtZW50Lm1hdGNoZXNOYW1lKGxvY2FsTmFtZTogU3RyaW5nKTogQm9vbGVhbiB7CiAgICByZXR1cm4gdGhpcy5sb2NhbE5hbWUgPT0gbG9jYWxOYW1lIHx8IG5vZGVOYW1lID09IGxvY2FsTmFtZSB8fCBub2RlTmFtZS5lbmRzV2l0aCgiOiRsb2NhbE5hbWUiKQp9Cg==
+package io.legado.app.model.localBook.epubcore.pkg
+
+import java.io.ByteArrayInputStream
+import java.io.StringReader
+import javax.xml.parsers.DocumentBuilderFactory
+import org.w3c.dom.Document
+import org.w3c.dom.Element
+import org.w3c.dom.Node
+import org.xml.sax.EntityResolver
+import org.xml.sax.InputSource
+
+internal object XmlTools {
+
+    fun parse(bytes: ByteArray): Document {
+        return factory().newDocumentBuilder().apply {
+            // EPUB navigation files frequently carry the standard NCX/XHTML
+            // DOCTYPE. Keep external entities disabled while allowing that
+            // harmless declaration to be parsed; otherwise a valid package
+            // fails before its cover or table of contents can be inspected.
+            setEntityResolver(EntityResolver { _, _ ->
+                InputSource(StringReader(""))
+            })
+        }.parse(ByteArrayInputStream(bytes))
+    }
+
+    private fun factory(): DocumentBuilderFactory {
+        return DocumentBuilderFactory.newInstance().apply {
+            isNamespaceAware = true
+            isExpandEntityReferences = false
+            setFeatureIfSupported("http://apache.org/xml/features/disallow-doctype-decl", false)
+            setFeatureIfSupported("http://xml.org/sax/features/external-general-entities", false)
+            setFeatureIfSupported("http://xml.org/sax/features/external-parameter-entities", false)
+            setFeatureIfSupported("http://apache.org/xml/features/nonvalidating/load-external-dtd", false)
+            setAttributeIfSupported("http://javax.xml.XMLConstants/property/accessExternalDTD", "")
+            setAttributeIfSupported("http://javax.xml.XMLConstants/property/accessExternalSchema", "")
+        }
+    }
+
+    private fun DocumentBuilderFactory.setFeatureIfSupported(name: String, value: Boolean) {
+        runCatching { setFeature(name, value) }
+    }
+
+    private fun DocumentBuilderFactory.setAttributeIfSupported(name: String, value: Any) {
+        runCatching { setAttribute(name, value) }
+    }
+}
+
+internal fun Document.elements(localName: String): List<Element> {
+    return documentElement.elements(localName)
+}
+
+internal fun Element.elements(localName: String): List<Element> {
+    val result = ArrayList<Element>()
+    fun visit(node: Node) {
+        if (node is Element && node.matchesName(localName)) result.add(node)
+        val children = node.childNodes
+        for (i in 0 until children.length) visit(children.item(i))
+    }
+    visit(this)
+    return result
+}
+
+internal fun Element.children(localName: String): List<Element> {
+    val result = ArrayList<Element>()
+    val nodes = childNodes
+    for (i in 0 until nodes.length) {
+        val node = nodes.item(i)
+        if (node is Element && node.matchesName(localName)) result.add(node)
+    }
+    return result
+}
+
+internal fun Element.attr(name: String): String? {
+    if (hasAttribute(name)) return getAttribute(name)
+    val local = name.substringAfter(':')
+    return if (hasAttribute(local)) getAttribute(local) else null
+}
+
+internal fun Element.firstText(localName: String): String? {
+    return elements(localName).firstOrNull()?.textContent?.trim()?.takeIf { it.isNotEmpty() }
+}
+
+private fun Element.matchesName(localName: String): Boolean {
+    return this.localName == localName || nodeName == localName || nodeName.endsWith(":$localName")
+}

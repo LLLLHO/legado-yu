@@ -1,1 +1,50 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPG1lbnUgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgeG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2VuYWJsZV9zZWxlY3Rpb24iCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9lbmFibGVfc2VsZWN0aW9uIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIi8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZGlzYWJsZV9zZWxlY3Rpb24iCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9kaXNhYmxlX3NlbGVjdGlvbiIKICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJuZXZlciIvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2FkZF9ncm91cCIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2FkZF9ncm91cCIKICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJuZXZlciIvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X3JlbW92ZV9ncm91cCIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3JlbW92ZV9ncm91cCIKICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJuZXZlciIvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X3RvcF9zZWwiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9zZWxlY3Rpb25fdG9fdG9wIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIi8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfYm90dG9tX3NlbCIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3NlbGVjdGlvbl90b19ib3R0b20iCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiLz4KCiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9leHBvcnRfc2VsZWN0aW9uIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvZXhwb3J0X3NlbGVjdGlvbiIKICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJuZXZlciIgLz4KCiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9zaGFyZV9zb3VyY2UiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9zaGFyZV9zZWxlY3RlZF9zb3VyY2UiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfY2hlY2tfc2VsZWN0ZWRfaW50ZXJ2YWwiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9jaGVja19zZWxlY3RlZF9pbnRlcnZhbCIKICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJuZXZlciIgLz4KCjwvbWVudT4K
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_enable_selection"
+        android:title="@string/enable_selection"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_disable_selection"
+        android:title="@string/disable_selection"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_add_group"
+        android:title="@string/add_group"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_remove_group"
+        android:title="@string/remove_group"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_top_sel"
+        android:title="@string/selection_to_top"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_bottom_sel"
+        android:title="@string/selection_to_bottom"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_export_selection"
+        android:title="@string/export_selection"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_share_source"
+        android:title="@string/share_selected_source"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_check_selected_interval"
+        android:title="@string/check_selected_interval"
+        app:showAsAction="never" />
+
+</menu>

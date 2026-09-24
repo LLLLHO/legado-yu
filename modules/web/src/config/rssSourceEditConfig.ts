@@ -1,1 +1,278 @@
-ZXhwb3J0IGRlZmF1bHQgewogIGJhc2U6IHsKICAgIG5hbWU6ICfln7rnoYAnLAogICAgY2hpbGRyZW46IFsKICAgICAgewogICAgICAgIHRpdGxlOiAn5rqQ5Z+f5ZCNJywKICAgICAgICBpZDogJ3NvdXJjZVVybCcsCiAgICAgICAgdHlwZTogJ1N0cmluZycsCiAgICAgICAgaGludDogJ+mAmuW4uOWhq+WGmee9keermeS4u+mhtSzkvos6IGh0dHBzOi8vd3d3LnFpZGlhbi5jb20nLAogICAgICAgIHJlcXVpcmVkOiB0cnVlLAogICAgICB9LAogICAgICB7CiAgICAgICAgdGl0bGU6ICflm77moIcnLAogICAgICAgIGlkOiAnc291cmNlSWNvbicsCiAgICAgICAgdHlwZTogJ1N0cmluZycsCiAgICAgICAgaGludDogJ+Whq+WGmeWbvueJh+e9kee7nOmTvuaOpScsCiAgICAgIH0sCiAgICAgIHsKICAgICAgICB0aXRsZTogJ+a6kOWQjeensCcsCiAgICAgICAgaWQ6ICdzb3VyY2VOYW1lJywKICAgICAgICB0eXBlOiAnU3RyaW5nJywKICAgICAgICBoaW50OiAn5Lya5pi+56S65Zyo5rqQ5YiX6KGoJywKICAgICAgICByZXF1aXJlZDogdHJ1ZSwKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn5rqQ5YiG57uEJywKICAgICAgICBpZDogJ3NvdXJjZUdyb3VwJywKICAgICAgICB0eXBlOiAnU3RyaW5nJywKICAgICAgICBoaW50OiAn5o+P6L+w5rqQ55qE54m55b6B5L+h5oGvJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn5rqQ5rOo6YeKJywKICAgICAgICBpZDogJ3NvdXJjZUNvbW1lbnQnLAogICAgICAgIHR5cGU6ICdTdHJpbmcnLAogICAgICAgIGhpbnQ6ICfmj4/ov7DmupDkvZzogIXlkoznirbmgIEnLAogICAgICB9LAogICAgICB7CiAgICAgICAgdGl0bGU6ICfmkJzntKLlnLDlnYAnLAogICAgICAgIGlkOiAnc2VhcmNoVXJsJywKICAgICAgICB0eXBlOiAnU3RyaW5nJywKICAgICAgICBoaW50OiAnW+Wfn+WQjeWPr+ecgeeVpV0vc2VhcmNoLnBocEBrdz17e2tleX19JywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn5YiG57G75Zyw5Z2AJywKICAgICAgICBpZDogJ3NvcnRVcmwnLAogICAgICAgIHR5cGU6ICdTdHJpbmcnLAogICAgICAgIGhpbnQ6ICflkI3np7AxOjrpk77mjqUxXG7lkI3np7AyOjrpk77mjqUyJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn55m75b2V5Zyw5Z2AJywKICAgICAgICBpZDogJ2xvZ2luVXJsJywKICAgICAgICB0eXBlOiAnU3RyaW5nJywKICAgICAgICBoaW50OiAn5aGr5YaZ572R56uZ55m75b2V572R5Z2ALOS7heWcqOmcgOimgeeZu+W9leeahOa6kOacieeUqCcsCiAgICAgIH0sCiAgICAgIHsKICAgICAgICB0aXRsZTogJ+eZu+W9leeVjOmdoicsCiAgICAgICAgaWQ6ICdsb2dpblVpJywKICAgICAgICB0eXBlOiAnU3RyaW5nJywKICAgICAgICBoaW50OiAn6Ieq5a6a5LmJ55m75b2V55WM6Z2iJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn55m75b2V5qOA5rWLJywKICAgICAgICBpZDogJ2xvZ2luQ2hlY2tKcycsCiAgICAgICAgdHlwZTogJ1N0cmluZycsCiAgICAgICAgaGludDogJ+eZu+W9leajgOa1i2pzJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn5bCB6Z2i6Kej5a+GJywKICAgICAgICBpZDogJ2NvdmVyRGVjb2RlSnMnLAogICAgICAgIHR5cGU6ICdTdHJpbmcnLAogICAgICAgIGhpbnQ6ICflsIHpnaLop6Plr4ZqcycsCiAgICAgIH0sCiAgICAgIHsKICAgICAgICB0aXRsZTogJ+ivt+axguWktCcsCiAgICAgICAgaWQ6ICdoZWFkZXInLAogICAgICAgIHR5cGU6ICdTdHJpbmcnLAogICAgICAgIGhpbnQ6ICflrqLmiLfnq6/moIfor4YnLAogICAgICB9LAogICAgICB7CiAgICAgICAgdGl0bGU6ICflj5jph4/or7TmmI4nLAogICAgICAgIGlkOiAndmFyaWFibGVDb21tZW50JywKICAgICAgICB0eXBlOiAnU3RyaW5nJywKICAgICAgICBoaW50OiAn5rqQ5Y+Y6YeP6K+05piOJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn5bm25Y+R546HJywKICAgICAgICBpZDogJ2NvbmN1cnJlbnRSYXRlJywKICAgICAgICB0eXBlOiAnU3RyaW5nJywKICAgICAgICBoaW50OiAn5bm25Y+R546HJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAnanPlupMnLAogICAgICAgIGlkOiAnanNMaWInLAogICAgICAgIHR5cGU6ICdTdHJpbmcnLAogICAgICAgIGhpbnQ6ICdqc+W6kywg5Y+v5aGr5YaZanPmiJbogIVrZXktdmFsdWUgb2JqZWN06I635Y+W5Zyo57q/anPmlofku7YnLAogICAgICB9LAogICAgXSwKICB9LAogIHN0YXJ0OiB7CiAgICBuYW1lOiAn5ZCv5YqoJywKICAgIGNoaWxkcmVuOiBbCiAgICAgIHsKICAgICAgICB0aXRsZTogJ+WQr+WKqOmhtWh0bWwnLAogICAgICAgIGlkOiAnc3RhcnRIdG1sJywKICAgICAgICB0eXBlOiAnU3RyaW5nJywKICAgICAgICBoaW50OiAn5ZCv5Yqo6aG1aHRtbCcsCiAgICAgIH0sCiAgICAgIHsKICAgICAgICB0aXRsZTogJ+WQr+WKqOmhteagt+W8jycsCiAgICAgICAgaWQ6ICdzdGFydFN0eWxlJywKICAgICAgICB0eXBlOiAnU3RyaW5nJywKICAgICAgICBoaW50OiAn5ZCv5Yqo6aG15qC35byPIOWhq+WGmWNzcycsCiAgICAgIH0sCiAgICAgIHsKICAgICAgICB0aXRsZTogJ+WQr+WKqOmhtUpzJywKICAgICAgICBpZDogJ3N0YXJ0SnMnLAogICAgICAgIHR5cGU6ICdTdHJpbmcnLAogICAgICAgIGhpbnQ6ICflkK/liqjpobVKcycsCiAgICAgIH0sCiAgICAgIHsKICAgICAgICB0aXRsZTogJ+mihOazqOWFpUpzJywKICAgICAgICBpZDogJ3ByZWxvYWRKcycsCiAgICAgICAgdHlwZTogJ1N0cmluZycsCiAgICAgICAgaGludDogJ+WcqOe9kemhteWKoOi9veWJjeWwseazqOWFpeWIsOe9kemhteeahGpz5Luj56CBXG7lj6/ms6jlhaXpmIXor7tqc+WHveaVsOWIsOe9kemhteS4rVxu5L6LOiB3aW5kb3cuYWpheEF3YWl0ID0gYWpheEF3YWl0O1xud2luZG93LmphdmEgPSBqYXZhOycsCiAgICAgIH0sCiAgICBdLAogIH0sCiAgbGlzdDogewogICAgbmFtZTogJ+WIl+ihqCcsCiAgICBjaGlsZHJlbjogWwogICAgICB7CiAgICAgICAgdGl0bGU6ICfliJfooajop4TliJknLAogICAgICAgIGlkOiAncnVsZUFydGljbGVzJywKICAgICAgICB0eXBlOiAnU3RyaW5nJywKICAgICAgICBoaW50OiAn6KeE5YiZ57uT5p6c5Li6TGlzdDxFbGVtZW50PicsCiAgICAgIH0sCiAgICAgIHsKICAgICAgICB0aXRsZTogJ+e/u+mhteinhOWImScsCiAgICAgICAgaWQ6ICdydWxlTmV4dFBhZ2UnLAogICAgICAgIHR5cGU6ICdTdHJpbmcnLAogICAgICAgIGhpbnQ6ICfkuIvkuIDpobXpk77mjqUg6KeE5YiZ57uT5p6c5Li6TGlzdDxTdHJpbmc+5oiWU3RyaW5nJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn5qCH6aKY6KeE5YiZJywKICAgICAgICBpZDogJ3J1bGVUaXRsZScsCiAgICAgICAgdHlwZTogJ1N0cmluZycsCiAgICAgICAgaGludDogJ+aWh+eroOagh+mimCDop4TliJnnu5PmnpzkuLpTdHJpbmcnLAogICAgICB9LAogICAgICB7CiAgICAgICAgdGl0bGU6ICfml7bpl7Top4TliJknLAogICAgICAgIGlkOiAncnVsZVB1YkRhdGUnLAogICAgICAgIHR5cGU6ICdTdHJpbmcnLAogICAgICAgIGhpbnQ6ICfmlofnq6Dlj5HluIPml7bpl7Qg6KeE5YiZ57uT5p6c5Li6U3RyaW5nJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn5o+P6L+w6KeE5YiZJywKICAgICAgICBpZDogJ3J1bGVEZXNjcmlwdGlvbicsCiAgICAgICAgdHlwZTogJ1N0cmluZycsCiAgICAgICAgaGludDogJ+aWh+eroOeugOimgeaPj+i/sCDop4TliJnnu5PmnpzkuLpTdHJpbmcnLAogICAgICB9LAogICAgICB7CiAgICAgICAgdGl0bGU6ICflm77niYfop4TliJknLAogICAgICAgIGlkOiAncnVsZUltYWdlJywKICAgICAgICB0eXBlOiAnU3RyaW5nJywKICAgICAgICBoaW50OiAn5paH56ug5Zu+54mH6ZO+5o6lIOinhOWImee7k+aenOS4ulN0cmluZycsCiAgICAgIH0sCiAgICAgIHsKICAgICAgICB0aXRsZTogJ+mTvuaOpeinhOWImScsCiAgICAgICAgaWQ6ICdydWxlTGluaycsCiAgICAgICAgdHlwZTogJ1N0cmluZycsCiAgICAgICAgaGludDogJ+aWh+eroOmTvuaOpSDop4TliJnnu5PmnpzkuLpTdHJpbmcnLAogICAgICB9LAogICAgXSwKICB9LAogIHdlYlZpZXc6IHsKICAgIG5hbWU6ICdXZWJWaWV3JywKICAgIGNoaWxkcmVuOiBbCiAgICAgIHsKICAgICAgICB0aXRsZTogJ+WGheWuueinhOWImScsCiAgICAgICAgaWQ6ICdydWxlQ29udGVudCcsCiAgICAgICAgdHlwZTogJ1N0cmluZycsCiAgICAgICAgaGludDogJ+aWh+eroOato+aWhycsCiAgICAgIH0sCiAgICAgIHsKICAgICAgICB0aXRsZTogJ+agt+W8j+inhOWImScsCiAgICAgICAgaWQ6ICdzdHlsZScsCiAgICAgICAgdHlwZTogJ1N0cmluZycsCiAgICAgICAgaGludDogJ+aWh+eroOato+aWh+agt+W8jyDloavlhpljc3MnLAogICAgICB9LAogICAgICB7CiAgICAgICAgdGl0bGU6ICfms6jlhaXop4TliJknLAogICAgICAgIGlkOiAnaW5qZWN0SnMnLAogICAgICAgIHR5cGU6ICdTdHJpbmcnLAogICAgICAgIGhpbnQ6ICfms6jlhaXnvZHpobXnmoRKYXZhU2NyaXB0JywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn6buR5ZCN5Y2VJywKICAgICAgICBpZDogJ2NvbnRlbnRCbGFja2xpc3QnLAogICAgICAgIHR5cGU6ICdTdHJpbmcnLAogICAgICAgIGhpbnQ6ICd3ZWJWaWV36ZO+5o6l5Yqg6L296buR5ZCN5Y2V77yM6Iux5paH6YCX5Y+36ZqU5byAJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn55m95ZCN5Y2VJywKICAgICAgICBpZDogJ2NvbnRlbnRXaGl0ZWxpc3QnLAogICAgICAgIHR5cGU6ICdTdHJpbmcnLAogICAgICAgIGhpbnQ6ICd3ZWJWaWV36ZO+5o6l5Yqg6L2955m95ZCN5Y2V77yM6Iux5paH6YCX5Y+36ZqU5byAJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn6ZO+5o6l5oum5oiqJywKICAgICAgICBpZDogJ3Nob3VsZE92ZXJyaWRlVXJsTG9hZGluZycsCiAgICAgICAgdHlwZTogJ1N0cmluZycsCiAgICAgICAgaGludDogJ+Whq+WGmWpz77yM5Y+Y6YePdXJs5Li65b2T5YmN6LWE5rqQ6ZO+5o6l77yM6L+U5ZuedHJ1ZeaLpuaIqicsCiAgICAgIH0sCiAgICBdLAogIH0sCiAgb3RoZXI6IHsKICAgIG5hbWU6ICflhbbku5YnLAogICAgY2hpbGRyZW46IFsKICAgICAgewogICAgICAgIHRpdGxlOiAn5rqQ57G75Z6LJywKICAgICAgICBpZDogJ3R5cGUnLAogICAgICAgIHR5cGU6ICdBcnJheScsCiAgICAgICAgYXJyYXk6IFsn572R6aG1JywgJ+WbvueJhycsICfop4bpopEnXSwKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn5YiX6KGo5qC35byPJywKICAgICAgICBpZDogJ2FydGljbGVTdHlsZScsCiAgICAgICAgdHlwZTogJ0FycmF5JywKICAgICAgICBhcnJheTogWyfpu5jorqQnLCAn5aSn5Zu+JywgJ+WPjOWIlycsICfngJHluIMnLCAn5LiJ5YiXJ10sCiAgICAgIH0sCiAgICAgIHsKICAgICAgICB0aXRsZTogJ+mihOWKoOi9vScsCiAgICAgICAgaWQ6ICdwcmVsb2FkJywKICAgICAgICB0eXBlOiAnQm9vbGVhbicsCiAgICAgIH0sCiAgICAgIHsKICAgICAgICB0aXRsZTogJ+WKoOi9veWcsOWdgCcsCiAgICAgICAgaWQ6ICdsb2FkV2l0aEJhc2VVcmwnLAogICAgICAgIHR5cGU6ICdCb29sZWFuJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn5ZCv55SoSlMnLAogICAgICAgIGlkOiAnZW5hYmxlSnMnLAogICAgICAgIHR5cGU6ICdCb29sZWFuJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn6L6T5Ye6V2ViTG9nJywKICAgICAgICBpZDogJ3Nob3dXZWJMb2cnLAogICAgICAgIHR5cGU6ICdCb29sZWFuJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn5LyY5YWI5Yqg6L2957yT5a2YJywKICAgICAgICBpZDogJ2NhY2hlRmlyc3QnLAogICAgICAgIHR5cGU6ICdCb29sZWFuJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn5ZCv55SoJywKICAgICAgICBpZDogJ2VuYWJsZWQnLAogICAgICAgIHR5cGU6ICdCb29sZWFuJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAnQ29va2llJywKICAgICAgICBpZDogJ2VuYWJsZWRDb29raWVKYXInLAogICAgICAgIHR5cGU6ICdCb29sZWFuJywKICAgICAgfSwKICAgICAgewogICAgICAgIHRpdGxlOiAn5Y2VVVJMJywKICAgICAgICBpZDogJ3NpbmdsZVVybCcsCiAgICAgICAgdHlwZTogJ0Jvb2xlYW4nLAogICAgICB9LAogICAgICB7CiAgICAgICAgdGl0bGU6ICfmjpLluo/nvJblj7cnLAogICAgICAgIGlkOiAnY3VzdG9tT3JkZXInLAogICAgICAgIHR5cGU6ICdOdW1iZXInLAogICAgICB9LAogICAgXSwKICB9LAp9Cg==
+export default {
+  base: {
+    name: '基础',
+    children: [
+      {
+        title: '源域名',
+        id: 'sourceUrl',
+        type: 'String',
+        hint: '通常填写网站主页,例: https://www.qidian.com',
+        required: true,
+      },
+      {
+        title: '图标',
+        id: 'sourceIcon',
+        type: 'String',
+        hint: '填写图片网络链接',
+      },
+      {
+        title: '源名称',
+        id: 'sourceName',
+        type: 'String',
+        hint: '会显示在源列表',
+        required: true,
+      },
+      {
+        title: '源分组',
+        id: 'sourceGroup',
+        type: 'String',
+        hint: '描述源的特征信息',
+      },
+      {
+        title: '源注释',
+        id: 'sourceComment',
+        type: 'String',
+        hint: '描述源作者和状态',
+      },
+      {
+        title: '搜索地址',
+        id: 'searchUrl',
+        type: 'String',
+        hint: '[域名可省略]/search.php@kw={{key}}',
+      },
+      {
+        title: '分类地址',
+        id: 'sortUrl',
+        type: 'String',
+        hint: '名称1::链接1\n名称2::链接2',
+      },
+      {
+        title: '登录地址',
+        id: 'loginUrl',
+        type: 'String',
+        hint: '填写网站登录网址,仅在需要登录的源有用',
+      },
+      {
+        title: '登录界面',
+        id: 'loginUi',
+        type: 'String',
+        hint: '自定义登录界面',
+      },
+      {
+        title: '登录检测',
+        id: 'loginCheckJs',
+        type: 'String',
+        hint: '登录检测js',
+      },
+      {
+        title: '封面解密',
+        id: 'coverDecodeJs',
+        type: 'String',
+        hint: '封面解密js',
+      },
+      {
+        title: '请求头',
+        id: 'header',
+        type: 'String',
+        hint: '客户端标识',
+      },
+      {
+        title: '变量说明',
+        id: 'variableComment',
+        type: 'String',
+        hint: '源变量说明',
+      },
+      {
+        title: '并发率',
+        id: 'concurrentRate',
+        type: 'String',
+        hint: '并发率',
+      },
+      {
+        title: 'js库',
+        id: 'jsLib',
+        type: 'String',
+        hint: 'js库, 可填写js或者key-value object获取在线js文件',
+      },
+    ],
+  },
+  start: {
+    name: '启动',
+    children: [
+      {
+        title: '启动页html',
+        id: 'startHtml',
+        type: 'String',
+        hint: '启动页html',
+      },
+      {
+        title: '启动页样式',
+        id: 'startStyle',
+        type: 'String',
+        hint: '启动页样式 填写css',
+      },
+      {
+        title: '启动页Js',
+        id: 'startJs',
+        type: 'String',
+        hint: '启动页Js',
+      },
+      {
+        title: '预注入Js',
+        id: 'preloadJs',
+        type: 'String',
+        hint: '在网页加载前就注入到网页的js代码\n可注入阅读js函数到网页中\n例: window.ajaxAwait = ajaxAwait;\nwindow.java = java;',
+      },
+    ],
+  },
+  list: {
+    name: '列表',
+    children: [
+      {
+        title: '列表规则',
+        id: 'ruleArticles',
+        type: 'String',
+        hint: '规则结果为List<Element>',
+      },
+      {
+        title: '翻页规则',
+        id: 'ruleNextPage',
+        type: 'String',
+        hint: '下一页链接 规则结果为List<String>或String',
+      },
+      {
+        title: '标题规则',
+        id: 'ruleTitle',
+        type: 'String',
+        hint: '文章标题 规则结果为String',
+      },
+      {
+        title: '时间规则',
+        id: 'rulePubDate',
+        type: 'String',
+        hint: '文章发布时间 规则结果为String',
+      },
+      {
+        title: '描述规则',
+        id: 'ruleDescription',
+        type: 'String',
+        hint: '文章简要描述 规则结果为String',
+      },
+      {
+        title: '图片规则',
+        id: 'ruleImage',
+        type: 'String',
+        hint: '文章图片链接 规则结果为String',
+      },
+      {
+        title: '链接规则',
+        id: 'ruleLink',
+        type: 'String',
+        hint: '文章链接 规则结果为String',
+      },
+    ],
+  },
+  webView: {
+    name: 'WebView',
+    children: [
+      {
+        title: '内容规则',
+        id: 'ruleContent',
+        type: 'String',
+        hint: '文章正文',
+      },
+      {
+        title: '样式规则',
+        id: 'style',
+        type: 'String',
+        hint: '文章正文样式 填写css',
+      },
+      {
+        title: '注入规则',
+        id: 'injectJs',
+        type: 'String',
+        hint: '注入网页的JavaScript',
+      },
+      {
+        title: '黑名单',
+        id: 'contentBlacklist',
+        type: 'String',
+        hint: 'webView链接加载黑名单，英文逗号隔开',
+      },
+      {
+        title: '白名单',
+        id: 'contentWhitelist',
+        type: 'String',
+        hint: 'webView链接加载白名单，英文逗号隔开',
+      },
+      {
+        title: '链接拦截',
+        id: 'shouldOverrideUrlLoading',
+        type: 'String',
+        hint: '填写js，变量url为当前资源链接，返回true拦截',
+      },
+    ],
+  },
+  other: {
+    name: '其他',
+    children: [
+      {
+        title: '源类型',
+        id: 'type',
+        type: 'Array',
+        array: ['网页', '图片', '视频'],
+      },
+      {
+        title: '列表样式',
+        id: 'articleStyle',
+        type: 'Array',
+        array: ['默认', '大图', '双列', '瀑布', '三列'],
+      },
+      {
+        title: '预加载',
+        id: 'preload',
+        type: 'Boolean',
+      },
+      {
+        title: '加载地址',
+        id: 'loadWithBaseUrl',
+        type: 'Boolean',
+      },
+      {
+        title: '启用JS',
+        id: 'enableJs',
+        type: 'Boolean',
+      },
+      {
+        title: '输出WebLog',
+        id: 'showWebLog',
+        type: 'Boolean',
+      },
+      {
+        title: '优先加载缓存',
+        id: 'cacheFirst',
+        type: 'Boolean',
+      },
+      {
+        title: '启用',
+        id: 'enabled',
+        type: 'Boolean',
+      },
+      {
+        title: 'Cookie',
+        id: 'enabledCookieJar',
+        type: 'Boolean',
+      },
+      {
+        title: '单URL',
+        id: 'singleUrl',
+        type: 'Boolean',
+      },
+      {
+        title: '排序编号',
+        id: 'customOrder',
+        type: 'Number',
+      },
+    ],
+  },
+}

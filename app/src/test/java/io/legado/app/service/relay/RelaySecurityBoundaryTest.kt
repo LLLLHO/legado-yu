@@ -1,1 +1,144 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UucmVsYXkKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBrb3RsaW4ucmFuZG9tLlJhbmRvbQppbXBvcnQgb2tpby5CeXRlU3RyaW5nLkNvbXBhbmlvbi5lbmNvZGVVdGY4CgpjbGFzcyBSZWxheVNlY3VyaXR5Qm91bmRhcnlUZXN0IHsKICAgIEBUZXN0CiAgICBmdW4gb25seUV4YWN0UmVhZFJvdXRlc0FyZUFsbG93ZWQoKSB7CiAgICAgICAgYXNzZXJ0TnVsbCh2YWxpZGF0ZSgiR0VUIiwgIi9nZXRCb29rc2hlbGY/Z3JvdXA9MSIpKQogICAgICAgIGFzc2VydE51bGwodmFsaWRhdGUoIkdFVCIsICIvZ2V0Qm9va0NvbnRlbnQ/dXJsPWh0dHBzJTNBJTJGJTJGZXhhbXBsZS5jb20iKSkKICAgICAgICBhc3NlcnRFcXVhbHMoIm1ldGhvZF9ub3RfYWxsb3dlZCIsIHZhbGlkYXRlKCJQT1NUIiwgIi9nZXRCb29rc2hlbGYiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoInBhdGhfbm90X2FsbG93ZWQiLCB2YWxpZGF0ZSgiR0VUIiwgIi9nZXRCb29rU291cmNlcyIpKQogICAgICAgIGFzc2VydEVxdWFscygicGF0aF9ub3RfYWxsb3dlZCIsIHZhbGlkYXRlKCJHRVQiLCAiL3NhdmVCb29rIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJwYXRoX25vdF9hbGxvd2VkIiwgdmFsaWRhdGUoIkdFVCIsICIvY292ZXI/cGF0aD1maWxlJTNBJTJGJTJGJTJGZGF0YSUyRnNlY3JldCIpKQogICAgICAgIGFzc2VydEVxdWFscygicGF0aF9ub3RfYWxsb3dlZCIsIHZhbGlkYXRlKCJHRVQiLCAiL2ltYWdlP3BhdGg9Y29udGVudCUzQSUyRiUyRnByaXZhdGUiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHByb2dyZXNzV3JpdGVSZXF1aXJlc0V4YWN0SnNvbkJvZHkoKSB7CiAgICAgICAgdmFsIGJvZHkgPSAie1wibmFtZVwiOlwiYm9va1wiLFwiYXV0aG9yXCI6XCJhdXRob3JcIn0iLmVuY29kZVV0ZjgoKQogICAgICAgIGFzc2VydE51bGwoCiAgICAgICAgICAgIFJlbGF5UmVhZEFsbG93bGlzdC52YWxpZGF0ZSgKICAgICAgICAgICAgICAgIFJlbGF5Q29udHJvbE1lc3NhZ2UoCiAgICAgICAgICAgICAgICAgICAgdHlwZSA9ICJodHRwX3JlcXVlc3QiLAogICAgICAgICAgICAgICAgICAgIHJlcXVlc3RJZCA9IDEsCiAgICAgICAgICAgICAgICAgICAgbWV0aG9kID0gIlBPU1QiLAogICAgICAgICAgICAgICAgICAgIHBhdGggPSAiL3NhdmVCb29rUHJvZ3Jlc3MiLAogICAgICAgICAgICAgICAgICAgIGNvbnRlbnRMZW5ndGggPSBib2R5LnNpemUudG9Mb25nKCksCiAgICAgICAgICAgICAgICAgICAgYm9keUJhc2U2NCA9IGJvZHkuYmFzZTY0VXJsKCksCiAgICAgICAgICAgICAgICAgICAgaGVhZGVycyA9IG1hcE9mKCJjb250ZW50LXR5cGUiIHRvICJhcHBsaWNhdGlvbi9qc29uIikKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICBhc3NlcnRFcXVhbHMoImludmFsaWRfYm9keSIsIHZhbGlkYXRlKCJQT1NUIiwgIi9zYXZlQm9va1Byb2dyZXNzIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBzZWFyY2hBbmRQYXJhZ3JhcGhBY3Rpb25zQXJlTm90RXhwb3NlZCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoIm1ldGhvZF9ub3RfYWxsb3dlZCIsIHZhbGlkYXRlSnNvblBvc3QoIi9zZWFyY2hCb29rIiwgIntcImtleVwiOlwidGVzdFwifSIpKQogICAgICAgIGFzc2VydEVxdWFscygibWV0aG9kX25vdF9hbGxvd2VkIiwgdmFsaWRhdGVKc29uUG9zdCgiL3BhcmFncmFwaC9hY3Rpb24iLCAie1wiYWN0aW9uSWRcIjpcImlkXCJ9IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biB0cmF2ZXJzYWxBbmRIb3BCeUhvcEhlYWRlcnNBcmVSZWplY3RlZCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoImludmFsaWRfcGF0aCIsIHZhbGlkYXRlKCJHRVQiLCAiL2dldEJvb2tzaGVsZi8lMmUlMmUvc2F2ZUJvb2siKSkKICAgICAgICBhc3NlcnRFcXVhbHMoImludmFsaWRfcGF0aCIsIHZhbGlkYXRlKCJHRVQiLCAiL2dldEJvb2tzaGVsZi8vc2F2ZUJvb2siKSkKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgICJmb3JiaWRkZW5faGVhZGVyIiwKICAgICAgICAgICAgUmVsYXlSZWFkQWxsb3dsaXN0LnZhbGlkYXRlKAogICAgICAgICAgICAgICAgUmVsYXlDb250cm9sTWVzc2FnZSgKICAgICAgICAgICAgICAgICAgICB0eXBlID0gImh0dHBfcmVxdWVzdCIsCiAgICAgICAgICAgICAgICAgICAgcmVxdWVzdElkID0gMSwKICAgICAgICAgICAgICAgICAgICBtZXRob2QgPSAiR0VUIiwKICAgICAgICAgICAgICAgICAgICBwYXRoID0gIi9nZXRCb29rc2hlbGYiLAogICAgICAgICAgICAgICAgICAgIGNvbnRlbnRMZW5ndGggPSAwLAogICAgICAgICAgICAgICAgICAgIGhlYWRlcnMgPSBtYXBPZigiQ29ubmVjdGlvbiIgdG8gImtlZXAtYWxpdmUiKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcmVxdWVzdEJ1ZGdldElzQm91bmRlZEFuZFJlbGVhc2VzU2xvdHMoKSB7CiAgICAgICAgdmFsIGJ1ZGdldCA9IFJlbGF5UmVxdWVzdEJ1ZGdldCgpCiAgICAgICAgcmVwZWF0KFJlbGF5UHJvdG9jb2wuTUFYX0NPTkNVUlJFTlRfUkVRVUVTVFMpIHsgaW5kZXggLT4KICAgICAgICAgICAgYXNzZXJ0TnVsbChidWRnZXQuYmVnaW4oKGluZGV4ICsgMSkudG9Mb25nKCksIDApKQogICAgICAgIH0KICAgICAgICBhc3NlcnRFcXVhbHMoInRvb19tYW55X3JlcXVlc3RzIiwgYnVkZ2V0LmJlZ2luKDk5LCAwKSkKICAgICAgICBhc3NlcnRUcnVlKGJ1ZGdldC5maW5pc2goMSkpCiAgICAgICAgYXNzZXJ0TnVsbChidWRnZXQuYmVnaW4oOTksIDApKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgImNodW5rX3Rvb19sYXJnZSIsCiAgICAgICAgICAgIGJ1ZGdldC5hY2NlcHRDaHVuayg5OSwgUmVsYXlQcm90b2NvbC5NQVhfQ0hVTktfQllURVMgKyAxKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGJhY2tvZmZTdGF5c1dpdGhpbkV4cG9uZW50aWFsSml0dGVyQm91bmRzKCkgewogICAgICAgIHZhbCBiYWNrb2ZmID0gUmVsYXlCYWNrb2ZmKFJhbmRvbSgxMjM0KSwgaW5pdGlhbE1pbGxpcyA9IDFfMDAwLCBtYXhpbXVtTWlsbGlzID0gNjBfMDAwKQogICAgICAgIHZhbCBjZWlsaW5ncyA9IGxpc3RPZigxXzAwMEwsIDJfMDAwTCwgNF8wMDBMLCA4XzAwMEwsIDE2XzAwMEwsIDMyXzAwMEwsIDYwXzAwMEwpCiAgICAgICAgY2VpbGluZ3MuZm9yRWFjaCB7IGNlaWxpbmcgLT4KICAgICAgICAgICAgdmFsIHZhbHVlID0gYmFja29mZi5uZXh0RGVsYXlNaWxsaXMoKQogICAgICAgICAgICBhc3NlcnRUcnVlKHZhbHVlIGluIChjZWlsaW5nIC8gMikuLmNlaWxpbmcpCiAgICAgICAgfQogICAgICAgIGJhY2tvZmYucmVzZXQoKQogICAgICAgIGFzc2VydFRydWUoYmFja29mZi5uZXh0RGVsYXlNaWxsaXMoKSBpbiA1MDBMLi4xXzAwMEwpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBhdXRoZW50aWNhdGlvblZlY3Rvck1hdGNoZXNXb3JrZXJDb250cmFjdCgpIHsKICAgICAgICB2YWwgc2VjcmV0ID0gQnl0ZUFycmF5KDMyKSB7IGl0LnRvQnl0ZSgpIH0KICAgICAgICB2YWwgaWRlbnRpdHkgPSBSZWxheUlkZW50aXR5KCJBQkVpTTBSVlpuZUltYXE3ek4zdV93Iiwgc2VjcmV0KQogICAgICAgIGFzc2VydEVxdWFscygiWXczTktXYkVNMmFSRWxSSXU3SmJUX1FTcEp4ekxiTElxOEc0V0J2WEVOMCIsIFJlbGF5QXV0aGVudGljYXRvci5kZXZpY2VWZXJpZmllcihpZGVudGl0eSkpCiAgICAgICAgdmFsIHByb29mID0gUmVsYXlBdXRoZW50aWNhdG9yLmNyZWF0ZVByb29mKAogICAgICAgICAgICBpZGVudGl0eSA9IGlkZW50aXR5LAogICAgICAgICAgICBub25jZSA9ICJxODN2RWpSV2VKQ3J6ZThTTkZaNGtLdk43d0VqUldlSkNyemU4U05GWjQiLAogICAgICAgICAgICBleHBpcmVzQXQgPSAxXzc4NF8xNzRfNDMwXzAwMEwsCiAgICAgICAgICAgIGVwb2NoID0gMjBfMDE1Xzk5OF8zNDNfODY4TCwKICAgICAgICAgICAgbm93ID0gMV83ODRfMTc0XzQwMF8wMDBMCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscygiOTBPeFp2c21UcE9NVXRxSldiZ3Rld3B3ZHRPbXpnSVExaXBSaUhuR3ZDQSIsIHByb29mKQogICAgICAgIHZhbCBjb250cm9sID0gUmVsYXlBdXRoZW50aWNhdG9yLmNyZWF0ZUNvbnRyb2xQcm9vZigKICAgICAgICAgICAgaWRlbnRpdHkgPSBpZGVudGl0eSwKICAgICAgICAgICAgbWV0aG9kID0gIkdFVCIsCiAgICAgICAgICAgIHBhdGggPSAiL3YxL2RldmljZS9jb25uZWN0IiwKICAgICAgICAgICAgYm9keSA9IEJ5dGVBcnJheSgwKSwKICAgICAgICAgICAgdGltZXN0YW1wU2Vjb25kcyA9IDFfNzg0XzE3NF80MDBMLAogICAgICAgICAgICBub25jZUJ5dGVzID0gYnl0ZUFycmF5T2YoMHgxMiwgMHgzNCwgMHg1NiwgMHg3OCwgMHg5MC50b0J5dGUoKSwgMHhhYi50b0J5dGUoKSwgMHhjZC50b0J5dGUoKSwgMHhlZi50b0J5dGUoKSwgMHgxMiwgMHgzNCwgMHg1NiwgMHg3OCwgMHg5MC50b0J5dGUoKSwgMHhhYi50b0J5dGUoKSwgMHhjZC50b0J5dGUoKSwgMHhlZi50b0J5dGUoKSkKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJFalJXZUpDcnplOFNORlo0a0t2Tjd3IiwgY29udHJvbC5ub25jZSkKICAgICAgICBhc3NlcnRFcXVhbHMoInIwUm1LNlB1NUtoaFFnZXk1d0VhdmZEZHpfdXdCTTJNM2RtTzNqVHJCYWsiLCBjb250cm9sLnNpZ25hdHVyZSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB2YWxpZGF0ZShtZXRob2Q6IFN0cmluZywgcGF0aDogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIFJlbGF5UmVhZEFsbG93bGlzdC52YWxpZGF0ZSgKICAgICAgICAgICAgUmVsYXlDb250cm9sTWVzc2FnZSgKICAgICAgICAgICAgICAgIHR5cGUgPSAiaHR0cF9yZXF1ZXN0IiwKICAgICAgICAgICAgICAgIHJlcXVlc3RJZCA9IDEsCiAgICAgICAgICAgICAgICBtZXRob2QgPSBtZXRob2QsCiAgICAgICAgICAgICAgICBwYXRoID0gcGF0aCwKICAgICAgICAgICAgICAgIGNvbnRlbnRMZW5ndGggPSAwCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdmFsaWRhdGVKc29uUG9zdChwYXRoOiBTdHJpbmcsIGpzb246IFN0cmluZyk6IFN0cmluZz8gewogICAgICAgIHZhbCBib2R5ID0ganNvbi5lbmNvZGVVdGY4KCkKICAgICAgICByZXR1cm4gUmVsYXlSZWFkQWxsb3dsaXN0LnZhbGlkYXRlKAogICAgICAgICAgICBSZWxheUNvbnRyb2xNZXNzYWdlKAogICAgICAgICAgICAgICAgdHlwZSA9ICJodHRwX3JlcXVlc3QiLAogICAgICAgICAgICAgICAgcmVxdWVzdElkID0gMSwKICAgICAgICAgICAgICAgIG1ldGhvZCA9ICJQT1NUIiwKICAgICAgICAgICAgICAgIHBhdGggPSBwYXRoLAogICAgICAgICAgICAgICAgY29udGVudExlbmd0aCA9IGJvZHkuc2l6ZS50b0xvbmcoKSwKICAgICAgICAgICAgICAgIGJvZHlCYXNlNjQgPSBib2R5LmJhc2U2NFVybCgpLAogICAgICAgICAgICAgICAgaGVhZGVycyA9IG1hcE9mKCJjb250ZW50LXR5cGUiIHRvICJhcHBsaWNhdGlvbi9qc29uIikKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.service.relay
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import kotlin.random.Random
+import okio.ByteString.Companion.encodeUtf8
+
+class RelaySecurityBoundaryTest {
+    @Test
+    fun onlyExactReadRoutesAreAllowed() {
+        assertNull(validate("GET", "/getBookshelf?group=1"))
+        assertNull(validate("GET", "/getBookContent?url=https%3A%2F%2Fexample.com"))
+        assertEquals("method_not_allowed", validate("POST", "/getBookshelf"))
+        assertEquals("path_not_allowed", validate("GET", "/getBookSources"))
+        assertEquals("path_not_allowed", validate("GET", "/saveBook"))
+        assertEquals("path_not_allowed", validate("GET", "/cover?path=file%3A%2F%2F%2Fdata%2Fsecret"))
+        assertEquals("path_not_allowed", validate("GET", "/image?path=content%3A%2F%2Fprivate"))
+    }
+
+    @Test
+    fun progressWriteRequiresExactJsonBody() {
+        val body = "{\"name\":\"book\",\"author\":\"author\"}".encodeUtf8()
+        assertNull(
+            RelayReadAllowlist.validate(
+                RelayControlMessage(
+                    type = "http_request",
+                    requestId = 1,
+                    method = "POST",
+                    path = "/saveBookProgress",
+                    contentLength = body.size.toLong(),
+                    bodyBase64 = body.base64Url(),
+                    headers = mapOf("content-type" to "application/json")
+                )
+            )
+        )
+        assertEquals("invalid_body", validate("POST", "/saveBookProgress"))
+    }
+
+    @Test
+    fun searchAndParagraphActionsAreNotExposed() {
+        assertEquals("method_not_allowed", validateJsonPost("/searchBook", "{\"key\":\"test\"}"))
+        assertEquals("method_not_allowed", validateJsonPost("/paragraph/action", "{\"actionId\":\"id\"}"))
+    }
+
+    @Test
+    fun traversalAndHopByHopHeadersAreRejected() {
+        assertEquals("invalid_path", validate("GET", "/getBookshelf/%2e%2e/saveBook"))
+        assertEquals("invalid_path", validate("GET", "/getBookshelf//saveBook"))
+        assertEquals(
+            "forbidden_header",
+            RelayReadAllowlist.validate(
+                RelayControlMessage(
+                    type = "http_request",
+                    requestId = 1,
+                    method = "GET",
+                    path = "/getBookshelf",
+                    contentLength = 0,
+                    headers = mapOf("Connection" to "keep-alive")
+                )
+            )
+        )
+    }
+
+    @Test
+    fun requestBudgetIsBoundedAndReleasesSlots() {
+        val budget = RelayRequestBudget()
+        repeat(RelayProtocol.MAX_CONCURRENT_REQUESTS) { index ->
+            assertNull(budget.begin((index + 1).toLong(), 0))
+        }
+        assertEquals("too_many_requests", budget.begin(99, 0))
+        assertTrue(budget.finish(1))
+        assertNull(budget.begin(99, 0))
+        assertEquals(
+            "chunk_too_large",
+            budget.acceptChunk(99, RelayProtocol.MAX_CHUNK_BYTES + 1)
+        )
+    }
+
+    @Test
+    fun backoffStaysWithinExponentialJitterBounds() {
+        val backoff = RelayBackoff(Random(1234), initialMillis = 1_000, maximumMillis = 60_000)
+        val ceilings = listOf(1_000L, 2_000L, 4_000L, 8_000L, 16_000L, 32_000L, 60_000L)
+        ceilings.forEach { ceiling ->
+            val value = backoff.nextDelayMillis()
+            assertTrue(value in (ceiling / 2)..ceiling)
+        }
+        backoff.reset()
+        assertTrue(backoff.nextDelayMillis() in 500L..1_000L)
+    }
+
+    @Test
+    fun authenticationVectorMatchesWorkerContract() {
+        val secret = ByteArray(32) { it.toByte() }
+        val identity = RelayIdentity("ABEiM0RVZneImaq7zN3u_w", secret)
+        assertEquals("Yw3NKWbEM2aRElRIu7JbT_QSpJxzLbLIq8G4WBvXEN0", RelayAuthenticator.deviceVerifier(identity))
+        val proof = RelayAuthenticator.createProof(
+            identity = identity,
+            nonce = "q83vEjRWeJCrze8SNFZ4kKvN7wEjRWeJCrze8SNFZ4",
+            expiresAt = 1_784_174_430_000L,
+            epoch = 20_015_998_343_868L,
+            now = 1_784_174_400_000L
+        )
+        assertEquals("90OxZvsmTpOMUtqJWbgtewpwdtOmzgIQ1ipRiHnGvCA", proof)
+        val control = RelayAuthenticator.createControlProof(
+            identity = identity,
+            method = "GET",
+            path = "/v1/device/connect",
+            body = ByteArray(0),
+            timestampSeconds = 1_784_174_400L,
+            nonceBytes = byteArrayOf(0x12, 0x34, 0x56, 0x78, 0x90.toByte(), 0xab.toByte(), 0xcd.toByte(), 0xef.toByte(), 0x12, 0x34, 0x56, 0x78, 0x90.toByte(), 0xab.toByte(), 0xcd.toByte(), 0xef.toByte())
+        )
+        assertEquals("EjRWeJCrze8SNFZ4kKvN7w", control.nonce)
+        assertEquals("r0RmK6Pu5KhhQgey5wEavfDdz_uwBM2M3dmO3jTrBak", control.signature)
+    }
+
+    private fun validate(method: String, path: String): String? {
+        return RelayReadAllowlist.validate(
+            RelayControlMessage(
+                type = "http_request",
+                requestId = 1,
+                method = method,
+                path = path,
+                contentLength = 0
+            )
+        )
+    }
+
+    private fun validateJsonPost(path: String, json: String): String? {
+        val body = json.encodeUtf8()
+        return RelayReadAllowlist.validate(
+            RelayControlMessage(
+                type = "http_request",
+                requestId = 1,
+                method = "POST",
+                path = path,
+                contentLength = body.size.toLong(),
+                bodyBase64 = body.base64Url(),
+                headers = mapOf("content-type" to "application/json")
+            )
+        )
+    }
+}

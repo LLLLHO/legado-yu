@@ -1,1 +1,17 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPG1lbnUgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgeG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iCiAgICB4bWxuczp0b29scz0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vdG9vbHMiCiAgICB0b29sczppZ25vcmU9IkFsd2F5c1Nob3dBY3Rpb24iPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2Rpc2FibGVfc291cmNlIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvZGlzYWJsZV9zb3VyY2UiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZGVsZXRlX3NvdXJjZSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2RlbGV0ZV9zb3VyY2UiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+Cgo8L21lbnU+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="AlwaysShowAction">
+
+    <item
+        android:id="@+id/menu_disable_source"
+        android:title="@string/disable_source"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_delete_source"
+        android:title="@string/delete_source"
+        app:showAsAction="never" />
+
+</menu>

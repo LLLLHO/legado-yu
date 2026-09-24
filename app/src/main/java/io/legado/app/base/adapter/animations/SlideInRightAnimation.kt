@@ -1,1 +1,13 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5hbmltYXRpb25zCgppbXBvcnQgYW5kcm9pZC5hbmltYXRpb24uQW5pbWF0b3IKaW1wb3J0IGFuZHJvaWQuYW5pbWF0aW9uLk9iamVjdEFuaW1hdG9yCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwoKCmNsYXNzIFNsaWRlSW5SaWdodEFuaW1hdGlvbiA6IEJhc2VBbmltYXRpb24gewoKCiAgICBvdmVycmlkZSBmdW4gZ2V0QW5pbWF0b3JzKHZpZXc6IFZpZXcpOiBBcnJheTxBbmltYXRvcj4gPQogICAgICAgIGFycmF5T2YoT2JqZWN0QW5pbWF0b3Iub2ZGbG9hdCh2aWV3LCAidHJhbnNsYXRpb25YIiwgdmlldy5yb290Vmlldy53aWR0aC50b0Zsb2F0KCksIDBmKSkKfQo=
+package io.legado.app.base.adapter.animations
+
+import android.animation.Animator
+import android.animation.ObjectAnimator
+import android.view.View
+
+
+class SlideInRightAnimation : BaseAnimation {
+
+
+    override fun getAnimators(view: View): Array<Animator> =
+        arrayOf(ObjectAnimator.ofFloat(view, "translationX", view.rootView.width.toFloat(), 0f))
+}

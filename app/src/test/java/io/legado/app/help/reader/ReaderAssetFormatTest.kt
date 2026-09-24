@@ -1,1 +1,65 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC4qCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgamF2YS5uaW8uQnl0ZUJ1ZmZlcgppbXBvcnQgamF2YS51dGlsLkJhc2U2NAoKY2xhc3MgUmVhZGVyQXNzZXRGb3JtYXRUZXN0IHsKICAgIEBUZXN0IGZ1biByZWNvZ25pemVzUG5nRGltZW5zaW9uc0FuZFRhYmxlQmFzZWRGb250c1dpdGhvdXRUcnVzdGluZ0ZpbGVOYW1lcygpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoUmVhZGVyQXNzZXRGb3JtYXQuRm9ybWF0KCJpbWFnZSIsICJpbWFnZS9wbmciLCAicG5nIiwgMSwgMSksIFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QoUmVhZGVyQXNzZXRGaXh0dXJlcy5wbmcoKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJmb250L3R0ZiIsIFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QoUmVhZGVyQXNzZXRGaXh0dXJlcy5zZm50KCkpLm1pbWUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJmb250L290ZiIsIFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QoUmVhZGVyQXNzZXRGaXh0dXJlcy5zZm50KCkuYXBwbHkgewogICAgICAgICAgICAiT1RUTyIudG9CeXRlQXJyYXkoKS5jb3B5SW50byh0aGlzKQogICAgICAgIH0pLm1pbWUpCiAgICB9CgogICAgQFRlc3QgZnVuIHRydW5jYXRlZFBuZ0FuZEZvbnRUYWJsZXNDYW5ub3RQYXNzSW5zcGVjdGlvbigpIHsKICAgICAgICBmb3IgKGJ5dGVzIGluIGxpc3RPZihSZWFkZXJBc3NldEZpeHR1cmVzLnBuZygpLCBSZWFkZXJBc3NldEZpeHR1cmVzLnNmbnQoKSkpIHsKICAgICAgICAgICAgZm9yIChzaXplIGluIDAgdW50aWwgYnl0ZXMuc2l6ZSkgYXNzZXJ0VGhyb3dzKCJsZW5ndGg9JHNpemUiLCBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgICAgIFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QoYnl0ZXMuY29weU9mKHNpemUpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBjb3JydXB0ZWRJbWFnZUNyY0FuZEV4dHJlbWVQaXhlbENvdW50c0FyZVJlamVjdGVkKCkgewogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgUmVhZGVyQXNzZXRGb3JtYXQuaW5zcGVjdChSZWFkZXJBc3NldEZpeHR1cmVzLnBuZygpLmFwcGx5IHsgdGhpc1syMF0gPSA4IH0pCiAgICAgICAgfQogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgUmVhZGVyQXNzZXRGb3JtYXQuaW5zcGVjdChSZWFkZXJBc3NldEZpeHR1cmVzLnBuZyh3aWR0aCA9IDEwMDAwLCBoZWlnaHQgPSAxMDAwMCkpIH0KICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QoUmVhZGVyQXNzZXRGaXh0dXJlcy5wbmcod2lkdGggPSAwKSkgfQogICAgfQoKICAgIEBUZXN0IGZ1biBvdmVyZmxvd2luZ0ZvbnRUYWJsZUFuZENvbGxlY3Rpb25PZmZzZXRzRmFpbEJlZm9yZVJlYWRpbmdUaGVtKCkgewogICAgICAgIHZhbCB0YWJsZSA9IFJlYWRlckFzc2V0Rml4dHVyZXMuc2ZudCgpCiAgICAgICAgQnl0ZUJ1ZmZlci53cmFwKHRhYmxlKS5wdXRJbnQoMjAsIEludC5NQVhfVkFMVUUpLnB1dEludCgyNCwgSW50Lk1BWF9WQUxVRSkKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QodGFibGUpIH0KICAgICAgICB2YWwgY29sbGVjdGlvbiA9IEJ5dGVCdWZmZXIuYWxsb2NhdGUoMTYpLnB1dCgidHRjZiIudG9CeXRlQXJyYXkoKSkucHV0SW50KDY1NTM2KS5wdXRJbnQoMSkucHV0SW50KEludC5NQVhfVkFMVUUpLmFycmF5KCkKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QoY29sbGVjdGlvbikgfQogICAgfQoKICAgIEBUZXN0IGZ1biB3b2ZmSGVhZGVyTGVuZ3RoUmVzZXJ2ZWRGaWVsZHNBbmRUYWJsZUJvdW5kc0FyZUNoZWNrZWQoKSB7CiAgICAgICAgdmFsIGJ5dGVzID0gQnl0ZUJ1ZmZlci5hbGxvY2F0ZSg2OCkucHV0KCJ3T0ZGIi50b0J5dGVBcnJheSgpKS5wdXRJbnQoNjU1MzYpLnB1dEludCg2OCkucHV0U2hvcnQoMSkucHV0U2hvcnQoMCkKICAgICAgICAgICAgLnB1dEludCgzMikuYXJyYXkoKQogICAgICAgIEJ5dGVCdWZmZXIud3JhcChieXRlcykucHV0SW50KDQ0LCAweDZlNjE2ZDY1KS5wdXRJbnQoNDgsIDY0KS5wdXRJbnQoNTIsIDQpLnB1dEludCg1NiwgNCkKICAgICAgICBhc3NlcnRFcXVhbHMoImZvbnQvd29mZiIsIFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QoYnl0ZXMpLm1pbWUpCiAgICAgICAgZm9yICgob2Zmc2V0LCB2YWx1ZSkgaW4gbGlzdE9mKDggdG8gOTk5LCAxNiB0byBJbnQuTUFYX1ZBTFVFLCA0OCB0byBJbnQuTUFYX1ZBTFVFLCA1MiB0byA5OTkpKSB7CiAgICAgICAgICAgIHZhbCBtYWxmb3JtZWQgPSBieXRlcy5jb3B5T2YoKTsgQnl0ZUJ1ZmZlci53cmFwKG1hbGZvcm1lZCkucHV0SW50KG9mZnNldCwgdmFsdWUpCiAgICAgICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgUmVhZGVyQXNzZXRGb3JtYXQuaW5zcGVjdChtYWxmb3JtZWQpIH0KICAgICAgICB9CiAgICAgICAgYXNzZXJ0VGhyb3dzKElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyBSZWFkZXJBc3NldEZvcm1hdC5pbnNwZWN0KGJ5dGVzLmNvcHlPZigpLmFwcGx5IHsgdGhpc1sxNV0gPSAxIH0pIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gZ2lmSGFzQm91bmRlZERpbWVuc2lvbnNBbmRSZXF1aXJlc0l0c1Rlcm1pbmF0b3IoKSB7CiAgICAgICAgdmFsIGJ5dGVzID0gQmFzZTY0LmdldERlY29kZXIoKS5kZWNvZGUoIlIwbEdPRGxoQVFBQkFJQUFBQUFBQVAvLy95SDVCQUVBQUFBQUxBQUFBQUFCQUFFQUFBSUJSQUE3IikKICAgICAgICBhc3NlcnRFcXVhbHMoImltYWdlL2dpZiIsIFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QoYnl0ZXMpLm1pbWUpCiAgICAgICAgYXNzZXJ0VGhyb3dzKElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyBSZWFkZXJBc3NldEZvcm1hdC5pbnNwZWN0KGJ5dGVzLmNvcHlPZihieXRlcy5zaXplIC0gMSkpIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gdW5zdXBwb3J0ZWRGaWxlc0FuZEZha2VJbWFnZVNpZ25hdHVyZXNBcmVSZWplY3RlZCgpIHsKICAgICAgICBsaXN0T2YoIjxzdmcgeG1sbnM9J2h0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJy8+Ii50b0J5dGVBcnJheSgpLCBCeXRlQXJyYXkoMTAwKSwKICAgICAgICAgICAgIlJJRkZhYmNkZWZnaFdFQlBWUDhYeHh4eCIudG9CeXRlQXJyYXkoKSkuZm9yRWFjaCB7IGJ5dGVzIC0+CiAgICAgICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgUmVhZGVyQXNzZXRGb3JtYXQuaW5zcGVjdChieXRlcykgfQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.help.reader
+
+import org.junit.Assert.*
+import org.junit.Test
+import java.nio.ByteBuffer
+import java.util.Base64
+
+class ReaderAssetFormatTest {
+    @Test fun recognizesPngDimensionsAndTableBasedFontsWithoutTrustingFileNames() {
+        assertEquals(ReaderAssetFormat.Format("image", "image/png", "png", 1, 1), ReaderAssetFormat.inspect(ReaderAssetFixtures.png()))
+        assertEquals("font/ttf", ReaderAssetFormat.inspect(ReaderAssetFixtures.sfnt()).mime)
+        assertEquals("font/otf", ReaderAssetFormat.inspect(ReaderAssetFixtures.sfnt().apply {
+            "OTTO".toByteArray().copyInto(this)
+        }).mime)
+    }
+
+    @Test fun truncatedPngAndFontTablesCannotPassInspection() {
+        for (bytes in listOf(ReaderAssetFixtures.png(), ReaderAssetFixtures.sfnt())) {
+            for (size in 0 until bytes.size) assertThrows("length=$size", IllegalArgumentException::class.java) {
+                ReaderAssetFormat.inspect(bytes.copyOf(size))
+            }
+        }
+    }
+
+    @Test fun corruptedImageCrcAndExtremePixelCountsAreRejected() {
+        assertThrows(IllegalArgumentException::class.java) {
+            ReaderAssetFormat.inspect(ReaderAssetFixtures.png().apply { this[20] = 8 })
+        }
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetFormat.inspect(ReaderAssetFixtures.png(width = 10000, height = 10000)) }
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetFormat.inspect(ReaderAssetFixtures.png(width = 0)) }
+    }
+
+    @Test fun overflowingFontTableAndCollectionOffsetsFailBeforeReadingThem() {
+        val table = ReaderAssetFixtures.sfnt()
+        ByteBuffer.wrap(table).putInt(20, Int.MAX_VALUE).putInt(24, Int.MAX_VALUE)
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetFormat.inspect(table) }
+        val collection = ByteBuffer.allocate(16).put("ttcf".toByteArray()).putInt(65536).putInt(1).putInt(Int.MAX_VALUE).array()
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetFormat.inspect(collection) }
+    }
+
+    @Test fun woffHeaderLengthReservedFieldsAndTableBoundsAreChecked() {
+        val bytes = ByteBuffer.allocate(68).put("wOFF".toByteArray()).putInt(65536).putInt(68).putShort(1).putShort(0)
+            .putInt(32).array()
+        ByteBuffer.wrap(bytes).putInt(44, 0x6e616d65).putInt(48, 64).putInt(52, 4).putInt(56, 4)
+        assertEquals("font/woff", ReaderAssetFormat.inspect(bytes).mime)
+        for ((offset, value) in listOf(8 to 999, 16 to Int.MAX_VALUE, 48 to Int.MAX_VALUE, 52 to 999)) {
+            val malformed = bytes.copyOf(); ByteBuffer.wrap(malformed).putInt(offset, value)
+            assertThrows(IllegalArgumentException::class.java) { ReaderAssetFormat.inspect(malformed) }
+        }
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetFormat.inspect(bytes.copyOf().apply { this[15] = 1 }) }
+    }
+
+    @Test fun gifHasBoundedDimensionsAndRequiresItsTerminator() {
+        val bytes = Base64.getDecoder().decode("R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7")
+        assertEquals("image/gif", ReaderAssetFormat.inspect(bytes).mime)
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetFormat.inspect(bytes.copyOf(bytes.size - 1)) }
+    }
+
+    @Test fun unsupportedFilesAndFakeImageSignaturesAreRejected() {
+        listOf("<svg xmlns='http://www.w3.org/2000/svg'/>".toByteArray(), ByteArray(100),
+            "RIFFabcdefghWEBPVP8Xxxxx".toByteArray()).forEach { bytes ->
+            assertThrows(IllegalArgumentException::class.java) { ReaderAssetFormat.inspect(bytes) }
+        }
+    }
+}

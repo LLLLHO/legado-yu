@@ -1,1 +1,148 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5yZWN5Y2xlcgoKCmltcG9ydCBhbmRyb2lkeC5yZWN5Y2xlcnZpZXcud2lkZ2V0LkdyaWRMYXlvdXRNYW5hZ2VyCmltcG9ydCBhbmRyb2lkeC5yZWN5Y2xlcnZpZXcud2lkZ2V0Lkl0ZW1Ub3VjaEhlbHBlcgppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5MaW5lYXJMYXlvdXRNYW5hZ2VyCmltcG9ydCBhbmRyb2lkeC5yZWN5Y2xlcnZpZXcud2lkZ2V0LlJlY3ljbGVyVmlldwppbXBvcnQgYW5kcm9pZHguc3dpcGVyZWZyZXNobGF5b3V0LndpZGdldC5Td2lwZVJlZnJlc2hMYXlvdXQKCi8qKgogKiBDcmVhdGVkIGJ5IEdLRiBvbiAyMDE4LzMvMTYuCiAqLwpAU3VwcHJlc3MoIk1lbWJlclZpc2liaWxpdHlDYW5CZVByaXZhdGUiKQpjbGFzcyBJdGVtVG91Y2hDYWxsYmFjayhwcml2YXRlIHZhbCBjYWxsYmFjazogQ2FsbGJhY2spIDogSXRlbVRvdWNoSGVscGVyLkNhbGxiYWNrKCkgewoKICAgIHByaXZhdGUgdmFyIHN3aXBlUmVmcmVzaExheW91dDogU3dpcGVSZWZyZXNoTGF5b3V0PyA9IG51bGwKCiAgICAvKioKICAgICAqIOaYr+WQpuWPr+S7peaLluaLvQogICAgICovCiAgICB2YXIgaXNDYW5EcmFnID0gZmFsc2UKCiAgICAvKioKICAgICAqIOaYr+WQpuWPr+S7peiiq+a7keWKqAogICAgICovCiAgICB2YXIgaXNDYW5Td2lwZSA9IGZhbHNlCgogICAgLyoqCiAgICAgKiDlvZNJdGVt6KKr6ZW/5oyJ55qE5pe25YCZ5piv5ZCm5Y+v5Lul6KKr5ouW5ou9CiAgICAgKi8KICAgIG92ZXJyaWRlIGZ1biBpc0xvbmdQcmVzc0RyYWdFbmFibGVkKCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBpc0NhbkRyYWcKICAgIH0KCiAgICAvKioKICAgICAqIEl0ZW3mmK/lkKblj6/ku6Xooqvmu5HliqgoSO+8muW3puWPs+a7keWKqO+8jFbvvJrkuIrkuIvmu5HliqgpCiAgICAgKi8KICAgIG92ZXJyaWRlIGZ1biBpc0l0ZW1WaWV3U3dpcGVFbmFibGVkKCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBpc0NhblN3aXBlCiAgICB9CgogICAgLyoqCiAgICAgKiDlvZPnlKjmiLfmi5bmi73miJbogIXmu5HliqhJdGVt55qE5pe25YCZ6ZyA6KaB5oiR5Lus5ZGK6K+J57O757uf5ruR5Yqo5oiW6ICF5ouW5ou955qE5pa55ZCRCiAgICAgKi8KICAgIG92ZXJyaWRlIGZ1biBnZXRNb3ZlbWVudEZsYWdzKAogICAgICAgIHJlY3ljbGVyVmlldzogUmVjeWNsZXJWaWV3LAogICAgICAgIHZpZXdIb2xkZXI6IFJlY3ljbGVyVmlldy5WaWV3SG9sZGVyCiAgICApOiBJbnQgewogICAgICAgIHZhbCBsYXlvdXRNYW5hZ2VyID0gcmVjeWNsZXJWaWV3LmxheW91dE1hbmFnZXIKICAgICAgICBpZiAobGF5b3V0TWFuYWdlciBpcyBHcmlkTGF5b3V0TWFuYWdlcikgey8vIEdyaWRMYXlvdXRNYW5hZ2VyCiAgICAgICAgICAgIC8vIGZsYWflpoLmnpzlgLzmmK8w77yM55u45b2T5LqO6L+Z5Liq5Yqf6IO96KKr5YWz6ZetCiAgICAgICAgICAgIHZhbCBkcmFnRmxhZyA9CiAgICAgICAgICAgICAgICBJdGVtVG91Y2hIZWxwZXIuTEVGVCBvciBJdGVtVG91Y2hIZWxwZXIuUklHSFQgb3IgSXRlbVRvdWNoSGVscGVyLlVQIG9yIEl0ZW1Ub3VjaEhlbHBlci5ET1dOCiAgICAgICAgICAgIHZhbCBzd2lwZUZsYWcgPSAwCiAgICAgICAgICAgIC8vIGNyZWF0ZSBtYWtlCiAgICAgICAgICAgIHJldHVybiBtYWtlTW92ZW1lbnRGbGFncyhkcmFnRmxhZywgc3dpcGVGbGFnKQogICAgICAgIH0gZWxzZSBpZiAobGF5b3V0TWFuYWdlciBpcyBMaW5lYXJMYXlvdXRNYW5hZ2VyKSB7Ly8gbGluZWFyTGF5b3V0TWFuYWdlcgogICAgICAgICAgICB2YWwgbGluZWFyTGF5b3V0TWFuYWdlciA9IGxheW91dE1hbmFnZXIgYXMgTGluZWFyTGF5b3V0TWFuYWdlcj8KICAgICAgICAgICAgdmFsIG9yaWVudGF0aW9uID0gbGluZWFyTGF5b3V0TWFuYWdlciEhLm9yaWVudGF0aW9uCgogICAgICAgICAgICB2YXIgZHJhZ0ZsYWcgPSAwCiAgICAgICAgICAgIHZhciBzd2lwZUZsYWcgPSAwCgogICAgICAgICAgICAvLyDkuLrkuobmlrnkvr/nkIbop6PvvIznm7jlvZPkuo7liIbkuLrmqKrnnYDnmoRMaXN0Vmlld+WSjOerluedgOeahExpc3RWaWV3CiAgICAgICAgICAgIGlmIChvcmllbnRhdGlvbiA9PSBMaW5lYXJMYXlvdXRNYW5hZ2VyLkhPUklaT05UQUwpIHsvLyDlpoLmnpzmmK/mqKrlkJHnmoTluIPlsYAKICAgICAgICAgICAgICAgIHN3aXBlRmxhZyA9IEl0ZW1Ub3VjaEhlbHBlci5VUCBvciBJdGVtVG91Y2hIZWxwZXIuRE9XTgogICAgICAgICAgICAgICAgZHJhZ0ZsYWcgPSBJdGVtVG91Y2hIZWxwZXIuTEVGVCBvciBJdGVtVG91Y2hIZWxwZXIuUklHSFQKICAgICAgICAgICAgfSBlbHNlIGlmIChvcmllbnRhdGlvbiA9PSBMaW5lYXJMYXlvdXRNYW5hZ2VyLlZFUlRJQ0FMKSB7Ly8g5aaC5p6c5piv56uW5ZCR55qE5biD5bGA77yM55u45b2T5LqOTGlzdFZpZXcKICAgICAgICAgICAgICAgIGRyYWdGbGFnID0gSXRlbVRvdWNoSGVscGVyLlVQIG9yIEl0ZW1Ub3VjaEhlbHBlci5ET1dOCiAgICAgICAgICAgICAgICBzd2lwZUZsYWcgPSBJdGVtVG91Y2hIZWxwZXIuTEVGVCBvciBJdGVtVG91Y2hIZWxwZXIuUklHSFQKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gbWFrZU1vdmVtZW50RmxhZ3MoZHJhZ0ZsYWcsIHN3aXBlRmxhZykKICAgICAgICB9CiAgICAgICAgcmV0dXJuIDAKICAgIH0KCiAgICAvKioKICAgICAqIOW9k0l0ZW3ooqvmi5bmi73nmoTml7blgJnooqvlm57osIMKICAgICAqCiAgICAgKiBAcGFyYW0gcmVjeWNsZXJWaWV3ICAgICByZWN5Y2xlclZpZXcKICAgICAqIEBwYXJhbSBzcmNWaWV3SG9sZGVyICAgIOaLluaLveeahFZpZXdIb2xkZXIKICAgICAqIEBwYXJhbSB0YXJnZXRWaWV3SG9sZGVyIOebrueahOWcsOeahHZpZXdIb2xkZXIKICAgICAqLwogICAgb3ZlcnJpZGUgZnVuIG9uTW92ZSgKICAgICAgICByZWN5Y2xlclZpZXc6IFJlY3ljbGVyVmlldywKICAgICAgICBzcmNWaWV3SG9sZGVyOiBSZWN5Y2xlclZpZXcuVmlld0hvbGRlciwKICAgICAgICB0YXJnZXRWaWV3SG9sZGVyOiBSZWN5Y2xlclZpZXcuVmlld0hvbGRlcgogICAgKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGZyb21Qb3NpdGlvbjogSW50ID0gc3JjVmlld0hvbGRlci5iaW5kaW5nQWRhcHRlclBvc2l0aW9uCiAgICAgICAgdmFsIHRvUG9zaXRpb246IEludCA9IHRhcmdldFZpZXdIb2xkZXIuYmluZGluZ0FkYXB0ZXJQb3NpdGlvbgogICAgICAgIGlmIChmcm9tUG9zaXRpb24gPCB0b1Bvc2l0aW9uKSB7CiAgICAgICAgICAgIGZvciAoaSBpbiBmcm9tUG9zaXRpb24gdW50aWwgdG9Qb3NpdGlvbikgewogICAgICAgICAgICAgICAgY2FsbGJhY2suc3dhcChpLCBpICsgMSkKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGZvciAoaSBpbiBmcm9tUG9zaXRpb24gZG93blRvIHRvUG9zaXRpb24gKyAxKSB7CiAgICAgICAgICAgICAgICBjYWxsYmFjay5zd2FwKGksIGkgLSAxKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU3dpcGVkKHZpZXdIb2xkZXI6IFJlY3ljbGVyVmlldy5WaWV3SG9sZGVyLCBkaXJlY3Rpb246IEludCkgewogICAgICAgIGNhbGxiYWNrLm9uU3dpcGVkKHZpZXdIb2xkZXIuYmluZGluZ0FkYXB0ZXJQb3NpdGlvbikKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TZWxlY3RlZENoYW5nZWQodmlld0hvbGRlcjogUmVjeWNsZXJWaWV3LlZpZXdIb2xkZXI/LCBhY3Rpb25TdGF0ZTogSW50KSB7CiAgICAgICAgc3VwZXIub25TZWxlY3RlZENoYW5nZWQodmlld0hvbGRlciwgYWN0aW9uU3RhdGUpCiAgICAgICAgdmFsIHN3aXBpbmcgPSBhY3Rpb25TdGF0ZSA9PSBJdGVtVG91Y2hIZWxwZXIuQUNUSU9OX1NUQVRFX0RSQUcKICAgICAgICBzd2lwZVJlZnJlc2hMYXlvdXQ/LmlzRW5hYmxlZCA9ICFzd2lwaW5nCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGNsZWFyVmlldyhyZWN5Y2xlclZpZXc6IFJlY3ljbGVyVmlldywgdmlld0hvbGRlcjogUmVjeWNsZXJWaWV3LlZpZXdIb2xkZXIpIHsKICAgICAgICBzdXBlci5jbGVhclZpZXcocmVjeWNsZXJWaWV3LCB2aWV3SG9sZGVyKQogICAgICAgIGNhbGxiYWNrLm9uQ2xlYXJWaWV3KHJlY3ljbGVyVmlldywgdmlld0hvbGRlcikKICAgIH0KCiAgICBpbnRlcmZhY2UgQ2FsbGJhY2sgewoKICAgICAgICAvKioKICAgICAgICAgKiDlvZPmn5DkuKpJdGVt6KKr5ruR5Yqo5Yig6Zmk55qE5pe25YCZCiAgICAgICAgICoKICAgICAgICAgKiBAcGFyYW0gYWRhcHRlclBvc2l0aW9uIGl0ZW3nmoRwb3NpdGlvbgogICAgICAgICAqLwogICAgICAgIGZ1biBvblN3aXBlZChhZGFwdGVyUG9zaXRpb246IEludCkgewoKICAgICAgICB9CgogICAgICAgIC8qKgogICAgICAgICAqIOW9k+S4pOS4qkl0ZW3kvY3nva7kupLmjaLnmoTml7blgJnooqvlm57osIMKICAgICAgICAgKgogICAgICAgICAqIEBwYXJhbSBzcmNQb3NpdGlvbiAgICDmi5bmi73nmoRpdGVt55qEcG9zaXRpb24KICAgICAgICAgKiBAcGFyYW0gdGFyZ2V0UG9zaXRpb24g55uu55qE5Zyw55qESXRlbeeahHBvc2l0aW9uCiAgICAgICAgICogQHJldHVybiDlvIDlj5HogIXlpITnkIbkuobmk43kvZzlupTor6Xov5Tlm550cnVl77yM5byA5Y+R6ICF5rKh5pyJ5aSE55CG5bCx6L+U5ZueZmFsc2UKICAgICAgICAgKi8KICAgICAgICBmdW4gc3dhcChzcmNQb3NpdGlvbjogSW50LCB0YXJnZXRQb3NpdGlvbjogSW50KTogQm9vbGVhbiB7CiAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgfQoKICAgICAgICAvKioKICAgICAgICAgKiDmiYvmjIfmnb7lvIAKICAgICAgICAgKi8KICAgICAgICBmdW4gb25DbGVhclZpZXcocmVjeWNsZXJWaWV3OiBSZWN5Y2xlclZpZXcsIHZpZXdIb2xkZXI6IFJlY3ljbGVyVmlldy5WaWV3SG9sZGVyKSB7CgogICAgICAgIH0KCiAgICB9Cn0K
+package io.legado.app.ui.widget.recycler
+
+
+import androidx.recyclerview.widget.GridLayoutManager
+import androidx.recyclerview.widget.ItemTouchHelper
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+import androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+
+/**
+ * Created by GKF on 2018/3/16.
+ */
+@Suppress("MemberVisibilityCanBePrivate")
+class ItemTouchCallback(private val callback: Callback) : ItemTouchHelper.Callback() {
+
+    private var swipeRefreshLayout: SwipeRefreshLayout? = null
+
+    /**
+     * 是否可以拖拽
+     */
+    var isCanDrag = false
+
+    /**
+     * 是否可以被滑动
+     */
+    var isCanSwipe = false
+
+    /**
+     * 当Item被长按的时候是否可以被拖拽
+     */
+    override fun isLongPressDragEnabled(): Boolean {
+        return isCanDrag
+    }
+
+    /**
+     * Item是否可以被滑动(H：左右滑动，V：上下滑动)
+     */
+    override fun isItemViewSwipeEnabled(): Boolean {
+        return isCanSwipe
+    }
+
+    /**
+     * 当用户拖拽或者滑动Item的时候需要我们告诉系统滑动或者拖拽的方向
+     */
+    override fun getMovementFlags(
+        recyclerView: RecyclerView,
+        viewHolder: RecyclerView.ViewHolder
+    ): Int {
+        val layoutManager = recyclerView.layoutManager
+        if (layoutManager is GridLayoutManager) {// GridLayoutManager
+            // flag如果值是0，相当于这个功能被关闭
+            val dragFlag =
+                ItemTouchHelper.LEFT or ItemTouchHelper.RIGHT or ItemTouchHelper.UP or ItemTouchHelper.DOWN
+            val swipeFlag = 0
+            // create make
+            return makeMovementFlags(dragFlag, swipeFlag)
+        } else if (layoutManager is LinearLayoutManager) {// linearLayoutManager
+            val linearLayoutManager = layoutManager as LinearLayoutManager?
+            val orientation = linearLayoutManager!!.orientation
+
+            var dragFlag = 0
+            var swipeFlag = 0
+
+            // 为了方便理解，相当于分为横着的ListView和竖着的ListView
+            if (orientation == LinearLayoutManager.HORIZONTAL) {// 如果是横向的布局
+                swipeFlag = ItemTouchHelper.UP or ItemTouchHelper.DOWN
+                dragFlag = ItemTouchHelper.LEFT or ItemTouchHelper.RIGHT
+            } else if (orientation == LinearLayoutManager.VERTICAL) {// 如果是竖向的布局，相当于ListView
+                dragFlag = ItemTouchHelper.UP or ItemTouchHelper.DOWN
+                swipeFlag = ItemTouchHelper.LEFT or ItemTouchHelper.RIGHT
+            }
+            return makeMovementFlags(dragFlag, swipeFlag)
+        }
+        return 0
+    }
+
+    /**
+     * 当Item被拖拽的时候被回调
+     *
+     * @param recyclerView     recyclerView
+     * @param srcViewHolder    拖拽的ViewHolder
+     * @param targetViewHolder 目的地的viewHolder
+     */
+    override fun onMove(
+        recyclerView: RecyclerView,
+        srcViewHolder: RecyclerView.ViewHolder,
+        targetViewHolder: RecyclerView.ViewHolder
+    ): Boolean {
+        val fromPosition: Int = srcViewHolder.bindingAdapterPosition
+        val toPosition: Int = targetViewHolder.bindingAdapterPosition
+        if (fromPosition < toPosition) {
+            for (i in fromPosition until toPosition) {
+                callback.swap(i, i + 1)
+            }
+        } else {
+            for (i in fromPosition downTo toPosition + 1) {
+                callback.swap(i, i - 1)
+            }
+        }
+        return true
+    }
+
+    override fun onSwiped(viewHolder: RecyclerView.ViewHolder, direction: Int) {
+        callback.onSwiped(viewHolder.bindingAdapterPosition)
+    }
+
+    override fun onSelectedChanged(viewHolder: RecyclerView.ViewHolder?, actionState: Int) {
+        super.onSelectedChanged(viewHolder, actionState)
+        val swiping = actionState == ItemTouchHelper.ACTION_STATE_DRAG
+        swipeRefreshLayout?.isEnabled = !swiping
+    }
+
+    override fun clearView(recyclerView: RecyclerView, viewHolder: RecyclerView.ViewHolder) {
+        super.clearView(recyclerView, viewHolder)
+        callback.onClearView(recyclerView, viewHolder)
+    }
+
+    interface Callback {
+
+        /**
+         * 当某个Item被滑动删除的时候
+         *
+         * @param adapterPosition item的position
+         */
+        fun onSwiped(adapterPosition: Int) {
+
+        }
+
+        /**
+         * 当两个Item位置互换的时候被回调
+         *
+         * @param srcPosition    拖拽的item的position
+         * @param targetPosition 目的地的Item的position
+         * @return 开发者处理了操作应该返回true，开发者没有处理就返回false
+         */
+        fun swap(srcPosition: Int, targetPosition: Int): Boolean {
+            return true
+        }
+
+        /**
+         * 手指松开
+         */
+        fun onClearView(recyclerView: RecyclerView, viewHolder: RecyclerView.ViewHolder) {
+
+        }
+
+    }
+}

@@ -1,1 +1,33 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnFyY29kZQoKaW1wb3J0IGNvbS5nb29nbGUuenhpbmcuUmVzdWx0CmltcG9ydCBjb20ua2luZy5jYW1lcmEuc2Nhbi5BbmFseXplUmVzdWx0CmltcG9ydCBjb20ua2luZy5jYW1lcmEuc2Nhbi5DYW1lcmFTY2FuCmltcG9ydCBjb20ua2luZy56eGluZy5CYXJjb2RlQ2FtZXJhU2NhbkZyYWdtZW50CmltcG9ydCBjb20ua2luZy56eGluZy5EZWNvZGVDb25maWcKaW1wb3J0IGNvbS5raW5nLnp4aW5nLkRlY29kZUZvcm1hdE1hbmFnZXIKaW1wb3J0IGNvbS5raW5nLnp4aW5nLmFuYWx5emUuTXVsdGlGb3JtYXRBbmFseXplcgoKY2xhc3MgUXJDb2RlRnJhZ21lbnQgOiBCYXJjb2RlQ2FtZXJhU2NhbkZyYWdtZW50KCkgewoKICAgIG92ZXJyaWRlIGZ1biBpbml0Q2FtZXJhU2NhbihjYW1lcmFTY2FuOiBDYW1lcmFTY2FuPFJlc3VsdD4pIHsKICAgICAgICBzdXBlci5pbml0Q2FtZXJhU2NhbihjYW1lcmFTY2FuKQogICAgICAgIC8v5Yid5aeL5YyW6Kej56CB6YWN572uCiAgICAgICAgdmFsIGRlY29kZUNvbmZpZyA9IERlY29kZUNvbmZpZygpCiAgICAgICAgLy/lpoLmnpzlj6rmnInor4bliKvkuoznu7TnoIHnmoTpnIDmsYLvvIzov5nmoLforr7nva7mlYjnjofkvJrmm7Tpq5jvvIzkuI3orr7nva7pu5jorqTkuLpEZWNvZGVGb3JtYXRNYW5hZ2VyLkRFRkFVTFRfSElOVFMKICAgICAgICBkZWNvZGVDb25maWcuaGludHMgPSBEZWNvZGVGb3JtYXRNYW5hZ2VyLlFSX0NPREVfSElOVFMKICAgICAgICAvL+iuvue9ruaYr+WQpuWFqOWMuuWfn+ivhuWIq++8jOm7mOiupGZhbHNlCiAgICAgICAgZGVjb2RlQ29uZmlnLmlzRnVsbEFyZWFTY2FuID0gdHJ1ZQogICAgICAgIC8v6K6+572u6K+G5Yir5Yy65Z+f5q+U5L6L77yM6buY6K6kMC4477yM6K6+572u55qE5q+U5L6L5pyA57uI5Lya5Zyo6aKE6KeI5Yy65Z+f6KOB5Ymq5Z+65LqO5q2k5q+U5L6L55qE5LiA5Liq55+p5b2i6L+b6KGM5omr56CB6K+G5YirCiAgICAgICAgZGVjb2RlQ29uZmlnLmFyZWFSZWN0UmF0aW8gPSAwLjhmCgogICAgICAgIC8v5Zyo5ZCv5Yqo6aKE6KeI5LmL5YmN77yM6K6+572u5YiG5p6Q5Zmo77yM5Y+q6K+G5Yir5LqM57u056CBCiAgICAgICAgY2FtZXJhU2Nhbi5zZXRBbmFseXplcihNdWx0aUZvcm1hdEFuYWx5emVyKGRlY29kZUNvbmZpZykpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU2NhblJlc3VsdENhbGxiYWNrKHJlc3VsdDogQW5hbHl6ZVJlc3VsdDxSZXN1bHQ+KSB7CiAgICAgICAgY2FtZXJhU2Nhbi5zZXRBbmFseXplSW1hZ2UoZmFsc2UpCiAgICAgICAgKGFjdGl2aXR5IGFzPyBRckNvZGVBY3Rpdml0eSk/Lm9uU2NhblJlc3VsdENhbGxiYWNrKHJlc3VsdC5yZXN1bHQpCiAgICB9Cgp9
+package io.legado.app.ui.qrcode
+
+import com.google.zxing.Result
+import com.king.camera.scan.AnalyzeResult
+import com.king.camera.scan.CameraScan
+import com.king.zxing.BarcodeCameraScanFragment
+import com.king.zxing.DecodeConfig
+import com.king.zxing.DecodeFormatManager
+import com.king.zxing.analyze.MultiFormatAnalyzer
+
+class QrCodeFragment : BarcodeCameraScanFragment() {
+
+    override fun initCameraScan(cameraScan: CameraScan<Result>) {
+        super.initCameraScan(cameraScan)
+        //初始化解码配置
+        val decodeConfig = DecodeConfig()
+        //如果只有识别二维码的需求，这样设置效率会更高，不设置默认为DecodeFormatManager.DEFAULT_HINTS
+        decodeConfig.hints = DecodeFormatManager.QR_CODE_HINTS
+        //设置是否全区域识别，默认false
+        decodeConfig.isFullAreaScan = true
+        //设置识别区域比例，默认0.8，设置的比例最终会在预览区域裁剪基于此比例的一个矩形进行扫码识别
+        decodeConfig.areaRectRatio = 0.8f
+
+        //在启动预览之前，设置分析器，只识别二维码
+        cameraScan.setAnalyzer(MultiFormatAnalyzer(decodeConfig))
+    }
+
+    override fun onScanResultCallback(result: AnalyzeResult<Result>) {
+        cameraScan.setAnalyzeImage(false)
+        (activity as? QrCodeActivity)?.onScanResultCallback(result.result)
+    }
+
+}

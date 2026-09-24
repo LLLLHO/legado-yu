@@ -1,1 +1,125 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iYm9va190eXBlIj4KICAgICAgICA8aXRlbT7mlofmnKw8L2l0ZW0+CiAgICAgICAgPGl0ZW0+6Z+z6aKRPC9pdGVtPgogICAgICAgIDxpdGVtPuWbvueJhzwvaXRlbT4KICAgICAgICA8aXRlbT7mlofku7Y8L2l0ZW0+CiAgICAgICAgPGl0ZW0+6KeG6aKRPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJncm91cF9zdHlsZSI+CiAgICAgICAgPGl0ZW0+5qCH562+PC9pdGVtPgogICAgICAgIDxpdGVtPuaWh+S7tuWkuTwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0idGV4dF9zdWZmaXgiPgogICAgICAgIDxpdGVtPi50eHQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0+Lmpzb248L2l0ZW0+CiAgICAgICAgPGl0ZW0+LnhtbDwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0idGhlbWVfbW9kZSI+CiAgICAgICAgPGl0ZW0+6Lef6ZqP57O757ufPC9pdGVtPgogICAgICAgIDxpdGVtPuS6ruiJsuS4u+mimDwvaXRlbT4KICAgICAgICA8aXRlbT7mmpfoibLkuLvpopg8L2l0ZW0+CiAgICAgICAgPGl0ZW0+RS1Jbmso5aKo5rC05bGPKTwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iZG91YmxlX3BhZ2VfdGl0bGUiPgogICAgICAgIDxpdGVtPuWFqOWxgOWNlemhtTwvaXRlbT4KICAgICAgICA8aXRlbT7lhajlsYDlj4zpobU8L2l0ZW0+CiAgICAgICAgPGl0ZW0+5qiq5bGP5Y+M6aG1PC9pdGVtPgogICAgICAgIDxpdGVtPuW5s+advy/mqKrlsY/lj4zpobU8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9Ik5hdkJhckNvbG9ycyI+CiAgICAgICAgPGl0ZW0+6Ieq5YqoPC9pdGVtPgogICAgICAgIDxpdGVtPum7keiJsjwvaXRlbT4KICAgICAgICA8aXRlbT7nmb3oibI8L2l0ZW0+CiAgICAgICAgPGl0ZW0+6Lef6ZqP6IOM5pmvPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJzY3JlZW5fdGltZV9vdXQiPgogICAgICAgIDxpdGVtPum7mOiupDwvaXRlbT4KICAgICAgICA8aXRlbT4x5YiG6ZKfPC9pdGVtPgogICAgICAgIDxpdGVtPjXliIbpkp88L2l0ZW0+CiAgICAgICAgPGl0ZW0+MTDliIbpkp88L2l0ZW0+CiAgICAgICAgPGl0ZW0+5bi45LquPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJpY29uX25hbWVzIj4KICAgICAgICA8aXRlbT5pY29uTWFpbjwvaXRlbT4KICAgICAgICA8aXRlbT5pY29uMTwvaXRlbT4KICAgICAgICA8aXRlbT5pY29uMjwvaXRlbT4KICAgICAgICA8aXRlbT5pY29uMzwvaXRlbT4KICAgICAgICA8aXRlbT5pY29uNDwvaXRlbT4KICAgICAgICA8aXRlbT5pY29uNTwvaXRlbT4KICAgICAgICA8aXRlbT5pY29uNjwvaXRlbT4KICAgICAgICA8aXRlbT5pY29uNzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iY2hpbmVzZV9tb2RlIj4KICAgICAgICA8aXRlbT7lhbPpl608L2l0ZW0+CiAgICAgICAgPGl0ZW0+566A5L2TPC9pdGVtPgogICAgICAgIDxpdGVtPue5geS9kzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0ic3lzdGVtX3R5cGVmYWNlcyI+CiAgICAgICAgPGl0ZW0+57O757uf6buY6K6k5a2X5L2TPC9pdGVtPgogICAgICAgIDxpdGVtPuezu+e7n+ihrOe6v+Wtl+S9kzwvaXRlbT4KICAgICAgICA8aXRlbT7ns7vnu5/nrYnlrr3lrZfkvZM8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9InJlYWRfdGlwIj4KICAgICAgICA8aXRlbT7ml6A8L2l0ZW0+CiAgICAgICAgPGl0ZW0+5Lmm5ZCNPC9pdGVtPgogICAgICAgIDxpdGVtPuagh+mimDwvaXRlbT4KICAgICAgICA8aXRlbT7ml7bpl7Q8L2l0ZW0+CiAgICAgICAgPGl0ZW0+55S16YePPC9pdGVtPgogICAgICAgIDxpdGVtPueUtemHjyU8L2l0ZW0+CiAgICAgICAgPGl0ZW0+6aG15pWwPC9pdGVtPgogICAgICAgIDxpdGVtPui/m+W6piglKTwvaXRlbT4KICAgICAgICA8aXRlbT7ov5vluqYoeHgveXl5KTwvaXRlbT4KICAgICAgICA8aXRlbT7pobXmlbDlj4rov5vluqY8L2l0ZW0+CiAgICAgICAgPGl0ZW0+5pe26Ze05Y+K55S16YePPC9pdGVtPgogICAgICAgIDxpdGVtPuaXtumXtOWPiueUtemHjyU8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9InRleHRfZm9udF93ZWlnaHQiPgogICAgICAgIDxpdGVtPuato+W4uDwvaXRlbT4KICAgICAgICA8aXRlbT7nspfkvZM8L2l0ZW0+CiAgICAgICAgPGl0ZW0+57uG5L2TPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJsYW5ndWFnZSI+CiAgICAgICAgPGl0ZW0+6Lef6ZqP57O757ufPC9pdGVtPgogICAgICAgIDxpdGVtPueugOS9k+S4reaWhzwvaXRlbT4KICAgICAgICA8aXRlbT7nuYHkvZPkuK3mloc8L2l0ZW0+CiAgICAgICAgPGl0ZW0+6Iux5paHPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJydWxlX3R5cGUiPgogICAgICAgIDxpdGVtPuS5pua6kDwvaXRlbT4KICAgICAgICA8aXRlbT7orqLpmIXmupA8L2l0ZW0+CiAgICAgICAgPGl0ZW0+5pu/5o2i6KeE5YiZPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJib3R0b21fYmFyX2VmZmVjdF9tb2RlX2VudHJpZXMiPgogICAgICAgIDxpdGVtPuW4uOinhDwvaXRlbT4KICAgICAgICA8aXRlbT7njrvnkoM8L2l0ZW0+CiAgICAgICAgPGl0ZW0+56Oo56CC546755KDPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJ0aXBfY29sb3IiPgogICAgICAgIDxpdGVtPui3n+maj+WGheWuuTwvaXRlbT4KICAgICAgICA8aXRlbT7oh6rlrprkuYk8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9InRpcF9kaXZpZGVyX2NvbG9yIj4KICAgICAgICA8aXRlbT7pu5jorqQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0+6Lef6ZqP5YaF5a65PC9pdGVtPgogICAgICAgIDxpdGVtPuiHquWumuS5iTwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKPC9yZXNvdXJjZXM+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="book_type">
+        <item>文本</item>
+        <item>音频</item>
+        <item>图片</item>
+        <item>文件</item>
+        <item>视频</item>
+    </string-array>
+
+    <string-array name="group_style">
+        <item>标签</item>
+        <item>文件夹</item>
+    </string-array>
+
+    <string-array name="text_suffix">
+        <item>.txt</item>
+        <item>.json</item>
+        <item>.xml</item>
+    </string-array>
+
+    <string-array name="theme_mode">
+        <item>跟随系统</item>
+        <item>亮色主题</item>
+        <item>暗色主题</item>
+        <item>E-Ink(墨水屏)</item>
+    </string-array>
+
+    <string-array name="double_page_title">
+        <item>全局单页</item>
+        <item>全局双页</item>
+        <item>横屏双页</item>
+        <item>平板/横屏双页</item>
+    </string-array>
+
+    <string-array name="NavBarColors">
+        <item>自动</item>
+        <item>黑色</item>
+        <item>白色</item>
+        <item>跟随背景</item>
+    </string-array>
+
+    <string-array name="screen_time_out">
+        <item>默认</item>
+        <item>1分钟</item>
+        <item>5分钟</item>
+        <item>10分钟</item>
+        <item>常亮</item>
+    </string-array>
+
+    <string-array name="icon_names">
+        <item>iconMain</item>
+        <item>icon1</item>
+        <item>icon2</item>
+        <item>icon3</item>
+        <item>icon4</item>
+        <item>icon5</item>
+        <item>icon6</item>
+        <item>icon7</item>
+    </string-array>
+
+    <string-array name="chinese_mode">
+        <item>关闭</item>
+        <item>简体</item>
+        <item>繁体</item>
+    </string-array>
+
+    <string-array name="system_typefaces">
+        <item>系统默认字体</item>
+        <item>系统衬线字体</item>
+        <item>系统等宽字体</item>
+    </string-array>
+
+    <string-array name="read_tip">
+        <item>无</item>
+        <item>书名</item>
+        <item>标题</item>
+        <item>时间</item>
+        <item>电量</item>
+        <item>电量%</item>
+        <item>页数</item>
+        <item>进度(%)</item>
+        <item>进度(xx/yyy)</item>
+        <item>页数及进度</item>
+        <item>时间及电量</item>
+        <item>时间及电量%</item>
+    </string-array>
+
+    <string-array name="text_font_weight">
+        <item>正常</item>
+        <item>粗体</item>
+        <item>细体</item>
+    </string-array>
+
+    <string-array name="language">
+        <item>跟随系统</item>
+        <item>简体中文</item>
+        <item>繁体中文</item>
+        <item>英文</item>
+    </string-array>
+
+    <string-array name="rule_type">
+        <item>书源</item>
+        <item>订阅源</item>
+        <item>替换规则</item>
+    </string-array>
+
+    <string-array name="bottom_bar_effect_mode_entries">
+        <item>常规</item>
+        <item>玻璃</item>
+        <item>磨砂玻璃</item>
+    </string-array>
+
+    <string-array name="tip_color">
+        <item>跟随内容</item>
+        <item>自定义</item>
+    </string-array>
+
+    <string-array name="tip_divider_color">
+        <item>默认</item>
+        <item>跟随内容</item>
+        <item>自定义</item>
+    </string-array>
+
+</resources>

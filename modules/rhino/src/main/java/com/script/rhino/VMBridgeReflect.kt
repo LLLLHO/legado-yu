@@ -1,1 +1,20 @@
-cGFja2FnZSBjb20uc2NyaXB0LnJoaW5vCgppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5WTUJyaWRnZQoKb2JqZWN0IFZNQnJpZGdlUmVmbGVjdCB7CgogICAgdmFsIGluc3RhbmNlOiBWTUJyaWRnZSBieSBsYXp5IHsKICAgICAgICBWTUJyaWRnZTo6Y2xhc3MuamF2YS5nZXREZWNsYXJlZEZpZWxkKCJpbnN0YW5jZSIpLmFwcGx5IHsKICAgICAgICAgICAgaXNBY2Nlc3NpYmxlID0gdHJ1ZQogICAgICAgIH0uZ2V0KG51bGwpIGFzIFZNQnJpZGdlCiAgICB9CgogICAgdmFsIGNvbnRleHRMb2NhbDogVGhyZWFkTG9jYWw8QW55PiBieSBsYXp5IHsKICAgICAgICBAU3VwcHJlc3MoIlVOQ0hFQ0tFRF9DQVNUIikKICAgICAgICBpbnN0YW5jZTo6Y2xhc3MuamF2YS5nZXREZWNsYXJlZEZpZWxkKCJjb250ZXh0TG9jYWwiKS5hcHBseSB7CiAgICAgICAgICAgIGlzQWNjZXNzaWJsZSA9IHRydWUKICAgICAgICB9LmdldChudWxsKSBhcyBUaHJlYWRMb2NhbDxBbnk+CiAgICB9Cgp9Cg==
+package com.script.rhino
+
+import org.mozilla.javascript.VMBridge
+
+object VMBridgeReflect {
+
+    val instance: VMBridge by lazy {
+        VMBridge::class.java.getDeclaredField("instance").apply {
+            isAccessible = true
+        }.get(null) as VMBridge
+    }
+
+    val contextLocal: ThreadLocal<Any> by lazy {
+        @Suppress("UNCHECKED_CAST")
+        instance::class.java.getDeclaredField("contextLocal").apply {
+            isAccessible = true
+        }.get(null) as ThreadLocal<Any>
+    }
+
+}

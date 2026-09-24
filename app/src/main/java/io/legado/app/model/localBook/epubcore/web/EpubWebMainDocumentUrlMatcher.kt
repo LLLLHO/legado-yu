@@ -1,1 +1,77 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS53ZWIKCmltcG9ydCBqYXZhLm5ldC5VUkkKaW1wb3J0IGphdmEubmV0LlVSTERlY29kZXIKCi8qKgogKiBXZWJWaWV3IGNhbiBub3JtYWxpemUgcGVyY2VudCBlbmNvZGluZyBvciBvbWl0IHRoZSBzeW50aGV0aWMgbG9hZCB0b2tlbiBmcm9tCiAqIGNhbGxiYWNrcyBlbWl0dGVkIGZvciBbYW5kcm9pZC53ZWJraXQuV2ViVmlldy5sb2FkRGF0YVdpdGhCYXNlVVJMXS4KICovCmludGVybmFsIG9iamVjdCBFcHViV2ViTWFpbkRvY3VtZW50VXJsTWF0Y2hlciB7CgogICAgZnVuIG1hdGNoZXMoZXhwZWN0ZWRVcmw6IFN0cmluZz8sIGNhbGxiYWNrVXJsOiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGV4cGVjdGVkID0gZXhwZWN0ZWRVcmw/LmxldCg6OnBhcnNlKSA/OiByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgYWN0dWFsID0gY2FsbGJhY2tVcmw/LmxldCg6OnBhcnNlKSA/OiByZXR1cm4gZmFsc2UKICAgICAgICBpZiAoIWV4cGVjdGVkLnNjaGVtZS5lcXVhbHMoYWN0dWFsLnNjaGVtZSwgaWdub3JlQ2FzZSA9IHRydWUpIHx8CiAgICAgICAgICAgICFleHBlY3RlZC5ob3N0LmVxdWFscyhhY3R1YWwuaG9zdCwgaWdub3JlQ2FzZSA9IHRydWUpIHx8CiAgICAgICAgICAgIGV4cGVjdGVkLnBvcnQgIT0gYWN0dWFsLnBvcnQgfHwKICAgICAgICAgICAgZXhwZWN0ZWQucGF0aCAhPSBhY3R1YWwucGF0aAogICAgICAgICkgewogICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICB9CgogICAgICAgIHZhbCBleHBlY3RlZExvYWRUb2tlbiA9IGV4cGVjdGVkLnF1ZXJ5UGFyYW1ldGVyKExvYWRUb2tlbikKICAgICAgICB2YWwgYWN0dWFsTG9hZFRva2VuID0gYWN0dWFsLnF1ZXJ5UGFyYW1ldGVyKExvYWRUb2tlbikKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIGV4cGVjdGVkTG9hZFRva2VuID09IG51bGwgLT4gYWN0dWFsLnJhd1F1ZXJ5LmlzTnVsbE9yQmxhbmsoKQogICAgICAgICAgICBhY3R1YWxMb2FkVG9rZW4gPT0gbnVsbCAtPiBhY3R1YWwucmF3UXVlcnkuaXNOdWxsT3JCbGFuaygpCiAgICAgICAgICAgIGVsc2UgLT4gYWN0dWFsTG9hZFRva2VuID09IGV4cGVjdGVkTG9hZFRva2VuCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlKHZhbHVlOiBTdHJpbmcpOiBQYXJzZWRVcmw/IHsKICAgICAgICB2YWwgdXJpID0gcnVuQ2F0Y2hpbmcgeyBVUkkodmFsdWUpLm5vcm1hbGl6ZSgpIH0uZ2V0T3JOdWxsKCkgPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgc2NoZW1lID0gdXJpLnNjaGVtZSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBob3N0ID0gdXJpLmhvc3QgPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gUGFyc2VkVXJsKAogICAgICAgICAgICBzY2hlbWUgPSBzY2hlbWUsCiAgICAgICAgICAgIGhvc3QgPSBob3N0LAogICAgICAgICAgICBwb3J0ID0gbm9ybWFsaXplZFBvcnQoc2NoZW1lLCB1cmkucG9ydCksCiAgICAgICAgICAgIHBhdGggPSB1cmkucGF0aC5vckVtcHR5KCkuaWZCbGFuayB7ICIvIiB9LAogICAgICAgICAgICByYXdRdWVyeSA9IHVyaS5yYXdRdWVyeQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBub3JtYWxpemVkUG9ydChzY2hlbWU6IFN0cmluZywgcG9ydDogSW50KTogSW50IHsKICAgICAgICBpZiAocG9ydCA+PSAwKSByZXR1cm4gcG9ydAogICAgICAgIHJldHVybiB3aGVuIChzY2hlbWUubG93ZXJjYXNlKCkpIHsKICAgICAgICAgICAgImh0dHBzIiAtPiA0NDMKICAgICAgICAgICAgImh0dHAiIC0+IDgwCiAgICAgICAgICAgIGVsc2UgLT4gLTEKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gUGFyc2VkVXJsLnF1ZXJ5UGFyYW1ldGVyKG5hbWU6IFN0cmluZyk6IFN0cmluZz8gewogICAgICAgIHJldHVybiByYXdRdWVyeQogICAgICAgICAgICA/LnNwbGl0KCcmJykKICAgICAgICAgICAgPy5hc1NlcXVlbmNlKCkKICAgICAgICAgICAgPy5tYXAgeyBjb21wb25lbnQgLT4gY29tcG9uZW50LnN1YnN0cmluZ0JlZm9yZSgnPScpIHRvIGNvbXBvbmVudC5zdWJzdHJpbmdBZnRlcignPScsICIiKSB9CiAgICAgICAgICAgID8uZmlyc3RPck51bGwgeyAoa2V5LCBfKSAtPiBkZWNvZGUoa2V5KSA9PSBuYW1lIH0KICAgICAgICAgICAgPy5zZWNvbmQKICAgICAgICAgICAgPy5sZXQoOjpkZWNvZGUpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVjb2RlKHZhbHVlOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7IFVSTERlY29kZXIuZGVjb2RlKHZhbHVlLCBDaGFyc2V0cy5VVEZfOC5uYW1lKCkpIH0uZ2V0T3JEZWZhdWx0KHZhbHVlKQogICAgfQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBQYXJzZWRVcmwoCiAgICAgICAgdmFsIHNjaGVtZTogU3RyaW5nLAogICAgICAgIHZhbCBob3N0OiBTdHJpbmcsCiAgICAgICAgdmFsIHBvcnQ6IEludCwKICAgICAgICB2YWwgcGF0aDogU3RyaW5nLAogICAgICAgIHZhbCByYXdRdWVyeTogU3RyaW5nPwogICAgKQoKICAgIHByaXZhdGUgY29uc3QgdmFsIExvYWRUb2tlbiA9ICJfX2xlZ2Fkb19sb2FkX18iCn0K
+package io.legado.app.model.localBook.epubcore.web
+
+import java.net.URI
+import java.net.URLDecoder
+
+/**
+ * WebView can normalize percent encoding or omit the synthetic load token from
+ * callbacks emitted for [android.webkit.WebView.loadDataWithBaseURL].
+ */
+internal object EpubWebMainDocumentUrlMatcher {
+
+    fun matches(expectedUrl: String?, callbackUrl: String?): Boolean {
+        val expected = expectedUrl?.let(::parse) ?: return false
+        val actual = callbackUrl?.let(::parse) ?: return false
+        if (!expected.scheme.equals(actual.scheme, ignoreCase = true) ||
+            !expected.host.equals(actual.host, ignoreCase = true) ||
+            expected.port != actual.port ||
+            expected.path != actual.path
+        ) {
+            return false
+        }
+
+        val expectedLoadToken = expected.queryParameter(LoadToken)
+        val actualLoadToken = actual.queryParameter(LoadToken)
+        return when {
+            expectedLoadToken == null -> actual.rawQuery.isNullOrBlank()
+            actualLoadToken == null -> actual.rawQuery.isNullOrBlank()
+            else -> actualLoadToken == expectedLoadToken
+        }
+    }
+
+    private fun parse(value: String): ParsedUrl? {
+        val uri = runCatching { URI(value).normalize() }.getOrNull() ?: return null
+        val scheme = uri.scheme ?: return null
+        val host = uri.host ?: return null
+        return ParsedUrl(
+            scheme = scheme,
+            host = host,
+            port = normalizedPort(scheme, uri.port),
+            path = uri.path.orEmpty().ifBlank { "/" },
+            rawQuery = uri.rawQuery
+        )
+    }
+
+    private fun normalizedPort(scheme: String, port: Int): Int {
+        if (port >= 0) return port
+        return when (scheme.lowercase()) {
+            "https" -> 443
+            "http" -> 80
+            else -> -1
+        }
+    }
+
+    private fun ParsedUrl.queryParameter(name: String): String? {
+        return rawQuery
+            ?.split('&')
+            ?.asSequence()
+            ?.map { component -> component.substringBefore('=') to component.substringAfter('=', "") }
+            ?.firstOrNull { (key, _) -> decode(key) == name }
+            ?.second
+            ?.let(::decode)
+    }
+
+    private fun decode(value: String): String {
+        return runCatching { URLDecoder.decode(value, Charsets.UTF_8.name()) }.getOrDefault(value)
+    }
+
+    private data class ParsedUrl(
+        val scheme: String,
+        val host: String,
+        val port: Int,
+        val path: String,
+        val rawQuery: String?
+    )
+
+    private const val LoadToken = "__legado_load__"
+}

@@ -1,1 +1,238 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5FdmVudEJ1cwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5JbnRlbnRBY3Rpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkh0dHBUVFMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGFsb3VkLnNwZWVjaC5TcGVlY2hSb3V0ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRhbG91ZC5zcGVlY2guU3BlZWNoUm91dGVTYW5pdGl6ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuc2VydmljZS5CYXNlUmVhZEFsb3VkU2VydmljZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5zZXJ2aWNlLkh0dHBSZWFkQWxvdWRTZXJ2aWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnNlcnZpY2UuVFRTUmVhZEFsb3VkU2VydmljZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5Mb2dVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wb3N0RXZlbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhcnRGb3JlZ3JvdW5kU2VydmljZUNvbXBhdAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAoKb2JqZWN0IFJlYWRBbG91ZCB7CiAgICBwcml2YXRlIHZhciBhbG91ZENsYXNzOiBDbGFzczwqPiA9IGdldFJlYWRBbG91ZENsYXNzKCkKICAgIHZhbCB0dHNFbmdpbmUgZ2V0KCkgPSBSZWFkQm9vay5ib29rPy5nZXRUdHNFbmdpbmUoKSA/OiBBcHBDb25maWcudHRzRW5naW5lCiAgICB2YWwgc3BlZWNoUm91dGUgZ2V0KCkgPSBTcGVlY2hSb3V0ZVNhbml0aXplci52YWxpZE9yRGVmYXVsdChTcGVlY2hSb3V0ZS5mcm9tVHRzRW5naW5lVmFsdWUodHRzRW5naW5lKSkKICAgIHZhciBodHRwVFRTOiBIdHRwVFRTPyA9IG51bGwKCiAgICBwcml2YXRlIGZ1biBnZXRSZWFkQWxvdWRDbGFzcygpOiBDbGFzczwqPiB7CiAgICAgICAgdmFsIHR0c0VuZ2luZSA9IHR0c0VuZ2luZQogICAgICAgIHZhbCByb3V0ZSA9IFNwZWVjaFJvdXRlLmZyb21UdHNFbmdpbmVWYWx1ZSh0dHNFbmdpbmUpCiAgICAgICAgaWYgKEFwcENvbmZpZy5haVJlYWRBbG91ZFJvbGVFbmFibGVkKSB7CiAgICAgICAgICAgIGh0dHBUVFMgPSByb3V0ZQogICAgICAgICAgICAgICAgLnRha2VJZiB7IGl0LmVuZ2luZVR5cGUgPT0gU3BlZWNoUm91dGUuRU5HSU5FX0hUVFAgfQogICAgICAgICAgICAgICAgPy5lbmdpbmVWYWx1ZQogICAgICAgICAgICAgICAgPy50b0xvbmdPck51bGwoKQogICAgICAgICAgICAgICAgPy5sZXQgeyBhcHBEYi5odHRwVFRTRGFvLmdldChpdCkgfQogICAgICAgICAgICAgICAgPzogYXBwRGIuaHR0cFRUU0Rhby5hbGwuZmlyc3RPck51bGwoKQogICAgICAgICAgICByZXR1cm4gSHR0cFJlYWRBbG91ZFNlcnZpY2U6OmNsYXNzLmphdmEKICAgICAgICB9CiAgICAgICAgaWYgKHR0c0VuZ2luZS5pc051bGxPckJsYW5rKCkgfHwgcm91dGUuZW5naW5lVHlwZSA9PSBTcGVlY2hSb3V0ZS5FTkdJTkVfU1lTVEVNKSB7CiAgICAgICAgICAgIHJldHVybiBUVFNSZWFkQWxvdWRTZXJ2aWNlOjpjbGFzcy5qYXZhCiAgICAgICAgfQogICAgICAgIGlmIChyb3V0ZS5lbmdpbmVUeXBlID09IFNwZWVjaFJvdXRlLkVOR0lORV9IVFRQKSB7CiAgICAgICAgICAgIGh0dHBUVFMgPSByb3V0ZS5lbmdpbmVWYWx1ZS50b0xvbmdPck51bGwoKT8ubGV0IHsgYXBwRGIuaHR0cFRUU0Rhby5nZXQoaXQpIH0KICAgICAgICAgICAgaWYgKGh0dHBUVFMgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgcmV0dXJuIEh0dHBSZWFkQWxvdWRTZXJ2aWNlOjpjbGFzcy5qYXZhCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIFRUU1JlYWRBbG91ZFNlcnZpY2U6OmNsYXNzLmphdmEKICAgIH0KCiAgICBmdW4gdXBSZWFkQWxvdWRDbGFzcygpIHsKICAgICAgICBzdG9wKGFwcEN0eCkKICAgICAgICBhbG91ZENsYXNzID0gZ2V0UmVhZEFsb3VkQ2xhc3MoKQogICAgfQoKICAgIGZ1biByZXNvbHZlUmVhZEFsb3VkQ2xhc3MoKTogQ2xhc3M8Kj4gewogICAgICAgIHJldHVybiBnZXRSZWFkQWxvdWRDbGFzcygpCiAgICB9CgogICAgZnVuIHJlZnJlc2hSZWFkQWxvdWRDbGFzcygpOiBDbGFzczwqPiB7CiAgICAgICAgYWxvdWRDbGFzcyA9IGdldFJlYWRBbG91ZENsYXNzKCkKICAgICAgICByZXR1cm4gYWxvdWRDbGFzcwogICAgfQoKICAgIGZ1biBwbGF5KAogICAgICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICAgICAgcGxheTogQm9vbGVhbiA9IHRydWUsCiAgICAgICAgcGFnZUluZGV4OiBJbnQgPSBSZWFkQm9vay5kdXJQYWdlSW5kZXgsCiAgICAgICAgc3RhcnRQb3M6IEludCA9IDAKICAgICkgewogICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoY29udGV4dCwgYWxvdWRDbGFzcykKICAgICAgICBpbnRlbnQuYWN0aW9uID0gSW50ZW50QWN0aW9uLnBsYXkKICAgICAgICBpbnRlbnQucHV0RXh0cmEoInBsYXkiLCBwbGF5KQogICAgICAgIGludGVudC5wdXRFeHRyYSgicGFnZUluZGV4IiwgcGFnZUluZGV4KQogICAgICAgIGludGVudC5wdXRFeHRyYSgic3RhcnRQb3MiLCBzdGFydFBvcykKICAgICAgICBMb2dVdGlscy5kKCJSZWFkQWxvdWQiLCBpbnRlbnQudG9TdHJpbmcoKSkKICAgICAgICB0cnkgewogICAgICAgICAgICBjb250ZXh0LnN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2VDb21wYXQoaW50ZW50KQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICB2YWwgbXNnID0gIuWQr+WKqOacl+ivu+acjeWKoeWHuumUmVxuJHtlLmxvY2FsaXplZE1lc3NhZ2V9IgogICAgICAgICAgICBBcHBMb2cucHV0KG1zZywgZSkKICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkobXNnKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcGxheUJ5RXZlbnRCdXMoCiAgICAgICAgcGxheTogQm9vbGVhbiA9IHRydWUsCiAgICAgICAgcGFnZUluZGV4OiBJbnQgPSBSZWFkQm9vay5kdXJQYWdlSW5kZXgsCiAgICAgICAgc3RhcnRQb3M6IEludCA9IDAKICAgICkgewogICAgICAgIHZhbCBidW5kbGUgPSBCdW5kbGUoKS5hcHBseSB7CiAgICAgICAgICAgIHB1dEJvb2xlYW4oInBsYXkiLCBwbGF5KQogICAgICAgICAgICBwdXRJbnQoInBhZ2VJbmRleCIsIHBhZ2VJbmRleCkKICAgICAgICAgICAgcHV0SW50KCJzdGFydFBvcyIsIHN0YXJ0UG9zKQogICAgICAgIH0KICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuUkVBRF9BTE9VRF9QTEFZLCBidW5kbGUpCiAgICB9CgogICAgZnVuIG1vdmVUb0N1ZSgKICAgICAgICBjb250ZXh0OiBDb250ZXh0LAogICAgICAgIGN1ZUluZGV4OiBJbnQsCiAgICAgICAgY2hhcHRlclBvc2l0aW9uOiBJbnQsCiAgICAgICAgZXhwZWN0ZWRDaGFwdGVySW5kZXg6IEludCA9IFJlYWRCb29rLmR1ckNoYXB0ZXJJbmRleCwKICAgICAgICBwbGF5OiBCb29sZWFuID0gQmFzZVJlYWRBbG91ZFNlcnZpY2UuaXNQbGF5KCkKICAgICkgewogICAgICAgIGlmICghQmFzZVJlYWRBbG91ZFNlcnZpY2UuaXNSdW4pIHJldHVybgogICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoY29udGV4dCwgYWxvdWRDbGFzcykKICAgICAgICBpbnRlbnQuYWN0aW9uID0gSW50ZW50QWN0aW9uLm1vdmVUbwogICAgICAgIGludGVudC5wdXRFeHRyYSgiY3VlSW5kZXgiLCBjdWVJbmRleCkKICAgICAgICBpbnRlbnQucHV0RXh0cmEoImNoYXB0ZXJQb3NpdGlvbiIsIGNoYXB0ZXJQb3NpdGlvbikKICAgICAgICBpbnRlbnQucHV0RXh0cmEoImV4cGVjdGVkQ2hhcHRlckluZGV4IiwgZXhwZWN0ZWRDaGFwdGVySW5kZXgpCiAgICAgICAgaW50ZW50LnB1dEV4dHJhKCJwbGF5IiwgcGxheSkKICAgICAgICBjb250ZXh0LnN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2VDb21wYXQoaW50ZW50KQogICAgfQoKICAgIGZ1biBwbGF5RnJvbVBvc2l0aW9uKAogICAgICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICAgICAgYm9va1VybDogU3RyaW5nLAogICAgICAgIGNoYXB0ZXJJbmRleDogSW50LAogICAgICAgIGNoYXB0ZXJVcmw6IFN0cmluZywKICAgICAgICBjaGFwdGVyUG9zaXRpb246IEludAogICAgKSB7CiAgICAgICAgdmFsIGludGVudCA9IEludGVudChjb250ZXh0LCBhbG91ZENsYXNzKQogICAgICAgIGludGVudC5hY3Rpb24gPSBJbnRlbnRBY3Rpb24ucGxheUZyb21Qb3NpdGlvbgogICAgICAgIGludGVudC5wdXRFeHRyYSgiYm9va1VybCIsIGJvb2tVcmwpCiAgICAgICAgaW50ZW50LnB1dEV4dHJhKCJjaGFwdGVySW5kZXgiLCBjaGFwdGVySW5kZXgpCiAgICAgICAgaW50ZW50LnB1dEV4dHJhKCJjaGFwdGVyVXJsIiwgY2hhcHRlclVybCkKICAgICAgICBpbnRlbnQucHV0RXh0cmEoImNoYXB0ZXJQb3NpdGlvbiIsIGNoYXB0ZXJQb3NpdGlvbikKICAgICAgICB0cnkgewogICAgICAgICAgICBjb250ZXh0LnN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2VDb21wYXQoaW50ZW50KQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICB2YWwgbXNnID0gIuWQr+WKqOmAieWPpeacl+ivu+WHuumUmVxuJHtlLmxvY2FsaXplZE1lc3NhZ2V9IgogICAgICAgICAgICBBcHBMb2cucHV0KG1zZywgZSkKICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkobXNnKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcGF1c2UoY29udGV4dDogQ29udGV4dCkgewogICAgICAgIGlmIChCYXNlUmVhZEFsb3VkU2VydmljZS5pc1J1bikgewogICAgICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KGNvbnRleHQsIGFsb3VkQ2xhc3MpCiAgICAgICAgICAgIGludGVudC5hY3Rpb24gPSBJbnRlbnRBY3Rpb24ucGF1c2UKICAgICAgICAgICAgY29udGV4dC5zdGFydEZvcmVncm91bmRTZXJ2aWNlQ29tcGF0KGludGVudCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlc3VtZShjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgaWYgKEJhc2VSZWFkQWxvdWRTZXJ2aWNlLmlzUnVuKSB7CiAgICAgICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoY29udGV4dCwgYWxvdWRDbGFzcykKICAgICAgICAgICAgaW50ZW50LmFjdGlvbiA9IEludGVudEFjdGlvbi5yZXN1bWUKICAgICAgICAgICAgY29udGV4dC5zdGFydEZvcmVncm91bmRTZXJ2aWNlQ29tcGF0KGludGVudCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHN0b3AoY29udGV4dDogQ29udGV4dCkgewogICAgICAgIGlmIChCYXNlUmVhZEFsb3VkU2VydmljZS5pc1J1bikgewogICAgICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KGNvbnRleHQsIGFsb3VkQ2xhc3MpCiAgICAgICAgICAgIGludGVudC5hY3Rpb24gPSBJbnRlbnRBY3Rpb24uc3RvcAogICAgICAgICAgICBjb250ZXh0LnN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2VDb21wYXQoaW50ZW50KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc3RvcEZvckJvb2tTd2l0Y2goY29udGV4dDogQ29udGV4dCkgewogICAgICAgIGlmIChCYXNlUmVhZEFsb3VkU2VydmljZS5pc1J1bikgewogICAgICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KGNvbnRleHQsIGFsb3VkQ2xhc3MpCiAgICAgICAgICAgIGludGVudC5hY3Rpb24gPSBJbnRlbnRBY3Rpb24uc3RvcAogICAgICAgICAgICBpbnRlbnQucHV0RXh0cmEoSW50ZW50QWN0aW9uLnN0b3BSZWFzb24sIEludGVudEFjdGlvbi5zdG9wUmVhc29uQm9va1N3aXRjaCkKICAgICAgICAgICAgY29udGV4dC5zdGFydEZvcmVncm91bmRTZXJ2aWNlQ29tcGF0KGludGVudCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHByZXZQYXJhZ3JhcGgoY29udGV4dDogQ29udGV4dCkgewogICAgICAgIGlmIChCYXNlUmVhZEFsb3VkU2VydmljZS5pc1J1bikgewogICAgICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KGNvbnRleHQsIGFsb3VkQ2xhc3MpCiAgICAgICAgICAgIGludGVudC5hY3Rpb24gPSBJbnRlbnRBY3Rpb24ucHJldlBhcmFncmFwaAogICAgICAgICAgICBjb250ZXh0LnN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2VDb21wYXQoaW50ZW50KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gbmV4dFBhcmFncmFwaChjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgaWYgKEJhc2VSZWFkQWxvdWRTZXJ2aWNlLmlzUnVuKSB7CiAgICAgICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoY29udGV4dCwgYWxvdWRDbGFzcykKICAgICAgICAgICAgaW50ZW50LmFjdGlvbiA9IEludGVudEFjdGlvbi5uZXh0UGFyYWdyYXBoCiAgICAgICAgICAgIGNvbnRleHQuc3RhcnRGb3JlZ3JvdW5kU2VydmljZUNvbXBhdChpbnRlbnQpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBwcmV2Q2hhcHRlcihjb250ZXh0OiBDb250ZXh0LCBjb250aW51ZVBsYXliYWNrOiBCb29sZWFuID0gQmFzZVJlYWRBbG91ZFNlcnZpY2UuaXNQbGF5KCkpIHsKICAgICAgICBpZiAoQmFzZVJlYWRBbG91ZFNlcnZpY2UuaXNSdW4pIHsKICAgICAgICAgICAgdmFsIGludGVudCA9IEludGVudChjb250ZXh0LCBhbG91ZENsYXNzKQogICAgICAgICAgICBpbnRlbnQuYWN0aW9uID0gSW50ZW50QWN0aW9uLnByZXYKICAgICAgICAgICAgaW50ZW50LnB1dEV4dHJhKCJjb250aW51ZVBsYXliYWNrIiwgY29udGludWVQbGF5YmFjaykKICAgICAgICAgICAgY29udGV4dC5zdGFydEZvcmVncm91bmRTZXJ2aWNlQ29tcGF0KGludGVudCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIG5leHRDaGFwdGVyKGNvbnRleHQ6IENvbnRleHQsIGNvbnRpbnVlUGxheWJhY2s6IEJvb2xlYW4gPSBCYXNlUmVhZEFsb3VkU2VydmljZS5pc1BsYXkoKSkgewogICAgICAgIGlmIChCYXNlUmVhZEFsb3VkU2VydmljZS5pc1J1bikgewogICAgICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KGNvbnRleHQsIGFsb3VkQ2xhc3MpCiAgICAgICAgICAgIGludGVudC5hY3Rpb24gPSBJbnRlbnRBY3Rpb24ubmV4dAogICAgICAgICAgICBpbnRlbnQucHV0RXh0cmEoImNvbnRpbnVlUGxheWJhY2siLCBjb250aW51ZVBsYXliYWNrKQogICAgICAgICAgICBjb250ZXh0LnN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2VDb21wYXQoaW50ZW50KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2VsZWN0Q2hhcHRlcigKICAgICAgICBjb250ZXh0OiBDb250ZXh0LAogICAgICAgIGNoYXB0ZXJJbmRleDogSW50LAogICAgICAgIGNvbnRpbnVlUGxheWJhY2s6IEJvb2xlYW4gPSBCYXNlUmVhZEFsb3VkU2VydmljZS5pc1BsYXkoKQogICAgKSB7CiAgICAgICAgaWYgKEJhc2VSZWFkQWxvdWRTZXJ2aWNlLmlzUnVuKSB7CiAgICAgICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoY29udGV4dCwgYWxvdWRDbGFzcykKICAgICAgICAgICAgaW50ZW50LmFjdGlvbiA9IEludGVudEFjdGlvbi5zZWxlY3RDaGFwdGVyCiAgICAgICAgICAgIGludGVudC5wdXRFeHRyYSgiY2hhcHRlckluZGV4IiwgY2hhcHRlckluZGV4KQogICAgICAgICAgICBpbnRlbnQucHV0RXh0cmEoImNvbnRpbnVlUGxheWJhY2siLCBjb250aW51ZVBsYXliYWNrKQogICAgICAgICAgICBjb250ZXh0LnN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2VDb21wYXQoaW50ZW50KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gdXBUdHNTcGVlY2hSYXRlKGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICBpZiAoQmFzZVJlYWRBbG91ZFNlcnZpY2UuaXNSdW4pIHsKICAgICAgICAgICAgdmFsIGludGVudCA9IEludGVudChjb250ZXh0LCBhbG91ZENsYXNzKQogICAgICAgICAgICBpbnRlbnQuYWN0aW9uID0gSW50ZW50QWN0aW9uLnVwVHRzU3BlZWNoUmF0ZQogICAgICAgICAgICBjb250ZXh0LnN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2VDb21wYXQoaW50ZW50KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2V0VGltZXIoY29udGV4dDogQ29udGV4dCwgbWludXRlOiBJbnQpIHsKICAgICAgICBpZiAoQmFzZVJlYWRBbG91ZFNlcnZpY2UuaXNSdW4pIHsKICAgICAgICAgICAgdmFsIGludGVudCA9IEludGVudChjb250ZXh0LCBhbG91ZENsYXNzKQogICAgICAgICAgICBpbnRlbnQuYWN0aW9uID0gSW50ZW50QWN0aW9uLnNldFRpbWVyCiAgICAgICAgICAgIGludGVudC5wdXRFeHRyYSgibWludXRlIiwgbWludXRlKQogICAgICAgICAgICBjb250ZXh0LnN0YXJ0Rm9yZWdyb3VuZFNlcnZpY2VDb21wYXQoaW50ZW50KQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.model
+
+import android.content.Context
+import android.content.Intent
+import android.os.Bundle
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.EventBus
+import io.legado.app.constant.IntentAction
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.HttpTTS
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.readaloud.speech.SpeechRoute
+import io.legado.app.help.readaloud.speech.SpeechRouteSanitizer
+import io.legado.app.service.BaseReadAloudService
+import io.legado.app.service.HttpReadAloudService
+import io.legado.app.service.TTSReadAloudService
+import io.legado.app.utils.LogUtils
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.startForegroundServiceCompat
+import io.legado.app.utils.toastOnUi
+import splitties.init.appCtx
+
+object ReadAloud {
+    private var aloudClass: Class<*> = getReadAloudClass()
+    val ttsEngine get() = ReadBook.book?.getTtsEngine() ?: AppConfig.ttsEngine
+    val speechRoute get() = SpeechRouteSanitizer.validOrDefault(SpeechRoute.fromTtsEngineValue(ttsEngine))
+    var httpTTS: HttpTTS? = null
+
+    private fun getReadAloudClass(): Class<*> {
+        val ttsEngine = ttsEngine
+        val route = SpeechRoute.fromTtsEngineValue(ttsEngine)
+        if (AppConfig.aiReadAloudRoleEnabled) {
+            httpTTS = route
+                .takeIf { it.engineType == SpeechRoute.ENGINE_HTTP }
+                ?.engineValue
+                ?.toLongOrNull()
+                ?.let { appDb.httpTTSDao.get(it) }
+                ?: appDb.httpTTSDao.all.firstOrNull()
+            return HttpReadAloudService::class.java
+        }
+        if (ttsEngine.isNullOrBlank() || route.engineType == SpeechRoute.ENGINE_SYSTEM) {
+            return TTSReadAloudService::class.java
+        }
+        if (route.engineType == SpeechRoute.ENGINE_HTTP) {
+            httpTTS = route.engineValue.toLongOrNull()?.let { appDb.httpTTSDao.get(it) }
+            if (httpTTS != null) {
+                return HttpReadAloudService::class.java
+            }
+        }
+        return TTSReadAloudService::class.java
+    }
+
+    fun upReadAloudClass() {
+        stop(appCtx)
+        aloudClass = getReadAloudClass()
+    }
+
+    fun resolveReadAloudClass(): Class<*> {
+        return getReadAloudClass()
+    }
+
+    fun refreshReadAloudClass(): Class<*> {
+        aloudClass = getReadAloudClass()
+        return aloudClass
+    }
+
+    fun play(
+        context: Context,
+        play: Boolean = true,
+        pageIndex: Int = ReadBook.durPageIndex,
+        startPos: Int = 0
+    ) {
+        val intent = Intent(context, aloudClass)
+        intent.action = IntentAction.play
+        intent.putExtra("play", play)
+        intent.putExtra("pageIndex", pageIndex)
+        intent.putExtra("startPos", startPos)
+        LogUtils.d("ReadAloud", intent.toString())
+        try {
+            context.startForegroundServiceCompat(intent)
+        } catch (e: Exception) {
+            val msg = "启动朗读服务出错\n${e.localizedMessage}"
+            AppLog.put(msg, e)
+            context.toastOnUi(msg)
+        }
+    }
+
+    fun playByEventBus(
+        play: Boolean = true,
+        pageIndex: Int = ReadBook.durPageIndex,
+        startPos: Int = 0
+    ) {
+        val bundle = Bundle().apply {
+            putBoolean("play", play)
+            putInt("pageIndex", pageIndex)
+            putInt("startPos", startPos)
+        }
+        postEvent(EventBus.READ_ALOUD_PLAY, bundle)
+    }
+
+    fun moveToCue(
+        context: Context,
+        cueIndex: Int,
+        chapterPosition: Int,
+        expectedChapterIndex: Int = ReadBook.durChapterIndex,
+        play: Boolean = BaseReadAloudService.isPlay()
+    ) {
+        if (!BaseReadAloudService.isRun) return
+        val intent = Intent(context, aloudClass)
+        intent.action = IntentAction.moveTo
+        intent.putExtra("cueIndex", cueIndex)
+        intent.putExtra("chapterPosition", chapterPosition)
+        intent.putExtra("expectedChapterIndex", expectedChapterIndex)
+        intent.putExtra("play", play)
+        context.startForegroundServiceCompat(intent)
+    }
+
+    fun playFromPosition(
+        context: Context,
+        bookUrl: String,
+        chapterIndex: Int,
+        chapterUrl: String,
+        chapterPosition: Int
+    ) {
+        val intent = Intent(context, aloudClass)
+        intent.action = IntentAction.playFromPosition
+        intent.putExtra("bookUrl", bookUrl)
+        intent.putExtra("chapterIndex", chapterIndex)
+        intent.putExtra("chapterUrl", chapterUrl)
+        intent.putExtra("chapterPosition", chapterPosition)
+        try {
+            context.startForegroundServiceCompat(intent)
+        } catch (e: Exception) {
+            val msg = "启动选句朗读出错\n${e.localizedMessage}"
+            AppLog.put(msg, e)
+            context.toastOnUi(msg)
+        }
+    }
+
+    fun pause(context: Context) {
+        if (BaseReadAloudService.isRun) {
+            val intent = Intent(context, aloudClass)
+            intent.action = IntentAction.pause
+            context.startForegroundServiceCompat(intent)
+        }
+    }
+
+    fun resume(context: Context) {
+        if (BaseReadAloudService.isRun) {
+            val intent = Intent(context, aloudClass)
+            intent.action = IntentAction.resume
+            context.startForegroundServiceCompat(intent)
+        }
+    }
+
+    fun stop(context: Context) {
+        if (BaseReadAloudService.isRun) {
+            val intent = Intent(context, aloudClass)
+            intent.action = IntentAction.stop
+            context.startForegroundServiceCompat(intent)
+        }
+    }
+
+    fun stopForBookSwitch(context: Context) {
+        if (BaseReadAloudService.isRun) {
+            val intent = Intent(context, aloudClass)
+            intent.action = IntentAction.stop
+            intent.putExtra(IntentAction.stopReason, IntentAction.stopReasonBookSwitch)
+            context.startForegroundServiceCompat(intent)
+        }
+    }
+
+    fun prevParagraph(context: Context) {
+        if (BaseReadAloudService.isRun) {
+            val intent = Intent(context, aloudClass)
+            intent.action = IntentAction.prevParagraph
+            context.startForegroundServiceCompat(intent)
+        }
+    }
+
+    fun nextParagraph(context: Context) {
+        if (BaseReadAloudService.isRun) {
+            val intent = Intent(context, aloudClass)
+            intent.action = IntentAction.nextParagraph
+            context.startForegroundServiceCompat(intent)
+        }
+    }
+
+    fun prevChapter(context: Context, continuePlayback: Boolean = BaseReadAloudService.isPlay()) {
+        if (BaseReadAloudService.isRun) {
+            val intent = Intent(context, aloudClass)
+            intent.action = IntentAction.prev
+            intent.putExtra("continuePlayback", continuePlayback)
+            context.startForegroundServiceCompat(intent)
+        }
+    }
+
+    fun nextChapter(context: Context, continuePlayback: Boolean = BaseReadAloudService.isPlay()) {
+        if (BaseReadAloudService.isRun) {
+            val intent = Intent(context, aloudClass)
+            intent.action = IntentAction.next
+            intent.putExtra("continuePlayback", continuePlayback)
+            context.startForegroundServiceCompat(intent)
+        }
+    }
+
+    fun selectChapter(
+        context: Context,
+        chapterIndex: Int,
+        continuePlayback: Boolean = BaseReadAloudService.isPlay()
+    ) {
+        if (BaseReadAloudService.isRun) {
+            val intent = Intent(context, aloudClass)
+            intent.action = IntentAction.selectChapter
+            intent.putExtra("chapterIndex", chapterIndex)
+            intent.putExtra("continuePlayback", continuePlayback)
+            context.startForegroundServiceCompat(intent)
+        }
+    }
+
+    fun upTtsSpeechRate(context: Context) {
+        if (BaseReadAloudService.isRun) {
+            val intent = Intent(context, aloudClass)
+            intent.action = IntentAction.upTtsSpeechRate
+            context.startForegroundServiceCompat(intent)
+        }
+    }
+
+    fun setTimer(context: Context, minute: Int) {
+        if (BaseReadAloudService.isRun) {
+            val intent = Intent(context, aloudClass)
+            intent.action = IntentAction.setTimer
+            intent.putExtra("minute", minute)
+            context.startForegroundServiceCompat(intent)
+        }
+    }
+
+}

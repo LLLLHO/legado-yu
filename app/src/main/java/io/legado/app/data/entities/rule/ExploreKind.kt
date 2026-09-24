@@ -1,1 +1,51 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMucnVsZQoKLyoqCiAqIOWPkeeOsOWIhuexuwogKi8KZGF0YSBjbGFzcyBFeHBsb3JlS2luZCgKICAgIHZhbCB0aXRsZTogU3RyaW5nID0gIiIsCiAgICB2YWwgdXJsOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCB0eXBlOiBTdHJpbmcgPSAidXJsIiwKICAgIHZhbCBhY3Rpb246IFN0cmluZz8gPSBudWxsLAogICAgdmFsIGNoYXJzOiBBcnJheTxTdHJpbmc/Pj8gPSBudWxsLAogICAgdmFsIGRlZmF1bHQ6IFN0cmluZz8gPSBudWxsLAogICAgdmFyIHZpZXdOYW1lOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBzdHlsZTogRmxleENoaWxkU3R5bGU/ID0gbnVsbAopIHsKCiAgICBAU3VwcHJlc3MoIkNvbnN0UHJvcGVydHlOYW1lIikKICAgIG9iamVjdCBUeXBlIHsKCiAgICAgICAgY29uc3QgdmFsIHVybCA9ICJ1cmwiCiAgICAgICAgY29uc3QgdmFsIHRleHQgPSAidGV4dCIKICAgICAgICBjb25zdCB2YWwgYnV0dG9uID0gImJ1dHRvbiIKICAgICAgICBjb25zdCB2YWwgdG9nZ2xlID0gInRvZ2dsZSIKICAgICAgICBjb25zdCB2YWwgc2VsZWN0ID0gInNlbGVjdCIKCiAgICB9CgogICAgZnVuIHN0eWxlKCk6IEZsZXhDaGlsZFN0eWxlIHsKICAgICAgICByZXR1cm4gc3R5bGUgPzogRmxleENoaWxkU3R5bGUuZGVmYXVsdFN0eWxlCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGVxdWFscyhvdGhlcjogQW55Pyk6IEJvb2xlYW4gewogICAgICAgIGlmIChvdGhlciBpcyBFeHBsb3JlS2luZCkgewogICAgICAgICAgICByZXR1cm4gb3RoZXIudGl0bGUgPT0gdGl0bGUKICAgICAgICAgICAgICAgICAgICAmJiBvdGhlci50eXBlID09IHR5cGUKICAgICAgICAgICAgICAgICAgICAmJiBvdGhlci51cmwgPT0gdXJsCiAgICAgICAgICAgICAgICAgICAgJiYgb3RoZXIuYWN0aW9uID09IGFjdGlvbgogICAgICAgICAgICAgICAgICAgICYmIG90aGVyLmRlZmF1bHQgPT0gZGVmYXVsdAogICAgICAgIH0KICAgICAgICByZXR1cm4gZmFsc2UKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gaGFzaENvZGUoKTogSW50IHsKICAgICAgICB2YXIgcmVzdWx0ID0gdGl0bGUuaGFzaENvZGUoKSArIHR5cGUuaGFzaENvZGUoKQogICAgICAgIHJlc3VsdCA9IDMxICogcmVzdWx0ICsgKHVybD8uaGFzaENvZGUoKSA/OiAwKQogICAgICAgIHJlc3VsdCA9IDMxICogcmVzdWx0ICsgKGFjdGlvbj8uaGFzaENvZGUoKSA/OiAwKQogICAgICAgIHJlc3VsdCA9IDMxICogcmVzdWx0ICsgKGRlZmF1bHQ/Lmhhc2hDb2RlKCkgPzogMCkKICAgICAgICByZXR1cm4gcmVzdWx0CiAgICB9Cgp9
+package io.legado.app.data.entities.rule
+
+/**
+ * 发现分类
+ */
+data class ExploreKind(
+    val title: String = "",
+    val url: String? = null,
+    val type: String = "url",
+    val action: String? = null,
+    val chars: Array<String?>? = null,
+    val default: String? = null,
+    var viewName: String? = null,
+    val style: FlexChildStyle? = null
+) {
+
+    @Suppress("ConstPropertyName")
+    object Type {
+
+        const val url = "url"
+        const val text = "text"
+        const val button = "button"
+        const val toggle = "toggle"
+        const val select = "select"
+
+    }
+
+    fun style(): FlexChildStyle {
+        return style ?: FlexChildStyle.defaultStyle
+    }
+
+    override fun equals(other: Any?): Boolean {
+        if (other is ExploreKind) {
+            return other.title == title
+                    && other.type == type
+                    && other.url == url
+                    && other.action == action
+                    && other.default == default
+        }
+        return false
+    }
+
+    override fun hashCode(): Int {
+        var result = title.hashCode() + type.hashCode()
+        result = 31 * result + (url?.hashCode() ?: 0)
+        result = 31 * result + (action?.hashCode() ?: 0)
+        result = 31 * result + (default?.hashCode() ?: 0)
+        return result
+    }
+
+}

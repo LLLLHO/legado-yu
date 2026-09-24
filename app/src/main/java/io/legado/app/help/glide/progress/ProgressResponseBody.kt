@@ -1,1 +1,54 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUucHJvZ3Jlc3MKCmltcG9ydCBhbmRyb2lkLm9zLkhhbmRsZXIKaW1wb3J0IGFuZHJvaWQub3MuTG9vcGVyCmltcG9ydCBva2h0dHAzLk1lZGlhVHlwZQppbXBvcnQgb2todHRwMy5SZXNwb25zZUJvZHkKaW1wb3J0IG9raW8uKgppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQga290bGluLmp2bS5UaHJvd3MKCmNsYXNzIFByb2dyZXNzUmVzcG9uc2VCb2R5IGludGVybmFsIGNvbnN0cnVjdG9yKHByaXZhdGUgdmFsIHVybDogU3RyaW5nLCBwcml2YXRlIHZhbCBpbnRlcm5hbFByb2dyZXNzTGlzdGVuZXI6IEludGVybmFsUHJvZ3Jlc3NMaXN0ZW5lcj8sIHByaXZhdGUgdmFsIHJlc3BvbnNlQm9keTogUmVzcG9uc2VCb2R5KSA6IFJlc3BvbnNlQm9keSgpIHsKICAgIHByaXZhdGUgdmFyIGJ1ZmZlcmVkU291cmNlOiBCdWZmZXJlZFNvdXJjZT8gPSBudWxsCiAgICBvdmVycmlkZSBmdW4gY29udGVudFR5cGUoKTogTWVkaWFUeXBlPyB7CiAgICAgICAgcmV0dXJuIHJlc3BvbnNlQm9keS5jb250ZW50VHlwZSgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGNvbnRlbnRMZW5ndGgoKTogTG9uZyB7CiAgICAgICAgcmV0dXJuIHJlc3BvbnNlQm9keS5jb250ZW50TGVuZ3RoKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc291cmNlKCk6IEJ1ZmZlcmVkU291cmNlIHsKICAgICAgICBpZiAoYnVmZmVyZWRTb3VyY2UgPT0gbnVsbCkgewogICAgICAgICAgICBidWZmZXJlZFNvdXJjZSA9IHNvdXJjZShyZXNwb25zZUJvZHkuc291cmNlKCkpLmJ1ZmZlcigpCiAgICAgICAgfQogICAgICAgIHJldHVybiBidWZmZXJlZFNvdXJjZSEhCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc291cmNlKHNvdXJjZTogU291cmNlKTogU291cmNlIHsKICAgICAgICByZXR1cm4gb2JqZWN0IDogRm9yd2FyZGluZ1NvdXJjZShzb3VyY2UpIHsKICAgICAgICAgICAgdmFyIHRvdGFsQnl0ZXNSZWFkOiBMb25nID0gMAogICAgICAgICAgICB2YXIgbGFzdFRvdGFsQnl0ZXNSZWFkOiBMb25nID0gMAoKICAgICAgICAgICAgQFRocm93cyhJT0V4Y2VwdGlvbjo6Y2xhc3MpCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biByZWFkKHNpbms6IEJ1ZmZlciwgYnl0ZUNvdW50OiBMb25nKTogTG9uZyB7CiAgICAgICAgICAgICAgICB2YWwgYnl0ZXNSZWFkID0gc3VwZXIucmVhZChzaW5rLCBieXRlQ291bnQpCiAgICAgICAgICAgICAgICB0b3RhbEJ5dGVzUmVhZCArPSBpZiAoYnl0ZXNSZWFkID09IC0xTCkgMCBlbHNlIGJ5dGVzUmVhZAogICAgICAgICAgICAgICAgaWYgKGludGVybmFsUHJvZ3Jlc3NMaXN0ZW5lciAhPSBudWxsICYmIGxhc3RUb3RhbEJ5dGVzUmVhZCAhPSB0b3RhbEJ5dGVzUmVhZCkgewogICAgICAgICAgICAgICAgICAgIGxhc3RUb3RhbEJ5dGVzUmVhZCA9IHRvdGFsQnl0ZXNSZWFkCiAgICAgICAgICAgICAgICAgICAgbWFpblRocmVhZEhhbmRsZXIucG9zdCB7IGludGVybmFsUHJvZ3Jlc3NMaXN0ZW5lci5vblByb2dyZXNzKHVybCwgdG90YWxCeXRlc1JlYWQsIGNvbnRlbnRMZW5ndGgoKSkgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmV0dXJuIGJ5dGVzUmVhZAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGludGVyZmFjZSBJbnRlcm5hbFByb2dyZXNzTGlzdGVuZXIgewogICAgICAgIGZ1biBvblByb2dyZXNzKHVybDogU3RyaW5nLCBieXRlc1JlYWQ6IExvbmcsIHRvdGFsQnl0ZXM6IExvbmcpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSB2YWwgbWFpblRocmVhZEhhbmRsZXIgPSBIYW5kbGVyKExvb3Blci5nZXRNYWluTG9vcGVyKCkpCiAgICB9Cgp9
+package io.legado.app.help.glide.progress
+
+import android.os.Handler
+import android.os.Looper
+import okhttp3.MediaType
+import okhttp3.ResponseBody
+import okio.*
+import java.io.IOException
+import kotlin.jvm.Throws
+
+class ProgressResponseBody internal constructor(private val url: String, private val internalProgressListener: InternalProgressListener?, private val responseBody: ResponseBody) : ResponseBody() {
+    private var bufferedSource: BufferedSource? = null
+    override fun contentType(): MediaType? {
+        return responseBody.contentType()
+    }
+
+    override fun contentLength(): Long {
+        return responseBody.contentLength()
+    }
+
+    override fun source(): BufferedSource {
+        if (bufferedSource == null) {
+            bufferedSource = source(responseBody.source()).buffer()
+        }
+        return bufferedSource!!
+    }
+
+    private fun source(source: Source): Source {
+        return object : ForwardingSource(source) {
+            var totalBytesRead: Long = 0
+            var lastTotalBytesRead: Long = 0
+
+            @Throws(IOException::class)
+            override fun read(sink: Buffer, byteCount: Long): Long {
+                val bytesRead = super.read(sink, byteCount)
+                totalBytesRead += if (bytesRead == -1L) 0 else bytesRead
+                if (internalProgressListener != null && lastTotalBytesRead != totalBytesRead) {
+                    lastTotalBytesRead = totalBytesRead
+                    mainThreadHandler.post { internalProgressListener.onProgress(url, totalBytesRead, contentLength()) }
+                }
+                return bytesRead
+            }
+        }
+    }
+
+    interface InternalProgressListener {
+        fun onProgress(url: String, bytesRead: Long, totalBytes: Long)
+    }
+
+    companion object {
+        private val mainThreadHandler = Handler(Looper.getMainLooper())
+    }
+
+}

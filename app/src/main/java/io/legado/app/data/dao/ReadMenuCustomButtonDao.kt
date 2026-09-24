@@ -1,1 +1,35 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRGVsZXRlCmltcG9ydCBhbmRyb2lkeC5yb29tLkluc2VydAppbXBvcnQgYW5kcm9pZHgucm9vbS5PbkNvbmZsaWN0U3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LnJvb20uUXVlcnkKaW1wb3J0IGFuZHJvaWR4LnJvb20uVXBkYXRlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUmVhZE1lbnVDdXN0b21CdXR0b24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cKCkBEYW8KaW50ZXJmYWNlIFJlYWRNZW51Q3VzdG9tQnV0dG9uRGFvIHsKCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gcmVhZF9tZW51X2N1c3RvbV9idXR0b25zIE9SREVSIEJZIHNvcnRPcmRlciBBU0MsIGlkIEFTQyIpCiAgICBmdW4gZmxvd0FsbCgpOiBGbG93PExpc3Q8UmVhZE1lbnVDdXN0b21CdXR0b24+PgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSByZWFkX21lbnVfY3VzdG9tX2J1dHRvbnMgT1JERVIgQlkgc29ydE9yZGVyIEFTQywgaWQgQVNDIikKICAgIGZ1biBhbGwoKTogTGlzdDxSZWFkTWVudUN1c3RvbUJ1dHRvbj4KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gcmVhZF9tZW51X2N1c3RvbV9idXR0b25zIFdIRVJFIGlkID0gOmlkIikKICAgIGZ1biBnZXQoaWQ6IExvbmcpOiBSZWFkTWVudUN1c3RvbUJ1dHRvbj8KCiAgICBAUXVlcnkoIlNFTEVDVCBNQVgoc29ydE9yZGVyKSBGUk9NIHJlYWRfbWVudV9jdXN0b21fYnV0dG9ucyIpCiAgICBmdW4gbWF4T3JkZXIoKTogSW50PwoKICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQogICAgZnVuIGluc2VydChidXR0b246IFJlYWRNZW51Q3VzdG9tQnV0dG9uKTogTG9uZwoKICAgIEBVcGRhdGUKICAgIGZ1biB1cGRhdGUoYnV0dG9uOiBSZWFkTWVudUN1c3RvbUJ1dHRvbikKCiAgICBARGVsZXRlCiAgICBmdW4gZGVsZXRlKGJ1dHRvbjogUmVhZE1lbnVDdXN0b21CdXR0b24pCn0K
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Delete
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import androidx.room.Update
+import io.legado.app.data.entities.ReadMenuCustomButton
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface ReadMenuCustomButtonDao {
+
+    @Query("SELECT * FROM read_menu_custom_buttons ORDER BY sortOrder ASC, id ASC")
+    fun flowAll(): Flow<List<ReadMenuCustomButton>>
+
+    @Query("SELECT * FROM read_menu_custom_buttons ORDER BY sortOrder ASC, id ASC")
+    fun all(): List<ReadMenuCustomButton>
+
+    @Query("SELECT * FROM read_menu_custom_buttons WHERE id = :id")
+    fun get(id: Long): ReadMenuCustomButton?
+
+    @Query("SELECT MAX(sortOrder) FROM read_menu_custom_buttons")
+    fun maxOrder(): Int?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(button: ReadMenuCustomButton): Long
+
+    @Update
+    fun update(button: ReadMenuCustomButton)
+
+    @Delete
+    fun delete(button: ReadMenuCustomButton)
+}

@@ -1,1 +1,74 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHkuUkVTVUxUX09LCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5yZXN1bHQuQWN0aXZpdHlSZXN1bHQKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3VsdC5BY3Rpdml0eVJlc3VsdExhdW5jaGVyCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5yZXN1bHQuUGlja1Zpc3VhbE1lZGlhUmVxdWVzdAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkucmVzdWx0LmNvbnRyYWN0LkFjdGl2aXR5UmVzdWx0Q29udHJhY3QKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3VsdC5jb250cmFjdC5BY3Rpdml0eVJlc3VsdENvbnRyYWN0cwppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgpmdW4gPFQ+IEFjdGl2aXR5UmVzdWx0TGF1bmNoZXI8VD8+LmxhdW5jaCgpIHsKICAgIGxhdW5jaChudWxsKQp9CgpjbGFzcyBTZWxlY3RJbWFnZUNvbnRyYWN0IDogQWN0aXZpdHlSZXN1bHRDb250cmFjdDxJbnQ/LCBTZWxlY3RJbWFnZUNvbnRyYWN0LlJlc3VsdD4oKSB7CgogICAgcHJpdmF0ZSB2YWwgZGVsZWdhdGUgPSBBY3Rpdml0eVJlc3VsdENvbnRyYWN0cy5QaWNrVmlzdWFsTWVkaWEoKQogICAgcHJpdmF0ZSB2YXIgcmVxdWVzdENvZGU6IEludD8gPSBudWxsCiAgICBwcml2YXRlIHZhciB1c2VGYWxsYmFjayA9IGZhbHNlCgogICAgb3ZlcnJpZGUgZnVuIGNyZWF0ZUludGVudChjb250ZXh0OiBDb250ZXh0LCBpbnB1dDogSW50Pyk6IEludGVudCB7CiAgICAgICAgcmVxdWVzdENvZGUgPSBpbnB1dAogICAgICAgIHVzZUZhbGxiYWNrID0gZmFsc2UKICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KEludGVudC5BQ1RJT05fR0VUX0NPTlRFTlQpCiAgICAgICAgICAgIC5hZGRDYXRlZ29yeShJbnRlbnQuQ0FURUdPUllfT1BFTkFCTEUpCiAgICAgICAgICAgIC5zZXRUeXBlKCJpbWFnZS8qIikKICAgICAgICAgICAgLmFkZEZsYWdzKEludGVudC5GTEFHX0dSQU5UX1JFQURfVVJJX1BFUk1JU1NJT04pCiAgICAgICAgaWYgKGludGVudC5yZXNvbHZlQWN0aXZpdHkoYXBwQ3R4LnBhY2thZ2VNYW5hZ2VyKSA9PSBudWxsKSB7CiAgICAgICAgICAgIHVzZUZhbGxiYWNrID0gdHJ1ZQogICAgICAgICAgICB2YWwgcmVxdWVzdCA9IFBpY2tWaXN1YWxNZWRpYVJlcXVlc3QoQWN0aXZpdHlSZXN1bHRDb250cmFjdHMuUGlja1Zpc3VhbE1lZGlhLkltYWdlT25seSkKICAgICAgICAgICAgcmV0dXJuIGRlbGVnYXRlLmNyZWF0ZUludGVudChjb250ZXh0LCByZXF1ZXN0KQogICAgICAgIH0KICAgICAgICByZXR1cm4gaW50ZW50CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHBhcnNlUmVzdWx0KHJlc3VsdENvZGU6IEludCwgaW50ZW50OiBJbnRlbnQ/KTogUmVzdWx0IHsKICAgICAgICB2YWwgdXJpID0gaWYgKHVzZUZhbGxiYWNrKSB7CiAgICAgICAgICAgIGRlbGVnYXRlLnBhcnNlUmVzdWx0KHJlc3VsdENvZGUsIGludGVudCkKICAgICAgICB9IGVsc2UgaWYgKHJlc3VsdENvZGUgPT0gUkVTVUxUX09LKSB7CiAgICAgICAgICAgIGludGVudD8uZGF0YQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIG51bGwKICAgICAgICB9CiAgICAgICAgcmV0dXJuIFJlc3VsdChyZXF1ZXN0Q29kZSwgdXJpKQogICAgfQoKICAgIGRhdGEgY2xhc3MgUmVzdWx0KAogICAgICAgIHZhbCByZXF1ZXN0Q29kZTogSW50PywKICAgICAgICB2YWwgdXJpOiBVcmk/ID0gbnVsbAogICAgKQoKfQoKY2xhc3MgU3RhcnRBY3Rpdml0eUNvbnRyYWN0KHByaXZhdGUgdmFsIGNsczogQ2xhc3M8Kj4pIDoKICAgIEFjdGl2aXR5UmVzdWx0Q29udHJhY3Q8KEludGVudC4oKSAtPiBVbml0KT8sIEFjdGl2aXR5UmVzdWx0PigpIHsKCiAgICBvdmVycmlkZSBmdW4gY3JlYXRlSW50ZW50KGNvbnRleHQ6IENvbnRleHQsIGlucHV0OiAoSW50ZW50LigpIC0+IFVuaXQpPyk6IEludGVudCB7CiAgICAgICAgdmFsIGludGVudCA9IEludGVudChjb250ZXh0LCBjbHMpCiAgICAgICAgaW5wdXQ/LmxldCB7CiAgICAgICAgICAgIGludGVudC5hcHBseShpbnB1dCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGludGVudAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBwYXJzZVJlc3VsdCgKICAgICAgICByZXN1bHRDb2RlOiBJbnQsIGludGVudDogSW50ZW50PwogICAgKTogQWN0aXZpdHlSZXN1bHQgewogICAgICAgIHJldHVybiBBY3Rpdml0eVJlc3VsdChyZXN1bHRDb2RlLCBpbnRlbnQpCiAgICB9Cgp9Cg==
+package io.legado.app.utils
+
+import android.app.Activity.RESULT_OK
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import androidx.activity.result.ActivityResult
+import androidx.activity.result.ActivityResultLauncher
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContract
+import androidx.activity.result.contract.ActivityResultContracts
+import splitties.init.appCtx
+
+fun <T> ActivityResultLauncher<T?>.launch() {
+    launch(null)
+}
+
+class SelectImageContract : ActivityResultContract<Int?, SelectImageContract.Result>() {
+
+    private val delegate = ActivityResultContracts.PickVisualMedia()
+    private var requestCode: Int? = null
+    private var useFallback = false
+
+    override fun createIntent(context: Context, input: Int?): Intent {
+        requestCode = input
+        useFallback = false
+        val intent = Intent(Intent.ACTION_GET_CONTENT)
+            .addCategory(Intent.CATEGORY_OPENABLE)
+            .setType("image/*")
+            .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        if (intent.resolveActivity(appCtx.packageManager) == null) {
+            useFallback = true
+            val request = PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)
+            return delegate.createIntent(context, request)
+        }
+        return intent
+    }
+
+    override fun parseResult(resultCode: Int, intent: Intent?): Result {
+        val uri = if (useFallback) {
+            delegate.parseResult(resultCode, intent)
+        } else if (resultCode == RESULT_OK) {
+            intent?.data
+        } else {
+            null
+        }
+        return Result(requestCode, uri)
+    }
+
+    data class Result(
+        val requestCode: Int?,
+        val uri: Uri? = null
+    )
+
+}
+
+class StartActivityContract(private val cls: Class<*>) :
+    ActivityResultContract<(Intent.() -> Unit)?, ActivityResult>() {
+
+    override fun createIntent(context: Context, input: (Intent.() -> Unit)?): Intent {
+        val intent = Intent(context, cls)
+        input?.let {
+            intent.apply(input)
+        }
+        return intent
+    }
+
+    override fun parseResult(
+        resultCode: Int, intent: Intent?
+    ): ActivityResult {
+        return ActivityResult(resultCode, intent)
+    }
+
+}

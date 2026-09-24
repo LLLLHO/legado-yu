@@ -1,1 +1,39 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZHguY29yZS5ncmFwaGljcy5JbnNldHMKaW1wb3J0IGFuZHJvaWR4LmNvcmUudmlldy5WaWV3Q29tcGF0CmltcG9ydCBhbmRyb2lkeC5jb3JlLnZpZXcuV2luZG93SW5zZXRzQ29tcGF0CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuRXB1YkxvYWRpbmdUZW1wbGF0ZQoKaW50ZXJuYWwgY2xhc3MgRXB1YkxvYWRpbmdQcmV2aWV3Vmlldyhjb250ZXh0OiBDb250ZXh0KSA6IFZpZXcoY29udGV4dCkgewogICAgcHJpdmF0ZSB2YWwgb3ZlcmxheSA9IEVwdWJMb2FkaW5nT3ZlcmxheShyZXNvdXJjZXMpCiAgICB2YXIgdGVtcGxhdGU6IEVwdWJMb2FkaW5nVGVtcGxhdGUgPSBFcHViTG9hZGluZ1RlbXBsYXRlLmRlZmF1bHQKICAgICAgICBzZXQodmFsdWUpIHsgaWYgKGZpZWxkICE9IHZhbHVlKSB7IGZpZWxkID0gdmFsdWU7IGludmFsaWRhdGUoKSB9IH0KICAgIHZhciBuaWdodCA9IGZhbHNlCiAgICAgICAgc2V0KHZhbHVlKSB7IGlmIChmaWVsZCAhPSB2YWx1ZSkgeyBmaWVsZCA9IHZhbHVlOyBpbnZhbGlkYXRlKCkgfSB9CiAgICB2YXIgZnVsbFNpemUgPSBmYWxzZQogICAgICAgIHNldCh2YWx1ZSkgeyBpZiAoZmllbGQgIT0gdmFsdWUpIHsgZmllbGQgPSB2YWx1ZTsgaW52YWxpZGF0ZSgpIH0gfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRyYXcoY2FudmFzOiBDYW52YXMpIHsKICAgICAgICBzdXBlci5vbkRyYXcoY2FudmFzKQogICAgICAgIGlmICh3aWR0aCA8PSAwIHx8IGhlaWdodCA8PSAwKSByZXR1cm4KICAgICAgICB2YWwgc2F2ZSA9IGNhbnZhcy5zYXZlKCkKICAgICAgICB2YWwgaW5zZXRzID0gaWYgKGZ1bGxTaXplKSB7CiAgICAgICAgICAgIFZpZXdDb21wYXQuZ2V0Um9vdFdpbmRvd0luc2V0cyh0aGlzKQogICAgICAgICAgICAgICAgPy5nZXRJbnNldHMoV2luZG93SW5zZXRzQ29tcGF0LlR5cGUuc3lzdGVtQmFycygpIG9yIFdpbmRvd0luc2V0c0NvbXBhdC5UeXBlLmRpc3BsYXlDdXRvdXQoKSkKICAgICAgICAgICAgICAgID86IEluc2V0cy5OT05FCiAgICAgICAgfSBlbHNlIEluc2V0cy5vZigwLCAyOCwgMCwgMjQpCiAgICAgICAgaWYgKCFmdWxsU2l6ZSkgY2FudmFzLnNjYWxlKHdpZHRoIC8gMzYwZiwgaGVpZ2h0IC8gNzQwZikKICAgICAgICBvdmVybGF5LmRyYXcoY2FudmFzLCBpZiAoZnVsbFNpemUpIHdpZHRoIGVsc2UgMzYwLCBpZiAoZnVsbFNpemUpIGhlaWdodCBlbHNlIDc0MCwKICAgICAgICAgICAgdGVtcGxhdGUsIHJlc291cmNlcy5nZXRTdHJpbmcoUi5zdHJpbmcuZXB1Yl9sb2FkaW5nX3ByZXZpZXdfYm9vayksCiAgICAgICAgICAgIHJlc291cmNlcy5nZXRTdHJpbmcoUi5zdHJpbmcuZXB1Yl9sb2FkaW5nX2NvbnRlbnQpLCBmYWxzZSwgbmlnaHQsIGluc2V0cywKICAgICAgICAgICAgcmVzb3VyY2VzLmdldFN0cmluZyhSLnN0cmluZy5lcHViX2xvYWRpbmdfcHJldmlld19jbG9zZSksCiAgICAgICAgICAgIGlmIChmdWxsU2l6ZSkgcmVzb3VyY2VzLmRpc3BsYXlNZXRyaWNzLmRlbnNpdHkgZWxzZSAxZiwKICAgICAgICAgICAgaWYgKGZ1bGxTaXplKSByZXNvdXJjZXMuZGlzcGxheU1ldHJpY3Muc2NhbGVkRGVuc2l0eSBlbHNlIDFmKQogICAgICAgIGNhbnZhcy5yZXN0b3JlVG9Db3VudChzYXZlKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import android.content.Context
+import android.graphics.Canvas
+import android.view.View
+import androidx.core.graphics.Insets
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import io.legado.app.R
+import io.legado.app.help.config.EpubLoadingTemplate
+
+internal class EpubLoadingPreviewView(context: Context) : View(context) {
+    private val overlay = EpubLoadingOverlay(resources)
+    var template: EpubLoadingTemplate = EpubLoadingTemplate.default
+        set(value) { if (field != value) { field = value; invalidate() } }
+    var night = false
+        set(value) { if (field != value) { field = value; invalidate() } }
+    var fullSize = false
+        set(value) { if (field != value) { field = value; invalidate() } }
+
+    override fun onDraw(canvas: Canvas) {
+        super.onDraw(canvas)
+        if (width <= 0 || height <= 0) return
+        val save = canvas.save()
+        val insets = if (fullSize) {
+            ViewCompat.getRootWindowInsets(this)
+                ?.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
+                ?: Insets.NONE
+        } else Insets.of(0, 28, 0, 24)
+        if (!fullSize) canvas.scale(width / 360f, height / 740f)
+        overlay.draw(canvas, if (fullSize) width else 360, if (fullSize) height else 740,
+            template, resources.getString(R.string.epub_loading_preview_book),
+            resources.getString(R.string.epub_loading_content), false, night, insets,
+            resources.getString(R.string.epub_loading_preview_close),
+            if (fullSize) resources.displayMetrics.density else 1f,
+            if (fullSize) resources.displayMetrics.scaledDensity else 1f)
+        canvas.restoreToCount(save)
+    }
+}

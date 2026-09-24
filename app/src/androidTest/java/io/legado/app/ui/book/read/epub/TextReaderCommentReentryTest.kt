@@ -1,1 +1,418 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLm9zLlByb2Nlc3MKaW1wb3J0IGFuZHJvaWQub3MuU3lzdGVtQ2xvY2sKaW1wb3J0IGFuZHJvaWQudXRpbC5CYXNlNjQKaW1wb3J0IGFuZHJvaWQudXRpbC5Mb2cKaW1wb3J0IGFuZHJvaWQudmlldy5Nb3Rpb25FdmVudAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXcKaW1wb3J0IGFuZHJvaWR4LnRlc3QuY29yZS5hcHAuQXBwbGljYXRpb25Qcm92aWRlcgppbXBvcnQgYW5kcm9pZHgudGVzdC5leHQuanVuaXQucnVubmVycy5BbmRyb2lkSlVuaXQ0CmltcG9ydCBhbmRyb2lkeC50ZXN0LnBsYXRmb3JtLmFwcC5JbnN0cnVtZW50YXRpb25SZWdpc3RyeQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rQ2hhcHRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLkJvb2tIZWxwCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5UZXh0UmVhZEVuZ2luZVBvbGljeQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLndlYlZpZXcuUG9vbGVkV2ViVmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLndlYlZpZXcuV2ViVmlld1Bvb2wKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUmVhZEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLlJlYWRCb29rQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmRpYWxvZy5Cb3R0b21XZWJWaWV3RGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnB1dFByZWZTdHJpbmcKaW1wb3J0IG9yZy5qc29uLkpTT05BcnJheQppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdAppbXBvcnQgb3JnLmp1bml0LkFmdGVyCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5CZWZvcmUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBvcmcuanVuaXQucnVubmVyLlJ1bldpdGgKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5T3V0cHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLkNsb3NlYWJsZQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS5uZXQuSW5ldEFkZHJlc3MKaW1wb3J0IGphdmEubmV0LlNlcnZlclNvY2tldAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuQ291bnREb3duTGF0Y2gKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LlRpbWVVbml0CmltcG9ydCBrb3RsaW4uY29uY3VycmVudC50aHJlYWQKCi8qKiBVc2VzIHRoZSBwcm9kdWN0aW9uIGJvb2ssIHNvdXJjZSBzY3JpcHQsIGltYWdlIGNsaWNrLCBkaWFsb2cgYW5kIEFjdGl2aXR5IGxpZmVjeWNsZXMuICovCkBSdW5XaXRoKEFuZHJvaWRKVW5pdDQ6OmNsYXNzKQpjbGFzcyBUZXh0UmVhZGVyQ29tbWVudFJlZW50cnlUZXN0IHsKICAgIHByaXZhdGUgdmFsIGluc3RydW1lbnRhdGlvbiA9IEluc3RydW1lbnRhdGlvblJlZ2lzdHJ5LmdldEluc3RydW1lbnRhdGlvbigpCiAgICBwcml2YXRlIHZhciBhY3Rpdml0eTogUmVhZEJvb2tBY3Rpdml0eT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBzYXZlZEVuZ2luZSA9IFRleHRSZWFkRW5naW5lUG9saWN5Lk5BVElWRQogICAgcHJpdmF0ZSB2YXIgc2F2ZWRDbGlja1dheTogU3RyaW5nPyA9IG51bGwKICAgIHByaXZhdGUgdmFsIHByb2Nlc3NJZCA9IFByb2Nlc3MubXlQaWQoKQogICAgcHJpdmF0ZSB2YWwgZml4dHVyZUlkID0gU3lzdGVtQ2xvY2sudXB0aW1lTWlsbGlzKCkKICAgIHByaXZhdGUgdmFsIHNvdXJjZSA9IEJvb2tTb3VyY2UoCiAgICAgICAgYm9va1NvdXJjZVVybCA9ICJodHRwczovL3N0YWJpbGl0eS0kZml4dHVyZUlkLmludmFsaWQiLAogICAgICAgIGJvb2tTb3VyY2VOYW1lID0gIlJlYWRlciBzdGFiaWxpdHkgZml4dHVyZSIsCiAgICAgICAgZW5hYmxlZEV4cGxvcmUgPSBmYWxzZQogICAgKQogICAgcHJpdmF0ZSB2YWwgYm9va3MgPSBsaXN0T2YoIkEiLCAiQiIpLm1hcCB7IGxhYmVsIC0+CiAgICAgICAgQm9vaygKICAgICAgICAgICAgYm9va1VybCA9ICIke3NvdXJjZS5ib29rU291cmNlVXJsfS8kbGFiZWwiLAogICAgICAgICAgICB0b2NVcmwgPSAiJHtzb3VyY2UuYm9va1NvdXJjZVVybH0vJGxhYmVsL3RvYyIsCiAgICAgICAgICAgIG9yaWdpbiA9IHNvdXJjZS5ib29rU291cmNlVXJsLAogICAgICAgICAgICBvcmlnaW5OYW1lID0gc291cmNlLmJvb2tTb3VyY2VOYW1lLAogICAgICAgICAgICBuYW1lID0gIlN0YWJpbGl0eSAkbGFiZWwgJGZpeHR1cmVJZCIsCiAgICAgICAgICAgIGF1dGhvciA9ICJpbnN0cnVtZW50YXRpb24iLAogICAgICAgICAgICB0b3RhbENoYXB0ZXJOdW0gPSAzLAogICAgICAgICAgICBjYW5VcGRhdGUgPSBmYWxzZQogICAgICAgICkKICAgIH0KICAgIHByaXZhdGUgdmFsIGNoYXB0ZXJzID0gYm9va3MuZmxhdE1hcCB7IGJvb2sgLT4KICAgICAgICAoMC4uMikubWFwIHsgaW5kZXggLT4KICAgICAgICAgICAgQm9va0NoYXB0ZXIoCiAgICAgICAgICAgICAgICB1cmwgPSAiJHtib29rLmJvb2tVcmx9LyRpbmRleCIsIHRpdGxlID0gIkNoYXB0ZXIgJGluZGV4IiwKICAgICAgICAgICAgICAgIGJhc2VVcmwgPSBzb3VyY2UuYm9va1NvdXJjZVVybCwgYm9va1VybCA9IGJvb2suYm9va1VybCwgaW5kZXggPSBpbmRleAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIEBCZWZvcmUKICAgIGZ1biBwcmVwYXJlQm9va3MoKSB7CiAgICAgICAgc2F2ZWRFbmdpbmUgPSBBcHBDb25maWcudGV4dFJlYWRFbmdpbmUKICAgICAgICBzYXZlZENsaWNrV2F5ID0gQXBwQ29uZmlnLmNsaWNrSW1nV2F5CiAgICAgICAgQXBwQ29uZmlnLnRleHRSZWFkRW5naW5lID0gVGV4dFJlYWRFbmdpbmVQb2xpY3kuRVBVQgogICAgICAgIEFwcGxpY2F0aW9uUHJvdmlkZXIuZ2V0QXBwbGljYXRpb25Db250ZXh0PENvbnRleHQ+KCkucHV0UHJlZlN0cmluZyhQcmVmZXJLZXkuY2xpY2tJbWdXYXksICIwIikKICAgICAgICByZXNldFRlc3RUaW1lcnMoKQogICAgICAgIGFwcERiLmJvb2tTb3VyY2VEYW8uaW5zZXJ0KHNvdXJjZSkKICAgICAgICBhcHBEYi5ib29rRGFvLmluc2VydCgqYm9va3MudG9UeXBlZEFycmF5KCkpCiAgICAgICAgYXBwRGIuYm9va0NoYXB0ZXJEYW8uaW5zZXJ0KCpjaGFwdGVycy50b1R5cGVkQXJyYXkoKSkKICAgICAgICB2YWwgYml0bWFwID0gQml0bWFwLmNyZWF0ZUJpdG1hcCgzMiwgMzIsIEJpdG1hcC5Db25maWcuQVJHQl84ODg4KS5hcHBseSB7IGVyYXNlQ29sb3IoQ29sb3IuQkxVRSkgfQogICAgICAgIHZhbCBwbmcgPSBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKS5hbHNvIHsgYml0bWFwLmNvbXByZXNzKEJpdG1hcC5Db21wcmVzc0Zvcm1hdC5QTkcsIDEwMCwgaXQpIH0udG9CeXRlQXJyYXkoKQogICAgICAgIGJpdG1hcC5yZWN5Y2xlKCkKICAgICAgICB2YWwgaW1hZ2UgPSAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LCIgKyBCYXNlNjQuZW5jb2RlVG9TdHJpbmcocG5nLCBCYXNlNjQuTk9fV1JBUCkKICAgICAgICBjaGFwdGVycy5mb3JFYWNoIHsgY2hhcHRlciAtPgogICAgICAgICAgICB2YWwgYm9vayA9IGJvb2tzLmZpcnN0IHsgaXQuYm9va1VybCA9PSBjaGFwdGVyLmJvb2tVcmwgfQogICAgICAgICAgICB2YWwgcHJlZml4ID0gaWYgKGJvb2sgPT09IGJvb2tzWzBdKSB7CiAgICAgICAgICAgICAgICAiPGltZyBzcmM9XCIkaW1hZ2VcIiBzdHlsZT1cInRleHRcIiBjbGljaz1cImphdmEuc2hvd0Jyb3dzZXIoJyR7c291cmNlLmJvb2tTb3VyY2VVcmx9L2NvbW1lbnQnLCdTVEFCSUxJVFlfQ09NTUVOVCcpXCI+XG4iCiAgICAgICAgICAgIH0gZWxzZSAiIgogICAgICAgICAgICBCb29rSGVscC5zYXZlVGV4dChib29rLCBjaGFwdGVyLCBwcmVmaXggKyAoMS4uMTIwKS5qb2luVG9TdHJpbmcoIlxuIikgewogICAgICAgICAgICAgICAgIlNUQUJJTElUWV9CT0RZICR7Ym9vay5uYW1lLnRha2UoMTEpfSBjaGFwdGVyICR7Y2hhcHRlci5pbmRleH0gbGluZSAkaXQuIOato+aWh+mHjeWFpea1i+ivleOAgiIKICAgICAgICAgICAgfSkKICAgICAgICB9CiAgICB9CgogICAgQEFmdGVyCiAgICBmdW4gY2xlYW51cCgpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBjbG9zZVJlYWRlcigpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgQXBwQ29uZmlnLnRleHRSZWFkRW5naW5lID0gc2F2ZWRFbmdpbmUKICAgICAgICAgICAgQXBwbGljYXRpb25Qcm92aWRlci5nZXRBcHBsaWNhdGlvbkNvbnRleHQ8Q29udGV4dD4oKS5wdXRQcmVmU3RyaW5nKFByZWZlcktleS5jbGlja0ltZ1dheSwgc2F2ZWRDbGlja1dheSkKICAgICAgICAgICAgY2hhcHRlcnMuZm9yRWFjaCB7IGNoYXB0ZXIgLT4KICAgICAgICAgICAgICAgIEJvb2tIZWxwLmRlbENvbnRlbnQoYm9va3MuZmlyc3QgeyBpdC5ib29rVXJsID09IGNoYXB0ZXIuYm9va1VybCB9LCBjaGFwdGVyKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLmJvb2tEYW8uZGVsZXRlKCpib29rcy50b1R5cGVkQXJyYXkoKSkKICAgICAgICAgICAgYXBwRGIuYm9va1NvdXJjZURhby5kZWxldGUoc291cmNlKQogICAgICAgICAgICByZXNldFRlc3RUaW1lcnMoKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIG9yaWdpbmFsSW1hZ2VDbGlja0NvbW1lbnRUaGVuU2FtZVByb2Nlc3NSZWFkZXJSZWVudHJ5QW5kT3RoZXJCb29rKCkgewogICAgICAgIC8vIEV4cGxpY2l0IGFyZ3VtZW50IHBlcm1pdHMgYSBzaG9ydCBmaXh0dXJlIHNtb2tlIHJ1biBiZWZvcmUgdGhlIGZ1bGwgMzAtcm91bmQgZ2F0ZS4KICAgICAgICB2YWwgcm91bmRzID0gSW5zdHJ1bWVudGF0aW9uUmVnaXN0cnkuZ2V0QXJndW1lbnRzKCkuZ2V0U3RyaW5nKCJzdGFiaWxpdHlSZWVudHJ5Um91bmRzIikKICAgICAgICAgICAgPy50b0ludE9yTnVsbCgpPy5jb2VyY2VJbigxLCAzMCkgPzogMzAKICAgICAgICBvcGVuUmVhZGVyKGJvb2tzWzBdKQogICAgICAgIGNsb3NlUmVhZGVyKCkKICAgICAgICByZXBlYXQocm91bmRzKSB7IHJvdW5kIC0+CiAgICAgICAgICAgIHZhbCBmaXJzdCA9IG9wZW5SZWFkZXIoYm9va3NbMF0pCiAgICAgICAgICAgIHRhcFNvdXJjZUltYWdlKGZpcnN0KQogICAgICAgICAgICB2YWwgZGlhbG9nID0gYXdhaXRDb21tZW50KCkKICAgICAgICAgICAgdmFsIHJldHVybmVkTGVhc2UgPSBhc3NlcnRHbG9iYWxDb21tZW50KGRpYWxvZykKICAgICAgICAgICAgdmFsIGNvbW1lbnRWaWV3ID0gYXdhaXRWYWx1ZSgiY29tbWVudCBXZWJWaWV3IikgeyBvbk1haW4geyBmaW5kV2ViVmlld3MoZGlhbG9nLnJlcXVpcmVWaWV3KCkpLmZpcnN0T3JOdWxsKCkgfSB9CiAgICAgICAgICAgIGF3YWl0Q29uZGl0aW9uKCJjb21tZW50IEhUTUwiKSB7IGV2YWx1YXRlKGNvbW1lbnRWaWV3LCAiZG9jdW1lbnQuYm9keS50ZXh0Q29udGVudCIpLmNvbnRhaW5zKCJTVEFCSUxJVFlfQ09NTUVOVCIpIH0KICAgICAgICAgICAgb25NYWluIHsgZGlhbG9nLmRpc21pc3MoKSB9CiAgICAgICAgICAgIGF3YWl0Q29uZGl0aW9uKCJjb21tZW50IHZpZXcgcmVsZWFzZWQiKSB7IG9uTWFpbiB7IGRpYWxvZy52aWV3ID09IG51bGwgfSB9CiAgICAgICAgICAgIGNsb3NlUmVhZGVyKCkKICAgICAgICAgICAgLy8gRGVsaWJlcmF0ZWx5IGtlZXAgdGhlIHByb2Nlc3MgYWxpdmU6IHJlc3RhcnRpbmcgd291bGQgbWFzayBhIGdsb2JhbCB0aW1lciBsZWFrLgogICAgICAgICAgICB2YWwgcmVlbnRlcmVkID0gb3BlblJlYWRlcihib29rc1swXSkKICAgICAgICAgICAgYXdhaXRQb29sUmVzZXQocmV0dXJuZWRMZWFzZSkKICAgICAgICAgICAgdmVyaWZ5SGVhcnRiZWF0QW5kVHVybihyZWVudGVyZWQpCiAgICAgICAgICAgIGNsb3NlUmVhZGVyKCkKICAgICAgICAgICAgaWYgKHJvdW5kICUgNSA9PSAwIHx8IHJvdW5kID09IHJvdW5kcyAtIDEpIHsKICAgICAgICAgICAgICAgIHZlcmlmeUhlYXJ0YmVhdEFuZFR1cm4ob3BlblJlYWRlcihib29rc1sxXSkpCiAgICAgICAgICAgICAgICBjbG9zZVJlYWRlcigpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgTG9nLmkoIlRleHRSZWFkZXJTdGFiaWxpdHkiLCAiY29tbWVudC9yZWVudHJ5IGNvbXBsZXRlZCByb3VuZD0ke3JvdW5kICsgMX0vJHJvdW5kcyIpCiAgICAgICAgfQogICAgICAgIHZlcmlmeUhlYXJ0YmVhdEFuZFR1cm4ob3BlblJlYWRlcihib29rc1swXSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBjbG9zaW5nTG9hZGluZ09yaWdpbmFsQ29tbWVudFRoZW5JbW1lZGlhdGVseVJlZW50ZXJpbmdJZ25vcmVzTGF0ZVJlc3BvbnNlKCkgewogICAgICAgIFNsb3dDb21tZW50U2VydmVyKCkudXNlIHsgc2VydmVyIC0+CiAgICAgICAgICAgIHZhbCBjaGFwdGVyID0gY2hhcHRlcnMuZmlyc3QgeyBpdC5ib29rVXJsID09IGJvb2tzWzBdLmJvb2tVcmwgJiYgaXQuaW5kZXggPT0gMCB9CiAgICAgICAgICAgIHZhbCBjb250ZW50ID0gQm9va0hlbHAuZ2V0Q29udGVudChib29rc1swXSwgY2hhcHRlcikgPzogZXJyb3IoIm1pc3NpbmcgZml4dHVyZSBjb250ZW50IikKICAgICAgICAgICAgdmFsIGltbWVkaWF0ZUNsaWNrID0gImphdmEuc2hvd0Jyb3dzZXIoJyR7c291cmNlLmJvb2tTb3VyY2VVcmx9L2NvbW1lbnQnLCdTVEFCSUxJVFlfQ09NTUVOVCcpIgogICAgICAgICAgICBhc3NlcnRUcnVlKCJmaXh0dXJlIGNvbnRhaW5zIHRoZSBvcmlnaW5hbCBzb3VyY2UgY2xpY2siLCBjb250ZW50LmNvbnRhaW5zKGltbWVkaWF0ZUNsaWNrKSkKICAgICAgICAgICAgQm9va0hlbHAuc2F2ZVRleHQoYm9va3NbMF0sIGNoYXB0ZXIsIGNvbnRlbnQucmVwbGFjZShpbW1lZGlhdGVDbGljaywgImphdmEuc2hvd0Jyb3dzZXIoJyR7c2VydmVyLnVybH0nKSIpKQoKICAgICAgICAgICAgdmFsIGZpcnN0ID0gb3BlblJlYWRlcihib29rc1swXSkKICAgICAgICAgICAgdGFwU291cmNlSW1hZ2UoZmlyc3QpCiAgICAgICAgICAgIHZhbCBkaWFsb2cgPSBhd2FpdENvbW1lbnQoKQogICAgICAgICAgICB2YWwgcmV0dXJuZWRMZWFzZSA9IGFzc2VydEdsb2JhbENvbW1lbnQoZGlhbG9nKQogICAgICAgICAgICBhc3NlcnRUcnVlKCJzb3VyY2UgY29tbWVudCBpcyBzdGlsbCB3YWl0aW5nIGZvciBpdHMgcmVzcG9uc2UiLCBzZXJ2ZXIuc3RhcnRlZC5hd2FpdCgyMCwgVGltZVVuaXQuU0VDT05EUykpCiAgICAgICAgICAgIHZhbCBleGl0aW5nID0gYWN0aXZpdHkhIQogICAgICAgICAgICBvbk1haW4gewogICAgICAgICAgICAgICAgZGlhbG9nLmRpc21pc3MoKQogICAgICAgICAgICAgICAgZXhpdGluZy5maW5pc2goKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGF3YWl0Q29uZGl0aW9uKCJyZWFkZXIgY2xvc2VkIHdoaWxlIGNvbW1lbnQgcmVxdWVzdCB3YXMgcGVuZGluZyIpIHsgZXhpdGluZy5pc0Rlc3Ryb3llZCB9CiAgICAgICAgICAgIGFjdGl2aXR5ID0gbnVsbAoKICAgICAgICAgICAgLy8gU3RhcnQgdGhlIG5leHQgcmVhZGVyIGJlZm9yZSB3YWl0aW5nIGZvciB0aGUgb2xkIGFzeW5jaHJvbm91cyBwb29sIHJlc2V0LgogICAgICAgICAgICB2YWwgcmVlbnRlcmVkID0gb3BlblJlYWRlcihib29rc1swXSkKICAgICAgICAgICAgYXdhaXRQb29sUmVzZXQocmV0dXJuZWRMZWFzZSkKICAgICAgICAgICAgdmVyaWZ5SGVhcnRiZWF0QW5kVHVybihyZWVudGVyZWQpCiAgICAgICAgICAgIGFzc2VydEVxdWFscygidGhlIG9sZCByZXNwb25zZSBzdGF5ZWQgd2l0aGhlbGQgdW50aWwgdGhlIHJlYWRlciByZWVudGVyZWQiLCAxTCwgc2VydmVyLmZpbmlzaGVkLmNvdW50KQogICAgICAgICAgICBzZXJ2ZXIucmVzcG9uZCgpCiAgICAgICAgICAgIGFzc2VydFRydWUoImxhdGUgc2VydmVyIHJlc3BvbnNlIGZpbmlzaGVkIiwgc2VydmVyLmZpbmlzaGVkLmF3YWl0KDE1LCBUaW1lVW5pdC5TRUNPTkRTKSkKICAgICAgICAgICAgdmVyaWZ5SGVhcnRiZWF0QW5kVHVybihyZWVudGVyZWQpCiAgICAgICAgICAgIG9uTWFpbiB7CiAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoImNsb3NlZCBjb21tZW50IHN0YXlzIHJlc2V0IGFmdGVyIGl0cyBsYXRlIHJlc3BvbnNlIiwgV2ViVmlld1Bvb2wuQkxBTktfSFRNTCwgcmV0dXJuZWRMZWFzZS5yZWFsV2ViVmlldy51cmwpCiAgICAgICAgICAgICAgICBhc3NlcnRUcnVlKCJ0aGUgb2xkIGNvbW1lbnQgd2FzIG5vdCByZW9wZW5lZCIsIGFjdGl2aXR5ISEuc3VwcG9ydEZyYWdtZW50TWFuYWdlci5mcmFnbWVudHMKICAgICAgICAgICAgICAgICAgICAuZmlsdGVySXNJbnN0YW5jZTxCb3R0b21XZWJWaWV3RGlhbG9nPigpLm5vbmUgeyBpdC52aWV3ICE9IG51bGwgfSkKICAgICAgICAgICAgfQogICAgICAgICAgICBjbG9zZVJlYWRlcigpCiAgICAgICAgICAgIHZlcmlmeUhlYXJ0YmVhdEFuZFR1cm4ob3BlblJlYWRlcihib29rc1sxXSkpCiAgICAgICAgICAgIGNsb3NlUmVhZGVyKCkKICAgICAgICAgICAgdmVyaWZ5SGVhcnRiZWF0QW5kVHVybihvcGVuUmVhZGVyKGJvb2tzWzBdKSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb3BlblJlYWRlcihib29rOiBCb29rKTogV2ViVmlldyB7CiAgICAgICAgdmFsIGludGVudCA9IEludGVudChBcHBsaWNhdGlvblByb3ZpZGVyLmdldEFwcGxpY2F0aW9uQ29udGV4dCgpLCBSZWFkQm9va0FjdGl2aXR5OjpjbGFzcy5qYXZhKQogICAgICAgICAgICAuYWRkRmxhZ3MoSW50ZW50LkZMQUdfQUNUSVZJVFlfTkVXX1RBU0spCiAgICAgICAgICAgIC5wdXRFeHRyYSgiYm9va1VybCIsIGJvb2suYm9va1VybCkucHV0RXh0cmEoImluQm9va3NoZWxmIiwgdHJ1ZSkKICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICB2YWwgb3BlbmVkID0gaW5zdHJ1bWVudGF0aW9uLnN0YXJ0QWN0aXZpdHlTeW5jKGludGVudCkgYXMgUmVhZEJvb2tBY3Rpdml0eQogICAgICAgIGFjdGl2aXR5ID0gb3BlbmVkCiAgICAgICAgdmFsIHdlYiA9IGF3YWl0VmFsdWUoInByb2R1Y3Rpb24gcmVhZGVyIHJlYWR5IGZvciAke2Jvb2submFtZX0iKSB7CiAgICAgICAgICAgIHZhbCBsYXllciA9IG9uTWFpbiB7IGZpbmRMYXllcihvcGVuZWQud2luZG93LmRlY29yVmlldykgfSA/OiByZXR1cm5AYXdhaXRWYWx1ZSBudWxsCiAgICAgICAgICAgIG9uTWFpbiB7CiAgICAgICAgICAgICAgICBpZiAoIWxheWVyLmhhc1Zpc2libGVEb2N1bWVudCB8fCBsYXllci5wb3NpdGlvbj8uY2hhcHRlckluZGV4ICE9IDApIG51bGwKICAgICAgICAgICAgICAgIGVsc2UgcmVhZEZpZWxkKGxheWVyLCAiY3VycmVudFdlYlZpZXciKSBhcz8gV2ViVmlldwogICAgICAgICAgICB9Py50YWtlSWYgeyBldmFsdWF0ZShpdCwgImRvY3VtZW50LmJvZHkudGV4dENvbnRlbnQiKS5jb250YWlucygiU1RBQklMSVRZX0JPRFkiKSB9CiAgICAgICAgfQogICAgICAgIGF3YWl0Q29uZGl0aW9uKCJyZWFkZXIgbGF5b3V0IHNldHRsZWQiKSB7CiAgICAgICAgICAgIHZhbCBtZXRyaWNzID0gbWV0cmljcyh3ZWIpCiAgICAgICAgICAgIG1ldHJpY3Mub3B0Qm9vbGVhbigicmVhZHkiKSAmJiAhbWV0cmljcy5vcHRCb29sZWFuKCJsYXlvdXRQZW5kaW5nIikgJiYKICAgICAgICAgICAgICAgIG1ldHJpY3MuaGFzKCJzb3VyY2VJbWFnZXNQZW5kaW5nIikgJiYgbWV0cmljcy5vcHRJbnQoInNvdXJjZUltYWdlc1BlbmRpbmciKSA9PSAwCiAgICAgICAgfQogICAgICAgIGF3YWl0TmF0aXZlUmVhZHkod2ViKQogICAgICAgIGFzc2VydEVxdWFscygicmVhZGVyIHJlbWFpbmVkIGluIHRoZSBzYW1lIHByb2Nlc3MiLCBwcm9jZXNzSWQsIFByb2Nlc3MubXlQaWQoKSkKICAgICAgICBhc3NlcnRFcXVhbHMoYm9vay5ib29rVXJsLCBSZWFkQm9vay5ib29rPy5ib29rVXJsKQogICAgICAgIGFzc2VydFRydWUob25NYWluIHsgd2ViLmlzU2hvd24gJiYgd2ViLmFscGhhID09IDFmIH0pCiAgICAgICAgcmV0dXJuIHdlYgogICAgfQoKICAgIHByaXZhdGUgZnVuIHRhcFNvdXJjZUltYWdlKHdlYjogV2ViVmlldykgewogICAgICAgIG1vdmVUb0ZpcnN0UGFnZSh3ZWIpCiAgICAgICAgdmFsIHJlY3QgPSBKU09OT2JqZWN0KGV2YWx1YXRlKHdlYiwgIiIiCiAgICAgICAgICAgIEpTT04uc3RyaW5naWZ5KChmdW5jdGlvbigpewogICAgICAgICAgICAgIHZhciBpPWRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoJ2FbZGF0YS1sZWdhZG8taW1hZ2UtYWN0aW9uXSBpbWdbZGF0YS1sZWdhZG8taW1hZ2UtaWRdJyk7CiAgICAgICAgICAgICAgaWYoIWkpcmV0dXJuIHt2YWxpZDpmYWxzZX07CiAgICAgICAgICAgICAgdmFyIHI9aS5nZXRCb3VuZGluZ0NsaWVudFJlY3QoKSx4PXIubGVmdCtyLndpZHRoLzIseT1yLnRvcCtyLmhlaWdodC8yOwogICAgICAgICAgICAgIHJldHVybiB7dmFsaWQ6aS5jb21wbGV0ZSYmaS5uYXR1cmFsV2lkdGg+MCYmci53aWR0aD4wJiZyLmhlaWdodD4wJiYKICAgICAgICAgICAgICAgIHg+PTAmJng8aW5uZXJXaWR0aCYmeT49MCYmeTxpbm5lckhlaWdodCx4OngseTp5LHc6aW5uZXJXaWR0aH07CiAgICAgICAgICAgIH0pKCkpCiAgICAgICAgIiIiLnRyaW1JbmRlbnQoKSkpCiAgICAgICAgYXNzZXJ0VHJ1ZSgic291cmNlIGltYWdlIGlzIGRlY29kZWQgYW5kIGluc2lkZSB0aGUgdmlzaWJsZSBwYWdlOiAkcmVjdCIsIHJlY3Qub3B0Qm9vbGVhbigidmFsaWQiKSkKICAgICAgICB2YWwgcG9pbnQgPSBvbk1haW4gewogICAgICAgICAgICB2YWwgbG9jYXRpb24gPSBJbnRBcnJheSgyKQogICAgICAgICAgICB3ZWIuZ2V0TG9jYXRpb25PblNjcmVlbihsb2NhdGlvbikKICAgICAgICAgICAgdmFsIHNjYWxlID0gd2ViLndpZHRoIC8gcmVjdC5nZXREb3VibGUoInciKQogICAgICAgICAgICBQYWlyKChsb2NhdGlvblswXSArIHJlY3QuZ2V0RG91YmxlKCJ4IikgKiBzY2FsZSkudG9GbG9hdCgpLAogICAgICAgICAgICAgICAgKGxvY2F0aW9uWzFdICsgcmVjdC5nZXREb3VibGUoInkiKSAqIHNjYWxlKS50b0Zsb2F0KCkpCiAgICAgICAgfQogICAgICAgIHZhbCBzdGFydCA9IFN5c3RlbUNsb2NrLnVwdGltZU1pbGxpcygpCiAgICAgICAgbGlzdE9mKE1vdGlvbkV2ZW50LkFDVElPTl9ET1dOLCBNb3Rpb25FdmVudC5BQ1RJT05fVVApLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGFjdGlvbiAtPgogICAgICAgICAgICB2YWwgZXZlbnQgPSBNb3Rpb25FdmVudC5vYnRhaW4oc3RhcnQsIHN0YXJ0ICsgaW5kZXggKiA2MCwgYWN0aW9uLCBwb2ludC5maXJzdCwgcG9pbnQuc2Vjb25kLCAwKQogICAgICAgICAgICBpbnN0cnVtZW50YXRpb24uc2VuZFBvaW50ZXJTeW5jKGV2ZW50KQogICAgICAgICAgICBldmVudC5yZWN5Y2xlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYXdhaXRDb21tZW50KCk6IEJvdHRvbVdlYlZpZXdEaWFsb2cgPSBhd2FpdFZhbHVlKCJvcmlnaW5hbCBjbGljayBvcGVucyBwcm9kdWN0aW9uIGNvbW1lbnQiKSB7CiAgICAgICAgb25NYWluIHsgYWN0aXZpdHk/LnN1cHBvcnRGcmFnbWVudE1hbmFnZXI/LmZyYWdtZW50cz8uZmlsdGVySXNJbnN0YW5jZTxCb3R0b21XZWJWaWV3RGlhbG9nPigpPy5maXJzdE9yTnVsbCB7IGl0LnZpZXcgIT0gbnVsbCB9IH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB2ZXJpZnlIZWFydGJlYXRBbmRUdXJuKHdlYjogV2ViVmlldykgewogICAgICAgIGV2YWx1YXRlKHdlYiwgIiIiCiAgICAgICAgICAgIChmdW5jdGlvbigpewogICAgICAgICAgICAgIHZhciBwcm9iZT13aW5kb3cuX19zdGFiaWxpdHlQcm9iZT17ZnJhbWVzOjAsdGltZXJzOjB9OwogICAgICAgICAgICAgIHJlcXVlc3RBbmltYXRpb25GcmFtZShmdW5jdGlvbiBiZWF0KCl7aWYoKytwcm9iZS5mcmFtZXM8NClyZXF1ZXN0QW5pbWF0aW9uRnJhbWUoYmVhdCl9KTsKICAgICAgICAgICAgICBzZXRUaW1lb3V0KGZ1bmN0aW9uIHRpY2soKXtpZigrK3Byb2JlLnRpbWVyczw0KXNldFRpbWVvdXQodGljaywzMCl9LDMwKTsKICAgICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgfSkoKQogICAgICAgICIiIi50cmltSW5kZW50KCkpCiAgICAgICAgYXdhaXRDb25kaXRpb24oInJlYWRlciBhbmltYXRpb24gZnJhbWVzIGFuZCB0aW1lcnMgY29udGludWUgYWZ0ZXIgcG9vbGVkIGNvbW1lbnQgcmVsZWFzZSIpIHsKICAgICAgICAgICAgdmFsIHByb2JlID0gSlNPTk9iamVjdChldmFsdWF0ZSh3ZWIsICJKU09OLnN0cmluZ2lmeSh3aW5kb3cuX19zdGFiaWxpdHlQcm9iZSkiKSkKICAgICAgICAgICAgcHJvYmUub3B0SW50KCJmcmFtZXMiKSA+PSAzICYmIHByb2JlLm9wdEludCgidGltZXJzIikgPj0gMwogICAgICAgIH0KICAgICAgICAvLyBOb3JtYWwgcmVlbnRyeSBmaXJzdCByZXN0b3JlcyBpdHMgb3duIHN0b3JlZCBwb3NpdGlvbi4gTW92ZSBvbmx5IGFmdGVyCiAgICAgICAgLy8gaXQgaXMgdmlzaWJsZSBhbmQgcmVzcG9uc2l2ZSwgdG8gcHJlcGFyZSBhIGRldGVybWluaXN0aWMgdHVybiBhc3NlcnRpb24uCiAgICAgICAgbW92ZVRvRmlyc3RQYWdlKHdlYikKICAgICAgICB2YWwgbGF5ZXIgPSBvbk1haW4geyBmaW5kTGF5ZXIoYWN0aXZpdHkhIS53aW5kb3cuZGVjb3JWaWV3KSEhIH0KICAgICAgICBhc3NlcnRUcnVlKCJmaXh0dXJlIGhhcyBhIHNlY29uZCBwYWdlIiwgbWV0cmljcyh3ZWIpLm9wdEludCgicGFnZUNvdW50IikgPiAxKQogICAgICAgIG9uTWFpbiB7IGxheWVyLm5leHRQYWdlKGFuaW1hdGUgPSBmYWxzZSkgfQogICAgICAgIGF3YWl0Q29uZGl0aW9uKCJuZXcgcmVhZGVyIGNhbiB0dXJuIHBhZ2VzIikgewogICAgICAgICAgICBvbk1haW4geyBsYXllci5wb3NpdGlvbj8ucGFnZUluZGV4ID09IDEgfSAmJiBtZXRyaWNzKHdlYikub3B0SW50KCJwYWdlSW5kZXgiKSA9PSAxCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIG1vdmVUb0ZpcnN0UGFnZSh3ZWI6IFdlYlZpZXcpIHsKICAgICAgICBhd2FpdE5hdGl2ZVJlYWR5KHdlYikKICAgICAgICB2YWwgbGF5ZXIgPSBvbk1haW4geyBmaW5kTGF5ZXIoYWN0aXZpdHkhIS53aW5kb3cuZGVjb3JWaWV3KSEhIH0KICAgICAgICBvbk1haW4geyBpZiAobGF5ZXIucG9zaXRpb24/LnBhZ2VJbmRleCAhPSAwKSBsYXllci5zZXRQYWdlKDAsIGFuaW1hdGUgPSBmYWxzZSkgfQogICAgICAgIGF3YWl0Q29uZGl0aW9uKCJmaXJzdCBwYWdlIHByZXBhcmVkIHRocm91Z2ggdGhlIG5hdGl2ZSByZWFkZXIiKSB7CiAgICAgICAgICAgIG9uTWFpbiB7IGxheWVyLnBvc2l0aW9uPy5wYWdlSW5kZXggPT0gMCB9ICYmIG1ldHJpY3Mod2ViKS5vcHRJbnQoInBhZ2VJbmRleCIpID09IDAKICAgICAgICB9CiAgICAgICAgYXdhaXROYXRpdmVSZWFkeSh3ZWIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYXdhaXROYXRpdmVSZWFkeSh3ZWI6IFdlYlZpZXcpIHsKICAgICAgICBhd2FpdENvbmRpdGlvbigicHJvZHVjdGlvbiByZWFkZXIgYWNjZXB0cyBjdXJyZW50LXBhZ2UgYWN0aW9ucyIpIHsKICAgICAgICAgICAgb25NYWluIHsKICAgICAgICAgICAgICAgIHZhbCBvcGVuZWQgPSBhY3Rpdml0eSA/OiByZXR1cm5Ab25NYWluIGZhbHNlCiAgICAgICAgICAgICAgICB2YWwgbGF5ZXIgPSBmaW5kTGF5ZXIob3BlbmVkLndpbmRvdy5kZWNvclZpZXcpID86IHJldHVybkBvbk1haW4gZmFsc2UKICAgICAgICAgICAgICAgIGlmIChvcGVuZWQuaXNGaW5pc2hpbmcgfHwgb3BlbmVkLmlzRGVzdHJveWVkIHx8ICFvcGVuZWQuaGFzV2luZG93Rm9jdXMoKSB8fAogICAgICAgICAgICAgICAgICAgIHJlYWRGaWVsZChsYXllciwgImN1cnJlbnRXZWJWaWV3IikgIT09IHdlYiB8fAogICAgICAgICAgICAgICAgICAgIHJlYWRGaWVsZChvcGVuZWQsICJlcHViQ29yZUxvYWRpbmciKSA9PSB0cnVlIHx8CiAgICAgICAgICAgICAgICAgICAgcmVhZEZpZWxkKG9wZW5lZCwgImVwdWJDb3JlQm91bmRhcnlUcmFuc2l0aW9uIikgPT0gdHJ1ZSkgcmV0dXJuQG9uTWFpbiBmYWxzZQogICAgICAgICAgICAgICAgdmFsIHJlYWR5ID0gbGF5ZXIuamF2YUNsYXNzLmdldERlY2xhcmVkTWV0aG9kKCJzb3VyY2VJbWFnZVZpZXdSZWFkeSIsIHdlYi5qYXZhQ2xhc3MpCiAgICAgICAgICAgICAgICAgICAgLmFwcGx5IHsgaXNBY2Nlc3NpYmxlID0gdHJ1ZSB9CiAgICAgICAgICAgICAgICByZWFkeS5pbnZva2UobGF5ZXIsIHdlYikgPT0gdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFzc2VydEdsb2JhbENvbW1lbnQoZGlhbG9nOiBCb3R0b21XZWJWaWV3RGlhbG9nKTogUG9vbGVkV2ViVmlldyA9IG9uTWFpbiB7CiAgICAgICAgYXNzZXJ0TnVsbCgicmF3IGNsaWNrIG11c3Qgbm90IHVzZSB0aGUgcGNsaWNrIHNlc3Npb24iLCByZWFkRmllbGQoZGlhbG9nLCAid2ViVmlld1Nlc3Npb24iKSkKICAgICAgICB2YWwgbGVhc2UgPSByZWFkRmllbGQoZGlhbG9nLCAicG9vbGVkV2ViVmlldyIpIGFzIFBvb2xlZFdlYlZpZXcKICAgICAgICBhc3NlcnRFcXVhbHMoV2ViVmlld1Bvb2wuU2NvcGUuR0xPQkFMLCBsZWFzZS5zY29wZSkKICAgICAgICBsZWFzZQogICAgfQoKICAgIHByaXZhdGUgZnVuIGF3YWl0UG9vbFJlc2V0KGxlYXNlOiBQb29sZWRXZWJWaWV3KSB7CiAgICAgICAgYXdhaXRDb25kaXRpb24oImFjdHVhbCBHTE9CQUwgYWJvdXQ6YmxhbmsgcmVzZXQgY29tcGxldGVkIikgeyBvbk1haW4geyBsZWFzZS5pc0Rlc3Ryb3llZCB8fCAhbGVhc2UuaXNJblVzZSB9IH0KICAgICAgICBhc3NlcnRGYWxzZSgiZml4dHVyZSBtdXN0IGV4ZXJjaXNlIHJlc2V0IGNvbXBsZXRpb24sIG5vdCB0aGUgZnVsbC1wb29sIGRlc3Ryb3kgc2hvcnRjdXQiLCBsZWFzZS5pc0Rlc3Ryb3llZCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXNldFRlc3RUaW1lcnMoKSA9IG9uTWFpbiB7CiAgICAgICAgLy8gUHJlY29uZGl0aW9uL2NsZWFudXAgb25seS4gTmV2ZXIgY2FsbGVkIGJldHdlZW4gYSBjb21tZW50IGFuZCByZWVudHJ5LgogICAgICAgIHZhbCB3ZWIgPSBXZWJWaWV3KEFwcGxpY2F0aW9uUHJvdmlkZXIuZ2V0QXBwbGljYXRpb25Db250ZXh0KCkpCiAgICAgICAgd2ViLnJlc3VtZVRpbWVycygpCiAgICAgICAgd2ViLmRlc3Ryb3koKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNsb3NlUmVhZGVyKCkgewogICAgICAgIHZhbCBvcGVuZWQgPSBhY3Rpdml0eSA/OiByZXR1cm4KICAgICAgICBvbk1haW4geyBvcGVuZWQuZmluaXNoKCkgfQogICAgICAgIGF3YWl0Q29uZGl0aW9uKCJyZWFkZXIgQWN0aXZpdHkgZGVzdHJveWVkIikgeyBvcGVuZWQuaXNEZXN0cm95ZWQgfQogICAgICAgIGFjdGl2aXR5ID0gbnVsbAogICAgfQoKICAgIHByaXZhdGUgZnVuIG1ldHJpY3Mod2ViOiBXZWJWaWV3KTogSlNPTk9iamVjdCA9IEpTT05PYmplY3QoZXZhbHVhdGUod2ViLAogICAgICAgICJKU09OLnN0cmluZ2lmeSh3aW5kb3cuX19sZWdhZG9FcHViP3dpbmRvdy5fX2xlZ2Fkb0VwdWIubWV0cmljcyh0cnVlKTp7fSkiKSkKCiAgICBwcml2YXRlIGZ1biBldmFsdWF0ZSh3ZWI6IFdlYlZpZXcsIHNjcmlwdDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgZG9uZSA9IENvdW50RG93bkxhdGNoKDEpCiAgICAgICAgdmFyIHJlc3VsdCA9ICJudWxsIgogICAgICAgIG9uTWFpbiB7IHdlYi5ldmFsdWF0ZUphdmFzY3JpcHQoc2NyaXB0KSB7IHJlc3VsdCA9IGl0ID86ICJudWxsIjsgZG9uZS5jb3VudERvd24oKSB9IH0KICAgICAgICBhc3NlcnRUcnVlKCJKYXZhU2NyaXB0IGNhbGxiYWNrIGFycml2ZWQiLCBkb25lLmF3YWl0KDE1LCBUaW1lVW5pdC5TRUNPTkRTKSkKICAgICAgICByZXR1cm4gSlNPTkFycmF5KCJbJHJlc3VsdF0iKS5vcHRTdHJpbmcoMCwgIm51bGwiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIDxUPiBvbk1haW4oYmxvY2s6ICgpIC0+IFQpOiBUIHsKICAgICAgICB2YXIgdmFsdWU6IFQ/ID0gbnVsbAogICAgICAgIGluc3RydW1lbnRhdGlvbi5ydW5Pbk1haW5TeW5jIHsgdmFsdWUgPSBibG9jaygpIH0KICAgICAgICBAU3VwcHJlc3MoIlVOQ0hFQ0tFRF9DQVNUIikKICAgICAgICByZXR1cm4gdmFsdWUgYXMgVAogICAgfQoKICAgIHByaXZhdGUgZnVuIDxUIDogQW55PiBhd2FpdFZhbHVlKGxhYmVsOiBTdHJpbmcsIGJsb2NrOiAoKSAtPiBUPyk6IFQgewogICAgICAgIHZhbCBkZWFkbGluZSA9IFN5c3RlbUNsb2NrLnVwdGltZU1pbGxpcygpICsgNjBfMDAwCiAgICAgICAgZG8gewogICAgICAgICAgICBibG9jaygpPy5sZXQgeyByZXR1cm4gaXQgfQogICAgICAgICAgICBTeXN0ZW1DbG9jay5zbGVlcCgxMDApCiAgICAgICAgfSB3aGlsZSAoU3lzdGVtQ2xvY2sudXB0aW1lTWlsbGlzKCkgPCBkZWFkbGluZSkKICAgICAgICB0aHJvdyBBc3NlcnRpb25FcnJvcigiVGltZWQgb3V0OiAkbGFiZWwiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGF3YWl0Q29uZGl0aW9uKGxhYmVsOiBTdHJpbmcsIGJsb2NrOiAoKSAtPiBCb29sZWFuKSB7CiAgICAgICAgYXdhaXRWYWx1ZShsYWJlbCkgeyB0cnVlLnRha2VJZiB7IGJsb2NrKCkgfSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmluZExheWVyKHZpZXc6IFZpZXcpOiBFcHViRGlyZWN0V2ViTGF5ZXI/IHsKICAgICAgICBpZiAodmlldyBpcyBFcHViRGlyZWN0V2ViTGF5ZXIpIHJldHVybiB2aWV3CiAgICAgICAgaWYgKHZpZXcgaXMgVmlld0dyb3VwKSBmb3IgKGluZGV4IGluIDAgdW50aWwgdmlldy5jaGlsZENvdW50KSBmaW5kTGF5ZXIodmlldy5nZXRDaGlsZEF0KGluZGV4KSk/LmxldCB7IHJldHVybiBpdCB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biBmaW5kV2ViVmlld3ModmlldzogVmlldyk6IExpc3Q8V2ViVmlldz4gPSBidWlsZExpc3QgewogICAgICAgIGlmICh2aWV3IGlzIFdlYlZpZXcpIGFkZCh2aWV3KQogICAgICAgIGlmICh2aWV3IGlzIFZpZXdHcm91cCkgZm9yIChpbmRleCBpbiAwIHVudGlsIHZpZXcuY2hpbGRDb3VudCkgYWRkQWxsKGZpbmRXZWJWaWV3cyh2aWV3LmdldENoaWxkQXQoaW5kZXgpKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkRmllbGQob3duZXI6IEFueSwgbmFtZTogU3RyaW5nKTogQW55PyA9IG93bmVyLmphdmFDbGFzcy5nZXREZWNsYXJlZEZpZWxkKG5hbWUpCiAgICAgICAgLmFwcGx5IHsgaXNBY2Nlc3NpYmxlID0gdHJ1ZSB9LmdldChvd25lcikKCiAgICBwcml2YXRlIGNsYXNzIFNsb3dDb21tZW50U2VydmVyIDogQ2xvc2VhYmxlIHsKICAgICAgICBwcml2YXRlIHZhbCBzZXJ2ZXIgPSBTZXJ2ZXJTb2NrZXQoMCwgMSwgSW5ldEFkZHJlc3MuZ2V0QnlOYW1lKCIxMjcuMC4wLjEiKSkKICAgICAgICBwcml2YXRlIHZhbCByZXNwb25zZVJlYWR5ID0gQ291bnREb3duTGF0Y2goMSkKICAgICAgICB2YWwgc3RhcnRlZCA9IENvdW50RG93bkxhdGNoKDEpCiAgICAgICAgdmFsIGZpbmlzaGVkID0gQ291bnREb3duTGF0Y2goMSkKICAgICAgICB2YWwgdXJsID0gImh0dHA6Ly8xMjcuMC4wLjE6JHtzZXJ2ZXIubG9jYWxQb3J0fS9wZW5kaW5nLWNvbW1lbnQiCiAgICAgICAgcHJpdmF0ZSB2YWwgd29ya2VyID0gdGhyZWFkKG5hbWUgPSAicGVuZGluZy1yZWFkZXItY29tbWVudCIsIGlzRGFlbW9uID0gdHJ1ZSkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgc2VydmVyLmFjY2VwdCgpLnVzZSB7IHNvY2tldCAtPgogICAgICAgICAgICAgICAgICAgIHNvY2tldC5zb1RpbWVvdXQgPSAyMF8wMDAKICAgICAgICAgICAgICAgICAgICB2YWwgcmVhZGVyID0gc29ja2V0LmdldElucHV0U3RyZWFtKCkuYnVmZmVyZWRSZWFkZXIoQ2hhcnNldHMuVVNfQVNDSUkpCiAgICAgICAgICAgICAgICAgICAgd2hpbGUgKHJlYWRlci5yZWFkTGluZSgpPy5pc05vdEVtcHR5KCkgPT0gdHJ1ZSkgeyAvKiBSZXF1ZXN0IGhlYWRlcnMuICovIH0KICAgICAgICAgICAgICAgICAgICBzdGFydGVkLmNvdW50RG93bigpCiAgICAgICAgICAgICAgICAgICAgLy8gVGhlIHRlc3QncyB1c2UgYmxvY2sgYWx3YXlzIHJlbGVhc2VzIHRoaXMgbGF0Y2ggZHVyaW5nIGNsZWFudXAuCiAgICAgICAgICAgICAgICAgICAgLy8gTmV2ZXIgZGVsaXZlciBhIHJlc3BvbnNlIGp1c3QgYmVjYXVzZSBhIHRpbWVvdXQgZWxhcHNlZC4KICAgICAgICAgICAgICAgICAgICByZXNwb25zZVJlYWR5LmF3YWl0KCkKICAgICAgICAgICAgICAgICAgICB2YWwgYm9keSA9ICI8aHRtbD48Ym9keT5MQVRFX1NUQUJJTElUWV9DT01NRU5UPC9ib2R5PjwvaHRtbD4iLnRvQnl0ZUFycmF5KCkKICAgICAgICAgICAgICAgICAgICB2YWwgaGVhZGVycyA9ICJIVFRQLzEuMSAyMDAgT0tcclxuQ29udGVudC1UeXBlOiB0ZXh0L2h0bWw7IGNoYXJzZXQ9dXRmLThcclxuIiArCiAgICAgICAgICAgICAgICAgICAgICAgICJDb250ZW50LUxlbmd0aDogJHtib2R5LnNpemV9XHJcbkNvbm5lY3Rpb246IGNsb3NlXHJcblxyXG4iCiAgICAgICAgICAgICAgICAgICAgc29ja2V0LmdldE91dHB1dFN0cmVhbSgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgd3JpdGUoaGVhZGVycy50b0J5dGVBcnJheShDaGFyc2V0cy5VU19BU0NJSSkpCiAgICAgICAgICAgICAgICAgICAgICAgIHdyaXRlKGJvZHkpCiAgICAgICAgICAgICAgICAgICAgICAgIGZsdXNoKCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gY2F0Y2ggKF86IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAvLyBUaGUgZml4ZWQgdmlldyBsaWZlY3ljbGUgY2FuY2VscyBpdHMgb3V0c3RhbmRpbmcgSFRUUCByZXF1ZXN0LgogICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgZmluaXNoZWQuY291bnREb3duKCkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgZnVuIHJlc3BvbmQoKSA9IHJlc3BvbnNlUmVhZHkuY291bnREb3duKCkKCiAgICAgICAgb3ZlcnJpZGUgZnVuIGNsb3NlKCkgewogICAgICAgICAgICByZXNwb25zZVJlYWR5LmNvdW50RG93bigpCiAgICAgICAgICAgIHNlcnZlci5jbG9zZSgpCiAgICAgICAgICAgIHdvcmtlci5qb2luKDFfMDAwKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import android.content.Context
+import android.content.Intent
+import android.graphics.Bitmap
+import android.graphics.Color
+import android.os.Process
+import android.os.SystemClock
+import android.util.Base64
+import android.util.Log
+import android.view.MotionEvent
+import android.view.View
+import android.view.ViewGroup
+import android.webkit.WebView
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import io.legado.app.constant.PreferKey
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.data.entities.BookSource
+import io.legado.app.help.book.BookHelp
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.TextReadEnginePolicy
+import io.legado.app.help.webView.PooledWebView
+import io.legado.app.help.webView.WebViewPool
+import io.legado.app.model.ReadBook
+import io.legado.app.ui.book.read.ReadBookActivity
+import io.legado.app.ui.widget.dialog.BottomWebViewDialog
+import io.legado.app.utils.putPrefString
+import org.json.JSONArray
+import org.json.JSONObject
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import java.io.ByteArrayOutputStream
+import java.io.Closeable
+import java.io.IOException
+import java.net.InetAddress
+import java.net.ServerSocket
+import java.util.concurrent.CountDownLatch
+import java.util.concurrent.TimeUnit
+import kotlin.concurrent.thread
+
+/** Uses the production book, source script, image click, dialog and Activity lifecycles. */
+@RunWith(AndroidJUnit4::class)
+class TextReaderCommentReentryTest {
+    private val instrumentation = InstrumentationRegistry.getInstrumentation()
+    private var activity: ReadBookActivity? = null
+    private var savedEngine = TextReadEnginePolicy.NATIVE
+    private var savedClickWay: String? = null
+    private val processId = Process.myPid()
+    private val fixtureId = SystemClock.uptimeMillis()
+    private val source = BookSource(
+        bookSourceUrl = "https://stability-$fixtureId.invalid",
+        bookSourceName = "Reader stability fixture",
+        enabledExplore = false
+    )
+    private val books = listOf("A", "B").map { label ->
+        Book(
+            bookUrl = "${source.bookSourceUrl}/$label",
+            tocUrl = "${source.bookSourceUrl}/$label/toc",
+            origin = source.bookSourceUrl,
+            originName = source.bookSourceName,
+            name = "Stability $label $fixtureId",
+            author = "instrumentation",
+            totalChapterNum = 3,
+            canUpdate = false
+        )
+    }
+    private val chapters = books.flatMap { book ->
+        (0..2).map { index ->
+            BookChapter(
+                url = "${book.bookUrl}/$index", title = "Chapter $index",
+                baseUrl = source.bookSourceUrl, bookUrl = book.bookUrl, index = index
+            )
+        }
+    }
+
+    @Before
+    fun prepareBooks() {
+        savedEngine = AppConfig.textReadEngine
+        savedClickWay = AppConfig.clickImgWay
+        AppConfig.textReadEngine = TextReadEnginePolicy.EPUB
+        ApplicationProvider.getApplicationContext<Context>().putPrefString(PreferKey.clickImgWay, "0")
+        resetTestTimers()
+        appDb.bookSourceDao.insert(source)
+        appDb.bookDao.insert(*books.toTypedArray())
+        appDb.bookChapterDao.insert(*chapters.toTypedArray())
+        val bitmap = Bitmap.createBitmap(32, 32, Bitmap.Config.ARGB_8888).apply { eraseColor(Color.BLUE) }
+        val png = ByteArrayOutputStream().also { bitmap.compress(Bitmap.CompressFormat.PNG, 100, it) }.toByteArray()
+        bitmap.recycle()
+        val image = "data:image/png;base64," + Base64.encodeToString(png, Base64.NO_WRAP)
+        chapters.forEach { chapter ->
+            val book = books.first { it.bookUrl == chapter.bookUrl }
+            val prefix = if (book === books[0]) {
+                "<img src=\"$image\" style=\"text\" click=\"java.showBrowser('${source.bookSourceUrl}/comment','STABILITY_COMMENT')\">\n"
+            } else ""
+            BookHelp.saveText(book, chapter, prefix + (1..120).joinToString("\n") {
+                "STABILITY_BODY ${book.name.take(11)} chapter ${chapter.index} line $it. 正文重入测试。"
+            })
+        }
+    }
+
+    @After
+    fun cleanup() {
+        try {
+            closeReader()
+        } finally {
+            AppConfig.textReadEngine = savedEngine
+            ApplicationProvider.getApplicationContext<Context>().putPrefString(PreferKey.clickImgWay, savedClickWay)
+            chapters.forEach { chapter ->
+                BookHelp.delContent(books.first { it.bookUrl == chapter.bookUrl }, chapter)
+            }
+            appDb.bookDao.delete(*books.toTypedArray())
+            appDb.bookSourceDao.delete(source)
+            resetTestTimers()
+        }
+    }
+
+    @Test
+    fun originalImageClickCommentThenSameProcessReaderReentryAndOtherBook() {
+        // Explicit argument permits a short fixture smoke run before the full 30-round gate.
+        val rounds = InstrumentationRegistry.getArguments().getString("stabilityReentryRounds")
+            ?.toIntOrNull()?.coerceIn(1, 30) ?: 30
+        openReader(books[0])
+        closeReader()
+        repeat(rounds) { round ->
+            val first = openReader(books[0])
+            tapSourceImage(first)
+            val dialog = awaitComment()
+            val returnedLease = assertGlobalComment(dialog)
+            val commentView = awaitValue("comment WebView") { onMain { findWebViews(dialog.requireView()).firstOrNull() } }
+            awaitCondition("comment HTML") { evaluate(commentView, "document.body.textContent").contains("STABILITY_COMMENT") }
+            onMain { dialog.dismiss() }
+            awaitCondition("comment view released") { onMain { dialog.view == null } }
+            closeReader()
+            // Deliberately keep the process alive: restarting would mask a global timer leak.
+            val reentered = openReader(books[0])
+            awaitPoolReset(returnedLease)
+            verifyHeartbeatAndTurn(reentered)
+            closeReader()
+            if (round % 5 == 0 || round == rounds - 1) {
+                verifyHeartbeatAndTurn(openReader(books[1]))
+                closeReader()
+            }
+            Log.i("TextReaderStability", "comment/reentry completed round=${round + 1}/$rounds")
+        }
+        verifyHeartbeatAndTurn(openReader(books[0]))
+    }
+
+    @Test
+    fun closingLoadingOriginalCommentThenImmediatelyReenteringIgnoresLateResponse() {
+        SlowCommentServer().use { server ->
+            val chapter = chapters.first { it.bookUrl == books[0].bookUrl && it.index == 0 }
+            val content = BookHelp.getContent(books[0], chapter) ?: error("missing fixture content")
+            val immediateClick = "java.showBrowser('${source.bookSourceUrl}/comment','STABILITY_COMMENT')"
+            assertTrue("fixture contains the original source click", content.contains(immediateClick))
+            BookHelp.saveText(books[0], chapter, content.replace(immediateClick, "java.showBrowser('${server.url}')"))
+
+            val first = openReader(books[0])
+            tapSourceImage(first)
+            val dialog = awaitComment()
+            val returnedLease = assertGlobalComment(dialog)
+            assertTrue("source comment is still waiting for its response", server.started.await(20, TimeUnit.SECONDS))
+            val exiting = activity!!
+            onMain {
+                dialog.dismiss()
+                exiting.finish()
+            }
+            awaitCondition("reader closed while comment request was pending") { exiting.isDestroyed }
+            activity = null
+
+            // Start the next reader before waiting for the old asynchronous pool reset.
+            val reentered = openReader(books[0])
+            awaitPoolReset(returnedLease)
+            verifyHeartbeatAndTurn(reentered)
+            assertEquals("the old response stayed withheld until the reader reentered", 1L, server.finished.count)
+            server.respond()
+            assertTrue("late server response finished", server.finished.await(15, TimeUnit.SECONDS))
+            verifyHeartbeatAndTurn(reentered)
+            onMain {
+                assertEquals("closed comment stays reset after its late response", WebViewPool.BLANK_HTML, returnedLease.realWebView.url)
+                assertTrue("the old comment was not reopened", activity!!.supportFragmentManager.fragments
+                    .filterIsInstance<BottomWebViewDialog>().none { it.view != null })
+            }
+            closeReader()
+            verifyHeartbeatAndTurn(openReader(books[1]))
+            closeReader()
+            verifyHeartbeatAndTurn(openReader(books[0]))
+        }
+    }
+
+    private fun openReader(book: Book): WebView {
+        val intent = Intent(ApplicationProvider.getApplicationContext(), ReadBookActivity::class.java)
+            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            .putExtra("bookUrl", book.bookUrl).putExtra("inBookshelf", true)
+        @Suppress("DEPRECATION")
+        val opened = instrumentation.startActivitySync(intent) as ReadBookActivity
+        activity = opened
+        val web = awaitValue("production reader ready for ${book.name}") {
+            val layer = onMain { findLayer(opened.window.decorView) } ?: return@awaitValue null
+            onMain {
+                if (!layer.hasVisibleDocument || layer.position?.chapterIndex != 0) null
+                else readField(layer, "currentWebView") as? WebView
+            }?.takeIf { evaluate(it, "document.body.textContent").contains("STABILITY_BODY") }
+        }
+        awaitCondition("reader layout settled") {
+            val metrics = metrics(web)
+            metrics.optBoolean("ready") && !metrics.optBoolean("layoutPending") &&
+                metrics.has("sourceImagesPending") && metrics.optInt("sourceImagesPending") == 0
+        }
+        awaitNativeReady(web)
+        assertEquals("reader remained in the same process", processId, Process.myPid())
+        assertEquals(book.bookUrl, ReadBook.book?.bookUrl)
+        assertTrue(onMain { web.isShown && web.alpha == 1f })
+        return web
+    }
+
+    private fun tapSourceImage(web: WebView) {
+        moveToFirstPage(web)
+        val rect = JSONObject(evaluate(web, """
+            JSON.stringify((function(){
+              var i=document.querySelector('a[data-legado-image-action] img[data-legado-image-id]');
+              if(!i)return {valid:false};
+              var r=i.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;
+              return {valid:i.complete&&i.naturalWidth>0&&r.width>0&&r.height>0&&
+                x>=0&&x<innerWidth&&y>=0&&y<innerHeight,x:x,y:y,w:innerWidth};
+            })())
+        """.trimIndent()))
+        assertTrue("source image is decoded and inside the visible page: $rect", rect.optBoolean("valid"))
+        val point = onMain {
+            val location = IntArray(2)
+            web.getLocationOnScreen(location)
+            val scale = web.width / rect.getDouble("w")
+            Pair((location[0] + rect.getDouble("x") * scale).toFloat(),
+                (location[1] + rect.getDouble("y") * scale).toFloat())
+        }
+        val start = SystemClock.uptimeMillis()
+        listOf(MotionEvent.ACTION_DOWN, MotionEvent.ACTION_UP).forEachIndexed { index, action ->
+            val event = MotionEvent.obtain(start, start + index * 60, action, point.first, point.second, 0)
+            instrumentation.sendPointerSync(event)
+            event.recycle()
+        }
+    }
+
+    private fun awaitComment(): BottomWebViewDialog = awaitValue("original click opens production comment") {
+        onMain { activity?.supportFragmentManager?.fragments?.filterIsInstance<BottomWebViewDialog>()?.firstOrNull { it.view != null } }
+    }
+
+    private fun verifyHeartbeatAndTurn(web: WebView) {
+        evaluate(web, """
+            (function(){
+              var probe=window.__stabilityProbe={frames:0,timers:0};
+              requestAnimationFrame(function beat(){if(++probe.frames<4)requestAnimationFrame(beat)});
+              setTimeout(function tick(){if(++probe.timers<4)setTimeout(tick,30)},30);
+              return true;
+            })()
+        """.trimIndent())
+        awaitCondition("reader animation frames and timers continue after pooled comment release") {
+            val probe = JSONObject(evaluate(web, "JSON.stringify(window.__stabilityProbe)"))
+            probe.optInt("frames") >= 3 && probe.optInt("timers") >= 3
+        }
+        // Normal reentry first restores its own stored position. Move only after
+        // it is visible and responsive, to prepare a deterministic turn assertion.
+        moveToFirstPage(web)
+        val layer = onMain { findLayer(activity!!.window.decorView)!! }
+        assertTrue("fixture has a second page", metrics(web).optInt("pageCount") > 1)
+        onMain { layer.nextPage(animate = false) }
+        awaitCondition("new reader can turn pages") {
+            onMain { layer.position?.pageIndex == 1 } && metrics(web).optInt("pageIndex") == 1
+        }
+    }
+
+    private fun moveToFirstPage(web: WebView) {
+        awaitNativeReady(web)
+        val layer = onMain { findLayer(activity!!.window.decorView)!! }
+        onMain { if (layer.position?.pageIndex != 0) layer.setPage(0, animate = false) }
+        awaitCondition("first page prepared through the native reader") {
+            onMain { layer.position?.pageIndex == 0 } && metrics(web).optInt("pageIndex") == 0
+        }
+        awaitNativeReady(web)
+    }
+
+    private fun awaitNativeReady(web: WebView) {
+        awaitCondition("production reader accepts current-page actions") {
+            onMain {
+                val opened = activity ?: return@onMain false
+                val layer = findLayer(opened.window.decorView) ?: return@onMain false
+                if (opened.isFinishing || opened.isDestroyed || !opened.hasWindowFocus() ||
+                    readField(layer, "currentWebView") !== web ||
+                    readField(opened, "epubCoreLoading") == true ||
+                    readField(opened, "epubCoreBoundaryTransition") == true) return@onMain false
+                val ready = layer.javaClass.getDeclaredMethod("sourceImageViewReady", web.javaClass)
+                    .apply { isAccessible = true }
+                ready.invoke(layer, web) == true
+            }
+        }
+    }
+
+    private fun assertGlobalComment(dialog: BottomWebViewDialog): PooledWebView = onMain {
+        assertNull("raw click must not use the pclick session", readField(dialog, "webViewSession"))
+        val lease = readField(dialog, "pooledWebView") as PooledWebView
+        assertEquals(WebViewPool.Scope.GLOBAL, lease.scope)
+        lease
+    }
+
+    private fun awaitPoolReset(lease: PooledWebView) {
+        awaitCondition("actual GLOBAL about:blank reset completed") { onMain { lease.isDestroyed || !lease.isInUse } }
+        assertFalse("fixture must exercise reset completion, not the full-pool destroy shortcut", lease.isDestroyed)
+    }
+
+    private fun resetTestTimers() = onMain {
+        // Precondition/cleanup only. Never called between a comment and reentry.
+        val web = WebView(ApplicationProvider.getApplicationContext())
+        web.resumeTimers()
+        web.destroy()
+    }
+
+    private fun closeReader() {
+        val opened = activity ?: return
+        onMain { opened.finish() }
+        awaitCondition("reader Activity destroyed") { opened.isDestroyed }
+        activity = null
+    }
+
+    private fun metrics(web: WebView): JSONObject = JSONObject(evaluate(web,
+        "JSON.stringify(window.__legadoEpub?window.__legadoEpub.metrics(true):{})"))
+
+    private fun evaluate(web: WebView, script: String): String {
+        val done = CountDownLatch(1)
+        var result = "null"
+        onMain { web.evaluateJavascript(script) { result = it ?: "null"; done.countDown() } }
+        assertTrue("JavaScript callback arrived", done.await(15, TimeUnit.SECONDS))
+        return JSONArray("[$result]").optString(0, "null")
+    }
+
+    private fun <T> onMain(block: () -> T): T {
+        var value: T? = null
+        instrumentation.runOnMainSync { value = block() }
+        @Suppress("UNCHECKED_CAST")
+        return value as T
+    }
+
+    private fun <T : Any> awaitValue(label: String, block: () -> T?): T {
+        val deadline = SystemClock.uptimeMillis() + 60_000
+        do {
+            block()?.let { return it }
+            SystemClock.sleep(100)
+        } while (SystemClock.uptimeMillis() < deadline)
+        throw AssertionError("Timed out: $label")
+    }
+
+    private fun awaitCondition(label: String, block: () -> Boolean) {
+        awaitValue(label) { true.takeIf { block() } }
+    }
+
+    private fun findLayer(view: View): EpubDirectWebLayer? {
+        if (view is EpubDirectWebLayer) return view
+        if (view is ViewGroup) for (index in 0 until view.childCount) findLayer(view.getChildAt(index))?.let { return it }
+        return null
+    }
+
+    private fun findWebViews(view: View): List<WebView> = buildList {
+        if (view is WebView) add(view)
+        if (view is ViewGroup) for (index in 0 until view.childCount) addAll(findWebViews(view.getChildAt(index)))
+    }
+
+    private fun readField(owner: Any, name: String): Any? = owner.javaClass.getDeclaredField(name)
+        .apply { isAccessible = true }.get(owner)
+
+    private class SlowCommentServer : Closeable {
+        private val server = ServerSocket(0, 1, InetAddress.getByName("127.0.0.1"))
+        private val responseReady = CountDownLatch(1)
+        val started = CountDownLatch(1)
+        val finished = CountDownLatch(1)
+        val url = "http://127.0.0.1:${server.localPort}/pending-comment"
+        private val worker = thread(name = "pending-reader-comment", isDaemon = true) {
+            try {
+                server.accept().use { socket ->
+                    socket.soTimeout = 20_000
+                    val reader = socket.getInputStream().bufferedReader(Charsets.US_ASCII)
+                    while (reader.readLine()?.isNotEmpty() == true) { /* Request headers. */ }
+                    started.countDown()
+                    // The test's use block always releases this latch during cleanup.
+                    // Never deliver a response just because a timeout elapsed.
+                    responseReady.await()
+                    val body = "<html><body>LATE_STABILITY_COMMENT</body></html>".toByteArray()
+                    val headers = "HTTP/1.1 200 OK\r\nContent-Type: text/html; charset=utf-8\r\n" +
+                        "Content-Length: ${body.size}\r\nConnection: close\r\n\r\n"
+                    socket.getOutputStream().apply {
+                        write(headers.toByteArray(Charsets.US_ASCII))
+                        write(body)
+                        flush()
+                    }
+                }
+            } catch (_: IOException) {
+                // The fixed view lifecycle cancels its outstanding HTTP request.
+            } finally {
+                finished.countDown()
+            }
+        }
+
+        fun respond() = responseReady.countDown()
+
+        override fun close() {
+            responseReady.countDown()
+            server.close()
+            worker.join(1_000)
+        }
+    }
+}

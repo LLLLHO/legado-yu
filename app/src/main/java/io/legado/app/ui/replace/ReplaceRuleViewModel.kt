@@ -1,1 +1,135 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJlcGxhY2UKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgYW5kcm9pZC50ZXh0LlRleHRVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJlcGxhY2VSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNwbGl0Tm90QmxhbmsKCi8qKgogKiDmm7/mjaLop4TliJnmlbDmja7kv67mlLkKICog5L+u5pS55pWw5o2u6KaBY29weSznm7TmjqXkv67mlLnkvJrlr7zoh7TnlYzpnaLkuI3liLfmlrAKICovCmNsYXNzIFJlcGxhY2VSdWxlVmlld01vZGVsKGFwcGxpY2F0aW9uOiBBcHBsaWNhdGlvbikgOiBCYXNlVmlld01vZGVsKGFwcGxpY2F0aW9uKSB7CgogICAgZnVuIHVwZGF0ZSh2YXJhcmcgcnVsZTogUmVwbGFjZVJ1bGUpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgYXBwRGIucmVwbGFjZVJ1bGVEYW8udXBkYXRlKCpydWxlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGVsZXRlKHJ1bGU6IFJlcGxhY2VSdWxlKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGFwcERiLnJlcGxhY2VSdWxlRGFvLmRlbGV0ZShydWxlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gdG9Ub3AocnVsZTogUmVwbGFjZVJ1bGUpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgcnVsZS5vcmRlciA9IGFwcERiLnJlcGxhY2VSdWxlRGFvLm1pbk9yZGVyIC0gMQogICAgICAgICAgICBhcHBEYi5yZXBsYWNlUnVsZURhby51cGRhdGUocnVsZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHRvcFNlbGVjdChydWxlczogTGlzdDxSZXBsYWNlUnVsZT4pIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFyIG1pbk9yZGVyID0gYXBwRGIucmVwbGFjZVJ1bGVEYW8ubWluT3JkZXIgLSBydWxlcy5zaXplCiAgICAgICAgICAgIHJ1bGVzLmZvckVhY2ggewogICAgICAgICAgICAgICAgaXQub3JkZXIgPSArK21pbk9yZGVyCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXBwRGIucmVwbGFjZVJ1bGVEYW8udXBkYXRlKCpydWxlcy50b1R5cGVkQXJyYXkoKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHRvQm90dG9tKHJ1bGU6IFJlcGxhY2VSdWxlKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHJ1bGUub3JkZXIgPSBhcHBEYi5yZXBsYWNlUnVsZURhby5tYXhPcmRlciArIDEKICAgICAgICAgICAgYXBwRGIucmVwbGFjZVJ1bGVEYW8udXBkYXRlKHJ1bGUpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBib3R0b21TZWxlY3QocnVsZXM6IExpc3Q8UmVwbGFjZVJ1bGU+KSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhciBtYXhPcmRlciA9IGFwcERiLnJlcGxhY2VSdWxlRGFvLm1heE9yZGVyCiAgICAgICAgICAgIHJ1bGVzLmZvckVhY2ggewogICAgICAgICAgICAgICAgaXQub3JkZXIgPSBtYXhPcmRlcisrCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXBwRGIucmVwbGFjZVJ1bGVEYW8udXBkYXRlKCpydWxlcy50b1R5cGVkQXJyYXkoKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwT3JkZXIocnVsZXM6IExpc3Q8UmVwbGFjZVJ1bGU+KSB7CiAgICAgICAgaWYgKHJ1bGVzLmlzRW1wdHkoKSkgcmV0dXJuCiAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBydWxlcy5tYXBJbmRleGVkIHsgaW5kZXgsIHJ1bGUgLT4KICAgICAgICAgICAgcnVsZS5jb3B5KG9yZGVyID0gaW5kZXggKyAxKQogICAgICAgIH0KICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgYXBwRGIucmVwbGFjZVJ1bGVEYW8udXBkYXRlKCpub3JtYWxpemVkLnRvVHlwZWRBcnJheSgpKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZW5hYmxlU2VsZWN0aW9uKHJ1bGVzOiBMaXN0PFJlcGxhY2VSdWxlPikgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICB2YWwgYXJyYXkgPSBBcnJheShydWxlcy5zaXplKSB7CiAgICAgICAgICAgICAgICBydWxlc1tpdF0uY29weShpc0VuYWJsZWQgPSB0cnVlKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLnJlcGxhY2VSdWxlRGFvLnVwZGF0ZSgqYXJyYXkpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkaXNhYmxlU2VsZWN0aW9uKHJ1bGVzOiBMaXN0PFJlcGxhY2VSdWxlPikgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICB2YWwgYXJyYXkgPSBBcnJheShydWxlcy5zaXplKSB7CiAgICAgICAgICAgICAgICBydWxlc1tpdF0uY29weShpc0VuYWJsZWQgPSBmYWxzZSkKICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBEYi5yZXBsYWNlUnVsZURhby51cGRhdGUoKmFycmF5KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGVsU2VsZWN0aW9uKHJ1bGVzOiBMaXN0PFJlcGxhY2VSdWxlPikgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBhcHBEYi5yZXBsYWNlUnVsZURhby5kZWxldGUoKnJ1bGVzLnRvVHlwZWRBcnJheSgpKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYWRkR3JvdXAoZ3JvdXA6IFN0cmluZykgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICB2YWwgc291cmNlcyA9IGFwcERiLnJlcGxhY2VSdWxlRGFvLm5vR3JvdXAKICAgICAgICAgICAgc291cmNlcy5mb3JFYWNoIHsgc291cmNlIC0+CiAgICAgICAgICAgICAgICBzb3VyY2UuZ3JvdXAgPSBncm91cAogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLnJlcGxhY2VSdWxlRGFvLnVwZGF0ZSgqc291cmNlcy50b1R5cGVkQXJyYXkoKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwR3JvdXAob2xkR3JvdXA6IFN0cmluZywgbmV3R3JvdXA6IFN0cmluZz8pIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIHNvdXJjZXMgPSBhcHBEYi5yZXBsYWNlUnVsZURhby5nZXRCeUdyb3VwKG9sZEdyb3VwKQogICAgICAgICAgICBzb3VyY2VzLmZvckVhY2ggeyBzb3VyY2UgLT4KICAgICAgICAgICAgICAgIHNvdXJjZS5ncm91cD8uc3BsaXROb3RCbGFuaygiLCIpPy50b0hhc2hTZXQoKT8ubGV0IHsKICAgICAgICAgICAgICAgICAgICBpdC5yZW1vdmUob2xkR3JvdXApCiAgICAgICAgICAgICAgICAgICAgaWYgKCFuZXdHcm91cC5pc051bGxPckVtcHR5KCkpCiAgICAgICAgICAgICAgICAgICAgICAgIGl0LmFkZChuZXdHcm91cCkKICAgICAgICAgICAgICAgICAgICBzb3VyY2UuZ3JvdXAgPSBUZXh0VXRpbHMuam9pbigiLCIsIGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLnJlcGxhY2VSdWxlRGFvLnVwZGF0ZSgqc291cmNlcy50b1R5cGVkQXJyYXkoKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRlbEdyb3VwKGdyb3VwOiBTdHJpbmcpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgICAgICB2YWwgc291cmNlcyA9IGFwcERiLnJlcGxhY2VSdWxlRGFvLmdldEJ5R3JvdXAoZ3JvdXApCiAgICAgICAgICAgICAgICBzb3VyY2VzLmZvckVhY2ggeyBzb3VyY2UgLT4KICAgICAgICAgICAgICAgICAgICBzb3VyY2UuZ3JvdXA/LnNwbGl0Tm90QmxhbmsoIiwiKT8udG9IYXNoU2V0KCk/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgICAgIGl0LnJlbW92ZShncm91cCkKICAgICAgICAgICAgICAgICAgICAgICAgc291cmNlLmdyb3VwID0gVGV4dFV0aWxzLmpvaW4oIiwiLCBpdCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBhcHBEYi5yZXBsYWNlUnVsZURhby51cGRhdGUoKnNvdXJjZXMudG9UeXBlZEFycmF5KCkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.replace
+
+import android.app.Application
+import android.text.TextUtils
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.ReplaceRule
+import io.legado.app.utils.splitNotBlank
+
+/**
+ * 替换规则数据修改
+ * 修改数据要copy,直接修改会导致界面不刷新
+ */
+class ReplaceRuleViewModel(application: Application) : BaseViewModel(application) {
+
+    fun update(vararg rule: ReplaceRule) {
+        execute {
+            appDb.replaceRuleDao.update(*rule)
+        }
+    }
+
+    fun delete(rule: ReplaceRule) {
+        execute {
+            appDb.replaceRuleDao.delete(rule)
+        }
+    }
+
+    fun toTop(rule: ReplaceRule) {
+        execute {
+            rule.order = appDb.replaceRuleDao.minOrder - 1
+            appDb.replaceRuleDao.update(rule)
+        }
+    }
+
+    fun topSelect(rules: List<ReplaceRule>) {
+        execute {
+            var minOrder = appDb.replaceRuleDao.minOrder - rules.size
+            rules.forEach {
+                it.order = ++minOrder
+            }
+            appDb.replaceRuleDao.update(*rules.toTypedArray())
+        }
+    }
+
+    fun toBottom(rule: ReplaceRule) {
+        execute {
+            rule.order = appDb.replaceRuleDao.maxOrder + 1
+            appDb.replaceRuleDao.update(rule)
+        }
+    }
+
+    fun bottomSelect(rules: List<ReplaceRule>) {
+        execute {
+            var maxOrder = appDb.replaceRuleDao.maxOrder
+            rules.forEach {
+                it.order = maxOrder++
+            }
+            appDb.replaceRuleDao.update(*rules.toTypedArray())
+        }
+    }
+
+    fun upOrder(rules: List<ReplaceRule>) {
+        if (rules.isEmpty()) return
+        val normalized = rules.mapIndexed { index, rule ->
+            rule.copy(order = index + 1)
+        }
+        execute {
+            appDb.replaceRuleDao.update(*normalized.toTypedArray())
+        }
+    }
+
+    fun enableSelection(rules: List<ReplaceRule>) {
+        execute {
+            val array = Array(rules.size) {
+                rules[it].copy(isEnabled = true)
+            }
+            appDb.replaceRuleDao.update(*array)
+        }
+    }
+
+    fun disableSelection(rules: List<ReplaceRule>) {
+        execute {
+            val array = Array(rules.size) {
+                rules[it].copy(isEnabled = false)
+            }
+            appDb.replaceRuleDao.update(*array)
+        }
+    }
+
+    fun delSelection(rules: List<ReplaceRule>) {
+        execute {
+            appDb.replaceRuleDao.delete(*rules.toTypedArray())
+        }
+    }
+
+    fun addGroup(group: String) {
+        execute {
+            val sources = appDb.replaceRuleDao.noGroup
+            sources.forEach { source ->
+                source.group = group
+            }
+            appDb.replaceRuleDao.update(*sources.toTypedArray())
+        }
+    }
+
+    fun upGroup(oldGroup: String, newGroup: String?) {
+        execute {
+            val sources = appDb.replaceRuleDao.getByGroup(oldGroup)
+            sources.forEach { source ->
+                source.group?.splitNotBlank(",")?.toHashSet()?.let {
+                    it.remove(oldGroup)
+                    if (!newGroup.isNullOrEmpty())
+                        it.add(newGroup)
+                    source.group = TextUtils.join(",", it)
+                }
+            }
+            appDb.replaceRuleDao.update(*sources.toTypedArray())
+        }
+    }
+
+    fun delGroup(group: String) {
+        execute {
+            execute {
+                val sources = appDb.replaceRuleDao.getByGroup(group)
+                sources.forEach { source ->
+                    source.group?.splitNotBlank(",")?.toHashSet()?.let {
+                        it.remove(group)
+                        source.group = TextUtils.join(",", it)
+                    }
+                }
+                appDb.replaceRuleDao.update(*sources.toTypedArray())
+            }
+        }
+    }
+}

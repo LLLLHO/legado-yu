@@ -1,1 +1,19 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgQWR2YW5jZWRUaXRsZUZvbnRBc3NldERlbGVnYXRlVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBvdmVycmlkZXNMZWdhY3lBbmRMb3R0aWU2Rm9udENhbGxiYWNrcygpIHsKICAgICAgICB2YWwgcGFyYW1ldGVyQ291bnRzID0gQWR2YW5jZWRUaXRsZUZvbnRBc3NldERlbGVnYXRlOjpjbGFzcy5qYXZhLmRlY2xhcmVkTWV0aG9kcwogICAgICAgICAgICAuYXNTZXF1ZW5jZSgpCiAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5uYW1lID09ICJmZXRjaEZvbnQiIH0KICAgICAgICAgICAgLm1hcCB7IGl0LnBhcmFtZXRlckNvdW50IH0KICAgICAgICAgICAgLnRvU2V0KCkKCiAgICAgICAgYXNzZXJ0VHJ1ZSgxIGluIHBhcmFtZXRlckNvdW50cykKICAgICAgICBhc3NlcnRUcnVlKDMgaW4gcGFyYW1ldGVyQ291bnRzKQogICAgfQp9Cg==
+package io.legado.app.help.config
+
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class AdvancedTitleFontAssetDelegateTest {
+
+    @Test
+    fun overridesLegacyAndLottie6FontCallbacks() {
+        val parameterCounts = AdvancedTitleFontAssetDelegate::class.java.declaredMethods
+            .asSequence()
+            .filter { it.name == "fetchFont" }
+            .map { it.parameterCount }
+            .toSet()
+
+        assertTrue(1 in parameterCounts)
+        assertTrue(3 in parameterCounts)
+    }
+}

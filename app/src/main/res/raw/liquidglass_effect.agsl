@@ -1,1 +1,180 @@
-LyoKICogTUlUIExpY2Vuc2UKICoKICogQ29weXJpZ2h0IChjKSAyMDI1IFFtRGV2ZQogKgogKiBQZXJtaXNzaW9uIGlzIGhlcmVieSBncmFudGVkLCBmcmVlIG9mIGNoYXJnZSwgdG8gYW55IHBlcnNvbiBvYnRhaW5pbmcgYSBjb3B5CiAqIG9mIHRoaXMgc29mdHdhcmUgYW5kIGFzc29jaWF0ZWQgZG9jdW1lbnRhdGlvbiBmaWxlcyAodGhlICJTb2Z0d2FyZSIpLCB0byBkZWFsCiAqIGluIHRoZSBTb2Z0d2FyZSB3aXRob3V0IHJlc3RyaWN0aW9uLCBpbmNsdWRpbmcgd2l0aG91dCBsaW1pdGF0aW9uIHRoZSByaWdodHMKICogdG8gdXNlLCBjb3B5LCBtb2RpZnksIG1lcmdlLCBwdWJsaXNoLCBkaXN0cmlidXRlLCBzdWJsaWNlbnNlLCBhbmQvb3Igc2VsbAogKiBjb3BpZXMgb2YgdGhlIFNvZnR3YXJlLCBhbmQgdG8gcGVybWl0IHBlcnNvbnMgdG8gd2hvbSB0aGUgU29mdHdhcmUgaXMKICogZnVybmlzaGVkIHRvIGRvIHNvLCBzdWJqZWN0IHRvIHRoZSBmb2xsb3dpbmcgY29uZGl0aW9uczoKICoKICogVGhlIGFib3ZlIGNvcHlyaWdodCBub3RpY2UgYW5kIHRoaXMgcGVybWlzc2lvbiBub3RpY2Ugc2hhbGwgYmUgaW5jbHVkZWQgaW4gYWxsCiAqIGNvcGllcyBvciBzdWJzdGFudGlhbCBwb3J0aW9ucyBvZiB0aGUgU29mdHdhcmUuCiAqCiAqIFRIRSBTT0ZUV0FSRSBJUyBQUk9WSURFRCAiQVMgSVMiLCBXSVRIT1VUIFdBUlJBTlRZIE9GIEFOWSBLSU5ELCBFWFBSRVNTIE9SCiAqIElNUExJRUQsIElOQ0xVRElORyBCVVQgTk9UIExJTUlURUQgVE8gVEhFIFdBUlJBTlRJRVMgT0YgTUVSQ0hBTlRBQklMSVRZLAogKiBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRSBBTkQgTk9OSU5GUklOR0VNRU5ULiBJTiBOTyBFVkVOVCBTSEFMTCBUSEUKICogQVVUSE9SUyBPUiBDT1BZUklHSFQgSE9MREVSUyBCRSBMSUFCTEUgRk9SIEFOWSBDTEFJTSwgREFNQUdFUyBPUiBPVEhFUgogKiBMSUFCSUxJVFksIFdIRVRIRVIgSU4gQU4gQUNUSU9OIE9GIENPTlRSQUNULCBUT1JUIE9SIE9USEVSV0lTRSwgQVJJU0lORyBGUk9NLAogKiBPVVQgT0YgT1IgSU4gQ09OTkVDVElPTiBXSVRIIFRIRSBTT0ZUV0FSRSBPUiBUSEUgVVNFIE9SIE9USEVSIERFQUxJTkdTIElOIFRIRQogKiBTT0ZUV0FSRS4KICoKICogUGF0Y2hlZCBpbiBhcHAgbGF5ZXI6CiAqIFRoZSB1cHN0cmVhbSByb3VuZGVkLXJlY3QgZ3JhZGllbnQgY2FuIG5vcm1hbGl6ZSBhIHplcm8gdmVjdG9yIG9uIGxvbmcgcGlsbAogKiBjZW50ZXIgbGluZXMgd2hlbiByYWRpdXMgZXF1YWxzIGhhbGYgaGVpZ2h0LiBHdWFyZCB0aGF0IGRlZ2VuZXJhdGUgdmVjdG9yIHNvCiAqIGxvdy1yZXNvbHV0aW9uIGRpc3BsYXkgc2NhbGluZyBkb2VzIG5vdCBhbXBsaWZ5IGl0IGludG8gYSB2aXNpYmxlIHNlYW0uCiAqLwoKdW5pZm9ybSBzaGFkZXIgY29udGVudDsKdW5pZm9ybSBmbG9hdDIgc2l6ZTsKdW5pZm9ybSBmbG9hdDIgb2Zmc2V0Owp1bmlmb3JtIGZsb2F0NCBjb3JuZXJSYWRpaTsKdW5pZm9ybSBmbG9hdCByZWZyYWN0aW9uSGVpZ2h0Owp1bmlmb3JtIGZsb2F0IHJlZnJhY3Rpb25BbW91bnQ7CnVuaWZvcm0gZmxvYXQgZGVwdGhFZmZlY3Q7CnVuaWZvcm0gZmxvYXQgY2hyb21hdGljQWJlcnJhdGlvbjsKCnVuaWZvcm0gZmxvYXQgY29udHJhc3Q7CnVuaWZvcm0gZmxvYXQgd2hpdGVQb2ludDsKdW5pZm9ybSBmbG9hdCBjaHJvbWFNdWx0aXBsaWVyOwoKdW5pZm9ybSBmbG9hdDMgdGludENvbG9yOwp1bmlmb3JtIGZsb2F0IHRpbnRBbHBoYTsKCmNvbnN0IGhhbGYzIHJnYlRvWSA9IGhhbGYzKDAuMjEyNiwgMC43MTUyLCAwLjA3MjIpOwoKZmxvYXQgcmFkaXVzQXQoZmxvYXQyIGNvb3JkLCBmbG9hdDQgcmFkaWkpIHsKICAgIGlmIChjb29yZC54ID49IDAuMCkgewogICAgICAgIGlmIChjb29yZC55IDw9IDAuMCkgcmV0dXJuIHJhZGlpLnk7CiAgICAgICAgZWxzZSByZXR1cm4gcmFkaWkuejsKICAgIH0gZWxzZSB7CiAgICAgICAgaWYgKGNvb3JkLnkgPD0gMC4wKSByZXR1cm4gcmFkaWkueDsKICAgICAgICBlbHNlIHJldHVybiByYWRpaS53OwogICAgfQp9CgpmbG9hdCBzZFJvdW5kZWRSZWN0KGZsb2F0MiBjb29yZCwgZmxvYXQyIGhhbGZTaXplLCBmbG9hdCByYWRpdXMpIHsKICAgIGZsb2F0MiBjb3JuZXJDb29yZCA9IGFicyhjb29yZCkgLSAoaGFsZlNpemUgLSBmbG9hdDIocmFkaXVzKSk7CiAgICBmbG9hdCBvdXRzaWRlID0gbGVuZ3RoKG1heChjb3JuZXJDb29yZCwgMC4wKSkgLSByYWRpdXM7CiAgICBmbG9hdCBpbnNpZGUgPSBtaW4obWF4KGNvcm5lckNvb3JkLngsIGNvcm5lckNvb3JkLnkpLCAwLjApOwogICAgcmV0dXJuIG91dHNpZGUgKyBpbnNpZGU7Cn0KCmZsb2F0IHNhZmVTaWduKGZsb2F0IHZhbHVlKSB7CiAgICByZXR1cm4gdmFsdWUgPCAwLjAgPyAtMS4wIDogMS4wOwp9CgpmbG9hdDIgc2FmZU5vcm1hbGl6ZShmbG9hdDIgdmFsdWUsIGZsb2F0MiBmYWxsYmFjaykgewogICAgZmxvYXQgbGVuID0gbGVuZ3RoKHZhbHVlKTsKICAgIGlmIChsZW4gPiAwLjAwMSkgewogICAgICAgIHJldHVybiB2YWx1ZSAvIGxlbjsKICAgIH0KICAgIHJldHVybiBmYWxsYmFjazsKfQoKZmxvYXQyIGdyYWRTZFJvdW5kZWRSZWN0KGZsb2F0MiBjb29yZCwgZmxvYXQyIGhhbGZTaXplLCBmbG9hdCByYWRpdXMpIHsKICAgIGZsb2F0MiBjb3JuZXJDb29yZCA9IGFicyhjb29yZCkgLSAoaGFsZlNpemUgLSBmbG9hdDIocmFkaXVzKSk7CiAgICBpZiAoY29ybmVyQ29vcmQueCA+PSAwLjAgfHwgY29ybmVyQ29vcmQueSA+PSAwLjApIHsKICAgICAgICBmbG9hdDIgb3V0c2lkZSA9IG1heChjb3JuZXJDb29yZCwgMC4wKTsKICAgICAgICBmbG9hdCBvdXRzaWRlTGVuZ3RoID0gbGVuZ3RoKG91dHNpZGUpOwogICAgICAgIGlmIChvdXRzaWRlTGVuZ3RoID4gMC4wMDEpIHsKICAgICAgICAgICAgcmV0dXJuIHNpZ24oY29vcmQpICogKG91dHNpZGUgLyBvdXRzaWRlTGVuZ3RoKTsKICAgICAgICB9CiAgICAgICAgZmxvYXQgdXNlWCA9IHN0ZXAoY29ybmVyQ29vcmQueSwgY29ybmVyQ29vcmQueCk7CiAgICAgICAgcmV0dXJuIGZsb2F0MigKICAgICAgICAgICAgdXNlWCAqIHNhZmVTaWduKGNvb3JkLngpLAogICAgICAgICAgICAoMS4wIC0gdXNlWCkgKiBzYWZlU2lnbihjb29yZC55KQogICAgICAgICk7CiAgICB9IGVsc2UgewogICAgICAgIGZsb2F0IGdyYWRYID0gc3RlcChjb3JuZXJDb29yZC55LCBjb3JuZXJDb29yZC54KTsKICAgICAgICByZXR1cm4gc2lnbihjb29yZCkgKiBmbG9hdDIoZ3JhZFgsIDEuMCAtIGdyYWRYKTsKICAgIH0KfQoKZmxvYXQgY2lyY2xlTWFwKGZsb2F0IHgpIHsKICAgIHJldHVybiAxLjAgLSBzcXJ0KDEuMCAtIHggKiB4KTsKfQoKaGFsZjQgc2F0dXJhdGVDb2xvcihoYWxmNCBjb2xvciwgZmxvYXQgYW1vdW50KSB7CiAgICBoYWxmMyBsaW4gPSB0b0xpbmVhclNyZ2IoY29sb3IucmdiKTsKICAgIGZsb2F0IHkgPSBkb3QobGluLCByZ2JUb1kpOwogICAgaGFsZjMgZ3JheSA9IGhhbGYzKHkpOwogICAgaGFsZjMgc2F0ID0gZnJvbUxpbmVhclNyZ2IobWl4KGdyYXksIGxpbiwgYW1vdW50KSk7CiAgICByZXR1cm4gaGFsZjQoc2F0LCBjb2xvci5hKTsKfQoKaGFsZjQgbWFpbihmbG9hdDIgY29vcmQpIHsKICAgIGZsb2F0MiBoYWxmU2l6ZSA9IHNpemUgKiAwLjU7CiAgICBmbG9hdDIgY2VudGVyZWRDb29yZCA9IChjb29yZCArIG9mZnNldCkgLSBoYWxmU2l6ZTsKICAgIGZsb2F0IHJhZGl1cyA9IHJhZGl1c0F0KGNlbnRlcmVkQ29vcmQsIGNvcm5lclJhZGlpKTsKCiAgICBmbG9hdCBzZCA9IHNkUm91bmRlZFJlY3QoY2VudGVyZWRDb29yZCwgaGFsZlNpemUsIHJhZGl1cyk7CiAgICBpZiAoLXNkID49IHJlZnJhY3Rpb25IZWlnaHQpIHsKICAgICAgICBoYWxmNCBiYXNlQ29sb3IgPSBjb250ZW50LmV2YWwoY29vcmQpOwoKICAgICAgICBiYXNlQ29sb3IgPSBzYXR1cmF0ZUNvbG9yKGJhc2VDb2xvciwgY2hyb21hTXVsdGlwbGllcik7CiAgICAgICAgZmxvYXQzIHRhcmdldCA9ICh3aGl0ZVBvaW50ID4gMC4wKSA/IGZsb2F0MygxLjApIDogZmxvYXQzKDAuMCk7CiAgICAgICAgYmFzZUNvbG9yLnJnYiA9IG1peChiYXNlQ29sb3IucmdiLCB0YXJnZXQsIGFicyh3aGl0ZVBvaW50KSk7CiAgICAgICAgYmFzZUNvbG9yLnJnYiA9IChiYXNlQ29sb3IucmdiIC0gMC41KSAqICgxLjAgKyBjb250cmFzdCkgKyAwLjU7CgogICAgICAgIGhhbGYzIHRpbnRlZFJHQiA9IG1peChiYXNlQ29sb3IucmdiLCB0aW50Q29sb3IsIHRpbnRBbHBoYSk7CiAgICAgICAgcmV0dXJuIGhhbGY0KHRpbnRlZFJHQiwgYmFzZUNvbG9yLmEpOwogICAgfQoKICAgIHNkID0gbWluKHNkLCAwLjApOwogICAgZmxvYXQgZCA9IGNpcmNsZU1hcCgxLjAgLSAtc2QgLyByZWZyYWN0aW9uSGVpZ2h0KSAqIHJlZnJhY3Rpb25BbW91bnQ7CiAgICBmbG9hdCBzbW9vdGhSYWRpdXMgPSBtYXgocmFkaXVzICogMS41LCAzMC4wKTsKICAgIGZsb2F0IGdyYWRSYWRpdXMgPSBtaW4oc21vb3RoUmFkaXVzLCBtaW4oaGFsZlNpemUueCwgaGFsZlNpemUueSkpOwoKICAgIGZsb2F0MiBzaGFwZUdyYWQgPSBncmFkU2RSb3VuZGVkUmVjdChjZW50ZXJlZENvb3JkLCBoYWxmU2l6ZSwgZ3JhZFJhZGl1cyk7CiAgICBmbG9hdDIgZGVwdGhHcmFkID0gc2FmZU5vcm1hbGl6ZShjZW50ZXJlZENvb3JkLCBzaGFwZUdyYWQpOwogICAgZmxvYXQyIGdyYWQgPSBzYWZlTm9ybWFsaXplKHNoYXBlR3JhZCArIGRlcHRoRWZmZWN0ICogZGVwdGhHcmFkLCBzaGFwZUdyYWQpOwoKICAgIGZsb2F0MiByZWZyYWN0ZWRDb29yZCA9IGNvb3JkICsgZCAqIGdyYWQ7CiAgICBmbG9hdCBkaXNwZXJzaW9uSW50ZW5zaXR5ID0gY2hyb21hdGljQWJlcnJhdGlvbiAqICgoY2VudGVyZWRDb29yZC54ICogY2VudGVyZWRDb29yZC55KSAvIChoYWxmU2l6ZS54ICogaGFsZlNpemUueSkpOwogICAgZmxvYXQyIGRpc3BlcnNlZENvb3JkID0gZCAqIGdyYWQgKiBkaXNwZXJzaW9uSW50ZW5zaXR5OwoKICAgIGhhbGY0IGNvbG9yID0gaGFsZjQoMC4wKTsKCiAgICBoYWxmNCByZWQgPSBjb250ZW50LmV2YWwocmVmcmFjdGVkQ29vcmQgKyBkaXNwZXJzZWRDb29yZCk7CiAgICBjb2xvci5yICs9IHJlZC5yIC8gMy41OwogICAgY29sb3IuYSArPSByZWQuYSAvIDcuMDsKCiAgICBoYWxmNCBvcmFuZ2UgPSBjb250ZW50LmV2YWwocmVmcmFjdGVkQ29vcmQgKyBkaXNwZXJzZWRDb29yZCAqICgyLjAgLyAzLjApKTsKICAgIGNvbG9yLnIgKz0gb3JhbmdlLnIgLyAzLjU7CiAgICBjb2xvci5nICs9IG9yYW5nZS5nIC8gNy4wOwogICAgY29sb3IuYSArPSBvcmFuZ2UuYSAvIDcuMDsKCiAgICBoYWxmNCB5ZWxsb3cgPSBjb250ZW50LmV2YWwocmVmcmFjdGVkQ29vcmQgKyBkaXNwZXJzZWRDb29yZCAqICgxLjAgLyAzLjApKTsKICAgIGNvbG9yLnIgKz0geWVsbG93LnIgLyAzLjU7CiAgICBjb2xvci5nICs9IHllbGxvdy5nIC8gMy41OwogICAgY29sb3IuYSArPSB5ZWxsb3cuYSAvIDcuMDsKCiAgICBoYWxmNCBncmVlbiA9IGNvbnRlbnQuZXZhbChyZWZyYWN0ZWRDb29yZCk7CiAgICBjb2xvci5nICs9IGdyZWVuLmcgLyAzLjU7CiAgICBjb2xvci5hICs9IGdyZWVuLmEgLyA3LjA7CgogICAgaGFsZjQgY3lhbiA9IGNvbnRlbnQuZXZhbChyZWZyYWN0ZWRDb29yZCAtIGRpc3BlcnNlZENvb3JkICogKDEuMCAvIDMuMCkpOwogICAgY29sb3IuZyArPSBjeWFuLmcgLyAzLjU7CiAgICBjb2xvci5iICs9IGN5YW4uYiAvIDMuMDsKICAgIGNvbG9yLmEgKz0gY3lhbi5hIC8gNy4wOwoKICAgIGhhbGY0IGJsdWUgPSBjb250ZW50LmV2YWwocmVmcmFjdGVkQ29vcmQgLSBkaXNwZXJzZWRDb29yZCAqICgyLjAgLyAzLjApKTsKICAgIGNvbG9yLmIgKz0gYmx1ZS5iIC8gMy4wOwogICAgY29sb3IuYSArPSBibHVlLmEgLyA3LjA7CgogICAgaGFsZjQgcHVycGxlID0gY29udGVudC5ldmFsKHJlZnJhY3RlZENvb3JkIC0gZGlzcGVyc2VkQ29vcmQpOwogICAgY29sb3IuciArPSBwdXJwbGUuciAvIDcuMDsKICAgIGNvbG9yLmIgKz0gcHVycGxlLmIgLyAzLjA7CiAgICBjb2xvci5hICs9IHB1cnBsZS5hIC8gNy4wOwoKICAgIGNvbG9yID0gc2F0dXJhdGVDb2xvcihjb2xvciwgY2hyb21hTXVsdGlwbGllcik7CiAgICBmbG9hdDMgdGFyZ2V0ID0gKHdoaXRlUG9pbnQgPiAwLjApID8gZmxvYXQzKDEuMCkgOiBmbG9hdDMoMC4wKTsKICAgIGNvbG9yLnJnYiA9IG1peChjb2xvci5yZ2IsIHRhcmdldCwgYWJzKHdoaXRlUG9pbnQpKTsKICAgIGNvbG9yLnJnYiA9IChjb2xvci5yZ2IgLSAwLjUpICogKDEuMCArIGNvbnRyYXN0KSArIDAuNTsKCiAgICBoYWxmMyB0aW50ZWRSR0IgPSBtaXgoY29sb3IucmdiLCB0aW50Q29sb3IsIHRpbnRBbHBoYSk7CiAgICByZXR1cm4gaGFsZjQodGludGVkUkdCLCBjb2xvci5hKTsKfQo=
+/*
+ * MIT License
+ *
+ * Copyright (c) 2025 QmDeve
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ *
+ * Patched in app layer:
+ * The upstream rounded-rect gradient can normalize a zero vector on long pill
+ * center lines when radius equals half height. Guard that degenerate vector so
+ * low-resolution display scaling does not amplify it into a visible seam.
+ */
+
+uniform shader content;
+uniform float2 size;
+uniform float2 offset;
+uniform float4 cornerRadii;
+uniform float refractionHeight;
+uniform float refractionAmount;
+uniform float depthEffect;
+uniform float chromaticAberration;
+
+uniform float contrast;
+uniform float whitePoint;
+uniform float chromaMultiplier;
+
+uniform float3 tintColor;
+uniform float tintAlpha;
+
+const half3 rgbToY = half3(0.2126, 0.7152, 0.0722);
+
+float radiusAt(float2 coord, float4 radii) {
+    if (coord.x >= 0.0) {
+        if (coord.y <= 0.0) return radii.y;
+        else return radii.z;
+    } else {
+        if (coord.y <= 0.0) return radii.x;
+        else return radii.w;
+    }
+}
+
+float sdRoundedRect(float2 coord, float2 halfSize, float radius) {
+    float2 cornerCoord = abs(coord) - (halfSize - float2(radius));
+    float outside = length(max(cornerCoord, 0.0)) - radius;
+    float inside = min(max(cornerCoord.x, cornerCoord.y), 0.0);
+    return outside + inside;
+}
+
+float safeSign(float value) {
+    return value < 0.0 ? -1.0 : 1.0;
+}
+
+float2 safeNormalize(float2 value, float2 fallback) {
+    float len = length(value);
+    if (len > 0.001) {
+        return value / len;
+    }
+    return fallback;
+}
+
+float2 gradSdRoundedRect(float2 coord, float2 halfSize, float radius) {
+    float2 cornerCoord = abs(coord) - (halfSize - float2(radius));
+    if (cornerCoord.x >= 0.0 || cornerCoord.y >= 0.0) {
+        float2 outside = max(cornerCoord, 0.0);
+        float outsideLength = length(outside);
+        if (outsideLength > 0.001) {
+            return sign(coord) * (outside / outsideLength);
+        }
+        float useX = step(cornerCoord.y, cornerCoord.x);
+        return float2(
+            useX * safeSign(coord.x),
+            (1.0 - useX) * safeSign(coord.y)
+        );
+    } else {
+        float gradX = step(cornerCoord.y, cornerCoord.x);
+        return sign(coord) * float2(gradX, 1.0 - gradX);
+    }
+}
+
+float circleMap(float x) {
+    return 1.0 - sqrt(1.0 - x * x);
+}
+
+half4 saturateColor(half4 color, float amount) {
+    half3 lin = toLinearSrgb(color.rgb);
+    float y = dot(lin, rgbToY);
+    half3 gray = half3(y);
+    half3 sat = fromLinearSrgb(mix(gray, lin, amount));
+    return half4(sat, color.a);
+}
+
+half4 main(float2 coord) {
+    float2 halfSize = size * 0.5;
+    float2 centeredCoord = (coord + offset) - halfSize;
+    float radius = radiusAt(centeredCoord, cornerRadii);
+
+    float sd = sdRoundedRect(centeredCoord, halfSize, radius);
+    if (-sd >= refractionHeight) {
+        half4 baseColor = content.eval(coord);
+
+        baseColor = saturateColor(baseColor, chromaMultiplier);
+        float3 target = (whitePoint > 0.0) ? float3(1.0) : float3(0.0);
+        baseColor.rgb = mix(baseColor.rgb, target, abs(whitePoint));
+        baseColor.rgb = (baseColor.rgb - 0.5) * (1.0 + contrast) + 0.5;
+
+        half3 tintedRGB = mix(baseColor.rgb, tintColor, tintAlpha);
+        return half4(tintedRGB, baseColor.a);
+    }
+
+    sd = min(sd, 0.0);
+    float d = circleMap(1.0 - -sd / refractionHeight) * refractionAmount;
+    float smoothRadius = max(radius * 1.5, 30.0);
+    float gradRadius = min(smoothRadius, min(halfSize.x, halfSize.y));
+
+    float2 shapeGrad = gradSdRoundedRect(centeredCoord, halfSize, gradRadius);
+    float2 depthGrad = safeNormalize(centeredCoord, shapeGrad);
+    float2 grad = safeNormalize(shapeGrad + depthEffect * depthGrad, shapeGrad);
+
+    float2 refractedCoord = coord + d * grad;
+    float dispersionIntensity = chromaticAberration * ((centeredCoord.x * centeredCoord.y) / (halfSize.x * halfSize.y));
+    float2 dispersedCoord = d * grad * dispersionIntensity;
+
+    half4 color = half4(0.0);
+
+    half4 red = content.eval(refractedCoord + dispersedCoord);
+    color.r += red.r / 3.5;
+    color.a += red.a / 7.0;
+
+    half4 orange = content.eval(refractedCoord + dispersedCoord * (2.0 / 3.0));
+    color.r += orange.r / 3.5;
+    color.g += orange.g / 7.0;
+    color.a += orange.a / 7.0;
+
+    half4 yellow = content.eval(refractedCoord + dispersedCoord * (1.0 / 3.0));
+    color.r += yellow.r / 3.5;
+    color.g += yellow.g / 3.5;
+    color.a += yellow.a / 7.0;
+
+    half4 green = content.eval(refractedCoord);
+    color.g += green.g / 3.5;
+    color.a += green.a / 7.0;
+
+    half4 cyan = content.eval(refractedCoord - dispersedCoord * (1.0 / 3.0));
+    color.g += cyan.g / 3.5;
+    color.b += cyan.b / 3.0;
+    color.a += cyan.a / 7.0;
+
+    half4 blue = content.eval(refractedCoord - dispersedCoord * (2.0 / 3.0));
+    color.b += blue.b / 3.0;
+    color.a += blue.a / 7.0;
+
+    half4 purple = content.eval(refractedCoord - dispersedCoord);
+    color.r += purple.r / 7.0;
+    color.b += purple.b / 3.0;
+    color.a += purple.a / 7.0;
+
+    color = saturateColor(color, chromaMultiplier);
+    float3 target = (whitePoint > 0.0) ? float3(1.0) : float3(0.0);
+    color.rgb = mix(color.rgb, target, abs(whitePoint));
+    color.rgb = (color.rgb - 0.5) * (1.0 + contrast) + 0.5;
+
+    half3 tintedRGB = mix(color.rgb, tintColor, tintAlpha);
+    return half4(tintedRGB, color.a);
+}

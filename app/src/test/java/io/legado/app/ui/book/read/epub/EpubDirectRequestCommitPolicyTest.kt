@@ -1,1 +1,88 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YkRpcmVjdFJlcXVlc3RDb21taXRQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGBvbmx5IHRoZSBjdXJyZW50IGNhbGxiYWNrIG93bnMgdGhlIGFjdGl2ZSBuYXZpZ2F0aW9uYCgpIHsKICAgICAgICBhc3NlcnRUcnVlKAogICAgICAgICAgICBFcHViRGlyZWN0UmVxdWVzdENvbW1pdFBvbGljeS5vd25zQWN0aXZlTmF2aWdhdGlvbigKICAgICAgICAgICAgICAgIHJlcXVlc3RTZXEgPSAxMkwsCiAgICAgICAgICAgICAgICBjdXJyZW50UmVxdWVzdFNlcSA9IDEyTCwKICAgICAgICAgICAgICAgIGNhbGxiYWNrUmVxdWVzdFNlcSA9IDEyTAogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViRGlyZWN0UmVxdWVzdENvbW1pdFBvbGljeS5vd25zQWN0aXZlTmF2aWdhdGlvbigKICAgICAgICAgICAgICAgIHJlcXVlc3RTZXEgPSAxMUwsCiAgICAgICAgICAgICAgICBjdXJyZW50UmVxdWVzdFNlcSA9IDEyTCwKICAgICAgICAgICAgICAgIGNhbGxiYWNrUmVxdWVzdFNlcSA9IDEyTAogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViRGlyZWN0UmVxdWVzdENvbW1pdFBvbGljeS5vd25zQWN0aXZlTmF2aWdhdGlvbigKICAgICAgICAgICAgICAgIHJlcXVlc3RTZXEgPSAxMkwsCiAgICAgICAgICAgICAgICBjdXJyZW50UmVxdWVzdFNlcSA9IDEyTCwKICAgICAgICAgICAgICAgIGNhbGxiYWNrUmVxdWVzdFNlcSA9IDEzTAogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViRGlyZWN0UmVxdWVzdENvbW1pdFBvbGljeS5vd25zQWN0aXZlTmF2aWdhdGlvbigKICAgICAgICAgICAgICAgIHJlcXVlc3RTZXEgPSAxMkwsCiAgICAgICAgICAgICAgICBjdXJyZW50UmVxdWVzdFNlcSA9IDEyTCwKICAgICAgICAgICAgICAgIGNhbGxiYWNrUmVxdWVzdFNlcSA9IDBMCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY3VycmVudCBjb3JlIHJlcXVlc3QgbWF5IGNvbW1pdGAoKSB7CiAgICAgICAgYXNzZXJ0VHJ1ZSgKICAgICAgICAgICAgRXB1YkRpcmVjdFJlcXVlc3RDb21taXRQb2xpY3kuY2FuQ29tbWl0KAogICAgICAgICAgICAgICAgcmVxdWVzdFNlcSA9IDEyTCwKICAgICAgICAgICAgICAgIGN1cnJlbnRSZXF1ZXN0U2VxID0gMTJMLAogICAgICAgICAgICAgICAgcmVxdWVzdEJvb2tVcmwgPSAiYm9vayIsCiAgICAgICAgICAgICAgICBjdXJyZW50Qm9va1VybCA9ICJib29rIiwKICAgICAgICAgICAgICAgIHVzZXNDb3JlID0gdHJ1ZQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHN0YWxlIHJlcXVlc3Qgb3IgcmVwbGFjZWQgYm9vayBjYW5ub3QgY29tbWl0YCgpIHsKICAgICAgICBhc3NlcnRGYWxzZSgKICAgICAgICAgICAgRXB1YkRpcmVjdFJlcXVlc3RDb21taXRQb2xpY3kuY2FuQ29tbWl0KAogICAgICAgICAgICAgICAgcmVxdWVzdFNlcSA9IDExTCwKICAgICAgICAgICAgICAgIGN1cnJlbnRSZXF1ZXN0U2VxID0gMTJMLAogICAgICAgICAgICAgICAgcmVxdWVzdEJvb2tVcmwgPSAiYm9vayIsCiAgICAgICAgICAgICAgICBjdXJyZW50Qm9va1VybCA9ICJib29rIiwKICAgICAgICAgICAgICAgIHVzZXNDb3JlID0gdHJ1ZQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViRGlyZWN0UmVxdWVzdENvbW1pdFBvbGljeS5jYW5Db21taXQoCiAgICAgICAgICAgICAgICByZXF1ZXN0U2VxID0gMTJMLAogICAgICAgICAgICAgICAgY3VycmVudFJlcXVlc3RTZXEgPSAxMkwsCiAgICAgICAgICAgICAgICByZXF1ZXN0Qm9va1VybCA9ICJib29rLWEiLAogICAgICAgICAgICAgICAgY3VycmVudEJvb2tVcmwgPSAiYm9vay1iIiwKICAgICAgICAgICAgICAgIHVzZXNDb3JlID0gdHJ1ZQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHJlcXVlc3QgY2Fubm90IGNvbW1pdCBhZnRlciBsZWF2aW5nIGNvcmVgKCkgewogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViRGlyZWN0UmVxdWVzdENvbW1pdFBvbGljeS5jYW5Db21taXQoCiAgICAgICAgICAgICAgICByZXF1ZXN0U2VxID0gMTJMLAogICAgICAgICAgICAgICAgY3VycmVudFJlcXVlc3RTZXEgPSAxMkwsCiAgICAgICAgICAgICAgICByZXF1ZXN0Qm9va1VybCA9ICJib29rIiwKICAgICAgICAgICAgICAgIGN1cnJlbnRCb29rVXJsID0gImJvb2siLAogICAgICAgICAgICAgICAgdXNlc0NvcmUgPSBmYWxzZQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectRequestCommitPolicyTest {
+
+    @Test
+    fun `only the current callback owns the active navigation`() {
+        assertTrue(
+            EpubDirectRequestCommitPolicy.ownsActiveNavigation(
+                requestSeq = 12L,
+                currentRequestSeq = 12L,
+                callbackRequestSeq = 12L
+            )
+        )
+        assertFalse(
+            EpubDirectRequestCommitPolicy.ownsActiveNavigation(
+                requestSeq = 11L,
+                currentRequestSeq = 12L,
+                callbackRequestSeq = 12L
+            )
+        )
+        assertFalse(
+            EpubDirectRequestCommitPolicy.ownsActiveNavigation(
+                requestSeq = 12L,
+                currentRequestSeq = 12L,
+                callbackRequestSeq = 13L
+            )
+        )
+        assertFalse(
+            EpubDirectRequestCommitPolicy.ownsActiveNavigation(
+                requestSeq = 12L,
+                currentRequestSeq = 12L,
+                callbackRequestSeq = 0L
+            )
+        )
+    }
+
+    @Test
+    fun `current core request may commit`() {
+        assertTrue(
+            EpubDirectRequestCommitPolicy.canCommit(
+                requestSeq = 12L,
+                currentRequestSeq = 12L,
+                requestBookUrl = "book",
+                currentBookUrl = "book",
+                usesCore = true
+            )
+        )
+    }
+
+    @Test
+    fun `stale request or replaced book cannot commit`() {
+        assertFalse(
+            EpubDirectRequestCommitPolicy.canCommit(
+                requestSeq = 11L,
+                currentRequestSeq = 12L,
+                requestBookUrl = "book",
+                currentBookUrl = "book",
+                usesCore = true
+            )
+        )
+        assertFalse(
+            EpubDirectRequestCommitPolicy.canCommit(
+                requestSeq = 12L,
+                currentRequestSeq = 12L,
+                requestBookUrl = "book-a",
+                currentBookUrl = "book-b",
+                usesCore = true
+            )
+        )
+    }
+
+    @Test
+    fun `request cannot commit after leaving core`() {
+        assertFalse(
+            EpubDirectRequestCommitPolicy.canCommit(
+                requestSeq = 12L,
+                currentRequestSeq = 12L,
+                requestBookUrl = "book",
+                currentBookUrl = "book",
+                usesCore = false
+            )
+        )
+    }
+}

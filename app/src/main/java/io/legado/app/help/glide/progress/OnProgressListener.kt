@@ -1,1 +1,3 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUucHJvZ3Jlc3MKCnR5cGVhbGlhcyBPblByb2dyZXNzTGlzdGVuZXIgPSAoaXNDb21wbGV0ZTogQm9vbGVhbiwgcGVyY2VudGFnZTogSW50LCBieXRlc1JlYWQ6IExvbmcsIHRvdGFsQnl0ZXM6IExvbmcpIC0+IFVuaXQK
+package io.legado.app.help.glide.progress
+
+typealias OnProgressListener = (isComplete: Boolean, percentage: Int, bytesRead: Long, totalBytes: Long) -> Unit

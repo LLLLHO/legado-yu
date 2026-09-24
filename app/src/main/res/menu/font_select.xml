@@ -1,1 +1,15 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPG1lbnUgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgeG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2RlZmF1bHQiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9kZWZhdWx0X2ZvbnQiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0iaWZSb29tIiAvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X290aGVyIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvb3RoZXJfZm9sZGVyIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIiAvPgoKPC9tZW51Pg==
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_default"
+        android:title="@string/default_font"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/menu_other"
+        android:title="@string/other_folder"
+        app:showAsAction="never" />
+
+</menu>

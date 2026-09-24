@@ -1,1 +1,24 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlNwaW5lT3duZXJzaGlwUG9saWN5VGVzdCB7CgogICAgcHJpdmF0ZSB2YWwgb3duZXJzID0gbGlzdE9mKAogICAgICAgIEVwdWJTcGluZU93bmVyc2hpcFBvbGljeS5Pd25lcigyLCAwLCAiYS54aHRtbCIsICJBIiksCiAgICAgICAgRXB1YlNwaW5lT3duZXJzaGlwUG9saWN5Lk93bmVyKDgsIDEsICJiLnhodG1sIiwgIkIiKQogICAgKQoKICAgIEBUZXN0CiAgICBmdW4gYHBhZ2VzIGJlZm9yZSBmaXJzdCBsb2dpY2FsIGNoYXB0ZXIgcmVtYWluIHVub3duZWRgKCkgewogICAgICAgIGFzc2VydE51bGwoRXB1YlNwaW5lT3duZXJzaGlwUG9saWN5Lm93bmVyQXQoMSwgb3duZXJzKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB1bmxpc3RlZCBwYWdlcyBpbmhlcml0IHRoZSBuZWFyZXN0IHByZWNlZGluZyBsb2dpY2FsIGNoYXB0ZXJgKCkgewogICAgICAgIGFzc2VydEVxdWFscygiQSIsIEVwdWJTcGluZU93bmVyc2hpcFBvbGljeS5vd25lckF0KDUsIG93bmVycyk/LnRpdGxlKQogICAgICAgIGFzc2VydEVxdWFscygiQiIsIEVwdWJTcGluZU93bmVyc2hpcFBvbGljeS5vd25lckF0KDksIG93bmVycyk/LnRpdGxlKQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.facade
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class EpubSpineOwnershipPolicyTest {
+
+    private val owners = listOf(
+        EpubSpineOwnershipPolicy.Owner(2, 0, "a.xhtml", "A"),
+        EpubSpineOwnershipPolicy.Owner(8, 1, "b.xhtml", "B")
+    )
+
+    @Test
+    fun `pages before first logical chapter remain unowned`() {
+        assertNull(EpubSpineOwnershipPolicy.ownerAt(1, owners))
+    }
+
+    @Test
+    fun `unlisted pages inherit the nearest preceding logical chapter`() {
+        assertEquals("A", EpubSpineOwnershipPolicy.ownerAt(5, owners)?.title)
+        assertEquals("B", EpubSpineOwnershipPolicy.ownerAt(9, owners)?.title)
+    }
+}

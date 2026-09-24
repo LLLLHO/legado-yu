@@ -1,1 +1,82 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPFNjcm9sbFZpZXcgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgeG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iCiAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiCiAgICBhbmRyb2lkOmZpbGxWaWV3cG9ydD0idHJ1ZSI+CgogICAgPExpbmVhckxheW91dAogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbGxfY29udGVudCIKICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgIGFuZHJvaWQ6b3JpZW50YXRpb249InZlcnRpY2FsIgogICAgICAgIGFuZHJvaWQ6cGFkZGluZz0iMTZkcCI+CgogICAgICAgIDxpby5sZWdhZG8uYXBwLmxpYi50aGVtZS52aWV3LlRoZW1lU3dpdGNoCiAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvc3dpdGNoX2VuYWJsZSIKICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCIKICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiCiAgICAgICAgICAgIGFuZHJvaWQ6bWluSGVpZ2h0PSI1NmRwIgogICAgICAgICAgICBhbmRyb2lkOnBhZGRpbmdUb3A9IjEwZHAiCiAgICAgICAgICAgIGFuZHJvaWQ6cGFkZGluZ0JvdHRvbT0iMTBkcCIKICAgICAgICAgICAgYW5kcm9pZDp0ZXh0PSJAc3RyaW5nL2F1dG9fdGFza19lbmFibGUiCiAgICAgICAgICAgIGFuZHJvaWQ6dGV4dENvbG9yPSJAY29sb3IvcHJpbWFyeVRleHQiCiAgICAgICAgICAgIGFuZHJvaWQ6dGV4dFNpemU9IjE2c3AiCiAgICAgICAgICAgIGFwcDpzd2l0Y2hQYWRkaW5nPSIxNmRwIiAvPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIudGhlbWUudmlldy5UaGVtZVN3aXRjaAogICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL3N3aXRjaF9ub3RpZnkiCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgICAgICBhbmRyb2lkOm1pbkhlaWdodD0iNTZkcCIKICAgICAgICAgICAgYW5kcm9pZDpwYWRkaW5nVG9wPSIxMGRwIgogICAgICAgICAgICBhbmRyb2lkOnBhZGRpbmdCb3R0b209IjEwZHAiCiAgICAgICAgICAgIGFuZHJvaWQ6dGV4dD0iQHN0cmluZy9hdXRvX3Rhc2tfbm90aWZ5X3N3aXRjaCIKICAgICAgICAgICAgYW5kcm9pZDp0ZXh0Q29sb3I9IkBjb2xvci9wcmltYXJ5VGV4dCIKICAgICAgICAgICAgYW5kcm9pZDp0ZXh0U2l6ZT0iMTZzcCIKICAgICAgICAgICAgYXBwOnN3aXRjaFBhZGRpbmc9IjE2ZHAiIC8+CgogICAgICAgIDxpby5sZWdhZG8uYXBwLmxpYi50aGVtZS52aWV3LlRoZW1lU3dpdGNoCiAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvc3dpdGNoX2NhY2hlIgogICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCIKICAgICAgICAgICAgYW5kcm9pZDptaW5IZWlnaHQ9IjU2ZHAiCiAgICAgICAgICAgIGFuZHJvaWQ6cGFkZGluZ1RvcD0iMTBkcCIKICAgICAgICAgICAgYW5kcm9pZDpwYWRkaW5nQm90dG9tPSIxMGRwIgogICAgICAgICAgICBhbmRyb2lkOnRleHQ9IkBzdHJpbmcvYXV0b190YXNrX2NhY2hlX3N3aXRjaCIKICAgICAgICAgICAgYW5kcm9pZDp0ZXh0Q29sb3I9IkBjb2xvci9wcmltYXJ5VGV4dCIKICAgICAgICAgICAgYW5kcm9pZDp0ZXh0U2l6ZT0iMTZzcCIKICAgICAgICAgICAgYXBwOnN3aXRjaFBhZGRpbmc9IjE2ZHAiIC8+CgogICAgICAgIDxUZXh0VmlldwogICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCIKICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfbWFyZ2luVG9wPSIxMmRwIgogICAgICAgICAgICBhbmRyb2lkOmxhYmVsRm9yPSJAaWQvZWRpdF9pbnRlcnZhbCIKICAgICAgICAgICAgYW5kcm9pZDp0ZXh0PSJAc3RyaW5nL2F1dG9fdGFza19pbnRlcnZhbCIKICAgICAgICAgICAgYW5kcm9pZDp0ZXh0Q29sb3I9IkBjb2xvci9wcmltYXJ5VGV4dCIKICAgICAgICAgICAgYW5kcm9pZDp0ZXh0U2l6ZT0iMTZzcCIgLz4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuVGV4dElucHV0TGF5b3V0CiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgICAgICBhcHA6Ym94QmFja2dyb3VuZE1vZGU9Im5vbmUiCiAgICAgICAgICAgIGFwcDpoaW50RW5hYmxlZD0iZmFsc2UiCiAgICAgICAgICAgIGFwcDpzdWZmaXhUZXh0PSJAc3RyaW5nL3RpbWVfaG91ciI+CgogICAgICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIudGhlbWUudmlldy5UaGVtZUVkaXRUZXh0CiAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2VkaXRfaW50ZXJ2YWwiCiAgICAgICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiCiAgICAgICAgICAgICAgICBhbmRyb2lkOmhpbnQ9IjEiCiAgICAgICAgICAgICAgICBhbmRyb2lkOmltcG9ydGFudEZvckF1dG9maWxsPSJubyIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6aW5wdXRUeXBlPSJudW1iZXIiCiAgICAgICAgICAgICAgICBhbmRyb2lkOm1heExlbmd0aD0iNCIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6bWluSGVpZ2h0PSI0OGRwIgogICAgICAgICAgICAgICAgYW5kcm9pZDpwYWRkaW5nU3RhcnQ9IjZkcCIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6cGFkZGluZ0VuZD0iNmRwIgogICAgICAgICAgICAgICAgYW5kcm9pZDp0ZXh0Q29sb3I9IkBjb2xvci9wcmltYXJ5VGV4dCIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGV4dFNpemU9IjE2c3AiIC8+CiAgICAgICAgPC9pby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0LlRleHRJbnB1dExheW91dD4KICAgIDwvTGluZWFyTGF5b3V0Pgo8L1Njcm9sbFZpZXc+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/ll_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <io.legado.app.lib.theme.view.ThemeSwitch
+            android:id="@+id/switch_enable"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:text="@string/auto_task_enable"
+            android:textColor="@color/primaryText"
+            android:textSize="16sp"
+            app:switchPadding="16dp" />
+
+        <io.legado.app.lib.theme.view.ThemeSwitch
+            android:id="@+id/switch_notify"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:text="@string/auto_task_notify_switch"
+            android:textColor="@color/primaryText"
+            android:textSize="16sp"
+            app:switchPadding="16dp" />
+
+        <io.legado.app.lib.theme.view.ThemeSwitch
+            android:id="@+id/switch_cache"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:text="@string/auto_task_cache_switch"
+            android:textColor="@color/primaryText"
+            android:textSize="16sp"
+            app:switchPadding="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:labelFor="@id/edit_interval"
+            android:text="@string/auto_task_interval"
+            android:textColor="@color/primaryText"
+            android:textSize="16sp" />
+
+        <io.legado.app.ui.widget.text.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:boxBackgroundMode="none"
+            app:hintEnabled="false"
+            app:suffixText="@string/time_hour">
+
+            <io.legado.app.lib.theme.view.ThemeEditText
+                android:id="@+id/edit_interval"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="1"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:maxLength="4"
+                android:minHeight="48dp"
+                android:paddingStart="6dp"
+                android:paddingEnd="6dp"
+                android:textColor="@color/primaryText"
+                android:textSize="16sp" />
+        </io.legado.app.ui.widget.text.TextInputLayout>
+    </LinearLayout>
+</ScrollView>

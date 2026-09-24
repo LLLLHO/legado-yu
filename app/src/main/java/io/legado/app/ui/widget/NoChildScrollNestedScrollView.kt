@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3QKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkeC5jb3JlLndpZGdldC5OZXN0ZWRTY3JvbGxWaWV3CgpjbGFzcyBOb0NoaWxkU2Nyb2xsTmVzdGVkU2Nyb2xsVmlldyBASnZtT3ZlcmxvYWRzIGNvbnN0cnVjdG9yKAogICAgY29udGV4dDogQ29udGV4dCwKICAgIGF0dHJzOiBBdHRyaWJ1dGVTZXQ/ID0gbnVsbCwKKSA6IE5lc3RlZFNjcm9sbFZpZXcoY29udGV4dCwgYXR0cnMpIHsKCiAgICBwcml2YXRlIHZhciBpc1JlcXVlc3RDaGlsZEZvY3VzID0gZmFsc2UKCiAgICBvdmVycmlkZSBmdW4gcmVxdWVzdENoaWxkRm9jdXMoY2hpbGQ6IFZpZXc/LCBmb2N1c2VkOiBWaWV3PykgewogICAgICAgIGlzUmVxdWVzdENoaWxkRm9jdXMgPSB0cnVlCiAgICAgICAgc3VwZXIucmVxdWVzdENoaWxkRm9jdXMoY2hpbGQsIGZvY3VzZWQpCiAgICAgICAgaXNSZXF1ZXN0Q2hpbGRGb2N1cyA9IGZhbHNlCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGNvbXB1dGVTY3JvbGxEZWx0YVRvR2V0Q2hpbGRSZWN0T25TY3JlZW4ocmVjdDogUmVjdD8pOiBJbnQgewogICAgICAgIGlmIChpc1JlcXVlc3RDaGlsZEZvY3VzKSB7CiAgICAgICAgICAgIHJldHVybiAwCiAgICAgICAgfQogICAgICAgIHJldHVybiBzdXBlci5jb21wdXRlU2Nyb2xsRGVsdGFUb0dldENoaWxkUmVjdE9uU2NyZWVuKHJlY3QpCiAgICB9Cgp9Cg==
+package io.legado.app.ui.widget
+
+import android.content.Context
+import android.graphics.Rect
+import android.util.AttributeSet
+import android.view.View
+import androidx.core.widget.NestedScrollView
+
+class NoChildScrollNestedScrollView @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null,
+) : NestedScrollView(context, attrs) {
+
+    private var isRequestChildFocus = false
+
+    override fun requestChildFocus(child: View?, focused: View?) {
+        isRequestChildFocus = true
+        super.requestChildFocus(child, focused)
+        isRequestChildFocus = false
+    }
+
+    override fun computeScrollDeltaToGetChildRectOnScreen(rect: Rect?): Int {
+        if (isRequestChildFocus) {
+            return 0
+        }
+        return super.computeScrollDeltaToGetChildRectOnScreen(rect)
+    }
+
+}

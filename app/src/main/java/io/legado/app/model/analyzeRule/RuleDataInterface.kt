@@ -1,1 +1,38 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlCgppbnRlcmZhY2UgUnVsZURhdGFJbnRlcmZhY2UgewoKICAgIHZhbCB2YXJpYWJsZU1hcDogSGFzaE1hcDxTdHJpbmcsIFN0cmluZz4KCiAgICBmdW4gcHV0VmFyaWFibGUoa2V5OiBTdHJpbmcsIHZhbHVlOiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGtleUV4aXN0ID0gdmFyaWFibGVNYXAuY29udGFpbnMoa2V5KQogICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAgdmFsdWUgPT0gbnVsbCAtPiB7CiAgICAgICAgICAgICAgICB2YXJpYWJsZU1hcC5yZW1vdmUoa2V5KQogICAgICAgICAgICAgICAgcHV0QmlnVmFyaWFibGUoa2V5LCBudWxsKQogICAgICAgICAgICAgICAga2V5RXhpc3QKICAgICAgICAgICAgfQoKICAgICAgICAgICAgdmFsdWUubGVuZ3RoIDwgMTAwMDAgLT4gewogICAgICAgICAgICAgICAgcHV0QmlnVmFyaWFibGUoa2V5LCBudWxsKQogICAgICAgICAgICAgICAgdmFyaWFibGVNYXBba2V5XSA9IHZhbHVlCiAgICAgICAgICAgICAgICB0cnVlCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgdmFyaWFibGVNYXAucmVtb3ZlKGtleSkKICAgICAgICAgICAgICAgIHB1dEJpZ1ZhcmlhYmxlKGtleSwgdmFsdWUpCiAgICAgICAgICAgICAgICBrZXlFeGlzdAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBwdXRCaWdWYXJpYWJsZShrZXk6IFN0cmluZywgdmFsdWU6IFN0cmluZz8pCgogICAgZnVuIGdldFZhcmlhYmxlKGtleTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gdmFyaWFibGVNYXBba2V5XSA/OiBnZXRCaWdWYXJpYWJsZShrZXkpID86ICIiCiAgICB9CgogICAgZnVuIGdldEJpZ1ZhcmlhYmxlKGtleTogU3RyaW5nKTogU3RyaW5nPwoKfQ==
+package io.legado.app.model.analyzeRule
+
+interface RuleDataInterface {
+
+    val variableMap: HashMap<String, String>
+
+    fun putVariable(key: String, value: String?): Boolean {
+        val keyExist = variableMap.contains(key)
+        return when {
+            value == null -> {
+                variableMap.remove(key)
+                putBigVariable(key, null)
+                keyExist
+            }
+
+            value.length < 10000 -> {
+                putBigVariable(key, null)
+                variableMap[key] = value
+                true
+            }
+
+            else -> {
+                variableMap.remove(key)
+                putBigVariable(key, value)
+                keyExist
+            }
+        }
+    }
+
+    fun putBigVariable(key: String, value: String?)
+
+    fun getVariable(key: String): String {
+        return variableMap[key] ?: getBigVariable(key) ?: ""
+    }
+
+    fun getBigVariable(key: String): String?
+
+}

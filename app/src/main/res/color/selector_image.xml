@@ -1,1 +1,7 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNlbGVjdG9yIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+CiAgICA8aXRlbSBhbmRyb2lkOnN0YXRlX2VuYWJsZWQ9ImZhbHNlIiBhbmRyb2lkOmNvbG9yPSJAY29sb3IvZGlzYWJsZWQiIC8+CiAgICA8aXRlbSBhbmRyb2lkOnN0YXRlX3ByZXNzZWQ9InRydWUiIGFuZHJvaWQ6Y29sb3I9IkBjb2xvci9idG5fYmdfcHJlc3MiIC8+CiAgICA8aXRlbSBhbmRyb2lkOnN0YXRlX2ZvY3VzZWQ9InRydWUiIGFuZHJvaWQ6Y29sb3I9IkBjb2xvci9idG5fYmdfcHJlc3NfMiIgLz4KICAgIDxpdGVtIGFuZHJvaWQ6Y29sb3I9IkBjb2xvci9wcmltYXJ5VGV4dCIgLz4KPC9zZWxlY3Rvcj4=
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:color="@color/disabled" />
+    <item android:state_pressed="true" android:color="@color/btn_bg_press" />
+    <item android:state_focused="true" android:color="@color/btn_bg_press_2" />
+    <item android:color="@color/primaryText" />
+</selector>

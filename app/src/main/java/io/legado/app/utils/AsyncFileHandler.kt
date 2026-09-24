@@ -1,1 +1,18 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmdsb2JhbEV4ZWN1dG9yCmltcG9ydCBqYXZhLnV0aWwubG9nZ2luZy5GaWxlSGFuZGxlcgppbXBvcnQgamF2YS51dGlsLmxvZ2dpbmcuTG9nUmVjb3JkCgpjbGFzcyBBc3luY0ZpbGVIYW5kbGVyKHBhdHRlcm46IFN0cmluZykgOiBGaWxlSGFuZGxlcihwYXR0ZXJuKSB7CgogICAgb3ZlcnJpZGUgZnVuIHB1Ymxpc2gocmVjb3JkOiBMb2dSZWNvcmQ/KSB7CiAgICAgICAgaWYgKCFpc0xvZ2dhYmxlKHJlY29yZCkpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGdsb2JhbEV4ZWN1dG9yLmV4ZWN1dGUgewogICAgICAgICAgICBzdXBlci5wdWJsaXNoKHJlY29yZCkKICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.utils
+
+import io.legado.app.help.globalExecutor
+import java.util.logging.FileHandler
+import java.util.logging.LogRecord
+
+class AsyncFileHandler(pattern: String) : FileHandler(pattern) {
+
+    override fun publish(record: LogRecord?) {
+        if (!isLoggable(record)) {
+            return
+        }
+        globalExecutor.execute {
+            super.publish(record)
+        }
+    }
+
+}

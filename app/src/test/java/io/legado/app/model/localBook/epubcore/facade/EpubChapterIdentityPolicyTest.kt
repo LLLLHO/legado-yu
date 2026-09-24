@@ -1,1 +1,67 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YkNoYXB0ZXJJZGVudGl0eVBvbGljeVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYHVybCBmcmFnbWVudCBpZGVudGl0eSB3aW5zIG92ZXIgc3RhbGUgZGF0YWJhc2UgaW5kZXhgKCkgewogICAgICAgIHZhbCBjYW5kaWRhdGVzID0gbGlzdE9mKAogICAgICAgICAgICBjaGFwdGVyKGluZGV4ID0gNCwgZnJhZ21lbnQgPSAicGFydC1hIiksCiAgICAgICAgICAgIGNoYXB0ZXIoaW5kZXggPSA1LCBmcmFnbWVudCA9ICJwYXJ0LWIiKQogICAgICAgICkKCiAgICAgICAgdmFsIHNlbGVjdGVkID0gRXB1YkNoYXB0ZXJJZGVudGl0eVBvbGljeS5zZWxlY3QoCiAgICAgICAgICAgIGNhbmRpZGF0ZXMgPSBjYW5kaWRhdGVzLAogICAgICAgICAgICBmcmFnbWVudElkID0gInBhcnQtYiIsCiAgICAgICAgICAgIHJlcXVlc3RlZEluZGV4ID0gNAogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDUsIHNlbGVjdGVkPy5pbmRleCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBkb2N1bWVudCBvd25lciByZXNvbHZlcyBhcmJpdHJhcnkgZnJhZ21lbnQgYmVmb3JlIGluZGV4IGZhbGxiYWNrYCgpIHsKICAgICAgICB2YWwgY2FuZGlkYXRlcyA9IGxpc3RPZigKICAgICAgICAgICAgY2hhcHRlcihpbmRleCA9IDgsIGZyYWdtZW50ID0gInBhcnQtYSIpLAogICAgICAgICAgICBjaGFwdGVyKGluZGV4ID0gOSwgZnJhZ21lbnQgPSAicGFydC1iIikKICAgICAgICApCgogICAgICAgIHZhbCBzZWxlY3RlZCA9IEVwdWJDaGFwdGVySWRlbnRpdHlQb2xpY3kuc2VsZWN0KAogICAgICAgICAgICBjYW5kaWRhdGVzID0gY2FuZGlkYXRlcywKICAgICAgICAgICAgZnJhZ21lbnRJZCA9ICJtaWRkbGUtb2YtYiIsCiAgICAgICAgICAgIHJlcXVlc3RlZEluZGV4ID0gOCwKICAgICAgICAgICAgb3duZXJJbmRleCA9IDkKICAgICAgICApCgogICAgICAgIGFzc2VydEVxdWFscyg5LCBzZWxlY3RlZD8uaW5kZXgpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgaW5kZXggcmVtYWlucyBmaW5hbCBmYWxsYmFjayB3aGVuIGlkZW50aXR5IGlzIHVuYXZhaWxhYmxlYCgpIHsKICAgICAgICB2YWwgY2FuZGlkYXRlcyA9IGxpc3RPZigKICAgICAgICAgICAgY2hhcHRlcihpbmRleCA9IDEyLCBmcmFnbWVudCA9IG51bGwpLAogICAgICAgICAgICBjaGFwdGVyKGluZGV4ID0gMTMsIGZyYWdtZW50ID0gbnVsbCkKICAgICAgICApCgogICAgICAgIHZhbCBzZWxlY3RlZCA9IEVwdWJDaGFwdGVySWRlbnRpdHlQb2xpY3kuc2VsZWN0KAogICAgICAgICAgICBjYW5kaWRhdGVzID0gY2FuZGlkYXRlcywKICAgICAgICAgICAgZnJhZ21lbnRJZCA9IG51bGwsCiAgICAgICAgICAgIHJlcXVlc3RlZEluZGV4ID0gMTMKICAgICAgICApCgogICAgICAgIGFzc2VydEVxdWFscygxMywgc2VsZWN0ZWQ/LmluZGV4KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNoYXB0ZXIoaW5kZXg6IEludCwgZnJhZ21lbnQ6IFN0cmluZz8pOiBCb29rQ2hhcHRlciB7CiAgICAgICAgcmV0dXJuIEJvb2tDaGFwdGVyKAogICAgICAgICAgICBib29rVXJsID0gImJvb2siLAogICAgICAgICAgICBpbmRleCA9IGluZGV4LAogICAgICAgICAgICB1cmwgPSAiT1BTL2NoYXB0ZXIueGh0bWwke2ZyYWdtZW50Py5sZXQgeyAiIyRpdCIgfS5vckVtcHR5KCl9IiwKICAgICAgICAgICAgdGl0bGUgPSAiQ2hhcHRlciAkaW5kZXgiLAogICAgICAgICAgICBzdGFydEZyYWdtZW50SWQgPSBmcmFnbWVudAogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.facade
+
+import io.legado.app.data.entities.BookChapter
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class EpubChapterIdentityPolicyTest {
+
+    @Test
+    fun `url fragment identity wins over stale database index`() {
+        val candidates = listOf(
+            chapter(index = 4, fragment = "part-a"),
+            chapter(index = 5, fragment = "part-b")
+        )
+
+        val selected = EpubChapterIdentityPolicy.select(
+            candidates = candidates,
+            fragmentId = "part-b",
+            requestedIndex = 4
+        )
+
+        assertEquals(5, selected?.index)
+    }
+
+    @Test
+    fun `document owner resolves arbitrary fragment before index fallback`() {
+        val candidates = listOf(
+            chapter(index = 8, fragment = "part-a"),
+            chapter(index = 9, fragment = "part-b")
+        )
+
+        val selected = EpubChapterIdentityPolicy.select(
+            candidates = candidates,
+            fragmentId = "middle-of-b",
+            requestedIndex = 8,
+            ownerIndex = 9
+        )
+
+        assertEquals(9, selected?.index)
+    }
+
+    @Test
+    fun `index remains final fallback when identity is unavailable`() {
+        val candidates = listOf(
+            chapter(index = 12, fragment = null),
+            chapter(index = 13, fragment = null)
+        )
+
+        val selected = EpubChapterIdentityPolicy.select(
+            candidates = candidates,
+            fragmentId = null,
+            requestedIndex = 13
+        )
+
+        assertEquals(13, selected?.index)
+    }
+
+    private fun chapter(index: Int, fragment: String?): BookChapter {
+        return BookChapter(
+            bookUrl = "book",
+            index = index,
+            url = "OPS/chapter.xhtml${fragment?.let { "#$it" }.orEmpty()}",
+            title = "Chapter $index",
+            startFragmentId = fragment
+        )
+    }
+}

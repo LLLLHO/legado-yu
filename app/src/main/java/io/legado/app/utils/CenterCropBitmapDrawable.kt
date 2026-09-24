@@ -1,1 +1,47 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LnJlcy5SZXNvdXJjZXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNhbnZhcwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvckZpbHRlcgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYWludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QaXhlbEZvcm1hdAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0RgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5EcmF3YWJsZQppbXBvcnQga290bGluLm1hdGgubWF4CgpjbGFzcyBDZW50ZXJDcm9wQml0bWFwRHJhd2FibGUoCiAgICByZXNvdXJjZXM6IFJlc291cmNlcywKICAgIHByaXZhdGUgdmFsIGJpdG1hcDogQml0bWFwCikgOiBEcmF3YWJsZSgpIHsKCiAgICBwcml2YXRlIHZhbCBwYWludCA9IFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRyBvciBQYWludC5GSUxURVJfQklUTUFQX0ZMQUcgb3IgUGFpbnQuRElUSEVSX0ZMQUcpCiAgICBwcml2YXRlIHZhbCBkcmF3UmVjdCA9IFJlY3RGKCkKCiAgICBvdmVycmlkZSBmdW4gZHJhdyhjYW52YXM6IENhbnZhcykgewogICAgICAgIHZhbCBib3VuZHMgPSBib3VuZHMKICAgICAgICBpZiAoYm91bmRzLmlzRW1wdHkgfHwgYml0bWFwLmlzUmVjeWNsZWQgfHwgYml0bWFwLndpZHRoIDw9IDAgfHwgYml0bWFwLmhlaWdodCA8PSAwKSByZXR1cm4KICAgICAgICB2YWwgc2NhbGUgPSBtYXgoCiAgICAgICAgICAgIGJvdW5kcy53aWR0aCgpLnRvRmxvYXQoKSAvIGJpdG1hcC53aWR0aC50b0Zsb2F0KCksCiAgICAgICAgICAgIGJvdW5kcy5oZWlnaHQoKS50b0Zsb2F0KCkgLyBiaXRtYXAuaGVpZ2h0LnRvRmxvYXQoKQogICAgICAgICkKICAgICAgICB2YWwgd2lkdGggPSBiaXRtYXAud2lkdGggKiBzY2FsZQogICAgICAgIHZhbCBoZWlnaHQgPSBiaXRtYXAuaGVpZ2h0ICogc2NhbGUKICAgICAgICB2YWwgbGVmdCA9IGJvdW5kcy5sZWZ0ICsgKGJvdW5kcy53aWR0aCgpIC0gd2lkdGgpIC8gMmYKICAgICAgICB2YWwgdG9wID0gYm91bmRzLnRvcCArIChib3VuZHMuaGVpZ2h0KCkgLSBoZWlnaHQpIC8gMmYKICAgICAgICBkcmF3UmVjdC5zZXQobGVmdCwgdG9wLCBsZWZ0ICsgd2lkdGgsIHRvcCArIGhlaWdodCkKICAgICAgICBjYW52YXMuZHJhd0JpdG1hcChiaXRtYXAsIG51bGwsIGRyYXdSZWN0LCBwYWludCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2V0QWxwaGEoYWxwaGE6IEludCkgewogICAgICAgIHBhaW50LmFscGhhID0gYWxwaGEKICAgICAgICBpbnZhbGlkYXRlU2VsZigpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldENvbG9yRmlsdGVyKGNvbG9yRmlsdGVyOiBDb2xvckZpbHRlcj8pIHsKICAgICAgICBwYWludC5jb2xvckZpbHRlciA9IGNvbG9yRmlsdGVyCiAgICAgICAgaW52YWxpZGF0ZVNlbGYoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRPcGFjaXR5KCk6IEludCA9IFBpeGVsRm9ybWF0LlRSQU5TTFVDRU5UCn0K
+package io.legado.app.utils
+
+import android.content.res.Resources
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.graphics.ColorFilter
+import android.graphics.Paint
+import android.graphics.PixelFormat
+import android.graphics.RectF
+import android.graphics.drawable.Drawable
+import kotlin.math.max
+
+class CenterCropBitmapDrawable(
+    resources: Resources,
+    private val bitmap: Bitmap
+) : Drawable() {
+
+    private val paint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG or Paint.DITHER_FLAG)
+    private val drawRect = RectF()
+
+    override fun draw(canvas: Canvas) {
+        val bounds = bounds
+        if (bounds.isEmpty || bitmap.isRecycled || bitmap.width <= 0 || bitmap.height <= 0) return
+        val scale = max(
+            bounds.width().toFloat() / bitmap.width.toFloat(),
+            bounds.height().toFloat() / bitmap.height.toFloat()
+        )
+        val width = bitmap.width * scale
+        val height = bitmap.height * scale
+        val left = bounds.left + (bounds.width() - width) / 2f
+        val top = bounds.top + (bounds.height() - height) / 2f
+        drawRect.set(left, top, left + width, top + height)
+        canvas.drawBitmap(bitmap, null, drawRect, paint)
+    }
+
+    override fun setAlpha(alpha: Int) {
+        paint.alpha = alpha
+        invalidateSelf()
+    }
+
+    override fun setColorFilter(colorFilter: ColorFilter?) {
+        paint.colorFilter = colorFilter
+        invalidateSelf()
+    }
+
+    override fun getOpacity(): Int = PixelFormat.TRANSLUCENT
+}

@@ -1,1 +1,40 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKCkBFbnRpdHkoCiAgICB0YWJsZU5hbWUgPSAiYm9va19haV9jaGFwdGVyX3N1bW1hcmllcyIsCiAgICBpbmRpY2VzID0gWwogICAgICAgIEluZGV4KHZhbHVlID0gWyJib29rVXJsIiwgImNoYXB0ZXJJbmRleCJdKSwKICAgICAgICBJbmRleCh2YWx1ZSA9IFsiYm9va1VybCIsICJjb250ZW50SGFzaCJdKQogICAgXQopCmRhdGEgY2xhc3MgQm9va0FpQ2hhcHRlclN1bW1hcnkoCiAgICBAUHJpbWFyeUtleQogICAgdmFsIGNhY2hlS2V5OiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIGJvb2tVcmw6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgYm9va05hbWU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFsIGNoYXB0ZXJJbmRleDogSW50ID0gMCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIGNoYXB0ZXJLZXk6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgY2hhcHRlclRpdGxlOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIGNvbnRlbnRIYXNoOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIG1vZGVsSWQ6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgbW9kZWxOYW1lOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIHN1bW1hcnk6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFsIGNyZWF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFsIHVwZGF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCikK
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(
+    tableName = "book_ai_chapter_summaries",
+    indices = [
+        Index(value = ["bookUrl", "chapterIndex"]),
+        Index(value = ["bookUrl", "contentHash"])
+    ]
+)
+data class BookAiChapterSummary(
+    @PrimaryKey
+    val cacheKey: String = "",
+    @ColumnInfo(defaultValue = "")
+    val bookUrl: String = "",
+    @ColumnInfo(defaultValue = "")
+    val bookName: String = "",
+    @ColumnInfo(defaultValue = "0")
+    val chapterIndex: Int = 0,
+    @ColumnInfo(defaultValue = "")
+    val chapterKey: String = "",
+    @ColumnInfo(defaultValue = "")
+    val chapterTitle: String = "",
+    @ColumnInfo(defaultValue = "")
+    val contentHash: String = "",
+    @ColumnInfo(defaultValue = "")
+    val modelId: String = "",
+    @ColumnInfo(defaultValue = "")
+    val modelName: String = "",
+    @ColumnInfo(defaultValue = "")
+    val summary: String = "",
+    @ColumnInfo(defaultValue = "0")
+    val createdAt: Long = System.currentTimeMillis(),
+    @ColumnInfo(defaultValue = "0")
+    val updatedAt: Long = System.currentTimeMillis()
+)

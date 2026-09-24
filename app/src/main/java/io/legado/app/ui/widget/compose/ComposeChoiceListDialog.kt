@@ -1,1 +1,139 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlCgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudmlldy5MYXlvdXRJbmZsYXRlcgppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHRJbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuTGF6eUNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuaXRlbXNJbmRleGVkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuTGF1bmNoZWRFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Db21wb3NlVmlldwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5WaWV3Q29tcG9zaXRpb25TdHJhdGVneQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCgpjbGFzcyBDb21wb3NlQ2hvaWNlTGlzdERpYWxvZyA6IENvbXBvc2VEaWFsb2dGcmFnbWVudCgpIHsKCiAgICBwcml2YXRlIHZhciBvblNlbGVjdGVkOiAoKEludCkgLT4gVW5pdCk/ID0gbnVsbAoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZVZpZXcoCiAgICAgICAgaW5mbGF0ZXI6IExheW91dEluZmxhdGVyLAogICAgICAgIGNvbnRhaW5lcjogVmlld0dyb3VwPywKICAgICAgICBzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8KICAgICk6IFZpZXcgewogICAgICAgIHZhbCBhcmdzID0gYXJndW1lbnRzID86IEJ1bmRsZSgpCiAgICAgICAgcmV0dXJuIENvbXBvc2VWaWV3KHJlcXVpcmVDb250ZXh0KCkpLmFwcGx5IHsKICAgICAgICAgICAgc2V0Vmlld0NvbXBvc2l0aW9uU3RyYXRlZ3koVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kuRGlzcG9zZU9uVmlld1RyZWVMaWZlY3ljbGVEZXN0cm95ZWQpCiAgICAgICAgICAgIHNldENvbnRlbnQgewogICAgICAgICAgICAgICAgTGF1bmNoZWRFZmZlY3Qob25TZWxlY3RlZCA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKG9uU2VsZWN0ZWQgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgICAgICBkaXNtaXNzQWxsb3dpbmdTdGF0ZUxvc3MoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCBzdHlsZSA9IHJlbWVtYmVyQXBwRGlhbG9nU3R5bGUoKQogICAgICAgICAgICAgICAgdmFsIGxhYmVscyA9IHJlbWVtYmVyIHsKICAgICAgICAgICAgICAgICAgICBhcmdzLmdldFN0cmluZ0FycmF5TGlzdChBUkdfTEFCRUxTKT8udG9MaXN0KCkub3JFbXB0eSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgZGVzY3JpcHRpb25zID0gcmVtZW1iZXIgewogICAgICAgICAgICAgICAgICAgIGFyZ3MuZ2V0U3RyaW5nQXJyYXlMaXN0KEFSR19ERVNDUklQVElPTlMpPy50b0xpc3QoKS5vckVtcHR5KCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCBpY29uTmFtZXMgPSByZW1lbWJlciB7CiAgICAgICAgICAgICAgICAgICAgYXJncy5nZXRTdHJpbmdBcnJheUxpc3QoQVJHX0lDT05fTkFNRVMpPy50b0xpc3QoKS5vckVtcHR5KCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCBzZWxlY3RlZEluZGV4ID0gYXJncy5nZXRJbnQoQVJHX1NFTEVDVEVEX0lOREVYKQogICAgICAgICAgICAgICAgdmFsIG5lZ2F0aXZlVGV4dCA9IGFyZ3MuZ2V0U3RyaW5nKEFSR19ORUdBVElWRV9URVhUKQogICAgICAgICAgICAgICAgICAgIC5vckVtcHR5KCkKICAgICAgICAgICAgICAgICAgICAuaWZCbGFuayB7IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNhbmNlbCkgfQogICAgICAgICAgICAgICAgQXBwRGlhbG9nRnJhbWUoCiAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBhcmdzLmdldFN0cmluZyhBUkdfVElUTEUpLm9yRW1wdHkoKSwKICAgICAgICAgICAgICAgICAgICBtZXNzYWdlID0gYXJncy5nZXRTdHJpbmcoQVJHX01FU1NBR0UpLAogICAgICAgICAgICAgICAgICAgIHNjcm9sbENvbnRlbnQgPSBmYWxzZSwKICAgICAgICAgICAgICAgICAgICBjb250ZW50ID0gewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgcGFsZXR0ZSA9IHN0eWxlLnRvTWl1aXhQYWxldHRlKCkKICAgICAgICAgICAgICAgICAgICAgICAgTGF6eUNvbHVtbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuaGVpZ2h0SW4obWF4ID0gNDIwLmRwKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg2LmRwKQogICAgICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW1zSW5kZXhlZChsYWJlbHMpIHsgaW5kZXgsIGxhYmVsIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgTGVnYWRvTWl1aXhDaG9pY2VSb3coCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBsYWJlbCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWQgPSBzZWxlY3RlZEluZGV4ID09IGluZGV4LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzaG93U2VsZWN0ZWRNYXJrID0gc2VsZWN0ZWRJbmRleCA+PSAwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwYWxldHRlID0gcGFsZXR0ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRpc21pc3NBbGxvd2luZ1N0YXRlTG9zcygpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvblNlbGVjdGVkPy5pbnZva2UoaW5kZXgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9uID0gZGVzY3JpcHRpb25zLmdldE9yTnVsbChpbmRleCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1pbkhlaWdodCA9IDQyLmRwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBsZWFkaW5nSWNvbk5hbWUgPSBpY29uTmFtZXMuZ2V0T3JOdWxsKGluZGV4KT8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIGFjdGlvbnMgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBwYWxldHRlID0gc3R5bGUudG9NaXVpeFBhbGV0dGUoKQogICAgICAgICAgICAgICAgICAgICAgICBMZWdhZG9NaXVpeEFjdGlvbkJ1dHRvbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBuZWdhdGl2ZVRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwYWxldHRlID0gcGFsZXR0ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IGRpc21pc3NBbGxvd2luZ1N0YXRlTG9zcygpIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb3JuZXJSYWRpdXMgPSBzdHlsZS5hY3Rpb25SYWRpdXMKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci53aWR0aCgwLmRwKSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgZnVuIGNyZWF0ZSgKICAgICAgICAgICAgdGl0bGU6IFN0cmluZywKICAgICAgICAgICAgbGFiZWxzOiBMaXN0PFN0cmluZz4sCiAgICAgICAgICAgIHNlbGVjdGVkSW5kZXg6IEludCA9IC0xLAogICAgICAgICAgICBtZXNzYWdlOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICAgICAgZGVzY3JpcHRpb25zOiBMaXN0PFN0cmluZz4gPSBlbXB0eUxpc3QoKSwKICAgICAgICAgICAgaWNvbk5hbWVzOiBMaXN0PFN0cmluZz4gPSBlbXB0eUxpc3QoKSwKICAgICAgICAgICAgbmVnYXRpdmVUZXh0OiBTdHJpbmcsCiAgICAgICAgICAgIG9uU2VsZWN0ZWQ6IChJbnQpIC0+IFVuaXQKICAgICAgICApOiBDb21wb3NlQ2hvaWNlTGlzdERpYWxvZyB7CiAgICAgICAgICAgIHZhbCBzYWZlTGFiZWxzID0gbGFiZWxzLnRvTGlzdCgpCiAgICAgICAgICAgIHZhbCBzYWZlRGVzY3JpcHRpb25zID0gTGlzdChzYWZlTGFiZWxzLnNpemUpIHsgaW5kZXggLT4KICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9ucy5nZXRPck51bGwoaW5kZXgpLm9yRW1wdHkoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBzYWZlSWNvbk5hbWVzID0gTGlzdChzYWZlTGFiZWxzLnNpemUpIHsgaW5kZXggLT4KICAgICAgICAgICAgICAgIGljb25OYW1lcy5nZXRPck51bGwoaW5kZXgpLm9yRW1wdHkoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBDb21wb3NlQ2hvaWNlTGlzdERpYWxvZygpLmFwcGx5IHsKICAgICAgICAgICAgICAgIGFyZ3VtZW50cyA9IEJ1bmRsZSgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICBwdXRTdHJpbmcoQVJHX1RJVExFLCB0aXRsZSkKICAgICAgICAgICAgICAgICAgICBwdXRTdHJpbmdBcnJheUxpc3QoQVJHX0xBQkVMUywgQXJyYXlMaXN0KHNhZmVMYWJlbHMpKQogICAgICAgICAgICAgICAgICAgIHB1dEludChBUkdfU0VMRUNURURfSU5ERVgsIHNlbGVjdGVkSW5kZXgpCiAgICAgICAgICAgICAgICAgICAgcHV0U3RyaW5nKEFSR19NRVNTQUdFLCBtZXNzYWdlKQogICAgICAgICAgICAgICAgICAgIHB1dFN0cmluZ0FycmF5TGlzdChBUkdfREVTQ1JJUFRJT05TLCBBcnJheUxpc3Qoc2FmZURlc2NyaXB0aW9ucykpCiAgICAgICAgICAgICAgICAgICAgcHV0U3RyaW5nQXJyYXlMaXN0KEFSR19JQ09OX05BTUVTLCBBcnJheUxpc3Qoc2FmZUljb25OYW1lcykpCiAgICAgICAgICAgICAgICAgICAgcHV0U3RyaW5nKEFSR19ORUdBVElWRV9URVhULCBuZWdhdGl2ZVRleHQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB0aGlzLm9uU2VsZWN0ZWQgPSBvblNlbGVjdGVkCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFSR19USVRMRSA9ICJ0aXRsZSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBUkdfTEFCRUxTID0gImxhYmVscyIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBUkdfU0VMRUNURURfSU5ERVggPSAic2VsZWN0ZWRJbmRleCIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBUkdfTUVTU0FHRSA9ICJtZXNzYWdlIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFSR19ERVNDUklQVElPTlMgPSAiZGVzY3JpcHRpb25zIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFSR19JQ09OX05BTUVTID0gImljb25OYW1lcyIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBUkdfTkVHQVRJVkVfVEVYVCA9ICJuZWdhdGl2ZVRleHQiCiAgICB9Cn0K
+package io.legado.app.ui.widget.compose
+
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import io.legado.app.R
+
+class ComposeChoiceListDialog : ComposeDialogFragment() {
+
+    private var onSelected: ((Int) -> Unit)? = null
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View {
+        val args = arguments ?: Bundle()
+        return ComposeView(requireContext()).apply {
+            setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+            setContent {
+                LaunchedEffect(onSelected == null) {
+                    if (onSelected == null) {
+                        dismissAllowingStateLoss()
+                    }
+                }
+                val style = rememberAppDialogStyle()
+                val labels = remember {
+                    args.getStringArrayList(ARG_LABELS)?.toList().orEmpty()
+                }
+                val descriptions = remember {
+                    args.getStringArrayList(ARG_DESCRIPTIONS)?.toList().orEmpty()
+                }
+                val iconNames = remember {
+                    args.getStringArrayList(ARG_ICON_NAMES)?.toList().orEmpty()
+                }
+                val selectedIndex = args.getInt(ARG_SELECTED_INDEX)
+                val negativeText = args.getString(ARG_NEGATIVE_TEXT)
+                    .orEmpty()
+                    .ifBlank { stringResource(R.string.cancel) }
+                AppDialogFrame(
+                    title = args.getString(ARG_TITLE).orEmpty(),
+                    message = args.getString(ARG_MESSAGE),
+                    scrollContent = false,
+                    content = {
+                        val palette = style.toMiuixPalette()
+                        LazyColumn(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .heightIn(max = 420.dp),
+                            verticalArrangement = Arrangement.spacedBy(6.dp)
+                        ) {
+                            itemsIndexed(labels) { index, label ->
+                                LegadoMiuixChoiceRow(
+                                    text = label,
+                                    selected = selectedIndex == index,
+                                    showSelectedMark = selectedIndex >= 0,
+                                    palette = palette,
+                                    onClick = {
+                                        dismissAllowingStateLoss()
+                                        onSelected?.invoke(index)
+                                    },
+                                    description = descriptions.getOrNull(index),
+                                    minHeight = 42.dp,
+                                    leadingIconName = iconNames.getOrNull(index)?.takeIf { it.isNotBlank() }
+                                )
+                            }
+                        }
+                    },
+                    actions = {
+                        val palette = style.toMiuixPalette()
+                        LegadoMiuixActionButton(
+                            text = negativeText,
+                            palette = palette,
+                            onClick = { dismissAllowingStateLoss() },
+                            cornerRadius = style.actionRadius
+                        )
+                        Spacer(modifier = Modifier.width(0.dp))
+                    }
+                )
+            }
+        }
+    }
+
+    companion object {
+        fun create(
+            title: String,
+            labels: List<String>,
+            selectedIndex: Int = -1,
+            message: String? = null,
+            descriptions: List<String> = emptyList(),
+            iconNames: List<String> = emptyList(),
+            negativeText: String,
+            onSelected: (Int) -> Unit
+        ): ComposeChoiceListDialog {
+            val safeLabels = labels.toList()
+            val safeDescriptions = List(safeLabels.size) { index ->
+                descriptions.getOrNull(index).orEmpty()
+            }
+            val safeIconNames = List(safeLabels.size) { index ->
+                iconNames.getOrNull(index).orEmpty()
+            }
+            return ComposeChoiceListDialog().apply {
+                arguments = Bundle().apply {
+                    putString(ARG_TITLE, title)
+                    putStringArrayList(ARG_LABELS, ArrayList(safeLabels))
+                    putInt(ARG_SELECTED_INDEX, selectedIndex)
+                    putString(ARG_MESSAGE, message)
+                    putStringArrayList(ARG_DESCRIPTIONS, ArrayList(safeDescriptions))
+                    putStringArrayList(ARG_ICON_NAMES, ArrayList(safeIconNames))
+                    putString(ARG_NEGATIVE_TEXT, negativeText)
+                }
+                this.onSelected = onSelected
+            }
+        }
+
+        private const val ARG_TITLE = "title"
+        private const val ARG_LABELS = "labels"
+        private const val ARG_SELECTED_INDEX = "selectedIndex"
+        private const val ARG_MESSAGE = "message"
+        private const val ARG_DESCRIPTIONS = "descriptions"
+        private const val ARG_ICON_NAMES = "iconNames"
+        private const val ARG_NEGATIVE_TEXT = "negativeText"
+    }
+}

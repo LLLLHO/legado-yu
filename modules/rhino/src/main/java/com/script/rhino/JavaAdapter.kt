@@ -1,1 +1,104 @@
-LyoKICogQ29weXJpZ2h0IChjKSAyMDA1LCAyMDA2LCBPcmFjbGUgYW5kL29yIGl0cyBhZmZpbGlhdGVzLiBBbGwgcmlnaHRzIHJlc2VydmVkLgogKiBETyBOT1QgQUxURVIgT1IgUkVNT1ZFIENPUFlSSUdIVCBOT1RJQ0VTIE9SIFRISVMgRklMRSBIRUFERVIuCiAqCiAqIFRoaXMgY29kZSBpcyBmcmVlIHNvZnR3YXJlOyB5b3UgY2FuIHJlZGlzdHJpYnV0ZSBpdCBhbmQvb3IgbW9kaWZ5IGl0CiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgdmVyc2lvbiAyIG9ubHksIGFzCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLiAgT3JhY2xlIGRlc2lnbmF0ZXMgdGhpcwogKiBwYXJ0aWN1bGFyIGZpbGUgYXMgc3ViamVjdCB0byB0aGUgIkNsYXNzcGF0aCIgZXhjZXB0aW9uIGFzIHByb3ZpZGVkCiAqIGJ5IE9yYWNsZSBpbiB0aGUgTElDRU5TRSBmaWxlIHRoYXQgYWNjb21wYW5pZWQgdGhpcyBjb2RlLgogKgogKiBUaGlzIGNvZGUgaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQKICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yCiAqIEZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFLiAgU2VlIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZQogKiB2ZXJzaW9uIDIgZm9yIG1vcmUgZGV0YWlscyAoYSBjb3B5IGlzIGluY2x1ZGVkIGluIHRoZSBMSUNFTlNFIGZpbGUgdGhhdAogKiBhY2NvbXBhbmllZCB0aGlzIGNvZGUpLgogKgogKiBZb3Ugc2hvdWxkIGhhdmUgcmVjZWl2ZWQgYSBjb3B5IG9mIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZSB2ZXJzaW9uCiAqIDIgYWxvbmcgd2l0aCB0aGlzIHdvcms7IGlmIG5vdCwgd3JpdGUgdG8gdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbiwKICogSW5jLiwgNTEgRnJhbmtsaW4gU3QsIEZpZnRoIEZsb29yLCBCb3N0b24sIE1BIDAyMTEwLTEzMDEgVVNBLgogKgogKiBQbGVhc2UgY29udGFjdCBPcmFjbGUsIDUwMCBPcmFjbGUgUGFya3dheSwgUmVkd29vZCBTaG9yZXMsIENBIDk0MDY1IFVTQQogKiBvciB2aXNpdCB3d3cub3JhY2xlLmNvbSBpZiB5b3UgbmVlZCBhZGRpdGlvbmFsIGluZm9ybWF0aW9uIG9yIGhhdmUgYW55CiAqIHF1ZXN0aW9ucy4KICovCnBhY2thZ2UgY29tLnNjcmlwdC5yaGlubwoKaW1wb3J0IGNvbS5zY3JpcHQuSW52b2NhYmxlCmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0LioKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuRnVuY3Rpb24KCi8qKgogKiBUaGlzIGNsYXNzIGltcGxlbWVudHMgUmhpbm8tbGlrZSBKYXZhQWRhcHRlciB0byBoZWxwIGltcGxlbWVudCBhIEphdmEKICogaW50ZXJmYWNlIGluIEphdmFTY3JpcHQuIFdlIHN1cHBvcnQgdGhpcyB1c2luZyBJbnZvY2FibGUuZ2V0SW50ZXJmYWNlLgogKiBVc2luZyB0aGlzIEphdmFBZGFwdGVyLCBzY3JpcHQgYXV0aG9yIGNvdWxkIHdyaXRlOgogKgogKgogKiB2YXIgciA9IG5ldyBqYXZhLmxhbmcuUnVubmFibGUoKSB7CiAqIHJ1bjogZnVuY3Rpb24oKSB7IHNjcmlwdC4uLiB9CiAqIH07CiAqCiAqCiAqIHIucnVuKCk7CiAqIG5ldyBqYXZhLmxhbmcuVGhyZWFkKHIpLnN0YXJ0KCk7CiAqCiAqCiAqIE5vdGUgdGhhdCBSaGlubydzIEphdmFBZGFwdGVyIHN1cHBvcnQgYWxsb3dzIGV4dGVuZGluZyBhIEphdmEgY2xhc3MgYW5kL29yCiAqIGltcGxlbWVudGluZyBvbmUgb3IgbW9yZSBpbnRlcmZhY2VzLiBUaGlzIEphdmFBZGFwdGVyIGltcGxlbWVudGF0aW9uIGRvZXMKICogbm90IHN1cHBvcnQgdGhlc2UuCiAqCiAqIEBhdXRob3IgQS4gU3VuZGFyYXJhamFuCiAqIEBzaW5jZSAxLjYKICovCkBTdXBwcmVzcygiVU5VU0VEX1BBUkFNRVRFUiIpCmludGVybmFsIGNsYXNzIEphdmFBZGFwdGVyIHByaXZhdGUgY29uc3RydWN0b3IocHJpdmF0ZSB2YWwgZW5naW5lOiBJbnZvY2FibGUpIDogU2NyaXB0YWJsZU9iamVjdCgpLAogICAgRnVuY3Rpb24gewogICAgb3ZlcnJpZGUgZnVuIGdldENsYXNzTmFtZSgpOiBTdHJpbmcgewogICAgICAgIHJldHVybiAiSmF2YUFkYXB0ZXIiCiAgICB9CgogICAgQFRocm93cyhSaGlub0V4Y2VwdGlvbjo6Y2xhc3MpCiAgICBvdmVycmlkZSBmdW4gY2FsbChjeDogQ29udGV4dCwgc2NvcGU6IFNjcmlwdGFibGUsIHRoaXNPYmo6IFNjcmlwdGFibGUsIGFyZ3M6IEFycmF5PEFueT4pOiBBbnkgewogICAgICAgIHJldHVybiBjb25zdHJ1Y3QoY3gsIHNjb3BlLCBhcmdzKQogICAgfQoKICAgIEBUaHJvd3MoUmhpbm9FeGNlcHRpb246OmNsYXNzKQogICAgb3ZlcnJpZGUgZnVuIGNvbnN0cnVjdChjeDogQ29udGV4dCwgc2NvcGU6IFNjcmlwdGFibGUsIGFyZ3M6IEFycmF5PEFueT4pOiBTY3JpcHRhYmxlIHsKICAgICAgICByZXR1cm4gaWYgKGFyZ3Muc2l6ZSA9PSAyKSB7CiAgICAgICAgICAgIHZhciBjbGF6ejogQ2xhc3M8Kj4/ID0gbnVsbAogICAgICAgICAgICB2YWwgb2JqID0gYXJnc1swXQogICAgICAgICAgICBpZiAob2JqIGlzIFdyYXBwZXIpIHsKICAgICAgICAgICAgICAgIHZhbCBvID0gb2JqLnVud3JhcCgpCiAgICAgICAgICAgICAgICBpZiAobyBpcyBDbGFzczwqPiAmJiBvLmlzSW50ZXJmYWNlKSB7CiAgICAgICAgICAgICAgICAgICAgY2xhenogPSBvCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSBpZiAob2JqIGlzIENsYXNzPCo+ICYmIG9iai5pc0ludGVyZmFjZSkgewogICAgICAgICAgICAgICAgY2xhenogPSBvYmoKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoY2xhenogPT0gbnVsbCkgewogICAgICAgICAgICAgICAgdGhyb3cgQ29udGV4dC5yZXBvcnRSdW50aW1lRXJyb3IoIkphdmFBZGFwdGVyOiBmaXJzdCBhcmcgc2hvdWxkIGJlIGludGVyZmFjZSBDbGFzcyIpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB2YWwgdG9wTGV2ZWwgPSBnZXRUb3BMZXZlbFNjb3BlKHNjb3BlKQogICAgICAgICAgICAgICAgQ29udGV4dC50b09iamVjdCgKICAgICAgICAgICAgICAgICAgICBlbmdpbmUuZ2V0SW50ZXJmYWNlKGFyZ3NbMV0sIGNsYXp6KSwKICAgICAgICAgICAgICAgICAgICB0b3BMZXZlbAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdGhyb3cgQ29udGV4dC5yZXBvcnRSdW50aW1lRXJyb3IoIkphdmFBZGFwdGVyIHJlcXVpcmVzIHR3byBhcmd1bWVudHMiKQogICAgICAgIH0KICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBASnZtU3RhdGljCiAgICAgICAgQFRocm93cyhSaGlub0V4Y2VwdGlvbjo6Y2xhc3MpCiAgICAgICAgZnVuIGluaXQoY3g6IENvbnRleHQsIHNjb3BlOiBTY3JpcHRhYmxlLCBzZWFsZWQ6IEJvb2xlYW4pIHsKICAgICAgICAgICAgdmFsIHRvcExldmVsID0gc2NvcGUgYXMgUmhpbm9Ub3BMZXZlbAogICAgICAgICAgICB2YWwgZW5naW5lOiBJbnZvY2FibGUgPSB0b3BMZXZlbC5zY3JpcHRFbmdpbmUKICAgICAgICAgICAgdmFsIG9iaiA9IEphdmFBZGFwdGVyKGVuZ2luZSkKICAgICAgICAgICAgb2JqLnBhcmVudFNjb3BlID0gc2NvcGUKICAgICAgICAgICAgb2JqLnByb3RvdHlwZSA9IGdldEZ1bmN0aW9uUHJvdG90eXBlKHNjb3BlKQogICAgICAgICAgICBwdXRQcm9wZXJ0eSh0b3BMZXZlbCwgIkphdmFBZGFwdGVyIiwgb2JqKQogICAgICAgIH0KICAgIH0KfQ==
+/*
+ * Copyright (c) 2005, 2006, Oracle and/or its affiliates. All rights reserved.
+ * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
+ *
+ * This code is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU General Public License version 2 only, as
+ * published by the Free Software Foundation.  Oracle designates this
+ * particular file as subject to the "Classpath" exception as provided
+ * by Oracle in the LICENSE file that accompanied this code.
+ *
+ * This code is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
+ * version 2 for more details (a copy is included in the LICENSE file that
+ * accompanied this code).
+ *
+ * You should have received a copy of the GNU General Public License version
+ * 2 along with this work; if not, write to the Free Software Foundation,
+ * Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA.
+ *
+ * Please contact Oracle, 500 Oracle Parkway, Redwood Shores, CA 94065 USA
+ * or visit www.oracle.com if you need additional information or have any
+ * questions.
+ */
+package com.script.rhino
+
+import com.script.Invocable
+import org.mozilla.javascript.*
+import org.mozilla.javascript.Function
+
+/**
+ * This class implements Rhino-like JavaAdapter to help implement a Java
+ * interface in JavaScript. We support this using Invocable.getInterface.
+ * Using this JavaAdapter, script author could write:
+ *
+ *
+ * var r = new java.lang.Runnable() {
+ * run: function() { script... }
+ * };
+ *
+ *
+ * r.run();
+ * new java.lang.Thread(r).start();
+ *
+ *
+ * Note that Rhino's JavaAdapter support allows extending a Java class and/or
+ * implementing one or more interfaces. This JavaAdapter implementation does
+ * not support these.
+ *
+ * @author A. Sundararajan
+ * @since 1.6
+ */
+@Suppress("UNUSED_PARAMETER")
+internal class JavaAdapter private constructor(private val engine: Invocable) : ScriptableObject(),
+    Function {
+    override fun getClassName(): String {
+        return "JavaAdapter"
+    }
+
+    @Throws(RhinoException::class)
+    override fun call(cx: Context, scope: Scriptable, thisObj: Scriptable, args: Array<Any>): Any {
+        return construct(cx, scope, args)
+    }
+
+    @Throws(RhinoException::class)
+    override fun construct(cx: Context, scope: Scriptable, args: Array<Any>): Scriptable {
+        return if (args.size == 2) {
+            var clazz: Class<*>? = null
+            val obj = args[0]
+            if (obj is Wrapper) {
+                val o = obj.unwrap()
+                if (o is Class<*> && o.isInterface) {
+                    clazz = o
+                }
+            } else if (obj is Class<*> && obj.isInterface) {
+                clazz = obj
+            }
+            if (clazz == null) {
+                throw Context.reportRuntimeError("JavaAdapter: first arg should be interface Class")
+            } else {
+                val topLevel = getTopLevelScope(scope)
+                Context.toObject(
+                    engine.getInterface(args[1], clazz),
+                    topLevel
+                )
+            }
+        } else {
+            throw Context.reportRuntimeError("JavaAdapter requires two arguments")
+        }
+    }
+
+    companion object {
+        @JvmStatic
+        @Throws(RhinoException::class)
+        fun init(cx: Context, scope: Scriptable, sealed: Boolean) {
+            val topLevel = scope as RhinoTopLevel
+            val engine: Invocable = topLevel.scriptEngine
+            val obj = JavaAdapter(engine)
+            obj.parentScope = scope
+            obj.prototype = getFunctionPrototype(scope)
+            putProperty(topLevel, "JavaAdapter", obj)
+        }
+    }
+}

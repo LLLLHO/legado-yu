@@ -1,1 +1,9 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGluc2V0IHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+CiAgICA8c2hhcGU+CiAgICAgICAgPHNpemUgYW5kcm9pZDp3aWR0aD0iMC41ZHAiIC8+CiAgICAgICAgPCEtLeWIhuWJsue6v+eahOminOiJsi0tPgogICAgICAgIDxzb2xpZCBhbmRyb2lkOmNvbG9yPSJAY29sb3IvYmdfZGl2aWRlcl9saW5lIiAvPgogICAgPC9zaGFwZT4KCjwvaW5zZXQ+
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android">
+    <shape>
+        <size android:width="0.5dp" />
+        <!--分割线的颜色-->
+        <solid android:color="@color/bg_divider_line" />
+    </shape>
+
+</inset>

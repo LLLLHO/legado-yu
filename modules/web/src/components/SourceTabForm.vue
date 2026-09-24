@@ -1,1 +1,89 @@
-PHRlbXBsYXRlPgogIDxlbC10YWJzIGlkPSJzb3VyY2UtZWRpdCI+CiAgICA8ZWwtdGFiLXBhbmUKICAgICAgdi1mb3I9InsgbmFtZSwgY2hpbGRyZW4gfSBpbiBPYmplY3QudmFsdWVzKGNvbmZpZykiCiAgICAgIDpsYWJlbD0ibmFtZSIKICAgICAgOmtleT0ibmFtZSIKICAgID4KICAgICAgPGVsLWZvcm0gbGFiZWwtcG9zaXRpb249InJpZ2h0IiBsYWJlbC13aWR0aD0iYXV0byI+CiAgICAgICAgPGVsLWZvcm0taXRlbQogICAgICAgICAgdi1mb3I9InsKICAgICAgICAgICAgdHlwZSwKICAgICAgICAgICAgdGl0bGUsCiAgICAgICAgICAgIG5hbWVzcGFjZSwKICAgICAgICAgICAgaWQsCiAgICAgICAgICAgIGFycmF5LAogICAgICAgICAgICBoaW50LAogICAgICAgICAgICByZXF1aXJlZCA9IGZhbHNlLAogICAgICAgICAgfSBpbiBjaGlsZHJlbiIKICAgICAgICAgIDpsYWJlbD0idGl0bGUiCiAgICAgICAgICA6a2V5PSJ0aXRsZSIKICAgICAgICAgIDpyZXF1aXJlZD0icmVxdWlyZWQiCiAgICAgICAgPgogICAgICAgICAgPGVsLWlucHV0CiAgICAgICAgICAgIHYtaWY9InR5cGUgPT0gJ1N0cmluZycgJiYgdHlwZW9mIG5hbWVzcGFjZSA9PSAndW5kZWZpbmVkJyIKICAgICAgICAgICAgdHlwZT0idGV4dGFyZWEiCiAgICAgICAgICAgIHYtbW9kZWw9ImN1cnJlbnRTb3VyY2VbaWRdIgogICAgICAgICAgICA6cGxhY2Vob2xkZXI9ImhpbnQiCiAgICAgICAgICAgIGF1dG9zaXplCiAgICAgICAgICAvPgogICAgICAgICAgPGVsLWlucHV0CiAgICAgICAgICAgIHYtaWY9InR5cGUgPT0gJ1N0cmluZycgJiYgdHlwZW9mIG5hbWVzcGFjZSAhPSAndW5kZWZpbmVkJyIKICAgICAgICAgICAgdHlwZT0idGV4dGFyZWEiCiAgICAgICAgICAgIHYtbW9kZWw9ImN1cnJlbnRTb3VyY2VbbmFtZXNwYWNlXVtpZF0iCiAgICAgICAgICAgIDpwbGFjZWhvbGRlcj0iaGludCIKICAgICAgICAgICAgYXV0b3NpemUKICAgICAgICAgIC8+CgogICAgICAgICAgPGVsLXN3aXRjaAogICAgICAgICAgICB2LWlmPSIodHlwZSBhcyBzdHJpbmcpID09PSAnQm9vbGVhbiciCiAgICAgICAgICAgIHYtbW9kZWw9ImN1cnJlbnRTb3VyY2VbaWRdIgogICAgICAgICAgLz4KCiAgICAgICAgICA8ZWwtaW5wdXQtbnVtYmVyCiAgICAgICAgICAgIHYtaWY9Iih0eXBlIGFzIHN0cmluZykgPT09ICdOdW1iZXInIgogICAgICAgICAgICB2LW1vZGVsPSJjdXJyZW50U291cmNlW2lkXSIKICAgICAgICAgICAgOm1pbj0iMCIKICAgICAgICAgIC8+CgogICAgICAgICAgPGVsLXNlbGVjdAogICAgICAgICAgICB2LWlmPSIodHlwZSBhcyBzdHJpbmcpID09PSAnQXJyYXknIgogICAgICAgICAgICB2LW1vZGVsPSJjdXJyZW50U291cmNlW2lkXSIKICAgICAgICAgID4KICAgICAgICAgICAgPGVsLW9wdGlvbgogICAgICAgICAgICAgIHYtZm9yPSIob3B0aW9uTmFtZSwgaW5kZXgpIGluIGFycmF5IgogICAgICAgICAgICAgIDp2YWx1ZT0iaW5kZXgiCiAgICAgICAgICAgICAgOmtleT0ib3B0aW9uTmFtZSIKICAgICAgICAgICAgICA6bGFiZWw9Im9wdGlvbk5hbWUiCiAgICAgICAgICAgIC8+CiAgICAgICAgICA8L2VsLXNlbGVjdD4KICAgICAgICA8L2VsLWZvcm0taXRlbT4KICAgICAgPC9lbC1mb3JtPgogICAgPC9lbC10YWItcGFuZT4KICA8L2VsLXRhYnM+CjwvdGVtcGxhdGU+Cgo8c2NyaXB0IHNldHVwIGxhbmc9InRzIj4KaW1wb3J0IHR5cGUgeyBTb3VyY2VDb25maWcgfSBmcm9tICdAL2NvbmZpZy9zb3VyY2VDb25maWcnCgpjb25zdCBzdG9yZSA9IHVzZVNvdXJjZVN0b3JlKCkKZGVmaW5lUHJvcHM8eyBjb25maWc6IFNvdXJjZUNvbmZpZyB9PigpCgpjb25zdCBjdXJyZW50U291cmNlID0gY29tcHV0ZWQoKCkgPT4gc3RvcmUuY3VycmVudFNvdXJjZSkKLyogCuS/ruaUuWN1cnJlbnRTb3VyY2XnmoTlsZ7mgKcg5rKh5pyJ55u05o6l5L+u5pS55pys6LqrCmNvbnN0IHsgY3VycmVudFNvdXJjZSB9ID0gc3RvcmVUb1JlZnMoc3RvcmUpOwogKi8KPC9zY3JpcHQ+Cgo8c3R5bGUgbGFuZz0ic2NzcyIgc2NvcGVkPgo6ZGVlcCguZWwtdGFiLXBhbmUpIHsKICBoZWlnaHQ6IGNhbGMoMTAwdmggLSA1NXB4KTsKICBwYWRkaW5nLXRvcDogMTVweDsKICBwYWRkaW5nLXJpZ2h0OiA1cHg7CiAgb3ZlcmZsb3cteTogYXV0bzsKfQo6ZGVlcCguZWwtdGFic19faGVhZGVyKSB7CiAgbWFyZ2luOiAwOwp9Cjwvc3R5bGU+Cg==
+<template>
+  <el-tabs id="source-edit">
+    <el-tab-pane
+      v-for="{ name, children } in Object.values(config)"
+      :label="name"
+      :key="name"
+    >
+      <el-form label-position="right" label-width="auto">
+        <el-form-item
+          v-for="{
+            type,
+            title,
+            namespace,
+            id,
+            array,
+            hint,
+            required = false,
+          } in children"
+          :label="title"
+          :key="title"
+          :required="required"
+        >
+          <el-input
+            v-if="type == 'String' && typeof namespace == 'undefined'"
+            type="textarea"
+            v-model="currentSource[id]"
+            :placeholder="hint"
+            autosize
+          />
+          <el-input
+            v-if="type == 'String' && typeof namespace != 'undefined'"
+            type="textarea"
+            v-model="currentSource[namespace][id]"
+            :placeholder="hint"
+            autosize
+          />
+
+          <el-switch
+            v-if="(type as string) === 'Boolean'"
+            v-model="currentSource[id]"
+          />
+
+          <el-input-number
+            v-if="(type as string) === 'Number'"
+            v-model="currentSource[id]"
+            :min="0"
+          />
+
+          <el-select
+            v-if="(type as string) === 'Array'"
+            v-model="currentSource[id]"
+          >
+            <el-option
+              v-for="(optionName, index) in array"
+              :value="index"
+              :key="optionName"
+              :label="optionName"
+            />
+          </el-select>
+        </el-form-item>
+      </el-form>
+    </el-tab-pane>
+  </el-tabs>
+</template>
+
+<script setup lang="ts">
+import type { SourceConfig } from '@/config/sourceConfig'
+
+const store = useSourceStore()
+defineProps<{ config: SourceConfig }>()
+
+const currentSource = computed(() => store.currentSource)
+/* 
+修改currentSource的属性 没有直接修改本身
+const { currentSource } = storeToRefs(store);
+ */
+</script>
+
+<style lang="scss" scoped>
+:deep(.el-tab-pane) {
+  height: calc(100vh - 55px);
+  padding-top: 15px;
+  padding-right: 5px;
+  overflow-y: auto;
+}
+:deep(.el-tabs__header) {
+  margin: 0;
+}
+</style>

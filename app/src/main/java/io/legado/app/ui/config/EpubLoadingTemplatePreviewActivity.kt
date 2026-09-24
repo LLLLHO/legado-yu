@@ -1,1 +1,66 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5yZXMuQ29uZmlndXJhdGlvbgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuV2luZG93TWFuYWdlcgppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3LldpbmRvd0NvbXBhdAppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3LldpbmRvd0luc2V0c0NvbnRyb2xsZXJDb21wYXQKaW1wb3J0IGFuZHJvaWR4LnZpZXdiaW5kaW5nLlZpZXdCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkVwdWJMb2FkaW5nVGVtcGxhdGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViLkVwdWJMb2FkaW5nUHJldmlld1ZpZXcKCmNsYXNzIEVwdWJMb2FkaW5nVGVtcGxhdGVQcmV2aWV3QWN0aXZpdHkgOiBCYXNlQWN0aXZpdHk8Vmlld0JpbmRpbmc+KGltYWdlQmcgPSBmYWxzZSkgewogICAgcHJpdmF0ZSB2YWwgcHJldmlldyBieSBsYXp5IHsKICAgICAgICBFcHViTG9hZGluZ1ByZXZpZXdWaWV3KHRoaXMpLmFwcGx5IHsKICAgICAgICAgICAgZnVsbFNpemUgPSB0cnVlCiAgICAgICAgICAgIHRlbXBsYXRlID0gRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLmFsbCh0aGlzQEVwdWJMb2FkaW5nVGVtcGxhdGVQcmV2aWV3QWN0aXZpdHkpCiAgICAgICAgICAgICAgICAuZmlyc3RPck51bGwgeyBpdC5pZCA9PSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoInRlbXBsYXRlSWQiKSB9ID86IEVwdWJMb2FkaW5nVGVtcGxhdGUuZGVmYXVsdAogICAgICAgICAgICBuaWdodCA9IGludGVudC5nZXRCb29sZWFuRXh0cmEoIm5pZ2h0IiwgQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSkKICAgICAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gIiR7dGVtcGxhdGUubmFtZX3jgIIke2dldFN0cmluZyhSLnN0cmluZy5lcHViX2xvYWRpbmdfcHJldmlld19jbG9zZSl9IgogICAgICAgICAgICBzZXRPbkNsaWNrTGlzdGVuZXIgeyBmaW5pc2goKSB9CiAgICAgICAgfQogICAgfQogICAgb3ZlcnJpZGUgdmFsIGJpbmRpbmc6IFZpZXdCaW5kaW5nIGJ5IGxhenkgeyBvYmplY3QgOiBWaWV3QmluZGluZyB7CiAgICAgICAgb3ZlcnJpZGUgZnVuIGdldFJvb3QoKTogVmlldyA9IHByZXZpZXcKICAgIH0gfQoKICAgIG92ZXJyaWRlIGZ1biBvbkFjdGl2aXR5Q3JlYXRlZChzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pID0gYXBwbHlQcmV2aWV3QmFycygpCgogICAgb3ZlcnJpZGUgZnVuIG9uUmVzdW1lKCkgewogICAgICAgIHN1cGVyLm9uUmVzdW1lKCkKICAgICAgICBhcHBseVByZXZpZXdCYXJzKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25Db25maWd1cmF0aW9uQ2hhbmdlZChuZXdDb25maWc6IENvbmZpZ3VyYXRpb24pIHsKICAgICAgICBzdXBlci5vbkNvbmZpZ3VyYXRpb25DaGFuZ2VkKG5ld0NvbmZpZykKICAgICAgICBhcHBseVByZXZpZXdCYXJzKCkKICAgIH0KCiAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgIHByaXZhdGUgZnVuIGFwcGx5UHJldmlld0JhcnMoKSB7CiAgICAgICAgV2luZG93Q29tcGF0LnNldERlY29yRml0c1N5c3RlbVdpbmRvd3Mod2luZG93LCBmYWxzZSkKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IDI4KSB7CiAgICAgICAgICAgIHdpbmRvdy5hdHRyaWJ1dGVzID0gd2luZG93LmF0dHJpYnV0ZXMuYXBwbHkgewogICAgICAgICAgICAgICAgbGF5b3V0SW5EaXNwbGF5Q3V0b3V0TW9kZSA9IFdpbmRvd01hbmFnZXIuTGF5b3V0UGFyYW1zLkxBWU9VVF9JTl9ESVNQTEFZX0NVVE9VVF9NT0RFX1NIT1JUX0VER0VTCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgd2luZG93LnN0YXR1c0JhckNvbG9yID0gQ29sb3IuVFJBTlNQQVJFTlQKICAgICAgICB3aW5kb3cubmF2aWdhdGlvbkJhckNvbG9yID0gQ29sb3IuVFJBTlNQQVJFTlQKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IDI5KSB7CiAgICAgICAgICAgIHdpbmRvdy5pc1N0YXR1c0JhckNvbnRyYXN0RW5mb3JjZWQgPSBmYWxzZQogICAgICAgICAgICB3aW5kb3cuaXNOYXZpZ2F0aW9uQmFyQ29udHJhc3RFbmZvcmNlZCA9IGZhbHNlCiAgICAgICAgfQogICAgICAgIFdpbmRvd0luc2V0c0NvbnRyb2xsZXJDb21wYXQod2luZG93LCBwcmV2aWV3KS5hcHBseSB7CiAgICAgICAgICAgIHZhbCBwYWxldHRlID0gcHJldmlldy50ZW1wbGF0ZS5wYWxldHRlKHByZXZpZXcubmlnaHQpCiAgICAgICAgICAgIGlzQXBwZWFyYW5jZUxpZ2h0U3RhdHVzQmFycyA9IHBhbGV0dGUuZGFya1N0YXR1c0ljb25zCiAgICAgICAgICAgIGlzQXBwZWFyYW5jZUxpZ2h0TmF2aWdhdGlvbkJhcnMgPSBwYWxldHRlLmRhcmtOYXZpZ2F0aW9uSWNvbnMKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.config
+
+import android.content.res.Configuration
+import android.graphics.Color
+import android.os.Build
+import android.os.Bundle
+import android.view.View
+import android.view.WindowManager
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsControllerCompat
+import androidx.viewbinding.ViewBinding
+import io.legado.app.R
+import io.legado.app.base.BaseActivity
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.EpubLoadingTemplate
+import io.legado.app.help.config.EpubLoadingTemplateStore
+import io.legado.app.ui.book.read.epub.EpubLoadingPreviewView
+
+class EpubLoadingTemplatePreviewActivity : BaseActivity<ViewBinding>(imageBg = false) {
+    private val preview by lazy {
+        EpubLoadingPreviewView(this).apply {
+            fullSize = true
+            template = EpubLoadingTemplateStore.all(this@EpubLoadingTemplatePreviewActivity)
+                .firstOrNull { it.id == intent.getStringExtra("templateId") } ?: EpubLoadingTemplate.default
+            night = intent.getBooleanExtra("night", AppConfig.isNightTheme)
+            contentDescription = "${template.name}。${getString(R.string.epub_loading_preview_close)}"
+            setOnClickListener { finish() }
+        }
+    }
+    override val binding: ViewBinding by lazy { object : ViewBinding {
+        override fun getRoot(): View = preview
+    } }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) = applyPreviewBars()
+
+    override fun onResume() {
+        super.onResume()
+        applyPreviewBars()
+    }
+
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        applyPreviewBars()
+    }
+
+    @Suppress("DEPRECATION")
+    private fun applyPreviewBars() {
+        WindowCompat.setDecorFitsSystemWindows(window, false)
+        if (Build.VERSION.SDK_INT >= 28) {
+            window.attributes = window.attributes.apply {
+                layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_SHORT_EDGES
+            }
+        }
+        window.statusBarColor = Color.TRANSPARENT
+        window.navigationBarColor = Color.TRANSPARENT
+        if (Build.VERSION.SDK_INT >= 29) {
+            window.isStatusBarContrastEnforced = false
+            window.isNavigationBarContrastEnforced = false
+        }
+        WindowInsetsControllerCompat(window, preview).apply {
+            val palette = preview.template.palette(preview.night)
+            isAppearanceLightStatusBars = palette.darkStatusIcons
+            isAppearanceLightNavigationBars = palette.darkNavigationIcons
+        }
+    }
+}

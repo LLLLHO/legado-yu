@@ -1,1 +1,353 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFjdGl2aXR5CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkucmVzdWx0LmNvbnRyYWN0LkFjdGl2aXR5UmVzdWx0Q29udHJhY3RzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uQ29tcG9zZVZpZXcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5saWZlY3ljbGVTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZUFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5BY3Rpdml0eVRoZW1lTWFuYWdlQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5TaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLlNoYXJlTm90ZUltYWdlUmVuZGVyZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29kZS5Db2RlRWRpdEFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmZpbGUuSGFuZGxlRmlsZUNvbnRyYWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkFwcE1hbmFnZW1lbnRNZW51QWN0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkNvbXBvc2VBY3Rpb25MaXN0RGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkNvbXBvc2VDb25maXJtRGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnJlYWRCeXRlcwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5yZWFkVGV4dAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zaG93RGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5DYW5jZWxsYXRpb25FeGNlcHRpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBqYXZhLmlvLkZpbGUKCmNsYXNzIFNoYXJlTm90ZVRlbXBsYXRlTWFuYWdlQWN0aXZpdHkgOiBCYXNlQWN0aXZpdHk8QWN0aXZpdHlUaGVtZU1hbmFnZUJpbmRpbmc+KCkgewoKICAgIG92ZXJyaWRlIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKEFjdGl2aXR5VGhlbWVNYW5hZ2VCaW5kaW5nOjppbmZsYXRlKQoKICAgIHByaXZhdGUgdmFsIGVudHJpZXNTdGF0ZSA9IG11dGFibGVTdGF0ZU9mPExpc3Q8U2hhcmVOb3RlVGVtcGxhdGVNYW5hZ2VyLkVudHJ5Pj4oZW1wdHlMaXN0KCkpCiAgICBwcml2YXRlIHZhbCBhY3RpdmVEaXJOYW1lU3RhdGUgPSBtdXRhYmxlU3RhdGVPZihTaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZXIuYWN0aXZlRGlyTmFtZSgpKQogICAgcHJpdmF0ZSB2YWwgcHJldmlld0ZpbGVzU3RhdGUgPSBtdXRhYmxlU3RhdGVPZjxNYXA8U3RyaW5nLCBGaWxlPj4oZW1wdHlNYXAoKSkKICAgIHByaXZhdGUgdmFsIHNoYXJlU3R5bGVTdGF0ZSA9IG11dGFibGVTdGF0ZU9mKFNoYXJlTm90ZVRlbXBsYXRlTWFuYWdlci5jdXJyZW50U3R5bGUoKSkKICAgIHByaXZhdGUgdmFyIGVkaXRpbmdFbnRyeTogU2hhcmVOb3RlVGVtcGxhdGVNYW5hZ2VyLkVudHJ5PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGxvYWRUZW1wbGF0ZXNKb2I6IEpvYj8gPSBudWxsCiAgICBwcml2YXRlIHZhbCBwcmV2aWV3Sm9icyA9IG11dGFibGVMaXN0T2Y8Sm9iPigpCiAgICBwcml2YXRlIHZhciBwcmV2aWV3QmF0Y2ggPSAwCgogICAgcHJpdmF0ZSB2YWwgaW1wb3J0VGVtcGxhdGUgPSByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0KEhhbmRsZUZpbGVDb250cmFjdCgpKSB7IHJlc3VsdCAtPgogICAgICAgIHJlc3VsdC51cmk/LmxldCB7IHVyaSAtPgogICAgICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgbmFtZSA9IHVyaS5sYXN0UGF0aFNlZ21lbnQub3JFbXB0eSgpLmxvd2VyY2FzZSgpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChuYW1lLmVuZHNXaXRoKCIuemlwIikpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCB0ZW1wID0gRmlsZShjYWNoZURpciwgInNoYXJlX25vdGVfdGVtcGxhdGVfaW1wb3J0LnppcCIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZW1wLndyaXRlQnl0ZXModXJpLnJlYWRCeXRlcyh0aGlzQFNoYXJlTm90ZVRlbXBsYXRlTWFuYWdlQWN0aXZpdHkpKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgU2hhcmVOb3RlVGVtcGxhdGVNYW5hZ2VyLmltcG9ydFppcCh0ZW1wKQogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgU2hhcmVOb3RlVGVtcGxhdGVNYW5hZ2VyLmltcG9ydEh0bWwodXJpLnJlYWRUZXh0KHRoaXNAU2hhcmVOb3RlVGVtcGxhdGVNYW5hZ2VBY3Rpdml0eSkpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgICAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLnN1Y2Nlc3MpCiAgICAgICAgICAgICAgICAgICAgbG9hZFRlbXBsYXRlcygpCiAgICAgICAgICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgICAgICAgICAgdG9hc3RPblVpKGl0LmxvY2FsaXplZE1lc3NhZ2UgPzogZ2V0U3RyaW5nKFIuc3RyaW5nLndyb25nX2Zvcm1hdCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2YWwgZXhwb3J0VGVtcGxhdGUgPSByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0KEhhbmRsZUZpbGVDb250cmFjdCgpKSB7IHJlc3VsdCAtPgogICAgICAgIGlmIChyZXN1bHQudXJpICE9IG51bGwpIHRvYXN0T25VaShSLnN0cmluZy5leHBvcnRfc3VjY2VzcykKICAgIH0KCiAgICBwcml2YXRlIHZhbCBlZGl0VGVtcGxhdGVMYXVuY2hlciA9IHJlZ2lzdGVyRm9yQWN0aXZpdHlSZXN1bHQoQWN0aXZpdHlSZXN1bHRDb250cmFjdHMuU3RhcnRBY3Rpdml0eUZvclJlc3VsdCgpKSB7IHJlc3VsdCAtPgogICAgICAgIGlmIChyZXN1bHQucmVzdWx0Q29kZSA9PSBBY3Rpdml0eS5SRVNVTFRfT0spIHsKICAgICAgICAgICAgdmFsIHRleHQgPSByZXN1bHQuZGF0YT8uZ2V0U3RyaW5nRXh0cmEoInRleHQiKSA/OiByZXR1cm5AcmVnaXN0ZXJGb3JBY3Rpdml0eVJlc3VsdAogICAgICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgICAgICAgICAgICAgICAgICBTaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZXIuYWRkT3JVcGRhdGUodGV4dCwgZWRpdGluZ0VudHJ5KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgICAgICAgICBlZGl0aW5nRW50cnkgPSBudWxsCiAgICAgICAgICAgICAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLnN1Y2Nlc3MpCiAgICAgICAgICAgICAgICAgICAgbG9hZFRlbXBsYXRlcygpCiAgICAgICAgICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgICAgICAgICAgdG9hc3RPblVpKGl0LmxvY2FsaXplZE1lc3NhZ2UgPzogZ2V0U3RyaW5nKFIuc3RyaW5nLndyb25nX2Zvcm1hdCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlDcmVhdGVkKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIGJpbmRpbmcudGl0bGVCYXIudGl0bGUgPSAi5pGY5b2V5YiG5Lqr5qih5p2/IgogICAgICAgIGluaXRDb21wb3NlQ29udGVudCgpCiAgICAgICAgbG9hZFRlbXBsYXRlcygpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uUmVzdW1lKCkgewogICAgICAgIHN1cGVyLm9uUmVzdW1lKCkKICAgICAgICBsb2FkVGVtcGxhdGVzKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EZXN0cm95KCkgewogICAgICAgIGxvYWRUZW1wbGF0ZXNKb2I/LmNhbmNlbCgpCiAgICAgICAgY2FuY2VsUHJldmlld0pvYnMoKQogICAgICAgIHN1cGVyLm9uRGVzdHJveSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdENvbXBvc2VDb250ZW50KCkgewogICAgICAgIHZhbCBjb250YWluZXIgPSBiaW5kaW5nLnJlY3ljbGVyVmlldy5wYXJlbnQgYXM/IFZpZXdHcm91cCA/OiByZXR1cm4KICAgICAgICB2YWwgaW5kZXggPSBjb250YWluZXIuaW5kZXhPZkNoaWxkKGJpbmRpbmcucmVjeWNsZXJWaWV3KQogICAgICAgIGNvbnRhaW5lci5yZW1vdmVWaWV3KGJpbmRpbmcucmVjeWNsZXJWaWV3KQogICAgICAgIGJpbmRpbmcudGFiQmFyLnZpc2liaWxpdHkgPSBhbmRyb2lkLnZpZXcuVmlldy5HT05FCiAgICAgICAgYmluZGluZy50dlN1bW1hcnkudmlzaWJpbGl0eSA9IGFuZHJvaWQudmlldy5WaWV3LkdPTkUKICAgICAgICBiaW5kaW5nLmJ0bkFkZC52aXNpYmlsaXR5ID0gYW5kcm9pZC52aWV3LlZpZXcuR09ORQogICAgICAgIHZhbCBjdiA9IENvbXBvc2VWaWV3KHRoaXMpLmFwcGx5IHsKICAgICAgICAgICAgc2V0Vmlld0NvbXBvc2l0aW9uU3RyYXRlZ3koVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kuRGlzcG9zZU9uVmlld1RyZWVMaWZlY3ljbGVEZXN0cm95ZWQpCiAgICAgICAgICAgIGxheW91dFBhcmFtcyA9IFZpZXdHcm91cC5MYXlvdXRQYXJhbXMoCiAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwKICAgICAgICAgICAgICAgIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5UCiAgICAgICAgICAgICkKICAgICAgICAgICAgc2V0Q29udGVudCB7CiAgICAgICAgICAgICAgICBTaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZVNjcmVlbigKICAgICAgICAgICAgICAgICAgICBlbnRyaWVzID0gZW50cmllc1N0YXRlLnZhbHVlLAogICAgICAgICAgICAgICAgICAgIGFjdGl2ZURpck5hbWUgPSBhY3RpdmVEaXJOYW1lU3RhdGUudmFsdWUsCiAgICAgICAgICAgICAgICAgICAgc2hhcmVTdHlsZSA9IHNoYXJlU3R5bGVTdGF0ZS52YWx1ZSwKICAgICAgICAgICAgICAgICAgICBwcmV2aWV3RmlsZXMgPSBwcmV2aWV3RmlsZXNTdGF0ZS52YWx1ZSwKICAgICAgICAgICAgICAgICAgICBvbkFwcGx5ID0gOjphcHBseVRlbXBsYXRlLAogICAgICAgICAgICAgICAgICAgIG9uU3R5bGVDaGFuZ2UgPSA6OnVwZGF0ZVNoYXJlU3R5bGUsCiAgICAgICAgICAgICAgICAgICAgb25FZGl0ID0gOjplZGl0VGVtcGxhdGUsCiAgICAgICAgICAgICAgICAgICAgb25Nb3JlQWN0aW9ucyA9IDo6dGVtcGxhdGVBY3Rpb25zLAogICAgICAgICAgICAgICAgICAgIG9uQWRkQ2xpY2sgPSA6OnNob3dBZGRBY3Rpb25zCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgY29udGFpbmVyLmFkZFZpZXcoY3YsIGluZGV4KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxvYWRUZW1wbGF0ZXMoKSB7CiAgICAgICAgbG9hZFRlbXBsYXRlc0pvYj8uY2FuY2VsKCkKICAgICAgICBjYW5jZWxQcmV2aWV3Sm9icygpCiAgICAgICAgbG9hZFRlbXBsYXRlc0pvYiA9IGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHZhbCBlbnRyaWVzID0gdHJ5IHsKICAgICAgICAgICAgICAgIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7IFNoYXJlTm90ZVRlbXBsYXRlTWFuYWdlci5sb2FkRW50cmllcygpIH0KICAgICAgICAgICAgfSBjYXRjaCAoZTogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBlCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgQXBwTG9nLnB1dCgiU2hhcmUgbm90ZSB0ZW1wbGF0ZSBsb2FkIGZhaWxlZFxuJHtlLmxvY2FsaXplZE1lc3NhZ2V9IiwgZSkKICAgICAgICAgICAgICAgIHRvYXN0T25VaShnZXRTdHJpbmcoUi5zdHJpbmcudGhlbWVfcGFja2FnZV9sb2FkX2ZhaWxlZCwgZS5sb2NhbGl6ZWRNZXNzYWdlID86IGdldFN0cmluZyhSLnN0cmluZy5lcnJvcikpKQogICAgICAgICAgICAgICAgcmV0dXJuQGxhdW5jaAogICAgICAgICAgICB9CiAgICAgICAgICAgIGVudHJpZXNTdGF0ZS52YWx1ZSA9IGVudHJpZXMKICAgICAgICAgICAgYWN0aXZlRGlyTmFtZVN0YXRlLnZhbHVlID0gU2hhcmVOb3RlVGVtcGxhdGVNYW5hZ2VyLmFjdGl2ZURpck5hbWUoKQogICAgICAgICAgICByZWZyZXNoUHJldmlld3MoZW50cmllcykKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVmcmVzaFByZXZpZXdzKAogICAgICAgIGVudHJpZXM6IExpc3Q8U2hhcmVOb3RlVGVtcGxhdGVNYW5hZ2VyLkVudHJ5PiwKICAgICAgICBmb3JjZTogQm9vbGVhbiA9IGZhbHNlCiAgICApIHsKICAgICAgICBjYW5jZWxQcmV2aWV3Sm9icygpCiAgICAgICAgdmFsIGN1cnJlbnREaXJzID0gZW50cmllcy5tYXBUbyhoYXNoU2V0T2YoKSkgeyBpdC5kaXJOYW1lIH0KICAgICAgICBwcmV2aWV3RmlsZXNTdGF0ZS52YWx1ZSA9IHByZXZpZXdGaWxlc1N0YXRlLnZhbHVlLmZpbHRlcktleXMgeyBpdCBpbiBjdXJyZW50RGlycyB9CiAgICAgICAgdmFsIGJhdGNoID0gcHJldmlld0JhdGNoCiAgICAgICAgdmFsIHN0eWxlID0gc2hhcmVTdHlsZVN0YXRlLnZhbHVlCiAgICAgICAgZW50cmllcy5mb3JFYWNoIHsgZW50cnkgLT4KICAgICAgICAgICAgdmFsIGpvYiA9IGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICB2YWwgZmlsZSA9IHRyeSB7CiAgICAgICAgICAgICAgICAgICAgU2hhcmVOb3RlSW1hZ2VSZW5kZXJlci5yZW5kZXJQcmV2aWV3KAogICAgICAgICAgICAgICAgICAgICAgICBjb250ZXh0ID0gdGhpc0BTaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZUFjdGl2aXR5LAogICAgICAgICAgICAgICAgICAgICAgICBlbnRyeSA9IGVudHJ5LAogICAgICAgICAgICAgICAgICAgICAgICBmb3JjZSA9IGZvcmNlLAogICAgICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IHN0eWxlCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgZQogICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgQXBwTG9nLnB1dCgiU2hhcmUgbm90ZSB0ZW1wbGF0ZSBwcmV2aWV3IGZhaWxlZDogJHtlbnRyeS5kaXJOYW1lfVxuJHtlLmxvY2FsaXplZE1lc3NhZ2V9IiwgZSkKICAgICAgICAgICAgICAgICAgICBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBmaWxlPy5sZXQgewogICAgICAgICAgICAgICAgICAgIGlmIChiYXRjaCA9PSBwcmV2aWV3QmF0Y2gpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcHJldmlld0ZpbGVzU3RhdGUudmFsdWUgPSBwcmV2aWV3RmlsZXNTdGF0ZS52YWx1ZSArIChlbnRyeS5kaXJOYW1lIHRvIGl0KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBwcmV2aWV3Sm9icyArPSBqb2IKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2FuY2VsUHJldmlld0pvYnMoKSB7CiAgICAgICAgcHJldmlld0JhdGNoICs9IDEKICAgICAgICBwcmV2aWV3Sm9icy5mb3JFYWNoIHsgaXQuY2FuY2VsKCkgfQogICAgICAgIHByZXZpZXdKb2JzLmNsZWFyKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhcHBseVRlbXBsYXRlKGVudHJ5OiBTaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZXIuRW50cnkpIHsKICAgICAgICBTaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZXIuYXBwbHkoZW50cnkpCiAgICAgICAgYWN0aXZlRGlyTmFtZVN0YXRlLnZhbHVlID0gZW50cnkuZGlyTmFtZQogICAgICAgIHRvYXN0T25VaShSLnN0cmluZy5zdWNjZXNzKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwZGF0ZVNoYXJlU3R5bGUoc3R5bGU6IFNoYXJlTm90ZVRlbXBsYXRlTWFuYWdlci5TaGFyZVN0eWxlKSB7CiAgICAgICAgaWYgKHN0eWxlID09IHNoYXJlU3R5bGVTdGF0ZS52YWx1ZSkgcmV0dXJuCiAgICAgICAgU2hhcmVOb3RlVGVtcGxhdGVNYW5hZ2VyLnNhdmVTdHlsZShzdHlsZSkKICAgICAgICBzaGFyZVN0eWxlU3RhdGUudmFsdWUgPSBTaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZXIuY3VycmVudFN0eWxlKCkKICAgICAgICBwcmV2aWV3RmlsZXNTdGF0ZS52YWx1ZSA9IGVtcHR5TWFwKCkKICAgICAgICByZWZyZXNoUHJldmlld3MoZW50cmllc1N0YXRlLnZhbHVlLCBmb3JjZSA9IHRydWUpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2hvd0FkZEFjdGlvbnMoKSB7CiAgICAgICAgc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgICAgICBDb21wb3NlQWN0aW9uTGlzdERpYWxvZy5jcmVhdGUoCiAgICAgICAgICAgICAgICB0aXRsZSA9ICLmt7vliqDmqKHmnb8iLAogICAgICAgICAgICAgICAgbGFiZWxzID0gbGlzdE9mKCLlpI3liLblhoXnva7mqKHmnb/mlrDlu7oiLCAi5a+85YWlIEhUTUwiLCAi5a+85YWlIFpJUCIpLAogICAgICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNhbmNlbCkKICAgICAgICAgICAgKSB7IGluZGV4IC0+CiAgICAgICAgICAgICAgICB3aGVuIChpbmRleCkgewogICAgICAgICAgICAgICAgICAgIDAgLT4gY29weVRlbXBsYXRlKFNoYXJlTm90ZVRlbXBsYXRlTWFuYWdlci5idWlsdGluRW50cnkoKSwgZWRpdEFmdGVyQ29weSA9IHRydWUpCiAgICAgICAgICAgICAgICAgICAgMSAtPiBpbXBvcnRUZW1wbGF0ZS5sYXVuY2ggewogICAgICAgICAgICAgICAgICAgICAgICBtb2RlID0gSGFuZGxlRmlsZUNvbnRyYWN0LkZJTEUKICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSAi5a+85YWlIEhUTUwiCiAgICAgICAgICAgICAgICAgICAgICAgIGFsbG93RXh0ZW5zaW9ucyA9IGFycmF5T2YoImh0bWwiLCAiaHRtIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgMiAtPiBpbXBvcnRUZW1wbGF0ZS5sYXVuY2ggewogICAgICAgICAgICAgICAgICAgICAgICBtb2RlID0gSGFuZGxlRmlsZUNvbnRyYWN0LkZJTEUKICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSAi5a+85YWlIFpJUCIKICAgICAgICAgICAgICAgICAgICAgICAgYWxsb3dFeHRlbnNpb25zID0gYXJyYXlPZigiemlwIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdGVtcGxhdGVBY3Rpb25zKGVudHJ5OiBTaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZXIuRW50cnkpOiBMaXN0PEFwcE1hbmFnZW1lbnRNZW51QWN0aW9uPiB7CiAgICAgICAgcmV0dXJuIGJ1aWxkTGlzdCB7CiAgICAgICAgICAgIGFkZChBcHBNYW5hZ2VtZW50TWVudUFjdGlvbigi6aKE6KeI5aS06YOoIikgeyBvcGVuUHJldmlldyhlbnRyeSkgfSkKICAgICAgICAgICAgYWRkKEFwcE1hbmFnZW1lbnRNZW51QWN0aW9uKCLlpI3liLbmlrDlu7oiKSB7IGNvcHlUZW1wbGF0ZShlbnRyeSwgZWRpdEFmdGVyQ29weSA9IHRydWUpIH0pCiAgICAgICAgICAgIGFkZChBcHBNYW5hZ2VtZW50TWVudUFjdGlvbigi5a+85Ye6IEhUTUwiKSB7IGV4cG9ydEh0bWwoZW50cnkpIH0pCiAgICAgICAgICAgIGFkZChBcHBNYW5hZ2VtZW50TWVudUFjdGlvbigi5a+85Ye6IFpJUCIpIHsgZXhwb3J0WmlwKGVudHJ5KSB9KQogICAgICAgICAgICBpZiAoZW50cnkuc291cmNlID09IFNoYXJlTm90ZVRlbXBsYXRlTWFuYWdlci5Tb3VyY2UuTE9DQUwpIHsKICAgICAgICAgICAgICAgIGFkZChBcHBNYW5hZ2VtZW50TWVudUFjdGlvbigi5Yig6ZmkIiwgZGFuZ2VyID0gdHJ1ZSkgeyBjb25maXJtRGVsZXRlKGVudHJ5KSB9KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIG9wZW5QcmV2aWV3KGVudHJ5OiBTaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZXIuRW50cnkpIHsKICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICB2YWwgZmlsZSA9IHRyeSB7CiAgICAgICAgICAgICAgICBTaGFyZU5vdGVJbWFnZVJlbmRlcmVyLnJlbmRlclByZXZpZXcoCiAgICAgICAgICAgICAgICAgICAgY29udGV4dCA9IHRoaXNAU2hhcmVOb3RlVGVtcGxhdGVNYW5hZ2VBY3Rpdml0eSwKICAgICAgICAgICAgICAgICAgICBlbnRyeSA9IGVudHJ5LAogICAgICAgICAgICAgICAgICAgIGZvcmNlID0gdHJ1ZSwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IHNoYXJlU3R5bGVTdGF0ZS52YWx1ZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9IGNhdGNoIChlOiBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIHRocm93IGUKICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCJTaGFyZSBub3RlIHRlbXBsYXRlIG1hbnVhbCBwcmV2aWV3IGZhaWxlZDogJHtlbnRyeS5kaXJOYW1lfVxuJHtlLmxvY2FsaXplZE1lc3NhZ2V9IiwgZSwgdHJ1ZSkKICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoZmlsZSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICB0b2FzdE9uVWkoUi5zdHJpbmcuZXJyb3IpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBwcmV2aWV3RmlsZXNTdGF0ZS52YWx1ZSA9IHByZXZpZXdGaWxlc1N0YXRlLnZhbHVlICsgKGVudHJ5LmRpck5hbWUgdG8gZmlsZSkKICAgICAgICAgICAgICAgIHRvYXN0T25VaShSLnN0cmluZy5zdWNjZXNzKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvcHlUZW1wbGF0ZShlbnRyeTogU2hhcmVOb3RlVGVtcGxhdGVNYW5hZ2VyLkVudHJ5LCBlZGl0QWZ0ZXJDb3B5OiBCb29sZWFuKSB7CiAgICAgICAgbGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7IFNoYXJlTm90ZVRlbXBsYXRlTWFuYWdlci5jb3B5VG9Mb2NhbChlbnRyeSkgfQogICAgICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgICAgICBsb2FkVGVtcGxhdGVzKCkKICAgICAgICAgICAgICAgIGlmIChlZGl0QWZ0ZXJDb3B5KSBlZGl0VGVtcGxhdGUoaXQpCiAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgIHRvYXN0T25VaShpdC5sb2NhbGl6ZWRNZXNzYWdlID86IGdldFN0cmluZyhSLnN0cmluZy5lcnJvcikpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZWRpdFRlbXBsYXRlKGVudHJ5OiBTaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZXIuRW50cnkpIHsKICAgICAgICB2YWwgZWRpdGFibGUgPSBpZiAoZW50cnkuc291cmNlID09IFNoYXJlTm90ZVRlbXBsYXRlTWFuYWdlci5Tb3VyY2UuQlVJTFRJTikgewogICAgICAgICAgICBjb3B5VGVtcGxhdGUoZW50cnksIGVkaXRBZnRlckNvcHkgPSB0cnVlKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBlbnRyeQogICAgICAgIH0KICAgICAgICBlZGl0aW5nRW50cnkgPSBlZGl0YWJsZQogICAgICAgIGVkaXRUZW1wbGF0ZUxhdW5jaGVyLmxhdW5jaChJbnRlbnQodGhpcywgQ29kZUVkaXRBY3Rpdml0eTo6Y2xhc3MuamF2YSkuYXBwbHkgewogICAgICAgICAgICBwdXRFeHRyYSgidGl0bGUiLCBlZGl0YWJsZS5tZXRhLm5hbWUpCiAgICAgICAgICAgIHB1dEV4dHJhKCJ0ZXh0IiwgU2hhcmVOb3RlVGVtcGxhdGVNYW5hZ2VyLnJlYWRUZW1wbGF0ZUh0bWwoZWRpdGFibGUpKQogICAgICAgICAgICBwdXRFeHRyYSgibGFuZ3VhZ2VOYW1lIiwgInRleHQuaHRtbC5iYXNpYyIpCiAgICAgICAgfSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBleHBvcnRIdG1sKGVudHJ5OiBTaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZXIuRW50cnkpIHsKICAgICAgICBleHBvcnRUZW1wbGF0ZS5sYXVuY2ggewogICAgICAgICAgICBtb2RlID0gSGFuZGxlRmlsZUNvbnRyYWN0LkVYUE9SVAogICAgICAgICAgICBmaWxlRGF0YSA9IEhhbmRsZUZpbGVDb250cmFjdC5GaWxlRGF0YSgKICAgICAgICAgICAgICAgICIke3NhZmVGaWxlTmFtZShlbnRyeS5tZXRhLm5hbWUpfS5odG1sIiwKICAgICAgICAgICAgICAgIFNoYXJlTm90ZVRlbXBsYXRlTWFuYWdlci5leHBvcnRIdG1sQnl0ZXMoZW50cnkpLAogICAgICAgICAgICAgICAgInRleHQvaHRtbCIKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBleHBvcnRaaXAoZW50cnk6IFNoYXJlTm90ZVRlbXBsYXRlTWFuYWdlci5FbnRyeSkgewogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgeyBTaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZXIuZXhwb3J0WmlwKGVudHJ5KSB9CiAgICAgICAgICAgIH0ub25TdWNjZXNzIHsgZmlsZSAtPgogICAgICAgICAgICAgICAgZXhwb3J0VGVtcGxhdGUubGF1bmNoIHsKICAgICAgICAgICAgICAgICAgICBtb2RlID0gSGFuZGxlRmlsZUNvbnRyYWN0LkVYUE9SVAogICAgICAgICAgICAgICAgICAgIGZpbGVEYXRhID0gSGFuZGxlRmlsZUNvbnRyYWN0LkZpbGVEYXRhKAogICAgICAgICAgICAgICAgICAgICAgICAiJHtzYWZlRmlsZU5hbWUoZW50cnkubWV0YS5uYW1lKX0uemlwIiwKICAgICAgICAgICAgICAgICAgICAgICAgZmlsZSwKICAgICAgICAgICAgICAgICAgICAgICAgImFwcGxpY2F0aW9uL3ppcCIKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgIHRvYXN0T25VaShpdC5sb2NhbGl6ZWRNZXNzYWdlID86ICLlr7zlh7rlpLHotKUiKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvbmZpcm1EZWxldGUoZW50cnk6IFNoYXJlTm90ZVRlbXBsYXRlTWFuYWdlci5FbnRyeSkgewogICAgICAgIHNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICAgICAgQ29tcG9zZUNvbmZpcm1EaWFsb2cuY3JlYXRlKAogICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZGVsZXRlKSwKICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSBlbnRyeS5tZXRhLm5hbWUsCiAgICAgICAgICAgICAgICBwb3NpdGl2ZVRleHQgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZGVsZXRlKSwKICAgICAgICAgICAgICAgIG5lZ2F0aXZlVGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5jYW5jZWwpLAogICAgICAgICAgICAgICAgZGFuZ2VyUG9zaXRpdmUgPSB0cnVlLAogICAgICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IHsKICAgICAgICAgICAgICAgICAgICBTaGFyZU5vdGVUZW1wbGF0ZU1hbmFnZXIuZGVsZXRlTG9jYWwoZW50cnkpCiAgICAgICAgICAgICAgICAgICAgbG9hZFRlbXBsYXRlcygpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2FmZUZpbGVOYW1lKG5hbWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIG5hbWUudHJpbSgpLmlmQmxhbmsgeyAic2hhcmVfbm90ZV90ZW1wbGF0ZSIgfQogICAgICAgICAgICAucmVwbGFjZShSZWdleCgiIiJbXFwvOio/Ijw+fF0iIiIpLCAiXyIpCiAgICB9Cn0K
+package io.legado.app.ui.config
+
+import android.app.Activity
+import android.content.Intent
+import android.os.Bundle
+import android.view.ViewGroup
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.BaseActivity
+import io.legado.app.constant.AppLog
+import io.legado.app.databinding.ActivityThemeManageBinding
+import io.legado.app.help.config.ShareNoteTemplateManager
+import io.legado.app.ui.book.read.ShareNoteImageRenderer
+import io.legado.app.ui.code.CodeEditActivity
+import io.legado.app.ui.file.HandleFileContract
+import io.legado.app.ui.widget.compose.AppManagementMenuAction
+import io.legado.app.ui.widget.compose.ComposeActionListDialog
+import io.legado.app.ui.widget.compose.ComposeConfirmDialog
+import io.legado.app.utils.readBytes
+import io.legado.app.utils.readText
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.io.File
+
+class ShareNoteTemplateManageActivity : BaseActivity<ActivityThemeManageBinding>() {
+
+    override val binding by viewBinding(ActivityThemeManageBinding::inflate)
+
+    private val entriesState = mutableStateOf<List<ShareNoteTemplateManager.Entry>>(emptyList())
+    private val activeDirNameState = mutableStateOf(ShareNoteTemplateManager.activeDirName())
+    private val previewFilesState = mutableStateOf<Map<String, File>>(emptyMap())
+    private val shareStyleState = mutableStateOf(ShareNoteTemplateManager.currentStyle())
+    private var editingEntry: ShareNoteTemplateManager.Entry? = null
+    private var loadTemplatesJob: Job? = null
+    private val previewJobs = mutableListOf<Job>()
+    private var previewBatch = 0
+
+    private val importTemplate = registerForActivityResult(HandleFileContract()) { result ->
+        result.uri?.let { uri ->
+            lifecycleScope.launch {
+                kotlin.runCatching {
+                    withContext(Dispatchers.IO) {
+                        val name = uri.lastPathSegment.orEmpty().lowercase()
+                        if (name.endsWith(".zip")) {
+                            val temp = File(cacheDir, "share_note_template_import.zip")
+                            temp.writeBytes(uri.readBytes(this@ShareNoteTemplateManageActivity))
+                            ShareNoteTemplateManager.importZip(temp)
+                        } else {
+                            ShareNoteTemplateManager.importHtml(uri.readText(this@ShareNoteTemplateManageActivity))
+                        }
+                    }
+                }.onSuccess {
+                    toastOnUi(R.string.success)
+                    loadTemplates()
+                }.onFailure {
+                    toastOnUi(it.localizedMessage ?: getString(R.string.wrong_format))
+                }
+            }
+        }
+    }
+
+    private val exportTemplate = registerForActivityResult(HandleFileContract()) { result ->
+        if (result.uri != null) toastOnUi(R.string.export_success)
+    }
+
+    private val editTemplateLauncher = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+        if (result.resultCode == Activity.RESULT_OK) {
+            val text = result.data?.getStringExtra("text") ?: return@registerForActivityResult
+            lifecycleScope.launch {
+                kotlin.runCatching {
+                    withContext(Dispatchers.IO) {
+                        ShareNoteTemplateManager.addOrUpdate(text, editingEntry)
+                    }
+                }.onSuccess {
+                    editingEntry = null
+                    toastOnUi(R.string.success)
+                    loadTemplates()
+                }.onFailure {
+                    toastOnUi(it.localizedMessage ?: getString(R.string.wrong_format))
+                }
+            }
+        }
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        binding.titleBar.title = "摘录分享模板"
+        initComposeContent()
+        loadTemplates()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        loadTemplates()
+    }
+
+    override fun onDestroy() {
+        loadTemplatesJob?.cancel()
+        cancelPreviewJobs()
+        super.onDestroy()
+    }
+
+    private fun initComposeContent() {
+        val container = binding.recyclerView.parent as? ViewGroup ?: return
+        val index = container.indexOfChild(binding.recyclerView)
+        container.removeView(binding.recyclerView)
+        binding.tabBar.visibility = android.view.View.GONE
+        binding.tvSummary.visibility = android.view.View.GONE
+        binding.btnAdd.visibility = android.view.View.GONE
+        val cv = ComposeView(this).apply {
+            setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+            layoutParams = ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.MATCH_PARENT
+            )
+            setContent {
+                ShareNoteTemplateManageScreen(
+                    entries = entriesState.value,
+                    activeDirName = activeDirNameState.value,
+                    shareStyle = shareStyleState.value,
+                    previewFiles = previewFilesState.value,
+                    onApply = ::applyTemplate,
+                    onStyleChange = ::updateShareStyle,
+                    onEdit = ::editTemplate,
+                    onMoreActions = ::templateActions,
+                    onAddClick = ::showAddActions
+                )
+            }
+        }
+        container.addView(cv, index)
+    }
+
+    private fun loadTemplates() {
+        loadTemplatesJob?.cancel()
+        cancelPreviewJobs()
+        loadTemplatesJob = lifecycleScope.launch {
+            val entries = try {
+                withContext(Dispatchers.IO) { ShareNoteTemplateManager.loadEntries() }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                AppLog.put("Share note template load failed\n${e.localizedMessage}", e)
+                toastOnUi(getString(R.string.theme_package_load_failed, e.localizedMessage ?: getString(R.string.error)))
+                return@launch
+            }
+            entriesState.value = entries
+            activeDirNameState.value = ShareNoteTemplateManager.activeDirName()
+            refreshPreviews(entries)
+        }
+    }
+
+    private fun refreshPreviews(
+        entries: List<ShareNoteTemplateManager.Entry>,
+        force: Boolean = false
+    ) {
+        cancelPreviewJobs()
+        val currentDirs = entries.mapTo(hashSetOf()) { it.dirName }
+        previewFilesState.value = previewFilesState.value.filterKeys { it in currentDirs }
+        val batch = previewBatch
+        val style = shareStyleState.value
+        entries.forEach { entry ->
+            val job = lifecycleScope.launch {
+                val file = try {
+                    ShareNoteImageRenderer.renderPreview(
+                        context = this@ShareNoteTemplateManageActivity,
+                        entry = entry,
+                        force = force,
+                        style = style
+                    )
+                } catch (e: CancellationException) {
+                    throw e
+                } catch (e: Exception) {
+                    AppLog.put("Share note template preview failed: ${entry.dirName}\n${e.localizedMessage}", e)
+                    null
+                }
+                file?.let {
+                    if (batch == previewBatch) {
+                        previewFilesState.value = previewFilesState.value + (entry.dirName to it)
+                    }
+                }
+            }
+            previewJobs += job
+        }
+    }
+
+    private fun cancelPreviewJobs() {
+        previewBatch += 1
+        previewJobs.forEach { it.cancel() }
+        previewJobs.clear()
+    }
+
+    private fun applyTemplate(entry: ShareNoteTemplateManager.Entry) {
+        ShareNoteTemplateManager.apply(entry)
+        activeDirNameState.value = entry.dirName
+        toastOnUi(R.string.success)
+    }
+
+    private fun updateShareStyle(style: ShareNoteTemplateManager.ShareStyle) {
+        if (style == shareStyleState.value) return
+        ShareNoteTemplateManager.saveStyle(style)
+        shareStyleState.value = ShareNoteTemplateManager.currentStyle()
+        previewFilesState.value = emptyMap()
+        refreshPreviews(entriesState.value, force = true)
+    }
+
+    private fun showAddActions() {
+        showDialogFragment(
+            ComposeActionListDialog.create(
+                title = "添加模板",
+                labels = listOf("复制内置模板新建", "导入 HTML", "导入 ZIP"),
+                negativeText = getString(R.string.cancel)
+            ) { index ->
+                when (index) {
+                    0 -> copyTemplate(ShareNoteTemplateManager.builtinEntry(), editAfterCopy = true)
+                    1 -> importTemplate.launch {
+                        mode = HandleFileContract.FILE
+                        title = "导入 HTML"
+                        allowExtensions = arrayOf("html", "htm")
+                    }
+                    2 -> importTemplate.launch {
+                        mode = HandleFileContract.FILE
+                        title = "导入 ZIP"
+                        allowExtensions = arrayOf("zip")
+                    }
+                }
+            }
+        )
+    }
+
+    private fun templateActions(entry: ShareNoteTemplateManager.Entry): List<AppManagementMenuAction> {
+        return buildList {
+            add(AppManagementMenuAction("预览头部") { openPreview(entry) })
+            add(AppManagementMenuAction("复制新建") { copyTemplate(entry, editAfterCopy = true) })
+            add(AppManagementMenuAction("导出 HTML") { exportHtml(entry) })
+            add(AppManagementMenuAction("导出 ZIP") { exportZip(entry) })
+            if (entry.source == ShareNoteTemplateManager.Source.LOCAL) {
+                add(AppManagementMenuAction("删除", danger = true) { confirmDelete(entry) })
+            }
+        }
+    }
+
+    private fun openPreview(entry: ShareNoteTemplateManager.Entry) {
+        lifecycleScope.launch {
+            val file = try {
+                ShareNoteImageRenderer.renderPreview(
+                    context = this@ShareNoteTemplateManageActivity,
+                    entry = entry,
+                    force = true,
+                    style = shareStyleState.value
+                )
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                AppLog.put("Share note template manual preview failed: ${entry.dirName}\n${e.localizedMessage}", e, true)
+                null
+            }
+            if (file == null) {
+                toastOnUi(R.string.error)
+            } else {
+                previewFilesState.value = previewFilesState.value + (entry.dirName to file)
+                toastOnUi(R.string.success)
+            }
+        }
+    }
+
+    private fun copyTemplate(entry: ShareNoteTemplateManager.Entry, editAfterCopy: Boolean) {
+        lifecycleScope.launch {
+            kotlin.runCatching {
+                withContext(Dispatchers.IO) { ShareNoteTemplateManager.copyToLocal(entry) }
+            }.onSuccess {
+                loadTemplates()
+                if (editAfterCopy) editTemplate(it)
+            }.onFailure {
+                toastOnUi(it.localizedMessage ?: getString(R.string.error))
+            }
+        }
+    }
+
+    private fun editTemplate(entry: ShareNoteTemplateManager.Entry) {
+        val editable = if (entry.source == ShareNoteTemplateManager.Source.BUILTIN) {
+            copyTemplate(entry, editAfterCopy = true)
+            return
+        } else {
+            entry
+        }
+        editingEntry = editable
+        editTemplateLauncher.launch(Intent(this, CodeEditActivity::class.java).apply {
+            putExtra("title", editable.meta.name)
+            putExtra("text", ShareNoteTemplateManager.readTemplateHtml(editable))
+            putExtra("languageName", "text.html.basic")
+        })
+    }
+
+    private fun exportHtml(entry: ShareNoteTemplateManager.Entry) {
+        exportTemplate.launch {
+            mode = HandleFileContract.EXPORT
+            fileData = HandleFileContract.FileData(
+                "${safeFileName(entry.meta.name)}.html",
+                ShareNoteTemplateManager.exportHtmlBytes(entry),
+                "text/html"
+            )
+        }
+    }
+
+    private fun exportZip(entry: ShareNoteTemplateManager.Entry) {
+        lifecycleScope.launch {
+            kotlin.runCatching {
+                withContext(Dispatchers.IO) { ShareNoteTemplateManager.exportZip(entry) }
+            }.onSuccess { file ->
+                exportTemplate.launch {
+                    mode = HandleFileContract.EXPORT
+                    fileData = HandleFileContract.FileData(
+                        "${safeFileName(entry.meta.name)}.zip",
+                        file,
+                        "application/zip"
+                    )
+                }
+            }.onFailure {
+                toastOnUi(it.localizedMessage ?: "导出失败")
+            }
+        }
+    }
+
+    private fun confirmDelete(entry: ShareNoteTemplateManager.Entry) {
+        showDialogFragment(
+            ComposeConfirmDialog.create(
+                title = getString(R.string.delete),
+                message = entry.meta.name,
+                positiveText = getString(R.string.delete),
+                negativeText = getString(R.string.cancel),
+                dangerPositive = true,
+                onPositive = {
+                    ShareNoteTemplateManager.deleteLocal(entry)
+                    loadTemplates()
+                }
+            )
+        )
+    }
+
+    private fun safeFileName(name: String): String {
+        return name.trim().ifBlank { "share_note_template" }
+            .replace(Regex("""[\\/:*?"<>|]"""), "_")
+    }
+}

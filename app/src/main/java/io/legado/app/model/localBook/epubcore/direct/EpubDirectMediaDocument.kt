@@ -1,1 +1,41 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmludGVybmFsIG9iamVjdCBFcHViRGlyZWN0TWVkaWFEb2N1bWVudCB7CgogICAgZnVuIHJlYWQoCiAgICAgICAgaHJlZjogU3RyaW5nLAogICAgICAgIHRpdGxlOiBTdHJpbmcsCiAgICAgICAgbWVkaWFUeXBlOiBTdHJpbmc/LAogICAgICAgIHRleHRGYWxsYmFjazogKCkgLT4gU3RyaW5nCiAgICApOiBTdHJpbmcgewogICAgICAgIHJldHVybiBidWlsZChocmVmLCB0aXRsZSwgbWVkaWFUeXBlKSA/OiB0ZXh0RmFsbGJhY2soKQogICAgfQoKICAgIGZ1biBidWlsZChocmVmOiBTdHJpbmcsIHRpdGxlOiBTdHJpbmcsIG1lZGlhVHlwZTogU3RyaW5nPyk6IFN0cmluZz8gewogICAgICAgIHZhbCBub3JtYWxpemVkVHlwZSA9IG1lZGlhVHlwZQogICAgICAgICAgICA/LnN1YnN0cmluZ0JlZm9yZSgnOycpCiAgICAgICAgICAgID8udHJpbSgpCiAgICAgICAgICAgID8ubG93ZXJjYXNlKCkKICAgICAgICAgICAgLm9yRW1wdHkoKQogICAgICAgIHZhbCBzb3VyY2UgPSBlc2NhcGVIdG1sKGhyZWYuc3Vic3RyaW5nQWZ0ZXJMYXN0KCcvJykpCiAgICAgICAgdmFsIGVzY2FwZWRUaXRsZSA9IGVzY2FwZUh0bWwodGl0bGUpCiAgICAgICAgdmFsIGJvZHkgPSB3aGVuIHsKICAgICAgICAgICAgbm9ybWFsaXplZFR5cGUuc3RhcnRzV2l0aCgiaW1hZ2UvIikgLT4KICAgICAgICAgICAgICAgICI8aW1nIHNyYz1cIiRzb3VyY2VcIiBhbHQ9XCIkZXNjYXBlZFRpdGxlXCIvPiIKICAgICAgICAgICAgbm9ybWFsaXplZFR5cGUuc3RhcnRzV2l0aCgidmlkZW8vIikgLT4KICAgICAgICAgICAgICAgICI8dmlkZW8gc3JjPVwiJHNvdXJjZVwiIGNvbnRyb2xzPVwiY29udHJvbHNcIiBwbGF5c2lubGluZT1cInBsYXlzaW5saW5lXCIgcHJlbG9hZD1cIm1ldGFkYXRhXCI+PC92aWRlbz4iCiAgICAgICAgICAgIG5vcm1hbGl6ZWRUeXBlLnN0YXJ0c1dpdGgoImF1ZGlvLyIpIC0+CiAgICAgICAgICAgICAgICAiPGF1ZGlvIHNyYz1cIiRzb3VyY2VcIiBjb250cm9scz1cImNvbnRyb2xzXCIgcHJlbG9hZD1cIm1ldGFkYXRhXCI+PC9hdWRpbz4iCiAgICAgICAgICAgIGVsc2UgLT4gcmV0dXJuIG51bGwKICAgICAgICB9CiAgICAgICAgcmV0dXJuICI8IWRvY3R5cGUgaHRtbD48aHRtbCB4bWxucz1cIiR7RXB1YkRpcmVjdERvY3VtZW50QnVpbGRlci5YSFRNTF9OQU1FU1BBQ0V9XCI+PGhlYWQ+PHRpdGxlPiRlc2NhcGVkVGl0bGU8L3RpdGxlPjwvaGVhZD48Ym9keT4kYm9keTwvYm9keT48L2h0bWw+IgogICAgfQoKICAgIHByaXZhdGUgZnVuIGVzY2FwZUh0bWwodmFsdWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHZhbHVlCiAgICAgICAgICAgIC5yZXBsYWNlKCImIiwgIiZhbXA7IikKICAgICAgICAgICAgLnJlcGxhY2UoIlwiIiwgIiZxdW90OyIpCiAgICAgICAgICAgIC5yZXBsYWNlKCI8IiwgIiZsdDsiKQogICAgICAgICAgICAucmVwbGFjZSgiPiIsICImZ3Q7IikKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.direct
+
+internal object EpubDirectMediaDocument {
+
+    fun read(
+        href: String,
+        title: String,
+        mediaType: String?,
+        textFallback: () -> String
+    ): String {
+        return build(href, title, mediaType) ?: textFallback()
+    }
+
+    fun build(href: String, title: String, mediaType: String?): String? {
+        val normalizedType = mediaType
+            ?.substringBefore(';')
+            ?.trim()
+            ?.lowercase()
+            .orEmpty()
+        val source = escapeHtml(href.substringAfterLast('/'))
+        val escapedTitle = escapeHtml(title)
+        val body = when {
+            normalizedType.startsWith("image/") ->
+                "<img src=\"$source\" alt=\"$escapedTitle\"/>"
+            normalizedType.startsWith("video/") ->
+                "<video src=\"$source\" controls=\"controls\" playsinline=\"playsinline\" preload=\"metadata\"></video>"
+            normalizedType.startsWith("audio/") ->
+                "<audio src=\"$source\" controls=\"controls\" preload=\"metadata\"></audio>"
+            else -> return null
+        }
+        return "<!doctype html><html xmlns=\"${EpubDirectDocumentBuilder.XHTML_NAMESPACE}\"><head><title>$escapedTitle</title></head><body>$body</body></html>"
+    }
+
+    private fun escapeHtml(value: String): String {
+        return value
+            .replace("&", "&amp;")
+            .replace("\"", "&quot;")
+            .replace("<", "&lt;")
+            .replace(">", "&gt;")
+    }
+}

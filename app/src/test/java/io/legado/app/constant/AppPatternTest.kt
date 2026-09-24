@@ -1,1 +1,24 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmNvbnN0YW50CgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgQXBwUGF0dGVyblRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gdmlydHVhbEltYWdlU3JjTWF0Y2hlc1BhcmFncmFwaEJ1YmJsZVBsYWNlaG9sZGVycygpIHsKICAgICAgICBhc3NlcnRUcnVlKEFwcFBhdHRlcm4uaXNWaXJ0dWFsSW1hZ2VTcmMoImRwOjUse30iKSkKICAgICAgICBhc3NlcnRUcnVlKEFwcFBhdHRlcm4uaXNWaXJ0dWFsSW1hZ2VTcmMoIiAgRFA6MTIse1wic3RhdHVzXCI6XCJub3JtYWxcIn0gICIpKQogICAgICAgIGFzc2VydFRydWUoQXBwUGF0dGVybi5pc1ZpcnR1YWxJbWFnZVNyYygiYnViYmxlOi8vcGFyYWdyYXBoP251bT01JnN0YXR1cz1ub3JtYWwiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHZpcnR1YWxJbWFnZVNyY0RvZXNOb3RNYXRjaFJlYWxJbWFnZXMoKSB7CiAgICAgICAgYXNzZXJ0RmFsc2UoQXBwUGF0dGVybi5pc1ZpcnR1YWxJbWFnZVNyYyhudWxsKSkKICAgICAgICBhc3NlcnRGYWxzZShBcHBQYXR0ZXJuLmlzVmlydHVhbEltYWdlU3JjKCIiKSkKICAgICAgICBhc3NlcnRGYWxzZShBcHBQYXR0ZXJuLmlzVmlydHVhbEltYWdlU3JjKCJodHRwczovL2V4YW1wbGUuY29tL2ltYWdlLnBuZyIpKQogICAgICAgIGFzc2VydEZhbHNlKEFwcFBhdHRlcm4uaXNWaXJ0dWFsSW1hZ2VTcmMoImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxBQUFBIikpCiAgICAgICAgYXNzZXJ0RmFsc2UoQXBwUGF0dGVybi5pc1ZpcnR1YWxJbWFnZVNyYygiYWktaW1hZ2U6Ly9hYmMiKSkKICAgIH0KfQo=
+package io.legado.app.constant
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class AppPatternTest {
+
+    @Test
+    fun virtualImageSrcMatchesParagraphBubblePlaceholders() {
+        assertTrue(AppPattern.isVirtualImageSrc("dp:5,{}"))
+        assertTrue(AppPattern.isVirtualImageSrc("  DP:12,{\"status\":\"normal\"}  "))
+        assertTrue(AppPattern.isVirtualImageSrc("bubble://paragraph?num=5&status=normal"))
+    }
+
+    @Test
+    fun virtualImageSrcDoesNotMatchRealImages() {
+        assertFalse(AppPattern.isVirtualImageSrc(null))
+        assertFalse(AppPattern.isVirtualImageSrc(""))
+        assertFalse(AppPattern.isVirtualImageSrc("https://example.com/image.png"))
+        assertFalse(AppPattern.isVirtualImageSrc("data:image/png;base64,AAAA"))
+        assertFalse(AppPattern.isVirtualImageSrc("ai-image://abc"))
+    }
+}

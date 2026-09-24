@@ -1,1 +1,41 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFBhcmFncmFwaFJ1bGVQYWNrYWdlSW1wb3J0ZXJUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIG51bWJlcnNDb25mbGljdGluZ05hbWVzRnJvbVR3bygpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoIlJ1bGUgKDIpIiwgbnVtYmVyZWRJbXBvcnRlZE5hbWUoIlJ1bGUiLCBzZXRPZigiUnVsZSIpKSkKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgICJSdWxlICg0KSIsCiAgICAgICAgICAgIG51bWJlcmVkSW1wb3J0ZWROYW1lKCJSdWxlIiwgc2V0T2YoIlJ1bGUiLCAiUnVsZSAoMikiLCAiUnVsZSAoMykiKSkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBudW1iZXJlZE5hbWVTdGF5c1dpdGhpblBhcnNlckxpbWl0KCkgewogICAgICAgIHZhbCByZXN1bHQgPSBudW1iZXJlZEltcG9ydGVkTmFtZSgiUiIucmVwZWF0KE1BWF9QQVJBR1JBUEhfUlVMRV9OQU1FX0NIQVJTKSwgZW1wdHlTZXQoKSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKE1BWF9QQVJBR1JBUEhfUlVMRV9OQU1FX0NIQVJTLCByZXN1bHQubGVuZ3RoKQogICAgICAgIGFzc2VydFRydWUocmVzdWx0LmVuZHNXaXRoKCIgKDIpIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBudW1iZXJpbmdSZW1haW5zQ2FzZVNlbnNpdGl2ZSgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoIlJ1bGUgKDIpIiwgbnVtYmVyZWRJbXBvcnRlZE5hbWUoIlJ1bGUiLCBzZXRPZigiUnVsZSIsICJydWxlICgyKSIpKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGNvbmZsaWN0c0luY2x1ZGVFeGlzdGluZ05hbWVzQW5kRHVwbGljYXRlc0luc2lkZVBhY2thZ2UoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAzLAogICAgICAgICAgICBjb3VudFBhcmFncmFwaFJ1bGVOYW1lQ29uZmxpY3RzKAogICAgICAgICAgICAgICAgaW1wb3J0ZWROYW1lcyA9IGxpc3RPZigiRXhpc3RpbmciLCAiTmV3IiwgIk5ldyIsICJFeGlzdGluZyIpLAogICAgICAgICAgICAgICAgZXhpc3RpbmdOYW1lcyA9IHNldE9mKCJFeGlzdGluZyIpCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.ui.association
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ParagraphRulePackageImporterTest {
+
+    @Test
+    fun numbersConflictingNamesFromTwo() {
+        assertEquals("Rule (2)", numberedImportedName("Rule", setOf("Rule")))
+        assertEquals(
+            "Rule (4)",
+            numberedImportedName("Rule", setOf("Rule", "Rule (2)", "Rule (3)"))
+        )
+    }
+
+    @Test
+    fun numberedNameStaysWithinParserLimit() {
+        val result = numberedImportedName("R".repeat(MAX_PARAGRAPH_RULE_NAME_CHARS), emptySet())
+
+        assertEquals(MAX_PARAGRAPH_RULE_NAME_CHARS, result.length)
+        assertTrue(result.endsWith(" (2)"))
+    }
+
+    @Test
+    fun numberingRemainsCaseSensitive() {
+        assertEquals("Rule (2)", numberedImportedName("Rule", setOf("Rule", "rule (2)")))
+    }
+
+    @Test
+    fun conflictsIncludeExistingNamesAndDuplicatesInsidePackage() {
+        assertEquals(
+            3,
+            countParagraphRuleNameConflicts(
+                importedNames = listOf("Existing", "New", "New", "Existing"),
+                existingNames = setOf("Existing")
+            )
+        )
+    }
+}

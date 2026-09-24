@@ -1,1 +1,18 @@
-ZXhwb3J0IHt9CmV4cG9ydCB0eXBlIE9wdGlvbnMgPSB7CiAgZHVyYXRpb24/OiBudW1iZXIgfCBbKGRpc3RhbmNlOiBudW1iZXIpID0+IG51bWJlcl0KICBvZmZzZXQ/OiBudW1iZXIKICBjYWxsYmFjaz86ICgpID0+IHZvaWQgLy8gInVuZGVmaW5lZCIgaXMgYSBzdWl0YWJsZSBkZWZhdWx0LCBhbmQgd29uJ3QgYmUgY2FsbGVkCiAgZWFzaW5nPzogKAogICAgdGltZUVsYXBzZWQ6IG51bWJlciwKICAgIHN0YXJ0OiBudW1iZXIsCiAgICBkaXN0YW5jZTogbnVtYmVyLAogICAgZHVyYXRpb246IG51bWJlciwKICApID0+IG51bWJlcgogIGExMXk/OiBib29sZWFuCiAgY29udGFpbmVyPzogSFRNTEVsZW1lbnQgfCBzdHJpbmcKfQpleHBvcnQgZGVmYXVsdCBmdW5jdGlvbiAoCiAgdGFyZ2V0OiBudW1iZXIgfCBzdHJpbmcgfCBIVE1MRWxlbWVudCwKICBvcHRpb25zOiBPcHRpb25zID0ge30sCik6IHZvaWQK
+export {}
+export type Options = {
+  duration?: number | [(distance: number) => number]
+  offset?: number
+  callback?: () => void // "undefined" is a suitable default, and won't be called
+  easing?: (
+    timeElapsed: number,
+    start: number,
+    distance: number,
+    duration: number,
+  ) => number
+  a11y?: boolean
+  container?: HTMLElement | string
+}
+export default function (
+  target: number | string | HTMLElement,
+  options: Options = {},
+): void

@@ -1,1 +1,76 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFBhcmFncmFwaFJ1bGVQcm9jZXNzb3JDbGlja0lzb2xhdGlvblRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gcmVtb3Zlc09yZGluYXJ5Q2xpY2tIYW5kbGVyc0Zyb21QYXJhZ3JhcGhSdWxlSW1hZ2VzKCkgewogICAgICAgIHZhbCBpbnB1dCA9ICIiIgogICAgICAgICAgICA8cD5uZXc8aW1nIHNyYz0iaHR0cHM6Ly9leGFtcGxlLmNvbS9pbWFnZS5wbmcse1wiY2xpY2tcIjpcInNvdXJjZUNsaWNrXCIsXCJwY2xpY2tcIjpcInJ1bGU6MTpwYXJhZ3JhcGhDbGlja1wiLFwid2lkdGhcIjpcIjUwJVwifSIgb25jbGljaz0iZG9tQ2xpY2soKSIgZGF0YS1sZWdhZG8tY2xpY2s9ImxlZ2FjeUNsaWNrIj48L3A+CiAgICAgICAgIiIiLnRyaW1JbmRlbnQoKQoKICAgICAgICB2YWwgbm9ybWFsaXplZCA9IFBhcmFncmFwaFJ1bGVQcm9jZXNzb3Iubm9ybWFsaXplUGFyYWdyYXBoUnVsZUltYWdlQ2xpY2tzKGlucHV0KQogICAgICAgIGFzc2VydEZhbHNlKG5vcm1hbGl6ZWQuY29udGFpbnMoIlwiY2xpY2tcIiIpKQogICAgICAgIGFzc2VydEZhbHNlKG5vcm1hbGl6ZWQuY29udGFpbnMoIm9uY2xpY2s9IikpCiAgICAgICAgYXNzZXJ0RmFsc2Uobm9ybWFsaXplZC5jb250YWlucygiZGF0YS1sZWdhZG8tY2xpY2s9IikpCiAgICAgICAgYXNzZXJ0VHJ1ZShub3JtYWxpemVkLmNvbnRhaW5zKCJwY2xpY2siKSkKICAgICAgICBhc3NlcnRUcnVlKG5vcm1hbGl6ZWQuY29udGFpbnMoInJ1bGU6MTpwYXJhZ3JhcGhDbGljayIpKQogICAgICAgIGFzc2VydFRydWUobm9ybWFsaXplZC5jb250YWlucygid2lkdGgiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlbW92ZXNMZWdhY3lTaW5nbGVRdW90ZWRDbGlja09wdGlvbkFuZEtlZXBzT3RoZXJPcHRpb25zKCkgewogICAgICAgIHZhbCBpbnB1dCA9ICI8aW1nIHNyYz1cImh0dHBzOi8vZXhhbXBsZS5jb20vaW1hZ2UucG5nLHsnY2xpY2snOidzb3VyY2VDbGljaycsJ3N0eWxlJzondGV4dCd9XCI+IgoKICAgICAgICB2YWwgbm9ybWFsaXplZCA9IFBhcmFncmFwaFJ1bGVQcm9jZXNzb3Iubm9ybWFsaXplUGFyYWdyYXBoUnVsZUltYWdlQ2xpY2tzKGlucHV0KQogICAgICAgIGFzc2VydEZhbHNlKG5vcm1hbGl6ZWQuY29udGFpbnMoImNsaWNrIikpCiAgICAgICAgYXNzZXJ0VHJ1ZShub3JtYWxpemVkLmNvbnRhaW5zKCJzdHlsZSIpKQogICAgICAgIGFzc2VydFRydWUobm9ybWFsaXplZC5jb250YWlucygieydzdHlsZSc6J3RleHQnfSIpKQogICAgICAgIGFzc2VydFRydWUobm9ybWFsaXplZC5jb250YWlucygiaHR0cHM6Ly9leGFtcGxlLmNvbS9pbWFnZS5wbmciKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGRvZXNOb3RUcmVhdENsaWNrVGV4dEluc2lkZVRoZVNvdXJjZVBheWxvYWRBc0FuSHRtbEF0dHJpYnV0ZSgpIHsKICAgICAgICB2YWwgaW5wdXQgPSAiPGltZyBzcmM9XCJodHRwczovL2V4YW1wbGUuY29tL2ltYWdlLnBuZyx7XCJjbGlja1wiOlwic291cmNlQ2xpY2tcIixcInBjbGlja1wiOlwiaWYgKHgpIG9uY2xpY2s9a2VlcFwifVwiPiIKCiAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBQYXJhZ3JhcGhSdWxlUHJvY2Vzc29yLm5vcm1hbGl6ZVBhcmFncmFwaFJ1bGVJbWFnZUNsaWNrcyhpbnB1dCkKCiAgICAgICAgYXNzZXJ0RmFsc2Uobm9ybWFsaXplZC5jb250YWlucygic291cmNlQ2xpY2siKSkKICAgICAgICBhc3NlcnRUcnVlKG5vcm1hbGl6ZWQuY29udGFpbnMoIm9uY2xpY2s9a2VlcCIpKQogICAgICAgIGFzc2VydFRydWUobm9ybWFsaXplZC5jb250YWlucygicGNsaWNrIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBrZWVwc0h0bWxFbnRpdHlFbmNvZGluZ1doZW5SZW1vdmluZ0NsaWNrT3B0aW9uKCkgewogICAgICAgIHZhbCBpbnB1dCA9ICI8aW1nIHNyYz1cImh0dHBzOi8vZXhhbXBsZS5jb20vaW1hZ2UucG5nLCYjMTIzOyZxdW90O2NsaWNrJnF1b3Q7OiZxdW90O3NvdXJjZUNsaWNrJnF1b3Q7LCZxdW90O3N0eWxlJnF1b3Q7OiZxdW90O3RleHQmcXVvdDsmIzEyNTtcIj4iCgogICAgICAgIHZhbCBub3JtYWxpemVkID0gUGFyYWdyYXBoUnVsZVByb2Nlc3Nvci5ub3JtYWxpemVQYXJhZ3JhcGhSdWxlSW1hZ2VDbGlja3MoaW5wdXQpCgogICAgICAgIGFzc2VydEZhbHNlKG5vcm1hbGl6ZWQuY29udGFpbnMoInNvdXJjZUNsaWNrIikpCiAgICAgICAgYXNzZXJ0VHJ1ZShub3JtYWxpemVkLmNvbnRhaW5zKCImcXVvdDtzdHlsZSZxdW90OyIpKQogICAgICAgIGFzc2VydFRydWUobm9ybWFsaXplZC5jb250YWlucygiJiMxMjM7IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBoYW5kbGVzQ2FzZUluc2Vuc2l0aXZlSW1hZ2VBbmRDbGlja0F0dHJpYnV0ZXMoKSB7CiAgICAgICAgdmFsIGlucHV0ID0gIjxJTUcgU1JDPVwiaHR0cHM6Ly9leGFtcGxlLmNvbS9pbWFnZS5wbmcse1wiQ0xJQ0tcIjpcInNvdXJjZUNsaWNrXCJ9XCIgT05DTElDSz1cImRvbUNsaWNrKClcIj4iCgogICAgICAgIHZhbCBub3JtYWxpemVkID0gUGFyYWdyYXBoUnVsZVByb2Nlc3Nvci5ub3JtYWxpemVQYXJhZ3JhcGhSdWxlSW1hZ2VDbGlja3MoaW5wdXQpCgogICAgICAgIGFzc2VydEZhbHNlKG5vcm1hbGl6ZWQuY29udGFpbnMoInNvdXJjZUNsaWNrIikpCiAgICAgICAgYXNzZXJ0RmFsc2Uobm9ybWFsaXplZC5jb250YWlucygiT05DTElDSyIsIGlnbm9yZUNhc2UgPSB0cnVlKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHNvdXJjZUltYWdlc1JlbWFpblVudG91Y2hlZFdoaWxlUHJvdGVjdGVkKCkgewogICAgICAgIHZhbCBvcmlnaW5hbCA9ICI8aW1nIHNyYz1cImh0dHBzOi8vZXhhbXBsZS5jb20vaW1hZ2UucG5nLHtcImNsaWNrXCI6XCJzb3VyY2VDbGlja1wifVwiPiIKICAgICAgICB2YWwgcHJvdGVjdGVkID0gU3BlY2lhbENvbnRlbnRQcm90ZWN0b3IucHJvdGVjdChvcmlnaW5hbCkKCiAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBQYXJhZ3JhcGhSdWxlUHJvY2Vzc29yLm5vcm1hbGl6ZVBhcmFncmFwaFJ1bGVJbWFnZUNsaWNrcyhwcm90ZWN0ZWQuY29udGVudCkKCiAgICAgICAgYXNzZXJ0VHJ1ZShwcm90ZWN0ZWQucmVzdG9yZShub3JtYWxpemVkKS5jb250YWlucygiXCJjbGlja1wiOlwic291cmNlQ2xpY2tcIiIpKQogICAgfQp9Cg==
+package io.legado.app.help.book
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ParagraphRuleProcessorClickIsolationTest {
+
+    @Test
+    fun removesOrdinaryClickHandlersFromParagraphRuleImages() {
+        val input = """
+            <p>new<img src="https://example.com/image.png,{\"click\":\"sourceClick\",\"pclick\":\"rule:1:paragraphClick\",\"width\":\"50%\"}" onclick="domClick()" data-legado-click="legacyClick"></p>
+        """.trimIndent()
+
+        val normalized = ParagraphRuleProcessor.normalizeParagraphRuleImageClicks(input)
+        assertFalse(normalized.contains("\"click\""))
+        assertFalse(normalized.contains("onclick="))
+        assertFalse(normalized.contains("data-legado-click="))
+        assertTrue(normalized.contains("pclick"))
+        assertTrue(normalized.contains("rule:1:paragraphClick"))
+        assertTrue(normalized.contains("width"))
+    }
+
+    @Test
+    fun removesLegacySingleQuotedClickOptionAndKeepsOtherOptions() {
+        val input = "<img src=\"https://example.com/image.png,{'click':'sourceClick','style':'text'}\">"
+
+        val normalized = ParagraphRuleProcessor.normalizeParagraphRuleImageClicks(input)
+        assertFalse(normalized.contains("click"))
+        assertTrue(normalized.contains("style"))
+        assertTrue(normalized.contains("{'style':'text'}"))
+        assertTrue(normalized.contains("https://example.com/image.png"))
+    }
+
+    @Test
+    fun doesNotTreatClickTextInsideTheSourcePayloadAsAnHtmlAttribute() {
+        val input = "<img src=\"https://example.com/image.png,{\"click\":\"sourceClick\",\"pclick\":\"if (x) onclick=keep\"}\">"
+
+        val normalized = ParagraphRuleProcessor.normalizeParagraphRuleImageClicks(input)
+
+        assertFalse(normalized.contains("sourceClick"))
+        assertTrue(normalized.contains("onclick=keep"))
+        assertTrue(normalized.contains("pclick"))
+    }
+
+    @Test
+    fun keepsHtmlEntityEncodingWhenRemovingClickOption() {
+        val input = "<img src=\"https://example.com/image.png,&#123;&quot;click&quot;:&quot;sourceClick&quot;,&quot;style&quot;:&quot;text&quot;&#125;\">"
+
+        val normalized = ParagraphRuleProcessor.normalizeParagraphRuleImageClicks(input)
+
+        assertFalse(normalized.contains("sourceClick"))
+        assertTrue(normalized.contains("&quot;style&quot;"))
+        assertTrue(normalized.contains("&#123;"))
+    }
+
+    @Test
+    fun handlesCaseInsensitiveImageAndClickAttributes() {
+        val input = "<IMG SRC=\"https://example.com/image.png,{\"CLICK\":\"sourceClick\"}\" ONCLICK=\"domClick()\">"
+
+        val normalized = ParagraphRuleProcessor.normalizeParagraphRuleImageClicks(input)
+
+        assertFalse(normalized.contains("sourceClick"))
+        assertFalse(normalized.contains("ONCLICK", ignoreCase = true))
+    }
+
+    @Test
+    fun sourceImagesRemainUntouchedWhileProtected() {
+        val original = "<img src=\"https://example.com/image.png,{\"click\":\"sourceClick\"}\">"
+        val protected = SpecialContentProtector.protect(original)
+
+        val normalized = ParagraphRuleProcessor.normalizeParagraphRuleImageClicks(protected.content)
+
+        assertTrue(protected.restore(normalized).contains("\"click\":\"sourceClick\""))
+    }
+}

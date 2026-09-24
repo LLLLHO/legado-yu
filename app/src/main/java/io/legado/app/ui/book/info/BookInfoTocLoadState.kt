@@ -1,1 +1,56 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uU3RyaW5nUmVzCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKCmVudW0gY2xhc3MgQm9va0luZm9Ub2NQaGFzZSB7CiAgICBOT1RfTE9BREVELCBMT0FESU5HLCBSRUFEWSwgRU1QVFksIEVSUk9SOwoKICAgIHZhbCBpc0xvYWRpbmc6IEJvb2xlYW4gZ2V0KCkgPSB0aGlzID09IE5PVF9MT0FERUQgfHwgdGhpcyA9PSBMT0FESU5HCgogICAgdmFsIGVtcHR5TWVzc2FnZVJlczogSW50CiAgICAgICAgQFN0cmluZ1JlcyBnZXQoKSA9IHdoZW4gKHRoaXMpIHsKICAgICAgICAgICAgTk9UX0xPQURFRCwgTE9BRElORyAtPiBSLnN0cmluZy5sb2FkaW5nCiAgICAgICAgICAgIEVSUk9SIC0+IFIuc3RyaW5nLmVycm9yX2xvYWRfdG9jCiAgICAgICAgICAgIFJFQURZLCBFTVBUWSAtPiBSLnN0cmluZy5jaGFwdGVyX2xpc3RfZW1wdHkKICAgICAgICB9Cn0KCmRhdGEgY2xhc3MgQm9va0luZm9Ub2NMb2FkU3RhdGUoCiAgICB2YWwgYm9va1VybDogU3RyaW5nID0gIiIsCiAgICB2YWwgcGhhc2U6IEJvb2tJbmZvVG9jUGhhc2UgPSBCb29rSW5mb1RvY1BoYXNlLk5PVF9MT0FERUQKKQoKLyoqIFRyYWNrcyBsb2FkaW5nIHNlcGFyYXRlbHkgZnJvbSB0aGUgY2hhcHRlciBsaXN0IGNvbnN1bWVkIGJ5IHRoZSBkaWZmZXJlbnQgcmVhZGVycy4gKi8KaW50ZXJuYWwgY2xhc3MgQm9va0luZm9Ub2NMb2FkVHJhY2tlcihwcml2YXRlIHZhbCBvbkNoYW5nZWQ6IChCb29rSW5mb1RvY0xvYWRTdGF0ZSkgLT4gVW5pdCkgewogICAgcHJpdmF0ZSB2YXIgZ2VuZXJhdGlvbiA9IDBMCiAgICBwcml2YXRlIHZhciBzdGF0ZSA9IEJvb2tJbmZvVG9jTG9hZFN0YXRlKCkKCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gYmVnaW4oYm9va1VybDogU3RyaW5nKTogTG9uZyB7CiAgICAgICAgZ2VuZXJhdGlvbisrCiAgICAgICAgc3RhdGUgPSBCb29rSW5mb1RvY0xvYWRTdGF0ZShib29rVXJsLCBCb29rSW5mb1RvY1BoYXNlLkxPQURJTkcpCiAgICAgICAgb25DaGFuZ2VkKHN0YXRlKQogICAgICAgIHJldHVybiBnZW5lcmF0aW9uCiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGlzQ3VycmVudChyZXF1ZXN0OiBMb25nKTogQm9vbGVhbiA9IHJlcXVlc3QgPiAwTCAmJiByZXF1ZXN0ID09IGdlbmVyYXRpb24KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gcGhhc2VGb3IoYm9va1VybDogU3RyaW5nLCBmYWxsYmFjazogQm9va0luZm9Ub2NQaGFzZSA9IEJvb2tJbmZvVG9jUGhhc2UuTk9UX0xPQURFRCk6IEJvb2tJbmZvVG9jUGhhc2UgPQogICAgICAgIGlmIChzdGF0ZS5ib29rVXJsID09IGJvb2tVcmwpIHN0YXRlLnBoYXNlIGVsc2UgZmFsbGJhY2sKCiAgICBmdW4gY29tcGxldGUocmVxdWVzdDogTG9uZywgYm9va1VybDogU3RyaW5nLCBjaGFwdGVyQ291bnQ6IEludCkgewogICAgICAgIGZpbmlzaChyZXF1ZXN0LCBib29rVXJsLCBpZiAoY2hhcHRlckNvdW50ID4gMCkgQm9va0luZm9Ub2NQaGFzZS5SRUFEWSBlbHNlIEJvb2tJbmZvVG9jUGhhc2UuRU1QVFkpCiAgICB9CgogICAgZnVuIGZhaWwocmVxdWVzdDogTG9uZywgYm9va1VybDogU3RyaW5nKSA9IGZpbmlzaChyZXF1ZXN0LCBib29rVXJsLCBCb29rSW5mb1RvY1BoYXNlLkVSUk9SKQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIHByaXZhdGUgZnVuIGZpbmlzaChyZXF1ZXN0OiBMb25nLCBib29rVXJsOiBTdHJpbmcsIHBoYXNlOiBCb29rSW5mb1RvY1BoYXNlKSB7CiAgICAgICAgaWYgKHJlcXVlc3QgIT0gZ2VuZXJhdGlvbikgcmV0dXJuCiAgICAgICAgc3RhdGUgPSBCb29rSW5mb1RvY0xvYWRTdGF0ZShib29rVXJsLCBwaGFzZSkKICAgICAgICBvbkNoYW5nZWQoc3RhdGUpCiAgICB9Cn0K
+package io.legado.app.ui.book.info
+
+import androidx.annotation.StringRes
+import io.legado.app.R
+
+enum class BookInfoTocPhase {
+    NOT_LOADED, LOADING, READY, EMPTY, ERROR;
+
+    val isLoading: Boolean get() = this == NOT_LOADED || this == LOADING
+
+    val emptyMessageRes: Int
+        @StringRes get() = when (this) {
+            NOT_LOADED, LOADING -> R.string.loading
+            ERROR -> R.string.error_load_toc
+            READY, EMPTY -> R.string.chapter_list_empty
+        }
+}
+
+data class BookInfoTocLoadState(
+    val bookUrl: String = "",
+    val phase: BookInfoTocPhase = BookInfoTocPhase.NOT_LOADED
+)
+
+/** Tracks loading separately from the chapter list consumed by the different readers. */
+internal class BookInfoTocLoadTracker(private val onChanged: (BookInfoTocLoadState) -> Unit) {
+    private var generation = 0L
+    private var state = BookInfoTocLoadState()
+
+    @Synchronized
+    fun begin(bookUrl: String): Long {
+        generation++
+        state = BookInfoTocLoadState(bookUrl, BookInfoTocPhase.LOADING)
+        onChanged(state)
+        return generation
+    }
+
+    @Synchronized
+    fun isCurrent(request: Long): Boolean = request > 0L && request == generation
+
+    @Synchronized
+    fun phaseFor(bookUrl: String, fallback: BookInfoTocPhase = BookInfoTocPhase.NOT_LOADED): BookInfoTocPhase =
+        if (state.bookUrl == bookUrl) state.phase else fallback
+
+    fun complete(request: Long, bookUrl: String, chapterCount: Int) {
+        finish(request, bookUrl, if (chapterCount > 0) BookInfoTocPhase.READY else BookInfoTocPhase.EMPTY)
+    }
+
+    fun fail(request: Long, bookUrl: String) = finish(request, bookUrl, BookInfoTocPhase.ERROR)
+
+    @Synchronized
+    private fun finish(request: Long, bookUrl: String, phase: BookInfoTocPhase) {
+        if (request != generation) return
+        state = BookInfoTocLoadState(bookUrl, phase)
+        onChanged(state)
+    }
+}

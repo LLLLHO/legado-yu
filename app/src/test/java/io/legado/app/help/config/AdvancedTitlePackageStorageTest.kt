@@ -1,1 +1,76 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VGhyb3dzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBqYXZhLm5pby5maWxlLkZpbGVzCmltcG9ydCBqYXZhLnV0aWwuVVVJRAoKY2xhc3MgQWR2YW5jZWRUaXRsZVBhY2thZ2VTdG9yYWdlVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBzdGFnaW5nRGlyZWN0b3J5RG9lc05vdE5lZWRUb01hdGNoRmluYWxQYWNrYWdlSWQoKSB7CiAgICAgICAgQWR2YW5jZWRUaXRsZVBhY2thZ2VTdG9yYWdlLnJlcXVpcmVEaXJlY3RvcnlNYXRjaGVzSWQoCiAgICAgICAgICAgIGRpcmVjdG9yeU5hbWUgPSAiLnRpdGxlX2FiYy5zdGFnaW5nLSR7VVVJRC5yYW5kb21VVUlEKCl9IiwKICAgICAgICAgICAgY29uZmlnSWQgPSAidGl0bGVfYWJjIiwKICAgICAgICAgICAgcmVxdWlyZU1hdGNoID0gZmFsc2UKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBpbnN0YWxsZWREaXJlY3RvcnlNdXN0U3RpbGxNYXRjaFBhY2thZ2VJZCgpIHsKICAgICAgICBBZHZhbmNlZFRpdGxlUGFja2FnZVN0b3JhZ2UucmVxdWlyZURpcmVjdG9yeU1hdGNoZXNJZCgKICAgICAgICAgICAgZGlyZWN0b3J5TmFtZSA9ICJ0aXRsZV9hYmMiLAogICAgICAgICAgICBjb25maWdJZCA9ICJ0aXRsZV9hYmMiLAogICAgICAgICAgICByZXF1aXJlTWF0Y2ggPSB0cnVlCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7CiAgICAgICAgICAgIEFkdmFuY2VkVGl0bGVQYWNrYWdlU3RvcmFnZS5yZXF1aXJlRGlyZWN0b3J5TWF0Y2hlc0lkKAogICAgICAgICAgICAgICAgZGlyZWN0b3J5TmFtZSA9ICJ0aXRsZV9vdGhlciIsCiAgICAgICAgICAgICAgICBjb25maWdJZCA9ICJ0aXRsZV9hYmMiLAogICAgICAgICAgICAgICAgcmVxdWlyZU1hdGNoID0gdHJ1ZQogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gY2xlYW51cE9ubHlEZWxldGVzUmVjb2duaXplZFN0YWdpbmdEaXJlY3RvcmllcygpIHsKICAgICAgICB2YWwgcm9vdCA9IEZpbGVzLmNyZWF0ZVRlbXBEaXJlY3RvcnkoImFkdmFuY2VkLXRpdGxlLXN0b3JhZ2UiKS50b0ZpbGUoKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBzdGFnaW5nID0gcm9vdC5yZXNvbHZlKCIudGl0bGVfYWJjLnN0YWdpbmctJHtVVUlELnJhbmRvbVVVSUQoKX0iKS5hcHBseSB7CiAgICAgICAgICAgICAgICBta2RpcnMoKQogICAgICAgICAgICAgICAgcmVzb2x2ZSgidGl0bGUuanNvbiIpLndyaXRlVGV4dCgic3RhbGUiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBiYWNrdXAgPSByb290LnJlc29sdmUoIi50aXRsZV9hYmMuYmFja3VwLSR7VVVJRC5yYW5kb21VVUlEKCl9IikuYXBwbHkgewogICAgICAgICAgICAgICAgbWtkaXJzKCkKICAgICAgICAgICAgICAgIHJlc29sdmUoInRpdGxlLmpzb24iKS53cml0ZVRleHQoInJlY292ZXJ5IikKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgdW5yZWxhdGVkID0gcm9vdC5yZXNvbHZlKCIudW5yZWxhdGVkIikuYXBwbHkgeyBta2RpcnMoKSB9CgogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMSwgQWR2YW5jZWRUaXRsZVBhY2thZ2VTdG9yYWdlLmNsZWFudXBTdGFsZVN0YWdpbmdEaXJlY3Rvcmllcyhyb290KSkKICAgICAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhZ2luZy5leGlzdHMoKSkKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShiYWNrdXAuZXhpc3RzKCkpCiAgICAgICAgICAgIGFzc2VydFRydWUodW5yZWxhdGVkLmV4aXN0cygpKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJvb3QuZGVsZXRlUmVjdXJzaXZlbHkoKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHRhcmdldGVkQ2xlYW51cFJlamVjdHNCYWNrdXBEaXJlY3RvcnkoKSB7CiAgICAgICAgdmFsIHJvb3QgPSBGaWxlcy5jcmVhdGVUZW1wRGlyZWN0b3J5KCJhZHZhbmNlZC10aXRsZS1zdG9yYWdlIikudG9GaWxlKCkKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgYmFja3VwID0gcm9vdC5yZXNvbHZlKCIudGl0bGVfYWJjLmJhY2t1cC0ke1VVSUQucmFuZG9tVVVJRCgpfSIpLmFwcGx5IHsKICAgICAgICAgICAgICAgIG1rZGlycygpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGFzc2VydEZhbHNlKEFkdmFuY2VkVGl0bGVQYWNrYWdlU3RvcmFnZS5kZWxldGVTdGFnaW5nRGlyZWN0b3J5KHJvb3QsIGJhY2t1cCkpCiAgICAgICAgICAgIGFzc2VydFRydWUoYmFja3VwLmV4aXN0cygpKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJvb3QuZGVsZXRlUmVjdXJzaXZlbHkoKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.help.config
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertThrows
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.nio.file.Files
+import java.util.UUID
+
+class AdvancedTitlePackageStorageTest {
+
+    @Test
+    fun stagingDirectoryDoesNotNeedToMatchFinalPackageId() {
+        AdvancedTitlePackageStorage.requireDirectoryMatchesId(
+            directoryName = ".title_abc.staging-${UUID.randomUUID()}",
+            configId = "title_abc",
+            requireMatch = false
+        )
+    }
+
+    @Test
+    fun installedDirectoryMustStillMatchPackageId() {
+        AdvancedTitlePackageStorage.requireDirectoryMatchesId(
+            directoryName = "title_abc",
+            configId = "title_abc",
+            requireMatch = true
+        )
+
+        assertThrows(IllegalArgumentException::class.java) {
+            AdvancedTitlePackageStorage.requireDirectoryMatchesId(
+                directoryName = "title_other",
+                configId = "title_abc",
+                requireMatch = true
+            )
+        }
+    }
+
+    @Test
+    fun cleanupOnlyDeletesRecognizedStagingDirectories() {
+        val root = Files.createTempDirectory("advanced-title-storage").toFile()
+        try {
+            val staging = root.resolve(".title_abc.staging-${UUID.randomUUID()}").apply {
+                mkdirs()
+                resolve("title.json").writeText("stale")
+            }
+            val backup = root.resolve(".title_abc.backup-${UUID.randomUUID()}").apply {
+                mkdirs()
+                resolve("title.json").writeText("recovery")
+            }
+            val unrelated = root.resolve(".unrelated").apply { mkdirs() }
+
+            assertEquals(1, AdvancedTitlePackageStorage.cleanupStaleStagingDirectories(root))
+            assertFalse(staging.exists())
+            assertTrue(backup.exists())
+            assertTrue(unrelated.exists())
+        } finally {
+            root.deleteRecursively()
+        }
+    }
+
+    @Test
+    fun targetedCleanupRejectsBackupDirectory() {
+        val root = Files.createTempDirectory("advanced-title-storage").toFile()
+        try {
+            val backup = root.resolve(".title_abc.backup-${UUID.randomUUID()}").apply {
+                mkdirs()
+            }
+
+            assertFalse(AdvancedTitlePackageStorage.deleteStagingDirectory(root, backup))
+            assertTrue(backup.exists())
+        } finally {
+            root.deleteRecursively()
+        }
+    }
+}

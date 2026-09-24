@@ -1,1 +1,202 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LioKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5Db3VudERvd25MYXRjaAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuRXhlY3V0b3JzCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5UaW1lVW5pdAoKY2xhc3MgVGV4dFJlYWRlckltYWdlUmVnaXN0cnlUZXN0IHsKICAgIHByaXZhdGUgZnVuIGltYWdlKCkgPSBUZXh0UmVhZGVySW1hZ2UoCiAgICAgICAgaWQgPSAiaW1hZ2UtMCIsCiAgICAgICAgc291cmNlID0gImh0dHBzOi8vaW1hZ2VzLmV4YW1wbGUvc2hhcmVkLnBuZyIsCiAgICAgICAgcmVuZGVyU291cmNlID0gImh0dHBzOi8vaW1hZ2VzLmV4YW1wbGUvc2hhcmVkLnBuZyIsCiAgICAgICAgY2xpY2sgPSAiamF2YS50b2FzdCgnYm9vay1hJykiLAogICAgICAgIGlubGluZSA9IHRydWUsCiAgICAgICAgd2lkdGggPSAiMWVtIiwKICAgICAgICBoZWlnaHQgPSBudWxsLAogICAgICAgIGFsaWdubWVudCA9IG51bGwsCiAgICAgICAgc291cmNlU3R5bGUgPSAidGV4dCIKICAgICkKCiAgICBwcml2YXRlIGZ1biByZXF1ZXN0KCkgPSBUZXh0UmVhZGVySW1hZ2VSZXF1ZXN0KAogICAgICAgIGNoYXB0ZXJJbmRleCA9IDAsCiAgICAgICAgY2hhcHRlclVybCA9ICJodHRwczovL2Jvb2tzLmV4YW1wbGUvYm9vay1hL2NoYXB0ZXItMSIsCiAgICAgICAgaW1hZ2UgPSBpbWFnZSgpLAogICAgICAgIHJlbmRlclJldmlzaW9uID0gInIxIiwKICAgICAgICBtYW5hZ2VkQnViYmxlID0gZmFsc2UKICAgICkKCiAgICBAVGVzdCBmdW4gYG9ubHkgdGhlIG93bmluZyByZWdpc3RyeSBhY2NlcHRzIGl0cyByZWdpc3RlcmVkIGNoYXB0ZXIgbWV0YWRhdGFgKCkgewogICAgICAgIHZhbCBmaXJzdCA9IFRleHRSZWFkZXJJbWFnZVJlZ2lzdHJ5KCkKICAgICAgICB2YWwgc2Vjb25kID0gVGV4dFJlYWRlckltYWdlUmVnaXN0cnkoKQogICAgICAgIHZhbCBhID0gcmVxdWVzdCgpCiAgICAgICAgdmFsIGIgPSBhLmNvcHkoY2hhcHRlclVybCA9ICJodHRwczovL2Jvb2tzLmV4YW1wbGUvYm9vay1iL2NoYXB0ZXItMSIpCiAgICAgICAgdmFsIGZpcnN0TWFwID0gZmlyc3QucmVnaXN0ZXIobGlzdE9mKGEpKQogICAgICAgIHZhbCBzZWNvbmRNYXAgPSBzZWNvbmQucmVnaXN0ZXIobGlzdE9mKGIpKQogICAgICAgIHZhbCBmaXJzdFBhdGggPSBmaXJzdE1hcC5rZXlzLnNpbmdsZSgpCiAgICAgICAgdmFsIHNlY29uZFBhdGggPSBzZWNvbmRNYXAua2V5cy5zaW5nbGUoKQogICAgICAgIGFzc2VydE5vdEVxdWFscyhmaXJzdFBhdGgsIHNlY29uZFBhdGgpCiAgICAgICAgYXNzZXJ0U2FtZShhLCBmaXJzdC5sb29rdXAoZmlyc3RQYXRoKSkKICAgICAgICBhc3NlcnRTYW1lKGIsIHNlY29uZC5sb29rdXAoc2Vjb25kUGF0aCkpCiAgICAgICAgYXNzZXJ0TnVsbChmaXJzdC5sb29rdXAoc2Vjb25kUGF0aCkpCiAgICAgICAgYXNzZXJ0TnVsbChzZWNvbmQubG9va3VwKGZpcnN0UGF0aCkpCiAgICAgICAgYXNzZXJ0TnVsbChmaXJzdC5sb29rdXAoInRleHQtaW1hZ2UvMC9hcmJpdHJhcnktZW5jb2RlZC1zb3VyY2UiKSkKICAgICAgICBhc3NlcnROdWxsKGZpcnN0Lmxvb2t1cCgiJGZpcnN0UGF0aC9zdGF0ZSIpKQogICAgICAgIGZpcnN0LmNsb3NlKCkKICAgICAgICBhc3NlcnROdWxsKGZpcnN0Lmxvb2t1cChmaXJzdFBhdGgpKQogICAgICAgIGFzc2VydFNhbWUoYiwgc2Vjb25kLmxvb2t1cChzZWNvbmRQYXRoKSkKICAgICAgICBzZWNvbmQuY2xvc2UoKQogICAgfQoKICAgIEBUZXN0IGZ1biBgcmVwZWF0ZWQgcHJlcGFyYXRpb24gc2hhcmVzIGEgbGl2ZSByZXF1ZXN0IGFjcm9zcyBjaGFwdGVyIG93bmVyc2hpcCBtYXBzYCgpIHsKICAgICAgICBUZXh0UmVhZGVySW1hZ2VSZWdpc3RyeSgpLnVzZSB7IHJlZ2lzdHJ5IC0+CiAgICAgICAgICAgIHZhbCBvcmlnaW5hbCA9IHJlcXVlc3QoKQogICAgICAgICAgICB2YWwgZmlyc3RNYXAgPSByZWdpc3RyeS5yZWdpc3RlcihsaXN0T2Yob3JpZ2luYWwpKQogICAgICAgICAgICB2YWwgc2Vjb25kTWFwID0gcmVnaXN0cnkucmVnaXN0ZXIobGlzdE9mKG9yaWdpbmFsLmNvcHkoKSkpCiAgICAgICAgICAgIHZhbCBwYXRoID0gZmlyc3RNYXAua2V5cy5zaW5nbGUoKQogICAgICAgICAgICBhc3NlcnRTYW1lKG9yaWdpbmFsLCBmaXJzdE1hcFtwYXRoXSkKICAgICAgICAgICAgYXNzZXJ0U2FtZShvcmlnaW5hbCwgc2Vjb25kTWFwW3BhdGhdKQogICAgICAgICAgICBhc3NlcnRTYW1lKG9yaWdpbmFsLCByZWdpc3RyeS5sb29rdXAocGF0aCkpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhmaXJzdE1hcC5rZXlzLCBzZWNvbmRNYXAua2V5cykKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBjaGFwdGVyIGluZGV4IGNoYXB0ZXIgVVJMIGFuZCByZW5kZXIgcmV2aXNpb24gZGlzdGluZ3Vpc2ggcmVnaXN0cmF0aW9uc2AoKSB7CiAgICAgICAgVGV4dFJlYWRlckltYWdlUmVnaXN0cnkoKS51c2UgeyByZWdpc3RyeSAtPgogICAgICAgICAgICB2YWwgYmFzZSA9IHJlcXVlc3QoKQogICAgICAgICAgICB2YWwgcmVxdWVzdHMgPSBsaXN0T2YoCiAgICAgICAgICAgICAgICBiYXNlLAogICAgICAgICAgICAgICAgYmFzZS5jb3B5KGNoYXB0ZXJJbmRleCA9IDEpLAogICAgICAgICAgICAgICAgYmFzZS5jb3B5KGNoYXB0ZXJVcmwgPSBiYXNlLmNoYXB0ZXJVcmwgKyAiLXJlcGxhY2VtZW50IiksCiAgICAgICAgICAgICAgICBiYXNlLmNvcHkocmVuZGVyUmV2aXNpb24gPSAicjIiKQogICAgICAgICAgICApCiAgICAgICAgICAgIHZhbCByZWdpc3RlcmVkID0gcmVnaXN0cnkucmVnaXN0ZXIocmVxdWVzdHMpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhyZXF1ZXN0cy5zaXplLCByZWdpc3RlcmVkLnNpemUpCiAgICAgICAgICAgIGZvciAoKHBhdGgsIG1ldGFkYXRhKSBpbiByZWdpc3RlcmVkKSB7CiAgICAgICAgICAgICAgICBhc3NlcnRUcnVlKHBhdGguc3RhcnRzV2l0aCgidGV4dC1pbWFnZS8ke21ldGFkYXRhLmNoYXB0ZXJJbmRleH0vJHttZXRhZGF0YS5yZW5kZXJSZXZpc2lvbn0vIikpCiAgICAgICAgICAgICAgICBhc3NlcnRTYW1lKG1ldGFkYXRhLCByZWdpc3RyeS5sb29rdXAocGF0aCkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBsYXJnZSBTVkcgYW5kIHNjcmlwdHMgbmV2ZXIgYmVjb21lIHJlc291cmNlIFVSTCBwYXlsb2Fkc2AoKSB7CiAgICAgICAgVGV4dFJlYWRlckltYWdlUmVnaXN0cnkoKS51c2UgeyByZWdpc3RyeSAtPgogICAgICAgICAgICB2YWwgcGF5bG9hZCA9ICJwcml2YXRlLXN2Zy1hbmQtc2NyaXB0LXZhbHVlIi5yZXBlYXQoNDVfMDAwKQogICAgICAgICAgICB2YWwgbWV0YWRhdGEgPSByZXF1ZXN0KCkuY29weShpbWFnZSA9IGltYWdlKCkuY29weSgKICAgICAgICAgICAgICAgIHNvdXJjZSA9ICJkYXRhOmltYWdlL3N2Zyt4bWwsPHN2Zz48dGV4dD4kcGF5bG9hZDwvdGV4dD48L3N2Zz4iLAogICAgICAgICAgICAgICAgcmVuZGVyU291cmNlID0gInBsYWNlaG9sZGVyLHtcImpzXCI6XCIkcGF5bG9hZFwifSIsCiAgICAgICAgICAgICAgICBjbGljayA9IHBheWxvYWQKICAgICAgICAgICAgKSkKICAgICAgICAgICAgdmFsIHJlZ2lzdGVyZWQgPSByZWdpc3RyeS5yZWdpc3RlcihsaXN0T2YobWV0YWRhdGEpKQogICAgICAgICAgICB2YWwgcGF0aCA9IHJlZ2lzdGVyZWQua2V5cy5zaW5nbGUoKQogICAgICAgICAgICBhc3NlcnRUcnVlKG1ldGFkYXRhLmltYWdlLnNvdXJjZS5sZW5ndGggPiA2NV81MzYpCiAgICAgICAgICAgIGFzc2VydFRydWUocGF0aC5sZW5ndGggPCAxOTIpCiAgICAgICAgICAgIGFzc2VydFRydWUoUmVnZXgoInRleHQtaW1hZ2UvMC9yMS9pbWFnZS0wLVswLTlhLWZdezE2fSIpLm1hdGNoZXMocGF0aCkpCiAgICAgICAgICAgIGFzc2VydEZhbHNlKHBhdGguY29udGFpbnMoInByaXZhdGUiKSkKICAgICAgICAgICAgYXNzZXJ0RmFsc2UocGF0aC5jb250YWlucygiZGF0YToiKSkKICAgICAgICAgICAgYXNzZXJ0RmFsc2UocGF0aC5jb250YWlucygiJSIpKQogICAgICAgICAgICBhc3NlcnRTYW1lKG1ldGFkYXRhLCByZWdpc3RyeS5sb29rdXAocGF0aCkpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgc2FtZSByZW5kZXIgVVJMIHByZXNlcnZlcyBpbmRlcGVuZGVudCBzb3VyY2UgY2xpY2sgYW5kIHByZXNlbnRhdGlvbiBpZGVudGl0eWAoKSB7CiAgICAgICAgVGV4dFJlYWRlckltYWdlUmVnaXN0cnkoKS51c2UgeyByZWdpc3RyeSAtPgogICAgICAgICAgICB2YWwgYmFzZSA9IHJlcXVlc3QoKQogICAgICAgICAgICB2YWwgb3JpZ2luYWwgPSBiYXNlLmltYWdlCiAgICAgICAgICAgIHZhbCBpbWFnZXMgPSBsaXN0T2YoCiAgICAgICAgICAgICAgICBvcmlnaW5hbCwKICAgICAgICAgICAgICAgIG9yaWdpbmFsLmNvcHkoc291cmNlID0gb3JpZ2luYWwuc291cmNlICsgIix7XCJqc1wiOlwiZGlmZmVyZW50U291cmNlKClcIn0iKSwKICAgICAgICAgICAgICAgIG9yaWdpbmFsLmNvcHkoY2xpY2sgPSAiamF2YS50b2FzdCgnYm9vay1iJykiKSwKICAgICAgICAgICAgICAgIG9yaWdpbmFsLmNvcHkoaW5saW5lID0gZmFsc2UpLAogICAgICAgICAgICAgICAgb3JpZ2luYWwuY29weSh3aWR0aCA9ICIyZW0iKSwKICAgICAgICAgICAgICAgIG9yaWdpbmFsLmNvcHkoaGVpZ2h0ID0gIjJlbSIpLAogICAgICAgICAgICAgICAgb3JpZ2luYWwuY29weShhbGlnbm1lbnQgPSAicmlnaHQiKSwKICAgICAgICAgICAgICAgIG9yaWdpbmFsLmNvcHkoc291cmNlU3R5bGUgPSAiY2VudGVyIikKICAgICAgICAgICAgKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMSwgaW1hZ2VzLm1hcCB7IGl0LnJlbmRlclNvdXJjZSB9LmRpc3RpbmN0KCkuc2l6ZSkKICAgICAgICAgICAgdmFsIHJlcXVlc3RzID0gaW1hZ2VzLm1hcCB7IGJhc2UuY29weShpbWFnZSA9IGl0KSB9ICsgYmFzZS5jb3B5KG1hbmFnZWRCdWJibGUgPSB0cnVlKQogICAgICAgICAgICB2YWwgcmVnaXN0ZXJlZCA9IHJlZ2lzdHJ5LnJlZ2lzdGVyKHJlcXVlc3RzKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMocmVxdWVzdHMuc2l6ZSwgcmVnaXN0ZXJlZC5zaXplKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMocmVxdWVzdHMudG9TZXQoKSwgcmVnaXN0ZXJlZC52YWx1ZXMudG9TZXQoKSkKICAgICAgICAgICAgZm9yICgocGF0aCwgbWV0YWRhdGEpIGluIHJlZ2lzdGVyZWQpIGFzc2VydFNhbWUobWV0YWRhdGEsIHJlZ2lzdHJ5Lmxvb2t1cChwYXRoKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBudWxsIGVtcHR5IGFuZCBlbWJlZGRlZCBzZXBhcmF0b3JzIGNhbm5vdCBtZXJnZSBtZXRhZGF0YSBmaW5nZXJwcmludHNgKCkgewogICAgICAgIFRleHRSZWFkZXJJbWFnZVJlZ2lzdHJ5KCkudXNlIHsgcmVnaXN0cnkgLT4KICAgICAgICAgICAgdmFsIGJhc2UgPSByZXF1ZXN0KCkKICAgICAgICAgICAgdmFsIHJlcXVlc3RzID0gbGlzdE9mKAogICAgICAgICAgICAgICAgYmFzZS5jb3B5KGltYWdlID0gYmFzZS5pbWFnZS5jb3B5KHNvdXJjZSA9ICJhXHUwMDAwYiIsIHJlbmRlclNvdXJjZSA9ICJjIiwgY2xpY2sgPSBudWxsKSksCiAgICAgICAgICAgICAgICBiYXNlLmNvcHkoaW1hZ2UgPSBiYXNlLmltYWdlLmNvcHkoc291cmNlID0gImEiLCByZW5kZXJTb3VyY2UgPSAiYlx1MDAwMGMiLCBjbGljayA9IG51bGwpKSwKICAgICAgICAgICAgICAgIGJhc2UuY29weShpbWFnZSA9IGJhc2UuaW1hZ2UuY29weShzb3VyY2UgPSAiYSIsIHJlbmRlclNvdXJjZSA9ICJiXHUwMDAwYyIsIGNsaWNrID0gIiIpKQogICAgICAgICAgICApCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhyZXF1ZXN0cy5zaXplLCByZWdpc3RyeS5yZWdpc3RlcihyZXF1ZXN0cykuc2l6ZSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGB1bnNhZmUgcGF0aCBjb21wb25lbnRzIHJlamVjdCB0aGUgd2hvbGUgcmVnaXN0cmF0aW9uIGJhdGNoYCgpIHsKICAgICAgICBUZXh0UmVhZGVySW1hZ2VSZWdpc3RyeSgpLnVzZSB7IHJlZ2lzdHJ5IC0+CiAgICAgICAgICAgIHZhbCB2YWxpZCA9IHJlcXVlc3QoKQogICAgICAgICAgICB2YWwga25vd25QYXRoID0gVGV4dFJlYWRlckltYWdlUmVnaXN0cnkoKS51c2UgeyBvdGhlciAtPiBvdGhlci5yZWdpc3RlcihsaXN0T2YodmFsaWQpKS5rZXlzLnNpbmdsZSgpIH0KICAgICAgICAgICAgdmFsIGludmFsaWQgPSBsaXN0T2YoCiAgICAgICAgICAgICAgICB2YWxpZC5jb3B5KGNoYXB0ZXJJbmRleCA9IC0xKSwKICAgICAgICAgICAgICAgIHZhbGlkLmNvcHkocmVuZGVyUmV2aXNpb24gPSAiLi4vcjEiKSwKICAgICAgICAgICAgICAgIHZhbGlkLmNvcHkocmVuZGVyUmV2aXNpb24gPSAicjEvb3RoZXIiKSwKICAgICAgICAgICAgICAgIHZhbGlkLmNvcHkocmVuZGVyUmV2aXNpb24gPSAiIiksCiAgICAgICAgICAgICAgICB2YWxpZC5jb3B5KHJlbmRlclJldmlzaW9uID0gInIiLnJlcGVhdCg2NSkpLAogICAgICAgICAgICAgICAgdmFsaWQuY29weShpbWFnZSA9IHZhbGlkLmltYWdlLmNvcHkoaWQgPSAiaW1hZ2UvMCIpKSwKICAgICAgICAgICAgICAgIHZhbGlkLmNvcHkoaW1hZ2UgPSB2YWxpZC5pbWFnZS5jb3B5KGlkID0gImltYWdlJTJmMCIpKQogICAgICAgICAgICApCiAgICAgICAgICAgIGZvciAobWV0YWRhdGEgaW4gaW52YWxpZCkgewogICAgICAgICAgICAgICAgYXNzZXJ0VGhyb3dzKElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgewogICAgICAgICAgICAgICAgICAgIHJlZ2lzdHJ5LnJlZ2lzdGVyKGxpc3RPZih2YWxpZCwgbWV0YWRhdGEpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYXNzZXJ0TnVsbChyZWdpc3RyeS5sb29rdXAoa25vd25QYXRoKSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gYGNsb3NlIGludmFsaWRhdGVzIGxvb2t1cHMgYW5kIHByZXZlbnRzIGV2ZW4gZW1wdHkgcmVnaXN0cmF0aW9uc2AoKSB7CiAgICAgICAgdmFsIHJlZ2lzdHJ5ID0gVGV4dFJlYWRlckltYWdlUmVnaXN0cnkoKQogICAgICAgIHZhbCBtZXRhZGF0YSA9IHJlcXVlc3QoKQogICAgICAgIHZhbCByZWdpc3RlcmVkID0gcmVnaXN0cnkucmVnaXN0ZXIobGlzdE9mKG1ldGFkYXRhKSkKICAgICAgICB2YWwgcGF0aCA9IHJlZ2lzdGVyZWQua2V5cy5zaW5nbGUoKQogICAgICAgIHJlZ2lzdHJ5LmNsb3NlKCkKICAgICAgICByZWdpc3RyeS5jbG9zZSgpCiAgICAgICAgYXNzZXJ0U2FtZShtZXRhZGF0YSwgcmVnaXN0ZXJlZFtwYXRoXSkKICAgICAgICBhc3NlcnROdWxsKHJlZ2lzdHJ5Lmxvb2t1cChwYXRoKSkKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbFN0YXRlRXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IHJlZ2lzdHJ5LnJlZ2lzdGVyKGVtcHR5TGlzdCgpKSB9CiAgICAgICAgYXNzZXJ0VGhyb3dzKElsbGVnYWxTdGF0ZUV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyByZWdpc3RyeS5yZWdpc3RlcihsaXN0T2YobWV0YWRhdGEpKSB9CiAgICAgICAgYXNzZXJ0TnVsbChyZWdpc3RyeS5sb29rdXAocGF0aCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBjb25jdXJyZW50IGNsb3NlIGNhbm5vdCBiZSB1bmRvbmUgYnkgYW4gaW4gZmxpZ2h0IHJlZ2lzdHJhdGlvbmAoKSB7CiAgICAgICAgdmFsIHJlZ2lzdHJ5ID0gVGV4dFJlYWRlckltYWdlUmVnaXN0cnkoKQogICAgICAgIHZhbCBvcmlnaW5hbCA9IHJlcXVlc3QoKQogICAgICAgIHZhbCByZWdpc3RlcmVkID0gcmVnaXN0cnkucmVnaXN0ZXIobGlzdE9mKG9yaWdpbmFsKSkKICAgICAgICB2YWwgcGF0aCA9IHJlZ2lzdGVyZWQua2V5cy5zaW5nbGUoKQogICAgICAgIHZhbCBleGVjdXRvciA9IEV4ZWN1dG9ycy5uZXdTaW5nbGVUaHJlYWRFeGVjdXRvcigpCiAgICAgICAgdmFsIHN0YXJ0ZWQgPSBDb3VudERvd25MYXRjaCgxKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBwcmVwYXJpbmcgPSBleGVjdXRvci5zdWJtaXQgewogICAgICAgICAgICAgICAgc3RhcnRlZC5jb3VudERvd24oKQogICAgICAgICAgICAgICAgcmVwZWF0KDQwKSB7CiAgICAgICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICAgICAgcmVnaXN0cnkucmVnaXN0ZXIobGlzdE9mKG9yaWdpbmFsLmNvcHkocmVuZGVyUmV2aXNpb24gPSAiciRpdCIpKSkKICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChfOiBJbGxlZ2FsU3RhdGVFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuQHN1Ym1pdAogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBhc3NlcnRUcnVlKHN0YXJ0ZWQuYXdhaXQoMiwgVGltZVVuaXQuU0VDT05EUykpCiAgICAgICAgICAgIHJlZ2lzdHJ5LmNsb3NlKCkKICAgICAgICAgICAgcHJlcGFyaW5nLmdldCgzLCBUaW1lVW5pdC5TRUNPTkRTKQogICAgICAgICAgICBhc3NlcnROdWxsKHJlZ2lzdHJ5Lmxvb2t1cChwYXRoKSkKICAgICAgICAgICAgYXNzZXJ0VGhyb3dzKElsbGVnYWxTdGF0ZUV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyByZWdpc3RyeS5yZWdpc3RlcihsaXN0T2Yob3JpZ2luYWwpKSB9CiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgcmVnaXN0cnkuY2xvc2UoKQogICAgICAgICAgICBleGVjdXRvci5zaHV0ZG93bk5vdygpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.direct
+
+import org.junit.Assert.*
+import org.junit.Test
+import java.util.concurrent.CountDownLatch
+import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
+
+class TextReaderImageRegistryTest {
+    private fun image() = TextReaderImage(
+        id = "image-0",
+        source = "https://images.example/shared.png",
+        renderSource = "https://images.example/shared.png",
+        click = "java.toast('book-a')",
+        inline = true,
+        width = "1em",
+        height = null,
+        alignment = null,
+        sourceStyle = "text"
+    )
+
+    private fun request() = TextReaderImageRequest(
+        chapterIndex = 0,
+        chapterUrl = "https://books.example/book-a/chapter-1",
+        image = image(),
+        renderRevision = "r1",
+        managedBubble = false
+    )
+
+    @Test fun `only the owning registry accepts its registered chapter metadata`() {
+        val first = TextReaderImageRegistry()
+        val second = TextReaderImageRegistry()
+        val a = request()
+        val b = a.copy(chapterUrl = "https://books.example/book-b/chapter-1")
+        val firstMap = first.register(listOf(a))
+        val secondMap = second.register(listOf(b))
+        val firstPath = firstMap.keys.single()
+        val secondPath = secondMap.keys.single()
+        assertNotEquals(firstPath, secondPath)
+        assertSame(a, first.lookup(firstPath))
+        assertSame(b, second.lookup(secondPath))
+        assertNull(first.lookup(secondPath))
+        assertNull(second.lookup(firstPath))
+        assertNull(first.lookup("text-image/0/arbitrary-encoded-source"))
+        assertNull(first.lookup("$firstPath/state"))
+        first.close()
+        assertNull(first.lookup(firstPath))
+        assertSame(b, second.lookup(secondPath))
+        second.close()
+    }
+
+    @Test fun `repeated preparation shares a live request across chapter ownership maps`() {
+        TextReaderImageRegistry().use { registry ->
+            val original = request()
+            val firstMap = registry.register(listOf(original))
+            val secondMap = registry.register(listOf(original.copy()))
+            val path = firstMap.keys.single()
+            assertSame(original, firstMap[path])
+            assertSame(original, secondMap[path])
+            assertSame(original, registry.lookup(path))
+            assertEquals(firstMap.keys, secondMap.keys)
+        }
+    }
+
+    @Test fun `chapter index chapter URL and render revision distinguish registrations`() {
+        TextReaderImageRegistry().use { registry ->
+            val base = request()
+            val requests = listOf(
+                base,
+                base.copy(chapterIndex = 1),
+                base.copy(chapterUrl = base.chapterUrl + "-replacement"),
+                base.copy(renderRevision = "r2")
+            )
+            val registered = registry.register(requests)
+            assertEquals(requests.size, registered.size)
+            for ((path, metadata) in registered) {
+                assertTrue(path.startsWith("text-image/${metadata.chapterIndex}/${metadata.renderRevision}/"))
+                assertSame(metadata, registry.lookup(path))
+            }
+        }
+    }
+
+    @Test fun `large SVG and scripts never become resource URL payloads`() {
+        TextReaderImageRegistry().use { registry ->
+            val payload = "private-svg-and-script-value".repeat(45_000)
+            val metadata = request().copy(image = image().copy(
+                source = "data:image/svg+xml,<svg><text>$payload</text></svg>",
+                renderSource = "placeholder,{\"js\":\"$payload\"}",
+                click = payload
+            ))
+            val registered = registry.register(listOf(metadata))
+            val path = registered.keys.single()
+            assertTrue(metadata.image.source.length > 65_536)
+            assertTrue(path.length < 192)
+            assertTrue(Regex("text-image/0/r1/image-0-[0-9a-f]{16}").matches(path))
+            assertFalse(path.contains("private"))
+            assertFalse(path.contains("data:"))
+            assertFalse(path.contains("%"))
+            assertSame(metadata, registry.lookup(path))
+        }
+    }
+
+    @Test fun `same render URL preserves independent source click and presentation identity`() {
+        TextReaderImageRegistry().use { registry ->
+            val base = request()
+            val original = base.image
+            val images = listOf(
+                original,
+                original.copy(source = original.source + ",{\"js\":\"differentSource()\"}"),
+                original.copy(click = "java.toast('book-b')"),
+                original.copy(inline = false),
+                original.copy(width = "2em"),
+                original.copy(height = "2em"),
+                original.copy(alignment = "right"),
+                original.copy(sourceStyle = "center")
+            )
+            assertEquals(1, images.map { it.renderSource }.distinct().size)
+            val requests = images.map { base.copy(image = it) } + base.copy(managedBubble = true)
+            val registered = registry.register(requests)
+            assertEquals(requests.size, registered.size)
+            assertEquals(requests.toSet(), registered.values.toSet())
+            for ((path, metadata) in registered) assertSame(metadata, registry.lookup(path))
+        }
+    }
+
+    @Test fun `null empty and embedded separators cannot merge metadata fingerprints`() {
+        TextReaderImageRegistry().use { registry ->
+            val base = request()
+            val requests = listOf(
+                base.copy(image = base.image.copy(source = "a\u0000b", renderSource = "c", click = null)),
+                base.copy(image = base.image.copy(source = "a", renderSource = "b\u0000c", click = null)),
+                base.copy(image = base.image.copy(source = "a", renderSource = "b\u0000c", click = ""))
+            )
+            assertEquals(requests.size, registry.register(requests).size)
+        }
+    }
+
+    @Test fun `unsafe path components reject the whole registration batch`() {
+        TextReaderImageRegistry().use { registry ->
+            val valid = request()
+            val knownPath = TextReaderImageRegistry().use { other -> other.register(listOf(valid)).keys.single() }
+            val invalid = listOf(
+                valid.copy(chapterIndex = -1),
+                valid.copy(renderRevision = "../r1"),
+                valid.copy(renderRevision = "r1/other"),
+                valid.copy(renderRevision = ""),
+                valid.copy(renderRevision = "r".repeat(65)),
+                valid.copy(image = valid.image.copy(id = "image/0")),
+                valid.copy(image = valid.image.copy(id = "image%2f0"))
+            )
+            for (metadata in invalid) {
+                assertThrows(IllegalArgumentException::class.java) {
+                    registry.register(listOf(valid, metadata))
+                }
+                assertNull(registry.lookup(knownPath))
+            }
+        }
+    }
+
+    @Test fun `close invalidates lookups and prevents even empty registrations`() {
+        val registry = TextReaderImageRegistry()
+        val metadata = request()
+        val registered = registry.register(listOf(metadata))
+        val path = registered.keys.single()
+        registry.close()
+        registry.close()
+        assertSame(metadata, registered[path])
+        assertNull(registry.lookup(path))
+        assertThrows(IllegalStateException::class.java) { registry.register(emptyList()) }
+        assertThrows(IllegalStateException::class.java) { registry.register(listOf(metadata)) }
+        assertNull(registry.lookup(path))
+    }
+
+    @Test fun `concurrent close cannot be undone by an in flight registration`() {
+        val registry = TextReaderImageRegistry()
+        val original = request()
+        val registered = registry.register(listOf(original))
+        val path = registered.keys.single()
+        val executor = Executors.newSingleThreadExecutor()
+        val started = CountDownLatch(1)
+        try {
+            val preparing = executor.submit {
+                started.countDown()
+                repeat(40) {
+                    try {
+                        registry.register(listOf(original.copy(renderRevision = "r$it")))
+                    } catch (_: IllegalStateException) {
+                        return@submit
+                    }
+                }
+            }
+            assertTrue(started.await(2, TimeUnit.SECONDS))
+            registry.close()
+            preparing.get(3, TimeUnit.SECONDS)
+            assertNull(registry.lookup(path))
+            assertThrows(IllegalStateException::class.java) { registry.register(listOf(original)) }
+        } finally {
+            registry.close()
+            executor.shutdownNow()
+        }
+    }
+}

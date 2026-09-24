@@ -1,1 +1,34 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAoKLyoqCiAqIE1hcHMgdGhlIGNoYXJhY3RlciBjb29yZGluYXRlIHVzZWQgYnkgdGhlIHNwZWVjaCBlbmdpbmUgdG8gdGhlIHZpc3VhbCBwYWdlCiAqIGNvb3JkaW5hdGUgdXNlZCBieSB0aGUgRGlyZWN0IEVQVUIgcmVuZGVyZXIuIFRoZSB0d28gcGFnaW5hdGlvbnMgY2FuIGhhdmUKICogZGlmZmVyZW50IHBhZ2UgY291bnRzLCBzbyBuZWl0aGVyIGNvb3JkaW5hdGUgaXMgc3RvcmVkIGluIHRoZSBvdGhlciBmaWVsZC4KICovCmludGVybmFsIG9iamVjdCBFcHViRGlyZWN0UmVhZEFsb3VkUGFnZVBvbGljeSB7CgogICAgZnVuIHBhZ2VGb3JDaGFwdGVyUG9zaXRpb24oCiAgICAgICAgY2hhcHRlclBvc2l0aW9uOiBJbnQsCiAgICAgICAgY2hhcHRlckxlbmd0aDogSW50LAogICAgICAgIHBhZ2VDb3VudDogSW50CiAgICApOiBJbnQgewogICAgICAgIHZhbCBjb3VudCA9IHBhZ2VDb3VudC5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgaWYgKGNvdW50ID09IDEgfHwgY2hhcHRlckxlbmd0aCA8PSAxKSByZXR1cm4gMAogICAgICAgIHZhbCBwb3NpdGlvbiA9IGNoYXB0ZXJQb3NpdGlvbi5jb2VyY2VJbigwLCBjaGFwdGVyTGVuZ3RoIC0gMSkKICAgICAgICB2YWwgcmF0aW8gPSBwb3NpdGlvbi50b0RvdWJsZSgpIC8gKGNoYXB0ZXJMZW5ndGggLSAxKS50b0RvdWJsZSgpCiAgICAgICAgcmV0dXJuIChyYXRpbyAqIChjb3VudCAtIDEpKS5yb3VuZFRvSW50KCkuY29lcmNlSW4oMCwgY291bnQgLSAxKQogICAgfQoKICAgIGZ1biBjaGFwdGVyUG9zaXRpb25Gb3JQYWdlKAogICAgICAgIHBhZ2VJbmRleDogSW50LAogICAgICAgIHBhZ2VDb3VudDogSW50LAogICAgICAgIGNoYXB0ZXJMZW5ndGg6IEludAogICAgKTogSW50IHsKICAgICAgICBpZiAoY2hhcHRlckxlbmd0aCA8PSAxIHx8IHBhZ2VDb3VudCA8PSAxKSByZXR1cm4gMAogICAgICAgIHZhbCBwYWdlID0gcGFnZUluZGV4LmNvZXJjZUluKDAsIHBhZ2VDb3VudCAtIDEpCiAgICAgICAgdmFsIHJhdGlvID0gcGFnZS50b0RvdWJsZSgpIC8gKHBhZ2VDb3VudCAtIDEpLnRvRG91YmxlKCkKICAgICAgICByZXR1cm4gKHJhdGlvICogKGNoYXB0ZXJMZW5ndGggLSAxKSkucm91bmRUb0ludCgpLmNvZXJjZUluKDAsIGNoYXB0ZXJMZW5ndGggLSAxKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import kotlin.math.roundToInt
+
+/**
+ * Maps the character coordinate used by the speech engine to the visual page
+ * coordinate used by the Direct EPUB renderer. The two paginations can have
+ * different page counts, so neither coordinate is stored in the other field.
+ */
+internal object EpubDirectReadAloudPagePolicy {
+
+    fun pageForChapterPosition(
+        chapterPosition: Int,
+        chapterLength: Int,
+        pageCount: Int
+    ): Int {
+        val count = pageCount.coerceAtLeast(1)
+        if (count == 1 || chapterLength <= 1) return 0
+        val position = chapterPosition.coerceIn(0, chapterLength - 1)
+        val ratio = position.toDouble() / (chapterLength - 1).toDouble()
+        return (ratio * (count - 1)).roundToInt().coerceIn(0, count - 1)
+    }
+
+    fun chapterPositionForPage(
+        pageIndex: Int,
+        pageCount: Int,
+        chapterLength: Int
+    ): Int {
+        if (chapterLength <= 1 || pageCount <= 1) return 0
+        val page = pageIndex.coerceIn(0, pageCount - 1)
+        val ratio = page.toDouble() / (pageCount - 1).toDouble()
+        return (ratio * (chapterLength - 1)).roundToInt().coerceIn(0, chapterLength - 1)
+    }
+}

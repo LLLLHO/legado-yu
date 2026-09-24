@@ -1,1 +1,47 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUmVwbGFjZVJ1bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLk5vU3RhY2tUcmFjZUV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy4qCgpvYmplY3QgUmVwbGFjZUFuYWx5emVyIHsKCiAgICBmdW4ganNvblRvUmVwbGFjZVJ1bGVzKGpzb246IFN0cmluZyk6IFJlc3VsdDxNdXRhYmxlTGlzdDxSZXBsYWNlUnVsZT4+IHsKICAgICAgICByZXR1cm4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIHJlcGxhY2VSdWxlcyA9IG11dGFibGVMaXN0T2Y8UmVwbGFjZVJ1bGU+KCkKICAgICAgICAgICAgdmFsIGl0ZW1zOiBMaXN0PE1hcDxTdHJpbmcsIEFueT4+ID0ganNvblBhdGgucGFyc2UoanNvbikucmVhZCgiJCIpCiAgICAgICAgICAgIGZvciAoaXRlbSBpbiBpdGVtcykgewogICAgICAgICAgICAgICAgdmFsIGpzb25JdGVtID0ganNvblBhdGgucGFyc2UoaXRlbSkKICAgICAgICAgICAgICAgIGpzb25Ub1JlcGxhY2VSdWxlKGpzb25JdGVtLmpzb25TdHJpbmcoKSkuZ2V0T3JUaHJvdygpLmxldCB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGl0LmlzVmFsaWQoKSkgewogICAgICAgICAgICAgICAgICAgICAgICByZXBsYWNlUnVsZXMuYWRkKGl0KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICByZXBsYWNlUnVsZXMKICAgICAgICB9CiAgICB9CgogICAgZnVuIGpzb25Ub1JlcGxhY2VSdWxlKGpzb246IFN0cmluZyk6IFJlc3VsdDxSZXBsYWNlUnVsZT4gewogICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCByZXBsYWNlUnVsZTogUmVwbGFjZVJ1bGU/ID0KICAgICAgICAgICAgICAgIEdTT04uZnJvbUpzb25PYmplY3Q8UmVwbGFjZVJ1bGU+KGpzb24udHJpbSgpKS5nZXRPck51bGwoKQogICAgICAgICAgICBpZiAocmVwbGFjZVJ1bGUgPT0gbnVsbCB8fCByZXBsYWNlUnVsZS5wYXR0ZXJuLmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgdmFsIGpzb25JdGVtID0ganNvblBhdGgucGFyc2UoanNvbi50cmltKCkpCiAgICAgICAgICAgICAgICB2YWwgcnVsZSA9IFJlcGxhY2VSdWxlKCkKICAgICAgICAgICAgICAgIHJ1bGUuaWQgPSBqc29uSXRlbS5yZWFkTG9uZygiJC5pZCIpID86IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgICAgICAgICBydWxlLnBhdHRlcm4gPSBqc29uSXRlbS5yZWFkU3RyaW5nKCIkLnJlZ2V4IikgPzogIiIKICAgICAgICAgICAgICAgIGlmIChydWxlLnBhdHRlcm4uaXNFbXB0eSgpKSB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuagvOW8j+S4jeWvuSIpCiAgICAgICAgICAgICAgICBydWxlLm5hbWUgPSBqc29uSXRlbS5yZWFkU3RyaW5nKCIkLnJlcGxhY2VTdW1tYXJ5IikgPzogIiIKICAgICAgICAgICAgICAgIHJ1bGUucmVwbGFjZW1lbnQgPSBqc29uSXRlbS5yZWFkU3RyaW5nKCIkLnJlcGxhY2VtZW50IikgPzogIiIKICAgICAgICAgICAgICAgIHJ1bGUuaXNSZWdleCA9IGpzb25JdGVtLnJlYWRCb29sKCIkLmlzUmVnZXgiKSA9PSB0cnVlCiAgICAgICAgICAgICAgICBydWxlLnNjb3BlID0ganNvbkl0ZW0ucmVhZFN0cmluZygiJC51c2VUbyIpCiAgICAgICAgICAgICAgICBydWxlLmlzRW5hYmxlZCA9IGpzb25JdGVtLnJlYWRCb29sKCIkLmVuYWJsZSIpID09IHRydWUKICAgICAgICAgICAgICAgIHJ1bGUub3JkZXIgPSBqc29uSXRlbS5yZWFkSW50KCIkLnNlcmlhbE51bWJlciIpID86IDAKICAgICAgICAgICAgICAgIHJldHVybkBydW5DYXRjaGluZyBydWxlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuQHJ1bkNhdGNoaW5nIHJlcGxhY2VSdWxlCiAgICAgICAgfQogICAgfQoKfQ==
+package io.legado.app.help
+
+import io.legado.app.data.entities.ReplaceRule
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.utils.*
+
+object ReplaceAnalyzer {
+
+    fun jsonToReplaceRules(json: String): Result<MutableList<ReplaceRule>> {
+        return kotlin.runCatching {
+            val replaceRules = mutableListOf<ReplaceRule>()
+            val items: List<Map<String, Any>> = jsonPath.parse(json).read("$")
+            for (item in items) {
+                val jsonItem = jsonPath.parse(item)
+                jsonToReplaceRule(jsonItem.jsonString()).getOrThrow().let {
+                    if (it.isValid()) {
+                        replaceRules.add(it)
+                    }
+                }
+            }
+            replaceRules
+        }
+    }
+
+    fun jsonToReplaceRule(json: String): Result<ReplaceRule> {
+        return runCatching {
+            val replaceRule: ReplaceRule? =
+                GSON.fromJsonObject<ReplaceRule>(json.trim()).getOrNull()
+            if (replaceRule == null || replaceRule.pattern.isEmpty()) {
+                val jsonItem = jsonPath.parse(json.trim())
+                val rule = ReplaceRule()
+                rule.id = jsonItem.readLong("$.id") ?: System.currentTimeMillis()
+                rule.pattern = jsonItem.readString("$.regex") ?: ""
+                if (rule.pattern.isEmpty()) throw NoStackTraceException("格式不对")
+                rule.name = jsonItem.readString("$.replaceSummary") ?: ""
+                rule.replacement = jsonItem.readString("$.replacement") ?: ""
+                rule.isRegex = jsonItem.readBool("$.isRegex") == true
+                rule.scope = jsonItem.readString("$.useTo")
+                rule.isEnabled = jsonItem.readBool("$.enable") == true
+                rule.order = jsonItem.readInt("$.serialNumber") ?: 0
+                return@runCatching rule
+            }
+            return@runCatching replaceRule
+        }
+    }
+
+}

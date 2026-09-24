@@ -1,1 +1,28 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5hcGkKCmludGVyZmFjZSBDb29raWVNYW5hZ2VySW50ZXJmYWNlIHsKCiAgICAvKioKICAgICAqIOS/neWtmGNvb2tpZQogICAgICovCiAgICBmdW4gc2V0Q29va2llKHVybDogU3RyaW5nLCBjb29raWU6IFN0cmluZz8pCgogICAgLyoqCiAgICAgKiDmm7/mjaJjb29raWUKICAgICAqLwogICAgZnVuIHJlcGxhY2VDb29raWUodXJsOiBTdHJpbmcsIGNvb2tpZTogU3RyaW5nKQoKICAgIC8qKgogICAgICog6I635Y+WY29va2llCiAgICAgKi8KICAgIGZ1biBnZXRDb29raWUodXJsOiBTdHJpbmcpOiBTdHJpbmcKCiAgICAvKioKICAgICAqIOenu+mZpGNvb2tpZQogICAgICovCiAgICBmdW4gcmVtb3ZlQ29va2llKHVybDogU3RyaW5nKQoKICAgIGZ1biBjb29raWVUb01hcChjb29raWU6IFN0cmluZyk6IE11dGFibGVNYXA8U3RyaW5nLCBTdHJpbmc+CgogICAgZnVuIG1hcFRvQ29va2llKGNvb2tpZU1hcDogTWFwPFN0cmluZywgU3RyaW5nPj8pOiBTdHJpbmc/Cn0=
+package io.legado.app.help.http.api
+
+interface CookieManagerInterface {
+
+    /**
+     * 保存cookie
+     */
+    fun setCookie(url: String, cookie: String?)
+
+    /**
+     * 替换cookie
+     */
+    fun replaceCookie(url: String, cookie: String)
+
+    /**
+     * 获取cookie
+     */
+    fun getCookie(url: String): String
+
+    /**
+     * 移除cookie
+     */
+    fun removeCookie(url: String)
+
+    fun cookieToMap(cookie: String): MutableMap<String, String>
+
+    fun mapToCookie(cookieMap: Map<String, String>?): String?
+}

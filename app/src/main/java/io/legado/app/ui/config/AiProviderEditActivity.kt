@@ -1,1 +1,460 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZC53aWRnZXQuTGluZWFyTGF5b3V0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uQ29tcG9zZVZpZXcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5saWZlY3ljbGVTY29wZQppbXBvcnQgYW5kcm9pZHgudmlld2JpbmRpbmcuVmlld0JpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VBY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5FdmVudEJ1cwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmFpLkFpQ2hhdFNlcnZpY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLm1haW4uYWkuQUlfQVBJX01PREVfQ0hBVF9DT01QTEVUSU9OUwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5tYWluLmFpLkFJX0FQSV9NT0RFX1JFU1BPTlNFUwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5tYWluLmFpLkFpTW9kZWxDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkubWFpbi5haS5BaVByb3ZpZGVyQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkNvbXBvc2VBY3Rpb25MaXN0RGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkNvbXBvc2VDb25maXJtRGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkNvbXBvc2VGZXRjaGVkTW9kZWxEaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuTGVnYWRvTWl1aXhBY3Rpb25CdXR0b24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UucmVtZW1iZXJBcHBEaWFsb2dTdHlsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5zaG93Q29tcG9zZVRleHRJbnB1dERpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS50b01pdWl4UGFsZXR0ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuZGlhbG9nLldhaXREaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucG9zdEV2ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNob3dEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CgpjbGFzcyBBaVByb3ZpZGVyRWRpdEFjdGl2aXR5IDogQmFzZUFjdGl2aXR5PFZpZXdCaW5kaW5nPigpIHsKCiAgICAvLyDilIDilIAgQ29tcG9zZSBzdGF0ZSDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKICAgIHByaXZhdGUgdmFyIGN1cnJlbnRUYWIgYnkgbXV0YWJsZVN0YXRlT2YoVEFCX0NPTkZJRykKICAgIHByaXZhdGUgdmFyIHByb3ZpZGVyTmFtZSBieSBtdXRhYmxlU3RhdGVPZigiIikKICAgIHByaXZhdGUgdmFyIHByb3ZpZGVyQmFzZVVybCBieSBtdXRhYmxlU3RhdGVPZigiIikKICAgIHByaXZhdGUgdmFyIHByb3ZpZGVyQXBpS2V5IGJ5IG11dGFibGVTdGF0ZU9mKCIiKQogICAgcHJpdmF0ZSB2YXIgcHJvdmlkZXJIZWFkZXJzIGJ5IG11dGFibGVTdGF0ZU9mKCIiKQogICAgcHJpdmF0ZSB2YXIgcHJvbXB0Q2FjaGUgYnkgbXV0YWJsZVN0YXRlT2YoZmFsc2UpCiAgICBwcml2YXRlIHZhciBhcGlNb2RlIGJ5IG11dGFibGVTdGF0ZU9mKEFJX0FQSV9NT0RFX0NIQVRfQ09NUExFVElPTlMpCiAgICBwcml2YXRlIHZhciBtb2RlbExpc3QgYnkgbXV0YWJsZVN0YXRlT2Y8TGlzdDxBaU1vZGVsQ29uZmlnPj4oZW1wdHlMaXN0KCkpCiAgICBwcml2YXRlIHZhciBtb2RlbFN1bW1hcnkgYnkgbXV0YWJsZVN0YXRlT2YoIiIpCgogICAgcHJpdmF0ZSB2YWwgd2FpdERpYWxvZyBieSBsYXp5IHsgV2FpdERpYWxvZyh0aGlzKSB9CiAgICBwcml2YXRlIHZhciBwcm92aWRlcklkOiBTdHJpbmc/ID0gbnVsbAoKICAgIC8vIE1pbmltYWwgVmlld0JpbmRpbmcgc2hpbTogQmFzZUFjdGl2aXR5IHJlcXVpcmVzIGEgVmlld0JpbmRpbmcuCiAgICAvLyBXZSBzdXBwbHkgYSBwbGFpbiBMaW5lYXJMYXlvdXQgdGhhdCBob3N0cyB0aGUgQ29tcG9zZVZpZXcuCiAgICBvdmVycmlkZSB2YWwgYmluZGluZyBieSBsYXp5IHsKICAgICAgICB2YWwgcm9vdCA9IExpbmVhckxheW91dCh0aGlzKS5hcHBseSB7CiAgICAgICAgICAgIG9yaWVudGF0aW9uID0gTGluZWFyTGF5b3V0LlZFUlRJQ0FMCiAgICAgICAgICAgIGxheW91dFBhcmFtcyA9IFZpZXdHcm91cC5MYXlvdXRQYXJhbXMoCiAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwKICAgICAgICAgICAgICAgIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5UCiAgICAgICAgICAgICkKICAgICAgICAgICAgYWRkVmlldygKICAgICAgICAgICAgICAgIENvbXBvc2VWaWV3KHRoaXNAQWlQcm92aWRlckVkaXRBY3Rpdml0eSkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIHNldFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5KAogICAgICAgICAgICAgICAgICAgICAgICBWaWV3Q29tcG9zaXRpb25TdHJhdGVneS5EaXNwb3NlT25WaWV3VHJlZUxpZmVjeWNsZURlc3Ryb3llZAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICBzZXRDb250ZW50IHsgQWlQcm92aWRlckVkaXRTY3JlZW4oKSB9CiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgTGluZWFyTGF5b3V0LkxheW91dFBhcmFtcygKICAgICAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwKICAgICAgICAgICAgICAgICAgICAwLAogICAgICAgICAgICAgICAgICAgIDFmCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgb2JqZWN0IDogVmlld0JpbmRpbmcgewogICAgICAgICAgICBvdmVycmlkZSBmdW4gZ2V0Um9vdCgpOiBWaWV3ID0gcm9vdAogICAgICAgIH0KICAgIH0KCiAgICAvLyDilIDilIAgTGlmZWN5Y2xlIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKICAgIG92ZXJyaWRlIGZ1biBvbkFjdGl2aXR5Q3JlYXRlZChzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBwcm92aWRlcklkID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKEVYVFJBX1BST1ZJREVSX0lEKQogICAgICAgIHZhbCBwcm92aWRlciA9IGN1cnJlbnRQcm92aWRlcigpCiAgICAgICAgYXBpTW9kZSA9IG5vcm1hbGl6ZUFwaU1vZGUocHJvdmlkZXI/LmFwaU1vZGUpCiAgICAgICAgYmluZFByb3ZpZGVyKHByb3ZpZGVyKQogICAgICAgIHJlbG9hZE1vZGVscygpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRGVzdHJveSgpIHsKICAgICAgICBzdXBlci5vbkRlc3Ryb3koKQogICAgICAgIHdhaXREaWFsb2cuZGlzbWlzcygpCiAgICB9CgogICAgLy8g4pSA4pSAIFJvb3QgQ29tcG9zYWJsZSDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCiAgICBAQ29tcG9zYWJsZQogICAgcHJpdmF0ZSBmdW4gQWlQcm92aWRlckVkaXRTY3JlZW4oKSB7CiAgICAgICAgdmFsIHRhYkxhYmVscyA9IGxpc3RPZigKICAgICAgICAgICAgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYWlfcHJvdmlkZXJfY29uZmlnKSwKICAgICAgICAgICAgc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYWlfbW9kZWxfbWFuYWdlKQogICAgICAgICkKICAgICAgICB2YWwgaXNNb2RlbFRhYiA9IGN1cnJlbnRUYWIgPT0gVEFCX01PREVMCgogICAgICAgIENvbHVtbihtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhTaXplKCkpIHsKICAgICAgICAgICAgLy8gVGl0bGUgYmFyCiAgICAgICAgICAgIEFwcERpYWxvZ1RpdGxlQmFyKAogICAgICAgICAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5haV9lZGl0X3Byb3ZpZGVyKQogICAgICAgICAgICApCiAgICAgICAgICAgIC8vIFRhYiBiYXIKICAgICAgICAgICAgQWlQcm92aWRlclRhYkJhcigKICAgICAgICAgICAgICAgIHRhYnMgPSB0YWJMYWJlbHMsCiAgICAgICAgICAgICAgICBzZWxlY3RlZEluZGV4ID0gaWYgKGlzTW9kZWxUYWIpIDEgZWxzZSAwLAogICAgICAgICAgICAgICAgb25UYWJTZWxlY3RlZCA9IHsgaW5kZXggLT4KICAgICAgICAgICAgICAgICAgICBzd2l0Y2hUYWIoaWYgKGluZGV4ID09IDEpIFRBQl9NT0RFTCBlbHNlIFRBQl9DT05GSUcpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICAgICAgLy8gQ29udGVudAogICAgICAgICAgICBpZiAoaXNNb2RlbFRhYikgewogICAgICAgICAgICAgICAgdmFsIHByb3ZpZGVyID0gY3VycmVudFByb3ZpZGVyKCkKICAgICAgICAgICAgICAgIEFpTW9kZWxNYW5hZ2VUYWIoCiAgICAgICAgICAgICAgICAgICAgbW9kZWxzID0gbW9kZWxMaXN0LAogICAgICAgICAgICAgICAgICAgIGN1cnJlbnRNb2RlbElkID0gQXBwQ29uZmlnLmFpQ3VycmVudE1vZGVsSWQsCiAgICAgICAgICAgICAgICAgICAgcHJvdmlkZXJOYW1lID0gbW9kZWxTdW1tYXJ5LAogICAgICAgICAgICAgICAgICAgIG9uTW9kZWxDbGljayA9IHsgc2hvd01vZGVsQWN0aW9ucyhpdCkgfSwKICAgICAgICAgICAgICAgICAgICBvbkFkZE1vZGVsID0geyBzaG93RWRpdE1vZGVsRGlhbG9nKCkgfSwKICAgICAgICAgICAgICAgICAgICBvbkZldGNoTW9kZWxzID0geyBmZXRjaE1vZGVscygpIH0KICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIEFpUHJvdmlkZXJDb25maWdUYWIoCiAgICAgICAgICAgICAgICAgICAgbmFtZSA9IHByb3ZpZGVyTmFtZSwKICAgICAgICAgICAgICAgICAgICBvbk5hbWVDaGFuZ2UgPSB7IHByb3ZpZGVyTmFtZSA9IGl0IH0sCiAgICAgICAgICAgICAgICAgICAgYmFzZVVybCA9IHByb3ZpZGVyQmFzZVVybCwKICAgICAgICAgICAgICAgICAgICBvbkJhc2VVcmxDaGFuZ2UgPSB7IHByb3ZpZGVyQmFzZVVybCA9IGl0IH0sCiAgICAgICAgICAgICAgICAgICAgYXBpS2V5ID0gcHJvdmlkZXJBcGlLZXksCiAgICAgICAgICAgICAgICAgICAgb25BcGlLZXlDaGFuZ2UgPSB7IHByb3ZpZGVyQXBpS2V5ID0gaXQgfSwKICAgICAgICAgICAgICAgICAgICBoZWFkZXJzID0gcHJvdmlkZXJIZWFkZXJzLAogICAgICAgICAgICAgICAgICAgIG9uSGVhZGVyc0NoYW5nZSA9IHsgcHJvdmlkZXJIZWFkZXJzID0gaXQgfSwKICAgICAgICAgICAgICAgICAgICBhcGlNb2RlTGFiZWwgPSAiJHtzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5haV9hcGlfbW9kZSl9OiAiICsgc3RyaW5nUmVzb3VyY2UoCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChhcGlNb2RlID09IEFJX0FQSV9NT0RFX1JFU1BPTlNFUykgUi5zdHJpbmcuYWlfcHJvdmlkZXJfbW9kZV9yZXNwb25zZXMKICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSBSLnN0cmluZy5haV9wcm92aWRlcl9tb2RlX2NoYXQKICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgIG9uQXBpTW9kZUNsaWNrID0geyBzaG93QXBpTW9kZVNlbGVjdG9yKCkgfSwKICAgICAgICAgICAgICAgICAgICBwcm9tcHRDYWNoZSA9IHByb21wdENhY2hlLAogICAgICAgICAgICAgICAgICAgIG9uUHJvbXB0Q2FjaGVDaGFuZ2UgPSB7IHByb21wdENhY2hlID0gaXQgfSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICAvLyBTYXZlIGJ1dHRvbiAoY29uZmlnIHRhYiBvbmx5KQogICAgICAgICAgICBpZiAoIWlzTW9kZWxUYWIpIHsKICAgICAgICAgICAgICAgIHZhbCBzdHlsZSA9IHJlbWVtYmVyQXBwRGlhbG9nU3R5bGUoKQogICAgICAgICAgICAgICAgdmFsIHBhbGV0dGUgPSBzdHlsZS50b01pdWl4UGFsZXR0ZSgpCiAgICAgICAgICAgICAgICBMZWdhZG9NaXVpeEFjdGlvbkJ1dHRvbigKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYWN0aW9uX3NhdmUpLAogICAgICAgICAgICAgICAgICAgIHBhbGV0dGUgPSBwYWxldHRlLAogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IHNhdmVQcm92aWRlcihzaG93VG9hc3QgPSB0cnVlKSB9LAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCwgdmVydGljYWwgPSAxNi5kcCksCiAgICAgICAgICAgICAgICAgICAgcHJpbWFyeSA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgY29ybmVyUmFkaXVzID0gc3R5bGUucGFuZWxSYWRpdXMKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvLyDilIDilIAgVGFiIHN3aXRjaGluZyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCiAgICBwcml2YXRlIGZ1biBzd2l0Y2hUYWIodGFiOiBTdHJpbmcpIHsKICAgICAgICBjdXJyZW50VGFiID0gdGFiCiAgICAgICAgaWYgKHRhYiA9PSBUQUJfTU9ERUwpIHsKICAgICAgICAgICAgaWYgKGN1cnJlbnRQcm92aWRlck9yU2F2ZSgpID09IG51bGwpIHsKICAgICAgICAgICAgICAgIGN1cnJlbnRUYWIgPSBUQUJfQ09ORklHCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICByZWxvYWRNb2RlbHMoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8vIOKUgOKUgCBQcm92aWRlciBiaW5kaW5nIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoKICAgIHByaXZhdGUgZnVuIGJpbmRQcm92aWRlcihwcm92aWRlcjogQWlQcm92aWRlckNvbmZpZz8pIHsKICAgICAgICBwcm92aWRlck5hbWUgPSBwcm92aWRlcj8ubmFtZS5vckVtcHR5KCkKICAgICAgICBwcm92aWRlckJhc2VVcmwgPSBwcm92aWRlcj8uYmFzZVVybC5vckVtcHR5KCkKICAgICAgICBwcm92aWRlckFwaUtleSA9IHByb3ZpZGVyPy5hcGlLZXkub3JFbXB0eSgpCiAgICAgICAgcHJvdmlkZXJIZWFkZXJzID0gcHJvdmlkZXI/LmhlYWRlcnMub3JFbXB0eSgpCiAgICAgICAgcHJvbXB0Q2FjaGUgPSBwcm92aWRlcj8ucHJvbXB0Q2FjaGUgPzogZmFsc2UKICAgIH0KCiAgICAvLyDilIDilIAgQVBJIG1vZGUg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACgogICAgcHJpdmF0ZSBmdW4gc2hvd0FwaU1vZGVTZWxlY3RvcigpIHsKICAgICAgICB2YWwgbW9kZXMgPSBsaXN0T2YoQUlfQVBJX01PREVfQ0hBVF9DT01QTEVUSU9OUywgQUlfQVBJX01PREVfUkVTUE9OU0VTKQogICAgICAgIHZhbCBsYWJlbHMgPSBsaXN0T2YoCiAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5haV9wcm92aWRlcl9tb2RlX2NoYXQpLAogICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuYWlfcHJvdmlkZXJfbW9kZV9yZXNwb25zZXMpCiAgICAgICAgKQogICAgICAgIHNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICAgICAgQ29tcG9zZUFjdGlvbkxpc3REaWFsb2cuY3JlYXRlKAogICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuYWlfYXBpX21vZGUpLAogICAgICAgICAgICAgICAgbGFiZWxzID0gbGFiZWxzLAogICAgICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNhbmNlbCksCiAgICAgICAgICAgICAgICBvblNlbGVjdGVkID0geyBpbmRleCAtPgogICAgICAgICAgICAgICAgICAgIG1vZGVzLmdldE9yTnVsbChpbmRleCk/LmxldCB7IHNlbGVjdGVkTW9kZSAtPgogICAgICAgICAgICAgICAgICAgICAgICBhcGlNb2RlID0gc2VsZWN0ZWRNb2RlCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIC8vIOKUgOKUgCBTYXZlIC8gbG9hZCDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCiAgICBwcml2YXRlIGZ1biBzYXZlUHJvdmlkZXIoc2hvd1RvYXN0OiBCb29sZWFuKTogQWlQcm92aWRlckNvbmZpZz8gewogICAgICAgIHZhbCBuYW1lID0gcHJvdmlkZXJOYW1lLnRyaW0oKQogICAgICAgIHZhbCBiYXNlVXJsID0gcHJvdmlkZXJCYXNlVXJsLnRyaW0oKQogICAgICAgIHZhbCBhcGlLZXkgPSBwcm92aWRlckFwaUtleS50cmltKCkKICAgICAgICB2YWwgaGVhZGVycyA9IHByb3ZpZGVySGVhZGVycy50cmltKCkKICAgICAgICB3aGVuIHsKICAgICAgICAgICAgbmFtZS5pc0VtcHR5KCkgLT4gewogICAgICAgICAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLmFpX3Byb3ZpZGVyX25hbWVfcmVxdWlyZWQpCiAgICAgICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgICAgIGJhc2VVcmwuaXNFbXB0eSgpIC0+IHsKICAgICAgICAgICAgICAgIHRvYXN0T25VaShSLnN0cmluZy5haV9wcm92aWRlcl91cmxfcmVxdWlyZWQpCiAgICAgICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHZhbCBwcm92aWRlcnMgPSBBcHBDb25maWcuYWlQcm92aWRlckxpc3QudG9NdXRhYmxlTGlzdCgpCiAgICAgICAgdmFsIG9sZFByb3ZpZGVyID0gY3VycmVudFByb3ZpZGVyKCkKICAgICAgICB2YWwgdXBkYXRlZCA9IG9sZFByb3ZpZGVyPy5jb3B5KAogICAgICAgICAgICBuYW1lID0gbmFtZSwKICAgICAgICAgICAgYmFzZVVybCA9IGJhc2VVcmwsCiAgICAgICAgICAgIGFwaUtleSA9IGFwaUtleSwKICAgICAgICAgICAgaGVhZGVycyA9IGhlYWRlcnMsCiAgICAgICAgICAgIGFwaU1vZGUgPSBhcGlNb2RlLAogICAgICAgICAgICBwcm9tcHRDYWNoZSA9IHByb21wdENhY2hlCiAgICAgICAgKSA/OiBBaVByb3ZpZGVyQ29uZmlnKAogICAgICAgICAgICBuYW1lID0gbmFtZSwKICAgICAgICAgICAgYmFzZVVybCA9IGJhc2VVcmwsCiAgICAgICAgICAgIGFwaUtleSA9IGFwaUtleSwKICAgICAgICAgICAgaGVhZGVycyA9IGhlYWRlcnMsCiAgICAgICAgICAgIGFwaU1vZGUgPSBhcGlNb2RlLAogICAgICAgICAgICBwcm9tcHRDYWNoZSA9IHByb21wdENhY2hlCiAgICAgICAgKQogICAgICAgIHZhbCBpbmRleCA9IHByb3ZpZGVycy5pbmRleE9mRmlyc3QgeyBpdC5pZCA9PSB1cGRhdGVkLmlkIH0KICAgICAgICBpZiAoaW5kZXggPj0gMCkgcHJvdmlkZXJzW2luZGV4XSA9IHVwZGF0ZWQgZWxzZSBwcm92aWRlcnMuYWRkKHVwZGF0ZWQpCiAgICAgICAgQXBwQ29uZmlnLmFpUHJvdmlkZXJMaXN0ID0gcHJvdmlkZXJzCiAgICAgICAgcHJvdmlkZXJJZCA9IHVwZGF0ZWQuaWQKICAgICAgICBub3RpZnlBaUNvbmZpZ0NoYW5nZWQoKQogICAgICAgIGlmIChzaG93VG9hc3QpIHRvYXN0T25VaShSLnN0cmluZy5haV9wcm92aWRlcl9zYXZlZCkKICAgICAgICByZWxvYWRNb2RlbHMoKQogICAgICAgIHJldHVybiB1cGRhdGVkCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY3VycmVudFByb3ZpZGVyT3JTYXZlKCk6IEFpUHJvdmlkZXJDb25maWc/ID0KICAgICAgICBjdXJyZW50UHJvdmlkZXIoKSA/OiBzYXZlUHJvdmlkZXIoc2hvd1RvYXN0ID0gZmFsc2UpCgogICAgcHJpdmF0ZSBmdW4gY3VycmVudFByb3ZpZGVyKCk6IEFpUHJvdmlkZXJDb25maWc/IHsKICAgICAgICB2YWwgaWQgPSBwcm92aWRlcklkID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIEFwcENvbmZpZy5haVByb3ZpZGVyTGlzdC5maXJzdE9yTnVsbCB7IGl0LmlkID09IGlkIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWxvYWRNb2RlbHMoKSB7CiAgICAgICAgdmFsIHByb3ZpZGVyID0gY3VycmVudFByb3ZpZGVyKCkKICAgICAgICB2YWwgbW9kZWxzID0gcHJvdmlkZXI/LmxldCB7IHAgLT4KICAgICAgICAgICAgQXBwQ29uZmlnLmFpTW9kZWxDb25maWdMaXN0LmZpbHRlciB7IGl0LnByb3ZpZGVySWQgPT0gcC5pZCB9CiAgICAgICAgfS5vckVtcHR5KCkKICAgICAgICBtb2RlbFN1bW1hcnkgPSBpZiAocHJvdmlkZXIgPT0gbnVsbCkgewogICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuYWlfY3VycmVudF9wcm92aWRlcl9zdW1tYXJ5X2VtcHR5KQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICIke3Byb3ZpZGVyLm5hbWV9IMK3ICR7Z2V0U3RyaW5nKFIuc3RyaW5nLmFpX21hbmFnZV9tb2RlbHNfc3VtbWFyeSwgbW9kZWxzLnNpemUpfSIKICAgICAgICB9CiAgICAgICAgbW9kZWxMaXN0ID0gbW9kZWxzCiAgICB9CgogICAgLy8g4pSA4pSAIE1vZGVsIENSVUQg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACgogICAgcHJpdmF0ZSBmdW4gc2hvd0VkaXRNb2RlbERpYWxvZyhtb2RlbDogQWlNb2RlbENvbmZpZz8gPSBudWxsKSB7CiAgICAgICAgdmFsIHByb3ZpZGVyID0gY3VycmVudFByb3ZpZGVyT3JTYXZlKCkgPzogcmV0dXJuCiAgICAgICAgc2hvd0NvbXBvc2VUZXh0SW5wdXREaWFsb2coCiAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKGlmIChtb2RlbCA9PSBudWxsKSBSLnN0cmluZy5haV9hZGRfbW9kZWwgZWxzZSBSLnN0cmluZy5haV9lZGl0X21vZGVsKSwKICAgICAgICAgICAgaGludCA9IGdldFN0cmluZyhSLnN0cmluZy5haV9tb2RlbF9pbnB1dF9oaW50KSwKICAgICAgICAgICAgaW5pdGlhbFZhbHVlID0gbW9kZWw/Lm1vZGVsSWQub3JFbXB0eSgpLAogICAgICAgICAgICBvblBvc2l0aXZlID0geyBzYXZlTW9kZWwocHJvdmlkZXIuaWQsIG1vZGVsLCBpdCkgfQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzYXZlTW9kZWwocHJvdmlkZXJJZDogU3RyaW5nLCBvbGRNb2RlbDogQWlNb2RlbENvbmZpZz8sIG1vZGVsSWQ6IFN0cmluZykgewogICAgICAgIHZhbCB0cmltbWVkTW9kZWxJZCA9IG1vZGVsSWQudHJpbSgpCiAgICAgICAgaWYgKHRyaW1tZWRNb2RlbElkLmlzRW1wdHkoKSkgcmV0dXJuCiAgICAgICAgdmFsIG1vZGVscyA9IEFwcENvbmZpZy5haU1vZGVsQ29uZmlnTGlzdC50b011dGFibGVMaXN0KCkKICAgICAgICB2YWwgZXhpc3RzID0gbW9kZWxzLmFueSB7CiAgICAgICAgICAgIGl0LnByb3ZpZGVySWQgPT0gcHJvdmlkZXJJZCAmJiBpdC5tb2RlbElkID09IHRyaW1tZWRNb2RlbElkICYmIGl0LmlkICE9IG9sZE1vZGVsPy5pZAogICAgICAgIH0KICAgICAgICBpZiAoZXhpc3RzKSB7CiAgICAgICAgICAgIHRvYXN0T25VaShSLnN0cmluZy5haV9tb2RlbF9leGlzdHMpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgdXBkYXRlZCA9IG9sZE1vZGVsPy5jb3B5KHByb3ZpZGVySWQgPSBwcm92aWRlcklkLCBtb2RlbElkID0gdHJpbW1lZE1vZGVsSWQpCiAgICAgICAgICAgID86IEFpTW9kZWxDb25maWcocHJvdmlkZXJJZCA9IHByb3ZpZGVySWQsIG1vZGVsSWQgPSB0cmltbWVkTW9kZWxJZCkKICAgICAgICB2YWwgaW5kZXggPSBtb2RlbHMuaW5kZXhPZkZpcnN0IHsgaXQuaWQgPT0gdXBkYXRlZC5pZCB9CiAgICAgICAgaWYgKGluZGV4ID49IDApIG1vZGVsc1tpbmRleF0gPSB1cGRhdGVkIGVsc2UgbW9kZWxzLmFkZCh1cGRhdGVkKQogICAgICAgIEFwcENvbmZpZy5haU1vZGVsQ29uZmlnTGlzdCA9IG1vZGVscwogICAgICAgIEFwcENvbmZpZy5haUN1cnJlbnRNb2RlbElkID0gdXBkYXRlZC5pZAogICAgICAgIG5vdGlmeUFpQ29uZmlnQ2hhbmdlZCgpCiAgICAgICAgcmVsb2FkTW9kZWxzKCkKICAgICAgICB0b2FzdE9uVWkoaWYgKG9sZE1vZGVsID09IG51bGwpIFIuc3RyaW5nLmFpX21vZGVsX2FkZGVkIGVsc2UgUi5zdHJpbmcuYWlfbW9kZWxfc2F2ZWQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2hvd01vZGVsQWN0aW9ucyhtb2RlbDogQWlNb2RlbENvbmZpZykgewogICAgICAgIHZhbCBhY3Rpb25zID0gbGlzdE9mKAogICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuYWlfc2V0X2N1cnJlbnQpLAogICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuZWRpdCksCiAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5kZWxldGUpCiAgICAgICAgKQogICAgICAgIHNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICAgICAgQ29tcG9zZUFjdGlvbkxpc3REaWFsb2cuY3JlYXRlKAogICAgICAgICAgICAgICAgdGl0bGUgPSBtb2RlbC5tb2RlbElkLAogICAgICAgICAgICAgICAgbGFiZWxzID0gYWN0aW9ucywKICAgICAgICAgICAgICAgIGRhbmdlckluZGljZXMgPSBzZXRPZigyKSwKICAgICAgICAgICAgICAgIG5lZ2F0aXZlVGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5jYW5jZWwpLAogICAgICAgICAgICAgICAgb25TZWxlY3RlZCA9IHsgaW5kZXggLT4KICAgICAgICAgICAgICAgICAgICB3aGVuIChpbmRleCkgewogICAgICAgICAgICAgICAgICAgICAgICAwIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEFwcENvbmZpZy5haUN1cnJlbnRNb2RlbElkID0gbW9kZWwuaWQKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG5vdGlmeUFpQ29uZmlnQ2hhbmdlZCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZWxvYWRNb2RlbHMoKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIDEgLT4gc2hvd0VkaXRNb2RlbERpYWxvZyhtb2RlbCkKICAgICAgICAgICAgICAgICAgICAgICAgMiAtPiBjb25maXJtUmVtb3ZlTW9kZWwobW9kZWwpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvbmZpcm1SZW1vdmVNb2RlbChtb2RlbDogQWlNb2RlbENvbmZpZykgewogICAgICAgIHNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICAgICAgQ29tcG9zZUNvbmZpcm1EaWFsb2cuY3JlYXRlKAogICAgICAgICAgICAgICAgdGl0bGUgPSBtb2RlbC5tb2RlbElkLAogICAgICAgICAgICAgICAgbWVzc2FnZSA9IGdldFN0cmluZyhSLnN0cmluZy5haV9yZW1vdmVfbW9kZWxfY29uZmlybSksCiAgICAgICAgICAgICAgICBwb3NpdGl2ZVRleHQgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZGVsZXRlKSwKICAgICAgICAgICAgICAgIG5lZ2F0aXZlVGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5jYW5jZWwpLAogICAgICAgICAgICAgICAgZGFuZ2VyUG9zaXRpdmUgPSB0cnVlLAogICAgICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IHsKICAgICAgICAgICAgICAgICAgICBBcHBDb25maWcuYWlNb2RlbENvbmZpZ0xpc3QgPQogICAgICAgICAgICAgICAgICAgICAgICBBcHBDb25maWcuYWlNb2RlbENvbmZpZ0xpc3QuZmlsdGVyTm90IHsgaXQuaWQgPT0gbW9kZWwuaWQgfQogICAgICAgICAgICAgICAgICAgIG5vdGlmeUFpQ29uZmlnQ2hhbmdlZCgpCiAgICAgICAgICAgICAgICAgICAgcmVsb2FkTW9kZWxzKCkKICAgICAgICAgICAgICAgICAgICB0b2FzdE9uVWkoUi5zdHJpbmcuYWlfbW9kZWxfcmVtb3ZlZCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICAvLyDilIDilIAgRmV0Y2ggcmVtb3RlIG1vZGVscyDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKCiAgICBwcml2YXRlIGZ1biBmZXRjaE1vZGVscygpIHsKICAgICAgICB2YWwgcHJvdmlkZXIgPSBjdXJyZW50UHJvdmlkZXJPclNhdmUoKSA/OiByZXR1cm4KICAgICAgICB3YWl0RGlhbG9nLnNldFRleHQoUi5zdHJpbmcubG9hZGluZykKICAgICAgICB3YWl0RGlhbG9nLnNob3coKQogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHZhbCByZXN1bHQgPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyBBaUNoYXRTZXJ2aWNlLmZldGNoTW9kZWxzKHByb3ZpZGVyKSB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgd2FpdERpYWxvZy5kaXNtaXNzKCkKICAgICAgICAgICAgcmVzdWx0Lm9uU3VjY2VzcyB7IG1vZGVsSWRzIC0+CiAgICAgICAgICAgICAgICBpZiAobW9kZWxJZHMuaXNFbXB0eSgpKSB0b2FzdE9uVWkoUi5zdHJpbmcuYWlfZmV0Y2hfbW9kZWxzX2VtcHR5KQogICAgICAgICAgICAgICAgZWxzZSBzaG93RmV0Y2hlZE1vZGVsU2VsZWN0b3IocHJvdmlkZXIuaWQsIG1vZGVsSWRzKQogICAgICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgICAgICB0b2FzdE9uVWkoCiAgICAgICAgICAgICAgICAgICAgZ2V0U3RyaW5nKFIuc3RyaW5nLmFpX2ZldGNoX21vZGVsc19mYWlsZWQsIGl0LmxvY2FsaXplZE1lc3NhZ2UgPzogIkVycm9yIikKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG93RmV0Y2hlZE1vZGVsU2VsZWN0b3IocHJvdmlkZXJJZDogU3RyaW5nLCBtb2RlbElkczogTGlzdDxTdHJpbmc+KSB7CiAgICAgICAgdmFsIGZldGNoZWRNb2RlbElkcyA9IG1vZGVsSWRzLmFzU2VxdWVuY2UoKQogICAgICAgICAgICAubWFwIHsgaXQudHJpbSgpIH0KICAgICAgICAgICAgLmZpbHRlciB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgIC5kaXN0aW5jdCgpCiAgICAgICAgICAgIC50b0xpc3QoKQogICAgICAgIGlmIChmZXRjaGVkTW9kZWxJZHMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgIHRvYXN0T25VaShSLnN0cmluZy5haV9mZXRjaF9tb2RlbHNfZW1wdHkpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgZXhpc3RpbmdJZHMgPSBBcHBDb25maWcuYWlNb2RlbENvbmZpZ0xpc3QKICAgICAgICAgICAgLmZpbHRlciB7IGl0LnByb3ZpZGVySWQgPT0gcHJvdmlkZXJJZCB9CiAgICAgICAgICAgIC5tYXAgeyBpdC5tb2RlbElkIH0KICAgICAgICAgICAgLnRvU2V0KCkKICAgICAgICBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgICAgIENvbXBvc2VGZXRjaGVkTW9kZWxEaWFsb2cuY3JlYXRlKAogICAgICAgICAgICAgICAgbW9kZWxJZHMgPSBmZXRjaGVkTW9kZWxJZHMsCiAgICAgICAgICAgICAgICBleGlzdGluZ0lkcyA9IGV4aXN0aW5nSWRzLAogICAgICAgICAgICAgICAgb25BZGRTaW5nbGUgPSB7IG1vZGVsSWQgLT4KICAgICAgICAgICAgICAgICAgICBhcHBlbmRGZXRjaGVkTW9kZWxzKHByb3ZpZGVySWQsIGxpc3RPZihtb2RlbElkKSkKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBvbkFkZFNlbGVjdGVkID0geyBzZWxlY3RlZElkcyAtPgogICAgICAgICAgICAgICAgICAgIGFwcGVuZEZldGNoZWRNb2RlbHMocHJvdmlkZXJJZCwgc2VsZWN0ZWRJZHMpCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgb25BZGRBbGwgPSB7IGFsbElkcyAtPgogICAgICAgICAgICAgICAgICAgIGFwcGVuZEZldGNoZWRNb2RlbHMocHJvdmlkZXJJZCwgYWxsSWRzKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFwcGVuZEZldGNoZWRNb2RlbHMocHJvdmlkZXJJZDogU3RyaW5nLCBtb2RlbElkczogTGlzdDxTdHJpbmc+KSB7CiAgICAgICAgdmFsIG9sZE1vZGVscyA9IEFwcENvbmZpZy5haU1vZGVsQ29uZmlnTGlzdAogICAgICAgIHZhbCBleGlzdGluZ0lkcyA9IG9sZE1vZGVscwogICAgICAgICAgICAuZmlsdGVyIHsgaXQucHJvdmlkZXJJZCA9PSBwcm92aWRlcklkIH0KICAgICAgICAgICAgLm1hcCB7IGl0Lm1vZGVsSWQgfQogICAgICAgICAgICAudG9TZXQoKQogICAgICAgIHZhbCBuZXdNb2RlbHMgPSBtb2RlbElkcy5tYXAgeyBpdC50cmltKCkgfQogICAgICAgICAgICAuZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgLmRpc3RpbmN0KCkKICAgICAgICAgICAgLmZpbHRlck5vdCB7IGl0IGluIGV4aXN0aW5nSWRzIH0KICAgICAgICAgICAgLm1hcCB7IEFpTW9kZWxDb25maWcocHJvdmlkZXJJZCA9IHByb3ZpZGVySWQsIG1vZGVsSWQgPSBpdCkgfQogICAgICAgIGlmIChuZXdNb2RlbHMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgIHRvYXN0T25VaShSLnN0cmluZy5haV9mZXRjaF9tb2RlbHNfbm9fbmV3KQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgQXBwQ29uZmlnLmFpTW9kZWxDb25maWdMaXN0ID0gb2xkTW9kZWxzICsgbmV3TW9kZWxzCiAgICAgICAgaWYgKEFwcENvbmZpZy5haUN1cnJlbnRNb2RlbElkLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICBBcHBDb25maWcuYWlDdXJyZW50TW9kZWxJZCA9IG5ld01vZGVscy5maXJzdCgpLmlkCiAgICAgICAgfQogICAgICAgIG5vdGlmeUFpQ29uZmlnQ2hhbmdlZCgpCiAgICAgICAgcmVsb2FkTW9kZWxzKCkKICAgICAgICB0b2FzdE9uVWkoZ2V0U3RyaW5nKFIuc3RyaW5nLmFpX2ZldGNoX21vZGVsc19zdWNjZXNzLCBuZXdNb2RlbHMuc2l6ZSkpCiAgICB9CgogICAgLy8g4pSA4pSAIEhlbHBlcnMg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACgogICAgcHJpdmF0ZSBmdW4gbm90aWZ5QWlDb25maWdDaGFuZ2VkKCkgewogICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5BSV9DT05GSUdfQ0hBTkdFRCwgdHJ1ZSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBub3JtYWxpemVBcGlNb2RlKHZhbHVlOiBTdHJpbmc/KTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gaWYgKHZhbHVlPy50cmltKCkgPT0gQUlfQVBJX01PREVfUkVTUE9OU0VTKSBBSV9BUElfTU9ERV9SRVNQT05TRVMKICAgICAgICBlbHNlIEFJX0FQSV9NT0RFX0NIQVRfQ09NUExFVElPTlMKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgRVhUUkFfUFJPVklERVJfSUQgPSAicHJvdmlkZXJJZCIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBUQUJfQ09ORklHID0gImNvbmZpZyIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBUQUJfTU9ERUwgPSAibW9kZWwiCiAgICB9Cn0K
+package io.legado.app.ui.config
+
+import android.os.Bundle
+import android.view.View
+import android.view.ViewGroup
+import android.widget.LinearLayout
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.lifecycleScope
+import androidx.viewbinding.ViewBinding
+import io.legado.app.R
+import io.legado.app.base.BaseActivity
+import io.legado.app.constant.EventBus
+import io.legado.app.help.ai.AiChatService
+import io.legado.app.help.config.AppConfig
+import io.legado.app.ui.main.ai.AI_API_MODE_CHAT_COMPLETIONS
+import io.legado.app.ui.main.ai.AI_API_MODE_RESPONSES
+import io.legado.app.ui.main.ai.AiModelConfig
+import io.legado.app.ui.main.ai.AiProviderConfig
+import io.legado.app.ui.widget.compose.ComposeActionListDialog
+import io.legado.app.ui.widget.compose.ComposeConfirmDialog
+import io.legado.app.ui.widget.compose.ComposeFetchedModelDialog
+import io.legado.app.ui.widget.compose.LegadoMiuixActionButton
+import io.legado.app.ui.widget.compose.rememberAppDialogStyle
+import io.legado.app.ui.widget.compose.showComposeTextInputDialog
+import io.legado.app.ui.widget.compose.toMiuixPalette
+import io.legado.app.ui.widget.dialog.WaitDialog
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.toastOnUi
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+class AiProviderEditActivity : BaseActivity<ViewBinding>() {
+
+    // ── Compose state ────────────────────────────────────────────────────────
+    private var currentTab by mutableStateOf(TAB_CONFIG)
+    private var providerName by mutableStateOf("")
+    private var providerBaseUrl by mutableStateOf("")
+    private var providerApiKey by mutableStateOf("")
+    private var providerHeaders by mutableStateOf("")
+    private var promptCache by mutableStateOf(false)
+    private var apiMode by mutableStateOf(AI_API_MODE_CHAT_COMPLETIONS)
+    private var modelList by mutableStateOf<List<AiModelConfig>>(emptyList())
+    private var modelSummary by mutableStateOf("")
+
+    private val waitDialog by lazy { WaitDialog(this) }
+    private var providerId: String? = null
+
+    // Minimal ViewBinding shim: BaseActivity requires a ViewBinding.
+    // We supply a plain LinearLayout that hosts the ComposeView.
+    override val binding by lazy {
+        val root = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            layoutParams = ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.MATCH_PARENT
+            )
+            addView(
+                ComposeView(this@AiProviderEditActivity).apply {
+                    setViewCompositionStrategy(
+                        ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed
+                    )
+                    setContent { AiProviderEditScreen() }
+                },
+                LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    0,
+                    1f
+                )
+            )
+        }
+        object : ViewBinding {
+            override fun getRoot(): View = root
+        }
+    }
+
+    // ── Lifecycle ────────────────────────────────────────────────────────────
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        providerId = intent.getStringExtra(EXTRA_PROVIDER_ID)
+        val provider = currentProvider()
+        apiMode = normalizeApiMode(provider?.apiMode)
+        bindProvider(provider)
+        reloadModels()
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        waitDialog.dismiss()
+    }
+
+    // ── Root Composable ──────────────────────────────────────────────────────
+
+    @Composable
+    private fun AiProviderEditScreen() {
+        val tabLabels = listOf(
+            stringResource(R.string.ai_provider_config),
+            stringResource(R.string.ai_model_manage)
+        )
+        val isModelTab = currentTab == TAB_MODEL
+
+        Column(modifier = Modifier.fillMaxSize()) {
+            // Title bar
+            AppDialogTitleBar(
+                title = stringResource(R.string.ai_edit_provider)
+            )
+            // Tab bar
+            AiProviderTabBar(
+                tabs = tabLabels,
+                selectedIndex = if (isModelTab) 1 else 0,
+                onTabSelected = { index ->
+                    switchTab(if (index == 1) TAB_MODEL else TAB_CONFIG)
+                }
+            )
+            // Content
+            if (isModelTab) {
+                val provider = currentProvider()
+                AiModelManageTab(
+                    models = modelList,
+                    currentModelId = AppConfig.aiCurrentModelId,
+                    providerName = modelSummary,
+                    onModelClick = { showModelActions(it) },
+                    onAddModel = { showEditModelDialog() },
+                    onFetchModels = { fetchModels() }
+                )
+            } else {
+                AiProviderConfigTab(
+                    name = providerName,
+                    onNameChange = { providerName = it },
+                    baseUrl = providerBaseUrl,
+                    onBaseUrlChange = { providerBaseUrl = it },
+                    apiKey = providerApiKey,
+                    onApiKeyChange = { providerApiKey = it },
+                    headers = providerHeaders,
+                    onHeadersChange = { providerHeaders = it },
+                    apiModeLabel = "${stringResource(R.string.ai_api_mode)}: " + stringResource(
+                        if (apiMode == AI_API_MODE_RESPONSES) R.string.ai_provider_mode_responses
+                        else R.string.ai_provider_mode_chat
+                    ),
+                    onApiModeClick = { showApiModeSelector() },
+                    promptCache = promptCache,
+                    onPromptCacheChange = { promptCache = it },
+                    modifier = Modifier.weight(1f)
+                )
+            }
+            // Save button (config tab only)
+            if (!isModelTab) {
+                val style = rememberAppDialogStyle()
+                val palette = style.toMiuixPalette()
+                LegadoMiuixActionButton(
+                    text = stringResource(R.string.action_save),
+                    palette = palette,
+                    onClick = { saveProvider(showToast = true) },
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 16.dp, vertical = 16.dp),
+                    primary = true,
+                    cornerRadius = style.panelRadius
+                )
+            }
+        }
+    }
+
+    // ── Tab switching ────────────────────────────────────────────────────────
+
+    private fun switchTab(tab: String) {
+        currentTab = tab
+        if (tab == TAB_MODEL) {
+            if (currentProviderOrSave() == null) {
+                currentTab = TAB_CONFIG
+            } else {
+                reloadModels()
+            }
+        }
+    }
+
+    // ── Provider binding ─────────────────────────────────────────────────────
+
+    private fun bindProvider(provider: AiProviderConfig?) {
+        providerName = provider?.name.orEmpty()
+        providerBaseUrl = provider?.baseUrl.orEmpty()
+        providerApiKey = provider?.apiKey.orEmpty()
+        providerHeaders = provider?.headers.orEmpty()
+        promptCache = provider?.promptCache ?: false
+    }
+
+    // ── API mode ─────────────────────────────────────────────────────────────
+
+    private fun showApiModeSelector() {
+        val modes = listOf(AI_API_MODE_CHAT_COMPLETIONS, AI_API_MODE_RESPONSES)
+        val labels = listOf(
+            getString(R.string.ai_provider_mode_chat),
+            getString(R.string.ai_provider_mode_responses)
+        )
+        showDialogFragment(
+            ComposeActionListDialog.create(
+                title = getString(R.string.ai_api_mode),
+                labels = labels,
+                negativeText = getString(R.string.cancel),
+                onSelected = { index ->
+                    modes.getOrNull(index)?.let { selectedMode ->
+                        apiMode = selectedMode
+                    }
+                }
+            )
+        )
+    }
+
+    // ── Save / load ──────────────────────────────────────────────────────────
+
+    private fun saveProvider(showToast: Boolean): AiProviderConfig? {
+        val name = providerName.trim()
+        val baseUrl = providerBaseUrl.trim()
+        val apiKey = providerApiKey.trim()
+        val headers = providerHeaders.trim()
+        when {
+            name.isEmpty() -> {
+                toastOnUi(R.string.ai_provider_name_required)
+                return null
+            }
+            baseUrl.isEmpty() -> {
+                toastOnUi(R.string.ai_provider_url_required)
+                return null
+            }
+        }
+        val providers = AppConfig.aiProviderList.toMutableList()
+        val oldProvider = currentProvider()
+        val updated = oldProvider?.copy(
+            name = name,
+            baseUrl = baseUrl,
+            apiKey = apiKey,
+            headers = headers,
+            apiMode = apiMode,
+            promptCache = promptCache
+        ) ?: AiProviderConfig(
+            name = name,
+            baseUrl = baseUrl,
+            apiKey = apiKey,
+            headers = headers,
+            apiMode = apiMode,
+            promptCache = promptCache
+        )
+        val index = providers.indexOfFirst { it.id == updated.id }
+        if (index >= 0) providers[index] = updated else providers.add(updated)
+        AppConfig.aiProviderList = providers
+        providerId = updated.id
+        notifyAiConfigChanged()
+        if (showToast) toastOnUi(R.string.ai_provider_saved)
+        reloadModels()
+        return updated
+    }
+
+    private fun currentProviderOrSave(): AiProviderConfig? =
+        currentProvider() ?: saveProvider(showToast = false)
+
+    private fun currentProvider(): AiProviderConfig? {
+        val id = providerId ?: return null
+        return AppConfig.aiProviderList.firstOrNull { it.id == id }
+    }
+
+    private fun reloadModels() {
+        val provider = currentProvider()
+        val models = provider?.let { p ->
+            AppConfig.aiModelConfigList.filter { it.providerId == p.id }
+        }.orEmpty()
+        modelSummary = if (provider == null) {
+            getString(R.string.ai_current_provider_summary_empty)
+        } else {
+            "${provider.name} · ${getString(R.string.ai_manage_models_summary, models.size)}"
+        }
+        modelList = models
+    }
+
+    // ── Model CRUD ───────────────────────────────────────────────────────────
+
+    private fun showEditModelDialog(model: AiModelConfig? = null) {
+        val provider = currentProviderOrSave() ?: return
+        showComposeTextInputDialog(
+            title = getString(if (model == null) R.string.ai_add_model else R.string.ai_edit_model),
+            hint = getString(R.string.ai_model_input_hint),
+            initialValue = model?.modelId.orEmpty(),
+            onPositive = { saveModel(provider.id, model, it) }
+        )
+    }
+
+    private fun saveModel(providerId: String, oldModel: AiModelConfig?, modelId: String) {
+        val trimmedModelId = modelId.trim()
+        if (trimmedModelId.isEmpty()) return
+        val models = AppConfig.aiModelConfigList.toMutableList()
+        val exists = models.any {
+            it.providerId == providerId && it.modelId == trimmedModelId && it.id != oldModel?.id
+        }
+        if (exists) {
+            toastOnUi(R.string.ai_model_exists)
+            return
+        }
+        val updated = oldModel?.copy(providerId = providerId, modelId = trimmedModelId)
+            ?: AiModelConfig(providerId = providerId, modelId = trimmedModelId)
+        val index = models.indexOfFirst { it.id == updated.id }
+        if (index >= 0) models[index] = updated else models.add(updated)
+        AppConfig.aiModelConfigList = models
+        AppConfig.aiCurrentModelId = updated.id
+        notifyAiConfigChanged()
+        reloadModels()
+        toastOnUi(if (oldModel == null) R.string.ai_model_added else R.string.ai_model_saved)
+    }
+
+    private fun showModelActions(model: AiModelConfig) {
+        val actions = listOf(
+            getString(R.string.ai_set_current),
+            getString(R.string.edit),
+            getString(R.string.delete)
+        )
+        showDialogFragment(
+            ComposeActionListDialog.create(
+                title = model.modelId,
+                labels = actions,
+                dangerIndices = setOf(2),
+                negativeText = getString(R.string.cancel),
+                onSelected = { index ->
+                    when (index) {
+                        0 -> {
+                            AppConfig.aiCurrentModelId = model.id
+                            notifyAiConfigChanged()
+                            reloadModels()
+                        }
+                        1 -> showEditModelDialog(model)
+                        2 -> confirmRemoveModel(model)
+                    }
+                }
+            )
+        )
+    }
+
+    private fun confirmRemoveModel(model: AiModelConfig) {
+        showDialogFragment(
+            ComposeConfirmDialog.create(
+                title = model.modelId,
+                message = getString(R.string.ai_remove_model_confirm),
+                positiveText = getString(R.string.delete),
+                negativeText = getString(R.string.cancel),
+                dangerPositive = true,
+                onPositive = {
+                    AppConfig.aiModelConfigList =
+                        AppConfig.aiModelConfigList.filterNot { it.id == model.id }
+                    notifyAiConfigChanged()
+                    reloadModels()
+                    toastOnUi(R.string.ai_model_removed)
+                }
+            )
+        )
+    }
+
+    // ── Fetch remote models ──────────────────────────────────────────────────
+
+    private fun fetchModels() {
+        val provider = currentProviderOrSave() ?: return
+        waitDialog.setText(R.string.loading)
+        waitDialog.show()
+        lifecycleScope.launch {
+            val result = withContext(Dispatchers.IO) {
+                runCatching { AiChatService.fetchModels(provider) }
+            }
+            waitDialog.dismiss()
+            result.onSuccess { modelIds ->
+                if (modelIds.isEmpty()) toastOnUi(R.string.ai_fetch_models_empty)
+                else showFetchedModelSelector(provider.id, modelIds)
+            }.onFailure {
+                toastOnUi(
+                    getString(R.string.ai_fetch_models_failed, it.localizedMessage ?: "Error")
+                )
+            }
+        }
+    }
+
+    private fun showFetchedModelSelector(providerId: String, modelIds: List<String>) {
+        val fetchedModelIds = modelIds.asSequence()
+            .map { it.trim() }
+            .filter { it.isNotBlank() }
+            .distinct()
+            .toList()
+        if (fetchedModelIds.isEmpty()) {
+            toastOnUi(R.string.ai_fetch_models_empty)
+            return
+        }
+        val existingIds = AppConfig.aiModelConfigList
+            .filter { it.providerId == providerId }
+            .map { it.modelId }
+            .toSet()
+        showDialogFragment(
+            ComposeFetchedModelDialog.create(
+                modelIds = fetchedModelIds,
+                existingIds = existingIds,
+                onAddSingle = { modelId ->
+                    appendFetchedModels(providerId, listOf(modelId))
+                },
+                onAddSelected = { selectedIds ->
+                    appendFetchedModels(providerId, selectedIds)
+                },
+                onAddAll = { allIds ->
+                    appendFetchedModels(providerId, allIds)
+                }
+            )
+        )
+    }
+
+    private fun appendFetchedModels(providerId: String, modelIds: List<String>) {
+        val oldModels = AppConfig.aiModelConfigList
+        val existingIds = oldModels
+            .filter { it.providerId == providerId }
+            .map { it.modelId }
+            .toSet()
+        val newModels = modelIds.map { it.trim() }
+            .filter { it.isNotBlank() }
+            .distinct()
+            .filterNot { it in existingIds }
+            .map { AiModelConfig(providerId = providerId, modelId = it) }
+        if (newModels.isEmpty()) {
+            toastOnUi(R.string.ai_fetch_models_no_new)
+            return
+        }
+        AppConfig.aiModelConfigList = oldModels + newModels
+        if (AppConfig.aiCurrentModelId.isNullOrBlank()) {
+            AppConfig.aiCurrentModelId = newModels.first().id
+        }
+        notifyAiConfigChanged()
+        reloadModels()
+        toastOnUi(getString(R.string.ai_fetch_models_success, newModels.size))
+    }
+
+    // ── Helpers ──────────────────────────────────────────────────────────────
+
+    private fun notifyAiConfigChanged() {
+        postEvent(EventBus.AI_CONFIG_CHANGED, true)
+    }
+
+    private fun normalizeApiMode(value: String?): String {
+        return if (value?.trim() == AI_API_MODE_RESPONSES) AI_API_MODE_RESPONSES
+        else AI_API_MODE_CHAT_COMPLETIONS
+    }
+
+    companion object {
+        const val EXTRA_PROVIDER_ID = "providerId"
+        private const val TAB_CONFIG = "config"
+        private const val TAB_MODEL = "model"
+    }
+}

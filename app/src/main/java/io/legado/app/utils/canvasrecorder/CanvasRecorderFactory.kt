@@ -1,1 +1,27 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLmNhbnZhc3JlY29yZGVyCgppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKCm9iamVjdCBDYW52YXNSZWNvcmRlckZhY3RvcnkgewoKICAgIHByaXZhdGUgdmFsIGF0TGVhc3RBcGkyNCA9IEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk4KICAgIHByaXZhdGUgdmFsIGF0TGVhc3RBcGkyOSA9IEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlEKICAgIHZhbCBpc1N1cHBvcnQgPSBhdExlYXN0QXBpMjQKCiAgICAvLyBpc3N1ZSAzODY4CiAgICBmdW4gY3JlYXRlKGxvY2tlZDogQm9vbGVhbiA9IGZhbHNlKTogQ2FudmFzUmVjb3JkZXIgewogICAgICAgIHZhbCBpbXBsID0gd2hlbiB7CiAgICAgICAgICAgICFBcHBDb25maWcub3B0aW1pemVSZW5kZXIgLT4gQ2FudmFzUmVjb3JkZXJJbXBsKCkKICAgICAgICAgICAgYXRMZWFzdEFwaTI5IC0+IENhbnZhc1JlY29yZGVyQXBpMjlJbXBsKCkKICAgICAgICAgICAgYXRMZWFzdEFwaTI0IC0+IENhbnZhc1JlY29yZGVyQXBpMjNJbXBsKCkKICAgICAgICAgICAgZWxzZSAtPiBDYW52YXNSZWNvcmRlckltcGwoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gaWYgKGxvY2tlZCkgewogICAgICAgICAgICBDYW52YXNSZWNvcmRlckxvY2tlZChpbXBsKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGltcGwKICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.utils.canvasrecorder
+
+import android.os.Build
+import io.legado.app.help.config.AppConfig
+
+object CanvasRecorderFactory {
+
+    private val atLeastApi24 = Build.VERSION.SDK_INT >= Build.VERSION_CODES.N
+    private val atLeastApi29 = Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q
+    val isSupport = atLeastApi24
+
+    // issue 3868
+    fun create(locked: Boolean = false): CanvasRecorder {
+        val impl = when {
+            !AppConfig.optimizeRender -> CanvasRecorderImpl()
+            atLeastApi29 -> CanvasRecorderApi29Impl()
+            atLeastApi24 -> CanvasRecorderApi23Impl()
+            else -> CanvasRecorderImpl()
+        }
+        return if (locked) {
+            CanvasRecorderLocked(impl)
+        } else {
+            impl
+        }
+    }
+
+}

@@ -1,1 +1,164 @@
-IyDmrrXokL3lpITnkIbop4TliJkKCuauteiQveWkhOeQhuinhOWImeeUqOS6juWcqOato+aWh+ino+aekOWujOaIkOWQju+8jOWvueaVtOeroOato+aWh+i/m+ihjOS6jOasoeWkhOeQhuOAguinhOWImeeLrOeri+S6juS5pua6kOWtmOWcqO+8jOS4jeS8mum7mOiupOWvueaJgOacieS5pueUn+aViO+8jOmcgOimgeWcqOmYheivu+mhteeahOKAnOauteiQveinhOWImeeuoeeQhuKAneS4reS4uuW9k+WJjeS5puWQr+eUqOOAggoK5q616JC95aSE55CG6KeE5YiZ5LuF5a+5IFRYVCDku6Xlj4rkuabmupDmraPmlofnlJ/mlYjvvIxFUFVCIOS4jeeUn+aViOOAggoKIyMg5omn6KGM5YWl5Y+jCgrlvZPliY3niYjmnKzlm7rlrprosIPnlKggYHByb2Nlc3MoY3R4KWDvvIzop4TliJnpnIDopoHlrprkuYnlkIzlkI3lh73mlbDvvIzlubblnKjlh73mlbDkuK3ov5Tlm57lpITnkIbnu5PmnpzjgIIKCmBgYGpzCmZ1bmN0aW9uIHByb2Nlc3MoY3R4KSB7CiAgcmV0dXJuIGN0eC5yZXN1bHQ7Cn0KYGBgCgrmrrXokL3op4TliJnmmK/kuIDmrKHmgKflpITnkIbmlbTnq6DmraPmlofjgILkuZ/lsLHmmK/or7TvvIxBcHAg5Lya5YWI5oqK5b2T5YmN56ug6IqC55qE5omA5pyJ5q616JC95pW055CG5oiQ5LiA5Liq6KGo77yM5YaN6LCD55So5LiA5qyhIGBwcm9jZXNzKGN0eClg77yM5LiN5Lya6YCQ5q616LCD55So44CCCgojIyBjdHgg5a+56LGhCgpgY3R4YCDmmK/lvZPliY3nq6DoioLnmoTkuIrkuIvmloflr7nosaHjgIIKCmBgYGpzCnsKICByZXN1bHQ6ICLmlbTnq6DmraPmloflrZfnrKbkuLIiLAogIHBhcmFncmFwaHM6IFsKICAgIHsKICAgICAgaW5kZXg6IDEsCiAgICAgIHRleHQ6ICLnrKzkuIDmrrXmraPmlociLAogICAgICBzdGFydDogMCwKICAgICAgZW5kOiA1LAogICAgICBzZXBhcmF0b3I6ICJcbiIKICAgIH0KICBdLAogIGJvb2s6IHsKICAgIG5hbWU6ICLkuablkI0iLAogICAgYXV0aG9yOiAi5L2c6ICFIiwKICAgIGJvb2tVcmw6ICLkuabnsY3lnLDlnYAiLAogICAgb3JpZ2luOiAi5Lmm5rqQ5Zyw5Z2AIiwKICAgIGxhdGVzdENoYXB0ZXJUaXRsZTogIuacgOaWsOeroOiKgiIsCiAgICBkdXJDaGFwdGVyVGl0bGU6ICLlvZPliY3pmIXor7vnq6DoioIiLAogICAgZHVyQ2hhcHRlckluZGV4OiAwCiAgfSwKICBjaGFwdGVyOiB7CiAgICB0aXRsZTogIueroOiKguagh+mimCIsCiAgICB1cmw6ICLnq6DoioLlnLDlnYAiLAogICAgaW5kZXg6IDAsCiAgICBpc1ZvbHVtZTogZmFsc2UKICB9LAogIHJ1bGU6IHsKICAgIGlkOiAxLAogICAgbmFtZTogIuinhOWImeWQjeensCIKICB9LAogIHZhcnM6IHsKICAgIGtleTogInZhbHVlIgogIH0KfQpgYGAKCuWtl+auteivtOaYju+8mgoKLSBgY3R4LnJlc3VsdGDvvJrmlbTnq6DmraPmloflrZfnrKbkuLLjgIIKLSBgY3R4LnBhcmFncmFwaHNg77ya5q2j5paH5q616JC96KGo77yM5q616JC95bqP5Y+35LuOIDEg5byA5aeL44CCCi0gYGN0eC5ib29rYO+8muW9k+WJjeS5puexjeS/oeaBr+OAggotIGBjdHguY2hhcHRlcmDvvJrlvZPliY3nq6DoioLkv6Hmga/jgIIKLSBgY3R4LnJ1bGVg77ya5b2T5YmN5q616JC96KeE5YiZ5L+h5oGv44CCCi0gYGN0eC52YXJzYO+8muW9k+WJjeauteiQveinhOWImeWPmOmHj+W/q+eFp+OAggoKIyMg6L+U5Zue5a2X56ym5LiyCgrov5Tlm57lrZfnrKbkuLLml7bvvIzov5Tlm57lgLzkvJrnm7TmjqXkvZzkuLrmlbTnq6DmraPmlofjgIIKCmBgYGpzCmZ1bmN0aW9uIHByb2Nlc3MoY3R4KSB7CiAgcmV0dXJuIGN0eC5yZXN1bHQucmVwbGFjZSgv5pen5paH5pysL2csICLmlrDmlofmnKwiKTsKfQpgYGAKCiMjIOi/lOWbnuauteiQveaVsOe7hAoK6L+U5Zue5pWw57uE5pe277yM5pWw57uE5Lit55qE5q+P5LiA6aG55Lya5L2c5Li65LiA5q615q2j5paH6YeN5paw5ou85o6l44CCCgpgYGBqcwpmdW5jdGlvbiBwcm9jZXNzKGN0eCkgewogIHJldHVybiBjdHgucGFyYWdyYXBocy5tYXAoZnVuY3Rpb24ocCkgewogICAgcmV0dXJuIHsKICAgICAgaW5kZXg6IHAuaW5kZXgsCiAgICAgIHRleHQ6IHAudGV4dCArICJ0ZXN0IgogICAgfTsKICB9KTsKfQpgYGAKCuaVsOe7hOmhueW4uOeUqOWtl+aute+8mgoKYGBganMKewogIGluZGV4OiAxLAogIHRleHQ6ICLlpITnkIblkI7nmoTmrrXokL3mraPmlociCn0KYGBgCgpgaW5kZXhgIOeUqOS6juagh+aYjuWvueW6lOeahOWOn+auteiQveW6j+WPt++8jGB0ZXh0YCDmmK/ovpPlh7rnmoTmrrXokL3mlofmnKzjgILov5Tlm57mlbDnu4Tml7blj6/ku6XmlrDlop7mrrXokL3vvIzmrrXokL3mlbDph4/lj6/ku6XotoXov4fljp/mlofmrrXokL3mlbDph4/jgIIKCmBgYGpzCmZ1bmN0aW9uIHByb2Nlc3MoY3R4KSB7CiAgdmFyIG91dCA9IFtdOwogIGN0eC5wYXJhZ3JhcGhzLmZvckVhY2goZnVuY3Rpb24ocCkgewogICAgb3V0LnB1c2goeyBpbmRleDogcC5pbmRleCwgdGV4dDogcC50ZXh0IH0pOwogICAgaWYgKHAuaW5kZXggPT09IDEpIHsKICAgICAgb3V0LnB1c2goeyBpbmRleDogMTAwMDEsIHRleHQ6ICLmj5LlhaXnmoTmlrDmrrXokL0iIH0pOwogICAgfQogIH0pOwogIHJldHVybiBvdXQ7Cn0KYGBgCgpgdGV4dGAg5Li656m65oiW56m655m95pe277yM6K+l6aG55LiN5Lya6L6T5Ye644CCCgojIyDov5Tlm57mrrXokL3mm7/mjaLooagKCui/lOWbnuWvueixoeaXtu+8jOS8muaMieauteiQveW6j+WPt+abv+aNouWvueW6lOauteiQve+8jOacquWHuueOsOeahOauteiQveS/neaMgeWOn+aWh+OAggoKYGBganMKZnVuY3Rpb24gcHJvY2VzcyhjdHgpIHsKICByZXR1cm4gewogICAgMTogIuabv+aNouesrOS4gOautSIsCiAgICAzOiAi5pu/5o2i56ys5LiJ5q61IgogIH07Cn0KYGBgCgojIyDlj5jph4/or7vlhpkKCuauteiQveinhOWImeWPmOmHj+eLrOeri+S/neWtmO+8jOS4jeetieWQjOS6juS5pua6kOWPmOmHj+OAggoKYGBganMKdmFyIHRva2VuID0gc291cmNlLmdldCgidG9rZW4iKTsKc291cmNlLnB1dCgidG9rZW4iLCAidmFsdWUiKTsKCnZhciB2YWx1ZSA9IGphdmEuZ2V0KCJrZXkiKTsKamF2YS5wdXQoImtleSIsICJ2YWx1ZSIpOwpgYGAKCmBjdHgudmFyc2Ag5piv5omn6KGM5byA5aeL5pe255qE5Y+Y6YeP5b+r54Wn44CC5aaC5p6c6ZyA6KaB5L+u5pS55Y+Y6YeP77yM5L2/55SoIGBzb3VyY2UucHV0YCDmiJYgYGphdmEucHV0YOOAggoKIyMg5Yi35paw5b2T5YmN56ug6IqCCgrmrrXokL3op4TliJnohJrmnKzjgIHngrnlh7vohJrmnKzjgIHnmbvlvZUgVUkg6ISa5pys6YO95Y+v5Lul6LCD55So77yaCgpgYGBqcwpqYXZhLnJlZnJlc2hQYXJhZ3JhcGgoKTsKYGBgCgror6Xlh73mlbDkvJrmuIXpmaTlvZPliY3nq6DoioLnmoTmrrXokL3op4TliJnlpITnkIbnvJPlrZjvvIzlubbph43mlrDliqDovb3lvZPliY3nq6DoioLmraPmlofvvIzpmIXor7vkvY3nva7kuI3kvJrph43nva7jgILluLjop4HnlKjms5XmmK/lnKjnmbvlvZXmiJDlip/jgIHlj5jph4/mm7TmlrDjgIHngrnlh7vmjInpkq7ojrflj5bliLDmlrDmlbDmja7lkI7liLfmlrDmmL7npLrjgIIKCmBgYGpzCmphdmEucHV0KCJ0b2tlbiIsIHRva2VuKTsKamF2YS5yZWZyZXNoUGFyYWdyYXBoKCk7CmBgYAoK6L+U5ZueIGB0cnVlYCDooajnpLrlt7Lmj5DkuqTliLfmlrDor7fmsYLvvIzov5Tlm54gYGZhbHNlYCDooajnpLrlvZPliY3msqHmnInlj6/liLfmlrDnmoTpmIXor7vnq6DoioLvvIzmiJblvZPliY3kuabnsY3kuI3mlK/mjIHmrrXokL3op4TliJnliLfmlrDjgIIKCuS4jeimgeWcqCBgcHJvY2VzcyhjdHgpYCDkuK3ml6DmnaHku7bosIPnlKggYGphdmEucmVmcmVzaFBhcmFncmFwaCgpYO+8jOWQpuWImeavj+asoeWkhOeQhueroOiKgumDveS8mue7p+e7reinpuWPkeWIt+aWsOOAggo=
+# 段落处理规则
+
+段落处理规则用于在正文解析完成后，对整章正文进行二次处理。规则独立于书源存在，不会默认对所有书生效，需要在阅读页的“段落规则管理”中为当前书启用。
+
+段落处理规则仅对 TXT 以及书源正文生效，EPUB 不生效。
+
+## 执行入口
+
+当前版本固定调用 `process(ctx)`，规则需要定义同名函数，并在函数中返回处理结果。
+
+```js
+function process(ctx) {
+  return ctx.result;
+}
+```
+
+段落规则是一次性处理整章正文。也就是说，App 会先把当前章节的所有段落整理成一个表，再调用一次 `process(ctx)`，不会逐段调用。
+
+## ctx 对象
+
+`ctx` 是当前章节的上下文对象。
+
+```js
+{
+  result: "整章正文字符串",
+  paragraphs: [
+    {
+      index: 1,
+      text: "第一段正文",
+      start: 0,
+      end: 5,
+      separator: "\n"
+    }
+  ],
+  book: {
+    name: "书名",
+    author: "作者",
+    bookUrl: "书籍地址",
+    origin: "书源地址",
+    latestChapterTitle: "最新章节",
+    durChapterTitle: "当前阅读章节",
+    durChapterIndex: 0
+  },
+  chapter: {
+    title: "章节标题",
+    url: "章节地址",
+    index: 0,
+    isVolume: false
+  },
+  rule: {
+    id: 1,
+    name: "规则名称"
+  },
+  vars: {
+    key: "value"
+  }
+}
+```
+
+字段说明：
+
+- `ctx.result`：整章正文字符串。
+- `ctx.paragraphs`：正文段落表，段落序号从 1 开始。
+- `ctx.book`：当前书籍信息。
+- `ctx.chapter`：当前章节信息。
+- `ctx.rule`：当前段落规则信息。
+- `ctx.vars`：当前段落规则变量快照。
+
+## 返回字符串
+
+返回字符串时，返回值会直接作为整章正文。
+
+```js
+function process(ctx) {
+  return ctx.result.replace(/旧文本/g, "新文本");
+}
+```
+
+## 返回段落数组
+
+返回数组时，数组中的每一项会作为一段正文重新拼接。
+
+```js
+function process(ctx) {
+  return ctx.paragraphs.map(function(p) {
+    return {
+      index: p.index,
+      text: p.text + "test"
+    };
+  });
+}
+```
+
+数组项常用字段：
+
+```js
+{
+  index: 1,
+  text: "处理后的段落正文"
+}
+```
+
+`index` 用于标明对应的原段落序号，`text` 是输出的段落文本。返回数组时可以新增段落，段落数量可以超过原文段落数量。
+
+```js
+function process(ctx) {
+  var out = [];
+  ctx.paragraphs.forEach(function(p) {
+    out.push({ index: p.index, text: p.text });
+    if (p.index === 1) {
+      out.push({ index: 10001, text: "插入的新段落" });
+    }
+  });
+  return out;
+}
+```
+
+`text` 为空或空白时，该项不会输出。
+
+## 返回段落替换表
+
+返回对象时，会按段落序号替换对应段落，未出现的段落保持原文。
+
+```js
+function process(ctx) {
+  return {
+    1: "替换第一段",
+    3: "替换第三段"
+  };
+}
+```
+
+## 变量读写
+
+段落规则变量独立保存，不等同于书源变量。
+
+```js
+var token = source.get("token");
+source.put("token", "value");
+
+var value = java.get("key");
+java.put("key", "value");
+```
+
+`ctx.vars` 是执行开始时的变量快照。如果需要修改变量，使用 `source.put` 或 `java.put`。
+
+## 刷新当前章节
+
+段落规则脚本、点击脚本、登录 UI 脚本都可以调用：
+
+```js
+java.refreshParagraph();
+```
+
+该函数会清除当前章节的段落规则处理缓存，并重新加载当前章节正文，阅读位置不会重置。常见用法是在登录成功、变量更新、点击按钮获取到新数据后刷新显示。
+
+```js
+java.put("token", token);
+java.refreshParagraph();
+```
+
+返回 `true` 表示已提交刷新请求，返回 `false` 表示当前没有可刷新的阅读章节，或当前书籍不支持段落规则刷新。
+
+不要在 `process(ctx)` 中无条件调用 `java.refreshParagraph()`，否则每次处理章节都会继续触发刷新。

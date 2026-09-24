@@ -1,1 +1,28 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmRlbGVnYXRlCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuUmVhZFZpZXcKCmNsYXNzIE5vQW5pbVBhZ2VEZWxlZ2F0ZShyZWFkVmlldzogUmVhZFZpZXcpIDogSG9yaXpvbnRhbFBhZ2VEZWxlZ2F0ZShyZWFkVmlldykgewoKICAgIHByb3RlY3RlZCBvdmVycmlkZSB2YWwgY2FwdHVyZXNQYWdlU25hcHNob3RzID0gZmFsc2UKCiAgICBvdmVycmlkZSBmdW4gb25BbmltU3RhcnQoYW5pbWF0aW9uU3BlZWQ6IEludCkgewogICAgICAgIGlmICghaXNDYW5jZWwpIHsKICAgICAgICAgICAgcmVhZFZpZXcuZmlsbFBhZ2UobURpcmVjdGlvbikKICAgICAgICB9CiAgICAgICAgc3RvcFNjcm9sbCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldEJpdG1hcCgpOiBCb29sZWFuID0gdHJ1ZQoKICAgIG92ZXJyaWRlIGZ1biBvbkRyYXcoY2FudmFzOiBDYW52YXMpIHsKICAgICAgICAvLyBub3RoaW5nCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQW5pbVN0b3AoKSB7CiAgICAgICAgLy8gbm90aGluZwogICAgfQoKCn0K
+package io.legado.app.ui.book.read.page.delegate
+
+import android.graphics.Canvas
+import io.legado.app.ui.book.read.page.ReadView
+
+class NoAnimPageDelegate(readView: ReadView) : HorizontalPageDelegate(readView) {
+
+    protected override val capturesPageSnapshots = false
+
+    override fun onAnimStart(animationSpeed: Int) {
+        if (!isCancel) {
+            readView.fillPage(mDirection)
+        }
+        stopScroll()
+    }
+
+    override fun setBitmap(): Boolean = true
+
+    override fun onDraw(canvas: Canvas) {
+        // nothing
+    }
+
+    override fun onAnimStop() {
+        // nothing
+    }
+
+
+}

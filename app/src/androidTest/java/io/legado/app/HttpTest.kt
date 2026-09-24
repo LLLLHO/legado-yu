@@ -1,1 +1,83 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwCgppbXBvcnQgYW5kcm9pZC5hcHAuRG93bmxvYWRNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWQub3MuRW52aXJvbm1lbnQKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlNldHRpbmdzCmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJWaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5ydW5PblVJCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5ydW5CbG9ja2luZwppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgc3BsaXR0aWVzLnN5c3RlbXNlcnZpY2VzLmRvd25sb2FkTWFuYWdlcgoKY2xhc3MgSHR0cFRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gdGVzdCgpIHsKICAgICAgICB3ZWJWaWV3RG93bmxvYWRUZXN0KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB3ZWJWaWV3RG93bmxvYWRUZXN0KCkgewogICAgICAgIHJ1bk9uVUkgewogICAgICAgICAgICB2YWwgd2ViVmlldyA9IFdlYlZpZXcoYXBwQ3R4KQogICAgICAgICAgICB2YWwgc2V0dGluZ3MgPSB3ZWJWaWV3LnNldHRpbmdzCiAgICAgICAgICAgIHNldHRpbmdzLmphdmFTY3JpcHRFbmFibGVkID0gdHJ1ZQogICAgICAgICAgICBzZXR0aW5ncy5kb21TdG9yYWdlRW5hYmxlZCA9IHRydWUKICAgICAgICAgICAgc2V0dGluZ3MuYmxvY2tOZXR3b3JrSW1hZ2UgPSB0cnVlCiAgICAgICAgICAgIHNldHRpbmdzLnVzZXJBZ2VudFN0cmluZyA9IEFwcENvbmZpZy51c2VyQWdlbnQKICAgICAgICAgICAgc2V0dGluZ3MubWl4ZWRDb250ZW50TW9kZSA9IFdlYlNldHRpbmdzLk1JWEVEX0NPTlRFTlRfQUxXQVlTX0FMTE9XCiAgICAgICAgICAgIHdlYlZpZXcuc2V0RG93bmxvYWRMaXN0ZW5lciB7IHVybCwgdXNlckFnZW50LCBjb250ZW50RGlzcG9zaXRpb24sIG1pbWV0eXBlLCBjb250ZW50TGVuZ3RoIC0+CiAgICAgICAgICAgICAgICBwcmludCh1cmwpCiAgICAgICAgICAgICAgICB3ZWJWaWV3LmRlc3Ryb3koKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHdlYlZpZXcubG9hZFVybCgiaHR0cHM6Ly9nai5sZWdhZG8uY2MvbGVnYWRvLz91cmw9aHR0cHM6Ly9taWFvZ29uZ3ppLmxhbnpvdXQuY29tL2lJVG1QMHM3eTI2ZCZ0eXBlPWRvd24iKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkb3dubG9hZE1hbmFnZXJUZXN0KCkgewogICAgICAgIHJ1bkJsb2NraW5nIHsKICAgICAgICAgICAgdmFsIHJlcXVlc3QgPQogICAgICAgICAgICAgICAgRG93bmxvYWRNYW5hZ2VyLlJlcXVlc3QoVXJpLnBhcnNlKCJodHRwczovL2dqLmxlZ2Fkby5jYy9sZWdhZG8vP3VybD1odHRwczovL21pYW9nb25nemkubGFuem91dC5jb20vaUlUbVAwczd5MjZkJnR5cGU9ZG93biIpKQogICAgICAgICAgICAvLyDorr7nva7pgJrnn6UKICAgICAgICAgICAgcmVxdWVzdC5zZXROb3RpZmljYXRpb25WaXNpYmlsaXR5KERvd25sb2FkTWFuYWdlci5SZXF1ZXN0LlZJU0lCSUxJVFlfSElEREVOKQogICAgICAgICAgICAvLyDorr7nva7kuIvovb3mlofku7bkv53lrZjnmoTot6/lvoTlkozmlofku7blkI0KICAgICAgICAgICAgcmVxdWVzdC5zZXREZXN0aW5hdGlvbkluRXh0ZXJuYWxQdWJsaWNEaXIoRW52aXJvbm1lbnQuRElSRUNUT1JZX0RPV05MT0FEUywgInRlc3QudHh0IikKICAgICAgICAgICAgLy8g5re75Yqg5LiA5Liq5LiL6L295Lu75YqhCiAgICAgICAgICAgIHZhbCBkb3dubG9hZElkID0gZG93bmxvYWRNYW5hZ2VyLmVucXVldWUocmVxdWVzdCkKICAgICAgICAgICAgdmFsIHF1ZXJ5ID0gRG93bmxvYWRNYW5hZ2VyLlF1ZXJ5KCkKICAgICAgICAgICAgcXVlcnkuc2V0RmlsdGVyQnlJZChkb3dubG9hZElkKQogICAgICAgICAgICByZXBlYXQoMzApIHsKICAgICAgICAgICAgICAgIGRvd25sb2FkTWFuYWdlci5xdWVyeShxdWVyeSkudXNlIHsgY3Vyc29yIC0+CiAgICAgICAgICAgICAgICAgICAgaWYgKGN1cnNvci5tb3ZlVG9GaXJzdCgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBwcm9ncmVzc0luZGV4ID0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGN1cnNvci5nZXRDb2x1bW5JbmRleChEb3dubG9hZE1hbmFnZXIuQ09MVU1OX0JZVEVTX0RPV05MT0FERURfU09fRkFSKQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgZmlsZVNpemVJbmRleCA9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjdXJzb3IuZ2V0Q29sdW1uSW5kZXgoRG93bmxvYWRNYW5hZ2VyLkNPTFVNTl9UT1RBTF9TSVpFX0JZVEVTKQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgc3RhdHVzSW5kZXggPSBjdXJzb3IuZ2V0Q29sdW1uSW5kZXgoRG93bmxvYWRNYW5hZ2VyLkNPTFVNTl9TVEFUVVMpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBwcm9ncmVzcyA9IGN1cnNvci5nZXRJbnQocHJvZ3Jlc3NJbmRleCkKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG1heCA9IGN1cnNvci5nZXRJbnQoZmlsZVNpemVJbmRleCkKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHN0YXR1cyA9IHdoZW4gKGN1cnNvci5nZXRJbnQoc3RhdHVzSW5kZXgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBEb3dubG9hZE1hbmFnZXIuU1RBVFVTX1BBVVNFRCAtPiBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLnBhdXNlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgRG93bmxvYWRNYW5hZ2VyLlNUQVRVU19QRU5ESU5HIC0+IGFwcEN0eC5nZXRTdHJpbmcoUi5zdHJpbmcud2FpdF9kb3dubG9hZCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIERvd25sb2FkTWFuYWdlci5TVEFUVVNfUlVOTklORyAtPiBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmRvd25sb2FkaW5nKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgRG93bmxvYWRNYW5hZ2VyLlNUQVRVU19TVUNDRVNTRlVMIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmRvd25sb2FkX3N1Y2Nlc3MpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgICAgICAgICAgRG93bmxvYWRNYW5hZ2VyLlNUQVRVU19GQUlMRUQgLT4gYXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5kb3dubG9hZF9lcnJvcikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gYXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy51bmtub3duX3N0YXRlKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIHByaW50KHN0YXR1cykKICAgICAgICAgICAgICAgICAgICAgICAgZGVsYXkoMTAwMCkKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm5AcnVuQmxvY2tpbmcKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cgp9
+package io.legado.app
+
+import android.app.DownloadManager
+import android.net.Uri
+import android.os.Environment
+import android.webkit.WebSettings
+import android.webkit.WebView
+import io.legado.app.help.config.AppConfig
+import io.legado.app.utils.runOnUI
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.runBlocking
+import org.junit.Test
+import splitties.init.appCtx
+import splitties.systemservices.downloadManager
+
+class HttpTest {
+
+    @Test
+    fun test() {
+        webViewDownloadTest()
+    }
+
+    private fun webViewDownloadTest() {
+        runOnUI {
+            val webView = WebView(appCtx)
+            val settings = webView.settings
+            settings.javaScriptEnabled = true
+            settings.domStorageEnabled = true
+            settings.blockNetworkImage = true
+            settings.userAgentString = AppConfig.userAgent
+            settings.mixedContentMode = WebSettings.MIXED_CONTENT_ALWAYS_ALLOW
+            webView.setDownloadListener { url, userAgent, contentDisposition, mimetype, contentLength ->
+                print(url)
+                webView.destroy()
+            }
+            webView.loadUrl("https://gj.legado.cc/legado/?url=https://miaogongzi.lanzout.com/iITmP0s7y26d&type=down")
+        }
+    }
+
+    private fun downloadManagerTest() {
+        runBlocking {
+            val request =
+                DownloadManager.Request(Uri.parse("https://gj.legado.cc/legado/?url=https://miaogongzi.lanzout.com/iITmP0s7y26d&type=down"))
+            // 设置通知
+            request.setNotificationVisibility(DownloadManager.Request.VISIBILITY_HIDDEN)
+            // 设置下载文件保存的路径和文件名
+            request.setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, "test.txt")
+            // 添加一个下载任务
+            val downloadId = downloadManager.enqueue(request)
+            val query = DownloadManager.Query()
+            query.setFilterById(downloadId)
+            repeat(30) {
+                downloadManager.query(query).use { cursor ->
+                    if (cursor.moveToFirst()) {
+                        val progressIndex =
+                            cursor.getColumnIndex(DownloadManager.COLUMN_BYTES_DOWNLOADED_SO_FAR)
+                        val fileSizeIndex =
+                            cursor.getColumnIndex(DownloadManager.COLUMN_TOTAL_SIZE_BYTES)
+                        val statusIndex = cursor.getColumnIndex(DownloadManager.COLUMN_STATUS)
+                        val progress = cursor.getInt(progressIndex)
+                        val max = cursor.getInt(fileSizeIndex)
+                        val status = when (cursor.getInt(statusIndex)) {
+                            DownloadManager.STATUS_PAUSED -> appCtx.getString(R.string.pause)
+                            DownloadManager.STATUS_PENDING -> appCtx.getString(R.string.wait_download)
+                            DownloadManager.STATUS_RUNNING -> appCtx.getString(R.string.downloading)
+                            DownloadManager.STATUS_SUCCESSFUL -> {
+                                appCtx.getString(R.string.download_success)
+                            }
+
+                            DownloadManager.STATUS_FAILED -> appCtx.getString(R.string.download_error)
+                            else -> appCtx.getString(R.string.unknown_state)
+                        }
+                        print(status)
+                        delay(1000)
+                    } else {
+                        return@runBlocking
+                    }
+                }
+            }
+        }
+    }
+
+}

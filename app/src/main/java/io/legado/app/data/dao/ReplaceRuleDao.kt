@@ -1,1 +1,120 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRGVsZXRlCmltcG9ydCBhbmRyb2lkeC5yb29tLkluc2VydAppbXBvcnQgYW5kcm9pZHgucm9vbS5PbkNvbmZsaWN0U3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LnJvb20uUXVlcnkKaW1wb3J0IGFuZHJvaWR4LnJvb20uVXBkYXRlCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcFBhdHRlcm4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5SZXBsYWNlUnVsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5jbkNvbXBhcmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3BsaXROb3RCbGFuawppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzLklPCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5GbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5mbG93T24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcAoKCkBEYW8KaW50ZXJmYWNlIFJlcGxhY2VSdWxlRGFvIHsKCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gcmVwbGFjZV9ydWxlcyBPUkRFUiBCWSBzb3J0T3JkZXIgQVNDIikKICAgIGZ1biBmbG93QWxsKCk6IEZsb3c8TGlzdDxSZXBsYWNlUnVsZT4+CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHJlcGxhY2VfcnVsZXMgd2hlcmUgYGdyb3VwYCBsaWtlIDprZXkgb3IgbmFtZSBsaWtlIDprZXkgT1JERVIgQlkgc29ydE9yZGVyIEFTQyIpCiAgICBmdW4gZmxvd1NlYXJjaChrZXk6IFN0cmluZyk6IEZsb3c8TGlzdDxSZXBsYWNlUnVsZT4+CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHJlcGxhY2VfcnVsZXMgV0hFUkUgaXNFbmFibGVkID0gMSBPUkRFUiBCWSBzb3J0T3JkZXIgQVNDIikKICAgIGZ1biBmbG93RW5hYmxlZCgpOiBGbG93PExpc3Q8UmVwbGFjZVJ1bGU+PgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSByZXBsYWNlX3J1bGVzIFdIRVJFIGlzRW5hYmxlZCA9IDAgT1JERVIgQlkgc29ydE9yZGVyIEFTQyIpCiAgICBmdW4gZmxvd0Rpc2FibGVkKCk6IEZsb3c8TGlzdDxSZXBsYWNlUnVsZT4+CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHJlcGxhY2VfcnVsZXMgd2hlcmUgYGdyb3VwYCBsaWtlIDprZXkgT1JERVIgQlkgc29ydE9yZGVyIEFTQyIpCiAgICBmdW4gZmxvd0dyb3VwU2VhcmNoKGtleTogU3RyaW5nKTogRmxvdzxMaXN0PFJlcGxhY2VSdWxlPj4KCiAgICBAUXVlcnkoInNlbGVjdCBgZ3JvdXBgIGZyb20gcmVwbGFjZV9ydWxlcyB3aGVyZSBgZ3JvdXBgIGlzIG5vdCBudWxsIGFuZCBgZ3JvdXBgIDw+ICcnIikKICAgIGZ1biBmbG93R3JvdXBzVW5Qcm9jZXNzZWQoKTogRmxvdzxMaXN0PFN0cmluZz4+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIHJlcGxhY2VfcnVsZXMgd2hlcmUgYGdyb3VwYCBpcyBudWxsIG9yIHRyaW0oYGdyb3VwYCkgPSAnJyBvciB0cmltKGBncm91cGApIGxpa2UgJyXmnKrliIbnu4QlJyIpCiAgICBmdW4gZmxvd05vR3JvdXAoKTogRmxvdzxMaXN0PFJlcGxhY2VSdWxlPj4KCiAgICBAZ2V0OlF1ZXJ5KCJTRUxFQ1QgTUlOKHNvcnRPcmRlcikgRlJPTSByZXBsYWNlX3J1bGVzIikKICAgIHZhbCBtaW5PcmRlcjogSW50CgogICAgQGdldDpRdWVyeSgiU0VMRUNUIE1BWChzb3J0T3JkZXIpIEZST00gcmVwbGFjZV9ydWxlcyIpCiAgICB2YWwgbWF4T3JkZXI6IEludAoKICAgIEBnZXQ6UXVlcnkoIlNFTEVDVCAqIEZST00gcmVwbGFjZV9ydWxlcyBPUkRFUiBCWSBzb3J0T3JkZXIgQVNDIikKICAgIHZhbCBhbGw6IExpc3Q8UmVwbGFjZVJ1bGU+CgogICAgQGdldDpRdWVyeSgic2VsZWN0IGRpc3RpbmN0IGBncm91cGAgZnJvbSByZXBsYWNlX3J1bGVzIHdoZXJlIHRyaW0oYGdyb3VwYCkgPD4gJyciKQogICAgdmFsIGFsbEdyb3Vwc1VuUHJvY2Vzc2VkOiBMaXN0PFN0cmluZz4KCiAgICBAZ2V0OlF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHJlcGxhY2VfcnVsZXMgV0hFUkUgaXNFbmFibGVkID0gMSBPUkRFUiBCWSBzb3J0T3JkZXIgQVNDIikKICAgIHZhbCBhbGxFbmFibGVkOiBMaXN0PFJlcGxhY2VSdWxlPgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSByZXBsYWNlX3J1bGVzIFdIRVJFIGlkID0gOmlkIikKICAgIGZ1biBmaW5kQnlJZChpZDogTG9uZyk6IFJlcGxhY2VSdWxlPwoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSByZXBsYWNlX3J1bGVzIFdIRVJFIGlkIGluICg6aWRzKSIpCiAgICBmdW4gZmluZEJ5SWRzKHZhcmFyZyBpZHM6IExvbmcpOiBMaXN0PFJlcGxhY2VSdWxlPgoKICAgIEBRdWVyeSgKICAgICAgICAiIiJTRUxFQ1QgKiBGUk9NIHJlcGxhY2VfcnVsZXMgV0hFUkUgaXNFbmFibGVkID0gMSBhbmQgc2NvcGVDb250ZW50ID0gMQogICAgICAgIEFORCAoc2NvcGUgTElLRSAnJScgfHwgOm5hbWUgfHwgJyUnIG9yIHNjb3BlIExJS0UgJyUnIHx8IDpvcmlnaW4gfHwgJyUnIG9yIHNjb3BlIGlzIG51bGwgb3Igc2NvcGUgPSAnJykKICAgICAgICBhbmQgKGV4Y2x1ZGVTY29wZSBpcyBudWxsIG9yIChleGNsdWRlU2NvcGUgbm90IExJS0UgJyUnIHx8IDpuYW1lIHx8ICclJyBhbmQgZXhjbHVkZVNjb3BlIG5vdCBMSUtFICclJyB8fCA6b3JpZ2luIHx8ICclJykpCiAgICAgICAgb3JkZXIgYnkgc29ydE9yZGVyIiIiCiAgICApCiAgICBmdW4gZmluZEVuYWJsZWRCeUNvbnRlbnRTY29wZShuYW1lOiBTdHJpbmcsIG9yaWdpbjogU3RyaW5nKTogTGlzdDxSZXBsYWNlUnVsZT4KCiAgICBAUXVlcnkoCiAgICAgICAgIiIiU0VMRUNUICogRlJPTSByZXBsYWNlX3J1bGVzIFdIRVJFIGlzRW5hYmxlZCA9IDEgYW5kIHNjb3BlVGl0bGUgPSAxCiAgICAgICAgQU5EIChzY29wZSBMSUtFICclJyB8fCA6bmFtZSB8fCAnJScgb3Igc2NvcGUgTElLRSAnJScgfHwgOm9yaWdpbiB8fCAnJScgb3Igc2NvcGUgaXMgbnVsbCBvciBzY29wZSA9ICcnKQogICAgICAgIGFuZCAoZXhjbHVkZVNjb3BlIGlzIG51bGwgb3IgKGV4Y2x1ZGVTY29wZSBub3QgTElLRSAnJScgfHwgOm5hbWUgfHwgJyUnIGFuZCBleGNsdWRlU2NvcGUgbm90IExJS0UgJyUnIHx8IDpvcmlnaW4gfHwgJyUnKSkKICAgICAgICBvcmRlciBieSBzb3J0T3JkZXIiIiIKICAgICkKICAgIGZ1biBmaW5kRW5hYmxlZEJ5VGl0bGVTY29wZShuYW1lOiBTdHJpbmcsIG9yaWdpbjogU3RyaW5nKTogTGlzdDxSZXBsYWNlUnVsZT4KCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20gcmVwbGFjZV9ydWxlcyB3aGVyZSBgZ3JvdXBgIGxpa2UgJyUnIHx8IDpncm91cCB8fCAnJSciKQogICAgZnVuIGdldEJ5R3JvdXAoZ3JvdXA6IFN0cmluZyk6IExpc3Q8UmVwbGFjZVJ1bGU+CgogICAgQGdldDpRdWVyeSgic2VsZWN0ICogZnJvbSByZXBsYWNlX3J1bGVzIHdoZXJlIGBncm91cGAgaXMgbnVsbCBvciBgZ3JvdXBgID0gJyciKQogICAgdmFsIG5vR3JvdXA6IExpc3Q8UmVwbGFjZVJ1bGU+CgogICAgQGdldDpRdWVyeSgiU0VMRUNUIENPVU5UKCopIC0gU1VNKGlzRW5hYmxlZCkgRlJPTSByZXBsYWNlX3J1bGVzIikKICAgIHZhbCBzdW1tYXJ5OiBJbnQKCiAgICBAUXVlcnkoIlVQREFURSByZXBsYWNlX3J1bGVzIFNFVCBpc0VuYWJsZWQgPSA6ZW5hYmxlIikKICAgIGZ1biBlbmFibGVBbGwoZW5hYmxlOiBCb29sZWFuKQoKICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQogICAgZnVuIGluc2VydCh2YXJhcmcgcmVwbGFjZVJ1bGU6IFJlcGxhY2VSdWxlKTogTGlzdDxMb25nPgoKICAgIEBVcGRhdGUKICAgIGZ1biB1cGRhdGUodmFyYXJnIHJlcGxhY2VSdWxlczogUmVwbGFjZVJ1bGUpCgogICAgQERlbGV0ZQogICAgZnVuIGRlbGV0ZSh2YXJhcmcgcmVwbGFjZVJ1bGVzOiBSZXBsYWNlUnVsZSkKCiAgICBwcml2YXRlIGZ1biBkZWFsR3JvdXBzKGxpc3Q6IExpc3Q8U3RyaW5nPik6IExpc3Q8U3RyaW5nPiB7CiAgICAgICAgdmFsIGdyb3VwcyA9IGxpbmtlZFNldE9mPFN0cmluZz4oKQogICAgICAgIGxpc3QuZm9yRWFjaCB7CiAgICAgICAgICAgIGl0LnNwbGl0Tm90QmxhbmsoQXBwUGF0dGVybi5zcGxpdEdyb3VwUmVnZXgpLmZvckVhY2ggeyBncm91cCAtPgogICAgICAgICAgICAgICAgZ3JvdXBzLmFkZChncm91cCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gZ3JvdXBzLnNvcnRlZFdpdGggeyBvMSwgbzIgLT4KICAgICAgICAgICAgbzEuY25Db21wYXJlKG8yKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYWxsR3JvdXBzKCk6IExpc3Q8U3RyaW5nPiA9IGRlYWxHcm91cHMoYWxsR3JvdXBzVW5Qcm9jZXNzZWQpCgogICAgZnVuIGZsb3dHcm91cHMoKTogRmxvdzxMaXN0PFN0cmluZz4+IHsKICAgICAgICByZXR1cm4gZmxvd0dyb3Vwc1VuUHJvY2Vzc2VkKCkubWFwIHsgbGlzdCAtPgogICAgICAgICAgICBkZWFsR3JvdXBzKGxpc3QpCiAgICAgICAgfS5mbG93T24oSU8pCiAgICB9Cn0=
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Delete
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import androidx.room.Update
+import io.legado.app.constant.AppPattern
+import io.legado.app.data.entities.ReplaceRule
+import io.legado.app.utils.cnCompare
+import io.legado.app.utils.splitNotBlank
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.map
+
+
+@Dao
+interface ReplaceRuleDao {
+
+    @Query("SELECT * FROM replace_rules ORDER BY sortOrder ASC")
+    fun flowAll(): Flow<List<ReplaceRule>>
+
+    @Query("SELECT * FROM replace_rules where `group` like :key or name like :key ORDER BY sortOrder ASC")
+    fun flowSearch(key: String): Flow<List<ReplaceRule>>
+
+    @Query("SELECT * FROM replace_rules WHERE isEnabled = 1 ORDER BY sortOrder ASC")
+    fun flowEnabled(): Flow<List<ReplaceRule>>
+
+    @Query("SELECT * FROM replace_rules WHERE isEnabled = 0 ORDER BY sortOrder ASC")
+    fun flowDisabled(): Flow<List<ReplaceRule>>
+
+    @Query("SELECT * FROM replace_rules where `group` like :key ORDER BY sortOrder ASC")
+    fun flowGroupSearch(key: String): Flow<List<ReplaceRule>>
+
+    @Query("select `group` from replace_rules where `group` is not null and `group` <> ''")
+    fun flowGroupsUnProcessed(): Flow<List<String>>
+
+    @Query("select * from replace_rules where `group` is null or trim(`group`) = '' or trim(`group`) like '%未分组%'")
+    fun flowNoGroup(): Flow<List<ReplaceRule>>
+
+    @get:Query("SELECT MIN(sortOrder) FROM replace_rules")
+    val minOrder: Int
+
+    @get:Query("SELECT MAX(sortOrder) FROM replace_rules")
+    val maxOrder: Int
+
+    @get:Query("SELECT * FROM replace_rules ORDER BY sortOrder ASC")
+    val all: List<ReplaceRule>
+
+    @get:Query("select distinct `group` from replace_rules where trim(`group`) <> ''")
+    val allGroupsUnProcessed: List<String>
+
+    @get:Query("SELECT * FROM replace_rules WHERE isEnabled = 1 ORDER BY sortOrder ASC")
+    val allEnabled: List<ReplaceRule>
+
+    @Query("SELECT * FROM replace_rules WHERE id = :id")
+    fun findById(id: Long): ReplaceRule?
+
+    @Query("SELECT * FROM replace_rules WHERE id in (:ids)")
+    fun findByIds(vararg ids: Long): List<ReplaceRule>
+
+    @Query(
+        """SELECT * FROM replace_rules WHERE isEnabled = 1 and scopeContent = 1
+        AND (scope LIKE '%' || :name || '%' or scope LIKE '%' || :origin || '%' or scope is null or scope = '')
+        and (excludeScope is null or (excludeScope not LIKE '%' || :name || '%' and excludeScope not LIKE '%' || :origin || '%'))
+        order by sortOrder"""
+    )
+    fun findEnabledByContentScope(name: String, origin: String): List<ReplaceRule>
+
+    @Query(
+        """SELECT * FROM replace_rules WHERE isEnabled = 1 and scopeTitle = 1
+        AND (scope LIKE '%' || :name || '%' or scope LIKE '%' || :origin || '%' or scope is null or scope = '')
+        and (excludeScope is null or (excludeScope not LIKE '%' || :name || '%' and excludeScope not LIKE '%' || :origin || '%'))
+        order by sortOrder"""
+    )
+    fun findEnabledByTitleScope(name: String, origin: String): List<ReplaceRule>
+
+    @Query("select * from replace_rules where `group` like '%' || :group || '%'")
+    fun getByGroup(group: String): List<ReplaceRule>
+
+    @get:Query("select * from replace_rules where `group` is null or `group` = ''")
+    val noGroup: List<ReplaceRule>
+
+    @get:Query("SELECT COUNT(*) - SUM(isEnabled) FROM replace_rules")
+    val summary: Int
+
+    @Query("UPDATE replace_rules SET isEnabled = :enable")
+    fun enableAll(enable: Boolean)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg replaceRule: ReplaceRule): List<Long>
+
+    @Update
+    fun update(vararg replaceRules: ReplaceRule)
+
+    @Delete
+    fun delete(vararg replaceRules: ReplaceRule)
+
+    private fun dealGroups(list: List<String>): List<String> {
+        val groups = linkedSetOf<String>()
+        list.forEach {
+            it.splitNotBlank(AppPattern.splitGroupRegex).forEach { group ->
+                groups.add(group)
+            }
+        }
+        return groups.sortedWith { o1, o2 ->
+            o1.cnCompare(o2)
+        }
+    }
+
+    fun allGroups(): List<String> = dealGroups(allGroupsUnProcessed)
+
+    fun flowGroups(): Flow<List<String>> {
+        return flowGroupsUnProcessed().map { list ->
+            dealGroups(list)
+        }.flowOn(IO)
+    }
+}

@@ -1,1 +1,28 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmludGVybmFsIG9iamVjdCBFcHViRGlyZWN0U291cmNlQ2FjaGVLZXkgewoKICAgIGZ1biBjcmVhdGUoCiAgICAgICAgaHJlZjogU3RyaW5nLAogICAgICAgIG1lZGlhVHlwZTogU3RyaW5nPywKICAgICAgICB0aXRsZTogU3RyaW5nLAogICAgICAgIGNvbnRpbnVhdGlvbkhyZWZzOiBMaXN0PFN0cmluZz4KICAgICk6IFN0cmluZyB7CiAgICAgICAgdmFsIG5vcm1hbGl6ZWRUeXBlID0gbWVkaWFUeXBlCiAgICAgICAgICAgID8uc3Vic3RyaW5nQmVmb3JlKCc7JykKICAgICAgICAgICAgPy50cmltKCkKICAgICAgICAgICAgPy5sb3dlcmNhc2UoKQogICAgICAgICAgICAub3JFbXB0eSgpCiAgICAgICAgcmV0dXJuIGJ1aWxkU3RyaW5nIHsKICAgICAgICAgICAgYXBwZW5kKGhyZWYpLmFwcGVuZCgnfCcpLmFwcGVuZChub3JtYWxpemVkVHlwZSkKICAgICAgICAgICAgaWYgKG5vcm1hbGl6ZWRUeXBlLnN0YXJ0c1dpdGgoImltYWdlLyIpIHx8CiAgICAgICAgICAgICAgICBub3JtYWxpemVkVHlwZS5zdGFydHNXaXRoKCJ2aWRlby8iKSB8fAogICAgICAgICAgICAgICAgbm9ybWFsaXplZFR5cGUuc3RhcnRzV2l0aCgiYXVkaW8vIikKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBhcHBlbmQoJ3wnKS5hcHBlbmQodGl0bGUpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBjb250aW51YXRpb25IcmVmcy5mb3JFYWNoIHsgYXBwZW5kKCd8JykuYXBwZW5kKGl0KSB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.direct
+
+internal object EpubDirectSourceCacheKey {
+
+    fun create(
+        href: String,
+        mediaType: String?,
+        title: String,
+        continuationHrefs: List<String>
+    ): String {
+        val normalizedType = mediaType
+            ?.substringBefore(';')
+            ?.trim()
+            ?.lowercase()
+            .orEmpty()
+        return buildString {
+            append(href).append('|').append(normalizedType)
+            if (normalizedType.startsWith("image/") ||
+                normalizedType.startsWith("video/") ||
+                normalizedType.startsWith("audio/")
+            ) {
+                append('|').append(title)
+            } else {
+                continuationHrefs.forEach { append('|').append(it) }
+            }
+        }
+    }
+}

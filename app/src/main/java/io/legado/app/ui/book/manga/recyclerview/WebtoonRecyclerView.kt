@@ -1,1 +1,373 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EucmVjeWNsZXJ2aWV3CgppbXBvcnQgYW5kcm9pZC5hbmltYXRpb24uQW5pbWF0b3JTZXQKaW1wb3J0IGFuZHJvaWQuYW5pbWF0aW9uLlZhbHVlQW5pbWF0b3IKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuSGFwdGljRmVlZGJhY2tDb25zdGFudHMKaW1wb3J0IGFuZHJvaWQudmlldy5Nb3Rpb25FdmVudAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdDb25maWd1cmF0aW9uCmltcG9ydCBhbmRyb2lkLnZpZXcuYW5pbWF0aW9uLkRlY2VsZXJhdGVJbnRlcnBvbGF0b3IKaW1wb3J0IGFuZHJvaWR4LmNvcmUuYW5pbWF0aW9uLmRvT25FbmQKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuTGluZWFyTGF5b3V0TWFuYWdlcgppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5SZWN5Y2xlclZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZmluZENlbnRlclZpZXdQb3NpdGlvbgppbXBvcnQga290bGluLm1hdGguYWJzCgoKY2xhc3MgV2VidG9vblJlY3ljbGVyVmlldyBASnZtT3ZlcmxvYWRzIGNvbnN0cnVjdG9yKAogICAgY29udGV4dDogQ29udGV4dCwKICAgIGF0dHJzOiBBdHRyaWJ1dGVTZXQ/ID0gbnVsbCwKICAgIGRlZlN0eWxlOiBJbnQgPSAwLAopIDogUmVjeWNsZXJWaWV3KGNvbnRleHQsIGF0dHJzLCBkZWZTdHlsZSkgewoKICAgIHByaXZhdGUgdmFyIGlzWm9vbWluZyA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBhdExhc3RQb3NpdGlvbiA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBhdEZpcnN0UG9zaXRpb24gPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgaGFsZldpZHRoID0gMAogICAgcHJpdmF0ZSB2YXIgaGFsZkhlaWdodCA9IDAKICAgIHByaXZhdGUgdmFyIG9yaWdpbmFsSGVpZ2h0ID0gMAogICAgcHJpdmF0ZSB2YXIgaGVpZ2h0U2V0ID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIGZpcnN0VmlzaWJsZUl0ZW1Qb3NpdGlvbiA9IDAKICAgIHByaXZhdGUgdmFyIGxhc3RWaXNpYmxlSXRlbVBvc2l0aW9uID0gMAogICAgcHJpdmF0ZSB2YXIgY3VycmVudFNjYWxlID0gREVGQVVMVF9SQVRFCiAgICBwcml2YXRlIHZhciBtTGFzdENlbnRlclZpZXdQb3NpdGlvbiA9IDAKCiAgICBwcml2YXRlIHZhciBtUHJlU2Nyb2xsTGlzdGVuZXI6IElDb21pY1ByZVNjcm9sbD8gPSBudWxsCiAgICBwcml2YXRlIHZhciBtTmVzdGVkUHJlU2Nyb2xsTGlzdGVuZXI6IElDb21pY1ByZVNjcm9sbD8gPSBudWxsCiAgICBwcml2YXRlIHZhbCBsaXN0ZW5lciA9IEdlc3R1cmVMaXN0ZW5lcigpCiAgICBwcml2YXRlIHZhbCBkZXRlY3RvciA9IERldGVjdG9yKCkKCiAgICB2YXIgZG91YmxlVGFwWm9vbSA9IHRydWUKICAgIHZhciB0YXBMaXN0ZW5lcjogKChNb3Rpb25FdmVudCkgLT4gVW5pdCk/ID0gbnVsbAogICAgdmFyIGxvbmdUYXBMaXN0ZW5lcjogKChNb3Rpb25FdmVudCkgLT4gQm9vbGVhbik/ID0gbnVsbAogICAgdmFyIGRpc2FibGVNYW5nYVNjYWxlID0gZmFsc2UKCiAgICBvdmVycmlkZSBmdW4gb25NZWFzdXJlKHdpZHRoU3BlYzogSW50LCBoZWlnaHRTcGVjOiBJbnQpIHsKICAgICAgICBoYWxmV2lkdGggPSBNZWFzdXJlU3BlYy5nZXRTaXplKHdpZHRoU3BlYykgLyAyCiAgICAgICAgaGFsZkhlaWdodCA9IE1lYXN1cmVTcGVjLmdldFNpemUoaGVpZ2h0U3BlYykgLyAyCiAgICAgICAgaWYgKCFoZWlnaHRTZXQpIHsKICAgICAgICAgICAgb3JpZ2luYWxIZWlnaHQgPSBNZWFzdXJlU3BlYy5nZXRTaXplKGhlaWdodFNwZWMpCiAgICAgICAgICAgIGhlaWdodFNldCA9IHRydWUKICAgICAgICB9CiAgICAgICAgc3VwZXIub25NZWFzdXJlKHdpZHRoU3BlYywgaGVpZ2h0U3BlYykKICAgIH0KCiAgICBAU3VwcHJlc3NMaW50KCJDbGlja2FibGVWaWV3QWNjZXNzaWJpbGl0eSIpCiAgICBvdmVycmlkZSBmdW4gb25Ub3VjaEV2ZW50KGU6IE1vdGlvbkV2ZW50KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGRldGVjdG9yLm9uVG91Y2hFdmVudChlKSB8fCBzdXBlci5vblRvdWNoRXZlbnQoZSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TY3JvbGxlZChkeDogSW50LCBkeTogSW50KSB7CiAgICAgICAgc3VwZXIub25TY3JvbGxlZChkeCwgZHkpCiAgICAgICAgdmFsIGxheW91dE1hbmFnZXIgPSBsYXlvdXRNYW5hZ2VyIGFzIExpbmVhckxheW91dE1hbmFnZXIKICAgICAgICBsYXN0VmlzaWJsZUl0ZW1Qb3NpdGlvbiA9IGxheW91dE1hbmFnZXIuZmluZExhc3RWaXNpYmxlSXRlbVBvc2l0aW9uKCkKICAgICAgICBmaXJzdFZpc2libGVJdGVtUG9zaXRpb24gPSBsYXlvdXRNYW5hZ2VyLmZpbmRGaXJzdFZpc2libGVJdGVtUG9zaXRpb24oKQoKICAgICAgICB2YWwgcG9zaXRpb24gPSBmaW5kQ2VudGVyVmlld1Bvc2l0aW9uKCkKICAgICAgICBpZiAocG9zaXRpb24gIT0gTk9fUE9TSVRJT04gJiYgcG9zaXRpb24gIT0gbUxhc3RDZW50ZXJWaWV3UG9zaXRpb24pIHsKICAgICAgICAgICAgbUxhc3RDZW50ZXJWaWV3UG9zaXRpb24gPSBwb3NpdGlvbgogICAgICAgICAgICBtUHJlU2Nyb2xsTGlzdGVuZXI/Lm9uUHJlU2Nyb2xsTGlzdGVuZXIodGhpcywgZHgsIGR5LCBwb3NpdGlvbikKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU2Nyb2xsU3RhdGVDaGFuZ2VkKHN0YXRlOiBJbnQpIHsKICAgICAgICBzdXBlci5vblNjcm9sbFN0YXRlQ2hhbmdlZChzdGF0ZSkKICAgICAgICB2YWwgbGF5b3V0TWFuYWdlciA9IGxheW91dE1hbmFnZXIKICAgICAgICB2YWwgdmlzaWJsZUl0ZW1Db3VudCA9IGxheW91dE1hbmFnZXI/LmNoaWxkQ291bnQgPzogMAogICAgICAgIHZhbCB0b3RhbEl0ZW1Db3VudCA9IGxheW91dE1hbmFnZXI/Lml0ZW1Db3VudCA/OiAwCiAgICAgICAgYXRMYXN0UG9zaXRpb24gPSB2aXNpYmxlSXRlbUNvdW50ID4gMCAmJiBsYXN0VmlzaWJsZUl0ZW1Qb3NpdGlvbiA9PSB0b3RhbEl0ZW1Db3VudCAtIDEKICAgICAgICBhdEZpcnN0UG9zaXRpb24gPSBmaXJzdFZpc2libGVJdGVtUG9zaXRpb24gPT0gMAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBkaXNwYXRjaE5lc3RlZFByZVNjcm9sbCgKICAgICAgICBkeDogSW50LAogICAgICAgIGR5OiBJbnQsCiAgICAgICAgY29uc3VtZWQ6IEludEFycmF5PywKICAgICAgICBvZmZzZXRJbldpbmRvdzogSW50QXJyYXk/LAogICAgICAgIHR5cGU6IEludAogICAgKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIHBvc2l0aW9uID0gZmluZENlbnRlclZpZXdQb3NpdGlvbigpCiAgICAgICAgbU5lc3RlZFByZVNjcm9sbExpc3RlbmVyPy5vblByZVNjcm9sbExpc3RlbmVyKHRoaXMsIGR4LCBkeSwgcG9zaXRpb24pCiAgICAgICAgcmV0dXJuIHN1cGVyLmRpc3BhdGNoTmVzdGVkUHJlU2Nyb2xsKGR4LCBkeSwgY29uc3VtZWQsIG9mZnNldEluV2luZG93LCB0eXBlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldFBvc2l0aW9uWChwb3NpdGlvblg6IEZsb2F0KTogRmxvYXQgewogICAgICAgIGlmIChjdXJyZW50U2NhbGUgPCAxKSB7CiAgICAgICAgICAgIHJldHVybiAwZgogICAgICAgIH0KICAgICAgICB2YWwgbWF4UG9zaXRpb25YID0gaGFsZldpZHRoICogKGN1cnJlbnRTY2FsZSAtIDEpCiAgICAgICAgcmV0dXJuIHBvc2l0aW9uWC5jb2VyY2VJbigtbWF4UG9zaXRpb25YLCBtYXhQb3NpdGlvblgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0UG9zaXRpb25ZKHBvc2l0aW9uWTogRmxvYXQpOiBGbG9hdCB7CiAgICAgICAgaWYgKGN1cnJlbnRTY2FsZSA8IDEpIHsKICAgICAgICAgICAgcmV0dXJuIChvcmlnaW5hbEhlaWdodCAvIDIgLSBoYWxmSGVpZ2h0KS50b0Zsb2F0KCkKICAgICAgICB9CiAgICAgICAgdmFsIG1heFBvc2l0aW9uWSA9IGhhbGZIZWlnaHQgKiAoY3VycmVudFNjYWxlIC0gMSkKICAgICAgICByZXR1cm4gcG9zaXRpb25ZLmNvZXJjZUluKC1tYXhQb3NpdGlvblksIG1heFBvc2l0aW9uWSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB6b29tKAogICAgICAgIGZyb21SYXRlOiBGbG9hdCwKICAgICAgICB0b1JhdGU6IEZsb2F0LAogICAgICAgIGZyb21YOiBGbG9hdCwKICAgICAgICB0b1g6IEZsb2F0LAogICAgICAgIGZyb21ZOiBGbG9hdCwKICAgICAgICB0b1k6IEZsb2F0LAogICAgKSB7CiAgICAgICAgaXNab29taW5nID0gdHJ1ZQogICAgICAgIHZhbCBhbmltYXRvclNldCA9IEFuaW1hdG9yU2V0KCkKICAgICAgICB2YWwgdHJhbnNsYXRpb25YQW5pbWF0b3IgPSBWYWx1ZUFuaW1hdG9yLm9mRmxvYXQoZnJvbVgsIHRvWCkKICAgICAgICB0cmFuc2xhdGlvblhBbmltYXRvci5hZGRVcGRhdGVMaXN0ZW5lciB7IGFuaW1hdGlvbiAtPiB4ID0gYW5pbWF0aW9uLmFuaW1hdGVkVmFsdWUgYXMgRmxvYXQgfQoKICAgICAgICB2YWwgdHJhbnNsYXRpb25ZQW5pbWF0b3IgPSBWYWx1ZUFuaW1hdG9yLm9mRmxvYXQoZnJvbVksIHRvWSkKICAgICAgICB0cmFuc2xhdGlvbllBbmltYXRvci5hZGRVcGRhdGVMaXN0ZW5lciB7IGFuaW1hdGlvbiAtPiB5ID0gYW5pbWF0aW9uLmFuaW1hdGVkVmFsdWUgYXMgRmxvYXQgfQoKICAgICAgICB2YWwgc2NhbGVBbmltYXRvciA9IFZhbHVlQW5pbWF0b3Iub2ZGbG9hdChmcm9tUmF0ZSwgdG9SYXRlKQogICAgICAgIHNjYWxlQW5pbWF0b3IuYWRkVXBkYXRlTGlzdGVuZXIgeyBhbmltYXRpb24gLT4KICAgICAgICAgICAgY3VycmVudFNjYWxlID0gYW5pbWF0aW9uLmFuaW1hdGVkVmFsdWUgYXMgRmxvYXQKICAgICAgICAgICAgc2V0U2NhbGVSYXRlKGN1cnJlbnRTY2FsZSkKICAgICAgICB9CiAgICAgICAgYW5pbWF0b3JTZXQucGxheVRvZ2V0aGVyKHRyYW5zbGF0aW9uWEFuaW1hdG9yLCB0cmFuc2xhdGlvbllBbmltYXRvciwgc2NhbGVBbmltYXRvcikKICAgICAgICBhbmltYXRvclNldC5kdXJhdGlvbiA9IEFOSU1BVE9SX0RVUkFUSU9OX1RJTUUudG9Mb25nKCkKICAgICAgICBhbmltYXRvclNldC5pbnRlcnBvbGF0b3IgPSBEZWNlbGVyYXRlSW50ZXJwb2xhdG9yKCkKICAgICAgICBhbmltYXRvclNldC5zdGFydCgpCiAgICAgICAgYW5pbWF0b3JTZXQuZG9PbkVuZCB7CiAgICAgICAgICAgIGlzWm9vbWluZyA9IGZhbHNlCiAgICAgICAgICAgIGN1cnJlbnRTY2FsZSA9IHRvUmF0ZQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gem9vbUZsaW5nKHZlbG9jaXR5WDogSW50LCB2ZWxvY2l0eVk6IEludCk6IEJvb2xlYW4gewogICAgICAgIGlmIChjdXJyZW50U2NhbGUgPD0gMWYpIHJldHVybiBmYWxzZQoKICAgICAgICB2YWwgZGlzdGFuY2VUaW1lRmFjdG9yID0gMC40ZgogICAgICAgIHZhbCBhbmltYXRvclNldCA9IEFuaW1hdG9yU2V0KCkKCiAgICAgICAgaWYgKHZlbG9jaXR5WCAhPSAwKSB7CiAgICAgICAgICAgIHZhbCBkeCA9IChkaXN0YW5jZVRpbWVGYWN0b3IgKiB2ZWxvY2l0eVggLyAyKQogICAgICAgICAgICB2YWwgbmV3WCA9IGdldFBvc2l0aW9uWCh4ICsgZHgpCiAgICAgICAgICAgIHZhbCB0cmFuc2xhdGlvblhBbmltYXRvciA9IFZhbHVlQW5pbWF0b3Iub2ZGbG9hdCh4LCBuZXdYKQogICAgICAgICAgICB0cmFuc2xhdGlvblhBbmltYXRvci5hZGRVcGRhdGVMaXN0ZW5lciB7IGFuaW1hdGlvbiAtPgogICAgICAgICAgICAgICAgeCA9IGdldFBvc2l0aW9uWChhbmltYXRpb24uYW5pbWF0ZWRWYWx1ZSBhcyBGbG9hdCkKICAgICAgICAgICAgfQogICAgICAgICAgICBhbmltYXRvclNldC5wbGF5KHRyYW5zbGF0aW9uWEFuaW1hdG9yKQogICAgICAgIH0KICAgICAgICBpZiAodmVsb2NpdHlZICE9IDAgJiYgKGF0Rmlyc3RQb3NpdGlvbiB8fCBhdExhc3RQb3NpdGlvbikpIHsKICAgICAgICAgICAgdmFsIGR5ID0gKGRpc3RhbmNlVGltZUZhY3RvciAqIHZlbG9jaXR5WSAvIDIpCiAgICAgICAgICAgIHZhbCBuZXdZID0gZ2V0UG9zaXRpb25ZKHkgKyBkeSkKICAgICAgICAgICAgdmFsIHRyYW5zbGF0aW9uWUFuaW1hdG9yID0gVmFsdWVBbmltYXRvci5vZkZsb2F0KHksIG5ld1kpCiAgICAgICAgICAgIHRyYW5zbGF0aW9uWUFuaW1hdG9yLmFkZFVwZGF0ZUxpc3RlbmVyIHsgYW5pbWF0aW9uIC0+CiAgICAgICAgICAgICAgICB5ID0gZ2V0UG9zaXRpb25ZKGFuaW1hdGlvbi5hbmltYXRlZFZhbHVlIGFzIEZsb2F0KQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFuaW1hdG9yU2V0LnBsYXkodHJhbnNsYXRpb25ZQW5pbWF0b3IpCiAgICAgICAgfQoKICAgICAgICBhbmltYXRvclNldC5kdXJhdGlvbiA9IDQwMAogICAgICAgIGFuaW1hdG9yU2V0LmludGVycG9sYXRvciA9IERlY2VsZXJhdGVJbnRlcnBvbGF0b3IoKQogICAgICAgIGFuaW1hdG9yU2V0LnN0YXJ0KCkKCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBmdW4gcmVzZXRab29tKCkgewogICAgICAgIHpvb20oY3VycmVudFNjYWxlLCBERUZBVUxUX1JBVEUsIHgsIDBmLCB5LCAwZikKICAgIH0KCiAgICBwcml2YXRlIGZ1biB6b29tU2Nyb2xsQnkoZHg6IEludCwgZHk6IEludCkgewogICAgICAgIGlmIChkeCAhPSAwKSB7CiAgICAgICAgICAgIHggPSBnZXRQb3NpdGlvblgoeCArIGR4KQogICAgICAgIH0KICAgICAgICBpZiAoZHkgIT0gMCkgewogICAgICAgICAgICB5ID0gZ2V0UG9zaXRpb25ZKHkgKyBkeSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2V0U2NhbGVSYXRlKHJhdGU6IEZsb2F0KSB7CiAgICAgICAgc2NhbGVYID0gcmF0ZQogICAgICAgIHNjYWxlWSA9IHJhdGUKICAgIH0KCiAgICBmdW4gb25TY2FsZShzY2FsZUZhY3RvcjogRmxvYXQpIHsKICAgICAgICBjdXJyZW50U2NhbGUgKj0gc2NhbGVGYWN0b3IKICAgICAgICBjdXJyZW50U2NhbGUgPSBjdXJyZW50U2NhbGUuY29lcmNlSW4oCiAgICAgICAgICAgIE1JTl9SQVRFLAogICAgICAgICAgICBNQVhfU0NBTEVfUkFURSwKICAgICAgICApCgogICAgICAgIHNldFNjYWxlUmF0ZShjdXJyZW50U2NhbGUpCgogICAgICAgIGxheW91dFBhcmFtcy5oZWlnaHQgPSBpZiAoY3VycmVudFNjYWxlIDwgMSkgewogICAgICAgICAgICAob3JpZ2luYWxIZWlnaHQgLyBjdXJyZW50U2NhbGUpLnRvSW50KCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBvcmlnaW5hbEhlaWdodAogICAgICAgIH0KICAgICAgICBoYWxmSGVpZ2h0ID0gbGF5b3V0UGFyYW1zLmhlaWdodCAvIDIKCiAgICAgICAgaWYgKGN1cnJlbnRTY2FsZSAhPSBERUZBVUxUX1JBVEUpIHsKICAgICAgICAgICAgeCA9IGdldFBvc2l0aW9uWCh4KQogICAgICAgICAgICB5ID0gZ2V0UG9zaXRpb25ZKHkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgeCA9IDBmCiAgICAgICAgICAgIHkgPSAwZgogICAgICAgIH0KCiAgICAgICAgcmVxdWVzdExheW91dCgpCiAgICB9CgogICAgZnVuIG9uU2NhbGVCZWdpbigpIHsKICAgICAgICBpZiAoZGV0ZWN0b3IuaXNEb3VibGVUYXBwaW5nKSB7CiAgICAgICAgICAgIGRldGVjdG9yLmlzUXVpY2tTY2FsaW5nID0gdHJ1ZQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gb25TY2FsZUVuZCgpIHsKICAgICAgICBpZiAoc2NhbGVYIDwgTUlOX1JBVEUpIHsKICAgICAgICAgICAgem9vbShjdXJyZW50U2NhbGUsIE1JTl9SQVRFLCB4LCAwZiwgeSwgMGYpCiAgICAgICAgfQogICAgfQoKICAgIGlubmVyIGNsYXNzIEdlc3R1cmVMaXN0ZW5lciA6IEdlc3R1cmVEZXRlY3RvcldpdGhMb25nVGFwLkxpc3RlbmVyKCkgewoKICAgICAgICBvdmVycmlkZSBmdW4gb25TaW5nbGVUYXBDb25maXJtZWQoZXY6IE1vdGlvbkV2ZW50KTogQm9vbGVhbiB7CiAgICAgICAgICAgIHRhcExpc3RlbmVyPy5pbnZva2UoZXYpCiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRG91YmxlVGFwKGV2OiBNb3Rpb25FdmVudCk6IEJvb2xlYW4gewogICAgICAgICAgICBkZXRlY3Rvci5pc0RvdWJsZVRhcHBpbmcgPSB0cnVlCiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KCiAgICAgICAgZnVuIG9uRG91YmxlVGFwQ29uZmlybWVkKGV2OiBNb3Rpb25FdmVudCkgewogICAgICAgICAgICBpZiAoIWlzWm9vbWluZyAmJiBkb3VibGVUYXBab29tKSB7CiAgICAgICAgICAgICAgICBpZiAoc2NhbGVYICE9IERFRkFVTFRfUkFURSkgewogICAgICAgICAgICAgICAgICAgIHpvb20oY3VycmVudFNjYWxlLCBERUZBVUxUX1JBVEUsIHgsIDBmLCB5LCAwZikKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHRvU2NhbGUgPSAyZgogICAgICAgICAgICAgICAgICAgIHZhbCB0b1ggPSAoaGFsZldpZHRoIC0gZXYueCkgKiAodG9TY2FsZSAtIDEpCiAgICAgICAgICAgICAgICAgICAgdmFsIHRvWSA9IChoYWxmSGVpZ2h0IC0gZXYueSkgKiAodG9TY2FsZSAtIDEpCiAgICAgICAgICAgICAgICAgICAgem9vbShERUZBVUxUX1JBVEUsIHRvU2NhbGUsIDBmLCB0b1gsIDBmLCB0b1kpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBvbkxvbmdUYXBDb25maXJtZWQoZXY6IE1vdGlvbkV2ZW50KSB7CiAgICAgICAgICAgIGlmIChsb25nVGFwTGlzdGVuZXI/Lmludm9rZShldikgPT0gdHJ1ZSkgewogICAgICAgICAgICAgICAgcGVyZm9ybUhhcHRpY0ZlZWRiYWNrKEhhcHRpY0ZlZWRiYWNrQ29uc3RhbnRzLkxPTkdfUFJFU1MpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgaW5uZXIgY2xhc3MgRGV0ZWN0b3IgOiBHZXN0dXJlRGV0ZWN0b3JXaXRoTG9uZ1RhcChjb250ZXh0LCBsaXN0ZW5lcikgewoKICAgICAgICBwcml2YXRlIHZhciBzY3JvbGxQb2ludGVySWQgPSAwCiAgICAgICAgcHJpdmF0ZSB2YXIgZG93blggPSAwCiAgICAgICAgcHJpdmF0ZSB2YXIgZG93blkgPSAwCiAgICAgICAgcHJpdmF0ZSB2YWwgdG91Y2hTbG9wID0gVmlld0NvbmZpZ3VyYXRpb24uZ2V0KGNvbnRleHQpLnNjYWxlZFRvdWNoU2xvcAogICAgICAgIHByaXZhdGUgdmFyIGlzWm9vbURyYWdnaW5nID0gZmFsc2UKICAgICAgICB2YXIgaXNEb3VibGVUYXBwaW5nID0gZmFsc2UKICAgICAgICB2YXIgaXNRdWlja1NjYWxpbmcgPSBmYWxzZQogICAgICAgIG92ZXJyaWRlIGZ1biBvblRvdWNoRXZlbnQoZXY6IE1vdGlvbkV2ZW50KTogQm9vbGVhbiB7CiAgICAgICAgICAgIHZhbCBhY3Rpb24gPSBldi5hY3Rpb25NYXNrZWQKICAgICAgICAgICAgdmFsIGFjdGlvbkluZGV4ID0gZXYuYWN0aW9uSW5kZXgKCiAgICAgICAgICAgIHdoZW4gKGFjdGlvbikgewogICAgICAgICAgICAgICAgTW90aW9uRXZlbnQuQUNUSU9OX0RPV04gLT4gewogICAgICAgICAgICAgICAgICAgIHNjcm9sbFBvaW50ZXJJZCA9IGV2LmdldFBvaW50ZXJJZCgwKQogICAgICAgICAgICAgICAgICAgIGRvd25YID0gKGV2LnggKyAwLjVmKS50b0ludCgpCiAgICAgICAgICAgICAgICAgICAgZG93blkgPSAoZXYueSArIDAuNWYpLnRvSW50KCkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fUE9JTlRFUl9ET1dOIC0+IHsKICAgICAgICAgICAgICAgICAgICBzY3JvbGxQb2ludGVySWQgPSBldi5nZXRQb2ludGVySWQoYWN0aW9uSW5kZXgpCiAgICAgICAgICAgICAgICAgICAgZG93blggPSAoZXYuZ2V0WChhY3Rpb25JbmRleCkgKyAwLjVmKS50b0ludCgpCiAgICAgICAgICAgICAgICAgICAgZG93blkgPSAoZXYuZ2V0WShhY3Rpb25JbmRleCkgKyAwLjVmKS50b0ludCgpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgTW90aW9uRXZlbnQuQUNUSU9OX01PVkUgLT4gewogICAgICAgICAgICAgICAgICAgIGlmIChkaXNhYmxlTWFuZ2FTY2FsZSkgewogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gc3VwZXIub25Ub3VjaEV2ZW50KGV2KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAoaXNEb3VibGVUYXBwaW5nICYmIGlzUXVpY2tTY2FsaW5nKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICB2YWwgaW5kZXggPSBldi5maW5kUG9pbnRlckluZGV4KHNjcm9sbFBvaW50ZXJJZCkKICAgICAgICAgICAgICAgICAgICBpZiAoaW5kZXggPCAwKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgdmFsIHggPSAoZXYuZ2V0WChpbmRleCkgKyAwLjVmKS50b0ludCgpCiAgICAgICAgICAgICAgICAgICAgdmFsIHkgPSAoZXYuZ2V0WShpbmRleCkgKyAwLjVmKS50b0ludCgpCiAgICAgICAgICAgICAgICAgICAgdmFyIGR4ID0geCAtIGRvd25YCiAgICAgICAgICAgICAgICAgICAgdmFyIGR5ID0gaWYgKGF0Rmlyc3RQb3NpdGlvbiB8fCBhdExhc3RQb3NpdGlvbikgeSAtIGRvd25ZIGVsc2UgMAoKICAgICAgICAgICAgICAgICAgICBpZiAoIWlzWm9vbURyYWdnaW5nICYmIGN1cnJlbnRTY2FsZSA+IDFmKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhciBzdGFydFNjcm9sbCA9IGZhbHNlCgogICAgICAgICAgICAgICAgICAgICAgICBpZiAoYWJzKGR4KSA+IHRvdWNoU2xvcCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGR4IDwgMCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGR4ICs9IHRvdWNoU2xvcAogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkeCAtPSB0b3VjaFNsb3AKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0YXJ0U2Nyb2xsID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChhYnMoZHkpID4gdG91Y2hTbG9wKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoZHkgPCAwKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZHkgKz0gdG91Y2hTbG9wCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGR5IC09IHRvdWNoU2xvcAogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RhcnRTY3JvbGwgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChzdGFydFNjcm9sbCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaXNab29tRHJhZ2dpbmcgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIGlmIChpc1pvb21EcmFnZ2luZykgewogICAgICAgICAgICAgICAgICAgICAgICB6b29tU2Nyb2xsQnkoZHgsIGR5KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fVVAgLT4gewogICAgICAgICAgICAgICAgICAgIGlmIChpc0RvdWJsZVRhcHBpbmcgJiYgIWlzUXVpY2tTY2FsaW5nICYmICFkaXNhYmxlTWFuZ2FTY2FsZSkgewogICAgICAgICAgICAgICAgICAgICAgICBsaXN0ZW5lci5vbkRvdWJsZVRhcENvbmZpcm1lZChldikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaXNab29tRHJhZ2dpbmcgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgIGlzRG91YmxlVGFwcGluZyA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgaXNRdWlja1NjYWxpbmcgPSBmYWxzZQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIE1vdGlvbkV2ZW50LkFDVElPTl9DQU5DRUwgLT4gewogICAgICAgICAgICAgICAgICAgIGlzWm9vbURyYWdnaW5nID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICBpc0RvdWJsZVRhcHBpbmcgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgIGlzUXVpY2tTY2FsaW5nID0gZmFsc2UKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gc3VwZXIub25Ub3VjaEV2ZW50KGV2KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2V0UHJlU2Nyb2xsTGlzdGVuZXIoaUNvbWljUHJlU2Nyb2xsOiBJQ29taWNQcmVTY3JvbGwpIHsKICAgICAgICBtUHJlU2Nyb2xsTGlzdGVuZXIgPSBpQ29taWNQcmVTY3JvbGwKICAgIH0KCiAgICBmdW4gc2V0TmVzdGVkUHJlU2Nyb2xsTGlzdGVuZXIoaUNvbWljUHJlU2Nyb2xsOiBJQ29taWNQcmVTY3JvbGwpIHsKICAgICAgICBtTmVzdGVkUHJlU2Nyb2xsTGlzdGVuZXIgPSBpQ29taWNQcmVTY3JvbGwKICAgIH0KCiAgICBmdW4gaW50ZXJmYWNlIElDb21pY1ByZVNjcm9sbCB7CiAgICAgICAgZnVuIG9uUHJlU2Nyb2xsTGlzdGVuZXIocmVjeWNsZXJWaWV3OiBSZWN5Y2xlclZpZXcsIGR4OiBJbnQsIGR5OiBJbnQsIHBvc2l0aW9uOiBJbnQpCiAgICB9Cn0KCnByaXZhdGUgY29uc3QgdmFsIEFOSU1BVE9SX0RVUkFUSU9OX1RJTUUgPSAyMDAKcHJpdmF0ZSBjb25zdCB2YWwgTUlOX1JBVEUgPSAwLjVmCnByaXZhdGUgY29uc3QgdmFsIERFRkFVTFRfUkFURSA9IDFmCnByaXZhdGUgY29uc3QgdmFsIE1BWF9TQ0FMRV9SQVRFID0gM2YK
+package io.legado.app.ui.book.manga.recyclerview
+
+import android.animation.AnimatorSet
+import android.animation.ValueAnimator
+import android.annotation.SuppressLint
+import android.content.Context
+import android.util.AttributeSet
+import android.view.HapticFeedbackConstants
+import android.view.MotionEvent
+import android.view.ViewConfiguration
+import android.view.animation.DecelerateInterpolator
+import androidx.core.animation.doOnEnd
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+import io.legado.app.utils.findCenterViewPosition
+import kotlin.math.abs
+
+
+class WebtoonRecyclerView @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null,
+    defStyle: Int = 0,
+) : RecyclerView(context, attrs, defStyle) {
+
+    private var isZooming = false
+    private var atLastPosition = false
+    private var atFirstPosition = false
+    private var halfWidth = 0
+    private var halfHeight = 0
+    private var originalHeight = 0
+    private var heightSet = false
+    private var firstVisibleItemPosition = 0
+    private var lastVisibleItemPosition = 0
+    private var currentScale = DEFAULT_RATE
+    private var mLastCenterViewPosition = 0
+
+    private var mPreScrollListener: IComicPreScroll? = null
+    private var mNestedPreScrollListener: IComicPreScroll? = null
+    private val listener = GestureListener()
+    private val detector = Detector()
+
+    var doubleTapZoom = true
+    var tapListener: ((MotionEvent) -> Unit)? = null
+    var longTapListener: ((MotionEvent) -> Boolean)? = null
+    var disableMangaScale = false
+
+    override fun onMeasure(widthSpec: Int, heightSpec: Int) {
+        halfWidth = MeasureSpec.getSize(widthSpec) / 2
+        halfHeight = MeasureSpec.getSize(heightSpec) / 2
+        if (!heightSet) {
+            originalHeight = MeasureSpec.getSize(heightSpec)
+            heightSet = true
+        }
+        super.onMeasure(widthSpec, heightSpec)
+    }
+
+    @SuppressLint("ClickableViewAccessibility")
+    override fun onTouchEvent(e: MotionEvent): Boolean {
+        return detector.onTouchEvent(e) || super.onTouchEvent(e)
+    }
+
+    override fun onScrolled(dx: Int, dy: Int) {
+        super.onScrolled(dx, dy)
+        val layoutManager = layoutManager as LinearLayoutManager
+        lastVisibleItemPosition = layoutManager.findLastVisibleItemPosition()
+        firstVisibleItemPosition = layoutManager.findFirstVisibleItemPosition()
+
+        val position = findCenterViewPosition()
+        if (position != NO_POSITION && position != mLastCenterViewPosition) {
+            mLastCenterViewPosition = position
+            mPreScrollListener?.onPreScrollListener(this, dx, dy, position)
+        }
+    }
+
+    override fun onScrollStateChanged(state: Int) {
+        super.onScrollStateChanged(state)
+        val layoutManager = layoutManager
+        val visibleItemCount = layoutManager?.childCount ?: 0
+        val totalItemCount = layoutManager?.itemCount ?: 0
+        atLastPosition = visibleItemCount > 0 && lastVisibleItemPosition == totalItemCount - 1
+        atFirstPosition = firstVisibleItemPosition == 0
+    }
+
+    override fun dispatchNestedPreScroll(
+        dx: Int,
+        dy: Int,
+        consumed: IntArray?,
+        offsetInWindow: IntArray?,
+        type: Int
+    ): Boolean {
+        val position = findCenterViewPosition()
+        mNestedPreScrollListener?.onPreScrollListener(this, dx, dy, position)
+        return super.dispatchNestedPreScroll(dx, dy, consumed, offsetInWindow, type)
+    }
+
+    private fun getPositionX(positionX: Float): Float {
+        if (currentScale < 1) {
+            return 0f
+        }
+        val maxPositionX = halfWidth * (currentScale - 1)
+        return positionX.coerceIn(-maxPositionX, maxPositionX)
+    }
+
+    private fun getPositionY(positionY: Float): Float {
+        if (currentScale < 1) {
+            return (originalHeight / 2 - halfHeight).toFloat()
+        }
+        val maxPositionY = halfHeight * (currentScale - 1)
+        return positionY.coerceIn(-maxPositionY, maxPositionY)
+    }
+
+    private fun zoom(
+        fromRate: Float,
+        toRate: Float,
+        fromX: Float,
+        toX: Float,
+        fromY: Float,
+        toY: Float,
+    ) {
+        isZooming = true
+        val animatorSet = AnimatorSet()
+        val translationXAnimator = ValueAnimator.ofFloat(fromX, toX)
+        translationXAnimator.addUpdateListener { animation -> x = animation.animatedValue as Float }
+
+        val translationYAnimator = ValueAnimator.ofFloat(fromY, toY)
+        translationYAnimator.addUpdateListener { animation -> y = animation.animatedValue as Float }
+
+        val scaleAnimator = ValueAnimator.ofFloat(fromRate, toRate)
+        scaleAnimator.addUpdateListener { animation ->
+            currentScale = animation.animatedValue as Float
+            setScaleRate(currentScale)
+        }
+        animatorSet.playTogether(translationXAnimator, translationYAnimator, scaleAnimator)
+        animatorSet.duration = ANIMATOR_DURATION_TIME.toLong()
+        animatorSet.interpolator = DecelerateInterpolator()
+        animatorSet.start()
+        animatorSet.doOnEnd {
+            isZooming = false
+            currentScale = toRate
+        }
+    }
+
+    fun zoomFling(velocityX: Int, velocityY: Int): Boolean {
+        if (currentScale <= 1f) return false
+
+        val distanceTimeFactor = 0.4f
+        val animatorSet = AnimatorSet()
+
+        if (velocityX != 0) {
+            val dx = (distanceTimeFactor * velocityX / 2)
+            val newX = getPositionX(x + dx)
+            val translationXAnimator = ValueAnimator.ofFloat(x, newX)
+            translationXAnimator.addUpdateListener { animation ->
+                x = getPositionX(animation.animatedValue as Float)
+            }
+            animatorSet.play(translationXAnimator)
+        }
+        if (velocityY != 0 && (atFirstPosition || atLastPosition)) {
+            val dy = (distanceTimeFactor * velocityY / 2)
+            val newY = getPositionY(y + dy)
+            val translationYAnimator = ValueAnimator.ofFloat(y, newY)
+            translationYAnimator.addUpdateListener { animation ->
+                y = getPositionY(animation.animatedValue as Float)
+            }
+            animatorSet.play(translationYAnimator)
+        }
+
+        animatorSet.duration = 400
+        animatorSet.interpolator = DecelerateInterpolator()
+        animatorSet.start()
+
+        return true
+    }
+
+    fun resetZoom() {
+        zoom(currentScale, DEFAULT_RATE, x, 0f, y, 0f)
+    }
+
+    private fun zoomScrollBy(dx: Int, dy: Int) {
+        if (dx != 0) {
+            x = getPositionX(x + dx)
+        }
+        if (dy != 0) {
+            y = getPositionY(y + dy)
+        }
+    }
+
+    private fun setScaleRate(rate: Float) {
+        scaleX = rate
+        scaleY = rate
+    }
+
+    fun onScale(scaleFactor: Float) {
+        currentScale *= scaleFactor
+        currentScale = currentScale.coerceIn(
+            MIN_RATE,
+            MAX_SCALE_RATE,
+        )
+
+        setScaleRate(currentScale)
+
+        layoutParams.height = if (currentScale < 1) {
+            (originalHeight / currentScale).toInt()
+        } else {
+            originalHeight
+        }
+        halfHeight = layoutParams.height / 2
+
+        if (currentScale != DEFAULT_RATE) {
+            x = getPositionX(x)
+            y = getPositionY(y)
+        } else {
+            x = 0f
+            y = 0f
+        }
+
+        requestLayout()
+    }
+
+    fun onScaleBegin() {
+        if (detector.isDoubleTapping) {
+            detector.isQuickScaling = true
+        }
+    }
+
+    fun onScaleEnd() {
+        if (scaleX < MIN_RATE) {
+            zoom(currentScale, MIN_RATE, x, 0f, y, 0f)
+        }
+    }
+
+    inner class GestureListener : GestureDetectorWithLongTap.Listener() {
+
+        override fun onSingleTapConfirmed(ev: MotionEvent): Boolean {
+            tapListener?.invoke(ev)
+            return false
+        }
+
+        override fun onDoubleTap(ev: MotionEvent): Boolean {
+            detector.isDoubleTapping = true
+            return false
+        }
+
+        fun onDoubleTapConfirmed(ev: MotionEvent) {
+            if (!isZooming && doubleTapZoom) {
+                if (scaleX != DEFAULT_RATE) {
+                    zoom(currentScale, DEFAULT_RATE, x, 0f, y, 0f)
+                } else {
+                    val toScale = 2f
+                    val toX = (halfWidth - ev.x) * (toScale - 1)
+                    val toY = (halfHeight - ev.y) * (toScale - 1)
+                    zoom(DEFAULT_RATE, toScale, 0f, toX, 0f, toY)
+                }
+            }
+        }
+
+        override fun onLongTapConfirmed(ev: MotionEvent) {
+            if (longTapListener?.invoke(ev) == true) {
+                performHapticFeedback(HapticFeedbackConstants.LONG_PRESS)
+            }
+        }
+    }
+
+    inner class Detector : GestureDetectorWithLongTap(context, listener) {
+
+        private var scrollPointerId = 0
+        private var downX = 0
+        private var downY = 0
+        private val touchSlop = ViewConfiguration.get(context).scaledTouchSlop
+        private var isZoomDragging = false
+        var isDoubleTapping = false
+        var isQuickScaling = false
+        override fun onTouchEvent(ev: MotionEvent): Boolean {
+            val action = ev.actionMasked
+            val actionIndex = ev.actionIndex
+
+            when (action) {
+                MotionEvent.ACTION_DOWN -> {
+                    scrollPointerId = ev.getPointerId(0)
+                    downX = (ev.x + 0.5f).toInt()
+                    downY = (ev.y + 0.5f).toInt()
+                }
+
+                MotionEvent.ACTION_POINTER_DOWN -> {
+                    scrollPointerId = ev.getPointerId(actionIndex)
+                    downX = (ev.getX(actionIndex) + 0.5f).toInt()
+                    downY = (ev.getY(actionIndex) + 0.5f).toInt()
+                }
+
+                MotionEvent.ACTION_MOVE -> {
+                    if (disableMangaScale) {
+                        return super.onTouchEvent(ev)
+                    }
+                    if (isDoubleTapping && isQuickScaling) {
+                        return true
+                    }
+
+                    val index = ev.findPointerIndex(scrollPointerId)
+                    if (index < 0) {
+                        return false
+                    }
+
+                    val x = (ev.getX(index) + 0.5f).toInt()
+                    val y = (ev.getY(index) + 0.5f).toInt()
+                    var dx = x - downX
+                    var dy = if (atFirstPosition || atLastPosition) y - downY else 0
+
+                    if (!isZoomDragging && currentScale > 1f) {
+                        var startScroll = false
+
+                        if (abs(dx) > touchSlop) {
+                            if (dx < 0) {
+                                dx += touchSlop
+                            } else {
+                                dx -= touchSlop
+                            }
+                            startScroll = true
+                        }
+                        if (abs(dy) > touchSlop) {
+                            if (dy < 0) {
+                                dy += touchSlop
+                            } else {
+                                dy -= touchSlop
+                            }
+                            startScroll = true
+                        }
+
+                        if (startScroll) {
+                            isZoomDragging = true
+                        }
+                    }
+
+                    if (isZoomDragging) {
+                        zoomScrollBy(dx, dy)
+                    }
+                }
+
+                MotionEvent.ACTION_UP -> {
+                    if (isDoubleTapping && !isQuickScaling && !disableMangaScale) {
+                        listener.onDoubleTapConfirmed(ev)
+                    }
+                    isZoomDragging = false
+                    isDoubleTapping = false
+                    isQuickScaling = false
+                }
+
+                MotionEvent.ACTION_CANCEL -> {
+                    isZoomDragging = false
+                    isDoubleTapping = false
+                    isQuickScaling = false
+                }
+            }
+            return super.onTouchEvent(ev)
+        }
+    }
+
+    fun setPreScrollListener(iComicPreScroll: IComicPreScroll) {
+        mPreScrollListener = iComicPreScroll
+    }
+
+    fun setNestedPreScrollListener(iComicPreScroll: IComicPreScroll) {
+        mNestedPreScrollListener = iComicPreScroll
+    }
+
+    fun interface IComicPreScroll {
+        fun onPreScrollListener(recyclerView: RecyclerView, dx: Int, dy: Int, position: Int)
+    }
+}
+
+private const val ANIMATOR_DURATION_TIME = 200
+private const val MIN_RATE = 0.5f
+private const val DEFAULT_RATE = 1f
+private const val MAX_SCALE_RATE = 3f

@@ -1,1 +1,90 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzCmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0CmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LioKaW1wb3J0IG9yZy5qdW5pdC5CZWZvcmUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBvcmcuanVuaXQucnVubmVyLlJ1bldpdGgKaW1wb3J0IG9yZy5yb2JvbGVjdHJpYy5Sb2JvbGVjdHJpY1Rlc3RSdW5uZXIKaW1wb3J0IG9yZy5yb2JvbGVjdHJpYy5SdW50aW1lRW52aXJvbm1lbnQKaW1wb3J0IG9yZy5yb2JvbGVjdHJpYy5hbm5vdGF0aW9uLkNvbmZpZwoKQFJ1bldpdGgoUm9ib2xlY3RyaWNUZXN0UnVubmVyOjpjbGFzcykKQENvbmZpZyhzZGsgPSBbMjhdLCBhcHBsaWNhdGlvbiA9IEFwcGxpY2F0aW9uOjpjbGFzcywgbWFuaWZlc3QgPSBDb25maWcuTk9ORSkKY2xhc3MgRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlVGVzdCB7CiAgICBwcml2YXRlIHZhbCBjb250ZXh0IGdldCgpID0gUnVudGltZUVudmlyb25tZW50LmdldEFwcGxpY2F0aW9uKCkKICAgIEBCZWZvcmUgZnVuIHJlc2V0UHJlZmVyZW5jZXMoKSB7CiAgICAgICAgY29udGV4dC5kZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMuZWRpdCgpLmNsZWFyKCkuY29tbWl0KCkKICAgIH0KCiAgICBAVGVzdCBmdW4gYHNlbGVjdGlvbiBwZXJzaXN0cyBpbmRlcGVuZGVudGx5IGFuZCBtaXNzaW5nIHRlbXBsYXRlcyByZWNvdmVyIHRvIHRoZSBidWlsdCBpbiBkZWZhdWx0YCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YkxvYWRpbmdUZW1wbGF0ZS5TY2VuZS5CT1RBTklDQUwsIEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5zZWxlY3RlZChjb250ZXh0KS5zY2VuZSkKICAgICAgICB2YWwgdGVtcGxhdGUgPSBFcHViTG9hZGluZ1RlbXBsYXRlLmJ1aWx0aW5zLmZpcnN0IHsgaXQuc2NlbmUgPT0gRXB1YkxvYWRpbmdUZW1wbGF0ZS5TY2VuZS5BVVJPUkEgfQogICAgICAgIEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5hcHBseShjb250ZXh0LCB0ZW1wbGF0ZSkKICAgICAgICBhc3NlcnRFcXVhbHModGVtcGxhdGUsIEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5zZWxlY3RlZChjb250ZXh0KSkKICAgICAgICBjb250ZXh0LmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcy5lZGl0KCkucHV0U3RyaW5nKEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5TRUxFQ1RJT05fS0VZLCAiZGVsZXRlZCIpLmNvbW1pdCgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJMb2FkaW5nVGVtcGxhdGUuZGVmYXVsdCwgRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLnNlbGVjdGVkKGNvbnRleHQpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgcmVtb3ZlZCBwb3J0YWwgc2VsZWN0aW9uIG1pZ3JhdGVzIHRvIGNhbWVsbGlhIHdpdGhvdXQgcmVtb3ZpbmcgY3VzdG9tIHBvcnRhbCB0ZW1wbGF0ZXNgKCkgewogICAgICAgIHZhbCBjdXN0b20gPSBFcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUuc2F2ZShjb250ZXh0LCBFcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUuZW5jb2RlKAogICAgICAgICAgICBFcHViTG9hZGluZ1RlbXBsYXRlLmRlZmF1bHQuY29weShuYW1lID0gIk15IHBvcnRhbCIsIHNjZW5lID0gRXB1YkxvYWRpbmdUZW1wbGF0ZS5TY2VuZS5QT1JUQUwpCiAgICAgICAgKSkKICAgICAgICBjb250ZXh0LmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcy5lZGl0KCkKICAgICAgICAgICAgLnB1dFN0cmluZyhFcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUuU0VMRUNUSU9OX0tFWSwgImJ1aWx0aW4ubG9hZGluZ19wb3J0YWwiKS5jb21taXQoKQogICAgICAgIHZhbCBzZWxlY3RlZCA9IEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5zZWxlY3RlZChjb250ZXh0KQogICAgICAgIGFzc2VydEVxdWFscygiYnVpbHRpbi5sb2FkaW5nX2JvdGFuaWNhbCIsIHNlbGVjdGVkLmlkKQogICAgICAgIGFzc2VydEVxdWFscyhzZWxlY3RlZC5pZCwgY29udGV4dC5kZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMuZ2V0U3RyaW5nKEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5TRUxFQ1RJT05fS0VZLCBudWxsKSkKICAgICAgICBhc3NlcnRGYWxzZShFcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUuYWxsKGNvbnRleHQpLmFueSB7IGl0LmlkID09ICJidWlsdGluLmxvYWRpbmdfcG9ydGFsIiB9KQogICAgICAgIGFzc2VydFRydWUoRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLmFsbChjb250ZXh0KS5jb250YWlucyhjdXN0b20pKQogICAgICAgIEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5hcHBseShjb250ZXh0LCBjdXN0b20pCiAgICAgICAgYXNzZXJ0RXF1YWxzKGN1c3RvbSwgRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLnNlbGVjdGVkKGNvbnRleHQpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgZXhwb3J0IGFuZCBpbXBvcnQgcHJlc2VydmUgY29tcGxldGUgY29tcG9zaXRpb24gZm9yIGFsbCBidWlsdGlucyB3aXRob3V0IHJldXNpbmcgdGhlaXIgaWRzYCgpIHsKICAgICAgICBmb3IgKHRlbXBsYXRlIGluIEVwdWJMb2FkaW5nVGVtcGxhdGUuYnVpbHRpbnMpIHsKICAgICAgICAgICAgdmFsIGltcG9ydGVkID0gRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLnNhdmUoY29udGV4dCwgRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLmVuY29kZSh0ZW1wbGF0ZSkpCiAgICAgICAgICAgIGFzc2VydEZhbHNlKGltcG9ydGVkLmJ1aWx0SW4pCiAgICAgICAgICAgIGFzc2VydEVxdWFscyh0ZW1wbGF0ZSwgaW1wb3J0ZWQuY29weShpZCA9IHRlbXBsYXRlLmlkKSkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJMb2FkaW5nVGVtcGxhdGUuYnVpbHRpbnMuc2l6ZSAqIDIsIEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5hbGwoY29udGV4dCkuc2l6ZSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGludmFsaWQgaW1wb3J0cyBjYW5ub3QgY2hhbmdlIHRoZSBzZWxlY3RlZCB0ZW1wbGF0ZSBvciBzYXZlZCBsaWJyYXJ5YCgpIHsKICAgICAgICB2YWwgb3JpZ2luYWwgPSBFcHViTG9hZGluZ1RlbXBsYXRlLmJ1aWx0aW5zLmZpcnN0IHsgaXQuc2NlbmUgPT0gRXB1YkxvYWRpbmdUZW1wbGF0ZS5TY2VuZS5BVVJPUkEgfQogICAgICAgIEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5hcHBseShjb250ZXh0LCBvcmlnaW5hbCkKICAgICAgICBmb3IgKGZpZWxkIGluIGxpc3RPZigic2NlbmUiLCAidGl0bGVTaXplIiwgImRheSIpKSB7CiAgICAgICAgICAgIHZhbCBqc29uID0gSlNPTk9iamVjdChFcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUuZW5jb2RlKG9yaWdpbmFsKSkKICAgICAgICAgICAgd2hlbiAoZmllbGQpIHsKICAgICAgICAgICAgICAgICJzY2VuZSIgLT4ganNvbi5wdXQoZmllbGQsICJ1bmtub3duIikKICAgICAgICAgICAgICAgICJ0aXRsZVNpemUiIC0+IGpzb24ucHV0KGZpZWxkLCA5OTkpCiAgICAgICAgICAgICAgICBlbHNlIC0+IGpzb24uZ2V0SlNPTk9iamVjdChmaWVsZCkucHV0KCJiYWNrZ3JvdW5kIiwgInRyYW5zcGFyZW50IikKICAgICAgICAgICAgfQogICAgICAgICAgICBhc3NlcnRUcnVlKHJ1bkNhdGNoaW5nIHsgRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLnNhdmUoY29udGV4dCwganNvbi50b1N0cmluZygpKSB9LmlzRmFpbHVyZSkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKG9yaWdpbmFsLCBFcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUuc2VsZWN0ZWQoY29udGV4dCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJMb2FkaW5nVGVtcGxhdGUuYnVpbHRpbnMsIEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5hbGwoY29udGV4dCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBlZGl0aW5nIHByZXNlcnZlcyBzZWxlY3Rpb24gYW5kIGRlbGV0aW5nIHNlbGVjdGVkIGN1c3RvbSB0ZW1wbGF0ZSByZXN0b3JlcyBhIHdvcmtpbmcgZGVmYXVsdGAoKSB7CiAgICAgICAgdmFsIGN1c3RvbSA9IEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5zYXZlKGNvbnRleHQsIEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5lbmNvZGUoRXB1YkxvYWRpbmdUZW1wbGF0ZS5kZWZhdWx0KSkKICAgICAgICBFcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUuYXBwbHkoY29udGV4dCwgY3VzdG9tKQogICAgICAgIHZhbCBlZGl0ZWQgPSBjdXN0b20uY29weShuYW1lID0gIk15IG9wZW5pbmciLCBjYXB0aW9uID0gIkEgbmV3IGNhcHRpb24iLCBhcnRTY2FsZSA9IC44NWYpCiAgICAgICAgRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLnNhdmUoY29udGV4dCwgRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLmVuY29kZShlZGl0ZWQpLCBjdXN0b20uaWQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGVkaXRlZCwgRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLnNlbGVjdGVkKGNvbnRleHQpKQogICAgICAgIEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5kZWxldGUoY29udGV4dCwgZWRpdGVkKQogICAgICAgIGFzc2VydEVxdWFscyhFcHViTG9hZGluZ1RlbXBsYXRlLmRlZmF1bHQsIEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5zZWxlY3RlZChjb250ZXh0KSkKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YkxvYWRpbmdUZW1wbGF0ZS5idWlsdGlucy5zaXplLCBFcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUuYWxsKGNvbnRleHQpLnNpemUpCiAgICB9CgogICAgQFRlc3QgZnVuIGBidWlsdGlucyBjYW5ub3QgYmUgb3ZlcndyaXR0ZW4gdGhyb3VnaCB0aGUgZWRpdG9yYCgpIHsKICAgICAgICB2YWwgYnVpbHRpbiA9IEVwdWJMb2FkaW5nVGVtcGxhdGUuZGVmYXVsdAogICAgICAgIGFzc2VydFRydWUocnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBFcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUuc2F2ZShjb250ZXh0LCBFcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUuZW5jb2RlKGJ1aWx0aW4uY29weShuYW1lID0gIk92ZXJ3cml0ZSIpKSwgYnVpbHRpbi5pZCkKICAgICAgICB9LmlzRmFpbHVyZSkKICAgICAgICBhc3NlcnRUcnVlKHJ1bkNhdGNoaW5nIHsgRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLmRlbGV0ZShjb250ZXh0LCBidWlsdGluKSB9LmlzRmFpbHVyZSkKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YkxvYWRpbmdUZW1wbGF0ZS5idWlsdGlucywgRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLmFsbChjb250ZXh0KSkKICAgIH0KfQo=
+package io.legado.app.help.config
+
+import android.app.Application
+import io.legado.app.utils.defaultSharedPreferences
+import org.json.JSONObject
+import org.junit.Assert.*
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
+import org.robolectric.annotation.Config
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [28], application = Application::class, manifest = Config.NONE)
+class EpubLoadingTemplateStoreTest {
+    private val context get() = RuntimeEnvironment.getApplication()
+    @Before fun resetPreferences() {
+        context.defaultSharedPreferences.edit().clear().commit()
+    }
+
+    @Test fun `selection persists independently and missing templates recover to the built in default`() {
+        assertEquals(EpubLoadingTemplate.Scene.BOTANICAL, EpubLoadingTemplateStore.selected(context).scene)
+        val template = EpubLoadingTemplate.builtins.first { it.scene == EpubLoadingTemplate.Scene.AURORA }
+        EpubLoadingTemplateStore.apply(context, template)
+        assertEquals(template, EpubLoadingTemplateStore.selected(context))
+        context.defaultSharedPreferences.edit().putString(EpubLoadingTemplateStore.SELECTION_KEY, "deleted").commit()
+        assertEquals(EpubLoadingTemplate.default, EpubLoadingTemplateStore.selected(context))
+    }
+
+    @Test fun `removed portal selection migrates to camellia without removing custom portal templates`() {
+        val custom = EpubLoadingTemplateStore.save(context, EpubLoadingTemplateStore.encode(
+            EpubLoadingTemplate.default.copy(name = "My portal", scene = EpubLoadingTemplate.Scene.PORTAL)
+        ))
+        context.defaultSharedPreferences.edit()
+            .putString(EpubLoadingTemplateStore.SELECTION_KEY, "builtin.loading_portal").commit()
+        val selected = EpubLoadingTemplateStore.selected(context)
+        assertEquals("builtin.loading_botanical", selected.id)
+        assertEquals(selected.id, context.defaultSharedPreferences.getString(EpubLoadingTemplateStore.SELECTION_KEY, null))
+        assertFalse(EpubLoadingTemplateStore.all(context).any { it.id == "builtin.loading_portal" })
+        assertTrue(EpubLoadingTemplateStore.all(context).contains(custom))
+        EpubLoadingTemplateStore.apply(context, custom)
+        assertEquals(custom, EpubLoadingTemplateStore.selected(context))
+    }
+
+    @Test fun `export and import preserve complete composition for all builtins without reusing their ids`() {
+        for (template in EpubLoadingTemplate.builtins) {
+            val imported = EpubLoadingTemplateStore.save(context, EpubLoadingTemplateStore.encode(template))
+            assertFalse(imported.builtIn)
+            assertEquals(template, imported.copy(id = template.id))
+        }
+        assertEquals(EpubLoadingTemplate.builtins.size * 2, EpubLoadingTemplateStore.all(context).size)
+    }
+
+    @Test fun `invalid imports cannot change the selected template or saved library`() {
+        val original = EpubLoadingTemplate.builtins.first { it.scene == EpubLoadingTemplate.Scene.AURORA }
+        EpubLoadingTemplateStore.apply(context, original)
+        for (field in listOf("scene", "titleSize", "day")) {
+            val json = JSONObject(EpubLoadingTemplateStore.encode(original))
+            when (field) {
+                "scene" -> json.put(field, "unknown")
+                "titleSize" -> json.put(field, 999)
+                else -> json.getJSONObject(field).put("background", "transparent")
+            }
+            assertTrue(runCatching { EpubLoadingTemplateStore.save(context, json.toString()) }.isFailure)
+        }
+        assertEquals(original, EpubLoadingTemplateStore.selected(context))
+        assertEquals(EpubLoadingTemplate.builtins, EpubLoadingTemplateStore.all(context))
+    }
+
+    @Test fun `editing preserves selection and deleting selected custom template restores a working default`() {
+        val custom = EpubLoadingTemplateStore.save(context, EpubLoadingTemplateStore.encode(EpubLoadingTemplate.default))
+        EpubLoadingTemplateStore.apply(context, custom)
+        val edited = custom.copy(name = "My opening", caption = "A new caption", artScale = .85f)
+        EpubLoadingTemplateStore.save(context, EpubLoadingTemplateStore.encode(edited), custom.id)
+        assertEquals(edited, EpubLoadingTemplateStore.selected(context))
+        EpubLoadingTemplateStore.delete(context, edited)
+        assertEquals(EpubLoadingTemplate.default, EpubLoadingTemplateStore.selected(context))
+        assertEquals(EpubLoadingTemplate.builtins.size, EpubLoadingTemplateStore.all(context).size)
+    }
+
+    @Test fun `builtins cannot be overwritten through the editor`() {
+        val builtin = EpubLoadingTemplate.default
+        assertTrue(runCatching {
+            EpubLoadingTemplateStore.save(context, EpubLoadingTemplateStore.encode(builtin.copy(name = "Overwrite")), builtin.id)
+        }.isFailure)
+        assertTrue(runCatching { EpubLoadingTemplateStore.delete(context, builtin) }.isFailure)
+        assertEquals(EpubLoadingTemplate.builtins, EpubLoadingTemplateStore.all(context))
+    }
+}

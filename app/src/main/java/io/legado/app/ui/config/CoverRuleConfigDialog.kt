@@ -1,1 +1,178 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuTGF5b3V0SW5mbGF0ZXIKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5Mb2NhbFRleHRTdHlsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0bGluZWRUZXh0RmllbGQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkVGV4dEZpZWxkRGVmYXVsdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zaXRpb25Mb2NhbFByb3ZpZGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUucmVtZW1iZXJTYXZlYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkNvbXBvc2VWaWV3CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLlZpZXdDb21wb3NpdGlvblN0cmF0ZWd5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQm9va0NvdmVyCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkFwcERpYWxvZ0ZyYW1lCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkFwcERpYWxvZ1N0eWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkFwcERpYWxvZ1N3aXRjaFJvdwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5Db21wb3NlRGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuTGVnYWRvTWl1aXhBY3Rpb25CdXR0b24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UucmVtZW1iZXJBcHBEaWFsb2dTdHlsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS50b01pdWl4UGFsZXR0ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKCmNsYXNzIENvdmVyUnVsZUNvbmZpZ0RpYWxvZyA6IENvbXBvc2VEaWFsb2dGcmFnbWVudCgpIHsKCiAgICBvdmVycmlkZSB2YWwgZGlhbG9nV2lkdGg6IEludCA9IFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5UCgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlVmlldygKICAgICAgICBpbmZsYXRlcjogTGF5b3V0SW5mbGF0ZXIsCiAgICAgICAgY29udGFpbmVyOiBWaWV3R3JvdXA/LAogICAgICAgIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPwogICAgKTogVmlldyB7CiAgICAgICAgcmV0dXJuIENvbXBvc2VWaWV3KHJlcXVpcmVDb250ZXh0KCkpLmFwcGx5IHsKICAgICAgICAgICAgc2V0Vmlld0NvbXBvc2l0aW9uU3RyYXRlZ3koVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kuRGlzcG9zZU9uVmlld1RyZWVMaWZlY3ljbGVEZXN0cm95ZWQpCiAgICAgICAgICAgIHNldENvbnRlbnQgewogICAgICAgICAgICAgICAgdmFsIHN0eWxlID0gcmVtZW1iZXJBcHBEaWFsb2dTdHlsZSgpCiAgICAgICAgICAgICAgICBDb21wb3NpdGlvbkxvY2FsUHJvdmlkZXIoCiAgICAgICAgICAgICAgICAgICAgTG9jYWxUZXh0U3R5bGUgcHJvdmlkZXMgTG9jYWxUZXh0U3R5bGUuY3VycmVudC5jb3B5KGZvbnRGYW1pbHkgPSBzdHlsZS5ib2R5Rm9udEZhbWlseSkKICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgIENvdmVyUnVsZUNvbmZpZ0NvbnRlbnQoc3R5bGUgPSBzdHlsZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBAQ29tcG9zYWJsZQogICAgcHJpdmF0ZSBmdW4gQ292ZXJSdWxlQ29uZmlnQ29udGVudChzdHlsZTogQXBwRGlhbG9nU3R5bGUpIHsKICAgICAgICB2YWwgaW5pdGlhbFJ1bGUgPSByZW1lbWJlciB7IEJvb2tDb3Zlci5nZXRDb3ZlclJ1bGUoKSB9CiAgICAgICAgdmFyIGVuYWJsZSBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoaW5pdGlhbFJ1bGUuZW5hYmxlKSB9CiAgICAgICAgdmFyIHNlYXJjaFVybCBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoaW5pdGlhbFJ1bGUuc2VhcmNoVXJsKSB9CiAgICAgICAgdmFyIGNvdmVyUnVsZSBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoaW5pdGlhbFJ1bGUuY292ZXJSdWxlKSB9CiAgICAgICAgdmFsIHBhbGV0dGUgPSBzdHlsZS50b01pdWl4UGFsZXR0ZSgpCgogICAgICAgIEFwcERpYWxvZ0ZyYW1lKAogICAgICAgICAgICB0aXRsZSA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNvdmVyX2NvbmZpZyksCiAgICAgICAgICAgIGNvbnRlbnQgPSB7CiAgICAgICAgICAgICAgICBDb2x1bW4oCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCkKICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgIEFwcERpYWxvZ1N3aXRjaFJvdygKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmVuYWJsZSksCiAgICAgICAgICAgICAgICAgICAgICAgIGNoZWNrZWQgPSBlbmFibGUsCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsgZW5hYmxlID0gaXQgfQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICBDb3ZlclJ1bGVUZXh0RmllbGQoCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlID0gc2VhcmNoVXJsLAogICAgICAgICAgICAgICAgICAgICAgICBvblZhbHVlQ2hhbmdlID0geyBzZWFyY2hVcmwgPSBpdCB9LAogICAgICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnJfc2VhcmNoX3VybCksCiAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gc3R5bGUKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgQ292ZXJSdWxlVGV4dEZpZWxkKAogICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IGNvdmVyUnVsZSwKICAgICAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgY292ZXJSdWxlID0gaXQgfSwKICAgICAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5ydWxlX2NvdmVyX3VybCksCiAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlID0gc3R5bGUKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGFjdGlvbnMgPSB7CiAgICAgICAgICAgICAgICBMZWdhZG9NaXVpeEFjdGlvbkJ1dHRvbigKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYnRuX2RlZmF1bHRfcyksCiAgICAgICAgICAgICAgICAgICAgcGFsZXR0ZSA9IHBhbGV0dGUsCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgQm9va0NvdmVyLmRlbENvdmVyUnVsZSgpCiAgICAgICAgICAgICAgICAgICAgICAgIGRpc21pc3NBbGxvd2luZ1N0YXRlTG9zcygpCiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICBjb3JuZXJSYWRpdXMgPSBzdHlsZS5hY3Rpb25SYWRpdXMKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoKDguZHApKQogICAgICAgICAgICAgICAgTGVnYWRvTWl1aXhBY3Rpb25CdXR0b24oCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmNhbmNlbCksCiAgICAgICAgICAgICAgICAgICAgcGFsZXR0ZSA9IHBhbGV0dGUsCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgZGlzbWlzc0FsbG93aW5nU3RhdGVMb3NzKCkgfSwKICAgICAgICAgICAgICAgICAgICBjb3JuZXJSYWRpdXMgPSBzdHlsZS5hY3Rpb25SYWRpdXMKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoKDguZHApKQogICAgICAgICAgICAgICAgTGVnYWRvTWl1aXhBY3Rpb25CdXR0b24oCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm9rKSwKICAgICAgICAgICAgICAgICAgICBwYWxldHRlID0gcGFsZXR0ZSwKICAgICAgICAgICAgICAgICAgICBwcmltYXJ5ID0gdHJ1ZSwKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICBzYXZlQ292ZXJSdWxlKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZW5hYmxlID0gZW5hYmxlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VhcmNoVXJsID0gc2VhcmNoVXJsLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY292ZXJSdWxlID0gY292ZXJSdWxlCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IHN0eWxlLmFjdGlvblJhZGl1cwogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgfQoKICAgIEBDb21wb3NhYmxlCiAgICBwcml2YXRlIGZ1biBDb3ZlclJ1bGVUZXh0RmllbGQoCiAgICAgICAgdmFsdWU6IFN0cmluZywKICAgICAgICBvblZhbHVlQ2hhbmdlOiAoU3RyaW5nKSAtPiBVbml0LAogICAgICAgIGxhYmVsOiBTdHJpbmcsCiAgICAgICAgc3R5bGU6IEFwcERpYWxvZ1N0eWxlCiAgICApIHsKICAgICAgICBPdXRsaW5lZFRleHRGaWVsZCgKICAgICAgICAgICAgdmFsdWUgPSB2YWx1ZSwKICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IG9uVmFsdWVDaGFuZ2UsCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgICAgIHNpbmdsZUxpbmUgPSBmYWxzZSwKICAgICAgICAgICAgbGFiZWwgPSB7IFRleHQobGFiZWwpIH0sCiAgICAgICAgICAgIHNoYXBlID0gYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZShzdHlsZS5hY3Rpb25SYWRpdXMpLAogICAgICAgICAgICBjb2xvcnMgPSBPdXRsaW5lZFRleHRGaWVsZERlZmF1bHRzLmNvbG9ycygKICAgICAgICAgICAgICAgIGZvY3VzZWRUZXh0Q29sb3IgPSBzdHlsZS5wcmltYXJ5VGV4dCwKICAgICAgICAgICAgICAgIHVuZm9jdXNlZFRleHRDb2xvciA9IHN0eWxlLnByaW1hcnlUZXh0LAogICAgICAgICAgICAgICAgZm9jdXNlZENvbnRhaW5lckNvbG9yID0gc3R5bGUuZmllbGRTdXJmYWNlLAogICAgICAgICAgICAgICAgdW5mb2N1c2VkQ29udGFpbmVyQ29sb3IgPSBzdHlsZS5maWVsZFN1cmZhY2UsCiAgICAgICAgICAgICAgICBjdXJzb3JDb2xvciA9IHN0eWxlLmFjY2VudCwKICAgICAgICAgICAgICAgIGZvY3VzZWRCb3JkZXJDb2xvciA9IENvbG9yLlRyYW5zcGFyZW50LAogICAgICAgICAgICAgICAgdW5mb2N1c2VkQm9yZGVyQ29sb3IgPSBDb2xvci5UcmFuc3BhcmVudCwKICAgICAgICAgICAgICAgIGZvY3VzZWRMYWJlbENvbG9yID0gc3R5bGUuYWNjZW50LAogICAgICAgICAgICAgICAgdW5mb2N1c2VkTGFiZWxDb2xvciA9IHN0eWxlLnNlY29uZGFyeVRleHQKICAgICAgICAgICAgKSwKICAgICAgICAgICAgdGV4dFN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlNZWRpdW0uY29weSgKICAgICAgICAgICAgICAgIGNvbG9yID0gc3R5bGUucHJpbWFyeVRleHQsCiAgICAgICAgICAgICAgICBmb250RmFtaWx5ID0gc3R5bGUuYm9keUZvbnRGYW1pbHkKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzYXZlQ292ZXJSdWxlKAogICAgICAgIGVuYWJsZTogQm9vbGVhbiwKICAgICAgICBzZWFyY2hVcmw6IFN0cmluZywKICAgICAgICBjb3ZlclJ1bGU6IFN0cmluZwogICAgKSB7CiAgICAgICAgaWYgKHNlYXJjaFVybC5pc0JsYW5rKCkgfHwgY292ZXJSdWxlLmlzQmxhbmsoKSkgewogICAgICAgICAgICB0b2FzdE9uVWkoIuaQnOe0onVybOWSjGNvdmVy6KeE5YiZ5LiN6IO95Li656m6IikKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIEJvb2tDb3Zlci5Db3ZlclJ1bGUoZW5hYmxlLCBzZWFyY2hVcmwsIGNvdmVyUnVsZSkubGV0IHsgY29uZmlnIC0+CiAgICAgICAgICAgIEJvb2tDb3Zlci5zYXZlQ292ZXJSdWxlKGNvbmZpZykKICAgICAgICB9CiAgICAgICAgZGlzbWlzc0FsbG93aW5nU3RhdGVMb3NzKCkKICAgIH0KfQo=
+package io.legado.app.ui.config
+
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.LocalTextStyle
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import io.legado.app.R
+import io.legado.app.model.BookCover
+import io.legado.app.ui.widget.compose.AppDialogFrame
+import io.legado.app.ui.widget.compose.AppDialogStyle
+import io.legado.app.ui.widget.compose.AppDialogSwitchRow
+import io.legado.app.ui.widget.compose.ComposeDialogFragment
+import io.legado.app.ui.widget.compose.LegadoMiuixActionButton
+import io.legado.app.ui.widget.compose.rememberAppDialogStyle
+import io.legado.app.ui.widget.compose.toMiuixPalette
+import io.legado.app.utils.toastOnUi
+
+class CoverRuleConfigDialog : ComposeDialogFragment() {
+
+    override val dialogWidth: Int = ViewGroup.LayoutParams.MATCH_PARENT
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View {
+        return ComposeView(requireContext()).apply {
+            setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+            setContent {
+                val style = rememberAppDialogStyle()
+                CompositionLocalProvider(
+                    LocalTextStyle provides LocalTextStyle.current.copy(fontFamily = style.bodyFontFamily)
+                ) {
+                    CoverRuleConfigContent(style = style)
+                }
+            }
+        }
+    }
+
+    @Composable
+    private fun CoverRuleConfigContent(style: AppDialogStyle) {
+        val initialRule = remember { BookCover.getCoverRule() }
+        var enable by rememberSaveable { mutableStateOf(initialRule.enable) }
+        var searchUrl by rememberSaveable { mutableStateOf(initialRule.searchUrl) }
+        var coverRule by rememberSaveable { mutableStateOf(initialRule.coverRule) }
+        val palette = style.toMiuixPalette()
+
+        AppDialogFrame(
+            title = stringResource(R.string.cover_config),
+            content = {
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    AppDialogSwitchRow(
+                        text = stringResource(R.string.enable),
+                        checked = enable,
+                        onCheckedChange = { enable = it }
+                    )
+                    CoverRuleTextField(
+                        value = searchUrl,
+                        onValueChange = { searchUrl = it },
+                        label = stringResource(R.string.r_search_url),
+                        style = style
+                    )
+                    CoverRuleTextField(
+                        value = coverRule,
+                        onValueChange = { coverRule = it },
+                        label = stringResource(R.string.rule_cover_url),
+                        style = style
+                    )
+                }
+            },
+            actions = {
+                LegadoMiuixActionButton(
+                    text = stringResource(R.string.btn_default_s),
+                    palette = palette,
+                    onClick = {
+                        BookCover.delCoverRule()
+                        dismissAllowingStateLoss()
+                    },
+                    cornerRadius = style.actionRadius
+                )
+                Spacer(modifier = Modifier.width(8.dp))
+                LegadoMiuixActionButton(
+                    text = stringResource(R.string.cancel),
+                    palette = palette,
+                    onClick = { dismissAllowingStateLoss() },
+                    cornerRadius = style.actionRadius
+                )
+                Spacer(modifier = Modifier.width(8.dp))
+                LegadoMiuixActionButton(
+                    text = stringResource(R.string.ok),
+                    palette = palette,
+                    primary = true,
+                    onClick = {
+                        saveCoverRule(
+                            enable = enable,
+                            searchUrl = searchUrl,
+                            coverRule = coverRule
+                        )
+                    },
+                    cornerRadius = style.actionRadius
+                )
+            }
+        )
+    }
+
+    @Composable
+    private fun CoverRuleTextField(
+        value: String,
+        onValueChange: (String) -> Unit,
+        label: String,
+        style: AppDialogStyle
+    ) {
+        OutlinedTextField(
+            value = value,
+            onValueChange = onValueChange,
+            modifier = Modifier.fillMaxWidth(),
+            singleLine = false,
+            label = { Text(label) },
+            shape = androidx.compose.foundation.shape.RoundedCornerShape(style.actionRadius),
+            colors = OutlinedTextFieldDefaults.colors(
+                focusedTextColor = style.primaryText,
+                unfocusedTextColor = style.primaryText,
+                focusedContainerColor = style.fieldSurface,
+                unfocusedContainerColor = style.fieldSurface,
+                cursorColor = style.accent,
+                focusedBorderColor = Color.Transparent,
+                unfocusedBorderColor = Color.Transparent,
+                focusedLabelColor = style.accent,
+                unfocusedLabelColor = style.secondaryText
+            ),
+            textStyle = MaterialTheme.typography.bodyMedium.copy(
+                color = style.primaryText,
+                fontFamily = style.bodyFontFamily
+            )
+        )
+    }
+
+    private fun saveCoverRule(
+        enable: Boolean,
+        searchUrl: String,
+        coverRule: String
+    ) {
+        if (searchUrl.isBlank() || coverRule.isBlank()) {
+            toastOnUi("搜索url和cover规则不能为空")
+            return
+        }
+        BookCover.CoverRule(enable, searchUrl, coverRule).let { config ->
+            BookCover.saveCoverRule(config)
+        }
+        dismissAllowingStateLoss()
+    }
+}

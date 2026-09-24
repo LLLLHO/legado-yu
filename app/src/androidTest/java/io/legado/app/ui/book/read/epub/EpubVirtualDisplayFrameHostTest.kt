@@ -1,1 +1,71 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWR4LnRlc3QuZXh0Lmp1bml0LnJ1bm5lcnMuQW5kcm9pZEpVbml0NAppbXBvcnQgYW5kcm9pZHgudGVzdC5wbGF0Zm9ybS5hcHAuSW5zdHJ1bWVudGF0aW9uUmVnaXN0cnkKaW1wb3J0IG9yZy5qdW5pdC5BZnRlcgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0Tm90TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgb3JnLmp1bml0LnJ1bm5lci5SdW5XaXRoCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5Db3VudERvd25MYXRjaAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGltZVVuaXQKCkBSdW5XaXRoKEFuZHJvaWRKVW5pdDQ6OmNsYXNzKQpjbGFzcyBFcHViVmlydHVhbERpc3BsYXlGcmFtZUhvc3RUZXN0IHsKCiAgICBwcml2YXRlIHZhciBob3N0OiBFcHViVmlydHVhbERpc3BsYXlGcmFtZUhvc3Q/ID0gbnVsbAoKICAgIEBBZnRlcgogICAgZnVuIHRlYXJEb3duKCkgewogICAgICAgIHZhbCBhY3RpdmVIb3N0ID0gaG9zdCA/OiByZXR1cm4KICAgICAgICBJbnN0cnVtZW50YXRpb25SZWdpc3RyeS5nZXRJbnN0cnVtZW50YXRpb24oKS5ydW5Pbk1haW5TeW5jIHsKICAgICAgICAgICAgYWN0aXZlSG9zdC5jbG9zZSgpCiAgICAgICAgfQogICAgICAgIGhvc3QgPSBudWxsCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBjYXB0dXJlc1BpeGVsc0Zyb21Jc29sYXRlZEhhcmR3YXJlRGlzcGxheSgpIHsKICAgICAgICB2YWwgaW5zdHJ1bWVudGF0aW9uID0gSW5zdHJ1bWVudGF0aW9uUmVnaXN0cnkuZ2V0SW5zdHJ1bWVudGF0aW9uKCkKICAgICAgICB2YWwgY29udGV4dCA9IGluc3RydW1lbnRhdGlvbi50YXJnZXRDb250ZXh0CiAgICAgICAgdmFsIGxhdGNoID0gQ291bnREb3duTGF0Y2goMSkKICAgICAgICB2YXIgcmVzdWx0OiBSZXN1bHQ8YW5kcm9pZC5ncmFwaGljcy5CaXRtYXA+PyA9IG51bGwKICAgICAgICBpbnN0cnVtZW50YXRpb24ucnVuT25NYWluU3luYyB7CiAgICAgICAgICAgIHZhbCBmcmFtZUhvc3QgPSBFcHViVmlydHVhbERpc3BsYXlGcmFtZUhvc3QoCiAgICAgICAgICAgICAgICBjb250ZXh0ID0gY29udGV4dCwKICAgICAgICAgICAgICAgIHdpZHRoID0gRlJBTUVfV0lEVEgsCiAgICAgICAgICAgICAgICBoZWlnaHQgPSBGUkFNRV9IRUlHSFQsCiAgICAgICAgICAgICAgICBkZW5zaXR5RHBpID0gY29udGV4dC5yZXNvdXJjZXMuZGlzcGxheU1ldHJpY3MuZGVuc2l0eURwaQogICAgICAgICAgICApCiAgICAgICAgICAgIGhvc3QgPSBmcmFtZUhvc3QKICAgICAgICAgICAgZnJhbWVIb3N0LnNldENvbnRlbnQoCiAgICAgICAgICAgICAgICBWaWV3KGZyYW1lSG9zdC5yZW5kZXJDb250ZXh0KS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgc2V0QmFja2dyb3VuZENvbG9yKEVYUEVDVEVEX0NPTE9SKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApCiAgICAgICAgICAgIGZyYW1lSG9zdC5jYXB0dXJlIHsgY2FwdHVyZWQgLT4KICAgICAgICAgICAgICAgIHJlc3VsdCA9IGNhcHR1cmVkCiAgICAgICAgICAgICAgICBsYXRjaC5jb3VudERvd24oKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBhc3NlcnRUcnVlKCJ2aXJ0dWFsIGZyYW1lIGNhcHR1cmUgdGltZWQgb3V0IiwgbGF0Y2guYXdhaXQoNSwgVGltZVVuaXQuU0VDT05EUykpCiAgICAgICAgdmFsIGJpdG1hcCA9IGFzc2VydE5vdE51bGwocmVzdWx0KS5sZXQgeyBjaGVja05vdE51bGwocmVzdWx0KS5nZXRPclRocm93KCkgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGFzc2VydEVxdWFscyhGUkFNRV9XSURUSCwgYml0bWFwLndpZHRoKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoRlJBTUVfSEVJR0hULCBiaXRtYXAuaGVpZ2h0KQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoRVhQRUNURURfQ09MT1IsIGJpdG1hcC5nZXRQaXhlbChGUkFNRV9XSURUSCAvIDIsIEZSQU1FX0hFSUdIVCAvIDIpKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIGJpdG1hcC5yZWN5Y2xlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgRlJBTUVfV0lEVEggPSAzMjAKICAgICAgICBjb25zdCB2YWwgRlJBTUVfSEVJR0hUID0gNDgwCiAgICAgICAgdmFsIEVYUEVDVEVEX0NPTE9SOiBJbnQgPSBDb2xvci5yZ2IoMzcsIDkxLCAxNDMpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import android.graphics.Color
+import android.view.View
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import org.junit.runner.RunWith
+import java.util.concurrent.CountDownLatch
+import java.util.concurrent.TimeUnit
+
+@RunWith(AndroidJUnit4::class)
+class EpubVirtualDisplayFrameHostTest {
+
+    private var host: EpubVirtualDisplayFrameHost? = null
+
+    @After
+    fun tearDown() {
+        val activeHost = host ?: return
+        InstrumentationRegistry.getInstrumentation().runOnMainSync {
+            activeHost.close()
+        }
+        host = null
+    }
+
+    @Test
+    fun capturesPixelsFromIsolatedHardwareDisplay() {
+        val instrumentation = InstrumentationRegistry.getInstrumentation()
+        val context = instrumentation.targetContext
+        val latch = CountDownLatch(1)
+        var result: Result<android.graphics.Bitmap>? = null
+        instrumentation.runOnMainSync {
+            val frameHost = EpubVirtualDisplayFrameHost(
+                context = context,
+                width = FRAME_WIDTH,
+                height = FRAME_HEIGHT,
+                densityDpi = context.resources.displayMetrics.densityDpi
+            )
+            host = frameHost
+            frameHost.setContent(
+                View(frameHost.renderContext).apply {
+                    setBackgroundColor(EXPECTED_COLOR)
+                }
+            )
+            frameHost.capture { captured ->
+                result = captured
+                latch.countDown()
+            }
+        }
+
+        assertTrue("virtual frame capture timed out", latch.await(5, TimeUnit.SECONDS))
+        val bitmap = assertNotNull(result).let { checkNotNull(result).getOrThrow() }
+        try {
+            assertEquals(FRAME_WIDTH, bitmap.width)
+            assertEquals(FRAME_HEIGHT, bitmap.height)
+            assertEquals(EXPECTED_COLOR, bitmap.getPixel(FRAME_WIDTH / 2, FRAME_HEIGHT / 2))
+        } finally {
+            bitmap.recycle()
+        }
+    }
+
+    private companion object {
+        const val FRAME_WIDTH = 320
+        const val FRAME_HEIGHT = 480
+        val EXPECTED_COLOR: Int = Color.rgb(37, 91, 143)
+    }
+}

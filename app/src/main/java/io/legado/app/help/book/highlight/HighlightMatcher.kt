@@ -1,1 +1,285 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCmltcG9ydCBvcmcuamNvZGluZ3Muc3BlY2lmaWMuVVRGOEVuY29kaW5nCmltcG9ydCBvcmcuam9uaS5NYXRjaGVyCmltcG9ydCBvcmcuam9uaS5PcHRpb24KaW1wb3J0IG9yZy5qb25pLlJlZ2V4CmltcG9ydCBvcmcuam9uaS5TeW50YXgKaW1wb3J0IG9yZy5qb25pLldhcm5DYWxsYmFjawppbXBvcnQgb3JnLmpvbmkuY29uc3RhbnRzLlN5bnRheFByb3BlcnRpZXMKaW1wb3J0IG9yZy5qb25pLmV4Y2VwdGlvbi5TeW50YXhFeGNlcHRpb24KCi8qKiBNYXRjaGluZyBuZXZlciBjaGFuZ2VzIHRleHQgb2Zmc2V0czsgb3ZlcmxhcHBpbmcgcnVsZXMgcmV0YWluIHRoZWlyIGxpc3Qgb3JkZXIuICovCmNsYXNzIEhpZ2hsaWdodE1hdGNoZXIocnVsZXM6IExpc3Q8SGlnaGxpZ2h0UnVsZT4pIHsKICAgIGRhdGEgY2xhc3MgTWF0Y2godmFsIHN0YXJ0OiBJbnQsIHZhbCBlbmQ6IEludCwgdmFsIHJ1bGU6IEhpZ2hsaWdodFJ1bGUpCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgTG9va2JlaGluZCh2YWwgcGF0dGVybjogUmVnZXgsIHZhbCBuZWdhdGl2ZTogQm9vbGVhbikKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBDb21waWxlZCh2YWwgcGF0dGVybjogUmVnZXgsIHZhbCBsb29rYmVoaW5kczogTGlzdDxMb29rYmVoaW5kPiA9IGVtcHR5TGlzdCgpKQogICAgcHJpdmF0ZSB2YWwgY29tcGlsZWQgPSBydWxlcy5maWx0ZXIgeyBpdC5lbmFibGVkIH0ubWFwTm90TnVsbCB7IHJ1bGUgLT4KICAgICAgICBydW5DYXRjaGluZyB7IHJ1bGUgdG8gY29tcGlsZShydWxlKSB9LmdldE9yTnVsbCgpCiAgICB9CgogICAgZnVuIG1hdGNoZXModGV4dDogU3RyaW5nLCB0aXRsZTogQm9vbGVhbiA9IGZhbHNlKTogTGlzdDxNYXRjaD4gewogICAgICAgIGlmICh0ZXh0LmlzRW1wdHkoKSB8fCBjb21waWxlZC5pc0VtcHR5KCkpIHJldHVybiBlbXB0eUxpc3QoKQogICAgICAgIHZhbCByZXN1bHQgPSBBcnJheUxpc3Q8TWF0Y2g+KCkKICAgICAgICB2YWwgZGVhZGxpbmUgPSBTeXN0ZW0ubmFub1RpbWUoKSArIDQwXzAwMF8wMDBMCiAgICAgICAgdmFsIGlucHV0IGJ5IGxhenkoTGF6eVRocmVhZFNhZmV0eU1vZGUuTk9ORSkgeyB0ZXh0LnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KSB9CiAgICAgICAgZm9yICgocnVsZSwgcGF0dGVybikgaW4gY29tcGlsZWQpIHsKICAgICAgICAgICAgaWYgKFN5c3RlbS5uYW5vVGltZSgpID49IGRlYWRsaW5lIHx8IHJlc3VsdC5zaXplID49IDQwOTYpIGJyZWFrCiAgICAgICAgICAgIGlmIChydWxlLnRpdGxlT25seSAmJiAhdGl0bGUpIGNvbnRpbnVlCiAgICAgICAgICAgIGlmIChydWxlLmtleXdvcmQuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBpZiAocnVsZS50aXRsZU9ubHkgJiYgdGl0bGUpIHJlc3VsdC5hZGQoTWF0Y2goMCwgdGV4dC5sZW5ndGgsIHJ1bGUpKQogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQogICAgICAgICAgICAvLyBBbmRyb2lkJ3MgamF2YS51dGlsLnJlZ2V4IGNvbnZlcnRzIENoYXJTZXF1ZW5jZSB0byBTdHJpbmcgYmVmb3JlIG5hdGl2ZSBtYXRjaGluZywKICAgICAgICAgICAgLy8gc28gYSBjaGFyQXQvcmVhZCBidWRnZXQgY2Fubm90IGludGVycnVwdCBpdHMgYmFja3RyYWNraW5nLiBKb25pIGNoZWNrcyBpdHMgb3duCiAgICAgICAgICAgIC8vIGV4ZWN1dGlvbiBkZWFkbGluZSBhbmQgcmV0dXJucyB3aXRob3V0IGxlYXZpbmcgYSBydW5hd2F5IHdvcmtlciBiZWhpbmQuCiAgICAgICAgICAgIHZhbCBieXRlcyA9IGlucHV0CiAgICAgICAgICAgIHZhbCBtYXRjaGVyID0gcGF0dGVybi5wYXR0ZXJuLm1hdGNoZXIoYnl0ZXMpCiAgICAgICAgICAgIHZhbCBsb29rYmVoaW5kcyA9IHBhdHRlcm4ubG9va2JlaGluZHMubWFwIHsgaXQucGF0dGVybi5tYXRjaGVyKGJ5dGVzKSB0byBpdC5uZWdhdGl2ZSB9CiAgICAgICAgICAgIHZhbCBvZmZzZXRzID0gVXRmMTZPZmZzZXRzKGJ5dGVzKQogICAgICAgICAgICB2YXIgY3Vyc29yID0gMAogICAgICAgICAgICB2YXIgcHJldmlvdXNFbmQgPSAwCiAgICAgICAgICAgIHNlYXJjaEAgd2hpbGUgKHJlc3VsdC5zaXplIDwgNDA5NikgewogICAgICAgICAgICAgICAgaWYgKGJvdW5kZWRTZWFyY2gobWF0Y2hlciwgYnl0ZXMsIHByZXZpb3VzRW5kLCBjdXJzb3IsIGJ5dGVzLnNpemUsIGRlYWRsaW5lKSA8IDApIGJyZWFrCiAgICAgICAgICAgICAgICB2YWwgYmVnaW4gPSBtYXRjaGVyLmJlZ2luCiAgICAgICAgICAgICAgICB2YWwgZW5kID0gbWF0Y2hlci5lbmQKICAgICAgICAgICAgICAgIGZvciAoKGFzc2VydGlvbiwgbmVnYXRpdmUpIGluIGxvb2tiZWhpbmRzKSB7CiAgICAgICAgICAgICAgICAgICAgLy8gXEcgcGlucyB0aGUgYXNzZXJ0aW9uJ3MgZW5kIHRvIHRoaXMgY2FuZGlkYXRlIHdoaWxlIHJldGFpbmluZyB0aGUKICAgICAgICAgICAgICAgICAgICAvLyBjb21wbGV0ZSBpbnB1dCBmb3IgbG9va2FoZWFkcywgd29yZCBib3VuZGFyaWVzIGFuZCBlbmQgYW5jaG9ycy4KICAgICAgICAgICAgICAgICAgICB2YWwgZm91bmQgPSBib3VuZGVkU2VhcmNoKGFzc2VydGlvbiwgYnl0ZXMsIGJlZ2luLCAwLCBiZWdpbiwgZGVhZGxpbmUpCiAgICAgICAgICAgICAgICAgICAgaWYgKGZvdW5kID09IE1hdGNoZXIuSU5URVJSVVBURUQpIGJyZWFrQHNlYXJjaAogICAgICAgICAgICAgICAgICAgIGlmICgoZm91bmQgPj0gMCkgPT0gbmVnYXRpdmUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGJlZ2luID49IGJ5dGVzLnNpemUpIGJyZWFrQHNlYXJjaAogICAgICAgICAgICAgICAgICAgICAgICBjdXJzb3IgPSBiZWdpbiArIHV0ZjhXaWR0aChieXRlc1tiZWdpbl0pCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlQHNlYXJjaAogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCBzdGFydE9mZnNldCA9IG9mZnNldHMuYXQoYmVnaW4pCiAgICAgICAgICAgICAgICB2YWwgZW5kT2Zmc2V0ID0gb2Zmc2V0cy5hdChlbmQpCiAgICAgICAgICAgICAgICBpZiAoZW5kID4gYmVnaW4gJiYgc3RhcnRPZmZzZXQgPj0gMCAmJiBlbmRPZmZzZXQgPiBzdGFydE9mZnNldCkgewogICAgICAgICAgICAgICAgICAgIHJlc3VsdC5hZGQoTWF0Y2goc3RhcnRPZmZzZXQsIGVuZE9mZnNldCwgcnVsZSkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBwcmV2aW91c0VuZCA9IGVuZAogICAgICAgICAgICAgICAgaWYgKGVuZCA+IGJlZ2luKSBjdXJzb3IgPSBlbmQKICAgICAgICAgICAgICAgIGVsc2UgaWYgKGVuZCA8IGJ5dGVzLnNpemUpIGN1cnNvciA9IGVuZCArIHV0ZjhXaWR0aChieXRlc1tlbmRdKQogICAgICAgICAgICAgICAgZWxzZSBicmVhawogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQKICAgIH0KCiAgICAvKiogRWFjaCBydWxlIHZpc2l0cyBvZmZzZXRzIGluIG9yZGVyOiBubyByZXBlYXRlZCBwcmVmaXggZGVjb2Rpbmcgb3IgbGFyZ2Ugb2Zmc2V0IHRhYmxlLiAqLwogICAgcHJpdmF0ZSBjbGFzcyBVdGYxNk9mZnNldHMocHJpdmF0ZSB2YWwgYnl0ZXM6IEJ5dGVBcnJheSkgewogICAgICAgIHByaXZhdGUgdmFyIGJ5dGVPZmZzZXQgPSAwCiAgICAgICAgcHJpdmF0ZSB2YXIgY2hhck9mZnNldCA9IDAKICAgICAgICBmdW4gYXQocG9zaXRpb246IEludCk6IEludCB7CiAgICAgICAgICAgIGlmIChwb3NpdGlvbiA8IGJ5dGVPZmZzZXQgfHwgcG9zaXRpb24gPiBieXRlcy5zaXplKSByZXR1cm4gLTEKICAgICAgICAgICAgd2hpbGUgKGJ5dGVPZmZzZXQgPCBwb3NpdGlvbikgewogICAgICAgICAgICAgICAgdmFsIHdpZHRoID0gdXRmOFdpZHRoKGJ5dGVzW2J5dGVPZmZzZXRdKQogICAgICAgICAgICAgICAgaWYgKGJ5dGVPZmZzZXQgKyB3aWR0aCA+IHBvc2l0aW9uKSByZXR1cm4gLTEKICAgICAgICAgICAgICAgIGJ5dGVPZmZzZXQgKz0gd2lkdGgKICAgICAgICAgICAgICAgIGNoYXJPZmZzZXQgKz0gaWYgKHdpZHRoID09IDQpIDIgZWxzZSAxCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGNoYXJPZmZzZXQKICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgLyoqIEJvdW5kIHRoZSBzY2FuIHRvbzogbWFueSBzaG9ydCBmYWlsZWQgYXR0ZW1wdHMgbWF5IG5ldmVyIGhpdCBKb25pJ3MgVk0gdGltZXIuICovCiAgICAgICAgcHJpdmF0ZSBmdW4gYm91bmRlZFNlYXJjaCgKICAgICAgICAgICAgbWF0Y2hlcjogTWF0Y2hlciwgYnl0ZXM6IEJ5dGVBcnJheSwgcHJldmlvdXNFbmQ6IEludCwgc3RhcnQ6IEludCwgZW5kOiBJbnQsIGRlYWRsaW5lOiBMb25nCiAgICAgICAgKTogSW50IHsKICAgICAgICAgICAgdmFyIGN1cnNvciA9IHN0YXJ0CiAgICAgICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgICAgICB2YWwgcmVtYWluaW5nID0gZGVhZGxpbmUgLSBTeXN0ZW0ubmFub1RpbWUoKQogICAgICAgICAgICAgICAgaWYgKHJlbWFpbmluZyA8PSAwKSByZXR1cm4gTWF0Y2hlci5JTlRFUlJVUFRFRAogICAgICAgICAgICAgICAgdmFyIGxpbWl0ID0gbWluT2YoZW5kLCBjdXJzb3IgKyAxNikKICAgICAgICAgICAgICAgIHdoaWxlIChsaW1pdCA8IGVuZCAmJiBieXRlc1tsaW1pdF0udG9JbnQoKSBhbmQgMHhjMCA9PSAweDgwKSBsaW1pdC0tCiAgICAgICAgICAgICAgICBtYXRjaGVyLnNldFRpbWVvdXQocmVtYWluaW5nKQogICAgICAgICAgICAgICAgLy8gT25seSBjYW5kaWRhdGUgc3RhcnRpbmcgcG9zaXRpb25zIGFyZSBsaW1pdGVkLiBUaGUgaW5wdXQgaXMgbmV2ZXIgc2xpY2VkLAogICAgICAgICAgICAgICAgLy8gcHJlc2VydmluZyBsb29rYXJvdW5kcyBhbmQgbWF0Y2hlcyB0aGF0IGNvbnRpbnVlIGJleW9uZCB0aGlzIGJhdGNoLgogICAgICAgICAgICAgICAgdmFsIGZvdW5kID0gbWF0Y2hlci5zZWFyY2gocHJldmlvdXNFbmQsIGN1cnNvciwgbGltaXQsIE9wdGlvbi5OT05FKQogICAgICAgICAgICAgICAgaWYgKGZvdW5kID49IDAgfHwgZm91bmQgPT0gTWF0Y2hlci5JTlRFUlJVUFRFRCB8fCBsaW1pdCA+PSBlbmQpIHJldHVybiBmb3VuZAogICAgICAgICAgICAgICAgY3Vyc29yID0gbGltaXQKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgLy8gS2VlcCBKYXZhLXN0eWxlIGdyb3VwcywgbG9va2Fyb3VuZHMsIGJhY2tyZWZlcmVuY2VzIGFuZCBpbmxpbmUgZmxhZ3MsIGluY2x1ZGluZwogICAgICAgIC8vIG1vZGVybiBVbmljb2RlL25ld2xpbmUgZXNjYXBlcyB1c2VkIGluIGltcG9ydGVkIHJ1bGVzLiBVc2UgVVRGLTg6IEpvbmkncyBxdW90ZWQKICAgICAgICAvLyBsaXRlcmFsIHBhcnNlciBpcyBub3Qgc2FmZSB3aXRoIHRoZSBVVEYtMTYgZW5jb2RpbmcuCiAgICAgICAgcHJpdmF0ZSB2YWwgc3ludGF4ID0gU3ludGF4KAogICAgICAgICAgICAiSGlnaGxpZ2h0SmF2YSIsCiAgICAgICAgICAgIFN5bnRheC5KYXZhLm9wIG9yIFN5bnRheFByb3BlcnRpZXMuT1BfRVNDX1hfQlJBQ0VfSEVYOCwKICAgICAgICAgICAgKFN5bnRheC5KYXZhLm9wMiBhbmQgU3ludGF4UHJvcGVydGllcy5PUDJfRVNDX1ZfVlRBQi5pbnYoKSkgb3IKICAgICAgICAgICAgICAgIFN5bnRheFByb3BlcnRpZXMuT1AyX0VTQ19DQVBJVEFMX1JfTElORUJSRUFLIG9yCiAgICAgICAgICAgICAgICBTeW50YXhQcm9wZXJ0aWVzLk9QMl9FU0NfQ0FQSVRBTF9YX0VYVEVOREVEX0dSQVBIRU1FX0NMVVNURVIgb3IKICAgICAgICAgICAgICAgIFN5bnRheFByb3BlcnRpZXMuT1AyX0VTQ19WX1ZFUlRJQ0FMX1dISVRFU1BBQ0Ugb3IKICAgICAgICAgICAgICAgIFN5bnRheFByb3BlcnRpZXMuT1AyX0VTQ19IX0hPUklaT05UQUxfV0hJVEVTUEFDRSwKICAgICAgICAgICAgU3ludGF4LkphdmEub3AzLAogICAgICAgICAgICBTeW50YXguSmF2YS5iZWhhdmlvciwKICAgICAgICAgICAgU3ludGF4LkphdmEub3B0aW9ucywKICAgICAgICAgICAgU3ludGF4LkphdmEubWV0YUNoYXJUYWJsZQogICAgICAgICkKCiAgICAgICAgcHJpdmF0ZSBmdW4gdXRmOFdpZHRoKGJ5dGU6IEJ5dGUpOiBJbnQgPSB3aGVuIChieXRlLnRvSW50KCkgYW5kIDB4ZmYpIHsKICAgICAgICAgICAgaW4gMC4uMHg3ZiAtPiAxCiAgICAgICAgICAgIGluIDB4YzAuLjB4ZGYgLT4gMgogICAgICAgICAgICBpbiAweGUwLi4weGVmIC0+IDMKICAgICAgICAgICAgZWxzZSAtPiA0CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBjb21waWxlKHJ1bGU6IEhpZ2hsaWdodFJ1bGUpOiBDb21waWxlZCB7CiAgICAgICAgICAgIHJlcXVpcmUocnVsZS5rZXl3b3JkLmxlbmd0aCA8PSAxNjM4NCkgeyAi5q2j5YiZ6KGo6L6+5byP6L+H6ZW/IiB9CiAgICAgICAgICAgIHZhbCBleHByZXNzaW9uID0gaWYgKHJ1bGUuaXNSZWdleCkgbm9ybWFsaXplUHJvcGVydGllcyhydWxlLmtleXdvcmQpIGVsc2UgcnVsZS5rZXl3b3JkCiAgICAgICAgICAgIHZhbCBieXRlcyA9IGV4cHJlc3Npb24udG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpCiAgICAgICAgICAgIHZhbCBvcHRpb25zID0gaWYgKHJ1bGUuaXNNdWx0aWxpbmUpIE9wdGlvbi5NVUxUSUxJTkUgb3IgT3B0aW9uLk5FR0FURV9TSU5HTEVMSU5FIGVsc2UgT3B0aW9uLk5PTkUKICAgICAgICAgICAgaWYgKCFydWxlLmlzUmVnZXgpIHJldHVybiBDb21waWxlZChSZWdleChieXRlcywgMCwgYnl0ZXMuc2l6ZSwgb3B0aW9ucywKICAgICAgICAgICAgICAgIFVURjhFbmNvZGluZy5JTlNUQU5DRSwgU3ludGF4LkFTSVMsIFdhcm5DYWxsYmFjay5OT05FKSkKICAgICAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgICAgICBDb21waWxlZChyZWdleChleHByZXNzaW9uLCBvcHRpb25zKSkKICAgICAgICAgICAgfSBjYXRjaCAoZXJyb3I6IFN5bnRheEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgbGVhZGluZ0xvb2tiZWhpbmRzKGV4cHJlc3Npb24sIG9wdGlvbnMpID86IHRocm93IGVycm9yCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIHJlZ2V4KGV4cHJlc3Npb246IFN0cmluZywgb3B0aW9uczogSW50KTogUmVnZXggewogICAgICAgICAgICB2YWwgYnl0ZXMgPSBleHByZXNzaW9uLnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KQogICAgICAgICAgICByZXR1cm4gUmVnZXgoYnl0ZXMsIDAsIGJ5dGVzLnNpemUsIG9wdGlvbnMsIFVURjhFbmNvZGluZy5JTlNUQU5DRSwgc3ludGF4LCBXYXJuQ2FsbGJhY2suTk9ORSkKICAgICAgICB9CgogICAgICAgIC8qKiBSZWVkZW4gdXNlcyBsZWFkaW5nLCB2YXJpYWJsZS1sZW5ndGggbG9va2JlaGluZHMgZm9yIGNoYXB0ZXIgaW5pdGlhbHMuICovCiAgICAgICAgcHJpdmF0ZSBmdW4gbGVhZGluZ0xvb2tiZWhpbmRzKGV4cHJlc3Npb246IFN0cmluZywgb3B0aW9uczogSW50KTogQ29tcGlsZWQ/IHsKICAgICAgICAgICAgLy8gQW4gYXNzZXJ0aW9uIGJlZm9yZSBhIHRvcC1sZXZlbCBhbHRlcm5hdGl2ZSBtdXN0IG5vdCBjb25zdHJhaW4gdGhlIG90aGVyIGJyYW5jaC4KICAgICAgICAgICAgdmFyIHNjYW4gPSAwCiAgICAgICAgICAgIHdoaWxlIChzY2FuIDwgZXhwcmVzc2lvbi5sZW5ndGgpIHsKICAgICAgICAgICAgICAgIHdoZW4gKGV4cHJlc3Npb25bc2Nhbl0pIHsKICAgICAgICAgICAgICAgICAgICAnXFwnIC0+IHNjYW4gKz0gMgogICAgICAgICAgICAgICAgICAgICdbJyAtPiBzY2FuID0gY2xhc3NFbmQoZXhwcmVzc2lvbiwgc2NhbikgPzogcmV0dXJuIG51bGwKICAgICAgICAgICAgICAgICAgICAnKCcgLT4gc2NhbiA9IGdyb3VwRW5kKGV4cHJlc3Npb24sIHNjYW4pID86IHJldHVybiBudWxsCiAgICAgICAgICAgICAgICAgICAgJ3wnIC0+IHJldHVybiBudWxsCiAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiBzY2FuKysKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwga2VwdCA9IFN0cmluZ0J1aWxkZXIoKQogICAgICAgICAgICB2YWwgYXNzZXJ0aW9ucyA9IGFycmF5TGlzdE9mPExvb2tiZWhpbmQ+KCkKICAgICAgICAgICAgdmFyIGZsYWdzID0gIiIKICAgICAgICAgICAgdmFyIGluZGV4ID0gMAogICAgICAgICAgICB3aGlsZSAoaW5kZXggPCBleHByZXNzaW9uLmxlbmd0aCkgewogICAgICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICAgICAgZXhwcmVzc2lvbltpbmRleF0gaW4gIl4kIiAtPiBrZXB0LmFwcGVuZChleHByZXNzaW9uW2luZGV4KytdKQogICAgICAgICAgICAgICAgICAgIGV4cHJlc3Npb25baW5kZXhdID09ICdcXCcgJiYgZXhwcmVzc2lvbi5nZXRPck51bGwoaW5kZXggKyAxKSBpbiBsaXN0T2YoJ0EnLCAnYicsICdCJywgJ0cnKSAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIGtlcHQuYXBwZW5kKGV4cHJlc3Npb24sIGluZGV4LCBpbmRleCArIDIpCiAgICAgICAgICAgICAgICAgICAgICAgIGluZGV4ICs9IDIKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgZXhwcmVzc2lvbi5zdGFydHNXaXRoKCIoPyIsIGluZGV4KSAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBlbmQgPSBncm91cEVuZChleHByZXNzaW9uLCBpbmRleCkgPzogcmV0dXJuIG51bGwKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGdyb3VwID0gZXhwcmVzc2lvbi5zdWJzdHJpbmcoaW5kZXgsIGVuZCkKICAgICAgICAgICAgICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBncm91cC5zdGFydHNXaXRoKCIoPzw9IikgfHwgZ3JvdXAuc3RhcnRzV2l0aCgiKD88ISIpIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAocnVuQ2F0Y2hpbmcgeyByZWdleChmbGFncyArIGdyb3VwLCBvcHRpb25zKSB9LmlzU3VjY2VzcykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXB0LmFwcGVuZChncm91cCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgYm9keSA9IGdyb3VwLnN1YnN0cmluZyg0LCBncm91cC5sYXN0SW5kZXgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIENhcHR1cmVzL2JhY2tyZWZlcmVuY2VzIGNhbm5vdCBiZSBtb3ZlZCB0byBhIHNlcGFyYXRlIGFzc2VydGlvbgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBtYXRjaGVyOyBsZWF2ZSB0aG9zZSB1bnN1cHBvcnRlZCBpbnN0ZWFkIG9mIGNoYW5naW5nIHRoZWlyIG1lYW5pbmcuCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChib2R5LmNvbnRhaW5zKCJcXEciKSB8fCBib2R5LmNvbnRhaW5zKCJcXGsiKSB8fAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKDEuLjkpLmFueSB7IGJvZHkuY29udGFpbnMoIlxcJGl0IikgfSkgcmV0dXJuIG51bGwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGFzc2VydGlvbiA9IHJlZ2V4KGZsYWdzICsgIig/OiRib2R5KVxcRyIsIG9wdGlvbnMpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChhc3NlcnRpb24ubnVtYmVyT2ZDYXB0dXJlcygpICE9IDApIHJldHVybiBudWxsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFzc2VydGlvbnMuYWRkKExvb2tiZWhpbmQoYXNzZXJ0aW9uLCBncm91cC5zdGFydHNXaXRoKCIoPzwhIikpKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGdyb3VwLnN0YXJ0c1dpdGgoIig/PSIpIHx8IGdyb3VwLnN0YXJ0c1dpdGgoIig/ISIpIC0+IGtlcHQuYXBwZW5kKGdyb3VwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZ3JvdXAuc3Vic3RyaW5nKDIsIGdyb3VwLmxhc3RJbmRleCkuYWxsIHsgaXQgaW4gImltc3hkdVUtIiB9IC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmbGFncyArPSBncm91cAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtlcHQuYXBwZW5kKGdyb3VwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiBicmVhawogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGluZGV4ID0gZW5kCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gYnJlYWsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoYXNzZXJ0aW9ucy5pc0VtcHR5KCkpIHJldHVybiBudWxsCiAgICAgICAgICAgIGtlcHQuYXBwZW5kKGV4cHJlc3Npb24sIGluZGV4LCBleHByZXNzaW9uLmxlbmd0aCkKICAgICAgICAgICAgcmV0dXJuIENvbXBpbGVkKHJlZ2V4KGtlcHQudG9TdHJpbmcoKSwgb3B0aW9ucyksIGFzc2VydGlvbnMpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBjbGFzc0VuZChleHByZXNzaW9uOiBTdHJpbmcsIHN0YXJ0OiBJbnQpOiBJbnQ/IHsKICAgICAgICAgICAgdmFyIGluZGV4ID0gc3RhcnQgKyAxCiAgICAgICAgICAgIGlmIChleHByZXNzaW9uLmdldE9yTnVsbChpbmRleCkgPT0gJ14nKSBpbmRleCsrCiAgICAgICAgICAgIGlmIChleHByZXNzaW9uLmdldE9yTnVsbChpbmRleCkgPT0gJ10nKSBpbmRleCsrCiAgICAgICAgICAgIHdoaWxlIChpbmRleCA8IGV4cHJlc3Npb24ubGVuZ3RoKSB7CiAgICAgICAgICAgICAgICB3aGVuIChleHByZXNzaW9uW2luZGV4KytdKSB7CiAgICAgICAgICAgICAgICAgICAgJ1xcJyAtPiBpbmRleCsrCiAgICAgICAgICAgICAgICAgICAgJ10nIC0+IHJldHVybiBpbmRleAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBncm91cEVuZChleHByZXNzaW9uOiBTdHJpbmcsIHN0YXJ0OiBJbnQpOiBJbnQ/IHsKICAgICAgICAgICAgdmFyIGRlcHRoID0gMQogICAgICAgICAgICB2YXIgaW5kZXggPSBzdGFydCArIDEKICAgICAgICAgICAgdmFyIHF1b3RlZCA9IGZhbHNlCiAgICAgICAgICAgIHdoaWxlIChpbmRleCA8IGV4cHJlc3Npb24ubGVuZ3RoKSB7CiAgICAgICAgICAgICAgICBpZiAocXVvdGVkKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGV4cHJlc3Npb24uc3RhcnRzV2l0aCgiXFxFIiwgaW5kZXgpKSB7IHF1b3RlZCA9IGZhbHNlOyBpbmRleCArPSAyIH0KICAgICAgICAgICAgICAgICAgICBlbHNlIGluZGV4KysKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgd2hlbiAoZXhwcmVzc2lvbltpbmRleCsrXSkgewogICAgICAgICAgICAgICAgICAgICdcXCcgLT4geyBpZiAoZXhwcmVzc2lvbi5nZXRPck51bGwoaW5kZXgpID09ICdRJykgcXVvdGVkID0gdHJ1ZTsgaW5kZXgrKyB9CiAgICAgICAgICAgICAgICAgICAgJ1snIC0+IGluZGV4ID0gY2xhc3NFbmQoZXhwcmVzc2lvbiwgaW5kZXggLSAxKSA/OiByZXR1cm4gbnVsbAogICAgICAgICAgICAgICAgICAgICcoJyAtPiBkZXB0aCsrCiAgICAgICAgICAgICAgICAgICAgJyknIC0+IGlmICgtLWRlcHRoID09IDApIHJldHVybiBpbmRleAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQoKICAgICAgICAvKiogTm9ybWFsaXplIEphdmEvSUNVIHByb3BlcnR5IGFsaWFzZXMgd2l0aG91dCByZXdyaXRpbmcgZXNjYXBlZCBvciBxdW90ZWQgbGl0ZXJhbHMuICovCiAgICAgICAgcHJpdmF0ZSBmdW4gbm9ybWFsaXplUHJvcGVydGllcyhleHByZXNzaW9uOiBTdHJpbmcpOiBTdHJpbmcgPSBidWlsZFN0cmluZyB7CiAgICAgICAgICAgIHZhciBpbmRleCA9IDAKICAgICAgICAgICAgdmFyIHF1b3RlZCA9IGZhbHNlCiAgICAgICAgICAgIHdoaWxlIChpbmRleCA8IGV4cHJlc3Npb24ubGVuZ3RoKSB7CiAgICAgICAgICAgICAgICBpZiAocXVvdGVkKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGV4cHJlc3Npb24uc3RhcnRzV2l0aCgiXFxFIiwgaW5kZXgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZCgiXFxFIik7IGluZGV4ICs9IDI7IHF1b3RlZCA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIGFwcGVuZChleHByZXNzaW9uW2luZGV4KytdKQogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgY2hhciA9IGV4cHJlc3Npb25baW5kZXgrK10KICAgICAgICAgICAgICAgIGlmIChjaGFyICE9ICdcXCcgfHwgaW5kZXggPT0gZXhwcmVzc2lvbi5sZW5ndGgpIHsKICAgICAgICAgICAgICAgICAgICBhcHBlbmQoY2hhcikKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIGVzY2FwZWQgPSBleHByZXNzaW9uW2luZGV4KytdCiAgICAgICAgICAgICAgICBpZiAoZXNjYXBlZCA9PSAnUScgJiYgIXF1b3RlZCkgcXVvdGVkID0gdHJ1ZQogICAgICAgICAgICAgICAgaWYgKCFxdW90ZWQgJiYgZXNjYXBlZCBpbiAicFAiICYmIGV4cHJlc3Npb24uZ2V0T3JOdWxsKGluZGV4KSA9PSAneycpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgZW5kID0gZXhwcmVzc2lvbi5pbmRleE9mKCd9JywgaW5kZXggKyAxKQogICAgICAgICAgICAgICAgICAgIGlmIChlbmQgPj0gMCkgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgcHJvcGVydHkgPSBleHByZXNzaW9uLnN1YnN0cmluZyhpbmRleCArIDEsIGVuZCkKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSB3aGVuIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByb3BlcnR5LnN0YXJ0c1dpdGgoIklzIikgLT4gcHJvcGVydHkuc3Vic3RyaW5nKDIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwcm9wZXJ0eS5zdWJzdHJpbmdCZWZvcmUoJz0nKSBpbiBzZXRPZigic2MiLCAic2NyaXB0IiwgImdjIiwgImdlbmVyYWxfY2F0ZWdvcnkiKSAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByb3BlcnR5LnN1YnN0cmluZ0FmdGVyKCc9JykKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByb3BlcnR5LnN1YnN0cmluZ0JlZm9yZSgnPScpIGluIHNldE9mKCJibGsiLCAiYmxvY2siKSAtPiAiSW4iICsgcHJvcGVydHkuc3Vic3RyaW5nQWZ0ZXIoJz0nKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiBwcm9wZXJ0eQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZCgnXFwnKS5hcHBlbmQoZXNjYXBlZCkuYXBwZW5kKCd7JykuYXBwZW5kKG5vcm1hbGl6ZWQpLmFwcGVuZCgnfScpCiAgICAgICAgICAgICAgICAgICAgICAgIGluZGV4ID0gZW5kICsgMQogICAgICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGFwcGVuZCgnXFwnKS5hcHBlbmQoZXNjYXBlZCkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgZnVuIHZhbGlkYXRpb25FcnJvcihydWxlOiBIaWdobGlnaHRSdWxlKTogU3RyaW5nPyB7CiAgICAgICAgICAgIGlmIChydWxlLmtleXdvcmQuaXNFbXB0eSgpICYmICFydWxlLnRpdGxlT25seSkgcmV0dXJuICLmraPmlofljLnphY3lhoXlrrnkuI3og73kuLrnqboiCiAgICAgICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7IGNvbXBpbGUocnVsZSk7IG51bGwgfS5nZXRPckVsc2UgeyBpdC5tZXNzYWdlID86ICLmraPliJnooajovr7lvI/ml6DmlYgiIH0KICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.help.book.highlight
+
+import org.jcodings.specific.UTF8Encoding
+import org.joni.Matcher
+import org.joni.Option
+import org.joni.Regex
+import org.joni.Syntax
+import org.joni.WarnCallback
+import org.joni.constants.SyntaxProperties
+import org.joni.exception.SyntaxException
+
+/** Matching never changes text offsets; overlapping rules retain their list order. */
+class HighlightMatcher(rules: List<HighlightRule>) {
+    data class Match(val start: Int, val end: Int, val rule: HighlightRule)
+    private data class Lookbehind(val pattern: Regex, val negative: Boolean)
+    private data class Compiled(val pattern: Regex, val lookbehinds: List<Lookbehind> = emptyList())
+    private val compiled = rules.filter { it.enabled }.mapNotNull { rule ->
+        runCatching { rule to compile(rule) }.getOrNull()
+    }
+
+    fun matches(text: String, title: Boolean = false): List<Match> {
+        if (text.isEmpty() || compiled.isEmpty()) return emptyList()
+        val result = ArrayList<Match>()
+        val deadline = System.nanoTime() + 40_000_000L
+        val input by lazy(LazyThreadSafetyMode.NONE) { text.toByteArray(Charsets.UTF_8) }
+        for ((rule, pattern) in compiled) {
+            if (System.nanoTime() >= deadline || result.size >= 4096) break
+            if (rule.titleOnly && !title) continue
+            if (rule.keyword.isEmpty()) {
+                if (rule.titleOnly && title) result.add(Match(0, text.length, rule))
+                continue
+            }
+            // Android's java.util.regex converts CharSequence to String before native matching,
+            // so a charAt/read budget cannot interrupt its backtracking. Joni checks its own
+            // execution deadline and returns without leaving a runaway worker behind.
+            val bytes = input
+            val matcher = pattern.pattern.matcher(bytes)
+            val lookbehinds = pattern.lookbehinds.map { it.pattern.matcher(bytes) to it.negative }
+            val offsets = Utf16Offsets(bytes)
+            var cursor = 0
+            var previousEnd = 0
+            search@ while (result.size < 4096) {
+                if (boundedSearch(matcher, bytes, previousEnd, cursor, bytes.size, deadline) < 0) break
+                val begin = matcher.begin
+                val end = matcher.end
+                for ((assertion, negative) in lookbehinds) {
+                    // \G pins the assertion's end to this candidate while retaining the
+                    // complete input for lookaheads, word boundaries and end anchors.
+                    val found = boundedSearch(assertion, bytes, begin, 0, begin, deadline)
+                    if (found == Matcher.INTERRUPTED) break@search
+                    if ((found >= 0) == negative) {
+                        if (begin >= bytes.size) break@search
+                        cursor = begin + utf8Width(bytes[begin])
+                        continue@search
+                    }
+                }
+                val startOffset = offsets.at(begin)
+                val endOffset = offsets.at(end)
+                if (end > begin && startOffset >= 0 && endOffset > startOffset) {
+                    result.add(Match(startOffset, endOffset, rule))
+                }
+                previousEnd = end
+                if (end > begin) cursor = end
+                else if (end < bytes.size) cursor = end + utf8Width(bytes[end])
+                else break
+            }
+        }
+        return result
+    }
+
+    /** Each rule visits offsets in order: no repeated prefix decoding or large offset table. */
+    private class Utf16Offsets(private val bytes: ByteArray) {
+        private var byteOffset = 0
+        private var charOffset = 0
+        fun at(position: Int): Int {
+            if (position < byteOffset || position > bytes.size) return -1
+            while (byteOffset < position) {
+                val width = utf8Width(bytes[byteOffset])
+                if (byteOffset + width > position) return -1
+                byteOffset += width
+                charOffset += if (width == 4) 2 else 1
+            }
+            return charOffset
+        }
+    }
+
+    companion object {
+        /** Bound the scan too: many short failed attempts may never hit Joni's VM timer. */
+        private fun boundedSearch(
+            matcher: Matcher, bytes: ByteArray, previousEnd: Int, start: Int, end: Int, deadline: Long
+        ): Int {
+            var cursor = start
+            while (true) {
+                val remaining = deadline - System.nanoTime()
+                if (remaining <= 0) return Matcher.INTERRUPTED
+                var limit = minOf(end, cursor + 16)
+                while (limit < end && bytes[limit].toInt() and 0xc0 == 0x80) limit--
+                matcher.setTimeout(remaining)
+                // Only candidate starting positions are limited. The input is never sliced,
+                // preserving lookarounds and matches that continue beyond this batch.
+                val found = matcher.search(previousEnd, cursor, limit, Option.NONE)
+                if (found >= 0 || found == Matcher.INTERRUPTED || limit >= end) return found
+                cursor = limit
+            }
+        }
+
+        // Keep Java-style groups, lookarounds, backreferences and inline flags, including
+        // modern Unicode/newline escapes used in imported rules. Use UTF-8: Joni's quoted
+        // literal parser is not safe with the UTF-16 encoding.
+        private val syntax = Syntax(
+            "HighlightJava",
+            Syntax.Java.op or SyntaxProperties.OP_ESC_X_BRACE_HEX8,
+            (Syntax.Java.op2 and SyntaxProperties.OP2_ESC_V_VTAB.inv()) or
+                SyntaxProperties.OP2_ESC_CAPITAL_R_LINEBREAK or
+                SyntaxProperties.OP2_ESC_CAPITAL_X_EXTENDED_GRAPHEME_CLUSTER or
+                SyntaxProperties.OP2_ESC_V_VERTICAL_WHITESPACE or
+                SyntaxProperties.OP2_ESC_H_HORIZONTAL_WHITESPACE,
+            Syntax.Java.op3,
+            Syntax.Java.behavior,
+            Syntax.Java.options,
+            Syntax.Java.metaCharTable
+        )
+
+        private fun utf8Width(byte: Byte): Int = when (byte.toInt() and 0xff) {
+            in 0..0x7f -> 1
+            in 0xc0..0xdf -> 2
+            in 0xe0..0xef -> 3
+            else -> 4
+        }
+
+        private fun compile(rule: HighlightRule): Compiled {
+            require(rule.keyword.length <= 16384) { "正则表达式过长" }
+            val expression = if (rule.isRegex) normalizeProperties(rule.keyword) else rule.keyword
+            val bytes = expression.toByteArray(Charsets.UTF_8)
+            val options = if (rule.isMultiline) Option.MULTILINE or Option.NEGATE_SINGLELINE else Option.NONE
+            if (!rule.isRegex) return Compiled(Regex(bytes, 0, bytes.size, options,
+                UTF8Encoding.INSTANCE, Syntax.ASIS, WarnCallback.NONE))
+            return try {
+                Compiled(regex(expression, options))
+            } catch (error: SyntaxException) {
+                leadingLookbehinds(expression, options) ?: throw error
+            }
+        }
+
+        private fun regex(expression: String, options: Int): Regex {
+            val bytes = expression.toByteArray(Charsets.UTF_8)
+            return Regex(bytes, 0, bytes.size, options, UTF8Encoding.INSTANCE, syntax, WarnCallback.NONE)
+        }
+
+        /** Reeden uses leading, variable-length lookbehinds for chapter initials. */
+        private fun leadingLookbehinds(expression: String, options: Int): Compiled? {
+            // An assertion before a top-level alternative must not constrain the other branch.
+            var scan = 0
+            while (scan < expression.length) {
+                when (expression[scan]) {
+                    '\\' -> scan += 2
+                    '[' -> scan = classEnd(expression, scan) ?: return null
+                    '(' -> scan = groupEnd(expression, scan) ?: return null
+                    '|' -> return null
+                    else -> scan++
+                }
+            }
+            val kept = StringBuilder()
+            val assertions = arrayListOf<Lookbehind>()
+            var flags = ""
+            var index = 0
+            while (index < expression.length) {
+                when {
+                    expression[index] in "^$" -> kept.append(expression[index++])
+                    expression[index] == '\\' && expression.getOrNull(index + 1) in listOf('A', 'b', 'B', 'G') -> {
+                        kept.append(expression, index, index + 2)
+                        index += 2
+                    }
+                    expression.startsWith("(?", index) -> {
+                        val end = groupEnd(expression, index) ?: return null
+                        val group = expression.substring(index, end)
+                        when {
+                            group.startsWith("(?<=") || group.startsWith("(?<!") -> {
+                                if (runCatching { regex(flags + group, options) }.isSuccess) {
+                                    kept.append(group)
+                                } else {
+                                    val body = group.substring(4, group.lastIndex)
+                                    // Captures/backreferences cannot be moved to a separate assertion
+                                    // matcher; leave those unsupported instead of changing their meaning.
+                                    if (body.contains("\\G") || body.contains("\\k") ||
+                                        (1..9).any { body.contains("\\$it") }) return null
+                                    val assertion = regex(flags + "(?:$body)\\G", options)
+                                    if (assertion.numberOfCaptures() != 0) return null
+                                    assertions.add(Lookbehind(assertion, group.startsWith("(?<!")))
+                                }
+                            }
+                            group.startsWith("(?=") || group.startsWith("(?!") -> kept.append(group)
+                            group.substring(2, group.lastIndex).all { it in "imsxduU-" } -> {
+                                flags += group
+                                kept.append(group)
+                            }
+                            else -> break
+                        }
+                        index = end
+                    }
+                    else -> break
+                }
+            }
+            if (assertions.isEmpty()) return null
+            kept.append(expression, index, expression.length)
+            return Compiled(regex(kept.toString(), options), assertions)
+        }
+
+        private fun classEnd(expression: String, start: Int): Int? {
+            var index = start + 1
+            if (expression.getOrNull(index) == '^') index++
+            if (expression.getOrNull(index) == ']') index++
+            while (index < expression.length) {
+                when (expression[index++]) {
+                    '\\' -> index++
+                    ']' -> return index
+                }
+            }
+            return null
+        }
+
+        private fun groupEnd(expression: String, start: Int): Int? {
+            var depth = 1
+            var index = start + 1
+            var quoted = false
+            while (index < expression.length) {
+                if (quoted) {
+                    if (expression.startsWith("\\E", index)) { quoted = false; index += 2 }
+                    else index++
+                    continue
+                }
+                when (expression[index++]) {
+                    '\\' -> { if (expression.getOrNull(index) == 'Q') quoted = true; index++ }
+                    '[' -> index = classEnd(expression, index - 1) ?: return null
+                    '(' -> depth++
+                    ')' -> if (--depth == 0) return index
+                }
+            }
+            return null
+        }
+
+        /** Normalize Java/ICU property aliases without rewriting escaped or quoted literals. */
+        private fun normalizeProperties(expression: String): String = buildString {
+            var index = 0
+            var quoted = false
+            while (index < expression.length) {
+                if (quoted) {
+                    if (expression.startsWith("\\E", index)) {
+                        append("\\E"); index += 2; quoted = false
+                    } else append(expression[index++])
+                    continue
+                }
+                val char = expression[index++]
+                if (char != '\\' || index == expression.length) {
+                    append(char)
+                    continue
+                }
+                val escaped = expression[index++]
+                if (escaped == 'Q' && !quoted) quoted = true
+                if (!quoted && escaped in "pP" && expression.getOrNull(index) == '{') {
+                    val end = expression.indexOf('}', index + 1)
+                    if (end >= 0) {
+                        val property = expression.substring(index + 1, end)
+                        val normalized = when {
+                            property.startsWith("Is") -> property.substring(2)
+                            property.substringBefore('=') in setOf("sc", "script", "gc", "general_category") ->
+                                property.substringAfter('=')
+                            property.substringBefore('=') in setOf("blk", "block") -> "In" + property.substringAfter('=')
+                            else -> property
+                        }
+                        append('\\').append(escaped).append('{').append(normalized).append('}')
+                        index = end + 1
+                        continue
+                    }
+                }
+                append('\\').append(escaped)
+            }
+        }
+
+        fun validationError(rule: HighlightRule): String? {
+            if (rule.keyword.isEmpty() && !rule.titleOnly) return "正文匹配内容不能为空"
+            return runCatching { compile(rule); null }.getOrElse { it.message ?: "正则表达式无效" }
+        }
+    }
+}

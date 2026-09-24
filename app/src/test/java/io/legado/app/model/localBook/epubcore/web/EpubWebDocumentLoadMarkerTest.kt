@@ -1,1 +1,37 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS53ZWIKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViV2ViRG9jdW1lbnRMb2FkTWFya2VyVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgaW5qZWN0IGtlZXBzIHB1Ymxpc2hlciBiYXNlIGFuZCBpbnNlcnRzIG1hcmtlciBiZWZvcmUgaGVhZCBjbG9zZWAoKSB7CiAgICAgICAgdmFsIGh0bWwgPSAiPGh0bWw+PGhlYWQ+PGJhc2UgaHJlZj1cIi4uL2Fzc2V0cy9cIj48L2hlYWQ+PGJvZHk+Y2hhcHRlcjwvYm9keT48L2h0bWw+IgoKICAgICAgICB2YWwgcmVzdWx0ID0gRXB1YldlYkRvY3VtZW50TG9hZE1hcmtlci5pbmplY3QoaHRtbCwgNDJMKQoKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5jb250YWlucygiPGJhc2UgaHJlZj1cIi4uL2Fzc2V0cy9cIj4iKSkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5jb250YWlucygiZGF0YS10b2tlbj1cIjQyXCI+PC9oZWFkPiIpKQogICAgICAgIGFzc2VydFRydWUocmVzdWx0LmluZGV4T2YoImxlZ2Fkby1lcHViLWRvY3VtZW50LWxvYWQtbWFya2VyIikgPCByZXN1bHQuaW5kZXhPZigiPC9oZWFkPiIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGluamVjdCByZXBsYWNlcyBzZWxmIGNsb3NpbmcgaGVhZCB3aXRob3V0IGNyZWF0aW5nIGEgc2Vjb25kIGhlYWRgKCkgewogICAgICAgIHZhbCByZXN1bHQgPSBFcHViV2ViRG9jdW1lbnRMb2FkTWFya2VyLmluamVjdCgiPGh0bWw+PGhlYWQvPjxib2R5PmNoYXB0ZXI8L2JvZHk+PC9odG1sPiIsIDdMKQoKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5jb250YWlucygiPGhlYWQ+PG1ldGEgaWQ9XCJsZWdhZG8tZXB1Yi1kb2N1bWVudC1sb2FkLW1hcmtlclwiIGRhdGEtdG9rZW49XCI3XCI+PC9oZWFkPiIpKQogICAgICAgIGFzc2VydEZhbHNlKHJlc3VsdC5jb250YWlucygiPGhlYWQvPjxoZWFkPiIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHJlYWR5IHNjcmlwdCBhbmQgcmVzdWx0IGFyZSB0b2tlbiBzY29wZWRgKCkgewogICAgICAgIHZhbCBzY3JpcHQgPSBFcHViV2ViRG9jdW1lbnRMb2FkTWFya2VyLnJlYWR5U2NyaXB0KDkxTCkKCiAgICAgICAgYXNzZXJ0VHJ1ZShzY3JpcHQuY29udGFpbnMoImRhdGEtdG9rZW4nKT09PSc5MSciKSkKICAgICAgICBhc3NlcnRUcnVlKEVwdWJXZWJEb2N1bWVudExvYWRNYXJrZXIuaXNSZWFkeVJlc3VsdCgiIHRydWUgIikpCiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YldlYkRvY3VtZW50TG9hZE1hcmtlci5pc1JlYWR5UmVzdWx0KCJcInRydWVcIiIpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJXZWJEb2N1bWVudExvYWRNYXJrZXIuaXNSZWFkeVJlc3VsdChudWxsKSkKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.web
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubWebDocumentLoadMarkerTest {
+
+    @Test
+    fun `inject keeps publisher base and inserts marker before head close`() {
+        val html = "<html><head><base href=\"../assets/\"></head><body>chapter</body></html>"
+
+        val result = EpubWebDocumentLoadMarker.inject(html, 42L)
+
+        assertTrue(result.contains("<base href=\"../assets/\">"))
+        assertTrue(result.contains("data-token=\"42\"></head>"))
+        assertTrue(result.indexOf("legado-epub-document-load-marker") < result.indexOf("</head>"))
+    }
+
+    @Test
+    fun `inject replaces self closing head without creating a second head`() {
+        val result = EpubWebDocumentLoadMarker.inject("<html><head/><body>chapter</body></html>", 7L)
+
+        assertTrue(result.contains("<head><meta id=\"legado-epub-document-load-marker\" data-token=\"7\"></head>"))
+        assertFalse(result.contains("<head/><head>"))
+    }
+
+    @Test
+    fun `ready script and result are token scoped`() {
+        val script = EpubWebDocumentLoadMarker.readyScript(91L)
+
+        assertTrue(script.contains("data-token')==='91'"))
+        assertTrue(EpubWebDocumentLoadMarker.isReadyResult(" true "))
+        assertFalse(EpubWebDocumentLoadMarker.isReadyResult("\"true\""))
+        assertFalse(EpubWebDocumentLoadMarker.isReadyResult(null))
+    }
+}

@@ -1,1 +1,46 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmhpbm8KCmltcG9ydCBjb20uc2NyaXB0LnJoaW5vLkphdmFPYmplY3RXcmFwRmFjdG9yeQppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5OYXRpdmVKYXZhT2JqZWN0CmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0LlNjcmlwdGFibGUKCmNsYXNzIE5hdGl2ZUJhc2VTb3VyY2Uoc2NvcGU6IFNjcmlwdGFibGU/LCBqYXZhT2JqZWN0OiBBbnksIHN0YXRpY1R5cGU6IENsYXNzPCo+PykgOgogICAgTmF0aXZlSmF2YU9iamVjdChzY29wZSwgamF2YU9iamVjdCwgc3RhdGljVHlwZSkgewoKICAgIG92ZXJyaWRlIGZ1biBoYXMobmFtZTogU3RyaW5nLCBzdGFydDogU2NyaXB0YWJsZSk6IEJvb2xlYW4gewogICAgICAgIGlmIChuYW1lICE9ICJzZXRWYXJpYWJsZSIgJiYgbmFtZS5sZW5ndGggPiAzICYmIG5hbWUuc3RhcnRzV2l0aCgic2V0IikpIHsKICAgICAgICAgICAgdmFsIG5hbWUgPSBuYW1lLnN1YnN0cmluZygzKS5yZXBsYWNlRmlyc3RDaGFyIHsgaXQubG93ZXJjYXNlKCkgfQogICAgICAgICAgICBpZiAoc3VwZXIuaGFzKG5hbWUsIHN0YXJ0KSkgewogICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHN1cGVyLmhhcyhuYW1lLCBzdGFydCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0KG5hbWU6IFN0cmluZywgc3RhcnQ6IFNjcmlwdGFibGUpOiBBbnk/IHsKICAgICAgICBpZiAobmFtZSAhPSAic2V0VmFyaWFibGUiICYmIG5hbWUubGVuZ3RoID4gMyAmJiBuYW1lLnN0YXJ0c1dpdGgoInNldCIpKSB7CiAgICAgICAgICAgIHZhbCBuYW1lID0gbmFtZS5zdWJzdHJpbmcoMykucmVwbGFjZUZpcnN0Q2hhciB7IGl0Lmxvd2VyY2FzZSgpIH0KICAgICAgICAgICAgaWYgKHN1cGVyLmhhcyhuYW1lLCBzdGFydCkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBOT1RfRk9VTkQKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gc3VwZXIuZ2V0KG5hbWUsIHN0YXJ0KQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBwdXQoCiAgICAgICAgbmFtZTogU3RyaW5nLAogICAgICAgIHN0YXJ0OiBTY3JpcHRhYmxlLAogICAgICAgIHZhbHVlOiBBbnk/CiAgICApIHsKICAgICAgICBpZiAobmFtZSA9PSAidmFyaWFibGUiKSB7CiAgICAgICAgICAgIHN1cGVyLnB1dChuYW1lLCBzdGFydCwgdmFsdWUpCiAgICAgICAgfQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBmYWN0b3J5ID0gSmF2YU9iamVjdFdyYXBGYWN0b3J5IHsgc2NvcGUsIGphdmFPYmplY3QsIHN0YXRpY1R5cGUgLT4KICAgICAgICAgICAgTmF0aXZlQmFzZVNvdXJjZShzY29wZSwgamF2YU9iamVjdCwgc3RhdGljVHlwZSkKICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.help.rhino
+
+import com.script.rhino.JavaObjectWrapFactory
+import org.mozilla.javascript.NativeJavaObject
+import org.mozilla.javascript.Scriptable
+
+class NativeBaseSource(scope: Scriptable?, javaObject: Any, staticType: Class<*>?) :
+    NativeJavaObject(scope, javaObject, staticType) {
+
+    override fun has(name: String, start: Scriptable): Boolean {
+        if (name != "setVariable" && name.length > 3 && name.startsWith("set")) {
+            val name = name.substring(3).replaceFirstChar { it.lowercase() }
+            if (super.has(name, start)) {
+                return false
+            }
+        }
+        return super.has(name, start)
+    }
+
+    override fun get(name: String, start: Scriptable): Any? {
+        if (name != "setVariable" && name.length > 3 && name.startsWith("set")) {
+            val name = name.substring(3).replaceFirstChar { it.lowercase() }
+            if (super.has(name, start)) {
+                return NOT_FOUND
+            }
+        }
+        return super.get(name, start)
+    }
+
+    override fun put(
+        name: String,
+        start: Scriptable,
+        value: Any?
+    ) {
+        if (name == "variable") {
+            super.put(name, start, value)
+        }
+    }
+
+    companion object {
+        val factory = JavaObjectWrapFactory { scope, javaObject, staticType ->
+            NativeBaseSource(scope, javaObject, staticType)
+        }
+    }
+
+}

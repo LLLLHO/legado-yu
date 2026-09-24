@@ -1,1 +1,116 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5hcnRpY2xlCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5yZXMuQ29uZmlndXJhdGlvbgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5PdXRsaW5lCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdPdXRsaW5lUHJvdmlkZXIKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5yZXF1ZXN0LlJlcXVlc3RPcHRpb25zCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5hZGFwdGVyLkl0ZW1WaWV3SG9sZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUnNzQXJ0aWNsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5JdGVtUnNzQXJ0aWNsZTNCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUuSW1hZ2VMb2FkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5nbGlkZS5Pa0h0dHBNb2RlbExvYWRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuVWlDb3JuZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnByaW1hcnlUZXh0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnNlY29uZGFyeVRleHRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudGhlbWVDYXJkQ29sb3JPckRlZmF1bHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LldhdGVyZmFsbENhcmRNZXRyaWNzCgpjbGFzcyBSc3NBcnRpY2xlc0FkYXB0ZXIzKGNvbnRleHQ6IENvbnRleHQsIGNhbGxCYWNrOiBDYWxsQmFjaykgOgogICAgQmFzZVJzc0FydGljbGVzQWRhcHRlcjxJdGVtUnNzQXJ0aWNsZTNCaW5kaW5nPihjb250ZXh0LCBjYWxsQmFjaykgewoKICAgIHByaXZhdGUgdmFsIG9yaWVudGF0aW9uID0gY29udGV4dC5yZXNvdXJjZXMuY29uZmlndXJhdGlvbi5vcmllbnRhdGlvbgogICAgcHJpdmF0ZSB2YWwgY29sdW1uQ291bnQgPSBpZiAob3JpZW50YXRpb24gPT0gQ29uZmlndXJhdGlvbi5PUklFTlRBVElPTl9MQU5EU0NBUEUpIDMgZWxzZSAyCgogICAgb3ZlcnJpZGUgZnVuIGdldFZpZXdCaW5kaW5nKHBhcmVudDogVmlld0dyb3VwKTogSXRlbVJzc0FydGljbGUzQmluZGluZyB7CiAgICAgICAgcmV0dXJuIEl0ZW1Sc3NBcnRpY2xlM0JpbmRpbmcuaW5mbGF0ZShpbmZsYXRlciwgcGFyZW50LCBmYWxzZSkuYXBwbHkgewogICAgICAgICAgICB2YWwgbWV0cmljcyA9IFdhdGVyZmFsbENhcmRNZXRyaWNzLnJlc29sdmUocGFyZW50LCBjb2x1bW5Db3VudCkKICAgICAgICAgICAgcm9vdC5sYXlvdXRQYXJhbXMgPSAocm9vdC5sYXlvdXRQYXJhbXMgPzogVmlld0dyb3VwLk1hcmdpbkxheW91dFBhcmFtcygKICAgICAgICAgICAgICAgIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5ULAogICAgICAgICAgICAgICAgVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQKICAgICAgICAgICAgKSkuYXBwbHkgewogICAgICAgICAgICAgICAgaGVpZ2h0ID0gbWV0cmljcy5jYXJkSGVpZ2h0CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaW1hZ2VWaWV3LmxheW91dFBhcmFtcyA9IGltYWdlVmlldy5sYXlvdXRQYXJhbXMuYXBwbHkgewogICAgICAgICAgICAgICAgaGVpZ2h0ID0gbWV0cmljcy5jb3ZlckhlaWdodAogICAgICAgICAgICB9CiAgICAgICAgICAgIHJvb3Quc2V0Q2FyZEJhY2tncm91bmRDb2xvcihDb2xvci5UUkFOU1BBUkVOVCkKICAgICAgICAgICAgcm9vdC5nZXRDaGlsZEF0KDApPy5sZXQgeyBjb250ZW50IC0+CiAgICAgICAgICAgICAgICBjb250ZW50LmxheW91dFBhcmFtcyA9IGNvbnRlbnQubGF5b3V0UGFyYW1zLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICBoZWlnaHQgPSBtZXRyaWNzLmNhcmRIZWlnaHQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGNvbnRlbnQuYmFja2dyb3VuZCA9IFVpQ29ybmVyLnBhbmVsUm91bmRlZCgKICAgICAgICAgICAgICAgICAgICByb290LmNvbnRleHQsCiAgICAgICAgICAgICAgICAgICAgcm9vdC5jb250ZXh0LnRoZW1lQ2FyZENvbG9yT3JEZWZhdWx0KCksCiAgICAgICAgICAgICAgICAgICAgVWlDb3JuZXIucGFuZWxSYWRpdXMocm9vdC5jb250ZXh0KQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIEBTdXBwcmVzc0xpbnQoIkNoZWNrUmVzdWx0IikKICAgIG92ZXJyaWRlIGZ1biBjb252ZXJ0KAogICAgICAgIGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsCiAgICAgICAgYmluZGluZzogSXRlbVJzc0FydGljbGUzQmluZGluZywKICAgICAgICBpdGVtOiBSc3NBcnRpY2xlLAogICAgICAgIHBheWxvYWRzOiBNdXRhYmxlTGlzdDxBbnk+CiAgICApIHsKICAgICAgICBpZiAocGF5bG9hZHMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIHBheWxvYWRzLmZvckVhY2ggeyBwYXlsb2FkIC0+CiAgICAgICAgICAgICAgICB3aGVuIChwYXlsb2FkKSB7CiAgICAgICAgICAgICAgICAgICAgInJlYWQiIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGl0ZW0ucmVhZCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgYmluZGluZy50dlRpdGxlLnNldFRleHRDb2xvcihjb250ZXh0LnNlY29uZGFyeVRleHRDb2xvcikKICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJpbmRpbmcudHZUaXRsZS5zZXRUZXh0Q29sb3IoY29udGV4dC5wcmltYXJ5VGV4dENvbG9yKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICJ0aXRsZSIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICBiaW5kaW5nLnR2VGl0bGUudGV4dCA9IGl0ZW0udGl0bGUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGJpbmRpbmcucnVuIHsKICAgICAgICAgICAgdHZUaXRsZS50ZXh0ID0gaXRlbS50aXRsZQogICAgICAgICAgICBpZiAoaXRlbS5yZWFkKSB7CiAgICAgICAgICAgICAgICB0dlRpdGxlLnNldFRleHRDb2xvcihjb250ZXh0LnNlY29uZGFyeVRleHRDb2xvcikKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHR2VGl0bGUuc2V0VGV4dENvbG9yKGNvbnRleHQucHJpbWFyeVRleHRDb2xvcikKICAgICAgICAgICAgfQogICAgICAgICAgICB0dlB1YkRhdGUudGV4dCA9IGl0ZW0ucHViRGF0ZQogICAgICAgICAgICB2YWwgcmFkaXVzID0gVWlDb3JuZXIucGFuZWxSYWRpdXMoY29udGV4dCkKICAgICAgICAgICAgaW1hZ2VWaWV3Lm91dGxpbmVQcm92aWRlciA9IG9iamVjdCA6IFZpZXdPdXRsaW5lUHJvdmlkZXIoKSB7CiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gZ2V0T3V0bGluZSh2aWV3OiBWaWV3LCBvdXRsaW5lOiBPdXRsaW5lKSB7CiAgICAgICAgICAgICAgICAgICAgb3V0bGluZS5zZXRSb3VuZFJlY3QoMCwgMCwgdmlldy53aWR0aCwgdmlldy5oZWlnaHQsIHJhZGl1cykKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpbWFnZVZpZXcuY2xpcFRvT3V0bGluZSA9IHRydWUKICAgICAgICAgICAgaW1hZ2VWaWV3LmFkanVzdFZpZXdCb3VuZHMgPSBmYWxzZQogICAgICAgICAgICB2YWwgaW1hZ2VVcmwgPSBpdGVtLmltYWdlCiAgICAgICAgICAgIGlmIChpbWFnZVVybC5pc051bGxPckVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIGltYWdlVmlldy5zZXRJbWFnZVJlc291cmNlKFIuZHJhd2FibGUuaW1hZ2VfcnNzX2FydGljbGUpCiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQogICAgICAgICAgICBJbWFnZUxvYWRlci5sb2FkKGNvbnRleHQsIGltYWdlVXJsKQogICAgICAgICAgICAgICAgLmFwcGx5KFJlcXVlc3RPcHRpb25zKCkuc2V0KE9rSHR0cE1vZGVsTG9hZGVyLnNvdXJjZU9yaWdpbk9wdGlvbiwgaXRlbS5vcmlnaW4pKQogICAgICAgICAgICAgICAgLnBsYWNlaG9sZGVyKFIuZHJhd2FibGUudHJhbnNwYXJlbnRfcGxhY2Vob2xkZXIpCiAgICAgICAgICAgICAgICAuY2VudGVyQ3JvcCgpCiAgICAgICAgICAgICAgICAuaW50byhpbWFnZVZpZXcpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biByZWdpc3Rlckxpc3RlbmVyKGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsIGJpbmRpbmc6IEl0ZW1Sc3NBcnRpY2xlM0JpbmRpbmcpIHsKICAgICAgICBob2xkZXIuaXRlbVZpZXcuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgZ2V0SXRlbShob2xkZXIubGF5b3V0UG9zaXRpb24pPy5sZXQgewogICAgICAgICAgICAgICAgY2FsbEJhY2sucmVhZFJzcyhpdCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.ui.rss.article
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.content.res.Configuration
+import android.graphics.Color
+import android.graphics.Outline
+import android.view.View
+import android.view.ViewGroup
+import android.view.ViewOutlineProvider
+import com.bumptech.glide.request.RequestOptions
+import io.legado.app.R
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.data.entities.RssArticle
+import io.legado.app.databinding.ItemRssArticle3Binding
+import io.legado.app.help.glide.ImageLoader
+import io.legado.app.help.glide.OkHttpModelLoader
+import io.legado.app.lib.theme.UiCorner
+import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.lib.theme.secondaryTextColor
+import io.legado.app.lib.theme.themeCardColorOrDefault
+import io.legado.app.ui.widget.WaterfallCardMetrics
+
+class RssArticlesAdapter3(context: Context, callBack: CallBack) :
+    BaseRssArticlesAdapter<ItemRssArticle3Binding>(context, callBack) {
+
+    private val orientation = context.resources.configuration.orientation
+    private val columnCount = if (orientation == Configuration.ORIENTATION_LANDSCAPE) 3 else 2
+
+    override fun getViewBinding(parent: ViewGroup): ItemRssArticle3Binding {
+        return ItemRssArticle3Binding.inflate(inflater, parent, false).apply {
+            val metrics = WaterfallCardMetrics.resolve(parent, columnCount)
+            root.layoutParams = (root.layoutParams ?: ViewGroup.MarginLayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT
+            )).apply {
+                height = metrics.cardHeight
+            }
+            imageView.layoutParams = imageView.layoutParams.apply {
+                height = metrics.coverHeight
+            }
+            root.setCardBackgroundColor(Color.TRANSPARENT)
+            root.getChildAt(0)?.let { content ->
+                content.layoutParams = content.layoutParams.apply {
+                    height = metrics.cardHeight
+                }
+                content.background = UiCorner.panelRounded(
+                    root.context,
+                    root.context.themeCardColorOrDefault(),
+                    UiCorner.panelRadius(root.context)
+                )
+            }
+        }
+    }
+
+    @SuppressLint("CheckResult")
+    override fun convert(
+        holder: ItemViewHolder,
+        binding: ItemRssArticle3Binding,
+        item: RssArticle,
+        payloads: MutableList<Any>
+    ) {
+        if (payloads.isNotEmpty()) {
+            payloads.forEach { payload ->
+                when (payload) {
+                    "read" -> {
+                        if (item.read) {
+                            binding.tvTitle.setTextColor(context.secondaryTextColor)
+                        } else {
+                            binding.tvTitle.setTextColor(context.primaryTextColor)
+                        }
+                    }
+                    "title" -> {
+                        binding.tvTitle.text = item.title
+                    }
+                }
+            }
+            return
+        }
+        binding.run {
+            tvTitle.text = item.title
+            if (item.read) {
+                tvTitle.setTextColor(context.secondaryTextColor)
+            } else {
+                tvTitle.setTextColor(context.primaryTextColor)
+            }
+            tvPubDate.text = item.pubDate
+            val radius = UiCorner.panelRadius(context)
+            imageView.outlineProvider = object : ViewOutlineProvider() {
+                override fun getOutline(view: View, outline: Outline) {
+                    outline.setRoundRect(0, 0, view.width, view.height, radius)
+                }
+            }
+            imageView.clipToOutline = true
+            imageView.adjustViewBounds = false
+            val imageUrl = item.image
+            if (imageUrl.isNullOrEmpty()) {
+                imageView.setImageResource(R.drawable.image_rss_article)
+                return
+            }
+            ImageLoader.load(context, imageUrl)
+                .apply(RequestOptions().set(OkHttpModelLoader.sourceOriginOption, item.origin))
+                .placeholder(R.drawable.transparent_placeholder)
+                .centerCrop()
+                .into(imageView)
+        }
+    }
+
+    override fun registerListener(holder: ItemViewHolder, binding: ItemRssArticle3Binding) {
+        holder.itemView.setOnClickListener {
+            getItem(holder.layoutPosition)?.let {
+                callBack.readRss(it)
+            }
+        }
+    }
+}

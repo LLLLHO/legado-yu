@@ -1,1 +1,13 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNlbGVjdG9yIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+CiAgICA8aXRlbSBhbmRyb2lkOnN0YXRlX3ByZXNzZWQ9InRydWUiPgogICAgICAgIDxzaGFwZSBhbmRyb2lkOnNoYXBlPSJvdmFsIj4KICAgICAgICAgICAgPHNvbGlkIGFuZHJvaWQ6Y29sb3I9IiMxOEZGRkZGRiIgLz4KICAgICAgICA8L3NoYXBlPgogICAgPC9pdGVtPgogICAgPGl0ZW0+CiAgICAgICAgPHNoYXBlIGFuZHJvaWQ6c2hhcGU9Im92YWwiPgogICAgICAgICAgICA8c29saWQgYW5kcm9pZDpjb2xvcj0iQGFuZHJvaWQ6Y29sb3IvdHJhbnNwYXJlbnQiIC8+CiAgICAgICAgPC9zaGFwZT4KICAgIDwvaXRlbT4KPC9zZWxlY3Rvcj4K
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="oval">
+            <solid android:color="#18FFFFFF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+</selector>

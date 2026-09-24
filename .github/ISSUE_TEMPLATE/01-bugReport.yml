@@ -1,1 +1,68 @@
-bmFtZTogQlVH5o+Q5LqkIC8gQlVHIFJlcG9ydApkZXNjcmlwdGlvbjogUmVwb3J0IGJ1Z3MgdG8gZGV2ZWxvcGVycwpsYWJlbHM6IFsiQlVHIl0KYm9keToKICAtIHR5cGU6IGNoZWNrYm94ZXMKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDnoa7orqQgLyBBc3NpZ25tZW50cwogICAgICBkZXNjcmlwdGlvbjog5o+Q5LqkaXNzdWXor7fnoa7kv53lrozmiJDku6XkuIvliY3mj5DvvIzlkKbliJnor6Vpc3N1ZeWPr+iDveiiq+W/veeVpSAvIE1ha2Ugc3VyZSB5b3UgcmVhZCBjaGVja2JveHMgYmVsb3cKICAgICAgb3B0aW9uczoKICAgICAgICAtIGxhYmVsOiDmkJzntKLnjrDmnIlpc3N1ZXPvvIzkuI3lrZjlnKjnm7jkvLzmiJbnm7jlhbPnmoRpc3N1ZSAvIE5vIHNpbWlsYXIgb3IgcmVsYXRlZCBpc3N1ZXMKICAgICAgICAgIHJlcXVpcmVkOiB0cnVlCiAgICAgICAgLSBsYWJlbDog5pyA5pawW+a1i+ivleeJiF0oaHR0cHM6Ly9naXRodWIuY29tL2dlZG9vci9sZWdhZG8vcmVsZWFzZXMvYmV0YSnkvp3nhLblrZjlnKjmraTpl67popggLyBMYXRlc3QgYmV0YSBhcHAgZG9lcyBub3Qgd29yawogICAgICAgICAgcmVxdWlyZWQ6IHRydWUKICAgICAgICAtIGxhYmVsOiDmraTpl67popjlkoxYcG9zZWTjgIFMc3Bvc2Vk44CBTWFnaXNr44CB5omL5py65Li76aKY44CB5rWP6KeI5Zmo5o+S5Lu244CB5peg6Zqc56KN5pyN5Yqh562J5peg5YWzIC8gTWFrZSBzdXJlIHlvdXIgbWFjaGluZSBpcyBub3QgdG91Y2hlZCBieSBob29rIGZyYW1ld29ya3MsIHBsdWdpbnMsIGFjY2Vzc2liaWxpdHkgZXRjCiAgICAgICAgICByZXF1aXJlZDogdHJ1ZQoKICAtIHR5cGU6IHRleHRhcmVhCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDog6Zeu6aKY5o+P6L+wIC8gRGVzY3JpYmUgQnVncwogICAgICBkZXNjcmlwdGlvbjogfAogICAgICAgIOmdnuaUueeJiOaWsOWinuWKn+iDveOAguivt+mqjOivgeWumOaWueeJiOS5n+WtmOWcqOmXrumimOWQjuWOu1vlrpjmlrnljLpdKGh0dHBzOi8vZ2l0aHViLmNvbS9nZWRvb3IvbGVnYWRvL2lzc3Vlcynlj43ppojvvIwKICAgICAgICDmnKzmlLnniYjnm7jlhbPlj43ppojliY3or7fnoa7kv53lt7Lmm7TmlrDliLDmnIDmlrDniYjjgIIKICAgIHZhbGlkYXRpb25zOgogICAgICByZXF1aXJlZDogdHJ1ZQogIC0gdHlwZTogdGV4dGFyZWEKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDlpI3njrDmraXpqqQgLyBIb3cgdG8gcmVwcm9kdWNlCiAgICB2YWxpZGF0aW9uczoKICAgICAgcmVxdWlyZWQ6IHRydWUKICAtIHR5cGU6IGNoZWNrYm94ZXMKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDnoa7orqQgLyBBc3NpZ25tZW50CiAgICAgIG9wdGlvbnM6CiAgICAgICAgLSBsYWJlbDog5bey57uP5o+Q5Lqk5aSN546w5omA6ZyA6KaB55qE6ZmE5Yqg6LWE5paZIC8gU3VibWl0IGFkZGl0aW9ucyByZWxhdGVkIHdpdGggYnVncwogICAgICAgICAgcmVxdWlyZWQ6IHRydWUKICAtIHR5cGU6IHRleHRhcmVhCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDog5YW25LuW5L+h5oGvIC8gQWRkaXRpb25zCiAgICAgIGRlc2NyaXB0aW9uOiB8CiAgICAgICAg5Y+N6aaIV0VC5Lmm5p625YmN56uv6Zeu6aKY5pe26K+35o+Q5L6b5rWP6KeI5Zmo54mI5pys5L+h5oGv77yM5aaCRWRnZSAxMjkuMC4yNzkyLjg5CiAgICAgIHBsYWNlaG9sZGVyOiAi6K+355SoYGBg5bCG5o+Q5Lqk55qE5YaF5a655YyF6KO5IgoKICAtIHR5cGU6IHRleHRhcmVhCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDog5pel5b+X5o+Q5LqkIC8gUmVsZXZhbnQgbG9nIG91dHB1dAogICAgICBkZXNjcmlwdGlvbjogfAogICAgICAgIOmYheivu+aXpeW/l+S9jeS6juaIkeeahC3lhbPkuo4t5bSp5rqD5pel5b+X44CB5L+d5a2Y5pel5b+X44CB5Lmm5p62LeWPs+S4iuinki3ml6Xlv5fvvIzmiJbogIXoh6rooYzkvb/nlKhsb2flt6XlhbfmipPlj5bml6Xlv5cKICAgICAgICDlpoLmnpzltKnmuoPml6Xlv5fkuK3ljIXlkKtgamF2YS5sYW5nLk91dE9mTWVtb3J5RXJyb3Jg77yM6K+35a6J6KOF5pyA5paw5rWL6K+V54mI77yM5Zyo5YW25LuW6K6+572u6YeM5omT5byA6K6w5b2V5aCG6L2s5YKo77yM5aSN546w5bSp5rqD5ZCO5Y675YWz5LqO6YKj6YeM54K55L+d5a2Y5pel5b+X77yM54S25ZCO5Y675aSH5Lu955uu5b2V6YeM5bCGaGVhcER1bXDmlofku7blpLnph4znmoTmlofku7bmiZPljIXljovnvKnkuIDkuIvkuIrkvKDkuIrmnaUKICAgICAgcGxhY2Vob2xkZXI6ICLor7fnlKhgYGDlsIbml6Xlv5flhoXlrrnljIXoo7kiCgogIC0gdHlwZTogaW5wdXQKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDpmIXor7vniYjmnKwgLyBMZWdhZG8gdmVyc2lvbgogICAgICBwbGFjZWhvbGRlcjogIjMuMjIuMTEwODIzIgogICAgdmFsaWRhdGlvbnM6CiAgICAgIHJlcXVpcmVkOiB0cnVlCiAgLSB0eXBlOiBpbnB1dAogICAgYXR0cmlidXRlczoKICAgICAgbGFiZWw6IEFuZHJvaWTniYjmnKwgLyBBbmRyb2lkIHZlcnNpb24KICAgICAgcGxhY2Vob2xkZXI6ICJBbmRyb2lkIDEyIgogICAgdmFsaWRhdGlvbnM6CiAgICAgIHJlcXVpcmVkOiB0cnVlCiAgLSB0eXBlOiBpbnB1dAogICAgYXR0cmlidXRlczoKICAgICAgbGFiZWw6IOacuuWeiyAvIE1vZGVsCiAgICAgIHBsYWNlaG9sZGVyOiAiUmVkbWkgSzMwIFBybyIKICAgIHZhbGlkYXRpb25zOgogICAgICByZXF1aXJlZDogdHJ1ZQo=
+name: BUG提交 / BUG Report
+description: Report bugs to developers
+labels: ["BUG"]
+body:
+  - type: checkboxes
+    attributes:
+      label: 确认 / Assignments
+      description: 提交issue请确保完成以下前提，否则该issue可能被忽略 / Make sure you read checkboxs below
+      options:
+        - label: 搜索现有issues，不存在相似或相关的issue / No similar or related issues
+          required: true
+        - label: 最新[测试版](https://github.com/gedoor/legado/releases/beta)依然存在此问题 / Latest beta app does not work
+          required: true
+        - label: 此问题和Xposed、Lsposed、Magisk、手机主题、浏览器插件、无障碍服务等无关 / Make sure your machine is not touched by hook frameworks, plugins, accessibility etc
+          required: true
+
+  - type: textarea
+    attributes:
+      label: 问题描述 / Describe Bugs
+      description: |
+        非改版新增功能。请验证官方版也存在问题后去[官方区](https://github.com/gedoor/legado/issues)反馈，
+        本改版相关反馈前请确保已更新到最新版。
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 复现步骤 / How to reproduce
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: 确认 / Assignment
+      options:
+        - label: 已经提交复现所需要的附加资料 / Submit additions related with bugs
+          required: true
+  - type: textarea
+    attributes:
+      label: 其他信息 / Additions
+      description: |
+        反馈WEB书架前端问题时请提供浏览器版本信息，如Edge 129.0.2792.89
+      placeholder: "请用```将提交的内容包裹"
+
+  - type: textarea
+    attributes:
+      label: 日志提交 / Relevant log output
+      description: |
+        阅读日志位于我的-关于-崩溃日志、保存日志、书架-右上角-日志，或者自行使用log工具抓取日志
+        如果崩溃日志中包含`java.lang.OutOfMemoryError`，请安装最新测试版，在其他设置里打开记录堆转储，复现崩溃后去关于那里点保存日志，然后去备份目录里将heapDump文件夹里的文件打包压缩一下上传上来
+      placeholder: "请用```将日志内容包裹"
+
+  - type: input
+    attributes:
+      label: 阅读版本 / Legado version
+      placeholder: "3.22.110823"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Android版本 / Android version
+      placeholder: "Android 12"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: 机型 / Model
+      placeholder: "Redmi K30 Pro"
+    validations:
+      required: true

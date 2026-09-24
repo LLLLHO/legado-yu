@@ -1,1 +1,223 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvbk9iamVjdAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT05TdHJpY3QKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBEaXJlY3RMaW5rVXBsb2FkUnVsZUNvZGVjVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biByb3VuZFRyaXBzQ2Fub25pY2FsUnVsZUFuZFByZXNlcnZlc1J1bGVUZXh0KCkgewogICAgICAgIHZhbCB1cGxvYWRVcmwgPSAiaHR0cHM6Ly9leGFtcGxlLmNvbS91cGxvYWQsIHtcIm1ldGhvZFwiOlwiUE9TVFwiLFwiYm9keVwiOlwiIGEgYiBcIn0iCiAgICAgICAgdmFsIGRvd25sb2FkVXJsUnVsZSA9ICJAanM6XG4gIGNvbnN0IHVybCA9IHJlc3VsdC5kYXRhLnVybDtcbiAgcmV0dXJuIHVybDsiCiAgICAgICAgdmFsIHNvdXJjZSA9IEpzb25PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgIGFkZFByb3BlcnR5KCJ1cGxvYWRVcmwiLCB1cGxvYWRVcmwpCiAgICAgICAgICAgIGFkZFByb3BlcnR5KCJkb3dubG9hZFVybFJ1bGUiLCBkb3dubG9hZFVybFJ1bGUpCiAgICAgICAgICAgIGFkZFByb3BlcnR5KCJzdW1tYXJ5IiwgIiBub3RlICIpCiAgICAgICAgICAgIGFkZFByb3BlcnR5KCJjb21wcmVzcyIsIHRydWUpCiAgICAgICAgICAgIGFkZCgiaWdub3JlZCIsIEpzb25PYmplY3QoKS5hcHBseSB7IGFkZFByb3BlcnR5KCJ2YWx1ZSIsIDEpIH0pCiAgICAgICAgfQoKICAgICAgICB2YWwgZGVjb2RlZCA9IERpcmVjdExpbmtVcGxvYWRSdWxlQ29kZWMuZGVjb2RlKEdTT05TdHJpY3QudG9Kc29uKHNvdXJjZSkpLmdldE9yVGhyb3coKQoKICAgICAgICBhc3NlcnRFcXVhbHModXBsb2FkVXJsLCBkZWNvZGVkLnVwbG9hZFVybCkKICAgICAgICBhc3NlcnRFcXVhbHMoZG93bmxvYWRVcmxSdWxlLCBkZWNvZGVkLmRvd25sb2FkVXJsUnVsZSkKICAgICAgICBhc3NlcnRFcXVhbHMoIiBub3RlICIsIGRlY29kZWQuc3VtbWFyeSkKICAgICAgICBhc3NlcnRUcnVlKGRlY29kZWQuY29tcHJlc3MpCgogICAgICAgIHZhbCBlbmNvZGVkID0gRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5lbmNvZGUoZGVjb2RlZCkuZ2V0T3JUaHJvdygpCiAgICAgICAgdmFsIGVuY29kZWRPYmplY3QgPSBHU09OU3RyaWN0LmZyb21Kc29uKGVuY29kZWQsIEpzb25PYmplY3Q6OmNsYXNzLmphdmEpCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBzZXRPZigidXBsb2FkVXJsIiwgImRvd25sb2FkVXJsUnVsZSIsICJzdW1tYXJ5IiwgImNvbXByZXNzIiwgImV4cGlyeURhdGUiKSwKICAgICAgICAgICAgZW5jb2RlZE9iamVjdC5rZXlTZXQoKQogICAgICAgICkKICAgICAgICBhc3NlcnRFcXVhbHMoZGVjb2RlZCwgRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5kZWNvZGUoZW5jb2RlZCkuZ2V0T3JUaHJvdygpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gZGVmYXVsdHNOdWxsYWJsZU9wdGlvbmFsRmllbGRzKCkgewogICAgICAgIHZhbCBtaXNzaW5nID0gRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5kZWNvZGUoCiAgICAgICAgICAgICIiInsidXBsb2FkVXJsIjoidSIsImRvd25sb2FkVXJsUnVsZSI6ImQifSIiIgogICAgICAgICkuZ2V0T3JUaHJvdygpCiAgICAgICAgdmFsIGV4cGxpY2l0TnVsbCA9IERpcmVjdExpbmtVcGxvYWRSdWxlQ29kZWMuZGVjb2RlKAogICAgICAgICAgICAiIiJ7InVwbG9hZFVybCI6InUiLCJkb3dubG9hZFVybFJ1bGUiOiJkIiwic3VtbWFyeSI6bnVsbCwiY29tcHJlc3MiOm51bGx9IiIiCiAgICAgICAgKS5nZXRPclRocm93KCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIiLCBtaXNzaW5nLnN1bW1hcnkpCiAgICAgICAgYXNzZXJ0RmFsc2UobWlzc2luZy5jb21wcmVzcykKICAgICAgICBhc3NlcnRFcXVhbHMoIiIsIGV4cGxpY2l0TnVsbC5zdW1tYXJ5KQogICAgICAgIGFzc2VydEZhbHNlKGV4cGxpY2l0TnVsbC5jb21wcmVzcykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGV4cGlyeURhdGVEZWZhdWx0c1RvUGVybWFuZW50QW5kUm91bmRUcmlwcygpIHsKICAgICAgICB2YWwgbGVnYWN5ID0gRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5kZWNvZGUoCiAgICAgICAgICAgICIiInsidXBsb2FkVXJsIjoiaHR0cHM6Ly9leGFtcGxlLmNvbSIsImRvd25sb2FkVXJsUnVsZSI6IiQudXJsIiwic3VtbWFyeSI6IngifSIiIgogICAgICAgICkuZ2V0T3JUaHJvdygpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIGxlZ2FjeS5leHBpcnlEYXRlKQoKICAgICAgICB2YWwgZXhwaXJpbmcgPSBEaXJlY3RMaW5rVXBsb2FkLlJ1bGUoCiAgICAgICAgICAgIHVwbG9hZFVybCA9ICJodHRwczovL2V4YW1wbGUuY29tIiwKICAgICAgICAgICAgZG93bmxvYWRVcmxSdWxlID0gIiQudXJsIiwKICAgICAgICAgICAgc3VtbWFyeSA9ICJ4IiwKICAgICAgICAgICAgZXhwaXJ5RGF0ZSA9IDMwCiAgICAgICAgKQogICAgICAgIHZhbCBlbmNvZGVkID0gRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5lbmNvZGUoZXhwaXJpbmcpLmdldE9yVGhyb3coKQogICAgICAgIGFzc2VydEVxdWFscygzMCwgRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5kZWNvZGUoZW5jb2RlZCkuZ2V0T3JUaHJvdygpLmV4cGlyeURhdGUpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBuZWdhdGl2ZU9yRnJhY3Rpb25hbEV4cGlyeURhdGVJc1JlamVjdGVkKCkgewogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIERpcmVjdExpbmtVcGxvYWRSdWxlQ29kZWMuZGVjb2RlKAogICAgICAgICAgICAgICAgIiIieyJ1cGxvYWRVcmwiOiJodHRwczovL2V4YW1wbGUuY29tIiwiZG93bmxvYWRVcmxSdWxlIjoiJC51cmwiLCJzdW1tYXJ5IjoieCIsImV4cGlyeURhdGUiOi0xfSIiIgogICAgICAgICAgICApLmlzRmFpbHVyZQogICAgICAgICkKICAgICAgICBhc3NlcnRUcnVlKAogICAgICAgICAgICBEaXJlY3RMaW5rVXBsb2FkUnVsZUNvZGVjLmRlY29kZSgKICAgICAgICAgICAgICAgICIiInsidXBsb2FkVXJsIjoiaHR0cHM6Ly9leGFtcGxlLmNvbSIsImRvd25sb2FkVXJsUnVsZSI6IiQudXJsIiwic3VtbWFyeSI6IngiLCJleHBpcnlEYXRlIjoxLjV9IiIiCiAgICAgICAgICAgICkuaXNGYWlsdXJlCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gZGVjb2Rlc1N0cmljdFJ1bGVMaXN0cygpIHsKICAgICAgICB2YWwgcnVsZXMgPSBEaXJlY3RMaW5rVXBsb2FkUnVsZUNvZGVjLmRlY29kZUxpc3QoCiAgICAgICAgICAgICIiIlsKICAgICAgICAgICAgICAgIHsidXBsb2FkVXJsIjoidTEiLCJkb3dubG9hZFVybFJ1bGUiOiJkMSIsInN1bW1hcnkiOm51bGx9LAogICAgICAgICAgICAgICAgeyJ1cGxvYWRVcmwiOiJ1MiIsImRvd25sb2FkVXJsUnVsZSI6ImQyIiwiY29tcHJlc3MiOnRydWV9CiAgICAgICAgICAgIF0iIiIudHJpbUluZGVudCgpCiAgICAgICAgKS5nZXRPclRocm93KCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHJ1bGVzLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIiLCBydWxlc1swXS5zdW1tYXJ5KQogICAgICAgIGFzc2VydEZhbHNlKHJ1bGVzWzBdLmNvbXByZXNzKQogICAgICAgIGFzc2VydEVxdWFscygiIiwgcnVsZXNbMV0uc3VtbWFyeSkKICAgICAgICBhc3NlcnRUcnVlKHJ1bGVzWzFdLmNvbXByZXNzKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcmVqZWN0c01hbGZvcm1lZFJ1bGVMaXN0c0FuZEludmFsaWRNZW1iZXJzKCkgewogICAgICAgIGxpc3RPZigKICAgICAgICAgICAgInt9IiwKICAgICAgICAgICAgIm51bGwiLAogICAgICAgICAgICAiW251bGxdIiwKICAgICAgICAgICAgIlsxXSIsCiAgICAgICAgICAgICIiIlt7InVwbG9hZFVybCI6InUiLCJkb3dubG9hZFVybFJ1bGUiOm51bGx9XSIiIiwKICAgICAgICAgICAgIiIiW3sidXBsb2FkVXJsIjoidSIsImRvd25sb2FkVXJsUnVsZSI6ImQiLCJjb21wcmVzcyI6ImZhbHNlIn1dIiIiCiAgICAgICAgKS5mb3JFYWNoIHsganNvbiAtPgogICAgICAgICAgICBhc3NlcnRGYWlsdXJlV2l0aG91dE51bGxQb2ludGVyKERpcmVjdExpbmtVcGxvYWRSdWxlQ29kZWMuZGVjb2RlTGlzdChqc29uKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByZWplY3RzTWlzc2luZ051bGxPckJsYW5rUmVxdWlyZWRGaWVsZHMoKSB7CiAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAiIiJ7ImRvd25sb2FkVXJsUnVsZSI6ImQifSIiIiwKICAgICAgICAgICAgIiIieyJ1cGxvYWRVcmwiOm51bGwsImRvd25sb2FkVXJsUnVsZSI6ImQifSIiIiwKICAgICAgICAgICAgIiIieyJ1cGxvYWRVcmwiOiIiLCJkb3dubG9hZFVybFJ1bGUiOiJkIn0iIiIsCiAgICAgICAgICAgICIiInsidXBsb2FkVXJsIjoiIFx0XG4iLCJkb3dubG9hZFVybFJ1bGUiOiJkIn0iIiIsCiAgICAgICAgICAgICIiInsidXBsb2FkVXJsIjoidSJ9IiIiLAogICAgICAgICAgICAiIiJ7InVwbG9hZFVybCI6InUiLCJkb3dubG9hZFVybFJ1bGUiOm51bGx9IiIiLAogICAgICAgICAgICAiIiJ7InVwbG9hZFVybCI6InUiLCJkb3dubG9hZFVybFJ1bGUiOiIifSIiIiwKICAgICAgICAgICAgIiIieyJ1cGxvYWRVcmwiOiJ1IiwiZG93bmxvYWRVcmxSdWxlIjoiIFxyXG4ifSIiIgogICAgICAgICkuZm9yRWFjaCg6OmFzc2VydFJlamVjdGVkKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcmVqZWN0c0ZpZWxkc1dpdGhXcm9uZ0pzb25UeXBlcygpIHsKICAgICAgICBsaXN0T2YoCiAgICAgICAgICAgICIiInsidXBsb2FkVXJsIjoxLCJkb3dubG9hZFVybFJ1bGUiOiJkIn0iIiIsCiAgICAgICAgICAgICIiInsidXBsb2FkVXJsIjp0cnVlLCJkb3dubG9hZFVybFJ1bGUiOiJkIn0iIiIsCiAgICAgICAgICAgICIiInsidXBsb2FkVXJsIjoidSIsImRvd25sb2FkVXJsUnVsZSI6MX0iIiIsCiAgICAgICAgICAgICIiInsidXBsb2FkVXJsIjoidSIsImRvd25sb2FkVXJsUnVsZSI6e319IiIiLAogICAgICAgICAgICAiIiJ7InVwbG9hZFVybCI6InUiLCJkb3dubG9hZFVybFJ1bGUiOiJkIiwic3VtbWFyeSI6MX0iIiIsCiAgICAgICAgICAgICIiInsidXBsb2FkVXJsIjoidSIsImRvd25sb2FkVXJsUnVsZSI6ImQiLCJzdW1tYXJ5Ijp7fX0iIiIsCiAgICAgICAgICAgICIiInsidXBsb2FkVXJsIjoidSIsImRvd25sb2FkVXJsUnVsZSI6ImQiLCJjb21wcmVzcyI6ImZhbHNlIn0iIiIsCiAgICAgICAgICAgICIiInsidXBsb2FkVXJsIjoidSIsImRvd25sb2FkVXJsUnVsZSI6ImQiLCJjb21wcmVzcyI6MH0iIiIKICAgICAgICApLmZvckVhY2goOjphc3NlcnRSZWplY3RlZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlamVjdHNOb25PYmplY3RBbmRNYWxmb3JtZWREb2N1bWVudHMoKSB7CiAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAiIiwKICAgICAgICAgICAgIm51bGwiLAogICAgICAgICAgICAiW10iLAogICAgICAgICAgICAiXCJydWxlXCIiLAogICAgICAgICAgICAidHJ1ZSIsCiAgICAgICAgICAgICIxIiwKICAgICAgICAgICAgInsiLAogICAgICAgICAgICAiIiJ7InVwbG9hZFVybCI6InUiLCJkb3dubG9hZFVybFJ1bGUiOiJkIn0gdHJhaWxpbmciIiIKICAgICAgICApLmZvckVhY2goOjphc3NlcnRSZWplY3RlZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGVuZm9yY2VzVXRmOEpzb25TaXplQXRUaGVCb3VuZGFyeSgpIHsKICAgICAgICB2YWwgZXhhY3QgPSBqc29uV2l0aFRvdGFsQnl0ZXMoRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5NQVhfSlNPTl9CWVRFUykKICAgICAgICB2YWwgb3ZlcnNpemVkID0ganNvbldpdGhUb3RhbEJ5dGVzKERpcmVjdExpbmtVcGxvYWRSdWxlQ29kZWMuTUFYX0pTT05fQllURVMgKyAxKQoKICAgICAgICBhc3NlcnRUcnVlKERpcmVjdExpbmtVcGxvYWRSdWxlQ29kZWMuZGVjb2RlKGV4YWN0KS5pc1N1Y2Nlc3MpCiAgICAgICAgYXNzZXJ0UmVqZWN0ZWQob3ZlcnNpemVkKQoKICAgICAgICB2YWwgbXVsdGlieXRlT3ZlcnNpemVkID0gSnNvbk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgYWRkUHJvcGVydHkoInVwbG9hZFVybCIsICJ1IikKICAgICAgICAgICAgYWRkUHJvcGVydHkoImRvd25sb2FkVXJsUnVsZSIsICJkIikKICAgICAgICAgICAgYWRkUHJvcGVydHkoCiAgICAgICAgICAgICAgICAic3VtbWFyeSIsCiAgICAgICAgICAgICAgICAiXHU0RTY2Ii5yZXBlYXQoRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5NQVhfSlNPTl9CWVRFUyAvIDMpCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0UmVqZWN0ZWQoR1NPTlN0cmljdC50b0pzb24obXVsdGlieXRlT3ZlcnNpemVkKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlamVjdHNPdmVyc2l6ZWRDYW5vbmljYWxFbmNvZGluZygpIHsKICAgICAgICB2YWwgb3ZlcnNpemVkID0gRGlyZWN0TGlua1VwbG9hZC5SdWxlKAogICAgICAgICAgICB1cGxvYWRVcmwgPSAidSIsCiAgICAgICAgICAgIGRvd25sb2FkVXJsUnVsZSA9ICJkIiwKICAgICAgICAgICAgc3VtbWFyeSA9ICJ4Ii5yZXBlYXQoRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5NQVhfSlNPTl9CWVRFUyksCiAgICAgICAgICAgIGNvbXByZXNzID0gZmFsc2UKICAgICAgICApCgogICAgICAgIGFzc2VydEZhaWx1cmVXaXRob3V0TnVsbFBvaW50ZXIoRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5lbmNvZGUob3ZlcnNpemVkKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHBvbGx1dGVkUnVudGltZU51bGxzRmFpbENhbm9uaWNhbGl6YXRpb25BbmRFbmNvZGluZ1dpdGhvdXRDcmFzaGluZygpIHsKICAgICAgICBsaXN0T2YoCiAgICAgICAgICAgICIiInsidXBsb2FkVXJsIjpudWxsLCJkb3dubG9hZFVybFJ1bGUiOiJkIiwic3VtbWFyeSI6InMifSIiIiwKICAgICAgICAgICAgIiIieyJ1cGxvYWRVcmwiOiJ1IiwiZG93bmxvYWRVcmxSdWxlIjpudWxsLCJzdW1tYXJ5IjoicyJ9IiIiLAogICAgICAgICAgICAiIiJ7InVwbG9hZFVybCI6InUiLCJkb3dubG9hZFVybFJ1bGUiOiJkIiwic3VtbWFyeSI6bnVsbH0iIiIKICAgICAgICApLmZvckVhY2ggeyBqc29uIC0+CiAgICAgICAgICAgIHZhbCBwb2xsdXRlZCA9IEdTT04uZnJvbUpzb24oanNvbiwgRGlyZWN0TGlua1VwbG9hZC5SdWxlOjpjbGFzcy5qYXZhKQoKICAgICAgICAgICAgYXNzZXJ0RmFpbHVyZVdpdGhvdXROdWxsUG9pbnRlcihEaXJlY3RMaW5rVXBsb2FkUnVsZUNvZGVjLmNhbm9uaWNhbGl6ZShwb2xsdXRlZCkpCiAgICAgICAgICAgIGFzc2VydEZhaWx1cmVXaXRob3V0TnVsbFBvaW50ZXIoRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5lbmNvZGUocG9sbHV0ZWQpKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBhc3NlcnRSZWplY3RlZChqc29uOiBTdHJpbmcpIHsKICAgICAgICBhc3NlcnRGYWlsdXJlV2l0aG91dE51bGxQb2ludGVyKERpcmVjdExpbmtVcGxvYWRSdWxlQ29kZWMuZGVjb2RlKGpzb24pKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFzc2VydEZhaWx1cmVXaXRob3V0TnVsbFBvaW50ZXIocmVzdWx0OiBSZXN1bHQ8Kj4pIHsKICAgICAgICBhc3NlcnRUcnVlKCJFeHBlY3RlZCB2YWxpZGF0aW9uIHRvIGZhaWwiLCByZXN1bHQuaXNGYWlsdXJlKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICAiVmFsaWRhdGlvbiBsZWFrZWQgYSBOdWxsUG9pbnRlckV4Y2VwdGlvbiIsCiAgICAgICAgICAgIHJlc3VsdC5leGNlcHRpb25Pck51bGwoKSBpcyBOdWxsUG9pbnRlckV4Y2VwdGlvbgogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBqc29uV2l0aFRvdGFsQnl0ZXModG90YWxCeXRlczogSW50KTogU3RyaW5nIHsKICAgICAgICB2YWwgcHJlZml4ID0gIntcInVwbG9hZFVybFwiOlwidVwiLFwiZG93bmxvYWRVcmxSdWxlXCI6XCJkXCIsXCJzdW1tYXJ5XCI6XCIiCiAgICAgICAgdmFsIHN1ZmZpeCA9ICJcIixcImNvbXByZXNzXCI6ZmFsc2V9IgogICAgICAgIHZhbCBjb250ZW50Qnl0ZXMgPSB0b3RhbEJ5dGVzIC0gcHJlZml4Lmxlbmd0aCAtIHN1ZmZpeC5sZW5ndGgKICAgICAgICByZXF1aXJlKGNvbnRlbnRCeXRlcyA+PSAwKQogICAgICAgIHJldHVybiBwcmVmaXggKyAieCIucmVwZWF0KGNvbnRlbnRCeXRlcykgKyBzdWZmaXgKICAgIH0KfQo=
+package io.legado.app.help
+
+import com.google.gson.JsonObject
+import io.legado.app.utils.GSON
+import io.legado.app.utils.GSONStrict
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class DirectLinkUploadRuleCodecTest {
+
+    @Test
+    fun roundTripsCanonicalRuleAndPreservesRuleText() {
+        val uploadUrl = "https://example.com/upload, {\"method\":\"POST\",\"body\":\" a b \"}"
+        val downloadUrlRule = "@js:\n  const url = result.data.url;\n  return url;"
+        val source = JsonObject().apply {
+            addProperty("uploadUrl", uploadUrl)
+            addProperty("downloadUrlRule", downloadUrlRule)
+            addProperty("summary", " note ")
+            addProperty("compress", true)
+            add("ignored", JsonObject().apply { addProperty("value", 1) })
+        }
+
+        val decoded = DirectLinkUploadRuleCodec.decode(GSONStrict.toJson(source)).getOrThrow()
+
+        assertEquals(uploadUrl, decoded.uploadUrl)
+        assertEquals(downloadUrlRule, decoded.downloadUrlRule)
+        assertEquals(" note ", decoded.summary)
+        assertTrue(decoded.compress)
+
+        val encoded = DirectLinkUploadRuleCodec.encode(decoded).getOrThrow()
+        val encodedObject = GSONStrict.fromJson(encoded, JsonObject::class.java)
+        assertEquals(
+            setOf("uploadUrl", "downloadUrlRule", "summary", "compress", "expiryDate"),
+            encodedObject.keySet()
+        )
+        assertEquals(decoded, DirectLinkUploadRuleCodec.decode(encoded).getOrThrow())
+    }
+
+    @Test
+    fun defaultsNullableOptionalFields() {
+        val missing = DirectLinkUploadRuleCodec.decode(
+            """{"uploadUrl":"u","downloadUrlRule":"d"}"""
+        ).getOrThrow()
+        val explicitNull = DirectLinkUploadRuleCodec.decode(
+            """{"uploadUrl":"u","downloadUrlRule":"d","summary":null,"compress":null}"""
+        ).getOrThrow()
+
+        assertEquals("", missing.summary)
+        assertFalse(missing.compress)
+        assertEquals("", explicitNull.summary)
+        assertFalse(explicitNull.compress)
+    }
+
+    @Test
+    fun expiryDateDefaultsToPermanentAndRoundTrips() {
+        val legacy = DirectLinkUploadRuleCodec.decode(
+            """{"uploadUrl":"https://example.com","downloadUrlRule":"$.url","summary":"x"}"""
+        ).getOrThrow()
+        assertEquals(0, legacy.expiryDate)
+
+        val expiring = DirectLinkUpload.Rule(
+            uploadUrl = "https://example.com",
+            downloadUrlRule = "$.url",
+            summary = "x",
+            expiryDate = 30
+        )
+        val encoded = DirectLinkUploadRuleCodec.encode(expiring).getOrThrow()
+        assertEquals(30, DirectLinkUploadRuleCodec.decode(encoded).getOrThrow().expiryDate)
+    }
+
+    @Test
+    fun negativeOrFractionalExpiryDateIsRejected() {
+        assertTrue(
+            DirectLinkUploadRuleCodec.decode(
+                """{"uploadUrl":"https://example.com","downloadUrlRule":"$.url","summary":"x","expiryDate":-1}"""
+            ).isFailure
+        )
+        assertTrue(
+            DirectLinkUploadRuleCodec.decode(
+                """{"uploadUrl":"https://example.com","downloadUrlRule":"$.url","summary":"x","expiryDate":1.5}"""
+            ).isFailure
+        )
+    }
+
+    @Test
+    fun decodesStrictRuleLists() {
+        val rules = DirectLinkUploadRuleCodec.decodeList(
+            """[
+                {"uploadUrl":"u1","downloadUrlRule":"d1","summary":null},
+                {"uploadUrl":"u2","downloadUrlRule":"d2","compress":true}
+            ]""".trimIndent()
+        ).getOrThrow()
+
+        assertEquals(2, rules.size)
+        assertEquals("", rules[0].summary)
+        assertFalse(rules[0].compress)
+        assertEquals("", rules[1].summary)
+        assertTrue(rules[1].compress)
+    }
+
+    @Test
+    fun rejectsMalformedRuleListsAndInvalidMembers() {
+        listOf(
+            "{}",
+            "null",
+            "[null]",
+            "[1]",
+            """[{"uploadUrl":"u","downloadUrlRule":null}]""",
+            """[{"uploadUrl":"u","downloadUrlRule":"d","compress":"false"}]"""
+        ).forEach { json ->
+            assertFailureWithoutNullPointer(DirectLinkUploadRuleCodec.decodeList(json))
+        }
+    }
+
+    @Test
+    fun rejectsMissingNullOrBlankRequiredFields() {
+        listOf(
+            """{"downloadUrlRule":"d"}""",
+            """{"uploadUrl":null,"downloadUrlRule":"d"}""",
+            """{"uploadUrl":"","downloadUrlRule":"d"}""",
+            """{"uploadUrl":" \t\n","downloadUrlRule":"d"}""",
+            """{"uploadUrl":"u"}""",
+            """{"uploadUrl":"u","downloadUrlRule":null}""",
+            """{"uploadUrl":"u","downloadUrlRule":""}""",
+            """{"uploadUrl":"u","downloadUrlRule":" \r\n"}"""
+        ).forEach(::assertRejected)
+    }
+
+    @Test
+    fun rejectsFieldsWithWrongJsonTypes() {
+        listOf(
+            """{"uploadUrl":1,"downloadUrlRule":"d"}""",
+            """{"uploadUrl":true,"downloadUrlRule":"d"}""",
+            """{"uploadUrl":"u","downloadUrlRule":1}""",
+            """{"uploadUrl":"u","downloadUrlRule":{}}""",
+            """{"uploadUrl":"u","downloadUrlRule":"d","summary":1}""",
+            """{"uploadUrl":"u","downloadUrlRule":"d","summary":{}}""",
+            """{"uploadUrl":"u","downloadUrlRule":"d","compress":"false"}""",
+            """{"uploadUrl":"u","downloadUrlRule":"d","compress":0}"""
+        ).forEach(::assertRejected)
+    }
+
+    @Test
+    fun rejectsNonObjectAndMalformedDocuments() {
+        listOf(
+            "",
+            "null",
+            "[]",
+            "\"rule\"",
+            "true",
+            "1",
+            "{",
+            """{"uploadUrl":"u","downloadUrlRule":"d"} trailing"""
+        ).forEach(::assertRejected)
+    }
+
+    @Test
+    fun enforcesUtf8JsonSizeAtTheBoundary() {
+        val exact = jsonWithTotalBytes(DirectLinkUploadRuleCodec.MAX_JSON_BYTES)
+        val oversized = jsonWithTotalBytes(DirectLinkUploadRuleCodec.MAX_JSON_BYTES + 1)
+
+        assertTrue(DirectLinkUploadRuleCodec.decode(exact).isSuccess)
+        assertRejected(oversized)
+
+        val multibyteOversized = JsonObject().apply {
+            addProperty("uploadUrl", "u")
+            addProperty("downloadUrlRule", "d")
+            addProperty(
+                "summary",
+                "\u4E66".repeat(DirectLinkUploadRuleCodec.MAX_JSON_BYTES / 3)
+            )
+        }
+        assertRejected(GSONStrict.toJson(multibyteOversized))
+    }
+
+    @Test
+    fun rejectsOversizedCanonicalEncoding() {
+        val oversized = DirectLinkUpload.Rule(
+            uploadUrl = "u",
+            downloadUrlRule = "d",
+            summary = "x".repeat(DirectLinkUploadRuleCodec.MAX_JSON_BYTES),
+            compress = false
+        )
+
+        assertFailureWithoutNullPointer(DirectLinkUploadRuleCodec.encode(oversized))
+    }
+
+    @Test
+    fun pollutedRuntimeNullsFailCanonicalizationAndEncodingWithoutCrashing() {
+        listOf(
+            """{"uploadUrl":null,"downloadUrlRule":"d","summary":"s"}""",
+            """{"uploadUrl":"u","downloadUrlRule":null,"summary":"s"}""",
+            """{"uploadUrl":"u","downloadUrlRule":"d","summary":null}"""
+        ).forEach { json ->
+            val polluted = GSON.fromJson(json, DirectLinkUpload.Rule::class.java)
+
+            assertFailureWithoutNullPointer(DirectLinkUploadRuleCodec.canonicalize(polluted))
+            assertFailureWithoutNullPointer(DirectLinkUploadRuleCodec.encode(polluted))
+        }
+    }
+
+    private fun assertRejected(json: String) {
+        assertFailureWithoutNullPointer(DirectLinkUploadRuleCodec.decode(json))
+    }
+
+    private fun assertFailureWithoutNullPointer(result: Result<*>) {
+        assertTrue("Expected validation to fail", result.isFailure)
+        assertFalse(
+            "Validation leaked a NullPointerException",
+            result.exceptionOrNull() is NullPointerException
+        )
+    }
+
+    private fun jsonWithTotalBytes(totalBytes: Int): String {
+        val prefix = "{\"uploadUrl\":\"u\",\"downloadUrlRule\":\"d\",\"summary\":\""
+        val suffix = "\",\"compress\":false}"
+        val contentBytes = totalBytes - prefix.length - suffix.length
+        require(contentBytes >= 0)
+        return prefix + "x".repeat(contentBytes) + suffix
+    }
+}

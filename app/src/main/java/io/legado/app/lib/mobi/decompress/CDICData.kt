@@ -1,1 +1,6 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmRlY29tcHJlc3MKCmNsYXNzIENESUNFbnRyeSgKICAgIHZhciBkYXRhOiBCeXRlQXJyYXksCiAgICB2YXIgZGVjb21wcmVzc2VkOiBCb29sZWFuCikK
+package io.legado.app.lib.mobi.decompress
+
+class CDICEntry(
+    var data: ByteArray,
+    var decompressed: Boolean
+)

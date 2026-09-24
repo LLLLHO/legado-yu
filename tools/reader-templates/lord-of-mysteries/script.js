@@ -1,1 +1,172 @@
-KGZ1bmN0aW9uICgpIHsKICAndXNlIHN0cmljdCc7CiAgdmFyIGNhcmRzID0gWwogICAgWycwJywn5oSa6ICFJywnVEhFIEZPT0wnLCflkK/nqIsgwrcg6Ieq55SxIMK3IOaXoOmZkOWPr+iDvScsJ+WRvei/kOWni+S6juWwmuacqui4j+WHuueahOmCo+S4gOatpeOAgiddLAogICAgWydJJywn6a2U5pyv5biIJywnVEhFIE1BR0lDSUFOJywn5oSP5b+XIMK3IOWIm+mAoCDCtyDkuIfnianliJ3lp4snLCforqnlsJrmnKrmiJDlvaLnmoTlv7XlpLTmi6XmnInlvaLnirbjgIInXSwKICAgIFsnSUknLCflpbPnpa3lj7gnLCdUSEUgSElHSCBQUklFU1RFU1MnLCfnm7Top4kgwrcg56eY5a+GIMK3IOmdmem7mOS5i+mXqCcsJ+etlOahiOiXj+WcqOacquabvuivtOWHuueahOWNiuWPpeivnemHjOOAgiddLAogICAgWydJSUknLCfnmoflkI4nLCdUSEUgRU1QUkVTUycsJ+S4sOmltiDCtyDnlJ/plb8gwrcg5rip5p+U5Yqb6YePJywn5q+P5LiA54mH6I2S5Y6f6YO95pyJ6Ieq5bex55qE5pil5aSp44CCJ10sCiAgICBbJ0lWJywn55qH5bidJywnVEhFIEVNUEVST1InLCfnp6nluo8gwrcg5a6I5oqkIMK3IOWdmuWumuaEj+W/lycsJ+WcqOmjjuaatOe7j+i/h+S5i+WkhOW7uueri+iHquW3seeahOWbveW6puOAgiddLAogICAgWydWJywn5pWZ55qHJywnVEhFIEhJRVJPUEhBTlQnLCfkvKDmib8gwrcg5L+h5b+1IMK3IOWPpOiAgeWbnuWjsCcsJ+e/u+W8gOaXp+aXpeeahOS5pu+8jOWQrOingeaWsOeahOWbnuWTjeOAgiddLAogICAgWydWSScsJ+aBi+S6uicsJ1RIRSBMT1ZFUlMnLCfogZTnu5Mgwrcg5oqJ5oupIMK3IOW/g+S5i+aJgOWQkScsJ+S4pOadoeWRvei/kOWcqOWQjOS4gOS4qui3r+WPo+S6pOS8muOAgiddLAogICAgWydWSUknLCfmiJjovaYnLCdUSEUgQ0hBUklPVCcsJ+W+gemAlCDCtyDlhrPlv4Mgwrcg5YmN6KGM5LmL5YqbJywn56m/6L+H6L+36Zu+77yM5pa55ZCR5LuN5o+h5Zyo5omL5Lit44CCJ10sCiAgICBbJ1ZJSUknLCflipvph48nLCdTVFJFTkdUSCcsJ+WLh+awlCDCtyDmuKnmn5Qgwrcg5YaF5Zyo5LmL5YWJJywn55yf5q2j55qE5Yqb6YeP77yM5Lmf5Y+v5Lul5aaC5q2k5a6J6Z2Z44CCJ10sCiAgICBbJ0lYJywn6ZqQ6ICFJywnVEhFIEhFUk1JVCcsJ+eLrOihjCDCtyDmsYLntKIgwrcg54Gv54Gr5pyq54GtJywn5LiA55uP54Gv77yM6Laz5Lul54Wn5Lqu5LiL5LiA5q2l44CCJ10sCiAgICBbJ1gnLCflkb3ov5DkuYvova4nLCdXSEVFTCBPRiBGT1JUVU5FJywn5rWB6L2sIMK3IOWlkeacuiDCtyDlkb3ov5Dlm57njq8nLCfpvb/ova7ovazliqjvvIzmlYXkuovmnaXliLDmlrDnmoTliLvluqbjgIInXSwKICAgIFsnWEknLCfmraPkuYknLCdKVVNUSUNFJywn5bmz6KGhIMK3IOecn+ebuCDCtyDml6Dlo7DlpKnnp6QnLCfmiYDmnInpgInmi6nvvIzpg73mnInoh6rlt7HnmoTph43ph4/jgIInXSwKICAgIFsnWElJJywn5YCS5ZCK5Lq6JywnVEhFIEhBTkdFRCBNQU4nLCflgJLmgqwgwrcg562J5b6FIMK3IOaNouS4gOenjeWHneinhicsJ+iuqeS4lueVjOWAkui/h+adpe+8jOetlOahiOS+v+aYvuWHuui9ruW7k+OAgiddLAogICAgWydYSUlJJywn5q2756WeJywnREVBVEgnLCflkYrliKsgwrcg6JyV5Y+YIMK3IOaWsOeahOm7juaYjicsJ+S4gOmhteiQveW5le+8jOWPpuS4gOmhteato+WcqOWxleW8gOOAgiddLAogICAgWydYSVYnLCfoioLliLYnLCdURU1QRVJBTkNFJywn5Lqk6J6NIMK3IOW5s+WSjCDCtyDmgbDlpoLlhbbliIYnLCforqnnm7jlj43nmoTmsrPmtYHmsYfmiJDlkIzkuIDniYfmtbfjgIInXSwKICAgIFsnWFYnLCfmgbbprZQnLCdUSEUgREVWSUwnLCfmrLLmnJsgwrcg576B57uKIMK3IOeci+a4heaet+mUgScsJ+i+qOiupOm7keaal++8jOS5n+aYr+WcqOWvu+aJvuWHuuWPo+OAgiddLAogICAgWydYVkknLCfpq5jloZQnLCdUSEUgVE9XRVInLCfmg4rlj5ggwrcg56C05bGAIMK3IOecn+ebuOmZjeS4tCcsJ+mXqueUteS5i+WQju+8jOWkqeepuuavlOS7juWJjeabtOi+vemYlOOAgiddLAogICAgWydYVklJJywn5pif5pifJywnVEhFIFNUQVInLCfluIzmnJsgwrcg54G15oSfIMK3IOmVv+WknOW+ruWFiScsJ+mBpei/nOeahOaYn++8jOS5n+iDveaIkOS4uuiIquagh+OAgiddLAogICAgWydYVklJSScsJ+aciOS6ricsJ1RIRSBNT09OJywn5qKm5aKDIMK3IOi/t+mbviDCtyDmva7msZDkvY7or60nLCfmsr/nnYDmnIjlhYnvvIzotbDov4flsJrmnKrnn6XmmZPnmoTot6/jgIInXSwKICAgIFsnWElYJywn5aSq6ZizJywnVEhFIFNVTicsJ+WFieaYjiDCtyDllpzmgqYgwrcg5LiH54mp55Sf6L6JJywn6ZW/5aSc57uI5pyJ5bC95aS077yM5pWF5LqL5LuN5Zyo5Y+R5YWJ44CCJ10sCiAgICBbJ1hYJywn5a6h5YikJywnSlVER0VNRU5UJywn6KeJ6YaSIMK3IOWPrOWUpCDCtyDlho3mrKHlkK/nqIsnLCfov5zlpITnmoTpkp/lo7DvvIzllKTphpLmsonnnaHnmoTlkI3lrZfjgIInXSwKICAgIFsnWFhJJywn5LiW55WMJywnVEhFIFdPUkxEJywn5ZyG5ruhIMK3IOiBlOe7kyDCtyDml6DlsL3ml4XnqIsnLCfotbDov4fkuIDkuKrkuJbnlYzvvIzlho3nv7vlvIDkuIvkuIDkuKrjgIInXQogIF07CiAgdmFyIGNoYXB0ZXJTZWVkID0gMCwgZmlyc3RDYXJkID0gMCwgc3ByZWFkID0gMCwgY29tcGFuaW9ucyA9IFs3LCAxNF07CiAgdmFyIGRpc3BsYXllZFBhZ2VzID0gW10sIGNsb2NrQnVja2V0ID0gLTEsIHBoYXNlTGFiZWwgPSAn57uv57qi6ZW/5aScJywgbG9hZGVkQXJ0ID0ge307CiAgdmFyIHNreVN0b3BzID0gWwogICAgWzAsJyMxMzE3MjknLCcjYTI0OTYwJ10sIFszMDAsJyMyNTI0M2EnLCcjYWQ3Nzk2J10sIFs0NTAsJyMzNzQzNTAnLCcjY2RhODgyJ10sCiAgICBbNjAwLCcjMjkzZDQ3JywnI2QzYmQ4NyddLCBbOTYwLCcjMzM0MDRhJywnI2MwOTg2NSddLCBbMTA4MCwnIzM1MmIzYicsJyNjMDc0NjInXSwKICAgIFsxMjAwLCcjMWMxZDMxJywnI2E2NTM2OCddLCBbMTQ0MCwnIzEzMTcyOScsJyNhMjQ5NjAnXQogIF07CiAgZnVuY3Rpb24gaGFzaCh2YWx1ZSkgewogICAgdmFyIHJlc3VsdCA9IDIxNjYxMzYyNjE7CiAgICBmb3IgKHZhciBpID0gMDsgaSA8IHZhbHVlLmxlbmd0aDsgaSsrKSByZXN1bHQgPSBNYXRoLmltdWwocmVzdWx0IF4gdmFsdWUuY2hhckNvZGVBdChpKSwgMTY3Nzc2MTkpOwogICAgLy8gTWl4IHRoZSBoaWdoIGJpdHMgdG9vOiByZXBlYXRlZCBjaGFwdGVyIG1ldGFkYXRhIG11c3Qgbm90IHJlc3RyaWN0IHRoZQogICAgLy8gZHJhdyB0byBvbmx5IGV2ZW4gb3Igb2RkIGNhcmRzIGluIHRoZSAyMi1jYXJkIGRlY2suCiAgICByZXN1bHQgPSBNYXRoLmltdWwocmVzdWx0IF4gKHJlc3VsdCA+Pj4gMTYpLCAweDg1ZWJjYTZiKTsKICAgIHJlc3VsdCA9IE1hdGguaW11bChyZXN1bHQgXiAocmVzdWx0ID4+PiAxMyksIDB4YzJiMmFlMzUpOwogICAgcmV0dXJuIChyZXN1bHQgXiAocmVzdWx0ID4+PiAxNikpID4+PiAwOwogIH0KICBmdW5jdGlvbiB0ZXh0KHBhZ2UsIHNlbGVjdG9yLCB2YWx1ZSkgewogICAgdmFyIG5vZGUgPSBwYWdlLnF1ZXJ5U2VsZWN0b3Ioc2VsZWN0b3IpOwogICAgaWYgKG5vZGUgJiYgbm9kZS50ZXh0Q29udGVudCAhPT0gdmFsdWUpIG5vZGUudGV4dENvbnRlbnQgPSB2YWx1ZTsKICB9CiAgZnVuY3Rpb24gYmxlbmQoYSwgYiwgYW1vdW50KSB7CiAgICByZXR1cm4gJyMnICsgWzEsIDMsIDVdLm1hcChmdW5jdGlvbiAoc3RhcnQpIHsKICAgICAgdmFyIHggPSBwYXJzZUludChhLnNsaWNlKHN0YXJ0LCBzdGFydCArIDIpLCAxNiksIHkgPSBwYXJzZUludChiLnNsaWNlKHN0YXJ0LCBzdGFydCArIDIpLCAxNik7CiAgICAgIHJldHVybiAoJzAnICsgTWF0aC5yb3VuZCh4ICsgKHkgLSB4KSAqIGFtb3VudCkudG9TdHJpbmcoMTYpKS5zbGljZSgtMik7CiAgICB9KS5qb2luKCcnKTsKICB9CiAgZnVuY3Rpb24gdXBkYXRlQ2xvY2soKSB7CiAgICAvLyBOYXRpdmUgbGl2ZSwgcHJlZmV0Y2hlZCBhbmQgcGVyc2lzdGVkIHBhZ2VzIGFsbCB1c2UgdGhlIHNhbWUgY2xvY2sgYnVja2V0LgogICAgLy8gTG9jYWwtY2xvY2sgZmFsbGJhY2sgaXMgZGVsaWJlcmF0ZWx5IGluZWxpZ2libGUgZm9yIGRpc2sgc25hcHNob3RzLgogICAgdmFyIG1hdGNoID0gU3RyaW5nKHJlYWRlclRlbXBsYXRlLmZpZWxkcy50aW1lIHx8ICcnKS50cmltKCkubWF0Y2goL14oWzAxXT9cZHwyWzAtM10pWzrvvJpdKFswLTVdXGQpJC8pOwogICAgdmFyIG5vdyA9IG1hdGNoID8gbnVsbCA6IG5ldyBEYXRlKCk7CiAgICB2YXIgbWludXRlID0gbWF0Y2ggPyBOdW1iZXIobWF0Y2hbMV0pICogNjAgKyBOdW1iZXIobWF0Y2hbMl0pIDogbm93LmdldEhvdXJzKCkgKiA2MCArIG5vdy5nZXRNaW51dGVzKCk7CiAgICBtaW51dGUgPSBNYXRoLmZsb29yKG1pbnV0ZSAvIDE1KSAqIDE1OwogICAgaWYgKG1pbnV0ZSA9PT0gY2xvY2tCdWNrZXQpIHJldHVybjsKICAgIGNsb2NrQnVja2V0ID0gbWludXRlOwogICAgdmFyIGRheSA9IG1pbnV0ZSA+PSAzNjAgJiYgbWludXRlIDwgMTA4MDsKICAgIHZhciBwaGFzZSA9IG1pbnV0ZSA+PSAzMDAgJiYgbWludXRlIDwgNDgwID8gJ2Rhd24nIDogbWludXRlID49IDQ4MCAmJiBtaW51dGUgPCAxMDIwID8gJ2RheScgOiBtaW51dGUgPj0gMTAyMCAmJiBtaW51dGUgPCAxMjAwID8gJ2R1c2snIDogJ25pZ2h0JzsKICAgIHBoYXNlTGFiZWwgPSB7ZGF3bjon5pmo6Zu+5Yid5ZCvJywgZGF5Oifml6XlhYnmiYvmnK0nLCBkdXNrOifmmq7oibLmnaXkv6EnLCBuaWdodDon57uv57qi6ZW/5aScJ31bcGhhc2VdOwogICAgdmFyIHJvb3QgPSBkb2N1bWVudC5kb2N1bWVudEVsZW1lbnQsIHN0b3AgPSAwOwogICAgd2hpbGUgKHN0b3AgPCBza3lTdG9wcy5sZW5ndGggLSAyICYmIG1pbnV0ZSA+IHNreVN0b3BzW3N0b3AgKyAxXVswXSkgc3RvcCsrOwogICAgdmFyIGEgPSBza3lTdG9wc1tzdG9wXSwgYiA9IHNreVN0b3BzW3N0b3AgKyAxXSwgYW1vdW50ID0gKG1pbnV0ZSAtIGFbMF0pIC8gKGJbMF0gLSBhWzBdKTsKICAgIHZhciBwcm9ncmVzcyA9IGRheSA/IChtaW51dGUgLSAzNjApIC8gNzIwIDogKChtaW51dGUgKyAzNjApICUgMTQ0MCkgLyA3MjA7CiAgICByb290LnNldEF0dHJpYnV0ZSgnZGF0YS1sbS1waGFzZScsIHBoYXNlKTsKICAgIHJvb3Quc2V0QXR0cmlidXRlKCdkYXRhLWxtLWNlbGVzdGlhbCcsIGRheSA/ICdzdW4nIDogJ21vb24nKTsKICAgIHJvb3Quc2V0QXR0cmlidXRlKCdkYXRhLWxtLWNsb2NrJywgU3RyaW5nKG1pbnV0ZSkpOwogICAgcm9vdC5zdHlsZS5zZXRQcm9wZXJ0eSgnLS1sbS1za3ktdG9wJywgYmxlbmQoYVsxXSwgYlsxXSwgYW1vdW50KSk7CiAgICByb290LnN0eWxlLnNldFByb3BlcnR5KCctLWxtLXNreS1nbG93JywgYmxlbmQoYVsyXSwgYlsyXSwgYW1vdW50KSArICc2NicpOwogICAgcm9vdC5zdHlsZS5zZXRQcm9wZXJ0eSgnLS1sbS1jZWxlc3RpYWwteCcsICg0MyArIHByb2dyZXNzICogNDApLnRvRml4ZWQoMykgKyAnJScpOwogICAgcm9vdC5zdHlsZS5zZXRQcm9wZXJ0eSgnLS1sbS1jZWxlc3RpYWwteScsICgyOSAtIE1hdGguc2luKHByb2dyZXNzICogTWF0aC5QSSkgKiAxOCkudG9GaXhlZCgzKSArICclJyk7CiAgICBkaXNwbGF5ZWRQYWdlcy5mb3JFYWNoKGZ1bmN0aW9uIChwYWdlKSB7IHRleHQocGFnZSwgJy5sbS1waGFzZS1sYWJlbCcsIHBoYXNlTGFiZWwpOyB9KTsKICB9CiAgZnVuY3Rpb24gYXJ0KG5vZGUsIGluZGV4LCBsYXJnZSkgewogICAgaWYgKCFub2RlKSByZXR1cm47CiAgICBub2RlLnNldEF0dHJpYnV0ZSgnZGF0YS1sbS1hcnQtc2l6ZScsIGxhcmdlID8gJ2FydCcgOiAndGh1bWInKTsKICAgIG5vZGUuc2V0QXR0cmlidXRlKCdkYXRhLWxtLWFydCcsIFN0cmluZyhpbmRleCkpOwogIH0KICBmdW5jdGlvbiBwcmVwYXJlQXJ0KG5vZGUpIHsKICAgIHZhciBrZXkgPSBub2RlLmdldEF0dHJpYnV0ZSgnZGF0YS1sbS1hcnQtc2l6ZScpICsgJy0nICsgbm9kZS5nZXRBdHRyaWJ1dGUoJ2RhdGEtbG0tYXJ0Jyk7CiAgICBpZiAobG9hZGVkQXJ0W2tleV0pIHJldHVybiBsb2FkZWRBcnRba2V5XTsKICAgIHZhciB2YWx1ZSA9IGdldENvbXB1dGVkU3R5bGUobm9kZSkuYmFja2dyb3VuZEltYWdlLCB1cmwgPSB2YWx1ZS5zbGljZSg0LCAtMSkudHJpbSgpOwogICAgaWYgKHVybC5jaGFyQXQoMCkgPT09ICciJyB8fCB1cmwuY2hhckF0KDApID09PSAiJyIpIHVybCA9IHVybC5zbGljZSgxLCAtMSk7CiAgICBsb2FkZWRBcnRba2V5XSA9IG5ldyBQcm9taXNlKGZ1bmN0aW9uIChyZXNvbHZlLCByZWplY3QpIHsKICAgICAgdmFyIGltYWdlID0gbmV3IEltYWdlKCk7CiAgICAgIGltYWdlLm9ubG9hZCA9IGZ1bmN0aW9uICgpIHsKICAgICAgICBpZiAodHlwZW9mIGltYWdlLmRlY29kZSA9PT0gJ2Z1bmN0aW9uJykgaW1hZ2UuZGVjb2RlKCkudGhlbihyZXNvbHZlLCByZWplY3QpOyBlbHNlIHJlc29sdmUoKTsKICAgICAgfTsKICAgICAgaW1hZ2Uub25lcnJvciA9IGZ1bmN0aW9uICgpIHsgcmVqZWN0KG5ldyBFcnJvcignVW5hYmxlIHRvIGRlY29kZSBidW5kbGVkIHRhcm90IGFydDogJyArIGtleSkpOyB9OwogICAgICBpbWFnZS5zcmMgPSB1cmw7CiAgICB9KTsKICAgIHJldHVybiBsb2FkZWRBcnRba2V5XTsKICB9CiAgcmVhZGVyVGVtcGxhdGUub24oJ2JlZm9yZUxheW91dCcsIGZ1bmN0aW9uICgpIHsKICAgIHZhciBmaXJzdCA9IHRydWU7CiAgICBBcnJheS5wcm90b3R5cGUuZm9yRWFjaC5jYWxsKHJlYWRlclRlbXBsYXRlLnNvdXJjZS5xdWVyeVNlbGVjdG9yQWxsKCcucmVhZGVyLXBhcmFncmFwaCcpLCBmdW5jdGlvbiAocCkgewogICAgICB2YXIgdmFsdWUgPSBwLnRleHRDb250ZW50LnRyaW0oKSwgc2NlbmUgPSAvXlsq77yK4oC7wrfigKLigJRfXC1cc117Myx9JC8udGVzdCh2YWx1ZSk7CiAgICAgIHAuY2xhc3NMaXN0LnRvZ2dsZSgnbG0tc2NlbmUnLCBzY2VuZSk7CiAgICAgIHAuY2xhc3NMaXN0LnRvZ2dsZSgnbG0tZGlhbG9ndWUnLCAvXlvigJzigJjjgIzjgI4iXHg2MF0vLnRlc3QodmFsdWUpKTsKICAgICAgcC5jbGFzc0xpc3QudG9nZ2xlKCdsbS1sZWFkJywgZmlyc3QgJiYgISF2YWx1ZSAmJiAhc2NlbmUpOwogICAgICBpZiAodmFsdWUgJiYgIXNjZW5lKSBmaXJzdCA9IGZhbHNlOwogICAgfSk7CiAgICBBcnJheS5wcm90b3R5cGUuZm9yRWFjaC5jYWxsKHJlYWRlclRlbXBsYXRlLnNvdXJjZS5xdWVyeVNlbGVjdG9yQWxsKCcucmVhZGVyLWNoYXB0ZXItdGl0bGUnKSwgZnVuY3Rpb24gKHRpdGxlKSB7CiAgICAgIHZhciBtYXRjaCA9IHRpdGxlLnRleHRDb250ZW50Lm1hdGNoKC/nrKxccyooW17nq6Dlm57oioLljbdcc117MSwxNn0pXHMqW+eroOWbnuiKguWNt10vKTsKICAgICAgdGl0bGUuc2V0QXR0cmlidXRlKCdkYXRhLWxtLWNoYXB0ZXInLCBtYXRjaCA/IG1hdGNoWzFdIDogJ05FVyBDSEFQVEVSJyk7CiAgICB9KTsKICAgIC8vIEEgY2hhcHRlciBkcmF3cyBhIHJlcHJvZHVjaWJsZSBzcHJlYWQuIFJlZmxvdyBhbmQgb2Zmc2NyZWVuIHJlbmRlcmVycwogICAgLy8gYWx3YXlzIGRyYXcgdGhlIHNhbWUgY2FyZHM7IG1vdmluZyBiZXR3ZWVuIHBhZ2VzIG5ldmVyIHNodWZmbGVzIHRoZW0uCiAgICB2YXIgaGVhZGluZyA9IHJlYWRlclRlbXBsYXRlLnNvdXJjZS5xdWVyeVNlbGVjdG9yKCcucmVhZGVyLWNoYXB0ZXItdGl0bGUnKTsKICAgIGNoYXB0ZXJTZWVkID0gaGFzaChTdHJpbmcocmVhZGVyVGVtcGxhdGUuZmllbGRzLmJvb2tOYW1lIHx8ICcnKSArICdcdTAwMDAnICsKICAgICAgU3RyaW5nKHJlYWRlclRlbXBsYXRlLmZpZWxkcy5jaGFwdGVyVGl0bGUgfHwgJycpICsgJ1x1MDAwMCcgKyAoaGVhZGluZyA/IGhlYWRpbmcudGV4dENvbnRlbnQgOiAnJykpOwogICAgZmlyc3RDYXJkID0gY2hhcHRlclNlZWQgJSBjYXJkcy5sZW5ndGg7CiAgICBzcHJlYWQgPSAoY2hhcHRlclNlZWQgPj4+IDgpICUgMzsKICAgIGNvbXBhbmlvbnMgPSBbKGZpcnN0Q2FyZCArIDUgKyAoY2hhcHRlclNlZWQgPj4+IDEyKSAlIDYpICUgY2FyZHMubGVuZ3RoLAogICAgICAoZmlyc3RDYXJkICsgMTMgKyAoY2hhcHRlclNlZWQgPj4+IDE4KSAlIDgpICUgY2FyZHMubGVuZ3RoXTsKICAgIHVwZGF0ZUNsb2NrKCk7CiAgfSk7CiAgZnVuY3Rpb24gc3luYyhwYWdlLCBpbmRleCwgY291bnQpIHsKICAgIGlmICghcGFnZSkgcmV0dXJuOwogICAgdmFyIGtleSA9IGNoYXB0ZXJTZWVkICsgJy8nICsgaW5kZXggKyAnLycgKyBjb3VudDsKICAgIGlmIChwYWdlLmdldEF0dHJpYnV0ZSgnZGF0YS1sbS1wb3NpdGlvbicpID09PSBrZXkpIHJldHVybjsKICAgIHBhZ2Uuc2V0QXR0cmlidXRlKCdkYXRhLWxtLXBvc2l0aW9uJywga2V5KTsKICAgIHBhZ2Uuc2V0QXR0cmlidXRlKCdkYXRhLWxtLXNwcmVhZCcsIFN0cmluZyhzcHJlYWQpKTsKICAgIHZhciBjdXJyZW50ID0gKGZpcnN0Q2FyZCArIGluZGV4KSAlIGNhcmRzLmxlbmd0aCwgY2FyZCA9IGNhcmRzW2N1cnJlbnRdLCBwcm9ncmVzcyA9IChpbmRleCArIDEpIC8gTWF0aC5tYXgoMSwgY291bnQpOwogICAgdGV4dChwYWdlLCAnLmxtLWNhcmQtbmFtZScsIGNhcmRbMV0pOyB0ZXh0KHBhZ2UsICcubG0tY2FyZC1lbmdsaXNoJywgY2FyZFsyXSk7CiAgICB0ZXh0KHBhZ2UsICcubG0tbWluaS1jYXJkIC5sbS1jYXJkLW1hcmsnLCBjYXJkWzBdKTsKICAgIGFydChwYWdlLnF1ZXJ5U2VsZWN0b3IoJy5sbS1taW5pLWNhcmQgLmxtLXRhcm90LWFydCcpLCBjdXJyZW50LCBmYWxzZSk7CiAgICB0ZXh0KHBhZ2UsICcubG0tZGVjay1pbmRleCcsIGNhcmRbMF0pOyB0ZXh0KHBhZ2UsICcubG0tcGVyY2VudCcsIChwcm9ncmVzcyAqIDEwMCkudG9GaXhlZCgxKSArICclJyk7CiAgICBwYWdlLnN0eWxlLnNldFByb3BlcnR5KCctLWxtLXByb2dyZXNzJywgcHJvZ3Jlc3MudG9GaXhlZCg2KSk7CiAgICBBcnJheS5wcm90b3R5cGUuZm9yRWFjaC5jYWxsKHBhZ2UucXVlcnlTZWxlY3RvckFsbCgnLmxtLWRlY2stY2FyZCcpLCBmdW5jdGlvbiAobm9kZSwgc2xvdCkgewogICAgICB2YXIgcG9zaXRpb24gPSAoY3VycmVudCArIHNsb3QgLSAzICsgY2FyZHMubGVuZ3RoKSAlIGNhcmRzLmxlbmd0aDsKICAgICAgbm9kZS5zZXRBdHRyaWJ1dGUoJ2RhdGEtbG0tY2FyZCcsIFN0cmluZyhwb3NpdGlvbikpOwogICAgICBpZiAoc2xvdCA9PT0gMykgbm9kZS5zZXRBdHRyaWJ1dGUoJ2RhdGEtbG0tc2VsZWN0ZWQnLCAnJyk7IGVsc2Ugbm9kZS5yZW1vdmVBdHRyaWJ1dGUoJ2RhdGEtbG0tc2VsZWN0ZWQnKTsKICAgICAgbm9kZS5xdWVyeVNlbGVjdG9yKCcubG0tY2FyZC1tYXJrJykudGV4dENvbnRlbnQgPSBjYXJkc1twb3NpdGlvbl1bMF07CiAgICAgIGFydChub2RlLnF1ZXJ5U2VsZWN0b3IoJy5sbS10YXJvdC1hcnQnKSwgcG9zaXRpb24sIGZhbHNlKTsKICAgIH0pOwogICAgaWYgKHBhZ2UucXVlcnlTZWxlY3RvcignLmxtLW9wZW5pbmctc3ByZWFkJykpIHsKICAgICAgdmFyIG9wZW5pbmcgPSBjYXJkc1tmaXJzdENhcmRdOwogICAgICB0ZXh0KHBhZ2UsICcubG0tb3JhY2xlLXRpdGxlJywgb3BlbmluZ1sxXSk7IHRleHQocGFnZSwgJy5sbS1vcmFjbGUtZW5nbGlzaCcsIG9wZW5pbmdbMl0pOwogICAgICB0ZXh0KHBhZ2UsICcubG0tb3JhY2xlLW51bWJlcicsIG9wZW5pbmdbMF0pOyB0ZXh0KHBhZ2UsICcubG0tb3JhY2xlLWtleXdvcmRzJywgb3BlbmluZ1szXSk7CiAgICAgIHRleHQocGFnZSwgJy5sbS1tb3R0bycsIG9wZW5pbmdbNF0pOyB0ZXh0KHBhZ2UsICcubG0tb3BlbmluZy1jYXB0aW9uJywgJ0FSQ0FOQSAvICcgKyBvcGVuaW5nWzBdKTsKICAgICAgdGV4dChwYWdlLCAnLmxtLXBoYXNlLWxhYmVsJywgcGhhc2VMYWJlbCk7CiAgICAgIGFydChwYWdlLnF1ZXJ5U2VsZWN0b3IoJy5sbS1vcGVuaW5nLWNhcmQgLmxtLXRhcm90LWFydCcpLCBmaXJzdENhcmQsIHRydWUpOwogICAgICBhcnQocGFnZS5xdWVyeVNlbGVjdG9yKCcubG0tY29tcGFuaW9uLW5lYXIgLmxtLXRhcm90LWFydCcpLCBjb21wYW5pb25zWzBdLCB0cnVlKTsKICAgICAgYXJ0KHBhZ2UucXVlcnlTZWxlY3RvcignLmxtLWNvbXBhbmlvbi1mYXIgLmxtLXRhcm90LWFydCcpLCBjb21wYW5pb25zWzFdLCB0cnVlKTsKICAgIH0KICB9CiAgLy8gS2VlcCBkZWNvcmF0aXZlIGFydHdvcmsgc3RpbGwuIE9ubHkgcGFnZSBjaGFuZ2VzIGFuZCB0aGUgc2hhcmVkIDE1LW1pbnV0ZQogIC8vIGNsb2NrIGJ1Y2tldCB1cGRhdGUgaXQsIGxlYXZpbmcgdGhlIHJlbmRlcmVyIGF2YWlsYWJsZSBmb3IgcGFnZSBnZXN0dXJlcy4KICByZWFkZXJUZW1wbGF0ZS5vbignYWZ0ZXJMYXlvdXQnLCBmdW5jdGlvbiAoZXZlbnQpIHsKICAgIGRpc3BsYXllZFBhZ2VzID0gZXZlbnQucGFnZXM7CiAgICBldmVudC5wYWdlcy5mb3JFYWNoKGZ1bmN0aW9uIChwYWdlLCBpbmRleCkgeyBzeW5jKHBhZ2UsIGluZGV4LCBldmVudC5wYWdlcy5sZW5ndGgpOyB9KTsKICAgIC8vIEZpbmlzaCBhbGwgd3JpdGVzIGJlZm9yZSByZWFkaW5nIGNhcmQgc3R5bGVzLCBhbmQgZGVjb2RlIG9ubHkgYXJ0d29yawogICAgLy8gYWN0dWFsbHkgdXNlZCBieSB0aGlzIGNoYXB0ZXIuIE5ldmVyIGxldCB0aGUgZmlyc3QgdHVybiBzdGFydCBpdHMgZGVjb2RlLgogICAgdmFyIHBlbmRpbmcgPSBbXSwgc2VlbiA9IHt9OwogICAgZXZlbnQucGFnZXMuZm9yRWFjaChmdW5jdGlvbiAocGFnZSkgewogICAgICBBcnJheS5wcm90b3R5cGUuZm9yRWFjaC5jYWxsKHBhZ2UucXVlcnlTZWxlY3RvckFsbCgnLmxtLXRhcm90LWFydCcpLCBmdW5jdGlvbiAobm9kZSkgewogICAgICAgIHZhciBrZXkgPSBub2RlLmdldEF0dHJpYnV0ZSgnZGF0YS1sbS1hcnQtc2l6ZScpICsgJy0nICsgbm9kZS5nZXRBdHRyaWJ1dGUoJ2RhdGEtbG0tYXJ0Jyk7CiAgICAgICAgaWYgKHNlZW5ba2V5XSkgcmV0dXJuOwogICAgICAgIHNlZW5ba2V5XSA9IHRydWU7IHBlbmRpbmcucHVzaChwcmVwYXJlQXJ0KG5vZGUpKTsKICAgICAgfSk7CiAgICB9KTsKICAgIHJlYWRlclRlbXBsYXRlLndhaXRVbnRpbChQcm9taXNlLmFsbChwZW5kaW5nKSk7CiAgfSk7CiAgcmVhZGVyVGVtcGxhdGUub24oJ3BhZ2VDaGFuZ2UnLCBmdW5jdGlvbiAoZXZlbnQpIHsgc3luYyhldmVudC5wYWdlLCBldmVudC5wYWdlSW5kZXgsIHJlYWRlclRlbXBsYXRlLnBhZ2VDb3VudCk7IH0pOwogIHJlYWRlclRlbXBsYXRlLm9uKCdmaWVsZHNDaGFuZ2UnLCB1cGRhdGVDbG9jaywge2ZpZWxkczogWyd0aW1lJ119KTsKICByZWFkZXJUZW1wbGF0ZS5vbignZGlzcG9zZScsIGZ1bmN0aW9uICgpIHsgZGlzcGxheWVkUGFnZXMgPSBbXTsgbG9hZGVkQXJ0ID0ge307IH0pOwp9KCkpOwo=
+(function () {
+  'use strict';
+  var cards = [
+    ['0','愚者','THE FOOL','启程 · 自由 · 无限可能','命运始于尚未踏出的那一步。'],
+    ['I','魔术师','THE MAGICIAN','意志 · 创造 · 万物初始','让尚未成形的念头拥有形状。'],
+    ['II','女祭司','THE HIGH PRIESTESS','直觉 · 秘密 · 静默之门','答案藏在未曾说出的半句话里。'],
+    ['III','皇后','THE EMPRESS','丰饶 · 生长 · 温柔力量','每一片荒原都有自己的春天。'],
+    ['IV','皇帝','THE EMPEROR','秩序 · 守护 · 坚定意志','在风暴经过之处建立自己的国度。'],
+    ['V','教皇','THE HIEROPHANT','传承 · 信念 · 古老回声','翻开旧日的书，听见新的回响。'],
+    ['VI','恋人','THE LOVERS','联结 · 抉择 · 心之所向','两条命运在同一个路口交会。'],
+    ['VII','战车','THE CHARIOT','征途 · 决心 · 前行之力','穿过迷雾，方向仍握在手中。'],
+    ['VIII','力量','STRENGTH','勇气 · 温柔 · 内在之光','真正的力量，也可以如此安静。'],
+    ['IX','隐者','THE HERMIT','独行 · 求索 · 灯火未灭','一盏灯，足以照亮下一步。'],
+    ['X','命运之轮','WHEEL OF FORTUNE','流转 · 契机 · 命运回环','齿轮转动，故事来到新的刻度。'],
+    ['XI','正义','JUSTICE','平衡 · 真相 · 无声天秤','所有选择，都有自己的重量。'],
+    ['XII','倒吊人','THE HANGED MAN','倒悬 · 等待 · 换一种凝视','让世界倒过来，答案便显出轮廓。'],
+    ['XIII','死神','DEATH','告别 · 蜕变 · 新的黎明','一页落幕，另一页正在展开。'],
+    ['XIV','节制','TEMPERANCE','交融 · 平和 · 恰如其分','让相反的河流汇成同一片海。'],
+    ['XV','恶魔','THE DEVIL','欲望 · 羁绊 · 看清枷锁','辨认黑暗，也是在寻找出口。'],
+    ['XVI','高塔','THE TOWER','惊变 · 破局 · 真相降临','闪电之后，天空比从前更辽阔。'],
+    ['XVII','星星','THE STAR','希望 · 灵感 · 长夜微光','遥远的星，也能成为航标。'],
+    ['XVIII','月亮','THE MOON','梦境 · 迷雾 · 潮汐低语','沿着月光，走过尚未知晓的路。'],
+    ['XIX','太阳','THE SUN','光明 · 喜悦 · 万物生辉','长夜终有尽头，故事仍在发光。'],
+    ['XX','审判','JUDGEMENT','觉醒 · 召唤 · 再次启程','远处的钟声，唤醒沉睡的名字。'],
+    ['XXI','世界','THE WORLD','圆满 · 联结 · 无尽旅程','走过一个世界，再翻开下一个。']
+  ];
+  var chapterSeed = 0, firstCard = 0, spread = 0, companions = [7, 14];
+  var displayedPages = [], clockBucket = -1, phaseLabel = '绯红长夜', loadedArt = {};
+  var skyStops = [
+    [0,'#131729','#a24960'], [300,'#25243a','#ad7796'], [450,'#374350','#cda882'],
+    [600,'#293d47','#d3bd87'], [960,'#33404a','#c09865'], [1080,'#352b3b','#c07462'],
+    [1200,'#1c1d31','#a65368'], [1440,'#131729','#a24960']
+  ];
+  function hash(value) {
+    var result = 2166136261;
+    for (var i = 0; i < value.length; i++) result = Math.imul(result ^ value.charCodeAt(i), 16777619);
+    // Mix the high bits too: repeated chapter metadata must not restrict the
+    // draw to only even or odd cards in the 22-card deck.
+    result = Math.imul(result ^ (result >>> 16), 0x85ebca6b);
+    result = Math.imul(result ^ (result >>> 13), 0xc2b2ae35);
+    return (result ^ (result >>> 16)) >>> 0;
+  }
+  function text(page, selector, value) {
+    var node = page.querySelector(selector);
+    if (node && node.textContent !== value) node.textContent = value;
+  }
+  function blend(a, b, amount) {
+    return '#' + [1, 3, 5].map(function (start) {
+      var x = parseInt(a.slice(start, start + 2), 16), y = parseInt(b.slice(start, start + 2), 16);
+      return ('0' + Math.round(x + (y - x) * amount).toString(16)).slice(-2);
+    }).join('');
+  }
+  function updateClock() {
+    // Native live, prefetched and persisted pages all use the same clock bucket.
+    // Local-clock fallback is deliberately ineligible for disk snapshots.
+    var match = String(readerTemplate.fields.time || '').trim().match(/^([01]?\d|2[0-3])[:：]([0-5]\d)$/);
+    var now = match ? null : new Date();
+    var minute = match ? Number(match[1]) * 60 + Number(match[2]) : now.getHours() * 60 + now.getMinutes();
+    minute = Math.floor(minute / 15) * 15;
+    if (minute === clockBucket) return;
+    clockBucket = minute;
+    var day = minute >= 360 && minute < 1080;
+    var phase = minute >= 300 && minute < 480 ? 'dawn' : minute >= 480 && minute < 1020 ? 'day' : minute >= 1020 && minute < 1200 ? 'dusk' : 'night';
+    phaseLabel = {dawn:'晨雾初启', day:'日光手札', dusk:'暮色来信', night:'绯红长夜'}[phase];
+    var root = document.documentElement, stop = 0;
+    while (stop < skyStops.length - 2 && minute > skyStops[stop + 1][0]) stop++;
+    var a = skyStops[stop], b = skyStops[stop + 1], amount = (minute - a[0]) / (b[0] - a[0]);
+    var progress = day ? (minute - 360) / 720 : ((minute + 360) % 1440) / 720;
+    root.setAttribute('data-lm-phase', phase);
+    root.setAttribute('data-lm-celestial', day ? 'sun' : 'moon');
+    root.setAttribute('data-lm-clock', String(minute));
+    root.style.setProperty('--lm-sky-top', blend(a[1], b[1], amount));
+    root.style.setProperty('--lm-sky-glow', blend(a[2], b[2], amount) + '66');
+    root.style.setProperty('--lm-celestial-x', (43 + progress * 40).toFixed(3) + '%');
+    root.style.setProperty('--lm-celestial-y', (29 - Math.sin(progress * Math.PI) * 18).toFixed(3) + '%');
+    displayedPages.forEach(function (page) { text(page, '.lm-phase-label', phaseLabel); });
+  }
+  function art(node, index, large) {
+    if (!node) return;
+    node.setAttribute('data-lm-art-size', large ? 'art' : 'thumb');
+    node.setAttribute('data-lm-art', String(index));
+  }
+  function prepareArt(node) {
+    var key = node.getAttribute('data-lm-art-size') + '-' + node.getAttribute('data-lm-art');
+    if (loadedArt[key]) return loadedArt[key];
+    var value = getComputedStyle(node).backgroundImage, url = value.slice(4, -1).trim();
+    if (url.charAt(0) === '"' || url.charAt(0) === "'") url = url.slice(1, -1);
+    loadedArt[key] = new Promise(function (resolve, reject) {
+      var image = new Image();
+      image.onload = function () {
+        if (typeof image.decode === 'function') image.decode().then(resolve, reject); else resolve();
+      };
+      image.onerror = function () { reject(new Error('Unable to decode bundled tarot art: ' + key)); };
+      image.src = url;
+    });
+    return loadedArt[key];
+  }
+  readerTemplate.on('beforeLayout', function () {
+    var first = true;
+    Array.prototype.forEach.call(readerTemplate.source.querySelectorAll('.reader-paragraph'), function (p) {
+      var value = p.textContent.trim(), scene = /^[*＊※·•—_\-\s]{3,}$/.test(value);
+      p.classList.toggle('lm-scene', scene);
+      p.classList.toggle('lm-dialogue', /^[“‘「『"\x60]/.test(value));
+      p.classList.toggle('lm-lead', first && !!value && !scene);
+      if (value && !scene) first = false;
+    });
+    Array.prototype.forEach.call(readerTemplate.source.querySelectorAll('.reader-chapter-title'), function (title) {
+      var match = title.textContent.match(/第\s*([^章回节卷\s]{1,16})\s*[章回节卷]/);
+      title.setAttribute('data-lm-chapter', match ? match[1] : 'NEW CHAPTER');
+    });
+    // A chapter draws a reproducible spread. Reflow and offscreen renderers
+    // always draw the same cards; moving between pages never shuffles them.
+    var heading = readerTemplate.source.querySelector('.reader-chapter-title');
+    chapterSeed = hash(String(readerTemplate.fields.bookName || '') + '\u0000' +
+      String(readerTemplate.fields.chapterTitle || '') + '\u0000' + (heading ? heading.textContent : ''));
+    firstCard = chapterSeed % cards.length;
+    spread = (chapterSeed >>> 8) % 3;
+    companions = [(firstCard + 5 + (chapterSeed >>> 12) % 6) % cards.length,
+      (firstCard + 13 + (chapterSeed >>> 18) % 8) % cards.length];
+    updateClock();
+  });
+  function sync(page, index, count) {
+    if (!page) return;
+    var key = chapterSeed + '/' + index + '/' + count;
+    if (page.getAttribute('data-lm-position') === key) return;
+    page.setAttribute('data-lm-position', key);
+    page.setAttribute('data-lm-spread', String(spread));
+    var current = (firstCard + index) % cards.length, card = cards[current], progress = (index + 1) / Math.max(1, count);
+    text(page, '.lm-card-name', card[1]); text(page, '.lm-card-english', card[2]);
+    text(page, '.lm-mini-card .lm-card-mark', card[0]);
+    art(page.querySelector('.lm-mini-card .lm-tarot-art'), current, false);
+    text(page, '.lm-deck-index', card[0]); text(page, '.lm-percent', (progress * 100).toFixed(1) + '%');
+    page.style.setProperty('--lm-progress', progress.toFixed(6));
+    Array.prototype.forEach.call(page.querySelectorAll('.lm-deck-card'), function (node, slot) {
+      var position = (current + slot - 3 + cards.length) % cards.length;
+      node.setAttribute('data-lm-card', String(position));
+      if (slot === 3) node.setAttribute('data-lm-selected', ''); else node.removeAttribute('data-lm-selected');
+      node.querySelector('.lm-card-mark').textContent = cards[position][0];
+      art(node.querySelector('.lm-tarot-art'), position, false);
+    });
+    if (page.querySelector('.lm-opening-spread')) {
+      var opening = cards[firstCard];
+      text(page, '.lm-oracle-title', opening[1]); text(page, '.lm-oracle-english', opening[2]);
+      text(page, '.lm-oracle-number', opening[0]); text(page, '.lm-oracle-keywords', opening[3]);
+      text(page, '.lm-motto', opening[4]); text(page, '.lm-opening-caption', 'ARCANA / ' + opening[0]);
+      text(page, '.lm-phase-label', phaseLabel);
+      art(page.querySelector('.lm-opening-card .lm-tarot-art'), firstCard, true);
+      art(page.querySelector('.lm-companion-near .lm-tarot-art'), companions[0], true);
+      art(page.querySelector('.lm-companion-far .lm-tarot-art'), companions[1], true);
+    }
+  }
+  // Keep decorative artwork still. Only page changes and the shared 15-minute
+  // clock bucket update it, leaving the renderer available for page gestures.
+  readerTemplate.on('afterLayout', function (event) {
+    displayedPages = event.pages;
+    event.pages.forEach(function (page, index) { sync(page, index, event.pages.length); });
+    // Finish all writes before reading card styles, and decode only artwork
+    // actually used by this chapter. Never let the first turn start its decode.
+    var pending = [], seen = {};
+    event.pages.forEach(function (page) {
+      Array.prototype.forEach.call(page.querySelectorAll('.lm-tarot-art'), function (node) {
+        var key = node.getAttribute('data-lm-art-size') + '-' + node.getAttribute('data-lm-art');
+        if (seen[key]) return;
+        seen[key] = true; pending.push(prepareArt(node));
+      });
+    });
+    readerTemplate.waitUntil(Promise.all(pending));
+  });
+  readerTemplate.on('pageChange', function (event) { sync(event.page, event.pageIndex, readerTemplate.pageCount); });
+  readerTemplate.on('fieldsChange', updateClock, {fields: ['time']});
+  readerTemplate.on('dispose', function () { displayedPages = []; loadedArt = {}; });
+}());

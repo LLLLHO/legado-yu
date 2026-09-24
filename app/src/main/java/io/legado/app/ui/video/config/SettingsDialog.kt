@@ -1,1 +1,161 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnZpZGVvLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LkxheW91dEluZmxhdGVyCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUGFkZGluZ1ZhbHVlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTG9jYWxUZXh0U3R5bGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zaXRpb25Mb2NhbFByb3ZpZGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlSW50U3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUucmVtZW1iZXJTYXZlYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkNvbXBvc2VWaWV3CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLlZpZXdDb21wb3NpdGlvblN0cmF0ZWd5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5zdHJpbmdSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmZvbnQuRm9udFdlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50ZXh0LnN0eWxlLlRleHRPdmVyZmxvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuc3AKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5WaWRlb1BsYXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuQXBwRGlhbG9nU3R5bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuQXBwRGlhbG9nU3dpdGNoUm93CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkNvbXBvc2VEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBEaWFsb2dTaXplCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkxlZ2Fkb01pdWl4QWN0aW9uUm93CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkxlZ2Fkb01pdWl4Q2FyZAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5yZW1lbWJlckFwcERpYWxvZ1N0eWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnRvTWl1aXhQYWxldHRlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5udW1iZXIuTnVtYmVyUGlja2VyRGlhbG9nCgpjbGFzcyBTZXR0aW5nc0RpYWxvZyhwcml2YXRlIHZhbCBjb250ZXh0OiBDb250ZXh0LCBwcml2YXRlIHZhbCBjYWxsQmFjazogQ2FsbEJhY2s/ID0gbnVsbCkgOgogICAgQ29tcG9zZURpYWxvZ0ZyYWdtZW50KCkgewoKICAgIG92ZXJyaWRlIHZhbCBkaWFsb2dTaXplOiBBcHBEaWFsb2dTaXplID0gQXBwRGlhbG9nU2l6ZS5Gb3JtCgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlVmlldygKICAgICAgICBpbmZsYXRlcjogTGF5b3V0SW5mbGF0ZXIsCiAgICAgICAgY29udGFpbmVyOiBWaWV3R3JvdXA/LAogICAgICAgIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPwogICAgKTogVmlldyB7CiAgICAgICAgcmV0dXJuIENvbXBvc2VWaWV3KHJlcXVpcmVDb250ZXh0KCkpLmFwcGx5IHsKICAgICAgICAgICAgc2V0Vmlld0NvbXBvc2l0aW9uU3RyYXRlZ3koVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kuRGlzcG9zZU9uVmlld1RyZWVMaWZlY3ljbGVEZXN0cm95ZWQpCiAgICAgICAgICAgIHNldENvbnRlbnQgewogICAgICAgICAgICAgICAgdmFsIHN0eWxlID0gcmVtZW1iZXJBcHBEaWFsb2dTdHlsZSgpCiAgICAgICAgICAgICAgICBDb21wb3NpdGlvbkxvY2FsUHJvdmlkZXIoCiAgICAgICAgICAgICAgICAgICAgTG9jYWxUZXh0U3R5bGUgcHJvdmlkZXMgTG9jYWxUZXh0U3R5bGUuY3VycmVudC5jb3B5KGZvbnRGYW1pbHkgPSBzdHlsZS5ib2R5Rm9udEZhbWlseSkKICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgIFZpZGVvU2V0dGluZ3NDb250ZW50KHN0eWxlID0gc3R5bGUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgQENvbXBvc2FibGUKICAgIHByaXZhdGUgZnVuIFZpZGVvU2V0dGluZ3NDb250ZW50KHN0eWxlOiBBcHBEaWFsb2dTdHlsZSkgewogICAgICAgIHZhciBhdXRvUGxheSBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoVmlkZW9QbGF5LmF1dG9QbGF5KSB9CiAgICAgICAgdmFyIHN0YXJ0RnVsbCBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoVmlkZW9QbGF5LnN0YXJ0RnVsbCkgfQogICAgICAgIHZhciBzaG93U3RhcnRGdWxsIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZih0cnVlKSB9CiAgICAgICAgdmFyIGZ1bGxCb3R0b21Qcm9ncmVzcyBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoVmlkZW9QbGF5LmZ1bGxCb3R0b21Qcm9ncmVzc0JhcikgfQogICAgICAgIHZhciBsb25nUHJlc3NTcGVlZCBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZUludFN0YXRlT2YoVmlkZW9QbGF5LmxvbmdQcmVzc1NwZWVkKSB9CgogICAgICAgIExlZ2Fkb01pdWl4Q2FyZCgKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAucGFkZGluZygxNi5kcCksCiAgICAgICAgICAgIGNvbG9yID0gc3R5bGUuc3VyZmFjZSwKICAgICAgICAgICAgY29udGVudENvbG9yID0gc3R5bGUucHJpbWFyeVRleHQsCiAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IHN0eWxlLnBhbmVsUmFkaXVzLAogICAgICAgICAgICBpbnNpZGVQYWRkaW5nID0gUGFkZGluZ1ZhbHVlcyhob3Jpem9udGFsID0gMTYuZHAsIHZlcnRpY2FsID0gMTYuZHApCiAgICAgICAgKSB7CiAgICAgICAgICAgIENvbHVtbigKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCkKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jb25maWdfc2V0dGluZ3MpLAogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gc3R5bGUuYWNjZW50LAogICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTguc3AsCiAgICAgICAgICAgICAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuU2VtaUJvbGQsCiAgICAgICAgICAgICAgICAgICAgZm9udEZhbWlseSA9IHN0eWxlLnRpdGxlRm9udEZhbWlseSwKICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgICAgICAgICAgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIEFwcERpYWxvZ1N3aXRjaFJvdygKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYXV0b19wbGF5KSwKICAgICAgICAgICAgICAgICAgICBjaGVja2VkID0gYXV0b1BsYXksCiAgICAgICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyBjaGVja2VkIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGF1dG9QbGF5ID0gY2hlY2tlZAogICAgICAgICAgICAgICAgICAgICAgICBzaG93U3RhcnRGdWxsID0gY2hlY2tlZAogICAgICAgICAgICAgICAgICAgICAgICBWaWRlb1BsYXkuYXV0b1BsYXkgPSBjaGVja2VkCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgaWYgKHNob3dTdGFydEZ1bGwpIHsKICAgICAgICAgICAgICAgICAgICBBcHBEaWFsb2dTd2l0Y2hSb3coCiAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zdGFydF9mdWxsKSwKICAgICAgICAgICAgICAgICAgICAgICAgY2hlY2tlZCA9IHN0YXJ0RnVsbCwKICAgICAgICAgICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyBjaGVja2VkIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGFydEZ1bGwgPSBjaGVja2VkCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBWaWRlb1BsYXkuc3RhcnRGdWxsID0gY2hlY2tlZAogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgQXBwRGlhbG9nU3dpdGNoUm93KAogICAgICAgICAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5mdWxsX2JvdHRvbV9wcm9ncmVzcyksCiAgICAgICAgICAgICAgICAgICAgY2hlY2tlZCA9IGZ1bGxCb3R0b21Qcm9ncmVzcywKICAgICAgICAgICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7IGNoZWNrZWQgLT4KICAgICAgICAgICAgICAgICAgICAgICAgZnVsbEJvdHRvbVByb2dyZXNzID0gY2hlY2tlZAogICAgICAgICAgICAgICAgICAgICAgICBWaWRlb1BsYXkuZnVsbEJvdHRvbVByb2dyZXNzQmFyID0gY2hlY2tlZAogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIExlZ2Fkb01pdWl4QWN0aW9uUm93KAogICAgICAgICAgICAgICAgICAgIHRleHQgPSBsb25nUHJlc3NTcGVlZC50b1ByZXNzU3BlZWRTdHIoKSwKICAgICAgICAgICAgICAgICAgICBwYWxldHRlID0gc3R5bGUudG9NaXVpeFBhbGV0dGUoKSwKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICBzaG93UHJlc3NTcGVlZERpYWxvZyB7IHZhbHVlIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsb25nUHJlc3NTcGVlZCA9IHZhbHVlCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IHN0eWxlLmFjdGlvblJhZGl1cwogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIEBTdXBwcmVzc0xpbnQoIlNldFRleHRJMThuIikKICAgIHByaXZhdGUgZnVuIHNob3dQcmVzc1NwZWVkRGlhbG9nKG9uQ2hhbmdlZDogKEludCkgLT4gVW5pdCkgewogICAgICAgIE51bWJlclBpY2tlckRpYWxvZyhyZXF1aXJlQ29udGV4dCgpLCB0cnVlKQogICAgICAgICAgICAuc2V0VGl0bGUoZ2V0U3RyaW5nKFIuc3RyaW5nLnByZXNzX3NwZWVkKSkKICAgICAgICAgICAgLnNldE1heFZhbHVlKDYwKQogICAgICAgICAgICAuc2V0TWluVmFsdWUoNSkKICAgICAgICAgICAgLnNldFZhbHVlKFZpZGVvUGxheS5sb25nUHJlc3NTcGVlZCkKICAgICAgICAgICAgLnNldEN1c3RvbUJ1dHRvbigoUi5zdHJpbmcuYnRuX2RlZmF1bHRfcykpIHsKICAgICAgICAgICAgICAgIFZpZGVvUGxheS5sb25nUHJlc3NTcGVlZCA9IDMwCiAgICAgICAgICAgICAgICBvbkNoYW5nZWQoMzApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLnNob3cgewogICAgICAgICAgICAgICAgVmlkZW9QbGF5LmxvbmdQcmVzc1NwZWVkID0gaXQKICAgICAgICAgICAgICAgIG9uQ2hhbmdlZChpdCkKICAgICAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIEludC50b1ByZXNzU3BlZWRTdHIoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcucHJlc3Nfc3BlZWRfc3VtbWFyeSwgdGhpcyAvIDEwLjBmKQogICAgfQoKICAgIGludGVyZmFjZSBDYWxsQmFjayB7Ci8vICAgICAgICBmdW4gdXBVaSgpCiAgICB9Cn0K
+package io.legado.app.ui.video.config
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.LocalTextStyle
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import io.legado.app.R
+import io.legado.app.model.VideoPlay
+import io.legado.app.ui.widget.compose.AppDialogStyle
+import io.legado.app.ui.widget.compose.AppDialogSwitchRow
+import io.legado.app.ui.widget.compose.ComposeDialogFragment
+import io.legado.app.ui.widget.compose.AppDialogSize
+import io.legado.app.ui.widget.compose.LegadoMiuixActionRow
+import io.legado.app.ui.widget.compose.LegadoMiuixCard
+import io.legado.app.ui.widget.compose.rememberAppDialogStyle
+import io.legado.app.ui.widget.compose.toMiuixPalette
+import io.legado.app.ui.widget.number.NumberPickerDialog
+
+class SettingsDialog(private val context: Context, private val callBack: CallBack? = null) :
+    ComposeDialogFragment() {
+
+    override val dialogSize: AppDialogSize = AppDialogSize.Form
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View {
+        return ComposeView(requireContext()).apply {
+            setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+            setContent {
+                val style = rememberAppDialogStyle()
+                CompositionLocalProvider(
+                    LocalTextStyle provides LocalTextStyle.current.copy(fontFamily = style.bodyFontFamily)
+                ) {
+                    VideoSettingsContent(style = style)
+                }
+            }
+        }
+    }
+
+    @Composable
+    private fun VideoSettingsContent(style: AppDialogStyle) {
+        var autoPlay by rememberSaveable { mutableStateOf(VideoPlay.autoPlay) }
+        var startFull by rememberSaveable { mutableStateOf(VideoPlay.startFull) }
+        var showStartFull by rememberSaveable { mutableStateOf(true) }
+        var fullBottomProgress by rememberSaveable { mutableStateOf(VideoPlay.fullBottomProgressBar) }
+        var longPressSpeed by rememberSaveable { mutableIntStateOf(VideoPlay.longPressSpeed) }
+
+        LegadoMiuixCard(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(16.dp),
+            color = style.surface,
+            contentColor = style.primaryText,
+            cornerRadius = style.panelRadius,
+            insidePadding = PaddingValues(horizontal = 16.dp, vertical = 16.dp)
+        ) {
+            Column(
+                modifier = Modifier.fillMaxWidth(),
+                verticalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                Text(
+                    text = stringResource(R.string.config_settings),
+                    color = style.accent,
+                    fontSize = 18.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    fontFamily = style.titleFontFamily,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+                AppDialogSwitchRow(
+                    text = stringResource(R.string.auto_play),
+                    checked = autoPlay,
+                    onCheckedChange = { checked ->
+                        autoPlay = checked
+                        showStartFull = checked
+                        VideoPlay.autoPlay = checked
+                    }
+                )
+                if (showStartFull) {
+                    AppDialogSwitchRow(
+                        text = stringResource(R.string.start_full),
+                        checked = startFull,
+                        onCheckedChange = { checked ->
+                            startFull = checked
+                            VideoPlay.startFull = checked
+                        }
+                    )
+                }
+                AppDialogSwitchRow(
+                    text = stringResource(R.string.full_bottom_progress),
+                    checked = fullBottomProgress,
+                    onCheckedChange = { checked ->
+                        fullBottomProgress = checked
+                        VideoPlay.fullBottomProgressBar = checked
+                    }
+                )
+                LegadoMiuixActionRow(
+                    text = longPressSpeed.toPressSpeedStr(),
+                    palette = style.toMiuixPalette(),
+                    onClick = {
+                        showPressSpeedDialog { value ->
+                            longPressSpeed = value
+                        }
+                    },
+                    cornerRadius = style.actionRadius
+                )
+            }
+        }
+    }
+
+    @SuppressLint("SetTextI18n")
+    private fun showPressSpeedDialog(onChanged: (Int) -> Unit) {
+        NumberPickerDialog(requireContext(), true)
+            .setTitle(getString(R.string.press_speed))
+            .setMaxValue(60)
+            .setMinValue(5)
+            .setValue(VideoPlay.longPressSpeed)
+            .setCustomButton((R.string.btn_default_s)) {
+                VideoPlay.longPressSpeed = 30
+                onChanged(30)
+            }
+            .show {
+                VideoPlay.longPressSpeed = it
+                onChanged(it)
+            }
+    }
+
+    private fun Int.toPressSpeedStr(): String {
+        return context.getString(R.string.press_speed_summary, this / 10.0f)
+    }
+
+    interface CallBack {
+//        fun upUi()
+    }
+}

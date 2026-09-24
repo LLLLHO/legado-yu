@@ -1,1 +1,28 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUKCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUubG9hZC5PcHRpb24KaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLk9wdGlvbnMKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLm1vZGVsLkdsaWRlVXJsCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUubG9hZC5tb2RlbC5Nb2RlbExvYWRlcgppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQoKb2JqZWN0IE9rSHR0cE1vZGVsTG9hZGVyIDogTW9kZWxMb2FkZXI8R2xpZGVVcmw/LCBJbnB1dFN0cmVhbT8+IHsKCiAgICB2YWwgbG9hZE9ubHlXaWZpT3B0aW9uID0gT3B0aW9uLm1lbW9yeSgibG9hZE9ubHlXaWZpIiwgZmFsc2UpCiAgICB2YWwgc291cmNlT3JpZ2luT3B0aW9uID0gT3B0aW9uLm1lbW9yeTxTdHJpbmc+KCJzb3VyY2VPcmlnaW4iKQogICAgdmFsIG1hbmdhT3B0aW9uID0gT3B0aW9uLm1lbW9yeTxCb29sZWFuPigibWFuZ2EiLGZhbHNlKQoKICAgIG92ZXJyaWRlIGZ1biBidWlsZExvYWREYXRhKAogICAgICAgIG1vZGVsOiBHbGlkZVVybCwKICAgICAgICB3aWR0aDogSW50LAogICAgICAgIGhlaWdodDogSW50LAogICAgICAgIG9wdGlvbnM6IE9wdGlvbnMsCiAgICApOiBNb2RlbExvYWRlci5Mb2FkRGF0YTxJbnB1dFN0cmVhbT8+IHsKICAgICAgICByZXR1cm4gTW9kZWxMb2FkZXIuTG9hZERhdGEobW9kZWwsIE9rSHR0cFN0cmVhbUZldGNoZXIobW9kZWwsIG9wdGlvbnMpKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBoYW5kbGVzKG1vZGVsOiBHbGlkZVVybCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB0cnVlCiAgICB9Cgp9
+package io.legado.app.help.glide
+
+import com.bumptech.glide.load.Option
+import com.bumptech.glide.load.Options
+import com.bumptech.glide.load.model.GlideUrl
+import com.bumptech.glide.load.model.ModelLoader
+import java.io.InputStream
+
+object OkHttpModelLoader : ModelLoader<GlideUrl?, InputStream?> {
+
+    val loadOnlyWifiOption = Option.memory("loadOnlyWifi", false)
+    val sourceOriginOption = Option.memory<String>("sourceOrigin")
+    val mangaOption = Option.memory<Boolean>("manga",false)
+
+    override fun buildLoadData(
+        model: GlideUrl,
+        width: Int,
+        height: Int,
+        options: Options,
+    ): ModelLoader.LoadData<InputStream?> {
+        return ModelLoader.LoadData(model, OkHttpStreamFetcher(model, options))
+    }
+
+    override fun handles(model: GlideUrl): Boolean {
+        return true
+    }
+
+}

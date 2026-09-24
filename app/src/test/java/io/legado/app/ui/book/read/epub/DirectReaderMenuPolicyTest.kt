@@ -1,1 +1,75 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQuUmVhZE1lbnVCdXR0b25Db25maWcKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBEaXJlY3RSZWFkZXJNZW51UG9saWN5VGVzdCB7CiAgICBAVGVzdCBmdW4gYG9yZGluYXJ5IHRleHQgcmV0YWlucyByZXBsYWNlbWVudCBpbiBib3RoIGVuZ2luZXMgYW5kIEVQVUIgcmV0YWlucyBuYXRpdmUgYmVoYXZpb3JgKCkgewogICAgICAgIGFzc2VydFRydWUoUmVhZE1lbnVCdXR0b25Db25maWcuc3VwcG9ydHNSZXBsYWNlUnVsZXMoaXNFcHViID0gZmFsc2UsIGRpcmVjdFJlYWRlciA9IGZhbHNlKSkKICAgICAgICBhc3NlcnRUcnVlKFJlYWRNZW51QnV0dG9uQ29uZmlnLnN1cHBvcnRzUmVwbGFjZVJ1bGVzKGlzRXB1YiA9IGZhbHNlLCBkaXJlY3RSZWFkZXIgPSB0cnVlKSkKICAgICAgICBhc3NlcnRUcnVlKFJlYWRNZW51QnV0dG9uQ29uZmlnLnN1cHBvcnRzUmVwbGFjZVJ1bGVzKGlzRXB1YiA9IHRydWUsIGRpcmVjdFJlYWRlciA9IGZhbHNlKSkKICAgICAgICBhc3NlcnRGYWxzZShSZWFkTWVudUJ1dHRvbkNvbmZpZy5zdXBwb3J0c1JlcGxhY2VSdWxlcyhpc0VwdWIgPSB0cnVlLCBkaXJlY3RSZWFkZXIgPSB0cnVlKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGRpcmVjdCBoaWRlcyB1bnN1cHBvcnRlZCBidXR0b25zIHdoaWxlIHJldGFpbmluZyBzYXZlZCBuYXRpdmUgbGF5b3V0YCgpIHsKICAgICAgICB2YWwgb3JpZ2luYWwgPSBSZWFkTWVudUJ1dHRvbkNvbmZpZy5kZWZhdWx0TGF5b3V0KCkKICAgICAgICB2YWwgZmlsdGVyZWQgPSBSZWFkTWVudUJ1dHRvbkNvbmZpZy5mb3JEaXJlY3RSZWFkZXIob3JpZ2luYWwpCiAgICAgICAgdmFsIGlkcyA9IChmaWx0ZXJlZC5maXJzdFJvdyArIGZpbHRlcmVkLnNlY29uZFJvdykubWFwIHsgaXQuaWQgfQogICAgICAgIGFzc2VydEZhbHNlKGlkcy5jb250YWlucyhSZWFkTWVudUJ1dHRvbkNvbmZpZy5CdWlsdGluLlBBUkFHUkFQSF9SVUxFUykpCiAgICAgICAgYXNzZXJ0RmFsc2UoaWRzLmNvbnRhaW5zKFJlYWRNZW51QnV0dG9uQ29uZmlnLkJ1aWx0aW4uUkVQTEFDRV9SVUxFKSkKICAgICAgICBhc3NlcnRGYWxzZShpZHMuY29udGFpbnMoUmVhZE1lbnVCdXR0b25Db25maWcuQnVpbHRpbi5CVUJCTEUpKQogICAgICAgIGFzc2VydFRydWUoaWRzLmNvbnRhaW5zKFJlYWRNZW51QnV0dG9uQ29uZmlnLkJ1aWx0aW4uQ0FUQUxPRykpCiAgICAgICAgYXNzZXJ0VHJ1ZShpZHMuY29udGFpbnMoUmVhZE1lbnVCdXR0b25Db25maWcuQnVpbHRpbi5SRUFEX1NUWUxFKSkKICAgICAgICBhc3NlcnRUcnVlKGlkcy5jb250YWlucyhSZWFkTWVudUJ1dHRvbkNvbmZpZy5CdWlsdGluLlJFQURfQUxPVUQpKQogICAgICAgIGFzc2VydEVxdWFscyhSZWFkTWVudUJ1dHRvbkNvbmZpZy5kZWZhdWx0TGF5b3V0KCksIG9yaWdpbmFsKQogICAgfQoKICAgIEBUZXN0IGZ1biBgb3JkaW5hcnkgZGlyZWN0IHBlcm1pdHMgcmVwbGFjZW1lbnQgd2l0aG91dCByZXN0b3Jpbmcgb3RoZXIgdW5zdXBwb3J0ZWQgYnV0dG9uc2AoKSB7CiAgICAgICAgdmFsIG9yaWdpbmFsID0gUmVhZE1lbnVCdXR0b25Db25maWcuZGVmYXVsdExheW91dCgpCiAgICAgICAgdmFsIGZpbHRlcmVkID0gUmVhZE1lbnVCdXR0b25Db25maWcuZm9yRGlyZWN0UmVhZGVyKG9yaWdpbmFsLCBhbGxvd1JlcGxhY2VSdWxlcyA9IHRydWUpCiAgICAgICAgdmFsIGlkcyA9IChmaWx0ZXJlZC5maXJzdFJvdyArIGZpbHRlcmVkLnNlY29uZFJvdykubWFwIHsgaXQuaWQgfQogICAgICAgIGFzc2VydFRydWUoaWRzLmNvbnRhaW5zKFJlYWRNZW51QnV0dG9uQ29uZmlnLkJ1aWx0aW4uUkVQTEFDRV9SVUxFKSkKICAgICAgICBhc3NlcnRGYWxzZShpZHMuY29udGFpbnMoUmVhZE1lbnVCdXR0b25Db25maWcuQnVpbHRpbi5TRUFSQ0gpKQogICAgICAgIGFzc2VydEZhbHNlKGlkcy5jb250YWlucyhSZWFkTWVudUJ1dHRvbkNvbmZpZy5CdWlsdGluLlBBUkFHUkFQSF9SVUxFUykpCiAgICAgICAgYXNzZXJ0RmFsc2UoaWRzLmNvbnRhaW5zKFJlYWRNZW51QnV0dG9uQ29uZmlnLkJ1aWx0aW4uQlVCQkxFKSkKICAgICAgICBhc3NlcnRUcnVlKGlkcy5jb250YWlucyhSZWFkTWVudUJ1dHRvbkNvbmZpZy5CdWlsdGluLkNBVEFMT0cpKQogICAgICAgIGFzc2VydEVxdWFscyhSZWFkTWVudUJ1dHRvbkNvbmZpZy5kZWZhdWx0TGF5b3V0KCksIG9yaWdpbmFsKQogICAgfQoKICAgIEBUZXN0IGZ1biBgdGVtcGxhdGUgbW9kZSBoaWRlcyBuYXRpdmUgdGhlbWUgYWN0aW9ucyBpbiBib3RoIHJvd3Mgd2l0aG91dCBjaGFuZ2luZyBzYXZlZCBtZW51YCgpIHsKICAgICAgICB2YWwgbmlnaHQgPSBSZWFkTWVudUJ1dHRvbkNvbmZpZy5idWlsdGluKFJlYWRNZW51QnV0dG9uQ29uZmlnLkJ1aWx0aW4uTklHSFRfVEhFTUUpCiAgICAgICAgdmFsIHN0eWxlID0gUmVhZE1lbnVCdXR0b25Db25maWcuYnVpbHRpbihSZWFkTWVudUJ1dHRvbkNvbmZpZy5CdWlsdGluLlJFQURfU1RZTEUpCiAgICAgICAgdmFsIGN1c3RvbSA9IFJlYWRNZW51QnV0dG9uQ29uZmlnLkJ1dHRvblJlZihSZWFkTWVudUJ1dHRvbkNvbmZpZy5UWVBFX0NVU1RPTSwgIjQyIikKICAgICAgICB2YWwgb3JpZ2luYWwgPSBSZWFkTWVudUJ1dHRvbkNvbmZpZy5CdXR0b25MYXlvdXQoCiAgICAgICAgICAgIGZpcnN0Um93ID0gbGlzdE9mKG5pZ2h0LCBjdXN0b20pLCBzZWNvbmRSb3cgPSBsaXN0T2Yoc3R5bGUsIG5pZ2h0KQogICAgICAgICkKICAgICAgICB2YWwgZmlsdGVyZWQgPSBSZWFkTWVudUJ1dHRvbkNvbmZpZy5mb3JEaXJlY3RSZWFkZXIob3JpZ2luYWwsIHRlbXBsYXRlT25seSA9IHRydWUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihjdXN0b20pLCBmaWx0ZXJlZC5maXJzdFJvdykKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKHN0eWxlKSwgZmlsdGVyZWQuc2Vjb25kUm93KQogICAgICAgIGFzc2VydEZhbHNlKFJlYWRNZW51QnV0dG9uQ29uZmlnLnN1cHBvcnRzRGlyZWN0UmVhZGVyKG5pZ2h0LCB0ZW1wbGF0ZU9ubHkgPSB0cnVlKSkKICAgICAgICBhc3NlcnRUcnVlKFJlYWRNZW51QnV0dG9uQ29uZmlnLnN1cHBvcnRzRGlyZWN0UmVhZGVyKHN0eWxlLCB0ZW1wbGF0ZU9ubHkgPSB0cnVlKSkKICAgICAgICBhc3NlcnRFcXVhbHMob3JpZ2luYWwsIFJlYWRNZW51QnV0dG9uQ29uZmlnLmZvckRpcmVjdFJlYWRlcihvcmlnaW5hbCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGByZXBsYWNlbWVudCBhdmFpbGFiaWxpdHkgZG9lcyBub3QgY2hhbmdlIHNhdmVkIGN1c3RvbSBidXR0b25zIG9yIGJ1dHRvbiBvcmRlcmAoKSB7CiAgICAgICAgdmFsIHJlcGxhY2VtZW50ID0gUmVhZE1lbnVCdXR0b25Db25maWcuYnVpbHRpbihSZWFkTWVudUJ1dHRvbkNvbmZpZy5CdWlsdGluLlJFUExBQ0VfUlVMRSkKICAgICAgICB2YWwgY2F0YWxvZyA9IFJlYWRNZW51QnV0dG9uQ29uZmlnLmJ1aWx0aW4oUmVhZE1lbnVCdXR0b25Db25maWcuQnVpbHRpbi5DQVRBTE9HKQogICAgICAgIHZhbCBjdXN0b20gPSBSZWFkTWVudUJ1dHRvbkNvbmZpZy5CdXR0b25SZWYoUmVhZE1lbnVCdXR0b25Db25maWcuVFlQRV9DVVNUT00sICI0MiIpCiAgICAgICAgdmFsIG9yaWdpbmFsID0gUmVhZE1lbnVCdXR0b25Db25maWcuQnV0dG9uTGF5b3V0KAogICAgICAgICAgICBmaXJzdFJvdyA9IGxpc3RPZihjdXN0b20sIHJlcGxhY2VtZW50LCBjYXRhbG9nKSwKICAgICAgICAgICAgc2Vjb25kUm93ID0gbGlzdE9mKHJlcGxhY2VtZW50LCBjdXN0b20pCiAgICAgICAgKQogICAgICAgIHZhbCBvcmRpbmFyeSA9IFJlYWRNZW51QnV0dG9uQ29uZmlnLmZvckRpcmVjdFJlYWRlcihvcmlnaW5hbCwgYWxsb3dSZXBsYWNlUnVsZXMgPSB0cnVlKQogICAgICAgIHZhbCBlcHViID0gUmVhZE1lbnVCdXR0b25Db25maWcuZm9yRGlyZWN0UmVhZGVyKG9yaWdpbmFsKQogICAgICAgIGFzc2VydEVxdWFscyhvcmlnaW5hbCwgb3JkaW5hcnkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihjdXN0b20sIGNhdGFsb2cpLCBlcHViLmZpcnN0Um93KQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoY3VzdG9tKSwgZXB1Yi5zZWNvbmRSb3cpCiAgICAgICAgYXNzZXJ0VHJ1ZShSZWFkTWVudUJ1dHRvbkNvbmZpZy5zdXBwb3J0c0RpcmVjdFJlYWRlcihyZXBsYWNlbWVudCwgYWxsb3dSZXBsYWNlUnVsZXMgPSB0cnVlKSkKICAgICAgICBhc3NlcnRGYWxzZShSZWFkTWVudUJ1dHRvbkNvbmZpZy5zdXBwb3J0c0RpcmVjdFJlYWRlcihyZXBsYWNlbWVudCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShSZWFkTWVudUJ1dHRvbkNvbmZpZy5zdXBwb3J0c0RpcmVjdFJlYWRlcihjdXN0b20pKQogICAgICAgIGFzc2VydFRydWUoUmVhZE1lbnVCdXR0b25Db25maWcuc3VwcG9ydHNEaXJlY3RSZWFkZXIoY3VzdG9tLCBhbGxvd1JlcGxhY2VSdWxlcyA9IHRydWUpKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import io.legado.app.ui.book.read.ReadMenuButtonConfig
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class DirectReaderMenuPolicyTest {
+    @Test fun `ordinary text retains replacement in both engines and EPUB retains native behavior`() {
+        assertTrue(ReadMenuButtonConfig.supportsReplaceRules(isEpub = false, directReader = false))
+        assertTrue(ReadMenuButtonConfig.supportsReplaceRules(isEpub = false, directReader = true))
+        assertTrue(ReadMenuButtonConfig.supportsReplaceRules(isEpub = true, directReader = false))
+        assertFalse(ReadMenuButtonConfig.supportsReplaceRules(isEpub = true, directReader = true))
+    }
+
+    @Test fun `direct hides unsupported buttons while retaining saved native layout`() {
+        val original = ReadMenuButtonConfig.defaultLayout()
+        val filtered = ReadMenuButtonConfig.forDirectReader(original)
+        val ids = (filtered.firstRow + filtered.secondRow).map { it.id }
+        assertFalse(ids.contains(ReadMenuButtonConfig.Builtin.PARAGRAPH_RULES))
+        assertFalse(ids.contains(ReadMenuButtonConfig.Builtin.REPLACE_RULE))
+        assertFalse(ids.contains(ReadMenuButtonConfig.Builtin.BUBBLE))
+        assertTrue(ids.contains(ReadMenuButtonConfig.Builtin.CATALOG))
+        assertTrue(ids.contains(ReadMenuButtonConfig.Builtin.READ_STYLE))
+        assertTrue(ids.contains(ReadMenuButtonConfig.Builtin.READ_ALOUD))
+        assertEquals(ReadMenuButtonConfig.defaultLayout(), original)
+    }
+
+    @Test fun `ordinary direct permits replacement without restoring other unsupported buttons`() {
+        val original = ReadMenuButtonConfig.defaultLayout()
+        val filtered = ReadMenuButtonConfig.forDirectReader(original, allowReplaceRules = true)
+        val ids = (filtered.firstRow + filtered.secondRow).map { it.id }
+        assertTrue(ids.contains(ReadMenuButtonConfig.Builtin.REPLACE_RULE))
+        assertFalse(ids.contains(ReadMenuButtonConfig.Builtin.SEARCH))
+        assertFalse(ids.contains(ReadMenuButtonConfig.Builtin.PARAGRAPH_RULES))
+        assertFalse(ids.contains(ReadMenuButtonConfig.Builtin.BUBBLE))
+        assertTrue(ids.contains(ReadMenuButtonConfig.Builtin.CATALOG))
+        assertEquals(ReadMenuButtonConfig.defaultLayout(), original)
+    }
+
+    @Test fun `template mode hides native theme actions in both rows without changing saved menu`() {
+        val night = ReadMenuButtonConfig.builtin(ReadMenuButtonConfig.Builtin.NIGHT_THEME)
+        val style = ReadMenuButtonConfig.builtin(ReadMenuButtonConfig.Builtin.READ_STYLE)
+        val custom = ReadMenuButtonConfig.ButtonRef(ReadMenuButtonConfig.TYPE_CUSTOM, "42")
+        val original = ReadMenuButtonConfig.ButtonLayout(
+            firstRow = listOf(night, custom), secondRow = listOf(style, night)
+        )
+        val filtered = ReadMenuButtonConfig.forDirectReader(original, templateOnly = true)
+        assertEquals(listOf(custom), filtered.firstRow)
+        assertEquals(listOf(style), filtered.secondRow)
+        assertFalse(ReadMenuButtonConfig.supportsDirectReader(night, templateOnly = true))
+        assertTrue(ReadMenuButtonConfig.supportsDirectReader(style, templateOnly = true))
+        assertEquals(original, ReadMenuButtonConfig.forDirectReader(original))
+    }
+
+    @Test fun `replacement availability does not change saved custom buttons or button order`() {
+        val replacement = ReadMenuButtonConfig.builtin(ReadMenuButtonConfig.Builtin.REPLACE_RULE)
+        val catalog = ReadMenuButtonConfig.builtin(ReadMenuButtonConfig.Builtin.CATALOG)
+        val custom = ReadMenuButtonConfig.ButtonRef(ReadMenuButtonConfig.TYPE_CUSTOM, "42")
+        val original = ReadMenuButtonConfig.ButtonLayout(
+            firstRow = listOf(custom, replacement, catalog),
+            secondRow = listOf(replacement, custom)
+        )
+        val ordinary = ReadMenuButtonConfig.forDirectReader(original, allowReplaceRules = true)
+        val epub = ReadMenuButtonConfig.forDirectReader(original)
+        assertEquals(original, ordinary)
+        assertEquals(listOf(custom, catalog), epub.firstRow)
+        assertEquals(listOf(custom), epub.secondRow)
+        assertTrue(ReadMenuButtonConfig.supportsDirectReader(replacement, allowReplaceRules = true))
+        assertFalse(ReadMenuButtonConfig.supportsDirectReader(replacement))
+        assertTrue(ReadMenuButtonConfig.supportsDirectReader(custom))
+        assertTrue(ReadMenuButtonConfig.supportsDirectReader(custom, allowReplaceRules = true))
+    }
+}

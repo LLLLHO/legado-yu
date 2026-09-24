@@ -1,1 +1,220 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YkNvbW1pdHRlZFBhZ2VTbmFwc2hvdENhY2hlVGVzdCB7CgogICAgcHJpdmF0ZSB2YWwgZmlyc3RQYWdlID0ga2V5KHBhZ2VJbmRleCA9IDApCiAgICBwcml2YXRlIHZhbCBzZWNvbmRQYWdlID0ga2V5KHBhZ2VJbmRleCA9IDEpCgogICAgQFRlc3QKICAgIGZ1biBgc25hcHNob3QgaXMgcmV0dXJuZWQgb25seSBmb3IgdGhlIGV4YWN0IGNvbW1pdHRlZCBwYWdlYCgpIHsKICAgICAgICB2YWwgcmVsZWFzZWQgPSBtdXRhYmxlTGlzdE9mPFN0cmluZz4oKQogICAgICAgIHZhbCBjYWNoZSA9IEVwdWJDb21taXR0ZWRQYWdlU25hcHNob3RDYWNoZTxTdHJpbmc+KHJlbGVhc2VkOjphZGQpCiAgICAgICAgdmFsIHJlcXVlc3QgPSBjYWNoZS5iZWdpbihmaXJzdFBhZ2UpCgogICAgICAgIGFzc2VydFRydWUoY2FjaGUuY29tcGxldGUocmVxdWVzdCwgZmlyc3RQYWdlLCAicGFnZS0wIikpCiAgICAgICAgYXNzZXJ0VHJ1ZShjYWNoZS5jb250YWlucyhmaXJzdFBhZ2UpKQogICAgICAgIGFzc2VydE51bGwoY2FjaGUudGFrZShzZWNvbmRQYWdlKSkKICAgICAgICBhc3NlcnRFcXVhbHMoInBhZ2UtMCIsIGNhY2hlLnRha2UoZmlyc3RQYWdlKSkKICAgICAgICBhc3NlcnRGYWxzZShjYWNoZS5jb250YWlucyhmaXJzdFBhZ2UpKQogICAgICAgIGFzc2VydFRydWUocmVsZWFzZWQuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGRyYWcgc291cmNlIHN1cnZpdmVzIGNhY2hlIGludmFsaWRhdGlvbiBhbmQgcmV0dXJucyBpbnRhY3QgYWZ0ZXIgcm9sbGJhY2tgKCkgewogICAgICAgIHZhbCByZWxlYXNlZCA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIGNhY2hlID0gRXB1YkNvbW1pdHRlZFBhZ2VTbmFwc2hvdENhY2hlPFN0cmluZz4ocmVsZWFzZWQ6OmFkZCkKICAgICAgICBhc3NlcnRUcnVlKGNhY2hlLmNvbXBsZXRlKGNhY2hlLmJlZ2luKGZpcnN0UGFnZSksIGZpcnN0UGFnZSwgImRyYWctc291cmNlIikpCiAgICAgICAgdmFsIHNvdXJjZSA9IGNhY2hlLnRha2UoZmlyc3RQYWdlKSEhCiAgICAgICAgLy8gQWN0aXZhdGluZyB0aGUgdGFyZ2V0IGludmFsaWRhdGVzIHRoZSBjYWNoZSB3aGlsZSB0aGUgb3ZlcmxheSBwYWludHMKICAgICAgICAvLyB0aGUgb3JpZ2luYWwgYml0bWFwLiBJdCBtdXN0IG5vdCByZWxlYXNlIHRoZSBvdmVybGF5LW93bmVkIHBpeGVscy4KICAgICAgICBjYWNoZS5pbnZhbGlkYXRlKCkKICAgICAgICBhc3NlcnRUcnVlKHJlbGVhc2VkLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnROdWxsKGNhY2hlLnRha2UoZmlyc3RQYWdlKSkKICAgICAgICBhc3NlcnRUcnVlKGNhY2hlLmNvbXBsZXRlKGNhY2hlLmJlZ2luKGZpcnN0UGFnZSksIGZpcnN0UGFnZSwgc291cmNlKSkKICAgICAgICBhc3NlcnRFcXVhbHMoImRyYWctc291cmNlIiwgY2FjaGUucGVlayhmaXJzdFBhZ2UpKQogICAgICAgIGNhY2hlLmludmFsaWRhdGUoKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImRyYWctc291cmNlIiksIHJlbGVhc2VkKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGFuIG9ic29sZXRlIGNhcHR1cmUgY2Fubm90IHJlY2xhaW0gYSBzb3VyY2UgdHJhbnNmZXJyZWQgdG8gdGhlIGRyYWcgb3ZlcmxheWAoKSB7CiAgICAgICAgdmFsIHJlbGVhc2VkID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB2YWwgY2FjaGUgPSBFcHViQ29tbWl0dGVkUGFnZVNuYXBzaG90Q2FjaGU8U3RyaW5nPihyZWxlYXNlZDo6YWRkKQogICAgICAgIGFzc2VydFRydWUoY2FjaGUuY29tcGxldGUoY2FjaGUuYmVnaW4oZmlyc3RQYWdlKSwgZmlyc3RQYWdlLCAiZHJhZy1zb3VyY2UiKSkKICAgICAgICB2YWwgcGVuZGluZyA9IGNhY2hlLmJlZ2luKGZpcnN0UGFnZSkKICAgICAgICBhc3NlcnRFcXVhbHMoImRyYWctc291cmNlIiwgY2FjaGUudGFrZShmaXJzdFBhZ2UpKQogICAgICAgIGNhY2hlLmNhbmNlbFBlbmRpbmdDYXB0dXJlKCkKICAgICAgICBhc3NlcnRGYWxzZShjYWNoZS5jb21wbGV0ZShwZW5kaW5nLCBmaXJzdFBhZ2UsICJsYXRlLXNvdXJjZSIpKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImxhdGUtc291cmNlIiksIHJlbGVhc2VkKQogICAgICAgIGFzc2VydFRydWUoY2FjaGUuY29tcGxldGUoY2FjaGUuYmVnaW4oc2Vjb25kUGFnZSksIHNlY29uZFBhZ2UsICJ0YXJnZXQiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoInRhcmdldCIsIGNhY2hlLnRha2Uoc2Vjb25kUGFnZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigibGF0ZS1zb3VyY2UiKSwgcmVsZWFzZWQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcGVlayBrZWVwcyB0aGUgY29tbWl0dGVkIHNuYXBzaG90IGF2YWlsYWJsZSBmb3IgY29uc2VjdXRpdmUgdHVybnNgKCkgewogICAgICAgIHZhbCByZWxlYXNlZCA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIGNhY2hlID0gRXB1YkNvbW1pdHRlZFBhZ2VTbmFwc2hvdENhY2hlPFN0cmluZz4ocmVsZWFzZWQ6OmFkZCkKICAgICAgICB2YWwgcmVxdWVzdCA9IGNhY2hlLmJlZ2luKGZpcnN0UGFnZSkKCiAgICAgICAgYXNzZXJ0VHJ1ZShjYWNoZS5jb21wbGV0ZShyZXF1ZXN0LCBmaXJzdFBhZ2UsICJwYWdlLTAiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoInBhZ2UtMCIsIGNhY2hlLnBlZWsoZmlyc3RQYWdlKSkKICAgICAgICBhc3NlcnRFcXVhbHMoInBhZ2UtMCIsIGNhY2hlLnBlZWsoZmlyc3RQYWdlKSkKICAgICAgICBhc3NlcnRUcnVlKGNhY2hlLmNvbnRhaW5zKGZpcnN0UGFnZSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShyZWxlYXNlZC5pc0VtcHR5KCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbGF0ZSBjYXB0dXJlIGNhbGxiYWNrIGNhbm5vdCByZXBsYWNlIGEgbmV3ZXIgcmVxdWVzdGAoKSB7CiAgICAgICAgdmFsIHJlbGVhc2VkID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB2YWwgY2FjaGUgPSBFcHViQ29tbWl0dGVkUGFnZVNuYXBzaG90Q2FjaGU8U3RyaW5nPihyZWxlYXNlZDo6YWRkKQogICAgICAgIHZhbCBzdGFsZSA9IGNhY2hlLmJlZ2luKGZpcnN0UGFnZSkKICAgICAgICB2YWwgY3VycmVudCA9IGNhY2hlLmJlZ2luKHNlY29uZFBhZ2UpCgogICAgICAgIGFzc2VydEZhbHNlKGNhY2hlLmNvbXBsZXRlKHN0YWxlLCBmaXJzdFBhZ2UsICJzdGFsZSIpKQogICAgICAgIGFzc2VydFRydWUoY2FjaGUuaXNQZW5kaW5nKHNlY29uZFBhZ2UpKQogICAgICAgIGFzc2VydFRydWUoY2FjaGUuY29tcGxldGUoY3VycmVudCwgc2Vjb25kUGFnZSwgImN1cnJlbnQiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoImN1cnJlbnQiLCBjYWNoZS50YWtlKHNlY29uZFBhZ2UpKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoInN0YWxlIiksIHJlbGVhc2VkKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGNhbGxiYWNrIGlzIHJlamVjdGVkIHdoZW4gdGhlIHZpc2libGUgcGFnZSBjaGFuZ2VkIGR1cmluZyBjYXB0dXJlYCgpIHsKICAgICAgICB2YWwgcmVsZWFzZWQgPSBtdXRhYmxlTGlzdE9mPFN0cmluZz4oKQogICAgICAgIHZhbCBjYWNoZSA9IEVwdWJDb21taXR0ZWRQYWdlU25hcHNob3RDYWNoZTxTdHJpbmc+KHJlbGVhc2VkOjphZGQpCiAgICAgICAgdmFsIHJlcXVlc3QgPSBjYWNoZS5iZWdpbihmaXJzdFBhZ2UpCgogICAgICAgIGFzc2VydEZhbHNlKGNhY2hlLmNvbXBsZXRlKHJlcXVlc3QsIHNlY29uZFBhZ2UsICJ3cm9uZy1wYWdlIikpCiAgICAgICAgYXNzZXJ0RmFsc2UoY2FjaGUuaXNQZW5kaW5nKGZpcnN0UGFnZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigid3JvbmctcGFnZSIpLCByZWxlYXNlZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBjYWxsYmFjayBpcyByZWplY3RlZCB3aGVuIHRoZSB2aXNpYmxlIHNjZW5lIGNoYW5nZWQgZHVyaW5nIGNhcHR1cmVgKCkgewogICAgICAgIHZhbCByZWxlYXNlZCA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIGNhY2hlID0gRXB1YkNvbW1pdHRlZFBhZ2VTbmFwc2hvdENhY2hlPFN0cmluZz4ocmVsZWFzZWQ6OmFkZCkKICAgICAgICB2YWwgcmVxdWVzdCA9IGNhY2hlLmJlZ2luKGZpcnN0UGFnZSwgc2NlbmVSZXZpc2lvbiA9IDEyTCkKCiAgICAgICAgYXNzZXJ0RmFsc2UoCiAgICAgICAgICAgIGNhY2hlLmNvbXBsZXRlKAogICAgICAgICAgICAgICAgcmVxdWVzdCA9IHJlcXVlc3QsCiAgICAgICAgICAgICAgICBjdXJyZW50S2V5ID0gZmlyc3RQYWdlLAogICAgICAgICAgICAgICAgY3VycmVudFNjZW5lUmV2aXNpb24gPSAxM0wsCiAgICAgICAgICAgICAgICB2YWx1ZSA9ICJvdmVybGF5LWNvbnRhbWluYXRlZCIKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICBhc3NlcnRGYWxzZShjYWNoZS5pc1BlbmRpbmcoZmlyc3RQYWdlKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJvdmVybGF5LWNvbnRhbWluYXRlZCIpLCByZWxlYXNlZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzbmFwc2hvdCBmcm9tIGFuIG9sZGVyIGxheW91dCByZXZpc2lvbiBpcyBuZXZlciByZXVzZWRgKCkgewogICAgICAgIHZhbCByZWxlYXNlZCA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIGNhY2hlID0gRXB1YkNvbW1pdHRlZFBhZ2VTbmFwc2hvdENhY2hlPFN0cmluZz4ocmVsZWFzZWQ6OmFkZCkKICAgICAgICB2YWwgb2xkUmV2aXNpb24gPSBrZXkocGFnZUluZGV4ID0gMCwgbGF5b3V0UmV2aXNpb24gPSA0TCkKICAgICAgICB2YWwgbmV3UmV2aXNpb24gPSBrZXkocGFnZUluZGV4ID0gMCwgbGF5b3V0UmV2aXNpb24gPSA1TCkKICAgICAgICB2YWwgcmVxdWVzdCA9IGNhY2hlLmJlZ2luKG9sZFJldmlzaW9uKQoKICAgICAgICBhc3NlcnRUcnVlKGNhY2hlLmNvbXBsZXRlKHJlcXVlc3QsIG9sZFJldmlzaW9uLCAib2xkLWxheW91dCIpKQogICAgICAgIGFzc2VydE51bGwoY2FjaGUucGVlayhuZXdSZXZpc2lvbikpCiAgICAgICAgYXNzZXJ0TnVsbChjYWNoZS50YWtlKG5ld1JldmlzaW9uKSkKICAgICAgICBhc3NlcnRFcXVhbHMoIm9sZC1sYXlvdXQiLCBjYWNoZS50YWtlKG9sZFJldmlzaW9uKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzbmFwc2hvdCBmcm9tIGFuIG9sZGVyIHJlYWRlciBjaHJvbWUgZ2VvbWV0cnkgaXMgbmV2ZXIgcmV1c2VkYCgpIHsKICAgICAgICB2YWwgcmVsZWFzZWQgPSBtdXRhYmxlTGlzdE9mPFN0cmluZz4oKQogICAgICAgIHZhbCBjYWNoZSA9IEVwdWJDb21taXR0ZWRQYWdlU25hcHNob3RDYWNoZTxTdHJpbmc+KHJlbGVhc2VkOjphZGQpCiAgICAgICAgdmFsIG9sZEdlb21ldHJ5ID0ga2V5KHBhZ2VJbmRleCA9IDAsIHJlYWRlckNocm9tZUdlb21ldHJ5S2V5ID0gImhlYWRlci00MCIpCiAgICAgICAgdmFsIG5ld0dlb21ldHJ5ID0ga2V5KHBhZ2VJbmRleCA9IDAsIHJlYWRlckNocm9tZUdlb21ldHJ5S2V5ID0gImhlYWRlci01MiIpCiAgICAgICAgdmFsIHJlcXVlc3QgPSBjYWNoZS5iZWdpbihvbGRHZW9tZXRyeSkKCiAgICAgICAgYXNzZXJ0VHJ1ZShjYWNoZS5jb21wbGV0ZShyZXF1ZXN0LCBvbGRHZW9tZXRyeSwgIm9sZC1jaHJvbWUiKSkKICAgICAgICBhc3NlcnROdWxsKGNhY2hlLnBlZWsobmV3R2VvbWV0cnkpKQogICAgICAgIGFzc2VydEVxdWFscygib2xkLWNocm9tZSIsIGNhY2hlLnRha2Uob2xkR2VvbWV0cnkpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGludmFsaWRhdGlvbiBjYW5jZWxzIHBlbmRpbmcgd29yayBhbmQgcmVsZWFzZXMgdGhlIGNhY2hlZCB2YWx1ZWAoKSB7CiAgICAgICAgdmFsIHJlbGVhc2VkID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB2YWwgY2FjaGUgPSBFcHViQ29tbWl0dGVkUGFnZVNuYXBzaG90Q2FjaGU8U3RyaW5nPihyZWxlYXNlZDo6YWRkKQogICAgICAgIHZhbCBzdG9yZWQgPSBjYWNoZS5iZWdpbihmaXJzdFBhZ2UpCiAgICAgICAgYXNzZXJ0VHJ1ZShjYWNoZS5jb21wbGV0ZShzdG9yZWQsIGZpcnN0UGFnZSwgInN0b3JlZCIpKQogICAgICAgIHZhbCBwZW5kaW5nID0gY2FjaGUuYmVnaW4oZmlyc3RQYWdlKQoKICAgICAgICBjYWNoZS5pbnZhbGlkYXRlKCkKCiAgICAgICAgYXNzZXJ0RmFsc2UoY2FjaGUuY29tcGxldGUocGVuZGluZywgZmlyc3RQYWdlLCAibGF0ZSIpKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoInN0b3JlZCIsICJsYXRlIiksIHJlbGVhc2VkKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHJlbW92aW5nIGFuaW1hdGlvbiBvdmVybGF5cyBwcmVzZXJ2ZXMgY29tbWl0dGVkIHBpeGVscyBidXQgcmVqZWN0cyBhbiBpbiBmbGlnaHQgY2FwdHVyZWAoKSB7CiAgICAgICAgdmFsIHJlbGVhc2VkID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB2YWwgY2FjaGUgPSBFcHViQ29tbWl0dGVkUGFnZVNuYXBzaG90Q2FjaGU8U3RyaW5nPihyZWxlYXNlZDo6YWRkKQogICAgICAgIGFzc2VydFRydWUoY2FjaGUuY29tcGxldGUoY2FjaGUuYmVnaW4oc2Vjb25kUGFnZSwgMTBMKSwgc2Vjb25kUGFnZSwgMTBMLCAidmVyaWZpZWQtdGFyZ2V0IikpCiAgICAgICAgdmFsIHBlbmRpbmcgPSBjYWNoZS5iZWdpbihzZWNvbmRQYWdlLCAxMEwpCgogICAgICAgIGNhY2hlLmNhbmNlbFBlbmRpbmdDYXB0dXJlKCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJ2ZXJpZmllZC10YXJnZXQiLCBjYWNoZS5wZWVrKHNlY29uZFBhZ2UpKQogICAgICAgIGFzc2VydEZhbHNlKGNhY2hlLmlzUGVuZGluZyhzZWNvbmRQYWdlKSkKICAgICAgICBhc3NlcnRGYWxzZShjYWNoZS5jb21wbGV0ZShwZW5kaW5nLCBzZWNvbmRQYWdlLCAxMUwsICJvdmVybGF5LWNvbnRhbWluYXRlZCIpKQogICAgICAgIGFzc2VydEVxdWFscygidmVyaWZpZWQtdGFyZ2V0IiwgY2FjaGUudGFrZShzZWNvbmRQYWdlKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJvdmVybGF5LWNvbnRhbWluYXRlZCIpLCByZWxlYXNlZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGByZWxlYXNpbmcgdGVtcG9yYXJ5IGxheWVycyBjYW5ub3QgZXZpY3QgYSByZXN0b3JlZCBzb3VyY2UgcGFnZWAoKSB7CiAgICAgICAgdmFsIHJlbGVhc2VkID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB2YWwgY2FjaGUgPSBFcHViQ29tbWl0dGVkUGFnZVNuYXBzaG90Q2FjaGU8U3RyaW5nPihyZWxlYXNlZDo6YWRkKQogICAgICAgIGFzc2VydFRydWUoY2FjaGUuY29tcGxldGUoY2FjaGUuYmVnaW4oZmlyc3RQYWdlKSwgZmlyc3RQYWdlLCAicmVzdG9yZWQtc291cmNlIikpCiAgICAgICAgcmVwZWF0KDMpIHsgY2FjaGUuY2FuY2VsUGVuZGluZ0NhcHR1cmUoKSB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJyZXN0b3JlZC1zb3VyY2UiLCBjYWNoZS5wZWVrKGZpcnN0UGFnZSkpCiAgICAgICAgYXNzZXJ0TnVsbChjYWNoZS5wZWVrKHNlY29uZFBhZ2UpKQogICAgICAgIGFzc2VydFRydWUocmVsZWFzZWQuaXNFbXB0eSgpKQoKICAgICAgICBjYWNoZS5pbnZhbGlkYXRlKCkgLy8gQSByZWFsIGxheW91dC9pbWFnZSBjaGFuZ2UgbXVzdCBzdGlsbCByZWxlYXNlIGl0LgogICAgICAgIGFzc2VydE51bGwoY2FjaGUucGVlayhmaXJzdFBhZ2UpKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoInJlc3RvcmVkLXNvdXJjZSIpLCByZWxlYXNlZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGNhbGxiYWNrIGNhbmNlbGxlZCBieSBhIHNjZW5lIHRyYW5zaXRpb24gY2Fubm90IHJlcGxhY2UgdGhlIG5leHQgY2xlYW4gY2FwdHVyZWAoKSB7CiAgICAgICAgdmFsIHJlbGVhc2VkID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB2YWwgY2FjaGUgPSBFcHViQ29tbWl0dGVkUGFnZVNuYXBzaG90Q2FjaGU8U3RyaW5nPihyZWxlYXNlZDo6YWRkKQogICAgICAgIHZhbCBjYW5jZWxsZWQgPSBjYWNoZS5iZWdpbihmaXJzdFBhZ2UsIDEwTCkKICAgICAgICBjYWNoZS5jYW5jZWxQZW5kaW5nQ2FwdHVyZSgpCiAgICAgICAgdmFsIGNsZWFuID0gY2FjaGUuYmVnaW4oZmlyc3RQYWdlLCAxMUwpCgogICAgICAgIGFzc2VydEZhbHNlKGNhY2hlLmNvbXBsZXRlKGNhbmNlbGxlZCwgZmlyc3RQYWdlLCAxMUwsICJvbGQtc2NlbmUiKSkKICAgICAgICBhc3NlcnRUcnVlKGNhY2hlLmlzUGVuZGluZyhmaXJzdFBhZ2UpKQogICAgICAgIGFzc2VydFRydWUoY2FjaGUuY29tcGxldGUoY2xlYW4sIGZpcnN0UGFnZSwgMTFMLCAiY2xlYW4tcGFnZSIpKQogICAgICAgIGFzc2VydEVxdWFscygiY2xlYW4tcGFnZSIsIGNhY2hlLnBlZWsoZmlyc3RQYWdlKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJvbGQtc2NlbmUiKSwgcmVsZWFzZWQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4ga2V5KAogICAgICAgIHBhZ2VJbmRleDogSW50LAogICAgICAgIGxheW91dFJldmlzaW9uOiBMb25nID0gMTFMLAogICAgICAgIHJlYWRlckNocm9tZUdlb21ldHJ5S2V5OiBTdHJpbmcgPSAiIgogICAgKTogRXB1YkNvbW1pdHRlZFBhZ2VTbmFwc2hvdEtleSB7CiAgICAgICAgcmV0dXJuIEVwdWJDb21taXR0ZWRQYWdlU25hcHNob3RLZXkoCiAgICAgICAgICAgIGdlbmVyYXRpb24gPSA3TCwKICAgICAgICAgICAgdG9rZW4gPSA3TCwKICAgICAgICAgICAgdmlld0lkZW50aXR5ID0gNDEsCiAgICAgICAgICAgIGNoYXB0ZXJJbmRleCA9IDMsCiAgICAgICAgICAgIHBhZ2VJbmRleCA9IHBhZ2VJbmRleCwKICAgICAgICAgICAgbGF5b3V0UmV2aXNpb24gPSBsYXlvdXRSZXZpc2lvbiwKICAgICAgICAgICAgdmlld3BvcnRXaWR0aCA9IDEwODAsCiAgICAgICAgICAgIHZpZXdwb3J0SGVpZ2h0ID0gMTkyMCwKICAgICAgICAgICAgcmVhZGVyQ2hyb21lR2VvbWV0cnlLZXkgPSByZWFkZXJDaHJvbWVHZW9tZXRyeUtleQogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubCommittedPageSnapshotCacheTest {
+
+    private val firstPage = key(pageIndex = 0)
+    private val secondPage = key(pageIndex = 1)
+
+    @Test
+    fun `snapshot is returned only for the exact committed page`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        val request = cache.begin(firstPage)
+
+        assertTrue(cache.complete(request, firstPage, "page-0"))
+        assertTrue(cache.contains(firstPage))
+        assertNull(cache.take(secondPage))
+        assertEquals("page-0", cache.take(firstPage))
+        assertFalse(cache.contains(firstPage))
+        assertTrue(released.isEmpty())
+    }
+
+    @Test
+    fun `drag source survives cache invalidation and returns intact after rollback`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        assertTrue(cache.complete(cache.begin(firstPage), firstPage, "drag-source"))
+        val source = cache.take(firstPage)!!
+        // Activating the target invalidates the cache while the overlay paints
+        // the original bitmap. It must not release the overlay-owned pixels.
+        cache.invalidate()
+        assertTrue(released.isEmpty())
+        assertNull(cache.take(firstPage))
+        assertTrue(cache.complete(cache.begin(firstPage), firstPage, source))
+        assertEquals("drag-source", cache.peek(firstPage))
+        cache.invalidate()
+        assertEquals(listOf("drag-source"), released)
+    }
+
+    @Test
+    fun `an obsolete capture cannot reclaim a source transferred to the drag overlay`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        assertTrue(cache.complete(cache.begin(firstPage), firstPage, "drag-source"))
+        val pending = cache.begin(firstPage)
+        assertEquals("drag-source", cache.take(firstPage))
+        cache.cancelPendingCapture()
+        assertFalse(cache.complete(pending, firstPage, "late-source"))
+        assertEquals(listOf("late-source"), released)
+        assertTrue(cache.complete(cache.begin(secondPage), secondPage, "target"))
+        assertEquals("target", cache.take(secondPage))
+        assertEquals(listOf("late-source"), released)
+    }
+
+    @Test
+    fun `peek keeps the committed snapshot available for consecutive turns`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        val request = cache.begin(firstPage)
+
+        assertTrue(cache.complete(request, firstPage, "page-0"))
+        assertEquals("page-0", cache.peek(firstPage))
+        assertEquals("page-0", cache.peek(firstPage))
+        assertTrue(cache.contains(firstPage))
+        assertTrue(released.isEmpty())
+    }
+
+    @Test
+    fun `late capture callback cannot replace a newer request`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        val stale = cache.begin(firstPage)
+        val current = cache.begin(secondPage)
+
+        assertFalse(cache.complete(stale, firstPage, "stale"))
+        assertTrue(cache.isPending(secondPage))
+        assertTrue(cache.complete(current, secondPage, "current"))
+        assertEquals("current", cache.take(secondPage))
+        assertEquals(listOf("stale"), released)
+    }
+
+    @Test
+    fun `callback is rejected when the visible page changed during capture`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        val request = cache.begin(firstPage)
+
+        assertFalse(cache.complete(request, secondPage, "wrong-page"))
+        assertFalse(cache.isPending(firstPage))
+        assertEquals(listOf("wrong-page"), released)
+    }
+
+    @Test
+    fun `callback is rejected when the visible scene changed during capture`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        val request = cache.begin(firstPage, sceneRevision = 12L)
+
+        assertFalse(
+            cache.complete(
+                request = request,
+                currentKey = firstPage,
+                currentSceneRevision = 13L,
+                value = "overlay-contaminated"
+            )
+        )
+        assertFalse(cache.isPending(firstPage))
+        assertEquals(listOf("overlay-contaminated"), released)
+    }
+
+    @Test
+    fun `snapshot from an older layout revision is never reused`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        val oldRevision = key(pageIndex = 0, layoutRevision = 4L)
+        val newRevision = key(pageIndex = 0, layoutRevision = 5L)
+        val request = cache.begin(oldRevision)
+
+        assertTrue(cache.complete(request, oldRevision, "old-layout"))
+        assertNull(cache.peek(newRevision))
+        assertNull(cache.take(newRevision))
+        assertEquals("old-layout", cache.take(oldRevision))
+    }
+
+    @Test
+    fun `snapshot from an older reader chrome geometry is never reused`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        val oldGeometry = key(pageIndex = 0, readerChromeGeometryKey = "header-40")
+        val newGeometry = key(pageIndex = 0, readerChromeGeometryKey = "header-52")
+        val request = cache.begin(oldGeometry)
+
+        assertTrue(cache.complete(request, oldGeometry, "old-chrome"))
+        assertNull(cache.peek(newGeometry))
+        assertEquals("old-chrome", cache.take(oldGeometry))
+    }
+
+    @Test
+    fun `invalidation cancels pending work and releases the cached value`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        val stored = cache.begin(firstPage)
+        assertTrue(cache.complete(stored, firstPage, "stored"))
+        val pending = cache.begin(firstPage)
+
+        cache.invalidate()
+
+        assertFalse(cache.complete(pending, firstPage, "late"))
+        assertEquals(listOf("stored", "late"), released)
+    }
+
+    @Test
+    fun `removing animation overlays preserves committed pixels but rejects an in flight capture`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        assertTrue(cache.complete(cache.begin(secondPage, 10L), secondPage, 10L, "verified-target"))
+        val pending = cache.begin(secondPage, 10L)
+
+        cache.cancelPendingCapture()
+
+        assertEquals("verified-target", cache.peek(secondPage))
+        assertFalse(cache.isPending(secondPage))
+        assertFalse(cache.complete(pending, secondPage, 11L, "overlay-contaminated"))
+        assertEquals("verified-target", cache.take(secondPage))
+        assertEquals(listOf("overlay-contaminated"), released)
+    }
+
+    @Test
+    fun `releasing temporary layers cannot evict a restored source page`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        assertTrue(cache.complete(cache.begin(firstPage), firstPage, "restored-source"))
+        repeat(3) { cache.cancelPendingCapture() }
+        assertEquals("restored-source", cache.peek(firstPage))
+        assertNull(cache.peek(secondPage))
+        assertTrue(released.isEmpty())
+
+        cache.invalidate() // A real layout/image change must still release it.
+        assertNull(cache.peek(firstPage))
+        assertEquals(listOf("restored-source"), released)
+    }
+
+    @Test
+    fun `a callback cancelled by a scene transition cannot replace the next clean capture`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        val cancelled = cache.begin(firstPage, 10L)
+        cache.cancelPendingCapture()
+        val clean = cache.begin(firstPage, 11L)
+
+        assertFalse(cache.complete(cancelled, firstPage, 11L, "old-scene"))
+        assertTrue(cache.isPending(firstPage))
+        assertTrue(cache.complete(clean, firstPage, 11L, "clean-page"))
+        assertEquals("clean-page", cache.peek(firstPage))
+        assertEquals(listOf("old-scene"), released)
+    }
+
+    private fun key(
+        pageIndex: Int,
+        layoutRevision: Long = 11L,
+        readerChromeGeometryKey: String = ""
+    ): EpubCommittedPageSnapshotKey {
+        return EpubCommittedPageSnapshotKey(
+            generation = 7L,
+            token = 7L,
+            viewIdentity = 41,
+            chapterIndex = 3,
+            pageIndex = pageIndex,
+            layoutRevision = layoutRevision,
+            viewportWidth = 1080,
+            viewportHeight = 1920,
+            readerChromeGeometryKey = readerChromeGeometryKey
+        )
+    }
+}

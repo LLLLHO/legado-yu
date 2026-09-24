@@ -1,1 +1,42 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuZGlyZWN0LkVwdWJEaXJlY3RDaGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QuRXB1YkRpcmVjdExheW91dE1vZGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmxheW91dC5FcHViQ29yZUxheW91dENvbmZpZwoKLyoqIEtlZXBzIHRoZSByZWFkZXIgdGhlbWUgYmVsb3cgb3JkaW5hcnkgYm9keSB0ZXh0IHdpdGhvdXQgcmVzdHlsaW5nIHB1Ymxpc2hlciBwYWdlcy4gKi8KaW50ZXJuYWwgb2JqZWN0IEVwdWJSZWFkZXJCYWNrZ3JvdW5kUG9saWN5IHsKCiAgICBmdW4gc2hvdWxkVXNlUmVhZGVyQmFja2dyb3VuZCgKICAgICAgICBjaGFwdGVyOiBFcHViRGlyZWN0Q2hhcHRlcj8sCiAgICAgICAgY29uZmlnOiBFcHViQ29yZUxheW91dENvbmZpZz8KICAgICk6IEJvb2xlYW4gewogICAgICAgIHZhbCBhY3RpdmVDaGFwdGVyID0gY2hhcHRlciA/OiByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gc2hvdWxkVXNlUmVhZGVyQmFja2dyb3VuZCgKICAgICAgICAgICAgcmVhZGVyQmFja2dyb3VuZEltYWdlID0gY29uZmlnPy5yZWFkZXJCYWNrZ3JvdW5kSW1hZ2UgPT0gdHJ1ZSwKICAgICAgICAgICAgbGF5b3V0TW9kZSA9IGFjdGl2ZUNoYXB0ZXIubGF5b3V0TW9kZSwKICAgICAgICAgICAgZnVsbFBhZ2VBcnR3b3JrID0gYWN0aXZlQ2hhcHRlci5mdWxsUGFnZUFydHdvcmssCiAgICAgICAgICAgIGltcGxpY2l0U2luZ2xlUGFnZSA9IGFjdGl2ZUNoYXB0ZXIuaW1wbGljaXRTaW5nbGVQYWdlLAogICAgICAgICAgICBkdW9rYW5HYWxsZXJ5ID0gYWN0aXZlQ2hhcHRlci5kdW9rYW5HYWxsZXJ5LAogICAgICAgICAgICBwdWJsaXNoZXJQYWdlQmFja2dyb3VuZCA9IGFjdGl2ZUNoYXB0ZXIucHVibGlzaGVyUGFnZUJhY2tncm91bmQsCiAgICAgICAgICAgIHJlYWRlclRlbXBsYXRlQWN0aXZlID0gYWN0aXZlQ2hhcHRlci5yZWFkZXJUZW1wbGF0ZSAhPSBudWxsIHx8IGNvbmZpZz8ucmVhZGVyVGVtcGxhdGUgIT0gbnVsbAogICAgICAgICkKICAgIH0KCiAgICBmdW4gc2hvdWxkVXNlUmVhZGVyQmFja2dyb3VuZCgKICAgICAgICByZWFkZXJCYWNrZ3JvdW5kSW1hZ2U6IEJvb2xlYW4sCiAgICAgICAgbGF5b3V0TW9kZTogRXB1YkRpcmVjdExheW91dE1vZGUsCiAgICAgICAgZnVsbFBhZ2VBcnR3b3JrOiBCb29sZWFuLAogICAgICAgIGltcGxpY2l0U2luZ2xlUGFnZTogQm9vbGVhbiwKICAgICAgICBkdW9rYW5HYWxsZXJ5OiBCb29sZWFuLAogICAgICAgIHB1Ymxpc2hlclBhZ2VCYWNrZ3JvdW5kOiBCb29sZWFuLAogICAgICAgIHJlYWRlclRlbXBsYXRlQWN0aXZlOiBCb29sZWFuID0gZmFsc2UKICAgICk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiAhcmVhZGVyVGVtcGxhdGVBY3RpdmUgJiYgcmVhZGVyQmFja2dyb3VuZEltYWdlICYmCiAgICAgICAgICAgIGxheW91dE1vZGUgPT0gRXB1YkRpcmVjdExheW91dE1vZGUuUkVGTE9XQUJMRSAmJgogICAgICAgICAgICAhZnVsbFBhZ2VBcnR3b3JrICYmCiAgICAgICAgICAgICFpbXBsaWNpdFNpbmdsZVBhZ2UgJiYKICAgICAgICAgICAgIWR1b2thbkdhbGxlcnkgJiYKICAgICAgICAgICAgIXB1Ymxpc2hlclBhZ2VCYWNrZ3JvdW5kCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import io.legado.app.model.localBook.epubcore.direct.EpubDirectChapter
+import io.legado.app.model.localBook.epubcore.direct.EpubDirectLayoutMode
+import io.legado.app.model.localBook.epubcore.layout.EpubCoreLayoutConfig
+
+/** Keeps the reader theme below ordinary body text without restyling publisher pages. */
+internal object EpubReaderBackgroundPolicy {
+
+    fun shouldUseReaderBackground(
+        chapter: EpubDirectChapter?,
+        config: EpubCoreLayoutConfig?
+    ): Boolean {
+        val activeChapter = chapter ?: return false
+        return shouldUseReaderBackground(
+            readerBackgroundImage = config?.readerBackgroundImage == true,
+            layoutMode = activeChapter.layoutMode,
+            fullPageArtwork = activeChapter.fullPageArtwork,
+            implicitSinglePage = activeChapter.implicitSinglePage,
+            duokanGallery = activeChapter.duokanGallery,
+            publisherPageBackground = activeChapter.publisherPageBackground,
+            readerTemplateActive = activeChapter.readerTemplate != null || config?.readerTemplate != null
+        )
+    }
+
+    fun shouldUseReaderBackground(
+        readerBackgroundImage: Boolean,
+        layoutMode: EpubDirectLayoutMode,
+        fullPageArtwork: Boolean,
+        implicitSinglePage: Boolean,
+        duokanGallery: Boolean,
+        publisherPageBackground: Boolean,
+        readerTemplateActive: Boolean = false
+    ): Boolean {
+        return !readerTemplateActive && readerBackgroundImage &&
+            layoutMode == EpubDirectLayoutMode.REFLOWABLE &&
+            !fullPageArtwork &&
+            !implicitSinglePage &&
+            !duokanGallery &&
+            !publisherPageBackground
+    }
+}

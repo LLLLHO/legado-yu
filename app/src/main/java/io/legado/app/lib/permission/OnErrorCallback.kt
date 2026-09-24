@@ -1,1 +1,7 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wZXJtaXNzaW9uCgppbnRlcmZhY2UgT25FcnJvckNhbGxiYWNrIHsKCiAgICBmdW4gb25FcnJvcihlOiBFeGNlcHRpb24pCgp9
+package io.legado.app.lib.permission
+
+interface OnErrorCallback {
+
+    fun onError(e: Exception)
+
+}

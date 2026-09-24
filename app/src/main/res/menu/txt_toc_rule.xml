@@ -1,1 +1,43 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPG1lbnUgeG1sbnM6dG9vbHM9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL3Rvb2xzIgogICAgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgeG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2FkZCIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2FkZCIKICAgICAgICBhbmRyb2lkOmljb249IkBkcmF3YWJsZS9pY19hZGQiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0iYWx3YXlzIgogICAgICAgIHRvb2xzOmlnbm9yZT0iQWx3YXlzU2hvd0FjdGlvbiIgLz4KCiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9pbXBvcnRfbG9jYWwiCiAgICAgICAgYW5kcm9pZDppY29uPSJAZHJhd2FibGUvaWNfaW1wb3J0IgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvaW1wb3J0X2xvY2FsIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIiAvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2ltcG9ydF9vbkxpbmUiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9pbXBvcnRfb25fbGluZSIKICAgICAgICBhbmRyb2lkOmljb249IkBkcmF3YWJsZS9pY19pbXBvcnQiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfaW1wb3J0X3FyIgogICAgICAgIGFuZHJvaWQ6aWNvbj0iQGRyYXdhYmxlL2ljX2ltcG9ydCIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2ltcG9ydF9ieV9xcl9jb2RlIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIiAvPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2ltcG9ydF9kZWZhdWx0IgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvaW1wb3J0X2RlZmF1bHRfcnVsZSIKICAgICAgICBhbmRyb2lkOmljb249IkBkcmF3YWJsZS9pY19pbXBvcnQiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfaGVscCIKICAgICAgICBhbmRyb2lkOmljb249IkBkcmF3YWJsZS9pY19oZWxwIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvaGVscCIKICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJuZXZlciIgLz4KCjwvbWVudT4=
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:tools="http://schemas.android.com/tools"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_add"
+        android:title="@string/add"
+        android:icon="@drawable/ic_add"
+        app:showAsAction="always"
+        tools:ignore="AlwaysShowAction" />
+
+    <item
+        android:id="@+id/menu_import_local"
+        android:icon="@drawable/ic_import"
+        android:title="@string/import_local"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_import_onLine"
+        android:title="@string/import_on_line"
+        android:icon="@drawable/ic_import"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_import_qr"
+        android:icon="@drawable/ic_import"
+        android:title="@string/import_by_qr_code"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_import_default"
+        android:title="@string/import_default_rule"
+        android:icon="@drawable/ic_import"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_help"
+        android:icon="@drawable/ic_help"
+        android:title="@string/help"
+        app:showAsAction="never" />
+
+</menu>

@@ -1,1 +1,203 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4uYWkKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IGphdmEudXRpbC5VVUlECgpAS2VlcApkYXRhIGNsYXNzIEFpUHJvdmlkZXJDb25maWcoCiAgICB2YWwgaWQ6IFN0cmluZyA9IFVVSUQucmFuZG9tVVVJRCgpLnRvU3RyaW5nKCksCiAgICB2YWwgbmFtZTogU3RyaW5nLAogICAgdmFsIGJhc2VVcmw6IFN0cmluZywKICAgIHZhbCBhcGlLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIGhlYWRlcnM6IFN0cmluZz8gPSAiIiwKICAgIHZhbCBhcGlNb2RlOiBTdHJpbmcgPSBBSV9BUElfTU9ERV9DSEFUX0NPTVBMRVRJT05TLAogICAgdmFsIHByb21wdENhY2hlOiBCb29sZWFuID0gZmFsc2UKKQoKY29uc3QgdmFsIEFJX0FQSV9NT0RFX0NIQVRfQ09NUExFVElPTlMgPSAiY2hhdF9jb21wbGV0aW9ucyIKY29uc3QgdmFsIEFJX0FQSV9NT0RFX1JFU1BPTlNFUyA9ICJyZXNwb25zZXMiCgpAS2VlcApkYXRhIGNsYXNzIEFpTW9kZWxDb25maWcoCiAgICB2YWwgaWQ6IFN0cmluZyA9IFVVSUQucmFuZG9tVVVJRCgpLnRvU3RyaW5nKCksCiAgICB2YWwgcHJvdmlkZXJJZDogU3RyaW5nLAogICAgdmFsIG1vZGVsSWQ6IFN0cmluZwopCgpAS2VlcApkYXRhIGNsYXNzIEFpTWNwU2VydmVyQ29uZmlnKAogICAgdmFsIGlkOiBTdHJpbmcgPSBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpLAogICAgdmFsIG5hbWU6IFN0cmluZywKICAgIHZhbCBlbmRwb2ludDogU3RyaW5nLAogICAgdmFsIGFwaUtleTogU3RyaW5nID0gIiIsCiAgICB2YWwgZW5hYmxlZDogQm9vbGVhbiA9IHRydWUKKQoKQEtlZXAKZGF0YSBjbGFzcyBBaVNraWxsQ29uZmlnKAogICAgdmFsIGlkOiBTdHJpbmcgPSBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpLAogICAgdmFsIG5hbWU6IFN0cmluZywKICAgIHZhbCBkZXNjcmlwdGlvbjogU3RyaW5nID0gIiIsCiAgICB2YWwgY29udGVudDogU3RyaW5nLAogICAgdmFsIHNvdXJjZVVybDogU3RyaW5nID0gIiIsCiAgICB2YWwgZW5hYmxlZDogQm9vbGVhbiA9IHRydWUKKQoKQEtlZXAKZGF0YSBjbGFzcyBBaUNoYXRDb21wYW5pb25Db25maWcoCiAgICB2YWwgaWQ6IFN0cmluZyA9IFVVSUQucmFuZG9tVVVJRCgpLnRvU3RyaW5nKCksCiAgICB2YWwgdHlwZTogU3RyaW5nID0gVFlQRV9ERUZBVUxULAogICAgdmFsIG5hbWU6IFN0cmluZywKICAgIHZhbCBhdmF0YXI6IFN0cmluZyA9ICIiLAogICAgdmFsIGJvb2tLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIGNoYXJhY3RlcklkOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBwcm9tcHQ6IFN0cmluZyA9ICIiLAogICAgdmFsIHdvcmxkQm9va0lkczogTGlzdDxTdHJpbmc+ID0gZW1wdHlMaXN0KCksCiAgICB2YWwgdHRzUm91dGVKc29uOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBvcmRlcjogSW50ID0gMCwKICAgIHZhbCBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCB1cGRhdGVkQXQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQopIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBUWVBFX0RFRkFVTFQgPSAiZGVmYXVsdCIKICAgICAgICBjb25zdCB2YWwgVFlQRV9DSEFSQUNURVIgPSAiY2hhcmFjdGVyIgogICAgICAgIGNvbnN0IHZhbCBERUZBVUxUX0NPTVBBTklPTl9JRCA9ICJkZWZhdWx0X2Fzc2lzdGFudCIKICAgIH0KfQoKQEtlZXAKZGF0YSBjbGFzcyBBaVdvcmxkQm9va0NvbmZpZygKICAgIHZhbCBpZDogU3RyaW5nID0gVVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKSwKICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICB2YWwgZGVzY3JpcHRpb246IFN0cmluZyA9ICIiLAogICAgdmFsIHZlcnNpb246IEludCA9IDEsCiAgICB2YWwgdHlwZTogU3RyaW5nID0gVFlQRV9MT1JFQk9PSywKICAgIHZhbCBzY29wZTogU3RyaW5nID0gU0NPUEVfR0xPQkFMLAogICAgdmFsIGJvb2tLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIGVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIGJpbmRpbmdWZXJzaW9uOiBJbnQgPSAxLAogICAgdmFsIG1heEVudHJpZXM6IEludCA9IDEyLAogICAgdmFsIGJpbmRpbmdzOiBMaXN0PEFpV29ybGRCb29rQmluZGluZz4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCBvcmRlcjogSW50ID0gMCwKICAgIHZhbCBlbnRyaWVzOiBMaXN0PEFpV29ybGRCb29rRW50cnk+ID0gZW1wdHlMaXN0KCkKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgVFlQRV9MT1JFQk9PSyA9ICJsb3JlYm9vayIKICAgICAgICBjb25zdCB2YWwgU0NPUEVfR0xPQkFMID0gImdsb2JhbCIKICAgICAgICBjb25zdCB2YWwgU0NPUEVfQk9PSyA9ICJib29rIgogICAgICAgIGNvbnN0IHZhbCBTQ09QRV9TRVNTSU9OID0gInNlc3Npb24iCiAgICB9Cn0KCkBLZWVwCmRhdGEgY2xhc3MgQWlXb3JsZEJvb2tCaW5kaW5nKAogICAgdmFsIGlkOiBTdHJpbmcgPSBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpLAogICAgdmFsIHRhcmdldFR5cGU6IFN0cmluZyA9IFRBUkdFVF9HTE9CQUwsCiAgICB2YWwgdGFyZ2V0S2V5OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBvcmRlcjogSW50ID0gMAopIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBUQVJHRVRfR0xPQkFMID0gImdsb2JhbCIKICAgICAgICBjb25zdCB2YWwgVEFSR0VUX0NPTVBBTklPTiA9ICJjb21wYW5pb24iCiAgICAgICAgY29uc3QgdmFsIFRBUkdFVF9DSEFUID0gImNoYXQiCiAgICAgICAgY29uc3QgdmFsIFRBUkdFVF9SRUFEX0FJID0gInJlYWRfYWkiCiAgICAgICAgY29uc3QgdmFsIFRBUkdFVF9CT09LID0gImJvb2siCiAgICAgICAgY29uc3QgdmFsIFRBUkdFVF9TRVNTSU9OID0gInNlc3Npb24iCiAgICB9Cn0KCkBLZWVwCmRhdGEgY2xhc3MgQWlXb3JsZEJvb2tFbnRyeSgKICAgIHZhbCBpZDogU3RyaW5nID0gVVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKSwKICAgIHZhbCB0aXRsZTogU3RyaW5nLAogICAgdmFsIG5hbWU6IFN0cmluZyA9ICIiLAogICAgdmFsIGNvbnRlbnQ6IFN0cmluZywKICAgIHZhbCBrZXlzOiBMaXN0PFN0cmluZz4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCBrZXl3b3JkczogTGlzdDxTdHJpbmc+ID0gZW1wdHlMaXN0KCksCiAgICB2YWwgc2Vjb25kYXJ5S2V5czogTGlzdDxTdHJpbmc+ID0gZW1wdHlMaXN0KCksCiAgICB2YWwgZXhjbHVkZUtleXM6IExpc3Q8U3RyaW5nPiA9IGVtcHR5TGlzdCgpLAogICAgdmFsIHJlZ2V4RW5hYmxlZDogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIHVzZVJlZ2V4OiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgY2FzZVNlbnNpdGl2ZTogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIGNvbnN0YW50OiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgY29uc3RhbnRBY3RpdmU6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBwcmlvcml0eTogSW50ID0gNTAsCiAgICB2YWwgcG9zaXRpb246IFN0cmluZyA9IFBPU0lUSU9OX0FGVEVSX1NZU1RFTV9QUk9NUFQsCiAgICB2YWwgaW5qZWN0RGVwdGg6IEludCA9IDQsCiAgICB2YWwgcm9sZTogU3RyaW5nID0gUk9MRV9VU0VSLAogICAgdmFsIHNjYW5EZXB0aDogSW50ID0gOCwKICAgIHZhbCBtYXhNYXRjaGVzOiBJbnQgPSAxLAogICAgdmFsIG9yZGVyOiBJbnQgPSAwCikgewogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFBPU0lUSU9OX0FGVEVSX1NZU1RFTV9QUk9NUFQgPSAiYWZ0ZXJfc3lzdGVtX3Byb21wdCIKICAgICAgICBjb25zdCB2YWwgUE9TSVRJT05fQkVGT1JFX1BST01QVCA9ICJiZWZvcmVfcHJvbXB0IgogICAgICAgIGNvbnN0IHZhbCBQT1NJVElPTl9JTkpFQ1RfREVQVEggPSAiaW5qZWN0X2RlcHRoIgogICAgICAgIGNvbnN0IHZhbCBQT1NJVElPTl9CRUZPUkVfTEFTVF9VU0VSID0gImJlZm9yZV9sYXN0X3VzZXIiCgogICAgICAgIGNvbnN0IHZhbCBST0xFX1NZU1RFTSA9ICJzeXN0ZW0iCiAgICAgICAgY29uc3QgdmFsIFJPTEVfVVNFUiA9ICJ1c2VyIgogICAgICAgIGNvbnN0IHZhbCBST0xFX0FTU0lTVEFOVCA9ICJhc3Npc3RhbnQiCiAgICB9Cn0KCkBLZWVwCmRhdGEgY2xhc3MgQWlDb250ZXh0U3VtbWFyeSgKICAgIHZhbCBzdW1tYXJ5OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzb3VyY2VNZXNzYWdlQ291bnQ6IEludCA9IDAsCiAgICB2YWwgc291cmNlQ2hhcnM6IEludCA9IDAsCiAgICB2YWwgc3VtbWFyeUNoYXJzOiBJbnQgPSAwLAogICAgdmFsIHN1bW1hcnlUb2tlbnM6IEludCA9IDAsCiAgICB2YWwgcmVjZW50VG9rZW5zOiBJbnQgPSAwLAogICAgdmFsIHByZXBhcmVkVG9rZW5zOiBJbnQgPSAwLAogICAgdmFsIGxpbWl0VG9rZW5zOiBJbnQgPSAwLAogICAgdmFsIGxhc3RNZXNzYWdlSWQ6IFN0cmluZyA9ICIiLAogICAgdmFsIGxhc3RNZXNzYWdlQ3JlYXRlZEF0OiBMb25nID0gMEwsCiAgICB2YWwgdXBkYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKKSB7CiAgICB2YWwgaXNWYWxpZDogQm9vbGVhbgogICAgICAgIGdldCgpID0gc3VtbWFyeS5pc05vdEJsYW5rKCkgJiYgc291cmNlTWVzc2FnZUNvdW50ID4gMAp9CgpAS2VlcApkYXRhIGNsYXNzIEFpUGVyc29uYUNvbmZpZygKICAgIHZhbCBpZDogU3RyaW5nID0gVVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKSwKICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICB2YWwgcHJvbXB0OiBTdHJpbmcsCiAgICB2YWwgY3VycmVudDogQm9vbGVhbiA9IGZhbHNlCikKCkBLZWVwCmRhdGEgY2xhc3MgQWlJbWFnZVByb3ZpZGVyQ29uZmlnKAogICAgdmFsIGlkOiBTdHJpbmcgPSBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpLAogICAgdmFsIG5hbWU6IFN0cmluZywKICAgIHZhbCB0eXBlOiBTdHJpbmcgPSBUWVBFX09QRU5BSSwKICAgIHZhbCBiYXNlVXJsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBhcGlLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIGhlYWRlcnM6IFN0cmluZyA9ICIiLAogICAgdmFsIG1vZGVsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBkZWZhdWx0UGFyYW1zSnNvbjogU3RyaW5nID0gIiIsCiAgICB2YWwgc3R5bGVQcm9tcHQ6IFN0cmluZyA9ICIiLAogICAgdmFsIGpzTGliOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBsb2dpblVybDogU3RyaW5nID0gIiIsCiAgICB2YWwgbG9naW5VaTogU3RyaW5nID0gIiIsCiAgICB2YWwgZW5hYmxlZENvb2tpZUphcjogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIHNjcmlwdDogU3RyaW5nID0gIiIsCiAgICB2YWwgdGltZW91dE1pbGxpc2Vjb25kOiBMb25nID0gMTIwXzAwMEwsCiAgICB2YWwgb3JkZXI6IEludCA9IDAsCiAgICB2YWwgZW5hYmxlZDogQm9vbGVhbiA9IHRydWUKKSB7CiAgICBmdW4gZGlzcGxheU5hbWUoKTogU3RyaW5nID0gbmFtZS5pZkJsYW5rIHsgdHlwZSB9CgogICAgZnVuIHZhbGlkVGltZW91dCgpOiBMb25nIHsKICAgICAgICB2YWwgbm9ybWFsaXplZCA9IHRpbWVvdXRNaWxsaXNlY29uZC50YWtlSWYgeyBpdCA+IDBMIH0gPzogMzAwXzAwMEwKICAgICAgICByZXR1cm4gbm9ybWFsaXplZC5jb2VyY2VJbig2MF8wMDBMLCA2MDBfMDAwTCkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgVFlQRV9PUEVOQUkgPSAib3BlbmFpIgogICAgICAgIGNvbnN0IHZhbCBUWVBFX0pTID0gImpzIgogICAgfQp9Cg==
+package io.legado.app.ui.main.ai
+
+import androidx.annotation.Keep
+import java.util.UUID
+
+@Keep
+data class AiProviderConfig(
+    val id: String = UUID.randomUUID().toString(),
+    val name: String,
+    val baseUrl: String,
+    val apiKey: String = "",
+    val headers: String? = "",
+    val apiMode: String = AI_API_MODE_CHAT_COMPLETIONS,
+    val promptCache: Boolean = false
+)
+
+const val AI_API_MODE_CHAT_COMPLETIONS = "chat_completions"
+const val AI_API_MODE_RESPONSES = "responses"
+
+@Keep
+data class AiModelConfig(
+    val id: String = UUID.randomUUID().toString(),
+    val providerId: String,
+    val modelId: String
+)
+
+@Keep
+data class AiMcpServerConfig(
+    val id: String = UUID.randomUUID().toString(),
+    val name: String,
+    val endpoint: String,
+    val apiKey: String = "",
+    val enabled: Boolean = true
+)
+
+@Keep
+data class AiSkillConfig(
+    val id: String = UUID.randomUUID().toString(),
+    val name: String,
+    val description: String = "",
+    val content: String,
+    val sourceUrl: String = "",
+    val enabled: Boolean = true
+)
+
+@Keep
+data class AiChatCompanionConfig(
+    val id: String = UUID.randomUUID().toString(),
+    val type: String = TYPE_DEFAULT,
+    val name: String,
+    val avatar: String = "",
+    val bookKey: String = "",
+    val characterId: String = "",
+    val prompt: String = "",
+    val worldBookIds: List<String> = emptyList(),
+    val ttsRouteJson: String = "",
+    val order: Int = 0,
+    val enabled: Boolean = true,
+    val updatedAt: Long = System.currentTimeMillis()
+) {
+    companion object {
+        const val TYPE_DEFAULT = "default"
+        const val TYPE_CHARACTER = "character"
+        const val DEFAULT_COMPANION_ID = "default_assistant"
+    }
+}
+
+@Keep
+data class AiWorldBookConfig(
+    val id: String = UUID.randomUUID().toString(),
+    val name: String,
+    val description: String = "",
+    val version: Int = 1,
+    val type: String = TYPE_LOREBOOK,
+    val scope: String = SCOPE_GLOBAL,
+    val bookKey: String = "",
+    val enabled: Boolean = true,
+    val bindingVersion: Int = 1,
+    val maxEntries: Int = 12,
+    val bindings: List<AiWorldBookBinding> = emptyList(),
+    val order: Int = 0,
+    val entries: List<AiWorldBookEntry> = emptyList()
+) {
+    companion object {
+        const val TYPE_LOREBOOK = "lorebook"
+        const val SCOPE_GLOBAL = "global"
+        const val SCOPE_BOOK = "book"
+        const val SCOPE_SESSION = "session"
+    }
+}
+
+@Keep
+data class AiWorldBookBinding(
+    val id: String = UUID.randomUUID().toString(),
+    val targetType: String = TARGET_GLOBAL,
+    val targetKey: String = "",
+    val enabled: Boolean = true,
+    val order: Int = 0
+) {
+    companion object {
+        const val TARGET_GLOBAL = "global"
+        const val TARGET_COMPANION = "companion"
+        const val TARGET_CHAT = "chat"
+        const val TARGET_READ_AI = "read_ai"
+        const val TARGET_BOOK = "book"
+        const val TARGET_SESSION = "session"
+    }
+}
+
+@Keep
+data class AiWorldBookEntry(
+    val id: String = UUID.randomUUID().toString(),
+    val title: String,
+    val name: String = "",
+    val content: String,
+    val keys: List<String> = emptyList(),
+    val keywords: List<String> = emptyList(),
+    val secondaryKeys: List<String> = emptyList(),
+    val excludeKeys: List<String> = emptyList(),
+    val regexEnabled: Boolean = false,
+    val useRegex: Boolean = false,
+    val caseSensitive: Boolean = false,
+    val enabled: Boolean = true,
+    val constant: Boolean = false,
+    val constantActive: Boolean = false,
+    val priority: Int = 50,
+    val position: String = POSITION_AFTER_SYSTEM_PROMPT,
+    val injectDepth: Int = 4,
+    val role: String = ROLE_USER,
+    val scanDepth: Int = 8,
+    val maxMatches: Int = 1,
+    val order: Int = 0
+) {
+    companion object {
+        const val POSITION_AFTER_SYSTEM_PROMPT = "after_system_prompt"
+        const val POSITION_BEFORE_PROMPT = "before_prompt"
+        const val POSITION_INJECT_DEPTH = "inject_depth"
+        const val POSITION_BEFORE_LAST_USER = "before_last_user"
+
+        const val ROLE_SYSTEM = "system"
+        const val ROLE_USER = "user"
+        const val ROLE_ASSISTANT = "assistant"
+    }
+}
+
+@Keep
+data class AiContextSummary(
+    val summary: String = "",
+    val sourceMessageCount: Int = 0,
+    val sourceChars: Int = 0,
+    val summaryChars: Int = 0,
+    val summaryTokens: Int = 0,
+    val recentTokens: Int = 0,
+    val preparedTokens: Int = 0,
+    val limitTokens: Int = 0,
+    val lastMessageId: String = "",
+    val lastMessageCreatedAt: Long = 0L,
+    val updatedAt: Long = System.currentTimeMillis()
+) {
+    val isValid: Boolean
+        get() = summary.isNotBlank() && sourceMessageCount > 0
+}
+
+@Keep
+data class AiPersonaConfig(
+    val id: String = UUID.randomUUID().toString(),
+    val name: String,
+    val prompt: String,
+    val current: Boolean = false
+)
+
+@Keep
+data class AiImageProviderConfig(
+    val id: String = UUID.randomUUID().toString(),
+    val name: String,
+    val type: String = TYPE_OPENAI,
+    val baseUrl: String = "",
+    val apiKey: String = "",
+    val headers: String = "",
+    val model: String = "",
+    val defaultParamsJson: String = "",
+    val stylePrompt: String = "",
+    val jsLib: String = "",
+    val loginUrl: String = "",
+    val loginUi: String = "",
+    val enabledCookieJar: Boolean = false,
+    val script: String = "",
+    val timeoutMillisecond: Long = 120_000L,
+    val order: Int = 0,
+    val enabled: Boolean = true
+) {
+    fun displayName(): String = name.ifBlank { type }
+
+    fun validTimeout(): Long {
+        val normalized = timeoutMillisecond.takeIf { it > 0L } ?: 300_000L
+        return normalized.coerceIn(60_000L, 600_000L)
+    }
+
+    companion object {
+        const val TYPE_OPENAI = "openai"
+        const val TYPE_JS = "js"
+    }
+}

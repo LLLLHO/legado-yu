@@ -1,1 +1,38 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgamF2YS5pby5GaWxlCgpjbGFzcyBFcHViRGlyZWN0UmVhZGVyVHlwb2dyYXBoeUNvbnRyYWN0VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgcnVudGltZSBtYXJrcyBzZW1hbnRpYyBwcm9zZSB3aXRob3V0IHRydXN0aW5nIHB1Ymxpc2hlciBpbmRlbnRgKCkgewogICAgICAgIHZhbCBydW50aW1lID0gc291cmNlKCJzcmMvbWFpbi9hc3NldHMvZXB1Yi9kaXJlY3QtcnVudGltZS5qcyIpCgogICAgICAgIGFzc2VydFRydWUoInZhciByZWFkZXJUeXBvZ3JhcGh5RW5hYmxlZD0iIGluIHJ1bnRpbWUpCiAgICAgICAgYXNzZXJ0VHJ1ZSgiZnVuY3Rpb24gbWFya1JlYWRlclBhcmFncmFwaHMoKSIgaW4gcnVudGltZSkKICAgICAgICBhc3NlcnRUcnVlKCJoYXNDb21wbGV4UGFyYWdyYXBoTGF5b3V0KHBhcmFncmFwaCkiIGluIHJ1bnRpbWUpCiAgICAgICAgYXNzZXJ0VHJ1ZSgiaGFzQmFja2dyb3VuZEFydHdvcmsoZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50KSIgaW4gcnVudGltZSkKICAgICAgICBhc3NlcnRUcnVlKCJwYXJhZ3JhcGguc2V0QXR0cmlidXRlKCdkYXRhLWxlZ2Fkby1yZWFkZXItcGFyYWdyYXBoJywndHJ1ZScpIiBpbiBydW50aW1lKQogICAgICAgIGFzc2VydFRydWUoIm1hcmtSZWFkZXJQYXJhZ3JhcGhzKCk7XG4gICAgcmVzb3VyY2VzUmVhZHk9dHJ1ZSIgaW4gcnVudGltZSkKICAgICAgICBhc3NlcnRGYWxzZSgiY29tcHV0ZWQudGV4dEluZGVudCIgaW4gcnVudGltZSkKICAgICAgICBhc3NlcnRGYWxzZSgiaW5saW5lU3R5bGUiIGluIHJ1bnRpbWUpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbmF0aXZlIHJ1bnRpbWUgZ2F0ZSBzdXBwbGllcyB0aGUgdHlwb2dyYXBoeSBjYXBhYmlsaXR5YCgpIHsKICAgICAgICB2YWwgd2ViTGF5ZXIgPSBzb3VyY2UoInNyYy9tYWluL2phdmEvaW8vbGVnYWRvL2FwcC91aS9ib29rL3JlYWQvZXB1Yi9FcHViRGlyZWN0V2ViTGF5ZXIua3QiKQoKICAgICAgICBhc3NlcnRUcnVlKCJFcHViRGlyZWN0UmVhZGVyVHlwb2dyYXBoeVBvbGljeS5pc1N1cHBvcnRlZCIgaW4gd2ViTGF5ZXIpCiAgICAgICAgYXNzZXJ0VHJ1ZSgiXCJfX0xFR0FET19SRUFERVJfVFlQT0dSQVBIWV9fXCIgdG8gcmVhZGVyVHlwb2dyYXBoeS50b1N0cmluZygpIiBpbiB3ZWJMYXllcikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzb3VyY2UocGF0aDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gc2VxdWVuY2VPZihGaWxlKCJhcHAvJHBhdGgiKSwgRmlsZShwYXRoKSkKICAgICAgICAgICAgLmZpcnN0T3JOdWxsKEZpbGU6OmlzRmlsZSkKICAgICAgICAgICAgPy5yZWFkVGV4dCgpPy5yZXBsYWNlKCJcclxuIiwgIlxuIikKICAgICAgICAgICAgPzogZXJyb3IoIk1pc3Npbmcgc291cmNlOiAkcGF0aCIpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.File
+
+class EpubDirectReaderTypographyContractTest {
+
+    @Test
+    fun `runtime marks semantic prose without trusting publisher indent`() {
+        val runtime = source("src/main/assets/epub/direct-runtime.js")
+
+        assertTrue("var readerTypographyEnabled=" in runtime)
+        assertTrue("function markReaderParagraphs()" in runtime)
+        assertTrue("hasComplexParagraphLayout(paragraph)" in runtime)
+        assertTrue("hasBackgroundArtwork(document.documentElement)" in runtime)
+        assertTrue("paragraph.setAttribute('data-legado-reader-paragraph','true')" in runtime)
+        assertTrue("markReaderParagraphs();\n    resourcesReady=true" in runtime)
+        assertFalse("computed.textIndent" in runtime)
+        assertFalse("inlineStyle" in runtime)
+    }
+
+    @Test
+    fun `native runtime gate supplies the typography capability`() {
+        val webLayer = source("src/main/java/io/legado/app/ui/book/read/epub/EpubDirectWebLayer.kt")
+
+        assertTrue("EpubDirectReaderTypographyPolicy.isSupported" in webLayer)
+        assertTrue("\"__LEGADO_READER_TYPOGRAPHY__\" to readerTypography.toString()" in webLayer)
+    }
+
+    private fun source(path: String): String {
+        return sequenceOf(File("app/$path"), File(path))
+            .firstOrNull(File::isFile)
+            ?.readText()?.replace("\r\n", "\n")
+            ?: error("Missing source: $path")
+    }
+}

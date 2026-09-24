@@ -1,1 +1,22 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIE1vYmlIZWFkZXIoCiAgICB2YWwgaWRlbnRpZmllcjogU3RyaW5nLAogICAgdmFsIGxlbmd0aDogSW50LAogICAgdmFsIHR5cGU6IEludCwKICAgIHZhbCBlbmNvZGluZzogSW50LAogICAgdmFsIHVpZDogSW50LAogICAgdmFsIHZlcnNpb246IEludCwKICAgIHZhbCB0aXRsZU9mZnNldDogSW50LAogICAgdmFsIHRpdGxlTGVuZ3RoOiBJbnQsCiAgICB2YWwgbG9jYWxlUmVnaW9uOiBJbnQsCiAgICB2YWwgbG9jYWxlTGFuZ3VhZ2U6IEludCwKICAgIHZhbCByZXNvdXJjZVN0YXJ0OiBJbnQsCiAgICB2YWwgaHVmZmNkaWM6IEludCwKICAgIHZhbCBudW1IdWZmY2RpYzogSW50LAogICAgdmFsIGV4dGhGbGFnOiBJbnQsCiAgICB2YWwgdHJhaWxpbmdGbGFnczogSW50LAogICAgdmFsIGluZHg6IEludCwKICAgIHZhbCB0aXRsZTogU3RyaW5nLAogICAgdmFsIGxhbmd1ZWdlOiBTdHJpbmcKKQo=
+package io.legado.app.lib.mobi.entities
+
+data class MobiHeader(
+    val identifier: String,
+    val length: Int,
+    val type: Int,
+    val encoding: Int,
+    val uid: Int,
+    val version: Int,
+    val titleOffset: Int,
+    val titleLength: Int,
+    val localeRegion: Int,
+    val localeLanguage: Int,
+    val resourceStart: Int,
+    val huffcdic: Int,
+    val numHuffcdic: Int,
+    val exthFlag: Int,
+    val trailingFlags: Int,
+    val indx: Int,
+    val title: String,
+    val languege: String
+)

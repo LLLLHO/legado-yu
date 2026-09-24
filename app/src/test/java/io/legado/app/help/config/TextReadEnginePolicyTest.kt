@@ -1,1 +1,31 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFRleHRSZWFkRW5naW5lUG9saWN5VGVzdCB7CiAgICBAVGVzdCBmdW4gYHVua25vd24gYW5kIGFic2VudCBwcmVmZXJlbmNlcyBrZWVwIG9yZGluYXJ5IGJvb2tzIG5hdGl2ZWAoKSB7CiAgICAgICAgbGlzdE9mKG51bGwsICIiLCAidGV4dCIsICJjb3JlIiwgIkVQVUIiLCAiZnV0dXJlIikuZm9yRWFjaCB7CiAgICAgICAgICAgIGFzc2VydEVxdWFscyhUZXh0UmVhZEVuZ2luZVBvbGljeS5OQVRJVkUsIFRleHRSZWFkRW5naW5lUG9saWN5Lm5vcm1hbGl6ZShpdCkpCiAgICAgICAgICAgIGFzc2VydEZhbHNlKFRleHRSZWFkRW5naW5lUG9saWN5LnVzZXNEaXJlY3QoZmFsc2UsIHRydWUsIHRydWUsIGl0KSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBvcmRpbmFyeSBjaG9pY2UgZG9lcyBub3QgY2hhbmdlIGFjdHVhbCBlcHViIGVuZ2luZSBjaG9pY2VgKCkgewogICAgICAgIGxpc3RPZihUZXh0UmVhZEVuZ2luZVBvbGljeS5OQVRJVkUsIFRleHRSZWFkRW5naW5lUG9saWN5LkVQVUIpLmZvckVhY2ggeyB0ZXh0RW5naW5lIC0+CiAgICAgICAgICAgIGFzc2VydFRydWUoVGV4dFJlYWRFbmdpbmVQb2xpY3kudXNlc0RpcmVjdCh0cnVlLCB0cnVlLCB0cnVlLCB0ZXh0RW5naW5lKSkKICAgICAgICAgICAgYXNzZXJ0RmFsc2UoVGV4dFJlYWRFbmdpbmVQb2xpY3kudXNlc0RpcmVjdCh0cnVlLCB0cnVlLCBmYWxzZSwgdGV4dEVuZ2luZSkpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgb3JkaW5hcnkgZGlyZWN0IHdvcmtzIGV2ZW4gd2hlbiBlcHViIGFyY2hpdmUgcmVhZGVyIGlzIG5hdGl2ZWAoKSB7CiAgICAgICAgYXNzZXJ0VHJ1ZShUZXh0UmVhZEVuZ2luZVBvbGljeS51c2VzRGlyZWN0KGZhbHNlLCB0cnVlLCBmYWxzZSwgVGV4dFJlYWRFbmdpbmVQb2xpY3kuRVBVQikpCiAgICAgICAgYXNzZXJ0VHJ1ZShUZXh0UmVhZEVuZ2luZVBvbGljeS51c2VzRGlyZWN0KGZhbHNlLCB0cnVlLCB0cnVlLCBUZXh0UmVhZEVuZ2luZVBvbGljeS5FUFVCKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGF1ZGlvIHZpZGVvIHBkZiBhbmQgY29taWMgZm9ybWF0cyBjYW5ub3QgZW50ZXIgb3JkaW5hcnkgZGlyZWN0YCgpIHsKICAgICAgICBhc3NlcnRGYWxzZShUZXh0UmVhZEVuZ2luZVBvbGljeS51c2VzRGlyZWN0KGZhbHNlLCBmYWxzZSwgdHJ1ZSwgVGV4dFJlYWRFbmdpbmVQb2xpY3kuRVBVQikpCiAgICB9Cn0K
+package io.legado.app.help.config
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class TextReadEnginePolicyTest {
+    @Test fun `unknown and absent preferences keep ordinary books native`() {
+        listOf(null, "", "text", "core", "EPUB", "future").forEach {
+            assertEquals(TextReadEnginePolicy.NATIVE, TextReadEnginePolicy.normalize(it))
+            assertFalse(TextReadEnginePolicy.usesDirect(false, true, true, it))
+        }
+    }
+
+    @Test fun `ordinary choice does not change actual epub engine choice`() {
+        listOf(TextReadEnginePolicy.NATIVE, TextReadEnginePolicy.EPUB).forEach { textEngine ->
+            assertTrue(TextReadEnginePolicy.usesDirect(true, true, true, textEngine))
+            assertFalse(TextReadEnginePolicy.usesDirect(true, true, false, textEngine))
+        }
+    }
+
+    @Test fun `ordinary direct works even when epub archive reader is native`() {
+        assertTrue(TextReadEnginePolicy.usesDirect(false, true, false, TextReadEnginePolicy.EPUB))
+        assertTrue(TextReadEnginePolicy.usesDirect(false, true, true, TextReadEnginePolicy.EPUB))
+    }
+
+    @Test fun `audio video pdf and comic formats cannot enter ordinary direct`() {
+        assertFalse(TextReadEnginePolicy.usesDirect(false, false, true, TextReadEnginePolicy.EPUB))
+    }
+}

@@ -1,1 +1,32 @@
-IiIiQnVpbGQgdGhlIHBvcnRhYmxlLCBjb250aW51b3VzIERvcmFlbW9uIHRlbXBsYXRlOyBubyBydW50aW1lIG5ldHdvcmsgcmVzb3VyY2VzLiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IGJhc2U2NAppbXBvcnQganNvbgppbXBvcnQgcmUKCkhFUkUgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50ClNPVVJDRSA9IEhFUkUgLyAnZG9yYWVtb24nClJPT1QgPSBIRVJFLnBhcmVudHNbMV0KCmRlZiBleHBhbmQoc291cmNlKToKICAgIGRlZiBhc3NldChtYXRjaCk6CiAgICAgICAgcGF0aCA9IFNPVVJDRSAvICdhc3NldHMnIC8gbWF0Y2hbMV0KICAgICAgICByZXR1cm4gJ2RhdGE6aW1hZ2Uvd2VicDtiYXNlNjQsJyArIGJhc2U2NC5iNjRlbmNvZGUocGF0aC5yZWFkX2J5dGVzKCkpLmRlY29kZSgnYXNjaWknKQogICAgcmV0dXJuIHJlLnN1YihyJ1x7XHthc3NldDooW2EtekEtWjAtOV8uLV0rKVx9XH0nLCBhc3NldCwgc291cmNlKQoKZGVmIG1haW4oKToKICAgIG5vdGljZSA9ICgnLyogTm9uLW9mZmljaWFsIERvcmFlbW9uIHJlYWRlciB0aGVtZS4gQ2hhcmFjdGVyIGlsbHVzdHJhdGlvbnMgY29weXJpZ2h0IEZ1amlrby1Qcm8gLyBTaG9nYWt1a2FuIGFuZCByZXNwZWN0aXZlIHJpZ2h0cyBob2xkZXJzLlxuJwogICAgICAgICAgICAgICdTb3VyY2VzOiBodHRwczovL2RvcmEtd29ybGQuY29tLyBhbmQgaHR0cHM6Ly9kb3JhLXdvcmxkLmNvbS9jaGFyYWN0ZXIvZG9yYWVtb25cbicKICAgICAgICAgICAgICAnUHJvdmVuYW5jZTogdG9vbHMvcmVhZGVyLXRlbXBsYXRlcy9kb3JhZW1vbi9TT1VSQ0VTLm1kIGFuZCBzb3VyY2VzLmpzb24uICovXG4nKQogICAgdGVtcGxhdGUgPSBkaWN0KHNjaGVtYVZlcnNpb249MiwgdHlwZT0nc2Nyb2xsJywgaWQ9J2J1aWx0aW4uZG9yYWVtb25fc2Nyb2xsJywgbmFtZT0n5ZOG5ZWmIEEg5qKmIMK3IOacquadpeWPo+iiiycsCiAgICAgICAgZGVzY3JpcHRpb249J+iTneWkqeOAgemTg+mTm+S4juWbm+asoeWFg+WPo+iii+e7hOaIkOWbuuWumumYheivu+eUu+ahhu+8jOmhteecieOAgemhteiEmuWSjOS4pOS+p+ijhemlsOS/neaMgeS4jeWKqO+8jOWPquacieS4reWkruefqeW9ouato+aWh+ahhui/nue7rea7muWKqOOAguWumOe9keS6uueJqeaPkueUu+emu+e6v+WGhee9ru+8jOWkqeiJsumaj+aXtumXtOWPmOWMlu+8m+S4jeWMuuWIhummlumhteS4jue7remhte+8jOe/u+mhteaWueW8j+WbuuWumuS4uua7muWKqOOAgumdnuWumOaWueS4u+mimOOAgicsCiAgICAgICAgc2Nyb2xsSHRtbD1leHBhbmQoKFNPVVJDRSAvICdzY3JvbGwuaHRtbCcpLnJlYWRfdGV4dChlbmNvZGluZz0ndXRmLTgnKSksCiAgICAgICAgY3NzPW5vdGljZSArIChTT1VSQ0UgLyAnc3R5bGUuY3NzJykucmVhZF90ZXh0KGVuY29kaW5nPSd1dGYtOCcpLAogICAgICAgIGphdmFzY3JpcHQ9KFNPVVJDRSAvICdzY3JpcHQuanMnKS5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0Zi04JykpCiAgICBhc3NlcnQgJ3t7YXNzZXQ6JyBub3QgaW4ganNvbi5kdW1wcyh0ZW1wbGF0ZSkKICAgIG91dHB1dCA9IFJPT1QgLyAnYXBwL3NyYy9tYWluL2Fzc2V0cy9lcHViL3RlbXBsYXRlcy9idWlsdGluLmRvcmFlbW9uX3Njcm9sbC5qc29uJwogICAgb3V0cHV0LndyaXRlX3RleHQoanNvbi5kdW1wcyh0ZW1wbGF0ZSwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikgKyAnXG4nLCBlbmNvZGluZz0ndXRmLTgnKQogICAgcHJpbnQoanNvbi5kdW1wcyhkaWN0KHRlbXBsYXRlPXN0cihvdXRwdXQpLCBieXRlcz1vdXRwdXQuc3RhdCgpLnN0X3NpemUpKSkKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+"""Build the portable, continuous Doraemon template; no runtime network resources."""
+from pathlib import Path
+import base64
+import json
+import re
+
+HERE = Path(__file__).resolve().parent
+SOURCE = HERE / 'doraemon'
+ROOT = HERE.parents[1]
+
+def expand(source):
+    def asset(match):
+        path = SOURCE / 'assets' / match[1]
+        return 'data:image/webp;base64,' + base64.b64encode(path.read_bytes()).decode('ascii')
+    return re.sub(r'\{\{asset:([a-zA-Z0-9_.-]+)\}\}', asset, source)
+
+def main():
+    notice = ('/* Non-official Doraemon reader theme. Character illustrations copyright Fujiko-Pro / Shogakukan and respective rights holders.\n'
+              'Sources: https://dora-world.com/ and https://dora-world.com/character/doraemon\n'
+              'Provenance: tools/reader-templates/doraemon/SOURCES.md and sources.json. */\n')
+    template = dict(schemaVersion=2, type='scroll', id='builtin.doraemon_scroll', name='哆啦 A 梦 · 未来口袋',
+        description='蓝天、铃铛与四次元口袋组成固定阅读画框，页眉、页脚和两侧装饰保持不动，只有中央矩形正文框连续滚动。官网人物插画离线内置，天色随时间变化；不区分首页与续页，翻页方式固定为滚动。非官方主题。',
+        scrollHtml=expand((SOURCE / 'scroll.html').read_text(encoding='utf-8')),
+        css=notice + (SOURCE / 'style.css').read_text(encoding='utf-8'),
+        javascript=(SOURCE / 'script.js').read_text(encoding='utf-8'))
+    assert '{{asset:' not in json.dumps(template)
+    output = ROOT / 'app/src/main/assets/epub/templates/builtin.doraemon_scroll.json'
+    output.write_text(json.dumps(template, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(json.dumps(dict(template=str(output), bytes=output.stat().st_size)))
+
+if __name__ == '__main__':
+    main()

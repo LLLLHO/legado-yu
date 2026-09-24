@@ -1,1 +1,107 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQuZXB1Yi5FcHViRGlyZWN0UGFnZUFuaW1hdGlvblBvbGljeS5UdXJuQWN0aW9uCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlNpbXVsYXRpb25QYWdlTW90aW9uVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgbmV4dCBzaGVldCB0cmF2ZWxzIGNvbXBsZXRlbHkgb2Zmc2NyZWVuIGFuZCBwcmV2aW91cyBzaGVldCByZXR1cm5zIGZyb20gb2Zmc2NyZWVuYCgpIHsKICAgICAgICBmb3IgKGFjdGlvbiBpbiBUdXJuQWN0aW9uLmVudHJpZXMpIHsKICAgICAgICAgICAgdmFsIGRpcmVjdGlvbiA9IGlmIChhY3Rpb24gPT0gVHVybkFjdGlvbi5OZXh0KSAxIGVsc2UgLTEKICAgICAgICAgICAgdmFsIG1vdGlvbiA9IEVwdWJTaW11bGF0aW9uUGFnZU1vdGlvbihhY3Rpb24sIGRpcmVjdGlvbikKICAgICAgICAgICAgdmFsIGZyYW1lID0gRXB1YlNpbXVsYXRpb25QYWdlTW90aW9uLkZyYW1lKCkKICAgICAgICAgICAgdmFsIHN0YXJ0ID0gbW90aW9uLnVwZGF0ZUZyYW1lKGZyYW1lLCAxMDAwLCAxNjAwLCAwZikudG91Y2hYCiAgICAgICAgICAgIHZhbCBlbmQgPSBtb3Rpb24udXBkYXRlRnJhbWUoZnJhbWUsIDEwMDAsIDE2MDAsIDFmKS50b3VjaFgKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDEwMDBmLCBmcmFtZS5jb3JuZXJYLCAwZikKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGlmIChhY3Rpb24gPT0gVHVybkFjdGlvbi5OZXh0KSAxMDAwZiBlbHNlIC0xMDAwZiwgc3RhcnQsIDBmKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoaWYgKGFjdGlvbiA9PSBUdXJuQWN0aW9uLk5leHQpIC0xMDAwZiBlbHNlIDEwMDBmLCBlbmQsIDBmKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBydGwgbWlycm9ycyBnZW9tZXRyeSB3aXRob3V0IGNoYW5naW5nIHRoZSBsb2dpY2FsIGZvbGRpbmcgcGFnZWAoKSB7CiAgICAgICAgZm9yIChhY3Rpb24gaW4gVHVybkFjdGlvbi5lbnRyaWVzKSB7CiAgICAgICAgICAgIHZhbCBsdHJEaXJlY3Rpb24gPSBpZiAoYWN0aW9uID09IFR1cm5BY3Rpb24uTmV4dCkgMSBlbHNlIC0xCiAgICAgICAgICAgIHZhbCBsdHIgPSBFcHViU2ltdWxhdGlvblBhZ2VNb3Rpb24oYWN0aW9uLCBsdHJEaXJlY3Rpb24sIDAuMTJmKQogICAgICAgICAgICB2YWwgcnRsID0gRXB1YlNpbXVsYXRpb25QYWdlTW90aW9uKGFjdGlvbiwgLWx0ckRpcmVjdGlvbiwgMC4xMmYpCiAgICAgICAgICAgIHZhbCBsZWZ0RnJhbWUgPSBFcHViU2ltdWxhdGlvblBhZ2VNb3Rpb24uRnJhbWUoKQogICAgICAgICAgICB2YWwgcmlnaHRGcmFtZSA9IEVwdWJTaW11bGF0aW9uUGFnZU1vdGlvbi5GcmFtZSgpCiAgICAgICAgICAgIGZvciAoc3RlcCBpbiAwLi4xMDApIHsKICAgICAgICAgICAgICAgIGx0ci51cGRhdGVGcmFtZShsZWZ0RnJhbWUsIDEwODAsIDE5MjAsIHN0ZXAgLyAxMDBmKQogICAgICAgICAgICAgICAgcnRsLnVwZGF0ZUZyYW1lKHJpZ2h0RnJhbWUsIDEwODAsIDE5MjAsIHN0ZXAgLyAxMDBmKQogICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDEwODBmLCBsZWZ0RnJhbWUudG91Y2hYICsgcmlnaHRGcmFtZS50b3VjaFgsIDAuMDAxZikKICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscygxMDgwZiwgbGVmdEZyYW1lLmNvcm5lclggKyByaWdodEZyYW1lLmNvcm5lclgsIDBmKQogICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGxlZnRGcmFtZS50b3VjaFksIHJpZ2h0RnJhbWUudG91Y2hZLCAwZikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBmb2xkIGZvbGxvd3MgaG9yaXpvbnRhbCBmaW5nZXIgZGlzcGxhY2VtZW50IG9uZSBmb3Igb25lYCgpIHsKICAgICAgICBmb3IgKGRpcmVjdGlvbiBpbiBsaXN0T2YoLTEsIDEpKSB7CiAgICAgICAgICAgIHZhbCBtb3Rpb24gPSBFcHViU2ltdWxhdGlvblBhZ2VNb3Rpb24oVHVybkFjdGlvbi5OZXh0LCBkaXJlY3Rpb24sIDAuMWYpCiAgICAgICAgICAgIHZhbCBnZXN0dXJlID0gRXB1YkRpcmVjdEdlc3R1cmVQb2xpY3kuRHJhZ1N0YXRlKGRpcmVjdGlvbiwgOCkKICAgICAgICAgICAgdmFsIGZyYW1lID0gRXB1YlNpbXVsYXRpb25QYWdlTW90aW9uLkZyYW1lKCkKICAgICAgICAgICAgZ2VzdHVyZS51cGRhdGUoLWRpcmVjdGlvbiAqIDEwOGYpCiAgICAgICAgICAgIHZhbCBmaXJzdFggPSBtb3Rpb24udXBkYXRlRnJhbWUoZnJhbWUsIDEwMDAsIDE2MDAsIGdlc3R1cmUucHJvZ3Jlc3MoMTAwMCwgdHJ1ZSkpLnRvdWNoWAogICAgICAgICAgICBnZXN0dXJlLnVwZGF0ZSgtZGlyZWN0aW9uICogMzA4ZikKICAgICAgICAgICAgdmFsIG5leHRYID0gbW90aW9uLnVwZGF0ZUZyYW1lKGZyYW1lLCAxMDAwLCAxNjAwLCBnZXN0dXJlLnByb2dyZXNzKDEwMDAsIHRydWUpKS50b3VjaFgKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKC1kaXJlY3Rpb24gKiAyMDBmLCBuZXh0WCAtIGZpcnN0WCwgMC4wMDFmKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0b3AgYW5kIGJvdHRvbSBjb3JuZXJzIHRyYWNrIHZlcnRpY2FsIGRyYWcgYW5kIHJlbGVhc2Ugd2l0aG91dCBhIGp1bXBgKCkgewogICAgICAgIGZvciAoc3RhcnRZIGluIGxpc3RPZigwLjFmLCAwLjlmKSkgewogICAgICAgICAgICBmb3IgKHRhcmdldCBpbiBsaXN0T2YoMGYsIDFmKSkgewogICAgICAgICAgICAgICAgdmFsIG1vdGlvbiA9IEVwdWJTaW11bGF0aW9uUGFnZU1vdGlvbihUdXJuQWN0aW9uLk5leHQsIDEsIHN0YXJ0WSkKICAgICAgICAgICAgICAgIHZhbCBmcmFtZSA9IEVwdWJTaW11bGF0aW9uUGFnZU1vdGlvbi5GcmFtZSgpCiAgICAgICAgICAgICAgICBtb3Rpb24udXBkYXRlRHJhZygwLjI0ZikKICAgICAgICAgICAgICAgIG1vdGlvbi51cGRhdGVGcmFtZShmcmFtZSwgMTAwMCwgMTYwMCwgMC4yZikKICAgICAgICAgICAgICAgIHZhbCBkcmFnWCA9IGZyYW1lLnRvdWNoWAogICAgICAgICAgICAgICAgdmFsIGRyYWdZID0gZnJhbWUudG91Y2hZCiAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoMzg0ZiwgZHJhZ1ksIDAuMDAxZikKICAgICAgICAgICAgICAgIG1vdGlvbi5wcmVwYXJlU2V0dGxlKDAuMmYsIHRhcmdldCkKICAgICAgICAgICAgICAgIG1vdGlvbi51cGRhdGVGcmFtZShmcmFtZSwgMTAwMCwgMTYwMCwgMC4yZikKICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscyhkcmFnWCwgZnJhbWUudG91Y2hYLCAwZikKICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscyhkcmFnWSwgZnJhbWUudG91Y2hZLCAwZikKICAgICAgICAgICAgICAgIG1vdGlvbi51cGRhdGVGcmFtZShmcmFtZSwgMTAwMCwgMTYwMCwgdGFyZ2V0KQogICAgICAgICAgICAgICAgYXNzZXJ0VHJ1ZShrb3RsaW4ubWF0aC5hYnMoZnJhbWUudG91Y2hZIC0gZnJhbWUuY29ybmVyWSkgPD0gMC4xMWYpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbWlkZGxlIGdlc3R1cmVzIHN0YXkgZmxhdCBhbmQgcHJldmlvdXMgcGFnZXMgdXNlIHRoZSB0ZXh0IHJlYWRlciBib3R0b20gY29ybmVyYCgpIHsKICAgICAgICBmb3IgKHN0YXJ0WSBpbiBsaXN0T2YoMC40ZiwgMC42ZikpIHsKICAgICAgICAgICAgdmFsIG1vdGlvbiA9IEVwdWJTaW11bGF0aW9uUGFnZU1vdGlvbihUdXJuQWN0aW9uLk5leHQsIDEsIHN0YXJ0WSkKICAgICAgICAgICAgbW90aW9uLnVwZGF0ZURyYWcoMC4xZikKICAgICAgICAgICAgdmFsIGZyYW1lID0gbW90aW9uLnVwZGF0ZUZyYW1lKEVwdWJTaW11bGF0aW9uUGFnZU1vdGlvbi5GcmFtZSgpLCAxMDAwLCAxNjAwLCAwLjNmKQogICAgICAgICAgICBhc3NlcnRUcnVlKGtvdGxpbi5tYXRoLmFicyhmcmFtZS50b3VjaFkgLSBmcmFtZS5jb3JuZXJZKSA8PSAwLjExZikKICAgICAgICB9CiAgICAgICAgdmFsIHByZXZpb3VzID0gRXB1YlNpbXVsYXRpb25QYWdlTW90aW9uKFR1cm5BY3Rpb24uUHJldmlvdXMsIC0xLCAwLjFmKQogICAgICAgIHByZXZpb3VzLnVwZGF0ZURyYWcoMC4xZikKICAgICAgICB2YWwgZnJhbWUgPSBwcmV2aW91cy51cGRhdGVGcmFtZShFcHViU2ltdWxhdGlvblBhZ2VNb3Rpb24uRnJhbWUoKSwgMTAwMCwgMTYwMCwgMC4zZikKICAgICAgICBhc3NlcnRFcXVhbHMoMTYwMGYsIGZyYW1lLmNvcm5lclksIDBmKQogICAgICAgIGFzc2VydEVxdWFscygxNTk5LjlmLCBmcmFtZS50b3VjaFksIDAuMDAxZikKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBjb3JuZXIgYW5kIHZpZXdwb3J0IGJvdW5kYXJ5IGlucHV0cyByZW1haW4gZmluaXRlYCgpIHsKICAgICAgICBmb3IgKHNpemUgaW4gbGlzdE9mKDAsIDEsIDEwODAsIDQwOTYpKSB7CiAgICAgICAgICAgIGZvciAoc3RhcnRZIGluIGxpc3RPZigwZiwgMWYsIEZsb2F0Lk5hTikpIHsKICAgICAgICAgICAgICAgIHZhbCBtb3Rpb24gPSBFcHViU2ltdWxhdGlvblBhZ2VNb3Rpb24oVHVybkFjdGlvbi5OZXh0LCAtMSwgc3RhcnRZKQogICAgICAgICAgICAgICAgbW90aW9uLnVwZGF0ZURyYWcoRmxvYXQuTmFOKQogICAgICAgICAgICAgICAgZm9yIChwcm9ncmVzcyBpbiBsaXN0T2YoMGYsIDAuMDAwMDFmLCAwLjVmLCAwLjk5OTk5ZiwgMWYpKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGZyYW1lID0gbW90aW9uLnVwZGF0ZUZyYW1lKEVwdWJTaW11bGF0aW9uUGFnZU1vdGlvbi5GcmFtZSgpLCBzaXplLCBzaXplLCBwcm9ncmVzcykKICAgICAgICAgICAgICAgICAgICBhc3NlcnRUcnVlKGZyYW1lLnRvdWNoWC5pc0Zpbml0ZSgpKQogICAgICAgICAgICAgICAgICAgIGFzc2VydFRydWUoZnJhbWUudG91Y2hZLmlzRmluaXRlKCkpCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0VHJ1ZShmcmFtZS50b3VjaFkgPiAwZiAmJiBmcmFtZS50b3VjaFkgPCBzaXplLmNvZXJjZUF0TGVhc3QoMSkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import io.legado.app.ui.book.read.epub.EpubDirectPageAnimationPolicy.TurnAction
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubSimulationPageMotionTest {
+
+    @Test
+    fun `next sheet travels completely offscreen and previous sheet returns from offscreen`() {
+        for (action in TurnAction.entries) {
+            val direction = if (action == TurnAction.Next) 1 else -1
+            val motion = EpubSimulationPageMotion(action, direction)
+            val frame = EpubSimulationPageMotion.Frame()
+            val start = motion.updateFrame(frame, 1000, 1600, 0f).touchX
+            val end = motion.updateFrame(frame, 1000, 1600, 1f).touchX
+            assertEquals(1000f, frame.cornerX, 0f)
+            assertEquals(if (action == TurnAction.Next) 1000f else -1000f, start, 0f)
+            assertEquals(if (action == TurnAction.Next) -1000f else 1000f, end, 0f)
+        }
+    }
+
+    @Test
+    fun `rtl mirrors geometry without changing the logical folding page`() {
+        for (action in TurnAction.entries) {
+            val ltrDirection = if (action == TurnAction.Next) 1 else -1
+            val ltr = EpubSimulationPageMotion(action, ltrDirection, 0.12f)
+            val rtl = EpubSimulationPageMotion(action, -ltrDirection, 0.12f)
+            val leftFrame = EpubSimulationPageMotion.Frame()
+            val rightFrame = EpubSimulationPageMotion.Frame()
+            for (step in 0..100) {
+                ltr.updateFrame(leftFrame, 1080, 1920, step / 100f)
+                rtl.updateFrame(rightFrame, 1080, 1920, step / 100f)
+                assertEquals(1080f, leftFrame.touchX + rightFrame.touchX, 0.001f)
+                assertEquals(1080f, leftFrame.cornerX + rightFrame.cornerX, 0f)
+                assertEquals(leftFrame.touchY, rightFrame.touchY, 0f)
+            }
+        }
+    }
+
+    @Test
+    fun `fold follows horizontal finger displacement one for one`() {
+        for (direction in listOf(-1, 1)) {
+            val motion = EpubSimulationPageMotion(TurnAction.Next, direction, 0.1f)
+            val gesture = EpubDirectGesturePolicy.DragState(direction, 8)
+            val frame = EpubSimulationPageMotion.Frame()
+            gesture.update(-direction * 108f)
+            val firstX = motion.updateFrame(frame, 1000, 1600, gesture.progress(1000, true)).touchX
+            gesture.update(-direction * 308f)
+            val nextX = motion.updateFrame(frame, 1000, 1600, gesture.progress(1000, true)).touchX
+            assertEquals(-direction * 200f, nextX - firstX, 0.001f)
+        }
+    }
+
+    @Test
+    fun `top and bottom corners track vertical drag and release without a jump`() {
+        for (startY in listOf(0.1f, 0.9f)) {
+            for (target in listOf(0f, 1f)) {
+                val motion = EpubSimulationPageMotion(TurnAction.Next, 1, startY)
+                val frame = EpubSimulationPageMotion.Frame()
+                motion.updateDrag(0.24f)
+                motion.updateFrame(frame, 1000, 1600, 0.2f)
+                val dragX = frame.touchX
+                val dragY = frame.touchY
+                assertEquals(384f, dragY, 0.001f)
+                motion.prepareSettle(0.2f, target)
+                motion.updateFrame(frame, 1000, 1600, 0.2f)
+                assertEquals(dragX, frame.touchX, 0f)
+                assertEquals(dragY, frame.touchY, 0f)
+                motion.updateFrame(frame, 1000, 1600, target)
+                assertTrue(kotlin.math.abs(frame.touchY - frame.cornerY) <= 0.11f)
+            }
+        }
+    }
+
+    @Test
+    fun `middle gestures stay flat and previous pages use the text reader bottom corner`() {
+        for (startY in listOf(0.4f, 0.6f)) {
+            val motion = EpubSimulationPageMotion(TurnAction.Next, 1, startY)
+            motion.updateDrag(0.1f)
+            val frame = motion.updateFrame(EpubSimulationPageMotion.Frame(), 1000, 1600, 0.3f)
+            assertTrue(kotlin.math.abs(frame.touchY - frame.cornerY) <= 0.11f)
+        }
+        val previous = EpubSimulationPageMotion(TurnAction.Previous, -1, 0.1f)
+        previous.updateDrag(0.1f)
+        val frame = previous.updateFrame(EpubSimulationPageMotion.Frame(), 1000, 1600, 0.3f)
+        assertEquals(1600f, frame.cornerY, 0f)
+        assertEquals(1599.9f, frame.touchY, 0.001f)
+    }
+
+    @Test
+    fun `corner and viewport boundary inputs remain finite`() {
+        for (size in listOf(0, 1, 1080, 4096)) {
+            for (startY in listOf(0f, 1f, Float.NaN)) {
+                val motion = EpubSimulationPageMotion(TurnAction.Next, -1, startY)
+                motion.updateDrag(Float.NaN)
+                for (progress in listOf(0f, 0.00001f, 0.5f, 0.99999f, 1f)) {
+                    val frame = motion.updateFrame(EpubSimulationPageMotion.Frame(), size, size, progress)
+                    assertTrue(frame.touchX.isFinite())
+                    assertTrue(frame.touchY.isFinite())
+                    assertTrue(frame.touchY > 0f && frame.touchY < size.coerceAtLeast(1))
+                }
+            }
+        }
+    }
+}

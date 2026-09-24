@@ -1,1 +1,46 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGphdmEuaW8uQ2xvc2VhYmxlCgovKiogT25seSBjb21wYXJlZCB3aXRoaW4gdGhlIFdlYlZpZXcgdGhhdCBwcm9kdWNlZCBhIGZyYW1lLCBiZWZvcmUgYW5kIGFmdGVyIGNhcHR1cmUuICovCmludGVybmFsIGRhdGEgY2xhc3MgRXB1YlBhZ2VGcmFtZVN0YW1wKAogICAgdmFsIHRva2VuOiBMb25nLAogICAgdmFsIHZpZXdJZGVudGl0eTogSW50LAogICAgdmFsIGNoYXB0ZXJJbmRleDogSW50LAogICAgdmFsIHBhZ2VJbmRleDogSW50LAogICAgdmFsIGxheW91dFJldmlzaW9uOiBMb25nLAogICAgdmFsIHZpc3VhbFJldmlzaW9uOiBMb25nLAogICAgdmFsIHJlbmRlclNlcXVlbmNlOiBMb25nLAogICAgdmFsIHZpZXdwb3J0V2lkdGg6IEludCwKICAgIHZhbCB2aWV3cG9ydEhlaWdodDogSW50CikKCmludGVybmFsIGNsYXNzIEVwdWJSZW5kZXJlZFBhZ2VGcmFtZSgKICAgIHZhbCBjaGFwdGVySW5kZXg6IEludCwKICAgIHZhbCBjaGFwdGVySHJlZjogU3RyaW5nLAogICAgdmFsIHBhZ2VJbmRleDogSW50LAogICAgdmFsIHBhZ2VDb3VudDogSW50LAogICAgdmFsIGJpdG1hcDogQml0bWFwLAogICAgLyoqIEZ1bGwgcGFnZS1sYXlvdXQgaWRlbnRpdHksIGluY2x1ZGluZyByZWFkZXIgY2hyb21lIGdlb21ldHJ5IHdoZW4gZW5hYmxlZC4gKi8KICAgIHZhbCBsYXlvdXRTaWduYXR1cmU6IFN0cmluZyA9ICIiLAogICAgdmFsIHJlYWRlckNocm9tZUNvbnRlbnRSZXZpc2lvbjogTG9uZyA9IDBMLAogICAgdmFsIHJlbmRlclN0YW1wOiBFcHViUGFnZUZyYW1lU3RhbXA/ID0gbnVsbCwKICAgIHByaXZhdGUgdmFyIHBlcnNpc3RlbnRQaXhlbHM6IEVwdWJTbmFwc2hvdFBpeGVscz8gPSBudWxsCikgOiBDbG9zZWFibGUgewoKICAgIHByaXZhdGUgdmFyIGJpdG1hcFRyYW5zZmVycmVkID0gZmFsc2UKCiAgICBmdW4gdGFrZVBlcnNpc3RlbnRQaXhlbHMoKTogRXB1YlNuYXBzaG90UGl4ZWxzPyA9IHBlcnNpc3RlbnRQaXhlbHMuYWxzbyB7IHBlcnNpc3RlbnRQaXhlbHMgPSBudWxsIH0KCiAgICBmdW4gdGFrZUJpdG1hcCgpOiBCaXRtYXA/IHsKICAgICAgICBpZiAoYml0bWFwVHJhbnNmZXJyZWQgfHwgYml0bWFwLmlzUmVjeWNsZWQpIHJldHVybiBudWxsCiAgICAgICAgYml0bWFwVHJhbnNmZXJyZWQgPSB0cnVlCiAgICAgICAgcmV0dXJuIGJpdG1hcAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpIHsKICAgICAgICB0YWtlUGVyc2lzdGVudFBpeGVscygpPy5jbG9zZSgpCiAgICAgICAgaWYgKCFiaXRtYXBUcmFuc2ZlcnJlZCAmJiAhYml0bWFwLmlzUmVjeWNsZWQpIGJpdG1hcC5yZWN5Y2xlKCkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import android.graphics.Bitmap
+import java.io.Closeable
+
+/** Only compared within the WebView that produced a frame, before and after capture. */
+internal data class EpubPageFrameStamp(
+    val token: Long,
+    val viewIdentity: Int,
+    val chapterIndex: Int,
+    val pageIndex: Int,
+    val layoutRevision: Long,
+    val visualRevision: Long,
+    val renderSequence: Long,
+    val viewportWidth: Int,
+    val viewportHeight: Int
+)
+
+internal class EpubRenderedPageFrame(
+    val chapterIndex: Int,
+    val chapterHref: String,
+    val pageIndex: Int,
+    val pageCount: Int,
+    val bitmap: Bitmap,
+    /** Full page-layout identity, including reader chrome geometry when enabled. */
+    val layoutSignature: String = "",
+    val readerChromeContentRevision: Long = 0L,
+    val renderStamp: EpubPageFrameStamp? = null,
+    private var persistentPixels: EpubSnapshotPixels? = null
+) : Closeable {
+
+    private var bitmapTransferred = false
+
+    fun takePersistentPixels(): EpubSnapshotPixels? = persistentPixels.also { persistentPixels = null }
+
+    fun takeBitmap(): Bitmap? {
+        if (bitmapTransferred || bitmap.isRecycled) return null
+        bitmapTransferred = true
+        return bitmap
+    }
+
+    override fun close() {
+        takePersistentPixels()?.close()
+        if (!bitmapTransferred && !bitmap.isRecycled) bitmap.recycle()
+    }
+}

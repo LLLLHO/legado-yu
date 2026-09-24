@@ -1,1 +1,32 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmF1dG9UYXNrCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5BdXRvVGFza1J1blJlc3VsdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5BdXRvVGFza1J1bGUKCi8qKiBVSSBzdGF0ZSBmb3Igb25lIGZvcmVncm91bmQgdGFzayBydW4uIEtlcHQgc2VwYXJhdGUgZnJvbSB0aGUgc2NoZWR1bGVyLiAqLwpzZWFsZWQgaW50ZXJmYWNlIEF1dG9UYXNrRGVidWdTdGF0ZSB7CiAgICBkYXRhIG9iamVjdCBJZGxlIDogQXV0b1Rhc2tEZWJ1Z1N0YXRlCgogICAgZGF0YSBjbGFzcyBMb2FkaW5nKHZhbCB0YXNrSWQ6IFN0cmluZykgOiBBdXRvVGFza0RlYnVnU3RhdGUKCiAgICBkYXRhIGNsYXNzIFJ1bm5pbmcoCiAgICAgICAgdmFsIHRhc2s6IEF1dG9UYXNrUnVsZSwKICAgICAgICB2YWwgc3RhcnRlZEF0OiBMb25nLAogICAgICAgIHZhbCBsb2dzOiBMaXN0PFN0cmluZz4gPSBlbXB0eUxpc3QoKQogICAgKSA6IEF1dG9UYXNrRGVidWdTdGF0ZQoKICAgIGRhdGEgY2xhc3MgRmluaXNoZWQoCiAgICAgICAgdmFsIHRhc2s6IEF1dG9UYXNrUnVsZSwKICAgICAgICB2YWwgcmVzdWx0OiBBdXRvVGFza1J1blJlc3VsdCwKICAgICAgICB2YWwgbG9nczogTGlzdDxTdHJpbmc+CiAgICApIDogQXV0b1Rhc2tEZWJ1Z1N0YXRlCgogICAgZGF0YSBjbGFzcyBDYW5jZWxsZWQoCiAgICAgICAgdmFsIHRhc2s6IEF1dG9UYXNrUnVsZSwKICAgICAgICB2YWwgc3RhcnRlZEF0OiBMb25nLAogICAgICAgIHZhbCBmaW5pc2hlZEF0OiBMb25nLAogICAgICAgIHZhbCBsb2dzOiBMaXN0PFN0cmluZz4KICAgICkgOiBBdXRvVGFza0RlYnVnU3RhdGUKCiAgICBkYXRhIGNsYXNzIE1pc3NpbmcodmFsIHRhc2tJZDogU3RyaW5nKSA6IEF1dG9UYXNrRGVidWdTdGF0ZQp9Cg==
+package io.legado.app.ui.autoTask
+
+import io.legado.app.model.AutoTaskRunResult
+import io.legado.app.model.AutoTaskRule
+
+/** UI state for one foreground task run. Kept separate from the scheduler. */
+sealed interface AutoTaskDebugState {
+    data object Idle : AutoTaskDebugState
+
+    data class Loading(val taskId: String) : AutoTaskDebugState
+
+    data class Running(
+        val task: AutoTaskRule,
+        val startedAt: Long,
+        val logs: List<String> = emptyList()
+    ) : AutoTaskDebugState
+
+    data class Finished(
+        val task: AutoTaskRule,
+        val result: AutoTaskRunResult,
+        val logs: List<String>
+    ) : AutoTaskDebugState
+
+    data class Cancelled(
+        val task: AutoTaskRule,
+        val startedAt: Long,
+        val finishedAt: Long,
+        val logs: List<String>
+    ) : AutoTaskDebugState
+
+    data class Missing(val taskId: String) : AutoTaskDebugState
+}

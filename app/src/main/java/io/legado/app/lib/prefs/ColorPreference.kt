@@ -1,1 +1,444 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wcmVmcwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dFdyYXBwZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5yZXMuVHlwZWRBcnJheQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uQ29sb3JJbnQKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uU3RyaW5nUmVzCmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQuYXBwLkFsZXJ0RGlhbG9nCmltcG9ydCBhbmRyb2lkeC5mcmFnbWVudC5hcHAuRnJhZ21lbnRBY3Rpdml0eQppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlVmlld0hvbGRlcgppbXBvcnQgY29tLmphcmVkcnVtbWxlci5hbmRyb2lkLmNvbG9ycGlja2VyLioKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuQ29sb3JVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hcHBseVRpbnQKCkBTdXBwcmVzcygiTWVtYmVyVmlzaWJpbGl0eUNhbkJlUHJpdmF0ZSIsICJ1bnVzZWQiKQpjbGFzcyBDb2xvclByZWZlcmVuY2UoY29udGV4dDogQ29udGV4dCwgYXR0cnM6IEF0dHJpYnV0ZVNldCkgOiBQcmVmZXJlbmNlKGNvbnRleHQsIGF0dHJzKSwKICAgIENvbG9yUGlja2VyRGlhbG9nTGlzdGVuZXIgewoKICAgIHZhciBvblNhdmVDb2xvcjogKChjb2xvcjogSW50KSAtPiBCb29sZWFuKT8gPSBudWxsCgogICAgcHJpdmF0ZSB2YWwgc2l6ZU5vcm1hbCA9IDAKICAgIHByaXZhdGUgdmFsIHNpemVMYXJnZSA9IDEKCiAgICBwcml2YXRlIHZhciBvblNob3dEaWFsb2dMaXN0ZW5lcjogT25TaG93RGlhbG9nTGlzdGVuZXI/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgbUNvbG9yID0gQ29sb3IuQkxBQ0sKICAgIHByaXZhdGUgdmFyIHNob3dEaWFsb2c6IEJvb2xlYW4gPSBmYWxzZQoKICAgIEBDb2xvclBpY2tlckRpYWxvZy5EaWFsb2dUeXBlCiAgICBwcml2YXRlIHZhciBkaWFsb2dUeXBlOiBJbnQgPSAwCiAgICBwcml2YXRlIHZhciBjb2xvclNoYXBlOiBJbnQgPSAwCiAgICBwcml2YXRlIHZhciBhbGxvd1ByZXNldHM6IEJvb2xlYW4gPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgYWxsb3dDdXN0b206IEJvb2xlYW4gPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgc2hvd0FscGhhU2xpZGVyOiBCb29sZWFuID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIHNob3dDb2xvclNoYWRlczogQm9vbGVhbiA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBwcmV2aWV3U2l6ZTogSW50ID0gMAogICAgcHJpdmF0ZSB2YXIgcHJlc2V0czogSW50QXJyYXk/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgZGlhbG9nVGl0bGU6IEludCA9IDAKCiAgICBpbml0IHsKICAgICAgICBpc1BlcnNpc3RlbnQgPSB0cnVlCiAgICAgICAgbGF5b3V0UmVzb3VyY2UgPSBpby5sZWdhZG8uYXBwLlIubGF5b3V0LnZpZXdfcHJlZmVyZW5jZQoKICAgICAgICB2YWwgYSA9IGNvbnRleHQub2J0YWluU3R5bGVkQXR0cmlidXRlcyhhdHRycywgUi5zdHlsZWFibGUuQ29sb3JQcmVmZXJlbmNlKQogICAgICAgIHNob3dEaWFsb2cgPSBhLmdldEJvb2xlYW4oUi5zdHlsZWFibGUuQ29sb3JQcmVmZXJlbmNlX2Nwdl9zaG93RGlhbG9nLCB0cnVlKQoKICAgICAgICBkaWFsb2dUeXBlID0KICAgICAgICAgICAgYS5nZXRJbnQoUi5zdHlsZWFibGUuQ29sb3JQcmVmZXJlbmNlX2Nwdl9kaWFsb2dUeXBlLCBDb2xvclBpY2tlckRpYWxvZy5UWVBFX1BSRVNFVFMpCiAgICAgICAgY29sb3JTaGFwZSA9IGEuZ2V0SW50KFIuc3R5bGVhYmxlLkNvbG9yUHJlZmVyZW5jZV9jcHZfY29sb3JTaGFwZSwgQ29sb3JTaGFwZS5DSVJDTEUpCiAgICAgICAgYWxsb3dQcmVzZXRzID0gYS5nZXRCb29sZWFuKFIuc3R5bGVhYmxlLkNvbG9yUHJlZmVyZW5jZV9jcHZfYWxsb3dQcmVzZXRzLCB0cnVlKQogICAgICAgIGFsbG93Q3VzdG9tID0gYS5nZXRCb29sZWFuKFIuc3R5bGVhYmxlLkNvbG9yUHJlZmVyZW5jZV9jcHZfYWxsb3dDdXN0b20sIHRydWUpCiAgICAgICAgc2hvd0FscGhhU2xpZGVyID0gYS5nZXRCb29sZWFuKFIuc3R5bGVhYmxlLkNvbG9yUHJlZmVyZW5jZV9jcHZfc2hvd0FscGhhU2xpZGVyLCBmYWxzZSkKICAgICAgICBzaG93Q29sb3JTaGFkZXMgPSBhLmdldEJvb2xlYW4oUi5zdHlsZWFibGUuQ29sb3JQcmVmZXJlbmNlX2Nwdl9zaG93Q29sb3JTaGFkZXMsIHRydWUpCiAgICAgICAgcHJldmlld1NpemUgPSBhLmdldEludChSLnN0eWxlYWJsZS5Db2xvclByZWZlcmVuY2VfY3B2X3ByZXZpZXdTaXplLCBzaXplTm9ybWFsKQogICAgICAgIHZhbCBwcmVzZXRzUmVzSWQgPSBhLmdldFJlc291cmNlSWQoUi5zdHlsZWFibGUuQ29sb3JQcmVmZXJlbmNlX2Nwdl9jb2xvclByZXNldHMsIDApCiAgICAgICAgZGlhbG9nVGl0bGUgPQogICAgICAgICAgICBhLmdldFJlc291cmNlSWQoUi5zdHlsZWFibGUuQ29sb3JQcmVmZXJlbmNlX2Nwdl9kaWFsb2dUaXRsZSwgUi5zdHJpbmcuY3B2X2RlZmF1bHRfdGl0bGUpCiAgICAgICAgcHJlc2V0cyA9IGlmIChwcmVzZXRzUmVzSWQgIT0gMCkgewogICAgICAgICAgICBjb250ZXh0LnJlc291cmNlcy5nZXRJbnRBcnJheShwcmVzZXRzUmVzSWQpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQ29sb3JQaWNrZXJEaWFsb2cuTUFURVJJQUxfQ09MT1JTCiAgICAgICAgfQogICAgICAgIHdpZGdldExheW91dFJlc291cmNlID0gaWYgKGNvbG9yU2hhcGUgPT0gQ29sb3JTaGFwZS5DSVJDTEUpIHsKICAgICAgICAgICAgaWYgKHByZXZpZXdTaXplID09IHNpemVMYXJnZSkgUi5sYXlvdXQuY3B2X3ByZWZlcmVuY2VfY2lyY2xlX2xhcmdlIGVsc2UgUi5sYXlvdXQuY3B2X3ByZWZlcmVuY2VfY2lyY2xlCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgaWYgKHByZXZpZXdTaXplID09IHNpemVMYXJnZSkgUi5sYXlvdXQuY3B2X3ByZWZlcmVuY2Vfc3F1YXJlX2xhcmdlIGVsc2UgUi5sYXlvdXQuY3B2X3ByZWZlcmVuY2Vfc3F1YXJlCiAgICAgICAgfQogICAgICAgIGEucmVjeWNsZSgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ2xpY2soKSB7CiAgICAgICAgc3VwZXIub25DbGljaygpCiAgICAgICAgaWYgKG9uU2hvd0RpYWxvZ0xpc3RlbmVyICE9IG51bGwpIHsKICAgICAgICAgICAgb25TaG93RGlhbG9nTGlzdGVuZXIhIS5vblNob3dDb2xvclBpY2tlckRpYWxvZyh0aXRsZSBhcyBTdHJpbmcsIG1Db2xvcikKICAgICAgICB9IGVsc2UgaWYgKHNob3dEaWFsb2cpIHsKICAgICAgICAgICAgdmFsIGRpYWxvZyA9IENvbG9yUGlja2VyRGlhbG9nQ29tcGF0Lm5ld0J1aWxkZXIoKQogICAgICAgICAgICAgICAgLnNldERpYWxvZ1R5cGUoZGlhbG9nVHlwZSkKICAgICAgICAgICAgICAgIC5zZXREaWFsb2dUaXRsZShkaWFsb2dUaXRsZSkKICAgICAgICAgICAgICAgIC5zZXRDb2xvclNoYXBlKGNvbG9yU2hhcGUpCiAgICAgICAgICAgICAgICAuc2V0UHJlc2V0cyhwcmVzZXRzISEpCiAgICAgICAgICAgICAgICAuc2V0QWxsb3dQcmVzZXRzKGFsbG93UHJlc2V0cykKICAgICAgICAgICAgICAgIC5zZXRBbGxvd0N1c3RvbShhbGxvd0N1c3RvbSkKICAgICAgICAgICAgICAgIC5zZXRTaG93QWxwaGFTbGlkZXIoc2hvd0FscGhhU2xpZGVyKQogICAgICAgICAgICAgICAgLnNldFNob3dDb2xvclNoYWRlcyhzaG93Q29sb3JTaGFkZXMpCiAgICAgICAgICAgICAgICAuc2V0Q29sb3IobUNvbG9yKQogICAgICAgICAgICAgICAgLmNyZWF0ZSgpCiAgICAgICAgICAgIGRpYWxvZy5zZXRDb2xvclBpY2tlckRpYWxvZ0xpc3RlbmVyKHRoaXMpCiAgICAgICAgICAgIGdldEFjdGl2aXR5KCkuc3VwcG9ydEZyYWdtZW50TWFuYWdlcgogICAgICAgICAgICAgICAgLmJlZ2luVHJhbnNhY3Rpb24oKQogICAgICAgICAgICAgICAgLmFkZChkaWFsb2csIGdldEZyYWdtZW50VGFnKCkpCiAgICAgICAgICAgICAgICAuY29tbWl0QWxsb3dpbmdTdGF0ZUxvc3MoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXRBY3Rpdml0eSgpOiBGcmFnbWVudEFjdGl2aXR5IHsKICAgICAgICB2YWwgY29udGV4dCA9IGNvbnRleHQKICAgICAgICBpZiAoY29udGV4dCBpcyBGcmFnbWVudEFjdGl2aXR5KSB7CiAgICAgICAgICAgIHJldHVybiBjb250ZXh0CiAgICAgICAgfSBlbHNlIGlmIChjb250ZXh0IGlzIENvbnRleHRXcmFwcGVyKSB7CiAgICAgICAgICAgIHZhbCBiYXNlQ29udGV4dCA9IGNvbnRleHQuYmFzZUNvbnRleHQKICAgICAgICAgICAgaWYgKGJhc2VDb250ZXh0IGlzIEZyYWdtZW50QWN0aXZpdHkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBiYXNlQ29udGV4dAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHRocm93IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbigiRXJyb3IgZ2V0dGluZyBhY3Rpdml0eSBmcm9tIGNvbnRleHQiKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkF0dGFjaGVkKCkgewogICAgICAgIHN1cGVyLm9uQXR0YWNoZWQoKQogICAgICAgIGlmIChzaG93RGlhbG9nKSB7CiAgICAgICAgICAgIHZhbCBmcmFnbWVudCA9CiAgICAgICAgICAgICAgICBnZXRBY3Rpdml0eSgpLnN1cHBvcnRGcmFnbWVudE1hbmFnZXIuZmluZEZyYWdtZW50QnlUYWcoZ2V0RnJhZ21lbnRUYWcoKSkgYXMgQ29sb3JQaWNrZXJEaWFsb2c/CiAgICAgICAgICAgIGZyYWdtZW50Py5zZXRDb2xvclBpY2tlckRpYWxvZ0xpc3RlbmVyKHRoaXMpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkJpbmRWaWV3KGhvbGRlcjogUHJlZmVyZW5jZVZpZXdIb2xkZXIpIHsKICAgICAgICB2YWwgdiA9IGJpbmRWaWV3PENvbG9yUGFuZWxWaWV3PigKICAgICAgICAgICAgY29udGV4dCwgaG9sZGVyLCBpY29uLCB0aXRsZSwgc3VtbWFyeSwgd2lkZ2V0TGF5b3V0UmVzb3VyY2UsCiAgICAgICAgICAgIFIuaWQuY3B2X3ByZWZlcmVuY2VfcHJldmlld19jb2xvcl9wYW5lbCwgMzAsIDMwCiAgICAgICAgKQogICAgICAgIGlmICh2IGlzIENvbG9yUGFuZWxWaWV3KSB7CiAgICAgICAgICAgIHYuY29sb3IgPSBtQ29sb3IKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU2V0SW5pdGlhbFZhbHVlKGRlZmF1bHRWYWx1ZTogQW55PykgewogICAgICAgIHN1cGVyLm9uU2V0SW5pdGlhbFZhbHVlKGRlZmF1bHRWYWx1ZSkKICAgICAgICBpZiAoZGVmYXVsdFZhbHVlIGlzIEludCkgewogICAgICAgICAgICBtQ29sb3IgPSBpZiAoIXNob3dBbHBoYVNsaWRlcikgQ29sb3JVdGlscy53aXRoQWxwaGEoZGVmYXVsdFZhbHVlLCAxZikgZWxzZSBkZWZhdWx0VmFsdWUKICAgICAgICAgICAgcGVyc2lzdEludChtQ29sb3IpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbUNvbG9yID0gZ2V0UGVyc2lzdGVkSW50KC0weDEwMDAwMDApCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkdldERlZmF1bHRWYWx1ZShhOiBUeXBlZEFycmF5LCBpbmRleDogSW50KTogQW55IHsKICAgICAgICByZXR1cm4gYS5nZXRJbnRlZ2VyKGluZGV4LCBDb2xvci5CTEFDSykKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25Db2xvclNlbGVjdGVkKGRpYWxvZ0lkOiBJbnQsIEBDb2xvckludCBjb2xvcjogSW50KSB7CiAgICAgICAgLy/ov5Tlm57lgLzkuLp0cnVl5pe26K+05piO5bey57uP5aSE55CG6L+HLOS4jeWGjeWkhOeQhgogICAgICAgIGlmIChvblNhdmVDb2xvcj8uaW52b2tlKGNvbG9yKSA9PSB0cnVlKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBzYXZlVmFsdWUoY29sb3IpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRGlhbG9nRGlzbWlzc2VkKGRpYWxvZ0lkOiBJbnQpIHsKICAgICAgICAvLyBuby1vcAogICAgfQoKICAgIC8qKgogICAgICogU2V0IHRoZSBuZXcgY29sb3IKICAgICAqCiAgICAgKiBAcGFyYW0gY29sb3IgVGhlIG5ld2x5IHNlbGVjdGVkIGNvbG9yCiAgICAgKi8KICAgIGZ1biBzYXZlVmFsdWUoQENvbG9ySW50IGNvbG9yOiBJbnQpIHsKICAgICAgICBtQ29sb3IgPSBpZiAoc2hvd0FscGhhU2xpZGVyKSBjb2xvciBlbHNlIENvbG9yVXRpbHMud2l0aEFscGhhKGNvbG9yLCAxZikKICAgICAgICBwZXJzaXN0SW50KG1Db2xvcikKICAgICAgICBub3RpZnlDaGFuZ2VkKCkKICAgICAgICBjYWxsQ2hhbmdlTGlzdGVuZXIoY29sb3IpCiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQgdGhlIGNvbG9ycyB0aGF0IHdpbGwgYmUgc2hvd24gaW4gdGhlIFtDb2xvclBpY2tlckRpYWxvZ10uCiAgICAgKgogICAgICogQHJldHVybiBBbiBhcnJheSBvZiBjb2xvciBpbnRzCiAgICAgKi8KICAgIGZ1biBnZXRQcmVzZXRzKCk6IEludEFycmF5PyB7CiAgICAgICAgcmV0dXJuIHByZXNldHMKICAgIH0KCiAgICAvKioKICAgICAqIFNldCB0aGUgY29sb3JzIHNob3duIGluIHRoZSBbQ29sb3JQaWNrZXJEaWFsb2ddLgogICAgICoKICAgICAqIEBwYXJhbSBwcmVzZXRzIEFuIGFycmF5IG9mIGNvbG9yIGludHMKICAgICAqLwogICAgZnVuIHNldFByZXNldHMocHJlc2V0czogSW50QXJyYXkpIHsKICAgICAgICB0aGlzLnByZXNldHMgPSBwcmVzZXRzCiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgbGlzdGVuZXIgdXNlZCBmb3Igc2hvd2luZyB0aGUgW0NvbG9yUGlja2VyRGlhbG9nXS4KICAgICAqIENhbGwgWy5zYXZlVmFsdWVdIGFmdGVyIHRoZSB1c2VyIGNob29zZXMgYSBjb2xvci4KICAgICAqIElmIHRoaXMgaXMgc2V0IHRoZW4gaXQgaXMgdXAgdG8geW91IHRvIHNob3cgdGhlIGRpYWxvZy4KICAgICAqCiAgICAgKiBAcGFyYW0gbGlzdGVuZXIgVGhlIGxpc3RlbmVyIHRvIHNob3cgdGhlIGRpYWxvZwogICAgICovCiAgICBmdW4gc2V0T25TaG93RGlhbG9nTGlzdGVuZXIobGlzdGVuZXI6IE9uU2hvd0RpYWxvZ0xpc3RlbmVyKSB7CiAgICAgICAgb25TaG93RGlhbG9nTGlzdGVuZXIgPSBsaXN0ZW5lcgogICAgfQoKICAgIC8qKgogICAgICogVGhlIHRhZyB1c2VkIGZvciB0aGUgW0NvbG9yUGlja2VyRGlhbG9nXS4KICAgICAqCiAgICAgKiBAcmV0dXJuIFRoZSB0YWcKICAgICAqLwogICAgZnVuIGdldEZyYWdtZW50VGFnKCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuICJjb2xvcl8ka2V5IgogICAgfQoKICAgIGludGVyZmFjZSBPblNob3dEaWFsb2dMaXN0ZW5lciB7CgogICAgICAgIGZ1biBvblNob3dDb2xvclBpY2tlckRpYWxvZyh0aXRsZTogU3RyaW5nLCBjdXJyZW50Q29sb3I6IEludCkKICAgIH0KCgogICAgaW50ZXJuYWwgY2xhc3MgQ29sb3JQaWNrZXJEaWFsb2dDb21wYXQgOiBDb2xvclBpY2tlckRpYWxvZygpIHsKCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnQoKSB7CiAgICAgICAgICAgIHN1cGVyLm9uU3RhcnQoKQogICAgICAgICAgICB2YWwgYWxlcnREaWFsb2cgPSBkaWFsb2cgYXM/IEFsZXJ0RGlhbG9nCiAgICAgICAgICAgIGFsZXJ0RGlhbG9nPy5hcHBseVRpbnQoKQogICAgICAgIH0KCgogICAgICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgICAgICBmdW4gbmV3QnVpbGRlcigpOiBCdWlsZGVyIHsKICAgICAgICAgICAgICAgIHJldHVybiBCdWlsZGVyKCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQVJHX0lEID0gImlkIgogICAgICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBUkdfVFlQRSA9ICJkaWFsb2dUeXBlIgogICAgICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBUkdfQ09MT1IgPSAiY29sb3IiCiAgICAgICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFSR19BTFBIQSA9ICJhbHBoYSIKICAgICAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQVJHX1BSRVNFVFMgPSAicHJlc2V0cyIKICAgICAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQVJHX0FMTE9XX1BSRVNFVFMgPSAiYWxsb3dQcmVzZXRzIgogICAgICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBUkdfQUxMT1dfQ1VTVE9NID0gImFsbG93Q3VzdG9tIgogICAgICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBUkdfRElBTE9HX1RJVExFID0gImRpYWxvZ1RpdGxlIgogICAgICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBUkdfU0hPV19DT0xPUl9TSEFERVMgPSAic2hvd0NvbG9yU2hhZGVzIgogICAgICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBUkdfQ09MT1JfU0hBUEUgPSAiY29sb3JTaGFwZSIKICAgICAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQVJHX1BSRVNFVFNfQlVUVE9OX1RFWFQgPSAicHJlc2V0c0J1dHRvblRleHQiCiAgICAgICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFSR19DVVNUT01fQlVUVE9OX1RFWFQgPSAiY3VzdG9tQnV0dG9uVGV4dCIKICAgICAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQVJHX1NFTEVDVEVEX0JVVFRPTl9URVhUID0gInNlbGVjdGVkQnV0dG9uVGV4dCIKICAgICAgICB9CgogICAgICAgIGNsYXNzIEJ1aWxkZXIgaW50ZXJuYWwgY29uc3RydWN0b3IoKSB7CgogICAgICAgICAgICBpbnRlcm5hbCB2YXIgY29sb3JQaWNrZXJEaWFsb2dMaXN0ZW5lcjogQ29sb3JQaWNrZXJEaWFsb2dMaXN0ZW5lcj8gPSBudWxsCgogICAgICAgICAgICBAU3RyaW5nUmVzCiAgICAgICAgICAgIGludGVybmFsIHZhciBkaWFsb2dUaXRsZSA9IFIuc3RyaW5nLmNwdl9kZWZhdWx0X3RpdGxlCgogICAgICAgICAgICBAU3RyaW5nUmVzCiAgICAgICAgICAgIGludGVybmFsIHZhciBwcmVzZXRzQnV0dG9uVGV4dCA9IFIuc3RyaW5nLmNwdl9wcmVzZXRzCgogICAgICAgICAgICBAU3RyaW5nUmVzCiAgICAgICAgICAgIGludGVybmFsIHZhciBjdXN0b21CdXR0b25UZXh0ID0gUi5zdHJpbmcuY3B2X2N1c3RvbQoKICAgICAgICAgICAgQFN0cmluZ1JlcwogICAgICAgICAgICBpbnRlcm5hbCB2YXIgc2VsZWN0ZWRCdXR0b25UZXh0ID0gUi5zdHJpbmcuY3B2X3NlbGVjdAoKICAgICAgICAgICAgQERpYWxvZ1R5cGUKICAgICAgICAgICAgaW50ZXJuYWwgdmFyIGRpYWxvZ1R5cGUgPSBUWVBFX1BSRVNFVFMKICAgICAgICAgICAgaW50ZXJuYWwgdmFyIHByZXNldHMgPSBNQVRFUklBTF9DT0xPUlMKCiAgICAgICAgICAgIEBDb2xvckludAogICAgICAgICAgICBpbnRlcm5hbCB2YXIgY29sb3IgPSBDb2xvci5CTEFDSwogICAgICAgICAgICBpbnRlcm5hbCB2YXIgZGlhbG9nSWQgPSAwCiAgICAgICAgICAgIGludGVybmFsIHZhciBzaG93QWxwaGFTbGlkZXIgPSBmYWxzZQogICAgICAgICAgICBpbnRlcm5hbCB2YXIgYWxsb3dQcmVzZXRzID0gdHJ1ZQogICAgICAgICAgICBpbnRlcm5hbCB2YXIgYWxsb3dDdXN0b20gPSB0cnVlCiAgICAgICAgICAgIGludGVybmFsIHZhciBzaG93Q29sb3JTaGFkZXMgPSB0cnVlCgogICAgICAgICAgICBAQ29sb3JTaGFwZQogICAgICAgICAgICBpbnRlcm5hbCB2YXIgY29sb3JTaGFwZSA9IENvbG9yU2hhcGUuQ0lSQ0xFCgogICAgICAgICAgICAvKioKICAgICAgICAgICAgICogU2V0IHRoZSBkaWFsb2cgdGl0bGUgc3RyaW5nIHJlc291cmNlIGlkCiAgICAgICAgICAgICAqCiAgICAgICAgICAgICAqIEBwYXJhbSBkaWFsb2dUaXRsZSBUaGUgc3RyaW5nIHJlc291cmNlIHVzZWQgZm9yIHRoZSBkaWFsb2cgdGl0bGUKICAgICAgICAgICAgICogQHJldHVybiBUaGlzIGJ1aWxkZXIgb2JqZWN0IGZvciBjaGFpbmluZyBtZXRob2QgY2FsbHMKICAgICAgICAgICAgICovCiAgICAgICAgICAgIGZ1biBzZXREaWFsb2dUaXRsZShAU3RyaW5nUmVzIGRpYWxvZ1RpdGxlOiBJbnQpOiBCdWlsZGVyIHsKICAgICAgICAgICAgICAgIHRoaXMuZGlhbG9nVGl0bGUgPSBkaWFsb2dUaXRsZQogICAgICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICAgICAgfQoKICAgICAgICAgICAgLyoqCiAgICAgICAgICAgICAqIFNldCB0aGUgc2VsZWN0ZWQgYnV0dG9uIHRleHQgc3RyaW5nIHJlc291cmNlIGlkCiAgICAgICAgICAgICAqCiAgICAgICAgICAgICAqIEBwYXJhbSBzZWxlY3RlZEJ1dHRvblRleHQgVGhlIHN0cmluZyByZXNvdXJjZSB1c2VkIGZvciB0aGUgc2VsZWN0ZWQgYnV0dG9uIHRleHQKICAgICAgICAgICAgICogQHJldHVybiBUaGlzIGJ1aWxkZXIgb2JqZWN0IGZvciBjaGFpbmluZyBtZXRob2QgY2FsbHMKICAgICAgICAgICAgICovCiAgICAgICAgICAgIGZ1biBzZXRTZWxlY3RlZEJ1dHRvblRleHQoQFN0cmluZ1JlcyBzZWxlY3RlZEJ1dHRvblRleHQ6IEludCk6IEJ1aWxkZXIgewogICAgICAgICAgICAgICAgdGhpcy5zZWxlY3RlZEJ1dHRvblRleHQgPSBzZWxlY3RlZEJ1dHRvblRleHQKICAgICAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIC8qKgogICAgICAgICAgICAgKiBTZXQgdGhlIHByZXNldHMgYnV0dG9uIHRleHQgc3RyaW5nIHJlc291cmNlIGlkCiAgICAgICAgICAgICAqCiAgICAgICAgICAgICAqIEBwYXJhbSBwcmVzZXRzQnV0dG9uVGV4dCBUaGUgc3RyaW5nIHJlc291cmNlIHVzZWQgZm9yIHRoZSBwcmVzZXRzIGJ1dHRvbiB0ZXh0CiAgICAgICAgICAgICAqIEByZXR1cm4gVGhpcyBidWlsZGVyIG9iamVjdCBmb3IgY2hhaW5pbmcgbWV0aG9kIGNhbGxzCiAgICAgICAgICAgICAqLwogICAgICAgICAgICBmdW4gc2V0UHJlc2V0c0J1dHRvblRleHQoQFN0cmluZ1JlcyBwcmVzZXRzQnV0dG9uVGV4dDogSW50KTogQnVpbGRlciB7CiAgICAgICAgICAgICAgICB0aGlzLnByZXNldHNCdXR0b25UZXh0ID0gcHJlc2V0c0J1dHRvblRleHQKICAgICAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIC8qKgogICAgICAgICAgICAgKiBTZXQgdGhlIGN1c3RvbSBidXR0b24gdGV4dCBzdHJpbmcgcmVzb3VyY2UgaWQKICAgICAgICAgICAgICoKICAgICAgICAgICAgICogQHBhcmFtIGN1c3RvbUJ1dHRvblRleHQgVGhlIHN0cmluZyByZXNvdXJjZSB1c2VkIGZvciB0aGUgY3VzdG9tIGJ1dHRvbiB0ZXh0CiAgICAgICAgICAgICAqIEByZXR1cm4gVGhpcyBidWlsZGVyIG9iamVjdCBmb3IgY2hhaW5pbmcgbWV0aG9kIGNhbGxzCiAgICAgICAgICAgICAqLwogICAgICAgICAgICBmdW4gc2V0Q3VzdG9tQnV0dG9uVGV4dChAU3RyaW5nUmVzIGN1c3RvbUJ1dHRvblRleHQ6IEludCk6IEJ1aWxkZXIgewogICAgICAgICAgICAgICAgdGhpcy5jdXN0b21CdXR0b25UZXh0ID0gY3VzdG9tQnV0dG9uVGV4dAogICAgICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICAgICAgfQoKICAgICAgICAgICAgLyoqCiAgICAgICAgICAgICAqIFNldCB3aGljaCBkaWFsb2cgdmlldyB0byBzaG93LgogICAgICAgICAgICAgKgogICAgICAgICAgICAgKiBAcGFyYW0gZGlhbG9nVHlwZSBFaXRoZXIgW0NvbG9yUGlja2VyRGlhbG9nLlRZUEVfQ1VTVE9NXSBvciBbQ29sb3JQaWNrZXJEaWFsb2cuVFlQRV9QUkVTRVRTXS4KICAgICAgICAgICAgICogQHJldHVybiBUaGlzIGJ1aWxkZXIgb2JqZWN0IGZvciBjaGFpbmluZyBtZXRob2QgY2FsbHMKICAgICAgICAgICAgICovCiAgICAgICAgICAgIGZ1biBzZXREaWFsb2dUeXBlKEBEaWFsb2dUeXBlIGRpYWxvZ1R5cGU6IEludCk6IEJ1aWxkZXIgewogICAgICAgICAgICAgICAgdGhpcy5kaWFsb2dUeXBlID0gZGlhbG9nVHlwZQogICAgICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICAgICAgfQoKICAgICAgICAgICAgLyoqCiAgICAgICAgICAgICAqIFNldCB0aGUgY29sb3JzIHVzZWQgZm9yIHRoZSBwcmVzZXRzCiAgICAgICAgICAgICAqCiAgICAgICAgICAgICAqIEBwYXJhbSBwcmVzZXRzIEFuIGFycmF5IG9mIGNvbG9yIGludHMuCiAgICAgICAgICAgICAqIEByZXR1cm4gVGhpcyBidWlsZGVyIG9iamVjdCBmb3IgY2hhaW5pbmcgbWV0aG9kIGNhbGxzCiAgICAgICAgICAgICAqLwogICAgICAgICAgICBmdW4gc2V0UHJlc2V0cyhwcmVzZXRzOiBJbnRBcnJheSk6IEJ1aWxkZXIgewogICAgICAgICAgICAgICAgdGhpcy5wcmVzZXRzID0gcHJlc2V0cwogICAgICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICAgICAgfQoKICAgICAgICAgICAgLyoqCiAgICAgICAgICAgICAqIFNldCB0aGUgb3JpZ2luYWwgY29sb3IKICAgICAgICAgICAgICoKICAgICAgICAgICAgICogQHBhcmFtIGNvbG9yIFRoZSBkZWZhdWx0IGNvbG9yIGZvciB0aGUgY29sb3IgcGlja2VyCiAgICAgICAgICAgICAqIEByZXR1cm4gVGhpcyBidWlsZGVyIG9iamVjdCBmb3IgY2hhaW5pbmcgbWV0aG9kIGNhbGxzCiAgICAgICAgICAgICAqLwogICAgICAgICAgICBmdW4gc2V0Q29sb3IoY29sb3I6IEludCk6IEJ1aWxkZXIgewogICAgICAgICAgICAgICAgdGhpcy5jb2xvciA9IGNvbG9yCiAgICAgICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgICAgICB9CgogICAgICAgICAgICAvKioKICAgICAgICAgICAgICogU2V0IHRoZSBkaWFsb2cgaWQgdXNlZCBmb3IgY2FsbGJhY2tzCiAgICAgICAgICAgICAqCiAgICAgICAgICAgICAqIEBwYXJhbSBkaWFsb2dJZCBUaGUgaWQgdGhhdCBpcyBzZW50IGJhY2sgdG8gdGhlIFtDb2xvclBpY2tlckRpYWxvZ0xpc3RlbmVyXS4KICAgICAgICAgICAgICogQHJldHVybiBUaGlzIGJ1aWxkZXIgb2JqZWN0IGZvciBjaGFpbmluZyBtZXRob2QgY2FsbHMKICAgICAgICAgICAgICovCiAgICAgICAgICAgIGZ1biBzZXREaWFsb2dJZChkaWFsb2dJZDogSW50KTogQnVpbGRlciB7CiAgICAgICAgICAgICAgICB0aGlzLmRpYWxvZ0lkID0gZGlhbG9nSWQKICAgICAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIC8qKgogICAgICAgICAgICAgKiBTaG93IHRoZSBhbHBoYSBzbGlkZXIKICAgICAgICAgICAgICoKICAgICAgICAgICAgICogQHBhcmFtIHNob3dBbHBoYVNsaWRlciBgdHJ1ZWAgdG8gc2hvdyB0aGUgYWxwaGEgc2xpZGVyLiBDdXJyZW50bHkgb25seSBzdXBwb3J0ZWQgd2l0aCB0aGUgWyBdLgogICAgICAgICAgICAgKiBAcmV0dXJuIFRoaXMgYnVpbGRlciBvYmplY3QgZm9yIGNoYWluaW5nIG1ldGhvZCBjYWxscwogICAgICAgICAgICAgKi8KICAgICAgICAgICAgZnVuIHNldFNob3dBbHBoYVNsaWRlcihzaG93QWxwaGFTbGlkZXI6IEJvb2xlYW4pOiBCdWlsZGVyIHsKICAgICAgICAgICAgICAgIHRoaXMuc2hvd0FscGhhU2xpZGVyID0gc2hvd0FscGhhU2xpZGVyCiAgICAgICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgICAgICB9CgogICAgICAgICAgICAvKioKICAgICAgICAgICAgICogU2hvdy9IaWRlIGEgbmV1dHJhbCBidXR0b24gdG8gc2VsZWN0IHByZXNldCBjb2xvcnMuCiAgICAgICAgICAgICAqCiAgICAgICAgICAgICAqIEBwYXJhbSBhbGxvd1ByZXNldHMgYGZhbHNlYCB0byBkaXNhYmxlIHNob3dpbmcgdGhlIHByZXNldHMgYnV0dG9uLgogICAgICAgICAgICAgKiBAcmV0dXJuIFRoaXMgYnVpbGRlciBvYmplY3QgZm9yIGNoYWluaW5nIG1ldGhvZCBjYWxscwogICAgICAgICAgICAgKi8KICAgICAgICAgICAgZnVuIHNldEFsbG93UHJlc2V0cyhhbGxvd1ByZXNldHM6IEJvb2xlYW4pOiBCdWlsZGVyIHsKICAgICAgICAgICAgICAgIHRoaXMuYWxsb3dQcmVzZXRzID0gYWxsb3dQcmVzZXRzCiAgICAgICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgICAgICB9CgogICAgICAgICAgICAvKioKICAgICAgICAgICAgICogU2hvdy9IaWRlIHRoZSBuZXV0cmFsIGJ1dHRvbiB0byBzZWxlY3QgYSBjdXN0b20gY29sb3IuCiAgICAgICAgICAgICAqCiAgICAgICAgICAgICAqIEBwYXJhbSBhbGxvd0N1c3RvbSBgZmFsc2VgIHRvIGRpc2FibGUgc2hvd2luZyB0aGUgY3VzdG9tIGJ1dHRvbi4KICAgICAgICAgICAgICogQHJldHVybiBUaGlzIGJ1aWxkZXIgb2JqZWN0IGZvciBjaGFpbmluZyBtZXRob2QgY2FsbHMKICAgICAgICAgICAgICovCiAgICAgICAgICAgIGZ1biBzZXRBbGxvd0N1c3RvbShhbGxvd0N1c3RvbTogQm9vbGVhbik6IEJ1aWxkZXIgewogICAgICAgICAgICAgICAgdGhpcy5hbGxvd0N1c3RvbSA9IGFsbG93Q3VzdG9tCiAgICAgICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgICAgICB9CgogICAgICAgICAgICAvKioKICAgICAgICAgICAgICogU2hvdy9IaWRlIHRoZSBjb2xvciBzaGFkZXMgaW4gdGhlIHByZXNldHMgcGlja2VyCiAgICAgICAgICAgICAqCiAgICAgICAgICAgICAqIEBwYXJhbSBzaG93Q29sb3JTaGFkZXMgYGZhbHNlYCB0byBoaWRlIHRoZSBjb2xvciBzaGFkZXMuCiAgICAgICAgICAgICAqIEByZXR1cm4gVGhpcyBidWlsZGVyIG9iamVjdCBmb3IgY2hhaW5pbmcgbWV0aG9kIGNhbGxzCiAgICAgICAgICAgICAqLwogICAgICAgICAgICBmdW4gc2V0U2hvd0NvbG9yU2hhZGVzKHNob3dDb2xvclNoYWRlczogQm9vbGVhbik6IEJ1aWxkZXIgewogICAgICAgICAgICAgICAgdGhpcy5zaG93Q29sb3JTaGFkZXMgPSBzaG93Q29sb3JTaGFkZXMKICAgICAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIC8qKgogICAgICAgICAgICAgKiBTZXQgdGhlIHNoYXBlIG9mIHRoZSBjb2xvciBwYW5lbCB2aWV3LgogICAgICAgICAgICAgKgogICAgICAgICAgICAgKiBAcGFyYW0gY29sb3JTaGFwZSBFaXRoZXIgW0NvbG9yU2hhcGUuQ0lSQ0xFXSBvciBbQ29sb3JTaGFwZS5TUVVBUkVdLgogICAgICAgICAgICAgKiBAcmV0dXJuIFRoaXMgYnVpbGRlciBvYmplY3QgZm9yIGNoYWluaW5nIG1ldGhvZCBjYWxscwogICAgICAgICAgICAgKi8KICAgICAgICAgICAgZnVuIHNldENvbG9yU2hhcGUoY29sb3JTaGFwZTogSW50KTogQnVpbGRlciB7CiAgICAgICAgICAgICAgICB0aGlzLmNvbG9yU2hhcGUgPSBjb2xvclNoYXBlCiAgICAgICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgICAgICB9CgogICAgICAgICAgICAvKioKICAgICAgICAgICAgICogQ3JlYXRlIHRoZSBbQ29sb3JQaWNrZXJEaWFsb2ddIGluc3RhbmNlLgogICAgICAgICAgICAgKgogICAgICAgICAgICAgKiBAcmV0dXJuIEEgbmV3IFtDb2xvclBpY2tlckRpYWxvZ10uCiAgICAgICAgICAgICAqIEBzZWUgLnNob3cKICAgICAgICAgICAgICovCiAgICAgICAgICAgIGZ1biBjcmVhdGUoKTogQ29sb3JQaWNrZXJEaWFsb2cgewogICAgICAgICAgICAgICAgdmFsIGRpYWxvZyA9CiAgICAgICAgICAgICAgICAgICAgQ29sb3JQaWNrZXJEaWFsb2dDb21wYXQoKQogICAgICAgICAgICAgICAgdmFsIGFyZ3MgPSBCdW5kbGUoKQogICAgICAgICAgICAgICAgYXJncy5wdXRJbnQoQVJHX0lELCBkaWFsb2dJZCkKICAgICAgICAgICAgICAgIGFyZ3MucHV0SW50KEFSR19UWVBFLCBkaWFsb2dUeXBlKQogICAgICAgICAgICAgICAgYXJncy5wdXRJbnQoQVJHX0NPTE9SLCBjb2xvcikKICAgICAgICAgICAgICAgIGFyZ3MucHV0SW50QXJyYXkoQVJHX1BSRVNFVFMsIHByZXNldHMpCiAgICAgICAgICAgICAgICBhcmdzLnB1dEJvb2xlYW4oQVJHX0FMUEhBLCBzaG93QWxwaGFTbGlkZXIpCiAgICAgICAgICAgICAgICBhcmdzLnB1dEJvb2xlYW4oQVJHX0FMTE9XX0NVU1RPTSwgYWxsb3dDdXN0b20pCiAgICAgICAgICAgICAgICBhcmdzLnB1dEJvb2xlYW4oQVJHX0FMTE9XX1BSRVNFVFMsIGFsbG93UHJlc2V0cykKICAgICAgICAgICAgICAgIGFyZ3MucHV0SW50KEFSR19ESUFMT0dfVElUTEUsIGRpYWxvZ1RpdGxlKQogICAgICAgICAgICAgICAgYXJncy5wdXRCb29sZWFuKEFSR19TSE9XX0NPTE9SX1NIQURFUywgc2hvd0NvbG9yU2hhZGVzKQogICAgICAgICAgICAgICAgYXJncy5wdXRJbnQoQVJHX0NPTE9SX1NIQVBFLCBjb2xvclNoYXBlKQogICAgICAgICAgICAgICAgYXJncy5wdXRJbnQoQVJHX1BSRVNFVFNfQlVUVE9OX1RFWFQsIHByZXNldHNCdXR0b25UZXh0KQogICAgICAgICAgICAgICAgYXJncy5wdXRJbnQoQVJHX0NVU1RPTV9CVVRUT05fVEVYVCwgY3VzdG9tQnV0dG9uVGV4dCkKICAgICAgICAgICAgICAgIGFyZ3MucHV0SW50KEFSR19TRUxFQ1RFRF9CVVRUT05fVEVYVCwgc2VsZWN0ZWRCdXR0b25UZXh0KQogICAgICAgICAgICAgICAgZGlhbG9nLmFyZ3VtZW50cyA9IGFyZ3MKICAgICAgICAgICAgICAgIHJldHVybiBkaWFsb2cKICAgICAgICAgICAgfQoKICAgICAgICB9CgogICAgfQp9Cg==
+package io.legado.app.lib.prefs
+
+import android.content.Context
+import android.content.ContextWrapper
+import android.content.res.TypedArray
+import android.graphics.Color
+import android.os.Bundle
+import android.util.AttributeSet
+import androidx.annotation.ColorInt
+import androidx.annotation.StringRes
+import androidx.appcompat.app.AlertDialog
+import androidx.fragment.app.FragmentActivity
+import androidx.preference.PreferenceViewHolder
+import com.jaredrummler.android.colorpicker.*
+import io.legado.app.utils.ColorUtils
+import io.legado.app.utils.applyTint
+
+@Suppress("MemberVisibilityCanBePrivate", "unused")
+class ColorPreference(context: Context, attrs: AttributeSet) : Preference(context, attrs),
+    ColorPickerDialogListener {
+
+    var onSaveColor: ((color: Int) -> Boolean)? = null
+
+    private val sizeNormal = 0
+    private val sizeLarge = 1
+
+    private var onShowDialogListener: OnShowDialogListener? = null
+    private var mColor = Color.BLACK
+    private var showDialog: Boolean = false
+
+    @ColorPickerDialog.DialogType
+    private var dialogType: Int = 0
+    private var colorShape: Int = 0
+    private var allowPresets: Boolean = false
+    private var allowCustom: Boolean = false
+    private var showAlphaSlider: Boolean = false
+    private var showColorShades: Boolean = false
+    private var previewSize: Int = 0
+    private var presets: IntArray? = null
+    private var dialogTitle: Int = 0
+
+    init {
+        isPersistent = true
+        layoutResource = io.legado.app.R.layout.view_preference
+
+        val a = context.obtainStyledAttributes(attrs, R.styleable.ColorPreference)
+        showDialog = a.getBoolean(R.styleable.ColorPreference_cpv_showDialog, true)
+
+        dialogType =
+            a.getInt(R.styleable.ColorPreference_cpv_dialogType, ColorPickerDialog.TYPE_PRESETS)
+        colorShape = a.getInt(R.styleable.ColorPreference_cpv_colorShape, ColorShape.CIRCLE)
+        allowPresets = a.getBoolean(R.styleable.ColorPreference_cpv_allowPresets, true)
+        allowCustom = a.getBoolean(R.styleable.ColorPreference_cpv_allowCustom, true)
+        showAlphaSlider = a.getBoolean(R.styleable.ColorPreference_cpv_showAlphaSlider, false)
+        showColorShades = a.getBoolean(R.styleable.ColorPreference_cpv_showColorShades, true)
+        previewSize = a.getInt(R.styleable.ColorPreference_cpv_previewSize, sizeNormal)
+        val presetsResId = a.getResourceId(R.styleable.ColorPreference_cpv_colorPresets, 0)
+        dialogTitle =
+            a.getResourceId(R.styleable.ColorPreference_cpv_dialogTitle, R.string.cpv_default_title)
+        presets = if (presetsResId != 0) {
+            context.resources.getIntArray(presetsResId)
+        } else {
+            ColorPickerDialog.MATERIAL_COLORS
+        }
+        widgetLayoutResource = if (colorShape == ColorShape.CIRCLE) {
+            if (previewSize == sizeLarge) R.layout.cpv_preference_circle_large else R.layout.cpv_preference_circle
+        } else {
+            if (previewSize == sizeLarge) R.layout.cpv_preference_square_large else R.layout.cpv_preference_square
+        }
+        a.recycle()
+    }
+
+    override fun onClick() {
+        super.onClick()
+        if (onShowDialogListener != null) {
+            onShowDialogListener!!.onShowColorPickerDialog(title as String, mColor)
+        } else if (showDialog) {
+            val dialog = ColorPickerDialogCompat.newBuilder()
+                .setDialogType(dialogType)
+                .setDialogTitle(dialogTitle)
+                .setColorShape(colorShape)
+                .setPresets(presets!!)
+                .setAllowPresets(allowPresets)
+                .setAllowCustom(allowCustom)
+                .setShowAlphaSlider(showAlphaSlider)
+                .setShowColorShades(showColorShades)
+                .setColor(mColor)
+                .create()
+            dialog.setColorPickerDialogListener(this)
+            getActivity().supportFragmentManager
+                .beginTransaction()
+                .add(dialog, getFragmentTag())
+                .commitAllowingStateLoss()
+        }
+    }
+
+    private fun getActivity(): FragmentActivity {
+        val context = context
+        if (context is FragmentActivity) {
+            return context
+        } else if (context is ContextWrapper) {
+            val baseContext = context.baseContext
+            if (baseContext is FragmentActivity) {
+                return baseContext
+            }
+        }
+        throw IllegalStateException("Error getting activity from context")
+    }
+
+    override fun onAttached() {
+        super.onAttached()
+        if (showDialog) {
+            val fragment =
+                getActivity().supportFragmentManager.findFragmentByTag(getFragmentTag()) as ColorPickerDialog?
+            fragment?.setColorPickerDialogListener(this)
+        }
+    }
+
+    override fun onBindView(holder: PreferenceViewHolder) {
+        val v = bindView<ColorPanelView>(
+            context, holder, icon, title, summary, widgetLayoutResource,
+            R.id.cpv_preference_preview_color_panel, 30, 30
+        )
+        if (v is ColorPanelView) {
+            v.color = mColor
+        }
+    }
+
+    override fun onSetInitialValue(defaultValue: Any?) {
+        super.onSetInitialValue(defaultValue)
+        if (defaultValue is Int) {
+            mColor = if (!showAlphaSlider) ColorUtils.withAlpha(defaultValue, 1f) else defaultValue
+            persistInt(mColor)
+        } else {
+            mColor = getPersistedInt(-0x1000000)
+        }
+    }
+
+    override fun onGetDefaultValue(a: TypedArray, index: Int): Any {
+        return a.getInteger(index, Color.BLACK)
+    }
+
+    override fun onColorSelected(dialogId: Int, @ColorInt color: Int) {
+        //返回值为true时说明已经处理过,不再处理
+        if (onSaveColor?.invoke(color) == true) {
+            return
+        }
+        saveValue(color)
+    }
+
+    override fun onDialogDismissed(dialogId: Int) {
+        // no-op
+    }
+
+    /**
+     * Set the new color
+     *
+     * @param color The newly selected color
+     */
+    fun saveValue(@ColorInt color: Int) {
+        mColor = if (showAlphaSlider) color else ColorUtils.withAlpha(color, 1f)
+        persistInt(mColor)
+        notifyChanged()
+        callChangeListener(color)
+    }
+
+    /**
+     * Get the colors that will be shown in the [ColorPickerDialog].
+     *
+     * @return An array of color ints
+     */
+    fun getPresets(): IntArray? {
+        return presets
+    }
+
+    /**
+     * Set the colors shown in the [ColorPickerDialog].
+     *
+     * @param presets An array of color ints
+     */
+    fun setPresets(presets: IntArray) {
+        this.presets = presets
+    }
+
+    /**
+     * The listener used for showing the [ColorPickerDialog].
+     * Call [.saveValue] after the user chooses a color.
+     * If this is set then it is up to you to show the dialog.
+     *
+     * @param listener The listener to show the dialog
+     */
+    fun setOnShowDialogListener(listener: OnShowDialogListener) {
+        onShowDialogListener = listener
+    }
+
+    /**
+     * The tag used for the [ColorPickerDialog].
+     *
+     * @return The tag
+     */
+    fun getFragmentTag(): String {
+        return "color_$key"
+    }
+
+    interface OnShowDialogListener {
+
+        fun onShowColorPickerDialog(title: String, currentColor: Int)
+    }
+
+
+    internal class ColorPickerDialogCompat : ColorPickerDialog() {
+
+        override fun onStart() {
+            super.onStart()
+            val alertDialog = dialog as? AlertDialog
+            alertDialog?.applyTint()
+        }
+
+
+        companion object {
+            fun newBuilder(): Builder {
+                return Builder()
+            }
+
+            private const val ARG_ID = "id"
+            private const val ARG_TYPE = "dialogType"
+            private const val ARG_COLOR = "color"
+            private const val ARG_ALPHA = "alpha"
+            private const val ARG_PRESETS = "presets"
+            private const val ARG_ALLOW_PRESETS = "allowPresets"
+            private const val ARG_ALLOW_CUSTOM = "allowCustom"
+            private const val ARG_DIALOG_TITLE = "dialogTitle"
+            private const val ARG_SHOW_COLOR_SHADES = "showColorShades"
+            private const val ARG_COLOR_SHAPE = "colorShape"
+            private const val ARG_PRESETS_BUTTON_TEXT = "presetsButtonText"
+            private const val ARG_CUSTOM_BUTTON_TEXT = "customButtonText"
+            private const val ARG_SELECTED_BUTTON_TEXT = "selectedButtonText"
+        }
+
+        class Builder internal constructor() {
+
+            internal var colorPickerDialogListener: ColorPickerDialogListener? = null
+
+            @StringRes
+            internal var dialogTitle = R.string.cpv_default_title
+
+            @StringRes
+            internal var presetsButtonText = R.string.cpv_presets
+
+            @StringRes
+            internal var customButtonText = R.string.cpv_custom
+
+            @StringRes
+            internal var selectedButtonText = R.string.cpv_select
+
+            @DialogType
+            internal var dialogType = TYPE_PRESETS
+            internal var presets = MATERIAL_COLORS
+
+            @ColorInt
+            internal var color = Color.BLACK
+            internal var dialogId = 0
+            internal var showAlphaSlider = false
+            internal var allowPresets = true
+            internal var allowCustom = true
+            internal var showColorShades = true
+
+            @ColorShape
+            internal var colorShape = ColorShape.CIRCLE
+
+            /**
+             * Set the dialog title string resource id
+             *
+             * @param dialogTitle The string resource used for the dialog title
+             * @return This builder object for chaining method calls
+             */
+            fun setDialogTitle(@StringRes dialogTitle: Int): Builder {
+                this.dialogTitle = dialogTitle
+                return this
+            }
+
+            /**
+             * Set the selected button text string resource id
+             *
+             * @param selectedButtonText The string resource used for the selected button text
+             * @return This builder object for chaining method calls
+             */
+            fun setSelectedButtonText(@StringRes selectedButtonText: Int): Builder {
+                this.selectedButtonText = selectedButtonText
+                return this
+            }
+
+            /**
+             * Set the presets button text string resource id
+             *
+             * @param presetsButtonText The string resource used for the presets button text
+             * @return This builder object for chaining method calls
+             */
+            fun setPresetsButtonText(@StringRes presetsButtonText: Int): Builder {
+                this.presetsButtonText = presetsButtonText
+                return this
+            }
+
+            /**
+             * Set the custom button text string resource id
+             *
+             * @param customButtonText The string resource used for the custom button text
+             * @return This builder object for chaining method calls
+             */
+            fun setCustomButtonText(@StringRes customButtonText: Int): Builder {
+                this.customButtonText = customButtonText
+                return this
+            }
+
+            /**
+             * Set which dialog view to show.
+             *
+             * @param dialogType Either [ColorPickerDialog.TYPE_CUSTOM] or [ColorPickerDialog.TYPE_PRESETS].
+             * @return This builder object for chaining method calls
+             */
+            fun setDialogType(@DialogType dialogType: Int): Builder {
+                this.dialogType = dialogType
+                return this
+            }
+
+            /**
+             * Set the colors used for the presets
+             *
+             * @param presets An array of color ints.
+             * @return This builder object for chaining method calls
+             */
+            fun setPresets(presets: IntArray): Builder {
+                this.presets = presets
+                return this
+            }
+
+            /**
+             * Set the original color
+             *
+             * @param color The default color for the color picker
+             * @return This builder object for chaining method calls
+             */
+            fun setColor(color: Int): Builder {
+                this.color = color
+                return this
+            }
+
+            /**
+             * Set the dialog id used for callbacks
+             *
+             * @param dialogId The id that is sent back to the [ColorPickerDialogListener].
+             * @return This builder object for chaining method calls
+             */
+            fun setDialogId(dialogId: Int): Builder {
+                this.dialogId = dialogId
+                return this
+            }
+
+            /**
+             * Show the alpha slider
+             *
+             * @param showAlphaSlider `true` to show the alpha slider. Currently only supported with the [ ].
+             * @return This builder object for chaining method calls
+             */
+            fun setShowAlphaSlider(showAlphaSlider: Boolean): Builder {
+                this.showAlphaSlider = showAlphaSlider
+                return this
+            }
+
+            /**
+             * Show/Hide a neutral button to select preset colors.
+             *
+             * @param allowPresets `false` to disable showing the presets button.
+             * @return This builder object for chaining method calls
+             */
+            fun setAllowPresets(allowPresets: Boolean): Builder {
+                this.allowPresets = allowPresets
+                return this
+            }
+
+            /**
+             * Show/Hide the neutral button to select a custom color.
+             *
+             * @param allowCustom `false` to disable showing the custom button.
+             * @return This builder object for chaining method calls
+             */
+            fun setAllowCustom(allowCustom: Boolean): Builder {
+                this.allowCustom = allowCustom
+                return this
+            }
+
+            /**
+             * Show/Hide the color shades in the presets picker
+             *
+             * @param showColorShades `false` to hide the color shades.
+             * @return This builder object for chaining method calls
+             */
+            fun setShowColorShades(showColorShades: Boolean): Builder {
+                this.showColorShades = showColorShades
+                return this
+            }
+
+            /**
+             * Set the shape of the color panel view.
+             *
+             * @param colorShape Either [ColorShape.CIRCLE] or [ColorShape.SQUARE].
+             * @return This builder object for chaining method calls
+             */
+            fun setColorShape(colorShape: Int): Builder {
+                this.colorShape = colorShape
+                return this
+            }
+
+            /**
+             * Create the [ColorPickerDialog] instance.
+             *
+             * @return A new [ColorPickerDialog].
+             * @see .show
+             */
+            fun create(): ColorPickerDialog {
+                val dialog =
+                    ColorPickerDialogCompat()
+                val args = Bundle()
+                args.putInt(ARG_ID, dialogId)
+                args.putInt(ARG_TYPE, dialogType)
+                args.putInt(ARG_COLOR, color)
+                args.putIntArray(ARG_PRESETS, presets)
+                args.putBoolean(ARG_ALPHA, showAlphaSlider)
+                args.putBoolean(ARG_ALLOW_CUSTOM, allowCustom)
+                args.putBoolean(ARG_ALLOW_PRESETS, allowPresets)
+                args.putInt(ARG_DIALOG_TITLE, dialogTitle)
+                args.putBoolean(ARG_SHOW_COLOR_SHADES, showColorShades)
+                args.putInt(ARG_COLOR_SHAPE, colorShape)
+                args.putInt(ARG_PRESETS_BUTTON_TEXT, presetsButtonText)
+                args.putInt(ARG_CUSTOM_BUTTON_TEXT, customButtonText)
+                args.putInt(ARG_SELECTED_BUTTON_TEXT, selectedButtonText)
+                dialog.arguments = args
+                return dialog
+            }
+
+        }
+
+    }
+}

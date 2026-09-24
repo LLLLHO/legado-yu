@@ -1,1 +1,36 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIudXRpbDsKCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwppbXBvcnQgamF2YS5pby5Xcml0ZXI7CgovKioKICogV3JpdGVyIHdpdGggdGhlIGNsb3NlKCkgZGlzYWJsZWQuCiAqIFdlIHdyaXRlIG11bHRpcGxlIGRvY3VtZW50cyB0byBhIFppcE91dHB1dFN0cmVhbS4KICogU29tZSBvZiB0aGUgZm9ybWF0dGVycyBjYWxsIGEgY2xvc2UoKSBhZnRlciB3cml0aW5nIHRoZWlyIGRhdGEuCiAqIFdlIGRvbid0IHdhbnQgdGhlbSB0byBkbyB0aGF0LCBzbyB3ZSB3cmFwIHJlZ3VsYXIgV3JpdGVycyBpbiB0aGlzIE5vQ2xvc2VXcml0ZXIuCiAqCiAqIEBhdXRob3IgcGF1bAogKi8KQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCnB1YmxpYyBjbGFzcyBOb0Nsb3NlV3JpdGVyIGV4dGVuZHMgV3JpdGVyIHsKCiAgICBwcml2YXRlIGZpbmFsIFdyaXRlciB3cml0ZXI7CgogICAgcHVibGljIE5vQ2xvc2VXcml0ZXIoV3JpdGVyIHdyaXRlcikgewogICAgICAgIHRoaXMud3JpdGVyID0gd3JpdGVyOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgY2xvc2UoKSB7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBmbHVzaCgpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgd3JpdGVyLmZsdXNoKCk7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCB3cml0ZShjaGFyW10gY2J1ZiwgaW50IG9mZiwgaW50IGxlbikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICB3cml0ZXIud3JpdGUoY2J1Ziwgb2ZmLCBsZW4pOwogICAgfQp9Cg==
+package me.ag2s.epublib.util;
+
+import java.io.IOException;
+import java.io.Writer;
+
+/**
+ * Writer with the close() disabled.
+ * We write multiple documents to a ZipOutputStream.
+ * Some of the formatters call a close() after writing their data.
+ * We don't want them to do that, so we wrap regular Writers in this NoCloseWriter.
+ *
+ * @author paul
+ */
+@SuppressWarnings("unused")
+public class NoCloseWriter extends Writer {
+
+    private final Writer writer;
+
+    public NoCloseWriter(Writer writer) {
+        this.writer = writer;
+    }
+
+    @Override
+    public void close() {
+    }
+
+    @Override
+    public void flush() throws IOException {
+        writer.flush();
+    }
+
+    @Override
+    public void write(char[] cbuf, int off, int len) throws IOException {
+        writer.write(cbuf, off, len);
+    }
+}

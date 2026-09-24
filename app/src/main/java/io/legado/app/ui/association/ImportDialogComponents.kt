@@ -1,1 +1,114 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQ2hlY2tib3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNoZWNrYm94RGVmYXVsdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250V2VpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dE92ZXJmbG93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBEaWFsb2dTdHlsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5MZWdhZG9NaXVpeEFjdGlvbkJ1dHRvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS50b01pdWl4UGFsZXR0ZQoKLyoqCiAqIExvYWQgc3RhdGUgZm9yIGltcG9ydCBkaWFsb2dzLgogKi8KZW51bSBjbGFzcyBJbXBvcnRMb2FkU3RhdGUgewogICAgTE9BRElORywKICAgIFNVQ0NFU1MsCiAgICBFUlJPUgp9CgovKioKICogQ29tbW9uIHNvdXJjZSBpdGVtIHJvdyB1c2VkIGJ5IGFsbCBpbXBvcnQgZGlhbG9ncy4KICovCkBDb21wb3NhYmxlCmZ1biBJbXBvcnRTb3VyY2VJdGVtUm93KAogICAgbmFtZTogU3RyaW5nLAogICAgaXNDaGVja2VkOiBCb29sZWFuLAogICAgc3RhdGVUZXh0OiBTdHJpbmcsCiAgICBzdHlsZTogQXBwRGlhbG9nU3R5bGUsCiAgICBjb21tZW50OiBTdHJpbmc/ID0gbnVsbCwKICAgIG9uQ29kZVZpZXc6ICgoKSAtPiBVbml0KT8gPSBudWxsLAogICAgb25DaGVja2VkQ2hhbmdlOiAoQm9vbGVhbikgLT4gVW5pdAopIHsKICAgIHZhbCBwYWxldHRlID0gc3R5bGUudG9NaXVpeFBhbGV0dGUoKQogICAgdmFyIGNvbW1lbnRFeHBhbmRlZCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CgogICAgUm93KAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgIC5jbGlja2FibGUgeyBvbkNoZWNrZWRDaGFuZ2UoIWlzQ2hlY2tlZCkgfQogICAgICAgICAgICAucGFkZGluZyh2ZXJ0aWNhbCA9IDQuZHAsIGhvcml6b250YWwgPSA0LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5CiAgICApIHsKICAgICAgICBDaGVja2JveCgKICAgICAgICAgICAgY2hlY2tlZCA9IGlzQ2hlY2tlZCwKICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0gb25DaGVja2VkQ2hhbmdlLAogICAgICAgICAgICBjb2xvcnMgPSBDaGVja2JveERlZmF1bHRzLmNvbG9ycygKICAgICAgICAgICAgICAgIGNoZWNrZWRDb2xvciA9IHBhbGV0dGUuYWNjZW50LAogICAgICAgICAgICAgICAgdW5jaGVja2VkQ29sb3IgPSBwYWxldHRlLnNlY29uZGFyeVRleHQsCiAgICAgICAgICAgICAgICBjaGVja21hcmtDb2xvciA9IHBhbGV0dGUuc3VyZmFjZQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIENvbHVtbigKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgLndlaWdodCgxZikKICAgICAgICAgICAgICAgIC5wYWRkaW5nKHN0YXJ0ID0gNC5kcCkKICAgICAgICApIHsKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgIHRleHQgPSBuYW1lLAogICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5wcmltYXJ5VGV4dCwKICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTQuc3AsCiAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5NZWRpdW0sCiAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDIsCiAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcwogICAgICAgICAgICApCiAgICAgICAgICAgIGlmIChjb21tZW50ICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9IGNvbW1lbnQsCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5zZWNvbmRhcnlUZXh0LAogICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTIuc3AsCiAgICAgICAgICAgICAgICAgICAgbWF4TGluZXMgPSBpZiAoY29tbWVudEV4cGFuZGVkKSAzOSBlbHNlIDMsCiAgICAgICAgICAgICAgICAgICAgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMsCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgICAgICAucGFkZGluZyh0b3AgPSAyLmRwKQogICAgICAgICAgICAgICAgICAgICAgICAuY2xpY2thYmxlIHsgY29tbWVudEV4cGFuZGVkID0gIWNvbW1lbnRFeHBhbmRlZCB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIud2lkdGgoOC5kcCkpCiAgICAgICAgVGV4dCgKICAgICAgICAgICAgdGV4dCA9IHN0YXRlVGV4dCwKICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5zZWNvbmRhcnlUZXh0LAogICAgICAgICAgICBmb250U2l6ZSA9IDEyLnNwLAogICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5NZWRpdW0KICAgICAgICApCiAgICAgICAgaWYgKG9uQ29kZVZpZXcgIT0gbnVsbCkgewogICAgICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci53aWR0aCg4LmRwKSkKICAgICAgICAgICAgTGVnYWRvTWl1aXhBY3Rpb25CdXR0b24oCiAgICAgICAgICAgICAgICB0ZXh0ID0gIuafpeeciyIsCiAgICAgICAgICAgICAgICBwYWxldHRlID0gcGFsZXR0ZSwKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSBvbkNvZGVWaWV3LAogICAgICAgICAgICAgICAgY29ybmVyUmFkaXVzID0gc3R5bGUuYWN0aW9uUmFkaXVzLAogICAgICAgICAgICAgICAgbWluV2lkdGggPSA0OC5kcCwKICAgICAgICAgICAgICAgIG1pbkhlaWdodCA9IDMyLmRwCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.association
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.CheckboxDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import io.legado.app.ui.widget.compose.AppDialogStyle
+import io.legado.app.ui.widget.compose.LegadoMiuixActionButton
+import io.legado.app.ui.widget.compose.toMiuixPalette
+
+/**
+ * Load state for import dialogs.
+ */
+enum class ImportLoadState {
+    LOADING,
+    SUCCESS,
+    ERROR
+}
+
+/**
+ * Common source item row used by all import dialogs.
+ */
+@Composable
+fun ImportSourceItemRow(
+    name: String,
+    isChecked: Boolean,
+    stateText: String,
+    style: AppDialogStyle,
+    comment: String? = null,
+    onCodeView: (() -> Unit)? = null,
+    onCheckedChange: (Boolean) -> Unit
+) {
+    val palette = style.toMiuixPalette()
+    var commentExpanded by remember { mutableStateOf(false) }
+
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable { onCheckedChange(!isChecked) }
+            .padding(vertical = 4.dp, horizontal = 4.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Checkbox(
+            checked = isChecked,
+            onCheckedChange = onCheckedChange,
+            colors = CheckboxDefaults.colors(
+                checkedColor = palette.accent,
+                uncheckedColor = palette.secondaryText,
+                checkmarkColor = palette.surface
+            )
+        )
+        Column(
+            modifier = Modifier
+                .weight(1f)
+                .padding(start = 4.dp)
+        ) {
+            Text(
+                text = name,
+                color = style.primaryText,
+                fontSize = 14.sp,
+                fontWeight = FontWeight.Medium,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis
+            )
+            if (comment != null) {
+                Text(
+                    text = comment,
+                    color = style.secondaryText,
+                    fontSize = 12.sp,
+                    maxLines = if (commentExpanded) 39 else 3,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier
+                        .padding(top = 2.dp)
+                        .clickable { commentExpanded = !commentExpanded }
+                )
+            }
+        }
+        Spacer(modifier = Modifier.width(8.dp))
+        Text(
+            text = stateText,
+            color = style.secondaryText,
+            fontSize = 12.sp,
+            fontWeight = FontWeight.Medium
+        )
+        if (onCodeView != null) {
+            Spacer(modifier = Modifier.width(8.dp))
+            LegadoMiuixActionButton(
+                text = "查看",
+                palette = palette,
+                onClick = onCodeView,
+                cornerRadius = style.actionRadius,
+                minWidth = 48.dp,
+                minHeight = 32.dp
+            )
+        }
+    }
+}

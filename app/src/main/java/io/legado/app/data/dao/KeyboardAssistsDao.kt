@@ -1,1 +1,37 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuS2V5Ym9hcmRBc3Npc3QKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cKCkBEYW8KaW50ZXJmYWNlIEtleWJvYXJkQXNzaXN0c0RhbyB7CgogICAgQGdldDpRdWVyeSgic2VsZWN0ICogZnJvbSBrZXlib2FyZEFzc2lzdHMgb3JkZXIgYnkgc2VyaWFsTm8iKQogICAgdmFsIGFsbDogTGlzdDxLZXlib2FyZEFzc2lzdD4KCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20ga2V5Ym9hcmRBc3Npc3RzIHdoZXJlIHR5cGUgPSA6dHlwZSBvcmRlciBieSBzZXJpYWxObyIpCiAgICBmdW4gZ2V0QnlUeXBlKHR5cGU6IEludCk6IExpc3Q8S2V5Ym9hcmRBc3Npc3Q+CgogICAgQGdldDpRdWVyeSgic2VsZWN0ICogZnJvbSBrZXlib2FyZEFzc2lzdHMgb3JkZXIgYnkgc2VyaWFsTm8iKQogICAgdmFsIGZsb3dBbGw6IEZsb3c8TGlzdDxLZXlib2FyZEFzc2lzdD4+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGtleWJvYXJkQXNzaXN0cyB3aGVyZSB0eXBlID0gOnR5cGUgb3JkZXIgYnkgc2VyaWFsTm8iKQogICAgZnVuIGZsb3dCeVR5cGUodHlwZTogSW50KTogRmxvdzxMaXN0PEtleWJvYXJkQXNzaXN0Pj4KCiAgICBAZ2V0OlF1ZXJ5KCJzZWxlY3QgbWF4KHNlcmlhbE5vKSBmcm9tIGtleWJvYXJkQXNzaXN0cyBvcmRlciBieSBzZXJpYWxObyIpCiAgICB2YWwgbWF4U2VyaWFsTm86IEludAoKICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQogICAgZnVuIGluc2VydCh2YXJhcmcga2V5Ym9hcmRBc3Npc3Q6IEtleWJvYXJkQXNzaXN0KQoKICAgIEBVcGRhdGUKICAgIGZ1biB1cGRhdGUodmFyYXJnIGtleWJvYXJkQXNzaXN0OiBLZXlib2FyZEFzc2lzdCkKCiAgICBARGVsZXRlCiAgICBmdW4gZGVsZXRlKHZhcmFyZyBrZXlib2FyZEFzc2lzdDogS2V5Ym9hcmRBc3Npc3QpCgogICAgQFF1ZXJ5KCJkZWxldGUgZnJvbSBrZXlib2FyZEFzc2lzdHMiKQogICAgc3VzcGVuZCBmdW4gZGVsZXRlQWxsKCkKCn0=
+package io.legado.app.data.dao
+
+import androidx.room.*
+import io.legado.app.data.entities.KeyboardAssist
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface KeyboardAssistsDao {
+
+    @get:Query("select * from keyboardAssists order by serialNo")
+    val all: List<KeyboardAssist>
+
+    @Query("select * from keyboardAssists where type = :type order by serialNo")
+    fun getByType(type: Int): List<KeyboardAssist>
+
+    @get:Query("select * from keyboardAssists order by serialNo")
+    val flowAll: Flow<List<KeyboardAssist>>
+
+    @Query("select * from keyboardAssists where type = :type order by serialNo")
+    fun flowByType(type: Int): Flow<List<KeyboardAssist>>
+
+    @get:Query("select max(serialNo) from keyboardAssists order by serialNo")
+    val maxSerialNo: Int
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg keyboardAssist: KeyboardAssist)
+
+    @Update
+    fun update(vararg keyboardAssist: KeyboardAssist)
+
+    @Delete
+    fun delete(vararg keyboardAssist: KeyboardAssist)
+
+    @Query("delete from keyboardAssists")
+    suspend fun deleteAll()
+
+}

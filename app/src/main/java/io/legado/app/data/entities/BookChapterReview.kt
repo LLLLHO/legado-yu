@@ -1,1 +1,15 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbGFibGUKaW1wb3J0IGFuZHJvaWR4LnJvb20uQ29sdW1uSW5mbwppbXBvcnQga290bGlueC5wYXJjZWxpemUuUGFyY2VsaXplCgpAUGFyY2VsaXplCmNsYXNzIEJvb2tDaGFwdGVyUmV2aWV3KAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFyIGJvb2tJZDogTG9uZyA9IDAsCiAgICB2YXIgY2hhcHRlcklkOiBMb25nID0gMCwKICAgIHZhciBzdW1tYXJ5VXJsOiBTdHJpbmcgPSAiIiwKKTogUGFyY2VsYWJsZSB7Cgp9Cg==
+package io.legado.app.data.entities
+
+import android.os.Parcelable
+import androidx.room.ColumnInfo
+import kotlinx.parcelize.Parcelize
+
+@Parcelize
+class BookChapterReview(
+    @ColumnInfo(defaultValue = "0")
+    var bookId: Long = 0,
+    var chapterId: Long = 0,
+    var summaryUrl: String = "",
+): Parcelable {
+
+}

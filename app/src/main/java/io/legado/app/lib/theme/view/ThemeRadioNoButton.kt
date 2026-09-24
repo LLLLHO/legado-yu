@@ -1,1 +1,84 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS52aWV3CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuQXBwQ29tcGF0UmFkaW9CdXR0b24KaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuVG9vbHRpcENvbXBhdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5TZWxlY3RvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuVWlDb3JuZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmFjY2VudENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5wcmltYXJ5VGV4dENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS51aVR5cGVmYWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkNvbG9yVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZHBUb1B4CgpjbGFzcyBUaGVtZVJhZGlvTm9CdXR0b24oY29udGV4dDogQ29udGV4dCwgYXR0cnM6IEF0dHJpYnV0ZVNldCkgOgogICAgQXBwQ29tcGF0UmFkaW9CdXR0b24oY29udGV4dCwgYXR0cnMpIHsKCiAgICBwcml2YXRlIHZhbCBpc0JvdHRvbUJhY2tncm91bmQ6IEJvb2xlYW4KCiAgICBpbml0IHsKICAgICAgICB2YWwgdHlwZWRBcnJheSA9IGNvbnRleHQub2J0YWluU3R5bGVkQXR0cmlidXRlcyhhdHRycywgUi5zdHlsZWFibGUuVGhlbWVSYWRpb05vQnV0dG9uKQogICAgICAgIGlzQm90dG9tQmFja2dyb3VuZCA9CiAgICAgICAgICAgIHR5cGVkQXJyYXkuZ2V0Qm9vbGVhbihSLnN0eWxlYWJsZS5UaGVtZVJhZGlvTm9CdXR0b25faXNCb3R0b21CYWNrZ3JvdW5kLCBmYWxzZSkKICAgICAgICB0eXBlZEFycmF5LnJlY3ljbGUoKQogICAgICAgIGluaXRUaGVtZSgpCiAgICAgICAgVG9vbHRpcENvbXBhdC5zZXRUb29sdGlwVGV4dCh0aGlzLCB0ZXh0KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGluaXRUaGVtZSgpIHsKICAgICAgICB3aGVuIHsKICAgICAgICAgICAgaXNJbkVkaXRNb2RlIC0+IFVuaXQKICAgICAgICAgICAgaXNCb3R0b21CYWNrZ3JvdW5kIC0+IHsKICAgICAgICAgICAgICAgIHR5cGVmYWNlID0gY29udGV4dC51aVR5cGVmYWNlKCkKICAgICAgICAgICAgICAgIHZhbCBhY2NlbnRDb2xvciA9IGNvbnRleHQuYWNjZW50Q29sb3IKICAgICAgICAgICAgICAgIHZhbCB0ZXh0Q29sb3IgPSBjb250ZXh0LnByaW1hcnlUZXh0Q29sb3IKICAgICAgICAgICAgICAgIHZhbCBjaGVja2VkVGV4dENvbG9yID0gaWYgKENvbG9yVXRpbHMuaXNDb2xvckxpZ2h0KGFjY2VudENvbG9yKSkgewogICAgICAgICAgICAgICAgICAgIENvbG9yLkJMQUNLCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIENvbG9yLldISVRFCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBiYWNrZ3JvdW5kID0gU2VsZWN0b3Iuc2hhcGVCdWlsZCgpCiAgICAgICAgICAgICAgICAgICAgLnNldENvcm5lclJhZGl1cyhVaUNvcm5lci5zY2FsZWREcCgyZikudG9JbnQoKSkKICAgICAgICAgICAgICAgICAgICAuc2V0U3Ryb2tlV2lkdGgoMi5kcFRvUHgoKSkKICAgICAgICAgICAgICAgICAgICAuc2V0Q2hlY2tlZEJnQ29sb3IoYWNjZW50Q29sb3IpCiAgICAgICAgICAgICAgICAgICAgLnNldENoZWNrZWRTdHJva2VDb2xvcihhY2NlbnRDb2xvcikKICAgICAgICAgICAgICAgICAgICAuc2V0RGVmYXVsdFN0cm9rZUNvbG9yKHRleHRDb2xvcikKICAgICAgICAgICAgICAgICAgICAuY3JlYXRlKCkKICAgICAgICAgICAgICAgIHNldFRleHRDb2xvcigKICAgICAgICAgICAgICAgICAgICBTZWxlY3Rvci5jb2xvckJ1aWxkKCkKICAgICAgICAgICAgICAgICAgICAgICAgLnNldERlZmF1bHRDb2xvcih0ZXh0Q29sb3IpCiAgICAgICAgICAgICAgICAgICAgICAgIC5zZXRDaGVja2VkQ29sb3IoY2hlY2tlZFRleHRDb2xvcikKICAgICAgICAgICAgICAgICAgICAgICAgLmNyZWF0ZSgpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxzZSAtPiB7CiAgICAgICAgICAgICAgICB0eXBlZmFjZSA9IGNvbnRleHQudWlUeXBlZmFjZSgpCiAgICAgICAgICAgICAgICB2YWwgYWNjZW50Q29sb3IgPSBjb250ZXh0LmFjY2VudENvbG9yCiAgICAgICAgICAgICAgICB2YWwgZGVmYXVsdFRleHRDb2xvciA9IGNvbnRleHQucHJpbWFyeVRleHRDb2xvcgogICAgICAgICAgICAgICAgdmFsIGNoZWNrZWRUZXh0Q29sb3IgPSBpZiAoQ29sb3JVdGlscy5pc0NvbG9yTGlnaHQoYWNjZW50Q29sb3IpKSB7CiAgICAgICAgICAgICAgICAgICAgQ29sb3IuQkxBQ0sKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgQ29sb3IuV0hJVEUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGJhY2tncm91bmQgPSBTZWxlY3Rvci5zaGFwZUJ1aWxkKCkKICAgICAgICAgICAgICAgICAgICAuc2V0Q29ybmVyUmFkaXVzKFVpQ29ybmVyLnNjYWxlZERwKDJmKS50b0ludCgpKQogICAgICAgICAgICAgICAgICAgIC5zZXRTdHJva2VXaWR0aCgyLmRwVG9QeCgpKQogICAgICAgICAgICAgICAgICAgIC5zZXRDaGVja2VkQmdDb2xvcihhY2NlbnRDb2xvcikKICAgICAgICAgICAgICAgICAgICAuc2V0Q2hlY2tlZFN0cm9rZUNvbG9yKGFjY2VudENvbG9yKQogICAgICAgICAgICAgICAgICAgIC5zZXREZWZhdWx0U3Ryb2tlQ29sb3IoZGVmYXVsdFRleHRDb2xvcikKICAgICAgICAgICAgICAgICAgICAuY3JlYXRlKCkKICAgICAgICAgICAgICAgIHNldFRleHRDb2xvcigKICAgICAgICAgICAgICAgICAgICBTZWxlY3Rvci5jb2xvckJ1aWxkKCkKICAgICAgICAgICAgICAgICAgICAgICAgLnNldERlZmF1bHRDb2xvcihkZWZhdWx0VGV4dENvbG9yKQogICAgICAgICAgICAgICAgICAgICAgICAuc2V0Q2hlY2tlZENvbG9yKGNoZWNrZWRUZXh0Q29sb3IpCiAgICAgICAgICAgICAgICAgICAgICAgIC5jcmVhdGUoKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIH0KCn0K
+package io.legado.app.lib.theme.view
+
+import android.content.Context
+import android.graphics.Color
+import android.util.AttributeSet
+import androidx.appcompat.widget.AppCompatRadioButton
+import androidx.appcompat.widget.TooltipCompat
+import io.legado.app.R
+import io.legado.app.lib.theme.Selector
+import io.legado.app.lib.theme.UiCorner
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.utils.ColorUtils
+import io.legado.app.utils.dpToPx
+
+class ThemeRadioNoButton(context: Context, attrs: AttributeSet) :
+    AppCompatRadioButton(context, attrs) {
+
+    private val isBottomBackground: Boolean
+
+    init {
+        val typedArray = context.obtainStyledAttributes(attrs, R.styleable.ThemeRadioNoButton)
+        isBottomBackground =
+            typedArray.getBoolean(R.styleable.ThemeRadioNoButton_isBottomBackground, false)
+        typedArray.recycle()
+        initTheme()
+        TooltipCompat.setTooltipText(this, text)
+    }
+
+    private fun initTheme() {
+        when {
+            isInEditMode -> Unit
+            isBottomBackground -> {
+                typeface = context.uiTypeface()
+                val accentColor = context.accentColor
+                val textColor = context.primaryTextColor
+                val checkedTextColor = if (ColorUtils.isColorLight(accentColor)) {
+                    Color.BLACK
+                } else {
+                    Color.WHITE
+                }
+                background = Selector.shapeBuild()
+                    .setCornerRadius(UiCorner.scaledDp(2f).toInt())
+                    .setStrokeWidth(2.dpToPx())
+                    .setCheckedBgColor(accentColor)
+                    .setCheckedStrokeColor(accentColor)
+                    .setDefaultStrokeColor(textColor)
+                    .create()
+                setTextColor(
+                    Selector.colorBuild()
+                        .setDefaultColor(textColor)
+                        .setCheckedColor(checkedTextColor)
+                        .create()
+                )
+            }
+            else -> {
+                typeface = context.uiTypeface()
+                val accentColor = context.accentColor
+                val defaultTextColor = context.primaryTextColor
+                val checkedTextColor = if (ColorUtils.isColorLight(accentColor)) {
+                    Color.BLACK
+                } else {
+                    Color.WHITE
+                }
+                background = Selector.shapeBuild()
+                    .setCornerRadius(UiCorner.scaledDp(2f).toInt())
+                    .setStrokeWidth(2.dpToPx())
+                    .setCheckedBgColor(accentColor)
+                    .setCheckedStrokeColor(accentColor)
+                    .setDefaultStrokeColor(defaultTextColor)
+                    .create()
+                setTextColor(
+                    Selector.colorBuild()
+                        .setDefaultColor(defaultTextColor)
+                        .setCheckedColor(checkedTextColor)
+                        .create()
+                )
+            }
+        }
+
+    }
+
+}

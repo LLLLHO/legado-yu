@@ -1,1 +1,34 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgY24uaHV0b29sLmNyeXB0by5kaWdlc3QuRGlnZXN0VXRpbAppbXBvcnQgY24uaHV0b29sLmNyeXB0by5kaWdlc3QuRGlnZXN0ZXIKaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGtvdGxpbi5jb25jdXJyZW50LmdldE9yU2V0CgovKioKICog5bCG5a2X56ym5Liy6L2s5YyW5Li6TUQ1CiAqLwpAU3VwcHJlc3MoInVudXNlZCIpCm9iamVjdCBNRDVVdGlscyB7CgogICAgcHJpdmF0ZSB2YWwgdGhyZWFkTG9jYWwgPSBUaHJlYWRMb2NhbDxEaWdlc3Rlcj4oKQoKICAgIHByaXZhdGUgdmFsIE1ENURpZ2VzdGVyCiAgICAgICAgZ2V0KCkgPSB0aHJlYWRMb2NhbC5nZXRPclNldCB7CiAgICAgICAgICAgIERpZ2VzdFV0aWwuZGlnZXN0ZXIoIk1ENSIpCiAgICAgICAgfQoKICAgIGZ1biBtZDVFbmNvZGUoc3RyOiBTdHJpbmc/KTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gTUQ1RGlnZXN0ZXIuZGlnZXN0SGV4KHN0cikKICAgIH0KCiAgICBmdW4gbWQ1RW5jb2RlKGlucHV0U3RyZWFtOiBJbnB1dFN0cmVhbSk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIE1ENURpZ2VzdGVyLmRpZ2VzdEhleChpbnB1dFN0cmVhbSkKICAgIH0KCiAgICBmdW4gbWQ1RW5jb2RlMTYoc3RyOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhciByZVN0ciA9IG1kNUVuY29kZShzdHIpCiAgICAgICAgcmVTdHIgPSByZVN0ci5zdWJzdHJpbmcoOCwgMjQpCiAgICAgICAgcmV0dXJuIHJlU3RyCiAgICB9Cn0K
+package io.legado.app.utils
+
+import cn.hutool.crypto.digest.DigestUtil
+import cn.hutool.crypto.digest.Digester
+import java.io.InputStream
+import kotlin.concurrent.getOrSet
+
+/**
+ * 将字符串转化为MD5
+ */
+@Suppress("unused")
+object MD5Utils {
+
+    private val threadLocal = ThreadLocal<Digester>()
+
+    private val MD5Digester
+        get() = threadLocal.getOrSet {
+            DigestUtil.digester("MD5")
+        }
+
+    fun md5Encode(str: String?): String {
+        return MD5Digester.digestHex(str)
+    }
+
+    fun md5Encode(inputStream: InputStream): String {
+        return MD5Digester.digestHex(inputStream)
+    }
+
+    fun md5Encode16(str: String): String {
+        var reStr = md5Encode(str)
+        reStr = reStr.substring(8, 24)
+        return reStr
+    }
+}

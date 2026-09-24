@@ -1,1 +1,7 @@
-CnsKICAiJHNjaGVtYSI6ICJodHRwczovL2pzb24uc2NoZW1hc3RvcmUub3JnL3ByZXR0aWVycmMiLAogICJzZW1pIjogZmFsc2UsCiAgInNpbmdsZVF1b3RlIjogdHJ1ZSwKICAiYXJyb3dQYXJlbnMiOiAiYXZvaWQiCn0K
+
+{
+  "$schema": "https://json.schemastore.org/prettierrc",
+  "semi": false,
+  "singleQuote": true,
+  "arrowParens": "avoid"
+}

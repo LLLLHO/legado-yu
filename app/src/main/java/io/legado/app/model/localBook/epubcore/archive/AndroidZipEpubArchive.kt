@@ -1,1 +1,90 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlCgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5yZWFkQnl0ZXNMaW1pdGVkCmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC56aXAuQW5kcm9pZFppcEVudHJ5CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC56aXAuQW5kcm9pZFppcEZpbGUKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKLyoqCiAqIEVQVUIgYXJjaGl2ZSBiYWNrZWQgYnkgdGhlIGJ1bmRsZWQgQW5kcm9pZCBaSVAgcmVhZGVyLgogKgogKiBTb21lIHJlYWwtd29ybGQgRVBVQnMgY29udGFpbiB0aGUgc2FtZSBjZW50cmFsLWRpcmVjdG9yeSBuYW1lIG1vcmUgdGhhbiBvbmNlIChtb3N0IG9mdGVuCiAqIHRoZSBtYW5kYXRvcnkgYG1pbWV0eXBlYCBlbnRyeSkuIGphdmEudXRpbC56aXAuWmlwRmlsZSByZWplY3RzIHRob3NlIGFyY2hpdmVzLCB3aGlsZSB0aGUKICogQW5kcm9pZCByZWFkZXIgYWxyZWFkeSBoYXMgZGV0ZXJtaW5pc3RpYyBsYXN0LWVudHJ5LXdpbnMgc2VtYW50aWNzLiBLZWVwIHRoYXQgdG9sZXJhbmNlIGluCiAqIHRoZSBzaGFyZWQgRGlyZWN0IGFyY2hpdmUgbGF5ZXIgc28gbWV0YWRhdGEsIGNoYXB0ZXIgZGlzY292ZXJ5LCBhbmQgcmVzb3VyY2UgbG9hZGluZyB1c2UgdGhlCiAqIHNhbWUgYmVoYXZpb3IuCiAqLwpjbGFzcyBBbmRyb2lkWmlwRXB1YkFyY2hpdmUoZmlsZTogRmlsZSkgOiBFcHViQXJjaGl2ZSB7CgogICAgcHJpdmF0ZSB2YWwgemlwRmlsZSA9IEFuZHJvaWRaaXBGaWxlKGZpbGUpCiAgICBwcml2YXRlIHZhbCBlbnRyaWVzOiBNYXA8U3RyaW5nLCBFbnRyeVJlZj4KICAgIHByaXZhdGUgdmFsIGNhc2VJbnNlbnNpdGl2ZUVudHJpZXM6IE1hcDxTdHJpbmcsIEVudHJ5UmVmPgoKICAgIGluaXQgewogICAgICAgIHZhbCBleGFjdCA9IExpbmtlZEhhc2hNYXA8U3RyaW5nLCBFbnRyeVJlZj4oKQogICAgICAgIHZhbCBjYXNlSW5zZW5zaXRpdmUgPSBMaW5rZWRIYXNoTWFwPFN0cmluZywgRW50cnlSZWY+KCkKICAgICAgICB2YWwgZW51bWVyYXRpb24gPSB6aXBGaWxlLmVudHJpZXMoKQogICAgICAgICAgICA/OiB0aHJvdyBJT0V4Y2VwdGlvbigiVW5hYmxlIHRvIHJlYWQgRVBVQiBjZW50cmFsIGRpcmVjdG9yeTogJHtmaWxlLm5hbWV9IikKICAgICAgICB3aGlsZSAoZW51bWVyYXRpb24uaGFzTW9yZUVsZW1lbnRzKCkpIHsKICAgICAgICAgICAgdmFsIGVudHJ5ID0gZW51bWVyYXRpb24ubmV4dEVsZW1lbnQoKQogICAgICAgICAgICBpZiAoZW50cnkuaXNEaXJlY3RvcnkpIGNvbnRpbnVlCiAgICAgICAgICAgIHZhbCBub3JtYWxpemVkID0gRXB1YlBhdGgubm9ybWFsaXplKGVudHJ5Lm5hbWUpCiAgICAgICAgICAgIGlmIChub3JtYWxpemVkLmlzQmxhbmsoKSkgY29udGludWUKICAgICAgICAgICAgdmFsIHJlZiA9IEVudHJ5UmVmKGVudHJ5Lm5hbWUsIGVudHJ5LnNpemUpCiAgICAgICAgICAgIC8vIEFzc2lnbm1lbnQgaW50ZW50aW9uYWxseSBtYWtlcyB0aGUgbGF0ZXIgY2VudHJhbC1kaXJlY3RvcnkgZW50cnkgYXV0aG9yaXRhdGl2ZS4KICAgICAgICAgICAgZXhhY3Rbbm9ybWFsaXplZF0gPSByZWYKICAgICAgICAgICAgY2FzZUluc2Vuc2l0aXZlLnB1dElmQWJzZW50KG5vcm1hbGl6ZWQubG93ZXJjYXNlKExvY2FsZS5ST09UKSwgcmVmKQogICAgICAgIH0KICAgICAgICBlbnRyaWVzID0gZXhhY3QKICAgICAgICBjYXNlSW5zZW5zaXRpdmVFbnRyaWVzID0gY2FzZUluc2Vuc2l0aXZlCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGV4aXN0cyhwYXRoOiBTdHJpbmcpOiBCb29sZWFuID0gZW50cnlSZWYocGF0aCkgIT0gbnVsbAoKICAgIG92ZXJyaWRlIGZ1biBsaXN0KCk6IExpc3Q8U3RyaW5nPiA9IGVudHJpZXMua2V5cy50b0xpc3QoKQoKICAgIG92ZXJyaWRlIGZ1biBjYW5vbmljYWxQYXRoKHBhdGg6IFN0cmluZyk6IFN0cmluZz8gewogICAgICAgIHJldHVybiBlbnRyeVJlZihwYXRoKT8ubmFtZT8ubGV0KEVwdWJQYXRoOjpub3JtYWxpemUpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHJlYWRCeXRlcyhwYXRoOiBTdHJpbmcsIG1heEJ5dGVzOiBMb25nKTogQnl0ZUFycmF5IHsKICAgICAgICB2YWwgcmVmID0gZW50cnlSZWYocGF0aCkgPzogZXJyb3IoIkVQVUIgZW50cnkgbm90IGZvdW5kOiAkcGF0aCIpCiAgICAgICAgaWYgKHJlZi5zaXplID4gbWF4Qnl0ZXMpIHsKICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIkVQVUIgZW50cnkgaXMgdG9vIGxhcmdlOiAkcGF0aCAoJHtyZWYuc2l6ZX0gYnl0ZXMpIikKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG9wZW5FbnRyeShyZWYsIHBhdGgpLnVzZSB7IGl0LnJlYWRCeXRlc0xpbWl0ZWQobWF4Qnl0ZXMpIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZW50cnlTaXplKHBhdGg6IFN0cmluZyk6IExvbmc/IHsKICAgICAgICByZXR1cm4gZW50cnlSZWYocGF0aCk/LnNpemU/LnRha2VJZiB7IGl0ID49IDBMIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb3BlblN0cmVhbShwYXRoOiBTdHJpbmcpOiBJbnB1dFN0cmVhbSB7CiAgICAgICAgdmFsIHJlZiA9IGVudHJ5UmVmKHBhdGgpID86IGVycm9yKCJFUFVCIGVudHJ5IG5vdCBmb3VuZDogJHBhdGgiKQogICAgICAgIHJldHVybiBvcGVuRW50cnkocmVmLCBwYXRoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIG9wZW5FbnRyeShyZWY6IEVudHJ5UmVmLCByZXF1ZXN0ZWRQYXRoOiBTdHJpbmcpOiBJbnB1dFN0cmVhbSB7CiAgICAgICAgdmFsIGVudHJ5OiBBbmRyb2lkWmlwRW50cnkgPSB6aXBGaWxlLmdldEVudHJ5KHJlZi5uYW1lKQogICAgICAgICAgICA/OiBlcnJvcigiRVBVQiBlbnRyeSBub3QgZm91bmQ6ICRyZXF1ZXN0ZWRQYXRoIikKICAgICAgICByZXR1cm4gemlwRmlsZS5nZXRJbnB1dFN0cmVhbShlbnRyeSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBlbnRyeVJlZihwYXRoOiBTdHJpbmcpOiBFbnRyeVJlZj8gewogICAgICAgIHZhbCBub3JtYWxpemVkID0gRXB1YlBhdGgubm9ybWFsaXplKHBhdGgpCiAgICAgICAgcmV0dXJuIGVudHJpZXNbbm9ybWFsaXplZF0KICAgICAgICAgICAgPzogY2FzZUluc2Vuc2l0aXZlRW50cmllc1tub3JtYWxpemVkLmxvd2VyY2FzZShMb2NhbGUuUk9PVCldCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGNsb3NlKCkgewogICAgICAgIHppcEZpbGUuY2xvc2UoKQogICAgfQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBFbnRyeVJlZigKICAgICAgICB2YWwgbmFtZTogU3RyaW5nLAogICAgICAgIHZhbCBzaXplOiBMb25nCiAgICApCn0K
+package io.legado.app.model.localBook.epubcore.archive
+
+import io.legado.app.utils.readBytesLimited
+import me.ag2s.epublib.util.zip.AndroidZipEntry
+import me.ag2s.epublib.util.zip.AndroidZipFile
+import java.io.File
+import java.io.IOException
+import java.io.InputStream
+import java.util.Locale
+
+/**
+ * EPUB archive backed by the bundled Android ZIP reader.
+ *
+ * Some real-world EPUBs contain the same central-directory name more than once (most often
+ * the mandatory `mimetype` entry). java.util.zip.ZipFile rejects those archives, while the
+ * Android reader already has deterministic last-entry-wins semantics. Keep that tolerance in
+ * the shared Direct archive layer so metadata, chapter discovery, and resource loading use the
+ * same behavior.
+ */
+class AndroidZipEpubArchive(file: File) : EpubArchive {
+
+    private val zipFile = AndroidZipFile(file)
+    private val entries: Map<String, EntryRef>
+    private val caseInsensitiveEntries: Map<String, EntryRef>
+
+    init {
+        val exact = LinkedHashMap<String, EntryRef>()
+        val caseInsensitive = LinkedHashMap<String, EntryRef>()
+        val enumeration = zipFile.entries()
+            ?: throw IOException("Unable to read EPUB central directory: ${file.name}")
+        while (enumeration.hasMoreElements()) {
+            val entry = enumeration.nextElement()
+            if (entry.isDirectory) continue
+            val normalized = EpubPath.normalize(entry.name)
+            if (normalized.isBlank()) continue
+            val ref = EntryRef(entry.name, entry.size)
+            // Assignment intentionally makes the later central-directory entry authoritative.
+            exact[normalized] = ref
+            caseInsensitive.putIfAbsent(normalized.lowercase(Locale.ROOT), ref)
+        }
+        entries = exact
+        caseInsensitiveEntries = caseInsensitive
+    }
+
+    override fun exists(path: String): Boolean = entryRef(path) != null
+
+    override fun list(): List<String> = entries.keys.toList()
+
+    override fun canonicalPath(path: String): String? {
+        return entryRef(path)?.name?.let(EpubPath::normalize)
+    }
+
+    override fun readBytes(path: String, maxBytes: Long): ByteArray {
+        val ref = entryRef(path) ?: error("EPUB entry not found: $path")
+        if (ref.size > maxBytes) {
+            throw IOException("EPUB entry is too large: $path (${ref.size} bytes)")
+        }
+        return openEntry(ref, path).use { it.readBytesLimited(maxBytes) }
+    }
+
+    override fun entrySize(path: String): Long? {
+        return entryRef(path)?.size?.takeIf { it >= 0L }
+    }
+
+    override fun openStream(path: String): InputStream {
+        val ref = entryRef(path) ?: error("EPUB entry not found: $path")
+        return openEntry(ref, path)
+    }
+
+    private fun openEntry(ref: EntryRef, requestedPath: String): InputStream {
+        val entry: AndroidZipEntry = zipFile.getEntry(ref.name)
+            ?: error("EPUB entry not found: $requestedPath")
+        return zipFile.getInputStream(entry)
+    }
+
+    private fun entryRef(path: String): EntryRef? {
+        val normalized = EpubPath.normalize(path)
+        return entries[normalized]
+            ?: caseInsensitiveEntries[normalized.lowercase(Locale.ROOT)]
+    }
+
+    override fun close() {
+        zipFile.close()
+    }
+
+    private data class EntryRef(
+        val name: String,
+        val size: Long
+    )
+}

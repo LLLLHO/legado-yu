@@ -1,1 +1,11 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNoYXBlIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCIKICAgIGFuZHJvaWQ6c2hhcGU9InJlY3RhbmdsZSI+CgogICAgPGNvcm5lcnMgYW5kcm9pZDpyYWRpdXM9IkBkaW1lbi9tYW5nYV9jb250cm9sX2Jhcl9yYWRpdXMiIC8+CiAgICA8c29saWQgYW5kcm9pZDpjb2xvcj0iQGNvbG9yL2JhY2tncm91bmRfbWVudSIgLz4KICAgIDxzdHJva2UKICAgICAgICBhbmRyb2lkOndpZHRoPSJAZGltZW4vbWFuZ2FfY29udHJvbF9iYXJfc3Ryb2tlX3dpZHRoIgogICAgICAgIGFuZHJvaWQ6Y29sb3I9IkBjb2xvci9kaXZpZGVyIiAvPgoKPC9zaGFwZT4K
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <corners android:radius="@dimen/manga_control_bar_radius" />
+    <solid android:color="@color/background_menu" />
+    <stroke
+        android:width="@dimen/manga_control_bar_stroke_width"
+        android:color="@color/divider" />
+
+</shape>

@@ -1,1 +1,59 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbGFibGUKaW1wb3J0IGFuZHJvaWR4LnJvb20uQ29sdW1uSW5mbwppbXBvcnQgYW5kcm9pZHgucm9vbS5FbnRpdHkKaW1wb3J0IGFuZHJvaWR4LnJvb20uRm9yZWlnbktleQppbXBvcnQgYW5kcm9pZHgucm9vbS5JbmRleAppbXBvcnQgYW5kcm9pZHgucm9vbS5QcmltYXJ5S2V5CmltcG9ydCBrb3RsaW54LnBhcmNlbGl6ZS5QYXJjZWxpemUKCkBQYXJjZWxpemUKQEVudGl0eSgKICAgIHRhYmxlTmFtZSA9ICJib29rX2NoYXJhY3Rlcl9yZWxhdGlvbnMiLAogICAgZm9yZWlnbktleXMgPSBbCiAgICAgICAgRm9yZWlnbktleSgKICAgICAgICAgICAgZW50aXR5ID0gQm9va0NoYXJhY3Rlcjo6Y2xhc3MsCiAgICAgICAgICAgIHBhcmVudENvbHVtbnMgPSBbImlkIl0sCiAgICAgICAgICAgIGNoaWxkQ29sdW1ucyA9IFsiZnJvbUNoYXJhY3RlcklkIl0sCiAgICAgICAgICAgIG9uRGVsZXRlID0gRm9yZWlnbktleS5DQVNDQURFCiAgICAgICAgKSwKICAgICAgICBGb3JlaWduS2V5KAogICAgICAgICAgICBlbnRpdHkgPSBCb29rQ2hhcmFjdGVyOjpjbGFzcywKICAgICAgICAgICAgcGFyZW50Q29sdW1ucyA9IFsiaWQiXSwKICAgICAgICAgICAgY2hpbGRDb2x1bW5zID0gWyJ0b0NoYXJhY3RlcklkIl0sCiAgICAgICAgICAgIG9uRGVsZXRlID0gRm9yZWlnbktleS5DQVNDQURFCiAgICAgICAgKQogICAgXSwKICAgIGluZGljZXMgPSBbCiAgICAgICAgSW5kZXgodmFsdWUgPSBbImJvb2tVcmwiXSksCiAgICAgICAgSW5kZXgodmFsdWUgPSBbImZyb21DaGFyYWN0ZXJJZCJdKSwKICAgICAgICBJbmRleCh2YWx1ZSA9IFsidG9DaGFyYWN0ZXJJZCJdKSwKICAgICAgICBJbmRleCh2YWx1ZSA9IFsiYm9va1VybCIsICJmcm9tQ2hhcmFjdGVySWQiLCAidG9DaGFyYWN0ZXJJZCIsICJyZWxhdGlvbk5hbWUiXSwgdW5pcXVlID0gdHJ1ZSkKICAgIF0KKQpkYXRhIGNsYXNzIEJvb2tDaGFyYWN0ZXJSZWxhdGlvbigKICAgIEBQcmltYXJ5S2V5KGF1dG9HZW5lcmF0ZSA9IHRydWUpCiAgICB2YXIgaWQ6IExvbmcgPSAwTCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFyIGJvb2tVcmw6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFyIGZyb21DaGFyYWN0ZXJJZDogTG9uZyA9IDBMLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFyIHRvQ2hhcmFjdGVySWQ6IExvbmcgPSAwTCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFyIHJlbGF0aW9uTmFtZTogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhciByZWxhdGlvblR5cGU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YXIgZGVzY3JpcHRpb246IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjUwIikKICAgIHZhciBzdHJlbmd0aDogSW50ID0gNTAsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgc29ydE9yZGVyOiBJbnQgPSAwLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFyIHVwZGF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCikgOiBQYXJjZWxhYmxlIHsKCiAgICBmdW4gZGlzcGxheU5hbWUoKTogU3RyaW5nID0gcmVsYXRpb25OYW1lLmlmQmxhbmsgeyByZWxhdGlvblR5cGUuaWZCbGFuayB7ICLlhbPns7siIH0gfQp9Cg==
+package io.legado.app.data.entities
+
+import android.os.Parcelable
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.ForeignKey
+import androidx.room.Index
+import androidx.room.PrimaryKey
+import kotlinx.parcelize.Parcelize
+
+@Parcelize
+@Entity(
+    tableName = "book_character_relations",
+    foreignKeys = [
+        ForeignKey(
+            entity = BookCharacter::class,
+            parentColumns = ["id"],
+            childColumns = ["fromCharacterId"],
+            onDelete = ForeignKey.CASCADE
+        ),
+        ForeignKey(
+            entity = BookCharacter::class,
+            parentColumns = ["id"],
+            childColumns = ["toCharacterId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [
+        Index(value = ["bookUrl"]),
+        Index(value = ["fromCharacterId"]),
+        Index(value = ["toCharacterId"]),
+        Index(value = ["bookUrl", "fromCharacterId", "toCharacterId", "relationName"], unique = true)
+    ]
+)
+data class BookCharacterRelation(
+    @PrimaryKey(autoGenerate = true)
+    var id: Long = 0L,
+    @ColumnInfo(defaultValue = "")
+    var bookUrl: String = "",
+    @ColumnInfo(defaultValue = "0")
+    var fromCharacterId: Long = 0L,
+    @ColumnInfo(defaultValue = "0")
+    var toCharacterId: Long = 0L,
+    @ColumnInfo(defaultValue = "")
+    var relationName: String = "",
+    @ColumnInfo(defaultValue = "")
+    var relationType: String = "",
+    @ColumnInfo(defaultValue = "")
+    var description: String = "",
+    @ColumnInfo(defaultValue = "50")
+    var strength: Int = 50,
+    @ColumnInfo(defaultValue = "0")
+    var sortOrder: Int = 0,
+    @ColumnInfo(defaultValue = "0")
+    var updatedAt: Long = System.currentTimeMillis()
+) : Parcelable {
+
+    fun displayName(): String = relationName.ifBlank { relationType.ifBlank { "关系" } }
+}

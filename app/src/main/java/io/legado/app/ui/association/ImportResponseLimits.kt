@@ -1,1 +1,50 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuZGVjb21wcmVzc2VkCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnJlYWRCeXRlc0xpbWl0ZWQKaW1wb3J0IG9raHR0cDMuUmVzcG9uc2VCb2R5CmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheUlucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLkJ1ZmZlcmVkSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEudXRpbC56aXAuR1pJUElucHV0U3RyZWFtCgppbnRlcm5hbCBjb25zdCB2YWwgTUFYX0xFR0FDWV9JTVBPUlRfQllURVMgPSA0TCAqIDEwMjRMICogMTAyNEwKCmludGVybmFsIGlubGluZSBmdW4gPFQ+IFJlc3BvbnNlQm9keS51c2VMaW1pdGVkSW1wb3J0U3RyZWFtKAogICAgbWF4Qnl0ZXM6IExvbmcgPSBNQVhfTEVHQUNZX0lNUE9SVF9CWVRFUywKICAgIGJsb2NrOiAoSW5wdXRTdHJlYW0pIC0+IFQKKTogVCB7CiAgICB2YWwgYnl0ZXMgPSBkZWNvbXByZXNzZWQoKS5ieXRlU3RyZWFtKCkudXNlIHsgaXQucmVhZEJ5dGVzTGltaXRlZChtYXhCeXRlcykgfQogICAgcmV0dXJuIEJ5dGVBcnJheUlucHV0U3RyZWFtKGJ5dGVzKS51c2UoYmxvY2spCn0KCmludGVybmFsIGZ1biBSZXNwb25zZUJvZHkucmVhZExpbWl0ZWRJbXBvcnRUZXh0KAogICAgbWF4Qnl0ZXM6IExvbmcgPSBNQVhfTEVHQUNZX0lNUE9SVF9CWVRFUwopOiBTdHJpbmcgewogICAgcmV0dXJuIHVzZUxpbWl0ZWRJbXBvcnRTdHJlYW0obWF4Qnl0ZXMpIHsgaW5wdXQgLT4KICAgICAgICBpbnB1dC5yZWFkZXIoQ2hhcnNldHMuVVRGXzgpLnJlYWRUZXh0KCkKICAgIH0KfQoKLyoqCiAqIFJlYWRzIHRoZSBhdXRvLXRhc2sgcmVzcG9uc2Ugd2hlbiBhIHNlcnZlciBtYXkgcmV0dXJuIGd6aXAgYnl0ZXMgZXZlbiBhZnRlcgogKiB0aGUgcmVzcG9uc2UgaGVhZGVycyBoYXZlIGJlZW4gbm9ybWFsaXplZCBieSBhbiBIVFRQIGltcGxlbWVudGF0aW9uLgogKi8KaW50ZXJuYWwgZnVuIFJlc3BvbnNlQm9keS5yZWFkTGltaXRlZEltcG9ydFRleHRXaXRoR3ppcCgKICAgIG1heEJ5dGVzOiBMb25nID0gTUFYX0xFR0FDWV9JTVBPUlRfQllURVMKKTogU3RyaW5nIHsKICAgIHZhbCBieXRlcyA9IGRlY29tcHJlc3NlZCgpLmJ5dGVTdHJlYW0oKS51c2UgeyByYXcgLT4KICAgICAgICB2YWwgYnVmZmVyZWQgPSBCdWZmZXJlZElucHV0U3RyZWFtKHJhdykKICAgICAgICBidWZmZXJlZC5tYXJrKDIpCiAgICAgICAgdmFsIGZpcnN0ID0gYnVmZmVyZWQucmVhZCgpCiAgICAgICAgdmFsIHNlY29uZCA9IGJ1ZmZlcmVkLnJlYWQoKQogICAgICAgIGJ1ZmZlcmVkLnJlc2V0KCkKICAgICAgICB2YWwgcGF5bG9hZCA9IGlmIChmaXJzdCA9PSAweDFmICYmIHNlY29uZCA9PSAweDhiKSB7CiAgICAgICAgICAgIEdaSVBJbnB1dFN0cmVhbShidWZmZXJlZCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBidWZmZXJlZAogICAgICAgIH0KICAgICAgICBwYXlsb2FkLnVzZSB7IGl0LnJlYWRCeXRlc0xpbWl0ZWQobWF4Qnl0ZXMpIH0KICAgIH0KICAgIHJldHVybiBieXRlcy50b1N0cmluZyhDaGFyc2V0cy5VVEZfOCkKfQo=
+package io.legado.app.ui.association
+
+import io.legado.app.help.http.decompressed
+import io.legado.app.utils.readBytesLimited
+import okhttp3.ResponseBody
+import java.io.ByteArrayInputStream
+import java.io.BufferedInputStream
+import java.io.InputStream
+import java.util.zip.GZIPInputStream
+
+internal const val MAX_LEGACY_IMPORT_BYTES = 4L * 1024L * 1024L
+
+internal inline fun <T> ResponseBody.useLimitedImportStream(
+    maxBytes: Long = MAX_LEGACY_IMPORT_BYTES,
+    block: (InputStream) -> T
+): T {
+    val bytes = decompressed().byteStream().use { it.readBytesLimited(maxBytes) }
+    return ByteArrayInputStream(bytes).use(block)
+}
+
+internal fun ResponseBody.readLimitedImportText(
+    maxBytes: Long = MAX_LEGACY_IMPORT_BYTES
+): String {
+    return useLimitedImportStream(maxBytes) { input ->
+        input.reader(Charsets.UTF_8).readText()
+    }
+}
+
+/**
+ * Reads the auto-task response when a server may return gzip bytes even after
+ * the response headers have been normalized by an HTTP implementation.
+ */
+internal fun ResponseBody.readLimitedImportTextWithGzip(
+    maxBytes: Long = MAX_LEGACY_IMPORT_BYTES
+): String {
+    val bytes = decompressed().byteStream().use { raw ->
+        val buffered = BufferedInputStream(raw)
+        buffered.mark(2)
+        val first = buffered.read()
+        val second = buffered.read()
+        buffered.reset()
+        val payload = if (first == 0x1f && second == 0x8b) {
+            GZIPInputStream(buffered)
+        } else {
+            buffered
+        }
+        payload.use { it.readBytesLimited(maxBytes) }
+    }
+    return bytes.toString(Charsets.UTF_8)
+}

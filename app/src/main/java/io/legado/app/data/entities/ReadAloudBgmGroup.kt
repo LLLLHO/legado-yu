@@ -1,1 +1,30 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKCkBFbnRpdHkoCiAgICB0YWJsZU5hbWUgPSAicmVhZF9hbG91ZF9iZ21fZ3JvdXBzIiwKICAgIGluZGljZXMgPSBbCiAgICAgICAgSW5kZXgodmFsdWUgPSBbInNvcnRPcmRlciIsICJpZCJdKSwKICAgICAgICBJbmRleCh2YWx1ZSA9IFsiYXNzZXRUeXBlIiwgInNvcnRPcmRlciIsICJpZCJdKQogICAgXQopCmRhdGEgY2xhc3MgUmVhZEFsb3VkQmdtR3JvdXAoCiAgICBAUHJpbWFyeUtleShhdXRvR2VuZXJhdGUgPSB0cnVlKQogICAgdmFsIGlkOiBMb25nID0gMEwsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBuYW1lOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICInYmdtJyIpCiAgICB2YWwgYXNzZXRUeXBlOiBTdHJpbmcgPSBSZWFkQWxvdWRCZ21UcmFjay5UWVBFX0JHTSwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhbCBzb3J0T3JkZXI6IEludCA9IDAsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgY3JlYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCksCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgdXBkYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKKSB7CiAgICBmdW4gZGlzcGxheU5hbWUoKTogU3RyaW5nID0gbmFtZS5pZkJsYW5rIHsgIum7mOiupOWIhue7hCIgfQp9Cg==
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(
+    tableName = "read_aloud_bgm_groups",
+    indices = [
+        Index(value = ["sortOrder", "id"]),
+        Index(value = ["assetType", "sortOrder", "id"])
+    ]
+)
+data class ReadAloudBgmGroup(
+    @PrimaryKey(autoGenerate = true)
+    val id: Long = 0L,
+    @ColumnInfo(defaultValue = "")
+    val name: String = "",
+    @ColumnInfo(defaultValue = "'bgm'")
+    val assetType: String = ReadAloudBgmTrack.TYPE_BGM,
+    @ColumnInfo(defaultValue = "0")
+    val sortOrder: Int = 0,
+    @ColumnInfo(defaultValue = "0")
+    val createdAt: Long = System.currentTimeMillis(),
+    @ColumnInfo(defaultValue = "0")
+    val updatedAt: Long = System.currentTimeMillis()
+) {
+    fun displayName(): String = name.ifBlank { "默认分组" }
+}

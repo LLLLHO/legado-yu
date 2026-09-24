@@ -1,1 +1,10 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suY2hhcmFjdGVyCgppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWR4LnZpZXdiaW5kaW5nLlZpZXdCaW5kaW5nCgppbnRlcm5hbCBjbGFzcyBTaW1wbGVWaWV3QmluZGluZygKICAgIHByaXZhdGUgdmFsIHJvb3RWaWV3OiBWaWV3CikgOiBWaWV3QmluZGluZyB7CiAgICBvdmVycmlkZSBmdW4gZ2V0Um9vdCgpOiBWaWV3ID0gcm9vdFZpZXcKfQo=
+package io.legado.app.ui.book.character
+
+import android.view.View
+import androidx.viewbinding.ViewBinding
+
+internal class SimpleViewBinding(
+    private val rootView: View
+) : ViewBinding {
+    override fun getRoot(): View = rootView
+}

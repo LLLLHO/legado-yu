@@ -1,1 +1,157 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuYnJvd3NlcnN1cHBvcnQ7CgppbXBvcnQgamF2YS51dGlsLkV2ZW50T2JqZWN0OwoKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5kb21haW4uRXB1YkJvb2s7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIuZG9tYWluLlJlc291cmNlOwppbXBvcnQgbWUuYWcycy5lcHVibGliLnV0aWwuU3RyaW5nVXRpbDsKCi8qKgogKiBVc2VkIHRvIHRlbGwgTmF2aWdhdGlvbkV2ZW50TGlzdGVuZXIganVzdCB3aGF0IGtpbmQgb2YgbmF2aWdhdGlvbiBhY3Rpb24KICogdGhlIHVzZXIganVzdCBkaWQuCiAqCiAqIEBhdXRob3IgcGF1bAogKi8KQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCnB1YmxpYyBjbGFzcyBOYXZpZ2F0aW9uRXZlbnQgZXh0ZW5kcyBFdmVudE9iamVjdCB7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBzZXJpYWxWZXJzaW9uVUlEID0gLTYzNDY3NTAxNDQzMDg5NTI3NjJMOwoKICAgIHByaXZhdGUgUmVzb3VyY2Ugb2xkUmVzb3VyY2U7CiAgICBwcml2YXRlIGludCBvbGRTcGluZVBvczsKICAgIHByaXZhdGUgTmF2aWdhdG9yIG5hdmlnYXRvcjsKICAgIHByaXZhdGUgRXB1YkJvb2sgb2xkQm9vazsKICAgIHByaXZhdGUgaW50IG9sZFNlY3Rpb25Qb3M7CiAgICBwcml2YXRlIFN0cmluZyBvbGRGcmFnbWVudElkOwoKICAgIHB1YmxpYyBOYXZpZ2F0aW9uRXZlbnQoT2JqZWN0IHNvdXJjZSkgewogICAgICAgIHN1cGVyKHNvdXJjZSk7CiAgICB9CgogICAgcHVibGljIE5hdmlnYXRpb25FdmVudChPYmplY3Qgc291cmNlLCBOYXZpZ2F0b3IgbmF2aWdhdG9yKSB7CiAgICAgICAgc3VwZXIoc291cmNlKTsKICAgICAgICB0aGlzLm5hdmlnYXRvciA9IG5hdmlnYXRvcjsKICAgICAgICB0aGlzLm9sZEJvb2sgPSBuYXZpZ2F0b3IuZ2V0Qm9vaygpOwogICAgICAgIHRoaXMub2xkRnJhZ21lbnRJZCA9IG5hdmlnYXRvci5nZXRDdXJyZW50RnJhZ21lbnRJZCgpOwogICAgICAgIHRoaXMub2xkU2VjdGlvblBvcyA9IG5hdmlnYXRvci5nZXRDdXJyZW50U2VjdGlvblBvcygpOwogICAgICAgIHRoaXMub2xkUmVzb3VyY2UgPSBuYXZpZ2F0b3IuZ2V0Q3VycmVudFJlc291cmNlKCk7CiAgICAgICAgdGhpcy5vbGRTcGluZVBvcyA9IG5hdmlnYXRvci5nZXRDdXJyZW50U3BpbmVQb3MoKTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBwcmV2aW91cyBwb3NpdGlvbiB3aXRoaW4gdGhlIHNlY3Rpb24uCiAgICAgKgogICAgICogQHJldHVybiBUaGUgcHJldmlvdXMgcG9zaXRpb24gd2l0aGluIHRoZSBzZWN0aW9uLgogICAgICovCiAgICBwdWJsaWMgaW50IGdldE9sZFNlY3Rpb25Qb3MoKSB7CiAgICAgICAgcmV0dXJuIG9sZFNlY3Rpb25Qb3M7CiAgICB9CgogICAgcHVibGljIE5hdmlnYXRvciBnZXROYXZpZ2F0b3IoKSB7CiAgICAgICAgcmV0dXJuIG5hdmlnYXRvcjsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldE9sZEZyYWdtZW50SWQoKSB7CiAgICAgICAgcmV0dXJuIG9sZEZyYWdtZW50SWQ7CiAgICB9CgogICAgLy8gcGFja2FnZQogICAgdm9pZCBzZXRPbGRGcmFnbWVudElkKFN0cmluZyBvbGRGcmFnbWVudElkKSB7CiAgICAgICAgdGhpcy5vbGRGcmFnbWVudElkID0gb2xkRnJhZ21lbnRJZDsKICAgIH0KCiAgICBwdWJsaWMgRXB1YkJvb2sgZ2V0T2xkQm9vaygpIHsKICAgICAgICByZXR1cm4gb2xkQm9vazsKICAgIH0KCiAgICAvLyBwYWNrYWdlCiAgICB2b2lkIHNldE9sZFBhZ2VQb3MoaW50IG9sZFBhZ2VQb3MpIHsKICAgICAgICB0aGlzLm9sZFNlY3Rpb25Qb3MgPSBvbGRQYWdlUG9zOwogICAgfQoKICAgIHB1YmxpYyBpbnQgZ2V0Q3VycmVudFNlY3Rpb25Qb3MoKSB7CiAgICAgICAgcmV0dXJuIG5hdmlnYXRvci5nZXRDdXJyZW50U2VjdGlvblBvcygpOwogICAgfQoKICAgIHB1YmxpYyBpbnQgZ2V0T2xkU3BpbmVQb3MoKSB7CiAgICAgICAgcmV0dXJuIG9sZFNwaW5lUG9zOwogICAgfQoKICAgIHB1YmxpYyBpbnQgZ2V0Q3VycmVudFNwaW5lUG9zKCkgewogICAgICAgIHJldHVybiBuYXZpZ2F0b3IuZ2V0Q3VycmVudFNwaW5lUG9zKCk7CiAgICB9CgogICAgcHVibGljIFN0cmluZyBnZXRDdXJyZW50RnJhZ21lbnRJZCgpIHsKICAgICAgICByZXR1cm4gbmF2aWdhdG9yLmdldEN1cnJlbnRGcmFnbWVudElkKCk7CiAgICB9CgogICAgcHVibGljIGJvb2xlYW4gaXNCb29rQ2hhbmdlZCgpIHsKICAgICAgICBpZiAob2xkQm9vayA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgIH0KICAgICAgICByZXR1cm4gb2xkQm9vayAhPSBuYXZpZ2F0b3IuZ2V0Qm9vaygpOwogICAgfQoKICAgIHB1YmxpYyBib29sZWFuIGlzU3BpbmVQb3NDaGFuZ2VkKCkgewogICAgICAgIHJldHVybiBnZXRPbGRTcGluZVBvcygpICE9IGdldEN1cnJlbnRTcGluZVBvcygpOwogICAgfQoKICAgIHB1YmxpYyBib29sZWFuIGlzRnJhZ21lbnRDaGFuZ2VkKCkgewogICAgICAgIHJldHVybiBTdHJpbmdVdGlsLmVxdWFscyhnZXRPbGRGcmFnbWVudElkKCksIGdldEN1cnJlbnRGcmFnbWVudElkKCkpOwogICAgfQoKICAgIHB1YmxpYyBSZXNvdXJjZSBnZXRPbGRSZXNvdXJjZSgpIHsKICAgICAgICByZXR1cm4gb2xkUmVzb3VyY2U7CiAgICB9CgogICAgcHVibGljIFJlc291cmNlIGdldEN1cnJlbnRSZXNvdXJjZSgpIHsKICAgICAgICByZXR1cm4gbmF2aWdhdG9yLmdldEN1cnJlbnRSZXNvdXJjZSgpOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldE9sZFJlc291cmNlKFJlc291cmNlIG9sZFJlc291cmNlKSB7CiAgICAgICAgdGhpcy5vbGRSZXNvdXJjZSA9IG9sZFJlc291cmNlOwogICAgfQoKCiAgICBwdWJsaWMgdm9pZCBzZXRPbGRTcGluZVBvcyhpbnQgb2xkU3BpbmVQb3MpIHsKICAgICAgICB0aGlzLm9sZFNwaW5lUG9zID0gb2xkU3BpbmVQb3M7CiAgICB9CgoKICAgIHB1YmxpYyB2b2lkIHNldE5hdmlnYXRvcihOYXZpZ2F0b3IgbmF2aWdhdG9yKSB7CiAgICAgICAgdGhpcy5uYXZpZ2F0b3IgPSBuYXZpZ2F0b3I7CiAgICB9CgoKICAgIHB1YmxpYyB2b2lkIHNldE9sZEJvb2soRXB1YkJvb2sgb2xkQm9vaykgewogICAgICAgIHRoaXMub2xkQm9vayA9IG9sZEJvb2s7CiAgICB9CgogICAgcHVibGljIEVwdWJCb29rIGdldEN1cnJlbnRCb29rKCkgewogICAgICAgIHJldHVybiBnZXROYXZpZ2F0b3IoKS5nZXRCb29rKCk7CiAgICB9CgogICAgcHVibGljIGJvb2xlYW4gaXNSZXNvdXJjZUNoYW5nZWQoKSB7CiAgICAgICAgcmV0dXJuIG9sZFJlc291cmNlICE9IGdldEN1cnJlbnRSZXNvdXJjZSgpOwogICAgfQoKICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJOdWxsYWJsZVByb2JsZW1zIikKICAgIHB1YmxpYyBTdHJpbmcgdG9TdHJpbmcoKSB7CiAgICAgICAgcmV0dXJuIFN0cmluZ1V0aWwudG9TdHJpbmcoCiAgICAgICAgICAgICAgICAib2xkU2VjdGlvblBvcyIsIG9sZFNlY3Rpb25Qb3MsCiAgICAgICAgICAgICAgICAib2xkUmVzb3VyY2UiLCBvbGRSZXNvdXJjZSwKICAgICAgICAgICAgICAgICJvbGRCb29rIiwgb2xkQm9vaywKICAgICAgICAgICAgICAgICJvbGRGcmFnbWVudElkIiwgb2xkRnJhZ21lbnRJZCwKICAgICAgICAgICAgICAgICJvbGRTcGluZVBvcyIsIG9sZFNwaW5lUG9zLAogICAgICAgICAgICAgICAgImN1cnJlbnRQYWdlUG9zIiwgZ2V0Q3VycmVudFNlY3Rpb25Qb3MoKSwKICAgICAgICAgICAgICAgICJjdXJyZW50UmVzb3VyY2UiLCBnZXRDdXJyZW50UmVzb3VyY2UoKSwKICAgICAgICAgICAgICAgICJjdXJyZW50Qm9vayIsIGdldEN1cnJlbnRCb29rKCksCiAgICAgICAgICAgICAgICAiY3VycmVudEZyYWdtZW50SWQiLCBnZXRDdXJyZW50RnJhZ21lbnRJZCgpLAogICAgICAgICAgICAgICAgImN1cnJlbnRTcGluZVBvcyIsIGdldEN1cnJlbnRTcGluZVBvcygpCiAgICAgICAgKTsKICAgIH0KCiAgICBwdWJsaWMgYm9vbGVhbiBpc1NlY3Rpb25Qb3NDaGFuZ2VkKCkgewogICAgICAgIHJldHVybiBvbGRTZWN0aW9uUG9zICE9IGdldEN1cnJlbnRTZWN0aW9uUG9zKCk7CiAgICB9Cn0K
+package me.ag2s.epublib.browsersupport;
+
+import java.util.EventObject;
+
+import me.ag2s.epublib.domain.EpubBook;
+import me.ag2s.epublib.domain.Resource;
+import me.ag2s.epublib.util.StringUtil;
+
+/**
+ * Used to tell NavigationEventListener just what kind of navigation action
+ * the user just did.
+ *
+ * @author paul
+ */
+@SuppressWarnings("unused")
+public class NavigationEvent extends EventObject {
+
+    private static final long serialVersionUID = -6346750144308952762L;
+
+    private Resource oldResource;
+    private int oldSpinePos;
+    private Navigator navigator;
+    private EpubBook oldBook;
+    private int oldSectionPos;
+    private String oldFragmentId;
+
+    public NavigationEvent(Object source) {
+        super(source);
+    }
+
+    public NavigationEvent(Object source, Navigator navigator) {
+        super(source);
+        this.navigator = navigator;
+        this.oldBook = navigator.getBook();
+        this.oldFragmentId = navigator.getCurrentFragmentId();
+        this.oldSectionPos = navigator.getCurrentSectionPos();
+        this.oldResource = navigator.getCurrentResource();
+        this.oldSpinePos = navigator.getCurrentSpinePos();
+    }
+
+    /**
+     * The previous position within the section.
+     *
+     * @return The previous position within the section.
+     */
+    public int getOldSectionPos() {
+        return oldSectionPos;
+    }
+
+    public Navigator getNavigator() {
+        return navigator;
+    }
+
+    public String getOldFragmentId() {
+        return oldFragmentId;
+    }
+
+    // package
+    void setOldFragmentId(String oldFragmentId) {
+        this.oldFragmentId = oldFragmentId;
+    }
+
+    public EpubBook getOldBook() {
+        return oldBook;
+    }
+
+    // package
+    void setOldPagePos(int oldPagePos) {
+        this.oldSectionPos = oldPagePos;
+    }
+
+    public int getCurrentSectionPos() {
+        return navigator.getCurrentSectionPos();
+    }
+
+    public int getOldSpinePos() {
+        return oldSpinePos;
+    }
+
+    public int getCurrentSpinePos() {
+        return navigator.getCurrentSpinePos();
+    }
+
+    public String getCurrentFragmentId() {
+        return navigator.getCurrentFragmentId();
+    }
+
+    public boolean isBookChanged() {
+        if (oldBook == null) {
+            return true;
+        }
+        return oldBook != navigator.getBook();
+    }
+
+    public boolean isSpinePosChanged() {
+        return getOldSpinePos() != getCurrentSpinePos();
+    }
+
+    public boolean isFragmentChanged() {
+        return StringUtil.equals(getOldFragmentId(), getCurrentFragmentId());
+    }
+
+    public Resource getOldResource() {
+        return oldResource;
+    }
+
+    public Resource getCurrentResource() {
+        return navigator.getCurrentResource();
+    }
+
+    public void setOldResource(Resource oldResource) {
+        this.oldResource = oldResource;
+    }
+
+
+    public void setOldSpinePos(int oldSpinePos) {
+        this.oldSpinePos = oldSpinePos;
+    }
+
+
+    public void setNavigator(Navigator navigator) {
+        this.navigator = navigator;
+    }
+
+
+    public void setOldBook(EpubBook oldBook) {
+        this.oldBook = oldBook;
+    }
+
+    public EpubBook getCurrentBook() {
+        return getNavigator().getBook();
+    }
+
+    public boolean isResourceChanged() {
+        return oldResource != getCurrentResource();
+    }
+
+    @SuppressWarnings("NullableProblems")
+    public String toString() {
+        return StringUtil.toString(
+                "oldSectionPos", oldSectionPos,
+                "oldResource", oldResource,
+                "oldBook", oldBook,
+                "oldFragmentId", oldFragmentId,
+                "oldSpinePos", oldSpinePos,
+                "currentPagePos", getCurrentSectionPos(),
+                "currentResource", getCurrentResource(),
+                "currentBook", getCurrentBook(),
+                "currentFragmentId", getCurrentFragmentId(),
+                "currentSpinePos", getCurrentSpinePos()
+        );
+    }
+
+    public boolean isSectionPosChanged() {
+        return oldSectionPos != getCurrentSectionPos();
+    }
+}

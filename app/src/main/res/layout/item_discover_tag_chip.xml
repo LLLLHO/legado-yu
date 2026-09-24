@@ -1,1 +1,22 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPFRleHRWaWV3IHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCIKICAgIHhtbG5zOnRvb2xzPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS90b29scyIKICAgIGFuZHJvaWQ6aWQ9IkAraWQvdGV4dF92aWV3IgogICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IndyYXBfY29udGVudCIKICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0iMzBkcCIKICAgIGFuZHJvaWQ6bGF5b3V0X21hcmdpblN0YXJ0PSIyZHAiCiAgICBhbmRyb2lkOmxheW91dF9tYXJnaW5FbmQ9IjRkcCIKICAgIGFuZHJvaWQ6YmFja2dyb3VuZD0iQGRyYXdhYmxlL2JnX2Rpc2NvdmVyX3RhZ19pdGVtIgogICAgYW5kcm9pZDplbGxpcHNpemU9ImVuZCIKICAgIGFuZHJvaWQ6Z3Jhdml0eT0iY2VudGVyIgogICAgYW5kcm9pZDppbmNsdWRlRm9udFBhZGRpbmc9ImZhbHNlIgogICAgYW5kcm9pZDptYXhXaWR0aD0iMTE2ZHAiCiAgICBhbmRyb2lkOm1heExpbmVzPSIxIgogICAgYW5kcm9pZDptaW5XaWR0aD0iNDRkcCIKICAgIGFuZHJvaWQ6cGFkZGluZ1N0YXJ0PSIxM2RwIgogICAgYW5kcm9pZDpwYWRkaW5nRW5kPSIxM2RwIgogICAgYW5kcm9pZDpzaW5nbGVMaW5lPSJ0cnVlIgogICAgYW5kcm9pZDp0ZXh0Q29sb3I9IkBjb2xvci9zZWxlY3Rvcl9ib29rc2hlbGZfdGFnX3RleHQiCiAgICBhbmRyb2lkOnRleHRTaXplPSIxM3NwIgogICAgYW5kcm9pZDp0ZXh0U3R5bGU9Im5vcm1hbCIKICAgIHRvb2xzOmlnbm9yZT0iVW51c2VkQXR0cmlidXRlIiAvPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/text_view"
+    android:layout_width="wrap_content"
+    android:layout_height="30dp"
+    android:layout_marginStart="2dp"
+    android:layout_marginEnd="4dp"
+    android:background="@drawable/bg_discover_tag_item"
+    android:ellipsize="end"
+    android:gravity="center"
+    android:includeFontPadding="false"
+    android:maxWidth="116dp"
+    android:maxLines="1"
+    android:minWidth="44dp"
+    android:paddingStart="13dp"
+    android:paddingEnd="13dp"
+    android:singleLine="true"
+    android:textColor="@color/selector_bookshelf_tag_text"
+    android:textSize="13sp"
+    android:textStyle="normal"
+    tools:ignore="UnusedAttribute" />

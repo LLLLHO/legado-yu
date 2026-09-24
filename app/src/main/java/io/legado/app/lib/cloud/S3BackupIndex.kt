@@ -1,1 +1,13 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZAoKZGF0YSBjbGFzcyBTM0JhY2t1cEluZGV4KAogICAgdmFsIGl0ZW1zOiBMaXN0PFMzQmFja3VwSW5kZXhJdGVtPiA9IGVtcHR5TGlzdCgpCikKCmRhdGEgY2xhc3MgUzNCYWNrdXBJbmRleEl0ZW0oCiAgICB2YWwgZmlsZU5hbWU6IFN0cmluZyA9ICIiLAogICAgdmFsIHRpbWU6IExvbmcgPSAwLAogICAgdmFsIHNpemU6IExvbmcgPSAwLAogICAgdmFsIGNvbnRhaW5lcklkOiBTdHJpbmcgPSAiIgopCgo=
+package io.legado.app.lib.cloud
+
+data class S3BackupIndex(
+    val items: List<S3BackupIndexItem> = emptyList()
+)
+
+data class S3BackupIndexItem(
+    val fileName: String = "",
+    val time: Long = 0,
+    val size: Long = 0,
+    val containerId: String = ""
+)
+

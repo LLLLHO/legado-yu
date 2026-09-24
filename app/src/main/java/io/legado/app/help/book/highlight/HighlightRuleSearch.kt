@@ -1,1 +1,14 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCm9iamVjdCBIaWdobGlnaHRSdWxlU2VhcmNoIHsKICAgIC8qKiBRdWVyaWVzIGFyZSBsaXRlcmFsIHRleHQsIGluY2x1ZGluZyByZWdleHAgcHVuY3R1YXRpb24gaW4gYSBydWxlJ3Mga2V5d29yZC4gKi8KICAgIGZ1biBmaWx0ZXIocnVsZXM6IExpc3Q8SGlnaGxpZ2h0UnVsZT4sIHF1ZXJ5OiBTdHJpbmcpOiBMaXN0PEhpZ2hsaWdodFJ1bGU+IHsKICAgICAgICB2YWwgdGV4dCA9IHF1ZXJ5LnRyaW0oKQogICAgICAgIGlmICh0ZXh0LmlzRW1wdHkoKSkgcmV0dXJuIHJ1bGVzCiAgICAgICAgcmV0dXJuIHJ1bGVzLmZpbHRlciB7CiAgICAgICAgICAgIGl0LmRpc3BsYXlOYW1lKCkuY29udGFpbnModGV4dCwgaWdub3JlQ2FzZSA9IHRydWUpIHx8CiAgICAgICAgICAgICAgICBpdC5ncm91cE5hbWUuY29udGFpbnModGV4dCwgaWdub3JlQ2FzZSA9IHRydWUpIHx8CiAgICAgICAgICAgICAgICBpdC5rZXl3b3JkLmNvbnRhaW5zKHRleHQsIGlnbm9yZUNhc2UgPSB0cnVlKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.help.book.highlight
+
+object HighlightRuleSearch {
+    /** Queries are literal text, including regexp punctuation in a rule's keyword. */
+    fun filter(rules: List<HighlightRule>, query: String): List<HighlightRule> {
+        val text = query.trim()
+        if (text.isEmpty()) return rules
+        return rules.filter {
+            it.displayName().contains(text, ignoreCase = true) ||
+                it.groupName.contains(text, ignoreCase = true) ||
+                it.keyword.contains(text, ignoreCase = true)
+        }
+    }
+}

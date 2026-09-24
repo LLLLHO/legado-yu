@@ -1,1 +1,6 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbgoKLyoqCiAqIOWGheWuueS4uuepugogKi8KY2xhc3MgQ29udGVudEVtcHR5RXhjZXB0aW9uKG1zZzogU3RyaW5nKSA6IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbihtc2cp
+package io.legado.app.exception
+
+/**
+ * 内容为空
+ */
+class ContentEmptyException(msg: String) : NoStackTraceException(msg)

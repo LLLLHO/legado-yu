@@ -1,1 +1,44 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlJlbmRlclJldHJ5QmFja29mZlRlc3QgewogICAgQFRlc3QgZnVuIGBmcmVxdWVudCBtZXRyaWNzIGNhbm5vdCBpbW1lZGlhdGVseSByZXN0YXJ0IGEgZmFpbGVkIGRvY3VtZW50YCgpIHsKICAgICAgICB2YXIgbm93ID0gMTAwTAogICAgICAgIHZhbCBiYWNrb2ZmID0gRXB1YlJlbmRlclJldHJ5QmFja29mZiB7IG5vdyB9CiAgICAgICAgYXNzZXJ0VHJ1ZShiYWNrb2ZmLmNhbkF0dGVtcHQoImNoYXB0ZXIiKSkKICAgICAgICBiYWNrb2ZmLmZhaWxlZCgiY2hhcHRlciIpCiAgICAgICAgcmVwZWF0KDk5OSkgeyBub3crKzsgYXNzZXJ0RmFsc2UoYmFja29mZi5jYW5BdHRlbXB0KCJjaGFwdGVyIikpIH0KICAgICAgICBub3crKwogICAgICAgIGFzc2VydFRydWUoYmFja29mZi5jYW5BdHRlbXB0KCJjaGFwdGVyIikpCiAgICB9CgogICAgQFRlc3QgZnVuIGByZXBlYXRlZCBmYWlsdXJlcyBiYWNrIG9mZiBidXQgb3RoZXIgZG9jdW1lbnRzIHJlbWFpbiBhdmFpbGFibGVgKCkgewogICAgICAgIHZhciBub3cgPSAwTAogICAgICAgIHZhbCBiYWNrb2ZmID0gRXB1YlJlbmRlclJldHJ5QmFja29mZiB7IG5vdyB9CiAgICAgICAgZm9yIChkZWxheSBpbiBsaXN0T2YoMV8wMDBMLCAyXzAwMEwsIDRfMDAwTCwgOF8wMDBMLCA4XzAwMEwpKSB7CiAgICAgICAgICAgIGJhY2tvZmYuZmFpbGVkKCJjaGFwdGVyIikKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShiYWNrb2ZmLmNhbkF0dGVtcHQoIm5ldy1zb3VyY2UiKSkKICAgICAgICAgICAgbm93ICs9IGRlbGF5IC0gMQogICAgICAgICAgICBhc3NlcnRGYWxzZShiYWNrb2ZmLmNhbkF0dGVtcHQoImNoYXB0ZXIiKSkKICAgICAgICAgICAgbm93KysKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShiYWNrb2ZmLmNhbkF0dGVtcHQoImNoYXB0ZXIiKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBzdWNjZXNzIGFuZCBhIHNlc3Npb24gcmVzZXQgcmVtb3ZlIG9sZCBmYWlsdXJlc2AoKSB7CiAgICAgICAgdmFyIG5vdyA9IDBMCiAgICAgICAgdmFsIGJhY2tvZmYgPSBFcHViUmVuZGVyUmV0cnlCYWNrb2ZmIHsgbm93IH0KICAgICAgICBiYWNrb2ZmLmZhaWxlZCgiY2hhcHRlciIpCiAgICAgICAgYmFja29mZi5mYWlsZWQoImNoYXB0ZXIiKQogICAgICAgIGJhY2tvZmYuc3VjY2VlZGVkKCJjaGFwdGVyIikKICAgICAgICBiYWNrb2ZmLmZhaWxlZCgiY2hhcHRlciIpCiAgICAgICAgbm93ID0gMV8wMDBMCiAgICAgICAgYXNzZXJ0VHJ1ZShiYWNrb2ZmLmNhbkF0dGVtcHQoImNoYXB0ZXIiKSkKICAgICAgICBiYWNrb2ZmLmZhaWxlZCgiY2hhcHRlciIpCiAgICAgICAgYmFja29mZi5jbGVhcigpCiAgICAgICAgYXNzZXJ0VHJ1ZShiYWNrb2ZmLmNhbkF0dGVtcHQoImNoYXB0ZXIiKSkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubRenderRetryBackoffTest {
+    @Test fun `frequent metrics cannot immediately restart a failed document`() {
+        var now = 100L
+        val backoff = EpubRenderRetryBackoff { now }
+        assertTrue(backoff.canAttempt("chapter"))
+        backoff.failed("chapter")
+        repeat(999) { now++; assertFalse(backoff.canAttempt("chapter")) }
+        now++
+        assertTrue(backoff.canAttempt("chapter"))
+    }
+
+    @Test fun `repeated failures back off but other documents remain available`() {
+        var now = 0L
+        val backoff = EpubRenderRetryBackoff { now }
+        for (delay in listOf(1_000L, 2_000L, 4_000L, 8_000L, 8_000L)) {
+            backoff.failed("chapter")
+            assertTrue(backoff.canAttempt("new-source"))
+            now += delay - 1
+            assertFalse(backoff.canAttempt("chapter"))
+            now++
+            assertTrue(backoff.canAttempt("chapter"))
+        }
+    }
+
+    @Test fun `success and a session reset remove old failures`() {
+        var now = 0L
+        val backoff = EpubRenderRetryBackoff { now }
+        backoff.failed("chapter")
+        backoff.failed("chapter")
+        backoff.succeeded("chapter")
+        backoff.failed("chapter")
+        now = 1_000L
+        assertTrue(backoff.canAttempt("chapter"))
+        backoff.failed("chapter")
+        backoff.clear()
+        assertTrue(backoff.canAttempt("chapter"))
+    }
+}

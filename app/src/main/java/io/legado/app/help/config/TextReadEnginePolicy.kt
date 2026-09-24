@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgovKiogRmlsZSBmb3JtYXQgYW5kIHJlbmRlcmVyIHNlbGVjdGlvbiBhcmUgZGVsaWJlcmF0ZWx5IGluZGVwZW5kZW50LiAqLwpvYmplY3QgVGV4dFJlYWRFbmdpbmVQb2xpY3kgewogICAgY29uc3QgdmFsIE5BVElWRSA9ICJuYXRpdmUiCiAgICBjb25zdCB2YWwgRVBVQiA9ICJlcHViIgogICAgY29uc3QgdmFsIERFRkFVTFQgPSBOQVRJVkUKCiAgICBmdW4gbm9ybWFsaXplKHZhbHVlOiBTdHJpbmc/KTogU3RyaW5nID0gaWYgKHZhbHVlID09IEVQVUIpIEVQVUIgZWxzZSBOQVRJVkUKCiAgICBmdW4gdXNlc0RpcmVjdCgKICAgICAgICBpc0VwdWI6IEJvb2xlYW4sCiAgICAgICAgaXNPcmRpbmFyeVRleHQ6IEJvb2xlYW4sCiAgICAgICAgZXB1YlVzZXNDb3JlOiBCb29sZWFuLAogICAgICAgIHRleHRFbmdpbmU6IFN0cmluZz8KICAgICk6IEJvb2xlYW4gPSBpZiAoaXNFcHViKSBlcHViVXNlc0NvcmUgZWxzZSBpc09yZGluYXJ5VGV4dCAmJiBub3JtYWxpemUodGV4dEVuZ2luZSkgPT0gRVBVQgp9Cg==
+package io.legado.app.help.config
+
+/** File format and renderer selection are deliberately independent. */
+object TextReadEnginePolicy {
+    const val NATIVE = "native"
+    const val EPUB = "epub"
+    const val DEFAULT = NATIVE
+
+    fun normalize(value: String?): String = if (value == EPUB) EPUB else NATIVE
+
+    fun usesDirect(
+        isEpub: Boolean,
+        isOrdinaryText: Boolean,
+        epubUsesCore: Boolean,
+        textEngine: String?
+    ): Boolean = if (isEpub) epubUsesCore else isOrdinaryText && normalize(textEngine) == EPUB
+}

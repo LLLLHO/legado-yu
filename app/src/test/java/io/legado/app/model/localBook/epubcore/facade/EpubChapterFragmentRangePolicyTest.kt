@@ -1,1 +1,31 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YkNoYXB0ZXJGcmFnbWVudFJhbmdlUG9saWN5VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgc2FtZSBkb2N1bWVudCB1c2VzIG5leHQgdG9jIGZyYWdtZW50IGFzIHNsaWNlIGVuZGAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAic2VjdGlvbi0yIiwKICAgICAgICAgICAgRXB1YkNoYXB0ZXJGcmFnbWVudFJhbmdlUG9saWN5LmVuZEZyYWdtZW50SWQoCiAgICAgICAgICAgICAgICAiT1BTL2NoYXB0ZXIueGh0bWwjc2VjdGlvbi0xIiwKICAgICAgICAgICAgICAgICJPUFMvY2hhcHRlci54aHRtbCNzZWN0aW9uLTIiLAogICAgICAgICAgICAgICAgInNlY3Rpb24tMiIKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBkaWZmZXJlbnQgZG9jdW1lbnQgbmV2ZXIgY2xpcHMgYXQgYW4gdW5yZWxhdGVkIGlkYCgpIHsKICAgICAgICBhc3NlcnROdWxsKAogICAgICAgICAgICBFcHViQ2hhcHRlckZyYWdtZW50UmFuZ2VQb2xpY3kuZW5kRnJhZ21lbnRJZCgKICAgICAgICAgICAgICAgICJPUFMvY2hhcHRlci0xLnhodG1sIiwKICAgICAgICAgICAgICAgICJPUFMvY2hhcHRlci0yLnhodG1sI3N1bW1hcnkiLAogICAgICAgICAgICAgICAgInN1bW1hcnkiCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.facade
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class EpubChapterFragmentRangePolicyTest {
+
+    @Test
+    fun `same document uses next toc fragment as slice end`() {
+        assertEquals(
+            "section-2",
+            EpubChapterFragmentRangePolicy.endFragmentId(
+                "OPS/chapter.xhtml#section-1",
+                "OPS/chapter.xhtml#section-2",
+                "section-2"
+            )
+        )
+    }
+
+    @Test
+    fun `different document never clips at an unrelated id`() {
+        assertNull(
+            EpubChapterFragmentRangePolicy.endFragmentId(
+                "OPS/chapter-1.xhtml",
+                "OPS/chapter-2.xhtml#summary",
+                "summary"
+            )
+        )
+    }
+}

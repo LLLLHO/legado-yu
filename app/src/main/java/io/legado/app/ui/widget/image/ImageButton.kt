@@ -1,1 +1,20 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5pbWFnZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQud2lkZ2V0LkFwcENvbXBhdEltYWdlVmlldwoKY2xhc3MgSW1hZ2VCdXR0b24gQEp2bU92ZXJsb2FkcyBjb25zdHJ1Y3RvcigKICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICBhdHRyczogQXR0cmlidXRlU2V0PyA9IG51bGwKKSA6IEFwcENvbXBhdEltYWdlVmlldyhjb250ZXh0LCBhdHRycykgewoKCiAgICBvdmVycmlkZSBmdW4gc2V0RW5hYmxlZChlbmFibGVkOiBCb29sZWFuKSB7CiAgICAgICAgaWYgKGlzRW5hYmxlZCAhPSBlbmFibGVkKSB7CiAgICAgICAgICAgIGltYWdlQWxwaGEgPSBpZiAoZW5hYmxlZCkgMHhGRiBlbHNlIDB4M0YKICAgICAgICB9CiAgICAgICAgc3VwZXIuc2V0RW5hYmxlZChlbmFibGVkKQogICAgfQoKfQ==
+package io.legado.app.ui.widget.image
+
+import android.content.Context
+import android.util.AttributeSet
+import androidx.appcompat.widget.AppCompatImageView
+
+class ImageButton @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : AppCompatImageView(context, attrs) {
+
+
+    override fun setEnabled(enabled: Boolean) {
+        if (isEnabled != enabled) {
+            imageAlpha = if (enabled) 0xFF else 0x3F
+        }
+        super.setEnabled(enabled)
+    }
+
+}

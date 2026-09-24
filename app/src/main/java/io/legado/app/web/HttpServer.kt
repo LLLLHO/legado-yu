@@ -1,1 +1,164 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLndlYgoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBmaS5pa2kuZWxvbmVuLk5hbm9IVFRQRAppbXBvcnQgaW8ubGVnYWRvLmFwcC5hcGkuUmV0dXJuRGF0YQppbXBvcnQgaW8ubGVnYWRvLmFwcC5hcGkuY29udHJvbGxlci5Cb29rQ29udHJvbGxlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5hcGkuY29udHJvbGxlci5Cb29rU291cmNlQ29udHJvbGxlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5hcGkuY29udHJvbGxlci5Cb29rU291cmNlV2ViQ29udHJvbGxlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5hcGkuY29udHJvbGxlci5SZXBsYWNlUnVsZUNvbnRyb2xsZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYXBpLmNvbnRyb2xsZXIuUnNzU291cmNlQ29udHJvbGxlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvcm91dGluZS5Db3JvdXRpbmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuc2VydmljZS5XZWJTZXJ2aWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTG9nVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhY2tUcmFjZVN0cgppbXBvcnQgaW8ubGVnYWRvLmFwcC53ZWIudXRpbHMuQXNzZXRzV2ViCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMucnVuQmxvY2tpbmcKaW1wb3J0IG9raW8uUGlwZQppbXBvcnQgb2tpby5idWZmZXIKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5SW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5T3V0cHV0U3RyZWFtCgpjbGFzcyBIdHRwU2VydmVyKHBvcnQ6IEludCkgOiBOYW5vSFRUUEQocG9ydCkgewogICAgcHJpdmF0ZSB2YWwgYXNzZXRzV2ViID0gQXNzZXRzV2ViKCJ3ZWIiKQoKICAgIG92ZXJyaWRlIGZ1biBzZXJ2ZShzZXNzaW9uOiBJSFRUUFNlc3Npb24pOiBSZXNwb25zZSB7CiAgICAgICAgV2ViU2VydmljZS5zZXJ2ZSgpCiAgICAgICAgdmFyIHJldHVybkRhdGE6IFJldHVybkRhdGE/ID0gbnVsbAogICAgICAgIHZhbCBjdCA9IENvbnRlbnRUeXBlKHNlc3Npb24uaGVhZGVyc1siY29udGVudC10eXBlIl0pLnRyeVVURjgoKQogICAgICAgIHNlc3Npb24uaGVhZGVyc1siY29udGVudC10eXBlIl0gPSBjdC5jb250ZW50VHlwZUhlYWRlcgogICAgICAgIHZhciB1cmkgPSBzZXNzaW9uLnVyaQoKICAgICAgICB2YWwgc3RhcnRBdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgTG9nVXRpbHMuZChUQUcpIHsKICAgICAgICAgICAgIiR7c2Vzc2lvbi5tZXRob2QubmFtZX0gLSAkdXJpIC0gJHtzZXNzaW9uLnF1ZXJ5UGFyYW1ldGVyU3RyaW5nfSAtIFN0YXJ0KCRzdGFydEF0KSIKICAgICAgICB9CgogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHdoZW4gKHNlc3Npb24ubWV0aG9kKSB7CiAgICAgICAgICAgICAgICBNZXRob2QuT1BUSU9OUyAtPiB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHJlc3BvbnNlID0gbmV3Rml4ZWRMZW5ndGhSZXNwb25zZSgiIikKICAgICAgICAgICAgICAgICAgICByZXNwb25zZS5hZGRIZWFkZXIoIkFjY2Vzcy1Db250cm9sLUFsbG93LU1ldGhvZHMiLCAiUE9TVCIpCiAgICAgICAgICAgICAgICAgICAgcmVzcG9uc2UuYWRkSGVhZGVyKCJBY2Nlc3MtQ29udHJvbC1BbGxvdy1IZWFkZXJzIiwgImNvbnRlbnQtdHlwZSIpCiAgICAgICAgICAgICAgICAgICAgcmVzcG9uc2UuYWRkSGVhZGVyKCJBY2Nlc3MtQ29udHJvbC1BbGxvdy1PcmlnaW4iLCBzZXNzaW9uLmhlYWRlcnNbIm9yaWdpbiJdKQogICAgICAgICAgICAgICAgICAgIC8vcmVzcG9uc2UuYWRkSGVhZGVyKCJBY2Nlc3MtQ29udHJvbC1NYXgtQWdlIiwgIjM2MDAiKTsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gcmVzcG9uc2UKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBNZXRob2QuUE9TVCAtPiB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGZpbGVzID0gSGFzaE1hcDxTdHJpbmcsIFN0cmluZz4oKQogICAgICAgICAgICAgICAgICAgIHNlc3Npb24ucGFyc2VCb2R5KGZpbGVzKQogICAgICAgICAgICAgICAgICAgIHZhbCBwb3N0RGF0YSA9IGZpbGVzWyJwb3N0RGF0YSJdCgogICAgICAgICAgICAgICAgICAgIHJldHVybkRhdGEgPSBydW5CbG9ja2luZyB7CiAgICAgICAgICAgICAgICAgICAgICAgIHdoZW4gKHVyaSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgIi9zYXZlQm9va1NvdXJjZSIgLT4gQm9va1NvdXJjZUNvbnRyb2xsZXIuc2F2ZVNvdXJjZShwb3N0RGF0YSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICIvc2F2ZUJvb2tTb3VyY2VzIiAtPiBCb29rU291cmNlQ29udHJvbGxlci5zYXZlU291cmNlcyhwb3N0RGF0YSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICIvaW1wb3J0Qm9va1NvdXJjZSIgLT4gQm9va1NvdXJjZVdlYkNvbnRyb2xsZXIuaW1wb3J0Qm9va1NvdXJjZShwb3N0RGF0YSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICIvaW1wb3J0Qm9va1NvdXJjZXMiIC0+IEJvb2tTb3VyY2VXZWJDb250cm9sbGVyLmltcG9ydEJvb2tTb3VyY2VzKHBvc3REYXRhKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgIi9sb2dpbkJvb2tTb3VyY2UiIC0+IEJvb2tTb3VyY2VXZWJDb250cm9sbGVyLnNhdmVMb2dpbkRhdGEocG9zdERhdGEpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiL3NhdmVCb29rU291cmNlTG9naW4iIC0+IEJvb2tTb3VyY2VXZWJDb250cm9sbGVyLnNhdmVMb2dpbkRhdGEocG9zdERhdGEpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiL2RlbGV0ZUJvb2tTb3VyY2VzIiAtPiBCb29rU291cmNlQ29udHJvbGxlci5kZWxldGVTb3VyY2VzKHBvc3REYXRhKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgIi9zYXZlQm9vayIgLT4gQm9va0NvbnRyb2xsZXIuc2F2ZUJvb2socG9zdERhdGEpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiL2RlbGV0ZUJvb2siIC0+IEJvb2tDb250cm9sbGVyLmRlbGV0ZUJvb2socG9zdERhdGEpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiL3NhdmVCb29rUHJvZ3Jlc3MiIC0+IEJvb2tDb250cm9sbGVyLnNhdmVCb29rUHJvZ3Jlc3MocG9zdERhdGEpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiL2FkZExvY2FsQm9vayIgLT4gQm9va0NvbnRyb2xsZXIuYWRkTG9jYWxCb29rKHNlc3Npb24ucGFyYW1ldGVycywgZmlsZXMpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiL3NhdmVSZWFkQ29uZmlnIiAtPiBCb29rQ29udHJvbGxlci5zYXZlV2ViUmVhZENvbmZpZyhwb3N0RGF0YSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICIvc2F2ZVJzc1NvdXJjZSIgLT4gUnNzU291cmNlQ29udHJvbGxlci5zYXZlU291cmNlKHBvc3REYXRhKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgIi9zYXZlUnNzU291cmNlcyIgLT4gUnNzU291cmNlQ29udHJvbGxlci5zYXZlU291cmNlcyhwb3N0RGF0YSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICIvZGVsZXRlUnNzU291cmNlcyIgLT4gUnNzU291cmNlQ29udHJvbGxlci5kZWxldGVTb3VyY2VzKHBvc3REYXRhKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgIi9zYXZlUmVwbGFjZVJ1bGUiIC0+IFJlcGxhY2VSdWxlQ29udHJvbGxlci5zYXZlUnVsZShwb3N0RGF0YSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICIvZGVsZXRlUmVwbGFjZVJ1bGUiIC0+IFJlcGxhY2VSdWxlQ29udHJvbGxlci5kZWxldGUocG9zdERhdGEpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiL3Rlc3RSZXBsYWNlUnVsZSIgLT4gUmVwbGFjZVJ1bGVDb250cm9sbGVyLnRlc3RSdWxlKHBvc3REYXRhKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiBudWxsCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgTWV0aG9kLkdFVCAtPiB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHBhcmFtZXRlcnMgPSBzZXNzaW9uLnBhcmFtZXRlcnMKCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuRGF0YSA9IHdoZW4gKHVyaSkgewogICAgICAgICAgICAgICAgICAgICAgICAiL2dldEJvb2tTb3VyY2UiIC0+IEJvb2tTb3VyY2VDb250cm9sbGVyLmdldFNvdXJjZShwYXJhbWV0ZXJzKQogICAgICAgICAgICAgICAgICAgICAgICAiL2dldEJvb2tTb3VyY2VzIiAtPiBCb29rU291cmNlQ29udHJvbGxlci5zb3VyY2VzCiAgICAgICAgICAgICAgICAgICAgICAgICIvZ2V0Qm9va1NvdXJjZUxvZ2luSW5mbyIgLT4gQm9va1NvdXJjZVdlYkNvbnRyb2xsZXIuZ2V0TG9naW5EYXRhKHBhcmFtZXRlcnMpCiAgICAgICAgICAgICAgICAgICAgICAgICIvZ2V0Qm9va1NvdXJjZUxvZ2luIiAtPiBCb29rU291cmNlV2ViQ29udHJvbGxlci5nZXRMb2dpbkRhdGEocGFyYW1ldGVycykKICAgICAgICAgICAgICAgICAgICAgICAgIi9nZXRCb29rU291cmNlRGlzY292ZXJTb3VyY2VzIiAtPiBCb29rU291cmNlV2ViQ29udHJvbGxlci5nZXREaXNjb3ZlclNvdXJjZXMoKQogICAgICAgICAgICAgICAgICAgICAgICAiL2dldEJvb2tTb3VyY2VEaXNjb3ZlciIgLT4gQm9va1NvdXJjZVdlYkNvbnRyb2xsZXIuZ2V0RGlzY292ZXJTb3VyY2VzKCkKICAgICAgICAgICAgICAgICAgICAgICAgIi9nZXRCb29rU291cmNlRXhwbG9yZUtpbmRzIiAtPiBCb29rU291cmNlV2ViQ29udHJvbGxlci5nZXREaXNjb3ZlcktpbmRzKHBhcmFtZXRlcnMpCiAgICAgICAgICAgICAgICAgICAgICAgICIvZ2V0Qm9va1NvdXJjZUV4cGxvcmVCb29rcyIgLT4gQm9va1NvdXJjZVdlYkNvbnRyb2xsZXIuZ2V0RGlzY292ZXJCb29rcyhwYXJhbWV0ZXJzKQogICAgICAgICAgICAgICAgICAgICAgICAiL2dldEJvb2tTb3VyY2VEaXNjb3ZlckJvb2tzIiAtPiBCb29rU291cmNlV2ViQ29udHJvbGxlci5nZXREaXNjb3ZlckJvb2tzKHBhcmFtZXRlcnMpCiAgICAgICAgICAgICAgICAgICAgICAgICIvZ2V0Qm9va3NoZWxmIiAtPiBCb29rQ29udHJvbGxlci5ib29rc2hlbGYKICAgICAgICAgICAgICAgICAgICAgICAgIi9nZXRDaGFwdGVyTGlzdCIgLT4gQm9va0NvbnRyb2xsZXIuZ2V0Q2hhcHRlckxpc3QocGFyYW1ldGVycykKICAgICAgICAgICAgICAgICAgICAgICAgIi9yZWZyZXNoVG9jIiAtPiBCb29rQ29udHJvbGxlci5yZWZyZXNoVG9jKHBhcmFtZXRlcnMpCiAgICAgICAgICAgICAgICAgICAgICAgICIvZ2V0Qm9va0NvbnRlbnQiIC0+IEJvb2tDb250cm9sbGVyLmdldEJvb2tDb250ZW50KHBhcmFtZXRlcnMpCiAgICAgICAgICAgICAgICAgICAgICAgICIvY292ZXIiIC0+IEJvb2tDb250cm9sbGVyLmdldENvdmVyKHBhcmFtZXRlcnMpCiAgICAgICAgICAgICAgICAgICAgICAgICIvaW1hZ2UiIC0+IEJvb2tDb250cm9sbGVyLmdldEltZyhwYXJhbWV0ZXJzKQogICAgICAgICAgICAgICAgICAgICAgICAiL2dldFJlYWRDb25maWciIC0+IEJvb2tDb250cm9sbGVyLmdldFdlYlJlYWRDb25maWcoKQogICAgICAgICAgICAgICAgICAgICAgICAiL2dldFJzc1NvdXJjZSIgLT4gUnNzU291cmNlQ29udHJvbGxlci5nZXRTb3VyY2UocGFyYW1ldGVycykKICAgICAgICAgICAgICAgICAgICAgICAgIi9nZXRSc3NTb3VyY2VzIiAtPiBSc3NTb3VyY2VDb250cm9sbGVyLnNvdXJjZXMKICAgICAgICAgICAgICAgICAgICAgICAgIi9nZXRSZXBsYWNlUnVsZXMiIC0+IFJlcGxhY2VSdWxlQ29udHJvbGxlci5hbGxSdWxlcwogICAgICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IG51bGwKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgZWxzZSAtPiBVbml0CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmIChyZXR1cm5EYXRhID09IG51bGwpIHsKICAgICAgICAgICAgICAgIGlmICh1cmkuZW5kc1dpdGgoIi8iKSkKICAgICAgICAgICAgICAgICAgICB1cmkgKz0gImluZGV4Lmh0bWwiCiAgICAgICAgICAgICAgICByZXR1cm4gYXNzZXRzV2ViLmdldFJlc3BvbnNlKHVyaSkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgdmFsIHJlc3BvbnNlID0gaWYgKHJldHVybkRhdGEuZGF0YSBpcyBCaXRtYXApIHsKICAgICAgICAgICAgICAgIHZhbCBvdXRwdXRTdHJlYW0gPSBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKQogICAgICAgICAgICAgICAgKHJldHVybkRhdGEuZGF0YSBhcyBCaXRtYXApLmNvbXByZXNzKEJpdG1hcC5Db21wcmVzc0Zvcm1hdC5QTkcsIDEwMCwgb3V0cHV0U3RyZWFtKQogICAgICAgICAgICAgICAgdmFsIGJ5dGVBcnJheSA9IG91dHB1dFN0cmVhbS50b0J5dGVBcnJheSgpCiAgICAgICAgICAgICAgICBvdXRwdXRTdHJlYW0uY2xvc2UoKQogICAgICAgICAgICAgICAgdmFsIGlucHV0U3RyZWFtID0gQnl0ZUFycmF5SW5wdXRTdHJlYW0oYnl0ZUFycmF5KQogICAgICAgICAgICAgICAgbmV3Rml4ZWRMZW5ndGhSZXNwb25zZSgKICAgICAgICAgICAgICAgICAgICBSZXNwb25zZS5TdGF0dXMuT0ssCiAgICAgICAgICAgICAgICAgICAgImltYWdlL3BuZyIsCiAgICAgICAgICAgICAgICAgICAgaW5wdXRTdHJlYW0sCiAgICAgICAgICAgICAgICAgICAgYnl0ZUFycmF5LnNpemUudG9Mb25nKCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHZhbCBkYXRhID0gcmV0dXJuRGF0YS5kYXRhCiAgICAgICAgICAgICAgICBpZiAoZGF0YSBpcyBMaXN0PCo+ICYmIGRhdGEuc2l6ZSA+IDMwMDApIHsKICAgICAgICAgICAgICAgICAgICB2YWwgcGlwZSA9IFBpcGUoMTYgKiAxMDI0KQogICAgICAgICAgICAgICAgICAgIENvcm91dGluZS5hc3luYyB7CiAgICAgICAgICAgICAgICAgICAgICAgIHBpcGUuc2luay5idWZmZXIoKS5vdXRwdXRTdHJlYW0oKS5idWZmZXJlZFdyaXRlcihDaGFyc2V0cy5VVEZfOCkudXNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEdTT04udG9Kc29uKHJldHVybkRhdGEsIGl0KQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIG5ld0NodW5rZWRSZXNwb25zZSgKICAgICAgICAgICAgICAgICAgICAgICAgUmVzcG9uc2UuU3RhdHVzLk9LLAogICAgICAgICAgICAgICAgICAgICAgICAiYXBwbGljYXRpb24vanNvbiIsCiAgICAgICAgICAgICAgICAgICAgICAgIHBpcGUuc291cmNlLmJ1ZmZlcigpLmlucHV0U3RyZWFtKCkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIG5ld0ZpeGVkTGVuZ3RoUmVzcG9uc2UoR1NPTi50b0pzb24ocmV0dXJuRGF0YSkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmVzcG9uc2UuYWRkSGVhZGVyKCJBY2Nlc3MtQ29udHJvbC1BbGxvdy1NZXRob2RzIiwgIkdFVCwgUE9TVCIpCiAgICAgICAgICAgIHJlc3BvbnNlLmFkZEhlYWRlcigiQWNjZXNzLUNvbnRyb2wtQWxsb3ctT3JpZ2luIiwgc2Vzc2lvbi5oZWFkZXJzWyJvcmlnaW4iXSkKICAgICAgICAgICAgTG9nVXRpbHMuZChUQUcpIHsKICAgICAgICAgICAgICAgICIke3Nlc3Npb24ubWV0aG9kLm5hbWV9IC0gJHVyaSAtICR7c2Vzc2lvbi5xdWVyeVBhcmFtZXRlclN0cmluZ30gLSBFbmQoJHN0YXJ0QXQpIgogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiByZXNwb25zZQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBMb2dVdGlscy5kKFRBRykgewogICAgICAgICAgICAgICAgIiR7c2Vzc2lvbi5tZXRob2QubmFtZX0gLSAkdXJpIC0gJHtzZXNzaW9uLnF1ZXJ5UGFyYW1ldGVyU3RyaW5nfSAtIEVycm9yIEVuZCgkc3RhcnRBdClcbiRlXG4ke2Uuc3RhY2tUcmFjZVN0cn0iCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIG5ld0ZpeGVkTGVuZ3RoUmVzcG9uc2UoZS5tZXNzYWdlKQogICAgICAgIH0KCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgVEFHID0gIkh0dHBTZXJ2ZXIiCiAgICB9Cgp9Cg==
+package io.legado.app.web
+
+import android.graphics.Bitmap
+import fi.iki.elonen.NanoHTTPD
+import io.legado.app.api.ReturnData
+import io.legado.app.api.controller.BookController
+import io.legado.app.api.controller.BookSourceController
+import io.legado.app.api.controller.BookSourceWebController
+import io.legado.app.api.controller.ReplaceRuleController
+import io.legado.app.api.controller.RssSourceController
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.service.WebService
+import io.legado.app.utils.GSON
+import io.legado.app.utils.LogUtils
+import io.legado.app.utils.stackTraceStr
+import io.legado.app.web.utils.AssetsWeb
+import kotlinx.coroutines.runBlocking
+import okio.Pipe
+import okio.buffer
+import java.io.ByteArrayInputStream
+import java.io.ByteArrayOutputStream
+
+class HttpServer(port: Int) : NanoHTTPD(port) {
+    private val assetsWeb = AssetsWeb("web")
+
+    override fun serve(session: IHTTPSession): Response {
+        WebService.serve()
+        var returnData: ReturnData? = null
+        val ct = ContentType(session.headers["content-type"]).tryUTF8()
+        session.headers["content-type"] = ct.contentTypeHeader
+        var uri = session.uri
+
+        val startAt = System.currentTimeMillis()
+        LogUtils.d(TAG) {
+            "${session.method.name} - $uri - ${session.queryParameterString} - Start($startAt)"
+        }
+
+        try {
+            when (session.method) {
+                Method.OPTIONS -> {
+                    val response = newFixedLengthResponse("")
+                    response.addHeader("Access-Control-Allow-Methods", "POST")
+                    response.addHeader("Access-Control-Allow-Headers", "content-type")
+                    response.addHeader("Access-Control-Allow-Origin", session.headers["origin"])
+                    //response.addHeader("Access-Control-Max-Age", "3600");
+                    return response
+                }
+
+                Method.POST -> {
+                    val files = HashMap<String, String>()
+                    session.parseBody(files)
+                    val postData = files["postData"]
+
+                    returnData = runBlocking {
+                        when (uri) {
+                            "/saveBookSource" -> BookSourceController.saveSource(postData)
+                            "/saveBookSources" -> BookSourceController.saveSources(postData)
+                            "/importBookSource" -> BookSourceWebController.importBookSource(postData)
+                            "/importBookSources" -> BookSourceWebController.importBookSources(postData)
+                            "/loginBookSource" -> BookSourceWebController.saveLoginData(postData)
+                            "/saveBookSourceLogin" -> BookSourceWebController.saveLoginData(postData)
+                            "/deleteBookSources" -> BookSourceController.deleteSources(postData)
+                            "/saveBook" -> BookController.saveBook(postData)
+                            "/deleteBook" -> BookController.deleteBook(postData)
+                            "/saveBookProgress" -> BookController.saveBookProgress(postData)
+                            "/addLocalBook" -> BookController.addLocalBook(session.parameters, files)
+                            "/saveReadConfig" -> BookController.saveWebReadConfig(postData)
+                            "/saveRssSource" -> RssSourceController.saveSource(postData)
+                            "/saveRssSources" -> RssSourceController.saveSources(postData)
+                            "/deleteRssSources" -> RssSourceController.deleteSources(postData)
+                            "/saveReplaceRule" -> ReplaceRuleController.saveRule(postData)
+                            "/deleteReplaceRule" -> ReplaceRuleController.delete(postData)
+                            "/testReplaceRule" -> ReplaceRuleController.testRule(postData)
+                            else -> null
+                        }
+                    }
+                }
+
+                Method.GET -> {
+                    val parameters = session.parameters
+
+                    returnData = when (uri) {
+                        "/getBookSource" -> BookSourceController.getSource(parameters)
+                        "/getBookSources" -> BookSourceController.sources
+                        "/getBookSourceLoginInfo" -> BookSourceWebController.getLoginData(parameters)
+                        "/getBookSourceLogin" -> BookSourceWebController.getLoginData(parameters)
+                        "/getBookSourceDiscoverSources" -> BookSourceWebController.getDiscoverSources()
+                        "/getBookSourceDiscover" -> BookSourceWebController.getDiscoverSources()
+                        "/getBookSourceExploreKinds" -> BookSourceWebController.getDiscoverKinds(parameters)
+                        "/getBookSourceExploreBooks" -> BookSourceWebController.getDiscoverBooks(parameters)
+                        "/getBookSourceDiscoverBooks" -> BookSourceWebController.getDiscoverBooks(parameters)
+                        "/getBookshelf" -> BookController.bookshelf
+                        "/getChapterList" -> BookController.getChapterList(parameters)
+                        "/refreshToc" -> BookController.refreshToc(parameters)
+                        "/getBookContent" -> BookController.getBookContent(parameters)
+                        "/cover" -> BookController.getCover(parameters)
+                        "/image" -> BookController.getImg(parameters)
+                        "/getReadConfig" -> BookController.getWebReadConfig()
+                        "/getRssSource" -> RssSourceController.getSource(parameters)
+                        "/getRssSources" -> RssSourceController.sources
+                        "/getReplaceRules" -> ReplaceRuleController.allRules
+                        else -> null
+                    }
+                }
+
+                else -> Unit
+            }
+
+            if (returnData == null) {
+                if (uri.endsWith("/"))
+                    uri += "index.html"
+                return assetsWeb.getResponse(uri)
+            }
+
+            val response = if (returnData.data is Bitmap) {
+                val outputStream = ByteArrayOutputStream()
+                (returnData.data as Bitmap).compress(Bitmap.CompressFormat.PNG, 100, outputStream)
+                val byteArray = outputStream.toByteArray()
+                outputStream.close()
+                val inputStream = ByteArrayInputStream(byteArray)
+                newFixedLengthResponse(
+                    Response.Status.OK,
+                    "image/png",
+                    inputStream,
+                    byteArray.size.toLong()
+                )
+            } else {
+                val data = returnData.data
+                if (data is List<*> && data.size > 3000) {
+                    val pipe = Pipe(16 * 1024)
+                    Coroutine.async {
+                        pipe.sink.buffer().outputStream().bufferedWriter(Charsets.UTF_8).use {
+                            GSON.toJson(returnData, it)
+                        }
+                    }
+                    newChunkedResponse(
+                        Response.Status.OK,
+                        "application/json",
+                        pipe.source.buffer().inputStream()
+                    )
+                } else {
+                    newFixedLengthResponse(GSON.toJson(returnData))
+                }
+            }
+            response.addHeader("Access-Control-Allow-Methods", "GET, POST")
+            response.addHeader("Access-Control-Allow-Origin", session.headers["origin"])
+            LogUtils.d(TAG) {
+                "${session.method.name} - $uri - ${session.queryParameterString} - End($startAt)"
+            }
+            return response
+        } catch (e: Exception) {
+            LogUtils.d(TAG) {
+                "${session.method.name} - $uri - ${session.queryParameterString} - Error End($startAt)\n$e\n${e.stackTraceStr}"
+            }
+            return newFixedLengthResponse(e.message)
+        }
+
+    }
+
+    companion object {
+        private const val TAG = "HttpServer"
+    }
+
+}

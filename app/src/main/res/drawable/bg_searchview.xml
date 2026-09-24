@@ -1,1 +1,8 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNoYXBlIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+CiAgICA8Y29ybmVycyBhbmRyb2lkOnJhZGl1cz0iMThkcCIgLz4KICAgIDxzb2xpZCBhbmRyb2lkOmNvbG9yPSJAY29sb3IvYmFja2dyb3VuZF9jYXJkIiAvPgogICAgPHN0cm9rZQogICAgICAgIGFuZHJvaWQ6d2lkdGg9IjFkcCIKICAgICAgICBhbmRyb2lkOmNvbG9yPSJAY29sb3IvZGl2aWRlciIgLz4KPC9zaGFwZT4K
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="18dp" />
+    <solid android:color="@color/background_card" />
+    <stroke
+        android:width="1dp"
+        android:color="@color/divider" />
+</shape>

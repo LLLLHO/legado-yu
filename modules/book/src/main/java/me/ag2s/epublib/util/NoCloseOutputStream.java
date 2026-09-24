@@ -1,1 +1,33 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIudXRpbDsKCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwppbXBvcnQgamF2YS5pby5PdXRwdXRTdHJlYW07CgovKioKICogT3V0cHV0U3RyZWFtIHdpdGggdGhlIGNsb3NlKCkgZGlzYWJsZWQuCiAqIFdlIHdyaXRlIG11bHRpcGxlIGRvY3VtZW50cyB0byBhIFppcE91dHB1dFN0cmVhbS4KICogU29tZSBvZiB0aGUgZm9ybWF0dGVycyBjYWxsIGEgY2xvc2UoKSBhZnRlciB3cml0aW5nIHRoZWlyIGRhdGEuCiAqIFdlIGRvbid0IHdhbnQgdGhlbSB0byBkbyB0aGF0LCBzbyB3ZSB3cmFwIHJlZ3VsYXIgT3V0cHV0U3RyZWFtcyBpbiB0aGlzIE5vQ2xvc2VPdXRwdXRTdHJlYW0uCiAqCiAqIEBhdXRob3IgcGF1bAogKi8KQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCnB1YmxpYyBjbGFzcyBOb0Nsb3NlT3V0cHV0U3RyZWFtIGV4dGVuZHMgT3V0cHV0U3RyZWFtIHsKCiAgICBwcml2YXRlIGZpbmFsIE91dHB1dFN0cmVhbSBvdXRwdXRTdHJlYW07CgogICAgcHVibGljIE5vQ2xvc2VPdXRwdXRTdHJlYW0oT3V0cHV0U3RyZWFtIG91dHB1dFN0cmVhbSkgewogICAgICAgIHRoaXMub3V0cHV0U3RyZWFtID0gb3V0cHV0U3RyZWFtOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgcHVibGljIHZvaWQgd3JpdGUoaW50IGIpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgb3V0cHV0U3RyZWFtLndyaXRlKGIpOwogICAgfQoKICAgIC8qKgogICAgICogQSBjbG9zZSgpIHRoYXQgZG9lcyBub3QgY2FsbCBpdCdzIHBhcmVudCdzIGNsb3NlKCkKICAgICAqLwogICAgcHVibGljIHZvaWQgY2xvc2UoKSB7CiAgICB9Cn0K
+package me.ag2s.epublib.util;
+
+import java.io.IOException;
+import java.io.OutputStream;
+
+/**
+ * OutputStream with the close() disabled.
+ * We write multiple documents to a ZipOutputStream.
+ * Some of the formatters call a close() after writing their data.
+ * We don't want them to do that, so we wrap regular OutputStreams in this NoCloseOutputStream.
+ *
+ * @author paul
+ */
+@SuppressWarnings("unused")
+public class NoCloseOutputStream extends OutputStream {
+
+    private final OutputStream outputStream;
+
+    public NoCloseOutputStream(OutputStream outputStream) {
+        this.outputStream = outputStream;
+    }
+
+    @Override
+    public void write(int b) throws IOException {
+        outputStream.write(b);
+    }
+
+    /**
+     * A close() that does not call it's parent's close()
+     */
+    public void close() {
+    }
+}

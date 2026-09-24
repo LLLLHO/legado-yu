@@ -1,1 +1,141 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IGFuZHJvaWQud2Via2l0LkphdmFzY3JpcHRJbnRlcmZhY2UKaW1wb3J0IGNvbS5zY3JpcHQuU2NyaXB0QmluZGluZ3MKaW1wb3J0IGNvbS5zY3JpcHQuYnVpbGRTY3JpcHRCaW5kaW5ncwppbXBvcnQgY29tLnNjcmlwdC5yaGluby5SaGlub1NjcmlwdEVuZ2luZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQmFzZVNvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlBhcmFncmFwaFJ1bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5QYXJhZ3JhcGhSdWxlVmFyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuQ2FjaGVNYW5hZ2VyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5Db29raWVTdG9yZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuU3RyUmVzcG9uc2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuRGVidWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUmVhZEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuU2hhcmVkSnNTY29wZQoKY2xhc3MgUGFyYWdyYXBoUnVsZUpzRXh0ZW5zaW9ucygKICAgIHByaXZhdGUgdmFsIHJ1bGU6IFBhcmFncmFwaFJ1bGUsCiAgICBwcml2YXRlIHZhbCBicm93c2VyQ2FsbGJhY2s6IFBhcmFncmFwaFJ1bGVQcm9jZXNzb3IuQnJvd3NlckNhbGxiYWNrPyA9IG51bGwKKSA6IEJhc2VTb3VyY2UgewoKICAgIG92ZXJyaWRlIHZhciBjb25jdXJyZW50UmF0ZTogU3RyaW5nPyA9IG51bGwKICAgIG92ZXJyaWRlIHZhciBsb2dpblVybDogU3RyaW5nPyA9IHJ1bGUubG9naW5VcmwKICAgIG92ZXJyaWRlIHZhciBsb2dpblVpOiBTdHJpbmc/ID0gcnVsZS5sb2dpblVpCiAgICBvdmVycmlkZSB2YXIgaGVhZGVyOiBTdHJpbmc/ID0gbnVsbAogICAgb3ZlcnJpZGUgdmFyIGVuYWJsZWRDb29raWVKYXI6IEJvb2xlYW4/ID0gcnVsZS5lbmFibGVkQ29va2llSmFyCiAgICBvdmVycmlkZSB2YXIganNMaWI6IFN0cmluZz8gPSBydWxlLmpzTGliCgogICAgb3ZlcnJpZGUgZnVuIGdldFRhZygpOiBTdHJpbmcgPSAiUGFyYWdyYXBoUnVsZToke3J1bGUuaWR9OiR7cnVsZS5kaXNwbGF5TmFtZSgpfSIKCiAgICBvdmVycmlkZSBmdW4gZ2V0S2V5KCk6IFN0cmluZyA9ICJwYXJhZ3JhcGhfcnVsZV8ke3J1bGUuaWR9IgoKICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBvdmVycmlkZSBmdW4gZ2V0VmFyaWFibGUoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gYXBwRGIucGFyYWdyYXBoUnVsZURhby52YXJzKHJ1bGUuaWQpCiAgICAgICAgICAgIC5hc3NvY2lhdGUgeyBpdC5uYW1lIHRvIGl0LnZhbHVlIH0KICAgICAgICAgICAgLmxldCB7IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTi50b0pzb24oaXQpIH0KICAgIH0KCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIGdldFZhcmlhYmxlKGtleTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gYXBwRGIucGFyYWdyYXBoUnVsZURhby52YXJWYWx1ZShydWxlLmlkLCBrZXkpID86ICIiCiAgICB9CgogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIG92ZXJyaWRlIGZ1biBwdXRWYXJpYWJsZSh2YXJpYWJsZTogU3RyaW5nPykgewogICAgICAgIGlmICh2YXJpYWJsZS5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgYXBwRGIucGFyYWdyYXBoUnVsZURhby5kZWxldGVWYXJzKHJ1bGUuaWQpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgbWFwID0gaW8ubGVnYWRvLmFwcC51dGlscy5HU09OLmZyb21Kc29uKAogICAgICAgICAgICB2YXJpYWJsZSwKICAgICAgICAgICAgY29tLmdvb2dsZS5nc29uLnJlZmxlY3QuVHlwZVRva2VuLmdldFBhcmFtZXRlcml6ZWQoCiAgICAgICAgICAgICAgICBNYXA6OmNsYXNzLmphdmEsCiAgICAgICAgICAgICAgICBTdHJpbmc6OmNsYXNzLmphdmEsCiAgICAgICAgICAgICAgICBTdHJpbmc6OmNsYXNzLmphdmEKICAgICAgICAgICAgKS50eXBlCiAgICAgICAgKSBhcz8gTWFwPCosICo+ID86IHJldHVybgogICAgICAgIG1hcC5mb3JFYWNoIHsgKGtleSwgdmFsdWUpIC0+CiAgICAgICAgICAgIGlmIChrZXkgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgYXBwRGIucGFyYWdyYXBoUnVsZURhby5wdXRWYXIoUGFyYWdyYXBoUnVsZVZhcihydWxlLmlkLCBrZXkudG9TdHJpbmcoKSwgdmFsdWU/LnRvU3RyaW5nKCkgPzogIiIpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gcHV0VmFyaWFibGUoa2V5OiBTdHJpbmcsIHZhbHVlOiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgYXBwRGIucGFyYWdyYXBoUnVsZURhby5wdXRWYXIoUGFyYWdyYXBoUnVsZVZhcihydWxlLmlkLCBrZXksIHZhbHVlID86ICIiKSkKICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gcmVmcmVzaFBhcmFncmFwaCgpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gUmVhZEJvb2sucmVmcmVzaEN1cnJlbnRQYXJhZ3JhcGhSdWxlUmVzdWx0KCkKICAgIH0KCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgb3ZlcnJpZGUgZnVuIGdldChrZXk6IFN0cmluZyk6IFN0cmluZyA9IENhY2hlTWFuYWdlci5nZXQoInZfJHtnZXRLZXkoKX1fJHtrZXl9IikgPzogIiIKCiAgICBvdmVycmlkZSBmdW4gYWpheCh1cmw6IEFueSk6IFN0cmluZz8gewogICAgICAgIHJldHVybiBhamF4KHVybCwgbnVsbCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gYWpheCh1cmw6IEFueSwgY2FsbFRpbWVvdXQ6IExvbmc/KTogU3RyaW5nPyB7CiAgICAgICAgdmFsIHVybFN0ciA9IGlmICh1cmwgaXMgTGlzdDwqPikgewogICAgICAgICAgICB1cmwuZmlyc3RPck51bGwoKS50b1N0cmluZygpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdXJsLnRvU3RyaW5nKCkKICAgICAgICB9CiAgICAgICAgRGVidWcubG9nKGdldEtleSgpLCAicGFyYWdyYXBoIGFqYXg6ICR1cmxTdHIiKQogICAgICAgIHJldHVybiBzdXBlci5hamF4KHVybCwgY2FsbFRpbWVvdXQpLmFsc28gewogICAgICAgICAgICBpZiAoaXQgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgRGVidWcubG9nKGdldEtleSgpLCAicGFyYWdyYXBoIGFqYXggcmVzdWx0OiBudWxsIikKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIERlYnVnLmxvZyhnZXRLZXkoKSwgInBhcmFncmFwaCBhamF4IHJlc3VsdCBsZW5ndGg9JHtpdC5sZW5ndGh9IikKICAgICAgICAgICAgICAgIGlmIChpdC5sZW5ndGggPD0gNTAwKSB7CiAgICAgICAgICAgICAgICAgICAgRGVidWcubG9nKGdldEtleSgpLCAicGFyYWdyYXBoIGFqYXggcmVzdWx0IGJvZHk9JGl0IikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgb3ZlcnJpZGUgZnVuIHB1dChrZXk6IFN0cmluZywgdmFsdWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgQ2FjaGVNYW5hZ2VyLnB1dCgidl8ke2dldEtleSgpfV8ke2tleX0iLCB2YWx1ZSkKICAgICAgICByZXR1cm4gdmFsdWUKICAgIH0KCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIHNob3dCcm93c2VyKHVybDogU3RyaW5nKTogQm9vbGVhbiA9IHNob3dCcm93c2VyKHVybCwgbnVsbCwgbnVsbCwgbnVsbCkKCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIHNob3dCcm93c2VyKHVybDogU3RyaW5nLCBodG1sOiBTdHJpbmc/KTogQm9vbGVhbiA9IHNob3dCcm93c2VyKHVybCwgaHRtbCwgbnVsbCwgbnVsbCkKCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIHNob3dCcm93c2VyKHVybDogU3RyaW5nLCBodG1sOiBTdHJpbmc/LCBwcmVsb2FkSnM6IFN0cmluZz8pOiBCb29sZWFuID0gc2hvd0Jyb3dzZXIodXJsLCBodG1sLCBwcmVsb2FkSnMsIG51bGwpCgogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBzaG93QnJvd3Nlcih1cmw6IFN0cmluZywgaHRtbDogU3RyaW5nPywgcHJlbG9hZEpzOiBTdHJpbmc/LCBjb25maWc6IFN0cmluZz8pOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gYnJvd3NlckNhbGxiYWNrPy5zaG93QnJvd3Nlcih1cmwsIGh0bWwsIHByZWxvYWRKcywgY29uZmlnLCBnZXRLZXkoKSkgPT0gdHJ1ZQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBldmFsSlMoanNTdHI6IFN0cmluZywgYmluZGluZ3NDb25maWc6IFNjcmlwdEJpbmRpbmdzLigpIC0+IFVuaXQpOiBBbnk/IHsKICAgICAgICB2YWwgYmluZGluZ3MgPSBidWlsZFNjcmlwdEJpbmRpbmdzIHsgYmluZGluZ3MgLT4KICAgICAgICAgICAgYmluZGluZ3NbImphdmEiXSA9IHRoaXMKICAgICAgICAgICAgYmluZGluZ3NbInNvdXJjZSJdID0gdGhpcwogICAgICAgICAgICBiaW5kaW5nc1siY2FjaGUiXSA9IENhY2hlTWFuYWdlcgogICAgICAgICAgICBiaW5kaW5nc1siY29va2llIl0gPSBDb29raWVTdG9yZQogICAgICAgICAgICBiaW5kaW5nc1siYmFzZVVybCJdID0gZ2V0S2V5KCkKICAgICAgICAgICAgYmluZGluZ3MuYXBwbHkoYmluZGluZ3NDb25maWcpCiAgICAgICAgfQogICAgICAgIHZhbCBzaGFyZWRTY29wZSA9IFNoYXJlZEpzU2NvcGUuZ2V0U2NvcGUoanNMaWIsIG51bGwpCiAgICAgICAgdmFsIHNjb3BlID0gaWYgKHNoYXJlZFNjb3BlID09IG51bGwpIHsKICAgICAgICAgICAgUmhpbm9TY3JpcHRFbmdpbmUuZ2V0UnVudGltZVNjb3BlKGJpbmRpbmdzKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGJpbmRpbmdzLmFwcGx5IHsgcHJvdG90eXBlID0gc2hhcmVkU2NvcGUgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gUmhpbm9TY3JpcHRFbmdpbmUuZXZhbChqc1N0ciwgc2NvcGUpCiAgICB9Cn0K
+package io.legado.app.help.book
+
+import android.webkit.JavascriptInterface
+import com.script.ScriptBindings
+import com.script.buildScriptBindings
+import com.script.rhino.RhinoScriptEngine
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BaseSource
+import io.legado.app.data.entities.ParagraphRule
+import io.legado.app.data.entities.ParagraphRuleVar
+import io.legado.app.help.CacheManager
+import io.legado.app.help.http.CookieStore
+import io.legado.app.help.http.StrResponse
+import io.legado.app.model.Debug
+import io.legado.app.model.ReadBook
+import io.legado.app.model.SharedJsScope
+
+class ParagraphRuleJsExtensions(
+    private val rule: ParagraphRule,
+    private val browserCallback: ParagraphRuleProcessor.BrowserCallback? = null
+) : BaseSource {
+
+    override var concurrentRate: String? = null
+    override var loginUrl: String? = rule.loginUrl
+    override var loginUi: String? = rule.loginUi
+    override var header: String? = null
+    override var enabledCookieJar: Boolean? = rule.enabledCookieJar
+    override var jsLib: String? = rule.jsLib
+
+    override fun getTag(): String = "ParagraphRule:${rule.id}:${rule.displayName()}"
+
+    override fun getKey(): String = "paragraph_rule_${rule.id}"
+
+    @JavascriptInterface
+    override fun getVariable(): String {
+        return appDb.paragraphRuleDao.vars(rule.id)
+            .associate { it.name to it.value }
+            .let { io.legado.app.utils.GSON.toJson(it) }
+    }
+
+    @JavascriptInterface
+    fun getVariable(key: String): String {
+        return appDb.paragraphRuleDao.varValue(rule.id, key) ?: ""
+    }
+
+    @JavascriptInterface
+    override fun putVariable(variable: String?) {
+        if (variable.isNullOrBlank()) {
+            appDb.paragraphRuleDao.deleteVars(rule.id)
+            return
+        }
+        val map = io.legado.app.utils.GSON.fromJson(
+            variable,
+            com.google.gson.reflect.TypeToken.getParameterized(
+                Map::class.java,
+                String::class.java,
+                String::class.java
+            ).type
+        ) as? Map<*, *> ?: return
+        map.forEach { (key, value) ->
+            if (key != null) {
+                appDb.paragraphRuleDao.putVar(ParagraphRuleVar(rule.id, key.toString(), value?.toString() ?: ""))
+            }
+        }
+    }
+
+    @JavascriptInterface
+    fun putVariable(key: String, value: String?): Boolean {
+        appDb.paragraphRuleDao.putVar(ParagraphRuleVar(rule.id, key, value ?: ""))
+        return true
+    }
+
+    @JavascriptInterface
+    fun refreshParagraph(): Boolean {
+        return ReadBook.refreshCurrentParagraphRuleResult()
+    }
+
+    @JavascriptInterface
+    override fun get(key: String): String = CacheManager.get("v_${getKey()}_${key}") ?: ""
+
+    override fun ajax(url: Any): String? {
+        return ajax(url, null)
+    }
+
+    override fun ajax(url: Any, callTimeout: Long?): String? {
+        val urlStr = if (url is List<*>) {
+            url.firstOrNull().toString()
+        } else {
+            url.toString()
+        }
+        Debug.log(getKey(), "paragraph ajax: $urlStr")
+        return super.ajax(url, callTimeout).also {
+            if (it == null) {
+                Debug.log(getKey(), "paragraph ajax result: null")
+            } else {
+                Debug.log(getKey(), "paragraph ajax result length=${it.length}")
+                if (it.length <= 500) {
+                    Debug.log(getKey(), "paragraph ajax result body=$it")
+                }
+            }
+        }
+    }
+
+    @JavascriptInterface
+    override fun put(key: String, value: String): String {
+        CacheManager.put("v_${getKey()}_${key}", value)
+        return value
+    }
+
+    @JavascriptInterface
+    fun showBrowser(url: String): Boolean = showBrowser(url, null, null, null)
+
+    @JavascriptInterface
+    fun showBrowser(url: String, html: String?): Boolean = showBrowser(url, html, null, null)
+
+    @JavascriptInterface
+    fun showBrowser(url: String, html: String?, preloadJs: String?): Boolean = showBrowser(url, html, preloadJs, null)
+
+    @JavascriptInterface
+    fun showBrowser(url: String, html: String?, preloadJs: String?, config: String?): Boolean {
+        return browserCallback?.showBrowser(url, html, preloadJs, config, getKey()) == true
+    }
+
+    override fun evalJS(jsStr: String, bindingsConfig: ScriptBindings.() -> Unit): Any? {
+        val bindings = buildScriptBindings { bindings ->
+            bindings["java"] = this
+            bindings["source"] = this
+            bindings["cache"] = CacheManager
+            bindings["cookie"] = CookieStore
+            bindings["baseUrl"] = getKey()
+            bindings.apply(bindingsConfig)
+        }
+        val sharedScope = SharedJsScope.getScope(jsLib, null)
+        val scope = if (sharedScope == null) {
+            RhinoScriptEngine.getRuntimeScope(bindings)
+        } else {
+            bindings.apply { prototype = sharedScope }
+        }
+        return RhinoScriptEngine.eval(jsStr, scope)
+    }
+}

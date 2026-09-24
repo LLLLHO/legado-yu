@@ -1,1 +1,44 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGFuZHJvaWR4LnByZWZlcmVuY2UuUHJlZmVyZW5jZVNjcmVlbiB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICB4bWxuczphcHA9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMtYXV0byI+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2VDYXRlZ29yeQogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvZGlzY292ZXJ5X3NldHRpbmdzX3RpdGxlIgogICAgICAgIGFwcDphbGxvd0RpdmlkZXJBYm92ZT0iZmFsc2UiCiAgICAgICAgYXBwOmFsbG93RGl2aWRlckJlbG93PSJmYWxzZSIKICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIgogICAgICAgIGFwcDpsYXlvdXQ9IkBsYXlvdXQvdmlld19wcmVmZXJlbmNlX2NhdGVnb3J5Ij4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLk5hbWVMaXN0UHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmRlZmF1bHRWYWx1ZT0ibW9kZXJuIgogICAgICAgICAgICBhbmRyb2lkOmtleT0ibW9kZXJuRGlzY292ZXJ5TW9kZSIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9tb2Rlcm5fZGlzY292ZXJ5X3BhZ2UiCiAgICAgICAgICAgIGFwcDplbnRyaWVzPSJAYXJyYXkvZGlzY292ZXJ5X3BhZ2VfbW9kZV9lbnRyaWVzIgogICAgICAgICAgICBhcHA6ZW50cnlWYWx1ZXM9IkBhcnJheS9kaXNjb3ZlcnlfcGFnZV9tb2RlX3ZhbHVlcyIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImRpc2NvdmVyeVBhZ2VMYXlvdXQiCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvZGlzY292ZXJ5X3BhZ2VfbGF5b3V0IgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgIDwvaW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZUNhdGVnb3J5PgoKICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlQ2F0ZWdvcnkKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3N1YnNjcmlwdGlvbl9zZXR0aW5nc190aXRsZSIKICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQWJvdmU9ImZhbHNlIgogICAgICAgIGFwcDphbGxvd0RpdmlkZXJCZWxvdz0iZmFsc2UiCiAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIKICAgICAgICBhcHA6bGF5b3V0PSJAbGF5b3V0L3ZpZXdfcHJlZmVyZW5jZV9jYXRlZ29yeSI+CgogICAgICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5OYW1lTGlzdFByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDpkZWZhdWx0VmFsdWU9Im1vZGVybiIKICAgICAgICAgICAgYW5kcm9pZDprZXk9Im1vZGVyblJzc01vZGUiCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvbW9kZXJuX3Jzc19wYWdlIgogICAgICAgICAgICBhcHA6ZW50cmllcz0iQGFycmF5L3Jzc19wYWdlX21vZGVfZW50cmllcyIKICAgICAgICAgICAgYXBwOmVudHJ5VmFsdWVzPSJAYXJyYXkvcGFnZV9tb2RlX3ZhbHVlcyIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICA8L2lvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2VDYXRlZ29yeT4KCjwvYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlU2NyZWVuPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <io.legado.app.lib.prefs.PreferenceCategory
+        android:title="@string/discovery_settings_title"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false"
+        app:layout="@layout/view_preference_category">
+
+        <io.legado.app.lib.prefs.NameListPreference
+            android:defaultValue="modern"
+            android:key="modernDiscoveryMode"
+            android:title="@string/modern_discovery_page"
+            app:entries="@array/discovery_page_mode_entries"
+            app:entryValues="@array/discovery_page_mode_values"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="discoveryPageLayout"
+            android:title="@string/discovery_page_layout"
+            app:iconSpaceReserved="false" />
+
+    </io.legado.app.lib.prefs.PreferenceCategory>
+
+    <io.legado.app.lib.prefs.PreferenceCategory
+        android:title="@string/subscription_settings_title"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false"
+        app:layout="@layout/view_preference_category">
+
+        <io.legado.app.lib.prefs.NameListPreference
+            android:defaultValue="modern"
+            android:key="modernRssMode"
+            android:title="@string/modern_rss_page"
+            app:entries="@array/rss_page_mode_entries"
+            app:entryValues="@array/page_mode_values"
+            app:iconSpaceReserved="false" />
+
+    </io.legado.app.lib.prefs.PreferenceCategory>
+
+</androidx.preference.PreferenceScreen>

@@ -1,1 +1,24 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmFwaQoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUmVhZEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuVGV4dENoYXB0ZXIKCmludGVyZmFjZSBEYXRhU291cmNlIHsKCiAgICB2YWwgcGFnZUluZGV4OiBJbnQgZ2V0KCkgPSBSZWFkQm9vay5kdXJQYWdlSW5kZXgKCiAgICB2YWwgY3VycmVudENoYXB0ZXI6IFRleHRDaGFwdGVyPwoKICAgIHZhbCBuZXh0Q2hhcHRlcjogVGV4dENoYXB0ZXI/CgogICAgdmFsIHByZXZDaGFwdGVyOiBUZXh0Q2hhcHRlcj8KCiAgICB2YWwgaXNTY3JvbGw6IEJvb2xlYW4KCiAgICBmdW4gaGFzTmV4dENoYXB0ZXIoKTogQm9vbGVhbgoKICAgIGZ1biBoYXNQcmV2Q2hhcHRlcigpOiBCb29sZWFuCgogICAgZnVuIHVwQ29udGVudChyZWxhdGl2ZVBvc2l0aW9uOiBJbnQgPSAwLCByZXNldFBhZ2VPZmZzZXQ6IEJvb2xlYW4gPSB0cnVlKQoKfQ==
+package io.legado.app.ui.book.read.page.api
+
+import io.legado.app.model.ReadBook
+import io.legado.app.ui.book.read.page.entities.TextChapter
+
+interface DataSource {
+
+    val pageIndex: Int get() = ReadBook.durPageIndex
+
+    val currentChapter: TextChapter?
+
+    val nextChapter: TextChapter?
+
+    val prevChapter: TextChapter?
+
+    val isScroll: Boolean
+
+    fun hasNextChapter(): Boolean
+
+    fun hasPrevChapter(): Boolean
+
+    fun upContent(relativePosition: Int = 0, resetPageOffset: Boolean = true)
+
+}

@@ -1,1 +1,57 @@
-QGZpbGU6U3VwcHJlc3MoIlJlZHVuZGFudFZpc2liaWxpdHlNb2RpZmllciIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMudmlld2JpbmRpbmdkZWxlZ2F0ZQoKaW1wb3J0IGFuZHJvaWQub3MuSGFuZGxlcgppbXBvcnQgYW5kcm9pZC5vcy5Mb29wZXIKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTWFpblRocmVhZAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkRlZmF1bHRMaWZlY3ljbGVPYnNlcnZlcgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZU93bmVyCmltcG9ydCBhbmRyb2lkeC52aWV3YmluZGluZy5WaWV3QmluZGluZwppbXBvcnQga290bGluLnByb3BlcnRpZXMuUmVhZE9ubHlQcm9wZXJ0eQppbXBvcnQga290bGluLnJlZmxlY3QuS1Byb3BlcnR5CgpwdWJsaWMgYWJzdHJhY3QgY2xhc3MgVmlld0JpbmRpbmdQcm9wZXJ0eTxpbiBSIDogQW55LCBUIDogVmlld0JpbmRpbmc+KAogICAgcHJpdmF0ZSB2YWwgdmlld0JpbmRlcjogKFIpIC0+IFQKKSA6IFJlYWRPbmx5UHJvcGVydHk8UiwgVD4gewoKICAgIHByaXZhdGUgdmFyIHZpZXdCaW5kaW5nOiBUPyA9IG51bGwKICAgIHByaXZhdGUgdmFsIGxpZmVjeWNsZU9ic2VydmVyID0gQ2xlYXJPbkRlc3Ryb3lMaWZlY3ljbGVPYnNlcnZlcigpCiAgICBwcml2YXRlIHZhciB0aGlzUmVmOiBSPyA9IG51bGwKCiAgICBwcm90ZWN0ZWQgYWJzdHJhY3QgZnVuIGdldExpZmVjeWNsZU93bmVyKHRoaXNSZWY6IFIpOiBMaWZlY3ljbGVPd25lcgoKICAgIEBNYWluVGhyZWFkCiAgICBwdWJsaWMgb3ZlcnJpZGUgZnVuIGdldFZhbHVlKHRoaXNSZWY6IFIsIHByb3BlcnR5OiBLUHJvcGVydHk8Kj4pOiBUIHsKICAgICAgICB2aWV3QmluZGluZz8ubGV0IHsgcmV0dXJuIGl0IH0KCiAgICAgICAgdGhpcy50aGlzUmVmID0gdGhpc1JlZgogICAgICAgIHZhbCBsaWZlY3ljbGUgPSBnZXRMaWZlY3ljbGVPd25lcih0aGlzUmVmKS5saWZlY3ljbGUKICAgICAgICBpZiAobGlmZWN5Y2xlLmN1cnJlbnRTdGF0ZSA9PSBMaWZlY3ljbGUuU3RhdGUuREVTVFJPWUVEKSB7CiAgICAgICAgICAgIG1haW5IYW5kbGVyLnBvc3QgeyB2aWV3QmluZGluZyA9IG51bGwgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGxpZmVjeWNsZS5hZGRPYnNlcnZlcihsaWZlY3ljbGVPYnNlcnZlcikKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHZpZXdCaW5kZXIodGhpc1JlZikuYWxzbyB7IHZpZXdCaW5kaW5nID0gaXQgfQogICAgfQoKICAgIEBNYWluVGhyZWFkCiAgICBwdWJsaWMgZnVuIGNsZWFyKCkgewogICAgICAgIHZhbCB0aGlzUmVmID0gdGhpc1JlZiA/OiByZXR1cm4KICAgICAgICB0aGlzLnRoaXNSZWYgPSBudWxsCiAgICAgICAgZ2V0TGlmZWN5Y2xlT3duZXIodGhpc1JlZikubGlmZWN5Y2xlLnJlbW92ZU9ic2VydmVyKGxpZmVjeWNsZU9ic2VydmVyKQogICAgICAgIG1haW5IYW5kbGVyLnBvc3QgeyB2aWV3QmluZGluZyA9IG51bGwgfQogICAgfQoKICAgIHByaXZhdGUgaW5uZXIgY2xhc3MgQ2xlYXJPbkRlc3Ryb3lMaWZlY3ljbGVPYnNlcnZlciA6IERlZmF1bHRMaWZlY3ljbGVPYnNlcnZlciB7CgogICAgICAgIEBNYWluVGhyZWFkCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRGVzdHJveShvd25lcjogTGlmZWN5Y2xlT3duZXIpOiBVbml0ID0gY2xlYXIoKQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CgogICAgICAgIHByaXZhdGUgdmFsIG1haW5IYW5kbGVyID0gSGFuZGxlcihMb29wZXIuZ2V0TWFpbkxvb3BlcigpKQogICAgfQp9
+@file:Suppress("RedundantVisibilityModifier")
+
+package io.legado.app.utils.viewbindingdelegate
+
+import android.os.Handler
+import android.os.Looper
+import androidx.annotation.MainThread
+import androidx.lifecycle.DefaultLifecycleObserver
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleOwner
+import androidx.viewbinding.ViewBinding
+import kotlin.properties.ReadOnlyProperty
+import kotlin.reflect.KProperty
+
+public abstract class ViewBindingProperty<in R : Any, T : ViewBinding>(
+    private val viewBinder: (R) -> T
+) : ReadOnlyProperty<R, T> {
+
+    private var viewBinding: T? = null
+    private val lifecycleObserver = ClearOnDestroyLifecycleObserver()
+    private var thisRef: R? = null
+
+    protected abstract fun getLifecycleOwner(thisRef: R): LifecycleOwner
+
+    @MainThread
+    public override fun getValue(thisRef: R, property: KProperty<*>): T {
+        viewBinding?.let { return it }
+
+        this.thisRef = thisRef
+        val lifecycle = getLifecycleOwner(thisRef).lifecycle
+        if (lifecycle.currentState == Lifecycle.State.DESTROYED) {
+            mainHandler.post { viewBinding = null }
+        } else {
+            lifecycle.addObserver(lifecycleObserver)
+        }
+        return viewBinder(thisRef).also { viewBinding = it }
+    }
+
+    @MainThread
+    public fun clear() {
+        val thisRef = thisRef ?: return
+        this.thisRef = null
+        getLifecycleOwner(thisRef).lifecycle.removeObserver(lifecycleObserver)
+        mainHandler.post { viewBinding = null }
+    }
+
+    private inner class ClearOnDestroyLifecycleObserver : DefaultLifecycleObserver {
+
+        @MainThread
+        override fun onDestroy(owner: LifecycleOwner): Unit = clear()
+    }
+
+    private companion object {
+
+        private val mainHandler = Handler(Looper.getMainLooper())
+    }
+}

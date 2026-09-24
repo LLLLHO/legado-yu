@@ -1,1 +1,32 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmNvbnN0YW50CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5JbnREZWYKCkBTdXBwcmVzcygiQ29uc3RQcm9wZXJ0eU5hbWUiKQpvYmplY3QgUGFnZUFuaW0gewoKICAgIGNvbnN0IHZhbCBjb3ZlclBhZ2VBbmltID0gMAoKICAgIGNvbnN0IHZhbCBzbGlkZVBhZ2VBbmltID0gMQoKICAgIGNvbnN0IHZhbCBzaW11bGF0aW9uUGFnZUFuaW0gPSAyCgogICAgY29uc3QgdmFsIHNjcm9sbFBhZ2VBbmltID0gMwoKICAgIGNvbnN0IHZhbCBub0FuaW0gPSA0CgogICAgY29uc3QgdmFsIGxpbmtlZENvdmVyUGFnZUFuaW0gPSA1CgogICAgQFRhcmdldChBbm5vdGF0aW9uVGFyZ2V0LlZBTFVFX1BBUkFNRVRFUikKICAgIEBSZXRlbnRpb24oQW5ub3RhdGlvblJldGVudGlvbi5TT1VSQ0UpCiAgICBASW50RGVmKAogICAgICAgIGNvdmVyUGFnZUFuaW0sCiAgICAgICAgc2xpZGVQYWdlQW5pbSwKICAgICAgICBzaW11bGF0aW9uUGFnZUFuaW0sCiAgICAgICAgc2Nyb2xsUGFnZUFuaW0sCiAgICAgICAgbm9BbmltLAogICAgICAgIGxpbmtlZENvdmVyUGFnZUFuaW0KICAgICkKICAgIGFubm90YXRpb24gY2xhc3MgQW5pbQoKfQo=
+package io.legado.app.constant
+
+import androidx.annotation.IntDef
+
+@Suppress("ConstPropertyName")
+object PageAnim {
+
+    const val coverPageAnim = 0
+
+    const val slidePageAnim = 1
+
+    const val simulationPageAnim = 2
+
+    const val scrollPageAnim = 3
+
+    const val noAnim = 4
+
+    const val linkedCoverPageAnim = 5
+
+    @Target(AnnotationTarget.VALUE_PARAMETER)
+    @Retention(AnnotationRetention.SOURCE)
+    @IntDef(
+        coverPageAnim,
+        slidePageAnim,
+        simulationPageAnim,
+        scrollPageAnim,
+        noAnim,
+        linkedCoverPageAnim
+    )
+    annotation class Anim
+
+}

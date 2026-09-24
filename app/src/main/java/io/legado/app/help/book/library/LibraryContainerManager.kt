@@ -1,1 +1,121 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5saWJyYXJ5CgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuRXZlbnRCdXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLmNsb3VkLlMzQ29udGFpbmVyCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZnJvbUpzb25PYmplY3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZlN0cmluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wb3N0RXZlbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHV0UHJlZlN0cmluZwppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgpvYmplY3QgTGlicmFyeUNvbnRhaW5lck1hbmFnZXIgewoKICAgIHByaXZhdGUgY29uc3QgdmFsIFNDT1BFX0RFRkFVTFQgPSAiZGVmYXVsdCIKICAgIHByaXZhdGUgdmFsIGxvY2sgPSBBbnkoKQoKICAgIGZ1biBjb250YWluZXJzKCk6IExpc3Q8TGlicmFyeUNvbnRhaW5lckNvbmZpZz4gPSBzeW5jaHJvbml6ZWQobG9jaykgewogICAgICAgIEdTT04uZnJvbUpzb25PYmplY3Q8TGlzdDxMaWJyYXJ5Q29udGFpbmVyQ29uZmlnPj4oYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LmxpYnJhcnlTM0NvbnRhaW5lcnMpKQogICAgICAgICAgICAuZ2V0T3JEZWZhdWx0KGVtcHR5TGlzdCgpKQogICAgICAgICAgICAubWFwIHsgaXQubm9ybWFsaXplZCgpIH0KICAgICAgICAgICAgLmZpbHRlciB7IGl0LmlkLmlzTm90QmxhbmsoKSB9CiAgICB9CgogICAgZnVuIGVuYWJsZWRDb250YWluZXJzKCk6IExpc3Q8TGlicmFyeUNvbnRhaW5lckNvbmZpZz4gewogICAgICAgIHJldHVybiBjb250YWluZXJzKCkuZmlsdGVyIHsgaXQuY29udGFpbmVyLmVuYWJsZWQgfQogICAgfQoKICAgIGZ1biBzZWxlY3RlZCgpOiBMaWJyYXJ5Q29udGFpbmVyQ29uZmlnPyB7CiAgICAgICAgdmFsIGl0ZW1zID0gZW5hYmxlZENvbnRhaW5lcnMoKQogICAgICAgIGlmIChpdGVtcy5pc0VtcHR5KCkpIHJldHVybiBudWxsCiAgICAgICAgdmFsIHNlbGVjdGVkSWQgPSBzZWxlY3RlZElkKCkKICAgICAgICByZXR1cm4gaXRlbXMuZmlyc3RPck51bGwgeyBpdC5pZCA9PSBzZWxlY3RlZElkIH0gPzogaXRlbXMuZmlyc3RPck51bGwoKQogICAgfQoKICAgIGZ1biByZWFkQ29udGFpbmVyKCk6IExpYnJhcnlDb250YWluZXJDb25maWc/IHsKICAgICAgICByZXR1cm4gc2VsZWN0ZWQoKQogICAgfQoKICAgIGZ1biBzZWxlY3RlZElkKCk6IFN0cmluZz8gewogICAgICAgIHJldHVybiBzZWxlY3Rpb25zKClbU0NPUEVfREVGQVVMVF0KICAgIH0KCiAgICBmdW4gc2VsZWN0KGlkOiBTdHJpbmc/KSA9IHN5bmNocm9uaXplZChsb2NrKSB7CiAgICAgICAgdmFsIHNlbGVjdGlvbnMgPSBzZWxlY3Rpb25zKCkudG9NdXRhYmxlTWFwKCkKICAgICAgICBpZiAoaWQuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgIHNlbGVjdGlvbnMucmVtb3ZlKFNDT1BFX0RFRkFVTFQpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgc2VsZWN0aW9uc1tTQ09QRV9ERUZBVUxUXSA9IGlkCiAgICAgICAgfQogICAgICAgIHNhdmVTZWxlY3Rpb25zTG9ja2VkKHNlbGVjdGlvbnMpCiAgICAgICAgbm90aWZ5Q2hhbmdlZExvY2tlZCgpCiAgICB9CgogICAgZnVuIHVwc2VydChjb25maWc6IExpYnJhcnlDb250YWluZXJDb25maWcpOiBMaWJyYXJ5Q29udGFpbmVyQ29uZmlnID0gc3luY2hyb25pemVkKGxvY2spIHsKICAgICAgICB2YWwgbm9ybWFsaXplZCA9IGNvbmZpZy5ub3JtYWxpemVkKCkubGV0IHsKICAgICAgICAgICAgaWYgKGl0LmlkLmlzQmxhbmsoKSkgaXQuY29weShjb250YWluZXIgPSBpdC5jb250YWluZXIuY29weShpZCA9IFMzQ29udGFpbmVyLm5ld0lkKCkpKSBlbHNlIGl0CiAgICAgICAgfQogICAgICAgIHZhbCBpdGVtcyA9IGNvbnRhaW5lcnMoKS50b011dGFibGVMaXN0KCkKICAgICAgICB2YWwgaW5kZXggPSBpdGVtcy5pbmRleE9mRmlyc3QgeyBpdC5pZCA9PSBub3JtYWxpemVkLmlkIH0KICAgICAgICBpZiAoaW5kZXggPj0gMCkgaXRlbXNbaW5kZXhdID0gbm9ybWFsaXplZCBlbHNlIGl0ZW1zICs9IG5vcm1hbGl6ZWQKICAgICAgICBzYXZlQ29udGFpbmVyc0xvY2tlZChpdGVtcykKICAgICAgICBpZiAoc2VsZWN0ZWQoKSA9PSBudWxsKSBzZWxlY3Qobm9ybWFsaXplZC5pZCkKICAgICAgICBub3RpZnlDaGFuZ2VkTG9ja2VkKCkKICAgICAgICBub3JtYWxpemVkCiAgICB9CgogICAgZnVuIGRlbGV0ZShpZDogU3RyaW5nKSA9IHN5bmNocm9uaXplZChsb2NrKSB7CiAgICAgICAgc2F2ZUNvbnRhaW5lcnNMb2NrZWQoY29udGFpbmVycygpLmZpbHRlck5vdCB7IGl0LmlkID09IGlkIH0pCiAgICAgICAgaWYgKHNlbGVjdGVkSWQoKSA9PSBpZCkgc2VsZWN0KGNvbnRhaW5lcnMoKS5maXJzdE9yTnVsbCB7IGl0LmlkICE9IGlkIH0/LmlkKQogICAgICAgIG5vdGlmeUNoYW5nZWRMb2NrZWQoKQogICAgfQoKICAgIGZ1biB1cGRhdGVVc2FnZShpZDogU3RyaW5nLCB1c2VkQnl0ZXM6IExvbmcpOiBMaWJyYXJ5Q29udGFpbmVyQ29uZmlnPyA9IHN5bmNocm9uaXplZChsb2NrKSB7CiAgICAgICAgdmFsIGl0ZW1zID0gY29udGFpbmVycygpLnRvTXV0YWJsZUxpc3QoKQogICAgICAgIHZhbCBpbmRleCA9IGl0ZW1zLmluZGV4T2ZGaXJzdCB7IGl0LmlkID09IGlkIH0KICAgICAgICBpZiAoaW5kZXggPCAwKSByZXR1cm5Ac3luY2hyb25pemVkIG51bGwKICAgICAgICB2YWwgY3VycmVudCA9IGl0ZW1zW2luZGV4XQogICAgICAgIHZhbCBjYXBhY2l0eUJ5dGVzID0gY3VycmVudC5jb250YWluZXIuY2FwYWNpdHlCeXRlcygpCiAgICAgICAgdmFsIHVwZGF0ZWQgPSBjdXJyZW50LmNvcHkoCiAgICAgICAgICAgIGNvbnRhaW5lciA9IGN1cnJlbnQuY29udGFpbmVyLmNvcHkoCiAgICAgICAgICAgICAgICB1c2VkQnl0ZXMgPSB1c2VkQnl0ZXMuY29lcmNlQXRMZWFzdCgwKSwKICAgICAgICAgICAgICAgIGxhc3RSZWZyZXNoVGltZSA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgICAgICAgICAgICAgaXNGdWxsID0gY2FwYWNpdHlCeXRlcz8ubGV0IHsgdXNlZEJ5dGVzID49IGl0IH0gPzogZmFsc2UKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICBpdGVtc1tpbmRleF0gPSB1cGRhdGVkCiAgICAgICAgc2F2ZUNvbnRhaW5lcnNMb2NrZWQoaXRlbXMpCiAgICAgICAgdXBkYXRlZAogICAgfQoKICAgIGZ1biBtYXRjaEZvclNvdXJjZShzb3VyY2VVcmw6IFN0cmluZz8pOiBMaWJyYXJ5Q29udGFpbmVyQ29uZmlnPyB7CiAgICAgICAgcmV0dXJuIGVuYWJsZWRDb250YWluZXJzKCkuZmlyc3RPck51bGwgeyBpdC5tYXRjaGVzU291cmNlKHNvdXJjZVVybCkgfQogICAgICAgICAgICA/OiBzZWxlY3RlZCgpPy50YWtlSWYgeyBpdC5tYXRjaGVzU291cmNlKHNvdXJjZVVybCkgfQogICAgfQoKICAgIGZ1biBkaXNwbGF5TGFiZWwoY29uZmlnOiBMaWJyYXJ5Q29udGFpbmVyQ29uZmlnPyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGNvbnRhaW5lciA9IGNvbmZpZz8uY29udGFpbmVyCiAgICAgICAgcmV0dXJuIGNvbnRhaW5lcj8ubmFtZT8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgPzogY29udGFpbmVyPy5idWNrZXQ/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgID86IGNvbmZpZz8uaWQub3JFbXB0eSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2F2ZUNvbnRhaW5lcnNMb2NrZWQoaXRlbXM6IExpc3Q8TGlicmFyeUNvbnRhaW5lckNvbmZpZz4pIHsKICAgICAgICBhcHBDdHgucHV0UHJlZlN0cmluZyhQcmVmZXJLZXkubGlicmFyeVMzQ29udGFpbmVycywgR1NPTi50b0pzb24oaXRlbXMubWFwIHsgaXQubm9ybWFsaXplZCgpIH0pKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNlbGVjdGlvbnMoKTogTWFwPFN0cmluZywgU3RyaW5nPiB7CiAgICAgICAgcmV0dXJuIEdTT04uZnJvbUpzb25PYmplY3Q8TWFwPFN0cmluZywgU3RyaW5nPj4oYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LmxpYnJhcnlTM0NvbnRhaW5lclNlbGVjdGlvbnMpKQogICAgICAgICAgICAuZ2V0T3JEZWZhdWx0KGVtcHR5TWFwKCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2F2ZVNlbGVjdGlvbnNMb2NrZWQoc2VsZWN0aW9uczogTWFwPFN0cmluZywgU3RyaW5nPikgewogICAgICAgIGFwcEN0eC5wdXRQcmVmU3RyaW5nKFByZWZlcktleS5saWJyYXJ5UzNDb250YWluZXJTZWxlY3Rpb25zLCBHU09OLnRvSnNvbihzZWxlY3Rpb25zKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBub3RpZnlDaGFuZ2VkTG9ja2VkKCkgewogICAgICAgIExpYnJhcnlDbG91ZFN5bmMuY2xlYXJTZXNzaW9ucygpCiAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLkxJQlJBUllfQ09OVEFJTkVSX0NIQU5HRUQsIHRydWUpCiAgICB9Cn0K
+package io.legado.app.help.book.library
+
+import io.legado.app.constant.PreferKey
+import io.legado.app.constant.EventBus
+import io.legado.app.lib.cloud.S3Container
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.putPrefString
+import splitties.init.appCtx
+
+object LibraryContainerManager {
+
+    private const val SCOPE_DEFAULT = "default"
+    private val lock = Any()
+
+    fun containers(): List<LibraryContainerConfig> = synchronized(lock) {
+        GSON.fromJsonObject<List<LibraryContainerConfig>>(appCtx.getPrefString(PreferKey.libraryS3Containers))
+            .getOrDefault(emptyList())
+            .map { it.normalized() }
+            .filter { it.id.isNotBlank() }
+    }
+
+    fun enabledContainers(): List<LibraryContainerConfig> {
+        return containers().filter { it.container.enabled }
+    }
+
+    fun selected(): LibraryContainerConfig? {
+        val items = enabledContainers()
+        if (items.isEmpty()) return null
+        val selectedId = selectedId()
+        return items.firstOrNull { it.id == selectedId } ?: items.firstOrNull()
+    }
+
+    fun readContainer(): LibraryContainerConfig? {
+        return selected()
+    }
+
+    fun selectedId(): String? {
+        return selections()[SCOPE_DEFAULT]
+    }
+
+    fun select(id: String?) = synchronized(lock) {
+        val selections = selections().toMutableMap()
+        if (id.isNullOrBlank()) {
+            selections.remove(SCOPE_DEFAULT)
+        } else {
+            selections[SCOPE_DEFAULT] = id
+        }
+        saveSelectionsLocked(selections)
+        notifyChangedLocked()
+    }
+
+    fun upsert(config: LibraryContainerConfig): LibraryContainerConfig = synchronized(lock) {
+        val normalized = config.normalized().let {
+            if (it.id.isBlank()) it.copy(container = it.container.copy(id = S3Container.newId())) else it
+        }
+        val items = containers().toMutableList()
+        val index = items.indexOfFirst { it.id == normalized.id }
+        if (index >= 0) items[index] = normalized else items += normalized
+        saveContainersLocked(items)
+        if (selected() == null) select(normalized.id)
+        notifyChangedLocked()
+        normalized
+    }
+
+    fun delete(id: String) = synchronized(lock) {
+        saveContainersLocked(containers().filterNot { it.id == id })
+        if (selectedId() == id) select(containers().firstOrNull { it.id != id }?.id)
+        notifyChangedLocked()
+    }
+
+    fun updateUsage(id: String, usedBytes: Long): LibraryContainerConfig? = synchronized(lock) {
+        val items = containers().toMutableList()
+        val index = items.indexOfFirst { it.id == id }
+        if (index < 0) return@synchronized null
+        val current = items[index]
+        val capacityBytes = current.container.capacityBytes()
+        val updated = current.copy(
+            container = current.container.copy(
+                usedBytes = usedBytes.coerceAtLeast(0),
+                lastRefreshTime = System.currentTimeMillis(),
+                isFull = capacityBytes?.let { usedBytes >= it } ?: false
+            )
+        )
+        items[index] = updated
+        saveContainersLocked(items)
+        updated
+    }
+
+    fun matchForSource(sourceUrl: String?): LibraryContainerConfig? {
+        return enabledContainers().firstOrNull { it.matchesSource(sourceUrl) }
+            ?: selected()?.takeIf { it.matchesSource(sourceUrl) }
+    }
+
+    fun displayLabel(config: LibraryContainerConfig?): String {
+        val container = config?.container
+        return container?.name?.takeIf { it.isNotBlank() }
+            ?: container?.bucket?.takeIf { it.isNotBlank() }
+            ?: config?.id.orEmpty()
+    }
+
+    private fun saveContainersLocked(items: List<LibraryContainerConfig>) {
+        appCtx.putPrefString(PreferKey.libraryS3Containers, GSON.toJson(items.map { it.normalized() }))
+    }
+
+    private fun selections(): Map<String, String> {
+        return GSON.fromJsonObject<Map<String, String>>(appCtx.getPrefString(PreferKey.libraryS3ContainerSelections))
+            .getOrDefault(emptyMap())
+    }
+
+    private fun saveSelectionsLocked(selections: Map<String, String>) {
+        appCtx.putPrefString(PreferKey.libraryS3ContainerSelections, GSON.toJson(selections))
+    }
+
+    private fun notifyChangedLocked() {
+        LibraryCloudSync.clearSessions()
+        postEvent(EventBus.LIBRARY_CONTAINER_CHANGED, true)
+    }
+}

@@ -1,1 +1,265 @@
-IyB4cGF0aCDot6/lvoTooajovr7lvI/or6bop6MKCl/ms6jvvJrmnKzmlofmiYDmnInku6PnoIHlnYfpgJrov4cgQ2hyb21lKOeJiOacrCAxMjMuMC42MzEyLjg2KSDpqozor4FfCgo+IFhQYXRoIOinhOiMg+S4reWumuS5ieS6hiAxMyDnp43kuI3lkIznmoTovbTvvIhheGVz77yJ44CCICAKPiDovbTooajnpLrkuI7lhYPntKDnmoTlhbPns7vvvIzlubbnlKjkuo7lrprkvY3lhYPntKDmoJHkuIrnm7jlr7nkuo7or6XlhYPntKDnmoTlhYPntKDjgIIKCi0gICBgbmFtZXNwYWNlYO+8iOS4jeaUr+aMge+8iQotICAgYGF0dHJpYnV0ZWAg5YWD57Sg55qE5bGe5oCn44CC5a6D5Y+v5Lul57yp5YaZ5Li6IGBAYAotICAgYHNlbGZgIOihqOekuuWFg+e0oOacrOi6q+OAguWug+WPr+S7pee8qeWGmeS4uiBgLmAKLSAgIGBwYXJlbnRgIOW9k+WJjeWFg+e0oOeahOeItuWFg+e0oOOAguWug+WPr+S7pee8qeWGmeS4uiBgLi5gCi0gICBgY2hpbGRgIOW9k+WJjeWFg+e0oOeahOWtkOWFg+e0oOOAggotICAgYGFuY2VzdG9yYCDlvZPliY3lhYPntKDnmoTmiYDmnInnm7TlsZ7npZblhYjjgIIKLSAgIGBhbmNlc3Rvci1vci1zZWxmYCDlvZPliY3lhYPntKDlj4rlhbbmiYDmnInnm7TlsZ7npZblhYjjgIIKLSAgIGBkZXNjZW5kYW50YCDlvZPliY3lhYPntKDnmoTmiYDmnInpgJLlvZLlrZDlhYPntKDjgIIKLSAgIGBkZXNjZW5kYW50LW9yLXNlbGZgIOW9k+WJjeWFg+e0oOWPiuWFtuaJgOaciemAkuW9kuWtkOWFg+e0oOOAggotICAgYGZvbGxvd2luZ2Ag5b2T5YmN5YWD57Sg5LmL5ZCO5Ye6546w55qE5omA5pyJ5YWD57Sg44CC5peg6KeG5YWD57Sg5bGC57qn77yM5L2G5LiN5ZCr55u05bGe5ZCO5Luj44CCCi0gICBgZm9sbG93aW5nLXNpYmxpbmdgIOW9k+WJjeWFg+e0oOS5i+WQjuWHuueOsOeahOaJgOacieWQjOe6p+WFg+e0oOOAggotICAgYHByZWNlZGluZ2Ag5b2T5YmN5YWD57Sg5LmL5YmN5Ye6546w55qE5omA5pyJ5YWD57Sg44CC5peg6KeG5YWD57Sg5bGC57qn77yM5L2G5LiN5ZCr55u05bGe56WW5YWI44CCCi0gICBgcHJlY2VkaW5nLXNpYmxpbmdgIOW9k+WJjeWFg+e0oOS5i+WJjeWHuueOsOeahOaJgOacieWQjOe6p+WFg+e0oOOAggoKYGBganMKLy8g6L2055qE55So5rOVLT4g6L205ZCNOjrooajovr7lvI8KLy8g5L6LOgo+ICR4KCcvL2JvZHkvYW5jZXN0b3Itb3Itc2VsZjo6KicpCjwgW2JvZHksIGh0bWxdCmBgYAoKIyMjIyDkuIDjgIF4cGF0aCDooajovr7lvI/nmoTln7rmnKzmoLzlvI8KCj4geHBhdGgg6YCa6L+HIui3r+W+hOihqOi+vuW8jyLvvIhQYXRoIEV4cHJlc3Npb27vvInmnaXpgInlj5blhYPntKDjgIIgIAo+IOWcqOW9ouW8j+S4iu+8jCLot6/lvoTooajovr7lvI8i5LiO5Lyg57uf55qE5paH5Lu257O757uf6Z2e5bi457G75Ly844CCCgpgYGB0eHQKIyAiLyLmlpzmnaDkvZzkuLrot6/lvoTlhoXpg6jnmoTliIblibLnrKbjgIIKIyDlkIzkuIDkuKrlhYPntKDmnInnu53lr7not6/lvoTlkoznm7jlr7not6/lvoTkuKTnp43lhpnms5XjgIIKIyDnu53lr7not6/lvoTlv4XpobvnlKgiLyLotbfpppbvvIzlkI7pnaLntKfot5/moLnlhYPntKDvvIzmr5TlpoIvc3RlcC9zdGVwLy4uLuOAggojIOebuOWvuei3r+W+hOWImeaYr+mZpOS6hue7neWvuei3r+W+hOS7peWklueahOWFtuS7luWGmeazle+8jOavlOWmgiBzdGVwL3N0ZXDvvIzkuZ/lsLHmmK/kuI3kvb/nlKgiLyLotbfpppbjgIIKIyAiLiLooajnpLrlvZPliY3lhYPntKDjgIIKIyAiLi4i6KGo56S65b2T5YmN5YWD57Sg55qE54i25YWD57SgCmBgYAoKIyMjIOS6jOOAgemAieWPluWFg+e0oOeahOWfuuacrOinhOWImQoKYGBgdHh0Ci0gIi8i77ya6KGo56S66YCJ5Y+W5qC55YWD57SgCi0gIi8vIu+8muihqOekuumAieWPluS7u+aEj+S9jee9rueahOafkOS4quWFg+e0oAotIG5vZGVuYW1l77ya6KGo56S66YCJ5oyH5a6a5ZCN56ew55qE5YWD57SgCi0gIkAi77yaIOihqOekuumAieWPluafkOS4quWxnuaApwpgYGAKCiMjIyDkuInjgIHpgInlj5blhYPntKDnmoTlrp7kvosKCmBgYGh0bWwKPCFET0NUWVBFIGh0bWw+CjxodG1sPgogICAgPGhlYWQ+CiAgICAgICAgPG1ldGEgY2hhcnNldD0idXRmLTgiIC8+CiAgICAgICAgPHRpdGxlPuagh+mimDwvdGl0bGU+CiAgICAgICAgPG1ldGEgcHJvcGVydHk9YXV0aG9yIiBjb250ZW50PSLkvZzogIUiIC8+CiAgICA8L2hlYWQ+CiAgICA8Ym9keT4KICAgICAgICA8ZGl2PgogICAgICAgICAgICA8dGl0bGUgbGFuZz0iZW5nIj5IYXJyeSBQb3R0ZXI8L3RpdGxlPgogICAgICAgICAgICA8cD4yOS4zOTwvcD4KICAgICAgICAgICAgPHA+dXNkPC9wPgogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXY+CiAgICAgICAgICAgIDx0aXRsZSBsYW5nPSJjbiI+Q3Bw6auY57qn57yW56iLPC90aXRsZT4KICAgICAgICAgICAgPHA+MzkuOTU8L3A+CiAgICAgICAgICAgIDxwPnJtYjwvcD4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGlkPSJsaXN0Ij4KICAgICAgICAgICAgPGRsPgogICAgICAgICAgICAgICAgPGRkPjxhIGhyZWY9Ii8xIj7kuIA8L2E+PC9kZD4KICAgICAgICAgICAgICAgIDxkZD48YSBocmVmPSIvMiI+5LqMPC9hPjwvZGQ+CiAgICAgICAgICAgICAgICA8ZGQ+PGEgaHJlZj0iLzMiPuS4iTwvYT48L2RkPgogICAgICAgICAgICA8L2RsPgogICAgICAgIDwvZGl2PgogICAgPC9ib2R5Pgo8L2h0bWw+CmBgYAoKYGBganMKLy8g5L6LMQo+ICR4KCcvJykgLy8g6YCJ5Y+W5qC55YWD57SgLOi/lOWbnuWMheWQq+iiq+mAieS4reWFg+e0oOeahOaVsOe7hOOAggo8IFtkb2N1bWVudF0KLy8g5L6LMgo+ICR4KCcvaHRtbCcpIC8vIOmAieWPluagueWFg+e0oOS4i+eahOaJgOaciSBodG1sIOWtkOWFg+e0oO+8jOi/meaYr+e7neWvuei3r+W+hOWGmeazleOAggo8IFtodG1sXQovLyDkvoszCj4gJHgoJ2h0bWwvaGVhZC9tZXRhJykgLy8g6YCJ5Y+WIGhlYWQg5YWD57Sg5LiL55qE5omA5pyJIG1ldGEg5YWD57Sg77yM6L+Z5piv55u45a+56Lev5b6E5YaZ5rOV44CCCjwgW21ldGEsIG1ldGFdICAvLyA8bWV0YSBjaGFyc2V0PSJ1dGYtOCI+LCA8bWV0YSBwcm9wZXJ0eT0iYXV0aG9yIiBjb250ZW50PSLkvZzogIUiPgovLyDkvos0Cj4gJHgoJy8vcCcpIC8vIOmAieWPluaJgOaciSBwIOWFg+e0oO+8jOS4jeeuoeWug+S7rOWcqOWTqumHjAo8IFtwLCBwLCBwLCBwXSAvLyA8cD4yOS4zOTwvcD4sIDxwPnVzZDwvcD4sIDxwPjM5Ljk1PC9wPiwgPHA+cm1iPC9wPgovLyDkvos1Cj4gJHgoJ2h0bWwvYm9keS8vYScpIC8vIOmAieWPliBib2R5IOWFg+e0oOS4i+eahOaJgOaciSBhIOWFg+e0oAo8IFthLCBhLCBhXSAvLyA8YSBocmVmPSIvMSI+5LiAPC9hPiwgPGEgaHJlZj0iLzIiPuS6jDwvYT4sIDxhIGhyZWY9Ii8zIj7kuIk8L2E+Ci8vIOS+izYKPiAkeCgnLy9AbGFuZycpIC8vIOmAieWPluaJgOacieWQjeS4uiBsYW5nIOeahOWxnuaAp+OAggo8IFtsYW5nLCBsYW5nXSAvLyBsYW5nPSJlbmciLCBsYW5nPSJjbiIKPiAkeCgnaHRtbC9oZWFkL21ldGEvQGNvbnRlbnQnKSAvLyDpgInlj5YgaGVhZCDlhYPntKDkuIvmiYDmnIkgbWV0YSDlhYPntKDnmoQgY29udGVudCDlsZ7mgKfjgIIKPCBbY29udGVudF0gLy8gY29udGVudD0i5L2c6ICFIgovLyDkvos3Cj4gJHgoJy8vbWV0YS8uLicpIC8vIOmAieWPluaJgOaciSBtZXRhIOWFg+e0oOeahOeItuWFg+e0oOOAgu+8iOebuOWQjOeahOe7k+aenOWPquS8mui/lOWbnuS4gOS4qu+8iQo8IFtoZWFkXSAvLyA8aGVhZD4uLi48L2hlYWQ+CmBgYAoKIyMjIOWbm+OAgXhwYXRoIOeahOiwk+ivreadoeS7tu+8iFByZWRpY2F0Ze+8iQoKPiDmiYDosJMi6LCT6K+t5p2h5Lu2Iu+8jOWwseaYr+Wvuei3r+W+hOihqOi+vuW8j+eahOmZhOWKoOadoeS7tuOAgiAgCj4g5omA5pyJ55qE6ZmE5Yqg5p2h5Lu277yM6YO95YaZ5Zyo5pa55ous5Y+3IGBbXWAg5Lit77yM55So5LqO5a+55YWD57Sg6L+b5LiA5q2l55qE562b6YCJ44CCCj4g5pa55ous5Y+35YaF55qE6KGo6L6+5byP57uT5p6c5Li6IHRydWUg55qE5YWD57Sg5omN5Lya6KKr6YCJ5Y+W44CCCgpgYGBqcwovLyDkvos4Cj4gJHgoJ2h0bWwvaGVhZC9tZXRhWzFdJykgLy8gIOmAieWPliBoZWFkIOWFg+e0oOS4i+eahOesrOS4gOS4qiBtZXRhIOWFg+e0oAo8IFttZXRhXSAvLyA8bWV0YSBjaGFyc2V0PSJ1dGYtOCI+Cj4gJHgoJy8vcFsxXScpIC8vIOmAieWPluaJgOacieWFg+e0oOS4i+eahOesrOS4gOS4qiBwIOWFg+e0oAo8IFtwLCBwXSAvLyA8cD4yOS4zOTwvcD4sIDxwPjM5Ljk1PC9wPgovLyDkvos5Cj4gJHgoJ2h0bWwvaGVhZC9tZXRhW2xhc3QoKV0nKSAvLyDpgInlj5YgaGVhZCDlhYPntKDkuIvnmoTmnIDlkI7kuIDkuKogbWV0YSDlhYPntKAKPCBbbWV0YV0gLy8gPG1ldGEgcHJvcGVydHk9ImF1dGhvciIgY29udGVudD0i5L2c6ICFIj4KLy8g5L6LMTAKPiAkeCgnaHRtbC9oZWFkL21ldGFbbGFzdCgpLTFdJykgLy8g6YCJ5Y+WIGhlYWQg5YWD57Sg5LiL55qE5YCS5pWw56ys5LqM5LiqIG1ldGEg5YWD57SgCjwgW21ldGFdIC8vIDxtZXRhIGNoYXJzZXQ9InV0Zi04Ij4KLy8g5L6LMTEKPiAkeCgnaHRtbC9oZWFkL21ldGFbcG9zaXRpb24oKT4xXScpIC8vIOmAieWPliBoZWFkIOWFg+e0oOS4i+eahOmZpOS6huesrOS4gOS4quWFg+e0oOWklueahOaJgOaciSBtZXRhIOWFg+e0oAo8IFttZXRhXSAvLyA8bWV0YSBwcm9wZXJ0eT0iYXV0aG9yIiBjb250ZW50PSLkvZzogIUiPgovLyDkvosxMgo+ICR4KCcvL3RpdGxlW0BsYW5nXScpIC8vIOmAieWPluaJgOacieWFt+aciWxhbmflsZ7mgKfnmoR0aXRsZeWFg+e0oOOAggo8IFt0aXRsZSwgdGl0bGVdIC8vIDx0aXRsZSBsYW5nPSJlbmciPkhhcnJ5IFBvdHRlcjwvdGl0bGU+LCA8dGl0bGUgbGFuZz0iY24iPkNwcOmrmOe6p+e8lueoizwvdGl0bGU+Ci8vIOS+izEzCj4gJHgoJy8vdGl0bGVbQGxhbmc9ImVuZyJdJykgLy8g6YCJ5Y+W5omA5pyJbGFuZ+WxnuaAp+eahOWAvOetieS6jiJlbmci55qEdGl0bGXlhYPntKDjgIIKPCBbdGl0bGVdIC8vIDx0aXRsZSBsYW5nPSJlbmciPkhhcnJ5IFBvdHRlcjwvdGl0bGU+Ci8vIOS+izE0Cj4gJHgoJy9odG1sL2JvZHkvZGl2W2RsXScpIC8vIOmAieaLqSBib2R5IOeahCBkaXYg5a2Q5YWD57Sg77yM5LiU6KKr6YCJ5LitIOeahCBkaXYg5YWD57Sg5b+F6aG75bim5pyJIGRsIOWtkOWFg+e0oOOAggo8IFtkaXZdIC8vIDxkaXYgaWQ9Imxpc3QiPjxkbCBpZD0ibGlzdCI+Li4uPC9kbD48L2Rpdj4KLy8g5L6LMTUKPiAkeCgnL2h0bWwvYm9keS9kaXZbcD4zNS4wMF0nKSAvLyDpgInlj5YgYm9keSDnmoQgZGl2IOWtkOWFg+e0oO+8jOS4lOiiq+mAieS4rSBkaXYg5YWD57Sg55qEIHAg5a2Q5YWD57Sg55qE5YC85b+F6aG75aSn5LqOIDM1LjAw44CCCjwgW2Rpdl0gLy8gPGRpdj48dGl0bGUgbGFuZz0iY24iPkNwcOmrmOe6p+e8lueoizwvdGl0bGU+PHA+MzkuOTU8L3A+PHA+cm1iPC9wPjwvZGl2Pgo+ICR4KCcvaHRtbC9ib2R5L2RpdltwPSJybWIiXScpIC8vIOmAieWPliBib2R5IOeahCBkaXYg5a2Q5YWD57Sg77yM5LiU6KKr6YCJ5LitIGRpdiDlhYPntKDnmoQgcCDlrZDlhYPntKDnmoTlgLzlv4XpobvnrYnkuo4gInJtYiLjgIIKPCBbZGl2XSAvLyA8ZGl2Pjx0aXRsZSBsYW5nPSJjbiI+Q3Bw6auY57qn57yW56iLPC90aXRsZT48cD4zOS45NTwvcD48cD5ybWI8L3A+PC9kaXY+Ci8vIOS+izE2Cj4gJHgoJy9odG1sL2JvZHkvZGl2W3A9InJtYiJdL3RpdGxlJykgLy8g5Zyo5L6LMTTnu5Pmnpzpm4bkuK3vvIzpgInmi6l0aXRsZeWtkOWFg+e0oOOAggo8IFt0aXRsZV0gLy8gPHRpdGxlIGxhbmc9ImNuIj5DcHDpq5jnuqfnvJbnqIs8L3RpdGxlPgovLyDkvosxNwo+ICR4KCcvaHRtbC9ib2R5L2Rpdi9wWy4+MzUuMDBdJykgLy8g6YCJ5oup5YC85aSn5LqOIDM1LjAwIOeahCAiL2h0bWwvYm9keS9kaXYiIOeahCBwIOWtkOWFg+e0oOOAggo8IFtwXSAvLyA8cD4zOS45NTwvcD4KYGBgCgojIyMg5LqU44CB6YCa6YWN56ymCgotICAgYFwqYCDooajnpLrljLnphY3ku7vkvZXlhYPntKDjgIIKLSAgIGBAXCpgIOihqOekuuWMuemFjeS7u+S9leWxnuaAp+WQjeOAggoKYGBganMKLy8g5L6LMTgKPiAkeCgnLy8qJykgLy8g6YCJ5Y+W5omA5pyJ5YWD57Sg77yM57uT5p6c5Lul6YCS5b2S6aG65bqP6L+U5ZueCjwgW2h0bWwsIGhlYWQsIG1ldGEsIHRpdGxlLCBtZXRhLCBib2R5LCBkaXYsIHRpdGxlLCBwLCBwLCBkaXYsIHRpdGxlLCBwLCBwLCBkaXYsIGRsLCBkZCwgYSwgZGQsIGEsIGRkLCBhXQovLyDkvosxOQo+ICR4KCcvKi8qJykgLy8g6YCJ5Y+W5omA5pyJ56ys5LqM5bGC55qE5YWD57SgCjwgW2hlYWQsIGJvZHldIC8vIDxoZWFkPi4uLjwvaGVhZD4sIDxib2R5Pi4uLjwvYm9keT4KLy8g5L6LMjAKPiAkeCgnLy9kbFtAaWQ9Imxpc3QiXS8qJykgLy8g6YCJ5Y+WIGlkPSJsaXN0IiDnmoQgZGwg5YWD57Sg55qE5omA5pyJ5a2Q5YWD57Sg44CCCjwgW2RkLCBkZCwgZGRdIC8vIDxkZD48YSBocmVmPSIvMSI+5LiAPC9hPjwvZGQ+LCA8ZGQ+PGEgaHJlZj0iLzIiPuS6jDwvYT48L2RkPiwgPGRkPjxhIGhyZWY9Ii8zIj7kuIk8L2E+PC9kZD4KLy8g5L6LMjEKPiAkeCgnLy90aXRsZVtAKl0nKSAvLyDpgInlj5bmiYDmnInluKbmnInlsZ7mgKfnmoQgdGl0bGUg5YWD57Sg44CCCjwgW3RpdGxlLCB0aXRsZV0gLy8gPHRpdGxlIGxhbmc9ImVuZyI+SGFycnkgUG90dGVyPC90aXRsZT4sIDx0aXRsZSBsYW5nPSJjbiI+Q3Bw6auY57qn57yW56iLPC90aXRsZT4KYGBgCgojIyMg5YWt44CB6YCJ5oup5aSa5Liq6Lev5b6ECgotICAg55SoIGB8YCDlkIjlubblpJrkuKrooajovr7lvI/nmoTpgInlj5bnu5PmnpzjgIIKCmBgYGpzCi8vIOS+izIyCj4gJHgoJy8vdGl0bGUgfCAvL2EnKSAvLyDpgInlj5bmiYDmnIkgdGl0bGUg5ZKMIGEg5YWD57Sg44CCCjwgW3RpdGxlLCB0aXRsZSwgdGl0bGUsIGEsIGEsIGFdCgpgYGAKCiMjIyDkuIPjgIF4cGF0aCDnmoTlh73mlbAKCj4geHBhdGgg5Ye95pWw55qE5Y+C5pWw5Y+v5Lul5piv6Z2Z5oCB5a2X56ym5Liy5oiW6KGo6L6+5byP77yM5LiU5Ye95pWw5Y+v5Lul5bWM5aWX6LCD55So44CCICAKPiB4cGF0aCDnmoTntKLlvJXlnYfku44x5byA5aeL77yM6ICM5LiN5piv5LuOMOW8gOWni+OAggoKYGBganMKLy8gYm9vbGVhbihleHByZXNzaW9uKSDlsIbooajovr7lvI/pgInlj5bnmoTnu5PmnpzovazmjaLkuLrluIPlsJTlgLzjgIIKPiAkeCgnYm9vbGVhbigvL3RpdGxlKScpCjwgdHJ1ZQovLyBudW1iZXIoW29iamVjdF0pIOWwhuihqOi+vuW8j+mAieWPlueahOe7k+aenOi9rOaNouS4uuaVsOWtl+OAgihIVE1M5YWD57Sg5YaF5a656buY6K6k5Z2H5Li65a2X56ym5LiyKQo+ICR4KCdudW1iZXIoLy9wWzFdKScpCjwgMjkuMzkKLy8gcm91bmQoZGVjaW1hbCkg5bCG5pWw5a2X5Y+C5pWw6L2s5o2i5Li65pW05pWw5bm25Zub6IiN5LqU5YWl44CCCj4gJHgoJ3JvdW5kKC8vcFsxXSknKQo8IDI5Ci8vIGNlaWxpbmcobnVtYmVyKSDlsIbmlbDlrZflj4LmlbDovazmjaLkuLrmlbTmlbDlubblkJHkuIrlj5bmlbTjgIJjZWlsaW5nKDUuMik9Ngo+ICR4KCdjZWlsaW5nKC8vcFsxXSknKSAvLyDku4Xkvb/nlKjljLnphY3ooajovr7lvI/nmoTnrKzkuIDkuKrlhYPntKAKPCAzMAovLyBmbG9vcihudW1iZXIpIOWwhuaVsOWtl+WPguaVsOi9rOaNouS4uuaVtOaVsOW5tuWQkeS4i+WPluaVtOOAgmZsb29yKDUuOCk9NQo+ICR4KCdmbG9vcigvL3BbMV0pJykKPCAyOQovLyBjb25jYXQoIHN0cmluZzEsIHN0cmluZzIgWyxzdHJpbmduXSogKSDlrZfnrKbkuLLmi7zmjqXvvIzlj4LmlbDkuLrpnZnmgIHlrZfnrKbkuLLmiJbooajovr7lvI8KPiAkeCgnY29uY2F0KCJjb3N0OiIsIC8vcFsxXSwgLy9wWzJdKScpIC8vIOS7heS9v+eUqOWMuemFjeihqOi+vuW8j+eahOesrOS4gOS4quWFg+e0oAo8ICdjb3N0OjI5LjM5dXNkJwovLyBjb250YWlucyhoYXlzdGFjaywgbmVlZGxlKSDliKTmlq0gaGF5c3RhY2sg5piv5ZCm5YyF5ZCrIG5lZWRsZe+8jOi/lOWbniBib29sZWFuCj4gJHgoJ2NvbnRhaW5zKC8vcFsxXSwgIjI5LjM5IiknKSAvLyDku4Xkvb/nlKjljLnphY3ooajovr7lvI/nmoTnrKzkuIDkuKrlhYPntKAKPCB0cnVlCj4gJHgoJy8vdGl0bGVbY29udGFpbnMoLiwgIkhhcnJ5IildJykgLy8g6YCJ5Y+W5YaF5a655Lit5YyF5ZCrICJIYXJyeSIg55qEIHRpdGxlIOWFg+e0oOOAggo8IFt0aXRsZV0gLy8gPHRpdGxlIGxhbmc9ImVuZyI+SGFycnkgUG90dGVyPC90aXRsZT4KLy8gY291bnQoIG5vZGUtc2V0ICkg57uf6K6h6KGo6L6+5byP6YCJ5Y+W55qE5YWD57Sg5Liq5pWw44CCCj4gJHgoJ2NvdW50KC8vcCknKQo8IDQKLy8gaWQoZXhwcmVzc2lvbikg5qC55o2uIGlkIOWxnuaAp+mAieWPluWFg+e0oO+8jOiLpeWPguaVsOS4uuihqOi+vuW8j++8jOWwhuiOt+WPluihqOi+vuW8j+e7k+aenOS9nOS4umlk5p+l6K+i44CCCj4gJHgoJ2lkKC8vZGwvQGlkKScpIC8vIOetieaViOS6jiAkeCgnaWQoImxpc3QiKScpCjwgW2RsI2xpc3RdIC8vIDxkbCBpZD0ibGlzdCI+Li4uPC9kbD4KLy8gbGFzdCgpIOi/lOWbnuW9k+WJjei3r+W+hOihqOi+vuW8j+WMuemFjeeahOWQjOe6p+WFg+e0oOmbhuWQiOeahOaIkOWRmOaVsOmHj+OAggo+ICR4KCcvL3BbbGFzdCgpXScpCjwgW3AsIHBdIC8vIDxwPnVzZDwvcD4sIDxwPnJtYjwvcD4KLy8gbmFtZShbbm9kZS1zZXRdKSDov5Tlm57ooajovr7lvI/pgInlj5bpm4blkIjnmoTpppbkuKrmiJDlkZjluKblkb3lkI3nqbrpl7TnmoTlhYPntKDlkI3vvIxIVE1M5Lit5LiObG9jYWwtbmFtZShbbm9kZS1zZXRdKeetieS7t+OAggovLyBsb2NhbC1uYW1lKFtub2RlLXNldF0pIOi/lOWbnuihqOi+vuW8j+mAieWPlumbhuWQiOeahOmmluS4quaIkOWRmOacrOWcsOWFg+e0oOWQjeOAggo+ICR4KCdsb2NhbC1uYW1lKC8vKltAaWRdKScpIC8vCjwgJ2RsJwovLyBuYW1lc3BhY2UtdXJpKFtub2RlLXNldF0pIOiOt+WPlumAieWumuiKgueCuembhuS4reesrOS4gOS4quiKgueCueeahOWRveWQjeepuumXtFVSSeOAggo+ICR4KCduYW1lc3BhY2UtdXJpKC8vZGl2KScpCjwgJ2h0dHA6Ly93d3cudzMub3JnLzE5OTkveGh0bWwnIC8vIEhUTUzpgJrluLjpg73ov5Tlm57ov5nkuKrlm7rlrprlgLwKLy8gbm9ybWFsaXplLXNwYWNlKFtzdHJpbmddKSDljrvmlofmnKzlhoXlrrnkuK3nmoTliY3lkI7nqbrnmb3ku6Xlj4rlsIblhoXpg6jov57nu63nmoTnqbrnmb3mm7/mjaLkuLrljZXkuKrnqbrmoLwKPiAkeCgnbm9ybWFsaXplLXNwYWNlKCIgIHRlc3QgICAgc3RyaW5nICAgIiknKQo8ICd0ZXN0IHN0cmluZycKLy8gbm90KGV4cHJlc3Npb24pIOi/lOWbnuihqOi+vuW8j+eahOW4g+WwlOWPjeWAvOOAggo+ICR4KCcvL3RpdGxlW25vdChAbGFuZyldJykKPCBbdGl0bGVdIC8vIDx0aXRsZT7moIfpopg8L3RpdGxlPgovLyBwb3NpdGlvbigpIOi/lOWbnumAieWumuWFg+e0oOWkhOS6jui3r+W+hOihqOi+vuW8j+WMuemFjeeahOWQjOe6p+WFg+e0oOmbhuWQiOS4reeahOS9jee9ruOAggo+ICR4KCcvL21ldGFbcG9zaXRpb24oKT0yXScpCjwgW21ldGFdIC8vIDxtZXRhIHByb3BlcnR5PWF1dGhvciIgY29udGVudD0i5L2c6ICFIiAvPgovLyBzdGFydHMtd2l0aChoYXlzdGFjaywgbmVlZGxlKSDmo4Dmn6Xmn5DkuKrlrZfnrKbkuLIgaGF5c3RhY2sg5piv5ZCm5Lul5Y+m5LiA5Liq5a2X56ym5LiyIG5lZWRsZSDlvIDlp4vjgIIKPiAkeCgnLy90aXRsZVtzdGFydHMtd2l0aCguLCAiQ3BwIildJykKPCBbdGl0bGVdIC8vIDx0aXRsZSBsYW5nPSJjbiI+Q3Bw6auY57qn57yW56iLPC90aXRsZV0KLy8gc3RyaW5nKFtvYmplY3RdKSDlsIbnu5nlrprlj4LmlbDovazmjaLkuLrlrZfnrKbkuLIKPiAkeCgnc3RyaW5nKC8vcCknKQo8ICcyOS4zOScKLy8gc3RyaW5nLWxlbmd0aChbc3RyaW5nXSkg6L+U5Zue57uZ5a6a5a2X56ym5Liy55qE5a2X56ym5pWw6YePCj4gJHgoJ3N0cmluZy1sZW5ndGgoc3RyaW5nKC8vcCkpJykKPCA1Ci8vIHN1YnN0cmluZyhzdHJpbmcsIHN0YXJ0WywgbGVuZ3RoXSkg5oiq5Y+W5a2X56ym5LiyCj4gJHgoJ3N1YnN0cmluZyhzdHJpbmcoLy9wKSwgMSwgMyknKQo8ICcyOS4nCi8vIHN1YnN0cmluZy1hZnRlcihoYXlzdGFjaywgbmVlZGxlKSDov5Tlm57lrZfnrKbkuLIgaGF5c3RhY2sg5Lit56ys5LiA5LiqIG5lZWRsZSDkuYvlkI7nmoTlrZfnrKbkuLLjgIIKPiAkeCgnc3Vic3RyaW5nLWFmdGVyKHN0cmluZygvL3ApLCAiLiIpJykKPCAnMzknCi8vIHN1YnN0cmluZy1iZWZvcmUoaGF5c3RhY2ssIG5lZWRsZSkg6L+U5Zue5a2X56ym5LiyIGhheXN0YWNrIOS4reesrOS4gOS4qiBuZWVkbGUg5LmL5YmN55qE5a2X56ym5Liy44CCCj4gJHgoJ3N1YnN0cmluZy1iZWZvcmUoc3RyaW5nKC8vcCksICIuIiknKQo8ICcyOScKLy8gc3VtKFtub2RlLXNldF0pIOWvuee7meWumumbhuWQiOeahOaVsOWtl+axguWSjOOAguiLpee7meWumumbhuWQiOS4reWtmOWcqOmdnuaVsOWtl++8jOWImei/lOWbniBOYU4KPiAkeCgnc3VtKC8vcFsxXSknKQo8IDY5LjM0Ci8vIHRyYW5zbGF0ZShzdHJpbmcsICJhYmMiLCAiWFlaIikg5L6d5qyh5pu/5o2iIHN0cmluZyDkuK3lh7rnjrDnmoQgYeOAgWLjgIFjIOS4uuWvueW6lOS9jee9rueahCBY44CBWeOAgVrjgIIKLy8g6Iul56ys5LiJ5Liq5Y+C5pWw5Lit55qE5a2X56ym5bCR5LqO56ys5LqM5Liq5Y+C5pWw77yM6YKj5LmI5Zyo56ys5LiA5Liq5Y+C5pWw5Lit55u45bqU55qE5a2X56ym5bCG6KKr5Yig6Zmk44CCCj4gJHgoJ3RyYW5zbGF0ZSgiYWFiYmNjMTEyMjMzIiwgImFjMiIsICJWOCIpJykKPCAnVlZiYjg4MTEzMycKLy8gdHJ1ZSgpIOihqOekuuWHveaVsOS4reeahCB0cnVlIOW4g+WwlOWAvAovLyBmYWxzZSgpIOihqOekuuWHveaVsOS4reeahCBmYWxzZSDluIPlsJTlgLwKYGBgCg==
+# xpath 路径表达式详解
+
+_注：本文所有代码均通过 Chrome(版本 123.0.6312.86) 验证_
+
+> XPath 规范中定义了 13 种不同的轴（axes）。  
+> 轴表示与元素的关系，并用于定位元素树上相对于该元素的元素。
+
+-   `namespace`（不支持）
+-   `attribute` 元素的属性。它可以缩写为 `@`
+-   `self` 表示元素本身。它可以缩写为 `.`
+-   `parent` 当前元素的父元素。它可以缩写为 `..`
+-   `child` 当前元素的子元素。
+-   `ancestor` 当前元素的所有直属祖先。
+-   `ancestor-or-self` 当前元素及其所有直属祖先。
+-   `descendant` 当前元素的所有递归子元素。
+-   `descendant-or-self` 当前元素及其所有递归子元素。
+-   `following` 当前元素之后出现的所有元素。无视元素层级，但不含直属后代。
+-   `following-sibling` 当前元素之后出现的所有同级元素。
+-   `preceding` 当前元素之前出现的所有元素。无视元素层级，但不含直属祖先。
+-   `preceding-sibling` 当前元素之前出现的所有同级元素。
+
+```js
+// 轴的用法-> 轴名::表达式
+// 例:
+> $x('//body/ancestor-or-self::*')
+< [body, html]
+```
+
+#### 一、xpath 表达式的基本格式
+
+> xpath 通过"路径表达式"（Path Expression）来选取元素。  
+> 在形式上，"路径表达式"与传统的文件系统非常类似。
+
+```txt
+# "/"斜杠作为路径内部的分割符。
+# 同一个元素有绝对路径和相对路径两种写法。
+# 绝对路径必须用"/"起首，后面紧跟根元素，比如/step/step/...。
+# 相对路径则是除了绝对路径以外的其他写法，比如 step/step，也就是不使用"/"起首。
+# "."表示当前元素。
+# ".."表示当前元素的父元素
+```
+
+### 二、选取元素的基本规则
+
+```txt
+- "/"：表示选取根元素
+- "//"：表示选取任意位置的某个元素
+- nodename：表示选指定名称的元素
+- "@"： 表示选取某个属性
+```
+
+### 三、选取元素的实例
+
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <title>标题</title>
+        <meta property=author" content="作者" />
+    </head>
+    <body>
+        <div>
+            <title lang="eng">Harry Potter</title>
+            <p>29.39</p>
+            <p>usd</p>
+        </div>
+        <div>
+            <title lang="cn">Cpp高级编程</title>
+            <p>39.95</p>
+            <p>rmb</p>
+        </div>
+        <div id="list">
+            <dl>
+                <dd><a href="/1">一</a></dd>
+                <dd><a href="/2">二</a></dd>
+                <dd><a href="/3">三</a></dd>
+            </dl>
+        </div>
+    </body>
+</html>
+```
+
+```js
+// 例1
+> $x('/') // 选取根元素,返回包含被选中元素的数组。
+< [document]
+// 例2
+> $x('/html') // 选取根元素下的所有 html 子元素，这是绝对路径写法。
+< [html]
+// 例3
+> $x('html/head/meta') // 选取 head 元素下的所有 meta 元素，这是相对路径写法。
+< [meta, meta]  // <meta charset="utf-8">, <meta property="author" content="作者">
+// 例4
+> $x('//p') // 选取所有 p 元素，不管它们在哪里
+< [p, p, p, p] // <p>29.39</p>, <p>usd</p>, <p>39.95</p>, <p>rmb</p>
+// 例5
+> $x('html/body//a') // 选取 body 元素下的所有 a 元素
+< [a, a, a] // <a href="/1">一</a>, <a href="/2">二</a>, <a href="/3">三</a>
+// 例6
+> $x('//@lang') // 选取所有名为 lang 的属性。
+< [lang, lang] // lang="eng", lang="cn"
+> $x('html/head/meta/@content') // 选取 head 元素下所有 meta 元素的 content 属性。
+< [content] // content="作者"
+// 例7
+> $x('//meta/..') // 选取所有 meta 元素的父元素。（相同的结果只会返回一个）
+< [head] // <head>...</head>
+```
+
+### 四、xpath 的谓语条件（Predicate）
+
+> 所谓"谓语条件"，就是对路径表达式的附加条件。  
+> 所有的附加条件，都写在方括号 `[]` 中，用于对元素进一步的筛选。
+> 方括号内的表达式结果为 true 的元素才会被选取。
+
+```js
+// 例8
+> $x('html/head/meta[1]') //  选取 head 元素下的第一个 meta 元素
+< [meta] // <meta charset="utf-8">
+> $x('//p[1]') // 选取所有元素下的第一个 p 元素
+< [p, p] // <p>29.39</p>, <p>39.95</p>
+// 例9
+> $x('html/head/meta[last()]') // 选取 head 元素下的最后一个 meta 元素
+< [meta] // <meta property="author" content="作者">
+// 例10
+> $x('html/head/meta[last()-1]') // 选取 head 元素下的倒数第二个 meta 元素
+< [meta] // <meta charset="utf-8">
+// 例11
+> $x('html/head/meta[position()>1]') // 选取 head 元素下的除了第一个元素外的所有 meta 元素
+< [meta] // <meta property="author" content="作者">
+// 例12
+> $x('//title[@lang]') // 选取所有具有lang属性的title元素。
+< [title, title] // <title lang="eng">Harry Potter</title>, <title lang="cn">Cpp高级编程</title>
+// 例13
+> $x('//title[@lang="eng"]') // 选取所有lang属性的值等于"eng"的title元素。
+< [title] // <title lang="eng">Harry Potter</title>
+// 例14
+> $x('/html/body/div[dl]') // 选择 body 的 div 子元素，且被选中 的 div 元素必须带有 dl 子元素。
+< [div] // <div id="list"><dl id="list">...</dl></div>
+// 例15
+> $x('/html/body/div[p>35.00]') // 选取 body 的 div 子元素，且被选中 div 元素的 p 子元素的值必须大于 35.00。
+< [div] // <div><title lang="cn">Cpp高级编程</title><p>39.95</p><p>rmb</p></div>
+> $x('/html/body/div[p="rmb"]') // 选取 body 的 div 子元素，且被选中 div 元素的 p 子元素的值必须等于 "rmb"。
+< [div] // <div><title lang="cn">Cpp高级编程</title><p>39.95</p><p>rmb</p></div>
+// 例16
+> $x('/html/body/div[p="rmb"]/title') // 在例14结果集中，选择title子元素。
+< [title] // <title lang="cn">Cpp高级编程</title>
+// 例17
+> $x('/html/body/div/p[.>35.00]') // 选择值大于 35.00 的 "/html/body/div" 的 p 子元素。
+< [p] // <p>39.95</p>
+```
+
+### 五、通配符
+
+-   `\*` 表示匹配任何元素。
+-   `@\*` 表示匹配任何属性名。
+
+```js
+// 例18
+> $x('//*') // 选取所有元素，结果以递归顺序返回
+< [html, head, meta, title, meta, body, div, title, p, p, div, title, p, p, div, dl, dd, a, dd, a, dd, a]
+// 例19
+> $x('/*/*') // 选取所有第二层的元素
+< [head, body] // <head>...</head>, <body>...</body>
+// 例20
+> $x('//dl[@id="list"]/*') // 选取 id="list" 的 dl 元素的所有子元素。
+< [dd, dd, dd] // <dd><a href="/1">一</a></dd>, <dd><a href="/2">二</a></dd>, <dd><a href="/3">三</a></dd>
+// 例21
+> $x('//title[@*]') // 选取所有带有属性的 title 元素。
+< [title, title] // <title lang="eng">Harry Potter</title>, <title lang="cn">Cpp高级编程</title>
+```
+
+### 六、选择多个路径
+
+-   用 `|` 合并多个表达式的选取结果。
+
+```js
+// 例22
+> $x('//title | //a') // 选取所有 title 和 a 元素。
+< [title, title, title, a, a, a]
+
+```
+
+### 七、xpath 的函数
+
+> xpath 函数的参数可以是静态字符串或表达式，且函数可以嵌套调用。  
+> xpath 的索引均从1开始，而不是从0开始。
+
+```js
+// boolean(expression) 将表达式选取的结果转换为布尔值。
+> $x('boolean(//title)')
+< true
+// number([object]) 将表达式选取的结果转换为数字。(HTML元素内容默认均为字符串)
+> $x('number(//p[1])')
+< 29.39
+// round(decimal) 将数字参数转换为整数并四舍五入。
+> $x('round(//p[1])')
+< 29
+// ceiling(number) 将数字参数转换为整数并向上取整。ceiling(5.2)=6
+> $x('ceiling(//p[1])') // 仅使用匹配表达式的第一个元素
+< 30
+// floor(number) 将数字参数转换为整数并向下取整。floor(5.8)=5
+> $x('floor(//p[1])')
+< 29
+// concat( string1, string2 [,stringn]* ) 字符串拼接，参数为静态字符串或表达式
+> $x('concat("cost:", //p[1], //p[2])') // 仅使用匹配表达式的第一个元素
+< 'cost:29.39usd'
+// contains(haystack, needle) 判断 haystack 是否包含 needle，返回 boolean
+> $x('contains(//p[1], "29.39")') // 仅使用匹配表达式的第一个元素
+< true
+> $x('//title[contains(., "Harry")]') // 选取内容中包含 "Harry" 的 title 元素。
+< [title] // <title lang="eng">Harry Potter</title>
+// count( node-set ) 统计表达式选取的元素个数。
+> $x('count(//p)')
+< 4
+// id(expression) 根据 id 属性选取元素，若参数为表达式，将获取表达式结果作为id查询。
+> $x('id(//dl/@id)') // 等效于 $x('id("list")')
+< [dl#list] // <dl id="list">...</dl>
+// last() 返回当前路径表达式匹配的同级元素集合的成员数量。
+> $x('//p[last()]')
+< [p, p] // <p>usd</p>, <p>rmb</p>
+// name([node-set]) 返回表达式选取集合的首个成员带命名空间的元素名，HTML中与local-name([node-set])等价。
+// local-name([node-set]) 返回表达式选取集合的首个成员本地元素名。
+> $x('local-name(//*[@id])') //
+< 'dl'
+// namespace-uri([node-set]) 获取选定节点集中第一个节点的命名空间URI。
+> $x('namespace-uri(//div)')
+< 'http://www.w3.org/1999/xhtml' // HTML通常都返回这个固定值
+// normalize-space([string]) 去文本内容中的前后空白以及将内部连续的空白替换为单个空格
+> $x('normalize-space("  test    string   ")')
+< 'test string'
+// not(expression) 返回表达式的布尔反值。
+> $x('//title[not(@lang)]')
+< [title] // <title>标题</title>
+// position() 返回选定元素处于路径表达式匹配的同级元素集合中的位置。
+> $x('//meta[position()=2]')
+< [meta] // <meta property=author" content="作者" />
+// starts-with(haystack, needle) 检查某个字符串 haystack 是否以另一个字符串 needle 开始。
+> $x('//title[starts-with(., "Cpp")]')
+< [title] // <title lang="cn">Cpp高级编程</title]
+// string([object]) 将给定参数转换为字符串
+> $x('string(//p)')
+< '29.39'
+// string-length([string]) 返回给定字符串的字符数量
+> $x('string-length(string(//p))')
+< 5
+// substring(string, start[, length]) 截取字符串
+> $x('substring(string(//p), 1, 3)')
+< '29.'
+// substring-after(haystack, needle) 返回字符串 haystack 中第一个 needle 之后的字符串。
+> $x('substring-after(string(//p), ".")')
+< '39'
+// substring-before(haystack, needle) 返回字符串 haystack 中第一个 needle 之前的字符串。
+> $x('substring-before(string(//p), ".")')
+< '29'
+// sum([node-set]) 对给定集合的数字求和。若给定集合中存在非数字，则返回 NaN
+> $x('sum(//p[1])')
+< 69.34
+// translate(string, "abc", "XYZ") 依次替换 string 中出现的 a、b、c 为对应位置的 X、Y、Z。
+// 若第三个参数中的字符少于第二个参数，那么在第一个参数中相应的字符将被删除。
+> $x('translate("aabbcc112233", "ac2", "V8")')
+< 'VVbb881133'
+// true() 表示函数中的 true 布尔值
+// false() 表示函数中的 false 布尔值
+```

@@ -1,1 +1,82 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgamF2YS50ZXh0LlNpbXBsZURhdGVGb3JtYXQKaW1wb3J0IGphdmEudXRpbC5EYXRlCmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCgovKioKICogQWR2YW5jZWQgaGVhZGVyL2Zvb3RlciBMb3R0aWUgdGlwcyB3aXRoIGZpZWxkIGluamVjdGlvbi4KICoKICogU3VwcG9ydGVkIHBsYWNlaG9sZGVyczogYm9vay90aXRsZS9wYWdlL3BhZ2VzL3Byb2dyZXNzL3RpbWUvYmF0dGVyeS9hdXRob3IKICogYXMgJHtuYW1lfSBvciB7e25hbWV9fS4KICoKICogUGVyZm9ybWFuY2U6IGxvYWQgcmF3IHBhY2thZ2UgSlNPTiBvbmNlIGFzIExvdHRpZUNvbXBvc2l0aW9uLCB0aGVuIHN1YnN0aXR1dGUKICogcGxhY2Vob2xkZXJzIHZpYSBUZXh0RGVsZWdhdGUgb24gcGFnZSB0dXJucyAobm8gcmUtcGFyc2Ugb2YgbGFyZ2UgcGFja2FnZXMpLgogKi8Kb2JqZWN0IEFkdmFuY2VkVGlwQ29uZmlnIHsKCiAgICBwcml2YXRlIHZhbCB0aW1lRm9ybWF0ID0gU2ltcGxlRGF0ZUZvcm1hdCgiSEg6bW0iLCBMb2NhbGUuZ2V0RGVmYXVsdCgpKQoKICAgIGRhdGEgY2xhc3MgVGlwQ29udGV4dCgKICAgICAgICB2YWwgYm9vazogU3RyaW5nID0gIiIsCiAgICAgICAgdmFsIHRpdGxlOiBTdHJpbmcgPSAiIiwKICAgICAgICB2YWwgcGFnZTogU3RyaW5nID0gIiIsCiAgICAgICAgdmFsIHBhZ2VzOiBTdHJpbmcgPSAiIiwKICAgICAgICB2YWwgcHJvZ3Jlc3M6IFN0cmluZyA9ICIiLAogICAgICAgIHZhbCB0aW1lOiBTdHJpbmcgPSAiIiwKICAgICAgICB2YWwgYmF0dGVyeTogU3RyaW5nID0gIiIsCiAgICAgICAgdmFsIGF1dGhvcjogU3RyaW5nID0gIiIKICAgICkKCiAgICBmdW4gcmF3VGVtcGxhdGUoc2xvdDogQWR2YW5jZWRUaXBTbG90KTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIEFkdmFuY2VkVGlwUGFja2FnZU1hbmFnZXIub2Yoc2xvdCkuY3VycmVudFRlbXBsYXRlKCkudGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgIH0KCiAgICBpbnRlcm5hbCBmdW4gcmF3RG9jdW1lbnQoc2xvdDogQWR2YW5jZWRUaXBTbG90KTogUHJlcGFyZWRMb3R0aWVUZW1wbGF0ZT8gewogICAgICAgIHZhbCByYXcgPSByYXdUZW1wbGF0ZShzbG90KSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBwcmVwYXJlZCA9IExvdHRpZURlcml2ZWRSZXNvdXJjZUNhY2hlLnByZXBhcmUocmF3KQogICAgICAgIGlmIChwcmVwYXJlZC5qc29uLmlzTm90QmxhbmsoKSAmJiBBZHZhbmNlZFRpdGxlQ29uZmlnLmhhc1JlbmRlcmFibGVMYXllcnMocHJlcGFyZWQuanNvbikpIHsKICAgICAgICAgICAgcmV0dXJuIHByZXBhcmVkCiAgICAgICAgfQogICAgICAgIGlmICghcHJlcGFyZWQuZGVyaXZlZCB8fCAhQWR2YW5jZWRUaXRsZUNvbmZpZy5oYXNSZW5kZXJhYmxlTGF5ZXJzKHJhdykpIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIFByZXBhcmVkTG90dGllVGVtcGxhdGUocmF3KQogICAgfQoKICAgIC8qKiBTdGFibGUgY2FjaGUga2V5IGZvciByYXcgcGFja2FnZSBjb21wb3NpdGlvbiAobm90IHJlbmRlcmVkIHBhZ2UgdGV4dCkuICovCiAgICBmdW4gY29tcG9zaXRpb25DYWNoZUtleShzbG90OiBBZHZhbmNlZFRpcFNsb3QpOiBTdHJpbmcgewogICAgICAgIHZhbCBtZ3IgPSBBZHZhbmNlZFRpcFBhY2thZ2VNYW5hZ2VyLm9mKHNsb3QpCiAgICAgICAgdmFsIGlkID0gbWdyLmFjdGl2ZUlkKCkKICAgICAgICB2YWwgc3RhbXAgPSBtZ3IudGVtcGxhdGVTdGFtcCgpCiAgICAgICAgcmV0dXJuICJhZHZhbmNlZF90aXBfcmF3OnYke0xvdHRpZURlcml2ZWRSZXNvdXJjZUNvbXBpbGVyLkNBQ0hFX1ZFUlNJT059OiIgKwogICAgICAgICAgICBzbG90Lm5hbWUgKyAiOiIgKyBpZCArICI6IiArIHN0YW1wCiAgICB9CgogICAgZnVuIHJlbmRlcihzbG90OiBBZHZhbmNlZFRpcFNsb3QsIGNvbnRleHQ6IFRpcENvbnRleHQpOiBTdHJpbmc/IHsKICAgICAgICB2YWwgcmF3ID0gcmF3VGVtcGxhdGUoc2xvdCkgPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgcmVuZGVyZWQgPSBBZHZhbmNlZFRpdGxlQ29uZmlnLnJlcGxhY2VUZW1wbGF0ZVZhcmlhYmxlcyhyYXcsIHZhcmlhYmxlcyhjb250ZXh0KSkKICAgICAgICByZXR1cm4gcmVuZGVyZWQudGFrZUlmIHsgQWR2YW5jZWRUaXRsZUNvbmZpZy5oYXNSZW5kZXJhYmxlTGF5ZXJzKGl0KSB9CiAgICB9CgogICAgZnVuIHN1YnN0aXR1dGVUZXh0KGlucHV0OiBTdHJpbmcsIHZhcmlhYmxlczogTWFwPFN0cmluZywgU3RyaW5nPik6IFN0cmluZyB7CiAgICAgICAgaWYgKGlucHV0LmlzRW1wdHkoKSB8fCB2YXJpYWJsZXMuaXNFbXB0eSgpKSByZXR1cm4gaW5wdXQKICAgICAgICByZXR1cm4gQWR2YW5jZWRUaXRsZUNvbmZpZy5yZXBsYWNlVGVtcGxhdGVWYXJpYWJsZXMoaW5wdXQsIHZhcmlhYmxlcykKICAgIH0KCiAgICBmdW4gY3VycmVudFRpbWVUZXh0KCk6IFN0cmluZyA9IHRpbWVGb3JtYXQuZm9ybWF0KERhdGUoU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkpKQoKICAgIEBTdXBwcmVzc0xpbnQoIkRlZmF1bHRMb2NhbGUiKQogICAgZnVuIHZhcmlhYmxlcyhjb250ZXh0OiBUaXBDb250ZXh0KTogTWFwPFN0cmluZywgU3RyaW5nPiB7CiAgICAgICAgcmV0dXJuIG1hcE9mKAogICAgICAgICAgICAiYm9vayIgdG8gY29udGV4dC5ib29rLAogICAgICAgICAgICAiYm9va05hbWUiIHRvIGNvbnRleHQuYm9vaywKICAgICAgICAgICAgInRpdGxlIiB0byBjb250ZXh0LnRpdGxlLAogICAgICAgICAgICAicGFnZSIgdG8gY29udGV4dC5wYWdlLAogICAgICAgICAgICAicGFnZXMiIHRvIGNvbnRleHQucGFnZXMsCiAgICAgICAgICAgICJwcm9ncmVzcyIgdG8gY29udGV4dC5wcm9ncmVzcywKICAgICAgICAgICAgInRpbWUiIHRvIGNvbnRleHQudGltZS5pZkJsYW5rIHsgY3VycmVudFRpbWVUZXh0KCkgfSwKICAgICAgICAgICAgImJhdHRlcnkiIHRvIGNvbnRleHQuYmF0dGVyeSwKICAgICAgICAgICAgImF1dGhvciIgdG8gY29udGV4dC5hdXRob3IKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.help.config
+
+import android.annotation.SuppressLint
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+/**
+ * Advanced header/footer Lottie tips with field injection.
+ *
+ * Supported placeholders: book/title/page/pages/progress/time/battery/author
+ * as ${name} or {{name}}.
+ *
+ * Performance: load raw package JSON once as LottieComposition, then substitute
+ * placeholders via TextDelegate on page turns (no re-parse of large packages).
+ */
+object AdvancedTipConfig {
+
+    private val timeFormat = SimpleDateFormat("HH:mm", Locale.getDefault())
+
+    data class TipContext(
+        val book: String = "",
+        val title: String = "",
+        val page: String = "",
+        val pages: String = "",
+        val progress: String = "",
+        val time: String = "",
+        val battery: String = "",
+        val author: String = ""
+    )
+
+    fun rawTemplate(slot: AdvancedTipSlot): String? {
+        return AdvancedTipPackageManager.of(slot).currentTemplate().takeIf { it.isNotBlank() }
+    }
+
+    internal fun rawDocument(slot: AdvancedTipSlot): PreparedLottieTemplate? {
+        val raw = rawTemplate(slot) ?: return null
+        val prepared = LottieDerivedResourceCache.prepare(raw)
+        if (prepared.json.isNotBlank() && AdvancedTitleConfig.hasRenderableLayers(prepared.json)) {
+            return prepared
+        }
+        if (!prepared.derived || !AdvancedTitleConfig.hasRenderableLayers(raw)) return null
+        return PreparedLottieTemplate(raw)
+    }
+
+    /** Stable cache key for raw package composition (not rendered page text). */
+    fun compositionCacheKey(slot: AdvancedTipSlot): String {
+        val mgr = AdvancedTipPackageManager.of(slot)
+        val id = mgr.activeId()
+        val stamp = mgr.templateStamp()
+        return "advanced_tip_raw:v${LottieDerivedResourceCompiler.CACHE_VERSION}:" +
+            slot.name + ":" + id + ":" + stamp
+    }
+
+    fun render(slot: AdvancedTipSlot, context: TipContext): String? {
+        val raw = rawTemplate(slot) ?: return null
+        val rendered = AdvancedTitleConfig.replaceTemplateVariables(raw, variables(context))
+        return rendered.takeIf { AdvancedTitleConfig.hasRenderableLayers(it) }
+    }
+
+    fun substituteText(input: String, variables: Map<String, String>): String {
+        if (input.isEmpty() || variables.isEmpty()) return input
+        return AdvancedTitleConfig.replaceTemplateVariables(input, variables)
+    }
+
+    fun currentTimeText(): String = timeFormat.format(Date(System.currentTimeMillis()))
+
+    @SuppressLint("DefaultLocale")
+    fun variables(context: TipContext): Map<String, String> {
+        return mapOf(
+            "book" to context.book,
+            "bookName" to context.book,
+            "title" to context.title,
+            "page" to context.page,
+            "pages" to context.pages,
+            "progress" to context.progress,
+            "time" to context.time.ifBlank { currentTimeText() },
+            "battery" to context.battery,
+            "author" to context.author
+        )
+    }
+}

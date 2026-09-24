@@ -1,1 +1,21 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZAoKZW51bSBjbGFzcyBTM0NvbnRhaW5lclNjb3BlKHZhbCBrZXk6IFN0cmluZykgewogICAgREVGQVVMVCgiZGVmYXVsdCIpLAogICAgVEhFTUUoInRoZW1lIiksCiAgICBUT1BfQkFSKCJ0b3BCYXIiKSwKICAgIE5BVklHQVRJT05fQkFSKCJuYXZpZ2F0aW9uQmFyIiksCiAgICBDT1ZFUl9DT0xMRUNUSU9OKCJjb3ZlckNvbGxlY3Rpb24iKSwKICAgIEJVQkJMRSgiYnViYmxlIiksCiAgICBDQUNIRSgiY2FjaGUiKSwKICAgIE1BSU5fQkFDS1VQKCJiYWNrdXAiKTsKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gZnJvbSh2YWx1ZTogU3RyaW5nPyk6IFMzQ29udGFpbmVyU2NvcGUgewogICAgICAgICAgICByZXR1cm4gZW50cmllcy5maXJzdE9yTnVsbCB7CiAgICAgICAgICAgICAgICBpdC5uYW1lLmVxdWFscyh2YWx1ZSwgaWdub3JlQ2FzZSA9IHRydWUpIHx8IGl0LmtleS5lcXVhbHModmFsdWUsIGlnbm9yZUNhc2UgPSB0cnVlKQogICAgICAgICAgICB9ID86IERFRkFVTFQKICAgICAgICB9CiAgICB9Cn0KCg==
+package io.legado.app.lib.cloud
+
+enum class S3ContainerScope(val key: String) {
+    DEFAULT("default"),
+    THEME("theme"),
+    TOP_BAR("topBar"),
+    NAVIGATION_BAR("navigationBar"),
+    COVER_COLLECTION("coverCollection"),
+    BUBBLE("bubble"),
+    CACHE("cache"),
+    MAIN_BACKUP("backup");
+
+    companion object {
+        fun from(value: String?): S3ContainerScope {
+            return entries.firstOrNull {
+                it.name.equals(value, ignoreCase = true) || it.key.equals(value, ignoreCase = true)
+            } ?: DEFAULT
+        }
+    }
+}
+

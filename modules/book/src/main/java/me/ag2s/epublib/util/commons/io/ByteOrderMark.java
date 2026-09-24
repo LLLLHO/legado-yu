@@ -1,1 +1,203 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIudXRpbC5jb21tb25zLmlvOwoKLyoKICogTGljZW5zZWQgdG8gdGhlIEFwYWNoZSBTb2Z0d2FyZSBGb3VuZGF0aW9uIChBU0YpIHVuZGVyIG9uZSBvciBtb3JlCiAqIGNvbnRyaWJ1dG9yIGxpY2Vuc2UgYWdyZWVtZW50cy4gIFNlZSB0aGUgTk9USUNFIGZpbGUgZGlzdHJpYnV0ZWQgd2l0aAogKiB0aGlzIHdvcmsgZm9yIGFkZGl0aW9uYWwgaW5mb3JtYXRpb24gcmVnYXJkaW5nIGNvcHlyaWdodCBvd25lcnNoaXAuCiAqIFRoZSBBU0YgbGljZW5zZXMgdGhpcyBmaWxlIHRvIFlvdSB1bmRlciB0aGUgQXBhY2hlIExpY2Vuc2UsIFZlcnNpb24gMi4wCiAqICh0aGUgIkxpY2Vuc2UiKTsgeW91IG1heSBub3QgdXNlIHRoaXMgZmlsZSBleGNlcHQgaW4gY29tcGxpYW5jZSB3aXRoCiAqIHRoZSBMaWNlbnNlLiAgWW91IG1heSBvYnRhaW4gYSBjb3B5IG9mIHRoZSBMaWNlbnNlIGF0CiAqCiAqICAgICAgaHR0cDovL3d3dy5hcGFjaGUub3JnL2xpY2Vuc2VzL0xJQ0VOU0UtMi4wCiAqCiAqIFVubGVzcyByZXF1aXJlZCBieSBhcHBsaWNhYmxlIGxhdyBvciBhZ3JlZWQgdG8gaW4gd3JpdGluZywgc29mdHdhcmUKICogZGlzdHJpYnV0ZWQgdW5kZXIgdGhlIExpY2Vuc2UgaXMgZGlzdHJpYnV0ZWQgb24gYW4gIkFTIElTIiBCQVNJUywKICogV0lUSE9VVCBXQVJSQU5USUVTIE9SIENPTkRJVElPTlMgT0YgQU5ZIEtJTkQsIGVpdGhlciBleHByZXNzIG9yIGltcGxpZWQuCiAqIFNlZSB0aGUgTGljZW5zZSBmb3IgdGhlIHNwZWNpZmljIGxhbmd1YWdlIGdvdmVybmluZyBwZXJtaXNzaW9ucyBhbmQKICogbGltaXRhdGlvbnMgdW5kZXIgdGhlIExpY2Vuc2UuCiAqLwoKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlOwppbXBvcnQgamF2YS51dGlsLkxvY2FsZTsKCi8qKgogKiBCeXRlIE9yZGVyIE1hcmsgKEJPTSkgcmVwcmVzZW50YXRpb24gLSBzZWUge0BsaW5rIEJPTUlucHV0U3RyZWFtfS4KICoKICogQHNlZSBCT01JbnB1dFN0cmVhbQogKiBAc2VlIDxhIGhyZWY9Imh0dHA6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQnl0ZV9vcmRlcl9tYXJrIj5XaWtpcGVkaWE6IEJ5dGUgT3JkZXIgTWFyazwvYT4KICogQHNlZSA8YSBocmVmPSJodHRwOi8vd3d3LnczLm9yZy9UUi8yMDA2L1JFQy14bWwtMjAwNjA4MTYvI3NlYy1ndWVzc2luZyI+VzNDOiBBdXRvZGV0ZWN0aW9uIG9mIENoYXJhY3RlciBFbmNvZGluZ3MKICogKE5vbi1Ob3JtYXRpdmUpPC9hPgogKiBAc2luY2UgMi4wCiAqLwpwdWJsaWMgY2xhc3MgQnl0ZU9yZGVyTWFyayBpbXBsZW1lbnRzIFNlcmlhbGl6YWJsZSB7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBzZXJpYWxWZXJzaW9uVUlEID0gMUw7CgogICAgLyoqCiAgICAgKiBVVEYtOCBCT00KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBCeXRlT3JkZXJNYXJrIFVURl84ID0gbmV3IEJ5dGVPcmRlck1hcmsoIlVURi04IiwgMHhFRiwgMHhCQiwgMHhCRik7CgogICAgLyoqCiAgICAgKiBVVEYtMTZCRSBCT00gKEJpZy1FbmRpYW4pCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgQnl0ZU9yZGVyTWFyayBVVEZfMTZCRSA9IG5ldyBCeXRlT3JkZXJNYXJrKCJVVEYtMTZCRSIsIDB4RkUsIDB4RkYpOwoKICAgIC8qKgogICAgICogVVRGLTE2TEUgQk9NIChMaXR0bGUtRW5kaWFuKQogICAgICovCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIEJ5dGVPcmRlck1hcmsgVVRGXzE2TEUgPSBuZXcgQnl0ZU9yZGVyTWFyaygiVVRGLTE2TEUiLCAweEZGLCAweEZFKTsKCiAgICAvKioKICAgICAqIFVURi0zMkJFIEJPTSAoQmlnLUVuZGlhbikKICAgICAqCiAgICAgKiBAc2luY2UgMi4yCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgQnl0ZU9yZGVyTWFyayBVVEZfMzJCRSA9IG5ldyBCeXRlT3JkZXJNYXJrKCJVVEYtMzJCRSIsIDB4MDAsIDB4MDAsIDB4RkUsIDB4RkYpOwoKICAgIC8qKgogICAgICogVVRGLTMyTEUgQk9NIChMaXR0bGUtRW5kaWFuKQogICAgICoKICAgICAqIEBzaW5jZSAyLjIKICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBCeXRlT3JkZXJNYXJrIFVURl8zMkxFID0gbmV3IEJ5dGVPcmRlck1hcmsoIlVURi0zMkxFIiwgMHhGRiwgMHhGRSwgMHgwMCwgMHgwMCk7CgogICAgLyoqCiAgICAgKiBVbmljb2RlIEJPTSBjaGFyYWN0ZXI7IGV4dGVybmFsIGZvcm0gZGVwZW5kcyBvbiB0aGUgZW5jb2RpbmcuCiAgICAgKgogICAgICogQHNlZSA8YSBocmVmPSJodHRwOi8vdW5pY29kZS5vcmcvZmFxL3V0Zl9ib20uaHRtbCNCT00iPkJ5dGUgT3JkZXIgTWFyayAoQk9NKSBGQVE8L2E+CiAgICAgKiBAc2luY2UgMi41CiAgICAgKi8KICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJ1bnVzZWQiKQogICAgcHVibGljIHN0YXRpYyBmaW5hbCBjaGFyIFVURl9CT00gPSAnXHVGRUZGJzsKCiAgICBwcml2YXRlIGZpbmFsIFN0cmluZyBjaGFyc2V0TmFtZTsKICAgIHByaXZhdGUgZmluYWwgaW50W10gYnl0ZXM7CgogICAgLyoqCiAgICAgKiBDb25zdHJ1Y3QgYSBuZXcgQk9NLgogICAgICoKICAgICAqIEBwYXJhbSBjaGFyc2V0TmFtZSBUaGUgbmFtZSBvZiB0aGUgY2hhcnNldCB0aGUgQk9NIHJlcHJlc2VudHMKICAgICAqIEBwYXJhbSBieXRlcyAgICAgICBUaGUgQk9NJ3MgYnl0ZXMKICAgICAqIEB0aHJvd3MgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uIGlmIHRoZSBjaGFyc2V0TmFtZSBpcyBudWxsIG9yCiAgICAgKiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB6ZXJvIGxlbmd0aAogICAgICogQHRocm93cyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24gaWYgdGhlIGJ5dGVzIGFyZSBudWxsIG9yIHplcm8KICAgICAqICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxlbmd0aAogICAgICovCiAgICBwdWJsaWMgQnl0ZU9yZGVyTWFyayhmaW5hbCBTdHJpbmcgY2hhcnNldE5hbWUsIGZpbmFsIGludC4uLiBieXRlcykgewogICAgICAgIGlmIChjaGFyc2V0TmFtZSA9PSBudWxsIHx8IGNoYXJzZXROYW1lLmlzRW1wdHkoKSkgewogICAgICAgICAgICB0aHJvdyBuZXcgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJObyBjaGFyc2V0TmFtZSBzcGVjaWZpZWQiKTsKICAgICAgICB9CiAgICAgICAgaWYgKGJ5dGVzID09IG51bGwgfHwgYnl0ZXMubGVuZ3RoID09IDApIHsKICAgICAgICAgICAgdGhyb3cgbmV3IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiTm8gYnl0ZXMgc3BlY2lmaWVkIik7CiAgICAgICAgfQogICAgICAgIHRoaXMuY2hhcnNldE5hbWUgPSBjaGFyc2V0TmFtZTsKICAgICAgICB0aGlzLmJ5dGVzID0gbmV3IGludFtieXRlcy5sZW5ndGhdOwogICAgICAgIFN5c3RlbS5hcnJheWNvcHkoYnl0ZXMsIDAsIHRoaXMuYnl0ZXMsIDAsIGJ5dGVzLmxlbmd0aCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBSZXR1cm4gdGhlIG5hbWUgb2YgdGhlIHtAbGluayBqYXZhLm5pby5jaGFyc2V0LkNoYXJzZXR9IHRoZSBCT00gcmVwcmVzZW50cy4KICAgICAqCiAgICAgKiBAcmV0dXJuIHRoZSBjaGFyYWN0ZXIgc2V0IG5hbWUKICAgICAqLwogICAgcHVibGljIFN0cmluZyBnZXRDaGFyc2V0TmFtZSgpIHsKICAgICAgICByZXR1cm4gY2hhcnNldE5hbWU7CiAgICB9CgogICAgLyoqCiAgICAgKiBSZXR1cm4gdGhlIGxlbmd0aCBvZiB0aGUgQk9NJ3MgYnl0ZXMuCiAgICAgKgogICAgICogQHJldHVybiB0aGUgbGVuZ3RoIG9mIHRoZSBCT00ncyBieXRlcwogICAgICovCiAgICBwdWJsaWMgaW50IGxlbmd0aCgpIHsKICAgICAgICByZXR1cm4gYnl0ZXMubGVuZ3RoOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIGJ5dGUgYXQgdGhlIHNwZWNpZmllZCBwb3NpdGlvbi4KICAgICAqCiAgICAgKiBAcGFyYW0gcG9zIFRoZSBwb3NpdGlvbgogICAgICogQHJldHVybiBUaGUgc3BlY2lmaWVkIGJ5dGUKICAgICAqLwogICAgcHVibGljIGludCBnZXQoZmluYWwgaW50IHBvcykgewogICAgICAgIHJldHVybiBieXRlc1twb3NdOwogICAgfQoKICAgIC8qKgogICAgICogUmV0dXJuIGEgY29weSBvZiB0aGUgQk9NJ3MgYnl0ZXMuCiAgICAgKgogICAgICogQHJldHVybiBhIGNvcHkgb2YgdGhlIEJPTSdzIGJ5dGVzCiAgICAgKi8KICAgIHB1YmxpYyBieXRlW10gZ2V0Qnl0ZXMoKSB7CiAgICAgICAgZmluYWwgYnl0ZVtdIGNvcHkgPSBuZXcgYnl0ZVtieXRlcy5sZW5ndGhdOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgYnl0ZXMubGVuZ3RoOyBpKyspIHsKICAgICAgICAgICAgY29weVtpXSA9IChieXRlKSBieXRlc1tpXTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGNvcHk7CiAgICB9CgogICAgLyoqCiAgICAgKiBJbmRpY2F0ZXMgaWYgdGhpcyBCT00ncyBieXRlcyBlcXVhbHMgYW5vdGhlci4KICAgICAqCiAgICAgKiBAcGFyYW0gb2JqIFRoZSBvYmplY3QgdG8gY29tcGFyZSB0bwogICAgICogQHJldHVybiB0cnVlIGlmIHRoZSBib20ncyBieXRlcyBhcmUgZXF1YWwsIG90aGVyd2lzZQogICAgICogZmFsc2UKICAgICAqLwogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgYm9vbGVhbiBlcXVhbHMoZmluYWwgT2JqZWN0IG9iaikgewogICAgICAgIGlmICghKG9iaiBpbnN0YW5jZW9mIEJ5dGVPcmRlck1hcmspKSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CiAgICAgICAgZmluYWwgQnl0ZU9yZGVyTWFyayBib20gPSAoQnl0ZU9yZGVyTWFyaykgb2JqOwogICAgICAgIGlmIChieXRlcy5sZW5ndGggIT0gYm9tLmxlbmd0aCgpKSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBieXRlcy5sZW5ndGg7IGkrKykgewogICAgICAgICAgICBpZiAoYnl0ZXNbaV0gIT0gYm9tLmdldChpKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiB0cnVlOwogICAgfQoKICAgIC8qKgogICAgICogUmV0dXJuIHRoZSBoYXNoY29kZSBmb3IgdGhpcyBCT00uCiAgICAgKgogICAgICogQHJldHVybiB0aGUgaGFzaGNvZGUgZm9yIHRoaXMgQk9NLgogICAgICogQHNlZSBqYXZhLmxhbmcuT2JqZWN0I2hhc2hDb2RlKCkKICAgICAqLwogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgaW50IGhhc2hDb2RlKCkgewogICAgICAgIGludCBoYXNoQ29kZSA9IGdldENsYXNzKCkuaGFzaENvZGUoKTsKICAgICAgICBmb3IgKGZpbmFsIGludCBiIDogYnl0ZXMpIHsKICAgICAgICAgICAgaGFzaENvZGUgKz0gYjsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGhhc2hDb2RlOwogICAgfQoKICAgIC8qKgogICAgICogUHJvdmlkZSBhIFN0cmluZyByZXByZXNlbnRhdGlvbiBvZiB0aGUgQk9NLgogICAgICoKICAgICAqIEByZXR1cm4gdGhlIGxlbmd0aCBvZiB0aGUgQk9NJ3MgYnl0ZXMKICAgICAqLwogICAgQE92ZXJyaWRlCiAgICBAU3VwcHJlc3NXYXJuaW5ncygiTnVsbGFibGVQcm9ibGVtcyIpCiAgICBwdWJsaWMgU3RyaW5nIHRvU3RyaW5nKCkgewogICAgICAgIGZpbmFsIFN0cmluZ0J1aWxkZXIgYnVpbGRlciA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgYnVpbGRlci5hcHBlbmQoZ2V0Q2xhc3MoKS5nZXRTaW1wbGVOYW1lKCkpOwogICAgICAgIGJ1aWxkZXIuYXBwZW5kKCdbJyk7CiAgICAgICAgYnVpbGRlci5hcHBlbmQoY2hhcnNldE5hbWUpOwogICAgICAgIGJ1aWxkZXIuYXBwZW5kKCI6ICIpOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgYnl0ZXMubGVuZ3RoOyBpKyspIHsKICAgICAgICAgICAgaWYgKGkgPiAwKSB7CiAgICAgICAgICAgICAgICBidWlsZGVyLmFwcGVuZCgiLCIpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGJ1aWxkZXIuYXBwZW5kKCIweCIpOwogICAgICAgICAgICBidWlsZGVyLmFwcGVuZChJbnRlZ2VyLnRvSGV4U3RyaW5nKDB4RkYgJiBieXRlc1tpXSkudG9VcHBlckNhc2UoTG9jYWxlLlJPT1QpKTsKICAgICAgICB9CiAgICAgICAgYnVpbGRlci5hcHBlbmQoJ10nKTsKICAgICAgICByZXR1cm4gYnVpbGRlci50b1N0cmluZygpOwogICAgfQoKfQ==
+package me.ag2s.epublib.util.commons.io;
+
+/*
+ * Licensed to the Apache Software Foundation (ASF) under one or more
+ * contributor license agreements.  See the NOTICE file distributed with
+ * this work for additional information regarding copyright ownership.
+ * The ASF licenses this file to You under the Apache License, Version 2.0
+ * (the "License"); you may not use this file except in compliance with
+ * the License.  You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+import java.io.Serializable;
+import java.util.Locale;
+
+/**
+ * Byte Order Mark (BOM) representation - see {@link BOMInputStream}.
+ *
+ * @see BOMInputStream
+ * @see <a href="http://en.wikipedia.org/wiki/Byte_order_mark">Wikipedia: Byte Order Mark</a>
+ * @see <a href="http://www.w3.org/TR/2006/REC-xml-20060816/#sec-guessing">W3C: Autodetection of Character Encodings
+ * (Non-Normative)</a>
+ * @since 2.0
+ */
+public class ByteOrderMark implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    /**
+     * UTF-8 BOM
+     */
+    public static final ByteOrderMark UTF_8 = new ByteOrderMark("UTF-8", 0xEF, 0xBB, 0xBF);
+
+    /**
+     * UTF-16BE BOM (Big-Endian)
+     */
+    public static final ByteOrderMark UTF_16BE = new ByteOrderMark("UTF-16BE", 0xFE, 0xFF);
+
+    /**
+     * UTF-16LE BOM (Little-Endian)
+     */
+    public static final ByteOrderMark UTF_16LE = new ByteOrderMark("UTF-16LE", 0xFF, 0xFE);
+
+    /**
+     * UTF-32BE BOM (Big-Endian)
+     *
+     * @since 2.2
+     */
+    public static final ByteOrderMark UTF_32BE = new ByteOrderMark("UTF-32BE", 0x00, 0x00, 0xFE, 0xFF);
+
+    /**
+     * UTF-32LE BOM (Little-Endian)
+     *
+     * @since 2.2
+     */
+    public static final ByteOrderMark UTF_32LE = new ByteOrderMark("UTF-32LE", 0xFF, 0xFE, 0x00, 0x00);
+
+    /**
+     * Unicode BOM character; external form depends on the encoding.
+     *
+     * @see <a href="http://unicode.org/faq/utf_bom.html#BOM">Byte Order Mark (BOM) FAQ</a>
+     * @since 2.5
+     */
+    @SuppressWarnings("unused")
+    public static final char UTF_BOM = '\uFEFF';
+
+    private final String charsetName;
+    private final int[] bytes;
+
+    /**
+     * Construct a new BOM.
+     *
+     * @param charsetName The name of the charset the BOM represents
+     * @param bytes       The BOM's bytes
+     * @throws IllegalArgumentException if the charsetName is null or
+     *                                  zero length
+     * @throws IllegalArgumentException if the bytes are null or zero
+     *                                  length
+     */
+    public ByteOrderMark(final String charsetName, final int... bytes) {
+        if (charsetName == null || charsetName.isEmpty()) {
+            throw new IllegalArgumentException("No charsetName specified");
+        }
+        if (bytes == null || bytes.length == 0) {
+            throw new IllegalArgumentException("No bytes specified");
+        }
+        this.charsetName = charsetName;
+        this.bytes = new int[bytes.length];
+        System.arraycopy(bytes, 0, this.bytes, 0, bytes.length);
+    }
+
+    /**
+     * Return the name of the {@link java.nio.charset.Charset} the BOM represents.
+     *
+     * @return the character set name
+     */
+    public String getCharsetName() {
+        return charsetName;
+    }
+
+    /**
+     * Return the length of the BOM's bytes.
+     *
+     * @return the length of the BOM's bytes
+     */
+    public int length() {
+        return bytes.length;
+    }
+
+    /**
+     * The byte at the specified position.
+     *
+     * @param pos The position
+     * @return The specified byte
+     */
+    public int get(final int pos) {
+        return bytes[pos];
+    }
+
+    /**
+     * Return a copy of the BOM's bytes.
+     *
+     * @return a copy of the BOM's bytes
+     */
+    public byte[] getBytes() {
+        final byte[] copy = new byte[bytes.length];
+        for (int i = 0; i < bytes.length; i++) {
+            copy[i] = (byte) bytes[i];
+        }
+        return copy;
+    }
+
+    /**
+     * Indicates if this BOM's bytes equals another.
+     *
+     * @param obj The object to compare to
+     * @return true if the bom's bytes are equal, otherwise
+     * false
+     */
+    @Override
+    public boolean equals(final Object obj) {
+        if (!(obj instanceof ByteOrderMark)) {
+            return false;
+        }
+        final ByteOrderMark bom = (ByteOrderMark) obj;
+        if (bytes.length != bom.length()) {
+            return false;
+        }
+        for (int i = 0; i < bytes.length; i++) {
+            if (bytes[i] != bom.get(i)) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    /**
+     * Return the hashcode for this BOM.
+     *
+     * @return the hashcode for this BOM.
+     * @see java.lang.Object#hashCode()
+     */
+    @Override
+    public int hashCode() {
+        int hashCode = getClass().hashCode();
+        for (final int b : bytes) {
+            hashCode += b;
+        }
+        return hashCode;
+    }
+
+    /**
+     * Provide a String representation of the BOM.
+     *
+     * @return the length of the BOM's bytes
+     */
+    @Override
+    @SuppressWarnings("NullableProblems")
+    public String toString() {
+        final StringBuilder builder = new StringBuilder();
+        builder.append(getClass().getSimpleName());
+        builder.append('[');
+        builder.append(charsetName);
+        builder.append(": ");
+        for (int i = 0; i < bytes.length; i++) {
+            if (i > 0) {
+                builder.append(",");
+            }
+            builder.append("0x");
+            builder.append(Integer.toHexString(0xFF & bytes[i]).toUpperCase(Locale.ROOT));
+        }
+        builder.append(']');
+        return builder.toString();
+    }
+
+}

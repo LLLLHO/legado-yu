@@ -1,1 +1,59 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uY2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuaXRlbXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVyU2hhcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmRyYXcuY2xpcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS52aWV3aW50ZXJvcC5BbmRyb2lkVmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkVwdWJMb2FkaW5nVGVtcGxhdGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLmVwdWIuRXB1YkxvYWRpbmdQcmV2aWV3VmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBNYW5hZ2VtZW50TWVudUFjdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBQYWNrYWdlTWFuYWdlSXRlbUNhcmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuQXBwUGFja2FnZU1hbmFnZVNjcmVlbgoKQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIEVwdWJMb2FkaW5nVGVtcGxhdGVNYW5hZ2VTY3JlZW4oCiAgICB0ZW1wbGF0ZXM6IExpc3Q8RXB1YkxvYWRpbmdUZW1wbGF0ZT4sIHNlbGVjdGVkSWQ6IFN0cmluZywgbmlnaHQ6IEJvb2xlYW4sCiAgICBvbk5pZ2h0Q2hhbmdlZDogKEJvb2xlYW4pIC0+IFVuaXQsIG9uQXBwbHk6IChFcHViTG9hZGluZ1RlbXBsYXRlKSAtPiBVbml0LAogICAgb25QcmV2aWV3OiAoRXB1YkxvYWRpbmdUZW1wbGF0ZSkgLT4gVW5pdCwKICAgIG9uTW9yZUFjdGlvbnM6IChFcHViTG9hZGluZ1RlbXBsYXRlKSAtPiBMaXN0PEFwcE1hbmFnZW1lbnRNZW51QWN0aW9uPiwgb25BZGQ6ICgpIC0+IFVuaXQKKSB7CiAgICBBcHBQYWNrYWdlTWFuYWdlU2NyZWVuKAogICAgICAgIGlzTmlnaHRNb2RlID0gbmlnaHQsCiAgICAgICAgc3VtbWFyeVRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5lcHViX2xvYWRpbmdfdGVtcGxhdGVzX2hlbHApLAogICAgICAgIGFkZFRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5lcHViX2xvYWRpbmdfYWRkKSwKICAgICAgICBvblN3aXRjaERheU5pZ2h0ID0gb25OaWdodENoYW5nZWQsIG9uQWRkID0gb25BZGQKICAgICkgeyBwYWxldHRlIC0+CiAgICAgICAgaXRlbXModGVtcGxhdGVzLCBrZXkgPSB7IGl0LmlkIH0pIHsgdGVtcGxhdGUgLT4KICAgICAgICAgICAgdmFsIGFjdGl2ZSA9IHRlbXBsYXRlLmlkID09IHNlbGVjdGVkSWQKICAgICAgICAgICAgQXBwUGFja2FnZU1hbmFnZUl0ZW1DYXJkKAogICAgICAgICAgICAgICAgdGl0bGUgPSB0ZW1wbGF0ZS5uYW1lLAogICAgICAgICAgICAgICAgaW5mbyA9IHN0cmluZ1Jlc291cmNlKGlmICh0ZW1wbGF0ZS5idWlsdEluKSBSLnN0cmluZy5lcHViX2xvYWRpbmdfYnVpbHRpbiBlbHNlIFIuc3RyaW5nLmVwdWJfbG9hZGluZ19jdXN0b20pICsKICAgICAgICAgICAgICAgICAgICAiIMK3ICIgKyB0ZW1wbGF0ZS5kZXNjcmlwdGlvbiwKICAgICAgICAgICAgICAgIGlzQWN0aXZlID0gYWN0aXZlLCBjYW5FZGl0ID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGFwcGx5VGV4dCA9IHN0cmluZ1Jlc291cmNlKGlmIChhY3RpdmUpIFIuc3RyaW5nLnRoZW1lX2FwcGxpZWRfc3RhdGUgZWxzZSBSLnN0cmluZy50aGVtZV9hcHBseSksCiAgICAgICAgICAgICAgICBlZGl0VGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmVwdWJfbG9hZGluZ19wcmV2aWV3KSwKICAgICAgICAgICAgICAgIG1vcmVBY3Rpb25zID0gb25Nb3JlQWN0aW9ucyh0ZW1wbGF0ZSksIHBhbGV0dGUgPSBwYWxldHRlLAogICAgICAgICAgICAgICAgb25BcHBseSA9IHsgb25BcHBseSh0ZW1wbGF0ZSkgfSwgb25FZGl0ID0geyBvblByZXZpZXcodGVtcGxhdGUpIH0sCiAgICAgICAgICAgICAgICBsZWFkaW5nQ29udGVudCA9IHsKICAgICAgICAgICAgICAgICAgICBBbmRyb2lkVmlldygKICAgICAgICAgICAgICAgICAgICAgICAgZmFjdG9yeSA9IHsgY29udGV4dCAtPiBFcHViTG9hZGluZ1ByZXZpZXdWaWV3KGNvbnRleHQpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGltcG9ydGFudEZvckFjY2Vzc2liaWxpdHkgPSBWaWV3LklNUE9SVEFOVF9GT1JfQUNDRVNTSUJJTElUWV9OTwogICAgICAgICAgICAgICAgICAgICAgICB9IH0sCiAgICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZSA9IHsgaXQudGVtcGxhdGUgPSB0ZW1wbGF0ZTsgaXQubmlnaHQgPSBuaWdodCB9LAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoKDEwMi5kcCkuaGVpZ2h0KDIxMC5kcCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5jbGlwKFJvdW5kZWRDb3JuZXJTaGFwZSgxMi5kcCkpLmNsaWNrYWJsZSB7IG9uUHJldmlldyh0ZW1wbGF0ZSkgfQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.ui.config
+
+import android.view.View
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.viewinterop.AndroidView
+import io.legado.app.R
+import io.legado.app.help.config.EpubLoadingTemplate
+import io.legado.app.ui.book.read.epub.EpubLoadingPreviewView
+import io.legado.app.ui.widget.compose.AppManagementMenuAction
+import io.legado.app.ui.widget.compose.AppPackageManageItemCard
+import io.legado.app.ui.widget.compose.AppPackageManageScreen
+
+@Composable
+internal fun EpubLoadingTemplateManageScreen(
+    templates: List<EpubLoadingTemplate>, selectedId: String, night: Boolean,
+    onNightChanged: (Boolean) -> Unit, onApply: (EpubLoadingTemplate) -> Unit,
+    onPreview: (EpubLoadingTemplate) -> Unit,
+    onMoreActions: (EpubLoadingTemplate) -> List<AppManagementMenuAction>, onAdd: () -> Unit
+) {
+    AppPackageManageScreen(
+        isNightMode = night,
+        summaryText = stringResource(R.string.epub_loading_templates_help),
+        addText = stringResource(R.string.epub_loading_add),
+        onSwitchDayNight = onNightChanged, onAdd = onAdd
+    ) { palette ->
+        items(templates, key = { it.id }) { template ->
+            val active = template.id == selectedId
+            AppPackageManageItemCard(
+                title = template.name,
+                info = stringResource(if (template.builtIn) R.string.epub_loading_builtin else R.string.epub_loading_custom) +
+                    " · " + template.description,
+                isActive = active, canEdit = true,
+                applyText = stringResource(if (active) R.string.theme_applied_state else R.string.theme_apply),
+                editText = stringResource(R.string.epub_loading_preview),
+                moreActions = onMoreActions(template), palette = palette,
+                onApply = { onApply(template) }, onEdit = { onPreview(template) },
+                leadingContent = {
+                    AndroidView(
+                        factory = { context -> EpubLoadingPreviewView(context).apply {
+                            importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
+                        } },
+                        update = { it.template = template; it.night = night },
+                        modifier = Modifier.width(102.dp).height(210.dp)
+                            .clip(RoundedCornerShape(12.dp)).clickable { onPreview(template) }
+                    )
+                }
+            )
+        }
+    }
+}

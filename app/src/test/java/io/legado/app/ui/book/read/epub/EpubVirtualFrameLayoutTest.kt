@@ -1,1 +1,25 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJWaXJ0dWFsRnJhbWVMYXlvdXRUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGBhY2NlcHRzIHRpZ2h0bHkgcGFja2VkIHJnYmEgcm93c2AoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKDEwODAsIEVwdWJWaXJ0dWFsRnJhbWVMYXlvdXQucGFkZGVkV2lkdGgoMTA4MCwgNCwgNDMyMCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcmV0YWlucyB2ZW5kb3Igcm93IHBhZGRpbmcgaW4gYml0bWFwIHdpZHRoYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoMTA4OCwgRXB1YlZpcnR1YWxGcmFtZUxheW91dC5wYWRkZWRXaWR0aCgxMDgwLCA0LCA0MzUyKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGByZWplY3RzIHRydW5jYXRlZCBhbmQgbWlzYWxpZ25lZCByb3dzYCgpIHsKICAgICAgICBhc3NlcnROdWxsKEVwdWJWaXJ0dWFsRnJhbWVMYXlvdXQucGFkZGVkV2lkdGgoMTA4MCwgNCwgNDMxNikpCiAgICAgICAgYXNzZXJ0TnVsbChFcHViVmlydHVhbEZyYW1lTGF5b3V0LnBhZGRlZFdpZHRoKDEwODAsIDQsIDQzNTMpKQogICAgICAgIGFzc2VydE51bGwoRXB1YlZpcnR1YWxGcmFtZUxheW91dC5wYWRkZWRXaWR0aCgwLCA0LCA0KSkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class EpubVirtualFrameLayoutTest {
+
+    @Test
+    fun `accepts tightly packed rgba rows`() {
+        assertEquals(1080, EpubVirtualFrameLayout.paddedWidth(1080, 4, 4320))
+    }
+
+    @Test
+    fun `retains vendor row padding in bitmap width`() {
+        assertEquals(1088, EpubVirtualFrameLayout.paddedWidth(1080, 4, 4352))
+    }
+
+    @Test
+    fun `rejects truncated and misaligned rows`() {
+        assertNull(EpubVirtualFrameLayout.paddedWidth(1080, 4, 4316))
+        assertNull(EpubVirtualFrameLayout.paddedWidth(1080, 4, 4353))
+        assertNull(EpubVirtualFrameLayout.paddedWidth(0, 4, 4))
+    }
+}

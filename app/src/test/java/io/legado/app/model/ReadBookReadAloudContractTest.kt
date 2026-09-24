@@ -1,1 +1,77 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgamF2YS5pby5GaWxlCgpjbGFzcyBSZWFkQm9va1JlYWRBbG91ZENvbnRyYWN0VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgZGlyZWN0IHJlYWQgYWxvdWQgY2hhcHRlciB0dXJucyBoYXZlIG9uZSB2aXN1YWwgaGFuZG9mZiBjYWxsYmFja2AoKSB7CiAgICAgICAgdmFsIHNvdXJjZSA9IHJlYWRCb29rU291cmNlKCkKICAgICAgICBsaXN0T2YoIm1vdmVUb05leHRDaGFwdGVyIiwgIm1vdmVUb05leHRDaGFwdGVyQXdhaXQiLCAibW92ZVRvUHJldkNoYXB0ZXIiKS5mb3JFYWNoIHsgbmFtZSAtPgogICAgICAgICAgICB2YWwgYm9keSA9IGZ1bmN0aW9uQm9keShzb3VyY2UsIG5hbWUpCiAgICAgICAgICAgIGFzc2VydFRydWUoIiRuYW1lIG11c3QgaWRlbnRpZnkgRGlyZWN0IHJlYWQgYWxvdWQgbW9kZSIsIGJvZHkuY29udGFpbnMoInN1cHByZXNzRGlyZWN0UmVhZEFsb3VkQ29udGVudCIpKQogICAgICAgICAgICBhc3NlcnRUcnVlKCIkbmFtZSBtdXN0IGVtaXQgdGhlIGRlZGljYXRlZCBjaGFwdGVyIGNhbGxiYWNrIiwgYm9keS5jb250YWlucygib25SZWFkQWxvdWRDaGFwdGVyQ2hhbmdlZCIpKQogICAgICAgICAgICBhc3NlcnRUcnVlKAogICAgICAgICAgICAgICAgIiRuYW1lIG11c3QgZW1pdCBleGFjdGx5IG9uZSBEaXJlY3QgdmlzdWFsIGhhbmRvZmYiLAogICAgICAgICAgICAgICAgYm9keS5jb3VudE9jY3VycmVuY2VzKCJvblJlYWRBbG91ZENoYXB0ZXJDaGFuZ2VkIikgPT0gMQogICAgICAgICAgICApCiAgICAgICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgICAgICAiJG5hbWUgbXVzdCBsb2FkIHNwZWVjaCB0ZXh0IHdpdGhvdXQgYSB2aXNpYmxlIHJlZnJlc2giLAogICAgICAgICAgICAgICAgYm9keS5jb250YWlucygidXBDb250ZW50ID0gdXBDb250ZW50ICYmICFzdXBwcmVzc1Zpc3VhbENvbnRlbnQiKQogICAgICAgICAgICApCiAgICAgICAgICAgIGFzc2VydFRydWUoIiRuYW1lIG11c3Qga2VlcCBoaWRkZW4gY2hhcHRlciBsb2FkaW5nIG5vbi12aXN1YWwiLCBib2R5LmNvbnRhaW5zKCJ1cENvbnRlbnQgPSBmYWxzZSIpKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBkaXJlY3QgcmVhZCBhbG91ZCBvcGVuQ2hhcHRlciBrZWVwcyB0cmFpbGluZyBjYWxsYmFjayBjb21wYXRpYmlsaXR5YCgpIHsKICAgICAgICB2YWwgc291cmNlID0gcmVhZEJvb2tTb3VyY2UoKQogICAgICAgIHZhbCBzaWduYXR1cmUgPSBzb3VyY2Uuc3Vic3RyaW5nQWZ0ZXIoImZ1biBvcGVuQ2hhcHRlcigiKS5zdWJzdHJpbmdCZWZvcmUoIikgeyIpCiAgICAgICAgYXNzZXJ0VHJ1ZShzaWduYXR1cmUuaW5kZXhPZigiZnJvbVJlYWRBbG91ZCIpIDwgc2lnbmF0dXJlLmluZGV4T2YoInN1Y2Nlc3MiKSkKICAgICAgICB2YWwgYm9keSA9IGZ1bmN0aW9uQm9keShzb3VyY2UsICJvcGVuQ2hhcHRlciIpCiAgICAgICAgYXNzZXJ0VHJ1ZShib2R5LmNvbnRhaW5zKCJ1cENvbnRlbnQgPSB1cENvbnRlbnQgJiYgIXN1cHByZXNzVmlzdWFsQ29udGVudCIpKQogICAgICAgIGFzc2VydFRydWUoYm9keS5jb250YWlucygib25SZWFkQWxvdWRDaGFwdGVyQ2hhbmdlZCIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGRpcmVjdCByZWFkIGFsb3VkIHBhZ2UgY2hhbmdlcyBkbyBub3QgY2FsbCBvcmRpbmFyeSBjb250ZW50IHJlZnJlc2hgKCkgewogICAgICAgIHZhbCBib2R5ID0gZnVuY3Rpb25Cb2R5KHJlYWRCb29rU291cmNlKCksICJjdXJQYWdlQ2hhbmdlZCIpCiAgICAgICAgYXNzZXJ0VHJ1ZShib2R5LmNvbnRhaW5zKCJpZiAoIXN1cHByZXNzRGlyZWN0UmVhZEFsb3VkQ29udGVudChmcm9tUmVhZEFsb3VkKSkiKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkQm9va1NvdXJjZSgpOiBTdHJpbmcgewogICAgICAgIHZhbCByZWxhdGl2ZVBhdGggPSAiaW8vbGVnYWRvL2FwcC9tb2RlbC9SZWFkQm9vay5rdCIKICAgICAgICByZXR1cm4gc2VxdWVuY2VPZigKICAgICAgICAgICAgRmlsZSgic3JjL21haW4vamF2YS8kcmVsYXRpdmVQYXRoIiksCiAgICAgICAgICAgIEZpbGUoImFwcC9zcmMvbWFpbi9qYXZhLyRyZWxhdGl2ZVBhdGgiKQogICAgICAgICkuZmlyc3RPck51bGwoRmlsZTo6aXNGaWxlKT8ucmVhZFRleHQoKSA/OiBlcnJvcigiUmVhZEJvb2sgc291cmNlIG5vdCBmb3VuZCIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZnVuY3Rpb25Cb2R5KHNvdXJjZTogU3RyaW5nLCBuYW1lOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBzdGFydCA9IHNvdXJjZS5pbmRleE9mKCJmdW4gJG5hbWUoIikKICAgICAgICBjaGVjayhzdGFydCA+PSAwKSB7ICJSZWFkQm9vayBmdW5jdGlvbiBub3QgZm91bmQ6ICRuYW1lIiB9CiAgICAgICAgdmFsIGJvZHlTdGFydCA9IHNvdXJjZS5pbmRleE9mKCd7Jywgc3RhcnQpCiAgICAgICAgY2hlY2soYm9keVN0YXJ0ID49IDApIHsgIlJlYWRCb29rIGZ1bmN0aW9uIGJvZHkgbm90IGZvdW5kOiAkbmFtZSIgfQogICAgICAgIHZhciBkZXB0aCA9IDAKICAgICAgICBmb3IgKGluZGV4IGluIGJvZHlTdGFydCB1bnRpbCBzb3VyY2UubGVuZ3RoKSB7CiAgICAgICAgICAgIHdoZW4gKHNvdXJjZVtpbmRleF0pIHsKICAgICAgICAgICAgICAgICd7JyAtPiBkZXB0aCsrCiAgICAgICAgICAgICAgICAnfScgLT4gaWYgKC0tZGVwdGggPT0gMCkgcmV0dXJuIHNvdXJjZS5zdWJzdHJpbmcoYm9keVN0YXJ0ICsgMSwgaW5kZXgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgZXJyb3IoIlVudGVybWluYXRlZCBSZWFkQm9vayBmdW5jdGlvbjogJG5hbWUiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIFN0cmluZy5jb3VudE9jY3VycmVuY2VzKHZhbHVlOiBTdHJpbmcpOiBJbnQgewogICAgICAgIHZhciBjb3VudCA9IDAKICAgICAgICB2YXIgb2Zmc2V0ID0gMAogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIHZhbCBtYXRjaCA9IGluZGV4T2YodmFsdWUsIG9mZnNldCkKICAgICAgICAgICAgaWYgKG1hdGNoIDwgMCkgcmV0dXJuIGNvdW50CiAgICAgICAgICAgIGNvdW50KysKICAgICAgICAgICAgb2Zmc2V0ID0gbWF0Y2ggKyB2YWx1ZS5sZW5ndGgKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.model
+
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.File
+
+class ReadBookReadAloudContractTest {
+
+    @Test
+    fun `direct read aloud chapter turns have one visual handoff callback`() {
+        val source = readBookSource()
+        listOf("moveToNextChapter", "moveToNextChapterAwait", "moveToPrevChapter").forEach { name ->
+            val body = functionBody(source, name)
+            assertTrue("$name must identify Direct read aloud mode", body.contains("suppressDirectReadAloudContent"))
+            assertTrue("$name must emit the dedicated chapter callback", body.contains("onReadAloudChapterChanged"))
+            assertTrue(
+                "$name must emit exactly one Direct visual handoff",
+                body.countOccurrences("onReadAloudChapterChanged") == 1
+            )
+            assertTrue(
+                "$name must load speech text without a visible refresh",
+                body.contains("upContent = upContent && !suppressVisualContent")
+            )
+            assertTrue("$name must keep hidden chapter loading non-visual", body.contains("upContent = false"))
+        }
+    }
+
+    @Test
+    fun `direct read aloud openChapter keeps trailing callback compatibility`() {
+        val source = readBookSource()
+        val signature = source.substringAfter("fun openChapter(").substringBefore(") {")
+        assertTrue(signature.indexOf("fromReadAloud") < signature.indexOf("success"))
+        val body = functionBody(source, "openChapter")
+        assertTrue(body.contains("upContent = upContent && !suppressVisualContent"))
+        assertTrue(body.contains("onReadAloudChapterChanged"))
+    }
+
+    @Test
+    fun `direct read aloud page changes do not call ordinary content refresh`() {
+        val body = functionBody(readBookSource(), "curPageChanged")
+        assertTrue(body.contains("if (!suppressDirectReadAloudContent(fromReadAloud))"))
+    }
+
+    private fun readBookSource(): String {
+        val relativePath = "io/legado/app/model/ReadBook.kt"
+        return sequenceOf(
+            File("src/main/java/$relativePath"),
+            File("app/src/main/java/$relativePath")
+        ).firstOrNull(File::isFile)?.readText() ?: error("ReadBook source not found")
+    }
+
+    private fun functionBody(source: String, name: String): String {
+        val start = source.indexOf("fun $name(")
+        check(start >= 0) { "ReadBook function not found: $name" }
+        val bodyStart = source.indexOf('{', start)
+        check(bodyStart >= 0) { "ReadBook function body not found: $name" }
+        var depth = 0
+        for (index in bodyStart until source.length) {
+            when (source[index]) {
+                '{' -> depth++
+                '}' -> if (--depth == 0) return source.substring(bodyStart + 1, index)
+            }
+        }
+        error("Unterminated ReadBook function: $name")
+    }
+
+    private fun String.countOccurrences(value: String): Int {
+        var count = 0
+        var offset = 0
+        while (true) {
+            val match = indexOf(value, offset)
+            if (match < 0) return count
+            count++
+            offset = match + value.length
+        }
+    }
+}

@@ -1,1 +1,10 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlcgoKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuUmVjeWNsZXJWaWV3CmltcG9ydCBhbmRyb2lkeC52aWV3YmluZGluZy5WaWV3QmluZGluZwoKLyoqCiAqIENyZWF0ZWQgYnkgSW52aW5jaWJsZSBvbiAyMDE3LzExLzI4LgogKi8KQFN1cHByZXNzKCJNZW1iZXJWaXNpYmlsaXR5Q2FuQmVQcml2YXRlIikKY2xhc3MgSXRlbVZpZXdIb2xkZXIodmFsIGJpbmRpbmc6IFZpZXdCaW5kaW5nKSA6IFJlY3ljbGVyVmlldy5WaWV3SG9sZGVyKGJpbmRpbmcucm9vdCk=
+package io.legado.app.base.adapter
+
+import androidx.recyclerview.widget.RecyclerView
+import androidx.viewbinding.ViewBinding
+
+/**
+ * Created by Invincible on 2017/11/28.
+ */
+@Suppress("MemberVisibilityCanBePrivate")
+class ItemViewHolder(val binding: ViewBinding) : RecyclerView.ViewHolder(binding.root)

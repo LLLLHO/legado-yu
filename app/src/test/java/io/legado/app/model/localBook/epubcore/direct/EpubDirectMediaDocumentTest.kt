@@ -1,1 +1,60 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJEaXJlY3RNZWRpYURvY3VtZW50VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgaW1hZ2Ugc3BpbmUgYnlwYXNzZXMgdGV4dCBmYWxsYmFja2AoKSB7CiAgICAgICAgdmFyIGZhbGxiYWNrQ2FsbGVkID0gZmFsc2UKCiAgICAgICAgdmFsIGh0bWwgPSBFcHViRGlyZWN0TWVkaWFEb2N1bWVudC5yZWFkKAogICAgICAgICAgICBocmVmID0gIk9QUy9pbWFnZXMvcGFnZSYxLmpwZyIsCiAgICAgICAgICAgIHRpdGxlID0gIlBhZ2UgPDE+IiwKICAgICAgICAgICAgbWVkaWFUeXBlID0gIklNQUdFL0pQRUciCiAgICAgICAgKSB7CiAgICAgICAgICAgIGZhbGxiYWNrQ2FsbGVkID0gdHJ1ZQogICAgICAgICAgICAibm90IHVzZWQiCiAgICAgICAgfQoKICAgICAgICBhc3NlcnRGYWxzZShmYWxsYmFja0NhbGxlZCkKICAgICAgICBhc3NlcnRUcnVlKGh0bWwuY29udGFpbnMoIjxpbWciKSkKICAgICAgICBhc3NlcnRUcnVlKGh0bWwuY29udGFpbnMoInhtbG5zPVwiJHtFcHViRGlyZWN0RG9jdW1lbnRCdWlsZGVyLlhIVE1MX05BTUVTUEFDRX1cIiIpKQogICAgICAgIGFzc2VydFRydWUoaHRtbC5jb250YWlucygicGFnZSZhbXA7MS5qcGciKSkKICAgICAgICBhc3NlcnRUcnVlKGh0bWwuY29udGFpbnMoIlBhZ2UgJmx0OzEmZ3Q7IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgeGh0bWwgc3BpbmUgdXNlcyB0ZXh0IGZhbGxiYWNrYCgpIHsKICAgICAgICB2YXIgZmFsbGJhY2tDYWxsZWQgPSBmYWxzZQoKICAgICAgICB2YWwgaHRtbCA9IEVwdWJEaXJlY3RNZWRpYURvY3VtZW50LnJlYWQoCiAgICAgICAgICAgIGhyZWYgPSAiT1BTL2NoYXB0ZXIueGh0bWwiLAogICAgICAgICAgICB0aXRsZSA9ICJDaGFwdGVyIiwKICAgICAgICAgICAgbWVkaWFUeXBlID0gImFwcGxpY2F0aW9uL3hodG1sK3htbCIKICAgICAgICApIHsKICAgICAgICAgICAgZmFsbGJhY2tDYWxsZWQgPSB0cnVlCiAgICAgICAgICAgICI8aHRtbD5jaGFwdGVyPC9odG1sPiIKICAgICAgICB9CgogICAgICAgIGFzc2VydFRydWUoZmFsbGJhY2tDYWxsZWQpCiAgICAgICAgYXNzZXJ0VHJ1ZShodG1sLmNvbnRhaW5zKCJjaGFwdGVyIikpCiAgICAgICAgYXNzZXJ0TnVsbChFcHViRGlyZWN0TWVkaWFEb2N1bWVudC5idWlsZCgiT1BTL2NoYXB0ZXIueGh0bWwiLCAiQ2hhcHRlciIsICJhcHBsaWNhdGlvbi94aHRtbCt4bWwiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB2aWRlbyBhbmQgYXVkaW8gc3BpbmVzIGV4cG9zZSBuYXRpdmUgY29udHJvbHNgKCkgewogICAgICAgIHZhbCB2aWRlbyA9IEVwdWJEaXJlY3RNZWRpYURvY3VtZW50LmJ1aWxkKCJ2aWRlby9tb3ZpZS5tcDQiLCAiTW92aWUiLCAidmlkZW8vbXA0IikKICAgICAgICB2YWwgYXVkaW8gPSBFcHViRGlyZWN0TWVkaWFEb2N1bWVudC5idWlsZCgiYXVkaW8vYm9vay5tcDMiLCAiQm9vayIsICJhdWRpby9tcGVnOyBjb2RlY3M9bXAzIikKCiAgICAgICAgYXNzZXJ0VHJ1ZSh2aWRlby5vckVtcHR5KCkuY29udGFpbnMoIjx2aWRlbyIpKQogICAgICAgIGFzc2VydFRydWUodmlkZW8ub3JFbXB0eSgpLmNvbnRhaW5zKCJjb250cm9scz1cImNvbnRyb2xzXCIiKSkKICAgICAgICBhc3NlcnRUcnVlKHZpZGVvLm9yRW1wdHkoKS5jb250YWlucygicHJlbG9hZD1cIm1ldGFkYXRhXCIiKSkKICAgICAgICBhc3NlcnRUcnVlKGF1ZGlvLm9yRW1wdHkoKS5jb250YWlucygiPGF1ZGlvIikpCiAgICAgICAgYXNzZXJ0VHJ1ZShhdWRpby5vckVtcHR5KCkuY29udGFpbnMoImNvbnRyb2xzPVwiY29udHJvbHNcIiIpKQogICAgICAgIGFzc2VydFRydWUoYXVkaW8ub3JFbXB0eSgpLmNvbnRhaW5zKCJwcmVsb2FkPVwibWV0YWRhdGFcIiIpKQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.direct
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectMediaDocumentTest {
+
+    @Test
+    fun `image spine bypasses text fallback`() {
+        var fallbackCalled = false
+
+        val html = EpubDirectMediaDocument.read(
+            href = "OPS/images/page&1.jpg",
+            title = "Page <1>",
+            mediaType = "IMAGE/JPEG"
+        ) {
+            fallbackCalled = true
+            "not used"
+        }
+
+        assertFalse(fallbackCalled)
+        assertTrue(html.contains("<img"))
+        assertTrue(html.contains("xmlns=\"${EpubDirectDocumentBuilder.XHTML_NAMESPACE}\""))
+        assertTrue(html.contains("page&amp;1.jpg"))
+        assertTrue(html.contains("Page &lt;1&gt;"))
+    }
+
+    @Test
+    fun `xhtml spine uses text fallback`() {
+        var fallbackCalled = false
+
+        val html = EpubDirectMediaDocument.read(
+            href = "OPS/chapter.xhtml",
+            title = "Chapter",
+            mediaType = "application/xhtml+xml"
+        ) {
+            fallbackCalled = true
+            "<html>chapter</html>"
+        }
+
+        assertTrue(fallbackCalled)
+        assertTrue(html.contains("chapter"))
+        assertNull(EpubDirectMediaDocument.build("OPS/chapter.xhtml", "Chapter", "application/xhtml+xml"))
+    }
+
+    @Test
+    fun `video and audio spines expose native controls`() {
+        val video = EpubDirectMediaDocument.build("video/movie.mp4", "Movie", "video/mp4")
+        val audio = EpubDirectMediaDocument.build("audio/book.mp3", "Book", "audio/mpeg; codecs=mp3")
+
+        assertTrue(video.orEmpty().contains("<video"))
+        assertTrue(video.orEmpty().contains("controls=\"controls\""))
+        assertTrue(video.orEmpty().contains("preload=\"metadata\""))
+        assertTrue(audio.orEmpty().contains("<audio"))
+        assertTrue(audio.orEmpty().contains("controls=\"controls\""))
+        assertTrue(audio.orEmpty().contains("preload=\"metadata\""))
+    }
+}

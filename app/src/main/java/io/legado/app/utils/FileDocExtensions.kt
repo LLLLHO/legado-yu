@@ -1,1 +1,424 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLmFwcC5Eb3dubG9hZE1hbmFnZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmRhdGFiYXNlLkN1cnNvcgppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbEZpbGVEZXNjcmlwdG9yCmltcG9ydCBhbmRyb2lkLnByb3ZpZGVyLkRvY3VtZW50c0NvbnRyYWN0CmltcG9ydCBhbmRyb2lkeC5jb3JlLm5ldC50b1VyaQppbXBvcnQgYW5kcm9pZHguZG9jdW1lbnRmaWxlLnByb3ZpZGVyLkRvY3VtZW50RmlsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5leGNlcHRpb24uTm9TdGFja1RyYWNlRXhjZXB0aW9uCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IHNwbGl0dGllcy5zeXN0ZW1zZXJ2aWNlcy5kb3dubG9hZE1hbmFnZXIKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5PdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEubmlvLmNoYXJzZXQuQ2hhcnNldAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuYXRvbWljLkF0b21pY0ludGVnZXIKCgpkYXRhIGNsYXNzIEZpbGVEb2MoCiAgICB2YWwgbmFtZTogU3RyaW5nLAogICAgdmFsIGlzRGlyOiBCb29sZWFuLAogICAgdmFsIHNpemU6IExvbmcsCiAgICB2YWwgbGFzdE1vZGlmaWVkOiBMb25nLAogICAgdmFsIHVyaTogVXJpCikgewoKICAgIG92ZXJyaWRlIGZ1biB0b1N0cmluZygpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBpZiAodXJpLmlzQ29udGVudFNjaGVtZSgpKSB1cmkudG9TdHJpbmcoKSBlbHNlIHVyaS5wYXRoISEKICAgIH0KCiAgICB2YWwgaXNDb250ZW50U2NoZW1lIGdldCgpID0gdXJpLmlzQ29udGVudFNjaGVtZSgpCgogICAgZnVuIHJlYWRCeXRlcygpOiBCeXRlQXJyYXkgewogICAgICAgIHJldHVybiB1cmkucmVhZEJ5dGVzKGFwcEN0eCkKICAgIH0KCiAgICBmdW4gcmVhZFRleHQoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gdXJpLnJlYWRUZXh0KGFwcEN0eCkKICAgIH0KCiAgICBmdW4gYXNEb2N1bWVudEZpbGUoKTogRG9jdW1lbnRGaWxlPyB7CiAgICAgICAgaWYgKGlzQ29udGVudFNjaGVtZSkgewogICAgICAgICAgICByZXR1cm4gaWYgKGlzRGlyKSB7CiAgICAgICAgICAgICAgICB0cmVlRG9jdW1lbnRGaWxlQ29uc3RydWN0b3IubmV3SW5zdGFuY2UobnVsbCwgYXBwQ3R4LCB1cmkpIGFzIERvY3VtZW50RmlsZQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgRG9jdW1lbnRGaWxlLmZyb21TaW5nbGVVcmkoYXBwQ3R4LCB1cmkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBmdW4gYXNGaWxlKCk6IEZpbGU/IHsKICAgICAgICBpZiAoaXNDb250ZW50U2NoZW1lKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQogICAgICAgIHJldHVybiBGaWxlKHVyaS5wYXRoISEpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CgogICAgICAgIHByaXZhdGUgdmFsIHRyZWVEb2N1bWVudEZpbGVDb25zdHJ1Y3RvciBieSBsYXp5IHsKICAgICAgICAgICAgQ2xhc3MuZm9yTmFtZSgiYW5kcm9pZHguZG9jdW1lbnRmaWxlLnByb3ZpZGVyLlRyZWVEb2N1bWVudEZpbGUiKQogICAgICAgICAgICAgICAgLmdldERlY2xhcmVkQ29uc3RydWN0b3IoCiAgICAgICAgICAgICAgICAgICAgRG9jdW1lbnRGaWxlOjpjbGFzcy5qYXZhLAogICAgICAgICAgICAgICAgICAgIENvbnRleHQ6OmNsYXNzLmphdmEsCiAgICAgICAgICAgICAgICAgICAgVXJpOjpjbGFzcy5qYXZhCiAgICAgICAgICAgICAgICApLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICBpc0FjY2Vzc2libGUgPSB0cnVlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBmdW4gZnJvbURpcihwYXRoOiBTdHJpbmcpOiBGaWxlRG9jIHsKICAgICAgICAgICAgcmV0dXJuIGZyb21VcmkocGF0aC50b1VyaSgpLCB0cnVlKQogICAgICAgIH0KCiAgICAgICAgZnVuIGZyb21GaWxlKHBhdGg6IFN0cmluZyk6IEZpbGVEb2MgewogICAgICAgICAgICByZXR1cm4gZnJvbVVyaShwYXRoLnRvVXJpKCksIGZhbHNlKQogICAgICAgIH0KCiAgICAgICAgZnVuIGZyb21EaXIodXJpOiBVcmkpOiBGaWxlRG9jIHsKICAgICAgICAgICAgcmV0dXJuIGZyb21VcmkodXJpLCB0cnVlKQogICAgICAgIH0KCiAgICAgICAgZnVuIGZyb21VcmkodXJpOiBVcmksIGlzRGlyOiBCb29sZWFuKTogRmlsZURvYyB7CiAgICAgICAgICAgIGlmICh1cmkuaXNDb250ZW50U2NoZW1lKCkpIHsKICAgICAgICAgICAgICAgIHZhbCBkb2MgPSBpZiAoaXNEaXIpIHsKICAgICAgICAgICAgICAgICAgICBEb2N1bWVudEZpbGUuZnJvbVRyZWVVcmkoYXBwQ3R4LCB1cmkpISEKICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAodXJpLmhvc3QgPT0gImRvd25sb2FkcyIpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgcXVlcnkgPSBEb3dubG9hZE1hbmFnZXIuUXVlcnkoKQogICAgICAgICAgICAgICAgICAgIHF1ZXJ5LnNldEZpbHRlckJ5SWQodXJpLmxhc3RQYXRoU2VnbWVudCEhLnRvTG9uZygpKQogICAgICAgICAgICAgICAgICAgIGRvd25sb2FkTWFuYWdlci5xdWVyeShxdWVyeSkudXNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGl0Lm1vdmVUb0ZpcnN0KCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBsVXJpQ29sdW0gPSBpdC5nZXRDb2x1bW5JbmRleChEb3dubG9hZE1hbmFnZXIuQ09MVU1OX0xPQ0FMX1VSSSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBsVXJpID0gaXQuZ2V0U3RyaW5nKGxVcmlDb2x1bSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIERvY3VtZW50RmlsZS5mcm9tU2luZ2xlVXJpKGFwcEN0eCwgVXJpLnBhcnNlKGxVcmkpKSEhCiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBEb2N1bWVudEZpbGUuZnJvbVNpbmdsZVVyaShhcHBDdHgsIHVyaSkhIQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBEb2N1bWVudEZpbGUuZnJvbVNpbmdsZVVyaShhcHBDdHgsIHVyaSkhIQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmV0dXJuIEZpbGVEb2MoZG9jLm5hbWUgPzogIiIsIGlzRGlyLCBkb2MubGVuZ3RoKCksIGRvYy5sYXN0TW9kaWZpZWQoKSwgZG9jLnVyaSkKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgZmlsZSA9IEZpbGUodXJpLnBhdGghISkKICAgICAgICAgICAgcmV0dXJuIEZpbGVEb2MoZmlsZS5uYW1lLCBpc0RpciwgZmlsZS5sZW5ndGgoKSwgZmlsZS5sYXN0TW9kaWZpZWQoKSwgdXJpKQogICAgICAgIH0KCiAgICAgICAgZnVuIGZyb21Eb2N1bWVudEZpbGUoZG9jOiBEb2N1bWVudEZpbGUpOiBGaWxlRG9jIHsKICAgICAgICAgICAgcmV0dXJuIEZpbGVEb2MoCiAgICAgICAgICAgICAgICBuYW1lID0gZG9jLm5hbWUgPzogIiIsCiAgICAgICAgICAgICAgICBpc0RpciA9IGRvYy5pc0RpcmVjdG9yeSwKICAgICAgICAgICAgICAgIHNpemUgPSBkb2MubGVuZ3RoKCksCiAgICAgICAgICAgICAgICBsYXN0TW9kaWZpZWQgPSBkb2MubGFzdE1vZGlmaWVkKCksCiAgICAgICAgICAgICAgICB1cmkgPSBkb2MudXJpCiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIGZ1biBmcm9tRmlsZShmaWxlOiBGaWxlKTogRmlsZURvYyB7CiAgICAgICAgICAgIHJldHVybiBGaWxlRG9jKAogICAgICAgICAgICAgICAgbmFtZSA9IGZpbGUubmFtZSwKICAgICAgICAgICAgICAgIGlzRGlyID0gZmlsZS5pc0RpcmVjdG9yeSwKICAgICAgICAgICAgICAgIHNpemUgPSBmaWxlLmxlbmd0aCgpLAogICAgICAgICAgICAgICAgbGFzdE1vZGlmaWVkID0gZmlsZS5sYXN0TW9kaWZpZWQoKSwKICAgICAgICAgICAgICAgIHVyaSA9IFVyaS5mcm9tRmlsZShmaWxlKQogICAgICAgICAgICApCiAgICAgICAgfQoKICAgIH0KfQoKLyoqCiAqIOi/h+a7pOWZqAogKi8KdHlwZWFsaWFzIEZpbGVEb2NGaWx0ZXIgPSAoZmlsZTogRmlsZURvYykgLT4gQm9vbGVhbgoKcHJpdmF0ZSB2YWwgcHJvamVjdGlvbiBieSBsYXp5IHsKICAgIGFycmF5T2YoCiAgICAgICAgRG9jdW1lbnRzQ29udHJhY3QuRG9jdW1lbnQuQ09MVU1OX0RPQ1VNRU5UX0lELAogICAgICAgIERvY3VtZW50c0NvbnRyYWN0LkRvY3VtZW50LkNPTFVNTl9ESVNQTEFZX05BTUUsCiAgICAgICAgRG9jdW1lbnRzQ29udHJhY3QuRG9jdW1lbnQuQ09MVU1OX0xBU1RfTU9ESUZJRUQsCiAgICAgICAgRG9jdW1lbnRzQ29udHJhY3QuRG9jdW1lbnQuQ09MVU1OX1NJWkUsCiAgICAgICAgRG9jdW1lbnRzQ29udHJhY3QuRG9jdW1lbnQuQ09MVU1OX01JTUVfVFlQRQogICAgKQp9CgovKioKICog6L+U5Zue5a2Q5paH5Lu25YiX6KGoLOWmguaenOS4jeaYr+aWh+S7tuWkueWImei/lOWbnm51bGwKICovCmZ1biBGaWxlRG9jLmxpc3QoZmlsdGVyOiBGaWxlRG9jRmlsdGVyPyA9IG51bGwpOiBBcnJheUxpc3Q8RmlsZURvYz4/IHsKICAgIGlmIChpc0RpcikgewogICAgICAgIGlmICh1cmkuaXNDb250ZW50U2NoZW1lKCkpIHsKICAgICAgICAgICAgLyoqCiAgICAgICAgICAgICAqIERvY3VtZW50RmlsZSDnmoQgbGlzdEZpbGVzKCkg6Z2e5bi455qE5oWiLOaJgOS7pei/memHjOebtOaOpeS7juaVsOaNruW6k+afpeivogogICAgICAgICAgICAgKi8KICAgICAgICAgICAgdmFsIGNoaWxkcmVuVXJpID0gRG9jdW1lbnRzQ29udHJhY3QKICAgICAgICAgICAgICAgIC5idWlsZENoaWxkRG9jdW1lbnRzVXJpVXNpbmdUcmVlKHVyaSwgRG9jdW1lbnRzQ29udHJhY3QuZ2V0RG9jdW1lbnRJZCh1cmkpKQogICAgICAgICAgICB2YWwgZG9jTGlzdCA9IGFycmF5TGlzdE9mPEZpbGVEb2M+KCkKICAgICAgICAgICAgdmFyIGN1cnNvcjogQ3Vyc29yPyA9IG51bGwKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIGN1cnNvciA9IGFwcEN0eC5jb250ZW50UmVzb2x2ZXIucXVlcnkoCiAgICAgICAgICAgICAgICAgICAgY2hpbGRyZW5VcmksCiAgICAgICAgICAgICAgICAgICAgcHJvamVjdGlvbiwKICAgICAgICAgICAgICAgICAgICBudWxsLAogICAgICAgICAgICAgICAgICAgIG51bGwsCiAgICAgICAgICAgICAgICAgICAgRG9jdW1lbnRzQ29udHJhY3QuRG9jdW1lbnQuQ09MVU1OX0RJU1BMQVlfTkFNRQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgY3Vyc29yPy5sZXQgewogICAgICAgICAgICAgICAgICAgIHZhbCBpY2kgPSBjdXJzb3IuZ2V0Q29sdW1uSW5kZXgoRG9jdW1lbnRzQ29udHJhY3QuRG9jdW1lbnQuQ09MVU1OX0RPQ1VNRU5UX0lEKQogICAgICAgICAgICAgICAgICAgIHZhbCBuY2kgPSBjdXJzb3IuZ2V0Q29sdW1uSW5kZXgoRG9jdW1lbnRzQ29udHJhY3QuRG9jdW1lbnQuQ09MVU1OX0RJU1BMQVlfTkFNRSkKICAgICAgICAgICAgICAgICAgICB2YWwgc2NpID0gY3Vyc29yLmdldENvbHVtbkluZGV4KERvY3VtZW50c0NvbnRyYWN0LkRvY3VtZW50LkNPTFVNTl9TSVpFKQogICAgICAgICAgICAgICAgICAgIHZhbCBtY2kgPSBjdXJzb3IuZ2V0Q29sdW1uSW5kZXgoRG9jdW1lbnRzQ29udHJhY3QuRG9jdW1lbnQuQ09MVU1OX01JTUVfVFlQRSkKICAgICAgICAgICAgICAgICAgICB2YWwgZGNpID0gY3Vyc29yLmdldENvbHVtbkluZGV4KERvY3VtZW50c0NvbnRyYWN0LkRvY3VtZW50LkNPTFVNTl9MQVNUX01PRElGSUVEKQogICAgICAgICAgICAgICAgICAgIGlmIChjdXJzb3IubW92ZVRvRmlyc3QoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBkbyB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgaXRlbSA9IEZpbGVEb2MoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbmFtZSA9IGN1cnNvci5nZXRTdHJpbmcobmNpKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc0RpciA9IGN1cnNvci5nZXRTdHJpbmcobWNpKSA9PQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgRG9jdW1lbnRzQ29udHJhY3QuRG9jdW1lbnQuTUlNRV9UWVBFX0RJUiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzaXplID0gY3Vyc29yLmdldExvbmcoc2NpKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBsYXN0TW9kaWZpZWQgPSBjdXJzb3IuZ2V0TG9uZyhkY2kpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVyaSA9IERvY3VtZW50c0NvbnRyYWN0LmJ1aWxkRG9jdW1lbnRVcmlVc2luZ1RyZWUoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVyaSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY3Vyc29yLmdldFN0cmluZyhpY2kpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGZpbHRlciA9PSBudWxsIHx8IGZpbHRlci5pbnZva2UoaXRlbSkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkb2NMaXN0LmFkZChpdGVtKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9IHdoaWxlIChjdXJzb3IubW92ZVRvTmV4dCgpKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgIGN1cnNvcj8uY2xvc2UoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBkb2NMaXN0CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuIEZpbGUodXJpLnBhdGghISkubGlzdEZpbGVEb2NzKGZpbHRlcikKICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gbnVsbAp9CgovKioKICog5p+l5om+5paH5qGjLCDlpoLmnpzlrZjlnKjliJnov5Tlm57mlofmoaMs5aaC5p6c5LiN5a2Y5Zyo6L+U5Zue56m6CiAqIEBwYXJhbSBuYW1lIOaWh+S7tuWQjQogKiBAcGFyYW0gZGVwdGgg5p+l5om+5paH5Lu25aS55rex5bqmCiAqLwpmdW4gRmlsZURvYy5maW5kKG5hbWU6IFN0cmluZywgZGVwdGg6IEludCA9IDApOiBGaWxlRG9jPyB7CiAgICB2YWwgbGlzdCA9IGxpc3QoKQogICAgbGlzdD8uZm9yRWFjaCB7CiAgICAgICAgaWYgKGl0Lm5hbWUgPT0gbmFtZSkgewogICAgICAgICAgICByZXR1cm4gaXQKICAgICAgICB9CiAgICB9CiAgICBpZiAoZGVwdGggPiAwKSB7CiAgICAgICAgbGlzdD8uZm9yRWFjaCB7CiAgICAgICAgICAgIGlmIChpdC5pc0RpcikgewogICAgICAgICAgICAgICAgdmFsIGZpbGVEb2MgPSBpdC5maW5kKG5hbWUsIGRlcHRoIC0gMSkKICAgICAgICAgICAgICAgIGlmIChmaWxlRG9jICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gZmlsZURvYwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIG51bGwKfQoKLyoqCiAqIOafpeaJvuaWh+ahoywg5aaC5p6c5a2Y5Zyo5YiZ6L+U5Zue5paH5qGjLOWmguaenOS4jeWtmOWcqOi/lOWbnuepugogKiBAcGFyYW0gbmFtZSDmlofku7blkI0KICogQHBhcmFtIGRlcHRoIOafpeaJvuaWh+S7tuWkuea3seW6pgogKiBAcGFyYW0gbWF4RmluZHMg5pyA5aSn5p+l5om+5paH5Lu25aS55pWw6YePCiAqLwpmdW4gRmlsZURvYy5maW5kKG5hbWU6IFN0cmluZywgZGVwdGg6IEludCA9IDAsIG1heEZpbmRzOiBJbnQgPSBJbnQuTUFYX1ZBTFVFKTogRmlsZURvYz8gewogICAgcmV0dXJuIGZpbmQobmFtZSwgZGVwdGgsIEF0b21pY0ludGVnZXIobWF4RmluZHMpKQp9Cgpwcml2YXRlIGZ1biBGaWxlRG9jLmZpbmQobmFtZTogU3RyaW5nLCBkZXB0aDogSW50LCBtYXhGaW5kczogQXRvbWljSW50ZWdlcik6IEZpbGVEb2M/IHsKICAgIGlmIChtYXhGaW5kcy5nZXRBbmREZWNyZW1lbnQoKSA8PSAwKSB7CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KICAgIHZhbCBsaXN0ID0gbGlzdCgpCiAgICBsaXN0Py5mb3JFYWNoIHsKICAgICAgICBpZiAoaXQubmFtZSA9PSBuYW1lKSB7CiAgICAgICAgICAgIHJldHVybiBpdAogICAgICAgIH0KICAgIH0KICAgIGlmIChkZXB0aCA+IDApIHsKICAgICAgICBsaXN0Py5mb3JFYWNoIHsKICAgICAgICAgICAgaWYgKGl0LmlzRGlyKSB7CiAgICAgICAgICAgICAgICB2YWwgZmlsZURvYyA9IGl0LmZpbmQobmFtZSwgZGVwdGggLSAxLCBtYXhGaW5kcykKICAgICAgICAgICAgICAgIGlmIChmaWxlRG9jICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gZmlsZURvYwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIG51bGwKfQoKZnVuIEZpbGVEb2MuY3JlYXRlRmlsZUlmTm90RXhpc3QoCiAgICBmaWxlTmFtZTogU3RyaW5nLAogICAgdmFyYXJnIHN1YkRpcnM6IFN0cmluZwopOiBGaWxlRG9jIHsKICAgIHJldHVybiBpZiAodXJpLmlzQ29udGVudFNjaGVtZSgpKSB7CiAgICAgICAgdmFsIGRvY3VtZW50RmlsZSA9IGFzRG9jdW1lbnRGaWxlKCkhIQogICAgICAgIHZhbCB0bXAgPSBEb2N1bWVudFV0aWxzLmNyZWF0ZUZpbGVJZk5vdEV4aXN0KGRvY3VtZW50RmlsZSwgZmlsZU5hbWUsICpzdWJEaXJzKSEhCiAgICAgICAgRmlsZURvYy5mcm9tRG9jdW1lbnRGaWxlKHRtcCkKICAgIH0gZWxzZSB7CiAgICAgICAgdmFsIHBhdGggPSBGaWxlVXRpbHMuZ2V0UGF0aCh1cmkucGF0aCEhLCAqc3ViRGlycykgKyBGaWxlLnNlcGFyYXRvciArIGZpbGVOYW1lCiAgICAgICAgdmFsIHRtcCA9IEZpbGVVdGlscy5jcmVhdGVGaWxlSWZOb3RFeGlzdChwYXRoKQogICAgICAgIEZpbGVEb2MuZnJvbUZpbGUodG1wKQogICAgfQp9CgpmdW4gRmlsZURvYy5jcmVhdGVGb2xkZXJJZk5vdEV4aXN0KAogICAgdmFyYXJnIHN1YkRpcnM6IFN0cmluZwopOiBGaWxlRG9jIHsKICAgIHJldHVybiBpZiAodXJpLmlzQ29udGVudFNjaGVtZSgpKSB7CiAgICAgICAgdmFsIGRvY3VtZW50RmlsZSA9IGFzRG9jdW1lbnRGaWxlKCkhIQogICAgICAgIHZhbCB0bXAgPSBEb2N1bWVudFV0aWxzLmNyZWF0ZUZvbGRlcklmTm90RXhpc3QoZG9jdW1lbnRGaWxlLCAqc3ViRGlycykhIQogICAgICAgIEZpbGVEb2MuZnJvbURvY3VtZW50RmlsZSh0bXApCiAgICB9IGVsc2UgewogICAgICAgIHZhbCBwYXRoID0gRmlsZVV0aWxzLmdldFBhdGgodXJpLnBhdGghISwgKnN1YkRpcnMpCiAgICAgICAgdmFsIHRtcCA9IEZpbGVVdGlscy5jcmVhdGVGb2xkZXJJZk5vdEV4aXN0KHBhdGgpCiAgICAgICAgRmlsZURvYy5mcm9tRmlsZSh0bXApCiAgICB9Cn0KCmZ1biBGaWxlRG9jLm9wZW5JbnB1dFN0cmVhbSgpOiBSZXN1bHQ8SW5wdXRTdHJlYW0+IHsKICAgIHJldHVybiB1cmkuaW5wdXRTdHJlYW0oYXBwQ3R4KQp9CgpmdW4gRmlsZURvYy5vcGVuT3V0cHV0U3RyZWFtKCk6IFJlc3VsdDxPdXRwdXRTdHJlYW0+IHsKICAgIHJldHVybiB1cmkub3V0cHV0U3RyZWFtKGFwcEN0eCkKfQoKZnVuIEZpbGVEb2Mub3BlblJlYWRQZmQoKTogUmVzdWx0PFBhcmNlbEZpbGVEZXNjcmlwdG9yPiB7CiAgICByZXR1cm4gdXJpLnRvUmVhZFBmZChhcHBDdHgpCn0KCmZ1biBGaWxlRG9jLm9wZW5Xcml0ZVBmZCgpOiBSZXN1bHQ8UGFyY2VsRmlsZURlc2NyaXB0b3I+IHsKICAgIHJldHVybiB1cmkudG9Xcml0ZVBmZChhcHBDdHgpCn0KCmZ1biBGaWxlRG9jLmV4aXN0cygKICAgIGZpbGVOYW1lOiBTdHJpbmcsCiAgICB2YXJhcmcgc3ViRGlyczogU3RyaW5nCik6IEJvb2xlYW4gewogICAgcmV0dXJuIGlmICh1cmkuaXNDb250ZW50U2NoZW1lKCkpIHsKICAgICAgICBEb2N1bWVudFV0aWxzLmV4aXN0cyhhc0RvY3VtZW50RmlsZSgpISEsIGZpbGVOYW1lLCAqc3ViRGlycykKICAgIH0gZWxzZSB7CiAgICAgICAgdmFsIHBhdGggPSBGaWxlVXRpbHMuZ2V0UGF0aCh1cmkucGF0aCEhLCAqc3ViRGlycykgKyBGaWxlLnNlcGFyYXRvciArIGZpbGVOYW1lCiAgICAgICAgRmlsZVV0aWxzLmV4aXN0KHBhdGgpCiAgICB9Cn0KCmZ1biBGaWxlRG9jLmV4aXN0cygpOiBCb29sZWFuIHsKICAgIHJldHVybiBpZiAodXJpLmlzQ29udGVudFNjaGVtZSgpKSB7CiAgICAgICAgYXNEb2N1bWVudEZpbGUoKSEhLmV4aXN0cygpCiAgICB9IGVsc2UgewogICAgICAgIEZpbGVVdGlscy5leGlzdCh1cmkucGF0aCEhKQogICAgfQp9CgpmdW4gRmlsZURvYy53cml0ZVRleHQodGV4dDogU3RyaW5nKSB7CiAgICBpZiAodXJpLmlzQ29udGVudFNjaGVtZSgpKSB7CiAgICAgICAgdXJpLndyaXRlVGV4dChhcHBDdHgsIHRleHQpCiAgICB9IGVsc2UgewogICAgICAgIEZpbGUodXJpLnBhdGghISkud3JpdGVUZXh0KHRleHQpCiAgICB9Cn0KCmZ1biBGaWxlRG9jLndyaXRlRmlsZShmaWxlOiBGaWxlKSB7CiAgICBvcGVuT3V0cHV0U3RyZWFtKCkuZ2V0T3JUaHJvdygpLnVzZSB7IG91dCAtPgogICAgICAgIGZpbGUuaW5wdXRTdHJlYW0oKS51c2UgewogICAgICAgICAgICBpdC5jb3B5VG8ob3V0KQogICAgICAgIH0KICAgIH0KfQoKZnVuIEZpbGVEb2MuZGVsZXRlKCkgewogICAgYXNGaWxlKCk/LmxldCB7CiAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZShpdCwgdHJ1ZSkKICAgIH0KICAgIGFzRG9jdW1lbnRGaWxlKCk/LmRlbGV0ZSgpCn0KCmZ1biBGaWxlRG9jLmNoZWNrV3JpdGUoKTogQm9vbGVhbiB7CiAgICBpZiAoIWlzRGlyKSB7CiAgICAgICAgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLlj6rog73mo4Dmn6Xnm67lvZUiKQogICAgfQogICAgYXNGaWxlKCk/LmxldCB7CiAgICAgICAgcmV0dXJuIGl0LmNoZWNrV3JpdGUoKQogICAgfQogICAgcmV0dXJuIGFzRG9jdW1lbnRGaWxlKCkhIS5jaGVja1dyaXRlKCkKfQoKLyoqCiAqIERvY3VtZW50RmlsZSDnmoQgbGlzdEZpbGVzKCkg6Z2e5bi455qE5oWiLOWwvemHj+S4jeimgeS9v+eUqAogKi8KZnVuIERvY3VtZW50RmlsZS5saXN0RmlsZURvY3MoZmlsdGVyOiBGaWxlRG9jRmlsdGVyPyA9IG51bGwpOiBBcnJheUxpc3Q8RmlsZURvYz4/IHsKICAgIHJldHVybiBGaWxlRG9jLmZyb21Eb2N1bWVudEZpbGUodGhpcykubGlzdChmaWx0ZXIpCn0KCkBUaHJvd3MoRXhjZXB0aW9uOjpjbGFzcykKZnVuIERvY3VtZW50RmlsZS5vcGVuSW5wdXRTdHJlYW0oKTogSW5wdXRTdHJlYW0/IHsKICAgIHJldHVybiBhcHBDdHguY29udGVudFJlc29sdmVyLm9wZW5JbnB1dFN0cmVhbSh1cmkpCn0KCkBUaHJvd3MoRXhjZXB0aW9uOjpjbGFzcykKZnVuIERvY3VtZW50RmlsZS5vcGVuT3V0cHV0U3RyZWFtKCk6IE91dHB1dFN0cmVhbT8gewogICAgcmV0dXJuIGFwcEN0eC5jb250ZW50UmVzb2x2ZXIub3Blbk91dHB1dFN0cmVhbSh1cmkpCn0KCkBUaHJvd3MoRXhjZXB0aW9uOjpjbGFzcykKZnVuIERvY3VtZW50RmlsZS53cml0ZVRleHQoY29udGV4dDogQ29udGV4dCwgZGF0YTogU3RyaW5nLCBjaGFyc2V0OiBDaGFyc2V0ID0gQ2hhcnNldHMuVVRGXzgpIHsKICAgIHVyaS53cml0ZVRleHQoY29udGV4dCwgZGF0YSwgY2hhcnNldCkKfQoKQFRocm93cyhFeGNlcHRpb246OmNsYXNzKQpmdW4gRG9jdW1lbnRGaWxlLndyaXRlQnl0ZXMoY29udGV4dDogQ29udGV4dCwgZGF0YTogQnl0ZUFycmF5KSB7CiAgICB1cmkud3JpdGVCeXRlcyhjb250ZXh0LCBkYXRhKQp9CgpAVGhyb3dzKEV4Y2VwdGlvbjo6Y2xhc3MpCmZ1biBEb2N1bWVudEZpbGUucmVhZFRleHQoY29udGV4dDogQ29udGV4dCk6IFN0cmluZyB7CiAgICByZXR1cm4gU3RyaW5nKHJlYWRCeXRlcyhjb250ZXh0KSkKfQoKQFRocm93cyhFeGNlcHRpb246OmNsYXNzKQpmdW4gRG9jdW1lbnRGaWxlLnJlYWRCeXRlcyhjb250ZXh0OiBDb250ZXh0LCBtYXhCeXRlczogTG9uZyA9IExvbmcuTUFYX1ZBTFVFKTogQnl0ZUFycmF5IHsKICAgIHJldHVybiBjb250ZXh0LmNvbnRlbnRSZXNvbHZlci5vcGVuSW5wdXRTdHJlYW0odXJpKT8ubGV0IHsKICAgICAgICBpdC51c2UgeyBpbnB1dCAtPgogICAgICAgICAgICByZXR1cm4gaW5wdXQucmVhZEJ5dGVzTGltaXRlZChtYXhCeXRlcykKICAgICAgICB9CiAgICB9ID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi5omT5byA5paH5Lu25aSx6LSlXG4ke3VyaX0iKQp9CgpmdW4gRG9jdW1lbnRGaWxlLmNoZWNrV3JpdGUoKTogQm9vbGVhbiB7CiAgICB2YXIgZmlsZTogRG9jdW1lbnRGaWxlPyA9IG51bGwKICAgIHJldHVybiB0cnkgewogICAgICAgIHZhbCBmaWxlbmFtZSA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLnRvU3RyaW5nKCkKICAgICAgICBmaWxlID0gY3JlYXRlRmlsZShGaWxlVXRpbHMuZ2V0TWltZVR5cGUoZmlsZW5hbWUpLCBmaWxlbmFtZSkKICAgICAgICBmaWxlPy5vcGVuT3V0cHV0U3RyZWFtKCk/LmxldCB7IG91dCAtPgogICAgICAgICAgICBvdXQuYnVmZmVyZWRXcml0ZXIoKS51c2UgeyBpdC53cml0ZShmaWxlbmFtZSkgfQogICAgICAgICAgICBmaWxlLm9wZW5JbnB1dFN0cmVhbSgpPy5sZXQgeyBpbnB1dCAtPgogICAgICAgICAgICAgICAgaW5wdXQuYnVmZmVyZWRSZWFkZXIoKS51c2UgewogICAgICAgICAgICAgICAgICAgIHJldHVybiBpdC5yZWFkVGV4dCgpID09IGZpbGVuYW1lCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgZmFsc2UKICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgIGZhbHNlCiAgICB9IGZpbmFsbHkgewogICAgICAgIGZpbGU/LmRlbGV0ZSgpCiAgICB9Cn0K
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import android.app.DownloadManager
+import android.content.Context
+import android.database.Cursor
+import android.net.Uri
+import android.os.ParcelFileDescriptor
+import android.provider.DocumentsContract
+import androidx.core.net.toUri
+import androidx.documentfile.provider.DocumentFile
+import io.legado.app.exception.NoStackTraceException
+import splitties.init.appCtx
+import splitties.systemservices.downloadManager
+import java.io.File
+import java.io.InputStream
+import java.io.OutputStream
+import java.nio.charset.Charset
+import java.util.concurrent.atomic.AtomicInteger
+
+
+data class FileDoc(
+    val name: String,
+    val isDir: Boolean,
+    val size: Long,
+    val lastModified: Long,
+    val uri: Uri
+) {
+
+    override fun toString(): String {
+        return if (uri.isContentScheme()) uri.toString() else uri.path!!
+    }
+
+    val isContentScheme get() = uri.isContentScheme()
+
+    fun readBytes(): ByteArray {
+        return uri.readBytes(appCtx)
+    }
+
+    fun readText(): String {
+        return uri.readText(appCtx)
+    }
+
+    fun asDocumentFile(): DocumentFile? {
+        if (isContentScheme) {
+            return if (isDir) {
+                treeDocumentFileConstructor.newInstance(null, appCtx, uri) as DocumentFile
+            } else {
+                DocumentFile.fromSingleUri(appCtx, uri)
+            }
+        }
+        return null
+    }
+
+    fun asFile(): File? {
+        if (isContentScheme) {
+            return null
+        }
+        return File(uri.path!!)
+    }
+
+    companion object {
+
+        private val treeDocumentFileConstructor by lazy {
+            Class.forName("androidx.documentfile.provider.TreeDocumentFile")
+                .getDeclaredConstructor(
+                    DocumentFile::class.java,
+                    Context::class.java,
+                    Uri::class.java
+                ).apply {
+                    isAccessible = true
+                }
+        }
+
+        fun fromDir(path: String): FileDoc {
+            return fromUri(path.toUri(), true)
+        }
+
+        fun fromFile(path: String): FileDoc {
+            return fromUri(path.toUri(), false)
+        }
+
+        fun fromDir(uri: Uri): FileDoc {
+            return fromUri(uri, true)
+        }
+
+        fun fromUri(uri: Uri, isDir: Boolean): FileDoc {
+            if (uri.isContentScheme()) {
+                val doc = if (isDir) {
+                    DocumentFile.fromTreeUri(appCtx, uri)!!
+                } else if (uri.host == "downloads") {
+                    val query = DownloadManager.Query()
+                    query.setFilterById(uri.lastPathSegment!!.toLong())
+                    downloadManager.query(query).use {
+                        if (it.moveToFirst()) {
+                            val lUriColum = it.getColumnIndex(DownloadManager.COLUMN_LOCAL_URI)
+                            val lUri = it.getString(lUriColum)
+                            DocumentFile.fromSingleUri(appCtx, Uri.parse(lUri))!!
+                        } else {
+                            DocumentFile.fromSingleUri(appCtx, uri)!!
+                        }
+                    }
+                } else {
+                    DocumentFile.fromSingleUri(appCtx, uri)!!
+                }
+                return FileDoc(doc.name ?: "", isDir, doc.length(), doc.lastModified(), doc.uri)
+            }
+            val file = File(uri.path!!)
+            return FileDoc(file.name, isDir, file.length(), file.lastModified(), uri)
+        }
+
+        fun fromDocumentFile(doc: DocumentFile): FileDoc {
+            return FileDoc(
+                name = doc.name ?: "",
+                isDir = doc.isDirectory,
+                size = doc.length(),
+                lastModified = doc.lastModified(),
+                uri = doc.uri
+            )
+        }
+
+        fun fromFile(file: File): FileDoc {
+            return FileDoc(
+                name = file.name,
+                isDir = file.isDirectory,
+                size = file.length(),
+                lastModified = file.lastModified(),
+                uri = Uri.fromFile(file)
+            )
+        }
+
+    }
+}
+
+/**
+ * 过滤器
+ */
+typealias FileDocFilter = (file: FileDoc) -> Boolean
+
+private val projection by lazy {
+    arrayOf(
+        DocumentsContract.Document.COLUMN_DOCUMENT_ID,
+        DocumentsContract.Document.COLUMN_DISPLAY_NAME,
+        DocumentsContract.Document.COLUMN_LAST_MODIFIED,
+        DocumentsContract.Document.COLUMN_SIZE,
+        DocumentsContract.Document.COLUMN_MIME_TYPE
+    )
+}
+
+/**
+ * 返回子文件列表,如果不是文件夹则返回null
+ */
+fun FileDoc.list(filter: FileDocFilter? = null): ArrayList<FileDoc>? {
+    if (isDir) {
+        if (uri.isContentScheme()) {
+            /**
+             * DocumentFile 的 listFiles() 非常的慢,所以这里直接从数据库查询
+             */
+            val childrenUri = DocumentsContract
+                .buildChildDocumentsUriUsingTree(uri, DocumentsContract.getDocumentId(uri))
+            val docList = arrayListOf<FileDoc>()
+            var cursor: Cursor? = null
+            try {
+                cursor = appCtx.contentResolver.query(
+                    childrenUri,
+                    projection,
+                    null,
+                    null,
+                    DocumentsContract.Document.COLUMN_DISPLAY_NAME
+                )
+                cursor?.let {
+                    val ici = cursor.getColumnIndex(DocumentsContract.Document.COLUMN_DOCUMENT_ID)
+                    val nci = cursor.getColumnIndex(DocumentsContract.Document.COLUMN_DISPLAY_NAME)
+                    val sci = cursor.getColumnIndex(DocumentsContract.Document.COLUMN_SIZE)
+                    val mci = cursor.getColumnIndex(DocumentsContract.Document.COLUMN_MIME_TYPE)
+                    val dci = cursor.getColumnIndex(DocumentsContract.Document.COLUMN_LAST_MODIFIED)
+                    if (cursor.moveToFirst()) {
+                        do {
+                            val item = FileDoc(
+                                name = cursor.getString(nci),
+                                isDir = cursor.getString(mci) ==
+                                        DocumentsContract.Document.MIME_TYPE_DIR,
+                                size = cursor.getLong(sci),
+                                lastModified = cursor.getLong(dci),
+                                uri = DocumentsContract.buildDocumentUriUsingTree(
+                                    uri,
+                                    cursor.getString(ici)
+                                )
+                            )
+                            if (filter == null || filter.invoke(item)) {
+                                docList.add(item)
+                            }
+                        } while (cursor.moveToNext())
+                    }
+                }
+            } finally {
+                cursor?.close()
+            }
+            return docList
+        } else {
+            return File(uri.path!!).listFileDocs(filter)
+        }
+    }
+    return null
+}
+
+/**
+ * 查找文档, 如果存在则返回文档,如果不存在返回空
+ * @param name 文件名
+ * @param depth 查找文件夹深度
+ */
+fun FileDoc.find(name: String, depth: Int = 0): FileDoc? {
+    val list = list()
+    list?.forEach {
+        if (it.name == name) {
+            return it
+        }
+    }
+    if (depth > 0) {
+        list?.forEach {
+            if (it.isDir) {
+                val fileDoc = it.find(name, depth - 1)
+                if (fileDoc != null) {
+                    return fileDoc
+                }
+            }
+        }
+    }
+    return null
+}
+
+/**
+ * 查找文档, 如果存在则返回文档,如果不存在返回空
+ * @param name 文件名
+ * @param depth 查找文件夹深度
+ * @param maxFinds 最大查找文件夹数量
+ */
+fun FileDoc.find(name: String, depth: Int = 0, maxFinds: Int = Int.MAX_VALUE): FileDoc? {
+    return find(name, depth, AtomicInteger(maxFinds))
+}
+
+private fun FileDoc.find(name: String, depth: Int, maxFinds: AtomicInteger): FileDoc? {
+    if (maxFinds.getAndDecrement() <= 0) {
+        return null
+    }
+    val list = list()
+    list?.forEach {
+        if (it.name == name) {
+            return it
+        }
+    }
+    if (depth > 0) {
+        list?.forEach {
+            if (it.isDir) {
+                val fileDoc = it.find(name, depth - 1, maxFinds)
+                if (fileDoc != null) {
+                    return fileDoc
+                }
+            }
+        }
+    }
+    return null
+}
+
+fun FileDoc.createFileIfNotExist(
+    fileName: String,
+    vararg subDirs: String
+): FileDoc {
+    return if (uri.isContentScheme()) {
+        val documentFile = asDocumentFile()!!
+        val tmp = DocumentUtils.createFileIfNotExist(documentFile, fileName, *subDirs)!!
+        FileDoc.fromDocumentFile(tmp)
+    } else {
+        val path = FileUtils.getPath(uri.path!!, *subDirs) + File.separator + fileName
+        val tmp = FileUtils.createFileIfNotExist(path)
+        FileDoc.fromFile(tmp)
+    }
+}
+
+fun FileDoc.createFolderIfNotExist(
+    vararg subDirs: String
+): FileDoc {
+    return if (uri.isContentScheme()) {
+        val documentFile = asDocumentFile()!!
+        val tmp = DocumentUtils.createFolderIfNotExist(documentFile, *subDirs)!!
+        FileDoc.fromDocumentFile(tmp)
+    } else {
+        val path = FileUtils.getPath(uri.path!!, *subDirs)
+        val tmp = FileUtils.createFolderIfNotExist(path)
+        FileDoc.fromFile(tmp)
+    }
+}
+
+fun FileDoc.openInputStream(): Result<InputStream> {
+    return uri.inputStream(appCtx)
+}
+
+fun FileDoc.openOutputStream(): Result<OutputStream> {
+    return uri.outputStream(appCtx)
+}
+
+fun FileDoc.openReadPfd(): Result<ParcelFileDescriptor> {
+    return uri.toReadPfd(appCtx)
+}
+
+fun FileDoc.openWritePfd(): Result<ParcelFileDescriptor> {
+    return uri.toWritePfd(appCtx)
+}
+
+fun FileDoc.exists(
+    fileName: String,
+    vararg subDirs: String
+): Boolean {
+    return if (uri.isContentScheme()) {
+        DocumentUtils.exists(asDocumentFile()!!, fileName, *subDirs)
+    } else {
+        val path = FileUtils.getPath(uri.path!!, *subDirs) + File.separator + fileName
+        FileUtils.exist(path)
+    }
+}
+
+fun FileDoc.exists(): Boolean {
+    return if (uri.isContentScheme()) {
+        asDocumentFile()!!.exists()
+    } else {
+        FileUtils.exist(uri.path!!)
+    }
+}
+
+fun FileDoc.writeText(text: String) {
+    if (uri.isContentScheme()) {
+        uri.writeText(appCtx, text)
+    } else {
+        File(uri.path!!).writeText(text)
+    }
+}
+
+fun FileDoc.writeFile(file: File) {
+    openOutputStream().getOrThrow().use { out ->
+        file.inputStream().use {
+            it.copyTo(out)
+        }
+    }
+}
+
+fun FileDoc.delete() {
+    asFile()?.let {
+        FileUtils.delete(it, true)
+    }
+    asDocumentFile()?.delete()
+}
+
+fun FileDoc.checkWrite(): Boolean {
+    if (!isDir) {
+        throw NoStackTraceException("只能检查目录")
+    }
+    asFile()?.let {
+        return it.checkWrite()
+    }
+    return asDocumentFile()!!.checkWrite()
+}
+
+/**
+ * DocumentFile 的 listFiles() 非常的慢,尽量不要使用
+ */
+fun DocumentFile.listFileDocs(filter: FileDocFilter? = null): ArrayList<FileDoc>? {
+    return FileDoc.fromDocumentFile(this).list(filter)
+}
+
+@Throws(Exception::class)
+fun DocumentFile.openInputStream(): InputStream? {
+    return appCtx.contentResolver.openInputStream(uri)
+}
+
+@Throws(Exception::class)
+fun DocumentFile.openOutputStream(): OutputStream? {
+    return appCtx.contentResolver.openOutputStream(uri)
+}
+
+@Throws(Exception::class)
+fun DocumentFile.writeText(context: Context, data: String, charset: Charset = Charsets.UTF_8) {
+    uri.writeText(context, data, charset)
+}
+
+@Throws(Exception::class)
+fun DocumentFile.writeBytes(context: Context, data: ByteArray) {
+    uri.writeBytes(context, data)
+}
+
+@Throws(Exception::class)
+fun DocumentFile.readText(context: Context): String {
+    return String(readBytes(context))
+}
+
+@Throws(Exception::class)
+fun DocumentFile.readBytes(context: Context, maxBytes: Long = Long.MAX_VALUE): ByteArray {
+    return context.contentResolver.openInputStream(uri)?.let {
+        it.use { input ->
+            return input.readBytesLimited(maxBytes)
+        }
+    } ?: throw NoStackTraceException("打开文件失败\n${uri}")
+}
+
+fun DocumentFile.checkWrite(): Boolean {
+    var file: DocumentFile? = null
+    return try {
+        val filename = System.currentTimeMillis().toString()
+        file = createFile(FileUtils.getMimeType(filename), filename)
+        file?.openOutputStream()?.let { out ->
+            out.bufferedWriter().use { it.write(filename) }
+            file.openInputStream()?.let { input ->
+                input.bufferedReader().use {
+                    return it.readText() == filename
+                }
+            }
+        }
+        false
+    } catch (e: Exception) {
+        false
+    } finally {
+        file?.delete()
+    }
+}

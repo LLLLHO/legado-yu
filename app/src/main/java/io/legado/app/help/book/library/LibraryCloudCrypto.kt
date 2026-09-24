@@ -1,1 +1,114 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5saWJyYXJ5CgppbXBvcnQgYW5kcm9pZC51dGlsLkJhc2U2NAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uT2JqZWN0CmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheUlucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheU91dHB1dFN0cmVhbQppbXBvcnQgamF2YS5zZWN1cml0eS5TZWN1cmVSYW5kb20KaW1wb3J0IGphdmEudXRpbC56aXAuR1pJUElucHV0U3RyZWFtCmltcG9ydCBqYXZhLnV0aWwuemlwLkdaSVBPdXRwdXRTdHJlYW0KaW1wb3J0IGphdmF4LmNyeXB0by5DaXBoZXIKaW1wb3J0IGphdmF4LmNyeXB0by5TZWNyZXRLZXlGYWN0b3J5CmltcG9ydCBqYXZheC5jcnlwdG8uc3BlYy5HQ01QYXJhbWV0ZXJTcGVjCmltcG9ydCBqYXZheC5jcnlwdG8uc3BlYy5QQkVLZXlTcGVjCmltcG9ydCBqYXZheC5jcnlwdG8uc3BlYy5TZWNyZXRLZXlTcGVjCgpvYmplY3QgTGlicmFyeUNsb3VkQ3J5cHRvIHsKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBWRVJTSU9OID0gMQogICAgcHJpdmF0ZSBjb25zdCB2YWwgUFJFRklYID0gIkxFR0FET19MSUJSQVJZX0FFU19HQ006IgogICAgcHJpdmF0ZSBjb25zdCB2YWwgSVRFUkFUSU9OUyA9IDEyMF8wMDAKICAgIHByaXZhdGUgY29uc3QgdmFsIEtFWV9CSVRTID0gMjU2CiAgICBwcml2YXRlIGNvbnN0IHZhbCBUQUdfQklUUyA9IDEyOAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0RFQ09NUFJFU1NFRF9CWVRFUyA9IDY0ICogMTAyNCAqIDEwMjQKICAgIHByaXZhdGUgdmFsIHJhbmRvbSA9IFNlY3VyZVJhbmRvbSgpCgogICAgZGF0YSBjbGFzcyBFbmNyeXB0ZWRQYXlsb2FkKAogICAgICAgIHZhbCB2ZXJzaW9uOiBJbnQgPSBWRVJTSU9OLAogICAgICAgIHZhbCBzYWx0OiBTdHJpbmcgPSAiIiwKICAgICAgICB2YWwgbm9uY2U6IFN0cmluZyA9ICIiLAogICAgICAgIHZhbCBjaXBoZXJUZXh0OiBTdHJpbmcgPSAiIgogICAgKQoKICAgIGZ1biBlbmNvZGVKc29uKHZhbHVlOiBBbnksIHBhc3N3b3JkOiBTdHJpbmc/LCBnemlwOiBCb29sZWFuID0gZmFsc2UpOiBCeXRlQXJyYXkgewogICAgICAgIHZhbCBqc29uQnl0ZXMgPSBHU09OLnRvSnNvbih2YWx1ZSkudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpCiAgICAgICAgdmFsIHBheWxvYWQgPSBpZiAoZ3ppcCkgZ3ppcChqc29uQnl0ZXMpIGVsc2UganNvbkJ5dGVzCiAgICAgICAgaWYgKHBhc3N3b3JkLmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuIHBheWxvYWQKICAgICAgICByZXR1cm4gKFBSRUZJWCArIEdTT04udG9Kc29uKGVuY3J5cHQocGF5bG9hZCwgcGFzc3dvcmQpKSkudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpCiAgICB9CgogICAgZnVuIGRlY29kZVN0cmluZyhieXRlczogQnl0ZUFycmF5LCBwYXNzd29yZDogU3RyaW5nPyk6IFN0cmluZyB7CiAgICAgICAgdmFsIHBheWxvYWQgPSBkZWNvZGVCeXRlcyhieXRlcywgcGFzc3dvcmQpCiAgICAgICAgcmV0dXJuIFN0cmluZyhwYXlsb2FkLCBDaGFyc2V0cy5VVEZfOCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWNvZGVCeXRlcyhieXRlczogQnl0ZUFycmF5LCBwYXNzd29yZDogU3RyaW5nPyk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIHJhdyA9IFN0cmluZyhieXRlcywgQ2hhcnNldHMuVVRGXzgpCiAgICAgICAgdmFsIHBheWxvYWQgPSBpZiAoIXJhdy5zdGFydHNXaXRoKFBSRUZJWCkpIHsKICAgICAgICAgICAgYnl0ZXMKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZXF1aXJlKCFwYXNzd29yZC5pc051bGxPckJsYW5rKCkpIHsgIuS6keerr+WGheWuueW3suWKoOWvhu+8jOivt+WFiOiuvue9ruWvhueggSIgfQogICAgICAgICAgICB2YWwgZW5jcnlwdGVkID0gR1NPTi5mcm9tSnNvbk9iamVjdDxFbmNyeXB0ZWRQYXlsb2FkPihyYXcucmVtb3ZlUHJlZml4KFBSRUZJWCkpCiAgICAgICAgICAgICAgICAuZ2V0T3JUaHJvdygpCiAgICAgICAgICAgIGRlY3J5cHQoZW5jcnlwdGVkLCBwYXNzd29yZCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGlmIChpc0d6aXAocGF5bG9hZCkpIGd1bnppcChwYXlsb2FkKSBlbHNlIHBheWxvYWQKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpc0d6aXAoYnl0ZXM6IEJ5dGVBcnJheSk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBieXRlcy5zaXplID49IDIgJiYgYnl0ZXNbMF0gPT0gMHgxZi50b0J5dGUoKSAmJiBieXRlc1sxXSA9PSAweDhiLnRvQnl0ZSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ3ppcChieXRlczogQnl0ZUFycmF5KTogQnl0ZUFycmF5IHsKICAgICAgICB2YWwgb3V0cHV0ID0gQnl0ZUFycmF5T3V0cHV0U3RyZWFtKCkKICAgICAgICBHWklQT3V0cHV0U3RyZWFtKG91dHB1dCkudXNlIHsgaXQud3JpdGUoYnl0ZXMpIH0KICAgICAgICByZXR1cm4gb3V0cHV0LnRvQnl0ZUFycmF5KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBndW56aXAoYnl0ZXM6IEJ5dGVBcnJheSk6IEJ5dGVBcnJheSB7CiAgICAgICAgcmV0dXJuIEdaSVBJbnB1dFN0cmVhbShCeXRlQXJyYXlJbnB1dFN0cmVhbShieXRlcykpLnVzZSB7IGlucHV0IC0+CiAgICAgICAgICAgIHZhbCBvdXRwdXQgPSBCeXRlQXJyYXlPdXRwdXRTdHJlYW0obWluT2YoYnl0ZXMuc2l6ZSAqIDIsIDEwMjQgKiAxMDI0KSkKICAgICAgICAgICAgdmFsIGJ1ZmZlciA9IEJ5dGVBcnJheShERUZBVUxUX0JVRkZFUl9TSVpFKQogICAgICAgICAgICB2YXIgdG90YWwgPSAwCiAgICAgICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgICAgICB2YWwgcmVhZCA9IGlucHV0LnJlYWQoYnVmZmVyKQogICAgICAgICAgICAgICAgaWYgKHJlYWQgPCAwKSBicmVhawogICAgICAgICAgICAgICAgdG90YWwgKz0gcmVhZAogICAgICAgICAgICAgICAgcmVxdWlyZSh0b3RhbCA8PSBNQVhfREVDT01QUkVTU0VEX0JZVEVTKSB7ICLkupHnq6/kuablupPmlbDmja7op6PljovlkI7ov4flpKciIH0KICAgICAgICAgICAgICAgIG91dHB1dC53cml0ZShidWZmZXIsIDAsIHJlYWQpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgb3V0cHV0LnRvQnl0ZUFycmF5KCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZW5jcnlwdChieXRlczogQnl0ZUFycmF5LCBwYXNzd29yZDogU3RyaW5nKTogRW5jcnlwdGVkUGF5bG9hZCB7CiAgICAgICAgdmFsIHNhbHQgPSBCeXRlQXJyYXkoMTYpLmFsc28ocmFuZG9tOjpuZXh0Qnl0ZXMpCiAgICAgICAgdmFsIG5vbmNlID0gQnl0ZUFycmF5KDEyKS5hbHNvKHJhbmRvbTo6bmV4dEJ5dGVzKQogICAgICAgIHZhbCBjaXBoZXIgPSBDaXBoZXIuZ2V0SW5zdGFuY2UoIkFFUy9HQ00vTm9QYWRkaW5nIikKICAgICAgICBjaXBoZXIuaW5pdChDaXBoZXIuRU5DUllQVF9NT0RFLCBrZXkocGFzc3dvcmQsIHNhbHQpLCBHQ01QYXJhbWV0ZXJTcGVjKFRBR19CSVRTLCBub25jZSkpCiAgICAgICAgcmV0dXJuIEVuY3J5cHRlZFBheWxvYWQoCiAgICAgICAgICAgIHNhbHQgPSBzYWx0LmI2NCgpLAogICAgICAgICAgICBub25jZSA9IG5vbmNlLmI2NCgpLAogICAgICAgICAgICBjaXBoZXJUZXh0ID0gY2lwaGVyLmRvRmluYWwoYnl0ZXMpLmI2NCgpCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlY3J5cHQocGF5bG9hZDogRW5jcnlwdGVkUGF5bG9hZCwgcGFzc3dvcmQ6IFN0cmluZyk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIHNhbHQgPSBwYXlsb2FkLnNhbHQuZnJvbUI2NCgpCiAgICAgICAgdmFsIG5vbmNlID0gcGF5bG9hZC5ub25jZS5mcm9tQjY0KCkKICAgICAgICB2YWwgY2lwaGVyID0gQ2lwaGVyLmdldEluc3RhbmNlKCJBRVMvR0NNL05vUGFkZGluZyIpCiAgICAgICAgY2lwaGVyLmluaXQoQ2lwaGVyLkRFQ1JZUFRfTU9ERSwga2V5KHBhc3N3b3JkLCBzYWx0KSwgR0NNUGFyYW1ldGVyU3BlYyhUQUdfQklUUywgbm9uY2UpKQogICAgICAgIHJldHVybiBjaXBoZXIuZG9GaW5hbChwYXlsb2FkLmNpcGhlclRleHQuZnJvbUI2NCgpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGtleShwYXNzd29yZDogU3RyaW5nLCBzYWx0OiBCeXRlQXJyYXkpOiBTZWNyZXRLZXlTcGVjIHsKICAgICAgICB2YWwgc3BlYyA9IFBCRUtleVNwZWMocGFzc3dvcmQudG9DaGFyQXJyYXkoKSwgc2FsdCwgSVRFUkFUSU9OUywgS0VZX0JJVFMpCiAgICAgICAgdmFsIGJ5dGVzID0gU2VjcmV0S2V5RmFjdG9yeS5nZXRJbnN0YW5jZSgiUEJLREYyV2l0aEhtYWNTSEEyNTYiKS5nZW5lcmF0ZVNlY3JldChzcGVjKS5lbmNvZGVkCiAgICAgICAgcmV0dXJuIFNlY3JldEtleVNwZWMoYnl0ZXMsICJBRVMiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIEJ5dGVBcnJheS5iNjQoKTogU3RyaW5nID0gQmFzZTY0LmVuY29kZVRvU3RyaW5nKHRoaXMsIEJhc2U2NC5OT19XUkFQKQoKICAgIHByaXZhdGUgZnVuIFN0cmluZy5mcm9tQjY0KCk6IEJ5dGVBcnJheSA9IEJhc2U2NC5kZWNvZGUodGhpcywgQmFzZTY0Lk5PX1dSQVApCn0K
+package io.legado.app.help.book.library
+
+import android.util.Base64
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import java.io.ByteArrayInputStream
+import java.io.ByteArrayOutputStream
+import java.security.SecureRandom
+import java.util.zip.GZIPInputStream
+import java.util.zip.GZIPOutputStream
+import javax.crypto.Cipher
+import javax.crypto.SecretKeyFactory
+import javax.crypto.spec.GCMParameterSpec
+import javax.crypto.spec.PBEKeySpec
+import javax.crypto.spec.SecretKeySpec
+
+object LibraryCloudCrypto {
+
+    private const val VERSION = 1
+    private const val PREFIX = "LEGADO_LIBRARY_AES_GCM:"
+    private const val ITERATIONS = 120_000
+    private const val KEY_BITS = 256
+    private const val TAG_BITS = 128
+    private const val MAX_DECOMPRESSED_BYTES = 64 * 1024 * 1024
+    private val random = SecureRandom()
+
+    data class EncryptedPayload(
+        val version: Int = VERSION,
+        val salt: String = "",
+        val nonce: String = "",
+        val cipherText: String = ""
+    )
+
+    fun encodeJson(value: Any, password: String?, gzip: Boolean = false): ByteArray {
+        val jsonBytes = GSON.toJson(value).toByteArray(Charsets.UTF_8)
+        val payload = if (gzip) gzip(jsonBytes) else jsonBytes
+        if (password.isNullOrBlank()) return payload
+        return (PREFIX + GSON.toJson(encrypt(payload, password))).toByteArray(Charsets.UTF_8)
+    }
+
+    fun decodeString(bytes: ByteArray, password: String?): String {
+        val payload = decodeBytes(bytes, password)
+        return String(payload, Charsets.UTF_8)
+    }
+
+    private fun decodeBytes(bytes: ByteArray, password: String?): ByteArray {
+        val raw = String(bytes, Charsets.UTF_8)
+        val payload = if (!raw.startsWith(PREFIX)) {
+            bytes
+        } else {
+            require(!password.isNullOrBlank()) { "云端内容已加密，请先设置密码" }
+            val encrypted = GSON.fromJsonObject<EncryptedPayload>(raw.removePrefix(PREFIX))
+                .getOrThrow()
+            decrypt(encrypted, password)
+        }
+        return if (isGzip(payload)) gunzip(payload) else payload
+    }
+
+    private fun isGzip(bytes: ByteArray): Boolean {
+        return bytes.size >= 2 && bytes[0] == 0x1f.toByte() && bytes[1] == 0x8b.toByte()
+    }
+
+    private fun gzip(bytes: ByteArray): ByteArray {
+        val output = ByteArrayOutputStream()
+        GZIPOutputStream(output).use { it.write(bytes) }
+        return output.toByteArray()
+    }
+
+    private fun gunzip(bytes: ByteArray): ByteArray {
+        return GZIPInputStream(ByteArrayInputStream(bytes)).use { input ->
+            val output = ByteArrayOutputStream(minOf(bytes.size * 2, 1024 * 1024))
+            val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
+            var total = 0
+            while (true) {
+                val read = input.read(buffer)
+                if (read < 0) break
+                total += read
+                require(total <= MAX_DECOMPRESSED_BYTES) { "云端书库数据解压后过大" }
+                output.write(buffer, 0, read)
+            }
+            output.toByteArray()
+        }
+    }
+
+    private fun encrypt(bytes: ByteArray, password: String): EncryptedPayload {
+        val salt = ByteArray(16).also(random::nextBytes)
+        val nonce = ByteArray(12).also(random::nextBytes)
+        val cipher = Cipher.getInstance("AES/GCM/NoPadding")
+        cipher.init(Cipher.ENCRYPT_MODE, key(password, salt), GCMParameterSpec(TAG_BITS, nonce))
+        return EncryptedPayload(
+            salt = salt.b64(),
+            nonce = nonce.b64(),
+            cipherText = cipher.doFinal(bytes).b64()
+        )
+    }
+
+    private fun decrypt(payload: EncryptedPayload, password: String): ByteArray {
+        val salt = payload.salt.fromB64()
+        val nonce = payload.nonce.fromB64()
+        val cipher = Cipher.getInstance("AES/GCM/NoPadding")
+        cipher.init(Cipher.DECRYPT_MODE, key(password, salt), GCMParameterSpec(TAG_BITS, nonce))
+        return cipher.doFinal(payload.cipherText.fromB64())
+    }
+
+    private fun key(password: String, salt: ByteArray): SecretKeySpec {
+        val spec = PBEKeySpec(password.toCharArray(), salt, ITERATIONS, KEY_BITS)
+        val bytes = SecretKeyFactory.getInstance("PBKDF2WithHmacSHA256").generateSecret(spec).encoded
+        return SecretKeySpec(bytes, "AES")
+    }
+
+    private fun ByteArray.b64(): String = Base64.encodeToString(this, Base64.NO_WRAP)
+
+    private fun String.fromB64(): ByteArray = Base64.decode(this, Base64.NO_WRAP)
+}

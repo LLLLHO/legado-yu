@@ -1,1 +1,99 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWQuY29udGVudC5yZXMuQ29uZmlndXJhdGlvbgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLnZpZXcuTW90aW9uRXZlbnQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuZ3JhcGhpY3MuSW5zZXRzCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuRXB1YkxvYWRpbmdUZW1wbGF0ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUubGF5b3V0LkVwdWJSZWFkZXJDaHJvbWVEYXRhCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LioKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBvcmcuanVuaXQucnVubmVyLlJ1bldpdGgKaW1wb3J0IG9yZy5yb2JvbGVjdHJpYy5Sb2JvbGVjdHJpY1Rlc3RSdW5uZXIKaW1wb3J0IG9yZy5yb2JvbGVjdHJpYy5SdW50aW1lRW52aXJvbm1lbnQKaW1wb3J0IG9yZy5yb2JvbGVjdHJpYy5hbm5vdGF0aW9uLkNvbmZpZwppbXBvcnQgb3JnLnJvYm9sZWN0cmljLmFubm90YXRpb24uR3JhcGhpY3NNb2RlCmltcG9ydCBqYXZhLmlvLkZpbGUKCkBSdW5XaXRoKFJvYm9sZWN0cmljVGVzdFJ1bm5lcjo6Y2xhc3MpCkBDb25maWcoc2RrID0gWzI4XSwgYXBwbGljYXRpb24gPSBBcHBsaWNhdGlvbjo6Y2xhc3MsIG1hbmlmZXN0ID0gQ29uZmlnLk5PTkUpCmNsYXNzIEVwdWJMb2FkaW5nT3ZlcmxheVRlc3QgewogICAgQFRlc3QKICAgIEBHcmFwaGljc01vZGUoR3JhcGhpY3NNb2RlLk1vZGUuTkFUSVZFKQogICAgZnVuIGBidWlsdCBpbiBhcnR3b3JrIHJlbmRlcnMgYWNyb3NzIHN5c3RlbSBiYXIgYXJlYXMgaW4gYm90aCBhcHBlYXJhbmNlc2AoKSB7CiAgICAgICAgdmFsIHJlc291cmNlcyA9IFJ1bnRpbWVFbnZpcm9ubWVudC5nZXRBcHBsaWNhdGlvbigpLnJlc291cmNlcwogICAgICAgIHZhbCBvdXRwdXQgPSBTeXN0ZW0uZ2V0UHJvcGVydHkoImVwdWIubG9hZGluZy5wcmV2aWV3LmRpciIpPy5sZXQgeyBGaWxlKGl0KS5hcHBseSB7IG1rZGlycygpIH0gfQogICAgICAgIGZvciAodGVtcGxhdGUgaW4gRXB1YkxvYWRpbmdUZW1wbGF0ZS5idWlsdGlucykgZm9yIChuaWdodCBpbiBsaXN0T2YoZmFsc2UsIHRydWUpKSB7CiAgICAgICAgICAgIHZhbCBiaXRtYXAgPSBCaXRtYXAuY3JlYXRlQml0bWFwKDcyMCwgMTQ4MCwgQml0bWFwLkNvbmZpZy5BUkdCXzg4ODgpCiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBFcHViTG9hZGluZ092ZXJsYXkocmVzb3VyY2VzKS5kcmF3KENhbnZhcyhiaXRtYXApLCA3MjAsIDE0ODAsIHRlbXBsYXRlLAogICAgICAgICAgICAgICAgICAgICLmlYXkuovvvIzku47ov5nph4zlvIDlp4siLCByZXNvdXJjZXMuZ2V0U3RyaW5nKFIuc3RyaW5nLmVwdWJfbG9hZGluZ19jb250ZW50KSwgZmFsc2UsIG5pZ2h0LAogICAgICAgICAgICAgICAgICAgIEluc2V0cy5vZigwLCA1NiwgMCwgNDgpLCBkZW5zaXR5ID0gMmYsIHNjYWxlZERlbnNpdHkgPSAyZikKICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscygyNTUsIENvbG9yLmFscGhhKGJpdG1hcC5nZXRQaXhlbCgwLCAwKSkpCiAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoMjU1LCBDb2xvci5hbHBoYShiaXRtYXAuZ2V0UGl4ZWwoNzE5LCAxNDc5KSkpCiAgICAgICAgICAgICAgICB2YWwgc3ZnID0gcmVzb3VyY2VzLm9wZW5SYXdSZXNvdXJjZSh0ZW1wbGF0ZS5zY2VuZS5hcnR3b3JrKS5idWZmZXJlZFJlYWRlcigpLnVzZSB7IGl0LnJlYWRUZXh0KCkgfQogICAgICAgICAgICAgICAgICAgIC5yZXBsYWNlKFJlZ2V4KCJcXHtcXHtbYS16XSt9fSIpLCAiIzg4NjY0NCIpCiAgICAgICAgICAgICAgICBhc3NlcnROb3ROdWxsKGlvLmxlZ2Fkby5hcHAudXRpbHMuU3ZnVXRpbHMuY3JlYXRlRHJhd2FibGUoc3ZnLmJ5dGVJbnB1dFN0cmVhbSgpKSkKICAgICAgICAgICAgICAgIGlmIChvdXRwdXQgIT0gbnVsbCkgRmlsZShvdXRwdXQsICIke3RlbXBsYXRlLnNjZW5lLmtleX0tJHtpZiAobmlnaHQpICJuaWdodCIgZWxzZSAiZGF5In0ucG5nIikKICAgICAgICAgICAgICAgICAgICAub3V0cHV0U3RyZWFtKCkudXNlIHsgYXNzZXJ0VHJ1ZShiaXRtYXAuY29tcHJlc3MoQml0bWFwLkNvbXByZXNzRm9ybWF0LlBORywgMTAwLCBpdCkpIH0KICAgICAgICAgICAgfSBmaW5hbGx5IHsgYml0bWFwLnJlY3ljbGUoKSB9CiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgbG9hZGluZyBhbmQgZXJyb3JzIGtlZXAgdGhlIG5hdGl2ZSByZWFkaW5nIG1lbnUgcmVhY2hhYmxlYCgpIHsKICAgICAgICB2YWwgY29udGV4dCA9IFJ1bnRpbWVFbnZpcm9ubWVudC5nZXRBcHBsaWNhdGlvbigpCiAgICAgICAgdmFsIHZpZXcgPSBFcHViUmVhZFZpZXcoY29udGV4dCkKICAgICAgICB2YXIgbWVudU9wZW5zID0gMAogICAgICAgIHZpZXcuc2V0TGlzdGVuZXIob2JqZWN0IDogRXB1YlJlYWRWaWV3Lkxpc3RlbmVyIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQ2VudGVyVGFwKHg6IEZsb2F0LCB5OiBGbG9hdCkgeyBtZW51T3BlbnMrKyB9CiAgICAgICAgfSkKICAgICAgICB2aWV3LmxheW91dCgwLCAwLCAzNjAsIDcyMCkKICAgICAgICB2aWV3LnVwZGF0ZURpcmVjdFJlYWRlckNocm9tZURhdGEoRXB1YlJlYWRlckNocm9tZURhdGEoYm9va05hbWUgPSAiRXhhbXBsZSBib29rIikpCiAgICAgICAgdmFsIGV2ZW50ID0gTW90aW9uRXZlbnQub2J0YWluKDAsIDAsIE1vdGlvbkV2ZW50LkFDVElPTl9ET1dOLCAxODBmLCAzNjBmLCAwKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZpZXcuc2hvd0xvYWRpbmcoIlByZXBhcmluZyIpCiAgICAgICAgICAgIGFzc2VydFRydWUodmlldy5vbkludGVyY2VwdFRvdWNoRXZlbnQoZXZlbnQpKQogICAgICAgICAgICBhc3NlcnRUcnVlKHZpZXcucGVyZm9ybUNsaWNrKCkpCiAgICAgICAgICAgIHZpZXcuc2V0RXJyb3IoIlRlbXBsYXRlIGNvdWxkIG5vdCBiZSByZW5kZXJlZCIpCiAgICAgICAgICAgIGFzc2VydFRydWUodmlldy5vbkludGVyY2VwdFRvdWNoRXZlbnQoZXZlbnQpKQogICAgICAgICAgICBhc3NlcnRUcnVlKHZpZXcucGVyZm9ybUNsaWNrKCkpCiAgICAgICAgICAgIGFzc2VydEVxdWFscygyLCBtZW51T3BlbnMpCiAgICAgICAgICAgIGFzc2VydFRydWUodmlldy5jb250ZW50RGVzY3JpcHRpb24uY29udGFpbnMoIkV4YW1wbGUgYm9vayIpKQogICAgICAgICAgICBhc3NlcnRUcnVlKHZpZXcuY29udGVudERlc2NyaXB0aW9uLmNvbnRhaW5zKGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLnJlYWRlcl90ZW1wbGF0ZV9lcnJvcl9tZW51X2hpbnQpKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHZpZXcuY2hpbGRDb3VudCkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBldmVudC5yZWN5Y2xlKCkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBsYXJnZSB0ZXh0IGFuZCBhIGxvbmcgZXJyb3IgY2FuIGRyYXcgaW4gcG9ydHJhaXQgbGFuZHNjYXBlIGFuZCBzaG9ydCB3aW5kb3dzYCgpIHsKICAgICAgICB2YWwgYmFzZSA9IFJ1bnRpbWVFbnZpcm9ubWVudC5nZXRBcHBsaWNhdGlvbigpCiAgICAgICAgdmFsIGNvbnRleHQgPSBiYXNlLmNyZWF0ZUNvbmZpZ3VyYXRpb25Db250ZXh0KENvbmZpZ3VyYXRpb24oYmFzZS5yZXNvdXJjZXMuY29uZmlndXJhdGlvbikuYXBwbHkgeyBmb250U2NhbGUgPSAyZiB9KQogICAgICAgIHZhbCB2aWV3ID0gRXB1YlJlYWRWaWV3KGNvbnRleHQpCiAgICAgICAgdmlldy51cGRhdGVEaXJlY3RSZWFkZXJDaHJvbWVEYXRhKEVwdWJSZWFkZXJDaHJvbWVEYXRhKGJvb2tOYW1lID0gIkEgbG9uZyBib29rIHRpdGxlICIucmVwZWF0KDIwKSkpCiAgICAgICAgdmlldy5zZXRFcnJvcigiQSBsb25nIHJlbmRlcmluZyBlcnJvciAiLnJlcGVhdCgzMDApKQogICAgICAgIGZvciAoKHdpZHRoLCBoZWlnaHQpIGluIGxpc3RPZigzNjAgdG8gNzIwLCA3MjAgdG8gMzIwLCAzMjAgdG8gMTYwLCAyNCB0byAzMikpIHsKICAgICAgICAgICAgdmlldy5sYXlvdXQoMCwgMCwgd2lkdGgsIGhlaWdodCkKICAgICAgICAgICAgdmFsIGJpdG1hcCA9IEJpdG1hcC5jcmVhdGVCaXRtYXAod2lkdGgsIGhlaWdodCwgQml0bWFwLkNvbmZpZy5BUkdCXzg4ODgpCiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB2aWV3LmRyYXcoQ2FudmFzKGJpdG1hcCkpCiAgICAgICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgICAgICBiaXRtYXAucmVjeWNsZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHZpZXcuY2hpbGRDb3VudCkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGZpbmlzaGluZyBsb2FkaW5nIGNsZWFycyB0aGUgb3ZlcmxheSBhbmQgaXRzIGFjY2Vzc2liaWxpdHkgYW5ub3VuY2VtZW50YCgpIHsKICAgICAgICB2YWwgdmlldyA9IEVwdWJSZWFkVmlldyhSdW50aW1lRW52aXJvbm1lbnQuZ2V0QXBwbGljYXRpb24oKSkKICAgICAgICB2aWV3LnNob3dMb2FkaW5nKCJQcmVwYXJpbmciKQogICAgICAgIHZpZXcuaGlkZUxvYWRpbmcoKQogICAgICAgIGFzc2VydE51bGwodmlldy5jb250ZW50RGVzY3JpcHRpb24pCiAgICAgICAgYXNzZXJ0RmFsc2Uodmlldy5oYXNEaXJlY3RDb250ZW50KQogICAgICAgIGFzc2VydEVxdWFscygwLCB2aWV3LmNoaWxkQ291bnQpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import android.app.Application
+import android.content.res.Configuration
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.graphics.Color
+import android.view.MotionEvent
+import androidx.core.graphics.Insets
+import io.legado.app.R
+import io.legado.app.help.config.EpubLoadingTemplate
+import io.legado.app.model.localBook.epubcore.layout.EpubReaderChromeData
+import org.junit.Assert.*
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
+import org.robolectric.annotation.Config
+import org.robolectric.annotation.GraphicsMode
+import java.io.File
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [28], application = Application::class, manifest = Config.NONE)
+class EpubLoadingOverlayTest {
+    @Test
+    @GraphicsMode(GraphicsMode.Mode.NATIVE)
+    fun `built in artwork renders across system bar areas in both appearances`() {
+        val resources = RuntimeEnvironment.getApplication().resources
+        val output = System.getProperty("epub.loading.preview.dir")?.let { File(it).apply { mkdirs() } }
+        for (template in EpubLoadingTemplate.builtins) for (night in listOf(false, true)) {
+            val bitmap = Bitmap.createBitmap(720, 1480, Bitmap.Config.ARGB_8888)
+            try {
+                EpubLoadingOverlay(resources).draw(Canvas(bitmap), 720, 1480, template,
+                    "故事，从这里开始", resources.getString(R.string.epub_loading_content), false, night,
+                    Insets.of(0, 56, 0, 48), density = 2f, scaledDensity = 2f)
+                assertEquals(255, Color.alpha(bitmap.getPixel(0, 0)))
+                assertEquals(255, Color.alpha(bitmap.getPixel(719, 1479)))
+                val svg = resources.openRawResource(template.scene.artwork).bufferedReader().use { it.readText() }
+                    .replace(Regex("\\{\\{[a-z]+}}"), "#886644")
+                assertNotNull(io.legado.app.utils.SvgUtils.createDrawable(svg.byteInputStream()))
+                if (output != null) File(output, "${template.scene.key}-${if (night) "night" else "day"}.png")
+                    .outputStream().use { assertTrue(bitmap.compress(Bitmap.CompressFormat.PNG, 100, it)) }
+            } finally { bitmap.recycle() }
+        }
+    }
+
+    @Test fun `loading and errors keep the native reading menu reachable`() {
+        val context = RuntimeEnvironment.getApplication()
+        val view = EpubReadView(context)
+        var menuOpens = 0
+        view.setListener(object : EpubReadView.Listener {
+            override fun onCenterTap(x: Float, y: Float) { menuOpens++ }
+        })
+        view.layout(0, 0, 360, 720)
+        view.updateDirectReaderChromeData(EpubReaderChromeData(bookName = "Example book"))
+        val event = MotionEvent.obtain(0, 0, MotionEvent.ACTION_DOWN, 180f, 360f, 0)
+        try {
+            view.showLoading("Preparing")
+            assertTrue(view.onInterceptTouchEvent(event))
+            assertTrue(view.performClick())
+            view.setError("Template could not be rendered")
+            assertTrue(view.onInterceptTouchEvent(event))
+            assertTrue(view.performClick())
+            assertEquals(2, menuOpens)
+            assertTrue(view.contentDescription.contains("Example book"))
+            assertTrue(view.contentDescription.contains(context.getString(R.string.reader_template_error_menu_hint)))
+            assertEquals(0, view.childCount)
+        } finally {
+            event.recycle()
+        }
+    }
+
+    @Test fun `large text and a long error can draw in portrait landscape and short windows`() {
+        val base = RuntimeEnvironment.getApplication()
+        val context = base.createConfigurationContext(Configuration(base.resources.configuration).apply { fontScale = 2f })
+        val view = EpubReadView(context)
+        view.updateDirectReaderChromeData(EpubReaderChromeData(bookName = "A long book title ".repeat(20)))
+        view.setError("A long rendering error ".repeat(300))
+        for ((width, height) in listOf(360 to 720, 720 to 320, 320 to 160, 24 to 32)) {
+            view.layout(0, 0, width, height)
+            val bitmap = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
+            try {
+                view.draw(Canvas(bitmap))
+            } finally {
+                bitmap.recycle()
+            }
+        }
+        assertEquals(0, view.childCount)
+    }
+
+    @Test fun `finishing loading clears the overlay and its accessibility announcement`() {
+        val view = EpubReadView(RuntimeEnvironment.getApplication())
+        view.showLoading("Preparing")
+        view.hideLoading()
+        assertNull(view.contentDescription)
+        assertFalse(view.hasDirectContent)
+        assertEquals(0, view.childCount)
+    }
+}

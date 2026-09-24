@@ -1,1 +1,183 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvbkVsZW1lbnQKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5Kc29uT2JqZWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT05TdHJpY3QKCi8qKgogKiBTdHJpY3QgYm91bmRhcnkgZm9yIGRpcmVjdC1saW5rIHVwbG9hZCBydWxlcyByZWFkIGZyb20gZXh0ZXJuYWwgSlNPTi4KICoKICogR3NvbiBjYW4gcG9wdWxhdGUgbnVsbCBpbnRvIEtvdGxpbiBub24tbnVsbCBwcm9wZXJ0aWVzIHdoZW4gaXQgY3JlYXRlcyBhbiBvYmplY3QgdGhyb3VnaAogKiByZWZsZWN0aW9uLiBQYXJzaW5nIHRvIGEgSlNPTiB0cmVlIGZpcnN0IGtlZXBzIHRob3NlIGludmFsaWQgdmFsdWVzIG91dCBvZiBbRGlyZWN0TGlua1VwbG9hZC5SdWxlXS4KICovCm9iamVjdCBEaXJlY3RMaW5rVXBsb2FkUnVsZUNvZGVjIHsKCiAgICBjb25zdCB2YWwgTUFYX0pTT05fQllURVMgPSA1MTIgKiAxMDI0CgogICAgZnVuIGRlY29kZShqc29uOiBTdHJpbmc/KTogUmVzdWx0PERpcmVjdExpbmtVcGxvYWQuUnVsZT4gPSBydW5DYXRjaGluZyB7CiAgICAgICAgdmFsIHNvdXJjZSA9IHJlcXVpcmVOb3ROdWxsKGpzb24pIHsgIkRpcmVjdCBsaW5rIHVwbG9hZCBydWxlIEpTT04gaXMgbWlzc2luZyIgfQogICAgICAgIHJlcXVpcmVKc29uU2l6ZShzb3VyY2UpCiAgICAgICAgdmFsIGVsZW1lbnQgPSBwYXJzZShzb3VyY2UpCiAgICAgICAgaWYgKCFlbGVtZW50LmlzSnNvbk9iamVjdCkgewogICAgICAgICAgICB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkRpcmVjdCBsaW5rIHVwbG9hZCBydWxlIG11c3QgYmUgYSBKU09OIG9iamVjdCIpCiAgICAgICAgfQogICAgICAgIGVsZW1lbnQuYXNKc29uT2JqZWN0LnRvQ2Fub25pY2FsUnVsZSgpCiAgICB9CgogICAgZnVuIGRlY29kZUxpc3QoanNvbjogU3RyaW5nPyk6IFJlc3VsdDxMaXN0PERpcmVjdExpbmtVcGxvYWQuUnVsZT4+ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIHZhbCBzb3VyY2UgPSByZXF1aXJlTm90TnVsbChqc29uKSB7ICJEaXJlY3QgbGluayB1cGxvYWQgcnVsZSBKU09OIGlzIG1pc3NpbmciIH0KICAgICAgICByZXF1aXJlSnNvblNpemUoc291cmNlKQogICAgICAgIHZhbCBlbGVtZW50ID0gcGFyc2Uoc291cmNlKQogICAgICAgIGlmICghZWxlbWVudC5pc0pzb25BcnJheSkgewogICAgICAgICAgICB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkRpcmVjdCBsaW5rIHVwbG9hZCBydWxlcyBtdXN0IGJlIGEgSlNPTiBhcnJheSIpCiAgICAgICAgfQogICAgICAgIGVsZW1lbnQuYXNKc29uQXJyYXkubWFwSW5kZXhlZCB7IGluZGV4LCBpdGVtIC0+CiAgICAgICAgICAgIGlmICghaXRlbS5pc0pzb25PYmplY3QpIHsKICAgICAgICAgICAgICAgIHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigKICAgICAgICAgICAgICAgICAgICAiRGlyZWN0IGxpbmsgdXBsb2FkIHJ1bGUgYXQgaW5kZXggJGluZGV4IG11c3QgYmUgYSBKU09OIG9iamVjdCIKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICBpdGVtLmFzSnNvbk9iamVjdC50b0Nhbm9uaWNhbFJ1bGUoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gY2Fub25pY2FsaXplKHJ1bGU6IERpcmVjdExpbmtVcGxvYWQuUnVsZSk6IFJlc3VsdDxEaXJlY3RMaW5rVXBsb2FkLlJ1bGU+ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIGNhbm9uaWNhbGl6ZU9yVGhyb3cocnVsZSkKICAgIH0KCiAgICBmdW4gZW5jb2RlKHJ1bGU6IERpcmVjdExpbmtVcGxvYWQuUnVsZSk6IFJlc3VsdDxTdHJpbmc+ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIHZhbCBqc29uID0gR1NPTlN0cmljdC50b0pzb24oY2Fub25pY2FsaXplT3JUaHJvdyhydWxlKSkKICAgICAgICByZXF1aXJlSnNvblNpemUoanNvbikKICAgICAgICBqc29uCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gSnNvbk9iamVjdC50b0Nhbm9uaWNhbFJ1bGUoKTogRGlyZWN0TGlua1VwbG9hZC5SdWxlIHsKICAgICAgICByZXR1cm4gRGlyZWN0TGlua1VwbG9hZC5SdWxlKAogICAgICAgICAgICB1cGxvYWRVcmwgPSByZXF1aXJlZE5vbkJsYW5rU3RyaW5nKCJ1cGxvYWRVcmwiKSwKICAgICAgICAgICAgZG93bmxvYWRVcmxSdWxlID0gcmVxdWlyZWROb25CbGFua1N0cmluZygiZG93bmxvYWRVcmxSdWxlIiksCiAgICAgICAgICAgIHN1bW1hcnkgPSBvcHRpb25hbFN0cmluZygic3VtbWFyeSIpLAogICAgICAgICAgICBjb21wcmVzcyA9IG9wdGlvbmFsQm9vbGVhbigiY29tcHJlc3MiKSwKICAgICAgICAgICAgZXhwaXJ5RGF0ZSA9IG9wdGlvbmFsTm9uTmVnYXRpdmVJbnQoImV4cGlyeURhdGUiKQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjYW5vbmljYWxpemVPclRocm93KHJ1bGU6IERpcmVjdExpbmtVcGxvYWQuUnVsZSk6IERpcmVjdExpbmtVcGxvYWQuUnVsZSB7CiAgICAgICAgLy8gTnVsbGFibGUgbG9jYWxzIGFyZSBpbnRlbnRpb25hbC4gQSBsZWdhY3kgR3Nvbi1jcmVhdGVkIFJ1bGUgY2FuIGNvbnRhaW4gcnVudGltZSBudWxscwogICAgICAgIC8vIGRlc3BpdGUgdGhlIEtvdGxpbiBwcm9wZXJ0eSBkZWNsYXJhdGlvbnMsIGFuZCB0aG9zZSB2YWx1ZXMgbXVzdCBiZWNvbWUgdmFsaWRhdGlvbiBlcnJvcnMuCiAgICAgICAgdmFsIHVwbG9hZFVybDogU3RyaW5nPyA9IHJ1bGUudXBsb2FkVXJsCiAgICAgICAgdmFsIGRvd25sb2FkVXJsUnVsZTogU3RyaW5nPyA9IHJ1bGUuZG93bmxvYWRVcmxSdWxlCiAgICAgICAgdmFsIHN1bW1hcnk6IFN0cmluZz8gPSBydWxlLnN1bW1hcnkKICAgICAgICBpZiAodXBsb2FkVXJsLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkRpcmVjdCBsaW5rIHVwbG9hZCBydWxlIHVwbG9hZFVybCBtdXN0IG5vdCBiZSBibGFuayIpCiAgICAgICAgfQogICAgICAgIGlmIChkb3dubG9hZFVybFJ1bGUuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgIHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigKICAgICAgICAgICAgICAgICJEaXJlY3QgbGluayB1cGxvYWQgcnVsZSBkb3dubG9hZFVybFJ1bGUgbXVzdCBub3QgYmUgYmxhbmsiCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgaWYgKHN1bW1hcnkgPT0gbnVsbCkgewogICAgICAgICAgICB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkRpcmVjdCBsaW5rIHVwbG9hZCBydWxlIHN1bW1hcnkgbXVzdCBub3QgYmUgbnVsbCIpCiAgICAgICAgfQogICAgICAgIHJldHVybiBEaXJlY3RMaW5rVXBsb2FkLlJ1bGUoCiAgICAgICAgICAgIHVwbG9hZFVybCA9IHVwbG9hZFVybCwKICAgICAgICAgICAgZG93bmxvYWRVcmxSdWxlID0gZG93bmxvYWRVcmxSdWxlLAogICAgICAgICAgICBzdW1tYXJ5ID0gc3VtbWFyeSwKICAgICAgICAgICAgY29tcHJlc3MgPSBydWxlLmNvbXByZXNzLAogICAgICAgICAgICBleHBpcnlEYXRlID0gcnVsZS5leHBpcnlEYXRlLmFsc28gewogICAgICAgICAgICAgICAgcmVxdWlyZShpdCA+PSAwKSB7CiAgICAgICAgICAgICAgICAgICAgIkRpcmVjdCBsaW5rIHVwbG9hZCBydWxlIGV4cGlyeURhdGUgbXVzdCBub3QgYmUgbmVnYXRpdmUiCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gSnNvbk9iamVjdC5yZXF1aXJlZE5vbkJsYW5rU3RyaW5nKG5hbWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIHZhbHVlID0gc3RyaWN0U3RyaW5nKG5hbWUsIG51bGxJc0FsbG93ZWQgPSBmYWxzZSkKICAgICAgICAgICAgPzogdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJEaXJlY3QgbGluayB1cGxvYWQgcnVsZSAkbmFtZSBpcyBtaXNzaW5nIikKICAgICAgICBpZiAodmFsdWUuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiRGlyZWN0IGxpbmsgdXBsb2FkIHJ1bGUgJG5hbWUgbXVzdCBub3QgYmUgYmxhbmsiKQogICAgICAgIH0KICAgICAgICByZXR1cm4gdmFsdWUKICAgIH0KCiAgICBwcml2YXRlIGZ1biBKc29uT2JqZWN0Lm9wdGlvbmFsU3RyaW5nKG5hbWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHN0cmljdFN0cmluZyhuYW1lLCBudWxsSXNBbGxvd2VkID0gdHJ1ZSkub3JFbXB0eSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gSnNvbk9iamVjdC5zdHJpY3RTdHJpbmcobmFtZTogU3RyaW5nLCBudWxsSXNBbGxvd2VkOiBCb29sZWFuKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIGVsZW1lbnQgPSBnZXQobmFtZSkKICAgICAgICBpZiAoZWxlbWVudCA9PSBudWxsIHx8IGVsZW1lbnQuaXNKc29uTnVsbCkgewogICAgICAgICAgICBpZiAobnVsbElzQWxsb3dlZCkgcmV0dXJuIG51bGwKICAgICAgICAgICAgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJEaXJlY3QgbGluayB1cGxvYWQgcnVsZSAkbmFtZSBpcyBtaXNzaW5nIikKICAgICAgICB9CiAgICAgICAgaWYgKCFlbGVtZW50LmlzSnNvblByaW1pdGl2ZSB8fCAhZWxlbWVudC5hc0pzb25QcmltaXRpdmUuaXNTdHJpbmcpIHsKICAgICAgICAgICAgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJEaXJlY3QgbGluayB1cGxvYWQgcnVsZSAkbmFtZSBtdXN0IGJlIGEgc3RyaW5nIikKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGVsZW1lbnQuYXNTdHJpbmcKICAgIH0KCiAgICBwcml2YXRlIGZ1biBKc29uT2JqZWN0Lm9wdGlvbmFsQm9vbGVhbihuYW1lOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgZWxlbWVudCA9IGdldChuYW1lKQogICAgICAgIGlmIChlbGVtZW50ID09IG51bGwgfHwgZWxlbWVudC5pc0pzb25OdWxsKSByZXR1cm4gZmFsc2UKICAgICAgICBpZiAoIWVsZW1lbnQuaXNKc29uUHJpbWl0aXZlIHx8ICFlbGVtZW50LmFzSnNvblByaW1pdGl2ZS5pc0Jvb2xlYW4pIHsKICAgICAgICAgICAgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJEaXJlY3QgbGluayB1cGxvYWQgcnVsZSAkbmFtZSBtdXN0IGJlIGEgYm9vbGVhbiIpCiAgICAgICAgfQogICAgICAgIHJldHVybiBlbGVtZW50LmFzQm9vbGVhbgogICAgfQoKICAgIHByaXZhdGUgZnVuIEpzb25PYmplY3Qub3B0aW9uYWxOb25OZWdhdGl2ZUludChuYW1lOiBTdHJpbmcpOiBJbnQgewogICAgICAgIHZhbCBlbGVtZW50ID0gZ2V0KG5hbWUpCiAgICAgICAgaWYgKGVsZW1lbnQgPT0gbnVsbCB8fCBlbGVtZW50LmlzSnNvbk51bGwpIHJldHVybiAwCiAgICAgICAgaWYgKCFlbGVtZW50LmlzSnNvblByaW1pdGl2ZSB8fCAhZWxlbWVudC5hc0pzb25QcmltaXRpdmUuaXNOdW1iZXIpIHsKICAgICAgICAgICAgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJEaXJlY3QgbGluayB1cGxvYWQgcnVsZSAkbmFtZSBtdXN0IGJlIGFuIGludGVnZXIiKQogICAgICAgIH0KICAgICAgICB2YWwgZGVjaW1hbCA9IHJ1bkNhdGNoaW5nIHsgZWxlbWVudC5hc0JpZ0RlY2ltYWwgfS5nZXRPckVsc2UgewogICAgICAgICAgICB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkRpcmVjdCBsaW5rIHVwbG9hZCBydWxlICRuYW1lIG11c3QgYmUgYW4gaW50ZWdlciIpCiAgICAgICAgfQogICAgICAgIGlmIChkZWNpbWFsLnN0cmlwVHJhaWxpbmdaZXJvcygpLnNjYWxlKCkgPiAwIHx8IGRlY2ltYWwgPCBqYXZhLm1hdGguQmlnRGVjaW1hbC5aRVJPKSB7CiAgICAgICAgICAgIHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigKICAgICAgICAgICAgICAgICJEaXJlY3QgbGluayB1cGxvYWQgcnVsZSAkbmFtZSBtdXN0IGJlIGEgbm9uLW5lZ2F0aXZlIGludGVnZXIiCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsgZGVjaW1hbC5pbnRWYWx1ZUV4YWN0KCkgfS5nZXRPckVsc2UgewogICAgICAgICAgICB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkRpcmVjdCBsaW5rIHVwbG9hZCBydWxlICRuYW1lIGlzIG91dCBvZiByYW5nZSIpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlKGpzb246IFN0cmluZyk6IEpzb25FbGVtZW50IHsKICAgICAgICByZXR1cm4gR1NPTlN0cmljdC5mcm9tSnNvbihqc29uLCBKc29uRWxlbWVudDo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgPzogdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJEaXJlY3QgbGluayB1cGxvYWQgcnVsZSBKU09OIGlzIGVtcHR5IikKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXF1aXJlSnNvblNpemUoanNvbjogU3RyaW5nKSB7CiAgICAgICAgaWYgKHV0ZjhTaXplRXhjZWVkcyhqc29uLCBNQVhfSlNPTl9CWVRFUykpIHsKICAgICAgICAgICAgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKAogICAgICAgICAgICAgICAgIkRpcmVjdCBsaW5rIHVwbG9hZCBydWxlIEpTT04gZXhjZWVkcyAkTUFYX0pTT05fQllURVMgVVRGLTggYnl0ZXMiCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXRmOFNpemVFeGNlZWRzKHZhbHVlOiBTdHJpbmcsIG1heEJ5dGVzOiBJbnQpOiBCb29sZWFuIHsKICAgICAgICB2YXIgYnl0ZUNvdW50ID0gMAogICAgICAgIHZhciBpbmRleCA9IDAKICAgICAgICB3aGlsZSAoaW5kZXggPCB2YWx1ZS5sZW5ndGgpIHsKICAgICAgICAgICAgdmFsIGNoYXIgPSB2YWx1ZVtpbmRleF0KICAgICAgICAgICAgdmFsIGNoYXJCeXRlcyA9IHdoZW4gewogICAgICAgICAgICAgICAgY2hhci5jb2RlIDwgMHg4MCAtPiAxCiAgICAgICAgICAgICAgICBjaGFyLmNvZGUgPCAweDgwMCAtPiAyCiAgICAgICAgICAgICAgICBjaGFyLmlzSGlnaFN1cnJvZ2F0ZSgpICYmCiAgICAgICAgICAgICAgICAgICAgaW5kZXggKyAxIDwgdmFsdWUubGVuZ3RoICYmCiAgICAgICAgICAgICAgICAgICAgdmFsdWVbaW5kZXggKyAxXS5pc0xvd1N1cnJvZ2F0ZSgpIC0+IHsKICAgICAgICAgICAgICAgICAgICBpbmRleCsrCiAgICAgICAgICAgICAgICAgICAgNAogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGVsc2UgLT4gMwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChieXRlQ291bnQgPiBtYXhCeXRlcyAtIGNoYXJCeXRlcykgcmV0dXJuIHRydWUKICAgICAgICAgICAgYnl0ZUNvdW50ICs9IGNoYXJCeXRlcwogICAgICAgICAgICBpbmRleCsrCiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZQogICAgfQp9Cg==
+package io.legado.app.help
+
+import com.google.gson.JsonElement
+import com.google.gson.JsonObject
+import io.legado.app.utils.GSONStrict
+
+/**
+ * Strict boundary for direct-link upload rules read from external JSON.
+ *
+ * Gson can populate null into Kotlin non-null properties when it creates an object through
+ * reflection. Parsing to a JSON tree first keeps those invalid values out of [DirectLinkUpload.Rule].
+ */
+object DirectLinkUploadRuleCodec {
+
+    const val MAX_JSON_BYTES = 512 * 1024
+
+    fun decode(json: String?): Result<DirectLinkUpload.Rule> = runCatching {
+        val source = requireNotNull(json) { "Direct link upload rule JSON is missing" }
+        requireJsonSize(source)
+        val element = parse(source)
+        if (!element.isJsonObject) {
+            throw IllegalArgumentException("Direct link upload rule must be a JSON object")
+        }
+        element.asJsonObject.toCanonicalRule()
+    }
+
+    fun decodeList(json: String?): Result<List<DirectLinkUpload.Rule>> = runCatching {
+        val source = requireNotNull(json) { "Direct link upload rule JSON is missing" }
+        requireJsonSize(source)
+        val element = parse(source)
+        if (!element.isJsonArray) {
+            throw IllegalArgumentException("Direct link upload rules must be a JSON array")
+        }
+        element.asJsonArray.mapIndexed { index, item ->
+            if (!item.isJsonObject) {
+                throw IllegalArgumentException(
+                    "Direct link upload rule at index $index must be a JSON object"
+                )
+            }
+            item.asJsonObject.toCanonicalRule()
+        }
+    }
+
+    fun canonicalize(rule: DirectLinkUpload.Rule): Result<DirectLinkUpload.Rule> = runCatching {
+        canonicalizeOrThrow(rule)
+    }
+
+    fun encode(rule: DirectLinkUpload.Rule): Result<String> = runCatching {
+        val json = GSONStrict.toJson(canonicalizeOrThrow(rule))
+        requireJsonSize(json)
+        json
+    }
+
+    private fun JsonObject.toCanonicalRule(): DirectLinkUpload.Rule {
+        return DirectLinkUpload.Rule(
+            uploadUrl = requiredNonBlankString("uploadUrl"),
+            downloadUrlRule = requiredNonBlankString("downloadUrlRule"),
+            summary = optionalString("summary"),
+            compress = optionalBoolean("compress"),
+            expiryDate = optionalNonNegativeInt("expiryDate")
+        )
+    }
+
+    private fun canonicalizeOrThrow(rule: DirectLinkUpload.Rule): DirectLinkUpload.Rule {
+        // Nullable locals are intentional. A legacy Gson-created Rule can contain runtime nulls
+        // despite the Kotlin property declarations, and those values must become validation errors.
+        val uploadUrl: String? = rule.uploadUrl
+        val downloadUrlRule: String? = rule.downloadUrlRule
+        val summary: String? = rule.summary
+        if (uploadUrl.isNullOrBlank()) {
+            throw IllegalArgumentException("Direct link upload rule uploadUrl must not be blank")
+        }
+        if (downloadUrlRule.isNullOrBlank()) {
+            throw IllegalArgumentException(
+                "Direct link upload rule downloadUrlRule must not be blank"
+            )
+        }
+        if (summary == null) {
+            throw IllegalArgumentException("Direct link upload rule summary must not be null")
+        }
+        return DirectLinkUpload.Rule(
+            uploadUrl = uploadUrl,
+            downloadUrlRule = downloadUrlRule,
+            summary = summary,
+            compress = rule.compress,
+            expiryDate = rule.expiryDate.also {
+                require(it >= 0) {
+                    "Direct link upload rule expiryDate must not be negative"
+                }
+            }
+        )
+    }
+
+    private fun JsonObject.requiredNonBlankString(name: String): String {
+        val value = strictString(name, nullIsAllowed = false)
+            ?: throw IllegalArgumentException("Direct link upload rule $name is missing")
+        if (value.isBlank()) {
+            throw IllegalArgumentException("Direct link upload rule $name must not be blank")
+        }
+        return value
+    }
+
+    private fun JsonObject.optionalString(name: String): String {
+        return strictString(name, nullIsAllowed = true).orEmpty()
+    }
+
+    private fun JsonObject.strictString(name: String, nullIsAllowed: Boolean): String? {
+        val element = get(name)
+        if (element == null || element.isJsonNull) {
+            if (nullIsAllowed) return null
+            throw IllegalArgumentException("Direct link upload rule $name is missing")
+        }
+        if (!element.isJsonPrimitive || !element.asJsonPrimitive.isString) {
+            throw IllegalArgumentException("Direct link upload rule $name must be a string")
+        }
+        return element.asString
+    }
+
+    private fun JsonObject.optionalBoolean(name: String): Boolean {
+        val element = get(name)
+        if (element == null || element.isJsonNull) return false
+        if (!element.isJsonPrimitive || !element.asJsonPrimitive.isBoolean) {
+            throw IllegalArgumentException("Direct link upload rule $name must be a boolean")
+        }
+        return element.asBoolean
+    }
+
+    private fun JsonObject.optionalNonNegativeInt(name: String): Int {
+        val element = get(name)
+        if (element == null || element.isJsonNull) return 0
+        if (!element.isJsonPrimitive || !element.asJsonPrimitive.isNumber) {
+            throw IllegalArgumentException("Direct link upload rule $name must be an integer")
+        }
+        val decimal = runCatching { element.asBigDecimal }.getOrElse {
+            throw IllegalArgumentException("Direct link upload rule $name must be an integer")
+        }
+        if (decimal.stripTrailingZeros().scale() > 0 || decimal < java.math.BigDecimal.ZERO) {
+            throw IllegalArgumentException(
+                "Direct link upload rule $name must be a non-negative integer"
+            )
+        }
+        return runCatching { decimal.intValueExact() }.getOrElse {
+            throw IllegalArgumentException("Direct link upload rule $name is out of range")
+        }
+    }
+
+    private fun parse(json: String): JsonElement {
+        return GSONStrict.fromJson(json, JsonElement::class.java)
+            ?: throw IllegalArgumentException("Direct link upload rule JSON is empty")
+    }
+
+    private fun requireJsonSize(json: String) {
+        if (utf8SizeExceeds(json, MAX_JSON_BYTES)) {
+            throw IllegalArgumentException(
+                "Direct link upload rule JSON exceeds $MAX_JSON_BYTES UTF-8 bytes"
+            )
+        }
+    }
+
+    private fun utf8SizeExceeds(value: String, maxBytes: Int): Boolean {
+        var byteCount = 0
+        var index = 0
+        while (index < value.length) {
+            val char = value[index]
+            val charBytes = when {
+                char.code < 0x80 -> 1
+                char.code < 0x800 -> 2
+                char.isHighSurrogate() &&
+                    index + 1 < value.length &&
+                    value[index + 1].isLowSurrogate() -> {
+                    index++
+                    4
+                }
+
+                else -> 3
+            }
+            if (byteCount > maxBytes - charBytes) return true
+            byteCount += charBytes
+            index++
+        }
+        return false
+    }
+}

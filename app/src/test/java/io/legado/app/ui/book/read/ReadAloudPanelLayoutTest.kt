@@ -1,1 +1,89 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgUmVhZEFsb3VkUGFuZWxMYXlvdXRUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGV2ZXJ5Q3VlQ2hhbmdlUmVxdWVzdHNVaVJlYnVpbGQoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICB0cnVlLAogICAgICAgICAgICBSZWFkQWxvdWRQYW5lbExheW91dC5wbGF5YmFja1RhcmdldENoYW5nZWQoCiAgICAgICAgICAgICAgICBjdXJyZW50Q3VlSW5kZXggPSA0LAogICAgICAgICAgICAgICAgY3VycmVudENoYXB0ZXJJbmRleCA9IDIsCiAgICAgICAgICAgICAgICBjdXJyZW50UGxhbktleSA9ICJwbGFuIiwKICAgICAgICAgICAgICAgIG5leHRDdWVJbmRleCA9IDUsCiAgICAgICAgICAgICAgICBuZXh0Q2hhcHRlckluZGV4ID0gMiwKICAgICAgICAgICAgICAgIG5leHRQbGFuS2V5ID0gInBsYW4iCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBwaGFzZU9ubHlDaGFuZ2VLZWVwc0V4aXN0aW5nQ3VlTGF5b3V0KCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgZmFsc2UsCiAgICAgICAgICAgIFJlYWRBbG91ZFBhbmVsTGF5b3V0LnBsYXliYWNrVGFyZ2V0Q2hhbmdlZCgKICAgICAgICAgICAgICAgIGN1cnJlbnRDdWVJbmRleCA9IDUsCiAgICAgICAgICAgICAgICBjdXJyZW50Q2hhcHRlckluZGV4ID0gMiwKICAgICAgICAgICAgICAgIGN1cnJlbnRQbGFuS2V5ID0gInBsYW4iLAogICAgICAgICAgICAgICAgbmV4dEN1ZUluZGV4ID0gNSwKICAgICAgICAgICAgICAgIG5leHRDaGFwdGVySW5kZXggPSAyLAogICAgICAgICAgICAgICAgbmV4dFBsYW5LZXkgPSAicGxhbiIKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGNlbnRlcmVkSXRlbU5lZWRzTm9TY3JvbGwoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAwZiwKICAgICAgICAgICAgUmVhZEFsb3VkUGFuZWxMYXlvdXQuY2VudGVyZWRTY3JvbGxEZWx0YSgKICAgICAgICAgICAgICAgIHZpZXdwb3J0U3RhcnRPZmZzZXQgPSAwLAogICAgICAgICAgICAgICAgdmlld3BvcnRFbmRPZmZzZXQgPSAxMDAwLAogICAgICAgICAgICAgICAgaXRlbU9mZnNldCA9IDQ1MCwKICAgICAgICAgICAgICAgIGl0ZW1TaXplID0gMTAwCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBpdGVtQmVsb3dDZW50ZXJTY3JvbGxzRm9yd2FyZCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIDM1MGYsCiAgICAgICAgICAgIFJlYWRBbG91ZFBhbmVsTGF5b3V0LmNlbnRlcmVkU2Nyb2xsRGVsdGEoCiAgICAgICAgICAgICAgICB2aWV3cG9ydFN0YXJ0T2Zmc2V0ID0gMCwKICAgICAgICAgICAgICAgIHZpZXdwb3J0RW5kT2Zmc2V0ID0gMTAwMCwKICAgICAgICAgICAgICAgIGl0ZW1PZmZzZXQgPSA4MDAsCiAgICAgICAgICAgICAgICBpdGVtU2l6ZSA9IDEwMAogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gaXRlbUFib3ZlQ2VudGVyU2Nyb2xsc0JhY2t3YXJkKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgLTM1MGYsCiAgICAgICAgICAgIFJlYWRBbG91ZFBhbmVsTGF5b3V0LmNlbnRlcmVkU2Nyb2xsRGVsdGEoCiAgICAgICAgICAgICAgICB2aWV3cG9ydFN0YXJ0T2Zmc2V0ID0gMCwKICAgICAgICAgICAgICAgIHZpZXdwb3J0RW5kT2Zmc2V0ID0gMTAwMCwKICAgICAgICAgICAgICAgIGl0ZW1PZmZzZXQgPSAxMDAsCiAgICAgICAgICAgICAgICBpdGVtU2l6ZSA9IDEwMAogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gY29udGVudFBhZGRpbmdVc2VzU2hpZnRlZFZpZXdwb3J0Q29vcmRpbmF0ZXMoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAwZiwKICAgICAgICAgICAgUmVhZEFsb3VkUGFuZWxMYXlvdXQuY2VudGVyZWRTY3JvbGxEZWx0YSgKICAgICAgICAgICAgICAgIHZpZXdwb3J0U3RhcnRPZmZzZXQgPSAtMTQ2LAogICAgICAgICAgICAgICAgdmlld3BvcnRFbmRPZmZzZXQgPSAyNTQsCiAgICAgICAgICAgICAgICBpdGVtT2Zmc2V0ID0gNCwKICAgICAgICAgICAgICAgIGl0ZW1TaXplID0gMTAwCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.ui.book.read
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class ReadAloudPanelLayoutTest {
+
+    @Test
+    fun everyCueChangeRequestsUiRebuild() {
+        assertEquals(
+            true,
+            ReadAloudPanelLayout.playbackTargetChanged(
+                currentCueIndex = 4,
+                currentChapterIndex = 2,
+                currentPlanKey = "plan",
+                nextCueIndex = 5,
+                nextChapterIndex = 2,
+                nextPlanKey = "plan"
+            )
+        )
+    }
+
+    @Test
+    fun phaseOnlyChangeKeepsExistingCueLayout() {
+        assertEquals(
+            false,
+            ReadAloudPanelLayout.playbackTargetChanged(
+                currentCueIndex = 5,
+                currentChapterIndex = 2,
+                currentPlanKey = "plan",
+                nextCueIndex = 5,
+                nextChapterIndex = 2,
+                nextPlanKey = "plan"
+            )
+        )
+    }
+
+    @Test
+    fun centeredItemNeedsNoScroll() {
+        assertEquals(
+            0f,
+            ReadAloudPanelLayout.centeredScrollDelta(
+                viewportStartOffset = 0,
+                viewportEndOffset = 1000,
+                itemOffset = 450,
+                itemSize = 100
+            )
+        )
+    }
+
+    @Test
+    fun itemBelowCenterScrollsForward() {
+        assertEquals(
+            350f,
+            ReadAloudPanelLayout.centeredScrollDelta(
+                viewportStartOffset = 0,
+                viewportEndOffset = 1000,
+                itemOffset = 800,
+                itemSize = 100
+            )
+        )
+    }
+
+    @Test
+    fun itemAboveCenterScrollsBackward() {
+        assertEquals(
+            -350f,
+            ReadAloudPanelLayout.centeredScrollDelta(
+                viewportStartOffset = 0,
+                viewportEndOffset = 1000,
+                itemOffset = 100,
+                itemSize = 100
+            )
+        )
+    }
+
+    @Test
+    fun contentPaddingUsesShiftedViewportCoordinates() {
+        assertEquals(
+            0f,
+            ReadAloudPanelLayout.centeredScrollDelta(
+                viewportStartOffset = -146,
+                viewportEndOffset = 254,
+                itemOffset = 4,
+                itemSize = 100
+            )
+        )
+    }
+}

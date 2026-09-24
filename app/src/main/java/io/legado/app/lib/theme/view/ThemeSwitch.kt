@@ -1,1 +1,40 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS52aWV3CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuU3dpdGNoQ29tcGF0CmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hY2NlbnRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hcHBseVRpbnQKCi8qKgogKiBAYXV0aG9yIEFpZGFuIEZvbGxlc3RhZCAoYWZvbGxlc3RhZCkKICovCmNsYXNzIFRoZW1lU3dpdGNoKGNvbnRleHQ6IENvbnRleHQsIGF0dHJzOiBBdHRyaWJ1dGVTZXQpIDogU3dpdGNoQ29tcGF0KGNvbnRleHQsIGF0dHJzKSB7CgogICAgcHJpdmF0ZSB2YXIgaXNVc2VyQWN0aW9uID0gZmFsc2UKCiAgICBpbml0IHsKICAgICAgICBpZiAoIWlzSW5FZGl0TW9kZSkgewogICAgICAgICAgICBhcHBseVRpbnQoY29udGV4dC5hY2NlbnRDb2xvcikKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHBlcmZvcm1DbGljaygpOiBCb29sZWFuIHsKICAgICAgICBpc1VzZXJBY3Rpb24gPSB0cnVlCiAgICAgICAgdmFsIHJlc3VsdCA9IHN1cGVyLnBlcmZvcm1DbGljaygpCiAgICAgICAgaXNVc2VyQWN0aW9uID0gZmFsc2UKICAgICAgICByZXR1cm4gcmVzdWx0CiAgICB9CgogICAgZnVuIHNldE9uVXNlckNoZWNrZWRDaGFuZ2VMaXN0ZW5lcihsaXN0ZW5lcjogKChCb29sZWFuKSAtPiBVbml0KT8pIHsKICAgICAgICBpZiAobGlzdGVuZXIgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gc3VwZXIuc2V0T25DaGVja2VkQ2hhbmdlTGlzdGVuZXIobnVsbCkKICAgICAgICB9CiAgICAgICAgc3VwZXIuc2V0T25DaGVja2VkQ2hhbmdlTGlzdGVuZXIgeyBfLCBpc0NoZWNrZWQgLT4KICAgICAgICAgICAgaWYgKGlzVXNlckFjdGlvbikgewogICAgICAgICAgICAgICAgbGlzdGVuZXIuaW52b2tlKGlzQ2hlY2tlZCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.lib.theme.view
+
+import android.content.Context
+import android.util.AttributeSet
+import androidx.appcompat.widget.SwitchCompat
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.utils.applyTint
+
+/**
+ * @author Aidan Follestad (afollestad)
+ */
+class ThemeSwitch(context: Context, attrs: AttributeSet) : SwitchCompat(context, attrs) {
+
+    private var isUserAction = false
+
+    init {
+        if (!isInEditMode) {
+            applyTint(context.accentColor)
+        }
+    }
+
+    override fun performClick(): Boolean {
+        isUserAction = true
+        val result = super.performClick()
+        isUserAction = false
+        return result
+    }
+
+    fun setOnUserCheckedChangeListener(listener: ((Boolean) -> Unit)?) {
+        if (listener == null) {
+            return super.setOnCheckedChangeListener(null)
+        }
+        super.setOnCheckedChangeListener { _, isChecked ->
+            if (isUserAction) {
+                listener.invoke(isChecked)
+            }
+        }
+    }
+
+}

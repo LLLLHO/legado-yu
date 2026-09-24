@@ -1,1 +1,23 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBvcnRlckR1ZmYKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUG9ydGVyRHVmZkNvbG9yRmlsdGVyCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLndpZGdldC5Ub29sYmFyCmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuQ29udGV4dENvbXBhdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCgovKioKICog6K6+572udG9vbEJhcuabtOWkmuWbvuagh+minOiJsgogKi8KQFN1cHByZXNzTGludCgiT2Jzb2xldGVTZGtJbnQiKQpmdW4gVG9vbGJhci5zZXRNb3JlSWNvbkNvbG9yKGNvbG9yOiBJbnQpIHsKICAgIHZhbCBtb3JlSWNvbiA9IENvbnRleHRDb21wYXQuZ2V0RHJhd2FibGUoY29udGV4dCwgUi5kcmF3YWJsZS5pY19tb3JlKQogICAgaWYgKG1vcmVJY29uICE9IG51bGwgJiYgQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTSkgewogICAgICAgIG1vcmVJY29uLmNvbG9yRmlsdGVyID0gUG9ydGVyRHVmZkNvbG9yRmlsdGVyKGNvbG9yLCBQb3J0ZXJEdWZmLk1vZGUuU1JDX0FUT1ApCiAgICAgICAgb3ZlcmZsb3dJY29uID0gbW9yZUljb24KICAgIH0KfQ==
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import android.annotation.SuppressLint
+import android.graphics.PorterDuff
+import android.graphics.PorterDuffColorFilter
+import android.os.Build
+import android.widget.Toolbar
+import androidx.core.content.ContextCompat
+import io.legado.app.R
+
+/**
+ * 设置toolBar更多图标颜色
+ */
+@SuppressLint("ObsoleteSdkInt")
+fun Toolbar.setMoreIconColor(color: Int) {
+    val moreIcon = ContextCompat.getDrawable(context, R.drawable.ic_more)
+    if (moreIcon != null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+        moreIcon.colorFilter = PorterDuffColorFilter(color, PorterDuff.Mode.SRC_ATOP)
+        overflowIcon = moreIcon
+    }
+}

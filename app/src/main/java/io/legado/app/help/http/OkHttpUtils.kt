@@ -1,1 +1,198 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cAoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuRW5jb2RpbmdEZXRlY3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5VdGY4Qm9tVXRpbHMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zdXNwZW5kQ2FuY2VsbGFibGVDb3JvdXRpbmUKaW1wb3J0IG9raHR0cDMuQ2FsbAppbXBvcnQgb2todHRwMy5DYWxsYmFjawppbXBvcnQgb2todHRwMy5Gb3JtQm9keQppbXBvcnQgb2todHRwMy5IdHRwVXJsLkNvbXBhbmlvbi50b0h0dHBVcmwKaW1wb3J0IG9raHR0cDMuTWVkaWFUeXBlLkNvbXBhbmlvbi50b01lZGlhVHlwZQppbXBvcnQgb2todHRwMy5NdWx0aXBhcnRCb2R5CmltcG9ydCBva2h0dHAzLk9rSHR0cENsaWVudAppbXBvcnQgb2todHRwMy5SZXF1ZXN0CmltcG9ydCBva2h0dHAzLlJlcXVlc3RCb2R5LkNvbXBhbmlvbi5hc1JlcXVlc3RCb2R5CmltcG9ydCBva2h0dHAzLlJlcXVlc3RCb2R5LkNvbXBhbmlvbi50b1JlcXVlc3RCb2R5CmltcG9ydCBva2h0dHAzLlJlc3BvbnNlCmltcG9ydCBva2h0dHAzLlJlc3BvbnNlQm9keQppbXBvcnQgb2todHRwMy5pbnRlcm5hbC5odHRwLlJlYWxSZXNwb25zZUJvZHkKaW1wb3J0IG9raW8uYnVmZmVyCmltcG9ydCBva2lvLnNvdXJjZQppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLm5pby5jaGFyc2V0LkNoYXJzZXQKaW1wb3J0IGphdmEudXRpbC56aXAuWmlwSW5wdXRTdHJlYW0KaW1wb3J0IGtvdGxpbi5jb3JvdXRpbmVzLnJlc3VtZQppbXBvcnQga290bGluLmNvcm91dGluZXMucmVzdW1lV2l0aEV4Y2VwdGlvbgoKc3VzcGVuZCBmdW4gT2tIdHRwQ2xpZW50Lm5ld0NhbGxSZXNwb25zZSgKICAgIHJldHJ5OiBJbnQgPSAwLAogICAgYnVpbGRlcjogUmVxdWVzdC5CdWlsZGVyLigpIC0+IFVuaXQKKTogUmVzcG9uc2UgewogICAgdmFsIHJlcXVlc3RCdWlsZGVyID0gUmVxdWVzdC5CdWlsZGVyKCkKICAgIHJlcXVlc3RCdWlsZGVyLmFwcGx5KGJ1aWxkZXIpCiAgICB2YXIgcmVzcG9uc2U6IFJlc3BvbnNlPyA9IG51bGwKICAgIGZvciAoaSBpbiAwLi5yZXRyeSkgewogICAgICAgIHJlc3BvbnNlID0gbmV3Q2FsbChyZXF1ZXN0QnVpbGRlci5idWlsZCgpKS5hd2FpdCgpCiAgICAgICAgaWYgKHJlc3BvbnNlLmlzU3VjY2Vzc2Z1bCkgewogICAgICAgICAgICByZXR1cm4gcmVzcG9uc2UKICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gcmVzcG9uc2UhIQp9CgpzdXNwZW5kIGZ1biBPa0h0dHBDbGllbnQubmV3Q2FsbFJlc3BvbnNlQm9keSgKICAgIHJldHJ5OiBJbnQgPSAwLAogICAgYnVpbGRlcjogUmVxdWVzdC5CdWlsZGVyLigpIC0+IFVuaXQKKTogUmVzcG9uc2VCb2R5IHsKICAgIHJldHVybiBuZXdDYWxsUmVzcG9uc2UocmV0cnksIGJ1aWxkZXIpLmJvZHkKfQoKc3VzcGVuZCBmdW4gT2tIdHRwQ2xpZW50Lm5ld0NhbGxTdHJSZXNwb25zZSgKICAgIHJldHJ5OiBJbnQgPSAwLAogICAgYnVpbGRlcjogUmVxdWVzdC5CdWlsZGVyLigpIC0+IFVuaXQKKTogU3RyUmVzcG9uc2UgewogICAgcmV0dXJuIG5ld0NhbGxSZXNwb25zZShyZXRyeSwgYnVpbGRlcikubGV0IHsKICAgICAgICBTdHJSZXNwb25zZShpdCwgaXQuYm9keS50ZXh0KCkpCiAgICB9Cn0KCnN1c3BlbmQgZnVuIENhbGwuYXdhaXQoKTogUmVzcG9uc2UgPSBzdXNwZW5kQ2FuY2VsbGFibGVDb3JvdXRpbmUgeyBibG9jayAtPgoKICAgIGJsb2NrLmludm9rZU9uQ2FuY2VsbGF0aW9uIHsKICAgICAgICBjYW5jZWwoKQogICAgfQoKICAgIGVucXVldWUob2JqZWN0IDogQ2FsbGJhY2sgewogICAgICAgIG92ZXJyaWRlIGZ1biBvbkZhaWx1cmUoY2FsbDogQ2FsbCwgZTogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgYmxvY2sucmVzdW1lV2l0aEV4Y2VwdGlvbihlKQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUmVzcG9uc2UoY2FsbDogQ2FsbCwgcmVzcG9uc2U6IFJlc3BvbnNlKSB7CiAgICAgICAgICAgIGJsb2NrLnJlc3VtZShyZXNwb25zZSkKICAgICAgICB9CiAgICB9KQoKfQoKZnVuIFJlc3BvbnNlQm9keS50ZXh0KGVuY29kZTogU3RyaW5nPyA9IG51bGwpOiBTdHJpbmcgewogICAgdmFsIHJlc3BvbnNlQnl0ZXMgPSBVdGY4Qm9tVXRpbHMucmVtb3ZlVVRGOEJPTShieXRlcygpKQogICAgdmFyIGNoYXJzZXROYW1lOiBTdHJpbmc/ID0gZW5jb2RlCgogICAgY2hhcnNldE5hbWU/LmxldCB7CiAgICAgICAgcmV0dXJuIFN0cmluZyhyZXNwb25zZUJ5dGVzLCBDaGFyc2V0LmZvck5hbWUoY2hhcnNldE5hbWUpKQogICAgfQoKICAgIC8v5qC55o2uaHR0cOWktOWIpOaWrQogICAgY29udGVudFR5cGUoKT8uY2hhcnNldCgpPy5sZXQgeyBjaGFyc2V0IC0+CiAgICAgICAgcmV0dXJuIFN0cmluZyhyZXNwb25zZUJ5dGVzLCBjaGFyc2V0KQogICAgfQoKICAgIC8v5qC55o2u5YaF5a655Yik5patCiAgICBjaGFyc2V0TmFtZSA9IEVuY29kaW5nRGV0ZWN0LmdldEh0bWxFbmNvZGUocmVzcG9uc2VCeXRlcykKICAgIHJldHVybiBTdHJpbmcocmVzcG9uc2VCeXRlcywgQ2hhcnNldC5mb3JOYW1lKGNoYXJzZXROYW1lKSkKfQoKZnVuIFJlc3BvbnNlQm9keS5kZWNvbXByZXNzZWQoKTogUmVzcG9uc2VCb2R5IHsKICAgIHZhbCBjb250ZW50VHlwZSA9IGNvbnRlbnRUeXBlKCk/LnRvU3RyaW5nKCkKICAgIGlmIChjb250ZW50VHlwZSAhPSAiYXBwbGljYXRpb24vemlwIikgewogICAgICAgIHJldHVybiB0aGlzCiAgICB9CiAgICB2YWwgc291cmNlID0gWmlwSW5wdXRTdHJlYW0oYnl0ZVN0cmVhbSgpKS5hcHBseSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgbmV4dEVudHJ5CiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGNsb3NlKCkKICAgICAgICAgICAgdGhyb3cgZQogICAgICAgIH0KICAgIH0uc291cmNlKCkuYnVmZmVyKCkKICAgIHJldHVybiBSZWFsUmVzcG9uc2VCb2R5KG51bGwsIC0xLCBzb3VyY2UpCn0KCmZ1biBSZXF1ZXN0LkJ1aWxkZXIuYWRkSGVhZGVycyhoZWFkZXJzOiBNYXA8U3RyaW5nLCBTdHJpbmc+KSB7CiAgICBoZWFkZXJzLmZvckVhY2ggewogICAgICAgIGFkZEhlYWRlcihpdC5rZXksIGl0LnZhbHVlKQogICAgfQp9CgpmdW4gUmVxdWVzdC5CdWlsZGVyLmdldCh1cmw6IFN0cmluZywgcXVlcnlNYXA6IE1hcDxTdHJpbmcsIFN0cmluZz4sIGVuY29kZWQ6IEJvb2xlYW4gPSBmYWxzZSkgewogICAgdmFsIGh0dHBCdWlsZGVyID0gdXJsLnRvSHR0cFVybCgpLm5ld0J1aWxkZXIoKQogICAgcXVlcnlNYXAuZm9yRWFjaCB7CiAgICAgICAgaWYgKGVuY29kZWQpIHsKICAgICAgICAgICAgaHR0cEJ1aWxkZXIuYWRkRW5jb2RlZFF1ZXJ5UGFyYW1ldGVyKGl0LmtleSwgaXQudmFsdWUpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgaHR0cEJ1aWxkZXIuYWRkUXVlcnlQYXJhbWV0ZXIoaXQua2V5LCBpdC52YWx1ZSkKICAgICAgICB9CiAgICB9CiAgICB1cmwoaHR0cEJ1aWxkZXIuYnVpbGQoKSkKfQoKZnVuIFJlcXVlc3QuQnVpbGRlci5nZXQodXJsOiBTdHJpbmcsIGVuY29kZWRRdWVyeTogU3RyaW5nPykgewogICAgdmFsIGh0dHBCdWlsZGVyID0gdXJsLnRvSHR0cFVybCgpLm5ld0J1aWxkZXIoKQogICAgaHR0cEJ1aWxkZXIuZW5jb2RlZFF1ZXJ5KGVuY29kZWRRdWVyeSkKICAgIHVybChodHRwQnVpbGRlci5idWlsZCgpKQp9Cgpwcml2YXRlIHZhbCBmb3JtQ29udGVudFR5cGUgPSAiYXBwbGljYXRpb24veC13d3ctZm9ybS11cmxlbmNvZGVkIi50b01lZGlhVHlwZSgpCgpmdW4gUmVxdWVzdC5CdWlsZGVyLnBvc3RGb3JtKGVuY29kZWRGb3JtOiBTdHJpbmcpIHsKICAgIHBvc3QoZW5jb2RlZEZvcm0udG9SZXF1ZXN0Qm9keShmb3JtQ29udGVudFR5cGUpKQp9CgpAU3VwcHJlc3MoInVudXNlZCIpCmZ1biBSZXF1ZXN0LkJ1aWxkZXIucG9zdEZvcm0oZm9ybTogTWFwPFN0cmluZywgU3RyaW5nPiwgZW5jb2RlZDogQm9vbGVhbiA9IGZhbHNlKSB7CiAgICB2YWwgZm9ybUJvZHkgPSBGb3JtQm9keS5CdWlsZGVyKCkKICAgIGZvcm0uZm9yRWFjaCB7CiAgICAgICAgaWYgKGVuY29kZWQpIHsKICAgICAgICAgICAgZm9ybUJvZHkuYWRkRW5jb2RlZChpdC5rZXksIGl0LnZhbHVlKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGZvcm1Cb2R5LmFkZChpdC5rZXksIGl0LnZhbHVlKQogICAgICAgIH0KICAgIH0KICAgIHBvc3QoZm9ybUJvZHkuYnVpbGQoKSkKfQoKZnVuIFJlcXVlc3QuQnVpbGRlci5wb3N0TXVsdGlwYXJ0KHR5cGU6IFN0cmluZz8sIGZvcm06IE1hcDxTdHJpbmcsIEFueT4pIHsKICAgIHZhbCBtdWx0aXBhcnRCb2R5ID0gTXVsdGlwYXJ0Qm9keS5CdWlsZGVyKCkKICAgIHR5cGU/LmxldCB7CiAgICAgICAgbXVsdGlwYXJ0Qm9keS5zZXRUeXBlKHR5cGUudG9NZWRpYVR5cGUoKSkKICAgIH0KICAgIGZvcm0uZm9yRWFjaCB7CiAgICAgICAgd2hlbiAodmFsIHZhbHVlID0gaXQudmFsdWUpIHsKICAgICAgICAgICAgaXMgTWFwPCosICo+IC0+IHsKICAgICAgICAgICAgICAgIHZhbCBmaWxlTmFtZSA9IHZhbHVlWyJmaWxlTmFtZSJdIGFzIFN0cmluZwogICAgICAgICAgICAgICAgdmFsIGZpbGUgPSB2YWx1ZVsiZmlsZSJdCiAgICAgICAgICAgICAgICB2YWwgbWVkaWFUeXBlID0gKHZhbHVlWyJjb250ZW50VHlwZSJdIGFzPyBTdHJpbmcpPy50b01lZGlhVHlwZSgpCiAgICAgICAgICAgICAgICB2YWwgcmVxdWVzdEJvZHkgPSB3aGVuIChmaWxlKSB7CiAgICAgICAgICAgICAgICAgICAgaXMgRmlsZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIGZpbGUuYXNSZXF1ZXN0Qm9keShtZWRpYVR5cGUpCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICBpcyBCeXRlQXJyYXkgLT4gewogICAgICAgICAgICAgICAgICAgICAgICBmaWxlLnRvUmVxdWVzdEJvZHkobWVkaWFUeXBlKQogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgaXMgU3RyaW5nIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgZmlsZS50b1JlcXVlc3RCb2R5KG1lZGlhVHlwZSkKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgICAgICAgICBHU09OLnRvSnNvbihmaWxlKS50b1JlcXVlc3RCb2R5KG1lZGlhVHlwZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBtdWx0aXBhcnRCb2R5LmFkZEZvcm1EYXRhUGFydChpdC5rZXksIGZpbGVOYW1lLCByZXF1ZXN0Qm9keSkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgZWxzZSAtPiBtdWx0aXBhcnRCb2R5LmFkZEZvcm1EYXRhUGFydChpdC5rZXksIGl0LnZhbHVlLnRvU3RyaW5nKCkpCiAgICAgICAgfQogICAgfQogICAgcG9zdChtdWx0aXBhcnRCb2R5LmJ1aWxkKCkpCn0KCmZ1biBSZXF1ZXN0LkJ1aWxkZXIucG9zdEpzb24oanNvbjogU3RyaW5nPykgewogICAganNvbj8ubGV0IHsKICAgICAgICB2YWwgcmVxdWVzdEJvZHkgPSBqc29uLnRvUmVxdWVzdEJvZHkoImFwcGxpY2F0aW9uL2pzb247IGNoYXJzZXQ9VVRGLTgiLnRvTWVkaWFUeXBlKCkpCiAgICAgICAgcG9zdChyZXF1ZXN0Qm9keSkKICAgIH0KfQ==
+package io.legado.app.help.http
+
+import io.legado.app.utils.EncodingDetect
+import io.legado.app.utils.GSON
+import io.legado.app.utils.Utf8BomUtils
+import kotlinx.coroutines.suspendCancellableCoroutine
+import okhttp3.Call
+import okhttp3.Callback
+import okhttp3.FormBody
+import okhttp3.HttpUrl.Companion.toHttpUrl
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.MultipartBody
+import okhttp3.OkHttpClient
+import okhttp3.Request
+import okhttp3.RequestBody.Companion.asRequestBody
+import okhttp3.RequestBody.Companion.toRequestBody
+import okhttp3.Response
+import okhttp3.ResponseBody
+import okhttp3.internal.http.RealResponseBody
+import okio.buffer
+import okio.source
+import java.io.File
+import java.io.IOException
+import java.nio.charset.Charset
+import java.util.zip.ZipInputStream
+import kotlin.coroutines.resume
+import kotlin.coroutines.resumeWithException
+
+suspend fun OkHttpClient.newCallResponse(
+    retry: Int = 0,
+    builder: Request.Builder.() -> Unit
+): Response {
+    val requestBuilder = Request.Builder()
+    requestBuilder.apply(builder)
+    var response: Response? = null
+    for (i in 0..retry) {
+        response = newCall(requestBuilder.build()).await()
+        if (response.isSuccessful) {
+            return response
+        }
+    }
+    return response!!
+}
+
+suspend fun OkHttpClient.newCallResponseBody(
+    retry: Int = 0,
+    builder: Request.Builder.() -> Unit
+): ResponseBody {
+    return newCallResponse(retry, builder).body
+}
+
+suspend fun OkHttpClient.newCallStrResponse(
+    retry: Int = 0,
+    builder: Request.Builder.() -> Unit
+): StrResponse {
+    return newCallResponse(retry, builder).let {
+        StrResponse(it, it.body.text())
+    }
+}
+
+suspend fun Call.await(): Response = suspendCancellableCoroutine { block ->
+
+    block.invokeOnCancellation {
+        cancel()
+    }
+
+    enqueue(object : Callback {
+        override fun onFailure(call: Call, e: IOException) {
+            block.resumeWithException(e)
+        }
+
+        override fun onResponse(call: Call, response: Response) {
+            block.resume(response)
+        }
+    })
+
+}
+
+fun ResponseBody.text(encode: String? = null): String {
+    val responseBytes = Utf8BomUtils.removeUTF8BOM(bytes())
+    var charsetName: String? = encode
+
+    charsetName?.let {
+        return String(responseBytes, Charset.forName(charsetName))
+    }
+
+    //根据http头判断
+    contentType()?.charset()?.let { charset ->
+        return String(responseBytes, charset)
+    }
+
+    //根据内容判断
+    charsetName = EncodingDetect.getHtmlEncode(responseBytes)
+    return String(responseBytes, Charset.forName(charsetName))
+}
+
+fun ResponseBody.decompressed(): ResponseBody {
+    val contentType = contentType()?.toString()
+    if (contentType != "application/zip") {
+        return this
+    }
+    val source = ZipInputStream(byteStream()).apply {
+        try {
+            nextEntry
+        } catch (e: Exception) {
+            close()
+            throw e
+        }
+    }.source().buffer()
+    return RealResponseBody(null, -1, source)
+}
+
+fun Request.Builder.addHeaders(headers: Map<String, String>) {
+    headers.forEach {
+        addHeader(it.key, it.value)
+    }
+}
+
+fun Request.Builder.get(url: String, queryMap: Map<String, String>, encoded: Boolean = false) {
+    val httpBuilder = url.toHttpUrl().newBuilder()
+    queryMap.forEach {
+        if (encoded) {
+            httpBuilder.addEncodedQueryParameter(it.key, it.value)
+        } else {
+            httpBuilder.addQueryParameter(it.key, it.value)
+        }
+    }
+    url(httpBuilder.build())
+}
+
+fun Request.Builder.get(url: String, encodedQuery: String?) {
+    val httpBuilder = url.toHttpUrl().newBuilder()
+    httpBuilder.encodedQuery(encodedQuery)
+    url(httpBuilder.build())
+}
+
+private val formContentType = "application/x-www-form-urlencoded".toMediaType()
+
+fun Request.Builder.postForm(encodedForm: String) {
+    post(encodedForm.toRequestBody(formContentType))
+}
+
+@Suppress("unused")
+fun Request.Builder.postForm(form: Map<String, String>, encoded: Boolean = false) {
+    val formBody = FormBody.Builder()
+    form.forEach {
+        if (encoded) {
+            formBody.addEncoded(it.key, it.value)
+        } else {
+            formBody.add(it.key, it.value)
+        }
+    }
+    post(formBody.build())
+}
+
+fun Request.Builder.postMultipart(type: String?, form: Map<String, Any>) {
+    val multipartBody = MultipartBody.Builder()
+    type?.let {
+        multipartBody.setType(type.toMediaType())
+    }
+    form.forEach {
+        when (val value = it.value) {
+            is Map<*, *> -> {
+                val fileName = value["fileName"] as String
+                val file = value["file"]
+                val mediaType = (value["contentType"] as? String)?.toMediaType()
+                val requestBody = when (file) {
+                    is File -> {
+                        file.asRequestBody(mediaType)
+                    }
+
+                    is ByteArray -> {
+                        file.toRequestBody(mediaType)
+                    }
+
+                    is String -> {
+                        file.toRequestBody(mediaType)
+                    }
+
+                    else -> {
+                        GSON.toJson(file).toRequestBody(mediaType)
+                    }
+                }
+                multipartBody.addFormDataPart(it.key, fileName, requestBody)
+            }
+
+            else -> multipartBody.addFormDataPart(it.key, it.value.toString())
+        }
+    }
+    post(multipartBody.build())
+}
+
+fun Request.Builder.postJson(json: String?) {
+    json?.let {
+        val requestBody = json.toRequestBody("application/json; charset=UTF-8".toMediaType())
+        post(requestBody)
+    }
+}

@@ -1,1 +1,131 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAudXBkYXRlCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuUHJlZmVyS2V5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZnJvbUpzb25BcnJheQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRQcmVmQm9vbGVhbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRQcmVmSW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZTdHJpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHV0UHJlZkJvb2xlYW4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHV0UHJlZkludAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wdXRQcmVmU3RyaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnJlbW92ZVByZWYKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAoKb2JqZWN0IEFwcFVwZGF0ZUNvbmZpZyB7CgogICAgY29uc3QgdmFsIFNUUkFURUdZX0dJVEVFX1RIRU5fR0lUSFVCID0gImdpdGVlX3RoZW5fZ2l0aHViIgogICAgY29uc3QgdmFsIFNUUkFURUdZX0dJVEVFX09OTFkgPSAiZ2l0ZWVfb25seSIKICAgIGNvbnN0IHZhbCBTVFJBVEVHWV9HSVRIVUJfT05MWSA9ICJnaXRodWJfb25seSIKICAgIGNvbnN0IHZhbCBJTlRFUk5BTF9CRVRBX0tFWV9IRUFERVIgPSAiWC1Eb3dubG9hZC1LZXkiCgogICAgLy8g6ZiF6K+7WVUg6Ieq5bex55qE5pu05paw5LuT5bqT77yM5Y+R5biDIFJlbGVhc2Ug5pe2IEFQSyDpmYTku7bpnIDkv53mjIEgbGVnYWRvX2FwcF8854mI5pys5ZCNPl8854mI5pys56CBPi5hcGsg5ZG95ZCNCiAgICBjb25zdCB2YWwgVVBEQVRFX0dJVEhVQl9PV05FUiA9ICJMTExMSE8iCiAgICBjb25zdCB2YWwgVVBEQVRFX0dJVEhVQl9SRVBPID0gImxlZ2Fkby15dSIKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBVUkxfUExBQ0VIT0xERVIgPSAiXCR7dXJsfSIKCiAgICB2YXIgc3RyYXRlZ3k6IFN0cmluZwogICAgICAgIGdldCgpID0gd2hlbiAoYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LnVwZGF0ZVNvdXJjZVN0cmF0ZWd5LCBTVFJBVEVHWV9HSVRIVUJfT05MWSkpIHsKICAgICAgICAgICAgU1RSQVRFR1lfR0lURUVfT05MWSAtPiBTVFJBVEVHWV9HSVRFRV9PTkxZCiAgICAgICAgICAgIFNUUkFURUdZX0dJVEhVQl9PTkxZIC0+IFNUUkFURUdZX0dJVEhVQl9PTkxZCiAgICAgICAgICAgIGVsc2UgLT4gU1RSQVRFR1lfR0lURUVfVEhFTl9HSVRIVUIKICAgICAgICB9CiAgICAgICAgc2V0KHZhbHVlKSB7CiAgICAgICAgICAgIGFwcEN0eC5wdXRQcmVmU3RyaW5nKAogICAgICAgICAgICAgICAgUHJlZmVyS2V5LnVwZGF0ZVNvdXJjZVN0cmF0ZWd5LAogICAgICAgICAgICAgICAgd2hlbiAodmFsdWUpIHsKICAgICAgICAgICAgICAgICAgICBTVFJBVEVHWV9HSVRFRV9PTkxZIC0+IFNUUkFURUdZX0dJVEVFX09OTFkKICAgICAgICAgICAgICAgICAgICBTVFJBVEVHWV9HSVRIVUJfT05MWSAtPiBTVFJBVEVHWV9HSVRIVUJfT05MWQogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gU1RSQVRFR1lfR0lURUVfVEhFTl9HSVRIVUIKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKQogICAgICAgIH0KCiAgICB2YXIgZ2l0aHViUHJveHlUZW1wbGF0ZXM6IExpc3Q8U3RyaW5nPgogICAgICAgIGdldCgpIHsKICAgICAgICAgICAgdmFsIHJhdyA9IGFwcEN0eC5nZXRQcmVmU3RyaW5nKFByZWZlcktleS51cGRhdGVHaXRodWJQcm94eVRlbXBsYXRlcykub3JFbXB0eSgpCiAgICAgICAgICAgIHJldHVybiBHU09OLmZyb21Kc29uQXJyYXk8U3RyaW5nPihyYXcpCiAgICAgICAgICAgICAgICAuZ2V0T3JEZWZhdWx0KGVtcHR5TGlzdCgpKQogICAgICAgICAgICAgICAgLm1hcCB7IGl0LnRyaW0oKSB9CiAgICAgICAgICAgICAgICAuZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgICAgIC5kaXN0aW5jdCgpCiAgICAgICAgfQogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICB2YWwgbm9ybWFsaXplZCA9IHZhbHVlCiAgICAgICAgICAgICAgICAubWFwIHsgaXQudHJpbSgpIH0KICAgICAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICAgICAgLmRpc3RpbmN0KCkKICAgICAgICAgICAgYXBwQ3R4LnB1dFByZWZTdHJpbmcoUHJlZmVyS2V5LnVwZGF0ZUdpdGh1YlByb3h5VGVtcGxhdGVzLCBHU09OLnRvSnNvbihub3JtYWxpemVkKSkKICAgICAgICAgICAgaWYgKGdpdGh1YlByb3h5SW5kZXggPj0gbm9ybWFsaXplZC5zaXplKSB7CiAgICAgICAgICAgICAgICBnaXRodWJQcm94eUluZGV4ID0gLTEKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICB2YXIgZ2l0aHViUHJveHlJbmRleDogSW50CiAgICAgICAgZ2V0KCkgPSBhcHBDdHguZ2V0UHJlZkludChQcmVmZXJLZXkudXBkYXRlR2l0aHViUHJveHlJbmRleCwgLTEpCiAgICAgICAgc2V0KHZhbHVlKSA9IGFwcEN0eC5wdXRQcmVmSW50KFByZWZlcktleS51cGRhdGVHaXRodWJQcm94eUluZGV4LCB2YWx1ZSkKCiAgICB2YWwgc2VsZWN0ZWRHaXRodWJQcm94eVRlbXBsYXRlOiBTdHJpbmc/CiAgICAgICAgZ2V0KCkgPSBnaXRodWJQcm94eVRlbXBsYXRlcy5nZXRPck51bGwoZ2l0aHViUHJveHlJbmRleCkKCiAgICB2YXIgaW50ZXJuYWxCZXRhRW5hYmxlZDogQm9vbGVhbgogICAgICAgIGdldCgpID0gYXBwQ3R4LmdldFByZWZCb29sZWFuKFByZWZlcktleS5pbnRlcm5hbEJldGFVcGRhdGVFbmFibGVkLCBmYWxzZSkKICAgICAgICBzZXQodmFsdWUpID0gYXBwQ3R4LnB1dFByZWZCb29sZWFuKFByZWZlcktleS5pbnRlcm5hbEJldGFVcGRhdGVFbmFibGVkLCB2YWx1ZSkKCiAgICB2YXIgaW50ZXJuYWxCZXRhVXJsOiBTdHJpbmc/CiAgICAgICAgZ2V0KCkgPSBhcHBDdHguZ2V0UHJlZlN0cmluZyhQcmVmZXJLZXkuaW50ZXJuYWxCZXRhVXBkYXRlVXJsKQogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICB2YWwgbm9ybWFsaXplZCA9IHZhbHVlPy50cmltKCkub3JFbXB0eSgpCiAgICAgICAgICAgIGlmIChub3JtYWxpemVkLmlzQmxhbmsoKSkgewogICAgICAgICAgICAgICAgYXBwQ3R4LnJlbW92ZVByZWYoUHJlZmVyS2V5LmludGVybmFsQmV0YVVwZGF0ZVVybCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGFwcEN0eC5wdXRQcmVmU3RyaW5nKFByZWZlcktleS5pbnRlcm5hbEJldGFVcGRhdGVVcmwsIG5vcm1hbGl6ZWQpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgdmFyIGludGVybmFsQmV0YUtleTogU3RyaW5nPwogICAgICAgIGdldCgpID0gYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LmludGVybmFsQmV0YVVwZGF0ZUtleSkKICAgICAgICBzZXQodmFsdWUpIHsKICAgICAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSB2YWx1ZT8udHJpbSgpLm9yRW1wdHkoKQogICAgICAgICAgICBpZiAobm9ybWFsaXplZC5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgICAgIGFwcEN0eC5yZW1vdmVQcmVmKFByZWZlcktleS5pbnRlcm5hbEJldGFVcGRhdGVLZXkpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBhcHBDdHgucHV0UHJlZlN0cmluZyhQcmVmZXJLZXkuaW50ZXJuYWxCZXRhVXBkYXRlS2V5LCBub3JtYWxpemVkKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIHZhbCBpbnRlcm5hbEJldGFDb25maWd1cmVkOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBpbnRlcm5hbEJldGFFbmFibGVkICYmCiAgICAgICAgICAgICFpbnRlcm5hbEJldGFVcmwuaXNOdWxsT3JCbGFuaygpICYmCiAgICAgICAgICAgICFpbnRlcm5hbEJldGFLZXkuaXNOdWxsT3JCbGFuaygpCgogICAgdmFsIGludGVybmFsQmV0YUhlYWRlcnM6IE1hcDxTdHJpbmcsIFN0cmluZz4KICAgICAgICBnZXQoKSA9IGludGVybmFsQmV0YUtleQogICAgICAgICAgICA/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgID8ubGV0IHsgbWFwT2YoSU5URVJOQUxfQkVUQV9LRVlfSEVBREVSIHRvIGl0KSB9CiAgICAgICAgICAgID86IGVtcHR5TWFwKCkKCiAgICBmdW4gYXBwbHlHaXRodWJQcm94eSh1cmw6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIHRlbXBsYXRlID0gc2VsZWN0ZWRHaXRodWJQcm94eVRlbXBsYXRlPy50cmltKCkub3JFbXB0eSgpCiAgICAgICAgaWYgKHRlbXBsYXRlLmlzQmxhbmsoKSkgcmV0dXJuIHVybAogICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAgdGVtcGxhdGUuY29udGFpbnMoVVJMX1BMQUNFSE9MREVSKSAtPiB0ZW1wbGF0ZS5yZXBsYWNlKFVSTF9QTEFDRUhPTERFUiwgdXJsKQogICAgICAgICAgICB0ZW1wbGF0ZS5jb250YWlucygie3VybH0iKSAtPiB0ZW1wbGF0ZS5yZXBsYWNlKCJ7dXJsfSIsIHVybCkKICAgICAgICAgICAgZWxzZSAtPiB0ZW1wbGF0ZS50cmltRW5kKCcvJykgKyAiLyIgKyB1cmwKICAgICAgICB9CiAgICB9CgogICAgZnVuIHN0cmF0ZWd5TGFiZWwoY29udGV4dDogQ29udGV4dCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHdoZW4gKHN0cmF0ZWd5KSB7CiAgICAgICAgICAgIFNUUkFURUdZX0dJVEVFX09OTFkgLT4gIuWPquS9v+eUqCBHaXRlZSIKICAgICAgICAgICAgU1RSQVRFR1lfR0lUSFVCX09OTFkgLT4gIuWPquS9v+eUqCBHaXRIdWIiCiAgICAgICAgICAgIGVsc2UgLT4gIkdpdGVlIOS8mOWFiO+8jOWksei0peWQjiBHaXRIdWIiCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzdW1tYXJ5KGNvbnRleHQ6IENvbnRleHQpOiBTdHJpbmcgewogICAgICAgIHZhbCBwcm94eSA9IHNlbGVjdGVkR2l0aHViUHJveHlUZW1wbGF0ZQogICAgICAgICAgICA/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgID8ubGV0IHsgIu+8jEdpdEh1YiDku6PnkIblt7LlkK/nlKgiIH0KICAgICAgICAgICAgLm9yRW1wdHkoKQogICAgICAgIHJldHVybiBzdHJhdGVneUxhYmVsKGNvbnRleHQpICsgcHJveHkKICAgIH0KfQo=
+package io.legado.app.help.update
+
+import android.content.Context
+import io.legado.app.constant.PreferKey
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonArray
+import io.legado.app.utils.getPrefBoolean
+import io.legado.app.utils.getPrefInt
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.putPrefBoolean
+import io.legado.app.utils.putPrefInt
+import io.legado.app.utils.putPrefString
+import io.legado.app.utils.removePref
+import splitties.init.appCtx
+
+object AppUpdateConfig {
+
+    const val STRATEGY_GITEE_THEN_GITHUB = "gitee_then_github"
+    const val STRATEGY_GITEE_ONLY = "gitee_only"
+    const val STRATEGY_GITHUB_ONLY = "github_only"
+    const val INTERNAL_BETA_KEY_HEADER = "X-Download-Key"
+
+    private const val URL_PLACEHOLDER = "\${url}"
+
+    var strategy: String
+        get() = when (appCtx.getPrefString(PreferKey.updateSourceStrategy, STRATEGY_GITEE_THEN_GITHUB)) {
+            STRATEGY_GITEE_ONLY -> STRATEGY_GITEE_ONLY
+            STRATEGY_GITHUB_ONLY -> STRATEGY_GITHUB_ONLY
+            else -> STRATEGY_GITEE_THEN_GITHUB
+        }
+        set(value) {
+            appCtx.putPrefString(
+                PreferKey.updateSourceStrategy,
+                when (value) {
+                    STRATEGY_GITEE_ONLY -> STRATEGY_GITEE_ONLY
+                    STRATEGY_GITHUB_ONLY -> STRATEGY_GITHUB_ONLY
+                    else -> STRATEGY_GITEE_THEN_GITHUB
+                }
+            )
+        }
+
+    var githubProxyTemplates: List<String>
+        get() {
+            val raw = appCtx.getPrefString(PreferKey.updateGithubProxyTemplates).orEmpty()
+            return GSON.fromJsonArray<String>(raw)
+                .getOrDefault(emptyList())
+                .map { it.trim() }
+                .filter { it.isNotBlank() }
+                .distinct()
+        }
+        set(value) {
+            val normalized = value
+                .map { it.trim() }
+                .filter { it.isNotBlank() }
+                .distinct()
+            appCtx.putPrefString(PreferKey.updateGithubProxyTemplates, GSON.toJson(normalized))
+            if (githubProxyIndex >= normalized.size) {
+                githubProxyIndex = -1
+            }
+        }
+
+    var githubProxyIndex: Int
+        get() = appCtx.getPrefInt(PreferKey.updateGithubProxyIndex, -1)
+        set(value) = appCtx.putPrefInt(PreferKey.updateGithubProxyIndex, value)
+
+    val selectedGithubProxyTemplate: String?
+        get() = githubProxyTemplates.getOrNull(githubProxyIndex)
+
+    var internalBetaEnabled: Boolean
+        get() = appCtx.getPrefBoolean(PreferKey.internalBetaUpdateEnabled, false)
+        set(value) = appCtx.putPrefBoolean(PreferKey.internalBetaUpdateEnabled, value)
+
+    var internalBetaUrl: String?
+        get() = appCtx.getPrefString(PreferKey.internalBetaUpdateUrl)
+        set(value) {
+            val normalized = value?.trim().orEmpty()
+            if (normalized.isBlank()) {
+                appCtx.removePref(PreferKey.internalBetaUpdateUrl)
+            } else {
+                appCtx.putPrefString(PreferKey.internalBetaUpdateUrl, normalized)
+            }
+        }
+
+    var internalBetaKey: String?
+        get() = appCtx.getPrefString(PreferKey.internalBetaUpdateKey)
+        set(value) {
+            val normalized = value?.trim().orEmpty()
+            if (normalized.isBlank()) {
+                appCtx.removePref(PreferKey.internalBetaUpdateKey)
+            } else {
+                appCtx.putPrefString(PreferKey.internalBetaUpdateKey, normalized)
+            }
+        }
+
+    val internalBetaConfigured: Boolean
+        get() = internalBetaEnabled &&
+            !internalBetaUrl.isNullOrBlank() &&
+            !internalBetaKey.isNullOrBlank()
+
+    val internalBetaHeaders: Map<String, String>
+        get() = internalBetaKey
+            ?.takeIf { it.isNotBlank() }
+            ?.let { mapOf(INTERNAL_BETA_KEY_HEADER to it) }
+            ?: emptyMap()
+
+    fun applyGithubProxy(url: String): String {
+        val template = selectedGithubProxyTemplate?.trim().orEmpty()
+        if (template.isBlank()) return url
+        return when {
+            template.contains(URL_PLACEHOLDER) -> template.replace(URL_PLACEHOLDER, url)
+            template.contains("{url}") -> template.replace("{url}", url)
+            else -> template.trimEnd('/') + "/" + url
+        }
+    }
+
+    fun strategyLabel(context: Context): String {
+        return when (strategy) {
+            STRATEGY_GITEE_ONLY -> "只使用 Gitee"
+            STRATEGY_GITHUB_ONLY -> "只使用 GitHub"
+            else -> "Gitee 优先，失败后 GitHub"
+        }
+    }
+
+    fun summary(context: Context): String {
+        val proxy = selectedGithubProxyTemplate
+            ?.takeIf { it.isNotBlank() }
+            ?.let { "，GitHub 代理已启用" }
+            .orEmpty()
+        return strategyLabel(context) + proxy
+    }
+}

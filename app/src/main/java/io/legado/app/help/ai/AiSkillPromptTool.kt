@@ -1,1 +1,113 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLm1haW4uYWkuQWlTa2lsbENvbmZpZwppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdAoKb2JqZWN0IEFpU2tpbGxQcm9tcHRUb29sIHsKCiAgICBjb25zdCB2YWwgVE9PTF9MT0FEX1NLSUxMID0gImxvYWRfYWlfc2tpbGwiCgogICAgZnVuIHJlc29sdmVkVG9vbHMoYWN0aXZlU2tpbGxzOiBMaXN0PEFpU2tpbGxDb25maWc+KTogTGlzdDxBaVJlc29sdmVkVG9vbD4gewogICAgICAgIHZhbCBza2lsbHMgPSBhY3RpdmVTa2lsbHMKICAgICAgICAgICAgLmZpbHRlciB7IGl0LmVuYWJsZWQgfQogICAgICAgICAgICAuZGlzdGluY3RCeSB7IGl0LmlkIH0KICAgICAgICBpZiAoc2tpbGxzLmlzRW1wdHkoKSkgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICAgICAgcmV0dXJuIGxpc3RPZigKICAgICAgICAgICAgQWlSZXNvbHZlZFRvb2woVE9PTF9MT0FEX1NLSUxMLCBsb2FkU2tpbGxEZWZpbml0aW9uKCkpIHsgYXJncyAtPgogICAgICAgICAgICAgICAgbG9hZFNraWxsKGFyZ3MsIHNraWxscykKICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KCiAgICBmdW4gY2F0YWxvZ1Byb21wdChhY3RpdmVTa2lsbHM6IExpc3Q8QWlTa2lsbENvbmZpZz4pOiBTdHJpbmcgewogICAgICAgIHZhbCBza2lsbHMgPSBhY3RpdmVTa2lsbHMKICAgICAgICAgICAgLmZpbHRlciB7IGl0LmVuYWJsZWQgfQogICAgICAgICAgICAuZGlzdGluY3RCeSB7IGl0LmlkIH0KICAgICAgICBpZiAoc2tpbGxzLmlzRW1wdHkoKSkgcmV0dXJuICIiCiAgICAgICAgcmV0dXJuIGJ1aWxkU3RyaW5nIHsKICAgICAgICAgICAgYXBwZW5kKCJBZ2VudCBza2lsbHMgYXJlIGF2YWlsYWJsZSBmb3IgdGhpcyB3aW5kb3csIGJ1dCB0aGVpciBmdWxsIFNLSUxMLm1kIGNvbnRlbnQgaXMgbm90IHByZWxvYWRlZC5cbiIpCiAgICAgICAgICAgIGFwcGVuZCgiVXNlIHRoZSBsb2FkX2FpX3NraWxsIHRvb2wgb25seSB3aGVuIGEgc2tpbGwgaXMgcmVsZXZhbnQgdG8gdGhlIGN1cnJlbnQgdGFzaywgdGhlbiBmb2xsb3cgdGhlIHJldHVybmVkIHByb21wdCBhcyB3b3JrZmxvdyBpbnN0cnVjdGlvbnMuXG4iKQogICAgICAgICAgICBhcHBlbmQoIlNjcmlwdHMgYXJlIG5vdCBzdXBwb3J0ZWQgaW4gdGhpcyBhcHA7IHNraWxsIGNvbnRlbnQgaXMgcHJvbXB0L2luc3RydWN0aW9uIHRleHQgb25seS5cbiIpCiAgICAgICAgICAgIGFwcGVuZCgiQXZhaWxhYmxlIHNraWxsczpcbiIpCiAgICAgICAgICAgIHNraWxscy5mb3JFYWNoIHsgc2tpbGwgLT4KICAgICAgICAgICAgICAgIGFwcGVuZCgiLSBpZDogIikuYXBwZW5kKHNraWxsLmlkKQogICAgICAgICAgICAgICAgICAgIC5hcHBlbmQoIlxuICBuYW1lOiAiKS5hcHBlbmQoc2tpbGwubmFtZS5pZkJsYW5rIHsgIlNraWxsIiB9KQogICAgICAgICAgICAgICAgaWYgKHNraWxsLmRlc2NyaXB0aW9uLmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICAgICAgICAgIGFwcGVuZCgiXG4gIGRlc2NyaXB0aW9uOiAiKS5hcHBlbmQoc2tpbGwuZGVzY3JpcHRpb24pCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoc2tpbGwuc291cmNlVXJsLmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICAgICAgICAgIGFwcGVuZCgiXG4gIHNvdXJjZTogIikuYXBwZW5kKHNraWxsLnNvdXJjZVVybCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGFwcGVuZCgiXG4iKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBjYXRhbG9nVG9rZW5UZXh0KGFjdGl2ZVNraWxsczogTGlzdDxBaVNraWxsQ29uZmlnPik6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGFjdGl2ZVNraWxscwogICAgICAgICAgICAuZmlsdGVyIHsgaXQuZW5hYmxlZCB9CiAgICAgICAgICAgIC5kaXN0aW5jdEJ5IHsgaXQuaWQgfQogICAgICAgICAgICAuam9pblRvU3RyaW5nKHNlcGFyYXRvciA9ICJcbiIpIHsgc2tpbGwgLT4KICAgICAgICAgICAgICAgIGxpc3RPZihza2lsbC5pZCwgc2tpbGwubmFtZSwgc2tpbGwuZGVzY3JpcHRpb24sIHNraWxsLnNvdXJjZVVybCkKICAgICAgICAgICAgICAgICAgICAuZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgICAgICAgICAuam9pblRvU3RyaW5nKCIgIikKICAgICAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxvYWRTa2lsbChhcmdzOiBKU09OT2JqZWN0PywgYWN0aXZlU2tpbGxzOiBMaXN0PEFpU2tpbGxDb25maWc+KTogU3RyaW5nIHsKICAgICAgICBhcmdzID86IHJldHVybiBlcnJvcigibWlzc2luZyBhcmd1bWVudHMiKQogICAgICAgIHZhbCBza2lsbElkID0gYXJncy5vcHRTdHJpbmcoInNraWxsSWQiKS50cmltKCkKICAgICAgICB2YWwgbmFtZSA9IGFyZ3Mub3B0U3RyaW5nKCJuYW1lIikudHJpbSgpCiAgICAgICAgaWYgKHNraWxsSWQuaXNCbGFuaygpICYmIG5hbWUuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHJldHVybiBlcnJvcigic2tpbGxJZCBvciBuYW1lIGlzIHJlcXVpcmVkIikKICAgICAgICB9CiAgICAgICAgdmFsIHNraWxsID0gYWN0aXZlU2tpbGxzCiAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5lbmFibGVkIH0KICAgICAgICAgICAgLmZpcnN0T3JOdWxsIHsgc2tpbGwgLT4KICAgICAgICAgICAgICAgIHNraWxsLmlkID09IHNraWxsSWQgfHwKICAgICAgICAgICAgICAgICAgICAgICAgKG5hbWUuaXNOb3RCbGFuaygpICYmIHNraWxsLm5hbWUuZXF1YWxzKG5hbWUsIGlnbm9yZUNhc2UgPSB0cnVlKSkKICAgICAgICAgICAgfQogICAgICAgICAgICA/OiByZXR1cm4gZXJyb3IoInNraWxsIGlzIG5vdCBhdmFpbGFibGUgaW4gdGhpcyB3aW5kb3ciKQogICAgICAgIHJldHVybiBKU09OT2JqZWN0KCkKICAgICAgICAgICAgLnB1dCgib2siLCB0cnVlKQogICAgICAgICAgICAucHV0KCJza2lsbElkIiwgc2tpbGwuaWQpCiAgICAgICAgICAgIC5wdXQoIm5hbWUiLCBza2lsbC5uYW1lKQogICAgICAgICAgICAucHV0KCJkZXNjcmlwdGlvbiIsIHNraWxsLmRlc2NyaXB0aW9uKQogICAgICAgICAgICAucHV0KCJzb3VyY2VVcmwiLCBza2lsbC5zb3VyY2VVcmwpCiAgICAgICAgICAgIC5wdXQoImNvbnRlbnQiLCBza2lsbC5jb250ZW50KQogICAgICAgICAgICAucHV0KCJzY3JpcHRzU3VwcG9ydGVkIiwgZmFsc2UpCiAgICAgICAgICAgIC50b1N0cmluZygpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbG9hZFNraWxsRGVmaW5pdGlvbigpOiBKU09OT2JqZWN0IHsKICAgICAgICByZXR1cm4gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgcHV0KCJ0eXBlIiwgImZ1bmN0aW9uIikKICAgICAgICAgICAgcHV0KCJmdW5jdGlvbiIsIEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgICAgICBwdXQoIm5hbWUiLCBUT09MX0xPQURfU0tJTEwpCiAgICAgICAgICAgICAgICBwdXQoCiAgICAgICAgICAgICAgICAgICAgImRlc2NyaXB0aW9uIiwKICAgICAgICAgICAgICAgICAgICAiTG9hZCBvbmUgc2VsZWN0ZWQgQUkgc2tpbGwgcHJvbXB0IG9uIGRlbWFuZC4gVXNlIG9ubHkgd2hlbiB0aGUgc2tpbGwgaXMgcmVsZXZhbnQuIFNjcmlwdHMgYXJlIG5vdCBzdXBwb3J0ZWQ7IHJldHVybmVkIGNvbnRlbnQgaXMgaW5zdHJ1Y3Rpb24gdGV4dC4iCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBwdXQoInBhcmFtZXRlcnMiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJvYmplY3QiKQogICAgICAgICAgICAgICAgICAgIHB1dCgicHJvcGVydGllcyIsIEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgic2tpbGxJZCIsIEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwdXQoInR5cGUiLCAic3RyaW5nIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgiZGVzY3JpcHRpb24iLCAiU2tpbGwgaWQgZnJvbSB0aGUgYXZhaWxhYmxlIHNraWxsIGNhdGFsb2cuIikKICAgICAgICAgICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJuYW1lIiwgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJzdHJpbmciKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJkZXNjcmlwdGlvbiIsICJTa2lsbCBuYW1lIGZyb20gdGhlIGF2YWlsYWJsZSBza2lsbCBjYXRhbG9nLiIpCiAgICAgICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgICAgICBwdXQoImFkZGl0aW9uYWxQcm9wZXJ0aWVzIiwgZmFsc2UpCiAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICB9KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBlcnJvcihtZXNzYWdlOiBTdHJpbmcpID0gSlNPTk9iamVjdCgpCiAgICAgICAgLnB1dCgib2siLCBmYWxzZSkKICAgICAgICAucHV0KCJlcnJvciIsIG1lc3NhZ2UpCiAgICAgICAgLnRvU3RyaW5nKCkKfQo=
+package io.legado.app.help.ai
+
+import io.legado.app.ui.main.ai.AiSkillConfig
+import org.json.JSONObject
+
+object AiSkillPromptTool {
+
+    const val TOOL_LOAD_SKILL = "load_ai_skill"
+
+    fun resolvedTools(activeSkills: List<AiSkillConfig>): List<AiResolvedTool> {
+        val skills = activeSkills
+            .filter { it.enabled }
+            .distinctBy { it.id }
+        if (skills.isEmpty()) return emptyList()
+        return listOf(
+            AiResolvedTool(TOOL_LOAD_SKILL, loadSkillDefinition()) { args ->
+                loadSkill(args, skills)
+            }
+        )
+    }
+
+    fun catalogPrompt(activeSkills: List<AiSkillConfig>): String {
+        val skills = activeSkills
+            .filter { it.enabled }
+            .distinctBy { it.id }
+        if (skills.isEmpty()) return ""
+        return buildString {
+            append("Agent skills are available for this window, but their full SKILL.md content is not preloaded.\n")
+            append("Use the load_ai_skill tool only when a skill is relevant to the current task, then follow the returned prompt as workflow instructions.\n")
+            append("Scripts are not supported in this app; skill content is prompt/instruction text only.\n")
+            append("Available skills:\n")
+            skills.forEach { skill ->
+                append("- id: ").append(skill.id)
+                    .append("\n  name: ").append(skill.name.ifBlank { "Skill" })
+                if (skill.description.isNotBlank()) {
+                    append("\n  description: ").append(skill.description)
+                }
+                if (skill.sourceUrl.isNotBlank()) {
+                    append("\n  source: ").append(skill.sourceUrl)
+                }
+                append("\n")
+            }
+        }
+    }
+
+    fun catalogTokenText(activeSkills: List<AiSkillConfig>): String {
+        return activeSkills
+            .filter { it.enabled }
+            .distinctBy { it.id }
+            .joinToString(separator = "\n") { skill ->
+                listOf(skill.id, skill.name, skill.description, skill.sourceUrl)
+                    .filter { it.isNotBlank() }
+                    .joinToString(" ")
+            }
+    }
+
+    private fun loadSkill(args: JSONObject?, activeSkills: List<AiSkillConfig>): String {
+        args ?: return error("missing arguments")
+        val skillId = args.optString("skillId").trim()
+        val name = args.optString("name").trim()
+        if (skillId.isBlank() && name.isBlank()) {
+            return error("skillId or name is required")
+        }
+        val skill = activeSkills
+            .filter { it.enabled }
+            .firstOrNull { skill ->
+                skill.id == skillId ||
+                        (name.isNotBlank() && skill.name.equals(name, ignoreCase = true))
+            }
+            ?: return error("skill is not available in this window")
+        return JSONObject()
+            .put("ok", true)
+            .put("skillId", skill.id)
+            .put("name", skill.name)
+            .put("description", skill.description)
+            .put("sourceUrl", skill.sourceUrl)
+            .put("content", skill.content)
+            .put("scriptsSupported", false)
+            .toString()
+    }
+
+    private fun loadSkillDefinition(): JSONObject {
+        return JSONObject().apply {
+            put("type", "function")
+            put("function", JSONObject().apply {
+                put("name", TOOL_LOAD_SKILL)
+                put(
+                    "description",
+                    "Load one selected AI skill prompt on demand. Use only when the skill is relevant. Scripts are not supported; returned content is instruction text."
+                )
+                put("parameters", JSONObject().apply {
+                    put("type", "object")
+                    put("properties", JSONObject().apply {
+                        put("skillId", JSONObject().apply {
+                            put("type", "string")
+                            put("description", "Skill id from the available skill catalog.")
+                        })
+                        put("name", JSONObject().apply {
+                            put("type", "string")
+                            put("description", "Skill name from the available skill catalog.")
+                        })
+                    })
+                    put("additionalProperties", false)
+                })
+            })
+        }
+    }
+
+    private fun error(message: String) = JSONObject()
+        .put("ok", false)
+        .put("error", message)
+        .toString()
+}

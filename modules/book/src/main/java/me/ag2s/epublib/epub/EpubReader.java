@@ -1,1 +1,186 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZXB1YjsKCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nOwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBvcmcudzNjLmRvbS5Eb2N1bWVudDsKaW1wb3J0IG9yZy53M2MuZG9tLkVsZW1lbnQ7CgppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsKaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW07CmltcG9ydCBqYXZhLnV0aWwuQXJyYXlzOwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuemlwLlppcEZpbGU7CmltcG9ydCBqYXZhLnV0aWwuemlwLlppcElucHV0U3RyZWFtOwoKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5Db25zdGFudHM7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIuZG9tYWluLkVwdWJCb29rOwppbXBvcnQgbWUuYWcycy5lcHVibGliLmRvbWFpbi5NZWRpYVR5cGU7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIuZG9tYWluLk1lZGlhVHlwZXM7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIuZG9tYWluLlJlc291cmNlOwppbXBvcnQgbWUuYWcycy5lcHVibGliLmRvbWFpbi5SZXNvdXJjZXM7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC5SZXNvdXJjZVV0aWw7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC5TdHJpbmdVdGlsOwppbXBvcnQgbWUuYWcycy5lcHVibGliLnV0aWwuemlwLkFuZHJvaWRaaXBGaWxlOwppbXBvcnQgbWUuYWcycy5lcHVibGliLnV0aWwuemlwLlppcEZpbGVXcmFwcGVyOwoKLyoqCiAqIFJlYWRzIGFuIGVwdWIgZmlsZS4KICoKICogQGF1dGhvciBwYXVsCiAqLwpAU3VwcHJlc3NXYXJuaW5ncygiQUxMIikKcHVibGljIGNsYXNzIEVwdWJSZWFkZXIgewoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBUQUcgPSBFcHViUmVhZGVyLmNsYXNzLmdldE5hbWUoKTsKICAgIHByaXZhdGUgZmluYWwgQm9va1Byb2Nlc3NvciBib29rUHJvY2Vzc29yID0gQm9va1Byb2Nlc3Nvci5JREVOVElUWV9CT09LUFJPQ0VTU09SOwoKICAgIHB1YmxpYyBFcHViQm9vayByZWFkRXB1YihJbnB1dFN0cmVhbSBpbikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICByZXR1cm4gcmVhZEVwdWIoaW4sIENvbnN0YW50cy5DSEFSQUNURVJfRU5DT0RJTkcpOwogICAgfQoKICAgIHB1YmxpYyBFcHViQm9vayByZWFkRXB1YihaaXBJbnB1dFN0cmVhbSBpbikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICByZXR1cm4gcmVhZEVwdWIoaW4sIENvbnN0YW50cy5DSEFSQUNURVJfRU5DT0RJTkcpOwogICAgfQoKICAgIHB1YmxpYyBFcHViQm9vayByZWFkRXB1YihaaXBGaWxlIHppcGZpbGUpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgcmV0dXJuIHJlYWRFcHViKHppcGZpbGUsIENvbnN0YW50cy5DSEFSQUNURVJfRU5DT0RJTkcpOwogICAgfQoKICAgIC8qKgogICAgICogUmVhZCBlcHViIGZyb20gaW5wdXRzdHJlYW0KICAgICAqCiAgICAgKiBAcGFyYW0gaW4gICAgICAgdGhlIGlucHV0c3RyZWFtIGZyb20gd2hpY2ggdG8gcmVhZCB0aGUgZXB1YgogICAgICogQHBhcmFtIGVuY29kaW5nIHRoZSBlbmNvZGluZyB0byB1c2UgZm9yIHRoZSBodG1sIGZpbGVzIHdpdGhpbiB0aGUgZXB1YgogICAgICogQHJldHVybiB0aGUgQm9vayBhcyByZWFkIGZyb20gdGhlIGlucHV0c3RyZWFtCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uIElPRXhjZXB0aW9uCiAgICAgKi8KICAgIHB1YmxpYyBFcHViQm9vayByZWFkRXB1YihJbnB1dFN0cmVhbSBpbiwgU3RyaW5nIGVuY29kaW5nKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHJldHVybiByZWFkRXB1YihuZXcgWmlwSW5wdXRTdHJlYW0oaW4pLCBlbmNvZGluZyk7CiAgICB9CgoKICAgIC8qKgogICAgICogUmVhZHMgdGhpcyBFUFVCIHdpdGhvdXQgbG9hZGluZyBhbnkgcmVzb3VyY2VzIGludG8gbWVtb3J5LgogICAgICoKICAgICAqIEBwYXJhbSB6aXBGaWxlICB0aGUgZmlsZSB0byBsb2FkCiAgICAgKiBAcGFyYW0gZW5jb2RpbmcgdGhlIGVuY29kaW5nIGZvciBYSFRNTCBmaWxlcwogICAgICogQHJldHVybiB0aGlzIEJvb2sgd2l0aG91dCBsb2FkaW5nIGFsbCByZXNvdXJjZXMgaW50byBtZW1vcnkuCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uIElPRXhjZXB0aW9uCiAgICAgKi8KICAgIHB1YmxpYyBFcHViQm9vayByZWFkRXB1YkxhenkoQE5vbk51bGwgWmlwRmlsZSB6aXBGaWxlLCBATm9uTnVsbCBTdHJpbmcgZW5jb2RpbmcpCiAgICAgICAgICAgIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgcmV0dXJuIHJlYWRFcHViTGF6eSh6aXBGaWxlLCBlbmNvZGluZywgQXJyYXlzLmFzTGlzdChNZWRpYVR5cGVzLm1lZGlhVHlwZXMpKTsKICAgIH0KCiAgICBwdWJsaWMgRXB1YkJvb2sgcmVhZEVwdWJMYXp5KEBOb25OdWxsIEFuZHJvaWRaaXBGaWxlIHppcEZpbGUsIEBOb25OdWxsIFN0cmluZyBlbmNvZGluZykKICAgICAgICAgICAgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICByZXR1cm4gcmVhZEVwdWJMYXp5KHppcEZpbGUsIGVuY29kaW5nLCBBcnJheXMuYXNMaXN0KE1lZGlhVHlwZXMubWVkaWFUeXBlcykpOwogICAgfQoKICAgIHB1YmxpYyBFcHViQm9vayByZWFkRXB1YihATm9uTnVsbCBaaXBJbnB1dFN0cmVhbSBpbiwgQE5vbk51bGwgU3RyaW5nIGVuY29kaW5nKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHJldHVybiByZWFkRXB1YihSZXNvdXJjZXNMb2FkZXIubG9hZFJlc291cmNlcyhpbiwgZW5jb2RpbmcpKTsKICAgIH0KCiAgICBwdWJsaWMgRXB1YkJvb2sgcmVhZEVwdWIoWmlwRmlsZSBpbiwgU3RyaW5nIGVuY29kaW5nKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHJldHVybiByZWFkRXB1YihSZXNvdXJjZXNMb2FkZXIubG9hZFJlc291cmNlcyhuZXcgWmlwRmlsZVdyYXBwZXIoaW4pLCBlbmNvZGluZykpOwogICAgfQoKICAgIC8qKgogICAgICogUmVhZHMgdGhpcyBFUFVCIHdpdGhvdXQgbG9hZGluZyBhbGwgcmVzb3VyY2VzIGludG8gbWVtb3J5LgogICAgICoKICAgICAqIEBwYXJhbSB6aXBGaWxlICAgICAgICAgdGhlIGZpbGUgdG8gbG9hZAogICAgICogQHBhcmFtIGVuY29kaW5nICAgICAgICB0aGUgZW5jb2RpbmcgZm9yIFhIVE1MIGZpbGVzCiAgICAgKiBAcGFyYW0gbGF6eUxvYWRlZFR5cGVzIGEgbGlzdCBvZiB0aGUgTWVkaWFUeXBlIHRvIGxvYWQgbGF6aWx5CiAgICAgKiBAcmV0dXJuIHRoaXMgQm9vayB3aXRob3V0IGxvYWRpbmcgYWxsIHJlc291cmNlcyBpbnRvIG1lbW9yeS4KICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gSU9FeGNlcHRpb24KICAgICAqLwogICAgcHVibGljIEVwdWJCb29rIHJlYWRFcHViTGF6eShATm9uTnVsbCBaaXBGaWxlIHppcEZpbGUsIEBOb25OdWxsIFN0cmluZyBlbmNvZGluZywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQE5vbk51bGwgTGlzdDxNZWRpYVR5cGU+IGxhenlMb2FkZWRUeXBlcykgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBSZXNvdXJjZXMgcmVzb3VyY2VzID0gUmVzb3VyY2VzTG9hZGVyCiAgICAgICAgICAgICAgICAubG9hZFJlc291cmNlcyhuZXcgWmlwRmlsZVdyYXBwZXIoemlwRmlsZSksIGVuY29kaW5nLCBsYXp5TG9hZGVkVHlwZXMpOwogICAgICAgIHJldHVybiByZWFkRXB1YihyZXNvdXJjZXMpOwogICAgfQoKICAgIHB1YmxpYyBFcHViQm9vayByZWFkRXB1YkxhenkoQE5vbk51bGwgQW5kcm9pZFppcEZpbGUgemlwRmlsZSwgQE5vbk51bGwgU3RyaW5nIGVuY29kaW5nLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBATm9uTnVsbCBMaXN0PE1lZGlhVHlwZT4gbGF6eUxvYWRlZFR5cGVzKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIFJlc291cmNlcyByZXNvdXJjZXMgPSBSZXNvdXJjZXNMb2FkZXIKICAgICAgICAgICAgICAgIC5sb2FkUmVzb3VyY2VzKG5ldyBaaXBGaWxlV3JhcHBlcih6aXBGaWxlKSwgZW5jb2RpbmcsIGxhenlMb2FkZWRUeXBlcyk7CiAgICAgICAgcmV0dXJuIHJlYWRFcHViKHJlc291cmNlcyk7CiAgICB9CgogICAgcHVibGljIEVwdWJCb29rIHJlYWRFcHViKFJlc291cmNlcyByZXNvdXJjZXMpIHsKICAgICAgICByZXR1cm4gcmVhZEVwdWIocmVzb3VyY2VzLCBuZXcgRXB1YkJvb2soKSk7CiAgICB9CgogICAgcHVibGljIEVwdWJCb29rIHJlYWRFcHViKFJlc291cmNlcyByZXNvdXJjZXMsIEVwdWJCb29rIHJlc3VsdCkgewogICAgICAgIGlmIChyZXN1bHQgPT0gbnVsbCkgewogICAgICAgICAgICByZXN1bHQgPSBuZXcgRXB1YkJvb2soKTsKICAgICAgICB9CiAgICAgICAgaGFuZGxlTWltZVR5cGUocmVzdWx0LCByZXNvdXJjZXMpOwogICAgICAgIFN0cmluZyBwYWNrYWdlUmVzb3VyY2VIcmVmID0gZ2V0UGFja2FnZVJlc291cmNlSHJlZihyZXNvdXJjZXMpOwogICAgICAgIFJlc291cmNlIHBhY2thZ2VSZXNvdXJjZSA9IHByb2Nlc3NQYWNrYWdlUmVzb3VyY2UocGFja2FnZVJlc291cmNlSHJlZiwgcmVzdWx0LCByZXNvdXJjZXMpOwogICAgICAgIHJlc3VsdC5zZXRPcGZSZXNvdXJjZShwYWNrYWdlUmVzb3VyY2UpOwogICAgICAgIFJlc291cmNlIG5jeFJlc291cmNlID0gcHJvY2Vzc05jeFJlc291cmNlKHBhY2thZ2VSZXNvdXJjZSwgcmVzdWx0KTsKICAgICAgICByZXN1bHQuc2V0TmN4UmVzb3VyY2UobmN4UmVzb3VyY2UpOwogICAgICAgIHJlc3VsdCA9IHBvc3RQcm9jZXNzQm9vayhyZXN1bHQpOwogICAgICAgIHJldHVybiByZXN1bHQ7CiAgICB9CgogICAgcHJpdmF0ZSBFcHViQm9vayBwb3N0UHJvY2Vzc0Jvb2soRXB1YkJvb2sgYm9vaykgewogICAgICAgIGlmIChib29rUHJvY2Vzc29yICE9IG51bGwpIHsKICAgICAgICAgICAgYm9vayA9IGJvb2tQcm9jZXNzb3IucHJvY2Vzc0Jvb2soYm9vayk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBib29rOwogICAgfQoKICAgIHByaXZhdGUgUmVzb3VyY2UgcHJvY2Vzc05jeFJlc291cmNlKFJlc291cmNlIHBhY2thZ2VSZXNvdXJjZSwgRXB1YkJvb2sgYm9vaykgewogICAgICAgIExvZy5kKFRBRywgIk9QRjpnZXRIcmVmKCkiICsgcGFja2FnZVJlc291cmNlLmdldEhyZWYoKSk7CiAgICAgICAgaWYgKGJvb2suaXNFcHViMygpKSB7CiAgICAgICAgICAgIHJldHVybiBOQ1hEb2N1bWVudFYzLnJlYWQoYm9vaywgdGhpcyk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuIE5DWERvY3VtZW50VjIucmVhZChib29rLCB0aGlzKTsKICAgICAgICB9CgogICAgfQoKICAgIHByaXZhdGUgUmVzb3VyY2UgcHJvY2Vzc1BhY2thZ2VSZXNvdXJjZShTdHJpbmcgcGFja2FnZVJlc291cmNlSHJlZiwgRXB1YkJvb2sgYm9vaywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBSZXNvdXJjZXMgcmVzb3VyY2VzKSB7CiAgICAgICAgUmVzb3VyY2UgcGFja2FnZVJlc291cmNlID0gcmVzb3VyY2VzLnJlbW92ZShwYWNrYWdlUmVzb3VyY2VIcmVmKTsKICAgICAgICB0cnkgewogICAgICAgICAgICBQYWNrYWdlRG9jdW1lbnRSZWFkZXIucmVhZChwYWNrYWdlUmVzb3VyY2UsIHRoaXMsIGJvb2ssIHJlc291cmNlcyk7CiAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgTG9nLmUoVEFHLCBlLmdldE1lc3NhZ2UoKSwgZSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBwYWNrYWdlUmVzb3VyY2U7CiAgICB9CgogICAgcHJpdmF0ZSBTdHJpbmcgZ2V0UGFja2FnZVJlc291cmNlSHJlZihSZXNvdXJjZXMgcmVzb3VyY2VzKSB7CiAgICAgICAgU3RyaW5nIGRlZmF1bHRSZXN1bHQgPSAiT0VCUFMvY29udGVudC5vcGYiOwogICAgICAgIFN0cmluZyByZXN1bHQgPSBkZWZhdWx0UmVzdWx0OwoKICAgICAgICBSZXNvdXJjZSBjb250YWluZXJSZXNvdXJjZSA9IHJlc291cmNlcy5yZW1vdmUoIk1FVEEtSU5GL2NvbnRhaW5lci54bWwiKTsKICAgICAgICBpZiAoY29udGFpbmVyUmVzb3VyY2UgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgICAgIH0KICAgICAgICB0cnkgewogICAgICAgICAgICBEb2N1bWVudCBkb2N1bWVudCA9IFJlc291cmNlVXRpbC5nZXRBc0RvY3VtZW50KGNvbnRhaW5lclJlc291cmNlKTsKICAgICAgICAgICAgRWxlbWVudCByb290RmlsZUVsZW1lbnQgPSAoRWxlbWVudCkgKChFbGVtZW50KSBkb2N1bWVudAogICAgICAgICAgICAgICAgICAgIC5nZXREb2N1bWVudEVsZW1lbnQoKS5nZXRFbGVtZW50c0J5VGFnTmFtZSgicm9vdGZpbGVzIikuaXRlbSgwKSkKICAgICAgICAgICAgICAgICAgICAuZ2V0RWxlbWVudHNCeVRhZ05hbWUoInJvb3RmaWxlIikuaXRlbSgwKTsKICAgICAgICAgICAgcmVzdWx0ID0gcm9vdEZpbGVFbGVtZW50LmdldEF0dHJpYnV0ZSgiZnVsbC1wYXRoIik7CiAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgTG9nLmUoVEFHLCBlLmdldE1lc3NhZ2UoKSwgZSk7CiAgICAgICAgfQogICAgICAgIGlmIChTdHJpbmdVdGlsLmlzQmxhbmsocmVzdWx0KSkgewogICAgICAgICAgICByZXN1bHQgPSBkZWZhdWx0UmVzdWx0OwogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBoYW5kbGVNaW1lVHlwZShFcHViQm9vayByZXN1bHQsIFJlc291cmNlcyByZXNvdXJjZXMpIHsKICAgICAgICByZXNvdXJjZXMucmVtb3ZlKCJtaW1ldHlwZSIpOwogICAgICAgIC8vcmVzdWx0LnNldFJlc291cmNlcyhyZXNvdXJjZXMpOwogICAgfQp9Cg==
+package me.ag2s.epublib.epub;
+
+import android.util.Log;
+
+import androidx.annotation.NonNull;
+
+import org.w3c.dom.Document;
+import org.w3c.dom.Element;
+
+import java.io.IOException;
+import java.io.InputStream;
+import java.util.Arrays;
+import java.util.List;
+import java.util.zip.ZipFile;
+import java.util.zip.ZipInputStream;
+
+import me.ag2s.epublib.Constants;
+import me.ag2s.epublib.domain.EpubBook;
+import me.ag2s.epublib.domain.MediaType;
+import me.ag2s.epublib.domain.MediaTypes;
+import me.ag2s.epublib.domain.Resource;
+import me.ag2s.epublib.domain.Resources;
+import me.ag2s.epublib.util.ResourceUtil;
+import me.ag2s.epublib.util.StringUtil;
+import me.ag2s.epublib.util.zip.AndroidZipFile;
+import me.ag2s.epublib.util.zip.ZipFileWrapper;
+
+/**
+ * Reads an epub file.
+ *
+ * @author paul
+ */
+@SuppressWarnings("ALL")
+public class EpubReader {
+
+    private static final String TAG = EpubReader.class.getName();
+    private final BookProcessor bookProcessor = BookProcessor.IDENTITY_BOOKPROCESSOR;
+
+    public EpubBook readEpub(InputStream in) throws IOException {
+        return readEpub(in, Constants.CHARACTER_ENCODING);
+    }
+
+    public EpubBook readEpub(ZipInputStream in) throws IOException {
+        return readEpub(in, Constants.CHARACTER_ENCODING);
+    }
+
+    public EpubBook readEpub(ZipFile zipfile) throws IOException {
+        return readEpub(zipfile, Constants.CHARACTER_ENCODING);
+    }
+
+    /**
+     * Read epub from inputstream
+     *
+     * @param in       the inputstream from which to read the epub
+     * @param encoding the encoding to use for the html files within the epub
+     * @return the Book as read from the inputstream
+     * @throws IOException IOException
+     */
+    public EpubBook readEpub(InputStream in, String encoding) throws IOException {
+        return readEpub(new ZipInputStream(in), encoding);
+    }
+
+
+    /**
+     * Reads this EPUB without loading any resources into memory.
+     *
+     * @param zipFile  the file to load
+     * @param encoding the encoding for XHTML files
+     * @return this Book without loading all resources into memory.
+     * @throws IOException IOException
+     */
+    public EpubBook readEpubLazy(@NonNull ZipFile zipFile, @NonNull String encoding)
+            throws IOException {
+        return readEpubLazy(zipFile, encoding, Arrays.asList(MediaTypes.mediaTypes));
+    }
+
+    public EpubBook readEpubLazy(@NonNull AndroidZipFile zipFile, @NonNull String encoding)
+            throws IOException {
+        return readEpubLazy(zipFile, encoding, Arrays.asList(MediaTypes.mediaTypes));
+    }
+
+    public EpubBook readEpub(@NonNull ZipInputStream in, @NonNull String encoding) throws IOException {
+        return readEpub(ResourcesLoader.loadResources(in, encoding));
+    }
+
+    public EpubBook readEpub(ZipFile in, String encoding) throws IOException {
+        return readEpub(ResourcesLoader.loadResources(new ZipFileWrapper(in), encoding));
+    }
+
+    /**
+     * Reads this EPUB without loading all resources into memory.
+     *
+     * @param zipFile         the file to load
+     * @param encoding        the encoding for XHTML files
+     * @param lazyLoadedTypes a list of the MediaType to load lazily
+     * @return this Book without loading all resources into memory.
+     * @throws IOException IOException
+     */
+    public EpubBook readEpubLazy(@NonNull ZipFile zipFile, @NonNull String encoding,
+                                 @NonNull List<MediaType> lazyLoadedTypes) throws IOException {
+        Resources resources = ResourcesLoader
+                .loadResources(new ZipFileWrapper(zipFile), encoding, lazyLoadedTypes);
+        return readEpub(resources);
+    }
+
+    public EpubBook readEpubLazy(@NonNull AndroidZipFile zipFile, @NonNull String encoding,
+                                 @NonNull List<MediaType> lazyLoadedTypes) throws IOException {
+        Resources resources = ResourcesLoader
+                .loadResources(new ZipFileWrapper(zipFile), encoding, lazyLoadedTypes);
+        return readEpub(resources);
+    }
+
+    public EpubBook readEpub(Resources resources) {
+        return readEpub(resources, new EpubBook());
+    }
+
+    public EpubBook readEpub(Resources resources, EpubBook result) {
+        if (result == null) {
+            result = new EpubBook();
+        }
+        handleMimeType(result, resources);
+        String packageResourceHref = getPackageResourceHref(resources);
+        Resource packageResource = processPackageResource(packageResourceHref, result, resources);
+        result.setOpfResource(packageResource);
+        Resource ncxResource = processNcxResource(packageResource, result);
+        result.setNcxResource(ncxResource);
+        result = postProcessBook(result);
+        return result;
+    }
+
+    private EpubBook postProcessBook(EpubBook book) {
+        if (bookProcessor != null) {
+            book = bookProcessor.processBook(book);
+        }
+        return book;
+    }
+
+    private Resource processNcxResource(Resource packageResource, EpubBook book) {
+        Log.d(TAG, "OPF:getHref()" + packageResource.getHref());
+        if (book.isEpub3()) {
+            return NCXDocumentV3.read(book, this);
+        } else {
+            return NCXDocumentV2.read(book, this);
+        }
+
+    }
+
+    private Resource processPackageResource(String packageResourceHref, EpubBook book,
+                                            Resources resources) {
+        Resource packageResource = resources.remove(packageResourceHref);
+        try {
+            PackageDocumentReader.read(packageResource, this, book, resources);
+        } catch (Exception e) {
+            Log.e(TAG, e.getMessage(), e);
+        }
+        return packageResource;
+    }
+
+    private String getPackageResourceHref(Resources resources) {
+        String defaultResult = "OEBPS/content.opf";
+        String result = defaultResult;
+
+        Resource containerResource = resources.remove("META-INF/container.xml");
+        if (containerResource == null) {
+            return result;
+        }
+        try {
+            Document document = ResourceUtil.getAsDocument(containerResource);
+            Element rootFileElement = (Element) ((Element) document
+                    .getDocumentElement().getElementsByTagName("rootfiles").item(0))
+                    .getElementsByTagName("rootfile").item(0);
+            result = rootFileElement.getAttribute("full-path");
+        } catch (Exception e) {
+            Log.e(TAG, e.getMessage(), e);
+        }
+        if (StringUtil.isBlank(result)) {
+            result = defaultResult;
+        }
+        return result;
+    }
+
+    private void handleMimeType(EpubBook result, Resources resources) {
+        resources.remove("mimetype");
+        //result.setResources(resources);
+    }
+}

@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMucnVsZQoKLyoqCiAqIOS5puexjeWIl+ihqOinhOWImQogKi8KaW50ZXJmYWNlIEJvb2tMaXN0UnVsZSB7CiAgICB2YXIgYm9va0xpc3Q6IFN0cmluZz8KICAgIHZhciBuYW1lOiBTdHJpbmc/CiAgICB2YXIgYXV0aG9yOiBTdHJpbmc/CiAgICB2YXIgaW50cm86IFN0cmluZz8KICAgIHZhciBraW5kOiBTdHJpbmc/CiAgICB2YXIgbGFzdENoYXB0ZXI6IFN0cmluZz8KICAgIHZhciB1cGRhdGVUaW1lOiBTdHJpbmc/CiAgICB2YXIgYm9va1VybDogU3RyaW5nPwogICAgdmFyIGNvdmVyVXJsOiBTdHJpbmc/CiAgICB2YXIgd29yZENvdW50OiBTdHJpbmc/Cn0=
+package io.legado.app.data.entities.rule
+
+/**
+ * 书籍列表规则
+ */
+interface BookListRule {
+    var bookList: String?
+    var name: String?
+    var author: String?
+    var intro: String?
+    var kind: String?
+    var lastChapter: String?
+    var updateTime: String?
+    var bookUrl: String?
+    var coverUrl: String?
+    var wordCount: String?
+}

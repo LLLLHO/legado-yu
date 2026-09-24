@@ -1,1 +1,32 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKCgpARW50aXR5KHRhYmxlTmFtZSA9ICJ0eHRUb2NSdWxlcyIpCmRhdGEgY2xhc3MgVHh0VG9jUnVsZSgKICAgIEBQcmltYXJ5S2V5CiAgICB2YXIgaWQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKICAgIHZhciBuYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhciBydWxlOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFyIHJlcGxhY2VtZW50OiBTdHJpbmcgPSAiIiwKICAgIHZhciBleGFtcGxlOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciBzZXJpYWxOdW1iZXI6IEludCA9IC0xLAogICAgdmFyIGVuYWJsZTogQm9vbGVhbiA9IHRydWUKKSB7CgogICAgb3ZlcnJpZGUgZnVuIGhhc2hDb2RlKCk6IEludCB7CiAgICAgICAgcmV0dXJuIGlkLmhhc2hDb2RlKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZXF1YWxzKG90aGVyOiBBbnk/KTogQm9vbGVhbiB7CiAgICAgICAgaWYgKG90aGVyIGlzIFR4dFRvY1J1bGUpIHsKICAgICAgICAgICAgcmV0dXJuIGlkID09IG90aGVyLmlkCiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZQogICAgfQoKfQ==
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+
+@Entity(tableName = "txtTocRules")
+data class TxtTocRule(
+    @PrimaryKey
+    var id: Long = System.currentTimeMillis(),
+    var name: String = "",
+    var rule: String = "",
+    @ColumnInfo(defaultValue = "")
+    var replacement: String = "",
+    var example: String? = null,
+    var serialNumber: Int = -1,
+    var enable: Boolean = true
+) {
+
+    override fun hashCode(): Int {
+        return id.hashCode()
+    }
+
+    override fun equals(other: Any?): Boolean {
+        if (other is TxtTocRule) {
+            return id == other.id
+        }
+        return false
+    }
+
+}

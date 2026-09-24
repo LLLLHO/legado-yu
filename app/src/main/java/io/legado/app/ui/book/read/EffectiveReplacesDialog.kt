@@ -1,1 +1,127 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuRGlhbG9nSW50ZXJmYWNlCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3VsdC5jb250cmFjdC5BY3Rpdml0eVJlc3VsdENvbnRyYWN0cwppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LmFwcC5BcHBDb21wYXRBY3Rpdml0eQppbXBvcnQgYW5kcm9pZHguZnJhZ21lbnQuYXBwLmFjdGl2aXR5Vmlld01vZGVscwppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5MaW5lYXJMYXlvdXRNYW5hZ2VyCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlRGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5hZGFwdGVyLkl0ZW1WaWV3SG9sZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5SZWN5Y2xlckFkYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJlcGxhY2VSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkRpYWxvZ1JlY3ljbGVyVmlld0JpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuSXRlbTFsaW5lVGV4dEFuZENsb3NlQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLmRpYWxvZ3MuYWxlcnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnByaW1hcnlDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5SZWFkQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5yZXBsYWNlLmVkaXQuUmVwbGFjZUVkaXRBY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zZXRMYXlvdXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlld2JpbmRpbmdkZWxlZ2F0ZS52aWV3QmluZGluZwoKLyoqCiAqIOi1t+aViOeahOabv+aNouinhOWImQogKi8KY2xhc3MgRWZmZWN0aXZlUmVwbGFjZXNEaWFsb2cgOiBCYXNlRGlhbG9nRnJhZ21lbnQoUi5sYXlvdXQuZGlhbG9nX3JlY3ljbGVyX3ZpZXcpIHsKCiAgICBwcml2YXRlIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKERpYWxvZ1JlY3ljbGVyVmlld0JpbmRpbmc6OmJpbmQpCiAgICBwcml2YXRlIHZhbCB2aWV3TW9kZWwgYnkgYWN0aXZpdHlWaWV3TW9kZWxzPFJlYWRCb29rVmlld01vZGVsPigpCiAgICBwcml2YXRlIHZhbCBhZGFwdGVyIGJ5IGxhenkgeyBSZXBsYWNlQWRhcHRlcihyZXF1aXJlQ29udGV4dCgpKSB9CiAgICBwcml2YXRlIHZhbCBjaGluZXNlQ29udmVydCBieSBsYXp5IHsgUmVwbGFjZVJ1bGUoMCwgIue5geeugOi9rOaNoiIpIH0KCiAgICBwcml2YXRlIHZhciBpc0VkaXQgPSBmYWxzZQoKICAgIHByaXZhdGUgdmFsIGVkaXRBY3Rpdml0eSA9CiAgICAgICAgcmVnaXN0ZXJGb3JBY3Rpdml0eVJlc3VsdChBY3Rpdml0eVJlc3VsdENvbnRyYWN0cy5TdGFydEFjdGl2aXR5Rm9yUmVzdWx0KCkpIHsKICAgICAgICAgICAgaWYgKGl0LnJlc3VsdENvZGUgPT0gQXBwQ29tcGF0QWN0aXZpdHkuUkVTVUxUX09LKSB7CiAgICAgICAgICAgICAgICBpc0VkaXQgPSB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnQoKSB7CiAgICAgICAgc3VwZXIub25TdGFydCgpCiAgICAgICAgc2V0TGF5b3V0KDAuOWYsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuV1JBUF9DT05URU5UKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkZyYWdtZW50Q3JlYXRlZCh2aWV3OiBWaWV3LCBzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBiaW5kaW5nLnJ1biB7CiAgICAgICAgICAgIHRvb2xCYXIuc2V0QmFja2dyb3VuZENvbG9yKHByaW1hcnlDb2xvcikKICAgICAgICAgICAgdG9vbEJhci5zZXRUaXRsZShSLnN0cmluZy5lZmZlY3RpdmVfcmVwbGFjZXMpCiAgICAgICAgICAgIHJlY3ljbGVyVmlldy5sYXlvdXRNYW5hZ2VyID0gTGluZWFyTGF5b3V0TWFuYWdlcihyZXF1aXJlQ29udGV4dCgpKQogICAgICAgICAgICByZWN5Y2xlclZpZXcuYWRhcHRlciA9IGFkYXB0ZXIKICAgICAgICB9CiAgICAgICAgdmFsIGVmZmVjdGl2ZVJlcGxhY2VSdWxlcyA9IFJlYWRCb29rLmN1clRleHRDaGFwdGVyPy5lZmZlY3RpdmVSZXBsYWNlUnVsZXMgPzogZW1wdHlMaXN0KCkKICAgICAgICBpZiAoQXBwQ29uZmlnLmNoaW5lc2VDb252ZXJ0ZXJUeXBlID4gMCkgewogICAgICAgICAgICBhZGFwdGVyLnNldEl0ZW1zKGVmZmVjdGl2ZVJlcGxhY2VSdWxlcyArIGNoaW5lc2VDb252ZXJ0KQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGFkYXB0ZXIuc2V0SXRlbXMoZWZmZWN0aXZlUmVwbGFjZVJ1bGVzKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EaXNtaXNzKGRpYWxvZzogRGlhbG9nSW50ZXJmYWNlKSB7CiAgICAgICAgc3VwZXIub25EaXNtaXNzKGRpYWxvZykKICAgICAgICBpZiAoaXNFZGl0KSB7CiAgICAgICAgICAgIHZpZXdNb2RlbC5yZXBsYWNlUnVsZUNoYW5nZWQoKQogICAgICAgIH0KICAgIH0KICAgIAogICAgcHJpdmF0ZSBmdW4gc2hvd0NoaW5lc2VDb252ZXJ0QWxlcnQoKSB7CiAgICAgICAgYWxlcnQodGl0bGVSZXNvdXJjZSA9IFIuc3RyaW5nLmNoaW5lc2VfY29udmVydGVyKSB7CiAgICAgICAgICAgIGl0ZW1zKHJlc291cmNlcy5nZXRTdHJpbmdBcnJheShSLmFycmF5LmNoaW5lc2VfbW9kZSkudG9MaXN0KCkpIHsgXywgaSAtPgogICAgICAgICAgICAgICAgaWYgKEFwcENvbmZpZy5jaGluZXNlQ29udmVydGVyVHlwZSAhPSBpKSB7CiAgICAgICAgICAgICAgICAgICAgQXBwQ29uZmlnLmNoaW5lc2VDb252ZXJ0ZXJUeXBlID0gaQogICAgICAgICAgICAgICAgICAgIGlzRWRpdCA9IHRydWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGlubmVyIGNsYXNzIFJlcGxhY2VBZGFwdGVyKGNvbnRleHQ6IENvbnRleHQpIDoKICAgICAgICBSZWN5Y2xlckFkYXB0ZXI8UmVwbGFjZVJ1bGUsIEl0ZW0xbGluZVRleHRBbmRDbG9zZUJpbmRpbmc+KGNvbnRleHQpIHsKCiAgICAgICAgb3ZlcnJpZGUgZnVuIGdldFZpZXdCaW5kaW5nKHBhcmVudDogVmlld0dyb3VwKTogSXRlbTFsaW5lVGV4dEFuZENsb3NlQmluZGluZyB7CiAgICAgICAgICAgIHJldHVybiBJdGVtMWxpbmVUZXh0QW5kQ2xvc2VCaW5kaW5nLmluZmxhdGUoaW5mbGF0ZXIsIHBhcmVudCwgZmFsc2UpCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gcmVnaXN0ZXJMaXN0ZW5lcihob2xkZXI6IEl0ZW1WaWV3SG9sZGVyLCBiaW5kaW5nOiBJdGVtMWxpbmVUZXh0QW5kQ2xvc2VCaW5kaW5nKSB7CiAgICAgICAgICAgIGJpbmRpbmcucm9vdC5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICAgICAgZ2V0SXRlbShob2xkZXIubGF5b3V0UG9zaXRpb24pPy5sZXQgeyBpdGVtIC0+CiAgICAgICAgICAgICAgICAgICAgaWYgKGl0ZW0gPT0gY2hpbmVzZUNvbnZlcnQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgc2hvd0NoaW5lc2VDb252ZXJ0QWxlcnQoKQogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm5AbGV0CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGVkaXRBY3Rpdml0eS5sYXVuY2goUmVwbGFjZUVkaXRBY3Rpdml0eS5zdGFydEludGVudChyZXF1aXJlQ29udGV4dCgpLCBpdGVtLmlkKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBiaW5kaW5nLmljQ2xvc2Uuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgICAgIGdldEl0ZW0oaG9sZGVyLmxheW91dFBvc2l0aW9uKT8ubGV0IHsgaXRlbSAtPgogICAgICAgICAgICAgICAgICAgIGlzRWRpdCA9IHRydWUKICAgICAgICAgICAgICAgICAgICByZW1vdmVJdGVtKGhvbGRlci5sYXlvdXRQb3NpdGlvbikKICAgICAgICAgICAgICAgICAgICBpZiAoaXRlbSA9PSBjaGluZXNlQ29udmVydCkgewogICAgICAgICAgICAgICAgICAgICAgICBBcHBDb25maWcuY2hpbmVzZUNvbnZlcnRlclR5cGUgPSAwCiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybkBsZXQKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaXRlbS5pc0VuYWJsZWQgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgIGFwcERiLnJlcGxhY2VSdWxlRGFvLmluc2VydChpdGVtKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gY29udmVydCgKICAgICAgICAgICAgaG9sZGVyOiBJdGVtVmlld0hvbGRlciwKICAgICAgICAgICAgYmluZGluZzogSXRlbTFsaW5lVGV4dEFuZENsb3NlQmluZGluZywKICAgICAgICAgICAgaXRlbTogUmVwbGFjZVJ1bGUsCiAgICAgICAgICAgIHBheWxvYWRzOiBNdXRhYmxlTGlzdDxBbnk+CiAgICAgICAgKSB7CiAgICAgICAgICAgIGJpbmRpbmcudGV4dFZpZXcudGV4dCA9IGl0ZW0ubmFtZQogICAgICAgIH0KCiAgICB9Cgp9
+package io.legado.app.ui.book.read
+
+import android.content.Context
+import android.content.DialogInterface
+import android.os.Bundle
+import android.view.View
+import android.view.ViewGroup
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.appcompat.app.AppCompatActivity
+import androidx.fragment.app.activityViewModels
+import androidx.recyclerview.widget.LinearLayoutManager
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.ReplaceRule
+import io.legado.app.databinding.DialogRecyclerViewBinding
+import io.legado.app.databinding.Item1lineTextAndCloseBinding
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.dialogs.alert
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.model.ReadBook
+import io.legado.app.ui.replace.edit.ReplaceEditActivity
+import io.legado.app.utils.setLayout
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+/**
+ * 起效的替换规则
+ */
+class EffectiveReplacesDialog : BaseDialogFragment(R.layout.dialog_recycler_view) {
+
+    private val binding by viewBinding(DialogRecyclerViewBinding::bind)
+    private val viewModel by activityViewModels<ReadBookViewModel>()
+    private val adapter by lazy { ReplaceAdapter(requireContext()) }
+    private val chineseConvert by lazy { ReplaceRule(0, "繁简转换") }
+
+    private var isEdit = false
+
+    private val editActivity =
+        registerForActivityResult(ActivityResultContracts.StartActivityForResult()) {
+            if (it.resultCode == AppCompatActivity.RESULT_OK) {
+                isEdit = true
+            }
+        }
+
+    override fun onStart() {
+        super.onStart()
+        setLayout(0.9f, ViewGroup.LayoutParams.WRAP_CONTENT)
+    }
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        binding.run {
+            toolBar.setBackgroundColor(primaryColor)
+            toolBar.setTitle(R.string.effective_replaces)
+            recyclerView.layoutManager = LinearLayoutManager(requireContext())
+            recyclerView.adapter = adapter
+        }
+        val effectiveReplaceRules = ReadBook.curTextChapter?.effectiveReplaceRules ?: emptyList()
+        if (AppConfig.chineseConverterType > 0) {
+            adapter.setItems(effectiveReplaceRules + chineseConvert)
+        } else {
+            adapter.setItems(effectiveReplaceRules)
+        }
+    }
+
+    override fun onDismiss(dialog: DialogInterface) {
+        super.onDismiss(dialog)
+        if (isEdit) {
+            viewModel.replaceRuleChanged()
+        }
+    }
+    
+    private fun showChineseConvertAlert() {
+        alert(titleResource = R.string.chinese_converter) {
+            items(resources.getStringArray(R.array.chinese_mode).toList()) { _, i ->
+                if (AppConfig.chineseConverterType != i) {
+                    AppConfig.chineseConverterType = i
+                    isEdit = true
+                }
+            }
+        }
+    }
+
+    private inner class ReplaceAdapter(context: Context) :
+        RecyclerAdapter<ReplaceRule, Item1lineTextAndCloseBinding>(context) {
+
+        override fun getViewBinding(parent: ViewGroup): Item1lineTextAndCloseBinding {
+            return Item1lineTextAndCloseBinding.inflate(inflater, parent, false)
+        }
+
+        override fun registerListener(holder: ItemViewHolder, binding: Item1lineTextAndCloseBinding) {
+            binding.root.setOnClickListener {
+                getItem(holder.layoutPosition)?.let { item ->
+                    if (item == chineseConvert) {
+                        showChineseConvertAlert()
+                        return@let
+                    }
+                    editActivity.launch(ReplaceEditActivity.startIntent(requireContext(), item.id))
+                }
+            }
+            binding.icClose.setOnClickListener {
+                getItem(holder.layoutPosition)?.let { item ->
+                    isEdit = true
+                    removeItem(holder.layoutPosition)
+                    if (item == chineseConvert) {
+                        AppConfig.chineseConverterType = 0
+                        return@let
+                    }
+                    item.isEnabled = false
+                    appDb.replaceRuleDao.insert(item)
+                }
+            }
+        }
+
+        override fun convert(
+            holder: ItemViewHolder,
+            binding: Item1lineTextAndCloseBinding,
+            item: ReplaceRule,
+            payloads: MutableList<Any>
+        ) {
+            binding.textView.text = item.name
+        }
+
+    }
+
+}

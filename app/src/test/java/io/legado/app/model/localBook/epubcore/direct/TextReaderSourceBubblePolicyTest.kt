@@ -1,1 +1,118 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuSW1hZ2VTb3VyY2VPcHRpb25zCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IGphdmEubmV0LlVSTEVuY29kZXIKaW1wb3J0IGphdmEudXRpbC5CYXNlNjQKCmNsYXNzIFRleHRSZWFkZXJTb3VyY2VCdWJibGVQb2xpY3lUZXN0IHsKICAgIHByaXZhdGUgZnVuIHN2Zyh0ZXh0OiBTdHJpbmcpID0gIiIiPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NCIgaGVpZ2h0PSIyNCI+PHRleHQgeD0iNCIgeT0iMjAiPiR0ZXh0PC90ZXh0Pjwvc3ZnPiIiIgogICAgcHJpdmF0ZSBmdW4gZGF0YSh0ZXh0OiBTdHJpbmcpID0gImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsIiArIEJhc2U2NC5nZXRFbmNvZGVyKCkuZW5jb2RlVG9TdHJpbmcoc3ZnKHRleHQpLnRvQnl0ZUFycmF5KCkpCiAgICBwcml2YXRlIGZ1biBlbmNvZGVkKHZhbHVlOiBTdHJpbmcpID0gVVJMRW5jb2Rlci5lbmNvZGUodmFsdWUsICJVVEYtOCIpLnJlcGxhY2UoIisiLCAiJTIwIikKICAgIHByaXZhdGUgZnVuIHNvdXJjZSh1cmw6IFN0cmluZyA9ICJiYWRnZS5wbmciLCB2YXJhcmcgb3B0aW9uczogUGFpcjxTdHJpbmcsIFN0cmluZz4pID0KICAgICAgICB1cmwgKyAiLCIgKyBHU09OLnRvSnNvbihtYXBPZigqb3B0aW9ucykpCiAgICBwcml2YXRlIGZ1biBidWJibGUodGV4dDogU3RyaW5nLCBzdGF0dXM6IFN0cmluZyA9ICJub3JtYWwiLCBjb2xvcjogU3RyaW5nPyA9IG51bGwpID0KICAgICAgICAiYnViYmxlOi8vcGFyYWdyYXBoP2Rpc3BsYXlUZXh0PSR7ZW5jb2RlZCh0ZXh0KX0mbnVtPSR7ZW5jb2RlZCh0ZXh0KX0mc3RhdHVzPSR7ZW5jb2RlZChzdGF0dXMpfSIgKwogICAgICAgICAgICAoY29sb3I/LmxldCB7ICImZGlzcGxheUNvbG9yPSR7ZW5jb2RlZChpdCl9IiB9ID86ICIiKQoKICAgIEBUZXN0IGZ1biBgbWFuYWdlZCBwYWNrYWdlIGNvbnZlcnNpb24gcmVxdWlyZXMgZXhwbGljaXQgb3B0IGluYCgpIHsKICAgICAgICB2YWwgcmF3ID0gc291cmNlKGRhdGEoIjEyIiksICJzdHlsZSIgdG8gIlRFWFQiLCAiY2xpY2siIHRvICJzaG93Q210KDEpIikKICAgICAgICBhc3NlcnROdWxsKFRleHRSZWFkZXJTb3VyY2VCdWJibGVQb2xpY3kucmVzb2x2ZShyYXcsIGRhdGEoIjEyIiksIGVuYWJsZWQgPSBmYWxzZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGJ1YmJsZSgiMTIiKSwgVGV4dFJlYWRlclNvdXJjZUJ1YmJsZVBvbGljeS5yZXNvbHZlKHJhdywgZGF0YSgiMTIiKSwgZW5hYmxlZCA9IHRydWUpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgc291cmNlIG1ldGFkYXRhIHdpbnMgb3ZlciBnZW5lcmF0ZWQgU1ZHIGFuZCBzb3VyY2UgY2xpY2sgc3RheXMgdW50b3VjaGVkYCgpIHsKICAgICAgICB2YWwgYWN0aW9uID0gInNob3dDb21tZW50KGJvb2submFtZSwgamF2YS5nZXQoJ3RpdGxlJykpIgogICAgICAgIHZhbCByYXcgPSBzb3VyY2UoInBsYWNlaG9sZGVyIiwgInN0eWxlIiB0byAiVEVYVCIsICJ0eXBlIiB0byAicWQiLCAibnVtIiB0byAiNysiLAogICAgICAgICAgICAic3RhdHVzIiB0byAiZW1waGFzaXMiLCAiY29sb3IiIHRvICIjY2FmZTAwIiwgImNsaWNrIiB0byBhY3Rpb24sICJwY2xpY2siIHRvICJydWxlOjc6YmxvY2tlZCgpIikKICAgICAgICB2YWwgcmVzdWx0ID0gVGV4dFJlYWRlclNvdXJjZUJ1YmJsZVBvbGljeS5yZXNvbHZlKHJhdywgZGF0YSgiMTIiKSwgZW5hYmxlZCA9IHRydWUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGJ1YmJsZSgiNysiLCAiZW1waGFzaXMiLCAiI2NhZmUwMCIpLCByZXN1bHQpCiAgICAgICAgdmFsIGNvbnRlbnQgPSBUZXh0UmVhZGVyRG9jdW1lbnQucHJlcGFyZSgiIiwgIjxwPuato+aWhzxpbWcgc3JjPSckcmF3Jz7nu5PlsL48L3A+IikKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCLmraPmlofnu5PlsL4iKSwgY29udGVudC5wYXJhZ3JhcGhzKGZhbHNlKSkKICAgICAgICBhc3NlcnRFcXVhbHMoVGV4dFJlYWRlckltYWdlQWN0aW9uKHJhdywgYWN0aW9uKSwgY29udGVudC5pbWFnZUFjdGlvbnMoKS52YWx1ZXMuc2luZ2xlKCkpCiAgICAgICAgYXNzZXJ0RmFsc2UocmVzdWx0ISEuY29udGFpbnMoYWN0aW9uKSkKICAgICAgICBhc3NlcnRGYWxzZShyZXN1bHQuY29udGFpbnMoImJsb2NrZWQoKSIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgSFRNTCBhdHRyaWJ1dGUgbWV0YWRhdGEgYW5kIGdlbmVyYXRlZCBTVkcgd29yayBhZnRlciByZXF1ZXN0IG9wdGlvbnMgd2VyZSBzZXBhcmF0ZWRgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhidWJibGUoIjkrIiksIFRleHRSZWFkZXJTb3VyY2VCdWJibGVQb2xpY3kucmVzb2x2ZSgKICAgICAgICAgICAgInBsYWNlaG9sZGVyIiwgZGF0YSgiOSsiKSwgc3R5bGUgPSAidGV4dCIsIGNsaWNrID0gInNob3dDbXQoNCkiLCBlbmFibGVkID0gdHJ1ZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGJ1YmJsZSgiOSsiKSwgVGV4dFJlYWRlclNvdXJjZUJ1YmJsZVBvbGljeS5yZXNvbHZlKAogICAgICAgICAgICAicGxhY2Vob2xkZXIiLCBkYXRhKCI5KyIpLCBzdHlsZSA9ICJURVhUIiwgZW5hYmxlZCA9IHRydWUpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgZXhwbGljaXQgc3RhbmRhbG9uZSBpbWFnZXMgYW5kIHVucmVsYXRlZCBTVkcgYXJ0d29yayBrZWVwIHRoZWlyIHNvdXJjZWAoKSB7CiAgICAgICAgZm9yIChzdHlsZSBpbiBsaXN0T2YoImZ1bGwiLCAic2luZ2xlIiwgImxlZnQiLCAiY2VudGVyIiwgInJpZ2h0IikpIHsKICAgICAgICAgICAgdmFsIHJhdyA9IHNvdXJjZSgiY292ZXIuanBnIiwgInN0eWxlIiB0byBzdHlsZSwgInR5cGUiIHRvICJxZCIsICJudW0iIHRvICIxMiIsICJjbGljayIgdG8gInNob3dDbXQoMikiKQogICAgICAgICAgICBhc3NlcnROdWxsKFRleHRSZWFkZXJTb3VyY2VCdWJibGVQb2xpY3kucmVzb2x2ZShyYXcsIGRhdGEoIjEyIiksIGVuYWJsZWQgPSB0cnVlKSkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0TnVsbChUZXh0UmVhZGVyU291cmNlQnViYmxlUG9saWN5LnJlc29sdmUoZGF0YSgiMTIiKSwgZGF0YSgiMTIiKSwgZW5hYmxlZCA9IHRydWUpKQogICAgICAgIGFzc2VydE51bGwoVGV4dFJlYWRlclNvdXJjZUJ1YmJsZVBvbGljeS5yZXNvbHZlKAogICAgICAgICAgICBzb3VyY2UoImNvdmVyLmpwZyIsICJudW0iIHRvICIxMiIsICJjbGljayIgdG8gInByZXZpZXcoKSIpLCAiY292ZXIuanBnIiwgZW5hYmxlZCA9IHRydWUpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgc3VwcG9ydGVkIHNvdXJjZSB0eXBlcyBhbmQgZGlzcGxheSBhbGlhc2VzIHByZXNlcnZlIHRoZSBuYXRpdmUgcG9saWN5YCgpIHsKICAgICAgICBmb3IgKHR5cGUgaW4gbGlzdE9mKCJxZCIsICJmcXBsIiwgImZhbnFpZSIsICJjbXQiLCAiY29tbWVudCIsICJjb21tZW50cyIsICJyZXZpZXciLCAicGFyYWdyYXBoIiwgInBhcmFncmFwaGNvbW1lbnQiKSkgewogICAgICAgICAgICBhc3NlcnRFcXVhbHMoYnViYmxlKCIxMiIpLCBUZXh0UmVhZGVyU291cmNlQnViYmxlUG9saWN5LnJlc29sdmUoCiAgICAgICAgICAgICAgICBzb3VyY2UoImJhZGdlLnBuZyIsICJ0eXBlIiB0byB0eXBlLCAibnVtIiB0byAiMTIiKSwgImJhZGdlLnBuZyIsIGVuYWJsZWQgPSB0cnVlKSkKICAgICAgICB9CiAgICAgICAgZm9yIChrZXkgaW4gbGlzdE9mKCJkaXNwbGF5VGV4dCIsICJudW0iLCAiXCRudW0iLCAiXCR7bnVtfSIsICJ7e251bX19IiwgImNvdW50IiwgInRleHQiLCAibGFiZWwiKSkgewogICAgICAgICAgICB2YWwgcmF3ID0gc291cmNlKCJiYWRnZS5wbmciLCAidHlwZSIgdG8gIkNNVCIsIGtleSB0byAiOTkrIikKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGJ1YmJsZSgiOTkrIiksIFRleHRSZWFkZXJTb3VyY2VCdWJibGVQb2xpY3kucmVzb2x2ZShyYXcsICJiYWRnZS5wbmciLCBlbmFibGVkID0gdHJ1ZSkpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgY29sb3IgYWxpYXNlcyBhbmQgcXVlcnkgcGFyYW1ldGVycyBwcmVzZXJ2ZSBlbmNvZGVkIGFuZCBsaXRlcmFsIHBsdXMgc2lnbnNgKCkgewogICAgICAgIGZvciAoa2V5IGluIGxpc3RPZigiZGlzcGxheUNvbG9yIiwgImNvbG9yIiwgIlwkY29sb3IiLCAiXCR7Y29sb3J9IiwgInt7Y29sb3J9fSIpKSB7CiAgICAgICAgICAgIHZhbCByYXcgPSBzb3VyY2UoImJhZGdlLnBuZyIsICJ0eXBlIiB0byAiY29tbWVudCIsICJudW0iIHRvICIxMiIsIGtleSB0byAiI2FiY2RlZiIpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhidWJibGUoIjEyIiwgY29sb3IgPSAiI2FiY2RlZiIpLAogICAgICAgICAgICAgICAgVGV4dFJlYWRlclNvdXJjZUJ1YmJsZVBvbGljeS5yZXNvbHZlKHJhdywgImJhZGdlLnBuZyIsIGVuYWJsZWQgPSB0cnVlKSkKICAgICAgICB9CiAgICAgICAgdmFsIHJhdyA9IHNvdXJjZSgiaHR0cHM6Ly9ib29rL2JhZGdlLnN2Zz9udW09NismY29sb3I9JTIzYWFiYmNjJnN0YXR1cz1lbXBoYXNpcyIsICJ0eXBlIiB0byAiY210IikKICAgICAgICBhc3NlcnRFcXVhbHMoYnViYmxlKCI2KyIsICJlbXBoYXNpcyIsICIjYWFiYmNjIiksCiAgICAgICAgICAgIFRleHRSZWFkZXJTb3VyY2VCdWJibGVQb2xpY3kucmVzb2x2ZShyYXcsICJiYWRnZS5zdmciLCBlbmFibGVkID0gdHJ1ZSkpCiAgICAgICAgdmFsIHJlc29sdmVkID0gImh0dHBzOi8vYm9vay9iYWRnZS5zdmc/ZGlzcGxheVRleHQ9OCUyQiZkaXNwbGF5Q29sb3I9JTIzYWFiYmNjIgogICAgICAgIGFzc2VydEVxdWFscyhidWJibGUoIjgrIiwgY29sb3IgPSAiI2FhYmJjYyIpLAogICAgICAgICAgICBUZXh0UmVhZGVyU291cmNlQnViYmxlUG9saWN5LnJlc29sdmUoc291cmNlKCJwbGFjZWhvbGRlciIsICJ0eXBlIiB0byAiY210IiksIHJlc29sdmVkLCBlbmFibGVkID0gdHJ1ZSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBsZWdhY3kgY3JlYXRlU3ZnIGNhbGxzIGFyZSByZWFkIGFzIG1ldGFkYXRhIHdpdGhvdXQgZXhlY3V0aW5nIGEgc291cmNlIGFjdGlvbmAoKSB7CiAgICAgICAgZm9yIChuYW1lIGluIGxpc3RPZigiY3JlYXRlU3ZnIiwgImNyZWF0ZVN2ZzIiKSkgewogICAgICAgICAgICB2YWwgc2NyaXB0ID0gIiRuYW1lKDY0LCA2NCwgJyNmZmYnLCA5OCwgJ25vcm1hbCcpOyB0aHJvdyBuZXcgRXJyb3IoJ211c3Qgbm90IHJ1bicpOyIKICAgICAgICAgICAgdmFsIHJhdyA9IHNvdXJjZSgicGxhY2Vob2xkZXIiLCAidHlwZSIgdG8gInFkIiwgImpzIiB0byBzY3JpcHQpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhidWJibGUoIjk4IiksIFRleHRSZWFkZXJTb3VyY2VCdWJibGVQb2xpY3kucmVzb2x2ZShyYXcsICJwbGFjZWhvbGRlciIsIGVuYWJsZWQgPSB0cnVlKSkKICAgICAgICB9CiAgICAgICAgdmFsIHJhdyA9IHNvdXJjZSgicGxhY2Vob2xkZXIiLCAicGNsaWNrIiB0byAicGFyYWdyYXBoUnVsZTpydWxlOjc6Y3JlYXRlU3ZnKDY0LDY0LDAsMTUpIikKICAgICAgICBhc3NlcnRFcXVhbHMoYnViYmxlKCIxNSIpLCBUZXh0UmVhZGVyU291cmNlQnViYmxlUG9saWN5LnJlc29sdmUocmF3LCAicGxhY2Vob2xkZXIiLCBlbmFibGVkID0gdHJ1ZSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShUZXh0UmVhZGVyRG9jdW1lbnQucHJlcGFyZSgiIiwgIjxpbWcgc3JjPSckcmF3Jz4iKS5pbWFnZUFjdGlvbnMoKS5pc0VtcHR5KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBwZXJjZW50IFNWRyBhbmQgbmVzdGVkIFhNTCB0ZXh0IHNlbGVjdCB0aGUgbnVtZXJpYyBsYWJlbCB3aXRob3V0IGRlY29kaW5nIHR3aWNlYCgpIHsKICAgICAgICB2YWwgeG1sID0gIiIiPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjx0ZXh0PuivhOiuujwvdGV4dD48dGV4dD48dHNwYW4+MTI8L3RzcGFuPivwn4yFPC90ZXh0Pjwvc3ZnPiIiIgogICAgICAgIHZhbCBwZXJjZW50ID0gImRhdGE6aW1hZ2Uvc3ZnK3htbCwiICsgZW5jb2RlZCh4bWwpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGJ1YmJsZSgiMTIr8J+MhSIpLCBUZXh0UmVhZGVyU291cmNlQnViYmxlUG9saWN5LnJlc29sdmUoCiAgICAgICAgICAgICJwbGFjZWhvbGRlciIsIHBlcmNlbnQsIHN0eWxlID0gIlRFWFQiLCBlbmFibGVkID0gdHJ1ZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGJ1YmJsZSgiNSZsdDs2IiksIFRleHRSZWFkZXJTb3VyY2VCdWJibGVQb2xpY3kucmVzb2x2ZSgKICAgICAgICAgICAgInBsYWNlaG9sZGVyIiwgZGF0YSgiNSZhbXA7bHQ7NiIpLCBzdHlsZSA9ICJURVhUIiwgZW5hYmxlZCA9IHRydWUpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgZW1wdHkgbWFsZm9ybWVkIG92ZXJzaXplZCBhbmQgZXhwbGljaXQgdmlydHVhbCByZXNvdXJjZXMgc3RheSBvbiB0aGVpciBvcmlnaW5hbCByb3V0ZWAoKSB7CiAgICAgICAgZm9yIChyZXNvbHZlZCBpbiBsaXN0T2YoImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsPz8/IiwgImRhdGE6aW1hZ2Uvc3ZnK3htbCwlenoiLCAiZGF0YTppbWFnZS9zdmcreG1sLCUzQ3N2Zy8lM0UiKSkgewogICAgICAgICAgICBhc3NlcnROdWxsKFRleHRSZWFkZXJTb3VyY2VCdWJibGVQb2xpY3kucmVzb2x2ZSgicGxhY2Vob2xkZXIiLCByZXNvbHZlZCwgc3R5bGUgPSAiVEVYVCIsIGVuYWJsZWQgPSB0cnVlKSkKICAgICAgICB9CiAgICAgICAgZm9yIChyYXcgaW4gbGlzdE9mKCJkcDoxMiIsICJidWJibGU6Ly9wYXJhZ3JhcGg/bnVtPTEyIiwgIkJVQkJMRTovL3BhcmFncmFwaD9udW09MTIiKSkgewogICAgICAgICAgICBhc3NlcnROdWxsKFRleHRSZWFkZXJTb3VyY2VCdWJibGVQb2xpY3kucmVzb2x2ZShyYXcsIHJhdywgZW5hYmxlZCA9IHRydWUpKQogICAgICAgIH0KICAgICAgICB2YWwgcmF3ID0gc291cmNlKCJiYWRnZS5wbmciLCAidHlwZSIgdG8gInFkIiwgIm51bSIgdG8gIjEyIikKICAgICAgICBhc3NlcnROdWxsKFRleHRSZWFkZXJTb3VyY2VCdWJibGVQb2xpY3kucmVzb2x2ZShyYXcsICJ4Ii5yZXBlYXQoMiAqIDEwMjQgKiAxMDI0ICsgMSksIGVuYWJsZWQgPSB0cnVlKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGxhYmVscyBhcmUgYm91bmRlZCB3aXRob3V0IHNwbGl0dGluZyBhIHN1cHBsZW1lbnRhcnkgdW5pY29kZSBjaGFyYWN0ZXJgKCkgewogICAgICAgIHZhbCBsYWJlbCA9ICIxIi5yZXBlYXQoMjMpICsgIvCfjIUiICsgInRhaWwiCiAgICAgICAgdmFsIHJhdyA9IHNvdXJjZSgiYmFkZ2UucG5nIiwgInR5cGUiIHRvICJxZCIsICJudW0iIHRvIGxhYmVsKQogICAgICAgIGFzc2VydEVxdWFscyhidWJibGUoIjEiLnJlcGVhdCgyMykgKyAi8J+MhSIpLCBUZXh0UmVhZGVyU291cmNlQnViYmxlUG9saWN5LnJlc29sdmUocmF3LCAiYmFkZ2UucG5nIiwgZW5hYmxlZCA9IHRydWUpKQogICAgICAgIGFzc2VydEVxdWFscyhsYWJlbCwgSW1hZ2VTb3VyY2VPcHRpb25zLnBhcnNlKHJhdykhIS5vcHRpb24oIm51bSIpKQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.direct
+
+import io.legado.app.help.ImageSourceOptions
+import io.legado.app.utils.GSON
+import org.junit.Assert.*
+import org.junit.Test
+import java.net.URLEncoder
+import java.util.Base64
+
+class TextReaderSourceBubblePolicyTest {
+    private fun svg(text: String) = """<svg xmlns="http://www.w3.org/2000/svg" width="64" height="24"><text x="4" y="20">$text</text></svg>"""
+    private fun data(text: String) = "data:image/svg+xml;base64," + Base64.getEncoder().encodeToString(svg(text).toByteArray())
+    private fun encoded(value: String) = URLEncoder.encode(value, "UTF-8").replace("+", "%20")
+    private fun source(url: String = "badge.png", vararg options: Pair<String, String>) =
+        url + "," + GSON.toJson(mapOf(*options))
+    private fun bubble(text: String, status: String = "normal", color: String? = null) =
+        "bubble://paragraph?displayText=${encoded(text)}&num=${encoded(text)}&status=${encoded(status)}" +
+            (color?.let { "&displayColor=${encoded(it)}" } ?: "")
+
+    @Test fun `managed package conversion requires explicit opt in`() {
+        val raw = source(data("12"), "style" to "TEXT", "click" to "showCmt(1)")
+        assertNull(TextReaderSourceBubblePolicy.resolve(raw, data("12"), enabled = false))
+        assertEquals(bubble("12"), TextReaderSourceBubblePolicy.resolve(raw, data("12"), enabled = true))
+    }
+
+    @Test fun `source metadata wins over generated SVG and source click stays untouched`() {
+        val action = "showComment(book.name, java.get('title'))"
+        val raw = source("placeholder", "style" to "TEXT", "type" to "qd", "num" to "7+",
+            "status" to "emphasis", "color" to "#cafe00", "click" to action, "pclick" to "rule:7:blocked()")
+        val result = TextReaderSourceBubblePolicy.resolve(raw, data("12"), enabled = true)
+        assertEquals(bubble("7+", "emphasis", "#cafe00"), result)
+        val content = TextReaderDocument.prepare("", "<p>正文<img src='$raw'>结尾</p>")
+        assertEquals(listOf("正文结尾"), content.paragraphs(false))
+        assertEquals(TextReaderImageAction(raw, action), content.imageActions().values.single())
+        assertFalse(result!!.contains(action))
+        assertFalse(result.contains("blocked()"))
+    }
+
+    @Test fun `HTML attribute metadata and generated SVG work after request options were separated`() {
+        assertEquals(bubble("9+"), TextReaderSourceBubblePolicy.resolve(
+            "placeholder", data("9+"), style = "text", click = "showCmt(4)", enabled = true))
+        assertEquals(bubble("9+"), TextReaderSourceBubblePolicy.resolve(
+            "placeholder", data("9+"), style = "TEXT", enabled = true))
+    }
+
+    @Test fun `explicit standalone images and unrelated SVG artwork keep their source`() {
+        for (style in listOf("full", "single", "left", "center", "right")) {
+            val raw = source("cover.jpg", "style" to style, "type" to "qd", "num" to "12", "click" to "showCmt(2)")
+            assertNull(TextReaderSourceBubblePolicy.resolve(raw, data("12"), enabled = true))
+        }
+        assertNull(TextReaderSourceBubblePolicy.resolve(data("12"), data("12"), enabled = true))
+        assertNull(TextReaderSourceBubblePolicy.resolve(
+            source("cover.jpg", "num" to "12", "click" to "preview()"), "cover.jpg", enabled = true))
+    }
+
+    @Test fun `supported source types and display aliases preserve the native policy`() {
+        for (type in listOf("qd", "fqpl", "fanqie", "cmt", "comment", "comments", "review", "paragraph", "paragraphcomment")) {
+            assertEquals(bubble("12"), TextReaderSourceBubblePolicy.resolve(
+                source("badge.png", "type" to type, "num" to "12"), "badge.png", enabled = true))
+        }
+        for (key in listOf("displayText", "num", "\$num", "\${num}", "{{num}}", "count", "text", "label")) {
+            val raw = source("badge.png", "type" to "CMT", key to "99+")
+            assertEquals(bubble("99+"), TextReaderSourceBubblePolicy.resolve(raw, "badge.png", enabled = true))
+        }
+    }
+
+    @Test fun `color aliases and query parameters preserve encoded and literal plus signs`() {
+        for (key in listOf("displayColor", "color", "\$color", "\${color}", "{{color}}")) {
+            val raw = source("badge.png", "type" to "comment", "num" to "12", key to "#abcdef")
+            assertEquals(bubble("12", color = "#abcdef"),
+                TextReaderSourceBubblePolicy.resolve(raw, "badge.png", enabled = true))
+        }
+        val raw = source("https://book/badge.svg?num=6+&color=%23aabbcc&status=emphasis", "type" to "cmt")
+        assertEquals(bubble("6+", "emphasis", "#aabbcc"),
+            TextReaderSourceBubblePolicy.resolve(raw, "badge.svg", enabled = true))
+        val resolved = "https://book/badge.svg?displayText=8%2B&displayColor=%23aabbcc"
+        assertEquals(bubble("8+", color = "#aabbcc"),
+            TextReaderSourceBubblePolicy.resolve(source("placeholder", "type" to "cmt"), resolved, enabled = true))
+    }
+
+    @Test fun `legacy createSvg calls are read as metadata without executing a source action`() {
+        for (name in listOf("createSvg", "createSvg2")) {
+            val script = "$name(64, 64, '#fff', 98, 'normal'); throw new Error('must not run');"
+            val raw = source("placeholder", "type" to "qd", "js" to script)
+            assertEquals(bubble("98"), TextReaderSourceBubblePolicy.resolve(raw, "placeholder", enabled = true))
+        }
+        val raw = source("placeholder", "pclick" to "paragraphRule:rule:7:createSvg(64,64,0,15)")
+        assertEquals(bubble("15"), TextReaderSourceBubblePolicy.resolve(raw, "placeholder", enabled = true))
+        assertTrue(TextReaderDocument.prepare("", "<img src='$raw'>").imageActions().isEmpty())
+    }
+
+    @Test fun `percent SVG and nested XML text select the numeric label without decoding twice`() {
+        val xml = """<svg xmlns="http://www.w3.org/2000/svg"><text>评论</text><text><tspan>12</tspan>+🌅</text></svg>"""
+        val percent = "data:image/svg+xml," + encoded(xml)
+        assertEquals(bubble("12+🌅"), TextReaderSourceBubblePolicy.resolve(
+            "placeholder", percent, style = "TEXT", enabled = true))
+        assertEquals(bubble("5&lt;6"), TextReaderSourceBubblePolicy.resolve(
+            "placeholder", data("5&amp;lt;6"), style = "TEXT", enabled = true))
+    }
+
+    @Test fun `empty malformed oversized and explicit virtual resources stay on their original route`() {
+        for (resolved in listOf("data:image/svg+xml;base64,???", "data:image/svg+xml,%zz", "data:image/svg+xml,%3Csvg/%3E")) {
+            assertNull(TextReaderSourceBubblePolicy.resolve("placeholder", resolved, style = "TEXT", enabled = true))
+        }
+        for (raw in listOf("dp:12", "bubble://paragraph?num=12", "BUBBLE://paragraph?num=12")) {
+            assertNull(TextReaderSourceBubblePolicy.resolve(raw, raw, enabled = true))
+        }
+        val raw = source("badge.png", "type" to "qd", "num" to "12")
+        assertNull(TextReaderSourceBubblePolicy.resolve(raw, "x".repeat(2 * 1024 * 1024 + 1), enabled = true))
+    }
+
+    @Test fun `labels are bounded without splitting a supplementary unicode character`() {
+        val label = "1".repeat(23) + "🌅" + "tail"
+        val raw = source("badge.png", "type" to "qd", "num" to label)
+        assertEquals(bubble("1".repeat(23) + "🌅"), TextReaderSourceBubblePolicy.resolve(raw, "badge.png", enabled = true))
+        assertEquals(label, ImageSourceOptions.parse(raw)!!.option("num"))
+    }
+}

@@ -1,1 +1,245 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQuYXBwLkFjdGl2aXR5CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWQub3MuTWVzc2FnZQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViQ2hyb21lQ2xpZW50CmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJSZXNvdXJjZVJlcXVlc3QKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlNldHRpbmdzCmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJWaWV3CmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJWaWV3Q2xpZW50CmltcG9ydCBhbmRyb2lkLndpZGdldC5GcmFtZUxheW91dAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQmFzZVNvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLldlYkNhY2hlTWFuYWdlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLndlYlZpZXcuV2ViSnNFeHRlbnNpb25zCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAud2ViVmlldy5XZWJKc0V4dGVuc2lvbnMuQ29tcGFuaW9uLmdldEluamVjdGlvblN0cmluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLndlYlZpZXcuV2ViSnNFeHRlbnNpb25zLkNvbXBhbmlvbi5uYW1lQ2FjaGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC53ZWJWaWV3LldlYkpzRXh0ZW5zaW9ucy5Db21wYW5pb24ubmFtZUphdmEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC53ZWJWaWV3LldlYkpzRXh0ZW5zaW9ucy5Db21wYW5pb24ubmFtZVNvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5hc3NvY2lhdGlvbi5PbkxpbmVJbXBvcnRBY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5vcGVuVXJsCgppbnRlcm5hbCBvYmplY3QgQm9va0luZm9Vc2VXZWJIb3N0IHsKCiAgICBAU3VwcHJlc3NMaW50KCJTZXRKYXZhU2NyaXB0RW5hYmxlZCIpCiAgICBmdW4gY29uZmlndXJlKHdlYlZpZXc6IFdlYlZpZXcpIHsKICAgICAgICB3ZWJWaWV3LnNldHRpbmdzLmFwcGx5IHsKICAgICAgICAgICAgamF2YVNjcmlwdEVuYWJsZWQgPSB0cnVlCiAgICAgICAgICAgIGRvbVN0b3JhZ2VFbmFibGVkID0gdHJ1ZQogICAgICAgICAgICBsb2Fkc0ltYWdlc0F1dG9tYXRpY2FsbHkgPSB0cnVlCiAgICAgICAgICAgIGJsb2NrTmV0d29ya0ltYWdlID0gZmFsc2UKICAgICAgICAgICAgamF2YVNjcmlwdENhbk9wZW5XaW5kb3dzQXV0b21hdGljYWxseSA9IHRydWUKICAgICAgICAgICAgc2V0U3VwcG9ydE11bHRpcGxlV2luZG93cyh0cnVlKQogICAgICAgICAgICBtZWRpYVBsYXliYWNrUmVxdWlyZXNVc2VyR2VzdHVyZSA9IGZhbHNlCiAgICAgICAgICAgIGFsbG93Q29udGVudEFjY2VzcyA9IHRydWUKICAgICAgICAgICAgYWxsb3dGaWxlQWNjZXNzID0gdHJ1ZQogICAgICAgICAgICB0ZXh0Wm9vbSA9IDEwMAogICAgICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTE9MTElQT1ApIHsKICAgICAgICAgICAgICAgIG1peGVkQ29udGVudE1vZGUgPSBXZWJTZXR0aW5ncy5NSVhFRF9DT05URU5UX0FMV0FZU19BTExPVwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBiaW5kU291cmNlKHdlYlZpZXc6IFdlYlZpZXcsIHNvdXJjZTogQmFzZVNvdXJjZT8pIHsKICAgICAgICB2YWwgYmluZGluZyA9IHdlYlZpZXcuZ2V0VGFnKFIuaWQuYm9va19pbmZvX3VzZXdlYl9zb3VyY2VfYmluZGluZykgYXM/IFNvdXJjZUJpbmRpbmcKICAgICAgICBpZiAoYmluZGluZyAhPSBudWxsICYmIGJpbmRpbmcuc291cmNlID09PSBzb3VyY2UpIHJldHVybgogICAgICAgIGNvbmZpZ3VyZSh3ZWJWaWV3KQogICAgICAgIGlmIChiaW5kaW5nID09IG51bGwpIHsKICAgICAgICAgICAgd2ViVmlldy5hZGRKYXZhc2NyaXB0SW50ZXJmYWNlKFdlYkNhY2hlTWFuYWdlciwgbmFtZUNhY2hlKQogICAgICAgIH0KICAgICAgICBpZiAoc291cmNlICE9IG51bGwpIHsKICAgICAgICAgICAgd2ViVmlldy5hZGRKYXZhc2NyaXB0SW50ZXJmYWNlKHNvdXJjZSwgbmFtZVNvdXJjZSkKICAgICAgICAgICAgd2ViVmlldy5hZGRKYXZhc2NyaXB0SW50ZXJmYWNlKFdlYkpzRXh0ZW5zaW9ucyhzb3VyY2UsIG51bGwsIHdlYlZpZXcpLCBuYW1lSmF2YSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB3ZWJWaWV3LnJlbW92ZUphdmFzY3JpcHRJbnRlcmZhY2UobmFtZVNvdXJjZSkKICAgICAgICAgICAgd2ViVmlldy5yZW1vdmVKYXZhc2NyaXB0SW50ZXJmYWNlKG5hbWVKYXZhKQogICAgICAgIH0KICAgICAgICB3ZWJWaWV3LnNldFRhZyhSLmlkLmJvb2tfaW5mb191c2V3ZWJfc291cmNlX2JpbmRpbmcsIFNvdXJjZUJpbmRpbmcoc291cmNlKSkKICAgIH0KCiAgICBwcml2YXRlIGNsYXNzIFNvdXJjZUJpbmRpbmcodmFsIHNvdXJjZTogQmFzZVNvdXJjZT8pCgogICAgZnVuIGF0dGFjaFBvcHVwU3VwcG9ydCgKICAgICAgICBjb250YWluZXI6IFZpZXdHcm91cCwKICAgICAgICB3ZWJWaWV3OiBXZWJWaWV3LAogICAgICAgIHBvcHVwV2ViVmlld0NsaWVudEZhY3Rvcnk6ICgpIC0+IFdlYlZpZXdDbGllbnQgPSB7CiAgICAgICAgICAgIFBvcHVwV2ViVmlld0NsaWVudChjb250YWluZXIuY29udGV4dCkKICAgICAgICB9LAogICAgICAgIGNvbmZpZ3VyZVBvcHVwV2ViVmlldzogKFdlYlZpZXcpIC0+IFVuaXQgPSB7fSwKICAgICAgICBvblBvcHVwQ2hhbmdlZDogKEJvb2xlYW4pIC0+IFVuaXQgPSB7fSwKICAgICAgICBpbml0aWFsbHlSZXN1bWVkOiBCb29sZWFuID0gdHJ1ZQogICAgKSB7CiAgICAgICAgY29uZmlndXJlKHdlYlZpZXcpCiAgICAgICAgdmFsIGV4aXN0aW5nID0gY29udGFpbmVyLmdldFRhZyhSLmlkLmJvb2tfaW5mb191c2V3ZWJfcG9wdXBfaG9zdCkgYXM/IFBvcHVwQ2hyb21lQ2xpZW50CiAgICAgICAgaWYgKGV4aXN0aW5nICE9IG51bGwgJiYgZXhpc3Rpbmcucm9vdFdlYlZpZXcgPT09IHdlYlZpZXcpIHsKICAgICAgICAgICAgZXhpc3RpbmcudXBkYXRlKHBvcHVwV2ViVmlld0NsaWVudEZhY3RvcnksIGNvbmZpZ3VyZVBvcHVwV2ViVmlldywgb25Qb3B1cENoYW5nZWQpCiAgICAgICAgICAgIGV4aXN0aW5nLnNldFJlc3VtZWQoaW5pdGlhbGx5UmVzdW1lZCkKICAgICAgICAgICAgd2ViVmlldy53ZWJDaHJvbWVDbGllbnQgPSBleGlzdGluZwogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgZXhpc3Rpbmc/LmNsb3NlUG9wdXAoKQogICAgICAgIHZhbCBjaHJvbWVDbGllbnQgPSBQb3B1cENocm9tZUNsaWVudCgKICAgICAgICAgICAgcm9vdFdlYlZpZXcgPSB3ZWJWaWV3LAogICAgICAgICAgICBjb250YWluZXIgPSBjb250YWluZXIsCiAgICAgICAgICAgIHBvcHVwV2ViVmlld0NsaWVudEZhY3RvcnkgPSBwb3B1cFdlYlZpZXdDbGllbnRGYWN0b3J5LAogICAgICAgICAgICBjb25maWd1cmVQb3B1cFdlYlZpZXcgPSBjb25maWd1cmVQb3B1cFdlYlZpZXcsCiAgICAgICAgICAgIG9uUG9wdXBDaGFuZ2VkID0gb25Qb3B1cENoYW5nZWQKICAgICAgICApCiAgICAgICAgY29udGFpbmVyLnNldFRhZyhSLmlkLmJvb2tfaW5mb191c2V3ZWJfcG9wdXBfaG9zdCwgY2hyb21lQ2xpZW50KQogICAgICAgIHdlYlZpZXcud2ViQ2hyb21lQ2xpZW50ID0gY2hyb21lQ2xpZW50CiAgICAgICAgY2hyb21lQ2xpZW50LnNldFJlc3VtZWQoaW5pdGlhbGx5UmVzdW1lZCkKICAgIH0KCiAgICBmdW4gc2V0UmVzdW1lZChjb250YWluZXI6IFZpZXdHcm91cCwgcmVzdW1lZDogQm9vbGVhbikgewogICAgICAgIChjb250YWluZXIuZ2V0VGFnKFIuaWQuYm9va19pbmZvX3VzZXdlYl9wb3B1cF9ob3N0KSBhcz8gUG9wdXBDaHJvbWVDbGllbnQpPy5zZXRSZXN1bWVkKHJlc3VtZWQpCiAgICB9CgogICAgZnVuIGNsZWFyUG9wdXBzKGNvbnRhaW5lcjogVmlld0dyb3VwKSB7CiAgICAgICAgKGNvbnRhaW5lci5nZXRUYWcoUi5pZC5ib29rX2luZm9fdXNld2ViX3BvcHVwX2hvc3QpIGFzPyBQb3B1cENocm9tZUNsaWVudCk/LmNsb3NlUG9wdXAoKQogICAgICAgIGNvbnRhaW5lci5zZXRUYWcoUi5pZC5ib29rX2luZm9fdXNld2ViX3BvcHVwX2hvc3QsIG51bGwpCiAgICB9CgogICAgcHJpdmF0ZSBjbGFzcyBQb3B1cENocm9tZUNsaWVudCgKICAgICAgICB2YWwgcm9vdFdlYlZpZXc6IFdlYlZpZXcsCiAgICAgICAgcHJpdmF0ZSB2YWwgY29udGFpbmVyOiBWaWV3R3JvdXAsCiAgICAgICAgcHJpdmF0ZSB2YXIgcG9wdXBXZWJWaWV3Q2xpZW50RmFjdG9yeTogKCkgLT4gV2ViVmlld0NsaWVudCwKICAgICAgICBwcml2YXRlIHZhciBjb25maWd1cmVQb3B1cFdlYlZpZXc6IChXZWJWaWV3KSAtPiBVbml0LAogICAgICAgIHByaXZhdGUgdmFyIG9uUG9wdXBDaGFuZ2VkOiAoQm9vbGVhbikgLT4gVW5pdAogICAgKSA6IFdlYkNocm9tZUNsaWVudCgpIHsKCiAgICAgICAgcHJpdmF0ZSB2YXIgcG9wdXBXZWJWaWV3OiBXZWJWaWV3PyA9IG51bGwKICAgICAgICBwcml2YXRlIHZhciByZXN1bWVkID0gdHJ1ZQoKICAgICAgICBmdW4gc2V0UmVzdW1lZCh2YWx1ZTogQm9vbGVhbikgewogICAgICAgICAgICByZXN1bWVkID0gdmFsdWUKICAgICAgICAgICAgcG9wdXBXZWJWaWV3Py5sZXQgeyBpZiAodmFsdWUpIGl0Lm9uUmVzdW1lKCkgZWxzZSBpdC5vblBhdXNlKCkgfQogICAgICAgIH0KCiAgICAgICAgZnVuIHVwZGF0ZSgKICAgICAgICAgICAgcG9wdXBXZWJWaWV3Q2xpZW50RmFjdG9yeTogKCkgLT4gV2ViVmlld0NsaWVudCwKICAgICAgICAgICAgY29uZmlndXJlUG9wdXBXZWJWaWV3OiAoV2ViVmlldykgLT4gVW5pdCwKICAgICAgICAgICAgb25Qb3B1cENoYW5nZWQ6IChCb29sZWFuKSAtPiBVbml0CiAgICAgICAgKSB7CiAgICAgICAgICAgIHRoaXMucG9wdXBXZWJWaWV3Q2xpZW50RmFjdG9yeSA9IHBvcHVwV2ViVmlld0NsaWVudEZhY3RvcnkKICAgICAgICAgICAgdGhpcy5jb25maWd1cmVQb3B1cFdlYlZpZXcgPSBjb25maWd1cmVQb3B1cFdlYlZpZXcKICAgICAgICAgICAgdGhpcy5vblBvcHVwQ2hhbmdlZCA9IG9uUG9wdXBDaGFuZ2VkCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gZ2V0RGVmYXVsdFZpZGVvUG9zdGVyKCk6IEJpdG1hcCB7CiAgICAgICAgICAgIHJldHVybiBzdXBlci5nZXREZWZhdWx0VmlkZW9Qb3N0ZXIoKSA/OiBCaXRtYXAuY3JlYXRlQml0bWFwKDEsIDEsIEJpdG1hcC5Db25maWcuQVJHQl84ODg4KQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlV2luZG93KAogICAgICAgICAgICB2aWV3OiBXZWJWaWV3PywKICAgICAgICAgICAgaXNEaWFsb2c6IEJvb2xlYW4sCiAgICAgICAgICAgIGlzVXNlckdlc3R1cmU6IEJvb2xlYW4sCiAgICAgICAgICAgIHJlc3VsdE1zZzogTWVzc2FnZT8KICAgICAgICApOiBCb29sZWFuIHsKICAgICAgICAgICAgdmFsIHRyYW5zcG9ydCA9IHJlc3VsdE1zZz8ub2JqIGFzPyBXZWJWaWV3LldlYlZpZXdUcmFuc3BvcnQgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgICAgIGNsb3NlUG9wdXAoKQogICAgICAgICAgICB2YWwgcG9wdXAgPSBXZWJWaWV3KHZpZXc/LmNvbnRleHQgPzogY29udGFpbmVyLmNvbnRleHQpLmFwcGx5IHsKICAgICAgICAgICAgICAgIGxheW91dFBhcmFtcyA9IHBvcHVwTGF5b3V0UGFyYW1zKCkKICAgICAgICAgICAgICAgIHNldEJhY2tncm91bmRDb2xvcihhbmRyb2lkLmdyYXBoaWNzLkNvbG9yLlRSQU5TUEFSRU5UKQogICAgICAgICAgICAgICAgaXNGb2N1c2FibGUgPSB0cnVlCiAgICAgICAgICAgICAgICBpc0ZvY3VzYWJsZUluVG91Y2hNb2RlID0gdHJ1ZQogICAgICAgICAgICAgICAgY29uZmlndXJlKHRoaXMpCiAgICAgICAgICAgICAgICB3ZWJWaWV3Q2xpZW50ID0gcG9wdXBXZWJWaWV3Q2xpZW50RmFjdG9yeSgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgY29uZmlndXJlUG9wdXBXZWJWaWV3KHBvcHVwKQogICAgICAgICAgICBwb3B1cC53ZWJDaHJvbWVDbGllbnQgPSB0aGlzCiAgICAgICAgICAgIHBvcHVwV2ViVmlldyA9IHBvcHVwCiAgICAgICAgICAgIGNvbnRhaW5lci5hZGRWaWV3KHBvcHVwLCBwb3B1cExheW91dFBhcmFtcygpKQogICAgICAgICAgICBpZiAocmVzdW1lZCkgcG9wdXAub25SZXN1bWUoKSBlbHNlIHBvcHVwLm9uUGF1c2UoKQogICAgICAgICAgICBwb3B1cC5yZXF1ZXN0Rm9jdXMoKQogICAgICAgICAgICB0cmFuc3BvcnQud2ViVmlldyA9IHBvcHVwCiAgICAgICAgICAgIHJlc3VsdE1zZy5zZW5kVG9UYXJnZXQoKQogICAgICAgICAgICBvblBvcHVwQ2hhbmdlZCh0cnVlKQogICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQ2xvc2VXaW5kb3cod2luZG93OiBXZWJWaWV3PykgewogICAgICAgICAgICBpZiAod2luZG93ID09IG51bGwgfHwgd2luZG93ID09PSBwb3B1cFdlYlZpZXcpIHsKICAgICAgICAgICAgICAgIGNsb3NlUG9wdXAoKQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgKHdpbmRvdy5wYXJlbnQgYXM/IFZpZXdHcm91cCk/LnJlbW92ZVZpZXcod2luZG93KQogICAgICAgICAgICB3aW5kb3cuc3RvcExvYWRpbmcoKQogICAgICAgICAgICB3aW5kb3cud2ViQ2hyb21lQ2xpZW50ID0gbnVsbAogICAgICAgICAgICB3aW5kb3cud2ViVmlld0NsaWVudCA9IFdlYlZpZXdDbGllbnQoKQogICAgICAgICAgICB3aW5kb3cuZGVzdHJveSgpCiAgICAgICAgICAgIG9uUG9wdXBDaGFuZ2VkKGZhbHNlKQogICAgICAgIH0KCiAgICAgICAgZnVuIGNsb3NlUG9wdXAoKSB7CiAgICAgICAgICAgIHZhbCBwb3B1cCA9IHBvcHVwV2ViVmlldyA/OiByZXR1cm4KICAgICAgICAgICAgcG9wdXBXZWJWaWV3ID0gbnVsbAogICAgICAgICAgICAocG9wdXAucGFyZW50IGFzPyBWaWV3R3JvdXApPy5yZW1vdmVWaWV3KHBvcHVwKQogICAgICAgICAgICBwb3B1cC5zdG9wTG9hZGluZygpCiAgICAgICAgICAgIHBvcHVwLndlYkNocm9tZUNsaWVudCA9IG51bGwKICAgICAgICAgICAgcG9wdXAud2ViVmlld0NsaWVudCA9IFdlYlZpZXdDbGllbnQoKQogICAgICAgICAgICBwb3B1cC5kZXN0cm95KCkKICAgICAgICAgICAgb25Qb3B1cENoYW5nZWQoZmFsc2UpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBwb3B1cExheW91dFBhcmFtcygpOiBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zIHsKICAgICAgICAgICAgcmV0dXJuIGlmIChjb250YWluZXIgaXMgRnJhbWVMYXlvdXQpIHsKICAgICAgICAgICAgICAgIEZyYW1lTGF5b3V0LkxheW91dFBhcmFtcygKICAgICAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwKICAgICAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgVmlld0dyb3VwLkxheW91dFBhcmFtcygKICAgICAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwKICAgICAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgY2xhc3MgUG9wdXBXZWJWaWV3Q2xpZW50KAogICAgICAgIHByaXZhdGUgdmFsIGNvbnRleHQ6IENvbnRleHQKICAgICkgOiBXZWJWaWV3Q2xpZW50KCkgewoKICAgICAgICBwcml2YXRlIHZhbCBqc1N0ciA9IGdldEluamVjdGlvblN0cmluZwoKICAgICAgICBvdmVycmlkZSBmdW4gc2hvdWxkT3ZlcnJpZGVVcmxMb2FkaW5nKAogICAgICAgICAgICB2aWV3OiBXZWJWaWV3PywKICAgICAgICAgICAgcmVxdWVzdDogV2ViUmVzb3VyY2VSZXF1ZXN0PwogICAgICAgICk6IEJvb2xlYW4gewogICAgICAgICAgICB2YWwgdXJpID0gcmVxdWVzdD8udXJsID86IHJldHVybiB0cnVlCiAgICAgICAgICAgIHJldHVybiB3aGVuICh1cmkuc2NoZW1lKSB7CiAgICAgICAgICAgICAgICAiaHR0cCIsICJodHRwcyIgLT4gZmFsc2UKICAgICAgICAgICAgICAgICJsZWdhZG8iLCAieXVlZHUiIC0+IHsKICAgICAgICAgICAgICAgICAgICBjb250ZXh0LnN0YXJ0QWN0aXZpdHkoSW50ZW50KGNvbnRleHQsIE9uTGluZUltcG9ydEFjdGl2aXR5OjpjbGFzcy5qYXZhKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGRhdGEgPSB1cmkKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGNvbnRleHQgIWlzIEFjdGl2aXR5KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSykKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICAgICAgdHJ1ZQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgICAgIGNvbnRleHQub3BlblVybCh1cmkpCiAgICAgICAgICAgICAgICAgICAgdHJ1ZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gb25QYWdlU3RhcnRlZCh2aWV3OiBXZWJWaWV3PywgdXJsOiBTdHJpbmc/LCBmYXZpY29uOiBCaXRtYXA/KSB7CiAgICAgICAgICAgIHN1cGVyLm9uUGFnZVN0YXJ0ZWQodmlldywgdXJsLCBmYXZpY29uKQogICAgICAgICAgICBydW5DYXRjaGluZyB7IHZpZXc/LmV2YWx1YXRlSmF2YXNjcmlwdChqc1N0ciwgbnVsbCkgfQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUGFnZUZpbmlzaGVkKHZpZXc6IFdlYlZpZXc/LCB1cmw6IFN0cmluZz8pIHsKICAgICAgICAgICAgc3VwZXIub25QYWdlRmluaXNoZWQodmlldywgdXJsKQogICAgICAgICAgICBydW5DYXRjaGluZyB7IHZpZXc/LmV2YWx1YXRlSmF2YXNjcmlwdChqc1N0ciwgbnVsbCkgfQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.ui.book.info
+
+import android.annotation.SuppressLint
+import android.app.Activity
+import android.content.Context
+import android.content.Intent
+import android.graphics.Bitmap
+import android.os.Build
+import android.os.Message
+import android.view.ViewGroup
+import android.webkit.WebChromeClient
+import android.webkit.WebResourceRequest
+import android.webkit.WebSettings
+import android.webkit.WebView
+import android.webkit.WebViewClient
+import android.widget.FrameLayout
+import io.legado.app.R
+import io.legado.app.data.entities.BaseSource
+import io.legado.app.help.WebCacheManager
+import io.legado.app.help.webView.WebJsExtensions
+import io.legado.app.help.webView.WebJsExtensions.Companion.getInjectionString
+import io.legado.app.help.webView.WebJsExtensions.Companion.nameCache
+import io.legado.app.help.webView.WebJsExtensions.Companion.nameJava
+import io.legado.app.help.webView.WebJsExtensions.Companion.nameSource
+import io.legado.app.ui.association.OnLineImportActivity
+import io.legado.app.utils.openUrl
+
+internal object BookInfoUseWebHost {
+
+    @SuppressLint("SetJavaScriptEnabled")
+    fun configure(webView: WebView) {
+        webView.settings.apply {
+            javaScriptEnabled = true
+            domStorageEnabled = true
+            loadsImagesAutomatically = true
+            blockNetworkImage = false
+            javaScriptCanOpenWindowsAutomatically = true
+            setSupportMultipleWindows(true)
+            mediaPlaybackRequiresUserGesture = false
+            allowContentAccess = true
+            allowFileAccess = true
+            textZoom = 100
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
+                mixedContentMode = WebSettings.MIXED_CONTENT_ALWAYS_ALLOW
+            }
+        }
+    }
+
+    fun bindSource(webView: WebView, source: BaseSource?) {
+        val binding = webView.getTag(R.id.book_info_useweb_source_binding) as? SourceBinding
+        if (binding != null && binding.source === source) return
+        configure(webView)
+        if (binding == null) {
+            webView.addJavascriptInterface(WebCacheManager, nameCache)
+        }
+        if (source != null) {
+            webView.addJavascriptInterface(source, nameSource)
+            webView.addJavascriptInterface(WebJsExtensions(source, null, webView), nameJava)
+        } else {
+            webView.removeJavascriptInterface(nameSource)
+            webView.removeJavascriptInterface(nameJava)
+        }
+        webView.setTag(R.id.book_info_useweb_source_binding, SourceBinding(source))
+    }
+
+    private class SourceBinding(val source: BaseSource?)
+
+    fun attachPopupSupport(
+        container: ViewGroup,
+        webView: WebView,
+        popupWebViewClientFactory: () -> WebViewClient = {
+            PopupWebViewClient(container.context)
+        },
+        configurePopupWebView: (WebView) -> Unit = {},
+        onPopupChanged: (Boolean) -> Unit = {},
+        initiallyResumed: Boolean = true
+    ) {
+        configure(webView)
+        val existing = container.getTag(R.id.book_info_useweb_popup_host) as? PopupChromeClient
+        if (existing != null && existing.rootWebView === webView) {
+            existing.update(popupWebViewClientFactory, configurePopupWebView, onPopupChanged)
+            existing.setResumed(initiallyResumed)
+            webView.webChromeClient = existing
+            return
+        }
+        existing?.closePopup()
+        val chromeClient = PopupChromeClient(
+            rootWebView = webView,
+            container = container,
+            popupWebViewClientFactory = popupWebViewClientFactory,
+            configurePopupWebView = configurePopupWebView,
+            onPopupChanged = onPopupChanged
+        )
+        container.setTag(R.id.book_info_useweb_popup_host, chromeClient)
+        webView.webChromeClient = chromeClient
+        chromeClient.setResumed(initiallyResumed)
+    }
+
+    fun setResumed(container: ViewGroup, resumed: Boolean) {
+        (container.getTag(R.id.book_info_useweb_popup_host) as? PopupChromeClient)?.setResumed(resumed)
+    }
+
+    fun clearPopups(container: ViewGroup) {
+        (container.getTag(R.id.book_info_useweb_popup_host) as? PopupChromeClient)?.closePopup()
+        container.setTag(R.id.book_info_useweb_popup_host, null)
+    }
+
+    private class PopupChromeClient(
+        val rootWebView: WebView,
+        private val container: ViewGroup,
+        private var popupWebViewClientFactory: () -> WebViewClient,
+        private var configurePopupWebView: (WebView) -> Unit,
+        private var onPopupChanged: (Boolean) -> Unit
+    ) : WebChromeClient() {
+
+        private var popupWebView: WebView? = null
+        private var resumed = true
+
+        fun setResumed(value: Boolean) {
+            resumed = value
+            popupWebView?.let { if (value) it.onResume() else it.onPause() }
+        }
+
+        fun update(
+            popupWebViewClientFactory: () -> WebViewClient,
+            configurePopupWebView: (WebView) -> Unit,
+            onPopupChanged: (Boolean) -> Unit
+        ) {
+            this.popupWebViewClientFactory = popupWebViewClientFactory
+            this.configurePopupWebView = configurePopupWebView
+            this.onPopupChanged = onPopupChanged
+        }
+
+        override fun getDefaultVideoPoster(): Bitmap {
+            return super.getDefaultVideoPoster() ?: Bitmap.createBitmap(1, 1, Bitmap.Config.ARGB_8888)
+        }
+
+        override fun onCreateWindow(
+            view: WebView?,
+            isDialog: Boolean,
+            isUserGesture: Boolean,
+            resultMsg: Message?
+        ): Boolean {
+            val transport = resultMsg?.obj as? WebView.WebViewTransport ?: return false
+            closePopup()
+            val popup = WebView(view?.context ?: container.context).apply {
+                layoutParams = popupLayoutParams()
+                setBackgroundColor(android.graphics.Color.TRANSPARENT)
+                isFocusable = true
+                isFocusableInTouchMode = true
+                configure(this)
+                webViewClient = popupWebViewClientFactory()
+            }
+            configurePopupWebView(popup)
+            popup.webChromeClient = this
+            popupWebView = popup
+            container.addView(popup, popupLayoutParams())
+            if (resumed) popup.onResume() else popup.onPause()
+            popup.requestFocus()
+            transport.webView = popup
+            resultMsg.sendToTarget()
+            onPopupChanged(true)
+            return true
+        }
+
+        override fun onCloseWindow(window: WebView?) {
+            if (window == null || window === popupWebView) {
+                closePopup()
+                return
+            }
+            (window.parent as? ViewGroup)?.removeView(window)
+            window.stopLoading()
+            window.webChromeClient = null
+            window.webViewClient = WebViewClient()
+            window.destroy()
+            onPopupChanged(false)
+        }
+
+        fun closePopup() {
+            val popup = popupWebView ?: return
+            popupWebView = null
+            (popup.parent as? ViewGroup)?.removeView(popup)
+            popup.stopLoading()
+            popup.webChromeClient = null
+            popup.webViewClient = WebViewClient()
+            popup.destroy()
+            onPopupChanged(false)
+        }
+
+        private fun popupLayoutParams(): ViewGroup.LayoutParams {
+            return if (container is FrameLayout) {
+                FrameLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.MATCH_PARENT
+                )
+            } else {
+                ViewGroup.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.MATCH_PARENT
+                )
+            }
+        }
+    }
+
+    private class PopupWebViewClient(
+        private val context: Context
+    ) : WebViewClient() {
+
+        private val jsStr = getInjectionString
+
+        override fun shouldOverrideUrlLoading(
+            view: WebView?,
+            request: WebResourceRequest?
+        ): Boolean {
+            val uri = request?.url ?: return true
+            return when (uri.scheme) {
+                "http", "https" -> false
+                "legado", "yuedu" -> {
+                    context.startActivity(Intent(context, OnLineImportActivity::class.java).apply {
+                        data = uri
+                        if (context !is Activity) {
+                            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                        }
+                    })
+                    true
+                }
+
+                else -> {
+                    context.openUrl(uri)
+                    true
+                }
+            }
+        }
+
+        override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
+            super.onPageStarted(view, url, favicon)
+            runCatching { view?.evaluateJavascript(jsStr, null) }
+        }
+
+        override fun onPageFinished(view: WebView?, url: String?) {
+            super.onPageFinished(view, url)
+            runCatching { view?.evaluateJavascript(jsStr, null) }
+        }
+    }
+}

@@ -1,1 +1,138 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwCgppbXBvcnQgYW5kcm9pZC50ZXh0LlRleHRVdGlscwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBQYXR0ZXJuLmVxdWFsc1JlZ2V4CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcFBhdHRlcm4uc2VtaWNvbG9uUmVnZXgKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkNvb2tpZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLkNhY2hlTWFuYWdlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuQ29va2llTWFuYWdlci5nZXRDb29raWVOb1Nlc3Npb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLkNvb2tpZU1hbmFnZXIubWVyZ2VDb29raWVzVG9NYXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmFwaS5Db29raWVNYW5hZ2VySW50ZXJmYWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLk5ldHdvcmtVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5yZW1vdmVDb29raWUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3BsaXROb3RCbGFuawoKQEtlZXAKb2JqZWN0IENvb2tpZVN0b3JlIDogQ29va2llTWFuYWdlckludGVyZmFjZSB7CgogICAgLyoqCiAgICAgKuS/neWtmGNvb2tpZeWIsOaVsOaNruW6k++8jOS8muiHquWKqOivhuWIq3VybOeahOS6jOe6p+Wfn+WQjQogICAgICovCiAgICBvdmVycmlkZSBmdW4gc2V0Q29va2llKHVybDogU3RyaW5nLCBjb29raWU6IFN0cmluZz8pIHsKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgZG9tYWluID0gTmV0d29ya1V0aWxzLmdldFN1YkRvbWFpbih1cmwpCiAgICAgICAgICAgIENhY2hlTWFuYWdlci5wdXRNZW1vcnkoIiR7ZG9tYWlufV9jb29raWUiLCBjb29raWUgPzogIiIpCiAgICAgICAgICAgIHZhbCBjb29raWVCZWFuID0gQ29va2llKGRvbWFpbiwgY29va2llID86ICIiKQogICAgICAgICAgICBhcHBEYi5jb29raWVEYW8uaW5zZXJ0KGNvb2tpZUJlYW4pCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIEFwcExvZy5wdXQoIuS/neWtmENvb2tpZeWksei0pVxuJGUiLCBlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2V0V2ViQ29va2llKHVybDogU3RyaW5nLCBjb29raWU6IFN0cmluZykgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBiYXNlVXJsID0gTmV0d29ya1V0aWxzLmdldEJhc2VVcmwodXJsKSA/OiByZXR1cm4KICAgICAgICAgICAgdmFsIGNvb2tpZXMgPSBjb29raWUuc3BsaXROb3RCbGFuaygiOyIpCiAgICAgICAgICAgIHZhbCBjb29raWVNYW5hZ2VyID0gYW5kcm9pZC53ZWJraXQuQ29va2llTWFuYWdlci5nZXRJbnN0YW5jZSgpCiAgICAgICAgICAgIGNvb2tpZU1hbmFnZXIucmVtb3ZlU2Vzc2lvbkNvb2tpZXMobnVsbCkKICAgICAgICAgICAgY29va2llcy5mb3JFYWNoIHsKICAgICAgICAgICAgICAgIGNvb2tpZU1hbmFnZXIuc2V0Q29va2llKGJhc2VVcmwsIGl0KQogICAgICAgICAgICB9CiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIEFwcExvZy5wdXQoIuiuvue9rldlYkNvb2tpZeWksei0pVxuJGUiLCBlKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcmVwbGFjZUNvb2tpZSh1cmw6IFN0cmluZywgY29va2llOiBTdHJpbmcpIHsKICAgICAgICBpZiAoVGV4dFV0aWxzLmlzRW1wdHkodXJsKSB8fCBUZXh0VXRpbHMuaXNFbXB0eShjb29raWUpKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgb2xkQ29va2llID0gZ2V0Q29va2llTm9TZXNzaW9uKHVybCkKICAgICAgICBpZiAoVGV4dFV0aWxzLmlzRW1wdHkob2xkQ29va2llKSkgewogICAgICAgICAgICBzZXRDb29raWUodXJsLCBjb29raWUpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIGNvb2tpZU1hcCA9IGNvb2tpZVRvTWFwKG9sZENvb2tpZSkKICAgICAgICAgICAgY29va2llTWFwLnB1dEFsbChjb29raWVUb01hcChjb29raWUpKQogICAgICAgICAgICB2YWwgbmV3Q29va2llID0gbWFwVG9Db29raWUoY29va2llTWFwKQogICAgICAgICAgICBzZXRDb29raWUodXJsLCBuZXdDb29raWUpCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICrojrflj5Z1cmzmiYDlsZ7nmoTkuoznuqfln5/lkI3nmoRjb29raWUKICAgICAqLwogICAgb3ZlcnJpZGUgZnVuIGdldENvb2tpZSh1cmw6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGRvbWFpbiA9IE5ldHdvcmtVdGlscy5nZXRTdWJEb21haW4odXJsKQoKICAgICAgICB2YWwgY29va2llID0gZ2V0Q29va2llTm9TZXNzaW9uKHVybCkKICAgICAgICB2YWwgc2Vzc2lvbkNvb2tpZSA9IENvb2tpZU1hbmFnZXIuZ2V0U2Vzc2lvbkNvb2tpZShkb21haW4pCgogICAgICAgIHZhbCBjb29raWVNYXAgPSBtZXJnZUNvb2tpZXNUb01hcChjb29raWUsIHNlc3Npb25Db29raWUpCgogICAgICAgIHZhciBjayA9IG1hcFRvQ29va2llKGNvb2tpZU1hcCkgPzogIiIKICAgICAgICB3aGlsZSAoY2subGVuZ3RoID4gNDA5NikgewogICAgICAgICAgICB2YWwgcmVtb3ZlS2V5ID0gY29va2llTWFwLmtleXMucmFuZG9tKCkKICAgICAgICAgICAgQ29va2llTWFuYWdlci5yZW1vdmVDb29raWUodXJsLCByZW1vdmVLZXkpCiAgICAgICAgICAgIGNvb2tpZU1hcC5yZW1vdmUocmVtb3ZlS2V5KQogICAgICAgICAgICBjayA9IG1hcFRvQ29va2llKGNvb2tpZU1hcCkgPzogIiIKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGNrCiAgICB9CgogICAgZnVuIGdldEtleSh1cmw6IFN0cmluZywga2V5OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBjb29raWUgPSBnZXRDb29raWUodXJsKQogICAgICAgIHZhbCBzZXNzaW9uQ29va2llID0gQ29va2llTWFuYWdlci5nZXRTZXNzaW9uQ29va2llKHVybCkKICAgICAgICB2YWwgY29va2llTWFwID0gbWVyZ2VDb29raWVzVG9NYXAoY29va2llLCBzZXNzaW9uQ29va2llKQogICAgICAgIHJldHVybiBjb29raWVNYXBba2V5XSA/OiAiIgogICAgfQoKICAgIG92ZXJyaWRlIGZ1biByZW1vdmVDb29raWUodXJsOiBTdHJpbmcpIHsKICAgICAgICB2YWwgZG9tYWluID0gTmV0d29ya1V0aWxzLmdldFN1YkRvbWFpbih1cmwpCiAgICAgICAgYXBwRGIuY29va2llRGFvLmRlbGV0ZShkb21haW4pCiAgICAgICAgQ2FjaGVNYW5hZ2VyLmRlbGV0ZU1lbW9yeSgiJHtkb21haW59X2Nvb2tpZSIpCiAgICAgICAgQ2FjaGVNYW5hZ2VyLmRlbGV0ZU1lbW9yeSgiJHtkb21haW59X3Nlc3Npb25fY29va2llIikKICAgICAgICBhbmRyb2lkLndlYmtpdC5Db29raWVNYW5hZ2VyLmdldEluc3RhbmNlKCkucmVtb3ZlQ29va2llKHVybCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gY29va2llVG9NYXAoY29va2llOiBTdHJpbmcpOiBNdXRhYmxlTWFwPFN0cmluZywgU3RyaW5nPiB7CiAgICAgICAgdmFsIGNvb2tpZU1hcCA9IG11dGFibGVNYXBPZjxTdHJpbmcsIFN0cmluZz4oKQogICAgICAgIGlmIChjb29raWUuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHJldHVybiBjb29raWVNYXAKICAgICAgICB9CiAgICAgICAgdmFsIHBhaXJBcnJheSA9IGNvb2tpZS5zcGxpdChzZW1pY29sb25SZWdleCkuZHJvcExhc3RXaGlsZSB7IGl0LmlzRW1wdHkoKSB9LnRvVHlwZWRBcnJheSgpCiAgICAgICAgZm9yIChwYWlyIGluIHBhaXJBcnJheSkgewogICAgICAgICAgICB2YWwgcGFpcnMgPSBwYWlyLnNwbGl0KGVxdWFsc1JlZ2V4LCAyKS5kcm9wTGFzdFdoaWxlIHsgaXQuaXNFbXB0eSgpIH0udG9UeXBlZEFycmF5KCkKICAgICAgICAgICAgaWYgKHBhaXJzLnNpemUgPD0gMSkgewogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwga2V5ID0gcGFpcnNbMF0udHJpbSB7IGl0IDw9ICcgJyB9CiAgICAgICAgICAgIHZhbCB2YWx1ZSA9IHBhaXJzWzFdCiAgICAgICAgICAgIGlmICh2YWx1ZS5pc05vdEJsYW5rKCkgfHwgdmFsdWUudHJpbSB7IGl0IDw9ICcgJyB9ID09ICJudWxsIikgewogICAgICAgICAgICAgICAgY29va2llTWFwW2tleV0gPSB2YWx1ZS50cmltIHsgaXQgPD0gJyAnIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gY29va2llTWFwCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG1hcFRvQ29va2llKGNvb2tpZU1hcDogTWFwPFN0cmluZywgU3RyaW5nPj8pOiBTdHJpbmc/IHsKICAgICAgICBpZiAoY29va2llTWFwLmlzTnVsbE9yRW1wdHkoKSkgewogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgICB2YWwgYnVpbGRlciA9IFN0cmluZ0J1aWxkZXIoKQogICAgICAgIGNvb2tpZU1hcC5rZXlzLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGtleSAtPgogICAgICAgICAgICBpZiAoaW5kZXggPiAwKSBidWlsZGVyLmFwcGVuZCgiOyAiKQogICAgICAgICAgICBidWlsZGVyLmFwcGVuZChrZXkpLmFwcGVuZCgiPSIpLmFwcGVuZChjb29raWVNYXBba2V5XSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGJ1aWxkZXIudG9TdHJpbmcoKQogICAgfQoKICAgIGZ1biBjbGVhcigpIHsKICAgICAgICBhcHBEYi5jb29raWVEYW8uZGVsZXRlT2tIdHRwKCkKICAgIH0KCn0=
+@file:Suppress("unused")
+
+package io.legado.app.help.http
+
+import android.text.TextUtils
+import androidx.annotation.Keep
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.AppPattern.equalsRegex
+import io.legado.app.constant.AppPattern.semicolonRegex
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Cookie
+import io.legado.app.help.CacheManager
+import io.legado.app.help.http.CookieManager.getCookieNoSession
+import io.legado.app.help.http.CookieManager.mergeCookiesToMap
+import io.legado.app.help.http.api.CookieManagerInterface
+import io.legado.app.utils.NetworkUtils
+import io.legado.app.utils.removeCookie
+import io.legado.app.utils.splitNotBlank
+
+@Keep
+object CookieStore : CookieManagerInterface {
+
+    /**
+     *保存cookie到数据库，会自动识别url的二级域名
+     */
+    override fun setCookie(url: String, cookie: String?) {
+        try {
+            val domain = NetworkUtils.getSubDomain(url)
+            CacheManager.putMemory("${domain}_cookie", cookie ?: "")
+            val cookieBean = Cookie(domain, cookie ?: "")
+            appDb.cookieDao.insert(cookieBean)
+        } catch (e: Exception) {
+            AppLog.put("保存Cookie失败\n$e", e)
+        }
+    }
+
+    fun setWebCookie(url: String, cookie: String) {
+        try {
+            val baseUrl = NetworkUtils.getBaseUrl(url) ?: return
+            val cookies = cookie.splitNotBlank(";")
+            val cookieManager = android.webkit.CookieManager.getInstance()
+            cookieManager.removeSessionCookies(null)
+            cookies.forEach {
+                cookieManager.setCookie(baseUrl, it)
+            }
+        } catch (e: Exception) {
+            AppLog.put("设置WebCookie失败\n$e", e)
+        }
+    }
+
+    override fun replaceCookie(url: String, cookie: String) {
+        if (TextUtils.isEmpty(url) || TextUtils.isEmpty(cookie)) {
+            return
+        }
+        val oldCookie = getCookieNoSession(url)
+        if (TextUtils.isEmpty(oldCookie)) {
+            setCookie(url, cookie)
+        } else {
+            val cookieMap = cookieToMap(oldCookie)
+            cookieMap.putAll(cookieToMap(cookie))
+            val newCookie = mapToCookie(cookieMap)
+            setCookie(url, newCookie)
+        }
+    }
+
+    /**
+     *获取url所属的二级域名的cookie
+     */
+    override fun getCookie(url: String): String {
+        val domain = NetworkUtils.getSubDomain(url)
+
+        val cookie = getCookieNoSession(url)
+        val sessionCookie = CookieManager.getSessionCookie(domain)
+
+        val cookieMap = mergeCookiesToMap(cookie, sessionCookie)
+
+        var ck = mapToCookie(cookieMap) ?: ""
+        while (ck.length > 4096) {
+            val removeKey = cookieMap.keys.random()
+            CookieManager.removeCookie(url, removeKey)
+            cookieMap.remove(removeKey)
+            ck = mapToCookie(cookieMap) ?: ""
+        }
+        return ck
+    }
+
+    fun getKey(url: String, key: String): String {
+        val cookie = getCookie(url)
+        val sessionCookie = CookieManager.getSessionCookie(url)
+        val cookieMap = mergeCookiesToMap(cookie, sessionCookie)
+        return cookieMap[key] ?: ""
+    }
+
+    override fun removeCookie(url: String) {
+        val domain = NetworkUtils.getSubDomain(url)
+        appDb.cookieDao.delete(domain)
+        CacheManager.deleteMemory("${domain}_cookie")
+        CacheManager.deleteMemory("${domain}_session_cookie")
+        android.webkit.CookieManager.getInstance().removeCookie(url)
+    }
+
+    override fun cookieToMap(cookie: String): MutableMap<String, String> {
+        val cookieMap = mutableMapOf<String, String>()
+        if (cookie.isBlank()) {
+            return cookieMap
+        }
+        val pairArray = cookie.split(semicolonRegex).dropLastWhile { it.isEmpty() }.toTypedArray()
+        for (pair in pairArray) {
+            val pairs = pair.split(equalsRegex, 2).dropLastWhile { it.isEmpty() }.toTypedArray()
+            if (pairs.size <= 1) {
+                continue
+            }
+            val key = pairs[0].trim { it <= ' ' }
+            val value = pairs[1]
+            if (value.isNotBlank() || value.trim { it <= ' ' } == "null") {
+                cookieMap[key] = value.trim { it <= ' ' }
+            }
+        }
+        return cookieMap
+    }
+
+    override fun mapToCookie(cookieMap: Map<String, String>?): String? {
+        if (cookieMap.isNullOrEmpty()) {
+            return null
+        }
+        val builder = StringBuilder()
+        cookieMap.keys.forEachIndexed { index, key ->
+            if (index > 0) builder.append("; ")
+            builder.append(key).append("=").append(cookieMap[key])
+        }
+        return builder.toString()
+    }
+
+    fun clear() {
+        appDb.cookieDao.deleteOkHttp()
+    }
+
+}

@@ -1,1 +1,257 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMuRG5zU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uS2VlcAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLk5vU3RhY2tUcmFjZUV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BdG9taWNUZXh0RmlsZVN0b3JlCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVSdWxlLkNvbXBhbmlvbi5zZXRDb3JvdXRpbmVDb250ZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVVcmwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuQUNhY2hlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkZpbGVVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmNvbXByZXNzLlppcFV0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmNyZWF0ZUZpbGVSZXBsYWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmV4dGVybmFsQ2FjaGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jdXJyZW50Q29yb3V0aW5lQ29udGV4dAppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLmlvLkZpbGUKCkBTdXBwcmVzcygiTWVtYmVyVmlzaWJpbGl0eUNhbkJlUHJpdmF0ZSIpCm9iamVjdCBEaXJlY3RMaW5rVXBsb2FkIHsKCiAgICBjb25zdCB2YWwgcnVsZUZpbGVOYW1lID0gImRpcmVjdExpbmtVcGxvYWRSdWxlLmpzb24iCiAgICBjb25zdCB2YWwgTUFYX1JVTEVfSlNPTl9CWVRFUyA9IERpcmVjdExpbmtVcGxvYWRSdWxlQ29kZWMuTUFYX0pTT05fQllURVMKCiAgICBwcml2YXRlIHZhbCBjb25maWdMb2NrID0gQW55KCkKICAgIHByaXZhdGUgdmFsIHBlcnNpc3RlbnRDYWNoZSBieSBsYXp5IHsgQUNhY2hlLmdldChjYWNoZURpciA9IGZhbHNlKSB9CgogICAgQFRocm93cyhOb1N0YWNrVHJhY2VFeGNlcHRpb246OmNsYXNzKQogICAgc3VzcGVuZCBmdW4gdXBMb2FkKAogICAgICAgIGZpbGVOYW1lOiBTdHJpbmcsCiAgICAgICAgZmlsZTogQW55LAogICAgICAgIGNvbnRlbnRUeXBlOiBTdHJpbmcsCiAgICAgICAgcnVsZTogUnVsZSA9IGdldFJ1bGUoKQogICAgKTogU3RyaW5nIHsKICAgICAgICB2YWwgdXJsID0gc2FmZVN0cmluZyhydWxlLnVwbG9hZFVybCkKICAgICAgICBpZiAodXJsLmlzQmxhbmsoKSkgewogICAgICAgICAgICB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuS4iuS8oHVybOacqumFjee9riIpCiAgICAgICAgfQogICAgICAgIHZhbCBkb3dubG9hZFVybFJ1bGUgPSBzYWZlU3RyaW5nKHJ1bGUuZG93bmxvYWRVcmxSdWxlKQogICAgICAgIGlmIChkb3dubG9hZFVybFJ1bGUuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi5LiL6L295Zyw5Z2A6KeE5YiZ5pyq6YWN572uIikKICAgICAgICB9CiAgICAgICAgdmFsIHNhZmVSdWxlID0gRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5jYW5vbmljYWxpemUocnVsZSkuZ2V0T3JFbHNlIHsKICAgICAgICAgICAgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKAogICAgICAgICAgICAgICAgIuebtOmTvuS4iuS8oOinhOWImeaXoOaViO+8miR7aXQubG9jYWxpemVkTWVzc2FnZSA/OiAi5qC85byP5LiN5q2j56GuIn0iCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgdmFsIHNhZmVVcGxvYWRVcmwgPSBzYWZlUnVsZS51cGxvYWRVcmwKICAgICAgICB2YWwgc2FmZURvd25sb2FkVXJsUnVsZSA9IHNhZmVSdWxlLmRvd25sb2FkVXJsUnVsZQogICAgICAgIHZhciBtRmlsZU5hbWUgPSBmaWxlTmFtZQogICAgICAgIHZhciBtRmlsZSA9IGZpbGUKICAgICAgICB2YXIgbUNvbnRlbnRUeXBlID0gY29udGVudFR5cGUKICAgICAgICBpZiAoc2FmZVJ1bGUuY29tcHJlc3MgJiYgY29udGVudFR5cGUgIT0gImFwcGxpY2F0aW9uL3ppcCIpIHsKICAgICAgICAgICAgbUZpbGVOYW1lID0gIiRmaWxlTmFtZS56aXAiCiAgICAgICAgICAgIG1Db250ZW50VHlwZSA9ICJhcHBsaWNhdGlvbi96aXAiCiAgICAgICAgICAgIG1GaWxlID0gd2hlbiAoZmlsZSkgewogICAgICAgICAgICAgICAgaXMgRmlsZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHppcEZpbGUgPSBGaWxlKEZpbGVVdGlscy5nZXRQYXRoKGFwcEN0eC5leHRlcm5hbENhY2hlLCAidXBsb2FkIiwgbUZpbGVOYW1lKSkKICAgICAgICAgICAgICAgICAgICB6aXBGaWxlLmNyZWF0ZUZpbGVSZXBsYWNlKCkKICAgICAgICAgICAgICAgICAgICBaaXBVdGlscy56aXBGaWxlKGZpbGUsIHppcEZpbGUpCiAgICAgICAgICAgICAgICAgICAgemlwRmlsZQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGlzIEJ5dGVBcnJheSAtPiBaaXBVdGlscy56aXBCeXRlQXJyYXkoZmlsZSwgZmlsZU5hbWUpCiAgICAgICAgICAgICAgICBpcyBTdHJpbmcgLT4gWmlwVXRpbHMuemlwQnl0ZUFycmF5KGZpbGUudG9CeXRlQXJyYXkoKSwgZmlsZU5hbWUpCiAgICAgICAgICAgICAgICBlbHNlIC0+IFppcFV0aWxzLnppcEJ5dGVBcnJheShHU09OLnRvSnNvbihmaWxlKS50b0J5dGVBcnJheSgpLCBmaWxlTmFtZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB2YWwgYW5hbHl6ZVVybCA9IEFuYWx5emVVcmwoc2FmZVVwbG9hZFVybCwgZG5zU2NvcGUgPSBEbnNTY29wZS5PVEhFUikKICAgICAgICB2YWwgcmVzID0gYW5hbHl6ZVVybC51cGxvYWQobUZpbGVOYW1lLCBtRmlsZSwgbUNvbnRlbnRUeXBlKQogICAgICAgIGlmIChtRmlsZSBpcyBGaWxlKSB7CiAgICAgICAgICAgIG1GaWxlLmRlbGV0ZSgpCiAgICAgICAgfQogICAgICAgIHZhbCBhbmFseXplUnVsZSA9IEFuYWx5emVSdWxlKCkuc2V0Q29udGVudChyZXMuYm9keSwgcmVzLnVybCkKICAgICAgICAgICAgLnNldENvcm91dGluZUNvbnRleHQoY3VycmVudENvcm91dGluZUNvbnRleHQoKSkKICAgICAgICB2YWwgZG93bmxvYWRVcmwgPSBhbmFseXplUnVsZS5nZXRTdHJpbmcoc2FmZURvd25sb2FkVXJsUnVsZSkKICAgICAgICBpZiAoZG93bmxvYWRVcmwuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi5LiK5Lyg5aSx6LSlLCR7cmVzLmJvZHl9IikKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGRvd25sb2FkVXJsCiAgICB9CgogICAgdmFsIGRlZmF1bHRSdWxlczogTGlzdDxSdWxlPiBieSBsYXp5IHsKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBqc29uID0gYXBwQ3R4LmFzc2V0cwogICAgICAgICAgICAgICAgLm9wZW4oImRlZmF1bHREYXRhJHtGaWxlLnNlcGFyYXRvcn1kaXJlY3RMaW5rVXBsb2FkLmpzb24iKQogICAgICAgICAgICAgICAgLmJ1ZmZlcmVkUmVhZGVyKENoYXJzZXRzLlVURl84KQogICAgICAgICAgICAgICAgLnVzZSB7IGl0LnJlYWRUZXh0KCkgfQogICAgICAgICAgICBEaXJlY3RMaW5rVXBsb2FkUnVsZUNvZGVjLmRlY29kZUxpc3QoanNvbikuZ2V0T3JUaHJvdygpCiAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICBBcHBMb2cucHV0KCLor7vlj5bpu5jorqTnm7Tpk77kuIrkvKDop4TliJnlpLHotKVcbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iLCBpdCkKICAgICAgICB9LmdldE9yRGVmYXVsdChlbXB0eUxpc3QoKSkKICAgIH0KCiAgICBmdW4gZ2V0UnVsZSgpOiBSdWxlIHsKICAgICAgICByZXR1cm4gZ2V0Q29uZmlnKCkgPzogZGVmYXVsdFJ1bGVzLmZpcnN0T3JOdWxsKCk/LmNvcHkoKSA/OiBSdWxlKCIiLCAiIiwgIiIpCiAgICB9CgogICAgZnVuIGdldENvbmZpZygpOiBSdWxlPyA9IHN5bmNocm9uaXplZChjb25maWdMb2NrKSB7CiAgICAgICAgdmFsIHRhcmdldCA9IGNvbmZpZ1N0b3JhZ2VGaWxlKCkgPzogcmV0dXJuQHN5bmNocm9uaXplZCBudWxsCiAgICAgICAgdmFsIHN0b3JlID0gQXRvbWljVGV4dEZpbGVTdG9yZSh0YXJnZXQpCiAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBzdG9yZS5yZWNvdmVySW50ZXJydXB0ZWRDb21taXQoKQogICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgQXBwTG9nLnB1dCgi5oGi5aSN55u06ZO+5LiK5Lyg6KeE5YiZ5a2Y5YKo54q25oCB5aSx6LSlIiwgaXQpCiAgICAgICAgfS5nZXRPckVsc2UgeyByZXR1cm5Ac3luY2hyb25pemVkIG51bGwgfQogICAgICAgIGlmICghdGFyZ2V0LmlzRmlsZSkgcmV0dXJuQHN5bmNocm9uaXplZCBudWxsCiAgICAgICAgaWYgKHRhcmdldC5sZW5ndGgoKSA+IE1BWF9SVUxFX0pTT05fQllURVMudG9Mb25nKCkpIHsKICAgICAgICAgICAgQXBwTG9nLnB1dCgi5bey5Lii5byD6L+H5aSn55qE55u06ZO+5LiK5Lyg6KeE5YiZ57yT5a2YOiAke3RhcmdldC5sZW5ndGgoKX0gYnl0ZXMiKQogICAgICAgICAgICBydW5DYXRjaGluZyB7IGRlbGV0ZUNvbmZpZ1N0b3JhZ2VVbmxvY2tlZCh0YXJnZXQpIH0KICAgICAgICAgICAgICAgIC5vbkZhaWx1cmUgeyBBcHBMb2cucHV0KCLliKDpmaTov4flpKfnmoTnm7Tpk77kuIrkvKDop4TliJnnvJPlrZjlpLHotKUiLCBpdCkgfQogICAgICAgICAgICByZXR1cm5Ac3luY2hyb25pemVkIG51bGwKICAgICAgICB9CiAgICAgICAgdmFsIGpzb24gPSBydW5DYXRjaGluZyB7IHRhcmdldC5yZWFkVGV4dChDaGFyc2V0cy5VVEZfOCkgfQogICAgICAgICAgICAub25GYWlsdXJlIHsgQXBwTG9nLnB1dCgi6K+75Y+W55u06ZO+5LiK5Lyg6KeE5YiZ5aSx6LSlIiwgaXQpIH0KICAgICAgICAgICAgLmdldE9yRWxzZSB7IHJldHVybkBzeW5jaHJvbml6ZWQgbnVsbCB9CiAgICAgICAgRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5kZWNvZGUoanNvbikuZm9sZCgKICAgICAgICAgICAgb25TdWNjZXNzID0geyBpdCB9LAogICAgICAgICAgICBvbkZhaWx1cmUgPSB7CiAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCLlt7LkuKLlvIPml6DmlYjnmoTnm7Tpk77kuIrkvKDop4TliJnnvJPlrZgiLCBpdCkKICAgICAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgZGVsZXRlQ29uZmlnU3RvcmFnZVVubG9ja2VkKHRhcmdldCkgfQogICAgICAgICAgICAgICAgICAgIC5vbkZhaWx1cmUgeyBlcnJvciAtPgogICAgICAgICAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCLliKDpmaTml6DmlYjnmoTnm7Tpk77kuIrkvKDop4TliJnnvJPlrZjlpLHotKUiLCBlcnJvcikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBudWxsCiAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9CgogICAgaW50ZXJuYWwgZnVuIGRlY29kZVJ1bGUoanNvbjogU3RyaW5nPyk6IFJlc3VsdDxSdWxlPiB7CiAgICAgICAgcmV0dXJuIERpcmVjdExpbmtVcGxvYWRSdWxlQ29kZWMuZGVjb2RlKGpzb24pCiAgICB9CgogICAgaW50ZXJuYWwgZnVuIGVuY29kZVJ1bGUocnVsZTogUnVsZSk6IFJlc3VsdDxTdHJpbmc+IHsKICAgICAgICByZXR1cm4gRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5lbmNvZGUocnVsZSkKICAgIH0KCiAgICBpbnRlcm5hbCBmdW4gc2F2ZVJ1bGUocnVsZTogUnVsZSk6IFJlc3VsdDxVbml0PiB7CiAgICAgICAgcmV0dXJuIGVuY29kZVJ1bGUocnVsZSkubWFwQ2F0Y2hpbmcgeyBqc29uIC0+CiAgICAgICAgICAgIHN5bmNocm9uaXplZChjb25maWdMb2NrKSB7CiAgICAgICAgICAgICAgICB2YWwgdGFyZ2V0ID0gY29uZmlnU3RvcmFnZUZpbGUoKQogICAgICAgICAgICAgICAgICAgID86IGVycm9yKCLnm7Tpk77kuIrkvKDop4TliJnlrZjlgqjkuI3lj6/nlKgiKQogICAgICAgICAgICAgICAgQXRvbWljVGV4dEZpbGVTdG9yZSh0YXJnZXQpLndyaXRlVmVyaWZpZWQoanNvbikgeyBzdG9yZWRKc29uIC0+CiAgICAgICAgICAgICAgICAgICAgRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5kZWNvZGUoc3RvcmVkSnNvbikuaXNTdWNjZXNzCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgaW50ZXJuYWwgZnVuIGltcG9ydFJ1bGUoanNvbjogU3RyaW5nKTogUmVzdWx0PFJ1bGU+IHsKICAgICAgICByZXR1cm4gZGVjb2RlUnVsZShqc29uKS5tYXBDYXRjaGluZyB7IHJ1bGUgLT4KICAgICAgICAgICAgc2F2ZVJ1bGUocnVsZSkuZ2V0T3JUaHJvdygpCiAgICAgICAgICAgIHJ1bGUKICAgICAgICB9CiAgICB9CgogICAgaW50ZXJuYWwgZnVuIGNvbmZpZ1N0b3JhZ2VGaWxlKCk6IEZpbGU/ID0gcGVyc2lzdGVudENhY2hlLnBlZWtGaWxlKHJ1bGVGaWxlTmFtZSkKCiAgICBpbnRlcm5hbCBmdW4gaXNDb25maWdTdG9yYWdlRmlsZShmaWxlOiBGaWxlKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIHRhcmdldCA9IGNvbmZpZ1N0b3JhZ2VGaWxlKCkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsgdGFyZ2V0LmNhbm9uaWNhbEZpbGUgPT0gZmlsZS5jYW5vbmljYWxGaWxlIH0KICAgICAgICAgICAgLmdldE9yRGVmYXVsdCh0YXJnZXQuYWJzb2x1dGVGaWxlID09IGZpbGUuYWJzb2x1dGVGaWxlKQogICAgfQoKICAgIGludGVybmFsIGZ1biBzbmFwc2hvdENvbmZpZ1RvKHNuYXBzaG90OiBGaWxlKTogUmVzdWx0PEJvb2xlYW4+ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIHN5bmNocm9uaXplZChjb25maWdMb2NrKSB7CiAgICAgICAgICAgIHZhbCB0YXJnZXQgPSBjb25maWdTdG9yYWdlRmlsZSgpCiAgICAgICAgICAgICAgICA/OiBlcnJvcigi55u06ZO+5LiK5Lyg6KeE5YiZ5a2Y5YKo5LiN5Y+v55SoIikKICAgICAgICAgICAgQXRvbWljVGV4dEZpbGVTdG9yZSh0YXJnZXQpLnJlY292ZXJJbnRlcnJ1cHRlZENvbW1pdCgpCiAgICAgICAgICAgIGlmICghdGFyZ2V0LmlzRmlsZSkgcmV0dXJuQHN5bmNocm9uaXplZCBmYWxzZQogICAgICAgICAgICBpZiAodGFyZ2V0Lmxlbmd0aCgpID4gTUFYX1JVTEVfSlNPTl9CWVRFUy50b0xvbmcoKSkgewogICAgICAgICAgICAgICAgQXBwTG9nLnB1dCgi5b+r54Wn5YmN5bey5Lii5byD6L+H5aSn55qE55u06ZO+5LiK5Lyg6KeE5YiZ57yT5a2YOiAke3RhcmdldC5sZW5ndGgoKX0gYnl0ZXMiKQogICAgICAgICAgICAgICAgZGVsZXRlQ29uZmlnU3RvcmFnZVVubG9ja2VkKHRhcmdldCkKICAgICAgICAgICAgICAgIHJldHVybkBzeW5jaHJvbml6ZWQgZmFsc2UKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwganNvbiA9IHRhcmdldC5yZWFkVGV4dChDaGFyc2V0cy5VVEZfOCkKICAgICAgICAgICAgdmFsIHJ1bGUgPSBEaXJlY3RMaW5rVXBsb2FkUnVsZUNvZGVjLmRlY29kZShqc29uKS5nZXRPckVsc2UgeyBlcnJvciAtPgogICAgICAgICAgICAgICAgQXBwTG9nLnB1dCgi5b+r54Wn5YmN5bey5Lii5byD5peg5pWI55qE55u06ZO+5LiK5Lyg6KeE5YiZ57yT5a2YIiwgZXJyb3IpCiAgICAgICAgICAgICAgICBkZWxldGVDb25maWdTdG9yYWdlVW5sb2NrZWQodGFyZ2V0KQogICAgICAgICAgICAgICAgcmV0dXJuQHN5bmNocm9uaXplZCBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBjYW5vbmljYWxKc29uID0gRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5lbmNvZGUocnVsZSkuZ2V0T3JUaHJvdygpCiAgICAgICAgICAgIHNuYXBzaG90LnBhcmVudEZpbGU/LmxldCB7IHBhcmVudCAtPgogICAgICAgICAgICAgICAgY2hlY2socGFyZW50LmV4aXN0cygpIHx8IHBhcmVudC5ta2RpcnMoKSkgewogICAgICAgICAgICAgICAgICAgICLml6Dms5XliJvlu7rnm7Tpk77kuIrkvKDop4TliJnlv6vnhafnm67lvZU6ICR7cGFyZW50LmFic29sdXRlUGF0aH0iCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgc25hcHNob3Qud3JpdGVUZXh0KGNhbm9uaWNhbEpzb24sIENoYXJzZXRzLlVURl84KQogICAgICAgICAgICB0cnVlCiAgICAgICAgfQogICAgfQoKICAgIGludGVybmFsIGZ1biByZXN0b3JlQ29uZmlnU25hcHNob3Qoc25hcHNob3Q6IEZpbGU/LCBleGlzdGVkOiBCb29sZWFuKTogUmVzdWx0PFVuaXQ+ID0KICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHN5bmNocm9uaXplZChjb25maWdMb2NrKSB7CiAgICAgICAgICAgICAgICB2YWwgdGFyZ2V0ID0gY29uZmlnU3RvcmFnZUZpbGUoKQogICAgICAgICAgICAgICAgICAgID86IGVycm9yKCLnm7Tpk77kuIrkvKDop4TliJnlrZjlgqjkuI3lj6/nlKgiKQogICAgICAgICAgICAgICAgaWYgKCFleGlzdGVkKSB7CiAgICAgICAgICAgICAgICAgICAgZGVsZXRlQ29uZmlnU3RvcmFnZVVubG9ja2VkKHRhcmdldCkKICAgICAgICAgICAgICAgICAgICByZXR1cm5Ac3luY2hyb25pemVkCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgc291cmNlID0gcmVxdWlyZU5vdE51bGwoc25hcHNob3QpIHsgIuebtOmTvuS4iuS8oOinhOWImeW/q+eFp+e8uuWksSIgfQogICAgICAgICAgICAgICAgcmVxdWlyZShzb3VyY2UuaXNGaWxlKSB7ICLnm7Tpk77kuIrkvKDop4TliJnlv6vnhafkuI3lrZjlnKgiIH0KICAgICAgICAgICAgICAgIHJlcXVpcmUoc291cmNlLmxlbmd0aCgpIDw9IE1BWF9SVUxFX0pTT05fQllURVMudG9Mb25nKCkpIHsKICAgICAgICAgICAgICAgICAgICAi55u06ZO+5LiK5Lyg6KeE5YiZ5b+r54Wn6LaF6L+H5aSn5bCP6ZmQ5Yi2IgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIGpzb24gPSBzb3VyY2UucmVhZFRleHQoQ2hhcnNldHMuVVRGXzgpCiAgICAgICAgICAgICAgICB2YWwgY2Fub25pY2FsSnNvbiA9IERpcmVjdExpbmtVcGxvYWRSdWxlQ29kZWMuZGVjb2RlKGpzb24pCiAgICAgICAgICAgICAgICAgICAgLm1hcENhdGNoaW5nIHsgRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5lbmNvZGUoaXQpLmdldE9yVGhyb3coKSB9CiAgICAgICAgICAgICAgICAgICAgLmdldE9yVGhyb3coKQogICAgICAgICAgICAgICAgQXRvbWljVGV4dEZpbGVTdG9yZSh0YXJnZXQpLndyaXRlVmVyaWZpZWQoY2Fub25pY2FsSnNvbikgeyBzdG9yZWRKc29uIC0+CiAgICAgICAgICAgICAgICAgICAgRGlyZWN0TGlua1VwbG9hZFJ1bGVDb2RlYy5kZWNvZGUoc3RvcmVkSnNvbikuaXNTdWNjZXNzCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgZnVuIHB1dENvbmZpZyhydWxlOiBSdWxlKTogUmVzdWx0PFVuaXQ+ID0gc2F2ZVJ1bGUocnVsZSkKCiAgICBmdW4gZGVsQ29uZmlnKCk6IFJlc3VsdDxVbml0PiA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICBzeW5jaHJvbml6ZWQoY29uZmlnTG9jaykgewogICAgICAgICAgICBjb25maWdTdG9yYWdlRmlsZSgpPy5sZXQoOjpkZWxldGVDb25maWdTdG9yYWdlVW5sb2NrZWQpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBnZXRTdW1tYXJ5KCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHNhZmVTdHJpbmcoZ2V0UnVsZSgpLnN1bW1hcnkpCiAgICB9CgogICAgZnVuIGdldEV4cGlyeURhdGUoKTogSW50IHsKICAgICAgICByZXR1cm4gZ2V0UnVsZSgpLmV4cGlyeURhdGUKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzYWZlU3RyaW5nKHZhbHVlOiBTdHJpbmc/KTogU3RyaW5nID0gdmFsdWUub3JFbXB0eSgpCgogICAgcHJpdmF0ZSBmdW4gZGVsZXRlQ29uZmlnU3RvcmFnZVVubG9ja2VkKHRhcmdldDogRmlsZSkgewogICAgICAgIHZhbCByZW1vdmVkU2l6ZSA9IEF0b21pY1RleHRGaWxlU3RvcmUodGFyZ2V0KS5kZWxldGUoKQogICAgICAgIHBlcnNpc3RlbnRDYWNoZS5mb3JnZXRGaWxlKHJ1bGVGaWxlTmFtZSwgcmVtb3ZlZFNpemUpCiAgICB9CgogICAgQEtlZXAKICAgIGRhdGEgY2xhc3MgUnVsZSgKICAgICAgICB2YXIgdXBsb2FkVXJsOiBTdHJpbmcsIC8v5Yib5bu65YiG5Lqr6ZO+5o6lCiAgICAgICAgdmFyIGRvd25sb2FkVXJsUnVsZTogU3RyaW5nLCAvL+S4i+i9vemTvuaOpeinhOWImQogICAgICAgIHZhciBzdW1tYXJ5OiBTdHJpbmcsIC8v5rOo6YeKCiAgICAgICAgdmFyIGNvbXByZXNzOiBCb29sZWFuID0gZmFsc2UsIC8v5piv5ZCm5Y6L57ypCiAgICAgICAgdmFyIGV4cGlyeURhdGU6IEludCA9IDAsIC8v5pyJ5pWI5pyf5aSp5pWw77yMMCDooajnpLrmsLjkuYUKICAgICkgewoKICAgICAgICBvdmVycmlkZSBmdW4gdG9TdHJpbmcoKTogU3RyaW5nIHsKICAgICAgICAgICAgcmV0dXJuIHNhZmVTdHJpbmcoc3VtbWFyeSkKICAgICAgICB9CgogICAgfQoKfQo=
+package io.legado.app.help
+
+import io.legado.app.help.http.dns.DnsScope
+import androidx.annotation.Keep
+import io.legado.app.constant.AppLog
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.config.AtomicTextFileStore
+import io.legado.app.model.analyzeRule.AnalyzeRule
+import io.legado.app.model.analyzeRule.AnalyzeRule.Companion.setCoroutineContext
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import io.legado.app.utils.ACache
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.GSON
+import io.legado.app.utils.compress.ZipUtils
+import io.legado.app.utils.createFileReplace
+import io.legado.app.utils.externalCache
+import kotlinx.coroutines.currentCoroutineContext
+import splitties.init.appCtx
+import java.io.File
+
+@Suppress("MemberVisibilityCanBePrivate")
+object DirectLinkUpload {
+
+    const val ruleFileName = "directLinkUploadRule.json"
+    const val MAX_RULE_JSON_BYTES = DirectLinkUploadRuleCodec.MAX_JSON_BYTES
+
+    private val configLock = Any()
+    private val persistentCache by lazy { ACache.get(cacheDir = false) }
+
+    @Throws(NoStackTraceException::class)
+    suspend fun upLoad(
+        fileName: String,
+        file: Any,
+        contentType: String,
+        rule: Rule = getRule()
+    ): String {
+        val url = safeString(rule.uploadUrl)
+        if (url.isBlank()) {
+            throw NoStackTraceException("上传url未配置")
+        }
+        val downloadUrlRule = safeString(rule.downloadUrlRule)
+        if (downloadUrlRule.isBlank()) {
+            throw NoStackTraceException("下载地址规则未配置")
+        }
+        val safeRule = DirectLinkUploadRuleCodec.canonicalize(rule).getOrElse {
+            throw NoStackTraceException(
+                "直链上传规则无效：${it.localizedMessage ?: "格式不正确"}"
+            )
+        }
+        val safeUploadUrl = safeRule.uploadUrl
+        val safeDownloadUrlRule = safeRule.downloadUrlRule
+        var mFileName = fileName
+        var mFile = file
+        var mContentType = contentType
+        if (safeRule.compress && contentType != "application/zip") {
+            mFileName = "$fileName.zip"
+            mContentType = "application/zip"
+            mFile = when (file) {
+                is File -> {
+                    val zipFile = File(FileUtils.getPath(appCtx.externalCache, "upload", mFileName))
+                    zipFile.createFileReplace()
+                    ZipUtils.zipFile(file, zipFile)
+                    zipFile
+                }
+
+                is ByteArray -> ZipUtils.zipByteArray(file, fileName)
+                is String -> ZipUtils.zipByteArray(file.toByteArray(), fileName)
+                else -> ZipUtils.zipByteArray(GSON.toJson(file).toByteArray(), fileName)
+            }
+        }
+        val analyzeUrl = AnalyzeUrl(safeUploadUrl, dnsScope = DnsScope.OTHER)
+        val res = analyzeUrl.upload(mFileName, mFile, mContentType)
+        if (mFile is File) {
+            mFile.delete()
+        }
+        val analyzeRule = AnalyzeRule().setContent(res.body, res.url)
+            .setCoroutineContext(currentCoroutineContext())
+        val downloadUrl = analyzeRule.getString(safeDownloadUrlRule)
+        if (downloadUrl.isBlank()) {
+            throw NoStackTraceException("上传失败,${res.body}")
+        }
+        return downloadUrl
+    }
+
+    val defaultRules: List<Rule> by lazy {
+        runCatching {
+            val json = appCtx.assets
+                .open("defaultData${File.separator}directLinkUpload.json")
+                .bufferedReader(Charsets.UTF_8)
+                .use { it.readText() }
+            DirectLinkUploadRuleCodec.decodeList(json).getOrThrow()
+        }.onFailure {
+            AppLog.put("读取默认直链上传规则失败\n${it.localizedMessage}", it)
+        }.getOrDefault(emptyList())
+    }
+
+    fun getRule(): Rule {
+        return getConfig() ?: defaultRules.firstOrNull()?.copy() ?: Rule("", "", "")
+    }
+
+    fun getConfig(): Rule? = synchronized(configLock) {
+        val target = configStorageFile() ?: return@synchronized null
+        val store = AtomicTextFileStore(target)
+        runCatching {
+            store.recoverInterruptedCommit()
+        }.onFailure {
+            AppLog.put("恢复直链上传规则存储状态失败", it)
+        }.getOrElse { return@synchronized null }
+        if (!target.isFile) return@synchronized null
+        if (target.length() > MAX_RULE_JSON_BYTES.toLong()) {
+            AppLog.put("已丢弃过大的直链上传规则缓存: ${target.length()} bytes")
+            runCatching { deleteConfigStorageUnlocked(target) }
+                .onFailure { AppLog.put("删除过大的直链上传规则缓存失败", it) }
+            return@synchronized null
+        }
+        val json = runCatching { target.readText(Charsets.UTF_8) }
+            .onFailure { AppLog.put("读取直链上传规则失败", it) }
+            .getOrElse { return@synchronized null }
+        DirectLinkUploadRuleCodec.decode(json).fold(
+            onSuccess = { it },
+            onFailure = {
+                AppLog.put("已丢弃无效的直链上传规则缓存", it)
+                runCatching { deleteConfigStorageUnlocked(target) }
+                    .onFailure { error ->
+                        AppLog.put("删除无效的直链上传规则缓存失败", error)
+                    }
+                null
+            }
+        )
+    }
+
+    internal fun decodeRule(json: String?): Result<Rule> {
+        return DirectLinkUploadRuleCodec.decode(json)
+    }
+
+    internal fun encodeRule(rule: Rule): Result<String> {
+        return DirectLinkUploadRuleCodec.encode(rule)
+    }
+
+    internal fun saveRule(rule: Rule): Result<Unit> {
+        return encodeRule(rule).mapCatching { json ->
+            synchronized(configLock) {
+                val target = configStorageFile()
+                    ?: error("直链上传规则存储不可用")
+                AtomicTextFileStore(target).writeVerified(json) { storedJson ->
+                    DirectLinkUploadRuleCodec.decode(storedJson).isSuccess
+                }
+            }
+        }
+    }
+
+    internal fun importRule(json: String): Result<Rule> {
+        return decodeRule(json).mapCatching { rule ->
+            saveRule(rule).getOrThrow()
+            rule
+        }
+    }
+
+    internal fun configStorageFile(): File? = persistentCache.peekFile(ruleFileName)
+
+    internal fun isConfigStorageFile(file: File): Boolean {
+        val target = configStorageFile() ?: return false
+        return runCatching { target.canonicalFile == file.canonicalFile }
+            .getOrDefault(target.absoluteFile == file.absoluteFile)
+    }
+
+    internal fun snapshotConfigTo(snapshot: File): Result<Boolean> = runCatching {
+        synchronized(configLock) {
+            val target = configStorageFile()
+                ?: error("直链上传规则存储不可用")
+            AtomicTextFileStore(target).recoverInterruptedCommit()
+            if (!target.isFile) return@synchronized false
+            if (target.length() > MAX_RULE_JSON_BYTES.toLong()) {
+                AppLog.put("快照前已丢弃过大的直链上传规则缓存: ${target.length()} bytes")
+                deleteConfigStorageUnlocked(target)
+                return@synchronized false
+            }
+            val json = target.readText(Charsets.UTF_8)
+            val rule = DirectLinkUploadRuleCodec.decode(json).getOrElse { error ->
+                AppLog.put("快照前已丢弃无效的直链上传规则缓存", error)
+                deleteConfigStorageUnlocked(target)
+                return@synchronized false
+            }
+            val canonicalJson = DirectLinkUploadRuleCodec.encode(rule).getOrThrow()
+            snapshot.parentFile?.let { parent ->
+                check(parent.exists() || parent.mkdirs()) {
+                    "无法创建直链上传规则快照目录: ${parent.absolutePath}"
+                }
+            }
+            snapshot.writeText(canonicalJson, Charsets.UTF_8)
+            true
+        }
+    }
+
+    internal fun restoreConfigSnapshot(snapshot: File?, existed: Boolean): Result<Unit> =
+        runCatching {
+            synchronized(configLock) {
+                val target = configStorageFile()
+                    ?: error("直链上传规则存储不可用")
+                if (!existed) {
+                    deleteConfigStorageUnlocked(target)
+                    return@synchronized
+                }
+                val source = requireNotNull(snapshot) { "直链上传规则快照缺失" }
+                require(source.isFile) { "直链上传规则快照不存在" }
+                require(source.length() <= MAX_RULE_JSON_BYTES.toLong()) {
+                    "直链上传规则快照超过大小限制"
+                }
+                val json = source.readText(Charsets.UTF_8)
+                val canonicalJson = DirectLinkUploadRuleCodec.decode(json)
+                    .mapCatching { DirectLinkUploadRuleCodec.encode(it).getOrThrow() }
+                    .getOrThrow()
+                AtomicTextFileStore(target).writeVerified(canonicalJson) { storedJson ->
+                    DirectLinkUploadRuleCodec.decode(storedJson).isSuccess
+                }
+            }
+        }
+
+    fun putConfig(rule: Rule): Result<Unit> = saveRule(rule)
+
+    fun delConfig(): Result<Unit> = runCatching {
+        synchronized(configLock) {
+            configStorageFile()?.let(::deleteConfigStorageUnlocked)
+        }
+    }
+
+    fun getSummary(): String {
+        return safeString(getRule().summary)
+    }
+
+    fun getExpiryDate(): Int {
+        return getRule().expiryDate
+    }
+
+    private fun safeString(value: String?): String = value.orEmpty()
+
+    private fun deleteConfigStorageUnlocked(target: File) {
+        val removedSize = AtomicTextFileStore(target).delete()
+        persistentCache.forgetFile(ruleFileName, removedSize)
+    }
+
+    @Keep
+    data class Rule(
+        var uploadUrl: String, //创建分享链接
+        var downloadUrlRule: String, //下载链接规则
+        var summary: String, //注释
+        var compress: Boolean = false, //是否压缩
+        var expiryDate: Int = 0, //有效期天数，0 表示永久
+    ) {
+
+        override fun toString(): String {
+            return safeString(summary)
+        }
+
+    }
+
+}

@@ -1,1 +1,92 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLnV0aWwuVVVJRAoKaW50ZXJuYWwgY2xhc3MgQnViYmxlRGlyZWN0b3J5VHJhbnNhY3Rpb24oCiAgICBwcml2YXRlIHZhbCBleGNoYW5nZTogRmlsZUV4Y2hhbmdlID0gTmlvRmlsZUV4Y2hhbmdlCikgewogICAgZnVuIDxUPiBpbnN0YWxsKAogICAgICAgIHRhcmdldERpcjogRmlsZSwKICAgICAgICBzdGFnaW5nRGlyOiBGaWxlLAogICAgICAgIGJhY2t1cERpcjogRmlsZSwKICAgICAgICBhZnRlckluc3RhbGw6IChGaWxlKSAtPiBUCiAgICApOiBUIHsKICAgICAgICB2YXIgYmFja3VwQ3JlYXRlZCA9IGZhbHNlCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgaWYgKHRhcmdldERpci5leGlzdHMoKSkgewogICAgICAgICAgICAgICAgZXhjaGFuZ2UubW92ZSh0YXJnZXREaXIsIGJhY2t1cERpcikKICAgICAgICAgICAgICAgIGJhY2t1cENyZWF0ZWQgPSB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIGV4Y2hhbmdlLm1vdmUoc3RhZ2luZ0RpciwgdGFyZ2V0RGlyKQogICAgICAgICAgICB9IGNhdGNoIChpbnN0YWxsRXJyb3I6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgaWYgKGJhY2t1cENyZWF0ZWQpIHJlc3RvcmVCYWNrdXAoYmFja3VwRGlyLCB0YXJnZXREaXIsIGluc3RhbGxFcnJvcikKICAgICAgICAgICAgICAgIHRocm93IGluc3RhbGxFcnJvcgogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCByZXN1bHQgPSB0cnkgewogICAgICAgICAgICAgICAgYWZ0ZXJJbnN0YWxsKHRhcmdldERpcikKICAgICAgICAgICAgfSBjYXRjaCAoY29tbWl0RXJyb3I6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgcm9sbGJhY2tJbnN0YWxsZWQodGFyZ2V0RGlyLCBiYWNrdXBEaXIudGFrZUlmIHsgYmFja3VwQ3JlYXRlZCB9LCBjb21taXRFcnJvcikKICAgICAgICAgICAgICAgIHRocm93IGNvbW1pdEVycm9yCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGJhY2t1cENyZWF0ZWQpIGRlbGV0ZUJlc3RFZmZvcnQoYmFja3VwRGlyKQogICAgICAgICAgICByZXR1cm4gcmVzdWx0CiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgZGVsZXRlQmVzdEVmZm9ydChzdGFnaW5nRGlyKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXN0b3JlQmFja3VwKGJhY2t1cERpcjogRmlsZSwgdGFyZ2V0RGlyOiBGaWxlLCBvcmlnaW5hbEVycm9yOiBFeGNlcHRpb24pIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBleGNoYW5nZS5tb3ZlKGJhY2t1cERpciwgdGFyZ2V0RGlyKQogICAgICAgIH0gY2F0Y2ggKHJlc3RvcmVFcnJvcjogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIG9yaWdpbmFsRXJyb3IuYWRkU3VwcHJlc3NlZChyZXN0b3JlRXJyb3IpCiAgICAgICAgICAgIHRocm93IEJ1YmJsZURpcmVjdG9yeVJlc3RvcmVFeGNlcHRpb24oYmFja3VwRGlyLCBvcmlnaW5hbEVycm9yKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByb2xsYmFja0luc3RhbGxlZCh0YXJnZXREaXI6IEZpbGUsIGJhY2t1cERpcjogRmlsZT8sIG9yaWdpbmFsRXJyb3I6IEV4Y2VwdGlvbikgewogICAgICAgIGlmIChiYWNrdXBEaXIgPT0gbnVsbCkgewogICAgICAgICAgICBkZWxldGVSZXF1aXJlZCh0YXJnZXREaXIsIG9yaWdpbmFsRXJyb3IpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgZmFpbGVkRGlyID0gRmlsZSh0YXJnZXREaXIucGFyZW50RmlsZSwgIi4ke3RhcmdldERpci5uYW1lfS5mYWlsZWQtJHtVVUlELnJhbmRvbVVVSUQoKX0iKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGlmICh0YXJnZXREaXIuZXhpc3RzKCkpIGV4Y2hhbmdlLm1vdmUodGFyZ2V0RGlyLCBmYWlsZWREaXIpCiAgICAgICAgICAgIGV4Y2hhbmdlLm1vdmUoYmFja3VwRGlyLCB0YXJnZXREaXIpCiAgICAgICAgICAgIGRlbGV0ZUJlc3RFZmZvcnQoZmFpbGVkRGlyKQogICAgICAgIH0gY2F0Y2ggKHJlc3RvcmVFcnJvcjogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIG9yaWdpbmFsRXJyb3IuYWRkU3VwcHJlc3NlZChyZXN0b3JlRXJyb3IpCiAgICAgICAgICAgIHRocm93IEJ1YmJsZURpcmVjdG9yeVJlc3RvcmVFeGNlcHRpb24oYmFja3VwRGlyLCBvcmlnaW5hbEVycm9yKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWxldGVSZXF1aXJlZChmaWxlOiBGaWxlLCBjYXVzZTogVGhyb3dhYmxlKSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgZGVsZXRlUGF0aChmaWxlKQogICAgICAgIH0gY2F0Y2ggKGRlbGV0ZUVycm9yOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgY2F1c2UuYWRkU3VwcHJlc3NlZChkZWxldGVFcnJvcikKICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oImZhaWxlZCB0byByZW1vdmUgbmV3bHkgaW5zdGFsbGVkIGJ1YmJsZSBwYWNrYWdlIiwgY2F1c2UpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlbGV0ZUJlc3RFZmZvcnQoZmlsZTogRmlsZSkgewogICAgICAgIHJ1bkNhdGNoaW5nIHsgZGVsZXRlUGF0aChmaWxlKSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVsZXRlUGF0aChmaWxlOiBGaWxlKSB7CiAgICAgICAgaWYgKCFmaWxlLmV4aXN0cygpKSByZXR1cm4KICAgICAgICBpZiAoZmlsZS5pc0RpcmVjdG9yeSkgewogICAgICAgICAgICBpZiAoIWZpbGUuZGVsZXRlUmVjdXJzaXZlbHkoKSAmJiBmaWxlLmV4aXN0cygpKSB0aHJvdyBJT0V4Y2VwdGlvbigiZmFpbGVkIHRvIGRlbGV0ZSAke2ZpbGUuYWJzb2x1dGVQYXRofSIpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgZXhjaGFuZ2UuZGVsZXRlKGZpbGUpCiAgICAgICAgfQogICAgfQp9CgppbnRlcm5hbCBjbGFzcyBCdWJibGVEaXJlY3RvcnlSZXN0b3JlRXhjZXB0aW9uKAogICAgdmFsIGJhY2t1cERpcjogRmlsZSwKICAgIGNhdXNlOiBUaHJvd2FibGUKKSA6IElPRXhjZXB0aW9uKCJmYWlsZWQgdG8gcmVzdG9yZSBidWJibGUgcGFja2FnZTsgYmFja3VwIGtlcHQgYXQgJHtiYWNrdXBEaXIuYWJzb2x1dGVQYXRofSIsIGNhdXNlKQo=
+package io.legado.app.help.config
+
+import java.io.File
+import java.io.IOException
+import java.util.UUID
+
+internal class BubbleDirectoryTransaction(
+    private val exchange: FileExchange = NioFileExchange
+) {
+    fun <T> install(
+        targetDir: File,
+        stagingDir: File,
+        backupDir: File,
+        afterInstall: (File) -> T
+    ): T {
+        var backupCreated = false
+        try {
+            if (targetDir.exists()) {
+                exchange.move(targetDir, backupDir)
+                backupCreated = true
+            }
+            try {
+                exchange.move(stagingDir, targetDir)
+            } catch (installError: Exception) {
+                if (backupCreated) restoreBackup(backupDir, targetDir, installError)
+                throw installError
+            }
+            val result = try {
+                afterInstall(targetDir)
+            } catch (commitError: Exception) {
+                rollbackInstalled(targetDir, backupDir.takeIf { backupCreated }, commitError)
+                throw commitError
+            }
+            if (backupCreated) deleteBestEffort(backupDir)
+            return result
+        } finally {
+            deleteBestEffort(stagingDir)
+        }
+    }
+
+    private fun restoreBackup(backupDir: File, targetDir: File, originalError: Exception) {
+        try {
+            exchange.move(backupDir, targetDir)
+        } catch (restoreError: Exception) {
+            originalError.addSuppressed(restoreError)
+            throw BubbleDirectoryRestoreException(backupDir, originalError)
+        }
+    }
+
+    private fun rollbackInstalled(targetDir: File, backupDir: File?, originalError: Exception) {
+        if (backupDir == null) {
+            deleteRequired(targetDir, originalError)
+            return
+        }
+        val failedDir = File(targetDir.parentFile, ".${targetDir.name}.failed-${UUID.randomUUID()}")
+        try {
+            if (targetDir.exists()) exchange.move(targetDir, failedDir)
+            exchange.move(backupDir, targetDir)
+            deleteBestEffort(failedDir)
+        } catch (restoreError: Exception) {
+            originalError.addSuppressed(restoreError)
+            throw BubbleDirectoryRestoreException(backupDir, originalError)
+        }
+    }
+
+    private fun deleteRequired(file: File, cause: Throwable) {
+        try {
+            deletePath(file)
+        } catch (deleteError: Exception) {
+            cause.addSuppressed(deleteError)
+            throw IOException("failed to remove newly installed bubble package", cause)
+        }
+    }
+
+    private fun deleteBestEffort(file: File) {
+        runCatching { deletePath(file) }
+    }
+
+    private fun deletePath(file: File) {
+        if (!file.exists()) return
+        if (file.isDirectory) {
+            if (!file.deleteRecursively() && file.exists()) throw IOException("failed to delete ${file.absolutePath}")
+        } else {
+            exchange.delete(file)
+        }
+    }
+}
+
+internal class BubbleDirectoryRestoreException(
+    val backupDir: File,
+    cause: Throwable
+) : IOException("failed to restore bubble package; backup kept at ${backupDir.absolutePath}", cause)

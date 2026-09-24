@@ -1,1 +1,136 @@
-PHRlbXBsYXRlPgogIDxkaXYKICAgIDpjbGFzcz0ieyAnY2F0YS13cmFwcGVyJzogdHJ1ZSwgdmlzaWJsZTogcG9wQ2F0YVZpc2libGUgfSIKICAgIDpzdHlsZT0icG9wdXBUaGVtZSIKICA+CiAgICA8ZGl2IGNsYXNzPSJ0aXRsZSI+55uu5b2VPC9kaXY+CiAgICA8dmlydHVhbC1saXN0CiAgICAgIHN0eWxlPSJoZWlnaHQ6IDMwMHB4OyBvdmVyZmxvdzogYXV0byIKICAgICAgOmNsYXNzPSJ7IG5pZ2h0OiBpc05pZ2h0LCBkYXk6ICFpc05pZ2h0IH0iCiAgICAgIHJlZj0idmlydHVhbExpc3RSZWYiCiAgICAgIGRhdGEta2V5PSJpbmRleCIKICAgICAgd3JhcC1jbGFzcz0iZGF0YS13cmFwcGVyIgogICAgICBpdGVtLWNsYXNzPSJjYXRhIgogICAgICA6ZGF0YS1zb3VyY2VzPSJ2aXJ0dWFsTGlzdGRhdGEiCiAgICAgIDpkYXRhLWNvbXBvbmVudD0iQ2F0YWxvZ0l0ZW0iCiAgICAgIDplc3RpbWF0ZS1zaXplPSI0MCIKICAgICAgOmV4dHJhLXByb3BzPSJ7IGdvdG9DaGFwdGVyLCBjdXJyZW50Q2hhcHRlckluZGV4IH0iCiAgICAvPgogIDwvZGl2Pgo8L3RlbXBsYXRlPgoKPHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCBWaXJ0dWFsTGlzdCBmcm9tICd2dWUzLXZpcnR1YWwtc2Nyb2xsLWxpc3QnCmltcG9ydCBzZXR0aW5ncyBmcm9tICcuLi9jb25maWcvdGhlbWVDb25maWcnCmltcG9ydCAnLi4vYXNzZXRzL2ZvbnRzL3BvcGZvbnQuY3NzJwppbXBvcnQgQ2F0YWxvZ0l0ZW0gZnJvbSAnLi9DYXRhbG9nSXRlbS52dWUnCmltcG9ydCB0eXBlIHsgQm9va0NoYXB0ZXIgfSBmcm9tICdAL2Jvb2snCgpjb25zdCBzdG9yZSA9IHVzZUJvb2tTdG9yZSgpCgpjb25zdCB7IGNhdGFsb2csIHBvcENhdGFWaXNpYmxlLCBtaW5pSW50ZXJmYWNlIH0gPSBzdG9yZVRvUmVmcyhzdG9yZSkKCi8v5Li76aKYCmNvbnN0IGlzTmlnaHQgPSBjb21wdXRlZCgoKSA9PiBzdG9yZS50aGVtZSkKY29uc3QgdGhlbWUgPSBjb21wdXRlZCgoKSA9PiBzdG9yZS50aGVtZSkKY29uc3QgcG9wdXBUaGVtZSA9IGNvbXB1dGVkKCgpID0+IHsKICByZXR1cm4gewogICAgYmFja2dyb3VuZDogc2V0dGluZ3MudGhlbWVzW3RoZW1lLnZhbHVlXS5wb3B1cCwKICB9Cn0pCgovL+iZmuaLn+WIl+ihqCDmlbDmja7mupAKY29uc3QgdmlydHVhbExpc3RkYXRhID0gY29tcHV0ZWQoKCkgPT4gewogIGNvbnN0IGNhdGFsb2dWYWx1ZSA9IGNhdGFsb2cudmFsdWUKICBpZiAobWluaUludGVyZmFjZS52YWx1ZSkgcmV0dXJuIGNhdGFsb2dWYWx1ZQoKICAvLyBwY+erryB2aXJ0dWFsTGlzdElpdGVt5pyJMuS4queroOiKggogIGNvbnN0IGxlbmd0aCA9IE1hdGguY2VpbChjYXRhbG9nVmFsdWUubGVuZ3RoIC8gMikKICBjb25zdCB2aXJ0dWFsTGlzdERhdGFTb3VyY2UgPSBuZXcgQXJyYXk8ewogICAgaW5kZXg6IG51bWJlcgogICAgY2F0YXM6IEJvb2tDaGFwdGVyW10KICB9PihsZW5ndGgpCgogIGxldCBpID0gMAogIHdoaWxlIChpIDwgbGVuZ3RoKSB7CiAgICB2aXJ0dWFsTGlzdERhdGFTb3VyY2VbaV0gPSB7CiAgICAgIGluZGV4OiBpLAogICAgICBjYXRhczogY2F0YWxvZ1ZhbHVlLnNsaWNlKDIgKiBpLCAyICogaSArIDIpLAogICAgfQogICAgaSsrCiAgfQogIHJldHVybiB2aXJ0dWFsTGlzdERhdGFTb3VyY2UKfSkKCi8v5omT5byA55uu5b2VIOiuoeeul+W9k+WJjeeroOiKguWvueW6lOeahOiZmuaLn+WIl+ihqOS9jee9rgpjb25zdCB2aXJ0dWFsTGlzdFJlZiA9IHJlZigpCmNvbnN0IGN1cnJlbnRDaGFwdGVySW5kZXggPSBjb21wdXRlZCh7CiAgZ2V0OiAoKSA9PiBzdG9yZS5yZWFkaW5nQm9vay5jaGFwdGVySW5kZXgsCiAgc2V0OiB2YWx1ZSA9PiAoc3RvcmUucmVhZGluZ0Jvb2suY2hhcHRlckluZGV4ID0gdmFsdWUpLAp9KQpjb25zdCB2aXJ0dWFsTGlzdEluZGV4ID0gY29tcHV0ZWQoKCkgPT4gewogIGNvbnN0IGluZGV4ID0gY3VycmVudENoYXB0ZXJJbmRleC52YWx1ZQogIGlmIChtaW5pSW50ZXJmYWNlLnZhbHVlKSByZXR1cm4gaW5kZXgKICAvLyBwY+erryB2aXJ0dWFsTGlzdElpdGVt5pyJMuS4queroOiKggogIHJldHVybiBNYXRoLmZsb29yKGluZGV4IC8gMikKfSkKb25VcGRhdGVkKCgpID0+IHsKICAvLyBkb23mm7TmlrDop6blj5FSZXNpemVPYnNlcnZlcu+8jOabtOaWsOiZmuaLn+WIl+ihqOWGhemDqOeahHNpemVzIE1hcAogIGlmICghcG9wQ2F0YVZpc2libGUudmFsdWUpIHJldHVybgogIHZpcnR1YWxMaXN0UmVmLnZhbHVlLnNjcm9sbFRvSW5kZXgodmlydHVhbExpc3RJbmRleC52YWx1ZSkKfSkKCi8vIOeCueWHu+WKoOi9veWvueW6lOeroOiKguWGheWuuQpjb25zdCBlbWl0ID0gZGVmaW5lRW1pdHMoWydnZXRDb250ZW50J10pCmNvbnN0IGdvdG9DaGFwdGVyID0gKGNoYXB0ZXI6IEJvb2tDaGFwdGVyKSA9PiB7CiAgY29uc3QgY2hhcHRlckluZGV4ID0gY2F0YWxvZy52YWx1ZS5pbmRleE9mKGNoYXB0ZXIpCiAgY3VycmVudENoYXB0ZXJJbmRleC52YWx1ZSA9IGNoYXB0ZXJJbmRleAogIHN0b3JlLnNldFBvcENhdGFWaXNpYmxlKGZhbHNlKQogIHN0b3JlLnNldENvbnRlbnRMb2FkaW5nKHRydWUpCiAgc3RvcmUuc2F2ZUJvb2tQcm9ncmVzcygpCiAgZW1pdCgnZ2V0Q29udGVudCcsIGNoYXB0ZXJJbmRleCkKfQo8L3NjcmlwdD4KCjxzdHlsZSBsYW5nPSJzY3NzIiBzY29wZWQ+Ci5jYXRhLXdyYXBwZXIgewogIG1hcmdpbjogLTE2cHg7CiAgcGFkZGluZzogMThweCAwIDI0cHggMjVweDsKCiAgLyogYmFja2dyb3VuZDogI2VkZTdkYSB1cmwoJy4uL2Fzc2V0cy9pbWdzL3RoZW1lcy9wb3B1cF8xLnBuZycpIHJlcGVhdDsgKi8KICAudGl0bGUgewogICAgZm9udC1zaXplOiAxOHB4OwogICAgZm9udC13ZWlnaHQ6IDQwMDsKICAgIGZvbnQtZmFtaWx5OiBGWlpDWVNLOwogICAgbWFyZ2luOiAwIDAgMjBweCAwOwogICAgY29sb3I6ICNlZDQyNTk7CiAgICB3aWR0aDogZml0LWNvbnRlbnQ7CiAgICBib3JkZXItYm90dG9tOiAxcHggc29saWQgI2VkNDI1OTsKICB9CiAgOmRlZXAoLmRhdGEtd3JhcHBlcikgewogICAgLmNhdGEgewogICAgICAvKndpZHRoOiA1MCU7Ki8KICAgICAgaGVpZ2h0OiA0MHB4OwogICAgICBjdXJzb3I6IHBvaW50ZXI7CiAgICAgIGZvbnQ6CiAgICAgICAgMTZweCAvIDQwcHggUGluZ0ZhbmdTQy1SZWd1bGFyLAogICAgICAgIEhlbHZldGljYU5ldWUtTGlnaHQsCiAgICAgICAgJ0hlbHZldGljYSBOZXVlIExpZ2h0JywKICAgICAgICAnTWljcm9zb2Z0IFlhSGVpJywKICAgICAgICBzYW5zLXNlcmlmOwogICAgfQogIH0KCiAgLm5pZ2h0IHsKICAgIDpkZWVwKC5jYXRhKSB7CiAgICAgIGJvcmRlci1ib3R0b206IDFweCBzb2xpZCAjNjY2OwogICAgfQogIH0KCiAgLmRheSB7CiAgICA6ZGVlcCguY2F0YSkgewogICAgICBib3JkZXItYm90dG9tOiAxcHggc29saWQgI2YyZjJmMjsKICAgIH0KICB9Cn0KPC9zdHlsZT4K
+<template>
+  <div
+    :class="{ 'cata-wrapper': true, visible: popCataVisible }"
+    :style="popupTheme"
+  >
+    <div class="title">目录</div>
+    <virtual-list
+      style="height: 300px; overflow: auto"
+      :class="{ night: isNight, day: !isNight }"
+      ref="virtualListRef"
+      data-key="index"
+      wrap-class="data-wrapper"
+      item-class="cata"
+      :data-sources="virtualListdata"
+      :data-component="CatalogItem"
+      :estimate-size="40"
+      :extra-props="{ gotoChapter, currentChapterIndex }"
+    />
+  </div>
+</template>
+
+<script setup lang="ts">
+import VirtualList from 'vue3-virtual-scroll-list'
+import settings from '../config/themeConfig'
+import '../assets/fonts/popfont.css'
+import CatalogItem from './CatalogItem.vue'
+import type { BookChapter } from '@/book'
+
+const store = useBookStore()
+
+const { catalog, popCataVisible, miniInterface } = storeToRefs(store)
+
+//主题
+const isNight = computed(() => store.theme)
+const theme = computed(() => store.theme)
+const popupTheme = computed(() => {
+  return {
+    background: settings.themes[theme.value].popup,
+  }
+})
+
+//虚拟列表 数据源
+const virtualListdata = computed(() => {
+  const catalogValue = catalog.value
+  if (miniInterface.value) return catalogValue
+
+  // pc端 virtualListIitem有2个章节
+  const length = Math.ceil(catalogValue.length / 2)
+  const virtualListDataSource = new Array<{
+    index: number
+    catas: BookChapter[]
+  }>(length)
+
+  let i = 0
+  while (i < length) {
+    virtualListDataSource[i] = {
+      index: i,
+      catas: catalogValue.slice(2 * i, 2 * i + 2),
+    }
+    i++
+  }
+  return virtualListDataSource
+})
+
+//打开目录 计算当前章节对应的虚拟列表位置
+const virtualListRef = ref()
+const currentChapterIndex = computed({
+  get: () => store.readingBook.chapterIndex,
+  set: value => (store.readingBook.chapterIndex = value),
+})
+const virtualListIndex = computed(() => {
+  const index = currentChapterIndex.value
+  if (miniInterface.value) return index
+  // pc端 virtualListIitem有2个章节
+  return Math.floor(index / 2)
+})
+onUpdated(() => {
+  // dom更新触发ResizeObserver，更新虚拟列表内部的sizes Map
+  if (!popCataVisible.value) return
+  virtualListRef.value.scrollToIndex(virtualListIndex.value)
+})
+
+// 点击加载对应章节内容
+const emit = defineEmits(['getContent'])
+const gotoChapter = (chapter: BookChapter) => {
+  const chapterIndex = catalog.value.indexOf(chapter)
+  currentChapterIndex.value = chapterIndex
+  store.setPopCataVisible(false)
+  store.setContentLoading(true)
+  store.saveBookProgress()
+  emit('getContent', chapterIndex)
+}
+</script>
+
+<style lang="scss" scoped>
+.cata-wrapper {
+  margin: -16px;
+  padding: 18px 0 24px 25px;
+
+  /* background: #ede7da url('../assets/imgs/themes/popup_1.png') repeat; */
+  .title {
+    font-size: 18px;
+    font-weight: 400;
+    font-family: FZZCYSK;
+    margin: 0 0 20px 0;
+    color: #ed4259;
+    width: fit-content;
+    border-bottom: 1px solid #ed4259;
+  }
+  :deep(.data-wrapper) {
+    .cata {
+      /*width: 50%;*/
+      height: 40px;
+      cursor: pointer;
+      font:
+        16px / 40px PingFangSC-Regular,
+        HelveticaNeue-Light,
+        'Helvetica Neue Light',
+        'Microsoft YaHei',
+        sans-serif;
+    }
+  }
+
+  .night {
+    :deep(.cata) {
+      border-bottom: 1px solid #666;
+    }
+  }
+
+  .day {
+    :deep(.cata) {
+      border-bottom: 1px solid #f2f2f2;
+    }
+  }
+}
+</style>

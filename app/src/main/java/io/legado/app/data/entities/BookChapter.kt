@@ -1,1 +1,215 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbGFibGUKaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkZvcmVpZ25LZXkKaW1wb3J0IGFuZHJvaWR4LnJvb20uSWdub3JlCmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBQYXR0ZXJuCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLlJlZ2V4VGltZW91dEV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLlJ1bGVCaWdEYXRhSGVscAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuYW5hbHl6ZVJ1bGUuQW5hbHl6ZVVybAppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5hbmFseXplUnVsZS5SdWxlRGF0YUludGVyZmFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5DaGluZXNlVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5NRDVVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5OZXR3b3JrVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZnJvbUpzb25PYmplY3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucmVwbGFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5DYW5jZWxsYXRpb25FeGNlcHRpb24KaW1wb3J0IGtvdGxpbngucGFyY2VsaXplLklnbm9yZWRPblBhcmNlbAppbXBvcnQga290bGlueC5wYXJjZWxpemUuUGFyY2VsaXplCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKCkBQYXJjZWxpemUKQEVudGl0eSgKICAgIHRhYmxlTmFtZSA9ICJjaGFwdGVycyIsCiAgICBwcmltYXJ5S2V5cyA9IFsidXJsIiwgImJvb2tVcmwiXSwKICAgIGluZGljZXMgPSBbKEluZGV4KHZhbHVlID0gWyJib29rVXJsIl0sIHVuaXF1ZSA9IGZhbHNlKSksCiAgICAgICAgKEluZGV4KHZhbHVlID0gWyJib29rVXJsIiwgImluZGV4Il0sIHVuaXF1ZSA9IHRydWUpKV0sCiAgICBmb3JlaWduS2V5cyA9IFsoRm9yZWlnbktleSgKICAgICAgICBlbnRpdHkgPSBCb29rOjpjbGFzcywKICAgICAgICBwYXJlbnRDb2x1bW5zID0gWyJib29rVXJsIl0sCiAgICAgICAgY2hpbGRDb2x1bW5zID0gWyJib29rVXJsIl0sCiAgICAgICAgb25EZWxldGUgPSBGb3JlaWduS2V5LkNBU0NBREUKICAgICkpXQopICAgIC8vIOWIoOmZpOS5puexjeaXtuiHquWKqOWIoOmZpOeroOiKggpkYXRhIGNsYXNzIEJvb2tDaGFwdGVyKAogICAgdmFyIHVybDogU3RyaW5nID0gIiIsICAgICAgICAgICAgICAgLy8g56ug6IqC5Zyw5Z2ACiAgICB2YXIgdGl0bGU6IFN0cmluZyA9ICIiLCAgICAgICAgICAgICAvLyDnq6DoioLmoIfpopgKICAgIHZhciBpc1ZvbHVtZTogQm9vbGVhbiA9IGZhbHNlLCAgICAgIC8vIOaYr+WQpuaYr+WNt+WQjQogICAgdmFyIGJhc2VVcmw6IFN0cmluZyA9ICIiLCAgICAgICAgICAgLy8g55So5p2l5ou85o6l55u45a+5dXJsCiAgICB2YXIgYm9va1VybDogU3RyaW5nID0gIiIsICAgICAgICAgICAvLyDkuabnsY3lnLDlnYAKICAgIHZhciBpbmRleDogSW50ID0gMCwgICAgICAgICAgICAgICAgIC8vIOeroOiKguW6j+WPtwogICAgdmFyIGlzVmlwOiBCb29sZWFuID0gZmFsc2UsICAgICAgICAgLy8g5piv5ZCmVklQCiAgICB2YXIgaXNQYXk6IEJvb2xlYW4gPSBmYWxzZSwgICAgICAgICAvLyDmmK/lkKblt7LotK3kubAKICAgIHZhciByZXNvdXJjZVVybDogU3RyaW5nPyA9IG51bGwsICAgIC8vIOmfs+mikeecn+WunlVSTAogICAgdmFyIHRhZzogU3RyaW5nPyA9IG51bGwsICAgICAgICAgICAgLy8g5pu05paw5pe26Ze05oiW5YW25LuW56ug6IqC6ZmE5Yqg5L+h5oGvCiAgICB2YXIgd29yZENvdW50OiBTdHJpbmc/ID0gbnVsbCwgICAgICAvLyDmnKznq6DoioLlrZfmlbAKICAgIHZhciBzdGFydDogTG9uZz8gPSBudWxsLCAgICAgICAgICAgIC8vIOeroOiKgui1t+Wni+S9jee9rgogICAgdmFyIGVuZDogTG9uZz8gPSBudWxsLCAgICAgICAgICAgICAgLy8g56ug6IqC57uI5q2i5L2N572uCiAgICB2YXIgc3RhcnRGcmFnbWVudElkOiBTdHJpbmc/ID0gbnVsbCwgIC8vRVBVQuS5puexjeW9k+WJjeeroOiKgueahGZyYWdtZW50SWQKICAgIHZhciBlbmRGcmFnbWVudElkOiBTdHJpbmc/ID0gbnVsbCwgICAgLy9FUFVC5Lmm57GN5LiL5LiA56ug6IqC55qEZnJhZ21lbnRJZAogICAgdmFyIHZhcmlhYmxlOiBTdHJpbmc/ID0gbnVsbCwgICAgICAgIC8v5Y+Y6YePCiAgICB2YXIgaW1nVXJsOiBTdHJpbmc/ID0gbnVsbCAvLyDmoIfpopjmrrXor4Tlm77miJbogIXop4bpopHlsIHpnaIKKSA6IFBhcmNlbGFibGUsIFJ1bGVEYXRhSW50ZXJmYWNlIHsKCiAgICBAZGVsZWdhdGU6VHJhbnNpZW50CiAgICBAZGVsZWdhdGU6SWdub3JlCiAgICBASWdub3JlZE9uUGFyY2VsCiAgICBvdmVycmlkZSB2YWwgdmFyaWFibGVNYXA6IEhhc2hNYXA8U3RyaW5nLCBTdHJpbmc+IGJ5IGxhenkgewogICAgICAgIEdTT04uZnJvbUpzb25PYmplY3Q8SGFzaE1hcDxTdHJpbmcsIFN0cmluZz4+KHZhcmlhYmxlKS5nZXRPck51bGwoKSA/OiBoYXNoTWFwT2YoKQogICAgfQoKICAgIGZ1biBwdXRJbWdVcmwodmFsdWU6IFN0cmluZz8pIHsKICAgICAgICBpbWdVcmwgPXZhbHVlCiAgICAgICAgdXBkYXRlKCkKICAgIH0KCiAgICBmdW4gcHV0THlyaWModmFsdWU6IFN0cmluZz8pIHsgLy/lrZjlhaXmrYzor43mlofmnKwKICAgICAgICBpZiAoc3VwZXIucHV0VmFyaWFibGUoImx5cmljIiwgdmFsdWUpKSB7CiAgICAgICAgICAgIHZhcmlhYmxlID0gR1NPTi50b0pzb24odmFyaWFibGVNYXApCiAgICAgICAgICAgIHVwZGF0ZSgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBwdXREYW5tYWt1KHZhbHVlOiBTdHJpbmc/KSB7IC8v5a2Y5YWl5by55bmV5paH5pysCiAgICAgICAgaWYgKHN1cGVyLnB1dFZhcmlhYmxlKCJkYW5tYWt1IiwgdmFsdWUpKSB7CiAgICAgICAgICAgIHZhcmlhYmxlID0gR1NPTi50b0pzb24odmFyaWFibGVNYXApCiAgICAgICAgICAgIHVwZGF0ZSgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biB1cGRhdGUoKSB7CiAgICAgICAgYXBwRGIuYm9va0NoYXB0ZXJEYW8udXBkYXRlKHRoaXMpCiAgICB9CgogICAgQElnbm9yZQogICAgQElnbm9yZWRPblBhcmNlbAogICAgdmFyIHRpdGxlTUQ1OiBTdHJpbmc/ID0gbnVsbAoKICAgIG92ZXJyaWRlIGZ1biBwdXRWYXJpYWJsZShrZXk6IFN0cmluZywgdmFsdWU6IFN0cmluZz8pOiBCb29sZWFuIHsKICAgICAgICBpZiAoc3VwZXIucHV0VmFyaWFibGUoa2V5LCB2YWx1ZSkpIHsKICAgICAgICAgICAgdmFyaWFibGUgPSBHU09OLnRvSnNvbih2YXJpYWJsZU1hcCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcHV0QmlnVmFyaWFibGUoa2V5OiBTdHJpbmcsIHZhbHVlOiBTdHJpbmc/KSB7CiAgICAgICAgUnVsZUJpZ0RhdGFIZWxwLnB1dENoYXB0ZXJWYXJpYWJsZShib29rVXJsLCB1cmwsIGtleSwgdmFsdWUpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldEJpZ1ZhcmlhYmxlKGtleTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIFJ1bGVCaWdEYXRhSGVscC5nZXRDaGFwdGVyVmFyaWFibGUoYm9va1VybCwgdXJsLCBrZXkpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGhhc2hDb2RlKCkgPSB1cmwuaGFzaENvZGUoKQoKICAgIG92ZXJyaWRlIGZ1biBlcXVhbHMob3RoZXI6IEFueT8pOiBCb29sZWFuIHsKICAgICAgICBpZiAob3RoZXIgaXMgQm9va0NoYXB0ZXIpIHsKICAgICAgICAgICAgcmV0dXJuIG90aGVyLnVybCA9PSB1cmwKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICB9CgogICAgZnVuIHByaW1hcnlTdHIoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gYm9va1VybCArIHVybAogICAgfQoKICAgIGZ1biBjb250ZW50Q2FjaGVJZGVudGl0eSgpOiBTdHJpbmcgewogICAgICAgIGlmICghaXNWb2x1bWUgJiYgdXJsLmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgeyAidXJsfCIgKyBnZXRBYnNvbHV0ZVVSTCgpIH0KICAgICAgICAgICAgICAgIC5nZXRPckVsc2UgeyAidXJsfCR1cmwiIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuICJ0aXRsZXwiICsgdGl0bGUudHJpbSgpCiAgICB9CgogICAgZnVuIGNvbnRlbnRDYWNoZUZpbGVOYW1lKHN1ZmZpeDogU3RyaW5nID0gIm5iIik6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuICJjLSR7TUQ1VXRpbHMubWQ1RW5jb2RlMTYoY29udGVudENhY2hlSWRlbnRpdHkoKSl9LiRzdWZmaXgiCiAgICB9CgogICAgZnVuIGdldERpc3BsYXlUaXRsZSgKICAgICAgICByZXBsYWNlUnVsZXM6IExpc3Q8UmVwbGFjZVJ1bGU+PyA9IG51bGwsCiAgICAgICAgdXNlUmVwbGFjZTogQm9vbGVhbiA9IHRydWUsCiAgICAgICAgY2hpbmVzZUNvbnZlcnQ6IEJvb2xlYW4gPSB0cnVlLAogICAgICAgIHJlcGxhY2VCb29rOiBSZXBsYWNlQm9vaz8gPSBudWxsCiAgICApOiBTdHJpbmcgewogICAgICAgIHZhciBkaXNwbGF5VGl0bGUgPSB0aXRsZS5yZXBsYWNlKEFwcFBhdHRlcm4ucm5SZWdleCwgIiIpCiAgICAgICAgaWYgKGNoaW5lc2VDb252ZXJ0KSB7CiAgICAgICAgICAgIHdoZW4gKEFwcENvbmZpZy5jaGluZXNlQ29udmVydGVyVHlwZSkgewogICAgICAgICAgICAgICAgMSAtPiBkaXNwbGF5VGl0bGUgPSBDaGluZXNlVXRpbHMudDJzKGRpc3BsYXlUaXRsZSkKICAgICAgICAgICAgICAgIDIgLT4gZGlzcGxheVRpdGxlID0gQ2hpbmVzZVV0aWxzLnMydChkaXNwbGF5VGl0bGUpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKHVzZVJlcGxhY2UgJiYgcmVwbGFjZVJ1bGVzICE9IG51bGwpIGtvdGxpbi5ydW4gewogICAgICAgICAgICByZXBsYWNlUnVsZXMuZm9yRWFjaCB7IGl0ZW0gLT4KICAgICAgICAgICAgICAgIGlmIChpdGVtLnBhdHRlcm4uaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG1EaXNwbGF5VGl0bGUgPSBpZiAoaXRlbS5pc1JlZ2V4KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkaXNwbGF5VGl0bGUucmVwbGFjZSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpdGVtLm5hbWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaXRlbS5yZWdleCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpdGVtLnJlcGxhY2VtZW50LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW0uZ2V0VmFsaWRUaW1lb3V0TWlsbGlzZWNvbmQoKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aGlzQEJvb2tDaGFwdGVyLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlcGxhY2VCb29rCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkaXNwbGF5VGl0bGUucmVwbGFjZShpdGVtLnBhdHRlcm4sIGl0ZW0ucmVwbGFjZW1lbnQpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKG1EaXNwbGF5VGl0bGUuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkaXNwbGF5VGl0bGUgPSBtRGlzcGxheVRpdGxlCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChfOiBSZWdleFRpbWVvdXRFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgaXRlbS5pc0VuYWJsZWQgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgICAgICBhcHBEYi5yZXBsYWNlUnVsZURhby51cGRhdGUoaXRlbSkKICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChfOiBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuQHJ1bgogICAgICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCIke2l0ZW0ubmFtZX3mm7/mjaLlh7rplJlcbuabv+aNouWGheWuuVxuJHtkaXNwbGF5VGl0bGV9IiwgZSkKICAgICAgICAgICAgICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaSgiJHtpdGVtLm5hbWV95pu/5o2i5Ye66ZSZIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGRpc3BsYXlUaXRsZQogICAgfQoKICAgIGZ1biBnZXRBYnNvbHV0ZVVSTCgpOiBTdHJpbmcgewogICAgICAgIC8v5LqM57qn55uu5b2V6Kej5p6Q55qE5Y236ZO+5o6l5Li656m6IOi/lOWbnuebruW9lemhteeahOmTvuaOpQogICAgICAgIGlmICh1cmwuc3RhcnRzV2l0aCh0aXRsZSkgJiYgaXNWb2x1bWUpIHJldHVybiBiYXNlVXJsCiAgICAgICAgdmFsIHVybE1hdGNoZXIgPSBBbmFseXplVXJsLnBhcmFtUGF0dGVybi5tYXRjaGVyKHVybCkKICAgICAgICB2YWwgdXJsQmVmb3JlID0gaWYgKHVybE1hdGNoZXIuZmluZCgpKSB1cmwuc3Vic3RyaW5nKDAsIHVybE1hdGNoZXIuc3RhcnQoKSkgZWxzZSB1cmwKICAgICAgICB2YWwgdXJsQWJzb2x1dGVCZWZvcmUgPSBOZXR3b3JrVXRpbHMuZ2V0QWJzb2x1dGVVUkwoYmFzZVVybCwgdXJsQmVmb3JlKQogICAgICAgIHJldHVybiBpZiAodXJsQmVmb3JlLmxlbmd0aCA9PSB1cmwubGVuZ3RoKSB7CiAgICAgICAgICAgIHVybEFic29sdXRlQmVmb3JlCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgIiR1cmxBYnNvbHV0ZUJlZm9yZSwiICsgdXJsLnN1YnN0cmluZyh1cmxNYXRjaGVyLmVuZCgpKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBlbnN1cmVUaXRsZU1ENUluaXQoKSB7CiAgICAgICAgaWYgKHRpdGxlTUQ1ID09IG51bGwpIHsKICAgICAgICAgICAgdGl0bGVNRDUgPSBNRDVVdGlscy5tZDVFbmNvZGUxNih0aXRsZSkKICAgICAgICB9CiAgICB9CgogICAgQFN1cHByZXNzTGludCgiRGVmYXVsdExvY2FsZSIpCiAgICBAU3VwcHJlc3MoInVudXNlZCIpCiAgICBmdW4gZ2V0RmlsZU5hbWUoc3VmZml4OiBTdHJpbmcgPSAibmIiKTogU3RyaW5nIHsKICAgICAgICBlbnN1cmVUaXRsZU1ENUluaXQoKQogICAgICAgIHJldHVybiBTdHJpbmcuZm9ybWF0KCIlMDVkLSVzLiVzIiwgaW5kZXgsIHRpdGxlTUQ1LCBzdWZmaXgpCiAgICB9CgogICAgQFN1cHByZXNzTGludCgiRGVmYXVsdExvY2FsZSIpCiAgICBAU3VwcHJlc3MoInVudXNlZCIpCiAgICBmdW4gZ2V0Rm9udE5hbWUoKTogU3RyaW5nIHsKICAgICAgICBlbnN1cmVUaXRsZU1ENUluaXQoKQogICAgICAgIHJldHVybiBTdHJpbmcuZm9ybWF0KCIlMDVkLSVzLnR0ZiIsIGluZGV4LCB0aXRsZU1ENSkKICAgIH0KfQo=
+package io.legado.app.data.entities
+
+import android.annotation.SuppressLint
+import android.os.Parcelable
+import androidx.room.Entity
+import androidx.room.ForeignKey
+import androidx.room.Ignore
+import androidx.room.Index
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.AppPattern
+import io.legado.app.data.appDb
+import io.legado.app.exception.RegexTimeoutException
+import io.legado.app.help.RuleBigDataHelp
+import io.legado.app.help.config.AppConfig
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import io.legado.app.model.analyzeRule.RuleDataInterface
+import io.legado.app.utils.ChineseUtils
+import io.legado.app.utils.GSON
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.NetworkUtils
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.replace
+import io.legado.app.utils.toastOnUi
+import kotlinx.coroutines.CancellationException
+import kotlinx.parcelize.IgnoredOnParcel
+import kotlinx.parcelize.Parcelize
+import splitties.init.appCtx
+
+@Parcelize
+@Entity(
+    tableName = "chapters",
+    primaryKeys = ["url", "bookUrl"],
+    indices = [(Index(value = ["bookUrl"], unique = false)),
+        (Index(value = ["bookUrl", "index"], unique = true))],
+    foreignKeys = [(ForeignKey(
+        entity = Book::class,
+        parentColumns = ["bookUrl"],
+        childColumns = ["bookUrl"],
+        onDelete = ForeignKey.CASCADE
+    ))]
+)    // 删除书籍时自动删除章节
+data class BookChapter(
+    var url: String = "",               // 章节地址
+    var title: String = "",             // 章节标题
+    var isVolume: Boolean = false,      // 是否是卷名
+    var baseUrl: String = "",           // 用来拼接相对url
+    var bookUrl: String = "",           // 书籍地址
+    var index: Int = 0,                 // 章节序号
+    var isVip: Boolean = false,         // 是否VIP
+    var isPay: Boolean = false,         // 是否已购买
+    var resourceUrl: String? = null,    // 音频真实URL
+    var tag: String? = null,            // 更新时间或其他章节附加信息
+    var wordCount: String? = null,      // 本章节字数
+    var start: Long? = null,            // 章节起始位置
+    var end: Long? = null,              // 章节终止位置
+    var startFragmentId: String? = null,  //EPUB书籍当前章节的fragmentId
+    var endFragmentId: String? = null,    //EPUB书籍下一章节的fragmentId
+    var variable: String? = null,        //变量
+    var imgUrl: String? = null // 标题段评图或者视频封面
+) : Parcelable, RuleDataInterface {
+
+    @delegate:Transient
+    @delegate:Ignore
+    @IgnoredOnParcel
+    override val variableMap: HashMap<String, String> by lazy {
+        GSON.fromJsonObject<HashMap<String, String>>(variable).getOrNull() ?: hashMapOf()
+    }
+
+    fun putImgUrl(value: String?) {
+        imgUrl =value
+        update()
+    }
+
+    fun putLyric(value: String?) { //存入歌词文本
+        if (super.putVariable("lyric", value)) {
+            variable = GSON.toJson(variableMap)
+            update()
+        }
+    }
+
+    fun putDanmaku(value: String?) { //存入弹幕文本
+        if (super.putVariable("danmaku", value)) {
+            variable = GSON.toJson(variableMap)
+            update()
+        }
+    }
+
+    fun update() {
+        appDb.bookChapterDao.update(this)
+    }
+
+    @Ignore
+    @IgnoredOnParcel
+    var titleMD5: String? = null
+
+    override fun putVariable(key: String, value: String?): Boolean {
+        if (super.putVariable(key, value)) {
+            variable = GSON.toJson(variableMap)
+        }
+        return true
+    }
+
+    override fun putBigVariable(key: String, value: String?) {
+        RuleBigDataHelp.putChapterVariable(bookUrl, url, key, value)
+    }
+
+    override fun getBigVariable(key: String): String? {
+        return RuleBigDataHelp.getChapterVariable(bookUrl, url, key)
+    }
+
+    override fun hashCode() = url.hashCode()
+
+    override fun equals(other: Any?): Boolean {
+        if (other is BookChapter) {
+            return other.url == url
+        }
+        return false
+    }
+
+    fun primaryStr(): String {
+        return bookUrl + url
+    }
+
+    fun contentCacheIdentity(): String {
+        if (!isVolume && url.isNotBlank()) {
+            return runCatching { "url|" + getAbsoluteURL() }
+                .getOrElse { "url|$url" }
+        }
+        return "title|" + title.trim()
+    }
+
+    fun contentCacheFileName(suffix: String = "nb"): String {
+        return "c-${MD5Utils.md5Encode16(contentCacheIdentity())}.$suffix"
+    }
+
+    fun getDisplayTitle(
+        replaceRules: List<ReplaceRule>? = null,
+        useReplace: Boolean = true,
+        chineseConvert: Boolean = true,
+        replaceBook: ReplaceBook? = null
+    ): String {
+        var displayTitle = title.replace(AppPattern.rnRegex, "")
+        if (chineseConvert) {
+            when (AppConfig.chineseConverterType) {
+                1 -> displayTitle = ChineseUtils.t2s(displayTitle)
+                2 -> displayTitle = ChineseUtils.s2t(displayTitle)
+            }
+        }
+        if (useReplace && replaceRules != null) kotlin.run {
+            replaceRules.forEach { item ->
+                if (item.pattern.isNotEmpty()) {
+                    try {
+                        val mDisplayTitle = if (item.isRegex) {
+                            displayTitle.replace(
+                                item.name,
+                                item.regex,
+                                item.replacement,
+                                item.getValidTimeoutMillisecond(),
+                                this@BookChapter,
+                                replaceBook
+                            )
+                        } else {
+                            displayTitle.replace(item.pattern, item.replacement)
+                        }
+                        if (mDisplayTitle.isNotBlank()) {
+                            displayTitle = mDisplayTitle
+                        }
+                    } catch (_: RegexTimeoutException) {
+                        item.isEnabled = false
+                        appDb.replaceRuleDao.update(item)
+                    } catch (_: CancellationException) {
+                        return@run
+                    } catch (e: Exception) {
+                        AppLog.put("${item.name}替换出错\n替换内容\n${displayTitle}", e)
+                        appCtx.toastOnUi("${item.name}替换出错")
+                    }
+                }
+            }
+        }
+        return displayTitle
+    }
+
+    fun getAbsoluteURL(): String {
+        //二级目录解析的卷链接为空 返回目录页的链接
+        if (url.startsWith(title) && isVolume) return baseUrl
+        val urlMatcher = AnalyzeUrl.paramPattern.matcher(url)
+        val urlBefore = if (urlMatcher.find()) url.substring(0, urlMatcher.start()) else url
+        val urlAbsoluteBefore = NetworkUtils.getAbsoluteURL(baseUrl, urlBefore)
+        return if (urlBefore.length == url.length) {
+            urlAbsoluteBefore
+        } else {
+            "$urlAbsoluteBefore," + url.substring(urlMatcher.end())
+        }
+    }
+
+    private fun ensureTitleMD5Init() {
+        if (titleMD5 == null) {
+            titleMD5 = MD5Utils.md5Encode16(title)
+        }
+    }
+
+    @SuppressLint("DefaultLocale")
+    @Suppress("unused")
+    fun getFileName(suffix: String = "nb"): String {
+        ensureTitleMD5Init()
+        return String.format("%05d-%s.%s", index, titleMD5, suffix)
+    }
+
+    @SuppressLint("DefaultLocale")
+    @Suppress("unused")
+    fun getFontName(): String {
+        ensureTitleMD5Init()
+        return String.format("%05d-%s.ttf", index, titleMD5)
+    }
+}

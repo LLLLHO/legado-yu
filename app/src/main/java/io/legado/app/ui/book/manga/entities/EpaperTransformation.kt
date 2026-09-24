@@ -1,1 +1,80 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3JNYXRyaXgKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3JNYXRyaXhDb2xvckZpbHRlcgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYWludAppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5JbnRSYW5nZQppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLmxvYWQuZW5naW5lLmJpdG1hcF9yZWN5Y2xlLkJpdG1hcFBvb2wKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLnJlc291cmNlLmJpdG1hcC5CaXRtYXBUcmFuc2Zvcm1hdGlvbgppbXBvcnQgamF2YS5zZWN1cml0eS5NZXNzYWdlRGlnZXN0CgovKioKICog5aKo5rC05bGP5Zu+54mH6L2s5o2i5Zmo44CCCiAqIOWwhuW9qeiJsuWbvueJh+i9rOaNouS4uueBsOW6puWbvu+8jOW5tuWPr+mAieaLqei/m+ihjOeugOWNleeahOS6jOWAvOWMluWkhOeQhu+8jOS7peaPkOmrmOWiqOawtOWxj+aYvuekuuaViOaenOOAggogKgogKiBAcGFyYW0gdGhyZXNob2xkIOS6jOWAvOWMlueahOmYiOWAvO+8iDAtMjU177yJ44CC5L2O5LqO5q2k5YC855qE5YOP57Sg5Y+Y5Li66buR6Imy77yM6auY5LqO5q2k5YC855qE5YOP57Sg5Y+Y5Li655m96Imy44CCCiAqICAgICAgICAgICAgICAgICAg5LuF5b2TYXBwbHlCaW5hcml6YXRpb27kuLp0cnVl5pe25pyJ5pWI44CCCiAqLwpjbGFzcyBFcGFwZXJUcmFuc2Zvcm1hdGlvbigKICAgIEBwYXJhbTpJbnRSYW5nZSgwLCAyNTUpIHByaXZhdGUgdmFsIHRocmVzaG9sZDogSW50ID0gMTI4LAopIDogQml0bWFwVHJhbnNmb3JtYXRpb24oKSB7CgogICAgcHJpdmF0ZSB2YWwgSUQgPQogICAgICAgICJpby5sZWdhZG8uYXBwLm1vZGVsLkVwYXBlclRyYW5zZm9ybWF0aW9uLiR7dGhyZXNob2xkfSIKICAgIHByaXZhdGUgdmFsIElEX0JZVEVTID0gSUQudG9CeXRlQXJyYXkoQ0hBUlNFVCkKCiAgICBvdmVycmlkZSBmdW4gdHJhbnNmb3JtKAogICAgICAgIHBvb2w6IEJpdG1hcFBvb2wsCiAgICAgICAgdG9UcmFuc2Zvcm06IEJpdG1hcCwKICAgICAgICBvdXRXaWR0aDogSW50LAogICAgICAgIG91dEhlaWdodDogSW50LAogICAgKTogQml0bWFwIHsKICAgICAgICB2YWwgcmVzdWx0Qml0bWFwID0gcG9vbC5nZXQob3V0V2lkdGgsIG91dEhlaWdodCwgQml0bWFwLkNvbmZpZy5BUkdCXzg4ODgpCiAgICAgICAgdmFsIGNhbnZhcyA9IENhbnZhcyhyZXN1bHRCaXRtYXApCiAgICAgICAgdmFsIHBhaW50ID0gUGFpbnQoKQoKICAgICAgICB2YWwgY29sb3JNYXRyaXggPSBDb2xvck1hdHJpeCgpCiAgICAgICAgY29sb3JNYXRyaXguc2V0U2F0dXJhdGlvbigwZikKICAgICAgICB2YWwgZmlsdGVyID0gQ29sb3JNYXRyaXhDb2xvckZpbHRlcihjb2xvck1hdHJpeCkKICAgICAgICBwYWludC5jb2xvckZpbHRlciA9IGZpbHRlcgogICAgICAgIGNhbnZhcy5kcmF3Qml0bWFwKHRvVHJhbnNmb3JtLCAwZiwgMGYsIHBhaW50KQoKICAgICAgICB2YWwgcGl4ZWxzID0gSW50QXJyYXkob3V0V2lkdGggKiBvdXRIZWlnaHQpCiAgICAgICAgcmVzdWx0Qml0bWFwLmdldFBpeGVscyhwaXhlbHMsIDAsIG91dFdpZHRoLCAwLCAwLCBvdXRXaWR0aCwgb3V0SGVpZ2h0KQoKICAgICAgICBmb3IgKGkgaW4gcGl4ZWxzLmluZGljZXMpIHsKICAgICAgICAgICAgdmFsIHBpeGVsID0gcGl4ZWxzW2ldCiAgICAgICAgICAgIHZhbCBncmF5ID0gQ29sb3IucmVkKHBpeGVsKQogICAgICAgICAgICBwaXhlbHNbaV0gPQogICAgICAgICAgICAgICAgaWYgKGdyYXkgPCB0aHJlc2hvbGQpIENvbG9yLkJMQUNLIGVsc2UgQ29sb3IuV0hJVEUKICAgICAgICB9CiAgICAgICAgcmVzdWx0Qml0bWFwLnNldFBpeGVscyhwaXhlbHMsIDAsIG91dFdpZHRoLCAwLCAwLCBvdXRXaWR0aCwgb3V0SGVpZ2h0KQoKICAgICAgICByZXR1cm4gcmVzdWx0Qml0bWFwCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHVwZGF0ZURpc2tDYWNoZUtleShtZXNzYWdlRGlnZXN0OiBNZXNzYWdlRGlnZXN0KSB7CiAgICAgICAgbWVzc2FnZURpZ2VzdC51cGRhdGUoSURfQllURVMpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGVxdWFscyhvdGhlcjogQW55Pyk6IEJvb2xlYW4gewogICAgICAgIGlmICh0aGlzID09PSBvdGhlcikgcmV0dXJuIHRydWUKICAgICAgICBpZiAoamF2YUNsYXNzICE9IG90aGVyPy5qYXZhQ2xhc3MpIHJldHVybiBmYWxzZQoKICAgICAgICBvdGhlciBhcyBFcGFwZXJUcmFuc2Zvcm1hdGlvbgoKICAgICAgICBpZiAodGhyZXNob2xkICE9IG90aGVyLnRocmVzaG9sZCkgcmV0dXJuIGZhbHNlCiAgICAgICAgaWYgKElEICE9IG90aGVyLklEKSByZXR1cm4gZmFsc2UKCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gaGFzaENvZGUoKTogSW50IHsKICAgICAgICB2YXIgcmVzdWx0ID0gMzEgKyB0aHJlc2hvbGQKICAgICAgICByZXN1bHQgPSAzMSAqIHJlc3VsdCArIElELmhhc2hDb2RlKCkKICAgICAgICByZXR1cm4gcmVzdWx0CiAgICB9Cn0=
+package io.legado.app.ui.book.manga.entities
+
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.ColorMatrix
+import android.graphics.ColorMatrixColorFilter
+import android.graphics.Paint
+import androidx.annotation.IntRange
+import com.bumptech.glide.load.engine.bitmap_recycle.BitmapPool
+import com.bumptech.glide.load.resource.bitmap.BitmapTransformation
+import java.security.MessageDigest
+
+/**
+ * 墨水屏图片转换器。
+ * 将彩色图片转换为灰度图，并可选择进行简单的二值化处理，以提高墨水屏显示效果。
+ *
+ * @param threshold 二值化的阈值（0-255）。低于此值的像素变为黑色，高于此值的像素变为白色。
+ *                  仅当applyBinarization为true时有效。
+ */
+class EpaperTransformation(
+    @param:IntRange(0, 255) private val threshold: Int = 128,
+) : BitmapTransformation() {
+
+    private val ID =
+        "io.legado.app.model.EpaperTransformation.${threshold}"
+    private val ID_BYTES = ID.toByteArray(CHARSET)
+
+    override fun transform(
+        pool: BitmapPool,
+        toTransform: Bitmap,
+        outWidth: Int,
+        outHeight: Int,
+    ): Bitmap {
+        val resultBitmap = pool.get(outWidth, outHeight, Bitmap.Config.ARGB_8888)
+        val canvas = Canvas(resultBitmap)
+        val paint = Paint()
+
+        val colorMatrix = ColorMatrix()
+        colorMatrix.setSaturation(0f)
+        val filter = ColorMatrixColorFilter(colorMatrix)
+        paint.colorFilter = filter
+        canvas.drawBitmap(toTransform, 0f, 0f, paint)
+
+        val pixels = IntArray(outWidth * outHeight)
+        resultBitmap.getPixels(pixels, 0, outWidth, 0, 0, outWidth, outHeight)
+
+        for (i in pixels.indices) {
+            val pixel = pixels[i]
+            val gray = Color.red(pixel)
+            pixels[i] =
+                if (gray < threshold) Color.BLACK else Color.WHITE
+        }
+        resultBitmap.setPixels(pixels, 0, outWidth, 0, 0, outWidth, outHeight)
+
+        return resultBitmap
+    }
+
+    override fun updateDiskCacheKey(messageDigest: MessageDigest) {
+        messageDigest.update(ID_BYTES)
+    }
+
+    override fun equals(other: Any?): Boolean {
+        if (this === other) return true
+        if (javaClass != other?.javaClass) return false
+
+        other as EpaperTransformation
+
+        if (threshold != other.threshold) return false
+        if (ID != other.ID) return false
+
+        return true
+    }
+
+    override fun hashCode(): Int {
+        var result = 31 + threshold
+        result = 31 * result + ID.hashCode()
+        return result
+    }
+}

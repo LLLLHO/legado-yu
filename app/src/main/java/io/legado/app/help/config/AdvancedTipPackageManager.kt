@@ -1,1 +1,415 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuUHJlZmVyS2V5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZXh0ZXJuYWxGaWxlcwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbk9iamVjdAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRGaWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZTdHJpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHV0UHJlZlN0cmluZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzLklPCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLnV0aWwuVVVJRAoKZW51bSBjbGFzcyBBZHZhbmNlZFRpcFNsb3QgewogICAgSEVBREVSLAogICAgRk9PVEVSOwoKICAgIHZhbCBwcmVmZXJLZXk6IFN0cmluZwogICAgICAgIGdldCgpID0gd2hlbiAodGhpcykgewogICAgICAgICAgICBIRUFERVIgLT4gUHJlZmVyS2V5LmFkdmFuY2VkSGVhZGVyUGFja2FnZQogICAgICAgICAgICBGT09URVIgLT4gUHJlZmVyS2V5LmFkdmFuY2VkRm9vdGVyUGFja2FnZQogICAgICAgIH0KCiAgICB2YWwgcm9vdE5hbWU6IFN0cmluZwogICAgICAgIGdldCgpID0gd2hlbiAodGhpcykgewogICAgICAgICAgICBIRUFERVIgLT4gImFkdmFuY2VkSGVhZGVyUGFja2FnZXMiCiAgICAgICAgICAgIEZPT1RFUiAtPiAiYWR2YW5jZWRGb290ZXJQYWNrYWdlcyIKICAgICAgICB9CgogICAgdmFsIG1hbmFnZVRpdGxlUmVzOiBJbnQKICAgICAgICBnZXQoKSA9IHdoZW4gKHRoaXMpIHsKICAgICAgICAgICAgSEVBREVSIC0+IFIuc3RyaW5nLmFkdmFuY2VkX2hlYWRlcl9tYW5hZ2UKICAgICAgICAgICAgRk9PVEVSIC0+IFIuc3RyaW5nLmFkdmFuY2VkX2Zvb3Rlcl9tYW5hZ2UKICAgICAgICB9CgogICAgdmFsIGJ1aWx0aW5OYW1lUmVzOiBJbnQKICAgICAgICBnZXQoKSA9IHdoZW4gKHRoaXMpIHsKICAgICAgICAgICAgSEVBREVSIC0+IFIuc3RyaW5nLmFkdmFuY2VkX2hlYWRlcl9idWlsdGluCiAgICAgICAgICAgIEZPT1RFUiAtPiBSLnN0cmluZy5hZHZhbmNlZF9mb290ZXJfYnVpbHRpbgogICAgICAgIH0KCiAgICB2YWwgbWFuYWdlU3VtbWFyeVJlczogSW50CiAgICAgICAgZ2V0KCkgPSB3aGVuICh0aGlzKSB7CiAgICAgICAgICAgIEhFQURFUiAtPiBSLnN0cmluZy5hZHZhbmNlZF9oZWFkZXJfbWFuYWdlX3N1bW1hcnkKICAgICAgICAgICAgRk9PVEVSIC0+IFIuc3RyaW5nLmFkdmFuY2VkX2Zvb3Rlcl9tYW5hZ2Vfc3VtbWFyeQogICAgICAgIH0KCiAgICB2YWwgaWRQcmVmaXg6IFN0cmluZwogICAgICAgIGdldCgpID0gd2hlbiAodGhpcykgewogICAgICAgICAgICBIRUFERVIgLT4gImhlYWRlcl8iCiAgICAgICAgICAgIEZPT1RFUiAtPiAiZm9vdGVyXyIKICAgICAgICB9Cn0KCi8qKgogKiBJbmRlcGVuZGVudCBwYWNrYWdlIGxpc3RzIGZvciBhZHZhbmNlZCBoZWFkZXIgLyBmb290ZXIgTG90dGllIHRpcHMuCiAqIFN0b3JhZ2UgaXMgZnVsbHkgaXNvbGF0ZWQgZnJvbSBhZHZhbmNlZCB0aXRsZSBwYWNrYWdlcy4KICovCmNsYXNzIEFkdmFuY2VkVGlwUGFja2FnZU1hbmFnZXIgcHJpdmF0ZSBjb25zdHJ1Y3Rvcih2YWwgc2xvdDogQWR2YW5jZWRUaXBTbG90KSB7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEJVSUxUSU5fSUQgPSAiYnVpbHRpbl9kZWZhdWx0IgogICAgICAgIGNvbnN0IHZhbCBNQVhfRURJVEFCTEVfSlNPTl9CWVRFUyA9IDJMICogMTAyNEwgKiAxMDI0TAogICAgICAgIGNvbnN0IHZhbCBNQVhfSlNPTl9CWVRFUyA9IDhMICogMTAyNEwgKiAxMDI0TAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9QQUNLQUdFUyA9IDY0CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFOSUZFU1RfRklMRSA9ICJwYWNrYWdlLmpzb24iCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTE9UVElFX0ZJTEUgPSAidGlwLmpzb24iCgogICAgICAgIHZhbCBoZWFkZXIgYnkgbGF6eSB7IEFkdmFuY2VkVGlwUGFja2FnZU1hbmFnZXIoQWR2YW5jZWRUaXBTbG90LkhFQURFUikgfQogICAgICAgIHZhbCBmb290ZXIgYnkgbGF6eSB7IEFkdmFuY2VkVGlwUGFja2FnZU1hbmFnZXIoQWR2YW5jZWRUaXBTbG90LkZPT1RFUikgfQoKICAgICAgICBmdW4gb2Yoc2xvdDogQWR2YW5jZWRUaXBTbG90KTogQWR2YW5jZWRUaXBQYWNrYWdlTWFuYWdlciA9IHdoZW4gKHNsb3QpIHsKICAgICAgICAgICAgQWR2YW5jZWRUaXBTbG90LkhFQURFUiAtPiBoZWFkZXIKICAgICAgICAgICAgQWR2YW5jZWRUaXBTbG90LkZPT1RFUiAtPiBmb290ZXIKICAgICAgICB9CiAgICB9CgogICAgQEtlZXAKICAgIGRhdGEgY2xhc3MgQ29uZmlnKAogICAgICAgIHZhbCBpZDogU3RyaW5nLAogICAgICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICAgICAgdmFsIHVwZGF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICApCgogICAgZGF0YSBjbGFzcyBFbnRyeSgKICAgICAgICB2YWwgY29uZmlnOiBDb25maWcsCiAgICAgICAgdmFsIGRpcmVjdG9yeTogRmlsZT8gPSBudWxsLAogICAgICAgIHZhbCBpc0J1aWx0aW46IEJvb2xlYW4gPSBmYWxzZSwKICAgICAgICAvKiogS2VlcCBkYW1hZ2VkIGxvY2FsIHBhY2thZ2VzIHZpc2libGUgc28gdGhleSBjYW4gYmUgcmVtb3ZlZCB3aXRob3V0IGZpbGUtbWFuYWdlciBhY2Nlc3MuICovCiAgICAgICAgdmFsIGlzVXNhYmxlOiBCb29sZWFuID0gdHJ1ZQogICAgKSB7CiAgICAgICAgdmFsIGlkOiBTdHJpbmcgZ2V0KCkgPSBjb25maWcuaWQKICAgICAgICB2YWwgbmFtZTogU3RyaW5nIGdldCgpID0gY29uZmlnLm5hbWUKICAgICAgICB2YWwgdXBkYXRlZEF0OiBMb25nIGdldCgpID0gY29uZmlnLnVwZGF0ZWRBdAogICAgfQoKICAgIHZhbCByb290RGlyOiBGaWxlCiAgICAgICAgZ2V0KCkgPSBhcHBDdHguZXh0ZXJuYWxGaWxlcy5nZXRGaWxlKHNsb3Qucm9vdE5hbWUpCgogICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIGNhY2hlZElkOiBTdHJpbmc/ID0gbnVsbAogICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIGNhY2hlZFN0YW1wOiBMb25nID0gTG9uZy5NSU5fVkFMVUUKICAgIEBWb2xhdGlsZSBwcml2YXRlIHZhciBjYWNoZWRKc29uOiBTdHJpbmc/ID0gbnVsbAogICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIGJ1aWx0aW5Kc29uQ2FjaGU6IFN0cmluZz8gPSBudWxsCiAgICBwcml2YXRlIHZhbCBtdXRhdGlvbkxvY2sgPSBBbnkoKQoKICAgIGZ1biBidWlsdGluRW50cnkoKTogRW50cnkgPSBFbnRyeSgKICAgICAgICBjb25maWcgPSBDb25maWcoCiAgICAgICAgICAgIGlkID0gQlVJTFRJTl9JRCwKICAgICAgICAgICAgbmFtZSA9IGFwcEN0eC5nZXRTdHJpbmcoc2xvdC5idWlsdGluTmFtZVJlcyksCiAgICAgICAgICAgIHVwZGF0ZWRBdCA9IDBMCiAgICAgICAgKSwKICAgICAgICBpc0J1aWx0aW4gPSB0cnVlCiAgICApCgogICAgZnVuIGFjdGl2ZUlkKCk6IFN0cmluZyA9IGFwcEN0eC5nZXRQcmVmU3RyaW5nKHNsb3QucHJlZmVyS2V5KQogICAgICAgID8udGFrZUlmKDo6aXNWYWxpZElkKQogICAgICAgID86IEJVSUxUSU5fSUQKCiAgICBzdXNwZW5kIGZ1biBsb2FkRW50cmllcygpOiBMaXN0PEVudHJ5PiA9IHdpdGhDb250ZXh0KElPKSB7CiAgICAgICAgc3luY2hyb25pemVkKG11dGF0aW9uTG9jaykgewogICAgICAgICAgICByb290RGlyLm1rZGlycygpCiAgICAgICAgICAgIEFkdmFuY2VkVGl0bGVQYWNrYWdlU3RvcmFnZS5jbGVhbnVwU3RhbGVTdGFnaW5nRGlyZWN0b3JpZXMocm9vdERpcikKICAgICAgICAgICAgZW5zdXJlQWN0aXZlUHJlZigpCiAgICAgICAgICAgIHZhbCBsb2NhbCA9IGxvYWRMb2NhbEVudHJpZXMoKQogICAgICAgICAgICB2YWwgdmFsaWRJZHMgPSBsb2NhbC5hc1NlcXVlbmNlKCkKICAgICAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5pc1VzYWJsZSB9CiAgICAgICAgICAgICAgICAubWFwIHsgaXQuaWQgfQogICAgICAgICAgICAgICAgLnRvU2V0KCkgKyBCVUlMVElOX0lECiAgICAgICAgICAgIGlmIChhY3RpdmVJZCgpICFpbiB2YWxpZElkcykgewogICAgICAgICAgICAgICAgYXBwQ3R4LnB1dFByZWZTdHJpbmcoc2xvdC5wcmVmZXJLZXksIEJVSUxUSU5fSUQpCiAgICAgICAgICAgICAgICBpbnZhbGlkYXRlKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBsaXN0T2YoYnVpbHRpbkVudHJ5KCkpICsgbG9jYWwuc29ydGVkV2l0aCgKICAgICAgICAgICAgICAgIGNvbXBhcmVCeURlc2NlbmRpbmc8RW50cnk+IHsgaXQudXBkYXRlZEF0IH0udGhlbkJ5IHsgaXQubmFtZSB9CiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHRlbXBsYXRlU3RhbXAoKTogTG9uZyB7CiAgICAgICAgdmFsIGlkID0gYWN0aXZlSWQoKQogICAgICAgIGlmIChpZCA9PSBCVUlMVElOX0lEKSByZXR1cm4gYnVpbHRpbkpzb24oKS5sZW5ndGgudG9Mb25nKCkKICAgICAgICB2YWwgZmlsZSA9IGxvdHRpZUZpbGUobG9jYWxEaXIoaWQpKQogICAgICAgIGlmICghZmlsZS5pc0ZpbGUpIHJldHVybiAwTAogICAgICAgIHJldHVybiBmaWxlLmxhc3RNb2RpZmllZCgpIHhvciBmaWxlLmxlbmd0aCgpCiAgICB9CgogICAgZnVuIGN1cnJlbnRUZW1wbGF0ZSgpOiBTdHJpbmcgewogICAgICAgIHZhbCBpZCA9IGFjdGl2ZUlkKCkKICAgICAgICByZXR1cm4gaWYgKGlkID09IEJVSUxUSU5fSUQpIHsKICAgICAgICAgICAgYnVpbHRpbkpzb24oKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCBmaWxlID0gbG90dGllRmlsZShsb2NhbERpcihpZCkpCiAgICAgICAgICAgIHJlYWRDYWNoZWQoaWQsIGZpbGUpCiAgICAgICAgICAgICAgICA/LnRha2VJZihBZHZhbmNlZFRpdGxlQ29uZmlnOjpoYXNSZW5kZXJhYmxlTGF5ZXJzKQogICAgICAgICAgICAgICAgPzogYnVpbHRpbkpzb24oKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVhZFRlbXBsYXRlKGVudHJ5OiBFbnRyeSk6IFN0cmluZyB7CiAgICAgICAgcmVxdWlyZShlbnRyeS5pc1VzYWJsZSkgeyBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmFkdmFuY2VkX3RpdGxlX2ludmFsaWRfanNvbikgfQogICAgICAgIHJldHVybiBpZiAoZW50cnkuaXNCdWlsdGluKSB7CiAgICAgICAgICAgIGJ1aWx0aW5Kc29uKCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwgZGlyZWN0b3J5ID0gcmVxdWlyZU5vdE51bGwoZW50cnkuZGlyZWN0b3J5KSB7ICJNaXNzaW5nIGFkdmFuY2VkIHRpcCBkaXJlY3RvcnkiIH0KICAgICAgICAgICAgcmVhZEpzb25GaWxlKGxvdHRpZUZpbGUoZGlyZWN0b3J5KSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHRlbXBsYXRlU2l6ZShlbnRyeTogRW50cnkpOiBMb25nIHsKICAgICAgICBpZiAoZW50cnkuaXNCdWlsdGluKSByZXR1cm4gMEwKICAgICAgICB2YWwgZGlyZWN0b3J5ID0gZW50cnkuZGlyZWN0b3J5ID86IHJldHVybiAwTAogICAgICAgIHJldHVybiBsb3R0aWVGaWxlKGRpcmVjdG9yeSkudGFrZUlmIHsgaXQuaXNGaWxlIH0/Lmxlbmd0aCgpID86IDBMCiAgICB9CgogICAgZnVuIGlzRWRpdGFibGUoZW50cnk6IEVudHJ5KTogQm9vbGVhbiB7CiAgICAgICAgaWYgKGVudHJ5LmlzQnVpbHRpbiB8fCAhZW50cnkuaXNVc2FibGUpIHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiB0ZW1wbGF0ZVNpemUoZW50cnkpIGluIDEuLk1BWF9FRElUQUJMRV9KU09OX0JZVEVTCiAgICB9CgogICAgZnVuIGFkZE9yVXBkYXRlKAogICAgICAgIG5hbWU6IFN0cmluZywKICAgICAgICBqc29uOiBTdHJpbmcsCiAgICAgICAgb2xkRW50cnk6IEVudHJ5PyA9IG51bGwKICAgICk6IEVudHJ5ID0gc3luY2hyb25pemVkKG11dGF0aW9uTG9jaykgewogICAgICAgIHZhbCBub3JtYWxpemVkTmFtZSA9IG5vcm1hbGl6ZU5hbWUobmFtZSkKICAgICAgICB2YWxpZGF0ZUpzb24oanNvbikKICAgICAgICB2YWwgZWRpdGFibGVPbGQgPSBvbGRFbnRyeT8udGFrZVVubGVzcyB7IGl0LmlzQnVpbHRpbiB9CiAgICAgICAgaWYgKGVkaXRhYmxlT2xkID09IG51bGwpIHsKICAgICAgICAgICAgdmFsIHBhY2thZ2VDb3VudCA9IHJvb3REaXIubGlzdEZpbGVzKCkub3JFbXB0eSgpLmNvdW50IHsKICAgICAgICAgICAgICAgIGl0LmlzRGlyZWN0b3J5ICYmICFpdC5uYW1lLnN0YXJ0c1dpdGgoJy4nKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJlcXVpcmUocGFja2FnZUNvdW50IDwgTUFYX1BBQ0tBR0VTKSB7CiAgICAgICAgICAgICAgICBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmFkdmFuY2VkX3RpdGxlX3BhY2thZ2VfbGltaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIGlkID0gZWRpdGFibGVPbGQ/LmlkCiAgICAgICAgICAgID86IChzbG90LmlkUHJlZml4ICsgVVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKS5yZXBsYWNlKCItIiwgIiIpKS50YWtlKDM4KQogICAgICAgIHJlcXVpcmUoaXNWYWxpZElkKGlkKSkgeyAiSW52YWxpZCBhZHZhbmNlZCB0aXAgaWQiIH0KICAgICAgICB2YWwgcGFyZW50ID0gcm9vdERpci5hcHBseSB7IG1rZGlycygpIH0uY2Fub25pY2FsRmlsZQogICAgICAgIHZhbCB0YXJnZXQgPSBGaWxlKHBhcmVudCwgaWQpLmNhbm9uaWNhbEZpbGUKICAgICAgICByZXF1aXJlKHRhcmdldC5wYXJlbnRGaWxlID09IHBhcmVudCkgeyAiQWR2YW5jZWQgdGlwIGRpcmVjdG9yeSBlc2NhcGVkIGl0cyByb290IiB9CiAgICAgICAgdmFsIHN0YWdpbmcgPSBGaWxlKHBhcmVudCwgIi4kaWQuc3RhZ2luZy0iICsgVVVJRC5yYW5kb21VVUlEKCkpCiAgICAgICAgdmFsIGJhY2t1cCA9IEZpbGUocGFyZW50LCAiLiRpZC5iYWNrdXAtIiArIFVVSUQucmFuZG9tVVVJRCgpKQogICAgICAgIHZhbCBjb25maWcgPSBDb25maWcoCiAgICAgICAgICAgIGlkID0gaWQsCiAgICAgICAgICAgIG5hbWUgPSBub3JtYWxpemVkTmFtZSwKICAgICAgICAgICAgdXBkYXRlZEF0ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICApCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgc3RhZ2luZy5ta2RpcnMoKQogICAgICAgICAgICBGaWxlKHN0YWdpbmcsIE1BTklGRVNUX0ZJTEUpLndyaXRlVGV4dChHU09OLnRvSnNvbihjb25maWcpKQogICAgICAgICAgICBsb3R0aWVGaWxlKHN0YWdpbmcpLndyaXRlVGV4dChqc29uKQogICAgICAgICAgICB2ZXJpZnlJbnN0YWxsZWREaXJlY3RvcnkoCiAgICAgICAgICAgICAgICBkaXJlY3RvcnkgPSBzdGFnaW5nLAogICAgICAgICAgICAgICAgZXhwZWN0ZWRJZCA9IGlkLAogICAgICAgICAgICAgICAgcmVxdWlyZURpcmVjdG9yeUlkTWF0Y2ggPSBmYWxzZQogICAgICAgICAgICApCiAgICAgICAgICAgIHZhbCBpbnN0YWxsZWQgPSBCdWJibGVEaXJlY3RvcnlUcmFuc2FjdGlvbigpLmluc3RhbGwoCiAgICAgICAgICAgICAgICB0YXJnZXQsCiAgICAgICAgICAgICAgICBzdGFnaW5nLAogICAgICAgICAgICAgICAgYmFja3VwCiAgICAgICAgICAgICkgeyBpbnN0YWxsZWREaXIgLT4KICAgICAgICAgICAgICAgIHZhbCB2ZXJpZmllZCA9IHZlcmlmeUluc3RhbGxlZERpcmVjdG9yeShpbnN0YWxsZWREaXIsIGV4cGVjdGVkSWQgPSBpZCkKICAgICAgICAgICAgICAgIEVudHJ5KHZlcmlmaWVkLCBpbnN0YWxsZWREaXIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaW52YWxpZGF0ZSgpCiAgICAgICAgICAgIGluc3RhbGxlZAogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIEFkdmFuY2VkVGl0bGVQYWNrYWdlU3RvcmFnZS5kZWxldGVTdGFnaW5nRGlyZWN0b3J5KHBhcmVudCwgc3RhZ2luZykKICAgICAgICB9CiAgICB9CgogICAgZnVuIGFwcGx5KGVudHJ5OiBFbnRyeSkgPSBzeW5jaHJvbml6ZWQobXV0YXRpb25Mb2NrKSB7CiAgICAgICAgcmVxdWlyZShlbnRyeS5pc1VzYWJsZSkgeyBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmFkdmFuY2VkX3RpdGxlX2ludmFsaWRfanNvbikgfQogICAgICAgIHZhbCBqc29uID0gcmVhZFRlbXBsYXRlKGVudHJ5KQogICAgICAgIHZhbGlkYXRlSnNvbihqc29uKQogICAgICAgIGFwcEN0eC5wdXRQcmVmU3RyaW5nKHNsb3QucHJlZmVyS2V5LCBlbnRyeS5pZCkKICAgICAgICBpbnZhbGlkYXRlKCkKICAgIH0KCiAgICBmdW4gZGVsZXRlKGVudHJ5OiBFbnRyeSkgewogICAgICAgIHN5bmNocm9uaXplZChtdXRhdGlvbkxvY2spIHsKICAgICAgICAgICAgaWYgKGVudHJ5LmlzQnVpbHRpbiB8fCBlbnRyeS5pZCA9PSBCVUlMVElOX0lEKSByZXR1cm5Ac3luY2hyb25pemVkCiAgICAgICAgICAgIHZhbCBwYXJlbnQgPSByb290RGlyLmNhbm9uaWNhbEZpbGUKICAgICAgICAgICAgdmFsIHRhcmdldCA9IChlbnRyeS5kaXJlY3RvcnkgPzogbG9jYWxEaXIoZW50cnkuaWQpKS5jYW5vbmljYWxGaWxlCiAgICAgICAgICAgIHJlcXVpcmUodGFyZ2V0LnBhcmVudEZpbGUgPT0gcGFyZW50KSB7ICJBZHZhbmNlZCB0aXAgZGlyZWN0b3J5IGVzY2FwZWQgaXRzIHJvb3QiIH0KICAgICAgICAgICAgaWYgKHRhcmdldC5leGlzdHMoKSAmJiAhdGFyZ2V0LmRlbGV0ZVJlY3Vyc2l2ZWx5KCkgJiYgdGFyZ2V0LmV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiVW5hYmxlIHRvIGRlbGV0ZSBhZHZhbmNlZCB0aXAiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChhY3RpdmVJZCgpID09IGVudHJ5LmlkKSB7CiAgICAgICAgICAgICAgICBhcHBDdHgucHV0UHJlZlN0cmluZyhzbG90LnByZWZlcktleSwgQlVJTFRJTl9JRCkKICAgICAgICAgICAgfQogICAgICAgICAgICBpbnZhbGlkYXRlKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHZhbGlkYXRlSnNvbihqc29uOiBTdHJpbmcpIHsKICAgICAgICB2YWwgYnl0ZXMgPSBqc29uLnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KQogICAgICAgIHJlcXVpcmUoYnl0ZXMuaXNOb3RFbXB0eSgpKSB7IGFwcEN0eC5nZXRTdHJpbmcoUi5zdHJpbmcuYWR2YW5jZWRfdGl0bGVfaW52YWxpZF9qc29uKSB9CiAgICAgICAgcmVxdWlyZShieXRlcy5zaXplIDw9IE1BWF9KU09OX0JZVEVTKSB7IGFwcEN0eC5nZXRTdHJpbmcoUi5zdHJpbmcuYWR2YW5jZWRfdGl0bGVfdG9vX2xhcmdlKSB9CiAgICAgICAgcmVxdWlyZShBZHZhbmNlZFRpdGxlQ29uZmlnLmlzVmFsaWRMb3R0aWVKc29uKGpzb24pKSB7CiAgICAgICAgICAgIGFwcEN0eC5nZXRTdHJpbmcoUi5zdHJpbmcuYWR2YW5jZWRfdGl0bGVfaW52YWxpZF9qc29uKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gdmFsaWRhdGVFZGl0YWJsZUpzb24oanNvbjogU3RyaW5nKSB7CiAgICAgICAgdmFsIGJ5dGVzID0ganNvbi50b0J5dGVBcnJheShDaGFyc2V0cy5VVEZfOCkKICAgICAgICByZXF1aXJlKGJ5dGVzLmlzTm90RW1wdHkoKSkgeyBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmFkdmFuY2VkX3RpdGxlX2ludmFsaWRfanNvbikgfQogICAgICAgIHJlcXVpcmUoYnl0ZXMuc2l6ZSA8PSBNQVhfRURJVEFCTEVfSlNPTl9CWVRFUykgewogICAgICAgICAgICBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmxhcmdlX2NvbmZpZ19yZWFkX29ubHkpCiAgICAgICAgfQogICAgICAgIHJlcXVpcmUoQWR2YW5jZWRUaXRsZUNvbmZpZy5pc1ZhbGlkTG90dGllSnNvbihqc29uKSkgewogICAgICAgICAgICBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmFkdmFuY2VkX3RpdGxlX2ludmFsaWRfanNvbikKICAgICAgICB9CiAgICB9CgogICAgZnVuIGludmFsaWRhdGUoKSB7CiAgICAgICAgY2FjaGVkSWQgPSBudWxsCiAgICAgICAgY2FjaGVkU3RhbXAgPSBMb25nLk1JTl9WQUxVRQogICAgICAgIGNhY2hlZEpzb24gPSBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZW5zdXJlQWN0aXZlUHJlZigpIHsKICAgICAgICBpZiAoYXBwQ3R4LmdldFByZWZTdHJpbmcoc2xvdC5wcmVmZXJLZXkpLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICBhcHBDdHgucHV0UHJlZlN0cmluZyhzbG90LnByZWZlcktleSwgQlVJTFRJTl9JRCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbG9hZExvY2FsRW50cmllcygpOiBMaXN0PEVudHJ5PiB7CiAgICAgICAgdmFsIHBhcmVudCA9IHJvb3REaXIuYXBwbHkgeyBta2RpcnMoKSB9LmNhbm9uaWNhbEZpbGUKICAgICAgICByZXR1cm4gcGFyZW50Lmxpc3RGaWxlcygpCiAgICAgICAgICAgIC5vckVtcHR5KCkKICAgICAgICAgICAgLmFzU2VxdWVuY2UoKQogICAgICAgICAgICAuZmlsdGVyIHsgaXQuaXNEaXJlY3RvcnkgJiYgIWl0Lm5hbWUuc3RhcnRzV2l0aCgnLicpIH0KICAgICAgICAgICAgLnRha2UoTUFYX1BBQ0tBR0VTICogMikKICAgICAgICAgICAgLm1hcE5vdE51bGwgeyBkaXJlY3RvcnkgLT4gbG9jYWxFbnRyeShwYXJlbnQsIGRpcmVjdG9yeSkgfQogICAgICAgICAgICAudGFrZShNQVhfUEFDS0FHRVMpCiAgICAgICAgICAgIC50b0xpc3QoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxvY2FsRW50cnkocGFyZW50OiBGaWxlLCBkaXJlY3Rvcnk6IEZpbGUpOiBFbnRyeT8gewogICAgICAgIHZhbCBjYW5vbmljYWwgPSBydW5DYXRjaGluZyB7IGRpcmVjdG9yeS5jYW5vbmljYWxGaWxlIH0uZ2V0T3JOdWxsKCkgPzogcmV0dXJuIG51bGwKICAgICAgICBpZiAoY2Fub25pY2FsLnBhcmVudEZpbGUgIT0gcGFyZW50KSByZXR1cm4gbnVsbAogICAgICAgIHJ1bkNhdGNoaW5nIHsgdmVyaWZ5SW5zdGFsbGVkRGlyZWN0b3J5KGNhbm9uaWNhbCkgfQogICAgICAgICAgICAuZ2V0T3JOdWxsKCkKICAgICAgICAgICAgPy5sZXQgeyByZXR1cm4gRW50cnkoaXQsIGNhbm9uaWNhbCkgfQoKICAgICAgICB2YWwgc3RvcmVkQ29uZmlnID0gcnVuQ2F0Y2hpbmcgeyByZWFkSW5zdGFsbGVkQ29uZmlnKGNhbm9uaWNhbCkgfS5nZXRPck51bGwoKQogICAgICAgIHJldHVybiBFbnRyeSgKICAgICAgICAgICAgY29uZmlnID0gaW52YWxpZENvbmZpZyhjYW5vbmljYWwsIHN0b3JlZENvbmZpZyksCiAgICAgICAgICAgIGRpcmVjdG9yeSA9IGNhbm9uaWNhbCwKICAgICAgICAgICAgaXNVc2FibGUgPSBmYWxzZQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB2ZXJpZnlJbnN0YWxsZWREaXJlY3RvcnkoCiAgICAgICAgZGlyZWN0b3J5OiBGaWxlLAogICAgICAgIGV4cGVjdGVkSWQ6IFN0cmluZz8gPSBudWxsLAogICAgICAgIHJlcXVpcmVEaXJlY3RvcnlJZE1hdGNoOiBCb29sZWFuID0gdHJ1ZQogICAgKTogQ29uZmlnIHsKICAgICAgICB2YWwgY29uZmlnID0gcmVhZEluc3RhbGxlZENvbmZpZyhkaXJlY3RvcnksIGV4cGVjdGVkSWQsIHJlcXVpcmVEaXJlY3RvcnlJZE1hdGNoKQogICAgICAgIHZhbCBqc29uID0gcmVhZEpzb25GaWxlKGxvdHRpZUZpbGUoZGlyZWN0b3J5KSkKICAgICAgICByZXF1aXJlKEFkdmFuY2VkVGl0bGVDb25maWcuaGFzUmVuZGVyYWJsZUxheWVycyhqc29uKSkgewogICAgICAgICAgICBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmFkdmFuY2VkX3RpdGxlX2ludmFsaWRfanNvbikKICAgICAgICB9CiAgICAgICAgcmVxdWlyZShBZHZhbmNlZFRpdGxlQ29uZmlnLmlzVmFsaWRMb3R0aWVKc29uKGpzb24pKSB7CiAgICAgICAgICAgIGFwcEN0eC5nZXRTdHJpbmcoUi5zdHJpbmcuYWR2YW5jZWRfdGl0bGVfaW52YWxpZF9qc29uKQogICAgICAgIH0KICAgICAgICByZXR1cm4gY29uZmlnCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZEluc3RhbGxlZENvbmZpZygKICAgICAgICBkaXJlY3Rvcnk6IEZpbGUsCiAgICAgICAgZXhwZWN0ZWRJZDogU3RyaW5nPyA9IG51bGwsCiAgICAgICAgcmVxdWlyZURpcmVjdG9yeUlkTWF0Y2g6IEJvb2xlYW4gPSB0cnVlCiAgICApOiBDb25maWcgewogICAgICAgIHZhbCBtYW5pZmVzdCA9IEZpbGUoZGlyZWN0b3J5LCBNQU5JRkVTVF9GSUxFKQogICAgICAgIHJlcXVpcmUobWFuaWZlc3QuaXNGaWxlICYmIG1hbmlmZXN0Lmxlbmd0aCgpIGluIDEuLjY0TCAqIDEwMjRMKSB7CiAgICAgICAgICAgICJBZHZhbmNlZCB0aXAgbWFuaWZlc3QgaXMgaW52YWxpZCIKICAgICAgICB9CiAgICAgICAgdmFsIGNvbmZpZyA9IEdTT04uZnJvbUpzb25PYmplY3Q8Q29uZmlnPihtYW5pZmVzdC5yZWFkVGV4dCgpKS5nZXRPclRocm93KCkKICAgICAgICByZXF1aXJlKGlzVmFsaWRJZChjb25maWcuaWQpICYmIGNvbmZpZy5pZCAhPSBCVUlMVElOX0lEKSB7CiAgICAgICAgICAgICJBZHZhbmNlZCB0aXAgaWQgaXMgaW52YWxpZCIKICAgICAgICB9CiAgICAgICAgcmVxdWlyZShleHBlY3RlZElkID09IG51bGwgfHwgY29uZmlnLmlkID09IGV4cGVjdGVkSWQpIHsgIkFkdmFuY2VkIHRpcCBpZCBjaGFuZ2VkIiB9CiAgICAgICAgQWR2YW5jZWRUaXRsZVBhY2thZ2VTdG9yYWdlLnJlcXVpcmVEaXJlY3RvcnlNYXRjaGVzSWQoCiAgICAgICAgICAgIGRpcmVjdG9yeU5hbWUgPSBkaXJlY3RvcnkubmFtZSwKICAgICAgICAgICAgY29uZmlnSWQgPSBjb25maWcuaWQsCiAgICAgICAgICAgIHJlcXVpcmVNYXRjaCA9IHJlcXVpcmVEaXJlY3RvcnlJZE1hdGNoCiAgICAgICAgKQogICAgICAgIHJlcXVpcmUoY29uZmlnLm5hbWUuaXNOb3RCbGFuaygpICYmIGNvbmZpZy5uYW1lLmxlbmd0aCA8PSAxMDApIHsgIkFkdmFuY2VkIHRpcCBuYW1lIGlzIGludmFsaWQiIH0KICAgICAgICByZXR1cm4gY29uZmlnLmNvcHkobmFtZSA9IGNvbmZpZy5uYW1lLnRyaW0oKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbnZhbGlkQ29uZmlnKGRpcmVjdG9yeTogRmlsZSwgc3RvcmVkQ29uZmlnOiBDb25maWc/KTogQ29uZmlnIHsKICAgICAgICB2YWwgZGlzcGxheU5hbWUgPSAoc3RvcmVkQ29uZmlnPy5uYW1lID86IGRpcmVjdG9yeS5uYW1lKS50cmltKCkKICAgICAgICAgICAgLnJlcGxhY2UoUmVnZXgoIltcXHJcXG5cXHRdKyIpLCAiICIpCiAgICAgICAgICAgIC50YWtlKDEwMCkKICAgICAgICAgICAgLmlmQmxhbmsgeyBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmFkdmFuY2VkX3RpdGxlX3VubmFtZWQpIH0KICAgICAgICByZXR1cm4gKHN0b3JlZENvbmZpZyA/OiBDb25maWcoCiAgICAgICAgICAgIGlkID0gaW52YWxpZEVudHJ5SWQoZGlyZWN0b3J5KSwKICAgICAgICAgICAgbmFtZSA9IGRpc3BsYXlOYW1lLAogICAgICAgICAgICB1cGRhdGVkQXQgPSBkaXJlY3RvcnkubGFzdE1vZGlmaWVkKCkKICAgICAgICApKS5jb3B5KAogICAgICAgICAgICBpZCA9IGludmFsaWRFbnRyeUlkKGRpcmVjdG9yeSksCiAgICAgICAgICAgIG5hbWUgPSBkaXNwbGF5TmFtZQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbnZhbGlkRW50cnlJZChkaXJlY3Rvcnk6IEZpbGUpOiBTdHJpbmcgPSAiaW52YWxpZF8ke2RpcmVjdG9yeS5uYW1lfSIKCiAgICBwcml2YXRlIGZ1biByZWFkQ2FjaGVkKGlkOiBTdHJpbmcsIGZpbGU6IEZpbGUpOiBTdHJpbmc/IHsKICAgICAgICBpZiAoIWZpbGUuaXNGaWxlKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBzdGFtcCA9IGZpbGUubGFzdE1vZGlmaWVkKCkgeG9yIGZpbGUubGVuZ3RoKCkKICAgICAgICBpZiAoY2FjaGVkSWQgPT0gaWQgJiYgY2FjaGVkU3RhbXAgPT0gc3RhbXApIHJldHVybiBjYWNoZWRKc29uCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsgcmVhZEpzb25GaWxlKGZpbGUpIH0uZ2V0T3JOdWxsKCk/LmFsc28geyBqc29uIC0+CiAgICAgICAgICAgIGNhY2hlZEpzb24gPSBqc29uCiAgICAgICAgICAgIGNhY2hlZFN0YW1wID0gc3RhbXAKICAgICAgICAgICAgY2FjaGVkSWQgPSBpZAogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBidWlsdGluSnNvbigpOiBTdHJpbmcgewogICAgICAgIGJ1aWx0aW5Kc29uQ2FjaGU/LmxldCB7IHJldHVybiBpdCB9CiAgICAgICAgcmV0dXJuIGFwcEN0eC5yZXNvdXJjZXMub3BlblJhd1Jlc291cmNlKFIucmF3LmFkdmFuY2VkX3RpcF9sb3R0aWUpCiAgICAgICAgICAgIC5idWZmZXJlZFJlYWRlcihDaGFyc2V0cy5VVEZfOCkKICAgICAgICAgICAgLnVzZSB7IGl0LnJlYWRUZXh0KCkgfQogICAgICAgICAgICAuYWxzbyB7IGJ1aWx0aW5Kc29uQ2FjaGUgPSBpdCB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZEpzb25GaWxlKGZpbGU6IEZpbGUpOiBTdHJpbmcgewogICAgICAgIHJlcXVpcmUoZmlsZS5pc0ZpbGUpIHsgIkFkdmFuY2VkIHRpcCBmaWxlIGlzIG1pc3NpbmciIH0KICAgICAgICByZXF1aXJlKGZpbGUubGVuZ3RoKCkgaW4gMS4uTUFYX0pTT05fQllURVMpIHsKICAgICAgICAgICAgYXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5hZHZhbmNlZF90aXRsZV90b29fbGFyZ2UpCiAgICAgICAgfQogICAgICAgIHJldHVybiBmaWxlLnJlYWRUZXh0KENoYXJzZXRzLlVURl84KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxvY2FsRGlyKGlkOiBTdHJpbmcpOiBGaWxlID0gcm9vdERpci5nZXRGaWxlKGlkKQoKICAgIHByaXZhdGUgZnVuIGxvdHRpZUZpbGUoZGlyZWN0b3J5OiBGaWxlKTogRmlsZSA9IGRpcmVjdG9yeS5nZXRGaWxlKExPVFRJRV9GSUxFKQoKICAgIHByaXZhdGUgZnVuIG5vcm1hbGl6ZU5hbWUodmFsdWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHZhbHVlLnRyaW0oKS5yZXBsYWNlKFJlZ2V4KCJbXFxyXFxuXFx0XSsiKSwgIiAiKQogICAgICAgICAgICAudGFrZSgxMDApCiAgICAgICAgICAgIC5pZkJsYW5rIHsgYXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5hZHZhbmNlZF90aXRsZV91bm5hbWVkKSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNWYWxpZElkKHZhbHVlOiBTdHJpbmcpOiBCb29sZWFuID0gdmFsdWUubWF0Y2hlcyhSZWdleCgiXltBLVphLXowLTlfLV17MSw2NH0kIikpCn0K
+package io.legado.app.help.config
+
+import androidx.annotation.Keep
+import io.legado.app.R
+import io.legado.app.constant.PreferKey
+import io.legado.app.utils.GSON
+import io.legado.app.utils.externalFiles
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.getFile
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.putPrefString
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.withContext
+import splitties.init.appCtx
+import java.io.File
+import java.io.IOException
+import java.util.UUID
+
+enum class AdvancedTipSlot {
+    HEADER,
+    FOOTER;
+
+    val preferKey: String
+        get() = when (this) {
+            HEADER -> PreferKey.advancedHeaderPackage
+            FOOTER -> PreferKey.advancedFooterPackage
+        }
+
+    val rootName: String
+        get() = when (this) {
+            HEADER -> "advancedHeaderPackages"
+            FOOTER -> "advancedFooterPackages"
+        }
+
+    val manageTitleRes: Int
+        get() = when (this) {
+            HEADER -> R.string.advanced_header_manage
+            FOOTER -> R.string.advanced_footer_manage
+        }
+
+    val builtinNameRes: Int
+        get() = when (this) {
+            HEADER -> R.string.advanced_header_builtin
+            FOOTER -> R.string.advanced_footer_builtin
+        }
+
+    val manageSummaryRes: Int
+        get() = when (this) {
+            HEADER -> R.string.advanced_header_manage_summary
+            FOOTER -> R.string.advanced_footer_manage_summary
+        }
+
+    val idPrefix: String
+        get() = when (this) {
+            HEADER -> "header_"
+            FOOTER -> "footer_"
+        }
+}
+
+/**
+ * Independent package lists for advanced header / footer Lottie tips.
+ * Storage is fully isolated from advanced title packages.
+ */
+class AdvancedTipPackageManager private constructor(val slot: AdvancedTipSlot) {
+
+    companion object {
+        const val BUILTIN_ID = "builtin_default"
+        const val MAX_EDITABLE_JSON_BYTES = 2L * 1024L * 1024L
+        const val MAX_JSON_BYTES = 8L * 1024L * 1024L
+        private const val MAX_PACKAGES = 64
+        private const val MANIFEST_FILE = "package.json"
+        private const val LOTTIE_FILE = "tip.json"
+
+        val header by lazy { AdvancedTipPackageManager(AdvancedTipSlot.HEADER) }
+        val footer by lazy { AdvancedTipPackageManager(AdvancedTipSlot.FOOTER) }
+
+        fun of(slot: AdvancedTipSlot): AdvancedTipPackageManager = when (slot) {
+            AdvancedTipSlot.HEADER -> header
+            AdvancedTipSlot.FOOTER -> footer
+        }
+    }
+
+    @Keep
+    data class Config(
+        val id: String,
+        val name: String,
+        val updatedAt: Long = System.currentTimeMillis()
+    )
+
+    data class Entry(
+        val config: Config,
+        val directory: File? = null,
+        val isBuiltin: Boolean = false,
+        /** Keep damaged local packages visible so they can be removed without file-manager access. */
+        val isUsable: Boolean = true
+    ) {
+        val id: String get() = config.id
+        val name: String get() = config.name
+        val updatedAt: Long get() = config.updatedAt
+    }
+
+    val rootDir: File
+        get() = appCtx.externalFiles.getFile(slot.rootName)
+
+    @Volatile private var cachedId: String? = null
+    @Volatile private var cachedStamp: Long = Long.MIN_VALUE
+    @Volatile private var cachedJson: String? = null
+    @Volatile private var builtinJsonCache: String? = null
+    private val mutationLock = Any()
+
+    fun builtinEntry(): Entry = Entry(
+        config = Config(
+            id = BUILTIN_ID,
+            name = appCtx.getString(slot.builtinNameRes),
+            updatedAt = 0L
+        ),
+        isBuiltin = true
+    )
+
+    fun activeId(): String = appCtx.getPrefString(slot.preferKey)
+        ?.takeIf(::isValidId)
+        ?: BUILTIN_ID
+
+    suspend fun loadEntries(): List<Entry> = withContext(IO) {
+        synchronized(mutationLock) {
+            rootDir.mkdirs()
+            AdvancedTitlePackageStorage.cleanupStaleStagingDirectories(rootDir)
+            ensureActivePref()
+            val local = loadLocalEntries()
+            val validIds = local.asSequence()
+                .filter { it.isUsable }
+                .map { it.id }
+                .toSet() + BUILTIN_ID
+            if (activeId() !in validIds) {
+                appCtx.putPrefString(slot.preferKey, BUILTIN_ID)
+                invalidate()
+            }
+            listOf(builtinEntry()) + local.sortedWith(
+                compareByDescending<Entry> { it.updatedAt }.thenBy { it.name }
+            )
+        }
+    }
+
+    fun templateStamp(): Long {
+        val id = activeId()
+        if (id == BUILTIN_ID) return builtinJson().length.toLong()
+        val file = lottieFile(localDir(id))
+        if (!file.isFile) return 0L
+        return file.lastModified() xor file.length()
+    }
+
+    fun currentTemplate(): String {
+        val id = activeId()
+        return if (id == BUILTIN_ID) {
+            builtinJson()
+        } else {
+            val file = lottieFile(localDir(id))
+            readCached(id, file)
+                ?.takeIf(AdvancedTitleConfig::hasRenderableLayers)
+                ?: builtinJson()
+        }
+    }
+
+    fun readTemplate(entry: Entry): String {
+        require(entry.isUsable) { appCtx.getString(R.string.advanced_title_invalid_json) }
+        return if (entry.isBuiltin) {
+            builtinJson()
+        } else {
+            val directory = requireNotNull(entry.directory) { "Missing advanced tip directory" }
+            readJsonFile(lottieFile(directory))
+        }
+    }
+
+    fun templateSize(entry: Entry): Long {
+        if (entry.isBuiltin) return 0L
+        val directory = entry.directory ?: return 0L
+        return lottieFile(directory).takeIf { it.isFile }?.length() ?: 0L
+    }
+
+    fun isEditable(entry: Entry): Boolean {
+        if (entry.isBuiltin || !entry.isUsable) return false
+        return templateSize(entry) in 1..MAX_EDITABLE_JSON_BYTES
+    }
+
+    fun addOrUpdate(
+        name: String,
+        json: String,
+        oldEntry: Entry? = null
+    ): Entry = synchronized(mutationLock) {
+        val normalizedName = normalizeName(name)
+        validateJson(json)
+        val editableOld = oldEntry?.takeUnless { it.isBuiltin }
+        if (editableOld == null) {
+            val packageCount = rootDir.listFiles().orEmpty().count {
+                it.isDirectory && !it.name.startsWith('.')
+            }
+            require(packageCount < MAX_PACKAGES) {
+                appCtx.getString(R.string.advanced_title_package_limit)
+            }
+        }
+        val id = editableOld?.id
+            ?: (slot.idPrefix + UUID.randomUUID().toString().replace("-", "")).take(38)
+        require(isValidId(id)) { "Invalid advanced tip id" }
+        val parent = rootDir.apply { mkdirs() }.canonicalFile
+        val target = File(parent, id).canonicalFile
+        require(target.parentFile == parent) { "Advanced tip directory escaped its root" }
+        val staging = File(parent, ".$id.staging-" + UUID.randomUUID())
+        val backup = File(parent, ".$id.backup-" + UUID.randomUUID())
+        val config = Config(
+            id = id,
+            name = normalizedName,
+            updatedAt = System.currentTimeMillis()
+        )
+        try {
+            staging.mkdirs()
+            File(staging, MANIFEST_FILE).writeText(GSON.toJson(config))
+            lottieFile(staging).writeText(json)
+            verifyInstalledDirectory(
+                directory = staging,
+                expectedId = id,
+                requireDirectoryIdMatch = false
+            )
+            val installed = BubbleDirectoryTransaction().install(
+                target,
+                staging,
+                backup
+            ) { installedDir ->
+                val verified = verifyInstalledDirectory(installedDir, expectedId = id)
+                Entry(verified, installedDir)
+            }
+            invalidate()
+            installed
+        } finally {
+            AdvancedTitlePackageStorage.deleteStagingDirectory(parent, staging)
+        }
+    }
+
+    fun apply(entry: Entry) = synchronized(mutationLock) {
+        require(entry.isUsable) { appCtx.getString(R.string.advanced_title_invalid_json) }
+        val json = readTemplate(entry)
+        validateJson(json)
+        appCtx.putPrefString(slot.preferKey, entry.id)
+        invalidate()
+    }
+
+    fun delete(entry: Entry) {
+        synchronized(mutationLock) {
+            if (entry.isBuiltin || entry.id == BUILTIN_ID) return@synchronized
+            val parent = rootDir.canonicalFile
+            val target = (entry.directory ?: localDir(entry.id)).canonicalFile
+            require(target.parentFile == parent) { "Advanced tip directory escaped its root" }
+            if (target.exists() && !target.deleteRecursively() && target.exists()) {
+                throw IOException("Unable to delete advanced tip")
+            }
+            if (activeId() == entry.id) {
+                appCtx.putPrefString(slot.preferKey, BUILTIN_ID)
+            }
+            invalidate()
+        }
+    }
+
+    fun validateJson(json: String) {
+        val bytes = json.toByteArray(Charsets.UTF_8)
+        require(bytes.isNotEmpty()) { appCtx.getString(R.string.advanced_title_invalid_json) }
+        require(bytes.size <= MAX_JSON_BYTES) { appCtx.getString(R.string.advanced_title_too_large) }
+        require(AdvancedTitleConfig.isValidLottieJson(json)) {
+            appCtx.getString(R.string.advanced_title_invalid_json)
+        }
+    }
+
+    fun validateEditableJson(json: String) {
+        val bytes = json.toByteArray(Charsets.UTF_8)
+        require(bytes.isNotEmpty()) { appCtx.getString(R.string.advanced_title_invalid_json) }
+        require(bytes.size <= MAX_EDITABLE_JSON_BYTES) {
+            appCtx.getString(R.string.large_config_read_only)
+        }
+        require(AdvancedTitleConfig.isValidLottieJson(json)) {
+            appCtx.getString(R.string.advanced_title_invalid_json)
+        }
+    }
+
+    fun invalidate() {
+        cachedId = null
+        cachedStamp = Long.MIN_VALUE
+        cachedJson = null
+    }
+
+    private fun ensureActivePref() {
+        if (appCtx.getPrefString(slot.preferKey).isNullOrBlank()) {
+            appCtx.putPrefString(slot.preferKey, BUILTIN_ID)
+        }
+    }
+
+    private fun loadLocalEntries(): List<Entry> {
+        val parent = rootDir.apply { mkdirs() }.canonicalFile
+        return parent.listFiles()
+            .orEmpty()
+            .asSequence()
+            .filter { it.isDirectory && !it.name.startsWith('.') }
+            .take(MAX_PACKAGES * 2)
+            .mapNotNull { directory -> localEntry(parent, directory) }
+            .take(MAX_PACKAGES)
+            .toList()
+    }
+
+    private fun localEntry(parent: File, directory: File): Entry? {
+        val canonical = runCatching { directory.canonicalFile }.getOrNull() ?: return null
+        if (canonical.parentFile != parent) return null
+        runCatching { verifyInstalledDirectory(canonical) }
+            .getOrNull()
+            ?.let { return Entry(it, canonical) }
+
+        val storedConfig = runCatching { readInstalledConfig(canonical) }.getOrNull()
+        return Entry(
+            config = invalidConfig(canonical, storedConfig),
+            directory = canonical,
+            isUsable = false
+        )
+    }
+
+    private fun verifyInstalledDirectory(
+        directory: File,
+        expectedId: String? = null,
+        requireDirectoryIdMatch: Boolean = true
+    ): Config {
+        val config = readInstalledConfig(directory, expectedId, requireDirectoryIdMatch)
+        val json = readJsonFile(lottieFile(directory))
+        require(AdvancedTitleConfig.hasRenderableLayers(json)) {
+            appCtx.getString(R.string.advanced_title_invalid_json)
+        }
+        require(AdvancedTitleConfig.isValidLottieJson(json)) {
+            appCtx.getString(R.string.advanced_title_invalid_json)
+        }
+        return config
+    }
+
+    private fun readInstalledConfig(
+        directory: File,
+        expectedId: String? = null,
+        requireDirectoryIdMatch: Boolean = true
+    ): Config {
+        val manifest = File(directory, MANIFEST_FILE)
+        require(manifest.isFile && manifest.length() in 1..64L * 1024L) {
+            "Advanced tip manifest is invalid"
+        }
+        val config = GSON.fromJsonObject<Config>(manifest.readText()).getOrThrow()
+        require(isValidId(config.id) && config.id != BUILTIN_ID) {
+            "Advanced tip id is invalid"
+        }
+        require(expectedId == null || config.id == expectedId) { "Advanced tip id changed" }
+        AdvancedTitlePackageStorage.requireDirectoryMatchesId(
+            directoryName = directory.name,
+            configId = config.id,
+            requireMatch = requireDirectoryIdMatch
+        )
+        require(config.name.isNotBlank() && config.name.length <= 100) { "Advanced tip name is invalid" }
+        return config.copy(name = config.name.trim())
+    }
+
+    private fun invalidConfig(directory: File, storedConfig: Config?): Config {
+        val displayName = (storedConfig?.name ?: directory.name).trim()
+            .replace(Regex("[\\r\\n\\t]+"), " ")
+            .take(100)
+            .ifBlank { appCtx.getString(R.string.advanced_title_unnamed) }
+        return (storedConfig ?: Config(
+            id = invalidEntryId(directory),
+            name = displayName,
+            updatedAt = directory.lastModified()
+        )).copy(
+            id = invalidEntryId(directory),
+            name = displayName
+        )
+    }
+
+    private fun invalidEntryId(directory: File): String = "invalid_${directory.name}"
+
+    private fun readCached(id: String, file: File): String? {
+        if (!file.isFile) return null
+        val stamp = file.lastModified() xor file.length()
+        if (cachedId == id && cachedStamp == stamp) return cachedJson
+        return runCatching { readJsonFile(file) }.getOrNull()?.also { json ->
+            cachedJson = json
+            cachedStamp = stamp
+            cachedId = id
+        }
+    }
+
+    private fun builtinJson(): String {
+        builtinJsonCache?.let { return it }
+        return appCtx.resources.openRawResource(R.raw.advanced_tip_lottie)
+            .bufferedReader(Charsets.UTF_8)
+            .use { it.readText() }
+            .also { builtinJsonCache = it }
+    }
+
+    private fun readJsonFile(file: File): String {
+        require(file.isFile) { "Advanced tip file is missing" }
+        require(file.length() in 1..MAX_JSON_BYTES) {
+            appCtx.getString(R.string.advanced_title_too_large)
+        }
+        return file.readText(Charsets.UTF_8)
+    }
+
+    private fun localDir(id: String): File = rootDir.getFile(id)
+
+    private fun lottieFile(directory: File): File = directory.getFile(LOTTIE_FILE)
+
+    private fun normalizeName(value: String): String {
+        return value.trim().replace(Regex("[\\r\\n\\t]+"), " ")
+            .take(100)
+            .ifBlank { appCtx.getString(R.string.advanced_title_unnamed) }
+    }
+
+    private fun isValidId(value: String): Boolean = value.matches(Regex("^[A-Za-z0-9_-]{1,64}$"))
+}

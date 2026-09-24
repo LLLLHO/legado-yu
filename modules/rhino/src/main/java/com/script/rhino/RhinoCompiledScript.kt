@@ -1,1 +1,135 @@
-LyoKICogQ29weXJpZ2h0IChjKSAyMDA1LCAyMDA2LCBPcmFjbGUgYW5kL29yIGl0cyBhZmZpbGlhdGVzLiBBbGwgcmlnaHRzIHJlc2VydmVkLgogKiBETyBOT1QgQUxURVIgT1IgUkVNT1ZFIENPUFlSSUdIVCBOT1RJQ0VTIE9SIFRISVMgRklMRSBIRUFERVIuCiAqCiAqIFRoaXMgY29kZSBpcyBmcmVlIHNvZnR3YXJlOyB5b3UgY2FuIHJlZGlzdHJpYnV0ZSBpdCBhbmQvb3IgbW9kaWZ5IGl0CiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgdmVyc2lvbiAyIG9ubHksIGFzCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLiAgT3JhY2xlIGRlc2lnbmF0ZXMgdGhpcwogKiBwYXJ0aWN1bGFyIGZpbGUgYXMgc3ViamVjdCB0byB0aGUgIkNsYXNzcGF0aCIgZXhjZXB0aW9uIGFzIHByb3ZpZGVkCiAqIGJ5IE9yYWNsZSBpbiB0aGUgTElDRU5TRSBmaWxlIHRoYXQgYWNjb21wYW5pZWQgdGhpcyBjb2RlLgogKgogKiBUaGlzIGNvZGUgaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQKICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yCiAqIEZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFLiAgU2VlIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZQogKiB2ZXJzaW9uIDIgZm9yIG1vcmUgZGV0YWlscyAoYSBjb3B5IGlzIGluY2x1ZGVkIGluIHRoZSBMSUNFTlNFIGZpbGUgdGhhdAogKiBhY2NvbXBhbmllZCB0aGlzIGNvZGUpLgogKgogKiBZb3Ugc2hvdWxkIGhhdmUgcmVjZWl2ZWQgYSBjb3B5IG9mIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZSB2ZXJzaW9uCiAqIDIgYWxvbmcgd2l0aCB0aGlzIHdvcms7IGlmIG5vdCwgd3JpdGUgdG8gdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbiwKICogSW5jLiwgNTEgRnJhbmtsaW4gU3QsIEZpZnRoIEZsb29yLCBCb3N0b24sIE1BIDAyMTEwLTEzMDEgVVNBLgogKgogKiBQbGVhc2UgY29udGFjdCBPcmFjbGUsIDUwMCBPcmFjbGUgUGFya3dheSwgUmVkd29vZCBTaG9yZXMsIENBIDk0MDY1IFVTQQogKiBvciB2aXNpdCB3d3cub3JhY2xlLmNvbSBpZiB5b3UgbmVlZCBhZGRpdGlvbmFsIGluZm9ybWF0aW9uIG9yIGhhdmUgYW55CiAqIHF1ZXN0aW9ucy4KICovCnBhY2thZ2UgY29tLnNjcmlwdC5yaGlubwoKaW1wb3J0IGNvbS5zY3JpcHQuQ29tcGlsZWRTY3JpcHQKaW1wb3J0IGNvbS5zY3JpcHQuU2NyaXB0RW5naW5lCmltcG9ydCBjb20uc2NyaXB0LlNjcmlwdEV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmFzQ29udGV4dEVsZW1lbnQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5Db250ZXh0CmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0LkNvbnRpbnVhdGlvblBlbmRpbmcKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuSmF2YVNjcmlwdEV4Y2VwdGlvbgppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5SaGlub0V4Y2VwdGlvbgppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5TY3JpcHQKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuU2NyaXB0YWJsZQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQga290bGluLmNvcm91dGluZXMuQ29yb3V0aW5lQ29udGV4dAoKLyoqCiAqIFJlcHJlc2VudHMgY29tcGlsZWQgSmF2YVNjcmlwdCBjb2RlLgogKgogKiBAYXV0aG9yIE1pa2UgR3JvZ2FuCiAqIEBzaW5jZSAxLjYKICovCmludGVybmFsIGNsYXNzIFJoaW5vQ29tcGlsZWRTY3JpcHQoCiAgICBwcml2YXRlIHZhbCBlbmdpbmU6IFJoaW5vU2NyaXB0RW5naW5lLAogICAgcHJpdmF0ZSB2YWwgc2NyaXB0OiBTY3JpcHQKKSA6IENvbXBpbGVkU2NyaXB0KCkgewoKICAgIG92ZXJyaWRlIGZ1biBnZXRFbmdpbmUoKTogU2NyaXB0RW5naW5lIHsKICAgICAgICByZXR1cm4gZW5naW5lCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGV2YWwoc2NvcGU6IFNjcmlwdGFibGUsIGNvcm91dGluZUNvbnRleHQ6IENvcm91dGluZUNvbnRleHQ/KTogQW55PyB7CiAgICAgICAgdmFsIGN4ID0gQ29udGV4dC5lbnRlcigpIGFzIFJoaW5vQ29udGV4dAogICAgICAgIHZhbCBwcmV2aW91c0Nvcm91dGluZUNvbnRleHQgPSBjeC5jb3JvdXRpbmVDb250ZXh0CiAgICAgICAgaWYgKGNvcm91dGluZUNvbnRleHQgIT0gbnVsbCAmJiBjb3JvdXRpbmVDb250ZXh0W0pvYl0gIT0gbnVsbCkgewogICAgICAgICAgICBjeC5jb3JvdXRpbmVDb250ZXh0ID0gY29yb3V0aW5lQ29udGV4dAogICAgICAgIH0KICAgICAgICBjeC5hbGxvd1NjcmlwdFJ1biA9IHRydWUKICAgICAgICBjeC5yZWN1cnNpdmVDb3VudCsrCiAgICAgICAgdmFsIHJlc3VsdDogQW55PwogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGN4LmNoZWNrUmVjdXJzaXZlKCkKICAgICAgICAgICAgdmFsIHJldCA9IHNjcmlwdC5leGVjKGN4LCBzY29wZSkKICAgICAgICAgICAgcmVzdWx0ID0gZW5naW5lLnVud3JhcFJldHVyblZhbHVlKHJldCkKICAgICAgICB9IGNhdGNoIChyZTogUmhpbm9FeGNlcHRpb24pIHsKICAgICAgICAgICAgdmFsIGxpbmUgPSBpZiAocmUubGluZU51bWJlcigpID09IDApIC0xIGVsc2UgcmUubGluZU51bWJlcigpCiAgICAgICAgICAgIHZhbCBtc2c6IFN0cmluZyA9IGlmIChyZSBpcyBKYXZhU2NyaXB0RXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICByZS52YWx1ZS50b1N0cmluZygpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICByZS50b1N0cmluZygpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHNlID0gU2NyaXB0RXhjZXB0aW9uKG1zZywgcmUuc291cmNlTmFtZSgpLCBsaW5lKQogICAgICAgICAgICBzZS5pbml0Q2F1c2UocmUpCiAgICAgICAgICAgIHRocm93IHNlCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgY3guY29yb3V0aW5lQ29udGV4dCA9IHByZXZpb3VzQ29yb3V0aW5lQ29udGV4dAogICAgICAgICAgICBjeC5hbGxvd1NjcmlwdFJ1biA9IGZhbHNlCiAgICAgICAgICAgIGN4LnJlY3Vyc2l2ZUNvdW50LS0KICAgICAgICAgICAgQ29udGV4dC5leGl0KCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgfQoKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGV2YWxTdXNwZW5kKHNjb3BlOiBTY3JpcHRhYmxlKTogQW55PyB7CiAgICAgICAgdmFsIGN4ID0gQ29udGV4dC5lbnRlcigpIGFzIFJoaW5vQ29udGV4dAogICAgICAgIHZhciByZXQ6IEFueT8KICAgICAgICB3aXRoQ29udGV4dChWTUJyaWRnZVJlZmxlY3QuY29udGV4dExvY2FsLmFzQ29udGV4dEVsZW1lbnQoKSkgewogICAgICAgICAgICBjeC5hbGxvd1NjcmlwdFJ1biA9IHRydWUKICAgICAgICAgICAgY3gucmVjdXJzaXZlQ291bnQrKwogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgY3guY2hlY2tSZWN1cnNpdmUoKQogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICByZXQgPSBjeC5leGVjdXRlU2NyaXB0V2l0aENvbnRpbnVhdGlvbnMoc2NyaXB0LCBzY29wZSkKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IENvbnRpbnVhdGlvblBlbmRpbmcpIHsKICAgICAgICAgICAgICAgICAgICB2YXIgcGVuZGluZyA9IGUKICAgICAgICAgICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgQFN1cHByZXNzKCJVTkNIRUNLRURfQ0FTVCIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgc3VzcGVuZEZ1bmN0aW9uID0gcGVuZGluZy5hcHBsaWNhdGlvblN0YXRlIGFzIHN1c3BlbmQgKCkgLT4gQW55PwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGZ1bmN0aW9uUmVzdWx0ID0gc3VzcGVuZEZ1bmN0aW9uKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBjb250aW51YXRpb24gPSBwZW5kaW5nLmNvbnRpbnVhdGlvbgogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0ID0gY3gucmVzdW1lQ29udGludWF0aW9uKGNvbnRpbnVhdGlvbiwgc2NvcGUsIGZ1bmN0aW9uUmVzdWx0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogQ29udGludWF0aW9uUGVuZGluZykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcGVuZGluZyA9IGUKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBjYXRjaCAocmU6IFJoaW5vRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICB2YWwgbGluZSA9IGlmIChyZS5saW5lTnVtYmVyKCkgPT0gMCkgLTEgZWxzZSByZS5saW5lTnVtYmVyKCkKICAgICAgICAgICAgICAgIHZhbCBtc2c6IFN0cmluZyA9IGlmIChyZSBpcyBKYXZhU2NyaXB0RXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgcmUudmFsdWUudG9TdHJpbmcoKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICByZS50b1N0cmluZygpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgc2UgPSBTY3JpcHRFeGNlcHRpb24obXNnLCByZS5zb3VyY2VOYW1lKCksIGxpbmUpCiAgICAgICAgICAgICAgICBzZS5pbml0Q2F1c2UocmUpCiAgICAgICAgICAgICAgICB0aHJvdyBzZQogICAgICAgICAgICB9IGNhdGNoICh2YXIxNDogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIHRocm93IFNjcmlwdEV4Y2VwdGlvbih2YXIxNCkKICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgIGN4LmFsbG93U2NyaXB0UnVuID0gZmFsc2UKICAgICAgICAgICAgICAgIGN4LnJlY3Vyc2l2ZUNvdW50LS0KICAgICAgICAgICAgICAgIENvbnRleHQuZXhpdCgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGVuZ2luZS51bndyYXBSZXR1cm5WYWx1ZShyZXQpCiAgICB9Cgp9
+/*
+ * Copyright (c) 2005, 2006, Oracle and/or its affiliates. All rights reserved.
+ * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
+ *
+ * This code is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU General Public License version 2 only, as
+ * published by the Free Software Foundation.  Oracle designates this
+ * particular file as subject to the "Classpath" exception as provided
+ * by Oracle in the LICENSE file that accompanied this code.
+ *
+ * This code is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
+ * version 2 for more details (a copy is included in the LICENSE file that
+ * accompanied this code).
+ *
+ * You should have received a copy of the GNU General Public License version
+ * 2 along with this work; if not, write to the Free Software Foundation,
+ * Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA.
+ *
+ * Please contact Oracle, 500 Oracle Parkway, Redwood Shores, CA 94065 USA
+ * or visit www.oracle.com if you need additional information or have any
+ * questions.
+ */
+package com.script.rhino
+
+import com.script.CompiledScript
+import com.script.ScriptEngine
+import com.script.ScriptException
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.asContextElement
+import kotlinx.coroutines.withContext
+import org.mozilla.javascript.Context
+import org.mozilla.javascript.ContinuationPending
+import org.mozilla.javascript.JavaScriptException
+import org.mozilla.javascript.RhinoException
+import org.mozilla.javascript.Script
+import org.mozilla.javascript.Scriptable
+import java.io.IOException
+import kotlin.coroutines.CoroutineContext
+
+/**
+ * Represents compiled JavaScript code.
+ *
+ * @author Mike Grogan
+ * @since 1.6
+ */
+internal class RhinoCompiledScript(
+    private val engine: RhinoScriptEngine,
+    private val script: Script
+) : CompiledScript() {
+
+    override fun getEngine(): ScriptEngine {
+        return engine
+    }
+
+    override fun eval(scope: Scriptable, coroutineContext: CoroutineContext?): Any? {
+        val cx = Context.enter() as RhinoContext
+        val previousCoroutineContext = cx.coroutineContext
+        if (coroutineContext != null && coroutineContext[Job] != null) {
+            cx.coroutineContext = coroutineContext
+        }
+        cx.allowScriptRun = true
+        cx.recursiveCount++
+        val result: Any?
+        try {
+            cx.checkRecursive()
+            val ret = script.exec(cx, scope)
+            result = engine.unwrapReturnValue(ret)
+        } catch (re: RhinoException) {
+            val line = if (re.lineNumber() == 0) -1 else re.lineNumber()
+            val msg: String = if (re is JavaScriptException) {
+                re.value.toString()
+            } else {
+                re.toString()
+            }
+            val se = ScriptException(msg, re.sourceName(), line)
+            se.initCause(re)
+            throw se
+        } finally {
+            cx.coroutineContext = previousCoroutineContext
+            cx.allowScriptRun = false
+            cx.recursiveCount--
+            Context.exit()
+        }
+        return result
+    }
+
+    override suspend fun evalSuspend(scope: Scriptable): Any? {
+        val cx = Context.enter() as RhinoContext
+        var ret: Any?
+        withContext(VMBridgeReflect.contextLocal.asContextElement()) {
+            cx.allowScriptRun = true
+            cx.recursiveCount++
+            try {
+                cx.checkRecursive()
+                try {
+                    ret = cx.executeScriptWithContinuations(script, scope)
+                } catch (e: ContinuationPending) {
+                    var pending = e
+                    while (true) {
+                        try {
+                            @Suppress("UNCHECKED_CAST")
+                            val suspendFunction = pending.applicationState as suspend () -> Any?
+                            val functionResult = suspendFunction()
+                            val continuation = pending.continuation
+                            ret = cx.resumeContinuation(continuation, scope, functionResult)
+                            break
+                        } catch (e: ContinuationPending) {
+                            pending = e
+                        }
+                    }
+                }
+            } catch (re: RhinoException) {
+                val line = if (re.lineNumber() == 0) -1 else re.lineNumber()
+                val msg: String = if (re is JavaScriptException) {
+                    re.value.toString()
+                } else {
+                    re.toString()
+                }
+                val se = ScriptException(msg, re.sourceName(), line)
+                se.initCause(re)
+                throw se
+            } catch (var14: IOException) {
+                throw ScriptException(var14)
+            } finally {
+                cx.allowScriptRun = false
+                cx.recursiveCount--
+                Context.exit()
+            }
+        }
+        return engine.unwrapReturnValue(ret)
+    }
+
+}

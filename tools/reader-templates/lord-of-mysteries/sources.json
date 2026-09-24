@@ -1,1 +1,14 @@
-WwogIHsKICAgICJmaWxlIjogIkNpbnplbC50dGYiLAogICAgInVybCI6ICJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vZ29vZ2xlL2ZvbnRzL21haW4vb2ZsL2NpbnplbC9DaW56ZWwlNUJ3Z2h0JTVELnR0ZiIsCiAgICAic2hhMjU2IjogImY0ZDgzZDM0ZDFmNmM3NDExOTNlNGFjZjRiM2RmZjk1MzFlNWE2N2I2YWE2NTIyOGQwMGE3ZGI3MmE0ZTBmMzQiLAogICAgImJ5dGVzIjogMTI1NDY4CiAgfSwKICB7CiAgICAiZmlsZSI6ICJDaW56ZWwtT0ZMLnR4dCIsCiAgICAidXJsIjogImh0dHBzOi8vcmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbS9nb29nbGUvZm9udHMvbWFpbi9vZmwvY2luemVsL09GTC50eHQiLAogICAgInNoYTI1NiI6ICJmMmIzMDI5YWJhNjRjMzc4YmYwOTYzYjYyOTQ1ZWVlMTVlNTY0ZmU0MzMwYjkzNGM4ZjJlYjA1ODI4MmI1ZTgzIiwKICAgICJieXRlcyI6IDQzODMKICB9Cl0K
+[
+  {
+    "file": "Cinzel.ttf",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/cinzel/Cinzel%5Bwght%5D.ttf",
+    "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34",
+    "bytes": 125468
+  },
+  {
+    "file": "Cinzel-OFL.txt",
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/cinzel/OFL.txt",
+    "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83",
+    "bytes": 4383
+  }
+]

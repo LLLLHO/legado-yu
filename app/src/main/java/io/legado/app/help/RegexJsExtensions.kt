@@ -1,1 +1,48 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLlJ1bGVEYXRhCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkNoaW5lc2VVdGlscwoKQEtlZXAKQFN1cHByZXNzKCJ1bnVzZWQiKQpjbGFzcyBSZWdleEpzRXh0ZW5zaW9ucyhwcml2YXRlIHZhbCBuYW1lOiBTdHJpbmcpOiBKc0VuY29kZVV0aWxzIHsKICAgIHByaXZhdGUgdmFsIHJ1bGVEYXRhIGJ5IGxhenkgeyBSdWxlRGF0YSgpIH0KCiAgICAvKioKICAgICAqIOi+k+WHuuiwg+ivleaXpeW/lwogICAgICovCiAgICBmdW4gbG9nKG1zZzogQW55Pyk6IEFueT8gewogICAgICAgIEFwcExvZy5wdXREZWJ1Zygi5pu/5o2i5YeA5YyW6KeE5YiZICRuYW1lIOi+k+WHujogJG1zZyIpCiAgICAgICAgcmV0dXJuIG1zZwogICAgfQoKICAgIC8qKgogICAgICog6L6T5Ye65a+56LGh57G75Z6LCiAgICAgKi8KICAgIGZ1biBsb2dUeXBlKGFueTogQW55PykgewogICAgICAgIGlmIChhbnkgPT0gbnVsbCkgewogICAgICAgICAgICBsb2coIm51bGwiKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGxvZyhhbnkuamF2YUNsYXNzLm5hbWUpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biB0MnModGV4dDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gQ2hpbmVzZVV0aWxzLnQycyh0ZXh0KQogICAgfQoKICAgIGZ1biBzMnQodGV4dDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gQ2hpbmVzZVV0aWxzLnMydCh0ZXh0KQogICAgfQoKICAgIGZ1biBnZXQoa2V5OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBydWxlRGF0YS5nZXRWYXJpYWJsZShrZXkpLnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9ID86ICIiCiAgICB9CgogICAgZnVuIHB1dChrZXk6IFN0cmluZywgdmFsdWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcnVsZURhdGEucHV0VmFyaWFibGUoa2V5LCB2YWx1ZSkKICAgICAgICByZXR1cm4gdmFsdWUKICAgIH0KfQ==
+package io.legado.app.help
+
+import androidx.annotation.Keep
+import io.legado.app.constant.AppLog
+import io.legado.app.model.analyzeRule.RuleData
+import io.legado.app.utils.ChineseUtils
+
+@Keep
+@Suppress("unused")
+class RegexJsExtensions(private val name: String): JsEncodeUtils {
+    private val ruleData by lazy { RuleData() }
+
+    /**
+     * 输出调试日志
+     */
+    fun log(msg: Any?): Any? {
+        AppLog.putDebug("替换净化规则 $name 输出: $msg")
+        return msg
+    }
+
+    /**
+     * 输出对象类型
+     */
+    fun logType(any: Any?) {
+        if (any == null) {
+            log("null")
+        } else {
+            log(any.javaClass.name)
+        }
+    }
+
+    fun t2s(text: String): String {
+        return ChineseUtils.t2s(text)
+    }
+
+    fun s2t(text: String): String {
+        return ChineseUtils.s2t(text)
+    }
+
+    fun get(key: String): String {
+        return ruleData.getVariable(key).takeIf { it.isNotEmpty() } ?: ""
+    }
+
+    fun put(key: String, value: String): String {
+        ruleData.putVariable(key, value)
+        return value
+    }
+}

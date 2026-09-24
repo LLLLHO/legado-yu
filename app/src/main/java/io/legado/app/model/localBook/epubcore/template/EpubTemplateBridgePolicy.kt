@@ -1,1 +1,217 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5Kc29uQXJyYXkKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5Kc29uRWxlbWVudAppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25OdWxsCmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvbk9iamVjdAppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25QcmltaXRpdmUKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5TdHJpY3RuZXNzCmltcG9ydCBjb20uZ29vZ2xlLmdzb24uc3RyZWFtLkpzb25SZWFkZXIKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5zdHJlYW0uSnNvblRva2VuCmltcG9ydCBqYXZhLmlvLlN0cmluZ1JlYWRlcgppbXBvcnQgamF2YS5tYXRoLkJpZ0RlY2ltYWwKaW1wb3J0IGphdmEubmV0LlVSSQppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKLyoqCiAqIFZhbGlkYXRlcyB0aGUgdGVtcGxhdGUgcmVuZGVyZXIncyBkYXRhLW9ubHkgYnJpZGdlIG1lc3NhZ2VzLgogKiBUaGUgQW5kcm9pZCBicmlkZ2UgYXV0aGVudGljYXRlcyBpdHMgY2hhbm5lbCBiZWZvcmUgY2FsbGluZyB0aGlzIHBvbGljeTsgc291cmNlCiAqIGltYWdlIElEcyBzdGlsbCByZXF1aXJlIHRoZSBleGlzdGluZyBjdXJyZW50LXNlc3Npb24vaW1hZ2UtYWN0aW9uIGdhdGUgYWZ0ZXJ3YXJkLgogKi8Kb2JqZWN0IEVwdWJUZW1wbGF0ZUJyaWRnZVBvbGljeSB7CiAgICBjb25zdCB2YWwgTUFYX1JBV19DSEFSUyA9IDYgKiAxMjggKiAxMDI0ICsgNjQgKiAxMDI0CiAgICBjb25zdCB2YWwgTUFYX1NFTEVDVElPTl9DSEFSUyA9IDEyOCAqIDEwMjQKICAgIGNvbnN0IHZhbCBNQVhfU0VMRUNUSU9OX1JFQ1RTID0gNTEyCiAgICBjb25zdCB2YWwgTUFYX1NBRkVfSU5URUdFUiA9IDlfMDA3XzE5OV8yNTRfNzQwXzk5MUwKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfVVJMX0NIQVJTID0gODE5MgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0VSUk9SX0NIQVJTID0gMjAwMAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0pTT05fREVQVEggPSA0CiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfSlNPTl9WQUxVRVMgPSA0MDk2CiAgICBwcml2YXRlIHZhbCBiYXNlRmllbGRzID0gc2V0T2YoInR5cGUiLCAidG9rZW4iKQogICAgcHJpdmF0ZSB2YWwgZXZlbnRGaWVsZHMgPSBtYXBPZigKICAgICAgICAic3RhYmxlIiB0byBlbXB0eVNldCgpLAogICAgICAgICJlcnJvciIgdG8gc2V0T2YoIm1lc3NhZ2UiKSwKICAgICAgICAibWV0cmljcyIgdG8gc2V0T2YoInBhZ2VDb3VudCIsICJwYWdlSW5kZXgiLCAibGF5b3V0UmV2aXNpb24iKSwKICAgICAgICAicmVuZGVyU3RhdGUiIHRvIHNldE9mKCJ2aXN1YWxSZXZpc2lvbiIsICJsYXlvdXRQZW5kaW5nIiksCiAgICAgICAgImNvbnRlbnRDaGFuZ2VkIiB0byBzZXRPZigicmV2aXNpb24iKSwKICAgICAgICAidGV4dFBvc2l0aW9uIiB0byBzZXRPZigicGFnZSIsICJyZXZpc2lvbiIsICJvZmZzZXQiKSwKICAgICAgICAic2VsZWN0aW9uIiB0byBzZXRPZigidGV4dCIsICJyZWN0cyIsICJ2aWV3cG9ydFdpZHRoIiwgInZpZXdwb3J0SGVpZ2h0IiksCiAgICAgICAgInNvdXJjZUltYWdlIiB0byBzZXRPZigicGFnZSIsICJyZXZpc2lvbiIsICJpbWFnZUlkIiwgInNlcXVlbmNlIiksCiAgICAgICAgImltYWdlIiB0byBzZXRPZigidXJsIiksCiAgICAgICAgImxpbmsiIHRvIHNldE9mKCJ1cmwiKSwKICAgICAgICAiYW5ub3RhdGlvblN0YXRlIiB0byBzZXRPZigidmlzaWJsZSIpLAogICAgICAgICJib3VuZGFyeSIgdG8gc2V0T2YoImRpcmVjdGlvbiIpLAogICAgICAgICJlbWJlZGRlZEludGVyYWN0aW9uIiB0byBzZXRPZigiaW50ZXJhY3Rpb25JZCIsICJhY3RpdmUiKQogICAgKQogICAgcHJpdmF0ZSB2YWwgcmVjdEZpZWxkcyA9IHNldE9mKCJsZWZ0IiwgInRvcCIsICJyaWdodCIsICJib3R0b20iKQogICAgcHJpdmF0ZSB2YWwgaW1hZ2VJZCA9IFJlZ2V4KCJpbWFnZS1bMC05XSsiKQogICAgcHJpdmF0ZSB2YWwgaW1hZ2VNaW1lID0gUmVnZXgoImltYWdlL1thLXowLTldW2EtejAtOS4rLV0qIikKCiAgICAvKiogcGF5bG9hZCBpcyB0aGUgZW50aXJlIHZhbGlkYXRlZCBmbGF0IHdpcmUgb2JqZWN0LCBpbmNsdWRpbmcgdHlwZSBhbmQgdG9rZW4uICovCiAgICBkYXRhIGNsYXNzIE1lc3NhZ2UodmFsIHR5cGU6IFN0cmluZywgdmFsIHRva2VuOiBMb25nLCB2YWwgcGF5bG9hZDogSnNvbk9iamVjdCkKCiAgICBmdW4gcGFyc2UocmF3OiBTdHJpbmcsIGV4cGVjdGVkVG9rZW46IExvbmcpOiBNZXNzYWdlPyB7CiAgICAgICAgaWYgKHJhdy5sZW5ndGggPiBNQVhfUkFXX0NIQVJTIHx8IHJhdy5pc0JsYW5rKCkgfHwKICAgICAgICAgICAgZXhwZWN0ZWRUb2tlbiAhaW4gLU1BWF9TQUZFX0lOVEVHRVIuLk1BWF9TQUZFX0lOVEVHRVIpIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgIHZhbCBlbGVtZW50ID0gSnNvblJlYWRlcihTdHJpbmdSZWFkZXIocmF3KSkudXNlIHsgcmVhZGVyIC0+CiAgICAgICAgICAgICAgICByZWFkZXIuc3RyaWN0bmVzcyA9IFN0cmljdG5lc3MuU1RSSUNUCiAgICAgICAgICAgICAgICB2YWwgdmFsdWUgPSByZWFkVmFsdWUocmVhZGVyLCAwLCBQYXJzZUJ1ZGdldCgpKQogICAgICAgICAgICAgICAgcmVxdWlyZShyZWFkZXIucGVlaygpID09IEpzb25Ub2tlbi5FTkRfRE9DVU1FTlQpCiAgICAgICAgICAgICAgICB2YWx1ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICghZWxlbWVudC5pc0pzb25PYmplY3QpIHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCBwYXlsb2FkID0gZWxlbWVudC5hc0pzb25PYmplY3QKICAgICAgICAgICAgdmFsIHR5cGUgPSBwYXlsb2FkLnN0cmluZygidHlwZSIsIDMyKSA/OiByZXR1cm4gbnVsbAogICAgICAgICAgICB2YWwgZmllbGRzID0gZXZlbnRGaWVsZHNbdHlwZV0gPzogcmV0dXJuIG51bGwKICAgICAgICAgICAgaWYgKCFwYXlsb2FkLmV4YWN0RmllbGRzKGJhc2VGaWVsZHMgKyBmaWVsZHMpKSByZXR1cm4gbnVsbAogICAgICAgICAgICAvLyBGb3JlZ3JvdW5kIGdlbmVyYXRpb25zIGFyZSBwb3NpdGl2ZTsgbmF0aXZlIHdhcm0vcHJlbG9hZCBzdXJmYWNlcwogICAgICAgICAgICAvLyB1c2UgZGVjcmVhc2luZyBuZWdhdGl2ZSB0b2tlbnMgdW50aWwgdGhleSBhcmUgcHJvbW90ZWQuCiAgICAgICAgICAgIHZhbCB0b2tlbiA9IHBheWxvYWQuaW50ZWdlcigidG9rZW4iLCBtaW4gPSAtTUFYX1NBRkVfSU5URUdFUikgPzogcmV0dXJuIG51bGwKICAgICAgICAgICAgaWYgKHRva2VuICE9IGV4cGVjdGVkVG9rZW4pIHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCB2YWxpZCA9IHdoZW4gKHR5cGUpIHsKICAgICAgICAgICAgICAgICJzdGFibGUiIC0+IHRydWUKICAgICAgICAgICAgICAgICJlcnJvciIgLT4gcGF5bG9hZC5zdHJpbmcoIm1lc3NhZ2UiLCBNQVhfRVJST1JfQ0hBUlMpICE9IG51bGwKICAgICAgICAgICAgICAgICJtZXRyaWNzIiAtPiB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGNvdW50ID0gcGF5bG9hZC5pbnRlZ2VyKCJwYWdlQ291bnQiLCBtaW4gPSAxLCBtYXggPSBJbnQuTUFYX1ZBTFVFLnRvTG9uZygpKQogICAgICAgICAgICAgICAgICAgIHZhbCBpbmRleCA9IHBheWxvYWQuaW50ZWdlcigicGFnZUluZGV4IiwgbWF4ID0gSW50Lk1BWF9WQUxVRS50b0xvbmcoKSkKICAgICAgICAgICAgICAgICAgICBjb3VudCAhPSBudWxsICYmIGluZGV4ICE9IG51bGwgJiYgaW5kZXggPCBjb3VudCAmJiBwYXlsb2FkLmludGVnZXIoImxheW91dFJldmlzaW9uIikgIT0gbnVsbAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgInJlbmRlclN0YXRlIiAtPiBwYXlsb2FkLmludGVnZXIoInZpc3VhbFJldmlzaW9uIikgIT0gbnVsbCAmJiBwYXlsb2FkLmJvb2xlYW4oImxheW91dFBlbmRpbmciKSAhPSBudWxsCiAgICAgICAgICAgICAgICAiY29udGVudENoYW5nZWQiIC0+IHBheWxvYWQuaW50ZWdlcigicmV2aXNpb24iKSAhPSBudWxsCiAgICAgICAgICAgICAgICAidGV4dFBvc2l0aW9uIiAtPiBwYXlsb2FkLnBhZ2VBbmRSZXZpc2lvbigpICYmIHBheWxvYWQuaW50ZWdlcigib2Zmc2V0IiwgbWF4ID0gSW50Lk1BWF9WQUxVRS50b0xvbmcoKSkgIT0gbnVsbAogICAgICAgICAgICAgICAgInNlbGVjdGlvbiIgLT4gdmFsaWRTZWxlY3Rpb24ocGF5bG9hZCkKICAgICAgICAgICAgICAgICJzb3VyY2VJbWFnZSIgLT4gcGF5bG9hZC5wYWdlQW5kUmV2aXNpb24oKSAmJiBwYXlsb2FkLmludGVnZXIoInNlcXVlbmNlIiwgbWluID0gMSkgIT0gbnVsbCAmJgogICAgICAgICAgICAgICAgICAgIHBheWxvYWQuc3RyaW5nKCJpbWFnZUlkIiwgNjQpPy5tYXRjaGVzKGltYWdlSWQpID09IHRydWUKICAgICAgICAgICAgICAgICJpbWFnZSIsICJsaW5rIiAtPiBwYXlsb2FkLnN0cmluZygidXJsIiwgTUFYX1VSTF9DSEFSUyk/LmxldCB7IHZhbGlkVXJsKGl0LCB0eXBlID09ICJpbWFnZSIpIH0gPT0gdHJ1ZQogICAgICAgICAgICAgICAgImFubm90YXRpb25TdGF0ZSIgLT4gcGF5bG9hZC5ib29sZWFuKCJ2aXNpYmxlIikgIT0gbnVsbAogICAgICAgICAgICAgICAgImJvdW5kYXJ5IiAtPiB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGRpcmVjdGlvbiA9IHBheWxvYWQuaW50ZWdlcigiZGlyZWN0aW9uIiwgbWluID0gLTEsIG1heCA9IDEpCiAgICAgICAgICAgICAgICAgICAgZGlyZWN0aW9uID09IC0xTCB8fCBkaXJlY3Rpb24gPT0gMUwKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICJlbWJlZGRlZEludGVyYWN0aW9uIiAtPiBwYXlsb2FkLmludGVnZXIoImludGVyYWN0aW9uSWQiKSAhPSBudWxsICYmIHBheWxvYWQuYm9vbGVhbigiYWN0aXZlIikgIT0gbnVsbAogICAgICAgICAgICAgICAgZWxzZSAtPiBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICh2YWxpZCkgTWVzc2FnZSh0eXBlLCB0b2tlbiwgcGF5bG9hZCkgZWxzZSBudWxsCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIC8vIE1hbGZvcm1lZCwgb3ZlcnNpemVkLCBkZWVwbHkgbmVzdGVkIG9yIG51bWVyaWNhbGx5IGludmFsaWQgaW5wdXQgaXMKICAgICAgICAgICAgLy8gYSByZWplY3RlZCBtZXNzYWdlLCBuZXZlciBhIHJlbmRlcmVyL25hdGl2ZSBsaWZlY3ljbGUgZXhjZXB0aW9uLgogICAgICAgICAgICBudWxsCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgY2xhc3MgUGFyc2VCdWRnZXQodmFyIHZhbHVlczogSW50ID0gMCkKCiAgICBwcml2YXRlIGZ1biByZWFkVmFsdWUocmVhZGVyOiBKc29uUmVhZGVyLCBkZXB0aDogSW50LCBidWRnZXQ6IFBhcnNlQnVkZ2V0KTogSnNvbkVsZW1lbnQgewogICAgICAgIHJlcXVpcmUoZGVwdGggPD0gTUFYX0pTT05fREVQVEggJiYgKytidWRnZXQudmFsdWVzIDw9IE1BWF9KU09OX1ZBTFVFUykKICAgICAgICByZXR1cm4gd2hlbiAocmVhZGVyLnBlZWsoKSkgewogICAgICAgICAgICBKc29uVG9rZW4uQkVHSU5fT0JKRUNUIC0+IEpzb25PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgICAgICByZWFkZXIuYmVnaW5PYmplY3QoKQogICAgICAgICAgICAgICAgd2hpbGUgKHJlYWRlci5oYXNOZXh0KCkpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgbmFtZSA9IHJlYWRlci5uZXh0TmFtZSgpCiAgICAgICAgICAgICAgICAgICAgcmVxdWlyZShuYW1lLmxlbmd0aCA8PSA2NCAmJiAhaGFzKG5hbWUpKQogICAgICAgICAgICAgICAgICAgIGFkZChuYW1lLCByZWFkVmFsdWUocmVhZGVyLCBkZXB0aCArIDEsIGJ1ZGdldCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZWFkZXIuZW5kT2JqZWN0KCkKICAgICAgICAgICAgfQogICAgICAgICAgICBKc29uVG9rZW4uQkVHSU5fQVJSQVkgLT4gSnNvbkFycmF5KCkuYXBwbHkgewogICAgICAgICAgICAgICAgcmVhZGVyLmJlZ2luQXJyYXkoKQogICAgICAgICAgICAgICAgd2hpbGUgKHJlYWRlci5oYXNOZXh0KCkpIHsKICAgICAgICAgICAgICAgICAgICByZXF1aXJlKHNpemUoKSA8IE1BWF9TRUxFQ1RJT05fUkVDVFMpCiAgICAgICAgICAgICAgICAgICAgYWRkKHJlYWRWYWx1ZShyZWFkZXIsIGRlcHRoICsgMSwgYnVkZ2V0KSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJlYWRlci5lbmRBcnJheSgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgSnNvblRva2VuLlNUUklORyAtPiB7CiAgICAgICAgICAgICAgICB2YWwgdmFsdWUgPSByZWFkZXIubmV4dFN0cmluZygpCiAgICAgICAgICAgICAgICByZXF1aXJlKHZhbHVlLmxlbmd0aCA8PSBNQVhfU0VMRUNUSU9OX0NIQVJTKQogICAgICAgICAgICAgICAgSnNvblByaW1pdGl2ZSh2YWx1ZSkKICAgICAgICAgICAgfQogICAgICAgICAgICBKc29uVG9rZW4uTlVNQkVSIC0+IHsKICAgICAgICAgICAgICAgIHZhbCB2YWx1ZSA9IHJlYWRlci5uZXh0U3RyaW5nKCkKICAgICAgICAgICAgICAgIHJlcXVpcmUodmFsdWUubGVuZ3RoIDw9IDY0KQogICAgICAgICAgICAgICAgSnNvblByaW1pdGl2ZShCaWdEZWNpbWFsKHZhbHVlKSkKICAgICAgICAgICAgfQogICAgICAgICAgICBKc29uVG9rZW4uQk9PTEVBTiAtPiBKc29uUHJpbWl0aXZlKHJlYWRlci5uZXh0Qm9vbGVhbigpKQogICAgICAgICAgICBKc29uVG9rZW4uTlVMTCAtPiB7IHJlYWRlci5uZXh0TnVsbCgpOyBKc29uTnVsbC5JTlNUQU5DRSB9CiAgICAgICAgICAgIGVsc2UgLT4gdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJJbnZhbGlkIHRlbXBsYXRlIGJyaWRnZSBKU09OIikKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gSnNvbk9iamVjdC5leGFjdEZpZWxkcyhmaWVsZHM6IFNldDxTdHJpbmc+KTogQm9vbGVhbiA9CiAgICAgICAgc2l6ZSgpID09IGZpZWxkcy5zaXplICYmIGZpZWxkcy5hbGwoOjpoYXMpCgogICAgcHJpdmF0ZSBmdW4gSnNvbk9iamVjdC5zdHJpbmcobmFtZTogU3RyaW5nLCBtYXg6IEludCk6IFN0cmluZz8gewogICAgICAgIHZhbCBlbGVtZW50ID0gZ2V0KG5hbWUpID86IHJldHVybiBudWxsCiAgICAgICAgaWYgKCFlbGVtZW50LmlzSnNvblByaW1pdGl2ZSB8fCAhZWxlbWVudC5hc0pzb25QcmltaXRpdmUuaXNTdHJpbmcpIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIGVsZW1lbnQuYXNTdHJpbmcudGFrZUlmIHsgaXQubGVuZ3RoIDw9IG1heCB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gSnNvbk9iamVjdC5ib29sZWFuKG5hbWU6IFN0cmluZyk6IEJvb2xlYW4/IHsKICAgICAgICB2YWwgZWxlbWVudCA9IGdldChuYW1lKSA/OiByZXR1cm4gbnVsbAogICAgICAgIGlmICghZWxlbWVudC5pc0pzb25QcmltaXRpdmUgfHwgIWVsZW1lbnQuYXNKc29uUHJpbWl0aXZlLmlzQm9vbGVhbikgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gZWxlbWVudC5hc0Jvb2xlYW4KICAgIH0KCiAgICBwcml2YXRlIGZ1biBKc29uT2JqZWN0LmludGVnZXIobmFtZTogU3RyaW5nLCBtaW46IExvbmcgPSAwLCBtYXg6IExvbmcgPSBNQVhfU0FGRV9JTlRFR0VSKTogTG9uZz8gewogICAgICAgIHZhbCBlbGVtZW50ID0gZ2V0KG5hbWUpID86IHJldHVybiBudWxsCiAgICAgICAgaWYgKCFlbGVtZW50LmlzSnNvblByaW1pdGl2ZSB8fCAhZWxlbWVudC5hc0pzb25QcmltaXRpdmUuaXNOdW1iZXIpIHJldHVybiBudWxsCiAgICAgICAgdmFsIHZhbHVlID0gZWxlbWVudC5hc0JpZ0RlY2ltYWwKICAgICAgICBpZiAodmFsdWUgPCBCaWdEZWNpbWFsLnZhbHVlT2YobWluKSB8fCB2YWx1ZSA+IEJpZ0RlY2ltYWwudmFsdWVPZihtYXgpIHx8IHZhbHVlLnN0cmlwVHJhaWxpbmdaZXJvcygpLnNjYWxlKCkgPiAwKSByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiB2YWx1ZS5sb25nVmFsdWVFeGFjdCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gSnNvbk9iamVjdC5jb29yZGluYXRlKG5hbWU6IFN0cmluZyk6IERvdWJsZT8gewogICAgICAgIHZhbCBlbGVtZW50ID0gZ2V0KG5hbWUpID86IHJldHVybiBudWxsCiAgICAgICAgaWYgKCFlbGVtZW50LmlzSnNvblByaW1pdGl2ZSB8fCAhZWxlbWVudC5hc0pzb25QcmltaXRpdmUuaXNOdW1iZXIpIHJldHVybiBudWxsCiAgICAgICAgdmFsIHZhbHVlID0gZWxlbWVudC5hc0RvdWJsZQogICAgICAgIHJldHVybiB2YWx1ZS50YWtlSWYgeyBpdC5pc0Zpbml0ZSgpICYmIGl0LnRvRmxvYXQoKS5pc0Zpbml0ZSgpIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBKc29uT2JqZWN0LnBhZ2VBbmRSZXZpc2lvbigpOiBCb29sZWFuID0KICAgICAgICBpbnRlZ2VyKCJwYWdlIiwgbWF4ID0gSW50Lk1BWF9WQUxVRS50b0xvbmcoKSkgIT0gbnVsbCAmJiBpbnRlZ2VyKCJyZXZpc2lvbiIpICE9IG51bGwKCiAgICBwcml2YXRlIGZ1biB2YWxpZFNlbGVjdGlvbihwYXlsb2FkOiBKc29uT2JqZWN0KTogQm9vbGVhbiB7CiAgICAgICAgaWYgKHBheWxvYWQuc3RyaW5nKCJ0ZXh0IiwgTUFYX1NFTEVDVElPTl9DSEFSUykgPT0gbnVsbCkgcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIHdpZHRoID0gcGF5bG9hZC5jb29yZGluYXRlKCJ2aWV3cG9ydFdpZHRoIikgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIGhlaWdodCA9IHBheWxvYWQuY29vcmRpbmF0ZSgidmlld3BvcnRIZWlnaHQiKSA/OiByZXR1cm4gZmFsc2UKICAgICAgICBpZiAod2lkdGggPD0gMCB8fCBoZWlnaHQgPD0gMCB8fCB3aWR0aC50b0Zsb2F0KCkgPD0gMCB8fCBoZWlnaHQudG9GbG9hdCgpIDw9IDApIHJldHVybiBmYWxzZQogICAgICAgIHZhbCByZWN0cyA9IHBheWxvYWQuZ2V0KCJyZWN0cyIpPy50YWtlSWYgeyBpdC5pc0pzb25BcnJheSB9Py5hc0pzb25BcnJheSA/OiByZXR1cm4gZmFsc2UKICAgICAgICBpZiAocmVjdHMuc2l6ZSgpID4gTUFYX1NFTEVDVElPTl9SRUNUUykgcmV0dXJuIGZhbHNlCiAgICAgICAgcmV0dXJuIHJlY3RzLmFsbCB7IGVsZW1lbnQgLT4KICAgICAgICAgICAgaWYgKCFlbGVtZW50LmlzSnNvbk9iamVjdCkgcmV0dXJuQGFsbCBmYWxzZQogICAgICAgICAgICB2YWwgcmVjdCA9IGVsZW1lbnQuYXNKc29uT2JqZWN0CiAgICAgICAgICAgIGlmICghcmVjdC5leGFjdEZpZWxkcyhyZWN0RmllbGRzKSkgcmV0dXJuQGFsbCBmYWxzZQogICAgICAgICAgICB2YWwgbGVmdCA9IHJlY3QuY29vcmRpbmF0ZSgibGVmdCIpID86IHJldHVybkBhbGwgZmFsc2UKICAgICAgICAgICAgdmFsIHRvcCA9IHJlY3QuY29vcmRpbmF0ZSgidG9wIikgPzogcmV0dXJuQGFsbCBmYWxzZQogICAgICAgICAgICB2YWwgcmlnaHQgPSByZWN0LmNvb3JkaW5hdGUoInJpZ2h0IikgPzogcmV0dXJuQGFsbCBmYWxzZQogICAgICAgICAgICB2YWwgYm90dG9tID0gcmVjdC5jb29yZGluYXRlKCJib3R0b20iKSA/OiByZXR1cm5AYWxsIGZhbHNlCiAgICAgICAgICAgIHJpZ2h0ID49IGxlZnQgJiYgYm90dG9tID49IHRvcCAmJiAocmlnaHQgLSBsZWZ0KS50b0Zsb2F0KCkuaXNGaW5pdGUoKSAmJiAoYm90dG9tIC0gdG9wKS50b0Zsb2F0KCkuaXNGaW5pdGUoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB2YWxpZFVybCh2YWx1ZTogU3RyaW5nLCBpbWFnZTogQm9vbGVhbik6IEJvb2xlYW4gewogICAgICAgIGlmICh2YWx1ZS5pc0VtcHR5KCkgfHwgdmFsdWUuYW55IHsgaXQgPD0gJyAnIHx8IGl0LmlzSVNPQ29udHJvbCgpIHx8IGl0ID09ICdcdTIwMjgnIHx8IGl0ID09ICdcdTIwMjknIH0pIHJldHVybiBmYWxzZQogICAgICAgIGlmICghaW1hZ2UgJiYgdmFsdWUuc3RhcnRzV2l0aCgnIycpKSByZXR1cm4gdHJ1ZQogICAgICAgIGlmIChpc0h0dHBVcmwodmFsdWUpKSByZXR1cm4gdHJ1ZQogICAgICAgIGlmICghaW1hZ2UpIHJldHVybiBmYWxzZQogICAgICAgIGlmICh2YWx1ZS5zdGFydHNXaXRoKCJkYXRhOiIsIGlnbm9yZUNhc2UgPSB0cnVlKSkgewogICAgICAgICAgICB2YWwgY29tbWEgPSB2YWx1ZS5pbmRleE9mKCcsJykKICAgICAgICAgICAgaWYgKGNvbW1hIDwgMCB8fCBjb21tYSA9PSB2YWx1ZS5sYXN0SW5kZXgpIHJldHVybiBmYWxzZQogICAgICAgICAgICB2YWwgbWltZSA9IHZhbHVlLnN1YnN0cmluZyg1LCBjb21tYSkuc3Vic3RyaW5nQmVmb3JlKCc7JykubG93ZXJjYXNlKExvY2FsZS5ST09UKQogICAgICAgICAgICByZXR1cm4gaW1hZ2VNaW1lLm1hdGNoZXMobWltZSkKICAgICAgICB9CiAgICAgICAgaWYgKHZhbHVlLnN0YXJ0c1dpdGgoImJsb2I6IiwgaWdub3JlQ2FzZSA9IHRydWUpKSB7CiAgICAgICAgICAgIHZhbCBzb3VyY2UgPSB2YWx1ZS5zdWJzdHJpbmcoNSkKICAgICAgICAgICAgcmV0dXJuIGlmIChzb3VyY2Uuc3RhcnRzV2l0aCgibnVsbC8iKSkgc291cmNlLmxlbmd0aCA+IDUgJiYgVVJJKHZhbHVlKS5pc0Fic29sdXRlIGVsc2UgaXNIdHRwVXJsKHNvdXJjZSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNIdHRwVXJsKHZhbHVlOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgdXJpID0gVVJJKHZhbHVlKQogICAgICAgIHJldHVybiB1cmkuc2NoZW1lPy5sb3dlcmNhc2UoTG9jYWxlLlJPT1QpIGluIHNldE9mKCJodHRwIiwgImh0dHBzIikgJiYgIXVyaS5ob3N0LmlzTnVsbE9yQmxhbmsoKSAmJgogICAgICAgICAgICB1cmkucG9ydCBpbiAtMS4uNjU1MzUKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.template
+
+import com.google.gson.JsonArray
+import com.google.gson.JsonElement
+import com.google.gson.JsonNull
+import com.google.gson.JsonObject
+import com.google.gson.JsonPrimitive
+import com.google.gson.Strictness
+import com.google.gson.stream.JsonReader
+import com.google.gson.stream.JsonToken
+import java.io.StringReader
+import java.math.BigDecimal
+import java.net.URI
+import java.util.Locale
+
+/**
+ * Validates the template renderer's data-only bridge messages.
+ * The Android bridge authenticates its channel before calling this policy; source
+ * image IDs still require the existing current-session/image-action gate afterward.
+ */
+object EpubTemplateBridgePolicy {
+    const val MAX_RAW_CHARS = 6 * 128 * 1024 + 64 * 1024
+    const val MAX_SELECTION_CHARS = 128 * 1024
+    const val MAX_SELECTION_RECTS = 512
+    const val MAX_SAFE_INTEGER = 9_007_199_254_740_991L
+
+    private const val MAX_URL_CHARS = 8192
+    private const val MAX_ERROR_CHARS = 2000
+    private const val MAX_JSON_DEPTH = 4
+    private const val MAX_JSON_VALUES = 4096
+    private val baseFields = setOf("type", "token")
+    private val eventFields = mapOf(
+        "stable" to emptySet(),
+        "error" to setOf("message"),
+        "metrics" to setOf("pageCount", "pageIndex", "layoutRevision"),
+        "renderState" to setOf("visualRevision", "layoutPending"),
+        "contentChanged" to setOf("revision"),
+        "textPosition" to setOf("page", "revision", "offset"),
+        "selection" to setOf("text", "rects", "viewportWidth", "viewportHeight"),
+        "sourceImage" to setOf("page", "revision", "imageId", "sequence"),
+        "image" to setOf("url"),
+        "link" to setOf("url"),
+        "annotationState" to setOf("visible"),
+        "boundary" to setOf("direction"),
+        "embeddedInteraction" to setOf("interactionId", "active")
+    )
+    private val rectFields = setOf("left", "top", "right", "bottom")
+    private val imageId = Regex("image-[0-9]+")
+    private val imageMime = Regex("image/[a-z0-9][a-z0-9.+-]*")
+
+    /** payload is the entire validated flat wire object, including type and token. */
+    data class Message(val type: String, val token: Long, val payload: JsonObject)
+
+    fun parse(raw: String, expectedToken: Long): Message? {
+        if (raw.length > MAX_RAW_CHARS || raw.isBlank() ||
+            expectedToken !in -MAX_SAFE_INTEGER..MAX_SAFE_INTEGER) return null
+        return try {
+            val element = JsonReader(StringReader(raw)).use { reader ->
+                reader.strictness = Strictness.STRICT
+                val value = readValue(reader, 0, ParseBudget())
+                require(reader.peek() == JsonToken.END_DOCUMENT)
+                value
+            }
+            if (!element.isJsonObject) return null
+            val payload = element.asJsonObject
+            val type = payload.string("type", 32) ?: return null
+            val fields = eventFields[type] ?: return null
+            if (!payload.exactFields(baseFields + fields)) return null
+            // Foreground generations are positive; native warm/preload surfaces
+            // use decreasing negative tokens until they are promoted.
+            val token = payload.integer("token", min = -MAX_SAFE_INTEGER) ?: return null
+            if (token != expectedToken) return null
+            val valid = when (type) {
+                "stable" -> true
+                "error" -> payload.string("message", MAX_ERROR_CHARS) != null
+                "metrics" -> {
+                    val count = payload.integer("pageCount", min = 1, max = Int.MAX_VALUE.toLong())
+                    val index = payload.integer("pageIndex", max = Int.MAX_VALUE.toLong())
+                    count != null && index != null && index < count && payload.integer("layoutRevision") != null
+                }
+                "renderState" -> payload.integer("visualRevision") != null && payload.boolean("layoutPending") != null
+                "contentChanged" -> payload.integer("revision") != null
+                "textPosition" -> payload.pageAndRevision() && payload.integer("offset", max = Int.MAX_VALUE.toLong()) != null
+                "selection" -> validSelection(payload)
+                "sourceImage" -> payload.pageAndRevision() && payload.integer("sequence", min = 1) != null &&
+                    payload.string("imageId", 64)?.matches(imageId) == true
+                "image", "link" -> payload.string("url", MAX_URL_CHARS)?.let { validUrl(it, type == "image") } == true
+                "annotationState" -> payload.boolean("visible") != null
+                "boundary" -> {
+                    val direction = payload.integer("direction", min = -1, max = 1)
+                    direction == -1L || direction == 1L
+                }
+                "embeddedInteraction" -> payload.integer("interactionId") != null && payload.boolean("active") != null
+                else -> false
+            }
+            if (valid) Message(type, token, payload) else null
+        } catch (_: Exception) {
+            // Malformed, oversized, deeply nested or numerically invalid input is
+            // a rejected message, never a renderer/native lifecycle exception.
+            null
+        }
+    }
+
+    private class ParseBudget(var values: Int = 0)
+
+    private fun readValue(reader: JsonReader, depth: Int, budget: ParseBudget): JsonElement {
+        require(depth <= MAX_JSON_DEPTH && ++budget.values <= MAX_JSON_VALUES)
+        return when (reader.peek()) {
+            JsonToken.BEGIN_OBJECT -> JsonObject().apply {
+                reader.beginObject()
+                while (reader.hasNext()) {
+                    val name = reader.nextName()
+                    require(name.length <= 64 && !has(name))
+                    add(name, readValue(reader, depth + 1, budget))
+                }
+                reader.endObject()
+            }
+            JsonToken.BEGIN_ARRAY -> JsonArray().apply {
+                reader.beginArray()
+                while (reader.hasNext()) {
+                    require(size() < MAX_SELECTION_RECTS)
+                    add(readValue(reader, depth + 1, budget))
+                }
+                reader.endArray()
+            }
+            JsonToken.STRING -> {
+                val value = reader.nextString()
+                require(value.length <= MAX_SELECTION_CHARS)
+                JsonPrimitive(value)
+            }
+            JsonToken.NUMBER -> {
+                val value = reader.nextString()
+                require(value.length <= 64)
+                JsonPrimitive(BigDecimal(value))
+            }
+            JsonToken.BOOLEAN -> JsonPrimitive(reader.nextBoolean())
+            JsonToken.NULL -> { reader.nextNull(); JsonNull.INSTANCE }
+            else -> throw IllegalArgumentException("Invalid template bridge JSON")
+        }
+    }
+
+    private fun JsonObject.exactFields(fields: Set<String>): Boolean =
+        size() == fields.size && fields.all(::has)
+
+    private fun JsonObject.string(name: String, max: Int): String? {
+        val element = get(name) ?: return null
+        if (!element.isJsonPrimitive || !element.asJsonPrimitive.isString) return null
+        return element.asString.takeIf { it.length <= max }
+    }
+
+    private fun JsonObject.boolean(name: String): Boolean? {
+        val element = get(name) ?: return null
+        if (!element.isJsonPrimitive || !element.asJsonPrimitive.isBoolean) return null
+        return element.asBoolean
+    }
+
+    private fun JsonObject.integer(name: String, min: Long = 0, max: Long = MAX_SAFE_INTEGER): Long? {
+        val element = get(name) ?: return null
+        if (!element.isJsonPrimitive || !element.asJsonPrimitive.isNumber) return null
+        val value = element.asBigDecimal
+        if (value < BigDecimal.valueOf(min) || value > BigDecimal.valueOf(max) || value.stripTrailingZeros().scale() > 0) return null
+        return value.longValueExact()
+    }
+
+    private fun JsonObject.coordinate(name: String): Double? {
+        val element = get(name) ?: return null
+        if (!element.isJsonPrimitive || !element.asJsonPrimitive.isNumber) return null
+        val value = element.asDouble
+        return value.takeIf { it.isFinite() && it.toFloat().isFinite() }
+    }
+
+    private fun JsonObject.pageAndRevision(): Boolean =
+        integer("page", max = Int.MAX_VALUE.toLong()) != null && integer("revision") != null
+
+    private fun validSelection(payload: JsonObject): Boolean {
+        if (payload.string("text", MAX_SELECTION_CHARS) == null) return false
+        val width = payload.coordinate("viewportWidth") ?: return false
+        val height = payload.coordinate("viewportHeight") ?: return false
+        if (width <= 0 || height <= 0 || width.toFloat() <= 0 || height.toFloat() <= 0) return false
+        val rects = payload.get("rects")?.takeIf { it.isJsonArray }?.asJsonArray ?: return false
+        if (rects.size() > MAX_SELECTION_RECTS) return false
+        return rects.all { element ->
+            if (!element.isJsonObject) return@all false
+            val rect = element.asJsonObject
+            if (!rect.exactFields(rectFields)) return@all false
+            val left = rect.coordinate("left") ?: return@all false
+            val top = rect.coordinate("top") ?: return@all false
+            val right = rect.coordinate("right") ?: return@all false
+            val bottom = rect.coordinate("bottom") ?: return@all false
+            right >= left && bottom >= top && (right - left).toFloat().isFinite() && (bottom - top).toFloat().isFinite()
+        }
+    }
+
+    private fun validUrl(value: String, image: Boolean): Boolean {
+        if (value.isEmpty() || value.any { it <= ' ' || it.isISOControl() || it == '\u2028' || it == '\u2029' }) return false
+        if (!image && value.startsWith('#')) return true
+        if (isHttpUrl(value)) return true
+        if (!image) return false
+        if (value.startsWith("data:", ignoreCase = true)) {
+            val comma = value.indexOf(',')
+            if (comma < 0 || comma == value.lastIndex) return false
+            val mime = value.substring(5, comma).substringBefore(';').lowercase(Locale.ROOT)
+            return imageMime.matches(mime)
+        }
+        if (value.startsWith("blob:", ignoreCase = true)) {
+            val source = value.substring(5)
+            return if (source.startsWith("null/")) source.length > 5 && URI(value).isAbsolute else isHttpUrl(source)
+        }
+        return false
+    }
+
+    private fun isHttpUrl(value: String): Boolean {
+        val uri = URI(value)
+        return uri.scheme?.lowercase(Locale.ROOT) in setOf("http", "https") && !uri.host.isNullOrBlank() &&
+            uri.port in -1..65535
+    }
+}

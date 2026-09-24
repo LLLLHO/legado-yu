@@ -1,1 +1,164 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMKCmltcG9ydCBva2h0dHAzLkRucwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC4qCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgamF2YS5uZXQuSW5ldEFkZHJlc3MKaW1wb3J0IGphdmEubmV0LlVua25vd25Ib3N0RXhjZXB0aW9uCgpjbGFzcyBOZXR3b3JrRG5zUG9saWN5VGVzdCB7CiAgICBwcml2YXRlIHZhbCBwdWJsaWNJcCA9IHJlcXVpcmVOb3ROdWxsKERuc05hbWVzLmxpdGVyYWwoIjkzLjE4NC4yMTYuMzQiKSkKICAgIHByaXZhdGUgdmFsIGxvY2FsSXAgPSByZXF1aXJlTm90TnVsbChEbnNOYW1lcy5saXRlcmFsKCIxOTIuMTY4LjEuMSIpKQoKICAgIEBUZXN0IGZ1biBkaXNhYmxlZEJ5RGVmYXVsdEFuZE1hc3RlclN3aXRjaFdpbnNPdmVyRG9tYWluUnVsZXMoKSB7CiAgICAgICAgdmFsIGNvbmZpZyA9IE5ldHdvcmtEbnNDb25maWcocnVsZXMgPSBsaXN0T2YoRG5zRG9tYWluUnVsZSgiZXhhbXBsZS5jb20iLCB0cnVlKSkpCiAgICAgICAgRG5zU2NvcGUuZW50cmllcy5mb3JFYWNoIHsgc2NvcGUgLT4KICAgICAgICAgICAgYXNzZXJ0RmFsc2UoY29uZmlnLnVzZXNEb2goc2NvcGUsICJleGFtcGxlLmNvbSIpKQogICAgICAgICAgICBhc3NlcnRGYWxzZShjb25maWcubWF5VXNlRG9oKHNjb3BlKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIG5pbmVGdW5jdGlvblNjb3Blc0FyZUluZGVwZW5kZW50KCkgewogICAgICAgIGFzc2VydEVxdWFscyg5LCBEbnNTY29wZS5lbnRyaWVzLnNpemUpCiAgICAgICAgRG5zU2NvcGUuZW50cmllcy5mb3JFYWNoIHsgc2VsZWN0ZWQgLT4KICAgICAgICAgICAgdmFsIGNvbmZpZyA9IE5ldHdvcmtEbnNDb25maWcoZW5hYmxlZCA9IHRydWUsIHNjb3BlcyA9IHNldE9mKHNlbGVjdGVkKSkKICAgICAgICAgICAgRG5zU2NvcGUuZW50cmllcy5mb3JFYWNoIHsgc2NvcGUgLT4gYXNzZXJ0RXF1YWxzKHNjb3BlID09IHNlbGVjdGVkLCBjb25maWcudXNlc0RvaChzY29wZSwgImV4YW1wbGUuY29tIikpIH0KICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIHByZWNpc2VSdWxlc0FuZExvbmdlc3RTdWZmaXhPdmVycmlkZUZ1bmN0aW9uU3dpdGNoZXMoKSB7CiAgICAgICAgdmFsIGNvbmZpZyA9IE5ldHdvcmtEbnNDb25maWcoZW5hYmxlZCA9IHRydWUsIHNjb3BlcyA9IGVtcHR5U2V0KCksIHJ1bGVzID0gbGlzdE9mKAogICAgICAgICAgICBEbnNEb21haW5SdWxlKCIqLmV4YW1wbGUuY29tIiwgdHJ1ZSksIERuc0RvbWFpblJ1bGUoIioucHJpdmF0ZS5leGFtcGxlLmNvbSIsIGZhbHNlKSwKICAgICAgICAgICAgRG5zRG9tYWluUnVsZSgiYm9vay5wcml2YXRlLmV4YW1wbGUuY29tIiwgdHJ1ZSksIERuc0RvbWFpblJ1bGUoImFkLmV4YW1wbGUuY29tIiwgZmFsc2UpCiAgICAgICAgKSkudmFsaWRhdGVkKCkKICAgICAgICBhc3NlcnRUcnVlKGNvbmZpZy51c2VzRG9oKERuc1Njb3BlLklNQUdFLCAiY292ZXIuZXhhbXBsZS5jb20iKSkKICAgICAgICBhc3NlcnRUcnVlKGNvbmZpZy51c2VzRG9oKERuc1Njb3BlLklNQUdFLCAiQk9PSy5QUklWQVRFLkVYQU1QTEUuQ09NLiIpKQogICAgICAgIGZvciAoaG9zdCBpbiBsaXN0T2YoImFkLmV4YW1wbGUuY29tIiwgIm90aGVyLnByaXZhdGUuZXhhbXBsZS5jb20iLCAiZXhhbXBsZS5jb20iLCAiZXZpbC1leGFtcGxlLmNvbSIsICJleGFtcGxlLmNvbS5ldmlsLm5ldCIpKSB7CiAgICAgICAgICAgIGFzc2VydEZhbHNlKGhvc3QsIGNvbmZpZy51c2VzRG9oKERuc1Njb3BlLklNQUdFLCBob3N0KSkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0VHJ1ZShjb25maWcubWF5VXNlRG9oKERuc1Njb3BlLklNQUdFKSkgLy8gUmVkaXJlY3RzIG11c3QgYWxzbyBob25vciBkb21haW4gZXhjZXB0aW9ucy4KICAgIH0KCiAgICBAVGVzdCBmdW4gbG9jYWxOYW1lc1N0YXlMb2NhbFVubGVzc0V4cGxpY2l0bHlSb3V0ZWQoKSB7CiAgICAgICAgdmFsIGNvbmZpZyA9IE5ldHdvcmtEbnNDb25maWcoZW5hYmxlZCA9IHRydWUpCiAgICAgICAgZm9yIChob3N0IGluIGxpc3RPZigibG9jYWxob3N0IiwgInJlYWRlciIsICJyZWFkZXIubG9jYWwiLCAibmFzLmxhbiIsICJzdmMuaW50ZXJuYWwiLCAici5ob21lLmFycGEiLCAiMTI3LjAuMC4xIiwgIls6OjFdIikpIHsKICAgICAgICAgICAgYXNzZXJ0RmFsc2UoaG9zdCwgY29uZmlnLnVzZXNEb2goRG5zU2NvcGUuU1lOQywgaG9zdCkpCiAgICAgICAgfQogICAgICAgIGFzc2VydFRydWUoY29uZmlnLmNvcHkocnVsZXMgPSBsaXN0T2YoRG5zRG9tYWluUnVsZSgibmFzLmxhbiIsIHRydWUpKSkudXNlc0RvaChEbnNTY29wZS5TWU5DLCAibmFzLmxhbiIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBjb25maWdSb3VuZFRyaXBzV2l0aG91dENoYW5naW5nU2VsZWN0aW9ucygpIHsKICAgICAgICB2YWwgY29uZmlnID0gTmV0d29ya0Ruc0NvbmZpZyhlbmFibGVkID0gdHJ1ZSwgc2NvcGVzID0gc2V0T2YoRG5zU2NvcGUuSU1BR0UsIERuc1Njb3BlLlNZTkMpLAogICAgICAgICAgICBib290c3RyYXAgPSBsaXN0T2YoIjEuMS4xLjEiLCAiMjYwNjo0NzAwOjQ3MDA6OjExMTEiKSwgaW5jbHVkZUlwdjYgPSBmYWxzZSwKICAgICAgICAgICAgZmFsbGJhY2tUb1N5c3RlbSA9IHRydWUsIGxvY2FsTmFtZXNVc2VTeXN0ZW0gPSBmYWxzZSwKICAgICAgICAgICAgcnVsZXMgPSBsaXN0T2YoRG5zRG9tYWluUnVsZSgiKi5FWEFNUExFLkNPTS4iLCBmYWxzZSkpKS52YWxpZGF0ZWQoKQogICAgICAgIGFzc2VydEVxdWFscyhjb25maWcsIE5ldHdvcmtEbnNDb25maWcuZGVjb2RlKGNvbmZpZy5lbmNvZGUoKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKE5ldHdvcmtEbnNDb25maWcoKSwgTmV0d29ya0Ruc0NvbmZpZy5kZWNvZGUobnVsbCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJ4bi0tYmNoZXIta3ZhLmV4YW1wbGUiLCBEbnNOYW1lcy5ob3N0KCJiw7xjaGVyLmV4YW1wbGUiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoImxlZ2FjeV9ob3N0LmV4YW1wbGUiLCBEbnNOYW1lcy5ob3N0KCJMRUdBQ1lfSE9TVC5leGFtcGxlIikpCiAgICB9CgogICAgQFRlc3QgZnVuIGludmFsaWRTZXR0aW5nc0FyZVJlamVjdGVkQmVmb3JlU2F2aW5nKCkgewogICAgICAgIGZvciAoZW5kcG9pbnQgaW4gbGlzdE9mKCJodHRwOi8vZG5zLmV4YW1wbGUvcXVlcnkiLCAiaHR0cHM6Ly91OnBAZG5zLmV4YW1wbGUvcXVlcnkiLCAiaHR0cHM6Ly9kbnMuZXhhbXBsZS8jeCIsICJodHRwczovL2Rucy5leGFtcGxlLz9kbnMiLCAiaHR0cHM6Ly9kbnMuZXhhbXBsZS8/ZG5zPWFiYyIpKSB7CiAgICAgICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgTmV0d29ya0Ruc0NvbmZpZyhlbmRwb2ludCA9IGVuZHBvaW50KS52YWxpZGF0ZWQoKSB9CiAgICAgICAgfQogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgTmV0d29ya0Ruc0NvbmZpZyhib290c3RyYXAgPSBsaXN0T2YoImRucy5leGFtcGxlIikpLnZhbGlkYXRlZCgpIH0KICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7CiAgICAgICAgICAgIE5ldHdvcmtEbnNDb25maWcocnVsZXMgPSBsaXN0T2YoRG5zRG9tYWluUnVsZSgiZXhhbXBsZS5jb20iLCB0cnVlKSwgRG5zRG9tYWluUnVsZSgiRVhBTVBMRS5DT00uIiwgZmFsc2UpKSkudmFsaWRhdGVkKCkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0VGhyb3dzKElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyBOZXR3b3JrRG5zQ29uZmlnLmRlY29kZSgie1widmVyc2lvblwiOjJ9IikgfQogICAgICAgIGZvciAodmFsdWUgaW4gbGlzdE9mKCIqZXhhbXBsZS5jb20iLCAiaHR0cHM6Ly9leGFtcGxlLmNvbSIsICJhLi5leGFtcGxlLmNvbSIsICIxOTIuMC4yLjEiKSkgewogICAgICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IERuc0RvbWFpblJ1bGUodmFsdWUsIHRydWUpLm5vcm1hbGl6ZWQoKSB9CiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBsaXRlcmFsQWRkcmVzc2VzTmV2ZXJVc2VEbnMoKSB7CiAgICAgICAgdmFsIHVuZXhwZWN0ZWQgPSBEbnMgeyBlcnJvcigiTXVzdCBub3QgbG9vayB1cCBhIGxpdGVyYWwgYWRkcmVzcyIpIH0KICAgICAgICB2YWwgcmVzb2x2ZXIgPSBTY29wZWREbnMoTmV0d29ya0Ruc0NvbmZpZyhlbmFibGVkID0gdHJ1ZSksIERuc1Njb3BlLlJFQURJTkcsIERuc0hvc3RzLnBhcnNlKG51bGwpLCB1bmV4cGVjdGVkKSB7IHVuZXhwZWN0ZWQgfQogICAgICAgIGFzc2VydEVxdWFscyhsb2NhbElwLCByZXNvbHZlci5sb29rdXAoIjE5Mi4xNjguMS4xIikuc2luZ2xlKCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShyZXNvbHZlci5sb29rdXAoIjo6MSIpLnNpbmdsZSgpLmlzTG9vcGJhY2tBZGRyZXNzKQogICAgICAgIGFzc2VydE51bGwoRG5zTmFtZXMubGl0ZXJhbCgiOTk5LjEuMi4zIikpCiAgICAgICAgYXNzZXJ0TnVsbChEbnNOYW1lcy5saXRlcmFsKCJkb21haW4uZXhhbXBsZSIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBob3N0c1dpbkFuZEFsaWFzZXNVc2VUaGVTZWxlY3RlZFJlc29sdmVyV2l0aG91dFJlY3Vyc2l2ZUxvb2t1cHMoKSB7CiAgICAgICAgdmFsIGFza2VkID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB2YWwgZG9oID0gRG5zIHsgYXNrZWQuYWRkKGl0KTsgbGlzdE9mKHB1YmxpY0lwKSB9CiAgICAgICAgdmFsIGhvc3RzID0gRG5zSG9zdHMucGFyc2UoIiIieyJmaXhlZC5leGFtcGxlIjpbIjE5Mi4xNjguMS4xIl0sImFsaWFzLmV4YW1wbGUiOiJ0YXJnZXQuZXhhbXBsZSIsInRhcmdldC5leGFtcGxlIjoiYWxpYXMuZXhhbXBsZSJ9IiIiLCBzdHJpY3QgPSB0cnVlKQogICAgICAgIHZhbCByZXNvbHZlciA9IFNjb3BlZERucyhOZXR3b3JrRG5zQ29uZmlnKGVuYWJsZWQgPSB0cnVlKSwgRG5zU2NvcGUuUkVBRElORywgaG9zdHMsIERucyB7IGVycm9yKCJVbmV4cGVjdGVkIHN5c3RlbSBETlMiKSB9KSB7IGRvaCB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKGxvY2FsSXAsIHJlc29sdmVyLmxvb2t1cCgiRklYRUQuRVhBTVBMRS4iKS5zaW5nbGUoKSkKICAgICAgICBhc3NlcnRUcnVlKGFza2VkLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnRFcXVhbHMocHVibGljSXAsIHJlc29sdmVyLmxvb2t1cCgiYWxpYXMuZXhhbXBsZSIpLnNpbmdsZSgpKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoInRhcmdldC5leGFtcGxlIiksIGFza2VkKQogICAgICAgIGFzc2VydFRydWUocmVzb2x2ZXIucmVxdWlyZXNPa0h0dHApCiAgICAgICAgYXNzZXJ0VHJ1ZShTY29wZWREbnMoTmV0d29ya0Ruc0NvbmZpZygpLCBEbnNTY29wZS5SRUFESU5HLCBob3N0cywgZG9oKSB7IGRvaCB9LnJlcXVpcmVzT2tIdHRwKQogICAgfQoKICAgIEBUZXN0IGZ1biBtYWxmb3JtZWRIb3N0c0RvTm90Q3Jhc2hTdGFydHVwQW5kQ2Fubm90QmVTYXZlZCgpIHsKICAgICAgICBmb3IgKHJhdyBpbiBsaXN0T2YoImJyb2tlbiIsICJbXSIsICIiInsiYS5leGFtcGxlIjpbIjEuMi4zLjQiLDQyXX0iIiIsICIiInsiYS5leGFtcGxlIjpbImJhZC9ob3N0Il19IiIiKSkgewogICAgICAgICAgICBEbnNIb3N0cy5wYXJzZShyYXcpCiAgICAgICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgRG5zSG9zdHMucGFyc2UocmF3LCBzdHJpY3QgPSB0cnVlKSB9CiAgICAgICAgfQogICAgICAgIGFzc2VydFRydWUoRG5zSG9zdHMucGFyc2UoImJyb2tlbiIpLmlzRW1wdHkpCiAgICAgICAgYXNzZXJ0VHJ1ZShEbnNIb3N0cy5wYXJzZSgiIiwgc3RyaWN0ID0gdHJ1ZSkuaXNFbXB0eSkKICAgIH0KCiAgICBAVGVzdCBmdW4gZmFpbGVkRG9oRG9lc05vdFNpbGVudGx5VXNlU3lzdGVtRG5zKCkgewogICAgICAgIHZhciBzeXN0ZW1RdWVyaWVzID0gMAogICAgICAgIHZhbCBzeXN0ZW0gPSBEbnMgeyBzeXN0ZW1RdWVyaWVzKys7IGxpc3RPZihwdWJsaWNJcCkgfQogICAgICAgIHZhbCBjb25maWcgPSBOZXR3b3JrRG5zQ29uZmlnKGVuYWJsZWQgPSB0cnVlKQogICAgICAgIHZhbCBmYWlsaW5nID0gRG5zIHsgdGhyb3cgVW5rbm93bkhvc3RFeGNlcHRpb24oInRlc3QgRG9IIGZhaWx1cmUiKSB9CiAgICAgICAgdmFsIHN0cmljdCA9IFNjb3BlZERucyhjb25maWcsIERuc1Njb3BlLlJFQURJTkcsIERuc0hvc3RzLnBhcnNlKG51bGwpLCBzeXN0ZW0pIHsgZmFpbGluZyB9CiAgICAgICAgYXNzZXJ0VGhyb3dzKFVua25vd25Ib3N0RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IHN0cmljdC5sb29rdXAoImV4YW1wbGUuY29tIikgfQogICAgICAgIGFzc2VydEVxdWFscygwLCBzeXN0ZW1RdWVyaWVzKQogICAgICAgIHZhbCBmYWxsYmFjayA9IFNjb3BlZERucyhjb25maWcuY29weShmYWxsYmFja1RvU3lzdGVtID0gdHJ1ZSksIERuc1Njb3BlLlJFQURJTkcsIERuc0hvc3RzLnBhcnNlKG51bGwpLCBzeXN0ZW0pIHsgZmFpbGluZyB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKHB1YmxpY0lwLCBmYWxsYmFjay5sb29rdXAoImV4YW1wbGUuY29tIikuc2luZ2xlKCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHN5c3RlbVF1ZXJpZXMpCiAgICB9CgogICAgQFRlc3QgZnVuIGhvc3RPdmVycmlkZUlzTGltaXRlZFRvT3JpZ2luYWxIb3N0QW5kQ2FwdHVyZXNEZWxlZ2F0ZSgpIHsKICAgICAgICB2YWwgcXVlcmllcyA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIGRlbGVnYXRlID0gRG5zIHsgcXVlcmllcy5hZGQoaXQpOyBsaXN0T2YocHVibGljSXApIH0KICAgICAgICB2YWwgcmVzb2x2ZXIgPSBIb3N0T3ZlcnJpZGVEbnMoImJvb2suZXhhbXBsZSIsIGxpc3RPZigiMTkyLjE2OC4xLjEiKSwgZGVsZWdhdGUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxvY2FsSXAsIHJlc29sdmVyLmxvb2t1cCgiQk9PSy5FWEFNUExFLiIpLnNpbmdsZSgpKQogICAgICAgIGFzc2VydEVxdWFscyhwdWJsaWNJcCwgcmVzb2x2ZXIubG9va3VwKCJyZWRpcmVjdC5leGFtcGxlIikuc2luZ2xlKCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHB1YmxpY0lwLCByZXNvbHZlci5sb29rdXAoInByb3h5LmV4YW1wbGUiKS5zaW5nbGUoKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJyZWRpcmVjdC5leGFtcGxlIiwgInByb3h5LmV4YW1wbGUiKSwgcXVlcmllcykKICAgIH0KCiAgICBAVGVzdCBmdW4gZG9oQm9vdHN0cmFwRG9lc05vdEJyZWFrUHJveHlIb3N0UmVzb2x1dGlvbigpIHsKICAgICAgICB2YWwgcXVlcmllcyA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIHJlc29sdmVyID0gRW5kcG9pbnRCb290c3RyYXBEbnMoImRvaC5leGFtcGxlIiwgbGlzdE9mKCIxOTIuMTY4LjEuMSIpLCBEbnMgeyBxdWVyaWVzLmFkZChpdCk7IGxpc3RPZihwdWJsaWNJcCkgfSkKICAgICAgICBhc3NlcnRFcXVhbHMobG9jYWxJcCwgcmVzb2x2ZXIubG9va3VwKCJkb2guZXhhbXBsZSIpLnNpbmdsZSgpKQogICAgICAgIGFzc2VydEVxdWFscyhwdWJsaWNJcCwgcmVzb2x2ZXIubG9va3VwKCJwcm94eS5leGFtcGxlIikuc2luZ2xlKCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigicHJveHkuZXhhbXBsZSIpLCBxdWVyaWVzKQogICAgfQoKICAgIEBUZXN0IGZ1biBibG9ja2luZ1NjcmlwdFNjb3BlSXNOZXN0ZWRBbmRSZXN0b3JlZEFmdGVyRmFpbHVyZSgpIHsKICAgICAgICBhc3NlcnROdWxsKERuc1JlcXVlc3RDb250ZXh0LnNjb3BlKQogICAgICAgIERuc1JlcXVlc3RDb250ZXh0LndpdGhTY29wZShEbnNTY29wZS5NRURJQSkgewogICAgICAgICAgICBhc3NlcnRFcXVhbHMoRG5zU2NvcGUuTUVESUEsIERuc1JlcXVlc3RDb250ZXh0LnNjb3BlKQogICAgICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbFN0YXRlRXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7CiAgICAgICAgICAgICAgICBEbnNSZXF1ZXN0Q29udGV4dC53aXRoU2NvcGUoRG5zU2NvcGUuSU1BR0UpIHsKICAgICAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoRG5zU2NvcGUuSU1BR0UsIERuc1JlcXVlc3RDb250ZXh0LnNjb3BlKQogICAgICAgICAgICAgICAgICAgIGVycm9yKCJmYWlsZWQgc2NyaXB0IikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoRG5zU2NvcGUuTUVESUEsIERuc1JlcXVlc3RDb250ZXh0LnNjb3BlKQogICAgICAgICAgICB2YWwgb3RoZXJUaHJlYWQgPSBqYXZhLnV0aWwuY29uY3VycmVudC5FeGVjdXRvcnMubmV3U2luZ2xlVGhyZWFkRXhlY3V0b3IoKQogICAgICAgICAgICB0cnkgeyBhc3NlcnROdWxsKG90aGVyVGhyZWFkLnN1Ym1pdDxEbnNTY29wZT8+IHsgRG5zUmVxdWVzdENvbnRleHQuc2NvcGUgfS5nZXQoKSkgfQogICAgICAgICAgICBmaW5hbGx5IHsgb3RoZXJUaHJlYWQuc2h1dGRvd25Ob3coKSB9CiAgICAgICAgfQogICAgICAgIGFzc2VydE51bGwoRG5zUmVxdWVzdENvbnRleHQuc2NvcGUpCiAgICB9CgogICAgQFRlc3QgZnVuIGJlbmNobWFya0luY2x1ZGVzQ3VzdG9taXplZEJvb3RzdHJhcEZvclByZXNldFVybCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoNSwgRG5zQmVuY2htYXJrLnByb3ZpZGVycyhOZXR3b3JrRG5zQ29uZmlnKCkpLnNpemUpCiAgICAgICAgdmFsIGNvbmZpZyA9IE5ldHdvcmtEbnNDb25maWcoYm9vdHN0cmFwID0gbGlzdE9mKCIxOTIuMC4yLjUzIikpCiAgICAgICAgdmFsIHByb3ZpZGVycyA9IERuc0JlbmNobWFyay5wcm92aWRlcnMoY29uZmlnKQogICAgICAgIGFzc2VydEVxdWFscyg2LCBwcm92aWRlcnMuc2l6ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoY29uZmlnLmVuZHBvaW50LCBwcm92aWRlcnMubGFzdCgpPy51cmwpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGNvbmZpZy5ib290c3RyYXAsIHByb3ZpZGVycy5sYXN0KCk/LmJvb3RzdHJhcCkKICAgICAgICBhc3NlcnRFcXVhbHMoImN1c3RvbSIsIHByb3ZpZGVycy5sYXN0KCk/LmlkKQogICAgfQp9Cg==
+package io.legado.app.help.http.dns
+
+import okhttp3.Dns
+import org.junit.Assert.*
+import org.junit.Test
+import java.net.InetAddress
+import java.net.UnknownHostException
+
+class NetworkDnsPolicyTest {
+    private val publicIp = requireNotNull(DnsNames.literal("93.184.216.34"))
+    private val localIp = requireNotNull(DnsNames.literal("192.168.1.1"))
+
+    @Test fun disabledByDefaultAndMasterSwitchWinsOverDomainRules() {
+        val config = NetworkDnsConfig(rules = listOf(DnsDomainRule("example.com", true)))
+        DnsScope.entries.forEach { scope ->
+            assertFalse(config.usesDoh(scope, "example.com"))
+            assertFalse(config.mayUseDoh(scope))
+        }
+    }
+
+    @Test fun nineFunctionScopesAreIndependent() {
+        assertEquals(9, DnsScope.entries.size)
+        DnsScope.entries.forEach { selected ->
+            val config = NetworkDnsConfig(enabled = true, scopes = setOf(selected))
+            DnsScope.entries.forEach { scope -> assertEquals(scope == selected, config.usesDoh(scope, "example.com")) }
+        }
+    }
+
+    @Test fun preciseRulesAndLongestSuffixOverrideFunctionSwitches() {
+        val config = NetworkDnsConfig(enabled = true, scopes = emptySet(), rules = listOf(
+            DnsDomainRule("*.example.com", true), DnsDomainRule("*.private.example.com", false),
+            DnsDomainRule("book.private.example.com", true), DnsDomainRule("ad.example.com", false)
+        )).validated()
+        assertTrue(config.usesDoh(DnsScope.IMAGE, "cover.example.com"))
+        assertTrue(config.usesDoh(DnsScope.IMAGE, "BOOK.PRIVATE.EXAMPLE.COM."))
+        for (host in listOf("ad.example.com", "other.private.example.com", "example.com", "evil-example.com", "example.com.evil.net")) {
+            assertFalse(host, config.usesDoh(DnsScope.IMAGE, host))
+        }
+        assertTrue(config.mayUseDoh(DnsScope.IMAGE)) // Redirects must also honor domain exceptions.
+    }
+
+    @Test fun localNamesStayLocalUnlessExplicitlyRouted() {
+        val config = NetworkDnsConfig(enabled = true)
+        for (host in listOf("localhost", "reader", "reader.local", "nas.lan", "svc.internal", "r.home.arpa", "127.0.0.1", "[::1]")) {
+            assertFalse(host, config.usesDoh(DnsScope.SYNC, host))
+        }
+        assertTrue(config.copy(rules = listOf(DnsDomainRule("nas.lan", true))).usesDoh(DnsScope.SYNC, "nas.lan"))
+    }
+
+    @Test fun configRoundTripsWithoutChangingSelections() {
+        val config = NetworkDnsConfig(enabled = true, scopes = setOf(DnsScope.IMAGE, DnsScope.SYNC),
+            bootstrap = listOf("1.1.1.1", "2606:4700:4700::1111"), includeIpv6 = false,
+            fallbackToSystem = true, localNamesUseSystem = false,
+            rules = listOf(DnsDomainRule("*.EXAMPLE.COM.", false))).validated()
+        assertEquals(config, NetworkDnsConfig.decode(config.encode()))
+        assertEquals(NetworkDnsConfig(), NetworkDnsConfig.decode(null))
+        assertEquals("xn--bcher-kva.example", DnsNames.host("bücher.example"))
+        assertEquals("legacy_host.example", DnsNames.host("LEGACY_HOST.example"))
+    }
+
+    @Test fun invalidSettingsAreRejectedBeforeSaving() {
+        for (endpoint in listOf("http://dns.example/query", "https://u:p@dns.example/query", "https://dns.example/#x", "https://dns.example/?dns", "https://dns.example/?dns=abc")) {
+            assertThrows(IllegalArgumentException::class.java) { NetworkDnsConfig(endpoint = endpoint).validated() }
+        }
+        assertThrows(IllegalArgumentException::class.java) { NetworkDnsConfig(bootstrap = listOf("dns.example")).validated() }
+        assertThrows(IllegalArgumentException::class.java) {
+            NetworkDnsConfig(rules = listOf(DnsDomainRule("example.com", true), DnsDomainRule("EXAMPLE.COM.", false))).validated()
+        }
+        assertThrows(IllegalArgumentException::class.java) { NetworkDnsConfig.decode("{\"version\":2}") }
+        for (value in listOf("*example.com", "https://example.com", "a..example.com", "192.0.2.1")) {
+            assertThrows(IllegalArgumentException::class.java) { DnsDomainRule(value, true).normalized() }
+        }
+    }
+
+    @Test fun literalAddressesNeverUseDns() {
+        val unexpected = Dns { error("Must not look up a literal address") }
+        val resolver = ScopedDns(NetworkDnsConfig(enabled = true), DnsScope.READING, DnsHosts.parse(null), unexpected) { unexpected }
+        assertEquals(localIp, resolver.lookup("192.168.1.1").single())
+        assertTrue(resolver.lookup("::1").single().isLoopbackAddress)
+        assertNull(DnsNames.literal("999.1.2.3"))
+        assertNull(DnsNames.literal("domain.example"))
+    }
+
+    @Test fun hostsWinAndAliasesUseTheSelectedResolverWithoutRecursiveLookups() {
+        val asked = mutableListOf<String>()
+        val doh = Dns { asked.add(it); listOf(publicIp) }
+        val hosts = DnsHosts.parse("""{"fixed.example":["192.168.1.1"],"alias.example":"target.example","target.example":"alias.example"}""", strict = true)
+        val resolver = ScopedDns(NetworkDnsConfig(enabled = true), DnsScope.READING, hosts, Dns { error("Unexpected system DNS") }) { doh }
+        assertEquals(localIp, resolver.lookup("FIXED.EXAMPLE.").single())
+        assertTrue(asked.isEmpty())
+        assertEquals(publicIp, resolver.lookup("alias.example").single())
+        assertEquals(listOf("target.example"), asked)
+        assertTrue(resolver.requiresOkHttp)
+        assertTrue(ScopedDns(NetworkDnsConfig(), DnsScope.READING, hosts, doh) { doh }.requiresOkHttp)
+    }
+
+    @Test fun malformedHostsDoNotCrashStartupAndCannotBeSaved() {
+        for (raw in listOf("broken", "[]", """{"a.example":["1.2.3.4",42]}""", """{"a.example":["bad/host"]}""")) {
+            DnsHosts.parse(raw)
+            assertThrows(IllegalArgumentException::class.java) { DnsHosts.parse(raw, strict = true) }
+        }
+        assertTrue(DnsHosts.parse("broken").isEmpty)
+        assertTrue(DnsHosts.parse("", strict = true).isEmpty)
+    }
+
+    @Test fun failedDohDoesNotSilentlyUseSystemDns() {
+        var systemQueries = 0
+        val system = Dns { systemQueries++; listOf(publicIp) }
+        val config = NetworkDnsConfig(enabled = true)
+        val failing = Dns { throw UnknownHostException("test DoH failure") }
+        val strict = ScopedDns(config, DnsScope.READING, DnsHosts.parse(null), system) { failing }
+        assertThrows(UnknownHostException::class.java) { strict.lookup("example.com") }
+        assertEquals(0, systemQueries)
+        val fallback = ScopedDns(config.copy(fallbackToSystem = true), DnsScope.READING, DnsHosts.parse(null), system) { failing }
+        assertEquals(publicIp, fallback.lookup("example.com").single())
+        assertEquals(1, systemQueries)
+    }
+
+    @Test fun hostOverrideIsLimitedToOriginalHostAndCapturesDelegate() {
+        val queries = mutableListOf<String>()
+        val delegate = Dns { queries.add(it); listOf(publicIp) }
+        val resolver = HostOverrideDns("book.example", listOf("192.168.1.1"), delegate)
+        assertEquals(localIp, resolver.lookup("BOOK.EXAMPLE.").single())
+        assertEquals(publicIp, resolver.lookup("redirect.example").single())
+        assertEquals(publicIp, resolver.lookup("proxy.example").single())
+        assertEquals(listOf("redirect.example", "proxy.example"), queries)
+    }
+
+    @Test fun dohBootstrapDoesNotBreakProxyHostResolution() {
+        val queries = mutableListOf<String>()
+        val resolver = EndpointBootstrapDns("doh.example", listOf("192.168.1.1"), Dns { queries.add(it); listOf(publicIp) })
+        assertEquals(localIp, resolver.lookup("doh.example").single())
+        assertEquals(publicIp, resolver.lookup("proxy.example").single())
+        assertEquals(listOf("proxy.example"), queries)
+    }
+
+    @Test fun blockingScriptScopeIsNestedAndRestoredAfterFailure() {
+        assertNull(DnsRequestContext.scope)
+        DnsRequestContext.withScope(DnsScope.MEDIA) {
+            assertEquals(DnsScope.MEDIA, DnsRequestContext.scope)
+            assertThrows(IllegalStateException::class.java) {
+                DnsRequestContext.withScope(DnsScope.IMAGE) {
+                    assertEquals(DnsScope.IMAGE, DnsRequestContext.scope)
+                    error("failed script")
+                }
+            }
+            assertEquals(DnsScope.MEDIA, DnsRequestContext.scope)
+            val otherThread = java.util.concurrent.Executors.newSingleThreadExecutor()
+            try { assertNull(otherThread.submit<DnsScope?> { DnsRequestContext.scope }.get()) }
+            finally { otherThread.shutdownNow() }
+        }
+        assertNull(DnsRequestContext.scope)
+    }
+
+    @Test fun benchmarkIncludesCustomizedBootstrapForPresetUrl() {
+        assertEquals(5, DnsBenchmark.providers(NetworkDnsConfig()).size)
+        val config = NetworkDnsConfig(bootstrap = listOf("192.0.2.53"))
+        val providers = DnsBenchmark.providers(config)
+        assertEquals(6, providers.size)
+        assertEquals(config.endpoint, providers.last()?.url)
+        assertEquals(config.bootstrap, providers.last()?.bootstrap)
+        assertEquals("custom", providers.last()?.id)
+    }
+}

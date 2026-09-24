@@ -1,1 +1,14 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5yZWN5Y2xlci5zY3JvbGxlcgoKaW50ZXJmYWNlIEZhc3RTY3JvbGxTdGF0ZUNoYW5nZUxpc3RlbmVyIHsKCiAgICAvKioKICAgICAqIENhbGxlZCB3aGVuIGZhc3Qgc2Nyb2xsaW5nIGJlZ2lucwogICAgICovCiAgICBmdW4gb25GYXN0U2Nyb2xsU3RhcnQoZmFzdFNjcm9sbGVyOiBGYXN0U2Nyb2xsZXIpCgogICAgLyoqCiAgICAgKiBDYWxsZWQgd2hlbiBmYXN0IHNjcm9sbGluZyBlbmRzCiAgICAgKi8KICAgIGZ1biBvbkZhc3RTY3JvbGxTdG9wKGZhc3RTY3JvbGxlcjogRmFzdFNjcm9sbGVyKQp9
+package io.legado.app.ui.widget.recycler.scroller
+
+interface FastScrollStateChangeListener {
+
+    /**
+     * Called when fast scrolling begins
+     */
+    fun onFastScrollStart(fastScroller: FastScroller)
+
+    /**
+     * Called when fast scrolling ends
+     */
+    fun onFastScrollStop(fastScroller: FastScroller)
+}

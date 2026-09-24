@@ -1,1 +1,437 @@
-IyDmupDop4TliJnluK7liqkKCiogW+mYheivuzMuMChMZWdhZG8p6KeE5YiZ6K+05piOXShodHRwczovL21nejAyMjcuZ2l0aHViLmlvL1RoZS10dXRvcmlhbC1vZi1MZWdhZG8vKeOAgAoqIFvkuabmupDluK7liqnmlofmoaNdKGh0dHBzOi8vbWd6MDIyNy5naXRodWIuaW8vVGhlLXR1dG9yaWFsLW9mLUxlZ2Fkby9SdWxlL3NvdXJjZS5odG1sKeOAgAoqIFvorqLpmIXmupDluK7liqnmlofmoaNdKGh0dHBzOi8vbWd6MDIyNy5naXRodWIuaW8vVGhlLXR1dG9yaWFsLW9mLUxlZ2Fkby9SdWxlL3Jzcy5odG1sKeOAgAoqIOi+heWKqemUruebmOKdk+S4reWPr+aPkuWFpVVSTOWPguaVsOaooeadvyzmiZPlvIDluK7liqksanPmlZnnqIss5q2j5YiZ5pWZ56iLLOmAieaLqeaWh+S7tgoqIOinhOWImeagh+W/lywge3suLi4uLi59feWGheS9v+eUqOinhOWImeW/hemhu+acieaYjuaYvueahOinhOWImeagh+W/lyzmsqHmnInop4TliJnmoIflv5flvZPkvZxqc+aJp+ihjApgYGAKQEAg6buY6K6k6KeE5YiZLOebtOaOpeWGmeaXtuWPr+S7peecgeeVpUBACkBYUGF0aDogeHBhdGjop4TliJks55u05o6l5YaZ5pe25LulLy/lvIDlpLTlj6/nnIHnlaVAWFBhdGgKQEpzb246IGpzb27op4TliJks55u05o6l5YaZ5pe25LulJC7lvIDlpLTlj6/nnIHnlaVASnNvbgo6IHJlZ2V46KeE5YiZLOS4jeWPr+ecgeeVpSzlj6rlj6/ku6XnlKjlnKjkuabnsY3liJfooajlkoznm67lvZXliJfooagKYGBgCioganNMaWIKPiDms6jlhaVKYXZhU2NyaXB05YiwUmhpbm9Kc+W8leaTjuS4re+8jOaUr+aMgeS4pOenjeagvOW8j++8jOWPr+WunueOsFvlh73mlbDlhbHnlKhdKGh0dHBzOi8vZ2l0aHViLmNvbS9nZWRvb3IvbGVnYWRvL3dpa2kvSmF2YVNjcmlwdCVFNSU4NyVCRCVFNiU5NSVCMCVFNSU4NSVCMSVFNyU5NCVBOCnjgIAKCj4gYEphdmFTY3JpcHQgQ29kZWAg55u05o6l5aGr5YaZSmF2YVNjcmlwdOeJh+autSAgCj4gYHsiZXhhbXBsZSI6Imh0dHBzOi8vd3d3LmV4YW1wbGUuY29tL2pzL2V4YW1wbGUuanMiLCAuLi59YCDoh6rliqjlpI3nlKjlt7Lnu4/kuIvovb3nmoRqc+aWh+S7tgoKPiDms6jmhI/mraTlpITlrprkuYnnmoTlh73mlbDlj6/og73kvJrooqvlpJrkuKrnur/nqIvlkIzml7bosIPnlKjvvIzlnKjlh73mlbDph4znmoTlhajlsYDlj5jph4/lhoXlrrnlsIbkvJrlhbHkuqvkvb/nlKjvvIzlr7nlhbbov5vooYzkv67mlLnlj6/og73kvJrlh7rnjrDnq57kuonpl67popgKPiDlh73mlbDlhoXlo7DmmI7lhajlsYDlj5jph4/lv4Xpobvkvb/nlKh2YXIKCiog5bm25Y+R546HCj4g5bm25Y+R6ZmQ5Yi277yM5Y2V5L2NbXPvvIzlj6/loavlhpnkuKTnp43moLzlvI8KCj4gYDEwMDBgIOiuv+mXrumXtOmalDFzICAKPiBgMjAvNjAwMDBgIDYwc+WGheiuv+mXruasoeaVsDIwICAKPiBgc291cmNlLnB1dENvbmN1cnJlbnQoc3RyOiBTdHJpbmcpYCDmm7TmlLnlubblj5Hnjoco5Lmm5rqQ55qE5bm25Y+R546H6KeE5YiZ5LiN5Li656m65pe25omN55Sf5pWIKQoKKiDkuabmupDnsbvlnos6IOaWh+S7tgo+IOWvueS6juexu+S8vOefpei9qeiXj+S5puaPkOS+m+aWh+S7tuaVtOWQiOS4i+i9veeahOe9keerme+8jOWPr+S7peWcqOS5pua6kOivpuaDheeahOS4i+i9vVVSTOinhOWImeiOt+WPluaWh+S7tumTvuaOpQoKPiDpgJrov4fmiKrlj5bkuIvovb3pk77mjqXmiJbmlofku7blk43lupTlpLTlpLTojrflj5bmlofku7bkv6Hmga/vvIzojrflj5blpLHotKXkvJroh6rliqjmi7zmjqVg5Lmm5ZCNYCBg5L2c6ICFYOWSjOS4i+i9vemTvuaOpeeahGBVcmxPcHRpb25g55qEYHR5cGVg5a2X5q61Cgo+IOWOi+e8qeaWh+S7tuino+WOi+e8k+WtmOS8muWcqOS4i+asoeWQr+WKqOWQjuiHquWKqOa4heeQhu+8jOS4jeS8muWNoOeUqOmineWkluepuumXtCAgCgoqIOS5pua6kOexu+Weizog6Z+z6aKRCj4g5bCG5q2j5paH6I635b6X55qE5a2X56ym5Liy5L2c5Li66Z+z6aKR6ZO+5o6l77yM6L+U5Zue5bqP5YiX5YyW5ZCO55qE6ZO+5o6l5pWw57uE5Lya5bCG5aSa5Liq6ZO+5o6l5ou85o6l5oiQ5LiA5p2h6Z+z6aKR44CCCgoqIENvb2tpZUphcgo+IOWQr+eUqOWQjuS8muiHquWKqOS/neWtmOavj+asoei/lOWbnuWktOS4reeahFNldC1Db29raWXkuK3nmoTlgLzvvIzpgILnlKjkuo7pqozor4HnoIHlm77niYfkuIDnsbvpnIDopoFzZXNzaW9u55qE572R56uZCgoqIOeZu+W9lVVJCj4g5LiN5L2/55So5YaF572ud2ViVmlld+eZu+W9lee9keerme+8jOmcgOimgeS9v+eUqGDnmbvlvZVVUkxg6KeE5YiZ5a6e546w55m75b2V6YC76L6R77yM5Y+v5L2/55SoYOeZu+W9leajgOafpUpTYOajgOafpeeZu+W9lee7k+aenCAgCj4g54mI5pysMjAyMjExMTPph43opoHmm7TmlLnvvJrmjInpkq7mlK/mjIHosIPnlKhg55m75b2VVVJMYOinhOWImemHjOmdoueahOWHveaVsO+8jOW/hemhu+WunueOsGBsb2dpbmDlh73mlbAgIAo+IOeJiOacrDIwMjYwMTMx77ya5paH5pys6L6T5YWl57G75Z6L5pSv5oyBYGFjdGlvbmDplK7vvIzlnKjnlKjmiLflrozmiJDovpPlhaXlkI7miafooYxqc+WHveaVsO+8jOeUqOadpeWIpOaWreeUqOaIt+i+k+WFpeWGheWuueW5tui/m+ihjOaPkOekuiAgCuaWh+acrOexu+i+k+WFpemcgOeUqOaIt+S4u+WKqOaJk+WLvuS/neWtmO+8jOaIluiwg+eUqGphdmEudXBMb2dpbkRhdGHmm7TmlrAKYGBgCi8v5omA5pyJ5oyJ6ZKu57G75Z6L77yaInRleHQi44CBInBhc3N3b3JkIuOAgSJidXR0b24i44CBInRvZ2dsZSLjgIEic2VsZWN0Igrop4TliJnloavlhpnnpLrojIMKWwogICAgewogICAgICAgICJuYW1lIjogInRlbGVwaG9uZSIsCiAgICAgICAgInR5cGUiOiAidGV4dCIsCiAgICAgICAgImRlZmF1bHQiOiAiMTIzIgogICAgfSwKICAgIHsKICAgICAgICAibmFtZSI6ICJwYXNzd29yZCIsCiAgICAgICAgInR5cGUiOiAicGFzc3dvcmQiLAogICAgICAgICJhY3Rpb24iOiAiY2hlY2tQYXNzd29yZCgpIgogICAgfSwKICAgIHsKICAgICAgICAibmFtZSI6ICLms6jlhowiLAogICAgICAgICJ0eXBlIjogImJ1dHRvbiIsCiAgICAgICAgImFjdGlvbiI6ICJodHRwOi8vd3d3Lnlvb2lrZS5jb20veGlhb3NodW8vIy9yZWdpc3Rlcj90aXRsZT0lRTYlQjMlQTglRTUlODYlOEMiCiAgICB9LAogICAgewogICAgICAgICJuYW1lIjogIuiOt+WPlumqjOivgeeggSIsCiAgICAgICAgInR5cGUiOiAiYnV0dG9uIiwKICAgICAgICAiYWN0aW9uIjogImdldFZlcmlmaWNhdGlvbkNvZGUoKSIsCiAgICAgICAgInN0eWxlIjogewogICAgICAgICAgICAibGF5b3V0X2ZsZXhHcm93IjogMCwKICAgICAgICAgICAgImxheW91dF9mbGV4U2hyaW5rIjogMSwKICAgICAgICAgICAgImxheW91dF9hbGlnblNlbGYiOiAiYXV0byIsCiAgICAgICAgICAgICJsYXlvdXRfZmxleEJhc2lzUGVyY2VudCI6IC0xLAogICAgICAgICAgICAibGF5b3V0X3dyYXBCZWZvcmUiOiBmYWxzZQogICAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICAgIm5hbWUiOiAi6K+E6K665byA5YWzIiwKICAgICAgICAidHlwZSI6ICJ0b2dnbGUiLAogICAgICAgICJjaGFycyI6IFsi4p2OIiwgIuKYke+4jyJdLAogICAgICAgICJkZWZhdWx0IjogIuKYke+4jyIKICAgIH0sCiAgICB7CiAgICAgICAgIm5hbWUiOiAi5pi+56S65Lmm5ZCNIiwKICAgICAgICAidmlld05hbWUiOiAiYm9vaz8ubmFtZXx8J+acquiOt+WPluWIsOS5puWQjSciLAogICAgICAgICJ0eXBlIjogImJ1dHRvbiIKICAgIH0sCiAgICB7CiAgICAgICAgIm5hbWUiOiAi6YCJ5oup5o6S5bqPIiwKICAgICAgICAidmlld05hbWUiOiAiJ+aOkuW6j+aMiemSruWIq+WQjSciLAogICAgICAgICJ0eXBlIjogInNlbGVjdCIsCiAgICAgICAgImNoYXJzIjogWyLmnIjnpagiLCAi5Lq65rCUIl0sCiAgICAgICAgImRlZmF1bHQiOiAi5Lq65rCUIiwKICAgICAgICAic3R5bGUiOiB7CiAgICAgICAgICAgICJsYXlvdXRfZmxleEdyb3ciOiAwLAogICAgICAgICAgICAibGF5b3V0X2ZsZXhCYXNpc1BlcmNlbnQiOiAtMSwKICAgICAgICAgICAgImxheW91dF9qdXN0aWZ5U2VsZiI6ICJmbGV4X2VuZCIKICAgICAgICB9CiAgICB9Cl0KYGBgCiog55m75b2VVVJMCj4g5Y+v5aGr5YaZ55m75b2V6ZO+5o6l5oiW6ICF5a6e546w55m75b2VVUnnmoTnmbvlvZXpgLvovpHnmoRKYXZhU2NyaXB0ICAK5Y+Y6YePYGlzTG9uZ0NsaWNrYOS4unRydWXml7booajnpLrkuLrmjInpkq7plb/mjInngrnlh7sKYGBgCuekuuiMg+Whq+WGmQpmdW5jdGlvbiBsb2dpbigpIHsKICAgIGphdmEubG9nKCLmqKHmi5/nmbvlvZXor7fmsYIiKTsKICAgIGphdmEubG9nKHNvdXJjZS5nZXRMb2dpbkluZm9NYXAoKSk7Cn0KZnVuY3Rpb24gZ2V0VmVyaWZpY2F0aW9uQ29kZSgpIHsKICAgIGphdmEubG9nKCLnmbvlvZVVSeaMiemSru+8muiOt+WPluWIsOaJi+acuuWPt+eggSIrcmVzdWx0LmdldCgidGVsZXBob25lIikpCn0KCueZu+W9leaMiemSruWHveaVsOiOt+WPlueZu+W9leS/oeaBrwpyZXN1bHQuZ2V0KCJ0ZWxlcGhvbmUiKQpsb2dpbuWHveaVsOiOt+WPlueZu+W9leS/oeaBrwpzb3VyY2UuZ2V0TG9naW5JbmZvKCkKc291cmNlLmdldExvZ2luSW5mb01hcCgpLmdldCgidGVsZXBob25lIikKc291cmNl55m75b2V55u45YWz5pa55rOVLOWPr+WcqGpz5YaF6YCa6L+Hc291cmNlLuiwg+eUqCzlj6/ku6Xlj4LogIPpmL/ph4zkupHor63pn7PnmbvlvZUKbG9naW4oKQpnZXRIZWFkZXJNYXAoaGFzTG9naW5IZWFkZXI6IEJvb2xlYW4gPSBmYWxzZSkKZ2V0TG9naW5IZWFkZXIoKTogU3RyaW5nPwpnZXRMb2dpbkhlYWRlck1hcCgpOiBNYXA8U3RyaW5nLCBTdHJpbmc+PwpwdXRMb2dpbkhlYWRlcihoZWFkZXI6IFN0cmluZykKcmVtb3ZlTG9naW5IZWFkZXIoKQpzZXRWYXJpYWJsZSh2YXJpYWJsZTogU3RyaW5nPykKZ2V0VmFyaWFibGUoKTogU3RyaW5nPwpBbmFseXplVXJs55u45YWz5Ye95pWwLGpz5Lit6YCa6L+HamF2YS7osIPnlKgKaW5pdFVybCgpIC8v6YeN5paw6Kej5p6QdXJsLOWPr+S7peeUqOS6jueZu+W9leajgOa1i2pz55m75b2V5ZCO6YeN5paw6Kej5p6QdXJs6YeN5paw6K6/6ZeuCmdldEhlYWRlck1hcCgpLnB1dEFsbChzb3VyY2UuZ2V0SGVhZGVyTWFwKHRydWUpKSAvL+mHjeaWsOiuvue9rueZu+W9leWktApnZXRTdHJSZXNwb25zZSgganNTdHI6IFN0cmluZz8gPSBudWxsLCBzb3VyY2VSZWdleDogU3RyaW5nPyA9IG51bGwpIC8v6L+U5Zue6K6/6Zeu57uT5p6cLOaWh+acrOexu+WeiyzkuabmupDlhoXpg6jph43mlrDnmbvlvZXlkI7lj6/osIPnlKjmraTmlrnms5Xph43mlrDov5Tlm57nu5PmnpwKZ2V0UmVzcG9uc2UoKTogUmVzcG9uc2UgLy/ov5Tlm57orr/pl67nu5Pmnpws572R57uc5pyX6K+75byV5pOO6YeH55So55qE5piv6L+Z5LiqLOiwg+eUqOeZu+W9leWQjuWcqOiwg+eUqOi/meaWueazleWPr+S7pemHjeaWsOiuv+mXrizlj4LogIPpmL/ph4zkupHnmbvlvZXmo4DmtYsKYGBgCgoqIOWPkeeOsHVybOagvOW8jwo+IOWvueavlOeZu+W9lXVp77yMbmFtZeaNouaIkOS6hnRpdGxl77yMdXJs55So5p2l5omT5byA5Y+R546w6aG16Z2i77yM5YW25L2Z55u45ZCMICAKPiDpop3lpJbnmoTlj5jph49baW5mb01hcF0oaHR0cHM6Ly9naXRodWIuY29tL0x1b3lhY2hlbmcvbGVnYWRvL2Jsb2IvbWFpbi9hcHAvc3JjL21haW4vamF2YS9pby9sZWdhZG8vYXBwL3V0aWxzL0luZm9NYXAua3Qp5Y+v6K+75Y+W5oyJ6ZKu55qE5YiH5o2i5YC8CmBgYGpzCi8v6K+75Y+W5YC8CnZhciBpbnB1dCA9IGluZm9NYXBbIuWFs+mUruivjSJdOwovL+S/ruaUueWAvAppbmZvTWFwWyLlhbPplK7or40iXT0i57O757ufIjsKLy/mm7/mjaJpbmZvTWFwCmluZm9NYXAuc2V0KHsi6ZSuIjoi5YC8In0pOwovL+S/neWtmGluZm9NYXAKaW5mb01hcC5zYXZlKCk7CmBgYApgYGAKLy/miYDmnInmjInpkq7nsbvlnovvvJoidXJsIuOAgSJ0ZXh0IuOAgSJidXR0b24i44CBInRvZ2dsZSLjgIEic2VsZWN0Igrop4TliJnloavlhpnnpLrojIMKWwogIHsKICAgICJ0aXRsZSI6ICJ4eHgiLAogICAgInVybCI6ICIiLAogICAgInN0eWxlIjogewogICAgICAibGF5b3V0X2ZsZXhHcm93IjogMCwKICAgICAgImxheW91dF9mbGV4U2hyaW5rIjogMSwKICAgICAgImxheW91dF9hbGlnblNlbGYiOiAiYXV0byIsCiAgICAgICJsYXlvdXRfZmxleEJhc2lzUGVyY2VudCI6IC0xLAogICAgICAibGF5b3V0X3dyYXBCZWZvcmUiOiBmYWxzZQogICAgfQogIH0sCiAgewogICAgInRpdGxlIjogIuWFs+mUruivjSIsCiAgICAidHlwZSI6ICJ0ZXh0IgogIH0KXQpgYGAKCiog6K+35rGC5aS0LOaUr+aMgWh0dHDku6PnkIYsc29ja3M0IHNvY2tzNeS7o+eQhuiuvue9rgo+IOazqOaEj+ivt+axguWktOeahGtleeaYr+WMuuWIhuWkp+Wwj+WGmeeahCAgCj4g5q2j56Gu5qC85byPIFVzZXItQWdlbnQgUmVmZXJlciAgCj4g6ZSZ6K+v5qC85byPIHVzZXItYWdlbnQgcmVmZXJlcgpgYGAKc29ja3M15Luj55CGICAgIOS4jeaUr+aMgemcgOimgemqjOivgeeahHNvY2tzNeS7o+eQhgp7ICJwcm94eSI6InNvY2tzNTovLzEyNy4wLjAuMToxMDgwIiB9Cmh0dHDku6PnkIYKeyAicHJveHkiOiJodHRwOi8vMTI3LjAuMC4xOjEwODAiIH0K5pSv5oyBaHR0cOS7o+eQhuacjeWKoeWZqOmqjOivgQp7ICJwcm94eSI6Imh0dHA6Ly8xMjcuMC4wLjE6MTA4MEDnlKjmiLflkI1A5a+G56CBIiB9CuazqOaEjzrov5nkupvor7fmsYLlpLTmmK/ml6DmhI/kuYnnmoQs5Lya6KKr5b+955Wl5o6JCmBgYAoKKiB1cmzmt7vliqBqc+WPguaVsCzop6PmnpB1cmzml7bmiafooYws5Y+v5Zyo6K6/6ZeudXJs5pe25aSE55CGdXJsLOS+iwpgYGAKaHR0cHM6Ly93d3cuYmFpZHUuY29tLHsianMiOiJqYXZhLmhlYWRlck1hcC5wdXQoJ3h4eCcsICd5eXknKSJ9Cmh0dHBzOi8vd3d3LmJhaWR1LmNvbSx7ImpzIjoiamF2YS51cmw9amF2YS51cmwrJ3l5eXknIn0KYGBgCgoqIHVybOa3u+WKoGJvZHlKc+WPguaVsCzlr7norr/pl67nu5Pmnpzov5vooYzkuozmrKFqc+WkhOeQhizkvosKYGBgCmh0dHBzOi8vd3d3LmJhaWR1LmNvbSx7ImJvZHlKcyI6ImlmKHJlc3VsdCkn6L+Z6YeM55qE5paH5pys5L2c5Li66K6/6Zeu6L+U5Zue55qE5ZON5bqU5L2TYm9keSdlbHNlIHJlc3VsdCJ9CmBgYAoKKiB1cmzmt7vliqBkbnNJcOWPguaVsCzop6PmnpB1cmzml7bmiafooYws5by65Yi25oyH5a6a6ZO+5o6l6K6/6Zeu55qEaXDlnLDlnYAs5L6LCmBgYApodHRwczovL2Rucy5nb29nbGUseyJkbnNJcCI6IjguOC44LjgifQpgYGAKCiog5aKe5YqganPmlrnms5XvvIznlKjkuo7ph43lrprlkJHmi6bmiKoKICAqIGBqYXZhLmdldCh1cmxTdHI6IFN0cmluZywgaGVhZGVyczogTWFwPFN0cmluZywgU3RyaW5nPilgCiAgKiBgamF2YS5wb3N0KHVybFN0cjogU3RyaW5nLCBib2R5OiBTdHJpbmcsIGhlYWRlcnM6IE1hcDxTdHJpbmcsIFN0cmluZz4pYAoqIOWvueS6juaQnOe0oumHjeWumuWQkeeahOa6kO+8jOWPr+S7peS9v+eUqOatpOaWueazleiOt+W+l+mHjeWumuWQkeWQjueahHVybApgYGAKKCgpPT57CiAgaWYocGFnZT09MSl7CiAgICBsZXQgdXJsPSdodHRwczovL3d3dy55b29yZWFkLm5ldC9lL3NlYXJjaC9pbmRleC5waHAsJytKU09OLnN0cmluZ2lmeSh7CiAgICAibWV0aG9kIjoiUE9TVCIsCiAgICAiYm9keSI6InNob3c9dGl0bGUmdGVtcGlkPTEma2V5Ym9hcmQ9IitrZXkKICAgIH0pOwogICAgcmV0dXJuIHNvdXJjZS5wdXQoJ3N1cmwnLFN0cmluZyhqYXZhLmNvbm5lY3QodXJsKS5yYXcoKS5yZXF1ZXN0KCkudXJsKCkpKTsKICB9IGVsc2UgewogICAgcmV0dXJuIHNvdXJjZS5nZXQoJ3N1cmwnKSsnJnBhZ2U9JysocGFnZS0xKQogIH0KfSkoKQrmiJbogIUKKCgpPT57CiAgbGV0IGJhc2U9J2h0dHBzOi8vd3d3Lnlvb3JlYWQubmV0L2Uvc2VhcmNoLyc7CiAgaWYocGFnZT09MSl7CiAgICBsZXQgdXJsPWJhc2UrJ2luZGV4LnBocCc7CiAgICBsZXQgYm9keT0nc2hvdz10aXRsZSZ0ZW1waWQ9MSZrZXlib2FyZD0nK2tleTsKICAgIHJldHVybiBiYXNlK3NvdXJjZS5wdXQoJ3N1cmwnLGphdmEucG9zdCh1cmwsYm9keSx7fSkuaGVhZGVyKCJMb2NhdGlvbiIpKTsKICB9IGVsc2UgewogICAgcmV0dXJuIGJhc2Urc291cmNlLmdldCgnc3VybCcpKycmcGFnZT0nKyhwYWdlLTEpOwogIH0KfSkoKQpgYGAKCiog5Zu+54mH6ZO+5o6l5pSv5oyB5L+u5pS5aGVhZGVycwpgYGAKbGV0IG9wdGlvbnMgPSB7CiJoZWFkZXJzIjogeyJVc2VyLUFnZW50IjogInh4eHgiLCJSZWZlcnJlciI6YmFzZVVybCwiQ29va2llIjoiYWFhPXZiYmI7In0KfTsKJzxpbWcgc3JjPSInK3NyYysiLCIrSlNPTi5zdHJpbmdpZnkob3B0aW9ucykrJyI+JwpgYGAKCiog5a2X5L2T6Kej5p6Q5L2/55SoCj4g5L2/55So5pa55rOVLOWcqOato+aWh+abv+aNouinhOWImeS4reS9v+eUqCzljp/nkIbmoLnmja5mMeWtl+S9k+eahOWtl+W9ouaVsOaNruWIsGYy5Lit5p+l5om+5a2X5b2i5a+55bqU55qE57yW56CBCmBgYAo8anM+CihmdW5jdGlvbigpewogIHZhciBiNjQ9U3RyaW5nKHNyYykubWF0Y2goL3R0ZjtiYXNlNjQsKFteXCldKykvKTsKICBpZihiNjQpewogICAgdmFyIGYxID0gamF2YS5xdWVyeVRURihiNjRbMV0pOwogICAgdmFyIGYyID0gamF2YS5xdWVyeVRURigiaHR0cHM6Ly9hbGFuc2t5Y24uZ2l0ZWUuaW8vdGVhY2htZS9hc3NldHMvZm9udC9Tb3VyY2UgSGFuIFNhbnMgQ04gUmVndWxhci50dGYiKTsKICAgIC8vIHJldHVybiBqYXZhLnJlcGxhY2VGb250KHJlc3VsdCwgZjEsIGYyKTsKICAgIHJldHVybiBqYXZhLnJlcGxhY2VGb250KHJlc3VsdCwgZjEsIGYyLCB0cnVlKTsgLy8g6L+H5ruk5o6JZjHkuK3kuI3lrZjlnKjnmoTlrZflvaIKICB9CiAgcmV0dXJuIHJlc3VsdDsKfSkoKQo8L2pzPgpgYGAKCiog5Ymv5paH6KeE5YiZCj4g5Lmm57GN5Li65paH5pys5pe277yM6I635Y+W55qE5YaF5a655Lya5ou85o6l5Yiw5q2j5paH5ZCO6Z2i44CCICAKPiDkuabnsY3kuLrpn7PpopHml7bvvIzojrflj5bnmoTlhoXlrrnkvZzkuLrmrYzor43mmL7npLrjgIIgIAo+IOS5puexjeS4uuinhumikeaXtu+8jOiOt+WPlueahOWGheWuueS9nOS4uuW8ueW5leaWh+acrOadpeWKoOi9veOAgiAgCgoqIOi0reS5sOaTjeS9nAo+IOWPr+ebtOaOpeWhq+WGmemTvuaOpeaIluiAhUphdmFTY3JpcHTvvIzlpoLmnpzmiafooYznu5PmnpzmmK/nvZHnu5zpk77mjqXlsIbkvJroh6rliqjmiZPlvIDmtY/op4jlmagsanPov5Tlm550cnVl6Ieq5Yqo5Yi35paw55uu5b2V5ZKM5b2T5YmN56ug6IqCCgoqIOWbnuiwg+aTjeS9nAo+IOWFiOWQr+eUqOS6i+S7tuebkeWQrOaMiemSru+8jOeEtuWQjui9r+S7tuinpuWPkeS6i+S7tuaXtuS8muaJp+ihjOWbnuiwg+inhOWImeeahGpz5Luj56CB44CCICAK5Y+v56m65a2X56ym5Liy5Y+Y6YePYHJlc3VsdGDnmoTlgLzkuLrkuovku7blr7nlupTlhoXlrrnjgIIgIArlrZfnrKbkuLLlj5jph49gZXZlbnRg55qE5YC85a+55bqU5LqL5Lu25ZCN56ew77yM55uu5YmN55qE5LqL5Lu25pyJCmBgYGpzCiJjbGlja0Jvb2tOYW1lIiAvL+eCueWHu+ivpuaDhemhteS5puWQjQoibG9uZ0NsaWNrQm9va05hbWUiIC8v6ZW/5oyJ6K+m5oOF6aG15Lmm5ZCNCiJjbGlja0F1dGhvciIgLy/ngrnlh7vor6bmg4XpobXkvZzogIUKImxvbmdDbGlja0F1dGhvciIgLy/plb/mjInor6bmg4XpobXkvZzogIUKImNsaWNrQ3VzdG9tQnV0dG9uIiAvL+eCueWHu+S5pua6kOiHquWumuS5ieaMiemSrgoibG9uZ0NsaWNrQ3VzdG9tQnV0dG9uIiAvL+mVv+aMieS5pua6kOiHquWumuS5ieaMiemSru+8iOWPquWtmOWcqOWwj+ivtOeahOato+aWh+eVjOmdou+8iQoiY2xpY2tTaGFyZUJvb2siIC8v54K55Ye76K+m5oOF6aG15YiG5Lqr5oyJ6ZKuCiJjbGlja0NsZWFyQ2FjaGUiIC8v54K55Ye76K+m5oOF6aG15riF55CG57yT5a2Y5oyJ6ZKuCiJjbGlja0NvcHlCb29rVXJsIiAvL+eCueWHu+ivpuaDhemhteaLt+i0neS5puexjVVSbOaMiemSrgoiY2xpY2tDb3B5VG9jVXJsIiAvL+eCueWHu+ivpuaDhemhteaLt+i0neebruW9lVVSbOaMiemSrgoiY2xpY2tDb3B5UGxheVVybCIgLy/pn7PpopHjgIHop4bpopHnlYzpnaLngrnlh7vmi7fotJ3mkq3mlL5VUkzmjInpkq4KImNsaWNrQm9va0xhYmVsIiAvL+eCueWHu+ivpuaDhemhteagh+etvgoibG9uZ0NsaWNrQm9va0xhYmVsIiAvL+mVv+aMieivpuaDhemhteagh+etvgovL+S4iumdoueahOS6i+S7tuWbnuiwg+aJp+ihjOe7k+aenOi/lOWbnnRydWXkvJrmtojotLnkuovku7bvvIzljp/mnKznmoTova/ku7bmk43kvZzkuI3kvJrlho3miafooYwKCi8v5LiL6Z2i55qE5LqL5Lu25peg5rOV6KKr5Zue6LCD57uT5p6c5raI6LS5CiJhZGRCb29rU2hlbGYiIC8v5re75Yqg5Yiw5Lmm5p62CiJkZWxCb29rU2hlbGYiIC8v56e76Zmk5Lmm5p62CiJzYXZlUmVhZCIgLy/kv53lrZjpmIXor7vov5vluqYKInN0YXJ0UmVhZCIgLy/lvIDlp4vpmIXor7sKImVuZFJlYWQiIC8v57uT5p2f6ZiF6K+7CiJzdGFydFNoZWxmUmVmcmVzaCIgLy/lvIDlp4vkuabmnrbliLfmlrAKImVuZFNoZWxmUmVmcmVzaCIgLy/nu5PmnZ/kuabmnrbliLfmlrAKYGBgCgoqIOWbvueJh+ino+Wvhgo+IOmAgueUqOS6juWbvueJh+mcgOimgeS6jOasoeino+WvhueahOaDheWGte+8jOebtOaOpeWhq+WGmUphdmFTY3JpcHTvvIzov5Tlm57op6Plr4blkI7nmoRgQnl0ZUFycmF5YCAgCj4g6YOo5YiG5Y+Y6YeP6K+05piO77yaamF2Ye+8iOS7heaUr+aMgVtqc+aJqeWxleexu10oaHR0cHM6Ly9naXRodWIuY29tL2dlZG9vci9sZWdhZG8vYmxvYi9tYXN0ZXIvYXBwL3NyYy9tYWluL2phdmEvaW8vbGVnYWRvL2FwcC9oZWxwL0pzRXh0ZW5zaW9ucy5rdCnvvInvvIxyZXN1bHTkuLrlvoXop6Plr4blm77niYfnmoRgQnl0ZUFycmF5YO+8jHNyY+S4uuWbvueJh+mTvuaOpQoKYGBganMKamF2YS5jcmVhdGVTeW1tZXRyaWNDcnlwdG8oIkFFUy9DQkMvUEtDUzVQYWRkaW5nIiwga2V5LCBpdikuZGVjcnlwdChyZXN1bHQpCmBgYAoKYGBganMKZnVuY3Rpb24gZGVjb2RlSW1hZ2UoZGF0YSwga2V5KSB7CiAgdmFyIGlucHV0ID0gbmV3IFBhY2thZ2VzLmphdmEuaW8uQnl0ZUFycmF5SW5wdXRTdHJlYW0oZGF0YSkKICB2YXIgb3V0ID0gbmV3IFBhY2thZ2VzLmphdmEuaW8uQnl0ZUFycmF5T3V0cHV0U3RyZWFtKCkKICB2YXIgYnl0ZQogIHdoaWxlICgoYnl0ZSA9IGlucHV0LnJlYWQoKSkgIT0gLTEpIHsKICAgIG91dC53cml0ZShieXRlIF4ga2V5KQogIH0KICByZXR1cm4gb3V0LnRvQnl0ZUFycmF5KCkKfQoKZGVjb2RlSW1hZ2UocmVzdWx0LCBrZXkpCmBgYAoKKiDlsIHpnaLop6Plr4YKPiDlkIzlm77niYfop6Plr4Yg5YW25LitcmVzdWx05Li65b6F6Kej5a+G5bCB6Z2i55qEYGlucHV0U3RyZWFtYAoKYGBganMKamF2YS5jcmVhdGVTeW1tZXRyaWNDcnlwdG8oIkFFUy9DQkMvUEtDUzVQYWRkaW5nIiwga2V5LCBpdikuZGVjcnlwdChyZXN1bHQpCmBgYAoKYGBganMKZnVuY3Rpb24gZGVjb2RlSW1hZ2UoZGF0YSwga2V5KSB7CiAgdmFyIG91dCA9IG5ldyBQYWNrYWdlcy5qYXZhLmlvLkJ5dGVBcnJheU91dHB1dFN0cmVhbSgpCiAgdmFyIGJ5dGUKICB3aGlsZSAoKGJ5dGUgPSBkYXRhLnJlYWQoKSkgIT0gLTEpIHsKICAgIG91dC53cml0ZShieXRlIF4ga2V5KQogIH0KICByZXR1cm4gb3V0LnRvQnl0ZUFycmF5KCkKfQoKZGVjb2RlSW1hZ2UocmVzdWx0LCBrZXkpCmBgYAoKKiDnvZHpobVKUwo+IGB3aW5kb3cuY2xvc2UoKWAg5YWz6Zet5rWP6KeI5Zmo55WM6Z2iICAKPiBgc2NyZWVuLm9yaWVudGF0aW9uLmxvY2soKWAg5YWo5bGP5ZCO5Y+v5o6n5Yi25bGP5bmV5pa55ZCRICAKPiBsb2Nr5Y+C5pWwImxhbmRzY2FwZSItPuaoquWxj+S4lOWPl+mHjeWKm+aOp+WItuato+WPjeOAgSJsYW5kc2NhcGUtcHJpbWFyeSItPuato+WQkeaoquWxj+OAgSJsYW5kc2NhcGUtc2Vjb25kYXJ5Ii0+5Y+N5ZCR5qiq5bGPICAKCj4g5pys5ZywaHRtbOS4reeahOmineWkluaUr+aMgeeahGpz5Ye95pWwICAKCj4g5byC5q2l5omn6KGM6ZiF6K+75Ye95pWw77yM5bm26L+U5Zue5a2X56ym5Liy57uT5p6cCmBgYGpzCndpbmRvdy5ydW4oImphdmEudG9hc3QoJ+aJp+ihjOaIkOWKnycpOyfmiJDlip8nIikKLnRoZW4ocj0+YWxlcnQocikpCi5jYXRjaChlPT5hbGVydCgi5omn6KGM5Ye66ZSZOiIrZSkpOwpgYGAKCiog5Zu+54mH6ZO+5o6l5o6n5Yi25qC35byPCj4g5Zyo5Lmm5rqQ5q2j5paHICAKPiDlm77niYfpk77mjqXlkKvmnIkiY2xpY2si6ZSu5pe277yM5Zu+54mH6KKr54K55Ye75bCx5Lya5omn6KGMICAKPiDngrnlh7vlm77niYfmiafooYxqc+mUruS4uuWFvOWuueaAp+S/neeVmSzpnIDopoHnlKjmiLfkuLvliqjlvIDlkK/lhbzlrrnorr7nva7vvIzmiJbogIXmiYvliqjliLfmlrDlm77niYcgIApgYGBqcwovL+W7uuiuruS9v+eUqAp2YXIgdXJsID0gYGh0dHBzOi8vd3d3LmJhaWR1LmNvbS9pbWcvZmxleGlibGUvbG9nby9wYy9yZXN1bHQucG5nLHsiY2xpY2siOiAiamF2YS50b2FzdCgn6L+Z5pivJytib29rLm5hbWUrJ+ato+aWh+eahOWbvuiiq+eCueWHu+S6hicpOyJ9YDsKcmVzdWx0ID0gYDxpbWcgc3JjID0gIiR7dXJsfSI+YDsKYGBgCmBgYGpzCi8v5LiN5bu66K6u5L2/55SoCnZhciB1cmwgPSBgaHR0cHM6Ly93d3cuYmFpZHUuY29tL2ltZy9mbGV4aWJsZS9sb2dvL3BjL3Jlc3VsdC5wbmcseyJqcyI6ICJpZiAoYm9vaykgamF2YS50b2FzdCgn6L+Z5pivJytib29rLm5hbWUrJ+ato+aWh+eahOWbvuiiq+eCueWHu+S6hicpO3Jlc3VsdCIsICJzdHlsZSI6ICJURVhUIn1gOwpyZXN1bHQgPSBgPGltZyBzcmMgPSAiJHt1cmx9Ij5gOwpgYGAKCj4gIndpZHRoIumUruWAvOaOp+WItuWbvueJh+WuveW6piAgCj4g6ZSu5YC85Li65pWw5a2X5pe25Li65YOP57Sg5a695bqm77yM5bimYCVg5pe25Li65pyA5aSn5a695bqm55m+5YiG5q+UICAKCj4gInN0eWxlIumUruWAvOaOp+WItuWNleS4quWbvueJh+eahOagt+W8jyAgCj4g55uu5YmN5pSv5oyBInRleHQi44CBImZ1bGwi44CBInNpbmdsZSLjgIEibGVmdCLjgIEicmlnaHQiICAKPiDlnKjkuabmupDmraPmlofmoLflvI/kuLrlpKflhpkiVEVYVCLml7bvvIzljaAxLjXkuKrlrZfnrKbkvY0odGV4dOagt+W8j+WuveW6puS4juaxieWtl+S/neaMgeS4gOiHtO+8jOS4jeWPl3dpZHRo5o6n5Yi2KSAgCgpgYGAKPGltZyBzcmMgPSAiaHR0cHM6Ly9kdS5jb20vcmVzdWx0LnBuZyx7J3N0eWxlJzogJ2NlbnRlcicsJ3dpZHRoJzonNTAlJ30iPgo8aW1nIHNyYyA9ICJodHRwczovL2R1LmNvbS9yZXN1bHQucG5nLHsnc3R5bGUnOiAncmlnaHQnLCd3aWR0aCc6JzMwMCd9Ij4KPGltZyBzcmMgPSAiZGF0YTppbWFnZS9zdmcreG1sO2Jhc2U2NCxRUSx7J3N0eWxlJzogJ2xlZnQnLCd3aWR0aCc6JzEwMCUnfSI+CmBgYAoKKiDor6bmg4XpobVodG1sCj4g5Lmm57GN6K+m5oOF6aG15pSv5oyB6L275bqm5pi+56S6aHRtbOWtl+espuS4suagt+W8j++8iOWQjOWtl+WFuOinhOWIme+8iSAgCj4g6I635Y+W5Yiw55qE566A5LuL5a2X56ym5Liy6ZyA6KaB55SoYDx1c2VodG1sPjwvdXNlaHRtbD5g5YyF6KO56LW35p2l5omN6IO96K+G5YirICAKPiDmjInpkq7mlofmnKzpnIDopoHlkKvmnIlAb25jbGljazrmiafooYzlhoXlrrnmiY3og73ooqvor4bliKsgIApgYGB4bWwKPHVzZWh0bWw+CjxwIHN0eWxlPSJ0ZXh0LWFsaWduOmVuZCI+5Y+z5a+56b2Q5paH5pysPC9wPgo8YnV0dG9uPueCueaIkUBvbmNsaWNrOmphdmEudG9hc3QoIkhlbGxvIFdvcmxkIik8L2J1dHRvbj4KPC91c2VodG1sPgpgYGAKPiDkuabmupDmraPmlofkuZ/mlK/mjIHkvb/nlKhgPHVzZWh0bWw+PC91c2VodG1sPmDljIXoo7novbvph49IVE1M5YaF5a6544CC6ZiF6K+75q2j5paH5Lit55qEYHVzZWh0bWxg5LiN5piv5rWP6KeI5Zmo5riy5p+TLCDkvJrlsIZIVE1M6L2s5o2i5Li66ZiF6K+75Zmo5Y+v5aSN5Yi244CB5Y+v6YCJ5oup55qE5q2j5paH6KGM5YiX44CCCj4g5b2T5YmN5q2j5paHYHVzZWh0bWxg5pSv5oyB5bi46KeB5a+M5paH5pys5qCH562+LCDlpoJgcGDjgIFgZGl2YOOAgWBzcGFuYOOAgWBiYOOAgWBzdHJvbmdg44CBYGlg44CBYGVtYOOAgWB1YOOAgWBzYOOAgWBmb250YOOAgWBhYOOAgWBicmDjgIFgaW1nYOOAgWB0YWJsZWDnrYnjgIIKPiDlvZPliY3mraPmlodgdXNlaHRtbGDmlK/mjIHovbvph4/nm5LmqKHlnovmlofmnKzlnZc6IGB3aWR0aGDjgIFgbWluLXdpZHRoYOOAgWBtYXgtd2lkdGhg44CBYG1hcmdpbi1sZWZ0YOOAgWBtYXJnaW4tcmlnaHRg44CBYHBhZGRpbmdg44CBYGJveC1zaXppbmdg44CBYHRleHQtYWxpZ25g44CC5a695bqm5pSv5oyB5pWw5a2X44CBYHB4YOOAgWAlYOOAgWBlbWDjgIFgcmVtYDsg5bem5Y+z5aSW6L656Led5pSv5oyBYGF1dG9g44CCCj4g5paH5pys5Z2X5Y+v5Lul6K6+572u5a655Zmo5qC35byPLCDnlKjkuo7lr7nor53msJTms6HjgIHmj5DnpLrlnZfnrYnmlYjmnpzjgILmlK/mjIFgYmFja2dyb3VuZC1jb2xvcmDjgIFgYmFja2dyb3VuZGDkuK3nmoTpopzoibLjgIFgYm9yZGVyYOOAgWBib3JkZXItY29sb3Jg44CBYGJvcmRlci13aWR0aGDjgIFgYm9yZGVyLXJhZGl1c2DjgILpu5jorqTmjInmoIflh4ZgY29udGVudC1ib3hg6K6h566XLCDlj6/kvb/nlKhgYm94LXNpemluZzpib3JkZXItYm94YOOAggo+IGB0ZXh0LWFsaWduOmNlbnRlcmDkvJrorqnmr4/kuIDooYzlsYXkuK0sIGB0ZXh0LWFsaWduOnJpZ2h0L2VuZGDkvJrorqnmr4/kuIDooYzlj7Plr7npvZDjgILmraPmlofoj5zljZUt6K6+572u5Lit55qEYOaWh+Wtl+S4pOerr+Wvuem9kGDlj6rlvbHlk43pu5jorqTmiJblt6blr7npvZDmraPmlofooYwsIOS4jeS8muW8uuWItuaUueWPmOWxheS4reWSjOWPs+Wvuem9kOihjOOAggo+IOWmguaenOmcgOimgeKAnOaWh+acrOWdl+WxheS4rSwg5L2G5Z2X5YaF5paH5a2X5oyJ5q2j5paH6K6+572u5Lik56uv5a+56b2Q4oCdLCDlj6/ku6Xkvb/nlKhgbWFyZ2luLWxlZnQ6YXV0bzttYXJnaW4tcmlnaHQ6YXV0bzt0ZXh0LWFsaWduOmxlZnRg44CCCmBgYHhtbAo8dXNlaHRtbD4KPHAgc3R5bGU9IndpZHRoOjYwJTt0ZXh0LWFsaWduOmxlZnQ7Ij4K5bem5a+56b2Q5paH5pys5Z2XCjwvcD4KPHAgc3R5bGU9IndpZHRoOjYwJTttYXJnaW4tbGVmdDphdXRvO21hcmdpbi1yaWdodDphdXRvO3RleHQtYWxpZ246Y2VudGVyOyI+CuWxheS4reaWh+acrOWdlwo8L3A+CjxwIHN0eWxlPSJ3aWR0aDo2MCU7bWFyZ2luLWxlZnQ6YXV0bzttYXJnaW4tcmlnaHQ6YXV0bzt0ZXh0LWFsaWduOmxlZnQ7Ij4K5bGF5Lit5paH5pys5Z2XLCDlnZflhoXmloflrZfot5/pmo/mraPmlofkuKTnq6/lr7npvZDorr7nva4KPC9wPgo8cCBzdHlsZT0id2lkdGg6NjAlO21hcmdpbi1sZWZ0OmF1dG87dGV4dC1hbGlnbjpyaWdodDsiPgrlj7Plr7npvZDmlofmnKzlnZcKPC9wPgo8ZGl2IHN0eWxlPSJ3aWR0aDo3MiU7cGFkZGluZzouN2VtIC45ZW07YmFja2dyb3VuZDpyZ2JhKDY4LDE1MCwyMTEsLjE0KTtib3JkZXItcmFkaXVzOjEycHg7dGV4dC1hbGlnbjpsZWZ0OyI+CuW3puS+p+awlOazoeaWh+acrAo8L2Rpdj4KPGRpdiBzdHlsZT0id2lkdGg6NzIlO3BhZGRpbmc6LjFlbSAuMWVtO2JhY2tncm91bmQ6cmdiYSg2OCwxNTAsMjExLC4xNCk7Ym9yZGVyLXJhZGl1czoxMnB4O3RleHQtYWxpZ246bGVmdDsiPgrmnoHlsI/lhoXovrnot53msJTms6HmlofmnKwKPC9kaXY+CjxkaXYgc3R5bGU9IndpZHRoOjcyJTtwYWRkaW5nOi4xZW0gLjFlbTtiYWNrZ3JvdW5kOnJnYmEoNjgsMTUwLDIxMSwuMTQpO2JvcmRlci1yYWRpdXM6MTJweDt0ZXh0LWFsaWduOmxlZnQ7Ij4K5a655Zmo5YaF5q616K+E5paH5pysPGltZyBzcmM9ImRwOjUseyZxdW90O3N0YXR1cyZxdW90OzomcXVvdDtub3JtYWwmcXVvdDssJnF1b3Q7cGNsaWNrJnF1b3Q7OiZxdW90O3J1bGU6eHh4JnF1b3Q7fSI+CjwvZGl2Pgo8ZGl2IHN0eWxlPSJ3aWR0aDo3MiU7bWFyZ2luLWxlZnQ6YXV0bztwYWRkaW5nOi43ZW0gLjllbTtiYWNrZ3JvdW5kOiNlOGYzZmY7Ym9yZGVyOjFweCBzb2xpZCByZ2JhKDY4LDE1MCwyMTEsLjQ1KTtib3JkZXItcmFkaXVzOjEycHg7dGV4dC1hbGlnbjpsZWZ0OyI+CuWPs+S+p+awlOazoeaWh+acrAo8L2Rpdj4KPGRpdiBzdHlsZT0id2lkdGg6ODAlO21hcmdpbi1sZWZ0OmF1dG87bWFyZ2luLXJpZ2h0OmF1dG87cGFkZGluZzouOGVtO2JhY2tncm91bmQ6cmdiYSgwLDAsMCwuMDgpO2JvcmRlci1yYWRpdXM6MTBweDt0ZXh0LWFsaWduOmNlbnRlcjsiPgrlsYXkuK3mj5DnpLrlnZcKPC9kaXY+CjwvdXNlaHRtbD4KYGBgCj4g5Lmf5Y+v5Lul5L2/55So6ZiF6K+75LiT55So5bGe5oCn5piO56Gu5ZCv55So5paH5pys5Z2X5biD5bGA44CCCmBgYHhtbAo8dXNlaHRtbD4KPHAgZGF0YS1sZWdhZG8tbGF5b3V0PSJ0ZXh0LWJveCIgZGF0YS1sZWdhZG8td2lkdGg9IjYwJSIgc3R5bGU9Im1hcmdpbi1sZWZ0OmF1dG87bWFyZ2luLXJpZ2h0OmF1dG87dGV4dC1hbGlnbjpjZW50ZXI7Ij4K5piO56Gu5ZCv55So55qE5bGF5Lit5paH5pys5Z2XCjwvcD4KPC91c2VodG1sPgpgYGAKPiDmraPmlodgdXNlaHRtbGDmlK/mjIHlm77niYfmoIfnrb7jgILlm77niYdgc3JjYOWPr+S7pemZhOWKoGBzdHlsZWDjgIFgd2lkdGhg44CBYGNsaWNrYOetieWPguaVsCwg5YW35L2T5YaZ5rOV5Y+C6ICD5LiK5pa55Zu+54mH6ZO+5o6l5o6n5Yi25qC35byP44CCYGRwOmDmrrXor4Tlm77niYflj6/ku6XmlL7lnKjmlofmnKzlrrnlmajlhoXlubbmjInooYzlhoXlhoXlrrnmuLLmn5M7IOaZrumAmuWkp+WbvuS7jeW7uuiuruaMieWdl+e6p+WbvueJh+WkhOeQhuOAggo+IOato+aWh2B1c2VodG1sYOS4jeaUr+aMgeWujOaVtENTU+ebkuaooeWei+WSjOa1j+iniOWZqOWkjeadguW4g+WxgCwg5LiN5pSv5oyB6IOM5pmv5Zu+44CBYGZsb2F0YOOAgWBmbGV4YOOAgWBncmlkYOOAgWBwb3NpdGlvbjphYnNvbHV0ZWDjgIHohJrmnKzmiafooYzjgIHlhoXltYzop4bpopHmkq3mlL7nrYnjgILlpI3mnYLlm77mlofluIPlsYDlu7rorq7kvb/nlKjpmIXor7vlmajmlK/mjIHnmoTlm77niYfmoLflvI/miJblkI7nu63kuJPnlKjluIPlsYDlsZ7mgKfjgIIKPiDmlK/mjIFNYXJrZG93buivreazle+8jOmcgOimgeeUqGA8bWQ+PC9tZD5g5YyF6KO56LW35p2lICAKPiDmlK/mjIHkvb/nlKjmtY/op4jlmajmuLLmn5PvvIzpnIDopoHnlKhgPHVzZXdlYj48L3VzZXdlYj5g5YyF6KO56LW35p2lICAK
+# 源规则帮助
+
+* [阅读3.0(Legado)规则说明](https://mgz0227.github.io/The-tutorial-of-Legado/)　
+* [书源帮助文档](https://mgz0227.github.io/The-tutorial-of-Legado/Rule/source.html)　
+* [订阅源帮助文档](https://mgz0227.github.io/The-tutorial-of-Legado/Rule/rss.html)　
+* 辅助键盘❓中可插入URL参数模板,打开帮助,js教程,正则教程,选择文件
+* 规则标志, {{......}}内使用规则必须有明显的规则标志,没有规则标志当作js执行
+```
+@@ 默认规则,直接写时可以省略@@
+@XPath: xpath规则,直接写时以//开头可省略@XPath
+@Json: json规则,直接写时以$.开头可省略@Json
+: regex规则,不可省略,只可以用在书籍列表和目录列表
+```
+* jsLib
+> 注入JavaScript到RhinoJs引擎中，支持两种格式，可实现[函数共用](https://github.com/gedoor/legado/wiki/JavaScript%E5%87%BD%E6%95%B0%E5%85%B1%E7%94%A8)　
+
+> `JavaScript Code` 直接填写JavaScript片段  
+> `{"example":"https://www.example.com/js/example.js", ...}` 自动复用已经下载的js文件
+
+> 注意此处定义的函数可能会被多个线程同时调用，在函数里的全局变量内容将会共享使用，对其进行修改可能会出现竞争问题
+> 函数内声明全局变量必须使用var
+
+* 并发率
+> 并发限制，单位ms，可填写两种格式
+
+> `1000` 访问间隔1s  
+> `20/60000` 60s内访问次数20  
+> `source.putConcurrent(str: String)` 更改并发率(书源的并发率规则不为空时才生效)
+
+* 书源类型: 文件
+> 对于类似知轩藏书提供文件整合下载的网站，可以在书源详情的下载URL规则获取文件链接
+
+> 通过截取下载链接或文件响应头头获取文件信息，获取失败会自动拼接`书名` `作者`和下载链接的`UrlOption`的`type`字段
+
+> 压缩文件解压缓存会在下次启动后自动清理，不会占用额外空间  
+
+* 书源类型: 音频
+> 将正文获得的字符串作为音频链接，返回序列化后的链接数组会将多个链接拼接成一条音频。
+
+* CookieJar
+> 启用后会自动保存每次返回头中的Set-Cookie中的值，适用于验证码图片一类需要session的网站
+
+* 登录UI
+> 不使用内置webView登录网站，需要使用`登录URL`规则实现登录逻辑，可使用`登录检查JS`检查登录结果  
+> 版本20221113重要更改：按钮支持调用`登录URL`规则里面的函数，必须实现`login`函数  
+> 版本20260131：文本输入类型支持`action`键，在用户完成输入后执行js函数，用来判断用户输入内容并进行提示  
+文本类输入需用户主动打勾保存，或调用java.upLoginData更新
+```
+//所有按钮类型："text"、"password"、"button"、"toggle"、"select"
+规则填写示范
+[
+    {
+        "name": "telephone",
+        "type": "text",
+        "default": "123"
+    },
+    {
+        "name": "password",
+        "type": "password",
+        "action": "checkPassword()"
+    },
+    {
+        "name": "注册",
+        "type": "button",
+        "action": "http://www.yooike.com/xiaoshuo/#/register?title=%E6%B3%A8%E5%86%8C"
+    },
+    {
+        "name": "获取验证码",
+        "type": "button",
+        "action": "getVerificationCode()",
+        "style": {
+            "layout_flexGrow": 0,
+            "layout_flexShrink": 1,
+            "layout_alignSelf": "auto",
+            "layout_flexBasisPercent": -1,
+            "layout_wrapBefore": false
+        }
+    },
+    {
+        "name": "评论开关",
+        "type": "toggle",
+        "chars": ["❎", "☑️"],
+        "default": "☑️"
+    },
+    {
+        "name": "显示书名",
+        "viewName": "book?.name||'未获取到书名'",
+        "type": "button"
+    },
+    {
+        "name": "选择排序",
+        "viewName": "'排序按钮别名'",
+        "type": "select",
+        "chars": ["月票", "人气"],
+        "default": "人气",
+        "style": {
+            "layout_flexGrow": 0,
+            "layout_flexBasisPercent": -1,
+            "layout_justifySelf": "flex_end"
+        }
+    }
+]
+```
+* 登录URL
+> 可填写登录链接或者实现登录UI的登录逻辑的JavaScript  
+变量`isLongClick`为true时表示为按钮长按点击
+```
+示范填写
+function login() {
+    java.log("模拟登录请求");
+    java.log(source.getLoginInfoMap());
+}
+function getVerificationCode() {
+    java.log("登录UI按钮：获取到手机号码"+result.get("telephone"))
+}
+
+登录按钮函数获取登录信息
+result.get("telephone")
+login函数获取登录信息
+source.getLoginInfo()
+source.getLoginInfoMap().get("telephone")
+source登录相关方法,可在js内通过source.调用,可以参考阿里云语音登录
+login()
+getHeaderMap(hasLoginHeader: Boolean = false)
+getLoginHeader(): String?
+getLoginHeaderMap(): Map<String, String>?
+putLoginHeader(header: String)
+removeLoginHeader()
+setVariable(variable: String?)
+getVariable(): String?
+AnalyzeUrl相关函数,js中通过java.调用
+initUrl() //重新解析url,可以用于登录检测js登录后重新解析url重新访问
+getHeaderMap().putAll(source.getHeaderMap(true)) //重新设置登录头
+getStrResponse( jsStr: String? = null, sourceRegex: String? = null) //返回访问结果,文本类型,书源内部重新登录后可调用此方法重新返回结果
+getResponse(): Response //返回访问结果,网络朗读引擎采用的是这个,调用登录后在调用这方法可以重新访问,参考阿里云登录检测
+```
+
+* 发现url格式
+> 对比登录ui，name换成了title，url用来打开发现页面，其余相同  
+> 额外的变量[infoMap](https://github.com/Luoyacheng/legado/blob/main/app/src/main/java/io/legado/app/utils/InfoMap.kt)可读取按钮的切换值
+```js
+//读取值
+var input = infoMap["关键词"];
+//修改值
+infoMap["关键词"]="系统";
+//替换infoMap
+infoMap.set({"键":"值"});
+//保存infoMap
+infoMap.save();
+```
+```
+//所有按钮类型："url"、"text"、"button"、"toggle"、"select"
+规则填写示范
+[
+  {
+    "title": "xxx",
+    "url": "",
+    "style": {
+      "layout_flexGrow": 0,
+      "layout_flexShrink": 1,
+      "layout_alignSelf": "auto",
+      "layout_flexBasisPercent": -1,
+      "layout_wrapBefore": false
+    }
+  },
+  {
+    "title": "关键词",
+    "type": "text"
+  }
+]
+```
+
+* 请求头,支持http代理,socks4 socks5代理设置
+> 注意请求头的key是区分大小写的  
+> 正确格式 User-Agent Referer  
+> 错误格式 user-agent referer
+```
+socks5代理    不支持需要验证的socks5代理
+{ "proxy":"socks5://127.0.0.1:1080" }
+http代理
+{ "proxy":"http://127.0.0.1:1080" }
+支持http代理服务器验证
+{ "proxy":"http://127.0.0.1:1080@用户名@密码" }
+注意:这些请求头是无意义的,会被忽略掉
+```
+
+* url添加js参数,解析url时执行,可在访问url时处理url,例
+```
+https://www.baidu.com,{"js":"java.headerMap.put('xxx', 'yyy')"}
+https://www.baidu.com,{"js":"java.url=java.url+'yyyy'"}
+```
+
+* url添加bodyJs参数,对访问结果进行二次js处理,例
+```
+https://www.baidu.com,{"bodyJs":"if(result)'这里的文本作为访问返回的响应体body'else result"}
+```
+
+* url添加dnsIp参数,解析url时执行,强制指定链接访问的ip地址,例
+```
+https://dns.google,{"dnsIp":"8.8.8.8"}
+```
+
+* 增加js方法，用于重定向拦截
+  * `java.get(urlStr: String, headers: Map<String, String>)`
+  * `java.post(urlStr: String, body: String, headers: Map<String, String>)`
+* 对于搜索重定向的源，可以使用此方法获得重定向后的url
+```
+(()=>{
+  if(page==1){
+    let url='https://www.yooread.net/e/search/index.php,'+JSON.stringify({
+    "method":"POST",
+    "body":"show=title&tempid=1&keyboard="+key
+    });
+    return source.put('surl',String(java.connect(url).raw().request().url()));
+  } else {
+    return source.get('surl')+'&page='+(page-1)
+  }
+})()
+或者
+(()=>{
+  let base='https://www.yooread.net/e/search/';
+  if(page==1){
+    let url=base+'index.php';
+    let body='show=title&tempid=1&keyboard='+key;
+    return base+source.put('surl',java.post(url,body,{}).header("Location"));
+  } else {
+    return base+source.get('surl')+'&page='+(page-1);
+  }
+})()
+```
+
+* 图片链接支持修改headers
+```
+let options = {
+"headers": {"User-Agent": "xxxx","Referrer":baseUrl,"Cookie":"aaa=vbbb;"}
+};
+'<img src="'+src+","+JSON.stringify(options)+'">'
+```
+
+* 字体解析使用
+> 使用方法,在正文替换规则中使用,原理根据f1字体的字形数据到f2中查找字形对应的编码
+```
+<js>
+(function(){
+  var b64=String(src).match(/ttf;base64,([^\)]+)/);
+  if(b64){
+    var f1 = java.queryTTF(b64[1]);
+    var f2 = java.queryTTF("https://alanskycn.gitee.io/teachme/assets/font/Source Han Sans CN Regular.ttf");
+    // return java.replaceFont(result, f1, f2);
+    return java.replaceFont(result, f1, f2, true); // 过滤掉f1中不存在的字形
+  }
+  return result;
+})()
+</js>
+```
+
+* 副文规则
+> 书籍为文本时，获取的内容会拼接到正文后面。  
+> 书籍为音频时，获取的内容作为歌词显示。  
+> 书籍为视频时，获取的内容作为弹幕文本来加载。  
+
+* 购买操作
+> 可直接填写链接或者JavaScript，如果执行结果是网络链接将会自动打开浏览器,js返回true自动刷新目录和当前章节
+
+* 回调操作
+> 先启用事件监听按钮，然后软件触发事件时会执行回调规则的js代码。  
+可空字符串变量`result`的值为事件对应内容。  
+字符串变量`event`的值对应事件名称，目前的事件有
+```js
+"clickBookName" //点击详情页书名
+"longClickBookName" //长按详情页书名
+"clickAuthor" //点击详情页作者
+"longClickAuthor" //长按详情页作者
+"clickCustomButton" //点击书源自定义按钮
+"longClickCustomButton" //长按书源自定义按钮（只存在小说的正文界面）
+"clickShareBook" //点击详情页分享按钮
+"clickClearCache" //点击详情页清理缓存按钮
+"clickCopyBookUrl" //点击详情页拷贝书籍URl按钮
+"clickCopyTocUrl" //点击详情页拷贝目录URl按钮
+"clickCopyPlayUrl" //音频、视频界面点击拷贝播放URL按钮
+"clickBookLabel" //点击详情页标签
+"longClickBookLabel" //长按详情页标签
+//上面的事件回调执行结果返回true会消费事件，原本的软件操作不会再执行
+
+//下面的事件无法被回调结果消费
+"addBookShelf" //添加到书架
+"delBookShelf" //移除书架
+"saveRead" //保存阅读进度
+"startRead" //开始阅读
+"endRead" //结束阅读
+"startShelfRefresh" //开始书架刷新
+"endShelfRefresh" //结束书架刷新
+```
+
+* 图片解密
+> 适用于图片需要二次解密的情况，直接填写JavaScript，返回解密后的`ByteArray`  
+> 部分变量说明：java（仅支持[js扩展类](https://github.com/gedoor/legado/blob/master/app/src/main/java/io/legado/app/help/JsExtensions.kt)），result为待解密图片的`ByteArray`，src为图片链接
+
+```js
+java.createSymmetricCrypto("AES/CBC/PKCS5Padding", key, iv).decrypt(result)
+```
+
+```js
+function decodeImage(data, key) {
+  var input = new Packages.java.io.ByteArrayInputStream(data)
+  var out = new Packages.java.io.ByteArrayOutputStream()
+  var byte
+  while ((byte = input.read()) != -1) {
+    out.write(byte ^ key)
+  }
+  return out.toByteArray()
+}
+
+decodeImage(result, key)
+```
+
+* 封面解密
+> 同图片解密 其中result为待解密封面的`inputStream`
+
+```js
+java.createSymmetricCrypto("AES/CBC/PKCS5Padding", key, iv).decrypt(result)
+```
+
+```js
+function decodeImage(data, key) {
+  var out = new Packages.java.io.ByteArrayOutputStream()
+  var byte
+  while ((byte = data.read()) != -1) {
+    out.write(byte ^ key)
+  }
+  return out.toByteArray()
+}
+
+decodeImage(result, key)
+```
+
+* 网页JS
+> `window.close()` 关闭浏览器界面  
+> `screen.orientation.lock()` 全屏后可控制屏幕方向  
+> lock参数"landscape"->横屏且受重力控制正反、"landscape-primary"->正向横屏、"landscape-secondary"->反向横屏  
+
+> 本地html中的额外支持的js函数  
+
+> 异步执行阅读函数，并返回字符串结果
+```js
+window.run("java.toast('执行成功');'成功'")
+.then(r=>alert(r))
+.catch(e=>alert("执行出错:"+e));
+```
+
+* 图片链接控制样式
+> 在书源正文  
+> 图片链接含有"click"键时，图片被点击就会执行  
+> 点击图片执行js键为兼容性保留,需要用户主动开启兼容设置，或者手动刷新图片  
+```js
+//建议使用
+var url = `https://www.baidu.com/img/flexible/logo/pc/result.png,{"click": "java.toast('这是'+book.name+'正文的图被点击了');"}`;
+result = `<img src = "${url}">`;
+```
+```js
+//不建议使用
+var url = `https://www.baidu.com/img/flexible/logo/pc/result.png,{"js": "if (book) java.toast('这是'+book.name+'正文的图被点击了');result", "style": "TEXT"}`;
+result = `<img src = "${url}">`;
+```
+
+> "width"键值控制图片宽度  
+> 键值为数字时为像素宽度，带`%`时为最大宽度百分比  
+
+> "style"键值控制单个图片的样式  
+> 目前支持"text"、"full"、"single"、"left"、"right"  
+> 在书源正文样式为大写"TEXT"时，占1.5个字符位(text样式宽度与汉字保持一致，不受width控制)  
+
+```
+<img src = "https://du.com/result.png,{'style': 'center','width':'50%'}">
+<img src = "https://du.com/result.png,{'style': 'right','width':'300'}">
+<img src = "data:image/svg+xml;base64,QQ,{'style': 'left','width':'100%'}">
+```
+
+* 详情页html
+> 书籍详情页支持轻度显示html字符串样式（同字典规则）  
+> 获取到的简介字符串需要用`<usehtml></usehtml>`包裹起来才能识别  
+> 按钮文本需要含有@onclick:执行内容才能被识别  
+```xml
+<usehtml>
+<p style="text-align:end">右对齐文本</p>
+<button>点我@onclick:java.toast("Hello World")</button>
+</usehtml>
+```
+> 书源正文也支持使用`<usehtml></usehtml>`包裹轻量HTML内容。阅读正文中的`usehtml`不是浏览器渲染, 会将HTML转换为阅读器可复制、可选择的正文行列。
+> 当前正文`usehtml`支持常见富文本标签, 如`p`、`div`、`span`、`b`、`strong`、`i`、`em`、`u`、`s`、`font`、`a`、`br`、`img`、`table`等。
+> 当前正文`usehtml`支持轻量盒模型文本块: `width`、`min-width`、`max-width`、`margin-left`、`margin-right`、`padding`、`box-sizing`、`text-align`。宽度支持数字、`px`、`%`、`em`、`rem`; 左右外边距支持`auto`。
+> 文本块可以设置容器样式, 用于对话气泡、提示块等效果。支持`background-color`、`background`中的颜色、`border`、`border-color`、`border-width`、`border-radius`。默认按标准`content-box`计算, 可使用`box-sizing:border-box`。
+> `text-align:center`会让每一行居中, `text-align:right/end`会让每一行右对齐。正文菜单-设置中的`文字两端对齐`只影响默认或左对齐正文行, 不会强制改变居中和右对齐行。
+> 如果需要“文本块居中, 但块内文字按正文设置两端对齐”, 可以使用`margin-left:auto;margin-right:auto;text-align:left`。
+```xml
+<usehtml>
+<p style="width:60%;text-align:left;">
+左对齐文本块
+</p>
+<p style="width:60%;margin-left:auto;margin-right:auto;text-align:center;">
+居中文本块
+</p>
+<p style="width:60%;margin-left:auto;margin-right:auto;text-align:left;">
+居中文本块, 块内文字跟随正文两端对齐设置
+</p>
+<p style="width:60%;margin-left:auto;text-align:right;">
+右对齐文本块
+</p>
+<div style="width:72%;padding:.7em .9em;background:rgba(68,150,211,.14);border-radius:12px;text-align:left;">
+左侧气泡文本
+</div>
+<div style="width:72%;padding:.1em .1em;background:rgba(68,150,211,.14);border-radius:12px;text-align:left;">
+极小内边距气泡文本
+</div>
+<div style="width:72%;padding:.1em .1em;background:rgba(68,150,211,.14);border-radius:12px;text-align:left;">
+容器内段评文本<img src="dp:5,{&quot;status&quot;:&quot;normal&quot;,&quot;pclick&quot;:&quot;rule:xxx&quot;}">
+</div>
+<div style="width:72%;margin-left:auto;padding:.7em .9em;background:#e8f3ff;border:1px solid rgba(68,150,211,.45);border-radius:12px;text-align:left;">
+右侧气泡文本
+</div>
+<div style="width:80%;margin-left:auto;margin-right:auto;padding:.8em;background:rgba(0,0,0,.08);border-radius:10px;text-align:center;">
+居中提示块
+</div>
+</usehtml>
+```
+> 也可以使用阅读专用属性明确启用文本块布局。
+```xml
+<usehtml>
+<p data-legado-layout="text-box" data-legado-width="60%" style="margin-left:auto;margin-right:auto;text-align:center;">
+明确启用的居中文本块
+</p>
+</usehtml>
+```
+> 正文`usehtml`支持图片标签。图片`src`可以附加`style`、`width`、`click`等参数, 具体写法参考上方图片链接控制样式。`dp:`段评图片可以放在文本容器内并按行内内容渲染; 普通大图仍建议按块级图片处理。
+> 正文`usehtml`不支持完整CSS盒模型和浏览器复杂布局, 不支持背景图、`float`、`flex`、`grid`、`position:absolute`、脚本执行、内嵌视频播放等。复杂图文布局建议使用阅读器支持的图片样式或后续专用布局属性。
+> 支持Markdown语法，需要用`<md></md>`包裹起来  
+> 支持使用浏览器渲染，需要用`<useweb></useweb>`包裹起来  

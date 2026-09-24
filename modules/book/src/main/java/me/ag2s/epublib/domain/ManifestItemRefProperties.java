@@ -1,1 +1,17 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCnB1YmxpYyBlbnVtIE1hbmlmZXN0SXRlbVJlZlByb3BlcnRpZXMgaW1wbGVtZW50cyBNYW5pZmVzdFByb3BlcnRpZXMgewogICAgUEFHRV9TUFJFQURfTEVGVCgicGFnZS1zcHJlYWQtbGVmdCIpLAogICAgUEFHRV9TUFJFQURfUklHSFQoInBhZ2Utc3ByZWFkLXJpZ2h0Iik7CgogICAgcHJpdmF0ZSBmaW5hbCBTdHJpbmcgbmFtZTsKCiAgICBNYW5pZmVzdEl0ZW1SZWZQcm9wZXJ0aWVzKFN0cmluZyBuYW1lKSB7CiAgICAgICAgdGhpcy5uYW1lID0gbmFtZTsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldE5hbWUoKSB7CiAgICAgICAgcmV0dXJuIG5hbWU7CiAgICB9Cn0K
+package me.ag2s.epublib.domain;
+
+@SuppressWarnings("unused")
+public enum ManifestItemRefProperties implements ManifestProperties {
+    PAGE_SPREAD_LEFT("page-spread-left"),
+    PAGE_SPREAD_RIGHT("page-spread-right");
+
+    private final String name;
+
+    ManifestItemRefProperties(String name) {
+        this.name = name;
+    }
+
+    public String getName() {
+        return name;
+    }
+}

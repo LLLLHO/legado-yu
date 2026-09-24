@@ -1,1 +1,96 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnZpZGVvCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC5hcHAuQXBwQ29tcGF0QWN0aXZpdHkKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5NdXRhYmxlTGl2ZURhdGEKaW1wb3J0IGNvbS5zY3JpcHQucmhpbm8ucnVuU2NyaXB0V2l0aENvbnRleHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlVmlld01vZGVsCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJzc1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5WaWRlb1BsYXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkubG9naW4uU291cmNlTG9naW5Kc0V4dGVuc2lvbnMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCgpjbGFzcyBWaWRlb1BsYXllclZpZXdNb2RlbChhcHBsaWNhdGlvbjogQXBwbGljYXRpb24pIDogQmFzZVZpZXdNb2RlbChhcHBsaWNhdGlvbikgewogICAgdmFsIHVwU3Rhck1lbnVEYXRhID0gTXV0YWJsZUxpdmVEYXRhPEJvb2xlYW4+KCkKICAgIGZ1biByZW1vdmVGcm9tQm9va3NoZWxmKHN1Y2Nlc3M6ICgoKSAtPiBVbml0KT8pIHsKICAgICAgICB2YWwgYm9va1VybCA9IFZpZGVvUGxheS5ib29rPy5ib29rVXJsCiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGJvb2tVcmw/LmxldChhcHBEYi5ib29rRGFvOjpkZWxldGVJZk5vdFNoZWxmKQogICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgIEFwcExvZy5wdXQoIuWIoOmZpOS4tOaXtuinhumikeS5puWksei0pTogYm9va1VybD0kYm9va1VybCIsIGl0KQogICAgICAgIH0ub25GaW5hbGx5IHsKICAgICAgICAgICAgc3VjY2Vzcz8uaW52b2tlKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGFkZEZhdm9yaXRlKHN1Y2Nlc3M6ICgpIC0+IFVuaXQpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgVmlkZW9QbGF5LnJzc1N0YXIgPzogVmlkZW9QbGF5LnJzc1JlY29yZD8udG9TdGFyKCk/LmxldCB7CiAgICAgICAgICAgICAgICBhcHBEYi5yc3NTdGFyRGFvLmluc2VydChpdCkKICAgICAgICAgICAgICAgIFZpZGVvUGxheS5yc3NTdGFyID0gaXQKICAgICAgICAgICAgfQogICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgdXBTdGFyTWVudURhdGEucG9zdFZhbHVlKHRydWUpCiAgICAgICAgICAgIHN1Y2Nlc3MuaW52b2tlKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwZGF0ZUZhdm9yaXRlKHRpdGxlOiBTdHJpbmc/LCBncm91cDogU3RyaW5nPykgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICAoVmlkZW9QbGF5LnJzc1N0YXIgPzogVmlkZW9QbGF5LnJzc1JlY29yZD8udG9TdGFyKCkpPy5sZXQgewogICAgICAgICAgICAgICAgaXQudGl0bGUgPSB0aXRsZSA/OiBpdC50aXRsZQogICAgICAgICAgICAgICAgaXQuZ3JvdXAgPSBncm91cCA/OiBpdC5ncm91cAogICAgICAgICAgICAgICAgYXBwRGIucnNzU3RhckRhby51cGRhdGUoaXQpCiAgICAgICAgICAgICAgICBWaWRlb1BsYXkucnNzU3RhciA9IGl0CiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIHVwU3Rhck1lbnVEYXRhLnBvc3RWYWx1ZSh0cnVlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGVsRmF2b3JpdGUoKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIFZpZGVvUGxheS5yc3NTdGFyPy5sZXQgewogICAgICAgICAgICAgICAgYXBwRGIucnNzU3RhckRhby5kZWxldGUoaXQub3JpZ2luLCBpdC5saW5rKQogICAgICAgICAgICAgICAgVmlkZW9QbGF5LnJzc1JlY29yZCA9IGl0LnRvUmVjb3JkKCkKICAgICAgICAgICAgICAgIFZpZGVvUGxheS5yc3NTdGFyID0gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICB1cFN0YXJNZW51RGF0YS5wb3N0VmFsdWUodHJ1ZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwU291cmNlKHN1Y2Nlc3M6ICgoKSAtPiBVbml0KT8gPSBudWxsKSB7CiAgICAgICAgd2hlbiAodmFsIHNvdXJjZSA9IFZpZGVvUGxheS5zb3VyY2UpIHsKICAgICAgICAgICAgaXMgQm9va1NvdXJjZSAtPiB7CiAgICAgICAgICAgICAgICBWaWRlb1BsYXkuc291cmNlID0gYXBwRGIuYm9va1NvdXJjZURhby5nZXRCb29rU291cmNlKHNvdXJjZS5nZXRLZXkoKSk/LmFsc28gewogICAgICAgICAgICAgICAgICAgIHN1Y2Nlc3M/Lmludm9rZSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaXMgUnNzU291cmNlIC0+IHsKICAgICAgICAgICAgICAgIFZpZGVvUGxheS5zb3VyY2UgPSBhcHBEYi5yc3NTb3VyY2VEYW8uZ2V0QnlLZXkoc291cmNlLmdldEtleSgpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBvbkJ1dHRvbkNsaWNrKGFjdGl2aXR5OiBBcHBDb21wYXRBY3Rpdml0eSwgbmFtZTogU3RyaW5nLCBjbGljazogU3RyaW5nKSB7CiAgICAgICAgdmFsIHNvdXJjZSA9IFZpZGVvUGxheS5zb3VyY2UgPzogcmV0dXJuCiAgICAgICAgdmFsIGJvb2sgPSBWaWRlb1BsYXkuYm9vayA/OiByZXR1cm4KICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIGphdmEgPSBTb3VyY2VMb2dpbkpzRXh0ZW5zaW9ucyhhY3Rpdml0eSwgc291cmNlKQogICAgICAgICAgICBydW5TY3JpcHRXaXRoQ29udGV4dCB7CiAgICAgICAgICAgICAgICBzb3VyY2UuZXZhbEpTKGNsaWNrKSB7CiAgICAgICAgICAgICAgICAgICAgcHV0KCJyZXN1bHQiLCBudWxsKQogICAgICAgICAgICAgICAgICAgIHB1dCgiamF2YSIsIGphdmEpCiAgICAgICAgICAgICAgICAgICAgcHV0KCJib29rIiwgYm9vaykKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgIEFwcExvZy5wdXQoIiR7c291cmNlLmdldFRhZygpfTogJHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIsIGl0KQogICAgICAgICAgICBjb250ZXh0LnRvYXN0T25VaSgiJG5hbWUgY2xpY2sgZXJyb3JcbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.ui.video
+
+import android.app.Application
+import androidx.appcompat.app.AppCompatActivity
+import androidx.lifecycle.MutableLiveData
+import com.script.rhino.runScriptWithContext
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BookSource
+import io.legado.app.data.entities.RssSource
+import io.legado.app.model.VideoPlay
+import io.legado.app.ui.login.SourceLoginJsExtensions
+import io.legado.app.utils.toastOnUi
+
+class VideoPlayerViewModel(application: Application) : BaseViewModel(application) {
+    val upStarMenuData = MutableLiveData<Boolean>()
+    fun removeFromBookshelf(success: (() -> Unit)?) {
+        val bookUrl = VideoPlay.book?.bookUrl
+        execute {
+            bookUrl?.let(appDb.bookDao::deleteIfNotShelf)
+        }.onError {
+            AppLog.put("删除临时视频书失败: bookUrl=$bookUrl", it)
+        }.onFinally {
+            success?.invoke()
+        }
+    }
+
+    fun addFavorite(success: () -> Unit) {
+        execute {
+            VideoPlay.rssStar ?: VideoPlay.rssRecord?.toStar()?.let {
+                appDb.rssStarDao.insert(it)
+                VideoPlay.rssStar = it
+            }
+        }.onSuccess {
+            upStarMenuData.postValue(true)
+            success.invoke()
+        }
+    }
+
+    fun updateFavorite(title: String?, group: String?) {
+        execute {
+            (VideoPlay.rssStar ?: VideoPlay.rssRecord?.toStar())?.let {
+                it.title = title ?: it.title
+                it.group = group ?: it.group
+                appDb.rssStarDao.update(it)
+                VideoPlay.rssStar = it
+            }
+        }.onSuccess {
+            upStarMenuData.postValue(true)
+        }
+    }
+
+    fun delFavorite() {
+        execute {
+            VideoPlay.rssStar?.let {
+                appDb.rssStarDao.delete(it.origin, it.link)
+                VideoPlay.rssRecord = it.toRecord()
+                VideoPlay.rssStar = null
+            }
+        }.onSuccess {
+            upStarMenuData.postValue(true)
+        }
+    }
+
+    fun upSource(success: (() -> Unit)? = null) {
+        when (val source = VideoPlay.source) {
+            is BookSource -> {
+                VideoPlay.source = appDb.bookSourceDao.getBookSource(source.getKey())?.also {
+                    success?.invoke()
+                }
+            }
+            is RssSource -> {
+                VideoPlay.source = appDb.rssSourceDao.getByKey(source.getKey())
+            }
+        }
+    }
+
+    fun onButtonClick(activity: AppCompatActivity, name: String, click: String) {
+        val source = VideoPlay.source ?: return
+        val book = VideoPlay.book ?: return
+        execute {
+            val java = SourceLoginJsExtensions(activity, source)
+            runScriptWithContext {
+                source.evalJS(click) {
+                    put("result", null)
+                    put("java", java)
+                    put("book", book)
+                }
+            }
+        }.onError {
+            AppLog.put("${source.getTag()}: ${it.localizedMessage}", it)
+            context.toastOnUi("$name click error\n${it.localizedMessage}")
+        }
+    }
+}

@@ -1,1 +1,21 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgpvYmplY3QgUmVhZGVyRm9udFdlaWdodCB7CgogICAgY29uc3QgdmFsIE1JTiA9IDEwMAogICAgY29uc3QgdmFsIE1BWCA9IDkwMAogICAgY29uc3QgdmFsIERFRkFVTFQgPSA0MDAKCiAgICBmdW4gbm9ybWFsaXplKHN0b3JlZFZhbHVlOiBJbnQpOiBJbnQgewogICAgICAgIHJldHVybiB3aGVuIChzdG9yZWRWYWx1ZSkgewogICAgICAgICAgICAwIC0+IERFRkFVTFQKICAgICAgICAgICAgMSAtPiA3MDAKICAgICAgICAgICAgMiAtPiAzMDAKICAgICAgICAgICAgZWxzZSAtPiBzdG9yZWRWYWx1ZS5jb2VyY2VJbihNSU4sIE1BWCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHRpdGxlV2VpZ2h0KGJvZHlXZWlnaHQ6IEludCk6IEludCB7CiAgICAgICAgcmV0dXJuIChub3JtYWxpemUoYm9keVdlaWdodCkgKyAzMDApLmNvZXJjZUluKERFRkFVTFQsIE1BWCkKICAgIH0KfQo=
+package io.legado.app.help.config
+
+object ReaderFontWeight {
+
+    const val MIN = 100
+    const val MAX = 900
+    const val DEFAULT = 400
+
+    fun normalize(storedValue: Int): Int {
+        return when (storedValue) {
+            0 -> DEFAULT
+            1 -> 700
+            2 -> 300
+            else -> storedValue.coerceIn(MIN, MAX)
+        }
+    }
+
+    fun titleWeight(bodyWeight: Int): Int {
+        return (normalize(bodyWeight) + 300).coerceIn(DEFAULT, MAX)
+    }
+}

@@ -1,1 +1,114 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmNvbnN0YW50CgppbXBvcnQgamF2YS51dGlsLnJlZ2V4LlBhdHRlcm4KCkBTdXBwcmVzcygiUmVnRXhwUmVkdW5kYW50RXNjYXBlIiwgInVudXNlZCIpCm9iamVjdCBBcHBQYXR0ZXJuIHsKICAgIHZhbCBKU19QQVRURVJOOiBQYXR0ZXJuID0KICAgICAgICBQYXR0ZXJuLmNvbXBpbGUoIjxqcz4oW1xcd1xcV10qPyk8L2pzPnxAanM6KFtcXHdcXFddKikiLCBQYXR0ZXJuLkNBU0VfSU5TRU5TSVRJVkUpCiAgICB2YWwgV2ViSlNfUEFUVEVSTjogUGF0dGVybiA9CiAgICAgICAgUGF0dGVybi5jb21waWxlKCJAd2VianM6KFtcXHdcXFddezUsfSkiLCBQYXR0ZXJuLkNBU0VfSU5TRU5TSVRJVkUpCiAgICB2YWwgRVhQX1BBVFRFUk46IFBhdHRlcm4gPSBQYXR0ZXJuLmNvbXBpbGUoIlxce1xceyhbXFx3XFxXXSo/KVxcfVxcfSIpCgogICAgLy/ljLnphY3moLzlvI/ljJblkI7nmoTlm77niYfmoLzlvI8KICAgIHZhbCBpbWdQYXR0ZXJuOiBQYXR0ZXJuID0gUGF0dGVybi5jb21waWxlKCI8aW1nW14+XSpzcmM9XCIoW15cIl0qKD86XCJbXj5dK1xcfSk/KVwiW14+XSo+IikKCiAgICBmdW4gaXNWaXJ0dWFsSW1hZ2VTcmMoc3JjOiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgdmFsIHZhbHVlID0gc3JjPy50cmltKCkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgcmV0dXJuIHZhbHVlLnN0YXJ0c1dpdGgoImRwOiIsIGlnbm9yZUNhc2UgPSB0cnVlKSB8fAogICAgICAgICAgICAgICAgdmFsdWUuc3RhcnRzV2l0aCgiYnViYmxlOi8vcGFyYWdyYXBoIiwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICB9CgogICAgLy/ljLnphY3oh6rlrprkuYlodG1s5qC85byP5a2X56ym5LiyCiAgICB2YWwgdXNlSHRtbFJlZ2V4ID0gUmVnZXgoIjx1c2VodG1sPi4qPzwvdXNlaHRtbD4iLCBSZWdleE9wdGlvbi5ET1RfTUFUQ0hFU19BTEwpIC8vLuWMheWQq+aNouihjAoKICAgIC8vZGF0YVVSTOWbvueJh+exu+WeiwogICAgdmFsIGRhdGFVcmlSZWdleCA9IFJlZ2V4KCJeZGF0YTouKj87YmFzZTY0LCguKikiKQogICAgLy/mj5Dlj5bmoIfpopjkuK3nmoTmrrXor4QKICAgIHZhbCBpbWdSZWdleCA9IFJlZ2V4KCIoLiopKCg/OmRhdGF8aHR0cHM/KTpbXFxzXFxTXSspJCIsIFJlZ2V4T3B0aW9uLklHTk9SRV9DQVNFKQoKICAgIGZ1biBzcGxpdFRpdGxlSW1hZ2UodGl0bGU6IFN0cmluZyk6IFBhaXI8U3RyaW5nLCBTdHJpbmc+PyB7CiAgICAgICAgdmFsIHBhcmFncmFwaEJ1YmJsZVN0YXJ0ID0gZmluZFRpdGxlUGFyYWdyYXBoQnViYmxlU3RhcnQodGl0bGUpCiAgICAgICAgdmFsIGltYWdlU3RhcnQgPSBmaW5kVGl0bGVJbWFnZVN0YXJ0KHRpdGxlKQogICAgICAgIGlmIChwYXJhZ3JhcGhCdWJibGVTdGFydCA+PSAwICYmIChpbWFnZVN0YXJ0IDwgMCB8fCBwYXJhZ3JhcGhCdWJibGVTdGFydCA8IGltYWdlU3RhcnQpKSB7CiAgICAgICAgICAgIHJldHVybiB0aXRsZS5zdWJzdHJpbmcoMCwgcGFyYWdyYXBoQnViYmxlU3RhcnQpIHRvIHRpdGxlLnN1YnN0cmluZyhwYXJhZ3JhcGhCdWJibGVTdGFydCkKICAgICAgICB9CiAgICAgICAgaWYgKGltYWdlU3RhcnQgPCAwKSByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiB0aXRsZS5zdWJzdHJpbmcoMCwgaW1hZ2VTdGFydCkgdG8gdGl0bGUuc3Vic3RyaW5nKGltYWdlU3RhcnQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmluZFRpdGxlUGFyYWdyYXBoQnViYmxlU3RhcnQodGl0bGU6IFN0cmluZyk6IEludCB7CiAgICAgICAgdmFyIHN0YXJ0ID0gdGl0bGUuaW5kZXhPZigiZHA6IiwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgd2hpbGUgKHN0YXJ0ID49IDApIHsKICAgICAgICAgICAgdmFyIHBheWxvYWRTdGFydCA9IHN0YXJ0ICsgMwogICAgICAgICAgICB3aGlsZSAocGF5bG9hZFN0YXJ0IDwgdGl0bGUubGVuZ3RoICYmIHRpdGxlW3BheWxvYWRTdGFydF0uaXNXaGl0ZXNwYWNlKCkpIHsKICAgICAgICAgICAgICAgIHBheWxvYWRTdGFydCsrCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHBheWxvYWRTdGFydCA8IHRpdGxlLmxlbmd0aCAmJiB0aXRsZVtwYXlsb2FkU3RhcnRdLmlzRGlnaXQoKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIHN0YXJ0CiAgICAgICAgICAgIH0KICAgICAgICAgICAgc3RhcnQgPSB0aXRsZS5pbmRleE9mKCJkcDoiLCBzdGFydCArIDMsIGlnbm9yZUNhc2UgPSB0cnVlKQogICAgICAgIH0KICAgICAgICByZXR1cm4gLTEKICAgIH0KCiAgICBwcml2YXRlIGZ1biBmaW5kVGl0bGVJbWFnZVN0YXJ0KHRpdGxlOiBTdHJpbmcpOiBJbnQgewogICAgICAgIHZhbCBkYXRhU3RhcnQgPSB0aXRsZS5sYXN0SW5kZXhPZigiZGF0YToiLCBpZ25vcmVDYXNlID0gdHJ1ZSkKICAgICAgICAgICAgLnRha2VJZiB7IGl0ID49IDAgJiYgdGl0bGUubGVuZ3RoID4gaXQgKyA1IH0gPzogLTEKICAgICAgICB2YWwgaHR0cFN0YXJ0ID0gdGl0bGUubGFzdEluZGV4T2YoImh0dHA6IiwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgICAgIC50YWtlSWYgeyBpdCA+PSAwICYmIHRpdGxlLmxlbmd0aCA+IGl0ICsgNSB9ID86IC0xCiAgICAgICAgdmFsIGh0dHBzU3RhcnQgPSB0aXRsZS5sYXN0SW5kZXhPZigiaHR0cHM6IiwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgICAgIC50YWtlSWYgeyBpdCA+PSAwICYmIHRpdGxlLmxlbmd0aCA+IGl0ICsgNiB9ID86IC0xCiAgICAgICAgcmV0dXJuIG1heE9mKGRhdGFTdGFydCwgaHR0cFN0YXJ0LCBodHRwc1N0YXJ0KQogICAgfQogICAgLy/ljLnphY3nq6DoioLkv6Hmga/kuK3nmoTlrZfmlbAKICAgIHZhbCB3b3JkQ291bnRSZWdleCA9IFJlZ2V4KCIoPzpefOWtl+aVsFvvvJo644CBXT98XFxzKykoWzAtOeS4h+WNg+eZvlxcLl17MSw2feWtlykiKQoKICAgIC8v5q2j5paH5LiN6K6h5YWl5a2X5pWw55qE5a2X56ymCiAgICB2YWwgbm9Xb3JkQ291bnRSZWdleCA9IFJlZ2V4KCJbXFxzXFx1MjAwQi1cXHUyMDBGXFx1RkVGRl0iKQoKICAgIC8v5o+Q5Y+W6ZO+5o6l5Lit55qE5Z+f5ZCNCiAgICB2YWwgZG9tYWluUmVnZXggPSBSZWdleCgiXmh0dHBzPzovLyhbXjovXSspIixSZWdleE9wdGlvbi5JR05PUkVfQ0FTRSkKCiAgICB2YWwgbmFtZVJlZ2V4ID0gUmVnZXgoIlxccyvkvZxcXHMq6ICFLip8XFxzK1xcUytcXHMr6JGXIikKICAgIHZhbCBhdXRob3JSZWdleCA9IFJlZ2V4KCJeXFxzKuS9nFxccyrogIVbOu+8mlxcc10rfFxccyvokZciKQogICAgdmFsIGZpbGVOYW1lUmVnZXggPSBSZWdleCgiW1xcXFwvOio/XCI8PnwuXSIpCiAgICB2YWwgZmlsZU5hbWVSZWdleDIgPSBSZWdleCgiW1xcXFwvOio/XCI8PnxdIikKICAgIHZhbCBzcGxpdEdyb3VwUmVnZXggPSBSZWdleCgiWyw777yM77ybXSIpCiAgICB2YWwgdGl0bGVOdW1QYXR0ZXJuOiBQYXR0ZXJuID0gUGF0dGVybi5jb21waWxlKCIo56ysKSguKz8pKOeroCkiKQoKICAgIC8v5Lmm5rqQ6LCD6K+V5L+h5oGv5Lit55qE5ZCE56eN56ym5Y+3CiAgICB2YWwgZGVidWdNZXNzYWdlU3ltYm9sUmVnZXggPSBSZWdleCgiW+KHkuKXh+KUjOKUlOKJoV0iKQoKICAgIC8v5pys5Zyw5Lmm57GN5pSv5oyB57G75Z6LCiAgICB2YWwgYm9va0ZpbGVSZWdleCA9IFJlZ2V4KCIuKlxcLih0eHR8ZXB1Ynx1bWR8cGRmfG1vYml8YXp3M3xhencpIiwgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UpCiAgICAvL+WOi+e8qeaWh+S7tuaUr+aMgeexu+WeiwogICAgdmFsIGFyY2hpdmVGaWxlUmVnZXggPSBSZWdleCgiLipcXC4oemlwfHJhcnw3eikkIiwgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UpCgogICAgLyoqCiAgICAgKiDmiYDmnInmoIfngrkKICAgICAqLwogICAgdmFsIGJkUmVnZXggPSBSZWdleCgiKFxccHtQfSkrIikKCiAgICAvKioKICAgICAqIOaNouihjAogICAgICovCiAgICB2YWwgcm5SZWdleCA9IFJlZ2V4KCJbXFxyXFxuXSIpCgogICAgLyoqCiAgICAgKiDkuI3lj5Hpn7PmrrXokL3liKTmlq0KICAgICAqLwogICAgdmFsIG5vdFJlYWRBbG91ZFJlZ2V4ID0gUmVnZXgoIl4oXFxzfFxccHtDfXxcXHB7UH18XFxwe1p9fFxccHtTfSkrJCIpCgogICAgdmFsIHhtbENvbnRlbnRUeXBlUmVnZXggPSAiKGFwcGxpY2F0aW9ufHRleHQpL1xcdypcXCs/eG1sLioiLnRvUmVnZXgoKQoKICAgIHZhbCBzZW1pY29sb25SZWdleCA9ICI7Ii50b1JlZ2V4KCkKCiAgICB2YWwgZXF1YWxzUmVnZXggPSAiPSIudG9SZWdleCgpCgogICAgdmFsIHNwYWNlUmVnZXggPSAiXFxzKyIudG9SZWdleCgpCgogICAgdmFsIHJlZ2V4Q2hhclJlZ2V4ID0gIlt7fSgpXFxbXFxdLisqP14kXFxcXHxdIi50b1JlZ2V4KCkKCiAgICB2YWwgTEZSZWdleCA9ICJcbiIudG9SZWdleCgpCn0K
+package io.legado.app.constant
+
+import java.util.regex.Pattern
+
+@Suppress("RegExpRedundantEscape", "unused")
+object AppPattern {
+    val JS_PATTERN: Pattern =
+        Pattern.compile("<js>([\\w\\W]*?)</js>|@js:([\\w\\W]*)", Pattern.CASE_INSENSITIVE)
+    val WebJS_PATTERN: Pattern =
+        Pattern.compile("@webjs:([\\w\\W]{5,})", Pattern.CASE_INSENSITIVE)
+    val EXP_PATTERN: Pattern = Pattern.compile("\\{\\{([\\w\\W]*?)\\}\\}")
+
+    //匹配格式化后的图片格式
+    val imgPattern: Pattern = Pattern.compile("<img[^>]*src=\"([^\"]*(?:\"[^>]+\\})?)\"[^>]*>")
+
+    fun isVirtualImageSrc(src: String?): Boolean {
+        val value = src?.trim() ?: return false
+        return value.startsWith("dp:", ignoreCase = true) ||
+                value.startsWith("bubble://paragraph", ignoreCase = true)
+    }
+
+    //匹配自定义html格式字符串
+    val useHtmlRegex = Regex("<usehtml>.*?</usehtml>", RegexOption.DOT_MATCHES_ALL) //.包含换行
+
+    //dataURL图片类型
+    val dataUriRegex = Regex("^data:.*?;base64,(.*)")
+    //提取标题中的段评
+    val imgRegex = Regex("(.*)((?:data|https?):[\\s\\S]+)$", RegexOption.IGNORE_CASE)
+
+    fun splitTitleImage(title: String): Pair<String, String>? {
+        val paragraphBubbleStart = findTitleParagraphBubbleStart(title)
+        val imageStart = findTitleImageStart(title)
+        if (paragraphBubbleStart >= 0 && (imageStart < 0 || paragraphBubbleStart < imageStart)) {
+            return title.substring(0, paragraphBubbleStart) to title.substring(paragraphBubbleStart)
+        }
+        if (imageStart < 0) return null
+        return title.substring(0, imageStart) to title.substring(imageStart)
+    }
+
+    private fun findTitleParagraphBubbleStart(title: String): Int {
+        var start = title.indexOf("dp:", ignoreCase = true)
+        while (start >= 0) {
+            var payloadStart = start + 3
+            while (payloadStart < title.length && title[payloadStart].isWhitespace()) {
+                payloadStart++
+            }
+            if (payloadStart < title.length && title[payloadStart].isDigit()) {
+                return start
+            }
+            start = title.indexOf("dp:", start + 3, ignoreCase = true)
+        }
+        return -1
+    }
+
+    private fun findTitleImageStart(title: String): Int {
+        val dataStart = title.lastIndexOf("data:", ignoreCase = true)
+            .takeIf { it >= 0 && title.length > it + 5 } ?: -1
+        val httpStart = title.lastIndexOf("http:", ignoreCase = true)
+            .takeIf { it >= 0 && title.length > it + 5 } ?: -1
+        val httpsStart = title.lastIndexOf("https:", ignoreCase = true)
+            .takeIf { it >= 0 && title.length > it + 6 } ?: -1
+        return maxOf(dataStart, httpStart, httpsStart)
+    }
+    //匹配章节信息中的字数
+    val wordCountRegex = Regex("(?:^|字数[：:、]?|\\s+)([0-9万千百\\.]{1,6}字)")
+
+    //正文不计入字数的字符
+    val noWordCountRegex = Regex("[\\s\\u200B-\\u200F\\uFEFF]")
+
+    //提取链接中的域名
+    val domainRegex = Regex("^https?://([^:/]+)",RegexOption.IGNORE_CASE)
+
+    val nameRegex = Regex("\\s+作\\s*者.*|\\s+\\S+\\s+著")
+    val authorRegex = Regex("^\\s*作\\s*者[:：\\s]+|\\s+著")
+    val fileNameRegex = Regex("[\\\\/:*?\"<>|.]")
+    val fileNameRegex2 = Regex("[\\\\/:*?\"<>|]")
+    val splitGroupRegex = Regex("[,;，；]")
+    val titleNumPattern: Pattern = Pattern.compile("(第)(.+?)(章)")
+
+    //书源调试信息中的各种符号
+    val debugMessageSymbolRegex = Regex("[⇒◇┌└≡]")
+
+    //本地书籍支持类型
+    val bookFileRegex = Regex(".*\\.(txt|epub|umd|pdf|mobi|azw3|azw)", RegexOption.IGNORE_CASE)
+    //压缩文件支持类型
+    val archiveFileRegex = Regex(".*\\.(zip|rar|7z)$", RegexOption.IGNORE_CASE)
+
+    /**
+     * 所有标点
+     */
+    val bdRegex = Regex("(\\p{P})+")
+
+    /**
+     * 换行
+     */
+    val rnRegex = Regex("[\\r\\n]")
+
+    /**
+     * 不发音段落判断
+     */
+    val notReadAloudRegex = Regex("^(\\s|\\p{C}|\\p{P}|\\p{Z}|\\p{S})+$")
+
+    val xmlContentTypeRegex = "(application|text)/\\w*\\+?xml.*".toRegex()
+
+    val semicolonRegex = ";".toRegex()
+
+    val equalsRegex = "=".toRegex()
+
+    val spaceRegex = "\\s+".toRegex()
+
+    val regexCharRegex = "[{}()\\[\\].+*?^$\\\\|]".toRegex()
+
+    val LFRegex = "\n".toRegex()
+}

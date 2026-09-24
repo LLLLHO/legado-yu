@@ -1,1 +1,203 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvZGUKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgaW8uZ2l0aHViLnJvc2Vtb2Uuc29yYS5sYW5ncy50ZXh0bWF0ZS5UZXh0TWF0ZUxhbmd1YWdlCmltcG9ydCBpby5naXRodWIucm9zZW1vZS5zb3JhLmxhbmdzLnRleHRtYXRlLnJlZ2lzdHJ5LkZpbGVQcm92aWRlclJlZ2lzdHJ5CmltcG9ydCBpby5naXRodWIucm9zZW1vZS5zb3JhLmxhbmdzLnRleHRtYXRlLnJlZ2lzdHJ5LkdyYW1tYXJSZWdpc3RyeQppbXBvcnQgaW8uZ2l0aHViLnJvc2Vtb2Uuc29yYS5sYW5ncy50ZXh0bWF0ZS5yZWdpc3RyeS5UaGVtZVJlZ2lzdHJ5CmltcG9ydCBpby5naXRodWIucm9zZW1vZS5zb3JhLmxhbmdzLnRleHRtYXRlLnJlZ2lzdHJ5Lm1vZGVsLlRoZW1lTW9kZWwKaW1wb3J0IGlvLmdpdGh1Yi5yb3NlbW9lLnNvcmEubGFuZ3MudGV4dG1hdGUucmVnaXN0cnkucHJvdmlkZXIuQXNzZXRzRmlsZVJlc29sdmVyCmltcG9ydCBpby5naXRodWIucm9zZW1vZS5zb3JhLndpZGdldC5Db2RlRWRpdG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVZpZXdNb2RlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5DYWNoZU1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5CYWNrc3RhZ2VXZWJWaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAud2ViVmlldy5XZWJKc0V4dGVuc2lvbnMuQ29tcGFuaW9uLm5hbWVDYWNoZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wcmludE9uRGVidWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCmltcG9ydCBvcmcuZWNsaXBzZS50bTRlLmNvcmUucmVnaXN0cnkuSVRoZW1lU291cmNlCmltcG9ydCBvcmcuanNvdXAuSnNvdXAKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAoKY2xhc3MgQ29kZUVkaXRWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKICAgIHByaXZhdGUgdmFsIHRoZW1lRmlsZU5hbWVzID0gYXJyYXlPZigKICAgICAgICAiZF9tb25va2FpX2RpbW1lZCIsCiAgICAgICAgImRfbW9ub2thaSIsCiAgICAgICAgImRfbW9kZXJuIiwKICAgICAgICAibF9tb2Rlcm4iLAogICAgICAgICJkX3NvbGFyaXplZCIsCiAgICAgICAgImxfc29sYXJpemVkIiwKICAgICAgICAiZF9hYnlzcyIsCiAgICAgICAgImxfcXVpZXQiCiAgICApCgogICAgdmFyIGluaXRpYWxUZXh0ID0gIiIKICAgIHZhciBjdXJzb3JQb3NpdGlvbiA9IDAKICAgIHZhciBsYW5ndWFnZTogVGV4dE1hdGVMYW5ndWFnZT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBsYW5ndWFnZU5hbWUgPSAic291cmNlLmpzIgogICAgcHJpdmF0ZSB2YWwgdGhlbWVSZWdpc3RyeTogVGhlbWVSZWdpc3RyeSA9IFRoZW1lUmVnaXN0cnkuZ2V0SW5zdGFuY2UoKQogICAgdmFyIHdyaXRhYmxlID0gdHJ1ZQogICAgdmFyIHRpdGxlOiBTdHJpbmc/ID0gbnVsbAoKICAgIGZ1biBpbml0U29yYSgpIHsKICAgICAgICAvL+WIneWni+WMlnNvcmHliqDovb0KICAgICAgICBGaWxlUHJvdmlkZXJSZWdpc3RyeS5nZXRJbnN0YW5jZSgpLmFkZEZpbGVQcm92aWRlcigKICAgICAgICAgICAgQXNzZXRzRmlsZVJlc29sdmVyKGFwcEN0eC5hc3NldHMpCiAgICAgICAgKQogICAgICAgIEdyYW1tYXJSZWdpc3RyeS5nZXRJbnN0YW5jZSgpLmxvYWRHcmFtbWFycygidGV4dG1hdGUvbGFuZ3VhZ2VzLmpzb24iKQogICAgfQoKICAgIGZ1biBpbml0RGF0YSgKICAgICAgICBpbnRlbnQ6IEludGVudCwgc3VjY2VzczogKCkgLT4gVW5pdAogICAgKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBjYWNoZUtleSA9IGludGVudC5nZXRTdHJpbmdFeHRyYSgiY2FjaGVLZXkiKQogICAgICAgICAgICBpZiAoY2FjaGVLZXkgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgdmFsIGNhY2hlVGV4dCA9IENhY2hlTWFuYWdlci5nZXRGcm9tTWVtb3J5KGNhY2hlS2V5KSBhcz8gU3RyaW5nCiAgICAgICAgICAgICAgICAgICAgPzogdGhyb3cgRXhjZXB0aW9uKCI/Pz8/Pz8/PyIpCiAgICAgICAgICAgICAgICAvLyBEZWZhdWx0IGZhbHNlIGtlZXBzIFRleHREaWFsb2cgcHJldmlld3MgcmVhZC1vbmx5LiBMYXJnZSBlZGl0b3JzIHBhc3Mgd3JpdGFibGU9dHJ1ZQogICAgICAgICAgICAgICAgLy8gc28gY29udGVudCBjYW4gYnlwYXNzIEludGVudCBleHRyYXMgKFRyYW5zYWN0aW9uVG9vTGFyZ2VFeGNlcHRpb24pLgogICAgICAgICAgICAgICAgd3JpdGFibGUgPSBpbnRlbnQuZ2V0Qm9vbGVhbkV4dHJhKCJ3cml0YWJsZSIsIGZhbHNlKQogICAgICAgICAgICAgICAgaW5pdGlhbFRleHQgPSBjYWNoZVRleHQKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGluaXRpYWxUZXh0ID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKCJ0ZXh0IikgPzogdGhyb3cgRXhjZXB0aW9uKCI/Pz8/Pz8/Pz8iKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChpc0h0bWxTdHIoaW5pdGlhbFRleHQpKSB7CiAgICAgICAgICAgICAgICBsYW5ndWFnZU5hbWUgPSAidGV4dC5odG1sLmJhc2ljIgogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaW50ZW50LmdldFN0cmluZ0V4dHJhKCJsYW5ndWFnZU5hbWUiKT8ubGV0IHsgbGFuZ3VhZ2VOYW1lID0gaXQgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGxhbmd1YWdlID0gVGV4dE1hdGVMYW5ndWFnZS5jcmVhdGUobGFuZ3VhZ2VOYW1lLCBBcHBDb25maWcuZWRpdEF1dG9Db21wbGV0ZSkKICAgICAgICAgICAgY3Vyc29yUG9zaXRpb24gPSBpbnRlbnQuZ2V0SW50RXh0cmEoImN1cnNvclBvc2l0aW9uIiwgMCkKICAgICAgICAgICAgdGl0bGUgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoInRpdGxlIikKICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIHN1Y2Nlc3MuaW52b2tlKCkKICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICBjb250ZXh0LnRvYXN0T25VaSgiZXJyb3JcbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iKQogICAgICAgICAgICBpdC5wcmludE9uRGVidWcoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBpc0h0bWxTdHIodGV4dDogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIHRyaW1tZWRUZXh0ID0gdGV4dC50cmltKCkKICAgICAgICB2YWwgaHRtbFJlZ2V4ID0gUmVnZXgoIiIiXig/OlxbW1xzXGQuXV0pPzwoPzpodG1sfCFET0NUWVBFKSIiIiwgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UpCiAgICAgICAgcmV0dXJuIGh0bWxSZWdleC5jb250YWluc01hdGNoSW4odHJpbW1lZFRleHQpICYmIHRyaW1tZWRUZXh0LmVuZHNXaXRoKCI+IikKICAgIH0KCiAgICBmdW4gbG9hZFRleHRNYXRlVGhlbWVzKGluZGV4OiBJbnQpIHsKICAgICAgICB2YWwgdGhlbWUgPSB0aGVtZUZpbGVOYW1lcy5nZXRPckVsc2UoaW5kZXgpIHsgImRfbW9ub2thaSIgfQogICAgICAgIHZhbCB0aGVtZU1vZGVsID0gdGhlbWVSZWdpc3RyeS5maW5kVGhlbWVCeUZpbGVOYW1lKHRoZW1lKQogICAgICAgIGlmICh0aGVtZU1vZGVsID09IG51bGwpIHsKICAgICAgICAgICAgdmFsIHRoZW1lQXNzZXRzUGF0aCA9ICJ0ZXh0bWF0ZS8kdGhlbWUuanNvbiIKICAgICAgICAgICAgdmFsIHRoZW1lU291cmNlID0gSVRoZW1lU291cmNlLmZyb21JbnB1dFN0cmVhbSgKICAgICAgICAgICAgICAgIEZpbGVQcm92aWRlclJlZ2lzdHJ5LmdldEluc3RhbmNlKCkudHJ5R2V0SW5wdXRTdHJlYW0odGhlbWVBc3NldHNQYXRoKSwKICAgICAgICAgICAgICAgIHRoZW1lQXNzZXRzUGF0aCwKICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgKQogICAgICAgICAgICB0aGVtZVJlZ2lzdHJ5LmxvYWRUaGVtZShUaGVtZU1vZGVsKHRoZW1lU291cmNlLCB0aGVtZSkuYXBwbHkgewogICAgICAgICAgICAgICAgaXNEYXJrID0gdGhlbWUuc3RhcnRzV2l0aCgiZF8iKQogICAgICAgICAgICB9KQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRoZW1lUmVnaXN0cnkuc2V0VGhlbWUodGhlbWVNb2RlbCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGZvcm1hdENvZGUoZWRpdG9yOiBDb2RlRWRpdG9yKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCB0ZXh0ID0gZWRpdG9yLnRleHQudG9TdHJpbmcoKQogICAgICAgICAgICBpZiAobGFuZ3VhZ2VOYW1lLmNvbnRhaW5zKCJtYXJrZG93biIpKSB7CiAgICAgICAgICAgICAgICBjb250ZXh0LnRvYXN0T25VaSgibWFya2Rvd27kuI3pnIDopoHmoLzlvI/ljJYiKQogICAgICAgICAgICAgICAgcmV0dXJuQGV4ZWN1dGUgdGV4dAogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBpc0h0bWwgPSBsYW5ndWFnZU5hbWUuY29udGFpbnMoImh0bWwiKQogICAgICAgICAgICBpZiAoaXNIdG1sKSB7CiAgICAgICAgICAgICAgICByZXR1cm5AZXhlY3V0ZSBmb3JtYXRDb2RlSHRtbCh0ZXh0KQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhciByZXN1bHQgPSAiIgogICAgICAgICAgICB2YXIgc3RhcnQgPSAwCiAgICAgICAgICAgIHZhbCBpbmRleFMgPSB0ZXh0LmluZGV4T2YoIjxqcz4iKQogICAgICAgICAgICBpZiAoaW5kZXhTID49IDApIHsKICAgICAgICAgICAgICAgIGlmIChpbmRleFMgPiAwKSB7CiAgICAgICAgICAgICAgICAgICAgcmVzdWx0ICs9IHRleHQuc3Vic3RyaW5nKHN0YXJ0LCBpbmRleFMpLnRyaW0oKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIGluZGV4RSA9IHRleHQuaW5kZXhPZigiPC9qcz4iLCBpbmRleFMpCiAgICAgICAgICAgICAgICB2YWwganNDb2RlID0gdGV4dC5zdWJzdHJpbmcoaW5kZXhTICsgNCwgaW5kZXhFKQogICAgICAgICAgICAgICAgcmVzdWx0ICs9ICI8anM+XG4iCiAgICAgICAgICAgICAgICByZXN1bHQgKz0gd2ViRm9ybWF0Q29kZShqc0NvZGUpCiAgICAgICAgICAgICAgICByZXN1bHQgKz0gIlxuPC9qcz4iCiAgICAgICAgICAgICAgICBzdGFydCA9IGluZGV4RSArIDUKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgaW5kZXhTMiA9IHRleHQuaW5kZXhPZigiQGpzOiIpCiAgICAgICAgICAgIGlmIChpbmRleFMyID49IDApIHsKICAgICAgICAgICAgICAgIGlmIChpbmRleFMyID4gc3RhcnQpIHsKICAgICAgICAgICAgICAgICAgICByZXN1bHQgKz0gdGV4dC5zdWJzdHJpbmcoc3RhcnQsIGluZGV4UzIpLnRyaW0oKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIGpzQ29kZSA9IHRleHQuc3Vic3RyaW5nKGluZGV4UzIgKyA0KQogICAgICAgICAgICAgICAgcmVzdWx0ICs9ICJAanM6XG4iCiAgICAgICAgICAgICAgICByZXN1bHQgKz0gd2ViRm9ybWF0Q29kZShqc0NvZGUpCiAgICAgICAgICAgICAgICBzdGFydCA9IHRleHQubGVuZ3RoCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB2YWwgaW5kZXhTMiA9IHRleHQuaW5kZXhPZigiQHdlYmpzOiIpCiAgICAgICAgICAgICAgICBpZiAoaW5kZXhTMiA+PSAwKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGluZGV4UzIgPiBzdGFydCkgewogICAgICAgICAgICAgICAgICAgICAgICByZXN1bHQgKz0gdGV4dC5zdWJzdHJpbmcoc3RhcnQsIGluZGV4UzIpLnRyaW0oKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB2YWwganNDb2RlID0gdGV4dC5zdWJzdHJpbmcoaW5kZXhTMiArIDcpCiAgICAgICAgICAgICAgICAgICAgcmVzdWx0ICs9ICJAd2VianM6XG4iCiAgICAgICAgICAgICAgICAgICAgcmVzdWx0ICs9IHdlYkZvcm1hdENvZGUoanNDb2RlKQogICAgICAgICAgICAgICAgICAgIHN0YXJ0ID0gdGV4dC5sZW5ndGgKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoc3RhcnQgPT0gMCkgewogICAgICAgICAgICAgICAgcmVzdWx0ICs9IHdlYkZvcm1hdENvZGUodGV4dCkKICAgICAgICAgICAgICAgIHN0YXJ0ID0gdGV4dC5sZW5ndGgKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAodGV4dC5sZW5ndGggPiBzdGFydCkgewogICAgICAgICAgICAgICAgcmVzdWx0ICs9IHRleHQuc3Vic3RyaW5nKHN0YXJ0KS50cmltKCkKICAgICAgICAgICAgfQogICAgICAgICAgICByZXN1bHQKICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIGVkaXRvci5zZXRUZXh0KGl0KQogICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgIEFwcExvZy5wdXQoIuagvOW8j+WMluWksei0pSIsaXQsIHRydWUpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gd2ViRm9ybWF0Q29kZShqc0NvZGU6IFN0cmluZyk6IFN0cmluZz8gewogICAgICAgIENhY2hlTWFuYWdlci5wdXRNZW1vcnkoIndlYl9mb3JtYXRfY29kZSIsIGpzQ29kZSkKICAgICAgICByZXR1cm4gQmFja3N0YWdlV2ViVmlldygKICAgICAgICAgICAgdXJsID0gbnVsbCwKICAgICAgICAgICAgaHRtbCA9ICIiIjxodG1sPjxib2R5PjxzY3JpcHQgc3JjPSJodHRwczovL2NkbmpzLmNsb3VkZmxhcmUuY29tL2FqYXgvbGlicy9qcy1iZWF1dGlmeS8xLjE1LjQvYmVhdXRpZnkubWluLmpzIj48L3NjcmlwdD4KICAgICAgICAgICAgICAgIDxzY3JpcHQ+CiAgICAgICAgICAgICAgICB3aW5kb3cucmUgPSBqc19iZWF1dGlmeSgkbmFtZUNhY2hlLmdldEZyb21NZW1vcnkoJ3dlYl9mb3JtYXRfY29kZScpLCB7CiAgICAgICAgICAgICAgICBpbmRlbnRfc2l6ZTogNCwKICAgICAgICAgICAgICAgIGluZGVudF9jaGFyOiAnICcsCiAgICAgICAgICAgICAgICBwcmVzZXJ2ZV9uZXdsaW5lczogdHJ1ZSwKICAgICAgICAgICAgICAgIG1heF9wcmVzZXJ2ZV9uZXdsaW5lczogNSwKICAgICAgICAgICAgICAgIGJyYWNlX3N0eWxlOiAnY29sbGFwc2UnLAogICAgICAgICAgICAgICAgc3BhY2VfYmVmb3JlX2NvbmRpdGlvbmFsOiB0cnVlLAogICAgICAgICAgICAgICAgdW5lc2NhcGVfc3RyaW5nczogZmFsc2UsCiAgICAgICAgICAgICAgICBqc2xpbnRfaGFwcHk6IGZhbHNlLAogICAgICAgICAgICAgICAgZW5kX3dpdGhfbmV3bGluZTogZmFsc2UsCiAgICAgICAgICAgICAgICB3cmFwX2xpbmVfbGVuZ3RoOiAwLAogICAgICAgICAgICAgICAgY29tbWFfZmlyc3Q6IGZhbHNlCiAgICAgICAgICAgICAgICB9KTsKICAgICAgICAgICAgICAgIDwvc2NyaXB0PjwvYm9keT48L2h0bWw+IiIiLnRyaW1JbmRlbnQoKSwKICAgICAgICAgICAgamF2YVNjcmlwdCA9ICJ3aW5kb3cucmUiLAogICAgICAgICAgICBjYWNoZUZpcnN0ID0gdHJ1ZSwKICAgICAgICAgICAgdGltZW91dCA9IDUwMDAsCiAgICAgICAgICAgIGlzUnVsZSA9IHRydWUKICAgICAgICApLmdldFN0clJlc3BvbnNlKCkuYm9keQogICAgfQoKICAgIHByaXZhdGUgZnVuIGZvcm1hdENvZGVIdG1sKGh0bWw6IFN0cmluZyk6IFN0cmluZz8gewogICAgICAgIHZhbCBkb2MgPSBKc291cC5wYXJzZShodG1sKQogICAgICAgIGRvYy5vdXRwdXRTZXR0aW5ncygpCiAgICAgICAgICAgIC5pbmRlbnRBbW91bnQoNCkKICAgICAgICAgICAgLnByZXR0eVByaW50KHRydWUpCiAgICAgICAgcmV0dXJuIGRvYy5vdXRlckh0bWwoKQogICAgfQoKfQ==
+package io.legado.app.ui.code
+
+import android.app.Application
+import android.content.Intent
+import io.github.rosemoe.sora.langs.textmate.TextMateLanguage
+import io.github.rosemoe.sora.langs.textmate.registry.FileProviderRegistry
+import io.github.rosemoe.sora.langs.textmate.registry.GrammarRegistry
+import io.github.rosemoe.sora.langs.textmate.registry.ThemeRegistry
+import io.github.rosemoe.sora.langs.textmate.registry.model.ThemeModel
+import io.github.rosemoe.sora.langs.textmate.registry.provider.AssetsFileResolver
+import io.github.rosemoe.sora.widget.CodeEditor
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.AppLog
+import io.legado.app.help.CacheManager
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.http.BackstageWebView
+import io.legado.app.help.webView.WebJsExtensions.Companion.nameCache
+import io.legado.app.utils.printOnDebug
+import io.legado.app.utils.toastOnUi
+import org.eclipse.tm4e.core.registry.IThemeSource
+import org.jsoup.Jsoup
+import splitties.init.appCtx
+
+class CodeEditViewModel(application: Application) : BaseViewModel(application) {
+    private val themeFileNames = arrayOf(
+        "d_monokai_dimmed",
+        "d_monokai",
+        "d_modern",
+        "l_modern",
+        "d_solarized",
+        "l_solarized",
+        "d_abyss",
+        "l_quiet"
+    )
+
+    var initialText = ""
+    var cursorPosition = 0
+    var language: TextMateLanguage? = null
+    private var languageName = "source.js"
+    private val themeRegistry: ThemeRegistry = ThemeRegistry.getInstance()
+    var writable = true
+    var title: String? = null
+
+    fun initSora() {
+        //初始化sora加载
+        FileProviderRegistry.getInstance().addFileProvider(
+            AssetsFileResolver(appCtx.assets)
+        )
+        GrammarRegistry.getInstance().loadGrammars("textmate/languages.json")
+    }
+
+    fun initData(
+        intent: Intent, success: () -> Unit
+    ) {
+        execute {
+            val cacheKey = intent.getStringExtra("cacheKey")
+            if (cacheKey != null) {
+                val cacheText = CacheManager.getFromMemory(cacheKey) as? String
+                    ?: throw Exception("????????")
+                // Default false keeps TextDialog previews read-only. Large editors pass writable=true
+                // so content can bypass Intent extras (TransactionTooLargeException).
+                writable = intent.getBooleanExtra("writable", false)
+                initialText = cacheText
+            } else {
+                initialText = intent.getStringExtra("text") ?: throw Exception("?????????")
+            }
+            if (isHtmlStr(initialText)) {
+                languageName = "text.html.basic"
+            } else {
+                intent.getStringExtra("languageName")?.let { languageName = it }
+            }
+            language = TextMateLanguage.create(languageName, AppConfig.editAutoComplete)
+            cursorPosition = intent.getIntExtra("cursorPosition", 0)
+            title = intent.getStringExtra("title")
+        }.onSuccess {
+            success.invoke()
+        }.onError {
+            context.toastOnUi("error\n${it.localizedMessage}")
+            it.printOnDebug()
+        }
+    }
+
+    private fun isHtmlStr(text: String): Boolean {
+        val trimmedText = text.trim()
+        val htmlRegex = Regex("""^(?:\[[\s\d.]])?<(?:html|!DOCTYPE)""", RegexOption.IGNORE_CASE)
+        return htmlRegex.containsMatchIn(trimmedText) && trimmedText.endsWith(">")
+    }
+
+    fun loadTextMateThemes(index: Int) {
+        val theme = themeFileNames.getOrElse(index) { "d_monokai" }
+        val themeModel = themeRegistry.findThemeByFileName(theme)
+        if (themeModel == null) {
+            val themeAssetsPath = "textmate/$theme.json"
+            val themeSource = IThemeSource.fromInputStream(
+                FileProviderRegistry.getInstance().tryGetInputStream(themeAssetsPath),
+                themeAssetsPath,
+                null
+            )
+            themeRegistry.loadTheme(ThemeModel(themeSource, theme).apply {
+                isDark = theme.startsWith("d_")
+            })
+        } else {
+            themeRegistry.setTheme(themeModel)
+        }
+    }
+
+    fun formatCode(editor: CodeEditor) {
+        execute {
+            val text = editor.text.toString()
+            if (languageName.contains("markdown")) {
+                context.toastOnUi("markdown不需要格式化")
+                return@execute text
+            }
+            val isHtml = languageName.contains("html")
+            if (isHtml) {
+                return@execute formatCodeHtml(text)
+            }
+            var result = ""
+            var start = 0
+            val indexS = text.indexOf("<js>")
+            if (indexS >= 0) {
+                if (indexS > 0) {
+                    result += text.substring(start, indexS).trim()
+                }
+                val indexE = text.indexOf("</js>", indexS)
+                val jsCode = text.substring(indexS + 4, indexE)
+                result += "<js>\n"
+                result += webFormatCode(jsCode)
+                result += "\n</js>"
+                start = indexE + 5
+            }
+            val indexS2 = text.indexOf("@js:")
+            if (indexS2 >= 0) {
+                if (indexS2 > start) {
+                    result += text.substring(start, indexS2).trim()
+                }
+                val jsCode = text.substring(indexS2 + 4)
+                result += "@js:\n"
+                result += webFormatCode(jsCode)
+                start = text.length
+            } else {
+                val indexS2 = text.indexOf("@webjs:")
+                if (indexS2 >= 0) {
+                    if (indexS2 > start) {
+                        result += text.substring(start, indexS2).trim()
+                    }
+                    val jsCode = text.substring(indexS2 + 7)
+                    result += "@webjs:\n"
+                    result += webFormatCode(jsCode)
+                    start = text.length
+                }
+            }
+            if (start == 0) {
+                result += webFormatCode(text)
+                start = text.length
+            }
+            if (text.length > start) {
+                result += text.substring(start).trim()
+            }
+            result
+        }.onSuccess {
+            editor.setText(it)
+        }.onError {
+            AppLog.put("格式化失败",it, true)
+        }
+    }
+
+    private suspend fun webFormatCode(jsCode: String): String? {
+        CacheManager.putMemory("web_format_code", jsCode)
+        return BackstageWebView(
+            url = null,
+            html = """<html><body><script src="https://cdnjs.cloudflare.com/ajax/libs/js-beautify/1.15.4/beautify.min.js"></script>
+                <script>
+                window.re = js_beautify($nameCache.getFromMemory('web_format_code'), {
+                indent_size: 4,
+                indent_char: ' ',
+                preserve_newlines: true,
+                max_preserve_newlines: 5,
+                brace_style: 'collapse',
+                space_before_conditional: true,
+                unescape_strings: false,
+                jslint_happy: false,
+                end_with_newline: false,
+                wrap_line_length: 0,
+                comma_first: false
+                });
+                </script></body></html>""".trimIndent(),
+            javaScript = "window.re",
+            cacheFirst = true,
+            timeout = 5000,
+            isRule = true
+        ).getStrResponse().body
+    }
+
+    private fun formatCodeHtml(html: String): String? {
+        val doc = Jsoup.parse(html)
+        doc.outputSettings()
+            .indentAmount(4)
+            .prettyPrint(true)
+        return doc.outerHtml()
+    }
+
+}

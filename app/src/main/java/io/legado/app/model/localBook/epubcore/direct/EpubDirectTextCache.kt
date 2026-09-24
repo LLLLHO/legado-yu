@@ -1,1 +1,46 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmludGVybmFsIGNsYXNzIEVwdWJEaXJlY3RUZXh0Q2FjaGUoCiAgICBwcml2YXRlIHZhbCBtYXhFbnRyaWVzOiBJbnQsCiAgICBwcml2YXRlIHZhbCBtYXhFbnRyeUNoYXJzOiBJbnQsCiAgICBwcml2YXRlIHZhbCBtYXhUb3RhbENoYXJzOiBJbnQKKSB7CiAgICBwcml2YXRlIHZhbCBlbnRyaWVzID0gTGlua2VkSGFzaE1hcDxTdHJpbmcsIFN0cmluZz4obWF4RW50cmllcywgMC43NWYsIHRydWUpCiAgICBwcml2YXRlIHZhciB0b3RhbENoYXJzID0gMAoKICAgIGluaXQgewogICAgICAgIHJlcXVpcmUobWF4RW50cmllcyA+IDApCiAgICAgICAgcmVxdWlyZShtYXhFbnRyeUNoYXJzID4gMCkKICAgICAgICByZXF1aXJlKG1heFRvdGFsQ2hhcnMgPj0gbWF4RW50cnlDaGFycykKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBvcGVyYXRvciBmdW4gZ2V0KGtleTogU3RyaW5nKTogU3RyaW5nPyA9IGVudHJpZXNba2V5XQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBwdXQoa2V5OiBTdHJpbmcsIHZhbHVlOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICBpZiAodmFsdWUubGVuZ3RoID4gbWF4RW50cnlDaGFycykgewogICAgICAgICAgICBlbnRyaWVzLnJlbW92ZShrZXkpPy5sZXQgeyB0b3RhbENoYXJzIC09IGl0Lmxlbmd0aCB9CiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KICAgICAgICBlbnRyaWVzLnJlbW92ZShrZXkpPy5sZXQgeyB0b3RhbENoYXJzIC09IGl0Lmxlbmd0aCB9CiAgICAgICAgZW50cmllc1trZXldID0gdmFsdWUKICAgICAgICB0b3RhbENoYXJzICs9IHZhbHVlLmxlbmd0aAogICAgICAgIHRyaW1Ub0J1ZGdldCgpCiAgICAgICAgcmV0dXJuIGVudHJpZXNba2V5XSA9PT0gdmFsdWUKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gY2xlYXIoKSB7CiAgICAgICAgZW50cmllcy5jbGVhcigpCiAgICAgICAgdG90YWxDaGFycyA9IDAKICAgIH0KCiAgICBwcml2YXRlIGZ1biB0cmltVG9CdWRnZXQoKSB7CiAgICAgICAgd2hpbGUgKGVudHJpZXMuc2l6ZSA+IDEgJiYgKGVudHJpZXMuc2l6ZSA+IG1heEVudHJpZXMgfHwgdG90YWxDaGFycyA+IG1heFRvdGFsQ2hhcnMpKSB7CiAgICAgICAgICAgIHZhbCBlbGRlc3QgPSBlbnRyaWVzLmVudHJpZXMuZmlyc3RPck51bGwoKSA/OiBicmVhawogICAgICAgICAgICBlbnRyaWVzLnJlbW92ZShlbGRlc3Qua2V5KQogICAgICAgICAgICB0b3RhbENoYXJzIC09IGVsZGVzdC52YWx1ZS5sZW5ndGgKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.direct
+
+internal class EpubDirectTextCache(
+    private val maxEntries: Int,
+    private val maxEntryChars: Int,
+    private val maxTotalChars: Int
+) {
+    private val entries = LinkedHashMap<String, String>(maxEntries, 0.75f, true)
+    private var totalChars = 0
+
+    init {
+        require(maxEntries > 0)
+        require(maxEntryChars > 0)
+        require(maxTotalChars >= maxEntryChars)
+    }
+
+    @Synchronized
+    operator fun get(key: String): String? = entries[key]
+
+    @Synchronized
+    fun put(key: String, value: String): Boolean {
+        if (value.length > maxEntryChars) {
+            entries.remove(key)?.let { totalChars -= it.length }
+            return false
+        }
+        entries.remove(key)?.let { totalChars -= it.length }
+        entries[key] = value
+        totalChars += value.length
+        trimToBudget()
+        return entries[key] === value
+    }
+
+    @Synchronized
+    fun clear() {
+        entries.clear()
+        totalChars = 0
+    }
+
+    private fun trimToBudget() {
+        while (entries.size > 1 && (entries.size > maxEntries || totalChars > maxTotalChars)) {
+            val eldest = entries.entries.firstOrNull() ?: break
+            entries.remove(eldest.key)
+            totalChars -= eldest.value.length
+        }
+    }
+}

@@ -1,1 +1,165 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LioKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBIaWdobGlnaHRNYXRjaGVyVGVzdCB7CiAgICBAVGVzdCBmdW4gbGl0ZXJhbFNwZWNpYWxDaGFyYWN0ZXJzQXJlTm90UmVndWxhckV4cHJlc3Npb25zKCkgewogICAgICAgIHZhbCBtYXRjaGVyID0gSGlnaGxpZ2h0TWF0Y2hlcihsaXN0T2YoSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIlthXS4iKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigyIHRvIDYpLCBtYXRjaGVyLm1hdGNoZXMoInggW2FdLiB5IikubWFwIHsgaXQuc3RhcnQgdG8gaXQuZW5kIH0pCiAgICB9CgogICAgQFRlc3QgZnVuIGJyYWNrZXRNYXRjaGVzS2VlcERlbGltaXRlcnNBbmRVdGYxNk9mZnNldHMoKSB7CiAgICAgICAgdmFsIHJ1bGUgPSBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAi44CMKFte44CNXSop44CNIiwgaXNSZWdleCA9IHRydWUpCiAgICAgICAgdmFsIHRleHQgPSAi8J+YgOOAjOeUsuS5meOAjeWwviIKICAgICAgICB2YWwgZm91bmQgPSBIaWdobGlnaHRNYXRjaGVyKGxpc3RPZihydWxlKSkubWF0Y2hlcyh0ZXh0KS5zaW5nbGUoKQogICAgICAgIGFzc2VydEVxdWFscygyLCBmb3VuZC5zdGFydCkKICAgICAgICBhc3NlcnRFcXVhbHMoIuOAjOeUsuS5meOAjSIsIHRleHQuc3Vic3RyaW5nKGZvdW5kLnN0YXJ0LCBmb3VuZC5lbmQpKQogICAgfQoKICAgIEBUZXN0IGZ1biBvdmVybGFwcGluZ1J1bGVzUmV0YWluVGhlaXJQcmVjZWRlbmNlKCkgewogICAgICAgIHZhbCBhID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gImFiY2QiKQogICAgICAgIHZhbCBiID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gImJjIikKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKGEuaWQsIGIuaWQpLCBIaWdobGlnaHRNYXRjaGVyKGxpc3RPZihhLCBiKSkubWF0Y2hlcygiYWJjZCIpLm1hcCB7IGl0LnJ1bGUuaWQgfSkKICAgIH0KCiAgICBAVGVzdCBmdW4gZGlzYWJsZWRBbmRJbnZhbGlkUnVsZXNEb05vdEJyZWFrVmFsaWRNYXRjaGVzKCkgewogICAgICAgIHZhbCBnb29kID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gImhpdCIpCiAgICAgICAgdmFsIHJ1bGVzID0gbGlzdE9mKGdvb2QuY29weShpZCA9ICJkaXNhYmxlZCIsIGVuYWJsZWQgPSBmYWxzZSksIGdvb2QuY29weShrZXl3b3JkID0gIigiLCBpc1JlZ2V4ID0gdHJ1ZSksIGdvb2QpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihnb29kLmlkKSwgSGlnaGxpZ2h0TWF0Y2hlcihydWxlcykubWF0Y2hlcygiaGl0IikubWFwIHsgaXQucnVsZS5pZCB9KQogICAgfQoKICAgIEBUZXN0IGZ1biBlbXB0eUtleXdvcmRPbmx5TWF0Y2hlc0FuRW50aXJlVGl0bGUoKSB7CiAgICAgICAgdmFsIHRpdGxlID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIiIsIHRpdGxlT25seSA9IHRydWUpCiAgICAgICAgdmFsIG1hdGNoZXIgPSBIaWdobGlnaHRNYXRjaGVyKGxpc3RPZih0aXRsZSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShtYXRjaGVyLm1hdGNoZXMoIuato+aWhyIpLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgbWF0Y2hlci5tYXRjaGVzKCLmoIfpopgiLCB0cnVlKS5zaW5nbGUoKS5lbmQpCiAgICAgICAgYXNzZXJ0Tm90TnVsbChIaWdobGlnaHRNYXRjaGVyLnZhbGlkYXRpb25FcnJvcih0aXRsZS5jb3B5KHRpdGxlT25seSA9IGZhbHNlKSkpCiAgICB9CgogICAgQFRlc3QgZnVuIG11bHRpbGluZVN1cHBvcnRzQW5jaG9yc0FuZE5ld2xpbmVzKCkgewogICAgICAgIHZhbCBydWxlID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIl5hLip6JCIsIGlzUmVnZXggPSB0cnVlLCBpc011bHRpbGluZSA9IHRydWUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJhXG56IiwgSGlnaGxpZ2h0TWF0Y2hlcihsaXN0T2YocnVsZSkpLm1hdGNoZXMoInhcbmFcbnpcbnkiKS5zaW5nbGUoKS5sZXQgewogICAgICAgICAgICAieFxuYVxuelxueSIuc3Vic3RyaW5nKGl0LnN0YXJ0LCBpdC5lbmQpCiAgICAgICAgfSkKICAgIH0KCiAgICBAVGVzdCBmdW4gemVyb1dpZHRoTWF0Y2hlc05ldmVySW5zZXJ0VmlzaWJsZU9yRW1wdHlTcGFucygpIHsKICAgICAgICBhc3NlcnRUcnVlKEhpZ2hsaWdodE1hdGNoZXIobGlzdE9mKEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICJefCQiLCBpc1JlZ2V4ID0gdHJ1ZSkpKS5tYXRjaGVzKCJ0ZXh0IikuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0KHRpbWVvdXQgPSAyMDAwKSBmdW4gcGF0aG9sb2dpY2FsUmVnZXhIYXNBQm91bmRlZENoYXJhY3RlckJ1ZGdldCgpIHsKICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICIoYSspK2IiLCBpc1JlZ2V4ID0gdHJ1ZSkKICAgICAgICBhc3NlcnRUcnVlKEhpZ2hsaWdodE1hdGNoZXIobGlzdE9mKHJ1bGUpKS5tYXRjaGVzKCJhIi5yZXBlYXQoMzBfMDAwKSkuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0KHRpbWVvdXQgPSAyMDAwKSBmdW4gYW1iaWd1b3VzRmFpbGluZ01hdGNoU3RvcHNJbnNpZGVUaGVFbmdpbmUoKSB7CiAgICAgICAgdmFsIHJ1bGUgPSBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAiXihhfGFhKSskIiwgaXNSZWdleCA9IHRydWUpCiAgICAgICAgdmFsIG1hdGNoZXIgPSBIaWdobGlnaHRNYXRjaGVyKGxpc3RPZihydWxlKSkKICAgICAgICBhc3NlcnRUcnVlKG1hdGNoZXIubWF0Y2hlcygiYSIucmVwZWF0KDMwXzAwMCkgKyAiISIpLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMywgbWF0Y2hlci5tYXRjaGVzKCJhYWEiKS5zaW5nbGUoKS5lbmQpCiAgICB9CgogICAgQFRlc3QgZnVuIGxvb2thcm91bmRzTmFtZWRHcm91cHNBbmRCYWNrcmVmZXJlbmNlc0tlZXBDaGluZXNlQW5kRW1vamlPZmZzZXRzKCkgewogICAgICAgIHZhbCB0ZXh0ID0gIvCfmIDliY3nlLLkuZnnlLLkuZnlkI4g8J+YgOWJjeeUsuS5meeUsuS5meWQjiIKICAgICAgICB2YWwgZXhwcmVzc2lvbiA9ICIoPzw95YmNKSg/PHdvcmQ+55Sy5LmZKVxcazx3b3JkPig/PeWQjikiCiAgICAgICAgdmFsIG1hdGNoZXMgPSBIaWdobGlnaHRNYXRjaGVyKGxpc3RPZihIaWdobGlnaHRSdWxlKGtleXdvcmQgPSBleHByZXNzaW9uLCBpc1JlZ2V4ID0gdHJ1ZSkpKS5tYXRjaGVzKHRleHQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigzIHRvIDcsIDEyIHRvIDE2KSwgbWF0Y2hlcy5tYXAgeyBpdC5zdGFydCB0byBpdC5lbmQgfSkKICAgICAgICBhc3NlcnRUcnVlKG1hdGNoZXMuYWxsIHsgdGV4dC5zdWJzdHJpbmcoaXQuc3RhcnQsIGl0LmVuZCkgPT0gIueUsuS5meeUsuS5mSIgfSkKICAgIH0KCiAgICBAVGVzdCBmdW4gcmVnZXhRdW90ZXNVbmljb2RlUHJvcGVydGllc0FuZE1vZGVybkVzY2FwZXNSZW1haW5Vc2FibGUoKSB7CiAgICAgICAgZm9yIChleHByZXNzaW9uIGluIGxpc3RPZigiXFxwe0lzSGFufSsiLCAiXFxwe3NjPUhhbn0rIiwgIlxccHtzY3JpcHQ9SGFufSsiKSkgewogICAgICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9IGV4cHJlc3Npb24sIGlzUmVnZXggPSB0cnVlKQogICAgICAgICAgICBhc3NlcnROdWxsKEhpZ2hsaWdodE1hdGNoZXIudmFsaWRhdGlvbkVycm9yKHJ1bGUpKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDIgdG8gNCksIEhpZ2hsaWdodE1hdGNoZXIobGlzdE9mKHJ1bGUpKS5tYXRjaGVzKCLwn5iA55Sy5LmZYSIpLm1hcCB7IGl0LnN0YXJ0IHRvIGl0LmVuZCB9KQogICAgICAgIH0KICAgICAgICB2YWwgcXVvdGVkID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIlxcUVthXS5cXEUiLCBpc1JlZ2V4ID0gdHJ1ZSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDIgdG8gNiksIEhpZ2hsaWdodE1hdGNoZXIobGlzdE9mKHF1b3RlZCkpLm1hdGNoZXMoInggW2FdLiB5IikubWFwIHsgaXQuc3RhcnQgdG8gaXQuZW5kIH0pCiAgICAgICAgdmFsIG5ld2xpbmUgPSBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAi55SyXFxS5LmZIiwgaXNSZWdleCA9IHRydWUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQsIEhpZ2hsaWdodE1hdGNoZXIobGlzdE9mKG5ld2xpbmUpKS5tYXRjaGVzKCLnlLJcclxu5LmZIikuc2luZ2xlKCkuZW5kKQogICAgICAgIHZhbCBlbW9qaSA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICJcXHh7MWY2MDB9IiwgaXNSZWdleCA9IHRydWUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigxIHRvIDMpLCBIaWdobGlnaHRNYXRjaGVyKGxpc3RPZihlbW9qaSkpLm1hdGNoZXMoIueUsvCfmIDkuZkiKS5tYXAgeyBpdC5zdGFydCB0byBpdC5lbmQgfSkKICAgIH0KCiAgICBAVGVzdCBmdW4gcHJvcGVydHlBbGlhc2VzSW5zaWRlUXVvdGVzQW5kRXNjYXBlZEJhY2tzbGFzaGVzUmVtYWluTGl0ZXJhbCgpIHsKICAgICAgICBmb3IgKGV4cHJlc3Npb24gaW4gbGlzdE9mKCJcXFFcXHB7SXNIYW59XFxFIiwgIlxcXFxwXFx7SXNIYW5cXH0iKSkgewogICAgICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9IGV4cHJlc3Npb24sIGlzUmVnZXggPSB0cnVlKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoOSwgSGlnaGxpZ2h0TWF0Y2hlcihsaXN0T2YocnVsZSkpLm1hdGNoZXMoIlxccHtJc0hhbn0iKS5zaW5nbGUoKS5lbmQpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBlbXB0eU1hdGNoZXNBZHZhbmNlT3Zlcldob2xlRW1vamlBbmREb05vdExvc2VGb2xsb3dpbmdNYXRjaGVzKCkgewogICAgICAgIHZhbCBydWxlID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIig/PfCfmIApfOeUsiIsIGlzUmVnZXggPSB0cnVlKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMiB0byAzLCA1IHRvIDYpLCBIaWdobGlnaHRNYXRjaGVyKGxpc3RPZihydWxlKSkubWF0Y2hlcygi8J+YgOeUsvCfmIDnlLIiKS5tYXAgeyBpdC5zdGFydCB0byBpdC5lbmQgfSkKICAgIH0KCiAgICBAVGVzdCBmdW4gaW5saW5lRmxhZ3NBbmRQb3NzZXNzaXZlQ2hhcmFjdGVyQ2xhc3NJbnRlcnNlY3Rpb25zQXJlUHJlc2VydmVkKCkgewogICAgICAgIHZhbCBydWxlID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIig/aW0pXlthLXomJlteYWJdXSsrJCIsIGlzUmVnZXggPSB0cnVlKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMyB0byA2KSwgSGlnaGxpZ2h0TWF0Y2hlcihsaXN0T2YocnVsZSkpLm1hdGNoZXMoImFiXG5DREVcbmZhYiIpLm1hcCB7IGl0LnN0YXJ0IHRvIGl0LmVuZCB9KQogICAgfQoKICAgIEBUZXN0IGZ1biBjaGFwdGVySW5pdGlhbFJ1bGVTdXBwb3J0c0l0c09yaWdpbmFsVmFyaWFibGVMZW5ndGhMb29rYmVoaW5kKCkgewogICAgICAgIHZhbCBleHByZXNzaW9uID0gIl4oPzw956ysWzAtOembtuS4gOS6jOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgeeZvuWNg10r56ugXFxzKVteXFxzXXsxfSIKICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9IGV4cHJlc3Npb24sIGlzUmVnZXggPSB0cnVlLCBpc011bHRpbGluZSA9IHRydWUpCiAgICAgICAgYXNzZXJ0TnVsbChIaWdobGlnaHRNYXRjaGVyLnZhbGlkYXRpb25FcnJvcihydWxlKSkKICAgICAgICB2YWwgdGV4dCA9ICLwn5iAXG7nrKzljYHkuoznq6Bcbuato+aWh+WJjeWHoOS4quWtl1xu56ysMTAz56ugXG7lho3mrKHlvIDlp4siCiAgICAgICAgdmFsIGZvdW5kID0gSGlnaGxpZ2h0TWF0Y2hlcihsaXN0T2YocnVsZSkpLm1hdGNoZXModGV4dCkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCLmraMiLCAi5YaNIiksIGZvdW5kLm1hcCB7IHRleHQuc3Vic3RyaW5nKGl0LnN0YXJ0LCBpdC5lbmQpIH0pCiAgICB9CgogICAgQFRlc3QgZnVuIGNoYXB0ZXJUaXRsZUxvb2tiZWhpbmRNYXRjaGVzVGhlUmVxdWVzdGVkSW5pdGlhbHNXaXRob3V0Q2hhbmdpbmdUZXh0KCkgewogICAgICAgIHZhbCBleHByZXNzaW9uID0gIl4oPzw956ysWzAtOembtuS4gOS6jOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgeeZvuWNg10r56ugXFxzKy4qP1xcblxccyopW15cXHNdezJ9IgogICAgICAgIHZhbCBydWxlID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gZXhwcmVzc2lvbiwgaXNSZWdleCA9IHRydWUsIGlzTXVsdGlsaW5lID0gdHJ1ZSkKICAgICAgICB2YWwgdGV4dCA9ICLwn5iAXG7nrKzljYHkuoznq6Ag5paw55qE5pWF5LqLXG7mraPmlofnrKzkuIDmrrVcbuS4i+S4gOautSIKICAgICAgICB2YWwgZm91bmQgPSBIaWdobGlnaHRNYXRjaGVyKGxpc3RPZihydWxlKSkubWF0Y2hlcyh0ZXh0KQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoIuato+aWhyIsICLkuIvkuIAiKSwgZm91bmQubWFwIHsgdGV4dC5zdWJzdHJpbmcoaXQuc3RhcnQsIGl0LmVuZCkgfSkKICAgIH0KCiAgICBAVGVzdCBmdW4gdmFyaWFibGVMb29rYmVoaW5kc0RvTm90Q29uc3VtZVRleHRPclNraXBPdmVybGFwcGluZ0NhbmRpZGF0ZXMoKSB7CiAgICAgICAgdmFsIGV4cHJlc3Npb25zID0gbGlzdE9mKCIoPzw9YSspYSIsICIoPzwhYSspYSIsICIoPzw9YSspKD88IWJhKylhIikKICAgICAgICB2YWwgdGV4dCA9ICJhYWFhIGJhYSBjYWEiCiAgICAgICAgZm9yIChleHByZXNzaW9uIGluIGV4cHJlc3Npb25zKSB7CiAgICAgICAgICAgIHZhbCBleHBlY3RlZCA9IGphdmEudXRpbC5yZWdleC5QYXR0ZXJuLmNvbXBpbGUoZXhwcmVzc2lvbikubWF0Y2hlcih0ZXh0KQogICAgICAgICAgICB2YWwgcmFuZ2VzID0gYnVpbGRMaXN0IHsgd2hpbGUgKGV4cGVjdGVkLmZpbmQoKSkgYWRkKGV4cGVjdGVkLnN0YXJ0KCkgdG8gZXhwZWN0ZWQuZW5kKCkpIH0KICAgICAgICAgICAgdmFsIHJ1bGUgPSBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSBleHByZXNzaW9uLCBpc1JlZ2V4ID0gdHJ1ZSkKICAgICAgICAgICAgYXNzZXJ0TnVsbChIaWdobGlnaHRNYXRjaGVyLnZhbGlkYXRpb25FcnJvcihydWxlKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGV4cHJlc3Npb24sIHJhbmdlcywgSGlnaGxpZ2h0TWF0Y2hlcihsaXN0T2YocnVsZSkpLm1hdGNoZXModGV4dCkubWFwIHsgaXQuc3RhcnQgdG8gaXQuZW5kIH0pCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biB2YXJpYWJsZUxvb2tiZWhpbmRBc3NlcnRpb25zU2VlVGhlQ29tcGxldGVJbnB1dCgpIHsKICAgICAgICBmb3IgKGV4cHJlc3Npb24gaW4gbGlzdE9mKCIoPzw9YSsoPz1iKSliIiwgIig/PD1hK1xcYiliIiwgIig/PD1hKyQpYiIpKSB7CiAgICAgICAgICAgIHZhbCB0ZXh0ID0gImFhYWFiIGFhYWIiCiAgICAgICAgICAgIHZhbCBleHBlY3RlZCA9IGphdmEudXRpbC5yZWdleC5QYXR0ZXJuLmNvbXBpbGUoZXhwcmVzc2lvbikubWF0Y2hlcih0ZXh0KQogICAgICAgICAgICB2YWwgcmFuZ2VzID0gYnVpbGRMaXN0IHsgd2hpbGUgKGV4cGVjdGVkLmZpbmQoKSkgYWRkKGV4cGVjdGVkLnN0YXJ0KCkgdG8gZXhwZWN0ZWQuZW5kKCkpIH0KICAgICAgICAgICAgdmFsIHJ1bGUgPSBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSBleHByZXNzaW9uLCBpc1JlZ2V4ID0gdHJ1ZSkKICAgICAgICAgICAgYXNzZXJ0TnVsbChIaWdobGlnaHRNYXRjaGVyLnZhbGlkYXRpb25FcnJvcihydWxlKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGV4cHJlc3Npb24sIHJhbmdlcywgSGlnaGxpZ2h0TWF0Y2hlcihsaXN0T2YocnVsZSkpLm1hdGNoZXModGV4dCkubWFwIHsgaXQuc3RhcnQgdG8gaXQuZW5kIH0pCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0KHRpbWVvdXQgPSAyMDAwKSBmdW4gdmFyaWFibGVMb29rYmVoaW5kVXNlc1RoZVNhbWVFeGVjdXRpb25EZWFkbGluZSgpIHsKICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICIoPzw9KD86YXxhYSkrKWIiLCBpc1JlZ2V4ID0gdHJ1ZSkKICAgICAgICBhc3NlcnROdWxsKEhpZ2hsaWdodE1hdGNoZXIudmFsaWRhdGlvbkVycm9yKHJ1bGUpKQogICAgICAgIHZhbCBtYXRjaGVyID0gSGlnaGxpZ2h0TWF0Y2hlcihsaXN0T2YocnVsZSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShtYXRjaGVyLm1hdGNoZXMoImEiLnJlcGVhdCgzMF8wMDApICsgIiFiIikuaXNFbXB0eSgpKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMSB0byAyKSwgbWF0Y2hlci5tYXRjaGVzKCJhYiIpLm1hcCB7IGl0LnN0YXJ0IHRvIGl0LmVuZCB9KQogICAgfQoKICAgIEBUZXN0KHRpbWVvdXQgPSAyMDAwKSBmdW4gbWFueUNoZWFwRmFpbGVkU3RhcnRzQ2Fubm90QnlwYXNzVGhlU2VhcmNoRGVhZGxpbmUoKSB7CiAgICAgICAgdmFsIHJ1bGUgPSBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAiYXsyMDAwfVtiY10iLCBpc1JlZ2V4ID0gdHJ1ZSkKICAgICAgICB2YWwgbWF0Y2hlciA9IEhpZ2hsaWdodE1hdGNoZXIobGlzdE9mKHJ1bGUpKQogICAgICAgIGFzc2VydFRydWUobWF0Y2hlci5tYXRjaGVzKCJhIi5yZXBlYXQoMjAwXzAwMCkpLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDAgdG8gMjAwMSksIG1hdGNoZXIubWF0Y2hlcygiYSIucmVwZWF0KDIwMDApICsgImIiKS5tYXAgeyBpdC5zdGFydCB0byBpdC5lbmQgfSkKICAgIH0KCiAgICBAVGVzdCBmdW4gc2Nhbm5pbmdCYXRjaGVzUHJlc2VydmVDb21wbGV0ZU1hdGNoZXNBbmRVbmljb2RlQm91bmRhcmllcygpIHsKICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICLjgIwuKj/jgI0iLCBpc1JlZ2V4ID0gdHJ1ZSkKICAgICAgICB2YWwgdGV4dCA9ICLwn5iAIi5yZXBlYXQoOCkgKyAi44CMIiArICLnlLLkuZkiLnJlcGVhdCgxMDAwKSArICLjgI0iCiAgICAgICAgdmFsIGZvdW5kID0gSGlnaGxpZ2h0TWF0Y2hlcihsaXN0T2YocnVsZSkpLm1hdGNoZXModGV4dCkuc2luZ2xlKCkKICAgICAgICBhc3NlcnRFcXVhbHMoMTYsIGZvdW5kLnN0YXJ0KQogICAgICAgIGFzc2VydEVxdWFscyh0ZXh0Lmxlbmd0aCwgZm91bmQuZW5kKQogICAgICAgIGFzc2VydEVxdWFscygi44CMIiArICLnlLLkuZkiLnJlcGVhdCgxMDAwKSArICLjgI0iLCB0ZXh0LnN1YnN0cmluZyhmb3VuZC5zdGFydCwgZm91bmQuZW5kKSkKICAgIH0KfQo=
+package io.legado.app.help.book.highlight
+
+import org.junit.Assert.*
+import org.junit.Test
+
+class HighlightMatcherTest {
+    @Test fun literalSpecialCharactersAreNotRegularExpressions() {
+        val matcher = HighlightMatcher(listOf(HighlightRule(keyword = "[a].")))
+        assertEquals(listOf(2 to 6), matcher.matches("x [a]. y").map { it.start to it.end })
+    }
+
+    @Test fun bracketMatchesKeepDelimitersAndUtf16Offsets() {
+        val rule = HighlightRule(keyword = "「([^」]*)」", isRegex = true)
+        val text = "😀「甲乙」尾"
+        val found = HighlightMatcher(listOf(rule)).matches(text).single()
+        assertEquals(2, found.start)
+        assertEquals("「甲乙」", text.substring(found.start, found.end))
+    }
+
+    @Test fun overlappingRulesRetainTheirPrecedence() {
+        val a = HighlightRule(keyword = "abcd")
+        val b = HighlightRule(keyword = "bc")
+        assertEquals(listOf(a.id, b.id), HighlightMatcher(listOf(a, b)).matches("abcd").map { it.rule.id })
+    }
+
+    @Test fun disabledAndInvalidRulesDoNotBreakValidMatches() {
+        val good = HighlightRule(keyword = "hit")
+        val rules = listOf(good.copy(id = "disabled", enabled = false), good.copy(keyword = "(", isRegex = true), good)
+        assertEquals(listOf(good.id), HighlightMatcher(rules).matches("hit").map { it.rule.id })
+    }
+
+    @Test fun emptyKeywordOnlyMatchesAnEntireTitle() {
+        val title = HighlightRule(keyword = "", titleOnly = true)
+        val matcher = HighlightMatcher(listOf(title))
+        assertTrue(matcher.matches("正文").isEmpty())
+        assertEquals(2, matcher.matches("标题", true).single().end)
+        assertNotNull(HighlightMatcher.validationError(title.copy(titleOnly = false)))
+    }
+
+    @Test fun multilineSupportsAnchorsAndNewlines() {
+        val rule = HighlightRule(keyword = "^a.*z$", isRegex = true, isMultiline = true)
+        assertEquals("a\nz", HighlightMatcher(listOf(rule)).matches("x\na\nz\ny").single().let {
+            "x\na\nz\ny".substring(it.start, it.end)
+        })
+    }
+
+    @Test fun zeroWidthMatchesNeverInsertVisibleOrEmptySpans() {
+        assertTrue(HighlightMatcher(listOf(HighlightRule(keyword = "^|$", isRegex = true))).matches("text").isEmpty())
+    }
+
+    @Test(timeout = 2000) fun pathologicalRegexHasABoundedCharacterBudget() {
+        val rule = HighlightRule(keyword = "(a+)+b", isRegex = true)
+        assertTrue(HighlightMatcher(listOf(rule)).matches("a".repeat(30_000)).isEmpty())
+    }
+
+    @Test(timeout = 2000) fun ambiguousFailingMatchStopsInsideTheEngine() {
+        val rule = HighlightRule(keyword = "^(a|aa)+$", isRegex = true)
+        val matcher = HighlightMatcher(listOf(rule))
+        assertTrue(matcher.matches("a".repeat(30_000) + "!").isEmpty())
+        assertEquals(3, matcher.matches("aaa").single().end)
+    }
+
+    @Test fun lookaroundsNamedGroupsAndBackreferencesKeepChineseAndEmojiOffsets() {
+        val text = "😀前甲乙甲乙后 😀前甲乙甲乙后"
+        val expression = "(?<=前)(?<word>甲乙)\\k<word>(?=后)"
+        val matches = HighlightMatcher(listOf(HighlightRule(keyword = expression, isRegex = true))).matches(text)
+        assertEquals(listOf(3 to 7, 12 to 16), matches.map { it.start to it.end })
+        assertTrue(matches.all { text.substring(it.start, it.end) == "甲乙甲乙" })
+    }
+
+    @Test fun regexQuotesUnicodePropertiesAndModernEscapesRemainUsable() {
+        for (expression in listOf("\\p{IsHan}+", "\\p{sc=Han}+", "\\p{script=Han}+")) {
+            val rule = HighlightRule(keyword = expression, isRegex = true)
+            assertNull(HighlightMatcher.validationError(rule))
+            assertEquals(listOf(2 to 4), HighlightMatcher(listOf(rule)).matches("😀甲乙a").map { it.start to it.end })
+        }
+        val quoted = HighlightRule(keyword = "\\Q[a].\\E", isRegex = true)
+        assertEquals(listOf(2 to 6), HighlightMatcher(listOf(quoted)).matches("x [a]. y").map { it.start to it.end })
+        val newline = HighlightRule(keyword = "甲\\R乙", isRegex = true)
+        assertEquals(4, HighlightMatcher(listOf(newline)).matches("甲\r\n乙").single().end)
+        val emoji = HighlightRule(keyword = "\\x{1f600}", isRegex = true)
+        assertEquals(listOf(1 to 3), HighlightMatcher(listOf(emoji)).matches("甲😀乙").map { it.start to it.end })
+    }
+
+    @Test fun propertyAliasesInsideQuotesAndEscapedBackslashesRemainLiteral() {
+        for (expression in listOf("\\Q\\p{IsHan}\\E", "\\\\p\\{IsHan\\}")) {
+            val rule = HighlightRule(keyword = expression, isRegex = true)
+            assertEquals(9, HighlightMatcher(listOf(rule)).matches("\\p{IsHan}").single().end)
+        }
+    }
+
+    @Test fun emptyMatchesAdvanceOverWholeEmojiAndDoNotLoseFollowingMatches() {
+        val rule = HighlightRule(keyword = "(?=😀)|甲", isRegex = true)
+        assertEquals(listOf(2 to 3, 5 to 6), HighlightMatcher(listOf(rule)).matches("😀甲😀甲").map { it.start to it.end })
+    }
+
+    @Test fun inlineFlagsAndPossessiveCharacterClassIntersectionsArePreserved() {
+        val rule = HighlightRule(keyword = "(?im)^[a-z&&[^ab]]++$", isRegex = true)
+        assertEquals(listOf(3 to 6), HighlightMatcher(listOf(rule)).matches("ab\nCDE\nfab").map { it.start to it.end })
+    }
+
+    @Test fun chapterInitialRuleSupportsItsOriginalVariableLengthLookbehind() {
+        val expression = "^(?<=第[0-9零一二三四五六七八九十百千]+章\\s)[^\\s]{1}"
+        val rule = HighlightRule(keyword = expression, isRegex = true, isMultiline = true)
+        assertNull(HighlightMatcher.validationError(rule))
+        val text = "😀\n第十二章\n正文前几个字\n第103章\n再次开始"
+        val found = HighlightMatcher(listOf(rule)).matches(text)
+        assertEquals(listOf("正", "再"), found.map { text.substring(it.start, it.end) })
+    }
+
+    @Test fun chapterTitleLookbehindMatchesTheRequestedInitialsWithoutChangingText() {
+        val expression = "^(?<=第[0-9零一二三四五六七八九十百千]+章\\s+.*?\\n\\s*)[^\\s]{2}"
+        val rule = HighlightRule(keyword = expression, isRegex = true, isMultiline = true)
+        val text = "😀\n第十二章 新的故事\n正文第一段\n下一段"
+        val found = HighlightMatcher(listOf(rule)).matches(text)
+        assertEquals(listOf("正文", "下一"), found.map { text.substring(it.start, it.end) })
+    }
+
+    @Test fun variableLookbehindsDoNotConsumeTextOrSkipOverlappingCandidates() {
+        val expressions = listOf("(?<=a+)a", "(?<!a+)a", "(?<=a+)(?<!ba+)a")
+        val text = "aaaa baa caa"
+        for (expression in expressions) {
+            val expected = java.util.regex.Pattern.compile(expression).matcher(text)
+            val ranges = buildList { while (expected.find()) add(expected.start() to expected.end()) }
+            val rule = HighlightRule(keyword = expression, isRegex = true)
+            assertNull(HighlightMatcher.validationError(rule))
+            assertEquals(expression, ranges, HighlightMatcher(listOf(rule)).matches(text).map { it.start to it.end })
+        }
+    }
+
+    @Test fun variableLookbehindAssertionsSeeTheCompleteInput() {
+        for (expression in listOf("(?<=a+(?=b))b", "(?<=a+\\b)b", "(?<=a+$)b")) {
+            val text = "aaaab aaab"
+            val expected = java.util.regex.Pattern.compile(expression).matcher(text)
+            val ranges = buildList { while (expected.find()) add(expected.start() to expected.end()) }
+            val rule = HighlightRule(keyword = expression, isRegex = true)
+            assertNull(HighlightMatcher.validationError(rule))
+            assertEquals(expression, ranges, HighlightMatcher(listOf(rule)).matches(text).map { it.start to it.end })
+        }
+    }
+
+    @Test(timeout = 2000) fun variableLookbehindUsesTheSameExecutionDeadline() {
+        val rule = HighlightRule(keyword = "(?<=(?:a|aa)+)b", isRegex = true)
+        assertNull(HighlightMatcher.validationError(rule))
+        val matcher = HighlightMatcher(listOf(rule))
+        assertTrue(matcher.matches("a".repeat(30_000) + "!b").isEmpty())
+        assertEquals(listOf(1 to 2), matcher.matches("ab").map { it.start to it.end })
+    }
+
+    @Test(timeout = 2000) fun manyCheapFailedStartsCannotBypassTheSearchDeadline() {
+        val rule = HighlightRule(keyword = "a{2000}[bc]", isRegex = true)
+        val matcher = HighlightMatcher(listOf(rule))
+        assertTrue(matcher.matches("a".repeat(200_000)).isEmpty())
+        assertEquals(listOf(0 to 2001), matcher.matches("a".repeat(2000) + "b").map { it.start to it.end })
+    }
+
+    @Test fun scanningBatchesPreserveCompleteMatchesAndUnicodeBoundaries() {
+        val rule = HighlightRule(keyword = "「.*?」", isRegex = true)
+        val text = "😀".repeat(8) + "「" + "甲乙".repeat(1000) + "」"
+        val found = HighlightMatcher(listOf(rule)).matches(text).single()
+        assertEquals(16, found.start)
+        assertEquals(text.length, found.end)
+        assertEquals("「" + "甲乙".repeat(1000) + "」", text.substring(found.start, found.end))
+    }
+}

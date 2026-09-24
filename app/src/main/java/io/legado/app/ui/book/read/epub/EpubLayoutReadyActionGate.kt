@@ -1,1 +1,32 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBjbGFzcyBFcHViTGF5b3V0UmVhZHlBY3Rpb25HYXRlIHsKCiAgICBwcml2YXRlIHZhciBuZXh0UmVnaXN0cmF0aW9uSWQgPSAwTAogICAgcHJpdmF0ZSB2YXIgcGVuZGluZ1JlZ2lzdHJhdGlvbklkOiBMb25nPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGxhdGVzdEFjdGlvbjogKCgpIC0+IFVuaXQpPyA9IG51bGwKCiAgICAvKioKICAgICAqIFN0b3JlcyB0aGUgbGF0ZXN0IGFjdGlvbiBhbmQgcmV0dXJucyBhIHJlZ2lzdHJhdGlvbiBpZCB3aGVuIHRoZSBjYWxsZXIgbXVzdAogICAgICogYXR0YWNoIGEgbmV3IGxheW91dCBjYWxsYmFjay4gQSBudWxsIHJlc3VsdCBtZWFucyBhbiBleGlzdGluZyB2YWxpZCBjYWxsYmFjawogICAgICogd2lsbCBjb25zdW1lIHRoZSByZXBsYWNlbWVudCBhY3Rpb24uCiAgICAgKi8KICAgIGZ1biBzdWJtaXQoYWN0aW9uOiAoKSAtPiBVbml0KTogTG9uZz8gewogICAgICAgIGxhdGVzdEFjdGlvbiA9IGFjdGlvbgogICAgICAgIGlmIChwZW5kaW5nUmVnaXN0cmF0aW9uSWQgIT0gbnVsbCkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgcmVnaXN0cmF0aW9uSWQgPSArK25leHRSZWdpc3RyYXRpb25JZAogICAgICAgIHBlbmRpbmdSZWdpc3RyYXRpb25JZCA9IHJlZ2lzdHJhdGlvbklkCiAgICAgICAgcmV0dXJuIHJlZ2lzdHJhdGlvbklkCiAgICB9CgogICAgZnVuIGNvbnN1bWUocmVnaXN0cmF0aW9uSWQ6IExvbmcpOiAoKCkgLT4gVW5pdCk/IHsKICAgICAgICBpZiAocGVuZGluZ1JlZ2lzdHJhdGlvbklkICE9IHJlZ2lzdHJhdGlvbklkKSByZXR1cm4gbnVsbAogICAgICAgIHBlbmRpbmdSZWdpc3RyYXRpb25JZCA9IG51bGwKICAgICAgICByZXR1cm4gbGF0ZXN0QWN0aW9uLmFsc28geyBsYXRlc3RBY3Rpb24gPSBudWxsIH0KICAgIH0KCiAgICBmdW4gY2FuY2VsKCkgewogICAgICAgIHBlbmRpbmdSZWdpc3RyYXRpb25JZCA9IG51bGwKICAgICAgICBsYXRlc3RBY3Rpb24gPSBudWxsCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+internal class EpubLayoutReadyActionGate {
+
+    private var nextRegistrationId = 0L
+    private var pendingRegistrationId: Long? = null
+    private var latestAction: (() -> Unit)? = null
+
+    /**
+     * Stores the latest action and returns a registration id when the caller must
+     * attach a new layout callback. A null result means an existing valid callback
+     * will consume the replacement action.
+     */
+    fun submit(action: () -> Unit): Long? {
+        latestAction = action
+        if (pendingRegistrationId != null) return null
+        val registrationId = ++nextRegistrationId
+        pendingRegistrationId = registrationId
+        return registrationId
+    }
+
+    fun consume(registrationId: Long): (() -> Unit)? {
+        if (pendingRegistrationId != registrationId) return null
+        pendingRegistrationId = null
+        return latestAction.also { latestAction = null }
+    }
+
+    fun cancel() {
+        pendingRegistrationId = null
+        latestAction = null
+    }
+}

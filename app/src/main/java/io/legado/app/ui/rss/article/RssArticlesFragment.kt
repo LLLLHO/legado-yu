@@ -1,1 +1,310 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5hcnRpY2xlCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LnJlcy5Db25maWd1cmF0aW9uCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3QKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZHguZnJhZ21lbnQuYXBwLnZpZXdNb2RlbHMKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5MaWZlY3ljbGUKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5saWZlY3ljbGVTY29wZQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLnJlcGVhdE9uTGlmZWN5Y2xlCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuVmlld01vZGVsUHJvdmlkZXIKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuRGlmZlV0aWwKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuR3JpZExheW91dE1hbmFnZXIKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuTGluZWFyTGF5b3V0TWFuYWdlcgppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5SZWN5Y2xlclZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLlZNQmFzZUZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUnNzQXJ0aWNsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5GcmFnbWVudFJzc0FydGljbGVzQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5WaWV3TG9hZE1vcmVCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAud2ViVmlldy5XZWJWaWV3UG9vbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYWNjZW50Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnByaW1hcnlDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5yc3MucmVhZC5SZWFkUnNzCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5yZWN5Y2xlci5Mb2FkTW9yZVZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnJlY3ljbGVyLlZlcnRpY2FsRGl2aWRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hcHBseU1haW5Cb3R0b21CYXJQYWRkaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRwVG9QeAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zZXRFZGdlRWZmZWN0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlld2JpbmRpbmdkZWxlZ2F0ZS52aWV3QmluZGluZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzLklPCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuSm9iCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuY2FuY2VsCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmNhdGNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5mbG93T24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKCmNsYXNzIFJzc0FydGljbGVzRnJhZ21lbnQoKSA6IFZNQmFzZUZyYWdtZW50PFJzc0FydGljbGVzVmlld01vZGVsPihSLmxheW91dC5mcmFnbWVudF9yc3NfYXJ0aWNsZXMpLAogICAgQmFzZVJzc0FydGljbGVzQWRhcHRlci5DYWxsQmFjayB7CgogICAgY29uc3RydWN0b3Ioc29ydE5hbWU6IFN0cmluZywgc29ydFVybDogU3RyaW5nLCBzZWFyY2hLZXk6IFN0cmluZz8pIDogdGhpcygpIHsKICAgICAgICBhcmd1bWVudHMgPSBCdW5kbGUoKS5hcHBseSB7CiAgICAgICAgICAgIHB1dFN0cmluZygic29ydE5hbWUiLCBzb3J0TmFtZSkKICAgICAgICAgICAgcHV0U3RyaW5nKCJzb3J0VXJsIiwgc29ydFVybCkKICAgICAgICAgICAgcHV0U3RyaW5nKCJzZWFyY2hLZXkiLCBzZWFyY2hLZXkpCiAgICAgICAgfQogICAgfQogICAgcHJpdmF0ZSB2YXIgaXNSZXN1bWVkID0gZmFsc2UKCiAgICBwcml2YXRlIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKEZyYWdtZW50UnNzQXJ0aWNsZXNCaW5kaW5nOjpiaW5kKQogICAgcHJpdmF0ZSB2YWwgYWN0aXZpdHlWaWV3TW9kZWwgYnkgbGF6eShMYXp5VGhyZWFkU2FmZXR5TW9kZS5OT05FKSB7CiAgICAgICAgVmlld01vZGVsUHJvdmlkZXIocGFyZW50RnJhZ21lbnQgPzogcmVxdWlyZUFjdGl2aXR5KCkpW1Jzc1NvcnRWaWV3TW9kZWw6OmNsYXNzLmphdmFdCiAgICB9CiAgICBvdmVycmlkZSB2YWwgdmlld01vZGVsIGJ5IHZpZXdNb2RlbHM8UnNzQXJ0aWNsZXNWaWV3TW9kZWw+KCkKICAgIHByaXZhdGUgdmFsIGlzUHJlbG9hZCBieSBsYXp5IHsgYWN0aXZpdHlWaWV3TW9kZWwucnNzU291cmNlPy5wcmVsb2FkID86IGZhbHNlIH0KICAgIHByaXZhdGUgdmFsIG9yaWVudGF0aW9uIGJ5IGxhenkgeyByZXNvdXJjZXMuY29uZmlndXJhdGlvbi5vcmllbnRhdGlvbiB9CiAgICBwcml2YXRlIHZhbCBhZGFwdGVyOiBCYXNlUnNzQXJ0aWNsZXNBZGFwdGVyPCo+IGJ5IGxhenkgewogICAgICAgIHdoZW4gKGFjdGl2aXR5Vmlld01vZGVsLmFydGljbGVTdHlsZSkgewogICAgICAgICAgICAxIC0+IFJzc0FydGljbGVzQWRhcHRlcjEocmVxdWlyZUNvbnRleHQoKSwgdGhpc0BSc3NBcnRpY2xlc0ZyYWdtZW50KQogICAgICAgICAgICAyIC0+IFJzc0FydGljbGVzQWRhcHRlcjIocmVxdWlyZUNvbnRleHQoKSwgdGhpc0BSc3NBcnRpY2xlc0ZyYWdtZW50KQogICAgICAgICAgICA0IC0+IFJzc0FydGljbGVzQWRhcHRlcjQocmVxdWlyZUNvbnRleHQoKSwgdGhpc0BSc3NBcnRpY2xlc0ZyYWdtZW50KQogICAgICAgICAgICAzIC0+IFJzc0FydGljbGVzQWRhcHRlcjMocmVxdWlyZUNvbnRleHQoKSwgdGhpc0BSc3NBcnRpY2xlc0ZyYWdtZW50KQogICAgICAgICAgICBlbHNlIC0+IFJzc0FydGljbGVzQWRhcHRlcihyZXF1aXJlQ29udGV4dCgpLCB0aGlzQFJzc0FydGljbGVzRnJhZ21lbnQpCiAgICAgICAgfQogICAgfQogICAgcHJpdmF0ZSB2YWwgbG9hZE1vcmVWaWV3OiBMb2FkTW9yZVZpZXcgYnkgbGF6eSB7CiAgICAgICAgTG9hZE1vcmVWaWV3KHJlcXVpcmVDb250ZXh0KCkpCiAgICB9CiAgICBwcml2YXRlIHZhciBhcnRpY2xlc0Zsb3dKb2I6IEpvYj8gPSBudWxsCiAgICBvdmVycmlkZSB2YWwgaXNHcmlkTGF5b3V0OiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBhY3Rpdml0eVZpZXdNb2RlbC5hcnRpY2xlU3R5bGUgPT0gMgogICAgcHJpdmF0ZSB2YXIgZnVsbFJlZnJlc2ggPSB0cnVlCiAgICBwcml2YXRlIHZhciB0b3BPdmVybGF5U3BhY2UgPSAwCiAgICBwcml2YXRlIHZhciB0b3BPdmVybGF5RW5hYmxlZCA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBleHRlcm5hbFJlZnJlc2hGaW5pc2g6ICgoKSAtPiBVbml0KT8gPSBudWxsCiAgICBwcml2YXRlIHZhbCBlbWJlZGRlZEluTW9kZXJuUnNzOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBwYXJlbnRGcmFnbWVudCBpcyBpby5sZWdhZG8uYXBwLnVpLm1haW4ucnNzLlJzc0ZyYWdtZW50CgogICAgb3ZlcnJpZGUgZnVuIG9uRnJhZ21lbnRDcmVhdGVkKHZpZXc6IFZpZXcsIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIHZpZXdNb2RlbC5pbml0KGFyZ3VtZW50cykKICAgICAgICBpbml0VmlldygpCiAgICAgICAgaW5pdERhdGEoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGluaXRWaWV3KCkgPSBiaW5kaW5nLnJ1biB7CiAgICAgICAgcmVmcmVzaExheW91dC5zZXRDb2xvclNjaGVtZUNvbG9ycyhhY2NlbnRDb2xvcikKICAgICAgICBpZiAoZW1iZWRkZWRJbk1vZGVyblJzcykgewogICAgICAgICAgICByZWZyZXNoTGF5b3V0LmlzRW5hYmxlZCA9IGZhbHNlCiAgICAgICAgfQogICAgICAgIHJlY3ljbGVyVmlldy5zZXRFZGdlRWZmZWN0Q29sb3IocHJpbWFyeUNvbG9yKQogICAgICAgIHJlY3ljbGVyVmlldy5hcHBseU1haW5Cb3R0b21CYXJQYWRkaW5nKHdpdGhJbml0aWFsUGFkZGluZyA9IHRydWUpCiAgICAgICAgbG9hZE1vcmVWaWV3LnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIGlmICghbG9hZE1vcmVWaWV3LmlzTG9hZGluZykgewogICAgICAgICAgICAgICAgc2Nyb2xsVG9Cb3R0b20odHJ1ZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB2YWwgbGF5b3V0TWFuYWdlciA9IHdoZW4gKGFjdGl2aXR5Vmlld01vZGVsLmFydGljbGVTdHlsZSkgewogICAgICAgICAgICAzIC0+IHsKICAgICAgICAgICAgICAgIHJlY3ljbGVyVmlldy5zZXRQYWRkaW5nKDAsIDAsIDAsIDApCiAgICAgICAgICAgICAgICByZWN5Y2xlclZpZXcuYWRkSXRlbURlY29yYXRpb24ob2JqZWN0IDogUmVjeWNsZXJWaWV3Lkl0ZW1EZWNvcmF0aW9uKCkgewogICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBnZXRJdGVtT2Zmc2V0cygKICAgICAgICAgICAgICAgICAgICAgICAgb3V0UmVjdDogUmVjdCwKICAgICAgICAgICAgICAgICAgICAgICAgdmlldzogVmlldywKICAgICAgICAgICAgICAgICAgICAgICAgcGFyZW50OiBSZWN5Y2xlclZpZXcsCiAgICAgICAgICAgICAgICAgICAgICAgIHN0YXRlOiBSZWN5Y2xlclZpZXcuU3RhdGUKICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHNwYWNlID0gcmVzb3VyY2VzLmdldERpbWVuc2lvblBpeGVsU2l6ZShSLmRpbWVuLndhdGVyZmFsbF9jYXJkX2dhcCkKICAgICAgICAgICAgICAgICAgICAgICAgb3V0UmVjdC5zZXQoc3BhY2UsIHNwYWNlLCBzcGFjZSwgc3BhY2UpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgIHJlY3ljbGVyVmlldy5pdGVtQW5pbWF0b3IgPSBudWxsCiAgICAgICAgICAgICAgICBpZiAob3JpZW50YXRpb24gPT0gQ29uZmlndXJhdGlvbi5PUklFTlRBVElPTl9MQU5EU0NBUEUpIHsgLy/mqKrlsY/kuInliJcKICAgICAgICAgICAgICAgICAgICBHcmlkTGF5b3V0TWFuYWdlcihyZXF1aXJlQ29udGV4dCgpLCAzKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBHcmlkTGF5b3V0TWFuYWdlcihyZXF1aXJlQ29udGV4dCgpLCAyKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIDIgLT4gewogICAgICAgICAgICAgICAgcmVjeWNsZXJWaWV3LnNldFBhZGRpbmcoMCwgMCwgMCwgMCkKICAgICAgICAgICAgICAgIEdyaWRMYXlvdXRNYW5hZ2VyKHJlcXVpcmVDb250ZXh0KCksIDIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgNCAtPiB7CiAgICAgICAgICAgICAgICByZWN5Y2xlclZpZXcuc2V0UGFkZGluZygwLCAwLCAwLCAwKQogICAgICAgICAgICAgICAgR3JpZExheW91dE1hbmFnZXIocmVxdWlyZUNvbnRleHQoKSwgMykKICAgICAgICAgICAgfQogICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgIHJlY3ljbGVyVmlldy5hZGRJdGVtRGVjb3JhdGlvbihWZXJ0aWNhbERpdmlkZXIocmVxdWlyZUNvbnRleHQoKSkpCiAgICAgICAgICAgICAgICBMaW5lYXJMYXlvdXRNYW5hZ2VyKHJlcXVpcmVDb250ZXh0KCkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmVjeWNsZXJWaWV3LmxheW91dE1hbmFnZXIgPSBsYXlvdXRNYW5hZ2VyCiAgICAgICAgcmVjeWNsZXJWaWV3LmFkYXB0ZXIgPSBhZGFwdGVyCiAgICAgICAgYXBwbHlUb3BPdmVybGF5U3BhY2UoKQogICAgICAgIGFkYXB0ZXIuYWRkRm9vdGVyVmlldyB7CiAgICAgICAgICAgIFZpZXdMb2FkTW9yZUJpbmRpbmcuYmluZChsb2FkTW9yZVZpZXcpCiAgICAgICAgfQogICAgICAgIHJlZnJlc2hMYXlvdXQuc2V0T25SZWZyZXNoTGlzdGVuZXIgewogICAgICAgICAgICBsb2FkQXJ0aWNsZXMoKQogICAgICAgIH0KICAgICAgICByZWN5Y2xlclZpZXcuYWRkT25TY3JvbGxMaXN0ZW5lcihvYmplY3QgOiBSZWN5Y2xlclZpZXcuT25TY3JvbGxMaXN0ZW5lcigpIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uU2Nyb2xsZWQocmVjeWNsZXJWaWV3OiBSZWN5Y2xlclZpZXcsIGR4OiBJbnQsIGR5OiBJbnQpIHsKICAgICAgICAgICAgICAgIHN1cGVyLm9uU2Nyb2xsZWQocmVjeWNsZXJWaWV3LCBkeCwgZHkpCiAgICAgICAgICAgICAgICBpZiAoIXJlY3ljbGVyVmlldy5jYW5TY3JvbGxWZXJ0aWNhbGx5KDEpKSB7CiAgICAgICAgICAgICAgICAgICAgc2Nyb2xsVG9Cb3R0b20oKQogICAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGxheW91dE1hbmFnZXIgaXMgR3JpZExheW91dE1hbmFnZXIpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgdmlzaWJsZUl0ZW1Db3VudCA9IGxheW91dE1hbmFnZXIuY2hpbGRDb3VudAogICAgICAgICAgICAgICAgICAgIHZhbCB0b3RhbEl0ZW1Db3VudCA9IGxheW91dE1hbmFnZXIuaXRlbUNvdW50CiAgICAgICAgICAgICAgICAgICAgdmFsIGZpcnN0VmlzaWJsZUl0ZW1Qb3NpdGlvbiA9IGxheW91dE1hbmFnZXIuZmluZEZpcnN0VmlzaWJsZUl0ZW1Qb3NpdGlvbigpCiAgICAgICAgICAgICAgICAgICAgaWYgKGlzUHJlbG9hZCAgJiYgKHZpc2libGVJdGVtQ291bnQgKyBmaXJzdFZpc2libGVJdGVtUG9zaXRpb24pID49ICh0b3RhbEl0ZW1Db3VudCAtIDUpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNjcm9sbFRvQm90dG9tKCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9KQogICAgICAgIGlmIChpc1ByZWxvYWQpIHsKICAgICAgICAgICAgcmVmcmVzaExheW91dC5wb3N0IHsKICAgICAgICAgICAgICAgIHJlZnJlc2hMYXlvdXQuaXNSZWZyZXNoaW5nID0gIWVtYmVkZGVkSW5Nb2Rlcm5Sc3MKICAgICAgICAgICAgICAgIGxvYWRBcnRpY2xlcygpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuQHJ1bgogICAgICAgIH0KICAgICAgICB2aWV3TGlmZWN5Y2xlT3duZXIubGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgcmVwZWF0T25MaWZlY3ljbGUoTGlmZWN5Y2xlLlN0YXRlLlJFU1VNRUQpIHsKICAgICAgICAgICAgICAgIHJlZnJlc2hMYXlvdXQuaXNSZWZyZXNoaW5nID0gIWVtYmVkZGVkSW5Nb2Rlcm5Sc3MKICAgICAgICAgICAgICAgIGxvYWRBcnRpY2xlcygpCiAgICAgICAgICAgICAgICB0aGlzQGxhdW5jaC5jYW5jZWwoKQogICAgICAgICAgICB9CiAgICAgICAgfSAvL+WPquWIt+aWsOWPr+ingemhtemdoizpnZ7pooTliqDovb3ml7bkvb/nlKgKICAgIH0KCiAgICBmdW4gc2V0VG9wT3ZlcmxheVNwYWNlKHNwYWNlOiBJbnQsIG92ZXJsYXk6IEJvb2xlYW4pIHsKICAgICAgICB0b3BPdmVybGF5U3BhY2UgPSBzcGFjZQogICAgICAgIHRvcE92ZXJsYXlFbmFibGVkID0gb3ZlcmxheQogICAgICAgIHZpZXc/LnBvc3QgewogICAgICAgICAgICBhcHBseVRvcE92ZXJsYXlTcGFjZSgpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFwcGx5VG9wT3ZlcmxheVNwYWNlKCkgewogICAgICAgIGlmICh2aWV3ID09IG51bGwgfHwgIWVtYmVkZGVkSW5Nb2Rlcm5Sc3MpIHJldHVybgogICAgICAgIGJpbmRpbmcucmVjeWNsZXJWaWV3LmNsaXBUb1BhZGRpbmcgPSB0cnVlCiAgICAgICAgYmluZGluZy5yZWN5Y2xlclZpZXcuc2V0UGFkZGluZygKICAgICAgICAgICAgYmluZGluZy5yZWN5Y2xlclZpZXcucGFkZGluZ0xlZnQsCiAgICAgICAgICAgIHRvcE92ZXJsYXlTcGFjZSwKICAgICAgICAgICAgYmluZGluZy5yZWN5Y2xlclZpZXcucGFkZGluZ1JpZ2h0LAogICAgICAgICAgICBiaW5kaW5nLnJlY3ljbGVyVmlldy5wYWRkaW5nQm90dG9tCiAgICAgICAgKQogICAgICAgIGJpbmRpbmcucmVmcmVzaExheW91dC5zZXRQcm9ncmVzc1ZpZXdPZmZzZXQoCiAgICAgICAgICAgIHRydWUsCiAgICAgICAgICAgICh0b3BPdmVybGF5U3BhY2UgLSAyOC5kcFRvUHgoKSkuY29lcmNlQXRMZWFzdCgwKSwKICAgICAgICAgICAgdG9wT3ZlcmxheVNwYWNlICsgNTYuZHBUb1B4KCkKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdERhdGEoKSB7CiAgICAgICAgdmFsIHJzc1VybCA9IGFjdGl2aXR5Vmlld01vZGVsLnVybCA/OiByZXR1cm4KICAgICAgICBhcnRpY2xlc0Zsb3dKb2I/LmNhbmNlbCgpCiAgICAgICAgYXJ0aWNsZXNGbG93Sm9iID0gdmlld0xpZmVjeWNsZU93bmVyLmxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIGFwcERiLnJzc0FydGljbGVEYW8uZmxvd0J5T3JpZ2luU29ydChyc3NVcmwsIHZpZXdNb2RlbC5zb3J0TmFtZSkKICAgICAgICAgICAgICAgIC5jYXRjaCB7CiAgICAgICAgICAgICAgICAgICAgQXBwTG9nLnB1dCgi6K6i6ZiF5paH56ug55WM6Z2i6I635Y+W5pWw5o2u5aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgICAgICAgICB9LmZsb3dPbihJTykuY29sbGVjdCB7IG5ld0xpc3QgLT4KICAgICAgICAgICAgICAgICAgICBpZiAoIWlzUmVzdW1lZCB8fCBmdWxsUmVmcmVzaCB8fCBuZXdMaXN0LmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBhZGFwdGVyLnNldEl0ZW1zKG5ld0xpc3QpCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgLy/nlKhEaWZmVXRpbOWPquWvueW3ruW8guaVsOaNrui/m+ihjOabtOaWsAogICAgICAgICAgICAgICAgICAgICAgICAvL+azqOaEj1JlY3ljbGVyVmlld+eahOWkjeeUqOacuuWItizliIfmjaLmoIfnrb7ml7bph4fnlKjlt67lvILljJbmm7TmlrDkvJrmiqVWaWV3SG9sZGVy55qE54q25oCB566h55CG5re35LmxCiAgICAgICAgICAgICAgICAgICAgICAgIGFkYXB0ZXIuc2V0SXRlbXMobmV3TGlzdCwgb2JqZWN0IDogRGlmZlV0aWwuSXRlbUNhbGxiYWNrPFJzc0FydGljbGU+KCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGFyZUl0ZW1zVGhlU2FtZSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbGRJdGVtOiBSc3NBcnRpY2xlLCBuZXdJdGVtOiBSc3NBcnRpY2xlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApOiBCb29sZWFuIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gb2xkSXRlbS5saW5rID09IG5ld0l0ZW0ubGluawogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBhcmVDb250ZW50c1RoZVNhbWUoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb2xkSXRlbTogUnNzQXJ0aWNsZSwgbmV3SXRlbTogUnNzQXJ0aWNsZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKTogQm9vbGVhbiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIG9sZEl0ZW0udGl0bGUgPT0gbmV3SXRlbS50aXRsZSAmJiBvbGRJdGVtLmltYWdlID09IG5ld0l0ZW0uaW1hZ2UgJiYgb2xkSXRlbS5yZWFkID09IG5ld0l0ZW0ucmVhZAogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBnZXRDaGFuZ2VQYXlsb2FkKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9sZEl0ZW06IFJzc0FydGljbGUsIG5ld0l0ZW06IFJzc0FydGljbGUKICAgICAgICAgICAgICAgICAgICAgICAgICAgICk6IEFueT8gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBpZiAob2xkSXRlbS5yZWFkICE9IG5ld0l0ZW0ucmVhZCkgeyAicmVhZCIgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgaWYgKG9sZEl0ZW0udGl0bGUgIT0gbmV3SXRlbS50aXRsZSkgeyAidGl0bGUiIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbHNlIHsgbnVsbCB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0sIHRydWUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGRlbGF5KDIwMCkgLy8gMjAw5q+r56eS6Ziy5oqWCiAgICAgICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblJlc3VtZSgpIHsKICAgICAgICBzdXBlci5vblJlc3VtZSgpCiAgICAgICAgaXNSZXN1bWVkID0gdHJ1ZQogICAgICAgIGFkYXB0ZXIudXBSZXN1bWVkKGlzUmVzdW1lZCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25QYXVzZSgpIHsKICAgICAgICBpc1Jlc3VtZWQgPSBmYWxzZQogICAgICAgIGFkYXB0ZXIudXBSZXN1bWVkKGlzUmVzdW1lZCkKICAgICAgICB2aWV3TW9kZWwuY2FuY2VsTG9hZGluZygpCiAgICAgICAgV2ViVmlld1Bvb2wuc2NoZWR1bGVEZXN0cm95U2NvcGUoV2ViVmlld1Bvb2wuU2NvcGUuUlNTKQogICAgICAgIHN1cGVyLm9uUGF1c2UoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3lWaWV3KCkgewogICAgICAgIGFydGljbGVzRmxvd0pvYj8uY2FuY2VsKCkKICAgICAgICBhcnRpY2xlc0Zsb3dKb2IgPSBudWxsCiAgICAgICAgdmlld01vZGVsLmNhbmNlbExvYWRpbmcoKQogICAgICAgIGV4dGVybmFsUmVmcmVzaEZpbmlzaD8uaW52b2tlKCkKICAgICAgICBleHRlcm5hbFJlZnJlc2hGaW5pc2ggPSBudWxsCiAgICAgICAgV2ViVmlld1Bvb2wuZGVzdHJveVNjb3BlKFdlYlZpZXdQb29sLlNjb3BlLlJTUykKICAgICAgICBzdXBlci5vbkRlc3Ryb3lWaWV3KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBsb2FkQXJ0aWNsZXModXNlRGlmZjogQm9vbGVhbiA9IGZhbHNlKSB7CiAgICAgICAgZnVsbFJlZnJlc2ggPSAhdXNlRGlmZgogICAgICAgIGFjdGl2aXR5Vmlld01vZGVsLnJzc1NvdXJjZT8ubGV0IHsKICAgICAgICAgICAgdmlld01vZGVsLmxvYWRBcnRpY2xlcyhpdCkKICAgICAgICB9ID86IGZpbmlzaEV4dGVybmFsUmVmcmVzaCgpCiAgICB9CgogICAgZnVuIHJlZnJlc2hGcm9tUGFyZW50KG9uRmluaXNoZWQ6ICgpIC0+IFVuaXQpIHsKICAgICAgICBleHRlcm5hbFJlZnJlc2hGaW5pc2ggPSBvbkZpbmlzaGVkCiAgICAgICAgbG9hZEFydGljbGVzKHVzZURpZmYgPSB0cnVlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGZpbmlzaEV4dGVybmFsUmVmcmVzaCgpIHsKICAgICAgICB2YWwgb25GaW5pc2hlZCA9IGV4dGVybmFsUmVmcmVzaEZpbmlzaCA/OiByZXR1cm4KICAgICAgICBleHRlcm5hbFJlZnJlc2hGaW5pc2ggPSBudWxsCiAgICAgICAgYmluZGluZy5yZWN5Y2xlclZpZXcucG9zdChvbkZpbmlzaGVkKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNjcm9sbFRvQm90dG9tKGZvcmNlTG9hZDogQm9vbGVhbiA9IGZhbHNlKSB7CiAgICAgICAgaWYgKHZpZXdNb2RlbC5pc0xvYWRpbmcpIHJldHVybgogICAgICAgIGZ1bGxSZWZyZXNoID0gZmFsc2UKICAgICAgICBpZiAoKGxvYWRNb3JlVmlldy5oYXNNb3JlICYmIGFkYXB0ZXIuZ2V0QWN0dWFsSXRlbUNvdW50KCkgPiAwKSB8fCBmb3JjZUxvYWQpIHsKICAgICAgICAgICAgbG9hZE1vcmVWaWV3Lmhhc01vcmUoKQogICAgICAgICAgICBhY3Rpdml0eVZpZXdNb2RlbC5yc3NTb3VyY2U/LmxldCB7CiAgICAgICAgICAgICAgICB2aWV3TW9kZWwubG9hZE1vcmUoaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9ic2VydmVMaXZlQnVzKCkgewogICAgICAgIHZpZXdNb2RlbC5sb2FkRXJyb3JMaXZlRGF0YS5vYnNlcnZlKHZpZXdMaWZlY3ljbGVPd25lcikgewogICAgICAgICAgICBsb2FkTW9yZVZpZXcuZXJyb3IoaXQpCiAgICAgICAgfQogICAgICAgIHZpZXdNb2RlbC5sb2FkRmluYWxseUxpdmVEYXRhLm9ic2VydmUodmlld0xpZmVjeWNsZU93bmVyKSB7IGhhc01vcmUgLT4KICAgICAgICAgICAgYmluZGluZy5yZWZyZXNoTGF5b3V0LmlzUmVmcmVzaGluZyA9IGZhbHNlCiAgICAgICAgICAgIGZpbmlzaEV4dGVybmFsUmVmcmVzaCgpCiAgICAgICAgICAgIGlmICghaGFzTW9yZSkgewogICAgICAgICAgICAgICAgbG9hZE1vcmVWaWV3Lm5vTW9yZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHJlYWRSc3MocnNzQXJ0aWNsZTogUnNzQXJ0aWNsZSkgewogICAgICAgIGZ1bGxSZWZyZXNoID0gZmFsc2UgLy9yZWFk5Lya6Kem5Y+R5pWw5o2u5bqT5pu05pawLOatpOaXtui/m+ihjOW3ruW8guWMluabtOaWsAogICAgICAgIFJlYWRSc3MucmVhZFJzcyh0aGlzLCByc3NBcnRpY2xlLCBhY3Rpdml0eVZpZXdNb2RlbC5yc3NTb3VyY2UpCiAgICB9Cn0K
+package io.legado.app.ui.rss.article
+
+import android.content.res.Configuration
+import android.graphics.Rect
+import android.os.Bundle
+import android.view.View
+import androidx.fragment.app.viewModels
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.repeatOnLifecycle
+import androidx.lifecycle.ViewModelProvider
+import androidx.recyclerview.widget.DiffUtil
+import androidx.recyclerview.widget.GridLayoutManager
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+import io.legado.app.R
+import io.legado.app.base.VMBaseFragment
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.RssArticle
+import io.legado.app.databinding.FragmentRssArticlesBinding
+import io.legado.app.databinding.ViewLoadMoreBinding
+import io.legado.app.help.webView.WebViewPool
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.ui.rss.read.ReadRss
+import io.legado.app.ui.widget.recycler.LoadMoreView
+import io.legado.app.ui.widget.recycler.VerticalDivider
+import io.legado.app.utils.applyMainBottomBarPadding
+import io.legado.app.utils.dpToPx
+import io.legado.app.utils.setEdgeEffectColor
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.launch
+
+class RssArticlesFragment() : VMBaseFragment<RssArticlesViewModel>(R.layout.fragment_rss_articles),
+    BaseRssArticlesAdapter.CallBack {
+
+    constructor(sortName: String, sortUrl: String, searchKey: String?) : this() {
+        arguments = Bundle().apply {
+            putString("sortName", sortName)
+            putString("sortUrl", sortUrl)
+            putString("searchKey", searchKey)
+        }
+    }
+    private var isResumed = false
+
+    private val binding by viewBinding(FragmentRssArticlesBinding::bind)
+    private val activityViewModel by lazy(LazyThreadSafetyMode.NONE) {
+        ViewModelProvider(parentFragment ?: requireActivity())[RssSortViewModel::class.java]
+    }
+    override val viewModel by viewModels<RssArticlesViewModel>()
+    private val isPreload by lazy { activityViewModel.rssSource?.preload ?: false }
+    private val orientation by lazy { resources.configuration.orientation }
+    private val adapter: BaseRssArticlesAdapter<*> by lazy {
+        when (activityViewModel.articleStyle) {
+            1 -> RssArticlesAdapter1(requireContext(), this@RssArticlesFragment)
+            2 -> RssArticlesAdapter2(requireContext(), this@RssArticlesFragment)
+            4 -> RssArticlesAdapter4(requireContext(), this@RssArticlesFragment)
+            3 -> RssArticlesAdapter3(requireContext(), this@RssArticlesFragment)
+            else -> RssArticlesAdapter(requireContext(), this@RssArticlesFragment)
+        }
+    }
+    private val loadMoreView: LoadMoreView by lazy {
+        LoadMoreView(requireContext())
+    }
+    private var articlesFlowJob: Job? = null
+    override val isGridLayout: Boolean
+        get() = activityViewModel.articleStyle == 2
+    private var fullRefresh = true
+    private var topOverlaySpace = 0
+    private var topOverlayEnabled = false
+    private var externalRefreshFinish: (() -> Unit)? = null
+    private val embeddedInModernRss: Boolean
+        get() = parentFragment is io.legado.app.ui.main.rss.RssFragment
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        viewModel.init(arguments)
+        initView()
+        initData()
+    }
+
+    private fun initView() = binding.run {
+        refreshLayout.setColorSchemeColors(accentColor)
+        if (embeddedInModernRss) {
+            refreshLayout.isEnabled = false
+        }
+        recyclerView.setEdgeEffectColor(primaryColor)
+        recyclerView.applyMainBottomBarPadding(withInitialPadding = true)
+        loadMoreView.setOnClickListener {
+            if (!loadMoreView.isLoading) {
+                scrollToBottom(true)
+            }
+        }
+        val layoutManager = when (activityViewModel.articleStyle) {
+            3 -> {
+                recyclerView.setPadding(0, 0, 0, 0)
+                recyclerView.addItemDecoration(object : RecyclerView.ItemDecoration() {
+                    override fun getItemOffsets(
+                        outRect: Rect,
+                        view: View,
+                        parent: RecyclerView,
+                        state: RecyclerView.State
+                    ) {
+                        val space = resources.getDimensionPixelSize(R.dimen.waterfall_card_gap)
+                        outRect.set(space, space, space, space)
+                    }
+                })
+                recyclerView.itemAnimator = null
+                if (orientation == Configuration.ORIENTATION_LANDSCAPE) { //横屏三列
+                    GridLayoutManager(requireContext(), 3)
+                } else {
+                    GridLayoutManager(requireContext(), 2)
+                }
+            }
+            2 -> {
+                recyclerView.setPadding(0, 0, 0, 0)
+                GridLayoutManager(requireContext(), 2)
+            }
+            4 -> {
+                recyclerView.setPadding(0, 0, 0, 0)
+                GridLayoutManager(requireContext(), 3)
+            }
+            else -> {
+                recyclerView.addItemDecoration(VerticalDivider(requireContext()))
+                LinearLayoutManager(requireContext())
+            }
+        }
+        recyclerView.layoutManager = layoutManager
+        recyclerView.adapter = adapter
+        applyTopOverlaySpace()
+        adapter.addFooterView {
+            ViewLoadMoreBinding.bind(loadMoreView)
+        }
+        refreshLayout.setOnRefreshListener {
+            loadArticles()
+        }
+        recyclerView.addOnScrollListener(object : RecyclerView.OnScrollListener() {
+            override fun onScrolled(recyclerView: RecyclerView, dx: Int, dy: Int) {
+                super.onScrolled(recyclerView, dx, dy)
+                if (!recyclerView.canScrollVertically(1)) {
+                    scrollToBottom()
+                    return
+                }
+                if (layoutManager is GridLayoutManager) {
+                    val visibleItemCount = layoutManager.childCount
+                    val totalItemCount = layoutManager.itemCount
+                    val firstVisibleItemPosition = layoutManager.findFirstVisibleItemPosition()
+                    if (isPreload  && (visibleItemCount + firstVisibleItemPosition) >= (totalItemCount - 5)) {
+                        scrollToBottom()
+                    }
+                }
+            }
+        })
+        if (isPreload) {
+            refreshLayout.post {
+                refreshLayout.isRefreshing = !embeddedInModernRss
+                loadArticles()
+            }
+            return@run
+        }
+        viewLifecycleOwner.lifecycleScope.launch {
+            repeatOnLifecycle(Lifecycle.State.RESUMED) {
+                refreshLayout.isRefreshing = !embeddedInModernRss
+                loadArticles()
+                this@launch.cancel()
+            }
+        } //只刷新可见页面,非预加载时使用
+    }
+
+    fun setTopOverlaySpace(space: Int, overlay: Boolean) {
+        topOverlaySpace = space
+        topOverlayEnabled = overlay
+        view?.post {
+            applyTopOverlaySpace()
+        }
+    }
+
+    private fun applyTopOverlaySpace() {
+        if (view == null || !embeddedInModernRss) return
+        binding.recyclerView.clipToPadding = true
+        binding.recyclerView.setPadding(
+            binding.recyclerView.paddingLeft,
+            topOverlaySpace,
+            binding.recyclerView.paddingRight,
+            binding.recyclerView.paddingBottom
+        )
+        binding.refreshLayout.setProgressViewOffset(
+            true,
+            (topOverlaySpace - 28.dpToPx()).coerceAtLeast(0),
+            topOverlaySpace + 56.dpToPx()
+        )
+    }
+
+    private fun initData() {
+        val rssUrl = activityViewModel.url ?: return
+        articlesFlowJob?.cancel()
+        articlesFlowJob = viewLifecycleOwner.lifecycleScope.launch {
+            appDb.rssArticleDao.flowByOriginSort(rssUrl, viewModel.sortName)
+                .catch {
+                    AppLog.put("订阅文章界面获取数据失败\n${it.localizedMessage}", it)
+                }.flowOn(IO).collect { newList ->
+                    if (!isResumed || fullRefresh || newList.isEmpty()) {
+                        adapter.setItems(newList)
+                    } else {
+                        //用DiffUtil只对差异数据进行更新
+                        //注意RecyclerView的复用机制,切换标签时采用差异化更新会报ViewHolder的状态管理混乱
+                        adapter.setItems(newList, object : DiffUtil.ItemCallback<RssArticle>() {
+                            override fun areItemsTheSame(
+                                oldItem: RssArticle, newItem: RssArticle
+                            ): Boolean {
+                                return oldItem.link == newItem.link
+                            }
+
+                            override fun areContentsTheSame(
+                                oldItem: RssArticle, newItem: RssArticle
+                            ): Boolean {
+                                return oldItem.title == newItem.title && oldItem.image == newItem.image && oldItem.read == newItem.read
+                            }
+
+                            override fun getChangePayload(
+                                oldItem: RssArticle, newItem: RssArticle
+                            ): Any? {
+                                return if (oldItem.read != newItem.read) { "read" }
+                                else if (oldItem.title != newItem.title) { "title" }
+                                else { null }
+                            }
+                        }, true)
+                    }
+                    delay(200) // 200毫秒防抖
+                }
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        isResumed = true
+        adapter.upResumed(isResumed)
+    }
+
+    override fun onPause() {
+        isResumed = false
+        adapter.upResumed(isResumed)
+        viewModel.cancelLoading()
+        WebViewPool.scheduleDestroyScope(WebViewPool.Scope.RSS)
+        super.onPause()
+    }
+
+    override fun onDestroyView() {
+        articlesFlowJob?.cancel()
+        articlesFlowJob = null
+        viewModel.cancelLoading()
+        externalRefreshFinish?.invoke()
+        externalRefreshFinish = null
+        WebViewPool.destroyScope(WebViewPool.Scope.RSS)
+        super.onDestroyView()
+    }
+
+    private fun loadArticles(useDiff: Boolean = false) {
+        fullRefresh = !useDiff
+        activityViewModel.rssSource?.let {
+            viewModel.loadArticles(it)
+        } ?: finishExternalRefresh()
+    }
+
+    fun refreshFromParent(onFinished: () -> Unit) {
+        externalRefreshFinish = onFinished
+        loadArticles(useDiff = true)
+    }
+
+    private fun finishExternalRefresh() {
+        val onFinished = externalRefreshFinish ?: return
+        externalRefreshFinish = null
+        binding.recyclerView.post(onFinished)
+    }
+
+    private fun scrollToBottom(forceLoad: Boolean = false) {
+        if (viewModel.isLoading) return
+        fullRefresh = false
+        if ((loadMoreView.hasMore && adapter.getActualItemCount() > 0) || forceLoad) {
+            loadMoreView.hasMore()
+            activityViewModel.rssSource?.let {
+                viewModel.loadMore(it)
+            }
+        }
+    }
+
+    override fun observeLiveBus() {
+        viewModel.loadErrorLiveData.observe(viewLifecycleOwner) {
+            loadMoreView.error(it)
+        }
+        viewModel.loadFinallyLiveData.observe(viewLifecycleOwner) { hasMore ->
+            binding.refreshLayout.isRefreshing = false
+            finishExternalRefresh()
+            if (!hasMore) {
+                loadMoreView.noMore()
+            }
+        }
+    }
+
+    override fun readRss(rssArticle: RssArticle) {
+        fullRefresh = false //read会触发数据库更新,此时进行差异化更新
+        ReadRss.readRss(this, rssArticle, activityViewModel.rssSource)
+    }
+}

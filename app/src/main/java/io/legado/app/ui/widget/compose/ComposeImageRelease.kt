@@ -1,1 +1,22 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5BbmltYXRhYmxlCmltcG9ydCBhbmRyb2lkLndpZGdldC5JbWFnZVZpZXcKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5HbGlkZQoKLyoqCiAqIOe7n+S4gOeahCBDb21wb3NlIEFuZHJvaWRWaWV3IOWbvueJh+mHiuaUvumAu+i+keOAggogKgogKiBDb21wb3NlIOS4reeUqCBbYW5kcm9pZHguY29tcG9zZS51aS52aWV3aW50ZXJvcC5BbmRyb2lkVmlld10g5om/6L29IEltYWdlVmlldyDliqDovb3lm77niYfml7bvvIwKICogR2xpZGUg6K+35rGC57uR5a6a55qE5piv5a6/5Li7IEFjdGl2aXR5L0ZyYWdtZW50IOeUn+WRveWRqOacn+iAjOmdniB2aWV3IOeahCBhdHRhY2gg54q25oCB77yb56a75byAIGNvbXBvc2l0aW9uCiAqIOaXtuiLpeS4jeS4u+WKqOa4heeQhu+8jGdpZi/liqjnlLvkvJrmjIHnu63op6PnoIHjgIFiaXRtYXAg5LiN6YeK5pS+77yM5YiX6KGo5rua5Yqo5oiW5Li76aKY6aKR57mB5YiH5o2i5Lya57Sv56ev5a+86Ie0IE9PTeOAggogKgogKiDlnKjov5nkupsgQW5kcm9pZFZpZXcg5LiK5YqgIGBvblJlbGVhc2UgPSB7IGl0LnJlbGVhc2VDb21wb3NlSW1hZ2UoKSB9YCDljbPlj6/nu5/kuIDph4rmlL7vvIzpgb/lhY3pgJDlpITph43lpI3jgIIKICovCmZ1biBJbWFnZVZpZXcucmVsZWFzZUNvbXBvc2VJbWFnZSgpIHsKICAgIChkcmF3YWJsZSBhcz8gQW5pbWF0YWJsZSk/LnN0b3AoKQogICAgLy8gdmlldyDnprvlvIAgY29tcG9zaXRpb24g5pe25YW2IGNvbnRleHQg5Y+v6IO95q2j5Zyo6ZSA5q+B77yMR2xpZGUud2l0aCDlj6/og73mipvlvILluLjvvIzpnIDlkJ7mjokKICAgIHZhbCBhcHBDb250ZXh0ID0gY29udGV4dC5hcHBsaWNhdGlvbkNvbnRleHQgPzogY29udGV4dAogICAgcnVuQ2F0Y2hpbmcgeyBHbGlkZS53aXRoKGFwcENvbnRleHQpLmNsZWFyKHRoaXMpIH0KICAgIHNldEltYWdlRHJhd2FibGUobnVsbCkKfQo=
+package io.legado.app.ui.widget.compose
+
+import android.graphics.drawable.Animatable
+import android.widget.ImageView
+import com.bumptech.glide.Glide
+
+/**
+ * 统一的 Compose AndroidView 图片释放逻辑。
+ *
+ * Compose 中用 [androidx.compose.ui.viewinterop.AndroidView] 承载 ImageView 加载图片时，
+ * Glide 请求绑定的是宿主 Activity/Fragment 生命周期而非 view 的 attach 状态；离开 composition
+ * 时若不主动清理，gif/动画会持续解码、bitmap 不释放，列表滚动或主题频繁切换会累积导致 OOM。
+ *
+ * 在这些 AndroidView 上加 `onRelease = { it.releaseComposeImage() }` 即可统一释放，避免逐处重复。
+ */
+fun ImageView.releaseComposeImage() {
+    (drawable as? Animatable)?.stop()
+    // view 离开 composition 时其 context 可能正在销毁，Glide.with 可能抛异常，需吞掉
+    val appContext = context.applicationContext ?: context
+    runCatching { Glide.with(appContext).clear(this) }
+    setImageDrawable(null)
+}

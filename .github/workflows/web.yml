@@ -1,1 +1,65 @@
-bmFtZTogQnVpbGQgV2ViCgpvbjoKICBwdXNoOgogICAgYnJhbmNoZXM6CiAgICAgIC0gbWFpbgogICAgcGF0aHM6CiAgICAgIC0gJyoqL21vZHVsZXMvd2ViLyoqJwogIHB1bGxfcmVxdWVzdDoKICAgIHBhdGhzOgogICAgICAtICcqKi9tb2R1bGVzL3dlYi8qKicKICB3b3JrZmxvd19kaXNwYXRjaDoKCmVudjoKICBVUFNUUkVBTV9SRVBPU0lUT1JZOiBMdW95YWNoZW5nL2xlZ2FkbwoKam9iczoKICBidWlsZDoKICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKCiAgICBzdGVwczoKICAgICAgLSBuYW1lOiBDaGVja291dAogICAgICAgIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjUKCiAgICAgIC0gbmFtZTogSW5zdGFsbCBOb2RlLmpzCiAgICAgICAgdXNlczogYWN0aW9ucy9zZXR1cC1ub2RlQHY2CiAgICAgICAgd2l0aDoKICAgICAgICAgIG5vZGUtdmVyc2lvbjogMjIKCiAgICAgIC0gdXNlczogcG5wbS9hY3Rpb24tc2V0dXBAdjQKICAgICAgICBuYW1lOiBJbnN0YWxsIHBucG0KICAgICAgICBpZDogcG5wbS1pbnN0YWxsCiAgICAgICAgd2l0aDoKICAgICAgICAgIHZlcnNpb246IDkKICAgICAgICAgIHJ1bl9pbnN0YWxsOiBmYWxzZQoKICAgICAgLSBuYW1lOiBHZXQgcG5wbSBzdG9yZSBkaXJlY3RvcnkKICAgICAgICBpZDogcG5wbS1jYWNoZQogICAgICAgIHNoZWxsOiBiYXNoCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBlY2hvICJTVE9SRV9QQVRIPSQocG5wbSBzdG9yZSBwYXRoKSIgPj4gJEdJVEhVQl9PVVRQVVQKCiAgICAgIC0gdXNlczogYWN0aW9ucy9jYWNoZUB2NAogICAgICAgIG5hbWU6IFNldHVwIHBucG0gY2FjaGUKICAgICAgICB3aXRoOgogICAgICAgICAgcGF0aDogJHt7IHN0ZXBzLnBucG0tY2FjaGUub3V0cHV0cy5TVE9SRV9QQVRIIH19CiAgICAgICAgICBrZXk6ICR7eyBydW5uZXIub3MgfX0tcG5wbS1zdG9yZS0ke3sgaGFzaEZpbGVzKCcqKi93ZWIvcGFja2FnZS5qc29uJykgfX0KICAgICAgICAgIHJlc3RvcmUta2V5czogfAogICAgICAgICAgICAke3sgcnVubmVyLm9zIH19LXBucG0tc3RvcmUtCgogICAgICAtIG5hbWU6IEJ1aWxkIGFuZCBtb3ZlIGZpbGVzCiAgICAgICAgd29ya2luZy1kaXJlY3Rvcnk6IG1vZHVsZXMvd2ViCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBwbnBtIGkKICAgICAgICAgIHBucG0gYnVpbGQKICAgICAgICAgIHZlcnNpb249InYkKGRhdGUgLWQgIjggaG91ciIgLXUgKzMuJXkuJW0lZCVIKSIKICAgICAgICAgIGVjaG8gIkFQUF9WRVI9JHZlcnNpb24iID4+ICRHSVRIVUJfRU5WCgogICAgICAtIG5hbWU6IHB1c2ggY2hhbmdlcwogICAgICAgIGlmOiAke3sgZ2l0aHViLmV2ZW50X25hbWUgIT0gJ3B1bGxfcmVxdWVzdCcgJiYgZ2l0aHViLnJlcG9zaXRvcnkgPT0gZW52LlVQU1RSRUFNX1JFUE9TSVRPUlkgfX0KICAgICAgICB1c2VzOiBzdGVmYW56d2VpZmVsL2dpdC1hdXRvLWNvbW1pdC1hY3Rpb25AdjcuMC4wCiAgICAgICAgd2l0aDoKICAgICAgICAgIGNvbW1pdF9tZXNzYWdlOiBCdW1wIHdlYiAke3sgZW52LkFQUF9WRVJ9fQogICAgICAgICAgZmlsZV9wYXR0ZXJuOiBhcHAvc3JjL21haW4vYXNzZXRzL3dlYi92dWUvCgo=
+name: Build Web
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**/modules/web/**'
+  pull_request:
+    paths:
+      - '**/modules/web/**'
+  workflow_dispatch:
+
+env:
+  UPSTREAM_REPOSITORY: Luoyacheng/legado
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Install Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+
+      - uses: pnpm/action-setup@v4
+        name: Install pnpm
+        id: pnpm-install
+        with:
+          version: 9
+          run_install: false
+
+      - name: Get pnpm store directory
+        id: pnpm-cache
+        shell: bash
+        run: |
+          echo "STORE_PATH=$(pnpm store path)" >> $GITHUB_OUTPUT
+
+      - uses: actions/cache@v4
+        name: Setup pnpm cache
+        with:
+          path: ${{ steps.pnpm-cache.outputs.STORE_PATH }}
+          key: ${{ runner.os }}-pnpm-store-${{ hashFiles('**/web/package.json') }}
+          restore-keys: |
+            ${{ runner.os }}-pnpm-store-
+
+      - name: Build and move files
+        working-directory: modules/web
+        run: |
+          pnpm i
+          pnpm build
+          version="v$(date -d "8 hour" -u +3.%y.%m%d%H)"
+          echo "APP_VER=$version" >> $GITHUB_ENV
+
+      - name: push changes
+        if: ${{ github.event_name != 'pull_request' && github.repository == env.UPSTREAM_REPOSITORY }}
+        uses: stefanzweifel/git-auto-commit-action@v7.0.0
+        with:
+          commit_message: Bump web ${{ env.APP_VER}}
+          file_pattern: app/src/main/assets/web/vue/
+

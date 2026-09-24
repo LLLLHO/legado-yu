@@ -1,1 +1,81 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ3N5VmlkZW8KCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmFwcC5EaWFsb2cKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLndpZGdldC5UZXh0VmlldwppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudmlldy5HcmF2aXR5CmltcG9ydCBhbmRyb2lkLnZpZXcuTGF5b3V0SW5mbGF0ZXIKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5BZGFwdGVyVmlldwppbXBvcnQgYW5kcm9pZC53aWRnZXQuQXJyYXlBZGFwdGVyCmltcG9ydCBhbmRyb2lkLndpZGdldC5MaXN0VmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKCmNsYXNzIENob2ljZUVwaXNvZGVEaWFsb2cocHJpdmF0ZSB2YWwgbUNvbnRleHQ6IENvbnRleHQpIDogRGlhbG9nKAogICAgbUNvbnRleHQsIFIuc3R5bGUuZGlhbG9nX3N0eWxlCikgewogICAgcHJpdmF0ZSB2YXIgbGlzdFZpZXc6IExpc3RWaWV3PyA9IG51bGwKCiAgICBwcml2YXRlIHZhciBhZGFwdGVyOiBBcnJheUFkYXB0ZXI8Qm9va0NoYXB0ZXI+PyA9IG51bGwKCiAgICBwcml2YXRlIHZhciBvbkl0ZW1DbGlja0xpc3RlbmVyOiBPbkxpc3RJdGVtQ2xpY2tMaXN0ZW5lcj8gPSBudWxsCgogICAgcHJpdmF0ZSB2YXIgZGF0YTogTGlzdDxCb29rQ2hhcHRlcj4/ID0gbnVsbAoKICAgIGludGVyZmFjZSBPbkxpc3RJdGVtQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgZnVuIG9uSXRlbUNsaWNrKHBvc2l0aW9uOiBJbnQpCiAgICAgICAgZnVuIGZpbmlzaERpYWxvZygpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIHN1cGVyLm9uQ3JlYXRlKHNhdmVkSW5zdGFuY2VTdGF0ZSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TdG9wKCkgewogICAgICAgIG9uSXRlbUNsaWNrTGlzdGVuZXIhIS5maW5pc2hEaWFsb2coKQogICAgICAgIHN1cGVyLm9uU3RvcCgpCiAgICB9CgogICAgQFN1cHByZXNzTGludCgiU2V0VGV4dEkxOG4iKQogICAgZnVuIGluaXRMaXN0KAogICAgICAgIGRhdGE6IExpc3Q8Qm9va0NoYXB0ZXI+LAogICAgICAgIG9uSXRlbUNsaWNrTGlzdGVuZXI6IE9uTGlzdEl0ZW1DbGlja0xpc3RlbmVyLAogICAgICAgIGluaXRpYWxTZWxlY3Rpb246IEludCA9IC0xCiAgICApIHsKICAgICAgICB0aGlzLm9uSXRlbUNsaWNrTGlzdGVuZXIgPSBvbkl0ZW1DbGlja0xpc3RlbmVyCiAgICAgICAgdGhpcy5kYXRhID0gZGF0YQogICAgICAgIHZhbCBpbmZsYXRlciA9IExheW91dEluZmxhdGVyLmZyb20obUNvbnRleHQpCiAgICAgICAgdmFsIHZpZXc6IFZpZXcgPSBpbmZsYXRlci5pbmZsYXRlKFIubGF5b3V0LnN3aXRjaF9lcGlzb2RlX3ZpZGVvX2RpYWxvZywgbnVsbCkKICAgICAgICB2aWV3LmZpbmRWaWV3QnlJZDxUZXh0Vmlldz4oUi5pZC5saXN0Q291bnQpLnRleHQgPSAi6YCJ6ZuG77yIJHtkYXRhLnNpemV977yJIgogICAgICAgIGxpc3RWaWV3ID0gdmlldy5maW5kVmlld0J5SWQoUi5pZC5zd2l0Y2hfZGlhbG9nX2xpc3QpCiAgICAgICAgc2V0Q29udGVudFZpZXcodmlldykKICAgICAgICBhZGFwdGVyID0gU3dpdGNoVmlkZW9BZGFwdGVyKG1Db250ZXh0LCBkYXRhKSB7IGl0ZW0gLT4gaXRlbS50aXRsZSB9CiAgICAgICAgbGlzdFZpZXchIS5zZXRBZGFwdGVyKGFkYXB0ZXIpCiAgICAgICAgaWYgKGluaXRpYWxTZWxlY3Rpb24gPj0gMCAmJiBpbml0aWFsU2VsZWN0aW9uIDwgZGF0YS5zaXplKSB7CiAgICAgICAgICAgIGxpc3RWaWV3ISEuc2V0U2VsZWN0aW9uRnJvbVRvcChpbml0aWFsU2VsZWN0aW9uLCAwKQogICAgICAgIH0KICAgICAgICBsaXN0VmlldyEhLm9uSXRlbUNsaWNrTGlzdGVuZXIgPSB0aGlzQENob2ljZUVwaXNvZGVEaWFsb2cuT25JdGVtQ2xpY2tMaXN0ZW5lcigpCiAgICAgICAgdmFsIGRpYWxvZ1dpbmRvdyA9IHdpbmRvdwogICAgICAgIHZhbCBscCA9IGRpYWxvZ1dpbmRvdyEhLmF0dHJpYnV0ZXMKICAgICAgICB2YWwgZCA9IG1Db250ZXh0LnJlc291cmNlcy5kaXNwbGF5TWV0cmljcyAvLyDojrflj5blsY/luZXlrr3jgIHpq5jnlKgKICAgICAgICBscC53aWR0aCA9IChkLndpZHRoUGl4ZWxzICogMC40KS50b0ludCgpIC8vIOWuveW6puiuvue9ruS4uuWxj+W5leeahDAuNAogICAgICAgIGxwLmhlaWdodCA9IGQuaGVpZ2h0UGl4ZWxzCiAgICAgICAgbHAuZ3Jhdml0eSA9IEdyYXZpdHkuRU5EIC8vIOiuvue9rumdoOWPs+Wvuem9kAogICAgICAgIGRpYWxvZ1dpbmRvdy5zZXRBdHRyaWJ1dGVzKGxwKQogICAgfQoKICAgIHByaXZhdGUgaW5uZXIgY2xhc3MgT25JdGVtQ2xpY2tMaXN0ZW5lciA6IEFkYXB0ZXJWaWV3Lk9uSXRlbUNsaWNrTGlzdGVuZXIgewogICAgICAgIG92ZXJyaWRlIGZ1biBvbkl0ZW1DbGljaygKICAgICAgICAgICAgYWRhcHRlclZpZXc6IEFkYXB0ZXJWaWV3PCo+PywKICAgICAgICAgICAgdmlldzogVmlldz8sCiAgICAgICAgICAgIHBvc2l0aW9uOiBJbnQsCiAgICAgICAgICAgIGlkOiBMb25nCiAgICAgICAgKSB7CiAgICAgICAgICAgIGRpc21pc3MoKQogICAgICAgICAgICBvbkl0ZW1DbGlja0xpc3RlbmVyISEub25JdGVtQ2xpY2socG9zaXRpb24pCiAgICAgICAgfQogICAgfQp9
+package io.legado.app.help.gsyVideo
+
+import android.annotation.SuppressLint
+import android.app.Dialog
+import android.content.Context
+import android.widget.TextView
+import android.os.Bundle
+import android.view.Gravity
+import android.view.LayoutInflater
+import android.view.View
+import android.widget.AdapterView
+import android.widget.ArrayAdapter
+import android.widget.ListView
+import io.legado.app.R
+import io.legado.app.data.entities.BookChapter
+
+class ChoiceEpisodeDialog(private val mContext: Context) : Dialog(
+    mContext, R.style.dialog_style
+) {
+    private var listView: ListView? = null
+
+    private var adapter: ArrayAdapter<BookChapter>? = null
+
+    private var onItemClickListener: OnListItemClickListener? = null
+
+    private var data: List<BookChapter>? = null
+
+    interface OnListItemClickListener {
+        fun onItemClick(position: Int)
+        fun finishDialog()
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+    }
+
+    override fun onStop() {
+        onItemClickListener!!.finishDialog()
+        super.onStop()
+    }
+
+    @SuppressLint("SetTextI18n")
+    fun initList(
+        data: List<BookChapter>,
+        onItemClickListener: OnListItemClickListener,
+        initialSelection: Int = -1
+    ) {
+        this.onItemClickListener = onItemClickListener
+        this.data = data
+        val inflater = LayoutInflater.from(mContext)
+        val view: View = inflater.inflate(R.layout.switch_episode_video_dialog, null)
+        view.findViewById<TextView>(R.id.listCount).text = "选集（${data.size}）"
+        listView = view.findViewById(R.id.switch_dialog_list)
+        setContentView(view)
+        adapter = SwitchVideoAdapter(mContext, data) { item -> item.title }
+        listView!!.setAdapter(adapter)
+        if (initialSelection >= 0 && initialSelection < data.size) {
+            listView!!.setSelectionFromTop(initialSelection, 0)
+        }
+        listView!!.onItemClickListener = this@ChoiceEpisodeDialog.OnItemClickListener()
+        val dialogWindow = window
+        val lp = dialogWindow!!.attributes
+        val d = mContext.resources.displayMetrics // 获取屏幕宽、高用
+        lp.width = (d.widthPixels * 0.4).toInt() // 宽度设置为屏幕的0.4
+        lp.height = d.heightPixels
+        lp.gravity = Gravity.END // 设置靠右对齐
+        dialogWindow.setAttributes(lp)
+    }
+
+    private inner class OnItemClickListener : AdapterView.OnItemClickListener {
+        override fun onItemClick(
+            adapterView: AdapterView<*>?,
+            view: View?,
+            position: Int,
+            id: Long
+        ) {
+            dismiss()
+            onItemClickListener!!.onItemClick(position)
+        }
+    }
+}

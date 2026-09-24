@@ -1,1 +1,62 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBvcmcuanNvdXAuSnNvdXAKaW1wb3J0IG9yZy5qc291cC5wYXJzZXIuUGFyc2VyCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJEaXJlY3RGcmFnbWVudEJvdW5kYXJ5KAogICAgdmFsIGNoYXB0ZXJJbmRleDogSW50LAogICAgdmFsIHN0YXJ0RnJhZ21lbnRJZDogU3RyaW5nPywKICAgIHZhbCBlbmRGcmFnbWVudElkOiBTdHJpbmc/CikKCmludGVybmFsIGNsYXNzIEVwdWJEaXJlY3RGcmFnbWVudEluZGV4IHByaXZhdGUgY29uc3RydWN0b3IoCiAgICBwcml2YXRlIHZhbCBwb3NpdGlvbnM6IE1hcDxTdHJpbmcsIEludD4KKSB7CgogICAgZnVuIG93bmVyKAogICAgICAgIGZyYWdtZW50SWQ6IFN0cmluZz8sCiAgICAgICAgY2FuZGlkYXRlczogTGlzdDxFcHViRGlyZWN0RnJhZ21lbnRCb3VuZGFyeT4sCiAgICAgICAgY3VycmVudENoYXB0ZXJJbmRleDogSW50CiAgICApOiBJbnQ/IHsKICAgICAgICBpZiAoY2FuZGlkYXRlcy5pc0VtcHR5KCkpIHJldHVybiBudWxsCiAgICAgICAgdmFsIGZyYWdtZW50ID0gZnJhZ21lbnRJZD8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICBjYW5kaWRhdGVzLmZpcnN0T3JOdWxsIHsgZnJhZ21lbnQgIT0gbnVsbCAmJiBpdC5zdGFydEZyYWdtZW50SWQgPT0gZnJhZ21lbnQgfT8ubGV0IHsKICAgICAgICAgICAgcmV0dXJuIGl0LmNoYXB0ZXJJbmRleAogICAgICAgIH0KICAgICAgICB2YWwgdGFyZ2V0UG9zaXRpb24gPSBmcmFnbWVudD8ubGV0KHBvc2l0aW9uczo6Z2V0KQogICAgICAgIGlmICh0YXJnZXRQb3NpdGlvbiAhPSBudWxsKSB7CiAgICAgICAgICAgIGNhbmRpZGF0ZXMubWFwTm90TnVsbCB7IGNhbmRpZGF0ZSAtPgogICAgICAgICAgICAgICAgdmFsIHN0YXJ0UG9zaXRpb24gPSBjYW5kaWRhdGUuc3RhcnRGcmFnbWVudElkCiAgICAgICAgICAgICAgICAgICAgPy5sZXQocG9zaXRpb25zOjpnZXQpCiAgICAgICAgICAgICAgICAgICAgPzogaWYgKGNhbmRpZGF0ZS5zdGFydEZyYWdtZW50SWQuaXNOdWxsT3JCbGFuaygpKSAwIGVsc2UgcmV0dXJuQG1hcE5vdE51bGwgbnVsbAogICAgICAgICAgICAgICAgdmFsIGVuZFBvc2l0aW9uID0gY2FuZGlkYXRlLmVuZEZyYWdtZW50SWQKICAgICAgICAgICAgICAgICAgICA/LmxldChwb3NpdGlvbnM6OmdldCkKICAgICAgICAgICAgICAgICAgICA/OiBJbnQuTUFYX1ZBTFVFCiAgICAgICAgICAgICAgICBjYW5kaWRhdGUudGFrZUlmIHsgdGFyZ2V0UG9zaXRpb24gPj0gc3RhcnRQb3NpdGlvbiAmJiB0YXJnZXRQb3NpdGlvbiA8IGVuZFBvc2l0aW9uIH0KICAgICAgICAgICAgICAgICAgICA/LmxldCB7IHN0YXJ0UG9zaXRpb24gdG8gaXQuY2hhcHRlckluZGV4IH0KICAgICAgICAgICAgfS5tYXhCeU9yTnVsbCB7IGl0LmZpcnN0IH0/LmxldCB7IHJldHVybiBpdC5zZWNvbmQgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gY2FuZGlkYXRlcy5maXJzdE9yTnVsbCB7IGl0LmNoYXB0ZXJJbmRleCA9PSBjdXJyZW50Q2hhcHRlckluZGV4IH0/LmNoYXB0ZXJJbmRleAogICAgICAgICAgICA/OiBjYW5kaWRhdGVzLmZpcnN0KCkuY2hhcHRlckluZGV4CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgZnVuIHBhcnNlKHNvdXJjZUh0bWw6IFN0cmluZyk6IEVwdWJEaXJlY3RGcmFnbWVudEluZGV4IHsKICAgICAgICAgICAgdmFsIHBvc2l0aW9ucyA9IExpbmtlZEhhc2hNYXA8U3RyaW5nLCBJbnQ+KCkKICAgICAgICAgICAgdmFsIGRvY3VtZW50ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgSnNvdXAucGFyc2Uoc291cmNlSHRtbCwgIiIsIFBhcnNlci54bWxQYXJzZXIoKSkKICAgICAgICAgICAgfS5nZXRPck51bGwoKQogICAgICAgICAgICB2YWwgcm9vdCA9IGRvY3VtZW50Py5zZWxlY3RGaXJzdCgiYm9keSIpID86IGRvY3VtZW50CiAgICAgICAgICAgIHJvb3Q/LmFsbEVsZW1lbnRzPy5mb3JFYWNoSW5kZXhlZCB7IHBvc2l0aW9uLCBlbGVtZW50IC0+CiAgICAgICAgICAgICAgICBzZXF1ZW5jZU9mKAogICAgICAgICAgICAgICAgICAgIGVsZW1lbnQuYXR0cigiaWQiKSwKICAgICAgICAgICAgICAgICAgICBlbGVtZW50LmF0dHIoInhtbDppZCIpLAogICAgICAgICAgICAgICAgICAgIGVsZW1lbnQuYXR0cigibmFtZSIpLnRha2VJZiB7IGVsZW1lbnQubm9ybWFsTmFtZSgpID09ICJhIiB9Lm9yRW1wdHkoKQogICAgICAgICAgICAgICAgKS5maWx0ZXIgeyBpdC5pc05vdEJsYW5rKCkgfS5mb3JFYWNoIHsgaWQgLT4KICAgICAgICAgICAgICAgICAgICBwb3NpdGlvbnMucHV0SWZBYnNlbnQoaWQsIHBvc2l0aW9uKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBFcHViRGlyZWN0RnJhZ21lbnRJbmRleChwb3NpdGlvbnMpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.direct
+
+import org.jsoup.Jsoup
+import org.jsoup.parser.Parser
+
+internal data class EpubDirectFragmentBoundary(
+    val chapterIndex: Int,
+    val startFragmentId: String?,
+    val endFragmentId: String?
+)
+
+internal class EpubDirectFragmentIndex private constructor(
+    private val positions: Map<String, Int>
+) {
+
+    fun owner(
+        fragmentId: String?,
+        candidates: List<EpubDirectFragmentBoundary>,
+        currentChapterIndex: Int
+    ): Int? {
+        if (candidates.isEmpty()) return null
+        val fragment = fragmentId?.takeIf { it.isNotBlank() }
+        candidates.firstOrNull { fragment != null && it.startFragmentId == fragment }?.let {
+            return it.chapterIndex
+        }
+        val targetPosition = fragment?.let(positions::get)
+        if (targetPosition != null) {
+            candidates.mapNotNull { candidate ->
+                val startPosition = candidate.startFragmentId
+                    ?.let(positions::get)
+                    ?: if (candidate.startFragmentId.isNullOrBlank()) 0 else return@mapNotNull null
+                val endPosition = candidate.endFragmentId
+                    ?.let(positions::get)
+                    ?: Int.MAX_VALUE
+                candidate.takeIf { targetPosition >= startPosition && targetPosition < endPosition }
+                    ?.let { startPosition to it.chapterIndex }
+            }.maxByOrNull { it.first }?.let { return it.second }
+        }
+        return candidates.firstOrNull { it.chapterIndex == currentChapterIndex }?.chapterIndex
+            ?: candidates.first().chapterIndex
+    }
+
+    companion object {
+        fun parse(sourceHtml: String): EpubDirectFragmentIndex {
+            val positions = LinkedHashMap<String, Int>()
+            val document = runCatching {
+                Jsoup.parse(sourceHtml, "", Parser.xmlParser())
+            }.getOrNull()
+            val root = document?.selectFirst("body") ?: document
+            root?.allElements?.forEachIndexed { position, element ->
+                sequenceOf(
+                    element.attr("id"),
+                    element.attr("xml:id"),
+                    element.attr("name").takeIf { element.normalName() == "a" }.orEmpty()
+                ).filter { it.isNotBlank() }.forEach { id ->
+                    positions.putIfAbsent(id, position)
+                }
+            }
+            return EpubDirectFragmentIndex(positions)
+        }
+    }
+}

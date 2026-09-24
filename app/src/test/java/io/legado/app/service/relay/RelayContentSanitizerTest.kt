@@ -1,1 +1,25 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UucmVsYXkKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFJlbGF5Q29udGVudFNhbml0aXplclRlc3QgewogICAgQFRlc3QKICAgIGZ1biByZW1vdmVzQWxsSW1hZ2VUYWdzRnJvbVJlbGF5Q29udGVudCgpIHsKICAgICAgICB2YWwgY29udGVudCA9ICLmraPmloc8aW1nIHNyYz0nZHA6MTgseyZxdW90O2NsaWNrJnF1b3Q7OiZxdW90O3Nob3dDbXQoMSwyLDMsNCkmcXVvdDt9Jz4iICsKICAgICAgICAgICAgIuS4remXtDxJTUcgY2xhc3M9XCJjb3ZlclwiIHNyYz1cImh0dHBzOi8vZXhhbXBsZS5jb20vYS5wbmdcIj7nu5PlsL4iCgogICAgICAgIHZhbCBzYW5pdGl6ZWQgPSBSZWxheUNvbnRlbnRTYW5pdGl6ZXIucmVtb3ZlSW1hZ2VzKGNvbnRlbnQpCgogICAgICAgIGFzc2VydEVxdWFscygi5q2j5paH5Lit6Ze057uT5bC+Iiwgc2FuaXRpemVkKQogICAgICAgIGFzc2VydEZhbHNlKHNhbml0aXplZC5jb250YWlucygiPGltZyIsIGlnbm9yZUNhc2UgPSB0cnVlKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGtlZXBzT3JkaW5hcnlUZXh0QW5kRm9ybWF0dGluZygpIHsKICAgICAgICB2YWwgY29udGVudCA9ICLmraPmloc8YnI+PGI+6YeN54K5PC9iPiIKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGNvbnRlbnQsIFJlbGF5Q29udGVudFNhbml0aXplci5yZW1vdmVJbWFnZXMoY29udGVudCkpCiAgICB9Cn0K
+package io.legado.app.service.relay
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Test
+
+class RelayContentSanitizerTest {
+    @Test
+    fun removesAllImageTagsFromRelayContent() {
+        val content = "正文<img src='dp:18,{&quot;click&quot;:&quot;showCmt(1,2,3,4)&quot;}'>" +
+            "中间<IMG class=\"cover\" src=\"https://example.com/a.png\">结尾"
+
+        val sanitized = RelayContentSanitizer.removeImages(content)
+
+        assertEquals("正文中间结尾", sanitized)
+        assertFalse(sanitized.contains("<img", ignoreCase = true))
+    }
+
+    @Test
+    fun keepsOrdinaryTextAndFormatting() {
+        val content = "正文<br><b>重点</b>"
+
+        assertEquals(content, RelayContentSanitizer.removeImages(content))
+    }
+}

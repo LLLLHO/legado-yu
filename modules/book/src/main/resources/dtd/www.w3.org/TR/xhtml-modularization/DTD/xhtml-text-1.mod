@@ -1,1 +1,32 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBUZXh0IE1vZHVsZSAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC10ZXh0LTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDA1IFczQyAoTUlULCBFUkNJTSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLXRleHQtMS5tb2QsdiAxLjEgMjAxMC8wNy8yOSAxMzo0Mjo0OCBiZXJ0YWlscyBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VMRU1FTlRTIFhIVE1MIFRleHQgMS4wLy9FTiIKICAgICAgICAgICBTWVNURU0gImh0dHA6Ly93d3cudzMub3JnL01hcmtVcC9EVEQveGh0bWwtdGV4dC0xLm1vZCIKCiAgICAgICAgIFJldmlzaW9uczoKICAgICAgICAgKG5vbmUpCiAgICAgICAgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gVGV4dHVhbCBDb250ZW50CgogICAgICAgICBUaGUgVGV4dCBtb2R1bGUgaW5jbHVkZXMgZGVjbGFyYXRpb25zIGZvciBhbGwgY29yZQogICAgICAgICB0ZXh0IGNvbnRhaW5lciBlbGVtZW50cyBhbmQgdGhlaXIgYXR0cmlidXRlcy4KICAgIC0tPgoKICAgIDwhRU5USVRZICUgeGh0bWwtaW5sc3RydWN0Lm1vZHVsZSAiSU5DTFVERSIgPjwhWyV4aHRtbC1pbmxzdHJ1Y3QubW9kdWxlO1s8IUVOVElUWSAlIHhodG1sLWlubHN0cnVjdC5tb2RQVUJMSUMgIi0vL1czQy8vRUxFTUVOVFMgWEhUTUwgSW5saW5lIFN0cnVjdHVyYWwgMS4wLy9FTiIieGh0bWwtaW5sc3RydWN0LTEubW9kIiA+JXhodG1sLWlubHN0cnVjdC5tb2Q7XV0+CgogICAgPCFFTlRJVFkgJSB4aHRtbC1pbmxwaHJhcy5tb2R1bGUgIklOQ0xVREUiID48IVsleGh0bWwtaW5scGhyYXMubW9kdWxlO1s8IUVOVElUWSAlIHhodG1sLWlubHBocmFzLm1vZFBVQkxJQyAiLS8vVzNDLy9FTEVNRU5UUyBYSFRNTCBJbmxpbmUgUGhyYXNhbCAxLjAvL0VOIiJ4aHRtbC1pbmxwaHJhcy0xLm1vZCIgPiV4aHRtbC1pbmxwaHJhcy5tb2Q7XV0+CgogICAgPCFFTlRJVFkgJSB4aHRtbC1ibGtzdHJ1Y3QubW9kdWxlICJJTkNMVURFIiA+PCFbJXhodG1sLWJsa3N0cnVjdC5tb2R1bGU7WzwhRU5USVRZICUgeGh0bWwtYmxrc3RydWN0Lm1vZFBVQkxJQyAiLS8vVzNDLy9FTEVNRU5UUyBYSFRNTCBCbG9jayBTdHJ1Y3R1cmFsIDEuMC8vRU4iInhodG1sLWJsa3N0cnVjdC0xLm1vZCIgPiV4aHRtbC1ibGtzdHJ1Y3QubW9kO11dPgoKICAgIDwhRU5USVRZICUgeGh0bWwtYmxrcGhyYXMubW9kdWxlICJJTkNMVURFIiA+PCFbJXhodG1sLWJsa3BocmFzLm1vZHVsZTtbPCFFTlRJVFkgJSB4aHRtbC1ibGtwaHJhcy5tb2RQVUJMSUMgIi0vL1czQy8vRUxFTUVOVFMgWEhUTUwgQmxvY2sgUGhyYXNhbCAxLjAvL0VOIiJ4aHRtbC1ibGtwaHJhcy0xLm1vZCIgPiV4aHRtbC1ibGtwaHJhcy5tb2Q7XV0+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtdGV4dC0xLm1vZCAtLT4K
+<!-- ...................................................................... -->
+    <!-- XHTML Text Module  ................................................... -->
+    <!-- file: xhtml-text-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-text-1.mod,v 1.1 2010/07/29 13:42:48 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Text 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-text-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Textual Content
+
+         The Text module includes declarations for all core
+         text container elements and their attributes.
+    -->
+
+    <!ENTITY % xhtml-inlstruct.module "INCLUDE" ><![%xhtml-inlstruct.module;[<!ENTITY % xhtml-inlstruct.modPUBLIC "-//W3C//ELEMENTS XHTML Inline Structural 1.0//EN""xhtml-inlstruct-1.mod" >%xhtml-inlstruct.mod;]]>
+
+    <!ENTITY % xhtml-inlphras.module "INCLUDE" ><![%xhtml-inlphras.module;[<!ENTITY % xhtml-inlphras.modPUBLIC "-//W3C//ELEMENTS XHTML Inline Phrasal 1.0//EN""xhtml-inlphras-1.mod" >%xhtml-inlphras.mod;]]>
+
+    <!ENTITY % xhtml-blkstruct.module "INCLUDE" ><![%xhtml-blkstruct.module;[<!ENTITY % xhtml-blkstruct.modPUBLIC "-//W3C//ELEMENTS XHTML Block Structural 1.0//EN""xhtml-blkstruct-1.mod" >%xhtml-blkstruct.mod;]]>
+
+    <!ENTITY % xhtml-blkphras.module "INCLUDE" ><![%xhtml-blkphras.module;[<!ENTITY % xhtml-blkphras.modPUBLIC "-//W3C//ELEMENTS XHTML Block Phrasal 1.0//EN""xhtml-blkphras-1.mod" >%xhtml-blkphras.mod;]]>
+
+    <!-- end of xhtml-text-1.mod -->

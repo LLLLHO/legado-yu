@@ -1,1 +1,54 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLmNhbnZhc3JlY29yZGVyCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkeC5jb3JlLmdyYXBoaWNzLndpdGhTYXZlCgppbmxpbmUgZnVuIENhbnZhc1JlY29yZGVyLnJlY29yZElmTmVlZGVkKAogICAgd2lkdGg6IEludCwKICAgIGhlaWdodDogSW50LAogICAgYmxvY2s6IENhbnZhcy4oKSAtPiBVbml0Cik6IEJvb2xlYW4gewogICAgaWYgKCFuZWVkUmVjb3JkKCkpIHJldHVybiBmYWxzZQogICAgcmVjb3JkKHdpZHRoLCBoZWlnaHQsIGJsb2NrKQogICAgcmV0dXJuIHRydWUKfQoKZnVuIENhbnZhc1JlY29yZGVyLnJlY29yZElmTmVlZGVkKHZpZXc6IFZpZXcpOiBCb29sZWFuIHsKICAgIGlmICghbmVlZFJlY29yZCgpKSByZXR1cm4gZmFsc2UKICAgIHJlY29yZCh2aWV3LndpZHRoLCB2aWV3LmhlaWdodCkgewogICAgICAgIHZpZXcuZHJhdyh0aGlzKQogICAgfQogICAgcmV0dXJuIHRydWUKfQoKaW5saW5lIGZ1biBDYW52YXNSZWNvcmRlci5yZWNvcmQod2lkdGg6IEludCwgaGVpZ2h0OiBJbnQsIGJsb2NrOiBDYW52YXMuKCkgLT4gVW5pdCkgewogICAgdmFsIGNhbnZhcyA9IGJlZ2luUmVjb3JkaW5nKHdpZHRoLCBoZWlnaHQpCiAgICB2YXIgZHJhd0NvbXBsZXRlZCA9IGZhbHNlCiAgICB2YXIgY29tcGxldGVkID0gZmFsc2UKICAgIHRyeSB7CiAgICAgICAgY2FudmFzLndpdGhTYXZlIHsKICAgICAgICAgICAgYmxvY2soKQogICAgICAgIH0KICAgICAgICBkcmF3Q29tcGxldGVkID0gdHJ1ZQogICAgfSBmaW5hbGx5IHsKICAgICAgICB0cnkgewogICAgICAgICAgICBlbmRSZWNvcmRpbmcoKQogICAgICAgICAgICBjb21wbGV0ZWQgPSBkcmF3Q29tcGxldGVkCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgLy8gU29tZSBpbXBsZW1lbnRhdGlvbnMgbWFyayB0aGVtc2VsdmVzIGNsZWFuIGluIGVuZFJlY29yZGluZyBldmVuIHdoZW4gZHJhd2luZwogICAgICAgICAgICAvLyB0aHJldy4gTmV2ZXIgYWxsb3cgYSBwYXJ0aWFsIGRpc3BsYXkgbGlzdC9iaXRtYXAgdG8gbWFzcXVlcmFkZSBhcyBhIHZhbGlkIHNuYXAuCiAgICAgICAgICAgIGlmICghY29tcGxldGVkKSBpbnZhbGlkYXRlKCkKICAgICAgICB9CiAgICB9Cn0KCmlubGluZSBmdW4gQ2FudmFzUmVjb3JkZXIucmVjb3JkSWZOZWVkZWRUaGVuRHJhdygKICAgIGNhbnZhczogQ2FudmFzLAogICAgd2lkdGg6IEludCwKICAgIGhlaWdodDogSW50LAogICAgYmxvY2s6IENhbnZhcy4oKSAtPiBVbml0CikgewogICAgcmVjb3JkSWZOZWVkZWQod2lkdGgsIGhlaWdodCwgYmxvY2spCiAgICBkcmF3KGNhbnZhcykKfQo=
+package io.legado.app.utils.canvasrecorder
+
+import android.graphics.Canvas
+import android.view.View
+import androidx.core.graphics.withSave
+
+inline fun CanvasRecorder.recordIfNeeded(
+    width: Int,
+    height: Int,
+    block: Canvas.() -> Unit
+): Boolean {
+    if (!needRecord()) return false
+    record(width, height, block)
+    return true
+}
+
+fun CanvasRecorder.recordIfNeeded(view: View): Boolean {
+    if (!needRecord()) return false
+    record(view.width, view.height) {
+        view.draw(this)
+    }
+    return true
+}
+
+inline fun CanvasRecorder.record(width: Int, height: Int, block: Canvas.() -> Unit) {
+    val canvas = beginRecording(width, height)
+    var drawCompleted = false
+    var completed = false
+    try {
+        canvas.withSave {
+            block()
+        }
+        drawCompleted = true
+    } finally {
+        try {
+            endRecording()
+            completed = drawCompleted
+        } finally {
+            // Some implementations mark themselves clean in endRecording even when drawing
+            // threw. Never allow a partial display list/bitmap to masquerade as a valid snap.
+            if (!completed) invalidate()
+        }
+    }
+}
+
+inline fun CanvasRecorder.recordIfNeededThenDraw(
+    canvas: Canvas,
+    width: Int,
+    height: Int,
+    block: Canvas.() -> Unit
+) {
+    recordIfNeeded(width, height, block)
+    draw(canvas)
+}

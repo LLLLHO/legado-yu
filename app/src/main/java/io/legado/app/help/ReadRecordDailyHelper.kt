@@ -1,1 +1,43 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5SZWFkUmVjb3JkRGFpbHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAucmVjZWl2ZXIuUmVhZEdvYWxXaWRnZXRQcm92aWRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5yZWNlaXZlci5SZWFkUmFua1dpZGdldFByb3ZpZGVyCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEudGltZS5JbnN0YW50CmltcG9ydCBqYXZhLnRpbWUuWm9uZUlkCmltcG9ydCBqYXZhLnRpbWUuZm9ybWF0LkRhdGVUaW1lRm9ybWF0dGVyCgpvYmplY3QgUmVhZFJlY29yZERhaWx5SGVscGVyIHsKCiAgICBwcml2YXRlIHZhbCBkYXRlRm9ybWF0dGVyOiBEYXRlVGltZUZvcm1hdHRlciA9IERhdGVUaW1lRm9ybWF0dGVyLklTT19MT0NBTF9EQVRFCgogICAgZnVuIHJlY29yZCgKICAgICAgICByZWFkVGltZTogTG9uZywKICAgICAgICB0aW1lc3RhbXA6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKICAgICAgICBmb3JjZVdpZGdldFVwZGF0ZTogQm9vbGVhbiA9IGZhbHNlCiAgICApIHsKICAgICAgICBpZiAocmVhZFRpbWUgPD0gMEwpIHJldHVybgogICAgICAgIHZhbCBkYXRlS2V5ID0gSW5zdGFudC5vZkVwb2NoTWlsbGkodGltZXN0YW1wKQogICAgICAgICAgICAuYXRab25lKFpvbmVJZC5zeXN0ZW1EZWZhdWx0KCkpCiAgICAgICAgICAgIC50b0xvY2FsRGF0ZSgpCiAgICAgICAgICAgIC5mb3JtYXQoZGF0ZUZvcm1hdHRlcikKICAgICAgICB2YWwgY3VycmVudCA9IGFwcERiLnJlYWRSZWNvcmREYWlseURhby5nZXQoZGF0ZUtleSkKICAgICAgICB2YWwgcmVjb3JkID0gaWYgKGN1cnJlbnQgPT0gbnVsbCkgewogICAgICAgICAgICBSZWFkUmVjb3JkRGFpbHkoCiAgICAgICAgICAgICAgICBkYXRlID0gZGF0ZUtleSwKICAgICAgICAgICAgICAgIHJlYWRUaW1lID0gcmVhZFRpbWUsCiAgICAgICAgICAgICAgICB1cGRhdGVkQXQgPSB0aW1lc3RhbXAKICAgICAgICAgICAgKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGN1cnJlbnQuY29weSgKICAgICAgICAgICAgICAgIHJlYWRUaW1lID0gY3VycmVudC5yZWFkVGltZSArIHJlYWRUaW1lLAogICAgICAgICAgICAgICAgdXBkYXRlZEF0ID0gdGltZXN0YW1wCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgYXBwRGIucmVhZFJlY29yZERhaWx5RGFvLmluc2VydChyZWNvcmQpCiAgICAgICAgUmVhZEdvYWxXaWRnZXRQcm92aWRlci51cGRhdGVBbGwoYXBwQ3R4LCBmb3JjZSA9IGZvcmNlV2lkZ2V0VXBkYXRlKQogICAgICAgIFJlYWRSYW5rV2lkZ2V0UHJvdmlkZXIudXBkYXRlQWxsKGFwcEN0eCwgZm9yY2UgPSBmb3JjZVdpZGdldFVwZGF0ZSkKICAgIH0KfQo=
+package io.legado.app.help
+
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.ReadRecordDaily
+import io.legado.app.receiver.ReadGoalWidgetProvider
+import io.legado.app.receiver.ReadRankWidgetProvider
+import splitties.init.appCtx
+import java.time.Instant
+import java.time.ZoneId
+import java.time.format.DateTimeFormatter
+
+object ReadRecordDailyHelper {
+
+    private val dateFormatter: DateTimeFormatter = DateTimeFormatter.ISO_LOCAL_DATE
+
+    fun record(
+        readTime: Long,
+        timestamp: Long = System.currentTimeMillis(),
+        forceWidgetUpdate: Boolean = false
+    ) {
+        if (readTime <= 0L) return
+        val dateKey = Instant.ofEpochMilli(timestamp)
+            .atZone(ZoneId.systemDefault())
+            .toLocalDate()
+            .format(dateFormatter)
+        val current = appDb.readRecordDailyDao.get(dateKey)
+        val record = if (current == null) {
+            ReadRecordDaily(
+                date = dateKey,
+                readTime = readTime,
+                updatedAt = timestamp
+            )
+        } else {
+            current.copy(
+                readTime = current.readTime + readTime,
+                updatedAt = timestamp
+            )
+        }
+        appDb.readRecordDailyDao.insert(record)
+        ReadGoalWidgetProvider.updateAll(appCtx, force = forceWidgetUpdate)
+        ReadRankWidgetProvider.updateAll(appCtx, force = forceWidgetUpdate)
+    }
+}

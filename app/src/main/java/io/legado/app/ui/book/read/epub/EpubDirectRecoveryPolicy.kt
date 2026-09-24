@@ -1,1 +1,23 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBvYmplY3QgRXB1YkRpcmVjdFJlY292ZXJ5UG9saWN5IHsKCiAgICBkYXRhIGNsYXNzIERlY2lzaW9uKAogICAgICAgIHZhbCByZXRyeTogQm9vbGVhbiwKICAgICAgICB2YWwgcmVxdWlyZUJsYW5rQ3VycmVudDogQm9vbGVhbgogICAgKQoKICAgIGZ1biBkZWNpZGUoCiAgICAgICAgd2FzQ3VycmVudDogQm9vbGVhbiwKICAgICAgICB3YXNQZW5kaW5nOiBCb29sZWFuLAogICAgICAgIGhhZFZpc2libGVEb2N1bWVudDogQm9vbGVhbiwKICAgICAgICBkZXN0cm95ZWQ6IEJvb2xlYW4KICAgICk6IERlY2lzaW9uIHsKICAgICAgICBpZiAoZGVzdHJveWVkKSByZXR1cm4gRGVjaXNpb24ocmV0cnkgPSBmYWxzZSwgcmVxdWlyZUJsYW5rQ3VycmVudCA9IHRydWUpCiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICB3YXNDdXJyZW50IC0+IERlY2lzaW9uKHJldHJ5ID0gdHJ1ZSwgcmVxdWlyZUJsYW5rQ3VycmVudCA9IHRydWUpCiAgICAgICAgICAgIHdhc1BlbmRpbmcgLT4gRGVjaXNpb24ocmV0cnkgPSB0cnVlLCByZXF1aXJlQmxhbmtDdXJyZW50ID0gIWhhZFZpc2libGVEb2N1bWVudCkKICAgICAgICAgICAgZWxzZSAtPiBEZWNpc2lvbihyZXRyeSA9IGZhbHNlLCByZXF1aXJlQmxhbmtDdXJyZW50ID0gdHJ1ZSkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+internal object EpubDirectRecoveryPolicy {
+
+    data class Decision(
+        val retry: Boolean,
+        val requireBlankCurrent: Boolean
+    )
+
+    fun decide(
+        wasCurrent: Boolean,
+        wasPending: Boolean,
+        hadVisibleDocument: Boolean,
+        destroyed: Boolean
+    ): Decision {
+        if (destroyed) return Decision(retry = false, requireBlankCurrent = true)
+        return when {
+            wasCurrent -> Decision(retry = true, requireBlankCurrent = true)
+            wasPending -> Decision(retry = true, requireBlankCurrent = !hadVisibleDocument)
+            else -> Decision(retry = false, requireBlankCurrent = true)
+        }
+    }
+}

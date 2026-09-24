@@ -1,1 +1,301 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QYWdlQW5pbQppbXBvcnQga290bGluLm1hdGguYWJzCgppbnRlcm5hbCBvYmplY3QgRXB1YkRpcmVjdFBhZ2VBbmltYXRpb25Qb2xpY3kgewoKICAgIGNsYXNzIEZyYW1lIHsKICAgICAgICB2YXIgc291cmNlVHJhbnNsYXRpb25YID0gMGYKICAgICAgICAgICAgcHJpdmF0ZSBzZXQKICAgICAgICB2YXIgdGFyZ2V0VHJhbnNsYXRpb25YID0gMGYKICAgICAgICAgICAgcHJpdmF0ZSBzZXQKICAgICAgICB2YXIgc291cmNlQ2xpcExlZnQgPSAwZgogICAgICAgICAgICBwcml2YXRlIHNldAogICAgICAgIHZhciBzb3VyY2VDbGlwUmlnaHQgPSAwZgogICAgICAgICAgICBwcml2YXRlIHNldAogICAgICAgIHZhciBlZGdlWDogRmxvYXQ/ID0gbnVsbAogICAgICAgICAgICBwcml2YXRlIHNldAogICAgICAgIHZhciBzaGFkb3dEaXJlY3Rpb24gPSAwCiAgICAgICAgICAgIHByaXZhdGUgc2V0CiAgICAgICAgdmFyIHNvdXJjZU1hc2tBbHBoYSA9IDAKICAgICAgICAgICAgcHJpdmF0ZSBzZXQKICAgICAgICB2YXIgdGFyZ2V0TWFza0FscGhhID0gMAogICAgICAgICAgICBwcml2YXRlIHNldAoKICAgICAgICBpbnRlcm5hbCBmdW4gcmVzZXQod2lkdGg6IEZsb2F0KSB7CiAgICAgICAgICAgIHNvdXJjZVRyYW5zbGF0aW9uWCA9IDBmCiAgICAgICAgICAgIHRhcmdldFRyYW5zbGF0aW9uWCA9IDBmCiAgICAgICAgICAgIHNvdXJjZUNsaXBMZWZ0ID0gMGYKICAgICAgICAgICAgc291cmNlQ2xpcFJpZ2h0ID0gd2lkdGgKICAgICAgICAgICAgZWRnZVggPSBudWxsCiAgICAgICAgICAgIHNoYWRvd0RpcmVjdGlvbiA9IDAKICAgICAgICAgICAgc291cmNlTWFza0FscGhhID0gMAogICAgICAgICAgICB0YXJnZXRNYXNrQWxwaGEgPSAwCiAgICAgICAgfQoKICAgICAgICBpbnRlcm5hbCBmdW4gc291cmNlKHRyYW5zbGF0aW9uWDogRmxvYXQsIGNsaXBMZWZ0OiBGbG9hdCwgY2xpcFJpZ2h0OiBGbG9hdCkgewogICAgICAgICAgICBzb3VyY2VUcmFuc2xhdGlvblggPSB0cmFuc2xhdGlvblgKICAgICAgICAgICAgc291cmNlQ2xpcExlZnQgPSBjbGlwTGVmdAogICAgICAgICAgICBzb3VyY2VDbGlwUmlnaHQgPSBjbGlwUmlnaHQKICAgICAgICB9CgogICAgICAgIGludGVybmFsIGZ1biB0YXJnZXQodHJhbnNsYXRpb25YOiBGbG9hdCkgewogICAgICAgICAgICB0YXJnZXRUcmFuc2xhdGlvblggPSB0cmFuc2xhdGlvblgKICAgICAgICB9CgogICAgICAgIGludGVybmFsIGZ1biBlZGdlKHg6IEZsb2F0LCBkaXJlY3Rpb246IEludCkgewogICAgICAgICAgICBlZGdlWCA9IHgKICAgICAgICAgICAgc2hhZG93RGlyZWN0aW9uID0gZGlyZWN0aW9uCiAgICAgICAgfQoKICAgICAgICBpbnRlcm5hbCBmdW4gbWFza3Moc291cmNlQWxwaGE6IEludCA9IDAsIHRhcmdldEFscGhhOiBJbnQgPSAwKSB7CiAgICAgICAgICAgIHNvdXJjZU1hc2tBbHBoYSA9IHNvdXJjZUFscGhhCiAgICAgICAgICAgIHRhcmdldE1hc2tBbHBoYSA9IHRhcmdldEFscGhhCiAgICAgICAgfQogICAgfQoKICAgIGVudW0gY2xhc3MgU3R5bGUgewogICAgICAgIE5vbmUsCiAgICAgICAgQ292ZXIsCiAgICAgICAgU2xpZGUsCiAgICAgICAgU2ltdWxhdGlvbiwKICAgICAgICBMaW5rZWRDb3ZlcgogICAgfQoKICAgIGVudW0gY2xhc3MgVHVybkFjdGlvbiB7CiAgICAgICAgTmV4dCwKICAgICAgICBQcmV2aW91cwogICAgfQoKICAgIGZ1biBzdHlsZShwYWdlQW5pbTogSW50LCBob3Jpem9udGFsOiBCb29sZWFuKTogU3R5bGUgewogICAgICAgIGlmICghaG9yaXpvbnRhbCkgcmV0dXJuIFN0eWxlLk5vbmUKICAgICAgICByZXR1cm4gd2hlbiAocGFnZUFuaW0pIHsKICAgICAgICAgICAgUGFnZUFuaW0uY292ZXJQYWdlQW5pbSAtPiBTdHlsZS5Db3ZlcgogICAgICAgICAgICBQYWdlQW5pbS5zbGlkZVBhZ2VBbmltIC0+IFN0eWxlLlNsaWRlCiAgICAgICAgICAgIFBhZ2VBbmltLnNpbXVsYXRpb25QYWdlQW5pbSAtPiBTdHlsZS5TaW11bGF0aW9uCiAgICAgICAgICAgIFBhZ2VBbmltLmxpbmtlZENvdmVyUGFnZUFuaW0gLT4gU3R5bGUuTGlua2VkQ292ZXIKICAgICAgICAgICAgZWxzZSAtPiBTdHlsZS5Ob25lCiAgICAgICAgfQogICAgfQoKICAgIGZ1biByZXF1aXJlc0xheW91dFJlbG9hZChwcmV2aW91c1BhZ2VBbmltOiBJbnQsIG5leHRQYWdlQW5pbTogSW50KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIChwcmV2aW91c1BhZ2VBbmltID09IFBhZ2VBbmltLnNjcm9sbFBhZ2VBbmltKSAhPQogICAgICAgICAgICAobmV4dFBhZ2VBbmltID09IFBhZ2VBbmltLnNjcm9sbFBhZ2VBbmltKQogICAgfQoKICAgIGZ1biBkdXJhdGlvbk1pbGxpcyhzdHlsZTogU3R5bGUsIGJhc2VEdXJhdGlvbk1pbGxpczogSW50KTogTG9uZyB7CiAgICAgICAgaWYgKHN0eWxlID09IFN0eWxlLk5vbmUpIHJldHVybiAwTAogICAgICAgIHZhbCBiYXNlID0gYmFzZUR1cmF0aW9uTWlsbGlzLmNvZXJjZUF0TGVhc3QoMSkudG9Mb25nKCkKICAgICAgICByZXR1cm4gd2hlbiAoc3R5bGUpIHsKICAgICAgICAgICAgU3R5bGUuU2ltdWxhdGlvbiAtPiBiYXNlICogMkwKICAgICAgICAgICAgU3R5bGUuTGlua2VkQ292ZXIgLT4gYmFzZSAqIDEzNUwgLyAxMDBMCiAgICAgICAgICAgIGVsc2UgLT4gYmFzZQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2V0dGxlRHVyYXRpb25NaWxsaXMoCiAgICAgICAgc3R5bGU6IFN0eWxlLAogICAgICAgIGJhc2VEdXJhdGlvbk1pbGxpczogSW50LAogICAgICAgIHN0YXJ0UHJvZ3Jlc3M6IEZsb2F0LAogICAgICAgIHRhcmdldFByb2dyZXNzOiBGbG9hdCwKICAgICAgICB2aWV3cG9ydFdpZHRoOiBJbnQsCiAgICAgICAgdmVsb2NpdHlUb3dhcmRzVGFyZ2V0OiBGbG9hdCA9IDBmCiAgICApOiBMb25nIHsKICAgICAgICB2YWwgZnVsbER1cmF0aW9uID0gZHVyYXRpb25NaWxsaXMoc3R5bGUsIGJhc2VEdXJhdGlvbk1pbGxpcykKICAgICAgICBpZiAoZnVsbER1cmF0aW9uID09IDBMKSByZXR1cm4gMEwKICAgICAgICB2YWwgcmVtYWluaW5nID0gYWJzKHRhcmdldFByb2dyZXNzIC0gc3RhcnRQcm9ncmVzcykuY29lcmNlSW4oMGYsIDFmKQogICAgICAgIHZhbCBub3JtYWxEdXJhdGlvbiA9IGZ1bGxEdXJhdGlvbiAqIHJlbWFpbmluZwogICAgICAgIHZhbCBkaXN0YW5jZSA9IHZpZXdwb3J0V2lkdGguY29lcmNlQXRMZWFzdCgxKSAqIHJlbWFpbmluZyAqIGlmIChzdHlsZSA9PSBTdHlsZS5TaW11bGF0aW9uKSAyZiBlbHNlIDFmCiAgICAgICAgdmFsIGZsaW5nRHVyYXRpb24gPSBpZiAodmVsb2NpdHlUb3dhcmRzVGFyZ2V0LmlzRmluaXRlKCkgJiYgdmVsb2NpdHlUb3dhcmRzVGFyZ2V0ID4gMGYpIHsKICAgICAgICAgICAgLy8gQ2FycnkgdGhlIGZpbmdlcidzIHNwZWVkIGludG8gYSBkZWNlbGVyYXRpb24sIHJhdGhlciB0aGFuIG1vdmluZyBhdAogICAgICAgICAgICAvLyB0aGF0IHNwZWVkIHVudGlsIHRoZSBsYXN0IGZyYW1lIGFuZCBzdG9wcGluZyBhYnJ1cHRseS4KICAgICAgICAgICAgZGlzdGFuY2UgKiAyMDAwZiAvIHZlbG9jaXR5VG93YXJkc1RhcmdldAogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIG5vcm1hbER1cmF0aW9uCiAgICAgICAgfQogICAgICAgIHZhbCBtYXhpbXVtID0gbWluT2YoZnVsbER1cmF0aW9uLCBiYXNlRHVyYXRpb25NaWxsaXMuY29lcmNlQXRMZWFzdCgxKSAqIDEyMEwgLyAxMDBMKQogICAgICAgIHJldHVybiBtaW5PZihub3JtYWxEdXJhdGlvbiwgZmxpbmdEdXJhdGlvbikudG9Mb25nKCkKICAgICAgICAgICAgLmNvZXJjZUluKG1pbk9mKDcyTCwgbWF4aW11bSksIG1heGltdW0pCiAgICB9CgogICAgY2xhc3MgU2V0dGxlTW90aW9uIGludGVybmFsIGNvbnN0cnVjdG9yKAogICAgICAgIHByaXZhdGUgdmFsIHN0YXJ0OiBGbG9hdCwKICAgICAgICBwcml2YXRlIHZhbCB0YXJnZXQ6IEZsb2F0LAogICAgICAgIHZhbCBkdXJhdGlvbk1pbGxpczogTG9uZywKICAgICAgICBwcml2YXRlIHZhbCBpbml0aWFsU2xvcGU6IERvdWJsZQogICAgKSB7CiAgICAgICAgZnVuIHByb2dyZXNzKGZyYWN0aW9uOiBGbG9hdCk6IEZsb2F0IHsKICAgICAgICAgICAgaWYgKCFmcmFjdGlvbi5pc0Zpbml0ZSgpIHx8IGZyYWN0aW9uIDw9IDBmKSByZXR1cm4gc3RhcnQKICAgICAgICAgICAgaWYgKGZyYWN0aW9uID49IDFmKSByZXR1cm4gdGFyZ2V0CiAgICAgICAgICAgIHZhbCB0ID0gZnJhY3Rpb24udG9Eb3VibGUoKQogICAgICAgICAgICB2YWwgbSA9IGluaXRpYWxTbG9wZQogICAgICAgICAgICAvLyBRdWludGljIEhlcm1pdGUgbW90aW9uOiBwcmVzZXJ2ZSByZWxlYXNlIHZlbG9jaXR5LCB3aXRoIHplcm8KICAgICAgICAgICAgLy8gYWNjZWxlcmF0aW9uIGF0IHJlbGVhc2UgYW5kIHplcm8gdmVsb2NpdHkvYWNjZWxlcmF0aW9uIGF0IHJlc3QuCiAgICAgICAgICAgIC8vIG0gaW4gWzAsIDIuNV0ga2VlcHMgaXRzIEJlemllciBjb250cm9sIHBvaW50cyBpbiBvcmRlcjogbm8gb3ZlcnNob290CiAgICAgICAgICAgIC8vIG9yIGJvdW5jZSwgaW5jbHVkaW5nIHdoZW4gcmV0dXJuaW5nIGEgY2FuY2VsbGVkIHBhZ2UuCiAgICAgICAgICAgIHZhbCBlYXNlZCA9IHQgKiAobSArIHQgKiB0ICogKDEwLjAgLSA2LjAgKiBtICsKICAgICAgICAgICAgICAgIHQgKiAoOC4wICogbSAtIDE1LjAgKyB0ICogKDYuMCAtIDMuMCAqIG0pKSkpCiAgICAgICAgICAgIHJldHVybiAoc3RhcnQgKyAodGFyZ2V0IC0gc3RhcnQpICogZWFzZWQpLnRvRmxvYXQoKQogICAgICAgICAgICAgICAgLmNvZXJjZUluKG1pbk9mKHN0YXJ0LCB0YXJnZXQpLCBtYXhPZihzdGFydCwgdGFyZ2V0KSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNldHRsZU1vdGlvbigKICAgICAgICBzdHlsZTogU3R5bGUsCiAgICAgICAgYmFzZUR1cmF0aW9uTWlsbGlzOiBJbnQsCiAgICAgICAgc3RhcnRQcm9ncmVzczogRmxvYXQsCiAgICAgICAgdGFyZ2V0UHJvZ3Jlc3M6IEZsb2F0LAogICAgICAgIHZpZXdwb3J0V2lkdGg6IEludCwKICAgICAgICB2ZWxvY2l0eVRvd2FyZHNUYXJnZXQ6IEZsb2F0ID0gMGYKICAgICk6IFNldHRsZU1vdGlvbiB7CiAgICAgICAgdmFsIGR1cmF0aW9uID0gc2V0dGxlRHVyYXRpb25NaWxsaXMoCiAgICAgICAgICAgIHN0eWxlLCBiYXNlRHVyYXRpb25NaWxsaXMsIHN0YXJ0UHJvZ3Jlc3MsIHRhcmdldFByb2dyZXNzLCB2aWV3cG9ydFdpZHRoLCB2ZWxvY2l0eVRvd2FyZHNUYXJnZXQKICAgICAgICApCiAgICAgICAgdmFsIGRpc3RhbmNlID0gdmlld3BvcnRXaWR0aC5jb2VyY2VBdExlYXN0KDEpLnRvRG91YmxlKCkgKiBhYnModGFyZ2V0UHJvZ3Jlc3MgLSBzdGFydFByb2dyZXNzKSAqCiAgICAgICAgICAgIGlmIChzdHlsZSA9PSBTdHlsZS5TaW11bGF0aW9uKSAyLjAgZWxzZSAxLjAKICAgICAgICB2YWwgc2xvcGUgPSBpZiAoZGlzdGFuY2UgPiAwLjAgJiYgdmVsb2NpdHlUb3dhcmRzVGFyZ2V0LmlzRmluaXRlKCkgJiYgdmVsb2NpdHlUb3dhcmRzVGFyZ2V0ID4gMGYpIHsKICAgICAgICAgICAgKHZlbG9jaXR5VG93YXJkc1RhcmdldCAqIGR1cmF0aW9uIC8gKGRpc3RhbmNlICogMTAwMC4wKSkuY29lcmNlSW4oMC4wLCAyLjUpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgMC4wCiAgICAgICAgfQogICAgICAgIHJldHVybiBTZXR0bGVNb3Rpb24oc3RhcnRQcm9ncmVzcywgdGFyZ2V0UHJvZ3Jlc3MsIGR1cmF0aW9uLCBzbG9wZSkKICAgIH0KCiAgICBmdW4gc2V0dGxlZFByb2dyZXNzKHN0eWxlOiBTdHlsZSwgcHJvZ3Jlc3M6IEZsb2F0KTogRmxvYXQgewogICAgICAgIHZhbCB2YWx1ZSA9IHByb2dyZXNzLmNvZXJjZUluKDBmLCAxZikKICAgICAgICBpZiAoc3R5bGUgIT0gU3R5bGUuTGlua2VkQ292ZXIpIHJldHVybiB2YWx1ZQogICAgICAgIHZhbCBlYXNlZCA9IDFmIC0gKDFmIC0gdmFsdWUpICogKDFmIC0gdmFsdWUpICogKDFmIC0gdmFsdWUpCiAgICAgICAgcmV0dXJuICgwLjJmICogdmFsdWUgKyAwLjhmICogZWFzZWQpLmNvZXJjZUluKDBmLCAxZikKICAgIH0KCiAgICBmdW4gbGl2ZVRhcmdldFRyYW5zbGF0aW9uWCgKICAgICAgICBzdHlsZTogU3R5bGUsCiAgICAgICAgYWN0aW9uOiBUdXJuQWN0aW9uLAogICAgICAgIHZpc3VhbERpcmVjdGlvbjogSW50LAogICAgICAgIHByb2dyZXNzOiBGbG9hdCwKICAgICAgICB2aWV3cG9ydFdpZHRoOiBJbnQKICAgICk6IEZsb2F0IHsKICAgICAgICB2YWwgd2lkdGggPSB2aWV3cG9ydFdpZHRoLmNvZXJjZUF0TGVhc3QoMSkudG9GbG9hdCgpCiAgICAgICAgdmFsIHZhbHVlID0gcHJvZ3Jlc3MuY29lcmNlSW4oMGYsIDFmKQogICAgICAgIHZhbCBzaWduZWRXaWR0aCA9IChpZiAodmlzdWFsRGlyZWN0aW9uIDwgMCkgLTEgZWxzZSAxKSAqIHdpZHRoCiAgICAgICAgcmV0dXJuIHdoZW4gKHN0eWxlKSB7CiAgICAgICAgICAgIFN0eWxlLkNvdmVyIC0+IGlmIChhY3Rpb24gPT0gVHVybkFjdGlvbi5QcmV2aW91cykgc2lnbmVkV2lkdGggKiAoMWYgLSB2YWx1ZSkgZWxzZSAwZgogICAgICAgICAgICBTdHlsZS5TbGlkZSAtPiBzaWduZWRXaWR0aCAqICgxZiAtIHZhbHVlKQogICAgICAgICAgICBTdHlsZS5MaW5rZWRDb3ZlciAtPiBpZiAoYWN0aW9uID09IFR1cm5BY3Rpb24uTmV4dCkgewogICAgICAgICAgICAgICAgc2lnbmVkV2lkdGggKiBMSU5LRURfT0ZGU0VUX1JBVElPICogKDFmIC0gdmFsdWUpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBzaWduZWRXaWR0aCAqICgxZiAtIHZhbHVlKQogICAgICAgICAgICB9CiAgICAgICAgICAgIFN0eWxlLlNpbXVsYXRpb24sIFN0eWxlLk5vbmUgLT4gMGYKICAgICAgICB9CiAgICB9CgogICAgZnVuIGZyYW1lKAogICAgICAgIHN0eWxlOiBTdHlsZSwKICAgICAgICBhY3Rpb246IFR1cm5BY3Rpb24sCiAgICAgICAgdmlzdWFsRGlyZWN0aW9uOiBJbnQsCiAgICAgICAgcHJvZ3Jlc3M6IEZsb2F0LAogICAgICAgIHZpZXdwb3J0V2lkdGg6IEludAogICAgKTogRnJhbWUgewogICAgICAgIHJldHVybiB1cGRhdGVGcmFtZShGcmFtZSgpLCBzdHlsZSwgYWN0aW9uLCB2aXN1YWxEaXJlY3Rpb24sIHByb2dyZXNzLCB2aWV3cG9ydFdpZHRoKQogICAgfQoKICAgIGZ1biB1cGRhdGVGcmFtZSgKICAgICAgICBmcmFtZTogRnJhbWUsCiAgICAgICAgc3R5bGU6IFN0eWxlLAogICAgICAgIGFjdGlvbjogVHVybkFjdGlvbiwKICAgICAgICB2aXN1YWxEaXJlY3Rpb246IEludCwKICAgICAgICBwcm9ncmVzczogRmxvYXQsCiAgICAgICAgdmlld3BvcnRXaWR0aDogSW50CiAgICApOiBGcmFtZSB7CiAgICAgICAgdmFsIHdpZHRoID0gdmlld3BvcnRXaWR0aC5jb2VyY2VBdExlYXN0KDEpLnRvRmxvYXQoKQogICAgICAgIHZhbCB2YWx1ZSA9IHByb2dyZXNzLmNvZXJjZUluKDBmLCAxZikKICAgICAgICB2YWwgZGlyZWN0aW9uID0gaWYgKHZpc3VhbERpcmVjdGlvbiA8IDApIC0xIGVsc2UgMQogICAgICAgIHZhbCBzaWduZWRXaWR0aCA9IGRpcmVjdGlvbiAqIHdpZHRoCiAgICAgICAgZnJhbWUucmVzZXQod2lkdGgpCgogICAgICAgIGZ1biBvdXRnb2luZ0VkZ2Uoc291cmNlWDogRmxvYXQpOiBGbG9hdCB7CiAgICAgICAgICAgIHJldHVybiBpZiAoZGlyZWN0aW9uID4gMCkgc291cmNlWCArIHdpZHRoIGVsc2Ugc291cmNlWAogICAgICAgIH0KCiAgICAgICAgZnVuIGluY29taW5nRWRnZSh0YXJnZXRYOiBGbG9hdCk6IEZsb2F0IHsKICAgICAgICAgICAgcmV0dXJuIGlmIChkaXJlY3Rpb24gPCAwKSB0YXJnZXRYICsgd2lkdGggZWxzZSB0YXJnZXRYCiAgICAgICAgfQoKICAgICAgICBmdW4gc2V0UHJldmlvdXNTb3VyY2UodGFyZ2V0WDogRmxvYXQsIHNvdXJjZVg6IEZsb2F0ID0gMGYpIHsKICAgICAgICAgICAgdmFsIGVkZ2UgPSBpbmNvbWluZ0VkZ2UodGFyZ2V0WCkKICAgICAgICAgICAgaWYgKGRpcmVjdGlvbiA8IDApIHsKICAgICAgICAgICAgICAgIGZyYW1lLnNvdXJjZShzb3VyY2VYLCBlZGdlLmNvZXJjZUluKDBmLCB3aWR0aCksIHdpZHRoKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgZnJhbWUuc291cmNlKHNvdXJjZVgsIDBmLCBlZGdlLmNvZXJjZUluKDBmLCB3aWR0aCkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZnJhbWUudGFyZ2V0KHRhcmdldFgpCiAgICAgICAgICAgIGZyYW1lLmVkZ2UoZWRnZSwgLWRpcmVjdGlvbikKICAgICAgICB9CgogICAgICAgIHdoZW4gKHN0eWxlKSB7CiAgICAgICAgICAgIFN0eWxlLkNvdmVyIC0+IGlmIChhY3Rpb24gPT0gVHVybkFjdGlvbi5OZXh0KSB7CiAgICAgICAgICAgICAgICB2YWwgc291cmNlWCA9IC1zaWduZWRXaWR0aCAqIHZhbHVlCiAgICAgICAgICAgICAgICBmcmFtZS5zb3VyY2Uoc291cmNlWCwgMGYsIHdpZHRoKQogICAgICAgICAgICAgICAgZnJhbWUuZWRnZShvdXRnb2luZ0VkZ2Uoc291cmNlWCksIGRpcmVjdGlvbikKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHZhbCB0YXJnZXRYID0gc2lnbmVkV2lkdGggKiAoMWYgLSB2YWx1ZSkKICAgICAgICAgICAgICAgIHNldFByZXZpb3VzU291cmNlKHRhcmdldFgpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIFN0eWxlLlNsaWRlIC0+IHsKICAgICAgICAgICAgICAgIGZyYW1lLnNvdXJjZSgtc2lnbmVkV2lkdGggKiB2YWx1ZSwgMGYsIHdpZHRoKQogICAgICAgICAgICAgICAgZnJhbWUudGFyZ2V0KHNpZ25lZFdpZHRoICogKDFmIC0gdmFsdWUpKQogICAgICAgICAgICB9CgogICAgICAgICAgICBTdHlsZS5MaW5rZWRDb3ZlciAtPiBpZiAoYWN0aW9uID09IFR1cm5BY3Rpb24uTmV4dCkgewogICAgICAgICAgICAgICAgdmFsIHNvdXJjZVggPSAtc2lnbmVkV2lkdGggKiB2YWx1ZQogICAgICAgICAgICAgICAgZnJhbWUuc291cmNlKHNvdXJjZVgsIDBmLCB3aWR0aCkKICAgICAgICAgICAgICAgIGZyYW1lLnRhcmdldChzaWduZWRXaWR0aCAqIExJTktFRF9PRkZTRVRfUkFUSU8gKiAoMWYgLSB2YWx1ZSkpCiAgICAgICAgICAgICAgICBmcmFtZS5lZGdlKG91dGdvaW5nRWRnZShzb3VyY2VYKSwgZGlyZWN0aW9uKQogICAgICAgICAgICAgICAgZnJhbWUubWFza3ModGFyZ2V0QWxwaGEgPSAoTElOS0VEX1RBUkdFVF9NQVNLX0FMUEhBICogKDFmIC0gdmFsdWUpKS50b0ludCgpKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdmFsIHRhcmdldFggPSBzaWduZWRXaWR0aCAqICgxZiAtIHZhbHVlKQogICAgICAgICAgICAgICAgc2V0UHJldmlvdXNTb3VyY2UoCiAgICAgICAgICAgICAgICAgICAgdGFyZ2V0WCA9IHRhcmdldFgsCiAgICAgICAgICAgICAgICAgICAgc291cmNlWCA9IC1zaWduZWRXaWR0aCAqIExJTktFRF9PRkZTRVRfUkFUSU8gKiB2YWx1ZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgZnJhbWUubWFza3Moc291cmNlQWxwaGEgPSAoTElOS0VEX1NPVVJDRV9NQVNLX0FMUEhBICogdmFsdWUpLnRvSW50KCkpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIFN0eWxlLlNpbXVsYXRpb24sIFN0eWxlLk5vbmUgLT4gVW5pdAogICAgICAgIH0KICAgICAgICByZXR1cm4gZnJhbWUKICAgIH0KCiAgICBmdW4gcmVxdWlyZXNNb3ZpbmdMaXZlVGFyZ2V0KHN0eWxlOiBTdHlsZSwgYWN0aW9uOiBUdXJuQWN0aW9uKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHN0eWxlID09IFN0eWxlLlNsaWRlIHx8IHN0eWxlID09IFN0eWxlLkxpbmtlZENvdmVyIHx8CiAgICAgICAgICAgIChzdHlsZSA9PSBTdHlsZS5Db3ZlciAmJiBhY3Rpb24gPT0gVHVybkFjdGlvbi5QcmV2aW91cykKICAgIH0KCiAgICBmdW4gaGFzUmVxdWlyZWRCaXRtYXBGcmFtZXMoCiAgICAgICAgc3R5bGU6IFN0eWxlLAogICAgICAgIGFjdGlvbjogVHVybkFjdGlvbiwKICAgICAgICBoYXNUYXJnZXRCaXRtYXA6IEJvb2xlYW4KICAgICk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBzdHlsZSAhPSBTdHlsZS5TaW11bGF0aW9uIHx8IGFjdGlvbiAhPSBUdXJuQWN0aW9uLlByZXZpb3VzIHx8IGhhc1RhcmdldEJpdG1hcAogICAgfQoKICAgIGZ1biBjb25zdW1lc1JlcGVhdGVkVHVybihhbmltYXRpb25SdW5uaW5nOiBCb29sZWFuKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGFuaW1hdGlvblJ1bm5pbmcKICAgIH0KCiAgICBmdW4gdmlzdWFsRGlyZWN0aW9uKGxvZ2ljYWxEaXJlY3Rpb246IEludCwgcnRsOiBCb29sZWFuKTogSW50IHsKICAgICAgICB2YWwgbm9ybWFsaXplZCA9IGlmIChsb2dpY2FsRGlyZWN0aW9uIDwgMCkgLTEgZWxzZSAxCiAgICAgICAgcmV0dXJuIGlmIChydGwpIC1ub3JtYWxpemVkIGVsc2Ugbm9ybWFsaXplZAogICAgfQoKICAgIGZ1biB0dXJuQWN0aW9uKGxvZ2ljYWxEaXJlY3Rpb246IEludCk6IFR1cm5BY3Rpb24gewogICAgICAgIHJldHVybiBpZiAobG9naWNhbERpcmVjdGlvbiA8IDApIFR1cm5BY3Rpb24uUHJldmlvdXMgZWxzZSBUdXJuQWN0aW9uLk5leHQKICAgIH0KCiAgICBwcml2YXRlIGNvbnN0IHZhbCBMSU5LRURfT0ZGU0VUX1JBVElPID0gMC4yZgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTElOS0VEX1RBUkdFVF9NQVNLX0FMUEhBID0gMTAyCiAgICBwcml2YXRlIGNvbnN0IHZhbCBMSU5LRURfU09VUkNFX01BU0tfQUxQSEEgPSA3Ngp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import io.legado.app.constant.PageAnim
+import kotlin.math.abs
+
+internal object EpubDirectPageAnimationPolicy {
+
+    class Frame {
+        var sourceTranslationX = 0f
+            private set
+        var targetTranslationX = 0f
+            private set
+        var sourceClipLeft = 0f
+            private set
+        var sourceClipRight = 0f
+            private set
+        var edgeX: Float? = null
+            private set
+        var shadowDirection = 0
+            private set
+        var sourceMaskAlpha = 0
+            private set
+        var targetMaskAlpha = 0
+            private set
+
+        internal fun reset(width: Float) {
+            sourceTranslationX = 0f
+            targetTranslationX = 0f
+            sourceClipLeft = 0f
+            sourceClipRight = width
+            edgeX = null
+            shadowDirection = 0
+            sourceMaskAlpha = 0
+            targetMaskAlpha = 0
+        }
+
+        internal fun source(translationX: Float, clipLeft: Float, clipRight: Float) {
+            sourceTranslationX = translationX
+            sourceClipLeft = clipLeft
+            sourceClipRight = clipRight
+        }
+
+        internal fun target(translationX: Float) {
+            targetTranslationX = translationX
+        }
+
+        internal fun edge(x: Float, direction: Int) {
+            edgeX = x
+            shadowDirection = direction
+        }
+
+        internal fun masks(sourceAlpha: Int = 0, targetAlpha: Int = 0) {
+            sourceMaskAlpha = sourceAlpha
+            targetMaskAlpha = targetAlpha
+        }
+    }
+
+    enum class Style {
+        None,
+        Cover,
+        Slide,
+        Simulation,
+        LinkedCover
+    }
+
+    enum class TurnAction {
+        Next,
+        Previous
+    }
+
+    fun style(pageAnim: Int, horizontal: Boolean): Style {
+        if (!horizontal) return Style.None
+        return when (pageAnim) {
+            PageAnim.coverPageAnim -> Style.Cover
+            PageAnim.slidePageAnim -> Style.Slide
+            PageAnim.simulationPageAnim -> Style.Simulation
+            PageAnim.linkedCoverPageAnim -> Style.LinkedCover
+            else -> Style.None
+        }
+    }
+
+    fun requiresLayoutReload(previousPageAnim: Int, nextPageAnim: Int): Boolean {
+        return (previousPageAnim == PageAnim.scrollPageAnim) !=
+            (nextPageAnim == PageAnim.scrollPageAnim)
+    }
+
+    fun durationMillis(style: Style, baseDurationMillis: Int): Long {
+        if (style == Style.None) return 0L
+        val base = baseDurationMillis.coerceAtLeast(1).toLong()
+        return when (style) {
+            Style.Simulation -> base * 2L
+            Style.LinkedCover -> base * 135L / 100L
+            else -> base
+        }
+    }
+
+    fun settleDurationMillis(
+        style: Style,
+        baseDurationMillis: Int,
+        startProgress: Float,
+        targetProgress: Float,
+        viewportWidth: Int,
+        velocityTowardsTarget: Float = 0f
+    ): Long {
+        val fullDuration = durationMillis(style, baseDurationMillis)
+        if (fullDuration == 0L) return 0L
+        val remaining = abs(targetProgress - startProgress).coerceIn(0f, 1f)
+        val normalDuration = fullDuration * remaining
+        val distance = viewportWidth.coerceAtLeast(1) * remaining * if (style == Style.Simulation) 2f else 1f
+        val flingDuration = if (velocityTowardsTarget.isFinite() && velocityTowardsTarget > 0f) {
+            // Carry the finger's speed into a deceleration, rather than moving at
+            // that speed until the last frame and stopping abruptly.
+            distance * 2000f / velocityTowardsTarget
+        } else {
+            normalDuration
+        }
+        val maximum = minOf(fullDuration, baseDurationMillis.coerceAtLeast(1) * 120L / 100L)
+        return minOf(normalDuration, flingDuration).toLong()
+            .coerceIn(minOf(72L, maximum), maximum)
+    }
+
+    class SettleMotion internal constructor(
+        private val start: Float,
+        private val target: Float,
+        val durationMillis: Long,
+        private val initialSlope: Double
+    ) {
+        fun progress(fraction: Float): Float {
+            if (!fraction.isFinite() || fraction <= 0f) return start
+            if (fraction >= 1f) return target
+            val t = fraction.toDouble()
+            val m = initialSlope
+            // Quintic Hermite motion: preserve release velocity, with zero
+            // acceleration at release and zero velocity/acceleration at rest.
+            // m in [0, 2.5] keeps its Bezier control points in order: no overshoot
+            // or bounce, including when returning a cancelled page.
+            val eased = t * (m + t * t * (10.0 - 6.0 * m +
+                t * (8.0 * m - 15.0 + t * (6.0 - 3.0 * m))))
+            return (start + (target - start) * eased).toFloat()
+                .coerceIn(minOf(start, target), maxOf(start, target))
+        }
+    }
+
+    fun settleMotion(
+        style: Style,
+        baseDurationMillis: Int,
+        startProgress: Float,
+        targetProgress: Float,
+        viewportWidth: Int,
+        velocityTowardsTarget: Float = 0f
+    ): SettleMotion {
+        val duration = settleDurationMillis(
+            style, baseDurationMillis, startProgress, targetProgress, viewportWidth, velocityTowardsTarget
+        )
+        val distance = viewportWidth.coerceAtLeast(1).toDouble() * abs(targetProgress - startProgress) *
+            if (style == Style.Simulation) 2.0 else 1.0
+        val slope = if (distance > 0.0 && velocityTowardsTarget.isFinite() && velocityTowardsTarget > 0f) {
+            (velocityTowardsTarget * duration / (distance * 1000.0)).coerceIn(0.0, 2.5)
+        } else {
+            0.0
+        }
+        return SettleMotion(startProgress, targetProgress, duration, slope)
+    }
+
+    fun settledProgress(style: Style, progress: Float): Float {
+        val value = progress.coerceIn(0f, 1f)
+        if (style != Style.LinkedCover) return value
+        val eased = 1f - (1f - value) * (1f - value) * (1f - value)
+        return (0.2f * value + 0.8f * eased).coerceIn(0f, 1f)
+    }
+
+    fun liveTargetTranslationX(
+        style: Style,
+        action: TurnAction,
+        visualDirection: Int,
+        progress: Float,
+        viewportWidth: Int
+    ): Float {
+        val width = viewportWidth.coerceAtLeast(1).toFloat()
+        val value = progress.coerceIn(0f, 1f)
+        val signedWidth = (if (visualDirection < 0) -1 else 1) * width
+        return when (style) {
+            Style.Cover -> if (action == TurnAction.Previous) signedWidth * (1f - value) else 0f
+            Style.Slide -> signedWidth * (1f - value)
+            Style.LinkedCover -> if (action == TurnAction.Next) {
+                signedWidth * LINKED_OFFSET_RATIO * (1f - value)
+            } else {
+                signedWidth * (1f - value)
+            }
+            Style.Simulation, Style.None -> 0f
+        }
+    }
+
+    fun frame(
+        style: Style,
+        action: TurnAction,
+        visualDirection: Int,
+        progress: Float,
+        viewportWidth: Int
+    ): Frame {
+        return updateFrame(Frame(), style, action, visualDirection, progress, viewportWidth)
+    }
+
+    fun updateFrame(
+        frame: Frame,
+        style: Style,
+        action: TurnAction,
+        visualDirection: Int,
+        progress: Float,
+        viewportWidth: Int
+    ): Frame {
+        val width = viewportWidth.coerceAtLeast(1).toFloat()
+        val value = progress.coerceIn(0f, 1f)
+        val direction = if (visualDirection < 0) -1 else 1
+        val signedWidth = direction * width
+        frame.reset(width)
+
+        fun outgoingEdge(sourceX: Float): Float {
+            return if (direction > 0) sourceX + width else sourceX
+        }
+
+        fun incomingEdge(targetX: Float): Float {
+            return if (direction < 0) targetX + width else targetX
+        }
+
+        fun setPreviousSource(targetX: Float, sourceX: Float = 0f) {
+            val edge = incomingEdge(targetX)
+            if (direction < 0) {
+                frame.source(sourceX, edge.coerceIn(0f, width), width)
+            } else {
+                frame.source(sourceX, 0f, edge.coerceIn(0f, width))
+            }
+            frame.target(targetX)
+            frame.edge(edge, -direction)
+        }
+
+        when (style) {
+            Style.Cover -> if (action == TurnAction.Next) {
+                val sourceX = -signedWidth * value
+                frame.source(sourceX, 0f, width)
+                frame.edge(outgoingEdge(sourceX), direction)
+            } else {
+                val targetX = signedWidth * (1f - value)
+                setPreviousSource(targetX)
+            }
+
+            Style.Slide -> {
+                frame.source(-signedWidth * value, 0f, width)
+                frame.target(signedWidth * (1f - value))
+            }
+
+            Style.LinkedCover -> if (action == TurnAction.Next) {
+                val sourceX = -signedWidth * value
+                frame.source(sourceX, 0f, width)
+                frame.target(signedWidth * LINKED_OFFSET_RATIO * (1f - value))
+                frame.edge(outgoingEdge(sourceX), direction)
+                frame.masks(targetAlpha = (LINKED_TARGET_MASK_ALPHA * (1f - value)).toInt())
+            } else {
+                val targetX = signedWidth * (1f - value)
+                setPreviousSource(
+                    targetX = targetX,
+                    sourceX = -signedWidth * LINKED_OFFSET_RATIO * value
+                )
+                frame.masks(sourceAlpha = (LINKED_SOURCE_MASK_ALPHA * value).toInt())
+            }
+
+            Style.Simulation, Style.None -> Unit
+        }
+        return frame
+    }
+
+    fun requiresMovingLiveTarget(style: Style, action: TurnAction): Boolean {
+        return style == Style.Slide || style == Style.LinkedCover ||
+            (style == Style.Cover && action == TurnAction.Previous)
+    }
+
+    fun hasRequiredBitmapFrames(
+        style: Style,
+        action: TurnAction,
+        hasTargetBitmap: Boolean
+    ): Boolean {
+        return style != Style.Simulation || action != TurnAction.Previous || hasTargetBitmap
+    }
+
+    fun consumesRepeatedTurn(animationRunning: Boolean): Boolean {
+        return animationRunning
+    }
+
+    fun visualDirection(logicalDirection: Int, rtl: Boolean): Int {
+        val normalized = if (logicalDirection < 0) -1 else 1
+        return if (rtl) -normalized else normalized
+    }
+
+    fun turnAction(logicalDirection: Int): TurnAction {
+        return if (logicalDirection < 0) TurnAction.Previous else TurnAction.Next
+    }
+
+    private const val LINKED_OFFSET_RATIO = 0.2f
+    private const val LINKED_TARGET_MASK_ALPHA = 102
+    private const val LINKED_SOURCE_MASK_ALPHA = 76
+}

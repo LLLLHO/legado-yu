@@ -1,1 +1,97 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UucmVsYXkKCmltcG9ydCBqYXZhLm5pby5CeXRlQnVmZmVyCmltcG9ydCBqYXZhLm5pby5CeXRlT3JkZXIKCmludGVybmFsIG9iamVjdCBSZWxheVByb3RvY29sIHsKICAgIGNvbnN0IHZhbCBWRVJTSU9OID0gMQogICAgY29uc3QgdmFsIE1JTklNVU1fVkVSU0lPTiA9IDEKICAgIGNvbnN0IHZhbCBNQVhfQ09OVFJPTF9CWVRFUyA9IDMyICogMTAyNAogICAgY29uc3QgdmFsIE1BWF9DSFVOS19CWVRFUyA9IDMyICogMTAyNAogICAgY29uc3QgdmFsIE1BWF9CT0RZX0JZVEVTID0gMzJMICogMTAyNCAqIDEwMjQKICAgIGNvbnN0IHZhbCBNQVhfVU5DT05TVU1FRF9CWVRFUyA9IDUxMiAqIDEwMjQKICAgIGNvbnN0IHZhbCBNQVhfQ09OQ1VSUkVOVF9SRVFVRVNUUyA9IDQKICAgIGNvbnN0IHZhbCBSRVNQT05TRV9TVEFSVF9USU1FT1VUX01JTExJUyA9IDE1XzAwMEwKICAgIGNvbnN0IHZhbCBSRVFVRVNUX1RJTUVPVVRfTUlMTElTID0gNjBfMDAwTAoKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BR0lDID0gMHg0YzQ3NTIzMSAvLyBMR1IxCiAgICBwcml2YXRlIGNvbnN0IHZhbCBIRUFERVJfQllURVMgPSAyNAoKICAgIGVudW0gY2xhc3MgQmluYXJ5VHlwZSh2YWwgaWQ6IEludCkgewogICAgICAgIEh0dHBSZXF1ZXN0Q2h1bmsoMSksCiAgICAgICAgSHR0cFJlc3BvbnNlQ2h1bmsoMiksCiAgICAgICAgV2ViU29ja2V0RGF0YSgzKTsKCiAgICAgICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgICAgIGZ1biBmcm9tSWQoaWQ6IEludCk6IEJpbmFyeVR5cGU/ID0gZW50cmllcy5maXJzdE9yTnVsbCB7IGl0LmlkID09IGlkIH0KICAgICAgICB9CiAgICB9CgogICAgZGF0YSBjbGFzcyBCaW5hcnlGcmFtZSgKICAgICAgICB2YWwgdHlwZTogQmluYXJ5VHlwZSwKICAgICAgICB2YWwgZmxhZ3M6IEludCwKICAgICAgICB2YWwgcmVxdWVzdElkOiBMb25nLAogICAgICAgIHZhbCBzZXF1ZW5jZTogSW50LAogICAgICAgIHZhbCBwYXlsb2FkOiBCeXRlQXJyYXkKICAgICkKCiAgICBmdW4gZW5jb2RlKGZyYW1lOiBCaW5hcnlGcmFtZSk6IEJ5dGVBcnJheSB7CiAgICAgICAgcmVxdWlyZShmcmFtZS5mbGFncyBpbiAwLi4weGZmZmYpIHsgIkludmFsaWQgZmxhZ3MiIH0KICAgICAgICByZXF1aXJlKGZyYW1lLnJlcXVlc3RJZCA+IDApIHsgIkludmFsaWQgcmVxdWVzdCBpZCIgfQogICAgICAgIHJlcXVpcmUoZnJhbWUuc2VxdWVuY2UgPj0gMCkgeyAiSW52YWxpZCBzZXF1ZW5jZSIgfQogICAgICAgIHJlcXVpcmUoZnJhbWUucGF5bG9hZC5zaXplIDw9IE1BWF9DSFVOS19CWVRFUykgeyAiQ2h1bmsgaXMgdG9vIGxhcmdlIiB9CiAgICAgICAgcmV0dXJuIEJ5dGVCdWZmZXIuYWxsb2NhdGUoSEVBREVSX0JZVEVTICsgZnJhbWUucGF5bG9hZC5zaXplKQogICAgICAgICAgICAub3JkZXIoQnl0ZU9yZGVyLkJJR19FTkRJQU4pCiAgICAgICAgICAgIC5wdXRJbnQoTUFHSUMpCiAgICAgICAgICAgIC5wdXQoVkVSU0lPTi50b0J5dGUoKSkKICAgICAgICAgICAgLnB1dChmcmFtZS50eXBlLmlkLnRvQnl0ZSgpKQogICAgICAgICAgICAucHV0U2hvcnQoZnJhbWUuZmxhZ3MudG9TaG9ydCgpKQogICAgICAgICAgICAucHV0TG9uZyhmcmFtZS5yZXF1ZXN0SWQpCiAgICAgICAgICAgIC5wdXRJbnQoZnJhbWUuc2VxdWVuY2UpCiAgICAgICAgICAgIC5wdXRJbnQoZnJhbWUucGF5bG9hZC5zaXplKQogICAgICAgICAgICAucHV0KGZyYW1lLnBheWxvYWQpCiAgICAgICAgICAgIC5hcnJheSgpCiAgICB9CgogICAgZnVuIGRlY29kZShieXRlczogQnl0ZUFycmF5KTogQmluYXJ5RnJhbWUgewogICAgICAgIHJlcXVpcmUoYnl0ZXMuc2l6ZSA+PSBIRUFERVJfQllURVMpIHsgIlRydW5jYXRlZCByZWxheSBmcmFtZSIgfQogICAgICAgIHJlcXVpcmUoYnl0ZXMuc2l6ZSA8PSBIRUFERVJfQllURVMgKyBNQVhfQ0hVTktfQllURVMpIHsgIlJlbGF5IGZyYW1lIGlzIHRvbyBsYXJnZSIgfQogICAgICAgIHZhbCBidWZmZXIgPSBCeXRlQnVmZmVyLndyYXAoYnl0ZXMpLm9yZGVyKEJ5dGVPcmRlci5CSUdfRU5ESUFOKQogICAgICAgIHJlcXVpcmUoYnVmZmVyLmludCA9PSBNQUdJQykgeyAiSW52YWxpZCByZWxheSBmcmFtZSBtYWdpYyIgfQogICAgICAgIHJlcXVpcmUoYnVmZmVyLmdldCgpLnRvSW50KCkgYW5kIDB4ZmYgPT0gVkVSU0lPTikgeyAiVW5zdXBwb3J0ZWQgcmVsYXkgcHJvdG9jb2wiIH0KICAgICAgICB2YWwgdHlwZSA9IEJpbmFyeVR5cGUuZnJvbUlkKGJ1ZmZlci5nZXQoKS50b0ludCgpIGFuZCAweGZmKQogICAgICAgICAgICA/OiB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIlVua25vd24gcmVsYXkgZnJhbWUgdHlwZSIpCiAgICAgICAgdmFsIGZsYWdzID0gYnVmZmVyLnNob3J0LnRvSW50KCkgYW5kIDB4ZmZmZgogICAgICAgIHZhbCByZXF1ZXN0SWQgPSBidWZmZXIubG9uZwogICAgICAgIHZhbCBzZXF1ZW5jZSA9IGJ1ZmZlci5pbnQKICAgICAgICB2YWwgcGF5bG9hZExlbmd0aCA9IGJ1ZmZlci5pbnQKICAgICAgICByZXF1aXJlKHJlcXVlc3RJZCA+IDApIHsgIkludmFsaWQgcmVxdWVzdCBpZCIgfQogICAgICAgIHJlcXVpcmUoc2VxdWVuY2UgPj0gMCkgeyAiSW52YWxpZCBzZXF1ZW5jZSIgfQogICAgICAgIHJlcXVpcmUocGF5bG9hZExlbmd0aCBpbiAwLi5NQVhfQ0hVTktfQllURVMpIHsgIkludmFsaWQgcGF5bG9hZCBsZW5ndGgiIH0KICAgICAgICByZXF1aXJlKGJ1ZmZlci5yZW1haW5pbmcoKSA9PSBwYXlsb2FkTGVuZ3RoKSB7ICJSZWxheSBmcmFtZSBsZW5ndGggbWlzbWF0Y2giIH0KICAgICAgICByZXR1cm4gQmluYXJ5RnJhbWUodHlwZSwgZmxhZ3MsIHJlcXVlc3RJZCwgc2VxdWVuY2UsIEJ5dGVBcnJheShwYXlsb2FkTGVuZ3RoKS5hbHNvKGJ1ZmZlcjo6Z2V0KSkKICAgIH0KfQoKaW50ZXJuYWwgZGF0YSBjbGFzcyBSZWxheUNvbnRyb2xNZXNzYWdlKAogICAgdmFsIHY6IEludCA9IFJlbGF5UHJvdG9jb2wuVkVSU0lPTiwKICAgIHZhbCB0eXBlOiBTdHJpbmcsCiAgICB2YWwgcHJvdG9jb2xWZXJzaW9uOiBJbnQ/ID0gbnVsbCwKICAgIHZhbCBtaW5pbXVtUHJvdG9jb2xWZXJzaW9uOiBJbnQ/ID0gbnVsbCwKICAgIHZhbCBkZXZpY2VJZDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgZGV2aWNlTmFtZTogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgbm9uY2U6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIGV4cGlyZXNBdDogTG9uZz8gPSBudWxsLAogICAgdmFsIGVwb2NoOiBMb25nPyA9IG51bGwsCiAgICB2YWwgcHJvb2Y6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIHJlcXVlc3RJZDogTG9uZz8gPSBudWxsLAogICAgdmFsIG1ldGhvZDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgcGF0aDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgY29udGVudExlbmd0aDogTG9uZz8gPSBudWxsLAogICAgdmFsIGJvZHlCYXNlNjQ6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIGhlYWRlcnM6IE1hcDxTdHJpbmcsIFN0cmluZz4/ID0gbnVsbCwKICAgIHZhbCBzdGF0dXM6IEludD8gPSBudWxsLAogICAgdmFsIGJ5dGVzOiBJbnQ/ID0gbnVsbCwKICAgIHZhbCBjb2RlOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBtZXNzYWdlOiBTdHJpbmc/ID0gbnVsbAopCg==
+package io.legado.app.service.relay
+
+import java.nio.ByteBuffer
+import java.nio.ByteOrder
+
+internal object RelayProtocol {
+    const val VERSION = 1
+    const val MINIMUM_VERSION = 1
+    const val MAX_CONTROL_BYTES = 32 * 1024
+    const val MAX_CHUNK_BYTES = 32 * 1024
+    const val MAX_BODY_BYTES = 32L * 1024 * 1024
+    const val MAX_UNCONSUMED_BYTES = 512 * 1024
+    const val MAX_CONCURRENT_REQUESTS = 4
+    const val RESPONSE_START_TIMEOUT_MILLIS = 15_000L
+    const val REQUEST_TIMEOUT_MILLIS = 60_000L
+
+    private const val MAGIC = 0x4c475231 // LGR1
+    private const val HEADER_BYTES = 24
+
+    enum class BinaryType(val id: Int) {
+        HttpRequestChunk(1),
+        HttpResponseChunk(2),
+        WebSocketData(3);
+
+        companion object {
+            fun fromId(id: Int): BinaryType? = entries.firstOrNull { it.id == id }
+        }
+    }
+
+    data class BinaryFrame(
+        val type: BinaryType,
+        val flags: Int,
+        val requestId: Long,
+        val sequence: Int,
+        val payload: ByteArray
+    )
+
+    fun encode(frame: BinaryFrame): ByteArray {
+        require(frame.flags in 0..0xffff) { "Invalid flags" }
+        require(frame.requestId > 0) { "Invalid request id" }
+        require(frame.sequence >= 0) { "Invalid sequence" }
+        require(frame.payload.size <= MAX_CHUNK_BYTES) { "Chunk is too large" }
+        return ByteBuffer.allocate(HEADER_BYTES + frame.payload.size)
+            .order(ByteOrder.BIG_ENDIAN)
+            .putInt(MAGIC)
+            .put(VERSION.toByte())
+            .put(frame.type.id.toByte())
+            .putShort(frame.flags.toShort())
+            .putLong(frame.requestId)
+            .putInt(frame.sequence)
+            .putInt(frame.payload.size)
+            .put(frame.payload)
+            .array()
+    }
+
+    fun decode(bytes: ByteArray): BinaryFrame {
+        require(bytes.size >= HEADER_BYTES) { "Truncated relay frame" }
+        require(bytes.size <= HEADER_BYTES + MAX_CHUNK_BYTES) { "Relay frame is too large" }
+        val buffer = ByteBuffer.wrap(bytes).order(ByteOrder.BIG_ENDIAN)
+        require(buffer.int == MAGIC) { "Invalid relay frame magic" }
+        require(buffer.get().toInt() and 0xff == VERSION) { "Unsupported relay protocol" }
+        val type = BinaryType.fromId(buffer.get().toInt() and 0xff)
+            ?: throw IllegalArgumentException("Unknown relay frame type")
+        val flags = buffer.short.toInt() and 0xffff
+        val requestId = buffer.long
+        val sequence = buffer.int
+        val payloadLength = buffer.int
+        require(requestId > 0) { "Invalid request id" }
+        require(sequence >= 0) { "Invalid sequence" }
+        require(payloadLength in 0..MAX_CHUNK_BYTES) { "Invalid payload length" }
+        require(buffer.remaining() == payloadLength) { "Relay frame length mismatch" }
+        return BinaryFrame(type, flags, requestId, sequence, ByteArray(payloadLength).also(buffer::get))
+    }
+}
+
+internal data class RelayControlMessage(
+    val v: Int = RelayProtocol.VERSION,
+    val type: String,
+    val protocolVersion: Int? = null,
+    val minimumProtocolVersion: Int? = null,
+    val deviceId: String? = null,
+    val deviceName: String? = null,
+    val nonce: String? = null,
+    val expiresAt: Long? = null,
+    val epoch: Long? = null,
+    val proof: String? = null,
+    val requestId: Long? = null,
+    val method: String? = null,
+    val path: String? = null,
+    val contentLength: Long? = null,
+    val bodyBase64: String? = null,
+    val headers: Map<String, String>? = null,
+    val status: Int? = null,
+    val bytes: Int? = null,
+    val code: String? = null,
+    val message: String? = null
+)

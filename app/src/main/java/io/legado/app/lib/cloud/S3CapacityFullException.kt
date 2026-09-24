@@ -1,1 +1,9 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZAoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLk5vU3RhY2tUcmFjZUV4Y2VwdGlvbgoKY2xhc3MgUzNDYXBhY2l0eUZ1bGxFeGNlcHRpb24oCiAgICBtZXNzYWdlOiBTdHJpbmcgPSAiQWxsIFMzIGNvbnRhaW5lcnMgYXJlIGZ1bGwiLAogICAgdmFsIHNjb3BlOiBTM0NvbnRhaW5lclNjb3BlID0gUzNDb250YWluZXJTY29wZS5ERUZBVUxUCikgOiBOb1N0YWNrVHJhY2VFeGNlcHRpb24obWVzc2FnZSkKCg==
+package io.legado.app.lib.cloud
+
+import io.legado.app.exception.NoStackTraceException
+
+class S3CapacityFullException(
+    message: String = "All S3 containers are full",
+    val scope: S3ContainerScope = S3ContainerScope.DEFAULT
+) : NoStackTraceException(message)
+

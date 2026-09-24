@@ -1,1 +1,152 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAudXBkYXRlCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBDb25zdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5leGNlcHRpb24uTm9TdGFja1RyYWNlRXhjZXB0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29yb3V0aW5lLkNvcm91dGluZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmFzeW5jCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuY29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhUaW1lb3V0T3JOdWxsCgpvYmplY3QgQXBwVXBkYXRlIHsKCiAgICB2YWwgZ2l0ZWVVcGRhdGU6IEFwcFVwZGF0ZUludGVyZmFjZSBieSBsYXp5IHsKICAgICAgICBBcHBVcGRhdGVHaXRlZQogICAgfQogICAgdmFsIGdpdGh1YlVwZGF0ZTogQXBwVXBkYXRlSW50ZXJmYWNlIGJ5IGxhenkgewogICAgICAgIEFwcFVwZGF0ZUdpdEh1YgogICAgfQogICAgdmFsIHByZWZlcnJlZFVwZGF0ZTogQXBwVXBkYXRlSW50ZXJmYWNlIGJ5IGxhenkgewogICAgICAgIEFwcFVwZGF0ZUdpdEh1YgogICAgfQoKICAgIGRhdGEgY2xhc3MgVXBkYXRlSW5mbygKICAgICAgICB2YWwgdGFnTmFtZTogU3RyaW5nLAogICAgICAgIHZhbCB1cGRhdGVMb2c6IFN0cmluZywKICAgICAgICB2YWwgZG93bmxvYWRVcmw6IFN0cmluZywKICAgICAgICB2YWwgZmlsZU5hbWU6IFN0cmluZywKICAgICAgICB2YWwgdmVyc2lvbkNvZGU6IExvbmcgPSB2ZXJzaW9uQ29kZUZyb21GaWxlTmFtZShmaWxlTmFtZSksCiAgICAgICAgdmFsIHJlcXVlc3RIZWFkZXJzOiBNYXA8U3RyaW5nLCBTdHJpbmc+ID0gZW1wdHlNYXAoKQogICAgKQoKICAgIGludGVyZmFjZSBBcHBVcGRhdGVJbnRlcmZhY2UgewoKICAgICAgICBmdW4gY2hlY2soc2NvcGU6IENvcm91dGluZVNjb3BlKTogQ29yb3V0aW5lPFVwZGF0ZUluZm8+CgogICAgfQoKICAgIGZ1biBpc0xhdGVzdFZlcnNpb25FcnJvcihlcnJvcjogVGhyb3dhYmxlKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIG1lc3NhZ2UgPSBlcnJvci5tZXNzYWdlID86IHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiBlcnJvciBpcyBOb1N0YWNrVHJhY2VFeGNlcHRpb24gJiYKICAgICAgICAgICAgKG1lc3NhZ2UuY29udGFpbnMoIuacgOaWsOeJiOacrCIpIHx8IG1lc3NhZ2UuY29udGFpbnMoIumPiOKCrOmPguaJruWil+mPiCIpKQogICAgfQoKICAgIGZ1biBsYXRlc3RWZXJzaW9uRXJyb3IoKTogTm9TdGFja1RyYWNlRXhjZXB0aW9uIHsKICAgICAgICByZXR1cm4gTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLlt7LmmK/mnIDmlrDniYjmnKwiKQogICAgfQoKICAgIGZ1biB2ZXJzaW9uQ29kZUZyb21GaWxlTmFtZShmaWxlTmFtZTogU3RyaW5nKTogTG9uZyB7CiAgICAgICAgcmV0dXJuIFJlZ2V4KCIiIl4uKz9fLis/XyhbXl9dKykoPzpfKFxkKykpP1wuYXBrJCIiIikKICAgICAgICAgICAgLm1hdGNoRW50aXJlKGZpbGVOYW1lKQogICAgICAgICAgICA/Lmdyb3VwVmFsdWVzCiAgICAgICAgICAgID8uZ2V0T3JOdWxsKDIpCiAgICAgICAgICAgID8udG9Mb25nT3JOdWxsKCkKICAgICAgICAgICAgPzogMEwKICAgIH0KCiAgICBmdW4gaXNOZXdlclRoYW5DdXJyZW50KHVwZGF0ZUluZm86IFVwZGF0ZUluZm8pOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gaWYgKHVwZGF0ZUluZm8udmVyc2lvbkNvZGUgPiAwTCkgewogICAgICAgICAgICB1cGRhdGVJbmZvLnZlcnNpb25Db2RlID4gQXBwQ29uc3QuYXBwSW5mby52ZXJzaW9uQ29kZQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHVwZGF0ZUluZm8udGFnTmFtZSA+IEFwcENvbnN0LmFwcEluZm8udmVyc2lvbk5hbWUKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29tcGFyZVZlcnNpb24obGVmdDogVXBkYXRlSW5mbywgcmlnaHQ6IFVwZGF0ZUluZm8pOiBJbnQgewogICAgICAgIHJldHVybiBpZiAobGVmdC52ZXJzaW9uQ29kZSA+IDBMICYmIHJpZ2h0LnZlcnNpb25Db2RlID4gMEwpIHsKICAgICAgICAgICAgbGVmdC52ZXJzaW9uQ29kZS5jb21wYXJlVG8ocmlnaHQudmVyc2lvbkNvZGUpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbGVmdC50YWdOYW1lLmNvbXBhcmVUbyhyaWdodC50YWdOYW1lKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIG9iamVjdCBQcmVmZXJyZWRBcHBVcGRhdGUgOiBBcHBVcGRhdGVJbnRlcmZhY2UgewogICAgICAgIG92ZXJyaWRlIGZ1biBjaGVjayhzY29wZTogQ29yb3V0aW5lU2NvcGUpOiBDb3JvdXRpbmU8VXBkYXRlSW5mbz4gewogICAgICAgICAgICByZXR1cm4gQ29yb3V0aW5lLmFzeW5jKHNjb3BlKSB7CiAgICAgICAgICAgICAgICBjaGVja05vdygpCiAgICAgICAgICAgIH0udGltZW91dCgxNTAwMCkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gY2hlY2tOb3coKTogVXBkYXRlSW5mbyA9IGNvcm91dGluZVNjb3BlIHsKICAgICAgICAgICAgdmFsIG9mZmljaWFsRGVmZXJyZWQgPSBhc3luYyB7CiAgICAgICAgICAgICAgICB3aXRoVGltZW91dE9yTnVsbCg4XzAwMCkgewogICAgICAgICAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgY2hlY2tPZmZpY2lhbE5vdygpIH0KICAgICAgICAgICAgICAgIH0gPzogUmVzdWx0LmZhaWx1cmUoTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLmraPlvI/niYjmm7TmlrDmo4Dmn6XotoXml7YiKSkKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoIUFwcFVwZGF0ZUNvbmZpZy5pbnRlcm5hbEJldGFDb25maWd1cmVkKSB7CiAgICAgICAgICAgICAgICByZXR1cm5AY29yb3V0aW5lU2NvcGUgb2ZmaWNpYWxEZWZlcnJlZC5hd2FpdCgpLmdldE9yVGhyb3coKQogICAgICAgICAgICB9CgogICAgICAgICAgICB2YWwgaW50ZXJuYWxCZXRhRGVmZXJyZWQgPSBhc3luYyB7CiAgICAgICAgICAgICAgICB3aXRoVGltZW91dE9yTnVsbCg4XzAwMCkgewogICAgICAgICAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgQXBwVXBkYXRlSW50ZXJuYWwuY2hlY2tOb3coKSB9CiAgICAgICAgICAgICAgICB9ID86IFJlc3VsdC5mYWlsdXJlKE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi5YaF5rWL54mI5pu05paw5qOA5p+l6LaF5pe2IikpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHZhbCBpbnRlcm5hbEJldGFSZXN1bHQgPSBpbnRlcm5hbEJldGFEZWZlcnJlZC5hd2FpdCgpCiAgICAgICAgICAgIHZhbCBvZmZpY2lhbFJlc3VsdCA9IG9mZmljaWFsRGVmZXJyZWQuYXdhaXQoKQogICAgICAgICAgICB2YWwgb2ZmaWNpYWwgPSBvZmZpY2lhbFJlc3VsdC5nZXRPck51bGwoKQogICAgICAgICAgICB2YWwgaW50ZXJuYWxCZXRhID0gaW50ZXJuYWxCZXRhUmVzdWx0LmdldE9yTnVsbCgpCgogICAgICAgICAgICBpZiAob2ZmaWNpYWwgIT0gbnVsbCAmJiBpbnRlcm5hbEJldGEgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgcmV0dXJuQGNvcm91dGluZVNjb3BlIGlmIChjb21wYXJlVmVyc2lvbihvZmZpY2lhbCwgaW50ZXJuYWxCZXRhKSA+PSAwKSB7CiAgICAgICAgICAgICAgICAgICAgb2ZmaWNpYWwKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgaW50ZXJuYWxCZXRhCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgb2ZmaWNpYWw/LmxldCB7IHJldHVybkBjb3JvdXRpbmVTY29wZSBpdCB9CiAgICAgICAgICAgIGludGVybmFsQmV0YT8ubGV0IHsgcmV0dXJuQGNvcm91dGluZVNjb3BlIGl0IH0KCiAgICAgICAgICAgIHZhbCBvZmZpY2lhbEVycm9yID0gb2ZmaWNpYWxSZXN1bHQuZXhjZXB0aW9uT3JOdWxsKCkKICAgICAgICAgICAgdmFsIGludGVybmFsQmV0YUVycm9yID0gaW50ZXJuYWxCZXRhUmVzdWx0LmV4Y2VwdGlvbk9yTnVsbCgpCiAgICAgICAgICAgIGlmIChvZmZpY2lhbEVycm9yICE9IG51bGwgJiYgIWlzTGF0ZXN0VmVyc2lvbkVycm9yKG9mZmljaWFsRXJyb3IpKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBvZmZpY2lhbEVycm9yCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGludGVybmFsQmV0YUVycm9yICE9IG51bGwgJiYgIWlzTGF0ZXN0VmVyc2lvbkVycm9yKGludGVybmFsQmV0YUVycm9yKSkgewogICAgICAgICAgICAgICAgdGhyb3cgaW50ZXJuYWxCZXRhRXJyb3IKICAgICAgICAgICAgfQogICAgICAgICAgICB0aHJvdyBvZmZpY2lhbEVycm9yID86IGludGVybmFsQmV0YUVycm9yID86IGxhdGVzdFZlcnNpb25FcnJvcigpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGNoZWNrT2ZmaWNpYWxOb3coKTogVXBkYXRlSW5mbyB7CiAgICAgICAgICAgIHJldHVybiB3aGVuIChBcHBVcGRhdGVDb25maWcuc3RyYXRlZ3kpIHsKICAgICAgICAgICAgICAgIEFwcFVwZGF0ZUNvbmZpZy5TVFJBVEVHWV9HSVRFRV9PTkxZIC0+IEFwcFVwZGF0ZUdpdGVlLmNoZWNrTm93KCkKICAgICAgICAgICAgICAgIEFwcFVwZGF0ZUNvbmZpZy5TVFJBVEVHWV9HSVRIVUJfT05MWSAtPiBBcHBVcGRhdGVHaXRIdWIuY2hlY2tOb3coKQogICAgICAgICAgICAgICAgZWxzZSAtPiBjaGVja0dpdGVlVGhlbkdpdGh1YigpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gY2hlY2tHaXRlZVRoZW5HaXRodWIoKTogVXBkYXRlSW5mbyB7CiAgICAgICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICAgICAgQXBwVXBkYXRlR2l0ZWUuY2hlY2tOb3coKQogICAgICAgICAgICB9IGNhdGNoIChnaXRlZUVycm9yOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgQXBwVXBkYXRlR2l0SHViLmNoZWNrTm93KCkKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGdpdGh1YkVycm9yOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoaXNMYXRlc3RWZXJzaW9uRXJyb3IoZ2l0ZWVFcnJvcikgJiYgIWlzTGF0ZXN0VmVyc2lvbkVycm9yKGdpdGh1YkVycm9yKSkgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBnaXRodWJFcnJvcgogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAoaXNMYXRlc3RWZXJzaW9uRXJyb3IoZ2l0aHViRXJyb3IpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IGdpdGh1YkVycm9yCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigKICAgICAgICAgICAgICAgICAgICAgICAgIkdpdGVlIOabtOaWsOWksei0pTogJHtnaXRlZUVycm9yLmxvY2FsaXplZE1lc3NhZ2UgPzogZ2l0ZWVFcnJvci5tZXNzYWdlID86IGdpdGVlRXJyb3J9XG4iICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJHaXRIdWIg5pu05paw5aSx6LSlOiAke2dpdGh1YkVycm9yLmxvY2FsaXplZE1lc3NhZ2UgPzogZ2l0aHViRXJyb3IubWVzc2FnZSA/OiBnaXRodWJFcnJvcn0iCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.help.update
+
+import io.legado.app.constant.AppConst
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.coroutine.Coroutine
+import kotlinx.coroutines.async
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.withTimeoutOrNull
+
+object AppUpdate {
+
+    val giteeUpdate: AppUpdateInterface by lazy {
+        AppUpdateGitee
+    }
+    val githubUpdate: AppUpdateInterface by lazy {
+        AppUpdateGitHub
+    }
+    val preferredUpdate: AppUpdateInterface by lazy {
+        PreferredAppUpdate
+    }
+
+    data class UpdateInfo(
+        val tagName: String,
+        val updateLog: String,
+        val downloadUrl: String,
+        val fileName: String,
+        val versionCode: Long = versionCodeFromFileName(fileName),
+        val requestHeaders: Map<String, String> = emptyMap()
+    )
+
+    interface AppUpdateInterface {
+
+        fun check(scope: CoroutineScope): Coroutine<UpdateInfo>
+
+    }
+
+    fun isLatestVersionError(error: Throwable): Boolean {
+        val message = error.message ?: return false
+        return error is NoStackTraceException &&
+            (message.contains("最新版本") || message.contains("鏈€鏂扮増鏈"))
+    }
+
+    fun latestVersionError(): NoStackTraceException {
+        return NoStackTraceException("已是最新版本")
+    }
+
+    fun versionCodeFromFileName(fileName: String): Long {
+        return Regex("""^.+?_.+?_([^_]+)(?:_(\d+))?\.apk$""")
+            .matchEntire(fileName)
+            ?.groupValues
+            ?.getOrNull(2)
+            ?.toLongOrNull()
+            ?: 0L
+    }
+
+    fun isNewerThanCurrent(updateInfo: UpdateInfo): Boolean {
+        return if (updateInfo.versionCode > 0L) {
+            updateInfo.versionCode > AppConst.appInfo.versionCode
+        } else {
+            updateInfo.tagName > AppConst.appInfo.versionName
+        }
+    }
+
+    private fun compareVersion(left: UpdateInfo, right: UpdateInfo): Int {
+        return if (left.versionCode > 0L && right.versionCode > 0L) {
+            left.versionCode.compareTo(right.versionCode)
+        } else {
+            left.tagName.compareTo(right.tagName)
+        }
+    }
+
+    private object PreferredAppUpdate : AppUpdateInterface {
+        override fun check(scope: CoroutineScope): Coroutine<UpdateInfo> {
+            return Coroutine.async(scope) {
+                checkNow()
+            }.timeout(15000)
+        }
+
+        private suspend fun checkNow(): UpdateInfo = coroutineScope {
+            val officialDeferred = async {
+                withTimeoutOrNull(8_000) {
+                    runCatching { checkOfficialNow() }
+                } ?: Result.failure(NoStackTraceException("正式版更新检查超时"))
+            }
+            if (!AppUpdateConfig.internalBetaConfigured) {
+                return@coroutineScope officialDeferred.await().getOrThrow()
+            }
+
+            val internalBetaDeferred = async {
+                withTimeoutOrNull(8_000) {
+                    runCatching { AppUpdateInternal.checkNow() }
+                } ?: Result.failure(NoStackTraceException("内测版更新检查超时"))
+            }
+
+            val internalBetaResult = internalBetaDeferred.await()
+            val officialResult = officialDeferred.await()
+            val official = officialResult.getOrNull()
+            val internalBeta = internalBetaResult.getOrNull()
+
+            if (official != null && internalBeta != null) {
+                return@coroutineScope if (compareVersion(official, internalBeta) >= 0) {
+                    official
+                } else {
+                    internalBeta
+                }
+            }
+            official?.let { return@coroutineScope it }
+            internalBeta?.let { return@coroutineScope it }
+
+            val officialError = officialResult.exceptionOrNull()
+            val internalBetaError = internalBetaResult.exceptionOrNull()
+            if (officialError != null && !isLatestVersionError(officialError)) {
+                throw officialError
+            }
+            if (internalBetaError != null && !isLatestVersionError(internalBetaError)) {
+                throw internalBetaError
+            }
+            throw officialError ?: internalBetaError ?: latestVersionError()
+        }
+
+        private suspend fun checkOfficialNow(): UpdateInfo {
+            return when (AppUpdateConfig.strategy) {
+                AppUpdateConfig.STRATEGY_GITEE_ONLY -> AppUpdateGitee.checkNow()
+                AppUpdateConfig.STRATEGY_GITHUB_ONLY -> AppUpdateGitHub.checkNow()
+                else -> checkGiteeThenGithub()
+            }
+        }
+
+        private suspend fun checkGiteeThenGithub(): UpdateInfo {
+            return try {
+                AppUpdateGitee.checkNow()
+            } catch (giteeError: Throwable) {
+                try {
+                    AppUpdateGitHub.checkNow()
+                } catch (githubError: Throwable) {
+                    if (isLatestVersionError(giteeError) && !isLatestVersionError(githubError)) {
+                        throw githubError
+                    }
+                    if (isLatestVersionError(githubError)) {
+                        throw githubError
+                    }
+                    throw NoStackTraceException(
+                        "Gitee 更新失败: ${giteeError.localizedMessage ?: giteeError.message ?: giteeError}\n" +
+                            "GitHub 更新失败: ${githubError.localizedMessage ?: githubError.message ?: githubError}"
+                    )
+                }
+            }
+        }
+    }
+
+}

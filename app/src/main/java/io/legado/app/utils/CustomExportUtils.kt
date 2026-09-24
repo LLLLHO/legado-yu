@@ -1,1 +1,27 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKCi8vIOWMuemFjeW+heKAnOi+k+WFpeeahOeroOiKguKAneWtl+espuS4sgpwcml2YXRlIHZhbCByZWdleEVwaXNvZGUgPSBSZWdleCgiXFxkKygtXFxkKyk/KCxcXGQrKC1cXGQrKT8pKiIpCgovKioKICog5piv5ZCm5ZCv55So6Ieq5a6a5LmJ5a+85Ye6CiAqCiAqIEBhdXRob3IgRGlzY3V0CiAqLwpmdW4gZW5hYmxlQ3VzdG9tRXhwb3J0KCk6IEJvb2xlYW4gewogICAgcmV0dXJuIEFwcENvbmZpZy5lbmFibGVDdXN0b21FeHBvcnQgJiYgQXBwQ29uZmlnLmV4cG9ydFR5cGUgPT0gMQp9CgovKioKICog6aqM6K+BIOi+k+WFpeeahOiMg+WbtCDmmK/lkKbmraPnoa4KICoKICogQHNpbmNlIDEuMC4wCiAqIEBhdXRob3IgRGlzY3V0CiAqIEBwYXJhbSB0ZXh0IOi+k+WFpeeahOiMg+WbtCDlrZfnrKbkuLIKICogQHJldHVybiDmmK/lkKbmraPnoa4KICovCmZ1biB2ZXJpZmljYXRpb25GaWVsZCh0ZXh0OiBTdHJpbmcpOiBCb29sZWFuIHsKICAgIHJldHVybiB0ZXh0Lm1hdGNoZXMocmVnZXhFcGlzb2RlKQp9
+package io.legado.app.utils
+
+import io.legado.app.help.config.AppConfig
+
+// 匹配待“输入的章节”字符串
+private val regexEpisode = Regex("\\d+(-\\d+)?(,\\d+(-\\d+)?)*")
+
+/**
+ * 是否启用自定义导出
+ *
+ * @author Discut
+ */
+fun enableCustomExport(): Boolean {
+    return AppConfig.enableCustomExport && AppConfig.exportType == 1
+}
+
+/**
+ * 验证 输入的范围 是否正确
+ *
+ * @since 1.0.0
+ * @author Discut
+ * @param text 输入的范围 字符串
+ * @return 是否正确
+ */
+fun verificationField(text: String): Boolean {
+    return text.matches(regexEpisode)
+}

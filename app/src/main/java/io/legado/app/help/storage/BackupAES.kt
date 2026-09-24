@@ -1,1 +1,9 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuc3RvcmFnZQoKaW1wb3J0IGNuLmh1dG9vbC5jcnlwdG8uc3ltbWV0cmljLkFFUwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5Mb2NhbENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5NRDVVdGlscwoKY2xhc3MgQmFja3VwQUVTIDogQUVTKAogICAgTUQ1VXRpbHMubWQ1RW5jb2RlKExvY2FsQ29uZmlnLnBhc3N3b3JkID86ICIiKS5lbmNvZGVUb0J5dGVBcnJheSgwLCAxNikKKQ==
+package io.legado.app.help.storage
+
+import cn.hutool.crypto.symmetric.AES
+import io.legado.app.help.config.LocalConfig
+import io.legado.app.utils.MD5Utils
+
+class BackupAES : AES(
+    MD5Utils.md5Encode(LocalConfig.password ?: "").encodeToByteArray(0, 16)
+)

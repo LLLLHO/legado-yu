@@ -1,1 +1,225 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCi8qKiBBIGRlY2xhcmF0aW9uIGxpc3QsIG5vdCBhIHN0eWxlc2hlZXQ6IGltcG9ydGVkIHJ1bGVzIGNhbm5vdCBhZGQgc2VsZWN0b3JzIG9yIHNjcmlwdHMuICovCm9iamVjdCBIaWdobGlnaHRTdHlsZSB7CiAgICBkYXRhIGNsYXNzIFBhbGV0dGUoCiAgICAgICAgdmFsIHRleHQ6IFN0cmluZyA9ICIjMzMzMzMzIiwKICAgICAgICB2YWwgYWNjZW50OiBTdHJpbmcgPSAiIzAwODU3NyIsCiAgICAgICAgdmFsIGJhY2tncm91bmQ6IFN0cmluZyA9ICIjZmZmZmZmIiwKICAgICAgICB2YWwgbmlnaHQ6IEJvb2xlYW4gPSBmYWxzZQogICAgKQoKICAgIHByaXZhdGUgdmFsIGFsbG93ZWQgPSBzZXRPZigKICAgICAgICAiY29sb3IiLCAiYmFja2dyb3VuZC1jb2xvciIsICJiYWNrZ3JvdW5kLXBvc2l0aW9uIiwgImJhY2tncm91bmQtc2l6ZSIsICJiYWNrZ3JvdW5kLXJlcGVhdCIsCiAgICAgICAgImZvbnQtc2l6ZSIsICJmb250LXdlaWdodCIsICJmb250LXN0eWxlIiwgImZvbnQtZmFtaWx5IiwgImxpbmUtaGVpZ2h0IiwgImxldHRlci1zcGFjaW5nIiwKICAgICAgICAidGV4dC1hbGlnbiIsICJ0ZXh0LWluZGVudCIsICJ0ZXh0LWRlY29yYXRpb24iLCAidGV4dC1kZWNvcmF0aW9uLWxpbmUiLCAidGV4dC1kZWNvcmF0aW9uLXN0eWxlIiwKICAgICAgICAidGV4dC1kZWNvcmF0aW9uLWNvbG9yIiwgInRleHQtZGVjb3JhdGlvbi10aGlja25lc3MiLCAidGV4dC11bmRlcmxpbmUtb2Zmc2V0IiwgInRleHQtc2hhZG93IiwKICAgICAgICAiYm9yZGVyIiwgImJvcmRlci10b3AiLCAiYm9yZGVyLWJvdHRvbSIsICJib3JkZXItbGVmdCIsICJib3JkZXItcmlnaHQiLCAiYm9yZGVyLWNvbG9yIiwKICAgICAgICAiYm9yZGVyLXdpZHRoIiwgImJvcmRlci1zdHlsZSIsICJib3JkZXItcmFkaXVzIiwgInBhZGRpbmciLCAicGFkZGluZy10b3AiLCAicGFkZGluZy1ib3R0b20iLAogICAgICAgICJwYWRkaW5nLWxlZnQiLCAicGFkZGluZy1yaWdodCIsICJtYXJnaW4iLCAibWFyZ2luLXRvcCIsICJtYXJnaW4tYm90dG9tIiwgIm1hcmdpbi1sZWZ0IiwKICAgICAgICAibWFyZ2luLXJpZ2h0IiwgImRpc3BsYXkiLCAidmVydGljYWwtYWxpZ24iLCAiYm94LXNoYWRvdyIKICAgICkKICAgIHByaXZhdGUgdmFsIHVuc2FmZSA9IFJlZ2V4KCJbPD57fUBcXFxcXXwvXFwqfFxcKi98dXJsXFxzKlxcKHxleHByZXNzaW9uXFxzKlxcKHxqYXZhc2NyaXB0OiIsCiAgICAgICAgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UpCgogICAgZnVuIGNvbG9yKG5hbWU6IFN0cmluZywgcGFsZXR0ZTogUGFsZXR0ZSk6IFN0cmluZyB7CiAgICAgICAgaWYgKG5hbWUgPT0gImFjY2VudCIpIHJldHVybiBwYWxldHRlLmFjY2VudAogICAgICAgIHZhbCBjb2xvcnMgPSBpZiAocGFsZXR0ZS5uaWdodCkgbWFwT2YoCiAgICAgICAgICAgICJyZWQiIHRvICIjZjg3MTcxIiwgIm9yYW5nZSIgdG8gIiNmYjkyM2MiLCAieWVsbG93IiB0byAiI2ZhY2MxNSIsCiAgICAgICAgICAgICJncmVlbiIgdG8gIiM0YWRlODAiLCAidGVhbCIgdG8gIiMyZGQ0YmYiLCAiYmx1ZSIgdG8gIiM2MGE1ZmEiLAogICAgICAgICAgICAicHVycGxlIiB0byAiI2MwODRmYyIsICJwaW5rIiB0byAiI2Y0NzJiNiIsICJicm93biIgdG8gIiNiY2FhYTQiLAogICAgICAgICAgICAiZ3JheSIgdG8gIiM5Y2EzYWYiCiAgICAgICAgKSBlbHNlIG1hcE9mKAogICAgICAgICAgICAicmVkIiB0byAiI2RjMjYyNiIsICJvcmFuZ2UiIHRvICIjYzY1ZDEwIiwgInllbGxvdyIgdG8gIiM5MjcwMDAiLAogICAgICAgICAgICAiZ3JlZW4iIHRvICIjMTU4MDNkIiwgInRlYWwiIHRvICIjMGY3NjZlIiwgImJsdWUiIHRvICIjMjU2M2ViIiwKICAgICAgICAgICAgInB1cnBsZSIgdG8gIiM5MzMzZWEiLCAicGluayIgdG8gIiNkYjI3NzciLCAiYnJvd24iIHRvICIjNzk1NTQ4IiwKICAgICAgICAgICAgImdyYXkiIHRvICIjNmI3MjgwIgogICAgICAgICkKICAgICAgICByZXR1cm4gY29sb3JzW25hbWVdID86IHBhbGV0dGUuYWNjZW50CiAgICB9CgogICAgZnVuIGRlY2xhcmF0aW9ucyhydWxlOiBIaWdobGlnaHRSdWxlLCBwYWxldHRlOiBQYWxldHRlLCBhc3NldFVybDogKFN0cmluZykgLT4gU3RyaW5nKTogTWFwPFN0cmluZywgU3RyaW5nPiB7CiAgICAgICAgdmFsIHZhbHVlcyA9IGxpbmtlZE1hcE9mPFN0cmluZywgU3RyaW5nPigpCiAgICAgICAgdmFsIHJhdyA9IHJ1bGUuc3R5bGVDc3NUZXh0LnNwbGl0KCc7JykubWFwTm90TnVsbCB7IGVudHJ5IC0+CiAgICAgICAgICAgIHZhbCBzcGxpdCA9IGVudHJ5LmluZGV4T2YoJzonKQogICAgICAgICAgICBpZiAoc3BsaXQgPCAxKSBudWxsIGVsc2UgZW50cnkuc3Vic3RyaW5nKDAsIHNwbGl0KS50cmltKCkubG93ZXJjYXNlKCkgdG8KICAgICAgICAgICAgICAgIGVudHJ5LnN1YnN0cmluZyhzcGxpdCArIDEpLnRyaW0oKQogICAgICAgIH0udG9NYXAoKQogICAgICAgIGlmIChyYXcuaXNFbXB0eSgpIHx8IHJhdy5rZXlzLmFsbCB7IGl0ID09ICJmb250LWZhbWlseSIgfSkgewogICAgICAgICAgICB2YWwgY29sb3IgPSBjb2xvcihydWxlLnN0eWxlQ29sb3JUeXBlLCBwYWxldHRlKQogICAgICAgICAgICB3aGVuIChydWxlLnN0eWxlVHlwZSkgewogICAgICAgICAgICAgICAgImJhY2tncm91bmQiIC0+IHsKICAgICAgICAgICAgICAgICAgICB2YWx1ZXNbImJhY2tncm91bmQtY29sb3IiXSA9IGNvbG9yCiAgICAgICAgICAgICAgICAgICAgdmFsdWVzWyJjb2xvciJdID0gIiNmZmZmZmYiCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAidGV4dENvbG9yIiAtPiB2YWx1ZXNbImNvbG9yIl0gPSBjb2xvcgogICAgICAgICAgICAgICAgZWxzZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgdmFsdWVzWyJ0ZXh0LWRlY29yYXRpb24tbGluZSJdID0gaWYgKHJ1bGUuc3R5bGVUeXBlID09ICJzdHJpa2V0aHJvdWdoIikgImxpbmUtdGhyb3VnaCIgZWxzZSAidW5kZXJsaW5lIgogICAgICAgICAgICAgICAgICAgIHZhbHVlc1sidGV4dC1kZWNvcmF0aW9uLXN0eWxlIl0gPSB3aGVuIChydWxlLnN0eWxlVHlwZSkgewogICAgICAgICAgICAgICAgICAgICAgICAiZG91YmxlTGluZSIgLT4gImRvdWJsZSIKICAgICAgICAgICAgICAgICAgICAgICAgImRvdHRlZExpbmUiIC0+ICJkb3R0ZWQiCiAgICAgICAgICAgICAgICAgICAgICAgICJ3YXZ5TGluZSIgLT4gIndhdnkiCiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gInNvbGlkIgogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB2YWx1ZXNbInRleHQtZGVjb3JhdGlvbi1jb2xvciJdID0gY29sb3IKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByYXcuZm9yRWFjaCB7IChwcm9wZXJ0eSwgb3JpZ2luYWwpIC0+CiAgICAgICAgICAgIGlmIChwcm9wZXJ0eSAhaW4gYWxsb3dlZCkgcmV0dXJuQGZvckVhY2gKICAgICAgICAgICAgdmFyIHZhbHVlID0gb3JpZ2luYWwKICAgICAgICAgICAgICAgIC5yZXBsYWNlKCJ7cHJpbWFyeUNvbG9yfSIsIHBhbGV0dGUudGV4dCkKICAgICAgICAgICAgICAgIC5yZXBsYWNlKCJ7dGV4dENvbG9yfSIsIHBhbGV0dGUudGV4dCkKICAgICAgICAgICAgICAgIC5yZXBsYWNlKCJ7YWNjZW50Q29sb3J9IiwgcGFsZXR0ZS5hY2NlbnQpCiAgICAgICAgICAgICAgICAucmVwbGFjZSgie2JhY2tncm91bmRDb2xvcn0iLCBwYWxldHRlLmJhY2tncm91bmQpCiAgICAgICAgICAgICAgICAucmVtb3ZlU3VmZml4KCIhaW1wb3J0YW50IikudHJpbSgpCiAgICAgICAgICAgIGlmIChwcm9wZXJ0eSA9PSAiZm9udC1mYW1pbHkiICYmIHZhbHVlLmNvbnRhaW5zKCJyZWVkZW4tZm9udDoiLCB0cnVlKSkgdmFsdWUgPSAiaW5oZXJpdCIKICAgICAgICAgICAgaWYgKHZhbHVlLmlzRW1wdHkoKSB8fCB2YWx1ZSA9PSAicHgiIHx8IHZhbHVlLmxlbmd0aCA+IDEwMjQgfHwgdW5zYWZlLmNvbnRhaW5zTWF0Y2hJbih2YWx1ZSkpIHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgIC8vIEEgaGlkZGVuIG9yIG91dC1vZi1mbG93IG1hdGNoIHdvdWxkIHJlbW92ZSB3b3JkcyBmcm9tIHNlbGVjdGlvbi9wYWdpbmF0aW9uLgogICAgICAgICAgICBpZiAocHJvcGVydHkgPT0gImRpc3BsYXkiICYmIHZhbHVlICFpbiBzZXRPZigiaW5saW5lIiwgImlubGluZS1ibG9jayIsICJibG9jayIpKSByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICB2YWx1ZXNbcHJvcGVydHldID0gdmFsdWUKICAgICAgICB9CiAgICAgICAgcnVsZS5hc3NldD8ubGV0IHsgaWQgLT4KICAgICAgICAgICAgdmFsIHVybCA9IGFzc2V0VXJsKGlkKQogICAgICAgICAgICAvLyBBc3NldCBVUkxzIGFyZSBnZW5lcmF0ZWQgYnkgdGhlIHJlYWRlciwgbmV2ZXIgdGFrZW4gZnJvbSB0aGUgcGFja2FnZSBDU1MuCiAgICAgICAgICAgIGlmICghdXJsLmNvbnRhaW5zKCciJykgJiYgIXVybC5jb250YWlucygnPCcpICYmICF1cmwuY29udGFpbnMoJz4nKSkgewogICAgICAgICAgICAgICAgdmFsdWVzWyJiYWNrZ3JvdW5kLWltYWdlIl0gPSAidXJsKFwiIiArIHVybCArICJcIikiCiAgICAgICAgICAgICAgICB2YWx1ZXMucHV0SWZBYnNlbnQoImJhY2tncm91bmQtc2l6ZSIsICIxMDAlIDEwMCUiKQogICAgICAgICAgICAgICAgdmFsdWVzLnB1dElmQWJzZW50KCJiYWNrZ3JvdW5kLXJlcGVhdCIsICJuby1yZXBlYXQiKQogICAgICAgICAgICAgICAgdmFsdWVzLnB1dElmQWJzZW50KCJiYWNrZ3JvdW5kLXBvc2l0aW9uIiwgImNlbnRlciIpCiAgICAgICAgICAgICAgICBuaW5lU2xpY2UocnVsZSwgcmF3KT8ubGV0IHsgc2xpY2VzIC0+CiAgICAgICAgICAgICAgICAgICAgdmFsdWVzWyJib3JkZXItaW1hZ2Utc291cmNlIl0gPSAidXJsKFwiIiArIHVybCArICJcIikiCiAgICAgICAgICAgICAgICAgICAgdmFsdWVzWyJib3JkZXItaW1hZ2Utc2xpY2UiXSA9IHNsaWNlcyArICIgZmlsbCIKICAgICAgICAgICAgICAgICAgICAvLyBUaGVzZSBhcmUgc291cmNlLWltYWdlIGNhcHMsIG5vdCB0ZXh0IHBhZGRpbmcuIExldCB0aGUKICAgICAgICAgICAgICAgICAgICAvLyBicm93c2VyIGZpdCB0aGVpciBpbnRyaW5zaWMgZGltZW5zaW9ucyB3aXRoIG9uZSBzY2FsZSBmb3IKICAgICAgICAgICAgICAgICAgICAvLyBhbGwgZm91ciBzaWRlczsgYXNzaWduaW5nIHRoZSBwYWRkaW5nIGluZGVwZW5kZW50bHkgd291bGQKICAgICAgICAgICAgICAgICAgICAvLyBzcXVhc2ggYSBoYWxmLWltYWdlIGNhcCBpbnRvIGEgZmV3IHBpeGVscyBhbmQgbG9zZSBpdHMgYXJ0LgogICAgICAgICAgICAgICAgICAgIHZhbHVlc1siYm9yZGVyLWltYWdlLXdpZHRoIl0gPSAiYXV0byIKICAgICAgICAgICAgICAgICAgICB2YWx1ZXNbImJvcmRlci1pbWFnZS1yZXBlYXQiXSA9ICJzdHJldGNoIgogICAgICAgICAgICAgICAgICAgIHZhbHVlc1siYmFja2dyb3VuZC1pbWFnZSJdID0gIm5vbmUiCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsdWVzWyJib3gtZGVjb3JhdGlvbi1icmVhayJdID0gImNsb25lIgogICAgICAgIHZhbHVlc1siLXdlYmtpdC1ib3gtZGVjb3JhdGlvbi1icmVhayJdID0gImNsb25lIgogICAgICAgIHJldHVybiB2YWx1ZXMKICAgIH0KCiAgICAvKiogUmVlZGVuIHN0b3JlcyB0aGUgc3RyZXRjaCByZWN0YW5nbGUgYXMgeDEseTEseDIseTIsIG9wdGlvbmFsbHkgLyBpbWFnZVdpZHRoLGltYWdlSGVpZ2h0LiAqLwogICAgcHJpdmF0ZSBmdW4gbmluZVNsaWNlKHJ1bGU6IEhpZ2hsaWdodFJ1bGUsIHJhdzogTWFwPFN0cmluZywgU3RyaW5nPik6IFN0cmluZz8gewogICAgICAgIHZhbCBzcGVjID0gcmF3WyJyZWVkZW4tYmFja2dyb3VuZC1uaW5lLXNsaWNlIl0gPzogcmF3WyItLXJlZWRlbi1iYWNrZ3JvdW5kLW5pbmUtc2xpY2UiXSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBudW1iZXJzID0gUmVnZXgoIlswLTldKyg/OlxcLlswLTldKyk/IikuZmluZEFsbChzcGVjKS5tYXAgeyBpdC52YWx1ZS50b0RvdWJsZSgpIH0udG9MaXN0KCkKICAgICAgICBpZiAobnVtYmVycy5zaXplICE9IDQgJiYgbnVtYmVycy5zaXplICE9IDYpIHJldHVybiBudWxsCiAgICAgICAgdmFsIHdpZHRoID0gbnVtYmVycy5nZXRPck51bGwoNCkgPzogcnVsZS5pbWFnZVdpZHRoLnRvRG91YmxlKCkKICAgICAgICB2YWwgaGVpZ2h0ID0gbnVtYmVycy5nZXRPck51bGwoNSkgPzogcnVsZS5pbWFnZUhlaWdodC50b0RvdWJsZSgpCiAgICAgICAgdmFsICh4MSwgeTEsIHgyLCB5MikgPSBudW1iZXJzCiAgICAgICAgaWYgKHdpZHRoIDw9IDAgfHwgaGVpZ2h0IDw9IDAgfHwgeDEgPj0geDIgfHwgeTEgPj0geTIgfHwgeDIgPiB3aWR0aCB8fCB5MiA+IGhlaWdodCkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gbGlzdE9mKHkxIC8gaGVpZ2h0LCAod2lkdGggLSB4MikgLyB3aWR0aCwgKGhlaWdodCAtIHkyKSAvIGhlaWdodCwgeDEgLyB3aWR0aCkKICAgICAgICAgICAgLmpvaW5Ub1N0cmluZygiICIpIHsgamF2YS5sYW5nLlN0cmluZy5mb3JtYXQoamF2YS51dGlsLkxvY2FsZS5ST09ULCAiJS40ZiUlIiwgaXQgKiAxMDApIH0KICAgIH0KCiAgICBmdW4gY3NzKHJ1bGU6IEhpZ2hsaWdodFJ1bGUsIHBhbGV0dGU6IFBhbGV0dGUsIGFzc2V0VXJsOiAoU3RyaW5nKSAtPiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCB2YWx1ZXMgPSBkZWNsYXJhdGlvbnMocnVsZSwgcGFsZXR0ZSwgYXNzZXRVcmwpLnRvTXV0YWJsZU1hcCgpCiAgICAgICAgdmFsIGxheW91dCA9IGlubGluZUxheW91dChydWxlLCBwYWxldHRlKT8udGFrZUlmIHsKICAgICAgICAgICAgdmFsdWVzLmNvbnRhaW5zS2V5KCJiYWNrZ3JvdW5kLWltYWdlIikgfHwgdmFsdWVzLmNvbnRhaW5zS2V5KCJib3JkZXItaW1hZ2Utc291cmNlIikKICAgICAgICB9CiAgICAgICAgaWYgKGxheW91dCAhPSBudWxsKSB7CiAgICAgICAgICAgIC8vIENsb25lZCBpbmxpbmUgcGFkZGluZyBkaXNhYmxlcyBDaHJvbWl1bSdzIHRleHQganVzdGlmaWNhdGlvbi4gUGFpbnQKICAgICAgICAgICAgLy8gdGhlIHNhbWUgY29tcGxldGUgaW1hZ2Ugb3V0c2lkZSB0aGUgZ2x5cGggYm94LCB3aGlsZSBhIHNlcGFyYXRlLAogICAgICAgICAgICAvLyBzbGljZWFibGUgaW5saW5lIHdyYXBwZXIgb3ducyB0aGUgc3BhY2UgYXQgdGhlIHR3byBtYXRjaCBib3VuZGFyaWVzLgogICAgICAgICAgICB2YWx1ZXMua2V5cy5maWx0ZXIgeyBpdCA9PSAicGFkZGluZyIgfHwgaXQuc3RhcnRzV2l0aCgicGFkZGluZy0iKSB8fAogICAgICAgICAgICAgICAgaXQgPT0gIm1hcmdpbiIgfHwgaXQuc3RhcnRzV2l0aCgibWFyZ2luLSIpIH0udG9MaXN0KCkuZm9yRWFjaCh2YWx1ZXM6OnJlbW92ZSkKICAgICAgICAgICAgdmFsdWVzWyJwYWRkaW5nIl0gPSAiMCIKICAgICAgICAgICAgdmFsdWVzWyJtYXJnaW4iXSA9ICIwIgogICAgICAgICAgICBpZiAoIXZhbHVlcy5jb250YWluc0tleSgiYm9yZGVyLWltYWdlLXNvdXJjZSIpKSB7CiAgICAgICAgICAgICAgICB2YWx1ZXNbImJvcmRlci1pbWFnZS1zb3VyY2UiXSA9IHZhbHVlcy5nZXRWYWx1ZSgiYmFja2dyb3VuZC1pbWFnZSIpCiAgICAgICAgICAgICAgICAvLyBQcm90ZWN0IGEgbmFycm93IG91dGVyIGNhcCB3aGVuIHRoZSBwYWNrYWdlIGRvZXMgbm90IHByb3ZpZGUKICAgICAgICAgICAgICAgIC8vIGEgc3RyZXRjaCByZWN0YW5nbGUuIFN0cmV0Y2hpbmcgdGhlIGVudGlyZSBpbWFnZSBzY2FsZXMgaXRzCiAgICAgICAgICAgICAgICAvLyB0cmFuc3BhcmVudCBtYXJnaW5zIHdpdGggZWFjaCBsaW5lJ3Mgd2lkdGgsIG1ha2luZyBzaG9ydCBsYXN0CiAgICAgICAgICAgICAgICAvLyBsaW5lcyBwcm90cnVkZS4gS2VlcCBhbGwgc291cmNlIHBpeGVscywgaW5jbHVkaW5nIHNvZnQgc2hhZG93cy4KICAgICAgICAgICAgICAgIHZhbCBjYXBzID0gaW5saW5lSW1hZ2VDYXBzKHJ1bGUpCiAgICAgICAgICAgICAgICB2YWx1ZXNbImJvcmRlci1pbWFnZS1zbGljZSJdID0gY2FwcyA/OiAiMCBmaWxsIgogICAgICAgICAgICAgICAgdmFsdWVzWyJib3JkZXItaW1hZ2Utd2lkdGgiXSA9IGlmIChjYXBzID09IG51bGwpICIwIiBlbHNlICJhdXRvIgogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbHVlc1siYm9yZGVyLWltYWdlLW91dHNldCJdID0gbGF5b3V0Lm91dHNldAogICAgICAgICAgICB2YWx1ZXNbImJhY2tncm91bmQtaW1hZ2UiXSA9ICJub25lIgogICAgICAgIH0KICAgICAgICByZXR1cm4gdmFsdWVzLmVudHJpZXMuam9pblRvU3RyaW5nKCI7IikgeyBpdC5rZXkgKyAiOiIgKyBpdC52YWx1ZSArICIhaW1wb3J0YW50IiB9ICsKICAgICAgICAgICAgbGF5b3V0Py5sZXQgeyAiO2xpbmUtaGVpZ2h0OiR7aXQuZmFsbGJhY2tMaW5lSGVpZ2h0fSFpbXBvcnRhbnQ7bGluZS1oZWlnaHQ6dmFyKC0tbGVnYWRvLWhpZ2hsaWdodC1saW5lLWdyaWQsJHtpdC5saW5lSGVpZ2h0fSkhaW1wb3J0YW50IiB9Lm9yRW1wdHkoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGlubGluZUltYWdlQ2FwcyhydWxlOiBIaWdobGlnaHRSdWxlKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIHdpZHRoID0gcnVsZS5pbWFnZVdpZHRoLnRvRG91YmxlKCkKICAgICAgICB2YWwgaGVpZ2h0ID0gcnVsZS5pbWFnZUhlaWdodC50b0RvdWJsZSgpCiAgICAgICAgaWYgKHdpZHRoIDw9IDIgfHwgaGVpZ2h0IDw9IDIpIHJldHVybiBudWxsCiAgICAgICAgLy8gQXQgbW9zdCBoYWxmIGFuIGltYWdlLWhlaWdodCBwZXIgY2FwIGxlYXZlcyByb29tIGZvciBldmVuIGEgb25lLWdseXBoCiAgICAgICAgLy8gZmluYWwgbGluZS4gVGhlIHdpZGUgbWlkZGxlIHJldGFpbnMgdGhlIHBhY2thZ2UncyBob3Jpem9udGFsIHN0cmV0Y2guCiAgICAgICAgdmFsIGhvcml6b250YWwgPSBtaW5PZih3aWR0aCAvIDgsIGhlaWdodCAvIDIpIC8gd2lkdGgKICAgICAgICB2YWwgdmVydGljYWwgPSAoaGVpZ2h0IC0gMSkgLyAyIC8gaGVpZ2h0CiAgICAgICAgcmV0dXJuIGxpc3RPZih2ZXJ0aWNhbCwgaG9yaXpvbnRhbCwgdmVydGljYWwsIGhvcml6b250YWwpLmpvaW5Ub1N0cmluZygiICIpIHsKICAgICAgICAgICAgamF2YS5sYW5nLlN0cmluZy5mb3JtYXQoamF2YS51dGlsLkxvY2FsZS5ST09ULCAiJS42ZiUlIiwgaXQgKiAxMDApCiAgICAgICAgfSArICIgZmlsbCIKICAgIH0KCiAgICBkYXRhIGNsYXNzIElubGluZUxheW91dCh2YWwgaW5zZXQ6IFN0cmluZywgdmFsIG91dHNldDogU3RyaW5nLCB2YWwgc3BhY2VMZWZ0OiBTdHJpbmcsIHZhbCBzcGFjZVJpZ2h0OiBTdHJpbmcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgbGluZUhlaWdodDogU3RyaW5nLCB2YWwgZmFsbGJhY2tMaW5lSGVpZ2h0OiBTdHJpbmcpCgogICAgLyoqIElubGluZSBwYWRkaW5nIHBhaW50cyBvdXRzaWRlIHRoZSBsaW5lIGJveCwgYW5kIENocm9taXVtIGRvZXMgbm90IHJlc2VydmUgaXRzIGNsb25lZCBlbmQuICovCiAgICBmdW4gaW5saW5lTGF5b3V0KHJ1bGU6IEhpZ2hsaWdodFJ1bGUsIHBhbGV0dGU6IFBhbGV0dGUpOiBJbmxpbmVMYXlvdXQ/IHsKICAgICAgICBpZiAocnVsZS5hc3NldCA9PSBudWxsKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCB2YWx1ZXMgPSBkZWNsYXJhdGlvbnMocnVsZSwgcGFsZXR0ZSkgeyAiIiB9CiAgICAgICAgaWYgKHZhbHVlc1siZGlzcGxheSJdICE9ICJpbmxpbmUiIHx8IHZhbHVlc1siYmFja2dyb3VuZC1zaXplIl0gIT0gIjEwMCUgMTAwJSIgfHwKICAgICAgICAgICAgdmFsdWVzWyJiYWNrZ3JvdW5kLXJlcGVhdCJdICE9ICJuby1yZXBlYXQiIHx8IHZhbHVlc1siYmFja2dyb3VuZC1wb3NpdGlvbiJdICE9ICJjZW50ZXIiKSByZXR1cm4gbnVsbAogICAgICAgIC8vIEEgcmVhbCBDU1MgYm9yZGVyIG9yIGNvbG9yZWQgYmFja2dyb3VuZCBuZWVkcyBpdHMgb3JpZ2luYWwgYm94IHBhaW50aW5nLgogICAgICAgIGlmICh2YWx1ZXMua2V5cy5hbnkgeyBpdCA9PSAiYm9yZGVyIiB8fCBpdCBpbiBzZXRPZigiYm9yZGVyLXRvcCIsICJib3JkZXItcmlnaHQiLCAiYm9yZGVyLWJvdHRvbSIsICJib3JkZXItbGVmdCIsICJib3JkZXItd2lkdGgiKSB9IHx8CiAgICAgICAgICAgIHZhbHVlc1siYmFja2dyb3VuZC1jb2xvciJdPy5sZXQgeyBpdCAhPSAidHJhbnNwYXJlbnQiIH0gPT0gdHJ1ZSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgc2lkZXMgPSBsaXN0T2YoInRvcCIsICJyaWdodCIsICJib3R0b20iLCAibGVmdCIpCiAgICAgICAgLy8gUGVyY2VudCBwYWRkaW5nIGRlcGVuZHMgb24gdGhlIGNvbnRhaW5pbmcgYmxvY2ssIG5vdCB0aGUgZm9udC4gTGVhdmUgc3VjaAogICAgICAgIC8vIHB1Ymxpc2hlci1zcGVjaWZpYyBkZWNsYXJhdGlvbnMgYWxvbmUgaW5zdGVhZCBvZiBndWVzc2luZyB0aGVpciBnZW9tZXRyeS4KICAgICAgICB2YWwgbGVuZ3RoID0gUmVnZXgoIig/OjB8KD86WzAtOV0rKD86XFwuWzAtOV0rKT98XFwuWzAtOV0rKSg/OnB4fGVtfHJlbSkpIikKICAgICAgICBmdW4gYm94KG5hbWU6IFN0cmluZyk6IExpc3Q8U3RyaW5nPj8gewogICAgICAgICAgICB2YWwgcmVzdWx0ID0gTXV0YWJsZUxpc3QoNCkgeyAiMHB4IiB9CiAgICAgICAgICAgIHZhbHVlcy5mb3JFYWNoIHsgKHByb3BlcnR5LCB2YWx1ZSkgLT4KICAgICAgICAgICAgICAgIGlmIChwcm9wZXJ0eSA9PSBuYW1lKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHBhcnRzID0gdmFsdWUudHJpbSgpLnNwbGl0KFJlZ2V4KCJcXHMrIikpCiAgICAgICAgICAgICAgICAgICAgaWYgKHBhcnRzLnNpemUgIWluIDEuLjQpIHJldHVybiBudWxsCiAgICAgICAgICAgICAgICAgICAgcmVzdWx0WzBdID0gcGFydHNbMF0KICAgICAgICAgICAgICAgICAgICByZXN1bHRbMV0gPSBwYXJ0cy5nZXRPckVsc2UoMSkgeyBwYXJ0c1swXSB9CiAgICAgICAgICAgICAgICAgICAgcmVzdWx0WzJdID0gcGFydHMuZ2V0T3JFbHNlKDIpIHsgcGFydHNbMF0gfQogICAgICAgICAgICAgICAgICAgIHJlc3VsdFszXSA9IHBhcnRzLmdldE9yRWxzZSgzKSB7IHJlc3VsdFsxXSB9CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHZhbCBzaWRlID0gc2lkZXMuaW5kZXhPZihwcm9wZXJ0eS5yZW1vdmVQcmVmaXgoIiRuYW1lLSIpKQogICAgICAgICAgICAgICAgICAgIGlmIChwcm9wZXJ0eS5zdGFydHNXaXRoKCIkbmFtZS0iKSAmJiBzaWRlID49IDApIHJlc3VsdFtzaWRlXSA9IHZhbHVlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHJlc3VsdC5hbnkgeyAhbGVuZ3RoLm1hdGNoZXMoaXQpIH0pIHJldHVybiBudWxsCiAgICAgICAgICAgIHJldHVybiByZXN1bHQubWFwIHsgaWYgKGl0ID09ICIwIikgIjBweCIgZWxzZSBpdCB9CiAgICAgICAgfQogICAgICAgIHZhbCBub3JtYWxpemVkID0gYm94KCJwYWRkaW5nIikgPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgbWFyZ2lucyA9IGJveCgibWFyZ2luIikgPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgdmVydGljYWwgPSAibWF4KCR7bm9ybWFsaXplZFswXX0sJHtub3JtYWxpemVkWzJdfSkiCiAgICAgICAgZnVuIGluRmxvd0ZvbnQodmFsdWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgICAgIGlmICghdmFsdWUuZW5kc1dpdGgoImVtIikgfHwgdmFsdWUuZW5kc1dpdGgoInJlbSIpKSByZXR1cm4gdmFsdWUKICAgICAgICAgICAgdmFsIHNpemUgPSB2YWx1ZXNbImZvbnQtc2l6ZSJdID86IHJldHVybiB2YWx1ZQogICAgICAgICAgICB2YWwgcmVsYXRpdmVTaXplID0gaWYgKHNpemUuZW5kc1dpdGgoJyUnKSkgewogICAgICAgICAgICAgICAgc2l6ZS5kcm9wTGFzdCgxKS50b0RvdWJsZU9yTnVsbCgpPy5sZXQgeyAiJHtpdCAvIDEwMH1lbSIgfQogICAgICAgICAgICB9IGVsc2Ugc2l6ZS50YWtlSWYobGVuZ3RoOjptYXRjaGVzKQogICAgICAgICAgICByZXR1cm4gcmVsYXRpdmVTaXplPy5sZXQgeyAiY2FsYygke3ZhbHVlLnJlbW92ZVN1ZmZpeCgiZW0iKX0gKiAkaXQpIiB9ID86IHZhbHVlCiAgICAgICAgfQogICAgICAgIHZhbCBob3Jpem9udGFsID0gIm1heCgke2luRmxvd0ZvbnQobm9ybWFsaXplZFsxXSl9LCR7aW5GbG93Rm9udChub3JtYWxpemVkWzNdKX0pIgogICAgICAgIHZhbCByZXF1ZXN0ZWQgPSB2YWx1ZXNbImxpbmUtaGVpZ2h0Il0KICAgICAgICB2YWwgYmFzZSA9IHdoZW4gewogICAgICAgICAgICByZXF1ZXN0ZWQgPT0gbnVsbCB8fCByZXF1ZXN0ZWQgaW4gc2V0T2YoIm5vcm1hbCIsICJpbmhlcml0IikgLT4gIjFsaCIKICAgICAgICAgICAgUmVnZXgoIlswLTldKyg/OlxcLlswLTldKyk/IikubWF0Y2hlcyhyZXF1ZXN0ZWQpIC0+ICIke3JlcXVlc3RlZH1lbSIKICAgICAgICAgICAgbGVuZ3RoLm1hdGNoZXMocmVxdWVzdGVkKSAtPiByZXF1ZXN0ZWQKICAgICAgICAgICAgZWxzZSAtPiByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgICAvLyBBIHJ1bGUgbWF5IGVubGFyZ2UgdGhlIGZvbnQgd2hpbGUgaW5oZXJpdGluZyBhIHNtYWxsZXIgcGFyYWdyYXBoIGxpbmUKICAgICAgICAvLyBoZWlnaHQuIEtlZXAgcm9vbSBmb3IgaXRzIGdseXBoIG1ldHJpY3MgYmVmb3JlIGFkZGluZyB0aGUgYXJ0d29yayBlZGdlcy4KICAgICAgICByZXR1cm4gSW5saW5lTGF5b3V0KGhvcml6b250YWwsIG5vcm1hbGl6ZWQuam9pblRvU3RyaW5nKCIgIiksCiAgICAgICAgICAgICJjYWxjKCR7aW5GbG93Rm9udChub3JtYWxpemVkWzNdKX0gKyAke2luRmxvd0ZvbnQobWFyZ2luc1szXSl9KSIsCiAgICAgICAgICAgICJjYWxjKCR7aW5GbG93Rm9udChub3JtYWxpemVkWzFdKX0gKyAke2luRmxvd0ZvbnQobWFyZ2luc1sxXSl9KSIsCiAgICAgICAgICAgICJjYWxjKG1heCgkYmFzZSwxLjVlbSkgKyAkdmVydGljYWwgKyAkdmVydGljYWwpIiwKICAgICAgICAgICAgImNhbGMobWF4KCR7aWYgKGJhc2UgPT0gIjFsaCIpICIxLjVlbSIgZWxzZSBiYXNlfSwxLjVlbSkgKyAkdmVydGljYWwgKyAkdmVydGljYWwpIikKICAgIH0KfQo=
+package io.legado.app.help.book.highlight
+
+/** A declaration list, not a stylesheet: imported rules cannot add selectors or scripts. */
+object HighlightStyle {
+    data class Palette(
+        val text: String = "#333333",
+        val accent: String = "#008577",
+        val background: String = "#ffffff",
+        val night: Boolean = false
+    )
+
+    private val allowed = setOf(
+        "color", "background-color", "background-position", "background-size", "background-repeat",
+        "font-size", "font-weight", "font-style", "font-family", "line-height", "letter-spacing",
+        "text-align", "text-indent", "text-decoration", "text-decoration-line", "text-decoration-style",
+        "text-decoration-color", "text-decoration-thickness", "text-underline-offset", "text-shadow",
+        "border", "border-top", "border-bottom", "border-left", "border-right", "border-color",
+        "border-width", "border-style", "border-radius", "padding", "padding-top", "padding-bottom",
+        "padding-left", "padding-right", "margin", "margin-top", "margin-bottom", "margin-left",
+        "margin-right", "display", "vertical-align", "box-shadow"
+    )
+    private val unsafe = Regex("[<>{}@\\\\]|/\\*|\\*/|url\\s*\\(|expression\\s*\\(|javascript:",
+        RegexOption.IGNORE_CASE)
+
+    fun color(name: String, palette: Palette): String {
+        if (name == "accent") return palette.accent
+        val colors = if (palette.night) mapOf(
+            "red" to "#f87171", "orange" to "#fb923c", "yellow" to "#facc15",
+            "green" to "#4ade80", "teal" to "#2dd4bf", "blue" to "#60a5fa",
+            "purple" to "#c084fc", "pink" to "#f472b6", "brown" to "#bcaaa4",
+            "gray" to "#9ca3af"
+        ) else mapOf(
+            "red" to "#dc2626", "orange" to "#c65d10", "yellow" to "#927000",
+            "green" to "#15803d", "teal" to "#0f766e", "blue" to "#2563eb",
+            "purple" to "#9333ea", "pink" to "#db2777", "brown" to "#795548",
+            "gray" to "#6b7280"
+        )
+        return colors[name] ?: palette.accent
+    }
+
+    fun declarations(rule: HighlightRule, palette: Palette, assetUrl: (String) -> String): Map<String, String> {
+        val values = linkedMapOf<String, String>()
+        val raw = rule.styleCssText.split(';').mapNotNull { entry ->
+            val split = entry.indexOf(':')
+            if (split < 1) null else entry.substring(0, split).trim().lowercase() to
+                entry.substring(split + 1).trim()
+        }.toMap()
+        if (raw.isEmpty() || raw.keys.all { it == "font-family" }) {
+            val color = color(rule.styleColorType, palette)
+            when (rule.styleType) {
+                "background" -> {
+                    values["background-color"] = color
+                    values["color"] = "#ffffff"
+                }
+                "textColor" -> values["color"] = color
+                else -> {
+                    values["text-decoration-line"] = if (rule.styleType == "strikethrough") "line-through" else "underline"
+                    values["text-decoration-style"] = when (rule.styleType) {
+                        "doubleLine" -> "double"
+                        "dottedLine" -> "dotted"
+                        "wavyLine" -> "wavy"
+                        else -> "solid"
+                    }
+                    values["text-decoration-color"] = color
+                }
+            }
+        }
+        raw.forEach { (property, original) ->
+            if (property !in allowed) return@forEach
+            var value = original
+                .replace("{primaryColor}", palette.text)
+                .replace("{textColor}", palette.text)
+                .replace("{accentColor}", palette.accent)
+                .replace("{backgroundColor}", palette.background)
+                .removeSuffix("!important").trim()
+            if (property == "font-family" && value.contains("reeden-font:", true)) value = "inherit"
+            if (value.isEmpty() || value == "px" || value.length > 1024 || unsafe.containsMatchIn(value)) return@forEach
+            // A hidden or out-of-flow match would remove words from selection/pagination.
+            if (property == "display" && value !in setOf("inline", "inline-block", "block")) return@forEach
+            values[property] = value
+        }
+        rule.asset?.let { id ->
+            val url = assetUrl(id)
+            // Asset URLs are generated by the reader, never taken from the package CSS.
+            if (!url.contains('"') && !url.contains('<') && !url.contains('>')) {
+                values["background-image"] = "url(\"" + url + "\")"
+                values.putIfAbsent("background-size", "100% 100%")
+                values.putIfAbsent("background-repeat", "no-repeat")
+                values.putIfAbsent("background-position", "center")
+                nineSlice(rule, raw)?.let { slices ->
+                    values["border-image-source"] = "url(\"" + url + "\")"
+                    values["border-image-slice"] = slices + " fill"
+                    // These are source-image caps, not text padding. Let the
+                    // browser fit their intrinsic dimensions with one scale for
+                    // all four sides; assigning the padding independently would
+                    // squash a half-image cap into a few pixels and lose its art.
+                    values["border-image-width"] = "auto"
+                    values["border-image-repeat"] = "stretch"
+                    values["background-image"] = "none"
+                }
+            }
+        }
+        values["box-decoration-break"] = "clone"
+        values["-webkit-box-decoration-break"] = "clone"
+        return values
+    }
+
+    /** Reeden stores the stretch rectangle as x1,y1,x2,y2, optionally / imageWidth,imageHeight. */
+    private fun nineSlice(rule: HighlightRule, raw: Map<String, String>): String? {
+        val spec = raw["reeden-background-nine-slice"] ?: raw["--reeden-background-nine-slice"] ?: return null
+        val numbers = Regex("[0-9]+(?:\\.[0-9]+)?").findAll(spec).map { it.value.toDouble() }.toList()
+        if (numbers.size != 4 && numbers.size != 6) return null
+        val width = numbers.getOrNull(4) ?: rule.imageWidth.toDouble()
+        val height = numbers.getOrNull(5) ?: rule.imageHeight.toDouble()
+        val (x1, y1, x2, y2) = numbers
+        if (width <= 0 || height <= 0 || x1 >= x2 || y1 >= y2 || x2 > width || y2 > height) return null
+        return listOf(y1 / height, (width - x2) / width, (height - y2) / height, x1 / width)
+            .joinToString(" ") { java.lang.String.format(java.util.Locale.ROOT, "%.4f%%", it * 100) }
+    }
+
+    fun css(rule: HighlightRule, palette: Palette, assetUrl: (String) -> String): String {
+        val values = declarations(rule, palette, assetUrl).toMutableMap()
+        val layout = inlineLayout(rule, palette)?.takeIf {
+            values.containsKey("background-image") || values.containsKey("border-image-source")
+        }
+        if (layout != null) {
+            // Cloned inline padding disables Chromium's text justification. Paint
+            // the same complete image outside the glyph box, while a separate,
+            // sliceable inline wrapper owns the space at the two match boundaries.
+            values.keys.filter { it == "padding" || it.startsWith("padding-") ||
+                it == "margin" || it.startsWith("margin-") }.toList().forEach(values::remove)
+            values["padding"] = "0"
+            values["margin"] = "0"
+            if (!values.containsKey("border-image-source")) {
+                values["border-image-source"] = values.getValue("background-image")
+                // Protect a narrow outer cap when the package does not provide
+                // a stretch rectangle. Stretching the entire image scales its
+                // transparent margins with each line's width, making short last
+                // lines protrude. Keep all source pixels, including soft shadows.
+                val caps = inlineImageCaps(rule)
+                values["border-image-slice"] = caps ?: "0 fill"
+                values["border-image-width"] = if (caps == null) "0" else "auto"
+            }
+            values["border-image-outset"] = layout.outset
+            values["background-image"] = "none"
+        }
+        return values.entries.joinToString(";") { it.key + ":" + it.value + "!important" } +
+            layout?.let { ";line-height:${it.fallbackLineHeight}!important;line-height:var(--legado-highlight-line-grid,${it.lineHeight})!important" }.orEmpty()
+    }
+
+    private fun inlineImageCaps(rule: HighlightRule): String? {
+        val width = rule.imageWidth.toDouble()
+        val height = rule.imageHeight.toDouble()
+        if (width <= 2 || height <= 2) return null
+        // At most half an image-height per cap leaves room for even a one-glyph
+        // final line. The wide middle retains the package's horizontal stretch.
+        val horizontal = minOf(width / 8, height / 2) / width
+        val vertical = (height - 1) / 2 / height
+        return listOf(vertical, horizontal, vertical, horizontal).joinToString(" ") {
+            java.lang.String.format(java.util.Locale.ROOT, "%.6f%%", it * 100)
+        } + " fill"
+    }
+
+    data class InlineLayout(val inset: String, val outset: String, val spaceLeft: String, val spaceRight: String,
+                            val lineHeight: String, val fallbackLineHeight: String)
+
+    /** Inline padding paints outside the line box, and Chromium does not reserve its cloned end. */
+    fun inlineLayout(rule: HighlightRule, palette: Palette): InlineLayout? {
+        if (rule.asset == null) return null
+        val values = declarations(rule, palette) { "" }
+        if (values["display"] != "inline" || values["background-size"] != "100% 100%" ||
+            values["background-repeat"] != "no-repeat" || values["background-position"] != "center") return null
+        // A real CSS border or colored background needs its original box painting.
+        if (values.keys.any { it == "border" || it in setOf("border-top", "border-right", "border-bottom", "border-left", "border-width") } ||
+            values["background-color"]?.let { it != "transparent" } == true) return null
+        val sides = listOf("top", "right", "bottom", "left")
+        // Percent padding depends on the containing block, not the font. Leave such
+        // publisher-specific declarations alone instead of guessing their geometry.
+        val length = Regex("(?:0|(?:[0-9]+(?:\\.[0-9]+)?|\\.[0-9]+)(?:px|em|rem))")
+        fun box(name: String): List<String>? {
+            val result = MutableList(4) { "0px" }
+            values.forEach { (property, value) ->
+                if (property == name) {
+                    val parts = value.trim().split(Regex("\\s+"))
+                    if (parts.size !in 1..4) return null
+                    result[0] = parts[0]
+                    result[1] = parts.getOrElse(1) { parts[0] }
+                    result[2] = parts.getOrElse(2) { parts[0] }
+                    result[3] = parts.getOrElse(3) { result[1] }
+                } else {
+                    val side = sides.indexOf(property.removePrefix("$name-"))
+                    if (property.startsWith("$name-") && side >= 0) result[side] = value
+                }
+            }
+            if (result.any { !length.matches(it) }) return null
+            return result.map { if (it == "0") "0px" else it }
+        }
+        val normalized = box("padding") ?: return null
+        val margins = box("margin") ?: return null
+        val vertical = "max(${normalized[0]},${normalized[2]})"
+        fun inFlowFont(value: String): String {
+            if (!value.endsWith("em") || value.endsWith("rem")) return value
+            val size = values["font-size"] ?: return value
+            val relativeSize = if (size.endsWith('%')) {
+                size.dropLast(1).toDoubleOrNull()?.let { "${it / 100}em" }
+            } else size.takeIf(length::matches)
+            return relativeSize?.let { "calc(${value.removeSuffix("em")} * $it)" } ?: value
+        }
+        val horizontal = "max(${inFlowFont(normalized[1])},${inFlowFont(normalized[3])})"
+        val requested = values["line-height"]
+        val base = when {
+            requested == null || requested in setOf("normal", "inherit") -> "1lh"
+            Regex("[0-9]+(?:\\.[0-9]+)?").matches(requested) -> "${requested}em"
+            length.matches(requested) -> requested
+            else -> return null
+        }
+        // A rule may enlarge the font while inheriting a smaller paragraph line
+        // height. Keep room for its glyph metrics before adding the artwork edges.
+        return InlineLayout(horizontal, normalized.joinToString(" "),
+            "calc(${inFlowFont(normalized[3])} + ${inFlowFont(margins[3])})",
+            "calc(${inFlowFont(normalized[1])} + ${inFlowFont(margins[1])})",
+            "calc(max($base,1.5em) + $vertical + $vertical)",
+            "calc(max(${if (base == "1lh") "1.5em" else base},1.5em) + $vertical + $vertical)")
+    }
+}

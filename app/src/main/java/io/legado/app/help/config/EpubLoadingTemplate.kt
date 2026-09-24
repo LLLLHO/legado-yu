@@ -1,1 +1,69 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5SYXdSZXMKaW1wb3J0IGFuZHJvaWR4LmNvcmUuZ3JhcGhpY3MuQ29sb3JVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCgovKiogTG9hZGluZyBoYXMgaXRzIG93biBjb21wb3NpdGlvbiBhbmQgdHlwb2dyYXBoeSwgaW5kZXBlbmRlbnQgb2YgdGhlIGJvb2sncyBwYWdlIHRlbXBsYXRlLiAqLwpkYXRhIGNsYXNzIEVwdWJMb2FkaW5nVGVtcGxhdGUoCiAgICB2YWwgaWQ6IFN0cmluZywKICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICB2YWwgZGVzY3JpcHRpb246IFN0cmluZywKICAgIHZhbCBzY2VuZTogU2NlbmUsCiAgICB2YWwgZXllYnJvdzogU3RyaW5nLAogICAgdmFsIGNhcHRpb246IFN0cmluZywKICAgIHZhbCB0aXRsZUZvbnQ6IFN0cmluZyA9ICJzZXJpZiIsCiAgICB2YWwgdGl0bGVTaXplOiBGbG9hdCA9IDI4ZiwKICAgIHZhbCBhcnRTY2FsZTogRmxvYXQgPSAxZiwKICAgIHZhbCBkYXk6IFBhbGV0dGUsCiAgICB2YWwgbmlnaHQ6IFBhbGV0dGUKKSB7CiAgICBlbnVtIGNsYXNzIFNjZW5lKHZhbCBrZXk6IFN0cmluZywgQHBhcmFtOlJhd1JlcyB2YWwgYXJ0d29yazogSW50KSB7CiAgICAgICAgLy8gUmV0YWluZWQgZm9yIGV4aXN0aW5nIGN1c3RvbSBjb3BpZXMgYW5kIGltcG9ydGVkIGxvYWRpbmcgdGVtcGxhdGVzLgogICAgICAgIFBPUlRBTCgicG9ydGFsIiwgUi5yYXcuZXB1Yl9sb2FkaW5nX3BvcnRhbCksCiAgICAgICAgQk9UQU5JQ0FMKCJib3RhbmljYWwiLCBSLnJhdy5lcHViX2xvYWRpbmdfYm90YW5pY2FsKSwKICAgICAgICBBVVJPUkEoImF1cm9yYSIsIFIucmF3LmVwdWJfbG9hZGluZ19hdXJvcmEpCiAgICB9CgogICAgZGF0YSBjbGFzcyBQYWxldHRlKAogICAgICAgIHZhbCBiYWNrZ3JvdW5kOiBJbnQsCiAgICAgICAgdmFsIGhvcml6b246IEludCwKICAgICAgICB2YWwgaW5rOiBJbnQsCiAgICAgICAgdmFsIG11dGVkOiBJbnQsCiAgICAgICAgdmFsIGFjY2VudDogSW50LAogICAgICAgIHZhbCBnbG93OiBJbnQKICAgICkgewogICAgICAgIHZhbCBkYXJrU3RhdHVzSWNvbnM6IEJvb2xlYW4gZ2V0KCkgPSBDb2xvclV0aWxzLmNhbGN1bGF0ZUx1bWluYW5jZShiYWNrZ3JvdW5kKSA+IC41CiAgICAgICAgdmFsIGRhcmtOYXZpZ2F0aW9uSWNvbnM6IEJvb2xlYW4gZ2V0KCkgPSBDb2xvclV0aWxzLmNhbGN1bGF0ZUx1bWluYW5jZShob3Jpem9uKSA+IC41CiAgICB9CgogICAgdmFsIGJ1aWx0SW46IEJvb2xlYW4gZ2V0KCkgPSBpZC5zdGFydHNXaXRoKCJidWlsdGluLiIpCiAgICBmdW4gcGFsZXR0ZShuaWdodE1vZGU6IEJvb2xlYW4pOiBQYWxldHRlID0gaWYgKG5pZ2h0TW9kZSkgbmlnaHQgZWxzZSBkYXkKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGZ1biBjb2xvcnModmFyYXJnIGhleDogU3RyaW5nKSA9IGhleC5tYXAoQ29sb3I6OnBhcnNlQ29sb3IpLmxldCB7CiAgICAgICAgICAgIFBhbGV0dGUoaXRbMF0sIGl0WzFdLCBpdFsyXSwgaXRbM10sIGl0WzRdLCBpdFs1XSkKICAgICAgICB9CgogICAgICAgIHZhbCBidWlsdGluczogTGlzdDxFcHViTG9hZGluZ1RlbXBsYXRlPiA9IGxpc3RPZigKICAgICAgICAgICAgRXB1YkxvYWRpbmdUZW1wbGF0ZSgKICAgICAgICAgICAgICAgIGlkID0gImJ1aWx0aW4ubG9hZGluZ19ib3RhbmljYWwiLCBuYW1lID0gIuWxseiMtuiKsSIsCiAgICAgICAgICAgICAgICBkZXNjcmlwdGlvbiA9ICLlsbHojLbjgIHmnp3lj7bkuI7lpbbmsrnoibLnmoToirHnrLoiLAogICAgICAgICAgICAgICAgc2NlbmUgPSBTY2VuZS5CT1RBTklDQUwsIGV5ZWJyb3cgPSAiQSBMRVRURVIgSU4gQkxPT00iLCBjYXB0aW9uID0gIuaKiueJh+WIu+eVmeeZve+8jOS6pOe7meS4gOWcuuebm+W8gOOAgiIsCiAgICAgICAgICAgICAgICBkYXkgPSBjb2xvcnMoIiNGQkYzRTgiLCAiI0YzRTNEQSIsICIjNDkzRDQ4IiwgIiM3RTY4NkQiLCAiI0IyNUY3NCIsICIjODU5RDg3IiksCiAgICAgICAgICAgICAgICBuaWdodCA9IGNvbG9ycygiIzIwMUIyNSIsICIjMkUyMzMwIiwgIiNFNUQ1RDkiLCAiI0JDQTFBRSIsICIjRDE5MUEyIiwgIiM4NzlDOEYiKQogICAgICAgICAgICApLAogICAgICAgICAgICBFcHViTG9hZGluZ1RlbXBsYXRlKAogICAgICAgICAgICAgICAgaWQgPSAiYnVpbHRpbi5sb2FkaW5nX2F1cm9yYSIsIG5hbWUgPSAi5p6B5YWJ6Iiq6L+5IiwKICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9uID0gIuaegeWFieWFieW4puOAgee+pOWxseS4jui/nOihjOeahOWdkOaghyIsCiAgICAgICAgICAgICAgICBzY2VuZSA9IFNjZW5lLkFVUk9SQSwgZXllYnJvdyA9ICJTT01FV0hFUkUgQkVZT05EIiwgY2FwdGlvbiA9ICLkuIvkuIDmrrXml4XnqIvvvIzku47ov5nkuIDpobXlh7rlj5HjgIIiLAogICAgICAgICAgICAgICAgdGl0bGVGb250ID0gInNhbnMtc2VyaWYtbGlnaHQiLCB0aXRsZVNpemUgPSAzMGYsCiAgICAgICAgICAgICAgICBkYXkgPSBjb2xvcnMoIiMwNzFGMkIiLCAiIzEyM0Q0OSIsICIjRUNGNEU5IiwgIiNBNEM4QzciLCAiI0E1RTZDQSIsICIjODdBN0VCIiksCiAgICAgICAgICAgICAgICBuaWdodCA9IGNvbG9ycygiIzA2MTUxRSIsICIjMEQyQzM1IiwgIiNEM0U1REMiLCAiIzhBQUVCMCIsICIjODRDMkFEIiwgIiM3Nzg4QkQiKQogICAgICAgICAgICApCiAgICAgICAgKQoKICAgICAgICB2YWwgZGVmYXVsdDogRXB1YkxvYWRpbmdUZW1wbGF0ZSBnZXQoKSA9IGJ1aWx0aW5zLmZpcnN0IHsgaXQuaWQgPT0gImJ1aWx0aW4ubG9hZGluZ19ib3RhbmljYWwiIH0KICAgIH0KfQo=
+package io.legado.app.help.config
+
+import android.graphics.Color
+import androidx.annotation.RawRes
+import androidx.core.graphics.ColorUtils
+import io.legado.app.R
+
+/** Loading has its own composition and typography, independent of the book's page template. */
+data class EpubLoadingTemplate(
+    val id: String,
+    val name: String,
+    val description: String,
+    val scene: Scene,
+    val eyebrow: String,
+    val caption: String,
+    val titleFont: String = "serif",
+    val titleSize: Float = 28f,
+    val artScale: Float = 1f,
+    val day: Palette,
+    val night: Palette
+) {
+    enum class Scene(val key: String, @param:RawRes val artwork: Int) {
+        // Retained for existing custom copies and imported loading templates.
+        PORTAL("portal", R.raw.epub_loading_portal),
+        BOTANICAL("botanical", R.raw.epub_loading_botanical),
+        AURORA("aurora", R.raw.epub_loading_aurora)
+    }
+
+    data class Palette(
+        val background: Int,
+        val horizon: Int,
+        val ink: Int,
+        val muted: Int,
+        val accent: Int,
+        val glow: Int
+    ) {
+        val darkStatusIcons: Boolean get() = ColorUtils.calculateLuminance(background) > .5
+        val darkNavigationIcons: Boolean get() = ColorUtils.calculateLuminance(horizon) > .5
+    }
+
+    val builtIn: Boolean get() = id.startsWith("builtin.")
+    fun palette(nightMode: Boolean): Palette = if (nightMode) night else day
+
+    companion object {
+        private fun colors(vararg hex: String) = hex.map(Color::parseColor).let {
+            Palette(it[0], it[1], it[2], it[3], it[4], it[5])
+        }
+
+        val builtins: List<EpubLoadingTemplate> = listOf(
+            EpubLoadingTemplate(
+                id = "builtin.loading_botanical", name = "山茶花",
+                description = "山茶、枝叶与奶油色的花笺",
+                scene = Scene.BOTANICAL, eyebrow = "A LETTER IN BLOOM", caption = "把片刻留白，交给一场盛开。",
+                day = colors("#FBF3E8", "#F3E3DA", "#493D48", "#7E686D", "#B25F74", "#859D87"),
+                night = colors("#201B25", "#2E2330", "#E5D5D9", "#BCA1AE", "#D191A2", "#879C8F")
+            ),
+            EpubLoadingTemplate(
+                id = "builtin.loading_aurora", name = "极光航迹",
+                description = "极光光带、群山与远行的坐标",
+                scene = Scene.AURORA, eyebrow = "SOMEWHERE BEYOND", caption = "下一段旅程，从这一页出发。",
+                titleFont = "sans-serif-light", titleSize = 30f,
+                day = colors("#071F2B", "#123D49", "#ECF4E9", "#A4C8C7", "#A5E6CA", "#87A7EB"),
+                night = colors("#06151E", "#0D2C35", "#D3E5DC", "#8AAEB0", "#84C2AD", "#7788BD")
+            )
+        )
+
+        val default: EpubLoadingTemplate get() = builtins.first { it.id == "builtin.loading_botanical" }
+    }
+}

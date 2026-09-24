@@ -1,1 +1,59 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuc291cmNlCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJzc1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5BQ2FjaGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTUQ1VXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTmV0d29ya1V0aWxzCmltcG9ydCBjb20uc2NyaXB0LnJoaW5vLnJ1blNjcmlwdFdpdGhDb250ZXh0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAoKcHJpdmF0ZSB2YWwgYUNhY2hlIGJ5IGxhenkgeyBBQ2FjaGUuZ2V0KCJyc3NTb3J0VXJsIikgfQoKcHJpdmF0ZSBmdW4gUnNzU291cmNlLmdldFNvcnRVcmxzS2V5KCk6IFN0cmluZyB7CiAgICByZXR1cm4gTUQ1VXRpbHMubWQ1RW5jb2RlKHNvdXJjZVVybCArIHNvcnRVcmwpCn0KCnN1c3BlbmQgZnVuIFJzc1NvdXJjZS5zb3J0VXJscygpOiBMaXN0PFBhaXI8U3RyaW5nLCBTdHJpbmc+PiB7CiAgICByZXR1cm4gYXJyYXlMaXN0T2Y8UGFpcjxTdHJpbmcsIFN0cmluZz4+KCkuYXBwbHkgewogICAgICAgIHZhbCBzb3J0VXJsc0tleSA9IGdldFNvcnRVcmxzS2V5KCkKICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgdmFyIHN0ciA9IHNvcnRVcmwKICAgICAgICAgICAgICAgIGlmIChzb3J0VXJsPy5zdGFydHNXaXRoKCI8anM+IiwgZmFsc2UpID09IHRydWUKICAgICAgICAgICAgICAgICAgICB8fCBzb3J0VXJsPy5zdGFydHNXaXRoKCJAanM6IiwgZmFsc2UpID09IHRydWUKICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgIHN0ciA9IGFDYWNoZS5nZXRBc1N0cmluZyhzb3J0VXJsc0tleSkKICAgICAgICAgICAgICAgICAgICBpZiAoc3RyLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwganNTdHIgPSBpZiAoc29ydFVybCEhLnN0YXJ0c1dpdGgoIkAiKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgc29ydFVybCEhLnN1YnN0cmluZyg0KQogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgc29ydFVybCEhLnN1YnN0cmluZyg0LCBzb3J0VXJsISEubGFzdEluZGV4T2YoIjwiKSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBzdHIgPSBydW5TY3JpcHRXaXRoQ29udGV4dCB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBldmFsSlMoanNTdHIpLnRvU3RyaW5nKCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBhQ2FjaGUucHV0KHNvcnRVcmxzS2V5LCBzdHIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgc3RyPy5zcGxpdCgiKCYmfFxuKSsiLnRvUmVnZXgoKSk/LmZvckVhY2ggeyBzb3J0IC0+CiAgICAgICAgICAgICAgICAgICAgdmFsIG5hbWUgPSBzb3J0LnN1YnN0cmluZ0JlZm9yZSgiOjoiKS50cmltKCkKICAgICAgICAgICAgICAgICAgICB2YWwgcmF3VXJsID0gc29ydC5zdWJzdHJpbmdBZnRlcigiOjoiLCAiIikudHJpbSgpCiAgICAgICAgICAgICAgICAgICAgdmFsIHVybCA9IHJhd1VybC50YWtlVW5sZXNzIHsgaXQuZXF1YWxzKCJudWxsIiwgaWdub3JlQ2FzZSA9IHRydWUpIH0ub3JFbXB0eSgpCiAgICAgICAgICAgICAgICAgICAgaWYgKG5hbWUuaXNOb3RCbGFuaygpIHx8IHVybC5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgYWRkKFBhaXIobmFtZSwgdXJsKSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgYWRkKFBhaXIoIiIsIHNvdXJjZVVybCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCnN1c3BlbmQgZnVuIFJzc1NvdXJjZS5yZW1vdmVTb3J0Q2FjaGUoKSB7CiAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgIGFDYWNoZS5yZW1vdmUoZ2V0U29ydFVybHNLZXkoKSkKICAgIH0KfQo=
+package io.legado.app.help.source
+
+import io.legado.app.data.entities.RssSource
+import io.legado.app.utils.ACache
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.NetworkUtils
+import com.script.rhino.runScriptWithContext
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+
+private val aCache by lazy { ACache.get("rssSortUrl") }
+
+private fun RssSource.getSortUrlsKey(): String {
+    return MD5Utils.md5Encode(sourceUrl + sortUrl)
+}
+
+suspend fun RssSource.sortUrls(): List<Pair<String, String>> {
+    return arrayListOf<Pair<String, String>>().apply {
+        val sortUrlsKey = getSortUrlsKey()
+        withContext(Dispatchers.IO) {
+            kotlin.runCatching {
+                var str = sortUrl
+                if (sortUrl?.startsWith("<js>", false) == true
+                    || sortUrl?.startsWith("@js:", false) == true
+                ) {
+                    str = aCache.getAsString(sortUrlsKey)
+                    if (str.isNullOrBlank()) {
+                        val jsStr = if (sortUrl!!.startsWith("@")) {
+                            sortUrl!!.substring(4)
+                        } else {
+                            sortUrl!!.substring(4, sortUrl!!.lastIndexOf("<"))
+                        }
+                        str = runScriptWithContext {
+                            evalJS(jsStr).toString()
+                        }
+                        aCache.put(sortUrlsKey, str)
+                    }
+                }
+                str?.split("(&&|\n)+".toRegex())?.forEach { sort ->
+                    val name = sort.substringBefore("::").trim()
+                    val rawUrl = sort.substringAfter("::", "").trim()
+                    val url = rawUrl.takeUnless { it.equals("null", ignoreCase = true) }.orEmpty()
+                    if (name.isNotBlank() || url.isNotBlank()) {
+                        add(Pair(name, url))
+                    }
+                }
+                if (isEmpty()) {
+                    add(Pair("", sourceUrl))
+                }
+            }
+        }
+    }
+}
+
+suspend fun RssSource.removeSortCache() {
+    withContext(Dispatchers.IO) {
+        aCache.remove(getSortUrlsKey())
+    }
+}

@@ -1,1 +1,49 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKaW1wb3J0IGphdmEudXRpbC5VVUlECgpARW50aXR5KAogICAgdGFibGVOYW1lID0gImFpX2FnZW50X3RyYWNlcyIsCiAgICBpbmRpY2VzID0gWwogICAgICAgIEluZGV4KHZhbHVlID0gWyJqb2JJZCIsICJyb3VuZCIsICJjcmVhdGVkQXQiXSksCiAgICAgICAgSW5kZXgodmFsdWUgPSBbInNlc3Npb25JZCIsICJjcmVhdGVkQXQiXSksCiAgICAgICAgSW5kZXgodmFsdWUgPSBbImV2ZW50VHlwZSIsICJjcmVhdGVkQXQiXSkKICAgIF0KKQpkYXRhIGNsYXNzIEFpQWdlbnRUcmFjZSgKICAgIEBQcmltYXJ5S2V5CiAgICB2YWwgdHJhY2VJZDogU3RyaW5nID0gVVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKSwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIHNlc3Npb25JZDogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBqb2JJZDogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgcm91bmQ6IEludCA9IDAsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBldmVudFR5cGU6IFN0cmluZyA9IEVWRU5UX1NUQVRVUywKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIHBheWxvYWRKc29uOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIHVzYWdlSnNvbjogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMSIpCiAgICB2YWwgc3VjY2VzczogQm9vbGVhbiA9IHRydWUsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgY3JlYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgRVZFTlRfU1RBVFVTID0gInN0YXR1cyIKICAgICAgICBjb25zdCB2YWwgRVZFTlRfTU9ERUxfUkVRVUVTVCA9ICJtb2RlbF9yZXF1ZXN0IgogICAgICAgIGNvbnN0IHZhbCBFVkVOVF9NT0RFTF9SRVNQT05TRSA9ICJtb2RlbF9yZXNwb25zZSIKICAgICAgICBjb25zdCB2YWwgRVZFTlRfVE9PTF9DQUxMID0gInRvb2xfY2FsbCIKICAgICAgICBjb25zdCB2YWwgRVZFTlRfVE9PTF9SRVNVTFQgPSAidG9vbF9yZXN1bHQiCiAgICAgICAgY29uc3QgdmFsIEVWRU5UX1BMQU5fQ1JFQVRFRCA9ICJwbGFuX2NyZWF0ZWQiCiAgICAgICAgY29uc3QgdmFsIEVWRU5UX1ZBTElEQVRJT04gPSAidmFsaWRhdGlvbiIKICAgICAgICBjb25zdCB2YWwgRVZFTlRfTUVNT1JZX1JFVFJJRVZFRCA9ICJtZW1vcnlfcmV0cmlldmVkIgogICAgICAgIGNvbnN0IHZhbCBFVkVOVF9XT1JMRF9CT09LX1JFVFJJRVZFRCA9ICJ3b3JsZF9ib29rX3JldHJpZXZlZCIKICAgICAgICBjb25zdCB2YWwgRVZFTlRfRVJST1IgPSAiZXJyb3IiCiAgICB9Cn0K
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+import java.util.UUID
+
+@Entity(
+    tableName = "ai_agent_traces",
+    indices = [
+        Index(value = ["jobId", "round", "createdAt"]),
+        Index(value = ["sessionId", "createdAt"]),
+        Index(value = ["eventType", "createdAt"])
+    ]
+)
+data class AiAgentTrace(
+    @PrimaryKey
+    val traceId: String = UUID.randomUUID().toString(),
+    @ColumnInfo(defaultValue = "")
+    val sessionId: String = "",
+    @ColumnInfo(defaultValue = "")
+    val jobId: String = "",
+    @ColumnInfo(defaultValue = "0")
+    val round: Int = 0,
+    @ColumnInfo(defaultValue = "")
+    val eventType: String = EVENT_STATUS,
+    @ColumnInfo(defaultValue = "")
+    val payloadJson: String = "",
+    @ColumnInfo(defaultValue = "")
+    val usageJson: String = "",
+    @ColumnInfo(defaultValue = "1")
+    val success: Boolean = true,
+    @ColumnInfo(defaultValue = "0")
+    val createdAt: Long = System.currentTimeMillis()
+) {
+    companion object {
+        const val EVENT_STATUS = "status"
+        const val EVENT_MODEL_REQUEST = "model_request"
+        const val EVENT_MODEL_RESPONSE = "model_response"
+        const val EVENT_TOOL_CALL = "tool_call"
+        const val EVENT_TOOL_RESULT = "tool_result"
+        const val EVENT_PLAN_CREATED = "plan_created"
+        const val EVENT_VALIDATION = "validation"
+        const val EVENT_MEMORY_RETRIEVED = "memory_retrieved"
+        const val EVENT_WORLD_BOOK_RETRIEVED = "world_book_retrieved"
+        const val EVENT_ERROR = "error"
+    }
+}

@@ -1,1 +1,50 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5UeXBlZmFjZQppbXBvcnQgY29tLmFpcmJuYi5sb3R0aWUuRm9udEFzc2V0RGVsZWdhdGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5BcHBGb250CgovKioKICogUmVzb2x2ZXMgTG90dGllIHRleHQgZm9udHMgdmlhIFtBcHBGb250XS4KICoKICogWW91IGNhbiBwdXQgYEBmb250Oj8/P2AgKG9yIHRoZSBiYXJlIGZpbGUgbmFtZSkgaW4gdGhlIExvdHRpZSBmb250IGZpZWxkcy4KICogSWYgdGhlIGZvbnQgaXMgbWlzc2luZywgZmFsbHMgYmFjayB0byBbcHJlZmVycmVkVHlwZWZhY2VdLCB0aGVuIHJlYWRpbmcgdGl0bGUgZm9udCwgdGhlbiBzeXN0ZW0uCiAqLwppbnRlcm5hbCBjbGFzcyBBZHZhbmNlZFRpdGxlRm9udEFzc2V0RGVsZWdhdGUoCiAgICBwcml2YXRlIHZhbCBwYWNrYWdlZFR5cGVmYWNlOiAoZm9udEZhbWlseTogU3RyaW5nLCBmb250U3R5bGU6IFN0cmluZywgZm9udE5hbWU6IFN0cmluZykgLT4gVHlwZWZhY2U/ID0KICAgICAgICB7IF8sIF8sIF8gLT4gbnVsbCB9LAogICAgcHJpdmF0ZSB2YWwgcHJlZmVycmVkVHlwZWZhY2U6ICgpIC0+IFR5cGVmYWNlPyA9IHsgbnVsbCB9LAopIDogRm9udEFzc2V0RGVsZWdhdGUoKSB7CgogICAgb3ZlcnJpZGUgZnVuIGZldGNoRm9udChmb250RmFtaWx5OiBTdHJpbmcpOiBUeXBlZmFjZSA9IHJlc29sdmUoZm9udEZhbWlseSwgIiIsICIiKQoKICAgIG92ZXJyaWRlIGZ1biBmZXRjaEZvbnQoCiAgICAgICAgZm9udEZhbWlseTogU3RyaW5nLAogICAgICAgIGZvbnRTdHlsZTogU3RyaW5nLAogICAgICAgIGZvbnROYW1lOiBTdHJpbmcsCiAgICApOiBUeXBlZmFjZSA9IHJlc29sdmUoZm9udEZhbWlseSwgZm9udFN0eWxlLCBmb250TmFtZSkKCiAgICBwcml2YXRlIGZ1biByZXNvbHZlKGZvbnRGYW1pbHk6IFN0cmluZywgZm9udFN0eWxlOiBTdHJpbmcsIGZvbnROYW1lOiBTdHJpbmcpOiBUeXBlZmFjZSB7CiAgICAgICAgdmFsIGl0YWxpYyA9IGZvbnRTdHlsZS5jb250YWlucygiaXRhbGljIiwgdHJ1ZSkgfHwgZm9udFN0eWxlLmNvbnRhaW5zKCJvYmxpcXVlIiwgdHJ1ZSkKICAgICAgICB2YWwgYm9sZCA9IGZvbnRTdHlsZS5jb250YWlucygiYm9sZCIsIHRydWUpCiAgICAgICAgdmFsIHN0eWxlID0gQXBwRm9udC5TdHlsZShib2xkID0gYm9sZCwgaXRhbGljID0gaXRhbGljKQoKICAgICAgICBydW5DYXRjaGluZyB7IHBhY2thZ2VkVHlwZWZhY2UoZm9udEZhbWlseSwgZm9udFN0eWxlLCBmb250TmFtZSkgfS5nZXRPck51bGwoKQogICAgICAgICAgICA/LmxldCB7IHJldHVybiBpdCB9CgogICAgICAgIHZhbCBjYW5kaWRhdGVzID0gbGlzdE9mKGZvbnROYW1lLCBmb250RmFtaWx5KQogICAgICAgICAgICAubWFwIHsgaXQudHJpbSgpIH0KICAgICAgICAgICAgLmZpbHRlciB7IGl0LmlzTm90RW1wdHkoKSB9CiAgICAgICAgICAgIC5mbGF0TWFwIHsgbGlzdE9mKGl0LCBpZiAoaXQuc3RhcnRzV2l0aCgiQGZvbnQ6IiwgdHJ1ZSkpIGl0IGVsc2UgIkBmb250OiRpdCIpIH0KICAgICAgICAgICAgLmRpc3RpbmN0KCkKCiAgICAgICAgZm9yIChjYW5kaWRhdGUgaW4gY2FuZGlkYXRlcykgewogICAgICAgICAgICBBcHBGb250LnRyeVR5cGVmYWNlKGNhbmRpZGF0ZSwgc3R5bGUpPy5sZXQgeyByZXR1cm4gaXQgfQogICAgICAgIH0KCiAgICAgICAgdmFsIHByZWZlcnJlZCA9IHJ1bkNhdGNoaW5nIHsgcHJlZmVycmVkVHlwZWZhY2UoKSB9LmdldE9yTnVsbCgpCiAgICAgICAgcmV0dXJuIHByZWZlcnJlZAogICAgICAgICAgICA/OiBBcHBGb250LnJlYWRlcih0aXRsZSA9IHRydWUpCiAgICAgICAgICAgID86IEFwcEZvbnQuc3lzdGVtRGVmYXVsdCgpCiAgICB9Cn0K
+package io.legado.app.help.config
+
+import android.graphics.Typeface
+import com.airbnb.lottie.FontAssetDelegate
+import io.legado.app.help.AppFont
+
+/**
+ * Resolves Lottie text fonts via [AppFont].
+ *
+ * You can put `@font:???` (or the bare file name) in the Lottie font fields.
+ * If the font is missing, falls back to [preferredTypeface], then reading title font, then system.
+ */
+internal class AdvancedTitleFontAssetDelegate(
+    private val packagedTypeface: (fontFamily: String, fontStyle: String, fontName: String) -> Typeface? =
+        { _, _, _ -> null },
+    private val preferredTypeface: () -> Typeface? = { null },
+) : FontAssetDelegate() {
+
+    override fun fetchFont(fontFamily: String): Typeface = resolve(fontFamily, "", "")
+
+    override fun fetchFont(
+        fontFamily: String,
+        fontStyle: String,
+        fontName: String,
+    ): Typeface = resolve(fontFamily, fontStyle, fontName)
+
+    private fun resolve(fontFamily: String, fontStyle: String, fontName: String): Typeface {
+        val italic = fontStyle.contains("italic", true) || fontStyle.contains("oblique", true)
+        val bold = fontStyle.contains("bold", true)
+        val style = AppFont.Style(bold = bold, italic = italic)
+
+        runCatching { packagedTypeface(fontFamily, fontStyle, fontName) }.getOrNull()
+            ?.let { return it }
+
+        val candidates = listOf(fontName, fontFamily)
+            .map { it.trim() }
+            .filter { it.isNotEmpty() }
+            .flatMap { listOf(it, if (it.startsWith("@font:", true)) it else "@font:$it") }
+            .distinct()
+
+        for (candidate in candidates) {
+            AppFont.tryTypeface(candidate, style)?.let { return it }
+        }
+
+        val preferred = runCatching { preferredTypeface() }.getOrNull()
+        return preferred
+            ?: AppFont.reader(title = true)
+            ?: AppFont.systemDefault()
+    }
+}

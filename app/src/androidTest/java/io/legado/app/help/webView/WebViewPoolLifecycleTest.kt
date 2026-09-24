@@ -1,1 +1,98 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAud2ViVmlldwoKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXcKaW1wb3J0IGFuZHJvaWR4LnRlc3QuZXh0Lmp1bml0LnJ1bm5lcnMuQW5kcm9pZEpVbml0NAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLndlYlZpZXcuV2ViVmlld0xpZmVjeWNsZVRlc3RTdXBwb3J0LkhlYXJ0YmVhdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLndlYlZpZXcuV2ViVmlld0xpZmVjeWNsZVRlc3RTdXBwb3J0LmFkdmFuY2luZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLndlYlZpZXcuV2ViVmlld0xpZmVjeWNsZVRlc3RTdXBwb3J0LmF3YWl0TWFpbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLndlYlZpZXcuV2ViVmlld0xpZmVjeWNsZVRlc3RTdXBwb3J0Lm1haW4KaW1wb3J0IG9yZy5qdW5pdC5BZnRlcgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRTYW1lCmltcG9ydCBvcmcuanVuaXQuQmVmb3JlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgb3JnLmp1bml0LnJ1bm5lci5SdW5XaXRoCgpAUnVuV2l0aChBbmRyb2lkSlVuaXQ0OjpjbGFzcykKY2xhc3MgV2ViVmlld1Bvb2xMaWZlY3ljbGVUZXN0IHsKICAgIHByaXZhdGUgbGF0ZWluaXQgdmFyIGhvc3Q6IFdlYlZpZXdEaWFsb2dMaWZlY3ljbGVUZXN0QWN0aXZpdHkKICAgIHByaXZhdGUgbGF0ZWluaXQgdmFyIHJlYWRlcjogV2ViVmlldwogICAgcHJpdmF0ZSB2YXIgcmVhZGVyUHJvYmUgPSBIZWFydGJlYXQoKQogICAgcHJpdmF0ZSB2YWwgYWNxdWlyZWQgPSBtdXRhYmxlU2V0T2Y8UG9vbGVkV2ViVmlldz4oKQoKICAgIEBCZWZvcmUKICAgIGZ1biBzZXRVcCgpIHsKICAgICAgICBob3N0ID0gV2ViVmlld0xpZmVjeWNsZVRlc3RTdXBwb3J0LnN0YXJ0SG9zdCgpCiAgICAgICAgbWFpbiB7CiAgICAgICAgICAgIHJlYWRlciA9IFdlYlZpZXdMaWZlY3ljbGVUZXN0U3VwcG9ydC5yZWFkZXIoaG9zdCwgcmVhZGVyUHJvYmUpCiAgICAgICAgICAgIC8vIElzb2xhdGUgdGhlIHByZWNvbmRpdGlvbiBmcm9tIGFub3RoZXIgdGVzdCdzIHByb2Nlc3Mtd2lkZSB0aW1lciBzdGF0ZS4KICAgICAgICAgICAgLy8gTm8gcmVzdW1lVGltZXJzIGNhbGwgaXMgYWxsb3dlZCBiZXR3ZWVuIHJlbGVhc2UgYW5kIG91ciBhc3NlcnRpb25zLgogICAgICAgICAgICByZWFkZXIucmVzdW1lVGltZXJzKCkKICAgICAgICB9CiAgICAgICAgYWR2YW5jaW5nKHJlYWRlclByb2JlLCAiaW5pdGlhbCByZWFkZXIiKQogICAgfQoKICAgIEBBZnRlcgogICAgZnVuIHRlYXJEb3duKCkgewogICAgICAgIG1haW4gewogICAgICAgICAgICBpZiAoOjpyZWFkZXIuaXNJbml0aWFsaXplZCkgcmVhZGVyLnJlc3VtZVRpbWVycygpCiAgICAgICAgICAgIGFjcXVpcmVkLnRvTGlzdCgpLmZvckVhY2goOjpyZWxlYXNlKQogICAgICAgICAgICBpZiAoOjpyZWFkZXIuaXNJbml0aWFsaXplZCkgV2ViVmlld0xpZmVjeWNsZVRlc3RTdXBwb3J0LmRlc3Ryb3kocmVhZGVyKQogICAgICAgICAgICBpZiAoOjpob3N0LmlzSW5pdGlhbGl6ZWQpIGhvc3QuZmluaXNoKCkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByZXNldHRpbmdFYWNoUG9vbExlYXZlc0luZGVwZW5kZW50UmVhZGVyUnVubmluZ0FuZFJlYWNxdWlyZWRWaWV3QWN0aXZlKCkgewogICAgICAgIFdlYlZpZXdQb29sLlNjb3BlLmVudHJpZXMuZm9yRWFjaCB7IHNjb3BlIC0+CiAgICAgICAgICAgIGxhdGVpbml0IHZhciBwb29sZWQ6IFBvb2xlZFdlYlZpZXcKICAgICAgICAgICAgdmFsIGZpcnN0UHJvYmUgPSBIZWFydGJlYXQoKQogICAgICAgICAgICBtYWluIHsKICAgICAgICAgICAgICAgIHBvb2xlZCA9IFdlYlZpZXdQb29sLmFjcXVpcmUoaG9zdCwgc2NvcGUpLmFsc28oYWNxdWlyZWQ6OmFkZCkKICAgICAgICAgICAgICAgIGhvc3QudGVzdFJvb3QuYWRkVmlldyhwb29sZWQucmVhbFdlYlZpZXcsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMoMTIwLCAxMjApKQogICAgICAgICAgICAgICAgV2ViVmlld0xpZmVjeWNsZVRlc3RTdXBwb3J0LmxvYWQocG9vbGVkLnJlYWxXZWJWaWV3LCBmaXJzdFByb2JlKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFkdmFuY2luZyhmaXJzdFByb2JlLCAiJHNjb3BlIGZpcnN0IGxlYXNlIikKICAgICAgICAgICAgbWFpbiB7IHJlbGVhc2UocG9vbGVkKSB9CiAgICAgICAgICAgIC8vIEV4ZXJjaXNlIHRoZSBhY3R1YWwgYXN5bmNocm9ub3VzIGFib3V0OmJsYW5rIHJlc2V0IGNvbXBsZXRpb24uCiAgICAgICAgICAgIGF3YWl0TWFpbigiJHNjb3BlIGRpZCBub3QgZmluaXNoIHJlc2V0dGluZyIpIHsgIXBvb2xlZC5pc0luVXNlIH0KICAgICAgICAgICAgYWR2YW5jaW5nKHJlYWRlclByb2JlLCAicmVhZGVyIGFmdGVyICRzY29wZSByZXNldCIpCgogICAgICAgICAgICB2YWwgcmV1c2VkUHJvYmUgPSBIZWFydGJlYXQoKQogICAgICAgICAgICBsYXRlaW5pdCB2YXIgcmV1c2VkOiBQb29sZWRXZWJWaWV3CiAgICAgICAgICAgIG1haW4gewogICAgICAgICAgICAgICAgcmV1c2VkID0gV2ViVmlld1Bvb2wuYWNxdWlyZShob3N0LCBzY29wZSkuYWxzbyhhY3F1aXJlZDo6YWRkKQogICAgICAgICAgICAgICAgYXNzZXJ0U2FtZSgiZml4dHVyZSBkaWQgbm90IGV4ZXJjaXNlIHBvb2wgcmV1c2UgZm9yICRzY29wZSIsIHBvb2xlZCwgcmV1c2VkKQogICAgICAgICAgICAgICAgaG9zdC50ZXN0Um9vdC5hZGRWaWV3KHJldXNlZC5yZWFsV2ViVmlldywgVmlld0dyb3VwLkxheW91dFBhcmFtcygxMjAsIDEyMCkpCiAgICAgICAgICAgICAgICAvLyBhY3F1aXJlIGl0c2VsZiBtdXN0IHBhaXIgdGhlIGluc3RhbmNlJ3MgcHJldmlvdXMgb25QYXVzZS4KICAgICAgICAgICAgICAgIFdlYlZpZXdMaWZlY3ljbGVUZXN0U3VwcG9ydC5sb2FkKHJldXNlZC5yZWFsV2ViVmlldywgcmV1c2VkUHJvYmUpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYWR2YW5jaW5nKHJldXNlZFByb2JlLCAiJHNjb3BlIHJldXNlZCBsZWFzZSIpCiAgICAgICAgICAgIG1haW4geyByZWxlYXNlKHJldXNlZCkgfQogICAgICAgICAgICBhd2FpdE1haW4oIiRzY29wZSByZXVzZWQgdmlldyBkaWQgbm90IGZpbmlzaCByZXNldHRpbmciKSB7ICFyZXVzZWQuaXNJblVzZSB9CiAgICAgICAgICAgIGFkdmFuY2luZyhyZWFkZXJQcm9iZSwgInJlYWRlciBhZnRlciByZXVzZWQgJHNjb3BlIHJlc2V0IikKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBuZXdJbmRlcGVuZGVudFJlYWRlckNhbkxvYWRBZnRlclRoZUxhc3RHbG9iYWxXZWJWaWV3SXNSZXR1cm5lZCgpIHsKICAgICAgICBsYXRlaW5pdCB2YXIgcG9vbGVkOiBQb29sZWRXZWJWaWV3CiAgICAgICAgbWFpbiB7CiAgICAgICAgICAgIHBvb2xlZCA9IFdlYlZpZXdQb29sLmFjcXVpcmUoaG9zdCkuYWxzbyhhY3F1aXJlZDo6YWRkKQogICAgICAgICAgICByZWxlYXNlKHBvb2xlZCkKICAgICAgICB9CiAgICAgICAgYXdhaXRNYWluKCJHTE9CQUwgcmVzZXQgZGlkIG5vdCBmaW5pc2giKSB7ICFwb29sZWQuaXNJblVzZSB9CiAgICAgICAgbWFpbiB7CiAgICAgICAgICAgIFdlYlZpZXdMaWZlY3ljbGVUZXN0U3VwcG9ydC5kZXN0cm95KHJlYWRlcikKICAgICAgICAgICAgcmVhZGVyUHJvYmUgPSBIZWFydGJlYXQoKQogICAgICAgICAgICByZWFkZXIgPSBXZWJWaWV3TGlmZWN5Y2xlVGVzdFN1cHBvcnQucmVhZGVyKGhvc3QsIHJlYWRlclByb2JlKQogICAgICAgIH0KICAgICAgICBhZHZhbmNpbmcocmVhZGVyUHJvYmUsICJuZXcgcmVhZGVyIGFmdGVyIEdMT0JBTCByZXNldCIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVsZWFzZShwb29sZWQ6IFBvb2xlZFdlYlZpZXcpIHsKICAgICAgICBpZiAoIWFjcXVpcmVkLnJlbW92ZShwb29sZWQpKSByZXR1cm4KICAgICAgICBwb29sZWQucmVhbFdlYlZpZXcucmVtb3ZlSmF2YXNjcmlwdEludGVyZmFjZShXZWJWaWV3TGlmZWN5Y2xlVGVzdFN1cHBvcnQuQlJJREdFKQogICAgICAgIFdlYlZpZXdQb29sLnJlbGVhc2UocG9vbGVkKQogICAgfQp9Cg==
+package io.legado.app.help.webView
+
+import android.view.ViewGroup
+import android.webkit.WebView
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import io.legado.app.help.webView.WebViewLifecycleTestSupport.Heartbeat
+import io.legado.app.help.webView.WebViewLifecycleTestSupport.advancing
+import io.legado.app.help.webView.WebViewLifecycleTestSupport.awaitMain
+import io.legado.app.help.webView.WebViewLifecycleTestSupport.main
+import org.junit.After
+import org.junit.Assert.assertSame
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+
+@RunWith(AndroidJUnit4::class)
+class WebViewPoolLifecycleTest {
+    private lateinit var host: WebViewDialogLifecycleTestActivity
+    private lateinit var reader: WebView
+    private var readerProbe = Heartbeat()
+    private val acquired = mutableSetOf<PooledWebView>()
+
+    @Before
+    fun setUp() {
+        host = WebViewLifecycleTestSupport.startHost()
+        main {
+            reader = WebViewLifecycleTestSupport.reader(host, readerProbe)
+            // Isolate the precondition from another test's process-wide timer state.
+            // No resumeTimers call is allowed between release and our assertions.
+            reader.resumeTimers()
+        }
+        advancing(readerProbe, "initial reader")
+    }
+
+    @After
+    fun tearDown() {
+        main {
+            if (::reader.isInitialized) reader.resumeTimers()
+            acquired.toList().forEach(::release)
+            if (::reader.isInitialized) WebViewLifecycleTestSupport.destroy(reader)
+            if (::host.isInitialized) host.finish()
+        }
+    }
+
+    @Test
+    fun resettingEachPoolLeavesIndependentReaderRunningAndReacquiredViewActive() {
+        WebViewPool.Scope.entries.forEach { scope ->
+            lateinit var pooled: PooledWebView
+            val firstProbe = Heartbeat()
+            main {
+                pooled = WebViewPool.acquire(host, scope).also(acquired::add)
+                host.testRoot.addView(pooled.realWebView, ViewGroup.LayoutParams(120, 120))
+                WebViewLifecycleTestSupport.load(pooled.realWebView, firstProbe)
+            }
+            advancing(firstProbe, "$scope first lease")
+            main { release(pooled) }
+            // Exercise the actual asynchronous about:blank reset completion.
+            awaitMain("$scope did not finish resetting") { !pooled.isInUse }
+            advancing(readerProbe, "reader after $scope reset")
+
+            val reusedProbe = Heartbeat()
+            lateinit var reused: PooledWebView
+            main {
+                reused = WebViewPool.acquire(host, scope).also(acquired::add)
+                assertSame("fixture did not exercise pool reuse for $scope", pooled, reused)
+                host.testRoot.addView(reused.realWebView, ViewGroup.LayoutParams(120, 120))
+                // acquire itself must pair the instance's previous onPause.
+                WebViewLifecycleTestSupport.load(reused.realWebView, reusedProbe)
+            }
+            advancing(reusedProbe, "$scope reused lease")
+            main { release(reused) }
+            awaitMain("$scope reused view did not finish resetting") { !reused.isInUse }
+            advancing(readerProbe, "reader after reused $scope reset")
+        }
+    }
+
+    @Test
+    fun newIndependentReaderCanLoadAfterTheLastGlobalWebViewIsReturned() {
+        lateinit var pooled: PooledWebView
+        main {
+            pooled = WebViewPool.acquire(host).also(acquired::add)
+            release(pooled)
+        }
+        awaitMain("GLOBAL reset did not finish") { !pooled.isInUse }
+        main {
+            WebViewLifecycleTestSupport.destroy(reader)
+            readerProbe = Heartbeat()
+            reader = WebViewLifecycleTestSupport.reader(host, readerProbe)
+        }
+        advancing(readerProbe, "new reader after GLOBAL reset")
+    }
+
+    private fun release(pooled: PooledWebView) {
+        if (!acquired.remove(pooled)) return
+        pooled.realWebView.removeJavascriptInterface(WebViewLifecycleTestSupport.BRIDGE)
+        WebViewPool.release(pooled)
+    }
+}

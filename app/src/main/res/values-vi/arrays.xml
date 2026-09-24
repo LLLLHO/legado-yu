@@ -1,1 +1,100 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImJvb2tfdHlwZSI+CiAgICAgICAgPGl0ZW0+VsSDbiBi4bqjbjwvaXRlbT4KICAgICAgICA8aXRlbT7Dgm0gdGhhbmg8L2l0ZW0+CiAgICAgICAgPGl0ZW0+SMOsbmgg4bqjbmg8L2l0ZW0+CiAgICAgICAgPGl0ZW0+VOG6rXAgdGluPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+Cgk8c3RyaW5nLWFycmF5IG5hbWU9InNjcmVlbl9kaXJlY3Rpb25fdGl0bGUiPgoJCTxpdGVtPkBzdHJpbmcvc2NyZWVuX3Vuc3BlY2lmaWVkPC9pdGVtPgoJCTxpdGVtPkBzdHJpbmcvc2NyZWVuX3BvcnRyYWl0PC9pdGVtPgoJCTxpdGVtPkBzdHJpbmcvc2NyZWVuX2xhbmRzY2FwZTwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL3NjcmVlbl9zZW5zb3I8L2l0ZW0+CgkJPGl0ZW0+QHN0cmluZy9zY3JlZW5fcG9ydHJhaXRfcmV2ZXJzZWQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0+QHN0cmluZy9zY3JlZW5fbGFuZHNjYXBlX3JldmVyc2VkPC9pdGVtPgoJPC9zdHJpbmctYXJyYXk+CiAgICA8c3RyaW5nLWFycmF5IG5hbWU9Imdyb3VwX3N0eWxlIj4KICAgICAgICA8aXRlbT5UaOG6uzwvaXRlbT4KICAgICAgICA8aXRlbT5UaMawIG3hu6VjPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJ0aGVtZV9tb2RlIj4KICAgICAgICA8aXRlbT5UaGVvIGjhu4cgdGjhu5FuZzwvaXRlbT4KICAgICAgICA8aXRlbT5DaOG6vyDEkeG7mSBzw6FuZzwvaXRlbT4KICAgICAgICA8aXRlbT5DaOG6vyDEkeG7mSB04buRaTwvaXRlbT4KICAgICAgICA8aXRlbT5DaOG6vyDEkeG7mSBFLUluazwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iTmF2QmFyQ29sb3JzIj4KICAgICAgICA8aXRlbT5U4buxIMSR4buZbmc8L2l0ZW0+CiAgICAgICAgPGl0ZW0+xJBlbjwvaXRlbT4KICAgICAgICA8aXRlbT5UcuG6r25nPC9pdGVtPgogICAgICAgIDxpdGVtPlRoZW8gbuG7gW48L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9InNjcmVlbl90aW1lX291dCI+CiAgICAgICAgPGl0ZW0+TeG6t2MgxJHhu4tuaDwvaXRlbT4KICAgICAgICA8aXRlbT4xIHBow7p0PC9pdGVtPgogICAgICAgIDxpdGVtPjUgcGjDunQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0+MTAgcGjDunQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0+THXDtG4gc8Ohbmc8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImNoaW5lc2VfbW9kZSI+CiAgICAgICAgPGl0ZW0+VOG6r3Q8L2l0ZW0+CiAgICAgICAgPGl0ZW0+UGjhu5NuIHRo4buDIHNhbmcgR2nhuqNuIHRo4buDPC9pdGVtPgogICAgICAgIDxpdGVtPkdp4bqjbiB0aOG7gyBzYW5nIFBo4buTbiB0aOG7gzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoJPHN0cmluZy1hcnJheSBuYW1lPSJkb3VibGVfcGFnZV90aXRsZSI+CgkJPGl0ZW0+VG/DoG4gY+G7pWMgbeG7mXQgdHJhbmc8L2l0ZW0+CgkJPGl0ZW0+VG/DoG4gY+G7pWMgaGFpIHRyYW5nPC9pdGVtPgoJCTxpdGVtPkhhaSB0cmFuZyBraGkgeG9heSBuZ2FuZzwvaXRlbT4KCQk8aXRlbT5Nw6F5IHTDrW5oIGLhuqNuZy9Yb2F5IG5nYW5nIGhhaSB0cmFuZzwvaXRlbT4KCTwvc3RyaW5nLWFycmF5PgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJwcm9ncmVzc19iYXJfYmVoYXZpb3JfdGl0bGUiPgoJCTxpdGVtPkBzdHJpbmcvYWRqdXN0X2NoYXB0ZXJfcGFnZTwvaXRlbT4KCQk8aXRlbT5Ac3RyaW5nL2FkanVzdF9jaGFwdGVyX2luZGV4PC9pdGVtPgoJPC9zdHJpbmctYXJyYXk+CiAgICA8c3RyaW5nLWFycmF5IG5hbWU9InN5c3RlbV90eXBlZmFjZXMiPgogICAgICAgIDxpdGVtPlBow7RuZyBjaOG7ryBt4bq3YyDEkeG7i25oIGjhu4cgdGjhu5FuZzwvaXRlbT4KICAgICAgICA8aXRlbT5QaMO0bmcgY2jhu68gU2VyaWYgaOG7hyB0aOG7kW5nPC9pdGVtPgogICAgICAgIDxpdGVtPlBow7RuZyBjaOG7ryBNb25vc3BhY2UgaOG7hyB0aOG7kW5nPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJyZWFkX3RpcCI+CiAgICAgICAgPGl0ZW0+VHLhu5FuZzwvaXRlbT4KICAgICAgICA8aXRlbT5Uw6puIHPDoWNoPC9pdGVtPgogICAgICAgIDxpdGVtPlRpw6p1IMSR4buBPC9pdGVtPgogICAgICAgIDxpdGVtPlRo4budaSBnaWFuPC9pdGVtPgogICAgICAgIDxpdGVtPlBpbjwvaXRlbT4KICAgICAgICA8aXRlbT5QaW4gJTwvaXRlbT4KICAgICAgICA8aXRlbT5T4buRIHRyYW5nPC9pdGVtPgogICAgICAgIDxpdGVtPlRp4bq/biDEkeG7mSAoJSk8L2l0ZW0+CiAgICAgICAgPGl0ZW0+VGnhur9uIMSR4buZICh4eC95eXkpPC9pdGVtPgogICAgICAgIDxpdGVtPlPhu5EgdHJhbmcgdsOgIFRp4bq/biDEkeG7mTwvaXRlbT4KICAgICAgICA8aXRlbT5UaOG7nWkgZ2lhbiB2w6AgUGluPC9pdGVtPgogICAgICAgIDxpdGVtPlRo4budaSBnaWFuIHbDoCBQaW4gJTwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0idGV4dF9mb250X3dlaWdodCI+CiAgICAgICAgPGl0ZW0+VGjGsOG7nW5nPC9pdGVtPgogICAgICAgIDxpdGVtPsSQ4bqtbTwvaXRlbT4KICAgICAgICA8aXRlbT5OaOG6oXQ8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9Imxhbmd1YWdlIj4KICAgICAgICA8aXRlbT5UaGVvIGjhu4cgdGjhu5FuZzwvaXRlbT4KICAgICAgICA8aXRlbT5UaeG6v25nIFRydW5nIChHaeG6o24gdGjhu4MpPC9pdGVtPgogICAgICAgIDxpdGVtPlRp4bq/bmcgVHJ1bmcgKFBo4buTbiB0aOG7gyk8L2l0ZW0+CiAgICAgICAgPGl0ZW0+VGnhur9uZyBBbmg8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9InJ1bGVfdHlwZSI+CiAgICAgICAgPGl0ZW0+Tmd14buTbiBzw6FjaDwvaXRlbT4KICAgICAgICA8aXRlbT5OZ3Xhu5NuIFJTUzwvaXRlbT4KICAgICAgICA8aXRlbT5RdXkgdOG6r2MgdGhheSB0aOG6vzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKPC9yZXNvdXJjZXM+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="book_type">
+        <item>Văn bản</item>
+        <item>Âm thanh</item>
+        <item>Hình ảnh</item>
+        <item>Tập tin</item>
+    </string-array>
+	<string-array name="screen_direction_title">
+		<item>@string/screen_unspecified</item>
+		<item>@string/screen_portrait</item>
+		<item>@string/screen_landscape</item>
+		<item>@string/screen_sensor</item>
+		<item>@string/screen_portrait_reversed</item>
+        <item>@string/screen_landscape_reversed</item>
+	</string-array>
+    <string-array name="group_style">
+        <item>Thẻ</item>
+        <item>Thư mục</item>
+    </string-array>
+
+    <string-array name="theme_mode">
+        <item>Theo hệ thống</item>
+        <item>Chế độ sáng</item>
+        <item>Chế độ tối</item>
+        <item>Chế độ E-Ink</item>
+    </string-array>
+
+    <string-array name="NavBarColors">
+        <item>Tự động</item>
+        <item>Đen</item>
+        <item>Trắng</item>
+        <item>Theo nền</item>
+    </string-array>
+
+    <string-array name="screen_time_out">
+        <item>Mặc định</item>
+        <item>1 phút</item>
+        <item>5 phút</item>
+        <item>10 phút</item>
+        <item>Luôn sáng</item>
+    </string-array>
+
+    <string-array name="chinese_mode">
+        <item>Tắt</item>
+        <item>Phồn thể sang Giản thể</item>
+        <item>Giản thể sang Phồn thể</item>
+    </string-array>
+	<string-array name="double_page_title">
+		<item>Toàn cục một trang</item>
+		<item>Toàn cục hai trang</item>
+		<item>Hai trang khi xoay ngang</item>
+		<item>Máy tính bảng/Xoay ngang hai trang</item>
+	</string-array>
+    <string-array name="progress_bar_behavior_title">
+		<item>@string/adjust_chapter_page</item>
+		<item>@string/adjust_chapter_index</item>
+	</string-array>
+    <string-array name="system_typefaces">
+        <item>Phông chữ mặc định hệ thống</item>
+        <item>Phông chữ Serif hệ thống</item>
+        <item>Phông chữ Monospace hệ thống</item>
+    </string-array>
+
+    <string-array name="read_tip">
+        <item>Trống</item>
+        <item>Tên sách</item>
+        <item>Tiêu đề</item>
+        <item>Thời gian</item>
+        <item>Pin</item>
+        <item>Pin %</item>
+        <item>Số trang</item>
+        <item>Tiến độ (%)</item>
+        <item>Tiến độ (xx/yyy)</item>
+        <item>Số trang và Tiến độ</item>
+        <item>Thời gian và Pin</item>
+        <item>Thời gian và Pin %</item>
+    </string-array>
+
+    <string-array name="text_font_weight">
+        <item>Thường</item>
+        <item>Đậm</item>
+        <item>Nhạt</item>
+    </string-array>
+
+    <string-array name="language">
+        <item>Theo hệ thống</item>
+        <item>Tiếng Trung (Giản thể)</item>
+        <item>Tiếng Trung (Phồn thể)</item>
+        <item>Tiếng Anh</item>
+    </string-array>
+
+    <string-array name="rule_type">
+        <item>Nguồn sách</item>
+        <item>Nguồn RSS</item>
+        <item>Quy tắc thay thế</item>
+    </string-array>
+
+</resources>

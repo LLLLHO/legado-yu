@@ -1,1 +1,68 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlRlbXBsYXRlUmVuZGVyV2F0Y2hkb2dUZXN0IHsKICAgIEBUZXN0IGZ1biBgcmVzcG9uZGluZyBvdXRlciBob3N0IGNhbm5vdCBoaWRlIGEgc3RhbGxlZCBzYW5kYm94YCgpIHsKICAgICAgICB2YXIgbm93ID0gMEwKICAgICAgICB2YWwgd2F0Y2hkb2cgPSBFcHViVGVtcGxhdGVSZW5kZXJXYXRjaGRvZyB7IG5vdyB9CiAgICAgICAgd2F0Y2hkb2cuYmVnaW5Qcm9iZSgpCiAgICAgICAgcmVwZWF0KDQpIHsKICAgICAgICAgICAgbm93ICs9IDJfMDAwTAogICAgICAgICAgICB3YXRjaGRvZy5hY2tub3dsZWRnZSgwKQogICAgICAgICAgICB3YXRjaGRvZy5iZWdpblByb2JlKCkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0VHJ1ZSh3YXRjaGRvZy50aW1lZE91dChzdGFibGUgPSB0cnVlKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGNvbGQgbGF5b3V0IGNhbiB0YWtlIGxvbmdlciB0aGFuIHRoZSBpbnRlcmFjdGl2ZSBzY3JpcHQgZGVhZGxpbmVgKCkgewogICAgICAgIHZhciBub3cgPSAwTAogICAgICAgIHZhbCB3YXRjaGRvZyA9IEVwdWJUZW1wbGF0ZVJlbmRlcldhdGNoZG9nIHsgbm93IH0KICAgICAgICB3YXRjaGRvZy5iZWdpblByb2JlKCkKICAgICAgICBub3cgPSA5XzAwMEwKICAgICAgICBhc3NlcnRGYWxzZSh3YXRjaGRvZy50aW1lZE91dChzdGFibGUgPSBmYWxzZSkpCiAgICAgICAgd2F0Y2hkb2cuYWNrbm93bGVkZ2UoMSkKICAgICAgICBhc3NlcnRGYWxzZSh3YXRjaGRvZy50aW1lZE91dChzdGFibGUgPSB0cnVlKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYHN0YWxlIGhlYXJ0YmVhdCBhY2tub3dsZWRnZW1lbnRzIGRvIG5vdCBleHRlbmQgYSBzdGFsbGAoKSB7CiAgICAgICAgdmFyIG5vdyA9IDBMCiAgICAgICAgdmFsIHdhdGNoZG9nID0gRXB1YlRlbXBsYXRlUmVuZGVyV2F0Y2hkb2cgeyBub3cgfQogICAgICAgIHdhdGNoZG9nLmFja25vd2xlZGdlKDUpCiAgICAgICAgd2F0Y2hkb2cuYmVnaW5Qcm9iZSgpCiAgICAgICAgbm93ID0gOF8wMDBMCiAgICAgICAgd2F0Y2hkb2cuYWNrbm93bGVkZ2UoNSkKICAgICAgICB3YXRjaGRvZy5hY2tub3dsZWRnZSg0KQogICAgICAgIGFzc2VydFRydWUod2F0Y2hkb2cudGltZWRPdXQoc3RhYmxlID0gdHJ1ZSkpCiAgICAgICAgd2F0Y2hkb2cuYWNrbm93bGVkZ2UoNikKICAgICAgICBhc3NlcnRGYWxzZSh3YXRjaGRvZy50aW1lZE91dChzdGFibGUgPSB0cnVlKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYHJlcGFnaW5hdGlvbiBhZnRlciByZWFkaW5lc3MgcmVjZWl2ZXMgdGhlIGJvdW5kZWQgbGF5b3V0IGJ1ZGdldGAoKSB7CiAgICAgICAgdmFyIG5vdyA9IDBMCiAgICAgICAgdmFsIHdhdGNoZG9nID0gRXB1YlRlbXBsYXRlUmVuZGVyV2F0Y2hkb2cgeyBub3cgfQogICAgICAgIHdhdGNoZG9nLmFja25vd2xlZGdlKDEpCiAgICAgICAgd2F0Y2hkb2cuYmVnaW5Qcm9iZSgpCiAgICAgICAgbm93ID0gMTVfMDAwTAogICAgICAgIGFzc2VydEZhbHNlKHdhdGNoZG9nLnRpbWVkT3V0KHN0YWJsZSA9IHRydWUsIGxheW91dFBlbmRpbmcgPSB0cnVlKSkKICAgICAgICBhc3NlcnRUcnVlKHdhdGNoZG9nLnRpbWVkT3V0KHN0YWJsZSA9IHRydWUsIGxheW91dFBlbmRpbmcgPSBmYWxzZSkpCiAgICAgICAgbm93ID0gNDVfMDAwTAogICAgICAgIGFzc2VydFRydWUod2F0Y2hkb2cudGltZWRPdXQoc3RhYmxlID0gdHJ1ZSwgbGF5b3V0UGVuZGluZyA9IHRydWUpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgcGF1c2luZyBkaXNjYXJkcyBzdXNwZW5kZWQgd2FsbCB0aW1lIHdpdGhvdXQgYWNjZXB0aW5nIG9sZCByZXBsaWVzYCgpIHsKICAgICAgICB2YXIgbm93ID0gMEwKICAgICAgICB2YWwgd2F0Y2hkb2cgPSBFcHViVGVtcGxhdGVSZW5kZXJXYXRjaGRvZyB7IG5vdyB9CiAgICAgICAgd2F0Y2hkb2cuYWNrbm93bGVkZ2UoMykKICAgICAgICB3YXRjaGRvZy5iZWdpblByb2JlKCkKICAgICAgICB3YXRjaGRvZy5wYXVzZSgpCiAgICAgICAgbm93ID0gMTAwXzAwMEwKICAgICAgICB3YXRjaGRvZy5iZWdpblByb2JlKCkKICAgICAgICB3YXRjaGRvZy5hY2tub3dsZWRnZSgzKQogICAgICAgIGFzc2VydEZhbHNlKHdhdGNoZG9nLnRpbWVkT3V0KHN0YWJsZSA9IHRydWUpKQogICAgICAgIG5vdyArPSA4XzAwMEwKICAgICAgICBhc3NlcnRUcnVlKHdhdGNoZG9nLnRpbWVkT3V0KHN0YWJsZSA9IHRydWUpKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubTemplateRenderWatchdogTest {
+    @Test fun `responding outer host cannot hide a stalled sandbox`() {
+        var now = 0L
+        val watchdog = EpubTemplateRenderWatchdog { now }
+        watchdog.beginProbe()
+        repeat(4) {
+            now += 2_000L
+            watchdog.acknowledge(0)
+            watchdog.beginProbe()
+        }
+        assertTrue(watchdog.timedOut(stable = true))
+    }
+
+    @Test fun `cold layout can take longer than the interactive script deadline`() {
+        var now = 0L
+        val watchdog = EpubTemplateRenderWatchdog { now }
+        watchdog.beginProbe()
+        now = 9_000L
+        assertFalse(watchdog.timedOut(stable = false))
+        watchdog.acknowledge(1)
+        assertFalse(watchdog.timedOut(stable = true))
+    }
+
+    @Test fun `stale heartbeat acknowledgements do not extend a stall`() {
+        var now = 0L
+        val watchdog = EpubTemplateRenderWatchdog { now }
+        watchdog.acknowledge(5)
+        watchdog.beginProbe()
+        now = 8_000L
+        watchdog.acknowledge(5)
+        watchdog.acknowledge(4)
+        assertTrue(watchdog.timedOut(stable = true))
+        watchdog.acknowledge(6)
+        assertFalse(watchdog.timedOut(stable = true))
+    }
+
+    @Test fun `repagination after readiness receives the bounded layout budget`() {
+        var now = 0L
+        val watchdog = EpubTemplateRenderWatchdog { now }
+        watchdog.acknowledge(1)
+        watchdog.beginProbe()
+        now = 15_000L
+        assertFalse(watchdog.timedOut(stable = true, layoutPending = true))
+        assertTrue(watchdog.timedOut(stable = true, layoutPending = false))
+        now = 45_000L
+        assertTrue(watchdog.timedOut(stable = true, layoutPending = true))
+    }
+
+    @Test fun `pausing discards suspended wall time without accepting old replies`() {
+        var now = 0L
+        val watchdog = EpubTemplateRenderWatchdog { now }
+        watchdog.acknowledge(3)
+        watchdog.beginProbe()
+        watchdog.pause()
+        now = 100_000L
+        watchdog.beginProbe()
+        watchdog.acknowledge(3)
+        assertFalse(watchdog.timedOut(stable = true))
+        now += 8_000L
+        assertTrue(watchdog.timedOut(stable = true))
+    }
+}

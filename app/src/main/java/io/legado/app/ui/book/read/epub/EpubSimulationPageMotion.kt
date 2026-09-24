@@ -1,1 +1,70 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQuZXB1Yi5FcHViRGlyZWN0UGFnZUFuaW1hdGlvblBvbGljeS5UdXJuQWN0aW9uCmltcG9ydCBrb3RsaW4ubWF0aC5hYnMKCi8qKiBWaWV3cG9ydCBjb29yZGluYXRlcyBzaGFyZWQgYnkgZHJhZ2dpbmcgYW5kIHNldHRsaW5nOyBiaXRtYXBzIGtlZXAgdGhlaXIgb3duIG9yaWVudGF0aW9uLiAqLwppbnRlcm5hbCBjbGFzcyBFcHViU2ltdWxhdGlvblBhZ2VNb3Rpb24oCiAgICBwcml2YXRlIHZhbCBhY3Rpb246IFR1cm5BY3Rpb24sCiAgICB2aXN1YWxEaXJlY3Rpb246IEludCwKICAgIHN0YXJ0WUZyYWN0aW9uOiBGbG9hdCA9IDAuOWYKKSB7CiAgICBjbGFzcyBGcmFtZSB7CiAgICAgICAgdmFyIGNvcm5lclggPSAwZgogICAgICAgIHZhciBjb3JuZXJZID0gMGYKICAgICAgICB2YXIgdG91Y2hYID0gMGYKICAgICAgICB2YXIgdG91Y2hZID0gMGYKICAgIH0KCiAgICBwcml2YXRlIHZhbCBjb3JuZXJPblJpZ2h0ID0gKGFjdGlvbiA9PSBUdXJuQWN0aW9uLk5leHQpID09ICh2aXN1YWxEaXJlY3Rpb24gPiAwKQogICAgcHJpdmF0ZSB2YWwgc3RhcnRZID0gc3RhcnRZRnJhY3Rpb24udGFrZUlmKEZsb2F0Ojppc0Zpbml0ZSk/LmNvZXJjZUluKDBmLCAxZikgPzogMC45ZgogICAgcHJpdmF0ZSB2YWwgY29ybmVyQXRCb3R0b20gPSBhY3Rpb24gPT0gVHVybkFjdGlvbi5QcmV2aW91cyB8fCBzdGFydFkgPiAwLjVmCiAgICBwcml2YXRlIHZhbCBob3Jpem9udGFsID0gYWN0aW9uID09IFR1cm5BY3Rpb24uUHJldmlvdXMgfHwgc3RhcnRZID4gMWYgLyAzZiAmJiBzdGFydFkgPCAyZiAvIDNmCiAgICBwcml2YXRlIHZhbCBjb3JuZXJZRnJhY3Rpb24gPSBpZiAoY29ybmVyQXRCb3R0b20pIDFmIGVsc2UgMGYKICAgIHByaXZhdGUgdmFyIGRyYWdZID0gc3RhcnRZCiAgICBwcml2YXRlIHZhciBkcmFnZ2luZyA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBzZXR0bGluZyA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBzZXR0bGVTdGFydFByb2dyZXNzID0gMGYKICAgIHByaXZhdGUgdmFyIHNldHRsZVRhcmdldFByb2dyZXNzID0gMWYKICAgIHByaXZhdGUgdmFyIHNldHRsZVN0YXJ0WSA9IHN0YXJ0WQoKICAgIGZ1biB1cGRhdGVEcmFnKHlGcmFjdGlvbjogRmxvYXQpIHsKICAgICAgICBpZiAoIXlGcmFjdGlvbi5pc0Zpbml0ZSgpKSByZXR1cm4KICAgICAgICBkcmFnZ2luZyA9IHRydWUKICAgICAgICBzZXR0bGluZyA9IGZhbHNlCiAgICAgICAgZHJhZ1kgPSB5RnJhY3Rpb24uY29lcmNlSW4oMGYsIDFmKQogICAgfQoKICAgIGZ1biBwcmVwYXJlU2V0dGxlKHN0YXJ0UHJvZ3Jlc3M6IEZsb2F0LCB0YXJnZXRQcm9ncmVzczogRmxvYXQpIHsKICAgICAgICBzZXR0bGVTdGFydFkgPSB0b3VjaFlGcmFjdGlvbihzdGFydFByb2dyZXNzKQogICAgICAgIHNldHRsZVN0YXJ0UHJvZ3Jlc3MgPSBzdGFydFByb2dyZXNzCiAgICAgICAgc2V0dGxlVGFyZ2V0UHJvZ3Jlc3MgPSB0YXJnZXRQcm9ncmVzcwogICAgICAgIHNldHRsaW5nID0gdHJ1ZQogICAgICAgIGRyYWdnaW5nID0gZmFsc2UKICAgIH0KCiAgICBmdW4gdXBkYXRlRnJhbWUoZnJhbWU6IEZyYW1lLCB3aWR0aDogSW50LCBoZWlnaHQ6IEludCwgcHJvZ3Jlc3M6IEZsb2F0KTogRnJhbWUgewogICAgICAgIHZhbCB3ID0gd2lkdGguY29lcmNlQXRMZWFzdCgxKS50b0Zsb2F0KCkKICAgICAgICB2YWwgaCA9IGhlaWdodC5jb2VyY2VBdExlYXN0KDEpLnRvRmxvYXQoKQogICAgICAgIHZhbCB2YWx1ZSA9IHByb2dyZXNzLmNvZXJjZUluKDBmLCAxZikKICAgICAgICB2YWwgY2Fub25pY2FsWCA9IGlmIChhY3Rpb24gPT0gVHVybkFjdGlvbi5OZXh0KSB3ICogKDFmIC0gMmYgKiB2YWx1ZSkgZWxzZSB3ICogKDJmICogdmFsdWUgLSAxZikKICAgICAgICBmcmFtZS5jb3JuZXJYID0gaWYgKGNvcm5lck9uUmlnaHQpIHcgZWxzZSAwZgogICAgICAgIGZyYW1lLmNvcm5lclkgPSBpZiAoY29ybmVyQXRCb3R0b20pIGggZWxzZSAwZgogICAgICAgIGZyYW1lLnRvdWNoWCA9IGlmIChjb3JuZXJPblJpZ2h0KSBjYW5vbmljYWxYIGVsc2UgdyAtIGNhbm9uaWNhbFgKICAgICAgICBmcmFtZS50b3VjaFkgPSAodG91Y2hZRnJhY3Rpb24odmFsdWUpICogaCkuY29lcmNlSW4oMC4xZiwgaCAtIDAuMWYpCiAgICAgICAgcmV0dXJuIGZyYW1lCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdG91Y2hZRnJhY3Rpb24ocHJvZ3Jlc3M6IEZsb2F0KTogRmxvYXQgewogICAgICAgIGlmIChob3Jpem9udGFsKSByZXR1cm4gY29ybmVyWUZyYWN0aW9uCiAgICAgICAgaWYgKHNldHRsaW5nKSB7CiAgICAgICAgICAgIHZhbCBkaXN0YW5jZSA9IHNldHRsZVRhcmdldFByb2dyZXNzIC0gc2V0dGxlU3RhcnRQcm9ncmVzcwogICAgICAgICAgICB2YWwgZnJhY3Rpb24gPSBpZiAoYWJzKGRpc3RhbmNlKSA8IDAuMDAwMWYpIDFmIGVsc2UgewogICAgICAgICAgICAgICAgKChwcm9ncmVzcyAtIHNldHRsZVN0YXJ0UHJvZ3Jlc3MpIC8gZGlzdGFuY2UpLmNvZXJjZUluKDBmLCAxZikKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gc2V0dGxlU3RhcnRZICsgKGNvcm5lcllGcmFjdGlvbiAtIHNldHRsZVN0YXJ0WSkgKiBmcmFjdGlvbgogICAgICAgIH0KICAgICAgICBpZiAoZHJhZ2dpbmcpIHJldHVybiBkcmFnWQogICAgICAgIHJldHVybiBzdGFydFkgKyAoY29ybmVyWUZyYWN0aW9uIC0gc3RhcnRZKSAqIHByb2dyZXNzCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import io.legado.app.ui.book.read.epub.EpubDirectPageAnimationPolicy.TurnAction
+import kotlin.math.abs
+
+/** Viewport coordinates shared by dragging and settling; bitmaps keep their own orientation. */
+internal class EpubSimulationPageMotion(
+    private val action: TurnAction,
+    visualDirection: Int,
+    startYFraction: Float = 0.9f
+) {
+    class Frame {
+        var cornerX = 0f
+        var cornerY = 0f
+        var touchX = 0f
+        var touchY = 0f
+    }
+
+    private val cornerOnRight = (action == TurnAction.Next) == (visualDirection > 0)
+    private val startY = startYFraction.takeIf(Float::isFinite)?.coerceIn(0f, 1f) ?: 0.9f
+    private val cornerAtBottom = action == TurnAction.Previous || startY > 0.5f
+    private val horizontal = action == TurnAction.Previous || startY > 1f / 3f && startY < 2f / 3f
+    private val cornerYFraction = if (cornerAtBottom) 1f else 0f
+    private var dragY = startY
+    private var dragging = false
+    private var settling = false
+    private var settleStartProgress = 0f
+    private var settleTargetProgress = 1f
+    private var settleStartY = startY
+
+    fun updateDrag(yFraction: Float) {
+        if (!yFraction.isFinite()) return
+        dragging = true
+        settling = false
+        dragY = yFraction.coerceIn(0f, 1f)
+    }
+
+    fun prepareSettle(startProgress: Float, targetProgress: Float) {
+        settleStartY = touchYFraction(startProgress)
+        settleStartProgress = startProgress
+        settleTargetProgress = targetProgress
+        settling = true
+        dragging = false
+    }
+
+    fun updateFrame(frame: Frame, width: Int, height: Int, progress: Float): Frame {
+        val w = width.coerceAtLeast(1).toFloat()
+        val h = height.coerceAtLeast(1).toFloat()
+        val value = progress.coerceIn(0f, 1f)
+        val canonicalX = if (action == TurnAction.Next) w * (1f - 2f * value) else w * (2f * value - 1f)
+        frame.cornerX = if (cornerOnRight) w else 0f
+        frame.cornerY = if (cornerAtBottom) h else 0f
+        frame.touchX = if (cornerOnRight) canonicalX else w - canonicalX
+        frame.touchY = (touchYFraction(value) * h).coerceIn(0.1f, h - 0.1f)
+        return frame
+    }
+
+    private fun touchYFraction(progress: Float): Float {
+        if (horizontal) return cornerYFraction
+        if (settling) {
+            val distance = settleTargetProgress - settleStartProgress
+            val fraction = if (abs(distance) < 0.0001f) 1f else {
+                ((progress - settleStartProgress) / distance).coerceIn(0f, 1f)
+            }
+            return settleStartY + (cornerYFraction - settleStartY) * fraction
+        }
+        if (dragging) return dragY
+        return startY + (cornerYFraction - startY) * progress
+    }
+}

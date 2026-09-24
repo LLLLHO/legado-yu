@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EuY29uZmlnCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5SZWFkZXJJbmZvQmFyVmlldwoKQEtlZXAKZGF0YSBjbGFzcyBNYW5nYUZvb3RlckNvbmZpZygKICAgIHZhciBoaWRlQ2hhcHRlckxhYmVsOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YXIgaGlkZUNoYXB0ZXI6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhciBoaWRlUGFnZU51bWJlckxhYmVsOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YXIgaGlkZVBhZ2VOdW1iZXI6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhciBoaWRlUHJvZ3Jlc3NSYXRpb0xhYmVsOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YXIgaGlkZVByb2dyZXNzUmF0aW86IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhciBmb290ZXJPcmllbnRhdGlvbjogSW50ID0gUmVhZGVySW5mb0JhclZpZXcuQUxJR05fTEVGVCwvL+m7mOiupOmdoOW3pgogICAgdmFyIGhpZGVGb290ZXI6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhciBoaWRlQ2hhcHRlck5hbWU6Qm9vbGVhbj1mYWxzZSwKKQ==
+package io.legado.app.ui.book.manga.config
+
+import androidx.annotation.Keep
+import io.legado.app.ui.widget.ReaderInfoBarView
+
+@Keep
+data class MangaFooterConfig(
+    var hideChapterLabel: Boolean = false,
+    var hideChapter: Boolean = false,
+    var hidePageNumberLabel: Boolean = false,
+    var hidePageNumber: Boolean = false,
+    var hideProgressRatioLabel: Boolean = false,
+    var hideProgressRatio: Boolean = false,
+    var footerOrientation: Int = ReaderInfoBarView.ALIGN_LEFT,//默认靠左
+    var hideFooter: Boolean = false,
+    var hideChapterName:Boolean=false,
+)

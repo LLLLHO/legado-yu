@@ -1,1 +1,58 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBCb29rVGFnTWFuYWdlbWVudFRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gbWVyZ2VUYWdzS2VlcHNDb25maWd1cmVkT3JkZXJBbmRBZGRzRXhpc3RpbmdUYWdzKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgbGlzdE9mKCLnp5HlubsiLCAi5a6M57uTIiwgIuaUtuiXjyIpLAogICAgICAgICAgICBCb29rVGFnTWFuYWdlbWVudC5tZXJnZVRhZ3MoCiAgICAgICAgICAgICAgICBjb25maWd1cmVkID0gbGlzdE9mKCLnp5HlubsiLCAi5a6M57uTIiksCiAgICAgICAgICAgICAgICBleGlzdGluZyA9IGxpc3RPZigi5pS26JePIiwgIuenkeW5uyIpCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBtZXJnZVRhZ3NEZWR1cGxpY2F0ZXNJZ25vcmluZ0Nhc2VBbmRXaGl0ZXNwYWNlKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgbGlzdE9mKCJTY2lGaSIsICJIaXN0b3J5IiksCiAgICAgICAgICAgIEJvb2tUYWdNYW5hZ2VtZW50Lm1lcmdlVGFncygKICAgICAgICAgICAgICAgIGNvbmZpZ3VyZWQgPSBsaXN0T2YoIiBTY2lGaSAiKSwKICAgICAgICAgICAgICAgIGV4aXN0aW5nID0gbGlzdE9mKCJzY2lmaSIsICJIaXN0b3J5IiwgIiIpCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByZXVzYWJsZVRhZ3NFeGNsdWRlc0N1cnJlbnRUYWdzSWdub3JpbmdDYXNlKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgbGlzdE9mKCJIaXN0b3J5IiwgIkZhbnRhc3kiKSwKICAgICAgICAgICAgQm9va1RhZ01hbmFnZW1lbnQucmV1c2FibGVUYWdzKAogICAgICAgICAgICAgICAgY3VycmVudCA9IGxpc3RPZigiIFNjaUZpICIsICJGaW5pc2hlZCIpLAogICAgICAgICAgICAgICAgYWxsID0gbGlzdE9mKCJzY2lmaSIsICJIaXN0b3J5IiwgIkZJTklTSEVEIiwgIkZhbnRhc3kiLCAiaGlzdG9yeSIpCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biB1cGRhdGVUYWdPbmx5Q2hhbmdlc1doZW5TZWxlY3Rpb25EaWZmZXJzKCkgewogICAgICAgIGFzc2VydE51bGwoQm9va1RhZ01hbmFnZW1lbnQudXBkYXRlVGFnKCLnp5Hlubsg5a6M57uTIiwgIuenkeW5uyIsIHNlbGVjdGVkID0gdHJ1ZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBCb29rVGFnTWFuYWdlbWVudC5UYWdXcml0ZSgi56eR5bm7LOWujOe7kyzmlLbol48iKSwKICAgICAgICAgICAgQm9va1RhZ01hbmFnZW1lbnQudXBkYXRlVGFnKCLnp5Hlubsg5a6M57uTIiwgIuaUtuiXjyIsIHRydWUpCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgQm9va1RhZ01hbmFnZW1lbnQuVGFnV3JpdGUoIuWujOe7kyIpLAogICAgICAgICAgICBCb29rVGFnTWFuYWdlbWVudC51cGRhdGVUYWcoIuenkeW5uyDlroznu5MiLCAi56eR5bm7IiwgZmFsc2UpCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgQm9va1RhZ01hbmFnZW1lbnQuVGFnV3JpdGUobnVsbCksCiAgICAgICAgICAgIEJvb2tUYWdNYW5hZ2VtZW50LnVwZGF0ZVRhZygi56eR5bm7IiwgIuenkeW5uyIsIGZhbHNlKQogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.help.book
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class BookTagManagementTest {
+
+    @Test
+    fun mergeTagsKeepsConfiguredOrderAndAddsExistingTags() {
+        assertEquals(
+            listOf("科幻", "完结", "收藏"),
+            BookTagManagement.mergeTags(
+                configured = listOf("科幻", "完结"),
+                existing = listOf("收藏", "科幻")
+            )
+        )
+    }
+
+    @Test
+    fun mergeTagsDeduplicatesIgnoringCaseAndWhitespace() {
+        assertEquals(
+            listOf("SciFi", "History"),
+            BookTagManagement.mergeTags(
+                configured = listOf(" SciFi "),
+                existing = listOf("scifi", "History", "")
+            )
+        )
+    }
+
+    @Test
+    fun reusableTagsExcludesCurrentTagsIgnoringCase() {
+        assertEquals(
+            listOf("History", "Fantasy"),
+            BookTagManagement.reusableTags(
+                current = listOf(" SciFi ", "Finished"),
+                all = listOf("scifi", "History", "FINISHED", "Fantasy", "history")
+            )
+        )
+    }
+
+    @Test
+    fun updateTagOnlyChangesWhenSelectionDiffers() {
+        assertNull(BookTagManagement.updateTag("科幻 完结", "科幻", selected = true))
+        assertEquals(
+            BookTagManagement.TagWrite("科幻,完结,收藏"),
+            BookTagManagement.updateTag("科幻 完结", "收藏", true)
+        )
+        assertEquals(
+            BookTagManagement.TagWrite("完结"),
+            BookTagManagement.updateTag("科幻 完结", "科幻", false)
+        )
+        assertEquals(
+            BookTagManagement.TagWrite(null),
+            BookTagManagement.updateTag("科幻", "科幻", false)
+        )
+    }
+}

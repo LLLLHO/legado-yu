@@ -1,1 +1,38 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLnJlbW90ZQoKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKCmFic3RyYWN0IGNsYXNzIFJlbW90ZUJvb2tNYW5hZ2VyIHsKCiAgICAvKioKICAgICAqIOiOt+WPluS5puexjeWIl+ihqAogICAgICovCiAgICBAVGhyb3dzKEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBhYnN0cmFjdCBzdXNwZW5kIGZ1biBnZXRSZW1vdGVCb29rTGlzdChwYXRoOiBTdHJpbmcpOiBNdXRhYmxlTGlzdDxSZW1vdGVCb29rPgoKICAgIC8qKgogICAgICog5qC55o2u5Lmm57GN5Zyw5Z2A6I635Y+W5Lmm57GN5L+h5oGvCiAgICAgKi8KICAgIEBUaHJvd3MoRXhjZXB0aW9uOjpjbGFzcykKICAgIGFic3RyYWN0IHN1c3BlbmQgZnVuIGdldFJlbW90ZUJvb2socGF0aDogU3RyaW5nKTogUmVtb3RlQm9vaz8KCiAgICAvKioKICAgICAqIEByZXR1cm4gVXJp77ya5LiL6L295Yiw5pys5Zyw55qE6Lev5b6ECiAgICAgKi8KICAgIEBUaHJvd3MoRXhjZXB0aW9uOjpjbGFzcykKICAgIGFic3RyYWN0IHN1c3BlbmQgZnVuIGRvd25sb2FkUmVtb3RlQm9vayhyZW1vdGVCb29rOiBSZW1vdGVCb29rKTogVXJpCgogICAgLyoqCiAgICAgKiDkuIrkvKDkuabnsY0KICAgICAqLwogICAgQFRocm93cyhFeGNlcHRpb246OmNsYXNzKQogICAgYWJzdHJhY3Qgc3VzcGVuZCBmdW4gdXBsb2FkKGJvb2s6IEJvb2spCgogICAgLyoqCiAgICAgKiDliKDpmaTkuabnsY0KICAgICAqLwogICAgQFRocm93cyhFeGNlcHRpb246OmNsYXNzKQogICAgYWJzdHJhY3Qgc3VzcGVuZCBmdW4gZGVsZXRlKHJlbW90ZUJvb2tVcmw6IFN0cmluZykKCn0=
+package io.legado.app.model.remote
+
+import android.net.Uri
+import io.legado.app.data.entities.Book
+
+abstract class RemoteBookManager {
+
+    /**
+     * 获取书籍列表
+     */
+    @Throws(Exception::class)
+    abstract suspend fun getRemoteBookList(path: String): MutableList<RemoteBook>
+
+    /**
+     * 根据书籍地址获取书籍信息
+     */
+    @Throws(Exception::class)
+    abstract suspend fun getRemoteBook(path: String): RemoteBook?
+
+    /**
+     * @return Uri：下载到本地的路径
+     */
+    @Throws(Exception::class)
+    abstract suspend fun downloadRemoteBook(remoteBook: RemoteBook): Uri
+
+    /**
+     * 上传书籍
+     */
+    @Throws(Exception::class)
+    abstract suspend fun upload(book: Book)
+
+    /**
+     * 删除书籍
+     */
+    @Throws(Exception::class)
+    abstract suspend fun delete(remoteBookUrl: String)
+
+}

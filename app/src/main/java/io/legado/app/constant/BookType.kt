@@ -1,1 +1,78 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmNvbnN0YW50CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5JbnREZWYKCi8qKgogKiDku6Xkuozov5vliLbkvY3mnaXljLrliIYs5Y+v6IO95LiA5pys5Lmm57GN5YyF5ZCr5aSa5Liq57G75Z6LLOavj+S4gOS9jeS7o+ihqOS4gOS4quexu+WeiyzmlbDlgLzkuLoy55qEbuasoeaWuQogKiDku6Xkuozov5vliLbkvY3mnaXljLrliIYs5pWw5o2u5bqT5p+l6K+i5pu06auY5pWILCDmlbDlgLw+PTjlkozogIHniYjmnKznsbvlnovljLrliIblvIAgPyDooaXlhYXmlbDlrZc05Li66KeG6aKRLOeOsOWcqOW6lOivpeS4jeWGjemcgOimgeiAg+iZkeiAgeeJiOacrAogKi8KQFN1cHByZXNzKCJDb25zdFByb3BlcnR5TmFtZSIpCm9iamVjdCBCb29rVHlwZSB7CiAgICAvKioKICAgICAqIDQg6KeG6aKRCiAgICAgKi8KICAgIGNvbnN0IHZhbCB2aWRlbyA9IDBiMTAwCgogICAgLyoqCiAgICAgKiA4IOaWh+acrAogICAgICovCiAgICBjb25zdCB2YWwgdGV4dCA9IDBiMTAwMAoKICAgIC8qKgogICAgICogMTYg5pu05paw5aSx6LSlCiAgICAgKi8KICAgIGNvbnN0IHZhbCB1cGRhdGVFcnJvciA9IDBiMTAwMDAKCiAgICAvKioKICAgICAqIDMyIOmfs+mikQogICAgICovCiAgICBjb25zdCB2YWwgYXVkaW8gPSAwYjEwMDAwMAoKICAgIC8qKgogICAgICogNjQg5Zu+54mHCiAgICAgKi8KICAgIGNvbnN0IHZhbCBpbWFnZSA9IDBiMTAwMDAwMAoKICAgIC8qKgogICAgICogMTI4IOWPquaPkOS+m+S4i+i9veacjeWKoeeahOe9keermQogICAgICovCiAgICBjb25zdCB2YWwgd2ViRmlsZSA9IDBiMTAwMDAwMDAKCiAgICAvKioKICAgICAqIDI1NiDmnKzlnLAKICAgICAqLwogICAgY29uc3QgdmFsIGxvY2FsID0gMGIxMDAwMDAwMDAKCiAgICAvKioKICAgICAqIDUxMiDljovnvKnljIUg6KGo5piO5Lmm57GN5paH5Lu25piv5LuO5Y6L57yp5YyF5YaF6Kej5Y6L5p2l55qECiAgICAgKi8KICAgIGNvbnN0IHZhbCBhcmNoaXZlID0gMGIxMDAwMDAwMDAwCgogICAgLyoqCiAgICAgKiAxMDI0IOacquato+W8j+WKoOWFpeWIsOS5puaetueahOS4tOaXtumYheivu+S5puexjQogICAgICovCiAgICBjb25zdCB2YWwgbm90U2hlbGYgPSAwYjEwMF8wMDAwXzAwMDAKCiAgICBAVGFyZ2V0KEFubm90YXRpb25UYXJnZXQuVkFMVUVfUEFSQU1FVEVSKQogICAgQFJldGVudGlvbihBbm5vdGF0aW9uUmV0ZW50aW9uLlNPVVJDRSkKICAgIEBJbnREZWYoZmxhZyA9IHRydWUsdmFsdWUgPSBbdmlkZW8sIHRleHQsIHVwZGF0ZUVycm9yLCBhdWRpbywgaW1hZ2UsIHdlYkZpbGUsIGxvY2FsLCBhcmNoaXZlLCBub3RTaGVsZl0pCiAgICBhbm5vdGF0aW9uIGNsYXNzIFR5cGUKCiAgICAvKioKICAgICAqIOaJgOacieWPr+S7peS7juS5pua6kOi9rOaNoueahOS5puexjeexu+WeiwogICAgICovCiAgICBjb25zdCB2YWwgYWxsQm9va1R5cGUgPSB2aWRlbyBvciB0ZXh0IG9yIGltYWdlIG9yIGF1ZGlvIG9yIHdlYkZpbGUKCiAgICBjb25zdCB2YWwgYWxsQm9va1R5cGVMb2NhbCA9IHZpZGVvIG9yIHRleHQgb3IgaW1hZ2Ugb3IgYXVkaW8gb3Igd2ViRmlsZSBvciBsb2NhbAoKICAgIC8qKgogICAgICog5pys5Zyw5Lmm57GN5Lmm5rqQ5qCH5b+XCiAgICAgKi8KICAgIGNvbnN0IHZhbCBsb2NhbFRhZyA9ICJsb2NfYm9vayIKCiAgICAvKioKICAgICAqIOS5pua6kOW3sndlYkRhdjo65byA5aS055qE5Lmm57GNLOWPr+S7peS7jndlYkRhduabtOaWsOaIlumHjeaWsOS4i+i9vQogICAgICovCiAgICBjb25zdCB2YWwgd2ViRGF2VGFnID0gIndlYkRhdjo6IgoKfQ==
+package io.legado.app.constant
+
+import androidx.annotation.IntDef
+
+/**
+ * 以二进制位来区分,可能一本书籍包含多个类型,每一位代表一个类型,数值为2的n次方
+ * 以二进制位来区分,数据库查询更高效, 数值>=8和老版本类型区分开 ? 补充数字4为视频,现在应该不再需要考虑老版本
+ */
+@Suppress("ConstPropertyName")
+object BookType {
+    /**
+     * 4 视频
+     */
+    const val video = 0b100
+
+    /**
+     * 8 文本
+     */
+    const val text = 0b1000
+
+    /**
+     * 16 更新失败
+     */
+    const val updateError = 0b10000
+
+    /**
+     * 32 音频
+     */
+    const val audio = 0b100000
+
+    /**
+     * 64 图片
+     */
+    const val image = 0b1000000
+
+    /**
+     * 128 只提供下载服务的网站
+     */
+    const val webFile = 0b10000000
+
+    /**
+     * 256 本地
+     */
+    const val local = 0b100000000
+
+    /**
+     * 512 压缩包 表明书籍文件是从压缩包内解压来的
+     */
+    const val archive = 0b1000000000
+
+    /**
+     * 1024 未正式加入到书架的临时阅读书籍
+     */
+    const val notShelf = 0b100_0000_0000
+
+    @Target(AnnotationTarget.VALUE_PARAMETER)
+    @Retention(AnnotationRetention.SOURCE)
+    @IntDef(flag = true,value = [video, text, updateError, audio, image, webFile, local, archive, notShelf])
+    annotation class Type
+
+    /**
+     * 所有可以从书源转换的书籍类型
+     */
+    const val allBookType = video or text or image or audio or webFile
+
+    const val allBookTypeLocal = video or text or image or audio or webFile or local
+
+    /**
+     * 本地书籍书源标志
+     */
+    const val localTag = "loc_book"
+
+    /**
+     * 书源已webDav::开头的书籍,可以从webDav更新或重新下载
+     */
+    const val webDavTag = "webDav::"
+
+}

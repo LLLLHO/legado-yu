@@ -1,1 +1,10 @@
-PHZlY3RvciB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICBhbmRyb2lkOndpZHRoPSIyNGRwIgogICAgYW5kcm9pZDpoZWlnaHQ9IjI0ZHAiCiAgICBhbmRyb2lkOnRpbnQ9IiM3MDcwNzAiCiAgICBhbmRyb2lkOnZpZXdwb3J0SGVpZ2h0PSIyNC4wIgogICAgYW5kcm9pZDp2aWV3cG9ydFdpZHRoPSIyNC4wIj4KICAgIDxwYXRoCiAgICAgICAgYW5kcm9pZDpmaWxsQ29sb3I9IiNGRjAwMDAwMCIKICAgICAgICBhbmRyb2lkOnBhdGhEYXRhPSJNMTAsNEg0Yy0xLjEsMCAtMS45OSwwLjkgLTEuOTksMkwyLDE4YzAsMS4xIDAuOSwyIDIsMmgxNmMxLjEsMCAyLC0wLjkgMiwtMlY4YzAsLTEuMSAtMC45LC0yIC0yLC0yaC04bC0yLC0yeiIgLz4KPC92ZWN0b3I+Cg==
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:tint="#707070"
+    android:viewportHeight="24.0"
+    android:viewportWidth="24.0">
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M10,4H4c-1.1,0 -1.99,0.9 -1.99,2L2,18c0,1.1 0.9,2 2,2h16c1.1,0 2,-0.9 2,-2V8c0,-1.1 -0.9,-2 -2,-2h-8l-2,-2z" />
+</vector>

@@ -1,1 +1,48 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wcmVmcwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC53aWRnZXQuVGV4dFZpZXcKaW1wb3J0IGFuZHJvaWR4LmNvcmUudmlldy5pc1Zpc2libGUKaW1wb3J0IGFuZHJvaWR4LnByZWZlcmVuY2UuUHJlZmVyZW5jZUNhdGVnb3J5CmltcG9ydCBhbmRyb2lkeC5wcmVmZXJlbmNlLlByZWZlcmVuY2VWaWV3SG9sZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmFjY2VudENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hcHBseVVpVGl0bGVUeXBlZmFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudGhlbWVEaXZpZGVyQ29sb3JPckRlZmF1bHQKCgpjbGFzcyBQcmVmZXJlbmNlQ2F0ZWdvcnkoY29udGV4dDogQ29udGV4dCwgYXR0cnM6IEF0dHJpYnV0ZVNldCkgOgogICAgUHJlZmVyZW5jZUNhdGVnb3J5KGNvbnRleHQsIGF0dHJzKSB7CgogICAgaW5pdCB7CiAgICAgICAgaXNQZXJzaXN0ZW50ID0gdHJ1ZQogICAgICAgIGxheW91dFJlc291cmNlID0gUi5sYXlvdXQudmlld19wcmVmZXJlbmNlX2NhdGVnb3J5CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQmluZFZpZXdIb2xkZXIoaG9sZGVyOiBQcmVmZXJlbmNlVmlld0hvbGRlcikgewogICAgICAgIHN1cGVyLm9uQmluZFZpZXdIb2xkZXIoaG9sZGVyKQogICAgICAgIHZhbCB2aWV3ID0gaG9sZGVyLmZpbmRWaWV3QnlJZChSLmlkLnByZWZlcmVuY2VfdGl0bGUpCiAgICAgICAgaWYgKHZpZXcgaXMgVGV4dFZpZXcpIHsgIC8vICAmJiAhdmlldy5pc0luRWRpdE1vZGUKICAgICAgICAgICAgdmlldy50ZXh0ID0gdGl0bGUKICAgICAgICAgICAgaWYgKHZpZXcuaXNJbkVkaXRNb2RlKSByZXR1cm4KICAgICAgICAgICAgdmlldy5hcHBseVVpVGl0bGVUeXBlZmFjZShjb250ZXh0KQogICAgICAgICAgICB2aWV3LnNldFRleHRDb2xvcihjb250ZXh0LmFjY2VudENvbG9yKQogICAgICAgICAgICB2aWV3LmlzVmlzaWJsZSA9ICF0aXRsZS5pc051bGxPckVtcHR5KCkKCiAgICAgICAgICAgIHZhbCBkYSA9IGhvbGRlci5maW5kVmlld0J5SWQoUi5pZC5wcmVmZXJlbmNlX2RpdmlkZXJfYWJvdmUpCiAgICAgICAgICAgIHZhbCBkaXZpZGVyQ29sb3IgPSBjb250ZXh0LnRoZW1lRGl2aWRlckNvbG9yT3JEZWZhdWx0KCkKICAgICAgICAgICAgaWYgKGRhIGlzIFZpZXcpIHsKICAgICAgICAgICAgICAgIGRhLnNldEJhY2tncm91bmRDb2xvcihkaXZpZGVyQ29sb3IpCiAgICAgICAgICAgICAgICBkYS5pc1Zpc2libGUgPSBob2xkZXIuaXNEaXZpZGVyQWxsb3dlZEFib3ZlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGRiID0gaG9sZGVyLmZpbmRWaWV3QnlJZChSLmlkLnByZWZlcmVuY2VfZGl2aWRlcl9iZWxvdykKICAgICAgICAgICAgaWYgKGRiIGlzIFZpZXcpIHsKICAgICAgICAgICAgICAgIGRiLnNldEJhY2tncm91bmRDb2xvcihkaXZpZGVyQ29sb3IpCiAgICAgICAgICAgICAgICBkYi5pc1Zpc2libGUgPSBob2xkZXIuaXNEaXZpZGVyQWxsb3dlZEJlbG93CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.lib.prefs
+
+import android.content.Context
+import android.util.AttributeSet
+import android.view.View
+import android.widget.TextView
+import androidx.core.view.isVisible
+import androidx.preference.PreferenceCategory
+import androidx.preference.PreferenceViewHolder
+import io.legado.app.R
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.applyUiTitleTypeface
+import io.legado.app.lib.theme.themeDividerColorOrDefault
+
+
+class PreferenceCategory(context: Context, attrs: AttributeSet) :
+    PreferenceCategory(context, attrs) {
+
+    init {
+        isPersistent = true
+        layoutResource = R.layout.view_preference_category
+    }
+
+    override fun onBindViewHolder(holder: PreferenceViewHolder) {
+        super.onBindViewHolder(holder)
+        val view = holder.findViewById(R.id.preference_title)
+        if (view is TextView) {  //  && !view.isInEditMode
+            view.text = title
+            if (view.isInEditMode) return
+            view.applyUiTitleTypeface(context)
+            view.setTextColor(context.accentColor)
+            view.isVisible = !title.isNullOrEmpty()
+
+            val da = holder.findViewById(R.id.preference_divider_above)
+            val dividerColor = context.themeDividerColorOrDefault()
+            if (da is View) {
+                da.setBackgroundColor(dividerColor)
+                da.isVisible = holder.isDividerAllowedAbove
+            }
+            val db = holder.findViewById(R.id.preference_divider_below)
+            if (db is View) {
+                db.setBackgroundColor(dividerColor)
+                db.isVisible = holder.isDividerAllowedBelow
+            }
+        }
+    }
+
+}

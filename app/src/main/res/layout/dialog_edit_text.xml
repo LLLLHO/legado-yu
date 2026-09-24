@@ -1,1 +1,25 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGFuZHJvaWR4LmNvcmUud2lkZ2V0Lk5lc3RlZFNjcm9sbFZpZXcgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgeG1sbnM6dG9vbHM9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL3Rvb2xzIgogICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCIKICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0ibWF0Y2hfcGFyZW50IgogICAgYW5kcm9pZDpmaWxsVmlld3BvcnQ9InRydWUiCiAgICBhbmRyb2lkOm92ZXJTY3JvbGxNb2RlPSJpZkNvbnRlbnRTY3JvbGxzIgogICAgYW5kcm9pZDpwYWRkaW5nTGVmdD0iMTZkcCIKICAgIGFuZHJvaWQ6cGFkZGluZ1RvcD0iOGRwIgogICAgYW5kcm9pZDpwYWRkaW5nUmlnaHQ9IjE2ZHAiCiAgICBhbmRyb2lkOnBhZGRpbmdCb3R0b209IjhkcCI+CgogICAgPGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuQXV0b0NvbXBsZXRlVGV4dFZpZXcKICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2VkaXRfdmlldyIKICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgIGFuZHJvaWQ6bWluSGVpZ2h0PSI0NGRwIgogICAgICAgIGFuZHJvaWQ6cGFkZGluZ0xlZnQ9IjEyZHAiCiAgICAgICAgYW5kcm9pZDpwYWRkaW5nVG9wPSI4ZHAiCiAgICAgICAgYW5kcm9pZDpwYWRkaW5nUmlnaHQ9IjEyZHAiCiAgICAgICAgYW5kcm9pZDpwYWRkaW5nQm90dG9tPSI4ZHAiCiAgICAgICAgYW5kcm9pZDp0ZXh0U2l6ZT0iMTVzcCIKICAgICAgICB0b29sczppZ25vcmU9IlNwZWFrYWJsZVRleHRQcmVzZW50Q2hlY2ssVG91Y2hUYXJnZXRTaXplQ2hlY2siIC8+Cgo8L2FuZHJvaWR4LmNvcmUud2lkZ2V0Lk5lc3RlZFNjcm9sbFZpZXc+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:overScrollMode="ifContentScrolls"
+    android:paddingLeft="16dp"
+    android:paddingTop="8dp"
+    android:paddingRight="16dp"
+    android:paddingBottom="8dp">
+
+    <io.legado.app.ui.widget.text.AutoCompleteTextView
+        android:id="@+id/edit_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="44dp"
+        android:paddingLeft="12dp"
+        android:paddingTop="8dp"
+        android:paddingRight="12dp"
+        android:paddingBottom="8dp"
+        android:textSize="15sp"
+        tools:ignore="SpeakableTextPresentCheck,TouchTargetSizeCheck" />
+
+</androidx.core.widget.NestedScrollView>

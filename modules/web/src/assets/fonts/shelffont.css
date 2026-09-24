@@ -1,1 +1,7 @@
-QGNoYXJzZXQgIlVURi04IjsKQGZvbnQtZmFjZSB7CiAgZm9udC1mYW1pbHk6ICdGWlpDWVNLJzsKICBzcmM6IGxvY2FsKCfimLonKSwgdXJsKCcuL3NoZWxmZm9udC50dGYnKTsKICBmb250LXN0eWxlOiBub3JtYWw7CiAgZm9udC13ZWlnaHQ6IG5vcm1hbDsKfQo=
+@charset "UTF-8";
+@font-face {
+  font-family: 'FZZCYSK';
+  src: local('☺'), url('./shelffont.ttf');
+  font-style: normal;
+  font-weight: normal;
+}

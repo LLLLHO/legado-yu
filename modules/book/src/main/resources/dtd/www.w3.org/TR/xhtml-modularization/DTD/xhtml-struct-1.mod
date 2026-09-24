@@ -1,1 +1,75 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBTdHJ1Y3R1cmUgTW9kdWxlICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1zdHJ1Y3QtMS5tb2QKCiAgICAgICAgIFRoaXMgaXMgWEhUTUwsIGEgcmVmb3JtdWxhdGlvbiBvZiBIVE1MIGFzIGEgbW9kdWxhciBYTUwgYXBwbGljYXRpb24uCiAgICAgICAgIENvcHlyaWdodCAxOTk4LTIwMDUgVzNDIChNSVQsIEVSQ0lNLCBLZWlvKSwgQWxsIFJpZ2h0cyBSZXNlcnZlZC4KICAgICAgICAgUmV2aXNpb246ICRJZDogeGh0bWwtc3RydWN0LTEubW9kLHYgMS4xIDIwMTAvMDcvMjkgMTM6NDI6NDggYmVydGFpbHMgRXhwICQgU01JCgogICAgICAgICBUaGlzIERURCBtb2R1bGUgaXMgaWRlbnRpZmllZCBieSB0aGUgUFVCTElDIGFuZCBTWVNURU0gaWRlbnRpZmllcnM6CgogICAgICAgICAgIFBVQkxJQyAiLS8vVzNDLy9FTEVNRU5UUyBYSFRNTCBEb2N1bWVudCBTdHJ1Y3R1cmUgMS4wLy9FTiIKICAgICAgICAgICBTWVNURU0gImh0dHA6Ly93d3cudzMub3JnL01hcmtVcC9EVEQveGh0bWwtc3RydWN0LTEubW9kIgoKICAgICAgICAgUmV2aXNpb25zOgogICAgICAgICAobm9uZSkKICAgICAgICAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBEb2N1bWVudCBTdHJ1Y3R1cmUKCiAgICAgICAgICAgIHRpdGxlLCBoZWFkLCBib2R5LCBodG1sCgogICAgICAgICBUaGUgU3RydWN0dXJlIE1vZHVsZSBkZWZpbmVzIHRoZSBtYWpvciBzdHJ1Y3R1cmFsIGVsZW1lbnRzIGFuZAogICAgICAgICB0aGVpciBhdHRyaWJ1dGVzLgoKICAgICAgICAgTm90ZSB0aGF0IHRoZSBjb250ZW50IG1vZGVsIG9mIHRoZSBoZWFkIGVsZW1lbnQgdHlwZSBpcyByZWRlY2xhcmVkCiAgICAgICAgIHdoZW4gdGhlIEJhc2UgTW9kdWxlIGlzIGluY2x1ZGVkIGluIHRoZSBEVEQuCgogICAgICAgICBUaGUgcGFyYW1ldGVyIGVudGl0eSBjb250YWluaW5nIHRoZSBYTUwgbmFtZXNwYWNlIFVSSSB2YWx1ZSB1c2VkCiAgICAgICAgIGZvciBYSFRNTCBpcyAnJVhIVE1MLnhtbG5zOycsIGRlZmluZWQgaW4gdGhlIFF1YWxpZmllZCBOYW1lcyBtb2R1bGUuCiAgICAtLT4KCiAgICA8IS0tIHRpdGxlOiBEb2N1bWVudCBUaXRsZSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tIFRoZSB0aXRsZSBlbGVtZW50IGlzIG5vdCBjb25zaWRlcmVkIHBhcnQgb2YgdGhlIGZsb3cgb2YgdGV4dC4KICAgICAgICAgSXQgc2hvdWxkIGJlIGRpc3BsYXllZCwgZm9yIGV4YW1wbGUgYXMgdGhlIHBhZ2UgaGVhZGVyIG9yCiAgICAgICAgIHdpbmRvdyB0aXRsZS4gRXhhY3RseSBvbmUgdGl0bGUgaXMgcmVxdWlyZWQgcGVyIGRvY3VtZW50LgogICAgLS0+CgogICAgPCFFTlRJVFkgJSB0aXRsZS5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyV0aXRsZS5lbGVtZW50O1s8IUVOVElUWSAlIHRpdGxlLmNvbnRlbnQgICIoICNQQ0RBVEEgKSIgPjwhRU5USVRZICUgdGl0bGUucW5hbWUgICJ0aXRsZSIgPjwhRUxFTUVOVCAldGl0bGUucW5hbWU7ICAldGl0bGUuY29udGVudDsgPjwhLS0gZW5kIG9mIHRpdGxlLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSB0aXRsZS5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyV0aXRsZS5hdHRsaXN0O1s8IUFUVExJU1QgJXRpdGxlLnFuYW1lOyVYSFRNTC54bWxucy5hdHRyaWI7JUkxOG4uYXR0cmliOz48IS0tIGVuZCBvZiB0aXRsZS5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gaGVhZDogRG9jdW1lbnQgSGVhZCAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgaGVhZC5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVoZWFkLmVsZW1lbnQ7WzwhRU5USVRZICUgaGVhZC5jb250ZW50IiggJUhlYWRPcHRzLm1peDssICV0aXRsZS5xbmFtZTssICVIZWFkT3B0cy5taXg7ICkiPjwhRU5USVRZICUgaGVhZC5xbmFtZSAgImhlYWQiID48IUVMRU1FTlQgJWhlYWQucW5hbWU7ICAlaGVhZC5jb250ZW50OyA+PCEtLSBlbmQgb2YgaGVhZC5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgaGVhZC5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVoZWFkLmF0dGxpc3Q7WzwhLS0gcmVzZXJ2ZWQgZm9yIGZ1dHVyZSB1c2Ugd2l0aCBkb2N1bWVudCBwcm9maWxlcwotLT4KICAgIDwhRU5USVRZICUgcHJvZmlsZS5hdHRyaWIicHJvZmlsZSAgICAgICVVUklzLmRhdGF0eXBlOyAgICAgICAgICAgI0lNUExJRUQiPgoKICAgIDwhQVRUTElTVCAlaGVhZC5xbmFtZTslWEhUTUwueG1sbnMuYXR0cmliOyVJMThuLmF0dHJpYjslcHJvZmlsZS5hdHRyaWI7JWlkLmF0dHJpYjs+PCEtLSBlbmQgb2YgaGVhZC5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gYm9keTogRG9jdW1lbnQgQm9keSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgYm9keS5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVib2R5LmVsZW1lbnQ7WzwhRU5USVRZICUgYm9keS5jb250ZW50IiggJUJsb2NrLm1peDsgKSoiPjwhRU5USVRZICUgYm9keS5xbmFtZSAgImJvZHkiID48IUVMRU1FTlQgJWJvZHkucW5hbWU7ICAlYm9keS5jb250ZW50OyA+PCEtLSBlbmQgb2YgYm9keS5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgYm9keS5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVib2R5LmF0dGxpc3Q7WzwhQVRUTElTVCAlYm9keS5xbmFtZTslQ29tbW9uLmF0dHJpYjs+PCEtLSBlbmQgb2YgYm9keS5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gaHRtbDogWEhUTUwgRG9jdW1lbnQgRWxlbWVudCAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgaHRtbC5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVodG1sLmVsZW1lbnQ7WzwhRU5USVRZICUgaHRtbC5jb250ZW50ICAiKCAlaGVhZC5xbmFtZTssICVib2R5LnFuYW1lOyApIiA+PCFFTlRJVFkgJSBodG1sLnFuYW1lICAiaHRtbCIgPjwhRUxFTUVOVCAlaHRtbC5xbmFtZTsgICVodG1sLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBodG1sLmVsZW1lbnQgLS0+XV0+CgogICAgPCFbJVhIVE1MLnhzaS5hdHRycztbPCEtLSBkZWZpbmUgYSBwYXJhbWV0ZXIgZm9yIHRoZSBYU0kgc2NoZW1hTG9jYXRpb24gYXR0cmlidXRlIC0tPgogICAgICAgIDwhRU5USVRZICUgWFNJLnNjaGVtYUxvY2F0aW9uLmF0dHJpYiIlWFNJLnBmeDtzY2hlbWFMb2NhdGlvbiAgJVVSSXMuZGF0YXR5cGU7ICAgICNJTVBMSUVEIj5dXT48IUVOVElUWSAlIFhTSS5zY2hlbWFMb2NhdGlvbi5hdHRyaWIgIiI+CgogICAgPCFFTlRJVFkgJSBodG1sLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJWh0bWwuYXR0bGlzdDtbPCEtLSB2ZXJzaW9uIGF0dHJpYnV0ZSB2YWx1ZSBkZWZpbmVkIGluIGRyaXZlcgotLT4KICAgIDwhRU5USVRZICUgWEhUTUwudmVyc2lvbi5hdHRyaWIidmVyc2lvbiAgICAgIENEQVRBICAgICAgICAgICAjRklYRUQgJyVYSFRNTC52ZXJzaW9uOyciPgoKICAgIDwhLS0gc2VlIHRoZSBRdWFsaWZpZWQgTmFtZXMgbW9kdWxlIGZvciBpbmZvcm1hdGlvbgogICAgICAgICBvbiBob3cgdG8gZXh0ZW5kIFhIVE1MIHVzaW5nIFhNTCBuYW1lc3BhY2VzCiAgICAtLT4KICAgIDwhQVRUTElTVCAlaHRtbC5xbmFtZTslWEhUTUwueG1sbnMuYXR0cmliOyVYU0kuc2NoZW1hTG9jYXRpb24uYXR0cmliOyVYSFRNTC52ZXJzaW9uLmF0dHJpYjslSTE4bi5hdHRyaWI7JWlkLmF0dHJpYjs+PCEtLSBlbmQgb2YgaHRtbC5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gZW5kIG9mIHhodG1sLXN0cnVjdC0xLm1vZCAtLT4K
+<!-- ...................................................................... -->
+    <!-- XHTML Structure Module  .............................................. -->
+    <!-- file: xhtml-struct-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-struct-1.mod,v 1.1 2010/07/29 13:42:48 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Document Structure 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-struct-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Document Structure
+
+            title, head, body, html
+
+         The Structure Module defines the major structural elements and
+         their attributes.
+
+         Note that the content model of the head element type is redeclared
+         when the Base Module is included in the DTD.
+
+         The parameter entity containing the XML namespace URI value used
+         for XHTML is '%XHTML.xmlns;', defined in the Qualified Names module.
+    -->
+
+    <!-- title: Document Title ............................. -->
+
+    <!-- The title element is not considered part of the flow of text.
+         It should be displayed, for example as the page header or
+         window title. Exactly one title is required per document.
+    -->
+
+    <!ENTITY % title.element  "INCLUDE" ><![%title.element;[<!ENTITY % title.content  "( #PCDATA )" ><!ENTITY % title.qname  "title" ><!ELEMENT %title.qname;  %title.content; ><!-- end of title.element -->]]>
+
+    <!ENTITY % title.attlist  "INCLUDE" ><![%title.attlist;[<!ATTLIST %title.qname;%XHTML.xmlns.attrib;%I18n.attrib;><!-- end of title.attlist -->]]>
+
+    <!-- head: Document Head ............................... -->
+
+    <!ENTITY % head.element  "INCLUDE" ><![%head.element;[<!ENTITY % head.content"( %HeadOpts.mix;, %title.qname;, %HeadOpts.mix; )"><!ENTITY % head.qname  "head" ><!ELEMENT %head.qname;  %head.content; ><!-- end of head.element -->]]>
+
+    <!ENTITY % head.attlist  "INCLUDE" ><![%head.attlist;[<!-- reserved for future use with document profiles
+-->
+    <!ENTITY % profile.attrib"profile      %URIs.datatype;           #IMPLIED">
+
+    <!ATTLIST %head.qname;%XHTML.xmlns.attrib;%I18n.attrib;%profile.attrib;%id.attrib;><!-- end of head.attlist -->]]>
+
+    <!-- body: Document Body ............................... -->
+
+    <!ENTITY % body.element  "INCLUDE" ><![%body.element;[<!ENTITY % body.content"( %Block.mix; )*"><!ENTITY % body.qname  "body" ><!ELEMENT %body.qname;  %body.content; ><!-- end of body.element -->]]>
+
+    <!ENTITY % body.attlist  "INCLUDE" ><![%body.attlist;[<!ATTLIST %body.qname;%Common.attrib;><!-- end of body.attlist -->]]>
+
+    <!-- html: XHTML Document Element ...................... -->
+
+    <!ENTITY % html.element  "INCLUDE" ><![%html.element;[<!ENTITY % html.content  "( %head.qname;, %body.qname; )" ><!ENTITY % html.qname  "html" ><!ELEMENT %html.qname;  %html.content; ><!-- end of html.element -->]]>
+
+    <![%XHTML.xsi.attrs;[<!-- define a parameter for the XSI schemaLocation attribute -->
+        <!ENTITY % XSI.schemaLocation.attrib"%XSI.pfx;schemaLocation  %URIs.datatype;    #IMPLIED">]]><!ENTITY % XSI.schemaLocation.attrib "">
+
+    <!ENTITY % html.attlist  "INCLUDE" ><![%html.attlist;[<!-- version attribute value defined in driver
+-->
+    <!ENTITY % XHTML.version.attrib"version      CDATA           #FIXED '%XHTML.version;'">
+
+    <!-- see the Qualified Names module for information
+         on how to extend XHTML using XML namespaces
+    -->
+    <!ATTLIST %html.qname;%XHTML.xmlns.attrib;%XSI.schemaLocation.attrib;%XHTML.version.attrib;%I18n.attrib;%id.attrib;><!-- end of html.attlist -->]]>
+
+    <!-- end of xhtml-struct-1.mod -->

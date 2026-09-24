@@ -1,1 +1,100 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlOwoKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi51dGlsLlN0cmluZ1V0aWw7CgoKLyoqCiAqIFRoZXNlIGFyZSByZWZlcmVuY2VzIHRvIGVsZW1lbnRzIG9mIHRoZSBib29rJ3MgZ3VpZGUuCiAqCiAqIEBhdXRob3IgcGF1bAogKiBAc2VlIEd1aWRlCiAqLwpwdWJsaWMgY2xhc3MgR3VpZGVSZWZlcmVuY2UgZXh0ZW5kcyBUaXRsZWRSZXNvdXJjZVJlZmVyZW5jZQogICAgICAgIGltcGxlbWVudHMgU2VyaWFsaXphYmxlIHsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBsb25nIHNlcmlhbFZlcnNpb25VSUQgPSAtMzE2MTc5NzAyNDQwNjMxODM0TDsKCiAgICAvKioKICAgICAqIHRoZSBib29rIGNvdmVyKHMpLCBqYWNrZXQgaW5mb3JtYXRpb24sIGV0Yy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBTdHJpbmcgQ09WRVIgPSAiY292ZXIiOwoKICAgIC8qKgogICAgICogaHVtYW4tcmVhZGFibGUgcGFnZSB3aXRoIHRpdGxlLCBhdXRob3IsIHB1Ymxpc2hlciwgYW5kIG90aGVyIG1ldGFkYXRhCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIFRJVExFX1BBR0UgPSAidGl0bGUtcGFnZSI7CgogICAgLyoqCiAgICAgKiBIdW1hbi1yZWFkYWJsZSB0YWJsZSBvZiBjb250ZW50cy4KICAgICAqIE5vdCB0byBiZSBjb25mdXNlZCB0aGUgZXB1YiBmaWxlIHRhYmxlIG9mIGNvbnRlbnRzCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIFRPQyA9ICJ0b2MiOwoKICAgIC8qKgogICAgICogYmFjay1vZi1ib29rIHN0eWxlIGluZGV4CiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIElOREVYID0gImluZGV4IjsKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIEdMT1NTQVJZID0gImdsb3NzYXJ5IjsKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIEFDS05PV0xFREdFTUVOVFMgPSAiYWNrbm93bGVkZ2VtZW50cyI7CiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBCSUJMSU9HUkFQSFkgPSAiYmlibGlvZ3JhcGh5IjsKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIENPTE9QSE9OID0gImNvbG9waG9uIjsKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIENPUFlSSUdIVF9QQUdFID0gImNvcHlyaWdodC1wYWdlIjsKICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIERFRElDQVRJT04gPSAiZGVkaWNhdGlvbiI7CgogICAgLyoqCiAgICAgKiBhbiBlcGlncmFwaCBpcyBhIHBocmFzZSwgcXVvdGF0aW9uLCBvciBwb2VtIHRoYXQgaXMgc2V0IGF0IHRoZQogICAgICogYmVnaW5uaW5nIG9mIGEgZG9jdW1lbnQgb3IgY29tcG9uZW50LgogICAgICogPHA+CiAgICAgKiBzb3VyY2U6IGh0dHA6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvRXBpZ3JhcGhfJTI4bGl0ZXJhdHVyZSUyOQogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBFUElHUkFQSCA9ICJlcGlncmFwaCI7CgogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgRk9SRVdPUkQgPSAiZm9yZXdvcmQiOwoKICAgIC8qKgogICAgICogbGlzdCBvZiBpbGx1c3RyYXRpb25zCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIExPSSA9ICJsb2kiOwoKICAgIC8qKgogICAgICogbGlzdCBvZiB0YWJsZXMKICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgTE9UID0gImxvdCI7CiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBOT1RFUyA9ICJub3RlcyI7CiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBQUkVGQUNFID0gInByZWZhY2UiOwoKICAgIC8qKgogICAgICogQSBwYWdlIG9mIGNvbnRlbnQgKGUuZy4gIkNoYXB0ZXIgMSIpCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIFRFWFQgPSAidGV4dCI7CgogICAgcHJpdmF0ZSBTdHJpbmcgdHlwZTsKCiAgICBwdWJsaWMgR3VpZGVSZWZlcmVuY2UoUmVzb3VyY2UgcmVzb3VyY2UpIHsKICAgICAgICB0aGlzKHJlc291cmNlLCBudWxsKTsKICAgIH0KCiAgICBwdWJsaWMgR3VpZGVSZWZlcmVuY2UoUmVzb3VyY2UgcmVzb3VyY2UsIFN0cmluZyB0aXRsZSkgewogICAgICAgIHN1cGVyKHJlc291cmNlLCB0aXRsZSk7CiAgICB9CgogICAgcHVibGljIEd1aWRlUmVmZXJlbmNlKFJlc291cmNlIHJlc291cmNlLCBTdHJpbmcgdHlwZSwgU3RyaW5nIHRpdGxlKSB7CiAgICAgICAgdGhpcyhyZXNvdXJjZSwgdHlwZSwgdGl0bGUsIG51bGwpOwogICAgfQoKICAgIHB1YmxpYyBHdWlkZVJlZmVyZW5jZShSZXNvdXJjZSByZXNvdXJjZSwgU3RyaW5nIHR5cGUsIFN0cmluZyB0aXRsZSwKICAgICAgICAgICAgICAgICAgICAgICAgICBTdHJpbmcgZnJhZ21lbnRJZCkgewogICAgICAgIHN1cGVyKHJlc291cmNlLCB0aXRsZSwgZnJhZ21lbnRJZCk7CiAgICAgICAgdGhpcy50eXBlID0gU3RyaW5nVXRpbC5pc05vdEJsYW5rKHR5cGUpID8gdHlwZS50b0xvd2VyQ2FzZSgpIDogbnVsbDsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldFR5cGUoKSB7CiAgICAgICAgcmV0dXJuIHR5cGU7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0VHlwZShTdHJpbmcgdHlwZSkgewogICAgICAgIHRoaXMudHlwZSA9IHR5cGU7CiAgICB9Cn0K
+package me.ag2s.epublib.domain;
+
+import java.io.Serializable;
+
+import me.ag2s.epublib.util.StringUtil;
+
+
+/**
+ * These are references to elements of the book's guide.
+ *
+ * @author paul
+ * @see Guide
+ */
+public class GuideReference extends TitledResourceReference
+        implements Serializable {
+
+    private static final long serialVersionUID = -316179702440631834L;
+
+    /**
+     * the book cover(s), jacket information, etc.
+     */
+    public static final String COVER = "cover";
+
+    /**
+     * human-readable page with title, author, publisher, and other metadata
+     */
+    public static String TITLE_PAGE = "title-page";
+
+    /**
+     * Human-readable table of contents.
+     * Not to be confused the epub file table of contents
+     */
+    public static String TOC = "toc";
+
+    /**
+     * back-of-book style index
+     */
+    public static String INDEX = "index";
+    public static String GLOSSARY = "glossary";
+    public static String ACKNOWLEDGEMENTS = "acknowledgements";
+    public static String BIBLIOGRAPHY = "bibliography";
+    public static String COLOPHON = "colophon";
+    public static String COPYRIGHT_PAGE = "copyright-page";
+    public static String DEDICATION = "dedication";
+
+    /**
+     * an epigraph is a phrase, quotation, or poem that is set at the
+     * beginning of a document or component.
+     * <p>
+     * source: http://en.wikipedia.org/wiki/Epigraph_%28literature%29
+     */
+    public static String EPIGRAPH = "epigraph";
+
+    public static String FOREWORD = "foreword";
+
+    /**
+     * list of illustrations
+     */
+    public static String LOI = "loi";
+
+    /**
+     * list of tables
+     */
+    public static String LOT = "lot";
+    public static String NOTES = "notes";
+    public static String PREFACE = "preface";
+
+    /**
+     * A page of content (e.g. "Chapter 1")
+     */
+    public static String TEXT = "text";
+
+    private String type;
+
+    public GuideReference(Resource resource) {
+        this(resource, null);
+    }
+
+    public GuideReference(Resource resource, String title) {
+        super(resource, title);
+    }
+
+    public GuideReference(Resource resource, String type, String title) {
+        this(resource, type, title, null);
+    }
+
+    public GuideReference(Resource resource, String type, String title,
+                          String fragmentId) {
+        super(resource, title, fragmentId);
+        this.type = StringUtil.isNotBlank(type) ? type.toLowerCase() : null;
+    }
+
+    public String getType() {
+        return type;
+    }
+
+    public void setType(String type) {
+        this.type = type;
+    }
+}

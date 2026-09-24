@@ -1,1 +1,154 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuSW1hZ2VTb3VyY2VPcHRpb25zCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IG9yZy5qc291cC5Kc291cAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC4qCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgVGV4dFJlYWRlckltYWdlVGVzdCB7CiAgICBAVGVzdCBmdW4gY29tbWVudE1ldGFkYXRhV2l0aG91dFRleHRTdHlsZUtlZXBzQmFja3RpY2tBbmRTdmdJbk9uZVBhcmFncmFwaCgpIHsKICAgICAgICB2YWwgdGV4dCA9ICLmrrXlsL7lvJXlj7ciICsgJ1x1MDA2MCcKICAgICAgICBmb3IgKG9wdGlvbnMgaW4gbGlzdE9mKAogICAgICAgICAgICBtYXBPZigidHlwZSIgdG8gImNtdCIsICJudW0iIHRvICIxMiIsICJjbGljayIgdG8gInNob3dDbXQoNykiKSwKICAgICAgICAgICAgbWFwT2YoImNsaWNrIiB0byAic2hvd0NvbW1lbnQoNykiKSwKICAgICAgICAgICAgbWFwT2YoInR5cGUiIHRvICJwYXJhZ3JhcGgiLCAibnVtIiB0byAiMTIiKQogICAgICAgICkpIHsKICAgICAgICAgICAgdmFsIHJhdyA9IHN2ZyArICIsIiArIEdTT04udG9Kc29uKG9wdGlvbnMpCiAgICAgICAgICAgIHZhbCBjb250ZW50ID0gVGV4dFJlYWRlckRvY3VtZW50LnByZXBhcmUoIiIsICI8cD4iICsgdGV4dCArICI8aW1nIHNyYz1cIiIgKyByYXcgKyAiXCI+PC9wPjxwPuS4i+S4gOautTwvcD4iKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKHRleHQsICLkuIvkuIDmrrUiKSwgY29udGVudC5wYXJhZ3JhcGhzKGZhbHNlKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIGNvbnRlbnQuYmxvY2tzLnNpemUpCiAgICAgICAgICAgIHZhbCBpbmxpbmUgPSBjb250ZW50LmJsb2Nrcy5maXJzdCgpLmlubGluZUltYWdlcy5zaW5nbGUoKQogICAgICAgICAgICBhc3NlcnRFcXVhbHModGV4dC5sZW5ndGgsIGlubGluZS5vZmZzZXQpCiAgICAgICAgICAgIGFzc2VydFRydWUoaW5saW5lLmltYWdlLmlubGluZSkKICAgICAgICAgICAgdmFsIGRvbSA9IEpzb3VwLnBhcnNlKGNvbnRlbnQuaHRtbChmYWxzZSkgeyBpdCB9KQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMSwgZG9tLnNlbGVjdCgicC5yZWFkZXItcGFyYWdyYXBoIC5sZWdhZG8tdGV4dC1pbWFnZS1mcmFtZSBpbWciKS5zaXplKQogICAgICAgICAgICBhc3NlcnRUcnVlKGRvbS5zZWxlY3QoImZpZ3VyZSIpLmlzRW1wdHkoKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKHRleHQsIGRvbS5zZWxlY3RGaXJzdCgicCIpISEud2hvbGVUZXh0KCkpCiAgICAgICAgICAgIG9wdGlvbnNbImNsaWNrIl0/LmxldCB7IGFzc2VydEVxdWFscyhpdCwgY29udGVudC5pbWFnZUFjdGlvbnMoKS52YWx1ZXMuc2luZ2xlKCkuY2xpY2spIH0KICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGNvbW1lbnRBY3Rpb25BdHRyaWJ1dGVBbHNvS2VlcHNUaGVJbWFnZUlubGluZVdpdGhvdXRTdHlsZSgpIHsKICAgICAgICB2YWwgY29udGVudCA9IFRleHRSZWFkZXJEb2N1bWVudC5wcmVwYXJlKCIiLCAiPHA+4oCc5Y6f5paH4oCdPGltZyBzcmM9JyIgKyBzdmcgKyAiJyBjbGljaz0nc2hvd0NtdCg4KSc+5ZCO5paHPC9wPiIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigi4oCc5Y6f5paH4oCd5ZCO5paHIiksIGNvbnRlbnQucGFyYWdyYXBocyhmYWxzZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQsIGNvbnRlbnQuYmxvY2tzLnNpbmdsZSgpLmlubGluZUltYWdlcy5zaW5nbGUoKS5vZmZzZXQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJzaG93Q210KDgpIiwgY29udGVudC5pbWFnZUFjdGlvbnMoKS52YWx1ZXMuc2luZ2xlKCkuY2xpY2spCiAgICB9CgogICAgQFRlc3QgZnVuIGV4cGxpY2l0U3RhbmRhbG9uZUNvbW1lbnRBbmRPcmRpbmFyeUNsaWNrYWJsZUltYWdlc0tlZXBUaGVpckxheW91dCgpIHsKICAgICAgICBmb3IgKHN0eWxlIGluIGxpc3RPZigibGVmdCIsICJjZW50ZXIiLCAicmlnaHQiLCAiZnVsbCIpKSB7CiAgICAgICAgICAgIHZhbCByYXcgPSBzdmcgKyAiLCIgKyBHU09OLnRvSnNvbihtYXBPZigic3R5bGUiIHRvIHN0eWxlLCAidHlwZSIgdG8gImNtdCIsICJjbGljayIgdG8gInNob3dDbXQoNykiKSkKICAgICAgICAgICAgdmFsIGNvbnRlbnQgPSBUZXh0UmVhZGVyRG9jdW1lbnQucHJlcGFyZSgiIiwgIjxwPuWJjTxpbWcgc3JjPVwiIiArIHJhdyArICJcIj7lkI48L3A+IikKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDMsIGNvbnRlbnQuYmxvY2tzLnNpemUpCiAgICAgICAgICAgIGFzc2VydEZhbHNlKGNvbnRlbnQuYmxvY2tzWzFdLmltYWdlISEuaW5saW5lKQogICAgICAgIH0KICAgICAgICB2YWwgb3JkaW5hcnkgPSBUZXh0UmVhZGVyRG9jdW1lbnQucHJlcGFyZSgiIiwgIjxwPuWJjTxpbWcgc3JjPSciICsgc3ZnICsgIicgY2xpY2s9J3ByZXZpZXdJbWFnZSgpJz7lkI48L3A+IikKICAgICAgICBhc3NlcnRFcXVhbHMoMywgb3JkaW5hcnkuYmxvY2tzLnNpemUpCiAgICAgICAgYXNzZXJ0RmFsc2Uob3JkaW5hcnkuYmxvY2tzWzFdLmltYWdlISEuaW5saW5lKQogICAgfQoKICAgIHByaXZhdGUgdmFsIHN2ZyA9ICJkYXRhOmltYWdlL3N2Zyt4bWwsJTNDc3ZnIHhtbG5zPSUyMmh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnJTIyIHdpZHRoPSUyMjYwJTIyIGhlaWdodD0lMjIyMCUyMiUzRSUzQ3RleHQgeT0lMjIxNSUyMiUzRTEyJTNDL3RleHQlM0UlM0Mvc3ZnJTNFIgoKICAgIEBUZXN0IGZ1biBgbGVnYWN5IHVuZXNjYXBlZCBKU09OIGtlZXBzIHNvdXJjZSBhY3Rpb25zIG5hdGl2ZSBhbmQgU1ZHIGlubGluZWAoKSB7CiAgICAgICAgdmFsIGNsaWNrID0gImlmICgxID4gMCkgamF2YS50b2FzdCgnc291cmNlLHtva30nKTsiCiAgICAgICAgdmFsIHJhdyA9IHN2ZyArICIsIiArIEdTT04udG9Kc29uKG1hcE9mKCJzdHlsZSIgdG8gIlRFWFQiLCAiY2xpY2siIHRvIGNsaWNrLCAicGNsaWNrIiB0byAicnVsZTo5OmJhZCgpIikpCiAgICAgICAgdmFsIGNvbnRlbnQgPSBUZXh0UmVhZGVyRG9jdW1lbnQucHJlcGFyZSgiIiwgIjxwPuWJjfCfjIU8aW1nIHNyYz1cIiRyYXdcIj7lkI7mloc8L3A+IikKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCLliY3wn4yF5ZCO5paHIiksIGNvbnRlbnQucGFyYWdyYXBocyhmYWxzZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFRleHRSZWFkZXJJbWFnZUFjdGlvbihyYXcsIGNsaWNrKSwgY29udGVudC5pbWFnZUFjdGlvbnMoKVsiaW1hZ2UtMCJdKQogICAgICAgIHZhbCBodG1sID0gY29udGVudC5odG1sKGZhbHNlKSB7IGl0IH0KICAgICAgICB2YWwgZG9tID0gSnNvdXAucGFyc2UoaHRtbCkKICAgICAgICBhc3NlcnRFcXVhbHMoc3ZnLCBkb20uc2VsZWN0Rmlyc3QoImltZyIpISEuYXR0cigic3JjIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJpbWFnZS0wIiwgZG9tLnNlbGVjdEZpcnN0KCJhIikhIS5hdHRyKCJkYXRhLWxlZ2Fkby1pbWFnZS1hY3Rpb24iKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgZG9tLnNlbGVjdCgicCBpbWcubGVnYWRvLXRleHQtaW5saW5lLWltYWdlIikuc2l6ZSkKICAgICAgICBhc3NlcnRUcnVlKGRvbS5zZWxlY3QoImZpZ3VyZSxzY3JpcHQsW29uY2xpY2tdLFtjbGlja10sW3BjbGlja10iKS5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0RmFsc2UoaHRtbC5jb250YWlucygiamF2YS50b2FzdCIpKQogICAgICAgIGFzc2VydEZhbHNlKGh0bWwuY29udGFpbnMoInJ1bGU6OSIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgaGVhZGVycyBib2RpZXMgYW5kIGxvYWQgdGltZSBKUyBzdXJ2aXZlIHJlbW92YWwgb2YgcHJlc2VudGF0aW9uIG9wdGlvbnNgKCkgewogICAgICAgIHZhbCByYXcgPSAiLi4vaW1hZ2Uuc3ZnLCIgKyAiIiJ7ImhlYWRlcnMiOnsiUmVmZXJlciI6Imh0dHBzOi8vYm9vay8ifSwiYm9keSI6eyJpZCI6N30sImpzIjoicmVzdWx0ICsgJz9vaz0xJyIsImNsaWNrIjoiamF2YS50b2FzdCgnb2snKSIsIndpZHRoIjoiNTAlIn0iIiIKICAgICAgICB2YWwgY29udGVudCA9IFRleHRSZWFkZXJEb2N1bWVudC5wcmVwYXJlKCIiLCAiPGltZyBzcmM9JyRyYXcnPiIpCiAgICAgICAgLy8gQSB2YWxpZCBlc2NhcGVkIGF0dHJpYnV0ZSBpcyB0aGUgbm9ybWFsIGZvcm07IHRoZSBsZWdhY3kgZm9ybSBhYm92ZSBoYXMKICAgICAgICAvLyBlbWJlZGRlZCBhcG9zdHJvcGhlcywgc28gdXNlIG1hdGNoaW5nIHJhdyBkb3VibGUtcXVvdGVkIHNyYyBhcyB3ZWxsLgogICAgICAgIHZhbCBpbWFnZSA9IFRleHRSZWFkZXJEb2N1bWVudC5wcmVwYXJlKCIiLCAiPGltZyBzcmM9XCIkcmF3XCI+IikuYmxvY2tzLnNpbmdsZSgpLmltYWdlISEKICAgICAgICB2YWwgcmVxdWVzdCA9IEltYWdlU291cmNlT3B0aW9ucy5wYXJzZShpbWFnZS5yZW5kZXJTb3VyY2UpISEKICAgICAgICBhc3NlcnRFcXVhbHMoIi4uL2ltYWdlLnN2ZyIsIHJlcXVlc3Quc291cmNlKQogICAgICAgIGFzc2VydEVxdWFscygie1wiUmVmZXJlclwiOlwiaHR0cHM6Ly9ib29rL1wifSIsIHJlcXVlc3Qub3B0aW9uKCJoZWFkZXJzIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJ7XCJpZFwiOjd9IiwgcmVxdWVzdC5vcHRpb24oImJvZHkiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoInJlc3VsdCArICc/b2s9MSciLCByZXF1ZXN0Lm9wdGlvbigianMiKSkKICAgICAgICBhc3NlcnROdWxsKHJlcXVlc3QuY2xpY2spCiAgICAgICAgYXNzZXJ0TnVsbChyZXF1ZXN0LndpZHRoKQogICAgICAgIGFzc2VydEVxdWFscygiNTAlIiwgaW1hZ2Uud2lkdGgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHJhdywgaW1hZ2Uuc291cmNlKQogICAgICAgIGFzc2VydEVxdWFscyhyYXcsIGNvbnRlbnQuYmxvY2tzLnNpbmdsZSgpLmltYWdlISEuc291cmNlKQogICAgfQoKICAgIEBUZXN0IGZ1biBgSFRNTCBlbnRpdGllcyBhbmQgdHdpY2UgZXNjYXBlZCBvcHRpb24gcXVvdGVzIHJldGFpbiB0aGVpciBjbGlja2AoKSB7CiAgICAgICAgdmFsIG9wdGlvbnMgPSBHU09OLnRvSnNvbihtYXBPZigiY2xpY2siIHRvICJqYXZhLnRvYXN0KFwib2tcIikiLCAic3R5bGUiIHRvICJURVhUIikpCiAgICAgICAgdmFsIGVzY2FwZWQgPSBHU09OLnRvSnNvbihvcHRpb25zKS5yZW1vdmVTdXJyb3VuZGluZygiXCIiKQogICAgICAgIGZvciAoc3VmZml4IGluIGxpc3RPZihvcHRpb25zLnJlcGxhY2UoIlwiIiwgIiZxdW90OyIpLCBlc2NhcGVkKSkgewogICAgICAgICAgICB2YWwgY29udGVudCA9IFRleHRSZWFkZXJEb2N1bWVudC5wcmVwYXJlKCIiLCAiPGltZyBzcmM9XCIkc3ZnLCRzdWZmaXhcIj4iKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoImphdmEudG9hc3QoXCJva1wiKSIsIGNvbnRlbnQuaW1hZ2VBY3Rpb25zKCkudmFsdWVzLnNpbmdsZSgpLmNsaWNrKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoc3ZnLCBKc291cC5wYXJzZShjb250ZW50Lmh0bWwoZmFsc2UpIHsgaXQgfSkuc2VsZWN0Rmlyc3QoImltZyIpISEuYXR0cigic3JjIikpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgYmFja3NsYXNoZXMgYW5kIG5lc3RlZCBicmFjZXMgaW5zaWRlIGNsaWNrIGNhbm5vdCB0cnVuY2F0ZSB0aGUgc291cmNlIGF0dHJpYnV0ZWAoKSB7CiAgICAgICAgZm9yIChjbGljayBpbiBsaXN0T2YoImphdmEudG9hc3QoJ3hcXFxcJykiLCAiXFwiLCAiZnVuY3Rpb24gZigpe3JldHVybiB7eDonfSA+IDxpbWcnfTt9IikpIHsKICAgICAgICAgICAgdmFsIHJhdyA9ICJpbWFnZS5wbmcsIiArIEdTT04udG9Kc29uKG1hcE9mKCJjbGljayIgdG8gY2xpY2spKQogICAgICAgICAgICB2YWwgY29udGVudCA9IFRleHRSZWFkZXJEb2N1bWVudC5wcmVwYXJlKCIiLCAiPGltZyBzcmM9XCIkcmF3XCI+PHA+5q2j5paHPC9wPiIpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhUZXh0UmVhZGVySW1hZ2VBY3Rpb24ocmF3LCBjbGljayksIGNvbnRlbnQuaW1hZ2VBY3Rpb25zKCkudmFsdWVzLnNpbmdsZSgpKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCLmraPmlociKSwgY29udGVudC5wYXJhZ3JhcGhzKGZhbHNlKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBleHBsaWNpdCBpbWFnZSBhdHRyaWJ1dGVzIGJlY29tZSBzb3VyY2UgYWN0aW9ucyB3aXRob3V0IEhUTUwgZXhlY3V0aW9uYCgpIHsKICAgICAgICB2YWwgY29udGVudCA9IFRleHRSZWFkZXJEb2N1bWVudC5wcmVwYXJlKCIiLCAiPHA+5q2j5paHPGltZyBzcmM9J3gucG5nJyBvbmNsaWNrPVwiamF2YS50b2FzdCgnb2snKVwiIHN0eWxlPSdURVhUJyB3aWR0aD0nMmVtJyBoZWlnaHQ9JzFlbSc+PC9wPiIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJqYXZhLnRvYXN0KCdvaycpIiwgY29udGVudC5pbWFnZUFjdGlvbnMoKS52YWx1ZXMuc2luZ2xlKCkuY2xpY2spCiAgICAgICAgdmFsIGltYWdlID0gSnNvdXAucGFyc2UoY29udGVudC5odG1sKGZhbHNlKSB7IGl0IH0pLnNlbGVjdEZpcnN0KCJpbWciKSEhCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJ3aWR0aDoyZW07aGVpZ2h0OjFlbTsiLCBpbWFnZS5hdHRyKCJzdHlsZSIpKQogICAgICAgIGFzc2VydEZhbHNlKGltYWdlLmhhc0F0dHIoIm9uY2xpY2siKSkKICAgICAgICBhc3NlcnRUcnVlKEpzb3VwLnBhcnNlKGNvbnRlbnQuaHRtbChmYWxzZSwgc291cmNlQWN0aW9uc0VuYWJsZWQgPSBmYWxzZSkgeyBpdCB9KS5zZWxlY3QoImEiKS5pc0VtcHR5KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBwYXJhZ3JhcGggYWN0aW9ucyByZW1haW4gZGlzYWJsZWQgZXZlbiB3aGVuIHN0b3JlZCBpbiBjbGljayBvciBhdHRyaWJ1dGUgYWxpYXNlc2AoKSB7CiAgICAgICAgdmFsIHNvdXJjZXMgPSBsaXN0T2YoCiAgICAgICAgICAgICI8aW1nIHNyYz0neC5wbmcseyZxdW90O3BjbGljayZxdW90OzomcXVvdDtydWxlOjE6YmFkKCkmcXVvdDt9Jz4iLAogICAgICAgICAgICAiPGltZyBzcmM9J3gucG5nLHsmcXVvdDtjbGljayZxdW90OzomcXVvdDsgcGFyYWdyYXBoUnVsZTpydWxlOjEgYmFkKCkmcXVvdDt9Jz4iLAogICAgICAgICAgICAiPGltZyBzcmM9J3gucG5nJyBvbmNsaWNrPSdydWxlOjE6YmFkKCknIGRhdGEtbGVnYWRvLXBjbGljaz0nYmFkKCknPiIKICAgICAgICApCiAgICAgICAgc291cmNlcy5mb3JFYWNoIHsgc291cmNlIC0+CiAgICAgICAgICAgIHZhbCBjb250ZW50ID0gVGV4dFJlYWRlckRvY3VtZW50LnByZXBhcmUoIiIsIHNvdXJjZSkKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShjb250ZW50LmltYWdlQWN0aW9ucygpLmlzRW1wdHkoKSkKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShKc291cC5wYXJzZShjb250ZW50Lmh0bWwoZmFsc2UpIHsgaXQgfSkuc2VsZWN0KCJhLFtvbmNsaWNrXSxbcGNsaWNrXSIpLmlzRW1wdHkoKSkKICAgICAgICB9CiAgICAgICAgdmFsIG1peGVkID0gVGV4dFJlYWRlckRvY3VtZW50LnByZXBhcmUoIiIsICI8aW1nIHNyYz0neC5wbmcseyZxdW90O2NsaWNrJnF1b3Q7OiZxdW90O3NvdXJjZSgpJnF1b3Q7LCZxdW90O3BjbGljayZxdW90OzomcXVvdDtydWxlOjE6YmFkKCkmcXVvdDt9Jz4iKQogICAgICAgIGFzc2VydEVxdWFscygic291cmNlKCkiLCBtaXhlZC5pbWFnZUFjdGlvbnMoKS52YWx1ZXMuc2luZ2xlKCkuY2xpY2spCiAgICB9CgogICAgQFRlc3QgZnVuIGBpbmxpbmUgaW1hZ2VzIHByZXNlcnZlIHdoaXRlc3BhY2UgdHJpbW1pbmcgdW5pY29kZSBhbmQgdGV4dCBvZmZzZXRzYCgpIHsKICAgICAgICB2YWwgaW1hZ2UgPSAiPGltZyBzcmM9JyRzdmcseyZxdW90O3N0eWxlJnF1b3Q7OiZxdW90O1RFWFQmcXVvdDt9Jz4iCiAgICAgICAgdmFsIGNvbnRlbnQgPSBUZXh0UmVhZGVyRG9jdW1lbnQucHJlcGFyZSgi5qCH6aKYIiwgIjxwPuOAgCR7aW1hZ2V95YmN8J+MhSR7aW1hZ2V95ZCO44CAXG4gJGltYWdlXG7lsL4ke2ltYWdlfeWjsCA8L3A+PGltZyBzcmM9J2xhcmdlLmpwZyc+PHA+57uT5p2fPC9wPiIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigi5qCH6aKYIiwgIuWJjfCfjIXlkI4iLCAi5bC+5aOwIiwgIue7k+adnyIpLCBjb250ZW50LnBhcmFncmFwaHModHJ1ZSkpCiAgICAgICAgZm9yICh0aXRsZSBpbiBsaXN0T2YodHJ1ZSwgZmFsc2UpKSB7CiAgICAgICAgICAgIHZhbCBwbGFpbiA9IGNvbnRlbnQucGxhaW5UZXh0KHRpdGxlKQogICAgICAgICAgICB2YWwgZG9tID0gSnNvdXAucGFyc2UoY29udGVudC5odG1sKHRpdGxlKSB7IGl0IH0pCiAgICAgICAgICAgIGFzc2VydEVxdWFscyg0LCBkb20uc2VsZWN0KCJwIGltZyIpLnNpemUpCiAgICAgICAgICAgIGFzc2VydEVxdWFscygxLCBkb20uc2VsZWN0KCJmaWd1cmUgaW1nIikuc2l6ZSkKICAgICAgICAgICAgZG9tLnNlbGVjdCgiW2RhdGEtbGVnYWRvLXRleHQtb2Zmc2V0XSIpLmZvckVhY2ggewogICAgICAgICAgICAgICAgdmFsIG9mZnNldCA9IGl0LmF0dHIoImRhdGEtbGVnYWRvLXRleHQtb2Zmc2V0IikudG9JbnQoKQogICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGl0Lndob2xlVGV4dCgpLCBwbGFpbi5zdWJzdHJpbmcob2Zmc2V0LCBvZmZzZXQgKyBpdC53aG9sZVRleHQoKS5sZW5ndGgpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgZGltZW5zaW9ucyBhZG1pdCBvbmx5IGJvdW5kZWQgbGVuZ3RocyBhbmQgbmV2ZXIgYXJiaXRyYXJ5IENTU2AoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCIzMnB4IiwgVGV4dFJlYWRlckltYWdlLmNzc0RpbWVuc2lvbigiMzJkcCIpKQogICAgICAgIGFzc2VydEVxdWFscygiNTAlIiwgVGV4dFJlYWRlckltYWdlLmNzc0RpbWVuc2lvbigiNTAlIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIxLjVlbSIsIFRleHRSZWFkZXJJbWFnZS5jc3NEaW1lbnNpb24oIjEuNWVtIikpCiAgICAgICAgbGlzdE9mKCIwIiwgIi01IiwgIjEwMDAlIiwgIjk5OTk5OTlweCIsICIxcHg7cG9zaXRpb246Zml4ZWQiLCAidXJsKGphdmFzY3JpcHQ6eCkiLCAiTmFOIikuZm9yRWFjaCB7CiAgICAgICAgICAgIGFzc2VydE51bGwoVGV4dFJlYWRlckltYWdlLmNzc0RpbWVuc2lvbihpdCkpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.direct
+
+import io.legado.app.help.ImageSourceOptions
+import io.legado.app.utils.GSON
+import org.jsoup.Jsoup
+import org.junit.Assert.*
+import org.junit.Test
+
+class TextReaderImageTest {
+    @Test fun commentMetadataWithoutTextStyleKeepsBacktickAndSvgInOneParagraph() {
+        val text = "段尾引号" + '\u0060'
+        for (options in listOf(
+            mapOf("type" to "cmt", "num" to "12", "click" to "showCmt(7)"),
+            mapOf("click" to "showComment(7)"),
+            mapOf("type" to "paragraph", "num" to "12")
+        )) {
+            val raw = svg + "," + GSON.toJson(options)
+            val content = TextReaderDocument.prepare("", "<p>" + text + "<img src=\"" + raw + "\"></p><p>下一段</p>")
+            assertEquals(listOf(text, "下一段"), content.paragraphs(false))
+            assertEquals(2, content.blocks.size)
+            val inline = content.blocks.first().inlineImages.single()
+            assertEquals(text.length, inline.offset)
+            assertTrue(inline.image.inline)
+            val dom = Jsoup.parse(content.html(false) { it })
+            assertEquals(1, dom.select("p.reader-paragraph .legado-text-image-frame img").size)
+            assertTrue(dom.select("figure").isEmpty())
+            assertEquals(text, dom.selectFirst("p")!!.wholeText())
+            options["click"]?.let { assertEquals(it, content.imageActions().values.single().click) }
+        }
+    }
+
+    @Test fun commentActionAttributeAlsoKeepsTheImageInlineWithoutStyle() {
+        val content = TextReaderDocument.prepare("", "<p>“原文”<img src='" + svg + "' click='showCmt(8)'>后文</p>")
+        assertEquals(listOf("“原文”后文"), content.paragraphs(false))
+        assertEquals(4, content.blocks.single().inlineImages.single().offset)
+        assertEquals("showCmt(8)", content.imageActions().values.single().click)
+    }
+
+    @Test fun explicitStandaloneCommentAndOrdinaryClickableImagesKeepTheirLayout() {
+        for (style in listOf("left", "center", "right", "full")) {
+            val raw = svg + "," + GSON.toJson(mapOf("style" to style, "type" to "cmt", "click" to "showCmt(7)"))
+            val content = TextReaderDocument.prepare("", "<p>前<img src=\"" + raw + "\">后</p>")
+            assertEquals(3, content.blocks.size)
+            assertFalse(content.blocks[1].image!!.inline)
+        }
+        val ordinary = TextReaderDocument.prepare("", "<p>前<img src='" + svg + "' click='previewImage()'>后</p>")
+        assertEquals(3, ordinary.blocks.size)
+        assertFalse(ordinary.blocks[1].image!!.inline)
+    }
+
+    private val svg = "data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2260%22 height=%2220%22%3E%3Ctext y=%2215%22%3E12%3C/text%3E%3C/svg%3E"
+
+    @Test fun `legacy unescaped JSON keeps source actions native and SVG inline`() {
+        val click = "if (1 > 0) java.toast('source,{ok}');"
+        val raw = svg + "," + GSON.toJson(mapOf("style" to "TEXT", "click" to click, "pclick" to "rule:9:bad()"))
+        val content = TextReaderDocument.prepare("", "<p>前🌅<img src=\"$raw\">后文</p>")
+        assertEquals(listOf("前🌅后文"), content.paragraphs(false))
+        assertEquals(TextReaderImageAction(raw, click), content.imageActions()["image-0"])
+        val html = content.html(false) { it }
+        val dom = Jsoup.parse(html)
+        assertEquals(svg, dom.selectFirst("img")!!.attr("src"))
+        assertEquals("image-0", dom.selectFirst("a")!!.attr("data-legado-image-action"))
+        assertEquals(1, dom.select("p img.legado-text-inline-image").size)
+        assertTrue(dom.select("figure,script,[onclick],[click],[pclick]").isEmpty())
+        assertFalse(html.contains("java.toast"))
+        assertFalse(html.contains("rule:9"))
+    }
+
+    @Test fun `headers bodies and load time JS survive removal of presentation options`() {
+        val raw = "../image.svg," + """{"headers":{"Referer":"https://book/"},"body":{"id":7},"js":"result + '?ok=1'","click":"java.toast('ok')","width":"50%"}"""
+        val content = TextReaderDocument.prepare("", "<img src='$raw'>")
+        // A valid escaped attribute is the normal form; the legacy form above has
+        // embedded apostrophes, so use matching raw double-quoted src as well.
+        val image = TextReaderDocument.prepare("", "<img src=\"$raw\">").blocks.single().image!!
+        val request = ImageSourceOptions.parse(image.renderSource)!!
+        assertEquals("../image.svg", request.source)
+        assertEquals("{\"Referer\":\"https://book/\"}", request.option("headers"))
+        assertEquals("{\"id\":7}", request.option("body"))
+        assertEquals("result + '?ok=1'", request.option("js"))
+        assertNull(request.click)
+        assertNull(request.width)
+        assertEquals("50%", image.width)
+        assertEquals(raw, image.source)
+        assertEquals(raw, content.blocks.single().image!!.source)
+    }
+
+    @Test fun `HTML entities and twice escaped option quotes retain their click`() {
+        val options = GSON.toJson(mapOf("click" to "java.toast(\"ok\")", "style" to "TEXT"))
+        val escaped = GSON.toJson(options).removeSurrounding("\"")
+        for (suffix in listOf(options.replace("\"", "&quot;"), escaped)) {
+            val content = TextReaderDocument.prepare("", "<img src=\"$svg,$suffix\">")
+            assertEquals("java.toast(\"ok\")", content.imageActions().values.single().click)
+            assertEquals(svg, Jsoup.parse(content.html(false) { it }).selectFirst("img")!!.attr("src"))
+        }
+    }
+
+    @Test fun `backslashes and nested braces inside click cannot truncate the source attribute`() {
+        for (click in listOf("java.toast('x\\\\')", "\\", "function f(){return {x:'} > <img'};}")) {
+            val raw = "image.png," + GSON.toJson(mapOf("click" to click))
+            val content = TextReaderDocument.prepare("", "<img src=\"$raw\"><p>正文</p>")
+            assertEquals(TextReaderImageAction(raw, click), content.imageActions().values.single())
+            assertEquals(listOf("正文"), content.paragraphs(false))
+        }
+    }
+
+    @Test fun `explicit image attributes become source actions without HTML execution`() {
+        val content = TextReaderDocument.prepare("", "<p>正文<img src='x.png' onclick=\"java.toast('ok')\" style='TEXT' width='2em' height='1em'></p>")
+        assertEquals("java.toast('ok')", content.imageActions().values.single().click)
+        val image = Jsoup.parse(content.html(false) { it }).selectFirst("img")!!
+        assertEquals("width:2em;height:1em;", image.attr("style"))
+        assertFalse(image.hasAttr("onclick"))
+        assertTrue(Jsoup.parse(content.html(false, sourceActionsEnabled = false) { it }).select("a").isEmpty())
+    }
+
+    @Test fun `paragraph actions remain disabled even when stored in click or attribute aliases`() {
+        val sources = listOf(
+            "<img src='x.png,{&quot;pclick&quot;:&quot;rule:1:bad()&quot;}'>",
+            "<img src='x.png,{&quot;click&quot;:&quot; paragraphRule:rule:1 bad()&quot;}'>",
+            "<img src='x.png' onclick='rule:1:bad()' data-legado-pclick='bad()'>"
+        )
+        sources.forEach { source ->
+            val content = TextReaderDocument.prepare("", source)
+            assertTrue(content.imageActions().isEmpty())
+            assertTrue(Jsoup.parse(content.html(false) { it }).select("a,[onclick],[pclick]").isEmpty())
+        }
+        val mixed = TextReaderDocument.prepare("", "<img src='x.png,{&quot;click&quot;:&quot;source()&quot;,&quot;pclick&quot;:&quot;rule:1:bad()&quot;}'>")
+        assertEquals("source()", mixed.imageActions().values.single().click)
+    }
+
+    @Test fun `inline images preserve whitespace trimming unicode and text offsets`() {
+        val image = "<img src='$svg,{&quot;style&quot;:&quot;TEXT&quot;}'>"
+        val content = TextReaderDocument.prepare("标题", "<p>　${image}前🌅${image}后　\n $image\n尾${image}声 </p><img src='large.jpg'><p>结束</p>")
+        assertEquals(listOf("标题", "前🌅后", "尾声", "结束"), content.paragraphs(true))
+        for (title in listOf(true, false)) {
+            val plain = content.plainText(title)
+            val dom = Jsoup.parse(content.html(title) { it })
+            assertEquals(4, dom.select("p img").size)
+            assertEquals(1, dom.select("figure img").size)
+            dom.select("[data-legado-text-offset]").forEach {
+                val offset = it.attr("data-legado-text-offset").toInt()
+                assertEquals(it.wholeText(), plain.substring(offset, offset + it.wholeText().length))
+            }
+        }
+    }
+
+    @Test fun `dimensions admit only bounded lengths and never arbitrary CSS`() {
+        assertEquals("32px", TextReaderImage.cssDimension("32dp"))
+        assertEquals("50%", TextReaderImage.cssDimension("50%"))
+        assertEquals("1.5em", TextReaderImage.cssDimension("1.5em"))
+        listOf("0", "-5", "1000%", "9999999px", "1px;position:fixed", "url(javascript:x)", "NaN").forEach {
+            assertNull(TextReaderImage.cssDimension(it))
+        }
+    }
+}

@@ -1,1 +1,32 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBEb2N1bWVudCBNZXRhaW5mb3JtYXRpb24gTW9kdWxlICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1tZXRhLTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDA1IFczQyAoTUlULCBFUkNJTSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLW1ldGEtMS5tb2QsdiAxLjEgMjAxMC8wNy8yOSAxMzo0Mjo0NyBiZXJ0YWlscyBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VMRU1FTlRTIFhIVE1MIE1ldGFpbmZvcm1hdGlvbiAxLjAvL0VOIgogICAgICAgICAgIFNZU1RFTSAiaHR0cDovL3d3dy53My5vcmcvTWFya1VwL0RURC94aHRtbC1tZXRhLTEubW9kIgoKICAgICAgICAgUmV2aXNpb25zOgogICAgICAgICAobm9uZSkKICAgICAgICAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBNZXRhIEluZm9ybWF0aW9uCgogICAgICAgICAgICBtZXRhCgogICAgICAgICBUaGlzIG1vZHVsZSBkZWNsYXJlcyB0aGUgbWV0YSBlbGVtZW50IHR5cGUgYW5kIGl0cyBhdHRyaWJ1dGVzLAogICAgICAgICB1c2VkIHRvIHByb3ZpZGUgZGVjbGFyYXRpdmUgZG9jdW1lbnQgbWV0YWluZm9ybWF0aW9uLgogICAgLS0+CgogICAgPCEtLSBtZXRhOiBHZW5lcmljIE1ldGFpbmZvcm1hdGlvbiAuLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCFFTlRJVFkgJSBtZXRhLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJW1ldGEuZWxlbWVudDtbPCFFTlRJVFkgJSBtZXRhLmNvbnRlbnQgICJFTVBUWSIgPjwhRU5USVRZICUgbWV0YS5xbmFtZSAgIm1ldGEiID48IUVMRU1FTlQgJW1ldGEucW5hbWU7ICAlbWV0YS5jb250ZW50OyA+PCEtLSBlbmQgb2YgbWV0YS5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgbWV0YS5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVtZXRhLmF0dGxpc3Q7WzwhQVRUTElTVCAlbWV0YS5xbmFtZTslWEhUTUwueG1sbnMuYXR0cmliOyVJMThuLmF0dHJpYjtodHRwLWVxdWl2ICAgTk1UT0tFTiAgICAgICAgICAgICAgICAgICNJTVBMSUVEbmFtZSAgICAgICAgIE5NVE9LRU4gICAgICAgICAgICAgICAgICAjSU1QTElFRGNvbnRlbnQgICAgICBDREFUQSAgICAgICAgICAgICAgICAgICAgI1JFUVVJUkVEc2NoZW1lICAgICAgIENEQVRBICAgICAgICAgICAgICAgICAgICAjSU1QTElFRD48IS0tIGVuZCBvZiBtZXRhLmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtbWV0YS0xLm1vZCAtLT4K
+<!-- ...................................................................... -->
+    <!-- XHTML Document Metainformation Module  ............................... -->
+    <!-- file: xhtml-meta-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-meta-1.mod,v 1.1 2010/07/29 13:42:47 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Metainformation 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-meta-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Meta Information
+
+            meta
+
+         This module declares the meta element type and its attributes,
+         used to provide declarative document metainformation.
+    -->
+
+    <!-- meta: Generic Metainformation ..................... -->
+
+    <!ENTITY % meta.element  "INCLUDE" ><![%meta.element;[<!ENTITY % meta.content  "EMPTY" ><!ENTITY % meta.qname  "meta" ><!ELEMENT %meta.qname;  %meta.content; ><!-- end of meta.element -->]]>
+
+    <!ENTITY % meta.attlist  "INCLUDE" ><![%meta.attlist;[<!ATTLIST %meta.qname;%XHTML.xmlns.attrib;%I18n.attrib;http-equiv   NMTOKEN                  #IMPLIEDname         NMTOKEN                  #IMPLIEDcontent      CDATA                    #REQUIREDscheme       CDATA                    #IMPLIED><!-- end of meta.attlist -->]]>
+
+    <!-- end of xhtml-meta-1.mod -->

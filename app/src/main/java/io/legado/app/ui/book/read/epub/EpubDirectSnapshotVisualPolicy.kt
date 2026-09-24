@@ -1,1 +1,18 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQga290bGluLm1hdGguYWJzCgppbnRlcm5hbCBvYmplY3QgRXB1YkRpcmVjdFNuYXBzaG90VmlzdWFsUG9saWN5IHsKCiAgICBmdW4gaGFzVmlzdWFsQ29udGVudChiYWNrZ3JvdW5kQ29sb3I6IEludCwgc2FtcGxlZENvbG9yczogSW50QXJyYXkpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gc2FtcGxlZENvbG9ycy5hbnkgeyBjb2xvciAtPiAhY29sb3JzTmVhcmx5RXF1YWwoY29sb3IsIGJhY2tncm91bmRDb2xvcikgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvbG9yc05lYXJseUVxdWFsKGZpcnN0OiBJbnQsIHNlY29uZDogSW50KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGFicygoZmlyc3Qgc2hyIDE2IGFuZCAweGZmKSAtIChzZWNvbmQgc2hyIDE2IGFuZCAweGZmKSkgPD0gQ0hBTk5FTF9UT0xFUkFOQ0UgJiYKICAgICAgICAgICAgYWJzKChmaXJzdCBzaHIgOCBhbmQgMHhmZikgLSAoc2Vjb25kIHNociA4IGFuZCAweGZmKSkgPD0gQ0hBTk5FTF9UT0xFUkFOQ0UgJiYKICAgICAgICAgICAgYWJzKChmaXJzdCBhbmQgMHhmZikgLSAoc2Vjb25kIGFuZCAweGZmKSkgPD0gQ0hBTk5FTF9UT0xFUkFOQ0UKICAgIH0KCiAgICBwcml2YXRlIGNvbnN0IHZhbCBDSEFOTkVMX1RPTEVSQU5DRSA9IDEyCn0K
+package io.legado.app.ui.book.read.epub
+
+import kotlin.math.abs
+
+internal object EpubDirectSnapshotVisualPolicy {
+
+    fun hasVisualContent(backgroundColor: Int, sampledColors: IntArray): Boolean {
+        return sampledColors.any { color -> !colorsNearlyEqual(color, backgroundColor) }
+    }
+
+    private fun colorsNearlyEqual(first: Int, second: Int): Boolean {
+        return abs((first shr 16 and 0xff) - (second shr 16 and 0xff)) <= CHANNEL_TOLERANCE &&
+            abs((first shr 8 and 0xff) - (second shr 8 and 0xff)) <= CHANNEL_TOLERANCE &&
+            abs((first and 0xff) - (second and 0xff)) <= CHANNEL_TOLERANCE
+    }
+
+    private const val CHANNEL_TOLERANCE = 12
+}

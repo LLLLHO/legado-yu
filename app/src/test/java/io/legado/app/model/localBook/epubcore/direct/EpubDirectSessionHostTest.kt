@@ -1,1 +1,20 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YkRpcmVjdFNlc3Npb25Ib3N0VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgZGlyZWN0IHJlc291cmNlcyB1c2UgdGhlIGZpeGVkIG1vdGluZyBvcmlnaW5gKCkgewogICAgICAgIGFzc2VydEVxdWFscygiZXB1Yi5sb2NhbCIsIEVwdWJEaXJlY3RTZXNzaW9uLkhPU1QpCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAiaHR0cHM6Ly9lcHViLmxvY2FsL09QUy9UZXh0L2NoYXB0ZXIlMjAxLnhodG1sIiwKICAgICAgICAgICAgRXB1YkRpcmVjdFNlc3Npb24uYmFzZVVybCgiT1BTL1RleHQvY2hhcHRlciAxLnhodG1sIikKICAgICAgICApCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViRGlyZWN0U2Vzc2lvbi5pc0xvY2FsSG9zdCgiZXB1Yi5sb2NhbCIpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJEaXJlY3RTZXNzaW9uLmlzTG9jYWxIb3N0KCJib29rLmVwdWIubG9jYWwiKSkKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.direct
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectSessionHostTest {
+
+    @Test
+    fun `direct resources use the fixed moting origin`() {
+        assertEquals("epub.local", EpubDirectSession.HOST)
+        assertEquals(
+            "https://epub.local/OPS/Text/chapter%201.xhtml",
+            EpubDirectSession.baseUrl("OPS/Text/chapter 1.xhtml")
+        )
+        assertTrue(EpubDirectSession.isLocalHost("epub.local"))
+        assertFalse(EpubDirectSession.isLocalHost("book.epub.local"))
+    }
+}

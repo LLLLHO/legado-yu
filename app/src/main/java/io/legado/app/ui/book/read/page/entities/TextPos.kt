@@ -1,1 +1,66 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCgovKioKICog5L2N572u5L+h5oGvCiAqLwpAS2VlcApAU3VwcHJlc3MoInVudXNlZCIpCmRhdGEgY2xhc3MgVGV4dFBvcygKICAgIHZhciByZWxhdGl2ZVBhZ2VQb3M6IEludCwKICAgIHZhciBsaW5lSW5kZXg6IEludCwKICAgIHZhciBjb2x1bW5JbmRleDogSW50LAopIHsKCiAgICBmdW4gdXBEYXRhKAogICAgICAgIHJlbGF0aXZlUG9zOiBJbnQsCiAgICAgICAgbGluZUluZGV4OiBJbnQsCiAgICAgICAgY2hhckluZGV4OiBJbnQsCiAgICApIHsKICAgICAgICB0aGlzLnJlbGF0aXZlUGFnZVBvcyA9IHJlbGF0aXZlUG9zCiAgICAgICAgdGhpcy5saW5lSW5kZXggPSBsaW5lSW5kZXgKICAgICAgICB0aGlzLmNvbHVtbkluZGV4ID0gY2hhckluZGV4CiAgICB9CgogICAgZnVuIHVwRGF0YShwb3M6IFRleHRQb3MpIHsKICAgICAgICByZWxhdGl2ZVBhZ2VQb3MgPSBwb3MucmVsYXRpdmVQYWdlUG9zCiAgICAgICAgbGluZUluZGV4ID0gcG9zLmxpbmVJbmRleAogICAgICAgIGNvbHVtbkluZGV4ID0gcG9zLmNvbHVtbkluZGV4CiAgICB9CgogICAgZnVuIGNvbXBhcmUocG9zOiBUZXh0UG9zKTogSW50IHsKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIHJlbGF0aXZlUGFnZVBvcyA8IHBvcy5yZWxhdGl2ZVBhZ2VQb3MgLT4gLTMKICAgICAgICAgICAgcmVsYXRpdmVQYWdlUG9zID4gcG9zLnJlbGF0aXZlUGFnZVBvcyAtPiAzCiAgICAgICAgICAgIGxpbmVJbmRleCA8IHBvcy5saW5lSW5kZXggLT4gLTIKICAgICAgICAgICAgbGluZUluZGV4ID4gcG9zLmxpbmVJbmRleCAtPiAyCiAgICAgICAgICAgIGNvbHVtbkluZGV4IDwgcG9zLmNvbHVtbkluZGV4IC0+IC0xCiAgICAgICAgICAgIGNvbHVtbkluZGV4ID4gcG9zLmNvbHVtbkluZGV4IC0+IDEKICAgICAgICAgICAgZWxzZSAtPiAwCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBjb21wYXJlKHJlbGF0aXZlUG9zOiBJbnQsIGxpbmVJbmRleDogSW50LCBjaGFySW5kZXg6IEludCk6IEludCB7CiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICB0aGlzLnJlbGF0aXZlUGFnZVBvcyA8IHJlbGF0aXZlUG9zIC0+IC0zCiAgICAgICAgICAgIHRoaXMucmVsYXRpdmVQYWdlUG9zID4gcmVsYXRpdmVQb3MgLT4gMwogICAgICAgICAgICB0aGlzLmxpbmVJbmRleCA8IGxpbmVJbmRleCAtPiAtMgogICAgICAgICAgICB0aGlzLmxpbmVJbmRleCA+IGxpbmVJbmRleCAtPiAyCiAgICAgICAgICAgIHRoaXMuY29sdW1uSW5kZXggPCBjaGFySW5kZXggLT4gLTEKICAgICAgICAgICAgdGhpcy5jb2x1bW5JbmRleCA+IGNoYXJJbmRleCAtPiAxCiAgICAgICAgICAgIGVsc2UgLT4gMAogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVzZXQoKSB7CiAgICAgICAgcmVsYXRpdmVQYWdlUG9zID0gMAogICAgICAgIGxpbmVJbmRleCA9IC0xCiAgICAgICAgY29sdW1uSW5kZXggPSAtMQogICAgfQoKICAgIGZ1biBpc1NlbGVjdGVkKCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBsaW5lSW5kZXggPj0gMCAmJiBjb2x1bW5JbmRleCA+PSAwCiAgICB9Cgp9
+package io.legado.app.ui.book.read.page.entities
+
+import androidx.annotation.Keep
+
+/**
+ * 位置信息
+ */
+@Keep
+@Suppress("unused")
+data class TextPos(
+    var relativePagePos: Int,
+    var lineIndex: Int,
+    var columnIndex: Int,
+) {
+
+    fun upData(
+        relativePos: Int,
+        lineIndex: Int,
+        charIndex: Int,
+    ) {
+        this.relativePagePos = relativePos
+        this.lineIndex = lineIndex
+        this.columnIndex = charIndex
+    }
+
+    fun upData(pos: TextPos) {
+        relativePagePos = pos.relativePagePos
+        lineIndex = pos.lineIndex
+        columnIndex = pos.columnIndex
+    }
+
+    fun compare(pos: TextPos): Int {
+        return when {
+            relativePagePos < pos.relativePagePos -> -3
+            relativePagePos > pos.relativePagePos -> 3
+            lineIndex < pos.lineIndex -> -2
+            lineIndex > pos.lineIndex -> 2
+            columnIndex < pos.columnIndex -> -1
+            columnIndex > pos.columnIndex -> 1
+            else -> 0
+        }
+    }
+
+    fun compare(relativePos: Int, lineIndex: Int, charIndex: Int): Int {
+        return when {
+            this.relativePagePos < relativePos -> -3
+            this.relativePagePos > relativePos -> 3
+            this.lineIndex < lineIndex -> -2
+            this.lineIndex > lineIndex -> 2
+            this.columnIndex < charIndex -> -1
+            this.columnIndex > charIndex -> 1
+            else -> 0
+        }
+    }
+
+    fun reset() {
+        relativePagePos = 0
+        lineIndex = -1
+        columnIndex = -1
+    }
+
+    fun isSelected(): Boolean {
+        return lineIndex >= 0 && columnIndex >= 0
+    }
+
+}

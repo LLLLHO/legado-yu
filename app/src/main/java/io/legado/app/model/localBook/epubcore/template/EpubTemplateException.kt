@@ -1,1 +1,4 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKLyoqIENhcnJpZXMgdGhlIGZhaWxlZCBzb3VyY2UgcmV2aXNpb24gc28gcmVjb3ZlcnkgY2Fubm90IGRpc2FibGUgYW4gdW5yZWxhdGVkIHRlbXBsYXRlLiAqLwpjbGFzcyBFcHViVGVtcGxhdGVFeGNlcHRpb24odmFsIHRlbXBsYXRlSGFzaDogU3RyaW5nLCBtZXNzYWdlOiBTdHJpbmcpIDogSWxsZWdhbFN0YXRlRXhjZXB0aW9uKG1lc3NhZ2UpCg==
+package io.legado.app.model.localBook.epubcore.template
+
+/** Carries the failed source revision so recovery cannot disable an unrelated template. */
+class EpubTemplateException(val templateHash: String, message: String) : IllegalStateException(message)

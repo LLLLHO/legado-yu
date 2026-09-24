@@ -1,1 +1,185 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5tYWluLmFpLkFpQ2hhdE1lc3NhZ2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkubWFpbi5haS5BaUNvbnRleHRTdW1tYXJ5CgpvYmplY3QgQWlDb250ZXh0TWFuYWdlciB7CiAgICBwcml2YXRlIGNvbnN0IHZhbCBDSEFSU19QRVJfVE9LRU4gPSAzCiAgICBwcml2YXRlIGNvbnN0IHZhbCBSRUNFTlRfTUVTU0FHRV9DT1VOVCA9IDEwCiAgICBwcml2YXRlIGNvbnN0IHZhbCBDT01QUkVTU19UUklHR0VSX1BFUkNFTlQgPSA5MAogICAgcHJpdmF0ZSBjb25zdCB2YWwgVEFSR0VUX1BFUkNFTlQgPSAzNQogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1NVTU1BUllfQ0hBUlMgPSAzMl8wMDAKCiAgICBkYXRhIGNsYXNzIFByZXBhcmVkQ29udGV4dCgKICAgICAgICB2YWwgbWVzc2FnZXM6IExpc3Q8QWlDaGF0TWVzc2FnZT4sCiAgICAgICAgdmFsIHN1bW1hcnk6IEFpQ29udGV4dFN1bW1hcnk/LAogICAgICAgIHZhbCBjb21wcmVzc2VkOiBCb29sZWFuLAogICAgICAgIHZhbCBpbnB1dFRva2VuczogSW50LAogICAgICAgIHZhbCBsaW1pdFRva2VuczogSW50CiAgICApCgogICAgZnVuIHByZXBhcmUoCiAgICAgICAgbWVzc2FnZXM6IExpc3Q8QWlDaGF0TWVzc2FnZT4sCiAgICAgICAgcHJldmlvdXNTdW1tYXJ5OiBBaUNvbnRleHRTdW1tYXJ5PywKICAgICAgICByZXNlcnZlVG9rZW5zOiBJbnQgPSAwCiAgICApOiBQcmVwYXJlZENvbnRleHQgewogICAgICAgIHZhbCBjbGVhbiA9IG1lc3NhZ2VzLmZpbHRlck5vdCB7IGl0LnBlbmRpbmcgfS5maWx0ZXIgeyBpdC5jb250ZW50LmlzTm90QmxhbmsoKSB9CiAgICAgICAgaWYgKCFBcHBDb25maWcuYWlDb250ZXh0Q29tcHJlc3Npb25FbmFibGVkKSB7CiAgICAgICAgICAgIHZhbCBlc3RpbWF0ZWQgPSBlc3RpbWF0ZU1lc3NhZ2VzVG9rZW5zKGNsZWFuKQogICAgICAgICAgICByZXR1cm4gUHJlcGFyZWRDb250ZXh0KGNsZWFuLCBudWxsLCBmYWxzZSwgZXN0aW1hdGVkLCBBcHBDb25maWcuYWlDb250ZXh0V2luZG93VG9rZW5zKQogICAgICAgIH0KICAgICAgICB2YWwgbGltaXQgPSBBcHBDb25maWcuYWlDb250ZXh0V2luZG93VG9rZW5zCiAgICAgICAgdmFsIHVzYWJsZUxpbWl0ID0gKGxpbWl0IC0gcmVzZXJ2ZVRva2VucykuY29lcmNlQXRMZWFzdCgwKQogICAgICAgIHZhbCBzdW1tYXJ5QnVkZ2V0ID0gKHVzYWJsZUxpbWl0ICogVEFSR0VUX1BFUkNFTlQgLyAxMDApLmNvZXJjZUF0TGVhc3QoMCkKICAgICAgICB2YWwgc3VtbWFyeUVuZEluZGV4ID0gc3VtbWFyeUVuZEluZGV4KGNsZWFuLCBwcmV2aW91c1N1bW1hcnkpCiAgICAgICAgdmFsIGFjdGl2ZVN1bW1hcnkgPSBwcmV2aW91c1N1bW1hcnkKICAgICAgICAgICAgPy50YWtlSWYgeyBpdC5pc1ZhbGlkICYmIHN1bW1hcnlFbmRJbmRleCA+PSAwIH0KICAgICAgICAgICAgPy5sZXQgeyBmaXRTdW1tYXJ5KGl0LCBzdW1tYXJ5QnVkZ2V0LCB1c2FibGVMaW1pdCkgfQogICAgICAgIHZhbCB1bnN1bW1hcml6ZWQgPSBpZiAoc3VtbWFyeUVuZEluZGV4ID49IDApIGNsZWFuLmRyb3Aoc3VtbWFyeUVuZEluZGV4ICsgMSkgZWxzZSBjbGVhbgogICAgICAgIHZhbCBlc3RpbWF0ZWQgPSBlc3RpbWF0ZU1lc3NhZ2VzVG9rZW5zKHVuc3VtbWFyaXplZCkgKyBlc3RpbWF0ZVRva2VucyhhY3RpdmVTdW1tYXJ5Py5zdW1tYXJ5Lm9yRW1wdHkoKSkKICAgICAgICBpZiAoZXN0aW1hdGVkIDwgdXNhYmxlTGltaXQgKiBDT01QUkVTU19UUklHR0VSX1BFUkNFTlQgLyAxMDApIHsKICAgICAgICAgICAgdmFsIGZpdHRlZCA9IGZpdE1lc3NhZ2VzKHVuc3VtbWFyaXplZCwgdXNhYmxlTGltaXQgLSBlc3RpbWF0ZVRva2VucyhhY3RpdmVTdW1tYXJ5Py5zdW1tYXJ5Lm9yRW1wdHkoKSkpCiAgICAgICAgICAgIHZhbCBwcmVwYXJlZFRva2VucyA9IGVzdGltYXRlTWVzc2FnZXNUb2tlbnMoZml0dGVkKSArIGVzdGltYXRlVG9rZW5zKGFjdGl2ZVN1bW1hcnk/LnN1bW1hcnkub3JFbXB0eSgpKQogICAgICAgICAgICByZXR1cm4gUHJlcGFyZWRDb250ZXh0KAogICAgICAgICAgICAgICAgZml0dGVkLAogICAgICAgICAgICAgICAgYWN0aXZlU3VtbWFyeT8ud2l0aFRva2VuU3RhdHMoZml0dGVkLCBwcmVwYXJlZFRva2VucywgbGltaXQpLAogICAgICAgICAgICAgICAgZmFsc2UsCiAgICAgICAgICAgICAgICBwcmVwYXJlZFRva2VucywKICAgICAgICAgICAgICAgIGxpbWl0CiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgdmFsIHJlY2VudCA9IHVuc3VtbWFyaXplZC50YWtlTGFzdChSRUNFTlRfTUVTU0FHRV9DT1VOVCkKICAgICAgICB2YWwgb2xkID0gdW5zdW1tYXJpemVkLmRyb3BMYXN0KHJlY2VudC5zaXplKQogICAgICAgIGlmIChvbGQuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgIHZhbCBmaXR0ZWQgPSBmaXRNZXNzYWdlcyhyZWNlbnQsIHVzYWJsZUxpbWl0IC0gZXN0aW1hdGVUb2tlbnMoYWN0aXZlU3VtbWFyeT8uc3VtbWFyeS5vckVtcHR5KCkpKQogICAgICAgICAgICB2YWwgcHJlcGFyZWRUb2tlbnMgPSBlc3RpbWF0ZU1lc3NhZ2VzVG9rZW5zKGZpdHRlZCkgKyBlc3RpbWF0ZVRva2VucyhhY3RpdmVTdW1tYXJ5Py5zdW1tYXJ5Lm9yRW1wdHkoKSkKICAgICAgICAgICAgcmV0dXJuIFByZXBhcmVkQ29udGV4dCgKICAgICAgICAgICAgICAgIGZpdHRlZCwKICAgICAgICAgICAgICAgIGFjdGl2ZVN1bW1hcnk/LndpdGhUb2tlblN0YXRzKGZpdHRlZCwgcHJlcGFyZWRUb2tlbnMsIGxpbWl0KSwKICAgICAgICAgICAgICAgIGZhbHNlLAogICAgICAgICAgICAgICAgcHJlcGFyZWRUb2tlbnMsCiAgICAgICAgICAgICAgICBsaW1pdAogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIHZhbCB0YXJnZXRTdW1tYXJ5Q2hhcnMgPSAoc3VtbWFyeUJ1ZGdldCAqIENIQVJTX1BFUl9UT0tFTikKICAgICAgICAgICAgLmNvZXJjZUF0TW9zdChNQVhfU1VNTUFSWV9DSEFSUykKICAgICAgICB2YWwgc3VtbWFyeVRleHQgPSBidWlsZFN1bW1hcnkoYWN0aXZlU3VtbWFyeSwgb2xkLCB0YXJnZXRTdW1tYXJ5Q2hhcnMpCiAgICAgICAgdmFsIGxhc3RTdW1tYXJpemVkID0gb2xkLmxhc3QoKQogICAgICAgIHZhbCBzdW1tYXJpemVkQ291bnQgPSBjbGVhbi5pbmRleE9mTGFzdCB7IGl0LmlkID09IGxhc3RTdW1tYXJpemVkLmlkIH0KICAgICAgICAgICAgLnRha2VJZiB7IGl0ID49IDAgfQogICAgICAgICAgICA/LnBsdXMoMSkKICAgICAgICAgICAgPzogY2xlYW4uc2l6ZQogICAgICAgIHZhbCByYXdTdW1tYXJ5ID0gQWlDb250ZXh0U3VtbWFyeSgKICAgICAgICAgICAgc3VtbWFyeSA9IHN1bW1hcnlUZXh0LAogICAgICAgICAgICBzb3VyY2VNZXNzYWdlQ291bnQgPSBzdW1tYXJpemVkQ291bnQsCiAgICAgICAgICAgIHNvdXJjZUNoYXJzID0gY2xlYW4uc3VtT2YgeyBpdC5jb250ZW50Lmxlbmd0aCB9LAogICAgICAgICAgICBzdW1tYXJ5Q2hhcnMgPSBzdW1tYXJ5VGV4dC5sZW5ndGgsCiAgICAgICAgICAgIGxhc3RNZXNzYWdlSWQgPSBsYXN0U3VtbWFyaXplZC5pZCwKICAgICAgICAgICAgbGFzdE1lc3NhZ2VDcmVhdGVkQXQgPSBsYXN0U3VtbWFyaXplZC5jcmVhdGVkQXQKICAgICAgICApCiAgICAgICAgdmFsIHN1bW1hcnkgPSBmaXRTdW1tYXJ5KHJhd1N1bW1hcnksIHN1bW1hcnlCdWRnZXQsIHVzYWJsZUxpbWl0KQogICAgICAgIHZhbCBmaXR0ZWRSZWNlbnQgPSBmaXRNZXNzYWdlcyhyZWNlbnQsIHVzYWJsZUxpbWl0IC0gZXN0aW1hdGVUb2tlbnMoc3VtbWFyeS5zdW1tYXJ5KSkKICAgICAgICB2YWwgcHJlcGFyZWRUb2tlbnMgPSBlc3RpbWF0ZU1lc3NhZ2VzVG9rZW5zKGZpdHRlZFJlY2VudCkgKyBlc3RpbWF0ZVRva2VucyhzdW1tYXJ5LnN1bW1hcnkpCiAgICAgICAgcmV0dXJuIFByZXBhcmVkQ29udGV4dCgKICAgICAgICAgICAgZml0dGVkUmVjZW50LAogICAgICAgICAgICBzdW1tYXJ5LndpdGhUb2tlblN0YXRzKGZpdHRlZFJlY2VudCwgcHJlcGFyZWRUb2tlbnMsIGxpbWl0KSwKICAgICAgICAgICAgdHJ1ZSwKICAgICAgICAgICAgcHJlcGFyZWRUb2tlbnMsCiAgICAgICAgICAgIGxpbWl0CiAgICAgICAgKQogICAgfQoKICAgIGZ1biBlc3RpbWF0ZU1lc3NhZ2VzVG9rZW5zKG1lc3NhZ2VzOiBMaXN0PEFpQ2hhdE1lc3NhZ2U+KTogSW50IHsKICAgICAgICByZXR1cm4gbWVzc2FnZXMuc3VtT2YgeyBlc3RpbWF0ZVRva2VucyhpdC5jb250ZW50KSArIDggfQogICAgfQoKICAgIGZ1biBlc3RpbWF0ZVRva2Vucyh0ZXh0OiBTdHJpbmcpOiBJbnQgewogICAgICAgIGlmICh0ZXh0LmlzQmxhbmsoKSkgcmV0dXJuIDAKICAgICAgICB2YXIgYXNjaWkgPSAwCiAgICAgICAgdmFyIG5vbkFzY2lpID0gMAogICAgICAgIHRleHQuZm9yRWFjaCB7IGNoYXIgLT4gaWYgKGNoYXIuY29kZSA8PSAweDdmKSBhc2NpaSsrIGVsc2Ugbm9uQXNjaWkrKyB9CiAgICAgICAgcmV0dXJuIChhc2NpaSAvIDQpICsgbm9uQXNjaWkgKyAxCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYnVpbGRTdW1tYXJ5KAogICAgICAgIHByZXZpb3VzU3VtbWFyeTogQWlDb250ZXh0U3VtbWFyeT8sCiAgICAgICAgb2xkTWVzc2FnZXM6IExpc3Q8QWlDaGF0TWVzc2FnZT4sCiAgICAgICAgbWF4Q2hhcnM6IEludAogICAgKTogU3RyaW5nIHsKICAgICAgICBpZiAobWF4Q2hhcnMgPD0gMCkgcmV0dXJuICIiCiAgICAgICAgdmFsIGxpbmVzID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICBwcmV2aW91c1N1bW1hcnk/LnN1bW1hcnk/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9Py5sZXQgewogICAgICAgICAgICBsaW5lcyArPSAiRXhpc3Rpbmcgc3VtbWFyeToiCiAgICAgICAgICAgIGxpbmVzICs9IGl0CiAgICAgICAgfQogICAgICAgIGxpbmVzICs9ICJDb25kZW5zZWQgY29udmVyc2F0aW9uIGZhY3RzOiIKICAgICAgICBvbGRNZXNzYWdlcy5mb3JFYWNoIHsgbWVzc2FnZSAtPgogICAgICAgICAgICB2YWwgcm9sZSA9IGlmIChtZXNzYWdlLnJvbGUgPT0gQWlDaGF0TWVzc2FnZS5Sb2xlLlVTRVIpICJVc2VyIiBlbHNlICJBc3Npc3RhbnQiCiAgICAgICAgICAgIHZhbCBjb250ZW50ID0gbWVzc2FnZS5jb250ZW50LnJlcGxhY2UoUmVnZXgoIlxccysiKSwgIiAiKS50cmltKCkudGFrZSg5MDApCiAgICAgICAgICAgIGlmIChjb250ZW50LmlzTm90QmxhbmsoKSkgbGluZXMgKz0gIi0gJHJvbGU6ICRjb250ZW50IgogICAgICAgIH0KICAgICAgICB2YWwgam9pbmVkID0gbGluZXMuam9pblRvU3RyaW5nKCJcbiIpCiAgICAgICAgcmV0dXJuIGlmIChqb2luZWQubGVuZ3RoIDw9IG1heENoYXJzKSBqb2luZWQgZWxzZSBqb2luZWQudGFrZUxhc3QobWF4Q2hhcnMpLnRyaW1TdGFydCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3VtbWFyeUVuZEluZGV4KG1lc3NhZ2VzOiBMaXN0PEFpQ2hhdE1lc3NhZ2U+LCBzdW1tYXJ5OiBBaUNvbnRleHRTdW1tYXJ5Pyk6IEludCB7CiAgICAgICAgaWYgKHN1bW1hcnk/LmlzVmFsaWQgIT0gdHJ1ZSkgcmV0dXJuIC0xCiAgICAgICAgc3VtbWFyeS5sYXN0TWVzc2FnZUlkLnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9Py5sZXQgeyBpZCAtPgogICAgICAgICAgICBtZXNzYWdlcy5pbmRleE9mTGFzdCB7IGl0LmlkID09IGlkIH0udGFrZUlmIHsgaXQgPj0gMCB9Py5sZXQgeyByZXR1cm4gaXQgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gKHN1bW1hcnkuc291cmNlTWVzc2FnZUNvdW50IC0gMSkuY29lcmNlSW4oLTEsIG1lc3NhZ2VzLmxhc3RJbmRleCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBmaXRNZXNzYWdlcyhtZXNzYWdlczogTGlzdDxBaUNoYXRNZXNzYWdlPiwgdG9rZW5CdWRnZXQ6IEludCk6IExpc3Q8QWlDaGF0TWVzc2FnZT4gewogICAgICAgIHZhbCBidWRnZXQgPSB0b2tlbkJ1ZGdldC5jb2VyY2VBdExlYXN0KDApCiAgICAgICAgaWYgKGJ1ZGdldCA8PSA4KSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICB2YWwgcmVzdWx0ID0gQXJyYXlEZXF1ZTxBaUNoYXRNZXNzYWdlPigpCiAgICAgICAgdmFyIHVzZWQgPSAwCiAgICAgICAgbWVzc2FnZXMuYXNSZXZlcnNlZCgpLmZvckVhY2ggeyBtZXNzYWdlIC0+CiAgICAgICAgICAgIHZhbCB0b2tlbnMgPSBlc3RpbWF0ZVRva2VucyhtZXNzYWdlLmNvbnRlbnQpICsgOAogICAgICAgICAgICBpZiAodXNlZCArIHRva2VucyA8PSBidWRnZXQpIHsKICAgICAgICAgICAgICAgIHJlc3VsdC5hZGRGaXJzdChtZXNzYWdlKQogICAgICAgICAgICAgICAgdXNlZCArPSB0b2tlbnMKICAgICAgICAgICAgfSBlbHNlIGlmIChyZXN1bHQuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICB2YWwgbWF4Q2hhcnMgPSAoKGJ1ZGdldCAtIDgpLmNvZXJjZUF0TGVhc3QoMSkgKiBDSEFSU19QRVJfVE9LRU4pCiAgICAgICAgICAgICAgICByZXN1bHQuYWRkRmlyc3QobWVzc2FnZS5jb3B5KGNvbnRlbnQgPSBtZXNzYWdlLmNvbnRlbnQudGFrZUxhc3QobWF4Q2hhcnMpKSkKICAgICAgICAgICAgICAgIHJldHVybiByZXN1bHQudG9MaXN0KCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHJldHVybiByZXN1bHQudG9MaXN0KCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0LnRvTGlzdCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZml0U3VtbWFyeShzdW1tYXJ5OiBBaUNvbnRleHRTdW1tYXJ5LCB0b2tlbkJ1ZGdldDogSW50LCBsaW1pdFRva2VuczogSW50KTogQWlDb250ZXh0U3VtbWFyeSB7CiAgICAgICAgdmFsIGJ1ZGdldCA9IHRva2VuQnVkZ2V0LmNvZXJjZUF0TGVhc3QoMCkKICAgICAgICBpZiAoYnVkZ2V0IDw9IDAgfHwgc3VtbWFyeS5zdW1tYXJ5LmlzQmxhbmsoKSkgewogICAgICAgICAgICByZXR1cm4gc3VtbWFyeS5jb3B5KHN1bW1hcnkgPSAiIiwgc3VtbWFyeUNoYXJzID0gMCwgc3VtbWFyeVRva2VucyA9IDAsIGxpbWl0VG9rZW5zID0gbGltaXRUb2tlbnMpCiAgICAgICAgfQogICAgICAgIHZhbCBmaXR0ZWRUZXh0ID0gaWYgKGVzdGltYXRlVG9rZW5zKHN1bW1hcnkuc3VtbWFyeSkgPD0gYnVkZ2V0KSB7CiAgICAgICAgICAgIHN1bW1hcnkuc3VtbWFyeQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHN1bW1hcnkuc3VtbWFyeS50YWtlTGFzdCgoYnVkZ2V0ICogQ0hBUlNfUEVSX1RPS0VOKS5jb2VyY2VBdExlYXN0KDEpKS50cmltU3RhcnQoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gc3VtbWFyeS5jb3B5KAogICAgICAgICAgICBzdW1tYXJ5ID0gZml0dGVkVGV4dCwKICAgICAgICAgICAgc3VtbWFyeUNoYXJzID0gZml0dGVkVGV4dC5sZW5ndGgsCiAgICAgICAgICAgIHN1bW1hcnlUb2tlbnMgPSBlc3RpbWF0ZVRva2VucyhmaXR0ZWRUZXh0KSwKICAgICAgICAgICAgbGltaXRUb2tlbnMgPSBsaW1pdFRva2VucwogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBBaUNvbnRleHRTdW1tYXJ5LndpdGhUb2tlblN0YXRzKAogICAgICAgIHJlY2VudE1lc3NhZ2VzOiBMaXN0PEFpQ2hhdE1lc3NhZ2U+LAogICAgICAgIHByZXBhcmVkVG9rZW5zOiBJbnQsCiAgICAgICAgbGltaXRUb2tlbnM6IEludAogICAgKTogQWlDb250ZXh0U3VtbWFyeSB7CiAgICAgICAgcmV0dXJuIGNvcHkoCiAgICAgICAgICAgIHN1bW1hcnlUb2tlbnMgPSBlc3RpbWF0ZVRva2VucyhzdW1tYXJ5KSwKICAgICAgICAgICAgcmVjZW50VG9rZW5zID0gZXN0aW1hdGVNZXNzYWdlc1Rva2VucyhyZWNlbnRNZXNzYWdlcyksCiAgICAgICAgICAgIHByZXBhcmVkVG9rZW5zID0gcHJlcGFyZWRUb2tlbnMsCiAgICAgICAgICAgIGxpbWl0VG9rZW5zID0gbGltaXRUb2tlbnMKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.help.ai
+
+import io.legado.app.help.config.AppConfig
+import io.legado.app.ui.main.ai.AiChatMessage
+import io.legado.app.ui.main.ai.AiContextSummary
+
+object AiContextManager {
+    private const val CHARS_PER_TOKEN = 3
+    private const val RECENT_MESSAGE_COUNT = 10
+    private const val COMPRESS_TRIGGER_PERCENT = 90
+    private const val TARGET_PERCENT = 35
+    private const val MAX_SUMMARY_CHARS = 32_000
+
+    data class PreparedContext(
+        val messages: List<AiChatMessage>,
+        val summary: AiContextSummary?,
+        val compressed: Boolean,
+        val inputTokens: Int,
+        val limitTokens: Int
+    )
+
+    fun prepare(
+        messages: List<AiChatMessage>,
+        previousSummary: AiContextSummary?,
+        reserveTokens: Int = 0
+    ): PreparedContext {
+        val clean = messages.filterNot { it.pending }.filter { it.content.isNotBlank() }
+        if (!AppConfig.aiContextCompressionEnabled) {
+            val estimated = estimateMessagesTokens(clean)
+            return PreparedContext(clean, null, false, estimated, AppConfig.aiContextWindowTokens)
+        }
+        val limit = AppConfig.aiContextWindowTokens
+        val usableLimit = (limit - reserveTokens).coerceAtLeast(0)
+        val summaryBudget = (usableLimit * TARGET_PERCENT / 100).coerceAtLeast(0)
+        val summaryEndIndex = summaryEndIndex(clean, previousSummary)
+        val activeSummary = previousSummary
+            ?.takeIf { it.isValid && summaryEndIndex >= 0 }
+            ?.let { fitSummary(it, summaryBudget, usableLimit) }
+        val unsummarized = if (summaryEndIndex >= 0) clean.drop(summaryEndIndex + 1) else clean
+        val estimated = estimateMessagesTokens(unsummarized) + estimateTokens(activeSummary?.summary.orEmpty())
+        if (estimated < usableLimit * COMPRESS_TRIGGER_PERCENT / 100) {
+            val fitted = fitMessages(unsummarized, usableLimit - estimateTokens(activeSummary?.summary.orEmpty()))
+            val preparedTokens = estimateMessagesTokens(fitted) + estimateTokens(activeSummary?.summary.orEmpty())
+            return PreparedContext(
+                fitted,
+                activeSummary?.withTokenStats(fitted, preparedTokens, limit),
+                false,
+                preparedTokens,
+                limit
+            )
+        }
+        val recent = unsummarized.takeLast(RECENT_MESSAGE_COUNT)
+        val old = unsummarized.dropLast(recent.size)
+        if (old.isEmpty()) {
+            val fitted = fitMessages(recent, usableLimit - estimateTokens(activeSummary?.summary.orEmpty()))
+            val preparedTokens = estimateMessagesTokens(fitted) + estimateTokens(activeSummary?.summary.orEmpty())
+            return PreparedContext(
+                fitted,
+                activeSummary?.withTokenStats(fitted, preparedTokens, limit),
+                false,
+                preparedTokens,
+                limit
+            )
+        }
+        val targetSummaryChars = (summaryBudget * CHARS_PER_TOKEN)
+            .coerceAtMost(MAX_SUMMARY_CHARS)
+        val summaryText = buildSummary(activeSummary, old, targetSummaryChars)
+        val lastSummarized = old.last()
+        val summarizedCount = clean.indexOfLast { it.id == lastSummarized.id }
+            .takeIf { it >= 0 }
+            ?.plus(1)
+            ?: clean.size
+        val rawSummary = AiContextSummary(
+            summary = summaryText,
+            sourceMessageCount = summarizedCount,
+            sourceChars = clean.sumOf { it.content.length },
+            summaryChars = summaryText.length,
+            lastMessageId = lastSummarized.id,
+            lastMessageCreatedAt = lastSummarized.createdAt
+        )
+        val summary = fitSummary(rawSummary, summaryBudget, usableLimit)
+        val fittedRecent = fitMessages(recent, usableLimit - estimateTokens(summary.summary))
+        val preparedTokens = estimateMessagesTokens(fittedRecent) + estimateTokens(summary.summary)
+        return PreparedContext(
+            fittedRecent,
+            summary.withTokenStats(fittedRecent, preparedTokens, limit),
+            true,
+            preparedTokens,
+            limit
+        )
+    }
+
+    fun estimateMessagesTokens(messages: List<AiChatMessage>): Int {
+        return messages.sumOf { estimateTokens(it.content) + 8 }
+    }
+
+    fun estimateTokens(text: String): Int {
+        if (text.isBlank()) return 0
+        var ascii = 0
+        var nonAscii = 0
+        text.forEach { char -> if (char.code <= 0x7f) ascii++ else nonAscii++ }
+        return (ascii / 4) + nonAscii + 1
+    }
+
+    private fun buildSummary(
+        previousSummary: AiContextSummary?,
+        oldMessages: List<AiChatMessage>,
+        maxChars: Int
+    ): String {
+        if (maxChars <= 0) return ""
+        val lines = mutableListOf<String>()
+        previousSummary?.summary?.takeIf { it.isNotBlank() }?.let {
+            lines += "Existing summary:"
+            lines += it
+        }
+        lines += "Condensed conversation facts:"
+        oldMessages.forEach { message ->
+            val role = if (message.role == AiChatMessage.Role.USER) "User" else "Assistant"
+            val content = message.content.replace(Regex("\\s+"), " ").trim().take(900)
+            if (content.isNotBlank()) lines += "- $role: $content"
+        }
+        val joined = lines.joinToString("\n")
+        return if (joined.length <= maxChars) joined else joined.takeLast(maxChars).trimStart()
+    }
+
+    private fun summaryEndIndex(messages: List<AiChatMessage>, summary: AiContextSummary?): Int {
+        if (summary?.isValid != true) return -1
+        summary.lastMessageId.takeIf { it.isNotBlank() }?.let { id ->
+            messages.indexOfLast { it.id == id }.takeIf { it >= 0 }?.let { return it }
+        }
+        return (summary.sourceMessageCount - 1).coerceIn(-1, messages.lastIndex)
+    }
+
+    private fun fitMessages(messages: List<AiChatMessage>, tokenBudget: Int): List<AiChatMessage> {
+        val budget = tokenBudget.coerceAtLeast(0)
+        if (budget <= 8) return emptyList()
+        val result = ArrayDeque<AiChatMessage>()
+        var used = 0
+        messages.asReversed().forEach { message ->
+            val tokens = estimateTokens(message.content) + 8
+            if (used + tokens <= budget) {
+                result.addFirst(message)
+                used += tokens
+            } else if (result.isEmpty()) {
+                val maxChars = ((budget - 8).coerceAtLeast(1) * CHARS_PER_TOKEN)
+                result.addFirst(message.copy(content = message.content.takeLast(maxChars)))
+                return result.toList()
+            } else {
+                return result.toList()
+            }
+        }
+        return result.toList()
+    }
+
+    private fun fitSummary(summary: AiContextSummary, tokenBudget: Int, limitTokens: Int): AiContextSummary {
+        val budget = tokenBudget.coerceAtLeast(0)
+        if (budget <= 0 || summary.summary.isBlank()) {
+            return summary.copy(summary = "", summaryChars = 0, summaryTokens = 0, limitTokens = limitTokens)
+        }
+        val fittedText = if (estimateTokens(summary.summary) <= budget) {
+            summary.summary
+        } else {
+            summary.summary.takeLast((budget * CHARS_PER_TOKEN).coerceAtLeast(1)).trimStart()
+        }
+        return summary.copy(
+            summary = fittedText,
+            summaryChars = fittedText.length,
+            summaryTokens = estimateTokens(fittedText),
+            limitTokens = limitTokens
+        )
+    }
+
+    private fun AiContextSummary.withTokenStats(
+        recentMessages: List<AiChatMessage>,
+        preparedTokens: Int,
+        limitTokens: Int
+    ): AiContextSummary {
+        return copy(
+            summaryTokens = estimateTokens(summary),
+            recentTokens = estimateMessagesTokens(recentMessages),
+            preparedTokens = preparedTokens,
+            limitTokens = limitTokens
+        )
+    }
+}

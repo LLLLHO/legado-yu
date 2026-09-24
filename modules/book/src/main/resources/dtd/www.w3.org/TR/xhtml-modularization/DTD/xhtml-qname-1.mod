@@ -1,1 +1,224 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KICAgIDwhLS0gWEhUTUwgUW5hbWUgTW9kdWxlICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CiAgICA8IS0tIGZpbGU6IHhodG1sLXFuYW1lLTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDA1IFczQyAoTUlULCBFUkNJTSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLXFuYW1lLTEubW9kLHYgMS4xIDIwMTAvMDcvMjkgMTM6NDI6NDggYmVydGFpbHMgRXhwICQgU01JCgogICAgICAgICBUaGlzIERURCBtb2R1bGUgaXMgaWRlbnRpZmllZCBieSB0aGUgUFVCTElDIGFuZCBTWVNURU0gaWRlbnRpZmllcnM6CgogICAgICAgICAgIFBVQkxJQyAiLS8vVzNDLy9FTlRJVElFUyBYSFRNTCBRdWFsaWZpZWQgTmFtZXMgMS4wLy9FTiIKICAgICAgICAgICBTWVNURU0gImh0dHA6Ly93d3cudzMub3JnL01hcmtVcC9EVEQveGh0bWwtcW5hbWUtMS5tb2QiCgogICAgICAgICBSZXZpc2lvbnM6CiAgICAgICAgICAgIzIwMDAtMTAtMjI6IGFkZGVkIHFuYW1lIGRlY2xhcmF0aW9ucyBmb3IgcnVieSBlbGVtZW50cwogICAgICAgICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tIFhIVE1MIFFuYW1lIChRdWFsaWZpZWQgTmFtZSkgTW9kdWxlCgogICAgICAgICBUaGlzIG1vZHVsZSBpcyBjb250YWluZWQgaW4gdHdvIHBhcnRzLCBsYWJlbGVkIFNlY3Rpb24gJ0EnIGFuZCAnQic6CgogICAgICAgICAgIFNlY3Rpb24gQSBkZWNsYXJlcyBwYXJhbWV0ZXIgZW50aXRpZXMgdG8gc3VwcG9ydCBuYW1lc3BhY2UtCiAgICAgICAgICAgcXVhbGlmaWVkIG5hbWVzLCBuYW1lc3BhY2UgZGVjbGFyYXRpb25zLCBhbmQgbmFtZSBwcmVmaXhpbmcKICAgICAgICAgICBmb3IgWEhUTUwgYW5kIGV4dGVuc2lvbnMuCgogICAgICAgICAgIFNlY3Rpb24gQiBkZWNsYXJlcyBwYXJhbWV0ZXIgZW50aXRpZXMgdXNlZCB0byBwcm92aWRlCiAgICAgICAgICAgbmFtZXNwYWNlLXF1YWxpZmllZCBuYW1lcyBmb3IgYWxsIFhIVE1MIGVsZW1lbnQgdHlwZXM6CgogICAgICAgICAgICAgJWFwcGxldC5xbmFtZTsgICB0aGUgeG1sbnMtcXVhbGlmaWVkIG5hbWUgZm9yIDxhcHBsZXQ+CiAgICAgICAgICAgICAlYmFzZS5xbmFtZTsgICAgIHRoZSB4bWxucy1xdWFsaWZpZWQgbmFtZSBmb3IgPGJhc2U+CiAgICAgICAgICAgICAuLi4KCiAgICAgICAgIFhIVE1MIGV4dGVuc2lvbnMgd291bGQgY3JlYXRlIGEgbW9kdWxlIHNpbWlsYXIgdG8gdGhpcyBvbmUuCiAgICAgICAgIEluY2x1ZGVkIGluIHRoZSBYSFRNTCBkaXN0cmlidXRpb24gaXMgYSB0ZW1wbGF0ZSBtb2R1bGUKICAgICAgICAgKCd0ZW1wbGF0ZS1xbmFtZS0xLm1vZCcpIHN1aXRhYmxlIGZvciB0aGlzIHB1cnBvc2UuCiAgICAtLT4KCiAgICA8IS0tIFNlY3Rpb24gQTogWEhUTUwgWE1MIE5hbWVzcGFjZSBGcmFtZXdvcmsgOjo6Ojo6Ojo6Ojo6Ojo6Ojo6OjogLS0+CgogICAgPCEtLSAxLiBEZWNsYXJlIGEgJVhIVE1MLnByZWZpeGVkOyBjb25kaXRpb25hbCBzZWN0aW9uIGtleXdvcmQsIHVzZWQKICAgICAgICAgICAgdG8gYWN0aXZhdGUgbmFtZXNwYWNlIHByZWZpeGluZy4gVGhlIGRlZmF1bHQgdmFsdWUgc2hvdWxkCiAgICAgICAgICAgIGluaGVyaXQgJyVOUy5wcmVmaXhlZDsnIGZyb20gdGhlIERURCBkcml2ZXIsIHNvIHRoYXQgdW5sZXNzCiAgICAgICAgICAgIG92ZXJyaWRkZW4sIHRoZSBkZWZhdWx0IGJlaGF2aW91ciBmb2xsb3dzIHRoZSBvdmVyYWxsIERURAogICAgICAgICAgICBwcmVmaXhpbmcgc2NoZW1lLgogICAgLS0+CiAgICA8IUVOVElUWSAlIE5TLnByZWZpeGVkICJJR05PUkUiID48IUVOVElUWSAlIFhIVE1MLnByZWZpeGVkICIlTlMucHJlZml4ZWQ7IiA+CgogICAgPCEtLSBCeSBkZWZhdWx0LCB3ZSBhbHdheXMgcGVybWl0IFhIVE1MIGF0dHJpYnV0ZSBjb2xsZWN0aW9ucyB0byBoYXZlCiAgICAgICAgIG5hbWVzcGFjZS1xdWFsaWZpZWQgcHJlZml4ZXMgYXMgd2VsbC4KICAgIC0tPgogICAgPCFFTlRJVFkgJSBYSFRNTC5nbG9iYWwuYXR0cnMucHJlZml4ZWQgIklOQ0xVREUiID48IS0tIEJ5IGRlZmF1bHQsIHdlIGFsbG93IHRoZSBYTUwgU2NoZW1hIGF0dHJpYnV0ZXMgb24gdGhlIHJvb3QKICAgICBlbGVtZW50LgotLT4KICAgIDwhRU5USVRZICUgWEhUTUwueHNpLmF0dHJzICJJTkNMVURFIiA+CgogICAgPCEtLSAyLiBEZWNsYXJlIGEgcGFyYW1ldGVyIGVudGl0eSAoZWcuLCAlWEhUTUwueG1sbnM7KSBjb250YWluaW5nCiAgICAgICAgICAgIHRoZSBVUkkgcmVmZXJlbmNlIHVzZWQgdG8gaWRlbnRpZnkgdGhlIFhIVE1MIG5hbWVzcGFjZToKICAgIC0tPgogICAgPCFFTlRJVFkgJSBYSFRNTC54bWxucyAgImh0dHA6Ly93d3cudzMub3JnLzE5OTkveGh0bWwiID4KCiAgICA8IS0tIDMuIERlY2xhcmUgcGFyYW1ldGVyIGVudGl0aWVzIChlZy4sICVYSFRNTC5wcmVmaXg7KSBjb250YWluaW5nCiAgICAgICAgICAgIHRoZSBkZWZhdWx0IG5hbWVzcGFjZSBwcmVmaXggc3RyaW5nKHMpIHRvIHVzZSB3aGVuIHByZWZpeGluZwogICAgICAgICAgICBpcyBlbmFibGVkLiBUaGlzIG1heSBiZSBvdmVycmlkZGVuIGluIHRoZSBEVEQgZHJpdmVyIG9yIHRoZQogICAgICAgICAgICBpbnRlcm5hbCBzdWJzZXQgb2YgYW4gZG9jdW1lbnQgaW5zdGFuY2UuIElmIG5vIGRlZmF1bHQgcHJlZml4CiAgICAgICAgICAgIGlzIGRlc2lyZWQsIHRoaXMgbWF5IGJlIGRlY2xhcmVkIGFzIGFuIGVtcHR5IHN0cmluZy4KCiAgICAgICAgIE5PVEU6IEFzIHNwZWNpZmllZCBpbiBbWE1MTkFNRVNdLCB0aGUgbmFtZXNwYWNlIHByZWZpeCBzZXJ2ZXMKICAgICAgICAgYXMgYSBwcm94eSBmb3IgdGhlIFVSSSByZWZlcmVuY2UsIGFuZCBpcyBub3QgaW4gaXRzZWxmIHNpZ25pZmljYW50LgogICAgLS0+CiAgICA8IUVOVElUWSAlIFhIVE1MLnByZWZpeCAgInhodG1sIiA+CgogICAgPCEtLSA0LiBEZWNsYXJlIHBhcmFtZXRlciBlbnRpdGllcyAoZWcuLCAlWEhUTUwucGZ4OykgY29udGFpbmluZyB0aGUKICAgICAgICAgICAgY29sb25pemVkIHByZWZpeChlcykgKGVnLiwgJyVYSFRNTC5wcmVmaXg7OicpIHVzZWQgd2hlbgogICAgICAgICAgICBwcmVmaXhpbmcgaXMgYWN0aXZlLCBhbiBlbXB0eSBzdHJpbmcgd2hlbiBpdCBpcyBub3QuCiAgICAtLT4KICAgIDwhWyVYSFRNTC5wcmVmaXhlZDtbPCFFTlRJVFkgJSBYSFRNTC5wZnggICIlWEhUTUwucHJlZml4OzoiID5dXT48IUVOVElUWSAlIFhIVE1MLnBmeCAgIiIgPgoKICAgIDwhLS0gZGVjbGFyZSBxdWFsaWZpZWQgbmFtZSBleHRlbnNpb25zIGhlcmUgLi4uLi4uLi4uLi4uIC0tPgogICAgPCFFTlRJVFkgJSB4aHRtbC1xbmFtZS1leHRyYS5tb2QgIiIgPiV4aHRtbC1xbmFtZS1leHRyYS5tb2Q7CgogICAgPCEtLSA1LiBUaGUgcGFyYW1ldGVyIGVudGl0eSAlWEhUTUwueG1sbnMuZXh0cmEuYXR0cmliOyBtYXkgYmUKICAgICAgICAgICAgcmVkZWNsYXJlZCB0byBjb250YWluIGFueSBub24tWEhUTUwgbmFtZXNwYWNlIGRlY2xhcmF0aW9uCiAgICAgICAgICAgIGF0dHJpYnV0ZXMgZm9yIG5hbWVzcGFjZXMgZW1iZWRkZWQgaW4gWEhUTUwuIFRoZSBkZWZhdWx0CiAgICAgICAgICAgIGlzIGFuIGVtcHR5IHN0cmluZy4gIFhMaW5rIHNob3VsZCBiZSBpbmNsdWRlZCBoZXJlIGlmIHVzZWQKICAgICAgICAgICAgaW4gdGhlIERURC4KICAgIC0tPgogICAgPCFFTlRJVFkgJSBYSFRNTC54bWxucy5leHRyYS5hdHRyaWIgIiIgPgoKICAgIDwhLS0gVGhlIHJlbWFpbmRlciBvZiBTZWN0aW9uIEEgaXMgb25seSBmb2xsb3dlZCBpbiBYSFRNTCwgbm90IGV4dGVuc2lvbnMuIC0tPgoKICAgIDwhLS0gRGVjbGFyZSBhIHBhcmFtZXRlciBlbnRpdHkgJU5TLmRlY2wuYXR0cmliOyBjb250YWluaW5nCiAgICAgICAgIGFsbCBYTUwgTmFtZXNwYWNlIGRlY2xhcmF0aW9ucyB1c2VkIGluIHRoZSBEVEQsIHBsdXMgdGhlCiAgICAgICAgIHhtbG5zIGRlY2xhcmF0aW9uIGZvciBYSFRNTCwgaXRzIGZvcm0gZGVwZW5kZW50IG9uIHdoZXRoZXIKICAgICAgICAgcHJlZml4aW5nIGlzIGFjdGl2ZS4KICAgIC0tPgogICAgPCFFTlRJVFkgJSBYSFRNTC54bWxucy5hdHRyaWIucHJlZml4ZWQieG1sbnM6JVhIVE1MLnByZWZpeDsgICVVUkkuZGF0YXR5cGU7ICAgI0ZJWEVEICclWEhUTUwueG1sbnM7JyI+PCFbJVhIVE1MLnByZWZpeGVkO1s8IUVOVElUWSAlIE5TLmRlY2wuYXR0cmliIiVYSFRNTC54bWxucy5hdHRyaWIucHJlZml4ZWQ7CiAgICAgICVYSFRNTC54bWxucy5leHRyYS5hdHRyaWI7Ij5dXT48IUVOVElUWSAlIE5TLmRlY2wuYXR0cmliIiVYSFRNTC54bWxucy5leHRyYS5hdHRyaWI7Ij4KCiAgICA8IS0tIERlY2xhcmUgYSBwYXJhbWV0ZXIgZW50aXR5ICVYU0kucHJlZml4IGFzIGEgcHJlZml4IHRvIHVzZSBmb3IgWE1MCiAgICAgICAgIFNjaGVtYSBJbnN0YW5jZSBhdHRyaWJ1dGVzLgogICAgLS0+CiAgICA8IUVOVElUWSAlIFhTSS5wcmVmaXggInhzaSIgPgoKICAgIDwhRU5USVRZICUgWFNJLnhtbG5zICJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgPgoKICAgIDwhLS0gRGVjbGFyZSBhIHBhcmFtZXRlciBlbnRpdHkgJVhTSS54bWxucy5hdHRyaWIgYXMgc3VwcG9ydCBmb3IgdGhlCiAgICAgICAgIHNjaGVtYUxvY2F0aW9uIGF0dHJpYnV0ZSwgc2luY2UgdGhpcyBpcyBsZWdhbCB0aHJvdWdob3V0IHRoZSBEVEQuCiAgICAtLT4KICAgIDwhRU5USVRZICUgWFNJLnhtbG5zLmF0dHJpYiJ4bWxuczolWFNJLnByZWZpeDsgICVVUkkuZGF0YXR5cGU7ICAgI0ZJWEVEICclWFNJLnhtbG5zOyciID4KCiAgICA8IS0tIFRoaXMgaXMgYSBwbGFjZWhvbGRlciBmb3IgZnV0dXJlIFhMaW5rIHN1cHBvcnQuCiAgICAtLT4KICAgIDwhRU5USVRZICUgWExJTksueG1sbnMuYXR0cmliICIiID4KCiAgICA8IS0tIFRoaXMgaXMgdGhlIGF0dHJpYnV0ZSBmb3IgdGhlIFhNTCBTY2hlbWEgbmFtZXNwYWNlIC0gWEhUTUwKICAgICAgICAgTW9kdWxhcml6YXRpb24gaXMgYWxzbyBleHByZXNzZWQgaW4gWE1MIFNjaGVtYSwgYW5kIGl0IG5lZWRzIHRvCiAgICAgICAgIGJlIGxlZ2FsIHRvIGRlY2xhcmUgdGhlIFhNTCBTY2hlbWEgbmFtZXNwYWNlIGFuZCB0aGUKICAgICAgICAgc2NoZW1hTG9jYXRpb24gYXR0cmlidXRlIG9uIHRoZSByb290IGVsZW1lbnQgb2YgWEhUTUwgZmFtaWx5CiAgICAgICAgIGRvY3VtZW50cy4KICAgIC0tPgogICAgPCFbJVhIVE1MLnhzaS5hdHRycztbPCFFTlRJVFkgJSBYU0kucHJlZml4ICJ4c2kiID48IUVOVElUWSAlIFhTSS5wZnggIiVYU0kucHJlZml4OzoiID48IUVOVElUWSAlIFhTSS54bWxucyAiaHR0cDovL3d3dy53My5vcmcvMjAwMS9YTUxTY2hlbWEtaW5zdGFuY2UiID4KCiAgICAgICAgPCFFTlRJVFkgJSBYU0kueG1sbnMuYXR0cmliInhtbG5zOiVYU0kucHJlZml4OyAgJVVSSS5kYXRhdHlwZTsgICAgI0ZJWEVEICclWFNJLnhtbG5zOyciPl1dPjwhRU5USVRZICUgWFNJLnByZWZpeCAiIiA+PCFFTlRJVFkgJSBYU0kucGZ4ICIiID48IUVOVElUWSAlIFhTSS54bWxucy5hdHRyaWIgIiIgPgoKCiAgICA8IS0tIERlY2xhcmUgYSBwYXJhbWV0ZXIgZW50aXR5ICVOUy5kZWNsLmF0dHJpYjsgY29udGFpbmluZyBhbGwKICAgICAgICAgWE1MIG5hbWVzcGFjZSBkZWNsYXJhdGlvbiBhdHRyaWJ1dGVzIHVzZWQgYnkgWEhUTUwsIGluY2x1ZGluZwogICAgICAgICBhIGRlZmF1bHQgeG1sbnMgYXR0cmlidXRlIHdoZW4gcHJlZml4aW5nIGlzIGluYWN0aXZlLgogICAgLS0+CiAgICA8IVslWEhUTUwucHJlZml4ZWQ7WzwhRU5USVRZICUgWEhUTUwueG1sbnMuYXR0cmliIiVOUy5kZWNsLmF0dHJpYjsKICAgICAgJVhTSS54bWxucy5hdHRyaWI7CiAgICAgICVYTElOSy54bWxucy5hdHRyaWI7Ij5dXT48IUVOVElUWSAlIFhIVE1MLnhtbG5zLmF0dHJpYiJ4bWxucyAgICAgICAgJVVSSS5kYXRhdHlwZTsgICAgICAgICAgICNGSVhFRCAnJVhIVE1MLnhtbG5zOycKICAgICAgJU5TLmRlY2wuYXR0cmliOwogICAgICAlWFNJLnhtbG5zLmF0dHJpYjsKICAgICAgJVhMSU5LLnhtbG5zLmF0dHJpYjsiPgoKICAgIDwhLS0gcGxhY2Vob2xkZXIgZm9yIHF1YWxpZmllZCBuYW1lIHJlZGVjbGFyYXRpb25zIC0tPgogICAgPCFFTlRJVFkgJSB4aHRtbC1xbmFtZS5yZWRlY2wgIiIgPiV4aHRtbC1xbmFtZS5yZWRlY2w7CgogICAgPCEtLSBTZWN0aW9uIEI6IFhIVE1MIFF1YWxpZmllZCBOYW1lcyA6Ojo6Ojo6Ojo6Ojo6Ojo6Ojo6Ojo6Ojo6Ojo6OiAtLT4KCiAgICA8IS0tIDYuIFRoaXMgc2VjdGlvbiBkZWNsYXJlcyBwYXJhbWV0ZXIgZW50aXRpZXMgdXNlZCB0byBwcm92aWRlCiAgICAgICAgICAgIG5hbWVzcGFjZS1xdWFsaWZpZWQgbmFtZXMgZm9yIGFsbCBYSFRNTCBlbGVtZW50IHR5cGVzLgogICAgLS0+CgogICAgPCEtLSBtb2R1bGU6ICB4aHRtbC1hcHBsZXQtMS5tb2QgLS0+CiAgICA8IUVOVElUWSAlIGFwcGxldC5xbmFtZSAgIiVYSFRNTC5wZng7YXBwbGV0IiA+CgogICAgPCEtLSBtb2R1bGU6ICB4aHRtbC1iYXNlLTEubW9kIC0tPgogICAgPCFFTlRJVFkgJSBiYXNlLnFuYW1lICAgICIlWEhUTUwucGZ4O2Jhc2UiID4KCiAgICA8IS0tIG1vZHVsZTogIHhodG1sLWJkby0xLm1vZCAtLT4KICAgIDwhRU5USVRZICUgYmRvLnFuYW1lICAgICAiJVhIVE1MLnBmeDtiZG8iID4KCiAgICA8IS0tIG1vZHVsZTogIHhodG1sLWJsa3BocmFzLTEubW9kIC0tPgogICAgPCFFTlRJVFkgJSBhZGRyZXNzLnFuYW1lICIlWEhUTUwucGZ4O2FkZHJlc3MiID48IUVOVElUWSAlIGJsb2NrcXVvdGUucW5hbWUgICIlWEhUTUwucGZ4O2Jsb2NrcXVvdGUiID48IUVOVElUWSAlIHByZS5xbmFtZSAgICAgIiVYSFRNTC5wZng7cHJlIiA+PCFFTlRJVFkgJSBoMS5xbmFtZSAgICAgICIlWEhUTUwucGZ4O2gxIiA+PCFFTlRJVFkgJSBoMi5xbmFtZSAgICAgICIlWEhUTUwucGZ4O2gyIiA+PCFFTlRJVFkgJSBoMy5xbmFtZSAgICAgICIlWEhUTUwucGZ4O2gzIiA+PCFFTlRJVFkgJSBoNC5xbmFtZSAgICAgICIlWEhUTUwucGZ4O2g0IiA+PCFFTlRJVFkgJSBoNS5xbmFtZSAgICAgICIlWEhUTUwucGZ4O2g1IiA+PCFFTlRJVFkgJSBoNi5xbmFtZSAgICAgICIlWEhUTUwucGZ4O2g2IiA+CgogICAgPCEtLSBtb2R1bGU6ICB4aHRtbC1ibGtwcmVzLTEubW9kIC0tPgogICAgPCFFTlRJVFkgJSBoci5xbmFtZSAgICAgICIlWEhUTUwucGZ4O2hyIiA+CgogICAgPCEtLSBtb2R1bGU6ICB4aHRtbC1ibGtzdHJ1Y3QtMS5tb2QgLS0+CiAgICA8IUVOVElUWSAlIGRpdi5xbmFtZSAgICAgIiVYSFRNTC5wZng7ZGl2IiA+PCFFTlRJVFkgJSBwLnFuYW1lICAgICAgICIlWEhUTUwucGZ4O3AiID4KCiAgICA8IS0tIG1vZHVsZTogIHhodG1sLWVkaXQtMS5tb2QgLS0+CiAgICA8IUVOVElUWSAlIGlucy5xbmFtZSAgICAgIiVYSFRNTC5wZng7aW5zIiA+PCFFTlRJVFkgJSBkZWwucW5hbWUgICAgICIlWEhUTUwucGZ4O2RlbCIgPgoKICAgIDwhLS0gbW9kdWxlOiAgeGh0bWwtZm9ybS0xLm1vZCAtLT4KICAgIDwhRU5USVRZICUgZm9ybS5xbmFtZSAgICAiJVhIVE1MLnBmeDtmb3JtIiA+PCFFTlRJVFkgJSBsYWJlbC5xbmFtZSAgICIlWEhUTUwucGZ4O2xhYmVsIiA+PCFFTlRJVFkgJSBpbnB1dC5xbmFtZSAgICIlWEhUTUwucGZ4O2lucHV0IiA+PCFFTlRJVFkgJSBzZWxlY3QucW5hbWUgICIlWEhUTUwucGZ4O3NlbGVjdCIgPjwhRU5USVRZICUgb3B0Z3JvdXAucW5hbWUgICIlWEhUTUwucGZ4O29wdGdyb3VwIiA+PCFFTlRJVFkgJSBvcHRpb24ucW5hbWUgICIlWEhUTUwucGZ4O29wdGlvbiIgPjwhRU5USVRZICUgdGV4dGFyZWEucW5hbWUgICIlWEhUTUwucGZ4O3RleHRhcmVhIiA+PCFFTlRJVFkgJSBmaWVsZHNldC5xbmFtZSAgIiVYSFRNTC5wZng7ZmllbGRzZXQiID48IUVOVElUWSAlIGxlZ2VuZC5xbmFtZSAgIiVYSFRNTC5wZng7bGVnZW5kIiA+PCFFTlRJVFkgJSBidXR0b24ucW5hbWUgICIlWEhUTUwucGZ4O2J1dHRvbiIgPgoKICAgIDwhLS0gbW9kdWxlOiAgeGh0bWwtaHlwZXJ0ZXh0LTEubW9kIC0tPgogICAgPCFFTlRJVFkgJSBhLnFuYW1lICAgICAgICIlWEhUTUwucGZ4O2EiID4KCiAgICA8IS0tIG1vZHVsZTogIHhodG1sLWltYWdlLTEubW9kIC0tPgogICAgPCFFTlRJVFkgJSBpbWcucW5hbWUgICAgICIlWEhUTUwucGZ4O2ltZyIgPgoKICAgIDwhLS0gbW9kdWxlOiAgeGh0bWwtaW5scGhyYXMtMS5tb2QgLS0+CiAgICA8IUVOVElUWSAlIGFiYnIucW5hbWUgICAgIiVYSFRNTC5wZng7YWJiciIgPjwhRU5USVRZICUgYWNyb255bS5xbmFtZSAiJVhIVE1MLnBmeDthY3JvbnltIiA+PCFFTlRJVFkgJSBjaXRlLnFuYW1lICAgICIlWEhUTUwucGZ4O2NpdGUiID48IUVOVElUWSAlIGNvZGUucW5hbWUgICAgIiVYSFRNTC5wZng7Y29kZSIgPjwhRU5USVRZICUgZGZuLnFuYW1lICAgICAiJVhIVE1MLnBmeDtkZm4iID48IUVOVElUWSAlIGVtLnFuYW1lICAgICAgIiVYSFRNTC5wZng7ZW0iID48IUVOVElUWSAlIGtiZC5xbmFtZSAgICAgIiVYSFRNTC5wZng7a2JkIiA+PCFFTlRJVFkgJSBxLnFuYW1lICAgICAgICIlWEhUTUwucGZ4O3EiID48IUVOVElUWSAlIHNhbXAucW5hbWUgICAgIiVYSFRNTC5wZng7c2FtcCIgPjwhRU5USVRZICUgc3Ryb25nLnFuYW1lICAiJVhIVE1MLnBmeDtzdHJvbmciID48IUVOVElUWSAlIHZhci5xbmFtZSAgICAgIiVYSFRNTC5wZng7dmFyIiA+CgogICAgPCEtLSBtb2R1bGU6ICB4aHRtbC1pbmxwcmVzLTEubW9kIC0tPgogICAgPCFFTlRJVFkgJSBiLnFuYW1lICAgICAgICIlWEhUTUwucGZ4O2IiID48IUVOVElUWSAlIGJpZy5xbmFtZSAgICAgIiVYSFRNTC5wZng7YmlnIiA+PCFFTlRJVFkgJSBpLnFuYW1lICAgICAgICIlWEhUTUwucGZ4O2kiID48IUVOVElUWSAlIHNtYWxsLnFuYW1lICAgIiVYSFRNTC5wZng7c21hbGwiID48IUVOVElUWSAlIHN1Yi5xbmFtZSAgICAgIiVYSFRNTC5wZng7c3ViIiA+PCFFTlRJVFkgJSBzdXAucW5hbWUgICAgICIlWEhUTUwucGZ4O3N1cCIgPjwhRU5USVRZICUgdHQucW5hbWUgICAgICAiJVhIVE1MLnBmeDt0dCIgPgoKICAgIDwhLS0gbW9kdWxlOiAgeGh0bWwtaW5sc3RydWN0LTEubW9kIC0tPgogICAgPCFFTlRJVFkgJSBici5xbmFtZSAgICAgICIlWEhUTUwucGZ4O2JyIiA+PCFFTlRJVFkgJSBzcGFuLnFuYW1lICAgICIlWEhUTUwucGZ4O3NwYW4iID4KCiAgICA8IS0tIG1vZHVsZTogIHhodG1sLWlzbWFwLTEubW9kIChhbHNvIGNzaXNtYXAsIHNzaXNtYXApIC0tPgogICAgPCFFTlRJVFkgJSBtYXAucW5hbWUgICAgICIlWEhUTUwucGZ4O21hcCIgPjwhRU5USVRZICUgYXJlYS5xbmFtZSAgICAiJVhIVE1MLnBmeDthcmVhIiA+CgogICAgPCEtLSBtb2R1bGU6ICB4aHRtbC1saW5rLTEubW9kIC0tPgogICAgPCFFTlRJVFkgJSBsaW5rLnFuYW1lICAgICIlWEhUTUwucGZ4O2xpbmsiID4KCiAgICA8IS0tIG1vZHVsZTogIHhodG1sLWxpc3QtMS5tb2QgLS0+CiAgICA8IUVOVElUWSAlIGRsLnFuYW1lICAgICAgIiVYSFRNTC5wZng7ZGwiID48IUVOVElUWSAlIGR0LnFuYW1lICAgICAgIiVYSFRNTC5wZng7ZHQiID48IUVOVElUWSAlIGRkLnFuYW1lICAgICAgIiVYSFRNTC5wZng7ZGQiID48IUVOVElUWSAlIG9sLnFuYW1lICAgICAgIiVYSFRNTC5wZng7b2wiID48IUVOVElUWSAlIHVsLnFuYW1lICAgICAgIiVYSFRNTC5wZng7dWwiID48IUVOVElUWSAlIGxpLnFuYW1lICAgICAgIiVYSFRNTC5wZng7bGkiID4KCiAgICA8IS0tIG1vZHVsZTogIHhodG1sLW1ldGEtMS5tb2QgLS0+CiAgICA8IUVOVElUWSAlIG1ldGEucW5hbWUgICAgIiVYSFRNTC5wZng7bWV0YSIgPgoKICAgIDwhLS0gbW9kdWxlOiAgeGh0bWwtcGFyYW0tMS5tb2QgLS0+CiAgICA8IUVOVElUWSAlIHBhcmFtLnFuYW1lICAgIiVYSFRNTC5wZng7cGFyYW0iID4KCiAgICA8IS0tIG1vZHVsZTogIHhodG1sLW9iamVjdC0xLm1vZCAtLT4KICAgIDwhRU5USVRZICUgb2JqZWN0LnFuYW1lICAiJVhIVE1MLnBmeDtvYmplY3QiID4KCiAgICA8IS0tIG1vZHVsZTogIHhodG1sLXNjcmlwdC0xLm1vZCAtLT4KICAgIDwhRU5USVRZICUgc2NyaXB0LnFuYW1lICAiJVhIVE1MLnBmeDtzY3JpcHQiID48IUVOVElUWSAlIG5vc2NyaXB0LnFuYW1lICAiJVhIVE1MLnBmeDtub3NjcmlwdCIgPgoKICAgIDwhLS0gbW9kdWxlOiAgeGh0bWwtc3RydWN0LTEubW9kIC0tPgogICAgPCFFTlRJVFkgJSBodG1sLnFuYW1lICAgICIlWEhUTUwucGZ4O2h0bWwiID48IUVOVElUWSAlIGhlYWQucW5hbWUgICAgIiVYSFRNTC5wZng7aGVhZCIgPjwhRU5USVRZICUgdGl0bGUucW5hbWUgICAiJVhIVE1MLnBmeDt0aXRsZSIgPjwhRU5USVRZICUgYm9keS5xbmFtZSAgICAiJVhIVE1MLnBmeDtib2R5IiA+CgogICAgPCEtLSBtb2R1bGU6ICB4aHRtbC1zdHlsZS0xLm1vZCAtLT4KICAgIDwhRU5USVRZICUgc3R5bGUucW5hbWUgICAiJVhIVE1MLnBmeDtzdHlsZSIgPgoKICAgIDwhLS0gbW9kdWxlOiAgeGh0bWwtdGFibGUtMS5tb2QgLS0+CiAgICA8IUVOVElUWSAlIHRhYmxlLnFuYW1lICAgIiVYSFRNTC5wZng7dGFibGUiID48IUVOVElUWSAlIGNhcHRpb24ucW5hbWUgIiVYSFRNTC5wZng7Y2FwdGlvbiIgPjwhRU5USVRZICUgdGhlYWQucW5hbWUgICAiJVhIVE1MLnBmeDt0aGVhZCIgPjwhRU5USVRZICUgdGZvb3QucW5hbWUgICAiJVhIVE1MLnBmeDt0Zm9vdCIgPjwhRU5USVRZICUgdGJvZHkucW5hbWUgICAiJVhIVE1MLnBmeDt0Ym9keSIgPjwhRU5USVRZICUgY29sZ3JvdXAucW5hbWUgICIlWEhUTUwucGZ4O2NvbGdyb3VwIiA+PCFFTlRJVFkgJSBjb2wucW5hbWUgICAgICIlWEhUTUwucGZ4O2NvbCIgPjwhRU5USVRZICUgdHIucW5hbWUgICAgICAiJVhIVE1MLnBmeDt0ciIgPjwhRU5USVRZICUgdGgucW5hbWUgICAgICAiJVhIVE1MLnBmeDt0aCIgPjwhRU5USVRZICUgdGQucW5hbWUgICAgICAiJVhIVE1MLnBmeDt0ZCIgPgoKICAgIDwhLS0gbW9kdWxlOiAgeGh0bWwtcnVieS0xLm1vZCAtLT4KCiAgICA8IUVOVElUWSAlIHJ1YnkucW5hbWUgICAgIiVYSFRNTC5wZng7cnVieSIgPjwhRU5USVRZICUgcmJjLnFuYW1lICAgICAiJVhIVE1MLnBmeDtyYmMiID48IUVOVElUWSAlIHJ0Yy5xbmFtZSAgICAgIiVYSFRNTC5wZng7cnRjIiA+PCFFTlRJVFkgJSByYi5xbmFtZSAgICAgICIlWEhUTUwucGZ4O3JiIiA+PCFFTlRJVFkgJSBydC5xbmFtZSAgICAgICIlWEhUTUwucGZ4O3J0IiA+PCFFTlRJVFkgJSBycC5xbmFtZSAgICAgICIlWEhUTUwucGZ4O3JwIiA+CgogICAgPCEtLSBQcm92aXNpb25hbCBYSFRNTCAyLjAgUXVhbGlmaWVkIE5hbWVzICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gbW9kdWxlOiAgeGh0bWwtaW1hZ2UtMi5tb2QgLS0+CiAgICA8IUVOVElUWSAlIGFsdC5xbmFtZSAgICAgIiVYSFRNTC5wZng7YWx0IiA+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtcW5hbWUtMS5tb2QgLS0+Cg==
+<!-- ....................................................................... -->
+    <!-- XHTML Qname Module  ................................................... -->
+    <!-- file: xhtml-qname-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-qname-1.mod,v 1.1 2010/07/29 13:42:48 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ENTITIES XHTML Qualified Names 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-qname-1.mod"
+
+         Revisions:
+           #2000-10-22: added qname declarations for ruby elements
+         ....................................................................... -->
+
+    <!-- XHTML Qname (Qualified Name) Module
+
+         This module is contained in two parts, labeled Section 'A' and 'B':
+
+           Section A declares parameter entities to support namespace-
+           qualified names, namespace declarations, and name prefixing
+           for XHTML and extensions.
+
+           Section B declares parameter entities used to provide
+           namespace-qualified names for all XHTML element types:
+
+             %applet.qname;   the xmlns-qualified name for <applet>
+             %base.qname;     the xmlns-qualified name for <base>
+             ...
+
+         XHTML extensions would create a module similar to this one.
+         Included in the XHTML distribution is a template module
+         ('template-qname-1.mod') suitable for this purpose.
+    -->
+
+    <!-- Section A: XHTML XML Namespace Framework :::::::::::::::::::: -->
+
+    <!-- 1. Declare a %XHTML.prefixed; conditional section keyword, used
+            to activate namespace prefixing. The default value should
+            inherit '%NS.prefixed;' from the DTD driver, so that unless
+            overridden, the default behaviour follows the overall DTD
+            prefixing scheme.
+    -->
+    <!ENTITY % NS.prefixed "IGNORE" ><!ENTITY % XHTML.prefixed "%NS.prefixed;" >
+
+    <!-- By default, we always permit XHTML attribute collections to have
+         namespace-qualified prefixes as well.
+    -->
+    <!ENTITY % XHTML.global.attrs.prefixed "INCLUDE" ><!-- By default, we allow the XML Schema attributes on the root
+     element.
+-->
+    <!ENTITY % XHTML.xsi.attrs "INCLUDE" >
+
+    <!-- 2. Declare a parameter entity (eg., %XHTML.xmlns;) containing
+            the URI reference used to identify the XHTML namespace:
+    -->
+    <!ENTITY % XHTML.xmlns  "http://www.w3.org/1999/xhtml" >
+
+    <!-- 3. Declare parameter entities (eg., %XHTML.prefix;) containing
+            the default namespace prefix string(s) to use when prefixing
+            is enabled. This may be overridden in the DTD driver or the
+            internal subset of an document instance. If no default prefix
+            is desired, this may be declared as an empty string.
+
+         NOTE: As specified in [XMLNAMES], the namespace prefix serves
+         as a proxy for the URI reference, and is not in itself significant.
+    -->
+    <!ENTITY % XHTML.prefix  "xhtml" >
+
+    <!-- 4. Declare parameter entities (eg., %XHTML.pfx;) containing the
+            colonized prefix(es) (eg., '%XHTML.prefix;:') used when
+            prefixing is active, an empty string when it is not.
+    -->
+    <![%XHTML.prefixed;[<!ENTITY % XHTML.pfx  "%XHTML.prefix;:" >]]><!ENTITY % XHTML.pfx  "" >
+
+    <!-- declare qualified name extensions here ............ -->
+    <!ENTITY % xhtml-qname-extra.mod "" >%xhtml-qname-extra.mod;
+
+    <!-- 5. The parameter entity %XHTML.xmlns.extra.attrib; may be
+            redeclared to contain any non-XHTML namespace declaration
+            attributes for namespaces embedded in XHTML. The default
+            is an empty string.  XLink should be included here if used
+            in the DTD.
+    -->
+    <!ENTITY % XHTML.xmlns.extra.attrib "" >
+
+    <!-- The remainder of Section A is only followed in XHTML, not extensions. -->
+
+    <!-- Declare a parameter entity %NS.decl.attrib; containing
+         all XML Namespace declarations used in the DTD, plus the
+         xmlns declaration for XHTML, its form dependent on whether
+         prefixing is active.
+    -->
+    <!ENTITY % XHTML.xmlns.attrib.prefixed"xmlns:%XHTML.prefix;  %URI.datatype;   #FIXED '%XHTML.xmlns;'"><![%XHTML.prefixed;[<!ENTITY % NS.decl.attrib"%XHTML.xmlns.attrib.prefixed;
+      %XHTML.xmlns.extra.attrib;">]]><!ENTITY % NS.decl.attrib"%XHTML.xmlns.extra.attrib;">
+
+    <!-- Declare a parameter entity %XSI.prefix as a prefix to use for XML
+         Schema Instance attributes.
+    -->
+    <!ENTITY % XSI.prefix "xsi" >
+
+    <!ENTITY % XSI.xmlns "http://www.w3.org/2001/XMLSchema-instance" >
+
+    <!-- Declare a parameter entity %XSI.xmlns.attrib as support for the
+         schemaLocation attribute, since this is legal throughout the DTD.
+    -->
+    <!ENTITY % XSI.xmlns.attrib"xmlns:%XSI.prefix;  %URI.datatype;   #FIXED '%XSI.xmlns;'" >
+
+    <!-- This is a placeholder for future XLink support.
+    -->
+    <!ENTITY % XLINK.xmlns.attrib "" >
+
+    <!-- This is the attribute for the XML Schema namespace - XHTML
+         Modularization is also expressed in XML Schema, and it needs to
+         be legal to declare the XML Schema namespace and the
+         schemaLocation attribute on the root element of XHTML family
+         documents.
+    -->
+    <![%XHTML.xsi.attrs;[<!ENTITY % XSI.prefix "xsi" ><!ENTITY % XSI.pfx "%XSI.prefix;:" ><!ENTITY % XSI.xmlns "http://www.w3.org/2001/XMLSchema-instance" >
+
+        <!ENTITY % XSI.xmlns.attrib"xmlns:%XSI.prefix;  %URI.datatype;    #FIXED '%XSI.xmlns;'">]]><!ENTITY % XSI.prefix "" ><!ENTITY % XSI.pfx "" ><!ENTITY % XSI.xmlns.attrib "" >
+
+
+    <!-- Declare a parameter entity %NS.decl.attrib; containing all
+         XML namespace declaration attributes used by XHTML, including
+         a default xmlns attribute when prefixing is inactive.
+    -->
+    <![%XHTML.prefixed;[<!ENTITY % XHTML.xmlns.attrib"%NS.decl.attrib;
+      %XSI.xmlns.attrib;
+      %XLINK.xmlns.attrib;">]]><!ENTITY % XHTML.xmlns.attrib"xmlns        %URI.datatype;           #FIXED '%XHTML.xmlns;'
+      %NS.decl.attrib;
+      %XSI.xmlns.attrib;
+      %XLINK.xmlns.attrib;">
+
+    <!-- placeholder for qualified name redeclarations -->
+    <!ENTITY % xhtml-qname.redecl "" >%xhtml-qname.redecl;
+
+    <!-- Section B: XHTML Qualified Names ::::::::::::::::::::::::::::: -->
+
+    <!-- 6. This section declares parameter entities used to provide
+            namespace-qualified names for all XHTML element types.
+    -->
+
+    <!-- module:  xhtml-applet-1.mod -->
+    <!ENTITY % applet.qname  "%XHTML.pfx;applet" >
+
+    <!-- module:  xhtml-base-1.mod -->
+    <!ENTITY % base.qname    "%XHTML.pfx;base" >
+
+    <!-- module:  xhtml-bdo-1.mod -->
+    <!ENTITY % bdo.qname     "%XHTML.pfx;bdo" >
+
+    <!-- module:  xhtml-blkphras-1.mod -->
+    <!ENTITY % address.qname "%XHTML.pfx;address" ><!ENTITY % blockquote.qname  "%XHTML.pfx;blockquote" ><!ENTITY % pre.qname     "%XHTML.pfx;pre" ><!ENTITY % h1.qname      "%XHTML.pfx;h1" ><!ENTITY % h2.qname      "%XHTML.pfx;h2" ><!ENTITY % h3.qname      "%XHTML.pfx;h3" ><!ENTITY % h4.qname      "%XHTML.pfx;h4" ><!ENTITY % h5.qname      "%XHTML.pfx;h5" ><!ENTITY % h6.qname      "%XHTML.pfx;h6" >
+
+    <!-- module:  xhtml-blkpres-1.mod -->
+    <!ENTITY % hr.qname      "%XHTML.pfx;hr" >
+
+    <!-- module:  xhtml-blkstruct-1.mod -->
+    <!ENTITY % div.qname     "%XHTML.pfx;div" ><!ENTITY % p.qname       "%XHTML.pfx;p" >
+
+    <!-- module:  xhtml-edit-1.mod -->
+    <!ENTITY % ins.qname     "%XHTML.pfx;ins" ><!ENTITY % del.qname     "%XHTML.pfx;del" >
+
+    <!-- module:  xhtml-form-1.mod -->
+    <!ENTITY % form.qname    "%XHTML.pfx;form" ><!ENTITY % label.qname   "%XHTML.pfx;label" ><!ENTITY % input.qname   "%XHTML.pfx;input" ><!ENTITY % select.qname  "%XHTML.pfx;select" ><!ENTITY % optgroup.qname  "%XHTML.pfx;optgroup" ><!ENTITY % option.qname  "%XHTML.pfx;option" ><!ENTITY % textarea.qname  "%XHTML.pfx;textarea" ><!ENTITY % fieldset.qname  "%XHTML.pfx;fieldset" ><!ENTITY % legend.qname  "%XHTML.pfx;legend" ><!ENTITY % button.qname  "%XHTML.pfx;button" >
+
+    <!-- module:  xhtml-hypertext-1.mod -->
+    <!ENTITY % a.qname       "%XHTML.pfx;a" >
+
+    <!-- module:  xhtml-image-1.mod -->
+    <!ENTITY % img.qname     "%XHTML.pfx;img" >
+
+    <!-- module:  xhtml-inlphras-1.mod -->
+    <!ENTITY % abbr.qname    "%XHTML.pfx;abbr" ><!ENTITY % acronym.qname "%XHTML.pfx;acronym" ><!ENTITY % cite.qname    "%XHTML.pfx;cite" ><!ENTITY % code.qname    "%XHTML.pfx;code" ><!ENTITY % dfn.qname     "%XHTML.pfx;dfn" ><!ENTITY % em.qname      "%XHTML.pfx;em" ><!ENTITY % kbd.qname     "%XHTML.pfx;kbd" ><!ENTITY % q.qname       "%XHTML.pfx;q" ><!ENTITY % samp.qname    "%XHTML.pfx;samp" ><!ENTITY % strong.qname  "%XHTML.pfx;strong" ><!ENTITY % var.qname     "%XHTML.pfx;var" >
+
+    <!-- module:  xhtml-inlpres-1.mod -->
+    <!ENTITY % b.qname       "%XHTML.pfx;b" ><!ENTITY % big.qname     "%XHTML.pfx;big" ><!ENTITY % i.qname       "%XHTML.pfx;i" ><!ENTITY % small.qname   "%XHTML.pfx;small" ><!ENTITY % sub.qname     "%XHTML.pfx;sub" ><!ENTITY % sup.qname     "%XHTML.pfx;sup" ><!ENTITY % tt.qname      "%XHTML.pfx;tt" >
+
+    <!-- module:  xhtml-inlstruct-1.mod -->
+    <!ENTITY % br.qname      "%XHTML.pfx;br" ><!ENTITY % span.qname    "%XHTML.pfx;span" >
+
+    <!-- module:  xhtml-ismap-1.mod (also csismap, ssismap) -->
+    <!ENTITY % map.qname     "%XHTML.pfx;map" ><!ENTITY % area.qname    "%XHTML.pfx;area" >
+
+    <!-- module:  xhtml-link-1.mod -->
+    <!ENTITY % link.qname    "%XHTML.pfx;link" >
+
+    <!-- module:  xhtml-list-1.mod -->
+    <!ENTITY % dl.qname      "%XHTML.pfx;dl" ><!ENTITY % dt.qname      "%XHTML.pfx;dt" ><!ENTITY % dd.qname      "%XHTML.pfx;dd" ><!ENTITY % ol.qname      "%XHTML.pfx;ol" ><!ENTITY % ul.qname      "%XHTML.pfx;ul" ><!ENTITY % li.qname      "%XHTML.pfx;li" >
+
+    <!-- module:  xhtml-meta-1.mod -->
+    <!ENTITY % meta.qname    "%XHTML.pfx;meta" >
+
+    <!-- module:  xhtml-param-1.mod -->
+    <!ENTITY % param.qname   "%XHTML.pfx;param" >
+
+    <!-- module:  xhtml-object-1.mod -->
+    <!ENTITY % object.qname  "%XHTML.pfx;object" >
+
+    <!-- module:  xhtml-script-1.mod -->
+    <!ENTITY % script.qname  "%XHTML.pfx;script" ><!ENTITY % noscript.qname  "%XHTML.pfx;noscript" >
+
+    <!-- module:  xhtml-struct-1.mod -->
+    <!ENTITY % html.qname    "%XHTML.pfx;html" ><!ENTITY % head.qname    "%XHTML.pfx;head" ><!ENTITY % title.qname   "%XHTML.pfx;title" ><!ENTITY % body.qname    "%XHTML.pfx;body" >
+
+    <!-- module:  xhtml-style-1.mod -->
+    <!ENTITY % style.qname   "%XHTML.pfx;style" >
+
+    <!-- module:  xhtml-table-1.mod -->
+    <!ENTITY % table.qname   "%XHTML.pfx;table" ><!ENTITY % caption.qname "%XHTML.pfx;caption" ><!ENTITY % thead.qname   "%XHTML.pfx;thead" ><!ENTITY % tfoot.qname   "%XHTML.pfx;tfoot" ><!ENTITY % tbody.qname   "%XHTML.pfx;tbody" ><!ENTITY % colgroup.qname  "%XHTML.pfx;colgroup" ><!ENTITY % col.qname     "%XHTML.pfx;col" ><!ENTITY % tr.qname      "%XHTML.pfx;tr" ><!ENTITY % th.qname      "%XHTML.pfx;th" ><!ENTITY % td.qname      "%XHTML.pfx;td" >
+
+    <!-- module:  xhtml-ruby-1.mod -->
+
+    <!ENTITY % ruby.qname    "%XHTML.pfx;ruby" ><!ENTITY % rbc.qname     "%XHTML.pfx;rbc" ><!ENTITY % rtc.qname     "%XHTML.pfx;rtc" ><!ENTITY % rb.qname      "%XHTML.pfx;rb" ><!ENTITY % rt.qname      "%XHTML.pfx;rt" ><!ENTITY % rp.qname      "%XHTML.pfx;rp" >
+
+    <!-- Provisional XHTML 2.0 Qualified Names  ...................... -->
+
+    <!-- module:  xhtml-image-2.mod -->
+    <!ENTITY % alt.qname     "%XHTML.pfx;alt" >
+
+    <!-- end of xhtml-qname-1.mod -->

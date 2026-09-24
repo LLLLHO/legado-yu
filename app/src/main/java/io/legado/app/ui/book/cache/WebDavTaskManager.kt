@@ -1,1 +1,224 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suY2FjaGUKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuc2VydmljZS5XZWJEYXZUYXNrU2VydmljZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zdGFydEZvcmVncm91bmRTZXJ2aWNlQ29tcGF0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ2FuY2VsbGF0aW9uRXhjZXB0aW9uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTdGFydAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLlN1cGVydmlzb3JKb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5hc0Nvcm91dGluZURpc3BhdGNoZXIKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LlN0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYXNTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LnVwZGF0ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMuTXV0ZXgKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zeW5jLndpdGhMb2NrCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkNvbmN1cnJlbnRIYXNoTWFwCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5FeGVjdXRvcnMKCm9iamVjdCBXZWJEYXZUYXNrTWFuYWdlciB7CgogICAgcHJpdmF0ZSB2YWwgZGlzcGF0Y2hlciA9IEV4ZWN1dG9ycy5uZXdTaW5nbGVUaHJlYWRFeGVjdXRvciB7IHJ1bm5hYmxlIC0+CiAgICAgICAgVGhyZWFkKHJ1bm5hYmxlLCAid2ViZGF2LXRhc2std29ya2VyIikuYXBwbHkgewogICAgICAgICAgICBwcmlvcml0eSA9IFRocmVhZC5OT1JNX1BSSU9SSVRZIC0gMQogICAgICAgIH0KICAgIH0uYXNDb3JvdXRpbmVEaXNwYXRjaGVyKCkKICAgIHByaXZhdGUgdmFsIHRhc2tTY29wZSA9IENvcm91dGluZVNjb3BlKFN1cGVydmlzb3JKb2IoKSArIGRpc3BhdGNoZXIpCiAgICBwcml2YXRlIHZhbCB0YXNrTXV0ZXggPSBNdXRleCgpCiAgICBwcml2YXRlIHZhbCBqb2JzID0gQ29uY3VycmVudEhhc2hNYXA8U3RyaW5nLCBKb2I+KCkKICAgIHByaXZhdGUgdmFsIF9zdGF0ZXMgPSBNdXRhYmxlU3RhdGVGbG93PE1hcDxTdHJpbmcsIFdlYkRhdlRhc2tTdGF0ZT4+KGVtcHR5TWFwKCkpCiAgICB2YWwgc3RhdGVzOiBTdGF0ZUZsb3c8TWFwPFN0cmluZywgV2ViRGF2VGFza1N0YXRlPj4gPSBfc3RhdGVzLmFzU3RhdGVGbG93KCkKCiAgICBmdW4gZW5xdWV1ZUNhY2hlVXBsb2FkKAogICAgICAgIGl0ZW06IENhY2hlQm9va0l0ZW0sCiAgICAgICAgYmxvY2s6IHN1c3BlbmQgKCkgLT4gVW5pdAogICAgKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGVucXVldWUoCiAgICAgICAgICAgIGtleSA9IGl0ZW0uY2FjaGVLZXksCiAgICAgICAgICAgIGJvb2tOYW1lID0gaXRlbS5ib29rLm5hbWUsCiAgICAgICAgICAgIHR5cGUgPSBXZWJEYXZUYXNrVHlwZS5DQUNIRV9VUExPQUQsCiAgICAgICAgICAgIHBlbmRpbmdNZXNzYWdlID0gYXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5jYWNoZV9tYW5hZ2VfdXBsb2FkX3F1ZXVlZCksCiAgICAgICAgICAgIHJ1bm5pbmdNZXNzYWdlID0gYXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5jYWNoZV9tYW5hZ2VfdXBsb2FkaW5nKSwKICAgICAgICAgICAgc3VjY2Vzc01lc3NhZ2UgPSBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmNhY2hlX21hbmFnZV91cGxvYWRfc3VjY2VzcyksCiAgICAgICAgICAgIGJsb2NrID0gYmxvY2sKICAgICAgICApCiAgICB9CgogICAgZnVuIGVucXVldWVDYWNoZURvd25sb2FkKAogICAgICAgIGl0ZW06IENhY2hlQm9va0l0ZW0sCiAgICAgICAgYmxvY2s6IHN1c3BlbmQgKCkgLT4gQm9vbGVhbgogICAgKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGVucXVldWUoCiAgICAgICAgICAgIGtleSA9IGl0ZW0uY2FjaGVLZXksCiAgICAgICAgICAgIGJvb2tOYW1lID0gaXRlbS5ib29rLm5hbWUsCiAgICAgICAgICAgIHR5cGUgPSBXZWJEYXZUYXNrVHlwZS5DQUNIRV9ET1dOTE9BRCwKICAgICAgICAgICAgcGVuZGluZ01lc3NhZ2UgPSBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmNhY2hlX21hbmFnZV9kb3dubG9hZF9xdWV1ZWQpLAogICAgICAgICAgICBydW5uaW5nTWVzc2FnZSA9IGFwcEN0eC5nZXRTdHJpbmcoUi5zdHJpbmcuY2FjaGVfbWFuYWdlX2Rvd25sb2FkaW5nKSwKICAgICAgICAgICAgc3VjY2Vzc01lc3NhZ2UgPSBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmNhY2hlX21hbmFnZV9kb3dubG9hZF9zdWNjZXNzKQogICAgICAgICkgewogICAgICAgICAgICBpZiAoIWJsb2NrKCkpIHsKICAgICAgICAgICAgICAgIHRocm93IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbihhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmNhY2hlX21hbmFnZV9kb3dubG9hZF9mYWlsZWRfc2ltcGxlKSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZW5xdWV1ZVVwbG9hZCgKICAgICAgICBrZXk6IFN0cmluZywKICAgICAgICBuYW1lOiBTdHJpbmcsCiAgICAgICAgdHlwZTogV2ViRGF2VGFza1R5cGUsCiAgICAgICAgcnVubmluZ01lc3NhZ2U6IFN0cmluZywKICAgICAgICBzdWNjZXNzTWVzc2FnZTogU3RyaW5nID0gYXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5zdWNjZXNzKSwKICAgICAgICBibG9jazogc3VzcGVuZCAoKSAtPiBVbml0CiAgICApOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gZW5xdWV1ZSgKICAgICAgICAgICAga2V5ID0ga2V5LAogICAgICAgICAgICBib29rTmFtZSA9IG5hbWUsCiAgICAgICAgICAgIHR5cGUgPSB0eXBlLAogICAgICAgICAgICBwZW5kaW5nTWVzc2FnZSA9IGFwcEN0eC5nZXRTdHJpbmcoUi5zdHJpbmcuY2FjaGVfbWFuYWdlX3VwbG9hZF9xdWV1ZWQpLAogICAgICAgICAgICBydW5uaW5nTWVzc2FnZSA9IHJ1bm5pbmdNZXNzYWdlLAogICAgICAgICAgICBzdWNjZXNzTWVzc2FnZSA9IHN1Y2Nlc3NNZXNzYWdlLAogICAgICAgICAgICBibG9jayA9IGJsb2NrCiAgICAgICAgKQogICAgfQoKICAgIGZ1biBzbmFwc2hvdChjYWNoZUtleTogU3RyaW5nKTogV2ViRGF2VGFza1N0YXRlPyA9IF9zdGF0ZXMudmFsdWVbY2FjaGVLZXldCgogICAgZnVuIGNhbmNlbEFsbCgpIHsKICAgICAgICBqb2JzLnZhbHVlcy5mb3JFYWNoIHsKICAgICAgICAgICAgaXQuY2FuY2VsKENhbmNlbGxhdGlvbkV4Y2VwdGlvbihhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmNhY2hlX21hbmFnZV93ZWJkYXZfdGFza19jYW5jZWxsZWQpKSkKICAgICAgICB9CiAgICAgICAgam9icy5jbGVhcigpCiAgICAgICAgX3N0YXRlcy51cGRhdGUgeyBzdGF0ZXMgLT4KICAgICAgICAgICAgc3RhdGVzLm1hcFZhbHVlcyB7IChfLCBzdGF0ZSkgLT4KICAgICAgICAgICAgICAgIGlmIChzdGF0ZS5hY3RpdmUpIHsKICAgICAgICAgICAgICAgICAgICBzdGF0ZS5jb3B5KAogICAgICAgICAgICAgICAgICAgICAgICBzdGF0dXMgPSBXZWJEYXZUYXNrU3RhdHVzLkNBTkNFTExFRCwKICAgICAgICAgICAgICAgICAgICAgICAgYWN0aXZlID0gZmFsc2UsCiAgICAgICAgICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmNhY2hlX21hbmFnZV93ZWJkYXZfdGFza19jYW5jZWxsZWQpCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBzdGF0ZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVucXVldWUoCiAgICAgICAga2V5OiBTdHJpbmcsCiAgICAgICAgYm9va05hbWU6IFN0cmluZywKICAgICAgICB0eXBlOiBXZWJEYXZUYXNrVHlwZSwKICAgICAgICBwZW5kaW5nTWVzc2FnZTogU3RyaW5nLAogICAgICAgIHJ1bm5pbmdNZXNzYWdlOiBTdHJpbmcsCiAgICAgICAgc3VjY2Vzc01lc3NhZ2U6IFN0cmluZywKICAgICAgICBibG9jazogc3VzcGVuZCAoKSAtPiBVbml0CiAgICApOiBCb29sZWFuIHsKICAgICAgICB2YWwgZXhpc3RpbmcgPSBfc3RhdGVzLnZhbHVlW2tleV0KICAgICAgICBpZiAoZXhpc3Rpbmc/LmFjdGl2ZSA9PSB0cnVlKSByZXR1cm4gZmFsc2UKICAgICAgICB1cGRhdGVTdGF0ZSgKICAgICAgICAgICAga2V5LAogICAgICAgICAgICBXZWJEYXZUYXNrU3RhdGUoCiAgICAgICAgICAgICAgICBrZXkgPSBrZXksCiAgICAgICAgICAgICAgICBib29rTmFtZSA9IGJvb2tOYW1lLAogICAgICAgICAgICAgICAgdHlwZSA9IHR5cGUsCiAgICAgICAgICAgICAgICBzdGF0dXMgPSBXZWJEYXZUYXNrU3RhdHVzLlBFTkRJTkcsCiAgICAgICAgICAgICAgICBtZXNzYWdlID0gcGVuZGluZ01lc3NhZ2UKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICBzdGFydFNlcnZpY2UoKQogICAgICAgIHZhbCBqb2IgPSB0YXNrU2NvcGUubGF1bmNoKHN0YXJ0ID0gQ29yb3V0aW5lU3RhcnQuTEFaWSkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgdGFza011dGV4LndpdGhMb2NrIHsKICAgICAgICAgICAgICAgICAgICB1cGRhdGVTdGF0ZShrZXkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgaXQuY29weSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN0YXR1cyA9IFdlYkRhdlRhc2tTdGF0dXMuUlVOTklORywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSBydW5uaW5nTWVzc2FnZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFjdGl2ZSA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBibG9jaygpCiAgICAgICAgICAgICAgICAgICAgdXBkYXRlU3RhdGUoa2V5KSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGl0LmNvcHkoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdGF0dXMgPSBXZWJEYXZUYXNrU3RhdHVzLkNPTVBMRVRFRCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSBzdWNjZXNzTWVzc2FnZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFjdGl2ZSA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgdXBkYXRlU3RhdGUoa2V5KSB7CiAgICAgICAgICAgICAgICAgICAgaXQuY29weSgKICAgICAgICAgICAgICAgICAgICAgICAgc3RhdHVzID0gV2ViRGF2VGFza1N0YXR1cy5DQU5DRUxMRUQsCiAgICAgICAgICAgICAgICAgICAgICAgIG1lc3NhZ2UgPSBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmNhY2hlX21hbmFnZV93ZWJkYXZfdGFza19jYW5jZWxsZWQpLAogICAgICAgICAgICAgICAgICAgICAgICBhY3RpdmUgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBjYXRjaCAoZTogVGhyb3dhYmxlKSB7CiAgICAgICAgICAgICAgICB1cGRhdGVTdGF0ZShrZXkpIHsKICAgICAgICAgICAgICAgICAgICBpdC5jb3B5KAogICAgICAgICAgICAgICAgICAgICAgICBzdGF0dXMgPSBXZWJEYXZUYXNrU3RhdHVzLkZBSUxFRCwKICAgICAgICAgICAgICAgICAgICAgICAgbWVzc2FnZSA9IGUubG9jYWxpemVkTWVzc2FnZSA/OiBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmVycm9yKSwKICAgICAgICAgICAgICAgICAgICAgICAgYWN0aXZlID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgICAgICBqb2JzLnJlbW92ZShrZXkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgam9ic1trZXldID0gam9iCiAgICAgICAgam9iLnN0YXJ0KCkKICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwZGF0ZVN0YXRlKGtleTogU3RyaW5nLCB0cmFuc2Zvcm06IChXZWJEYXZUYXNrU3RhdGUpIC0+IFdlYkRhdlRhc2tTdGF0ZSkgewogICAgICAgIF9zdGF0ZXMudXBkYXRlIHsgc3RhdGVzIC0+CiAgICAgICAgICAgIHZhbCBjdXJyZW50ID0gc3RhdGVzW2tleV0gPzogcmV0dXJuQHVwZGF0ZSBzdGF0ZXMKICAgICAgICAgICAgc3RhdGVzLnRvTXV0YWJsZU1hcCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHB1dChrZXksIHRyYW5zZm9ybShjdXJyZW50KSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cGRhdGVTdGF0ZShrZXk6IFN0cmluZywgc3RhdGU6IFdlYkRhdlRhc2tTdGF0ZSkgewogICAgICAgIF9zdGF0ZXMudXBkYXRlIHsgc3RhdGVzIC0+CiAgICAgICAgICAgIHN0YXRlcy50b011dGFibGVNYXAoKS5hcHBseSB7CiAgICAgICAgICAgICAgICBwdXQoa2V5LCBzdGF0ZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzdGFydFNlcnZpY2UoKSB7CiAgICAgICAgdmFsIGludGVudCA9IEludGVudChhcHBDdHgsIFdlYkRhdlRhc2tTZXJ2aWNlOjpjbGFzcy5qYXZhKQogICAgICAgIGFwcEN0eC5zdGFydEZvcmVncm91bmRTZXJ2aWNlQ29tcGF0KGludGVudCkKICAgIH0KfQoKZW51bSBjbGFzcyBXZWJEYXZUYXNrVHlwZSB7CiAgICBDQUNIRV9VUExPQUQsCiAgICBDQUNIRV9ET1dOTE9BRCwKICAgIFRIRU1FX1BBQ0tBR0VfVVBMT0FELAogICAgTkFWSUdBVElPTl9CQVJfUEFDS0FHRV9VUExPQUQsCiAgICBUT1BfQkFSX1BBQ0tBR0VfVVBMT0FELAogICAgQlVCQkxFX1BBQ0tBR0VfVVBMT0FECn0KCmVudW0gY2xhc3MgV2ViRGF2VGFza1N0YXR1cyB7CiAgICBQRU5ESU5HLAogICAgUlVOTklORywKICAgIENPTVBMRVRFRCwKICAgIENBTkNFTExFRCwKICAgIEZBSUxFRAp9CgpkYXRhIGNsYXNzIFdlYkRhdlRhc2tTdGF0ZSgKICAgIHZhbCBrZXk6IFN0cmluZywKICAgIHZhbCBib29rTmFtZTogU3RyaW5nLAogICAgdmFsIHR5cGU6IFdlYkRhdlRhc2tUeXBlLAogICAgdmFsIHN0YXR1czogV2ViRGF2VGFza1N0YXR1cywKICAgIHZhbCBtZXNzYWdlOiBTdHJpbmcsCiAgICB2YWwgYWN0aXZlOiBCb29sZWFuID0gdHJ1ZQopCg==
+package io.legado.app.ui.book.cache
+
+import android.content.Intent
+import io.legado.app.R
+import io.legado.app.service.WebDavTaskService
+import io.legado.app.utils.startForegroundServiceCompat
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.CoroutineStart
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.asCoroutineDispatcher
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import splitties.init.appCtx
+import java.util.concurrent.ConcurrentHashMap
+import java.util.concurrent.Executors
+
+object WebDavTaskManager {
+
+    private val dispatcher = Executors.newSingleThreadExecutor { runnable ->
+        Thread(runnable, "webdav-task-worker").apply {
+            priority = Thread.NORM_PRIORITY - 1
+        }
+    }.asCoroutineDispatcher()
+    private val taskScope = CoroutineScope(SupervisorJob() + dispatcher)
+    private val taskMutex = Mutex()
+    private val jobs = ConcurrentHashMap<String, Job>()
+    private val _states = MutableStateFlow<Map<String, WebDavTaskState>>(emptyMap())
+    val states: StateFlow<Map<String, WebDavTaskState>> = _states.asStateFlow()
+
+    fun enqueueCacheUpload(
+        item: CacheBookItem,
+        block: suspend () -> Unit
+    ): Boolean {
+        return enqueue(
+            key = item.cacheKey,
+            bookName = item.book.name,
+            type = WebDavTaskType.CACHE_UPLOAD,
+            pendingMessage = appCtx.getString(R.string.cache_manage_upload_queued),
+            runningMessage = appCtx.getString(R.string.cache_manage_uploading),
+            successMessage = appCtx.getString(R.string.cache_manage_upload_success),
+            block = block
+        )
+    }
+
+    fun enqueueCacheDownload(
+        item: CacheBookItem,
+        block: suspend () -> Boolean
+    ): Boolean {
+        return enqueue(
+            key = item.cacheKey,
+            bookName = item.book.name,
+            type = WebDavTaskType.CACHE_DOWNLOAD,
+            pendingMessage = appCtx.getString(R.string.cache_manage_download_queued),
+            runningMessage = appCtx.getString(R.string.cache_manage_downloading),
+            successMessage = appCtx.getString(R.string.cache_manage_download_success)
+        ) {
+            if (!block()) {
+                throw IllegalStateException(appCtx.getString(R.string.cache_manage_download_failed_simple))
+            }
+        }
+    }
+
+    fun enqueueUpload(
+        key: String,
+        name: String,
+        type: WebDavTaskType,
+        runningMessage: String,
+        successMessage: String = appCtx.getString(R.string.success),
+        block: suspend () -> Unit
+    ): Boolean {
+        return enqueue(
+            key = key,
+            bookName = name,
+            type = type,
+            pendingMessage = appCtx.getString(R.string.cache_manage_upload_queued),
+            runningMessage = runningMessage,
+            successMessage = successMessage,
+            block = block
+        )
+    }
+
+    fun snapshot(cacheKey: String): WebDavTaskState? = _states.value[cacheKey]
+
+    fun cancelAll() {
+        jobs.values.forEach {
+            it.cancel(CancellationException(appCtx.getString(R.string.cache_manage_webdav_task_cancelled)))
+        }
+        jobs.clear()
+        _states.update { states ->
+            states.mapValues { (_, state) ->
+                if (state.active) {
+                    state.copy(
+                        status = WebDavTaskStatus.CANCELLED,
+                        active = false,
+                        message = appCtx.getString(R.string.cache_manage_webdav_task_cancelled)
+                    )
+                } else {
+                    state
+                }
+            }
+        }
+    }
+
+    private fun enqueue(
+        key: String,
+        bookName: String,
+        type: WebDavTaskType,
+        pendingMessage: String,
+        runningMessage: String,
+        successMessage: String,
+        block: suspend () -> Unit
+    ): Boolean {
+        val existing = _states.value[key]
+        if (existing?.active == true) return false
+        updateState(
+            key,
+            WebDavTaskState(
+                key = key,
+                bookName = bookName,
+                type = type,
+                status = WebDavTaskStatus.PENDING,
+                message = pendingMessage
+            )
+        )
+        startService()
+        val job = taskScope.launch(start = CoroutineStart.LAZY) {
+            try {
+                taskMutex.withLock {
+                    updateState(key) {
+                        it.copy(
+                            status = WebDavTaskStatus.RUNNING,
+                            message = runningMessage,
+                            active = true
+                        )
+                    }
+                    block()
+                    updateState(key) {
+                        it.copy(
+                            status = WebDavTaskStatus.COMPLETED,
+                            message = successMessage,
+                            active = false
+                        )
+                    }
+                }
+            } catch (e: CancellationException) {
+                updateState(key) {
+                    it.copy(
+                        status = WebDavTaskStatus.CANCELLED,
+                        message = appCtx.getString(R.string.cache_manage_webdav_task_cancelled),
+                        active = false
+                    )
+                }
+            } catch (e: Throwable) {
+                updateState(key) {
+                    it.copy(
+                        status = WebDavTaskStatus.FAILED,
+                        message = e.localizedMessage ?: appCtx.getString(R.string.error),
+                        active = false
+                    )
+                }
+            } finally {
+                jobs.remove(key)
+            }
+        }
+        jobs[key] = job
+        job.start()
+        return true
+    }
+
+    private fun updateState(key: String, transform: (WebDavTaskState) -> WebDavTaskState) {
+        _states.update { states ->
+            val current = states[key] ?: return@update states
+            states.toMutableMap().apply {
+                put(key, transform(current))
+            }
+        }
+    }
+
+    private fun updateState(key: String, state: WebDavTaskState) {
+        _states.update { states ->
+            states.toMutableMap().apply {
+                put(key, state)
+            }
+        }
+    }
+
+    private fun startService() {
+        val intent = Intent(appCtx, WebDavTaskService::class.java)
+        appCtx.startForegroundServiceCompat(intent)
+    }
+}
+
+enum class WebDavTaskType {
+    CACHE_UPLOAD,
+    CACHE_DOWNLOAD,
+    THEME_PACKAGE_UPLOAD,
+    NAVIGATION_BAR_PACKAGE_UPLOAD,
+    TOP_BAR_PACKAGE_UPLOAD,
+    BUBBLE_PACKAGE_UPLOAD
+}
+
+enum class WebDavTaskStatus {
+    PENDING,
+    RUNNING,
+    COMPLETED,
+    CANCELLED,
+    FAILED
+}
+
+data class WebDavTaskState(
+    val key: String,
+    val bookName: String,
+    val type: WebDavTaskType,
+    val status: WebDavTaskStatus,
+    val message: String,
+    val active: Boolean = true
+)

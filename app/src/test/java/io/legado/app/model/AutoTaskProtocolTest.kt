@@ -1,1 +1,52 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0Tm90TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0LkNvbnRleHQKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuTmF0aXZlQXJyYXkKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuTmF0aXZlT2JqZWN0CgpjbGFzcyBBdXRvVGFza1Byb3RvY29sVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBwYXJzZXNTaW5nbGVBY3Rpb25PYmplY3QoKSB7CiAgICAgICAgdmFsIHJlc3VsdCA9IEF1dG9UYXNrQWN0aW9uUGFyc2VyLnBhcnNlKAogICAgICAgICAgICAie1widHlwZVwiOlwibm90aWZ5XCIsXCJ0aXRsZVwiOlwiaGVsbG9cIn0iCiAgICAgICAgKQoKICAgICAgICBhc3NlcnROb3ROdWxsKHJlc3VsdCkKICAgICAgICBhc3NlcnRFcXVhbHMoIm5vdGlmeSIsIHJlc3VsdCEhLnNpbmdsZSgpWyJ0eXBlIl0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJoZWxsbyIsIHJlc3VsdC5zaW5nbGUoKVsidGl0bGUiXSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGNvbnZlcnRzUmhpbm9PYmplY3RBbmRBcnJheVdpdGhvdXRIdG1sVW5pdFJ1bnRpbWUoKSB7CiAgICAgICAgdmFsIGNvbnRleHQgPSBDb250ZXh0LmVudGVyKCkKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgYWN0aW9uID0gTmF0aXZlT2JqZWN0KCkKICAgICAgICAgICAgYWN0aW9uLnB1dCgidHlwZSIsIGFjdGlvbiwgIm5vdGlmeSIpCiAgICAgICAgICAgIGFjdGlvbi5wdXQoInRpdGxlIiwgYWN0aW9uLCAiZnJvbS1yaGlubyIpCiAgICAgICAgICAgIHZhbCByb290ID0gTmF0aXZlT2JqZWN0KCkKICAgICAgICAgICAgcm9vdC5wdXQoImFjdGlvbnMiLCByb290LCBOYXRpdmVBcnJheShhcnJheU9mKGFjdGlvbikpKQoKICAgICAgICAgICAgdmFsIHJlc3VsdCA9IEF1dG9UYXNrQWN0aW9uUGFyc2VyLnBhcnNlKHJvb3QpCgogICAgICAgICAgICBhc3NlcnROb3ROdWxsKHJlc3VsdCkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHJlc3VsdCEhLnNpemUpCiAgICAgICAgICAgIGFzc2VydEVxdWFscygibm90aWZ5IiwgcmVzdWx0LnNpbmdsZSgpWyJ0eXBlIl0pCiAgICAgICAgICAgIGFzc2VydEVxdWFscygiZnJvbS1yaGlubyIsIHJlc3VsdC5zaW5nbGUoKVsidGl0bGUiXSkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBDb250ZXh0LmV4aXQoKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlamVjdHNNYWxmb3JtZWRPclVuc3VwcG9ydGVkQWN0aW9uU2hhcGUoKSB7CiAgICAgICAgYXNzZXJ0TnVsbChBdXRvVGFza0FjdGlvblBhcnNlci5wYXJzZSgibm90LWpzb24iKSkKICAgICAgICBhc3NlcnROdWxsKEF1dG9UYXNrQWN0aW9uUGFyc2VyLnBhcnNlKCJ7XCJtZXNzYWdlXCI6XCJubyB0eXBlXCJ9IikpCiAgICAgICAgYXNzZXJ0VHJ1ZShBdXRvVGFza0FjdGlvblBhcnNlci5wYXJzZSgiW3tcInR5cGVcIjpcIm5vdGlmeVwifV0iKS5vckVtcHR5KCkuaXNOb3RFbXB0eSgpKQogICAgfQp9Cg==
+package io.legado.app.model
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import org.mozilla.javascript.Context
+import org.mozilla.javascript.NativeArray
+import org.mozilla.javascript.NativeObject
+
+class AutoTaskProtocolTest {
+
+    @Test
+    fun parsesSingleActionObject() {
+        val result = AutoTaskActionParser.parse(
+            "{\"type\":\"notify\",\"title\":\"hello\"}"
+        )
+
+        assertNotNull(result)
+        assertEquals("notify", result!!.single()["type"])
+        assertEquals("hello", result.single()["title"])
+    }
+
+    @Test
+    fun convertsRhinoObjectAndArrayWithoutHtmlUnitRuntime() {
+        val context = Context.enter()
+        try {
+            val action = NativeObject()
+            action.put("type", action, "notify")
+            action.put("title", action, "from-rhino")
+            val root = NativeObject()
+            root.put("actions", root, NativeArray(arrayOf(action)))
+
+            val result = AutoTaskActionParser.parse(root)
+
+            assertNotNull(result)
+            assertEquals(1, result!!.size)
+            assertEquals("notify", result.single()["type"])
+            assertEquals("from-rhino", result.single()["title"])
+        } finally {
+            Context.exit()
+        }
+    }
+
+    @Test
+    fun rejectsMalformedOrUnsupportedActionShape() {
+        assertNull(AutoTaskActionParser.parse("not-json"))
+        assertNull(AutoTaskActionParser.parse("{\"message\":\"no type\"}"))
+        assertTrue(AutoTaskActionParser.parse("[{\"type\":\"notify\"}]").orEmpty().isNotEmpty())
+    }
+}

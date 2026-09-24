@@ -1,1 +1,178 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LioKaW1wb3J0IG9yZy5qdW5pdC5SdWxlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgb3JnLmp1bml0LnJ1bGVzLlRlbXBvcmFyeUZvbGRlcgppbXBvcnQgamF2YS5pby5GaWxlCgpjbGFzcyBIaWdobGlnaHRSdWxlU3RvcmVUZXN0IHsKICAgIEBnZXQ6UnVsZSB2YWwgdGVtcG9yYXJ5ID0gVGVtcG9yYXJ5Rm9sZGVyKCkKICAgIHByaXZhdGUgZnVuIHN0b3JlKCkgPSBIaWdobGlnaHRSdWxlU3RvcmUodGVtcG9yYXJ5Lm5ld0ZvbGRlcigpKQoKICAgIEBUZXN0IGZ1biBtZXRhZGF0YVN1cnZpdmVzUmVvcGVuaW5nV2l0aG91dEVtYmVkZGluZ0ltYWdlQnl0ZXMoKSB7CiAgICAgICAgdmFsIHN0b3JlID0gc3RvcmUoKQogICAgICAgIHZhbCBpbWFnZSA9IEJ5dGVBcnJheSg1MDBfMDAwKSB7IDcgfQogICAgICAgIHZhbCBpZCA9IEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIuc2hhMjU2KGltYWdlKQogICAgICAgIHZhbCBydWxlID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gInRleHQiLCBhc3NldCA9IGlkKQogICAgICAgIGFzc2VydEVxdWFscygxLCBzdG9yZS5pbXBvcnRQYWNrYWdlKEhpZ2hsaWdodFBhY2thZ2UobGlzdE9mKHJ1bGUpLCBtYXBPZihpZCB0byBpbWFnZSkpKS5hZGRlZCkKICAgICAgICBhc3NlcnRUcnVlKEZpbGUoc3RvcmUuZGlyZWN0b3J5LCAicnVsZXMuanNvbiIpLmxlbmd0aCgpIDwgMjA0OCkKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhpbWFnZSwgc3RvcmUuYXNzZXRGaWxlKGlkKSEhLnJlYWRCeXRlcygpKQogICAgICAgIGFzc2VydEVxdWFscyhydWxlLmlkLCBIaWdobGlnaHRSdWxlU3RvcmUoc3RvcmUuZGlyZWN0b3J5KS5hbGwoKS5zaW5nbGUoKS5pZCkKICAgIH0KCiAgICBAVGVzdCBmdW4gcmVpbXBvcnREb2VzTm90UmVzZXRVc2VyRW5hYmxlZFN0YXRlT3JEdXBsaWNhdGVSdWxlcygpIHsKICAgICAgICB2YWwgc3RvcmUgPSBzdG9yZSgpCiAgICAgICAgdmFsIHJ1bGUgPSBIaWdobGlnaHRSdWxlKG5hbWUgPSAi6KeE5YiZIiwga2V5d29yZCA9ICJ3b3JkIikKICAgICAgICB2YWwgcGFjayA9IEhpZ2hsaWdodFBhY2thZ2UobGlzdE9mKHJ1bGUpLCBlbXB0eU1hcCgpKQogICAgICAgIHN0b3JlLmltcG9ydFBhY2thZ2UocGFjaykKICAgICAgICBzdG9yZS5wdXQoc3RvcmUuYWxsKCkuc2luZ2xlKCkuY29weShlbmFibGVkID0gZmFsc2UpKQogICAgICAgIHZhbCByZXN1bHQgPSBzdG9yZS5pbXBvcnRQYWNrYWdlKHBhY2suY29weShydWxlcyA9IGxpc3RPZihydWxlLmNvcHkoaWQgPSAiZGlmZmVyZW50Iiwgc29ydE9yZGVyID0gNTApKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHJlc3VsdC5hZGRlZCkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcmVzdWx0LmR1cGxpY2F0ZXMpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RvcmUuYWxsKCkuc2luZ2xlKCkuZW5hYmxlZCkKICAgIH0KCiAgICBAVGVzdCBmdW4gZXF1YWxOYW1lc1dpdGhEaWZmZXJlbnRFeHByZXNzaW9uc1JlbWFpblNlcGFyYXRlKCkgewogICAgICAgIHZhbCBzdG9yZSA9IHN0b3JlKCkKICAgICAgICB2YWwgYSA9IEhpZ2hsaWdodFJ1bGUobmFtZSA9ICLlkIzlkI0iLCBrZXl3b3JkID0gImEiKQogICAgICAgIHZhbCBiID0gSGlnaGxpZ2h0UnVsZShuYW1lID0gIuWQjOWQjSIsIGtleXdvcmQgPSAiYiIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHN0b3JlLmltcG9ydFBhY2thZ2UoSGlnaGxpZ2h0UGFja2FnZShsaXN0T2YoYSwgYiksIGVtcHR5TWFwKCkpKS5hZGRlZCkKICAgIH0KCiAgICBAVGVzdCBmdW4gYm9va0FuZFN0eWxlZFNjb3Blc0FyZUFwcGxpZWRJbmRlcGVuZGVudGx5KCkgewogICAgICAgIHZhbCBzdG9yZSA9IHN0b3JlKCkKICAgICAgICB2YWwgYWxsID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gImFsbCIpCiAgICAgICAgdmFsIGxvY2FsID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gImxvY2FsIiwgZ2xvYmFsID0gZmFsc2UsIGJvb2tVcmwgPSAiQSIpCiAgICAgICAgdmFsIHBsYWluID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gInBsYWluIiwgYXBwbHlUb1N0eWxlZEJvb2tzID0gZmFsc2UpCiAgICAgICAgdmFsIGRpc2FibGVkID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gImRpc2FibGVkIiwgZW5hYmxlZCA9IGZhbHNlKQogICAgICAgIHN0b3JlLmltcG9ydFBhY2thZ2UoSGlnaGxpZ2h0UGFja2FnZShsaXN0T2YoYWxsLCBsb2NhbCwgcGxhaW4sIGRpc2FibGVkKSwgZW1wdHlNYXAoKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiYWxsIiwgImxvY2FsIiwgInBsYWluIiksIHN0b3JlLmFjdGl2ZSgiQSIsIGZhbHNlKS5tYXAgeyBpdC5rZXl3b3JkIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiYWxsIiksIHN0b3JlLmFjdGl2ZSgiQiIsIHRydWUpLm1hcCB7IGl0LmtleXdvcmQgfSkKICAgIH0KCiAgICBAVGVzdCBmdW4gcmVvcmRlckFuZERlbGV0ZVBlcnNpc3RXaXRob3V0Q2hhbmdpbmdFbmFibGVkRmxhZ3MoKSB7CiAgICAgICAgdmFsIHN0b3JlID0gc3RvcmUoKQogICAgICAgIHZhbCBhID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gImEiLCBlbmFibGVkID0gZmFsc2UpCiAgICAgICAgdmFsIGIgPSBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAiYiIpCiAgICAgICAgc3RvcmUuaW1wb3J0UGFja2FnZShIaWdobGlnaHRQYWNrYWdlKGxpc3RPZihhLCBiKSwgZW1wdHlNYXAoKSkpCiAgICAgICAgdmFsIHJldmlzaW9uID0gc3RvcmUucmV2aXNpb24oKQogICAgICAgIHN0b3JlLnJlb3JkZXIobGlzdE9mKGIuaWQsIGEuaWQpKQogICAgICAgIGFzc2VydE5vdEVxdWFscyhyZXZpc2lvbiwgc3RvcmUucmV2aXNpb24oKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJiIiwgImEiKSwgSGlnaGxpZ2h0UnVsZVN0b3JlKHN0b3JlLmRpcmVjdG9yeSkuYWxsKCkubWFwIHsgaXQua2V5d29yZCB9KQogICAgICAgIGFzc2VydEZhbHNlKHN0b3JlLmFsbCgpLmxhc3QoKS5lbmFibGVkKQogICAgICAgIHN0b3JlLmRlbGV0ZShiLmlkKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoYS5pZCksIHN0b3JlLmFsbCgpLm1hcCB7IGl0LmlkIH0pCiAgICB9CgogICAgQFRlc3QgZnVuIGJhY2t1cEFuZFJlc3RvcmVJbmNsdWRlU2hhcmVkQXNzZXRzQW5kQm9va0JpbmRpbmdzKCkgewogICAgICAgIHZhbCBvcmlnaW5hbCA9IHN0b3JlKCkKICAgICAgICB2YWwgYnl0ZXMgPSBieXRlQXJyYXlPZigxLCAyLCAzKQogICAgICAgIHZhbCBpZCA9IEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIuc2hhMjU2KGJ5dGVzKQogICAgICAgIHZhbCBydWxlID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gImJvdW5kIiwgZ2xvYmFsID0gZmFsc2UsIGJvb2tVcmwgPSAiQSIsIGFzc2V0ID0gaWQpCiAgICAgICAgb3JpZ2luYWwuaW1wb3J0UGFja2FnZShIaWdobGlnaHRQYWNrYWdlKGxpc3RPZihydWxlKSwgbWFwT2YoaWQgdG8gYnl0ZXMpKSkKICAgICAgICB2YWwgYmFja3VwID0gdGVtcG9yYXJ5Lm5ld0ZvbGRlcigpCiAgICAgICAgb3JpZ2luYWwuYmFja3VwVG8oYmFja3VwKQogICAgICAgIHZhbCB0YXJnZXQgPSBzdG9yZSgpCiAgICAgICAgdGFyZ2V0LnJlc3RvcmVGcm9tKGJhY2t1cCkKICAgICAgICBhc3NlcnRFcXVhbHMoIkEiLCB0YXJnZXQuYWxsKCkuc2luZ2xlKCkuYm9va1VybCkKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhieXRlcywgdGFyZ2V0LmFzc2V0RmlsZShpZCkhIS5yZWFkQnl0ZXMoKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gaW50ZXJydXB0ZWRJbmRleFJlcGxhY2VtZW50Q2FuUmVjb3ZlckZyb21UaGVCYWNrdXAoKSB7CiAgICAgICAgdmFsIHN0b3JlID0gc3RvcmUoKQogICAgICAgIHN0b3JlLnB1dChIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAic2F2ZWQiKSkKICAgICAgICB2YWwgZmlsZSA9IEZpbGUoc3RvcmUuZGlyZWN0b3J5LCAicnVsZXMuanNvbiIpCiAgICAgICAgYXNzZXJ0VHJ1ZShmaWxlLnJlbmFtZVRvKEZpbGUoc3RvcmUuZGlyZWN0b3J5LCAicnVsZXMuanNvbi5iYWsiKSkpCiAgICAgICAgdmFsIHJlc3RvcmVkID0gSGlnaGxpZ2h0UnVsZVN0b3JlKHN0b3JlLmRpcmVjdG9yeSkKICAgICAgICBhc3NlcnRFcXVhbHMoInNhdmVkIiwgcmVzdG9yZWQuYWxsKCkuc2luZ2xlKCkua2V5d29yZCkKICAgICAgICByZXN0b3JlZC5wdXQocmVzdG9yZWQuYWxsKCkuc2luZ2xlKCkuY29weShuYW1lID0gInVwZGF0ZWQiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoInVwZGF0ZWQiLCBIaWdobGlnaHRSdWxlU3RvcmUoc3RvcmUuZGlyZWN0b3J5KS5hbGwoKS5zaW5nbGUoKS5uYW1lKQogICAgfQoKICAgIEBUZXN0IGZ1biBhc3NldExvb2t1cFJlamVjdHNQYXRoc0FuZEludmFsaWRJZHMoKSB7CiAgICAgICAgdmFsIHN0b3JlID0gc3RvcmUoKQogICAgICAgIGFzc2VydE51bGwoc3RvcmUuYXNzZXRGaWxlKCIuLi9ydWxlcy5qc29uIikpCiAgICAgICAgYXNzZXJ0TnVsbChzdG9yZS5hc3NldEZpbGUoIkM6XFxzZWNyZXQiKSkKICAgICAgICBhc3NlcnROdWxsKHN0b3JlLmFzc2V0RmlsZSgiYSIucmVwZWF0KDYzKSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGludmFsaWRNdXRhdGlvbkxlYXZlc1ByZXZpb3VzbHlTYXZlZFJ1bGVzSW50YWN0KCkgewogICAgICAgIHZhbCBzdG9yZSA9IHN0b3JlKCkKICAgICAgICBzdG9yZS5wdXQoSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gInNhdmVkIikpCiAgICAgICAgYXNzZXJ0VGhyb3dzKElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyBzdG9yZS5wdXQoSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIngiLnJlcGVhdCgxNjM4NSkpKSB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJzYXZlZCIsIEhpZ2hsaWdodFJ1bGVTdG9yZShzdG9yZS5kaXJlY3RvcnkpLmFsbCgpLnNpbmdsZSgpLmtleXdvcmQpCiAgICB9CgogICAgQFRlc3QgZnVuIGZpbHRlcmVkUmVvcmRlckxlYXZlc0hpZGRlblJ1bGVzSW5UaGVpck9yaWdpbmFsU2xvdHMoKSB7CiAgICAgICAgdmFsIHN0b3JlID0gc3RvcmUoKQogICAgICAgIHZhbCBydWxlcyA9ICgwLi40KS5tYXAgeyBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSBpdC50b1N0cmluZygpLCBlbmFibGVkID0gaXQgIT0gMikgfQogICAgICAgIHN0b3JlLmltcG9ydFBhY2thZ2UoSGlnaGxpZ2h0UGFja2FnZShydWxlcywgZW1wdHlNYXAoKSkpCiAgICAgICAgc3RvcmUucmVvcmRlcihsaXN0T2YocnVsZXNbNF0uaWQsIHJ1bGVzWzJdLmlkLCBydWxlc1swXS5pZCwgcnVsZXNbMF0uaWQsICJkZWxldGVkIikpCiAgICAgICAgdmFsIHJlc3RvcmVkID0gSGlnaGxpZ2h0UnVsZVN0b3JlKHN0b3JlLmRpcmVjdG9yeSkuYWxsKCkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCI0IiwgIjEiLCAiMiIsICIzIiwgIjAiKSwgcmVzdG9yZWQubWFwIHsgaXQua2V5d29yZCB9KQogICAgICAgIGFzc2VydEVxdWFscygoMC4uNCkudG9MaXN0KCksIHJlc3RvcmVkLm1hcCB7IGl0LnNvcnRPcmRlciB9KQogICAgICAgIGFzc2VydEZhbHNlKHJlc3RvcmVkLnNpbmdsZSB7IGl0LmlkID09IHJ1bGVzWzJdLmlkIH0uZW5hYmxlZCkKICAgIH0KCiAgICBAVGVzdCBmdW4gc2F2aW5nQW5PbGRFZGl0b3JEcmFmdERvZXNOb3RVbmRvQVNlcGFyYXRlUmVvcmRlcigpIHsKICAgICAgICB2YWwgc3RvcmUgPSBzdG9yZSgpCiAgICAgICAgdmFsIHJ1bGVzID0gKDAuLjIpLm1hcCB7IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9IGl0LnRvU3RyaW5nKCkpIH0KICAgICAgICBzdG9yZS5pbXBvcnRQYWNrYWdlKEhpZ2hsaWdodFBhY2thZ2UocnVsZXMsIGVtcHR5TWFwKCkpKQogICAgICAgIHZhbCBkcmFmdCA9IHN0b3JlLmFsbCgpLmZpcnN0KCkuY29weShuYW1lID0gIue8lui+keWQjueahOWQjeensCIpCiAgICAgICAgc3RvcmUucmVvcmRlcihydWxlcy5yZXZlcnNlZCgpLm1hcCB7IGl0LmlkIH0pCiAgICAgICAgc3RvcmUucHV0KGRyYWZ0KQogICAgICAgIHZhbCByZXN0b3JlZCA9IEhpZ2hsaWdodFJ1bGVTdG9yZShzdG9yZS5kaXJlY3RvcnkpLmFsbCgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiMiIsICIxIiwgIjAiKSwgcmVzdG9yZWQubWFwIHsgaXQua2V5d29yZCB9KQogICAgICAgIGFzc2VydEVxdWFscygi57yW6L6R5ZCO55qE5ZCN56ewIiwgcmVzdG9yZWQubGFzdCgpLm5hbWUpCiAgICB9CgogICAgQFRlc3QgZnVuIG5hcnJvd1VwZGF0ZXNLZWVwTmV3ZXJGaWVsZHNBbmRDYW5ub3RSZXN1cnJlY3REZWxldGVkUnVsZXMoKSB7CiAgICAgICAgdmFsIHN0b3JlID0gc3RvcmUoKQogICAgICAgIHZhbCBydWxlID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIndvcmQiKQogICAgICAgIHN0b3JlLnB1dChydWxlKQogICAgICAgIHN0b3JlLnVwZGF0ZShydWxlLmlkKSB7IGl0LmNvcHkoZW5hYmxlZCA9IGZhbHNlKSB9CiAgICAgICAgc3RvcmUudXBkYXRlKHJ1bGUuaWQpIHsgaXQuY29weShnbG9iYWwgPSBmYWxzZSwgYm9va1VybCA9ICJib29rIikgfQogICAgICAgIHZhbCB1cGRhdGVkID0gSGlnaGxpZ2h0UnVsZVN0b3JlKHN0b3JlLmRpcmVjdG9yeSkuYWxsKCkuc2luZ2xlKCkKICAgICAgICBhc3NlcnRGYWxzZSh1cGRhdGVkLmVuYWJsZWQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJib29rIiwgdXBkYXRlZC5ib29rVXJsKQogICAgICAgIHN0b3JlLmRlbGV0ZShydWxlLmlkKQogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsU3RhdGVFeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgc3RvcmUudXBkYXRlKHJ1bGUuaWQpIHsgaXQuY29weShlbmFibGVkID0gdHJ1ZSkgfQogICAgICAgIH0KICAgICAgICBhc3NlcnRUcnVlKHN0b3JlLmFsbCgpLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gdW5jaGFuZ2VkQW5kT3V0ZGF0ZWREcmFnT3JkZXJzRG9Ob3RJbnZhbGlkYXRlVGhlUmVhZGVyKCkgewogICAgICAgIHZhbCBzdG9yZSA9IHN0b3JlKCkKICAgICAgICB2YWwgcnVsZXMgPSAoMC4uMikubWFwIHsgSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gaXQudG9TdHJpbmcoKSkgfQogICAgICAgIHN0b3JlLmltcG9ydFBhY2thZ2UoSGlnaGxpZ2h0UGFja2FnZShydWxlcywgZW1wdHlNYXAoKSkpCiAgICAgICAgdmFsIHJldmlzaW9uID0gc3RvcmUucmV2aXNpb24oKQogICAgICAgIHN0b3JlLnJlb3JkZXIocnVsZXMubWFwIHsgaXQuaWQgfSkKICAgICAgICBzdG9yZS5yZW9yZGVyKGxpc3RPZigiZGVsZXRlZCIsIHJ1bGVzLmZpcnN0KCkuaWQpKQogICAgICAgIHN0b3JlLnJlb3JkZXIoZW1wdHlMaXN0KCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHJldmlzaW9uLCBzdG9yZS5yZXZpc2lvbigpKQogICAgfQoKICAgIEBUZXN0IGZ1biByZWltcG9ydFJlcGFpcnNNaXNzaW5nT3JEYW1hZ2VkU2hhcmVkQXJ0d29ya1dpdGhvdXRSZXNldHRpbmdSdWxlcygpIHsKICAgICAgICB2YWwgc3RvcmUgPSBzdG9yZSgpCiAgICAgICAgdmFsIGltYWdlID0gYnl0ZUFycmF5T2YoMSwgMiwgMywgNCkKICAgICAgICB2YWwgaWQgPSBIaWdobGlnaHRQYWNrYWdlUGFyc2VyLnNoYTI1NihpbWFnZSkKICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICLmsJTms6EiLCBhc3NldCA9IGlkKQogICAgICAgIHZhbCBwYWNrID0gSGlnaGxpZ2h0UGFja2FnZShsaXN0T2YocnVsZSksIG1hcE9mKGlkIHRvIGltYWdlKSkKICAgICAgICBzdG9yZS5pbXBvcnRQYWNrYWdlKHBhY2spCiAgICAgICAgc3RvcmUudXBkYXRlKHJ1bGUuaWQpIHsgaXQuY29weShlbmFibGVkID0gZmFsc2UpIH0KICAgICAgICB2YWwgb3JpZ2luYWwgPSBzdG9yZS5hbGwoKS5zaW5nbGUoKQogICAgICAgIGZvciAobWlzc2luZyBpbiBsaXN0T2YodHJ1ZSwgZmFsc2UpKSB7CiAgICAgICAgICAgIHZhbCBmaWxlID0gc3RvcmUuYXNzZXRGaWxlKGlkKSEhCiAgICAgICAgICAgIGlmIChtaXNzaW5nKSBhc3NlcnRUcnVlKGZpbGUuZGVsZXRlKCkpIGVsc2UgZmlsZS53cml0ZUJ5dGVzKGJ5dGVBcnJheU9mKDUsIDYpKQogICAgICAgICAgICB2YWwgcmV2aXNpb24gPSBzdG9yZS5yZXZpc2lvbigpCiAgICAgICAgICAgIHZhbCByZXBvcnQgPSBzdG9yZS5pbXBvcnRQYWNrYWdlKHBhY2spCiAgICAgICAgICAgIGFzc2VydEVxdWFscygwLCByZXBvcnQuYWRkZWQpCiAgICAgICAgICAgIGFzc2VydEVxdWFscygxLCByZXBvcnQuZHVwbGljYXRlcykKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKG9yaWdpbmFsLCBzdG9yZS5hbGwoKS5zaW5nbGUoKSkKICAgICAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMoaW1hZ2UsIHN0b3JlLmFzc2V0RmlsZShpZCk/LnJlYWRCeXRlcygpKQogICAgICAgICAgICBhc3NlcnROb3RFcXVhbHMocmV2aXNpb24sIHN0b3JlLnJldmlzaW9uKCkpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.help.book.highlight
+
+import org.junit.Assert.*
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.io.File
+
+class HighlightRuleStoreTest {
+    @get:Rule val temporary = TemporaryFolder()
+    private fun store() = HighlightRuleStore(temporary.newFolder())
+
+    @Test fun metadataSurvivesReopeningWithoutEmbeddingImageBytes() {
+        val store = store()
+        val image = ByteArray(500_000) { 7 }
+        val id = HighlightPackageParser.sha256(image)
+        val rule = HighlightRule(keyword = "text", asset = id)
+        assertEquals(1, store.importPackage(HighlightPackage(listOf(rule), mapOf(id to image))).added)
+        assertTrue(File(store.directory, "rules.json").length() < 2048)
+        assertArrayEquals(image, store.assetFile(id)!!.readBytes())
+        assertEquals(rule.id, HighlightRuleStore(store.directory).all().single().id)
+    }
+
+    @Test fun reimportDoesNotResetUserEnabledStateOrDuplicateRules() {
+        val store = store()
+        val rule = HighlightRule(name = "规则", keyword = "word")
+        val pack = HighlightPackage(listOf(rule), emptyMap())
+        store.importPackage(pack)
+        store.put(store.all().single().copy(enabled = false))
+        val result = store.importPackage(pack.copy(rules = listOf(rule.copy(id = "different", sortOrder = 50))))
+        assertEquals(0, result.added)
+        assertEquals(1, result.duplicates)
+        assertFalse(store.all().single().enabled)
+    }
+
+    @Test fun equalNamesWithDifferentExpressionsRemainSeparate() {
+        val store = store()
+        val a = HighlightRule(name = "同名", keyword = "a")
+        val b = HighlightRule(name = "同名", keyword = "b")
+        assertEquals(2, store.importPackage(HighlightPackage(listOf(a, b), emptyMap())).added)
+    }
+
+    @Test fun bookAndStyledScopesAreAppliedIndependently() {
+        val store = store()
+        val all = HighlightRule(keyword = "all")
+        val local = HighlightRule(keyword = "local", global = false, bookUrl = "A")
+        val plain = HighlightRule(keyword = "plain", applyToStyledBooks = false)
+        val disabled = HighlightRule(keyword = "disabled", enabled = false)
+        store.importPackage(HighlightPackage(listOf(all, local, plain, disabled), emptyMap()))
+        assertEquals(listOf("all", "local", "plain"), store.active("A", false).map { it.keyword })
+        assertEquals(listOf("all"), store.active("B", true).map { it.keyword })
+    }
+
+    @Test fun reorderAndDeletePersistWithoutChangingEnabledFlags() {
+        val store = store()
+        val a = HighlightRule(keyword = "a", enabled = false)
+        val b = HighlightRule(keyword = "b")
+        store.importPackage(HighlightPackage(listOf(a, b), emptyMap()))
+        val revision = store.revision()
+        store.reorder(listOf(b.id, a.id))
+        assertNotEquals(revision, store.revision())
+        assertEquals(listOf("b", "a"), HighlightRuleStore(store.directory).all().map { it.keyword })
+        assertFalse(store.all().last().enabled)
+        store.delete(b.id)
+        assertEquals(listOf(a.id), store.all().map { it.id })
+    }
+
+    @Test fun backupAndRestoreIncludeSharedAssetsAndBookBindings() {
+        val original = store()
+        val bytes = byteArrayOf(1, 2, 3)
+        val id = HighlightPackageParser.sha256(bytes)
+        val rule = HighlightRule(keyword = "bound", global = false, bookUrl = "A", asset = id)
+        original.importPackage(HighlightPackage(listOf(rule), mapOf(id to bytes)))
+        val backup = temporary.newFolder()
+        original.backupTo(backup)
+        val target = store()
+        target.restoreFrom(backup)
+        assertEquals("A", target.all().single().bookUrl)
+        assertArrayEquals(bytes, target.assetFile(id)!!.readBytes())
+    }
+
+    @Test fun interruptedIndexReplacementCanRecoverFromTheBackup() {
+        val store = store()
+        store.put(HighlightRule(keyword = "saved"))
+        val file = File(store.directory, "rules.json")
+        assertTrue(file.renameTo(File(store.directory, "rules.json.bak")))
+        val restored = HighlightRuleStore(store.directory)
+        assertEquals("saved", restored.all().single().keyword)
+        restored.put(restored.all().single().copy(name = "updated"))
+        assertEquals("updated", HighlightRuleStore(store.directory).all().single().name)
+    }
+
+    @Test fun assetLookupRejectsPathsAndInvalidIds() {
+        val store = store()
+        assertNull(store.assetFile("../rules.json"))
+        assertNull(store.assetFile("C:\\secret"))
+        assertNull(store.assetFile("a".repeat(63)))
+    }
+
+    @Test fun invalidMutationLeavesPreviouslySavedRulesIntact() {
+        val store = store()
+        store.put(HighlightRule(keyword = "saved"))
+        assertThrows(IllegalArgumentException::class.java) { store.put(HighlightRule(keyword = "x".repeat(16385))) }
+        assertEquals("saved", HighlightRuleStore(store.directory).all().single().keyword)
+    }
+
+    @Test fun filteredReorderLeavesHiddenRulesInTheirOriginalSlots() {
+        val store = store()
+        val rules = (0..4).map { HighlightRule(keyword = it.toString(), enabled = it != 2) }
+        store.importPackage(HighlightPackage(rules, emptyMap()))
+        store.reorder(listOf(rules[4].id, rules[2].id, rules[0].id, rules[0].id, "deleted"))
+        val restored = HighlightRuleStore(store.directory).all()
+        assertEquals(listOf("4", "1", "2", "3", "0"), restored.map { it.keyword })
+        assertEquals((0..4).toList(), restored.map { it.sortOrder })
+        assertFalse(restored.single { it.id == rules[2].id }.enabled)
+    }
+
+    @Test fun savingAnOldEditorDraftDoesNotUndoASeparateReorder() {
+        val store = store()
+        val rules = (0..2).map { HighlightRule(keyword = it.toString()) }
+        store.importPackage(HighlightPackage(rules, emptyMap()))
+        val draft = store.all().first().copy(name = "编辑后的名称")
+        store.reorder(rules.reversed().map { it.id })
+        store.put(draft)
+        val restored = HighlightRuleStore(store.directory).all()
+        assertEquals(listOf("2", "1", "0"), restored.map { it.keyword })
+        assertEquals("编辑后的名称", restored.last().name)
+    }
+
+    @Test fun narrowUpdatesKeepNewerFieldsAndCannotResurrectDeletedRules() {
+        val store = store()
+        val rule = HighlightRule(keyword = "word")
+        store.put(rule)
+        store.update(rule.id) { it.copy(enabled = false) }
+        store.update(rule.id) { it.copy(global = false, bookUrl = "book") }
+        val updated = HighlightRuleStore(store.directory).all().single()
+        assertFalse(updated.enabled)
+        assertEquals("book", updated.bookUrl)
+        store.delete(rule.id)
+        assertThrows(IllegalStateException::class.java) {
+            store.update(rule.id) { it.copy(enabled = true) }
+        }
+        assertTrue(store.all().isEmpty())
+    }
+
+    @Test fun unchangedAndOutdatedDragOrdersDoNotInvalidateTheReader() {
+        val store = store()
+        val rules = (0..2).map { HighlightRule(keyword = it.toString()) }
+        store.importPackage(HighlightPackage(rules, emptyMap()))
+        val revision = store.revision()
+        store.reorder(rules.map { it.id })
+        store.reorder(listOf("deleted", rules.first().id))
+        store.reorder(emptyList())
+        assertEquals(revision, store.revision())
+    }
+
+    @Test fun reimportRepairsMissingOrDamagedSharedArtworkWithoutResettingRules() {
+        val store = store()
+        val image = byteArrayOf(1, 2, 3, 4)
+        val id = HighlightPackageParser.sha256(image)
+        val rule = HighlightRule(keyword = "气泡", asset = id)
+        val pack = HighlightPackage(listOf(rule), mapOf(id to image))
+        store.importPackage(pack)
+        store.update(rule.id) { it.copy(enabled = false) }
+        val original = store.all().single()
+        for (missing in listOf(true, false)) {
+            val file = store.assetFile(id)!!
+            if (missing) assertTrue(file.delete()) else file.writeBytes(byteArrayOf(5, 6))
+            val revision = store.revision()
+            val report = store.importPackage(pack)
+            assertEquals(0, report.added)
+            assertEquals(1, report.duplicates)
+            assertEquals(original, store.all().single())
+            assertArrayEquals(image, store.assetFile(id)?.readBytes())
+            assertNotEquals(revision, store.revision())
+        }
+    }
+}

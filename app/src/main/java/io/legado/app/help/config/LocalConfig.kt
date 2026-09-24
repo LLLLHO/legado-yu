@@ -1,1 +1,139 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5TaGFyZWRQcmVmZXJlbmNlcwppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LmVkaXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0Qm9vbGVhbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wdXRCb29sZWFuCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnB1dEludAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wdXRMb25nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnB1dFN0cmluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5yZW1vdmUKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAoKQFN1cHByZXNzKCJDb25zdFByb3BlcnR5TmFtZSIpCm9iamVjdCBMb2NhbENvbmZpZyA6IFNoYXJlZFByZWZlcmVuY2VzCmJ5IGFwcEN0eC5nZXRTaGFyZWRQcmVmZXJlbmNlcygibG9jYWwiLCBDb250ZXh0Lk1PREVfUFJJVkFURSkgewoKICAgIHByaXZhdGUgY29uc3QgdmFsIHZlcnNpb25Db2RlS2V5ID0gImFwcFZlcnNpb25Db2RlIgoKICAgIC8qKgogICAgICog5pys5Zyw5a+G56CBLOeUqOadpeWvuemcgOimgeWkh+S7veeahOaVj+aEn+S/oeaBr+WKoOWvhizlpoIgd2ViZGF2IOmFjee9ruetiQogICAgICovCiAgICB2YXIgcGFzc3dvcmQ6IFN0cmluZz8KICAgICAgICBnZXQoKSA9IGdldFN0cmluZygicGFzc3dvcmQiLCBudWxsKQogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICBpZiAodmFsdWUgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgcHV0U3RyaW5nKCJwYXNzd29yZCIsIHZhbHVlKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgcmVtb3ZlKCJwYXNzd29yZCIpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgdmFyIGxhc3RCYWNrdXA6IExvbmcKICAgICAgICBnZXQoKSA9IGdldExvbmcoImxhc3RCYWNrdXAiLCAwKQogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICBwdXRMb25nKCJsYXN0QmFja3VwIiwgdmFsdWUpCiAgICAgICAgfQoKICAgIHZhciBwcml2YWN5UG9saWN5T2s6IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IGdldEJvb2xlYW4oInByaXZhY3lQb2xpY3lPayIpCiAgICAgICAgc2V0KHZhbHVlKSB7CiAgICAgICAgICAgIHB1dEJvb2xlYW4oInByaXZhY3lQb2xpY3lPayIsIHZhbHVlKQogICAgICAgIH0KCiAgICB2YWwgcmVhZEhlbHBWZXJzaW9uSXNMYXN0OiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBpc0xhc3RWZXJzaW9uKDEsICJyZWFkSGVscFZlcnNpb24iLCAiZmlyc3RSZWFkIikKCiAgICB2YWwgYmFja3VwSGVscFZlcnNpb25Jc0xhc3Q6IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IGlzTGFzdFZlcnNpb24oMSwgImJhY2t1cEhlbHBWZXJzaW9uIiwgImZpcnN0QmFja3VwIikKCiAgICB2YWwgcmVhZE1lbnVIZWxwVmVyc2lvbklzTGFzdDogQm9vbGVhbgogICAgICAgIGdldCgpID0gaXNMYXN0VmVyc2lvbigxLCAicmVhZE1lbnVIZWxwVmVyc2lvbiIsICJmaXJzdFJlYWRNZW51IikKCiAgICB2YWwgYm9va1NvdXJjZXNIZWxwVmVyc2lvbklzTGFzdDogQm9vbGVhbgogICAgICAgIGdldCgpID0gaXNMYXN0VmVyc2lvbigxLCAiYm9va1NvdXJjZUhlbHBWZXJzaW9uIiwgImZpcnN0T3BlbkJvb2tTb3VyY2VzIikKCiAgICB2YWwgd2ViRGF2Qm9va0hlbHBWZXJzaW9uSXNMYXN0OiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBpc0xhc3RWZXJzaW9uKDEsICJ3ZWJEYXZCb29rSGVscFZlcnNpb24iLCAiZmlyc3RPcGVuV2ViRGF2Qm9vayIpCgogICAgdmFsIHJ1bGVIZWxwVmVyc2lvbklzTGFzdDogQm9vbGVhbgogICAgICAgIGdldCgpID0gaXNMYXN0VmVyc2lvbigxLCAicnVsZUhlbHBWZXJzaW9uIikKCiAgICB2YWwgbmVlZFVwSHR0cFRUUzogQm9vbGVhbgogICAgICAgIGdldCgpID0gIWlzTGFzdFZlcnNpb24oNiwgImh0dHBUdHNWZXJzaW9uIikKCiAgICB2YWwgbmVlZFVwVHh0VG9jUnVsZTogQm9vbGVhbgogICAgICAgIGdldCgpID0gIWlzTGFzdFZlcnNpb24oMywgInR4dFRvY1J1bGVWZXJzaW9uIikKCiAgICB2YWwgbmVlZFVwUnNzU291cmNlczogQm9vbGVhbgogICAgICAgIGdldCgpID0gIWlzTGFzdFZlcnNpb24oNiwgInJzc1NvdXJjZVZlcnNpb24iKQoKICAgIHZhbCBuZWVkVXBEaWN0UnVsZTogQm9vbGVhbgogICAgICAgIGdldCgpID0gIWlzTGFzdFZlcnNpb24oMiwgIm5lZWRVcERpY3RSdWxlIikKCiAgICB2YXIgdmVyc2lvbkNvZGUKICAgICAgICBnZXQoKSA9IGdldExvbmcodmVyc2lvbkNvZGVLZXksIDApCiAgICAgICAgc2V0KHZhbHVlKSB7CiAgICAgICAgICAgIGVkaXQgeyBwdXRMb25nKHZlcnNpb25Db2RlS2V5LCB2YWx1ZSkgfQogICAgICAgIH0KICAgIHZhciBsYXN0Q2hlY2tVcGRhdGU6IExvbmcKICAgICAgICBnZXQoKSA9IGdldExvbmcoImxhc3RDaGVja1VwZGF0ZSIsIDApCiAgICAgICAgc2V0KHZhbHVlKSB7CiAgICAgICAgICAgIHB1dExvbmcoImxhc3RDaGVja1VwZGF0ZSIsIHZhbHVlKQogICAgICAgIH0KCiAgICB2YWwgaXNGaXJzdE9wZW5BcHA6IEJvb2xlYW4KICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIHZhbCB2YWx1ZSA9IGdldEJvb2xlYW4oImZpcnN0T3BlbiIsIHRydWUpCiAgICAgICAgICAgIGlmICh2YWx1ZSkgewogICAgICAgICAgICAgICAgZWRpdCB7IHB1dEJvb2xlYW4oImZpcnN0T3BlbiIsIGZhbHNlKSB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHZhbHVlCiAgICAgICAgfQoKICAgIEBTdXBwcmVzcygiU2FtZVBhcmFtZXRlclZhbHVlIikKICAgIHByaXZhdGUgZnVuIGlzTGFzdFZlcnNpb24oCiAgICAgICAgbGFzdFZlcnNpb246IEludCwKICAgICAgICB2ZXJzaW9uS2V5OiBTdHJpbmcsCiAgICAgICAgZmlyc3RPcGVuS2V5OiBTdHJpbmc/ID0gbnVsbAogICAgKTogQm9vbGVhbiB7CiAgICAgICAgdmFyIHZlcnNpb24gPSBnZXRJbnQodmVyc2lvbktleSwgMCkKICAgICAgICBpZiAodmVyc2lvbiA9PSAwICYmIGZpcnN0T3BlbktleSAhPSBudWxsKSB7CiAgICAgICAgICAgIGlmICghZ2V0Qm9vbGVhbihmaXJzdE9wZW5LZXksIHRydWUpKSB7CiAgICAgICAgICAgICAgICB2ZXJzaW9uID0gMQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlmICh2ZXJzaW9uIDwgbGFzdFZlcnNpb24pIHsKICAgICAgICAgICAgZWRpdCB7IHB1dEludCh2ZXJzaW9uS2V5LCBsYXN0VmVyc2lvbikgfQogICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICB2YXIgYm9va0luZm9EZWxldGVBbGVydDogQm9vbGVhbgogICAgICAgIGdldCgpID0gZ2V0Qm9vbGVhbigiYm9va0luZm9EZWxldGVBbGVydCIsIHRydWUpCiAgICAgICAgc2V0KHZhbHVlKSB7CiAgICAgICAgICAgIHB1dEJvb2xlYW4oImJvb2tJbmZvRGVsZXRlQWxlcnQiLCB2YWx1ZSkKICAgICAgICB9CgogICAgdmFyIGRlbGV0ZUJvb2tPcmlnaW5hbDogQm9vbGVhbgogICAgICAgIGdldCgpID0gZ2V0Qm9vbGVhbigiZGVsZXRlQm9va09yaWdpbmFsIikKICAgICAgICBzZXQodmFsdWUpIHsKICAgICAgICAgICAgcHV0Qm9vbGVhbigiZGVsZXRlQm9va09yaWdpbmFsIiwgdmFsdWUpCiAgICAgICAgfQoKICAgIC8qKiBMYXN0IGludGVydmFsIHVzZWQgYnkgdGhlIHBlci1ib29rIHNjaGVkdWxlZCB1cGRhdGUgZGlhbG9nLiAqLwogICAgdmFyIGJvb2tBdXRvVGFza0ludGVydmFsSG91cnM6IEludAogICAgICAgIGdldCgpID0gZ2V0SW50KCJib29rQXV0b1Rhc2tJbnRlcnZhbEhvdXJzIiwgMSkKICAgICAgICBzZXQodmFsdWUpIHsKICAgICAgICAgICAgcHV0SW50KCJib29rQXV0b1Rhc2tJbnRlcnZhbEhvdXJzIiwgdmFsdWUpCiAgICAgICAgfQoKICAgIHZhciBhcHBDcmFzaDogQm9vbGVhbgogICAgICAgIGdldCgpID0gZ2V0Qm9vbGVhbigiYXBwQ3Jhc2giKQogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICBwdXRCb29sZWFuKCJhcHBDcmFzaCIsIHZhbHVlKQogICAgICAgIH0KCn0K
+package io.legado.app.help.config
+
+import android.content.Context
+import android.content.SharedPreferences
+import androidx.core.content.edit
+import io.legado.app.utils.getBoolean
+import io.legado.app.utils.putBoolean
+import io.legado.app.utils.putInt
+import io.legado.app.utils.putLong
+import io.legado.app.utils.putString
+import io.legado.app.utils.remove
+import splitties.init.appCtx
+
+@Suppress("ConstPropertyName")
+object LocalConfig : SharedPreferences
+by appCtx.getSharedPreferences("local", Context.MODE_PRIVATE) {
+
+    private const val versionCodeKey = "appVersionCode"
+
+    /**
+     * 本地密码,用来对需要备份的敏感信息加密,如 webdav 配置等
+     */
+    var password: String?
+        get() = getString("password", null)
+        set(value) {
+            if (value != null) {
+                putString("password", value)
+            } else {
+                remove("password")
+            }
+        }
+
+    var lastBackup: Long
+        get() = getLong("lastBackup", 0)
+        set(value) {
+            putLong("lastBackup", value)
+        }
+
+    var privacyPolicyOk: Boolean
+        get() = getBoolean("privacyPolicyOk")
+        set(value) {
+            putBoolean("privacyPolicyOk", value)
+        }
+
+    val readHelpVersionIsLast: Boolean
+        get() = isLastVersion(1, "readHelpVersion", "firstRead")
+
+    val backupHelpVersionIsLast: Boolean
+        get() = isLastVersion(1, "backupHelpVersion", "firstBackup")
+
+    val readMenuHelpVersionIsLast: Boolean
+        get() = isLastVersion(1, "readMenuHelpVersion", "firstReadMenu")
+
+    val bookSourcesHelpVersionIsLast: Boolean
+        get() = isLastVersion(1, "bookSourceHelpVersion", "firstOpenBookSources")
+
+    val webDavBookHelpVersionIsLast: Boolean
+        get() = isLastVersion(1, "webDavBookHelpVersion", "firstOpenWebDavBook")
+
+    val ruleHelpVersionIsLast: Boolean
+        get() = isLastVersion(1, "ruleHelpVersion")
+
+    val needUpHttpTTS: Boolean
+        get() = !isLastVersion(6, "httpTtsVersion")
+
+    val needUpTxtTocRule: Boolean
+        get() = !isLastVersion(3, "txtTocRuleVersion")
+
+    val needUpRssSources: Boolean
+        get() = !isLastVersion(6, "rssSourceVersion")
+
+    val needUpDictRule: Boolean
+        get() = !isLastVersion(2, "needUpDictRule")
+
+    var versionCode
+        get() = getLong(versionCodeKey, 0)
+        set(value) {
+            edit { putLong(versionCodeKey, value) }
+        }
+    var lastCheckUpdate: Long
+        get() = getLong("lastCheckUpdate", 0)
+        set(value) {
+            putLong("lastCheckUpdate", value)
+        }
+
+    val isFirstOpenApp: Boolean
+        get() {
+            val value = getBoolean("firstOpen", true)
+            if (value) {
+                edit { putBoolean("firstOpen", false) }
+            }
+            return value
+        }
+
+    @Suppress("SameParameterValue")
+    private fun isLastVersion(
+        lastVersion: Int,
+        versionKey: String,
+        firstOpenKey: String? = null
+    ): Boolean {
+        var version = getInt(versionKey, 0)
+        if (version == 0 && firstOpenKey != null) {
+            if (!getBoolean(firstOpenKey, true)) {
+                version = 1
+            }
+        }
+        if (version < lastVersion) {
+            edit { putInt(versionKey, lastVersion) }
+            return false
+        }
+        return true
+    }
+
+    var bookInfoDeleteAlert: Boolean
+        get() = getBoolean("bookInfoDeleteAlert", true)
+        set(value) {
+            putBoolean("bookInfoDeleteAlert", value)
+        }
+
+    var deleteBookOriginal: Boolean
+        get() = getBoolean("deleteBookOriginal")
+        set(value) {
+            putBoolean("deleteBookOriginal", value)
+        }
+
+    /** Last interval used by the per-book scheduled update dialog. */
+    var bookAutoTaskIntervalHours: Int
+        get() = getInt("bookAutoTaskIntervalHours", 1)
+        set(value) {
+            putInt("bookAutoTaskIntervalHours", value)
+        }
+
+    var appCrash: Boolean
+        get() = getBoolean("appCrash")
+        set(value) {
+            putBoolean("appCrash", value)
+        }
+
+}

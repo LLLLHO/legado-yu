@@ -1,1 +1,184 @@
-QGZpbGU6U3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKCnBhY2thZ2UgaW8ubGVnYWRvLmFwcC51aS5yc3MuZmF2b3JpdGVzCgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudmlldy5NZW51CmltcG9ydCBhbmRyb2lkLnZpZXcuTWVudUl0ZW0KaW1wb3J0IGFuZHJvaWQudmlldy5TdWJNZW51CmltcG9ydCBhbmRyb2lkeC5mcmFnbWVudC5hcHAuRnJhZ21lbnQKaW1wb3J0IGFuZHJvaWR4LmZyYWdtZW50LmFwcC5GcmFnbWVudFN0YXRlUGFnZXJBZGFwdGVyCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUubGlmZWN5Y2xlU2NvcGUKaW1wb3J0IGFuZHJvaWR4LnZpZXdwYWdlci53aWRnZXQuVmlld1BhZ2VyCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuQWN0aXZpdHlSc3NGYXZvcml0ZXNCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5kaWFsb2dzLmFsZXJ0CmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hY2NlbnRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nb25lCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlzaWJsZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzLklPCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmNhdGNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5kaXN0aW5jdFVudGlsQ2hhbmdlZAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmxvd09uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCgovKioKICog5pS26JeP5aS5CiAqLwpjbGFzcyBSc3NGYXZvcml0ZXNBY3Rpdml0eSA6IEJhc2VBY3Rpdml0eTxBY3Rpdml0eVJzc0Zhdm9yaXRlc0JpbmRpbmc+KCkgewoKICAgIG92ZXJyaWRlIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKEFjdGl2aXR5UnNzRmF2b3JpdGVzQmluZGluZzo6aW5mbGF0ZSkKICAgIHByaXZhdGUgdmFsIGFkYXB0ZXIgYnkgbGF6eSB7IFRhYkZyYWdtZW50UGFnZUFkYXB0ZXIoKSB9CiAgICBwcml2YXRlIHZhciBncm91cExpc3QgPSBtdXRhYmxlTGlzdE9mPFN0cmluZz4oKQogICAgcHJpdmF0ZSB2YXIgZ3JvdXBzTWVudTogU3ViTWVudT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBjdXJyZW50R3JvdXAgPSAiIgoKICAgIG92ZXJyaWRlIGZ1biBvbkFjdGl2aXR5Q3JlYXRlZChzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBpbml0VmlldygpCiAgICAgICAgdXBGcmFnbWVudHMoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblJlc3VtZSgpIHsKICAgICAgICBzdXBlci5vblJlc3VtZSgpCiAgICAgICAgLy/ku45SZWFkUnNzQWN0aXZpdHnpgIDlh7rml7bvvIzliKTmlq3mmK/lkKbpnIDopoHph43mlrDlrprkvY10YWJMYXlvdXTpgInkuK3pobkKICAgICAgICBpZiAoY3VycmVudEdyb3VwLmlzTm90RW1wdHkoKSAmJiBncm91cExpc3QuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIHZhciBpdGVtID0gZ3JvdXBMaXN0LmluZGV4T2YoY3VycmVudEdyb3VwKQogICAgICAgICAgICB2YWwgY3VycmVudEl0ZW0gPSBiaW5kaW5nLnZpZXdQYWdlci5jdXJyZW50SXRlbQogICAgICAgICAgICAvL+WmguaenOWdkOagh+ayoeacieWPmOWMlu+8jOWImee7k+adnwogICAgICAgICAgICBpZiAoaXRlbSA9PSBjdXJyZW50SXRlbSkgewogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGl0ZW0gPT0gLTEpIHsKICAgICAgICAgICAgICAgIGl0ZW0gPSBjdXJyZW50SXRlbQogICAgICAgICAgICB9CiAgICAgICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICBkZWxheSgxMDApCiAgICAgICAgICAgICAgICBiaW5kaW5nLnRhYkxheW91dC5nZXRUYWJBdChpdGVtKT8uc2VsZWN0KCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbml0VmlldygpIHsKICAgICAgICBiaW5kaW5nLnZpZXdQYWdlci5hZGFwdGVyID0gYWRhcHRlcgogICAgICAgIGJpbmRpbmcudmlld1BhZ2VyLmFkZE9uUGFnZUNoYW5nZUxpc3RlbmVyKG9iamVjdCA6IFZpZXdQYWdlci5PblBhZ2VDaGFuZ2VMaXN0ZW5lciB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblBhZ2VTY3JvbGxlZCgKICAgICAgICAgICAgICAgIHBvc2l0aW9uOiBJbnQsCiAgICAgICAgICAgICAgICBwb3NpdGlvbk9mZnNldDogRmxvYXQsCiAgICAgICAgICAgICAgICBwb3NpdGlvbk9mZnNldFBpeGVsczogSW50CiAgICAgICAgICAgICkgewogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25QYWdlU2VsZWN0ZWQocG9zaXRpb246IEludCkgewogICAgICAgICAgICAgICAgY3VycmVudEdyb3VwID0gZ3JvdXBMaXN0W3Bvc2l0aW9uXQogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25QYWdlU2Nyb2xsU3RhdGVDaGFuZ2VkKHN0YXRlOiBJbnQpIHt9CgogICAgICAgIH0pCiAgICAgICAgYmluZGluZy50YWJMYXlvdXQuc2V0dXBXaXRoVmlld1BhZ2VyKGJpbmRpbmcudmlld1BhZ2VyKQogICAgICAgIGJpbmRpbmcudGFiTGF5b3V0LnNldFNlbGVjdGVkVGFiSW5kaWNhdG9yQ29sb3IoYWNjZW50Q29sb3IpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ29tcGF0Q3JlYXRlT3B0aW9uc01lbnUobWVudTogTWVudSk6IEJvb2xlYW4gewogICAgICAgIG1lbnVJbmZsYXRlci5pbmZsYXRlKFIubWVudS5yc3NfZmF2b3JpdGVzLCBtZW51KQogICAgICAgIGdyb3Vwc01lbnUgPSBtZW51LmZpbmRJdGVtKFIuaWQubWVudV9ncm91cCk/LnN1Yk1lbnUKICAgICAgICB1cEdyb3Vwc01lbnUoKQogICAgICAgIHJldHVybiBzdXBlci5vbkNvbXBhdENyZWF0ZU9wdGlvbnNNZW51KG1lbnUpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBHcm91cHNNZW51KCkgPSBncm91cHNNZW51Py5sZXQgeyBzdWJNZW51IC0+CiAgICAgICAgc3ViTWVudS5yZW1vdmVHcm91cChSLmlkLm1lbnVfZ3JvdXApCiAgICAgICAgZ3JvdXBMaXN0LmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGl0IC0+CiAgICAgICAgICAgIHN1Yk1lbnUuYWRkKFIuaWQubWVudV9ncm91cCwgTWVudS5OT05FLCBpbmRleCwgaXQpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkNvbXBhdE9wdGlvbnNJdGVtU2VsZWN0ZWQoaXRlbTogTWVudUl0ZW0pOiBCb29sZWFuIHsKICAgICAgICBpZiAoaXRlbS5ncm91cElkID09IFIuaWQubWVudV9ncm91cCkgewogICAgICAgICAgICBiaW5kaW5nLnZpZXdQYWdlci5zZXRDdXJyZW50SXRlbShpdGVtLm9yZGVyKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHdoZW4gKGl0ZW0uaXRlbUlkKSB7CiAgICAgICAgICAgICAgICBSLmlkLm1lbnVfZGVsX2dyb3VwIC0+IGRlbGV0ZUdyb3VwKCkKICAgICAgICAgICAgICAgIFIuaWQubWVudV9kZWxfYWxsIC0+IGRlbGV0ZUFsbCgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHN1cGVyLm9uQ29tcGF0T3B0aW9uc0l0ZW1TZWxlY3RlZChpdGVtKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwRnJhZ21lbnRzKCkgewogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIGFwcERiLnJzc1N0YXJEYW8uZmxvd0dyb3VwcygpLmNhdGNoIHsKICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoIuiuoumYheWIhue7hOaVsOaNruiOt+WPluWksei0pVxuJHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIsIGl0KQogICAgICAgICAgICB9LmRpc3RpbmN0VW50aWxDaGFuZ2VkKCkuZmxvd09uKElPKS5jb2xsZWN0IHsKICAgICAgICAgICAgICAgIGdyb3VwTGlzdC5jbGVhcigpCiAgICAgICAgICAgICAgICBncm91cExpc3QuYWRkQWxsKGl0KQogICAgICAgICAgICAgICAgaWYgKGdyb3VwTGlzdC5zaXplID09IDEpIHsKICAgICAgICAgICAgICAgICAgICBiaW5kaW5nLnRhYkxheW91dC5nb25lKCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgYmluZGluZy50YWJMYXlvdXQudmlzaWJsZSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoZ3JvdXBzTWVudSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgdXBHcm91cHNNZW51KCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGFkYXB0ZXIubm90aWZ5RGF0YVNldENoYW5nZWQoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlbGV0ZUdyb3VwKCkgewogICAgICAgIGlmIChncm91cExpc3QuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBhbGVydChSLnN0cmluZy5kcmF3KSB7CiAgICAgICAgICAgIHZhbCBpdGVtID0gYmluZGluZy52aWV3UGFnZXIuY3VycmVudEl0ZW0KICAgICAgICAgICAgdmFsIGdyb3VwID0gZ3JvdXBMaXN0W2l0ZW1dCiAgICAgICAgICAgIHNldE1lc3NhZ2UoCiAgICAgICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuc3VyZV9kZWwpICsgIlxuPCIgKyBncm91cCArICI+IiArIGdldFN0cmluZyhSLnN0cmluZy5ncm91cCkKICAgICAgICAgICAgKQogICAgICAgICAgICBub0J1dHRvbigpCiAgICAgICAgICAgIHllc0J1dHRvbiB7CiAgICAgICAgICAgICAgICBhcHBEYi5yc3NTdGFyRGFvLmRlbGV0ZUJ5R3JvdXAoZ3JvdXApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVsZXRlQWxsKCkgewogICAgICAgIGFsZXJ0KFIuc3RyaW5nLmRyYXcpIHsKICAgICAgICAgICAgc2V0TWVzc2FnZSgKICAgICAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5zdXJlX2RlbCkgKyAiXG48IiArIGdldFN0cmluZyhSLnN0cmluZy5hbGwpICsgIj4iCiAgICAgICAgICAgICAgICAgICAgICAgICsgZ2V0U3RyaW5nKFIuc3RyaW5nLmZhdm9yaXRlKQogICAgICAgICAgICApCiAgICAgICAgICAgIG5vQnV0dG9uKCkKICAgICAgICAgICAgeWVzQnV0dG9uIHsKICAgICAgICAgICAgICAgIGFwcERiLnJzc1N0YXJEYW8uZGVsZXRlQWxsKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGlubmVyIGNsYXNzIFRhYkZyYWdtZW50UGFnZUFkYXB0ZXIgOgogICAgICAgIEZyYWdtZW50U3RhdGVQYWdlckFkYXB0ZXIoc3VwcG9ydEZyYWdtZW50TWFuYWdlciwgQkVIQVZJT1JfUkVTVU1FX09OTFlfQ1VSUkVOVF9GUkFHTUVOVCkgewoKICAgICAgICBvdmVycmlkZSBmdW4gZ2V0SXRlbVBvc2l0aW9uKGBvYmplY3RgOiBBbnkpOiBJbnQgewogICAgICAgICAgICByZXR1cm4gUE9TSVRJT05fTk9ORQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIGdldFBhZ2VUaXRsZShwb3NpdGlvbjogSW50KTogQ2hhclNlcXVlbmNlIHsKICAgICAgICAgICAgcmV0dXJuIGdyb3VwTGlzdFtwb3NpdGlvbl0KICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBnZXRJdGVtKHBvc2l0aW9uOiBJbnQpOiBGcmFnbWVudCB7CiAgICAgICAgICAgIHZhbCBncm91cCA9IGdyb3VwTGlzdFtwb3NpdGlvbl0KICAgICAgICAgICAgcmV0dXJuIFJzc0Zhdm9yaXRlc0ZyYWdtZW50KGdyb3VwKQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIGdldENvdW50KCk6IEludCB7CiAgICAgICAgICAgIHJldHVybiBncm91cExpc3Quc2l6ZQogICAgICAgIH0KCiAgICB9Cn0K
+@file:Suppress("DEPRECATION")
+
+package io.legado.app.ui.rss.favorites
+
+import android.os.Bundle
+import android.view.Menu
+import android.view.MenuItem
+import android.view.SubMenu
+import androidx.fragment.app.Fragment
+import androidx.fragment.app.FragmentStatePagerAdapter
+import androidx.lifecycle.lifecycleScope
+import androidx.viewpager.widget.ViewPager
+import io.legado.app.R
+import io.legado.app.base.BaseActivity
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.databinding.ActivityRssFavoritesBinding
+import io.legado.app.lib.dialogs.alert
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.utils.gone
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import io.legado.app.utils.visible
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.launch
+
+/**
+ * 收藏夹
+ */
+class RssFavoritesActivity : BaseActivity<ActivityRssFavoritesBinding>() {
+
+    override val binding by viewBinding(ActivityRssFavoritesBinding::inflate)
+    private val adapter by lazy { TabFragmentPageAdapter() }
+    private var groupList = mutableListOf<String>()
+    private var groupsMenu: SubMenu? = null
+    private var currentGroup = ""
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        initView()
+        upFragments()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        //从ReadRssActivity退出时，判断是否需要重新定位tabLayout选中项
+        if (currentGroup.isNotEmpty() && groupList.isNotEmpty()) {
+            var item = groupList.indexOf(currentGroup)
+            val currentItem = binding.viewPager.currentItem
+            //如果坐标没有变化，则结束
+            if (item == currentItem) {
+                return
+            }
+            if (item == -1) {
+                item = currentItem
+            }
+            lifecycleScope.launch {
+                delay(100)
+                binding.tabLayout.getTabAt(item)?.select()
+            }
+        }
+    }
+
+    private fun initView() {
+        binding.viewPager.adapter = adapter
+        binding.viewPager.addOnPageChangeListener(object : ViewPager.OnPageChangeListener {
+            override fun onPageScrolled(
+                position: Int,
+                positionOffset: Float,
+                positionOffsetPixels: Int
+            ) {
+            }
+
+            override fun onPageSelected(position: Int) {
+                currentGroup = groupList[position]
+            }
+
+            override fun onPageScrollStateChanged(state: Int) {}
+
+        })
+        binding.tabLayout.setupWithViewPager(binding.viewPager)
+        binding.tabLayout.setSelectedTabIndicatorColor(accentColor)
+    }
+
+    override fun onCompatCreateOptionsMenu(menu: Menu): Boolean {
+        menuInflater.inflate(R.menu.rss_favorites, menu)
+        groupsMenu = menu.findItem(R.id.menu_group)?.subMenu
+        upGroupsMenu()
+        return super.onCompatCreateOptionsMenu(menu)
+    }
+
+    private fun upGroupsMenu() = groupsMenu?.let { subMenu ->
+        subMenu.removeGroup(R.id.menu_group)
+        groupList.forEachIndexed { index, it ->
+            subMenu.add(R.id.menu_group, Menu.NONE, index, it)
+        }
+    }
+
+    override fun onCompatOptionsItemSelected(item: MenuItem): Boolean {
+        if (item.groupId == R.id.menu_group) {
+            binding.viewPager.setCurrentItem(item.order)
+        } else {
+            when (item.itemId) {
+                R.id.menu_del_group -> deleteGroup()
+                R.id.menu_del_all -> deleteAll()
+            }
+        }
+        return super.onCompatOptionsItemSelected(item)
+    }
+
+    private fun upFragments() {
+        lifecycleScope.launch {
+            appDb.rssStarDao.flowGroups().catch {
+                AppLog.put("订阅分组数据获取失败\n${it.localizedMessage}", it)
+            }.distinctUntilChanged().flowOn(IO).collect {
+                groupList.clear()
+                groupList.addAll(it)
+                if (groupList.size == 1) {
+                    binding.tabLayout.gone()
+                } else {
+                    binding.tabLayout.visible()
+                }
+                if (groupsMenu != null) {
+                    upGroupsMenu()
+                }
+                adapter.notifyDataSetChanged()
+            }
+        }
+    }
+
+    private fun deleteGroup() {
+        if (groupList.isEmpty()) {
+            return
+        }
+        alert(R.string.draw) {
+            val item = binding.viewPager.currentItem
+            val group = groupList[item]
+            setMessage(
+                getString(R.string.sure_del) + "\n<" + group + ">" + getString(R.string.group)
+            )
+            noButton()
+            yesButton {
+                appDb.rssStarDao.deleteByGroup(group)
+            }
+        }
+    }
+
+    private fun deleteAll() {
+        alert(R.string.draw) {
+            setMessage(
+                getString(R.string.sure_del) + "\n<" + getString(R.string.all) + ">"
+                        + getString(R.string.favorite)
+            )
+            noButton()
+            yesButton {
+                appDb.rssStarDao.deleteAll()
+            }
+        }
+    }
+
+    private inner class TabFragmentPageAdapter :
+        FragmentStatePagerAdapter(supportFragmentManager, BEHAVIOR_RESUME_ONLY_CURRENT_FRAGMENT) {
+
+        override fun getItemPosition(`object`: Any): Int {
+            return POSITION_NONE
+        }
+
+        override fun getPageTitle(position: Int): CharSequence {
+            return groupList[position]
+        }
+
+        override fun getItem(position: Int): Fragment {
+            val group = groupList[position]
+            return RssFavoritesFragment(group)
+        }
+
+        override fun getCount(): Int {
+            return groupList.size
+        }
+
+    }
+}

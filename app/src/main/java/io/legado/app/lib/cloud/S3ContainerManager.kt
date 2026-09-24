@@ -1,1 +1,240 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZAoKaW1wb3J0IGNuLmh1dG9vbC5jcnlwdG8uc3ltbWV0cmljLkFFUwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uT2JqZWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZTdHJpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHV0UHJlZlN0cmluZwppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgpvYmplY3QgUzNDb250YWluZXJNYW5hZ2VyIHsKCiAgICBjb25zdCB2YWwgU0NPUEVfREVGQVVMVCA9ICJkZWZhdWx0IgogICAgY29uc3QgdmFsIFNDT1BFX0JBQ0tVUCA9ICJiYWNrdXAiCiAgICBjb25zdCB2YWwgU0NPUEVfVEhFTUUgPSAidGhlbWUiCiAgICBjb25zdCB2YWwgU0NPUEVfVE9QX0JBUiA9ICJ0b3BCYXIiCiAgICBjb25zdCB2YWwgU0NPUEVfTkFWSUdBVElPTl9CQVIgPSAibmF2aWdhdGlvbkJhciIKICAgIGNvbnN0IHZhbCBTQ09QRV9DT1ZFUl9DT0xMRUNUSU9OID0gImNvdmVyQ29sbGVjdGlvbiIKICAgIGNvbnN0IHZhbCBTQ09QRV9CVUJCTEUgPSAiYnViYmxlIgogICAgY29uc3QgdmFsIFNDT1BFX0NBQ0hFID0gImNhY2hlIgoKICAgIHByaXZhdGUgdmFsIGxvY2sgPSBBbnkoKQoKICAgIGZ1biBjb250YWluZXJzKCk6IExpc3Q8UzNDb250YWluZXI+ID0gc3luY2hyb25pemVkKGxvY2spIHsKICAgICAgICB2YWwgY29uZmlndXJlZCA9IEdTT04uZnJvbUpzb25PYmplY3Q8TGlzdDxTM0NvbnRhaW5lcj4+KGFwcEN0eC5nZXRQcmVmU3RyaW5nKFByZWZlcktleS5zM0NvbnRhaW5lcnMpKQogICAgICAgICAgICAuZ2V0T3JEZWZhdWx0KGVtcHR5TGlzdCgpKQogICAgICAgICAgICAubWFwIHsgaXQubm9ybWFsaXplZCgpIH0KICAgICAgICAgICAgLmZpbHRlciB7IGl0LmlkLmlzTm90QmxhbmsoKSB9CiAgICAgICAgaWYgKGNvbmZpZ3VyZWQuaXNOb3RFbXB0eSgpKSByZXR1cm5Ac3luY2hyb25pemVkIGNvbmZpZ3VyZWQKICAgICAgICBsZWdhY3lDb250YWluZXIoKT8ubGV0IHsgbGVnYWN5IC0+CiAgICAgICAgICAgIHNhdmVDb250YWluZXJzTG9ja2VkKGxpc3RPZihsZWdhY3kpKQogICAgICAgICAgICByZXR1cm5Ac3luY2hyb25pemVkIGxpc3RPZihsZWdhY3kpCiAgICAgICAgfQogICAgICAgIGVtcHR5TGlzdCgpCiAgICB9CgogICAgZnVuIGVuYWJsZWRDb250YWluZXJzKCk6IExpc3Q8UzNDb250YWluZXI+ID0gY29udGFpbmVycygpLmZpbHRlciB7IGl0LmVuYWJsZWQgfQoKICAgIGZ1biBzYXZlQ29udGFpbmVycyhjb250YWluZXJzOiBMaXN0PFMzQ29udGFpbmVyPikgPSBzeW5jaHJvbml6ZWQobG9jaykgewogICAgICAgIHNhdmVDb250YWluZXJzTG9ja2VkKGNvbnRhaW5lcnMubWFwIHsgaXQubm9ybWFsaXplZCgpIH0uZGlzdGluY3RCeSB7IGl0LmlkIH0pCiAgICB9CgogICAgZnVuIHVwc2VydChjb250YWluZXI6IFMzQ29udGFpbmVyKSA9IHN5bmNocm9uaXplZChsb2NrKSB7CiAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBjb250YWluZXIubm9ybWFsaXplZCgpLmxldCB7CiAgICAgICAgICAgIGlmIChpdC5pZC5pc0JsYW5rKCkpIGl0LmNvcHkoaWQgPSBTM0NvbnRhaW5lci5uZXdJZCgpKSBlbHNlIGl0CiAgICAgICAgfQogICAgICAgIHZhbCBpdGVtcyA9IGNvbnRhaW5lcnMoKS50b011dGFibGVMaXN0KCkKICAgICAgICB2YWwgaW5kZXggPSBpdGVtcy5pbmRleE9mRmlyc3QgeyBpdC5pZCA9PSBub3JtYWxpemVkLmlkIH0KICAgICAgICBpZiAoaW5kZXggPj0gMCkgaXRlbXNbaW5kZXhdID0gbm9ybWFsaXplZCBlbHNlIGl0ZW1zICs9IG5vcm1hbGl6ZWQKICAgICAgICBzYXZlQ29udGFpbmVyc0xvY2tlZChpdGVtcykKICAgICAgICBub3JtYWxpemVkCiAgICB9CgogICAgZnVuIGRlbGV0ZShpZDogU3RyaW5nKSA9IHN5bmNocm9uaXplZChsb2NrKSB7CiAgICAgICAgdmFsIGl0ZW1zID0gY29udGFpbmVycygpLmZpbHRlck5vdCB7IGl0LmlkID09IGlkIH0KICAgICAgICBzYXZlQ29udGFpbmVyc0xvY2tlZChpdGVtcykKICAgICAgICB2YWwgc2VsZWN0aW9ucyA9IHNlbGVjdGlvbnMoKS5maWx0ZXJWYWx1ZXMgeyBpdCAhPSBpZCB9LnRvTXV0YWJsZU1hcCgpCiAgICAgICAgc2F2ZVNlbGVjdGlvbnNMb2NrZWQoc2VsZWN0aW9ucykKICAgIH0KCiAgICBmdW4gZ2V0KGlkOiBTdHJpbmc/KTogUzNDb250YWluZXI/IHsKICAgICAgICBpZiAoaWQuaXNOdWxsT3JCbGFuaygpKSByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBjb250YWluZXJzKCkuZmlyc3RPck51bGwgeyBpdC5pZCA9PSBpZCB9CiAgICB9CgogICAgZnVuIHNlbGVjdGVkKHNjb3BlOiBTdHJpbmcgPSBTQ09QRV9ERUZBVUxUKTogUzNDb250YWluZXI/IHsKICAgICAgICB2YWwgaXRlbXMgPSBlbmFibGVkQ29udGFpbmVycygpCiAgICAgICAgaWYgKGl0ZW1zLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgc2VsZWN0ZWRJZCA9IHNlbGVjdGlvbnMoKVtzY29wZV0gPzogc2VsZWN0aW9ucygpW1NDT1BFX0RFRkFVTFRdCiAgICAgICAgcmV0dXJuIGl0ZW1zLmZpcnN0T3JOdWxsIHsgaXQuaWQgPT0gc2VsZWN0ZWRJZCB9ID86IGl0ZW1zLmZpcnN0T3JOdWxsIHsgIWl0LmlzRnVsbCB9ID86IGl0ZW1zLmZpcnN0T3JOdWxsKCkKICAgIH0KCiAgICBmdW4gc2VsZWN0ZWRJZChzY29wZTogU3RyaW5nID0gU0NPUEVfREVGQVVMVCk6IFN0cmluZz8gPSBzZWxlY3RlZChzY29wZSk/LmlkCgogICAgZnVuIHNlbGVjdChzY29wZTogU3RyaW5nLCBpZDogU3RyaW5nPykgPSBzeW5jaHJvbml6ZWQobG9jaykgewogICAgICAgIHZhbCBzZWxlY3Rpb25zID0gc2VsZWN0aW9ucygpLnRvTXV0YWJsZU1hcCgpCiAgICAgICAgaWYgKGlkLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICBzZWxlY3Rpb25zLnJlbW92ZShzY29wZSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzZWxlY3Rpb25zW3Njb3BlXSA9IGlkCiAgICAgICAgICAgIGlmIChzY29wZSA9PSBTQ09QRV9ERUZBVUxUKSBzZWxlY3Rpb25zLnB1dElmQWJzZW50KFNDT1BFX0JBQ0tVUCwgaWQpCiAgICAgICAgfQogICAgICAgIHNhdmVTZWxlY3Rpb25zTG9ja2VkKHNlbGVjdGlvbnMpCiAgICB9CgogICAgZnVuIHVwZGF0ZVVzYWdlKGlkOiBTdHJpbmcsIHVzZWRCeXRlczogTG9uZywgaXNGdWxsOiBCb29sZWFuPyA9IG51bGwpOiBTM0NvbnRhaW5lcj8gPSBzeW5jaHJvbml6ZWQobG9jaykgewogICAgICAgIHZhbCBpdGVtcyA9IGNvbnRhaW5lcnMoKS50b011dGFibGVMaXN0KCkKICAgICAgICB2YWwgaW5kZXggPSBpdGVtcy5pbmRleE9mRmlyc3QgeyBpdC5pZCA9PSBpZCB9CiAgICAgICAgaWYgKGluZGV4IDwgMCkgcmV0dXJuQHN5bmNocm9uaXplZCBudWxsCiAgICAgICAgdmFsIGN1cnJlbnQgPSBpdGVtc1tpbmRleF0KICAgICAgICB2YWwgZnVsbCA9IGlzRnVsbCA/OiBjdXJyZW50LmNhcGFjaXR5Qnl0ZXMoKT8ubGV0IHsgdXNlZEJ5dGVzID49IGl0IH0gPzogZmFsc2UKICAgICAgICB2YWwgdXBkYXRlZCA9IGN1cnJlbnQuY29weSgKICAgICAgICAgICAgdXNlZEJ5dGVzID0gdXNlZEJ5dGVzLmNvZXJjZUF0TGVhc3QoMCksCiAgICAgICAgICAgIGxhc3RSZWZyZXNoVGltZSA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgICAgICAgICBpc0Z1bGwgPSBmdWxsCiAgICAgICAgKQogICAgICAgIGl0ZW1zW2luZGV4XSA9IHVwZGF0ZWQKICAgICAgICBzYXZlQ29udGFpbmVyc0xvY2tlZChpdGVtcykKICAgICAgICB1cGRhdGVkCiAgICB9CgogICAgZnVuIG1hcmtGdWxsKGlkOiBTdHJpbmcpOiBTM0NvbnRhaW5lcj8gPSBzeW5jaHJvbml6ZWQobG9jaykgewogICAgICAgIHZhbCBpdGVtcyA9IGNvbnRhaW5lcnMoKS50b011dGFibGVMaXN0KCkKICAgICAgICB2YWwgaW5kZXggPSBpdGVtcy5pbmRleE9mRmlyc3QgeyBpdC5pZCA9PSBpZCB9CiAgICAgICAgaWYgKGluZGV4IDwgMCkgcmV0dXJuQHN5bmNocm9uaXplZCBudWxsCiAgICAgICAgdmFsIHVwZGF0ZWQgPSBpdGVtc1tpbmRleF0uY29weShpc0Z1bGwgPSB0cnVlLCBsYXN0UmVmcmVzaFRpbWUgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSkKICAgICAgICBpdGVtc1tpbmRleF0gPSB1cGRhdGVkCiAgICAgICAgc2F2ZUNvbnRhaW5lcnNMb2NrZWQoaXRlbXMpCiAgICAgICAgdXBkYXRlZAogICAgfQoKICAgIGZ1biBjaG9vc2VGb3JVcGxvYWQoc2NvcGU6IFN0cmluZywgYnl0ZXNUb0FkZDogTG9uZyk6IFMzQ29udGFpbmVyPyB7CiAgICAgICAgdmFsIGl0ZW1zID0gZW5hYmxlZENvbnRhaW5lcnMoKQogICAgICAgIGlmIChpdGVtcy5pc0VtcHR5KCkpIHJldHVybiBudWxsCiAgICAgICAgdmFsIHByZWZlcnJlZCA9IHNlbGVjdGVkKHNjb3BlKQogICAgICAgIHZhbCBvcmRlcmVkID0gYnVpbGRMaXN0IHsKICAgICAgICAgICAgcHJlZmVycmVkPy5sZXQgeyBhZGQoaXQpIH0KICAgICAgICAgICAgYWRkQWxsKGl0ZW1zLmZpbHRlck5vdCB7IGl0LmlkID09IHByZWZlcnJlZD8uaWQgfSkKICAgICAgICB9CiAgICAgICAgaWYgKCFBcHBDb25maWcuYXV0b1N3aXRjaFMzQ29udGFpbmVyKSB7CiAgICAgICAgICAgIHJldHVybiBvcmRlcmVkLmZpcnN0T3JOdWxsKCk/LnRha2VJZiB7IGl0Lmhhc0NhcGFjaXR5Rm9yKGJ5dGVzVG9BZGQpIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG9yZGVyZWQuZmlyc3RPck51bGwgeyBpdC5oYXNDYXBhY2l0eUZvcihieXRlc1RvQWRkKSB9CiAgICB9CgoKICAgIGZ1biBsaXN0Q29udGFpbmVycygpOiBMaXN0PFMzQ29udGFpbmVyPiA9IGNvbnRhaW5lcnMoKQoKICAgIGZ1biBhZGRDb250YWluZXIoY29udGFpbmVyOiBTM0NvbnRhaW5lcik6IFMzQ29udGFpbmVyID0gdXBzZXJ0KGNvbnRhaW5lcikKCiAgICBmdW4gdXBkYXRlQ29udGFpbmVyKGNvbnRhaW5lcjogUzNDb250YWluZXIpIHsKICAgICAgICB1cHNlcnQoY29udGFpbmVyKQogICAgfQoKICAgIGZ1biBkZWxldGVDb250YWluZXIoaWQ6IFN0cmluZykgPSBkZWxldGUoaWQpCgogICAgZnVuIGNvbnRhaW5lcihpZDogU3RyaW5nPyk6IFMzQ29udGFpbmVyPyA9IGdldChpZCkKCiAgICBmdW4gc2VsZWN0ZWRDb250YWluZXIoc2NvcGU6IFMzQ29udGFpbmVyU2NvcGUgPSBTM0NvbnRhaW5lclNjb3BlLkRFRkFVTFQpOiBTM0NvbnRhaW5lcj8gPSBzZWxlY3RlZChzY29wZS5rZXkpCgogICAgZnVuIHNlbGVjdGVkQ29udGFpbmVySWQoc2NvcGU6IFMzQ29udGFpbmVyU2NvcGUgPSBTM0NvbnRhaW5lclNjb3BlLkRFRkFVTFQpOiBTdHJpbmc/ID0gc2VsZWN0ZWRJZChzY29wZS5rZXkpCgogICAgZnVuIHNlbGVjdENvbnRhaW5lcihzY29wZTogUzNDb250YWluZXJTY29wZSwgaWQ6IFN0cmluZz8pID0gc2VsZWN0KHNjb3BlLmtleSwgaWQpCgogICAgZnVuIHNhdmVDb250YWluZXJVc2FnZShjb250YWluZXJJZDogU3RyaW5nLCB1c2VkQnl0ZXM6IExvbmcsIGxhc3RSZWZyZXNoVGltZTogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpKSB7CiAgICAgICAgdXBkYXRlVXNhZ2UoY29udGFpbmVySWQsIHVzZWRCeXRlcykKICAgIH0KCiAgICBmdW4gYWRqdXN0Q29udGFpbmVyVXNhZ2UoY29udGFpbmVySWQ6IFN0cmluZywgZGVsdGFCeXRlczogTG9uZykgewogICAgICAgIHZhbCBjdXJyZW50ID0gZ2V0KGNvbnRhaW5lcklkKSA/OiByZXR1cm4KICAgICAgICB1cGRhdGVVc2FnZShjb250YWluZXJJZCwgKGN1cnJlbnQudXNlZEJ5dGVzICsgZGVsdGFCeXRlcykuY29lcmNlQXRMZWFzdCgwTCkpCiAgICB9CgogICAgZnVuIG1hcmtGdWxsKGNvbnRhaW5lcklkOiBTdHJpbmcsIGZ1bGw6IEJvb2xlYW4gPSB0cnVlKSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBnZXQoY29udGFpbmVySWQpID86IHJldHVybgogICAgICAgIHVwZGF0ZVVzYWdlKGNvbnRhaW5lcklkLCBjdXJyZW50LnVzZWRCeXRlcywgZnVsbCkKICAgIH0KCiAgICBmdW4gZGlzcGxheUxhYmVsKGNvbnRhaW5lcjogUzNDb250YWluZXI/KTogU3RyaW5nID0gbGFiZWwoY29udGFpbmVyKQoKICAgIGZ1biB0b0VuY3J5cHRlZEJhY2t1cEpzb24oYWVzOiBBRVMpOiBTdHJpbmc/IHsKICAgICAgICB2YWwgaXRlbXMgPSBjb250YWluZXJzKCkKICAgICAgICBpZiAoaXRlbXMuaXNFbXB0eSgpKSByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBHU09OLnRvSnNvbihpdGVtcy5tYXAgeyBpdGVtIC0+CiAgICAgICAgICAgIGl0ZW0uY29weSgKICAgICAgICAgICAgICAgIHNlY3JldEtleSA9IGVuY3J5cHRGb3JCYWNrdXAoYWVzLCBpdGVtLnNlY3JldEtleSksCiAgICAgICAgICAgICAgICBzZXNzaW9uVG9rZW4gPSBpdGVtLnNlc3Npb25Ub2tlbj8ubGV0IHsgZW5jcnlwdEZvckJhY2t1cChhZXMsIGl0KSB9CiAgICAgICAgICAgICkKICAgICAgICB9KQogICAgfQoKICAgIGZ1biByZXN0b3JlRW5jcnlwdGVkQmFja3VwSnNvbihyYXc6IFN0cmluZywgYWVzOiBBRVMpOiBTdHJpbmcgewogICAgICAgIHZhbCBpdGVtcyA9IEdTT04uZnJvbUpzb25PYmplY3Q8TGlzdDxTM0NvbnRhaW5lcj4+KHJhdykuZ2V0T3JOdWxsKCkgPzogcmV0dXJuIHJhdwogICAgICAgIHJldHVybiBHU09OLnRvSnNvbihpdGVtcy5tYXAgeyBpdGVtIC0+CiAgICAgICAgICAgIGl0ZW0uY29weSgKICAgICAgICAgICAgICAgIHNlY3JldEtleSA9IGRlY3J5cHRGcm9tQmFja3VwKGFlcywgaXRlbS5zZWNyZXRLZXkpLAogICAgICAgICAgICAgICAgc2Vzc2lvblRva2VuID0gaXRlbS5zZXNzaW9uVG9rZW4/LmxldCB7IGRlY3J5cHRGcm9tQmFja3VwKGFlcywgaXQpIH0KICAgICAgICAgICAgKQogICAgICAgIH0pCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZW5jcnlwdEZvckJhY2t1cChhZXM6IEFFUywgdmFsdWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgaWYgKHZhbHVlLmlzQmxhbmsoKSkgcmV0dXJuIHZhbHVlCiAgICAgICAgcmV0dXJuIGFlcy5ydW5DYXRjaGluZyB7IGVuY3J5cHRCYXNlNjQodmFsdWUpIH0uZ2V0T3JEZWZhdWx0KHZhbHVlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlY3J5cHRGcm9tQmFja3VwKGFlczogQUVTLCB2YWx1ZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICBpZiAodmFsdWUuaXNCbGFuaygpKSByZXR1cm4gdmFsdWUKICAgICAgICByZXR1cm4gYWVzLnJ1bkNhdGNoaW5nIHsgZGVjcnlwdFN0cih2YWx1ZSkgfS5nZXRPckRlZmF1bHQodmFsdWUpCiAgICB9CgogICAgZnVuIGxhYmVsKGNvbnRhaW5lcjogUzNDb250YWluZXI/KTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gY29udGFpbmVyPy5uYW1lPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICA/OiBjb250YWluZXI/LmJ1Y2tldD8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgPzogY29udGFpbmVyPy5pZC5vckVtcHR5KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzYXZlQ29udGFpbmVyc0xvY2tlZChjb250YWluZXJzOiBMaXN0PFMzQ29udGFpbmVyPikgewogICAgICAgIGFwcEN0eC5wdXRQcmVmU3RyaW5nKFByZWZlcktleS5zM0NvbnRhaW5lcnMsIEdTT04udG9Kc29uKGNvbnRhaW5lcnMpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNlbGVjdGlvbnMoKTogTWFwPFN0cmluZywgU3RyaW5nPiB7CiAgICAgICAgcmV0dXJuIEdTT04uZnJvbUpzb25PYmplY3Q8TWFwPFN0cmluZywgU3RyaW5nPj4oYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LnMzQ29udGFpbmVyU2VsZWN0aW9ucykpCiAgICAgICAgICAgIC5nZXRPckRlZmF1bHQoZW1wdHlNYXAoKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzYXZlU2VsZWN0aW9uc0xvY2tlZChzZWxlY3Rpb25zOiBNYXA8U3RyaW5nLCBTdHJpbmc+KSB7CiAgICAgICAgYXBwQ3R4LnB1dFByZWZTdHJpbmcoUHJlZmVyS2V5LnMzQ29udGFpbmVyU2VsZWN0aW9ucywgR1NPTi50b0pzb24oc2VsZWN0aW9ucykpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbGVnYWN5Q29udGFpbmVyKCk6IFMzQ29udGFpbmVyPyB7CiAgICAgICAgdmFsIGVuZHBvaW50ID0gYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LnMzRW5kcG9pbnQpLm9yRW1wdHkoKQogICAgICAgIHZhbCBhY2Nlc3NLZXkgPSBhcHBDdHguZ2V0UHJlZlN0cmluZyhQcmVmZXJLZXkuczNBY2Nlc3NLZXkpLm9yRW1wdHkoKQogICAgICAgIHZhbCBzZWNyZXRLZXkgPSBhcHBDdHguZ2V0UHJlZlN0cmluZyhQcmVmZXJLZXkuczNTZWNyZXRLZXkpLm9yRW1wdHkoKQogICAgICAgIGlmIChlbmRwb2ludC5pc0JsYW5rKCkgfHwgYWNjZXNzS2V5LmlzQmxhbmsoKSB8fCBzZWNyZXRLZXkuaXNCbGFuaygpKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBwYXRoU3R5bGUgPSBhcHBDdHguZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmFsbFtQcmVmZXJLZXkuczNQYXRoU3R5bGVdIGFzPyBCb29sZWFuCiAgICAgICAgdmFsIHBhcnNlZCA9IFMzQ29uZmlnLnBhcnNlQWRkcmVzcygKICAgICAgICAgICAgZW5kcG9pbnQsCiAgICAgICAgICAgIGFwcEN0eC5nZXRQcmVmU3RyaW5nKFByZWZlcktleS5zM0J1Y2tldCkub3JFbXB0eSgpLAogICAgICAgICAgICBhcHBDdHguZ2V0UHJlZlN0cmluZyhQcmVmZXJLZXkuczNSZWdpb24pLm9yRW1wdHkoKSwKICAgICAgICAgICAgcGF0aFN0eWxlCiAgICAgICAgKQogICAgICAgIHJldHVybiBTM0NvbnRhaW5lcigKICAgICAgICAgICAgaWQgPSBTM0NvbnRhaW5lci5MRUdBQ1lfREVGQVVMVF9JRCwKICAgICAgICAgICAgbmFtZSA9IHBhcnNlZC5idWNrZXQuaWZCbGFuayB7ICJEZWZhdWx0IiB9LAogICAgICAgICAgICBlbmRwb2ludCA9IHBhcnNlZC5lbmRwb2ludCwKICAgICAgICAgICAgcmVnaW9uID0gcGFyc2VkLnJlZ2lvbiwKICAgICAgICAgICAgYnVja2V0ID0gcGFyc2VkLmJ1Y2tldCwKICAgICAgICAgICAgcHJlZml4ID0gYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LnMzUHJlZml4LCAibGVnYWRvIikub3JFbXB0eSgpLAogICAgICAgICAgICBhY2Nlc3NLZXkgPSBhY2Nlc3NLZXksCiAgICAgICAgICAgIHNlY3JldEtleSA9IHNlY3JldEtleSwKICAgICAgICAgICAgc2Vzc2lvblRva2VuID0gYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LnMzU2Vzc2lvblRva2VuKSwKICAgICAgICAgICAgcGF0aFN0eWxlID0gcGFyc2VkLnBhdGhTdHlsZSwKICAgICAgICAgICAgZW5hYmxlZCA9IHRydWUKICAgICAgICApLm5vcm1hbGl6ZWQoKQogICAgfQoKfQo=
+package io.legado.app.lib.cloud
+
+import cn.hutool.crypto.symmetric.AES
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AppConfig
+import io.legado.app.utils.GSON
+import io.legado.app.utils.defaultSharedPreferences
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.putPrefString
+import splitties.init.appCtx
+
+object S3ContainerManager {
+
+    const val SCOPE_DEFAULT = "default"
+    const val SCOPE_BACKUP = "backup"
+    const val SCOPE_THEME = "theme"
+    const val SCOPE_TOP_BAR = "topBar"
+    const val SCOPE_NAVIGATION_BAR = "navigationBar"
+    const val SCOPE_COVER_COLLECTION = "coverCollection"
+    const val SCOPE_BUBBLE = "bubble"
+    const val SCOPE_CACHE = "cache"
+
+    private val lock = Any()
+
+    fun containers(): List<S3Container> = synchronized(lock) {
+        val configured = GSON.fromJsonObject<List<S3Container>>(appCtx.getPrefString(PreferKey.s3Containers))
+            .getOrDefault(emptyList())
+            .map { it.normalized() }
+            .filter { it.id.isNotBlank() }
+        if (configured.isNotEmpty()) return@synchronized configured
+        legacyContainer()?.let { legacy ->
+            saveContainersLocked(listOf(legacy))
+            return@synchronized listOf(legacy)
+        }
+        emptyList()
+    }
+
+    fun enabledContainers(): List<S3Container> = containers().filter { it.enabled }
+
+    fun saveContainers(containers: List<S3Container>) = synchronized(lock) {
+        saveContainersLocked(containers.map { it.normalized() }.distinctBy { it.id })
+    }
+
+    fun upsert(container: S3Container) = synchronized(lock) {
+        val normalized = container.normalized().let {
+            if (it.id.isBlank()) it.copy(id = S3Container.newId()) else it
+        }
+        val items = containers().toMutableList()
+        val index = items.indexOfFirst { it.id == normalized.id }
+        if (index >= 0) items[index] = normalized else items += normalized
+        saveContainersLocked(items)
+        normalized
+    }
+
+    fun delete(id: String) = synchronized(lock) {
+        val items = containers().filterNot { it.id == id }
+        saveContainersLocked(items)
+        val selections = selections().filterValues { it != id }.toMutableMap()
+        saveSelectionsLocked(selections)
+    }
+
+    fun get(id: String?): S3Container? {
+        if (id.isNullOrBlank()) return null
+        return containers().firstOrNull { it.id == id }
+    }
+
+    fun selected(scope: String = SCOPE_DEFAULT): S3Container? {
+        val items = enabledContainers()
+        if (items.isEmpty()) return null
+        val selectedId = selections()[scope] ?: selections()[SCOPE_DEFAULT]
+        return items.firstOrNull { it.id == selectedId } ?: items.firstOrNull { !it.isFull } ?: items.firstOrNull()
+    }
+
+    fun selectedId(scope: String = SCOPE_DEFAULT): String? = selected(scope)?.id
+
+    fun select(scope: String, id: String?) = synchronized(lock) {
+        val selections = selections().toMutableMap()
+        if (id.isNullOrBlank()) {
+            selections.remove(scope)
+        } else {
+            selections[scope] = id
+            if (scope == SCOPE_DEFAULT) selections.putIfAbsent(SCOPE_BACKUP, id)
+        }
+        saveSelectionsLocked(selections)
+    }
+
+    fun updateUsage(id: String, usedBytes: Long, isFull: Boolean? = null): S3Container? = synchronized(lock) {
+        val items = containers().toMutableList()
+        val index = items.indexOfFirst { it.id == id }
+        if (index < 0) return@synchronized null
+        val current = items[index]
+        val full = isFull ?: current.capacityBytes()?.let { usedBytes >= it } ?: false
+        val updated = current.copy(
+            usedBytes = usedBytes.coerceAtLeast(0),
+            lastRefreshTime = System.currentTimeMillis(),
+            isFull = full
+        )
+        items[index] = updated
+        saveContainersLocked(items)
+        updated
+    }
+
+    fun markFull(id: String): S3Container? = synchronized(lock) {
+        val items = containers().toMutableList()
+        val index = items.indexOfFirst { it.id == id }
+        if (index < 0) return@synchronized null
+        val updated = items[index].copy(isFull = true, lastRefreshTime = System.currentTimeMillis())
+        items[index] = updated
+        saveContainersLocked(items)
+        updated
+    }
+
+    fun chooseForUpload(scope: String, bytesToAdd: Long): S3Container? {
+        val items = enabledContainers()
+        if (items.isEmpty()) return null
+        val preferred = selected(scope)
+        val ordered = buildList {
+            preferred?.let { add(it) }
+            addAll(items.filterNot { it.id == preferred?.id })
+        }
+        if (!AppConfig.autoSwitchS3Container) {
+            return ordered.firstOrNull()?.takeIf { it.hasCapacityFor(bytesToAdd) }
+        }
+        return ordered.firstOrNull { it.hasCapacityFor(bytesToAdd) }
+    }
+
+
+    fun listContainers(): List<S3Container> = containers()
+
+    fun addContainer(container: S3Container): S3Container = upsert(container)
+
+    fun updateContainer(container: S3Container) {
+        upsert(container)
+    }
+
+    fun deleteContainer(id: String) = delete(id)
+
+    fun container(id: String?): S3Container? = get(id)
+
+    fun selectedContainer(scope: S3ContainerScope = S3ContainerScope.DEFAULT): S3Container? = selected(scope.key)
+
+    fun selectedContainerId(scope: S3ContainerScope = S3ContainerScope.DEFAULT): String? = selectedId(scope.key)
+
+    fun selectContainer(scope: S3ContainerScope, id: String?) = select(scope.key, id)
+
+    fun saveContainerUsage(containerId: String, usedBytes: Long, lastRefreshTime: Long = System.currentTimeMillis()) {
+        updateUsage(containerId, usedBytes)
+    }
+
+    fun adjustContainerUsage(containerId: String, deltaBytes: Long) {
+        val current = get(containerId) ?: return
+        updateUsage(containerId, (current.usedBytes + deltaBytes).coerceAtLeast(0L))
+    }
+
+    fun markFull(containerId: String, full: Boolean = true) {
+        val current = get(containerId) ?: return
+        updateUsage(containerId, current.usedBytes, full)
+    }
+
+    fun displayLabel(container: S3Container?): String = label(container)
+
+    fun toEncryptedBackupJson(aes: AES): String? {
+        val items = containers()
+        if (items.isEmpty()) return null
+        return GSON.toJson(items.map { item ->
+            item.copy(
+                secretKey = encryptForBackup(aes, item.secretKey),
+                sessionToken = item.sessionToken?.let { encryptForBackup(aes, it) }
+            )
+        })
+    }
+
+    fun restoreEncryptedBackupJson(raw: String, aes: AES): String {
+        val items = GSON.fromJsonObject<List<S3Container>>(raw).getOrNull() ?: return raw
+        return GSON.toJson(items.map { item ->
+            item.copy(
+                secretKey = decryptFromBackup(aes, item.secretKey),
+                sessionToken = item.sessionToken?.let { decryptFromBackup(aes, it) }
+            )
+        })
+    }
+
+    private fun encryptForBackup(aes: AES, value: String): String {
+        if (value.isBlank()) return value
+        return aes.runCatching { encryptBase64(value) }.getOrDefault(value)
+    }
+
+    private fun decryptFromBackup(aes: AES, value: String): String {
+        if (value.isBlank()) return value
+        return aes.runCatching { decryptStr(value) }.getOrDefault(value)
+    }
+
+    fun label(container: S3Container?): String {
+        return container?.name?.takeIf { it.isNotBlank() }
+            ?: container?.bucket?.takeIf { it.isNotBlank() }
+            ?: container?.id.orEmpty()
+    }
+
+    private fun saveContainersLocked(containers: List<S3Container>) {
+        appCtx.putPrefString(PreferKey.s3Containers, GSON.toJson(containers))
+    }
+
+    private fun selections(): Map<String, String> {
+        return GSON.fromJsonObject<Map<String, String>>(appCtx.getPrefString(PreferKey.s3ContainerSelections))
+            .getOrDefault(emptyMap())
+    }
+
+    private fun saveSelectionsLocked(selections: Map<String, String>) {
+        appCtx.putPrefString(PreferKey.s3ContainerSelections, GSON.toJson(selections))
+    }
+
+    private fun legacyContainer(): S3Container? {
+        val endpoint = appCtx.getPrefString(PreferKey.s3Endpoint).orEmpty()
+        val accessKey = appCtx.getPrefString(PreferKey.s3AccessKey).orEmpty()
+        val secretKey = appCtx.getPrefString(PreferKey.s3SecretKey).orEmpty()
+        if (endpoint.isBlank() || accessKey.isBlank() || secretKey.isBlank()) return null
+        val pathStyle = appCtx.defaultSharedPreferences.all[PreferKey.s3PathStyle] as? Boolean
+        val parsed = S3Config.parseAddress(
+            endpoint,
+            appCtx.getPrefString(PreferKey.s3Bucket).orEmpty(),
+            appCtx.getPrefString(PreferKey.s3Region).orEmpty(),
+            pathStyle
+        )
+        return S3Container(
+            id = S3Container.LEGACY_DEFAULT_ID,
+            name = parsed.bucket.ifBlank { "Default" },
+            endpoint = parsed.endpoint,
+            region = parsed.region,
+            bucket = parsed.bucket,
+            prefix = appCtx.getPrefString(PreferKey.s3Prefix, "legado").orEmpty(),
+            accessKey = accessKey,
+            secretKey = secretKey,
+            sessionToken = appCtx.getPrefString(PreferKey.s3SessionToken),
+            pathStyle = parsed.pathStyle,
+            enabled = true
+        ).normalized()
+    }
+
+}

@@ -1,1 +1,63 @@
-IiIiRmV0Y2ggb3JpZ2luYWwgMS4yMS41IHRleHR1cmUgcGl4ZWxzIGFuZCBleHRyYWN0IHRoZSB2aXNpYmxlIG1vZGVsIFVWIGZhY2VzLiIiIgpmcm9tIGNvbmN1cnJlbnQuZnV0dXJlcyBpbXBvcnQgVGhyZWFkUG9vbEV4ZWN1dG9yCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAppbXBvcnQgdXJsbGliLnJlcXVlc3QKZnJvbSBQSUwgaW1wb3J0IEltYWdlCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMl0KREVTVCA9IFJPT1QgLyAndG9vbHMvcmVhZGVyLXRlbXBsYXRlcy9taW5lY3JhZnQvYXNzZXRzJwpPVVQgPSBST09UIC8gJ291dHB1dC9yZWFkZXItbWluZWNyYWZ0LWxpdmUtYXJ0d29yaycKQkFTRSA9ICdodHRwczovL2Fzc2V0cy5tY2Fzc2V0LmNsb3VkLzEuMjEuNS9hc3NldHMvbWluZWNyYWZ0L3RleHR1cmVzLycKRklMRVMgPSB7J3N1bic6ICdlbnZpcm9ubWVudC9zdW4ucG5nJywgJ21vb24tcGhhc2VzJzogJ2Vudmlyb25tZW50L21vb25fcGhhc2VzLnBuZycsCiAgICAgICAgICdza2VsZXRvbic6ICdlbnRpdHkvc2tlbGV0b24vc2tlbGV0b24ucG5nJywgJ2xhbnRlcm4nOiAnYmxvY2svbGFudGVybi5wbmcnLAogICAgICAgICAncmVkLW11c2hyb29tJzogJ2Jsb2NrL3JlZF9tdXNocm9vbS5wbmcnLCAncG9wcHknOiAnYmxvY2svcG9wcHkucG5nJywKICAgICAgICAgJ2FtZXRoeXN0JzogJ2Jsb2NrL2FtZXRoeXN0X2NsdXN0ZXIucG5nJywgJ3Nob3J0LWdyYXNzJzogJ2Jsb2NrL3Nob3J0X2dyYXNzLnBuZyd9CgpkZWYgZmV0Y2goaXRlbSk6CiAgICBuYW1lLCByZWxhdGl2ZSA9IGl0ZW0KICAgIHBhdGggPSBERVNUIC8gKG5hbWUgKyAnLnBuZycpCiAgICBkYXRhID0gcGF0aC5yZWFkX2J5dGVzKCkgaWYgcGF0aC5leGlzdHMoKSBlbHNlIGInJwogICAgZm9yIGF0dGVtcHQgaW4gcmFuZ2UoMyk6CiAgICAgICAgaWYgZGF0YS5zdGFydHN3aXRoKGInXHg4OVBORycpOgogICAgICAgICAgICBicmVhawogICAgICAgIHRyeToKICAgICAgICAgICAgcmVxdWVzdCA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QoQkFTRSArIHJlbGF0aXZlLCBoZWFkZXJzPXsnVXNlci1BZ2VudCc6ICdSZWFkZXItdGVtcGxhdGUtYXJ0d29yay8xLjAnfSkKICAgICAgICAgICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcXVlc3QsIHRpbWVvdXQ9MjApIGFzIHJlc3BvbnNlOgogICAgICAgICAgICAgICAgZGF0YSA9IHJlc3BvbnNlLnJlYWQoMl8wMDBfMDAwKQogICAgICAgIGV4Y2VwdCBFeGNlcHRpb246CiAgICAgICAgICAgIGlmIGF0dGVtcHQgPT0gMjoKICAgICAgICAgICAgICAgIHJhaXNlCiAgICBhc3NlcnQgZGF0YS5zdGFydHN3aXRoKGInXHg4OVBORycpLCByZWxhdGl2ZQogICAgcGF0aC53cml0ZV9ieXRlcyhkYXRhKQogICAgcmV0dXJuIGRpY3QobmFtZT1uYW1lLCB1cmw9QkFTRStyZWxhdGl2ZSwgc2hhMjU2PWhhc2hsaWIuc2hhMjU2KGRhdGEpLmhleGRpZ2VzdCgpLCBieXRlcz1sZW4oZGF0YSkpCgpPVVQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQp3aXRoIFRocmVhZFBvb2xFeGVjdXRvcihtYXhfd29ya2Vycz00KSBhcyBwb29sOgogICAgcmVjb3JkcyA9IGxpc3QocG9vbC5tYXAoZmV0Y2gsIEZJTEVTLml0ZW1zKCkpKQoKZm9yIGtpbmQgaW4gKCdjcmVlcGVyJywgJ3NrZWxldG9uJyk6CiAgICBza2luID0gSW1hZ2Uub3BlbihERVNUIC8gKGtpbmQgKyAnLnBuZycpKS5jb252ZXJ0KCdSR0JBJykKICAgIGZhY2VzID0geydoZWFkLWZyb250JzogKDgsIDgsIDE2LCAxNiksICdoZWFkLXRvcCc6ICg4LCAwLCAxNiwgOCksICdoZWFkLXNpZGUnOiAoMCwgOCwgOCwgMTYpLAogICAgICAgICAgICAgJ3RvcnNvJzogKDIwLCAyMCwgMjgsIDMyKSwgJ2xlZyc6ICg0LCAyMCwgOCBpZiBraW5kID09ICdjcmVlcGVyJyBlbHNlIDYsIDI2IGlmIGtpbmQgPT0gJ2NyZWVwZXInIGVsc2UgMzIpfQogICAgaWYga2luZCA9PSAnc2tlbGV0b24nOgogICAgICAgIGZhY2VzWydhcm0nXSA9ICg0NCwgMjAsIDQ2LCAzMikKICAgIGZvciBuYW1lLCBib3ggaW4gZmFjZXMuaXRlbXMoKToKICAgICAgICBza2luLmNyb3AoYm94KS5zYXZlKERFU1QgLyAoa2luZCArICctJyArIG5hbWUgKyAnLnBuZycpKQoKIyBTa3kgdGV4dHVyZXMgdXNlIGJsYWNrIGFzIHRoZSBibGVuZCBrZXkgaW4gdGhlIGdhbWUuIFByZXNlcnZlIHRoZWlyIHBpeGVsCiMgY29sb3JzIGFuZCBjb252ZXJ0IHRoYXQga2V5IHRvIGFscGhhIGZvciBjb21wb3NpdGluZyBvdmVyIHRoZSByZWFkZXIncyBza3kuCmZvciBuYW1lLCBib3ggaW4gWygnc3VuJywgTm9uZSksICgnbW9vbicsICg4LCA4LCAyNCwgMjQpKV06CiAgICBzb3VyY2UgPSBJbWFnZS5vcGVuKERFU1QgLyAoJ21vb24tcGhhc2VzLnBuZycgaWYgbmFtZSA9PSAnbW9vbicgZWxzZSAnc3VuLnBuZycpKS5jb252ZXJ0KCdSR0JBJykKICAgIGlmIGJveDoKICAgICAgICBzb3VyY2UgPSBzb3VyY2UuY3JvcChib3gpCiAgICBwaXhlbHMgPSBbXQogICAgZm9yIHIsIGcsIGIsIGEgaW4gc291cmNlLmdldF9mbGF0dGVuZWRfZGF0YSgpOgogICAgICAgIGxpZ2h0ID0gbWF4KHIsIGcsIGIpCiAgICAgICAgcGl4ZWxzLmFwcGVuZCgocm91bmQociAqIDI1NSAvIGxpZ2h0KSwgcm91bmQoZyAqIDI1NSAvIGxpZ2h0KSwgcm91bmQoYiAqIDI1NSAvIGxpZ2h0KSwgcm91bmQoYSAqIGxpZ2h0IC8gMjU1KSkKICAgICAgICAgICAgICAgICAgICAgIGlmIGxpZ2h0IGVsc2UgKDAsIDAsIDAsIDApKQogICAgc291cmNlLnB1dGRhdGEocGl4ZWxzKQogICAgc291cmNlLnNhdmUoREVTVCAvIChuYW1lICsgJy1kaXNjLnBuZycpKQooT1VUIC8gJ3NvdXJjZXMuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhyZWNvcmRzLCBpbmRlbnQ9MikgKyAnXG4nLCBlbmNvZGluZz0ndXRmLTgnKQpwcmludChqc29uLmR1bXBzKHJlY29yZHMpKQo=
+"""Fetch original 1.21.5 texture pixels and extract the visible model UV faces."""
+from concurrent.futures import ThreadPoolExecutor
+import hashlib
+import json
+from pathlib import Path
+import urllib.request
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[2]
+DEST = ROOT / 'tools/reader-templates/minecraft/assets'
+OUT = ROOT / 'output/reader-minecraft-live-artwork'
+BASE = 'https://assets.mcasset.cloud/1.21.5/assets/minecraft/textures/'
+FILES = {'sun': 'environment/sun.png', 'moon-phases': 'environment/moon_phases.png',
+         'skeleton': 'entity/skeleton/skeleton.png', 'lantern': 'block/lantern.png',
+         'red-mushroom': 'block/red_mushroom.png', 'poppy': 'block/poppy.png',
+         'amethyst': 'block/amethyst_cluster.png', 'short-grass': 'block/short_grass.png'}
+
+def fetch(item):
+    name, relative = item
+    path = DEST / (name + '.png')
+    data = path.read_bytes() if path.exists() else b''
+    for attempt in range(3):
+        if data.startswith(b'\x89PNG'):
+            break
+        try:
+            request = urllib.request.Request(BASE + relative, headers={'User-Agent': 'Reader-template-artwork/1.0'})
+            with urllib.request.urlopen(request, timeout=20) as response:
+                data = response.read(2_000_000)
+        except Exception:
+            if attempt == 2:
+                raise
+    assert data.startswith(b'\x89PNG'), relative
+    path.write_bytes(data)
+    return dict(name=name, url=BASE+relative, sha256=hashlib.sha256(data).hexdigest(), bytes=len(data))
+
+OUT.mkdir(parents=True, exist_ok=True)
+with ThreadPoolExecutor(max_workers=4) as pool:
+    records = list(pool.map(fetch, FILES.items()))
+
+for kind in ('creeper', 'skeleton'):
+    skin = Image.open(DEST / (kind + '.png')).convert('RGBA')
+    faces = {'head-front': (8, 8, 16, 16), 'head-top': (8, 0, 16, 8), 'head-side': (0, 8, 8, 16),
+             'torso': (20, 20, 28, 32), 'leg': (4, 20, 8 if kind == 'creeper' else 6, 26 if kind == 'creeper' else 32)}
+    if kind == 'skeleton':
+        faces['arm'] = (44, 20, 46, 32)
+    for name, box in faces.items():
+        skin.crop(box).save(DEST / (kind + '-' + name + '.png'))
+
+# Sky textures use black as the blend key in the game. Preserve their pixel
+# colors and convert that key to alpha for compositing over the reader's sky.
+for name, box in [('sun', None), ('moon', (8, 8, 24, 24))]:
+    source = Image.open(DEST / ('moon-phases.png' if name == 'moon' else 'sun.png')).convert('RGBA')
+    if box:
+        source = source.crop(box)
+    pixels = []
+    for r, g, b, a in source.get_flattened_data():
+        light = max(r, g, b)
+        pixels.append((round(r * 255 / light), round(g * 255 / light), round(b * 255 / light), round(a * light / 255))
+                      if light else (0, 0, 0, 0))
+    source.putdata(pixels)
+    source.save(DEST / (name + '-disc.png'))
+(OUT / 'sources.json').write_text(json.dumps(records, indent=2) + '\n', encoding='utf-8')
+print(json.dumps(records))

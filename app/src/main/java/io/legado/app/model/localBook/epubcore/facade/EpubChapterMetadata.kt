@@ -1,1 +1,31 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgoKLyoqIE1ldGFkYXRhIGtlcHQgb24gYSBwaHlzaWNhbCBFUFVCIHNwaW5lIHBhZ2Ugd2l0aG91dCBjaGFuZ2luZyBpdHMgWEhUTUwuICovCmludGVybmFsIG9iamVjdCBFcHViQ2hhcHRlck1ldGFkYXRhIHsKCiAgICBjb25zdCB2YWwgVG9jSGlkZGVuS2V5ID0gImVwdWJUb2NIaWRkZW4iCiAgICBjb25zdCB2YWwgTG9naWNhbE93bmVyVXJsS2V5ID0gImVwdWJMb2dpY2FsT3duZXJVcmwiCgogICAgZnVuIGlzSGlkZGVuRnJvbVRvYyhjaGFwdGVyOiBCb29rQ2hhcHRlcik6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBjaGFwdGVyLnZhcmlhYmxlTWFwW1RvY0hpZGRlbktleV0uZXF1YWxzKCJ0cnVlIiwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICB9CgogICAgZnVuIG1hcmtQaHlzaWNhbENvbnRpbnVhdGlvbigKICAgICAgICBjaGFwdGVyOiBCb29rQ2hhcHRlciwKICAgICAgICBvd25lclVybDogU3RyaW5nPywKICAgICAgICBvd25lclRpdGxlOiBTdHJpbmc/CiAgICApOiBCb29rQ2hhcHRlciB7CiAgICAgICAgaWYgKG93bmVyVXJsLmlzTnVsbE9yQmxhbmsoKSB8fCBvd25lclRpdGxlLmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuIGNoYXB0ZXIKICAgICAgICB2YWwgdmFyaWFibGVzID0gY2hhcHRlci52YXJpYWJsZU1hcC50b011dGFibGVNYXAoKS5hcHBseSB7CiAgICAgICAgICAgIHB1dChUb2NIaWRkZW5LZXksICJ0cnVlIikKICAgICAgICAgICAgcHV0KExvZ2ljYWxPd25lclVybEtleSwgb3duZXJVcmwpCiAgICAgICAgfQogICAgICAgIHJldHVybiBjaGFwdGVyLmNvcHkoCiAgICAgICAgICAgIHRpdGxlID0gb3duZXJUaXRsZSwKICAgICAgICAgICAgdmFyaWFibGUgPSBHU09OLnRvSnNvbih2YXJpYWJsZXMpCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.facade
+
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.utils.GSON
+
+/** Metadata kept on a physical EPUB spine page without changing its XHTML. */
+internal object EpubChapterMetadata {
+
+    const val TocHiddenKey = "epubTocHidden"
+    const val LogicalOwnerUrlKey = "epubLogicalOwnerUrl"
+
+    fun isHiddenFromToc(chapter: BookChapter): Boolean {
+        return chapter.variableMap[TocHiddenKey].equals("true", ignoreCase = true)
+    }
+
+    fun markPhysicalContinuation(
+        chapter: BookChapter,
+        ownerUrl: String?,
+        ownerTitle: String?
+    ): BookChapter {
+        if (ownerUrl.isNullOrBlank() || ownerTitle.isNullOrBlank()) return chapter
+        val variables = chapter.variableMap.toMutableMap().apply {
+            put(TocHiddenKey, "true")
+            put(LogicalOwnerUrlKey, ownerUrl)
+        }
+        return chapter.copy(
+            title = ownerTitle,
+            variable = GSON.toJson(variables)
+        )
+    }
+}

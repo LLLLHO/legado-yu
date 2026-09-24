@@ -1,1 +1,19 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCi8qKiBSZXNvbHZlcyB0aGUgbG9naWNhbCBUT0MgaXRlbSB0aGF0IG93bnMgYW4gdW5saXN0ZWQgcGh5c2ljYWwgc3BpbmUgcGFnZS4gKi8KaW50ZXJuYWwgb2JqZWN0IEVwdWJTcGluZU93bmVyc2hpcFBvbGljeSB7CgogICAgZGF0YSBjbGFzcyBPd25lcigKICAgICAgICB2YWwgc3BpbmVPcmRlcjogSW50LAogICAgICAgIHZhbCB0b2NPcmRlcjogSW50LAogICAgICAgIHZhbCB1cmw6IFN0cmluZywKICAgICAgICB2YWwgdGl0bGU6IFN0cmluZwogICAgKQoKICAgIGZ1biBvd25lckF0KHNwaW5lT3JkZXI6IEludCwgb3duZXJzOiBMaXN0PE93bmVyPik6IE93bmVyPyB7CiAgICAgICAgcmV0dXJuIG93bmVycwogICAgICAgICAgICAuYXNTZXF1ZW5jZSgpCiAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5zcGluZU9yZGVyIDw9IHNwaW5lT3JkZXIgfQogICAgICAgICAgICAubWF4V2l0aE9yTnVsbChjb21wYXJlQnk8T3duZXI+IHsgaXQuc3BpbmVPcmRlciB9LnRoZW5CeSB7IGl0LnRvY09yZGVyIH0pCiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.facade
+
+/** Resolves the logical TOC item that owns an unlisted physical spine page. */
+internal object EpubSpineOwnershipPolicy {
+
+    data class Owner(
+        val spineOrder: Int,
+        val tocOrder: Int,
+        val url: String,
+        val title: String
+    )
+
+    fun ownerAt(spineOrder: Int, owners: List<Owner>): Owner? {
+        return owners
+            .asSequence()
+            .filter { it.spineOrder <= spineOrder }
+            .maxWithOrNull(compareBy<Owner> { it.spineOrder }.thenBy { it.tocOrder })
+    }
+}

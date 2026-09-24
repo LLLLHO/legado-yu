@@ -1,1 +1,340 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4uYWkuY29tcG9zZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5DbGlwRGF0YQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNsaXBib2FyZE1hbmFnZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkltYWdlVmlldwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5hc3BlY3RSYXRpbwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHRJbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5LkxhenlDb2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5LkxhenlSb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5Lml0ZW1zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ucmVtZW1iZXJTY3JvbGxTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnZlcnRpY2FsU2Nyb2xsCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TdXJmYWNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250V2VpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dE92ZXJmbG93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS52aWV3aW50ZXJvcC5BbmRyb2lkVmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5Cb29rQ292ZXJJbWFnZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5yZWxlYXNlQ29tcG9zZUltYWdlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLndpbmRvdy5EaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5TZWFyY2hCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2suU2VhcmNoQm9va09wZW5IZWxwZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkubWFpbi5haS5BaUltYWdlUHJldmlld0RpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuaW1hZ2UuQ292ZXJJbWFnZVZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2hvd0RpYWxvZ0ZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQoKQENvbXBvc2FibGUKZnVuIEFpVG9vbFByZXZpZXdEaWFsb2coCiAgICBwYXlsb2FkOiBBaVRvb2xEaXNwbGF5UGF5bG9hZCwKICAgIHN0eWxlOiBBaUNvbXBvc2VTdHlsZSwKICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdAopIHsKICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQKICAgIERpYWxvZyhvbkRpc21pc3NSZXF1ZXN0ID0gb25EaXNtaXNzKSB7CiAgICAgICAgU3VyZmFjZSgKICAgICAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoc3R5bGUubWV0cmljcy5jYXJkUmFkaXVzKSwKICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5jb2xvcnMuY2FyZFN1cmZhY2UsCiAgICAgICAgICAgIGJvcmRlciA9IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5Cb3JkZXJTdHJva2Uoc3R5bGUubWV0cmljcy5zdHJva2VXaWR0aCwgc3R5bGUuY29sb3JzLnN0cm9rZSksCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkKICAgICAgICApIHsKICAgICAgICAgICAgQ29sdW1uKG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhob3Jpem9udGFsID0gMTguZHAsIHZlcnRpY2FsID0gMTYuZHApKSB7CiAgICAgICAgICAgICAgICBSb3codmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSkgewogICAgICAgICAgICAgICAgICAgIENvbHVtbihtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZikpIHsKICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBwYXlsb2FkLnRpdGxlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5jb2xvcnMucHJpbWFyeVRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDE3LnNwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuQm9sZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHBheWxvYWQuc3VtbWFyeS5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IHBheWxvYWQuc3VtbWFyeSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IHN0eWxlLmNvbG9ycy5zZWNvbmRhcnlUZXh0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTIuNS5zcCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcmZsb3cgPSBUZXh0T3ZlcmZsb3cuRWxsaXBzaXMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKHRvcCA9IDMuZHApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9ICLlhbPpl60iLAogICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IHN0eWxlLmNvbG9ycy5hY2NlbnQsCiAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTQuc3AsCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5jbGlja2FibGUob25DbGljayA9IG9uRGlzbWlzcykKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSA4LmRwLCB2ZXJ0aWNhbCA9IDYuZHApCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDE0LmRwKSkKICAgICAgICAgICAgICAgIHdoZW4gKHBheWxvYWQudHlwZSkgewogICAgICAgICAgICAgICAgICAgIEFpVG9vbFByZXZpZXdUeXBlLkJvb2tSZXN1bHRzIC0+IEJvb2tSZXN1bHRQcmV2aWV3KHBheWxvYWQuYm9va3MsIHN0eWxlLCBvbkRpc21pc3MpCiAgICAgICAgICAgICAgICAgICAgQWlUb29sUHJldmlld1R5cGUuV2ViUmVzdWx0cyAtPiBXZWJSZXN1bHRQcmV2aWV3KHBheWxvYWQud2ViUmVzdWx0cywgc3R5bGUpCiAgICAgICAgICAgICAgICAgICAgQWlUb29sUHJldmlld1R5cGUuSW1hZ2VSZXN1bHQgLT4gSW1hZ2VSZXN1bHRQcmV2aWV3KHBheWxvYWQuaW1hZ2VzLCBzdHlsZSwgb25EaXNtaXNzKQogICAgICAgICAgICAgICAgICAgIEFpVG9vbFByZXZpZXdUeXBlLkdlbmVyaWMgLT4gR2VuZXJpY1Rvb2xQcmV2aWV3KHBheWxvYWQucmF3LCBzdHlsZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9ICLlpI3liLbljp/lp4vmlbDmja4iLAogICAgICAgICAgICAgICAgICAgIGNvbG9yID0gc3R5bGUuY29sb3JzLmFjY2VudCwKICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEzLnNwLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgLmFsaWduKEFsaWdubWVudC5FbmQpCiAgICAgICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKHRvcCA9IDE0LmRwKQogICAgICAgICAgICAgICAgICAgICAgICAuY2xpY2thYmxlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBtYW5hZ2VyID0gY29udGV4dC5nZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuQ0xJUEJPQVJEX1NFUlZJQ0UpIGFzIENsaXBib2FyZE1hbmFnZXIKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1hbmFnZXIuc2V0UHJpbWFyeUNsaXAoQ2xpcERhdGEubmV3UGxhaW5UZXh0KHBheWxvYWQudGl0bGUsIHBheWxvYWQucmF3KSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRleHQudG9hc3RPblVpKCLlt7LlpI3liLYiKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSA4LmRwLCB2ZXJ0aWNhbCA9IDYuZHApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIEJvb2tSZXN1bHRQcmV2aWV3KAogICAgYm9va3M6IExpc3Q8QWlTZWFyY2hCb29rVWk+LAogICAgc3R5bGU6IEFpQ29tcG9zZVN0eWxlLAogICAgb25EaXNtaXNzOiAoKSAtPiBVbml0CikgewogICAgaWYgKGJvb2tzLmlzRW1wdHkoKSkgewogICAgICAgIEVtcHR5UHJldmlld1RleHQoIuaaguaXoOS5puexjee7k+aenCIsIHN0eWxlKQogICAgICAgIHJldHVybgogICAgfQogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudAogICAgTGF6eVJvdyhob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgxMC5kcCkpIHsKICAgICAgICBpdGVtcyhib29rcywga2V5ID0geyBpdC5ib29rVXJsIH0pIHsgYm9vayAtPgogICAgICAgICAgICBTdXJmYWNlKAogICAgICAgICAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoc3R5bGUubWV0cmljcy5jaGlwUmFkaXVzKSwKICAgICAgICAgICAgICAgIGNvbG9yID0gc3R5bGUuY29sb3JzLmJhY2tncm91bmQuY29weShhbHBoYSA9IDAuMTBmKSwKICAgICAgICAgICAgICAgIGJvcmRlciA9IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5Cb3JkZXJTdHJva2Uoc3R5bGUubWV0cmljcy5zdHJva2VXaWR0aCwgc3R5bGUuY29sb3JzLnN0cm9rZSksCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLndpZHRoKDEzOC5kcCkKICAgICAgICAgICAgICAgICAgICAuY2xpY2thYmxlIHsKICAgICAgICAgICAgICAgICAgICAgICAgU2VhcmNoQm9va09wZW5IZWxwZXIub3BlbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBTZWFyY2hCb29rKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG5hbWUgPSBib29rLm5hbWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYXV0aG9yID0gYm9vay5hdXRob3IsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYm9va1VybCA9IGJvb2suYm9va1VybCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvcmlnaW4gPSBib29rLm9yaWdpbiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvcmlnaW5OYW1lID0gYm9vay5vcmlnaW5OYW1lCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgYm9vay50YXJnZXQgPT0gInZpZGVvIgogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIG9uRGlzbWlzcygpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIENvbHVtbihtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoOS5kcCkpIHsKICAgICAgICAgICAgICAgICAgICBCb29rQ292ZXJJbWFnZSgKICAgICAgICAgICAgICAgICAgICAgICAgcGF0aCA9IGJvb2suY292ZXJVcmwsCiAgICAgICAgICAgICAgICAgICAgICAgIG5hbWUgPSBib29rLm5hbWUsCiAgICAgICAgICAgICAgICAgICAgICAgIGF1dGhvciA9IGJvb2suYXV0aG9yLAogICAgICAgICAgICAgICAgICAgICAgICBzb3VyY2VPcmlnaW4gPSBib29rLm9yaWdpbiwKICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAuYXNwZWN0UmF0aW8oMC43NWYpLAogICAgICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IENvdmVySW1hZ2VWaWV3LkNvdmVyU3R5bGUuR1JJRCwKICAgICAgICAgICAgICAgICAgICAgICAgbG9hZE9ubHlXaWZpID0gZmFsc2UsCiAgICAgICAgICAgICAgICAgICAgICAgIHByZWZlclRodW1iID0gdHJ1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgZmlsbEJvdW5kcyA9IHRydWUKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IGJvb2submFtZSwKICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5jb2xvcnMucHJpbWFyeVRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTQuc3AsCiAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LlNlbWlCb2xkLAogICAgICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDIsCiAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzLAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcodG9wID0gOC5kcCkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IGxpc3RPZihib29rLmF1dGhvciwgYm9vay5vcmlnaW5OYW1lKS5maWx0ZXIgeyBpdC5pc05vdEJsYW5rKCkgfS5qb2luVG9TdHJpbmcoIiDCtyAiKSwKICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5jb2xvcnMuc2Vjb25kYXJ5VGV4dCwKICAgICAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMi5zcCwKICAgICAgICAgICAgICAgICAgICAgICAgbWF4TGluZXMgPSAxLAogICAgICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcwogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gV2ViUmVzdWx0UHJldmlldyhyZXN1bHRzOiBMaXN0PEFpV2ViUmVzdWx0VWk+LCBzdHlsZTogQWlDb21wb3NlU3R5bGUpIHsKICAgIGlmIChyZXN1bHRzLmlzRW1wdHkoKSkgewogICAgICAgIEVtcHR5UHJldmlld1RleHQoIuaaguaXoOaQnOe0oue7k+aenCIsIHN0eWxlKQogICAgICAgIHJldHVybgogICAgfQogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudAogICAgTGF6eUNvbHVtbigKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmhlaWdodEluKG1heCA9IDM4MC5kcCksCiAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApCiAgICApIHsKICAgICAgICBpdGVtcyhyZXN1bHRzLCBrZXkgPSB7IGl0LnVybC5pZkJsYW5rIHsgaXQudGl0bGUgfSB9KSB7IGl0ZW0gLT4KICAgICAgICAgICAgU3VyZmFjZSgKICAgICAgICAgICAgICAgIHNoYXBlID0gUm91bmRlZENvcm5lclNoYXBlKHN0eWxlLm1ldHJpY3MuY2hpcFJhZGl1cyksCiAgICAgICAgICAgICAgICBjb2xvciA9IHN0eWxlLmNvbG9ycy5iYWNrZ3JvdW5kLmNvcHkoYWxwaGEgPSAwLjEwZiksCiAgICAgICAgICAgICAgICBib3JkZXIgPSBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uQm9yZGVyU3Ryb2tlKHN0eWxlLm1ldHJpY3Muc3Ryb2tlV2lkdGgsIHN0eWxlLmNvbG9ycy5zdHJva2UpLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgICAgIC5jbGlja2FibGUgewogICAgICAgICAgICAgICAgICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb250ZXh0LnN0YXJ0QWN0aXZpdHkoSW50ZW50KEludGVudC5BQ1RJT05fVklFVywgVXJpLnBhcnNlKGl0ZW0udXJsKSkpCiAgICAgICAgICAgICAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRleHQudG9hc3RPblVpKGl0LmxvY2FsaXplZE1lc3NhZ2UgPzogaXQuamF2YUNsYXNzLnNpbXBsZU5hbWUpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgQ29sdW1uKG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyhob3Jpem9udGFsID0gMTIuZHAsIHZlcnRpY2FsID0gMTAuZHApKSB7CiAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IGl0ZW0udGl0bGUuaWZCbGFuayB7IGl0ZW0udXJsIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gc3R5bGUuY29sb3JzLnByaW1hcnlUZXh0LAogICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDE0LnNwLAogICAgICAgICAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5TZW1pQm9sZCwKICAgICAgICAgICAgICAgICAgICAgICAgbWF4TGluZXMgPSAyLAogICAgICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcwogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICBpZiAoaXRlbS51cmwuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gaXRlbS51cmwsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IHN0eWxlLmNvbG9ycy5hY2NlbnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDExLjUuc3AsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyh0b3AgPSAzLmRwKQogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmIChpdGVtLmNvbnRlbnQuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gaXRlbS5jb250ZW50LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5jb2xvcnMuc2Vjb25kYXJ5VGV4dCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTIuNS5zcCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1heExpbmVzID0gMywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKHRvcCA9IDQuZHApCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIEltYWdlUmVzdWx0UHJldmlldygKICAgIGltYWdlczogTGlzdDxBaUltYWdlUmVzdWx0VWk+LAogICAgc3R5bGU6IEFpQ29tcG9zZVN0eWxlLAogICAgb25EaXNtaXNzOiAoKSAtPiBVbml0CikgewogICAgaWYgKGltYWdlcy5pc0VtcHR5KCkpIHsKICAgICAgICBFbXB0eVByZXZpZXdUZXh0KCLmmoLml6Dlm77niYfnu5PmnpwiLCBzdHlsZSkKICAgICAgICByZXR1cm4KICAgIH0KICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQKICAgIExhenlSb3coaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMTAuZHApKSB7CiAgICAgICAgaXRlbXMoaW1hZ2VzLCBrZXkgPSB7IGl0LmltYWdlSWQuaWZCbGFuayB7IGl0LmltYWdlIH0gfSkgeyBpbWFnZSAtPgogICAgICAgICAgICBTdXJmYWNlKAogICAgICAgICAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoc3R5bGUubWV0cmljcy5jaGlwUmFkaXVzKSwKICAgICAgICAgICAgICAgIGNvbG9yID0gc3R5bGUuY29sb3JzLmJhY2tncm91bmQuY29weShhbHBoYSA9IDAuMTBmKSwKICAgICAgICAgICAgICAgIGJvcmRlciA9IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5Cb3JkZXJTdHJva2Uoc3R5bGUubWV0cmljcy5zdHJva2VXaWR0aCwgc3R5bGUuY29sb3JzLnN0cm9rZSksCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLndpZHRoKDE3MC5kcCkKICAgICAgICAgICAgICAgICAgICAuY2xpY2thYmxlIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGltYWdlLmltYWdlSWQuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAoY29udGV4dCBhcz8gYW5kcm9pZHguYXBwY29tcGF0LmFwcC5BcHBDb21wYXRBY3Rpdml0eSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICA/LnNob3dEaWFsb2dGcmFnbWVudChBaUltYWdlUHJldmlld0RpYWxvZyhpbWFnZS5pbWFnZUlkKSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBvbkRpc21pc3MoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBDb2x1bW4obW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKDkuZHApKSB7CiAgICAgICAgICAgICAgICAgICAgQW5kcm9pZFZpZXcoCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmhlaWdodCgxNzAuZHApLAogICAgICAgICAgICAgICAgICAgICAgICBmYWN0b3J5ID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgSW1hZ2VWaWV3KGl0KS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2NhbGVUeXBlID0gSW1hZ2VWaWV3LlNjYWxlVHlwZS5DRU5URVJfQ1JPUAogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICB1cGRhdGUgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUuSW1hZ2VMb2FkZXIubG9hZChjb250ZXh0LCBpbWFnZS5pbWFnZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuZXJyb3IoaW8ubGVnYWRvLmFwcC5SLmRyYXdhYmxlLmltYWdlX2xvYWRpbmdfZXJyb3IpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLmludG8oaXQpCiAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIG9uUmVsZWFzZSA9IHsgaXQucmVsZWFzZUNvbXBvc2VJbWFnZSgpIH0KICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9IGltYWdlLnByb21wdC5pZkJsYW5rIHsgIuWbvueJh+W3sueUn+aIkCIgfSwKICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5jb2xvcnMuc2Vjb25kYXJ5VGV4dCwKICAgICAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMi41LnNwLAogICAgICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDIsCiAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzLAogICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcodG9wID0gNy5kcCkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIEdlbmVyaWNUb29sUHJldmlldyhyYXc6IFN0cmluZywgc3R5bGU6IEFpQ29tcG9zZVN0eWxlKSB7CiAgICBCb3goCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgLmhlaWdodEluKG1heCA9IDM2MC5kcCkKICAgICAgICAgICAgLnZlcnRpY2FsU2Nyb2xsKHJlbWVtYmVyU2Nyb2xsU3RhdGUoKSkKICAgICkgewogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSByYXcuaWZCbGFuayB7ICLml6Dnu5PmnpwiIH0sCiAgICAgICAgICAgIGNvbG9yID0gc3R5bGUuY29sb3JzLnNlY29uZGFyeVRleHQsCiAgICAgICAgICAgIGZvbnRTaXplID0gMTIuNS5zcCwKICAgICAgICAgICAgbGluZUhlaWdodCA9IDE4LnNwCiAgICAgICAgKQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBFbXB0eVByZXZpZXdUZXh0KHRleHQ6IFN0cmluZywgc3R5bGU6IEFpQ29tcG9zZVN0eWxlKSB7CiAgICBCb3goCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgLmhlaWdodCgxMTAuZHApLAogICAgICAgIGNvbnRlbnRBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyCiAgICApIHsKICAgICAgICBUZXh0KAogICAgICAgICAgICB0ZXh0ID0gdGV4dCwKICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5jb2xvcnMuc2Vjb25kYXJ5VGV4dCwKICAgICAgICAgICAgZm9udFNpemUgPSAxMy5zcAogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.ui.main.ai.compose
+
+import android.content.ClipData
+import android.content.ClipboardManager
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import android.widget.ImageView
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyRow
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.compose.ui.viewinterop.AndroidView
+import io.legado.app.ui.widget.compose.BookCoverImage
+import io.legado.app.ui.widget.compose.releaseComposeImage
+import androidx.compose.ui.window.Dialog
+import io.legado.app.data.entities.SearchBook
+import io.legado.app.ui.book.SearchBookOpenHelper
+import io.legado.app.ui.main.ai.AiImagePreviewDialog
+import io.legado.app.ui.widget.image.CoverImageView
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.toastOnUi
+
+@Composable
+fun AiToolPreviewDialog(
+    payload: AiToolDisplayPayload,
+    style: AiComposeStyle,
+    onDismiss: () -> Unit
+) {
+    val context = LocalContext.current
+    Dialog(onDismissRequest = onDismiss) {
+        Surface(
+            shape = RoundedCornerShape(style.metrics.cardRadius),
+            color = style.colors.cardSurface,
+            border = androidx.compose.foundation.BorderStroke(style.metrics.strokeWidth, style.colors.stroke),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Column(modifier = Modifier.padding(horizontal = 18.dp, vertical = 16.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = payload.title,
+                            color = style.colors.primaryText,
+                            fontSize = 17.sp,
+                            fontWeight = FontWeight.Bold,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                        if (payload.summary.isNotBlank()) {
+                            Text(
+                                text = payload.summary,
+                                color = style.colors.secondaryText,
+                                fontSize = 12.5.sp,
+                                maxLines = 2,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = Modifier.padding(top = 3.dp)
+                            )
+                        }
+                    }
+                    Text(
+                        text = "关闭",
+                        color = style.colors.accent,
+                        fontSize = 14.sp,
+                        modifier = Modifier
+                            .clickable(onClick = onDismiss)
+                            .padding(horizontal = 8.dp, vertical = 6.dp)
+                    )
+                }
+                Spacer(modifier = Modifier.height(14.dp))
+                when (payload.type) {
+                    AiToolPreviewType.BookResults -> BookResultPreview(payload.books, style, onDismiss)
+                    AiToolPreviewType.WebResults -> WebResultPreview(payload.webResults, style)
+                    AiToolPreviewType.ImageResult -> ImageResultPreview(payload.images, style, onDismiss)
+                    AiToolPreviewType.Generic -> GenericToolPreview(payload.raw, style)
+                }
+                Text(
+                    text = "复制原始数据",
+                    color = style.colors.accent,
+                    fontSize = 13.sp,
+                    modifier = Modifier
+                        .align(Alignment.End)
+                        .padding(top = 14.dp)
+                        .clickable {
+                            val manager = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
+                            manager.setPrimaryClip(ClipData.newPlainText(payload.title, payload.raw))
+                            context.toastOnUi("已复制")
+                        }
+                        .padding(horizontal = 8.dp, vertical = 6.dp)
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun BookResultPreview(
+    books: List<AiSearchBookUi>,
+    style: AiComposeStyle,
+    onDismiss: () -> Unit
+) {
+    if (books.isEmpty()) {
+        EmptyPreviewText("暂无书籍结果", style)
+        return
+    }
+    val context = LocalContext.current
+    LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        items(books, key = { it.bookUrl }) { book ->
+            Surface(
+                shape = RoundedCornerShape(style.metrics.chipRadius),
+                color = style.colors.background.copy(alpha = 0.10f),
+                border = androidx.compose.foundation.BorderStroke(style.metrics.strokeWidth, style.colors.stroke),
+                modifier = Modifier
+                    .width(138.dp)
+                    .clickable {
+                        SearchBookOpenHelper.open(
+                            context,
+                            SearchBook(
+                                name = book.name,
+                                author = book.author,
+                                bookUrl = book.bookUrl,
+                                origin = book.origin,
+                                originName = book.originName
+                            ),
+                            book.target == "video"
+                        )
+                        onDismiss()
+                    }
+            ) {
+                Column(modifier = Modifier.padding(9.dp)) {
+                    BookCoverImage(
+                        path = book.coverUrl,
+                        name = book.name,
+                        author = book.author,
+                        sourceOrigin = book.origin,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .aspectRatio(0.75f),
+                        style = CoverImageView.CoverStyle.GRID,
+                        loadOnlyWifi = false,
+                        preferThumb = true,
+                        fillBounds = true
+                    )
+                    Text(
+                        text = book.name,
+                        color = style.colors.primaryText,
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.padding(top = 8.dp)
+                    )
+                    Text(
+                        text = listOf(book.author, book.originName).filter { it.isNotBlank() }.joinToString(" · "),
+                        color = style.colors.secondaryText,
+                        fontSize = 12.sp,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun WebResultPreview(results: List<AiWebResultUi>, style: AiComposeStyle) {
+    if (results.isEmpty()) {
+        EmptyPreviewText("暂无搜索结果", style)
+        return
+    }
+    val context = LocalContext.current
+    LazyColumn(
+        modifier = Modifier.heightIn(max = 380.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        items(results, key = { it.url.ifBlank { it.title } }) { item ->
+            Surface(
+                shape = RoundedCornerShape(style.metrics.chipRadius),
+                color = style.colors.background.copy(alpha = 0.10f),
+                border = androidx.compose.foundation.BorderStroke(style.metrics.strokeWidth, style.colors.stroke),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clickable {
+                        runCatching {
+                            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(item.url)))
+                        }.onFailure {
+                            context.toastOnUi(it.localizedMessage ?: it.javaClass.simpleName)
+                        }
+                    }
+            ) {
+                Column(modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp)) {
+                    Text(
+                        text = item.title.ifBlank { item.url },
+                        color = style.colors.primaryText,
+                        fontSize = 14.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    if (item.url.isNotBlank()) {
+                        Text(
+                            text = item.url,
+                            color = style.colors.accent,
+                            fontSize = 11.5.sp,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.padding(top = 3.dp)
+                        )
+                    }
+                    if (item.content.isNotBlank()) {
+                        Text(
+                            text = item.content,
+                            color = style.colors.secondaryText,
+                            fontSize = 12.5.sp,
+                            maxLines = 3,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.padding(top = 4.dp)
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun ImageResultPreview(
+    images: List<AiImageResultUi>,
+    style: AiComposeStyle,
+    onDismiss: () -> Unit
+) {
+    if (images.isEmpty()) {
+        EmptyPreviewText("暂无图片结果", style)
+        return
+    }
+    val context = LocalContext.current
+    LazyRow(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        items(images, key = { it.imageId.ifBlank { it.image } }) { image ->
+            Surface(
+                shape = RoundedCornerShape(style.metrics.chipRadius),
+                color = style.colors.background.copy(alpha = 0.10f),
+                border = androidx.compose.foundation.BorderStroke(style.metrics.strokeWidth, style.colors.stroke),
+                modifier = Modifier
+                    .width(170.dp)
+                    .clickable {
+                        if (image.imageId.isNotBlank()) {
+                            (context as? androidx.appcompat.app.AppCompatActivity)
+                                ?.showDialogFragment(AiImagePreviewDialog(image.imageId))
+                        }
+                        onDismiss()
+                    }
+            ) {
+                Column(modifier = Modifier.padding(9.dp)) {
+                    AndroidView(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(170.dp),
+                        factory = {
+                            ImageView(it).apply {
+                                scaleType = ImageView.ScaleType.CENTER_CROP
+                            }
+                        },
+                        update = {
+                            io.legado.app.help.glide.ImageLoader.load(context, image.image)
+                                .error(io.legado.app.R.drawable.image_loading_error)
+                                .into(it)
+                        },
+                        onRelease = { it.releaseComposeImage() }
+                    )
+                    Text(
+                        text = image.prompt.ifBlank { "图片已生成" },
+                        color = style.colors.secondaryText,
+                        fontSize = 12.5.sp,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.padding(top = 7.dp)
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun GenericToolPreview(raw: String, style: AiComposeStyle) {
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .heightIn(max = 360.dp)
+            .verticalScroll(rememberScrollState())
+    ) {
+        Text(
+            text = raw.ifBlank { "无结果" },
+            color = style.colors.secondaryText,
+            fontSize = 12.5.sp,
+            lineHeight = 18.sp
+        )
+    }
+}
+
+@Composable
+private fun EmptyPreviewText(text: String, style: AiComposeStyle) {
+    Box(
+        modifier = Modifier
+            .fillMaxWidth()
+            .height(110.dp),
+        contentAlignment = Alignment.Center
+    ) {
+        Text(
+            text = text,
+            color = style.colors.secondaryText,
+            fontSize = 13.sp
+        )
+    }
+}

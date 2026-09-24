@@ -1,1 +1,16 @@
-LyoKICogRGVjb21waWxlZCB3aXRoIENGUiAwLjE1Mi4KICovCnBhY2thZ2UgY29tLnNjcmlwdAoKaW50ZXJmYWNlIEludm9jYWJsZSB7CiAgICBmdW4gPFQ+IGdldEludGVyZmFjZShjbGF6ejogQ2xhc3M8VD4pOiBUPwoKICAgIGZ1biA8VD4gZ2V0SW50ZXJmYWNlKG9iajogQW55PywgcGFyYW1DbGFzczogQ2xhc3M8VD4pOiBUPwoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcywgTm9TdWNoTWV0aG9kRXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBpbnZva2VGdW5jdGlvbihuYW1lOiBTdHJpbmcsIHZhcmFyZyBhcmdzOiBBbnkpOiBBbnk/CgogICAgQFRocm93cyhTY3JpcHRFeGNlcHRpb246OmNsYXNzLCBOb1N1Y2hNZXRob2RFeGNlcHRpb246OmNsYXNzKQogICAgZnVuIGludm9rZU1ldGhvZChvYmo6IEFueT8sIG5hbWU6IFN0cmluZywgdmFyYXJnIGFyZ3M6IEFueSk6IEFueT8KfQ==
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.script
+
+interface Invocable {
+    fun <T> getInterface(clazz: Class<T>): T?
+
+    fun <T> getInterface(obj: Any?, paramClass: Class<T>): T?
+
+    @Throws(ScriptException::class, NoSuchMethodException::class)
+    fun invokeFunction(name: String, vararg args: Any): Any?
+
+    @Throws(ScriptException::class, NoSuchMethodException::class)
+    fun invokeMethod(obj: Any?, name: String, vararg args: Any): Any?
+}

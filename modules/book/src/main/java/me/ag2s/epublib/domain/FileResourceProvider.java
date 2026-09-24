@@ -1,1 +1,46 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uRmlsZTsKaW1wb3J0IGphdmEuaW8uRmlsZUlucHV0U3RyZWFtOwppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsKaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW07CgovKioKICog55So5LqO5Yib5bu6ZXB1Yu+8jOa3u+WKoOWkp+aWh+S7tu+8iOWmguWkp+mHj+WbvueJh++8ieaXtuWuueaYk09PTe+8jOS9v+eUqExhenlSZXNvdXJjZe+8jOmBv+WFjU9PTS4KICovCgpwdWJsaWMgY2xhc3MgRmlsZVJlc291cmNlUHJvdmlkZXIgaW1wbGVtZW50cyBMYXp5UmVzb3VyY2VQcm92aWRlciB7CiAgICAvL+mcgOimgeWvvOWFpei1hOa6kOeahOeItuebruW9lQogICAgU3RyaW5nIGRpcjsKCiAgICAvKioKICAgICAqIOWIm+W7uuS4gOS4quaWh+S7tuWkuemHjOmdouaWh+S7tuWkueeahExhenlSZXNvdXJjZVByb3ZpZGVy77yM55So5LqOTGF6eVJlc291cmNl44CCCiAgICAgKgogICAgICogQHBhcmFtIHBhcmVudERpciDmlofku7bnmoTnm67lvZUKICAgICAqLwogICAgcHVibGljIEZpbGVSZXNvdXJjZVByb3ZpZGVyKFN0cmluZyBwYXJlbnREaXIpIHsKICAgICAgICB0aGlzLmRpciA9IHBhcmVudERpcjsKICAgIH0KCiAgICAvKioKICAgICAqIOWIm+W7uuS4gOS4quaWh+S7tuWkuemHjOmdouaWh+S7tuWkueeahExhenlSZXNvdXJjZVByb3ZpZGVy77yM55So5LqOTGF6eVJlc291cmNl44CCCiAgICAgKgogICAgICogQHBhcmFtIHBhcmVudEZpbGUg5paH5Lu25aS5CiAgICAgKi8KICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJ1bnVzZWQiKQogICAgcHVibGljIEZpbGVSZXNvdXJjZVByb3ZpZGVyKEZpbGUgcGFyZW50RmlsZSkgewogICAgICAgIHRoaXMuZGlyID0gcGFyZW50RmlsZS5nZXRQYXRoKCk7CiAgICB9CgogICAgLyoqCiAgICAgKiDmoLnmja7lrZDmlofku7blkI1ocmVmLOWGjeeItuebruW9leS4i+ivu+WPluaWh+S7tuiOt+WPlkZpbGVJbnB1dFN0cmVhbQogICAgICoKICAgICAqIEBwYXJhbSBocmVmIOWtkOaWh+S7tuWQjWhyZWYKICAgICAqIEByZXR1cm4g5a+55bqUaHJlZueahEZpbGVJbnB1dFN0cmVhbQogICAgICogQHRocm93cyBJT0V4Y2VwdGlvbiDmipvlh7pJT0V4Y2VwdGlvbgogICAgICovCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBJbnB1dFN0cmVhbSBnZXRSZXNvdXJjZVN0cmVhbShTdHJpbmcgaHJlZikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICByZXR1cm4gbmV3IEZpbGVJbnB1dFN0cmVhbShuZXcgRmlsZShkaXIsIGhyZWYpKTsKICAgIH0KfQo=
+package me.ag2s.epublib.domain;
+
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+
+/**
+ * 用于创建epub，添加大文件（如大量图片）时容易OOM，使用LazyResource，避免OOM.
+ */
+
+public class FileResourceProvider implements LazyResourceProvider {
+    //需要导入资源的父目录
+    String dir;
+
+    /**
+     * 创建一个文件夹里面文件夹的LazyResourceProvider，用于LazyResource。
+     *
+     * @param parentDir 文件的目录
+     */
+    public FileResourceProvider(String parentDir) {
+        this.dir = parentDir;
+    }
+
+    /**
+     * 创建一个文件夹里面文件夹的LazyResourceProvider，用于LazyResource。
+     *
+     * @param parentFile 文件夹
+     */
+    @SuppressWarnings("unused")
+    public FileResourceProvider(File parentFile) {
+        this.dir = parentFile.getPath();
+    }
+
+    /**
+     * 根据子文件名href,再父目录下读取文件获取FileInputStream
+     *
+     * @param href 子文件名href
+     * @return 对应href的FileInputStream
+     * @throws IOException 抛出IOException
+     */
+    @Override
+    public InputStream getResourceStream(String href) throws IOException {
+        return new FileInputStream(new File(dir, href));
+    }
+}

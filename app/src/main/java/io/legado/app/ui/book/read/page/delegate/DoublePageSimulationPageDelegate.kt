@@ -1,1 +1,215 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmRlbGVnYXRlCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3QKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUmVjdEYKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuR3JhZGllbnREcmF3YWJsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5SZWFkVmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5lbnRpdGllcy5QYWdlRGlyZWN0aW9uCmltcG9ydCBrb3RsaW4ubWF0aC5hYnMKaW1wb3J0IGtvdGxpbi5tYXRoLmNvcwoKY2xhc3MgRG91YmxlUGFnZVNpbXVsYXRpb25QYWdlRGVsZWdhdGUocmVhZFZpZXc6IFJlYWRWaWV3KSA6IEhvcml6b250YWxQYWdlRGVsZWdhdGUocmVhZFZpZXcpIHsKCiAgICBwcml2YXRlIHZhbCBwYWdlUGFpbnQgPSBQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcgb3IgUGFpbnQuRklMVEVSX0JJVE1BUF9GTEFHKQogICAgcHJpdmF0ZSB2YWwgc2hhZGVQYWludCA9IFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykKICAgIHByaXZhdGUgdmFsIHNyY1JlY3QgPSBSZWN0KCkKICAgIHByaXZhdGUgdmFsIGRzdFJlY3QgPSBSZWN0RigpCiAgICBwcml2YXRlIHZhbCBzZWFtU2hhZG93ID0gR3JhZGllbnREcmF3YWJsZSgKICAgICAgICBHcmFkaWVudERyYXdhYmxlLk9yaWVudGF0aW9uLkxFRlRfUklHSFQsCiAgICAgICAgaW50QXJyYXlPZigweDIyMTExMTExLCAweDAwMDAwMDAwLCAweDIyMTExMTExKQogICAgKQogICAgcHJpdmF0ZSB2YWwgcGFnZUVkZ2VTaGFkb3cgPSBHcmFkaWVudERyYXdhYmxlKAogICAgICAgIEdyYWRpZW50RHJhd2FibGUuT3JpZW50YXRpb24uTEVGVF9SSUdIVCwKICAgICAgICBpbnRBcnJheU9mKDB4NTUxMTExMTEsIDB4MDAxMTExMTEpCiAgICApCgogICAgcHJpdmF0ZSB2YXIgY3VyQml0bWFwOiBCaXRtYXA/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgcHJldkJpdG1hcDogQml0bWFwPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIG5leHRCaXRtYXA6IEJpdG1hcD8gPSBudWxsCiAgICBwcml2YXRlIHZhbCBiaXRtYXBDYW52YXMgPSBDYW52YXMoKQoKICAgIG92ZXJyaWRlIGZ1biBzZXRCaXRtYXAoKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHdoZW4gKG1EaXJlY3Rpb24pIHsKICAgICAgICAgICAgUGFnZURpcmVjdGlvbi5QUkVWIC0+IHsKICAgICAgICAgICAgICAgIHZhbCBwcmV2aW91cyA9IGNhcHR1cmVCaXRtYXBTbmFwc2hvdChwcmV2UGFnZSwgcHJldkJpdG1hcCwgYml0bWFwQ2FudmFzKQogICAgICAgICAgICAgICAgcHJldkJpdG1hcCA9IHByZXZpb3VzCiAgICAgICAgICAgICAgICB2YWwgY3VycmVudCA9IGNhcHR1cmVCaXRtYXBTbmFwc2hvdChjdXJQYWdlLCBjdXJCaXRtYXAsIGJpdG1hcENhbnZhcykKICAgICAgICAgICAgICAgIGN1ckJpdG1hcCA9IGN1cnJlbnQKICAgICAgICAgICAgICAgIHByZXZpb3VzICE9IG51bGwgJiYgY3VycmVudCAhPSBudWxsCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIFBhZ2VEaXJlY3Rpb24uTkVYVCAtPiB7CiAgICAgICAgICAgICAgICB2YWwgbmV4dCA9IGNhcHR1cmVCaXRtYXBTbmFwc2hvdChuZXh0UGFnZSwgbmV4dEJpdG1hcCwgYml0bWFwQ2FudmFzKQogICAgICAgICAgICAgICAgbmV4dEJpdG1hcCA9IG5leHQKICAgICAgICAgICAgICAgIHZhbCBjdXJyZW50ID0gY2FwdHVyZUJpdG1hcFNuYXBzaG90KGN1clBhZ2UsIGN1ckJpdG1hcCwgYml0bWFwQ2FudmFzKQogICAgICAgICAgICAgICAgY3VyQml0bWFwID0gY3VycmVudAogICAgICAgICAgICAgICAgbmV4dCAhPSBudWxsICYmIGN1cnJlbnQgIT0gbnVsbAogICAgICAgICAgICB9CgogICAgICAgICAgICBlbHNlIC0+IHRydWUKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRHJhdyhjYW52YXM6IENhbnZhcykgewogICAgICAgIGlmICghaXNSdW5uaW5nIHx8IHZpZXdXaWR0aCA8PSAwIHx8IHZpZXdIZWlnaHQgPD0gMCkgcmV0dXJuCiAgICAgICAgd2hlbiAobURpcmVjdGlvbikgewogICAgICAgICAgICBQYWdlRGlyZWN0aW9uLk5FWFQgLT4gZHJhd05leHQoY2FudmFzKQogICAgICAgICAgICBQYWdlRGlyZWN0aW9uLlBSRVYgLT4gZHJhd1ByZXYoY2FudmFzKQogICAgICAgICAgICBlbHNlIC0+IFVuaXQKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZHJhd05leHQoY2FudmFzOiBDYW52YXMpIHsKICAgICAgICB2YWwgY3VyID0gY3VyQml0bWFwID86IHJldHVybgogICAgICAgIHZhbCBuZXh0ID0gbmV4dEJpdG1hcCA/OiByZXR1cm4KICAgICAgICB2YWwgaGFsZldpZHRoID0gdmlld1dpZHRoIC8gMmYKICAgICAgICB2YWwgcHJvZ3Jlc3MgPSBkaXNwbGF5UHJvZ3Jlc3MoKC1ob3Jpem9udGFsT2Zmc2V0KCkgLyB2aWV3V2lkdGgpLmNvZXJjZUluKDBmLCAxZikpCiAgICAgICAgdmFsIGZvbGRXaWR0aCA9IHByb2plY3RlZFdpZHRoKGhhbGZXaWR0aCwgcHJvZ3Jlc3MpCgogICAgICAgIGRyYXdIYWxmKGNhbnZhcywgY3VyLCBsZWZ0UGFnZSA9IHRydWUsIGxlZnQgPSAwZiwgcmlnaHQgPSBoYWxmV2lkdGgpCiAgICAgICAgZHJhd0hhbGYoY2FudmFzLCBuZXh0LCBsZWZ0UGFnZSA9IGZhbHNlLCBsZWZ0ID0gaGFsZldpZHRoLCByaWdodCA9IHZpZXdXaWR0aC50b0Zsb2F0KCkpCiAgICAgICAgZHJhd1NlYW0oY2FudmFzLCBoYWxmV2lkdGgpCgogICAgICAgIGlmIChwcm9ncmVzcyA8IDAuNWYpIHsKICAgICAgICAgICAgZHJhd0hhbGYoY2FudmFzLCBjdXIsIGxlZnRQYWdlID0gZmFsc2UsIGxlZnQgPSBoYWxmV2lkdGgsIHJpZ2h0ID0gaGFsZldpZHRoICsgZm9sZFdpZHRoKQogICAgICAgICAgICBkcmF3TW92aW5nUGFnZVNoYWRlKGNhbnZhcywgaGFsZldpZHRoLCBoYWxmV2lkdGggKyBmb2xkV2lkdGgsIHByb2dyZXNzKQogICAgICAgICAgICBkcmF3RWRnZVNoYWRvdyhjYW52YXMsIGhhbGZXaWR0aCArIGZvbGRXaWR0aCwgbGVmdEZhY2luZyA9IGZhbHNlKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGRyYXdIYWxmKGNhbnZhcywgbmV4dCwgbGVmdFBhZ2UgPSB0cnVlLCBsZWZ0ID0gaGFsZldpZHRoIC0gZm9sZFdpZHRoLCByaWdodCA9IGhhbGZXaWR0aCkKICAgICAgICAgICAgZHJhd01vdmluZ1BhZ2VTaGFkZShjYW52YXMsIGhhbGZXaWR0aCAtIGZvbGRXaWR0aCwgaGFsZldpZHRoLCBwcm9ncmVzcykKICAgICAgICAgICAgZHJhd0VkZ2VTaGFkb3coY2FudmFzLCBoYWxmV2lkdGggLSBmb2xkV2lkdGgsIGxlZnRGYWNpbmcgPSB0cnVlKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkcmF3UHJldihjYW52YXM6IENhbnZhcykgewogICAgICAgIHZhbCBjdXIgPSBjdXJCaXRtYXAgPzogcmV0dXJuCiAgICAgICAgdmFsIHByZXYgPSBwcmV2Qml0bWFwID86IHJldHVybgogICAgICAgIHZhbCBoYWxmV2lkdGggPSB2aWV3V2lkdGggLyAyZgogICAgICAgIHZhbCBwcm9ncmVzcyA9IGRpc3BsYXlQcm9ncmVzcygoaG9yaXpvbnRhbE9mZnNldCgpIC8gdmlld1dpZHRoKS5jb2VyY2VJbigwZiwgMWYpKQogICAgICAgIHZhbCBmb2xkV2lkdGggPSBwcm9qZWN0ZWRXaWR0aChoYWxmV2lkdGgsIHByb2dyZXNzKQoKICAgICAgICBkcmF3SGFsZihjYW52YXMsIHByZXYsIGxlZnRQYWdlID0gdHJ1ZSwgbGVmdCA9IDBmLCByaWdodCA9IGhhbGZXaWR0aCkKICAgICAgICBkcmF3SGFsZihjYW52YXMsIGN1ciwgbGVmdFBhZ2UgPSBmYWxzZSwgbGVmdCA9IGhhbGZXaWR0aCwgcmlnaHQgPSB2aWV3V2lkdGgudG9GbG9hdCgpKQogICAgICAgIGRyYXdTZWFtKGNhbnZhcywgaGFsZldpZHRoKQoKICAgICAgICBpZiAocHJvZ3Jlc3MgPCAwLjVmKSB7CiAgICAgICAgICAgIGRyYXdIYWxmKGNhbnZhcywgY3VyLCBsZWZ0UGFnZSA9IHRydWUsIGxlZnQgPSBoYWxmV2lkdGggLSBmb2xkV2lkdGgsIHJpZ2h0ID0gaGFsZldpZHRoKQogICAgICAgICAgICBkcmF3TW92aW5nUGFnZVNoYWRlKGNhbnZhcywgaGFsZldpZHRoIC0gZm9sZFdpZHRoLCBoYWxmV2lkdGgsIHByb2dyZXNzKQogICAgICAgICAgICBkcmF3RWRnZVNoYWRvdyhjYW52YXMsIGhhbGZXaWR0aCAtIGZvbGRXaWR0aCwgbGVmdEZhY2luZyA9IHRydWUpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgZHJhd0hhbGYoY2FudmFzLCBwcmV2LCBsZWZ0UGFnZSA9IGZhbHNlLCBsZWZ0ID0gaGFsZldpZHRoLCByaWdodCA9IGhhbGZXaWR0aCArIGZvbGRXaWR0aCkKICAgICAgICAgICAgZHJhd01vdmluZ1BhZ2VTaGFkZShjYW52YXMsIGhhbGZXaWR0aCwgaGFsZldpZHRoICsgZm9sZFdpZHRoLCBwcm9ncmVzcykKICAgICAgICAgICAgZHJhd0VkZ2VTaGFkb3coY2FudmFzLCBoYWxmV2lkdGggKyBmb2xkV2lkdGgsIGxlZnRGYWNpbmcgPSBmYWxzZSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaG9yaXpvbnRhbE9mZnNldCgpOiBGbG9hdCB7CiAgICAgICAgcmV0dXJuIHRvdWNoWCAtIHN0YXJ0WAogICAgfQoKICAgIHByaXZhdGUgZnVuIGRpc3BsYXlQcm9ncmVzcyhwcm9ncmVzczogRmxvYXQpOiBGbG9hdCB7CiAgICAgICAgaWYgKCFpc1N0YXJ0ZWQpIHJldHVybiBwcm9ncmVzcwogICAgICAgIHZhbCBlYXNlZCA9IDFmIC0gKDFmIC0gcHJvZ3Jlc3MpICogKDFmIC0gcHJvZ3Jlc3MpCiAgICAgICAgcmV0dXJuICgwLjI1ZiAqIHByb2dyZXNzICsgMC43NWYgKiBlYXNlZCkuY29lcmNlSW4oMGYsIDFmKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHByb2plY3RlZFdpZHRoKGhhbGZXaWR0aDogRmxvYXQsIHByb2dyZXNzOiBGbG9hdCk6IEZsb2F0IHsKICAgICAgICB2YWwgcmFkaWFucyA9IHByb2dyZXNzICogTWF0aC5QSQogICAgICAgIHJldHVybiAoaGFsZldpZHRoICogYWJzKGNvcyhyYWRpYW5zKSkpLnRvRmxvYXQoKS5jb2VyY2VBdExlYXN0KDFmKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRyYXdIYWxmKAogICAgICAgIGNhbnZhczogQ2FudmFzLAogICAgICAgIGJpdG1hcDogQml0bWFwLAogICAgICAgIGxlZnRQYWdlOiBCb29sZWFuLAogICAgICAgIGxlZnQ6IEZsb2F0LAogICAgICAgIHJpZ2h0OiBGbG9hdAogICAgKSB7CiAgICAgICAgaWYgKHJpZ2h0IDw9IGxlZnQpIHJldHVybgogICAgICAgIHZhbCBzb3VyY2VIYWxmID0gYml0bWFwLndpZHRoIC8gMgogICAgICAgIGlmIChsZWZ0UGFnZSkgewogICAgICAgICAgICBzcmNSZWN0LnNldCgwLCAwLCBzb3VyY2VIYWxmLCBiaXRtYXAuaGVpZ2h0KQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHNyY1JlY3Quc2V0KHNvdXJjZUhhbGYsIDAsIGJpdG1hcC53aWR0aCwgYml0bWFwLmhlaWdodCkKICAgICAgICB9CiAgICAgICAgZHN0UmVjdC5zZXQobGVmdCwgMGYsIHJpZ2h0LCB2aWV3SGVpZ2h0LnRvRmxvYXQoKSkKICAgICAgICBjYW52YXMuZHJhd0JpdG1hcChiaXRtYXAsIHNyY1JlY3QsIGRzdFJlY3QsIHBhZ2VQYWludCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkcmF3U2VhbShjYW52YXM6IENhbnZhcywgY2VudGVyWDogRmxvYXQpIHsKICAgICAgICB2YWwgaGFsZiA9IDE4CiAgICAgICAgc2VhbVNoYWRvdy5zZXRCb3VuZHMoCiAgICAgICAgICAgIChjZW50ZXJYIC0gaGFsZikudG9JbnQoKSwKICAgICAgICAgICAgMCwKICAgICAgICAgICAgKGNlbnRlclggKyBoYWxmKS50b0ludCgpLAogICAgICAgICAgICB2aWV3SGVpZ2h0CiAgICAgICAgKQogICAgICAgIHNlYW1TaGFkb3cuZHJhdyhjYW52YXMpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZHJhd01vdmluZ1BhZ2VTaGFkZShjYW52YXM6IENhbnZhcywgbGVmdDogRmxvYXQsIHJpZ2h0OiBGbG9hdCwgcHJvZ3Jlc3M6IEZsb2F0KSB7CiAgICAgICAgaWYgKHJpZ2h0IDw9IGxlZnQpIHJldHVybgogICAgICAgIHZhbCBhbHBoYSA9ICg0MiAqICgxZiAtIGFicyhwcm9ncmVzcyAtIDAuNWYpICogMmYpKS50b0ludCgpLmNvZXJjZUluKDAsIDQyKQogICAgICAgIGlmIChhbHBoYSA8PSAwKSByZXR1cm4KICAgICAgICBzaGFkZVBhaW50LmNvbG9yID0gYWxwaGEgc2hsIDI0CiAgICAgICAgY2FudmFzLmRyYXdSZWN0KGxlZnQsIDBmLCByaWdodCwgdmlld0hlaWdodC50b0Zsb2F0KCksIHNoYWRlUGFpbnQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZHJhd0VkZ2VTaGFkb3coY2FudmFzOiBDYW52YXMsIGVkZ2VYOiBGbG9hdCwgbGVmdEZhY2luZzogQm9vbGVhbikgewogICAgICAgIHZhbCB3aWR0aCA9IDM0CiAgICAgICAgdmFsIGxlZnQgPSBpZiAobGVmdEZhY2luZykgZWRnZVggLSB3aWR0aCBlbHNlIGVkZ2VYCiAgICAgICAgdmFsIHJpZ2h0ID0gaWYgKGxlZnRGYWNpbmcpIGVkZ2VYIGVsc2UgZWRnZVggKyB3aWR0aAogICAgICAgIGlmIChyaWdodCA8PSAwZiB8fCBsZWZ0ID49IHZpZXdXaWR0aCkgcmV0dXJuCiAgICAgICAgcGFnZUVkZ2VTaGFkb3cuc2V0T3JpZW50YXRpb24oCiAgICAgICAgICAgIGlmIChsZWZ0RmFjaW5nKSB7CiAgICAgICAgICAgICAgICBHcmFkaWVudERyYXdhYmxlLk9yaWVudGF0aW9uLlJJR0hUX0xFRlQKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIEdyYWRpZW50RHJhd2FibGUuT3JpZW50YXRpb24uTEVGVF9SSUdIVAogICAgICAgICAgICB9CiAgICAgICAgKQogICAgICAgIHBhZ2VFZGdlU2hhZG93LnNldEJvdW5kcyhsZWZ0LnRvSW50KCksIDAsIHJpZ2h0LnRvSW50KCksIHZpZXdIZWlnaHQpCiAgICAgICAgcGFnZUVkZ2VTaGFkb3cuZHJhdyhjYW52YXMpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQW5pbVN0YXJ0KGFuaW1hdGlvblNwZWVkOiBJbnQpIHsKICAgICAgICB2YWwgZGlzdGFuY2VYID0gd2hlbiAobURpcmVjdGlvbikgewogICAgICAgICAgICBQYWdlRGlyZWN0aW9uLk5FWFQgLT4gewogICAgICAgICAgICAgICAgaWYgKGlzQ2FuY2VsKSB7CiAgICAgICAgICAgICAgICAgICAgKHN0YXJ0WCAtIHRvdWNoWCkuY29lcmNlQXRMZWFzdCgwZikKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgLSh0b3VjaFggKyAodmlld1dpZHRoIC0gc3RhcnRYKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgUGFnZURpcmVjdGlvbi5QUkVWIC0+IHsKICAgICAgICAgICAgICAgIGlmIChpc0NhbmNlbCkgewogICAgICAgICAgICAgICAgICAgIC0odG91Y2hYIC0gc3RhcnRYKS5jb2VyY2VBdExlYXN0KDBmKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICB2aWV3V2lkdGggLSAodG91Y2hYIC0gc3RhcnRYKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBlbHNlIC0+IDBmCiAgICAgICAgfQogICAgICAgIHN0YXJ0U2Nyb2xsKHRvdWNoWC50b0ludCgpLCAwLCBkaXN0YW5jZVgudG9JbnQoKSwgMCwgYW5pbWF0aW9uU3BlZWQpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQW5pbVN0b3AoKSB7CiAgICAgICAgaWYgKCFpc0NhbmNlbCkgewogICAgICAgICAgICByZWFkVmlldy5maWxsUGFnZShtRGlyZWN0aW9uKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EZXN0cm95KCkgewogICAgICAgIHN1cGVyLm9uRGVzdHJveSgpCiAgICAgICAgY3VyQml0bWFwPy5yZWN5Y2xlKCkKICAgICAgICBwcmV2Qml0bWFwPy5yZWN5Y2xlKCkKICAgICAgICBuZXh0Qml0bWFwPy5yZWN5Y2xlKCkKICAgICAgICBjdXJCaXRtYXAgPSBudWxsCiAgICAgICAgcHJldkJpdG1hcCA9IG51bGwKICAgICAgICBuZXh0Qml0bWFwID0gbnVsbAogICAgfQp9Cg==
+package io.legado.app.ui.book.read.page.delegate
+
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.graphics.Rect
+import android.graphics.RectF
+import android.graphics.drawable.GradientDrawable
+import io.legado.app.ui.book.read.page.ReadView
+import io.legado.app.ui.book.read.page.entities.PageDirection
+import kotlin.math.abs
+import kotlin.math.cos
+
+class DoublePageSimulationPageDelegate(readView: ReadView) : HorizontalPageDelegate(readView) {
+
+    private val pagePaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
+    private val shadePaint = Paint(Paint.ANTI_ALIAS_FLAG)
+    private val srcRect = Rect()
+    private val dstRect = RectF()
+    private val seamShadow = GradientDrawable(
+        GradientDrawable.Orientation.LEFT_RIGHT,
+        intArrayOf(0x22111111, 0x00000000, 0x22111111)
+    )
+    private val pageEdgeShadow = GradientDrawable(
+        GradientDrawable.Orientation.LEFT_RIGHT,
+        intArrayOf(0x55111111, 0x00111111)
+    )
+
+    private var curBitmap: Bitmap? = null
+    private var prevBitmap: Bitmap? = null
+    private var nextBitmap: Bitmap? = null
+    private val bitmapCanvas = Canvas()
+
+    override fun setBitmap(): Boolean {
+        return when (mDirection) {
+            PageDirection.PREV -> {
+                val previous = captureBitmapSnapshot(prevPage, prevBitmap, bitmapCanvas)
+                prevBitmap = previous
+                val current = captureBitmapSnapshot(curPage, curBitmap, bitmapCanvas)
+                curBitmap = current
+                previous != null && current != null
+            }
+
+            PageDirection.NEXT -> {
+                val next = captureBitmapSnapshot(nextPage, nextBitmap, bitmapCanvas)
+                nextBitmap = next
+                val current = captureBitmapSnapshot(curPage, curBitmap, bitmapCanvas)
+                curBitmap = current
+                next != null && current != null
+            }
+
+            else -> true
+        }
+    }
+
+    override fun onDraw(canvas: Canvas) {
+        if (!isRunning || viewWidth <= 0 || viewHeight <= 0) return
+        when (mDirection) {
+            PageDirection.NEXT -> drawNext(canvas)
+            PageDirection.PREV -> drawPrev(canvas)
+            else -> Unit
+        }
+    }
+
+    private fun drawNext(canvas: Canvas) {
+        val cur = curBitmap ?: return
+        val next = nextBitmap ?: return
+        val halfWidth = viewWidth / 2f
+        val progress = displayProgress((-horizontalOffset() / viewWidth).coerceIn(0f, 1f))
+        val foldWidth = projectedWidth(halfWidth, progress)
+
+        drawHalf(canvas, cur, leftPage = true, left = 0f, right = halfWidth)
+        drawHalf(canvas, next, leftPage = false, left = halfWidth, right = viewWidth.toFloat())
+        drawSeam(canvas, halfWidth)
+
+        if (progress < 0.5f) {
+            drawHalf(canvas, cur, leftPage = false, left = halfWidth, right = halfWidth + foldWidth)
+            drawMovingPageShade(canvas, halfWidth, halfWidth + foldWidth, progress)
+            drawEdgeShadow(canvas, halfWidth + foldWidth, leftFacing = false)
+        } else {
+            drawHalf(canvas, next, leftPage = true, left = halfWidth - foldWidth, right = halfWidth)
+            drawMovingPageShade(canvas, halfWidth - foldWidth, halfWidth, progress)
+            drawEdgeShadow(canvas, halfWidth - foldWidth, leftFacing = true)
+        }
+    }
+
+    private fun drawPrev(canvas: Canvas) {
+        val cur = curBitmap ?: return
+        val prev = prevBitmap ?: return
+        val halfWidth = viewWidth / 2f
+        val progress = displayProgress((horizontalOffset() / viewWidth).coerceIn(0f, 1f))
+        val foldWidth = projectedWidth(halfWidth, progress)
+
+        drawHalf(canvas, prev, leftPage = true, left = 0f, right = halfWidth)
+        drawHalf(canvas, cur, leftPage = false, left = halfWidth, right = viewWidth.toFloat())
+        drawSeam(canvas, halfWidth)
+
+        if (progress < 0.5f) {
+            drawHalf(canvas, cur, leftPage = true, left = halfWidth - foldWidth, right = halfWidth)
+            drawMovingPageShade(canvas, halfWidth - foldWidth, halfWidth, progress)
+            drawEdgeShadow(canvas, halfWidth - foldWidth, leftFacing = true)
+        } else {
+            drawHalf(canvas, prev, leftPage = false, left = halfWidth, right = halfWidth + foldWidth)
+            drawMovingPageShade(canvas, halfWidth, halfWidth + foldWidth, progress)
+            drawEdgeShadow(canvas, halfWidth + foldWidth, leftFacing = false)
+        }
+    }
+
+    private fun horizontalOffset(): Float {
+        return touchX - startX
+    }
+
+    private fun displayProgress(progress: Float): Float {
+        if (!isStarted) return progress
+        val eased = 1f - (1f - progress) * (1f - progress)
+        return (0.25f * progress + 0.75f * eased).coerceIn(0f, 1f)
+    }
+
+    private fun projectedWidth(halfWidth: Float, progress: Float): Float {
+        val radians = progress * Math.PI
+        return (halfWidth * abs(cos(radians))).toFloat().coerceAtLeast(1f)
+    }
+
+    private fun drawHalf(
+        canvas: Canvas,
+        bitmap: Bitmap,
+        leftPage: Boolean,
+        left: Float,
+        right: Float
+    ) {
+        if (right <= left) return
+        val sourceHalf = bitmap.width / 2
+        if (leftPage) {
+            srcRect.set(0, 0, sourceHalf, bitmap.height)
+        } else {
+            srcRect.set(sourceHalf, 0, bitmap.width, bitmap.height)
+        }
+        dstRect.set(left, 0f, right, viewHeight.toFloat())
+        canvas.drawBitmap(bitmap, srcRect, dstRect, pagePaint)
+    }
+
+    private fun drawSeam(canvas: Canvas, centerX: Float) {
+        val half = 18
+        seamShadow.setBounds(
+            (centerX - half).toInt(),
+            0,
+            (centerX + half).toInt(),
+            viewHeight
+        )
+        seamShadow.draw(canvas)
+    }
+
+    private fun drawMovingPageShade(canvas: Canvas, left: Float, right: Float, progress: Float) {
+        if (right <= left) return
+        val alpha = (42 * (1f - abs(progress - 0.5f) * 2f)).toInt().coerceIn(0, 42)
+        if (alpha <= 0) return
+        shadePaint.color = alpha shl 24
+        canvas.drawRect(left, 0f, right, viewHeight.toFloat(), shadePaint)
+    }
+
+    private fun drawEdgeShadow(canvas: Canvas, edgeX: Float, leftFacing: Boolean) {
+        val width = 34
+        val left = if (leftFacing) edgeX - width else edgeX
+        val right = if (leftFacing) edgeX else edgeX + width
+        if (right <= 0f || left >= viewWidth) return
+        pageEdgeShadow.setOrientation(
+            if (leftFacing) {
+                GradientDrawable.Orientation.RIGHT_LEFT
+            } else {
+                GradientDrawable.Orientation.LEFT_RIGHT
+            }
+        )
+        pageEdgeShadow.setBounds(left.toInt(), 0, right.toInt(), viewHeight)
+        pageEdgeShadow.draw(canvas)
+    }
+
+    override fun onAnimStart(animationSpeed: Int) {
+        val distanceX = when (mDirection) {
+            PageDirection.NEXT -> {
+                if (isCancel) {
+                    (startX - touchX).coerceAtLeast(0f)
+                } else {
+                    -(touchX + (viewWidth - startX))
+                }
+            }
+
+            PageDirection.PREV -> {
+                if (isCancel) {
+                    -(touchX - startX).coerceAtLeast(0f)
+                } else {
+                    viewWidth - (touchX - startX)
+                }
+            }
+
+            else -> 0f
+        }
+        startScroll(touchX.toInt(), 0, distanceX.toInt(), 0, animationSpeed)
+    }
+
+    override fun onAnimStop() {
+        if (!isCancel) {
+            readView.fillPage(mDirection)
+        }
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        curBitmap?.recycle()
+        prevBitmap?.recycle()
+        nextBitmap?.recycle()
+        curBitmap = null
+        prevBitmap = null
+        nextBitmap = null
+    }
+}

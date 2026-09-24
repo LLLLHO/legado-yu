@@ -1,1 +1,21 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgovKiogU3lzdGVtIGJhcnMgZGVzY3JpYmUgdGhlIHdpbmRvdywgbm90IG5lY2Vzc2FyaWx5IHRoZSBhbHJlYWR5LWluc2V0IHJlYWRlciB2aWV3LiAqLwppbnRlcm5hbCBvYmplY3QgRXB1YlRlbXBsYXRlU2FmZUFyZWFQb2xpY3kgewogICAgZGF0YSBjbGFzcyBJbnNldHModmFsIGxlZnQ6IEludCA9IDAsIHZhbCB0b3A6IEludCA9IDAsIHZhbCByaWdodDogSW50ID0gMCwgdmFsIGJvdHRvbTogSW50ID0gMCkKCiAgICBmdW4gcmVzb2x2ZSgKICAgICAgICB3aW5kb3dXaWR0aDogSW50LCB3aW5kb3dIZWlnaHQ6IEludCwKICAgICAgICB2aWV3TGVmdDogSW50LCB2aWV3VG9wOiBJbnQsIHZpZXdXaWR0aDogSW50LCB2aWV3SGVpZ2h0OiBJbnQsCiAgICAgICAgc3lzdGVtSW5zZXRzOiBJbnNldHMKICAgICk6IEluc2V0cyB7CiAgICAgICAgdmFsIHdpZHRoID0gdmlld1dpZHRoLmNvZXJjZUF0TGVhc3QoMCkKICAgICAgICB2YWwgaGVpZ2h0ID0gdmlld0hlaWdodC5jb2VyY2VBdExlYXN0KDApCiAgICAgICAgcmV0dXJuIEluc2V0cygKICAgICAgICAgICAgbGVmdCA9IChzeXN0ZW1JbnNldHMubGVmdCAtIHZpZXdMZWZ0KS5jb2VyY2VJbigwLCB3aWR0aCksCiAgICAgICAgICAgIHRvcCA9IChzeXN0ZW1JbnNldHMudG9wIC0gdmlld1RvcCkuY29lcmNlSW4oMCwgaGVpZ2h0KSwKICAgICAgICAgICAgcmlnaHQgPSAodmlld0xlZnQgKyB3aWR0aCAtICh3aW5kb3dXaWR0aCAtIHN5c3RlbUluc2V0cy5yaWdodCkpLmNvZXJjZUluKDAsIHdpZHRoKSwKICAgICAgICAgICAgYm90dG9tID0gKHZpZXdUb3AgKyBoZWlnaHQgLSAod2luZG93SGVpZ2h0IC0gc3lzdGVtSW5zZXRzLmJvdHRvbSkpLmNvZXJjZUluKDAsIGhlaWdodCkKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+/** System bars describe the window, not necessarily the already-inset reader view. */
+internal object EpubTemplateSafeAreaPolicy {
+    data class Insets(val left: Int = 0, val top: Int = 0, val right: Int = 0, val bottom: Int = 0)
+
+    fun resolve(
+        windowWidth: Int, windowHeight: Int,
+        viewLeft: Int, viewTop: Int, viewWidth: Int, viewHeight: Int,
+        systemInsets: Insets
+    ): Insets {
+        val width = viewWidth.coerceAtLeast(0)
+        val height = viewHeight.coerceAtLeast(0)
+        return Insets(
+            left = (systemInsets.left - viewLeft).coerceIn(0, width),
+            top = (systemInsets.top - viewTop).coerceIn(0, height),
+            right = (viewLeft + width - (windowWidth - systemInsets.right)).coerceIn(0, width),
+            bottom = (viewTop + height - (windowHeight - systemInsets.bottom)).coerceIn(0, height)
+        )
+    }
+}

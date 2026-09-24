@@ -1,1 +1,19 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgoKdmFsIFRocm93YWJsZS5zdGFja1RyYWNlU3RyOiBTdHJpbmcKICAgIGdldCgpIHsKICAgICAgICB2YWwgc3RhY2tUcmFjZSA9IHN0YWNrVHJhY2VUb1N0cmluZygpCiAgICAgICAgdmFsIGxNc2cgPSB0aGlzLmxvY2FsaXplZE1lc3NhZ2UgPzogIm5vRXJyb3JNc2ciCiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICBzdGFja1RyYWNlLmlzTm90RW1wdHkoKSAtPiBzdGFja1RyYWNlCiAgICAgICAgICAgIGVsc2UgLT4gbE1zZwogICAgICAgIH0KICAgIH0KCmZ1biBUaHJvd2FibGUuYXNJT0V4Y2VwdGlvbigpOiBJT0V4Y2VwdGlvbiB7CiAgICB2YWwgbmV3RXhjZXB0aW9uID0gSU9FeGNlcHRpb24odGhpcy5tZXNzYWdlKQogICAgbmV3RXhjZXB0aW9uLmluaXRDYXVzZSh0aGlzKQogICAgcmV0dXJuIG5ld0V4Y2VwdGlvbgp9
+package io.legado.app.utils
+
+import java.io.IOException
+
+val Throwable.stackTraceStr: String
+    get() {
+        val stackTrace = stackTraceToString()
+        val lMsg = this.localizedMessage ?: "noErrorMsg"
+        return when {
+            stackTrace.isNotEmpty() -> stackTrace
+            else -> lMsg
+        }
+    }
+
+fun Throwable.asIOException(): IOException {
+    val newException = IOException(this.message)
+    newException.initCause(this)
+    return newException
+}

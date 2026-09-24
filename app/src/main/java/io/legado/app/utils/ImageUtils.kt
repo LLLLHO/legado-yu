@@ -1,1 +1,74 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5CYXNlU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NTb3VyY2UKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5SW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KCi8qKgogKiDliqDlr4blm77niYfop6Plr4blt6XlhbcKICovCm9iamVjdCBJbWFnZVV0aWxzIHsKCiAgICAvKioKICAgICAqIEBwYXJhbSBpc0NvdmVyIOagueaNrui/meS4quaJp+ihjOS5pua6kOS4reS4jeWQjOeahOino+WvhuinhOWImQogICAgICogQHJldHVybiDop6Plr4blpLHotKXov5Tlm55OdWxsIOino+WvhuinhOWImeS4uuepuuS4jeWkhOeQhgogICAgICovCiAgICBmdW4gZGVjb2RlKAogICAgICAgIHNyYzogU3RyaW5nLCBieXRlczogQnl0ZUFycmF5LCBpc0NvdmVyOiBCb29sZWFuLAogICAgICAgIHNvdXJjZTogQmFzZVNvdXJjZT8sIGJvb2s6IEJvb2s/ID0gbnVsbAogICAgKTogQnl0ZUFycmF5PyB7CiAgICAgICAgdmFsIHJ1bGVKcyA9IGdldFJ1bGVKcyhzb3VyY2UsIGlzQ292ZXIpCiAgICAgICAgaWYgKHJ1bGVKcy5pc051bGxPckJsYW5rKCkpIHJldHVybiBieXRlcwogICAgICAgIC8v6Kej5a+G5bqTaHV0b29sLmNyeXB0byBCeXRlQXJyYXl8SW5wdXRTdHJlYW0gLT4gQnl0ZUFycmF5CiAgICAgICAgcmV0dXJuIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHNvdXJjZT8uZXZhbEpTKHJ1bGVKcykgewogICAgICAgICAgICAgICAgcHV0KCJib29rIiwgYm9vaykKICAgICAgICAgICAgICAgIHB1dCgicmVzdWx0IiwgYnl0ZXMpCiAgICAgICAgICAgICAgICBwdXQoInNyYyIsIHNyYykKICAgICAgICAgICAgfSBhcyBCeXRlQXJyYXkKICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgIEFwcExvZy5wdXREZWJ1ZygiJHtzcmN96Kej5a+G6ZSZ6K+vIiwgaXQpCiAgICAgICAgfS5nZXRPck51bGwoKQogICAgfQoKICAgIGZ1biBkZWNvZGUoCiAgICAgICAgc3JjOiBTdHJpbmcsIGlucHV0U3RyZWFtOiBJbnB1dFN0cmVhbSwgaXNDb3ZlcjogQm9vbGVhbiwKICAgICAgICBzb3VyY2U6IEJhc2VTb3VyY2U/LCBib29rOiBCb29rPyA9IG51bGwKICAgICk6IElucHV0U3RyZWFtPyB7CiAgICAgICAgdmFsIHJ1bGVKcyA9IGdldFJ1bGVKcyhzb3VyY2UsIGlzQ292ZXIpCiAgICAgICAgaWYgKHJ1bGVKcy5pc051bGxPckJsYW5rKCkpIHJldHVybiBpbnB1dFN0cmVhbQogICAgICAgIC8v6Kej5a+G5bqTaHV0b29sLmNyeXB0byBCeXRlQXJyYXl8SW5wdXRTdHJlYW0gLT4gQnl0ZUFycmF5CiAgICAgICAgcmV0dXJuIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBieXRlcyA9IHNvdXJjZT8uZXZhbEpTKHJ1bGVKcykgewogICAgICAgICAgICAgICAgcHV0KCJib29rIiwgYm9vaykKICAgICAgICAgICAgICAgIHB1dCgicmVzdWx0IiwgaW5wdXRTdHJlYW0pCiAgICAgICAgICAgICAgICBwdXQoInNyYyIsIHNyYykKICAgICAgICAgICAgfSBhcyBCeXRlQXJyYXkKICAgICAgICAgICAgQnl0ZUFycmF5SW5wdXRTdHJlYW0oYnl0ZXMpCiAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICBBcHBMb2cucHV0RGVidWcoIiR7c3Jjfeino+WvhumUmeivryIsIGl0KQogICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgIH0KCiAgICBmdW4gc2tpcERlY29kZShzb3VyY2U6IEJhc2VTb3VyY2U/LCBpc0NvdmVyOiBCb29sZWFuKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGdldFJ1bGVKcyhzb3VyY2UsIGlzQ292ZXIpLmlzTnVsbE9yQmxhbmsoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldFJ1bGVKcygKICAgICAgICBzb3VyY2U6IEJhc2VTb3VyY2U/LCBpc0NvdmVyOiBCb29sZWFuCiAgICApOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gd2hlbiAoc291cmNlKSB7CiAgICAgICAgICAgIGlzIEJvb2tTb3VyY2UgLT4KICAgICAgICAgICAgICAgIGlmIChpc0NvdmVyKSBzb3VyY2UuY292ZXJEZWNvZGVKcwogICAgICAgICAgICAgICAgZWxzZSBzb3VyY2UuZ2V0Q29udGVudFJ1bGUoKS5pbWFnZURlY29kZQoKICAgICAgICAgICAgaXMgUnNzU291cmNlIC0+IHNvdXJjZS5jb3ZlckRlY29kZUpzCiAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgIH0KICAgIH0KCn0=
+package io.legado.app.utils
+
+import io.legado.app.constant.AppLog
+import io.legado.app.data.entities.BaseSource
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookSource
+import io.legado.app.data.entities.RssSource
+import java.io.ByteArrayInputStream
+import java.io.InputStream
+
+/**
+ * 加密图片解密工具
+ */
+object ImageUtils {
+
+    /**
+     * @param isCover 根据这个执行书源中不同的解密规则
+     * @return 解密失败返回Null 解密规则为空不处理
+     */
+    fun decode(
+        src: String, bytes: ByteArray, isCover: Boolean,
+        source: BaseSource?, book: Book? = null
+    ): ByteArray? {
+        val ruleJs = getRuleJs(source, isCover)
+        if (ruleJs.isNullOrBlank()) return bytes
+        //解密库hutool.crypto ByteArray|InputStream -> ByteArray
+        return kotlin.runCatching {
+            source?.evalJS(ruleJs) {
+                put("book", book)
+                put("result", bytes)
+                put("src", src)
+            } as ByteArray
+        }.onFailure {
+            AppLog.putDebug("${src}解密错误", it)
+        }.getOrNull()
+    }
+
+    fun decode(
+        src: String, inputStream: InputStream, isCover: Boolean,
+        source: BaseSource?, book: Book? = null
+    ): InputStream? {
+        val ruleJs = getRuleJs(source, isCover)
+        if (ruleJs.isNullOrBlank()) return inputStream
+        //解密库hutool.crypto ByteArray|InputStream -> ByteArray
+        return kotlin.runCatching {
+            val bytes = source?.evalJS(ruleJs) {
+                put("book", book)
+                put("result", inputStream)
+                put("src", src)
+            } as ByteArray
+            ByteArrayInputStream(bytes)
+        }.onFailure {
+            AppLog.putDebug("${src}解密错误", it)
+        }.getOrNull()
+    }
+
+    fun skipDecode(source: BaseSource?, isCover: Boolean): Boolean {
+        return getRuleJs(source, isCover).isNullOrBlank()
+    }
+
+    private fun getRuleJs(
+        source: BaseSource?, isCover: Boolean
+    ): String? {
+        return when (source) {
+            is BookSource ->
+                if (isCover) source.coverDecodeJs
+                else source.getContentRule().imageDecode
+
+            is RssSource -> source.coverDecodeJs
+            else -> null
+        }
+    }
+
+}

@@ -1,1 +1,38 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBjbGFzcyBFcHViRGlyZWN0RW1iZWRkZWRJbnRlcmFjdGlvblBvbGljeSB7CgogICAgcHJpdmF0ZSB2YXIgbmF0aXZlVG91Y2hBY3RpdmUgPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgaW50ZXJhY3Rpb25JZCA9IExvbmcuTUlOX1ZBTFVFCgogICAgdmFyIGFjdGl2ZTogQm9vbGVhbiA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICBmdW4gcmVzZXQoKSB7CiAgICAgICAgbmF0aXZlVG91Y2hBY3RpdmUgPSBmYWxzZQogICAgICAgIGludGVyYWN0aW9uSWQgPSBMb25nLk1JTl9WQUxVRQogICAgICAgIGFjdGl2ZSA9IGZhbHNlCiAgICB9CgogICAgZnVuIG9uTmF0aXZlVG91Y2hTdGFydGVkKCkgewogICAgICAgIG5hdGl2ZVRvdWNoQWN0aXZlID0gdHJ1ZQogICAgICAgIGFjdGl2ZSA9IGZhbHNlCiAgICB9CgogICAgZnVuIG9uTmF0aXZlVG91Y2hGaW5pc2hlZCgpIHsKICAgICAgICBuYXRpdmVUb3VjaEFjdGl2ZSA9IGZhbHNlCiAgICAgICAgYWN0aXZlID0gZmFsc2UKICAgIH0KCiAgICBmdW4gb25CcmlkZ2VTdGF0ZShpZDogTG9uZywgcmVxdWVzdGVkQWN0aXZlOiBCb29sZWFuKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKGlkIDwgaW50ZXJhY3Rpb25JZCkgcmV0dXJuIGFjdGl2ZQogICAgICAgIGlmIChyZXF1ZXN0ZWRBY3RpdmUpIHsKICAgICAgICAgICAgaWYgKCFuYXRpdmVUb3VjaEFjdGl2ZSkgcmV0dXJuIGFjdGl2ZQogICAgICAgICAgICBpbnRlcmFjdGlvbklkID0gaWQKICAgICAgICAgICAgYWN0aXZlID0gdHJ1ZQogICAgICAgIH0gZWxzZSBpZiAoaWQgPT0gaW50ZXJhY3Rpb25JZCkgewogICAgICAgICAgICBhY3RpdmUgPSBmYWxzZQogICAgICAgIH0KICAgICAgICByZXR1cm4gYWN0aXZlCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+internal class EpubDirectEmbeddedInteractionPolicy {
+
+    private var nativeTouchActive = false
+    private var interactionId = Long.MIN_VALUE
+
+    var active: Boolean = false
+        private set
+
+    fun reset() {
+        nativeTouchActive = false
+        interactionId = Long.MIN_VALUE
+        active = false
+    }
+
+    fun onNativeTouchStarted() {
+        nativeTouchActive = true
+        active = false
+    }
+
+    fun onNativeTouchFinished() {
+        nativeTouchActive = false
+        active = false
+    }
+
+    fun onBridgeState(id: Long, requestedActive: Boolean): Boolean {
+        if (id < interactionId) return active
+        if (requestedActive) {
+            if (!nativeTouchActive) return active
+            interactionId = id
+            active = true
+        } else if (id == interactionId) {
+            active = false
+        }
+        return active
+    }
+}

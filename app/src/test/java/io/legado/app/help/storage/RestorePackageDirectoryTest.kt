@@ -1,1 +1,92 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuc3RvcmFnZQoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlJ1bGUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBvcmcuanVuaXQucnVsZXMuVGVtcG9yYXJ5Rm9sZGVyCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KCmNsYXNzIFJlc3RvcmVQYWNrYWdlRGlyZWN0b3J5VGVzdCB7CiAgICBAZ2V0OlJ1bGUgdmFsIHRlbXBvcmFyeSA9IFRlbXBvcmFyeUZvbGRlcigpCgogICAgcHJpdmF0ZSBmdW4gZGlyZWN0b3J5KG5hbWU6IFN0cmluZywgdmFsdWU6IFN0cmluZyk6IEZpbGUgPSB0ZW1wb3JhcnkubmV3Rm9sZGVyKG5hbWUpLmFsc28gewogICAgICAgIEZpbGUoaXQsICJyZXNvdXJjZS50eHQiKS53cml0ZVRleHQodmFsdWUpCiAgICB9CgogICAgQFRlc3QgZnVuIGZhaWxlZENvbW1pdFJlc3RvcmVzT2xkRmlsZXNBbmRSZWFjaGVzVGhlT3V0ZXJKb3VybmFsKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSBkaXJlY3RvcnkoInNvdXJjZSIsICJuZXciKQogICAgICAgIHZhbCB0YXJnZXQgPSBkaXJlY3RvcnkoInRhcmdldCIsICJvbGQiKQogICAgICAgIHZhbCBmYWlsdXJlID0gSU9FeGNlcHRpb24oImluamVjdGVkIHJlc3RvcmUgZmFpbHVyZSIpCiAgICAgICAgdmFsIHRocm93biA9IGFzc2VydFRocm93cyhJT0V4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgewogICAgICAgICAgICBSZXN0b3JlLnJlc3RvcmVQYWNrYWdlRGlyZWN0b3J5KHNvdXJjZSwgdGFyZ2V0KSB7IHRocm93IGZhaWx1cmUgfQogICAgICAgIH0KICAgICAgICBhc3NlcnRTYW1lKGZhaWx1cmUsIHRocm93bikKICAgICAgICBhc3NlcnRFcXVhbHMoIm9sZCIsIEZpbGUodGFyZ2V0LCAicmVzb3VyY2UudHh0IikucmVhZFRleHQoKSkKICAgICAgICBhc3NlcnRFcXVhbHMoIm5ldyIsIEZpbGUoc291cmNlLCAicmVzb3VyY2UudHh0IikucmVhZFRleHQoKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gaW52YWxpZFNvdXJjZUNhbm5vdFJlbW92ZUFuRXhpc3RpbmdMaWJyYXJ5KCkgewogICAgICAgIHZhbCBzb3VyY2UgPSB0ZW1wb3JhcnkubmV3RmlsZSgic291cmNlLWZpbGUiKQogICAgICAgIHZhbCB0YXJnZXQgPSBkaXJlY3RvcnkoInRhcmdldCIsICJvbGQiKQogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgUmVzdG9yZS5yZXN0b3JlUGFja2FnZURpcmVjdG9yeShzb3VyY2UsIHRhcmdldCkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJvbGQiLCBGaWxlKHRhcmdldCwgInJlc291cmNlLnR4dCIpLnJlYWRUZXh0KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIHN1Y2Nlc3NQdWJsaXNoZXNDb21wbGV0ZU5lc3RlZEZpbGVzQmVmb3JlSW52YWxpZGF0aW5nQ2FjaGUoKSB7CiAgICAgICAgdmFsIHNvdXJjZSA9IGRpcmVjdG9yeSgic291cmNlIiwgIm5ldyIpCiAgICAgICAgdmFsIHRhcmdldCA9IGRpcmVjdG9yeSgidGFyZ2V0IiwgIm9sZCIpCiAgICAgICAgRmlsZShzb3VyY2UsICJuZXN0ZWQiKS5ta2RpcigpCiAgICAgICAgRmlsZShzb3VyY2UsICJuZXN0ZWQvaW1hZ2UuYmluIikud3JpdGVCeXRlcyhieXRlQXJyYXlPZigxLCAyLCAzKSkKICAgICAgICB2YXIgaW52YWxpZGF0ZWQgPSBmYWxzZQogICAgICAgIFJlc3RvcmUucmVzdG9yZVBhY2thZ2VEaXJlY3Rvcnkoc291cmNlLCB0YXJnZXQpIHsKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCJuZXciLCBGaWxlKHRhcmdldCwgInJlc291cmNlLnR4dCIpLnJlYWRUZXh0KCkpCiAgICAgICAgICAgIGFzc2VydEFycmF5RXF1YWxzKGJ5dGVBcnJheU9mKDEsIDIsIDMpLCBGaWxlKHRhcmdldCwgIm5lc3RlZC9pbWFnZS5iaW4iKS5yZWFkQnl0ZXMoKSkKICAgICAgICAgICAgaW52YWxpZGF0ZWQgPSB0cnVlCiAgICAgICAgfQogICAgICAgIGFzc2VydFRydWUoaW52YWxpZGF0ZWQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHNldE9mKCJzb3VyY2UiLCAidGFyZ2V0IiksIHRlbXBvcmFyeS5yb290Lmxpc3QoKSEhLnRvU2V0KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIG9taXR0ZWRQYWNrYWdlRG9lc05vdENoYW5nZUN1cnJlbnRGaWxlc09yQ2FjaGUoKSB7CiAgICAgICAgdmFsIHRhcmdldCA9IGRpcmVjdG9yeSgidGFyZ2V0IiwgIm9sZCIpCiAgICAgICAgUmVzdG9yZS5yZXN0b3JlUGFja2FnZURpcmVjdG9yeShGaWxlKHRlbXBvcmFyeS5yb290LCAiYWJzZW50IiksIHRhcmdldCkgewogICAgICAgICAgICBmYWlsKCJBIGJhY2t1cCB3aXRob3V0IHRoaXMgcGFja2FnZSBtdXN0IG5vdCBjaGFuZ2UgaXRzIGNhY2hlIikKICAgICAgICB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJvbGQiLCBGaWxlKHRhcmdldCwgInJlc291cmNlLnR4dCIpLnJlYWRUZXh0KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGZhaWxlZENvbmZpZ3VyYXRpb25SZWxvYWRSZXN0b3Jlc09yaWdpbmFsQnl0ZXNBbmRSZXBvcnRzRmFpbHVyZSgpIHsKICAgICAgICB2YWwgc291cmNlID0gdGVtcG9yYXJ5Lm5ld0ZpbGUoInNvdXJjZS5qc29uIikuYXBwbHkgeyB3cml0ZUJ5dGVzKGJ5dGVBcnJheU9mKDEsIDIsIDMpKSB9CiAgICAgICAgdmFsIG9sZEJ5dGVzID0gYnl0ZUFycmF5T2YoMHhmZi50b0J5dGUoKSwgMCwgNCkKICAgICAgICB2YWwgdGFyZ2V0ID0gdGVtcG9yYXJ5Lm5ld0ZpbGUoInRhcmdldC5qc29uIikuYXBwbHkgeyB3cml0ZUJ5dGVzKG9sZEJ5dGVzKSB9CiAgICAgICAgdmFsIGZhaWx1cmUgPSBJT0V4Y2VwdGlvbigiaW5qZWN0ZWQgY29uZmlndXJhdGlvbiByZWxvYWQgZmFpbHVyZSIpCiAgICAgICAgdmFsIHRocm93biA9IGFzc2VydFRocm93cyhJT0V4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgewogICAgICAgICAgICBSZXN0b3JlLnJlc3RvcmVGaWxlKHNvdXJjZSwgdGFyZ2V0KSB7IHRocm93IGZhaWx1cmUgfQogICAgICAgIH0KICAgICAgICBhc3NlcnRTYW1lKGZhaWx1cmUsIHRocm93bikKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhvbGRCeXRlcywgdGFyZ2V0LnJlYWRCeXRlcygpKQogICAgfQoKICAgIEBUZXN0IGZ1biBpbnZhbGlkQ29uZmlndXJhdGlvblNvdXJjZURvZXNOb3REZWxldGVBbkV4aXN0aW5nRmlsZSgpIHsKICAgICAgICB2YWwgc291cmNlID0gdGVtcG9yYXJ5Lm5ld0ZvbGRlcigic291cmNlLWRpcmVjdG9yeSIpCiAgICAgICAgdmFsIHRhcmdldCA9IHRlbXBvcmFyeS5uZXdGaWxlKCJ0YXJnZXQuanNvbiIpLmFwcGx5IHsgd3JpdGVUZXh0KCJzYXZlZCIpIH0KICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IFJlc3RvcmUucmVzdG9yZUZpbGUoc291cmNlLCB0YXJnZXQpIH0KICAgICAgICBhc3NlcnRFcXVhbHMoInNhdmVkIiwgdGFyZ2V0LnJlYWRUZXh0KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGNvbmZpZ3VyYXRpb25SZXN0b3JlUHVibGlzaGVzRXhhY3RCeXRlc0JlZm9yZVJlbG9hZGluZygpIHsKICAgICAgICB2YWwgYnl0ZXMgPSBieXRlQXJyYXlPZigweGVmLnRvQnl0ZSgpLCAweGJiLnRvQnl0ZSgpLCAweGJmLnRvQnl0ZSgpLCAwLCAxLCAyKQogICAgICAgIHZhbCBzb3VyY2UgPSB0ZW1wb3JhcnkubmV3RmlsZSgic291cmNlLmpzb24iKS5hcHBseSB7IHdyaXRlQnl0ZXMoYnl0ZXMpIH0KICAgICAgICB2YWwgdGFyZ2V0ID0gdGVtcG9yYXJ5Lm5ld0ZpbGUoInRhcmdldC5qc29uIikuYXBwbHkgeyB3cml0ZVRleHQoIm9sZCIpIH0KICAgICAgICB2YXIgcmVsb2FkZWQgPSBmYWxzZQogICAgICAgIFJlc3RvcmUucmVzdG9yZUZpbGUoc291cmNlLCB0YXJnZXQpIHsKICAgICAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMoYnl0ZXMsIHRhcmdldC5yZWFkQnl0ZXMoKSkKICAgICAgICAgICAgcmVsb2FkZWQgPSB0cnVlCiAgICAgICAgfQogICAgICAgIGFzc2VydFRydWUocmVsb2FkZWQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHNldE9mKCJzb3VyY2UuanNvbiIsICJ0YXJnZXQuanNvbiIpLCB0ZW1wb3Jhcnkucm9vdC5saXN0KCkhIS50b1NldCgpKQogICAgfQp9Cg==
+package io.legado.app.help.storage
+
+import org.junit.Assert.*
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.io.File
+import java.io.IOException
+
+class RestorePackageDirectoryTest {
+    @get:Rule val temporary = TemporaryFolder()
+
+    private fun directory(name: String, value: String): File = temporary.newFolder(name).also {
+        File(it, "resource.txt").writeText(value)
+    }
+
+    @Test fun failedCommitRestoresOldFilesAndReachesTheOuterJournal() {
+        val source = directory("source", "new")
+        val target = directory("target", "old")
+        val failure = IOException("injected restore failure")
+        val thrown = assertThrows(IOException::class.java) {
+            Restore.restorePackageDirectory(source, target) { throw failure }
+        }
+        assertSame(failure, thrown)
+        assertEquals("old", File(target, "resource.txt").readText())
+        assertEquals("new", File(source, "resource.txt").readText())
+    }
+
+    @Test fun invalidSourceCannotRemoveAnExistingLibrary() {
+        val source = temporary.newFile("source-file")
+        val target = directory("target", "old")
+        assertThrows(IllegalArgumentException::class.java) {
+            Restore.restorePackageDirectory(source, target)
+        }
+        assertEquals("old", File(target, "resource.txt").readText())
+    }
+
+    @Test fun successPublishesCompleteNestedFilesBeforeInvalidatingCache() {
+        val source = directory("source", "new")
+        val target = directory("target", "old")
+        File(source, "nested").mkdir()
+        File(source, "nested/image.bin").writeBytes(byteArrayOf(1, 2, 3))
+        var invalidated = false
+        Restore.restorePackageDirectory(source, target) {
+            assertEquals("new", File(target, "resource.txt").readText())
+            assertArrayEquals(byteArrayOf(1, 2, 3), File(target, "nested/image.bin").readBytes())
+            invalidated = true
+        }
+        assertTrue(invalidated)
+        assertEquals(setOf("source", "target"), temporary.root.list()!!.toSet())
+    }
+
+    @Test fun omittedPackageDoesNotChangeCurrentFilesOrCache() {
+        val target = directory("target", "old")
+        Restore.restorePackageDirectory(File(temporary.root, "absent"), target) {
+            fail("A backup without this package must not change its cache")
+        }
+        assertEquals("old", File(target, "resource.txt").readText())
+    }
+
+    @Test fun failedConfigurationReloadRestoresOriginalBytesAndReportsFailure() {
+        val source = temporary.newFile("source.json").apply { writeBytes(byteArrayOf(1, 2, 3)) }
+        val oldBytes = byteArrayOf(0xff.toByte(), 0, 4)
+        val target = temporary.newFile("target.json").apply { writeBytes(oldBytes) }
+        val failure = IOException("injected configuration reload failure")
+        val thrown = assertThrows(IOException::class.java) {
+            Restore.restoreFile(source, target) { throw failure }
+        }
+        assertSame(failure, thrown)
+        assertArrayEquals(oldBytes, target.readBytes())
+    }
+
+    @Test fun invalidConfigurationSourceDoesNotDeleteAnExistingFile() {
+        val source = temporary.newFolder("source-directory")
+        val target = temporary.newFile("target.json").apply { writeText("saved") }
+        assertThrows(IllegalArgumentException::class.java) { Restore.restoreFile(source, target) }
+        assertEquals("saved", target.readText())
+    }
+
+    @Test fun configurationRestorePublishesExactBytesBeforeReloading() {
+        val bytes = byteArrayOf(0xef.toByte(), 0xbb.toByte(), 0xbf.toByte(), 0, 1, 2)
+        val source = temporary.newFile("source.json").apply { writeBytes(bytes) }
+        val target = temporary.newFile("target.json").apply { writeText("old") }
+        var reloaded = false
+        Restore.restoreFile(source, target) {
+            assertArrayEquals(bytes, target.readBytes())
+            reloaded = true
+        }
+        assertTrue(reloaded)
+        assertEquals(setOf("source.json", "target.json"), temporary.root.list()!!.toSet())
+    }
+}

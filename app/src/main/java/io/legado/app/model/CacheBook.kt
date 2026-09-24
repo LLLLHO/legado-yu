@@ -1,1 +1,564 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkV2ZW50QnVzCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkludGVudEFjdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5leGNlcHRpb24uQ29uY3VycmVudEV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suQm9va0hlbHAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLkNhY2hlTWFuaWZlc3RIZWxwZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmxpYnJhcnkuTGlicmFyeUNsb3VkU3luYwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suaXNMb2NhbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb3JvdXRpbmUuQ29tcG9zaXRlQ29yb3V0aW5lCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29yb3V0aW5lLkNvcm91dGluZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC53ZWJCb29rLldlYkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuc2VydmljZS5DYWNoZUJvb2tTZXJ2aWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLm9uRWFjaFBhcmFsbGVsCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnBvc3RFdmVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zdGFydFNlcnZpY2UKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5DYW5jZWxsYXRpb25FeGNlcHRpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVN0YXJ0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMuSU8KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jb3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmN1cnJlbnRDb3JvdXRpbmVDb250ZXh0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lk11dGFibGVTdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmNvbGxlY3QKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpcnN0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5mbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5vbkNvbXBsZXRpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm9uU3RhcnQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5pc0FjdGl2ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMuTXV0ZXgKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zeW5jLlNlbWFwaG9yZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMud2l0aExvY2sKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkNvbmN1cnJlbnRIYXNoTWFwCmltcG9ydCBrb3RsaW4uY29yb3V0aW5lcy5Db3JvdXRpbmVDb250ZXh0CgpvYmplY3QgQ2FjaGVCb29rIHsKCiAgICB2YWwgY2FjaGVCb29rTWFwID0gQ29uY3VycmVudEhhc2hNYXA8U3RyaW5nLCBDYWNoZUJvb2tNb2RlbD4oKQoKICAgIHByaXZhdGUgdmFsIHdvcmtpbmdTdGF0ZSA9IE11dGFibGVTdGF0ZUZsb3codHJ1ZSkKICAgIHByaXZhdGUgdmFsIG11dGV4ID0gTXV0ZXgoKQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBnZXRPckNyZWF0ZShib29rVXJsOiBTdHJpbmcpOiBDYWNoZUJvb2tNb2RlbD8gewogICAgICAgIHZhbCBib29rID0gYXBwRGIuYm9va0Rhby5nZXRCb29rKGJvb2tVcmwpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIGJvb2tTb3VyY2UgPSBhcHBEYi5ib29rU291cmNlRGFvLmdldEJvb2tTb3VyY2UoYm9vay5vcmlnaW4pID86IHJldHVybiBudWxsCiAgICAgICAgdXBkYXRlQm9va1NvdXJjZShib29rU291cmNlKQogICAgICAgIHZhciBjYWNoZUJvb2sgPSBjYWNoZUJvb2tNYXBbYm9va1VybF0KICAgICAgICBpZiAoY2FjaGVCb29rICE9IG51bGwpIHsKICAgICAgICAgICAgLy/lrZjlnKjml7bmm7TmlrAs5Lmm5rqQ5Y+v6IO95Lya5Y+Y5YyWLOW/hemhu+abtOaWsAogICAgICAgICAgICBjYWNoZUJvb2suYm9va1NvdXJjZSA9IGJvb2tTb3VyY2UKICAgICAgICAgICAgY2FjaGVCb29rLmJvb2sgPSBib29rCiAgICAgICAgICAgIHJldHVybiBjYWNoZUJvb2sKICAgICAgICB9CiAgICAgICAgY2FjaGVCb29rID0gQ2FjaGVCb29rTW9kZWwoYm9va1NvdXJjZSwgYm9vaykKICAgICAgICBjYWNoZUJvb2tNYXBbYm9va1VybF0gPSBjYWNoZUJvb2sKICAgICAgICByZXR1cm4gY2FjaGVCb29rCiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGdldE9yQ3JlYXRlKGJvb2tTb3VyY2U6IEJvb2tTb3VyY2UsIGJvb2s6IEJvb2spOiBDYWNoZUJvb2tNb2RlbCB7CiAgICAgICAgdXBkYXRlQm9va1NvdXJjZShib29rU291cmNlKQogICAgICAgIHZhciBjYWNoZUJvb2sgPSBjYWNoZUJvb2tNYXBbYm9vay5ib29rVXJsXQogICAgICAgIGlmIChjYWNoZUJvb2sgIT0gbnVsbCkgewogICAgICAgICAgICAvL+WtmOWcqOaXtuabtOaWsCzkuabmupDlj6/og73kvJrlj5jljJYs5b+F6aG75pu05pawCiAgICAgICAgICAgIGNhY2hlQm9vay5ib29rU291cmNlID0gYm9va1NvdXJjZQogICAgICAgICAgICBjYWNoZUJvb2suYm9vayA9IGJvb2sKICAgICAgICAgICAgcmV0dXJuIGNhY2hlQm9vawogICAgICAgIH0KICAgICAgICBjYWNoZUJvb2sgPSBDYWNoZUJvb2tNb2RlbChib29rU291cmNlLCBib29rKQogICAgICAgIGNhY2hlQm9va01hcFtib29rLmJvb2tVcmxdID0gY2FjaGVCb29rCiAgICAgICAgcmV0dXJuIGNhY2hlQm9vawogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwZGF0ZUJvb2tTb3VyY2UobmV3Qm9va1NvdXJjZTogQm9va1NvdXJjZSkgewogICAgICAgIGNhY2hlQm9va01hcC5mb3JFYWNoIHsKICAgICAgICAgICAgdmFsIG1vZGVsID0gaXQudmFsdWUKICAgICAgICAgICAgaWYgKG1vZGVsLmJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCA9PSBuZXdCb29rU291cmNlLmJvb2tTb3VyY2VVcmwpIHsKICAgICAgICAgICAgICAgIG1vZGVsLmJvb2tTb3VyY2UgPSBuZXdCb29rU291cmNlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHN0YXJ0KGNvbnRleHQ6IENvbnRleHQsIGJvb2s6IEJvb2ssIHN0YXJ0OiBJbnQsIGVuZDogSW50KSB7CiAgICAgICAgaWYgKCFib29rLmlzTG9jYWwpIHsKICAgICAgICAgICAgY29udGV4dC5zdGFydFNlcnZpY2U8Q2FjaGVCb29rU2VydmljZT4gewogICAgICAgICAgICAgICAgYWN0aW9uID0gSW50ZW50QWN0aW9uLnN0YXJ0CiAgICAgICAgICAgICAgICBwdXRFeHRyYSgiYm9va1VybCIsIGJvb2suYm9va1VybCkKICAgICAgICAgICAgICAgIHB1dEV4dHJhKCJzdGFydCIsIHN0YXJ0KQogICAgICAgICAgICAgICAgcHV0RXh0cmEoImVuZCIsIGVuZCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVtb3ZlKGNvbnRleHQ6IENvbnRleHQsIGJvb2tVcmw6IFN0cmluZykgewogICAgICAgIGNvbnRleHQuc3RhcnRTZXJ2aWNlPENhY2hlQm9va1NlcnZpY2U+IHsKICAgICAgICAgICAgYWN0aW9uID0gSW50ZW50QWN0aW9uLnJlbW92ZQogICAgICAgICAgICBwdXRFeHRyYSgiYm9va1VybCIsIGJvb2tVcmwpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzdG9wKGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICBpZiAoQ2FjaGVCb29rU2VydmljZS5pc1J1bikgewogICAgICAgICAgICBjb250ZXh0LnN0YXJ0U2VydmljZTxDYWNoZUJvb2tTZXJ2aWNlPiB7CiAgICAgICAgICAgICAgICBhY3Rpb24gPSBJbnRlbnRBY3Rpb24uc3RvcAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBjbG9zZSgpIHsKICAgICAgICBjYWNoZUJvb2tNYXAuZm9yRWFjaCB7IGl0LnZhbHVlLnN0b3AoKSB9CiAgICAgICAgY2FjaGVCb29rTWFwLmNsZWFyKCkKICAgICAgICBzdWNjZXNzRG93bmxvYWRTZXQuY2xlYXIoKQogICAgICAgIGVycm9yRG93bmxvYWRNYXAuY2xlYXIoKQogICAgfQoKICAgIGZ1biBzZXRXb3JraW5nU3RhdGUodmFsdWU6IEJvb2xlYW4pIHsKICAgICAgICB3b3JraW5nU3RhdGUudmFsdWUgPSB2YWx1ZQogICAgfQoKICAgIHN1c3BlbmQgZnVuIHN0YXJ0UHJvY2Vzc0pvYihjb250ZXh0OiBDb3JvdXRpbmVDb250ZXh0KSA9IG11dGV4LndpdGhMb2NrIHsKICAgICAgICBzZXRXb3JraW5nU3RhdGUodHJ1ZSkKICAgICAgICBmbG93IHsKICAgICAgICAgICAgd2hpbGUgKGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuaXNBY3RpdmUgJiYgY2FjaGVCb29rTWFwLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgdmFyIGVtaXR0ZWQgPSBmYWxzZQoKICAgICAgICAgICAgICAgIGNhY2hlQm9va01hcC5mb3JFYWNoIHsgKF8sIG1vZGVsKSAtPgogICAgICAgICAgICAgICAgICAgIGlmICghbW9kZWwuaXNMb2FkaW5nKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgZW1pdChtb2RlbCkKICAgICAgICAgICAgICAgICAgICAgICAgZW1pdHRlZCA9IHRydWUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgd29ya2luZ1N0YXRlLmZpcnN0IHsgaXQgfQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGlmICghZW1pdHRlZCkgewogICAgICAgICAgICAgICAgICAgIGRlbGF5KDEwMDApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uU3RhcnQgewogICAgICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuVVBfRE9XTkxPQURfU1RBVEUsICIiKQogICAgICAgIH0ub25FYWNoUGFyYWxsZWwoQXBwQ29uZmlnLnRocmVhZENvdW50KSB7CiAgICAgICAgICAgIGNvcm91dGluZVNjb3BlIHsKICAgICAgICAgICAgICAgIGl0LmRvd25sb2FkKHRoaXMsIGNvbnRleHQpCiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uQ29tcGxldGlvbiB7CiAgICAgICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5VUF9ET1dOTE9BRF9TVEFURSwgIiIpCiAgICAgICAgfS5jb2xsZWN0KCkKICAgIH0KCgogICAgdmFsIGRvd25sb2FkU3VtbWFyeTogU3RyaW5nCiAgICAgICAgZ2V0KCkgewogICAgICAgICAgICByZXR1cm4gIuato+WcqOS4i+i9vToke29uRG93bmxvYWRDb3VudH18562J5b6F5LitOiR7d2FpdENvdW50fXzlpLHotKU6JHtlcnJvckRvd25sb2FkTWFwLmNvdW50KCl9fOaIkOWKnzoke3N1Y2Nlc3NEb3dubG9hZFNldC5zaXplfSIKICAgICAgICB9CgogICAgdmFsIGlzUnVuOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgewogICAgICAgICAgICBjYWNoZUJvb2tNYXAuZm9yRWFjaCB7CiAgICAgICAgICAgICAgICBpZiAoaXQudmFsdWUuaXNSdW4oKSkgewogICAgICAgICAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgfQoKICAgIHByaXZhdGUgdmFsIHdhaXRDb3VudDogSW50CiAgICAgICAgZ2V0KCkgewogICAgICAgICAgICB2YXIgY291bnQgPSAwCiAgICAgICAgICAgIGNhY2hlQm9va01hcC5mb3JFYWNoIHsKICAgICAgICAgICAgICAgIGNvdW50ICs9IGl0LnZhbHVlLndhaXRDb3VudAogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBjb3VudAogICAgICAgIH0KCiAgICB2YWwgb25Eb3dubG9hZENvdW50OiBJbnQKICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIHZhciBjb3VudCA9IDAKICAgICAgICAgICAgY2FjaGVCb29rTWFwLmZvckVhY2ggewogICAgICAgICAgICAgICAgY291bnQgKz0gaXQudmFsdWUub25Eb3dubG9hZENvdW50CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGNvdW50CiAgICAgICAgfQoKICAgIHZhbCBzdWNjZXNzRG93bmxvYWRTZXQgPSBsaW5rZWRTZXRPZjxTdHJpbmc+KCkKICAgIHZhbCBlcnJvckRvd25sb2FkTWFwID0gaGFzaE1hcE9mPFN0cmluZywgSW50PigpCgogICAgY2xhc3MgQ2FjaGVCb29rTW9kZWwodmFyIGJvb2tTb3VyY2U6IEJvb2tTb3VyY2UsIHZhciBib29rOiBCb29rKSB7CgogICAgICAgIHByaXZhdGUgdmFsIHdhaXREb3dubG9hZFNldCA9IGxpbmtlZFNldE9mPEludD4oKQogICAgICAgIHByaXZhdGUgdmFsIG9uRG93bmxvYWRTZXQgPSBsaW5rZWRTZXRPZjxJbnQ+KCkKICAgICAgICBwcml2YXRlIHZhbCByZWFkZXJSZXF1ZXN0cyA9IGhhc2hNYXBPZjxJbnQsIFJlYWRlclJlcXVlc3Q+KCkKICAgICAgICBwcml2YXRlIHZhbCB0YXNrcyA9IENvbXBvc2l0ZUNvcm91dGluZSgpCiAgICAgICAgcHJpdmF0ZSB2YXIgaXNTdG9wcGVkID0gZmFsc2UKICAgICAgICBwcml2YXRlIHZhciB3YWl0aW5nUmV0cnkgPSBmYWxzZQogICAgICAgIHByaXZhdGUgdmFyIGlzTG9hZGluZyA9IGZhbHNlCgogICAgICAgIHZhbCB3YWl0Q291bnQgZ2V0KCkgPSB3YWl0RG93bmxvYWRTZXQuc2l6ZQogICAgICAgIHZhbCBvbkRvd25sb2FkQ291bnQgZ2V0KCkgPSBvbkRvd25sb2FkU2V0LnNpemUKCiAgICAgICAgaW5pdCB7CiAgICAgICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5VUF9ET1dOTE9BRCwgYm9vay5ib29rVXJsKQogICAgICAgIH0KCiAgICAgICAgQFN5bmNocm9uaXplZAogICAgICAgIGZ1biBpc1J1bigpOiBCb29sZWFuIHsKICAgICAgICAgICAgcmV0dXJuIHdhaXREb3dubG9hZFNldC5pc05vdEVtcHR5KCkgfHwgb25Eb3dubG9hZFNldC5pc05vdEVtcHR5KCkgfHwgaXNMb2FkaW5nCiAgICAgICAgfQoKICAgICAgICBAU3luY2hyb25pemVkCiAgICAgICAgZnVuIGlzU3RvcCgpOiBCb29sZWFuIHsKICAgICAgICAgICAgcmV0dXJuIGlzU3RvcHBlZCB8fCAoIWlzUnVuKCkgJiYgIXdhaXRpbmdSZXRyeSkKICAgICAgICB9CgogICAgICAgIEBTeW5jaHJvbml6ZWQKICAgICAgICBmdW4gaXNMb2FkaW5nKCk6IEJvb2xlYW4gewogICAgICAgICAgICByZXR1cm4gaXNMb2FkaW5nCiAgICAgICAgfQoKICAgICAgICBAU3luY2hyb25pemVkCiAgICAgICAgZnVuIHNldExvYWRpbmcoKSB7CiAgICAgICAgICAgIGlzTG9hZGluZyA9IHRydWUKICAgICAgICB9CgogICAgICAgIEBTeW5jaHJvbml6ZWQKICAgICAgICBmdW4gc3RvcCgpIHsKICAgICAgICAgICAgd2FpdERvd25sb2FkU2V0LmNsZWFyKCkKICAgICAgICAgICAgdGFza3MuY2xlYXIoKQogICAgICAgICAgICB2YWwgY2FuY2VsZWRSZWFkZXJSZXF1ZXN0cyA9IHJlYWRlclJlcXVlc3RzLnRvTWFwKCkKICAgICAgICAgICAgcmVhZGVyUmVxdWVzdHMuY2xlYXIoKQogICAgICAgICAgICBjYW5jZWxlZFJlYWRlclJlcXVlc3RzLmZvckVhY2ggeyAoaW5kZXgsIHJlcXVlc3QpIC0+CiAgICAgICAgICAgICAgICBSZWFkQm9vay5jYW5jZWxDb250ZW50TG9hZChpbmRleCwgcmVxdWVzdC5nZW5lcmF0aW9uKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlzU3RvcHBlZCA9IHRydWUKICAgICAgICAgICAgaXNMb2FkaW5nID0gZmFsc2UKICAgICAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLlVQX0RPV05MT0FELCBib29rLmJvb2tVcmwpCiAgICAgICAgfQoKICAgICAgICBAU3luY2hyb25pemVkCiAgICAgICAgZnVuIGFkZERvd25sb2FkKHN0YXJ0OiBJbnQsIGVuZDogSW50KSB7CiAgICAgICAgICAgIGlzU3RvcHBlZCA9IGZhbHNlCiAgICAgICAgICAgIGZvciAoaSBpbiBzdGFydC4uZW5kKSB7CiAgICAgICAgICAgICAgICBpZiAoIW9uRG93bmxvYWRTZXQuY29udGFpbnMoaSkpIHsKICAgICAgICAgICAgICAgICAgICB3YWl0RG93bmxvYWRTZXQuYWRkKGkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgY2FjaGVCb29rTWFwW2Jvb2suYm9va1VybF0gPSB0aGlzCiAgICAgICAgICAgIGlzTG9hZGluZyA9IGZhbHNlCiAgICAgICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5VUF9ET1dOTE9BRCwgYm9vay5ib29rVXJsKQogICAgICAgIH0KCiAgICAgICAgQFN5bmNocm9uaXplZAogICAgICAgIHByaXZhdGUgZnVuIG9uU3VjY2VzcyhjaGFwdGVyOiBCb29rQ2hhcHRlcikgewogICAgICAgICAgICBvbkRvd25sb2FkU2V0LnJlbW92ZShjaGFwdGVyLmluZGV4KQogICAgICAgICAgICBzdWNjZXNzRG93bmxvYWRTZXQuYWRkKGNoYXB0ZXIucHJpbWFyeVN0cigpKQogICAgICAgICAgICBlcnJvckRvd25sb2FkTWFwLnJlbW92ZShjaGFwdGVyLnByaW1hcnlTdHIoKSkKICAgICAgICB9CgogICAgICAgIEBTeW5jaHJvbml6ZWQKICAgICAgICBwcml2YXRlIGZ1biBvblByZUVycm9yKGNoYXB0ZXI6IEJvb2tDaGFwdGVyLCBlcnJvcjogVGhyb3dhYmxlKSB7CiAgICAgICAgICAgIHdhaXRpbmdSZXRyeSA9IHRydWUKICAgICAgICAgICAgaWYgKGVycm9yICFpcyBDb25jdXJyZW50RXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBlcnJvckRvd25sb2FkTWFwW2NoYXB0ZXIucHJpbWFyeVN0cigpXSA9CiAgICAgICAgICAgICAgICAgICAgKGVycm9yRG93bmxvYWRNYXBbY2hhcHRlci5wcmltYXJ5U3RyKCldID86IDApICsgMQogICAgICAgICAgICB9CiAgICAgICAgICAgIG9uRG93bmxvYWRTZXQucmVtb3ZlKGNoYXB0ZXIuaW5kZXgpCiAgICAgICAgfQoKICAgICAgICBAU3luY2hyb25pemVkCiAgICAgICAgcHJpdmF0ZSBmdW4gb25Qb3N0RXJyb3IoY2hhcHRlcjogQm9va0NoYXB0ZXIsIGVycm9yOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgLy/ph43or5Uz5qyhCiAgICAgICAgICAgIGlmICgoZXJyb3JEb3dubG9hZE1hcFtjaGFwdGVyLnByaW1hcnlTdHIoKV0gPzogMCkgPCAzICYmICFpc1N0b3BwZWQpIHsKICAgICAgICAgICAgICAgIHdhaXREb3dubG9hZFNldC5hZGQoY2hhcHRlci5pbmRleCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoCiAgICAgICAgICAgICAgICAgICAgIuS4i+i9vSR7Ym9vay5uYW1lfS0ke2NoYXB0ZXIudGl0bGV95aSx6LSlXG4ke2Vycm9yLmxvY2FsaXplZE1lc3NhZ2V9IiwKICAgICAgICAgICAgICAgICAgICBlcnJvcgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHdhaXRpbmdSZXRyeSA9IGZhbHNlCiAgICAgICAgfQoKICAgICAgICBAU3luY2hyb25pemVkCiAgICAgICAgcHJpdmF0ZSBmdW4gb25FcnJvcihjaGFwdGVyOiBCb29rQ2hhcHRlciwgZXJyb3I6IFRocm93YWJsZSkgewogICAgICAgICAgICBvblByZUVycm9yKGNoYXB0ZXIsIGVycm9yKQogICAgICAgICAgICBvblBvc3RFcnJvcihjaGFwdGVyLCBlcnJvcikKICAgICAgICB9CgogICAgICAgIEBTeW5jaHJvbml6ZWQKICAgICAgICBwcml2YXRlIGZ1biBvbkNhbmNlbChpbmRleDogSW50KSB7CiAgICAgICAgICAgIG9uRG93bmxvYWRTZXQucmVtb3ZlKGluZGV4KQogICAgICAgICAgICBpZiAoIWlzU3RvcHBlZCkgd2FpdERvd25sb2FkU2V0LmFkZChpbmRleCkKICAgICAgICB9CgogICAgICAgIEBTeW5jaHJvbml6ZWQKICAgICAgICBwcml2YXRlIGZ1biBvbkZpbmFsbHkoKSB7CiAgICAgICAgICAgIGlmICh3YWl0RG93bmxvYWRTZXQuaXNFbXB0eSgpICYmIG9uRG93bmxvYWRTZXQuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgICAgIENhY2hlTWFuaWZlc3RIZWxwZXIud3JpdGUoCiAgICAgICAgICAgICAgICAgICAgICAgIGJvb2ssCiAgICAgICAgICAgICAgICAgICAgICAgIGFwcERiLmJvb2tDaGFwdGVyRGFvLmdldENoYXB0ZXJMaXN0KGJvb2suYm9va1VybCkKICAgICAgICAgICAgICAgICAgICApIHsgY2hhcHRlciAtPiBCb29rSGVscC5oYXNDb250ZW50KGJvb2ssIGNoYXB0ZXIpIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGNhY2hlQm9va01hcC5yZW1vdmUoYm9vay5ib29rVXJsKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5VUF9ET1dOTE9BRCwgYm9vay5ib29rVXJsKQogICAgICAgIH0KCiAgICAgICAgLyoqCiAgICAgICAgICog5LuO5b6F5LiL6L295YiX6KGo5YaF5Y+W56ys5LiA5p2h5LiL6L29CiAgICAgICAgICovCiAgICAgICAgQFN5bmNocm9uaXplZAogICAgICAgIGZ1biBkb3dubG9hZChzY29wZTogQ29yb3V0aW5lU2NvcGUsIGNvbnRleHQ6IENvcm91dGluZUNvbnRleHQpIHsKICAgICAgICAgICAgdmFsIGNoYXB0ZXJJbmRleCA9IHdhaXREb3dubG9hZFNldC5maXJzdE9yTnVsbCgpCiAgICAgICAgICAgIGlmIChjaGFwdGVySW5kZXggPT0gbnVsbCkgewogICAgICAgICAgICAgICAgaWYgKCFpc0xvYWRpbmcgJiYgb25Eb3dubG9hZFNldC5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgICAgICBjYWNoZUJvb2tNYXAucmVtb3ZlKGJvb2suYm9va1VybCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChvbkRvd25sb2FkU2V0LmNvbnRhaW5zKGNoYXB0ZXJJbmRleCkpIHsKICAgICAgICAgICAgICAgIHdhaXREb3dubG9hZFNldC5yZW1vdmUoY2hhcHRlckluZGV4KQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGNoYXB0ZXIgPSBhcHBEYi5ib29rQ2hhcHRlckRhby5nZXRDaGFwdGVyKGJvb2suYm9va1VybCwgY2hhcHRlckluZGV4KSA/OiBsZXQgewogICAgICAgICAgICAgICAgd2FpdERvd25sb2FkU2V0LnJlbW92ZShjaGFwdGVySW5kZXgpCiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoY2hhcHRlci5pc1ZvbHVtZSkgewogICAgICAgICAgICAgICAgLyoqIOS/ruato+S4i+i9veiuoeaVsCAqLwogICAgICAgICAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLlNBVkVfQ09OVEVOVCwgUGFpcihib29rLCBjaGFwdGVyKSkKICAgICAgICAgICAgICAgIHdhaXREb3dubG9hZFNldC5yZW1vdmUoY2hhcHRlckluZGV4KQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKEJvb2tIZWxwLmhhc0ltYWdlQ29udGVudChib29rLCBjaGFwdGVyKSkgewogICAgICAgICAgICAgICAgd2FpdERvd25sb2FkU2V0LnJlbW92ZShjaGFwdGVySW5kZXgpCiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQogICAgICAgICAgICB3YWl0RG93bmxvYWRTZXQucmVtb3ZlKGNoYXB0ZXJJbmRleCkKICAgICAgICAgICAgb25Eb3dubG9hZFNldC5hZGQoY2hhcHRlckluZGV4KQogICAgICAgICAgICBpZiAoQm9va0hlbHAuaGFzQ29udGVudChib29rLCBjaGFwdGVyKSkgewogICAgICAgICAgICAgICAgQ29yb3V0aW5lLmFzeW5jKHNjb3BlLCBjb250ZXh0LCBleGVjdXRlQ29udGV4dCA9IGNvbnRleHQpIHsKICAgICAgICAgICAgICAgICAgICBCb29rSGVscC5nZXRDb250ZW50KGJvb2ssIGNoYXB0ZXIpPy5sZXQgewogICAgICAgICAgICAgICAgICAgICAgICBCb29rSGVscC5zYXZlSW1hZ2VzKGJvb2tTb3VyY2UsIGJvb2ssIGNoYXB0ZXIsIGl0LCAxKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgICAgICAgICBvblN1Y2Nlc3MoY2hhcHRlcikKICAgICAgICAgICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgICAgICAgICAgb25QcmVFcnJvcihjaGFwdGVyLCBpdCkKICAgICAgICAgICAgICAgICAgICAvL+WHuueOsOmUmeivr+etieW+heS4gOenkuWQjumHjeaWsOWKoOWFpeW+heS4i+i9veWIl+ihqAogICAgICAgICAgICAgICAgICAgIGRlbGF5KDEwMDApCiAgICAgICAgICAgICAgICAgICAgb25Qb3N0RXJyb3IoY2hhcHRlciwgaXQpCiAgICAgICAgICAgICAgICB9Lm9uQ2FuY2VsIHsKICAgICAgICAgICAgICAgICAgICBvbkNhbmNlbChjaGFwdGVySW5kZXgpCiAgICAgICAgICAgICAgICB9Lm9uRmluYWxseSB7CiAgICAgICAgICAgICAgICAgICAgb25GaW5hbGx5KCkKICAgICAgICAgICAgICAgIH0ubGV0IHsKICAgICAgICAgICAgICAgICAgICB0YXNrcy5hZGQoaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQogICAgICAgICAgICBXZWJCb29rLmdldENvbnRlbnQoCiAgICAgICAgICAgICAgICBzY29wZSwKICAgICAgICAgICAgICAgIGJvb2tTb3VyY2UsCiAgICAgICAgICAgICAgICBib29rLAogICAgICAgICAgICAgICAgY2hhcHRlciwKICAgICAgICAgICAgICAgIGNvbnRleHQgPSBjb250ZXh0LAogICAgICAgICAgICAgICAgc3RhcnQgPSBDb3JvdXRpbmVTdGFydC5MQVpZLAogICAgICAgICAgICAgICAgZXhlY3V0ZUNvbnRleHQgPSBjb250ZXh0CiAgICAgICAgICAgICkub25TdWNjZXNzIHsgY29udGVudCAtPgogICAgICAgICAgICAgICAgb25TdWNjZXNzKGNoYXB0ZXIpCiAgICAgICAgICAgICAgICBkb3dubG9hZEZpbmlzaChjaGFwdGVyLCBjb250ZW50KQogICAgICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICAgICAgb25QcmVFcnJvcihjaGFwdGVyLCBpdCkKICAgICAgICAgICAgICAgIC8v5Ye6546w6ZSZ6K+v562J5b6F5LiA56eS5ZCO6YeN5paw5Yqg5YWl5b6F5LiL6L295YiX6KGoCiAgICAgICAgICAgICAgICBkZWxheSgxMDAwKQogICAgICAgICAgICAgICAgb25Qb3N0RXJyb3IoY2hhcHRlciwgaXQpCiAgICAgICAgICAgICAgICBkb3dubG9hZEZpbmlzaChjaGFwdGVyLCAi6I635Y+W5q2j5paH5aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IikKICAgICAgICAgICAgfS5vbkNhbmNlbCB7CiAgICAgICAgICAgICAgICBvbkNhbmNlbChjaGFwdGVySW5kZXgpCiAgICAgICAgICAgICAgICBkb3dubG9hZEZpbmlzaChjaGFwdGVyLCAiZG93bmxvYWQgY2FuY2VsZWQiLCBjYW5jZWxlZCA9IHRydWUpCiAgICAgICAgICAgIH0ub25GaW5hbGx5IHsKICAgICAgICAgICAgICAgIG9uRmluYWxseSgpCiAgICAgICAgICAgIH0uYXBwbHkgewogICAgICAgICAgICAgICAgdGFza3MuYWRkKHRoaXMpCiAgICAgICAgICAgIH0uc3RhcnQoKQogICAgICAgIH0KCiAgICAgICAgc3VzcGVuZCBmdW4gZG93bmxvYWRBd2FpdChjaGFwdGVyOiBCb29rQ2hhcHRlciwgZmFpbE9uRXJyb3I6IEJvb2xlYW4gPSBmYWxzZSk6IFN0cmluZyB7CiAgICAgICAgICAgIHN5bmNocm9uaXplZCh0aGlzKSB7CiAgICAgICAgICAgICAgICBvbkRvd25sb2FkU2V0LmFkZChjaGFwdGVyLmluZGV4KQogICAgICAgICAgICAgICAgd2FpdERvd25sb2FkU2V0LnJlbW92ZShjaGFwdGVyLmluZGV4KQogICAgICAgICAgICB9CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBMaWJyYXJ5Q2xvdWRTeW5jLnRyeUFjdGl2ZUNsb3VkKGJvb2ssIGNoYXB0ZXIpPy5sZXQgeyBjb250ZW50IC0+CiAgICAgICAgICAgICAgICAgICAgQm9va0hlbHAuc2F2ZVRleHQoYm9vaywgY2hhcHRlciwgY29udGVudCkKICAgICAgICAgICAgICAgICAgICBvblN1Y2Nlc3MoY2hhcHRlcikKICAgICAgICAgICAgICAgICAgICBSZWFkQm9vay5kb3dubG9hZGVkQ2hhcHRlcnMuYWRkKGNoYXB0ZXIuaW5kZXgpCiAgICAgICAgICAgICAgICAgICAgUmVhZEJvb2suZG93bmxvYWRGYWlsQ2hhcHRlcnMucmVtb3ZlKGNoYXB0ZXIuaW5kZXgpCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGNvbnRlbnQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCBjb250ZW50ID0gV2ViQm9vay5nZXRDb250ZW50QXdhaXQoYm9va1NvdXJjZSwgYm9vaywgY2hhcHRlcikKICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoImNoYXB0ZXIgY29udGVudCBmZXRjaGVkOiAke2Jvb2submFtZX0gIyR7Y2hhcHRlci5pbmRleH0sIGxlbmd0aD0ke2NvbnRlbnQubGVuZ3RofSIpCiAgICAgICAgICAgICAgICBvblN1Y2Nlc3MoY2hhcHRlcikKICAgICAgICAgICAgICAgIFJlYWRCb29rLmRvd25sb2FkZWRDaGFwdGVycy5hZGQoY2hhcHRlci5pbmRleCkKICAgICAgICAgICAgICAgIFJlYWRCb29rLmRvd25sb2FkRmFpbENoYXB0ZXJzLnJlbW92ZShjaGFwdGVyLmluZGV4KQogICAgICAgICAgICAgICAgcmV0dXJuIGNvbnRlbnQKICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBpZiAoZSBpcyBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICBvbkNhbmNlbChjaGFwdGVyLmluZGV4KQogICAgICAgICAgICAgICAgICAgIGlmIChmYWlsT25FcnJvcikgdGhyb3cgZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgTGlicmFyeUNsb3VkU3luYy50cnlDbG91ZEZhbGxiYWNrKGJvb2ssIGNoYXB0ZXIpPy5sZXQgeyBjb250ZW50IC0+CiAgICAgICAgICAgICAgICAgICAgQm9va0hlbHAuc2F2ZVRleHQoYm9vaywgY2hhcHRlciwgY29udGVudCkKICAgICAgICAgICAgICAgICAgICBvblN1Y2Nlc3MoY2hhcHRlcikKICAgICAgICAgICAgICAgICAgICBSZWFkQm9vay5kb3dubG9hZGVkQ2hhcHRlcnMuYWRkKGNoYXB0ZXIuaW5kZXgpCiAgICAgICAgICAgICAgICAgICAgUmVhZEJvb2suZG93bmxvYWRGYWlsQ2hhcHRlcnMucmVtb3ZlKGNoYXB0ZXIuaW5kZXgpCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGNvbnRlbnQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIG9uRXJyb3IoY2hhcHRlciwgZSkKICAgICAgICAgICAgICAgIFJlYWRCb29rLmRvd25sb2FkRmFpbENoYXB0ZXJzW2NoYXB0ZXIuaW5kZXhdID0KICAgICAgICAgICAgICAgICAgICAoUmVhZEJvb2suZG93bmxvYWRGYWlsQ2hhcHRlcnNbY2hhcHRlci5pbmRleF0gPzogMCkgKyAxCiAgICAgICAgICAgICAgICBpZiAoZmFpbE9uRXJyb3IpIHRocm93IGUKICAgICAgICAgICAgICAgIHJldHVybiAi6I635Y+W5q2j5paH5aSx6LSlXG4ke2UubG9jYWxpemVkTWVzc2FnZX0iCiAgICAgICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuVVBfRE9XTkxPQUQsIGJvb2suYm9va1VybCkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgQFN5bmNocm9uaXplZAogICAgICAgIGZ1biBkb3dubG9hZCgKICAgICAgICAgICAgc2NvcGU6IENvcm91dGluZVNjb3BlLAogICAgICAgICAgICBjaGFwdGVyOiBCb29rQ2hhcHRlciwKICAgICAgICAgICAgc2VtYXBob3JlOiBTZW1hcGhvcmU/LAogICAgICAgICAgICByZXNldFBhZ2VPZmZzZXQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgICAgICAgICAgcmVxdWVzdEdlbmVyYXRpb246IExvbmc/ID0gbnVsbCwKICAgICAgICAgICAgdXBDb250ZW50OiBCb29sZWFuID0gdHJ1ZSwKICAgICAgICAgICAgc3VjY2VzczogKCgpIC0+IFVuaXQpPyA9IG51bGwKICAgICAgICApIHsKICAgICAgICAgICAgaWYgKHJlcXVlc3RHZW5lcmF0aW9uICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIHJlYWRlclJlcXVlc3RzW2NoYXB0ZXIuaW5kZXhdID0gUmVhZGVyUmVxdWVzdCgKICAgICAgICAgICAgICAgICAgICBnZW5lcmF0aW9uID0gcmVxdWVzdEdlbmVyYXRpb24sCiAgICAgICAgICAgICAgICAgICAgcmVzZXRQYWdlT2Zmc2V0ID0gcmVzZXRQYWdlT2Zmc2V0LAogICAgICAgICAgICAgICAgICAgIHVwQ29udGVudCA9IHVwQ29udGVudCwKICAgICAgICAgICAgICAgICAgICBzdWNjZXNzID0gc3VjY2VzcwogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChvbkRvd25sb2FkU2V0LmNvbnRhaW5zKGNoYXB0ZXIuaW5kZXgpKSB7CiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQogICAgICAgICAgICBvbkRvd25sb2FkU2V0LmFkZChjaGFwdGVyLmluZGV4KQogICAgICAgICAgICB3YWl0RG93bmxvYWRTZXQucmVtb3ZlKGNoYXB0ZXIuaW5kZXgpCiAgICAgICAgICAgIGlmIChMaWJyYXJ5Q2xvdWRTeW5jLmlzQ2xvdWRSZWFkaW5nQWN0aXZlKGJvb2spKSB7CiAgICAgICAgICAgICAgICBDb3JvdXRpbmUuYXN5bmMoc2NvcGUsIElPLCBleGVjdXRlQ29udGV4dCA9IElPLCBzZW1hcGhvcmUgPSBzZW1hcGhvcmUpIHsKICAgICAgICAgICAgICAgICAgICBMaWJyYXJ5Q2xvdWRTeW5jLnRyeUFjdGl2ZUNsb3VkKGJvb2ssIGNoYXB0ZXIpCiAgICAgICAgICAgICAgICB9Lm9uU3VjY2VzcyB7IGNvbnRlbnQgLT4KICAgICAgICAgICAgICAgICAgICBpZiAoY29udGVudCAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEJvb2tIZWxwLnNhdmVUZXh0KGJvb2ssIGNoYXB0ZXIsIGNvbnRlbnQpCiAgICAgICAgICAgICAgICAgICAgICAgIG9uU3VjY2VzcyhjaGFwdGVyKQogICAgICAgICAgICAgICAgICAgICAgICBSZWFkQm9vay5kb3dubG9hZGVkQ2hhcHRlcnMuYWRkKGNoYXB0ZXIuaW5kZXgpCiAgICAgICAgICAgICAgICAgICAgICAgIFJlYWRCb29rLmRvd25sb2FkRmFpbENoYXB0ZXJzLnJlbW92ZShjaGFwdGVyLmluZGV4KQogICAgICAgICAgICAgICAgICAgICAgICBkb3dubG9hZEZpbmlzaChjaGFwdGVyLCBjb250ZW50LCByZXNldFBhZ2VPZmZzZXQpCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgZG93bmxvYWRGcm9tU291cmNlKHNjb3BlLCBjaGFwdGVyLCBzZW1hcGhvcmUsIHJlc2V0UGFnZU9mZnNldCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICAgICAgICAgIGRvd25sb2FkRnJvbVNvdXJjZShzY29wZSwgY2hhcHRlciwgc2VtYXBob3JlLCByZXNldFBhZ2VPZmZzZXQpCiAgICAgICAgICAgICAgICB9Lm9uQ2FuY2VsIHsKICAgICAgICAgICAgICAgICAgICBvbkNhbmNlbChjaGFwdGVyLmluZGV4KQogICAgICAgICAgICAgICAgICAgIGRvd25sb2FkRmluaXNoKGNoYXB0ZXIsICJkb3dubG9hZCBjYW5jZWxlZCIsIHJlc2V0UGFnZU9mZnNldCwgY2FuY2VsZWQgPSB0cnVlKQogICAgICAgICAgICAgICAgfS5zdGFydCgpCiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQogICAgICAgICAgICBkb3dubG9hZEZyb21Tb3VyY2Uoc2NvcGUsIGNoYXB0ZXIsIHNlbWFwaG9yZSwgcmVzZXRQYWdlT2Zmc2V0KQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gZG93bmxvYWRGcm9tU291cmNlKAogICAgICAgICAgICBzY29wZTogQ29yb3V0aW5lU2NvcGUsCiAgICAgICAgICAgIGNoYXB0ZXI6IEJvb2tDaGFwdGVyLAogICAgICAgICAgICBzZW1hcGhvcmU6IFNlbWFwaG9yZT8sCiAgICAgICAgICAgIHJlc2V0UGFnZU9mZnNldDogQm9vbGVhbiA9IGZhbHNlCiAgICAgICAgKSB7CiAgICAgICAgICAgIFdlYkJvb2suZ2V0Q29udGVudCgKICAgICAgICAgICAgICAgIHNjb3BlLAogICAgICAgICAgICAgICAgYm9va1NvdXJjZSwKICAgICAgICAgICAgICAgIGJvb2ssCiAgICAgICAgICAgICAgICBjaGFwdGVyLAogICAgICAgICAgICAgICAgc3RhcnQgPSBDb3JvdXRpbmVTdGFydC5MQVpZLAogICAgICAgICAgICAgICAgZXhlY3V0ZUNvbnRleHQgPSBJTywKICAgICAgICAgICAgICAgIHNlbWFwaG9yZSA9IHNlbWFwaG9yZQogICAgICAgICAgICApLm9uU3VjY2VzcyB7IGNvbnRlbnQgLT4KICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoImNoYXB0ZXIgY29udGVudCBmZXRjaGVkOiAke2Jvb2submFtZX0gIyR7Y2hhcHRlci5pbmRleH0sIGxlbmd0aD0ke2NvbnRlbnQubGVuZ3RofSIpCiAgICAgICAgICAgICAgICBvblN1Y2Nlc3MoY2hhcHRlcikKICAgICAgICAgICAgICAgIFJlYWRCb29rLmRvd25sb2FkZWRDaGFwdGVycy5hZGQoY2hhcHRlci5pbmRleCkKICAgICAgICAgICAgICAgIFJlYWRCb29rLmRvd25sb2FkRmFpbENoYXB0ZXJzLnJlbW92ZShjaGFwdGVyLmluZGV4KQogICAgICAgICAgICAgICAgZG93bmxvYWRGaW5pc2goY2hhcHRlciwgY29udGVudCwgcmVzZXRQYWdlT2Zmc2V0KQogICAgICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICAgICAgQXBwTG9nLnB1dCgiY2hhcHRlciBjb250ZW50IGZldGNoIGZhaWxlZDogJHtib29rLm5hbWV9ICMke2NoYXB0ZXIuaW5kZXh9XG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgICAgICAgICB2YWwgc291cmNlRXJyb3IgPSBpdAogICAgICAgICAgICAgICAgdmFsIGNsb3VkQ29udGVudCA9IExpYnJhcnlDbG91ZFN5bmMudHJ5Q2xvdWRGYWxsYmFjayhib29rLCBjaGFwdGVyKQogICAgICAgICAgICAgICAgaWYgKGNsb3VkQ29udGVudCAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgQm9va0hlbHAuc2F2ZVRleHQoYm9vaywgY2hhcHRlciwgY2xvdWRDb250ZW50KQogICAgICAgICAgICAgICAgICAgIG9uU3VjY2VzcyhjaGFwdGVyKQogICAgICAgICAgICAgICAgICAgIFJlYWRCb29rLmRvd25sb2FkZWRDaGFwdGVycy5hZGQoY2hhcHRlci5pbmRleCkKICAgICAgICAgICAgICAgICAgICBSZWFkQm9vay5kb3dubG9hZEZhaWxDaGFwdGVycy5yZW1vdmUoY2hhcHRlci5pbmRleCkKICAgICAgICAgICAgICAgICAgICBkb3dubG9hZEZpbmlzaChjaGFwdGVyLCBjbG91ZENvbnRlbnQsIHJlc2V0UGFnZU9mZnNldCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgb25FcnJvcihjaGFwdGVyLCBzb3VyY2VFcnJvcikKICAgICAgICAgICAgICAgICAgICBSZWFkQm9vay5kb3dubG9hZEZhaWxDaGFwdGVyc1tjaGFwdGVyLmluZGV4XSA9CiAgICAgICAgICAgICAgICAgICAgICAgIChSZWFkQm9vay5kb3dubG9hZEZhaWxDaGFwdGVyc1tjaGFwdGVyLmluZGV4XSA/OiAwKSArIDEKICAgICAgICAgICAgICAgICAgICBkb3dubG9hZEZpbmlzaChjaGFwdGVyLCAi6I635Y+W5q2j5paH5aSx6LSlXG4ke3NvdXJjZUVycm9yLmxvY2FsaXplZE1lc3NhZ2V9IiwgcmVzZXRQYWdlT2Zmc2V0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9Lm9uQ2FuY2VsIHsKICAgICAgICAgICAgICAgIG9uQ2FuY2VsKGNoYXB0ZXIuaW5kZXgpCiAgICAgICAgICAgICAgICBkb3dubG9hZEZpbmlzaChjaGFwdGVyLCAiZG93bmxvYWQgY2FuY2VsZWQiLCByZXNldFBhZ2VPZmZzZXQsIHRydWUpCiAgICAgICAgICAgIH0ub25GaW5hbGx5IHsKICAgICAgICAgICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5VUF9ET1dOTE9BRCwgYm9vay5ib29rVXJsKQogICAgICAgICAgICB9LnN0YXJ0KCkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGRvd25sb2FkRmluaXNoKAogICAgICAgICAgICBjaGFwdGVyOiBCb29rQ2hhcHRlciwKICAgICAgICAgICAgY29udGVudDogU3RyaW5nLAogICAgICAgICAgICByZXNldFBhZ2VPZmZzZXQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgICAgICAgICAgY2FuY2VsZWQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgICAgICAgICAgcmVxdWVzdEdlbmVyYXRpb246IExvbmc/ID0gbnVsbAogICAgICAgICkgewogICAgICAgICAgICB2YWwgcmVhZGVyUmVxdWVzdCA9IHRha2VSZWFkZXJSZXF1ZXN0KGNoYXB0ZXIuaW5kZXgpCiAgICAgICAgICAgIHZhbCBnZW5lcmF0aW9uID0gcmVhZGVyUmVxdWVzdD8uZ2VuZXJhdGlvbiA/OiByZXF1ZXN0R2VuZXJhdGlvbgogICAgICAgICAgICB2YWwgc2hvdWxkUmVzZXRQYWdlT2Zmc2V0ID0gcmVhZGVyUmVxdWVzdD8ucmVzZXRQYWdlT2Zmc2V0ID86IHJlc2V0UGFnZU9mZnNldAogICAgICAgICAgICB2YWwgc2hvdWxkVXBkYXRlQ29udGVudCA9IHJlYWRlclJlcXVlc3Q/LnVwQ29udGVudCA/OiB0cnVlCiAgICAgICAgICAgIGlmIChSZWFkQm9vay5ib29rPy5ib29rVXJsID09IGJvb2suYm9va1VybCkgewogICAgICAgICAgICAgICAgUmVhZEJvb2suY29udGVudExvYWRGaW5pc2goCiAgICAgICAgICAgICAgICAgICAgYm9vaywgY2hhcHRlciwgY29udGVudCwKICAgICAgICAgICAgICAgICAgICB1cENvbnRlbnQgPSBzaG91bGRVcGRhdGVDb250ZW50LAogICAgICAgICAgICAgICAgICAgIHJlc2V0UGFnZU9mZnNldCA9IHNob3VsZFJlc2V0UGFnZU9mZnNldCwKICAgICAgICAgICAgICAgICAgICBjYW5jZWxlZCA9IGNhbmNlbGVkLAogICAgICAgICAgICAgICAgICAgIHJlcXVlc3RHZW5lcmF0aW9uID0gZ2VuZXJhdGlvbiwKICAgICAgICAgICAgICAgICAgICBzdWNjZXNzID0gcmVhZGVyUmVxdWVzdD8uc3VjY2VzcwogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBAU3luY2hyb25pemVkCiAgICAgICAgcHJpdmF0ZSBmdW4gdGFrZVJlYWRlclJlcXVlc3QoY2hhcHRlckluZGV4OiBJbnQpOiBSZWFkZXJSZXF1ZXN0PyA9CiAgICAgICAgICAgIGlmIChvbkRvd25sb2FkU2V0LmNvbnRhaW5zKGNoYXB0ZXJJbmRleCkpIG51bGwgZWxzZSByZWFkZXJSZXF1ZXN0cy5yZW1vdmUoY2hhcHRlckluZGV4KQoKICAgICAgICBwcml2YXRlIGRhdGEgY2xhc3MgUmVhZGVyUmVxdWVzdCgKICAgICAgICAgICAgdmFsIGdlbmVyYXRpb246IExvbmcsCiAgICAgICAgICAgIHZhbCByZXNldFBhZ2VPZmZzZXQ6IEJvb2xlYW4sCiAgICAgICAgICAgIHZhbCB1cENvbnRlbnQ6IEJvb2xlYW4sCiAgICAgICAgICAgIHZhbCBzdWNjZXNzOiAoKCkgLT4gVW5pdCk/CiAgICAgICAgKQoKICAgIH0KCn0K
+package io.legado.app.model
+
+import android.content.Context
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.EventBus
+import io.legado.app.constant.IntentAction
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.data.entities.BookSource
+import io.legado.app.exception.ConcurrentException
+import io.legado.app.help.book.BookHelp
+import io.legado.app.help.book.CacheManifestHelper
+import io.legado.app.help.book.library.LibraryCloudSync
+import io.legado.app.help.book.isLocal
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.coroutine.CompositeCoroutine
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.model.webBook.WebBook
+import io.legado.app.service.CacheBookService
+import io.legado.app.utils.onEachParallel
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.startService
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.CoroutineStart
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.collect
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.onCompletion
+import kotlinx.coroutines.flow.onStart
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.Semaphore
+import kotlinx.coroutines.sync.withLock
+import java.util.concurrent.ConcurrentHashMap
+import kotlin.coroutines.CoroutineContext
+
+object CacheBook {
+
+    val cacheBookMap = ConcurrentHashMap<String, CacheBookModel>()
+
+    private val workingState = MutableStateFlow(true)
+    private val mutex = Mutex()
+
+    @Synchronized
+    fun getOrCreate(bookUrl: String): CacheBookModel? {
+        val book = appDb.bookDao.getBook(bookUrl) ?: return null
+        val bookSource = appDb.bookSourceDao.getBookSource(book.origin) ?: return null
+        updateBookSource(bookSource)
+        var cacheBook = cacheBookMap[bookUrl]
+        if (cacheBook != null) {
+            //存在时更新,书源可能会变化,必须更新
+            cacheBook.bookSource = bookSource
+            cacheBook.book = book
+            return cacheBook
+        }
+        cacheBook = CacheBookModel(bookSource, book)
+        cacheBookMap[bookUrl] = cacheBook
+        return cacheBook
+    }
+
+    @Synchronized
+    fun getOrCreate(bookSource: BookSource, book: Book): CacheBookModel {
+        updateBookSource(bookSource)
+        var cacheBook = cacheBookMap[book.bookUrl]
+        if (cacheBook != null) {
+            //存在时更新,书源可能会变化,必须更新
+            cacheBook.bookSource = bookSource
+            cacheBook.book = book
+            return cacheBook
+        }
+        cacheBook = CacheBookModel(bookSource, book)
+        cacheBookMap[book.bookUrl] = cacheBook
+        return cacheBook
+    }
+
+    private fun updateBookSource(newBookSource: BookSource) {
+        cacheBookMap.forEach {
+            val model = it.value
+            if (model.bookSource.bookSourceUrl == newBookSource.bookSourceUrl) {
+                model.bookSource = newBookSource
+            }
+        }
+    }
+
+    fun start(context: Context, book: Book, start: Int, end: Int) {
+        if (!book.isLocal) {
+            context.startService<CacheBookService> {
+                action = IntentAction.start
+                putExtra("bookUrl", book.bookUrl)
+                putExtra("start", start)
+                putExtra("end", end)
+            }
+        }
+    }
+
+    fun remove(context: Context, bookUrl: String) {
+        context.startService<CacheBookService> {
+            action = IntentAction.remove
+            putExtra("bookUrl", bookUrl)
+        }
+    }
+
+    fun stop(context: Context) {
+        if (CacheBookService.isRun) {
+            context.startService<CacheBookService> {
+                action = IntentAction.stop
+            }
+        }
+    }
+
+    fun close() {
+        cacheBookMap.forEach { it.value.stop() }
+        cacheBookMap.clear()
+        successDownloadSet.clear()
+        errorDownloadMap.clear()
+    }
+
+    fun setWorkingState(value: Boolean) {
+        workingState.value = value
+    }
+
+    suspend fun startProcessJob(context: CoroutineContext) = mutex.withLock {
+        setWorkingState(true)
+        flow {
+            while (currentCoroutineContext().isActive && cacheBookMap.isNotEmpty()) {
+                var emitted = false
+
+                cacheBookMap.forEach { (_, model) ->
+                    if (!model.isLoading()) {
+                        emit(model)
+                        emitted = true
+                    }
+                    workingState.first { it }
+                }
+
+                if (!emitted) {
+                    delay(1000)
+                }
+            }
+        }.onStart {
+            postEvent(EventBus.UP_DOWNLOAD_STATE, "")
+        }.onEachParallel(AppConfig.threadCount) {
+            coroutineScope {
+                it.download(this, context)
+            }
+        }.onCompletion {
+            postEvent(EventBus.UP_DOWNLOAD_STATE, "")
+        }.collect()
+    }
+
+
+    val downloadSummary: String
+        get() {
+            return "正在下载:${onDownloadCount}|等待中:${waitCount}|失败:${errorDownloadMap.count()}|成功:${successDownloadSet.size}"
+        }
+
+    val isRun: Boolean
+        get() {
+            cacheBookMap.forEach {
+                if (it.value.isRun()) {
+                    return true
+                }
+            }
+            return false
+        }
+
+    private val waitCount: Int
+        get() {
+            var count = 0
+            cacheBookMap.forEach {
+                count += it.value.waitCount
+            }
+            return count
+        }
+
+    val onDownloadCount: Int
+        get() {
+            var count = 0
+            cacheBookMap.forEach {
+                count += it.value.onDownloadCount
+            }
+            return count
+        }
+
+    val successDownloadSet = linkedSetOf<String>()
+    val errorDownloadMap = hashMapOf<String, Int>()
+
+    class CacheBookModel(var bookSource: BookSource, var book: Book) {
+
+        private val waitDownloadSet = linkedSetOf<Int>()
+        private val onDownloadSet = linkedSetOf<Int>()
+        private val readerRequests = hashMapOf<Int, ReaderRequest>()
+        private val tasks = CompositeCoroutine()
+        private var isStopped = false
+        private var waitingRetry = false
+        private var isLoading = false
+
+        val waitCount get() = waitDownloadSet.size
+        val onDownloadCount get() = onDownloadSet.size
+
+        init {
+            postEvent(EventBus.UP_DOWNLOAD, book.bookUrl)
+        }
+
+        @Synchronized
+        fun isRun(): Boolean {
+            return waitDownloadSet.isNotEmpty() || onDownloadSet.isNotEmpty() || isLoading
+        }
+
+        @Synchronized
+        fun isStop(): Boolean {
+            return isStopped || (!isRun() && !waitingRetry)
+        }
+
+        @Synchronized
+        fun isLoading(): Boolean {
+            return isLoading
+        }
+
+        @Synchronized
+        fun setLoading() {
+            isLoading = true
+        }
+
+        @Synchronized
+        fun stop() {
+            waitDownloadSet.clear()
+            tasks.clear()
+            val canceledReaderRequests = readerRequests.toMap()
+            readerRequests.clear()
+            canceledReaderRequests.forEach { (index, request) ->
+                ReadBook.cancelContentLoad(index, request.generation)
+            }
+            isStopped = true
+            isLoading = false
+            postEvent(EventBus.UP_DOWNLOAD, book.bookUrl)
+        }
+
+        @Synchronized
+        fun addDownload(start: Int, end: Int) {
+            isStopped = false
+            for (i in start..end) {
+                if (!onDownloadSet.contains(i)) {
+                    waitDownloadSet.add(i)
+                }
+            }
+            cacheBookMap[book.bookUrl] = this
+            isLoading = false
+            postEvent(EventBus.UP_DOWNLOAD, book.bookUrl)
+        }
+
+        @Synchronized
+        private fun onSuccess(chapter: BookChapter) {
+            onDownloadSet.remove(chapter.index)
+            successDownloadSet.add(chapter.primaryStr())
+            errorDownloadMap.remove(chapter.primaryStr())
+        }
+
+        @Synchronized
+        private fun onPreError(chapter: BookChapter, error: Throwable) {
+            waitingRetry = true
+            if (error !is ConcurrentException) {
+                errorDownloadMap[chapter.primaryStr()] =
+                    (errorDownloadMap[chapter.primaryStr()] ?: 0) + 1
+            }
+            onDownloadSet.remove(chapter.index)
+        }
+
+        @Synchronized
+        private fun onPostError(chapter: BookChapter, error: Throwable) {
+            //重试3次
+            if ((errorDownloadMap[chapter.primaryStr()] ?: 0) < 3 && !isStopped) {
+                waitDownloadSet.add(chapter.index)
+            } else {
+                AppLog.put(
+                    "下载${book.name}-${chapter.title}失败\n${error.localizedMessage}",
+                    error
+                )
+            }
+            waitingRetry = false
+        }
+
+        @Synchronized
+        private fun onError(chapter: BookChapter, error: Throwable) {
+            onPreError(chapter, error)
+            onPostError(chapter, error)
+        }
+
+        @Synchronized
+        private fun onCancel(index: Int) {
+            onDownloadSet.remove(index)
+            if (!isStopped) waitDownloadSet.add(index)
+        }
+
+        @Synchronized
+        private fun onFinally() {
+            if (waitDownloadSet.isEmpty() && onDownloadSet.isEmpty()) {
+                kotlin.runCatching {
+                    CacheManifestHelper.write(
+                        book,
+                        appDb.bookChapterDao.getChapterList(book.bookUrl)
+                    ) { chapter -> BookHelp.hasContent(book, chapter) }
+                }
+                cacheBookMap.remove(book.bookUrl)
+            }
+            postEvent(EventBus.UP_DOWNLOAD, book.bookUrl)
+        }
+
+        /**
+         * 从待下载列表内取第一条下载
+         */
+        @Synchronized
+        fun download(scope: CoroutineScope, context: CoroutineContext) {
+            val chapterIndex = waitDownloadSet.firstOrNull()
+            if (chapterIndex == null) {
+                if (!isLoading && onDownloadSet.isEmpty()) {
+                    cacheBookMap.remove(book.bookUrl)
+                }
+                return
+            }
+            if (onDownloadSet.contains(chapterIndex)) {
+                waitDownloadSet.remove(chapterIndex)
+                return
+            }
+            val chapter = appDb.bookChapterDao.getChapter(book.bookUrl, chapterIndex) ?: let {
+                waitDownloadSet.remove(chapterIndex)
+                return
+            }
+            if (chapter.isVolume) {
+                /** 修正下载计数 */
+                postEvent(EventBus.SAVE_CONTENT, Pair(book, chapter))
+                waitDownloadSet.remove(chapterIndex)
+                return
+            }
+            if (BookHelp.hasImageContent(book, chapter)) {
+                waitDownloadSet.remove(chapterIndex)
+                return
+            }
+            waitDownloadSet.remove(chapterIndex)
+            onDownloadSet.add(chapterIndex)
+            if (BookHelp.hasContent(book, chapter)) {
+                Coroutine.async(scope, context, executeContext = context) {
+                    BookHelp.getContent(book, chapter)?.let {
+                        BookHelp.saveImages(bookSource, book, chapter, it, 1)
+                    }
+                }.onSuccess {
+                    onSuccess(chapter)
+                }.onError {
+                    onPreError(chapter, it)
+                    //出现错误等待一秒后重新加入待下载列表
+                    delay(1000)
+                    onPostError(chapter, it)
+                }.onCancel {
+                    onCancel(chapterIndex)
+                }.onFinally {
+                    onFinally()
+                }.let {
+                    tasks.add(it)
+                }
+                return
+            }
+            WebBook.getContent(
+                scope,
+                bookSource,
+                book,
+                chapter,
+                context = context,
+                start = CoroutineStart.LAZY,
+                executeContext = context
+            ).onSuccess { content ->
+                onSuccess(chapter)
+                downloadFinish(chapter, content)
+            }.onError {
+                onPreError(chapter, it)
+                //出现错误等待一秒后重新加入待下载列表
+                delay(1000)
+                onPostError(chapter, it)
+                downloadFinish(chapter, "获取正文失败\n${it.localizedMessage}")
+            }.onCancel {
+                onCancel(chapterIndex)
+                downloadFinish(chapter, "download canceled", canceled = true)
+            }.onFinally {
+                onFinally()
+            }.apply {
+                tasks.add(this)
+            }.start()
+        }
+
+        suspend fun downloadAwait(chapter: BookChapter, failOnError: Boolean = false): String {
+            synchronized(this) {
+                onDownloadSet.add(chapter.index)
+                waitDownloadSet.remove(chapter.index)
+            }
+            try {
+                LibraryCloudSync.tryActiveCloud(book, chapter)?.let { content ->
+                    BookHelp.saveText(book, chapter, content)
+                    onSuccess(chapter)
+                    ReadBook.downloadedChapters.add(chapter.index)
+                    ReadBook.downloadFailChapters.remove(chapter.index)
+                    return content
+                }
+                val content = WebBook.getContentAwait(bookSource, book, chapter)
+                AppLog.put("chapter content fetched: ${book.name} #${chapter.index}, length=${content.length}")
+                onSuccess(chapter)
+                ReadBook.downloadedChapters.add(chapter.index)
+                ReadBook.downloadFailChapters.remove(chapter.index)
+                return content
+            } catch (e: Exception) {
+                if (e is CancellationException) {
+                    onCancel(chapter.index)
+                    if (failOnError) throw e
+                }
+                LibraryCloudSync.tryCloudFallback(book, chapter)?.let { content ->
+                    BookHelp.saveText(book, chapter, content)
+                    onSuccess(chapter)
+                    ReadBook.downloadedChapters.add(chapter.index)
+                    ReadBook.downloadFailChapters.remove(chapter.index)
+                    return content
+                }
+                onError(chapter, e)
+                ReadBook.downloadFailChapters[chapter.index] =
+                    (ReadBook.downloadFailChapters[chapter.index] ?: 0) + 1
+                if (failOnError) throw e
+                return "获取正文失败\n${e.localizedMessage}"
+            } finally {
+                postEvent(EventBus.UP_DOWNLOAD, book.bookUrl)
+            }
+        }
+
+        @Synchronized
+        fun download(
+            scope: CoroutineScope,
+            chapter: BookChapter,
+            semaphore: Semaphore?,
+            resetPageOffset: Boolean = false,
+            requestGeneration: Long? = null,
+            upContent: Boolean = true,
+            success: (() -> Unit)? = null
+        ) {
+            if (requestGeneration != null) {
+                readerRequests[chapter.index] = ReaderRequest(
+                    generation = requestGeneration,
+                    resetPageOffset = resetPageOffset,
+                    upContent = upContent,
+                    success = success
+                )
+            }
+            if (onDownloadSet.contains(chapter.index)) {
+                return
+            }
+            onDownloadSet.add(chapter.index)
+            waitDownloadSet.remove(chapter.index)
+            if (LibraryCloudSync.isCloudReadingActive(book)) {
+                Coroutine.async(scope, IO, executeContext = IO, semaphore = semaphore) {
+                    LibraryCloudSync.tryActiveCloud(book, chapter)
+                }.onSuccess { content ->
+                    if (content != null) {
+                        BookHelp.saveText(book, chapter, content)
+                        onSuccess(chapter)
+                        ReadBook.downloadedChapters.add(chapter.index)
+                        ReadBook.downloadFailChapters.remove(chapter.index)
+                        downloadFinish(chapter, content, resetPageOffset)
+                    } else {
+                        downloadFromSource(scope, chapter, semaphore, resetPageOffset)
+                    }
+                }.onError {
+                    downloadFromSource(scope, chapter, semaphore, resetPageOffset)
+                }.onCancel {
+                    onCancel(chapter.index)
+                    downloadFinish(chapter, "download canceled", resetPageOffset, canceled = true)
+                }.start()
+                return
+            }
+            downloadFromSource(scope, chapter, semaphore, resetPageOffset)
+        }
+
+        private fun downloadFromSource(
+            scope: CoroutineScope,
+            chapter: BookChapter,
+            semaphore: Semaphore?,
+            resetPageOffset: Boolean = false
+        ) {
+            WebBook.getContent(
+                scope,
+                bookSource,
+                book,
+                chapter,
+                start = CoroutineStart.LAZY,
+                executeContext = IO,
+                semaphore = semaphore
+            ).onSuccess { content ->
+                AppLog.put("chapter content fetched: ${book.name} #${chapter.index}, length=${content.length}")
+                onSuccess(chapter)
+                ReadBook.downloadedChapters.add(chapter.index)
+                ReadBook.downloadFailChapters.remove(chapter.index)
+                downloadFinish(chapter, content, resetPageOffset)
+            }.onError {
+                AppLog.put("chapter content fetch failed: ${book.name} #${chapter.index}\n${it.localizedMessage}", it)
+                val sourceError = it
+                val cloudContent = LibraryCloudSync.tryCloudFallback(book, chapter)
+                if (cloudContent != null) {
+                    BookHelp.saveText(book, chapter, cloudContent)
+                    onSuccess(chapter)
+                    ReadBook.downloadedChapters.add(chapter.index)
+                    ReadBook.downloadFailChapters.remove(chapter.index)
+                    downloadFinish(chapter, cloudContent, resetPageOffset)
+                } else {
+                    onError(chapter, sourceError)
+                    ReadBook.downloadFailChapters[chapter.index] =
+                        (ReadBook.downloadFailChapters[chapter.index] ?: 0) + 1
+                    downloadFinish(chapter, "获取正文失败\n${sourceError.localizedMessage}", resetPageOffset)
+                }
+            }.onCancel {
+                onCancel(chapter.index)
+                downloadFinish(chapter, "download canceled", resetPageOffset, true)
+            }.onFinally {
+                postEvent(EventBus.UP_DOWNLOAD, book.bookUrl)
+            }.start()
+        }
+
+        private fun downloadFinish(
+            chapter: BookChapter,
+            content: String,
+            resetPageOffset: Boolean = false,
+            canceled: Boolean = false,
+            requestGeneration: Long? = null
+        ) {
+            val readerRequest = takeReaderRequest(chapter.index)
+            val generation = readerRequest?.generation ?: requestGeneration
+            val shouldResetPageOffset = readerRequest?.resetPageOffset ?: resetPageOffset
+            val shouldUpdateContent = readerRequest?.upContent ?: true
+            if (ReadBook.book?.bookUrl == book.bookUrl) {
+                ReadBook.contentLoadFinish(
+                    book, chapter, content,
+                    upContent = shouldUpdateContent,
+                    resetPageOffset = shouldResetPageOffset,
+                    canceled = canceled,
+                    requestGeneration = generation,
+                    success = readerRequest?.success
+                )
+            }
+        }
+
+        @Synchronized
+        private fun takeReaderRequest(chapterIndex: Int): ReaderRequest? =
+            if (onDownloadSet.contains(chapterIndex)) null else readerRequests.remove(chapterIndex)
+
+        private data class ReaderRequest(
+            val generation: Long,
+            val resetPageOffset: Boolean,
+            val upContent: Boolean,
+            val success: (() -> Unit)?
+        )
+
+    }
+
+}

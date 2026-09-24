@@ -1,1 +1,37 @@
-Ly8gVG9wLWxldmVsIGJ1aWxkIGZpbGUgd2hlcmUgeW91IGNhbiBhZGQgY29uZmlndXJhdGlvbiBvcHRpb25zIGNvbW1vbiB0byBhbGwgc3ViLXByb2plY3RzL21vZHVsZXMuCgpidWlsZHNjcmlwdCB7CiAgICBleHR7CiAgICAgICAgY29tcGlsZV9zZGtfdmVyc2lvbiA9IDM2Ci8vICAgICAgICBidWlsZF90b29sX3ZlcnNpb24gPSAnMzQuMC4wJwovLyAgICAgICAga290bGluX3ZlcnNpb24gPSAnMS45LjIyJwovLyAgICAgICAga3NwX3ZlcnNpb24gPSAiMS4wLjE3IgovLyAgICAgICAgYWdwX3ZlcnNpb24gPSAnOC4yLjInCi8vICAgICAgICBhZ3BfdmVyc2lvbiA9ICc4LjIuMicKLy8gICAgICAgIG1lZGlhM192ZXJzaW9uID0gIjEuMi4xIgovLyAgICAgICAgc3BsaXR0aWVzX3ZlcnNpb24gPSAnMy4wLjAnCi8vICAgICAgICByb29tX3ZlcnNpb24gPSAnMi42LjEnCiAgICB9Cn0KCnBsdWdpbnMgewogICAgLy9pZCAnY29tLmFuZHJvaWQuYXBwbGljYXRpb24nIHZlcnNpb24gIiRhZ3BfdmVyc2lvbiIgYXBwbHkgZmFsc2UKICAgIC8vaWQgJ2NvbS5hbmRyb2lkLmxpYnJhcnknIHZlcnNpb24gIiRhZ3BfdmVyc2lvbiIgYXBwbHkgZmFsc2UKICAgIC8vaWQgJ29yZy5qZXRicmFpbnMua290bGluLmFuZHJvaWQnIHZlcnNpb24gIiRrb3RsaW5fdmVyc2lvbiIgYXBwbHkgZmFsc2UKICAgIC8vaWQgJ2NvbS5nb29nbGUuZGV2dG9vbHMua3NwJyB2ZXJzaW9uICIka290bGluX3ZlcnNpb24tJGtzcF92ZXJzaW9uIiBhcHBseSBmYWxzZQogICAgLy9pZCAiZGUudW5kZXJjb3VjaC5kb3dubG9hZCIgdmVyc2lvbiAiNS41LjAiIGFwcGx5IGZhbHNlCgogICAgYWxpYXMgbGlicy5wbHVnaW5zLmFuZHJvaWQuYXBwbGljYXRpb24gYXBwbHkgZmFsc2UKICAgIGFsaWFzIGxpYnMucGx1Z2lucy5hbmRyb2lkLmxpYnJhcnkgYXBwbHkgZmFsc2UKICAgIGFsaWFzIGxpYnMucGx1Z2lucy5rb3RsaW4uYW5kcm9pZCBhcHBseSBmYWxzZQogICAgYWxpYXMgbGlicy5wbHVnaW5zLmtvdGxpbi5jb21wb3NlIGFwcGx5IGZhbHNlCiAgICBhbGlhcyBsaWJzLnBsdWdpbnMua290bGluLnBhcmNlbGl6ZSBhcHBseSBmYWxzZQogICAgYWxpYXMgbGlicy5wbHVnaW5zLmtzcCBhcHBseSBmYWxzZQogICAgYWxpYXMgbGlicy5wbHVnaW5zLnJvb20gYXBwbHkgZmFsc2UKCiAgICBhbGlhcyBsaWJzLnBsdWdpbnMuZG93bmxvYWQgYXBwbHkgZmFsc2UKfQoKdGFza3MucmVnaXN0ZXIoJ2NsZWFuJywgRGVsZXRlKSB7CiAgICBkZWxldGUgcm9vdFByb2plY3QubGF5b3V0LmJ1aWxkRGlyZWN0b3J5Cn0K
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+
+buildscript {
+    ext{
+        compile_sdk_version = 36
+//        build_tool_version = '34.0.0'
+//        kotlin_version = '1.9.22'
+//        ksp_version = "1.0.17"
+//        agp_version = '8.2.2'
+//        agp_version = '8.2.2'
+//        media3_version = "1.2.1"
+//        splitties_version = '3.0.0'
+//        room_version = '2.6.1'
+    }
+}
+
+plugins {
+    //id 'com.android.application' version "$agp_version" apply false
+    //id 'com.android.library' version "$agp_version" apply false
+    //id 'org.jetbrains.kotlin.android' version "$kotlin_version" apply false
+    //id 'com.google.devtools.ksp' version "$kotlin_version-$ksp_version" apply false
+    //id "de.undercouch.download" version "5.5.0" apply false
+
+    alias libs.plugins.android.application apply false
+    alias libs.plugins.android.library apply false
+    alias libs.plugins.kotlin.android apply false
+    alias libs.plugins.kotlin.compose apply false
+    alias libs.plugins.kotlin.parcelize apply false
+    alias libs.plugins.ksp apply false
+    alias libs.plugins.room apply false
+
+    alias libs.plugins.download apply false
+}
+
+tasks.register('clean', Delete) {
+    delete rootProject.layout.buildDirectory
+}

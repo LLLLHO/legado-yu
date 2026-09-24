@@ -1,1 +1,52 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0U2FtZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgVGV4dFJlYWRlckNoYXB0ZXJJbmRleFRlc3QgewogICAgcHJpdmF0ZSBmdW4gY2hhcHRlcihpbmRleDogSW50LCB1cmw6IFN0cmluZywgdm9sdW1lOiBCb29sZWFuID0gZmFsc2UpID0KICAgICAgICBCb29rQ2hhcHRlcihib29rVXJsID0gIm9yaWdpbmFsLWJvb2siLCBpbmRleCA9IGluZGV4LCB1cmwgPSB1cmwsIHRpdGxlID0gIuebuOWQjOagh+mimCIsIGlzVm9sdW1lID0gdm9sdW1lKQoKICAgIEBUZXN0IGZ1biBgcmVwZWF0ZWQgdGl0bGVzIGFuZCB2b2x1bWUgZW50cmllcyBrZWVwIG9yaWdpbmFsIGRpcmVjdG9yeSBpZGVudGl0aWVzYCgpIHsKICAgICAgICB2YWwgdm9sdW1lID0gY2hhcHRlcigwLCAidm9sdW1lLTEiLCB0cnVlKQogICAgICAgIHZhbCBmaXJzdCA9IGNoYXB0ZXIoMSwgImh0dHBzOi8vc291cmNlL29uZSIpCiAgICAgICAgdmFsIHNlY29uZCA9IGNoYXB0ZXIoMiwgImh0dHBzOi8vc291cmNlL3R3byIpCiAgICAgICAgdmFsIGluZGV4ID0gVGV4dFJlYWRlckNoYXB0ZXJJbmRleChsaXN0T2Yodm9sdW1lLCBmaXJzdCwgc2Vjb25kKSkKICAgICAgICBhc3NlcnRTYW1lKHZvbHVtZSwgaW5kZXguY2hhcHRlcigwKSkKICAgICAgICBhc3NlcnRTYW1lKGZpcnN0LCBpbmRleC5jaGFwdGVyKDEpKQogICAgICAgIGFzc2VydFNhbWUoc2Vjb25kLCBpbmRleC5jaGFwdGVyKDIpKQogICAgICAgIGFzc2VydEVxdWFscygwLCBpbmRleC5yZXNvbHZlKDApKQogICAgICAgIGFzc2VydEVxdWFscygxLCBpbmRleC5hZGphY2VudCgwLCAxKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgaW5kZXguYWRqYWNlbnQoMSwgLTEpKQogICAgICAgIGFzc2VydE51bGwoaW5kZXguYWRqYWNlbnQoMCwgLTEpKQogICAgICAgIGFzc2VydE51bGwoaW5kZXguYWRqYWNlbnQoMiwgMSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBtaXNzaW5nIGV4cGxpY2l0IHRhcmdldCBpcyBub3QgcmVtYXBwZWQgYW5kIHNwYXJzZSBhZGphY2VuY3kgc3RheXMgb3JkZXJlZGAoKSB7CiAgICAgICAgdmFsIGluZGV4ID0gVGV4dFJlYWRlckNoYXB0ZXJJbmRleChsaXN0T2YoY2hhcHRlcig4LCAiZWlnaHQiKSwgY2hhcHRlcigyLCAidHdvIiksIGNoYXB0ZXIoNSwgImZpdmUiKSkpCiAgICAgICAgYXNzZXJ0TnVsbChpbmRleC5yZXNvbHZlKDQpKQogICAgICAgIGFzc2VydEVxdWFscyg1LCBpbmRleC5hZGphY2VudCgyLCAxKSkKICAgICAgICBhc3NlcnRFcXVhbHMoNSwgaW5kZXguYWRqYWNlbnQoOCwgLTEpKQogICAgICAgIGFzc2VydEVxdWFscygyLCBpbmRleC5hZGphY2VudCg0LCAtMSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDUsIGluZGV4LmFkamFjZW50KDQsIDEpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgcmVwbGFjZWQgb3IgZGVsZXRlZCB0YXJnZXQgcmVqZWN0cyBhbiBvYnNvbGV0ZSBmZXRjaCByZXN1bHRgKCkgewogICAgICAgIHZhbCBjdXJyZW50ID0gY2hhcHRlcigxLCAib2xkIikKICAgICAgICB2YWwgaW5kZXggPSBUZXh0UmVhZGVyQ2hhcHRlckluZGV4KGxpc3RPZihjdXJyZW50KSkKICAgICAgICBhc3NlcnRUcnVlKGluZGV4Lm1hdGNoZXMoMSwgY3VycmVudC5jb3B5KHRpdGxlID0gIuaUueWQjSIpKSkKICAgICAgICBhc3NlcnRGYWxzZShpbmRleC5tYXRjaGVzKDEsIGN1cnJlbnQuY29weSh1cmwgPSAicmVwbGFjZW1lbnQiKSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoaW5kZXgubWF0Y2hlcygxLCBjdXJyZW50LmNvcHkoYm9va1VybCA9ICJhbm90aGVyLWJvb2siKSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoaW5kZXgubWF0Y2hlcygxLCBudWxsKSkKICAgIH0KCiAgICBAVGVzdChleHBlY3RlZCA9IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBmdW4gYGR1cGxpY2F0ZSBjaGFwdGVyIGluZGljZXMgZmFpbCBpbnN0ZWFkIG9mIHNpbGVudGx5IG1lcmdpbmcgdGhlIGRpcmVjdG9yeWAoKSB7CiAgICAgICAgVGV4dFJlYWRlckNoYXB0ZXJJbmRleChsaXN0T2YoY2hhcHRlcigxLCAib25lIiksIGNoYXB0ZXIoMSwgInR3byIpKSkKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.direct
+
+import io.legado.app.data.entities.BookChapter
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertSame
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class TextReaderChapterIndexTest {
+    private fun chapter(index: Int, url: String, volume: Boolean = false) =
+        BookChapter(bookUrl = "original-book", index = index, url = url, title = "相同标题", isVolume = volume)
+
+    @Test fun `repeated titles and volume entries keep original directory identities`() {
+        val volume = chapter(0, "volume-1", true)
+        val first = chapter(1, "https://source/one")
+        val second = chapter(2, "https://source/two")
+        val index = TextReaderChapterIndex(listOf(volume, first, second))
+        assertSame(volume, index.chapter(0))
+        assertSame(first, index.chapter(1))
+        assertSame(second, index.chapter(2))
+        assertEquals(0, index.resolve(0))
+        assertEquals(1, index.adjacent(0, 1))
+        assertEquals(0, index.adjacent(1, -1))
+        assertNull(index.adjacent(0, -1))
+        assertNull(index.adjacent(2, 1))
+    }
+
+    @Test fun `missing explicit target is not remapped and sparse adjacency stays ordered`() {
+        val index = TextReaderChapterIndex(listOf(chapter(8, "eight"), chapter(2, "two"), chapter(5, "five")))
+        assertNull(index.resolve(4))
+        assertEquals(5, index.adjacent(2, 1))
+        assertEquals(5, index.adjacent(8, -1))
+        assertEquals(2, index.adjacent(4, -1))
+        assertEquals(5, index.adjacent(4, 1))
+    }
+
+    @Test fun `replaced or deleted target rejects an obsolete fetch result`() {
+        val current = chapter(1, "old")
+        val index = TextReaderChapterIndex(listOf(current))
+        assertTrue(index.matches(1, current.copy(title = "改名")))
+        assertFalse(index.matches(1, current.copy(url = "replacement")))
+        assertFalse(index.matches(1, current.copy(bookUrl = "another-book")))
+        assertFalse(index.matches(1, null))
+    }
+
+    @Test(expected = IllegalArgumentException::class)
+    fun `duplicate chapter indices fail instead of silently merging the directory`() {
+        TextReaderChapterIndex(listOf(chapter(1, "one"), chapter(1, "two")))
+    }
+}

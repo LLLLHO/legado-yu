@@ -1,1 +1,7 @@
-aW1wb3J0IHsgY3JlYXRlQXBwIH0gZnJvbSAndnVlJwppbXBvcnQgQXBwIGZyb20gJ0AvQXBwLnZ1ZScKaW1wb3J0IHNvdXJjZVJvdXRlciBmcm9tICdAL3JvdXRlci9zb3VyY2VSb3V0ZXInCmltcG9ydCBzdG9yZSBmcm9tICdAL3N0b3JlJwppbXBvcnQgJ2VsZW1lbnQtcGx1cy90aGVtZS1jaGFsay9kYXJrL2Nzcy12YXJzLmNzcycKCmNyZWF0ZUFwcChBcHApLnVzZShzdG9yZSkudXNlKHNvdXJjZVJvdXRlcikubW91bnQoJyNhcHAnKQo=
+import { createApp } from 'vue'
+import App from '@/App.vue'
+import sourceRouter from '@/router/sourceRouter'
+import store from '@/store'
+import 'element-plus/theme-chalk/dark/css-vars.css'
+
+createApp(App).use(store).use(sourceRouter).mount('#app')

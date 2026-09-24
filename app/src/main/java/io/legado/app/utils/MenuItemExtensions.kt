@@ -1,1 +1,11 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC52aWV3Lk1lbnVJdGVtCmltcG9ydCBhbmRyb2lkLndpZGdldC5JbWFnZUJ1dHRvbgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5EcmF3YWJsZVJlcwppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCgpmdW4gTWVudUl0ZW0uc2V0SWNvbkNvbXBhdChARHJhd2FibGVSZXMgaWNvblJlczogSW50KSB7CiAgICBzZXRJY29uKGljb25SZXMpCiAgICBhY3Rpb25WaWV3Py5maW5kVmlld0J5SWQ8SW1hZ2VCdXR0b24+KFIuaWQuaXRlbSk/LnNldEltYWdlRHJhd2FibGUoaWNvbikKfQo=
+package io.legado.app.utils
+
+import android.view.MenuItem
+import android.widget.ImageButton
+import androidx.annotation.DrawableRes
+import io.legado.app.R
+
+fun MenuItem.setIconCompat(@DrawableRes iconRes: Int) {
+    setIcon(iconRes)
+    actionView?.findViewById<ImageButton>(R.id.item)?.setImageDrawable(icon)
+}

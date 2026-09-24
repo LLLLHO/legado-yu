@@ -1,1 +1,524 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuc3RvcmFnZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWR4LmNvcmUubmV0LnRvVXJpCmltcG9ydCBhbmRyb2lkeC5kb2N1bWVudGZpbGUucHJvdmlkZXIuRG9jdW1lbnRGaWxlCmltcG9ydCBjb20uZ29vZ2xlLmdzb24uc3RyZWFtLkpzb25Xcml0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbi5Ob1N0YWNrVHJhY2VFeGNlcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5BcHBDbG91ZFN0b3JhZ2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5EaXJlY3RMaW5rVXBsb2FkCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZC5TM0NhcGFjaXR5RnVsbEV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuY2xvdWQuUzNDb250YWluZXJNYW5hZ2VyCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZC5DbG91ZFN0b3JhZ2VUeXBlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BZHZhbmNlZFRpdGxlUGFja2FnZU1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQnViYmxlUGFja2FnZU1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuTG9jYWxDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuUmVhZEJvb2tDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuVGhlbWVDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb3JvdXRpbmUuQ29yb3V0aW5lCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLkJvb2tDb3ZlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5BdXRvVGFzawppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5BdXRvVGFza0ltcG9ydAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJhc2VTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuSHR0cFRUUwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJzc1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5GaWxlVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5Mb2dVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5jb21wcmVzcy5aaXBVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5jcmVhdGVGb2xkZXJJZk5vdEV4aXN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5leHRlcm5hbEZpbGVzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uT2JqZWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldEZpbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0U2hhcmVkUHJlZmVyZW5jZXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaXNDb250ZW50U2NoZW1lCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLm5vcm1hbGl6ZUZpbGVOYW1lCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLm9wZW5PdXRwdXRTdHJlYW0KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMub3V0cHV0U3RyZWFtCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLndyaXRlVG9PdXRwdXRTdHJlYW0KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycy5JTwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmN1cnJlbnRDb3JvdXRpbmVDb250ZXh0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5lbnN1cmVBY3RpdmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zeW5jLk11dGV4CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3luYy53aXRoTG9jawppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5GaWxlSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5PdXRwdXRTdHJlYW1Xcml0ZXIKaW1wb3J0IGphdmEudGV4dC5TaW1wbGVEYXRlRm9ybWF0CmltcG9ydCBqYXZhLnV0aWwuRGF0ZQppbXBvcnQgamF2YS51dGlsLkxvY2FsZQppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGltZVVuaXQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5lZGl0CmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlZpZGVvUGxheS5WSURFT19QUkVGX05BTUUKCi8qKgogKiDlpIfku70KICovCm9iamVjdCBCYWNrdXAgewoKICAgIHZhbCBiYWNrdXBQYXRoOiBTdHJpbmcgYnkgbGF6eSB7CiAgICAgICAgYXBwQ3R4LmZpbGVzRGlyLmdldEZpbGUoImJhY2t1cCIpLmNyZWF0ZUZvbGRlcklmTm90RXhpc3QoKS5hYnNvbHV0ZVBhdGgKICAgIH0KICAgIHZhbCB6aXBGaWxlUGF0aCA9ICIke2FwcEN0eC5leHRlcm5hbEZpbGVzLmFic29sdXRlUGF0aH0ke0ZpbGUuc2VwYXJhdG9yfXRtcF9iYWNrdXAuemlwIgogICAgaW50ZXJuYWwgY29uc3QgdmFsIGJvb2tDaGFyYWN0ZXJzRmlsZU5hbWUgPSAiYm9va0NoYXJhY3RlcnMuanNvbiIKICAgIGludGVybmFsIGNvbnN0IHZhbCBib29rQ2hhcmFjdGVyUmVsYXRpb25zRmlsZU5hbWUgPSAiYm9va0NoYXJhY3RlclJlbGF0aW9ucy5qc29uIgogICAgaW50ZXJuYWwgY29uc3QgdmFsIGJvb2tDaGFyYWN0ZXJBdmF0YXJzRGlyTmFtZSA9ICJib29rQ2hhcmFjdGVyQXZhdGFycyIKICAgIGludGVybmFsIGNvbnN0IHZhbCBhZHZhbmNlZFRpdGxlUGFja2FnZXNEaXJOYW1lID0gImFkdmFuY2VkVGl0bGVQYWNrYWdlcyIKICAgIGludGVybmFsIGNvbnN0IHZhbCBidWJibGVQYWNrYWdlc0Rpck5hbWUgPSAiYnViYmxlUGFja2FnZXMiCgogICAgcHJpdmF0ZSBjb25zdCB2YWwgVEFHID0gIkJhY2t1cCIKCiAgICBwcml2YXRlIHZhbCBtdXRleCA9IE11dGV4KCkKCiAgICBwcml2YXRlIHZhbCBiYWNrdXBGaWxlTmFtZXMgYnkgbGF6eSB7CiAgICAgICAgYXJyYXlPZigKICAgICAgICAgICAgImJvb2tzaGVsZi5qc29uIiwKICAgICAgICAgICAgImJvb2ttYXJrLmpzb24iLAogICAgICAgICAgICAiYm9va0dyb3VwLmpzb24iLAogICAgICAgICAgICAiYm9va1NvdXJjZS5qc29uIiwKICAgICAgICAgICAgInJzc1NvdXJjZXMuanNvbiIsCiAgICAgICAgICAgICJyc3NTdGFyLmpzb24iLAogICAgICAgICAgICAicmVwbGFjZVJ1bGUuanNvbiIsCiAgICAgICAgICAgICJyZWFkUmVjb3JkLmpzb24iLAogICAgICAgICAgICAic2VhcmNoSGlzdG9yeS5qc29uIiwKICAgICAgICAgICAgInNvdXJjZVN1Yi5qc29uIiwKICAgICAgICAgICAgInR4dFRvY1J1bGUuanNvbiIsCiAgICAgICAgICAgICJodHRwVFRTLmpzb24iLAogICAgICAgICAgICAia2V5Ym9hcmRBc3Npc3RzLmpzb24iLAogICAgICAgICAgICAiZGljdFJ1bGUuanNvbiIsCiAgICAgICAgICAgIGJvb2tDaGFyYWN0ZXJzRmlsZU5hbWUsCiAgICAgICAgICAgIGJvb2tDaGFyYWN0ZXJSZWxhdGlvbnNGaWxlTmFtZSwKICAgICAgICAgICAgInNlcnZlcnMuanNvbiIsCiAgICAgICAgICAgICJhdXRvVGFzay5qc29uIiwKICAgICAgICAgICAgRGlyZWN0TGlua1VwbG9hZC5ydWxlRmlsZU5hbWUsCiAgICAgICAgICAgIFJlYWRCb29rQ29uZmlnLmNvbmZpZ0ZpbGVOYW1lLAogICAgICAgICAgICBSZWFkQm9va0NvbmZpZy5zaGFyZUNvbmZpZ0ZpbGVOYW1lLAogICAgICAgICAgICBSZWFkQm9va0NvbmZpZy5lcHViQ29uZmlnRmlsZU5hbWUsCiAgICAgICAgICAgIFJlYWRCb29rQ29uZmlnLmVwdWJTaGFyZUNvbmZpZ0ZpbGVOYW1lLAogICAgICAgICAgICBUaGVtZUNvbmZpZy5jb25maWdGaWxlTmFtZSwKICAgICAgICAgICAgQm9va0NvdmVyLmNvbmZpZ0ZpbGVOYW1lLAogICAgICAgICAgICAic291cmNlUnVudGltZS5qc29uIiwKICAgICAgICAgICAgImNvbmZpZy54bWwiLAogICAgICAgICAgICAidmlkZW9Db25maWcueG1sIgogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXROb3daaXBGaWxlTmFtZSgpOiBTdHJpbmcgewogICAgICAgIHZhbCBiYWNrdXBEYXRlID0gU2ltcGxlRGF0ZUZvcm1hdCgieXl5eS1NTS1kZCIsIExvY2FsZS5nZXREZWZhdWx0KCkpCiAgICAgICAgICAgIC5mb3JtYXQoRGF0ZShTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSkpCiAgICAgICAgdmFsIGRldmljZU5hbWUgPSBBcHBDb25maWcud2ViRGF2RGV2aWNlTmFtZQogICAgICAgIHJldHVybiBpZiAoZGV2aWNlTmFtZT8uaXNOb3RCbGFuaygpID09IHRydWUpIHsKICAgICAgICAgICAgImJhY2t1cCR7YmFja3VwRGF0ZX0tJHtkZXZpY2VOYW1lfS56aXAiCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgImJhY2t1cCR7YmFja3VwRGF0ZX0uemlwIgogICAgICAgIH0ubm9ybWFsaXplRmlsZU5hbWUoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNob3VsZEJhY2t1cCgpOiBCb29sZWFuIHsKICAgICAgICB2YWwgbGFzdEJhY2t1cCA9IExvY2FsQ29uZmlnLmxhc3RCYWNrdXAKICAgICAgICByZXR1cm4gbGFzdEJhY2t1cCArIFRpbWVVbml0LkRBWVMudG9NaWxsaXMoMSkgPCBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgfQoKICAgIGZ1biBhdXRvQmFjayhjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgdmFsIGFwcENvbnRleHQgPSBjb250ZXh0LmFwcGxpY2F0aW9uQ29udGV4dCA/OiBjb250ZXh0CiAgICAgICAgQ29yb3V0aW5lLmFzeW5jIHsKICAgICAgICAgICAgaWYgKHNob3VsZEJhY2t1cCgpKSB7CiAgICAgICAgICAgICAgICBMb2dVdGlscy5kKFRBRywgImF1dG8gYmFja3VwIGRlbGF5ZWQgZm9yIGZvcmVncm91bmQgZmlyc3QgZnJhbWUiKQogICAgICAgICAgICAgICAgZGVsYXkoNTAwMCkKICAgICAgICAgICAgfQogICAgICAgICAgICBtdXRleC53aXRoTG9jayB7CiAgICAgICAgICAgICAgICBpZiAoc2hvdWxkQmFja3VwKCkpIHsKICAgICAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCLoh6rliqjlpIfku73op6blj5EiKQogICAgICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoIkF1dG8gYmFja3VwIHRyaWdnZXIiKQogICAgICAgICAgICAgICAgICAgIExvZ1V0aWxzLmQoVEFHLCAiYXV0byBiYWNrdXAgdHJpZ2dlciIpCiAgICAgICAgICAgICAgICAgICAgYmFja3VwKGFwcENvbnRleHQsIEFwcENvbmZpZy5iYWNrdXBQYXRoKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCLoh6rliqjlpIfku73ot7Pov4c6IOS7iuaXpeW3suWkh+S7vSIpCiAgICAgICAgICAgICAgICAgICAgQXBwTG9nLnB1dCgiQXV0byBiYWNrdXAgc2tpcHBlZDogYWxyZWFkeSBiYWNrZWQgdXAgdG9kYXkiKQogICAgICAgICAgICAgICAgICAgIExvZ1V0aWxzLmQoVEFHLCAiYXV0byBiYWNrdXAgc2tpcHBlZCBieSBpbnRlcnZhbCIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICBBcHBMb2cucHV0KCLoh6rliqjlpIfku73lpLHotKVcbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iLCBpdCkKICAgICAgICB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gYmFja3VwTG9ja2VkKAogICAgICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICAgICAgcGF0aDogU3RyaW5nPywKICAgICAgICB1cGxvYWRDbG91ZDogQm9vbGVhbiA9IHRydWUsCiAgICAgICAgdXBsb2FkV2ViRGF2RmFsbGJhY2s6IEJvb2xlYW4gPSBmYWxzZQogICAgKSB7CiAgICAgICAgbXV0ZXgud2l0aExvY2sgewogICAgICAgICAgICB3aXRoQ29udGV4dChJTykgewogICAgICAgICAgICAgICAgYmFja3VwKGNvbnRleHQsIHBhdGgsIHVwbG9hZENsb3VkLCB1cGxvYWRXZWJEYXZGYWxsYmFjaykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGJhY2t1cCgKICAgICAgICBjb250ZXh0OiBDb250ZXh0LAogICAgICAgIHBhdGg6IFN0cmluZz8sCiAgICAgICAgdXBsb2FkQ2xvdWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgICAgIHVwbG9hZFdlYkRhdkZhbGxiYWNrOiBCb29sZWFuID0gZmFsc2UKICAgICkgewogICAgICAgIExvZ1V0aWxzLmQoVEFHLCAi5byA5aeL5aSH5Lu9IHBhdGg6JHBhdGgiKQogICAgICAgIHZhbCBhZXMgPSBCYWNrdXBBRVMoKQogICAgICAgIEZpbGVVdGlscy5kZWxldGUoYmFja3VwUGF0aCkKICAgICAgICB3cml0ZUJvb2tzaGVsZlRvSnNvbihiYWNrdXBQYXRoKQogICAgICAgIHdyaXRlTGlzdFRvSnNvbihhcHBEYi5ib29rbWFya0Rhby5hbGwsICJib29rbWFyay5qc29uIiwgYmFja3VwUGF0aCkKICAgICAgICB3cml0ZUxpc3RUb0pzb24oYXBwRGIuYm9va0dyb3VwRGFvLmFsbCwgImJvb2tHcm91cC5qc29uIiwgYmFja3VwUGF0aCkKICAgICAgICB3cml0ZUxpc3RUb0pzb24oYXBwRGIuYm9va1NvdXJjZURhby5hbGwsICJib29rU291cmNlLmpzb24iLCBiYWNrdXBQYXRoKQogICAgICAgIHdyaXRlTGlzdFRvSnNvbihhcHBEYi5yc3NTb3VyY2VEYW8uYWxsLCAicnNzU291cmNlcy5qc29uIiwgYmFja3VwUGF0aCkKICAgICAgICB3cml0ZUxpc3RUb0pzb24oYXBwRGIucnNzU3RhckRhby5hbGwsICJyc3NTdGFyLmpzb24iLCBiYWNrdXBQYXRoKQogICAgICAgIHdyaXRlTGlzdFRvSnNvbihhcHBEYi5yZXBsYWNlUnVsZURhby5hbGwsICJyZXBsYWNlUnVsZS5qc29uIiwgYmFja3VwUGF0aCkKICAgICAgICB3cml0ZUxpc3RUb0pzb24oYXBwRGIucmVhZFJlY29yZERhby5hbGwsICJyZWFkUmVjb3JkLmpzb24iLCBiYWNrdXBQYXRoKQogICAgICAgIHdyaXRlTGlzdFRvSnNvbihhcHBEYi5zZWFyY2hLZXl3b3JkRGFvLmFsbCwgInNlYXJjaEhpc3RvcnkuanNvbiIsIGJhY2t1cFBhdGgpCiAgICAgICAgd3JpdGVMaXN0VG9Kc29uKGFwcERiLnJ1bGVTdWJEYW8uYWxsLCAic291cmNlU3ViLmpzb24iLCBiYWNrdXBQYXRoKQogICAgICAgIHdyaXRlTGlzdFRvSnNvbihhcHBEYi50eHRUb2NSdWxlRGFvLmFsbCwgInR4dFRvY1J1bGUuanNvbiIsIGJhY2t1cFBhdGgpCiAgICAgICAgd3JpdGVMaXN0VG9Kc29uKGFwcERiLmh0dHBUVFNEYW8uYWxsLCAiaHR0cFRUUy5qc29uIiwgYmFja3VwUGF0aCkKICAgICAgICB3cml0ZUxpc3RUb0pzb24oYXBwRGIua2V5Ym9hcmRBc3Npc3RzRGFvLmFsbCwgImtleWJvYXJkQXNzaXN0cy5qc29uIiwgYmFja3VwUGF0aCkKICAgICAgICB3cml0ZUxpc3RUb0pzb24oYXBwRGIuZGljdFJ1bGVEYW8uYWxsLCAiZGljdFJ1bGUuanNvbiIsIGJhY2t1cFBhdGgpCiAgICAgICAgd3JpdGVMaXN0VG9Kc29uKGFwcERiLmJvb2tDaGFyYWN0ZXJEYW8uYWxsQ2hhcmFjdGVycygpLCBib29rQ2hhcmFjdGVyc0ZpbGVOYW1lLCBiYWNrdXBQYXRoKQogICAgICAgIHdyaXRlTGlzdFRvSnNvbihhcHBEYi5ib29rQ2hhcmFjdGVyRGFvLmFsbFJlbGF0aW9ucygpLCBib29rQ2hhcmFjdGVyUmVsYXRpb25zRmlsZU5hbWUsIGJhY2t1cFBhdGgpCiAgICAgICAgQXV0b1Rhc2suYWxsKCkudGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0/LmxldCB7IHJ1bGVzIC0+CiAgICAgICAgICAgIEZpbGVVdGlscy5jcmVhdGVGaWxlSWZOb3RFeGlzdChiYWNrdXBQYXRoICsgRmlsZS5zZXBhcmF0b3IgKyAiYXV0b1Rhc2suanNvbiIpCiAgICAgICAgICAgICAgICAud3JpdGVUZXh0KEF1dG9UYXNrSW1wb3J0LmV4cG9ydEpzb24ocnVsZXMpLCBDaGFyc2V0cy5VVEZfOCkKICAgICAgICB9CiAgICAgICAgZXhwb3J0Qm9va0NoYXJhY3RlckF2YXRhcnMoKQogICAgICAgIGV4cG9ydFZpc3VhbFJlc291cmNlUGFja2FnZXMoKQogICAgICAgIEdTT04udG9Kc29uKGFwcERiLnNlcnZlckRhby5hbGwpLmxldCB7IGpzb24gLT4KICAgICAgICAgICAgYWVzLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIGVuY3J5cHRCYXNlNjQoanNvbikKICAgICAgICAgICAgfS5nZXRPckRlZmF1bHQoanNvbikubGV0IHsKICAgICAgICAgICAgICAgIEZpbGVVdGlscy5jcmVhdGVGaWxlSWZOb3RFeGlzdChiYWNrdXBQYXRoICsgRmlsZS5zZXBhcmF0b3IgKyAic2VydmVycy5qc29uIikKICAgICAgICAgICAgICAgICAgICAud3JpdGVUZXh0KGl0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICBSZWFkQm9va0NvbmZpZy5iYWNrdXBMYXlvdXRGaWxlcygpLmZvckVhY2ggeyAobmFtZSwganNvbikgLT4KICAgICAgICAgICAgRmlsZVV0aWxzLmNyZWF0ZUZpbGVJZk5vdEV4aXN0KGJhY2t1cFBhdGggKyBGaWxlLnNlcGFyYXRvciArIG5hbWUpLndyaXRlVGV4dChqc29uKQogICAgICAgIH0KICAgICAgICBHU09OLnRvSnNvbihUaGVtZUNvbmZpZy5jb25maWdMaXN0KS5sZXQgewogICAgICAgICAgICBGaWxlVXRpbHMuY3JlYXRlRmlsZUlmTm90RXhpc3QoYmFja3VwUGF0aCArIEZpbGUuc2VwYXJhdG9yICsgVGhlbWVDb25maWcuY29uZmlnRmlsZU5hbWUpCiAgICAgICAgICAgICAgICAud3JpdGVUZXh0KGl0KQogICAgICAgIH0KICAgICAgICBEaXJlY3RMaW5rVXBsb2FkLmdldENvbmZpZygpPy5sZXQgeyBydWxlIC0+CiAgICAgICAgICAgIERpcmVjdExpbmtVcGxvYWQuZW5jb2RlUnVsZShydWxlKQogICAgICAgICAgICAgICAgLm9uU3VjY2VzcyB7IGpzb24gLT4KICAgICAgICAgICAgICAgICAgICBGaWxlVXRpbHMuY3JlYXRlRmlsZUlmTm90RXhpc3QoCiAgICAgICAgICAgICAgICAgICAgICAgIGJhY2t1cFBhdGggKyBGaWxlLnNlcGFyYXRvciArIERpcmVjdExpbmtVcGxvYWQucnVsZUZpbGVOYW1lCiAgICAgICAgICAgICAgICAgICAgKS53cml0ZVRleHQoanNvbikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC5vbkZhaWx1cmUgeyBBcHBMb2cucHV0KCLlpIfku73nm7Tpk77kuIrkvKDop4TliJnlpLHotKUiLCBpdCkgfQogICAgICAgIH0KICAgICAgICBCb29rQ292ZXIuZ2V0Q29uZmlnKCk/LmxldCB7CiAgICAgICAgICAgIEZpbGVVdGlscy5jcmVhdGVGaWxlSWZOb3RFeGlzdChiYWNrdXBQYXRoICsgRmlsZS5zZXBhcmF0b3IgKyBCb29rQ292ZXIuY29uZmlnRmlsZU5hbWUpCiAgICAgICAgICAgICAgICAud3JpdGVUZXh0KEdTT04udG9Kc29uKGl0KSkKICAgICAgICB9CiAgICAgICAgZXhwb3J0U291cmNlUnVudGltZSgpCiAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgIGFwcEN0eC5nZXRTaGFyZWRQcmVmZXJlbmNlcyhiYWNrdXBQYXRoLCAiY29uZmlnIik/LmxldCB7IHNwIC0+CiAgICAgICAgICAgIHZhbCBlZGl0ID0gc3AuZWRpdCgpCiAgICAgICAgICAgIGFwcEN0eC5kZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMuYWxsLmZvckVhY2ggeyAoa2V5LCB2YWx1ZSkgLT4KICAgICAgICAgICAgICAgIGlmIChCYWNrdXBDb25maWcua2V5SXNOb3RJZ25vcmUoa2V5KSkgewogICAgICAgICAgICAgICAgICAgIHdoZW4gKGtleSkgewogICAgICAgICAgICAgICAgICAgICAgICBQcmVmZXJLZXkud2ViRGF2UGFzc3dvcmQsIFByZWZlcktleS5zM1NlY3JldEtleSwgUHJlZmVyS2V5LnMzU2Vzc2lvblRva2VuIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVkaXQucHV0U3RyaW5nKGtleSwgYWVzLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbmNyeXB0QmFzZTY0KHZhbHVlLnRvU3RyaW5nKCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LmdldE9yRGVmYXVsdCh2YWx1ZS50b1N0cmluZygpKSkKICAgICAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAgICAgUHJlZmVyS2V5LnMzQ29udGFpbmVycyAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlZGl0LnB1dFN0cmluZyhrZXksIFMzQ29udGFpbmVyTWFuYWdlci50b0VuY3J5cHRlZEJhY2t1cEpzb24oYWVzKSA/OiB2YWx1ZS50b1N0cmluZygpKQogICAgICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IHdoZW4gKHZhbHVlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpcyBJbnQgLT4gZWRpdC5wdXRJbnQoa2V5LCB2YWx1ZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlzIEJvb2xlYW4gLT4gZWRpdC5wdXRCb29sZWFuKGtleSwgdmFsdWUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpcyBMb25nIC0+IGVkaXQucHV0TG9uZyhrZXksIHZhbHVlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaXMgRmxvYXQgLT4gZWRpdC5wdXRGbG9hdChrZXksIHZhbHVlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaXMgU3RyaW5nIC0+IGVkaXQucHV0U3RyaW5nKGtleSwgdmFsdWUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpcyBTZXQ8Kj4gLT4gZWRpdC5wdXRTdHJpbmdTZXQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlLm1hcE5vdE51bGwgeyBpdD8udG9TdHJpbmcoKSB9LnRvU2V0KCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBlZGl0LmNvbW1pdCgpCiAgICAgICAgfQogICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICBhcHBDdHguZ2V0U2hhcmVkUHJlZmVyZW5jZXMoYmFja3VwUGF0aCwgInZpZGVvQ29uZmlnIik/LmxldCB7IHNwIC0+CiAgICAgICAgICAgIHNwLmVkaXQoY29tbWl0ID0gdHJ1ZSkgewogICAgICAgICAgICAgICAgYXBwQ3R4LmdldFNoYXJlZFByZWZlcmVuY2VzKFZJREVPX1BSRUZfTkFNRSwgQ29udGV4dC5NT0RFX1BSSVZBVEUpLmFsbC5mb3JFYWNoIHsgKGtleSwgdmFsdWUpIC0+CiAgICAgICAgICAgICAgICAgICAgd2hlbiAodmFsdWUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgaXMgSW50IC0+IHB1dEludChrZXksIHZhbHVlKQogICAgICAgICAgICAgICAgICAgICAgICBpcyBCb29sZWFuIC0+IHB1dEJvb2xlYW4oa2V5LCB2YWx1ZSkKICAgICAgICAgICAgICAgICAgICAgICAgaXMgTG9uZyAtPiBwdXRMb25nKGtleSwgdmFsdWUpCiAgICAgICAgICAgICAgICAgICAgICAgIGlzIEZsb2F0IC0+IHB1dEZsb2F0KGtleSwgdmFsdWUpCiAgICAgICAgICAgICAgICAgICAgICAgIGlzIFN0cmluZyAtPiBwdXRTdHJpbmcoa2V5LCB2YWx1ZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgIHZhbCB6aXBGaWxlTmFtZSA9IGdldE5vd1ppcEZpbGVOYW1lKCkKICAgICAgICB2YWwgcGF0aHMgPSBhcnJheUxpc3RPZigqYmFja3VwRmlsZU5hbWVzKQogICAgICAgIGZvciAoaSBpbiAwIHVudGlsIHBhdGhzLnNpemUpIHsKICAgICAgICAgICAgcGF0aHNbaV0gPSBiYWNrdXBQYXRoICsgRmlsZS5zZXBhcmF0b3IgKyBwYXRoc1tpXQogICAgICAgIH0KICAgICAgICBGaWxlKGJhY2t1cFBhdGgsIGJvb2tDaGFyYWN0ZXJBdmF0YXJzRGlyTmFtZSkudGFrZUlmIHsgaXQuZXhpc3RzKCkgfT8ubGV0IHsgcGF0aHMuYWRkKGl0LmFic29sdXRlUGF0aCkgfQogICAgICAgIEZpbGUoYmFja3VwUGF0aCwgYWR2YW5jZWRUaXRsZVBhY2thZ2VzRGlyTmFtZSkudGFrZUlmIHsgaXQuZXhpc3RzKCkgfT8ubGV0IHsgcGF0aHMuYWRkKGl0LmFic29sdXRlUGF0aCkgfQogICAgICAgIEZpbGUoYmFja3VwUGF0aCwgYnViYmxlUGFja2FnZXNEaXJOYW1lKS50YWtlSWYgeyBpdC5leGlzdHMoKSB9Py5sZXQgeyBwYXRocy5hZGQoaXQuYWJzb2x1dGVQYXRoKSB9CiAgICAgICAgRmlsZShiYWNrdXBQYXRoLCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQuSGlnaGxpZ2h0UnVsZXMuQkFDS1VQX0RJUikKICAgICAgICAgICAgLnRha2VJZiB7IGl0LmV4aXN0cygpIH0/LmxldCB7IHBhdGhzLmFkZChpdC5hYnNvbHV0ZVBhdGgpIH0KICAgICAgICBGaWxlKGJhY2t1cFBhdGgsIGlvLmxlZ2Fkby5hcHAuaGVscC5yZWFkZXIuUmVhZGVyQXNzZXRzLkJBQ0tVUF9ESVIpCiAgICAgICAgICAgIC50YWtlSWYgeyBpdC5leGlzdHMoKSB9Py5sZXQgeyBwYXRocy5hZGQoaXQuYWJzb2x1dGVQYXRoKSB9CiAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZSh6aXBGaWxlUGF0aCkKICAgICAgICBGaWxlVXRpbHMuZGVsZXRlKHppcEZpbGVQYXRoLnJlcGxhY2UoInRtcF8iLCAiIikpCiAgICAgICAgdmFsIGJhY2t1cEZpbGVOYW1lID0gaWYgKEFwcENvbmZpZy5vbmx5TGF0ZXN0QmFja3VwKSB7CiAgICAgICAgICAgICJiYWNrdXAuemlwIgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHppcEZpbGVOYW1lCiAgICAgICAgfQogICAgICAgIHZhciBiYWNrdXBTdWNjZXNzID0gZmFsc2UKICAgICAgICBpZiAoWmlwVXRpbHMuemlwRmlsZXMocGF0aHMsIHppcEZpbGVQYXRoKSkgewogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIHBhdGguaXNOdWxsT3JCbGFuaygpIC0+IHsKICAgICAgICAgICAgICAgICAgICBjb3B5QmFja3VwKGNvbnRleHQuZ2V0RXh0ZXJuYWxGaWxlc0RpcihudWxsKSEhLCBiYWNrdXBGaWxlTmFtZSkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBwYXRoLmlzQ29udGVudFNjaGVtZSgpIC0+IHsKICAgICAgICAgICAgICAgICAgICBjb3B5QmFja3VwKGNvbnRleHQsIHBhdGgudG9VcmkoKSwgYmFja3VwRmlsZU5hbWUpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgZWxzZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgY29weUJhY2t1cChGaWxlKHBhdGgpLCBiYWNrdXBGaWxlTmFtZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAodXBsb2FkQ2xvdWQpIHsKICAgICAgICAgICAgICAgIHZhbCBjbG91ZFR5cGUgPSBpZiAodXBsb2FkV2ViRGF2RmFsbGJhY2spIENsb3VkU3RvcmFnZVR5cGUuV0VCREFWIGVsc2UgQXBwQ2xvdWRTdG9yYWdlLnR5cGUKICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoIlVwbG9hZCBjbG91ZCBiYWNrdXA6ICR7Y2xvdWRUeXBlLm5hbWV9ICR6aXBGaWxlTmFtZSIpCiAgICAgICAgICAgICAgICBpZiAodXBsb2FkV2ViRGF2RmFsbGJhY2spIHsKICAgICAgICAgICAgICAgICAgICBBcHBDbG91ZFN0b3JhZ2UuYmFja3VwVG9XZWJEYXYoemlwRmlsZU5hbWUpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIEFwcENsb3VkU3RvcmFnZS5iYWNrdXAoemlwRmlsZU5hbWUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCJDbG91ZCBiYWNrdXAgZmluaXNoZWQ6ICR7Y2xvdWRUeXBlLm5hbWV9ICR6aXBGaWxlTmFtZSIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYmFja3VwU3VjY2VzcyA9IHRydWUKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuWIm+W7uuWkh+S7veWOi+e8qeWMheWksei0pSIpCiAgICAgICAgfQogICAgICAgIGlmIChiYWNrdXBTdWNjZXNzKSB7CiAgICAgICAgICAgIExvY2FsQ29uZmlnLmxhc3RCYWNrdXAgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgICAgICAgICBMb2dVdGlscy5kKFRBRywgIuWkh+S7veWujOaIkCIpCiAgICAgICAgfQogICAgICAgIEZpbGVVdGlscy5kZWxldGUoYmFja3VwUGF0aCkKICAgICAgICBGaWxlVXRpbHMuZGVsZXRlKHppcEZpbGVQYXRoKQogICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICBSZWFkQm9va0NvbmZpZy5nZXRBbGxQaWNCZ1N0cigpLm1hcCB7CiAgICAgICAgICAgIGlmIChpdC5jb250YWlucyhGaWxlLnNlcGFyYXRvcikpIHsKICAgICAgICAgICAgICAgIEZpbGUoaXQpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBhcHBDdHguZXh0ZXJuYWxGaWxlcy5nZXRGaWxlKCJiZyIsIGl0KQogICAgICAgICAgICB9CiAgICAgICAgfS5sZXQgewogICAgICAgICAgICBBcHBDbG91ZFN0b3JhZ2UudXBCZ3MoaXQudG9UeXBlZEFycmF5KCkpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGV4cG9ydFNvdXJjZVJ1bnRpbWUoKSB7CiAgICAgICAgaWYgKEJhY2t1cENvbmZpZy5pZ25vcmVTb3VyY2VSdW50aW1lKSByZXR1cm4KICAgICAgICB2YWwgc291cmNlQ2FjaGVzID0gYXBwRGIuY2FjaGVEYW8uZ2V0U291cmNlUnVudGltZUNhY2hlcygpCiAgICAgICAgdmFsIGl0ZW1zID0gYXJyYXlMaXN0T2Y8U291cmNlUnVudGltZUJhY2t1cEl0ZW0+KCkKICAgICAgICBhcHBEYi5ib29rU291cmNlRGFvLmFsbC5mb3JFYWNoIHsgc291cmNlIC0+CiAgICAgICAgICAgIGJ1aWxkU291cmNlUnVudGltZUl0ZW0oImJvb2tTb3VyY2UiLCBzb3VyY2UsIHNvdXJjZUNhY2hlcyk/LmxldChpdGVtczo6YWRkKQogICAgICAgIH0KICAgICAgICBhcHBEYi5yc3NTb3VyY2VEYW8uYWxsLmZvckVhY2ggeyBzb3VyY2UgLT4KICAgICAgICAgICAgYnVpbGRTb3VyY2VSdW50aW1lSXRlbSgicnNzU291cmNlIiwgc291cmNlLCBzb3VyY2VDYWNoZXMpPy5sZXQoaXRlbXM6OmFkZCkKICAgICAgICB9CiAgICAgICAgYXBwRGIuaHR0cFRUU0Rhby5hbGwuZm9yRWFjaCB7IHNvdXJjZSAtPgogICAgICAgICAgICBidWlsZFNvdXJjZVJ1bnRpbWVJdGVtKCJodHRwVHRzIiwgc291cmNlLCBzb3VyY2VDYWNoZXMpPy5sZXQoaXRlbXM6OmFkZCkKICAgICAgICB9CiAgICAgICAgaWYgKGl0ZW1zLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICBGaWxlVXRpbHMuY3JlYXRlRmlsZUlmTm90RXhpc3QoYmFja3VwUGF0aCArIEZpbGUuc2VwYXJhdG9yICsgInNvdXJjZVJ1bnRpbWUuanNvbiIpCiAgICAgICAgICAgICAgICAud3JpdGVUZXh0KEdTT04udG9Kc29uKFNvdXJjZVJ1bnRpbWVCYWNrdXAoaXRlbXMgPSBpdGVtcykpKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBidWlsZFNvdXJjZVJ1bnRpbWVJdGVtKAogICAgICAgIHNvdXJjZVR5cGU6IFN0cmluZywKICAgICAgICBzb3VyY2U6IEJhc2VTb3VyY2UsCiAgICAgICAgc291cmNlQ2FjaGVzOiBMaXN0PGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5DYWNoZT4KICAgICk6IFNvdXJjZVJ1bnRpbWVCYWNrdXBJdGVtPyB7CiAgICAgICAgdmFsIGxvZ2luSW5mbyA9IHNvdXJjZS5nZXRMb2dpbkluZm8oKT8ubGV0IHsgcmF3IC0+CiAgICAgICAgICAgIEdTT04uZnJvbUpzb25PYmplY3Q8SGFzaE1hcDxTdHJpbmcsIFN0cmluZz4+KHJhdykuZ2V0T3JOdWxsKCk/LnRvTWFwKCkKICAgICAgICB9CiAgICAgICAgdmFsIHNvdXJjZVZhcmlhYmxlID0gc291cmNlLmdldFZhcmlhYmxlKCkudGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICB2YWwgc291cmNlVmFsdWVzID0gc291cmNlQ2FjaGVzCiAgICAgICAgICAgIC5hc1NlcXVlbmNlKCkKICAgICAgICAgICAgLmZpbHRlciB7IGl0LmtleS5zdGFydHNXaXRoKCJ2XyR7c291cmNlLmdldEtleSgpfV8iKSB9CiAgICAgICAgICAgIC5tYXBOb3ROdWxsIHsgY2FjaGUgLT4KICAgICAgICAgICAgICAgIGNhY2hlLnZhbHVlPy5sZXQgeyB2YWx1ZSAtPgogICAgICAgICAgICAgICAgICAgIGNhY2hlLmtleS5yZW1vdmVQcmVmaXgoInZfJHtzb3VyY2UuZ2V0S2V5KCl9XyIpIHRvIHZhbHVlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgLnRvTWFwKGxpbmtlZE1hcE9mKCkpCiAgICAgICAgaWYgKGxvZ2luSW5mbyA9PSBudWxsICYmIHNvdXJjZVZhcmlhYmxlID09IG51bGwgJiYgc291cmNlVmFsdWVzLmlzRW1wdHkoKSkgewogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgICByZXR1cm4gU291cmNlUnVudGltZUJhY2t1cEl0ZW0oCiAgICAgICAgICAgIHNvdXJjZVR5cGUgPSBzb3VyY2VUeXBlLAogICAgICAgICAgICBzb3VyY2VLZXkgPSBzb3VyY2UuZ2V0S2V5KCksCiAgICAgICAgICAgIGxvZ2luSW5mbyA9IGxvZ2luSW5mbywKICAgICAgICAgICAgc291cmNlVmFyaWFibGUgPSBzb3VyY2VWYXJpYWJsZSwKICAgICAgICAgICAgc291cmNlVmFsdWVzID0gc291cmNlVmFsdWVzCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGV4cG9ydEJvb2tDaGFyYWN0ZXJBdmF0YXJzKCkgewogICAgICAgIHZhbCBzb3VyY2VEaXIgPSBhcHBDdHguZXh0ZXJuYWxGaWxlcy5nZXRGaWxlKCJib29rQ2hhcmFjdGVycyIsICJhdmF0YXJzIikKICAgICAgICBpZiAoIXNvdXJjZURpci5leGlzdHMoKSB8fCAhc291cmNlRGlyLmlzRGlyZWN0b3J5KSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgdGFyZ2V0RGlyID0gRmlsZShiYWNrdXBQYXRoLCBib29rQ2hhcmFjdGVyQXZhdGFyc0Rpck5hbWUpCiAgICAgICAgc291cmNlRGlyLmxpc3RGaWxlcygpPy50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfSA/OiByZXR1cm4KICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBjb3B5RGlyKHNvdXJjZURpciwgdGFyZ2V0RGlyKQogICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgQXBwTG9nLnB1dCgi5aSH5Lu96KeS6Imy5aS05YOP5Ye66ZSZXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGV4cG9ydFZpc3VhbFJlc291cmNlUGFja2FnZXMoKSB7CiAgICAgICAgaW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRlci5SZWFkZXJBc3NldHMuc3RvcmUuYmFja3VwVG8oCiAgICAgICAgICAgIEZpbGUoYmFja3VwUGF0aCwgaW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRlci5SZWFkZXJBc3NldHMuQkFDS1VQX0RJUikKICAgICAgICApCiAgICAgICAgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suaGlnaGxpZ2h0LkhpZ2hsaWdodFJ1bGVzLnN0b3JlLmJhY2t1cFRvKAogICAgICAgICAgICBGaWxlKGJhY2t1cFBhdGgsIGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmhpZ2hsaWdodC5IaWdobGlnaHRSdWxlcy5CQUNLVVBfRElSKQogICAgICAgICkKICAgICAgICBBZHZhbmNlZFRpdGxlUGFja2FnZU1hbmFnZXIuZXhwb3J0UGFja2FnZXNUbygKICAgICAgICAgICAgRmlsZShiYWNrdXBQYXRoLCBhZHZhbmNlZFRpdGxlUGFja2FnZXNEaXJOYW1lKQogICAgICAgICkKICAgICAgICBjb3B5UGFja2FnZURpcmVjdG9yaWVzKAogICAgICAgICAgICBCdWJibGVQYWNrYWdlTWFuYWdlci5yb290RGlyLAogICAgICAgICAgICBGaWxlKGJhY2t1cFBhdGgsIGJ1YmJsZVBhY2thZ2VzRGlyTmFtZSkKICAgICAgICApIHsgbmFtZSAtPiBuYW1lICFpbiBzZXRPZigidGVtcCIsICJyZW1vdGVfY2FjaGUiLCBCdWJibGVQYWNrYWdlTWFuYWdlci5CVUlMVElOX0RJUl9OQU1FKSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29weVBhY2thZ2VEaXJlY3RvcmllcygKICAgICAgICBzb3VyY2VSb290OiBGaWxlLAogICAgICAgIHRhcmdldFJvb3Q6IEZpbGUsCiAgICAgICAgaW5jbHVkZTogKFN0cmluZykgLT4gQm9vbGVhbgogICAgKSB7CiAgICAgICAgc291cmNlUm9vdC5saXN0RmlsZXMoKQogICAgICAgICAgICA/LmZpbHRlciB7IGl0LmlzRGlyZWN0b3J5ICYmIGluY2x1ZGUoaXQubmFtZSkgfQogICAgICAgICAgICAub3JFbXB0eSgpCiAgICAgICAgICAgIC5mb3JFYWNoIHsgZGlyZWN0b3J5IC0+CiAgICAgICAgICAgICAgICBjb3B5RGlyKGRpcmVjdG9yeSwgRmlsZSh0YXJnZXRSb290LCBkaXJlY3RvcnkubmFtZSkpCiAgICAgICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjb3B5RGlyKHNvdXJjZTogRmlsZSwgdGFyZ2V0OiBGaWxlKSB7CiAgICAgICAgaWYgKCF0YXJnZXQuZXhpc3RzKCkpIHsKICAgICAgICAgICAgdGFyZ2V0Lm1rZGlycygpCiAgICAgICAgfQogICAgICAgIHNvdXJjZS5saXN0RmlsZXMoKT8uZm9yRWFjaCB7IGZpbGUgLT4KICAgICAgICAgICAgdmFsIHRhcmdldEZpbGUgPSBGaWxlKHRhcmdldCwgZmlsZS5uYW1lKQogICAgICAgICAgICBpZiAoZmlsZS5pc0RpcmVjdG9yeSkgewogICAgICAgICAgICAgICAgY29weURpcihmaWxlLCB0YXJnZXRGaWxlKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdGFyZ2V0RmlsZS5wYXJlbnRGaWxlPy5ta2RpcnMoKQogICAgICAgICAgICAgICAgZmlsZS5jb3B5VG8odGFyZ2V0RmlsZSwgb3ZlcndyaXRlID0gdHJ1ZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHdyaXRlTGlzdFRvSnNvbihsaXN0OiBMaXN0PEFueT4sIGZpbGVOYW1lOiBTdHJpbmcsIHBhdGg6IFN0cmluZykgewogICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICB3aXRoQ29udGV4dChJTykgewogICAgICAgICAgICBpZiAobGlzdC5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIExvZ1V0aWxzLmQoVEFHLCAi6ZiF6K+75aSH5Lu9ICRmaWxlTmFtZSDliJfooajlpKflsI8gJHtsaXN0LnNpemV9IikKICAgICAgICAgICAgICAgIHZhbCBmaWxlID0gRmlsZVV0aWxzLmNyZWF0ZUZpbGVJZk5vdEV4aXN0KHBhdGggKyBGaWxlLnNlcGFyYXRvciArIGZpbGVOYW1lKQogICAgICAgICAgICAgICAgZmlsZS5vdXRwdXRTdHJlYW0oKS5idWZmZXJlZCgpLnVzZSB7CiAgICAgICAgICAgICAgICAgICAgR1NPTi53cml0ZVRvT3V0cHV0U3RyZWFtKGl0LCBsaXN0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgTG9nVXRpbHMuZChUQUcsICLpmIXor7vlpIfku70gJGZpbGVOYW1lIOWGmeWFpeWkp+WwjyAke2ZpbGUubGVuZ3RoKCl9IikKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIExvZ1V0aWxzLmQoVEFHLCAi6ZiF6K+75aSH5Lu9ICRmaWxlTmFtZSDliJfooajkuLrnqboiKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gd3JpdGVCb29rc2hlbGZUb0pzb24ocGF0aDogU3RyaW5nKSB7CiAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgIHdpdGhDb250ZXh0KElPKSB7CiAgICAgICAgICAgIHZhbCBib29rVXJscyA9IGFwcERiLmJvb2tEYW8uYWxsQm9va1VybHMKICAgICAgICAgICAgaWYgKGJvb2tVcmxzLmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgTG9nVXRpbHMuZChUQUcsICJCYWNrdXAgYm9va3NoZWxmLmpzb24gbGlzdCBpcyBlbXB0eSIpCiAgICAgICAgICAgICAgICByZXR1cm5Ad2l0aENvbnRleHQKICAgICAgICAgICAgfQogICAgICAgICAgICBMb2dVdGlscy5kKFRBRywgIkJhY2t1cCBib29rc2hlbGYuanNvbiBsaXN0IHNpemUgJHtib29rVXJscy5zaXplfSIpCiAgICAgICAgICAgIHZhbCBmaWxlID0gRmlsZVV0aWxzLmNyZWF0ZUZpbGVJZk5vdEV4aXN0KHBhdGggKyBGaWxlLnNlcGFyYXRvciArICJib29rc2hlbGYuanNvbiIpCiAgICAgICAgICAgIGZpbGUub3V0cHV0U3RyZWFtKCkuYnVmZmVyZWQoKS51c2UgeyBvdXRwdXQgLT4KICAgICAgICAgICAgICAgIEpzb25Xcml0ZXIoT3V0cHV0U3RyZWFtV3JpdGVyKG91dHB1dCwgQ2hhcnNldHMuVVRGXzgpKS51c2UgeyB3cml0ZXIgLT4KICAgICAgICAgICAgICAgICAgICB3cml0ZXIuYmVnaW5BcnJheSgpCiAgICAgICAgICAgICAgICAgICAgYm9va1VybHMuY2h1bmtlZCg1MCkuZm9yRWFjaCB7IGNodW5rIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgICAgICAgICAgICAgYXBwRGIuYm9va0Rhby5nZXRCb29rc1NhZmUoY2h1bmssIGNodW5rU2l6ZSA9IDUwKS5mb3JFYWNoIHsgYm9vayAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgR1NPTi50b0pzb24oYm9vaywgYm9vay5qYXZhQ2xhc3MsIHdyaXRlcikKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB3cml0ZXIuZW5kQXJyYXkoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIExvZ1V0aWxzLmQoVEFHLCAiQmFja3VwIGJvb2tzaGVsZi5qc29uIHdyaXR0ZW4gc2l6ZSAke2ZpbGUubGVuZ3RoKCl9IikKICAgICAgICB9CiAgICB9CgogICAgQFRocm93cyhFeGNlcHRpb246OmNsYXNzKQogICAgQFN1cHByZXNzKCJTYW1lUGFyYW1ldGVyVmFsdWUiKQogICAgcHJpdmF0ZSBmdW4gY29weUJhY2t1cChjb250ZXh0OiBDb250ZXh0LCB1cmk6IFVyaSwgZmlsZU5hbWU6IFN0cmluZykgewogICAgICAgIHZhbCB0cmVlRG9jID0gRG9jdW1lbnRGaWxlLmZyb21UcmVlVXJpKGNvbnRleHQsIHVyaSkhIQogICAgICAgIHRyZWVEb2MuZmluZEZpbGUoZmlsZU5hbWUpPy5kZWxldGUoKQogICAgICAgIHZhbCBmaWxlRG9jID0gdHJlZURvYy5jcmVhdGVGaWxlKCIiLCBmaWxlTmFtZSkKICAgICAgICAgICAgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLliJvlu7rmlofku7blpLHotKUiKQogICAgICAgIHZhbCBvdXRwdXRTID0gZmlsZURvYy5vcGVuT3V0cHV0U3RyZWFtKCkKICAgICAgICAgICAgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLmiZPlvIBPdXRwdXRTdHJlYW3lpLHotKUiKQogICAgICAgIG91dHB1dFMudXNlIHsKICAgICAgICAgICAgRmlsZUlucHV0U3RyZWFtKHppcEZpbGVQYXRoKS51c2UgeyBpbnB1dFMgLT4KICAgICAgICAgICAgICAgIGlucHV0Uy5jb3B5VG8ob3V0cHV0UykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBAVGhyb3dzKEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBAU3VwcHJlc3MoIlNhbWVQYXJhbWV0ZXJWYWx1ZSIpCiAgICBwcml2YXRlIGZ1biBjb3B5QmFja3VwKHJvb3RGaWxlOiBGaWxlLCBmaWxlTmFtZTogU3RyaW5nKSB7CiAgICAgICAgRmlsZUlucHV0U3RyZWFtKEZpbGUoemlwRmlsZVBhdGgpKS51c2UgeyBpbnB1dFMgLT4KICAgICAgICAgICAgdmFsIGZpbGUgPSBGaWxlVXRpbHMuY3JlYXRlRmlsZUlmTm90RXhpc3Qocm9vdEZpbGUsIGZpbGVOYW1lKQogICAgICAgICAgICBGaWxlT3V0cHV0U3RyZWFtKGZpbGUpLnVzZSB7IG91dHB1dFMgLT4KICAgICAgICAgICAgICAgIGlucHV0Uy5jb3B5VG8ob3V0cHV0UykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gY2xlYXJDYWNoZSgpIHsKICAgICAgICBGaWxlVXRpbHMuZGVsZXRlKGJhY2t1cFBhdGgpCiAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZSh6aXBGaWxlUGF0aCkKICAgIH0KfQo=
+package io.legado.app.help.storage
+
+import android.content.Context
+import android.net.Uri
+import androidx.core.net.toUri
+import androidx.documentfile.provider.DocumentFile
+import com.google.gson.stream.JsonWriter
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.PreferKey
+import io.legado.app.data.appDb
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.AppCloudStorage
+import io.legado.app.help.DirectLinkUpload
+import io.legado.app.lib.cloud.S3CapacityFullException
+import io.legado.app.lib.cloud.S3ContainerManager
+import io.legado.app.lib.cloud.CloudStorageType
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.AdvancedTitlePackageManager
+import io.legado.app.help.config.BubblePackageManager
+import io.legado.app.help.config.LocalConfig
+import io.legado.app.help.config.ReadBookConfig
+import io.legado.app.help.config.ThemeConfig
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.model.BookCover
+import io.legado.app.model.AutoTask
+import io.legado.app.model.AutoTaskImport
+import io.legado.app.data.entities.BaseSource
+import io.legado.app.data.entities.BookSource
+import io.legado.app.data.entities.HttpTTS
+import io.legado.app.data.entities.RssSource
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.GSON
+import io.legado.app.utils.LogUtils
+import io.legado.app.utils.compress.ZipUtils
+import io.legado.app.utils.createFolderIfNotExist
+import io.legado.app.utils.defaultSharedPreferences
+import io.legado.app.utils.externalFiles
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.getFile
+import io.legado.app.utils.getSharedPreferences
+import io.legado.app.utils.isContentScheme
+import io.legado.app.utils.normalizeFileName
+import io.legado.app.utils.openOutputStream
+import io.legado.app.utils.outputStream
+import io.legado.app.utils.writeToOutputStream
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
+import splitties.init.appCtx
+import java.io.File
+import java.io.FileInputStream
+import java.io.FileOutputStream
+import java.io.OutputStreamWriter
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+import java.util.concurrent.TimeUnit
+import androidx.core.content.edit
+import io.legado.app.model.VideoPlay.VIDEO_PREF_NAME
+
+/**
+ * 备份
+ */
+object Backup {
+
+    val backupPath: String by lazy {
+        appCtx.filesDir.getFile("backup").createFolderIfNotExist().absolutePath
+    }
+    val zipFilePath = "${appCtx.externalFiles.absolutePath}${File.separator}tmp_backup.zip"
+    internal const val bookCharactersFileName = "bookCharacters.json"
+    internal const val bookCharacterRelationsFileName = "bookCharacterRelations.json"
+    internal const val bookCharacterAvatarsDirName = "bookCharacterAvatars"
+    internal const val advancedTitlePackagesDirName = "advancedTitlePackages"
+    internal const val bubblePackagesDirName = "bubblePackages"
+
+    private const val TAG = "Backup"
+
+    private val mutex = Mutex()
+
+    private val backupFileNames by lazy {
+        arrayOf(
+            "bookshelf.json",
+            "bookmark.json",
+            "bookGroup.json",
+            "bookSource.json",
+            "rssSources.json",
+            "rssStar.json",
+            "replaceRule.json",
+            "readRecord.json",
+            "searchHistory.json",
+            "sourceSub.json",
+            "txtTocRule.json",
+            "httpTTS.json",
+            "keyboardAssists.json",
+            "dictRule.json",
+            bookCharactersFileName,
+            bookCharacterRelationsFileName,
+            "servers.json",
+            "autoTask.json",
+            DirectLinkUpload.ruleFileName,
+            ReadBookConfig.configFileName,
+            ReadBookConfig.shareConfigFileName,
+            ReadBookConfig.epubConfigFileName,
+            ReadBookConfig.epubShareConfigFileName,
+            ThemeConfig.configFileName,
+            BookCover.configFileName,
+            "sourceRuntime.json",
+            "config.xml",
+            "videoConfig.xml"
+        )
+    }
+
+    private fun getNowZipFileName(): String {
+        val backupDate = SimpleDateFormat("yyyy-MM-dd", Locale.getDefault())
+            .format(Date(System.currentTimeMillis()))
+        val deviceName = AppConfig.webDavDeviceName
+        return if (deviceName?.isNotBlank() == true) {
+            "backup${backupDate}-${deviceName}.zip"
+        } else {
+            "backup${backupDate}.zip"
+        }.normalizeFileName()
+    }
+
+    private fun shouldBackup(): Boolean {
+        val lastBackup = LocalConfig.lastBackup
+        return lastBackup + TimeUnit.DAYS.toMillis(1) < System.currentTimeMillis()
+    }
+
+    fun autoBack(context: Context) {
+        val appContext = context.applicationContext ?: context
+        Coroutine.async {
+            if (shouldBackup()) {
+                LogUtils.d(TAG, "auto backup delayed for foreground first frame")
+                delay(5000)
+            }
+            mutex.withLock {
+                if (shouldBackup()) {
+                    AppLog.put("自动备份触发")
+                    AppLog.put("Auto backup trigger")
+                    LogUtils.d(TAG, "auto backup trigger")
+                    backup(appContext, AppConfig.backupPath)
+                } else {
+                    AppLog.put("自动备份跳过: 今日已备份")
+                    AppLog.put("Auto backup skipped: already backed up today")
+                    LogUtils.d(TAG, "auto backup skipped by interval")
+                }
+            }
+        }.onError {
+            AppLog.put("自动备份失败\n${it.localizedMessage}", it)
+        }
+    }
+
+    suspend fun backupLocked(
+        context: Context,
+        path: String?,
+        uploadCloud: Boolean = true,
+        uploadWebDavFallback: Boolean = false
+    ) {
+        mutex.withLock {
+            withContext(IO) {
+                backup(context, path, uploadCloud, uploadWebDavFallback)
+            }
+        }
+    }
+
+    private suspend fun backup(
+        context: Context,
+        path: String?,
+        uploadCloud: Boolean = true,
+        uploadWebDavFallback: Boolean = false
+    ) {
+        LogUtils.d(TAG, "开始备份 path:$path")
+        val aes = BackupAES()
+        FileUtils.delete(backupPath)
+        writeBookshelfToJson(backupPath)
+        writeListToJson(appDb.bookmarkDao.all, "bookmark.json", backupPath)
+        writeListToJson(appDb.bookGroupDao.all, "bookGroup.json", backupPath)
+        writeListToJson(appDb.bookSourceDao.all, "bookSource.json", backupPath)
+        writeListToJson(appDb.rssSourceDao.all, "rssSources.json", backupPath)
+        writeListToJson(appDb.rssStarDao.all, "rssStar.json", backupPath)
+        writeListToJson(appDb.replaceRuleDao.all, "replaceRule.json", backupPath)
+        writeListToJson(appDb.readRecordDao.all, "readRecord.json", backupPath)
+        writeListToJson(appDb.searchKeywordDao.all, "searchHistory.json", backupPath)
+        writeListToJson(appDb.ruleSubDao.all, "sourceSub.json", backupPath)
+        writeListToJson(appDb.txtTocRuleDao.all, "txtTocRule.json", backupPath)
+        writeListToJson(appDb.httpTTSDao.all, "httpTTS.json", backupPath)
+        writeListToJson(appDb.keyboardAssistsDao.all, "keyboardAssists.json", backupPath)
+        writeListToJson(appDb.dictRuleDao.all, "dictRule.json", backupPath)
+        writeListToJson(appDb.bookCharacterDao.allCharacters(), bookCharactersFileName, backupPath)
+        writeListToJson(appDb.bookCharacterDao.allRelations(), bookCharacterRelationsFileName, backupPath)
+        AutoTask.all().takeIf { it.isNotEmpty() }?.let { rules ->
+            FileUtils.createFileIfNotExist(backupPath + File.separator + "autoTask.json")
+                .writeText(AutoTaskImport.exportJson(rules), Charsets.UTF_8)
+        }
+        exportBookCharacterAvatars()
+        exportVisualResourcePackages()
+        GSON.toJson(appDb.serverDao.all).let { json ->
+            aes.runCatching {
+                encryptBase64(json)
+            }.getOrDefault(json).let {
+                FileUtils.createFileIfNotExist(backupPath + File.separator + "servers.json")
+                    .writeText(it)
+            }
+        }
+        currentCoroutineContext().ensureActive()
+        ReadBookConfig.backupLayoutFiles().forEach { (name, json) ->
+            FileUtils.createFileIfNotExist(backupPath + File.separator + name).writeText(json)
+        }
+        GSON.toJson(ThemeConfig.configList).let {
+            FileUtils.createFileIfNotExist(backupPath + File.separator + ThemeConfig.configFileName)
+                .writeText(it)
+        }
+        DirectLinkUpload.getConfig()?.let { rule ->
+            DirectLinkUpload.encodeRule(rule)
+                .onSuccess { json ->
+                    FileUtils.createFileIfNotExist(
+                        backupPath + File.separator + DirectLinkUpload.ruleFileName
+                    ).writeText(json)
+                }
+                .onFailure { AppLog.put("备份直链上传规则失败", it) }
+        }
+        BookCover.getConfig()?.let {
+            FileUtils.createFileIfNotExist(backupPath + File.separator + BookCover.configFileName)
+                .writeText(GSON.toJson(it))
+        }
+        exportSourceRuntime()
+        currentCoroutineContext().ensureActive()
+        appCtx.getSharedPreferences(backupPath, "config")?.let { sp ->
+            val edit = sp.edit()
+            appCtx.defaultSharedPreferences.all.forEach { (key, value) ->
+                if (BackupConfig.keyIsNotIgnore(key)) {
+                    when (key) {
+                        PreferKey.webDavPassword, PreferKey.s3SecretKey, PreferKey.s3SessionToken -> {
+                            edit.putString(key, aes.runCatching {
+                                encryptBase64(value.toString())
+                            }.getOrDefault(value.toString()))
+                        }
+
+                        PreferKey.s3Containers -> {
+                            edit.putString(key, S3ContainerManager.toEncryptedBackupJson(aes) ?: value.toString())
+                        }
+
+                        else -> when (value) {
+                            is Int -> edit.putInt(key, value)
+                            is Boolean -> edit.putBoolean(key, value)
+                            is Long -> edit.putLong(key, value)
+                            is Float -> edit.putFloat(key, value)
+                            is String -> edit.putString(key, value)
+                            is Set<*> -> edit.putStringSet(
+                                key,
+                                value.mapNotNull { it?.toString() }.toSet()
+                            )
+                        }
+                    }
+                }
+            }
+            edit.commit()
+        }
+        currentCoroutineContext().ensureActive()
+        appCtx.getSharedPreferences(backupPath, "videoConfig")?.let { sp ->
+            sp.edit(commit = true) {
+                appCtx.getSharedPreferences(VIDEO_PREF_NAME, Context.MODE_PRIVATE).all.forEach { (key, value) ->
+                    when (value) {
+                        is Int -> putInt(key, value)
+                        is Boolean -> putBoolean(key, value)
+                        is Long -> putLong(key, value)
+                        is Float -> putFloat(key, value)
+                        is String -> putString(key, value)
+                    }
+                }
+            }
+        }
+        currentCoroutineContext().ensureActive()
+        val zipFileName = getNowZipFileName()
+        val paths = arrayListOf(*backupFileNames)
+        for (i in 0 until paths.size) {
+            paths[i] = backupPath + File.separator + paths[i]
+        }
+        File(backupPath, bookCharacterAvatarsDirName).takeIf { it.exists() }?.let { paths.add(it.absolutePath) }
+        File(backupPath, advancedTitlePackagesDirName).takeIf { it.exists() }?.let { paths.add(it.absolutePath) }
+        File(backupPath, bubblePackagesDirName).takeIf { it.exists() }?.let { paths.add(it.absolutePath) }
+        File(backupPath, io.legado.app.help.book.highlight.HighlightRules.BACKUP_DIR)
+            .takeIf { it.exists() }?.let { paths.add(it.absolutePath) }
+        File(backupPath, io.legado.app.help.reader.ReaderAssets.BACKUP_DIR)
+            .takeIf { it.exists() }?.let { paths.add(it.absolutePath) }
+        FileUtils.delete(zipFilePath)
+        FileUtils.delete(zipFilePath.replace("tmp_", ""))
+        val backupFileName = if (AppConfig.onlyLatestBackup) {
+            "backup.zip"
+        } else {
+            zipFileName
+        }
+        var backupSuccess = false
+        if (ZipUtils.zipFiles(paths, zipFilePath)) {
+            when {
+                path.isNullOrBlank() -> {
+                    copyBackup(context.getExternalFilesDir(null)!!, backupFileName)
+                }
+
+                path.isContentScheme() -> {
+                    copyBackup(context, path.toUri(), backupFileName)
+                }
+
+                else -> {
+                    copyBackup(File(path), backupFileName)
+                }
+            }
+            if (uploadCloud) {
+                val cloudType = if (uploadWebDavFallback) CloudStorageType.WEBDAV else AppCloudStorage.type
+                AppLog.put("Upload cloud backup: ${cloudType.name} $zipFileName")
+                if (uploadWebDavFallback) {
+                    AppCloudStorage.backupToWebDav(zipFileName)
+                } else {
+                    AppCloudStorage.backup(zipFileName)
+                }
+                AppLog.put("Cloud backup finished: ${cloudType.name} $zipFileName")
+            }
+            backupSuccess = true
+        } else {
+            throw NoStackTraceException("创建备份压缩包失败")
+        }
+        if (backupSuccess) {
+            LocalConfig.lastBackup = System.currentTimeMillis()
+            LogUtils.d(TAG, "备份完成")
+        }
+        FileUtils.delete(backupPath)
+        FileUtils.delete(zipFilePath)
+        currentCoroutineContext().ensureActive()
+        ReadBookConfig.getAllPicBgStr().map {
+            if (it.contains(File.separator)) {
+                File(it)
+            } else {
+                appCtx.externalFiles.getFile("bg", it)
+            }
+        }.let {
+            AppCloudStorage.upBgs(it.toTypedArray())
+        }
+    }
+
+    private fun exportSourceRuntime() {
+        if (BackupConfig.ignoreSourceRuntime) return
+        val sourceCaches = appDb.cacheDao.getSourceRuntimeCaches()
+        val items = arrayListOf<SourceRuntimeBackupItem>()
+        appDb.bookSourceDao.all.forEach { source ->
+            buildSourceRuntimeItem("bookSource", source, sourceCaches)?.let(items::add)
+        }
+        appDb.rssSourceDao.all.forEach { source ->
+            buildSourceRuntimeItem("rssSource", source, sourceCaches)?.let(items::add)
+        }
+        appDb.httpTTSDao.all.forEach { source ->
+            buildSourceRuntimeItem("httpTts", source, sourceCaches)?.let(items::add)
+        }
+        if (items.isNotEmpty()) {
+            FileUtils.createFileIfNotExist(backupPath + File.separator + "sourceRuntime.json")
+                .writeText(GSON.toJson(SourceRuntimeBackup(items = items)))
+        }
+    }
+
+    private fun buildSourceRuntimeItem(
+        sourceType: String,
+        source: BaseSource,
+        sourceCaches: List<io.legado.app.data.entities.Cache>
+    ): SourceRuntimeBackupItem? {
+        val loginInfo = source.getLoginInfo()?.let { raw ->
+            GSON.fromJsonObject<HashMap<String, String>>(raw).getOrNull()?.toMap()
+        }
+        val sourceVariable = source.getVariable().takeIf { it.isNotBlank() }
+        val sourceValues = sourceCaches
+            .asSequence()
+            .filter { it.key.startsWith("v_${source.getKey()}_") }
+            .mapNotNull { cache ->
+                cache.value?.let { value ->
+                    cache.key.removePrefix("v_${source.getKey()}_") to value
+                }
+            }
+            .toMap(linkedMapOf())
+        if (loginInfo == null && sourceVariable == null && sourceValues.isEmpty()) {
+            return null
+        }
+        return SourceRuntimeBackupItem(
+            sourceType = sourceType,
+            sourceKey = source.getKey(),
+            loginInfo = loginInfo,
+            sourceVariable = sourceVariable,
+            sourceValues = sourceValues
+        )
+    }
+
+    private fun exportBookCharacterAvatars() {
+        val sourceDir = appCtx.externalFiles.getFile("bookCharacters", "avatars")
+        if (!sourceDir.exists() || !sourceDir.isDirectory) {
+            return
+        }
+        val targetDir = File(backupPath, bookCharacterAvatarsDirName)
+        sourceDir.listFiles()?.takeIf { it.isNotEmpty() } ?: return
+        kotlin.runCatching {
+            copyDir(sourceDir, targetDir)
+        }.onFailure {
+            AppLog.put("备份角色头像出错\n${it.localizedMessage}", it)
+        }
+    }
+
+    private fun exportVisualResourcePackages() {
+        io.legado.app.help.reader.ReaderAssets.store.backupTo(
+            File(backupPath, io.legado.app.help.reader.ReaderAssets.BACKUP_DIR)
+        )
+        io.legado.app.help.book.highlight.HighlightRules.store.backupTo(
+            File(backupPath, io.legado.app.help.book.highlight.HighlightRules.BACKUP_DIR)
+        )
+        AdvancedTitlePackageManager.exportPackagesTo(
+            File(backupPath, advancedTitlePackagesDirName)
+        )
+        copyPackageDirectories(
+            BubblePackageManager.rootDir,
+            File(backupPath, bubblePackagesDirName)
+        ) { name -> name !in setOf("temp", "remote_cache", BubblePackageManager.BUILTIN_DIR_NAME) }
+    }
+
+    private fun copyPackageDirectories(
+        sourceRoot: File,
+        targetRoot: File,
+        include: (String) -> Boolean
+    ) {
+        sourceRoot.listFiles()
+            ?.filter { it.isDirectory && include(it.name) }
+            .orEmpty()
+            .forEach { directory ->
+                copyDir(directory, File(targetRoot, directory.name))
+            }
+    }
+
+    private fun copyDir(source: File, target: File) {
+        if (!target.exists()) {
+            target.mkdirs()
+        }
+        source.listFiles()?.forEach { file ->
+            val targetFile = File(target, file.name)
+            if (file.isDirectory) {
+                copyDir(file, targetFile)
+            } else {
+                targetFile.parentFile?.mkdirs()
+                file.copyTo(targetFile, overwrite = true)
+            }
+        }
+    }
+
+    private suspend fun writeListToJson(list: List<Any>, fileName: String, path: String) {
+        currentCoroutineContext().ensureActive()
+        withContext(IO) {
+            if (list.isNotEmpty()) {
+                LogUtils.d(TAG, "阅读备份 $fileName 列表大小 ${list.size}")
+                val file = FileUtils.createFileIfNotExist(path + File.separator + fileName)
+                file.outputStream().buffered().use {
+                    GSON.writeToOutputStream(it, list)
+                }
+                LogUtils.d(TAG, "阅读备份 $fileName 写入大小 ${file.length()}")
+            } else {
+                LogUtils.d(TAG, "阅读备份 $fileName 列表为空")
+            }
+        }
+    }
+
+    private suspend fun writeBookshelfToJson(path: String) {
+        currentCoroutineContext().ensureActive()
+        withContext(IO) {
+            val bookUrls = appDb.bookDao.allBookUrls
+            if (bookUrls.isEmpty()) {
+                LogUtils.d(TAG, "Backup bookshelf.json list is empty")
+                return@withContext
+            }
+            LogUtils.d(TAG, "Backup bookshelf.json list size ${bookUrls.size}")
+            val file = FileUtils.createFileIfNotExist(path + File.separator + "bookshelf.json")
+            file.outputStream().buffered().use { output ->
+                JsonWriter(OutputStreamWriter(output, Charsets.UTF_8)).use { writer ->
+                    writer.beginArray()
+                    bookUrls.chunked(50).forEach { chunk ->
+                        currentCoroutineContext().ensureActive()
+                        appDb.bookDao.getBooksSafe(chunk, chunkSize = 50).forEach { book ->
+                            GSON.toJson(book, book.javaClass, writer)
+                        }
+                    }
+                    writer.endArray()
+                }
+            }
+            LogUtils.d(TAG, "Backup bookshelf.json written size ${file.length()}")
+        }
+    }
+
+    @Throws(Exception::class)
+    @Suppress("SameParameterValue")
+    private fun copyBackup(context: Context, uri: Uri, fileName: String) {
+        val treeDoc = DocumentFile.fromTreeUri(context, uri)!!
+        treeDoc.findFile(fileName)?.delete()
+        val fileDoc = treeDoc.createFile("", fileName)
+            ?: throw NoStackTraceException("创建文件失败")
+        val outputS = fileDoc.openOutputStream()
+            ?: throw NoStackTraceException("打开OutputStream失败")
+        outputS.use {
+            FileInputStream(zipFilePath).use { inputS ->
+                inputS.copyTo(outputS)
+            }
+        }
+    }
+
+    @Throws(Exception::class)
+    @Suppress("SameParameterValue")
+    private fun copyBackup(rootFile: File, fileName: String) {
+        FileInputStream(File(zipFilePath)).use { inputS ->
+            val file = FileUtils.createFileIfNotExist(rootFile, fileName)
+            FileOutputStream(file).use { outputS ->
+                inputS.copyTo(outputS)
+            }
+        }
+    }
+
+    fun clearCache() {
+        FileUtils.delete(backupPath)
+        FileUtils.delete(zipFilePath)
+    }
+}

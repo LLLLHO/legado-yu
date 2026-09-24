@@ -1,1 +1,113 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmNvbnN0YW50CgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlBhY2thZ2VNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLnByb3ZpZGVyLlNldHRpbmdzCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IGNuLmh1dG9vbC5jcnlwdG8uZGlnZXN0LkRpZ2VzdFV0aWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuQnVpbGRDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC51cGRhdGUuQXBwVmFyaWFudAppbXBvcnQgb3JnLmFwYWNoZS5jb21tb25zLmxhbmczLnRpbWUuRmFzdERhdGVGb3JtYXQKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAoKQFN1cHByZXNzKCJDb25zdFByb3BlcnR5TmFtZSIpCkBTdXBwcmVzc0xpbnQoIlNpbXBsZURhdGVGb3JtYXQiKQpvYmplY3QgQXBwQ29uc3QgewoKICAgIGNvbnN0IHZhbCBBUFBfVEFHID0gIkxlZ2FkbyIKCiAgICBjb25zdCB2YWwgY2hhbm5lbElkRG93bmxvYWQgPSAiY2hhbm5lbF9kb3dubG9hZCIKICAgIGNvbnN0IHZhbCBjaGFubmVsSWRSZWFkQWxvdWQgPSAiY2hhbm5lbF9yZWFkX2Fsb3VkIgogICAgY29uc3QgdmFsIGNoYW5uZWxJZFdlYiA9ICJjaGFubmVsX3dlYiIKICAgIGNvbnN0IHZhbCBjaGFubmVsSWRBaVRhc2sgPSAiY2hhbm5lbF9haV90YXNrIgoKICAgIGNvbnN0IHZhbCBVQV9OQU1FID0gIlVzZXItQWdlbnQiCgogICAgY29uc3QgdmFsIE1BWF9USFJFQUQgPSA5CgogICAgY29uc3QgdmFsIERFRkFVTFRfV0VCREFWX0lEID0gLTFMCgogICAgcHJpdmF0ZSBjb25zdCB2YWwgT0ZGSUNJQUxfU0lHTkFUVVJFID0KICAgICAgICAiOERBQ0JGMjVFQzY2N0M5QjEzNzREQjE0NTBDMUE4NjZDMkFBQTExNzMwMTZFODBCRjZBRDJGMDZGQUJEREMwOCIKICAgIHByaXZhdGUgY29uc3QgdmFsIEJFVEFfU0lHTkFUVVJFID0KICAgICAgICAiOTNBMjg0NjhCMEY2OUU4RDE0QzhBOTlBQjQ1ODQxQ0VGOTAyQkJCQTM3NjFCQkZFRTAyRTY3Q0JBODAxNTYzRSIKCiAgICB2YWwgdGltZUZvcm1hdDogRmFzdERhdGVGb3JtYXQgYnkgbGF6eSB7CiAgICAgICAgRmFzdERhdGVGb3JtYXQuZ2V0SW5zdGFuY2UoIkhIOm1tIikKICAgIH0KCiAgICB2YWwgZGF0ZUZvcm1hdDogRmFzdERhdGVGb3JtYXQgYnkgbGF6eSB7CiAgICAgICAgRmFzdERhdGVGb3JtYXQuZ2V0SW5zdGFuY2UoInl5eXkvTU0vZGQgSEg6bW0iKQogICAgfQoKICAgIHZhbCBmaWxlTmFtZUZvcm1hdDogRmFzdERhdGVGb3JtYXQgYnkgbGF6eSB7CiAgICAgICAgRmFzdERhdGVGb3JtYXQuZ2V0SW5zdGFuY2UoInl5LU1NLWRkLUhILW1tLXNzIikKICAgIH0KCiAgICBjb25zdCB2YWwgaW1hZ2VQYXRoS2V5ID0gImltYWdlUGF0aCIKCiAgICB2YWwgbWVudVZpZXdOYW1lcyA9IGFycmF5T2YoCiAgICAgICAgImNvbS5hbmRyb2lkLmludGVybmFsLnZpZXcubWVudS5MaXN0TWVudUl0ZW1WaWV3IiwKICAgICAgICAiYW5kcm9pZHguYXBwY29tcGF0LnZpZXcubWVudS5MaXN0TWVudUl0ZW1WaWV3IgogICAgKQoKICAgIEBTdXBwcmVzc0xpbnQoIlByaXZhdGVSZXNvdXJjZSIpCiAgICB2YWwgc3lzRWxldmF0aW9uID0gYXBwQ3R4LnJlc291cmNlcwogICAgICAgIC5nZXREaW1lbnNpb24oY29tLmdvb2dsZS5hbmRyb2lkLm1hdGVyaWFsLlIuZGltZW4uZGVzaWduX2FwcGJhcl9lbGV2YXRpb24pCiAgICAgICAgLnRvSW50KCkKCiAgICB2YWwgYW5kcm9pZElkOiBTdHJpbmcgYnkgbGF6eSB7CiAgICAgICAgU2V0dGluZ3MuU3lzdGVtLmdldFN0cmluZyhhcHBDdHguY29udGVudFJlc29sdmVyLCBTZXR0aW5ncy5TZWN1cmUuQU5EUk9JRF9JRCkgPzogIm51bGwiCiAgICB9CgogICAgdmFsIGFwcEluZm86IEFwcEluZm8gYnkgbGF6eSB7CiAgICAgICAgdmFsIGFwcEluZm8gPSBBcHBJbmZvKCkKICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICBhcHBDdHgucGFja2FnZU1hbmFnZXIuZ2V0UGFja2FnZUluZm8oYXBwQ3R4LnBhY2thZ2VOYW1lLCBQYWNrYWdlTWFuYWdlci5HRVRfQUNUSVZJVElFUykKICAgICAgICAgICAgPy5sZXQgewogICAgICAgICAgICAgICAgYXBwSW5mby52ZXJzaW9uTmFtZSA9IGl0LnZlcnNpb25OYW1lISEKICAgICAgICAgICAgICAgIGFwcEluZm8uYXBwVmFyaWFudCA9IHdoZW4gewogICAgICAgICAgICAgICAgICAgIGl0LnBhY2thZ2VOYW1lLmNvbnRhaW5zKCJyZWxlYXNlQSIpIC0+IEFwcFZhcmlhbnQuQkVUQV9SRUxFQVNFQQogICAgICAgICAgICAgICAgICAgIGl0LnBhY2thZ2VOYW1lLmNvbnRhaW5zKCJyZWxlYXNlUyIpIC0+IEFwcFZhcmlhbnQuQkVUQV9SRUxFQVNFUwogICAgICAgICAgICAgICAgICAgIGlzQmV0YSAtPiBBcHBWYXJpYW50LkJFVEFfUkVMRUFTRQogICAgICAgICAgICAgICAgICAgIGlzT2ZmaWNpYWwgLT4gQXBwVmFyaWFudC5PRkZJQ0lBTAogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gQXBwVmFyaWFudC5VTktOT1dOCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgaWYgKGFuZHJvaWQub3MuQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IGFuZHJvaWQub3MuQnVpbGQuVkVSU0lPTl9DT0RFUy5QKSB7CiAgICAgICAgICAgICAgICAgICAgYXBwSW5mby52ZXJzaW9uQ29kZSA9IGl0LmxvbmdWZXJzaW9uQ29kZQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgICAgICAgICBhcHBJbmZvLnZlcnNpb25Db2RlID0gaXQudmVyc2lvbkNvZGUudG9Mb25nKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIGFwcEluZm8KICAgIH0KCiAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgIHByaXZhdGUgdmFsIHNoYTI1NlNpZ25hdHVyZTogU3RyaW5nIGJ5IGxhenkgewogICAgICAgIHZhbCBwYWNrYWdlSW5mbyA9CiAgICAgICAgICAgIGFwcEN0eC5wYWNrYWdlTWFuYWdlci5nZXRQYWNrYWdlSW5mbyhhcHBDdHgucGFja2FnZU5hbWUsIFBhY2thZ2VNYW5hZ2VyLkdFVF9TSUdOQVRVUkVTKQogICAgICAgIERpZ2VzdFV0aWwuc2hhMjU2SGV4KHBhY2thZ2VJbmZvLnNpZ25hdHVyZXMhIVswXS50b0J5dGVBcnJheSgpKS51cHBlcmNhc2UoKQogICAgfQoKICAgIHByaXZhdGUgdmFsIGlzT2ZmaWNpYWwgPSBzaGEyNTZTaWduYXR1cmUgPT0gT0ZGSUNJQUxfU0lHTkFUVVJFCgogICAgcHJpdmF0ZSB2YWwgaXNCZXRhID0gc2hhMjU2U2lnbmF0dXJlID09IEJFVEFfU0lHTkFUVVJFIHx8IEJ1aWxkQ29uZmlnLkRFQlVHCgogICAgdmFsIGNoYXJzZXRzID0KICAgICAgICBhcnJheUxpc3RPZigiVVRGLTgiLCAiR0IyMzEyIiwgIkdCMTgwMzAiLCAiR0JLIiwgIlVuaWNvZGUiLCAiVVRGLTE2IiwgIlVURi0xNkxFIiwgIkFTQ0lJIikKCiAgICBAS2VlcAogICAgZGF0YSBjbGFzcyBBcHBJbmZvKAogICAgICAgIHZhciB2ZXJzaW9uQ29kZTogTG9uZyA9IDBMLAogICAgICAgIHZhciB2ZXJzaW9uTmFtZTogU3RyaW5nID0gIiIsCiAgICAgICAgdmFyIGFwcFZhcmlhbnQ6IEFwcFZhcmlhbnQgPSBBcHBWYXJpYW50LlVOS05PV04KICAgICkKCiAgICAvKioKICAgICAqIFRoZSBhdXRob3JpdHkgb2YgYSBGaWxlUHJvdmlkZXIgZGVmaW5lZCBpbiBhIDxwcm92aWRlcj4gZWxlbWVudCBpbiB5b3VyIGFwcCdzIG1hbmlmZXN0LgogICAgICovCiAgICBjb25zdCB2YWwgYXV0aG9yaXR5ID0gQnVpbGRDb25maWcuQVBQTElDQVRJT05fSUQgKyAiLmZpbGVQcm92aWRlciIKCn0K
+package io.legado.app.constant
+
+import android.annotation.SuppressLint
+import android.content.pm.PackageManager
+import android.provider.Settings
+import androidx.annotation.Keep
+import cn.hutool.crypto.digest.DigestUtil
+import io.legado.app.BuildConfig
+import io.legado.app.help.update.AppVariant
+import org.apache.commons.lang3.time.FastDateFormat
+import splitties.init.appCtx
+
+@Suppress("ConstPropertyName")
+@SuppressLint("SimpleDateFormat")
+object AppConst {
+
+    const val APP_TAG = "Legado"
+
+    const val channelIdDownload = "channel_download"
+    const val channelIdReadAloud = "channel_read_aloud"
+    const val channelIdWeb = "channel_web"
+    const val channelIdAiTask = "channel_ai_task"
+
+    const val UA_NAME = "User-Agent"
+
+    const val MAX_THREAD = 9
+
+    const val DEFAULT_WEBDAV_ID = -1L
+
+    private const val OFFICIAL_SIGNATURE =
+        "8DACBF25EC667C9B1374DB1450C1A866C2AAA1173016E80BF6AD2F06FABDDC08"
+    private const val BETA_SIGNATURE =
+        "93A28468B0F69E8D14C8A99AB45841CEF902BBBA3761BBFEE02E67CBA801563E"
+
+    val timeFormat: FastDateFormat by lazy {
+        FastDateFormat.getInstance("HH:mm")
+    }
+
+    val dateFormat: FastDateFormat by lazy {
+        FastDateFormat.getInstance("yyyy/MM/dd HH:mm")
+    }
+
+    val fileNameFormat: FastDateFormat by lazy {
+        FastDateFormat.getInstance("yy-MM-dd-HH-mm-ss")
+    }
+
+    const val imagePathKey = "imagePath"
+
+    val menuViewNames = arrayOf(
+        "com.android.internal.view.menu.ListMenuItemView",
+        "androidx.appcompat.view.menu.ListMenuItemView"
+    )
+
+    @SuppressLint("PrivateResource")
+    val sysElevation = appCtx.resources
+        .getDimension(com.google.android.material.R.dimen.design_appbar_elevation)
+        .toInt()
+
+    val androidId: String by lazy {
+        Settings.System.getString(appCtx.contentResolver, Settings.Secure.ANDROID_ID) ?: "null"
+    }
+
+    val appInfo: AppInfo by lazy {
+        val appInfo = AppInfo()
+        @Suppress("DEPRECATION")
+        appCtx.packageManager.getPackageInfo(appCtx.packageName, PackageManager.GET_ACTIVITIES)
+            ?.let {
+                appInfo.versionName = it.versionName!!
+                appInfo.appVariant = when {
+                    it.packageName.contains("releaseA") -> AppVariant.BETA_RELEASEA
+                    it.packageName.contains("releaseS") -> AppVariant.BETA_RELEASES
+                    isBeta -> AppVariant.BETA_RELEASE
+                    isOfficial -> AppVariant.OFFICIAL
+                    else -> AppVariant.UNKNOWN
+                }
+
+                if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.P) {
+                    appInfo.versionCode = it.longVersionCode
+                } else {
+                    @Suppress("DEPRECATION")
+                    appInfo.versionCode = it.versionCode.toLong()
+                }
+            }
+        appInfo
+    }
+
+    @Suppress("DEPRECATION")
+    private val sha256Signature: String by lazy {
+        val packageInfo =
+            appCtx.packageManager.getPackageInfo(appCtx.packageName, PackageManager.GET_SIGNATURES)
+        DigestUtil.sha256Hex(packageInfo.signatures!![0].toByteArray()).uppercase()
+    }
+
+    private val isOfficial = sha256Signature == OFFICIAL_SIGNATURE
+
+    private val isBeta = sha256Signature == BETA_SIGNATURE || BuildConfig.DEBUG
+
+    val charsets =
+        arrayListOf("UTF-8", "GB2312", "GB18030", "GBK", "Unicode", "UTF-16", "UTF-16LE", "ASCII")
+
+    @Keep
+    data class AppInfo(
+        var versionCode: Long = 0L,
+        var versionName: String = "",
+        var appVariant: AppVariant = AppVariant.UNKNOWN
+    )
+
+    /**
+     * The authority of a FileProvider defined in a <provider> element in your app's manifest.
+     */
+    const val authority = BuildConfig.APPLICATION_ID + ".fileProvider"
+
+}

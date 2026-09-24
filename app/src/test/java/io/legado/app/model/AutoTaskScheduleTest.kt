@@ -1,1 +1,53 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgamF2YS50aW1lLkluc3RhbnQKaW1wb3J0IGphdmEudGltZS5ab25lT2Zmc2V0CgpjbGFzcyBBdXRvVGFza1NjaGVkdWxlVGVzdCB7CgogICAgcHJpdmF0ZSB2YWwgdXRjID0gWm9uZU9mZnNldC5VVEMKCiAgICBAVGVzdAogICAgZnVuIGZpcnN0UnVuQ2FuVXNlVGhlRXhwbGljaXRHcmFjZVdpbmRvdygpIHsKICAgICAgICB2YWwgbm93ID0gSW5zdGFudC5wYXJzZSgiMjAyNi0wOC0yOVQxMDowNDozMFoiKS50b0Vwb2NoTWlsbGkoKQogICAgICAgIHZhbCBydWxlID0gQXV0b1Rhc2tSdWxlKGlkID0gImIiLCBuYW1lID0gIkIiLCBjcm9uID0gIjAgKiAqICogKiIsIHNjcmlwdCA9ICIxIikKICAgICAgICB2YWwgbmV4dCA9IEF1dG9UYXNrU2NoZWR1bGUubmV4dEZvcihydWxlLCBub3csIHV0YywgZmlyc3RSdW5HcmFjZU1zID0gNSAqIDYwXzAwMEwpISEKICAgICAgICBhc3NlcnRFcXVhbHMoIjIwMjYtMDgtMjlUMTA6MDA6MDBaIiwgSW5zdGFudC5vZkVwb2NoTWlsbGkobmV4dCkudG9TdHJpbmcoKSkKICAgICAgICBhc3NlcnRUcnVlKG5leHQgPD0gbm93KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gZnV0dXJlTGFzdFJ1bkRvZXNOb3RCbG9ja0FmdGVyQ2xvY2tSb2xsYmFjaygpIHsKICAgICAgICB2YWwgbm93ID0gSW5zdGFudC5wYXJzZSgiMjAyNi0wOC0yOVQxMDowNDozMFoiKS50b0Vwb2NoTWlsbGkoKQogICAgICAgIHZhbCBydWxlID0gQXV0b1Rhc2tSdWxlKAogICAgICAgICAgICBpZCA9ICJmdXR1cmUiLAogICAgICAgICAgICBuYW1lID0gIkZ1dHVyZSIsCiAgICAgICAgICAgIGNyb24gPSAiKi81ICogKiAqICoiLAogICAgICAgICAgICBzY3JpcHQgPSAiMSIsCiAgICAgICAgICAgIGxhc3RSdW5BdCA9IG5vdyArIDI0ICogNjAgKiA2MF8wMDBMCiAgICAgICAgKQogICAgICAgIHZhbCBuZXh0ID0gQXV0b1Rhc2tTY2hlZHVsZS5uZXh0Rm9yKHJ1bGUsIG5vdywgdXRjKSEhCiAgICAgICAgYXNzZXJ0VHJ1ZShuZXh0IDw9IG5vdykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGVuYWJsZWRTZWxlY3Rpb25Jc1N0YWJsZUZvckVxdWFsVGltZXMoKSB7CiAgICAgICAgdmFsIG5vdyA9IEluc3RhbnQucGFyc2UoIjIwMjYtMDgtMjlUMTA6MDQ6MzBaIikudG9FcG9jaE1pbGxpKCkKICAgICAgICB2YWwgcnVsZXMgPSBsaXN0T2YoCiAgICAgICAgICAgIEF1dG9UYXNrUnVsZShpZCA9ICJ6IiwgbmFtZSA9ICJaIiwgY3JvbiA9ICIqLzUgKiAqICogKiIsIHNjcmlwdCA9ICIxIiksCiAgICAgICAgICAgIEF1dG9UYXNrUnVsZShpZCA9ICJhIiwgbmFtZSA9ICJBIiwgY3JvbiA9ICIqLzUgKiAqICogKiIsIHNjcmlwdCA9ICIxIiksCiAgICAgICAgICAgIEF1dG9UYXNrUnVsZShpZCA9ICJvZmYiLCBuYW1lID0gIk9mZiIsIGVuYWJsZSA9IGZhbHNlLCBjcm9uID0gIiogKiAqICogKiIsIHNjcmlwdCA9ICIxIikKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJhIiwgQXV0b1Rhc2tTY2hlZHVsZS5uZXh0RW5hYmxlZChydWxlcywgbm93LCB1dGMpPy5ydWxlSWQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBpbnZhbGlkU2NoZWR1bGVzQXJlSWdub3JlZCgpIHsKICAgICAgICB2YWwgcnVsZSA9IEF1dG9UYXNrUnVsZShpZCA9ICJiYWQiLCBuYW1lID0gIkJhZCIsIGNyb24gPSAiYmFkIiwgc2NyaXB0ID0gIjEiKQogICAgICAgIGFzc2VydE51bGwoQXV0b1Rhc2tTY2hlZHVsZS5uZXh0Rm9yKHJ1bGUsIDBMLCB1dGMpKQogICAgfQp9Cg==
+package io.legado.app.model
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.time.Instant
+import java.time.ZoneOffset
+
+class AutoTaskScheduleTest {
+
+    private val utc = ZoneOffset.UTC
+
+    @Test
+    fun firstRunCanUseTheExplicitGraceWindow() {
+        val now = Instant.parse("2026-08-29T10:04:30Z").toEpochMilli()
+        val rule = AutoTaskRule(id = "b", name = "B", cron = "0 * * * *", script = "1")
+        val next = AutoTaskSchedule.nextFor(rule, now, utc, firstRunGraceMs = 5 * 60_000L)!!
+        assertEquals("2026-08-29T10:00:00Z", Instant.ofEpochMilli(next).toString())
+        assertTrue(next <= now)
+    }
+
+    @Test
+    fun futureLastRunDoesNotBlockAfterClockRollback() {
+        val now = Instant.parse("2026-08-29T10:04:30Z").toEpochMilli()
+        val rule = AutoTaskRule(
+            id = "future",
+            name = "Future",
+            cron = "*/5 * * * *",
+            script = "1",
+            lastRunAt = now + 24 * 60 * 60_000L
+        )
+        val next = AutoTaskSchedule.nextFor(rule, now, utc)!!
+        assertTrue(next <= now)
+    }
+
+    @Test
+    fun enabledSelectionIsStableForEqualTimes() {
+        val now = Instant.parse("2026-08-29T10:04:30Z").toEpochMilli()
+        val rules = listOf(
+            AutoTaskRule(id = "z", name = "Z", cron = "*/5 * * * *", script = "1"),
+            AutoTaskRule(id = "a", name = "A", cron = "*/5 * * * *", script = "1"),
+            AutoTaskRule(id = "off", name = "Off", enable = false, cron = "* * * * *", script = "1")
+        )
+        assertEquals("a", AutoTaskSchedule.nextEnabled(rules, now, utc)?.ruleId)
+    }
+
+    @Test
+    fun invalidSchedulesAreIgnored() {
+        val rule = AutoTaskRule(id = "bad", name = "Bad", cron = "bad", script = "1")
+        assertNull(AutoTaskSchedule.nextFor(rule, 0L, utc))
+    }
+}

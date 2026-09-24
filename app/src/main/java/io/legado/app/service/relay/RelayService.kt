@@ -1,1 +1,242 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UucmVsYXkKCmltcG9ydCBhbmRyb2lkLmFwcC5QZW5kaW5nSW50ZW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5uZXQuQ29ubmVjdGl2aXR5TWFuYWdlcgppbXBvcnQgYW5kcm9pZC5uZXQuTmV0d29yawppbXBvcnQgYW5kcm9pZC5uZXQuTmV0d29ya0NhcGFiaWxpdGllcwppbXBvcnQgYW5kcm9pZC5uZXQuTmV0d29ya1JlcXVlc3QKaW1wb3J0IGFuZHJvaWQub3MuUG93ZXJNYW5hZ2VyCmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuQ29udGV4dENvbXBhdAppbXBvcnQgYW5kcm9pZHguY29yZS5hcHAuTm90aWZpY2F0aW9uQ29tcGF0CmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUubGlmZWN5Y2xlU2NvcGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VTZXJ2aWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcENvbnN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50Lk5vdGlmaWNhdGlvbklkCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuUmVsYXlTZXR0aW5nc0FjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmRlbGF5CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5jb2xsZWN0TGF0ZXN0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCgpjbGFzcyBSZWxheVNlcnZpY2UgOiBCYXNlU2VydmljZSgpIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFDVElPTl9TVEFSVCA9ICJpby5sZWdhZG8uYXBwLnJlbGF5LlNUQVJUIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFDVElPTl9TVE9QID0gImlvLmxlZ2Fkby5hcHAucmVsYXkuU1RPUCIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBQ1RJT05fVEVTVCA9ICJpby5sZWdhZG8uYXBwLnJlbGF5LlRFU1QiCgogICAgICAgIGZ1biBzdGFydChjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgICAgIHN0YXJ0QWN0aW9uKGNvbnRleHQsIEFDVElPTl9TVEFSVCkKICAgICAgICB9CgogICAgICAgIGZ1biB0ZXN0KGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICAgICAgc3RhcnRBY3Rpb24oY29udGV4dCwgQUNUSU9OX1RFU1QpCiAgICAgICAgfQoKICAgICAgICBmdW4gc3RvcChjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgICAgIGNvbnRleHQuZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmVkaXQoKQogICAgICAgICAgICAgICAgLnB1dEJvb2xlYW4oUHJlZmVyS2V5LnB1YmxpY1dlYlJlbGF5RW5hYmxlZCwgZmFsc2UpCiAgICAgICAgICAgICAgICAuYXBwbHkoKQogICAgICAgICAgICBydW5DYXRjaGluZyB7IGNvbnRleHQuc3RhcnRTZXJ2aWNlKEludGVudChjb250ZXh0LCBSZWxheVNlcnZpY2U6OmNsYXNzLmphdmEpLnNldEFjdGlvbihBQ1RJT05fU1RPUCkpIH0KICAgICAgICAgICAgY29udGV4dC5zdG9wU2VydmljZShJbnRlbnQoY29udGV4dCwgUmVsYXlTZXJ2aWNlOjpjbGFzcy5qYXZhKSkKICAgICAgICAgICAgUmVsYXlTdGF0ZVJlcG9zaXRvcnkudXBkYXRlKFJlbGF5Q29ubmVjdGlvblN0YXRlLkRpc2FibGVkKQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gc3RhcnRBY3Rpb24oY29udGV4dDogQ29udGV4dCwgYWN0aW9uOiBTdHJpbmcpIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgQ29udGV4dENvbXBhdC5zdGFydEZvcmVncm91bmRTZXJ2aWNlKAogICAgICAgICAgICAgICAgICAgIGNvbnRleHQsCiAgICAgICAgICAgICAgICAgICAgSW50ZW50KGNvbnRleHQsIFJlbGF5U2VydmljZTo6Y2xhc3MuamF2YSkuc2V0QWN0aW9uKGFjdGlvbikKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICAgICAgUmVsYXlTdGF0ZVJlcG9zaXRvcnkudXBkYXRlKAogICAgICAgICAgICAgICAgICAgIFJlbGF5Q29ubmVjdGlvblN0YXRlLkZhaWxlZChpdC5qYXZhQ2xhc3Muc2ltcGxlTmFtZS5pZkJsYW5rIHsgInNlcnZpY2Vfc3RhcnRfZmFpbGVkIiB9KQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgdmFsIGNvbm5lY3Rpdml0eU1hbmFnZXIgYnkgbGF6eSB7CiAgICAgICAgZ2V0U3lzdGVtU2VydmljZShDb250ZXh0LkNPTk5FQ1RJVklUWV9TRVJWSUNFKSBhcyBDb25uZWN0aXZpdHlNYW5hZ2VyCiAgICB9CiAgICBwcml2YXRlIHZhciByZWxheUNsaWVudDogUmVsYXlDbGllbnQ/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgc3RhdGVKb2I6IEpvYj8gPSBudWxsCiAgICBwcml2YXRlIHZhciB0ZXN0VGltZW91dEpvYjogSm9iPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHRlc3RDb21wbGV0aW9uSm9iOiBKb2I/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgY2FsbGJhY2tSZWdpc3RlcmVkID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIHRlc3RPbmx5ID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIHN0YXJ0R2VuZXJhdGlvbiA9IDBMCiAgICBwcml2YXRlIHZhciB3YWtlTG9jazogUG93ZXJNYW5hZ2VyLldha2VMb2NrPyA9IG51bGwKCiAgICBwcml2YXRlIHZhbCBuZXR3b3JrQ2FsbGJhY2sgPSBvYmplY3QgOiBDb25uZWN0aXZpdHlNYW5hZ2VyLk5ldHdvcmtDYWxsYmFjaygpIHsKICAgICAgICBvdmVycmlkZSBmdW4gb25BdmFpbGFibGUobmV0d29yazogTmV0d29yaykgPSB1cGRhdGVOZXR3b3JrKCkKICAgICAgICBvdmVycmlkZSBmdW4gb25Mb3N0KG5ldHdvcms6IE5ldHdvcmspID0gdXBkYXRlTmV0d29yaygpCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQ2FwYWJpbGl0aWVzQ2hhbmdlZChuZXR3b3JrOiBOZXR3b3JrLCBjYXBhYmlsaXRpZXM6IE5ldHdvcmtDYXBhYmlsaXRpZXMpID0gdXBkYXRlTmV0d29yaygpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlKCkgewogICAgICAgIHN1cGVyLm9uQ3JlYXRlKCkKICAgICAgICByZWdpc3Rlck5ldHdvcmtDYWxsYmFjaygpCiAgICAgICAgc3RhdGVKb2IgPSBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICBSZWxheVN0YXRlUmVwb3NpdG9yeS5zdGF0ZS5jb2xsZWN0TGF0ZXN0IHsgc3RhdGUgLT4KICAgICAgICAgICAgICAgIGlmIChzdGF0ZSAhPSBSZWxheUNvbm5lY3Rpb25TdGF0ZS5EaXNhYmxlZCkgc3RhcnRGb3JlZ3JvdW5kTm90aWZpY2F0aW9uKCkKICAgICAgICAgICAgICAgIGlmIChzdGF0ZSBpcyBSZWxheUNvbm5lY3Rpb25TdGF0ZS5Db25uZWN0ZWQgJiYgdGVzdE9ubHkpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgZ2VuZXJhdGlvbiA9IHN0YXJ0R2VuZXJhdGlvbgogICAgICAgICAgICAgICAgICAgIHRlc3RDb21wbGV0aW9uSm9iPy5jYW5jZWwoKQogICAgICAgICAgICAgICAgICAgIHRlc3RDb21wbGV0aW9uSm9iID0gbGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgZGVsYXkoMV8wMDApCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICh0ZXN0T25seSAmJiBnZW5lcmF0aW9uID09IHN0YXJ0R2VuZXJhdGlvbikgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgUmVsYXlTdGF0ZVJlcG9zaXRvcnkudXBkYXRlKFJlbGF5Q29ubmVjdGlvblN0YXRlLlRlc3RTdWNjZWVkZWQoc3RhdGUubGF0ZW5jeU1pbGxpcykpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdG9wU2VsZigpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnRDb21tYW5kKGludGVudDogSW50ZW50PywgZmxhZ3M6IEludCwgc3RhcnRJZDogSW50KTogSW50IHsKICAgICAgICBzdXBlci5vblN0YXJ0Q29tbWFuZChpbnRlbnQsIGZsYWdzLCBzdGFydElkKQogICAgICAgIHN0YXJ0R2VuZXJhdGlvbisrCiAgICAgICAgdGVzdFRpbWVvdXRKb2I/LmNhbmNlbCgpCiAgICAgICAgdGVzdFRpbWVvdXRKb2IgPSBudWxsCiAgICAgICAgdGVzdENvbXBsZXRpb25Kb2I/LmNhbmNlbCgpCiAgICAgICAgdGVzdENvbXBsZXRpb25Kb2IgPSBudWxsCiAgICAgICAgd2hlbiAoaW50ZW50Py5hY3Rpb24pIHsKICAgICAgICAgICAgQUNUSU9OX1NUT1AgLT4gewogICAgICAgICAgICAgICAgZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmVkaXQoKQogICAgICAgICAgICAgICAgICAgIC5wdXRCb29sZWFuKFByZWZlcktleS5wdWJsaWNXZWJSZWxheUVuYWJsZWQsIGZhbHNlKQogICAgICAgICAgICAgICAgICAgIC5hcHBseSgpCiAgICAgICAgICAgICAgICBSZWxheVN0YXRlUmVwb3NpdG9yeS51cGRhdGUoUmVsYXlDb25uZWN0aW9uU3RhdGUuRGlzYWJsZWQpCiAgICAgICAgICAgICAgICBzdG9wU2VsZigpCiAgICAgICAgICAgICAgICByZXR1cm4gU1RBUlRfTk9UX1NUSUNLWQogICAgICAgICAgICB9CiAgICAgICAgICAgIEFDVElPTl9URVNUIC0+IHRlc3RPbmx5ID0gdHJ1ZQogICAgICAgICAgICBlbHNlIC0+IHRlc3RPbmx5ID0gZmFsc2UKICAgICAgICB9CiAgICAgICAgaWYgKHRlc3RPbmx5KSByZWxlYXNlV2FrZUxvY2soKSBlbHNlIGFjcXVpcmVXYWtlTG9jaygpCiAgICAgICAgc3RhcnRSZWxheSgpCiAgICAgICAgcmV0dXJuIGlmICh0ZXN0T25seSkgU1RBUlRfTk9UX1NUSUNLWSBlbHNlIFNUQVJUX1NUSUNLWQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzaG91bGRTdG9wT25UYXNrUmVtb3ZlZCgpOiBCb29sZWFuID0gZmFsc2UKCiAgICBvdmVycmlkZSBmdW4gb25EZXN0cm95KCkgewogICAgICAgIHRlc3RUaW1lb3V0Sm9iPy5jYW5jZWwoKQogICAgICAgIHRlc3RDb21wbGV0aW9uSm9iPy5jYW5jZWwoKQogICAgICAgIHN0YXRlSm9iPy5jYW5jZWwoKQogICAgICAgIHJlbGF5Q2xpZW50Py5zdG9wKCkKICAgICAgICByZWxheUNsaWVudCA9IG51bGwKICAgICAgICByZWxlYXNlV2FrZUxvY2soKQogICAgICAgIGlmIChjYWxsYmFja1JlZ2lzdGVyZWQpIHJ1bkNhdGNoaW5nIHsgY29ubmVjdGl2aXR5TWFuYWdlci51bnJlZ2lzdGVyTmV0d29ya0NhbGxiYWNrKG5ldHdvcmtDYWxsYmFjaykgfQogICAgICAgIGNhbGxiYWNrUmVnaXN0ZXJlZCA9IGZhbHNlCiAgICAgICAgaWYgKCFkZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMuZ2V0Qm9vbGVhbihQcmVmZXJLZXkucHVibGljV2ViUmVsYXlFbmFibGVkLCBmYWxzZSkgJiYgIXRlc3RPbmx5KSB7CiAgICAgICAgICAgIFJlbGF5U3RhdGVSZXBvc2l0b3J5LnVwZGF0ZShSZWxheUNvbm5lY3Rpb25TdGF0ZS5EaXNhYmxlZCkKICAgICAgICB9CiAgICAgICAgc3VwZXIub25EZXN0cm95KCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc3RhcnRGb3JlZ3JvdW5kTm90aWZpY2F0aW9uKCkgewogICAgICAgIHZhbCBzZXR0aW5nc0ludGVudCA9IEludGVudCh0aGlzLCBSZWxheVNldHRpbmdzQWN0aXZpdHk6OmNsYXNzLmphdmEpCiAgICAgICAgdmFsIGNvbnRlbnRJbnRlbnQgPSBQZW5kaW5nSW50ZW50LmdldEFjdGl2aXR5KAogICAgICAgICAgICB0aGlzLAogICAgICAgICAgICBOb3RpZmljYXRpb25JZC5QdWJsaWNXZWJSZWxheVNlcnZpY2UsCiAgICAgICAgICAgIHNldHRpbmdzSW50ZW50LAogICAgICAgICAgICBQZW5kaW5nSW50ZW50LkZMQUdfVVBEQVRFX0NVUlJFTlQgb3IgUGVuZGluZ0ludGVudC5GTEFHX0lNTVVUQUJMRQogICAgICAgICkKICAgICAgICB2YWwgc3RvcEludGVudCA9IFBlbmRpbmdJbnRlbnQuZ2V0U2VydmljZSgKICAgICAgICAgICAgdGhpcywKICAgICAgICAgICAgTm90aWZpY2F0aW9uSWQuUHVibGljV2ViUmVsYXlTZXJ2aWNlICsgMSwKICAgICAgICAgICAgSW50ZW50KHRoaXMsIFJlbGF5U2VydmljZTo6Y2xhc3MuamF2YSkuc2V0QWN0aW9uKEFDVElPTl9TVE9QKSwKICAgICAgICAgICAgUGVuZGluZ0ludGVudC5GTEFHX1VQREFURV9DVVJSRU5UIG9yIFBlbmRpbmdJbnRlbnQuRkxBR19JTU1VVEFCTEUKICAgICAgICApCiAgICAgICAgdmFsIHN0YXRlVGV4dCA9IHdoZW4gKFJlbGF5U3RhdGVSZXBvc2l0b3J5LnN0YXRlLnZhbHVlKSB7CiAgICAgICAgICAgIFJlbGF5Q29ubmVjdGlvblN0YXRlLldhaXRpbmdGb3JOZXR3b3JrIC0+IGdldFN0cmluZyhSLnN0cmluZy5wdWJsaWNfd2ViX3JlbGF5X3dhaXRpbmdfbmV0d29yaykKICAgICAgICAgICAgaXMgUmVsYXlDb25uZWN0aW9uU3RhdGUuQ29ubmVjdGVkIC0+IGdldFN0cmluZyhSLnN0cmluZy5wdWJsaWNfd2ViX3JlbGF5X2Nvbm5lY3RlZCkKICAgICAgICAgICAgaXMgUmVsYXlDb25uZWN0aW9uU3RhdGUuVGVzdFN1Y2NlZWRlZCAtPiBnZXRTdHJpbmcoUi5zdHJpbmcucHVibGljX3dlYl9yZWxheV90ZXN0X3N1Y2NlZWRlZCkKICAgICAgICAgICAgZWxzZSAtPiBnZXRTdHJpbmcoUi5zdHJpbmcucHVibGljX3dlYl9yZWxheV9jb25uZWN0aW5nKQogICAgICAgIH0KICAgICAgICB2YWwgbm90aWZpY2F0aW9uID0gTm90aWZpY2F0aW9uQ29tcGF0LkJ1aWxkZXIodGhpcywgQXBwQ29uc3QuY2hhbm5lbElkV2ViKQogICAgICAgICAgICAuc2V0U21hbGxJY29uKFIuZHJhd2FibGUuaWNfd2ViX3NlcnZpY2Vfbm90aSkKICAgICAgICAgICAgLnNldENvbnRlbnRUaXRsZShnZXRTdHJpbmcoUi5zdHJpbmcucHVibGljX3dlYl9yZWxheSkpCiAgICAgICAgICAgIC5zZXRDb250ZW50VGV4dChzdGF0ZVRleHQpCiAgICAgICAgICAgIC5zZXRDb250ZW50SW50ZW50KGNvbnRlbnRJbnRlbnQpCiAgICAgICAgICAgIC5zZXRPbmdvaW5nKHRydWUpCiAgICAgICAgICAgIC5zZXRPbmx5QWxlcnRPbmNlKHRydWUpCiAgICAgICAgICAgIC5zZXRWaXNpYmlsaXR5KE5vdGlmaWNhdGlvbkNvbXBhdC5WSVNJQklMSVRZX1BSSVZBVEUpCiAgICAgICAgICAgIC5hZGRBY3Rpb24oUi5kcmF3YWJsZS5pY19zdG9wX2JsYWNrXzI0ZHAsIGdldFN0cmluZyhSLnN0cmluZy5jYW5jZWwpLCBzdG9wSW50ZW50KQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgIHN0YXJ0Rm9yZWdyb3VuZChOb3RpZmljYXRpb25JZC5QdWJsaWNXZWJSZWxheVNlcnZpY2UsIG5vdGlmaWNhdGlvbikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzdGFydFJlbGF5KCkgewogICAgICAgIHJlbGF5Q2xpZW50Py5zdG9wKCkKICAgICAgICByZWxheUNsaWVudCA9IG51bGwKICAgICAgICB2YWwgcmVzdWx0ID0gUmVsYXlDb25maWcubG9hZCh0aGlzKQogICAgICAgIHJlc3VsdC5vbkZhaWx1cmUgewogICAgICAgICAgICBSZWxheVN0YXRlUmVwb3NpdG9yeS51cGRhdGUoCiAgICAgICAgICAgICAgICBpZiAoIVJlbGF5U2VjcmV0U3RvcmUuaXNTdXBwb3J0ZWQpIFJlbGF5Q29ubmVjdGlvblN0YXRlLlVuc3VwcG9ydGVkUGxhdGZvcm0KICAgICAgICAgICAgICAgIGVsc2UgUmVsYXlDb25uZWN0aW9uU3RhdGUuQ29uZmlndXJhdGlvbkVycm9yKGl0Lm1lc3NhZ2UgPzogImludmFsaWRfY29uZmlndXJhdGlvbiIpCiAgICAgICAgICAgICkKICAgICAgICAgICAgc3RvcFNlbGYoKQogICAgICAgIH0ub25TdWNjZXNzIHsgY29uZmlnIC0+CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgY29uZmlnLnJlcXVpcmVEZXZpY2VIYW5kbGUoKSB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgICAgICBjb25maWcuaWRlbnRpdHkuc2VjcmV0LmZpbGwoMCkKICAgICAgICAgICAgICAgIFJlbGF5U3RhdGVSZXBvc2l0b3J5LnVwZGF0ZShSZWxheUNvbm5lY3Rpb25TdGF0ZS5Db25maWd1cmF0aW9uRXJyb3IoaXQubWVzc2FnZS5vckVtcHR5KCkpKQogICAgICAgICAgICAgICAgc3RvcFNlbGYoKQogICAgICAgICAgICAgICAgcmV0dXJuQG9uU3VjY2VzcwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJlbGF5Q2xpZW50ID0gUmVsYXlDbGllbnQoY29uZmlnKS5hbHNvIHsgaXQuc3RhcnQoaGFzVXNhYmxlTmV0d29yaygpKSB9CiAgICAgICAgICAgIGlmICh0ZXN0T25seSkgewogICAgICAgICAgICAgICAgdGVzdFRpbWVvdXRKb2I/LmNhbmNlbCgpCiAgICAgICAgICAgICAgICB0ZXN0VGltZW91dEpvYiA9IGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICAgICAgZGVsYXkoMzBfMDAwKQogICAgICAgICAgICAgICAgICAgIGlmIChSZWxheVN0YXRlUmVwb3NpdG9yeS5zdGF0ZS52YWx1ZSAhaXMgUmVsYXlDb25uZWN0aW9uU3RhdGUuQ29ubmVjdGVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFJlbGF5U3RhdGVSZXBvc2l0b3J5LnVwZGF0ZShSZWxheUNvbm5lY3Rpb25TdGF0ZS5GYWlsZWQoImNvbm5lY3Rpb25fdGVzdF90aW1lb3V0IikpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHN0b3BTZWxmKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWdpc3Rlck5ldHdvcmtDYWxsYmFjaygpIHsKICAgICAgICB2YWwgcmVxdWVzdCA9IE5ldHdvcmtSZXF1ZXN0LkJ1aWxkZXIoKQogICAgICAgICAgICAuYWRkQ2FwYWJpbGl0eShOZXR3b3JrQ2FwYWJpbGl0aWVzLk5FVF9DQVBBQklMSVRZX0lOVEVSTkVUKQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgIHJ1bkNhdGNoaW5nIHsgY29ubmVjdGl2aXR5TWFuYWdlci5yZWdpc3Rlck5ldHdvcmtDYWxsYmFjayhyZXF1ZXN0LCBuZXR3b3JrQ2FsbGJhY2spIH0KICAgICAgICAgICAgLm9uU3VjY2VzcyB7IGNhbGxiYWNrUmVnaXN0ZXJlZCA9IHRydWUgfQogICAgICAgICAgICAub25GYWlsdXJlIHsgUmVsYXlTdGF0ZVJlcG9zaXRvcnkudXBkYXRlKFJlbGF5Q29ubmVjdGlvblN0YXRlLkZhaWxlZCgibmV0d29ya19jYWxsYmFja19mYWlsZWQiKSkgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwZGF0ZU5ldHdvcmsoKSB7CiAgICAgICAgcmVsYXlDbGllbnQ/LnVwZGF0ZU5ldHdvcmtBdmFpbGFibGUoaGFzVXNhYmxlTmV0d29yaygpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGhhc1VzYWJsZU5ldHdvcmsoKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIG5ldHdvcmsgPSBjb25uZWN0aXZpdHlNYW5hZ2VyLmFjdGl2ZU5ldHdvcmsgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIGNhcGFiaWxpdGllcyA9IGNvbm5lY3Rpdml0eU1hbmFnZXIuZ2V0TmV0d29ya0NhcGFiaWxpdGllcyhuZXR3b3JrKSA/OiByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gY2FwYWJpbGl0aWVzLmhhc0NhcGFiaWxpdHkoTmV0d29ya0NhcGFiaWxpdGllcy5ORVRfQ0FQQUJJTElUWV9JTlRFUk5FVCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhY3F1aXJlV2FrZUxvY2soKSB7CiAgICAgICAgaWYgKHdha2VMb2NrPy5pc0hlbGQgPT0gdHJ1ZSkgcmV0dXJuCiAgICAgICAgdmFsIHBvd2VyTWFuYWdlciA9IGdldFN5c3RlbVNlcnZpY2UoQ29udGV4dC5QT1dFUl9TRVJWSUNFKSBhcyBQb3dlck1hbmFnZXIKICAgICAgICB3YWtlTG9jayA9IHBvd2VyTWFuYWdlci5uZXdXYWtlTG9jaygKICAgICAgICAgICAgUG93ZXJNYW5hZ2VyLlBBUlRJQUxfV0FLRV9MT0NLLAogICAgICAgICAgICAiJHBhY2thZ2VOYW1lOnB1YmxpY1dlYlJlbGF5IgogICAgICAgICkuYXBwbHkgewogICAgICAgICAgICBzZXRSZWZlcmVuY2VDb3VudGVkKGZhbHNlKQogICAgICAgICAgICBhY3F1aXJlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVsZWFzZVdha2VMb2NrKCkgewogICAgICAgIHdha2VMb2NrPy5sZXQgeyBsb2NrIC0+IGlmIChsb2NrLmlzSGVsZCkgbG9jay5yZWxlYXNlKCkgfQogICAgICAgIHdha2VMb2NrID0gbnVsbAogICAgfQp9Cg==
+package io.legado.app.service.relay
+
+import android.app.PendingIntent
+import android.content.Context
+import android.content.Intent
+import android.net.ConnectivityManager
+import android.net.Network
+import android.net.NetworkCapabilities
+import android.net.NetworkRequest
+import android.os.PowerManager
+import androidx.core.content.ContextCompat
+import androidx.core.app.NotificationCompat
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.BaseService
+import io.legado.app.constant.AppConst
+import io.legado.app.constant.NotificationId
+import io.legado.app.constant.PreferKey
+import io.legado.app.ui.config.RelaySettingsActivity
+import io.legado.app.utils.defaultSharedPreferences
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.collectLatest
+import kotlinx.coroutines.launch
+
+class RelayService : BaseService() {
+    companion object {
+        private const val ACTION_START = "io.legado.app.relay.START"
+        private const val ACTION_STOP = "io.legado.app.relay.STOP"
+        private const val ACTION_TEST = "io.legado.app.relay.TEST"
+
+        fun start(context: Context) {
+            startAction(context, ACTION_START)
+        }
+
+        fun test(context: Context) {
+            startAction(context, ACTION_TEST)
+        }
+
+        fun stop(context: Context) {
+            context.defaultSharedPreferences.edit()
+                .putBoolean(PreferKey.publicWebRelayEnabled, false)
+                .apply()
+            runCatching { context.startService(Intent(context, RelayService::class.java).setAction(ACTION_STOP)) }
+            context.stopService(Intent(context, RelayService::class.java))
+            RelayStateRepository.update(RelayConnectionState.Disabled)
+        }
+
+        private fun startAction(context: Context, action: String) {
+            runCatching {
+                ContextCompat.startForegroundService(
+                    context,
+                    Intent(context, RelayService::class.java).setAction(action)
+                )
+            }.onFailure {
+                RelayStateRepository.update(
+                    RelayConnectionState.Failed(it.javaClass.simpleName.ifBlank { "service_start_failed" })
+                )
+            }
+        }
+    }
+
+    private val connectivityManager by lazy {
+        getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
+    }
+    private var relayClient: RelayClient? = null
+    private var stateJob: Job? = null
+    private var testTimeoutJob: Job? = null
+    private var testCompletionJob: Job? = null
+    private var callbackRegistered = false
+    private var testOnly = false
+    private var startGeneration = 0L
+    private var wakeLock: PowerManager.WakeLock? = null
+
+    private val networkCallback = object : ConnectivityManager.NetworkCallback() {
+        override fun onAvailable(network: Network) = updateNetwork()
+        override fun onLost(network: Network) = updateNetwork()
+        override fun onCapabilitiesChanged(network: Network, capabilities: NetworkCapabilities) = updateNetwork()
+    }
+
+    override fun onCreate() {
+        super.onCreate()
+        registerNetworkCallback()
+        stateJob = lifecycleScope.launch {
+            RelayStateRepository.state.collectLatest { state ->
+                if (state != RelayConnectionState.Disabled) startForegroundNotification()
+                if (state is RelayConnectionState.Connected && testOnly) {
+                    val generation = startGeneration
+                    testCompletionJob?.cancel()
+                    testCompletionJob = lifecycleScope.launch {
+                        delay(1_000)
+                        if (testOnly && generation == startGeneration) {
+                            RelayStateRepository.update(RelayConnectionState.TestSucceeded(state.latencyMillis))
+                            stopSelf()
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        super.onStartCommand(intent, flags, startId)
+        startGeneration++
+        testTimeoutJob?.cancel()
+        testTimeoutJob = null
+        testCompletionJob?.cancel()
+        testCompletionJob = null
+        when (intent?.action) {
+            ACTION_STOP -> {
+                defaultSharedPreferences.edit()
+                    .putBoolean(PreferKey.publicWebRelayEnabled, false)
+                    .apply()
+                RelayStateRepository.update(RelayConnectionState.Disabled)
+                stopSelf()
+                return START_NOT_STICKY
+            }
+            ACTION_TEST -> testOnly = true
+            else -> testOnly = false
+        }
+        if (testOnly) releaseWakeLock() else acquireWakeLock()
+        startRelay()
+        return if (testOnly) START_NOT_STICKY else START_STICKY
+    }
+
+    override fun shouldStopOnTaskRemoved(): Boolean = false
+
+    override fun onDestroy() {
+        testTimeoutJob?.cancel()
+        testCompletionJob?.cancel()
+        stateJob?.cancel()
+        relayClient?.stop()
+        relayClient = null
+        releaseWakeLock()
+        if (callbackRegistered) runCatching { connectivityManager.unregisterNetworkCallback(networkCallback) }
+        callbackRegistered = false
+        if (!defaultSharedPreferences.getBoolean(PreferKey.publicWebRelayEnabled, false) && !testOnly) {
+            RelayStateRepository.update(RelayConnectionState.Disabled)
+        }
+        super.onDestroy()
+    }
+
+    override fun startForegroundNotification() {
+        val settingsIntent = Intent(this, RelaySettingsActivity::class.java)
+        val contentIntent = PendingIntent.getActivity(
+            this,
+            NotificationId.PublicWebRelayService,
+            settingsIntent,
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+        val stopIntent = PendingIntent.getService(
+            this,
+            NotificationId.PublicWebRelayService + 1,
+            Intent(this, RelayService::class.java).setAction(ACTION_STOP),
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+        val stateText = when (RelayStateRepository.state.value) {
+            RelayConnectionState.WaitingForNetwork -> getString(R.string.public_web_relay_waiting_network)
+            is RelayConnectionState.Connected -> getString(R.string.public_web_relay_connected)
+            is RelayConnectionState.TestSucceeded -> getString(R.string.public_web_relay_test_succeeded)
+            else -> getString(R.string.public_web_relay_connecting)
+        }
+        val notification = NotificationCompat.Builder(this, AppConst.channelIdWeb)
+            .setSmallIcon(R.drawable.ic_web_service_noti)
+            .setContentTitle(getString(R.string.public_web_relay))
+            .setContentText(stateText)
+            .setContentIntent(contentIntent)
+            .setOngoing(true)
+            .setOnlyAlertOnce(true)
+            .setVisibility(NotificationCompat.VISIBILITY_PRIVATE)
+            .addAction(R.drawable.ic_stop_black_24dp, getString(R.string.cancel), stopIntent)
+            .build()
+        startForeground(NotificationId.PublicWebRelayService, notification)
+    }
+
+    private fun startRelay() {
+        relayClient?.stop()
+        relayClient = null
+        val result = RelayConfig.load(this)
+        result.onFailure {
+            RelayStateRepository.update(
+                if (!RelaySecretStore.isSupported) RelayConnectionState.UnsupportedPlatform
+                else RelayConnectionState.ConfigurationError(it.message ?: "invalid_configuration")
+            )
+            stopSelf()
+        }.onSuccess { config ->
+            runCatching { config.requireDeviceHandle() }.onFailure {
+                config.identity.secret.fill(0)
+                RelayStateRepository.update(RelayConnectionState.ConfigurationError(it.message.orEmpty()))
+                stopSelf()
+                return@onSuccess
+            }
+            relayClient = RelayClient(config).also { it.start(hasUsableNetwork()) }
+            if (testOnly) {
+                testTimeoutJob?.cancel()
+                testTimeoutJob = lifecycleScope.launch {
+                    delay(30_000)
+                    if (RelayStateRepository.state.value !is RelayConnectionState.Connected) {
+                        RelayStateRepository.update(RelayConnectionState.Failed("connection_test_timeout"))
+                    }
+                    stopSelf()
+                }
+            }
+        }
+    }
+
+    private fun registerNetworkCallback() {
+        val request = NetworkRequest.Builder()
+            .addCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
+            .build()
+        runCatching { connectivityManager.registerNetworkCallback(request, networkCallback) }
+            .onSuccess { callbackRegistered = true }
+            .onFailure { RelayStateRepository.update(RelayConnectionState.Failed("network_callback_failed")) }
+    }
+
+    private fun updateNetwork() {
+        relayClient?.updateNetworkAvailable(hasUsableNetwork())
+    }
+
+    private fun hasUsableNetwork(): Boolean {
+        val network = connectivityManager.activeNetwork ?: return false
+        val capabilities = connectivityManager.getNetworkCapabilities(network) ?: return false
+        return capabilities.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET)
+    }
+
+    private fun acquireWakeLock() {
+        if (wakeLock?.isHeld == true) return
+        val powerManager = getSystemService(Context.POWER_SERVICE) as PowerManager
+        wakeLock = powerManager.newWakeLock(
+            PowerManager.PARTIAL_WAKE_LOCK,
+            "$packageName:publicWebRelay"
+        ).apply {
+            setReferenceCounted(false)
+            acquire()
+        }
+    }
+
+    private fun releaseWakeLock() {
+        wakeLock?.let { lock -> if (lock.isHeld) lock.release() }
+        wakeLock = null
+    }
+}

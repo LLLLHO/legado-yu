@@ -1,1 +1,78 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ3N5VmlkZW8KCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkJpdG1hcERyYXdhYmxlCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkRyYXdhYmxlCmltcG9ydCBhbmRyb2lkLnRleHQuU3Bhbm5hYmxlCmltcG9ydCBhbmRyb2lkLnRleHQuU3Bhbm5hYmxlU3RyaW5nQnVpbGRlcgppbXBvcnQgYW5kcm9pZC50ZXh0LlNwYW5uZWQKaW1wb3J0IGFuZHJvaWQudGV4dC5zdHlsZS5CYWNrZ3JvdW5kQ29sb3JTcGFuCmltcG9ydCBhbmRyb2lkLnRleHQuc3R5bGUuSW1hZ2VTcGFuCmltcG9ydCBtYXN0ZXIuZmxhbWUuZGFubWFrdS5jb250cm9sbGVyLklEYW5tYWt1VmlldwppbXBvcnQgbWFzdGVyLmZsYW1lLmRhbm1ha3UuZGFubWFrdS5tb2RlbC5CYXNlRGFubWFrdQppbXBvcnQgbWFzdGVyLmZsYW1lLmRhbm1ha3UuZGFubWFrdS5tb2RlbC5hbmRyb2lkLkJhc2VDYWNoZVN0dWZmZXIKaW1wb3J0IG1hc3Rlci5mbGFtZS5kYW5tYWt1LmRhbm1ha3UudXRpbC5JT1V0aWxzCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtCmltcG9ydCBqYXZhLm5ldC5NYWxmb3JtZWRVUkxFeGNlcHRpb24KaW1wb3J0IGphdmEubmV0LlVSTAppbXBvcnQgYW5kcm9pZHguY29yZS5ncmFwaGljcy50b0NvbG9ySW50CgpjbGFzcyBEYW5tYWt1QWRhcHRlcihwcml2YXRlIHZhbCBtRGFubWFrdVZpZXc6IElEYW5tYWt1Vmlldz8pIDogQmFzZUNhY2hlU3R1ZmZlci5Qcm94eSgpIHsKICAgIHByaXZhdGUgdmFyIG1EcmF3YWJsZTogRHJhd2FibGU/ID0gbnVsbAoKCiAgICBvdmVycmlkZSBmdW4gcHJlcGFyZURyYXdpbmcoZGFubWFrdTogQmFzZURhbm1ha3UsIGZyb21Xb3JrZXJUaHJlYWQ6IEJvb2xlYW4pIHsKICAgICAgICBpZiAoZGFubWFrdS50ZXh0IGlzIFNwYW5uZWQpIHsgLy8g5qC55o2u5L2g55qE5p2h5Lu25qOA5p+l5piv5ZCm6ZyA6KaB6ZyA6KaB5pu05paw5by55bmVCiAgICAgICAgICAgIC8vIEZJWE1FIOi/memHjOWPquaYr+eugOWNleWQr+S4que6v+eoi+adpeWKoOi9vei/nOeoi3VybOWbvueJh++8jOivt+S9v+eUqOS9oOiHquW3seeahOW8guatpee6v+eoi+axoO+8jOacgOWlveWKoOS4iuS9oOeahOe8k+WtmOaxoAogICAgICAgICAgICBvYmplY3QgOiBUaHJlYWQoKSB7CiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gcnVuKCkgewogICAgICAgICAgICAgICAgICAgIHZhbCB1cmwgPSAiaHR0cDovL3d3dy5iaWxpYmlsaS5jb20vZmF2aWNvbi5pY28iCiAgICAgICAgICAgICAgICAgICAgdmFyIGlucHV0U3RyZWFtOiBJbnB1dFN0cmVhbT8gPSBudWxsCiAgICAgICAgICAgICAgICAgICAgdmFyIGRyYXdhYmxlID0gbURyYXdhYmxlCiAgICAgICAgICAgICAgICAgICAgaWYgKGRyYXdhYmxlID09IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCB1cmxDb25uZWN0aW9uID0gVVJMKHVybCkub3BlbkNvbm5lY3Rpb24oKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaW5wdXRTdHJlYW0gPSB1cmxDb25uZWN0aW9uLmdldElucHV0U3RyZWFtKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRyYXdhYmxlID0gQml0bWFwRHJhd2FibGUuY3JlYXRlRnJvbVN0cmVhbShpbnB1dFN0cmVhbSwgImJpdG1hcCIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtRHJhd2FibGUgPSBkcmF3YWJsZQogICAgICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBNYWxmb3JtZWRVUkxFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGUucHJpbnRTdGFja1RyYWNlKCkKICAgICAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGUucHJpbnRTdGFja1RyYWNlKCkKICAgICAgICAgICAgICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIElPVXRpbHMuY2xvc2VRdWlldGx5KGlucHV0U3RyZWFtKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmIChkcmF3YWJsZSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGRyYXdhYmxlLnNldEJvdW5kcygwLCAwLCAxMDAsIDEwMCkKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHNwYW5uYWJsZSA9IGNyZWF0ZVNwYW5uYWJsZShkcmF3YWJsZSkKICAgICAgICAgICAgICAgICAgICAgICAgZGFubWFrdS50ZXh0ID0gc3Bhbm5hYmxlCiAgICAgICAgICAgICAgICAgICAgICAgIG1EYW5tYWt1Vmlldz8uaW52YWxpZGF0ZURhbm1ha3UoZGFubWFrdSwgZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfS5zdGFydCgpCiAgICAgICAgfQogICAgfQoKCiAgICBvdmVycmlkZSBmdW4gcmVsZWFzZVJlc291cmNlKGRhbm1ha3U6IEJhc2VEYW5tYWt1PykgewogICAgICAgIC8vIFRPRE8g6YeN6KaBOua4heeQhuWQq+aciUltYWdlU3BhbueahHRleHTkuK3nmoTkuIDkupvljaDnlKjlhoXlrZjnmoTotYTmupAg5L6L5aaCZHJhd2FibGUKICAgIH0KCgogICAgcHJpdmF0ZSBmdW4gY3JlYXRlU3Bhbm5hYmxlKGRyYXdhYmxlOiBEcmF3YWJsZSk6IFNwYW5uYWJsZVN0cmluZ0J1aWxkZXIgewogICAgICAgIHZhbCB0ZXh0ID0gImJpdG1hcCIKICAgICAgICB2YWwgc3Bhbm5hYmxlU3RyaW5nQnVpbGRlciA9IFNwYW5uYWJsZVN0cmluZ0J1aWxkZXIodGV4dCkKICAgICAgICB2YWwgc3BhbiA9IEltYWdlU3BhbihkcmF3YWJsZSkgLy9JbWFnZVNwYW4uQUxJR05fQk9UVE9NKTsKICAgICAgICBzcGFubmFibGVTdHJpbmdCdWlsZGVyLnNldFNwYW4oc3BhbiwgMCwgdGV4dC5sZW5ndGgsIFNwYW5uYWJsZS5TUEFOX0lOQ0xVU0lWRV9FWENMVVNJVkUpCiAgICAgICAgc3Bhbm5hYmxlU3RyaW5nQnVpbGRlci5hcHBlbmQoIuWbvuaWh+a3t+aOkiIpCiAgICAgICAgc3Bhbm5hYmxlU3RyaW5nQnVpbGRlci5zZXRTcGFuKAogICAgICAgICAgICBCYWNrZ3JvdW5kQ29sb3JTcGFuKCIjOEEyMjMzQjEiLnRvQ29sb3JJbnQoKSksCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgIHNwYW5uYWJsZVN0cmluZ0J1aWxkZXIubGVuZ3RoLAogICAgICAgICAgICBTcGFubmFibGUuU1BBTl9JTkNMVVNJVkVfSU5DTFVTSVZFCiAgICAgICAgKQogICAgICAgIHJldHVybiBzcGFubmFibGVTdHJpbmdCdWlsZGVyCiAgICB9Cn0=
+package io.legado.app.help.gsyVideo
+
+import android.graphics.drawable.BitmapDrawable
+import android.graphics.drawable.Drawable
+import android.text.Spannable
+import android.text.SpannableStringBuilder
+import android.text.Spanned
+import android.text.style.BackgroundColorSpan
+import android.text.style.ImageSpan
+import master.flame.danmaku.controller.IDanmakuView
+import master.flame.danmaku.danmaku.model.BaseDanmaku
+import master.flame.danmaku.danmaku.model.android.BaseCacheStuffer
+import master.flame.danmaku.danmaku.util.IOUtils
+import java.io.IOException
+import java.io.InputStream
+import java.net.MalformedURLException
+import java.net.URL
+import androidx.core.graphics.toColorInt
+
+class DanmakuAdapter(private val mDanmakuView: IDanmakuView?) : BaseCacheStuffer.Proxy() {
+    private var mDrawable: Drawable? = null
+
+
+    override fun prepareDrawing(danmaku: BaseDanmaku, fromWorkerThread: Boolean) {
+        if (danmaku.text is Spanned) { // 根据你的条件检查是否需要需要更新弹幕
+            // FIXME 这里只是简单启个线程来加载远程url图片，请使用你自己的异步线程池，最好加上你的缓存池
+            object : Thread() {
+                override fun run() {
+                    val url = "http://www.bilibili.com/favicon.ico"
+                    var inputStream: InputStream? = null
+                    var drawable = mDrawable
+                    if (drawable == null) {
+                        try {
+                            val urlConnection = URL(url).openConnection()
+                            inputStream = urlConnection.getInputStream()
+                            drawable = BitmapDrawable.createFromStream(inputStream, "bitmap")
+                            mDrawable = drawable
+                        } catch (e: MalformedURLException) {
+                            e.printStackTrace()
+                        } catch (e: IOException) {
+                            e.printStackTrace()
+                        } finally {
+                            IOUtils.closeQuietly(inputStream)
+                        }
+                    }
+                    if (drawable != null) {
+                        drawable.setBounds(0, 0, 100, 100)
+                        val spannable = createSpannable(drawable)
+                        danmaku.text = spannable
+                        mDanmakuView?.invalidateDanmaku(danmaku, false)
+                        return
+                    }
+                }
+            }.start()
+        }
+    }
+
+
+    override fun releaseResource(danmaku: BaseDanmaku?) {
+        // TODO 重要:清理含有ImageSpan的text中的一些占用内存的资源 例如drawable
+    }
+
+
+    private fun createSpannable(drawable: Drawable): SpannableStringBuilder {
+        val text = "bitmap"
+        val spannableStringBuilder = SpannableStringBuilder(text)
+        val span = ImageSpan(drawable) //ImageSpan.ALIGN_BOTTOM);
+        spannableStringBuilder.setSpan(span, 0, text.length, Spannable.SPAN_INCLUSIVE_EXCLUSIVE)
+        spannableStringBuilder.append("图文混排")
+        spannableStringBuilder.setSpan(
+            BackgroundColorSpan("#8A2233B1".toColorInt()),
+            0,
+            spannableStringBuilder.length,
+            Spannable.SPAN_INCLUSIVE_INCLUSIVE
+        )
+        return spannableStringBuilder
+    }
+}

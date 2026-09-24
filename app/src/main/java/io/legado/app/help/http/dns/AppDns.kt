@@ -1,1 +1,41 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMKCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuY3JvbmV0LkNyb25ldEludGVyY2VwdG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5jcm9uZXQuQ3JvbmV0Q29yb3V0aW5lSW50ZXJjZXB0b3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzCmltcG9ydCBva2h0dHAzLkRucwppbXBvcnQgb2todHRwMy5Pa0h0dHBDbGllbnQKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLnV0aWwuRW51bU1hcAoKLyoqIE9uZSBwcm9jZXNzIHNuYXBzaG90IHNoYXJlZCBieSBldmVyeSBzY29wZS4gUHJlZmVyZW5jZXMgYXJlIGFwcGxpZWQgYWZ0ZXIgYQogKiByZXN0YXJ0IHNvIGNsaWVudHMgcmV0YWluZWQgYnkgR2xpZGUvV2ViU29ja2V0IGNhbm5vdCBzaWxlbnRseSBrZWVwIG9sZCByb3V0ZXMuICovCm9iamVjdCBBcHBEbnMgewogICAgdmFsIGNvbmZpZzogTmV0d29ya0Ruc0NvbmZpZyBieSBsYXp5IHsgTmV0d29ya0Ruc1N0b3JlLmxvYWQoYXBwQ3R4KSB9CiAgICBwcml2YXRlIHZhbCBob3N0cyBieSBsYXp5IHsKICAgICAgICBEbnNIb3N0cy5wYXJzZShhcHBDdHguZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmdldFN0cmluZyhQcmVmZXJLZXkuY3VzdG9tSG9zdHMsIG51bGwpKQogICAgfQogICAgcHJpdmF0ZSB2YWwgdHJhbnNwb3J0IGJ5IGxhenkgewogICAgICAgIERvaFRyYW5zcG9ydChjb25maWcsIEZpbGUoYXBwQ3R4LmNhY2hlRGlyLCAibmV0d29yay1kb2gtdjEiKSkKICAgIH0KICAgIHByaXZhdGUgdmFsIHJlc29sdmVycyBieSBsYXp5IHsKICAgICAgICBFbnVtTWFwPERuc1Njb3BlLCBTY29wZWREbnM+KERuc1Njb3BlOjpjbGFzcy5qYXZhKS5hcHBseSB7CiAgICAgICAgICAgIERuc1Njb3BlLmVudHJpZXMuZm9yRWFjaCB7IHNjb3BlIC0+IHB1dChzY29wZSwgU2NvcGVkRG5zKGNvbmZpZywgc2NvcGUsIGhvc3RzLCBEbnMuU1lTVEVNKSB7IHRyYW5zcG9ydC5kbnMgfSkgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVzb2x2ZXIoc2NvcGU6IERuc1Njb3BlKTogU2NvcGVkRG5zID0gcmVxdWlyZU5vdE51bGwocmVzb2x2ZXJzW3Njb3BlXSkKCiAgICBmdW4gcmVxdWlyZXNPa0h0dHAoc2NvcGU6IERuc1Njb3BlKTogQm9vbGVhbiA9IHJlc29sdmVyKHNjb3BlKS5yZXF1aXJlc09rSHR0cAp9CgpmdW4gT2tIdHRwQ2xpZW50LkJ1aWxkZXIud2l0aERuc1Njb3BlKHNjb3BlOiBEbnNTY29wZSk6IE9rSHR0cENsaWVudC5CdWlsZGVyID0gYXBwbHkgewogICAgZG5zKEFwcERucy5yZXNvbHZlcihzY29wZSkpCiAgICBpZiAoQXBwRG5zLnJlcXVpcmVzT2tIdHRwKHNjb3BlKSkgd2l0aG91dENyb25ldCgpCn0KCmZ1biBPa0h0dHBDbGllbnQuQnVpbGRlci53aXRob3V0Q3JvbmV0KCk6IE9rSHR0cENsaWVudC5CdWlsZGVyID0gYXBwbHkgewogICAgaW50ZXJjZXB0b3JzKCkucmVtb3ZlQWxsIHsgaXQgaXMgQ3JvbmV0SW50ZXJjZXB0b3IgfHwgaXQgaXMgQ3JvbmV0Q29yb3V0aW5lSW50ZXJjZXB0b3IgfQp9Cg==
+package io.legado.app.help.http.dns
+
+import io.legado.app.constant.PreferKey
+import io.legado.app.lib.cronet.CronetInterceptor
+import io.legado.app.lib.cronet.CronetCoroutineInterceptor
+import io.legado.app.utils.defaultSharedPreferences
+import okhttp3.Dns
+import okhttp3.OkHttpClient
+import splitties.init.appCtx
+import java.io.File
+import java.util.EnumMap
+
+/** One process snapshot shared by every scope. Preferences are applied after a
+ * restart so clients retained by Glide/WebSocket cannot silently keep old routes. */
+object AppDns {
+    val config: NetworkDnsConfig by lazy { NetworkDnsStore.load(appCtx) }
+    private val hosts by lazy {
+        DnsHosts.parse(appCtx.defaultSharedPreferences.getString(PreferKey.customHosts, null))
+    }
+    private val transport by lazy {
+        DohTransport(config, File(appCtx.cacheDir, "network-doh-v1"))
+    }
+    private val resolvers by lazy {
+        EnumMap<DnsScope, ScopedDns>(DnsScope::class.java).apply {
+            DnsScope.entries.forEach { scope -> put(scope, ScopedDns(config, scope, hosts, Dns.SYSTEM) { transport.dns }) }
+        }
+    }
+
+    fun resolver(scope: DnsScope): ScopedDns = requireNotNull(resolvers[scope])
+
+    fun requiresOkHttp(scope: DnsScope): Boolean = resolver(scope).requiresOkHttp
+}
+
+fun OkHttpClient.Builder.withDnsScope(scope: DnsScope): OkHttpClient.Builder = apply {
+    dns(AppDns.resolver(scope))
+    if (AppDns.requiresOkHttp(scope)) withoutCronet()
+}
+
+fun OkHttpClient.Builder.withoutCronet(): OkHttpClient.Builder = apply {
+    interceptors().removeAll { it is CronetInterceptor || it is CronetCoroutineInterceptor }
+}

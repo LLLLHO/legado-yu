@@ -1,1 +1,39 @@
-PHRlbXBsYXRlPgogIDxlbC10YWJzIHYtbW9kZWw9ImN1cnJlbnRfdGFiIj4KICAgIDxlbC10YWItcGFuZQogICAgICB2LWZvcj0iKHRhYiwgaW5kZXgpIGluIHRhYkRhdGEiCiAgICAgIDprZXk9InRhYlswXSIKICAgICAgOm5hbWU9InRhYlswXSIKICAgICAgOmxhYmVsPSJ0YWJbMV0iCiAgICA+CiAgICAgIDxzb3VyY2UtanNvbiB2LWlmPSJpbmRleCA9PSAwIiAvPgogICAgICA8c291cmNlLWRlYnVnIHYtaWY9ImluZGV4ID09IDEiIC8+CiAgICAgIDxzb3VyY2UtbGlzdCB2LWlmPSJpbmRleCA9PSAyIiAvPgogICAgICA8c291cmNlLWhlbHAgdi1pZj0iaW5kZXggPT0gMyIgLz4KICAgIDwvZWwtdGFiLXBhbmU+CiAgPC9lbC10YWJzPgo8L3RlbXBsYXRlPgoKPHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IHVzZVNvdXJjZVN0b3JlIH0gZnJvbSAnQC9zdG9yZScKCmNvbnN0IHN0b3JlID0gdXNlU291cmNlU3RvcmUoKQoKY29uc3QgY3VycmVudF90YWIgPSBjb21wdXRlZCh7CiAgZ2V0OiAoKSA9PiBzdG9yZS5jdXJyZW50VGFiLAogIHNldDogdmFsID0+IChzdG9yZS5jdXJyZW50VGFiID0gdmFsKSwKfSkKCmNvbnN0IHRhYkRhdGEgPSByZWYoWwogIFsnZWRpdFRhYicsICfnvJbovpHmupAnXSwKICBbJ2VkaXREZWJ1ZycsICfosIPor5XmupAnXSwKICBbJ2VkaXRMaXN0JywgJ+a6kOWIl+ihqCddLAogIFsnZWRpdEhlbHAnLCAn5biu5Yqp5L+h5oGvJ10sCl0pCjwvc2NyaXB0PgoKPHN0eWxlIGxhbmc9InNjc3MiIHNjb3BlZD4KOmRlZXAoLmVsLXRhYnNfX2hlYWRlcikgewogIG1hcmdpbi1ib3R0b206IDVweDsKfQo8L3N0eWxlPgo=
+<template>
+  <el-tabs v-model="current_tab">
+    <el-tab-pane
+      v-for="(tab, index) in tabData"
+      :key="tab[0]"
+      :name="tab[0]"
+      :label="tab[1]"
+    >
+      <source-json v-if="index == 0" />
+      <source-debug v-if="index == 1" />
+      <source-list v-if="index == 2" />
+      <source-help v-if="index == 3" />
+    </el-tab-pane>
+  </el-tabs>
+</template>
+
+<script setup lang="ts">
+import { useSourceStore } from '@/store'
+
+const store = useSourceStore()
+
+const current_tab = computed({
+  get: () => store.currentTab,
+  set: val => (store.currentTab = val),
+})
+
+const tabData = ref([
+  ['editTab', '编辑源'],
+  ['editDebug', '调试源'],
+  ['editList', '源列表'],
+  ['editHelp', '帮助信息'],
+])
+</script>
+
+<style lang="scss" scoped>
+:deep(.el-tabs__header) {
+  margin-bottom: 5px;
+}
+</style>

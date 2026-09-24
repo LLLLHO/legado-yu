@@ -1,1 +1,109 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEF1dG9UYXNrVG9jRGlmZlRlc3QgewoKICAgIHByaXZhdGUgZnVuIGNoYXB0ZXIoCiAgICAgICAgdXJsOiBTdHJpbmcsCiAgICAgICAgdGl0bGU6IFN0cmluZyA9IHVybCwKICAgICAgICBiYXNlVXJsOiBTdHJpbmcgPSAiaHR0cHM6Ly9leGFtcGxlLmNvbS90b2MvIgogICAgKSA9IEF1dG9UYXNrQ2hhcHRlclNuYXBzaG90KHVybCA9IHVybCwgdGl0bGUgPSB0aXRsZSwgYmFzZVVybCA9IGJhc2VVcmwpCgogICAgQFRlc3QKICAgIGZ1biBhcHBlbmRzT25seVVuc2VlbkNoYXB0ZXJzKCkgewogICAgICAgIHZhbCBkaWZmID0gQXV0b1Rhc2tUb2NEaWZmLmJldHdlZW4oCiAgICAgICAgICAgIGxpc3RPZihjaGFwdGVyKCJhIiksIGNoYXB0ZXIoImIiKSksCiAgICAgICAgICAgIGxpc3RPZihjaGFwdGVyKCJhIiksIGNoYXB0ZXIoImIiKSwgY2hhcHRlcigiYyIpKQogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigidXJsOmh0dHBzOi8vZXhhbXBsZS5jb20vdG9jL2MiKSwgZGlmZi5hZGRlZC5tYXAgeyBpdC5rZXkgfSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgZGlmZi5uZXdDb3VudCkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJjIiksIGRpZmYuYXBwZW5kZWQubWFwIHsgaXQudGl0bGUgfSkKICAgICAgICBhc3NlcnRUcnVlKGRpZmYubW92ZWQuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gaW5zZXJ0aW9uSXNOb3RDb3VudGVkQXNFdmVyeUZvbGxvd2luZ0NoYXB0ZXJCZWluZ05ldygpIHsKICAgICAgICB2YWwgZGlmZiA9IEF1dG9UYXNrVG9jRGlmZi5iZXR3ZWVuKAogICAgICAgICAgICBsaXN0T2YoY2hhcHRlcigiYSIpLCBjaGFwdGVyKCJjIikpLAogICAgICAgICAgICBsaXN0T2YoY2hhcHRlcigiYSIpLCBjaGFwdGVyKCJiIiksIGNoYXB0ZXIoImMiKSkKICAgICAgICApCgogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImIiKSwgZGlmZi5hZGRlZC5tYXAgeyBpdC50aXRsZSB9KQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImIiKSwgZGlmZi5pbnNlcnRlZC5tYXAgeyBpdC50aXRsZSB9KQogICAgICAgIGFzc2VydEVxdWFscygxLCBkaWZmLm1vdmVkLnNpemUpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBkZXRlY3RzUmVvcmRlcldpdGhvdXRSZXBvcnRpbmdOZXdDaGFwdGVycygpIHsKICAgICAgICB2YWwgZGlmZiA9IEF1dG9UYXNrVG9jRGlmZi5iZXR3ZWVuKAogICAgICAgICAgICBsaXN0T2YoY2hhcHRlcigiYSIpLCBjaGFwdGVyKCJiIiksIGNoYXB0ZXIoImMiKSksCiAgICAgICAgICAgIGxpc3RPZihjaGFwdGVyKCJjIiksIGNoYXB0ZXIoImEiKSwgY2hhcHRlcigiYiIpKQogICAgICAgICkKCiAgICAgICAgYXNzZXJ0VHJ1ZShkaWZmLmFkZGVkLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnRUcnVlKGRpZmYucmVtb3ZlZC5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDMsIGRpZmYubW92ZWQuc2l6ZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGRldGVjdHNEZWxldGlvbkFuZER1cGxpY2F0ZUlkZW50aXRpZXMoKSB7CiAgICAgICAgdmFsIGRpZmYgPSBBdXRvVGFza1RvY0RpZmYuYmV0d2VlbigKICAgICAgICAgICAgbGlzdE9mKGNoYXB0ZXIoImEiKSwgY2hhcHRlcigiYiIpLCBjaGFwdGVyKCJiIiksIGNoYXB0ZXIoImMiKSksCiAgICAgICAgICAgIGxpc3RPZihjaGFwdGVyKCJhIiksIGNoYXB0ZXIoImIiKSwgY2hhcHRlcigiYyIpKQogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigiYiIpLCBkaWZmLnJlbW92ZWQubWFwIHsgaXQudGl0bGUgfSkKICAgICAgICBhc3NlcnRUcnVlKGRpZmYuZHVwbGljYXRlS2V5cy5jb250YWlucygidXJsOmh0dHBzOi8vZXhhbXBsZS5jb20vdG9jL2IiKSkKICAgICAgICBhc3NlcnRUcnVlKGRpZmYuaGFzRHVwbGljYXRlQ2hhcHRlcnMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biB1c2VzVW5pcXVlVGl0bGVXaGVuQVN0YWJsZVVybENoYW5nZXMoKSB7CiAgICAgICAgdmFsIGRpZmYgPSBBdXRvVGFza1RvY0RpZmYuYmV0d2VlbigKICAgICAgICAgICAgbGlzdE9mKGNoYXB0ZXIoIm9sZCIsIHRpdGxlID0gIkNoYXB0ZXIgT25lIikpLAogICAgICAgICAgICBsaXN0T2YoY2hhcHRlcigibmV3IiwgdGl0bGUgPSAiQ2hhcHRlciBPbmUiKSkKICAgICAgICApCgogICAgICAgIGFzc2VydFRydWUoZGlmZi5hZGRlZC5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShkaWZmLnJlbW92ZWQuaXNFbXB0eSgpKQogICAgICAgIGFzc2VydFRydWUoZGlmZi5tb3ZlZC5pc0VtcHR5KCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biB2b2x1bWVJZGVudGl0eURvZXNOb3REZXBlbmRPbkdlbmVyYXRlZFVybCgpIHsKICAgICAgICB2YWwgZGlmZiA9IEF1dG9UYXNrVG9jRGlmZi5iZXR3ZWVuKAogICAgICAgICAgICBsaXN0T2YoCiAgICAgICAgICAgICAgICBBdXRvVGFza0NoYXB0ZXJTbmFwc2hvdCgKICAgICAgICAgICAgICAgICAgICB1cmwgPSAiVm9sdW1lMCIsCiAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSAiVm9sdW1lIE9uZSIsCiAgICAgICAgICAgICAgICAgICAgaXNWb2x1bWUgPSB0cnVlCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICksCiAgICAgICAgICAgIGxpc3RPZigKICAgICAgICAgICAgICAgIEF1dG9UYXNrQ2hhcHRlclNuYXBzaG90KAogICAgICAgICAgICAgICAgICAgIHVybCA9ICJWb2x1bWUtMC1nZW5lcmF0ZWQiLAogICAgICAgICAgICAgICAgICAgIHRpdGxlID0gIlZvbHVtZSBPbmUiLAogICAgICAgICAgICAgICAgICAgIGlzVm9sdW1lID0gdHJ1ZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRUcnVlKGRpZmYuYWRkZWQuaXNFbXB0eSgpKQogICAgICAgIGFzc2VydFRydWUoZGlmZi5yZW1vdmVkLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGNhbm9uaWNhbGl6ZXNSZWxhdGl2ZVVybHNBZ2FpbnN0QmFzZSgpIHsKICAgICAgICB2YWwgZGlmZiA9IEF1dG9UYXNrVG9jRGlmZi5iZXR3ZWVuKAogICAgICAgICAgICBsaXN0T2YoY2hhcHRlcigiLi4vY2hhcHRlci0xIiwgYmFzZVVybCA9ICJodHRwczovL2V4YW1wbGUuY29tL2Jvb2svdG9jLyIpKSwKICAgICAgICAgICAgbGlzdE9mKGNoYXB0ZXIoImh0dHBzOi8vRVhBTVBMRS5jb20vYm9vay9jaGFwdGVyLTEiKSkKICAgICAgICApCgogICAgICAgIGFzc2VydFRydWUoZGlmZi5hZGRlZC5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShkaWZmLnJlbW92ZWQuaXNFbXB0eSgpKQogICAgfQp9Cg==
+package io.legado.app.model
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class AutoTaskTocDiffTest {
+
+    private fun chapter(
+        url: String,
+        title: String = url,
+        baseUrl: String = "https://example.com/toc/"
+    ) = AutoTaskChapterSnapshot(url = url, title = title, baseUrl = baseUrl)
+
+    @Test
+    fun appendsOnlyUnseenChapters() {
+        val diff = AutoTaskTocDiff.between(
+            listOf(chapter("a"), chapter("b")),
+            listOf(chapter("a"), chapter("b"), chapter("c"))
+        )
+
+        assertEquals(listOf("url:https://example.com/toc/c"), diff.added.map { it.key })
+        assertEquals(1, diff.newCount)
+        assertEquals(listOf("c"), diff.appended.map { it.title })
+        assertTrue(diff.moved.isEmpty())
+    }
+
+    @Test
+    fun insertionIsNotCountedAsEveryFollowingChapterBeingNew() {
+        val diff = AutoTaskTocDiff.between(
+            listOf(chapter("a"), chapter("c")),
+            listOf(chapter("a"), chapter("b"), chapter("c"))
+        )
+
+        assertEquals(listOf("b"), diff.added.map { it.title })
+        assertEquals(listOf("b"), diff.inserted.map { it.title })
+        assertEquals(1, diff.moved.size)
+    }
+
+    @Test
+    fun detectsReorderWithoutReportingNewChapters() {
+        val diff = AutoTaskTocDiff.between(
+            listOf(chapter("a"), chapter("b"), chapter("c")),
+            listOf(chapter("c"), chapter("a"), chapter("b"))
+        )
+
+        assertTrue(diff.added.isEmpty())
+        assertTrue(diff.removed.isEmpty())
+        assertEquals(3, diff.moved.size)
+    }
+
+    @Test
+    fun detectsDeletionAndDuplicateIdentities() {
+        val diff = AutoTaskTocDiff.between(
+            listOf(chapter("a"), chapter("b"), chapter("b"), chapter("c")),
+            listOf(chapter("a"), chapter("b"), chapter("c"))
+        )
+
+        assertEquals(listOf("b"), diff.removed.map { it.title })
+        assertTrue(diff.duplicateKeys.contains("url:https://example.com/toc/b"))
+        assertTrue(diff.hasDuplicateChapters)
+    }
+
+    @Test
+    fun usesUniqueTitleWhenAStableUrlChanges() {
+        val diff = AutoTaskTocDiff.between(
+            listOf(chapter("old", title = "Chapter One")),
+            listOf(chapter("new", title = "Chapter One"))
+        )
+
+        assertTrue(diff.added.isEmpty())
+        assertTrue(diff.removed.isEmpty())
+        assertTrue(diff.moved.isEmpty())
+    }
+
+    @Test
+    fun volumeIdentityDoesNotDependOnGeneratedUrl() {
+        val diff = AutoTaskTocDiff.between(
+            listOf(
+                AutoTaskChapterSnapshot(
+                    url = "Volume0",
+                    title = "Volume One",
+                    isVolume = true
+                )
+            ),
+            listOf(
+                AutoTaskChapterSnapshot(
+                    url = "Volume-0-generated",
+                    title = "Volume One",
+                    isVolume = true
+                )
+            )
+        )
+
+        assertTrue(diff.added.isEmpty())
+        assertTrue(diff.removed.isEmpty())
+    }
+
+    @Test
+    fun canonicalizesRelativeUrlsAgainstBase() {
+        val diff = AutoTaskTocDiff.between(
+            listOf(chapter("../chapter-1", baseUrl = "https://example.com/book/toc/")),
+            listOf(chapter("https://EXAMPLE.com/book/chapter-1"))
+        )
+
+        assertTrue(diff.added.isEmpty())
+        assertTrue(diff.removed.isEmpty())
+    }
+}

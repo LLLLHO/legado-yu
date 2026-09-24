@@ -1,1 +1,161 @@
-PHRlbXBsYXRlPgogIDxlbC1pbnB1dAogICAgdi1tb2RlbD0ic2VhcmNoS2V5IgogICAgY2xhc3M9InNlYXJjaCIKICAgIDpwcmVmaXgtaWNvbj0iU2VhcmNoIgogICAgcGxhY2Vob2xkZXI9Iuetm+mAiea6kCIKICAvPgogIDxkaXYgY2xhc3M9InRvb2wiPgogICAgPGVsLWJ1dHRvbiBAY2xpY2s9ImltcG9ydFNvdXJjZUZpbGUiIDppY29uPSJGb2xkZXIiPuaJk+W8gDwvZWwtYnV0dG9uPgogICAgPGVsLWJ1dHRvbgogICAgICA6ZGlzYWJsZWQ9InNvdXJjZXNGaWx0ZXJlZC5sZW5ndGggPT09IDAiCiAgICAgIEBjbGljaz0ib3V0RXhwb3J0IgogICAgICA6aWNvbj0iRG93bmxvYWQiCiAgICA+CiAgICAgIOWvvOWHujwvZWwtYnV0dG9uCiAgICA+CiAgICA8ZWwtYnV0dG9uCiAgICAgIHR5cGU9ImRhbmdlciIKICAgICAgOmljb249IkRlbGV0ZSIKICAgICAgQGNsaWNrPSJkZWxldGVTZWxlY3RTb3VyY2VzIgogICAgICA6ZGlzYWJsZWQ9InNvdXJjZVNlbGVjdC5sZW5ndGggPT09IDAiCiAgICAgID7liKDpmaQ8L2VsLWJ1dHRvbgogICAgPgogICAgPGVsLWJ1dHRvbgogICAgICB0eXBlPSJkYW5nZXIiCiAgICAgIDppY29uPSJEZWxldGUiCiAgICAgIEBjbGljaz0iY2xlYXJBbGxTb3VyY2VzIgogICAgICA6ZGlzYWJsZWQ9InNvdXJjZXMubGVuZ3RoID09PSAwIgogICAgICA+5riF56m6PC9lbC1idXR0b24KICAgID4KICA8L2Rpdj4KICA8ZWwtY2hlY2tib3gtZ3JvdXAgaWQ9InNvdXJjZS1saXN0IiB2LW1vZGVsPSJzb3VyY2VVcmxTZWxlY3QiPgogICAgPHZpcnR1YWwtbGlzdAogICAgICBzdHlsZT0iaGVpZ2h0OiAxMDAlOyBvdmVyZmxvdy15OiBhdXRvOyBvdmVyZmxvdy14OiBoaWRkZW4iCiAgICAgIDpkYXRhLWtleT0iKHNvdXJjZTogU291cmNlKSA9PiBnZXRTb3VyY2VOYW1lKHNvdXJjZSkiCiAgICAgIDpkYXRhLXNvdXJjZXM9InNvdXJjZXNGaWx0ZXJlZCIKICAgICAgOmRhdGEtY29tcG9uZW50PSJTb3VyY2VJdGVtIgogICAgICA6ZXN0aW1hdGUtc2l6ZT0iNDUiCiAgICAvPgogIDwvZWwtY2hlY2tib3gtZ3JvdXA+CjwvdGVtcGxhdGU+Cgo8c2NyaXB0IHNldHVwIGxhbmc9InRzIj4KaW1wb3J0IEFQSSBmcm9tICdAYXBpJwppbXBvcnQgeyBGb2xkZXIsIERlbGV0ZSwgRG93bmxvYWQsIFNlYXJjaCB9IGZyb20gJ0BlbGVtZW50LXBsdXMvaWNvbnMtdnVlJwppbXBvcnQgewogIGlzU291cmNlTWF0Y2hlcywKICBnZXRTb3VyY2VVbmlxdWVLZXksCiAgZ2V0U291cmNlTmFtZSwKICBjb252ZXJ0U291cmNlc1RvTWFwLAp9IGZyb20gJ0B1dGlscy9zb3VjZScKaW1wb3J0IFZpcnR1YWxMaXN0IGZyb20gJ3Z1ZTMtdmlydHVhbC1zY3JvbGwtbGlzdCcKaW1wb3J0IFNvdXJjZUl0ZW0gZnJvbSAnLi9Tb3VyY2VJdGVtLnZ1ZScKaW1wb3J0IHR5cGUgeyBTb3VyY2UgfSBmcm9tICdAL3NvdXJjZScKCmNvbnN0IHN0b3JlID0gdXNlU291cmNlU3RvcmUoKQpjb25zdCBzb3VyY2VVcmxTZWxlY3QgPSByZWY8c3RyaW5nW10+KFtdKQpjb25zdCBzZWFyY2hLZXkgPSByZWYoJycpCmNvbnN0IHNvdXJjZXMgPSBjb21wdXRlZCgoKSA9PiBzdG9yZS5zb3VyY2VzKQoKLyog562b6YCJ5rqQICovCmNvbnN0IHNvdXJjZXNGaWx0ZXJlZCA9IGNvbXB1dGVkPFNvdXJjZVtdPigoKSA9PiB7CiAgY29uc3Qga2V5ID0gc2VhcmNoS2V5LnZhbHVlCiAgaWYgKGtleSA9PT0gJycpIHJldHVybiBzb3VyY2VzLnZhbHVlCiAgcmV0dXJuIHNvdXJjZXMudmFsdWUuZmlsdGVyKHNvdXJjZSA9PiBpc1NvdXJjZU1hdGNoZXMoc291cmNlLCBrZXkpKQp9KQovLyDorqHnrpflvZPliY3nrZvpgInlhbPplK7or43kuIvnmoTpgInkuK3mupAKY29uc3Qgc291cmNlU2VsZWN0ID0gY29tcHV0ZWQ8U291cmNlW10+KCgpID0+IHsKICBjb25zdCB1cmxzID0gc291cmNlVXJsU2VsZWN0LnZhbHVlCiAgaWYgKHVybHMubGVuZ3RoID09IDApIHJldHVybiBbXQogIGNvbnN0IHNvdXJjZXNGaWx0ZXJlZE1hcCA9CiAgICBzZWFyY2hLZXkudmFsdWUgPT0gJycKICAgICAgPyBzdG9yZS5zb3VyY2VzTWFwCiAgICAgIDogY29udmVydFNvdXJjZXNUb01hcChzb3VyY2VzRmlsdGVyZWQudmFsdWUpCiAgcmV0dXJuIHVybHMucmVkdWNlKChzb3VyY2VzLCBzb3VyY2VVcmwpID0+IHsKICAgIGNvbnN0IHNvdXJjZSA9IHNvdXJjZXNGaWx0ZXJlZE1hcC5nZXQoc291cmNlVXJsKQogICAgaWYgKHNvdXJjZSkgc291cmNlcy5wdXNoKHNvdXJjZSkKICAgIHJldHVybiBzb3VyY2VzCiAgfSwgW10gYXMgU291cmNlW10pCn0pCgpjb25zdCBkZWxldGVTZWxlY3RTb3VyY2VzID0gKCkgPT4gewogIGNvbnN0IHNvdXJjZVNlbGVjdFZhbHVlID0gc291cmNlU2VsZWN0LnZhbHVlCiAgQVBJLmRlbGV0ZVNvdXJjZShzb3VyY2VTZWxlY3RWYWx1ZSkudGhlbigoeyBkYXRhIH0pID0+IHsKICAgIGlmICghZGF0YS5pc1N1Y2Nlc3MpIHJldHVybiBFbE1lc3NhZ2UuZXJyb3IoZGF0YS5lcnJvck1zZykKICAgIHN0b3JlLmRlbGV0ZVNvdXJjZXMoc291cmNlU2VsZWN0VmFsdWUpCiAgICBjb25zdCBzb3VyY2VVcmxTZWxlY3RSYXdWYWx1ZSA9IHRvUmF3KHNvdXJjZVVybFNlbGVjdC52YWx1ZSkKICAgIHNvdXJjZVNlbGVjdFZhbHVlLmZvckVhY2goc291cmNlID0+IHsKICAgICAgY29uc3QgaW5kZXggPSBzb3VyY2VVcmxTZWxlY3RSYXdWYWx1ZS5pbmRleE9mKGdldFNvdXJjZVVuaXF1ZUtleShzb3VyY2UpKQogICAgICBpZiAoaW5kZXggPiAtMSkgc291cmNlVXJsU2VsZWN0UmF3VmFsdWUuc3BsaWNlKGluZGV4LCAxKQogICAgfSkKICAgIHNvdXJjZVVybFNlbGVjdC52YWx1ZSA9IHNvdXJjZVVybFNlbGVjdFJhd1ZhbHVlCiAgfSkKfQpjb25zdCBjbGVhckFsbFNvdXJjZXMgPSAoKSA9PiB7CiAgc3RvcmUuY2xlYXJBbGxTb3VyY2UoKQogIHNvdXJjZVVybFNlbGVjdC52YWx1ZSA9IFtdCn0KCi8v5a+85YWl5pys5Zyw5paH5Lu2CmNvbnN0IGltcG9ydFNvdXJjZUZpbGUgPSAoKSA9PiB7CiAgY29uc3QgaW5wdXQgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdpbnB1dCcpCiAgaW5wdXQudHlwZSA9ICdmaWxlJwogIGlucHV0LmFjY2VwdCA9ICcuanNvbiwudHh0JwogIGlucHV0LmFkZEV2ZW50TGlzdGVuZXIoJ2NoYW5nZScsICgpID0+IHsKICAgIGNvbnN0IGZpbGVzID0gaW5wdXQuZmlsZXMKICAgIGlmIChmaWxlcyA9PT0gbnVsbCkgewogICAgICByZXR1cm4gRWxNZXNzYWdlLmluZm8oJ+acqumAieaLqeaWh+S7ticpCiAgICB9CiAgICBjb25zdCByZWFkZXIgPSBuZXcgRmlsZVJlYWRlcigpCiAgICByZWFkZXIucmVhZEFzVGV4dChmaWxlc1swXSkKICAgIHJlYWRlci5vbmxvYWQgPSAoKSA9PiB7CiAgICAgIHRyeSB7CiAgICAgICAgY29uc3QganNvbkRhdGEgPSBKU09OLnBhcnNlKHJlYWRlci5yZXN1bHQgYXMgc3RyaW5nKQogICAgICAgIHN0b3JlLnNhdmVTb3VyY2VzKGpzb25EYXRhKQogICAgICB9IGNhdGNoIChlOiB1bmtub3duKSB7CiAgICAgICAgRWxNZXNzYWdlLmVycm9yKCfkuIrkvKDnmoTmupDmoLzlvI/plJnor686ICcgKyAoZSBhcyBFcnJvcikubWVzc2FnZSkKICAgICAgfQogICAgfQogIH0pCiAgaW5wdXQuY2xpY2soKQp9Cgpjb25zdCBpc0Jvb2tTb3VyY2UgPSAvYm9va1NvdXJjZS9pLnRlc3Qod2luZG93LmxvY2F0aW9uLmhyZWYpCmNvbnN0IG91dEV4cG9ydCA9ICgpID0+IHsKICBjb25zdCBleHBvcnRGaWxlID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnYScpCiAgY29uc3Qgc291cmNlcyA9CiAgICAgIHNvdXJjZVVybFNlbGVjdC52YWx1ZS5sZW5ndGggPT09IDAKICAgICAgICA/IHNvdXJjZXNGaWx0ZXJlZC52YWx1ZQogICAgICAgIDogc291cmNlU2VsZWN0LnZhbHVlLAogICAgc291cmNlVHlwZSA9IGlzQm9va1NvdXJjZSA/ICdCb29rU291cmNlJyA6ICdSc3NTb3VyY2UnCgogIGV4cG9ydEZpbGUuZG93bmxvYWQgPSBgJHtzb3VyY2VUeXBlfV8ke0RhdGUoKQogICAgLnJlcGxhY2UoLy4qP1xzKFxkKylccyhcZCspXHMoXGQrOlxkKzpcZCspLiovLCAnJDIkMSQzJykKICAgIC5yZXBsYWNlKC86L2csICcnKX0uanNvbmAKCiAgY29uc3QgbXlCbG9iID0gbmV3IEJsb2IoW0pTT04uc3RyaW5naWZ5KHNvdXJjZXMsIG51bGwsIDQpXSwgewogICAgdHlwZTogJ2FwcGxpY2F0aW9uL2pzb24nLAogIH0pCiAgZXhwb3J0RmlsZS5ocmVmID0gd2luZG93LlVSTC5jcmVhdGVPYmplY3RVUkwobXlCbG9iKQogIGV4cG9ydEZpbGUuY2xpY2soKQogIHdpbmRvdy5VUkwucmV2b2tlT2JqZWN0VVJMKGV4cG9ydEZpbGUuaHJlZikgLy9hdm9pZCBtZW1vcnkgbGVhawp9Cjwvc2NyaXB0PgoKPHN0eWxlIGxhbmc9InNjc3MiIHNjb3BlZD4KLnRvb2wgewogIGRpc3BsYXk6IGZsZXg7CiAgbWFyZ2luOiA0cHggMDsKICBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsKfQoKI3NvdXJjZS1saXN0IHsKICBtYXJnaW4tdG9wOiA2cHg7CiAgaGVpZ2h0OiBjYWxjKDEwMHZoIC0gMTEycHggLSA3cHgpOwogIDpkZWVwKC5lbC1jaGVja2JveCkgewogICAgbWFyZ2luLWJvdHRvbTogNHB4OwogICAgd2lkdGg6IDEwMCU7CiAgfQp9Cjwvc3R5bGU+Cg==
+<template>
+  <el-input
+    v-model="searchKey"
+    class="search"
+    :prefix-icon="Search"
+    placeholder="筛选源"
+  />
+  <div class="tool">
+    <el-button @click="importSourceFile" :icon="Folder">打开</el-button>
+    <el-button
+      :disabled="sourcesFiltered.length === 0"
+      @click="outExport"
+      :icon="Download"
+    >
+      导出</el-button
+    >
+    <el-button
+      type="danger"
+      :icon="Delete"
+      @click="deleteSelectSources"
+      :disabled="sourceSelect.length === 0"
+      >删除</el-button
+    >
+    <el-button
+      type="danger"
+      :icon="Delete"
+      @click="clearAllSources"
+      :disabled="sources.length === 0"
+      >清空</el-button
+    >
+  </div>
+  <el-checkbox-group id="source-list" v-model="sourceUrlSelect">
+    <virtual-list
+      style="height: 100%; overflow-y: auto; overflow-x: hidden"
+      :data-key="(source: Source) => getSourceName(source)"
+      :data-sources="sourcesFiltered"
+      :data-component="SourceItem"
+      :estimate-size="45"
+    />
+  </el-checkbox-group>
+</template>
+
+<script setup lang="ts">
+import API from '@api'
+import { Folder, Delete, Download, Search } from '@element-plus/icons-vue'
+import {
+  isSourceMatches,
+  getSourceUniqueKey,
+  getSourceName,
+  convertSourcesToMap,
+} from '@utils/souce'
+import VirtualList from 'vue3-virtual-scroll-list'
+import SourceItem from './SourceItem.vue'
+import type { Source } from '@/source'
+
+const store = useSourceStore()
+const sourceUrlSelect = ref<string[]>([])
+const searchKey = ref('')
+const sources = computed(() => store.sources)
+
+/* 筛选源 */
+const sourcesFiltered = computed<Source[]>(() => {
+  const key = searchKey.value
+  if (key === '') return sources.value
+  return sources.value.filter(source => isSourceMatches(source, key))
+})
+// 计算当前筛选关键词下的选中源
+const sourceSelect = computed<Source[]>(() => {
+  const urls = sourceUrlSelect.value
+  if (urls.length == 0) return []
+  const sourcesFilteredMap =
+    searchKey.value == ''
+      ? store.sourcesMap
+      : convertSourcesToMap(sourcesFiltered.value)
+  return urls.reduce((sources, sourceUrl) => {
+    const source = sourcesFilteredMap.get(sourceUrl)
+    if (source) sources.push(source)
+    return sources
+  }, [] as Source[])
+})
+
+const deleteSelectSources = () => {
+  const sourceSelectValue = sourceSelect.value
+  API.deleteSource(sourceSelectValue).then(({ data }) => {
+    if (!data.isSuccess) return ElMessage.error(data.errorMsg)
+    store.deleteSources(sourceSelectValue)
+    const sourceUrlSelectRawValue = toRaw(sourceUrlSelect.value)
+    sourceSelectValue.forEach(source => {
+      const index = sourceUrlSelectRawValue.indexOf(getSourceUniqueKey(source))
+      if (index > -1) sourceUrlSelectRawValue.splice(index, 1)
+    })
+    sourceUrlSelect.value = sourceUrlSelectRawValue
+  })
+}
+const clearAllSources = () => {
+  store.clearAllSource()
+  sourceUrlSelect.value = []
+}
+
+//导入本地文件
+const importSourceFile = () => {
+  const input = document.createElement('input')
+  input.type = 'file'
+  input.accept = '.json,.txt'
+  input.addEventListener('change', () => {
+    const files = input.files
+    if (files === null) {
+      return ElMessage.info('未选择文件')
+    }
+    const reader = new FileReader()
+    reader.readAsText(files[0])
+    reader.onload = () => {
+      try {
+        const jsonData = JSON.parse(reader.result as string)
+        store.saveSources(jsonData)
+      } catch (e: unknown) {
+        ElMessage.error('上传的源格式错误: ' + (e as Error).message)
+      }
+    }
+  })
+  input.click()
+}
+
+const isBookSource = /bookSource/i.test(window.location.href)
+const outExport = () => {
+  const exportFile = document.createElement('a')
+  const sources =
+      sourceUrlSelect.value.length === 0
+        ? sourcesFiltered.value
+        : sourceSelect.value,
+    sourceType = isBookSource ? 'BookSource' : 'RssSource'
+
+  exportFile.download = `${sourceType}_${Date()
+    .replace(/.*?\s(\d+)\s(\d+)\s(\d+:\d+:\d+).*/, '$2$1$3')
+    .replace(/:/g, '')}.json`
+
+  const myBlob = new Blob([JSON.stringify(sources, null, 4)], {
+    type: 'application/json',
+  })
+  exportFile.href = window.URL.createObjectURL(myBlob)
+  exportFile.click()
+  window.URL.revokeObjectURL(exportFile.href) //avoid memory leak
+}
+</script>
+
+<style lang="scss" scoped>
+.tool {
+  display: flex;
+  margin: 4px 0;
+  justify-content: center;
+}
+
+#source-list {
+  margin-top: 6px;
+  height: calc(100vh - 112px - 7px);
+  :deep(.el-checkbox) {
+    margin-bottom: 4px;
+    width: 100%;
+  }
+}
+</style>

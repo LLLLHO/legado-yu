@@ -1,1 +1,112 @@
-aW1wb3J0IGphdmEuc2VjdXJpdHkuTWVzc2FnZURpZ2VzdAoKYXBwbHkgcGx1Z2luOiAnZGUudW5kZXJjb3VjaC5kb3dubG9hZCcKCmRlZiBCQVNFX1BBVEggPSAiaHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2Nocm9taXVtLWNyb25ldC9hbmRyb2lkLyIgKyBDcm9uZXRWZXJzaW9uICsgIi9SZWxlYXNlL2Nyb25ldC8iCmRlZiBhc3NldHNEaXIgPSBwcm9qZWN0RGlyLnRvU3RyaW5nKCkgKyAiL3NyYy9tYWluL2Fzc2V0cyIKZGVmIGxpYlBhdGggPSBwcm9qZWN0RGlyLnRvU3RyaW5nKCkgKyAiL2Nyb25ldGxpYiIKZGVmIHNvUGF0aCA9IHByb2plY3REaXIudG9TdHJpbmcoKSArICIvc28iCgovKioKICog5LuO5paH5Lu255Sf5oiQTUQ1CiAqIEBwYXJhbSBmaWxlCiAqIEByZXR1cm4KICovCnN0YXRpYyBkZWYgZ2VuZXJhdGVNRDUoZmluYWwgZmlsZSkgewogICAgTWVzc2FnZURpZ2VzdCBkaWdlc3QgPSBNZXNzYWdlRGlnZXN0LmdldEluc3RhbmNlKCJNRDUiKQogICAgZmlsZS53aXRoSW5wdXRTdHJlYW0oKSB7IGlzIC0+CiAgICAgICAgYnl0ZVtdIGJ1ZmZlciA9IG5ldyBieXRlWzEwMjRdCiAgICAgICAgLy9ub2luc3BlY3Rpb24gR3Jvb3Z5VW51c2VkQXNzaWdubWVudAogICAgICAgIGludCBudW1SZWFkID0gMAogICAgICAgIHdoaWxlICgobnVtUmVhZCA9IGlzLnJlYWQoYnVmZmVyKSkgPiAwKSB7CiAgICAgICAgICAgIGRpZ2VzdC51cGRhdGUoYnVmZmVyLCAwLCBudW1SZWFkKQogICAgICAgIH0KICAgIH0KICAgIHJldHVybiBTdHJpbmcuZm9ybWF0KCIlMDMyeCIsIG5ldyBCaWdJbnRlZ2VyKDEsIGRpZ2VzdC5kaWdlc3QoKSkpLnRvTG93ZXJDYXNlKCkKfQoKLyoqCiAqIOS4i+i9vUNyb25ldOebuOWFs+eahGphcgogKi8KdGFza3MucmVnaXN0ZXIoJ2Rvd25sb2FkSmFyJywgRG93bmxvYWQpIHsKICAgIHNyYyhbCiAgICAgICAgICAgIEJBU0VfUEFUSCArICJjcm9uZXRfYXBpLmphciIsCiAgICAgICAgICAgIEJBU0VfUEFUSCArICJjcm9uZXRfaW1wbF9jb21tb25famF2YS5qYXIiLAogICAgICAgICAgICBCQVNFX1BBVEggKyAiY3JvbmV0X2ltcGxfbmF0aXZlX2phdmEuamFyIiwKICAgICAgICAgICAgQkFTRV9QQVRIICsgImNyb25ldF9pbXBsX3BsYXRmb3JtX2phdmEuamFyIiwKICAgICAgICAgICAgQkFTRV9QQVRIICsgImNyb25ldF9zaGFyZWRfamF2YS5qYXIiCiAgICBdKQogICAgZGVzdCBsaWJQYXRoCiAgICBvdmVyd3JpdGUgdHJ1ZQogICAgb25seUlmTW9kaWZpZWQgZmFsc2UKfQovKioKICog5LiL6L29Q3JvbmV055qEYXJtNjQtdjhhIHNvCiAqLwp0YXNrcy5yZWdpc3RlcignZG93bmxvYWRBUk02NCcsIERvd25sb2FkKSB7CiAgICBzcmMgQkFTRV9QQVRIICsgImxpYnMvYXJtNjQtdjhhL2xpYmNyb25ldC4iICsgQ3JvbmV0VmVyc2lvbiArICIuc28iCiAgICBkZXN0IHNvUGF0aCArICIvYXJtNjQtdjhhLnNvIgogICAgb3ZlcndyaXRlIHRydWUKICAgIG9ubHlJZk1vZGlmaWVkIHRydWUKfQovKioKICog5LiL6L29Q3JvbmV055qEYXJtZWFiaS12N2Egc28KICovCnRhc2tzLnJlZ2lzdGVyKCdkb3dubG9hZEFSTXY3JywgRG93bmxvYWQpIHsKICAgIHNyYyBCQVNFX1BBVEggKyAibGlicy9hcm1lYWJpLXY3YS9saWJjcm9uZXQuIiArIENyb25ldFZlcnNpb24gKyAiLnNvIgogICAgZGVzdCBzb1BhdGggKyAiL2FybWVhYmktdjdhLnNvIgogICAgb3ZlcndyaXRlIHRydWUKICAgIG9ubHlJZk1vZGlmaWVkIHRydWUKfQovKioKICog5LiL6L29Q3JvbmV055qEeDg2XzY0IHNvCiAqLwp0YXNrcy5yZWdpc3RlcignZG93bmxvYWRYODZfNjQnLCBEb3dubG9hZCkgewogICAgc3JjIEJBU0VfUEFUSCArICJsaWJzL3g4Nl82NC9saWJjcm9uZXQuIiArIENyb25ldFZlcnNpb24gKyAiLnNvIgogICAgZGVzdCBzb1BhdGggKyAiL3g4Nl82NC5zbyIKICAgIG92ZXJ3cml0ZSB0cnVlCiAgICBvbmx5SWZNb2RpZmllZCB0cnVlCn0KLyoqCiAqIOS4i+i9vUNyb25ldOeahHg4NiBzbwogKi8KdGFza3MucmVnaXN0ZXIoJ2Rvd25sb2FkWDg2JywgRG93bmxvYWQpIHsKICAgIHNyYyBCQVNFX1BBVEggKyAibGlicy94ODYvbGliY3JvbmV0LiIgKyBDcm9uZXRWZXJzaW9uICsgIi5zbyIKICAgIGRlc3Qgc29QYXRoICsgIi94ODYuc28iCiAgICBvdmVyd3JpdGUgdHJ1ZQogICAgb25seUlmTW9kaWZpZWQgdHJ1ZQp9CgovKioKICog5pu05pawQ3JvbmV054mI5pys5pe25omn6KGM6L+Z5LiqdGFzawogKiDlhYjmm7TmlLlncmFkbGUucHJvcGVydGllcyDph4zpnaLnmoTniYjmnKzlj7fvvIznhLblkI7lho3miafooYwKICogZ3JhZGxldyBhcHA6ZG93bmxvYWRDcm9uZXQKICovCnRhc2tzLnJlZ2lzdGVyKCdkb3dubG9hZENyb25ldCcpIHsKICAgIGRlcGVuZHNPbiBkb3dubG9hZEphciwgZG93bmxvYWRBUk02NCwgZG93bmxvYWRBUk12NywgZG93bmxvYWRYODZfNjQsIGRvd25sb2FkWDg2CgogICAgZG9MYXN0IHsKICAgICAgICBTdHJpbmdCdWlsZGVyIHNiID0gbmV3IFN0cmluZ0J1aWxkZXIoInsiKQogICAgICAgIGRlZiBmaWxlcyA9IG5ldyBGaWxlKHNvUGF0aCkubGlzdEZpbGVzKCkKICAgICAgICBmb3IgKEZpbGUgZmlsZSA6IGZpbGVzKSB7CiAgICAgICAgICAgIHByaW50bG4gZmlsZS5uYW1lLnJlcGxhY2UoIi5zbyIsICIiKQogICAgICAgICAgICBzYi5hcHBlbmQoIlwiIikuYXBwZW5kKGZpbGUubmFtZS5yZXBsYWNlKCIuc28iLCAiIikpLmFwcGVuZCgiXCI6XCIiKS5hcHBlbmQoZ2VuZXJhdGVNRDUoZmlsZSkpLmFwcGVuZCgiXCIsIikKICAgICAgICB9CiAgICAgICAgc2IuYXBwZW5kKCJcInZlcnNpb25cIjpcIiIpLmFwcGVuZChDcm9uZXRWZXJzaW9uKS5hcHBlbmQoIlwifSIpCgogICAgICAgIHByaW50bG4gc2IudG9TdHJpbmcoKQoKICAgICAgICBwcmludGxuIGFzc2V0c0RpcgogICAgICAgIGRlZiBmMSA9IG5ldyBGaWxlKGFzc2V0c0RpciArICIvY3JvbmV0Lmpzb24iKQogICAgICAgIGlmICghZjEuZXhpc3RzKCkpIHsKICAgICAgICAgICAgZjEucGFyZW50RmlsZS5ta2RpcnMoKQogICAgICAgICAgICBmMS5jcmVhdGVOZXdGaWxlKCkKICAgICAgICB9CiAgICAgICAgZjEudGV4dCA9IHNiLnRvU3RyaW5nKCkKCiAgICB9CgoKfQoKCg==
+import java.security.MessageDigest
+
+apply plugin: 'de.undercouch.download'
+
+def BASE_PATH = "https://storage.googleapis.com/chromium-cronet/android/" + CronetVersion + "/Release/cronet/"
+def assetsDir = projectDir.toString() + "/src/main/assets"
+def libPath = projectDir.toString() + "/cronetlib"
+def soPath = projectDir.toString() + "/so"
+
+/**
+ * 从文件生成MD5
+ * @param file
+ * @return
+ */
+static def generateMD5(final file) {
+    MessageDigest digest = MessageDigest.getInstance("MD5")
+    file.withInputStream() { is ->
+        byte[] buffer = new byte[1024]
+        //noinspection GroovyUnusedAssignment
+        int numRead = 0
+        while ((numRead = is.read(buffer)) > 0) {
+            digest.update(buffer, 0, numRead)
+        }
+    }
+    return String.format("%032x", new BigInteger(1, digest.digest())).toLowerCase()
+}
+
+/**
+ * 下载Cronet相关的jar
+ */
+tasks.register('downloadJar', Download) {
+    src([
+            BASE_PATH + "cronet_api.jar",
+            BASE_PATH + "cronet_impl_common_java.jar",
+            BASE_PATH + "cronet_impl_native_java.jar",
+            BASE_PATH + "cronet_impl_platform_java.jar",
+            BASE_PATH + "cronet_shared_java.jar"
+    ])
+    dest libPath
+    overwrite true
+    onlyIfModified false
+}
+/**
+ * 下载Cronet的arm64-v8a so
+ */
+tasks.register('downloadARM64', Download) {
+    src BASE_PATH + "libs/arm64-v8a/libcronet." + CronetVersion + ".so"
+    dest soPath + "/arm64-v8a.so"
+    overwrite true
+    onlyIfModified true
+}
+/**
+ * 下载Cronet的armeabi-v7a so
+ */
+tasks.register('downloadARMv7', Download) {
+    src BASE_PATH + "libs/armeabi-v7a/libcronet." + CronetVersion + ".so"
+    dest soPath + "/armeabi-v7a.so"
+    overwrite true
+    onlyIfModified true
+}
+/**
+ * 下载Cronet的x86_64 so
+ */
+tasks.register('downloadX86_64', Download) {
+    src BASE_PATH + "libs/x86_64/libcronet." + CronetVersion + ".so"
+    dest soPath + "/x86_64.so"
+    overwrite true
+    onlyIfModified true
+}
+/**
+ * 下载Cronet的x86 so
+ */
+tasks.register('downloadX86', Download) {
+    src BASE_PATH + "libs/x86/libcronet." + CronetVersion + ".so"
+    dest soPath + "/x86.so"
+    overwrite true
+    onlyIfModified true
+}
+
+/**
+ * 更新Cronet版本时执行这个task
+ * 先更改gradle.properties 里面的版本号，然后再执行
+ * gradlew app:downloadCronet
+ */
+tasks.register('downloadCronet') {
+    dependsOn downloadJar, downloadARM64, downloadARMv7, downloadX86_64, downloadX86
+
+    doLast {
+        StringBuilder sb = new StringBuilder("{")
+        def files = new File(soPath).listFiles()
+        for (File file : files) {
+            println file.name.replace(".so", "")
+            sb.append("\"").append(file.name.replace(".so", "")).append("\":\"").append(generateMD5(file)).append("\",")
+        }
+        sb.append("\"version\":\"").append(CronetVersion).append("\"}")
+
+        println sb.toString()
+
+        println assetsDir
+        def f1 = new File(assetsDir + "/cronet.json")
+        if (!f1.exists()) {
+            f1.parentFile.mkdirs()
+            f1.createNewFile()
+        }
+        f1.text = sb.toString()
+
+    }
+
+
+}
+
+

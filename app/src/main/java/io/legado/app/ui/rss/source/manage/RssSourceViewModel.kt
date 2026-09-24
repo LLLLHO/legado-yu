@@ -1,1 +1,184 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5zb3VyY2UubWFuYWdlCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWQudGV4dC5UZXh0VXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlVmlld01vZGVsCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5EZWZhdWx0RGF0YQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLnNvdXJjZS5Tb3VyY2VIZWxwCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkZpbGVVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLm5vcm1hbGl6ZUZpbGVOYW1lCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNwbGl0Tm90QmxhbmsKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhY2tUcmFjZVN0cgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS51dGlsLkRhdGUKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKCi8qKgogKiDorqLpmIXmupDnrqHnkIbmlbDmja7kv67mlLkKICog5L+u5pS55pWw5o2u6KaBY29weSznm7TmjqXkv67mlLnkvJrlr7zoh7TnlYzpnaLkuI3liLfmlrAKICovCmNsYXNzIFJzc1NvdXJjZVZpZXdNb2RlbChhcHBsaWNhdGlvbjogQXBwbGljYXRpb24pIDogQmFzZVZpZXdNb2RlbChhcHBsaWNhdGlvbikgewoKICAgIGZ1biB0b3BTb3VyY2UodmFyYXJnIHNvdXJjZXM6IFJzc1NvdXJjZSkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBzb3VyY2VzLnNvcnRCeSB7IGl0LmN1c3RvbU9yZGVyIH0KICAgICAgICAgICAgdmFsIG1pbk9yZGVyID0gYXBwRGIucnNzU291cmNlRGFvLm1pbk9yZGVyIC0gMQogICAgICAgICAgICB2YWwgYXJyYXkgPSBBcnJheShzb3VyY2VzLnNpemUpIHsKICAgICAgICAgICAgICAgIHNvdXJjZXNbaXRdLmNvcHkoY3VzdG9tT3JkZXIgPSBtaW5PcmRlciAtIGl0KQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLnJzc1NvdXJjZURhby51cGRhdGUoKmFycmF5KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYm90dG9tU291cmNlKHZhcmFyZyBzb3VyY2VzOiBSc3NTb3VyY2UpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgc291cmNlcy5zb3J0QnkgeyBpdC5jdXN0b21PcmRlciB9CiAgICAgICAgICAgIHZhbCBtYXhPcmRlciA9IGFwcERiLnJzc1NvdXJjZURhby5tYXhPcmRlciArIDEKICAgICAgICAgICAgdmFsIGFycmF5ID0gQXJyYXkoc291cmNlcy5zaXplKSB7CiAgICAgICAgICAgICAgICBzb3VyY2VzW2l0XS5jb3B5KGN1c3RvbU9yZGVyID0gbWF4T3JkZXIgKyBpdCkKICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBEYi5yc3NTb3VyY2VEYW8udXBkYXRlKCphcnJheSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRlbCh2YXJhcmcgcnNzU291cmNlOiBSc3NTb3VyY2UpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgU291cmNlSGVscC5kZWxldGVSc3NTb3VyY2VzKHJzc1NvdXJjZS50b0xpc3QoKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwZGF0ZSh2YXJhcmcgcnNzU291cmNlOiBSc3NTb3VyY2UpIHsKICAgICAgICBleGVjdXRlIHsgYXBwRGIucnNzU291cmNlRGFvLnVwZGF0ZSgqcnNzU291cmNlKSB9CiAgICB9CgogICAgZnVuIHVwT3JkZXIoKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBzb3VyY2VzID0gYXBwRGIucnNzU291cmNlRGFvLmFsbAogICAgICAgICAgICBmb3IgKChpbmRleDogSW50LCBzb3VyY2U6IFJzc1NvdXJjZSkgaW4gc291cmNlcy53aXRoSW5kZXgoKSkgewogICAgICAgICAgICAgICAgc291cmNlLmN1c3RvbU9yZGVyID0gaW5kZXggKyAxCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXBwRGIucnNzU291cmNlRGFvLnVwZGF0ZSgqc291cmNlcy50b1R5cGVkQXJyYXkoKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwT3JkZXIoc291cmNlczogTGlzdDxSc3NTb3VyY2U+KSB7CiAgICAgICAgaWYgKHNvdXJjZXMuaXNFbXB0eSgpKSByZXR1cm4KICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgYXBwRGIucnNzU291cmNlRGFvLnVwT3JkZXIoc291cmNlcykKICAgICAgICB9CiAgICB9CgogICAgZnVuIGVuYWJsZVNlbGVjdGlvbihzb3VyY2VzOiBMaXN0PFJzc1NvdXJjZT4pIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIGFycmF5ID0gQXJyYXkoc291cmNlcy5zaXplKSB7CiAgICAgICAgICAgICAgICBzb3VyY2VzW2l0XS5jb3B5KGVuYWJsZWQgPSB0cnVlKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLnJzc1NvdXJjZURhby51cGRhdGUoKmFycmF5KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGlzYWJsZVNlbGVjdGlvbihzb3VyY2VzOiBMaXN0PFJzc1NvdXJjZT4pIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIGFycmF5ID0gQXJyYXkoc291cmNlcy5zaXplKSB7CiAgICAgICAgICAgICAgICBzb3VyY2VzW2l0XS5jb3B5KGVuYWJsZWQgPSBmYWxzZSkKICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBEYi5yc3NTb3VyY2VEYW8udXBkYXRlKCphcnJheSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNhdmVUb0ZpbGUoc291cmNlczogTGlzdDxSc3NTb3VyY2U+LCBzdWNjZXNzOiAoZmlsZTogRmlsZSwgbmFtZTogU3RyaW5nKSAtPiBVbml0KSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBuYW1lID0gaWYgKHNvdXJjZXMuc2l6ZSA9PSAxKSB7CiAgICAgICAgICAgICAgICAicnNzU291cmNlXyR7c291cmNlcy5maXJzdCgpLnNvdXJjZU5hbWUubm9ybWFsaXplRmlsZU5hbWUoKX0uanNvbiIKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHZhbCB0aW1lc3RhbXAgPSBqYXZhLnRleHQuU2ltcGxlRGF0ZUZvcm1hdCgieXl5eU1NZGRISG1tIiwgTG9jYWxlLmdldERlZmF1bHQoKSkuZm9ybWF0KERhdGUoKSkKICAgICAgICAgICAgICAgICJyc3NTb3VyY2VfJHRpbWVzdGFtcC5qc29uIgogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBwYXRoID0gIiR7Y29udGV4dC5maWxlc0Rpcn0vc2hhcmVSc3NTb3VyY2UuanNvbiIKICAgICAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZShwYXRoKQogICAgICAgICAgICB2YWwgZmlsZSA9IEZpbGVVdGlscy5jcmVhdGVGaWxlV2l0aFJlcGxhY2UocGF0aCkKICAgICAgICAgICAgZmlsZS53cml0ZVRleHQoR1NPTi50b0pzb24oc291cmNlcykpCiAgICAgICAgICAgIFBhaXIoZmlsZSwgbmFtZSkKICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIHN1Y2Nlc3MuaW52b2tlKGl0LmZpcnN0LCBpdC5zZWNvbmQpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkoaXQuc3RhY2tUcmFjZVN0cikKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNlbGVjdGlvbkFkZFRvR3JvdXBzKHNvdXJjZXM6IExpc3Q8UnNzU291cmNlPiwgZ3JvdXBzOiBTdHJpbmcpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIGFycmF5ID0gQXJyYXkoc291cmNlcy5zaXplKSB7CiAgICAgICAgICAgICAgICBzb3VyY2VzW2l0XS5jb3B5KCkuYWRkR3JvdXAoZ3JvdXBzKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLnJzc1NvdXJjZURhby51cGRhdGUoKmFycmF5KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2VsZWN0aW9uUmVtb3ZlRnJvbUdyb3Vwcyhzb3VyY2VzOiBMaXN0PFJzc1NvdXJjZT4sIGdyb3VwczogU3RyaW5nKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBhcnJheSA9IEFycmF5KHNvdXJjZXMuc2l6ZSkgewogICAgICAgICAgICAgICAgc291cmNlc1tpdF0uY29weSgpLnJlbW92ZUdyb3VwKGdyb3VwcykKICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBEYi5yc3NTb3VyY2VEYW8udXBkYXRlKCphcnJheSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGFkZEdyb3VwKGdyb3VwOiBTdHJpbmcpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIHNvdXJjZXMgPSBhcHBEYi5yc3NTb3VyY2VEYW8ubm9Hcm91cAogICAgICAgICAgICBzb3VyY2VzLmZvckVhY2ggeyBzb3VyY2UgLT4KICAgICAgICAgICAgICAgIHNvdXJjZS5zb3VyY2VHcm91cCA9IGdyb3VwCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXBwRGIucnNzU291cmNlRGFvLnVwZGF0ZSgqc291cmNlcy50b1R5cGVkQXJyYXkoKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwR3JvdXAob2xkR3JvdXA6IFN0cmluZywgbmV3R3JvdXA6IFN0cmluZz8pIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIHNvdXJjZXMgPSBhcHBEYi5yc3NTb3VyY2VEYW8uZ2V0QnlHcm91cChvbGRHcm91cCkKICAgICAgICAgICAgc291cmNlcy5mb3JFYWNoIHsgc291cmNlIC0+CiAgICAgICAgICAgICAgICBzb3VyY2Uuc291cmNlR3JvdXA/LnNwbGl0Tm90QmxhbmsoIiwiKT8udG9IYXNoU2V0KCk/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgaXQucmVtb3ZlKG9sZEdyb3VwKQogICAgICAgICAgICAgICAgICAgIGlmICghbmV3R3JvdXAuaXNOdWxsT3JFbXB0eSgpKQogICAgICAgICAgICAgICAgICAgICAgICBpdC5hZGQobmV3R3JvdXApCiAgICAgICAgICAgICAgICAgICAgc291cmNlLnNvdXJjZUdyb3VwID0gVGV4dFV0aWxzLmpvaW4oIiwiLCBpdCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBEYi5yc3NTb3VyY2VEYW8udXBkYXRlKCpzb3VyY2VzLnRvVHlwZWRBcnJheSgpKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGVsR3JvdXAoZ3JvdXA6IFN0cmluZykgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgICAgIHZhbCBzb3VyY2VzID0gYXBwRGIucnNzU291cmNlRGFvLmdldEJ5R3JvdXAoZ3JvdXApCiAgICAgICAgICAgICAgICBzb3VyY2VzLmZvckVhY2ggeyBzb3VyY2UgLT4KICAgICAgICAgICAgICAgICAgICBzb3VyY2Uuc291cmNlR3JvdXA/LnNwbGl0Tm90QmxhbmsoIiwiKT8udG9IYXNoU2V0KCk/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgICAgIGl0LnJlbW92ZShncm91cCkKICAgICAgICAgICAgICAgICAgICAgICAgc291cmNlLnNvdXJjZUdyb3VwID0gVGV4dFV0aWxzLmpvaW4oIiwiLCBpdCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBhcHBEYi5yc3NTb3VyY2VEYW8udXBkYXRlKCpzb3VyY2VzLnRvVHlwZWRBcnJheSgpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBpbXBvcnREZWZhdWx0KCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBEZWZhdWx0RGF0YS5pbXBvcnREZWZhdWx0UnNzU291cmNlcygpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkaXNhYmxlKHJzc1NvdXJjZTogUnNzU291cmNlKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHJzc1NvdXJjZS5lbmFibGVkID0gZmFsc2UKICAgICAgICAgICAgYXBwRGIucnNzU291cmNlRGFvLnVwZGF0ZShyc3NTb3VyY2UpCiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.ui.rss.source.manage
+
+import android.app.Application
+import android.text.TextUtils
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.RssSource
+import io.legado.app.help.DefaultData
+import io.legado.app.help.source.SourceHelp
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.GSON
+import io.legado.app.utils.normalizeFileName
+import io.legado.app.utils.splitNotBlank
+import io.legado.app.utils.stackTraceStr
+import io.legado.app.utils.toastOnUi
+import java.io.File
+import java.util.Date
+import java.util.Locale
+
+/**
+ * 订阅源管理数据修改
+ * 修改数据要copy,直接修改会导致界面不刷新
+ */
+class RssSourceViewModel(application: Application) : BaseViewModel(application) {
+
+    fun topSource(vararg sources: RssSource) {
+        execute {
+            sources.sortBy { it.customOrder }
+            val minOrder = appDb.rssSourceDao.minOrder - 1
+            val array = Array(sources.size) {
+                sources[it].copy(customOrder = minOrder - it)
+            }
+            appDb.rssSourceDao.update(*array)
+        }
+    }
+
+    fun bottomSource(vararg sources: RssSource) {
+        execute {
+            sources.sortBy { it.customOrder }
+            val maxOrder = appDb.rssSourceDao.maxOrder + 1
+            val array = Array(sources.size) {
+                sources[it].copy(customOrder = maxOrder + it)
+            }
+            appDb.rssSourceDao.update(*array)
+        }
+    }
+
+    fun del(vararg rssSource: RssSource) {
+        execute {
+            SourceHelp.deleteRssSources(rssSource.toList())
+        }
+    }
+
+    fun update(vararg rssSource: RssSource) {
+        execute { appDb.rssSourceDao.update(*rssSource) }
+    }
+
+    fun upOrder() {
+        execute {
+            val sources = appDb.rssSourceDao.all
+            for ((index: Int, source: RssSource) in sources.withIndex()) {
+                source.customOrder = index + 1
+            }
+            appDb.rssSourceDao.update(*sources.toTypedArray())
+        }
+    }
+
+    fun upOrder(sources: List<RssSource>) {
+        if (sources.isEmpty()) return
+        execute {
+            appDb.rssSourceDao.upOrder(sources)
+        }
+    }
+
+    fun enableSelection(sources: List<RssSource>) {
+        execute {
+            val array = Array(sources.size) {
+                sources[it].copy(enabled = true)
+            }
+            appDb.rssSourceDao.update(*array)
+        }
+    }
+
+    fun disableSelection(sources: List<RssSource>) {
+        execute {
+            val array = Array(sources.size) {
+                sources[it].copy(enabled = false)
+            }
+            appDb.rssSourceDao.update(*array)
+        }
+    }
+
+    fun saveToFile(sources: List<RssSource>, success: (file: File, name: String) -> Unit) {
+        execute {
+            val name = if (sources.size == 1) {
+                "rssSource_${sources.first().sourceName.normalizeFileName()}.json"
+            } else {
+                val timestamp = java.text.SimpleDateFormat("yyyyMMddHHmm", Locale.getDefault()).format(Date())
+                "rssSource_$timestamp.json"
+            }
+            val path = "${context.filesDir}/shareRssSource.json"
+            FileUtils.delete(path)
+            val file = FileUtils.createFileWithReplace(path)
+            file.writeText(GSON.toJson(sources))
+            Pair(file, name)
+        }.onSuccess {
+            success.invoke(it.first, it.second)
+        }.onError {
+            context.toastOnUi(it.stackTraceStr)
+        }
+    }
+
+    fun selectionAddToGroups(sources: List<RssSource>, groups: String) {
+        execute {
+            val array = Array(sources.size) {
+                sources[it].copy().addGroup(groups)
+            }
+            appDb.rssSourceDao.update(*array)
+        }
+    }
+
+    fun selectionRemoveFromGroups(sources: List<RssSource>, groups: String) {
+        execute {
+            val array = Array(sources.size) {
+                sources[it].copy().removeGroup(groups)
+            }
+            appDb.rssSourceDao.update(*array)
+        }
+    }
+
+    fun addGroup(group: String) {
+        execute {
+            val sources = appDb.rssSourceDao.noGroup
+            sources.forEach { source ->
+                source.sourceGroup = group
+            }
+            appDb.rssSourceDao.update(*sources.toTypedArray())
+        }
+    }
+
+    fun upGroup(oldGroup: String, newGroup: String?) {
+        execute {
+            val sources = appDb.rssSourceDao.getByGroup(oldGroup)
+            sources.forEach { source ->
+                source.sourceGroup?.splitNotBlank(",")?.toHashSet()?.let {
+                    it.remove(oldGroup)
+                    if (!newGroup.isNullOrEmpty())
+                        it.add(newGroup)
+                    source.sourceGroup = TextUtils.join(",", it)
+                }
+            }
+            appDb.rssSourceDao.update(*sources.toTypedArray())
+        }
+    }
+
+    fun delGroup(group: String) {
+        execute {
+            execute {
+                val sources = appDb.rssSourceDao.getByGroup(group)
+                sources.forEach { source ->
+                    source.sourceGroup?.splitNotBlank(",")?.toHashSet()?.let {
+                        it.remove(group)
+                        source.sourceGroup = TextUtils.join(",", it)
+                    }
+                }
+                appDb.rssSourceDao.update(*sources.toTypedArray())
+            }
+        }
+    }
+
+    fun importDefault() {
+        execute {
+            DefaultData.importDefaultRssSources()
+        }
+    }
+
+    fun disable(rssSource: RssSource) {
+        execute {
+            rssSource.enabled = false
+            appDb.rssSourceDao.update(rssSource)
+        }
+    }
+
+}

@@ -1,1 +1,9 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgppbXBvcnQgYW5kcm9pZC51dGlsLlNwYXJzZUFycmF5CgpkYXRhIGNsYXNzIEluZGV4RW50cnkoCiAgICB2YWwgbGFiZWw6IFN0cmluZywKICAgIHZhbCB0YWdzOiBMaXN0PEluZGV4VGFnPiwKICAgIHZhbCB0YWdNYXA6IFNwYXJzZUFycmF5PEluZGV4VGFnPgopCg==
+package io.legado.app.lib.mobi.entities
+
+import android.util.SparseArray
+
+data class IndexEntry(
+    val label: String,
+    val tags: List<IndexTag>,
+    val tagMap: SparseArray<IndexTag>
+)

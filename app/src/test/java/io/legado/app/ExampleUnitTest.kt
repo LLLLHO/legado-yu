@@ -1,1 +1,19 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgoKLyoqCiAqIEV4YW1wbGUgbG9jYWwgdW5pdCB0ZXN0LCB3aGljaCB3aWxsIGV4ZWN1dGUgb24gdGhlIGRldmVsb3BtZW50IG1hY2hpbmUgKGhvc3QpLgogKgogKiBTZWUgW3Rlc3RpbmcgZG9jdW1lbnRhdGlvbl0oaHR0cDovL2QuYW5kcm9pZC5jb20vdG9vbHMvdGVzdGluZykuCiAqLwpjbGFzcyBFeGFtcGxlVW5pdFRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYWRkaXRpb25faXNDb3JyZWN0KCkgewogICAgICAgIGFzc2VydEVxdWFscyg0LCAyICsgMikKICAgIH0KCn0K
+package io.legado.app
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+
+/**
+ * Example local unit test, which will execute on the development machine (host).
+ *
+ * See [testing documentation](http://d.android.com/tools/testing).
+ */
+class ExampleUnitTest {
+
+    @Test
+    fun addition_isCorrect() {
+        assertEquals(4, 2 + 2)
+    }
+
+}

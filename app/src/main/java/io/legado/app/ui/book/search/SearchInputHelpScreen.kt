@@ -1,1 +1,211 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suc2VhcmNoCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkV4cGVyaW1lbnRhbEZvdW5kYXRpb25BcGkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5jb21iaW5lZENsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkV4cGVyaW1lbnRhbExheW91dEFwaQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5GbG93Um93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkZsb3dSb3dTY29wZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhTaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0SW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnJlbWVtYmVyU2Nyb2xsU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVyU2hhcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi52ZXJ0aWNhbFNjcm9sbAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmRyYXcuY2xpcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbERlbnNpdHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucmVzLnN0cmluZ1Jlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250V2VpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dE92ZXJmbG93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlNlYXJjaEtleXdvcmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuQXBwTWFuYWdlbWVudFBhbGV0dGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuTGVnYWRvQ29tcG9zZVRoZW1lCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLmFwcFNldHRpbmdQYW5lbEJhY2tncm91bmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UucmVtZW1iZXJBcHBNYW5hZ2VtZW50UGFsZXR0ZQoKLyoqCiAqIOaQnOe0oumhteOAjOi+k+WFpeW4ruWKqeWMuuOAjSjkuabmnrblkb3kuK0gKyDmkJzntKLljoblj7Ip55qEIENvbXBvc2Ug5a6e546w77yMCiAqIOWkjeeUqOS4juebruW9lS/orr7nva7kuIDoh7TnmoQgW3JlbWVtYmVyQXBwTWFuYWdlbWVudFBhbGV0dGVdIOS4u+mimOiJsuadv++8jOmaj+S4u+mimCjml6XlpJwv5by66LCD6ImyL+mdouadv+WchuinkinotbDjgIIKICovCkBPcHRJbihFeHBlcmltZW50YWxMYXlvdXRBcGk6OmNsYXNzKQpAQ29tcG9zYWJsZQpmdW4gU2VhcmNoSW5wdXRIZWxwU2NyZWVuKAogICAgYm9va3NoZWxmQm9va3M6IExpc3Q8Qm9vaz4sCiAgICBoaXN0b3J5S2V5d29yZHM6IExpc3Q8U2VhcmNoS2V5d29yZD4sCiAgICBvbkJvb2tDbGljazogKEJvb2spIC0+IFVuaXQsCiAgICBvbkhpc3RvcnlDbGljazogKFN0cmluZykgLT4gVW5pdCwKICAgIG9uSGlzdG9yeURlbGV0ZTogKFNlYXJjaEtleXdvcmQpIC0+IFVuaXQsCiAgICBvbkNsZWFySGlzdG9yeTogKCkgLT4gVW5pdCwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyCikgewogICAgTGVnYWRvQ29tcG9zZVRoZW1lIHsKICAgICAgICB2YWwgcGFsZXR0ZSA9IHJlbWVtYmVyQXBwTWFuYWdlbWVudFBhbGV0dGUoKQogICAgICAgIENvbHVtbigKICAgICAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllcgogICAgICAgICAgICAgICAgLmZpbGxNYXhTaXplKCkKICAgICAgICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCwgdmVydGljYWwgPSAxMi5kcCkKICAgICAgICApIHsKICAgICAgICAgICAgaWYgKGJvb2tzaGVsZkJvb2tzLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgU2VhcmNoSGVscENhcmQoCiAgICAgICAgICAgICAgICAgICAgcGFsZXR0ZSA9IHBhbGV0dGUsCiAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5ib29rc2hlbGYpCiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBTZWFyY2hDaGlwRmxvdyB7CiAgICAgICAgICAgICAgICAgICAgICAgIGJvb2tzaGVsZkJvb2tzLmZvckVhY2ggeyBib29rIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBTZWFyY2hDaGlwKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBhbGV0dGUgPSBwYWxldHRlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBib29rLm5hbWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgb25Cb29rQ2xpY2soYm9vaykgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDEyLmRwKSkKICAgICAgICAgICAgfQogICAgICAgICAgICBTZWFyY2hIZWxwQ2FyZCgKICAgICAgICAgICAgICAgIHBhbGV0dGUgPSBwYWxldHRlLAogICAgICAgICAgICAgICAgdGl0bGUgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zZWFyY2hIaXN0b3J5KSwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSwKICAgICAgICAgICAgICAgIGhlYWRlckFjdGlvbiA9IHsKICAgICAgICAgICAgICAgICAgICBpZiAoaGlzdG9yeUtleXdvcmRzLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBTZWFyY2hDaGlwKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcGFsZXR0ZSA9IHBhbGV0dGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuY2xlYXIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IG9uQ2xlYXJIaXN0b3J5CiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgaWYgKGhpc3RvcnlLZXl3b3Jkcy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgICAgICBCb3goCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcodmVydGljYWwgPSAxOC5kcCksCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnRBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyCiAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuc2VhcmNoX2hpc3RvcnlfZW1wdHkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBwYWxldHRlLnNldHRpbmdzLnNlY29uZGFyeVRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDEzLnNwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9udEZhbWlseSA9IHBhbGV0dGUuc2V0dGluZ3MuYm9keUZvbnRGYW1pbHkKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgU2VhcmNoQ2hpcEZsb3coCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLnZlcnRpY2FsU2Nyb2xsKHJlbWVtYmVyU2Nyb2xsU3RhdGUoKSkKICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgaGlzdG9yeUtleXdvcmRzLmZvckVhY2ggeyBrZXl3b3JkIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBTZWFyY2hDaGlwKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBhbGV0dGUgPSBwYWxldHRlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBrZXl3b3JkLndvcmQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgb25IaXN0b3J5Q2xpY2soa2V5d29yZC53b3JkKSB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uTG9uZ0NsaWNrID0geyBvbkhpc3RvcnlEZWxldGUoa2V5d29yZCkgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBTZWFyY2hIZWxwQ2FyZCgKICAgIHBhbGV0dGU6IEFwcE1hbmFnZW1lbnRQYWxldHRlLAogICAgdGl0bGU6IFN0cmluZywKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgaGVhZGVyQWN0aW9uOiBAQ29tcG9zYWJsZSAoKCkgLT4gVW5pdCk/ID0gbnVsbCwKICAgIGNvbnRlbnQ6IEBDb21wb3NhYmxlICgpIC0+IFVuaXQKKSB7CiAgICB2YWwgcmFkaXVzRHAgPSB3aXRoKExvY2FsRGVuc2l0eS5jdXJyZW50KSB7IHBhbGV0dGUuc2V0dGluZ3MucGFuZWxSYWRpdXNQeC50b0RwKCkgfQogICAgQ29sdW1uKAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgIC5jbGlwKFJvdW5kZWRDb3JuZXJTaGFwZShyYWRpdXNEcCkpCiAgICAgICAgICAgIC5hcHBTZXR0aW5nUGFuZWxCYWNrZ3JvdW5kKAogICAgICAgICAgICAgICAgbm9ybWFsQ29sb3IgPSBwYWxldHRlLnNldHRpbmdzLnJvdywKICAgICAgICAgICAgICAgIHBhbmVsSW1hZ2UgPSBudWxsLAogICAgICAgICAgICAgICAgYm9yZGVyQ29sb3IgPSBwYWxldHRlLnNldHRpbmdzLmJvcmRlciwKICAgICAgICAgICAgICAgIHJhZGl1c1B4ID0gcGFsZXR0ZS5zZXR0aW5ncy5wYW5lbFJhZGl1c1B4CiAgICAgICAgICAgICkKICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDE2LmRwLCB2ZXJ0aWNhbCA9IDE0LmRwKQogICAgKSB7CiAgICAgICAgUm93KHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkpIHsKICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgIHRleHQgPSB0aXRsZSwKICAgICAgICAgICAgICAgIGNvbG9yID0gcGFsZXR0ZS5zZXR0aW5ncy5wcmltYXJ5VGV4dCwKICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTUuc3AsCiAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5TZW1pQm9sZCwKICAgICAgICAgICAgICAgIGZvbnRGYW1pbHkgPSBwYWxldHRlLnNldHRpbmdzLnRpdGxlRm9udEZhbWlseSwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKQogICAgICAgICAgICApCiAgICAgICAgICAgIGhlYWRlckFjdGlvbj8uaW52b2tlKCkKICAgICAgICB9CiAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDEwLmRwKSkKICAgICAgICBjb250ZW50KCkKICAgIH0KfQoKQE9wdEluKEV4cGVyaW1lbnRhbExheW91dEFwaTo6Y2xhc3MpCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFNlYXJjaENoaXBGbG93KAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCiAgICBjb250ZW50OiBAQ29tcG9zYWJsZSBGbG93Um93U2NvcGUuKCkgLT4gVW5pdAopIHsKICAgIEZsb3dSb3coCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllciwKICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCksCiAgICAgICAgY29udGVudCA9IGNvbnRlbnQKICAgICkKfQoKQE9wdEluKEV4cGVyaW1lbnRhbEZvdW5kYXRpb25BcGk6OmNsYXNzKQpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBTZWFyY2hDaGlwKAogICAgcGFsZXR0ZTogQXBwTWFuYWdlbWVudFBhbGV0dGUsCiAgICB0ZXh0OiBTdHJpbmcsCiAgICBvbkNsaWNrOiAoKSAtPiBVbml0LAogICAgb25Mb25nQ2xpY2s6ICgoKSAtPiBVbml0KT8gPSBudWxsCikgewogICAgdmFsIGNoaXBSYWRpdXNQeCA9IHdpdGgoTG9jYWxEZW5zaXR5LmN1cnJlbnQpIHsgMTQuZHAudG9QeCgpIH0KICAgIEJveCgKICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgIC5oZWlnaHRJbihtaW4gPSAzMC5kcCkKICAgICAgICAgICAgLmNsaXAoUm91bmRlZENvcm5lclNoYXBlKDE0LmRwKSkKICAgICAgICAgICAgLmFwcFNldHRpbmdQYW5lbEJhY2tncm91bmQoCiAgICAgICAgICAgICAgICBub3JtYWxDb2xvciA9IHBhbGV0dGUuc2V0dGluZ3Mucm93UHJlc3NlZCwKICAgICAgICAgICAgICAgIHBhbmVsSW1hZ2UgPSBudWxsLAogICAgICAgICAgICAgICAgYm9yZGVyQ29sb3IgPSBwYWxldHRlLnNldHRpbmdzLmJvcmRlciwKICAgICAgICAgICAgICAgIHJhZGl1c1B4ID0gY2hpcFJhZGl1c1B4CiAgICAgICAgICAgICkKICAgICAgICAgICAgLmNvbWJpbmVkQ2xpY2thYmxlKG9uQ2xpY2sgPSBvbkNsaWNrLCBvbkxvbmdDbGljayA9IG9uTG9uZ0NsaWNrKQogICAgICAgICAgICAucGFkZGluZyhob3Jpem9udGFsID0gMTQuZHAsIHZlcnRpY2FsID0gNi5kcCksCiAgICAgICAgY29udGVudEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXIKICAgICkgewogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSB0ZXh0LAogICAgICAgICAgICBjb2xvciA9IHBhbGV0dGUuc2V0dGluZ3MucHJpbWFyeVRleHQsCiAgICAgICAgICAgIGZvbnRTaXplID0gMTIuc3AsCiAgICAgICAgICAgIGZvbnRGYW1pbHkgPSBwYWxldHRlLnNldHRpbmdzLmJvZHlGb250RmFtaWx5LAogICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.ui.book.search
+
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.FlowRowScope
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import io.legado.app.R
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.SearchKeyword
+import io.legado.app.ui.widget.compose.AppManagementPalette
+import io.legado.app.ui.widget.compose.LegadoComposeTheme
+import io.legado.app.ui.widget.compose.appSettingPanelBackground
+import io.legado.app.ui.widget.compose.rememberAppManagementPalette
+
+/**
+ * 搜索页「输入帮助区」(书架命中 + 搜索历史)的 Compose 实现，
+ * 复用与目录/设置一致的 [rememberAppManagementPalette] 主题色板，随主题(日夜/强调色/面板圆角)走。
+ */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun SearchInputHelpScreen(
+    bookshelfBooks: List<Book>,
+    historyKeywords: List<SearchKeyword>,
+    onBookClick: (Book) -> Unit,
+    onHistoryClick: (String) -> Unit,
+    onHistoryDelete: (SearchKeyword) -> Unit,
+    onClearHistory: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    LegadoComposeTheme {
+        val palette = rememberAppManagementPalette()
+        Column(
+            modifier = modifier
+                .fillMaxSize()
+                .padding(horizontal = 16.dp, vertical = 12.dp)
+        ) {
+            if (bookshelfBooks.isNotEmpty()) {
+                SearchHelpCard(
+                    palette = palette,
+                    title = stringResource(R.string.bookshelf)
+                ) {
+                    SearchChipFlow {
+                        bookshelfBooks.forEach { book ->
+                            SearchChip(
+                                palette = palette,
+                                text = book.name,
+                                onClick = { onBookClick(book) }
+                            )
+                        }
+                    }
+                }
+                Spacer(modifier = Modifier.height(12.dp))
+            }
+            SearchHelpCard(
+                palette = palette,
+                title = stringResource(R.string.searchHistory),
+                modifier = Modifier.weight(1f),
+                headerAction = {
+                    if (historyKeywords.isNotEmpty()) {
+                        SearchChip(
+                            palette = palette,
+                            text = stringResource(R.string.clear),
+                            onClick = onClearHistory
+                        )
+                    }
+                }
+            ) {
+                if (historyKeywords.isEmpty()) {
+                    Box(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(vertical = 18.dp),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text(
+                            text = stringResource(R.string.search_history_empty),
+                            color = palette.settings.secondaryText,
+                            fontSize = 13.sp,
+                            fontFamily = palette.settings.bodyFontFamily
+                        )
+                    }
+                } else {
+                    SearchChipFlow(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .verticalScroll(rememberScrollState())
+                    ) {
+                        historyKeywords.forEach { keyword ->
+                            SearchChip(
+                                palette = palette,
+                                text = keyword.word,
+                                onClick = { onHistoryClick(keyword.word) },
+                                onLongClick = { onHistoryDelete(keyword) }
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SearchHelpCard(
+    palette: AppManagementPalette,
+    title: String,
+    modifier: Modifier = Modifier,
+    headerAction: @Composable (() -> Unit)? = null,
+    content: @Composable () -> Unit
+) {
+    val radiusDp = with(LocalDensity.current) { palette.settings.panelRadiusPx.toDp() }
+    Column(
+        modifier = modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(radiusDp))
+            .appSettingPanelBackground(
+                normalColor = palette.settings.row,
+                panelImage = null,
+                borderColor = palette.settings.border,
+                radiusPx = palette.settings.panelRadiusPx
+            )
+            .padding(horizontal = 16.dp, vertical = 14.dp)
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                text = title,
+                color = palette.settings.primaryText,
+                fontSize = 15.sp,
+                fontWeight = FontWeight.SemiBold,
+                fontFamily = palette.settings.titleFontFamily,
+                modifier = Modifier.weight(1f)
+            )
+            headerAction?.invoke()
+        }
+        Spacer(modifier = Modifier.height(10.dp))
+        content()
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun SearchChipFlow(
+    modifier: Modifier = Modifier,
+    content: @Composable FlowRowScope.() -> Unit
+) {
+    FlowRow(
+        modifier = modifier,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
+        content = content
+    )
+}
+
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+private fun SearchChip(
+    palette: AppManagementPalette,
+    text: String,
+    onClick: () -> Unit,
+    onLongClick: (() -> Unit)? = null
+) {
+    val chipRadiusPx = with(LocalDensity.current) { 14.dp.toPx() }
+    Box(
+        modifier = Modifier
+            .heightIn(min = 30.dp)
+            .clip(RoundedCornerShape(14.dp))
+            .appSettingPanelBackground(
+                normalColor = palette.settings.rowPressed,
+                panelImage = null,
+                borderColor = palette.settings.border,
+                radiusPx = chipRadiusPx
+            )
+            .combinedClickable(onClick = onClick, onLongClick = onLongClick)
+            .padding(horizontal = 14.dp, vertical = 6.dp),
+        contentAlignment = Alignment.Center
+    ) {
+        Text(
+            text = text,
+            color = palette.settings.primaryText,
+            fontSize = 12.sp,
+            fontFamily = palette.settings.bodyFontFamily,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis
+        )
+    }
+}

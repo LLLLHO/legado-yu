@@ -1,1 +1,64 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmRpY3QucnVsZQoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVZpZXdNb2RlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkRpY3RSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuRGVmYXVsdERhdGEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCgpjbGFzcyBEaWN0UnVsZVZpZXdNb2RlbChhcHBsaWNhdGlvbjogQXBwbGljYXRpb24pIDogQmFzZVZpZXdNb2RlbChhcHBsaWNhdGlvbikgewoKCiAgICBmdW4gdXBkYXRlKHZhcmFyZyBkaWN0UnVsZTogRGljdFJ1bGUpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgYXBwRGIuZGljdFJ1bGVEYW8udXBkYXRlKCpkaWN0UnVsZSkKICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICB2YWwgbXNnID0gIuabtOaWsOWtl+WFuOinhOWImeWHuumUmVxuJHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIKICAgICAgICAgICAgQXBwTG9nLnB1dChtc2csIGl0KQogICAgICAgICAgICBjb250ZXh0LnRvYXN0T25VaShtc2cpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkZWxldGUodmFyYXJnIGRpY3RSdWxlOiBEaWN0UnVsZSkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBhcHBEYi5kaWN0UnVsZURhby5kZWxldGUoKmRpY3RSdWxlKQogICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgIHZhbCBtc2cgPSAi5Yig6Zmk5a2X5YW46KeE5YiZ5Ye66ZSZXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IgogICAgICAgICAgICBBcHBMb2cucHV0KG1zZywgaXQpCiAgICAgICAgICAgIGNvbnRleHQudG9hc3RPblVpKG1zZykKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwU29ydE51bWJlcihydWxlczogTGlzdDxEaWN0UnVsZT4pIHsKICAgICAgICBpZiAocnVsZXMuaXNFbXB0eSgpKSByZXR1cm4KICAgICAgICB2YWwgbm9ybWFsaXplZCA9IHJ1bGVzLm1hcEluZGV4ZWQgeyBpbmRleCwgcnVsZSAtPgogICAgICAgICAgICBydWxlLmNvcHkoc29ydE51bWJlciA9IGluZGV4ICsgMSkKICAgICAgICB9CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGFwcERiLmRpY3RSdWxlRGFvLnVwZGF0ZSgqbm9ybWFsaXplZC50b1R5cGVkQXJyYXkoKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGVuYWJsZVNlbGVjdGlvbih2YXJhcmcgZGljdFJ1bGU6IERpY3RSdWxlKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBhcnJheSA9IGRpY3RSdWxlLm1hcCB7IGl0LmNvcHkoZW5hYmxlZCA9IHRydWUpIH0udG9UeXBlZEFycmF5KCkKICAgICAgICAgICAgYXBwRGIuZGljdFJ1bGVEYW8uaW5zZXJ0KCphcnJheSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRpc2FibGVTZWxlY3Rpb24odmFyYXJnIGRpY3RSdWxlOiBEaWN0UnVsZSkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICB2YWwgYXJyYXkgPSBkaWN0UnVsZS5tYXAgeyBpdC5jb3B5KGVuYWJsZWQgPSBmYWxzZSkgfS50b1R5cGVkQXJyYXkoKQogICAgICAgICAgICBhcHBEYi5kaWN0UnVsZURhby5pbnNlcnQoKmFycmF5KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gaW1wb3J0RGVmYXVsdCgpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgRGVmYXVsdERhdGEuaW1wb3J0RGVmYXVsdERpY3RSdWxlcygpCiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.ui.dict.rule
+
+import android.app.Application
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.DictRule
+import io.legado.app.help.DefaultData
+import io.legado.app.utils.toastOnUi
+
+class DictRuleViewModel(application: Application) : BaseViewModel(application) {
+
+
+    fun update(vararg dictRule: DictRule) {
+        execute {
+            appDb.dictRuleDao.update(*dictRule)
+        }.onError {
+            val msg = "更新字典规则出错\n${it.localizedMessage}"
+            AppLog.put(msg, it)
+            context.toastOnUi(msg)
+        }
+    }
+
+    fun delete(vararg dictRule: DictRule) {
+        execute {
+            appDb.dictRuleDao.delete(*dictRule)
+        }.onError {
+            val msg = "删除字典规则出错\n${it.localizedMessage}"
+            AppLog.put(msg, it)
+            context.toastOnUi(msg)
+        }
+    }
+
+    fun upSortNumber(rules: List<DictRule>) {
+        if (rules.isEmpty()) return
+        val normalized = rules.mapIndexed { index, rule ->
+            rule.copy(sortNumber = index + 1)
+        }
+        execute {
+            appDb.dictRuleDao.update(*normalized.toTypedArray())
+        }
+    }
+
+    fun enableSelection(vararg dictRule: DictRule) {
+        execute {
+            val array = dictRule.map { it.copy(enabled = true) }.toTypedArray()
+            appDb.dictRuleDao.insert(*array)
+        }
+    }
+
+    fun disableSelection(vararg dictRule: DictRule) {
+        execute {
+            val array = dictRule.map { it.copy(enabled = false) }.toTypedArray()
+            appDb.dictRuleDao.insert(*array)
+        }
+    }
+
+    fun importDefault() {
+        execute {
+            DefaultData.importDefaultDictRules()
+        }
+    }
+
+}

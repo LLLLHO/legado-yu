@@ -1,1 +1,120 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXBGYWN0b3J5CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkJpdG1hcERyYXdhYmxlCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkRyYXdhYmxlCmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uRHJhd2FibGVSZXMKaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5Db250ZXh0Q29tcGF0CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5TdmdVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5leHRlcm5hbEZpbGVzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLm5vcm1hbGl6ZUZpbGVOYW1lCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5GaWxlT3V0cHV0U3RyZWFtCmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCgpvYmplY3QgUmVhZE1lbnVCdXR0b25JY29uSGVscGVyIHsKCiAgICBmdW4gZHJhd2FibGUoCiAgICAgICAgY29udGV4dDogQ29udGV4dCwKICAgICAgICByZWY6IFJlYWRNZW51QnV0dG9uQ29uZmlnLkJ1dHRvblJlZiwKICAgICAgICBARHJhd2FibGVSZXMgZmFsbGJhY2tSZXM6IEludCwKICAgICAgICBjdXN0b21CdXR0b25JY29uUGF0aDogU3RyaW5nPyA9IG51bGwsCiAgICAgICAgdGFyZ2V0U2l6ZTogSW50ID0gOTYKICAgICk6IERyYXdhYmxlPyB7CiAgICAgICAgdmFsIHBhdGggPSBpY29uUGF0aChyZWYsIGN1c3RvbUJ1dHRvbkljb25QYXRoKQogICAgICAgIHJldHVybiBsb2FkRHJhd2FibGUoY29udGV4dCwgcGF0aCwgdGFyZ2V0U2l6ZSkKICAgICAgICAgICAgPzogQ29udGV4dENvbXBhdC5nZXREcmF3YWJsZShjb250ZXh0LCBmYWxsYmFja1JlcykKICAgIH0KCiAgICBmdW4gc2F2ZUljb24oY29udGV4dDogQ29udGV4dCwgdXJpOiBVcmksIG9sZFBhdGg6IFN0cmluZz8gPSBudWxsLCB0YXJnZXRTaXplOiBJbnQgPSA5Nik6IFN0cmluZyB7CiAgICAgICAgdmFsIGRpciA9IGljb25EaXIoY29udGV4dCkuYXBwbHkgeyBta2RpcnMoKSB9CiAgICAgICAgdmFsIGV4dGVuc2lvbiA9IHVyaS5sYXN0UGF0aFNlZ21lbnQKICAgICAgICAgICAgPy5zdWJzdHJpbmdBZnRlckxhc3QoJy4nLCAiIikKICAgICAgICAgICAgPy5sb3dlcmNhc2UoTG9jYWxlLlJPT1QpCiAgICAgICAgICAgID8udGFrZUlmIHsgaXQubGVuZ3RoIGluIDIuLjUgfQogICAgICAgICAgICA/OiAicG5nIgogICAgICAgIHZhbCBuYW1lID0gImljb25fJHtTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKX0uJGV4dGVuc2lvbiIubm9ybWFsaXplRmlsZU5hbWUoKQogICAgICAgIHZhbCB0YXJnZXQgPSBGaWxlKGRpciwgbmFtZSkKICAgICAgICBjb250ZXh0LmNvbnRlbnRSZXNvbHZlci5vcGVuSW5wdXRTdHJlYW0odXJpKT8udXNlIHsgaW5wdXQgLT4KICAgICAgICAgICAgRmlsZU91dHB1dFN0cmVhbSh0YXJnZXQpLnVzZSB7IG91dHB1dCAtPiBpbnB1dC5jb3B5VG8ob3V0cHV0KSB9CiAgICAgICAgfSA/OiB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkljb24gZmlsZSByZWFkIGZhaWxlZCIpCiAgICAgICAgaWYgKGxvYWREcmF3YWJsZShjb250ZXh0LCB0YXJnZXQuYWJzb2x1dGVQYXRoLCB0YXJnZXRTaXplKSA9PSBudWxsKSB7CiAgICAgICAgICAgIHRhcmdldC5kZWxldGUoKQogICAgICAgICAgICB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkljb24gcGFyc2UgZmFpbGVkIikKICAgICAgICB9CiAgICAgICAgY2xlYXJJY29uKG9sZFBhdGgpCiAgICAgICAgcmV0dXJuIHRhcmdldC5hYnNvbHV0ZVBhdGgKICAgIH0KCiAgICBmdW4gY2xlYXJJY29uKHBhdGg6IFN0cmluZz8pIHsKICAgICAgICBpZiAocGF0aC5pc051bGxPckJsYW5rKCkpIHJldHVybgogICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIGZpbGUgPSBGaWxlKHBhdGgpCiAgICAgICAgICAgIHZhbCBpY29uRGlyID0gaWNvbkRpcihhcHBDdHgpLmNhbm9uaWNhbEZpbGUKICAgICAgICAgICAgdmFsIHRhcmdldCA9IGZpbGUuY2Fub25pY2FsRmlsZQogICAgICAgICAgICBpZiAodGFyZ2V0LnBhcmVudEZpbGUgPT0gaWNvbkRpciAmJiB0YXJnZXQuZXhpc3RzKCkgJiYgdGFyZ2V0LmlzRmlsZSkgewogICAgICAgICAgICAgICAgdGFyZ2V0LmRlbGV0ZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaWNvblBhdGgoCiAgICAgICAgcmVmOiBSZWFkTWVudUJ1dHRvbkNvbmZpZy5CdXR0b25SZWYsCiAgICAgICAgY3VzdG9tQnV0dG9uSWNvblBhdGg6IFN0cmluZz8KICAgICk6IFN0cmluZz8gewogICAgICAgIGlmIChyZWYudHlwZSA9PSBSZWFkTWVudUJ1dHRvbkNvbmZpZy5UWVBFX0JVSUxUSU4gJiYKICAgICAgICAgICAgcmVmLmlkID09IFJlYWRNZW51QnV0dG9uQ29uZmlnLkJ1aWx0aW4uTklHSFRfVEhFTUUgJiYKICAgICAgICAgICAgQXBwQ29uZmlnLmlzTmlnaHRUaGVtZQogICAgICAgICkgewogICAgICAgICAgICByZWYubmlnaHRJY29uUGF0aC50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICB9CiAgICAgICAgcmVmLmljb25QYXRoLnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9Py5sZXQgeyByZXR1cm4gaXQgfQogICAgICAgIGlmIChyZWYudHlwZSA9PSBSZWFkTWVudUJ1dHRvbkNvbmZpZy5UWVBFX0NVU1RPTSkgewogICAgICAgICAgICBjdXN0b21CdXR0b25JY29uUGF0aD8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0/LmxldCB7IHJldHVybiBpdCB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbG9hZERyYXdhYmxlKGNvbnRleHQ6IENvbnRleHQsIHBhdGg6IFN0cmluZz8sIHRhcmdldFNpemU6IEludCk6IERyYXdhYmxlPyB7CiAgICAgICAgaWYgKHBhdGguaXNOdWxsT3JCbGFuaygpKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBmaWxlID0gRmlsZShwYXRoKQogICAgICAgIGlmICghZmlsZS5leGlzdHMoKSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgYml0bWFwID0gaWYgKGZpbGUuZXh0ZW5zaW9uLmVxdWFscygic3ZnIiwgaWdub3JlQ2FzZSA9IHRydWUpKSB7CiAgICAgICAgICAgIFN2Z1V0aWxzLmNyZWF0ZUJpdG1hcChmaWxlLmFic29sdXRlUGF0aCwgdGFyZ2V0U2l6ZSwgdGFyZ2V0U2l6ZSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBkZWNvZGVCaXRtYXBGaWxlKGZpbGUsIHRhcmdldFNpemUpCiAgICAgICAgICAgICAgICA/OiBTdmdVdGlscy5jcmVhdGVCaXRtYXAoZmlsZS5hYnNvbHV0ZVBhdGgsIHRhcmdldFNpemUsIHRhcmdldFNpemUpCiAgICAgICAgfSA/OiByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBCaXRtYXBEcmF3YWJsZShjb250ZXh0LnJlc291cmNlcywgYml0bWFwKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGljb25EaXIoY29udGV4dDogQ29udGV4dCk6IEZpbGUgewogICAgICAgIHJldHVybiBGaWxlKGNvbnRleHQuZXh0ZXJuYWxGaWxlcywgInJlYWRNZW51SWNvbnMiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlY29kZUJpdG1hcEZpbGUoZmlsZTogRmlsZSwgdGFyZ2V0U2l6ZTogSW50KTogQml0bWFwPyB7CiAgICAgICAgdmFsIG9wdGlvbnMgPSBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMoKS5hcHBseSB7CiAgICAgICAgICAgIGluSnVzdERlY29kZUJvdW5kcyA9IHRydWUKICAgICAgICB9CiAgICAgICAgQml0bWFwRmFjdG9yeS5kZWNvZGVGaWxlKGZpbGUuYWJzb2x1dGVQYXRoLCBvcHRpb25zKQogICAgICAgIGlmIChvcHRpb25zLm91dFdpZHRoIDw9IDAgfHwgb3B0aW9ucy5vdXRIZWlnaHQgPD0gMCkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgdGFyZ2V0ID0gdGFyZ2V0U2l6ZS5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgdmFyIHNhbXBsZVNpemUgPSAxCiAgICAgICAgdmFyIGhhbGZXaWR0aCA9IG9wdGlvbnMub3V0V2lkdGggLyAyCiAgICAgICAgdmFyIGhhbGZIZWlnaHQgPSBvcHRpb25zLm91dEhlaWdodCAvIDIKICAgICAgICB3aGlsZSAoaGFsZldpZHRoIC8gc2FtcGxlU2l6ZSA+PSB0YXJnZXQgJiYgaGFsZkhlaWdodCAvIHNhbXBsZVNpemUgPj0gdGFyZ2V0KSB7CiAgICAgICAgICAgIHNhbXBsZVNpemUgKj0gMgogICAgICAgIH0KICAgICAgICByZXR1cm4gQml0bWFwRmFjdG9yeS5kZWNvZGVGaWxlKAogICAgICAgICAgICBmaWxlLmFic29sdXRlUGF0aCwKICAgICAgICAgICAgQml0bWFwRmFjdG9yeS5PcHRpb25zKCkuYXBwbHkgewogICAgICAgICAgICAgICAgaW5TYW1wbGVTaXplID0gc2FtcGxlU2l6ZS5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.ui.book.read
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.drawable.BitmapDrawable
+import android.graphics.drawable.Drawable
+import android.net.Uri
+import androidx.annotation.DrawableRes
+import androidx.core.content.ContextCompat
+import io.legado.app.help.config.AppConfig
+import io.legado.app.utils.SvgUtils
+import io.legado.app.utils.externalFiles
+import io.legado.app.utils.normalizeFileName
+import splitties.init.appCtx
+import java.io.File
+import java.io.FileOutputStream
+import java.util.Locale
+
+object ReadMenuButtonIconHelper {
+
+    fun drawable(
+        context: Context,
+        ref: ReadMenuButtonConfig.ButtonRef,
+        @DrawableRes fallbackRes: Int,
+        customButtonIconPath: String? = null,
+        targetSize: Int = 96
+    ): Drawable? {
+        val path = iconPath(ref, customButtonIconPath)
+        return loadDrawable(context, path, targetSize)
+            ?: ContextCompat.getDrawable(context, fallbackRes)
+    }
+
+    fun saveIcon(context: Context, uri: Uri, oldPath: String? = null, targetSize: Int = 96): String {
+        val dir = iconDir(context).apply { mkdirs() }
+        val extension = uri.lastPathSegment
+            ?.substringAfterLast('.', "")
+            ?.lowercase(Locale.ROOT)
+            ?.takeIf { it.length in 2..5 }
+            ?: "png"
+        val name = "icon_${System.currentTimeMillis()}.$extension".normalizeFileName()
+        val target = File(dir, name)
+        context.contentResolver.openInputStream(uri)?.use { input ->
+            FileOutputStream(target).use { output -> input.copyTo(output) }
+        } ?: throw IllegalArgumentException("Icon file read failed")
+        if (loadDrawable(context, target.absolutePath, targetSize) == null) {
+            target.delete()
+            throw IllegalArgumentException("Icon parse failed")
+        }
+        clearIcon(oldPath)
+        return target.absolutePath
+    }
+
+    fun clearIcon(path: String?) {
+        if (path.isNullOrBlank()) return
+        runCatching {
+            val file = File(path)
+            val iconDir = iconDir(appCtx).canonicalFile
+            val target = file.canonicalFile
+            if (target.parentFile == iconDir && target.exists() && target.isFile) {
+                target.delete()
+            }
+        }
+    }
+
+    private fun iconPath(
+        ref: ReadMenuButtonConfig.ButtonRef,
+        customButtonIconPath: String?
+    ): String? {
+        if (ref.type == ReadMenuButtonConfig.TYPE_BUILTIN &&
+            ref.id == ReadMenuButtonConfig.Builtin.NIGHT_THEME &&
+            AppConfig.isNightTheme
+        ) {
+            ref.nightIconPath.takeIf { it.isNotBlank() }?.let { return it }
+        }
+        ref.iconPath.takeIf { it.isNotBlank() }?.let { return it }
+        if (ref.type == ReadMenuButtonConfig.TYPE_CUSTOM) {
+            customButtonIconPath?.takeIf { it.isNotBlank() }?.let { return it }
+        }
+        return null
+    }
+
+    private fun loadDrawable(context: Context, path: String?, targetSize: Int): Drawable? {
+        if (path.isNullOrBlank()) return null
+        val file = File(path)
+        if (!file.exists()) return null
+        val bitmap = if (file.extension.equals("svg", ignoreCase = true)) {
+            SvgUtils.createBitmap(file.absolutePath, targetSize, targetSize)
+        } else {
+            decodeBitmapFile(file, targetSize)
+                ?: SvgUtils.createBitmap(file.absolutePath, targetSize, targetSize)
+        } ?: return null
+        return BitmapDrawable(context.resources, bitmap)
+    }
+
+    private fun iconDir(context: Context): File {
+        return File(context.externalFiles, "readMenuIcons")
+    }
+
+    private fun decodeBitmapFile(file: File, targetSize: Int): Bitmap? {
+        val options = BitmapFactory.Options().apply {
+            inJustDecodeBounds = true
+        }
+        BitmapFactory.decodeFile(file.absolutePath, options)
+        if (options.outWidth <= 0 || options.outHeight <= 0) return null
+        val target = targetSize.coerceAtLeast(1)
+        var sampleSize = 1
+        var halfWidth = options.outWidth / 2
+        var halfHeight = options.outHeight / 2
+        while (halfWidth / sampleSize >= target && halfHeight / sampleSize >= target) {
+            sampleSize *= 2
+        }
+        return BitmapFactory.decodeFile(
+            file.absolutePath,
+            BitmapFactory.Options().apply {
+                inSampleSize = sampleSize.coerceAtLeast(1)
+            }
+        )
+    }
+}

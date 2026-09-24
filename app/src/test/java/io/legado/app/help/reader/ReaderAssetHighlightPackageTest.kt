@@ -1,1 +1,94 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyCgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25BcnJheQppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25PYmplY3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmhpZ2hsaWdodC5IaWdobGlnaHRQYWNrYWdlUGFyc2VyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQuSGlnaGxpZ2h0UnVsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suaGlnaGxpZ2h0LkhpZ2hsaWdodFJ1bGVTdG9yZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC4qCmltcG9ydCBvcmcuanVuaXQuUnVsZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IG9yZy5qdW5pdC5ydWxlcy5UZW1wb3JhcnlGb2xkZXIKaW1wb3J0IGphdmEudXRpbC5CYXNlNjQKCmNsYXNzIFJlYWRlckFzc2V0SGlnaGxpZ2h0UGFja2FnZVRlc3QgewogICAgQGdldDpSdWxlIHZhbCB0ZW1wb3JhcnkgPSBUZW1wb3JhcnlGb2xkZXIoKQoKICAgIEBUZXN0IGZ1biBydWxlc1JvdW5kVHJpcFRoZWlyU2hhcmVkRm9udEFuZEJhY2tncm91bmRUaHJvdWdoUmVkKCkgewogICAgICAgIHZhbCBhc3NldHMgPSBSZWFkZXJBc3NldFN0b3JlKHRlbXBvcmFyeS5uZXdGb2xkZXIoKSkKICAgICAgICB2YWwgZm9udCA9IGFzc2V0cy5pbXBvcnQoUmVhZGVyQXNzZXRGaXh0dXJlcy5zZm50KCkuaW5wdXRTdHJlYW0oKSwgIuWtl+S9kyIpCiAgICAgICAgdmFsIGltYWdlID0gYXNzZXRzLmltcG9ydChSZWFkZXJBc3NldEZpeHR1cmVzLnBuZygpLmlucHV0U3RyZWFtKCksICLog4zmma8iKQogICAgICAgIHZhbCBydWxlcyA9IEhpZ2hsaWdodFJ1bGVTdG9yZSh0ZW1wb3JhcnkubmV3Rm9sZGVyKCksIGFzc2V0cykKICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICLmraPmlociLCBzdHlsZUNzc1RleHQgPSBSZWFkZXJBc3NldFJlZmVyZW5jZXMud2l0aEZvbnQoImNvbG9yOnJlZCIsIGZvbnQuaWQpLAogICAgICAgICAgICBhc3NldCA9IGltYWdlLmlkLCBpbWFnZVdpZHRoID0gMSwgaW1hZ2VIZWlnaHQgPSAxKQogICAgICAgIHJ1bGVzLnB1dChydWxlKQogICAgICAgIHZhbCBieXRlcyA9IHJ1bGVzLmV4cG9ydCgpCiAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMoYnl0ZUFycmF5T2YoODIsIDY5LCA2OCwgMSksIGJ5dGVzLmNvcHlPZig0KSkKICAgICAgICB2YWwgcGFyc2VkID0gSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5wYXJzZShieXRlcykKICAgICAgICBhc3NlcnRFcXVhbHMoZm9udC5pZCwgcGFyc2VkLnJlc291cmNlcy5zaW5nbGUoKS5pZCkKICAgICAgICBhc3NlcnRFcXVhbHMoaW1hZ2UuaWQsIHBhcnNlZC5ydWxlcy5zaW5nbGUoKS5hc3NldCkKICAgICAgICB2YWwgdGFyZ2V0QXNzZXRzID0gUmVhZGVyQXNzZXRTdG9yZSh0ZW1wb3JhcnkubmV3Rm9sZGVyKCkpCiAgICAgICAgdmFsIHRhcmdldFJ1bGVzID0gSGlnaGxpZ2h0UnVsZVN0b3JlKHRlbXBvcmFyeS5uZXdGb2xkZXIoKSwgdGFyZ2V0QXNzZXRzKQogICAgICAgIHRhcmdldFJ1bGVzLmltcG9ydFBhY2thZ2UocGFyc2VkKQogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKFJlYWRlckFzc2V0Rml4dHVyZXMuc2ZudCgpLCB0YXJnZXRBc3NldHMudmVyaWZpZWRCeXRlcyhmb250LmlkKSkKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhSZWFkZXJBc3NldEZpeHR1cmVzLnBuZygpLCB0YXJnZXRSdWxlcy5hc3NldEZpbGUoaW1hZ2UuaWQpISEucmVhZEJ5dGVzKCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHRhcmdldFJ1bGVzLmltcG9ydFBhY2thZ2UocGFyc2VkKS5hZGRlZCkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgdGFyZ2V0QXNzZXRzLmxpYnJhcnkoKS5hc3NldHMuc2l6ZSkKICAgIH0KCiAgICBAVGVzdCBmdW4gZXhwb3J0RmFpbHNFeHBsaWNpdGx5SWZSZWZlcmVuY2VkRm9udElzTWlzc2luZygpIHsKICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICLlrZciLCBzdHlsZUNzc1RleHQgPSBSZWFkZXJBc3NldFJlZmVyZW5jZXMud2l0aEZvbnQoIiIsICJhIi5yZXBlYXQoNjQpKSkKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIuZXhwb3J0KGxpc3RPZihydWxlKSkgeyBudWxsIH0gfQogICAgfQoKICAgIEBUZXN0IGZ1biB3cm9uZ0hhc2hEdXBsaWNhdGVJZHNBbmRVbnN1cHBvcnRlZFJlc291cmNlc0FyZVJlamVjdGVkKCkgewogICAgICAgIHZhbCBieXRlcyA9IFJlYWRlckFzc2V0Rml4dHVyZXMuc2ZudCgpCiAgICAgICAgdmFsIG9iaiA9IEpzb25PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgIGFkZFByb3BlcnR5KCJpZCIsIFJlYWRlckFzc2V0U3RvcmUuc2hhMjU2KGJ5dGVzKSk7IGFkZFByb3BlcnR5KCJuYW1lIiwgIuWtl+S9kyIpCiAgICAgICAgICAgIGFkZFByb3BlcnR5KCJkYXRhIiwgQmFzZTY0LmdldEVuY29kZXIoKS5lbmNvZGVUb1N0cmluZyhieXRlcykpCiAgICAgICAgfQogICAgICAgIHZhbCBhcnJheSA9IEpzb25BcnJheSgpLmFwcGx5IHsgYWRkKG9iaikgfQogICAgICAgIGFzc2VydEVxdWFscygxLCBSZWFkZXJBc3NldEpzb25Db2RlYy5yZWFkKGFycmF5KS5zaXplKQogICAgICAgIGFycmF5LmFkZChvYmouZGVlcENvcHkoKSkKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IFJlYWRlckFzc2V0SnNvbkNvZGVjLnJlYWQoYXJyYXkpIH0KICAgICAgICBhcnJheS5yZW1vdmUoMSk7IG9iai5hZGRQcm9wZXJ0eSgiaWQiLCAiYSIucmVwZWF0KDY0KSkKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IFJlYWRlckFzc2V0SnNvbkNvZGVjLnJlYWQoYXJyYXkpIH0KICAgICAgICB2YWwgaW52YWxpZCA9IEJ5dGVBcnJheSgyNCkKICAgICAgICBvYmouYWRkUHJvcGVydHkoImlkIiwgUmVhZGVyQXNzZXRTdG9yZS5zaGEyNTYoaW52YWxpZCkpOyBvYmouYWRkUHJvcGVydHkoImRhdGEiLCBCYXNlNjQuZ2V0RW5jb2RlcigpLmVuY29kZVRvU3RyaW5nKGludmFsaWQpKQogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgUmVhZGVyQXNzZXRKc29uQ29kZWMucmVhZChhcnJheSkgfQogICAgfQoKICAgIEBUZXN0IGZ1biBmb250UmVwbGFjZW1lbnREb2VzTm90Q2hhbmdlUnVsZUlkZW50aXR5T25SZWltcG9ydCgpIHsKICAgICAgICB2YWwgYXNzZXRzID0gUmVhZGVyQXNzZXRTdG9yZSh0ZW1wb3JhcnkubmV3Rm9sZGVyKCkpCiAgICAgICAgdmFsIGZvbnQgPSBhc3NldHMuaW1wb3J0KFJlYWRlckFzc2V0Rml4dHVyZXMuc2ZudCgpLmlucHV0U3RyZWFtKCksICLlrZfkvZMiKQogICAgICAgIHZhbCBydWxlcyA9IEhpZ2hsaWdodFJ1bGVTdG9yZSh0ZW1wb3JhcnkubmV3Rm9sZGVyKCksIGFzc2V0cykKICAgICAgICBydWxlcy5wdXQoSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIuWtlyIsIHN0eWxlQ3NzVGV4dCA9IFJlYWRlckFzc2V0UmVmZXJlbmNlcy53aXRoRm9udCgiY29sb3I6cmVkIiwgZm9udC5pZCkpKQogICAgICAgIHZhbCBwYWNrID0gSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5wYXJzZShydWxlcy5leHBvcnQoKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcnVsZXMuaW1wb3J0UGFja2FnZShwYWNrKS5kdXBsaWNhdGVzKQogICAgICAgIGFzc2VydEVxdWFscygxLCBydWxlcy5hbGwoKS5zaXplKQogICAgfQoKICAgIEBUZXN0IGZ1biBqcGVnUmVzb3VyY2VEaW1lbnNpb25zU3Vydml2ZVJlZEV4cG9ydEFuZEltcG9ydCgpIHsKICAgICAgICB2YWwgYXNzZXRzID0gUmVhZGVyQXNzZXRTdG9yZSh0ZW1wb3JhcnkubmV3Rm9sZGVyKCkpCiAgICAgICAgdmFsIGltYWdlID0gYXNzZXRzLmltcG9ydChSZWFkZXJBc3NldEZpeHR1cmVzLmpwZWcoKS5pbnB1dFN0cmVhbSgpLCAi6IOM5pmvLmpwZyIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIGltYWdlLndpZHRoKTsgYXNzZXJ0RXF1YWxzKDMsIGltYWdlLmhlaWdodCkKICAgICAgICB2YWwgcnVsZXMgPSBIaWdobGlnaHRSdWxlU3RvcmUodGVtcG9yYXJ5Lm5ld0ZvbGRlcigpLCBhc3NldHMpCiAgICAgICAgcnVsZXMucHV0KEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICLlrZciLCBhc3NldCA9IGltYWdlLmlkLCBpbWFnZVdpZHRoID0gaW1hZ2Uud2lkdGgsIGltYWdlSGVpZ2h0ID0gaW1hZ2UuaGVpZ2h0KSkKICAgICAgICB2YWwgaW1wb3J0ZWQgPSBIaWdobGlnaHRQYWNrYWdlUGFyc2VyLnBhcnNlKHJ1bGVzLmV4cG9ydCgpKS5ydWxlcy5zaW5nbGUoKQogICAgICAgIGFzc2VydEVxdWFscygyLCBpbXBvcnRlZC5pbWFnZVdpZHRoKTsgYXNzZXJ0RXF1YWxzKDMsIGltcG9ydGVkLmltYWdlSGVpZ2h0KQogICAgfQoKICAgIEBUZXN0IGZ1biBqcGVnV2l0aFRyYWlsaW5nTWV0YWRhdGFTdXJ2aXZlc1J1bGVFeHBvcnRBbmRJbXBvcnQoKSB7CiAgICAgICAgdmFsIGFzc2V0cyA9IFJlYWRlckFzc2V0U3RvcmUodGVtcG9yYXJ5Lm5ld0ZvbGRlcigpKQogICAgICAgIHZhbCBieXRlcyA9IFJlYWRlckFzc2V0Rml4dHVyZXMuanBlZygpICsgQnl0ZUFycmF5KDMyKQogICAgICAgIHZhbCBpbWFnZSA9IGFzc2V0cy5pbXBvcnQoYnl0ZXMuaW5wdXRTdHJlYW0oKSwgIuiDjOaZry5qcGciKQogICAgICAgIHZhbCBzb3VyY2UgPSBIaWdobGlnaHRSdWxlU3RvcmUodGVtcG9yYXJ5Lm5ld0ZvbGRlcigpLCBhc3NldHMpCiAgICAgICAgc291cmNlLnB1dChIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAi5q2j5paHIiwgYXNzZXQgPSBpbWFnZS5pZCwgaW1hZ2VXaWR0aCA9IGltYWdlLndpZHRoLCBpbWFnZUhlaWdodCA9IGltYWdlLmhlaWdodCkpCiAgICAgICAgdmFsIHRhcmdldCA9IEhpZ2hsaWdodFJ1bGVTdG9yZSh0ZW1wb3JhcnkubmV3Rm9sZGVyKCksIFJlYWRlckFzc2V0U3RvcmUodGVtcG9yYXJ5Lm5ld0ZvbGRlcigpKSkKICAgICAgICB0YXJnZXQuaW1wb3J0UGFja2FnZShIaWdobGlnaHRQYWNrYWdlUGFyc2VyLnBhcnNlKHNvdXJjZS5leHBvcnQoKSkpCiAgICAgICAgdmFsIHJ1bGUgPSB0YXJnZXQuYWxsKCkuc2luZ2xlKCkKICAgICAgICBhc3NlcnRFcXVhbHMoaW1hZ2UuaWQsIHJ1bGUuYXNzZXQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHJ1bGUuaW1hZ2VXaWR0aCk7IGFzc2VydEVxdWFscygzLCBydWxlLmltYWdlSGVpZ2h0KQogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKGJ5dGVzLCB0YXJnZXQuYXNzZXRGaWxlKGltYWdlLmlkKSEhLnJlYWRCeXRlcygpKQogICAgfQp9Cg==
+package io.legado.app.help.reader
+
+import com.google.gson.JsonArray
+import com.google.gson.JsonObject
+import io.legado.app.help.book.highlight.HighlightPackageParser
+import io.legado.app.help.book.highlight.HighlightRule
+import io.legado.app.help.book.highlight.HighlightRuleStore
+import org.junit.Assert.*
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.util.Base64
+
+class ReaderAssetHighlightPackageTest {
+    @get:Rule val temporary = TemporaryFolder()
+
+    @Test fun rulesRoundTripTheirSharedFontAndBackgroundThroughRed() {
+        val assets = ReaderAssetStore(temporary.newFolder())
+        val font = assets.import(ReaderAssetFixtures.sfnt().inputStream(), "字体")
+        val image = assets.import(ReaderAssetFixtures.png().inputStream(), "背景")
+        val rules = HighlightRuleStore(temporary.newFolder(), assets)
+        val rule = HighlightRule(keyword = "正文", styleCssText = ReaderAssetReferences.withFont("color:red", font.id),
+            asset = image.id, imageWidth = 1, imageHeight = 1)
+        rules.put(rule)
+        val bytes = rules.export()
+        assertArrayEquals(byteArrayOf(82, 69, 68, 1), bytes.copyOf(4))
+        val parsed = HighlightPackageParser.parse(bytes)
+        assertEquals(font.id, parsed.resources.single().id)
+        assertEquals(image.id, parsed.rules.single().asset)
+        val targetAssets = ReaderAssetStore(temporary.newFolder())
+        val targetRules = HighlightRuleStore(temporary.newFolder(), targetAssets)
+        targetRules.importPackage(parsed)
+        assertArrayEquals(ReaderAssetFixtures.sfnt(), targetAssets.verifiedBytes(font.id))
+        assertArrayEquals(ReaderAssetFixtures.png(), targetRules.assetFile(image.id)!!.readBytes())
+        assertEquals(0, targetRules.importPackage(parsed).added)
+        assertEquals(1, targetAssets.library().assets.size)
+    }
+
+    @Test fun exportFailsExplicitlyIfReferencedFontIsMissing() {
+        val rule = HighlightRule(keyword = "字", styleCssText = ReaderAssetReferences.withFont("", "a".repeat(64)))
+        assertThrows(IllegalArgumentException::class.java) { HighlightPackageParser.export(listOf(rule)) { null } }
+    }
+
+    @Test fun wrongHashDuplicateIdsAndUnsupportedResourcesAreRejected() {
+        val bytes = ReaderAssetFixtures.sfnt()
+        val obj = JsonObject().apply {
+            addProperty("id", ReaderAssetStore.sha256(bytes)); addProperty("name", "字体")
+            addProperty("data", Base64.getEncoder().encodeToString(bytes))
+        }
+        val array = JsonArray().apply { add(obj) }
+        assertEquals(1, ReaderAssetJsonCodec.read(array).size)
+        array.add(obj.deepCopy())
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetJsonCodec.read(array) }
+        array.remove(1); obj.addProperty("id", "a".repeat(64))
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetJsonCodec.read(array) }
+        val invalid = ByteArray(24)
+        obj.addProperty("id", ReaderAssetStore.sha256(invalid)); obj.addProperty("data", Base64.getEncoder().encodeToString(invalid))
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetJsonCodec.read(array) }
+    }
+
+    @Test fun fontReplacementDoesNotChangeRuleIdentityOnReimport() {
+        val assets = ReaderAssetStore(temporary.newFolder())
+        val font = assets.import(ReaderAssetFixtures.sfnt().inputStream(), "字体")
+        val rules = HighlightRuleStore(temporary.newFolder(), assets)
+        rules.put(HighlightRule(keyword = "字", styleCssText = ReaderAssetReferences.withFont("color:red", font.id)))
+        val pack = HighlightPackageParser.parse(rules.export())
+        assertEquals(1, rules.importPackage(pack).duplicates)
+        assertEquals(1, rules.all().size)
+    }
+
+    @Test fun jpegResourceDimensionsSurviveRedExportAndImport() {
+        val assets = ReaderAssetStore(temporary.newFolder())
+        val image = assets.import(ReaderAssetFixtures.jpeg().inputStream(), "背景.jpg")
+        assertEquals(2, image.width); assertEquals(3, image.height)
+        val rules = HighlightRuleStore(temporary.newFolder(), assets)
+        rules.put(HighlightRule(keyword = "字", asset = image.id, imageWidth = image.width, imageHeight = image.height))
+        val imported = HighlightPackageParser.parse(rules.export()).rules.single()
+        assertEquals(2, imported.imageWidth); assertEquals(3, imported.imageHeight)
+    }
+
+    @Test fun jpegWithTrailingMetadataSurvivesRuleExportAndImport() {
+        val assets = ReaderAssetStore(temporary.newFolder())
+        val bytes = ReaderAssetFixtures.jpeg() + ByteArray(32)
+        val image = assets.import(bytes.inputStream(), "背景.jpg")
+        val source = HighlightRuleStore(temporary.newFolder(), assets)
+        source.put(HighlightRule(keyword = "正文", asset = image.id, imageWidth = image.width, imageHeight = image.height))
+        val target = HighlightRuleStore(temporary.newFolder(), ReaderAssetStore(temporary.newFolder()))
+        target.importPackage(HighlightPackageParser.parse(source.export()))
+        val rule = target.all().single()
+        assertEquals(image.id, rule.asset)
+        assertEquals(2, rule.imageWidth); assertEquals(3, rule.imageHeight)
+        assertArrayEquals(bytes, target.assetFile(image.id)!!.readBytes())
+    }
+}

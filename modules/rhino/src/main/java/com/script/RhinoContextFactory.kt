@@ -1,1 +1,7 @@
-cGFja2FnZSBjb20uc2NyaXB0CgppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5Db250ZXh0RmFjdG9yeQoKb3BlbiBjbGFzcyBSaGlub0NvbnRleHRGYWN0b3J5IDogQ29udGV4dEZhY3RvcnkoKSB7Cgp9
+package com.script
+
+import org.mozilla.javascript.ContextFactory
+
+open class RhinoContextFactory : ContextFactory() {
+
+}

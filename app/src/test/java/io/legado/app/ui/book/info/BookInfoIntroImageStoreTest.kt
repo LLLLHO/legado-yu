@@ -1,1 +1,55 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUuR2xpZGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5nbGlkZS5Pa0h0dHBNb2RlbExvYWRlcgppbXBvcnQgb3JnLmp1bml0LkFmdGVyCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LioKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBvcmcuanVuaXQucnVubmVyLlJ1bldpdGgKaW1wb3J0IG9yZy5yb2JvbGVjdHJpYy5Sb2JvbGVjdHJpY1Rlc3RSdW5uZXIKaW1wb3J0IG9yZy5yb2JvbGVjdHJpYy5SdW50aW1lRW52aXJvbm1lbnQKaW1wb3J0IG9yZy5yb2JvbGVjdHJpYy5hbm5vdGF0aW9uLkNvbmZpZwppbXBvcnQgc3BsaXR0aWVzLmluaXQuaW5qZWN0QXNBcHBDdHgKCkBSdW5XaXRoKFJvYm9sZWN0cmljVGVzdFJ1bm5lcjo6Y2xhc3MpCkBDb25maWcoc2RrID0gWzI4XSwgYXBwbGljYXRpb24gPSBBcHBsaWNhdGlvbjo6Y2xhc3MsIG1hbmlmZXN0ID0gQ29uZmlnLk5PTkUpCmNsYXNzIEJvb2tJbmZvSW50cm9JbWFnZVN0b3JlVGVzdCB7CiAgICBAQWZ0ZXIgZnVuIGNsZWFyR2xpZGUoKSA9IEdsaWRlLnRlYXJEb3duKCkKCiAgICBAVGVzdCBmdW4gYGludHJvIHNpemluZyBhbmQgc291cmNlIGRvIG5vdCBjaGFuZ2Ugc2hhcmVkIGltYWdlIGRlZmF1bHRzYCgpIHsKICAgICAgICB2YWwgY29udGV4dCA9IFJ1bnRpbWVFbnZpcm9ubWVudC5nZXRBcHBsaWNhdGlvbigpLmFsc28geyBpdC5pbmplY3RBc0FwcEN0eCgpIH0KICAgICAgICB2YWwgbWFuYWdlciA9IEdsaWRlLndpdGgoY29udGV4dCkKICAgICAgICB2YWwgYmVmb3JlID0gbWFuYWdlci5hc0RyYXdhYmxlKCkKICAgICAgICB2YWwgc3RvcmUgPSBCb29rSW5mb0ludHJvSW1hZ2VTdG9yZShtYW5hZ2VyLCAiaHR0cHM6Ly9zb3VyY2UudGVzdCIsIDMyMCkKICAgICAgICB2YWwgaW50cm8gPSBzdG9yZS5sb2FkKCJodHRwczovL2ltYWdlLnRlc3QvaW50cm8ucG5nIikKICAgICAgICB2YWwgY292ZXIgPSBtYW5hZ2VyLmxvYWQoImh0dHBzOi8vaW1hZ2UudGVzdC9jb3Zlci5wbmciKQogICAgICAgIGFzc2VydEVxdWFscygzMjAsIGludHJvLm92ZXJyaWRlV2lkdGgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJodHRwczovL3NvdXJjZS50ZXN0IiwgaW50cm8ub3B0aW9ucy5nZXQoT2tIdHRwTW9kZWxMb2FkZXIuc291cmNlT3JpZ2luT3B0aW9uKSkKICAgICAgICBhc3NlcnRFcXVhbHMoYmVmb3JlLm92ZXJyaWRlV2lkdGgsIGNvdmVyLm92ZXJyaWRlV2lkdGgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGJlZm9yZS5vcHRpb25zLmdldChPa0h0dHBNb2RlbExvYWRlci5zb3VyY2VPcmlnaW5PcHRpb24pLAogICAgICAgICAgICBjb3Zlci5vcHRpb25zLmdldChPa0h0dHBNb2RlbExvYWRlci5zb3VyY2VPcmlnaW5PcHRpb24pKQogICAgfQoKICAgIEBUZXN0IGZ1biBgcmVzaXppbmcgYW5kIHN3aXRjaGluZyBzb3VyY2VzIGNhbm5vdCBtdXRhdGUgYSBwcmV2aW91cyByZXF1ZXN0YCgpIHsKICAgICAgICB2YWwgY29udGV4dCA9IFJ1bnRpbWVFbnZpcm9ubWVudC5nZXRBcHBsaWNhdGlvbigpLmFsc28geyBpdC5pbmplY3RBc0FwcEN0eCgpIH0KICAgICAgICB2YWwgbWFuYWdlciA9IEdsaWRlLndpdGgoY29udGV4dCkKICAgICAgICB2YWwgb2xkID0gQm9va0luZm9JbnRyb0ltYWdlU3RvcmUobWFuYWdlciwgInNvdXJjZS1hIiwgMzIwKS5sb2FkKCJpbWFnZS1hIikKICAgICAgICB2YWwgbmV4dCA9IEJvb2tJbmZvSW50cm9JbWFnZVN0b3JlKG1hbmFnZXIsICJzb3VyY2UtYiIsIDY0MCkubG9hZCgiaW1hZ2UtYiIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDMyMCwgb2xkLm92ZXJyaWRlV2lkdGgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJzb3VyY2UtYSIsIG9sZC5vcHRpb25zLmdldChPa0h0dHBNb2RlbExvYWRlci5zb3VyY2VPcmlnaW5PcHRpb24pKQogICAgICAgIGFzc2VydEVxdWFscyg2NDAsIG5leHQub3ZlcnJpZGVXaWR0aCkKICAgICAgICBhc3NlcnRFcXVhbHMoInNvdXJjZS1iIiwgbmV4dC5vcHRpb25zLmdldChPa0h0dHBNb2RlbExvYWRlci5zb3VyY2VPcmlnaW5PcHRpb24pKQogICAgfQoKICAgIEBUZXN0IGZ1biBgYW4gaW50cm8gd2l0aG91dCBhIHNvdXJjZSBleHBsaWNpdGx5IGNsZWFycyBpbmhlcml0ZWQgc291cmNlIHBhcmFtZXRlcnNgKCkgewogICAgICAgIHZhbCBjb250ZXh0ID0gUnVudGltZUVudmlyb25tZW50LmdldEFwcGxpY2F0aW9uKCkuYWxzbyB7IGl0LmluamVjdEFzQXBwQ3R4KCkgfQogICAgICAgIHZhbCBtYW5hZ2VyID0gR2xpZGUud2l0aChjb250ZXh0KQogICAgICAgIG1hbmFnZXIuYXBwbHlEZWZhdWx0UmVxdWVzdE9wdGlvbnMoY29tLmJ1bXB0ZWNoLmdsaWRlLnJlcXVlc3QuUmVxdWVzdE9wdGlvbnMoKQogICAgICAgICAgICAuc2V0KE9rSHR0cE1vZGVsTG9hZGVyLnNvdXJjZU9yaWdpbk9wdGlvbiwgInVucmVsYXRlZC1zb3VyY2UiKSkKICAgICAgICB2YWwgaW50cm8gPSBCb29rSW5mb0ludHJvSW1hZ2VTdG9yZShtYW5hZ2VyLCAiIiwgMCkubG9hZCgibG9jYWwtaW1hZ2UiKQogICAgICAgIGFzc2VydEVxdWFscygiIiwgaW50cm8ub3B0aW9ucy5nZXQoT2tIdHRwTW9kZWxMb2FkZXIuc291cmNlT3JpZ2luT3B0aW9uKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgaW50cm8ub3ZlcnJpZGVXaWR0aCkKICAgICAgICBhc3NlcnRFcXVhbHMoInVucmVsYXRlZC1zb3VyY2UiLCBtYW5hZ2VyLmFzRHJhd2FibGUoKS5vcHRpb25zLmdldChPa0h0dHBNb2RlbExvYWRlci5zb3VyY2VPcmlnaW5PcHRpb24pKQogICAgfQp9Cg==
+package io.legado.app.ui.book.info
+
+import android.app.Application
+import com.bumptech.glide.Glide
+import io.legado.app.help.glide.OkHttpModelLoader
+import org.junit.After
+import org.junit.Assert.*
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
+import org.robolectric.annotation.Config
+import splitties.init.injectAsAppCtx
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [28], application = Application::class, manifest = Config.NONE)
+class BookInfoIntroImageStoreTest {
+    @After fun clearGlide() = Glide.tearDown()
+
+    @Test fun `intro sizing and source do not change shared image defaults`() {
+        val context = RuntimeEnvironment.getApplication().also { it.injectAsAppCtx() }
+        val manager = Glide.with(context)
+        val before = manager.asDrawable()
+        val store = BookInfoIntroImageStore(manager, "https://source.test", 320)
+        val intro = store.load("https://image.test/intro.png")
+        val cover = manager.load("https://image.test/cover.png")
+        assertEquals(320, intro.overrideWidth)
+        assertEquals("https://source.test", intro.options.get(OkHttpModelLoader.sourceOriginOption))
+        assertEquals(before.overrideWidth, cover.overrideWidth)
+        assertEquals(before.options.get(OkHttpModelLoader.sourceOriginOption),
+            cover.options.get(OkHttpModelLoader.sourceOriginOption))
+    }
+
+    @Test fun `resizing and switching sources cannot mutate a previous request`() {
+        val context = RuntimeEnvironment.getApplication().also { it.injectAsAppCtx() }
+        val manager = Glide.with(context)
+        val old = BookInfoIntroImageStore(manager, "source-a", 320).load("image-a")
+        val next = BookInfoIntroImageStore(manager, "source-b", 640).load("image-b")
+        assertEquals(320, old.overrideWidth)
+        assertEquals("source-a", old.options.get(OkHttpModelLoader.sourceOriginOption))
+        assertEquals(640, next.overrideWidth)
+        assertEquals("source-b", next.options.get(OkHttpModelLoader.sourceOriginOption))
+    }
+
+    @Test fun `an intro without a source explicitly clears inherited source parameters`() {
+        val context = RuntimeEnvironment.getApplication().also { it.injectAsAppCtx() }
+        val manager = Glide.with(context)
+        manager.applyDefaultRequestOptions(com.bumptech.glide.request.RequestOptions()
+            .set(OkHttpModelLoader.sourceOriginOption, "unrelated-source"))
+        val intro = BookInfoIntroImageStore(manager, "", 0).load("local-image")
+        assertEquals("", intro.options.get(OkHttpModelLoader.sourceOriginOption))
+        assertEquals(1, intro.overrideWidth)
+        assertEquals("unrelated-source", manager.asDrawable().options.get(OkHttpModelLoader.sourceOriginOption))
+    }
+}

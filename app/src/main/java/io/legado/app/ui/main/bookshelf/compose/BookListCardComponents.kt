@@ -1,1 +1,94 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4uYm9va3NoZWxmLmNvbXBvc2UKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uRXhwZXJpbWVudGFsRm91bmRhdGlvbkFwaQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNvbWJpbmVkQ2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3dTY29wZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0SW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmRyYXcuY2xpcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LkRwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuYXBwU2V0dGluZ1BhbmVsQmFja2dyb3VuZAoKZGF0YSBjbGFzcyBCb29rTGlzdENhcmRNZXRyaWNzKAogICAgdmFsIG1pbkhlaWdodDogRHAsCiAgICB2YWwgaG9yaXpvbnRhbFBhZGRpbmc6IERwLAogICAgdmFsIHZlcnRpY2FsUGFkZGluZzogRHAsCiAgICB2YWwgY292ZXJXaWR0aDogRHAsCiAgICB2YWwgY29ybmVyUmFkaXVzOiBEcAopCgpmdW4gQm9va3NoZWxmTGlzdFJlbmRlckNvbmZpZy5jbGFzc2ljQ2FyZE1ldHJpY3MoY29tcGFjdDogQm9vbGVhbik6IEJvb2tMaXN0Q2FyZE1ldHJpY3MgewogICAgcmV0dXJuIEJvb2tMaXN0Q2FyZE1ldHJpY3MoCiAgICAgICAgbWluSGVpZ2h0ID0gaWYgKGNvbXBhY3QpIGNsYXNzaWNDb21wYWN0TWluSGVpZ2h0IGVsc2UgY2xhc3NpY01pbkhlaWdodCwKICAgICAgICBob3Jpem9udGFsUGFkZGluZyA9IDguZHAsCiAgICAgICAgdmVydGljYWxQYWRkaW5nID0gaWYgKGNvbXBhY3QpIDQuZHAgZWxzZSA1LmRwLAogICAgICAgIGNvdmVyV2lkdGggPSBpZiAoY29tcGFjdCkgY2xhc3NpY0NvbXBhY3RDb3ZlcldpZHRoIGVsc2UgY2xhc3NpY0NvdmVyV2lkdGgsCiAgICAgICAgY29ybmVyUmFkaXVzID0gMi5kcAogICAgKQp9CgpmdW4gQm9va3NoZWxmTGlzdFJlbmRlckNvbmZpZy5yb3VuZGVkQ2FyZE1ldHJpY3MoY29tcGFjdDogQm9vbGVhbik6IEJvb2tMaXN0Q2FyZE1ldHJpY3MgewogICAgcmV0dXJuIEJvb2tMaXN0Q2FyZE1ldHJpY3MoCiAgICAgICAgbWluSGVpZ2h0ID0gaWYgKGNvbXBhY3QpIHJvdW5kZWRDb21wYWN0TWluSGVpZ2h0IGVsc2Ugcm91bmRlZE1pbkhlaWdodCwKICAgICAgICBob3Jpem9udGFsUGFkZGluZyA9IGlmIChjb21wYWN0KSAxMC5kcCBlbHNlIDEyLmRwLAogICAgICAgIHZlcnRpY2FsUGFkZGluZyA9IGlmIChjb21wYWN0KSA4LmRwIGVsc2UgMTAuZHAsCiAgICAgICAgY292ZXJXaWR0aCA9IGlmIChjb21wYWN0KSBjYXJkQ29tcGFjdENvdmVyV2lkdGggZWxzZSBjYXJkQ292ZXJXaWR0aCwKICAgICAgICBjb3JuZXJSYWRpdXMgPSBwYWxldHRlLmFjdGlvblJhZGl1cwogICAgKQp9CgpAT3B0SW4oRXhwZXJpbWVudGFsRm91bmRhdGlvbkFwaTo6Y2xhc3MpCkBDb21wb3NhYmxlCmZ1biBCb29rTGlzdENhcmRTdXJmYWNlKAogICAgcm91bmRlZDogQm9vbGVhbiwKICAgIGNvbXBhY3Q6IEJvb2xlYW4sCiAgICByZW5kZXJDb25maWc6IEJvb2tzaGVsZkxpc3RSZW5kZXJDb25maWcsCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2RpZmllciwKICAgIG9uQ2xpY2s6ICgpIC0+IFVuaXQsCiAgICBvbkxvbmdDbGljazogKCgpIC0+IFVuaXQpPyA9IG51bGwsCiAgICBjb250ZW50OiBAQ29tcG9zYWJsZSBSb3dTY29wZS4oQm9va0xpc3RDYXJkTWV0cmljcykgLT4gVW5pdAopIHsKICAgIHZhbCBwYWxldHRlID0gcmVuZGVyQ29uZmlnLnBhbGV0dGUKICAgIHZhbCBtZXRyaWNzID0gaWYgKHJvdW5kZWQpIHsKICAgICAgICByZW5kZXJDb25maWcucm91bmRlZENhcmRNZXRyaWNzKGNvbXBhY3QpCiAgICB9IGVsc2UgewogICAgICAgIHJlbmRlckNvbmZpZy5jbGFzc2ljQ2FyZE1ldHJpY3MoY29tcGFjdCkKICAgIH0KICAgIHZhbCBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZShpZiAocm91bmRlZCkgcGFsZXR0ZS5wYW5lbFJhZGl1cyBlbHNlIG1ldHJpY3MuY29ybmVyUmFkaXVzKQogICAgUm93KAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgIC5jbGlwKHNoYXBlKQogICAgICAgICAgICAudGhlbigKICAgICAgICAgICAgICAgIGlmIChyb3VuZGVkKSB7CiAgICAgICAgICAgICAgICAgICAgTW9kaWZpZXIuYXBwU2V0dGluZ1BhbmVsQmFja2dyb3VuZCgKICAgICAgICAgICAgICAgICAgICAgICAgbm9ybWFsQ29sb3IgPSBwYWxldHRlLnJvd0NvbG9yLAogICAgICAgICAgICAgICAgICAgICAgICBwYW5lbEltYWdlID0gcmVuZGVyQ29uZmlnLnBhbmVsSW1hZ2UsCiAgICAgICAgICAgICAgICAgICAgICAgIGJvcmRlckNvbG9yID0gcGFsZXR0ZS5ib3JkZXJDb2xvciwKICAgICAgICAgICAgICAgICAgICAgICAgcmFkaXVzUHggPSBwYWxldHRlLnBhbmVsUmFkaXVzUHgKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIE1vZGlmaWVyCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICAgICAgLmhlaWdodEluKG1pbiA9IG1ldHJpY3MubWluSGVpZ2h0KQogICAgICAgICAgICAuY29tYmluZWRDbGlja2FibGUoCiAgICAgICAgICAgICAgICBvbkNsaWNrID0gb25DbGljaywKICAgICAgICAgICAgICAgIG9uTG9uZ0NsaWNrID0gb25Mb25nQ2xpY2sKICAgICAgICAgICAgKQogICAgICAgICAgICAucGFkZGluZygKICAgICAgICAgICAgICAgIGhvcml6b250YWwgPSBtZXRyaWNzLmhvcml6b250YWxQYWRkaW5nLAogICAgICAgICAgICAgICAgdmVydGljYWwgPSBtZXRyaWNzLnZlcnRpY2FsUGFkZGluZwogICAgICAgICAgICApLAogICAgICAgIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkKICAgICkgewogICAgICAgIGNvbnRlbnQobWV0cmljcykKICAgIH0KfQo=
+package io.legado.app.ui.main.bookshelf.compose
+
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import io.legado.app.ui.widget.compose.appSettingPanelBackground
+
+data class BookListCardMetrics(
+    val minHeight: Dp,
+    val horizontalPadding: Dp,
+    val verticalPadding: Dp,
+    val coverWidth: Dp,
+    val cornerRadius: Dp
+)
+
+fun BookshelfListRenderConfig.classicCardMetrics(compact: Boolean): BookListCardMetrics {
+    return BookListCardMetrics(
+        minHeight = if (compact) classicCompactMinHeight else classicMinHeight,
+        horizontalPadding = 8.dp,
+        verticalPadding = if (compact) 4.dp else 5.dp,
+        coverWidth = if (compact) classicCompactCoverWidth else classicCoverWidth,
+        cornerRadius = 2.dp
+    )
+}
+
+fun BookshelfListRenderConfig.roundedCardMetrics(compact: Boolean): BookListCardMetrics {
+    return BookListCardMetrics(
+        minHeight = if (compact) roundedCompactMinHeight else roundedMinHeight,
+        horizontalPadding = if (compact) 10.dp else 12.dp,
+        verticalPadding = if (compact) 8.dp else 10.dp,
+        coverWidth = if (compact) cardCompactCoverWidth else cardCoverWidth,
+        cornerRadius = palette.actionRadius
+    )
+}
+
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+fun BookListCardSurface(
+    rounded: Boolean,
+    compact: Boolean,
+    renderConfig: BookshelfListRenderConfig,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit,
+    onLongClick: (() -> Unit)? = null,
+    content: @Composable RowScope.(BookListCardMetrics) -> Unit
+) {
+    val palette = renderConfig.palette
+    val metrics = if (rounded) {
+        renderConfig.roundedCardMetrics(compact)
+    } else {
+        renderConfig.classicCardMetrics(compact)
+    }
+    val shape = RoundedCornerShape(if (rounded) palette.panelRadius else metrics.cornerRadius)
+    Row(
+        modifier = modifier
+            .fillMaxWidth()
+            .clip(shape)
+            .then(
+                if (rounded) {
+                    Modifier.appSettingPanelBackground(
+                        normalColor = palette.rowColor,
+                        panelImage = renderConfig.panelImage,
+                        borderColor = palette.borderColor,
+                        radiusPx = palette.panelRadiusPx
+                    )
+                } else {
+                    Modifier
+                }
+            )
+            .heightIn(min = metrics.minHeight)
+            .combinedClickable(
+                onClick = onClick,
+                onLongClick = onLongClick
+            )
+            .padding(
+                horizontal = metrics.horizontalPadding,
+                vertical = metrics.verticalPadding
+            ),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        content(metrics)
+    }
+}

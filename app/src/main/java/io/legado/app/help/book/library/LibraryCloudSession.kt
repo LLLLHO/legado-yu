@@ -1,1 +1,349 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5saWJyYXJ5CgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5OZXR3b3JrVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZnJvbUpzb25PYmplY3QKCmRhdGEgY2xhc3MgTGlicmFyeUNsb3VkU2Vzc2lvbigKICAgIHZhbCBjb25maWc6IExpYnJhcnlDb250YWluZXJDb25maWc/LAogICAgdmFsIGJvb2s6IEJvb2ssCiAgICB2YWwgc3RhdGU6IExpYnJhcnlDbG91ZFN0YXRlLAogICAgdmFsIGVycm9yTWVzc2FnZTogU3RyaW5nPyA9IG51bGwKKSB7CgogICAgdmFsIGlzRW5hYmxlZDogQm9vbGVhbiBnZXQoKSA9IGNvbmZpZyAhPSBudWxsCgogICAgc3VzcGVuZCBmdW4gZG93bmxvYWRDaGFwdGVyKGNoYXB0ZXI6IEJvb2tDaGFwdGVyKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIGRvd25sb2FkQ3VycmVudENoYXB0ZXIoY2hhcHRlcikKICAgIH0KCiAgICBzdXNwZW5kIGZ1biBkb3dubG9hZEN1cnJlbnRDaGFwdGVyKGNoYXB0ZXI6IEJvb2tDaGFwdGVyKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIGNmZyA9IGNvbmZpZyA/OiByZXR1cm4gbnVsbAogICAgICAgIGlmIChzdGF0ZSAhPSBMaWJyYXJ5Q2xvdWRTdGF0ZS5SRUFEWSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgYmFja2VuZCA9IExpYnJhcnlDbG91ZEJhY2tlbmQoY2ZnKQogICAgICAgIGRvd25sb2FkQ3VycmVudENoYXB0ZXJDdXJyZW50VjMoYmFja2VuZCwgY2hhcHRlcik/LmxldCB7IHJldHVybiBpdCB9CiAgICAgICAgZG93bmxvYWRDdXJyZW50Q2hhcHRlck1hbmlmZXN0VjMoYmFja2VuZCwgY2hhcHRlcik/LmxldCB7IHJldHVybiBpdCB9CiAgICAgICAgZm9yIChwYXRoIGluIGN1cnJlbnRDaGFwdGVyUGF0aHMoY2hhcHRlcikpIHsKICAgICAgICAgICAgdmFsIHBheWxvYWQgPSByZWFkUGF5bG9hZE9yTnVsbChiYWNrZW5kLCBwYXRoKSA/OiBjb250aW51ZQogICAgICAgICAgICBpZiAoTGlicmFyeUNsb3VkS2V5cy5wYXlsb2FkTWF0Y2hlcyhib29rLCBjaGFwdGVyLCBwYXlsb2FkKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIHBheWxvYWQuY29udGVudC50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBkb3dubG9hZEN1cnJlbnRDaGFwdGVyQ3VycmVudFYzKAogICAgICAgIGJhY2tlbmQ6IExpYnJhcnlDbG91ZEJhY2tlbmQsCiAgICAgICAgY2hhcHRlcjogQm9va0NoYXB0ZXIKICAgICk6IFN0cmluZz8gewogICAgICAgIGZvciAocGF0aCBpbiB2M0N1cnJlbnRQYXRocyhjaGFwdGVyKSkgewogICAgICAgICAgICB2YWwgcGF5bG9hZCA9IHJlYWRQYXlsb2FkVjNPck51bGwoYmFja2VuZCwgcGF0aCkgPzogY29udGludWUKICAgICAgICAgICAgaWYgKExpYnJhcnlDbG91ZEtleXMucGF5bG9hZE1hdGNoZXMoYm9vaywgY2hhcHRlciwgcGF5bG9hZCkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBwYXlsb2FkLmNvbnRlbnQudGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gZG93bmxvYWRDdXJyZW50Q2hhcHRlck1hbmlmZXN0VjMoCiAgICAgICAgYmFja2VuZDogTGlicmFyeUNsb3VkQmFja2VuZCwKICAgICAgICBjaGFwdGVyOiBCb29rQ2hhcHRlcgogICAgKTogU3RyaW5nPyB7CiAgICAgICAgZm9yIChwYXRoIGluIHYzTWFuaWZlc3RQYXRocyhjaGFwdGVyKSkgewogICAgICAgICAgICB2YWwgbWFuaWZlc3QgPSByZWFkTWFuaWZlc3RPck51bGwoYmFja2VuZCwgcGF0aCkgPzogY29udGludWUKICAgICAgICAgICAgaWYgKCFMaWJyYXJ5Q2xvdWRLZXlzLm1hbmlmZXN0TWF0Y2hlcyhib29rLCBjaGFwdGVyLCBtYW5pZmVzdCkpIGNvbnRpbnVlCiAgICAgICAgICAgIHZhbCB2YXJpYW50ID0gc2VsZWN0VmFyaWFudChtYW5pZmVzdCwgY2hhcHRlcikgPzogY29udGludWUKICAgICAgICAgICAgdmFsIHBheWxvYWQgPSByZWFkUGF5bG9hZFYzT3JOdWxsKGJhY2tlbmQsIHZhcmlhbnQucGF5bG9hZFBhdGgpID86IGNvbnRpbnVlCiAgICAgICAgICAgIGlmICghTGlicmFyeUNsb3VkS2V5cy5wYXlsb2FkTWF0Y2hlcyhib29rLCBjaGFwdGVyLCBwYXlsb2FkKSkgY29udGludWUKICAgICAgICAgICAgcmV0dXJuIHBheWxvYWQuY29udGVudC50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKICAgIHN1c3BlbmQgZnVuIGxpc3RDaGFwdGVyVmVyc2lvbnMoY2hhcHRlcjogQm9va0NoYXB0ZXIpOiBMaXN0PExpYnJhcnlDbG91ZENoYXB0ZXJWZXJzaW9uPiB7CiAgICAgICAgdmFsIGNmZyA9IGNvbmZpZyA/OiByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICBpZiAoc3RhdGUgIT0gTGlicmFyeUNsb3VkU3RhdGUuUkVBRFkpIHJldHVybiBlbXB0eUxpc3QoKQogICAgICAgIHZhbCBiYWNrZW5kID0gTGlicmFyeUNsb3VkQmFja2VuZChjZmcpCiAgICAgICAgdmFsIHYzVmVyc2lvbnMgPSBsaXN0Q3VycmVudFZlcnNpb25zVjMoYmFja2VuZCwgY2hhcHRlcikgKyBsaXN0TWFuaWZlc3RWZXJzaW9uc1YzKGJhY2tlbmQsIGNoYXB0ZXIpCiAgICAgICAgaWYgKHYzVmVyc2lvbnMuaXNOb3RFbXB0eSgpKSByZXR1cm4gc29ydFZlcnNpb25zKHYzVmVyc2lvbnMsIGNoYXB0ZXIpCiAgICAgICAgdmFsIHZlcnNpb25zID0gY3VycmVudENoYXB0ZXJQYXRocyhjaGFwdGVyKS5tYXBOb3ROdWxsIHsgcGF0aCAtPgogICAgICAgICAgICB2YWwgcGF5bG9hZCA9IHJlYWRQYXlsb2FkT3JOdWxsKGJhY2tlbmQsIHBhdGgpID86IHJldHVybkBtYXBOb3ROdWxsIG51bGwKICAgICAgICAgICAgaWYgKExpYnJhcnlDbG91ZEtleXMucGF5bG9hZE1hdGNoZXMoYm9vaywgY2hhcHRlciwgcGF5bG9hZCkpIHsKICAgICAgICAgICAgICAgIExpYnJhcnlDbG91ZENoYXB0ZXJWZXJzaW9uKHBhdGgsIHBheWxvYWQsICJ2Mi1jdXJyZW50IikKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gc29ydFZlcnNpb25zKHZlcnNpb25zLCBjaGFwdGVyKQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGRvd25sb2FkQ2hhcHRlcih2ZXJzaW9uOiBMaWJyYXJ5Q2xvdWRDaGFwdGVyVmVyc2lvbik6IFN0cmluZz8gewogICAgICAgIHZhbCBjZmcgPSBjb25maWcgPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgYmFja2VuZCA9IExpYnJhcnlDbG91ZEJhY2tlbmQoY2ZnKQogICAgICAgIGlmICh2ZXJzaW9uLnNjaGVtYVZlcnNpb24gPj0gMykgewogICAgICAgICAgICB2YWwgcGF5bG9hZCA9IHJlYWRQYXlsb2FkVjNPck51bGwoYmFja2VuZCwgdmVyc2lvbi5wYXRoKSA/OiByZXR1cm4gbnVsbAogICAgICAgICAgICBpZiAodmVyc2lvbi5wYXlsb2FkLmNvbnRlbnRIYXNoLmlzTm90QmxhbmsoKSAmJiBwYXlsb2FkLmNvbnRlbnRIYXNoICE9IHZlcnNpb24ucGF5bG9hZC5jb250ZW50SGFzaCkgewogICAgICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gcGF5bG9hZC5jb250ZW50LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgfQogICAgICAgIHZhbCBwYXlsb2FkID0gcmVhZFBheWxvYWRPck51bGwoYmFja2VuZCwgdmVyc2lvbi5wYXRoKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBwYXlsb2FkLmNvbnRlbnQudGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biBkZWxldGVDaGFwdGVyKHZlcnNpb246IExpYnJhcnlDbG91ZENoYXB0ZXJWZXJzaW9uKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGNmZyA9IGNvbmZpZyA/OiByZXR1cm4gZmFsc2UKICAgICAgICBpZiAodmVyc2lvbi5wYXRoLmlzQmxhbmsoKSkgcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIGJhY2tlbmQgPSBMaWJyYXJ5Q2xvdWRCYWNrZW5kKGNmZykKICAgICAgICB2YWwgZGVsZXRlZCA9IGJhY2tlbmQuZGVsZXRlKHZlcnNpb24ucGF0aCkKICAgICAgICBpZiAoZGVsZXRlZCAmJiB2ZXJzaW9uLnNjaGVtYVZlcnNpb24gPj0gMyAmJiB2ZXJzaW9uLm1hdGNoS2luZCA9PSAidjMtbWFuaWZlc3QiKSB7CiAgICAgICAgICAgIHJlbW92ZU1hbmlmZXN0VmVyc2lvbihiYWNrZW5kLCB2ZXJzaW9uKQogICAgICAgIH0KICAgICAgICByZXR1cm4gZGVsZXRlZAogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gcmVhZFBheWxvYWRPck51bGwoCiAgICAgICAgYmFja2VuZDogTGlicmFyeUNsb3VkQmFja2VuZCwKICAgICAgICBwYXRoOiBTdHJpbmcKICAgICk6IExpYnJhcnlDaGFwdGVyUGF5bG9hZFYyPyB7CiAgICAgICAgdmFsIGNmZyA9IGNvbmZpZyA/OiByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBieXRlcyA9IGJhY2tlbmQuZG93bmxvYWRPck51bGwocGF0aCkgPzogcmV0dXJuIG51bGwKICAgICAgICAgICAgdmFsIGpzb24gPSBMaWJyYXJ5Q2xvdWRDcnlwdG8uZGVjb2RlU3RyaW5nKGJ5dGVzLCBjZmcucGFzc3dvcmQpCiAgICAgICAgICAgIEdTT04uZnJvbUpzb25PYmplY3Q8TGlicmFyeUNoYXB0ZXJQYXlsb2FkVjI+KGpzb24pLmdldE9yVGhyb3coKQogICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgQXBwTG9nLnB1dCgi6K+75Y+W5Lmm5bqT56ug6IqC5aSx6LSlICR7Ym9vay5uYW1lfSAkcGF0aFxuJHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIsIGl0KQogICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGxpc3RDdXJyZW50VmVyc2lvbnNWMygKICAgICAgICBiYWNrZW5kOiBMaWJyYXJ5Q2xvdWRCYWNrZW5kLAogICAgICAgIGNoYXB0ZXI6IEJvb2tDaGFwdGVyCiAgICApOiBMaXN0PExpYnJhcnlDbG91ZENoYXB0ZXJWZXJzaW9uPiB7CiAgICAgICAgcmV0dXJuIHYzQ3VycmVudFBhdGhzKGNoYXB0ZXIpLm1hcE5vdE51bGwgeyBwYXRoIC0+CiAgICAgICAgICAgIHZhbCBwYXlsb2FkID0gcmVhZFBheWxvYWRWM09yTnVsbChiYWNrZW5kLCBwYXRoKSA/OiByZXR1cm5AbWFwTm90TnVsbCBudWxsCiAgICAgICAgICAgIGlmIChMaWJyYXJ5Q2xvdWRLZXlzLnBheWxvYWRNYXRjaGVzKGJvb2ssIGNoYXB0ZXIsIHBheWxvYWQpKSB7CiAgICAgICAgICAgICAgICBMaWJyYXJ5Q2xvdWRDaGFwdGVyVmVyc2lvbigKICAgICAgICAgICAgICAgICAgICBwYXRoID0gcGF0aCwKICAgICAgICAgICAgICAgICAgICBwYXlsb2FkID0gcGF5bG9hZC50b0Rpc3BsYXlQYXlsb2FkKCksCiAgICAgICAgICAgICAgICAgICAgbWF0Y2hLaW5kID0gInYzLWN1cnJlbnQiLAogICAgICAgICAgICAgICAgICAgIHNjaGVtYVZlcnNpb24gPSAzCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBudWxsCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBsaXN0TWFuaWZlc3RWZXJzaW9uc1YzKAogICAgICAgIGJhY2tlbmQ6IExpYnJhcnlDbG91ZEJhY2tlbmQsCiAgICAgICAgY2hhcHRlcjogQm9va0NoYXB0ZXIKICAgICk6IExpc3Q8TGlicmFyeUNsb3VkQ2hhcHRlclZlcnNpb24+IHsKICAgICAgICByZXR1cm4gdjNNYW5pZmVzdFBhdGhzKGNoYXB0ZXIpLmZsYXRNYXAgeyBwYXRoIC0+CiAgICAgICAgICAgIHZhbCBtYW5pZmVzdCA9IHJlYWRNYW5pZmVzdE9yTnVsbChiYWNrZW5kLCBwYXRoKSA/OiByZXR1cm5AZmxhdE1hcCBlbXB0eUxpc3QoKQogICAgICAgICAgICBpZiAoIUxpYnJhcnlDbG91ZEtleXMubWFuaWZlc3RNYXRjaGVzKGJvb2ssIGNoYXB0ZXIsIG1hbmlmZXN0KSkgcmV0dXJuQGZsYXRNYXAgZW1wdHlMaXN0KCkKICAgICAgICAgICAgbWFuaWZlc3QudmFyaWFudHMKICAgICAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5wYXlsb2FkUGF0aC5pc05vdEJsYW5rKCkgJiYgTGlicmFyeUNsb3VkS2V5cy52YXJpYW50TWF0Y2hlcyhjaGFwdGVyLCBpdCkgfQogICAgICAgICAgICAgICAgLm1hcCB7CiAgICAgICAgICAgICAgICAgICAgTGlicmFyeUNsb3VkQ2hhcHRlclZlcnNpb24oCiAgICAgICAgICAgICAgICAgICAgICAgIHBhdGggPSBpdC5wYXlsb2FkUGF0aCwKICAgICAgICAgICAgICAgICAgICAgICAgcGF5bG9hZCA9IGl0LnRvRGlzcGxheVBheWxvYWQobWFuaWZlc3QpLAogICAgICAgICAgICAgICAgICAgICAgICBtYXRjaEtpbmQgPSAidjMtbWFuaWZlc3QiLAogICAgICAgICAgICAgICAgICAgICAgICBzY2hlbWFWZXJzaW9uID0gMwogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biByZWFkUGF5bG9hZFYzT3JOdWxsKAogICAgICAgIGJhY2tlbmQ6IExpYnJhcnlDbG91ZEJhY2tlbmQsCiAgICAgICAgcGF0aDogU3RyaW5nCiAgICApOiBMaWJyYXJ5Q2hhcHRlclBheWxvYWRWMz8gewogICAgICAgIHZhbCBjZmcgPSBjb25maWcgPzogcmV0dXJuIG51bGwKICAgICAgICBpZiAocGF0aC5pc0JsYW5rKCkpIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIGJ5dGVzID0gYmFja2VuZC5kb3dubG9hZE9yTnVsbChwYXRoKSA/OiByZXR1cm4gbnVsbAogICAgICAgICAgICB2YWwganNvbiA9IExpYnJhcnlDbG91ZENyeXB0by5kZWNvZGVTdHJpbmcoYnl0ZXMsIGNmZy5wYXNzd29yZCkKICAgICAgICAgICAgR1NPTi5mcm9tSnNvbk9iamVjdDxMaWJyYXJ5Q2hhcHRlclBheWxvYWRWMz4oanNvbikuZ2V0T3JUaHJvdygpCiAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICBBcHBMb2cucHV0KCLor7vlj5bkuablupN2M+eroOiKguWksei0pSAke2Jvb2submFtZX0gJHBhdGhcbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iLCBpdCkKICAgICAgICB9LmdldE9yTnVsbCgpCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biByZWFkTWFuaWZlc3RPck51bGwoCiAgICAgICAgYmFja2VuZDogTGlicmFyeUNsb3VkQmFja2VuZCwKICAgICAgICBwYXRoOiBTdHJpbmcKICAgICk6IExpYnJhcnlDaGFwdGVyTWFuaWZlc3RWMz8gewogICAgICAgIHZhbCBjZmcgPSBjb25maWcgPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB2YWwgYnl0ZXMgPSBiYWNrZW5kLmRvd25sb2FkT3JOdWxsKHBhdGgpID86IHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCBqc29uID0gTGlicmFyeUNsb3VkQ3J5cHRvLmRlY29kZVN0cmluZyhieXRlcywgY2ZnLnBhc3N3b3JkKQogICAgICAgICAgICBHU09OLmZyb21Kc29uT2JqZWN0PExpYnJhcnlDaGFwdGVyTWFuaWZlc3RWMz4oanNvbikuZ2V0T3JUaHJvdygpCiAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICBBcHBMb2cucHV0KCLor7vlj5bkuablupN2M+a4heWNleWksei0pSAke2Jvb2submFtZX0gJHBhdGhcbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iLCBpdCkKICAgICAgICB9LmdldE9yTnVsbCgpCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biByZW1vdmVNYW5pZmVzdFZlcnNpb24oCiAgICAgICAgYmFja2VuZDogTGlicmFyeUNsb3VkQmFja2VuZCwKICAgICAgICB2ZXJzaW9uOiBMaWJyYXJ5Q2xvdWRDaGFwdGVyVmVyc2lvbgogICAgKSB7CiAgICAgICAgdmFsIGNmZyA9IGNvbmZpZyA/OiByZXR1cm4KICAgICAgICB2YWwgcGF5bG9hZCA9IHZlcnNpb24ucGF5bG9hZAogICAgICAgIGlmIChwYXlsb2FkLmJvb2tLZXkuaXNCbGFuaygpIHx8IHBheWxvYWQuY2hhcHRlcktleS5pc0JsYW5rKCkpIHJldHVybgogICAgICAgIHZhbCBwYXRoID0gTGlicmFyeUNsb3VkUGF0aHMudjNNYW5pZmVzdFBhdGgocGF5bG9hZC5ib29rS2V5LCBwYXlsb2FkLmNoYXB0ZXJLZXkpCiAgICAgICAgdmFsIG1hbmlmZXN0ID0gcmVhZE1hbmlmZXN0T3JOdWxsKGJhY2tlbmQsIHBhdGgpID86IHJldHVybgogICAgICAgIHZhbCB2YXJpYW50cyA9IG1hbmlmZXN0LnZhcmlhbnRzLmZpbHRlck5vdCB7IGl0LnBheWxvYWRQYXRoID09IHZlcnNpb24ucGF0aCB9CiAgICAgICAgaWYgKHZhcmlhbnRzLnNpemUgPT0gbWFuaWZlc3QudmFyaWFudHMuc2l6ZSkgcmV0dXJuCiAgICAgICAgaWYgKHZhcmlhbnRzLmlzRW1wdHkoKSkgewogICAgICAgICAgICBiYWNrZW5kLmRlbGV0ZShwYXRoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGJhY2tlbmQudXBsb2FkKAogICAgICAgICAgICAgICAgcGF0aCwKICAgICAgICAgICAgICAgIExpYnJhcnlDbG91ZENyeXB0by5lbmNvZGVKc29uKG1hbmlmZXN0LmNvcHkodmFyaWFudHMgPSB2YXJpYW50cyksIGNmZy5wYXNzd29yZCwgZ3ppcCA9IHRydWUpLAogICAgICAgICAgICAgICAgImFwcGxpY2F0aW9uL2pzb24iCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2VsZWN0VmFyaWFudCgKICAgICAgICBtYW5pZmVzdDogTGlicmFyeUNoYXB0ZXJNYW5pZmVzdFYzLAogICAgICAgIGNoYXB0ZXI6IEJvb2tDaGFwdGVyCiAgICApOiBMaWJyYXJ5Q2hhcHRlclZhcmlhbnRWMz8gewogICAgICAgIHJldHVybiBtYW5pZmVzdC52YXJpYW50cwogICAgICAgICAgICAuZmlsdGVyIHsgaXQucGF5bG9hZFBhdGguaXNOb3RCbGFuaygpICYmIExpYnJhcnlDbG91ZEtleXMudmFyaWFudE1hdGNoZXMoY2hhcHRlciwgaXQpIH0KICAgICAgICAgICAgLnNvcnRlZFdpdGgoCiAgICAgICAgICAgICAgICBjb21wYXJlQnk8TGlicmFyeUNoYXB0ZXJWYXJpYW50VjM+IHsKICAgICAgICAgICAgICAgICAgICBpZiAoaXQuc291cmNlVXJsID09IGJvb2sub3JpZ2luIHx8IGl0LnNvdXJjZVVybC5pc0JsYW5rKCkpIDAgZWxzZSAxCiAgICAgICAgICAgICAgICB9LnRoZW5CeSB7IGtvdGxpbi5tYXRoLmFicyhpdC5jaGFwdGVySW5kZXggLSBjaGFwdGVyLmluZGV4KSB9CiAgICAgICAgICAgICAgICAgICAgLnRoZW5CeURlc2NlbmRpbmcgeyBpdC51cGRhdGVkQXQgfQogICAgICAgICAgICApCiAgICAgICAgICAgIC5maXJzdE9yTnVsbCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc29ydFZlcnNpb25zKAogICAgICAgIHZlcnNpb25zOiBMaXN0PExpYnJhcnlDbG91ZENoYXB0ZXJWZXJzaW9uPiwKICAgICAgICBjaGFwdGVyOiBCb29rQ2hhcHRlcgogICAgKTogTGlzdDxMaWJyYXJ5Q2xvdWRDaGFwdGVyVmVyc2lvbj4gewogICAgICAgIHJldHVybiB2ZXJzaW9ucwogICAgICAgICAgICAuZGlzdGluY3RCeSB7CiAgICAgICAgICAgICAgICBsaXN0T2YoCiAgICAgICAgICAgICAgICAgICAgaXQuc2NoZW1hVmVyc2lvbiwKICAgICAgICAgICAgICAgICAgICBpdC5wYXlsb2FkLnNvdXJjZUtleSwKICAgICAgICAgICAgICAgICAgICBpdC5wYXlsb2FkLnNvdXJjZUJvb2tVcmwsCiAgICAgICAgICAgICAgICAgICAgaXQucGF5bG9hZC5ub3JtYWxpemVkVGl0bGUsCiAgICAgICAgICAgICAgICAgICAgaXQucGF5bG9hZC5yZWxheGVkVGl0bGUsCiAgICAgICAgICAgICAgICAgICAgaXQucGF5bG9hZC5jb250ZW50SGFzaAogICAgICAgICAgICAgICAgKS5qb2luVG9TdHJpbmcoIlx1MDAxRiIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLnNvcnRlZFdpdGgoCiAgICAgICAgICAgICAgICBjb21wYXJlQnk8TGlicmFyeUNsb3VkQ2hhcHRlclZlcnNpb24+IHsKICAgICAgICAgICAgICAgICAgICBpZiAoaXQucGF5bG9hZC5zb3VyY2VVcmwgPT0gYm9vay5vcmlnaW4gfHwgaXQucGF5bG9hZC5zb3VyY2VVcmwuaXNCbGFuaygpKSAwIGVsc2UgMQogICAgICAgICAgICAgICAgfS50aGVuQnkgeyBrb3RsaW4ubWF0aC5hYnMoaXQucGF5bG9hZC5jaGFwdGVySW5kZXggLSBjaGFwdGVyLmluZGV4KSB9CiAgICAgICAgICAgICAgICAgICAgLnRoZW5CeSB7IGl0LnBheWxvYWQuc291cmNlTmFtZS5pZkJsYW5rIHsgaXQucGF5bG9hZC5zb3VyY2VVcmwgfSB9CiAgICAgICAgICAgICAgICAgICAgLnRoZW5CeURlc2NlbmRpbmcgeyBpdC5wYXlsb2FkLnVwZGF0ZWRBdCB9CiAgICAgICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBMaWJyYXJ5Q2hhcHRlclZhcmlhbnRWMy50b0Rpc3BsYXlQYXlsb2FkKAogICAgICAgIG1hbmlmZXN0OiBMaWJyYXJ5Q2hhcHRlck1hbmlmZXN0VjMKICAgICk6IExpYnJhcnlDaGFwdGVyUGF5bG9hZFYyIHsKICAgICAgICByZXR1cm4gTGlicmFyeUNoYXB0ZXJQYXlsb2FkVjIoCiAgICAgICAgICAgIHZlcnNpb24gPSAzLAogICAgICAgICAgICBib29rS2V5ID0gbWFuaWZlc3QuYm9va0tleSwKICAgICAgICAgICAgY2hhcHRlcktleSA9IG1hbmlmZXN0LmNoYXB0ZXJLZXksCiAgICAgICAgICAgIHNvdXJjZUtleSA9IHNvdXJjZUtleSwKICAgICAgICAgICAgbmFtZSA9IG1hbmlmZXN0Lm5hbWUsCiAgICAgICAgICAgIGF1dGhvciA9IG1hbmlmZXN0LmF1dGhvciwKICAgICAgICAgICAgbm9ybWFsaXplZE5hbWUgPSBtYW5pZmVzdC5ub3JtYWxpemVkTmFtZSwKICAgICAgICAgICAgbm9ybWFsaXplZEF1dGhvciA9IG1hbmlmZXN0Lm5vcm1hbGl6ZWRBdXRob3IsCiAgICAgICAgICAgIHRpdGxlID0gdGl0bGUuaWZCbGFuayB7IG1hbmlmZXN0LnRpdGxlIH0sCiAgICAgICAgICAgIG5vcm1hbGl6ZWRUaXRsZSA9IG5vcm1hbGl6ZWRUaXRsZS5pZkJsYW5rIHsgbWFuaWZlc3Qubm9ybWFsaXplZFRpdGxlIH0sCiAgICAgICAgICAgIHJlbGF4ZWRUaXRsZSA9IHJlbGF4ZWRUaXRsZS5pZkJsYW5rIHsgbWFuaWZlc3QucmVsYXhlZFRpdGxlIH0sCiAgICAgICAgICAgIG9yZGluYWxUaXRsZSA9IG9yZGluYWxUaXRsZS5pZkJsYW5rIHsgbWFuaWZlc3Qub3JkaW5hbFRpdGxlIH0sCiAgICAgICAgICAgIGNoYXB0ZXJJbmRleCA9IGNoYXB0ZXJJbmRleCwKICAgICAgICAgICAgc291cmNlVXJsID0gc291cmNlVXJsLAogICAgICAgICAgICBzb3VyY2VOYW1lID0gc291cmNlTmFtZSwKICAgICAgICAgICAgc291cmNlQm9va1VybCA9IHNvdXJjZUJvb2tVcmwsCiAgICAgICAgICAgIHNvdXJjZUNoYXB0ZXJJZGVudGl0eSA9IHNvdXJjZUNoYXB0ZXJJZGVudGl0eSwKICAgICAgICAgICAgY29udGVudEhhc2ggPSBjb250ZW50SGFzaCwKICAgICAgICAgICAgdXBkYXRlZEF0ID0gdXBkYXRlZEF0CiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIExpYnJhcnlDaGFwdGVyUGF5bG9hZFYzLnRvRGlzcGxheVBheWxvYWQoKTogTGlicmFyeUNoYXB0ZXJQYXlsb2FkVjIgewogICAgICAgIHJldHVybiBMaWJyYXJ5Q2hhcHRlclBheWxvYWRWMigKICAgICAgICAgICAgdmVyc2lvbiA9IDMsCiAgICAgICAgICAgIGJvb2tLZXkgPSBib29rS2V5LAogICAgICAgICAgICBjaGFwdGVyS2V5ID0gY2hhcHRlcktleSwKICAgICAgICAgICAgc291cmNlS2V5ID0gc291cmNlS2V5LAogICAgICAgICAgICBuYW1lID0gbmFtZSwKICAgICAgICAgICAgYXV0aG9yID0gYXV0aG9yLAogICAgICAgICAgICBub3JtYWxpemVkTmFtZSA9IG5vcm1hbGl6ZWROYW1lLAogICAgICAgICAgICBub3JtYWxpemVkQXV0aG9yID0gbm9ybWFsaXplZEF1dGhvciwKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZSwKICAgICAgICAgICAgbm9ybWFsaXplZFRpdGxlID0gbm9ybWFsaXplZFRpdGxlLAogICAgICAgICAgICByZWxheGVkVGl0bGUgPSByZWxheGVkVGl0bGUsCiAgICAgICAgICAgIG9yZGluYWxUaXRsZSA9IG9yZGluYWxUaXRsZSwKICAgICAgICAgICAgY2hhcHRlckluZGV4ID0gY2hhcHRlckluZGV4LAogICAgICAgICAgICBzb3VyY2VVcmwgPSBzb3VyY2VVcmwsCiAgICAgICAgICAgIHNvdXJjZU5hbWUgPSBzb3VyY2VOYW1lLAogICAgICAgICAgICBzb3VyY2VCb29rVXJsID0gc291cmNlQm9va1VybCwKICAgICAgICAgICAgc291cmNlQ2hhcHRlcklkZW50aXR5ID0gc291cmNlQ2hhcHRlcklkZW50aXR5LAogICAgICAgICAgICBjb250ZW50SGFzaCA9IGNvbnRlbnRIYXNoLAogICAgICAgICAgICB1cGRhdGVkQXQgPSB1cGRhdGVkQXQKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdjNDdXJyZW50UGF0aHMoY2hhcHRlcjogQm9va0NoYXB0ZXIpOiBMaXN0PFN0cmluZz4gewogICAgICAgIHZhbCBjaGFwdGVyS2V5ID0gTGlicmFyeUNsb3VkS2V5cy5saWJyYXJ5Q2hhcHRlcktleShjaGFwdGVyKQogICAgICAgIHJldHVybiB2M1JlYWRCb29rS2V5cygpLm1hcCB7IGJvb2tLZXkgLT4KICAgICAgICAgICAgTGlicmFyeUNsb3VkUGF0aHMudjNDdXJyZW50UGF0aChib29rS2V5LCBjaGFwdGVyS2V5KQogICAgICAgIH0uZGlzdGluY3QoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHYzTWFuaWZlc3RQYXRocyhjaGFwdGVyOiBCb29rQ2hhcHRlcik6IExpc3Q8U3RyaW5nPiB7CiAgICAgICAgdmFsIGNoYXB0ZXJLZXkgPSBMaWJyYXJ5Q2xvdWRLZXlzLmxpYnJhcnlDaGFwdGVyS2V5KGNoYXB0ZXIpCiAgICAgICAgdmFsIGJvb2tLZXlzID0gbGlzdE9mKAogICAgICAgICAgICBMaWJyYXJ5Q2xvdWRLZXlzLmJvb2tLZXkoYm9vayksCiAgICAgICAgICAgIExpYnJhcnlDbG91ZEtleXMuc2hhcmVkQm9va0tleShib29rKQogICAgICAgICkuZGlzdGluY3QoKQogICAgICAgIHJldHVybiBib29rS2V5cy5tYXAgeyBib29rS2V5IC0+CiAgICAgICAgICAgIExpYnJhcnlDbG91ZFBhdGhzLnYzTWFuaWZlc3RQYXRoKGJvb2tLZXksIGNoYXB0ZXJLZXkpCiAgICAgICAgfS5kaXN0aW5jdCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdjNSZWFkQm9va0tleXMoKTogTGlzdDxTdHJpbmc+IHsKICAgICAgICByZXR1cm4gbGlzdE9mKAogICAgICAgICAgICBMaWJyYXJ5Q2xvdWRLZXlzLnNoYXJlZEJvb2tLZXkoYm9vayksCiAgICAgICAgICAgIExpYnJhcnlDbG91ZEtleXMuYm9va0tleShib29rKQogICAgICAgICkuZGlzdGluY3QoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGN1cnJlbnRDaGFwdGVyUGF0aHMoY2hhcHRlcjogQm9va0NoYXB0ZXIpOiBMaXN0PFN0cmluZz4gewogICAgICAgIHJldHVybiBMaWJyYXJ5Q2xvdWRLZXlzLmJvb2tLZXlzKGJvb2spLmZsYXRNYXAgeyBib29rS2V5IC0+CiAgICAgICAgICAgIExpYnJhcnlDbG91ZEtleXMubWF0Y2hLZXlzKGNoYXB0ZXIpLm1hcCB7IG1hdGNoS2V5IC0+CiAgICAgICAgICAgICAgICBMaWJyYXJ5Q2xvdWRQYXRocy5jdXJyZW50Q2hhcHRlclBhdGgoYm9va0tleSwgbWF0Y2hLZXkpCiAgICAgICAgICAgIH0KICAgICAgICB9LmRpc3RpbmN0KCkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBzdXNwZW5kIGZ1biBvcGVuKGJvb2s6IEJvb2ssIGNvbmZpZzogTGlicmFyeUNvbnRhaW5lckNvbmZpZz8pOiBMaWJyYXJ5Q2xvdWRTZXNzaW9uIHsKICAgICAgICAgICAgaWYgKGNvbmZpZyA9PSBudWxsKSByZXR1cm4gTGlicmFyeUNsb3VkU2Vzc2lvbihudWxsLCBib29rLCBMaWJyYXJ5Q2xvdWRTdGF0ZS5ESVNBQkxFRCkKICAgICAgICAgICAgaWYgKCFOZXR3b3JrVXRpbHMuaXNBdmFpbGFibGUoKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIExpYnJhcnlDbG91ZFNlc3Npb24oY29uZmlnLCBib29rLCBMaWJyYXJ5Q2xvdWRTdGF0ZS5FUlJPUiwgZXJyb3JNZXNzYWdlID0gIue9kee7nOS4jeWPr+eUqCIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIExpYnJhcnlDbG91ZFNlc3Npb24oY29uZmlnLCBib29rLCBMaWJyYXJ5Q2xvdWRTdGF0ZS5SRUFEWSkKICAgICAgICB9CiAgICB9Cn0KCmVudW0gY2xhc3MgTGlicmFyeUNsb3VkU3RhdGUgewogICAgRElTQUJMRUQsCiAgICBSRUFEWSwKICAgIEVSUk9SCn0K
+package io.legado.app.help.book.library
+
+import io.legado.app.constant.AppLog
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.utils.GSON
+import io.legado.app.utils.NetworkUtils
+import io.legado.app.utils.fromJsonObject
+
+data class LibraryCloudSession(
+    val config: LibraryContainerConfig?,
+    val book: Book,
+    val state: LibraryCloudState,
+    val errorMessage: String? = null
+) {
+
+    val isEnabled: Boolean get() = config != null
+
+    suspend fun downloadChapter(chapter: BookChapter): String? {
+        return downloadCurrentChapter(chapter)
+    }
+
+    suspend fun downloadCurrentChapter(chapter: BookChapter): String? {
+        val cfg = config ?: return null
+        if (state != LibraryCloudState.READY) return null
+        val backend = LibraryCloudBackend(cfg)
+        downloadCurrentChapterCurrentV3(backend, chapter)?.let { return it }
+        downloadCurrentChapterManifestV3(backend, chapter)?.let { return it }
+        for (path in currentChapterPaths(chapter)) {
+            val payload = readPayloadOrNull(backend, path) ?: continue
+            if (LibraryCloudKeys.payloadMatches(book, chapter, payload)) {
+                return payload.content.takeIf { it.isNotBlank() }
+            }
+        }
+        return null
+    }
+
+    private suspend fun downloadCurrentChapterCurrentV3(
+        backend: LibraryCloudBackend,
+        chapter: BookChapter
+    ): String? {
+        for (path in v3CurrentPaths(chapter)) {
+            val payload = readPayloadV3OrNull(backend, path) ?: continue
+            if (LibraryCloudKeys.payloadMatches(book, chapter, payload)) {
+                return payload.content.takeIf { it.isNotBlank() }
+            }
+        }
+        return null
+    }
+
+    private suspend fun downloadCurrentChapterManifestV3(
+        backend: LibraryCloudBackend,
+        chapter: BookChapter
+    ): String? {
+        for (path in v3ManifestPaths(chapter)) {
+            val manifest = readManifestOrNull(backend, path) ?: continue
+            if (!LibraryCloudKeys.manifestMatches(book, chapter, manifest)) continue
+            val variant = selectVariant(manifest, chapter) ?: continue
+            val payload = readPayloadV3OrNull(backend, variant.payloadPath) ?: continue
+            if (!LibraryCloudKeys.payloadMatches(book, chapter, payload)) continue
+            return payload.content.takeIf { it.isNotBlank() }
+        }
+        return null
+    }
+
+    suspend fun listChapterVersions(chapter: BookChapter): List<LibraryCloudChapterVersion> {
+        val cfg = config ?: return emptyList()
+        if (state != LibraryCloudState.READY) return emptyList()
+        val backend = LibraryCloudBackend(cfg)
+        val v3Versions = listCurrentVersionsV3(backend, chapter) + listManifestVersionsV3(backend, chapter)
+        if (v3Versions.isNotEmpty()) return sortVersions(v3Versions, chapter)
+        val versions = currentChapterPaths(chapter).mapNotNull { path ->
+            val payload = readPayloadOrNull(backend, path) ?: return@mapNotNull null
+            if (LibraryCloudKeys.payloadMatches(book, chapter, payload)) {
+                LibraryCloudChapterVersion(path, payload, "v2-current")
+            } else {
+                null
+            }
+        }
+        return sortVersions(versions, chapter)
+    }
+
+    suspend fun downloadChapter(version: LibraryCloudChapterVersion): String? {
+        val cfg = config ?: return null
+        val backend = LibraryCloudBackend(cfg)
+        if (version.schemaVersion >= 3) {
+            val payload = readPayloadV3OrNull(backend, version.path) ?: return null
+            if (version.payload.contentHash.isNotBlank() && payload.contentHash != version.payload.contentHash) {
+                return null
+            }
+            return payload.content.takeIf { it.isNotBlank() }
+        }
+        val payload = readPayloadOrNull(backend, version.path) ?: return null
+        return payload.content.takeIf { it.isNotBlank() }
+    }
+
+    suspend fun deleteChapter(version: LibraryCloudChapterVersion): Boolean {
+        val cfg = config ?: return false
+        if (version.path.isBlank()) return false
+        val backend = LibraryCloudBackend(cfg)
+        val deleted = backend.delete(version.path)
+        if (deleted && version.schemaVersion >= 3 && version.matchKind == "v3-manifest") {
+            removeManifestVersion(backend, version)
+        }
+        return deleted
+    }
+
+    private suspend fun readPayloadOrNull(
+        backend: LibraryCloudBackend,
+        path: String
+    ): LibraryChapterPayloadV2? {
+        val cfg = config ?: return null
+        return runCatching {
+            val bytes = backend.downloadOrNull(path) ?: return null
+            val json = LibraryCloudCrypto.decodeString(bytes, cfg.password)
+            GSON.fromJsonObject<LibraryChapterPayloadV2>(json).getOrThrow()
+        }.onFailure {
+            AppLog.put("读取书库章节失败 ${book.name} $path\n${it.localizedMessage}", it)
+        }.getOrNull()
+    }
+
+    private suspend fun listCurrentVersionsV3(
+        backend: LibraryCloudBackend,
+        chapter: BookChapter
+    ): List<LibraryCloudChapterVersion> {
+        return v3CurrentPaths(chapter).mapNotNull { path ->
+            val payload = readPayloadV3OrNull(backend, path) ?: return@mapNotNull null
+            if (LibraryCloudKeys.payloadMatches(book, chapter, payload)) {
+                LibraryCloudChapterVersion(
+                    path = path,
+                    payload = payload.toDisplayPayload(),
+                    matchKind = "v3-current",
+                    schemaVersion = 3
+                )
+            } else {
+                null
+            }
+        }
+    }
+
+    private suspend fun listManifestVersionsV3(
+        backend: LibraryCloudBackend,
+        chapter: BookChapter
+    ): List<LibraryCloudChapterVersion> {
+        return v3ManifestPaths(chapter).flatMap { path ->
+            val manifest = readManifestOrNull(backend, path) ?: return@flatMap emptyList()
+            if (!LibraryCloudKeys.manifestMatches(book, chapter, manifest)) return@flatMap emptyList()
+            manifest.variants
+                .filter { it.payloadPath.isNotBlank() && LibraryCloudKeys.variantMatches(chapter, it) }
+                .map {
+                    LibraryCloudChapterVersion(
+                        path = it.payloadPath,
+                        payload = it.toDisplayPayload(manifest),
+                        matchKind = "v3-manifest",
+                        schemaVersion = 3
+                    )
+                }
+        }
+    }
+
+    private suspend fun readPayloadV3OrNull(
+        backend: LibraryCloudBackend,
+        path: String
+    ): LibraryChapterPayloadV3? {
+        val cfg = config ?: return null
+        if (path.isBlank()) return null
+        return runCatching {
+            val bytes = backend.downloadOrNull(path) ?: return null
+            val json = LibraryCloudCrypto.decodeString(bytes, cfg.password)
+            GSON.fromJsonObject<LibraryChapterPayloadV3>(json).getOrThrow()
+        }.onFailure {
+            AppLog.put("读取书库v3章节失败 ${book.name} $path\n${it.localizedMessage}", it)
+        }.getOrNull()
+    }
+
+    private suspend fun readManifestOrNull(
+        backend: LibraryCloudBackend,
+        path: String
+    ): LibraryChapterManifestV3? {
+        val cfg = config ?: return null
+        return runCatching {
+            val bytes = backend.downloadOrNull(path) ?: return null
+            val json = LibraryCloudCrypto.decodeString(bytes, cfg.password)
+            GSON.fromJsonObject<LibraryChapterManifestV3>(json).getOrThrow()
+        }.onFailure {
+            AppLog.put("读取书库v3清单失败 ${book.name} $path\n${it.localizedMessage}", it)
+        }.getOrNull()
+    }
+
+    private suspend fun removeManifestVersion(
+        backend: LibraryCloudBackend,
+        version: LibraryCloudChapterVersion
+    ) {
+        val cfg = config ?: return
+        val payload = version.payload
+        if (payload.bookKey.isBlank() || payload.chapterKey.isBlank()) return
+        val path = LibraryCloudPaths.v3ManifestPath(payload.bookKey, payload.chapterKey)
+        val manifest = readManifestOrNull(backend, path) ?: return
+        val variants = manifest.variants.filterNot { it.payloadPath == version.path }
+        if (variants.size == manifest.variants.size) return
+        if (variants.isEmpty()) {
+            backend.delete(path)
+        } else {
+            backend.upload(
+                path,
+                LibraryCloudCrypto.encodeJson(manifest.copy(variants = variants), cfg.password, gzip = true),
+                "application/json"
+            )
+        }
+    }
+
+    private fun selectVariant(
+        manifest: LibraryChapterManifestV3,
+        chapter: BookChapter
+    ): LibraryChapterVariantV3? {
+        return manifest.variants
+            .filter { it.payloadPath.isNotBlank() && LibraryCloudKeys.variantMatches(chapter, it) }
+            .sortedWith(
+                compareBy<LibraryChapterVariantV3> {
+                    if (it.sourceUrl == book.origin || it.sourceUrl.isBlank()) 0 else 1
+                }.thenBy { kotlin.math.abs(it.chapterIndex - chapter.index) }
+                    .thenByDescending { it.updatedAt }
+            )
+            .firstOrNull()
+    }
+
+    private fun sortVersions(
+        versions: List<LibraryCloudChapterVersion>,
+        chapter: BookChapter
+    ): List<LibraryCloudChapterVersion> {
+        return versions
+            .distinctBy {
+                listOf(
+                    it.schemaVersion,
+                    it.payload.sourceKey,
+                    it.payload.sourceBookUrl,
+                    it.payload.normalizedTitle,
+                    it.payload.relaxedTitle,
+                    it.payload.contentHash
+                ).joinToString("\u001F")
+            }
+            .sortedWith(
+                compareBy<LibraryCloudChapterVersion> {
+                    if (it.payload.sourceUrl == book.origin || it.payload.sourceUrl.isBlank()) 0 else 1
+                }.thenBy { kotlin.math.abs(it.payload.chapterIndex - chapter.index) }
+                    .thenBy { it.payload.sourceName.ifBlank { it.payload.sourceUrl } }
+                    .thenByDescending { it.payload.updatedAt }
+            )
+    }
+
+    private fun LibraryChapterVariantV3.toDisplayPayload(
+        manifest: LibraryChapterManifestV3
+    ): LibraryChapterPayloadV2 {
+        return LibraryChapterPayloadV2(
+            version = 3,
+            bookKey = manifest.bookKey,
+            chapterKey = manifest.chapterKey,
+            sourceKey = sourceKey,
+            name = manifest.name,
+            author = manifest.author,
+            normalizedName = manifest.normalizedName,
+            normalizedAuthor = manifest.normalizedAuthor,
+            title = title.ifBlank { manifest.title },
+            normalizedTitle = normalizedTitle.ifBlank { manifest.normalizedTitle },
+            relaxedTitle = relaxedTitle.ifBlank { manifest.relaxedTitle },
+            ordinalTitle = ordinalTitle.ifBlank { manifest.ordinalTitle },
+            chapterIndex = chapterIndex,
+            sourceUrl = sourceUrl,
+            sourceName = sourceName,
+            sourceBookUrl = sourceBookUrl,
+            sourceChapterIdentity = sourceChapterIdentity,
+            contentHash = contentHash,
+            updatedAt = updatedAt
+        )
+    }
+
+    private fun LibraryChapterPayloadV3.toDisplayPayload(): LibraryChapterPayloadV2 {
+        return LibraryChapterPayloadV2(
+            version = 3,
+            bookKey = bookKey,
+            chapterKey = chapterKey,
+            sourceKey = sourceKey,
+            name = name,
+            author = author,
+            normalizedName = normalizedName,
+            normalizedAuthor = normalizedAuthor,
+            title = title,
+            normalizedTitle = normalizedTitle,
+            relaxedTitle = relaxedTitle,
+            ordinalTitle = ordinalTitle,
+            chapterIndex = chapterIndex,
+            sourceUrl = sourceUrl,
+            sourceName = sourceName,
+            sourceBookUrl = sourceBookUrl,
+            sourceChapterIdentity = sourceChapterIdentity,
+            contentHash = contentHash,
+            updatedAt = updatedAt
+        )
+    }
+
+    private fun v3CurrentPaths(chapter: BookChapter): List<String> {
+        val chapterKey = LibraryCloudKeys.libraryChapterKey(chapter)
+        return v3ReadBookKeys().map { bookKey ->
+            LibraryCloudPaths.v3CurrentPath(bookKey, chapterKey)
+        }.distinct()
+    }
+
+    private fun v3ManifestPaths(chapter: BookChapter): List<String> {
+        val chapterKey = LibraryCloudKeys.libraryChapterKey(chapter)
+        val bookKeys = listOf(
+            LibraryCloudKeys.bookKey(book),
+            LibraryCloudKeys.sharedBookKey(book)
+        ).distinct()
+        return bookKeys.map { bookKey ->
+            LibraryCloudPaths.v3ManifestPath(bookKey, chapterKey)
+        }.distinct()
+    }
+
+    private fun v3ReadBookKeys(): List<String> {
+        return listOf(
+            LibraryCloudKeys.sharedBookKey(book),
+            LibraryCloudKeys.bookKey(book)
+        ).distinct()
+    }
+
+    private fun currentChapterPaths(chapter: BookChapter): List<String> {
+        return LibraryCloudKeys.bookKeys(book).flatMap { bookKey ->
+            LibraryCloudKeys.matchKeys(chapter).map { matchKey ->
+                LibraryCloudPaths.currentChapterPath(bookKey, matchKey)
+            }
+        }.distinct()
+    }
+
+    companion object {
+        suspend fun open(book: Book, config: LibraryContainerConfig?): LibraryCloudSession {
+            if (config == null) return LibraryCloudSession(null, book, LibraryCloudState.DISABLED)
+            if (!NetworkUtils.isAvailable()) {
+                return LibraryCloudSession(config, book, LibraryCloudState.ERROR, errorMessage = "网络不可用")
+            }
+            return LibraryCloudSession(config, book, LibraryCloudState.READY)
+        }
+    }
+}
+
+enum class LibraryCloudState {
+    DISABLED,
+    READY,
+    ERROR
+}

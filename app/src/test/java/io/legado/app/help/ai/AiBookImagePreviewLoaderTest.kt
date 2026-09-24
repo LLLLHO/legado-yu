@@ -1,1 +1,76 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgYW5kcm9pZHgucm9vbS5Sb29tCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuQXBwRGF0YWJhc2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5BaUdlbmVyYXRlZEltYWdlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMucnVuQmxvY2tpbmcKaW1wb3J0IG9yZy5qdW5pdC5BZnRlcgppbXBvcnQgb3JnLmp1bml0LkJlZm9yZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC4qCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgb3JnLmp1bml0LnJ1bm5lci5SdW5XaXRoCmltcG9ydCBvcmcucm9ib2xlY3RyaWMuUm9ib2xlY3RyaWNUZXN0UnVubmVyCmltcG9ydCBvcmcucm9ib2xlY3RyaWMuUnVudGltZUVudmlyb25tZW50CmltcG9ydCBvcmcucm9ib2xlY3RyaWMuYW5ub3RhdGlvbi5Db25maWcKCkBSdW5XaXRoKFJvYm9sZWN0cmljVGVzdFJ1bm5lcjo6Y2xhc3MpCkBDb25maWcoc2RrID0gWzI4XSwgYXBwbGljYXRpb24gPSBBcHBsaWNhdGlvbjo6Y2xhc3MsIG1hbmlmZXN0ID0gQ29uZmlnLk5PTkUpCmNsYXNzIEFpQm9va0ltYWdlUHJldmlld0xvYWRlclRlc3QgewogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgZGI6IEFwcERhdGFiYXNlCgogICAgQEJlZm9yZSBmdW4gc2V0VXAoKSB7CiAgICAgICAgZGIgPSBSb29tLmluTWVtb3J5RGF0YWJhc2VCdWlsZGVyKFJ1bnRpbWVFbnZpcm9ubWVudC5nZXRBcHBsaWNhdGlvbigpLCBBcHBEYXRhYmFzZTo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgLmFsbG93TWFpblRocmVhZFF1ZXJpZXMoKS5idWlsZCgpCiAgICB9CiAgICBAQWZ0ZXIgZnVuIHRlYXJEb3duKCkgeyBkYi5jbG9zZSgpIH0KCiAgICBwcml2YXRlIGZ1biBpbWFnZShpbmRleDogSW50LCBib29rOiBTdHJpbmcgPSAiYm9vayIpID0gQWlHZW5lcmF0ZWRJbWFnZSgKICAgICAgICBpZCA9ICIkYm9vay0kaW5kZXgiLCBuYW1lID0gIkltYWdlICRpbmRleCIsIHByb21wdCA9ICJMb25nIHByb21wdCIucmVwZWF0KDEwMCksCiAgICAgICAgcHJvdmlkZXJJZCA9ICJwcm92aWRlciIsIHByb3ZpZGVyTmFtZSA9ICJQcm92aWRlciIsIG1vZGVsID0gIm1vZGVsIiwKICAgICAgICBsb2NhbFBhdGggPSAiL2ltYWdlcy8kaW5kZXgiLCBib29rS2V5ID0gYm9vaywgY3JlYXRlZEF0ID0gaW5kZXgudG9Mb25nKCkKICAgICkKCiAgICBAVGVzdCBmdW4gYGxhcmdlIGdhbGxlcmllcyBjb3VudCBhbGwgcm93cyBidXQgaW5zcGVjdCBvbmx5IHR3ZWx2ZSBmaWxlc2AoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICBkYi5ydW5JblRyYW5zYWN0aW9uIHsgcmVwZWF0KDEwMDApIHsgZGIuYWlHZW5lcmF0ZWRJbWFnZURhby5pbnNlcnQoaW1hZ2UoaXQpKSB9IH0KICAgICAgICBkYi5haUdlbmVyYXRlZEltYWdlRGFvLmluc2VydChpbWFnZSgyMDAwLCAib3RoZXIiKSkKICAgICAgICB2YWwgY2hlY2tlZCA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIHJlc3VsdCA9IEFpQm9va0ltYWdlUHJldmlld0xvYWRlci5sb2FkKGRiLmFpR2VuZXJhdGVkSW1hZ2VEYW8sICJib29rIikgewogICAgICAgICAgICBjaGVja2VkICs9IGl0CiAgICAgICAgICAgIHRydWUKICAgICAgICB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKDEwMDAsIHJlc3VsdC5jb3VudCkKICAgICAgICBhc3NlcnRFcXVhbHMoMTIsIGNoZWNrZWQuc2l6ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoKDk5OSBkb3duVG8gOTg4KS5tYXAgeyAiYm9vay0kaXQiIH0sIHJlc3VsdC5pbWFnZXMubWFwIHsgaXQuaWQgfSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYG1pc3NpbmcgcHJldmlld3MgYXJlIHJlbW92ZWQgYW5kIGJhY2tmaWxsZWQgd2l0aG91dCBsZWF2aW5nIGVtcHR5IHNsb3RzYCgpID0gcnVuQmxvY2tpbmcgewogICAgICAgIHJlcGVhdCgzMCkgeyBkYi5haUdlbmVyYXRlZEltYWdlRGFvLmluc2VydChpbWFnZShpdCkpIH0KICAgICAgICB2YWwgcmVzdWx0ID0gQWlCb29rSW1hZ2VQcmV2aWV3TG9hZGVyLmxvYWQoZGIuYWlHZW5lcmF0ZWRJbWFnZURhbywgImJvb2siKSB7CiAgICAgICAgICAgIGl0LnN1YnN0cmluZ0FmdGVyTGFzdCgnLycpLnRvSW50KCkgPCAyNwogICAgICAgIH0KICAgICAgICBhc3NlcnRFcXVhbHMoMjcsIHJlc3VsdC5jb3VudCkKICAgICAgICBhc3NlcnRFcXVhbHMoKDI2IGRvd25UbyAxNSkubWFwIHsgImJvb2stJGl0IiB9LCByZXN1bHQuaW1hZ2VzLm1hcCB7IGl0LmlkIH0pCiAgICB9CgogICAgQFRlc3QgZnVuIGBhIHJlcGxhY2VtZW50IHdyaXR0ZW4gZHVyaW5nIGZpbGUgdmFsaWRhdGlvbiBpcyBub3QgZGVsZXRlZGAoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YWwgb3JpZ2luYWwgPSBpbWFnZSgxKQogICAgICAgIGRiLmFpR2VuZXJhdGVkSW1hZ2VEYW8uaW5zZXJ0KG9yaWdpbmFsKQogICAgICAgIHZhbCByZXN1bHQgPSBBaUJvb2tJbWFnZVByZXZpZXdMb2FkZXIubG9hZChkYi5haUdlbmVyYXRlZEltYWdlRGFvLCAiYm9vayIpIHsKICAgICAgICAgICAgZGIuYWlHZW5lcmF0ZWRJbWFnZURhby5pbnNlcnQob3JpZ2luYWwuY29weShsb2NhbFBhdGggPSAiL3JlcGxhY2VtZW50IikpCiAgICAgICAgICAgIGZhbHNlCiAgICAgICAgfQogICAgICAgIGFzc2VydEVxdWFscygxLCByZXN1bHQuY291bnQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIvcmVwbGFjZW1lbnQiLCBkYi5haUdlbmVyYXRlZEltYWdlRGFvLmdldChvcmlnaW5hbC5pZCk/LmxvY2FsUGF0aCkKICAgICAgICB2YWwgcmVmcmVzaGVkID0gQWlCb29rSW1hZ2VQcmV2aWV3TG9hZGVyLmxvYWQoZGIuYWlHZW5lcmF0ZWRJbWFnZURhbywgImJvb2siKSB7IHRydWUgfQogICAgICAgIGFzc2VydEVxdWFscygiL3JlcGxhY2VtZW50IiwgcmVmcmVzaGVkLmltYWdlcy5zaW5nbGUoKS5sb2NhbFBhdGgpCiAgICB9CgogICAgQFRlc3QgZnVuIGBhbiBlbXB0eSBvciBlbnRpcmVseSBtaXNzaW5nIGdhbGxlcnkgdGVybWluYXRlcyB3aXRoIGFuIGVtcHR5IHByZXZpZXdgKCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIEFpQm9va0ltYWdlUHJldmlld0xvYWRlci5sb2FkKGRiLmFpR2VuZXJhdGVkSW1hZ2VEYW8sICJib29rIikgeyB0cnVlIH0uY291bnQpCiAgICAgICAgcmVwZWF0KDI1KSB7IGRiLmFpR2VuZXJhdGVkSW1hZ2VEYW8uaW5zZXJ0KGltYWdlKGl0KSkgfQogICAgICAgIHZhbCByZXN1bHQgPSBBaUJvb2tJbWFnZVByZXZpZXdMb2FkZXIubG9hZChkYi5haUdlbmVyYXRlZEltYWdlRGFvLCAiYm9vayIpIHsgZmFsc2UgfQogICAgICAgIGFzc2VydEVxdWFscygwLCByZXN1bHQuY291bnQpCiAgICAgICAgYXNzZXJ0VHJ1ZShyZXN1bHQuaW1hZ2VzLmlzRW1wdHkoKSkKICAgIH0KfQo=
+package io.legado.app.help.ai
+
+import android.app.Application
+import androidx.room.Room
+import io.legado.app.data.AppDatabase
+import io.legado.app.data.entities.AiGeneratedImage
+import kotlinx.coroutines.runBlocking
+import org.junit.After
+import org.junit.Before
+import org.junit.Assert.*
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
+import org.robolectric.annotation.Config
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [28], application = Application::class, manifest = Config.NONE)
+class AiBookImagePreviewLoaderTest {
+    private lateinit var db: AppDatabase
+
+    @Before fun setUp() {
+        db = Room.inMemoryDatabaseBuilder(RuntimeEnvironment.getApplication(), AppDatabase::class.java)
+            .allowMainThreadQueries().build()
+    }
+    @After fun tearDown() { db.close() }
+
+    private fun image(index: Int, book: String = "book") = AiGeneratedImage(
+        id = "$book-$index", name = "Image $index", prompt = "Long prompt".repeat(100),
+        providerId = "provider", providerName = "Provider", model = "model",
+        localPath = "/images/$index", bookKey = book, createdAt = index.toLong()
+    )
+
+    @Test fun `large galleries count all rows but inspect only twelve files`() = runBlocking {
+        db.runInTransaction { repeat(1000) { db.aiGeneratedImageDao.insert(image(it)) } }
+        db.aiGeneratedImageDao.insert(image(2000, "other"))
+        val checked = mutableListOf<String>()
+        val result = AiBookImagePreviewLoader.load(db.aiGeneratedImageDao, "book") {
+            checked += it
+            true
+        }
+        assertEquals(1000, result.count)
+        assertEquals(12, checked.size)
+        assertEquals((999 downTo 988).map { "book-$it" }, result.images.map { it.id })
+    }
+
+    @Test fun `missing previews are removed and backfilled without leaving empty slots`() = runBlocking {
+        repeat(30) { db.aiGeneratedImageDao.insert(image(it)) }
+        val result = AiBookImagePreviewLoader.load(db.aiGeneratedImageDao, "book") {
+            it.substringAfterLast('/').toInt() < 27
+        }
+        assertEquals(27, result.count)
+        assertEquals((26 downTo 15).map { "book-$it" }, result.images.map { it.id })
+    }
+
+    @Test fun `a replacement written during file validation is not deleted`() = runBlocking {
+        val original = image(1)
+        db.aiGeneratedImageDao.insert(original)
+        val result = AiBookImagePreviewLoader.load(db.aiGeneratedImageDao, "book") {
+            db.aiGeneratedImageDao.insert(original.copy(localPath = "/replacement"))
+            false
+        }
+        assertEquals(1, result.count)
+        assertEquals("/replacement", db.aiGeneratedImageDao.get(original.id)?.localPath)
+        val refreshed = AiBookImagePreviewLoader.load(db.aiGeneratedImageDao, "book") { true }
+        assertEquals("/replacement", refreshed.images.single().localPath)
+    }
+
+    @Test fun `an empty or entirely missing gallery terminates with an empty preview`() = runBlocking {
+        assertEquals(0, AiBookImagePreviewLoader.load(db.aiGeneratedImageDao, "book") { true }.count)
+        repeat(25) { db.aiGeneratedImageDao.insert(image(it)) }
+        val result = AiBookImagePreviewLoader.load(db.aiGeneratedImageDao, "book") { false }
+        assertEquals(0, result.count)
+        assertTrue(result.images.isEmpty())
+    }
+}

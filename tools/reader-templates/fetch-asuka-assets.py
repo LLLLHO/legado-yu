@@ -1,1 +1,47 @@
-IiIiRmV0Y2ggYXR0cmlidXRlZCwgcGlubmVkIGFuaW1lIHJlZmVyZW5jZSBmcmFtZXMgYW5kIHRoZSBPRkwgZGlzcGxheSBmb250LiIiIgppbXBvcnQgaGFzaGxpYgppbXBvcnQganNvbgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHVybGxpYi5yZXF1ZXN0CgpIRVJFID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudApBU1NFVFMgPSBIRVJFIC8gJ2FzdWthJyAvICdhc3NldHMnClNPVVJDRVMgPSAoCiAgICAoJ2FzdWthLW9wZW5pbmcuanBnJywgJ2h0dHBzOi8vd2lraS5ldmFnZWVrcy5vcmcvaW1hZ2VzL2UvZWYvT1BfQzA1N19hc3VrYS5qcGcnLAogICAgICcwNzk1Mjk0NDA2OTEwZTBiZTI4ZTBiZWZlNjk1MjI3YzY4ZmZlMTViYTZiYmY0ZGFhNGFmM2YxOTE0NTA2OTRlJyksCiAgICAoJ2FzdWthLXVuaXQwMi5wbmcnLCAnaHR0cHM6Ly93aWtpLmV2YWdlZWtzLm9yZy9pbWFnZXMvMC8wYS8yLjIyX0FzdWthLU5pZ291a2kucG5nJywKICAgICAnOTllYjlhMWZjOWYxMjEyNzgzNmU2ZjE5YjYwZGZjNzhhYTUzM2JlYzk1YTI4NGFkNTI4MDVmYzdiOWRlNjZkZScpLAogICAgKCdCYXJsb3dDb25kZW5zZWQtQm9sZC50dGYnLCAnaHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL2dvb2dsZS9mb250cy9tYWluL29mbC9iYXJsb3djb25kZW5zZWQvQmFybG93Q29uZGVuc2VkLUJvbGQudHRmJywKICAgICAnZTQ3NjU2MmVjOWMxZTE2Y2YxNjQ3NTg5NWI1MTFmMDhjODA0ZjQzOGNjOWE5ZjgwYTQ0ZWE1MGEwZWViNWI2NScpLAogICAgKCdCYXJsb3dDb25kZW5zZWQtT0ZMLnR4dCcsICdodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vZ29vZ2xlL2ZvbnRzL21haW4vb2ZsL2Jhcmxvd2NvbmRlbnNlZC9PRkwudHh0JywKICAgICAnMTg2ZDc1MGViNDk2YTRjMTdhNzYzODVmODJiZTZhZWEyYWMxY2YyZGUwNzRhODExZDYzNzg2Y2YzNzRlYTczZicpLAopCgoKZGVmIG1haW4oKToKICAgIEFTU0VUUy5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICByZWNvcmRzID0gW10KICAgIGZvciBuYW1lLCB1cmwsIGV4cGVjdGVkIGluIFNPVVJDRVM6CiAgICAgICAgcmVxdWVzdCA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QodXJsLCBoZWFkZXJzPXsnVXNlci1BZ2VudCc6ICdMZWdhZG8tcHJpdmF0ZS1yZWFkZXItdGhlbWUvMS4wJ30pCiAgICAgICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcXVlc3QsIHRpbWVvdXQ9NDUpIGFzIHJlc3BvbnNlOgogICAgICAgICAgICBkYXRhID0gcmVzcG9uc2UucmVhZCgxMiAqIDEwMjQgKiAxMDI0ICsgMSkKICAgICAgICBhc3NlcnQgbGVuKGRhdGEpIDw9IDEyICogMTAyNCAqIDEwMjQsIG5hbWUKICAgICAgICBkaWdlc3QgPSBoYXNobGliLnNoYTI1NihkYXRhKS5oZXhkaWdlc3QoKQogICAgICAgIGFzc2VydCBleHBlY3RlZCBpcyBOb25lIG9yIGRpZ2VzdCA9PSBleHBlY3RlZCwgbmFtZQogICAgICAgIGRlc3RpbmF0aW9uID0gQVNTRVRTIC8gbmFtZQogICAgICAgIGlmIGRlc3RpbmF0aW9uLmV4aXN0cygpOgogICAgICAgICAgICBhc3NlcnQgZGVzdGluYXRpb24ucmVhZF9ieXRlcygpID09IGRhdGEsICdQcmVzZXJ2ZSByZXZpZXdlZCBhc3NldHM6ICcgKyBuYW1lCiAgICAgICAgZWxzZToKICAgICAgICAgICAgZGVzdGluYXRpb24ud3JpdGVfYnl0ZXMoZGF0YSkKICAgICAgICByZWNvcmRzLmFwcGVuZChkaWN0KGZpbGU9bmFtZSwgdXJsPXVybCwgc2hhMjU2PWRpZ2VzdCwgYnl0ZXM9bGVuKGRhdGEpKSkKICAgIG1hbmlmZXN0ID0gQVNTRVRTLnBhcmVudCAvICdzb3VyY2VzLmpzb24nCiAgICBkYXRhID0ganNvbi5kdW1wcyhyZWNvcmRzLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKSArICdcbicKICAgIGlmIG1hbmlmZXN0LmV4aXN0cygpOgogICAgICAgIGFzc2VydCBtYW5pZmVzdC5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0Zi04JykgPT0gZGF0YQogICAgZWxzZToKICAgICAgICBtYW5pZmVzdC53cml0ZV90ZXh0KGRhdGEsIGVuY29kaW5nPSd1dGYtOCcpCiAgICBwcmludChqc29uLmR1bXBzKHJlY29yZHMsIGluZGVudD0yKSkKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+"""Fetch attributed, pinned anime reference frames and the OFL display font."""
+import hashlib
+import json
+from pathlib import Path
+import urllib.request
+
+HERE = Path(__file__).resolve().parent
+ASSETS = HERE / 'asuka' / 'assets'
+SOURCES = (
+    ('asuka-opening.jpg', 'https://wiki.evageeks.org/images/e/ef/OP_C057_asuka.jpg',
+     '0795294406910e0be28e0befe695227c68ffe15ba6bbf4daa4af3f191450694e'),
+    ('asuka-unit02.png', 'https://wiki.evageeks.org/images/0/0a/2.22_Asuka-Nigouki.png',
+     '99eb9a1fc9f12127836e6f19b60dfc78aa533bec95a284ad52805fc7b9de66de'),
+    ('BarlowCondensed-Bold.ttf', 'https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/BarlowCondensed-Bold.ttf',
+     'e476562ec9c1e16cf16475895b511f08c804f438cc9a9f80a44ea50a0eeb5b65'),
+    ('BarlowCondensed-OFL.txt', 'https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/OFL.txt',
+     '186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f'),
+)
+
+
+def main():
+    ASSETS.mkdir(parents=True, exist_ok=True)
+    records = []
+    for name, url, expected in SOURCES:
+        request = urllib.request.Request(url, headers={'User-Agent': 'Legado-private-reader-theme/1.0'})
+        with urllib.request.urlopen(request, timeout=45) as response:
+            data = response.read(12 * 1024 * 1024 + 1)
+        assert len(data) <= 12 * 1024 * 1024, name
+        digest = hashlib.sha256(data).hexdigest()
+        assert expected is None or digest == expected, name
+        destination = ASSETS / name
+        if destination.exists():
+            assert destination.read_bytes() == data, 'Preserve reviewed assets: ' + name
+        else:
+            destination.write_bytes(data)
+        records.append(dict(file=name, url=url, sha256=digest, bytes=len(data)))
+    manifest = ASSETS.parent / 'sources.json'
+    data = json.dumps(records, ensure_ascii=False, indent=2) + '\n'
+    if manifest.exists():
+        assert manifest.read_text(encoding='utf-8') == data
+    else:
+        manifest.write_text(data, encoding='utf-8')
+    print(json.dumps(records, indent=2))
+
+
+if __name__ == '__main__':
+    main()

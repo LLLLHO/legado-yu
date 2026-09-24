@@ -1,1 +1,401 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5CdWlsZENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBQYXR0ZXJuCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuKgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suaXNXZWJGaWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29yb3V0aW5lLkNvbXBvc2l0ZUNvcm91dGluZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLnNvdXJjZS5zb3J0VXJscwppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5yc3MuUnNzCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLndlYkJvb2suV2ViQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5IdG1sRm9ybWF0dGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLk5ldHdvcmtVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc0Fic1VybAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zdGFja1RyYWNlU3RyCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGphdmEudGV4dC5TaW1wbGVEYXRlRm9ybWF0CmltcG9ydCBqYXZhLnV0aWwuKgoKb2JqZWN0IERlYnVnIHsKICAgIHZhciBjYWxsYmFjazogQ2FsbGJhY2s/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgZGVidWdTb3VyY2U6IFN0cmluZz8gPSBudWxsCiAgICBwcml2YXRlIHZhbCB0YXNrczogQ29tcG9zaXRlQ29yb3V0aW5lID0gQ29tcG9zaXRlQ29yb3V0aW5lKCkKICAgIHZhbCBkZWJ1Z01lc3NhZ2VNYXAgPSBIYXNoTWFwPFN0cmluZywgU3RyaW5nPigpCiAgICBwcml2YXRlIHZhbCBkZWJ1Z1RpbWVNYXAgPSBIYXNoTWFwPFN0cmluZywgTG9uZz4oKQogICAgdmFyIGlzQ2hlY2tpbmc6IEJvb2xlYW4gPSBmYWxzZQoKICAgIEBTdXBwcmVzc0xpbnQoIkNvbnN0YW50TG9jYWxlIikKICAgIHByaXZhdGUgdmFsIGRlYnVnVGltZUZvcm1hdCA9IFNpbXBsZURhdGVGb3JtYXQoIlttbTpzcy5TU1NdIiwgTG9jYWxlLmdldERlZmF1bHQoKSkKICAgIHByaXZhdGUgdmFyIHN0YXJ0VGltZTogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGxvZygKICAgICAgICBzb3VyY2VVcmw6IFN0cmluZz8sCiAgICAgICAgbXNnOiBTdHJpbmcgPSAiIiwKICAgICAgICBwcmludDogQm9vbGVhbiA9IHRydWUsCiAgICAgICAgaXNIdG1sOiBCb29sZWFuID0gZmFsc2UsCiAgICAgICAgc2hvd1RpbWU6IEJvb2xlYW4gPSB0cnVlLAogICAgICAgIHN0YXRlOiBJbnQgPSAxCiAgICApIHsKICAgICAgICBpZiAoQnVpbGRDb25maWcuREVCVUcpIHsKICAgICAgICAgICAgTG9nLmQoInNvdXJjZURlYnVnIiwgbXNnKQogICAgICAgIH0KICAgICAgICAvL+iwg+ivleS/oeaBr+Wni+e7iOimgeaJp+ihjAogICAgICAgIGNhbGxiYWNrPy5sZXQgewogICAgICAgICAgICBpZiAoKGRlYnVnU291cmNlICE9IHNvdXJjZVVybCB8fCAhcHJpbnQpKSByZXR1cm4KICAgICAgICAgICAgdmFyIHByaW50TXNnID0gbXNnCiAgICAgICAgICAgIGlmIChpc0h0bWwpIHsKICAgICAgICAgICAgICAgIHByaW50TXNnID0gSHRtbEZvcm1hdHRlci5mb3JtYXQobXNnKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChzaG93VGltZSkgewogICAgICAgICAgICAgICAgdmFsIHRpbWUgPSBkZWJ1Z1RpbWVGb3JtYXQuZm9ybWF0KERhdGUoU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkgLSBzdGFydFRpbWUpKQogICAgICAgICAgICAgICAgcHJpbnRNc2cgPSAiJHRpbWUgJHByaW50TXNnIgogICAgICAgICAgICB9CiAgICAgICAgICAgIGl0LnByaW50TG9nKHN0YXRlLCBwcmludE1zZykKICAgICAgICB9CiAgICAgICAgaWYgKGlzQ2hlY2tpbmcgJiYgc291cmNlVXJsICE9IG51bGwgJiYgKG1zZykubGVuZ3RoIDwgMzApIHsKICAgICAgICAgICAgdmFyIHByaW50TXNnID0gbXNnCiAgICAgICAgICAgIGlmIChpc0h0bWwpIHsKICAgICAgICAgICAgICAgIHByaW50TXNnID0gSHRtbEZvcm1hdHRlci5mb3JtYXQobXNnKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChzaG93VGltZSAmJiBkZWJ1Z1RpbWVNYXBbc291cmNlVXJsXSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICB2YWwgdGltZSA9CiAgICAgICAgICAgICAgICAgICAgZGVidWdUaW1lRm9ybWF0LmZvcm1hdChEYXRlKFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpIC0gZGVidWdUaW1lTWFwW3NvdXJjZVVybF0hISkpCiAgICAgICAgICAgICAgICBwcmludE1zZyA9IHByaW50TXNnLnJlcGxhY2UoQXBwUGF0dGVybi5kZWJ1Z01lc3NhZ2VTeW1ib2xSZWdleCwgIiIpCgogICAgICAgICAgICAgICAgZGVidWdNZXNzYWdlTWFwW3NvdXJjZVVybF0gPSAiJHRpbWUgJHByaW50TXNnIgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBsb2cobXNnOiBTdHJpbmc/KSB7CiAgICAgICAgbG9nKGRlYnVnU291cmNlLCBtc2cgPzogIiIsIHRydWUpCiAgICB9CgogICAgZnVuIGNhbmNlbERlYnVnKGRlc3Ryb3k6IEJvb2xlYW4gPSBmYWxzZSkgewogICAgICAgIHRhc2tzLmNsZWFyKCkKCiAgICAgICAgaWYgKGRlc3Ryb3kpIHsKICAgICAgICAgICAgZGVidWdTb3VyY2UgPSBudWxsCiAgICAgICAgICAgIGNhbGxiYWNrID0gbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biA8VD4gd2l0aERlYnVnU291cmNlKHNvdXJjZVVybDogU3RyaW5nPywgY2FsbGJhY2s6IENhbGxiYWNrPywgYmxvY2s6IHN1c3BlbmQgKCkgLT4gVCk6IFQgewogICAgICAgIHZhbCBvbGRTb3VyY2UgPSBkZWJ1Z1NvdXJjZQogICAgICAgIHZhbCBvbGRDYWxsYmFjayA9IHRoaXMuY2FsbGJhY2sKICAgICAgICBkZWJ1Z1NvdXJjZSA9IHNvdXJjZVVybAogICAgICAgIHRoaXMuY2FsbGJhY2sgPSBjYWxsYmFjawogICAgICAgIHN0YXJ0VGltZSA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgIGJsb2NrKCkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBkZWJ1Z1NvdXJjZSA9IG9sZFNvdXJjZQogICAgICAgICAgICB0aGlzLmNhbGxiYWNrID0gb2xkQ2FsbGJhY2sKICAgICAgICB9CiAgICB9CgogICAgZnVuIHN0YXJ0Q2hlY2tpbmcoc291cmNlOiBCb29rU291cmNlKSB7CiAgICAgICAgaXNDaGVja2luZyA9IHRydWUKICAgICAgICBkZWJ1Z1RpbWVNYXBbc291cmNlLmJvb2tTb3VyY2VVcmxdID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICBkZWJ1Z01lc3NhZ2VNYXBbc291cmNlLmJvb2tTb3VyY2VVcmxdID0gIiR7ZGVidWdUaW1lRm9ybWF0LmZvcm1hdChEYXRlKDApKX0g5byA5aeL5qCh6aqMIgogICAgfQoKICAgIGZ1biBmaW5pc2hDaGVja2luZygpIHsKICAgICAgICBpc0NoZWNraW5nID0gZmFsc2UKICAgIH0KCiAgICBmdW4gY2xlYXJDaGVja2luZ0NhY2hlKCkgewogICAgICAgIGRlYnVnTWVzc2FnZU1hcC5jbGVhcigpCiAgICAgICAgZGVidWdUaW1lTWFwLmNsZWFyKCkKICAgIH0KCiAgICBmdW4gZ2V0UmVzcG9uZFRpbWUoc291cmNlVXJsOiBTdHJpbmcpOiBMb25nIHsKICAgICAgICByZXR1cm4gZGVidWdUaW1lTWFwW3NvdXJjZVVybF0gPzogQ2hlY2tTb3VyY2UudGltZW91dAogICAgfQoKICAgIGZ1biB1cGRhdGVGaW5hbE1lc3NhZ2Uoc291cmNlVXJsOiBTdHJpbmcsIHN0YXRlOiBTdHJpbmcpIHsKICAgICAgICBpZiAoZGVidWdUaW1lTWFwW3NvdXJjZVVybF0gIT0gbnVsbCAmJiBkZWJ1Z01lc3NhZ2VNYXBbc291cmNlVXJsXSAhPSBudWxsKSB7CiAgICAgICAgICAgIHZhbCBzcGVuZGluZ1RpbWUgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSAtIGRlYnVnVGltZU1hcFtzb3VyY2VVcmxdISEKICAgICAgICAgICAgZGVidWdUaW1lTWFwW3NvdXJjZVVybF0gPQogICAgICAgICAgICAgICAgaWYgKHN0YXRlID09ICLmoKHpqozmiJDlip8iKSBzcGVuZGluZ1RpbWUgZWxzZSBDaGVja1NvdXJjZS50aW1lb3V0ICsgc3BlbmRpbmdUaW1lCiAgICAgICAgICAgIHZhbCBwcmludFRpbWUgPSBkZWJ1Z1RpbWVGb3JtYXQuZm9ybWF0KERhdGUoc3BlbmRpbmdUaW1lKSkKICAgICAgICAgICAgZGVidWdNZXNzYWdlTWFwW3NvdXJjZVVybF0gPSAiJHByaW50VGltZSAkc3RhdGUiCiAgICAgICAgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIHN0YXJ0RGVidWcoc2NvcGU6IENvcm91dGluZVNjb3BlLCByc3NTb3VyY2U6IFJzc1NvdXJjZSkgewogICAgICAgIGNhbmNlbERlYnVnKCkKICAgICAgICBkZWJ1Z1NvdXJjZSA9IHJzc1NvdXJjZS5zb3VyY2VVcmwKICAgICAgICBsb2coZGVidWdTb3VyY2UsICLvuL7lvIDlp4vop6PmnpAiKQogICAgICAgIHZhbCBzb3J0ID0gcnNzU291cmNlLnNvcnRVcmxzKCkuZmlyc3QoKQogICAgICAgIFJzcy5nZXRBcnRpY2xlcyhzY29wZSwgc29ydC5maXJzdCwgc29ydC5zZWNvbmQsIHJzc1NvdXJjZSwgMSkKICAgICAgICAgICAgLm9uU3VjY2VzcyB7CiAgICAgICAgICAgICAgICBpZiAoaXQuZmlyc3QuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi4oeS5YiX6KGo6aG16Kej5p6Q5oiQ5Yqf77yM5Li656m6IikKICAgICAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLvuL3op6PmnpDlrozmiJAiLCBzdGF0ZSA9IDEwMDApCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHZhbCBydWxlQ29udGVudCA9IHJzc1NvdXJjZS5ydWxlQ29udGVudAogICAgICAgICAgICAgICAgICAgIGlmICghcnNzU291cmNlLnJ1bGVBcnRpY2xlcy5pc051bGxPckJsYW5rKCkgJiYgcnNzU291cmNlLnJ1bGVEZXNjcmlwdGlvbi5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi77i95YiX6KGo6aG16Kej5p6Q5a6M5oiQIikKICAgICAgICAgICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCBzaG93VGltZSA9IGZhbHNlKQogICAgICAgICAgICAgICAgICAgICAgICBpZiAocnVsZUNvbnRlbnQuaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLih5LlhoXlrrnop4TliJnkuLrnqbrvvIzpu5jorqTojrflj5bmlbTkuKrnvZHpobUiLCBzdGF0ZSA9IDEwMDApCiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByc3NDb250ZW50RGVidWcoc2NvcGUsIGl0LmZpcnN0WzBdLCBydWxlQ29udGVudCwgcnNzU291cmNlKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi4oeS5a2Y5Zyo5o+P6L+w6KeE5YiZ77yM5LiN6Kej5p6Q5YaF5a656aG1IikKICAgICAgICAgICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi77i96Kej5p6Q5a6M5oiQIiwgc3RhdGUgPSAxMDAwKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAub25FcnJvciB7CiAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsIGl0LnN0YWNrVHJhY2VTdHIsIHN0YXRlID0gLTEpCiAgICAgICAgICAgIH0KICAgIH0KCiAgICBmdW4gc3RhcnREZWJ1ZyhzY29wZTogQ29yb3V0aW5lU2NvcGUsIHJzc1NvdXJjZTogUnNzU291cmNlLCBrZXk6IFN0cmluZykgewogICAgICAgIGNhbmNlbERlYnVnKCkKICAgICAgICBkZWJ1Z1NvdXJjZSA9IHJzc1NvdXJjZS5zb3VyY2VVcmwKICAgICAgICBzdGFydFRpbWUgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgICAgIHdoZW4gewogICAgICAgICAgICBrZXkuY29udGFpbnMoIjo6IikgLT4gewogICAgICAgICAgICAgICAgdmFsIG5hbWUgPSBrZXkuc3Vic3RyaW5nQmVmb3JlKCI6OiIpCiAgICAgICAgICAgICAgICB2YWwgdXJsID0ga2V5LnN1YnN0cmluZ0FmdGVyKCI6OiIpCiAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLih5LlvIDlp4vorr/pl67liIbnsbvpobU6JHVybCIpCiAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLvuL7lvIDlp4vop6PmnpDliIbnsbvpobUiKQogICAgICAgICAgICAgICAgc29ydERlYnVnKHNjb3BlLCByc3NTb3VyY2UsIG5hbWUsIHVybCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAga2V5LmlzQWJzVXJsKCkgLT4gewogICAgICAgICAgICAgICAgdmFsIHJ1bGVDb250ZW50ID0gcnNzU291cmNlLnJ1bGVDb250ZW50CiAgICAgICAgICAgICAgICBpZiAoIXJzc1NvdXJjZS5ydWxlQXJ0aWNsZXMuaXNOdWxsT3JCbGFuaygpICYmIHJzc1NvdXJjZS5ydWxlRGVzY3JpcHRpb24uaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKHJ1bGVDb250ZW50LmlzTnVsbE9yRW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLih5LlhoXlrrnop4TliJnkuLrnqbrvvIzpu5jorqTojrflj5bmlbTkuKrnvZHpobUiLCBzdGF0ZSA9IDEwMDApCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHJzc0FydGljbGUgPSBSc3NBcnRpY2xlKCkKICAgICAgICAgICAgICAgICAgICAgICAgcnNzQXJ0aWNsZS5vcmlnaW4gPSByc3NTb3VyY2Uuc291cmNlVXJsCiAgICAgICAgICAgICAgICAgICAgICAgIHJzc0FydGljbGUubGluayA9IGtleQogICAgICAgICAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLih5LlvIDlp4vorr/pl67lhoXlrrnpobU6JGtleSIpCiAgICAgICAgICAgICAgICAgICAgICAgIHJzc0NvbnRlbnREZWJ1ZyhzY29wZSwgcnNzQXJ0aWNsZSwgcnVsZUNvbnRlbnQsIHJzc1NvdXJjZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGxvZyhkZWJ1Z1NvdXJjZSwgIuKHkuWtmOWcqOaPj+i/sOinhOWIme+8jOS4jeino+aekOWGheWuuemhtSIpCiAgICAgICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi77i96Kej5p6Q5a6M5oiQIiwgc3RhdGUgPSAxMDAwKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgIHZhbCBzZWFyY2hVcmwgPSByc3NTb3VyY2Uuc2VhcmNoVXJsCiAgICAgICAgICAgICAgICBpZiAoc2VhcmNoVXJsLmlzTnVsbE9yRW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgIGxvZyhkZWJ1Z1NvdXJjZSwgIuKHkuaQnOe0olVSTOS4uuepuiIsIHN0YXRlID0gLTEpCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLih5LlvIDlp4vmkJzntKLlhbPplK7lrZc6JGtleSIpCiAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLvuL7lvIDlp4vop6PmnpDmkJzntKLpobUiKQogICAgICAgICAgICAgICAgc29ydERlYnVnKHNjb3BlLCByc3NTb3VyY2UsICLmkJzntKIiLCBzZWFyY2hVcmwsIGtleSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzb3J0RGVidWcoc2NvcGU6IENvcm91dGluZVNjb3BlLCByc3NTb3VyY2U6IFJzc1NvdXJjZSwgbmFtZTogU3RyaW5nLCB1cmw6IFN0cmluZywga2V5OiBTdHJpbmc/ID0gbnVsbCkgewogICAgICAgIFJzcy5nZXRBcnRpY2xlcyhzY29wZSwgbmFtZSwgdXJsLCByc3NTb3VyY2UsIDEsIGtleSkKICAgICAgICAgICAgLm9uU3VjY2VzcyB7CiAgICAgICAgICAgICAgICBpZiAoaXQuZmlyc3QuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi4oeS5YiX6KGo6aG16Kej5p6Q5oiQ5Yqf77yM5Li656m6IikKICAgICAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLvuL3op6PmnpDlrozmiJAiLCBzdGF0ZSA9IDEwMDApCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHZhbCBydWxlQ29udGVudCA9IHJzc1NvdXJjZS5ydWxlQ29udGVudAogICAgICAgICAgICAgICAgICAgIGlmICghcnNzU291cmNlLnJ1bGVBcnRpY2xlcy5pc051bGxPckJsYW5rKCkgJiYgcnNzU291cmNlLnJ1bGVEZXNjcmlwdGlvbi5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi77i95YiX6KGo6aG16Kej5p6Q5a6M5oiQIikKICAgICAgICAgICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCBzaG93VGltZSA9IGZhbHNlKQogICAgICAgICAgICAgICAgICAgICAgICBpZiAocnVsZUNvbnRlbnQuaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLih5LlhoXlrrnop4TliJnkuLrnqbrvvIzpu5jorqTojrflj5bmlbTkuKrnvZHpobUiLCBzdGF0ZSA9IDEwMDApCiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByc3NDb250ZW50RGVidWcoc2NvcGUsIGl0LmZpcnN0WzBdLCBydWxlQ29udGVudCwgcnNzU291cmNlKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi4oeS5a2Y5Zyo5o+P6L+w6KeE5YiZ77yM5LiN6Kej5p6Q5YaF5a656aG1IikKICAgICAgICAgICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi77i96Kej5p6Q5a6M5oiQIiwgc3RhdGUgPSAxMDAwKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAub25FcnJvciB7CiAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsIGl0LnN0YWNrVHJhY2VTdHIsIHN0YXRlID0gLTEpCiAgICAgICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByc3NDb250ZW50RGVidWcoCiAgICAgICAgc2NvcGU6IENvcm91dGluZVNjb3BlLAogICAgICAgIHJzc0FydGljbGU6IFJzc0FydGljbGUsCiAgICAgICAgcnVsZUNvbnRlbnQ6IFN0cmluZywKICAgICAgICByc3NTb3VyY2U6IFJzc1NvdXJjZQogICAgKSB7CiAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi77i+5byA5aeL6Kej5p6Q5YaF5a656aG1IikKICAgICAgICBSc3MuZ2V0Q29udGVudChzY29wZSwgcnNzQXJ0aWNsZSwgcnVsZUNvbnRlbnQsIHJzc1NvdXJjZSkKICAgICAgICAgICAgLm9uU3VjY2VzcyB7CiAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsIGl0KQogICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi77i95YaF5a656aG16Kej5p6Q5a6M5oiQIiwgc3RhdGUgPSAxMDAwKQogICAgICAgICAgICB9CiAgICAgICAgICAgIC5vbkVycm9yIHsKICAgICAgICAgICAgICAgIGxvZyhkZWJ1Z1NvdXJjZSwgaXQuc3RhY2tUcmFjZVN0ciwgc3RhdGUgPSAtMSkKICAgICAgICAgICAgfQogICAgfQoKICAgIGZ1biBzdGFydERlYnVnKHNjb3BlOiBDb3JvdXRpbmVTY29wZSwgYm9va1NvdXJjZTogQm9va1NvdXJjZSwga2V5OiBTdHJpbmcpIHsKICAgICAgICBjYW5jZWxEZWJ1ZygpCiAgICAgICAgZGVidWdTb3VyY2UgPSBib29rU291cmNlLmJvb2tTb3VyY2VVcmwKICAgICAgICBzdGFydFRpbWUgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgICAgIHdoZW4gewogICAgICAgICAgICBrZXkuaXNBYnNVcmwoKSAtPiB7CiAgICAgICAgICAgICAgICB2YWwgYm9vayA9IEJvb2soKQogICAgICAgICAgICAgICAgYm9vay5vcmlnaW4gPSBib29rU291cmNlLmJvb2tTb3VyY2VVcmwKICAgICAgICAgICAgICAgIGJvb2suYm9va1VybCA9IGtleQogICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi4oeS5byA5aeL6K6/6Zeu6K+m5oOF6aG1OiRrZXkiKQogICAgICAgICAgICAgICAgaW5mb0RlYnVnKHNjb3BlLCBib29rU291cmNlLCBib29rKQogICAgICAgICAgICB9CgogICAgICAgICAgICBrZXkuY29udGFpbnMoIjo6IikgLT4gewogICAgICAgICAgICAgICAgdmFsIHVybCA9IGtleS5zdWJzdHJpbmdBZnRlcigiOjoiKQogICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi4oeS5byA5aeL6K6/6Zeu5Y+R546w6aG1OiR1cmwiKQogICAgICAgICAgICAgICAgZXhwbG9yZURlYnVnKHNjb3BlLCBib29rU291cmNlLCB1cmwpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGtleS5zdGFydHNXaXRoKCIrKyIpIC0+IHsKICAgICAgICAgICAgICAgIHZhbCB1cmwgPSBrZXkuc3Vic3RyaW5nKDIpCiAgICAgICAgICAgICAgICB2YWwgYm9vayA9IEJvb2soKQogICAgICAgICAgICAgICAgYm9vay5vcmlnaW4gPSBib29rU291cmNlLmJvb2tTb3VyY2VVcmwKICAgICAgICAgICAgICAgIGJvb2sudG9jVXJsID0gdXJsCiAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLih5LlvIDlp4vorr/nm67lvZXpobU6JHVybCIpCiAgICAgICAgICAgICAgICB0b2NEZWJ1ZyhzY29wZSwgYm9va1NvdXJjZSwgYm9vaykKICAgICAgICAgICAgfQoKICAgICAgICAgICAga2V5LnN0YXJ0c1dpdGgoIi0tIikgLT4gewogICAgICAgICAgICAgICAgdmFsIHVybCA9IGtleS5zdWJzdHJpbmcoMikKICAgICAgICAgICAgICAgIHZhbCBib29rID0gQm9vaygpCiAgICAgICAgICAgICAgICBib29rLm9yaWdpbiA9IGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybAogICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi4oeS5byA5aeL6K6/5q2j5paH6aG1OiR1cmwiKQogICAgICAgICAgICAgICAgdmFsIGNoYXB0ZXIgPSBCb29rQ2hhcHRlcigpCiAgICAgICAgICAgICAgICBjaGFwdGVyLnRpdGxlID0gIuiwg+ivlSIKICAgICAgICAgICAgICAgIGNoYXB0ZXIudXJsID0gdXJsCiAgICAgICAgICAgICAgICBjb250ZW50RGVidWcoc2NvcGUsIGJvb2tTb3VyY2UsIGJvb2ssIGNoYXB0ZXIsIG51bGwpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi4oeS5byA5aeL5pCc57Si5YWz6ZSu5a2XOiRrZXkiKQogICAgICAgICAgICAgICAgc2VhcmNoRGVidWcoc2NvcGUsIGJvb2tTb3VyY2UsIGtleSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBleHBsb3JlRGVidWcoc2NvcGU6IENvcm91dGluZVNjb3BlLCBib29rU291cmNlOiBCb29rU291cmNlLCB1cmw6IFN0cmluZykgewogICAgICAgIGxvZyhkZWJ1Z1NvdXJjZSwgIu+4vuW8gOWni+ino+aekOWPkeeOsOmhtSIpCiAgICAgICAgdmFsIGV4cGxvcmUgPSBXZWJCb29rLmV4cGxvcmVCb29rKHNjb3BlLCBib29rU291cmNlLCB1cmwsIDEpCiAgICAgICAgICAgIC5vblN1Y2Nlc3MgeyBleHBsb3JlQm9va3MgLT4KICAgICAgICAgICAgICAgIGlmIChleHBsb3JlQm9va3MuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi77i95Y+R546w6aG16Kej5p6Q5a6M5oiQIikKICAgICAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsIHNob3dUaW1lID0gZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgaW5mb0RlYnVnKHNjb3BlLCBib29rU291cmNlLCBleHBsb3JlQm9va3NbMF0udG9Cb29rKCkpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGxvZyhkZWJ1Z1NvdXJjZSwgIu+4veacquiOt+WPluWIsOS5puexjSIsIHN0YXRlID0gLTEpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgLm9uRXJyb3IgewogICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCBpdC5zdGFja1RyYWNlU3RyLCBzdGF0ZSA9IC0xKQogICAgICAgICAgICB9CiAgICAgICAgdGFza3MuYWRkKGV4cGxvcmUpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2VhcmNoRGVidWcoc2NvcGU6IENvcm91dGluZVNjb3BlLCBib29rU291cmNlOiBCb29rU291cmNlLCBrZXk6IFN0cmluZykgewogICAgICAgIGxvZyhkZWJ1Z1NvdXJjZSwgIu+4vuW8gOWni+ino+aekOaQnOe0oumhtSIpCiAgICAgICAgdmFsIHNlYXJjaCA9IFdlYkJvb2suc2VhcmNoQm9vayhzY29wZSwgYm9va1NvdXJjZSwga2V5LCAxKQogICAgICAgICAgICAub25TdWNjZXNzIHsgc2VhcmNoQm9va3MgLT4KICAgICAgICAgICAgICAgIGlmIChzZWFyY2hCb29rcy5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLvuL3mkJzntKLpobXop6PmnpDlrozmiJAiKQogICAgICAgICAgICAgICAgICAgIGxvZyhkZWJ1Z1NvdXJjZSwgc2hvd1RpbWUgPSBmYWxzZSkKICAgICAgICAgICAgICAgICAgICBpbmZvRGVidWcoc2NvcGUsIGJvb2tTb3VyY2UsIHNlYXJjaEJvb2tzWzBdLnRvQm9vaygpKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLvuL3mnKrojrflj5bliLDkuabnsY0iLCBzdGF0ZSA9IC0xKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIC5vbkVycm9yIHsKICAgICAgICAgICAgICAgIGxvZyhkZWJ1Z1NvdXJjZSwgaXQuc3RhY2tUcmFjZVN0ciwgc3RhdGUgPSAtMSkKICAgICAgICAgICAgfQogICAgICAgIHRhc2tzLmFkZChzZWFyY2gpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5mb0RlYnVnKHNjb3BlOiBDb3JvdXRpbmVTY29wZSwgYm9va1NvdXJjZTogQm9va1NvdXJjZSwgYm9vazogQm9vaykgewogICAgICAgIGlmIChib29rLnRvY1VybC5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi4omh5bey6I635Y+W55uu5b2V6ZO+5o6lLOi3s+i/h+ivpuaDhemhtSIpCiAgICAgICAgICAgIGxvZyhkZWJ1Z1NvdXJjZSwgc2hvd1RpbWUgPSBmYWxzZSkKICAgICAgICAgICAgdG9jRGVidWcoc2NvcGUsIGJvb2tTb3VyY2UsIGJvb2spCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBsb2coZGVidWdTb3VyY2UsICLvuL7lvIDlp4vop6PmnpDor6bmg4XpobUiKQogICAgICAgIHZhbCBpbmZvID0gV2ViQm9vay5nZXRCb29rSW5mbyhzY29wZSwgYm9va1NvdXJjZSwgYm9vaykKICAgICAgICAgICAgLm9uU3VjY2VzcyB7CiAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLvuL3or6bmg4XpobXop6PmnpDlrozmiJAiKQogICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCBzaG93VGltZSA9IGZhbHNlKQogICAgICAgICAgICAgICAgaWYgKCFib29rLmlzV2ViRmlsZSkgewogICAgICAgICAgICAgICAgICAgIHRvY0RlYnVnKHNjb3BlLCBib29rU291cmNlLCBib29rKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsICLiiaHmlofku7bnsbvkuabmupDot7Pov4fop6PmnpDnm67lvZUiLCBzdGF0ZSA9IDEwMDApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgLm9uRXJyb3IgewogICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCBpdC5zdGFja1RyYWNlU3RyLCBzdGF0ZSA9IC0xKQogICAgICAgICAgICB9CiAgICAgICAgdGFza3MuYWRkKGluZm8pCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdG9jRGVidWcoc2NvcGU6IENvcm91dGluZVNjb3BlLCBib29rU291cmNlOiBCb29rU291cmNlLCBib29rOiBCb29rKSB7CiAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi77i+5byA5aeL6Kej5p6Q55uu5b2V6aG1IikKICAgICAgICB2YWwgY2hhcHRlckxpc3QgPSBXZWJCb29rLmdldENoYXB0ZXJMaXN0KHNjb3BlLCBib29rU291cmNlLCBib29rKQogICAgICAgICAgICAub25TdWNjZXNzIHsgY2hhcHRlcnMgLT4KICAgICAgICAgICAgICAgIGxvZyhkZWJ1Z1NvdXJjZSwgIu+4veebruW9lemhteino+aekOWujOaIkCIpCiAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsIHNob3dUaW1lID0gZmFsc2UpCiAgICAgICAgICAgICAgICB2YWwgdG9jID0gY2hhcHRlcnMuZmlsdGVyIHsgIShpdC5pc1ZvbHVtZSAmJiBpdC51cmwuc3RhcnRzV2l0aChpdC50aXRsZSkpIH0KICAgICAgICAgICAgICAgIGlmICh0b2MuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgbG9nKGRlYnVnU291cmNlLCAi4omh5rKh5pyJ5q2j5paH56ug6IqCIikKICAgICAgICAgICAgICAgICAgICByZXR1cm5Ab25TdWNjZXNzCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgbmV4dENoYXB0ZXJVcmwgPSB0b2MuZ2V0T3JOdWxsKDEpPy51cmwgPzogdG9jLmZpcnN0KCkudXJsCiAgICAgICAgICAgICAgICBjb250ZW50RGVidWcoc2NvcGUsIGJvb2tTb3VyY2UsIGJvb2ssIHRvYy5maXJzdCgpLCBuZXh0Q2hhcHRlclVybCkKICAgICAgICAgICAgfQogICAgICAgICAgICAub25FcnJvciB7CiAgICAgICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsIGl0LnN0YWNrVHJhY2VTdHIsIHN0YXRlID0gLTEpCiAgICAgICAgICAgIH0KICAgICAgICB0YXNrcy5hZGQoY2hhcHRlckxpc3QpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29udGVudERlYnVnKAogICAgICAgIHNjb3BlOiBDb3JvdXRpbmVTY29wZSwKICAgICAgICBib29rU291cmNlOiBCb29rU291cmNlLAogICAgICAgIGJvb2s6IEJvb2ssCiAgICAgICAgYm9va0NoYXB0ZXI6IEJvb2tDaGFwdGVyLAogICAgICAgIG5leHRDaGFwdGVyVXJsOiBTdHJpbmc/CiAgICApIHsKICAgICAgICBsb2coZGVidWdTb3VyY2UsICLvuL7lvIDlp4vop6PmnpDmraPmlofpobUiKQogICAgICAgIHZhbCBjb250ZW50ID0gV2ViQm9vay5nZXRDb250ZW50KAogICAgICAgICAgICBzY29wZSA9IHNjb3BlLAogICAgICAgICAgICBib29rU291cmNlID0gYm9va1NvdXJjZSwKICAgICAgICAgICAgYm9vayA9IGJvb2ssCiAgICAgICAgICAgIGJvb2tDaGFwdGVyID0gYm9va0NoYXB0ZXIsCiAgICAgICAgICAgIG5leHRDaGFwdGVyVXJsID0gbmV4dENoYXB0ZXJVcmwsCiAgICAgICAgICAgIG5lZWRTYXZlID0gZmFsc2UKICAgICAgICApLm9uU3VjY2VzcyB7CiAgICAgICAgICAgIGxvZyhkZWJ1Z1NvdXJjZSwgIu+4veato+aWh+mhteino+aekOWujOaIkCIsIHN0YXRlID0gMTAwMCkKICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICBsb2coZGVidWdTb3VyY2UsIGl0LnN0YWNrVHJhY2VTdHIsIHN0YXRlID0gLTEpCiAgICAgICAgfQogICAgICAgIHRhc2tzLmFkZChjb250ZW50KQogICAgfQoKICAgIGludGVyZmFjZSBDYWxsYmFjayB7CiAgICAgICAgZnVuIHByaW50TG9nKHN0YXRlOiBJbnQsIG1zZzogU3RyaW5nKQogICAgfQp9Cg==
+package io.legado.app.model
+
+import android.annotation.SuppressLint
+import android.util.Log
+import io.legado.app.BuildConfig
+import io.legado.app.constant.AppPattern
+import io.legado.app.data.entities.*
+import io.legado.app.help.book.isWebFile
+import io.legado.app.help.coroutine.CompositeCoroutine
+import io.legado.app.help.source.sortUrls
+import io.legado.app.model.rss.Rss
+import io.legado.app.model.webBook.WebBook
+import io.legado.app.utils.HtmlFormatter
+import io.legado.app.utils.NetworkUtils
+import io.legado.app.utils.isAbsUrl
+import io.legado.app.utils.stackTraceStr
+import kotlinx.coroutines.CoroutineScope
+import java.text.SimpleDateFormat
+import java.util.*
+
+object Debug {
+    var callback: Callback? = null
+    private var debugSource: String? = null
+    private val tasks: CompositeCoroutine = CompositeCoroutine()
+    val debugMessageMap = HashMap<String, String>()
+    private val debugTimeMap = HashMap<String, Long>()
+    var isChecking: Boolean = false
+
+    @SuppressLint("ConstantLocale")
+    private val debugTimeFormat = SimpleDateFormat("[mm:ss.SSS]", Locale.getDefault())
+    private var startTime: Long = System.currentTimeMillis()
+
+    @Synchronized
+    fun log(
+        sourceUrl: String?,
+        msg: String = "",
+        print: Boolean = true,
+        isHtml: Boolean = false,
+        showTime: Boolean = true,
+        state: Int = 1
+    ) {
+        if (BuildConfig.DEBUG) {
+            Log.d("sourceDebug", msg)
+        }
+        //调试信息始终要执行
+        callback?.let {
+            if ((debugSource != sourceUrl || !print)) return
+            var printMsg = msg
+            if (isHtml) {
+                printMsg = HtmlFormatter.format(msg)
+            }
+            if (showTime) {
+                val time = debugTimeFormat.format(Date(System.currentTimeMillis() - startTime))
+                printMsg = "$time $printMsg"
+            }
+            it.printLog(state, printMsg)
+        }
+        if (isChecking && sourceUrl != null && (msg).length < 30) {
+            var printMsg = msg
+            if (isHtml) {
+                printMsg = HtmlFormatter.format(msg)
+            }
+            if (showTime && debugTimeMap[sourceUrl] != null) {
+                val time =
+                    debugTimeFormat.format(Date(System.currentTimeMillis() - debugTimeMap[sourceUrl]!!))
+                printMsg = printMsg.replace(AppPattern.debugMessageSymbolRegex, "")
+
+                debugMessageMap[sourceUrl] = "$time $printMsg"
+            }
+        }
+    }
+
+    @Synchronized
+    fun log(msg: String?) {
+        log(debugSource, msg ?: "", true)
+    }
+
+    fun cancelDebug(destroy: Boolean = false) {
+        tasks.clear()
+
+        if (destroy) {
+            debugSource = null
+            callback = null
+        }
+    }
+
+    suspend fun <T> withDebugSource(sourceUrl: String?, callback: Callback?, block: suspend () -> T): T {
+        val oldSource = debugSource
+        val oldCallback = this.callback
+        debugSource = sourceUrl
+        this.callback = callback
+        startTime = System.currentTimeMillis()
+        return try {
+            block()
+        } finally {
+            debugSource = oldSource
+            this.callback = oldCallback
+        }
+    }
+
+    fun startChecking(source: BookSource) {
+        isChecking = true
+        debugTimeMap[source.bookSourceUrl] = System.currentTimeMillis()
+        debugMessageMap[source.bookSourceUrl] = "${debugTimeFormat.format(Date(0))} 开始校验"
+    }
+
+    fun finishChecking() {
+        isChecking = false
+    }
+
+    fun clearCheckingCache() {
+        debugMessageMap.clear()
+        debugTimeMap.clear()
+    }
+
+    fun getRespondTime(sourceUrl: String): Long {
+        return debugTimeMap[sourceUrl] ?: CheckSource.timeout
+    }
+
+    fun updateFinalMessage(sourceUrl: String, state: String) {
+        if (debugTimeMap[sourceUrl] != null && debugMessageMap[sourceUrl] != null) {
+            val spendingTime = System.currentTimeMillis() - debugTimeMap[sourceUrl]!!
+            debugTimeMap[sourceUrl] =
+                if (state == "校验成功") spendingTime else CheckSource.timeout + spendingTime
+            val printTime = debugTimeFormat.format(Date(spendingTime))
+            debugMessageMap[sourceUrl] = "$printTime $state"
+        }
+    }
+
+    suspend fun startDebug(scope: CoroutineScope, rssSource: RssSource) {
+        cancelDebug()
+        debugSource = rssSource.sourceUrl
+        log(debugSource, "︾开始解析")
+        val sort = rssSource.sortUrls().first()
+        Rss.getArticles(scope, sort.first, sort.second, rssSource, 1)
+            .onSuccess {
+                if (it.first.isEmpty()) {
+                    log(debugSource, "⇒列表页解析成功，为空")
+                    log(debugSource, "︽解析完成", state = 1000)
+                } else {
+                    val ruleContent = rssSource.ruleContent
+                    if (!rssSource.ruleArticles.isNullOrBlank() && rssSource.ruleDescription.isNullOrBlank()) {
+                        log(debugSource, "︽列表页解析完成")
+                        log(debugSource, showTime = false)
+                        if (ruleContent.isNullOrEmpty()) {
+                            log(debugSource, "⇒内容规则为空，默认获取整个网页", state = 1000)
+                        } else {
+                            rssContentDebug(scope, it.first[0], ruleContent, rssSource)
+                        }
+                    } else {
+                        log(debugSource, "⇒存在描述规则，不解析内容页")
+                        log(debugSource, "︽解析完成", state = 1000)
+                    }
+                }
+            }
+            .onError {
+                log(debugSource, it.stackTraceStr, state = -1)
+            }
+    }
+
+    fun startDebug(scope: CoroutineScope, rssSource: RssSource, key: String) {
+        cancelDebug()
+        debugSource = rssSource.sourceUrl
+        startTime = System.currentTimeMillis()
+        when {
+            key.contains("::") -> {
+                val name = key.substringBefore("::")
+                val url = key.substringAfter("::")
+                log(debugSource, "⇒开始访问分类页:$url")
+                log(debugSource, "︾开始解析分类页")
+                sortDebug(scope, rssSource, name, url)
+            }
+
+            key.isAbsUrl() -> {
+                val ruleContent = rssSource.ruleContent
+                if (!rssSource.ruleArticles.isNullOrBlank() && rssSource.ruleDescription.isNullOrBlank()) {
+                    if (ruleContent.isNullOrEmpty()) {
+                        log(debugSource, "⇒内容规则为空，默认获取整个网页", state = 1000)
+                    } else {
+                        val rssArticle = RssArticle()
+                        rssArticle.origin = rssSource.sourceUrl
+                        rssArticle.link = key
+                        log(debugSource, "⇒开始访问内容页:$key")
+                        rssContentDebug(scope, rssArticle, ruleContent, rssSource)
+                    }
+                } else {
+                    log(debugSource, "⇒存在描述规则，不解析内容页")
+                    log(debugSource, "︽解析完成", state = 1000)
+                }
+            }
+
+            else -> {
+                val searchUrl = rssSource.searchUrl
+                if (searchUrl.isNullOrEmpty()) {
+                    log(debugSource, "⇒搜索URL为空", state = -1)
+                    return
+                }
+                log(debugSource, "⇒开始搜索关键字:$key")
+                log(debugSource, "︾开始解析搜索页")
+                sortDebug(scope, rssSource, "搜索", searchUrl, key)
+            }
+        }
+    }
+
+    private fun sortDebug(scope: CoroutineScope, rssSource: RssSource, name: String, url: String, key: String? = null) {
+        Rss.getArticles(scope, name, url, rssSource, 1, key)
+            .onSuccess {
+                if (it.first.isEmpty()) {
+                    log(debugSource, "⇒列表页解析成功，为空")
+                    log(debugSource, "︽解析完成", state = 1000)
+                } else {
+                    val ruleContent = rssSource.ruleContent
+                    if (!rssSource.ruleArticles.isNullOrBlank() && rssSource.ruleDescription.isNullOrBlank()) {
+                        log(debugSource, "︽列表页解析完成")
+                        log(debugSource, showTime = false)
+                        if (ruleContent.isNullOrEmpty()) {
+                            log(debugSource, "⇒内容规则为空，默认获取整个网页", state = 1000)
+                        } else {
+                            rssContentDebug(scope, it.first[0], ruleContent, rssSource)
+                        }
+                    } else {
+                        log(debugSource, "⇒存在描述规则，不解析内容页")
+                        log(debugSource, "︽解析完成", state = 1000)
+                    }
+                }
+            }
+            .onError {
+                log(debugSource, it.stackTraceStr, state = -1)
+            }
+    }
+
+    private fun rssContentDebug(
+        scope: CoroutineScope,
+        rssArticle: RssArticle,
+        ruleContent: String,
+        rssSource: RssSource
+    ) {
+        log(debugSource, "︾开始解析内容页")
+        Rss.getContent(scope, rssArticle, ruleContent, rssSource)
+            .onSuccess {
+                log(debugSource, it)
+                log(debugSource, "︽内容页解析完成", state = 1000)
+            }
+            .onError {
+                log(debugSource, it.stackTraceStr, state = -1)
+            }
+    }
+
+    fun startDebug(scope: CoroutineScope, bookSource: BookSource, key: String) {
+        cancelDebug()
+        debugSource = bookSource.bookSourceUrl
+        startTime = System.currentTimeMillis()
+        when {
+            key.isAbsUrl() -> {
+                val book = Book()
+                book.origin = bookSource.bookSourceUrl
+                book.bookUrl = key
+                log(debugSource, "⇒开始访问详情页:$key")
+                infoDebug(scope, bookSource, book)
+            }
+
+            key.contains("::") -> {
+                val url = key.substringAfter("::")
+                log(debugSource, "⇒开始访问发现页:$url")
+                exploreDebug(scope, bookSource, url)
+            }
+
+            key.startsWith("++") -> {
+                val url = key.substring(2)
+                val book = Book()
+                book.origin = bookSource.bookSourceUrl
+                book.tocUrl = url
+                log(debugSource, "⇒开始访目录页:$url")
+                tocDebug(scope, bookSource, book)
+            }
+
+            key.startsWith("--") -> {
+                val url = key.substring(2)
+                val book = Book()
+                book.origin = bookSource.bookSourceUrl
+                log(debugSource, "⇒开始访正文页:$url")
+                val chapter = BookChapter()
+                chapter.title = "调试"
+                chapter.url = url
+                contentDebug(scope, bookSource, book, chapter, null)
+            }
+
+            else -> {
+                log(debugSource, "⇒开始搜索关键字:$key")
+                searchDebug(scope, bookSource, key)
+            }
+        }
+    }
+
+    private fun exploreDebug(scope: CoroutineScope, bookSource: BookSource, url: String) {
+        log(debugSource, "︾开始解析发现页")
+        val explore = WebBook.exploreBook(scope, bookSource, url, 1)
+            .onSuccess { exploreBooks ->
+                if (exploreBooks.isNotEmpty()) {
+                    log(debugSource, "︽发现页解析完成")
+                    log(debugSource, showTime = false)
+                    infoDebug(scope, bookSource, exploreBooks[0].toBook())
+                } else {
+                    log(debugSource, "︽未获取到书籍", state = -1)
+                }
+            }
+            .onError {
+                log(debugSource, it.stackTraceStr, state = -1)
+            }
+        tasks.add(explore)
+    }
+
+    private fun searchDebug(scope: CoroutineScope, bookSource: BookSource, key: String) {
+        log(debugSource, "︾开始解析搜索页")
+        val search = WebBook.searchBook(scope, bookSource, key, 1)
+            .onSuccess { searchBooks ->
+                if (searchBooks.isNotEmpty()) {
+                    log(debugSource, "︽搜索页解析完成")
+                    log(debugSource, showTime = false)
+                    infoDebug(scope, bookSource, searchBooks[0].toBook())
+                } else {
+                    log(debugSource, "︽未获取到书籍", state = -1)
+                }
+            }
+            .onError {
+                log(debugSource, it.stackTraceStr, state = -1)
+            }
+        tasks.add(search)
+    }
+
+    private fun infoDebug(scope: CoroutineScope, bookSource: BookSource, book: Book) {
+        if (book.tocUrl.isNotBlank()) {
+            log(debugSource, "≡已获取目录链接,跳过详情页")
+            log(debugSource, showTime = false)
+            tocDebug(scope, bookSource, book)
+            return
+        }
+        log(debugSource, "︾开始解析详情页")
+        val info = WebBook.getBookInfo(scope, bookSource, book)
+            .onSuccess {
+                log(debugSource, "︽详情页解析完成")
+                log(debugSource, showTime = false)
+                if (!book.isWebFile) {
+                    tocDebug(scope, bookSource, book)
+                } else {
+                    log(debugSource, "≡文件类书源跳过解析目录", state = 1000)
+                }
+            }
+            .onError {
+                log(debugSource, it.stackTraceStr, state = -1)
+            }
+        tasks.add(info)
+    }
+
+    private fun tocDebug(scope: CoroutineScope, bookSource: BookSource, book: Book) {
+        log(debugSource, "︾开始解析目录页")
+        val chapterList = WebBook.getChapterList(scope, bookSource, book)
+            .onSuccess { chapters ->
+                log(debugSource, "︽目录页解析完成")
+                log(debugSource, showTime = false)
+                val toc = chapters.filter { !(it.isVolume && it.url.startsWith(it.title)) }
+                if (toc.isEmpty()) {
+                    log(debugSource, "≡没有正文章节")
+                    return@onSuccess
+                }
+                val nextChapterUrl = toc.getOrNull(1)?.url ?: toc.first().url
+                contentDebug(scope, bookSource, book, toc.first(), nextChapterUrl)
+            }
+            .onError {
+                log(debugSource, it.stackTraceStr, state = -1)
+            }
+        tasks.add(chapterList)
+    }
+
+    private fun contentDebug(
+        scope: CoroutineScope,
+        bookSource: BookSource,
+        book: Book,
+        bookChapter: BookChapter,
+        nextChapterUrl: String?
+    ) {
+        log(debugSource, "︾开始解析正文页")
+        val content = WebBook.getContent(
+            scope = scope,
+            bookSource = bookSource,
+            book = book,
+            bookChapter = bookChapter,
+            nextChapterUrl = nextChapterUrl,
+            needSave = false
+        ).onSuccess {
+            log(debugSource, "︽正文页解析完成", state = 1000)
+        }.onError {
+            log(debugSource, it.stackTraceStr, state = -1)
+        }
+        tasks.add(content)
+    }
+
+    interface Callback {
+        fun printLog(state: Int, msg: String)
+    }
+}

@@ -1,1 +1,133 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJEaXJlY3RHZXN0dXJlUG9saWN5VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgc2xvdyBzY3JvbGxpbmcgcGFzdCB0aGUgbG9uZyBwcmVzcyB0aW1lb3V0IGNhbm5vdCBhcm0gc2VsZWN0aW9uYCgpIHsKICAgICAgICBmb3IgKGVsYXBzZWQgaW4gbGlzdE9mKDUwMEwsIDFfMDAwTCwgOF8wMDBMKSkgewogICAgICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5zdGFydHNMb25nUHJlc3NTZWxlY3Rpb24oZWxhcHNlZCwgNTAwTCwgdHJ1ZSwgZmFsc2UsIGZhbHNlKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc3RhdGlvbmFyeSBsb25nIHByZXNzIHdhaXRzIGZvciB0aGUgdGhyZXNob2xkIGFuZCByZXNwZWN0cyBjYW5jZWxsZWQgZ2VzdHVyZXNgKCkgewogICAgICAgIGFzc2VydEZhbHNlKEVwdWJEaXJlY3RHZXN0dXJlUG9saWN5LnN0YXJ0c0xvbmdQcmVzc1NlbGVjdGlvbig0OTlMLCA1MDBMLCBmYWxzZSwgZmFsc2UsIGZhbHNlKSkKICAgICAgICBhc3NlcnRUcnVlKEVwdWJEaXJlY3RHZXN0dXJlUG9saWN5LnN0YXJ0c0xvbmdQcmVzc1NlbGVjdGlvbig1MDBMLCA1MDBMLCBmYWxzZSwgZmFsc2UsIGZhbHNlKSkKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5zdGFydHNMb25nUHJlc3NTZWxlY3Rpb24oNjAwTCwgNTAwTCwgZmFsc2UsIHRydWUsIGZhbHNlKSkKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5zdGFydHNMb25nUHJlc3NTZWxlY3Rpb24oNjAwTCwgNTAwTCwgZmFsc2UsIGZhbHNlLCB0cnVlKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB3ZWIgdG91Y2ggY2FuY2VsbGF0aW9uIHN0YXJ0cyBvbiB0aGUgZGlyZWN0aW9uIGxvY2sgbW92ZWAoKSB7CiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5zaG91bGRDYW5jZWxXZWJUb3VjaCh0cnVlLCBmYWxzZSwgZmFsc2UpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJEaXJlY3RHZXN0dXJlUG9saWN5LnNob3VsZENhbmNlbFdlYlRvdWNoKHRydWUsIHRydWUsIGZhbHNlKSkKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5zaG91bGRDYW5jZWxXZWJUb3VjaCh0cnVlLCBmYWxzZSwgdHJ1ZSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YkRpcmVjdEdlc3R1cmVQb2xpY3kuc2hvdWxkQ2FuY2VsV2ViVG91Y2goZmFsc2UsIGZhbHNlLCBmYWxzZSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgaG9yaXpvbnRhbCBkcmFnIGRvZXMgbm90IHN0ZWFsIHZlcnRpY2FsIHNjcm9sbCBvciB0ZXh0IHNlbGVjdGlvbmAoKSB7CiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YkRpcmVjdEdlc3R1cmVQb2xpY3kuc3RhcnRzSG9yaXpvbnRhbERyYWcoODBmLCAxMGYsIDgsIHRydWUsIGZhbHNlKSkKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5zdGFydHNIb3Jpem9udGFsRHJhZyg4MGYsIDEwZiwgOCwgZmFsc2UsIHRydWUpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJEaXJlY3RHZXN0dXJlUG9saWN5LnN0YXJ0c0hvcml6b250YWxEcmFnKDgwZiwgMTBmLCA4LCBmYWxzZSwgZmFsc2UsIHRydWUpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJEaXJlY3RHZXN0dXJlUG9saWN5LnN0YXJ0c0hvcml6b250YWxEcmFnKDZmLCA1ZiwgOCwgZmFsc2UsIGZhbHNlKSkKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5zdGFydHNIb3Jpem9udGFsRHJhZyg4ZiwgOWYsIDgsIGZhbHNlLCBmYWxzZSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5zdGFydHNIb3Jpem9udGFsRHJhZyg5ZiwgNGYsIDgsIGZhbHNlLCBmYWxzZSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcGFnZSB0dXJuIGFjY2VwdHMgZGVsaWJlcmF0ZSBkcmFnIG9yIGRpcmVjdGlvbmFsIGZsaW5nYCgpIHsKICAgICAgICBhc3NlcnRUcnVlKEVwdWJEaXJlY3RHZXN0dXJlUG9saWN5LnNob3VsZFR1cm5QYWdlKDEwMGYsIDE1ZiwgMjAwZiwgOCwgMTAwMCwgMTAwMCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5zaG91bGRUdXJuUGFnZSgtMzBmLCA1ZiwgLTE2MDBmLCA4LCAxMDAwLCAxMDAwKSkKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5zaG91bGRUdXJuUGFnZSg0MGYsIDVmLCAyMDBmLCA4LCAxMDAwLCAxMDAwKSkKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5zaG91bGRUdXJuUGFnZSgzMGYsIDVmLCAtMTYwMGYsIDgsIDEwMDAsIDEwMDApKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJEaXJlY3RHZXN0dXJlUG9saWN5LnNob3VsZFR1cm5QYWdlKDEwMGYsIDEyMGYsIDIwMDBmLCA4LCAxMDAwLCAxMDAwKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBmaXJzdCBkcmFnIGZyYW1lIHByZXNlcnZlcyBhbGwgbW92ZW1lbnQgYmV5b25kIHRvdWNoIHNsb3AgaW4gZWl0aGVyIGRpcmVjdGlvbmAoKSB7CiAgICAgICAgZm9yIChkaXJlY3Rpb24gaW4gbGlzdE9mKC0xLCAxKSkgewogICAgICAgICAgICB2YWwgZ2VzdHVyZSA9IEVwdWJEaXJlY3RHZXN0dXJlUG9saWN5LkRyYWdTdGF0ZShkaXJlY3Rpb24sIDgpCiAgICAgICAgICAgIGdlc3R1cmUudXBkYXRlKC1kaXJlY3Rpb24gKiAxMDhmKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMC4xZiwgZ2VzdHVyZS5wcm9ncmVzcygxMDAwLCBzaW11bGF0aW9uID0gZmFsc2UpLCAwLjAwMDFmKQogICAgICAgICAgICBnZXN0dXJlLnVwZGF0ZSgtZGlyZWN0aW9uICogMjU4ZikKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDAuMjVmLCBnZXN0dXJlLnByb2dyZXNzKDEwMDAsIHNpbXVsYXRpb24gPSBmYWxzZSksIDAuMDAwMWYpCiAgICAgICAgICAgIGFzc2VydEVxdWFscygwLjEyNWYsIGdlc3R1cmUucHJvZ3Jlc3MoMTAwMCwgc2ltdWxhdGlvbiA9IHRydWUpLCAwLjAwMDFmKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGByZWxlYXNlIGppdHRlciBkb2VzIG5vdCByZXZlcnNlIGFuIGludGVudGlvbmFsIGRyYWdgKCkgewogICAgICAgIGZvciAoZGlyZWN0aW9uIGluIGxpc3RPZigtMSwgMSkpIHsKICAgICAgICAgICAgdmFsIGdlc3R1cmUgPSBFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5EcmFnU3RhdGUoZGlyZWN0aW9uLCA4KQogICAgICAgICAgICBmb3IgKGRpc3RhbmNlIGluIGxpc3RPZigxMmYsIDgwZiwgMjQwZiwgMjM5ZiwgMjQwZiwgMjM3ZikpIHsKICAgICAgICAgICAgICAgIGdlc3R1cmUudXBkYXRlKC1kaXJlY3Rpb24gKiBkaXN0YW5jZSkKICAgICAgICAgICAgfQogICAgICAgICAgICBhc3NlcnRUcnVlKGdlc3R1cmUuc2hvdWxkQ29tbWl0KDBmLCAxMDAwLCAxMDAwKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc21hbGwgcmV2ZXJzZSBzdGVwcyBhY2N1bXVsYXRlIGFuZCBmb3J3YXJkIGRyYWcgY2FuIHJlc3VtZSBhZnRlciBjYW5jZWxsYXRpb25gKCkgewogICAgICAgIHZhbCBnZXN0dXJlID0gRXB1YkRpcmVjdEdlc3R1cmVQb2xpY3kuRHJhZ1N0YXRlKDEsIDgpCiAgICAgICAgZ2VzdHVyZS51cGRhdGUoLTI0MGYpCiAgICAgICAgZm9yIChkaXN0YW5jZSBpbiAyMzkgZG93blRvIDIyOCkgZ2VzdHVyZS51cGRhdGUoLWRpc3RhbmNlLnRvRmxvYXQoKSkKICAgICAgICBhc3NlcnRGYWxzZShnZXN0dXJlLnNob3VsZENvbW1pdCgwZiwgMTAwMCwgMTAwMCkpCiAgICAgICAgZ2VzdHVyZS51cGRhdGUoLTIzM2YpCiAgICAgICAgYXNzZXJ0RmFsc2UoZ2VzdHVyZS5zaG91bGRDb21taXQoMGYsIDEwMDAsIDEwMDApKQogICAgICAgIGdlc3R1cmUudXBkYXRlKC0yMzhmKQogICAgICAgIGFzc2VydFRydWUoZ2VzdHVyZS5zaG91bGRDb21taXQoMGYsIDEwMDAsIDEwMDApKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgc2hvcnQgZHJhZyByb2xscyBiYWNrIGJ1dCBhIGRlbGliZXJhdGUgc2hvcnQgZmxpbmcgY29tbWl0c2AoKSB7CiAgICAgICAgdmFsIGdlc3R1cmUgPSBFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5EcmFnU3RhdGUoMSwgOCkKICAgICAgICBnZXN0dXJlLnVwZGF0ZSgtMzBmKQogICAgICAgIGFzc2VydEZhbHNlKGdlc3R1cmUuc2hvdWxkQ29tbWl0KC0yMDBmLCAxMDAwLCAxMDAwKSkKICAgICAgICBhc3NlcnRUcnVlKGdlc3R1cmUuc2hvdWxkQ29tbWl0KC0xNjAwZiwgMTAwMCwgMTAwMCkpCiAgICAgICAgYXNzZXJ0RmFsc2UoZ2VzdHVyZS5zaG91bGRDb21taXQoMTYwMGYsIDEwMDAsIDEwMDApKQogICAgICAgIGdlc3R1cmUudXBkYXRlKDJmKQogICAgICAgIGFzc2VydEVxdWFscygwZiwgZ2VzdHVyZS5wcm9ncmVzcygxMDAwLCBzaW11bGF0aW9uID0gZmFsc2UpLCAwZikKICAgICAgICBhc3NlcnRGYWxzZShnZXN0dXJlLnNob3VsZENvbW1pdCgxNjAwZiwgMTAwMCwgMTAwMCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGhlIGxhc3QgdXAgc2FtcGxlIHBhcnRpY2lwYXRlcyBpbiB0aGUgcmVsZWFzZSBkZWNpc2lvbmAoKSB7CiAgICAgICAgdmFsIGdlc3R1cmUgPSBFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5EcmFnU3RhdGUoMSwgOCkKICAgICAgICBnZXN0dXJlLnVwZGF0ZSgtMTYwZikKICAgICAgICBhc3NlcnRUcnVlKGdlc3R1cmUuc2hvdWxkQ29tbWl0KDBmLCAxMDAwLCAxMDAwKSkKICAgICAgICBnZXN0dXJlLnVwZGF0ZSgtMTIwZikKICAgICAgICBhc3NlcnRGYWxzZShnZXN0dXJlLnNob3VsZENvbW1pdCgwZiwgMTAwMCwgMTAwMCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY2hhcHRlciBib3VuZGFyeSBzZXR0bGUgcmVhY2hlcyB0aGUgZW5kcG9pbnQgd2hpbGUgYWN0aXZhdGlvbiBzdGF5cyBjb3ZlcmVkYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIDFmLAogICAgICAgICAgICBFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5pbnRlcmFjdGl2ZVNldHRsZVRhcmdldChjb21taXQgPSB0cnVlKSwKICAgICAgICAgICAgMC4wMDFmCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGludGVyYWN0aXZlIHNldHRsZSBmaW5pc2hlcyBvbmx5IGFmdGVyIGEgY29tbWl0dGVkIHRhcmdldCBpcyByZWFkeWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAwZiwKICAgICAgICAgICAgRXB1YkRpcmVjdEdlc3R1cmVQb2xpY3kuaW50ZXJhY3RpdmVTZXR0bGVUYXJnZXQoY29tbWl0ID0gZmFsc2UpLAogICAgICAgICAgICAwLjAwMWYKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAxZiwKICAgICAgICAgICAgRXB1YkRpcmVjdEdlc3R1cmVQb2xpY3kuaW50ZXJhY3RpdmVTZXR0bGVUYXJnZXQoY29tbWl0ID0gdHJ1ZSksCiAgICAgICAgICAgIDAuMDAxZgogICAgICAgICkKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5jYW5GaW5hbGl6ZUludGVyYWN0aXZlQ29tbWl0KGZhbHNlLCB0cnVlKSkKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0R2VzdHVyZVBvbGljeS5jYW5GaW5hbGl6ZUludGVyYWN0aXZlQ29tbWl0KHRydWUsIGZhbHNlKSkKICAgICAgICBhc3NlcnRUcnVlKEVwdWJEaXJlY3RHZXN0dXJlUG9saWN5LmNhbkZpbmFsaXplSW50ZXJhY3RpdmVDb21taXQodHJ1ZSwgdHJ1ZSkpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectGesturePolicyTest {
+
+    @Test
+    fun `slow scrolling past the long press timeout cannot arm selection`() {
+        for (elapsed in listOf(500L, 1_000L, 8_000L)) {
+            assertFalse(EpubDirectGesturePolicy.startsLongPressSelection(elapsed, 500L, true, false, false))
+        }
+    }
+
+    @Test
+    fun `stationary long press waits for the threshold and respects cancelled gestures`() {
+        assertFalse(EpubDirectGesturePolicy.startsLongPressSelection(499L, 500L, false, false, false))
+        assertTrue(EpubDirectGesturePolicy.startsLongPressSelection(500L, 500L, false, false, false))
+        assertFalse(EpubDirectGesturePolicy.startsLongPressSelection(600L, 500L, false, true, false))
+        assertFalse(EpubDirectGesturePolicy.startsLongPressSelection(600L, 500L, false, false, true))
+    }
+
+    @Test
+    fun `web touch cancellation starts on the direction lock move`() {
+        assertTrue(EpubDirectGesturePolicy.shouldCancelWebTouch(true, false, false))
+        assertFalse(EpubDirectGesturePolicy.shouldCancelWebTouch(true, true, false))
+        assertFalse(EpubDirectGesturePolicy.shouldCancelWebTouch(true, false, true))
+        assertFalse(EpubDirectGesturePolicy.shouldCancelWebTouch(false, false, false))
+    }
+
+    @Test
+    fun `horizontal drag does not steal vertical scroll or text selection`() {
+        assertFalse(EpubDirectGesturePolicy.startsHorizontalDrag(80f, 10f, 8, true, false))
+        assertFalse(EpubDirectGesturePolicy.startsHorizontalDrag(80f, 10f, 8, false, true))
+        assertFalse(EpubDirectGesturePolicy.startsHorizontalDrag(80f, 10f, 8, false, false, true))
+        assertFalse(EpubDirectGesturePolicy.startsHorizontalDrag(6f, 5f, 8, false, false))
+        assertFalse(EpubDirectGesturePolicy.startsHorizontalDrag(8f, 9f, 8, false, false))
+        assertTrue(EpubDirectGesturePolicy.startsHorizontalDrag(9f, 4f, 8, false, false))
+    }
+
+    @Test
+    fun `page turn accepts deliberate drag or directional fling`() {
+        assertTrue(EpubDirectGesturePolicy.shouldTurnPage(100f, 15f, 200f, 8, 1000, 1000))
+        assertTrue(EpubDirectGesturePolicy.shouldTurnPage(-30f, 5f, -1600f, 8, 1000, 1000))
+        assertFalse(EpubDirectGesturePolicy.shouldTurnPage(40f, 5f, 200f, 8, 1000, 1000))
+        assertFalse(EpubDirectGesturePolicy.shouldTurnPage(30f, 5f, -1600f, 8, 1000, 1000))
+        assertFalse(EpubDirectGesturePolicy.shouldTurnPage(100f, 120f, 2000f, 8, 1000, 1000))
+    }
+
+    @Test
+    fun `first drag frame preserves all movement beyond touch slop in either direction`() {
+        for (direction in listOf(-1, 1)) {
+            val gesture = EpubDirectGesturePolicy.DragState(direction, 8)
+            gesture.update(-direction * 108f)
+            assertEquals(0.1f, gesture.progress(1000, simulation = false), 0.0001f)
+            gesture.update(-direction * 258f)
+            assertEquals(0.25f, gesture.progress(1000, simulation = false), 0.0001f)
+            assertEquals(0.125f, gesture.progress(1000, simulation = true), 0.0001f)
+        }
+    }
+
+    @Test
+    fun `release jitter does not reverse an intentional drag`() {
+        for (direction in listOf(-1, 1)) {
+            val gesture = EpubDirectGesturePolicy.DragState(direction, 8)
+            for (distance in listOf(12f, 80f, 240f, 239f, 240f, 237f)) {
+                gesture.update(-direction * distance)
+            }
+            assertTrue(gesture.shouldCommit(0f, 1000, 1000))
+        }
+    }
+
+    @Test
+    fun `small reverse steps accumulate and forward drag can resume after cancellation`() {
+        val gesture = EpubDirectGesturePolicy.DragState(1, 8)
+        gesture.update(-240f)
+        for (distance in 239 downTo 228) gesture.update(-distance.toFloat())
+        assertFalse(gesture.shouldCommit(0f, 1000, 1000))
+        gesture.update(-233f)
+        assertFalse(gesture.shouldCommit(0f, 1000, 1000))
+        gesture.update(-238f)
+        assertTrue(gesture.shouldCommit(0f, 1000, 1000))
+    }
+
+    @Test
+    fun `a short drag rolls back but a deliberate short fling commits`() {
+        val gesture = EpubDirectGesturePolicy.DragState(1, 8)
+        gesture.update(-30f)
+        assertFalse(gesture.shouldCommit(-200f, 1000, 1000))
+        assertTrue(gesture.shouldCommit(-1600f, 1000, 1000))
+        assertFalse(gesture.shouldCommit(1600f, 1000, 1000))
+        gesture.update(2f)
+        assertEquals(0f, gesture.progress(1000, simulation = false), 0f)
+        assertFalse(gesture.shouldCommit(1600f, 1000, 1000))
+    }
+
+    @Test
+    fun `the last up sample participates in the release decision`() {
+        val gesture = EpubDirectGesturePolicy.DragState(1, 8)
+        gesture.update(-160f)
+        assertTrue(gesture.shouldCommit(0f, 1000, 1000))
+        gesture.update(-120f)
+        assertFalse(gesture.shouldCommit(0f, 1000, 1000))
+    }
+
+    @Test
+    fun `chapter boundary settle reaches the endpoint while activation stays covered`() {
+        assertEquals(
+            1f,
+            EpubDirectGesturePolicy.interactiveSettleTarget(commit = true),
+            0.001f
+        )
+    }
+
+    @Test
+    fun `interactive settle finishes only after a committed target is ready`() {
+        assertEquals(
+            0f,
+            EpubDirectGesturePolicy.interactiveSettleTarget(commit = false),
+            0.001f
+        )
+        assertEquals(
+            1f,
+            EpubDirectGesturePolicy.interactiveSettleTarget(commit = true),
+            0.001f
+        )
+        assertFalse(EpubDirectGesturePolicy.canFinalizeInteractiveCommit(false, true))
+        assertFalse(EpubDirectGesturePolicy.canFinalizeInteractiveCommit(true, false))
+        assertTrue(EpubDirectGesturePolicy.canFinalizeInteractiveCommit(true, true))
+    }
+}

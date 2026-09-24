@@ -1,1 +1,56 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uS2VlcAppbXBvcnQgamF2YS51dGlsLlVVSUQKCkBLZWVwCmRhdGEgY2xhc3MgUmVhZEFpQm9va0hpc3RvcnkoCiAgICB2YWwgYm9va1VybDogU3RyaW5nLAogICAgdmFsIGJvb2tOYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhbCB1cGRhdGVkQXQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKICAgIHZhbCBjdXJyZW50U2Vzc2lvbklkOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzZXNzaW9uczogTGlzdDxSZWFkQWlTZXNzaW9uPiA9IGVtcHR5TGlzdCgpCikKCkBLZWVwCmRhdGEgY2xhc3MgUmVhZEFpU2Vzc2lvbigKICAgIHZhbCBpZDogU3RyaW5nID0gVVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKSwKICAgIHZhbCB0aXRsZTogU3RyaW5nID0gIiIsCiAgICB2YWwgY2hhcHRlclRpdGxlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjaGFwdGVySW5kZXg6IEludCA9IC0xLAogICAgdmFsIGNyZWF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgdmFsIHVwZGF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgdmFsIG1lc3NhZ2VzOiBMaXN0PFJlYWRBaU1lc3NhZ2U+ID0gZW1wdHlMaXN0KCkKKQoKQEtlZXAKZGF0YSBjbGFzcyBSZWFkQWlNZXNzYWdlKAogICAgdmFsIGlkOiBTdHJpbmcgPSBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpLAogICAgdmFsIHJvbGU6IFJvbGUsCiAgICB2YWwgY29udGVudDogU3RyaW5nLAogICAgdmFsIHBlbmRpbmc6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBjcmVhdGVkQXQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKICAgIHZhbCBraW5kOiBLaW5kPyA9IEtpbmQuVEVYVCwKICAgIHZhbCBzdGF0dXNOYW1lOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBzdGF0dXNTdGFnZTogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgc3RhdHVzU3VjY2VzczogQm9vbGVhbiA9IHRydWUsCiAgICB2YWwgc3RhdHVzTGFiZWw6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIHN0YXR1c0RldGFpbDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgc3RhdHVzS2V5OiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBjb2xsYXBzZWQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCB1cGRhdGVkQXQ6IExvbmcgPSBjcmVhdGVkQXQKKSB7CiAgICBAS2VlcAogICAgZW51bSBjbGFzcyBSb2xlIHsKICAgICAgICBVU0VSLAogICAgICAgIEFTU0lTVEFOVAogICAgfQoKICAgIEBLZWVwCiAgICBlbnVtIGNsYXNzIEtpbmQgewogICAgICAgIFRFWFQsCiAgICAgICAgU1RBVFVTLAogICAgICAgIFRISU5LSU5HLAogICAgICAgIFRPT0wKICAgIH0KfQo=
+package io.legado.app.ui.book.read
+
+import androidx.annotation.Keep
+import java.util.UUID
+
+@Keep
+data class ReadAiBookHistory(
+    val bookUrl: String,
+    val bookName: String = "",
+    val updatedAt: Long = System.currentTimeMillis(),
+    val currentSessionId: String = "",
+    val sessions: List<ReadAiSession> = emptyList()
+)
+
+@Keep
+data class ReadAiSession(
+    val id: String = UUID.randomUUID().toString(),
+    val title: String = "",
+    val chapterTitle: String = "",
+    val chapterIndex: Int = -1,
+    val createdAt: Long = System.currentTimeMillis(),
+    val updatedAt: Long = System.currentTimeMillis(),
+    val messages: List<ReadAiMessage> = emptyList()
+)
+
+@Keep
+data class ReadAiMessage(
+    val id: String = UUID.randomUUID().toString(),
+    val role: Role,
+    val content: String,
+    val pending: Boolean = false,
+    val createdAt: Long = System.currentTimeMillis(),
+    val kind: Kind? = Kind.TEXT,
+    val statusName: String? = null,
+    val statusStage: String? = null,
+    val statusSuccess: Boolean = true,
+    val statusLabel: String? = null,
+    val statusDetail: String? = null,
+    val statusKey: String? = null,
+    val collapsed: Boolean = false,
+    val updatedAt: Long = createdAt
+) {
+    @Keep
+    enum class Role {
+        USER,
+        ASSISTANT
+    }
+
+    @Keep
+    enum class Kind {
+        TEXT,
+        STATUS,
+        THINKING,
+        TOOL
+    }
+}

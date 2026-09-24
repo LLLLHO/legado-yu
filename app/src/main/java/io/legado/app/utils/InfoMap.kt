@@ -1,1 +1,55 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuQ2FjaGVNYW5hZ2VyCgovKioKICog5Y+R546w5oyJ6ZKu5L+h5oGvCiAqLwpAS2VlcApjbGFzcyBJbmZvTWFwKHZhbCBzb3VyY2VVcmw6IFN0cmluZyk6IE11dGFibGVNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgIHByaXZhdGUgdmFyIGFjdHVhbE1hcDogTXV0YWJsZU1hcDxTdHJpbmcsIFN0cmluZz4KICAgIHZhciBuZWVkU2F2ZSA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBzYXZlVGltZSA9IDAKCiAgICBpbml0IHsKICAgICAgICB2YWwgY2FjaGUgPSBDYWNoZU1hbmFnZXIuZ2V0KCJpbmZvTWFwXyR7c291cmNlVXJsfSIpCiAgICAgICAgYWN0dWFsTWFwID0gR1NPTi5mcm9tSnNvbk9iamVjdDxNdXRhYmxlTWFwPFN0cmluZywgU3RyaW5nPj4oY2FjaGUpLmdldE9yTnVsbCgpID86IG11dGFibGVNYXBPZigpCiAgICB9CgogICAgLyoqCiAgICAgKiB0aW1lIOS/neWtmOaXtumXtCDljZXkvY3kuLrnp5IKICAgICAqLwogICAgQEp2bU92ZXJsb2FkcwogICAgZnVuIHNhdmUodGltZTogSW50ID0gMCwgbmVlZDogQm9vbGVhbiA9IHRydWUpIHsKICAgICAgICBuZWVkU2F2ZSA9IG5lZWQKICAgICAgICBzYXZlVGltZSA9IHRpbWUKICAgIH0KCiAgICBmdW4gc2F2ZU5vdygpIHsKICAgICAgICB2YWwganNvbiA9IEdTT04udG9Kc29uKGFjdHVhbE1hcCkKICAgICAgICBDYWNoZU1hbmFnZXIucHV0KCJpbmZvTWFwXyR7c291cmNlVXJsfSIsIGpzb24sIHNhdmVUaW1lKQogICAgICAgIG5lZWRTYXZlID0gZmFsc2UKICAgIH0KCiAgICBmdW4gZ2V0KCk6IE11dGFibGVNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgICAgICByZXR1cm4gYWN0dWFsTWFwCiAgICB9CgogICAgZnVuIHNldCh2YWx1ZTogTWFwPFN0cmluZywgU3RyaW5nPikgewogICAgICAgIGFjdHVhbE1hcCA9IHZhbHVlLnRvTXV0YWJsZU1hcCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldChrZXk6IFN0cmluZykgPSBhY3R1YWxNYXBba2V5XQogICAgb3ZlcnJpZGUgZnVuIHB1dChrZXk6IFN0cmluZywgdmFsdWU6IFN0cmluZykgPSBhY3R1YWxNYXAucHV0KGtleSwgdmFsdWUpCiAgICBvdmVycmlkZSBmdW4gcmVtb3ZlKGtleTogU3RyaW5nKSA9IGFjdHVhbE1hcC5yZW1vdmUoa2V5KQogICAgb3ZlcnJpZGUgZnVuIHB1dEFsbChmcm9tOiBNYXA8b3V0IFN0cmluZywgU3RyaW5nPikgPSBhY3R1YWxNYXAucHV0QWxsKGZyb20pCiAgICBvdmVycmlkZSBmdW4gY29udGFpbnNLZXkoa2V5OiBTdHJpbmcpID0gYWN0dWFsTWFwLmNvbnRhaW5zS2V5KGtleSkKICAgIG92ZXJyaWRlIGZ1biBjb250YWluc1ZhbHVlKHZhbHVlOiBTdHJpbmcpID0gYWN0dWFsTWFwLmNvbnRhaW5zVmFsdWUodmFsdWUpCiAgICBvdmVycmlkZSB2YWwgc2l6ZSBnZXQoKSA9IGFjdHVhbE1hcC5zaXplCiAgICBvdmVycmlkZSB2YWwgZW50cmllcyBnZXQoKSA9IGFjdHVhbE1hcC5lbnRyaWVzCiAgICBvdmVycmlkZSB2YWwga2V5cyBnZXQoKSA9IGFjdHVhbE1hcC5rZXlzCiAgICBvdmVycmlkZSB2YWwgdmFsdWVzIGdldCgpID0gYWN0dWFsTWFwLnZhbHVlcwogICAgb3ZlcnJpZGUgZnVuIGlzRW1wdHkoKSA9IGFjdHVhbE1hcC5pc0VtcHR5KCkKICAgIG92ZXJyaWRlIGZ1biBjbGVhcigpID0gYWN0dWFsTWFwLmNsZWFyKCkKfQ==
+package io.legado.app.utils
+
+import androidx.annotation.Keep
+import io.legado.app.help.CacheManager
+
+/**
+ * 发现按钮信息
+ */
+@Keep
+class InfoMap(val sourceUrl: String): MutableMap<String, String> {
+    private var actualMap: MutableMap<String, String>
+    var needSave = false
+    private var saveTime = 0
+
+    init {
+        val cache = CacheManager.get("infoMap_${sourceUrl}")
+        actualMap = GSON.fromJsonObject<MutableMap<String, String>>(cache).getOrNull() ?: mutableMapOf()
+    }
+
+    /**
+     * time 保存时间 单位为秒
+     */
+    @JvmOverloads
+    fun save(time: Int = 0, need: Boolean = true) {
+        needSave = need
+        saveTime = time
+    }
+
+    fun saveNow() {
+        val json = GSON.toJson(actualMap)
+        CacheManager.put("infoMap_${sourceUrl}", json, saveTime)
+        needSave = false
+    }
+
+    fun get(): MutableMap<String, String> {
+        return actualMap
+    }
+
+    fun set(value: Map<String, String>) {
+        actualMap = value.toMutableMap()
+    }
+
+    override fun get(key: String) = actualMap[key]
+    override fun put(key: String, value: String) = actualMap.put(key, value)
+    override fun remove(key: String) = actualMap.remove(key)
+    override fun putAll(from: Map<out String, String>) = actualMap.putAll(from)
+    override fun containsKey(key: String) = actualMap.containsKey(key)
+    override fun containsValue(value: String) = actualMap.containsValue(value)
+    override val size get() = actualMap.size
+    override val entries get() = actualMap.entries
+    override val keys get() = actualMap.keys
+    override val values get() = actualMap.values
+    override fun isEmpty() = actualMap.isEmpty()
+    override fun clear() = actualMap.clear()
+}

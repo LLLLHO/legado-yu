@@ -1,1 +1,270 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmRlbGVnYXRlCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLnZpZXcuTW90aW9uRXZlbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLlBhZ2VWaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLlJlYWRWaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLlBhZ2VEaXJlY3Rpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuY2FudmFzcmVjb3JkZXIuQ2FudmFzUmVjb3JkZXJGYWN0b3J5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNjcmVlbnNob3QKCmFic3RyYWN0IGNsYXNzIEhvcml6b250YWxQYWdlRGVsZWdhdGUocmVhZFZpZXc6IFJlYWRWaWV3KSA6IFBhZ2VEZWxlZ2F0ZShyZWFkVmlldykgewoKICAgIHByb3RlY3RlZCB2YXIgY3VyUmVjb3JkZXIgPSBDYW52YXNSZWNvcmRlckZhY3RvcnkuY3JlYXRlKCkKICAgIHByb3RlY3RlZCB2YXIgcHJldlJlY29yZGVyID0gQ2FudmFzUmVjb3JkZXJGYWN0b3J5LmNyZWF0ZSgpCiAgICBwcm90ZWN0ZWQgdmFyIG5leHRSZWNvcmRlciA9IENhbnZhc1JlY29yZGVyRmFjdG9yeS5jcmVhdGUoKQogICAgcHJvdGVjdGVkIHZhciBjdXJTbmFwUmV2ID0gLTFMCiAgICBwcm90ZWN0ZWQgdmFyIHByZXZTbmFwUmV2ID0gLTFMCiAgICBwcm90ZWN0ZWQgdmFyIG5leHRTbmFwUmV2ID0gLTFMCiAgICBwcm90ZWN0ZWQgdmFyIHNuYXBzaG90Q2FwdHVyZVJlYWR5ID0gdHJ1ZQogICAgcHJvdGVjdGVkIG9wZW4gdmFsIGNhcHR1cmVzUGFnZVNuYXBzaG90cyA9IHRydWUKICAgIHByaXZhdGUgdmFsIHNsb3BTcXVhcmUgZ2V0KCkgPSByZWFkVmlldy5wYWdlU2xvcFNxdWFyZTIKCiAgICBvdmVycmlkZSBmdW4gc2V0RGlyZWN0aW9uKGRpcmVjdGlvbjogUGFnZURpcmVjdGlvbikgewogICAgICAgIHN1cGVyLnNldERpcmVjdGlvbihkaXJlY3Rpb24pCiAgICAgICAgaWYgKGRpcmVjdGlvbiAhPSBQYWdlRGlyZWN0aW9uLlBSRVYgJiYgZGlyZWN0aW9uICE9IFBhZ2VEaXJlY3Rpb24uTkVYVCkgewogICAgICAgICAgICBzbmFwc2hvdENhcHR1cmVSZWFkeSA9IHRydWUKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlmIChjYXB0dXJlc1BhZ2VTbmFwc2hvdHMpIHsKICAgICAgICAgICAgcmVhZFZpZXcuZnJlZXplQWR2YW5jZWRUaXRsZUFuaW1hdGlvbnNGb3JQYWdlVHVybigpCiAgICAgICAgfQogICAgICAgIHNuYXBzaG90Q2FwdHVyZVJlYWR5ID0gc2V0Qml0bWFwKCkKICAgICAgICBpZiAoIXNuYXBzaG90Q2FwdHVyZVJlYWR5KSByZWplY3RTbmFwc2hvdENhcHR1cmUoKQogICAgfQoKICAgIC8qKgogICAgICogQ2FwdHVyZSBwYWdlLXR1cm4gYml0bWFwcyB3aGlsZSBpZGxlIHNvIHRoZSBmaXJzdCBmaW5nZXIgc3dpcGUgZG9lcyBub3QgcGF5CiAgICAgKiBmdWxsIExvdHRpZSBoaWVyYXJjaHkgZHJhdyBjb3N0IG9uIHRoZSBnZXN0dXJlIHRocmVhZC4KICAgICAqIHN0ZXAgMC8xLzIgY2FwdHVyZSBvbmUgcGFnZTsgMyByZWZyZXNoZXMgYW55IHN0aWxsLWRpcnR5IHBhZ2VzLgogICAgICovCiAgICBvdmVycmlkZSBmdW4gcHJld2FybVBhZ2VTbmFwc2hvdHMoc3RlcDogSW50KSB7CiAgICAgICAgaWYgKGlzUnVubmluZyB8fCBpc1N0YXJ0ZWQpIHJldHVybgogICAgICAgIHdoZW4gKHN0ZXApIHsKICAgICAgICAgICAgMCAtPiBlbnN1cmVQYWdlU25hcChjdXJQYWdlLCBjdXJSZWNvcmRlciwgY3VyU25hcFJldikgeyBjdXJTbmFwUmV2ID0gaXQgfQogICAgICAgICAgICAxIC0+IGVuc3VyZVBhZ2VTbmFwKG5leHRQYWdlLCBuZXh0UmVjb3JkZXIsIG5leHRTbmFwUmV2KSB7IG5leHRTbmFwUmV2ID0gaXQgfQogICAgICAgICAgICAyIC0+IGVuc3VyZVBhZ2VTbmFwKHByZXZQYWdlLCBwcmV2UmVjb3JkZXIsIHByZXZTbmFwUmV2KSB7IHByZXZTbmFwUmV2ID0gaXQgfQogICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgIGVuc3VyZVBhZ2VTbmFwKGN1clBhZ2UsIGN1clJlY29yZGVyLCBjdXJTbmFwUmV2KSB7IGN1clNuYXBSZXYgPSBpdCB9CiAgICAgICAgICAgICAgICBlbnN1cmVQYWdlU25hcChuZXh0UGFnZSwgbmV4dFJlY29yZGVyLCBuZXh0U25hcFJldikgeyBuZXh0U25hcFJldiA9IGl0IH0KICAgICAgICAgICAgICAgIGVuc3VyZVBhZ2VTbmFwKHByZXZQYWdlLCBwcmV2UmVjb3JkZXIsIHByZXZTbmFwUmV2KSB7IHByZXZTbmFwUmV2ID0gaXQgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByb3RlY3RlZCBmdW4gZW5zdXJlUGFnZVNuYXAoCiAgICAgICAgcGFnZTogUGFnZVZpZXcsCiAgICAgICAgcmVjb3JkZXI6IGlvLmxlZ2Fkby5hcHAudXRpbHMuY2FudmFzcmVjb3JkZXIuQ2FudmFzUmVjb3JkZXIsCiAgICAgICAgY2FjaGVkUmV2OiBMb25nLAogICAgICAgIGNvbW1pdFJldjogKExvbmcpIC0+IFVuaXQsCiAgICApOiBCb29sZWFuIHsKICAgICAgICBpZiAocGFnZS53aWR0aCA8PSAwIHx8IHBhZ2UuaGVpZ2h0IDw9IDApIHsKICAgICAgICAgICAgcmVjb3JkZXIuaW52YWxpZGF0ZSgpCiAgICAgICAgICAgIGNvbW1pdFJldigtMUwpCiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KICAgICAgICB2YWwgcmV2ID0gcGFnZS5zbmFwUmV2aXNpb24KICAgICAgICBpZiAoY2FjaGVkUmV2ID09IHJldiAmJiByZWNvcmRlci53aWR0aCA9PSBwYWdlLndpZHRoICYmIHJlY29yZGVyLmhlaWdodCA9PSBwYWdlLmhlaWdodCAmJiAhcmVjb3JkZXIuaXNEaXJ0eSgpKSB7CiAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgfQogICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHBhZ2Uuc2NyZWVuc2hvdChyZWNvcmRlcikKICAgICAgICAgICAgY29tbWl0UmV2KHJldikKICAgICAgICAgICAgdHJ1ZQogICAgICAgIH0uZ2V0T3JFbHNlIHsgZXJyb3IgLT4KICAgICAgICAgICAgcmVjb3JkZXIuaW52YWxpZGF0ZSgpCiAgICAgICAgICAgIGNvbW1pdFJldigtMUwpCiAgICAgICAgICAgIEFwcExvZy5wdXQoIlBhZ2UtdHVybiByZWNvcmRlciBjYXB0dXJlIGZhaWxlZCIsIGVycm9yKQogICAgICAgICAgICBmYWxzZQogICAgICAgIH0KICAgIH0KCiAgICBvcGVuIGZ1biBzZXRCaXRtYXAoKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHdoZW4gKG1EaXJlY3Rpb24pIHsKICAgICAgICAgICAgUGFnZURpcmVjdGlvbi5QUkVWIC0+IHsKICAgICAgICAgICAgICAgIHZhbCBwcmV2UmVhZHkgPSBlbnN1cmVQYWdlU25hcChwcmV2UGFnZSwgcHJldlJlY29yZGVyLCBwcmV2U25hcFJldikgewogICAgICAgICAgICAgICAgICAgIHByZXZTbmFwUmV2ID0gaXQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCBjdXJyZW50UmVhZHkgPSBlbnN1cmVQYWdlU25hcChjdXJQYWdlLCBjdXJSZWNvcmRlciwgY3VyU25hcFJldikgewogICAgICAgICAgICAgICAgICAgIGN1clNuYXBSZXYgPSBpdAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcHJldlJlYWR5ICYmIGN1cnJlbnRSZWFkeQogICAgICAgICAgICB9CgogICAgICAgICAgICBQYWdlRGlyZWN0aW9uLk5FWFQgLT4gewogICAgICAgICAgICAgICAgdmFsIG5leHRSZWFkeSA9IGVuc3VyZVBhZ2VTbmFwKG5leHRQYWdlLCBuZXh0UmVjb3JkZXIsIG5leHRTbmFwUmV2KSB7CiAgICAgICAgICAgICAgICAgICAgbmV4dFNuYXBSZXYgPSBpdAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIGN1cnJlbnRSZWFkeSA9IGVuc3VyZVBhZ2VTbmFwKGN1clBhZ2UsIGN1clJlY29yZGVyLCBjdXJTbmFwUmV2KSB7CiAgICAgICAgICAgICAgICAgICAgY3VyU25hcFJldiA9IGl0CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBuZXh0UmVhZHkgJiYgY3VycmVudFJlYWR5CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGVsc2UgLT4gdHJ1ZQogICAgICAgIH0KICAgIH0KCiAgICBwcm90ZWN0ZWQgZnVuIGNhcHR1cmVCaXRtYXBTbmFwc2hvdCgKICAgICAgICBwYWdlOiBQYWdlVmlldywKICAgICAgICBjdXJyZW50OiBCaXRtYXA/LAogICAgICAgIGNhbnZhczogQ2FudmFzCiAgICApOiBCaXRtYXA/IHsKICAgICAgICBpZiAocGFnZS53aWR0aCA8PSAwIHx8IHBhZ2UuaGVpZ2h0IDw9IDApIHsKICAgICAgICAgICAgY3VycmVudD8udGFrZVVubGVzcyhCaXRtYXA6OmlzUmVjeWNsZWQpPy5yZWN5Y2xlKCkKICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgcmVxdWlyZU5vdE51bGwocGFnZS5zY3JlZW5zaG90KGN1cnJlbnQsIGNhbnZhcykpCiAgICAgICAgfS5nZXRPckVsc2UgeyBlcnJvciAtPgogICAgICAgICAgICBjdXJyZW50Py50YWtlVW5sZXNzKEJpdG1hcDo6aXNSZWN5Y2xlZCk/LnJlY3ljbGUoKQogICAgICAgICAgICBBcHBMb2cucHV0KCJQYWdlLXR1cm4gYml0bWFwIGNhcHR1cmUgZmFpbGVkIiwgZXJyb3IpCiAgICAgICAgICAgIG51bGwKICAgICAgICB9CiAgICB9CgogICAgaW50ZXJuYWwgZnVuIHJlamVjdFNuYXBzaG90Q2FwdHVyZSgpIHsKICAgICAgICBzbmFwc2hvdENhcHR1cmVSZWFkeSA9IGZhbHNlCiAgICAgICAgaXNDYW5jZWwgPSB0cnVlCiAgICAgICAgaWYgKCFzY3JvbGxlci5pc0ZpbmlzaGVkKSBzY3JvbGxlci5hYm9ydEFuaW1hdGlvbigpCiAgICAgICAgaXNTdGFydGVkID0gZmFsc2UKICAgICAgICBpc01vdmVkID0gZmFsc2UKICAgICAgICBpc1J1bm5pbmcgPSBmYWxzZQogICAgICAgIG1EaXJlY3Rpb24gPSBQYWdlRGlyZWN0aW9uLk5PTkUKICAgICAgICBmbHVzaERlZmVycmVkQW5pbWF0aW9uUmVmcmVzaCgpCiAgICAgICAgcmVhZFZpZXcucmVzdW1lQWR2YW5jZWRUaXRsZUFuaW1hdGlvbnNBZnRlclBhZ2VUdXJuKCkKICAgICAgICByZWFkVmlldy5mbHVzaFBlbmRpbmdBZHZhbmNlZFRpdGxlQ29tcG9zaXRpb25zKCkKICAgICAgICByZWFkVmlldy5wb3N0SW52YWxpZGF0ZU9uQW5pbWF0aW9uKCkKICAgIH0KCiAgICBmdW4gdXBSZWNvcmRlcigpIHsKICAgICAgICBjdXJSZWNvcmRlci5yZWN5Y2xlKCkKICAgICAgICBwcmV2UmVjb3JkZXIucmVjeWNsZSgpCiAgICAgICAgbmV4dFJlY29yZGVyLnJlY3ljbGUoKQogICAgICAgIGN1clJlY29yZGVyID0gQ2FudmFzUmVjb3JkZXJGYWN0b3J5LmNyZWF0ZSgpCiAgICAgICAgcHJldlJlY29yZGVyID0gQ2FudmFzUmVjb3JkZXJGYWN0b3J5LmNyZWF0ZSgpCiAgICAgICAgbmV4dFJlY29yZGVyID0gQ2FudmFzUmVjb3JkZXJGYWN0b3J5LmNyZWF0ZSgpCiAgICAgICAgY3VyU25hcFJldiA9IC0xTAogICAgICAgIHByZXZTbmFwUmV2ID0gLTFMCiAgICAgICAgbmV4dFNuYXBSZXYgPSAtMUwKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25Ub3VjaChldmVudDogTW90aW9uRXZlbnQpIHsKICAgICAgICB3aGVuIChldmVudC5hY3Rpb24pIHsKICAgICAgICAgICAgTW90aW9uRXZlbnQuQUNUSU9OX0RPV04gLT4gewogICAgICAgICAgICAgICAgYWJvcnRBbmltKCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgTW90aW9uRXZlbnQuQUNUSU9OX01PVkUgLT4gewogICAgICAgICAgICAgICAgb25TY3JvbGwoZXZlbnQpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIE1vdGlvbkV2ZW50LkFDVElPTl9DQU5DRUwsIE1vdGlvbkV2ZW50LkFDVElPTl9VUCAtPiB7CiAgICAgICAgICAgICAgICBvbkFuaW1TdGFydChyZWFkVmlldy5kZWZhdWx0QW5pbWF0aW9uU3BlZWQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb25TY3JvbGwoZXZlbnQ6IE1vdGlvbkV2ZW50KSB7CiAgICAgICAgdmFsIGFjdGlvbjogSW50ID0gZXZlbnQuYWN0aW9uCiAgICAgICAgdmFsIHBvaW50ZXJVcCA9CiAgICAgICAgICAgIGFjdGlvbiBhbmQgTW90aW9uRXZlbnQuQUNUSU9OX01BU0sgPT0gTW90aW9uRXZlbnQuQUNUSU9OX1BPSU5URVJfVVAKICAgICAgICB2YWwgc2tpcEluZGV4ID0gaWYgKHBvaW50ZXJVcCkgZXZlbnQuYWN0aW9uSW5kZXggZWxzZSAtMQogICAgICAgIC8vIERldGVybWluZSBmb2NhbCBwb2ludAogICAgICAgIHZhciBzdW1YID0gMGYKICAgICAgICB2YXIgc3VtWSA9IDBmCiAgICAgICAgdmFsIGNvdW50OiBJbnQgPSBldmVudC5wb2ludGVyQ291bnQKICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCBjb3VudCkgewogICAgICAgICAgICBpZiAoc2tpcEluZGV4ID09IGkpIGNvbnRpbnVlCiAgICAgICAgICAgIHN1bVggKz0gZXZlbnQuZ2V0WChpKQogICAgICAgICAgICBzdW1ZICs9IGV2ZW50LmdldFkoaSkKICAgICAgICB9CiAgICAgICAgdmFsIGRpdiA9IGlmIChwb2ludGVyVXApIGNvdW50IC0gMSBlbHNlIGNvdW50CiAgICAgICAgdmFsIGZvY3VzWCA9IHN1bVggLyBkaXYKICAgICAgICB2YWwgZm9jdXNZID0gc3VtWSAvIGRpdgogICAgICAgIC8v5Yik5pat5piv5ZCm56e75Yqo5LqGCiAgICAgICAgaWYgKCFpc01vdmVkKSB7CiAgICAgICAgICAgIHZhbCBkZWx0YVggPSAoZm9jdXNYIC0gc3RhcnRYKS50b0ludCgpCiAgICAgICAgICAgIHZhbCBkZWx0YVkgPSAoZm9jdXNZIC0gc3RhcnRZKS50b0ludCgpCiAgICAgICAgICAgIHZhbCBkaXN0YW5jZSA9IGRlbHRhWCAqIGRlbHRhWCArIGRlbHRhWSAqIGRlbHRhWQogICAgICAgICAgICBpc01vdmVkID0gZGlzdGFuY2UgPiBzbG9wU3F1YXJlCiAgICAgICAgICAgIGlmIChpc01vdmVkKSB7CiAgICAgICAgICAgICAgICBpZiAoc3VtWCAtIHN0YXJ0WCA+IDApIHsKICAgICAgICAgICAgICAgICAgICAvL+WmguaenOS4iuS4gOmhteS4jeWtmOWcqAogICAgICAgICAgICAgICAgICAgIGlmICghaGFzUHJldigpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG5vTmV4dCA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHNldERpcmVjdGlvbihQYWdlRGlyZWN0aW9uLlBSRVYpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIC8v5aaC5p6c5LiN5a2Y5Zyo6KGo56S65rKh5pyJ5LiL5LiA6aG15LqGCiAgICAgICAgICAgICAgICAgICAgaWYgKCFoYXNOZXh0KCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgbm9OZXh0ID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgc2V0RGlyZWN0aW9uKFBhZ2VEaXJlY3Rpb24uTkVYVCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmICghc25hcHNob3RDYXB0dXJlUmVhZHkpIHJldHVybgogICAgICAgICAgICAgICAgcmVhZFZpZXcuc2V0U3RhcnRQb2ludChldmVudC54LCBldmVudC55LCBmYWxzZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoaXNNb3ZlZCkgewogICAgICAgICAgICBpc0NhbmNlbCA9IGlmIChtRGlyZWN0aW9uID09IFBhZ2VEaXJlY3Rpb24uTkVYVCkgc3VtWCA+IGxhc3RYIGVsc2Ugc3VtWCA8IGxhc3RYCiAgICAgICAgICAgIGlzUnVubmluZyA9IHRydWUKICAgICAgICAgICAgLy/orr7nva7op6bmkbjngrkKICAgICAgICAgICAgcmVhZFZpZXcuc2V0VG91Y2hQb2ludChzdW1YLCBzdW1ZKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gYWJvcnRBbmltKCkgewogICAgICAgIGlzU3RhcnRlZCA9IGZhbHNlCiAgICAgICAgaXNNb3ZlZCA9IGZhbHNlCiAgICAgICAgaXNSdW5uaW5nID0gZmFsc2UKICAgICAgICBpZiAoIXNjcm9sbGVyLmlzRmluaXNoZWQpIHsKICAgICAgICAgICAgcmVhZFZpZXcuaXNBYm9ydEFuaW0gPSB0cnVlCiAgICAgICAgICAgIHNjcm9sbGVyLmFib3J0QW5pbWF0aW9uKCkKICAgICAgICAgICAgaWYgKCFpc0NhbmNlbCkgewogICAgICAgICAgICAgICAgcmVhZFZpZXcuZmlsbFBhZ2UobURpcmVjdGlvbikKICAgICAgICAgICAgICAgIGZsdXNoRGVmZXJyZWRBbmltYXRpb25SZWZyZXNoKCkKICAgICAgICAgICAgICAgIHJlYWRWaWV3LnBvc3RJbnZhbGlkYXRlT25BbmltYXRpb24oKQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmVhZFZpZXcuaXNBYm9ydEFuaW0gPSBmYWxzZQogICAgICAgICAgICBmbHVzaERlZmVycmVkQW5pbWF0aW9uUmVmcmVzaCgpCiAgICAgICAgfQogICAgICAgIHJlYWRWaWV3LmZsdXNoUGVuZGluZ0FkdmFuY2VkVGl0bGVDb21wb3NpdGlvbnMoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBuZXh0UGFnZUJ5QW5pbShhbmltYXRpb25TcGVlZDogSW50KSB7CiAgICAgICAgYWJvcnRBbmltKCkKICAgICAgICBpZiAoIWhhc05leHQoKSkgcmV0dXJuCiAgICAgICAgc2V0RGlyZWN0aW9uKFBhZ2VEaXJlY3Rpb24uTkVYVCkKICAgICAgICBpZiAoIXNuYXBzaG90Q2FwdHVyZVJlYWR5KSByZXR1cm4KICAgICAgICB2YWwgeSA9IHdoZW4gewogICAgICAgICAgICBzdGFydFkgPiB2aWV3SGVpZ2h0IC8gMiAtPiB2aWV3SGVpZ2h0LnRvRmxvYXQoKSAqIDAuOWYKICAgICAgICAgICAgZWxzZSAtPiAxZgogICAgICAgIH0KICAgICAgICByZWFkVmlldy5zZXRTdGFydFBvaW50KHZpZXdXaWR0aC50b0Zsb2F0KCkgKiAwLjlmLCB5LCBmYWxzZSkKICAgICAgICBvbkFuaW1TdGFydChhbmltYXRpb25TcGVlZCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcHJldlBhZ2VCeUFuaW0oYW5pbWF0aW9uU3BlZWQ6IEludCkgewogICAgICAgIGFib3J0QW5pbSgpCiAgICAgICAgaWYgKCFoYXNQcmV2KCkpIHJldHVybgogICAgICAgIHNldERpcmVjdGlvbihQYWdlRGlyZWN0aW9uLlBSRVYpCiAgICAgICAgaWYgKCFzbmFwc2hvdENhcHR1cmVSZWFkeSkgcmV0dXJuCiAgICAgICAgcmVhZFZpZXcuc2V0U3RhcnRQb2ludCgwZiwgdmlld0hlaWdodC50b0Zsb2F0KCksIGZhbHNlKQogICAgICAgIG9uQW5pbVN0YXJ0KGFuaW1hdGlvblNwZWVkKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3koKSB7CiAgICAgICAgc3VwZXIub25EZXN0cm95KCkKICAgICAgICByZWFkVmlldy5yZXN1bWVBZHZhbmNlZFRpdGxlQW5pbWF0aW9uc0FmdGVyUGFnZVR1cm4oKQogICAgICAgIHByZXZSZWNvcmRlci5yZWN5Y2xlKCkKICAgICAgICBjdXJSZWNvcmRlci5yZWN5Y2xlKCkKICAgICAgICBuZXh0UmVjb3JkZXIucmVjeWNsZSgpCiAgICB9Cgp9Cg==
+package io.legado.app.ui.book.read.page.delegate
+
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.view.MotionEvent
+import io.legado.app.constant.AppLog
+import io.legado.app.ui.book.read.page.PageView
+import io.legado.app.ui.book.read.page.ReadView
+import io.legado.app.ui.book.read.page.entities.PageDirection
+import io.legado.app.utils.canvasrecorder.CanvasRecorderFactory
+import io.legado.app.utils.screenshot
+
+abstract class HorizontalPageDelegate(readView: ReadView) : PageDelegate(readView) {
+
+    protected var curRecorder = CanvasRecorderFactory.create()
+    protected var prevRecorder = CanvasRecorderFactory.create()
+    protected var nextRecorder = CanvasRecorderFactory.create()
+    protected var curSnapRev = -1L
+    protected var prevSnapRev = -1L
+    protected var nextSnapRev = -1L
+    protected var snapshotCaptureReady = true
+    protected open val capturesPageSnapshots = true
+    private val slopSquare get() = readView.pageSlopSquare2
+
+    override fun setDirection(direction: PageDirection) {
+        super.setDirection(direction)
+        if (direction != PageDirection.PREV && direction != PageDirection.NEXT) {
+            snapshotCaptureReady = true
+            return
+        }
+        if (capturesPageSnapshots) {
+            readView.freezeAdvancedTitleAnimationsForPageTurn()
+        }
+        snapshotCaptureReady = setBitmap()
+        if (!snapshotCaptureReady) rejectSnapshotCapture()
+    }
+
+    /**
+     * Capture page-turn bitmaps while idle so the first finger swipe does not pay
+     * full Lottie hierarchy draw cost on the gesture thread.
+     * step 0/1/2 capture one page; 3 refreshes any still-dirty pages.
+     */
+    override fun prewarmPageSnapshots(step: Int) {
+        if (isRunning || isStarted) return
+        when (step) {
+            0 -> ensurePageSnap(curPage, curRecorder, curSnapRev) { curSnapRev = it }
+            1 -> ensurePageSnap(nextPage, nextRecorder, nextSnapRev) { nextSnapRev = it }
+            2 -> ensurePageSnap(prevPage, prevRecorder, prevSnapRev) { prevSnapRev = it }
+            else -> {
+                ensurePageSnap(curPage, curRecorder, curSnapRev) { curSnapRev = it }
+                ensurePageSnap(nextPage, nextRecorder, nextSnapRev) { nextSnapRev = it }
+                ensurePageSnap(prevPage, prevRecorder, prevSnapRev) { prevSnapRev = it }
+            }
+        }
+    }
+
+    protected fun ensurePageSnap(
+        page: PageView,
+        recorder: io.legado.app.utils.canvasrecorder.CanvasRecorder,
+        cachedRev: Long,
+        commitRev: (Long) -> Unit,
+    ): Boolean {
+        if (page.width <= 0 || page.height <= 0) {
+            recorder.invalidate()
+            commitRev(-1L)
+            return false
+        }
+        val rev = page.snapRevision
+        if (cachedRev == rev && recorder.width == page.width && recorder.height == page.height && !recorder.isDirty()) {
+            return true
+        }
+        return runCatching {
+            page.screenshot(recorder)
+            commitRev(rev)
+            true
+        }.getOrElse { error ->
+            recorder.invalidate()
+            commitRev(-1L)
+            AppLog.put("Page-turn recorder capture failed", error)
+            false
+        }
+    }
+
+    open fun setBitmap(): Boolean {
+        return when (mDirection) {
+            PageDirection.PREV -> {
+                val prevReady = ensurePageSnap(prevPage, prevRecorder, prevSnapRev) {
+                    prevSnapRev = it
+                }
+                val currentReady = ensurePageSnap(curPage, curRecorder, curSnapRev) {
+                    curSnapRev = it
+                }
+                prevReady && currentReady
+            }
+
+            PageDirection.NEXT -> {
+                val nextReady = ensurePageSnap(nextPage, nextRecorder, nextSnapRev) {
+                    nextSnapRev = it
+                }
+                val currentReady = ensurePageSnap(curPage, curRecorder, curSnapRev) {
+                    curSnapRev = it
+                }
+                nextReady && currentReady
+            }
+
+            else -> true
+        }
+    }
+
+    protected fun captureBitmapSnapshot(
+        page: PageView,
+        current: Bitmap?,
+        canvas: Canvas
+    ): Bitmap? {
+        if (page.width <= 0 || page.height <= 0) {
+            current?.takeUnless(Bitmap::isRecycled)?.recycle()
+            return null
+        }
+        return runCatching {
+            requireNotNull(page.screenshot(current, canvas))
+        }.getOrElse { error ->
+            current?.takeUnless(Bitmap::isRecycled)?.recycle()
+            AppLog.put("Page-turn bitmap capture failed", error)
+            null
+        }
+    }
+
+    internal fun rejectSnapshotCapture() {
+        snapshotCaptureReady = false
+        isCancel = true
+        if (!scroller.isFinished) scroller.abortAnimation()
+        isStarted = false
+        isMoved = false
+        isRunning = false
+        mDirection = PageDirection.NONE
+        flushDeferredAnimationRefresh()
+        readView.resumeAdvancedTitleAnimationsAfterPageTurn()
+        readView.flushPendingAdvancedTitleCompositions()
+        readView.postInvalidateOnAnimation()
+    }
+
+    fun upRecorder() {
+        curRecorder.recycle()
+        prevRecorder.recycle()
+        nextRecorder.recycle()
+        curRecorder = CanvasRecorderFactory.create()
+        prevRecorder = CanvasRecorderFactory.create()
+        nextRecorder = CanvasRecorderFactory.create()
+        curSnapRev = -1L
+        prevSnapRev = -1L
+        nextSnapRev = -1L
+    }
+
+    override fun onTouch(event: MotionEvent) {
+        when (event.action) {
+            MotionEvent.ACTION_DOWN -> {
+                abortAnim()
+            }
+
+            MotionEvent.ACTION_MOVE -> {
+                onScroll(event)
+            }
+
+            MotionEvent.ACTION_CANCEL, MotionEvent.ACTION_UP -> {
+                onAnimStart(readView.defaultAnimationSpeed)
+            }
+        }
+    }
+
+    private fun onScroll(event: MotionEvent) {
+        val action: Int = event.action
+        val pointerUp =
+            action and MotionEvent.ACTION_MASK == MotionEvent.ACTION_POINTER_UP
+        val skipIndex = if (pointerUp) event.actionIndex else -1
+        // Determine focal point
+        var sumX = 0f
+        var sumY = 0f
+        val count: Int = event.pointerCount
+        for (i in 0 until count) {
+            if (skipIndex == i) continue
+            sumX += event.getX(i)
+            sumY += event.getY(i)
+        }
+        val div = if (pointerUp) count - 1 else count
+        val focusX = sumX / div
+        val focusY = sumY / div
+        //判断是否移动了
+        if (!isMoved) {
+            val deltaX = (focusX - startX).toInt()
+            val deltaY = (focusY - startY).toInt()
+            val distance = deltaX * deltaX + deltaY * deltaY
+            isMoved = distance > slopSquare
+            if (isMoved) {
+                if (sumX - startX > 0) {
+                    //如果上一页不存在
+                    if (!hasPrev()) {
+                        noNext = true
+                        return
+                    }
+                    setDirection(PageDirection.PREV)
+                } else {
+                    //如果不存在表示没有下一页了
+                    if (!hasNext()) {
+                        noNext = true
+                        return
+                    }
+                    setDirection(PageDirection.NEXT)
+                }
+                if (!snapshotCaptureReady) return
+                readView.setStartPoint(event.x, event.y, false)
+            }
+        }
+        if (isMoved) {
+            isCancel = if (mDirection == PageDirection.NEXT) sumX > lastX else sumX < lastX
+            isRunning = true
+            //设置触摸点
+            readView.setTouchPoint(sumX, sumY)
+        }
+    }
+
+    override fun abortAnim() {
+        isStarted = false
+        isMoved = false
+        isRunning = false
+        if (!scroller.isFinished) {
+            readView.isAbortAnim = true
+            scroller.abortAnimation()
+            if (!isCancel) {
+                readView.fillPage(mDirection)
+                flushDeferredAnimationRefresh()
+                readView.postInvalidateOnAnimation()
+            }
+        } else {
+            readView.isAbortAnim = false
+            flushDeferredAnimationRefresh()
+        }
+        readView.flushPendingAdvancedTitleCompositions()
+    }
+
+    override fun nextPageByAnim(animationSpeed: Int) {
+        abortAnim()
+        if (!hasNext()) return
+        setDirection(PageDirection.NEXT)
+        if (!snapshotCaptureReady) return
+        val y = when {
+            startY > viewHeight / 2 -> viewHeight.toFloat() * 0.9f
+            else -> 1f
+        }
+        readView.setStartPoint(viewWidth.toFloat() * 0.9f, y, false)
+        onAnimStart(animationSpeed)
+    }
+
+    override fun prevPageByAnim(animationSpeed: Int) {
+        abortAnim()
+        if (!hasPrev()) return
+        setDirection(PageDirection.PREV)
+        if (!snapshotCaptureReady) return
+        readView.setStartPoint(0f, viewHeight.toFloat(), false)
+        onAnimStart(animationSpeed)
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        readView.resumeAdvancedTitleAnimationsAfterPageTurn()
+        prevRecorder.recycle()
+        curRecorder.recycle()
+        nextRecorder.recycle()
+    }
+
+}

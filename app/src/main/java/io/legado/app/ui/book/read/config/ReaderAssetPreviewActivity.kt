@@ -1,1 +1,83 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5jb25maWcKCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC50ZXh0LmZvcm1hdC5Gb3JtYXR0ZXIKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlJlc291cmNlUmVxdWVzdAppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViUmVzb3VyY2VSZXNwb25zZQppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViVmlldwppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViVmlld0NsaWVudAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuQWN0aXZpdHlSZWFkZXJBc3NldFByZXZpZXdCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyLlJlYWRlckFzc2V0UmVmZXJlbmNlcwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRlci5SZWFkZXJBc3NldHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmFwcGx5VWlCb2R5VHlwZWZhY2VEZWVwCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5wcmltYXJ5VGV4dENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS50aGVtZUNhcmRDb2xvck9yRGVmYXVsdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudWlUeXBlZmFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlld2JpbmRpbmdkZWxlZ2F0ZS52aWV3QmluZGluZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IG9yZy5qc291cC5ub2Rlcy5Eb2N1bWVudAppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlJbnB1dFN0cmVhbQoKY2xhc3MgUmVhZGVyQXNzZXRQcmV2aWV3QWN0aXZpdHkgOiBCYXNlQWN0aXZpdHk8QWN0aXZpdHlSZWFkZXJBc3NldFByZXZpZXdCaW5kaW5nPigpIHsKICAgIG92ZXJyaWRlIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKEFjdGl2aXR5UmVhZGVyQXNzZXRQcmV2aWV3QmluZGluZzo6aW5mbGF0ZSkKCiAgICBvdmVycmlkZSBmdW4gb25BY3Rpdml0eUNyZWF0ZWQoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgYmluZGluZy5yb290LmFwcGx5VWlCb2R5VHlwZWZhY2VEZWVwKHVpVHlwZWZhY2UoKSkKICAgICAgICBiaW5kaW5nLnByZXZpZXcuc2V0dGluZ3MuYXBwbHkgewogICAgICAgICAgICBqYXZhU2NyaXB0RW5hYmxlZCA9IGZhbHNlOyBhbGxvd0ZpbGVBY2Nlc3MgPSBmYWxzZTsgYWxsb3dDb250ZW50QWNjZXNzID0gZmFsc2U7IGJsb2NrTmV0d29ya0xvYWRzID0gdHJ1ZQogICAgICAgIH0KICAgICAgICBiaW5kaW5nLnByZXZpZXcud2ViVmlld0NsaWVudCA9IG9iamVjdCA6IFdlYlZpZXdDbGllbnQoKSB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBzaG91bGRJbnRlcmNlcHRSZXF1ZXN0KHZpZXc6IFdlYlZpZXcsIHJlcXVlc3Q6IFdlYlJlc291cmNlUmVxdWVzdCk6IFdlYlJlc291cmNlUmVzcG9uc2UgewogICAgICAgICAgICAgICAgdmFsIHJlc291cmNlID0gaWYgKHJlcXVlc3QubWV0aG9kID09ICJHRVQiIHx8IHJlcXVlc3QubWV0aG9kID09ICJIRUFEIikgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgICAgIFJlYWRlckFzc2V0cy5yZXNvdXJjZShyZXF1ZXN0LnVybC50b1N0cmluZygpLCByZXF1ZXN0Lm1ldGhvZCA9PSAiSEVBRCIpCiAgICAgICAgICAgICAgICB9LmdldE9yTnVsbCgpIGVsc2UgbnVsbAogICAgICAgICAgICAgICAgcmV0dXJuIHJlc291cmNlPy5sZXQgeyBXZWJSZXNvdXJjZVJlc3BvbnNlKGl0Lm1pbWVUeXBlLCBpdC5lbmNvZGluZywgaXQuc3RhdHVzQ29kZSwgaXQucmVhc29uUGhyYXNlLCBpdC5oZWFkZXJzLCBpdC5zdHJlYW0pIH0KICAgICAgICAgICAgICAgICAgICA/OiBXZWJSZXNvdXJjZVJlc3BvbnNlKCJ0ZXh0L3BsYWluIiwgIlVURi04IiwgQnl0ZUFycmF5SW5wdXRTdHJlYW0oYnl0ZUFycmF5T2YoKSkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIHNob3VsZE92ZXJyaWRlVXJsTG9hZGluZyh2aWV3OiBXZWJWaWV3LCByZXF1ZXN0OiBXZWJSZXNvdXJjZVJlcXVlc3QpID0gdHJ1ZQogICAgICAgIH0KICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgdmFsIGFzc2V0ID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgICAgICAgICB2YWwgaWQgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoImFzc2V0SWQiKS5vckVtcHR5KCkKICAgICAgICAgICAgICAgICAgICBSZWFkZXJBc3NldHMuc3RvcmUuZmluZChpZCk/LmFsc28geyBSZWFkZXJBc3NldHMuc3RvcmUudmVyaWZpZWRCeXRlcyhpZCkgfQogICAgICAgICAgICAgICAgICAgICAgICA/OiBlcnJvcihnZXRTdHJpbmcoUi5zdHJpbmcucmVhZGVyX2Fzc2V0c19taXNzaW5nKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGJpbmRpbmcudGl0bGVCYXIudGl0bGUgPSBhc3NldC5uYW1lCiAgICAgICAgICAgICAgICBiaW5kaW5nLnR2SW5mby50ZXh0ID0gbGlzdE9mKGFzc2V0LmV4dGVuc2lvbi51cHBlcmNhc2UoKSwgRm9ybWF0dGVyLmZvcm1hdEZpbGVTaXplKHRoaXNAUmVhZGVyQXNzZXRQcmV2aWV3QWN0aXZpdHksIGFzc2V0LnNpemUpLAogICAgICAgICAgICAgICAgICAgIGlmIChhc3NldC5raW5kID09ICJpbWFnZSIpICIke2Fzc2V0LndpZHRofSDDlyAke2Fzc2V0LmhlaWdodH0iIGVsc2UgZ2V0U3RyaW5nKFIuc3RyaW5nLnJlYWRlcl9hc3NldHNfZm9udHMpKS5qb2luVG9TdHJpbmcoIiDCtyAiKQogICAgICAgICAgICAgICAgdmFsIGRvYyA9IERvY3VtZW50LmNyZWF0ZVNoZWxsKCIiKQogICAgICAgICAgICAgICAgZG9jLmhlYWQoKS5hcHBlbmRFbGVtZW50KCJtZXRhIikuYXR0cigibmFtZSIsICJ2aWV3cG9ydCIpLmF0dHIoImNvbnRlbnQiLCAid2lkdGg9ZGV2aWNlLXdpZHRoLGluaXRpYWwtc2NhbGU9MSIpCiAgICAgICAgICAgICAgICB2YWwgZmFtaWx5ID0gUmVhZGVyQXNzZXRSZWZlcmVuY2VzLmZvbnRGYW1pbHkoYXNzZXQuaWQpCiAgICAgICAgICAgICAgICB2YWwgYmFja2dyb3VuZCA9ICIjJTA2eCIuZm9ybWF0KHRoZW1lQ2FyZENvbG9yT3JEZWZhdWx0KCkgYW5kIDB4ZmZmZmZmKQogICAgICAgICAgICAgICAgdmFsIGZvcmVncm91bmQgPSAiIyUwNngiLmZvcm1hdChwcmltYXJ5VGV4dENvbG9yIGFuZCAweGZmZmZmZikKICAgICAgICAgICAgICAgIGRvYy5oZWFkKCkuYXBwZW5kRWxlbWVudCgic3R5bGUiKS5hcHBlbmRUZXh0KAogICAgICAgICAgICAgICAgICAgICJodG1sLGJvZHl7bWFyZ2luOjA7bWluLWhlaWdodDoxMDAlO2JveC1zaXppbmc6Ym9yZGVyLWJveDt9Ym9keXtwYWRkaW5nOjI0cHg7YmFja2dyb3VuZDokYmFja2dyb3VuZDtjb2xvcjokZm9yZWdyb3VuZDt9IiArCiAgICAgICAgICAgICAgICAgICAgICAgICJpbWd7ZGlzcGxheTpibG9jazttYXgtd2lkdGg6MTAwJTttYXgtaGVpZ2h0Ojgwdmg7bWFyZ2luOmF1dG87b2JqZWN0LWZpdDpjb250YWluO30iICsKICAgICAgICAgICAgICAgICAgICAgICAgUmVhZGVyQXNzZXRSZWZlcmVuY2VzLmZvbnRDc3MoZmFtaWx5KSArICJwe2ZvbnQtZmFtaWx5OickZmFtaWx5JyxzZXJpZjtmb250LXNpemU6MjRweDtsaW5lLWhlaWdodDoxLjg7d2hpdGUtc3BhY2U6cHJlLXdyYXA7fSIpCiAgICAgICAgICAgICAgICBpZiAoYXNzZXQua2luZCA9PSAiaW1hZ2UiKSBkb2MuYm9keSgpLmFwcGVuZEVsZW1lbnQoImltZyIpLmF0dHIoInNyYyIsIFJlYWRlckFzc2V0UmVmZXJlbmNlcy51cmwoYXNzZXQuaWQpKS5hdHRyKCJhbHQiLCBhc3NldC5uYW1lKQogICAgICAgICAgICAgICAgZWxzZSBkb2MuYm9keSgpLmFwcGVuZEVsZW1lbnQoInAiKS50ZXh0KGdldFN0cmluZyhSLnN0cmluZy5yZWFkZXJfYXNzZXRzX2ZvbnRfc2FtcGxlKSkKICAgICAgICAgICAgICAgIGJpbmRpbmcucHJldmlldy5sb2FkRGF0YVdpdGhCYXNlVVJMKCJodHRwczovL3JlYWRlci1hc3NldHMtcHJldmlldy5lcHViLmxvY2FsLyIsIGRvYy5vdXRlckh0bWwoKSwgInRleHQvaHRtbCIsICJVVEYtOCIsIG51bGwpCiAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIGlmIChlcnJvciBpcyBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHRocm93IGVycm9yCiAgICAgICAgICAgICAgICB0b2FzdE9uVWkoZXJyb3IubG9jYWxpemVkTWVzc2FnZSkKICAgICAgICAgICAgICAgIGZpbmlzaCgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRGVzdHJveSgpIHsKICAgICAgICBiaW5kaW5nLnByZXZpZXcuc3RvcExvYWRpbmcoKQogICAgICAgIChiaW5kaW5nLnByZXZpZXcucGFyZW50IGFzPyBWaWV3R3JvdXApPy5yZW1vdmVWaWV3KGJpbmRpbmcucHJldmlldykKICAgICAgICBiaW5kaW5nLnByZXZpZXcuZGVzdHJveSgpCiAgICAgICAgc3VwZXIub25EZXN0cm95KCkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.config
+
+import android.os.Bundle
+import android.text.format.Formatter
+import android.view.ViewGroup
+import android.webkit.WebResourceRequest
+import android.webkit.WebResourceResponse
+import android.webkit.WebView
+import android.webkit.WebViewClient
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.BaseActivity
+import io.legado.app.databinding.ActivityReaderAssetPreviewBinding
+import io.legado.app.help.reader.ReaderAssetReferences
+import io.legado.app.help.reader.ReaderAssets
+import io.legado.app.lib.theme.applyUiBodyTypefaceDeep
+import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.lib.theme.themeCardColorOrDefault
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import org.jsoup.nodes.Document
+import java.io.ByteArrayInputStream
+
+class ReaderAssetPreviewActivity : BaseActivity<ActivityReaderAssetPreviewBinding>() {
+    override val binding by viewBinding(ActivityReaderAssetPreviewBinding::inflate)
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        binding.root.applyUiBodyTypefaceDeep(uiTypeface())
+        binding.preview.settings.apply {
+            javaScriptEnabled = false; allowFileAccess = false; allowContentAccess = false; blockNetworkLoads = true
+        }
+        binding.preview.webViewClient = object : WebViewClient() {
+            override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse {
+                val resource = if (request.method == "GET" || request.method == "HEAD") runCatching {
+                    ReaderAssets.resource(request.url.toString(), request.method == "HEAD")
+                }.getOrNull() else null
+                return resource?.let { WebResourceResponse(it.mimeType, it.encoding, it.statusCode, it.reasonPhrase, it.headers, it.stream) }
+                    ?: WebResourceResponse("text/plain", "UTF-8", ByteArrayInputStream(byteArrayOf()))
+            }
+            override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest) = true
+        }
+        lifecycleScope.launch {
+            try {
+                val asset = withContext(Dispatchers.IO) {
+                    val id = intent.getStringExtra("assetId").orEmpty()
+                    ReaderAssets.store.find(id)?.also { ReaderAssets.store.verifiedBytes(id) }
+                        ?: error(getString(R.string.reader_assets_missing))
+                }
+                binding.titleBar.title = asset.name
+                binding.tvInfo.text = listOf(asset.extension.uppercase(), Formatter.formatFileSize(this@ReaderAssetPreviewActivity, asset.size),
+                    if (asset.kind == "image") "${asset.width} × ${asset.height}" else getString(R.string.reader_assets_fonts)).joinToString(" · ")
+                val doc = Document.createShell("")
+                doc.head().appendElement("meta").attr("name", "viewport").attr("content", "width=device-width,initial-scale=1")
+                val family = ReaderAssetReferences.fontFamily(asset.id)
+                val background = "#%06x".format(themeCardColorOrDefault() and 0xffffff)
+                val foreground = "#%06x".format(primaryTextColor and 0xffffff)
+                doc.head().appendElement("style").appendText(
+                    "html,body{margin:0;min-height:100%;box-sizing:border-box;}body{padding:24px;background:$background;color:$foreground;}" +
+                        "img{display:block;max-width:100%;max-height:80vh;margin:auto;object-fit:contain;}" +
+                        ReaderAssetReferences.fontCss(family) + "p{font-family:'$family',serif;font-size:24px;line-height:1.8;white-space:pre-wrap;}")
+                if (asset.kind == "image") doc.body().appendElement("img").attr("src", ReaderAssetReferences.url(asset.id)).attr("alt", asset.name)
+                else doc.body().appendElement("p").text(getString(R.string.reader_assets_font_sample))
+                binding.preview.loadDataWithBaseURL("https://reader-assets-preview.epub.local/", doc.outerHtml(), "text/html", "UTF-8", null)
+            } catch (error: Exception) {
+                if (error is CancellationException) throw error
+                toastOnUi(error.localizedMessage)
+                finish()
+            }
+        }
+    }
+
+    override fun onDestroy() {
+        binding.preview.stopLoading()
+        (binding.preview.parent as? ViewGroup)?.removeView(binding.preview)
+        binding.preview.destroy()
+        super.onDestroy()
+    }
+}

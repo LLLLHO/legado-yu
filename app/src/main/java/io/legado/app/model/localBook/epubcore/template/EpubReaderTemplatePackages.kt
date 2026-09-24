@@ -1,1 +1,190 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5Hc29uCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyLlJlYWRlckFzc2V0TGlicmFyeQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRlci5SZWFkZXJBc3NldFJlZmVyZW5jZXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5yZWFkZXIuUmVhZGVyQXNzZXRTdG9yZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRlci5SZWFkZXJBc3NldHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuY29tcHJlc3MuU2FmZVppcEV4dHJhY3RvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5jb21wcmVzcy5TYWZlWmlwTGltaXRzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnJlYWRCeXRlc0xpbWl0ZWQKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLk91dHB1dFN0cmVhbQppbXBvcnQgamF2YS5uaW8uQnl0ZUJ1ZmZlcgppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5Db2RpbmdFcnJvckFjdGlvbgppbXBvcnQgamF2YS51dGlsLlVVSUQKaW1wb3J0IGphdmEudXRpbC56aXAuQ1JDMzIKaW1wb3J0IGphdmEudXRpbC56aXAuWmlwRW50cnkKaW1wb3J0IGphdmEudXRpbC56aXAuWmlwRmlsZQppbXBvcnQgamF2YS51dGlsLnppcC5aaXBPdXRwdXRTdHJlYW0KCi8qKiBTQUYgY2FsbGVycyBzdXBwbHkgc3RyZWFtczsgcGFja2FnZSBwYXJzaW5nIGFuZCBsaWJyYXJ5IGNvbW1pdHMgcnVuIG9uIHRoZWlyIElPIGRpc3BhdGNoZXIuICovCm9iamVjdCBFcHViUmVhZGVyVGVtcGxhdGVQYWNrYWdlcyB7CiAgICBjb25zdCB2YWwgbWltZVR5cGUgPSAiYXBwbGljYXRpb24vemlwIgoKICAgIGZ1biBleHBvcnRUZW1wbGF0ZShpZDogU3RyaW5nLCBvdXRwdXQ6IE91dHB1dFN0cmVhbSkgewogICAgICAgIHZhbCB0ZW1wbGF0ZSA9IHJlcXVpcmVOb3ROdWxsKEVwdWJSZWFkZXJUZW1wbGF0ZVN0b3JlLnJlc29sdmUoaWQpKSB7ICLmqKHmnb/kuI3lrZjlnKgiIH0KICAgICAgICBFcHViUmVhZGVyVGVtcGxhdGVQYWNrYWdlQXJjaGl2ZS53cml0ZVRlbXBsYXRlKHRlbXBsYXRlLCBvdXRwdXQsIFJlYWRlckFzc2V0cy5zdG9yZSkKICAgIH0KCiAgICBmdW4gZXhwb3J0QmFja3VwKG91dHB1dDogT3V0cHV0U3RyZWFtKSB7CiAgICAgICAgRXB1YlJlYWRlclRlbXBsYXRlUGFja2FnZUFyY2hpdmUud3JpdGVMaWJyYXJ5KEVwdWJSZWFkZXJUZW1wbGF0ZVN0b3JlLmV4cG9ydExpYnJhcnkoKSwgb3V0cHV0LCBSZWFkZXJBc3NldHMuc3RvcmUpCiAgICB9CgogICAgZnVuIGltcG9ydFBhY2thZ2UoaW5wdXQ6IElucHV0U3RyZWFtKTogTGlzdDxFcHViUmVhZGVyVGVtcGxhdGU+IHsKICAgICAgICB2YWwgbGlicmFyeSA9IEVwdWJSZWFkZXJUZW1wbGF0ZVBhY2thZ2VBcmNoaXZlLnJlYWQoaW5wdXQsIGFwcEN0eC5jYWNoZURpciwgUmVhZGVyQXNzZXRzLnN0b3JlKQogICAgICAgIHJldHVybiBFcHViUmVhZGVyVGVtcGxhdGVTdG9yZS5pbXBvcnRMaWJyYXJ5KGxpYnJhcnkpCiAgICB9Cn0KCi8qKiBBdXRob3Igc3RyaW5ncyByZW1haW4gdW5jaGFuZ2VkOyByZWZlcmVuY2VkIGltYWdlcy9mb250cyB0cmF2ZWwgYmVzaWRlIHRoZSBKU09OIGRvY3VtZW50LiAqLwppbnRlcm5hbCBvYmplY3QgRXB1YlJlYWRlclRlbXBsYXRlUGFja2FnZUFyY2hpdmUgewogICAgY29uc3QgdmFsIE1BWF9QQUNLQUdFX0JZVEVTID0gNjRMICogMTAyNEwgKiAxMDI0TAogICAgY29uc3QgdmFsIE1BWF9NQU5JRkVTVF9CWVRFUyA9IDMyTCAqIDEwMjRMICogMTAyNEwKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9URU1QTEFURVMgPSA1MTIKICAgIHByaXZhdGUgY29uc3QgdmFsIFNJTkdMRV9GSUxFID0gInJlYWRlclRlbXBsYXRlLmpzb24iCiAgICBwcml2YXRlIGNvbnN0IHZhbCBMSUJSQVJZX0ZJTEUgPSAicmVhZGVyVGVtcGxhdGVzLmpzb24iCiAgICBwcml2YXRlIHZhbCBsaW1pdHMgPSBTYWZlWmlwTGltaXRzKAogICAgICAgIG1heEVudHJpZXMgPSAyNjAsCiAgICAgICAgbWF4RW50cnlCeXRlcyA9IE1BWF9QQUNLQUdFX0JZVEVTLAogICAgICAgIG1heFRvdGFsQnl0ZXMgPSBNQVhfUEFDS0FHRV9CWVRFUywKICAgICAgICBtYXhDb21wcmVzc2lvblJhdGlvID0gMjUwTAogICAgKQoKICAgIGZ1biByZWFkKGlucHV0OiBJbnB1dFN0cmVhbSwgdGVtcG9yYXJ5Um9vdDogRmlsZSwgYXNzZXRzOiBSZWFkZXJBc3NldFN0b3JlPyA9IG51bGwpOiBFcHViUmVhZGVyVGVtcGxhdGVMaWJyYXJ5IHsKICAgICAgICB2YWwgZGlyZWN0b3J5ID0gRmlsZSh0ZW1wb3JhcnlSb290LCAicmVhZGVyLXRlbXBsYXRlLWltcG9ydC0iICsgVVVJRC5yYW5kb21VVUlEKCkpCiAgICAgICAgY2hlY2soZGlyZWN0b3J5Lm1rZGlycygpKSB7ICLml6Dms5XliJvlu7rlr7zlhaXnm67lvZUiIH0KICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgaW5jb21pbmcgPSBGaWxlKGRpcmVjdG9yeSwgImluY29taW5nIikKICAgICAgICAgICAgaW5wdXQudXNlIHsgc291cmNlIC0+CiAgICAgICAgICAgICAgICBpbmNvbWluZy5vdXRwdXRTdHJlYW0oKS51c2UgeyB0YXJnZXQgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgYnVmZmVyID0gQnl0ZUFycmF5KERFRkFVTFRfQlVGRkVSX1NJWkUpCiAgICAgICAgICAgICAgICAgICAgdmFyIHNpemUgPSAwTAogICAgICAgICAgICAgICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBjb3VudCA9IHNvdXJjZS5yZWFkKGJ1ZmZlcikKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGNvdW50IDwgMCkgYnJlYWsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGNvdW50ID09IDApIGNvbnRpbnVlCiAgICAgICAgICAgICAgICAgICAgICAgIHNpemUgKz0gY291bnQKICAgICAgICAgICAgICAgICAgICAgICAgcmVxdWlyZShzaXplIDw9IE1BWF9QQUNLQUdFX0JZVEVTKSB7ICLmqKHmnb/mlofku7botoXov4cgNjQgTWlCIiB9CiAgICAgICAgICAgICAgICAgICAgICAgIHRhcmdldC53cml0ZShidWZmZXIsIDAsIGNvdW50KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgemlwID0gaW5jb21pbmcuaW5wdXRTdHJlYW0oKS51c2UgeyBpdC5yZWFkKCkgPT0gMHg1MCAmJiBpdC5yZWFkKCkgPT0gMHg0YiB9CiAgICAgICAgICAgIHZhbCBjb250ZW50ID0gaWYgKHppcCkgcmVhZEFyY2hpdmUoaW5jb21pbmcsIEZpbGUoZGlyZWN0b3J5LCAiY29udGVudCIpKSBlbHNlCiAgICAgICAgICAgICAgICBBcmNoaXZlQ29udGVudChpbmNvbWluZy5pbnB1dFN0cmVhbSgpLnVzZSB7IGl0LnJlYWRCeXRlc0xpbWl0ZWQoTUFYX01BTklGRVNUX0JZVEVTKSB9LCBudWxsKQogICAgICAgICAgICB2YWwgYnl0ZXMgPSBjb250ZW50LmJ5dGVzCiAgICAgICAgICAgIHZhbCByYXcgPSBDaGFyc2V0cy5VVEZfOC5uZXdEZWNvZGVyKCkKICAgICAgICAgICAgICAgIC5vbk1hbGZvcm1lZElucHV0KENvZGluZ0Vycm9yQWN0aW9uLlJFUE9SVCkKICAgICAgICAgICAgICAgIC5vblVubWFwcGFibGVDaGFyYWN0ZXIoQ29kaW5nRXJyb3JBY3Rpb24uUkVQT1JUKQogICAgICAgICAgICAgICAgLmRlY29kZShCeXRlQnVmZmVyLndyYXAoYnl0ZXMpKS50b1N0cmluZygpLnJlbW92ZVByZWZpeCgiXHVGRUZGIikKICAgICAgICAgICAgdmFsIHJvb3QgPSBFcHViUmVhZGVyVGVtcGxhdGUucGFyc2VPYmplY3QocmF3KQogICAgICAgICAgICB2YWwgbGlicmFyeSA9IGlmIChyb290LmhhcygidGVtcGxhdGVzIikpIEVwdWJSZWFkZXJUZW1wbGF0ZUxpYnJhcnkuZnJvbUpzb25PYmplY3Qocm9vdCkgZWxzZSB7CiAgICAgICAgICAgICAgICBFcHViUmVhZGVyVGVtcGxhdGVMaWJyYXJ5KGxpc3RPZihFcHViUmVhZGVyVGVtcGxhdGUuZnJvbUpzb25PYmplY3Qocm9vdCkpKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbGlkYXRlU2l6ZShsaWJyYXJ5KQogICAgICAgICAgICB2YWwgcmVmZXJlbmNlZCA9IHJlZmVyZW5jZWRBc3NldHMobGlicmFyeSkKICAgICAgICAgICAgdmFsIGluY29taW5nQXNzZXRzID0gY29udGVudC5hc3NldHM/LmxldCg6OlJlYWRlckFzc2V0U3RvcmUpCiAgICAgICAgICAgIHZhbCBhdHRhY2hlZCA9IGluY29taW5nQXNzZXRzPy5saWJyYXJ5KCk/LmFzc2V0cy5vckVtcHR5KCkKICAgICAgICAgICAgcmVxdWlyZShhdHRhY2hlZC5zaXplIDw9IDEyOCAmJiBpbmNvbWluZ0Fzc2V0cz8ubGlicmFyeSgpPy5mb2xkZXJzLm9yRW1wdHkoKS5pc0VtcHR5KCkpIHsgIuaooeadv+e0oOadkOWIl+ihqOaXoOaViCIgfQogICAgICAgICAgICBhdHRhY2hlZC5mb3JFYWNoIHsgaW5jb21pbmdBc3NldHMhIS52ZXJpZmllZEJ5dGVzKGl0LmlkKSB9CiAgICAgICAgICAgIGlmIChyZWZlcmVuY2VkLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgdmFsIGRlc3RpbmF0aW9uID0gcmVxdWlyZU5vdE51bGwoYXNzZXRzKSB7ICLmraTmqKHmnb/ljIXlkKvpmIXor7vntKDmnZDvvIzor7fku47pobXpnaLnrqHnkIblr7zlhaUiIH0KICAgICAgICAgICAgICAgIHJlcXVpcmUocmVmZXJlbmNlZC5hbGwgeyBpZCAtPiBhdHRhY2hlZC5hbnkgeyBpdC5pZCA9PSBpZCB9IHx8IGRlc3RpbmF0aW9uLmZpbGUoaWQpICE9IG51bGwgfSkgewogICAgICAgICAgICAgICAgICAgICLmqKHmnb/lvJXnlKjnmoTntKDmnZDmnKrpmYTluKbkuJTmnKzlnLDkuI3lrZjlnKjvvIzor7fph43mlrDlr7zlh7rlrozmlbTmqKHmnb/ljIUiCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGF0dGFjaGVkLmlzTm90RW1wdHkoKSkgcmVxdWlyZU5vdE51bGwoYXNzZXRzKSB7ICLml6Dms5Xkv53lrZjmqKHmnb/ntKDmnZAiIH0ucmVzdG9yZUZyb20ocmVxdWlyZU5vdE51bGwoY29udGVudC5hc3NldHMpKQogICAgICAgICAgICByZXR1cm4gbGlicmFyeQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIC8vIFRoaXMgZGlyZWN0b3J5IGlzIGZyZXNobHkgZ2VuZXJhdGVkIGhlcmUgYW5kIG5ldmVyIGRlcml2ZWQgZnJvbSBhIFpJUCBlbnRyeS4KICAgICAgICAgICAgZGlyZWN0b3J5LmRlbGV0ZVJlY3Vyc2l2ZWx5KCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHdyaXRlVGVtcGxhdGUodGVtcGxhdGU6IEVwdWJSZWFkZXJUZW1wbGF0ZSwgb3V0cHV0OiBPdXRwdXRTdHJlYW0sIGFzc2V0czogUmVhZGVyQXNzZXRTdG9yZT8gPSBudWxsKSB7CiAgICAgICAgdmFsIGxpYnJhcnkgPSBFcHViUmVhZGVyVGVtcGxhdGVMaWJyYXJ5KGxpc3RPZih0ZW1wbGF0ZSkpCiAgICAgICAgbGlicmFyeS52YWxpZGF0ZSgpCiAgICAgICAgd3JpdGUoU0lOR0xFX0ZJTEUsIHRlbXBsYXRlLnRvSnNvbigpLCBsaWJyYXJ5LCBvdXRwdXQsIGFzc2V0cykKICAgIH0KCiAgICBmdW4gd3JpdGVMaWJyYXJ5KGxpYnJhcnk6IEVwdWJSZWFkZXJUZW1wbGF0ZUxpYnJhcnksIG91dHB1dDogT3V0cHV0U3RyZWFtLCBhc3NldHM6IFJlYWRlckFzc2V0U3RvcmU/ID0gbnVsbCkgewogICAgICAgIHZhbGlkYXRlU2l6ZShsaWJyYXJ5KQogICAgICAgIHdyaXRlKExJQlJBUllfRklMRSwgbGlicmFyeS50b0pzb24oKSwgbGlicmFyeSwgb3V0cHV0LCBhc3NldHMpCiAgICB9CgogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIEFyY2hpdmVDb250ZW50KHZhbCBieXRlczogQnl0ZUFycmF5LCB2YWwgYXNzZXRzOiBGaWxlPykKCiAgICBwcml2YXRlIGZ1biByZWFkQXJjaGl2ZShmaWxlOiBGaWxlLCBkZXN0aW5hdGlvbjogRmlsZSk6IEFyY2hpdmVDb250ZW50IHsKICAgICAgICB2YWwgZmlsZXMgPSBTYWZlWmlwRXh0cmFjdG9yLmV4dHJhY3QoZmlsZSwgZGVzdGluYXRpb24sIGxpbWl0cykKICAgICAgICAvLyBUaGUgZXh0cmFjdG9yIHJldHVybnMgY2Fub25pY2FsIGZpbGVzOyBBbmRyb2lkIGNhY2hlIHBhdGhzIG1heSB0cmF2ZXJzZSAvZGF0YS91c2VyLzAuCiAgICAgICAgdmFsIGV4dHJhY3Rpb25Sb290ID0gZGVzdGluYXRpb24uY2Fub25pY2FsRmlsZQogICAgICAgIHZhbCBtYW5pZmVzdHMgPSBmaWxlcy5maWx0ZXIgeyBpdC5uYW1lIGluIHNldE9mKFNJTkdMRV9GSUxFLCBMSUJSQVJZX0ZJTEUpIH0KICAgICAgICByZXF1aXJlKG1hbmlmZXN0cy5zaXplID09IDEpIHsKICAgICAgICAgICAgIuivt+mAieaLqeaooeadv+aWh+S7tuaIluaooeadv+Wkh+S7vSIKICAgICAgICB9CiAgICAgICAgdmFsIG1hbmlmZXN0ID0gbWFuaWZlc3RzLnNpbmdsZSgpCiAgICAgICAgdmFsIGJ5dGVzID0gbWFuaWZlc3QuaW5wdXRTdHJlYW0oKS51c2UgeyBpdC5yZWFkQnl0ZXNMaW1pdGVkKE1BWF9NQU5JRkVTVF9CWVRFUykgfQogICAgICAgIHZhbCBhc3NldERpcmVjdG9yeSA9IEZpbGUobWFuaWZlc3QucGFyZW50RmlsZSwgUmVhZGVyQXNzZXRzLkJBQ0tVUF9ESVIpCiAgICAgICAgdmFsIGFzc2V0SW5kZXggPSBGaWxlKGFzc2V0RGlyZWN0b3J5LCAibGlicmFyeS5qc29uIikKICAgICAgICB2YWwgaW5jb21pbmcgPSBhc3NldEluZGV4LnRha2VJZiB7IGl0LmlzRmlsZSB9Py5sZXQgeyBSZWFkZXJBc3NldFN0b3JlKGFzc2V0RGlyZWN0b3J5KS5saWJyYXJ5KCkgfQogICAgICAgIHZhbCBhbGxvd2VkID0gc2V0T2YobWFuaWZlc3QsIGFzc2V0SW5kZXgpICsgaW5jb21pbmc/LmFzc2V0cy5vckVtcHR5KCkubWFwIHsgRmlsZShhc3NldERpcmVjdG9yeSwgImZpbGVzLyR7aXQuaWR9IikgfQogICAgICAgIHJlcXVpcmUoZmlsZXMuYWxsIHsgaXQgaW4gYWxsb3dlZCB9ICYmIChpbmNvbWluZyAhPSBudWxsIHx8IGZpbGVzLnNpemUgPT0gMSkpIHsgIuaooeadv+WMheWMheWQq+acquefpeaWh+S7tiIgfQogICAgICAgIFppcEZpbGUoZmlsZSkudXNlIHsgemlwIC0+CiAgICAgICAgICAgIGZpbGVzLmZvckVhY2ggeyBleHRyYWN0ZWQgLT4KICAgICAgICAgICAgICAgIHZhbCBlbnRyeSA9IHJlcXVpcmVOb3ROdWxsKHppcC5nZXRFbnRyeShleHRyYWN0ZWQucmVsYXRpdmVUbyhleHRyYWN0aW9uUm9vdCkuaW52YXJpYW50U2VwYXJhdG9yc1BhdGgpKSB7ICLmqKHmnb/mlofku7bkuI3lrozmlbQiIH0KICAgICAgICAgICAgICAgIHZhbCBjcmMgPSBDUkMzMigpCiAgICAgICAgICAgICAgICBleHRyYWN0ZWQuaW5wdXRTdHJlYW0oKS51c2UgeyBpbnB1dCAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBidWZmZXIgPSBCeXRlQXJyYXkoREVGQVVMVF9CVUZGRVJfU0laRSkKICAgICAgICAgICAgICAgICAgICB3aGlsZSAodHJ1ZSkgeyB2YWwgY291bnQgPSBpbnB1dC5yZWFkKGJ1ZmZlcik7IGlmIChjb3VudCA8IDApIGJyZWFrOyBjcmMudXBkYXRlKGJ1ZmZlciwgMCwgY291bnQpIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChlbnRyeS5zaXplICE9IGV4dHJhY3RlZC5sZW5ndGgoKSB8fCBlbnRyeS5jcmMgIT0gY3JjLnZhbHVlKSB0aHJvdyBJT0V4Y2VwdGlvbigi5qih5p2/5paH5Lu25bey5o2f5Z2PIikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gQXJjaGl2ZUNvbnRlbnQoYnl0ZXMsIGFzc2V0RGlyZWN0b3J5LnRha2VJZiB7IGluY29taW5nICE9IG51bGwgfSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB3cml0ZShuYW1lOiBTdHJpbmcsIHJhdzogU3RyaW5nLCBsaWJyYXJ5OiBFcHViUmVhZGVyVGVtcGxhdGVMaWJyYXJ5LCBvdXRwdXQ6IE91dHB1dFN0cmVhbSwgYXNzZXRzOiBSZWFkZXJBc3NldFN0b3JlPykgewogICAgICAgIHZhbCBieXRlcyA9IHJhdy50b0J5dGVBcnJheShDaGFyc2V0cy5VVEZfOCkKICAgICAgICByZXF1aXJlKGJ5dGVzLnNpemUudG9Mb25nKCkgPD0gTUFYX01BTklGRVNUX0JZVEVTKSB7ICLmqKHmnb/lhoXlrrnotoXov4cgMzIgTWlCIiB9CiAgICAgICAgdmFsIHJlZmVyZW5jZWQgPSByZWZlcmVuY2VkQXNzZXRzKGxpYnJhcnkpCiAgICAgICAgcmVxdWlyZShyZWZlcmVuY2VkLnNpemUgPD0gMTI4KSB7ICLmqKHmnb/ljIXmnIDlpJrlvJXnlKggMTI4IOS4que0oOadkO+8jOivt+WIhuaJueWvvOWHuiIgfQogICAgICAgIHZhbCBzZWxlY3RlZCA9IHJlZmVyZW5jZWQubWFwIHsgaWQgLT4gcmVxdWlyZU5vdE51bGwoYXNzZXRzPy5maW5kKGlkKSkgeyAi5qih5p2/5byV55So55qE57Sg5p2Q5bey5Lii5aSx77yM6K+36YeN5paw5a+85YWl77yaJGlkIiB9IH0KICAgICAgICB2YWwgYXNzZXRJbmRleCA9IEdzb24oKS50b0pzb24oUmVhZGVyQXNzZXRMaWJyYXJ5KGFzc2V0cyA9IHNlbGVjdGVkKSkudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpCiAgICAgICAgcmVxdWlyZShieXRlcy5zaXplICsgYXNzZXRJbmRleC5zaXplICsgc2VsZWN0ZWQuc3VtT2YgeyBpdC5zaXplIH0gKyAoc2VsZWN0ZWQuc2l6ZSArIDIpICogNDAwTCA8PSBNQVhfUEFDS0FHRV9CWVRFUykgewogICAgICAgICAgICAi5qih5p2/5ZKM57Sg5p2Q5oC76YeP6LaF6L+HIDY0IE1pQu+8jOivt+WIhuaJueWvvOWHuiIKICAgICAgICB9CiAgICAgICAgc2VsZWN0ZWQuZm9yRWFjaCB7IGFzc2V0cyEhLnZlcmlmaWVkQnl0ZXMoaXQuaWQpIH0KICAgICAgICBaaXBPdXRwdXRTdHJlYW0ob3V0cHV0KS51c2UgeyB6aXAgLT4KICAgICAgICAgICAgLy8gU3RvcmVkIGVudHJpZXMgcmVtYWluIGltcG9ydGFibGUgZXZlbiBmb3IgaGlnaGx5IHJlcGV0aXRpdmUgYXV0aG9yIGNvZGU7CiAgICAgICAgICAgIC8vIHRoZSBpbXBvcnRlcidzIGRlY29tcHJlc3Npb24tcmF0aW8gZ3VhcmQgY2FuIHN0YXkgZW5hYmxlZCBmb3Igb3V0c2lkZSBaSVBzLgogICAgICAgICAgICB3cml0ZUVudHJ5KHppcCwgbmFtZSwgYnl0ZXMpCiAgICAgICAgICAgIGlmIChzZWxlY3RlZC5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIHdyaXRlRW50cnkoemlwLCAiJHtSZWFkZXJBc3NldHMuQkFDS1VQX0RJUn0vbGlicmFyeS5qc29uIiwgYXNzZXRJbmRleCkKICAgICAgICAgICAgICAgIHNlbGVjdGVkLmZvckVhY2ggeyB3cml0ZUVudHJ5KHppcCwgIiR7UmVhZGVyQXNzZXRzLkJBQ0tVUF9ESVJ9L2ZpbGVzLyR7aXQuaWR9IiwgYXNzZXRzISEudmVyaWZpZWRCeXRlcyhpdC5pZCkpIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB3cml0ZUVudHJ5KHppcDogWmlwT3V0cHV0U3RyZWFtLCBuYW1lOiBTdHJpbmcsIGJ5dGVzOiBCeXRlQXJyYXkpIHsKICAgICAgICB6aXAucHV0TmV4dEVudHJ5KFppcEVudHJ5KG5hbWUpLmFwcGx5IHsKICAgICAgICAgICAgbWV0aG9kID0gWmlwRW50cnkuU1RPUkVEOyBzaXplID0gYnl0ZXMuc2l6ZS50b0xvbmcoKTsgY29tcHJlc3NlZFNpemUgPSBzaXplCiAgICAgICAgICAgIGNyYyA9IENSQzMyKCkuYXBwbHkgeyB1cGRhdGUoYnl0ZXMpIH0udmFsdWUKICAgICAgICB9KQogICAgICAgIHppcC53cml0ZShieXRlcyk7IHppcC5jbG9zZUVudHJ5KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWZlcmVuY2VkQXNzZXRzKGxpYnJhcnk6IEVwdWJSZWFkZXJUZW1wbGF0ZUxpYnJhcnkpOiBTZXQ8U3RyaW5nPiA9IGxpYnJhcnkudGVtcGxhdGVzLmZsYXRNYXAgewogICAgICAgIFJlYWRlckFzc2V0UmVmZXJlbmNlcy5pZHMoaXQucmVzb3VyY2VTb3VyY2UoKSkKICAgIH0udG9TZXQoKQoKICAgIHByaXZhdGUgZnVuIHZhbGlkYXRlU2l6ZShsaWJyYXJ5OiBFcHViUmVhZGVyVGVtcGxhdGVMaWJyYXJ5KSB7CiAgICAgICAgbGlicmFyeS52YWxpZGF0ZSgpCiAgICAgICAgcmVxdWlyZShsaWJyYXJ5LnRlbXBsYXRlcy5zaXplIDw9IE1BWF9URU1QTEFURVMgJiYgbGlicmFyeS5oaWRkZW5CdWlsdEluSWRzLnNpemUgPD0gTUFYX1RFTVBMQVRFUykgewogICAgICAgICAgICAi5qih5p2/5aSH5Lu95pyA5aSa5YyF5ZCrIDUxMiDpobkiCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.template
+
+import com.google.gson.Gson
+import io.legado.app.help.reader.ReaderAssetLibrary
+import io.legado.app.help.reader.ReaderAssetReferences
+import io.legado.app.help.reader.ReaderAssetStore
+import io.legado.app.help.reader.ReaderAssets
+import io.legado.app.utils.compress.SafeZipExtractor
+import io.legado.app.utils.compress.SafeZipLimits
+import io.legado.app.utils.readBytesLimited
+import splitties.init.appCtx
+import java.io.File
+import java.io.IOException
+import java.io.InputStream
+import java.io.OutputStream
+import java.nio.ByteBuffer
+import java.nio.charset.CodingErrorAction
+import java.util.UUID
+import java.util.zip.CRC32
+import java.util.zip.ZipEntry
+import java.util.zip.ZipFile
+import java.util.zip.ZipOutputStream
+
+/** SAF callers supply streams; package parsing and library commits run on their IO dispatcher. */
+object EpubReaderTemplatePackages {
+    const val mimeType = "application/zip"
+
+    fun exportTemplate(id: String, output: OutputStream) {
+        val template = requireNotNull(EpubReaderTemplateStore.resolve(id)) { "模板不存在" }
+        EpubReaderTemplatePackageArchive.writeTemplate(template, output, ReaderAssets.store)
+    }
+
+    fun exportBackup(output: OutputStream) {
+        EpubReaderTemplatePackageArchive.writeLibrary(EpubReaderTemplateStore.exportLibrary(), output, ReaderAssets.store)
+    }
+
+    fun importPackage(input: InputStream): List<EpubReaderTemplate> {
+        val library = EpubReaderTemplatePackageArchive.read(input, appCtx.cacheDir, ReaderAssets.store)
+        return EpubReaderTemplateStore.importLibrary(library)
+    }
+}
+
+/** Author strings remain unchanged; referenced images/fonts travel beside the JSON document. */
+internal object EpubReaderTemplatePackageArchive {
+    const val MAX_PACKAGE_BYTES = 64L * 1024L * 1024L
+    const val MAX_MANIFEST_BYTES = 32L * 1024L * 1024L
+    private const val MAX_TEMPLATES = 512
+    private const val SINGLE_FILE = "readerTemplate.json"
+    private const val LIBRARY_FILE = "readerTemplates.json"
+    private val limits = SafeZipLimits(
+        maxEntries = 260,
+        maxEntryBytes = MAX_PACKAGE_BYTES,
+        maxTotalBytes = MAX_PACKAGE_BYTES,
+        maxCompressionRatio = 250L
+    )
+
+    fun read(input: InputStream, temporaryRoot: File, assets: ReaderAssetStore? = null): EpubReaderTemplateLibrary {
+        val directory = File(temporaryRoot, "reader-template-import-" + UUID.randomUUID())
+        check(directory.mkdirs()) { "无法创建导入目录" }
+        try {
+            val incoming = File(directory, "incoming")
+            input.use { source ->
+                incoming.outputStream().use { target ->
+                    val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
+                    var size = 0L
+                    while (true) {
+                        val count = source.read(buffer)
+                        if (count < 0) break
+                        if (count == 0) continue
+                        size += count
+                        require(size <= MAX_PACKAGE_BYTES) { "模板文件超过 64 MiB" }
+                        target.write(buffer, 0, count)
+                    }
+                }
+            }
+            val zip = incoming.inputStream().use { it.read() == 0x50 && it.read() == 0x4b }
+            val content = if (zip) readArchive(incoming, File(directory, "content")) else
+                ArchiveContent(incoming.inputStream().use { it.readBytesLimited(MAX_MANIFEST_BYTES) }, null)
+            val bytes = content.bytes
+            val raw = Charsets.UTF_8.newDecoder()
+                .onMalformedInput(CodingErrorAction.REPORT)
+                .onUnmappableCharacter(CodingErrorAction.REPORT)
+                .decode(ByteBuffer.wrap(bytes)).toString().removePrefix("\uFEFF")
+            val root = EpubReaderTemplate.parseObject(raw)
+            val library = if (root.has("templates")) EpubReaderTemplateLibrary.fromJsonObject(root) else {
+                EpubReaderTemplateLibrary(listOf(EpubReaderTemplate.fromJsonObject(root)))
+            }
+            validateSize(library)
+            val referenced = referencedAssets(library)
+            val incomingAssets = content.assets?.let(::ReaderAssetStore)
+            val attached = incomingAssets?.library()?.assets.orEmpty()
+            require(attached.size <= 128 && incomingAssets?.library()?.folders.orEmpty().isEmpty()) { "模板素材列表无效" }
+            attached.forEach { incomingAssets!!.verifiedBytes(it.id) }
+            if (referenced.isNotEmpty()) {
+                val destination = requireNotNull(assets) { "此模板包含阅读素材，请从页面管理导入" }
+                require(referenced.all { id -> attached.any { it.id == id } || destination.file(id) != null }) {
+                    "模板引用的素材未附带且本地不存在，请重新导出完整模板包"
+                }
+            }
+            if (attached.isNotEmpty()) requireNotNull(assets) { "无法保存模板素材" }.restoreFrom(requireNotNull(content.assets))
+            return library
+        } finally {
+            // This directory is freshly generated here and never derived from a ZIP entry.
+            directory.deleteRecursively()
+        }
+    }
+
+    fun writeTemplate(template: EpubReaderTemplate, output: OutputStream, assets: ReaderAssetStore? = null) {
+        val library = EpubReaderTemplateLibrary(listOf(template))
+        library.validate()
+        write(SINGLE_FILE, template.toJson(), library, output, assets)
+    }
+
+    fun writeLibrary(library: EpubReaderTemplateLibrary, output: OutputStream, assets: ReaderAssetStore? = null) {
+        validateSize(library)
+        write(LIBRARY_FILE, library.toJson(), library, output, assets)
+    }
+
+    private data class ArchiveContent(val bytes: ByteArray, val assets: File?)
+
+    private fun readArchive(file: File, destination: File): ArchiveContent {
+        val files = SafeZipExtractor.extract(file, destination, limits)
+        // The extractor returns canonical files; Android cache paths may traverse /data/user/0.
+        val extractionRoot = destination.canonicalFile
+        val manifests = files.filter { it.name in setOf(SINGLE_FILE, LIBRARY_FILE) }
+        require(manifests.size == 1) {
+            "请选择模板文件或模板备份"
+        }
+        val manifest = manifests.single()
+        val bytes = manifest.inputStream().use { it.readBytesLimited(MAX_MANIFEST_BYTES) }
+        val assetDirectory = File(manifest.parentFile, ReaderAssets.BACKUP_DIR)
+        val assetIndex = File(assetDirectory, "library.json")
+        val incoming = assetIndex.takeIf { it.isFile }?.let { ReaderAssetStore(assetDirectory).library() }
+        val allowed = setOf(manifest, assetIndex) + incoming?.assets.orEmpty().map { File(assetDirectory, "files/${it.id}") }
+        require(files.all { it in allowed } && (incoming != null || files.size == 1)) { "模板包包含未知文件" }
+        ZipFile(file).use { zip ->
+            files.forEach { extracted ->
+                val entry = requireNotNull(zip.getEntry(extracted.relativeTo(extractionRoot).invariantSeparatorsPath)) { "模板文件不完整" }
+                val crc = CRC32()
+                extracted.inputStream().use { input ->
+                    val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
+                    while (true) { val count = input.read(buffer); if (count < 0) break; crc.update(buffer, 0, count) }
+                }
+                if (entry.size != extracted.length() || entry.crc != crc.value) throw IOException("模板文件已损坏")
+            }
+        }
+        return ArchiveContent(bytes, assetDirectory.takeIf { incoming != null })
+    }
+
+    private fun write(name: String, raw: String, library: EpubReaderTemplateLibrary, output: OutputStream, assets: ReaderAssetStore?) {
+        val bytes = raw.toByteArray(Charsets.UTF_8)
+        require(bytes.size.toLong() <= MAX_MANIFEST_BYTES) { "模板内容超过 32 MiB" }
+        val referenced = referencedAssets(library)
+        require(referenced.size <= 128) { "模板包最多引用 128 个素材，请分批导出" }
+        val selected = referenced.map { id -> requireNotNull(assets?.find(id)) { "模板引用的素材已丢失，请重新导入：$id" } }
+        val assetIndex = Gson().toJson(ReaderAssetLibrary(assets = selected)).toByteArray(Charsets.UTF_8)
+        require(bytes.size + assetIndex.size + selected.sumOf { it.size } + (selected.size + 2) * 400L <= MAX_PACKAGE_BYTES) {
+            "模板和素材总量超过 64 MiB，请分批导出"
+        }
+        selected.forEach { assets!!.verifiedBytes(it.id) }
+        ZipOutputStream(output).use { zip ->
+            // Stored entries remain importable even for highly repetitive author code;
+            // the importer's decompression-ratio guard can stay enabled for outside ZIPs.
+            writeEntry(zip, name, bytes)
+            if (selected.isNotEmpty()) {
+                writeEntry(zip, "${ReaderAssets.BACKUP_DIR}/library.json", assetIndex)
+                selected.forEach { writeEntry(zip, "${ReaderAssets.BACKUP_DIR}/files/${it.id}", assets!!.verifiedBytes(it.id)) }
+            }
+        }
+    }
+
+    private fun writeEntry(zip: ZipOutputStream, name: String, bytes: ByteArray) {
+        zip.putNextEntry(ZipEntry(name).apply {
+            method = ZipEntry.STORED; size = bytes.size.toLong(); compressedSize = size
+            crc = CRC32().apply { update(bytes) }.value
+        })
+        zip.write(bytes); zip.closeEntry()
+    }
+
+    private fun referencedAssets(library: EpubReaderTemplateLibrary): Set<String> = library.templates.flatMap {
+        ReaderAssetReferences.ids(it.resourceSource())
+    }.toSet()
+
+    private fun validateSize(library: EpubReaderTemplateLibrary) {
+        library.validate()
+        require(library.templates.size <= MAX_TEMPLATES && library.hiddenBuiltInIds.size <= MAX_TEMPLATES) {
+            "模板备份最多包含 512 项"
+        }
+    }
+}

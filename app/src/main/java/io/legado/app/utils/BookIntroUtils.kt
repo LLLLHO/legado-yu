@@ -1,1 +1,56 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgb3JnLmpzb3VwLkpzb3VwCgpvYmplY3QgQm9va0ludHJvVXRpbHMgewoKICAgIGZ1biBsaXN0SW50cm8ocmF3OiBTdHJpbmc/KTogU3RyaW5nPyB7CiAgICAgICAgdmFsIGludHJvID0gcmF3Py50cmltKCk/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9ID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIHRleHQgPSB3aGVuIHsKICAgICAgICAgICAgaW50cm8uc3RhcnRzV2l0aCgiPHVzZXdlYj4iLCBpZ25vcmVDYXNlID0gdHJ1ZSkgLT4gewogICAgICAgICAgICAgICAgaW50cm8udW53cmFwVGFnZ2VkSW50cm8oInVzZXdlYiIpPy5odG1sVG9QbGFpblRleHQoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGludHJvLnN0YXJ0c1dpdGgoIjx1c2VodG1sPiIsIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiB7CiAgICAgICAgICAgICAgICBpbnRyby51bndyYXBUYWdnZWRJbnRybygidXNlaHRtbCIpPy5odG1sVG9QbGFpblRleHQoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGludHJvLnN0YXJ0c1dpdGgoIjxtZD4iLCBpZ25vcmVDYXNlID0gdHJ1ZSkgLT4gewogICAgICAgICAgICAgICAgaW50cm8udW53cmFwVGFnZ2VkSW50cm8oIm1kIik/Lm1hcmtkb3duVG9QbGFpblRleHQoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGVsc2UgLT4gaW50cm8uaHRtbFRvUGxhaW5UZXh0KCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRleHQKICAgICAgICAgICAgPy5yZXBsYWNlKFJlZ2V4KCJbXFx0XFx4MEJcXGZcXHIgXSsiKSwgIiAiKQogICAgICAgICAgICA/LnJlcGxhY2UoUmVnZXgoIlxcbnszLH0iKSwgIlxuXG4iKQogICAgICAgICAgICA/LnRyaW0oKQogICAgICAgICAgICA/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gU3RyaW5nLnVud3JhcFRhZ2dlZEludHJvKHRhZzogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIHN0YXJ0ID0gUmVnZXgoIl5cXHMqPCR7UmVnZXguZXNjYXBlKHRhZyl9XFxiW14+XSo+IiwgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UpCiAgICAgICAgICAgIC5maW5kKHRoaXMpCiAgICAgICAgICAgID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIGVuZCA9IFJlZ2V4KCI8L1xccyoke1JlZ2V4LmVzY2FwZSh0YWcpfVxccyo+IiwgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UpCiAgICAgICAgICAgIC5maW5kQWxsKHRoaXMpCiAgICAgICAgICAgIC5sYXN0T3JOdWxsKCkKICAgICAgICAgICAgPy5yYW5nZQogICAgICAgICAgICA/LmZpcnN0CiAgICAgICAgICAgID86IC0xCiAgICAgICAgcmV0dXJuIHN1YnN0cmluZygKICAgICAgICAgICAgKHN0YXJ0LnJhbmdlLmxhc3QgKyAxKS5jb2VyY2VBdE1vc3QobGVuZ3RoKSwKICAgICAgICAgICAgaWYgKGVuZCA+IHN0YXJ0LnJhbmdlLmxhc3QpIGVuZCBlbHNlIGxlbmd0aAogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBTdHJpbmcuaHRtbFRvUGxhaW5UZXh0KCk6IFN0cmluZyB7CiAgICAgICAgdmFsIGRvYyA9IEpzb3VwLnBhcnNlKHRoaXMpCiAgICAgICAgZG9jLnNlbGVjdCgic2NyaXB0LHN0eWxlLG5vc2NyaXB0LGlmcmFtZSxjYW52YXMsc3ZnLHZpZGVvLGF1ZGlvIikucmVtb3ZlKCkKICAgICAgICByZXR1cm4gZG9jLnRleHQoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIFN0cmluZy5tYXJrZG93blRvUGxhaW5UZXh0KCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHJlcGxhY2UoUmVnZXgoIiFcXFtbXl1dKl1cXChbXildKlxcKSIpLCAiIikKICAgICAgICAgICAgLnJlcGxhY2UoUmVnZXgoIlxcWyhbXl1dKyldXFwoW14pXSpcXCkiKSwgIiQxIikKICAgICAgICAgICAgLnJlcGxhY2UoUmVnZXgoIlsqX2A+I35cXC1dKyIpLCAiICIpCiAgICAgICAgICAgIC5odG1sVG9QbGFpblRleHQoKQogICAgfQp9Cg==
+package io.legado.app.utils
+
+import org.jsoup.Jsoup
+
+object BookIntroUtils {
+
+    fun listIntro(raw: String?): String? {
+        val intro = raw?.trim()?.takeIf { it.isNotBlank() } ?: return null
+        val text = when {
+            intro.startsWith("<useweb>", ignoreCase = true) -> {
+                intro.unwrapTaggedIntro("useweb")?.htmlToPlainText()
+            }
+            intro.startsWith("<usehtml>", ignoreCase = true) -> {
+                intro.unwrapTaggedIntro("usehtml")?.htmlToPlainText()
+            }
+            intro.startsWith("<md>", ignoreCase = true) -> {
+                intro.unwrapTaggedIntro("md")?.markdownToPlainText()
+            }
+            else -> intro.htmlToPlainText()
+        }
+        return text
+            ?.replace(Regex("[\\t\\x0B\\f\\r ]+"), " ")
+            ?.replace(Regex("\\n{3,}"), "\n\n")
+            ?.trim()
+            ?.takeIf { it.isNotBlank() }
+    }
+
+    private fun String.unwrapTaggedIntro(tag: String): String? {
+        val start = Regex("^\\s*<${Regex.escape(tag)}\\b[^>]*>", RegexOption.IGNORE_CASE)
+            .find(this)
+            ?: return null
+        val end = Regex("</\\s*${Regex.escape(tag)}\\s*>", RegexOption.IGNORE_CASE)
+            .findAll(this)
+            .lastOrNull()
+            ?.range
+            ?.first
+            ?: -1
+        return substring(
+            (start.range.last + 1).coerceAtMost(length),
+            if (end > start.range.last) end else length
+        )
+    }
+
+    private fun String.htmlToPlainText(): String {
+        val doc = Jsoup.parse(this)
+        doc.select("script,style,noscript,iframe,canvas,svg,video,audio").remove()
+        return doc.text()
+    }
+
+    private fun String.markdownToPlainText(): String {
+        return replace(Regex("!\\[[^]]*]\\([^)]*\\)"), "")
+            .replace(Regex("\\[([^]]+)]\\([^)]*\\)"), "$1")
+            .replace(Regex("[*_`>#~\\-]+"), " ")
+            .htmlToPlainText()
+    }
+}

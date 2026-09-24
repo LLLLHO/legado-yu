@@ -1,1 +1,149 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuUmVhZEJvb2tDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZkJvb2xlYW4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZkludAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wdXRQcmVmQm9vbGVhbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wdXRQcmVmSW50CmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEuaW8uRmlsZQoKb2JqZWN0IEVwdWJSZWFkZXJUZW1wbGF0ZVN0b3JlIHsKICAgIGNvbnN0IHZhbCBmaWxlTmFtZSA9ICJyZWFkZXJUZW1wbGF0ZXMuanNvbiIKICAgIGNvbnN0IHZhbCBzaW5nbGVUZW1wbGF0ZUZpbGVOYW1lID0gInJlYWRlclRlbXBsYXRlLmpzb24iCiAgICB2YWwgZmlsZVBhdGg6IFN0cmluZyBnZXQoKSA9IEZpbGUoYXBwQ3R4LmZpbGVzRGlyLCBmaWxlTmFtZSkuYWJzb2x1dGVQYXRoCiAgICBjb25zdCB2YWwgZGVmYXVsdElkID0gImJ1aWx0aW4ubWluZWNyYWZ0X2xpdmUiCiAgICBjb25zdCB2YWwgZG9yYWVtb25TY3JvbGxJZCA9ICJidWlsdGluLmRvcmFlbW9uX3Njcm9sbCIKICAgIHZhbCBidWlsdGluSWRzID0gbGlzdE9mKGRlZmF1bHRJZCwgImJ1aWx0aW4uYXN1a2Ffc3luYyIsICJidWlsdGluLmxvcmRfb2ZfbXlzdGVyaWVzIiwgZG9yYWVtb25TY3JvbGxJZCwgImJ1aWx0aW4udmVydGljYWwiKQogICAgcHJpdmF0ZSB2YWwgcmV0aXJlZEJ1aWx0aW5JZHMgPSBzZXRPZigiYnVpbHRpbi5taW5lY3JhZnQiLCAiYnVpbHRpbi5naWxkZWQiLCAiYnVpbHRpbi5mbG93ZXIiLCAiYnVpbHRpbi5uaWdodCIsICJidWlsdGluLm1hZ2F6aW5lIiwgImJ1aWx0aW4uY2xlYW4iLCAiYnVpbHRpbi5nYXJkZW4iLCAiYnVpbHRpbi5jYXQiKQoKICAgIHByaXZhdGUgZnVuIGxvYWRCdWlsdEluKGlkOiBTdHJpbmcpOiBFcHViUmVhZGVyVGVtcGxhdGUgPQogICAgICAgIGFwcEN0eC5hc3NldHMub3BlbigiZXB1Yi90ZW1wbGF0ZXMvIiArIGlkICsgIi5qc29uIikKICAgICAgICAgICAgLmJ1ZmZlcmVkUmVhZGVyKENoYXJzZXRzLlVURl84KS51c2UgeyBFcHViUmVhZGVyVGVtcGxhdGUuZnJvbUpzb24oaXQucmVhZFRleHQoKSkgfQogICAgICAgICAgICAuYWxzbyB7IGNoZWNrKGl0LmlkID09IGlkKSB7ICLlhoXnva7mqKHmnb8gaWQg5LiN5Yy56YWN77yaIiArIGlkIH0gfQoKICAgIHZhbCBkZWZhdWx0VGVtcGxhdGU6IEVwdWJSZWFkZXJUZW1wbGF0ZSBieSBsYXp5IHsgbG9hZEJ1aWx0SW4oZGVmYXVsdElkKSB9CgogICAgcHJpdmF0ZSB2YWwgcmV2aWV3ZWRGcmFtZVRlbXBsYXRlcyBieSBsYXp5IHsKICAgICAgICBsaXN0T2YoZGVmYXVsdFRlbXBsYXRlLCBsb2FkQnVpbHRJbigiYnVpbHRpbi5hc3VrYV9zeW5jIiksIGxvYWRCdWlsdEluKCJidWlsdGluLmxvcmRfb2ZfbXlzdGVyaWVzIikpCiAgICB9CgogICAgLyoqIEEgcmVuYW1lZCBjb3B5IGlzIHJlcHJvZHVjaWJsZSBvbmx5IHdoZW4gYWxsIHJlbmRlcmluZyBzb3VyY2Ugc3RpbGwgbWF0Y2hlcy4gKi8KICAgIGZ1biByZXZpZXdlZEZyYW1lVGVtcGxhdGUodGVtcGxhdGU6IEVwdWJSZWFkZXJUZW1wbGF0ZSk6IEVwdWJSZWFkZXJUZW1wbGF0ZT8gPQogICAgICAgIHJldmlld2VkRnJhbWVUZW1wbGF0ZXMuZmlyc3RPck51bGwgeyByZWZlcmVuY2UgLT4KICAgICAgICAgICAgIXRlbXBsYXRlLmlzU2Nyb2xsaW5nICYmIHRlbXBsYXRlLnR5cGUgPT0gcmVmZXJlbmNlLnR5cGUgJiYKICAgICAgICAgICAgICAgIHRlbXBsYXRlLnNjaGVtYVZlcnNpb24gPT0gcmVmZXJlbmNlLnNjaGVtYVZlcnNpb24gJiYKICAgICAgICAgICAgICAgIHRlbXBsYXRlLmZpcnN0UGFnZUh0bWwgPT0gcmVmZXJlbmNlLmZpcnN0UGFnZUh0bWwgJiYKICAgICAgICAgICAgICAgIHRlbXBsYXRlLm90aGVyUGFnZUh0bWwgPT0gcmVmZXJlbmNlLm90aGVyUGFnZUh0bWwgJiYKICAgICAgICAgICAgICAgIHRlbXBsYXRlLmNzcyA9PSByZWZlcmVuY2UuY3NzICYmIHRlbXBsYXRlLmphdmFzY3JpcHQgPT0gcmVmZXJlbmNlLmphdmFzY3JpcHQKICAgICAgICB9CgogICAgcHJpdmF0ZSB2YWwgcmVwb3NpdG9yeSBieSBsYXp5IHsKICAgICAgICBFcHViUmVhZGVyVGVtcGxhdGVSZXBvc2l0b3J5KEZpbGUoZmlsZVBhdGgpLCByZXRpcmVkQnVpbHRpbklkcykgewogICAgICAgICAgICBidWlsdGluSWRzLm1hcCg6OmxvYWRCdWlsdEluKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHZhbCBwYWdlQW5pbWF0aW9ucyBieSBsYXp5IHsKICAgICAgICBFcHViVGVtcGxhdGVQYWdlQW5pbWF0aW9uUHJlZmVyZW5jZXMoCiAgICAgICAgICAgIHJlYWQgPSB7IGtleSwgZmFsbGJhY2sgLT4gYXBwQ3R4LmdldFByZWZJbnQoa2V5LCBmYWxsYmFjaykgfSwKICAgICAgICAgICAgd3JpdGUgPSB7IGtleSwgdmFsdWUgLT4gYXBwQ3R4LnB1dFByZWZJbnQoa2V5LCB2YWx1ZSkgfQogICAgICAgICkKICAgIH0KCiAgICAvKiogU2hhcmVkUHJlZmVyZW5jZXMgcmVhZHMgYXJlIGluIG1lbW9yeTsgYSBnZXN0dXJlIG5ldmVyIHBhcnNlcyB0aGUgdGVtcGxhdGUgbGlicmFyeS4gKi8KICAgIGZ1biBwYWdlQW5pbWF0aW9uKGlkOiBTdHJpbmcpOiBJbnQ/IHsKICAgICAgICB2YWwgc2VsZWN0ZWRJZCA9IGlkLmlmRW1wdHkgeyBkZWZhdWx0SWQgfQogICAgICAgIHJldHVybiBwYWdlQW5pbWF0aW9ucy5zZWxlY3RlZChzZWxlY3RlZElkLCBpc1Njcm9sbGluZyhzZWxlY3RlZElkKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpc1Njcm9sbGluZyhpZDogU3RyaW5nKTogQm9vbGVhbiA9CiAgICAgICAgYXBwQ3R4LmdldFByZWZCb29sZWFuKCJyZWFkZXJUZW1wbGF0ZVNjcm9sbC4iICsgaWQsIGlkID09IGRvcmFlbW9uU2Nyb2xsSWQpCgogICAgcHJpdmF0ZSBmdW4gcmVtZW1iZXJUeXBlKHRlbXBsYXRlOiBFcHViUmVhZGVyVGVtcGxhdGUpIHsKICAgICAgICBpZiAoaXNTY3JvbGxpbmcodGVtcGxhdGUuaWQpICE9IHRlbXBsYXRlLmlzU2Nyb2xsaW5nKSB7CiAgICAgICAgICAgIGFwcEN0eC5wdXRQcmVmQm9vbGVhbigicmVhZGVyVGVtcGxhdGVTY3JvbGwuIiArIHRlbXBsYXRlLmlkLCB0ZW1wbGF0ZS5pc1Njcm9sbGluZykKICAgICAgICB9CiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIHNhdmVQYWdlQW5pbWF0aW9uKGlkOiBTdHJpbmcsIGFuaW1hdGlvbjogSW50PykgewogICAgICAgIHZhbCB0ZW1wbGF0ZSA9IHJlcXVpcmVOb3ROdWxsKHJlc29sdmUoaWQpKSB7ICLmqKHmnb/kuI3lrZjlnKgiIH0KICAgICAgICBpZiAodGVtcGxhdGUuaXNTY3JvbGxpbmcpIHJldHVybgogICAgICAgIHBhZ2VBbmltYXRpb25zLnNlbGVjdChpZCwgYW5pbWF0aW9uKQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBsaXN0KCk6IExpc3Q8RXB1YlJlYWRlclRlbXBsYXRlPiB7CiAgICAgICAgY2xlYXJSZXRpcmVkUmVmZXJlbmNlcygpCiAgICAgICAgcmV0dXJuIHJlcG9zaXRvcnkubGlzdCgpLm9uRWFjaCg6OnJlbWVtYmVyVHlwZSkKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gcmVzb2x2ZShpZDogU3RyaW5nKTogRXB1YlJlYWRlclRlbXBsYXRlPyB7CiAgICAgICAgaWYgKGlkLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKICAgICAgICBpZiAoaWQgaW4gcmV0aXJlZEJ1aWx0aW5JZHMpIGNsZWFyUmV0aXJlZFJlZmVyZW5jZXMoKQogICAgICAgIHJldHVybiByZXBvc2l0b3J5LnJlc29sdmUoaWQpPy5hbHNvKDo6cmVtZW1iZXJUeXBlKQogICAgfQogICAgZnVuIGlzQnVpbHRJbihpZDogU3RyaW5nKTogQm9vbGVhbiA9IGlkIGluIGJ1aWx0aW5JZHMKICAgIGZ1biBpc1JldGlyZWRCdWlsdEluKGlkOiBTdHJpbmcpOiBCb29sZWFuID0gaWQgaW4gcmV0aXJlZEJ1aWx0aW5JZHMKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBlbnN1cmVSZWFkZXJTZWxlY3Rpb24oKTogRXB1YlJlYWRlclRlbXBsYXRlIHsKICAgICAgICBjbGVhclJldGlyZWRSZWZlcmVuY2VzKCkKICAgICAgICB2YWwgcHJldmlvdXNJZCA9IFJlYWRCb29rQ29uZmlnLmNvbmZpZy5yZWFkZXJUZW1wbGF0ZUlkCiAgICAgICAgcmV0dXJuIHJlcG9zaXRvcnkucmVzb2x2ZVJlcXVpcmVkKHByZXZpb3VzSWQsIGRlZmF1bHRJZCkuYWxzbyB7IHNlbGVjdGVkIC0+CiAgICAgICAgICAgIHJlbWVtYmVyVHlwZShzZWxlY3RlZCkKICAgICAgICAgICAgaWYgKHNlbGVjdGVkLmlkICE9IHByZXZpb3VzSWQpIFJlYWRCb29rQ29uZmlnLnNhdmVSZWFkZXJUZW1wbGF0ZVNlbGVjdGlvbihzZWxlY3RlZC5pZCkKICAgICAgICB9CiAgICB9CiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gc2F2ZSh0ZW1wbGF0ZTogRXB1YlJlYWRlclRlbXBsYXRlKTogRXB1YlJlYWRlclRlbXBsYXRlID0gcmVwb3NpdG9yeS5zYXZlKHRlbXBsYXRlKS5hbHNvKDo6cmVtZW1iZXJUeXBlKQogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGltcG9ydEpzb24ocmF3OiBTdHJpbmcsIGFzQ29weTogQm9vbGVhbiA9IHRydWUpOiBFcHViUmVhZGVyVGVtcGxhdGUgPSByZXBvc2l0b3J5LmltcG9ydEpzb24ocmF3LCBhc0NvcHkpLmFsc28oOjpyZW1lbWJlclR5cGUpCiAgICBmdW4gZXhwb3J0SnNvbihpZDogU3RyaW5nKTogU3RyaW5nID0gcmVxdWlyZU5vdE51bGwocmVzb2x2ZShpZCkpIHsgIuaooeadv+S4jeWtmOWcqO+8miIgKyBpZCB9LnRvSnNvbigpCiAgICBmdW4gY29weU9mKHRlbXBsYXRlOiBFcHViUmVhZGVyVGVtcGxhdGUpOiBFcHViUmVhZGVyVGVtcGxhdGUgPSBjb3B5UmVhZGVyVGVtcGxhdGUodGVtcGxhdGUpCgogICAgLyoqIFNlbGVjdGlvbiBhbmQgZGVsZXRpb24gdXNlIHRoZSBzYW1lIGxvY2ssIHNvIGEgbGF0ZSBzZWxlY3Rpb24gY2Fubm90IHJlc3RvcmUgYSBkZWxldGVkIElELiAqLwogICAgQFN5bmNocm9uaXplZAogICAgZnVuIHNhdmVTZWxlY3Rpb24oaWQ6IFN0cmluZykgewogICAgICAgIGNsZWFyUmV0aXJlZFJlZmVyZW5jZXMoKQogICAgICAgIHJlcXVpcmUoaWQuaXNFbXB0eSgpIHx8IHJlc29sdmUoaWQpICE9IG51bGwpIHsgIuaooeadv+S4jeWtmOWcqCIgfQogICAgICAgIFJlYWRCb29rQ29uZmlnLnNhdmVSZWFkZXJUZW1wbGF0ZVNlbGVjdGlvbihpZCkKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gZGVsZXRlKGlkOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICBpZiAocmVwb3NpdG9yeS5yZXNvbHZlKGlkKSA9PSBudWxsKSByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gUmVhZEJvb2tDb25maWcud2l0aG91dFJlYWRlclRlbXBsYXRlUmVmZXJlbmNlcyhzZXRPZihpZCkpIHsgcmVwb3NpdG9yeS5kZWxldGUoaWQpIH0KICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gaGFzSGlkZGVuQnVpbHRJbnMoKTogQm9vbGVhbiA9IHJlcG9zaXRvcnkuaGFzSGlkZGVuQnVpbHRJbnMoKQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biByZXN0b3JlQnVpbHRJbnMoKSA9IHJlcG9zaXRvcnkucmVzdG9yZUJ1aWx0SW5zKCkKCiAgICBAU3luY2hyb25pemVkCiAgICBpbnRlcm5hbCBmdW4gaW1wb3J0TGlicmFyeShsaWJyYXJ5OiBFcHViUmVhZGVyVGVtcGxhdGVMaWJyYXJ5KTogTGlzdDxFcHViUmVhZGVyVGVtcGxhdGU+IHsKICAgICAgICBsaWJyYXJ5LnZhbGlkYXRlKCkKICAgICAgICByZXR1cm4gUmVhZEJvb2tDb25maWcud2l0aG91dFJlYWRlclRlbXBsYXRlUmVmZXJlbmNlcyhsaWJyYXJ5LmhpZGRlbkJ1aWx0SW5JZHMgKyByZXRpcmVkQnVpbHRpbklkcykgewogICAgICAgICAgICByZXBvc2l0b3J5LmltcG9ydExpYnJhcnkobGlicmFyeSkub25FYWNoKDo6cmVtZW1iZXJUeXBlKQogICAgICAgIH0KICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBpbnRlcm5hbCBmdW4gZXhwb3J0TGlicmFyeSgpOiBFcHViUmVhZGVyVGVtcGxhdGVMaWJyYXJ5ID0gcmVwb3NpdG9yeS5leHBvcnRMaWJyYXJ5KCkKCiAgICAvKiogU2F2ZXMgYWxsIHVzZXIgdGVtcGxhdGVzIGFuZCBleGFjdCBzb3VyY2UgZm9yIGJ1aWx0LWlucyByZWZlcmVuY2VkIGJ5IGxheW91dCBwcm9maWxlcy4gKi8KICAgIGZ1biBiYWNrdXBKc29uKHJlZmVyZW5jZWRJZHM6IEl0ZXJhYmxlPFN0cmluZz4pOiBTdHJpbmcgPSByZXBvc2l0b3J5LmJhY2t1cEpzb24ocmVmZXJlbmNlZElkcykKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biByZXN0b3JlSnNvbihyYXc6IFN0cmluZykgPSByZXBvc2l0b3J5LnJlc3RvcmVKc29uKHJhdykuYWxzbyB7IHJlcG9zaXRvcnkubGlzdCgpLmZvckVhY2goOjpyZW1lbWJlclR5cGUpIH0KCiAgICAvKiogQSBzaGFyZWQgc3R5bGUgbXVzdCBuZXZlciBvdmVyd3JpdGUgYW5vdGhlciBzdHlsZSdzIHRlbXBsYXRlIHdpdGggYSBjb2xsaWRpbmcgaWQuICovCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gaW1wb3J0Rm9yTGF5b3V0KHJhdzogU3RyaW5nLCBleHBlY3RlZElkOiBTdHJpbmcpOiBFcHViUmVhZGVyVGVtcGxhdGUgPSByZXBvc2l0b3J5LmltcG9ydEZvckxheW91dChyYXcsIGV4cGVjdGVkSWQpLmFsc28oOjpyZW1lbWJlclR5cGUpCgogICAgcHJpdmF0ZSBmdW4gY2xlYXJSZXRpcmVkUmVmZXJlbmNlcygpIHsKICAgICAgICBSZWFkQm9va0NvbmZpZy53aXRob3V0UmVhZGVyVGVtcGxhdGVSZWZlcmVuY2VzKHJldGlyZWRCdWlsdGluSWRzKSB7IFVuaXQgfQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.template
+
+import io.legado.app.help.config.ReadBookConfig
+import io.legado.app.utils.getPrefBoolean
+import io.legado.app.utils.getPrefInt
+import io.legado.app.utils.putPrefBoolean
+import io.legado.app.utils.putPrefInt
+import splitties.init.appCtx
+import java.io.File
+
+object EpubReaderTemplateStore {
+    const val fileName = "readerTemplates.json"
+    const val singleTemplateFileName = "readerTemplate.json"
+    val filePath: String get() = File(appCtx.filesDir, fileName).absolutePath
+    const val defaultId = "builtin.minecraft_live"
+    const val doraemonScrollId = "builtin.doraemon_scroll"
+    val builtinIds = listOf(defaultId, "builtin.asuka_sync", "builtin.lord_of_mysteries", doraemonScrollId, "builtin.vertical")
+    private val retiredBuiltinIds = setOf("builtin.minecraft", "builtin.gilded", "builtin.flower", "builtin.night", "builtin.magazine", "builtin.clean", "builtin.garden", "builtin.cat")
+
+    private fun loadBuiltIn(id: String): EpubReaderTemplate =
+        appCtx.assets.open("epub/templates/" + id + ".json")
+            .bufferedReader(Charsets.UTF_8).use { EpubReaderTemplate.fromJson(it.readText()) }
+            .also { check(it.id == id) { "内置模板 id 不匹配：" + id } }
+
+    val defaultTemplate: EpubReaderTemplate by lazy { loadBuiltIn(defaultId) }
+
+    private val reviewedFrameTemplates by lazy {
+        listOf(defaultTemplate, loadBuiltIn("builtin.asuka_sync"), loadBuiltIn("builtin.lord_of_mysteries"))
+    }
+
+    /** A renamed copy is reproducible only when all rendering source still matches. */
+    fun reviewedFrameTemplate(template: EpubReaderTemplate): EpubReaderTemplate? =
+        reviewedFrameTemplates.firstOrNull { reference ->
+            !template.isScrolling && template.type == reference.type &&
+                template.schemaVersion == reference.schemaVersion &&
+                template.firstPageHtml == reference.firstPageHtml &&
+                template.otherPageHtml == reference.otherPageHtml &&
+                template.css == reference.css && template.javascript == reference.javascript
+        }
+
+    private val repository by lazy {
+        EpubReaderTemplateRepository(File(filePath), retiredBuiltinIds) {
+            builtinIds.map(::loadBuiltIn)
+        }
+    }
+
+    private val pageAnimations by lazy {
+        EpubTemplatePageAnimationPreferences(
+            read = { key, fallback -> appCtx.getPrefInt(key, fallback) },
+            write = { key, value -> appCtx.putPrefInt(key, value) }
+        )
+    }
+
+    /** SharedPreferences reads are in memory; a gesture never parses the template library. */
+    fun pageAnimation(id: String): Int? {
+        val selectedId = id.ifEmpty { defaultId }
+        return pageAnimations.selected(selectedId, isScrolling(selectedId))
+    }
+
+    private fun isScrolling(id: String): Boolean =
+        appCtx.getPrefBoolean("readerTemplateScroll." + id, id == doraemonScrollId)
+
+    private fun rememberType(template: EpubReaderTemplate) {
+        if (isScrolling(template.id) != template.isScrolling) {
+            appCtx.putPrefBoolean("readerTemplateScroll." + template.id, template.isScrolling)
+        }
+    }
+
+    @Synchronized
+    fun savePageAnimation(id: String, animation: Int?) {
+        val template = requireNotNull(resolve(id)) { "模板不存在" }
+        if (template.isScrolling) return
+        pageAnimations.select(id, animation)
+    }
+
+    @Synchronized
+    fun list(): List<EpubReaderTemplate> {
+        clearRetiredReferences()
+        return repository.list().onEach(::rememberType)
+    }
+
+    @Synchronized
+    fun resolve(id: String): EpubReaderTemplate? {
+        if (id.isEmpty()) return null
+        if (id in retiredBuiltinIds) clearRetiredReferences()
+        return repository.resolve(id)?.also(::rememberType)
+    }
+    fun isBuiltIn(id: String): Boolean = id in builtinIds
+    fun isRetiredBuiltIn(id: String): Boolean = id in retiredBuiltinIds
+    @Synchronized
+    fun ensureReaderSelection(): EpubReaderTemplate {
+        clearRetiredReferences()
+        val previousId = ReadBookConfig.config.readerTemplateId
+        return repository.resolveRequired(previousId, defaultId).also { selected ->
+            rememberType(selected)
+            if (selected.id != previousId) ReadBookConfig.saveReaderTemplateSelection(selected.id)
+        }
+    }
+    @Synchronized
+    fun save(template: EpubReaderTemplate): EpubReaderTemplate = repository.save(template).also(::rememberType)
+    @Synchronized
+    fun importJson(raw: String, asCopy: Boolean = true): EpubReaderTemplate = repository.importJson(raw, asCopy).also(::rememberType)
+    fun exportJson(id: String): String = requireNotNull(resolve(id)) { "模板不存在：" + id }.toJson()
+    fun copyOf(template: EpubReaderTemplate): EpubReaderTemplate = copyReaderTemplate(template)
+
+    /** Selection and deletion use the same lock, so a late selection cannot restore a deleted ID. */
+    @Synchronized
+    fun saveSelection(id: String) {
+        clearRetiredReferences()
+        require(id.isEmpty() || resolve(id) != null) { "模板不存在" }
+        ReadBookConfig.saveReaderTemplateSelection(id)
+    }
+
+    @Synchronized
+    fun delete(id: String): Boolean {
+        if (repository.resolve(id) == null) return false
+        return ReadBookConfig.withoutReaderTemplateReferences(setOf(id)) { repository.delete(id) }
+    }
+
+    @Synchronized
+    fun hasHiddenBuiltIns(): Boolean = repository.hasHiddenBuiltIns()
+
+    @Synchronized
+    fun restoreBuiltIns() = repository.restoreBuiltIns()
+
+    @Synchronized
+    internal fun importLibrary(library: EpubReaderTemplateLibrary): List<EpubReaderTemplate> {
+        library.validate()
+        return ReadBookConfig.withoutReaderTemplateReferences(library.hiddenBuiltInIds + retiredBuiltinIds) {
+            repository.importLibrary(library).onEach(::rememberType)
+        }
+    }
+
+    @Synchronized
+    internal fun exportLibrary(): EpubReaderTemplateLibrary = repository.exportLibrary()
+
+    /** Saves all user templates and exact source for built-ins referenced by layout profiles. */
+    fun backupJson(referencedIds: Iterable<String>): String = repository.backupJson(referencedIds)
+    @Synchronized
+    fun restoreJson(raw: String) = repository.restoreJson(raw).also { repository.list().forEach(::rememberType) }
+
+    /** A shared style must never overwrite another style's template with a colliding id. */
+    @Synchronized
+    fun importForLayout(raw: String, expectedId: String): EpubReaderTemplate = repository.importForLayout(raw, expectedId).also(::rememberType)
+
+    private fun clearRetiredReferences() {
+        ReadBookConfig.withoutReaderTemplateReferences(retiredBuiltinIds) { Unit }
+    }
+}

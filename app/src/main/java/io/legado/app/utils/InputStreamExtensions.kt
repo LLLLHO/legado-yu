@@ -1,1 +1,45 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlPdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEudXRpbC4qCgpmdW4gSW5wdXRTdHJlYW0/LmlzSnNvbigpOiBCb29sZWFuIHsKICAgIHRoaXMgPzogcmV0dXJuIGZhbHNlCiAgICB0aGlzLnVzZSB7CiAgICAgICAgdmFsIGJ5dGVBcnJheSA9IEJ5dGVBcnJheSgxMjgpCiAgICAgICAgaXQucmVhZChieXRlQXJyYXkpCiAgICAgICAgdmFsIGEgPSBTdHJpbmcoYnl0ZUFycmF5KS50cmltKCkKICAgICAgICBpdC5za2lwKGl0LmF2YWlsYWJsZSgpIC0gMTI4TCkKICAgICAgICBpdC5yZWFkKGJ5dGVBcnJheSkKICAgICAgICB2YWwgYiA9IFN0cmluZyhieXRlQXJyYXkpLnRyaW0oKQogICAgICAgIHJldHVybiAoYSArIGIpLmlzSnNvbigpCiAgICB9Cn0KCmZ1biBJbnB1dFN0cmVhbT8uY29udGFpbnMoc3RyOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgIHRoaXMgPzogcmV0dXJuIGZhbHNlCiAgICB0aGlzLnVzZSB7CiAgICAgICAgdmFsIHNjYW5uZXIgPSBTY2FubmVyKGl0KQogICAgICAgIHJldHVybiBzY2FubmVyLmZpbmRXaXRoaW5Ib3Jpem9uKHN0ciwgMCkgIT0gbnVsbAogICAgfQp9CgpAVGhyb3dzKElPRXhjZXB0aW9uOjpjbGFzcykKZnVuIElucHV0U3RyZWFtLnJlYWRCeXRlc0xpbWl0ZWQobWF4Qnl0ZXM6IExvbmcgPSBMb25nLk1BWF9WQUxVRSk6IEJ5dGVBcnJheSB7CiAgICByZXF1aXJlKG1heEJ5dGVzID49IDApIHsgIm1heEJ5dGVzIG11c3QgYmUgPj0gMCIgfQogICAgdmFsIGJ1ZmZlciA9IEJ5dGVBcnJheShERUZBVUxUX0JVRkZFUl9TSVpFKQogICAgdmFsIG91dHB1dCA9IEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpCiAgICB2YXIgdG90YWwgPSAwTAogICAgd2hpbGUgKHRydWUpIHsKICAgICAgICB2YWwgY291bnQgPSByZWFkKGJ1ZmZlcikKICAgICAgICBpZiAoY291bnQgPCAwKSBicmVhawogICAgICAgIHRvdGFsICs9IGNvdW50LnRvTG9uZygpCiAgICAgICAgaWYgKHRvdGFsID4gbWF4Qnl0ZXMpIHsKICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIklucHV0IGlzIHRvbyBsYXJnZTogJHRvdGFsID4gJG1heEJ5dGVzIGJ5dGVzIikKICAgICAgICB9CiAgICAgICAgb3V0cHV0LndyaXRlKGJ1ZmZlciwgMCwgY291bnQpCiAgICB9CiAgICByZXR1cm4gb3V0cHV0LnRvQnl0ZUFycmF5KCkKfQo=
+package io.legado.app.utils
+
+import java.io.ByteArrayOutputStream
+import java.io.IOException
+import java.io.InputStream
+import java.util.*
+
+fun InputStream?.isJson(): Boolean {
+    this ?: return false
+    this.use {
+        val byteArray = ByteArray(128)
+        it.read(byteArray)
+        val a = String(byteArray).trim()
+        it.skip(it.available() - 128L)
+        it.read(byteArray)
+        val b = String(byteArray).trim()
+        return (a + b).isJson()
+    }
+}
+
+fun InputStream?.contains(str: String): Boolean {
+    this ?: return false
+    this.use {
+        val scanner = Scanner(it)
+        return scanner.findWithinHorizon(str, 0) != null
+    }
+}
+
+@Throws(IOException::class)
+fun InputStream.readBytesLimited(maxBytes: Long = Long.MAX_VALUE): ByteArray {
+    require(maxBytes >= 0) { "maxBytes must be >= 0" }
+    val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
+    val output = ByteArrayOutputStream()
+    var total = 0L
+    while (true) {
+        val count = read(buffer)
+        if (count < 0) break
+        total += count.toLong()
+        if (total > maxBytes) {
+            throw IOException("Input is too large: $total > $maxBytes bytes")
+        }
+        output.write(buffer, 0, count)
+    }
+    return output.toByteArray()
+}

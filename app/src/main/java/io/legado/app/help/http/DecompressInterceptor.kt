@@ -1,1 +1,45 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cAoKaW1wb3J0IG9raHR0cDMuSW50ZXJjZXB0b3IKaW1wb3J0IG9raHR0cDMuUmVzcG9uc2UKaW1wb3J0IG9raHR0cDMuUmVzcG9uc2VCb2R5CmltcG9ydCBva2h0dHAzLlJlc3BvbnNlQm9keS5Db21wYW5pb24uYXNSZXNwb25zZUJvZHkKaW1wb3J0IG9raHR0cDMuaW50ZXJuYWwuaHR0cC5wcm9taXNlc0JvZHkKaW1wb3J0IG9raW8uYnVmZmVyCmltcG9ydCBva2lvLnNvdXJjZQppbXBvcnQgamF2YS51dGlsLnppcC5HWklQSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEudXRpbC56aXAuSW5mbGF0ZXIKaW1wb3J0IGphdmEudXRpbC56aXAuSW5mbGF0ZXJJbnB1dFN0cmVhbQoKb2JqZWN0IERlY29tcHJlc3NJbnRlcmNlcHRvciA6IEludGVyY2VwdG9yIHsKICAgIG92ZXJyaWRlIGZ1biBpbnRlcmNlcHQoY2hhaW46IEludGVyY2VwdG9yLkNoYWluKTogUmVzcG9uc2UgewogICAgICAgIHZhbCByZXF1ZXN0ID0gY2hhaW4ucmVxdWVzdCgpCiAgICAgICAgdmFsIHJlcXVlc3RCdWlsZGVyID0gcmVxdWVzdC5uZXdCdWlsZGVyKCkKCiAgICAgICAgdmFyIHRyYW5zcGFyZW50RGVjb21wcmVzcyA9IGZhbHNlCiAgICAgICAgaWYgKHJlcXVlc3QuaGVhZGVyKCJBY2NlcHQtRW5jb2RpbmciKSA9PSBudWxsICYmIHJlcXVlc3QuaGVhZGVyKCJSYW5nZSIpID09IG51bGwpIHsKICAgICAgICAgICAgdHJhbnNwYXJlbnREZWNvbXByZXNzID0gdHJ1ZQogICAgICAgICAgICByZXF1ZXN0QnVpbGRlci5oZWFkZXIoIkFjY2VwdC1FbmNvZGluZyIsICJnemlwLCBkZWZsYXRlIikKICAgICAgICB9CgogICAgICAgIHZhbCByZXNwb25zZSA9IGNoYWluLnByb2NlZWQocmVxdWVzdEJ1aWxkZXIuYnVpbGQoKSkKICAgICAgICB2YWwgYm9keSA9IHJlc3BvbnNlLmJvZHkKCiAgICAgICAgaWYgKCF0cmFuc3BhcmVudERlY29tcHJlc3MgfHwgIXJlc3BvbnNlLnByb21pc2VzQm9keSgpIHx8IGJvZHkgPT0gUmVzcG9uc2VCb2R5LkVNUFRZKSB7CiAgICAgICAgICAgIHJldHVybiByZXNwb25zZQogICAgICAgIH0KCiAgICAgICAgdmFsIGVuY29kaW5nID0gcmVzcG9uc2UuaGVhZGVyKCJDb250ZW50LUVuY29kaW5nIik/Lmxvd2VyY2FzZSgpCiAgICAgICAgdmFsIHNvdXJjZSA9IHdoZW4gKGVuY29kaW5nKSB7CiAgICAgICAgICAgICJnemlwIiAtPiBHWklQSW5wdXRTdHJlYW0oYm9keS5ieXRlU3RyZWFtKCkpLnNvdXJjZSgpLmJ1ZmZlcigpCiAgICAgICAgICAgICJkZWZsYXRlIiAtPiBJbmZsYXRlcklucHV0U3RyZWFtKGJvZHkuYnl0ZVN0cmVhbSgpLCBJbmZsYXRlcih0cnVlKSkuc291cmNlKCkuYnVmZmVyKCkKICAgICAgICAgICAgZWxzZSAtPiByZXR1cm4gcmVzcG9uc2UKICAgICAgICB9CgogICAgICAgIHJldHVybiByZXNwb25zZS5uZXdCdWlsZGVyKCkKICAgICAgICAgICAgLnJlbW92ZUhlYWRlcigiQ29udGVudC1FbmNvZGluZyIpCiAgICAgICAgICAgIC5yZW1vdmVIZWFkZXIoIkNvbnRlbnQtTGVuZ3RoIikKICAgICAgICAgICAgLmJvZHkoc291cmNlLmFzUmVzcG9uc2VCb2R5KGJvZHkuY29udGVudFR5cGUoKSwgLTEpKQogICAgICAgICAgICAuYnVpbGQoKQogICAgfQp9Cg==
+package io.legado.app.help.http
+
+import okhttp3.Interceptor
+import okhttp3.Response
+import okhttp3.ResponseBody
+import okhttp3.ResponseBody.Companion.asResponseBody
+import okhttp3.internal.http.promisesBody
+import okio.buffer
+import okio.source
+import java.util.zip.GZIPInputStream
+import java.util.zip.Inflater
+import java.util.zip.InflaterInputStream
+
+object DecompressInterceptor : Interceptor {
+    override fun intercept(chain: Interceptor.Chain): Response {
+        val request = chain.request()
+        val requestBuilder = request.newBuilder()
+
+        var transparentDecompress = false
+        if (request.header("Accept-Encoding") == null && request.header("Range") == null) {
+            transparentDecompress = true
+            requestBuilder.header("Accept-Encoding", "gzip, deflate")
+        }
+
+        val response = chain.proceed(requestBuilder.build())
+        val body = response.body
+
+        if (!transparentDecompress || !response.promisesBody() || body == ResponseBody.EMPTY) {
+            return response
+        }
+
+        val encoding = response.header("Content-Encoding")?.lowercase()
+        val source = when (encoding) {
+            "gzip" -> GZIPInputStream(body.byteStream()).source().buffer()
+            "deflate" -> InflaterInputStream(body.byteStream(), Inflater(true)).source().buffer()
+            else -> return response
+        }
+
+        return response.newBuilder()
+            .removeHeader("Content-Encoding")
+            .removeHeader("Content-Length")
+            .body(source.asResponseBody(body.contentType(), -1))
+            .build()
+    }
+}

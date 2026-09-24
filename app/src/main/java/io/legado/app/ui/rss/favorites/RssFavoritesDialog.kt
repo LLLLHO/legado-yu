@@ -1,1 +1,84 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5mYXZvcml0ZXMKCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJzc0FydGljbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NTdGFyCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkRpYWxvZ1Jzc0Zhdm9yaXRlQ29uZmlnQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuZGlhbG9nU3VyZmFjZUJhY2tncm91bmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnByaW1hcnlDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zZXRMYXlvdXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlld2JpbmRpbmdkZWxlZ2F0ZS52aWV3QmluZGluZwoKY2xhc3MgUnNzRmF2b3JpdGVzRGlhbG9nKCkgOiBCYXNlRGlhbG9nRnJhZ21lbnQoUi5sYXlvdXQuZGlhbG9nX3Jzc19mYXZvcml0ZV9jb25maWcsIHRydWUpIHsKCiAgICBjb25zdHJ1Y3Rvcihyc3NBcnRpY2xlOiBSc3NBcnRpY2xlKSA6IHRoaXMoKSB7CiAgICAgICAgYXJndW1lbnRzID0gQnVuZGxlKCkuYXBwbHkgewogICAgICAgICAgICBwdXRTdHJpbmcoInRpdGxlIiwgcnNzQXJ0aWNsZS50aXRsZSkKICAgICAgICAgICAgcHV0U3RyaW5nKCJncm91cCIsIHJzc0FydGljbGUuZ3JvdXApCiAgICAgICAgfQogICAgfQoKICAgIGNvbnN0cnVjdG9yKHJzc1N0YXI6IFJzc1N0YXIpIDogdGhpcygpIHsKICAgICAgICBhcmd1bWVudHMgPSBCdW5kbGUoKS5hcHBseSB7CiAgICAgICAgICAgIHB1dFN0cmluZygidGl0bGUiLCByc3NTdGFyLnRpdGxlKQogICAgICAgICAgICBwdXRTdHJpbmcoImdyb3VwIiwgcnNzU3Rhci5ncm91cCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhEaWFsb2dSc3NGYXZvcml0ZUNvbmZpZ0JpbmRpbmc6OmJpbmQpCgogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnQoKSB7CiAgICAgICAgc3VwZXIub25TdGFydCgpCiAgICAgICAgc2V0TGF5b3V0KFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5ULCBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25GcmFnbWVudENyZWF0ZWQodmlldzogVmlldywgc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgYmluZGluZy52d0JnLmJhY2tncm91bmQgPSByZXF1aXJlQ29udGV4dCgpLmRpYWxvZ1N1cmZhY2VCYWNrZ3JvdW5kCiAgICAgICAgYmluZGluZy50b29sQmFyLnNldEJhY2tncm91bmRDb2xvcihwcmltYXJ5Q29sb3IpCiAgICAgICAgdmFsIGFyZ3VtZW50cyA9IGFyZ3VtZW50cyA/OiBsZXQgewogICAgICAgICAgICBkaXNtaXNzKCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQoKICAgICAgICB2YXIgdGl0bGUgPSBhcmd1bWVudHMuZ2V0U3RyaW5nKCJ0aXRsZSIpCiAgICAgICAgdmFyIGdyb3VwID0gYXJndW1lbnRzLmdldFN0cmluZygiZ3JvdXAiKQogICAgICAgIGJpbmRpbmcucnVuIHsKICAgICAgICAgICAgZWRpdFRpdGxlLnNldFRleHQodGl0bGUpCiAgICAgICAgICAgIGVkaXRHcm91cC5zZXRUZXh0KGdyb3VwKQogICAgICAgICAgICB0dkNhbmNlbC5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICAgICAgZGlzbWlzcygpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdHZPay5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICAgICAgdmFsIGVkaXRUaXRsZSA9IGVkaXRUaXRsZS50ZXh0LnRvU3RyaW5nKCkKICAgICAgICAgICAgICAgIGlmIChlZGl0VGl0bGUuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBlZGl0VGl0bGUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCBlZGl0R3JvdXAgPSBlZGl0R3JvdXAudGV4dC50b1N0cmluZygpCiAgICAgICAgICAgICAgICBpZiAoZWRpdEdyb3VwLmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICAgICAgICAgIGdyb3VwID0gZWRpdEdyb3VwCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBjYWxsYmFjaz8udXBkYXRlRmF2b3JpdGUodGl0bGUsIGdyb3VwKQogICAgICAgICAgICAgICAgZGlzbWlzcygpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdHZGb290ZXJMZWZ0LnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgICAgICBjYWxsYmFjaz8uZGVsZXRlRmF2b3JpdGUoKQogICAgICAgICAgICAgICAgZGlzbWlzcygpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgdmFsIGNhbGxiYWNrIGdldCgpID0gKHBhcmVudEZyYWdtZW50IGFzPyBDYWxsYmFjaykgPzogKGFjdGl2aXR5IGFzPyBDYWxsYmFjaykKCiAgICBpbnRlcmZhY2UgQ2FsbGJhY2sgewoKICAgICAgICBmdW4gdXBkYXRlRmF2b3JpdGUodGl0bGU6IFN0cmluZz8sIGdyb3VwOiBTdHJpbmc/KQoKICAgICAgICBmdW4gZGVsZXRlRmF2b3JpdGUoKQoKICAgIH0KCn0K
+package io.legado.app.ui.rss.favorites
+
+import android.os.Bundle
+import android.view.View
+import android.view.ViewGroup
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.data.entities.RssArticle
+import io.legado.app.data.entities.RssStar
+import io.legado.app.databinding.DialogRssFavoriteConfigBinding
+import io.legado.app.lib.theme.dialogSurfaceBackground
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.utils.setLayout
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+class RssFavoritesDialog() : BaseDialogFragment(R.layout.dialog_rss_favorite_config, true) {
+
+    constructor(rssArticle: RssArticle) : this() {
+        arguments = Bundle().apply {
+            putString("title", rssArticle.title)
+            putString("group", rssArticle.group)
+        }
+    }
+
+    constructor(rssStar: RssStar) : this() {
+        arguments = Bundle().apply {
+            putString("title", rssStar.title)
+            putString("group", rssStar.group)
+        }
+    }
+
+    private val binding by viewBinding(DialogRssFavoriteConfigBinding::bind)
+
+    override fun onStart() {
+        super.onStart()
+        setLayout(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
+    }
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        binding.vwBg.background = requireContext().dialogSurfaceBackground
+        binding.toolBar.setBackgroundColor(primaryColor)
+        val arguments = arguments ?: let {
+            dismiss()
+            return
+        }
+
+        var title = arguments.getString("title")
+        var group = arguments.getString("group")
+        binding.run {
+            editTitle.setText(title)
+            editGroup.setText(group)
+            tvCancel.setOnClickListener {
+                dismiss()
+            }
+            tvOk.setOnClickListener {
+                val editTitle = editTitle.text.toString()
+                if (editTitle.isNotBlank()) {
+                    title = editTitle
+                }
+                val editGroup = editGroup.text.toString()
+                if (editGroup.isNotBlank()) {
+                    group = editGroup
+                }
+                callback?.updateFavorite(title, group)
+                dismiss()
+            }
+            tvFooterLeft.setOnClickListener {
+                callback?.deleteFavorite()
+                dismiss()
+            }
+        }
+    }
+
+    val callback get() = (parentFragment as? Callback) ?: (activity as? Callback)
+
+    interface Callback {
+
+        fun updateFavorite(title: String?, group: String?)
+
+        fun deleteFavorite()
+
+    }
+
+}

@@ -1,1 +1,97 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJWaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5GcmFtZUxheW91dAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZU93bmVyCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTGlmZWN5Y2xlUmVnaXN0cnkKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IG9yZy5qdW5pdC5ydW5uZXIuUnVuV2l0aAppbXBvcnQgb3JnLnJvYm9sZWN0cmljLlJvYm9sZWN0cmljVGVzdFJ1bm5lcgppbXBvcnQgb3JnLnJvYm9sZWN0cmljLlJ1bnRpbWVFbnZpcm9ubWVudAppbXBvcnQgb3JnLnJvYm9sZWN0cmljLmFubm90YXRpb24uQ29uZmlnCgpAUnVuV2l0aChSb2JvbGVjdHJpY1Rlc3RSdW5uZXI6OmNsYXNzKQpAQ29uZmlnKHNkayA9IFsyOF0sIGFwcGxpY2F0aW9uID0gQXBwbGljYXRpb246OmNsYXNzLCBtYW5pZmVzdCA9IENvbmZpZy5OT05FKQpjbGFzcyBCb29rSW5mb1dlYkludHJvTGlmZWN5Y2xlVGVzdCB7CiAgICBwcml2YXRlIGNsYXNzIFJlY29yZGluZ1dlYlZpZXcgOiBXZWJWaWV3KFJ1bnRpbWVFbnZpcm9ubWVudC5nZXRBcHBsaWNhdGlvbigpKSB7CiAgICAgICAgdmFyIHBhdXNlcyA9IDAKICAgICAgICB2YXIgcmVzdW1lcyA9IDAKICAgICAgICBvdmVycmlkZSBmdW4gb25QYXVzZSgpIHsgcGF1c2VzKysgfQogICAgICAgIG92ZXJyaWRlIGZ1biBvblJlc3VtZSgpIHsgcmVzdW1lcysrIH0KICAgICAgICBvdmVycmlkZSBmdW4gcGF1c2VUaW1lcnMoKSB7IGVycm9yKCJNdXN0IG5vdCBwYXVzZSB0aW1lcnMgYmVsb25naW5nIHRvIG90aGVyIFdlYlZpZXdzIikgfQogICAgICAgIG92ZXJyaWRlIGZ1biByZXN1bWVUaW1lcnMoKSB7IGVycm9yKCJNdXN0IG5vdCBjaGFuZ2UgdGltZXJzIGJlbG9uZ2luZyB0byBvdGhlciBXZWJWaWV3cyIpIH0KICAgIH0KCiAgICBwcml2YXRlIGNsYXNzIE93bmVyIDogTGlmZWN5Y2xlT3duZXIgewogICAgICAgIG92ZXJyaWRlIHZhbCBsaWZlY3ljbGUgPSBMaWZlY3ljbGVSZWdpc3RyeSh0aGlzKQogICAgfQoKICAgIEBUZXN0IGZ1biBgYmFja2dyb3VuZGluZyBjYW5jZWxzIG1lYXN1cmVtZW50cyBhbmQgZG9lcyBub3QgcGF1c2UgYW5vdGhlciByZWFkZXJgKCkgewogICAgICAgIHZhbCByb290ID0gUmVjb3JkaW5nV2ViVmlldygpCiAgICAgICAgdmFsIHJlYWRlciA9IFJlY29yZGluZ1dlYlZpZXcoKQogICAgICAgIHZhbCBwZW5kaW5nID0gbXV0YWJsZUxpc3RPZjxSdW5uYWJsZT4oKQogICAgICAgIHZhbCBtZWFzdXJlZCA9IG11dGFibGVMaXN0T2Y8TG9uZz4oKQogICAgICAgIHZhbCBzY2hlZHVsZXIgPSBCb29rSW5mb1dlYkludHJvSGVpZ2h0U2NoZWR1bGVyKAogICAgICAgICAgICB7IHRhc2ssIF8gLT4gcGVuZGluZyArPSB0YXNrIH0sIHsgcGVuZGluZy5yZW1vdmUoaXQpIH0sIHsgaXQgPT0gMUwgfSwgbWVhc3VyZWQ6OmFkZAogICAgICAgICkKICAgICAgICB2YWwgb3duZXIgPSBPd25lcigpCiAgICAgICAgdmFsIGxpZmVjeWNsZSA9IEJvb2tJbmZvV2ViSW50cm9MaWZlY3ljbGUocm9vdCwgRnJhbWVMYXlvdXQocm9vdC5jb250ZXh0KSwgc2NoZWR1bGVyKSB7IDFMIH0KICAgICAgICB0cnkgewogICAgICAgICAgICBvd25lci5saWZlY3ljbGUuY3VycmVudFN0YXRlID0gTGlmZWN5Y2xlLlN0YXRlLkNSRUFURUQKICAgICAgICAgICAgbGlmZWN5Y2xlLnNldFJlc3VtZWQoZmFsc2UpCiAgICAgICAgICAgIG93bmVyLmxpZmVjeWNsZS5hZGRPYnNlcnZlcihsaWZlY3ljbGUpCiAgICAgICAgICAgIHNjaGVkdWxlci5yZXF1ZXN0KDEsIGxvbmdBcnJheU9mKDApKQogICAgICAgICAgICBhc3NlcnRUcnVlKHBlbmRpbmcuaXNFbXB0eSgpKQogICAgICAgICAgICBvd25lci5saWZlY3ljbGUuY3VycmVudFN0YXRlID0gTGlmZWN5Y2xlLlN0YXRlLlJFU1VNRUQKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDMsIHBlbmRpbmcuc2l6ZSkKICAgICAgICAgICAgdmFsIGxhdGVUYXNrID0gcGVuZGluZy5maXJzdCgpCiAgICAgICAgICAgIG93bmVyLmxpZmVjeWNsZS5jdXJyZW50U3RhdGUgPSBMaWZlY3ljbGUuU3RhdGUuU1RBUlRFRAogICAgICAgICAgICBsYXRlVGFzay5ydW4oKQogICAgICAgICAgICBzY2hlZHVsZXIucmVxdWVzdCgxLCBsb25nQXJyYXlPZigwLCAzNjApKQogICAgICAgICAgICBhc3NlcnRUcnVlKHBlbmRpbmcuaXNFbXB0eSgpKQogICAgICAgICAgICBhc3NlcnRUcnVlKG1lYXN1cmVkLmlzRW1wdHkoKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHJlYWRlci5wYXVzZXMpCiAgICAgICAgICAgIGFzc2VydEVxdWFscygwLCByZWFkZXIucmVzdW1lcykKICAgICAgICAgICAgb3duZXIubGlmZWN5Y2xlLmN1cnJlbnRTdGF0ZSA9IExpZmVjeWNsZS5TdGF0ZS5SRVNVTUVECiAgICAgICAgICAgIHBlbmRpbmcudG9MaXN0KCkuZm9yRWFjaCB7IGl0LnJ1bigpIH0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigxTCwgMUwsIDFMKSwgbWVhc3VyZWQpCiAgICAgICAgICAgIGFzc2VydEVxdWFscygyLCByb290LnJlc3VtZXMpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgb3duZXIubGlmZWN5Y2xlLnJlbW92ZU9ic2VydmVyKGxpZmVjeWNsZSkKICAgICAgICAgICAgbGlmZWN5Y2xlLnNldFJlc3VtZWQoZmFsc2UpCiAgICAgICAgICAgIHJvb3QuZGVzdHJveSgpCiAgICAgICAgICAgIHJlYWRlci5kZXN0cm95KCkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGByZXR1cm5pbmcgYWZ0ZXIgYSBiYWNrZ3JvdW5kIGNvbnRlbnQgdXBkYXRlIG1lYXN1cmVzIHRoZSBsYXRlc3QgZG9jdW1lbnRgKCkgewogICAgICAgIHZhbCByb290ID0gUmVjb3JkaW5nV2ViVmlldygpCiAgICAgICAgdmFsIHBlbmRpbmcgPSBtdXRhYmxlTGlzdE9mPFJ1bm5hYmxlPigpCiAgICAgICAgdmFsIG1lYXN1cmVkID0gbXV0YWJsZUxpc3RPZjxMb25nPigpCiAgICAgICAgdmFyIHRva2VuID0gMUwKICAgICAgICB2YWwgc2NoZWR1bGVyID0gQm9va0luZm9XZWJJbnRyb0hlaWdodFNjaGVkdWxlcigKICAgICAgICAgICAgeyB0YXNrLCBfIC0+IHBlbmRpbmcgKz0gdGFzayB9LCB7IHBlbmRpbmcucmVtb3ZlKGl0KSB9LCB7IGl0ID09IHRva2VuIH0sIG1lYXN1cmVkOjphZGQKICAgICAgICApCiAgICAgICAgdmFsIGxpZmVjeWNsZSA9IEJvb2tJbmZvV2ViSW50cm9MaWZlY3ljbGUocm9vdCwgRnJhbWVMYXlvdXQocm9vdC5jb250ZXh0KSwgc2NoZWR1bGVyKSB7IHRva2VuIH0KICAgICAgICB0cnkgewogICAgICAgICAgICBsaWZlY3ljbGUuc2V0UmVzdW1lZCh0cnVlKQogICAgICAgICAgICBsaWZlY3ljbGUuc2V0UmVzdW1lZChmYWxzZSkKICAgICAgICAgICAgdG9rZW4gPSAyTAogICAgICAgICAgICBzY2hlZHVsZXIucmVxdWVzdCh0b2tlbiwgbG9uZ0FycmF5T2YoMzAwLCA5MDApKQogICAgICAgICAgICBhc3NlcnRUcnVlKHBlbmRpbmcuaXNFbXB0eSgpKQogICAgICAgICAgICBsaWZlY3ljbGUuc2V0UmVzdW1lZCh0cnVlKQogICAgICAgICAgICBwZW5kaW5nLnRvTGlzdCgpLmZvckVhY2ggeyBpdC5ydW4oKSB9CiAgICAgICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMkwsIDJMLCAyTCksIG1lYXN1cmVkKQogICAgICAgICAgICBsaWZlY3ljbGUuc2V0UmVzdW1lZChmYWxzZSkKICAgICAgICAgICAgdmFsIHBhdXNlcyA9IHJvb3QucGF1c2VzCiAgICAgICAgICAgIGxpZmVjeWNsZS5zZXRSZXN1bWVkKGZhbHNlKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMocGF1c2VzLCByb290LnBhdXNlcykKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBsaWZlY3ljbGUuc2V0UmVzdW1lZChmYWxzZSkKICAgICAgICAgICAgcm9vdC5kZXN0cm95KCkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.book.info
+
+import android.app.Application
+import android.webkit.WebView
+import android.widget.FrameLayout
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleOwner
+import androidx.lifecycle.LifecycleRegistry
+import org.junit.Assert.*
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
+import org.robolectric.annotation.Config
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [28], application = Application::class, manifest = Config.NONE)
+class BookInfoWebIntroLifecycleTest {
+    private class RecordingWebView : WebView(RuntimeEnvironment.getApplication()) {
+        var pauses = 0
+        var resumes = 0
+        override fun onPause() { pauses++ }
+        override fun onResume() { resumes++ }
+        override fun pauseTimers() { error("Must not pause timers belonging to other WebViews") }
+        override fun resumeTimers() { error("Must not change timers belonging to other WebViews") }
+    }
+
+    private class Owner : LifecycleOwner {
+        override val lifecycle = LifecycleRegistry(this)
+    }
+
+    @Test fun `backgrounding cancels measurements and does not pause another reader`() {
+        val root = RecordingWebView()
+        val reader = RecordingWebView()
+        val pending = mutableListOf<Runnable>()
+        val measured = mutableListOf<Long>()
+        val scheduler = BookInfoWebIntroHeightScheduler(
+            { task, _ -> pending += task }, { pending.remove(it) }, { it == 1L }, measured::add
+        )
+        val owner = Owner()
+        val lifecycle = BookInfoWebIntroLifecycle(root, FrameLayout(root.context), scheduler) { 1L }
+        try {
+            owner.lifecycle.currentState = Lifecycle.State.CREATED
+            lifecycle.setResumed(false)
+            owner.lifecycle.addObserver(lifecycle)
+            scheduler.request(1, longArrayOf(0))
+            assertTrue(pending.isEmpty())
+            owner.lifecycle.currentState = Lifecycle.State.RESUMED
+            assertEquals(3, pending.size)
+            val lateTask = pending.first()
+            owner.lifecycle.currentState = Lifecycle.State.STARTED
+            lateTask.run()
+            scheduler.request(1, longArrayOf(0, 360))
+            assertTrue(pending.isEmpty())
+            assertTrue(measured.isEmpty())
+            assertEquals(0, reader.pauses)
+            assertEquals(0, reader.resumes)
+            owner.lifecycle.currentState = Lifecycle.State.RESUMED
+            pending.toList().forEach { it.run() }
+            assertEquals(listOf(1L, 1L, 1L), measured)
+            assertEquals(2, root.resumes)
+        } finally {
+            owner.lifecycle.removeObserver(lifecycle)
+            lifecycle.setResumed(false)
+            root.destroy()
+            reader.destroy()
+        }
+    }
+
+    @Test fun `returning after a background content update measures the latest document`() {
+        val root = RecordingWebView()
+        val pending = mutableListOf<Runnable>()
+        val measured = mutableListOf<Long>()
+        var token = 1L
+        val scheduler = BookInfoWebIntroHeightScheduler(
+            { task, _ -> pending += task }, { pending.remove(it) }, { it == token }, measured::add
+        )
+        val lifecycle = BookInfoWebIntroLifecycle(root, FrameLayout(root.context), scheduler) { token }
+        try {
+            lifecycle.setResumed(true)
+            lifecycle.setResumed(false)
+            token = 2L
+            scheduler.request(token, longArrayOf(300, 900))
+            assertTrue(pending.isEmpty())
+            lifecycle.setResumed(true)
+            pending.toList().forEach { it.run() }
+            assertEquals(listOf(2L, 2L, 2L), measured)
+            lifecycle.setResumed(false)
+            val pauses = root.pauses
+            lifecycle.setResumed(false)
+            assertEquals(pauses, root.pauses)
+        } finally {
+            lifecycle.setResumed(false)
+            root.destroy()
+        }
+    }
+}

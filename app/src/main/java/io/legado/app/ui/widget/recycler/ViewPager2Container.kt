@@ -1,1 +1,122 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5yZWN5Y2xlcgoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuTW90aW9uRXZlbnQKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlJlbGF0aXZlTGF5b3V0CmltcG9ydCBhbmRyb2lkeC52aWV3cGFnZXIyLndpZGdldC5WaWV3UGFnZXIyCmltcG9ydCBrb3RsaW4ubWF0aC5hYnMKCkBTdXBwcmVzcygidW51c2VkIikKY2xhc3MgVmlld1BhZ2VyMkNvbnRhaW5lciBASnZtT3ZlcmxvYWRzIGNvbnN0cnVjdG9yKAogICAgY29udGV4dDogQ29udGV4dCwKICAgIGF0dHJzOiBBdHRyaWJ1dGVTZXQ/ID0gbnVsbCwKICAgIGRlZlN0eWxlQXR0cjogSW50ID0gMAopIDogUmVsYXRpdmVMYXlvdXQoY29udGV4dCwgYXR0cnMsIGRlZlN0eWxlQXR0cikgewoKICAgIHByaXZhdGUgdmFyIG1WaWV3UGFnZXIyOiBWaWV3UGFnZXIyPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGRpc2FsbG93UGFyZW50SW50ZXJjZXB0RG93bkV2ZW50ID0gdHJ1ZQogICAgcHJpdmF0ZSB2YXIgc3RhcnRYID0gMAogICAgcHJpdmF0ZSB2YXIgc3RhcnRZID0gMAoKICAgIG92ZXJyaWRlIGZ1biBvbkZpbmlzaEluZmxhdGUoKSB7CiAgICAgICAgc3VwZXIub25GaW5pc2hJbmZsYXRlKCkKICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCBjaGlsZENvdW50KSB7CiAgICAgICAgICAgIHZhbCBjaGlsZFZpZXcgPSBnZXRDaGlsZEF0KGkpCiAgICAgICAgICAgIGlmIChjaGlsZFZpZXcgaXMgVmlld1BhZ2VyMikgewogICAgICAgICAgICAgICAgbVZpZXdQYWdlcjIgPSBjaGlsZFZpZXcKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKG1WaWV3UGFnZXIyID09IG51bGwpIHsKICAgICAgICAgICAgdGhyb3cgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJUaGUgcm9vdCBjaGlsZCBvZiBWaWV3UGFnZXIyQ29udGFpbmVyIG11c3QgY29udGFpbnMgYSBWaWV3UGFnZXIyIikKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uSW50ZXJjZXB0VG91Y2hFdmVudChldjogTW90aW9uRXZlbnQpOiBCb29sZWFuIHsKICAgICAgICB2YWwgZG9Ob3ROZWVkSW50ZXJjZXB0ID0gKCFtVmlld1BhZ2VyMiEhLmlzVXNlcklucHV0RW5hYmxlZAogICAgICAgICAgICAgICAgfHwgKG1WaWV3UGFnZXIyPy5hZGFwdGVyICE9IG51bGwKICAgICAgICAgICAgICAgICYmIG1WaWV3UGFnZXIyPy5hZGFwdGVyISEuaXRlbUNvdW50IDw9IDEpKQogICAgICAgIGlmIChkb05vdE5lZWRJbnRlcmNlcHQpIHsKICAgICAgICAgICAgcmV0dXJuIHN1cGVyLm9uSW50ZXJjZXB0VG91Y2hFdmVudChldikKICAgICAgICB9CiAgICAgICAgd2hlbiAoZXYuYWN0aW9uKSB7CiAgICAgICAgICAgIE1vdGlvbkV2ZW50LkFDVElPTl9ET1dOIC0+IHsKICAgICAgICAgICAgICAgIHN0YXJ0WCA9IGV2LngudG9JbnQoKQogICAgICAgICAgICAgICAgc3RhcnRZID0gZXYueS50b0ludCgpCiAgICAgICAgICAgICAgICBwYXJlbnQucmVxdWVzdERpc2FsbG93SW50ZXJjZXB0VG91Y2hFdmVudCghZGlzYWxsb3dQYXJlbnRJbnRlcmNlcHREb3duRXZlbnQpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgTW90aW9uRXZlbnQuQUNUSU9OX01PVkUgLT4gewogICAgICAgICAgICAgICAgdmFsIGVuZFggPSBldi54LnRvSW50KCkKICAgICAgICAgICAgICAgIHZhbCBlbmRZID0gZXYueS50b0ludCgpCiAgICAgICAgICAgICAgICB2YWwgZGlzWCA9IGFicyhlbmRYIC0gc3RhcnRYKQogICAgICAgICAgICAgICAgdmFsIGRpc1kgPSBhYnMoZW5kWSAtIHN0YXJ0WSkKICAgICAgICAgICAgICAgIGlmIChtVmlld1BhZ2VyMiEhLm9yaWVudGF0aW9uID09IFZpZXdQYWdlcjIuT1JJRU5UQVRJT05fVkVSVElDQUwpIHsKICAgICAgICAgICAgICAgICAgICBvblZlcnRpY2FsQWN0aW9uTW92ZShlbmRZLCBkaXNYLCBkaXNZKQogICAgICAgICAgICAgICAgfSBlbHNlIGlmIChtVmlld1BhZ2VyMiEhLm9yaWVudGF0aW9uID09IFZpZXdQYWdlcjIuT1JJRU5UQVRJT05fSE9SSVpPTlRBTCkgewogICAgICAgICAgICAgICAgICAgIG9uSG9yaXpvbnRhbEFjdGlvbk1vdmUoZW5kWCwgZGlzWCwgZGlzWSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fVVAsIE1vdGlvbkV2ZW50LkFDVElPTl9DQU5DRUwgLT4gcGFyZW50LnJlcXVlc3REaXNhbGxvd0ludGVyY2VwdFRvdWNoRXZlbnQoCiAgICAgICAgICAgICAgICBmYWxzZQogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIHJldHVybiBzdXBlci5vbkludGVyY2VwdFRvdWNoRXZlbnQoZXYpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb25Ib3Jpem9udGFsQWN0aW9uTW92ZShlbmRYOiBJbnQsIGRpc1g6IEludCwgZGlzWTogSW50KSB7CiAgICAgICAgaWYgKG1WaWV3UGFnZXIyPy5hZGFwdGVyID09IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlmIChkaXNYID4gZGlzWSkgewogICAgICAgICAgICB2YWwgY3VycmVudEl0ZW0gPSBtVmlld1BhZ2VyMj8uY3VycmVudEl0ZW0KICAgICAgICAgICAgdmFsIGl0ZW1Db3VudCA9IG1WaWV3UGFnZXIyPy5hZGFwdGVyISEuaXRlbUNvdW50CiAgICAgICAgICAgIGlmIChjdXJyZW50SXRlbSA9PSAwICYmIGVuZFggLSBzdGFydFggPiAwKSB7CiAgICAgICAgICAgICAgICBwYXJlbnQucmVxdWVzdERpc2FsbG93SW50ZXJjZXB0VG91Y2hFdmVudChmYWxzZSkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHBhcmVudC5yZXF1ZXN0RGlzYWxsb3dJbnRlcmNlcHRUb3VjaEV2ZW50KAogICAgICAgICAgICAgICAgICAgIGN1cnJlbnRJdGVtICE9IGl0ZW1Db3VudCAtIDEKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHx8IGVuZFggLSBzdGFydFggPj0gMAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIGlmIChkaXNZID4gZGlzWCkgewogICAgICAgICAgICBwYXJlbnQucmVxdWVzdERpc2FsbG93SW50ZXJjZXB0VG91Y2hFdmVudChmYWxzZSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb25WZXJ0aWNhbEFjdGlvbk1vdmUoZW5kWTogSW50LCBkaXNYOiBJbnQsIGRpc1k6IEludCkgewogICAgICAgIGlmIChtVmlld1BhZ2VyMj8uYWRhcHRlciA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgY3VycmVudEl0ZW0gPSBtVmlld1BhZ2VyMj8uY3VycmVudEl0ZW0KICAgICAgICB2YWwgaXRlbUNvdW50ID0gbVZpZXdQYWdlcjI/LmFkYXB0ZXIhIS5pdGVtQ291bnQKICAgICAgICBpZiAoZGlzWSA+IGRpc1gpIHsKICAgICAgICAgICAgaWYgKGN1cnJlbnRJdGVtID09IDAgJiYgZW5kWSAtIHN0YXJ0WSA+IDApIHsKICAgICAgICAgICAgICAgIHBhcmVudC5yZXF1ZXN0RGlzYWxsb3dJbnRlcmNlcHRUb3VjaEV2ZW50KGZhbHNlKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgcGFyZW50LnJlcXVlc3REaXNhbGxvd0ludGVyY2VwdFRvdWNoRXZlbnQoCiAgICAgICAgICAgICAgICAgICAgY3VycmVudEl0ZW0gIT0gaXRlbUNvdW50IC0gMQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfHwgZW5kWSAtIHN0YXJ0WSA+PSAwCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgaWYgKGRpc1ggPiBkaXNZKSB7CiAgICAgICAgICAgIHBhcmVudC5yZXF1ZXN0RGlzYWxsb3dJbnRlcmNlcHRUb3VjaEV2ZW50KGZhbHNlKQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOiuvue9ruaYr+WQpuWFgeiuuOWcqOW9k+WJjVZpZXfnmoR7QGxpbmsgTW90aW9uRXZlbnQjQUNUSU9OX0RPV0595LqL5Lu25Lit56aB5q2i54i2Vmlld+WvueS6i+S7tueahOaLpuaIqu+8jOivpeaWueazlQogICAgICog55So5LqO6Kej5YazQ29vcmRpbmF0b3JMYXlvdXQrQ29sbGFwc2luZ1Rvb2xiYXJMYXlvdXTlnKjltYzlpZdWaWV3UGFnZXIyQ29udGFpbmVy5pe25byV6LW355qE5ruR5Yqo5Yay56qB6Zeu6aKY44CCCiAgICAgKgogICAgICog6K6+572u5piv5ZCm5YWB6K645ZyoVmlld1BhZ2VyMkNvbnRhaW5lcueahHtAbGluayBNb3Rpb25FdmVudCNBQ1RJT05fRE9XTn3kuovku7bkuK3npoHmraLniLZWaWV35a+55LqL5Lu255qE5oum5oiq77yM6K+l5pa55rOVCiAgICAgKiDnlKjkuo7op6PlhrNDb29yZGluYXRvckxheW91dCtDb2xsYXBzaW5nVG9vbGJhckxheW91dOWcqOW1jOWll1ZpZXdQYWdlcjJDb250YWluZXLml7blvJXotbfnmoTmu5HliqjlhrLnqoHpl67popjjgIIKICAgICAqCiAgICAgKiBAcGFyYW0gZGlzYWxsb3dQYXJlbnRJbnRlcmNlcHREb3duRXZlbnQg5piv5ZCm5YWB6K64Vmlld1BhZ2VyMkNvbnRhaW5lcuWcqHtAbGluayBNb3Rpb25FdmVudCNBQ1RJT05fRE9XTn3kuovku7bkuK3npoHmraLniLZWaWV35oum5oiq5LqL5Lu277yM6buY6K6k5YC85Li6ZmFsc2UKICAgICAqICAgdHJ1ZSDkuI3lhYHorrhWaWV3UGFnZXIyQ29udGFpbmVy5Zyoe0BsaW5rIE1vdGlvbkV2ZW50I0FDVElPTl9ET1dOfeaXtumXtOS4reemgeatoueItlZpZXfnmoTml7bpl7Tmi6bmiKrvvIwKICAgICAqICAg6K6+572uZGlzYWxsb3dJbnRlcmNlcHTkuLp0cnVl5Y+v5Lul6Kej5YazQ29vcmRpbmF0b3JMYXlvdXQrQ29sbGFwc2luZ1Rvb2xiYXJMYXlvdXTnmoTmu5HliqjlhrLnqoEKICAgICAqICAgZmFsc2Ug5YWB6K64Vmlld1BhZ2VyMkNvbnRhaW5lcuWcqHtAbGluayBNb3Rpb25FdmVudCNBQ1RJT05fRE9XTn3ml7bpl7TkuK3npoHmraLniLZWaWV355qE5pe26Ze05oum5oiq77yMCiAgICAgKi8KICAgIGZ1biBkaXNhbGxvd1BhcmVudEludGVyY2VwdERvd25FdmVudChkaXNhbGxvd1BhcmVudEludGVyY2VwdERvd25FdmVudDogQm9vbGVhbikgewogICAgICAgIHRoaXMuZGlzYWxsb3dQYXJlbnRJbnRlcmNlcHREb3duRXZlbnQgPSBkaXNhbGxvd1BhcmVudEludGVyY2VwdERvd25FdmVudAogICAgfQp9
+package io.legado.app.ui.widget.recycler
+
+import android.content.Context
+import android.util.AttributeSet
+import android.view.MotionEvent
+import android.widget.RelativeLayout
+import androidx.viewpager2.widget.ViewPager2
+import kotlin.math.abs
+
+@Suppress("unused")
+class ViewPager2Container @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null,
+    defStyleAttr: Int = 0
+) : RelativeLayout(context, attrs, defStyleAttr) {
+
+    private var mViewPager2: ViewPager2? = null
+    private var disallowParentInterceptDownEvent = true
+    private var startX = 0
+    private var startY = 0
+
+    override fun onFinishInflate() {
+        super.onFinishInflate()
+        for (i in 0 until childCount) {
+            val childView = getChildAt(i)
+            if (childView is ViewPager2) {
+                mViewPager2 = childView
+                break
+            }
+        }
+        if (mViewPager2 == null) {
+            throw IllegalStateException("The root child of ViewPager2Container must contains a ViewPager2")
+        }
+    }
+
+    override fun onInterceptTouchEvent(ev: MotionEvent): Boolean {
+        val doNotNeedIntercept = (!mViewPager2!!.isUserInputEnabled
+                || (mViewPager2?.adapter != null
+                && mViewPager2?.adapter!!.itemCount <= 1))
+        if (doNotNeedIntercept) {
+            return super.onInterceptTouchEvent(ev)
+        }
+        when (ev.action) {
+            MotionEvent.ACTION_DOWN -> {
+                startX = ev.x.toInt()
+                startY = ev.y.toInt()
+                parent.requestDisallowInterceptTouchEvent(!disallowParentInterceptDownEvent)
+            }
+            MotionEvent.ACTION_MOVE -> {
+                val endX = ev.x.toInt()
+                val endY = ev.y.toInt()
+                val disX = abs(endX - startX)
+                val disY = abs(endY - startY)
+                if (mViewPager2!!.orientation == ViewPager2.ORIENTATION_VERTICAL) {
+                    onVerticalActionMove(endY, disX, disY)
+                } else if (mViewPager2!!.orientation == ViewPager2.ORIENTATION_HORIZONTAL) {
+                    onHorizontalActionMove(endX, disX, disY)
+                }
+            }
+            MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> parent.requestDisallowInterceptTouchEvent(
+                false
+            )
+        }
+        return super.onInterceptTouchEvent(ev)
+    }
+
+    private fun onHorizontalActionMove(endX: Int, disX: Int, disY: Int) {
+        if (mViewPager2?.adapter == null) {
+            return
+        }
+        if (disX > disY) {
+            val currentItem = mViewPager2?.currentItem
+            val itemCount = mViewPager2?.adapter!!.itemCount
+            if (currentItem == 0 && endX - startX > 0) {
+                parent.requestDisallowInterceptTouchEvent(false)
+            } else {
+                parent.requestDisallowInterceptTouchEvent(
+                    currentItem != itemCount - 1
+                            || endX - startX >= 0
+                )
+            }
+        } else if (disY > disX) {
+            parent.requestDisallowInterceptTouchEvent(false)
+        }
+    }
+
+    private fun onVerticalActionMove(endY: Int, disX: Int, disY: Int) {
+        if (mViewPager2?.adapter == null) {
+            return
+        }
+        val currentItem = mViewPager2?.currentItem
+        val itemCount = mViewPager2?.adapter!!.itemCount
+        if (disY > disX) {
+            if (currentItem == 0 && endY - startY > 0) {
+                parent.requestDisallowInterceptTouchEvent(false)
+            } else {
+                parent.requestDisallowInterceptTouchEvent(
+                    currentItem != itemCount - 1
+                            || endY - startY >= 0
+                )
+            }
+        } else if (disX > disY) {
+            parent.requestDisallowInterceptTouchEvent(false)
+        }
+    }
+
+    /**
+     * 设置是否允许在当前View的{@link MotionEvent#ACTION_DOWN}事件中禁止父View对事件的拦截，该方法
+     * 用于解决CoordinatorLayout+CollapsingToolbarLayout在嵌套ViewPager2Container时引起的滑动冲突问题。
+     *
+     * 设置是否允许在ViewPager2Container的{@link MotionEvent#ACTION_DOWN}事件中禁止父View对事件的拦截，该方法
+     * 用于解决CoordinatorLayout+CollapsingToolbarLayout在嵌套ViewPager2Container时引起的滑动冲突问题。
+     *
+     * @param disallowParentInterceptDownEvent 是否允许ViewPager2Container在{@link MotionEvent#ACTION_DOWN}事件中禁止父View拦截事件，默认值为false
+     *   true 不允许ViewPager2Container在{@link MotionEvent#ACTION_DOWN}时间中禁止父View的时间拦截，
+     *   设置disallowIntercept为true可以解决CoordinatorLayout+CollapsingToolbarLayout的滑动冲突
+     *   false 允许ViewPager2Container在{@link MotionEvent#ACTION_DOWN}时间中禁止父View的时间拦截，
+     */
+    fun disallowParentInterceptDownEvent(disallowParentInterceptDownEvent: Boolean) {
+        this.disallowParentInterceptDownEvent = disallowParentInterceptDownEvent
+    }
+}

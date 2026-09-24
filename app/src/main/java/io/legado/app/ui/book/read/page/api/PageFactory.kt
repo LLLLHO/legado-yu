@@ -1,1 +1,26 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmFwaQoKYWJzdHJhY3QgY2xhc3MgUGFnZUZhY3Rvcnk8REFUQT4ocHJvdGVjdGVkIHZhbCBkYXRhU291cmNlOiBEYXRhU291cmNlKSB7CgogICAgYWJzdHJhY3QgZnVuIG1vdmVUb0ZpcnN0KCkKCiAgICBhYnN0cmFjdCBmdW4gbW92ZVRvTGFzdCgpCgogICAgYWJzdHJhY3QgZnVuIG1vdmVUb05leHQodXBDb250ZW50OiBCb29sZWFuKTogQm9vbGVhbgoKICAgIGFic3RyYWN0IGZ1biBtb3ZlVG9QcmV2KHVwQ29udGVudDogQm9vbGVhbik6IEJvb2xlYW4KCiAgICBhYnN0cmFjdCB2YWwgbmV4dFBhZ2U6IERBVEEKCiAgICBhYnN0cmFjdCB2YWwgcHJldlBhZ2U6IERBVEEKCiAgICBhYnN0cmFjdCB2YWwgY3VyUGFnZTogREFUQQoKICAgIGFic3RyYWN0IHZhbCBuZXh0UGx1c1BhZ2U6IERBVEEKCiAgICBhYnN0cmFjdCBmdW4gaGFzTmV4dCgpOiBCb29sZWFuCgogICAgYWJzdHJhY3QgZnVuIGhhc1ByZXYoKTogQm9vbGVhbgoKICAgIGFic3RyYWN0IGZ1biBoYXNOZXh0UGx1cygpOiBCb29sZWFuCn0=
+package io.legado.app.ui.book.read.page.api
+
+abstract class PageFactory<DATA>(protected val dataSource: DataSource) {
+
+    abstract fun moveToFirst()
+
+    abstract fun moveToLast()
+
+    abstract fun moveToNext(upContent: Boolean): Boolean
+
+    abstract fun moveToPrev(upContent: Boolean): Boolean
+
+    abstract val nextPage: DATA
+
+    abstract val prevPage: DATA
+
+    abstract val curPage: DATA
+
+    abstract val nextPlusPage: DATA
+
+    abstract fun hasNext(): Boolean
+
+    abstract fun hasPrev(): Boolean
+
+    abstract fun hasNextPlus(): Boolean
+}

@@ -1,1 +1,37 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvcm91dGluZS5Db3JvdXRpbmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5DYW5jZWxsYXRpb25FeGNlcHRpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmRlbGF5CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3VzcGVuZENhbmNlbGxhYmxlQ29yb3V0aW5lCmltcG9ydCBrb3RsaW4uY29yb3V0aW5lcy5yZXN1bWUKaW1wb3J0IGtvdGxpbi5jb3JvdXRpbmVzLnJlc3VtZVdpdGhFeGNlcHRpb24KCmNsYXNzIFRpbWVvdXRDYW5jZWxsYXRpb25FeGNlcHRpb24obXNnOiBTdHJpbmcpIDogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKG1zZykKCnN1c3BlbmQgZnVuIDxUPiB3aXRoVGltZW91dEFzeW5jKGRlbGF5TWlsbGlzOiBMb25nLCBibG9jazogc3VzcGVuZCBDb3JvdXRpbmVTY29wZS4oKSAtPiBUKTogVCB7CiAgICByZXR1cm4gc3VzcGVuZENhbmNlbGxhYmxlQ29yb3V0aW5lIHsgY291dCAtPgogICAgICAgIENvcm91dGluZS5hc3luYyhjb250ZXh0ID0gY291dC5jb250ZXh0KSB7CiAgICAgICAgICAgIGxhdW5jaCB7CiAgICAgICAgICAgICAgICBkZWxheShkZWxheU1pbGxpcykKICAgICAgICAgICAgICAgIGlmICghY291dC5pc0NvbXBsZXRlZCkgewogICAgICAgICAgICAgICAgICAgIGNvdXQucmVzdW1lV2l0aEV4Y2VwdGlvbihUaW1lb3V0Q2FuY2VsbGF0aW9uRXhjZXB0aW9uKCJUaW1lZCBvdXQgd2FpdGluZyBmb3IgJGRlbGF5TWlsbGlzIG1zIikpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHJlc3VsdCA9IGJsb2NrKCkKICAgICAgICAgICAgaWYgKCFjb3V0LmlzQ29tcGxldGVkKSB7CiAgICAgICAgICAgICAgICBjb3V0LnJlc3VtZShyZXN1bHQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCnN1c3BlbmQgZnVuIDxUPiB3aXRoVGltZW91dE9yTnVsbEFzeW5jKGRlbGF5TWlsbGlzOiBMb25nLCBibG9jazogc3VzcGVuZCBDb3JvdXRpbmVTY29wZS4oKSAtPiBUKTogVD8gewogICAgcmV0dXJuIHRyeSB7CiAgICAgICAgd2l0aFRpbWVvdXRBc3luYyhkZWxheU1pbGxpcywgYmxvY2spCiAgICB9IGNhdGNoIChlOiBUaW1lb3V0Q2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgbnVsbAogICAgfQp9Cg==
+package io.legado.app.utils
+
+import io.legado.app.help.coroutine.Coroutine
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.suspendCancellableCoroutine
+import kotlin.coroutines.resume
+import kotlin.coroutines.resumeWithException
+
+class TimeoutCancellationException(msg: String) : CancellationException(msg)
+
+suspend fun <T> withTimeoutAsync(delayMillis: Long, block: suspend CoroutineScope.() -> T): T {
+    return suspendCancellableCoroutine { cout ->
+        Coroutine.async(context = cout.context) {
+            launch {
+                delay(delayMillis)
+                if (!cout.isCompleted) {
+                    cout.resumeWithException(TimeoutCancellationException("Timed out waiting for $delayMillis ms"))
+                }
+            }
+            val result = block()
+            if (!cout.isCompleted) {
+                cout.resume(result)
+            }
+        }
+    }
+}
+
+suspend fun <T> withTimeoutOrNullAsync(delayMillis: Long, block: suspend CoroutineScope.() -> T): T? {
+    return try {
+        withTimeoutAsync(delayMillis, block)
+    } catch (e: TimeoutCancellationException) {
+        null
+    }
+}

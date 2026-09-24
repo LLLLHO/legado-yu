@@ -1,1 +1,79 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgUmVhZEFsb3VkRmxvYXRpbmdXaW5kb3dMYXlvdXRUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGBib3VuZHMga2VlcCB0aGUgb3ZlcmxheSBvdXRzaWRlIHN5c3RlbSBiYXJzYCgpIHsKICAgICAgICB2YWwgYm91bmRzID0gUmVhZEFsb3VkRmxvYXRpbmdXaW5kb3dMYXlvdXQuYm91bmRzKAogICAgICAgICAgICBzY3JlZW5XaWR0aCA9IDEwODAsCiAgICAgICAgICAgIHNjcmVlbkhlaWdodCA9IDI0MDAsCiAgICAgICAgICAgIGluc2V0TGVmdCA9IDAsCiAgICAgICAgICAgIGluc2V0VG9wID0gOTYsCiAgICAgICAgICAgIGluc2V0UmlnaHQgPSAwLAogICAgICAgICAgICBpbnNldEJvdHRvbSA9IDEyMCwKICAgICAgICAgICAgd2luZG93V2lkdGggPSA0NjIsCiAgICAgICAgICAgIHdpbmRvd0hlaWdodCA9IDE2MiwKICAgICAgICAgICAgc2lkZU1hcmdpbiA9IDU0LAogICAgICAgICAgICBib3R0b21NYXJnaW4gPSA4NAogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKFJlYWRBbG91ZEZsb2F0aW5nV2luZG93Qm91bmRzKDU0LCA1NjQsIDE1MCwgMjAzNCksIGJvdW5kcykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwb3NpdGlvbiBzdXJ2aXZlcyBzaXplIGNoYW5nZXMgYXMgc2lkZSBhbmQgdmVydGljYWwgcGVyY2VudGAoKSB7CiAgICAgICAgdmFsIHBvcnRyYWl0ID0gUmVhZEFsb3VkRmxvYXRpbmdXaW5kb3dCb3VuZHMoNTQsIDU2NCwgMTUwLCAyMDM0KQogICAgICAgIHZhbCBsYW5kc2NhcGUgPSBSZWFkQWxvdWRGbG9hdGluZ1dpbmRvd0JvdW5kcyg1NCwgMTczNCwgOTYsIDc5MikKCiAgICAgICAgdmFsIHN0b3JlZFNpZGUgPSBSZWFkQWxvdWRGbG9hdGluZ1dpbmRvd0xheW91dC5zaWRlRm9yWCg1MjAsIHBvcnRyYWl0KQogICAgICAgIHZhbCBzdG9yZWRQZXJjZW50ID0gUmVhZEFsb3VkRmxvYXRpbmdXaW5kb3dMYXlvdXQucGVyY2VudEZvclkoMTA4OCwgcG9ydHJhaXQpCgogICAgICAgIGFzc2VydEVxdWFscygxLCBzdG9yZWRTaWRlKQogICAgICAgIGFzc2VydEVxdWFscyg1MCwgc3RvcmVkUGVyY2VudCkKICAgICAgICBhc3NlcnRFcXVhbHMoMTczNCwgUmVhZEFsb3VkRmxvYXRpbmdXaW5kb3dMYXlvdXQueEZvclNpZGUoc3RvcmVkU2lkZSwgbGFuZHNjYXBlKSkKICAgICAgICBhc3NlcnRFcXVhbHMoNDQ0LCBSZWFkQWxvdWRGbG9hdGluZ1dpbmRvd0xheW91dC55Rm9yUGVyY2VudChzdG9yZWRQZXJjZW50LCBsYW5kc2NhcGUpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHVuZGVyc2l6ZWQgZGlzcGxheXMgY29sbGFwc2UgdG8gYSBzYWZlIHNpbmdsZSBwb3NpdGlvbmAoKSB7CiAgICAgICAgdmFsIGJvdW5kcyA9IFJlYWRBbG91ZEZsb2F0aW5nV2luZG93TGF5b3V0LmJvdW5kcygKICAgICAgICAgICAgc2NyZWVuV2lkdGggPSAzMDAsCiAgICAgICAgICAgIHNjcmVlbkhlaWdodCA9IDIwMCwKICAgICAgICAgICAgaW5zZXRMZWZ0ID0gMzAsCiAgICAgICAgICAgIGluc2V0VG9wID0gNDAsCiAgICAgICAgICAgIGluc2V0UmlnaHQgPSAzMCwKICAgICAgICAgICAgaW5zZXRCb3R0b20gPSA0MCwKICAgICAgICAgICAgd2luZG93V2lkdGggPSA0MDAsCiAgICAgICAgICAgIHdpbmRvd0hlaWdodCA9IDIyMCwKICAgICAgICAgICAgc2lkZU1hcmdpbiA9IDIwLAogICAgICAgICAgICBib3R0b21NYXJnaW4gPSAzMAogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKFJlYWRBbG91ZEZsb2F0aW5nV2luZG93Qm91bmRzKDUwLCA1MCwgNjAsIDYwKSwgYm91bmRzKQogICAgICAgIGFzc2VydEVxdWFscygwLCBSZWFkQWxvdWRGbG9hdGluZ1dpbmRvd0xheW91dC5wZXJjZW50Rm9yWSgxMDAwLCBib3VuZHMpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHJlYWRlciBoZWlnaHQgZm9sbG93cyBwcmVmZXJlbmNlIHdpdGhpbiBhdmFpbGFibGUgYm91bmRzYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoMTE2MCwgUmVhZEFsb3VkRmxvYXRpbmdXaW5kb3dMYXlvdXQucmVhZGVySGVpZ2h0KDIwMDAsIDcyMCwgNTgpKQogICAgICAgIGFzc2VydEVxdWFscyg3MjAsIFJlYWRBbG91ZEZsb2F0aW5nV2luZG93TGF5b3V0LnJlYWRlckhlaWdodCgyMDAwLCA3MjAsIDIwKSkKICAgICAgICBhc3NlcnRFcXVhbHMoNjAwLCBSZWFkQWxvdWRGbG9hdGluZ1dpbmRvd0xheW91dC5yZWFkZXJIZWlnaHQoNjAwLCA3MjAsIDkwKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMzIwLCBSZWFkQWxvdWRGbG9hdGluZ1dpbmRvd0xheW91dC5yZWFkZXJIZWlnaHQoMjAwMCwgMzIwLCAxNSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZWRnZSBiYWxsIGtlZXBzIGl0cyBmdWxsIGNpcmNsZSBjZW50ZXJlZCBvbiB0aGUgcGh5c2ljYWwgc2NyZWVuIGVkZ2VgKCkgewogICAgICAgIGFzc2VydEVxdWFscygtMzAsIFJlYWRBbG91ZEZsb2F0aW5nV2luZG93TGF5b3V0LmVkZ2VCYWxsWCgwLCAxMDgwLCA2MCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEwNTAsIFJlYWRBbG91ZEZsb2F0aW5nV2luZG93TGF5b3V0LmVkZ2VCYWxsWCgxLCAxMDgwLCA2MCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZnVsbCByZWFkZXIgcGFuZWwgc3VwcHJlc3NlcyBvdmVybGF5IG9ubHkgd2hpbGUgYXBwIGlzIGZvcmVncm91bmRgKCkgewogICAgICAgIGFzc2VydEVxdWFscyh0cnVlLCBSZWFkQWxvdWRGbG9hdGluZ1dpbmRvd0xheW91dC5zaG91bGRTdXBwcmVzcyh0cnVlLCB0cnVlKSkKICAgICAgICBhc3NlcnRFcXVhbHMoZmFsc2UsIFJlYWRBbG91ZEZsb2F0aW5nV2luZG93TGF5b3V0LnNob3VsZFN1cHByZXNzKHRydWUsIGZhbHNlKSkKICAgICAgICBhc3NlcnRFcXVhbHMoZmFsc2UsIFJlYWRBbG91ZEZsb2F0aW5nV2luZG93TGF5b3V0LnNob3VsZFN1cHByZXNzKGZhbHNlLCB0cnVlKSkKICAgIH0KfQo=
+package io.legado.app.ui.book.read
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class ReadAloudFloatingWindowLayoutTest {
+
+    @Test
+    fun `bounds keep the overlay outside system bars`() {
+        val bounds = ReadAloudFloatingWindowLayout.bounds(
+            screenWidth = 1080,
+            screenHeight = 2400,
+            insetLeft = 0,
+            insetTop = 96,
+            insetRight = 0,
+            insetBottom = 120,
+            windowWidth = 462,
+            windowHeight = 162,
+            sideMargin = 54,
+            bottomMargin = 84
+        )
+
+        assertEquals(ReadAloudFloatingWindowBounds(54, 564, 150, 2034), bounds)
+    }
+
+    @Test
+    fun `position survives size changes as side and vertical percent`() {
+        val portrait = ReadAloudFloatingWindowBounds(54, 564, 150, 2034)
+        val landscape = ReadAloudFloatingWindowBounds(54, 1734, 96, 792)
+
+        val storedSide = ReadAloudFloatingWindowLayout.sideForX(520, portrait)
+        val storedPercent = ReadAloudFloatingWindowLayout.percentForY(1088, portrait)
+
+        assertEquals(1, storedSide)
+        assertEquals(50, storedPercent)
+        assertEquals(1734, ReadAloudFloatingWindowLayout.xForSide(storedSide, landscape))
+        assertEquals(444, ReadAloudFloatingWindowLayout.yForPercent(storedPercent, landscape))
+    }
+
+    @Test
+    fun `undersized displays collapse to a safe single position`() {
+        val bounds = ReadAloudFloatingWindowLayout.bounds(
+            screenWidth = 300,
+            screenHeight = 200,
+            insetLeft = 30,
+            insetTop = 40,
+            insetRight = 30,
+            insetBottom = 40,
+            windowWidth = 400,
+            windowHeight = 220,
+            sideMargin = 20,
+            bottomMargin = 30
+        )
+
+        assertEquals(ReadAloudFloatingWindowBounds(50, 50, 60, 60), bounds)
+        assertEquals(0, ReadAloudFloatingWindowLayout.percentForY(1000, bounds))
+    }
+
+    @Test
+    fun `reader height follows preference within available bounds`() {
+        assertEquals(1160, ReadAloudFloatingWindowLayout.readerHeight(2000, 720, 58))
+        assertEquals(720, ReadAloudFloatingWindowLayout.readerHeight(2000, 720, 20))
+        assertEquals(600, ReadAloudFloatingWindowLayout.readerHeight(600, 720, 90))
+        assertEquals(320, ReadAloudFloatingWindowLayout.readerHeight(2000, 320, 15))
+    }
+
+    @Test
+    fun `edge ball keeps its full circle centered on the physical screen edge`() {
+        assertEquals(-30, ReadAloudFloatingWindowLayout.edgeBallX(0, 1080, 60))
+        assertEquals(1050, ReadAloudFloatingWindowLayout.edgeBallX(1, 1080, 60))
+    }
+
+    @Test
+    fun `full reader panel suppresses overlay only while app is foreground`() {
+        assertEquals(true, ReadAloudFloatingWindowLayout.shouldSuppress(true, true))
+        assertEquals(false, ReadAloudFloatingWindowLayout.shouldSuppress(true, false))
+        assertEquals(false, ReadAloudFloatingWindowLayout.shouldSuppress(false, true))
+    }
+}

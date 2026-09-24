@@ -1,1 +1,74 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBCbG9jayBQaHJhc2FsIE1vZHVsZSAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1ibGtwaHJhcy0xLm1vZAoKICAgICAgICAgVGhpcyBpcyBYSFRNTCwgYSByZWZvcm11bGF0aW9uIG9mIEhUTUwgYXMgYSBtb2R1bGFyIFhNTCBhcHBsaWNhdGlvbi4KICAgICAgICAgQ29weXJpZ2h0IDE5OTgtMjAwNSBXM0MgKE1JVCwgRVJDSU0sIEtlaW8pLCBBbGwgUmlnaHRzIFJlc2VydmVkLgogICAgICAgICBSZXZpc2lvbjogJElkOiB4aHRtbC1ibGtwaHJhcy0xLm1vZCx2IDEuMSAyMDEwLzA3LzI5IDEzOjQyOjQ2IGJlcnRhaWxzIEV4cCAkIFNNSQoKICAgICAgICAgVGhpcyBEVEQgbW9kdWxlIGlzIGlkZW50aWZpZWQgYnkgdGhlIFBVQkxJQyBhbmQgU1lTVEVNIGlkZW50aWZpZXJzOgoKICAgICAgICAgICBQVUJMSUMgIi0vL1czQy8vRUxFTUVOVFMgWEhUTUwgQmxvY2sgUGhyYXNhbCAxLjAvL0VOIgogICAgICAgICAgIFNZU1RFTSAiaHR0cDovL3d3dy53My5vcmcvTWFya1VwL0RURC94aHRtbC1ibGtwaHJhcy0xLm1vZCIKCiAgICAgICAgIFJldmlzaW9uczoKICAgICAgICAgKG5vbmUpCiAgICAgICAgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gQmxvY2sgUGhyYXNhbAoKICAgICAgICAgICAgYWRkcmVzcywgYmxvY2txdW90ZSwgcHJlLCBoMSwgaDIsIGgzLCBoNCwgaDUsIGg2CgogICAgICAgICBUaGlzIG1vZHVsZSBkZWNsYXJlcyB0aGUgZWxlbWVudHMgYW5kIHRoZWlyIGF0dHJpYnV0ZXMgdXNlZCB0bwogICAgICAgICBzdXBwb3J0IGJsb2NrLWxldmVsIHBocmFzYWwgbWFya3VwLgogICAgLS0+CgogICAgPCFFTlRJVFkgJSBhZGRyZXNzLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJWFkZHJlc3MuZWxlbWVudDtbPCFFTlRJVFkgJSBhZGRyZXNzLmNvbnRlbnQiKCAjUENEQVRBIHwgJUlubGluZS5taXg7ICkqIiA+PCFFTlRJVFkgJSBhZGRyZXNzLnFuYW1lICAiYWRkcmVzcyIgPjwhRUxFTUVOVCAlYWRkcmVzcy5xbmFtZTsgICVhZGRyZXNzLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBhZGRyZXNzLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBhZGRyZXNzLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJWFkZHJlc3MuYXR0bGlzdDtbPCFBVFRMSVNUICVhZGRyZXNzLnFuYW1lOyVDb21tb24uYXR0cmliOz48IS0tIGVuZCBvZiBhZGRyZXNzLmF0dGxpc3QgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBibG9ja3F1b3RlLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJWJsb2NrcXVvdGUuZWxlbWVudDtbPCFFTlRJVFkgJSBibG9ja3F1b3RlLmNvbnRlbnQiKCAlQmxvY2subWl4OyApKiI+PCFFTlRJVFkgJSBibG9ja3F1b3RlLnFuYW1lICAiYmxvY2txdW90ZSIgPjwhRUxFTUVOVCAlYmxvY2txdW90ZS5xbmFtZTsgICVibG9ja3F1b3RlLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBibG9ja3F1b3RlLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBibG9ja3F1b3RlLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJWJsb2NrcXVvdGUuYXR0bGlzdDtbPCFBVFRMSVNUICVibG9ja3F1b3RlLnFuYW1lOyVDb21tb24uYXR0cmliO2NpdGUgICAgICAgICAlVVJJLmRhdGF0eXBlOyAgICAgICAgICAgI0lNUExJRUQ+PCEtLSBlbmQgb2YgYmxvY2txdW90ZS5hdHRsaXN0IC0tPl1dPgoKICAgIDwhRU5USVRZICUgcHJlLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJXByZS5lbGVtZW50O1s8IUVOVElUWSAlIHByZS5jb250ZW50IiggI1BDREFUQQogICAgICB8ICVJbmxTdHJ1Y3QuY2xhc3M7CiAgICAgICVJbmxQaHJhcy5jbGFzczsKICAgICAgfCAldHQucW5hbWU7IHwgJWkucW5hbWU7IHwgJWIucW5hbWU7CiAgICAgICVJMThuLmNsYXNzOwogICAgICAlQW5jaG9yLmNsYXNzOwogICAgICB8ICVtYXAucW5hbWU7CiAgICAgICVNaXNjLmNsYXNzOwogICAgICAlSW5saW5lLmV4dHJhOyApKiI+PCFFTlRJVFkgJSBwcmUucW5hbWUgICJwcmUiID48IUVMRU1FTlQgJXByZS5xbmFtZTsgICVwcmUuY29udGVudDsgPjwhLS0gZW5kIG9mIHByZS5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgcHJlLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJXByZS5hdHRsaXN0O1s8IUFUVExJU1QgJXByZS5xbmFtZTslQ29tbW9uLmF0dHJpYjs+PCEtLSBlbmQgb2YgcHJlLmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uICBIZWFkaW5nIEVsZW1lbnRzICAuLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgSGVhZGluZy5jb250ZW50ICAiKCAjUENEQVRBIHwgJUlubGluZS5taXg7ICkqIiA+CgogICAgPCFFTlRJVFkgJSBoMS5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVoMS5lbGVtZW50O1s8IUVOVElUWSAlIGgxLnFuYW1lICAiaDEiID48IUVMRU1FTlQgJWgxLnFuYW1lOyAgJUhlYWRpbmcuY29udGVudDsgPjwhLS0gZW5kIG9mIGgxLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBoMS5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVoMS5hdHRsaXN0O1s8IUFUVExJU1QgJWgxLnFuYW1lOyVDb21tb24uYXR0cmliOz48IS0tIGVuZCBvZiBoMS5hdHRsaXN0IC0tPl1dPgoKICAgIDwhRU5USVRZICUgaDIuZWxlbWVudCAgIklOQ0xVREUiID48IVslaDIuZWxlbWVudDtbPCFFTlRJVFkgJSBoMi5xbmFtZSAgImgyIiA+PCFFTEVNRU5UICVoMi5xbmFtZTsgICVIZWFkaW5nLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBoMi5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgaDIuYXR0bGlzdCAgIklOQ0xVREUiID48IVslaDIuYXR0bGlzdDtbPCFBVFRMSVNUICVoMi5xbmFtZTslQ29tbW9uLmF0dHJpYjs+PCEtLSBlbmQgb2YgaDIuYXR0bGlzdCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIGgzLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJWgzLmVsZW1lbnQ7WzwhRU5USVRZICUgaDMucW5hbWUgICJoMyIgPjwhRUxFTUVOVCAlaDMucW5hbWU7ICAlSGVhZGluZy5jb250ZW50OyA+PCEtLSBlbmQgb2YgaDMuZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIGgzLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJWgzLmF0dGxpc3Q7WzwhQVRUTElTVCAlaDMucW5hbWU7JUNvbW1vbi5hdHRyaWI7PjwhLS0gZW5kIG9mIGgzLmF0dGxpc3QgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBoNC5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVoNC5lbGVtZW50O1s8IUVOVElUWSAlIGg0LnFuYW1lICAiaDQiID48IUVMRU1FTlQgJWg0LnFuYW1lOyAgJUhlYWRpbmcuY29udGVudDsgPjwhLS0gZW5kIG9mIGg0LmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBoNC5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVoNC5hdHRsaXN0O1s8IUFUVExJU1QgJWg0LnFuYW1lOyVDb21tb24uYXR0cmliOz48IS0tIGVuZCBvZiBoNC5hdHRsaXN0IC0tPl1dPgoKICAgIDwhRU5USVRZICUgaDUuZWxlbWVudCAgIklOQ0xVREUiID48IVslaDUuZWxlbWVudDtbPCFFTlRJVFkgJSBoNS5xbmFtZSAgImg1IiA+PCFFTEVNRU5UICVoNS5xbmFtZTsgICVIZWFkaW5nLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBoNS5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgaDUuYXR0bGlzdCAgIklOQ0xVREUiID48IVslaDUuYXR0bGlzdDtbPCFBVFRMSVNUICVoNS5xbmFtZTslQ29tbW9uLmF0dHJpYjs+PCEtLSBlbmQgb2YgaDUuYXR0bGlzdCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIGg2LmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJWg2LmVsZW1lbnQ7WzwhRU5USVRZICUgaDYucW5hbWUgICJoNiIgPjwhRUxFTUVOVCAlaDYucW5hbWU7ICAlSGVhZGluZy5jb250ZW50OyA+PCEtLSBlbmQgb2YgaDYuZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIGg2LmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJWg2LmF0dGxpc3Q7WzwhQVRUTElTVCAlaDYucW5hbWU7JUNvbW1vbi5hdHRyaWI7PjwhLS0gZW5kIG9mIGg2LmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtYmxrcGhyYXMtMS5tb2QgLS0+Cg==
+<!-- ...................................................................... -->
+    <!-- XHTML Block Phrasal Module  .......................................... -->
+    <!-- file: xhtml-blkphras-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-blkphras-1.mod,v 1.1 2010/07/29 13:42:46 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Block Phrasal 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-blkphras-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Block Phrasal
+
+            address, blockquote, pre, h1, h2, h3, h4, h5, h6
+
+         This module declares the elements and their attributes used to
+         support block-level phrasal markup.
+    -->
+
+    <!ENTITY % address.element  "INCLUDE" ><![%address.element;[<!ENTITY % address.content"( #PCDATA | %Inline.mix; )*" ><!ENTITY % address.qname  "address" ><!ELEMENT %address.qname;  %address.content; ><!-- end of address.element -->]]>
+
+    <!ENTITY % address.attlist  "INCLUDE" ><![%address.attlist;[<!ATTLIST %address.qname;%Common.attrib;><!-- end of address.attlist -->]]>
+
+    <!ENTITY % blockquote.element  "INCLUDE" ><![%blockquote.element;[<!ENTITY % blockquote.content"( %Block.mix; )*"><!ENTITY % blockquote.qname  "blockquote" ><!ELEMENT %blockquote.qname;  %blockquote.content; ><!-- end of blockquote.element -->]]>
+
+    <!ENTITY % blockquote.attlist  "INCLUDE" ><![%blockquote.attlist;[<!ATTLIST %blockquote.qname;%Common.attrib;cite         %URI.datatype;           #IMPLIED><!-- end of blockquote.attlist -->]]>
+
+    <!ENTITY % pre.element  "INCLUDE" ><![%pre.element;[<!ENTITY % pre.content"( #PCDATA
+      | %InlStruct.class;
+      %InlPhras.class;
+      | %tt.qname; | %i.qname; | %b.qname;
+      %I18n.class;
+      %Anchor.class;
+      | %map.qname;
+      %Misc.class;
+      %Inline.extra; )*"><!ENTITY % pre.qname  "pre" ><!ELEMENT %pre.qname;  %pre.content; ><!-- end of pre.element -->]]>
+
+    <!ENTITY % pre.attlist  "INCLUDE" ><![%pre.attlist;[<!ATTLIST %pre.qname;%Common.attrib;><!-- end of pre.attlist -->]]>
+
+    <!-- ...................  Heading Elements  ................... -->
+
+    <!ENTITY % Heading.content  "( #PCDATA | %Inline.mix; )*" >
+
+    <!ENTITY % h1.element  "INCLUDE" ><![%h1.element;[<!ENTITY % h1.qname  "h1" ><!ELEMENT %h1.qname;  %Heading.content; ><!-- end of h1.element -->]]>
+
+    <!ENTITY % h1.attlist  "INCLUDE" ><![%h1.attlist;[<!ATTLIST %h1.qname;%Common.attrib;><!-- end of h1.attlist -->]]>
+
+    <!ENTITY % h2.element  "INCLUDE" ><![%h2.element;[<!ENTITY % h2.qname  "h2" ><!ELEMENT %h2.qname;  %Heading.content; ><!-- end of h2.element -->]]>
+
+    <!ENTITY % h2.attlist  "INCLUDE" ><![%h2.attlist;[<!ATTLIST %h2.qname;%Common.attrib;><!-- end of h2.attlist -->]]>
+
+    <!ENTITY % h3.element  "INCLUDE" ><![%h3.element;[<!ENTITY % h3.qname  "h3" ><!ELEMENT %h3.qname;  %Heading.content; ><!-- end of h3.element -->]]>
+
+    <!ENTITY % h3.attlist  "INCLUDE" ><![%h3.attlist;[<!ATTLIST %h3.qname;%Common.attrib;><!-- end of h3.attlist -->]]>
+
+    <!ENTITY % h4.element  "INCLUDE" ><![%h4.element;[<!ENTITY % h4.qname  "h4" ><!ELEMENT %h4.qname;  %Heading.content; ><!-- end of h4.element -->]]>
+
+    <!ENTITY % h4.attlist  "INCLUDE" ><![%h4.attlist;[<!ATTLIST %h4.qname;%Common.attrib;><!-- end of h4.attlist -->]]>
+
+    <!ENTITY % h5.element  "INCLUDE" ><![%h5.element;[<!ENTITY % h5.qname  "h5" ><!ELEMENT %h5.qname;  %Heading.content; ><!-- end of h5.element -->]]>
+
+    <!ENTITY % h5.attlist  "INCLUDE" ><![%h5.attlist;[<!ATTLIST %h5.qname;%Common.attrib;><!-- end of h5.attlist -->]]>
+
+    <!ENTITY % h6.element  "INCLUDE" ><![%h6.element;[<!ENTITY % h6.qname  "h6" ><!ELEMENT %h6.qname;  %Heading.content; ><!-- end of h6.element -->]]>
+
+    <!ENTITY % h6.attlist  "INCLUDE" ><![%h6.attlist;[<!ATTLIST %h6.qname;%Common.attrib;><!-- end of h6.attlist -->]]>
+
+    <!-- end of xhtml-blkphras-1.mod -->

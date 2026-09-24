@@ -1,1 +1,26 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkZvcmVpZ25LZXkKaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5kZXgKCkBFbnRpdHkoCiAgICB0YWJsZU5hbWUgPSAiYm9va19wYXJhZ3JhcGhfcnVsZXMiLAogICAgcHJpbWFyeUtleXMgPSBbImJvb2tVcmwiLCAicnVsZUlkIl0sCiAgICBmb3JlaWduS2V5cyA9IFtGb3JlaWduS2V5KAogICAgICAgIGVudGl0eSA9IFBhcmFncmFwaFJ1bGU6OmNsYXNzLAogICAgICAgIHBhcmVudENvbHVtbnMgPSBbImlkIl0sCiAgICAgICAgY2hpbGRDb2x1bW5zID0gWyJydWxlSWQiXSwKICAgICAgICBvbkRlbGV0ZSA9IEZvcmVpZ25LZXkuQ0FTQ0FERQogICAgKV0sCiAgICBpbmRpY2VzID0gW0luZGV4KHZhbHVlID0gWyJib29rVXJsIl0pLCBJbmRleCh2YWx1ZSA9IFsicnVsZUlkIl0pXQopCmRhdGEgY2xhc3MgQm9va1BhcmFncmFwaFJ1bGUoCiAgICB2YXIgYm9va1VybDogU3RyaW5nLAogICAgdmFyIHJ1bGVJZDogTG9uZywKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIxIikKICAgIHZhciBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIEBDb2x1bW5JbmZvKG5hbWUgPSAic29ydE9yZGVyIiwgZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFyIG9yZGVyOiBJbnQgPSAwCikK
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.ForeignKey
+import androidx.room.Index
+
+@Entity(
+    tableName = "book_paragraph_rules",
+    primaryKeys = ["bookUrl", "ruleId"],
+    foreignKeys = [ForeignKey(
+        entity = ParagraphRule::class,
+        parentColumns = ["id"],
+        childColumns = ["ruleId"],
+        onDelete = ForeignKey.CASCADE
+    )],
+    indices = [Index(value = ["bookUrl"]), Index(value = ["ruleId"])]
+)
+data class BookParagraphRule(
+    var bookUrl: String,
+    var ruleId: Long,
+    @ColumnInfo(defaultValue = "1")
+    var enabled: Boolean = true,
+    @ColumnInfo(name = "sortOrder", defaultValue = "0")
+    var order: Int = 0
+)

@@ -1,1 +1,277 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGFsb3VkLmJnbQoKaW1wb3J0IGFuZHJvaWQuYW5pbWF0aW9uLlZhbHVlQW5pbWF0b3IKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5jb21tb24uTWVkaWFJdGVtCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuY29tbW9uLlBsYXllcgppbXBvcnQgYW5kcm9pZHgubWVkaWEzLmV4b3BsYXllci5FeG9QbGF5ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5haS5BaVJlYWRBbG91ZEJnbVNlcnZpY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGFsb3VkLlJlYWRBbG91ZFBsYXliYWNrU3RhdGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUmVhZEJvb2sKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuSm9iCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQgamF2YS5pby5GaWxlCgpjbGFzcyBSZWFkQWxvdWRCZ21QbGF5ZXIoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgcHJpdmF0ZSB2YWwgc2NvcGU6IENvcm91dGluZVNjb3BlCikgewoKICAgIHByaXZhdGUgdmFsIGFwcENvbnRleHQgPSBjb250ZXh0LmFwcGxpY2F0aW9uQ29udGV4dAogICAgcHJpdmF0ZSB2YXIgcGxheWVyOiBFeG9QbGF5ZXI/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgY3VycmVudFRyYWNrSWQ6IExvbmc/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgY3VycmVudEN1ZUtleTogU3RyaW5nID0gIiIKICAgIHByaXZhdGUgdmFyIGN1cnJlbnRTb3VuZEVmZmVjdEN1ZUtleTogU3RyaW5nID0gIiIKICAgIHByaXZhdGUgdmFyIHJlc29sdmVKb2I6IEpvYj8gPSBudWxsCiAgICBwcml2YXRlIHZhciB2b2x1bWVBbmltYXRvcjogVmFsdWVBbmltYXRvcj8gPSBudWxsCiAgICBwcml2YXRlIHZhciBsYXN0UGxheWJhY2tTdGF0ZTogUmVhZEFsb3VkUGxheWJhY2tTdGF0ZT8gPSBudWxsCiAgICBwcml2YXRlIHZhbCBzb3VuZEVmZmVjdFBsYXllcnMgPSBsaW5rZWRTZXRPZjxFeG9QbGF5ZXI+KCkKICAgIHByaXZhdGUgdmFsIHNvdW5kRWZmZWN0Sm9icyA9IGxpbmtlZFNldE9mPEpvYj4oKQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBSZXNvbHZlZEF1ZGlvKAogICAgICAgIHZhbCBiZ206IEFpUmVhZEFsb3VkQmdtU2VydmljZS5SZXNvbHZlZEFzc2lnbm1lbnQ/LAogICAgICAgIHZhbCBzb3VuZEVmZmVjdHM6IExpc3Q8QWlSZWFkQWxvdWRCZ21TZXJ2aWNlLlJlc29sdmVkU291bmRFZmZlY3RFdmVudD4KICAgICkKCiAgICBmdW4gb25QbGF5YmFja1N0YXRlKHN0YXRlOiBSZWFkQWxvdWRQbGF5YmFja1N0YXRlKSB7CiAgICAgICAgbGFzdFBsYXliYWNrU3RhdGUgPSBzdGF0ZQogICAgICAgIHNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5NYWluLmltbWVkaWF0ZSkgewogICAgICAgICAgICBoYW5kbGVQbGF5YmFja1N0YXRlKHN0YXRlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVmcmVzaENvbmZpZygpIHsKICAgICAgICBzY29wZS5sYXVuY2goRGlzcGF0Y2hlcnMuTWFpbi5pbW1lZGlhdGUpIHsKICAgICAgICAgICAgaWYgKCFBcHBDb25maWcuYWlSZWFkQWxvdWRCZ21FbmFibGVkKSB7CiAgICAgICAgICAgICAgICBmYWRlT3V0QW5kU3RvcCgpCiAgICAgICAgICAgICAgICBzdG9wU291bmRFZmZlY3RzKCkKICAgICAgICAgICAgICAgIHJldHVybkBsYXVuY2gKICAgICAgICAgICAgfQogICAgICAgICAgICBjdXJyZW50Q3VlS2V5ID0gIiIKICAgICAgICAgICAgY3VycmVudFNvdW5kRWZmZWN0Q3VlS2V5ID0gIiIKICAgICAgICAgICAgbGFzdFBsYXliYWNrU3RhdGU/LmxldCg6OmhhbmRsZVBsYXliYWNrU3RhdGUpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biByZWxlYXNlKCkgewogICAgICAgIHJlc29sdmVKb2I/LmNhbmNlbCgpCiAgICAgICAgcmVzb2x2ZUpvYiA9IG51bGwKICAgICAgICB2b2x1bWVBbmltYXRvcj8uY2FuY2VsKCkKICAgICAgICB2b2x1bWVBbmltYXRvciA9IG51bGwKICAgICAgICBwbGF5ZXI/LnJlbGVhc2UoKQogICAgICAgIHBsYXllciA9IG51bGwKICAgICAgICBzdG9wU291bmRFZmZlY3RzKCkKICAgICAgICBjdXJyZW50VHJhY2tJZCA9IG51bGwKICAgICAgICBjdXJyZW50Q3VlS2V5ID0gIiIKICAgICAgICBjdXJyZW50U291bmRFZmZlY3RDdWVLZXkgPSAiIgogICAgfQoKICAgIHByaXZhdGUgZnVuIGhhbmRsZVBsYXliYWNrU3RhdGUoc3RhdGU6IFJlYWRBbG91ZFBsYXliYWNrU3RhdGUpIHsKICAgICAgICBpZiAoIUFwcENvbmZpZy5haVJlYWRBbG91ZEJnbUVuYWJsZWQgfHwKICAgICAgICAgICAgc3RhdGUucGhhc2UgPT0gUmVhZEFsb3VkUGxheWJhY2tTdGF0ZS5QSEFTRV9TVE9QUEVEIHx8CiAgICAgICAgICAgIHN0YXRlLnBoYXNlID09IFJlYWRBbG91ZFBsYXliYWNrU3RhdGUuUEhBU0VfRVJST1IgfHwKICAgICAgICAgICAgIXN0YXRlLnNlcnZpY2VSdW5uaW5nCiAgICAgICAgKSB7CiAgICAgICAgICAgIGZhZGVPdXRBbmRTdG9wKCkKICAgICAgICAgICAgc3RvcFNvdW5kRWZmZWN0cygpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpZiAoc3RhdGUucGxheWluZyAhPSB0cnVlIHx8IHN0YXRlLmJ1c3kpIHsKICAgICAgICAgICAgcGxheWVyPy5wYXVzZSgpCiAgICAgICAgICAgIHN0b3BTb3VuZEVmZmVjdHMoKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFsIGJvb2tVcmwgPSBSZWFkQm9vay5ib29rPy5ib29rVXJsCiAgICAgICAgdmFsIGNoYXB0ZXJJbmRleCA9IHN0YXRlLmNoYXB0ZXJJbmRleC50YWtlSWYgeyBpdCA+PSAwIH0gPzogUmVhZEJvb2suZHVyQ2hhcHRlckluZGV4CiAgICAgICAgdmFsIGN1ZUluZGV4ID0gc3RhdGUuY3VlSW5kZXgKICAgICAgICBpZiAoYm9va1VybC5pc051bGxPckJsYW5rKCkgfHwgY2hhcHRlckluZGV4IDwgMCB8fCBjdWVJbmRleCA8IDApIHsKICAgICAgICAgICAgZmFkZU91dEFuZFN0b3AoKQogICAgICAgICAgICBzdG9wU291bmRFZmZlY3RzKCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHZhbCBjdWVLZXkgPSAiJGJvb2tVcmx8JGNoYXB0ZXJJbmRleHwkY3VlSW5kZXgiCiAgICAgICAgdmFsIGJnbUhhbmRsZWQgPSBjdWVLZXkgPT0gY3VycmVudEN1ZUtleSAmJgogICAgICAgICAgICAgICAgKGN1cnJlbnRUcmFja0lkID09IG51bGwgfHwgcGxheWVyPy5pc1BsYXlpbmcgPT0gdHJ1ZSkKICAgICAgICB2YWwgc291bmRFZmZlY3RzSGFuZGxlZCA9IGN1ZUtleSA9PSBjdXJyZW50U291bmRFZmZlY3RDdWVLZXkKICAgICAgICBpZiAoYmdtSGFuZGxlZCAmJiBzb3VuZEVmZmVjdHNIYW5kbGVkKSByZXR1cm4KICAgICAgICByZXNvbHZlSm9iPy5jYW5jZWwoKQogICAgICAgIHJlc29sdmVKb2IgPSBzY29wZS5sYXVuY2goRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgdmFsIHJlc29sdmVkID0gUmVzb2x2ZWRBdWRpbygKICAgICAgICAgICAgICAgIGJnbSA9IEFpUmVhZEFsb3VkQmdtU2VydmljZS5jYWNoZWRBc3NpZ25tZW50Rm9yQ3VlKGJvb2tVcmwsIGNoYXB0ZXJJbmRleCwgY3VlSW5kZXgpLAogICAgICAgICAgICAgICAgc291bmRFZmZlY3RzID0gQWlSZWFkQWxvdWRCZ21TZXJ2aWNlLmNhY2hlZFNvdW5kRWZmZWN0c0ZvckN1ZShib29rVXJsLCBjaGFwdGVySW5kZXgsIGN1ZUluZGV4KQogICAgICAgICAgICApCiAgICAgICAgICAgIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLk1haW4uaW1tZWRpYXRlKSB7CiAgICAgICAgICAgICAgICBhcHBseVJlc29sdmVkQXVkaW8oY3VlS2V5LCByZXNvbHZlZCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBhcHBseVJlc29sdmVkQXVkaW8oCiAgICAgICAgY3VlS2V5OiBTdHJpbmcsCiAgICAgICAgcmVzb2x2ZWQ6IFJlc29sdmVkQXVkaW8KICAgICkgewogICAgICAgIGFwcGx5UmVzb2x2ZWRBc3NpZ25tZW50KGN1ZUtleSwgcmVzb2x2ZWQuYmdtKQogICAgICAgIGlmIChjdWVLZXkgIT0gY3VycmVudFNvdW5kRWZmZWN0Q3VlS2V5KSB7CiAgICAgICAgICAgIGN1cnJlbnRTb3VuZEVmZmVjdEN1ZUtleSA9IGN1ZUtleQogICAgICAgICAgICBwbGF5U291bmRFZmZlY3RzKHJlc29sdmVkLnNvdW5kRWZmZWN0cykKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYXBwbHlSZXNvbHZlZEFzc2lnbm1lbnQoCiAgICAgICAgY3VlS2V5OiBTdHJpbmcsCiAgICAgICAgcmVzb2x2ZWQ6IEFpUmVhZEFsb3VkQmdtU2VydmljZS5SZXNvbHZlZEFzc2lnbm1lbnQ/CiAgICApIHsKICAgICAgICBpZiAoIUFwcENvbmZpZy5haVJlYWRBbG91ZEJnbUVuYWJsZWQpIHsKICAgICAgICAgICAgZmFkZU91dEFuZFN0b3AoKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgY3VycmVudEN1ZUtleSA9IGN1ZUtleQogICAgICAgIGlmIChyZXNvbHZlZCA9PSBudWxsKSB7CiAgICAgICAgICAgIGZhZGVPdXRBbmRTdG9wKCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHZhbCBmaWxlID0gRmlsZShyZXNvbHZlZC50cmFjay5maWxlUGF0aCkKICAgICAgICBpZiAoIWZpbGUuZXhpc3RzKCkgfHwgZmlsZS5sZW5ndGgoKSA8PSAwTCkgewogICAgICAgICAgICBmYWRlT3V0QW5kU3RvcCgpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgYmdtUGxheWVyID0gZW5zdXJlUGxheWVyKCkKICAgICAgICB2YWwgdGFyZ2V0Vm9sdW1lID0gKHJlc29sdmVkLmFzc2lnbm1lbnQudm9sdW1lICoKICAgICAgICAgICAgICAgIHJlc29sdmVkLnRyYWNrLmRlZmF1bHRWb2x1bWUgKgogICAgICAgICAgICAgICAgQXBwQ29uZmlnLmFpUmVhZEFsb3VkQmdtVm9sdW1lU2NhbGUpCiAgICAgICAgICAgIC5jb2VyY2VJbigwZiwgMWYpCiAgICAgICAgaWYgKGN1cnJlbnRUcmFja0lkID09IHJlc29sdmVkLnRyYWNrLmlkKSB7CiAgICAgICAgICAgIGlmICghYmdtUGxheWVyLmlzUGxheWluZykgewogICAgICAgICAgICAgICAgYmdtUGxheWVyLnBsYXkoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFuaW1hdGVWb2x1bWUodGFyZ2V0Vm9sdW1lLCByZXNvbHZlZC5hc3NpZ25tZW50LmZhZGVJbk1zKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgY3VycmVudFRyYWNrSWQgPSByZXNvbHZlZC50cmFjay5pZAogICAgICAgIHZvbHVtZUFuaW1hdG9yPy5jYW5jZWwoKQogICAgICAgIGJnbVBsYXllci5zdG9wKCkKICAgICAgICBiZ21QbGF5ZXIuY2xlYXJNZWRpYUl0ZW1zKCkKICAgICAgICBiZ21QbGF5ZXIucmVwZWF0TW9kZSA9IFBsYXllci5SRVBFQVRfTU9ERV9PTkUKICAgICAgICBiZ21QbGF5ZXIudm9sdW1lID0gMGYKICAgICAgICBiZ21QbGF5ZXIuc2V0TWVkaWFJdGVtKE1lZGlhSXRlbS5mcm9tVXJpKFVyaS5mcm9tRmlsZShmaWxlKSkpCiAgICAgICAgYmdtUGxheWVyLnByZXBhcmUoKQogICAgICAgIGJnbVBsYXllci5wbGF5KCkKICAgICAgICBhbmltYXRlVm9sdW1lKHRhcmdldFZvbHVtZSwgcmVzb2x2ZWQuYXNzaWdubWVudC5mYWRlSW5NcykKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwbGF5U291bmRFZmZlY3RzKGV2ZW50czogTGlzdDxBaVJlYWRBbG91ZEJnbVNlcnZpY2UuUmVzb2x2ZWRTb3VuZEVmZmVjdEV2ZW50PikgewogICAgICAgIGlmIChldmVudHMuaXNFbXB0eSgpIHx8ICFBcHBDb25maWcuYWlSZWFkQWxvdWRCZ21FbmFibGVkKSByZXR1cm4KICAgICAgICBldmVudHMudGFrZSg0KS5mb3JFYWNoIHsgcmVzb2x2ZWQgLT4KICAgICAgICAgICAgdmFsIGpvYiA9IHNjb3BlLmxhdW5jaChEaXNwYXRjaGVycy5NYWluLmltbWVkaWF0ZSkgewogICAgICAgICAgICAgICAgaWYgKHJlc29sdmVkLmV2ZW50Lm9mZnNldE1zID4gMCkgewogICAgICAgICAgICAgICAgICAgIGRlbGF5KHJlc29sdmVkLmV2ZW50Lm9mZnNldE1zLnRvTG9uZygpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcGxheVNvdW5kRWZmZWN0KHJlc29sdmVkKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHNvdW5kRWZmZWN0Sm9icyArPSBqb2IKICAgICAgICAgICAgam9iLmludm9rZU9uQ29tcGxldGlvbiB7IHNvdW5kRWZmZWN0Sm9icy5yZW1vdmUoam9iKSB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBsYXlTb3VuZEVmZmVjdChyZXNvbHZlZDogQWlSZWFkQWxvdWRCZ21TZXJ2aWNlLlJlc29sdmVkU291bmRFZmZlY3RFdmVudCkgewogICAgICAgIHZhbCBmaWxlID0gRmlsZShyZXNvbHZlZC50cmFjay5maWxlUGF0aCkKICAgICAgICBpZiAoIWZpbGUuZXhpc3RzKCkgfHwgZmlsZS5sZW5ndGgoKSA8PSAwTCkgcmV0dXJuCiAgICAgICAgd2hpbGUgKHNvdW5kRWZmZWN0UGxheWVycy5zaXplID49IDQpIHsKICAgICAgICAgICAgc291bmRFZmZlY3RQbGF5ZXJzLmZpcnN0T3JOdWxsKCk/LmxldCg6OnJlbGVhc2VTb3VuZEVmZmVjdFBsYXllcikgPzogYnJlYWsKICAgICAgICB9CiAgICAgICAgdmFsIGVmZmVjdFBsYXllciA9IEV4b1BsYXllci5CdWlsZGVyKGFwcENvbnRleHQpLmJ1aWxkKCkKICAgICAgICBzb3VuZEVmZmVjdFBsYXllcnMgKz0gZWZmZWN0UGxheWVyCiAgICAgICAgZWZmZWN0UGxheWVyLnZvbHVtZSA9IChyZXNvbHZlZC5ldmVudC52b2x1bWUgKgogICAgICAgICAgICAgICAgcmVzb2x2ZWQudHJhY2suZGVmYXVsdFZvbHVtZSAqCiAgICAgICAgICAgICAgICBBcHBDb25maWcuYWlSZWFkQWxvdWRTZnhWb2x1bWVTY2FsZSkKICAgICAgICAgICAgLmNvZXJjZUluKDBmLCAxZikKICAgICAgICBlZmZlY3RQbGF5ZXIucmVwZWF0TW9kZSA9IFBsYXllci5SRVBFQVRfTU9ERV9PRkYKICAgICAgICBlZmZlY3RQbGF5ZXIuc2V0TWVkaWFJdGVtKE1lZGlhSXRlbS5mcm9tVXJpKFVyaS5mcm9tRmlsZShmaWxlKSkpCiAgICAgICAgZWZmZWN0UGxheWVyLmFkZExpc3RlbmVyKAogICAgICAgICAgICBvYmplY3QgOiBQbGF5ZXIuTGlzdGVuZXIgewogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUGxheWJhY2tTdGF0ZUNoYW5nZWQocGxheWJhY2tTdGF0ZTogSW50KSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKHBsYXliYWNrU3RhdGUgPT0gUGxheWVyLlNUQVRFX0VOREVEIHx8IHBsYXliYWNrU3RhdGUgPT0gUGxheWVyLlNUQVRFX0lETEUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcmVsZWFzZVNvdW5kRWZmZWN0UGxheWVyKGVmZmVjdFBsYXllcikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUGxheWVyRXJyb3IoZXJyb3I6IGFuZHJvaWR4Lm1lZGlhMy5jb21tb24uUGxheWJhY2tFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICByZWxlYXNlU291bmRFZmZlY3RQbGF5ZXIoZWZmZWN0UGxheWVyKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgICAgIGVmZmVjdFBsYXllci5wcmVwYXJlKCkKICAgICAgICBlZmZlY3RQbGF5ZXIucGxheSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RvcFNvdW5kRWZmZWN0cygpIHsKICAgICAgICBzb3VuZEVmZmVjdEpvYnMudG9MaXN0KCkuZm9yRWFjaCB7IGl0LmNhbmNlbCgpIH0KICAgICAgICBzb3VuZEVmZmVjdEpvYnMuY2xlYXIoKQogICAgICAgIHNvdW5kRWZmZWN0UGxheWVycy50b0xpc3QoKS5mb3JFYWNoKDo6cmVsZWFzZVNvdW5kRWZmZWN0UGxheWVyKQogICAgICAgIHNvdW5kRWZmZWN0UGxheWVycy5jbGVhcigpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVsZWFzZVNvdW5kRWZmZWN0UGxheWVyKGVmZmVjdFBsYXllcjogRXhvUGxheWVyKSB7CiAgICAgICAgc291bmRFZmZlY3RQbGF5ZXJzLnJlbW92ZShlZmZlY3RQbGF5ZXIpCiAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBlZmZlY3RQbGF5ZXIuc3RvcCgpCiAgICAgICAgICAgIGVmZmVjdFBsYXllci5yZWxlYXNlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZW5zdXJlUGxheWVyKCk6IEV4b1BsYXllciB7CiAgICAgICAgcmV0dXJuIHBsYXllciA/OiBFeG9QbGF5ZXIuQnVpbGRlcihhcHBDb250ZXh0KQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgICAgICAuYWxzbyB7CiAgICAgICAgICAgICAgICBpdC5yZXBlYXRNb2RlID0gUGxheWVyLlJFUEVBVF9NT0RFX09ORQogICAgICAgICAgICAgICAgaXQudm9sdW1lID0gMGYKICAgICAgICAgICAgICAgIHBsYXllciA9IGl0CiAgICAgICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBmYWRlT3V0QW5kU3RvcChkdXJhdGlvbk1zOiBJbnQgPSAxMjAwKSB7CiAgICAgICAgdmFsIGJnbVBsYXllciA9IHBsYXllciA/OiByZXR1cm4KICAgICAgICBpZiAoY3VycmVudFRyYWNrSWQgPT0gbnVsbCAmJiAhYmdtUGxheWVyLmlzUGxheWluZykgcmV0dXJuCiAgICAgICAgYW5pbWF0ZVZvbHVtZSgwZiwgZHVyYXRpb25NcykgewogICAgICAgICAgICBiZ21QbGF5ZXIuc3RvcCgpCiAgICAgICAgICAgIGJnbVBsYXllci5jbGVhck1lZGlhSXRlbXMoKQogICAgICAgICAgICBjdXJyZW50VHJhY2tJZCA9IG51bGwKICAgICAgICAgICAgY3VycmVudEN1ZUtleSA9ICIiCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFuaW1hdGVWb2x1bWUoCiAgICAgICAgdGFyZ2V0OiBGbG9hdCwKICAgICAgICBkdXJhdGlvbk1zOiBJbnQsCiAgICAgICAgb25FbmQ6ICgoKSAtPiBVbml0KT8gPSBudWxsCiAgICApIHsKICAgICAgICB2YWwgYmdtUGxheWVyID0gcGxheWVyID86IHJldHVybgogICAgICAgIHZvbHVtZUFuaW1hdG9yPy5jYW5jZWwoKQogICAgICAgIHZhbCBzdGFydCA9IGJnbVBsYXllci52b2x1bWUKICAgICAgICBpZiAoZHVyYXRpb25NcyA8PSAwIHx8IGtvdGxpbi5tYXRoLmFicyhzdGFydCAtIHRhcmdldCkgPCAwLjAxZikgewogICAgICAgICAgICBiZ21QbGF5ZXIudm9sdW1lID0gdGFyZ2V0CiAgICAgICAgICAgIG9uRW5kPy5pbnZva2UoKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdm9sdW1lQW5pbWF0b3IgPSBWYWx1ZUFuaW1hdG9yLm9mRmxvYXQoc3RhcnQsIHRhcmdldCkuYXBwbHkgewogICAgICAgICAgICBkdXJhdGlvbiA9IGR1cmF0aW9uTXMudG9Mb25nKCkKICAgICAgICAgICAgYWRkVXBkYXRlTGlzdGVuZXIgeyBhbmltYXRvciAtPgogICAgICAgICAgICAgICAgYmdtUGxheWVyLnZvbHVtZSA9IGFuaW1hdG9yLmFuaW1hdGVkVmFsdWUgYXMgRmxvYXQKICAgICAgICAgICAgfQogICAgICAgICAgICBhZGRMaXN0ZW5lcigKICAgICAgICAgICAgICAgIG9iamVjdCA6IGFuZHJvaWQuYW5pbWF0aW9uLkFuaW1hdG9yTGlzdGVuZXJBZGFwdGVyKCkgewogICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkFuaW1hdGlvbkVuZChhbmltYXRpb246IGFuZHJvaWQuYW5pbWF0aW9uLkFuaW1hdG9yKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG9uRW5kPy5pbnZva2UoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKQogICAgICAgICAgICBzdGFydCgpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.help.readaloud.bgm
+
+import android.animation.ValueAnimator
+import android.content.Context
+import android.net.Uri
+import androidx.media3.common.MediaItem
+import androidx.media3.common.Player
+import androidx.media3.exoplayer.ExoPlayer
+import io.legado.app.help.ai.AiReadAloudBgmService
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.readaloud.ReadAloudPlaybackState
+import io.legado.app.model.ReadBook
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.io.File
+
+class ReadAloudBgmPlayer(
+    context: Context,
+    private val scope: CoroutineScope
+) {
+
+    private val appContext = context.applicationContext
+    private var player: ExoPlayer? = null
+    private var currentTrackId: Long? = null
+    private var currentCueKey: String = ""
+    private var currentSoundEffectCueKey: String = ""
+    private var resolveJob: Job? = null
+    private var volumeAnimator: ValueAnimator? = null
+    private var lastPlaybackState: ReadAloudPlaybackState? = null
+    private val soundEffectPlayers = linkedSetOf<ExoPlayer>()
+    private val soundEffectJobs = linkedSetOf<Job>()
+
+    private data class ResolvedAudio(
+        val bgm: AiReadAloudBgmService.ResolvedAssignment?,
+        val soundEffects: List<AiReadAloudBgmService.ResolvedSoundEffectEvent>
+    )
+
+    fun onPlaybackState(state: ReadAloudPlaybackState) {
+        lastPlaybackState = state
+        scope.launch(Dispatchers.Main.immediate) {
+            handlePlaybackState(state)
+        }
+    }
+
+    fun refreshConfig() {
+        scope.launch(Dispatchers.Main.immediate) {
+            if (!AppConfig.aiReadAloudBgmEnabled) {
+                fadeOutAndStop()
+                stopSoundEffects()
+                return@launch
+            }
+            currentCueKey = ""
+            currentSoundEffectCueKey = ""
+            lastPlaybackState?.let(::handlePlaybackState)
+        }
+    }
+
+    fun release() {
+        resolveJob?.cancel()
+        resolveJob = null
+        volumeAnimator?.cancel()
+        volumeAnimator = null
+        player?.release()
+        player = null
+        stopSoundEffects()
+        currentTrackId = null
+        currentCueKey = ""
+        currentSoundEffectCueKey = ""
+    }
+
+    private fun handlePlaybackState(state: ReadAloudPlaybackState) {
+        if (!AppConfig.aiReadAloudBgmEnabled ||
+            state.phase == ReadAloudPlaybackState.PHASE_STOPPED ||
+            state.phase == ReadAloudPlaybackState.PHASE_ERROR ||
+            !state.serviceRunning
+        ) {
+            fadeOutAndStop()
+            stopSoundEffects()
+            return
+        }
+        if (state.playing != true || state.busy) {
+            player?.pause()
+            stopSoundEffects()
+            return
+        }
+        val bookUrl = ReadBook.book?.bookUrl
+        val chapterIndex = state.chapterIndex.takeIf { it >= 0 } ?: ReadBook.durChapterIndex
+        val cueIndex = state.cueIndex
+        if (bookUrl.isNullOrBlank() || chapterIndex < 0 || cueIndex < 0) {
+            fadeOutAndStop()
+            stopSoundEffects()
+            return
+        }
+        val cueKey = "$bookUrl|$chapterIndex|$cueIndex"
+        val bgmHandled = cueKey == currentCueKey &&
+                (currentTrackId == null || player?.isPlaying == true)
+        val soundEffectsHandled = cueKey == currentSoundEffectCueKey
+        if (bgmHandled && soundEffectsHandled) return
+        resolveJob?.cancel()
+        resolveJob = scope.launch(Dispatchers.IO) {
+            val resolved = ResolvedAudio(
+                bgm = AiReadAloudBgmService.cachedAssignmentForCue(bookUrl, chapterIndex, cueIndex),
+                soundEffects = AiReadAloudBgmService.cachedSoundEffectsForCue(bookUrl, chapterIndex, cueIndex)
+            )
+            withContext(Dispatchers.Main.immediate) {
+                applyResolvedAudio(cueKey, resolved)
+            }
+        }
+    }
+
+    private fun applyResolvedAudio(
+        cueKey: String,
+        resolved: ResolvedAudio
+    ) {
+        applyResolvedAssignment(cueKey, resolved.bgm)
+        if (cueKey != currentSoundEffectCueKey) {
+            currentSoundEffectCueKey = cueKey
+            playSoundEffects(resolved.soundEffects)
+        }
+    }
+
+    private fun applyResolvedAssignment(
+        cueKey: String,
+        resolved: AiReadAloudBgmService.ResolvedAssignment?
+    ) {
+        if (!AppConfig.aiReadAloudBgmEnabled) {
+            fadeOutAndStop()
+            return
+        }
+        currentCueKey = cueKey
+        if (resolved == null) {
+            fadeOutAndStop()
+            return
+        }
+        val file = File(resolved.track.filePath)
+        if (!file.exists() || file.length() <= 0L) {
+            fadeOutAndStop()
+            return
+        }
+        val bgmPlayer = ensurePlayer()
+        val targetVolume = (resolved.assignment.volume *
+                resolved.track.defaultVolume *
+                AppConfig.aiReadAloudBgmVolumeScale)
+            .coerceIn(0f, 1f)
+        if (currentTrackId == resolved.track.id) {
+            if (!bgmPlayer.isPlaying) {
+                bgmPlayer.play()
+            }
+            animateVolume(targetVolume, resolved.assignment.fadeInMs)
+            return
+        }
+        currentTrackId = resolved.track.id
+        volumeAnimator?.cancel()
+        bgmPlayer.stop()
+        bgmPlayer.clearMediaItems()
+        bgmPlayer.repeatMode = Player.REPEAT_MODE_ONE
+        bgmPlayer.volume = 0f
+        bgmPlayer.setMediaItem(MediaItem.fromUri(Uri.fromFile(file)))
+        bgmPlayer.prepare()
+        bgmPlayer.play()
+        animateVolume(targetVolume, resolved.assignment.fadeInMs)
+    }
+
+    private fun playSoundEffects(events: List<AiReadAloudBgmService.ResolvedSoundEffectEvent>) {
+        if (events.isEmpty() || !AppConfig.aiReadAloudBgmEnabled) return
+        events.take(4).forEach { resolved ->
+            val job = scope.launch(Dispatchers.Main.immediate) {
+                if (resolved.event.offsetMs > 0) {
+                    delay(resolved.event.offsetMs.toLong())
+                }
+                playSoundEffect(resolved)
+            }
+            soundEffectJobs += job
+            job.invokeOnCompletion { soundEffectJobs.remove(job) }
+        }
+    }
+
+    private fun playSoundEffect(resolved: AiReadAloudBgmService.ResolvedSoundEffectEvent) {
+        val file = File(resolved.track.filePath)
+        if (!file.exists() || file.length() <= 0L) return
+        while (soundEffectPlayers.size >= 4) {
+            soundEffectPlayers.firstOrNull()?.let(::releaseSoundEffectPlayer) ?: break
+        }
+        val effectPlayer = ExoPlayer.Builder(appContext).build()
+        soundEffectPlayers += effectPlayer
+        effectPlayer.volume = (resolved.event.volume *
+                resolved.track.defaultVolume *
+                AppConfig.aiReadAloudSfxVolumeScale)
+            .coerceIn(0f, 1f)
+        effectPlayer.repeatMode = Player.REPEAT_MODE_OFF
+        effectPlayer.setMediaItem(MediaItem.fromUri(Uri.fromFile(file)))
+        effectPlayer.addListener(
+            object : Player.Listener {
+                override fun onPlaybackStateChanged(playbackState: Int) {
+                    if (playbackState == Player.STATE_ENDED || playbackState == Player.STATE_IDLE) {
+                        releaseSoundEffectPlayer(effectPlayer)
+                    }
+                }
+
+                override fun onPlayerError(error: androidx.media3.common.PlaybackException) {
+                    releaseSoundEffectPlayer(effectPlayer)
+                }
+            }
+        )
+        effectPlayer.prepare()
+        effectPlayer.play()
+    }
+
+    private fun stopSoundEffects() {
+        soundEffectJobs.toList().forEach { it.cancel() }
+        soundEffectJobs.clear()
+        soundEffectPlayers.toList().forEach(::releaseSoundEffectPlayer)
+        soundEffectPlayers.clear()
+    }
+
+    private fun releaseSoundEffectPlayer(effectPlayer: ExoPlayer) {
+        soundEffectPlayers.remove(effectPlayer)
+        runCatching {
+            effectPlayer.stop()
+            effectPlayer.release()
+        }
+    }
+
+    private fun ensurePlayer(): ExoPlayer {
+        return player ?: ExoPlayer.Builder(appContext)
+            .build()
+            .also {
+                it.repeatMode = Player.REPEAT_MODE_ONE
+                it.volume = 0f
+                player = it
+            }
+    }
+
+    private fun fadeOutAndStop(durationMs: Int = 1200) {
+        val bgmPlayer = player ?: return
+        if (currentTrackId == null && !bgmPlayer.isPlaying) return
+        animateVolume(0f, durationMs) {
+            bgmPlayer.stop()
+            bgmPlayer.clearMediaItems()
+            currentTrackId = null
+            currentCueKey = ""
+        }
+    }
+
+    private fun animateVolume(
+        target: Float,
+        durationMs: Int,
+        onEnd: (() -> Unit)? = null
+    ) {
+        val bgmPlayer = player ?: return
+        volumeAnimator?.cancel()
+        val start = bgmPlayer.volume
+        if (durationMs <= 0 || kotlin.math.abs(start - target) < 0.01f) {
+            bgmPlayer.volume = target
+            onEnd?.invoke()
+            return
+        }
+        volumeAnimator = ValueAnimator.ofFloat(start, target).apply {
+            duration = durationMs.toLong()
+            addUpdateListener { animator ->
+                bgmPlayer.volume = animator.animatedValue as Float
+            }
+            addListener(
+                object : android.animation.AnimatorListenerAdapter() {
+                    override fun onAnimationEnd(animation: android.animation.Animator) {
+                        onEnd?.invoke()
+                    }
+                }
+            )
+            start()
+        }
+    }
+}

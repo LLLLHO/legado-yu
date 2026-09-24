@@ -1,1 +1,112 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC51dGlsLkJhc2U2NAoKY29uc3QgdmFsIE1BWF9EQVRBX1VSTF9CWVRFUyA9IDMyICogMTAyNCAqIDEwMjQKCmZ1biBTdHJpbmcuZGVjb2RlQmFzZTY0RGF0YVVybEJ5dGVzKG1heEJ5dGVzOiBMb25nID0gTUFYX0RBVEFfVVJMX0JZVEVTLnRvTG9uZygpKTogQnl0ZUFycmF5PyB7CiAgICB2YWwgY2xlYW4gPSB0cmltKCkKICAgICAgICAudHJpbU1hdGNoaW5nRGF0YVVybFdyYXBwZXIoKQogICAgICAgIC5yZXBsYWNlKCImYW1wOyIsICImIikKICAgICAgICAucmVwbGFjZSgiJnF1b3Q7IiwgIlwiIikKICAgICAgICAucmVwbGFjZSgiJiMzOTsiLCAiJyIpCiAgICB2YWwgcmF3UGF5bG9hZCA9IHdoZW4gewogICAgICAgIGNsZWFuLnN0YXJ0c1dpdGgoImRhdGE6IiwgaWdub3JlQ2FzZSA9IHRydWUpIC0+IHsKICAgICAgICAgICAgdmFsIGNvbW1hSW5kZXggPSBjbGVhbi5pbmRleE9mKCcsJykKICAgICAgICAgICAgaWYgKGNvbW1hSW5kZXggPCAwKSByZXR1cm4gbnVsbAogICAgICAgICAgICB2YWwgbWV0YSA9IGNsZWFuLnN1YnN0cmluZygwLCBjb21tYUluZGV4KS5sb3dlcmNhc2UoKQogICAgICAgICAgICBpZiAoIW1ldGEuY29udGFpbnMoIjtiYXNlNjQiKSkgcmV0dXJuIG51bGwKICAgICAgICAgICAgY2xlYW4uc3Vic3RyaW5nKGNvbW1hSW5kZXggKyAxKS5zdWJzdHJpbmdCZWZvcmUoIix7IikKICAgICAgICB9CiAgICAgICAgY2xlYW4uc3RhcnRzV2l0aCgiZGF0YTY0OiIsIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiB7CiAgICAgICAgICAgIGNsZWFuLnN1YnN0cmluZ0FmdGVyKCc6Jykuc3Vic3RyaW5nQmVmb3JlKCIseyIpCiAgICAgICAgfQogICAgICAgIGVsc2UgLT4gcmV0dXJuIG51bGwKICAgIH0KICAgIHZhbCBwYXlsb2FkID0gcmF3UGF5bG9hZAogICAgICAgIC50cmltTWF0Y2hpbmdEYXRhVXJsV3JhcHBlcigpCiAgICAgICAgLmxldCB7IGl0LmRlY29kZVBlcmNlbnRFc2NhcGVzUHJlc2VydmluZ1BsdXMoKSB9CiAgICAgICAgLmZpbHRlck5vdCB7IGl0LmlzV2hpdGVzcGFjZSgpIH0KICAgIGlmIChwYXlsb2FkLmlzQmxhbmsoKSkgcmV0dXJuIG51bGwKICAgIGlmIChwYXlsb2FkLmVzdGltYXRlZEJhc2U2NEJ5dGVzKCkgPiBtYXhCeXRlcykgcmV0dXJuIG51bGwKICAgIHZhbCBwYWRkZWRQYXlsb2FkID0gcGF5bG9hZC5wYWRCYXNlNjQoKQogICAgZnVuIGRlY29kZShwYXlsb2FkOiBTdHJpbmcpOiBCeXRlQXJyYXk/IHsKICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBCYXNlNjQuZGVjb2RlKHBheWxvYWQsIEJhc2U2NC5ERUZBVUxUKQogICAgICAgIH0uZ2V0T3JFbHNlIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgQmFzZTY0LmRlY29kZShwYXlsb2FkLCBCYXNlNjQuVVJMX1NBRkUpCiAgICAgICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgICAgICB9CiAgICB9CiAgICBkZWNvZGUocGFkZGVkUGF5bG9hZCk/LnRha2VJZiB7IGl0LnNpemUudG9Mb25nKCkgPD0gbWF4Qnl0ZXMgfT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgIHZhbCBzYW5pdGl6ZWRQYXlsb2FkID0gcGF5bG9hZAogICAgICAgIC5yZXBsYWNlKFJlZ2V4KCJbXkEtWmEtejAtOSsvPV8tXSIpLCAiIikKICAgICAgICAucGFkQmFzZTY0KCkKICAgIGlmIChzYW5pdGl6ZWRQYXlsb2FkLmlzQmxhbmsoKSkgcmV0dXJuIG51bGwKICAgIGlmIChzYW5pdGl6ZWRQYXlsb2FkLmVzdGltYXRlZEJhc2U2NEJ5dGVzKCkgPiBtYXhCeXRlcykgcmV0dXJuIG51bGwKICAgIHJldHVybiBkZWNvZGUoc2FuaXRpemVkUGF5bG9hZCk/LnRha2VJZiB7IGl0LnNpemUudG9Mb25nKCkgPD0gbWF4Qnl0ZXMgfQp9CgpmdW4gU3RyaW5nLmVzdGltYXRlQmFzZTY0RGF0YVVybEJ5dGVzKCk6IExvbmc/IHsKICAgIHZhbCBjbGVhbiA9IHRyaW0oKS50cmltTWF0Y2hpbmdEYXRhVXJsV3JhcHBlcigpCiAgICB2YWwgcGF5bG9hZCA9IHdoZW4gewogICAgICAgIGNsZWFuLnN0YXJ0c1dpdGgoImRhdGE6IiwgaWdub3JlQ2FzZSA9IHRydWUpIC0+IHsKICAgICAgICAgICAgdmFsIGNvbW1hSW5kZXggPSBjbGVhbi5pbmRleE9mKCcsJykKICAgICAgICAgICAgaWYgKGNvbW1hSW5kZXggPCAwIHx8ICFjbGVhbi5zdWJzdHJpbmcoMCwgY29tbWFJbmRleCkuY29udGFpbnMoIjtiYXNlNjQiLCB0cnVlKSkgcmV0dXJuIG51bGwKICAgICAgICAgICAgY2xlYW4uc3Vic3RyaW5nKGNvbW1hSW5kZXggKyAxKS5zdWJzdHJpbmdCZWZvcmUoIix7IikKICAgICAgICB9CiAgICAgICAgY2xlYW4uc3RhcnRzV2l0aCgiZGF0YTY0OiIsIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiBjbGVhbi5zdWJzdHJpbmdBZnRlcignOicpLnN1YnN0cmluZ0JlZm9yZSgiLHsiKQogICAgICAgIGVsc2UgLT4gcmV0dXJuIG51bGwKICAgIH0uZmlsdGVyTm90IHsgaXQuaXNXaGl0ZXNwYWNlKCkgfQogICAgaWYgKHBheWxvYWQuaXNCbGFuaygpKSByZXR1cm4gbnVsbAogICAgcmV0dXJuIHBheWxvYWQuZXN0aW1hdGVkQmFzZTY0Qnl0ZXMoKQp9Cgpwcml2YXRlIGZ1biBTdHJpbmcuZGVjb2RlUGVyY2VudEVzY2FwZXNQcmVzZXJ2aW5nUGx1cygpOiBTdHJpbmcgewogICAgaWYgKCFjb250YWlucygnJScpKSByZXR1cm4gdGhpcwogICAgdmFsIGJ5dGVzID0gQnl0ZUFycmF5KGxlbmd0aCkKICAgIHZhciB3cml0ZSA9IDAKICAgIHZhciBpbmRleCA9IDAKICAgIHdoaWxlIChpbmRleCA8IGxlbmd0aCkgewogICAgICAgIHZhbCBjaCA9IHRoaXNbaW5kZXhdCiAgICAgICAgaWYgKGNoID09ICclJyAmJiBpbmRleCArIDIgPCBsZW5ndGgpIHsKICAgICAgICAgICAgdmFsIGhpID0gdGhpc1tpbmRleCArIDFdLmRpZ2l0VG9JbnRPck51bGwoMTYpCiAgICAgICAgICAgIHZhbCBsbyA9IHRoaXNbaW5kZXggKyAyXS5kaWdpdFRvSW50T3JOdWxsKDE2KQogICAgICAgICAgICBpZiAoaGkgIT0gbnVsbCAmJiBsbyAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBieXRlc1t3cml0ZSsrXSA9ICgoaGkgc2hsIDQpIG9yIGxvKS50b0J5dGUoKQogICAgICAgICAgICAgICAgaW5kZXggKz0gMwogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoY2guY29kZSA8PSAweDdGKSB7CiAgICAgICAgICAgIGJ5dGVzW3dyaXRlKytdID0gY2guY29kZS50b0J5dGUoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCBlbmNvZGVkID0gY2gudG9TdHJpbmcoKS50b0J5dGVBcnJheShDaGFyc2V0cy5VVEZfOCkKICAgICAgICAgICAgZW5jb2RlZC5mb3JFYWNoIHsgYiAtPiBieXRlc1t3cml0ZSsrXSA9IGIgfQogICAgICAgIH0KICAgICAgICBpbmRleCsrCiAgICB9CiAgICByZXR1cm4gYnl0ZXMuY29weU9mKHdyaXRlKS50b1N0cmluZyhDaGFyc2V0cy5VVEZfOCkKfQoKcHJpdmF0ZSBmdW4gU3RyaW5nLnRyaW1NYXRjaGluZ0RhdGFVcmxXcmFwcGVyKCk6IFN0cmluZyB7CiAgICB2YXIgdmFsdWUgPSB0cmltKCkKICAgIHdoaWxlICh2YWx1ZS5pc05vdEVtcHR5KCkgJiYgdmFsdWUuZmlyc3QoKSBpbiBjaGFyQXJyYXlPZignXCcnLCAnIicpKSB7CiAgICAgICAgdmFsdWUgPSB2YWx1ZS5kcm9wKDEpLnRyaW1TdGFydCgpCiAgICB9CiAgICB3aGlsZSAodmFsdWUuaXNOb3RFbXB0eSgpICYmIHZhbHVlLmxhc3QoKSBpbiBjaGFyQXJyYXlPZignXCcnLCAnIicsICcpJywgJzsnKSkgewogICAgICAgIHZhbHVlID0gdmFsdWUuZHJvcExhc3QoMSkudHJpbUVuZCgpCiAgICB9CiAgICByZXR1cm4gdmFsdWUKfQoKcHJpdmF0ZSBmdW4gU3RyaW5nLnBhZEJhc2U2NCgpOiBTdHJpbmcgewogICAgdmFsIHJlbWFpbmRlciA9IGxlbmd0aCAlIDQKICAgIHJldHVybiBpZiAocmVtYWluZGVyID09IDApIHRoaXMgZWxzZSB0aGlzICsgIj0iLnJlcGVhdCg0IC0gcmVtYWluZGVyKQp9Cgpwcml2YXRlIGZ1biBTdHJpbmcuZXN0aW1hdGVkQmFzZTY0Qnl0ZXMoKTogTG9uZyB7CiAgICB2YWwgcGFkZGluZyA9IHRha2VMYXN0V2hpbGUgeyBpdCA9PSAnPScgfS5sZW5ndGguY29lcmNlQXRNb3N0KDIpCiAgICByZXR1cm4gKGxlbmd0aC50b0xvbmcoKSAqIDNMIC8gNEwgLSBwYWRkaW5nKS5jb2VyY2VBdExlYXN0KDBMKQp9Cg==
+package io.legado.app.utils
+
+import android.util.Base64
+
+const val MAX_DATA_URL_BYTES = 32 * 1024 * 1024
+
+fun String.decodeBase64DataUrlBytes(maxBytes: Long = MAX_DATA_URL_BYTES.toLong()): ByteArray? {
+    val clean = trim()
+        .trimMatchingDataUrlWrapper()
+        .replace("&amp;", "&")
+        .replace("&quot;", "\"")
+        .replace("&#39;", "'")
+    val rawPayload = when {
+        clean.startsWith("data:", ignoreCase = true) -> {
+            val commaIndex = clean.indexOf(',')
+            if (commaIndex < 0) return null
+            val meta = clean.substring(0, commaIndex).lowercase()
+            if (!meta.contains(";base64")) return null
+            clean.substring(commaIndex + 1).substringBefore(",{")
+        }
+        clean.startsWith("data64:", ignoreCase = true) -> {
+            clean.substringAfter(':').substringBefore(",{")
+        }
+        else -> return null
+    }
+    val payload = rawPayload
+        .trimMatchingDataUrlWrapper()
+        .let { it.decodePercentEscapesPreservingPlus() }
+        .filterNot { it.isWhitespace() }
+    if (payload.isBlank()) return null
+    if (payload.estimatedBase64Bytes() > maxBytes) return null
+    val paddedPayload = payload.padBase64()
+    fun decode(payload: String): ByteArray? {
+        return runCatching {
+            Base64.decode(payload, Base64.DEFAULT)
+        }.getOrElse {
+            runCatching {
+                Base64.decode(payload, Base64.URL_SAFE)
+            }.getOrNull()
+        }
+    }
+    decode(paddedPayload)?.takeIf { it.size.toLong() <= maxBytes }?.let { return it }
+    val sanitizedPayload = payload
+        .replace(Regex("[^A-Za-z0-9+/=_-]"), "")
+        .padBase64()
+    if (sanitizedPayload.isBlank()) return null
+    if (sanitizedPayload.estimatedBase64Bytes() > maxBytes) return null
+    return decode(sanitizedPayload)?.takeIf { it.size.toLong() <= maxBytes }
+}
+
+fun String.estimateBase64DataUrlBytes(): Long? {
+    val clean = trim().trimMatchingDataUrlWrapper()
+    val payload = when {
+        clean.startsWith("data:", ignoreCase = true) -> {
+            val commaIndex = clean.indexOf(',')
+            if (commaIndex < 0 || !clean.substring(0, commaIndex).contains(";base64", true)) return null
+            clean.substring(commaIndex + 1).substringBefore(",{")
+        }
+        clean.startsWith("data64:", ignoreCase = true) -> clean.substringAfter(':').substringBefore(",{")
+        else -> return null
+    }.filterNot { it.isWhitespace() }
+    if (payload.isBlank()) return null
+    return payload.estimatedBase64Bytes()
+}
+
+private fun String.decodePercentEscapesPreservingPlus(): String {
+    if (!contains('%')) return this
+    val bytes = ByteArray(length)
+    var write = 0
+    var index = 0
+    while (index < length) {
+        val ch = this[index]
+        if (ch == '%' && index + 2 < length) {
+            val hi = this[index + 1].digitToIntOrNull(16)
+            val lo = this[index + 2].digitToIntOrNull(16)
+            if (hi != null && lo != null) {
+                bytes[write++] = ((hi shl 4) or lo).toByte()
+                index += 3
+                continue
+            }
+        }
+        if (ch.code <= 0x7F) {
+            bytes[write++] = ch.code.toByte()
+        } else {
+            val encoded = ch.toString().toByteArray(Charsets.UTF_8)
+            encoded.forEach { b -> bytes[write++] = b }
+        }
+        index++
+    }
+    return bytes.copyOf(write).toString(Charsets.UTF_8)
+}
+
+private fun String.trimMatchingDataUrlWrapper(): String {
+    var value = trim()
+    while (value.isNotEmpty() && value.first() in charArrayOf('\'', '"')) {
+        value = value.drop(1).trimStart()
+    }
+    while (value.isNotEmpty() && value.last() in charArrayOf('\'', '"', ')', ';')) {
+        value = value.dropLast(1).trimEnd()
+    }
+    return value
+}
+
+private fun String.padBase64(): String {
+    val remainder = length % 4
+    return if (remainder == 0) this else this + "=".repeat(4 - remainder)
+}
+
+private fun String.estimatedBase64Bytes(): Long {
+    val padding = takeLastWhile { it == '=' }.length.coerceAtMost(2)
+    return (length.toLong() * 3L / 4L - padding).coerceAtLeast(0L)
+}

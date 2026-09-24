@@ -1,1 +1,10 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLmNhbnZhc3JlY29yZGVyLnBvb2xzCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QaWN0dXJlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLm9iamVjdHBvb2wuQmFzZU9iamVjdFBvb2wKCmNsYXNzIFBpY3R1cmVQb29sIDogQmFzZU9iamVjdFBvb2w8UGljdHVyZT4oNjQpIHsKCiAgICBvdmVycmlkZSBmdW4gY3JlYXRlKCk6IFBpY3R1cmUgPSBQaWN0dXJlKCkKCn0K
+package io.legado.app.utils.canvasrecorder.pools
+
+import android.graphics.Picture
+import io.legado.app.utils.objectpool.BaseObjectPool
+
+class PicturePool : BaseObjectPool<Picture>(64) {
+
+    override fun create(): Picture = Picture()
+
+}

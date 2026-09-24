@@ -1,1 +1,25 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC52aWV3LkNob3Jlb2dyYXBoZXIKCmNsYXNzIFN5bmNlZFJlbmRlcmVyKHZhbCBkb0ZyYW1lOiAoZnJhbWVUaW1lOiBEb3VibGUpIC0+IFVuaXQpIHsKCiAgICBwcml2YXRlIHZhciBjYWxsYmFjazogKExvbmcpIC0+IFVuaXQgPSB7fQoKICAgIGZ1biBzdGFydCgpIHsKICAgICAgICB2YXIgY3VyclRpbWUgPSBTeXN0ZW0ubmFub1RpbWUoKSAvIDEwMDAwMDAuMAogICAgICAgIGNhbGxiYWNrID0gewogICAgICAgICAgICB2YWwgY3VyclRpbWVNcyA9IGl0IC8gMTAwMDAwMC4wCiAgICAgICAgICAgIHZhbCBmcmFtZVRpbWUgPSBjdXJyVGltZU1zIC0gY3VyclRpbWUKICAgICAgICAgICAgY3VyclRpbWUgPSBjdXJyVGltZU1zCiAgICAgICAgICAgIGRvRnJhbWUoZnJhbWVUaW1lKQogICAgICAgICAgICBDaG9yZW9ncmFwaGVyLmdldEluc3RhbmNlKCkucG9zdEZyYW1lQ2FsbGJhY2soY2FsbGJhY2spCiAgICAgICAgfQogICAgICAgIENob3Jlb2dyYXBoZXIuZ2V0SW5zdGFuY2UoKS5wb3N0RnJhbWVDYWxsYmFjayhjYWxsYmFjaykKICAgIH0KCiAgICBmdW4gc3RvcCgpIHsKICAgICAgICBDaG9yZW9ncmFwaGVyLmdldEluc3RhbmNlKCkucmVtb3ZlRnJhbWVDYWxsYmFjayhjYWxsYmFjaykKICAgICAgICBjYWxsYmFjayA9IHt9CiAgICB9Cn0K
+package io.legado.app.utils
+
+import android.view.Choreographer
+
+class SyncedRenderer(val doFrame: (frameTime: Double) -> Unit) {
+
+    private var callback: (Long) -> Unit = {}
+
+    fun start() {
+        var currTime = System.nanoTime() / 1000000.0
+        callback = {
+            val currTimeMs = it / 1000000.0
+            val frameTime = currTimeMs - currTime
+            currTime = currTimeMs
+            doFrame(frameTime)
+            Choreographer.getInstance().postFrameCallback(callback)
+        }
+        Choreographer.getInstance().postFrameCallback(callback)
+    }
+
+    fun stop() {
+        Choreographer.getInstance().removeFrameCallback(callback)
+        callback = {}
+    }
+}

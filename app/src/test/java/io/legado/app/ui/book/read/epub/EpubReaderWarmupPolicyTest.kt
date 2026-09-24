@@ -1,1 +1,28 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC4qCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlJlYWRlcldhcm11cFBvbGljeVRlc3QgewogICAgQFRlc3QgZnVuIGBjdXJyZW50IHN1cmZhY2UgZ2V0cyBhIGhlYWQgc3RhcnQgYnV0IGEgZmFpbGVkIGNhcHR1cmUgY2Fubm90IHN0YXJ2ZSByZW5kZXJpbmdgKCkgewogICAgICAgIGFzc2VydEZhbHNlKEVwdWJSZWFkZXJXYXJtdXBQb2xpY3kuY2FuU3RhcnRGcmFtZUxheW91dChmYWxzZSwgMCwgZmFsc2UpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJSZWFkZXJXYXJtdXBQb2xpY3kuY2FuU3RhcnRGcmFtZUxheW91dChmYWxzZSwgMTc5LCBmYWxzZSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViUmVhZGVyV2FybXVwUG9saWN5LmNhblN0YXJ0RnJhbWVMYXlvdXQoZmFsc2UsIDE4MCwgZmFsc2UpKQogICAgICAgIGFzc2VydFRydWUoRXB1YlJlYWRlcldhcm11cFBvbGljeS5jYW5TdGFydEZyYW1lTGF5b3V0KHRydWUsIDEwLCBmYWxzZSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBjaGFwdGVyIGFuZCBwYWdlIGNvbGQgbGF5b3V0cyBzaGFyZSBvbmUgYnVkZ2V0YCgpIHsKICAgICAgICBhc3NlcnRGYWxzZShFcHViUmVhZGVyV2FybXVwUG9saWN5LmNhblN0YXJ0RnJhbWVMYXlvdXQodHJ1ZSwgNTAwMCwgdHJ1ZSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YlJlYWRlcldhcm11cFBvbGljeS5jYW5TdGFydENoYXB0ZXJMYXlvdXQodHJ1ZSwgNTAwMCwgdHJ1ZSwgdHJ1ZSwgdHJ1ZSwgdHJ1ZSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViUmVhZGVyV2FybXVwUG9saWN5LmNhblN0YXJ0RnJhbWVMYXlvdXQodHJ1ZSwgNTAwMCwgZmFsc2UpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgbmVhciBmcmFtZXMgdGFrZSBwcmlvcml0eSB3aGlsZSBhIGJvdW5kYXJ5IGNoYXB0ZXIgYW5kIHRpbWVvdXQgY2FuIG1ha2UgcHJvZ3Jlc3NgKCkgewogICAgICAgIGFzc2VydEZhbHNlKEVwdWJSZWFkZXJXYXJtdXBQb2xpY3kuY2FuU3RhcnRDaGFwdGVyTGF5b3V0KHRydWUsIDEwMCwgZmFsc2UsIGZhbHNlLCBmYWxzZSwgdHJ1ZSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViUmVhZGVyV2FybXVwUG9saWN5LmNhblN0YXJ0Q2hhcHRlckxheW91dCh0cnVlLCAxMDAsIGZhbHNlLCB0cnVlLCBmYWxzZSwgdHJ1ZSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViUmVhZGVyV2FybXVwUG9saWN5LmNhblN0YXJ0Q2hhcHRlckxheW91dCh0cnVlLCAxMDAsIGZhbHNlLCBmYWxzZSwgdHJ1ZSwgdHJ1ZSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YlJlYWRlcldhcm11cFBvbGljeS5jYW5TdGFydENoYXB0ZXJMYXlvdXQoZmFsc2UsIDEwMCwgZmFsc2UsIGZhbHNlLCB0cnVlLCB0cnVlKSkKICAgICAgICBhc3NlcnRUcnVlKEVwdWJSZWFkZXJXYXJtdXBQb2xpY3kuY2FuU3RhcnRDaGFwdGVyTGF5b3V0KGZhbHNlLCAxMjAwLCBmYWxzZSwgZmFsc2UsIGZhbHNlLCB0cnVlKSkKICAgICAgICBhc3NlcnRUcnVlKEVwdWJSZWFkZXJXYXJtdXBQb2xpY3kuY2FuU3RhcnRDaGFwdGVyTGF5b3V0KGZhbHNlLCAwLCBmYWxzZSwgZmFsc2UsIGZhbHNlLCBmYWxzZSkpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.*
+import org.junit.Test
+
+class EpubReaderWarmupPolicyTest {
+    @Test fun `current surface gets a head start but a failed capture cannot starve rendering`() {
+        assertFalse(EpubReaderWarmupPolicy.canStartFrameLayout(false, 0, false))
+        assertFalse(EpubReaderWarmupPolicy.canStartFrameLayout(false, 179, false))
+        assertTrue(EpubReaderWarmupPolicy.canStartFrameLayout(false, 180, false))
+        assertTrue(EpubReaderWarmupPolicy.canStartFrameLayout(true, 10, false))
+    }
+
+    @Test fun `chapter and page cold layouts share one budget`() {
+        assertFalse(EpubReaderWarmupPolicy.canStartFrameLayout(true, 5000, true))
+        assertFalse(EpubReaderWarmupPolicy.canStartChapterLayout(true, 5000, true, true, true, true))
+        assertTrue(EpubReaderWarmupPolicy.canStartFrameLayout(true, 5000, false))
+    }
+
+    @Test fun `near frames take priority while a boundary chapter and timeout can make progress`() {
+        assertFalse(EpubReaderWarmupPolicy.canStartChapterLayout(true, 100, false, false, false, true))
+        assertTrue(EpubReaderWarmupPolicy.canStartChapterLayout(true, 100, false, true, false, true))
+        assertTrue(EpubReaderWarmupPolicy.canStartChapterLayout(true, 100, false, false, true, true))
+        assertFalse(EpubReaderWarmupPolicy.canStartChapterLayout(false, 100, false, false, true, true))
+        assertTrue(EpubReaderWarmupPolicy.canStartChapterLayout(false, 1200, false, false, false, true))
+        assertTrue(EpubReaderWarmupPolicy.canStartChapterLayout(false, 0, false, false, false, false))
+    }
+}

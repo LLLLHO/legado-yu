@@ -1,1 +1,115 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wcmVmcwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucmVzLlR5cGVkQXJyYXkKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkltYWdlVmlldwppbXBvcnQgYW5kcm9pZC53aWRnZXQuU2Vla0JhcgppbXBvcnQgYW5kcm9pZC53aWRnZXQuVGV4dFZpZXcKaW1wb3J0IGFuZHJvaWR4LmNvcmUudmlldy5pc0dvbmUKaW1wb3J0IGFuZHJvaWR4LnByZWZlcmVuY2UuUHJlZmVyZW5jZQppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlVmlld0hvbGRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hcHBseVVpVGl0bGVUeXBlZmFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUucHJpbWFyeVRleHRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuc2Vjb25kYXJ5VGV4dENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS50aXRsZVRleHRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudWlUeXBlZmFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wcm9ncmVzc0FkZAoKY2xhc3MgU2Vla0JhclByZWZlcmVuY2UoY29udGV4dDogQ29udGV4dCwgYXR0cnM6IEF0dHJpYnV0ZVNldCkgOiBQcmVmZXJlbmNlKGNvbnRleHQsIGF0dHJzKSB7CiAgICB2YXIgbWluVmFsdWUgPSAwCiAgICAgICAgcHJpdmF0ZSBzZXQKICAgIHZhciBtYXhWYWx1ZSA9IDEwMDAKICAgICAgICBwcml2YXRlIHNldAoKICAgIHByaXZhdGUgdmFyIG1TZWVrQmFyOiBTZWVrQmFyPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIG1WYWx1ZVRleHQ6IFRleHRWaWV3PyA9IG51bGwKCiAgICBwcml2YXRlIHZhciBzZWVrUGx1czogSW1hZ2VWaWV3PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHNlZWtSZWR1Y2U6IEltYWdlVmlldz8gPSBudWxsCgogICAgdmFyIHZhbHVlOiBJbnQgPSAwCiAgICAgICAgc2V0KHZhbHVlKSB7CiAgICAgICAgICAgIGZpZWxkID0gdmFsdWUuY29lcmNlSW4obWluVmFsdWUsIG1heFZhbHVlKQogICAgICAgICAgICBwZXJzaXN0SW50KGZpZWxkKQogICAgICAgICAgICBtU2Vla0Jhcj8ucHJvZ3Jlc3MgPSBmaWVsZAogICAgICAgICAgICBtVmFsdWVUZXh0Py50ZXh0ID0gZmllbGQudG9TdHJpbmcoKQogICAgICAgIH0KCiAgICBpbml0IHsKICAgICAgICBsYXlvdXRSZXNvdXJjZSA9IFIubGF5b3V0LnZpZXdfcHJlZmVyZW5jZV9zZWVrYmFyCiAgICAgICAgdmFsIGEgPSBjb250ZXh0Lm9idGFpblN0eWxlZEF0dHJpYnV0ZXMoYXR0cnMsIFIuc3R5bGVhYmxlLk51bWJlclBpY2tlclByZWZlcmVuY2UpCiAgICAgICAgbWluVmFsdWUgPSBhLmdldEludChSLnN0eWxlYWJsZS5OdW1iZXJQaWNrZXJQcmVmZXJlbmNlX01pblZhbHVlLCBtaW5WYWx1ZSkKICAgICAgICBtYXhWYWx1ZSA9IGEuZ2V0SW50KFIuc3R5bGVhYmxlLk51bWJlclBpY2tlclByZWZlcmVuY2VfTWF4VmFsdWUsIG1heFZhbHVlKQogICAgICAgIGEucmVjeWNsZSgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQmluZFZpZXdIb2xkZXIoaG9sZGVyOiBQcmVmZXJlbmNlVmlld0hvbGRlcikgewogICAgICAgIHN1cGVyLm9uQmluZFZpZXdIb2xkZXIoaG9sZGVyKQogICAgICAgIG1TZWVrQmFyID0gaG9sZGVyLmZpbmRWaWV3QnlJZChSLmlkLnNlZWtfYmFyKSBhcz8gU2Vla0JhcgogICAgICAgIG1WYWx1ZVRleHQgPSBob2xkZXIuZmluZFZpZXdCeUlkKFIuaWQudHZfc2Vla192YWx1ZSkgYXM/IFRleHRWaWV3CiAgICAgICAgc2Vla1BsdXMgPSBob2xkZXIuZmluZFZpZXdCeUlkKFIuaWQuaXZfc2Vla19wbHVzKSBhcz8gSW1hZ2VWaWV3CiAgICAgICAgc2Vla1JlZHVjZSA9IGhvbGRlci5maW5kVmlld0J5SWQoUi5pZC5pdl9zZWVrX3JlZHVjZSkgYXM/IEltYWdlVmlldwogICAgICAgIHZhbCB0aXRsZVZpZXcgPSBob2xkZXIuZmluZFZpZXdCeUlkKFIuaWQucHJlZmVyZW5jZV90aXRsZSkgYXM/IFRleHRWaWV3CiAgICAgICAgdmFsIHN1bW1hcnlWaWV3ID0gaG9sZGVyLmZpbmRWaWV3QnlJZChSLmlkLnByZWZlcmVuY2VfZGVzYykgYXM/IFRleHRWaWV3CiAgICAgICAgdGl0bGVWaWV3Py50ZXh0ID0gdGl0bGUKICAgICAgICBzdW1tYXJ5Vmlldz8udGV4dCA9IHN1bW1hcnkKICAgICAgICBzdW1tYXJ5Vmlldz8uaXNHb25lID0gc3VtbWFyeS5pc051bGxPckVtcHR5KCkKICAgICAgICBpZiAoIWhvbGRlci5pdGVtVmlldy5pc0luRWRpdE1vZGUpIHsKICAgICAgICAgICAgdmFsIHByaW1hcnlUZXh0ID0gY29udGV4dC5wcmltYXJ5VGV4dENvbG9yCiAgICAgICAgICAgIHZhbCBzZWNvbmRhcnlUZXh0ID0gY29udGV4dC5zZWNvbmRhcnlUZXh0Q29sb3IKICAgICAgICAgICAgdGl0bGVWaWV3Py5hcHBseVVpVGl0bGVUeXBlZmFjZShjb250ZXh0KQogICAgICAgICAgICB0aXRsZVZpZXc/LnNldFRleHRDb2xvcihjb250ZXh0LnRpdGxlVGV4dENvbG9yKQogICAgICAgICAgICBzdW1tYXJ5Vmlldz8udHlwZWZhY2UgPSBjb250ZXh0LnVpVHlwZWZhY2UoKQogICAgICAgICAgICBzdW1tYXJ5Vmlldz8uc2V0VGV4dENvbG9yKHNlY29uZGFyeVRleHQpCiAgICAgICAgICAgIG1WYWx1ZVRleHQ/LnR5cGVmYWNlID0gY29udGV4dC51aVR5cGVmYWNlKCkKICAgICAgICAgICAgbVZhbHVlVGV4dD8uc2V0VGV4dENvbG9yKHByaW1hcnlUZXh0KQogICAgICAgICAgICBzZWVrUGx1cz8uc2V0Q29sb3JGaWx0ZXIocHJpbWFyeVRleHQpCiAgICAgICAgICAgIHNlZWtSZWR1Y2U/LnNldENvbG9yRmlsdGVyKHByaW1hcnlUZXh0KQogICAgICAgIH0KICAgICAgICBtU2Vla0Jhcj8uYXBwbHkgewogICAgICAgICAgICBtYXggPSBtYXhWYWx1ZSAtIG1pblZhbHVlCiAgICAgICAgICAgIHByb2dyZXNzID0gdmFsdWUgLSBtaW5WYWx1ZQoKICAgICAgICAgICAgc2V0T25TZWVrQmFyQ2hhbmdlTGlzdGVuZXIob2JqZWN0IDogU2Vla0Jhci5PblNlZWtCYXJDaGFuZ2VMaXN0ZW5lciB7CiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25Qcm9ncmVzc0NoYW5nZWQoc2Vla0JhcjogU2Vla0JhciwgcHJvZ3Jlc3M6IEludCwgZnJvbVVzZXI6IEJvb2xlYW4pIHsKICAgICAgICAgICAgICAgICAgICB2YWwgbmV3VmFsdWUgPSBwcm9ncmVzcyArIG1pblZhbHVlCiAgICAgICAgICAgICAgICAgICAgbVZhbHVlVGV4dD8udGV4dCA9IG5ld1ZhbHVlLnRvU3RyaW5nKCkKICAgICAgICAgICAgICAgICAgICBpZiAoZnJvbVVzZXIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBuZXdWYWx1ZQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25TdGFydFRyYWNraW5nVG91Y2goc2Vla0JhcjogU2Vla0Jhcikge30KCiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25TdG9wVHJhY2tpbmdUb3VjaChzZWVrQmFyOiBTZWVrQmFyKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIG5ld1ZhbHVlID0gc2Vla0Jhci5wcm9ncmVzcyArIG1pblZhbHVlCiAgICAgICAgICAgICAgICAgICAgaWYgKGNhbGxDaGFuZ2VMaXN0ZW5lcihuZXdWYWx1ZSkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBuZXdWYWx1ZQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSkKICAgICAgICB9CiAgICAgICAgbVZhbHVlVGV4dD8udGV4dCA9IHZhbHVlLnRvU3RyaW5nKCkKICAgICAgICBzZWVrUGx1cz8uc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgbVNlZWtCYXI/LnByb2dyZXNzQWRkKDEpCiAgICAgICAgICAgIHZhbHVlKysKICAgICAgICB9CiAgICAgICAgc2Vla1JlZHVjZT8uc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgbVNlZWtCYXI/LnByb2dyZXNzQWRkKC0xKQogICAgICAgICAgICB2YWx1ZS0tCiAgICAgICAgfQogICAgICAgIFByZWZlcmVuY2VJdGVtU3R5bGUuYXBwbHkodGhpcywgaG9sZGVyKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkdldERlZmF1bHRWYWx1ZShhOiBUeXBlZEFycmF5LCBpbmRleDogSW50KTogQW55IHsKICAgICAgICByZXR1cm4gYS5nZXRJbnQoaW5kZXgsIDUwMCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TZXRJbml0aWFsVmFsdWUoZGVmYXVsdFZhbHVlOiBBbnk/KSB7CiAgICAgICAgdmFsdWUgPSBnZXRQZXJzaXN0ZWRJbnQoKGRlZmF1bHRWYWx1ZSBhcz8gSW50KSA/OiAwKQogICAgfQoKCn0K
+package io.legado.app.lib.prefs
+
+import android.content.Context
+import android.content.res.TypedArray
+import android.util.AttributeSet
+import android.widget.ImageView
+import android.widget.SeekBar
+import android.widget.TextView
+import androidx.core.view.isGone
+import androidx.preference.Preference
+import androidx.preference.PreferenceViewHolder
+import io.legado.app.R
+import io.legado.app.lib.theme.applyUiTitleTypeface
+import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.lib.theme.secondaryTextColor
+import io.legado.app.lib.theme.titleTextColor
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.utils.progressAdd
+
+class SeekBarPreference(context: Context, attrs: AttributeSet) : Preference(context, attrs) {
+    var minValue = 0
+        private set
+    var maxValue = 1000
+        private set
+
+    private var mSeekBar: SeekBar? = null
+    private var mValueText: TextView? = null
+
+    private var seekPlus: ImageView? = null
+    private var seekReduce: ImageView? = null
+
+    var value: Int = 0
+        set(value) {
+            field = value.coerceIn(minValue, maxValue)
+            persistInt(field)
+            mSeekBar?.progress = field
+            mValueText?.text = field.toString()
+        }
+
+    init {
+        layoutResource = R.layout.view_preference_seekbar
+        val a = context.obtainStyledAttributes(attrs, R.styleable.NumberPickerPreference)
+        minValue = a.getInt(R.styleable.NumberPickerPreference_MinValue, minValue)
+        maxValue = a.getInt(R.styleable.NumberPickerPreference_MaxValue, maxValue)
+        a.recycle()
+    }
+
+    override fun onBindViewHolder(holder: PreferenceViewHolder) {
+        super.onBindViewHolder(holder)
+        mSeekBar = holder.findViewById(R.id.seek_bar) as? SeekBar
+        mValueText = holder.findViewById(R.id.tv_seek_value) as? TextView
+        seekPlus = holder.findViewById(R.id.iv_seek_plus) as? ImageView
+        seekReduce = holder.findViewById(R.id.iv_seek_reduce) as? ImageView
+        val titleView = holder.findViewById(R.id.preference_title) as? TextView
+        val summaryView = holder.findViewById(R.id.preference_desc) as? TextView
+        titleView?.text = title
+        summaryView?.text = summary
+        summaryView?.isGone = summary.isNullOrEmpty()
+        if (!holder.itemView.isInEditMode) {
+            val primaryText = context.primaryTextColor
+            val secondaryText = context.secondaryTextColor
+            titleView?.applyUiTitleTypeface(context)
+            titleView?.setTextColor(context.titleTextColor)
+            summaryView?.typeface = context.uiTypeface()
+            summaryView?.setTextColor(secondaryText)
+            mValueText?.typeface = context.uiTypeface()
+            mValueText?.setTextColor(primaryText)
+            seekPlus?.setColorFilter(primaryText)
+            seekReduce?.setColorFilter(primaryText)
+        }
+        mSeekBar?.apply {
+            max = maxValue - minValue
+            progress = value - minValue
+
+            setOnSeekBarChangeListener(object : SeekBar.OnSeekBarChangeListener {
+                override fun onProgressChanged(seekBar: SeekBar, progress: Int, fromUser: Boolean) {
+                    val newValue = progress + minValue
+                    mValueText?.text = newValue.toString()
+                    if (fromUser) {
+                        value = newValue
+                    }
+                }
+
+                override fun onStartTrackingTouch(seekBar: SeekBar) {}
+
+                override fun onStopTrackingTouch(seekBar: SeekBar) {
+                    val newValue = seekBar.progress + minValue
+                    if (callChangeListener(newValue)) {
+                        value = newValue
+                    }
+                }
+            })
+        }
+        mValueText?.text = value.toString()
+        seekPlus?.setOnClickListener {
+            mSeekBar?.progressAdd(1)
+            value++
+        }
+        seekReduce?.setOnClickListener {
+            mSeekBar?.progressAdd(-1)
+            value--
+        }
+        PreferenceItemStyle.apply(this, holder)
+    }
+
+    override fun onGetDefaultValue(a: TypedArray, index: Int): Any {
+        return a.getInt(index, 500)
+    }
+
+    override fun onSetInitialValue(defaultValue: Any?) {
+        value = getPersistedInt((defaultValue as? Int) ?: 0)
+    }
+
+
+}

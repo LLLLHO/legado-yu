@@ -1,1 +1,22 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkVudGl0eQppbXBvcnQgYW5kcm9pZHgucm9vbS5Gb3JlaWduS2V5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CgpARW50aXR5KAogICAgdGFibGVOYW1lID0gInBhcmFncmFwaF9ydWxlX3ZhcnMiLAogICAgcHJpbWFyeUtleXMgPSBbInJ1bGVJZCIsICJuYW1lIl0sCiAgICBmb3JlaWduS2V5cyA9IFtGb3JlaWduS2V5KAogICAgICAgIGVudGl0eSA9IFBhcmFncmFwaFJ1bGU6OmNsYXNzLAogICAgICAgIHBhcmVudENvbHVtbnMgPSBbImlkIl0sCiAgICAgICAgY2hpbGRDb2x1bW5zID0gWyJydWxlSWQiXSwKICAgICAgICBvbkRlbGV0ZSA9IEZvcmVpZ25LZXkuQ0FTQ0FERQogICAgKV0sCiAgICBpbmRpY2VzID0gW0luZGV4KHZhbHVlID0gWyJydWxlSWQiXSldCikKZGF0YSBjbGFzcyBQYXJhZ3JhcGhSdWxlVmFyKAogICAgdmFyIHJ1bGVJZDogTG9uZywKICAgIHZhciBuYW1lOiBTdHJpbmcsCiAgICB2YXIgdmFsdWU6IFN0cmluZwopCg==
+package io.legado.app.data.entities
+
+import androidx.room.Entity
+import androidx.room.ForeignKey
+import androidx.room.Index
+
+@Entity(
+    tableName = "paragraph_rule_vars",
+    primaryKeys = ["ruleId", "name"],
+    foreignKeys = [ForeignKey(
+        entity = ParagraphRule::class,
+        parentColumns = ["id"],
+        childColumns = ["ruleId"],
+        onDelete = ForeignKey.CASCADE
+    )],
+    indices = [Index(value = ["ruleId"])]
+)
+data class ParagraphRuleVar(
+    var ruleId: Long,
+    var name: String,
+    var value: String
+)

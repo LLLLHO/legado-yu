@@ -1,1 +1,9 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNlbGVjdG9yIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+CiAgICA8aXRlbT4KICAgICAgICA8c2hhcGUgYW5kcm9pZDpzaGFwZT0icmVjdGFuZ2xlIj4KICAgICAgICAgICAgPGNvcm5lcnMgYW5kcm9pZDpyYWRpdXM9IkBkaW1lbi91aV9hY3Rpb25fcmFkaXVzIiAvPgogICAgICAgICAgICA8c29saWQgYW5kcm9pZDpjb2xvcj0iQGFuZHJvaWQ6Y29sb3IvdHJhbnNwYXJlbnQiIC8+CiAgICAgICAgPC9zaGFwZT4KICAgIDwvaXRlbT4KPC9zZWxlY3Rvcj4K
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/ui_action_radius" />
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+</selector>

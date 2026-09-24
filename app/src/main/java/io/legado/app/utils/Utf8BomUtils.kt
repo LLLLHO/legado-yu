@@ -1,1 +1,38 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgpAU3VwcHJlc3MoInVudXNlZCIpCm9iamVjdCBVdGY4Qm9tVXRpbHMgewogICAgcHJpdmF0ZSB2YWwgVVRGOF9CT01fQllURVMgPSBieXRlQXJyYXlPZigweEVGLnRvQnl0ZSgpLCAweEJCLnRvQnl0ZSgpLCAweEJGLnRvQnl0ZSgpKQoKICAgIGZ1biByZW1vdmVVVEY4Qk9NKHhtbFRleHQ6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGJ5dGVzID0geG1sVGV4dC50b0J5dGVBcnJheSgpCiAgICAgICAgdmFsIGNvbnRhaW5zQk9NID0gKGJ5dGVzLnNpemUgPiAzCiAgICAgICAgICAgICAgICAmJiBieXRlc1swXSA9PSBVVEY4X0JPTV9CWVRFU1swXQogICAgICAgICAgICAgICAgJiYgYnl0ZXNbMV0gPT0gVVRGOF9CT01fQllURVNbMV0KICAgICAgICAgICAgICAgICYmIGJ5dGVzWzJdID09IFVURjhfQk9NX0JZVEVTWzJdKQogICAgICAgIGlmIChjb250YWluc0JPTSkgewogICAgICAgICAgICByZXR1cm4gU3RyaW5nKGJ5dGVzLCAzLCBieXRlcy5zaXplIC0gMykKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHhtbFRleHQKICAgIH0KCiAgICBmdW4gcmVtb3ZlVVRGOEJPTShieXRlczogQnl0ZUFycmF5KTogQnl0ZUFycmF5IHsKICAgICAgICB2YWwgY29udGFpbnNCT00gPSAoYnl0ZXMuc2l6ZSA+IDMKICAgICAgICAgICAgICAgICYmIGJ5dGVzWzBdID09IFVURjhfQk9NX0JZVEVTWzBdCiAgICAgICAgICAgICAgICAmJiBieXRlc1sxXSA9PSBVVEY4X0JPTV9CWVRFU1sxXQogICAgICAgICAgICAgICAgJiYgYnl0ZXNbMl0gPT0gVVRGOF9CT01fQllURVNbMl0pCiAgICAgICAgaWYgKGNvbnRhaW5zQk9NKSB7CiAgICAgICAgICAgIHZhbCBjb3B5ID0gQnl0ZUFycmF5KGJ5dGVzLnNpemUgLSAzKQogICAgICAgICAgICBTeXN0ZW0uYXJyYXljb3B5KGJ5dGVzLCAzLCBjb3B5LCAwLCBieXRlcy5zaXplIC0gMykKICAgICAgICAgICAgcmV0dXJuIGNvcHkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGJ5dGVzCiAgICB9CgogICAgZnVuIGhhc0JvbShieXRlczogQnl0ZUFycmF5KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIChieXRlcy5zaXplID4gMwogICAgICAgICAgICAgICAgJiYgYnl0ZXNbMF0gPT0gVVRGOF9CT01fQllURVNbMF0KICAgICAgICAgICAgICAgICYmIGJ5dGVzWzFdID09IFVURjhfQk9NX0JZVEVTWzFdCiAgICAgICAgICAgICAgICAmJiBieXRlc1syXSA9PSBVVEY4X0JPTV9CWVRFU1syXSkKICAgIH0KfQ==
+package io.legado.app.utils
+
+@Suppress("unused")
+object Utf8BomUtils {
+    private val UTF8_BOM_BYTES = byteArrayOf(0xEF.toByte(), 0xBB.toByte(), 0xBF.toByte())
+
+    fun removeUTF8BOM(xmlText: String): String {
+        val bytes = xmlText.toByteArray()
+        val containsBOM = (bytes.size > 3
+                && bytes[0] == UTF8_BOM_BYTES[0]
+                && bytes[1] == UTF8_BOM_BYTES[1]
+                && bytes[2] == UTF8_BOM_BYTES[2])
+        if (containsBOM) {
+            return String(bytes, 3, bytes.size - 3)
+        }
+        return xmlText
+    }
+
+    fun removeUTF8BOM(bytes: ByteArray): ByteArray {
+        val containsBOM = (bytes.size > 3
+                && bytes[0] == UTF8_BOM_BYTES[0]
+                && bytes[1] == UTF8_BOM_BYTES[1]
+                && bytes[2] == UTF8_BOM_BYTES[2])
+        if (containsBOM) {
+            val copy = ByteArray(bytes.size - 3)
+            System.arraycopy(bytes, 3, copy, 0, bytes.size - 3)
+            return copy
+        }
+        return bytes
+    }
+
+    fun hasBom(bytes: ByteArray): Boolean {
+        return (bytes.size > 3
+                && bytes[0] == UTF8_BOM_BYTES[0]
+                && bytes[1] == UTF8_BOM_BYTES[1]
+                && bytes[2] == UTF8_BOM_BYTES[2])
+    }
+}

@@ -1,1 +1,56 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFJlYWRlclRleHRBbmNob3JUZXN0IHsKICAgIEBUZXN0IGZ1biBgYW5jaG9yIHN1cnZpdmVzIG5hdGl2ZSBpbmRlbnRhdGlvbiBhbmQgbGluZSBicmVhayBkaWZmZXJlbmNlc2AoKSB7CiAgICAgICAgdmFsIHNvdXJjZSA9ICLnq6DoioLmoIfpophcbuOAgOOAgOa4heaZqOmYs+WFieiQveWcqOeql+WPsOS4iuOAglxu44CA44CA5LiL5LiA5q615paH5a2X57un57ut6K6y6L+w5peF6YCU55qE5pWF5LqL44CCIgogICAgICAgIHZhbCB0YXJnZXQgPSAi56ug6IqC5qCH6aKYXG7muIXmmajpmLPlhYnokL3lnKjnqpflj7DkuIrjgIJcbuS4i+S4gOauteaWh+Wtl+e7p+e7reiusui/sOaXhemAlOeahOaVheS6i+OAglxuIgogICAgICAgIHZhbCBvZmZzZXQgPSBzb3VyY2UuaW5kZXhPZigi6JC95ZyoIikKICAgICAgICBhc3NlcnRFcXVhbHModGFyZ2V0LmluZGV4T2YoIuiQveWcqCIpLCBSZWFkZXJUZXh0QW5jaG9yLmNhcHR1cmUoc291cmNlLCBvZmZzZXQpLmxvY2F0ZSh0YXJnZXQsIG9mZnNldCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGByZW1vdmVkIHJ1bGUgb3V0cHV0IGRvZXMgbm90IGd1ZXNzIGFuIHVucmVsYXRlZCBwYXJhZ3JhcGhgKCkgewogICAgICAgIGFzc2VydE51bGwoUmVhZGVyVGV4dEFuY2hvci5jYXB0dXJlKCJBIGdlbmVyYXRlZCBidWJibGUgd2l0aCBzdWJzdGl0dXRlZCB0ZXh0IiwgMTApCiAgICAgICAgICAgIC5sb2NhdGUoIk9yaWdpbmFsIGNoYXB0ZXIgd2l0aCBkaWZmZXJlbnQgd29yZHMiLCAxMCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBuZWFyZXN0IGR1cGxpY2F0ZSB3aW5zIGluY2x1ZGluZyBvdmVybGFwcGluZyBvY2N1cnJlbmNlc2AoKSB7CiAgICAgICAgdmFsIGFuY2hvciA9IFJlYWRlclRleHRBbmNob3IoImFhYSIsIDEpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDMsIGFuY2hvci5sb2NhdGUoImFhYWFhYSIsIDMpKQogICAgICAgIGFzc2VydEVxdWFscygxMSwgUmVhZGVyVGV4dEFuY2hvcigicmVwZWF0IiwgMikubG9jYXRlKCJyZXBlYXQgLyByZXBlYXQiLCAxMSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBlbmQgb2YgdGV4dCBhbmQgc3VwcGxlbWVudGFyeSB1bmljb2RlIHByZXNlcnZlIHV0ZjE2IG9mZnNldHNgKCkgewogICAgICAgIHZhbCB0ZXh0ID0gIuaXpeWHuvCfjIXvvIzml4XnqIvnu6fnu63jgIIiCiAgICAgICAgYXNzZXJ0RXF1YWxzKHRleHQubGVuZ3RoLCBSZWFkZXJUZXh0QW5jaG9yLmNhcHR1cmUodGV4dCwgdGV4dC5sZW5ndGgpLmxvY2F0ZSh0ZXh0LCB0ZXh0Lmxlbmd0aCkpCiAgICAgICAgdmFsIG9mZnNldCA9IHRleHQuaW5kZXhPZigi5peFIikKICAgICAgICBhc3NlcnRFcXVhbHMob2Zmc2V0LCBSZWFkZXJUZXh0QW5jaG9yLmNhcHR1cmUodGV4dCwgb2Zmc2V0KS5sb2NhdGUodGV4dCwgb2Zmc2V0KSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGVtcHR5IGFuZCB3aGl0ZXNwYWNlIG9ubHkgY3VlcyBoYXZlIG5vIG1hdGNoYCgpIHsKICAgICAgICBhc3NlcnROdWxsKFJlYWRlclRleHRBbmNob3IuY2FwdHVyZSgiIiwgMTAwKS5sb2NhdGUoIiIsIDApKQogICAgICAgIGFzc2VydE51bGwoUmVhZGVyVGV4dEFuY2hvci5jYXB0dXJlKCIgXG7jgIBcdTIwMGIiLCAtMTApLmxvY2F0ZSgiQm9keSIsIDApKQogICAgfQoKICAgIEBUZXN0IGZ1biBgY3VlIGJvdW5kYXJpZXMgc3Vydml2ZSB1dGY4IHBlcnNpc3RlbmNlIGJlc2lkZSBzdXBwbGVtZW50YXJ5IGNoYXJhY3RlcnNgKCkgewogICAgICAgIGxpc3RPZigoImHwn4yFIiArICLml4UiLnJlcGVhdCg5MCkpIHRvIDE0LCAoIuaXhSIucmVwZWF0KDYzKSArICLwn4yF5bC+5aOwIikgdG8gMCkuZm9yRWFjaCB7ICh0ZXh0LCBvZmZzZXQpIC0+CiAgICAgICAgICAgIHZhbCBhbmNob3IgPSBSZWFkZXJUZXh0QW5jaG9yLmNhcHR1cmUodGV4dCwgb2Zmc2V0KQogICAgICAgICAgICB2YWwgcmVzdG9yZWQgPSBTdHJpbmcoYW5jaG9yLmN1ZS50b0J5dGVBcnJheShDaGFyc2V0cy5VVEZfOCksIENoYXJzZXRzLlVURl84KQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoYW5jaG9yLmN1ZSwgcmVzdG9yZWQpCiAgICAgICAgICAgIGFzc2VydFRydWUoYW5jaG9yLmN1ZS5sZW5ndGggPD0gNzYpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhvZmZzZXQsIFJlYWRlclRleHRBbmNob3IocmVzdG9yZWQsIGFuY2hvci5jdWVPZmZzZXQpLmxvY2F0ZSh0ZXh0LCBvZmZzZXQpKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gYHN0b3JlZCBjdWUgc3RheXMgYm91bmRlZCBvbiB2ZXJ5IGxhcmdlIGNoYXB0ZXJzYCgpIHsKICAgICAgICB2YWwgdGV4dCA9ICLluo/nq6BcbiIgKyAi5peF56iL57un57ut44CCIi5yZXBlYXQoMTAwXzAwMCkgKyAi54us54m555qE5bC+5aOw44CCIgogICAgICAgIHZhbCBvZmZzZXQgPSB0ZXh0LmluZGV4T2YoIueLrOeJuSIpCiAgICAgICAgdmFsIGFuY2hvciA9IFJlYWRlclRleHRBbmNob3IuY2FwdHVyZSh0ZXh0LCBvZmZzZXQpCiAgICAgICAgYXNzZXJ0VHJ1ZShhbmNob3IuY3VlLmxlbmd0aCA8PSA3NikKICAgICAgICBhc3NlcnRFcXVhbHMob2Zmc2V0LCBhbmNob3IubG9jYXRlKHRleHQsIG9mZnNldCkpCiAgICB9Cn0K
+package io.legado.app.help.book
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ReaderTextAnchorTest {
+    @Test fun `anchor survives native indentation and line break differences`() {
+        val source = "章节标题\n　　清晨阳光落在窗台上。\n　　下一段文字继续讲述旅途的故事。"
+        val target = "章节标题\n清晨阳光落在窗台上。\n下一段文字继续讲述旅途的故事。\n"
+        val offset = source.indexOf("落在")
+        assertEquals(target.indexOf("落在"), ReaderTextAnchor.capture(source, offset).locate(target, offset))
+    }
+
+    @Test fun `removed rule output does not guess an unrelated paragraph`() {
+        assertNull(ReaderTextAnchor.capture("A generated bubble with substituted text", 10)
+            .locate("Original chapter with different words", 10))
+    }
+
+    @Test fun `nearest duplicate wins including overlapping occurrences`() {
+        val anchor = ReaderTextAnchor("aaa", 1)
+        assertEquals(3, anchor.locate("aaaaaa", 3))
+        assertEquals(11, ReaderTextAnchor("repeat", 2).locate("repeat / repeat", 11))
+    }
+
+    @Test fun `end of text and supplementary unicode preserve utf16 offsets`() {
+        val text = "日出🌅，旅程继续。"
+        assertEquals(text.length, ReaderTextAnchor.capture(text, text.length).locate(text, text.length))
+        val offset = text.indexOf("旅")
+        assertEquals(offset, ReaderTextAnchor.capture(text, offset).locate(text, offset))
+    }
+
+    @Test fun `empty and whitespace only cues have no match`() {
+        assertNull(ReaderTextAnchor.capture("", 100).locate("", 0))
+        assertNull(ReaderTextAnchor.capture(" \n　\u200b", -10).locate("Body", 0))
+    }
+
+    @Test fun `cue boundaries survive utf8 persistence beside supplementary characters`() {
+        listOf(("a🌅" + "旅".repeat(90)) to 14, ("旅".repeat(63) + "🌅尾声") to 0).forEach { (text, offset) ->
+            val anchor = ReaderTextAnchor.capture(text, offset)
+            val restored = String(anchor.cue.toByteArray(Charsets.UTF_8), Charsets.UTF_8)
+            assertEquals(anchor.cue, restored)
+            assertTrue(anchor.cue.length <= 76)
+            assertEquals(offset, ReaderTextAnchor(restored, anchor.cueOffset).locate(text, offset))
+        }
+    }
+
+    @Test fun `stored cue stays bounded on very large chapters`() {
+        val text = "序章\n" + "旅程继续。".repeat(100_000) + "独特的尾声。"
+        val offset = text.indexOf("独特")
+        val anchor = ReaderTextAnchor.capture(text, offset)
+        assertTrue(anchor.cue.length <= 76)
+        assertEquals(offset, anchor.locate(text, offset))
+    }
+}

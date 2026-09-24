@@ -1,1 +1,72 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mb250CgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLm5pby5maWxlLkZpbGVzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROb3RFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5mYWlsCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlJlYWRlckZvbnRQcmVwYXJlclRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYHByZXBhcmVzIGEgcmVhbCBmaWxlIHdpdGggY29udGVudCByZXZpc2lvbiBhbmQgcmV1c2VzIHRoZSBwcmVwYXJlZCB0YXJnZXRgKCkgewogICAgICAgIHZhbCByb290ID0gRmlsZXMuY3JlYXRlVGVtcERpcmVjdG9yeSgiZXB1Yi1yZWFkZXItZm9udC0iKS50b0ZpbGUoKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBzb3VyY2UgPSBGaWxlKHJvb3QsICJyZWFkZXIudHRmIikKICAgICAgICAgICAgc291cmNlLndyaXRlQnl0ZXMoYnl0ZUFycmF5T2YoMCwgMSwgMCwgMCwgMSwgMiwgMywgNCkpCiAgICAgICAgICAgIHZhbCBwcmVwYXJlciA9IEVwdWJSZWFkZXJGb250UHJlcGFyZXIoRmlsZShyb290LCAiY2FjaGUiKSkKCiAgICAgICAgICAgIHZhbCBwcmVwYXJlZCA9IHByZXBhcmVyLnByZXBhcmUoc291cmNlLmFic29sdXRlUGF0aCkgPzogZXJyb3IoImZvbnQgd2FzIG5vdCBwcmVwYXJlZCIpCiAgICAgICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgICAgICI4ZjA1MTM0ODA3ODVmMjkyM2M0ZTEyYzA2MzU3NzczODg2NmQyNDllZjc5ZTkwMmRiNDEzMmMwMDkzNjY0NTEwIiwKICAgICAgICAgICAgICAgIHByZXBhcmVkLnJldmlzaW9uCiAgICAgICAgICAgICkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCJmb250L3R0ZiIsIHByZXBhcmVkLm1pbWVUeXBlKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoOEwsIHByZXBhcmVkLmxlbmd0aCkKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShGaWxlKHByZXBhcmVkLmZpbGVQYXRoKS5pc0ZpbGUpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhzb3VyY2UucmVhZEJ5dGVzKCkudG9MaXN0KCksIEZpbGUocHJlcGFyZWQuZmlsZVBhdGgpLnJlYWRCeXRlcygpLnRvTGlzdCgpKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMocHJlcGFyZWQsIHByZXBhcmVyLnByZXBhcmUoc291cmNlLmFic29sdXRlUGF0aCkpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgcm9vdC5kZWxldGVSZWN1cnNpdmVseSgpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHJlamVjdHMgYW4gdW5zdXBwb3J0ZWQgZm9udCBjb250YWluZXIgaW5zdGVhZCBvZiBzaWxlbnRseSBmYWxsaW5nIGJhY2tgKCkgewogICAgICAgIHZhbCByb290ID0gRmlsZXMuY3JlYXRlVGVtcERpcmVjdG9yeSgiZXB1Yi1yZWFkZXItZm9udC1pbnZhbGlkLSIpLnRvRmlsZSgpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIHNvdXJjZSA9IEZpbGUocm9vdCwgInJlYWRlci5iaW4iKQogICAgICAgICAgICBzb3VyY2Uud3JpdGVCeXRlcygibm90LWEtZm9udCIudG9CeXRlQXJyYXkoKSkKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIEVwdWJSZWFkZXJGb250UHJlcGFyZXIoRmlsZShyb290LCAiY2FjaGUiKSkucHJlcGFyZShzb3VyY2UuYWJzb2x1dGVQYXRoKQogICAgICAgICAgICAgICAgZmFpbCgiaW52YWxpZCBmb250IHNob3VsZCBiZSByZWplY3RlZCIpCiAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yOiBJbGxlZ2FsU3RhdGVFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIGFzc2VydFRydWUoZXJyb3IubWVzc2FnZS5vckVtcHR5KCkuY29udGFpbnMoIlVuc3VwcG9ydGVkIG9yIGludmFsaWQiKSkKICAgICAgICAgICAgfQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJvb3QuZGVsZXRlUmVjdXJzaXZlbHkoKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGNoYW5nZWQgc291cmNlIGdldHMgYSBuZXcgY29udGVudCByZXZpc2lvbiBhZnRlciBpbnZhbGlkYXRpb25gKCkgewogICAgICAgIHZhbCByb290ID0gRmlsZXMuY3JlYXRlVGVtcERpcmVjdG9yeSgiZXB1Yi1yZWFkZXItZm9udC1yZXZpc2lvbi0iKS50b0ZpbGUoKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBzb3VyY2UgPSBGaWxlKHJvb3QsICJyZWFkZXIub3RmIikKICAgICAgICAgICAgc291cmNlLndyaXRlQnl0ZXMoIk9UVE9vbGQiLnRvQnl0ZUFycmF5KCkpCiAgICAgICAgICAgIHZhbCBwcmVwYXJlciA9IEVwdWJSZWFkZXJGb250UHJlcGFyZXIoRmlsZShyb290LCAiY2FjaGUiKSkKICAgICAgICAgICAgdmFsIGZpcnN0ID0gcHJlcGFyZXIucHJlcGFyZShzb3VyY2UuYWJzb2x1dGVQYXRoKSA/OiBlcnJvcigiZm9udCB3YXMgbm90IHByZXBhcmVkIikKCiAgICAgICAgICAgIHNvdXJjZS53cml0ZUJ5dGVzKCJPVFRPbmV3Ii50b0J5dGVBcnJheSgpKQogICAgICAgICAgICBwcmVwYXJlci5pbnZhbGlkYXRlKCkKICAgICAgICAgICAgdmFsIHNlY29uZCA9IHByZXBhcmVyLnByZXBhcmUoc291cmNlLmFic29sdXRlUGF0aCkgPzogZXJyb3IoImZvbnQgd2FzIG5vdCBwcmVwYXJlZCIpCgogICAgICAgICAgICBhc3NlcnROb3RFcXVhbHMoZmlyc3QucmV2aXNpb24sIHNlY29uZC5yZXZpc2lvbikKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCJmb250L290ZiIsIHNlY29uZC5taW1lVHlwZSkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICByb290LmRlbGV0ZVJlY3Vyc2l2ZWx5KCkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.font
+
+import java.io.File
+import java.nio.file.Files
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotEquals
+import org.junit.Assert.assertTrue
+import org.junit.Assert.fail
+import org.junit.Test
+
+class EpubReaderFontPreparerTest {
+
+    @Test
+    fun `prepares a real file with content revision and reuses the prepared target`() {
+        val root = Files.createTempDirectory("epub-reader-font-").toFile()
+        try {
+            val source = File(root, "reader.ttf")
+            source.writeBytes(byteArrayOf(0, 1, 0, 0, 1, 2, 3, 4))
+            val preparer = EpubReaderFontPreparer(File(root, "cache"))
+
+            val prepared = preparer.prepare(source.absolutePath) ?: error("font was not prepared")
+            assertEquals(
+                "8f0513480785f2923c4e12c063577738866d249ef79e902db4132c0093664510",
+                prepared.revision
+            )
+            assertEquals("font/ttf", prepared.mimeType)
+            assertEquals(8L, prepared.length)
+            assertTrue(File(prepared.filePath).isFile)
+            assertEquals(source.readBytes().toList(), File(prepared.filePath).readBytes().toList())
+            assertEquals(prepared, preparer.prepare(source.absolutePath))
+        } finally {
+            root.deleteRecursively()
+        }
+    }
+
+    @Test
+    fun `rejects an unsupported font container instead of silently falling back`() {
+        val root = Files.createTempDirectory("epub-reader-font-invalid-").toFile()
+        try {
+            val source = File(root, "reader.bin")
+            source.writeBytes("not-a-font".toByteArray())
+            try {
+                EpubReaderFontPreparer(File(root, "cache")).prepare(source.absolutePath)
+                fail("invalid font should be rejected")
+            } catch (error: IllegalStateException) {
+                assertTrue(error.message.orEmpty().contains("Unsupported or invalid"))
+            }
+        } finally {
+            root.deleteRecursively()
+        }
+    }
+
+    @Test
+    fun `a changed source gets a new content revision after invalidation`() {
+        val root = Files.createTempDirectory("epub-reader-font-revision-").toFile()
+        try {
+            val source = File(root, "reader.otf")
+            source.writeBytes("OTTOold".toByteArray())
+            val preparer = EpubReaderFontPreparer(File(root, "cache"))
+            val first = preparer.prepare(source.absolutePath) ?: error("font was not prepared")
+
+            source.writeBytes("OTTOnew".toByteArray())
+            preparer.invalidate()
+            val second = preparer.prepare(source.absolutePath) ?: error("font was not prepared")
+
+            assertNotEquals(first.revision, second.revision)
+            assertEquals("font/otf", second.mimeType)
+        } finally {
+            root.deleteRecursively()
+        }
+    }
+}

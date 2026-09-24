@@ -1,1 +1,70 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmNoYXJhY3RlckJvb2tLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jaGFyYWN0ZXIuQm9va0NoYXJhY3RlcklkZW50aXR5TWlncmF0b3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUmVhZEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkubWFpbi5haS5BaUNoYXRNZXNzYWdlCgpvYmplY3QgQWlJbWFnZVByb21wdFJld3JpdGVyIHsKCiAgICBzdXNwZW5kIGZ1biByZXdyaXRlKHByb21wdDogU3RyaW5nLCBwYXJhZ3JhcGhUZXh0OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBib29rID0gUmVhZEJvb2suYm9vawogICAgICAgIHZhbCBjaGFwdGVyID0gUmVhZEJvb2suY3VyVGV4dENoYXB0ZXI/LmNoYXB0ZXIKICAgICAgICB2YWwgY2hhcmFjdGVycyA9IGJvb2s/LmxldCB7CiAgICAgICAgICAgIHZhbCBrZXkgPSBCb29rQ2hhcmFjdGVySWRlbnRpdHlNaWdyYXRvci5taWdyYXRlKGl0KS5pZkJsYW5rIHsgaXQuY2hhcmFjdGVyQm9va0tleSgpIH0KICAgICAgICAgICAgYXBwRGIuYm9va0NoYXJhY3RlckRhby5jaGFyYWN0ZXJzKGtleSkudGFrZSgxMikKICAgICAgICB9Lm9yRW1wdHkoKQogICAgICAgIHZhbCBjb250ZXh0ID0gYnVpbGRTdHJpbmcgewogICAgICAgICAgICBhcHBlbmRMaW5lKCLlvZPliY3kuabnsY3vvJoke2Jvb2s/Lm5hbWUub3JFbXB0eSgpfSIpCiAgICAgICAgICAgIGFwcGVuZExpbmUoIuS9nOiAhe+8miR7Ym9vaz8uYXV0aG9yLm9yRW1wdHkoKX0iKQogICAgICAgICAgICBhcHBlbmRMaW5lKCLlvZPliY3nq6DoioLvvJoke2NoYXB0ZXI/LnRpdGxlLm9yRW1wdHkoKX0iKQogICAgICAgICAgICBhcHBlbmRMaW5lKCLlvZPliY3pgInkuK3mloflrZfvvJoiKQogICAgICAgICAgICBhcHBlbmRMaW5lKHBhcmFncmFwaFRleHQuaWZCbGFuayB7IHByb21wdCB9LnRha2UoMTIwMCkpCiAgICAgICAgICAgIGlmIChjaGFyYWN0ZXJzLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgYXBwZW5kTGluZSgpCiAgICAgICAgICAgICAgICBhcHBlbmRMaW5lKCLlj6/lj4LogIPnmoTop5LoibLljaHniYfvvJoiKQogICAgICAgICAgICAgICAgY2hhcmFjdGVycy5mb3JFYWNoIHsgY2hhcmFjdGVyIC0+CiAgICAgICAgICAgICAgICAgICAgYXBwZW5kTGluZSgiLSAke2NoYXJhY3Rlci5uYW1lLmlmQmxhbmsgeyBjaGFyYWN0ZXIuZGlzcGxheU5hbWUoKSB9fSIpCiAgICAgICAgICAgICAgICAgICAgY2hhcmFjdGVyLmlkZW50aXR5LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9Py5sZXQgeyBhcHBlbmRMaW5lKCIgIOi6q+S7ve+8miRpdCIpIH0KICAgICAgICAgICAgICAgICAgICBjaGFyYWN0ZXIuYXBwZWFyYW5jZS50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfT8ubGV0IHsgYXBwZW5kTGluZSgiICDlvaLosaHvvJokaXQiKSB9CiAgICAgICAgICAgICAgICAgICAgY2hhcmFjdGVyLnBlcnNvbmFsaXR5LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9Py5sZXQgeyBhcHBlbmRMaW5lKCIgIOaAp+agvO+8miRpdCIpIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBlbmRMaW5lKCkKICAgICAgICAgICAgYXBwZW5kTGluZSgi55So5oi35b2T5YmN5o+Q56S66K+N77yaIikKICAgICAgICAgICAgYXBwZW5kTGluZShwcm9tcHQpCiAgICAgICAgfQogICAgICAgIHZhbCBtZXNzYWdlcyA9IGxpc3RPZigKICAgICAgICAgICAgQWlDaGF0TWVzc2FnZSgKICAgICAgICAgICAgICAgIHJvbGUgPSBBaUNoYXRNZXNzYWdlLlJvbGUuVVNFUiwKICAgICAgICAgICAgICAgIGNvbnRlbnQgPSAiIiIKICAgICAgICAgICAgICAgICAgICDkvaDmmK/lsI/or7Tmj5LnlLvmj5DnpLror43kvJjljJbliqnmiYvjgIIKICAgICAgICAgICAgICAgICAgICDor7fmoLnmja7kuIvpnaLnmoTkuabnsY3kuIrkuIvmlofjgIHpgInkuK3mloflrZflkozop5LoibLljaHniYfvvIzmiornlKjmiLflvZPliY3mj5DnpLror43mlLnlhpnmiJDmm7TpgILlkIjlm77lg4/nlJ/miJDmqKHlnovnmoTmj5DnpLror43jgIIKICAgICAgICAgICAgICAgICAgICDopoHmsYLvvJoKICAgICAgICAgICAgICAgICAgICAxLiDlj6rovpPlh7rmnIDnu4jmj5DnpLror43vvIzkuI3opoHop6Pph4rjgIIKICAgICAgICAgICAgICAgICAgICAyLiDkuI3opoHmiorigJznq6DoioLlkI3jgIHnq6DoioLluo/lj7fjgIHlh7rlpITor7TmmI7igJ3lvZPkvZznlLvpnaLlhoXlrrnlhpnlhaXmj5DnpLror43jgIIKICAgICAgICAgICAgICAgICAgICAzLiDkv53nlZnkurrnianjgIHlnLrmma/jgIHmsJvlm7TjgIHmnI3ppbDjgIHmnoTlm77jgIHnlLvpo47nrYnlr7nmiJDlm77mnInluK7liqnnmoTkv6Hmga/jgIIKICAgICAgICAgICAgICAgICAgICA0LiDkuI3noa7lrprnmoTkv6Hmga/kuI3opoHnoaznvJbjgIIKCiAgICAgICAgICAgICAgICAgICAgJGNvbnRleHQKICAgICAgICAgICAgICAgICIiIi50cmltSW5kZW50KCkKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICByZXR1cm4gQWlDaGF0U2VydmljZS5jaGF0U3RyZWFtKAogICAgICAgICAgICBtZXNzYWdlcyA9IG1lc3NhZ2VzLAogICAgICAgICAgICBvblBhcnRpYWwgPSB7fSwKICAgICAgICAgICAgaW5jbHVkZVN0cnVjdHVyZWRCbG9ja3MgPSBmYWxzZQogICAgICAgICkuY2xlYW5Qcm9tcHRSZXN1bHQoKS5pZkJsYW5rIHsgcHJvbXB0IH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBTdHJpbmcuY2xlYW5Qcm9tcHRSZXN1bHQoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gdHJpbSgpCiAgICAgICAgICAgIC5yZW1vdmVQcmVmaXgoImBgYCIpCiAgICAgICAgICAgIC5yZW1vdmVTdWZmaXgoImBgYCIpCiAgICAgICAgICAgIC50cmltKCkKICAgICAgICAgICAgLnJlbW92ZVN1cnJvdW5kaW5nKCJcIiIpCiAgICAgICAgICAgIC5yZW1vdmVTdXJyb3VuZGluZygi4oCcIiwgIuKAnSIpCiAgICAgICAgICAgIC50cmltKCkKICAgIH0KfQo=
+package io.legado.app.help.ai
+
+import io.legado.app.data.appDb
+import io.legado.app.help.book.characterBookKey
+import io.legado.app.help.character.BookCharacterIdentityMigrator
+import io.legado.app.model.ReadBook
+import io.legado.app.ui.main.ai.AiChatMessage
+
+object AiImagePromptRewriter {
+
+    suspend fun rewrite(prompt: String, paragraphText: String): String {
+        val book = ReadBook.book
+        val chapter = ReadBook.curTextChapter?.chapter
+        val characters = book?.let {
+            val key = BookCharacterIdentityMigrator.migrate(it).ifBlank { it.characterBookKey() }
+            appDb.bookCharacterDao.characters(key).take(12)
+        }.orEmpty()
+        val context = buildString {
+            appendLine("当前书籍：${book?.name.orEmpty()}")
+            appendLine("作者：${book?.author.orEmpty()}")
+            appendLine("当前章节：${chapter?.title.orEmpty()}")
+            appendLine("当前选中文字：")
+            appendLine(paragraphText.ifBlank { prompt }.take(1200))
+            if (characters.isNotEmpty()) {
+                appendLine()
+                appendLine("可参考的角色卡片：")
+                characters.forEach { character ->
+                    appendLine("- ${character.name.ifBlank { character.displayName() }}")
+                    character.identity.takeIf { it.isNotBlank() }?.let { appendLine("  身份：$it") }
+                    character.appearance.takeIf { it.isNotBlank() }?.let { appendLine("  形象：$it") }
+                    character.personality.takeIf { it.isNotBlank() }?.let { appendLine("  性格：$it") }
+                }
+            }
+            appendLine()
+            appendLine("用户当前提示词：")
+            appendLine(prompt)
+        }
+        val messages = listOf(
+            AiChatMessage(
+                role = AiChatMessage.Role.USER,
+                content = """
+                    你是小说插画提示词优化助手。
+                    请根据下面的书籍上下文、选中文字和角色卡片，把用户当前提示词改写成更适合图像生成模型的提示词。
+                    要求：
+                    1. 只输出最终提示词，不要解释。
+                    2. 不要把“章节名、章节序号、出处说明”当作画面内容写入提示词。
+                    3. 保留人物、场景、氛围、服饰、构图、画风等对成图有帮助的信息。
+                    4. 不确定的信息不要硬编。
+
+                    $context
+                """.trimIndent()
+            )
+        )
+        return AiChatService.chatStream(
+            messages = messages,
+            onPartial = {},
+            includeStructuredBlocks = false
+        ).cleanPromptResult().ifBlank { prompt }
+    }
+
+    private fun String.cleanPromptResult(): String {
+        return trim()
+            .removePrefix("```")
+            .removeSuffix("```")
+            .trim()
+            .removeSurrounding("\"")
+            .removeSurrounding("“", "”")
+            .trim()
+    }
+}

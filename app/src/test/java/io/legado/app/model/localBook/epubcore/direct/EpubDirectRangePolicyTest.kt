@@ -1,1 +1,28 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViRGlyZWN0UmFuZ2VQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGBpbml0aWFsIHJhbmdlIGRvZXMgbm90IHRyaWdnZXIgZnVsbCBleHRyYWN0aW9uYCgpIHsKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0UmFuZ2VQb2xpY3kuc2hvdWxkUHJlcGFyZURpc2tDYWNoZSgiYnl0ZXM9MC0xMDIzIiwgMTBfMDAwTCkpCiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YkRpcmVjdFJhbmdlUG9saWN5LnNob3VsZFByZXBhcmVEaXNrQ2FjaGUoImJ5dGVzPTAtIiwgMTBfMDAwTCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc2VlayBhbmQgc3VmZml4IHJhbmdlcyB0cmlnZ2VyIGZ1bGwgZXh0cmFjdGlvbmAoKSB7CiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViRGlyZWN0UmFuZ2VQb2xpY3kuc2hvdWxkUHJlcGFyZURpc2tDYWNoZSgiYnl0ZXM9MTAyNC0yMDQ3IiwgMTBfMDAwTCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViRGlyZWN0UmFuZ2VQb2xpY3kuc2hvdWxkUHJlcGFyZURpc2tDYWNoZSgiYnl0ZXM9LTUxMiIsIDEwXzAwMEwpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGludmFsaWQgb3IgdW5rbm93biByYW5nZXMgZG8gbm90IHRyaWdnZXIgZXh0cmFjdGlvbmAoKSB7CiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YkRpcmVjdFJhbmdlUG9saWN5LnNob3VsZFByZXBhcmVEaXNrQ2FjaGUoImJ5dGVzPTIwLTEwIiwgMTBfMDAwTCkpCiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YkRpcmVjdFJhbmdlUG9saWN5LnNob3VsZFByZXBhcmVEaXNrQ2FjaGUoImJ5dGVzPTAtMSw0LTUiLCAxMF8wMDBMKSkKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0UmFuZ2VQb2xpY3kuc2hvdWxkUHJlcGFyZURpc2tDYWNoZSgiaXRlbXM9MS0yIiwgMTBfMDAwTCkpCiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YkRpcmVjdFJhbmdlUG9saWN5LnNob3VsZFByZXBhcmVEaXNrQ2FjaGUoImJ5dGVzPTEtMiIsIG51bGwpKQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.direct
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectRangePolicyTest {
+
+    @Test
+    fun `initial range does not trigger full extraction`() {
+        assertFalse(EpubDirectRangePolicy.shouldPrepareDiskCache("bytes=0-1023", 10_000L))
+        assertFalse(EpubDirectRangePolicy.shouldPrepareDiskCache("bytes=0-", 10_000L))
+    }
+
+    @Test
+    fun `seek and suffix ranges trigger full extraction`() {
+        assertTrue(EpubDirectRangePolicy.shouldPrepareDiskCache("bytes=1024-2047", 10_000L))
+        assertTrue(EpubDirectRangePolicy.shouldPrepareDiskCache("bytes=-512", 10_000L))
+    }
+
+    @Test
+    fun `invalid or unknown ranges do not trigger extraction`() {
+        assertFalse(EpubDirectRangePolicy.shouldPrepareDiskCache("bytes=20-10", 10_000L))
+        assertFalse(EpubDirectRangePolicy.shouldPrepareDiskCache("bytes=0-1,4-5", 10_000L))
+        assertFalse(EpubDirectRangePolicy.shouldPrepareDiskCache("items=1-2", 10_000L))
+        assertFalse(EpubDirectRangePolicy.shouldPrepareDiskCache("bytes=1-2", null))
+    }
+}

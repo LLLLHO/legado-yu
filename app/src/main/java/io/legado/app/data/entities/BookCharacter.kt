@@ -1,1 +1,103 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbGFibGUKaW1wb3J0IGFuZHJvaWR4LnJvb20uQ29sdW1uSW5mbwppbXBvcnQgYW5kcm9pZHgucm9vbS5FbnRpdHkKaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5kZXgKaW1wb3J0IGFuZHJvaWR4LnJvb20uUHJpbWFyeUtleQppbXBvcnQga290bGlueC5wYXJjZWxpemUuUGFyY2VsaXplCgpAUGFyY2VsaXplCkBFbnRpdHkoCiAgICB0YWJsZU5hbWUgPSAiYm9va19jaGFyYWN0ZXJzIiwKICAgIGluZGljZXMgPSBbCiAgICAgICAgSW5kZXgodmFsdWUgPSBbImJvb2tVcmwiXSksCiAgICAgICAgSW5kZXgodmFsdWUgPSBbImJvb2tVcmwiLCAibmFtZSJdLCB1bmlxdWUgPSB0cnVlKQogICAgXQopCmRhdGEgY2xhc3MgQm9va0NoYXJhY3RlcigKICAgIEBQcmltYXJ5S2V5KGF1dG9HZW5lcmF0ZSA9IHRydWUpCiAgICB2YXIgaWQ6IExvbmcgPSAwTCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFyIGJvb2tVcmw6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YXIgbmFtZTogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhciBhdmF0YXI6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YXIgZ2VuZGVyOiBTdHJpbmcgPSBHRU5ERVJfVU5LTk9XTiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFyIGlkZW50aXR5OiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFyIHNraWxsczogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhciBhdHRyaWJ1dGVzOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFyIGFwcGVhcmFuY2U6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YXIgcGVyc29uYWxpdHk6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YXIgYmlvZ3JhcGh5OiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFyIHNwZWVjaFJvdXRlSnNvbjogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgYXV0b0NyZWF0ZWQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFyIHNvdXJjZTogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgbGFzdERldGVjdGVkQXQ6IExvbmcgPSAwTCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhciByb2xlTGV2ZWw6IEludCA9IFJPTEVfTk9STUFMLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFyIHNvcnRPcmRlcjogSW50ID0gMCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhciBjcmVhdGVkQXQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhciB1cGRhdGVkQXQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQopIDogUGFyY2VsYWJsZSB7CgogICAgZnVuIGRpc3BsYXlOYW1lKCk6IFN0cmluZyA9IG5hbWUuaWZCbGFuayB7ICLmnKrlkb3lkI3op5LoibIiIH0KCiAgICBmdW4gZ2VuZGVyTGFiZWwoKTogU3RyaW5nID0gd2hlbiAobm9ybWFsaXplR2VuZGVyKGdlbmRlcikpIHsKICAgICAgICBHRU5ERVJfTUFMRSAtPiAi55S3IgogICAgICAgIEdFTkRFUl9GRU1BTEUgLT4gIuWlsyIKICAgICAgICBlbHNlIC0+ICLmnKrnn6UiCiAgICB9CgogICAgZnVuIHJvbGVMYWJlbCgpOiBTdHJpbmcgPSB3aGVuIChyb2xlTGV2ZWwpIHsKICAgICAgICBST0xFX01BSU4gLT4gIuS4u+inkiIKICAgICAgICBST0xFX0lNUE9SVEFOVCAtPiAi6YeN6KaB6KeS6ImyIgogICAgICAgIGVsc2UgLT4gIuaZrumAmuinkuiJsiIKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgUk9MRV9OT1JNQUwgPSAwCiAgICAgICAgY29uc3QgdmFsIFJPTEVfSU1QT1JUQU5UID0gMQogICAgICAgIGNvbnN0IHZhbCBST0xFX01BSU4gPSAyCgogICAgICAgIGNvbnN0IHZhbCBHRU5ERVJfVU5LTk9XTiA9ICIiCiAgICAgICAgY29uc3QgdmFsIEdFTkRFUl9NQUxFID0gIm1hbGUiCiAgICAgICAgY29uc3QgdmFsIEdFTkRFUl9GRU1BTEUgPSAiZmVtYWxlIgoKICAgICAgICBmdW4gbm9ybWFsaXplR2VuZGVyKHZhbHVlOiBTdHJpbmc/KTogU3RyaW5nIHsKICAgICAgICAgICAgcmV0dXJuIHdoZW4gKHZhbHVlPy50cmltKCk/Lmxvd2VyY2FzZSgpKSB7CiAgICAgICAgICAgICAgICBHRU5ERVJfTUFMRSwgIm0iLCAibWFuIiwgIm1hbGUiLCAi55S3IiwgIueUt+aApyIsICLnlLflo7AiIC0+IEdFTkRFUl9NQUxFCiAgICAgICAgICAgICAgICBHRU5ERVJfRkVNQUxFLCAiZiIsICJ3b21hbiIsICJmZW1hbGUiLCAi5aWzIiwgIuWls+aApyIsICLlpbPlo7AiIC0+IEdFTkRFUl9GRU1BTEUKICAgICAgICAgICAgICAgIGVsc2UgLT4gR0VOREVSX1VOS05PV04KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgZnVuIGluZmVyR2VuZGVyKHRleHQ6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgICAgIHZhbCB2YWx1ZSA9IHRleHQubG93ZXJjYXNlKCkKICAgICAgICAgICAgdmFsIGZlbWFsZUtleXdvcmRzID0gbGlzdE9mKCLlpbMiLCAi5aWz5a2QIiwgIuWls+S6uiIsICLlp5HlqJgiLCAi5bCP5aeQIiwgIuWwkeWlsyIsICLlprsiLCAi5q+N5LqyIiwgIuWmiOWmiCIsICLlp5Dlp5AiLCAi5aa55aa5IiwgIuWluSIpCiAgICAgICAgICAgIHZhbCBtYWxlS2V5d29yZHMgPSBsaXN0T2YoIueUtyIsICLnlLflrZAiLCAi55S35Lq6IiwgIuWwkeW5tCIsICLkuIjlpKsiLCAi54i25LqyIiwgIueIuOeIuCIsICLlk6Xlk6UiLCAi5byf5byfIiwgIuS7liIpCiAgICAgICAgICAgIHZhbCBmZW1hbGVTY29yZSA9IGZlbWFsZUtleXdvcmRzLmNvdW50IHsgdmFsdWUuY29udGFpbnMoaXQpIH0KICAgICAgICAgICAgdmFsIG1hbGVTY29yZSA9IG1hbGVLZXl3b3Jkcy5jb3VudCB7IHZhbHVlLmNvbnRhaW5zKGl0KSB9CiAgICAgICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAgICAgIGZlbWFsZVNjb3JlID4gbWFsZVNjb3JlIC0+IEdFTkRFUl9GRU1BTEUKICAgICAgICAgICAgICAgIG1hbGVTY29yZSA+IGZlbWFsZVNjb3JlIC0+IEdFTkRFUl9NQUxFCiAgICAgICAgICAgICAgICBlbHNlIC0+IEdFTkRFUl9VTktOT1dOCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.data.entities
+
+import android.os.Parcelable
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+import kotlinx.parcelize.Parcelize
+
+@Parcelize
+@Entity(
+    tableName = "book_characters",
+    indices = [
+        Index(value = ["bookUrl"]),
+        Index(value = ["bookUrl", "name"], unique = true)
+    ]
+)
+data class BookCharacter(
+    @PrimaryKey(autoGenerate = true)
+    var id: Long = 0L,
+    @ColumnInfo(defaultValue = "")
+    var bookUrl: String = "",
+    @ColumnInfo(defaultValue = "")
+    var name: String = "",
+    @ColumnInfo(defaultValue = "")
+    var avatar: String = "",
+    @ColumnInfo(defaultValue = "")
+    var gender: String = GENDER_UNKNOWN,
+    @ColumnInfo(defaultValue = "")
+    var identity: String = "",
+    @ColumnInfo(defaultValue = "")
+    var skills: String = "",
+    @ColumnInfo(defaultValue = "")
+    var attributes: String = "",
+    @ColumnInfo(defaultValue = "")
+    var appearance: String = "",
+    @ColumnInfo(defaultValue = "")
+    var personality: String = "",
+    @ColumnInfo(defaultValue = "")
+    var biography: String = "",
+    @ColumnInfo(defaultValue = "")
+    var speechRouteJson: String = "",
+    @ColumnInfo(defaultValue = "0")
+    var autoCreated: Boolean = false,
+    @ColumnInfo(defaultValue = "")
+    var source: String = "",
+    @ColumnInfo(defaultValue = "0")
+    var lastDetectedAt: Long = 0L,
+    @ColumnInfo(defaultValue = "0")
+    var roleLevel: Int = ROLE_NORMAL,
+    @ColumnInfo(defaultValue = "0")
+    var sortOrder: Int = 0,
+    @ColumnInfo(defaultValue = "0")
+    var createdAt: Long = System.currentTimeMillis(),
+    @ColumnInfo(defaultValue = "0")
+    var updatedAt: Long = System.currentTimeMillis()
+) : Parcelable {
+
+    fun displayName(): String = name.ifBlank { "未命名角色" }
+
+    fun genderLabel(): String = when (normalizeGender(gender)) {
+        GENDER_MALE -> "男"
+        GENDER_FEMALE -> "女"
+        else -> "未知"
+    }
+
+    fun roleLabel(): String = when (roleLevel) {
+        ROLE_MAIN -> "主角"
+        ROLE_IMPORTANT -> "重要角色"
+        else -> "普通角色"
+    }
+
+    companion object {
+        const val ROLE_NORMAL = 0
+        const val ROLE_IMPORTANT = 1
+        const val ROLE_MAIN = 2
+
+        const val GENDER_UNKNOWN = ""
+        const val GENDER_MALE = "male"
+        const val GENDER_FEMALE = "female"
+
+        fun normalizeGender(value: String?): String {
+            return when (value?.trim()?.lowercase()) {
+                GENDER_MALE, "m", "man", "male", "男", "男性", "男声" -> GENDER_MALE
+                GENDER_FEMALE, "f", "woman", "female", "女", "女性", "女声" -> GENDER_FEMALE
+                else -> GENDER_UNKNOWN
+            }
+        }
+
+        fun inferGender(text: String): String {
+            val value = text.lowercase()
+            val femaleKeywords = listOf("女", "女子", "女人", "姑娘", "小姐", "少女", "妻", "母亲", "妈妈", "姐姐", "妹妹", "她")
+            val maleKeywords = listOf("男", "男子", "男人", "少年", "丈夫", "父亲", "爸爸", "哥哥", "弟弟", "他")
+            val femaleScore = femaleKeywords.count { value.contains(it) }
+            val maleScore = maleKeywords.count { value.contains(it) }
+            return when {
+                femaleScore > maleScore -> GENDER_FEMALE
+                maleScore > femaleScore -> GENDER_MALE
+                else -> GENDER_UNKNOWN
+            }
+        }
+    }
+}

@@ -1,1 +1,293 @@
-IyDpmIXor7tbQVBJXSgvYXBwL3NyYy9tYWluL2phdmEvaW8vbGVnYWRvL2FwcC9hcGkvY29udHJvbGxlcikKCiMjIOWvueS6jltXZWJdKC9hcHAvc3JjL21haW4vamF2YS9pby9sZWdhZG8vYXBwL3dlYi8p55qE6YWN572uCgrmgqjpnIDopoHlhYjlnKjorr7nva7kuK3lkK/nlKgiV2ViIOacjeWKoSLjgIIKCiMjIOS9v+eUqAoKIyMjIFdlYgoK5Lul5LiL6K+05piO5YGH6K6+5oKo55qE5pON5L2c5Zyo5pys5py66L+b6KGM77yM5LiU5byA5pS+56uv5Y+j5Li6MTIzNOOAgiAgCuWmguaenOaCqOimgeS7jui/nOeoi+iuoeeul+acuuiuv+mXrlvpmIXor7tdKCnvvIzor7flsIZgMTI3LjAuMC4xYOabv+aNouaIkOaJi+acuklQ44CCCgojIyMjIOaPkuWFpeWNleS4quS5pua6kAoK6K+35rGCQk9EWeWGheWuueS4umBKU09OYOWtl+espuS4su+8jCAgCuagvOW8j+WPguiAg1vov5nkuKrmlofku7ZdKC9hcHAvc3JjL21haW4vamF2YS9pby9sZWdhZG8vYXBwL2RhdGEvZW50aXRpZXMvQm9va1NvdXJjZS5rdCkKCmBgYApVUkwgPSBodHRwOi8vMTI3LjAuMC4xOjEyMzQvc2F2ZUJvb2tTb3VyY2UKTWV0aG9kID0gUE9TVApgYGAKCiMjIyMg5o+S5YWl5aSa5Liq5Lmm5rqQb3LorqLpmIXmupAKCuivt+axgkJPRFnlhoXlrrnkuLpgSlNPTmDlrZfnrKbkuLLvvIwgIArmoLzlvI/lj4LogINb6L+Z5Liq5paH5Lu2XSgvYXBwL3NyYy9tYWluL2phdmEvaW8vbGVnYWRvL2FwcC9kYXRhL2VudGl0aWVzL0Jvb2tTb3VyY2Uua3Qp77yMKirkuLrmlbDnu4TmoLzlvI8qKuOAggoKYGBgClVSTCA9IGh0dHA6Ly8xMjcuMC4wLjE6MTIzNC9zYXZlQm9va1NvdXJjZXMKVVJMID0gaHR0cDovLzEyNy4wLjAuMToxMjM0L3NhdmVSc3NTb3VyY2VzCk1ldGhvZCA9IFBPU1QKYGBgCgojIyMjIOiOt+WPluS5pua6kAoKYGBgClVSTCA9IGh0dHA6Ly8xMjcuMC4wLjE6MTIzNC9nZXRCb29rU291cmNlP3VybD14eHgKVVJMID0gaHR0cDovLzEyNy4wLjAuMToxMjM0L2dldFJzc1NvdXJjZT91cmw9eHh4Ck1ldGhvZCA9IEdFVApgYGAgCgojIyMjIOiOt+WPluaJgOacieS5pua6kG9y6K6i6ZiF5rqQCgpgYGAKVVJMID0gaHR0cDovLzEyNy4wLjAuMToxMjM0L2dldEJvb2tTb3VyY2VzClVSTCA9IGh0dHA6Ly8xMjcuMC4wLjE6MTIzNC9nZXRSc3NTb3VyY2VzCk1ldGhvZCA9IEdFVApgYGAKCiMjIyMg5Yig6Zmk5aSa5Liq5Lmm5rqQb3LorqLpmIXmupAKCuivt+axgkJPRFnlhoXlrrnkuLpgSlNPTmDlrZfnrKbkuLLvvIwgIArmoLzlvI/lj4LogINb6L+Z5Liq5paH5Lu2XSgvYXBwL3NyYy9tYWluL2phdmEvaW8vbGVnYWRvL2FwcC9kYXRhL2VudGl0aWVzL0Jvb2tTb3VyY2Uua3Qp77yMKirkuLrmlbDnu4TmoLzlvI8qKuOAggoKYGBgClVSTCA9IGh0dHA6Ly8xMjcuMC4wLjE6MTIzNC9kZWxldGVCb29rU291cmNlcwpVUkwgPSBodHRwOi8vMTI3LjAuMC4xOjEyMzQvZGVsZXRlUnNzU291cmNlcwpNZXRob2QgPSBQT1NUCmBgYAoKIyMjIyDosIPor5XmupAKCmtleeS4uuS5pua6kOaQnOe0ouWFs+mUruivje+8jHRhZ+S4uua6kOmTvuaOpQoKYGBgClVSTCA9IHdzOi8vMTI3LjAuMC4xOjEyMzUvYm9va1NvdXJjZURlYnVnClVSTCA9IHdzOi8vMTI3LjAuMC4xOjEyMzUvcnNzU291cmNlRGVidWcKTWVzc2FnZSA9IHsga2V5OiBbU3RyaW5nXSwgdGFnOiBbU3RyaW5nXSB9CmBgYAoKIyMjIyDojrflj5bmm7/mjaLop4TliJkKCmBgYApVUkwgPSBodHRwOi8vMTI3LjAuMC4xOjEyMzQvZ2V0UmVwbGFjZVJ1bGVzCk1ldGhvZCA9IEdFVApgYGAKCiMjIyMg5pu/5o2i6KeE5YiZ566h55CGCgror7fmsYJCT0RZ5YaF5a655Li6YEpTT05g5a2X56ym5Liy77yMICAK5pu/5o2i6KeE5YiZ5Y+C6ICDW+i/meS4quaWh+S7tl0oL2FwcC9zcmMvbWFpbi9qYXZhL2lvL2xlZ2Fkby9hcHAvZGF0YS9lbnRpdGllcy9SZXBsYWNlUnVsZS5rdCnjgIIKCiMjIyMjIOWIoOmZpAoKYGBgClVSTCA9IGh0dHA6Ly8xMjcuMC4wLjE6MTIzNC9kZWxldGVSZXBsYWNlUnVsZQpNZXRob2QgPSBQT1NUCkJvZHkgPSBbUmVwbGFjZVJ1bGVdCmBgYAojIyMjIyDmj5LlhaUKCmBgYApVUkwgPSBodHRwOi8vMTI3LjAuMC4xOjEyMzQvc2F2ZVJlcGxhY2VSdWxlCk1ldGhvZCA9IFBPU1QKQm9keSA9IFtSZXBsYWNlUnVsZV0KYGBgCgojIyMjIyDmtYvor5UKCui/lOWbnua1i+ivleaWh+acrHRleHTmm7/mjaLnu5PmnpwKCmBgYApVUkwgPSBodHRwOi8vMTI3LjAuMC4xOjEyMzQvdGVzdFJlcGxhY2VSdWxlCk1ldGhvZCA9IFBPU1QKQm9keSA9IHsgcnVsZTogW1JlcGxhY2VSdWxlXSwgdGV4dDogW1N0cmluZ10gfQpgYGAKCiMjIyMg5pCc57Si5Zyo57q/5Lmm57GNCgroi6Xmg7Pojrflj5blr7nlupTnmoTkuabnsY3nmoTnm67lvZXmraPmlocg6K+35YWIKirmj5LlhaXkuabnsY0qKuS7peWQr+eUqOe8k+WtmO+8jOWmguaenOivleivu+WQjuWGs+WumuS4jea3u+WKoOWIsOS5puexje+8jOivtyoq5Yig6Zmk5Lmm57GNKioKCmBgYApVUkwgPSB3czovLzEyNy4wLjAuMToxMjM1L3NlYXJjaEJvb2sKTWVzc2FnZSA9IHsga2V5OiBbU3RyaW5nXSB9CmBgYAoKIyMjIyDmj5LlhaXkuabnsY0KCuivt+axgkJPRFnlhoXlrrnkuLpgSlNPTmDlrZfnrKbkuLLvvIwgIArmoLzlvI/lj4LogINb6L+Z5Liq5paH5Lu2XSgvYXBwL3NyYy9tYWluL2phdmEvaW8vbGVnYWRvL2FwcC9kYXRhL2VudGl0aWVzL0Jvb2sua3Qp44CCCgpgYGAKVVJMID0gaHR0cDovLzEyNy4wLjAuMToxMjM0L3NhdmVCb29rCk1ldGhvZCA9IFBPU1QKYGBgCgojIyMjIOWIoOmZpOS5puexjQoKYGBgClVSTCA9IGh0dHA6Ly8xMjcuMC4wLjE6MTIzNC9kZWxldGVCb29rCk1ldGhvZCA9IFBPU1QKYGBgCgojIyMjIOiOt+WPluaJgOacieS5puexjQoKYGBgClVSTCA9IGh0dHA6Ly8xMjcuMC4wLjE6MTIzNC9nZXRCb29rc2hlbGYKTWV0aG9kID0gR0VUCmBgYAoK6I635Y+WQVBQ5YaF55qE5omA5pyJ5Lmm57GN44CCCgojIyMjIOiOt+WPluS5puexjeeroOiKguWIl+ihqAoKYGBgClVSTCA9IGh0dHA6Ly8xMjcuMC4wLjE6MTIzNC9nZXRDaGFwdGVyTGlzdD91cmw9eHh4Ck1ldGhvZCA9IEdFVApgYGAKCuiOt+WPluaMh+WumuWbvuS5pueahOeroOiKguWIl+ihqOOAggoKIyMjIyDojrflj5bkuabnsY3lhoXlrrkKCmBgYApVUkwgPSBodHRwOi8vMTI3LjAuMC4xOjEyMzQvZ2V0Qm9va0NvbnRlbnQ/dXJsPXh4eCZpbmRleD0xCk1ldGhvZCA9IEdFVApgYGAKCuiOt+WPluaMh+WumuWbvuS5pueahOesrGBpbmRleGDnq6DoioLnmoTmlofmnKzlhoXlrrnjgIIKCiMjIyMg6I635Y+W5bCB6Z2iCgpgYGAKVVJMID0gaHR0cDovLzEyNy4wLjAuMToxMjM0L2NvdmVyP3BhdGg9eHh4eHgKTWV0aG9kID0gR0VUCmBgYAoKIyMjIyDojrflj5bmraPmloflm77niYcKCmBgYApVUkwgPSBodHRwOi8vMTI3LjAuMC4xOjEyMzQvaW1hZ2U/dXJsPSR7Ym9va1VybH0mcGF0aD0ke3BpY1VybH0md2lkdGg9JHt3aWR0aH0KTWV0aG9kID0gR0VUCmBgYAoKIyMjIyDkv53lrZjkuabnsY3ov5vluqYKCuivt+axgkJPRFnlhoXlrrnkuLpgSlNPTmDlrZfnrKbkuLLvvIwgIArmoLzlvI/lj4LogINb6L+Z5Liq5paH5Lu2XSgvYXBwL3NyYy9tYWluL2phdmEvaW8vbGVnYWRvL2FwcC9kYXRhL2VudGl0aWVzL0Jvb2tQcm9ncmVzcy5rdCnjgIIKCmBgYApVUkwgPSBodHRwOi8vMTI3LjAuMC4xOjEyMzQvc2F2ZUJvb2tQcm9ncmVzcwpNZXRob2QgPSBQT1NUCmBgYAoKIyMjIFtDb250ZW50IFByb3ZpZGVyXSgvYXBwL3NyYy9tYWluL2phdmEvaW8vbGVnYWRvL2FwcC9hcGkvUmVhZGVyUHJvdmlkZXIua3QpCgoKKiDpnIDlo7DmmI5gaW8ubGVnYWRvLlJFQURfV1JJVEVg5p2D6ZmQCiogYHByb3ZpZGVySG9zdGDkuLpg5YyF5ZCNLnJlYWRlclByb3ZpZGVyYCwg5aaCYGlvLmxlZ2Fkby5hcHAucmVsZWFzZS5yZWFkZXJQcm92aWRlcmAs5LiN5ZCM5YyF55qE5Zyw5Z2A5LiN5ZCMLOmYsuatouWGsueqgeWuieijheWksei0pQoqIOS7peS4i+WHuueOsOeahGBwcm92aWRlckhvc3Rg6K+36Ieq6KGM5pu/5o2iCgojIyMjIOaPkuWFpeWNleS4quS5pua6kG9y6K6i6ZiF5rqQCgrliJvlu7pgS2V5PSJqc29uImDnmoRgQ29udGVudFZhbHVlc2DvvIzlhoXlrrnkuLpgSlNPTmDlrZfnrKbkuLLvvIwgIArmoLzlvI/lj4LogINb6L+Z5Liq5paH5Lu2XSgvYXBwL3NyYy9tYWluL2phdmEvaW8vbGVnYWRvL2FwcC9kYXRhL2VudGl0aWVzL0Jvb2tTb3VyY2Uua3QpCgpgYGAKVVJMID0gY29udGVudDovL3Byb3ZpZGVySG9zdC9ib29rU291cmNlL2luc2VydApVUkwgPSBjb250ZW50Oi8vcHJvdmlkZXJIb3N0L3Jzc1NvdXJjZS9pbnNlcnQKTWV0aG9kID0gaW5zZXJ0CmBgYAoKIyMjIyDmj5LlhaXlpJrkuKrkuabmupBvcuiuoumYhea6kAoK5Yib5bu6YEtleT0ianNvbiJg55qEYENvbnRlbnRWYWx1ZXNg77yM5YaF5a655Li6YEpTT05g5a2X56ym5Liy77yMICAK5qC85byP5Y+C6ICDW+i/meS4quaWh+S7tl0oL2FwcC9zcmMvbWFpbi9qYXZhL2lvL2xlZ2Fkby9hcHAvZGF0YS9lbnRpdGllcy9Cb29rU291cmNlLmt0Ke+8jCoq5Li65pWw57uE5qC85byPKirjgIIKCmBgYApVUkwgPSBjb250ZW50Oi8vcHJvdmlkZXJIb3N0L2Jvb2tTb3VyY2VzL2luc2VydApVUkwgPSBjb250ZW50Oi8vcHJvdmlkZXJIb3N0L3Jzc1NvdXJjZXMvaW5zZXJ0Ck1ldGhvZCA9IGluc2VydApgYGAKCiMjIyMg6I635Y+W5Lmm5rqQb3LorqLpmIXmupAKCuiOt+WPluaMh+WumlVSTOWvueW6lOeahOS5pua6kOS/oeaBr+OAgiAgCueUqGBDdXJzb3IuZ2V0U3RyaW5nKDApYOWPluWHuui/lOWbnue7k+aenOOAggoKYGBgClVSTCA9IGNvbnRlbnQ6Ly9wcm92aWRlckhvc3QvYm9va1NvdXJjZS9xdWVyeT91cmw9eHh4ClVSTCA9IGNvbnRlbnQ6Ly9wcm92aWRlckhvc3QvcnNzU291cmNlL3F1ZXJ5P3VybD14eHgKTWV0aG9kID0gcXVlcnkKYGBgCgojIyMjIOiOt+WPluaJgOacieS5pua6kG9y6K6i6ZiF5rqQCgrojrflj5ZBUFDlhoXnmoTmiYDmnInorqLpmIXmupDjgIIgIArnlKhgQ3Vyc29yLmdldFN0cmluZygwKWDlj5blh7rov5Tlm57nu5PmnpzjgIIKCmBgYApVUkwgPSBjb250ZW50Oi8vcHJvdmlkZXJIb3N0L2Jvb2tTb3VyY2VzL3F1ZXJ5ClVSTCA9IGNvbnRlbnQ6Ly9wcm92aWRlckhvc3QvcnNzU291cmNlcy9xdWVyeQpNZXRob2QgPSBxdWVyeQpgYGAKCiMjIyMg5Yig6Zmk5aSa5Liq5Lmm5rqQb3LorqLpmIXmupAKCuWIm+W7umBLZXk9Impzb24iYOeahGBDb250ZW50VmFsdWVzYO+8jOWGheWuueS4umBKU09OYOWtl+espuS4su+8jCAgCuagvOW8j+WPguiAg1vov5nkuKrmlofku7ZdKC9hcHAvc3JjL21haW4vamF2YS9pby9sZWdhZG8vYXBwL2RhdGEvZW50aXRpZXMvQm9va1NvdXJjZS5rdCnvvIwqKuS4uuaVsOe7hOagvOW8jyoq44CCCgpgYGAKVVJMID0gY29udGVudDovL3Byb3ZpZGVySG9zdC9ib29rU291cmNlcy9kZWxldGUKVVJMID0gY29udGVudDovL3Byb3ZpZGVySG9zdC9yc3NTb3VyY2VzL2RlbGV0ZQpNZXRob2QgPSBkZWxldGUKYGBgCgojIyMjIOaPkuWFpeS5puexjQoK5Yib5bu6YEtleT0ianNvbiJg55qEYENvbnRlbnRWYWx1ZXNg77yM5YaF5a655Li6YEpTT05g5a2X56ym5Liy77yMICAK5qC85byP5Y+C6ICDW+i/meS4quaWh+S7tl0oL2FwcC9zcmMvbWFpbi9qYXZhL2lvL2xlZ2Fkby9hcHAvZGF0YS9lbnRpdGllcy9Cb29rLmt0KeOAggoKYGBgClVSTCA9IGNvbnRlbnQ6Ly9wcm92aWRlckhvc3QvYm9vay9pbnNlcnQKTWV0aG9kID0gaW5zZXJ0CmBgYAoKIyMjIyDojrflj5bmiYDmnInkuabnsY0KCuiOt+WPlkFQUOWGheeahOaJgOacieS5puexjeOAgiAgCueUqGBDdXJzb3IuZ2V0U3RyaW5nKDApYOWPluWHuui/lOWbnue7k+aenOOAggoKYGBgClVSTCA9IGNvbnRlbnQ6Ly9wcm92aWRlckhvc3QvYm9va3MvcXVlcnkKTWV0aG9kID0gcXVlcnkKYGBgCgojIyMjIOiOt+WPluS5puexjeeroOiKguWIl+ihqAoK6I635Y+W5oyH5a6a5Zu+5Lmm55qE56ug6IqC5YiX6KGo44CCICAgCueUqGBDdXJzb3IuZ2V0U3RyaW5nKDApYOWPluWHuui/lOWbnue7k+aenOOAggoKYGBgClVSTCA9IGNvbnRlbnQ6Ly9wcm92aWRlckhvc3QvYm9vay9jaGFwdGVyL3F1ZXJ5P3VybD14eHgKTWV0aG9kID0gcXVlcnkKYGBgCgojIyMjIOiOt+WPluS5puexjeWGheWuuQoK6I635Y+W5oyH5a6a5Zu+5Lmm55qE56ysYGluZGV4YOeroOiKgueahOaWh+acrOWGheWuueOAgiAgICAgCueUqGBDdXJzb3IuZ2V0U3RyaW5nKDApYOWPluWHuui/lOWbnue7k+aenOOAggoKYGBgClVSTCA9IGNvbnRlbnQ6Ly9wcm92aWRlckhvc3QvYm9vay9jb250ZW50L3F1ZXJ5P3VybD14eHgmaW5kZXg9MQpNZXRob2QgPSBxdWVyeQpgYGAKCiMjIyMg6I635Y+W5bCB6Z2iCgpgYGAKVVJMID0gY29udGVudDovL3Byb3ZpZGVySG9zdC9ib29rL2NvdmVyL3F1ZXJ5P3BhdGg9eHh4eApNZXRob2QgPSBxdWVyeQpgYGAK
+# 阅读[API](/app/src/main/java/io/legado/app/api/controller)
+
+## 对于[Web](/app/src/main/java/io/legado/app/web/)的配置
+
+您需要先在设置中启用"Web 服务"。
+
+## 使用
+
+### Web
+
+以下说明假设您的操作在本机进行，且开放端口为1234。  
+如果您要从远程计算机访问[阅读]()，请将`127.0.0.1`替换成手机IP。
+
+#### 插入单个书源
+
+请求BODY内容为`JSON`字符串，  
+格式参考[这个文件](/app/src/main/java/io/legado/app/data/entities/BookSource.kt)
+
+```
+URL = http://127.0.0.1:1234/saveBookSource
+Method = POST
+```
+
+#### 插入多个书源or订阅源
+
+请求BODY内容为`JSON`字符串，  
+格式参考[这个文件](/app/src/main/java/io/legado/app/data/entities/BookSource.kt)，**为数组格式**。
+
+```
+URL = http://127.0.0.1:1234/saveBookSources
+URL = http://127.0.0.1:1234/saveRssSources
+Method = POST
+```
+
+#### 获取书源
+
+```
+URL = http://127.0.0.1:1234/getBookSource?url=xxx
+URL = http://127.0.0.1:1234/getRssSource?url=xxx
+Method = GET
+``` 
+
+#### 获取所有书源or订阅源
+
+```
+URL = http://127.0.0.1:1234/getBookSources
+URL = http://127.0.0.1:1234/getRssSources
+Method = GET
+```
+
+#### 删除多个书源or订阅源
+
+请求BODY内容为`JSON`字符串，  
+格式参考[这个文件](/app/src/main/java/io/legado/app/data/entities/BookSource.kt)，**为数组格式**。
+
+```
+URL = http://127.0.0.1:1234/deleteBookSources
+URL = http://127.0.0.1:1234/deleteRssSources
+Method = POST
+```
+
+#### 调试源
+
+key为书源搜索关键词，tag为源链接
+
+```
+URL = ws://127.0.0.1:1235/bookSourceDebug
+URL = ws://127.0.0.1:1235/rssSourceDebug
+Message = { key: [String], tag: [String] }
+```
+
+#### 获取替换规则
+
+```
+URL = http://127.0.0.1:1234/getReplaceRules
+Method = GET
+```
+
+#### 替换规则管理
+
+请求BODY内容为`JSON`字符串，  
+替换规则参考[这个文件](/app/src/main/java/io/legado/app/data/entities/ReplaceRule.kt)。
+
+##### 删除
+
+```
+URL = http://127.0.0.1:1234/deleteReplaceRule
+Method = POST
+Body = [ReplaceRule]
+```
+##### 插入
+
+```
+URL = http://127.0.0.1:1234/saveReplaceRule
+Method = POST
+Body = [ReplaceRule]
+```
+
+##### 测试
+
+返回测试文本text替换结果
+
+```
+URL = http://127.0.0.1:1234/testReplaceRule
+Method = POST
+Body = { rule: [ReplaceRule], text: [String] }
+```
+
+#### 搜索在线书籍
+
+若想获取对应的书籍的目录正文 请先**插入书籍**以启用缓存，如果试读后决定不添加到书籍，请**删除书籍**
+
+```
+URL = ws://127.0.0.1:1235/searchBook
+Message = { key: [String] }
+```
+
+#### 插入书籍
+
+请求BODY内容为`JSON`字符串，  
+格式参考[这个文件](/app/src/main/java/io/legado/app/data/entities/Book.kt)。
+
+```
+URL = http://127.0.0.1:1234/saveBook
+Method = POST
+```
+
+#### 删除书籍
+
+```
+URL = http://127.0.0.1:1234/deleteBook
+Method = POST
+```
+
+#### 获取所有书籍
+
+```
+URL = http://127.0.0.1:1234/getBookshelf
+Method = GET
+```
+
+获取APP内的所有书籍。
+
+#### 获取书籍章节列表
+
+```
+URL = http://127.0.0.1:1234/getChapterList?url=xxx
+Method = GET
+```
+
+获取指定图书的章节列表。
+
+#### 获取书籍内容
+
+```
+URL = http://127.0.0.1:1234/getBookContent?url=xxx&index=1
+Method = GET
+```
+
+获取指定图书的第`index`章节的文本内容。
+
+#### 获取封面
+
+```
+URL = http://127.0.0.1:1234/cover?path=xxxxx
+Method = GET
+```
+
+#### 获取正文图片
+
+```
+URL = http://127.0.0.1:1234/image?url=${bookUrl}&path=${picUrl}&width=${width}
+Method = GET
+```
+
+#### 保存书籍进度
+
+请求BODY内容为`JSON`字符串，  
+格式参考[这个文件](/app/src/main/java/io/legado/app/data/entities/BookProgress.kt)。
+
+```
+URL = http://127.0.0.1:1234/saveBookProgress
+Method = POST
+```
+
+### [Content Provider](/app/src/main/java/io/legado/app/api/ReaderProvider.kt)
+
+
+* 需声明`io.legado.READ_WRITE`权限
+* `providerHost`为`包名.readerProvider`, 如`io.legado.app.release.readerProvider`,不同包的地址不同,防止冲突安装失败
+* 以下出现的`providerHost`请自行替换
+
+#### 插入单个书源or订阅源
+
+创建`Key="json"`的`ContentValues`，内容为`JSON`字符串，  
+格式参考[这个文件](/app/src/main/java/io/legado/app/data/entities/BookSource.kt)
+
+```
+URL = content://providerHost/bookSource/insert
+URL = content://providerHost/rssSource/insert
+Method = insert
+```
+
+#### 插入多个书源or订阅源
+
+创建`Key="json"`的`ContentValues`，内容为`JSON`字符串，  
+格式参考[这个文件](/app/src/main/java/io/legado/app/data/entities/BookSource.kt)，**为数组格式**。
+
+```
+URL = content://providerHost/bookSources/insert
+URL = content://providerHost/rssSources/insert
+Method = insert
+```
+
+#### 获取书源or订阅源
+
+获取指定URL对应的书源信息。  
+用`Cursor.getString(0)`取出返回结果。
+
+```
+URL = content://providerHost/bookSource/query?url=xxx
+URL = content://providerHost/rssSource/query?url=xxx
+Method = query
+```
+
+#### 获取所有书源or订阅源
+
+获取APP内的所有订阅源。  
+用`Cursor.getString(0)`取出返回结果。
+
+```
+URL = content://providerHost/bookSources/query
+URL = content://providerHost/rssSources/query
+Method = query
+```
+
+#### 删除多个书源or订阅源
+
+创建`Key="json"`的`ContentValues`，内容为`JSON`字符串，  
+格式参考[这个文件](/app/src/main/java/io/legado/app/data/entities/BookSource.kt)，**为数组格式**。
+
+```
+URL = content://providerHost/bookSources/delete
+URL = content://providerHost/rssSources/delete
+Method = delete
+```
+
+#### 插入书籍
+
+创建`Key="json"`的`ContentValues`，内容为`JSON`字符串，  
+格式参考[这个文件](/app/src/main/java/io/legado/app/data/entities/Book.kt)。
+
+```
+URL = content://providerHost/book/insert
+Method = insert
+```
+
+#### 获取所有书籍
+
+获取APP内的所有书籍。  
+用`Cursor.getString(0)`取出返回结果。
+
+```
+URL = content://providerHost/books/query
+Method = query
+```
+
+#### 获取书籍章节列表
+
+获取指定图书的章节列表。   
+用`Cursor.getString(0)`取出返回结果。
+
+```
+URL = content://providerHost/book/chapter/query?url=xxx
+Method = query
+```
+
+#### 获取书籍内容
+
+获取指定图书的第`index`章节的文本内容。     
+用`Cursor.getString(0)`取出返回结果。
+
+```
+URL = content://providerHost/book/content/query?url=xxx&index=1
+Method = query
+```
+
+#### 获取封面
+
+```
+URL = content://providerHost/book/cover/query?path=xxxx
+Method = query
+```

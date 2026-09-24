@@ -1,1 +1,30 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBCbG9jayBQcmVzZW50YXRpb24gTW9kdWxlICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1ibGtwcmVzLTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDA1IFczQyAoTUlULCBFUkNJTSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLWJsa3ByZXMtMS5tb2QsdiAxLjEgMjAxMC8wNy8yOSAxMzo0Mjo0NiBiZXJ0YWlscyBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VMRU1FTlRTIFhIVE1MIEJsb2NrIFByZXNlbnRhdGlvbiAxLjAvL0VOIgogICAgICAgICAgIFNZU1RFTSAiaHR0cDovL3d3dy53My5vcmcvTWFya1VwL0RURC94aHRtbC1ibGtwcmVzLTEubW9kIgoKICAgICAgICAgUmV2aXNpb25zOgogICAgICAgICAobm9uZSkKICAgICAgICAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBCbG9jayBQcmVzZW50YXRpb25hbCBFbGVtZW50cwoKICAgICAgICAgICAgaHIKCiAgICAgICAgIFRoaXMgbW9kdWxlIGRlY2xhcmVzIHRoZSBlbGVtZW50cyBhbmQgdGhlaXIgYXR0cmlidXRlcyB1c2VkIHRvCiAgICAgICAgIHN1cHBvcnQgYmxvY2stbGV2ZWwgcHJlc2VudGF0aW9uYWwgbWFya3VwLgogICAgLS0+CgogICAgPCFFTlRJVFkgJSBoci5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVoci5lbGVtZW50O1s8IUVOVElUWSAlIGhyLmNvbnRlbnQgICJFTVBUWSIgPjwhRU5USVRZICUgaHIucW5hbWUgICJociIgPjwhRUxFTUVOVCAlaHIucW5hbWU7ICAlaHIuY29udGVudDsgPjwhLS0gZW5kIG9mIGhyLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBoci5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVoci5hdHRsaXN0O1s8IUFUVExJU1QgJWhyLnFuYW1lOyVDb21tb24uYXR0cmliOz48IS0tIGVuZCBvZiBoci5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gZW5kIG9mIHhodG1sLWJsa3ByZXMtMS5tb2QgLS0+Cg==
+<!-- ...................................................................... -->
+    <!-- XHTML Block Presentation Module  ..................................... -->
+    <!-- file: xhtml-blkpres-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-blkpres-1.mod,v 1.1 2010/07/29 13:42:46 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Block Presentation 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-blkpres-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Block Presentational Elements
+
+            hr
+
+         This module declares the elements and their attributes used to
+         support block-level presentational markup.
+    -->
+
+    <!ENTITY % hr.element  "INCLUDE" ><![%hr.element;[<!ENTITY % hr.content  "EMPTY" ><!ENTITY % hr.qname  "hr" ><!ELEMENT %hr.qname;  %hr.content; ><!-- end of hr.element -->]]>
+
+    <!ENTITY % hr.attlist  "INCLUDE" ><![%hr.attlist;[<!ATTLIST %hr.qname;%Common.attrib;><!-- end of hr.attlist -->]]>
+
+    <!-- end of xhtml-blkpres-1.mod -->

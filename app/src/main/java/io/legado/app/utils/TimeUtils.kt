@@ -1,1 +1,52 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQga290bGluLm1hdGguYWJzCgpmdW4gTG9uZy50b1RpbWVBZ28oKTogU3RyaW5nIHsKICAgIHZhbCBjdXJUaW1lID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgIHZhbCB0aW1lID0gdGhpcwogICAgdmFsIHNlY29uZHMgPSBhYnMoU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkgLSB0aW1lKSAvIDEwMDBmCiAgICB2YWwgZW5kID0gaWYgKHRpbWUgPCBjdXJUaW1lKSAi5YmNIiBlbHNlICLlkI4iCgogICAgdmFsIHN0YXJ0ID0gd2hlbiB7CiAgICAgICAgc2Vjb25kcyA8IDYwIC0+ICIke3NlY29uZHMudG9JbnQoKX3np5IiCiAgICAgICAgc2Vjb25kcyA8IDM2MDAgLT4gewogICAgICAgICAgICB2YWwgbWludXRlcyA9IHNlY29uZHMgLyA2MGYKICAgICAgICAgICAgIiR7bWludXRlcy50b0ludCgpfeWIhumSnyIKICAgICAgICB9CiAgICAgICAgc2Vjb25kcyA8IDg2NDAwIC0+IHsKICAgICAgICAgICAgdmFsIGhvdXJzID0gc2Vjb25kcyAvIDM2MDBmCiAgICAgICAgICAgICIke2hvdXJzLnRvSW50KCl95bCP5pe2IgogICAgICAgIH0KICAgICAgICBzZWNvbmRzIDwgNjA0ODAwIC0+IHsKICAgICAgICAgICAgdmFsIGRheXMgPSBzZWNvbmRzIC8gODY0MDBmCiAgICAgICAgICAgICIke2RheXMudG9JbnQoKX3lpKkiCiAgICAgICAgfQogICAgICAgIHNlY29uZHMgPCAyXzYyOF8wMDAgLT4gewogICAgICAgICAgICB2YWwgd2Vla3MgPSBzZWNvbmRzIC8gNjA0ODAwZgogICAgICAgICAgICAiJHt3ZWVrcy50b0ludCgpfeWRqCIKICAgICAgICB9CiAgICAgICAgc2Vjb25kcyA8IDMxXzUzNl8wMDAgLT4gewogICAgICAgICAgICB2YWwgbW9udGhzID0gc2Vjb25kcyAvIDJfNjI4XzAwMGYKICAgICAgICAgICAgIiR7bW9udGhzLnRvSW50KCl95pyIIgogICAgICAgIH0KICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgdmFsIHllYXJzID0gc2Vjb25kcyAvIDMxXzUzNl8wMDBmCiAgICAgICAgICAgICIke3llYXJzLnRvSW50KCl95bm0IgogICAgICAgIH0KICAgIH0KICAgIHJldHVybiBzdGFydCArIGVuZAp9CgpmdW4gSW50LnRvRHVyYXRpb25UaW1lKCk6IFN0cmluZyB7CiAgICB2YWwgdG90YWxTZWNvbmRzID0gdGhpcyAvIDEwMDAKICAgIHZhbCBob3VycyA9IHRvdGFsU2Vjb25kcyAvIDM2MDAKICAgIHZhbCBtaW51dGVzID0gKHRvdGFsU2Vjb25kcyAlIDM2MDApIC8gNjAKICAgIHZhbCBzZWNvbmRzID0gdG90YWxTZWNvbmRzICUgNjAKCiAgICByZXR1cm4gaWYgKGhvdXJzID4gMCkgewogICAgICAgICIlZDolMDJkOiUwMmQiLmZvcm1hdChob3VycywgbWludXRlcywgc2Vjb25kcykKICAgIH0gZWxzZSB7CiAgICAgICAgIiUwMmQ6JTAyZCIuZm9ybWF0KG1pbnV0ZXMsIHNlY29uZHMpCiAgICB9Cn0K
+package io.legado.app.utils
+
+import kotlin.math.abs
+
+fun Long.toTimeAgo(): String {
+    val curTime = System.currentTimeMillis()
+    val time = this
+    val seconds = abs(System.currentTimeMillis() - time) / 1000f
+    val end = if (time < curTime) "前" else "后"
+
+    val start = when {
+        seconds < 60 -> "${seconds.toInt()}秒"
+        seconds < 3600 -> {
+            val minutes = seconds / 60f
+            "${minutes.toInt()}分钟"
+        }
+        seconds < 86400 -> {
+            val hours = seconds / 3600f
+            "${hours.toInt()}小时"
+        }
+        seconds < 604800 -> {
+            val days = seconds / 86400f
+            "${days.toInt()}天"
+        }
+        seconds < 2_628_000 -> {
+            val weeks = seconds / 604800f
+            "${weeks.toInt()}周"
+        }
+        seconds < 31_536_000 -> {
+            val months = seconds / 2_628_000f
+            "${months.toInt()}月"
+        }
+        else -> {
+            val years = seconds / 31_536_000f
+            "${years.toInt()}年"
+        }
+    }
+    return start + end
+}
+
+fun Int.toDurationTime(): String {
+    val totalSeconds = this / 1000
+    val hours = totalSeconds / 3600
+    val minutes = (totalSeconds % 3600) / 60
+    val seconds = totalSeconds % 60
+
+    return if (hours > 0) {
+        "%d:%02d:%02d".format(hours, minutes, seconds)
+    } else {
+        "%02d:%02d".format(minutes, seconds)
+    }
+}

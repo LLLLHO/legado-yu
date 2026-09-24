@@ -1,1 +1,46 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uQXJyYXkKaW1wb3J0IGphdmEubmlvLmNoYXJzZXQuU3RhbmRhcmRDaGFyc2V0cwppbXBvcnQgamF2YS51dGlsLlVVSUQKCi8qKiBQYXJzZXMgdGhlIHByZS1Sb29tIENhY2hlTWFuYWdlciByZXByZXNlbnRhdGlvbiB3aXRob3V0IG11dGF0aW5nIHN0b3JhZ2UuICovCm9iamVjdCBBdXRvVGFza0xlZ2FjeU1pZ3JhdGlvbiB7CiAgICBjb25zdCB2YWwgQ0FDSEVfS0VZID0gImF1dG9UYXNrUnVsZXMiCgogICAgZnVuIHBhcnNlKGpzb246IFN0cmluZyk6IFJlc3VsdDxMaXN0PEF1dG9UYXNrUnVsZT4+ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIHZhbCBydWxlcyA9IEdTT04uZnJvbUpzb25BcnJheTxBdXRvVGFza1J1bGU+KGpzb24pLmdldE9yVGhyb3coKQogICAgICAgIG5vcm1hbGl6ZShydWxlcykKICAgIH0KCiAgICBpbnRlcm5hbCBmdW4gbm9ybWFsaXplKHJ1bGVzOiBMaXN0PEF1dG9UYXNrUnVsZT4pOiBMaXN0PEF1dG9UYXNrUnVsZT4gewogICAgICAgIHZhbCB1c2VkSWRzID0gSGFzaFNldDxTdHJpbmc+KHJ1bGVzLnNpemUpCiAgICAgICAgcmV0dXJuIHJ1bGVzLm1hcEluZGV4ZWQgeyBpbmRleCwgcnVsZSAtPgogICAgICAgICAgICB2YWwgcmF3SWQ6IFN0cmluZz8gPSBydWxlLmlkCiAgICAgICAgICAgIHZhbCByYXdOYW1lOiBTdHJpbmc/ID0gcnVsZS5uYW1lCiAgICAgICAgICAgIHZhbCByYXdTY3JpcHQ6IFN0cmluZz8gPSBydWxlLnNjcmlwdAogICAgICAgICAgICB2YWwgcHJlZmVycmVkSWQgPSByYXdJZD8udHJpbSgpLm9yRW1wdHkoKQogICAgICAgICAgICB2YWwgaWQgPSB1bmlxdWVJZChwcmVmZXJyZWRJZCwgaW5kZXgsIHVzZWRJZHMpCiAgICAgICAgICAgIHJ1bGUuY29weSgKICAgICAgICAgICAgICAgIGlkID0gaWQsCiAgICAgICAgICAgICAgICBuYW1lID0gcmF3TmFtZS5vckVtcHR5KCksCiAgICAgICAgICAgICAgICBjcm9uID0gcnVsZS5jcm9uPy50cmltKCk/LnRha2VJZihTdHJpbmc6OmlzTm90RW1wdHkpCiAgICAgICAgICAgICAgICAgICAgPzogQXV0b1Rhc2tSdWxlLkRFRkFVTFRfQ1JPTiwKICAgICAgICAgICAgICAgIHNjcmlwdCA9IHJhd1NjcmlwdC5vckVtcHR5KCksCiAgICAgICAgICAgICAgICBzb3J0T3JkZXIgPSBpbmRleAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVuaXF1ZUlkKHByZWZlcnJlZElkOiBTdHJpbmcsIGluZGV4OiBJbnQsIHVzZWRJZHM6IE11dGFibGVTZXQ8U3RyaW5nPik6IFN0cmluZyB7CiAgICAgICAgaWYgKHByZWZlcnJlZElkLmlzTm90RW1wdHkoKSAmJiB1c2VkSWRzLmFkZChwcmVmZXJyZWRJZCkpIHJldHVybiBwcmVmZXJyZWRJZAogICAgICAgIHZhciBzYWx0ID0gMAogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIHZhbCBzZWVkID0gImxlZ2FjeS1hdXRvLXRhc2t8JGluZGV4fCRzYWx0fCRwcmVmZXJyZWRJZCIKICAgICAgICAgICAgdmFsIGdlbmVyYXRlZCA9IFVVSUQubmFtZVVVSURGcm9tQnl0ZXMoc2VlZC50b0J5dGVBcnJheShTdGFuZGFyZENoYXJzZXRzLlVURl84KSkudG9TdHJpbmcoKQogICAgICAgICAgICBpZiAodXNlZElkcy5hZGQoZ2VuZXJhdGVkKSkgcmV0dXJuIGdlbmVyYXRlZAogICAgICAgICAgICBzYWx0KysKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.model
+
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonArray
+import java.nio.charset.StandardCharsets
+import java.util.UUID
+
+/** Parses the pre-Room CacheManager representation without mutating storage. */
+object AutoTaskLegacyMigration {
+    const val CACHE_KEY = "autoTaskRules"
+
+    fun parse(json: String): Result<List<AutoTaskRule>> = runCatching {
+        val rules = GSON.fromJsonArray<AutoTaskRule>(json).getOrThrow()
+        normalize(rules)
+    }
+
+    internal fun normalize(rules: List<AutoTaskRule>): List<AutoTaskRule> {
+        val usedIds = HashSet<String>(rules.size)
+        return rules.mapIndexed { index, rule ->
+            val rawId: String? = rule.id
+            val rawName: String? = rule.name
+            val rawScript: String? = rule.script
+            val preferredId = rawId?.trim().orEmpty()
+            val id = uniqueId(preferredId, index, usedIds)
+            rule.copy(
+                id = id,
+                name = rawName.orEmpty(),
+                cron = rule.cron?.trim()?.takeIf(String::isNotEmpty)
+                    ?: AutoTaskRule.DEFAULT_CRON,
+                script = rawScript.orEmpty(),
+                sortOrder = index
+            )
+        }
+    }
+
+    private fun uniqueId(preferredId: String, index: Int, usedIds: MutableSet<String>): String {
+        if (preferredId.isNotEmpty() && usedIds.add(preferredId)) return preferredId
+        var salt = 0
+        while (true) {
+            val seed = "legacy-auto-task|$index|$salt|$preferredId"
+            val generated = UUID.nameUUIDFromBytes(seed.toByteArray(StandardCharsets.UTF_8)).toString()
+            if (usedIds.add(generated)) return generated
+            salt++
+        }
+    }
+}

@@ -1,1 +1,8 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIFBhbG1Eb2NIZWFkZXIoCiAgICB2YWwgY29tcHJlc3Npb246IEludCwKICAgIHZhbCBudW1UZXh0UmVjb3JkczogSW50LAogICAgdmFsIHJlY29yZFNpemU6IEludCwKICAgIHZhbCBlbmNyeXB0aW9uOiBJbnQKKQo=
+package io.legado.app.lib.mobi.entities
+
+data class PalmDocHeader(
+    val compression: Int,
+    val numTextRecords: Int,
+    val recordSize: Int,
+    val encryption: Int
+)

@@ -1,1 +1,184 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNhbnZhcwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYWludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0RgppbXBvcnQgYW5kcm9pZC51dGlsLkF0dHJpYnV0ZVNldAppbXBvcnQgYW5kcm9pZC53aWRnZXQuUmVsYXRpdmVMYXlvdXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRDb21wYXRDb2xvcgoKLyoqCiAqIFNoYWRvd0xheW91dC5qYXZhCiAqCiAqIENyZWF0ZWQgYnkgbGlqaWFua3VuIG9uIDE3LzgvMTEuCiAqLwpAU3VwcHJlc3MoInVudXNlZCIpCmNsYXNzIFNoYWRvd0xheW91dCBASnZtT3ZlcmxvYWRzIGNvbnN0cnVjdG9yKAogICAgY29udGV4dDogQ29udGV4dCwKICAgIGF0dHJzOiBBdHRyaWJ1dGVTZXQ/ID0gbnVsbAopIDogUmVsYXRpdmVMYXlvdXQoY29udGV4dCwgYXR0cnMpIHsKICAgIHByaXZhdGUgdmFsIG1QYWludCA9CiAgICAgICAgUGFpbnQoUGFpbnQuQU5USV9BTElBU19GTEFHKQogICAgcHJpdmF0ZSB2YWwgbVJlY3RGID0gUmVjdEYoKQoKICAgIC8qKgogICAgICog6Zi05b2x55qE6aKc6ImyCiAgICAgKi8KICAgIHByaXZhdGUgdmFyIG1TaGFkb3dDb2xvciA9IENvbG9yLlRSQU5TUEFSRU5UCgogICAgLyoqCiAgICAgKiDpmLTlvbHnmoTlpKflsI/ojIPlm7QKICAgICAqLwogICAgcHJpdmF0ZSB2YXIgbVNoYWRvd1JhZGl1cyA9IDBmCgogICAgLyoqCiAgICAgKiDpmLTlvbEgeCDovbTnmoTlgY/np7vph48KICAgICAqLwogICAgcHJpdmF0ZSB2YXIgbVNoYWRvd0R4ID0gMGYKCiAgICAvKioKICAgICAqIOmYtOW9sSB5IOi9tOeahOWBj+enu+mHjwogICAgICovCiAgICBwcml2YXRlIHZhciBtU2hhZG93RHkgPSAwZgoKICAgIC8qKgogICAgICog6Zi05b2x5pi+56S655qE6L6555WMCiAgICAgKi8KICAgIHByaXZhdGUgdmFyIG1TaGFkb3dTaWRlID0gQUxMCgogICAgLyoqCiAgICAgKiDpmLTlvbHnmoTlvaLnirbvvIzlnIblvaIv55+p5b2iCiAgICAgKi8KICAgIHByaXZhdGUgdmFyIG1TaGFkb3dTaGFwZSA9IFNIQVBFX1JFQ1RBTkdMRQoKCiAgICBpbml0IHsKICAgICAgICBzZXRMYXllclR5cGUoTEFZRVJfVFlQRV9TT0ZUV0FSRSwgbnVsbCkgLy8g5YWz6Zet56Gs5Lu25Yqg6YCfCiAgICAgICAgc2V0V2lsbE5vdERyYXcoZmFsc2UpIC8vIOiwg+eUqOatpOaWueazleWQju+8jOaJjeS8muaJp+ihjCBvbkRyYXcoQ2FudmFzKSDmlrnms5UKICAgICAgICB2YWwgdHlwZWRBcnJheSA9CiAgICAgICAgICAgIGNvbnRleHQub2J0YWluU3R5bGVkQXR0cmlidXRlcyhhdHRycywgUi5zdHlsZWFibGUuU2hhZG93TGF5b3V0KQogICAgICAgIG1TaGFkb3dDb2xvciA9IHR5cGVkQXJyYXkuZ2V0Q29sb3IoCiAgICAgICAgICAgIFIuc3R5bGVhYmxlLlNoYWRvd0xheW91dF9zaGFkb3dDb2xvciwKICAgICAgICAgICAgY29udGV4dC5nZXRDb21wYXRDb2xvcihhbmRyb2lkLlIuY29sb3IuYmxhY2spCiAgICAgICAgKQogICAgICAgIG1TaGFkb3dSYWRpdXMgPQogICAgICAgICAgICB0eXBlZEFycmF5LmdldERpbWVuc2lvbihSLnN0eWxlYWJsZS5TaGFkb3dMYXlvdXRfc2hhZG93UmFkaXVzLCBkaXAycHgoMGYpKQogICAgICAgIG1TaGFkb3dEeCA9IHR5cGVkQXJyYXkuZ2V0RGltZW5zaW9uKFIuc3R5bGVhYmxlLlNoYWRvd0xheW91dF9zaGFkb3dEeCwgZGlwMnB4KDBmKSkKICAgICAgICBtU2hhZG93RHkgPSB0eXBlZEFycmF5LmdldERpbWVuc2lvbihSLnN0eWxlYWJsZS5TaGFkb3dMYXlvdXRfc2hhZG93RHksIGRpcDJweCgwZikpCiAgICAgICAgbVNoYWRvd1NpZGUgPQogICAgICAgICAgICB0eXBlZEFycmF5LmdldEludChSLnN0eWxlYWJsZS5TaGFkb3dMYXlvdXRfc2hhZG93U2lkZSwgQUxMKQogICAgICAgIG1TaGFkb3dTaGFwZSA9IHR5cGVkQXJyYXkuZ2V0SW50KAogICAgICAgICAgICBSLnN0eWxlYWJsZS5TaGFkb3dMYXlvdXRfc2hhZG93U2hhcGUsCiAgICAgICAgICAgIFNIQVBFX1JFQ1RBTkdMRQogICAgICAgICkKICAgICAgICB0eXBlZEFycmF5LnJlY3ljbGUoKQoKICAgICAgICBzZXRVcFNoYWRvd1BhaW50KCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25NZWFzdXJlKHdpZHRoTWVhc3VyZVNwZWM6IEludCwgaGVpZ2h0TWVhc3VyZVNwZWM6IEludCkgewogICAgICAgIHN1cGVyLm9uTWVhc3VyZSh3aWR0aE1lYXN1cmVTcGVjLCBoZWlnaHRNZWFzdXJlU3BlYykKICAgICAgICB2YWwgZWZmZWN0ID0gbVNoYWRvd1JhZGl1cyArIGRpcDJweCg1ZikKICAgICAgICB2YXIgcmVjdExlZnQgPSAwZgogICAgICAgIHZhciByZWN0VG9wID0gMGYKICAgICAgICB2YXIgcmVjdFJpZ2h0ID0gdGhpcy5tZWFzdXJlZFdpZHRoLnRvRmxvYXQoKQogICAgICAgIHZhciByZWN0Qm90dG9tID0gdGhpcy5tZWFzdXJlZEhlaWdodC50b0Zsb2F0KCkKICAgICAgICB2YXIgcGFkZGluZ0xlZnQgPSAwCiAgICAgICAgdmFyIHBhZGRpbmdUb3AgPSAwCiAgICAgICAgdmFyIHBhZGRpbmdSaWdodCA9IDAKICAgICAgICB2YXIgcGFkZGluZ0JvdHRvbSA9IDAKICAgICAgICB0aGlzLndpZHRoCiAgICAgICAgaWYgKG1TaGFkb3dTaWRlIGFuZCBMRUZUID09IExFRlQpIHsKICAgICAgICAgICAgcmVjdExlZnQgPSBlZmZlY3QKICAgICAgICAgICAgcGFkZGluZ0xlZnQgPSBlZmZlY3QudG9JbnQoKQogICAgICAgIH0KICAgICAgICBpZiAobVNoYWRvd1NpZGUgYW5kIFRPUCA9PSBUT1ApIHsKICAgICAgICAgICAgcmVjdFRvcCA9IGVmZmVjdAogICAgICAgICAgICBwYWRkaW5nVG9wID0gZWZmZWN0LnRvSW50KCkKICAgICAgICB9CiAgICAgICAgaWYgKG1TaGFkb3dTaWRlIGFuZCBSSUdIVCA9PSBSSUdIVCkgewogICAgICAgICAgICByZWN0UmlnaHQgPSB0aGlzLm1lYXN1cmVkV2lkdGggLSBlZmZlY3QKICAgICAgICAgICAgcGFkZGluZ1JpZ2h0ID0gZWZmZWN0LnRvSW50KCkKICAgICAgICB9CiAgICAgICAgaWYgKG1TaGFkb3dTaWRlIGFuZCBCT1RUT00gPT0gQk9UVE9NKSB7CiAgICAgICAgICAgIHJlY3RCb3R0b20gPSB0aGlzLm1lYXN1cmVkSGVpZ2h0IC0gZWZmZWN0CiAgICAgICAgICAgIHBhZGRpbmdCb3R0b20gPSBlZmZlY3QudG9JbnQoKQogICAgICAgIH0KICAgICAgICBpZiAobVNoYWRvd0R5ICE9IDAuMGYpIHsKICAgICAgICAgICAgcmVjdEJvdHRvbSAtPSBtU2hhZG93RHkKICAgICAgICAgICAgcGFkZGluZ0JvdHRvbSArPSBtU2hhZG93RHkudG9JbnQoKQogICAgICAgIH0KICAgICAgICBpZiAobVNoYWRvd0R4ICE9IDAuMGYpIHsKICAgICAgICAgICAgcmVjdFJpZ2h0IC09IG1TaGFkb3dEeAogICAgICAgICAgICBwYWRkaW5nUmlnaHQgKz0gbVNoYWRvd0R4LnRvSW50KCkKICAgICAgICB9CiAgICAgICAgbVJlY3RGLmxlZnQgPSByZWN0TGVmdAogICAgICAgIG1SZWN0Ri50b3AgPSByZWN0VG9wCiAgICAgICAgbVJlY3RGLnJpZ2h0ID0gcmVjdFJpZ2h0CiAgICAgICAgbVJlY3RGLmJvdHRvbSA9IHJlY3RCb3R0b20KICAgICAgICBzZXRQYWRkaW5nKHBhZGRpbmdMZWZ0LCBwYWRkaW5nVG9wLCBwYWRkaW5nUmlnaHQsIHBhZGRpbmdCb3R0b20pCiAgICB9CgogICAgLyoqCiAgICAgKiDnnJ/mraPnu5jliLbpmLTlvbHnmoTmlrnms5UKICAgICAqLwogICAgb3ZlcnJpZGUgZnVuIG9uRHJhdyhjYW52YXM6IENhbnZhcykgewogICAgICAgIHN1cGVyLm9uRHJhdyhjYW52YXMpCiAgICAgICAgc2V0VXBTaGFkb3dQYWludCgpCiAgICAgICAgaWYgKG1TaGFkb3dTaGFwZSA9PSBTSEFQRV9SRUNUQU5HTEUpIHsKICAgICAgICAgICAgY2FudmFzLmRyYXdSZWN0KG1SZWN0RiwgbVBhaW50KQogICAgICAgIH0gZWxzZSBpZiAobVNoYWRvd1NoYXBlID09IFNIQVBFX09WQUwpIHsKICAgICAgICAgICAgY2FudmFzLmRyYXdDaXJjbGUoCiAgICAgICAgICAgICAgICBtUmVjdEYuY2VudGVyWCgpLAogICAgICAgICAgICAgICAgbVJlY3RGLmNlbnRlclkoKSwKICAgICAgICAgICAgICAgIG1SZWN0Ri53aWR0aCgpLmNvZXJjZUF0TW9zdChtUmVjdEYuaGVpZ2h0KCkpIC8gMiwKICAgICAgICAgICAgICAgIG1QYWludAogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzZXRTaGFkb3dDb2xvcihzaGFkb3dDb2xvcjogSW50KSB7CiAgICAgICAgbVNoYWRvd0NvbG9yID0gc2hhZG93Q29sb3IKICAgICAgICByZXF1ZXN0TGF5b3V0KCkKICAgICAgICBwb3N0SW52YWxpZGF0ZSgpCiAgICB9CgogICAgZnVuIHNldFNoYWRvd1JhZGl1cyhzaGFkb3dSYWRpdXM6IEZsb2F0KSB7CiAgICAgICAgbVNoYWRvd1JhZGl1cyA9IHNoYWRvd1JhZGl1cwogICAgICAgIHJlcXVlc3RMYXlvdXQoKQogICAgICAgIHBvc3RJbnZhbGlkYXRlKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzZXRVcFNoYWRvd1BhaW50KCkgewogICAgICAgIG1QYWludC5yZXNldCgpCiAgICAgICAgbVBhaW50LmlzQW50aUFsaWFzID0gdHJ1ZQogICAgICAgIG1QYWludC5jb2xvciA9IENvbG9yLlRSQU5TUEFSRU5UCiAgICAgICAgbVBhaW50LnNldFNoYWRvd0xheWVyKG1TaGFkb3dSYWRpdXMsIG1TaGFkb3dEeCwgbVNoYWRvd0R5LCBtU2hhZG93Q29sb3IpCiAgICB9CgogICAgLyoqCiAgICAgKiBkaXAycHggZHAg5YC86L2sIHB4IOWAvAogICAgICoKICAgICAqIEBwYXJhbSBkcFZhbHVlIGRwIOWAvAogICAgICogQHJldHVybiBweCDlgLwKICAgICAqLwogICAgcHJpdmF0ZSBmdW4gZGlwMnB4KGRwVmFsdWU6IEZsb2F0KTogRmxvYXQgewogICAgICAgIHZhbCBkbSA9IGNvbnRleHQucmVzb3VyY2VzLmRpc3BsYXlNZXRyaWNzCiAgICAgICAgdmFsIHNjYWxlID0gZG0uZGVuc2l0eQogICAgICAgIHJldHVybiBkcFZhbHVlICogc2NhbGUgKyAwLjVmCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEFMTCA9IDB4MTExMQogICAgICAgIGNvbnN0IHZhbCBMRUZUID0gMHgwMDAxCiAgICAgICAgY29uc3QgdmFsIFRPUCA9IDB4MDAxMAogICAgICAgIGNvbnN0IHZhbCBSSUdIVCA9IDB4MDEwMAogICAgICAgIGNvbnN0IHZhbCBCT1RUT00gPSAweDEwMDAKICAgICAgICBjb25zdCB2YWwgU0hBUEVfUkVDVEFOR0xFID0gMHgwMDAxCiAgICAgICAgY29uc3QgdmFsIFNIQVBFX09WQUwgPSAweDAwMTAKICAgIH0KCn0=
+package io.legado.app.ui.widget
+
+import android.content.Context
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Paint
+import android.graphics.RectF
+import android.util.AttributeSet
+import android.widget.RelativeLayout
+import io.legado.app.R
+import io.legado.app.utils.getCompatColor
+
+/**
+ * ShadowLayout.java
+ *
+ * Created by lijiankun on 17/8/11.
+ */
+@Suppress("unused")
+class ShadowLayout @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : RelativeLayout(context, attrs) {
+    private val mPaint =
+        Paint(Paint.ANTI_ALIAS_FLAG)
+    private val mRectF = RectF()
+
+    /**
+     * 阴影的颜色
+     */
+    private var mShadowColor = Color.TRANSPARENT
+
+    /**
+     * 阴影的大小范围
+     */
+    private var mShadowRadius = 0f
+
+    /**
+     * 阴影 x 轴的偏移量
+     */
+    private var mShadowDx = 0f
+
+    /**
+     * 阴影 y 轴的偏移量
+     */
+    private var mShadowDy = 0f
+
+    /**
+     * 阴影显示的边界
+     */
+    private var mShadowSide = ALL
+
+    /**
+     * 阴影的形状，圆形/矩形
+     */
+    private var mShadowShape = SHAPE_RECTANGLE
+
+
+    init {
+        setLayerType(LAYER_TYPE_SOFTWARE, null) // 关闭硬件加速
+        setWillNotDraw(false) // 调用此方法后，才会执行 onDraw(Canvas) 方法
+        val typedArray =
+            context.obtainStyledAttributes(attrs, R.styleable.ShadowLayout)
+        mShadowColor = typedArray.getColor(
+            R.styleable.ShadowLayout_shadowColor,
+            context.getCompatColor(android.R.color.black)
+        )
+        mShadowRadius =
+            typedArray.getDimension(R.styleable.ShadowLayout_shadowRadius, dip2px(0f))
+        mShadowDx = typedArray.getDimension(R.styleable.ShadowLayout_shadowDx, dip2px(0f))
+        mShadowDy = typedArray.getDimension(R.styleable.ShadowLayout_shadowDy, dip2px(0f))
+        mShadowSide =
+            typedArray.getInt(R.styleable.ShadowLayout_shadowSide, ALL)
+        mShadowShape = typedArray.getInt(
+            R.styleable.ShadowLayout_shadowShape,
+            SHAPE_RECTANGLE
+        )
+        typedArray.recycle()
+
+        setUpShadowPaint()
+    }
+
+    override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+        super.onMeasure(widthMeasureSpec, heightMeasureSpec)
+        val effect = mShadowRadius + dip2px(5f)
+        var rectLeft = 0f
+        var rectTop = 0f
+        var rectRight = this.measuredWidth.toFloat()
+        var rectBottom = this.measuredHeight.toFloat()
+        var paddingLeft = 0
+        var paddingTop = 0
+        var paddingRight = 0
+        var paddingBottom = 0
+        this.width
+        if (mShadowSide and LEFT == LEFT) {
+            rectLeft = effect
+            paddingLeft = effect.toInt()
+        }
+        if (mShadowSide and TOP == TOP) {
+            rectTop = effect
+            paddingTop = effect.toInt()
+        }
+        if (mShadowSide and RIGHT == RIGHT) {
+            rectRight = this.measuredWidth - effect
+            paddingRight = effect.toInt()
+        }
+        if (mShadowSide and BOTTOM == BOTTOM) {
+            rectBottom = this.measuredHeight - effect
+            paddingBottom = effect.toInt()
+        }
+        if (mShadowDy != 0.0f) {
+            rectBottom -= mShadowDy
+            paddingBottom += mShadowDy.toInt()
+        }
+        if (mShadowDx != 0.0f) {
+            rectRight -= mShadowDx
+            paddingRight += mShadowDx.toInt()
+        }
+        mRectF.left = rectLeft
+        mRectF.top = rectTop
+        mRectF.right = rectRight
+        mRectF.bottom = rectBottom
+        setPadding(paddingLeft, paddingTop, paddingRight, paddingBottom)
+    }
+
+    /**
+     * 真正绘制阴影的方法
+     */
+    override fun onDraw(canvas: Canvas) {
+        super.onDraw(canvas)
+        setUpShadowPaint()
+        if (mShadowShape == SHAPE_RECTANGLE) {
+            canvas.drawRect(mRectF, mPaint)
+        } else if (mShadowShape == SHAPE_OVAL) {
+            canvas.drawCircle(
+                mRectF.centerX(),
+                mRectF.centerY(),
+                mRectF.width().coerceAtMost(mRectF.height()) / 2,
+                mPaint
+            )
+        }
+    }
+
+    fun setShadowColor(shadowColor: Int) {
+        mShadowColor = shadowColor
+        requestLayout()
+        postInvalidate()
+    }
+
+    fun setShadowRadius(shadowRadius: Float) {
+        mShadowRadius = shadowRadius
+        requestLayout()
+        postInvalidate()
+    }
+
+    private fun setUpShadowPaint() {
+        mPaint.reset()
+        mPaint.isAntiAlias = true
+        mPaint.color = Color.TRANSPARENT
+        mPaint.setShadowLayer(mShadowRadius, mShadowDx, mShadowDy, mShadowColor)
+    }
+
+    /**
+     * dip2px dp 值转 px 值
+     *
+     * @param dpValue dp 值
+     * @return px 值
+     */
+    private fun dip2px(dpValue: Float): Float {
+        val dm = context.resources.displayMetrics
+        val scale = dm.density
+        return dpValue * scale + 0.5f
+    }
+
+    companion object {
+        const val ALL = 0x1111
+        const val LEFT = 0x0001
+        const val TOP = 0x0010
+        const val RIGHT = 0x0100
+        const val BOTTOM = 0x1000
+        const val SHAPE_RECTANGLE = 0x0001
+        const val SHAPE_OVAL = 0x0010
+    }
+
+}

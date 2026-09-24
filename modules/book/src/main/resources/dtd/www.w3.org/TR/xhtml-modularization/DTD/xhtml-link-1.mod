@@ -1,1 +1,42 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBMaW5rIEVsZW1lbnQgTW9kdWxlICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1saW5rLTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDA1IFczQyAoTUlULCBFUkNJTSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLWxpbmstMS5tb2QsdiAxLjEgMjAxMC8wNy8yOSAxMzo0Mjo0NyBiZXJ0YWlscyBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VMRU1FTlRTIFhIVE1MIExpbmsgRWxlbWVudCAxLjAvL0VOIgogICAgICAgICAgIFNZU1RFTSAiaHR0cDovL3d3dy53My5vcmcvTWFya1VwL0RURC94aHRtbC1saW5rLTEubW9kIgoKICAgICAgICAgUmV2aXNpb25zOgogICAgICAgICAobm9uZSkKICAgICAgICAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBMaW5rIGVsZW1lbnQKCiAgICAgICAgICAgIGxpbmsKCiAgICAgICAgIFRoaXMgbW9kdWxlIGRlY2xhcmVzIHRoZSBsaW5rIGVsZW1lbnQgdHlwZSBhbmQgaXRzIGF0dHJpYnV0ZXMsCiAgICAgICAgIHdoaWNoIGNvdWxkIChpbiBwcmluY2lwbGUpIGJlIHVzZWQgdG8gZGVmaW5lIGRvY3VtZW50LWxldmVsIGxpbmtzCiAgICAgICAgIHRvIGV4dGVybmFsIHJlc291cmNlcyBzdWNoIGFzOgoKICAgICAgICAgYSkgZm9yIGRvY3VtZW50IHNwZWNpZmljIHRvb2xiYXJzL21lbnVzLCBlLmcuIHN0YXJ0LCBjb250ZW50cywKICAgICAgICAgICAgcHJldmlvdXMsIG5leHQsIGluZGV4LCBlbmQsIGhlbHAKICAgICAgICAgYikgdG8gbGluayB0byBhIHNlcGFyYXRlIHN0eWxlIHNoZWV0IChyZWw9InN0eWxlc2hlZXQiKQogICAgICAgICBjKSB0byBtYWtlIGEgbGluayB0byBhIHNjcmlwdCAocmVsPSJzY3JpcHQiKQogICAgICAgICBkKSBieSBzdHlsZSBzaGVldHMgdG8gY29udHJvbCBob3cgY29sbGVjdGlvbnMgb2YgaHRtbCBub2RlcyBhcmUKICAgICAgICAgICAgcmVuZGVyZWQgaW50byBwcmludGVkIGRvY3VtZW50cwogICAgICAgICBlKSB0byBtYWtlIGEgbGluayB0byBhIHByaW50YWJsZSB2ZXJzaW9uIG9mIHRoaXMgZG9jdW1lbnQKICAgICAgICAgICAgZS5nLiBhIHBvc3RzY3JpcHQgb3IgcGRmIHZlcnNpb24gKHJlbD0iYWx0ZXJuYXRlIiBtZWRpYT0icHJpbnQiKQogICAgLS0+CgogICAgPCEtLSBsaW5rOiBNZWRpYS1JbmRlcGVuZGVudCBMaW5rIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCFFTlRJVFkgJSBsaW5rLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJWxpbmsuZWxlbWVudDtbPCFFTlRJVFkgJSBsaW5rLmNvbnRlbnQgICJFTVBUWSIgPjwhRU5USVRZICUgbGluay5xbmFtZSAgImxpbmsiID48IUVMRU1FTlQgJWxpbmsucW5hbWU7ICAlbGluay5jb250ZW50OyA+PCEtLSBlbmQgb2YgbGluay5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgbGluay5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVsaW5rLmF0dGxpc3Q7WzwhQVRUTElTVCAlbGluay5xbmFtZTslQ29tbW9uLmF0dHJpYjtjaGFyc2V0ICAgICAgJUNoYXJzZXQuZGF0YXR5cGU7ICAgICAgICNJTVBMSUVEaHJlZiAgICAgICAgICVVUkkuZGF0YXR5cGU7ICAgICAgICAgICAjSU1QTElFRGhyZWZsYW5nICAgICAlTGFuZ3VhZ2VDb2RlLmRhdGF0eXBlOyAgI0lNUExJRUR0eXBlICAgICAgICAgJUNvbnRlbnRUeXBlLmRhdGF0eXBlOyAgICNJTVBMSUVEcmVsICAgICAgICAgICVMaW5rVHlwZXMuZGF0YXR5cGU7ICAgICAjSU1QTElFRHJldiAgICAgICAgICAlTGlua1R5cGVzLmRhdGF0eXBlOyAgICAgI0lNUExJRURtZWRpYSAgICAgICAgJU1lZGlhRGVzYy5kYXRhdHlwZTsgICAgICNJTVBMSUVEPjwhLS0gZW5kIG9mIGxpbmsuYXR0bGlzdCAtLT5dXT4KCiAgICA8IS0tIGVuZCBvZiB4aHRtbC1saW5rLTEubW9kIC0tPgo=
+<!-- ...................................................................... -->
+    <!-- XHTML Link Element Module  ........................................... -->
+    <!-- file: xhtml-link-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-link-1.mod,v 1.1 2010/07/29 13:42:47 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Link Element 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-link-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Link element
+
+            link
+
+         This module declares the link element type and its attributes,
+         which could (in principle) be used to define document-level links
+         to external resources such as:
+
+         a) for document specific toolbars/menus, e.g. start, contents,
+            previous, next, index, end, help
+         b) to link to a separate style sheet (rel="stylesheet")
+         c) to make a link to a script (rel="script")
+         d) by style sheets to control how collections of html nodes are
+            rendered into printed documents
+         e) to make a link to a printable version of this document
+            e.g. a postscript or pdf version (rel="alternate" media="print")
+    -->
+
+    <!-- link: Media-Independent Link ...................... -->
+
+    <!ENTITY % link.element  "INCLUDE" ><![%link.element;[<!ENTITY % link.content  "EMPTY" ><!ENTITY % link.qname  "link" ><!ELEMENT %link.qname;  %link.content; ><!-- end of link.element -->]]>
+
+    <!ENTITY % link.attlist  "INCLUDE" ><![%link.attlist;[<!ATTLIST %link.qname;%Common.attrib;charset      %Charset.datatype;       #IMPLIEDhref         %URI.datatype;           #IMPLIEDhreflang     %LanguageCode.datatype;  #IMPLIEDtype         %ContentType.datatype;   #IMPLIEDrel          %LinkTypes.datatype;     #IMPLIEDrev          %LinkTypes.datatype;     #IMPLIEDmedia        %MediaDesc.datatype;     #IMPLIED><!-- end of link.attlist -->]]>
+
+    <!-- end of xhtml-link-1.mod -->

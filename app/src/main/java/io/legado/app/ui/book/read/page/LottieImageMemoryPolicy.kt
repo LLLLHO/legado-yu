@@ -1,1 +1,132 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlCgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5VdGY4U2hhMjU2CmltcG9ydCBqYXZhLnV0aWwuV2Vha0hhc2hNYXAKaW1wb3J0IGtvdGxpbi5tYXRoLmNlaWwKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgppbXBvcnQga290bGluLm1hdGguc3FydAoKaW50ZXJuYWwgZGF0YSBjbGFzcyBMb3R0aWVEZWNvZGVTaXplKHZhbCB3aWR0aDogSW50LCB2YWwgaGVpZ2h0OiBJbnQpCgppbnRlcm5hbCBkYXRhIGNsYXNzIExvdHRpZUltYWdlQ2FjaGVLZXkoCiAgICB2YWwgc291cmNlU2hhMjU2OiBTdHJpbmcsCiAgICB2YWwgd2lkdGg6IEludCwKICAgIHZhbCBoZWlnaHQ6IEludCwKICAgIHZhbCBkZWNvZGVyVmVyc2lvbjogSW50ID0gMQopCgppbnRlcm5hbCBvYmplY3QgTG90dGllSW1hZ2VNZW1vcnlQb2xpY3kgewogICAgY29uc3QgdmFsIE1BWF9FREdFID0gMTIwMAogICAgY29uc3QgdmFsIE1BWF9QSVhFTFMgPSAxXzQ0MF8wMDBMCiAgICBjb25zdCB2YWwgTUFYX0NPTVBPU0lUSU9OX1BJWEVMUyA9IDNfMDAwXzAwMEwKICAgIHByaXZhdGUgY29uc3QgdmFsIFFVQUxJVFlfU0NBTEUgPSAxLjI1ZgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUlOX0JVREdFVF9TQ0FMRSA9IDAuMjVmCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNSU5fQ0FDSEVfQllURVMgPSA4ICogMTAyNCAqIDEwMjQKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9DQUNIRV9CWVRFUyA9IDE2ICogMTAyNCAqIDEwMjQKICAgIHByaXZhdGUgdmFsIHNvdXJjZURpZ2VzdENhY2hlID0gV2Vha0hhc2hNYXA8U3RyaW5nLCBTdHJpbmc+KCkKCiAgICBmdW4gZGVjb2RlU2l6ZSgKICAgICAgICBhc3NldFdpZHRoOiBJbnQsCiAgICAgICAgYXNzZXRIZWlnaHQ6IEludCwKICAgICAgICB2aWV3V2lkdGg6IEludCwKICAgICAgICB2aWV3SGVpZ2h0OiBJbnQsCiAgICAgICAgY29tcG9zaXRpb25XaWR0aDogSW50LAogICAgICAgIGNvbXBvc2l0aW9uSGVpZ2h0OiBJbnQKICAgICk6IExvdHRpZURlY29kZVNpemU/IHsKICAgICAgICBpZiAoYXNzZXRXaWR0aCA8PSAwIHx8IGFzc2V0SGVpZ2h0IDw9IDAgfHwgdmlld1dpZHRoIDw9IDAgfHwgdmlld0hlaWdodCA8PSAwKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBjb21wV2lkdGggPSBjb21wb3NpdGlvbldpZHRoLnRha2VJZiB7IGl0ID4gMCB9ID86IGFzc2V0V2lkdGgKICAgICAgICB2YWwgY29tcEhlaWdodCA9IGNvbXBvc2l0aW9uSGVpZ2h0LnRha2VJZiB7IGl0ID4gMCB9ID86IGFzc2V0SGVpZ2h0CiAgICAgICAgdmFsIGZpdFNjYWxlID0gbWluKHZpZXdXaWR0aC50b0RvdWJsZSgpIC8gY29tcFdpZHRoLCB2aWV3SGVpZ2h0LnRvRG91YmxlKCkgLyBjb21wSGVpZ2h0KQogICAgICAgIGlmICghZml0U2NhbGUuaXNGaW5pdGUoKSB8fCBmaXRTY2FsZSA8PSAwLjApIHJldHVybiBudWxsCiAgICAgICAgdmFyIHdpZHRoID0gY2VpbChhc3NldFdpZHRoICogZml0U2NhbGUgKiBRVUFMSVRZX1NDQUxFKS50b0ludCgpLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICB2YXIgaGVpZ2h0ID0gY2VpbChhc3NldEhlaWdodCAqIGZpdFNjYWxlICogUVVBTElUWV9TQ0FMRSkudG9JbnQoKS5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgdmFsIGVkZ2VTY2FsZSA9IG1pbigxLjAsIE1BWF9FREdFLnRvRG91YmxlKCkgLyBtYXhPZih3aWR0aCwgaGVpZ2h0KSkKICAgICAgICB3aWR0aCA9ICh3aWR0aCAqIGVkZ2VTY2FsZSkudG9JbnQoKS5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgaGVpZ2h0ID0gKGhlaWdodCAqIGVkZ2VTY2FsZSkudG9JbnQoKS5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgdmFsIHBpeGVscyA9IHdpZHRoLnRvTG9uZygpICogaGVpZ2h0CiAgICAgICAgaWYgKHBpeGVscyA+IE1BWF9QSVhFTFMpIHsKICAgICAgICAgICAgdmFsIHBpeGVsU2NhbGUgPSBzcXJ0KE1BWF9QSVhFTFMudG9Eb3VibGUoKSAvIHBpeGVscykKICAgICAgICAgICAgd2lkdGggPSAod2lkdGggKiBwaXhlbFNjYWxlKS50b0ludCgpLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICAgICAgaGVpZ2h0ID0gKGhlaWdodCAqIHBpeGVsU2NhbGUpLnRvSW50KCkuY29lcmNlQXRMZWFzdCgxKQogICAgICAgIH0KICAgICAgICByZXR1cm4gTG90dGllRGVjb2RlU2l6ZSh3aWR0aCwgaGVpZ2h0KQogICAgfQoKICAgIGZ1biBmaXRTb3VyY2VJbnRvKHNvdXJjZVdpZHRoOiBJbnQsIHNvdXJjZUhlaWdodDogSW50LCBib3g6IExvdHRpZURlY29kZVNpemUpOiBMb3R0aWVEZWNvZGVTaXplPyB7CiAgICAgICAgaWYgKHNvdXJjZVdpZHRoIDw9IDAgfHwgc291cmNlSGVpZ2h0IDw9IDApIHJldHVybiBudWxsCiAgICAgICAgdmFsIHNjYWxlID0gbWluKDEuMCwgbWluKGJveC53aWR0aC50b0RvdWJsZSgpIC8gc291cmNlV2lkdGgsIGJveC5oZWlnaHQudG9Eb3VibGUoKSAvIHNvdXJjZUhlaWdodCkpCiAgICAgICAgcmV0dXJuIExvdHRpZURlY29kZVNpemUoCiAgICAgICAgICAgIHdpZHRoID0gKHNvdXJjZVdpZHRoICogc2NhbGUpLnRvSW50KCkuY29lcmNlQXRMZWFzdCgxKSwKICAgICAgICAgICAgaGVpZ2h0ID0gKHNvdXJjZUhlaWdodCAqIHNjYWxlKS50b0ludCgpLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICApCiAgICB9CgogICAgZnVuIHNhbXBsZVNpemUoc291cmNlV2lkdGg6IEludCwgc291cmNlSGVpZ2h0OiBJbnQsIHRhcmdldDogTG90dGllRGVjb2RlU2l6ZSk6IEludCB7CiAgICAgICAgaWYgKHNvdXJjZVdpZHRoIDw9IDAgfHwgc291cmNlSGVpZ2h0IDw9IDAgfHwgdGFyZ2V0LndpZHRoIDw9IDAgfHwgdGFyZ2V0LmhlaWdodCA8PSAwKSByZXR1cm4gMQogICAgICAgIHZhciBzYW1wbGUgPSAxCiAgICAgICAgd2hpbGUgKHNvdXJjZVdpZHRoIC8gKHNhbXBsZSAqIDJMKSA+PSB0YXJnZXQud2lkdGggJiYKICAgICAgICAgICAgc291cmNlSGVpZ2h0IC8gKHNhbXBsZSAqIDJMKSA+PSB0YXJnZXQuaGVpZ2h0CiAgICAgICAgKSB7CiAgICAgICAgICAgIHNhbXBsZSAqPSAyCiAgICAgICAgfQogICAgICAgIHJldHVybiBzYW1wbGUKICAgIH0KCiAgICBmdW4gZml0c0NvbXBvc2l0aW9uQnVkZ2V0KHNpemVzOiBDb2xsZWN0aW9uPExvdHRpZURlY29kZVNpemU+KTogQm9vbGVhbiB7CiAgICAgICAgdmFyIHBpeGVscyA9IDBMCiAgICAgICAgc2l6ZXMuZm9yRWFjaCB7IHNpemUgLT4KICAgICAgICAgICAgaWYgKHNpemUud2lkdGggPD0gMCB8fCBzaXplLmhlaWdodCA8PSAwKSByZXR1cm4gZmFsc2UKICAgICAgICAgICAgdmFsIG5leHQgPSBzaXplLndpZHRoLnRvTG9uZygpICogc2l6ZS5oZWlnaHQudG9Mb25nKCkKICAgICAgICAgICAgaWYgKG5leHQgPiBNQVhfQ09NUE9TSVRJT05fUElYRUxTIC0gcGl4ZWxzKSByZXR1cm4gZmFsc2UKICAgICAgICAgICAgcGl4ZWxzICs9IG5leHQKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICAvKioKICAgICAqIExpbmVhciBmYWN0b3IgdGhhdCBicmluZ3MgdGhlIGFnZ3JlZ2F0ZSBwaXhlbCBjb3N0IG9mIFtzaXplc10gaW5zaWRlCiAgICAgKiBbTUFYX0NPTVBPU0lUSU9OX1BJWEVMU10uIE92ZXJzaXplZCBwYWNrYWdlcyBhcmUgc2hydW5rIGluc3RlYWQgb2YgYmVpbmcKICAgICAqIHJlZnVzZWQsIHNvIGFuIGFkdmFuY2VkIHRpdGxlL3RpcCBzdGlsbCByZW5kZXJzIHJhdGhlciB0aGFuIGZhbGxpbmcgYmFjay4KICAgICAqLwogICAgZnVuIGNvbXBvc2l0aW9uQnVkZ2V0U2NhbGUoc2l6ZXM6IENvbGxlY3Rpb248TG90dGllRGVjb2RlU2l6ZT4pOiBGbG9hdCB7CiAgICAgICAgdmFyIHBpeGVscyA9IDBMCiAgICAgICAgc2l6ZXMuZm9yRWFjaCB7IHNpemUgLT4KICAgICAgICAgICAgaWYgKHNpemUud2lkdGggPD0gMCB8fCBzaXplLmhlaWdodCA8PSAwKSByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICBwaXhlbHMgKz0gc2l6ZS53aWR0aC50b0xvbmcoKSAqIHNpemUuaGVpZ2h0LnRvTG9uZygpCiAgICAgICAgfQogICAgICAgIGlmIChwaXhlbHMgPD0gTUFYX0NPTVBPU0lUSU9OX1BJWEVMUykgcmV0dXJuIDFmCiAgICAgICAgLy8gUGl4ZWxzIHNjYWxlIHdpdGggdGhlIHNxdWFyZSBvZiB0aGUgbGluZWFyIGZhY3Rvci4KICAgICAgICByZXR1cm4gc3FydChNQVhfQ09NUE9TSVRJT05fUElYRUxTLnRvRG91YmxlKCkgLyBwaXhlbHMudG9Eb3VibGUoKSkKICAgICAgICAgICAgLnRvRmxvYXQoKQogICAgICAgICAgICAuY29lcmNlSW4oTUlOX0JVREdFVF9TQ0FMRSwgMWYpCiAgICB9CgogICAgZnVuIHNjYWxlZChzaXplOiBMb3R0aWVEZWNvZGVTaXplLCBzY2FsZTogRmxvYXQpOiBMb3R0aWVEZWNvZGVTaXplIHsKICAgICAgICBpZiAoc2NhbGUgPj0gMWYpIHJldHVybiBzaXplCiAgICAgICAgcmV0dXJuIExvdHRpZURlY29kZVNpemUoCiAgICAgICAgICAgIHdpZHRoID0gKHNpemUud2lkdGggKiBzY2FsZSkudG9JbnQoKS5jb2VyY2VBdExlYXN0KDEpLAogICAgICAgICAgICBoZWlnaHQgPSAoc2l6ZS5oZWlnaHQgKiBzY2FsZSkudG9JbnQoKS5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgKQogICAgfQoKICAgIGZ1biBjYWNoZUJ1ZGdldEJ5dGVzKG1heEhlYXBCeXRlczogTG9uZyk6IEludCB7CiAgICAgICAgcmV0dXJuIChtYXhIZWFwQnl0ZXMgLyAzMkwpLmNvZXJjZUluKE1JTl9DQUNIRV9CWVRFUy50b0xvbmcoKSwgTUFYX0NBQ0hFX0JZVEVTLnRvTG9uZygpKS50b0ludCgpCiAgICB9CgogICAgZnVuIGNoYXJnZUJ5dGVzKGFsbG9jYXRpb25CeXRlczogSW50LCByb3dCeXRlczogSW50LCBoZWlnaHQ6IEludCk6IEludCB7CiAgICAgICAgaWYgKGFsbG9jYXRpb25CeXRlcyA+IDApIHJldHVybiBhbGxvY2F0aW9uQnl0ZXMKICAgICAgICByZXR1cm4gKHJvd0J5dGVzLnRvTG9uZygpLmNvZXJjZUF0TGVhc3QoMEwpICogaGVpZ2h0LmNvZXJjZUF0TGVhc3QoMCkpCiAgICAgICAgICAgIC5jb2VyY2VBdE1vc3QoSW50Lk1BWF9WQUxVRS50b0xvbmcoKSkKICAgICAgICAgICAgLnRvSW50KCkKICAgIH0KCiAgICBmdW4gc291cmNlU2hhMjU2KHNvdXJjZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICBzeW5jaHJvbml6ZWQoc291cmNlRGlnZXN0Q2FjaGUpIHsKICAgICAgICAgICAgc291cmNlRGlnZXN0Q2FjaGVbc291cmNlXT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICB9CiAgICAgICAgdmFsIGhhc2ggPSBVdGY4U2hhMjU2LmRpZ2VzdEhleChzb3VyY2UpCiAgICAgICAgc3luY2hyb25pemVkKHNvdXJjZURpZ2VzdENhY2hlKSB7CiAgICAgICAgICAgIHJldHVybiBzb3VyY2VEaWdlc3RDYWNoZVtzb3VyY2VdID86IGhhc2guYWxzbyB7IHNvdXJjZURpZ2VzdENhY2hlW3NvdXJjZV0gPSBpdCB9CiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.page
+
+import io.legado.app.utils.Utf8Sha256
+import java.util.WeakHashMap
+import kotlin.math.ceil
+import kotlin.math.min
+import kotlin.math.sqrt
+
+internal data class LottieDecodeSize(val width: Int, val height: Int)
+
+internal data class LottieImageCacheKey(
+    val sourceSha256: String,
+    val width: Int,
+    val height: Int,
+    val decoderVersion: Int = 1
+)
+
+internal object LottieImageMemoryPolicy {
+    const val MAX_EDGE = 1200
+    const val MAX_PIXELS = 1_440_000L
+    const val MAX_COMPOSITION_PIXELS = 3_000_000L
+    private const val QUALITY_SCALE = 1.25f
+    private const val MIN_BUDGET_SCALE = 0.25f
+    private const val MIN_CACHE_BYTES = 8 * 1024 * 1024
+    private const val MAX_CACHE_BYTES = 16 * 1024 * 1024
+    private val sourceDigestCache = WeakHashMap<String, String>()
+
+    fun decodeSize(
+        assetWidth: Int,
+        assetHeight: Int,
+        viewWidth: Int,
+        viewHeight: Int,
+        compositionWidth: Int,
+        compositionHeight: Int
+    ): LottieDecodeSize? {
+        if (assetWidth <= 0 || assetHeight <= 0 || viewWidth <= 0 || viewHeight <= 0) return null
+        val compWidth = compositionWidth.takeIf { it > 0 } ?: assetWidth
+        val compHeight = compositionHeight.takeIf { it > 0 } ?: assetHeight
+        val fitScale = min(viewWidth.toDouble() / compWidth, viewHeight.toDouble() / compHeight)
+        if (!fitScale.isFinite() || fitScale <= 0.0) return null
+        var width = ceil(assetWidth * fitScale * QUALITY_SCALE).toInt().coerceAtLeast(1)
+        var height = ceil(assetHeight * fitScale * QUALITY_SCALE).toInt().coerceAtLeast(1)
+        val edgeScale = min(1.0, MAX_EDGE.toDouble() / maxOf(width, height))
+        width = (width * edgeScale).toInt().coerceAtLeast(1)
+        height = (height * edgeScale).toInt().coerceAtLeast(1)
+        val pixels = width.toLong() * height
+        if (pixels > MAX_PIXELS) {
+            val pixelScale = sqrt(MAX_PIXELS.toDouble() / pixels)
+            width = (width * pixelScale).toInt().coerceAtLeast(1)
+            height = (height * pixelScale).toInt().coerceAtLeast(1)
+        }
+        return LottieDecodeSize(width, height)
+    }
+
+    fun fitSourceInto(sourceWidth: Int, sourceHeight: Int, box: LottieDecodeSize): LottieDecodeSize? {
+        if (sourceWidth <= 0 || sourceHeight <= 0) return null
+        val scale = min(1.0, min(box.width.toDouble() / sourceWidth, box.height.toDouble() / sourceHeight))
+        return LottieDecodeSize(
+            width = (sourceWidth * scale).toInt().coerceAtLeast(1),
+            height = (sourceHeight * scale).toInt().coerceAtLeast(1)
+        )
+    }
+
+    fun sampleSize(sourceWidth: Int, sourceHeight: Int, target: LottieDecodeSize): Int {
+        if (sourceWidth <= 0 || sourceHeight <= 0 || target.width <= 0 || target.height <= 0) return 1
+        var sample = 1
+        while (sourceWidth / (sample * 2L) >= target.width &&
+            sourceHeight / (sample * 2L) >= target.height
+        ) {
+            sample *= 2
+        }
+        return sample
+    }
+
+    fun fitsCompositionBudget(sizes: Collection<LottieDecodeSize>): Boolean {
+        var pixels = 0L
+        sizes.forEach { size ->
+            if (size.width <= 0 || size.height <= 0) return false
+            val next = size.width.toLong() * size.height.toLong()
+            if (next > MAX_COMPOSITION_PIXELS - pixels) return false
+            pixels += next
+        }
+        return true
+    }
+
+    /**
+     * Linear factor that brings the aggregate pixel cost of [sizes] inside
+     * [MAX_COMPOSITION_PIXELS]. Oversized packages are shrunk instead of being
+     * refused, so an advanced title/tip still renders rather than falling back.
+     */
+    fun compositionBudgetScale(sizes: Collection<LottieDecodeSize>): Float {
+        var pixels = 0L
+        sizes.forEach { size ->
+            if (size.width <= 0 || size.height <= 0) return@forEach
+            pixels += size.width.toLong() * size.height.toLong()
+        }
+        if (pixels <= MAX_COMPOSITION_PIXELS) return 1f
+        // Pixels scale with the square of the linear factor.
+        return sqrt(MAX_COMPOSITION_PIXELS.toDouble() / pixels.toDouble())
+            .toFloat()
+            .coerceIn(MIN_BUDGET_SCALE, 1f)
+    }
+
+    fun scaled(size: LottieDecodeSize, scale: Float): LottieDecodeSize {
+        if (scale >= 1f) return size
+        return LottieDecodeSize(
+            width = (size.width * scale).toInt().coerceAtLeast(1),
+            height = (size.height * scale).toInt().coerceAtLeast(1)
+        )
+    }
+
+    fun cacheBudgetBytes(maxHeapBytes: Long): Int {
+        return (maxHeapBytes / 32L).coerceIn(MIN_CACHE_BYTES.toLong(), MAX_CACHE_BYTES.toLong()).toInt()
+    }
+
+    fun chargeBytes(allocationBytes: Int, rowBytes: Int, height: Int): Int {
+        if (allocationBytes > 0) return allocationBytes
+        return (rowBytes.toLong().coerceAtLeast(0L) * height.coerceAtLeast(0))
+            .coerceAtMost(Int.MAX_VALUE.toLong())
+            .toInt()
+    }
+
+    fun sourceSha256(source: String): String {
+        synchronized(sourceDigestCache) {
+            sourceDigestCache[source]?.let { return it }
+        }
+        val hash = Utf8Sha256.digestHex(source)
+        synchronized(sourceDigestCache) {
+            return sourceDigestCache[source] ?: hash.also { sourceDigestCache[source] = it }
+        }
+    }
+}

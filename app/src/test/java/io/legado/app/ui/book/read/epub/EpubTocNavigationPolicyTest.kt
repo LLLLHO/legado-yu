@@ -1,1 +1,60 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlRvY05hdmlnYXRpb25Qb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIHJlYWRhYmxlRXB1YlBhcmVudENhbk9wZW5JdHNPd25DaGFwdGVyKCkgewogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIEVwdWJUb2NOYXZpZ2F0aW9uUG9saWN5LmNhbk9wZW5QYXJlbnQoCiAgICAgICAgICAgICAgICBpc0VwdWIgPSB0cnVlLAogICAgICAgICAgICAgICAgaXNWb2x1bWUgPSB0cnVlLAogICAgICAgICAgICAgICAgY2hhcHRlclVybCA9ICJPUFMvY2hhcHRlci54aHRtbCNwYXJ0LTEiCiAgICAgICAgICAgICkKICAgICAgICApCiAgICAgICAgYXNzZXJ0VHJ1ZSgKICAgICAgICAgICAgRXB1YlRvY05hdmlnYXRpb25Qb2xpY3kuY2FuT3BlblBhcmVudCgKICAgICAgICAgICAgICAgIGlzRXB1YiA9IHRydWUsCiAgICAgICAgICAgICAgICBpc1ZvbHVtZSA9IHRydWUsCiAgICAgICAgICAgICAgICBjaGFwdGVyVXJsID0gIk9QUy9jaGFwdGVyLnhodG1sIgogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gc3RydWN0dXJhbEFuZE5vbkVwdWJQYXJlbnRzS2VlcFRvZ2dsZU9ubHlCZWhhdmlvcigpIHsKICAgICAgICBhc3NlcnRGYWxzZShFcHViVG9jTmF2aWdhdGlvblBvbGljeS5jYW5PcGVuUGFyZW50KHRydWUsIHRydWUsICJza2lwOjA6Vm9sdW1lIikpCiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YlRvY05hdmlnYXRpb25Qb2xpY3kuY2FuT3BlblBhcmVudChmYWxzZSwgdHJ1ZSwgImNoYXB0ZXItMSIpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJUb2NOYXZpZ2F0aW9uUG9saWN5LmNhbk9wZW5QYXJlbnQodHJ1ZSwgZmFsc2UsICJjaGFwdGVyLTEiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGV4cGxpY2l0U3RhcnRGcmFnbWVudFdpbnNBbmRIcmVmRnJhZ21lbnRJc0ZhbGxiYWNrKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgImRlY2xhcmVkLXN0YXJ0IiwKICAgICAgICAgICAgRXB1YlRvY05hdmlnYXRpb25Qb2xpY3kudGFyZ2V0RnJhZ21lbnRJZCgiT1BTL2NoYXB0ZXIueGh0bWwjaHJlZi1zdGFydCIsICJkZWNsYXJlZC1zdGFydCIpCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgInNlY3Rpb24gMiIsCiAgICAgICAgICAgIEVwdWJUb2NOYXZpZ2F0aW9uUG9saWN5LnRhcmdldEZyYWdtZW50SWQoIk9QUy9jaGFwdGVyLnhodG1sI3NlY3Rpb24lMjAyIiwgbnVsbCkKICAgICAgICApCiAgICAgICAgYXNzZXJ0TnVsbChFcHViVG9jTmF2aWdhdGlvblBvbGljeS50YXJnZXRGcmFnbWVudElkKCJPUFMvY2hhcHRlci54aHRtbCIsICIiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHNlbGVjdGVkTG9naWNhbEluZGV4UmVtYWluc0F1dGhvcml0YXRpdmVPdmVySXRzSHJlZigpIHsKICAgICAgICB2YWwgc2VsZWN0aW9uID0gRXB1YlRvY05hdmlnYXRpb25Qb2xpY3kuc2VsZWN0aW9uKAogICAgICAgICAgICBjaGFwdGVySW5kZXggPSA3LAogICAgICAgICAgICBjaGFwdGVyVXJsID0gIk9QUy9zaGFyZWQueGh0bWwjc2VjdGlvbi0yIiwKICAgICAgICAgICAgc3RhcnRGcmFnbWVudElkID0gbnVsbAogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDcsIHNlbGVjdGlvbi5jaGFwdGVySW5kZXgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJzZWN0aW9uLTIiLCBzZWxlY3Rpb24uZnJhZ21lbnRJZCkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubTocNavigationPolicyTest {
+
+    @Test
+    fun readableEpubParentCanOpenItsOwnChapter() {
+        assertTrue(
+            EpubTocNavigationPolicy.canOpenParent(
+                isEpub = true,
+                isVolume = true,
+                chapterUrl = "OPS/chapter.xhtml#part-1"
+            )
+        )
+        assertTrue(
+            EpubTocNavigationPolicy.canOpenParent(
+                isEpub = true,
+                isVolume = true,
+                chapterUrl = "OPS/chapter.xhtml"
+            )
+        )
+    }
+
+    @Test
+    fun structuralAndNonEpubParentsKeepToggleOnlyBehavior() {
+        assertFalse(EpubTocNavigationPolicy.canOpenParent(true, true, "skip:0:Volume"))
+        assertFalse(EpubTocNavigationPolicy.canOpenParent(false, true, "chapter-1"))
+        assertFalse(EpubTocNavigationPolicy.canOpenParent(true, false, "chapter-1"))
+    }
+
+    @Test
+    fun explicitStartFragmentWinsAndHrefFragmentIsFallback() {
+        assertEquals(
+            "declared-start",
+            EpubTocNavigationPolicy.targetFragmentId("OPS/chapter.xhtml#href-start", "declared-start")
+        )
+        assertEquals(
+            "section 2",
+            EpubTocNavigationPolicy.targetFragmentId("OPS/chapter.xhtml#section%202", null)
+        )
+        assertNull(EpubTocNavigationPolicy.targetFragmentId("OPS/chapter.xhtml", ""))
+    }
+
+    @Test
+    fun selectedLogicalIndexRemainsAuthoritativeOverItsHref() {
+        val selection = EpubTocNavigationPolicy.selection(
+            chapterIndex = 7,
+            chapterUrl = "OPS/shared.xhtml#section-2",
+            startFragmentId = null
+        )
+
+        assertEquals(7, selection.chapterIndex)
+        assertEquals("section-2", selection.fragmentId)
+    }
+}

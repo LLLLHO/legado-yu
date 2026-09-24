@@ -1,1 +1,19 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5SZXBsYWNlUnVsZQoKZGF0YSBjbGFzcyBCb29rQ29udGVudCgKICAgIHZhbCBzYW1lVGl0bGVSZW1vdmVkOiBCb29sZWFuLAogICAgdmFsIHRleHRMaXN0OiBMaXN0PFN0cmluZz4sCiAgICAvL+i1t+aViOeahOabv+aNouinhOWImQogICAgdmFsIGVmZmVjdGl2ZVJlcGxhY2VSdWxlczogTGlzdDxSZXBsYWNlUnVsZT4/LAogICAgdmFsIHNvdXJjZUluZGV4ZXM6IExpc3Q8SW50PiA9IHRleHRMaXN0LmluZGljZXMudG9MaXN0KCksCiAgICAvLyBEaXJlY3QgcmVuZGVyaW5nIGFuZCByZWFkIGFsb3VkIHNoYXJlIHRoZSB0aXRsZSBwcm9kdWNlZCB3aXRoIHRoaXMgYm9keS4KICAgIHZhbCBkaXNwbGF5VGl0bGU6IFN0cmluZz8gPSBudWxsCikgewoKICAgIG92ZXJyaWRlIGZ1biB0b1N0cmluZygpOiBTdHJpbmcgewogICAgICAgIHJldHVybiB0ZXh0TGlzdC5qb2luVG9TdHJpbmcoIlxuIikKICAgIH0KCn0K
+package io.legado.app.help.book
+
+import io.legado.app.data.entities.ReplaceRule
+
+data class BookContent(
+    val sameTitleRemoved: Boolean,
+    val textList: List<String>,
+    //起效的替换规则
+    val effectiveReplaceRules: List<ReplaceRule>?,
+    val sourceIndexes: List<Int> = textList.indices.toList(),
+    // Direct rendering and read aloud share the title produced with this body.
+    val displayTitle: String? = null
+) {
+
+    override fun toString(): String {
+        return textList.joinToString("\n")
+    }
+
+}

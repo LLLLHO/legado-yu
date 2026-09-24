@@ -1,1 +1,176 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFib3V0CgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5SZWFkUmVjb3JkU2hvdwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZTdHJpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHV0UHJlZlN0cmluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbkFycmF5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uT2JqZWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnJlY2VpdmVyLlJlYWRHb2FsV2lkZ2V0UHJvdmlkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAucmVjZWl2ZXIuUmVhZFJhbmtXaWRnZXRQcm92aWRlcgppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgpkYXRhIGNsYXNzIFJlYWRSZWNlbnRWaXN1YWxTbmFwc2hvdCgKICAgIHZhbCBib29rVXJsOiBTdHJpbmcsCiAgICB2YWwgbmFtZTogU3RyaW5nLAogICAgdmFsIGF1dGhvcjogU3RyaW5nID0gIiIsCiAgICB2YWwgY292ZXJVcmw6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIGN1c3RvbUNvdmVyVXJsOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBsYXN0UmVhZDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCikgewogICAgZnVuIGRpc3BsYXlDb3ZlcigpOiBTdHJpbmc/ID0gaWYgKGN1c3RvbUNvdmVyVXJsLmlzTnVsbE9yQmxhbmsoKSkgY292ZXJVcmwgZWxzZSBjdXN0b21Db3ZlclVybAp9CgpkYXRhIGNsYXNzIFJlYWRSZWNlbnRWaXN1YWxJdGVtKAogICAgdmFsIHNuYXBzaG90OiBSZWFkUmVjZW50VmlzdWFsU25hcHNob3QsCiAgICB2YWwgYm9vazogQm9vaz8KKQoKZGF0YSBjbGFzcyBSZWFkUmVjb3JkR29hbENvbmZpZygKICAgIHZhbCB1c2VyTmFtZTogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgYXZhdGFyOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBkYWlseUdvYWxNaW51dGVzOiBJbnQgPSAxMjAKKQoKZGF0YSBjbGFzcyBSZWFkUmVjb3JkUmFua0l0ZW0oCiAgICB2YWwgYm9vazogQm9vaz8sCiAgICB2YWwgc25hcHNob3Q6IFJlYWRSZWNlbnRWaXN1YWxTbmFwc2hvdD8sCiAgICB2YWwgZGlzcGxheU5hbWU6IFN0cmluZywKICAgIHZhbCBkaXNwbGF5QXV0aG9yOiBTdHJpbmcsCiAgICB2YWwgcmVhZFRpbWU6IExvbmcKKQoKb2JqZWN0IFJlYWRSZWNvcmRXaWRnZXRTdG9yZSB7CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1NOQVBTSE9UUyA9IDI0CgogICAgZnVuIHVwZGF0ZVJlY2VudFNuYXBzaG90KGJvb2s6IEJvb2ssIGxhc3RSZWFkOiBMb25nKSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBsb2FkUmVjZW50U25hcHNob3RzKCkudG9NdXRhYmxlTGlzdCgpCiAgICAgICAgY3VycmVudC5yZW1vdmVBbGwgeyBpdC5zYW1lQm9vayhib29rLm5hbWUsIGJvb2suYXV0aG9yKSB8fCBpdC5ib29rVXJsID09IGJvb2suYm9va1VybCB9CiAgICAgICAgY3VycmVudC5hZGQoCiAgICAgICAgICAgIDAsCiAgICAgICAgICAgIFJlYWRSZWNlbnRWaXN1YWxTbmFwc2hvdCgKICAgICAgICAgICAgICAgIGJvb2tVcmwgPSBib29rLmJvb2tVcmwsCiAgICAgICAgICAgICAgICBuYW1lID0gYm9vay5uYW1lLAogICAgICAgICAgICAgICAgYXV0aG9yID0gYm9vay5hdXRob3IsCiAgICAgICAgICAgICAgICBjb3ZlclVybCA9IGJvb2suY292ZXJVcmwsCiAgICAgICAgICAgICAgICBjdXN0b21Db3ZlclVybCA9IGJvb2suY3VzdG9tQ292ZXJVcmwsCiAgICAgICAgICAgICAgICBsYXN0UmVhZCA9IGxhc3RSZWFkCiAgICAgICAgICAgICkKICAgICAgICApCiAgICAgICAgc2F2ZVJlY2VudFNuYXBzaG90cyhjdXJyZW50LnRha2UoTUFYX1NOQVBTSE9UUykpCiAgICAgICAgdXBkYXRlQWxsV2lkZ2V0cygpCiAgICB9CgogICAgZnVuIGxvYWRSZWNlbnRTbmFwc2hvdHMoKTogTGlzdDxSZWFkUmVjZW50VmlzdWFsU25hcHNob3Q+IHsKICAgICAgICB2YWwgcmF3ID0gYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LnJlYWRSZWNvcmRSZWNlbnRTbmFwc2hvdHMpLm9yRW1wdHkoKQogICAgICAgIGlmIChyYXcuaXNCbGFuaygpKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICByZXR1cm4gR1NPTi5mcm9tSnNvbkFycmF5PFJlYWRSZWNlbnRWaXN1YWxTbmFwc2hvdD4ocmF3KS5nZXRPckRlZmF1bHQoZW1wdHlMaXN0KCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2F2ZVJlY2VudFNuYXBzaG90cyhpdGVtczogTGlzdDxSZWFkUmVjZW50VmlzdWFsU25hcHNob3Q+KSB7CiAgICAgICAgYXBwQ3R4LnB1dFByZWZTdHJpbmcoUHJlZmVyS2V5LnJlYWRSZWNvcmRSZWNlbnRTbmFwc2hvdHMsIEdTT04udG9Kc29uKGl0ZW1zKSkKICAgIH0KCiAgICBmdW4gcmVtb3ZlUmVjZW50U25hcHNob3QoYm9va1VybDogU3RyaW5nKSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBsb2FkUmVjZW50U25hcHNob3RzKCkKICAgICAgICAgICAgLmZpbHRlck5vdCB7IGl0LmJvb2tVcmwgPT0gYm9va1VybCB9CiAgICAgICAgc2F2ZVJlY2VudFNuYXBzaG90cyhjdXJyZW50KQogICAgICAgIHVwZGF0ZUFsbFdpZGdldHMoKQogICAgfQoKICAgIGZ1biByZW1vdmVSZWNlbnRTbmFwc2hvdChib29rOiBCb29rKSB7CiAgICAgICAgdmFsIGN1cnJlbnQgPSBsb2FkUmVjZW50U25hcHNob3RzKCkKICAgICAgICAgICAgLmZpbHRlck5vdCB7IGl0LnNhbWVCb29rKGJvb2submFtZSwgYm9vay5hdXRob3IpIHx8IGl0LmJvb2tVcmwgPT0gYm9vay5ib29rVXJsIH0KICAgICAgICBzYXZlUmVjZW50U25hcHNob3RzKGN1cnJlbnQpCiAgICAgICAgdXBkYXRlQWxsV2lkZ2V0cygpCiAgICB9CgogICAgZnVuIGNsZWFyUmVjZW50U25hcHNob3RzKCkgewogICAgICAgIHNhdmVSZWNlbnRTbmFwc2hvdHMoZW1wdHlMaXN0KCkpCiAgICAgICAgdXBkYXRlQWxsV2lkZ2V0cygpCiAgICB9CgogICAgZnVuIGxvYWRSZWNlbnRWaXN1YWxJdGVtcyhsaW1pdDogSW50KTogTGlzdDxSZWFkUmVjZW50VmlzdWFsSXRlbT4gewogICAgICAgIHZhbCBzbmFwc2hvdHMgPSBsb2FkUmVjZW50U25hcHNob3RzKCkKICAgICAgICAgICAgLnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0Lmxhc3RSZWFkIH0KICAgICAgICAgICAgLmRpc3RpbmN0QnkgeyBpdC5pZGVudGl0eUtleSgpIH0KICAgICAgICAgICAgLnRha2UobGltaXQpCiAgICAgICAgdmFsIGJvb2tzQnlVcmwgPSBsb2FkRGlzcGxheUluZm9zQnlVcmxzKHNuYXBzaG90cy5tYXAgeyBpdC5ib29rVXJsIH0pCiAgICAgICAgICAgIC5hc3NvY2lhdGVCeSB7IGl0LmJvb2tVcmwgfQogICAgICAgIHJldHVybiBzbmFwc2hvdHMKICAgICAgICAgICAgLm1hcCB7IFJlYWRSZWNlbnRWaXN1YWxJdGVtKGl0LCBib29rc0J5VXJsW2l0LmJvb2tVcmxdPy50b0Jvb2soKSkgfQogICAgfQoKICAgIGZ1biBsb2FkR29hbENvbmZpZygpOiBSZWFkUmVjb3JkR29hbENvbmZpZyB7CiAgICAgICAgdmFsIHJhdyA9IGFwcEN0eC5nZXRQcmVmU3RyaW5nKFByZWZlcktleS5yZWFkUmVjb3JkR29hbENvbmZpZykub3JFbXB0eSgpCiAgICAgICAgaWYgKHJhdy5pc0JsYW5rKCkpIHJldHVybiBSZWFkUmVjb3JkR29hbENvbmZpZygpCiAgICAgICAgcmV0dXJuIEdTT04uZnJvbUpzb25PYmplY3Q8UmVhZFJlY29yZEdvYWxDb25maWc+KHJhdykuZ2V0T3JEZWZhdWx0KFJlYWRSZWNvcmRHb2FsQ29uZmlnKCkpCiAgICB9CgogICAgZnVuIHNhdmVHb2FsQ29uZmlnKGNvbmZpZzogUmVhZFJlY29yZEdvYWxDb25maWcpIHsKICAgICAgICBhcHBDdHgucHV0UHJlZlN0cmluZyhQcmVmZXJLZXkucmVhZFJlY29yZEdvYWxDb25maWcsIEdTT04udG9Kc29uKGNvbmZpZykpCiAgICAgICAgdXBkYXRlQWxsV2lkZ2V0cygpCiAgICB9CgogICAgZnVuIGJ1aWxkUmFua0l0ZW1zKGxpbWl0OiBJbnQ/ID0gbnVsbCk6IExpc3Q8UmVhZFJlY29yZFJhbmtJdGVtPiB7CiAgICAgICAgdmFsIHJlYWRSZWNvcmRzID0gYXBwRGIucmVhZFJlY29yZERhby5hbGxTaG93LnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0LnJlYWRUaW1lIH0KICAgICAgICB2YWwgYm9va3NCeU5hbWUgPSBsb2FkTGF0ZXN0RGlzcGxheUluZm9zQnlOYW1lcyhyZWFkUmVjb3Jkcy5tYXAgeyBpdC5ib29rTmFtZSB9KQogICAgICAgICAgICAuZ3JvdXBCeSB7IGl0Lm5hbWUgfQogICAgICAgICAgICAubWFwVmFsdWVzIHsgZW50cnkgLT4gZW50cnkudmFsdWUubWF4QnlPck51bGwgeyBpdC5kdXJDaGFwdGVyVGltZSB9IH0KICAgICAgICB2YWwgc25hcHNob3RzQnlOYW1lID0gbG9hZFJlY2VudFNuYXBzaG90cygpCiAgICAgICAgICAgIC5zb3J0ZWRCeURlc2NlbmRpbmcgeyBpdC5sYXN0UmVhZCB9CiAgICAgICAgICAgIC5hc3NvY2lhdGVCeSB7IGl0Lm5hbWUgfQogICAgICAgIHZhbCByZXN1bHQgPSByZWFkUmVjb3Jkcy5tYXAgeyByZWNvcmQ6IFJlYWRSZWNvcmRTaG93IC0+CiAgICAgICAgICAgIHZhbCBib29rID0gYm9va3NCeU5hbWVbcmVjb3JkLmJvb2tOYW1lXQogICAgICAgICAgICB2YWwgc25hcHNob3QgPSBzbmFwc2hvdHNCeU5hbWVbcmVjb3JkLmJvb2tOYW1lXQogICAgICAgICAgICBSZWFkUmVjb3JkUmFua0l0ZW0oCiAgICAgICAgICAgICAgICBib29rID0gYm9vaz8udG9Cb29rKCksCiAgICAgICAgICAgICAgICBzbmFwc2hvdCA9IHNuYXBzaG90LAogICAgICAgICAgICAgICAgZGlzcGxheU5hbWUgPSByZWNvcmQuYm9va05hbWUsCiAgICAgICAgICAgICAgICBkaXNwbGF5QXV0aG9yID0gYm9vaz8uYXV0aG9yID86IHNuYXBzaG90Py5hdXRob3Iub3JFbXB0eSgpLAogICAgICAgICAgICAgICAgcmVhZFRpbWUgPSByZWNvcmQucmVhZFRpbWUKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICByZXR1cm4gaWYgKGxpbWl0ICE9IG51bGwpIHJlc3VsdC50YWtlKGxpbWl0KSBlbHNlIHJlc3VsdAogICAgfQoKICAgIHByaXZhdGUgY29uc3QgdmFsIFNRTElURV9JTl9DSFVOS19TSVpFID0gNTAwCgogICAgcHJpdmF0ZSBmdW4gbG9hZERpc3BsYXlJbmZvc0J5VXJscyhib29rVXJsczogTGlzdDxTdHJpbmc+KSA9IGJvb2tVcmxzCiAgICAgICAgLmZpbHRlciB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgLmRpc3RpbmN0KCkKICAgICAgICAuY2h1bmtlZChTUUxJVEVfSU5fQ0hVTktfU0laRSkKICAgICAgICAuZmxhdE1hcCB7IGFwcERiLmJvb2tEYW8uZ2V0RGlzcGxheUluZm9zQnlVcmxzKGl0KSB9CgogICAgcHJpdmF0ZSBmdW4gbG9hZExhdGVzdERpc3BsYXlJbmZvc0J5TmFtZXMobmFtZXM6IExpc3Q8U3RyaW5nPikgPSBuYW1lcwogICAgICAgIC5maWx0ZXIgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgIC5kaXN0aW5jdCgpCiAgICAgICAgLmNodW5rZWQoU1FMSVRFX0lOX0NIVU5LX1NJWkUpCiAgICAgICAgLmZsYXRNYXAgeyBhcHBEYi5ib29rRGFvLmdldExhdGVzdERpc3BsYXlJbmZvc0J5TmFtZXMoaXQpIH0KCiAgICBwcml2YXRlIGZ1biBSZWFkUmVjZW50VmlzdWFsU25hcHNob3QuaWRlbnRpdHlLZXkoKTogU3RyaW5nIHsKICAgICAgICB2YWwgbm9ybWFsaXplZE5hbWUgPSBuYW1lLnRyaW0oKQogICAgICAgIHZhbCBub3JtYWxpemVkQXV0aG9yID0gYXV0aG9yLnRyaW0oKQogICAgICAgIHJldHVybiBpZiAobm9ybWFsaXplZE5hbWUuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICIkbm9ybWFsaXplZE5hbWVcbiRub3JtYWxpemVkQXV0aG9yIgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGJvb2tVcmwKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gUmVhZFJlY2VudFZpc3VhbFNuYXBzaG90LnNhbWVCb29rKG5hbWU6IFN0cmluZywgYXV0aG9yOiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgdmFsIG5vcm1hbGl6ZWROYW1lID0gbmFtZS50cmltKCkKICAgICAgICBpZiAobm9ybWFsaXplZE5hbWUuaXNFbXB0eSgpKSByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gdGhpcy5uYW1lLnRyaW0oKSA9PSBub3JtYWxpemVkTmFtZSAmJgogICAgICAgICAgICB0aGlzLmF1dGhvci50cmltKCkgPT0gYXV0aG9yLm9yRW1wdHkoKS50cmltKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cGRhdGVBbGxXaWRnZXRzKCkgewogICAgICAgIFJlYWRHb2FsV2lkZ2V0UHJvdmlkZXIudXBkYXRlQWxsKGFwcEN0eCwgZm9yY2UgPSB0cnVlKQogICAgICAgIFJlYWRSYW5rV2lkZ2V0UHJvdmlkZXIudXBkYXRlQWxsKGFwcEN0eCwgZm9yY2UgPSB0cnVlKQogICAgfQp9Cg==
+package io.legado.app.ui.about
+
+import io.legado.app.constant.PreferKey
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.ReadRecordShow
+import io.legado.app.utils.GSON
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.putPrefString
+import io.legado.app.utils.fromJsonArray
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.receiver.ReadGoalWidgetProvider
+import io.legado.app.receiver.ReadRankWidgetProvider
+import splitties.init.appCtx
+
+data class ReadRecentVisualSnapshot(
+    val bookUrl: String,
+    val name: String,
+    val author: String = "",
+    val coverUrl: String? = null,
+    val customCoverUrl: String? = null,
+    val lastRead: Long = System.currentTimeMillis()
+) {
+    fun displayCover(): String? = if (customCoverUrl.isNullOrBlank()) coverUrl else customCoverUrl
+}
+
+data class ReadRecentVisualItem(
+    val snapshot: ReadRecentVisualSnapshot,
+    val book: Book?
+)
+
+data class ReadRecordGoalConfig(
+    val userName: String? = null,
+    val avatar: String? = null,
+    val dailyGoalMinutes: Int = 120
+)
+
+data class ReadRecordRankItem(
+    val book: Book?,
+    val snapshot: ReadRecentVisualSnapshot?,
+    val displayName: String,
+    val displayAuthor: String,
+    val readTime: Long
+)
+
+object ReadRecordWidgetStore {
+
+    private const val MAX_SNAPSHOTS = 24
+
+    fun updateRecentSnapshot(book: Book, lastRead: Long) {
+        val current = loadRecentSnapshots().toMutableList()
+        current.removeAll { it.sameBook(book.name, book.author) || it.bookUrl == book.bookUrl }
+        current.add(
+            0,
+            ReadRecentVisualSnapshot(
+                bookUrl = book.bookUrl,
+                name = book.name,
+                author = book.author,
+                coverUrl = book.coverUrl,
+                customCoverUrl = book.customCoverUrl,
+                lastRead = lastRead
+            )
+        )
+        saveRecentSnapshots(current.take(MAX_SNAPSHOTS))
+        updateAllWidgets()
+    }
+
+    fun loadRecentSnapshots(): List<ReadRecentVisualSnapshot> {
+        val raw = appCtx.getPrefString(PreferKey.readRecordRecentSnapshots).orEmpty()
+        if (raw.isBlank()) return emptyList()
+        return GSON.fromJsonArray<ReadRecentVisualSnapshot>(raw).getOrDefault(emptyList())
+    }
+
+    private fun saveRecentSnapshots(items: List<ReadRecentVisualSnapshot>) {
+        appCtx.putPrefString(PreferKey.readRecordRecentSnapshots, GSON.toJson(items))
+    }
+
+    fun removeRecentSnapshot(bookUrl: String) {
+        val current = loadRecentSnapshots()
+            .filterNot { it.bookUrl == bookUrl }
+        saveRecentSnapshots(current)
+        updateAllWidgets()
+    }
+
+    fun removeRecentSnapshot(book: Book) {
+        val current = loadRecentSnapshots()
+            .filterNot { it.sameBook(book.name, book.author) || it.bookUrl == book.bookUrl }
+        saveRecentSnapshots(current)
+        updateAllWidgets()
+    }
+
+    fun clearRecentSnapshots() {
+        saveRecentSnapshots(emptyList())
+        updateAllWidgets()
+    }
+
+    fun loadRecentVisualItems(limit: Int): List<ReadRecentVisualItem> {
+        val snapshots = loadRecentSnapshots()
+            .sortedByDescending { it.lastRead }
+            .distinctBy { it.identityKey() }
+            .take(limit)
+        val booksByUrl = loadDisplayInfosByUrls(snapshots.map { it.bookUrl })
+            .associateBy { it.bookUrl }
+        return snapshots
+            .map { ReadRecentVisualItem(it, booksByUrl[it.bookUrl]?.toBook()) }
+    }
+
+    fun loadGoalConfig(): ReadRecordGoalConfig {
+        val raw = appCtx.getPrefString(PreferKey.readRecordGoalConfig).orEmpty()
+        if (raw.isBlank()) return ReadRecordGoalConfig()
+        return GSON.fromJsonObject<ReadRecordGoalConfig>(raw).getOrDefault(ReadRecordGoalConfig())
+    }
+
+    fun saveGoalConfig(config: ReadRecordGoalConfig) {
+        appCtx.putPrefString(PreferKey.readRecordGoalConfig, GSON.toJson(config))
+        updateAllWidgets()
+    }
+
+    fun buildRankItems(limit: Int? = null): List<ReadRecordRankItem> {
+        val readRecords = appDb.readRecordDao.allShow.sortedByDescending { it.readTime }
+        val booksByName = loadLatestDisplayInfosByNames(readRecords.map { it.bookName })
+            .groupBy { it.name }
+            .mapValues { entry -> entry.value.maxByOrNull { it.durChapterTime } }
+        val snapshotsByName = loadRecentSnapshots()
+            .sortedByDescending { it.lastRead }
+            .associateBy { it.name }
+        val result = readRecords.map { record: ReadRecordShow ->
+            val book = booksByName[record.bookName]
+            val snapshot = snapshotsByName[record.bookName]
+            ReadRecordRankItem(
+                book = book?.toBook(),
+                snapshot = snapshot,
+                displayName = record.bookName,
+                displayAuthor = book?.author ?: snapshot?.author.orEmpty(),
+                readTime = record.readTime
+            )
+        }
+        return if (limit != null) result.take(limit) else result
+    }
+
+    private const val SQLITE_IN_CHUNK_SIZE = 500
+
+    private fun loadDisplayInfosByUrls(bookUrls: List<String>) = bookUrls
+        .filter { it.isNotBlank() }
+        .distinct()
+        .chunked(SQLITE_IN_CHUNK_SIZE)
+        .flatMap { appDb.bookDao.getDisplayInfosByUrls(it) }
+
+    private fun loadLatestDisplayInfosByNames(names: List<String>) = names
+        .filter { it.isNotBlank() }
+        .distinct()
+        .chunked(SQLITE_IN_CHUNK_SIZE)
+        .flatMap { appDb.bookDao.getLatestDisplayInfosByNames(it) }
+
+    private fun ReadRecentVisualSnapshot.identityKey(): String {
+        val normalizedName = name.trim()
+        val normalizedAuthor = author.trim()
+        return if (normalizedName.isNotEmpty()) {
+            "$normalizedName\n$normalizedAuthor"
+        } else {
+            bookUrl
+        }
+    }
+
+    private fun ReadRecentVisualSnapshot.sameBook(name: String, author: String?): Boolean {
+        val normalizedName = name.trim()
+        if (normalizedName.isEmpty()) return false
+        return this.name.trim() == normalizedName &&
+            this.author.trim() == author.orEmpty().trim()
+    }
+
+    private fun updateAllWidgets() {
+        ReadGoalWidgetProvider.updateAll(appCtx, force = true)
+        ReadRankWidgetProvider.updateAll(appCtx, force = true)
+    }
+}

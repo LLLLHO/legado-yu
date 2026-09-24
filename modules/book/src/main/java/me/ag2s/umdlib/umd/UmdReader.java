@@ -1,1 +1,352 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi51bWQ7CgoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbTsKCmltcG9ydCBtZS5hZzJzLnVtZGxpYi5kb21haW4uVW1kQm9vazsKaW1wb3J0IG1lLmFnMnMudW1kbGliLmRvbWFpbi5VbWRDb3ZlcjsKaW1wb3J0IG1lLmFnMnMudW1kbGliLmRvbWFpbi5VbWRIZWFkZXI7CmltcG9ydCBtZS5hZzJzLnVtZGxpYi50b29sLlN0cmVhbVJlYWRlcjsKaW1wb3J0IG1lLmFnMnMudW1kbGliLnRvb2wuVW1kVXRpbHM7CgovKioKICogVU1E5qC85byP55qE55S15a2Q5Lmm6Kej5p6QCiAqIOagvOW8j+inhOiMg+WPguiAg++8mgogKiBodHRwOi8vYmxvZy5zaW5hLmNvbS5jbi9zL2Jsb2dfN2M4ZGMyZDUwMTAxOG81ZC5odG1sCiAqIGh0dHA6Ly9ibG9nLnNpbmEuY29tLmNuL3MvYmxvZ183YzhkYzJkNTAxMDE4bzVsLmh0bWwKICovCnB1YmxpYyBjbGFzcyBVbWRSZWFkZXIgewogICAgcHJpdmF0ZSBmaW5hbCBVbWRSZWFkZXJMaW1pdHMgbGltaXRzOwogICAgVW1kQm9vayBib29rOwogICAgaW50IF9BZGRpdGlvbmFsQ2hlY2tOdW1iZXI7CiAgICBpbnQgX1RvdGFsQ29udGVudExlbiA9IC0xOwogICAgYm9vbGVhbiBlbmQgPSBmYWxzZTsKICAgIGJvb2xlYW4gY2hhcHRlck9mZnNldHNSZWFkOwogICAgYm9vbGVhbiBjaGFwdGVyVGl0bGVzUmVhZDsKCiAgICBwdWJsaWMgVW1kUmVhZGVyKCkgewogICAgICAgIHRoaXMoVW1kUmVhZGVyTGltaXRzLmRlZmF1bHRzKCkpOwogICAgfQoKICAgIHB1YmxpYyBVbWRSZWFkZXIoVW1kUmVhZGVyTGltaXRzIGxpbWl0cykgewogICAgICAgIGlmIChsaW1pdHMgPT0gbnVsbCkgewogICAgICAgICAgICB0aHJvdyBuZXcgTnVsbFBvaW50ZXJFeGNlcHRpb24oImxpbWl0cyIpOwogICAgICAgIH0KICAgICAgICB0aGlzLmxpbWl0cyA9IGxpbWl0czsKICAgIH0KCiAgICBwdWJsaWMgc3luY2hyb25pemVkIFVtZEJvb2sgcmVhZChJbnB1dFN0cmVhbSBpbnB1dFN0cmVhbSkgdGhyb3dzIEV4Y2VwdGlvbiB7CgogICAgICAgIGJvb2sgPSBuZXcgVW1kQm9vaygpOwogICAgICAgIF9BZGRpdGlvbmFsQ2hlY2tOdW1iZXIgPSAwOwogICAgICAgIF9Ub3RhbENvbnRlbnRMZW4gPSAtMTsKICAgICAgICBlbmQgPSBmYWxzZTsKICAgICAgICBjaGFwdGVyT2Zmc2V0c1JlYWQgPSBmYWxzZTsKICAgICAgICBjaGFwdGVyVGl0bGVzUmVhZCA9IGZhbHNlOwogICAgICAgIFN0cmVhbVJlYWRlciByZWFkZXIgPSBuZXcgU3RyZWFtUmVhZGVyKGlucHV0U3RyZWFtKTsKICAgICAgICBVbWRIZWFkZXIgdW1kSGVhZGVyID0gbmV3IFVtZEhlYWRlcigpOwogICAgICAgIGJvb2suc2V0SGVhZGVyKHVtZEhlYWRlcik7CiAgICAgICAgaWYgKHJlYWRlci5yZWFkSW50TGUoKSAhPSAweGRlOWE5Yjg5KSB7CiAgICAgICAgICAgIHRocm93IG5ldyBJT0V4Y2VwdGlvbigiV3JvbmcgaGVhZGVyIik7CiAgICAgICAgfQogICAgICAgIHNob3J0IG51bTEgPSAtMTsKICAgICAgICBieXRlIGNoID0gcmVhZGVyLnJlYWRCeXRlKCk7CiAgICAgICAgd2hpbGUgKGNoID09IDM1KSB7CiAgICAgICAgICAgIC8vaW50IG51bTI9cmVhZGVyLnJlYWRCeXRlKCk7CiAgICAgICAgICAgIHNob3J0IHNlZ1R5cGUgPSByZWFkZXIucmVhZFNob3J0TGUoKTsKICAgICAgICAgICAgYnl0ZSBzZWdGbGFnID0gcmVhZGVyLnJlYWRCeXRlKCk7CiAgICAgICAgICAgIHNob3J0IGxlbiA9IChzaG9ydCkgKHJlYWRlci5yZWFkVWludDgoKSAtIDUpOwogICAgICAgICAgICBpZiAobGVuIDwgMCkgewogICAgICAgICAgICAgICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCJJbnZhbGlkIFVNRCBzZWN0aW9uIGxlbmd0aDogIiArIChsZW4gKyA1KSk7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigi5Z2X5qCH6K+GOiIgKyBzZWdUeXBlKTsKICAgICAgICAgICAgLy9zaG9ydCBsZW5ndGgxID0gcmVhZGVyLnJlYWRCeXRlKCk7CiAgICAgICAgICAgIHJlYWRTZWN0aW9uKHNlZ1R5cGUsIHNlZ0ZsYWcsIGxlbiwgcmVhZGVyLCB1bWRIZWFkZXIpOwogICAgICAgICAgICBpZiAoZW5kKSB7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKChpbnQpIHNlZ1R5cGUgPT0gMjQxIHx8IChpbnQpIHNlZ1R5cGUgPT0gMTApIHsKICAgICAgICAgICAgICAgIHNlZ1R5cGUgPSBudW0xOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGZvciAoY2ggPSByZWFkZXIucmVhZEJ5dGUoKTsgY2ggPT0gMzY7IGNoID0gcmVhZGVyLnJlYWRCeXRlKCkpIHsKICAgICAgICAgICAgICAgIC8vaW50IG51bTMgPSByZWFkZXIucmVhZEJ5dGUoKTsKICAgICAgICAgICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbihjaCk7CiAgICAgICAgICAgICAgICBpbnQgYWRkaXRpb25hbENoZWNrTnVtYmVyID0gcmVhZGVyLnJlYWRJbnRMZSgpOwogICAgICAgICAgICAgICAgaW50IHJhd0xlbmd0aCA9IHJlYWRlci5yZWFkSW50TGUoKTsKICAgICAgICAgICAgICAgIGlmIChyYXdMZW5ndGggPCA5IHx8IHJhd0xlbmd0aCA+IChsb25nKSBsaW1pdHMuZ2V0TWF4QWRkaXRpb25hbFBheWxvYWRCeXRlcygpICsgOUwpIHsKICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgSU9FeGNlcHRpb24oIkludmFsaWQgVU1EIGFkZGl0aW9uYWwgc2VjdGlvbiBsZW5ndGg6ICIgKyByYXdMZW5ndGgpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaW50IGxlbmd0aDIgPSByYXdMZW5ndGggLSA5OwogICAgICAgICAgICAgICAgcmVhZEFkZGl0aW9uYWxTZWN0aW9uKHNlZ1R5cGUsIGFkZGl0aW9uYWxDaGVja051bWJlciwgbGVuZ3RoMiwgcmVhZGVyKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBudW0xID0gc2VnVHlwZTsKCiAgICAgICAgfQogICAgICAgIGlmICghZW5kKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBJT0V4Y2VwdGlvbigiVU1EIGVuZCBzZWN0aW9uIGlzIG1pc3NpbmciKTsKICAgICAgICB9CiAgICAgICAgdmFsaWRhdGVDb250ZW50TGVuZ3RoKCk7CiAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKGJvb2suZ2V0SGVhZGVyKCkudG9TdHJpbmcoKSk7CiAgICAgICAgcmV0dXJuIGJvb2s7CgogICAgfQoKICAgIHByaXZhdGUgdm9pZCByZWFkQWRkaXRpb25hbFNlY3Rpb24oc2hvcnQgc2VnVHlwZSwgaW50IGFkZGl0aW9uYWxDaGVja051bWJlciwgaW50IGxlbmd0aCwgU3RyZWFtUmVhZGVyIHJlYWRlcikgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgc3dpdGNoIChzZWdUeXBlKSB7CiAgICAgICAgICAgIGNhc2UgMTQ6CiAgICAgICAgICAgICAgICAvL3RoaXMuX1RvdGFsSW1hZ2VMaXN0LkFkZCgob2JqZWN0KSBJbWFnZS5Gcm9tU3RyZWFtKChTdHJlYW0pIG5ldyBNZW1vcnlTdHJlYW0ocmVhZGVyLlJlYWRCeXRlcygoaW50KSBsZW5ndGgpKSkpOwogICAgICAgICAgICAgICAgcmVhZGVyLnNraXAobGVuZ3RoKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIDE1OgogICAgICAgICAgICAgICAgLy90aGlzLl9Ub3RhbEltYWdlTGlzdC5BZGQoKG9iamVjdCkgSW1hZ2UuRnJvbVN0cmVhbSgoU3RyZWFtKSBuZXcgTWVtb3J5U3RyZWFtKHJlYWRlci5SZWFkQnl0ZXMoKGludCkgbGVuZ3RoKSkpKTsKICAgICAgICAgICAgICAgIHJlYWRlci5za2lwKGxlbmd0aCk7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgY2FzZSAxMjk6CiAgICAgICAgICAgICAgICByZWFkZXIuc2tpcChsZW5ndGgpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgMTMwOgogICAgICAgICAgICAgICAgLy9ieXRlW10gY292ZXJzID0gcmVhZGVyLnJlYWRCeXRlcyhsZW5ndGgpOwogICAgICAgICAgICAgICAgYm9vay5zZXRDb3ZlcihuZXcgVW1kQ292ZXIocmVhZGVyLnJlYWRCeXRlcyhsZW5ndGgpKSk7CiAgICAgICAgICAgICAgICAvL3RoaXMuX0Jvb2suQ292ZXIgPSBCaXRtYXBJbWFnZS5Gcm9tU3RyZWFtKChTdHJlYW0pIG5ldyBNZW1vcnlTdHJlYW0ocmVhZGVyLlJlYWRCeXRlcygoaW50KSBsZW5ndGgpKSk7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgY2FzZSAxMzE6CiAgICAgICAgICAgICAgICBpZiAoY2hhcHRlck9mZnNldHNSZWFkKSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCJEdXBsaWNhdGUgVU1EIGNoYXB0ZXIgb2Zmc2V0IHNlY3Rpb24iKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmICgobGVuZ3RoICYgMykgIT0gMCkgewogICAgICAgICAgICAgICAgICAgIHRocm93IG5ldyBJT0V4Y2VwdGlvbigiSW52YWxpZCBVTUQgY2hhcHRlciBvZmZzZXQgcGF5bG9hZCBsZW5ndGg6ICIgKyBsZW5ndGgpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaW50IGNoYXB0ZXJDb3VudCA9IGxlbmd0aCAvIDQ7CiAgICAgICAgICAgICAgICBpZiAoY2hhcHRlckNvdW50ID4gbGltaXRzLmdldE1heENoYXB0ZXJDb3VudCgpKSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCJVTUQgY2hhcHRlciBjb3VudCBleGNlZWRzIGxpbWl0OiAiICsgY2hhcHRlckNvdW50KTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChfVG90YWxDb250ZW50TGVuIDwgMCkgewogICAgICAgICAgICAgICAgICAgIHRocm93IG5ldyBJT0V4Y2VwdGlvbigiVU1EIGNoYXB0ZXIgb2Zmc2V0cyBhcHBlYXJlZCBiZWZvcmUgY29udGVudCBsZW5ndGgiKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGNoYXB0ZXJPZmZzZXRzUmVhZCA9IHRydWU7CiAgICAgICAgICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oY2hhcHRlckNvdW50KTsKICAgICAgICAgICAgICAgIGJvb2suc2V0TnVtKGNoYXB0ZXJDb3VudCk7CiAgICAgICAgICAgICAgICBpbnQgcHJldmlvdXNPZmZzZXQgPSAtMTsKICAgICAgICAgICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgY2hhcHRlckNvdW50OyArK2kpIHsKICAgICAgICAgICAgICAgICAgICBpbnQgb2Zmc2V0ID0gcmVhZGVyLnJlYWRJbnRMZSgpOwogICAgICAgICAgICAgICAgICAgIGlmICgoaSA9PSAwICYmIG9mZnNldCAhPSAwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfHwgb2Zmc2V0IDwgcHJldmlvdXNPZmZzZXQKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHx8IG9mZnNldCA+IF9Ub3RhbENvbnRlbnRMZW4pIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCJJbnZhbGlkIFVNRCBjaGFwdGVyIG9mZnNldCBhdCBpbmRleCAiICsgaSArICI6ICIgKyBvZmZzZXQpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBib29rLmdldENoYXB0ZXJzKCkuYWRkQ29udGVudExlbmd0aChvZmZzZXQpOwogICAgICAgICAgICAgICAgICAgIHByZXZpb3VzT2Zmc2V0ID0gb2Zmc2V0OwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgMTMyOgogICAgICAgICAgICAgICAgLy9TeXN0ZW0ub3V0LnByaW50bG4obGVuZ3RoLzQpOwogICAgICAgICAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKF9BZGRpdGlvbmFsQ2hlY2tOdW1iZXIpOwogICAgICAgICAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKGFkZGl0aW9uYWxDaGVja051bWJlcik7CiAgICAgICAgICAgICAgICBpZiAodGhpcy5fQWRkaXRpb25hbENoZWNrTnVtYmVyICE9IGFkZGl0aW9uYWxDaGVja051bWJlcikgewogICAgICAgICAgICAgICAgICAgIGlmIChfVG90YWxDb250ZW50TGVuIDwgMCkgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgSU9FeGNlcHRpb24oIlVNRCBjb250ZW50IGFwcGVhcmVkIGJlZm9yZSBpdHMgZGVjbGFyZWQgbGVuZ3RoIik7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGludCByZW1haW5pbmcgPSBfVG90YWxDb250ZW50TGVuIC0gYm9vay5nZXRDaGFwdGVycygpLmNvbnRlbnRzLnNpemUoKTsKICAgICAgICAgICAgICAgICAgICBpZiAocmVtYWluaW5nIDwgMCkgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgSU9FeGNlcHRpb24oIlVNRCBjb250ZW50IGV4Y2VlZHMgaXRzIGRlY2xhcmVkIGxlbmd0aCIpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAobGVuZ3RoID09IDApIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCJVTUQgY29udGVudCBibG9jayBpcyBlbXB0eSIpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpbnQgYmxvY2tMaW1pdCA9IE1hdGgubWluKHJlbWFpbmluZywgbGltaXRzLmdldE1heERlY29tcHJlc3NlZEJsb2NrQnl0ZXMoKSk7CiAgICAgICAgICAgICAgICAgICAgYnl0ZVtdIGRlY29tcHJlc3NlZCA9IFVtZFV0aWxzLmRlY29tcHJlc3MocmVhZGVyLnJlYWRCeXRlcyhsZW5ndGgpLCBibG9ja0xpbWl0KTsKICAgICAgICAgICAgICAgICAgICBib29rLmdldENoYXB0ZXJzKCkuY29udGVudHMud3JpdGUoZGVjb21wcmVzc2VkKTsKICAgICAgICAgICAgICAgICAgICBib29rLmdldENoYXB0ZXJzKCkuY29udGVudHMuZmx1c2goKTsKICAgICAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGNoYXB0ZXJUaXRsZXNSZWFkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IG5ldyBJT0V4Y2VwdGlvbigiRHVwbGljYXRlIFVNRCBjaGFwdGVyIHRpdGxlIHNlY3Rpb24iKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaWYgKCFjaGFwdGVyT2Zmc2V0c1JlYWQgfHwgYm9vay5nZXROdW0oKSA+IGxpbWl0cy5nZXRNYXhDaGFwdGVyQ291bnQoKSkgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgSU9FeGNlcHRpb24oIlVNRCBjaGFwdGVyIHRpdGxlcyBhcHBlYXJlZCBiZWZvcmUgdmFsaWQgb2Zmc2V0cyIpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBjaGFwdGVyVGl0bGVzUmVhZCA9IHRydWU7CiAgICAgICAgICAgICAgICAgICAgaW50IGNvbnN1bWVkID0gMDsKICAgICAgICAgICAgICAgICAgICBpbnQgdGl0bGVCeXRlcyA9IDA7CiAgICAgICAgICAgICAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBib29rLmdldE51bSgpOyBpKyspIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGNvbnN1bWVkID49IGxlbmd0aCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCJUcnVuY2F0ZWQgVU1EIGNoYXB0ZXIgdGl0bGUgcGF5bG9hZCIpOwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIHNob3J0IGxlbiA9IHJlYWRlci5yZWFkVWludDgoKTsKICAgICAgICAgICAgICAgICAgICAgICAgY29uc3VtZWQrKzsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGxlbiA+IGxlbmd0aCAtIGNvbnN1bWVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgSU9FeGNlcHRpb24oIlVNRCBjaGFwdGVyIHRpdGxlIGV4Y2VlZHMgaXRzIHBheWxvYWQgYm91bmRhcnkiKTsKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBpZiAobGVuID4gbGltaXRzLmdldE1heFRpdGxlQnl0ZXMoKSAtIHRpdGxlQnl0ZXMpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IG5ldyBJT0V4Y2VwdGlvbigiVU1EIGNoYXB0ZXIgdGl0bGVzIGV4Y2VlZCBjb25maWd1cmVkIGxpbWl0Iik7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgYnl0ZVtdIHRpdGxlID0gcmVhZGVyLnJlYWRCeXRlcyhsZW4pOwogICAgICAgICAgICAgICAgICAgICAgICBjb25zdW1lZCArPSBsZW47CiAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlQnl0ZXMgKz0gbGVuOwogICAgICAgICAgICAgICAgICAgICAgICAvL1N5c3RlbS5vdXQucHJpbnRsbihVbWRVdGlscy51bmljb2RlQnl0ZXNUb1N0cmluZyh0aXRsZSkpOwogICAgICAgICAgICAgICAgICAgICAgICBib29rLmdldENoYXB0ZXJzKCkuYWRkVGl0bGUodGl0bGUpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAoY29uc3VtZWQgIT0gbGVuZ3RoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IG5ldyBJT0V4Y2VwdGlvbigiVW5leHBlY3RlZCB0cmFpbGluZyBieXRlcyBpbiBVTUQgY2hhcHRlciB0aXRsZSBwYXlsb2FkIik7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQoKCiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgZGVmYXVsdDoKICAgICAgICAgICAgICAgICAgICAvKkNvbnNvbGUuV3JpdGVMaW5lKCLmnKrnn6XlhoXlrrkiKTsKICAgICAgICAgICAgICAgICAgICBDb25zb2xlLldyaXRlTGluZSgiU2VnIFR5cGUgPSAiICsgKG9iamVjdCkgc2VnVHlwZSk7CiAgICAgICAgICAgICAgICAgICAgQ29uc29sZS5Xcml0ZUxpbmUoIlNlZyBMZW4gPSAiICsgKG9iamVjdCkgbGVuZ3RoKTsKICAgICAgICAgICAgICAgICAgICBDb25zb2xlLldyaXRlTGluZSgiY29udGVudCA9ICIgKyAob2JqZWN0KSByZWFkZXIuUmVhZEJ5dGVzKChpbnQpIGxlbmd0aCkpOyovCiAgICAgICAgICAgICAgICByZWFkZXIuc2tpcChsZW5ndGgpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyB2b2lkIHJlYWRTZWN0aW9uKHNob3J0IHNlZ1R5cGUsIGJ5dGUgc2VnRmxhZywgc2hvcnQgbGVuZ3RoLCBTdHJlYW1SZWFkZXIgcmVhZGVyLCBVbWRIZWFkZXIgaGVhZGVyKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHN3aXRjaCAoc2VnVHlwZSkgewogICAgICAgICAgICBjYXNlIDE6Ly91bWTmlofku7blpLQgRENUU19DTURfSURfVkVSU0lPTgogICAgICAgICAgICAgICAgcmVxdWlyZVNlY3Rpb25MZW5ndGgoc2VnVHlwZSwgbGVuZ3RoLCAzKTsKICAgICAgICAgICAgICAgIGhlYWRlci5zZXRVbWRUeXBlKHJlYWRlci5yZWFkQnl0ZSgpKTsKICAgICAgICAgICAgICAgIHJlYWRlci5yZWFkQnl0ZXMoMik7Ly9SYW5kb20gMgogICAgICAgICAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCJVTUTmlofku7bnsbvlnos6IiArIGhlYWRlci5nZXRVbWRUeXBlKCkpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgMjovL+aWh+S7tuagh+mimCBEQ1RTX0NNRF9JRF9USVRMRQogICAgICAgICAgICAgICAgaGVhZGVyLnNldFRpdGxlKFVtZFV0aWxzLnVuaWNvZGVCeXRlc1RvU3RyaW5nKHJlYWRlci5yZWFkQnl0ZXMobGVuZ3RoKSkpOwogICAgICAgICAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCLmlofku7bmoIfpopg6IiArIGhlYWRlci5nZXRUaXRsZSgpKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIDM6Ly/kvZzogIUKICAgICAgICAgICAgICAgIGhlYWRlci5zZXRBdXRob3IoVW1kVXRpbHMudW5pY29kZUJ5dGVzVG9TdHJpbmcocmVhZGVyLnJlYWRCeXRlcyhsZW5ndGgpKSk7CiAgICAgICAgICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIuS9nOiAhToiICsgaGVhZGVyLmdldEF1dGhvcigpKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIDQ6Ly/lubQKICAgICAgICAgICAgICAgIGhlYWRlci5zZXRZZWFyKFVtZFV0aWxzLnVuaWNvZGVCeXRlc1RvU3RyaW5nKHJlYWRlci5yZWFkQnl0ZXMobGVuZ3RoKSkpOwogICAgICAgICAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCLlubQ6IiArIGhlYWRlci5nZXRZZWFyKCkpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgNTovL+aciAogICAgICAgICAgICAgICAgaGVhZGVyLnNldE1vbnRoKFVtZFV0aWxzLnVuaWNvZGVCeXRlc1RvU3RyaW5nKHJlYWRlci5yZWFkQnl0ZXMobGVuZ3RoKSkpOwogICAgICAgICAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCLmnIg6IiArIGhlYWRlci5nZXRNb250aCgpKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIDY6Ly/ml6UKICAgICAgICAgICAgICAgIGhlYWRlci5zZXREYXkoVW1kVXRpbHMudW5pY29kZUJ5dGVzVG9TdHJpbmcocmVhZGVyLnJlYWRCeXRlcyhsZW5ndGgpKSk7CiAgICAgICAgICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIuaXpToiICsgaGVhZGVyLmdldERheSgpKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIDc6Ly/lsI/or7TnsbvlnosKICAgICAgICAgICAgICAgIGhlYWRlci5zZXRCb29rVHlwZShVbWRVdGlscy51bmljb2RlQnl0ZXNUb1N0cmluZyhyZWFkZXIucmVhZEJ5dGVzKGxlbmd0aCkpKTsKICAgICAgICAgICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigi5bCP6K+057G75Z6LOiIgKyBoZWFkZXIuZ2V0Qm9va1R5cGUoKSk7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgY2FzZSA4Oi8v5Ye654mI5ZWGCiAgICAgICAgICAgICAgICBoZWFkZXIuc2V0Qm9va01hbihVbWRVdGlscy51bmljb2RlQnl0ZXNUb1N0cmluZyhyZWFkZXIucmVhZEJ5dGVzKGxlbmd0aCkpKTsKICAgICAgICAgICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigi5Ye654mI5ZWGOiIgKyBoZWFkZXIuZ2V0Qm9va01hbigpKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIDk6Ly8g6Zu25ZSu5ZWGCiAgICAgICAgICAgICAgICBoZWFkZXIuc2V0U2hvcEtlZXBlcihVbWRVdGlscy51bmljb2RlQnl0ZXNUb1N0cmluZyhyZWFkZXIucmVhZEJ5dGVzKGxlbmd0aCkpKTsKICAgICAgICAgICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigi6Zu25ZSu5ZWGOiIgKyBoZWFkZXIuZ2V0U2hvcEtlZXBlcigpKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIDEwOi8vQ09OVEVOVCBJRAogICAgICAgICAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCJDT05URU5UIElEOiIgKyByZWFkZXIucmVhZEhleChsZW5ndGgpKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIDExOgogICAgICAgICAgICAgICAgLy/lhoXlrrnplb/luqYgRENUU19DTURfSURfRklMRV9MRU5HVEgKICAgICAgICAgICAgICAgIHJlcXVpcmVTZWN0aW9uTGVuZ3RoKHNlZ1R5cGUsIGxlbmd0aCwgNCk7CiAgICAgICAgICAgICAgICBpbnQgZGVjbGFyZWRDb250ZW50TGVuID0gcmVhZGVyLnJlYWRJbnRMZSgpOwogICAgICAgICAgICAgICAgaWYgKGRlY2xhcmVkQ29udGVudExlbiA8IDAgfHwgZGVjbGFyZWRDb250ZW50TGVuID4gbGltaXRzLmdldE1heENvbnRlbnRCeXRlcygpKSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgIlVNRCBjb250ZW50IGxlbmd0aCAiICsgZGVjbGFyZWRDb250ZW50TGVuCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICsgIiBleGNlZWRzIGxpbWl0ICIgKyBsaW1pdHMuZ2V0TWF4Q29udGVudEJ5dGVzKCkKICAgICAgICAgICAgICAgICAgICApOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKF9Ub3RhbENvbnRlbnRMZW4gPj0gMCAmJiBfVG90YWxDb250ZW50TGVuICE9IGRlY2xhcmVkQ29udGVudExlbikgewogICAgICAgICAgICAgICAgICAgIHRocm93IG5ldyBJT0V4Y2VwdGlvbigiQ29uZmxpY3RpbmcgVU1EIGNvbnRlbnQgbGVuZ3RoIGRlY2xhcmF0aW9ucyIpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgX1RvdGFsQ29udGVudExlbiA9IGRlY2xhcmVkQ29udGVudExlbjsKICAgICAgICAgICAgICAgIGJvb2suZ2V0Q2hhcHRlcnMoKS5zZXRUb3RhbENvbnRlbnRMZW4oX1RvdGFsQ29udGVudExlbik7CiAgICAgICAgICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIuWGheWuuemVv+W6pjoiICsgX1RvdGFsQ29udGVudExlbik7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgY2FzZSAxMjovL1VNROaWh+S7tue7k+adnwogICAgICAgICAgICAgICAgcmVxdWlyZVNlY3Rpb25MZW5ndGgoc2VnVHlwZSwgbGVuZ3RoLCA0KTsKICAgICAgICAgICAgICAgIGludCBudW0yID0gcmVhZGVyLnJlYWRJbnRMZSgpOwogICAgICAgICAgICAgICAgZW5kID0gdHJ1ZTsKICAgICAgICAgICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigi5pW05Liq5paH5Lu26ZW/5bqmIiArIG51bTIpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgMTM6CiAgICAgICAgICAgICAgICByZWFkZXIuc2tpcChsZW5ndGgpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgMTQ6CiAgICAgICAgICAgICAgICByZXF1aXJlU2VjdGlvbkxlbmd0aChzZWdUeXBlLCBsZW5ndGgsIDEpOwogICAgICAgICAgICAgICAgaW50IG51bTMgPSByZWFkZXIucmVhZEJ5dGUoKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIDE1OgogICAgICAgICAgICAgICAgcmVhZGVyLnJlYWRCeXRlcyhsZW5ndGgpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgMTI5Oi8v5q2j5paHCiAgICAgICAgICAgIGNhc2UgMTMxOi8v56ug6IqC5YGP56e7CiAgICAgICAgICAgICAgICByZXF1aXJlU2VjdGlvbkxlbmd0aChzZWdUeXBlLCBsZW5ndGgsIDQpOwogICAgICAgICAgICAgICAgX0FkZGl0aW9uYWxDaGVja051bWJlciA9IHJlYWRlci5yZWFkSW50TGUoKTsKICAgICAgICAgICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbigi56ug6IqC5YGP56e7OiIgKyBfQWRkaXRpb25hbENoZWNrTnVtYmVyKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIDEzMjovL+eroOiKguagh+mimO+8jOato+aWhwogICAgICAgICAgICAgICAgcmVxdWlyZVNlY3Rpb25MZW5ndGgoc2VnVHlwZSwgbGVuZ3RoLCA0KTsKICAgICAgICAgICAgICAgIF9BZGRpdGlvbmFsQ2hlY2tOdW1iZXIgPSByZWFkZXIucmVhZEludExlKCk7CiAgICAgICAgICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIueroOiKguagh+mimO+8jOato+aWhzoiICsgX0FkZGl0aW9uYWxDaGVja051bWJlcik7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgY2FzZSAxMzA6Ly/lsIHpnaLvvIhqcGfvvIkKICAgICAgICAgICAgICAgIHJlcXVpcmVTZWN0aW9uTGVuZ3RoKHNlZ1R5cGUsIGxlbmd0aCwgNSk7CiAgICAgICAgICAgICAgICBpbnQgbnVtNCA9IHJlYWRlci5yZWFkQnl0ZSgpOwogICAgICAgICAgICAgICAgX0FkZGl0aW9uYWxDaGVja051bWJlciA9IHJlYWRlci5yZWFkSW50TGUoKTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICBjYXNlIDEzNTovL+mhtemdouWBj+enu++8iFBhZ2UgT2Zmc2V077yJCiAgICAgICAgICAgICAgICByZXF1aXJlU2VjdGlvbkxlbmd0aChzZWdUeXBlLCBsZW5ndGgsIDYpOwogICAgICAgICAgICAgICAgcmVhZGVyLnJlYWRVaW50OCgpOy8vZm9udFNpemUg5LiA5a2X6IqCIOWtl+S9k+Wkp+WwjwogICAgICAgICAgICAgICAgcmVhZGVyLnJlYWRVaW50OCgpOy8vc2NyZWVuV2lkdGgg5bGP5bmV5a695bqmCiAgICAgICAgICAgICAgICByZWFkZXIucmVhZEJ5dGVzKDQpOy8vQmxvY2tSYW5kb20g5oyH5ZCR5LiA5Liq6aG16Z2i5YGP56e75pWw5o2u5Z2XCiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgY2FzZSAyNDA6Ly9DRFMgS0VZCiAgICAgICAgICAgICAgICByZWFkZXIuc2tpcChsZW5ndGgpOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIGNhc2UgMjQxOi8v6K645Y+v6K+BKExJQ0VOQ0UgS0VZKQogICAgICAgICAgICAgICAgcmVxdWlyZVNlY3Rpb25MZW5ndGgoc2VnVHlwZSwgbGVuZ3RoLCAxNik7CiAgICAgICAgICAgICAgICAvL1N5c3RlbS5vdXQucHJpbnRsbigi5pW05Liq5paH5Lu26ZW/5bqmIiArIGxlbmd0aCk7CiAgICAgICAgICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIuiuuOWPr+ivgShMSUNFTkNFIEtFWSk6IiArIHJlYWRlci5yZWFkSGV4KDE2KSk7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgZGVmYXVsdDoKICAgICAgICAgICAgICAgIGlmIChsZW5ndGggPiAwKSB7CiAgICAgICAgICAgICAgICAgICAgYnl0ZVtdIG51bUFycmF5ID0gcmVhZGVyLnJlYWRCeXRlcyhsZW5ndGgpOwogICAgICAgICAgICAgICAgfQoKCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgdm9pZCB2YWxpZGF0ZUNvbnRlbnRMZW5ndGgoKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGlmIChfVG90YWxDb250ZW50TGVuID49IDAgJiYgYm9vay5nZXRDaGFwdGVycygpLmNvbnRlbnRzLnNpemUoKSAhPSBfVG90YWxDb250ZW50TGVuKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBJT0V4Y2VwdGlvbigKICAgICAgICAgICAgICAgICAgICAiVU1EIGNvbnRlbnQgbGVuZ3RoIG1pc21hdGNoOiBkZWNsYXJlZCAiICsgX1RvdGFsQ29udGVudExlbgogICAgICAgICAgICAgICAgICAgICAgICAgICAgKyAiLCBhY3R1YWwgIiArIGJvb2suZ2V0Q2hhcHRlcnMoKS5jb250ZW50cy5zaXplKCkKICAgICAgICAgICAgKTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHJlcXVpcmVTZWN0aW9uTGVuZ3RoKHNob3J0IHNlY3Rpb25UeXBlLCBzaG9ydCBhY3R1YWwsIGludCBleHBlY3RlZCkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBpZiAoYWN0dWFsICE9IGV4cGVjdGVkKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBJT0V4Y2VwdGlvbigKICAgICAgICAgICAgICAgICAgICAiSW52YWxpZCBVTUQgc2VjdGlvbiAiICsgc2VjdGlvblR5cGUgKyAiIGxlbmd0aDogIiArIGFjdHVhbAogICAgICAgICAgICAgICAgICAgICAgICAgICAgKyAiLCBleHBlY3RlZCAiICsgZXhwZWN0ZWQKICAgICAgICAgICAgKTsKICAgICAgICB9CiAgICB9CgoKICAgIEBPdmVycmlkZQogICAgQE5vbk51bGwKICAgIHB1YmxpYyBTdHJpbmcgdG9TdHJpbmcoKSB7CiAgICAgICAgcmV0dXJuICJVbWRSZWFkZXJ7IiArCiAgICAgICAgICAgICAgICAiYm9vaz0iICsgYm9vayArCiAgICAgICAgICAgICAgICAnfSc7CiAgICB9Cn0K
+package me.ag2s.umdlib.umd;
+
+
+import androidx.annotation.NonNull;
+
+import java.io.IOException;
+import java.io.InputStream;
+
+import me.ag2s.umdlib.domain.UmdBook;
+import me.ag2s.umdlib.domain.UmdCover;
+import me.ag2s.umdlib.domain.UmdHeader;
+import me.ag2s.umdlib.tool.StreamReader;
+import me.ag2s.umdlib.tool.UmdUtils;
+
+/**
+ * UMD格式的电子书解析
+ * 格式规范参考：
+ * http://blog.sina.com.cn/s/blog_7c8dc2d501018o5d.html
+ * http://blog.sina.com.cn/s/blog_7c8dc2d501018o5l.html
+ */
+public class UmdReader {
+    private final UmdReaderLimits limits;
+    UmdBook book;
+    int _AdditionalCheckNumber;
+    int _TotalContentLen = -1;
+    boolean end = false;
+    boolean chapterOffsetsRead;
+    boolean chapterTitlesRead;
+
+    public UmdReader() {
+        this(UmdReaderLimits.defaults());
+    }
+
+    public UmdReader(UmdReaderLimits limits) {
+        if (limits == null) {
+            throw new NullPointerException("limits");
+        }
+        this.limits = limits;
+    }
+
+    public synchronized UmdBook read(InputStream inputStream) throws Exception {
+
+        book = new UmdBook();
+        _AdditionalCheckNumber = 0;
+        _TotalContentLen = -1;
+        end = false;
+        chapterOffsetsRead = false;
+        chapterTitlesRead = false;
+        StreamReader reader = new StreamReader(inputStream);
+        UmdHeader umdHeader = new UmdHeader();
+        book.setHeader(umdHeader);
+        if (reader.readIntLe() != 0xde9a9b89) {
+            throw new IOException("Wrong header");
+        }
+        short num1 = -1;
+        byte ch = reader.readByte();
+        while (ch == 35) {
+            //int num2=reader.readByte();
+            short segType = reader.readShortLe();
+            byte segFlag = reader.readByte();
+            short len = (short) (reader.readUint8() - 5);
+            if (len < 0) {
+                throw new IOException("Invalid UMD section length: " + (len + 5));
+            }
+
+            System.out.println("块标识:" + segType);
+            //short length1 = reader.readByte();
+            readSection(segType, segFlag, len, reader, umdHeader);
+            if (end) {
+                break;
+            }
+
+            if ((int) segType == 241 || (int) segType == 10) {
+                segType = num1;
+            }
+            for (ch = reader.readByte(); ch == 36; ch = reader.readByte()) {
+                //int num3 = reader.readByte();
+                System.out.println(ch);
+                int additionalCheckNumber = reader.readIntLe();
+                int rawLength = reader.readIntLe();
+                if (rawLength < 9 || rawLength > (long) limits.getMaxAdditionalPayloadBytes() + 9L) {
+                    throw new IOException("Invalid UMD additional section length: " + rawLength);
+                }
+                int length2 = rawLength - 9;
+                readAdditionalSection(segType, additionalCheckNumber, length2, reader);
+            }
+            num1 = segType;
+
+        }
+        if (!end) {
+            throw new IOException("UMD end section is missing");
+        }
+        validateContentLength();
+        System.out.println(book.getHeader().toString());
+        return book;
+
+    }
+
+    private void readAdditionalSection(short segType, int additionalCheckNumber, int length, StreamReader reader) throws Exception {
+        switch (segType) {
+            case 14:
+                //this._TotalImageList.Add((object) Image.FromStream((Stream) new MemoryStream(reader.ReadBytes((int) length))));
+                reader.skip(length);
+                break;
+            case 15:
+                //this._TotalImageList.Add((object) Image.FromStream((Stream) new MemoryStream(reader.ReadBytes((int) length))));
+                reader.skip(length);
+                break;
+            case 129:
+                reader.skip(length);
+                break;
+            case 130:
+                //byte[] covers = reader.readBytes(length);
+                book.setCover(new UmdCover(reader.readBytes(length)));
+                //this._Book.Cover = BitmapImage.FromStream((Stream) new MemoryStream(reader.ReadBytes((int) length)));
+                break;
+            case 131:
+                if (chapterOffsetsRead) {
+                    throw new IOException("Duplicate UMD chapter offset section");
+                }
+                if ((length & 3) != 0) {
+                    throw new IOException("Invalid UMD chapter offset payload length: " + length);
+                }
+                int chapterCount = length / 4;
+                if (chapterCount > limits.getMaxChapterCount()) {
+                    throw new IOException("UMD chapter count exceeds limit: " + chapterCount);
+                }
+                if (_TotalContentLen < 0) {
+                    throw new IOException("UMD chapter offsets appeared before content length");
+                }
+                chapterOffsetsRead = true;
+                System.out.println(chapterCount);
+                book.setNum(chapterCount);
+                int previousOffset = -1;
+                for (int i = 0; i < chapterCount; ++i) {
+                    int offset = reader.readIntLe();
+                    if ((i == 0 && offset != 0)
+                            || offset < previousOffset
+                            || offset > _TotalContentLen) {
+                        throw new IOException("Invalid UMD chapter offset at index " + i + ": " + offset);
+                    }
+                    book.getChapters().addContentLength(offset);
+                    previousOffset = offset;
+                }
+                break;
+            case 132:
+                //System.out.println(length/4);
+                System.out.println(_AdditionalCheckNumber);
+                System.out.println(additionalCheckNumber);
+                if (this._AdditionalCheckNumber != additionalCheckNumber) {
+                    if (_TotalContentLen < 0) {
+                        throw new IOException("UMD content appeared before its declared length");
+                    }
+                    int remaining = _TotalContentLen - book.getChapters().contents.size();
+                    if (remaining < 0) {
+                        throw new IOException("UMD content exceeds its declared length");
+                    }
+                    if (length == 0) {
+                        throw new IOException("UMD content block is empty");
+                    }
+                    int blockLimit = Math.min(remaining, limits.getMaxDecompressedBlockBytes());
+                    byte[] decompressed = UmdUtils.decompress(reader.readBytes(length), blockLimit);
+                    book.getChapters().contents.write(decompressed);
+                    book.getChapters().contents.flush();
+                    break;
+                } else {
+                    if (chapterTitlesRead) {
+                        throw new IOException("Duplicate UMD chapter title section");
+                    }
+                    if (!chapterOffsetsRead || book.getNum() > limits.getMaxChapterCount()) {
+                        throw new IOException("UMD chapter titles appeared before valid offsets");
+                    }
+                    chapterTitlesRead = true;
+                    int consumed = 0;
+                    int titleBytes = 0;
+                    for (int i = 0; i < book.getNum(); i++) {
+                        if (consumed >= length) {
+                            throw new IOException("Truncated UMD chapter title payload");
+                        }
+                        short len = reader.readUint8();
+                        consumed++;
+                        if (len > length - consumed) {
+                            throw new IOException("UMD chapter title exceeds its payload boundary");
+                        }
+                        if (len > limits.getMaxTitleBytes() - titleBytes) {
+                            throw new IOException("UMD chapter titles exceed configured limit");
+                        }
+                        byte[] title = reader.readBytes(len);
+                        consumed += len;
+                        titleBytes += len;
+                        //System.out.println(UmdUtils.unicodeBytesToString(title));
+                        book.getChapters().addTitle(title);
+                    }
+                    if (consumed != length) {
+                        throw new IOException("Unexpected trailing bytes in UMD chapter title payload");
+                    }
+                }
+
+
+                break;
+            default:
+                    /*Console.WriteLine("未知内容");
+                    Console.WriteLine("Seg Type = " + (object) segType);
+                    Console.WriteLine("Seg Len = " + (object) length);
+                    Console.WriteLine("content = " + (object) reader.ReadBytes((int) length));*/
+                reader.skip(length);
+                break;
+        }
+    }
+
+    public void readSection(short segType, byte segFlag, short length, StreamReader reader, UmdHeader header) throws IOException {
+        switch (segType) {
+            case 1://umd文件头 DCTS_CMD_ID_VERSION
+                requireSectionLength(segType, length, 3);
+                header.setUmdType(reader.readByte());
+                reader.readBytes(2);//Random 2
+                System.out.println("UMD文件类型:" + header.getUmdType());
+                break;
+            case 2://文件标题 DCTS_CMD_ID_TITLE
+                header.setTitle(UmdUtils.unicodeBytesToString(reader.readBytes(length)));
+                System.out.println("文件标题:" + header.getTitle());
+                break;
+            case 3://作者
+                header.setAuthor(UmdUtils.unicodeBytesToString(reader.readBytes(length)));
+                System.out.println("作者:" + header.getAuthor());
+                break;
+            case 4://年
+                header.setYear(UmdUtils.unicodeBytesToString(reader.readBytes(length)));
+                System.out.println("年:" + header.getYear());
+                break;
+            case 5://月
+                header.setMonth(UmdUtils.unicodeBytesToString(reader.readBytes(length)));
+                System.out.println("月:" + header.getMonth());
+                break;
+            case 6://日
+                header.setDay(UmdUtils.unicodeBytesToString(reader.readBytes(length)));
+                System.out.println("日:" + header.getDay());
+                break;
+            case 7://小说类型
+                header.setBookType(UmdUtils.unicodeBytesToString(reader.readBytes(length)));
+                System.out.println("小说类型:" + header.getBookType());
+                break;
+            case 8://出版商
+                header.setBookMan(UmdUtils.unicodeBytesToString(reader.readBytes(length)));
+                System.out.println("出版商:" + header.getBookMan());
+                break;
+            case 9:// 零售商
+                header.setShopKeeper(UmdUtils.unicodeBytesToString(reader.readBytes(length)));
+                System.out.println("零售商:" + header.getShopKeeper());
+                break;
+            case 10://CONTENT ID
+                System.out.println("CONTENT ID:" + reader.readHex(length));
+                break;
+            case 11:
+                //内容长度 DCTS_CMD_ID_FILE_LENGTH
+                requireSectionLength(segType, length, 4);
+                int declaredContentLen = reader.readIntLe();
+                if (declaredContentLen < 0 || declaredContentLen > limits.getMaxContentBytes()) {
+                    throw new IOException(
+                            "UMD content length " + declaredContentLen
+                                    + " exceeds limit " + limits.getMaxContentBytes()
+                    );
+                }
+                if (_TotalContentLen >= 0 && _TotalContentLen != declaredContentLen) {
+                    throw new IOException("Conflicting UMD content length declarations");
+                }
+                _TotalContentLen = declaredContentLen;
+                book.getChapters().setTotalContentLen(_TotalContentLen);
+                System.out.println("内容长度:" + _TotalContentLen);
+                break;
+            case 12://UMD文件结束
+                requireSectionLength(segType, length, 4);
+                int num2 = reader.readIntLe();
+                end = true;
+                System.out.println("整个文件长度" + num2);
+                break;
+            case 13:
+                reader.skip(length);
+                break;
+            case 14:
+                requireSectionLength(segType, length, 1);
+                int num3 = reader.readByte();
+                break;
+            case 15:
+                reader.readBytes(length);
+                break;
+            case 129://正文
+            case 131://章节偏移
+                requireSectionLength(segType, length, 4);
+                _AdditionalCheckNumber = reader.readIntLe();
+                System.out.println("章节偏移:" + _AdditionalCheckNumber);
+                break;
+            case 132://章节标题，正文
+                requireSectionLength(segType, length, 4);
+                _AdditionalCheckNumber = reader.readIntLe();
+                System.out.println("章节标题，正文:" + _AdditionalCheckNumber);
+                break;
+            case 130://封面（jpg）
+                requireSectionLength(segType, length, 5);
+                int num4 = reader.readByte();
+                _AdditionalCheckNumber = reader.readIntLe();
+                break;
+            case 135://页面偏移（Page Offset）
+                requireSectionLength(segType, length, 6);
+                reader.readUint8();//fontSize 一字节 字体大小
+                reader.readUint8();//screenWidth 屏幕宽度
+                reader.readBytes(4);//BlockRandom 指向一个页面偏移数据块
+                break;
+            case 240://CDS KEY
+                reader.skip(length);
+                break;
+            case 241://许可证(LICENCE KEY)
+                requireSectionLength(segType, length, 16);
+                //System.out.println("整个文件长度" + length);
+                System.out.println("许可证(LICENCE KEY):" + reader.readHex(16));
+                break;
+            default:
+                if (length > 0) {
+                    byte[] numArray = reader.readBytes(length);
+                }
+
+
+        }
+    }
+
+    private void validateContentLength() throws IOException {
+        if (_TotalContentLen >= 0 && book.getChapters().contents.size() != _TotalContentLen) {
+            throw new IOException(
+                    "UMD content length mismatch: declared " + _TotalContentLen
+                            + ", actual " + book.getChapters().contents.size()
+            );
+        }
+    }
+
+    private void requireSectionLength(short sectionType, short actual, int expected) throws IOException {
+        if (actual != expected) {
+            throw new IOException(
+                    "Invalid UMD section " + sectionType + " length: " + actual
+                            + ", expected " + expected
+            );
+        }
+    }
+
+
+    @Override
+    @NonNull
+    public String toString() {
+        return "UmdReader{" +
+                "book=" + book +
+                '}';
+    }
+}

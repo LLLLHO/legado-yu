@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuU291cmNlVHlwZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5BY3Rpdml0eVRyYW5zbHVjZW5jZUJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2hvd0RpYWxvZ0ZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKCi8qKgogKiDpqozor4HnoIEKICovCmNsYXNzIFZlcmlmaWNhdGlvbkNvZGVBY3Rpdml0eSA6CiAgICBCYXNlQWN0aXZpdHk8QWN0aXZpdHlUcmFuc2x1Y2VuY2VCaW5kaW5nPigpIHsKCiAgICBvdmVycmlkZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhBY3Rpdml0eVRyYW5zbHVjZW5jZUJpbmRpbmc6OmluZmxhdGUpCgogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlDcmVhdGVkKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIGludGVudC5nZXRTdHJpbmdFeHRyYSgiaW1hZ2VVcmwiKT8ubGV0IHsKICAgICAgICAgICAgdmFsIHNvdXJjZU9yaWdpbiA9IGludGVudC5nZXRTdHJpbmdFeHRyYSgic291cmNlT3JpZ2luIikKICAgICAgICAgICAgdmFsIHNvdXJjZU5hbWUgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoInNvdXJjZU5hbWUiKQogICAgICAgICAgICB2YWwgc291cmNlVHlwZSA9IGludGVudC5nZXRJbnRFeHRyYSgic291cmNlVHlwZSIsIFNvdXJjZVR5cGUuYm9vaykKICAgICAgICAgICAgc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgICAgICAgICAgVmVyaWZpY2F0aW9uQ29kZURpYWxvZyhpdCwgc291cmNlT3JpZ2luLCBzb3VyY2VOYW1lLCBzb3VyY2VUeXBlKQogICAgICAgICAgICApCiAgICAgICAgfSA/OiBmaW5pc2goKQogICAgfQoKfQ==
+package io.legado.app.ui.association
+
+import android.os.Bundle
+import io.legado.app.base.BaseActivity
+import io.legado.app.constant.SourceType
+import io.legado.app.databinding.ActivityTranslucenceBinding
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+/**
+ * 验证码
+ */
+class VerificationCodeActivity :
+    BaseActivity<ActivityTranslucenceBinding>() {
+
+    override val binding by viewBinding(ActivityTranslucenceBinding::inflate)
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        intent.getStringExtra("imageUrl")?.let {
+            val sourceOrigin = intent.getStringExtra("sourceOrigin")
+            val sourceName = intent.getStringExtra("sourceName")
+            val sourceType = intent.getIntExtra("sourceType", SourceType.book)
+            showDialogFragment(
+                VerificationCodeDialog(it, sourceOrigin, sourceName, sourceType)
+            )
+        } ?: finish()
+    }
+
+}

@@ -1,1 +1,53 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAud2ViVmlldwoKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLlN1cGVydmlzb3JKb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jYW5jZWwKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5pc0FjdGl2ZQoKLyoqIE9uZSBXZWJWaWV3IGxlYXNlLCB3aXRoIGNhbmNlbGxhYmxlIHJlcXVlc3RzIGZvciBlYWNoIG1haW4gZG9jdW1lbnQuICovCmNsYXNzIFdlYlZpZXdSZXF1ZXN0TGlmZWN5Y2xlKHBhcmVudFNjb3BlOiBDb3JvdXRpbmVTY29wZSkgewogICAgcHJpdmF0ZSB2YWwgbGVhc2VKb2IgPSBTdXBlcnZpc29ySm9iKHBhcmVudFNjb3BlLmNvcm91dGluZUNvbnRleHRbSm9iXSkKICAgIHZhbCBzY29wZSA9IENvcm91dGluZVNjb3BlKHBhcmVudFNjb3BlLmNvcm91dGluZUNvbnRleHQgKyBsZWFzZUpvYikKICAgIHByaXZhdGUgdmFyIG5leHRQYWdlID0gMEwKCiAgICBAVm9sYXRpbGUKICAgIHByaXZhdGUgdmFyIHBhZ2U6IFBhZ2U/ID0gbmV3UGFnZSgpCgogICAgdmFsIGlzQWN0aXZlOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBsZWFzZUpvYi5pc0FjdGl2ZQoKICAgIGZ1biBjdXJyZW50UGFnZSgpOiBQYWdlPyA9IHBhZ2U/LnRha2VJZiB7IGl0LmlzQ3VycmVudCB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIHN0YXJ0UGFnZSgpOiBQYWdlPyB7CiAgICAgICAgaWYgKCFpc0FjdGl2ZSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgcHJldmlvdXMgPSBwYWdlCiAgICAgICAgdmFsIGN1cnJlbnQgPSBuZXdQYWdlKCkKICAgICAgICBwYWdlID0gY3VycmVudAogICAgICAgIHByZXZpb3VzPy5zY29wZT8uY2FuY2VsKCkKICAgICAgICByZXR1cm4gY3VycmVudAogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBjbG9zZSgpIHsKICAgICAgICBwYWdlID0gbnVsbAogICAgICAgIGxlYXNlSm9iLmNhbmNlbCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbmV3UGFnZSgpOiBQYWdlID0gUGFnZSgKICAgICAgICB0aGlzLAogICAgICAgICsrbmV4dFBhZ2UsCiAgICAgICAgQ29yb3V0aW5lU2NvcGUoc2NvcGUuY29yb3V0aW5lQ29udGV4dCArIFN1cGVydmlzb3JKb2IobGVhc2VKb2IpKQogICAgKQoKICAgIGNsYXNzIFBhZ2UgaW50ZXJuYWwgY29uc3RydWN0b3IoCiAgICAgICAgcHJpdmF0ZSB2YWwgb3duZXI6IFdlYlZpZXdSZXF1ZXN0TGlmZWN5Y2xlLAogICAgICAgIHZhbCBnZW5lcmF0aW9uOiBMb25nLAogICAgICAgIHZhbCBzY29wZTogQ29yb3V0aW5lU2NvcGUKICAgICkgewogICAgICAgIHZhbCBpc0N1cnJlbnQ6IEJvb2xlYW4KICAgICAgICAgICAgZ2V0KCkgPSBvd25lci5wYWdlID09PSB0aGlzICYmIG93bmVyLmlzQWN0aXZlICYmIHNjb3BlLmlzQWN0aXZlCiAgICB9Cn0K
+package io.legado.app.help.webView
+
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.isActive
+
+/** One WebView lease, with cancellable requests for each main document. */
+class WebViewRequestLifecycle(parentScope: CoroutineScope) {
+    private val leaseJob = SupervisorJob(parentScope.coroutineContext[Job])
+    val scope = CoroutineScope(parentScope.coroutineContext + leaseJob)
+    private var nextPage = 0L
+
+    @Volatile
+    private var page: Page? = newPage()
+
+    val isActive: Boolean
+        get() = leaseJob.isActive
+
+    fun currentPage(): Page? = page?.takeIf { it.isCurrent }
+
+    @Synchronized
+    fun startPage(): Page? {
+        if (!isActive) return null
+        val previous = page
+        val current = newPage()
+        page = current
+        previous?.scope?.cancel()
+        return current
+    }
+
+    @Synchronized
+    fun close() {
+        page = null
+        leaseJob.cancel()
+    }
+
+    private fun newPage(): Page = Page(
+        this,
+        ++nextPage,
+        CoroutineScope(scope.coroutineContext + SupervisorJob(leaseJob))
+    )
+
+    class Page internal constructor(
+        private val owner: WebViewRequestLifecycle,
+        val generation: Long,
+        val scope: CoroutineScope
+    ) {
+        val isCurrent: Boolean
+            get() = owner.page === this && owner.isActive && scope.isActive
+    }
+}

@@ -1,1 +1,22 @@
-QGZpbGU6U3VwcHJlc3MoIlJlZHVuZGFudFZpc2liaWxpdHlNb2RpZmllciIsICJ1bnVzZWQiKQoKcGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUKCmltcG9ydCBhbmRyb2lkLnZpZXcuTGF5b3V0SW5mbGF0ZXIKaW1wb3J0IGFuZHJvaWR4LmNvcmUuYXBwLkNvbXBvbmVudEFjdGl2aXR5CmltcG9ydCBhbmRyb2lkeC52aWV3YmluZGluZy5WaWV3QmluZGluZwoKLyoqCiAqIENyZWF0ZSBuZXcgW1ZpZXdCaW5kaW5nXSBhc3NvY2lhdGVkIHdpdGggdGhlIFtDb21wb25lbnRBY3Rpdml0eV0KICovCkBKdm1OYW1lKCJ2aWV3QmluZGluZ0FjdGl2aXR5IikKaW5saW5lIGZ1biA8VCA6IFZpZXdCaW5kaW5nPiBDb21wb25lbnRBY3Rpdml0eS52aWV3QmluZGluZygKICAgIGNyb3NzaW5saW5lIGJpbmRpbmdJbmZsYXRlcjogKExheW91dEluZmxhdGVyKSAtPiBULAogICAgc2V0Q29udGVudFZpZXc6IEJvb2xlYW4gPSBmYWxzZQopID0gbGF6eShMYXp5VGhyZWFkU2FmZXR5TW9kZS5TWU5DSFJPTklaRUQpIHsKICAgIHZhbCBiaW5kaW5nID0gYmluZGluZ0luZmxhdGVyLmludm9rZShsYXlvdXRJbmZsYXRlcikKICAgIGlmIChzZXRDb250ZW50VmlldykgewogICAgICAgIHNldENvbnRlbnRWaWV3KGJpbmRpbmcucm9vdCkKICAgIH0KICAgIGJpbmRpbmcKfQo=
+@file:Suppress("RedundantVisibilityModifier", "unused")
+
+package io.legado.app.utils.viewbindingdelegate
+
+import android.view.LayoutInflater
+import androidx.core.app.ComponentActivity
+import androidx.viewbinding.ViewBinding
+
+/**
+ * Create new [ViewBinding] associated with the [ComponentActivity]
+ */
+@JvmName("viewBindingActivity")
+inline fun <T : ViewBinding> ComponentActivity.viewBinding(
+    crossinline bindingInflater: (LayoutInflater) -> T,
+    setContentView: Boolean = false
+) = lazy(LazyThreadSafetyMode.SYNCHRONIZED) {
+    val binding = bindingInflater.invoke(layoutInflater)
+    if (setContentView) {
+        setContentView(binding.root)
+    }
+    binding
+}

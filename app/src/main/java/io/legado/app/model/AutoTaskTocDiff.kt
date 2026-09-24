@@ -1,1 +1,240 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFwdGVyCmltcG9ydCBqYXZhLm5ldC5VUkkKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKCi8qKgogKiBUaGUgc21hbGwsIEFuZHJvaWQtZnJlZSByZXByZXNlbnRhdGlvbiB1c2VkIHdoZW4gZGVjaWRpbmcgd2hhdCBjaGFuZ2VkIGluCiAqIGEgcmVmcmVzaGVkIHRhYmxlIG9mIGNvbnRlbnRzLiAgQ2hhcHRlciBpbmRleGVzIGFyZSBkZWxpYmVyYXRlbHkgbm90IHBhcnQKICogb2YgdGhlIGlkZW50aXR5OiBhbiBpbnNlcnRpb24gb3IgYSByZW9yZGVyIG11c3Qgbm90IGxvb2sgbGlrZSBhIG5ldwogKiBjaGFwdGVyLgogKi8KZGF0YSBjbGFzcyBBdXRvVGFza0NoYXB0ZXJTbmFwc2hvdCgKICAgIHZhbCB1cmw6IFN0cmluZyA9ICIiLAogICAgdmFsIHRpdGxlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBiYXNlVXJsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBpc1ZvbHVtZTogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIHN0YXJ0RnJhZ21lbnRJZDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgZW5kRnJhZ21lbnRJZDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgaW5kZXg6IEludCA9IDAKKSB7CiAgICB2YWwga2V5OiBTdHJpbmcKICAgICAgICBnZXQoKSA9IEF1dG9UYXNrQ2hhcHRlcklkZW50aXR5LmtleSh0aGlzKQoKICAgIHZhbCB0aXRsZUtleTogU3RyaW5nCiAgICAgICAgZ2V0KCkgPSBBdXRvVGFza0NoYXB0ZXJJZGVudGl0eS50aXRsZUtleSh0aXRsZSkKfQoKZGF0YSBjbGFzcyBBdXRvVGFza0NoYXB0ZXJSZWYoCiAgICB2YWwga2V5OiBTdHJpbmcsCiAgICB2YWwgdGl0bGU6IFN0cmluZywKICAgIHZhbCBpbmRleDogSW50CikKCmRhdGEgY2xhc3MgQXV0b1Rhc2tDaGFwdGVyTW92ZSgKICAgIHZhbCBrZXk6IFN0cmluZywKICAgIHZhbCB0aXRsZTogU3RyaW5nLAogICAgdmFsIGZyb21JbmRleDogSW50LAogICAgdmFsIHRvSW5kZXg6IEludAopCgovKioKICogQSBzdHJ1Y3R1cmFsIGRpZmYgYmV0d2VlbiB0d28gY2hhcHRlciBsaXN0cy4gIFthZGRlZF0gaXMgdGhlIG9ubHkgbGlzdAogKiB1c2VkIGZvciB1cGRhdGUgbm90aWZpY2F0aW9ucy9jYWNoZSByZXF1ZXN0czsgbW92ZXMgYW5kIGRlbGV0aW9ucyBhcmUKICogZXhwb3NlZCBzZXBhcmF0ZWx5IHNvIGNhbGxlcnMgZG8gbm90IGluZmVyIHRoZW0gZnJvbSBhIGNvdW50IGRlbHRhLgogKi8KZGF0YSBjbGFzcyBBdXRvVGFza1RvY0RpZmYoCiAgICB2YWwgb2xkU2l6ZTogSW50LAogICAgdmFsIG5ld1NpemU6IEludCwKICAgIHZhbCBhZGRlZDogTGlzdDxBdXRvVGFza0NoYXB0ZXJSZWY+LAogICAgdmFsIHJlbW92ZWQ6IExpc3Q8QXV0b1Rhc2tDaGFwdGVyUmVmPiwKICAgIHZhbCBtb3ZlZDogTGlzdDxBdXRvVGFza0NoYXB0ZXJNb3ZlPiwKICAgIHZhbCBkdXBsaWNhdGVLZXlzOiBTZXQ8U3RyaW5nPgopIHsKICAgIHZhbCBuZXdDb3VudDogSW50CiAgICAgICAgZ2V0KCkgPSBhZGRlZC5zaXplCgogICAgdmFsIGluc2VydGVkOiBMaXN0PEF1dG9UYXNrQ2hhcHRlclJlZj4KICAgICAgICBnZXQoKSA9IGFkZGVkLmZpbHRlciB7IGl0LmluZGV4IDwgb2xkU2l6ZSB9CgogICAgdmFsIGFwcGVuZGVkOiBMaXN0PEF1dG9UYXNrQ2hhcHRlclJlZj4KICAgICAgICBnZXQoKSA9IGFkZGVkLmZpbHRlciB7IGl0LmluZGV4ID49IG9sZFNpemUgfQoKICAgIHZhbCBoYXNDaGFuZ2VzOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBhZGRlZC5pc05vdEVtcHR5KCkgfHwgcmVtb3ZlZC5pc05vdEVtcHR5KCkgfHwgbW92ZWQuaXNOb3RFbXB0eSgpCgogICAgdmFsIGhhc0R1cGxpY2F0ZUNoYXB0ZXJzOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBkdXBsaWNhdGVLZXlzLmlzTm90RW1wdHkoKQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGZ1biBiZXR3ZWVuKAogICAgICAgICAgICBiZWZvcmU6IExpc3Q8QXV0b1Rhc2tDaGFwdGVyU25hcHNob3Q+LAogICAgICAgICAgICBhZnRlcjogTGlzdDxBdXRvVGFza0NoYXB0ZXJTbmFwc2hvdD4KICAgICAgICApOiBBdXRvVGFza1RvY0RpZmYgewogICAgICAgICAgICB2YWwgb2xkID0gYmVmb3JlLm1hcEluZGV4ZWQgeyBpbmRleCwgY2hhcHRlciAtPgogICAgICAgICAgICAgICAgY2hhcHRlci5jb3B5KGluZGV4ID0gaW5kZXgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIG5ldyA9IGFmdGVyLm1hcEluZGV4ZWQgeyBpbmRleCwgY2hhcHRlciAtPgogICAgICAgICAgICAgICAgY2hhcHRlci5jb3B5KGluZGV4ID0gaW5kZXgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIG9sZENvdW50cyA9IG9sZC5ncm91cGluZ0J5IHsgaXQua2V5IH0uZWFjaENvdW50KCkKICAgICAgICAgICAgdmFsIG5ld0NvdW50cyA9IG5ldy5ncm91cGluZ0J5IHsgaXQua2V5IH0uZWFjaENvdW50KCkKICAgICAgICAgICAgdmFsIGR1cGxpY2F0ZUtleXMgPSAob2xkQ291bnRzLmtleXMgKyBuZXdDb3VudHMua2V5cykKICAgICAgICAgICAgICAgIC5maWx0ZXJUbyhsaW5rZWRTZXRPZigpKSB7IChvbGRDb3VudHNbaXRdID86IDApID4gMSB8fCAobmV3Q291bnRzW2l0XSA/OiAwKSA+IDEgfQoKICAgICAgICAgICAgdmFsIG9sZE1hdGNoZWQgPSBCb29sZWFuQXJyYXkob2xkLnNpemUpCiAgICAgICAgICAgIHZhbCBuZXdNYXRjaGVkID0gQm9vbGVhbkFycmF5KG5ldy5zaXplKQogICAgICAgICAgICB2YWwgbWF0Y2hlcyA9IEFycmF5TGlzdDxQYWlyPEludCwgSW50Pj4obWluT2Yob2xkLnNpemUsIG5ldy5zaXplKSkKCiAgICAgICAgICAgIC8vIFBhaXIgZXF1YWwgaWRlbnRpdGllcyBpbiBzb3VyY2Ugb3JkZXIuICBLZWVwaW5nIGEgcXVldWUgcGVyIGtleQogICAgICAgICAgICAvLyBtYWtlcyBkdXBsaWNhdGUgZW50cmllcyBkZXRlcm1pbmlzdGljIHdpdGhvdXQgcHJldGVuZGluZyB0aGF0CiAgICAgICAgICAgIC8vIHRoZWlyIG9jY3VycmVuY2UgbnVtYmVyIGlzIGEgZHVyYWJsZSBpZGVudGl0eS4KICAgICAgICAgICAgdmFsIG9sZEJ5S2V5ID0gb2xkLndpdGhJbmRleCgpLmdyb3VwQnkgeyBpdC52YWx1ZS5rZXkgfQogICAgICAgICAgICB2YWwgbmV3QnlLZXkgPSBuZXcud2l0aEluZGV4KCkuZ3JvdXBCeSB7IGl0LnZhbHVlLmtleSB9CiAgICAgICAgICAgIChvbGRCeUtleS5rZXlzIGludGVyc2VjdCBuZXdCeUtleS5rZXlzKS5mb3JFYWNoIHsga2V5IC0+CiAgICAgICAgICAgICAgICB2YWwgb2xkRW50cmllcyA9IG9sZEJ5S2V5LmdldFZhbHVlKGtleSkKICAgICAgICAgICAgICAgIHZhbCBuZXdFbnRyaWVzID0gbmV3QnlLZXkuZ2V0VmFsdWUoa2V5KQogICAgICAgICAgICAgICAgdmFsIGNvdW50ID0gbWluT2Yob2xkRW50cmllcy5zaXplLCBuZXdFbnRyaWVzLnNpemUpCiAgICAgICAgICAgICAgICByZXBlYXQoY291bnQpIHsgb2Zmc2V0IC0+CiAgICAgICAgICAgICAgICAgICAgdmFsIG9sZEluZGV4ID0gb2xkRW50cmllc1tvZmZzZXRdLmluZGV4CiAgICAgICAgICAgICAgICAgICAgdmFsIG5ld0luZGV4ID0gbmV3RW50cmllc1tvZmZzZXRdLmluZGV4CiAgICAgICAgICAgICAgICAgICAgb2xkTWF0Y2hlZFtvbGRJbmRleF0gPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgbmV3TWF0Y2hlZFtuZXdJbmRleF0gPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgbWF0Y2hlcyArPSBvbGRJbmRleCB0byBuZXdJbmRleAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICAvLyBBIHNvdXJjZSBvY2Nhc2lvbmFsbHkgY2hhbmdlcyBhIHJlbGF0aXZlIFVSTCB3aGlsZSBrZWVwaW5nIGEKICAgICAgICAgICAgLy8gdW5pcXVlIHRpdGxlLiAgQWxsb3cgdGhhdCBvbmUtdG8tb25lIGZhbGxiYWNrLCBidXQgbmV2ZXIgdXNlIGl0CiAgICAgICAgICAgIC8vIGZvciByZXBlYXRlZCB0aXRsZXMgd2hlcmUgaXQgY291bGQgbWVyZ2UgZGlzdGluY3QgY2hhcHRlcnMuCiAgICAgICAgICAgIHZhbCBvbGRUaXRsZUdyb3VwcyA9IG9sZC53aXRoSW5kZXgoKQogICAgICAgICAgICAgICAgLmZpbHRlciB7ICFvbGRNYXRjaGVkW2l0LmluZGV4XSAmJiBpdC52YWx1ZS50aXRsZUtleS5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICAgICAgLmdyb3VwQnkgeyBpdC52YWx1ZS50aXRsZUtleSB9CiAgICAgICAgICAgIHZhbCBuZXdUaXRsZUdyb3VwcyA9IG5ldy53aXRoSW5kZXgoKQogICAgICAgICAgICAgICAgLmZpbHRlciB7ICFuZXdNYXRjaGVkW2l0LmluZGV4XSAmJiBpdC52YWx1ZS50aXRsZUtleS5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICAgICAgLmdyb3VwQnkgeyBpdC52YWx1ZS50aXRsZUtleSB9CiAgICAgICAgICAgIG9sZFRpdGxlR3JvdXBzLmZvckVhY2ggeyAodGl0bGVLZXksIG9sZEVudHJpZXMpIC0+CiAgICAgICAgICAgICAgICB2YWwgbmV3RW50cmllcyA9IG5ld1RpdGxlR3JvdXBzW3RpdGxlS2V5XSA/OiByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICAgICAgaWYgKG9sZEVudHJpZXMuc2l6ZSAhPSAxIHx8IG5ld0VudHJpZXMuc2l6ZSAhPSAxKSByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICAgICAgdmFsIG9sZEluZGV4ID0gb2xkRW50cmllcy5zaW5nbGUoKS5pbmRleAogICAgICAgICAgICAgICAgdmFsIG5ld0luZGV4ID0gbmV3RW50cmllcy5zaW5nbGUoKS5pbmRleAogICAgICAgICAgICAgICAgb2xkTWF0Y2hlZFtvbGRJbmRleF0gPSB0cnVlCiAgICAgICAgICAgICAgICBuZXdNYXRjaGVkW25ld0luZGV4XSA9IHRydWUKICAgICAgICAgICAgICAgIG1hdGNoZXMgKz0gb2xkSW5kZXggdG8gbmV3SW5kZXgKICAgICAgICAgICAgfQoKICAgICAgICAgICAgdmFsIGFkZGVkID0gbmV3LmluZGljZXMKICAgICAgICAgICAgICAgIC5maWx0ZXIgeyAhbmV3TWF0Y2hlZFtpdF0gfQogICAgICAgICAgICAgICAgLm1hcCB7IGluZGV4IC0+IG5ld1tpbmRleF0udG9SZWYoKSB9CiAgICAgICAgICAgIHZhbCByZW1vdmVkID0gb2xkLmluZGljZXMKICAgICAgICAgICAgICAgIC5maWx0ZXIgeyAhb2xkTWF0Y2hlZFtpdF0gfQogICAgICAgICAgICAgICAgLm1hcCB7IGluZGV4IC0+IG9sZFtpbmRleF0udG9SZWYoKSB9CiAgICAgICAgICAgIHZhbCBtb3ZlZCA9IG1hdGNoZXMKICAgICAgICAgICAgICAgIC5maWx0ZXIgeyAob2xkSW5kZXgsIG5ld0luZGV4KSAtPiBvbGRJbmRleCAhPSBuZXdJbmRleCB9CiAgICAgICAgICAgICAgICAuc29ydGVkQnkgeyAoXywgbmV3SW5kZXgpIC0+IG5ld0luZGV4IH0KICAgICAgICAgICAgICAgIC5tYXAgeyAob2xkSW5kZXgsIG5ld0luZGV4KSAtPgogICAgICAgICAgICAgICAgICAgIEF1dG9UYXNrQ2hhcHRlck1vdmUoCiAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IG5ld1tuZXdJbmRleF0ua2V5LAogICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IG5ld1tuZXdJbmRleF0udGl0bGUsCiAgICAgICAgICAgICAgICAgICAgICAgIGZyb21JbmRleCA9IG9sZEluZGV4LAogICAgICAgICAgICAgICAgICAgICAgICB0b0luZGV4ID0gbmV3SW5kZXgKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICByZXR1cm4gQXV0b1Rhc2tUb2NEaWZmKAogICAgICAgICAgICAgICAgb2xkU2l6ZSA9IG9sZC5zaXplLAogICAgICAgICAgICAgICAgbmV3U2l6ZSA9IG5ldy5zaXplLAogICAgICAgICAgICAgICAgYWRkZWQgPSBhZGRlZCwKICAgICAgICAgICAgICAgIHJlbW92ZWQgPSByZW1vdmVkLAogICAgICAgICAgICAgICAgbW92ZWQgPSBtb3ZlZCwKICAgICAgICAgICAgICAgIGR1cGxpY2F0ZUtleXMgPSBkdXBsaWNhdGVLZXlzCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0KCnByaXZhdGUgZnVuIEF1dG9UYXNrQ2hhcHRlclNuYXBzaG90LnRvUmVmKCk6IEF1dG9UYXNrQ2hhcHRlclJlZiA9CiAgICBBdXRvVGFza0NoYXB0ZXJSZWYoa2V5ID0ga2V5LCB0aXRsZSA9IHRpdGxlLCBpbmRleCA9IGluZGV4KQoKLyoqIFN0YWJsZSBpZGVudGl0eSBydWxlcyBzaGFyZWQgYnkgcmVmcmVzaCwgbm90aWZpY2F0aW9uIGFuZCBjYWNoZSBwYXRocy4gKi8Kb2JqZWN0IEF1dG9UYXNrQ2hhcHRlcklkZW50aXR5IHsKCiAgICBmdW4ga2V5KGNoYXB0ZXI6IEF1dG9UYXNrQ2hhcHRlclNuYXBzaG90KTogU3RyaW5nIHsKICAgICAgICB2YWwgZnJhZ21lbnRLZXkgPSBsaXN0T2YoY2hhcHRlci5zdGFydEZyYWdtZW50SWQsIGNoYXB0ZXIuZW5kRnJhZ21lbnRJZCkKICAgICAgICAgICAgLm1hcCB7IGl0Py50cmltKCkub3JFbXB0eSgpIH0KICAgICAgICAgICAgLmZpbHRlciB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgIC5qb2luVG9TdHJpbmcoInwiKQogICAgICAgIGlmIChjaGFwdGVyLmlzVm9sdW1lKSB7CiAgICAgICAgICAgIGlmIChmcmFnbWVudEtleS5pc05vdEJsYW5rKCkpIHJldHVybiAiZnJhZ21lbnQ6JGZyYWdtZW50S2V5IgogICAgICAgICAgICB0aXRsZUtleShjaGFwdGVyLnRpdGxlKS50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfT8ubGV0IHsgcmV0dXJuICJ2b2x1bWU6JGl0IiB9CiAgICAgICAgfQogICAgICAgIGNhbm9uaWNhbFVybChjaGFwdGVyLnVybCwgY2hhcHRlci5iYXNlVXJsKQogICAgICAgICAgICAudGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgPy5sZXQgeyByZXR1cm4gInVybDokaXQiIH0KICAgICAgICBpZiAoZnJhZ21lbnRLZXkuaXNOb3RCbGFuaygpKSByZXR1cm4gImZyYWdtZW50OiRmcmFnbWVudEtleSIKICAgICAgICB0aXRsZUtleShjaGFwdGVyLnRpdGxlKS50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfT8ubGV0IHsgcmV0dXJuICJ0aXRsZTokaXQiIH0KICAgICAgICAvLyBBIGNvbXBsZXRlbHkgZW1wdHkgY2hhcHRlciBpcyBtYWxmb3JtZWQsIGJ1dCByZXRhaW5pbmcgaXRzIHBvc2l0aW9uCiAgICAgICAgLy8ga2VlcHMgdGhlIGRpZmYgZGV0ZXJtaW5pc3RpYyBhbmQgcHJldmVudHMgYWxsIGVtcHR5IGVudHJpZXMgbWVyZ2luZy4KICAgICAgICByZXR1cm4gInBvc2l0aW9uOiR7Y2hhcHRlci5pbmRleH0iCiAgICB9CgogICAgZnVuIHRpdGxlS2V5KHRpdGxlOiBTdHJpbmcpOiBTdHJpbmcgPSB0aXRsZQogICAgICAgIC50cmltKCkKICAgICAgICAucmVwbGFjZShXSElURVNQQUNFLCAiICIpCiAgICAgICAgLmxvd2VyY2FzZShMb2NhbGUuUk9PVCkKCiAgICBmdW4gY2Fub25pY2FsVXJsKHVybDogU3RyaW5nLCBiYXNlVXJsOiBTdHJpbmcgPSAiIik6IFN0cmluZyB7CiAgICAgICAgdmFsIHJhdyA9IHVybC50cmltKCkKICAgICAgICBpZiAocmF3LmlzQmxhbmsoKSkgcmV0dXJuICIiCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIHVyaSA9IGlmIChiYXNlVXJsLnRyaW0oKS5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgIFVSSShiYXNlVXJsLnRyaW0oKSkucmVzb2x2ZShyYXcpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBVUkkocmF3KQogICAgICAgICAgICB9Lm5vcm1hbGl6ZSgpCiAgICAgICAgICAgIHZhbCBzY2hlbWUgPSB1cmkuc2NoZW1lPy5sb3dlcmNhc2UoTG9jYWxlLlJPT1QpCiAgICAgICAgICAgIHZhbCBob3N0ID0gdXJpLmhvc3Q/Lmxvd2VyY2FzZShMb2NhbGUuUk9PVCkKICAgICAgICAgICAgaWYgKHNjaGVtZSAhPSBudWxsICYmIGhvc3QgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgVVJJKAogICAgICAgICAgICAgICAgICAgIHNjaGVtZSwKICAgICAgICAgICAgICAgICAgICB1cmkudXNlckluZm8sCiAgICAgICAgICAgICAgICAgICAgaG9zdCwKICAgICAgICAgICAgICAgICAgICBub3JtYWxpemVkUG9ydCh1cmksIHNjaGVtZSksCiAgICAgICAgICAgICAgICAgICAgdXJpLnBhdGgsCiAgICAgICAgICAgICAgICAgICAgdXJpLnF1ZXJ5LAogICAgICAgICAgICAgICAgICAgIHVyaS5mcmFnbWVudAogICAgICAgICAgICAgICAgKS50b1N0cmluZygpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB1cmkudG9TdHJpbmcoKQogICAgICAgICAgICB9CiAgICAgICAgfS5nZXRPckVsc2UgewogICAgICAgICAgICAvLyBLZWVwIG1hbGZvcm1lZC9kYXRhIFVSTHMgdXNhYmxlIGFzIGlkZW50aXRpZXMgd2hpbGUgcmVtb3ZpbmcKICAgICAgICAgICAgLy8gaW5jb25zZXF1ZW50aWFsIHN1cnJvdW5kaW5nIHdoaXRlc3BhY2UuCiAgICAgICAgICAgIHJhdy5yZXBsYWNlKFdISVRFU1BBQ0UsICIiKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBub3JtYWxpemVkUG9ydCh1cmk6IFVSSSwgc2NoZW1lOiBTdHJpbmcpOiBJbnQgewogICAgICAgIGlmICh1cmkucG9ydCA8IDApIHJldHVybiAtMQogICAgICAgIGlmIChzY2hlbWUgPT0gImh0dHAiICYmIHVyaS5wb3J0ID09IDgwKSByZXR1cm4gLTEKICAgICAgICBpZiAoc2NoZW1lID09ICJodHRwcyIgJiYgdXJpLnBvcnQgPT0gNDQzKSByZXR1cm4gLTEKICAgICAgICByZXR1cm4gdXJpLnBvcnQKICAgIH0KCiAgICBwcml2YXRlIHZhbCBXSElURVNQQUNFID0gUmVnZXgoIlxccysiKQp9CgpmdW4gQm9va0NoYXB0ZXIudG9BdXRvVGFza0NoYXB0ZXJTbmFwc2hvdCgpOiBBdXRvVGFza0NoYXB0ZXJTbmFwc2hvdCA9CiAgICBBdXRvVGFza0NoYXB0ZXJTbmFwc2hvdCgKICAgICAgICB1cmwgPSB1cmwsCiAgICAgICAgdGl0bGUgPSB0aXRsZSwKICAgICAgICBiYXNlVXJsID0gYmFzZVVybCwKICAgICAgICBpc1ZvbHVtZSA9IGlzVm9sdW1lLAogICAgICAgIHN0YXJ0RnJhZ21lbnRJZCA9IHN0YXJ0RnJhZ21lbnRJZCwKICAgICAgICBlbmRGcmFnbWVudElkID0gZW5kRnJhZ21lbnRJZCwKICAgICAgICBpbmRleCA9IGluZGV4CiAgICApCgpmdW4gTGlzdDxCb29rQ2hhcHRlcj4udG9BdXRvVGFza0NoYXB0ZXJTbmFwc2hvdHMoKTogTGlzdDxBdXRvVGFza0NoYXB0ZXJTbmFwc2hvdD4gPQogICAgbWFwKEJvb2tDaGFwdGVyOjp0b0F1dG9UYXNrQ2hhcHRlclNuYXBzaG90KQo=
+package io.legado.app.model
+
+import io.legado.app.data.entities.BookChapter
+import java.net.URI
+import java.util.Locale
+
+/**
+ * The small, Android-free representation used when deciding what changed in
+ * a refreshed table of contents.  Chapter indexes are deliberately not part
+ * of the identity: an insertion or a reorder must not look like a new
+ * chapter.
+ */
+data class AutoTaskChapterSnapshot(
+    val url: String = "",
+    val title: String = "",
+    val baseUrl: String = "",
+    val isVolume: Boolean = false,
+    val startFragmentId: String? = null,
+    val endFragmentId: String? = null,
+    val index: Int = 0
+) {
+    val key: String
+        get() = AutoTaskChapterIdentity.key(this)
+
+    val titleKey: String
+        get() = AutoTaskChapterIdentity.titleKey(title)
+}
+
+data class AutoTaskChapterRef(
+    val key: String,
+    val title: String,
+    val index: Int
+)
+
+data class AutoTaskChapterMove(
+    val key: String,
+    val title: String,
+    val fromIndex: Int,
+    val toIndex: Int
+)
+
+/**
+ * A structural diff between two chapter lists.  [added] is the only list
+ * used for update notifications/cache requests; moves and deletions are
+ * exposed separately so callers do not infer them from a count delta.
+ */
+data class AutoTaskTocDiff(
+    val oldSize: Int,
+    val newSize: Int,
+    val added: List<AutoTaskChapterRef>,
+    val removed: List<AutoTaskChapterRef>,
+    val moved: List<AutoTaskChapterMove>,
+    val duplicateKeys: Set<String>
+) {
+    val newCount: Int
+        get() = added.size
+
+    val inserted: List<AutoTaskChapterRef>
+        get() = added.filter { it.index < oldSize }
+
+    val appended: List<AutoTaskChapterRef>
+        get() = added.filter { it.index >= oldSize }
+
+    val hasChanges: Boolean
+        get() = added.isNotEmpty() || removed.isNotEmpty() || moved.isNotEmpty()
+
+    val hasDuplicateChapters: Boolean
+        get() = duplicateKeys.isNotEmpty()
+
+    companion object {
+        fun between(
+            before: List<AutoTaskChapterSnapshot>,
+            after: List<AutoTaskChapterSnapshot>
+        ): AutoTaskTocDiff {
+            val old = before.mapIndexed { index, chapter ->
+                chapter.copy(index = index)
+            }
+            val new = after.mapIndexed { index, chapter ->
+                chapter.copy(index = index)
+            }
+            val oldCounts = old.groupingBy { it.key }.eachCount()
+            val newCounts = new.groupingBy { it.key }.eachCount()
+            val duplicateKeys = (oldCounts.keys + newCounts.keys)
+                .filterTo(linkedSetOf()) { (oldCounts[it] ?: 0) > 1 || (newCounts[it] ?: 0) > 1 }
+
+            val oldMatched = BooleanArray(old.size)
+            val newMatched = BooleanArray(new.size)
+            val matches = ArrayList<Pair<Int, Int>>(minOf(old.size, new.size))
+
+            // Pair equal identities in source order.  Keeping a queue per key
+            // makes duplicate entries deterministic without pretending that
+            // their occurrence number is a durable identity.
+            val oldByKey = old.withIndex().groupBy { it.value.key }
+            val newByKey = new.withIndex().groupBy { it.value.key }
+            (oldByKey.keys intersect newByKey.keys).forEach { key ->
+                val oldEntries = oldByKey.getValue(key)
+                val newEntries = newByKey.getValue(key)
+                val count = minOf(oldEntries.size, newEntries.size)
+                repeat(count) { offset ->
+                    val oldIndex = oldEntries[offset].index
+                    val newIndex = newEntries[offset].index
+                    oldMatched[oldIndex] = true
+                    newMatched[newIndex] = true
+                    matches += oldIndex to newIndex
+                }
+            }
+
+            // A source occasionally changes a relative URL while keeping a
+            // unique title.  Allow that one-to-one fallback, but never use it
+            // for repeated titles where it could merge distinct chapters.
+            val oldTitleGroups = old.withIndex()
+                .filter { !oldMatched[it.index] && it.value.titleKey.isNotBlank() }
+                .groupBy { it.value.titleKey }
+            val newTitleGroups = new.withIndex()
+                .filter { !newMatched[it.index] && it.value.titleKey.isNotBlank() }
+                .groupBy { it.value.titleKey }
+            oldTitleGroups.forEach { (titleKey, oldEntries) ->
+                val newEntries = newTitleGroups[titleKey] ?: return@forEach
+                if (oldEntries.size != 1 || newEntries.size != 1) return@forEach
+                val oldIndex = oldEntries.single().index
+                val newIndex = newEntries.single().index
+                oldMatched[oldIndex] = true
+                newMatched[newIndex] = true
+                matches += oldIndex to newIndex
+            }
+
+            val added = new.indices
+                .filter { !newMatched[it] }
+                .map { index -> new[index].toRef() }
+            val removed = old.indices
+                .filter { !oldMatched[it] }
+                .map { index -> old[index].toRef() }
+            val moved = matches
+                .filter { (oldIndex, newIndex) -> oldIndex != newIndex }
+                .sortedBy { (_, newIndex) -> newIndex }
+                .map { (oldIndex, newIndex) ->
+                    AutoTaskChapterMove(
+                        key = new[newIndex].key,
+                        title = new[newIndex].title,
+                        fromIndex = oldIndex,
+                        toIndex = newIndex
+                    )
+                }
+
+            return AutoTaskTocDiff(
+                oldSize = old.size,
+                newSize = new.size,
+                added = added,
+                removed = removed,
+                moved = moved,
+                duplicateKeys = duplicateKeys
+            )
+        }
+    }
+}
+
+private fun AutoTaskChapterSnapshot.toRef(): AutoTaskChapterRef =
+    AutoTaskChapterRef(key = key, title = title, index = index)
+
+/** Stable identity rules shared by refresh, notification and cache paths. */
+object AutoTaskChapterIdentity {
+
+    fun key(chapter: AutoTaskChapterSnapshot): String {
+        val fragmentKey = listOf(chapter.startFragmentId, chapter.endFragmentId)
+            .map { it?.trim().orEmpty() }
+            .filter { it.isNotBlank() }
+            .joinToString("|")
+        if (chapter.isVolume) {
+            if (fragmentKey.isNotBlank()) return "fragment:$fragmentKey"
+            titleKey(chapter.title).takeIf { it.isNotBlank() }?.let { return "volume:$it" }
+        }
+        canonicalUrl(chapter.url, chapter.baseUrl)
+            .takeIf { it.isNotBlank() }
+            ?.let { return "url:$it" }
+        if (fragmentKey.isNotBlank()) return "fragment:$fragmentKey"
+        titleKey(chapter.title).takeIf { it.isNotBlank() }?.let { return "title:$it" }
+        // A completely empty chapter is malformed, but retaining its position
+        // keeps the diff deterministic and prevents all empty entries merging.
+        return "position:${chapter.index}"
+    }
+
+    fun titleKey(title: String): String = title
+        .trim()
+        .replace(WHITESPACE, " ")
+        .lowercase(Locale.ROOT)
+
+    fun canonicalUrl(url: String, baseUrl: String = ""): String {
+        val raw = url.trim()
+        if (raw.isBlank()) return ""
+        return runCatching {
+            val uri = if (baseUrl.trim().isNotBlank()) {
+                URI(baseUrl.trim()).resolve(raw)
+            } else {
+                URI(raw)
+            }.normalize()
+            val scheme = uri.scheme?.lowercase(Locale.ROOT)
+            val host = uri.host?.lowercase(Locale.ROOT)
+            if (scheme != null && host != null) {
+                URI(
+                    scheme,
+                    uri.userInfo,
+                    host,
+                    normalizedPort(uri, scheme),
+                    uri.path,
+                    uri.query,
+                    uri.fragment
+                ).toString()
+            } else {
+                uri.toString()
+            }
+        }.getOrElse {
+            // Keep malformed/data URLs usable as identities while removing
+            // inconsequential surrounding whitespace.
+            raw.replace(WHITESPACE, "")
+        }
+    }
+
+    private fun normalizedPort(uri: URI, scheme: String): Int {
+        if (uri.port < 0) return -1
+        if (scheme == "http" && uri.port == 80) return -1
+        if (scheme == "https" && uri.port == 443) return -1
+        return uri.port
+    }
+
+    private val WHITESPACE = Regex("\\s+")
+}
+
+fun BookChapter.toAutoTaskChapterSnapshot(): AutoTaskChapterSnapshot =
+    AutoTaskChapterSnapshot(
+        url = url,
+        title = title,
+        baseUrl = baseUrl,
+        isVolume = isVolume,
+        startFragmentId = startFragmentId,
+        endFragmentId = endFragmentId,
+        index = index
+    )
+
+fun List<BookChapter>.toAutoTaskChapterSnapshots(): List<AutoTaskChapterSnapshot> =
+    map(BookChapter::toAutoTaskChapterSnapshot)

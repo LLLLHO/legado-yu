@@ -1,1 +1,177 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBUYWJsZSBNb2R1bGUgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC10YWJsZS0xLm1vZAoKICAgICAgICAgVGhpcyBpcyBYSFRNTCwgYSByZWZvcm11bGF0aW9uIG9mIEhUTUwgYXMgYSBtb2R1bGFyIFhNTCBhcHBsaWNhdGlvbi4KICAgICAgICAgQ29weXJpZ2h0IDE5OTgtMjAwNSBXM0MgKE1JVCwgRVJDSU0sIEtlaW8pLCBBbGwgUmlnaHRzIFJlc2VydmVkLgogICAgICAgICBSZXZpc2lvbjogJElkOiB4aHRtbC10YWJsZS0xLm1vZCx2IDEuMSAyMDEwLzA3LzI5IDEzOjQyOjQ4IGJlcnRhaWxzIEV4cCAkIFNNSQoKICAgICAgICAgVGhpcyBEVEQgbW9kdWxlIGlzIGlkZW50aWZpZWQgYnkgdGhlIFBVQkxJQyBhbmQgU1lTVEVNIGlkZW50aWZpZXJzOgoKICAgICAgICAgICBQVUJMSUMgIi0vL1czQy8vRUxFTUVOVFMgWEhUTUwgVGFibGVzIDEuMC8vRU4iCiAgICAgICAgICAgU1lTVEVNICJodHRwOi8vd3d3LnczLm9yZy9NYXJrVXAvRFREL3hodG1sLXRhYmxlLTEubW9kIgoKICAgICAgICAgUmV2aXNpb25zOgogICAgICAgICAobm9uZSkKICAgICAgICAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBUYWJsZXMKCiAgICAgICAgICAgIHRhYmxlLCBjYXB0aW9uLCB0aGVhZCwgdGZvb3QsIHRib2R5LCBjb2xncm91cCwgY29sLCB0ciwgdGgsIHRkCgogICAgICAgICBUaGlzIG1vZHVsZSBkZWNsYXJlcyBlbGVtZW50IHR5cGVzIGFuZCBhdHRyaWJ1dGVzIHVzZWQgdG8gcHJvdmlkZQogICAgICAgICB0YWJsZSBtYXJrdXAgc2ltaWxhciB0byBIVE1MIDQsIGluY2x1ZGluZyBmZWF0dXJlcyB0aGF0IGVuYWJsZQogICAgICAgICBiZXR0ZXIgYWNjZXNzaWJpbGl0eSBmb3Igbm9uLXZpc3VhbCB1c2VyIGFnZW50cy4KICAgIC0tPgoKICAgIDwhLS0gZGVjbGFyZSBxdWFsaWZpZWQgZWxlbWVudCB0eXBlIG5hbWVzOgogICAgLS0+CiAgICA8IUVOVElUWSAlIHRhYmxlLnFuYW1lICAidGFibGUiID48IUVOVElUWSAlIGNhcHRpb24ucW5hbWUgICJjYXB0aW9uIiA+PCFFTlRJVFkgJSB0aGVhZC5xbmFtZSAgInRoZWFkIiA+PCFFTlRJVFkgJSB0Zm9vdC5xbmFtZSAgInRmb290IiA+PCFFTlRJVFkgJSB0Ym9keS5xbmFtZSAgInRib2R5IiA+PCFFTlRJVFkgJSBjb2xncm91cC5xbmFtZSAgImNvbGdyb3VwIiA+PCFFTlRJVFkgJSBjb2wucW5hbWUgICJjb2wiID48IUVOVElUWSAlIHRyLnFuYW1lICAidHIiID48IUVOVElUWSAlIHRoLnFuYW1lICAidGgiID48IUVOVElUWSAlIHRkLnFuYW1lICAidGQiID4KCiAgICA8IS0tIFRoZSBmcmFtZSBhdHRyaWJ1dGUgc3BlY2lmaWVzIHdoaWNoIHBhcnRzIG9mIHRoZSBmcmFtZSBhcm91bmQKICAgICAgICAgdGhlIHRhYmxlIHNob3VsZCBiZSByZW5kZXJlZC4gVGhlIHZhbHVlcyBhcmUgbm90IHRoZSBzYW1lIGFzCiAgICAgICAgIENBTFMgdG8gYXZvaWQgYSBuYW1lIGNsYXNoIHdpdGggdGhlIHZhbGlnbiBhdHRyaWJ1dGUuCiAgICAtLT4KICAgIDwhRU5USVRZICUgZnJhbWUuYXR0cmliImZyYW1lICAgICAgICAoIHZvaWQKICAgICAgICAgICAgICAgICAgIHwgYWJvdmUKICAgICAgICAgICAgICAgICAgIHwgYmVsb3cKICAgICAgICAgICAgICAgICAgIHwgaHNpZGVzCiAgICAgICAgICAgICAgICAgICB8IGxocwogICAgICAgICAgICAgICAgICAgfCByaHMKICAgICAgICAgICAgICAgICAgIHwgdnNpZGVzCiAgICAgICAgICAgICAgICAgICB8IGJveAogICAgICAgICAgICAgICAgICAgfCBib3JkZXIgKSAgICAgICAgICAgICAgICNJTVBMSUVEIj4KCiAgICA8IS0tIFRoZSBydWxlcyBhdHRyaWJ1dGUgZGVmaW5lcyB3aGljaCBydWxlcyB0byBkcmF3IGJldHdlZW4gY2VsbHM6CgogICAgICAgICBJZiBydWxlcyBpcyBhYnNlbnQgdGhlbiBhc3N1bWU6CgogICAgICAgICAgICJub25lIiBpZiBib3JkZXIgaXMgYWJzZW50IG9yIGJvcmRlcj0iMCIgb3RoZXJ3aXNlICJhbGwiCiAgICAtLT4KICAgIDwhRU5USVRZICUgcnVsZXMuYXR0cmliInJ1bGVzICAgICAgICAoIG5vbmUKICAgICAgICAgICAgICAgICAgIHwgZ3JvdXBzCiAgICAgICAgICAgICAgICAgICB8IHJvd3MKICAgICAgICAgICAgICAgICAgIHwgY29scwogICAgICAgICAgICAgICAgICAgfCBhbGwgKSAgICAgICAgICAgICAgICAgICNJTVBMSUVEIj4KCiAgICA8IS0tIGhvcml6b250YWwgYWxpZ25tZW50IGF0dHJpYnV0ZXMgZm9yIGNlbGwgY29udGVudHMKICAgIC0tPgogICAgPCFFTlRJVFkgJSBDZWxsSEFsaWduLmF0dHJpYiJhbGlnbiAgICAgICAgKCBsZWZ0CiAgICAgICAgICAgICAgICAgICB8IGNlbnRlcgogICAgICAgICAgICAgICAgICAgfCByaWdodAogICAgICAgICAgICAgICAgICAgfCBqdXN0aWZ5CiAgICAgICAgICAgICAgICAgICB8IGNoYXIgKSAgICAgICAgICAgICAgICAgI0lNUExJRUQKICAgICAgY2hhciAgICAgICAgICVDaGFyYWN0ZXIuZGF0YXR5cGU7ICAgICAjSU1QTElFRAogICAgICBjaGFyb2ZmICAgICAgJUxlbmd0aC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEIj4KCiAgICA8IS0tIHZlcnRpY2FsIGFsaWdubWVudCBhdHRyaWJ1dGUgZm9yIGNlbGwgY29udGVudHMKICAgIC0tPgogICAgPCFFTlRJVFkgJSBDZWxsVkFsaWduLmF0dHJpYiJ2YWxpZ24gICAgICAgKCB0b3AKICAgICAgICAgICAgICAgICAgIHwgbWlkZGxlCiAgICAgICAgICAgICAgICAgICB8IGJvdHRvbQogICAgICAgICAgICAgICAgICAgfCBiYXNlbGluZSApICAgICAgICAgICAgICNJTVBMSUVEIj4KCiAgICA8IS0tIHNjb3BlIGlzIHNpbXBsZXIgdGhhbiBheGVzIGF0dHJpYnV0ZSBmb3IgY29tbW9uIHRhYmxlcwogICAgLS0+CiAgICA8IUVOVElUWSAlIHNjb3BlLmF0dHJpYiJzY29wZSAgICAgICAgKCByb3cKICAgICAgICAgICAgICAgICAgIHwgY29sCiAgICAgICAgICAgICAgICAgICB8IHJvd2dyb3VwCiAgICAgICAgICAgICAgICAgICB8IGNvbGdyb3VwICkgICAgICAgICAgICAgI0lNUExJRUQiPgoKICAgIDwhLS0gdGFibGU6IFRhYmxlIEVsZW1lbnQgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgdGFibGUuZWxlbWVudCAgIklOQ0xVREUiID48IVsldGFibGUuZWxlbWVudDtbPCFFTlRJVFkgJSB0YWJsZS5jb250ZW50IiggJWNhcHRpb24ucW5hbWU7PywgKCAlY29sLnFuYW1lOyogfCAlY29sZ3JvdXAucW5hbWU7KiApLAogICAgICAoKCAldGhlYWQucW5hbWU7PywgJXRmb290LnFuYW1lOz8sICV0Ym9keS5xbmFtZTsrICkgfCAoICV0ci5xbmFtZTsrICkpKSI+PCFFTEVNRU5UICV0YWJsZS5xbmFtZTsgICV0YWJsZS5jb250ZW50OyA+PCEtLSBlbmQgb2YgdGFibGUuZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIHRhYmxlLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJXRhYmxlLmF0dGxpc3Q7WzwhQVRUTElTVCAldGFibGUucW5hbWU7JUNvbW1vbi5hdHRyaWI7c3VtbWFyeSAgICAgICVUZXh0LmRhdGF0eXBlOyAgICAgICAgICAjSU1QTElFRHdpZHRoICAgICAgICAlTGVuZ3RoLmRhdGF0eXBlOyAgICAgICAgI0lNUExJRURib3JkZXIgICAgICAgJVBpeGVscy5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEJWZyYW1lLmF0dHJpYjslcnVsZXMuYXR0cmliO2NlbGxzcGFjaW5nICAlTGVuZ3RoLmRhdGF0eXBlOyAgICAgICAgI0lNUExJRURjZWxscGFkZGluZyAgJUxlbmd0aC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEPjwhLS0gZW5kIG9mIHRhYmxlLmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBjYXB0aW9uOiBUYWJsZSBDYXB0aW9uIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCFFTlRJVFkgJSBjYXB0aW9uLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJWNhcHRpb24uZWxlbWVudDtbPCFFTlRJVFkgJSBjYXB0aW9uLmNvbnRlbnQiKCAjUENEQVRBIHwgJUlubGluZS5taXg7ICkqIj48IUVMRU1FTlQgJWNhcHRpb24ucW5hbWU7ICAlY2FwdGlvbi5jb250ZW50OyA+PCEtLSBlbmQgb2YgY2FwdGlvbi5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgY2FwdGlvbi5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVjYXB0aW9uLmF0dGxpc3Q7WzwhQVRUTElTVCAlY2FwdGlvbi5xbmFtZTslQ29tbW9uLmF0dHJpYjs+PCEtLSBlbmQgb2YgY2FwdGlvbi5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gdGhlYWQ6IFRhYmxlIEhlYWRlciAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gVXNlIHRoZWFkIHRvIGR1cGxpY2F0ZSBoZWFkZXJzIHdoZW4gYnJlYWtpbmcgdGFibGUKICAgICAgICAgYWNyb3NzIHBhZ2UgYm91bmRhcmllcywgb3IgZm9yIHN0YXRpYyBoZWFkZXJzIHdoZW4KICAgICAgICAgdGJvZHkgc2VjdGlvbnMgYXJlIHJlbmRlcmVkIGluIHNjcm9sbGluZyBwYW5lbC4KICAgIC0tPgoKICAgIDwhRU5USVRZICUgdGhlYWQuZWxlbWVudCAgIklOQ0xVREUiID48IVsldGhlYWQuZWxlbWVudDtbPCFFTlRJVFkgJSB0aGVhZC5jb250ZW50ICAiKCAldHIucW5hbWU7ICkrIiA+PCFFTEVNRU5UICV0aGVhZC5xbmFtZTsgICV0aGVhZC5jb250ZW50OyA+PCEtLSBlbmQgb2YgdGhlYWQuZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIHRoZWFkLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJXRoZWFkLmF0dGxpc3Q7WzwhQVRUTElTVCAldGhlYWQucW5hbWU7JUNvbW1vbi5hdHRyaWI7JUNlbGxIQWxpZ24uYXR0cmliOyVDZWxsVkFsaWduLmF0dHJpYjs+PCEtLSBlbmQgb2YgdGhlYWQuYXR0bGlzdCAtLT5dXT4KCiAgICA8IS0tIHRmb290OiBUYWJsZSBGb290ZXIgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tIFVzZSB0Zm9vdCB0byBkdXBsaWNhdGUgZm9vdGVycyB3aGVuIGJyZWFraW5nIHRhYmxlCiAgICAgICAgIGFjcm9zcyBwYWdlIGJvdW5kYXJpZXMsIG9yIGZvciBzdGF0aWMgZm9vdGVycyB3aGVuCiAgICAgICAgIHRib2R5IHNlY3Rpb25zIGFyZSByZW5kZXJlZCBpbiBzY3JvbGxpbmcgcGFuZWwuCiAgICAtLT4KCiAgICA8IUVOVElUWSAlIHRmb290LmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJXRmb290LmVsZW1lbnQ7WzwhRU5USVRZICUgdGZvb3QuY29udGVudCAgIiggJXRyLnFuYW1lOyApKyIgPjwhRUxFTUVOVCAldGZvb3QucW5hbWU7ICAldGZvb3QuY29udGVudDsgPjwhLS0gZW5kIG9mIHRmb290LmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSB0Zm9vdC5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyV0Zm9vdC5hdHRsaXN0O1s8IUFUVExJU1QgJXRmb290LnFuYW1lOyVDb21tb24uYXR0cmliOyVDZWxsSEFsaWduLmF0dHJpYjslQ2VsbFZBbGlnbi5hdHRyaWI7PjwhLS0gZW5kIG9mIHRmb290LmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSB0Ym9keTogVGFibGUgQm9keSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBVc2UgbXVsdGlwbGUgdGJvZHkgc2VjdGlvbnMgd2hlbiBydWxlcyBhcmUgbmVlZGVkCiAgICAgICAgIGJldHdlZW4gZ3JvdXBzIG9mIHRhYmxlIHJvd3MuCiAgICAtLT4KCiAgICA8IUVOVElUWSAlIHRib2R5LmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJXRib2R5LmVsZW1lbnQ7WzwhRU5USVRZICUgdGJvZHkuY29udGVudCAgIiggJXRyLnFuYW1lOyApKyIgPjwhRUxFTUVOVCAldGJvZHkucW5hbWU7ICAldGJvZHkuY29udGVudDsgPjwhLS0gZW5kIG9mIHRib2R5LmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSB0Ym9keS5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyV0Ym9keS5hdHRsaXN0O1s8IUFUVExJU1QgJXRib2R5LnFuYW1lOyVDb21tb24uYXR0cmliOyVDZWxsSEFsaWduLmF0dHJpYjslQ2VsbFZBbGlnbi5hdHRyaWI7PjwhLS0gZW5kIG9mIHRib2R5LmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBjb2xncm91cDogVGFibGUgQ29sdW1uIEdyb3VwIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBjb2xncm91cCBncm91cHMgYSBzZXQgb2YgY29sIGVsZW1lbnRzLiBJdCBhbGxvd3MgeW91CiAgICAgICAgIHRvIGdyb3VwIHNldmVyYWwgc2VtYW50aWNhbGx5LXJlbGF0ZWQgY29sdW1ucyB0b2dldGhlci4KICAgIC0tPgoKICAgIDwhRU5USVRZICUgY29sZ3JvdXAuZWxlbWVudCAgIklOQ0xVREUiID48IVslY29sZ3JvdXAuZWxlbWVudDtbPCFFTlRJVFkgJSBjb2xncm91cC5jb250ZW50ICAiKCAlY29sLnFuYW1lOyApKiIgPjwhRUxFTUVOVCAlY29sZ3JvdXAucW5hbWU7ICAlY29sZ3JvdXAuY29udGVudDsgPjwhLS0gZW5kIG9mIGNvbGdyb3VwLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBjb2xncm91cC5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVjb2xncm91cC5hdHRsaXN0O1s8IUFUVExJU1QgJWNvbGdyb3VwLnFuYW1lOyVDb21tb24uYXR0cmliO3NwYW4gICAgICAgICAlTnVtYmVyLmRhdGF0eXBlOyAgICAgICAgJzEnd2lkdGggICAgICAgICVNdWx0aUxlbmd0aC5kYXRhdHlwZTsgICAjSU1QTElFRCVDZWxsSEFsaWduLmF0dHJpYjslQ2VsbFZBbGlnbi5hdHRyaWI7PjwhLS0gZW5kIG9mIGNvbGdyb3VwLmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBjb2w6IFRhYmxlIENvbHVtbiAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBjb2wgZWxlbWVudHMgZGVmaW5lIHRoZSBhbGlnbm1lbnQgcHJvcGVydGllcyBmb3IKICAgICAgICAgY2VsbHMgaW4gb25lIG9yIG1vcmUgY29sdW1ucy4KCiAgICAgICAgIFRoZSB3aWR0aCBhdHRyaWJ1dGUgc3BlY2lmaWVzIHRoZSB3aWR0aCBvZiB0aGUKICAgICAgICAgY29sdW1ucywgZS5nLgoKICAgICAgICAgICB3aWR0aD0iNjQiICAgICAgICB3aWR0aCBpbiBzY3JlZW4gcGl4ZWxzCiAgICAgICAgICAgd2lkdGg9IjAuNSoiICAgICAgcmVsYXRpdmUgd2lkdGggb2YgMC41CgogICAgICAgICBUaGUgc3BhbiBhdHRyaWJ1dGUgY2F1c2VzIHRoZSBhdHRyaWJ1dGVzIG9mIG9uZQogICAgICAgICBjb2wgZWxlbWVudCB0byBhcHBseSB0byBtb3JlIHRoYW4gb25lIGNvbHVtbi4KICAgIC0tPgoKICAgIDwhRU5USVRZICUgY29sLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJWNvbC5lbGVtZW50O1s8IUVOVElUWSAlIGNvbC5jb250ZW50ICAiRU1QVFkiID48IUVMRU1FTlQgJWNvbC5xbmFtZTsgICVjb2wuY29udGVudDsgPjwhLS0gZW5kIG9mIGNvbC5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgY29sLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJWNvbC5hdHRsaXN0O1s8IUFUVExJU1QgJWNvbC5xbmFtZTslQ29tbW9uLmF0dHJpYjtzcGFuICAgICAgICAgJU51bWJlci5kYXRhdHlwZTsgICAgICAgICcxJ3dpZHRoICAgICAgICAlTXVsdGlMZW5ndGguZGF0YXR5cGU7ICAgI0lNUExJRUQlQ2VsbEhBbGlnbi5hdHRyaWI7JUNlbGxWQWxpZ24uYXR0cmliOz48IS0tIGVuZCBvZiBjb2wuYXR0bGlzdCAtLT5dXT4KCiAgICA8IS0tIHRyOiBUYWJsZSBSb3cgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IUVOVElUWSAlIHRyLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJXRyLmVsZW1lbnQ7WzwhRU5USVRZICUgdHIuY29udGVudCAgIiggJXRoLnFuYW1lOyB8ICV0ZC5xbmFtZTsgKSsiID48IUVMRU1FTlQgJXRyLnFuYW1lOyAgJXRyLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiB0ci5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgdHIuYXR0bGlzdCAgIklOQ0xVREUiID48IVsldHIuYXR0bGlzdDtbPCFBVFRMSVNUICV0ci5xbmFtZTslQ29tbW9uLmF0dHJpYjslQ2VsbEhBbGlnbi5hdHRyaWI7JUNlbGxWQWxpZ24uYXR0cmliOz48IS0tIGVuZCBvZiB0ci5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gdGg6IFRhYmxlIEhlYWRlciBDZWxsIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gdGggaXMgZm9yIGhlYWRlciBjZWxscywgdGQgZm9yIGRhdGEsCiAgICAgICAgIGJ1dCBmb3IgY2VsbHMgYWN0aW5nIGFzIGJvdGggdXNlIHRkCiAgICAtLT4KCiAgICA8IUVOVElUWSAlIHRoLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJXRoLmVsZW1lbnQ7WzwhRU5USVRZICUgdGguY29udGVudCIoICNQQ0RBVEEgfCAlRmxvdy5taXg7ICkqIj48IUVMRU1FTlQgJXRoLnFuYW1lOyAgJXRoLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiB0aC5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgdGguYXR0bGlzdCAgIklOQ0xVREUiID48IVsldGguYXR0bGlzdDtbPCFBVFRMSVNUICV0aC5xbmFtZTslQ29tbW9uLmF0dHJpYjthYmJyICAgICAgICAgJVRleHQuZGF0YXR5cGU7ICAgICAgICAgICNJTVBMSUVEYXhpcyAgICAgICAgIENEQVRBICAgICAgICAgICAgICAgICAgICAjSU1QTElFRGhlYWRlcnMgICAgICBJRFJFRlMgICAgICAgICAgICAgICAgICAgI0lNUExJRUQlc2NvcGUuYXR0cmliO3Jvd3NwYW4gICAgICAlTnVtYmVyLmRhdGF0eXBlOyAgICAgICAgJzEnY29sc3BhbiAgICAgICVOdW1iZXIuZGF0YXR5cGU7ICAgICAgICAnMSclQ2VsbEhBbGlnbi5hdHRyaWI7JUNlbGxWQWxpZ24uYXR0cmliOz48IS0tIGVuZCBvZiB0aC5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gdGQ6IFRhYmxlIERhdGEgQ2VsbCAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgdGQuZWxlbWVudCAgIklOQ0xVREUiID48IVsldGQuZWxlbWVudDtbPCFFTlRJVFkgJSB0ZC5jb250ZW50IiggI1BDREFUQSB8ICVGbG93Lm1peDsgKSoiPjwhRUxFTUVOVCAldGQucW5hbWU7ICAldGQuY29udGVudDsgPjwhLS0gZW5kIG9mIHRkLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSB0ZC5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyV0ZC5hdHRsaXN0O1s8IUFUVExJU1QgJXRkLnFuYW1lOyVDb21tb24uYXR0cmliO2FiYnIgICAgICAgICAlVGV4dC5kYXRhdHlwZTsgICAgICAgICAgI0lNUExJRURheGlzICAgICAgICAgQ0RBVEEgICAgICAgICAgICAgICAgICAgICNJTVBMSUVEaGVhZGVycyAgICAgIElEUkVGUyAgICAgICAgICAgICAgICAgICAjSU1QTElFRCVzY29wZS5hdHRyaWI7cm93c3BhbiAgICAgICVOdW1iZXIuZGF0YXR5cGU7ICAgICAgICAnMSdjb2xzcGFuICAgICAgJU51bWJlci5kYXRhdHlwZTsgICAgICAgICcxJyVDZWxsSEFsaWduLmF0dHJpYjslQ2VsbFZBbGlnbi5hdHRyaWI7PjwhLS0gZW5kIG9mIHRkLmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtdGFibGUtMS5tb2QgLS0+Cg==
+<!-- ...................................................................... -->
+    <!-- XHTML Table Module  .................................................. -->
+    <!-- file: xhtml-table-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-table-1.mod,v 1.1 2010/07/29 13:42:48 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Tables 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-table-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Tables
+
+            table, caption, thead, tfoot, tbody, colgroup, col, tr, th, td
+
+         This module declares element types and attributes used to provide
+         table markup similar to HTML 4, including features that enable
+         better accessibility for non-visual user agents.
+    -->
+
+    <!-- declare qualified element type names:
+    -->
+    <!ENTITY % table.qname  "table" ><!ENTITY % caption.qname  "caption" ><!ENTITY % thead.qname  "thead" ><!ENTITY % tfoot.qname  "tfoot" ><!ENTITY % tbody.qname  "tbody" ><!ENTITY % colgroup.qname  "colgroup" ><!ENTITY % col.qname  "col" ><!ENTITY % tr.qname  "tr" ><!ENTITY % th.qname  "th" ><!ENTITY % td.qname  "td" >
+
+    <!-- The frame attribute specifies which parts of the frame around
+         the table should be rendered. The values are not the same as
+         CALS to avoid a name clash with the valign attribute.
+    -->
+    <!ENTITY % frame.attrib"frame        ( void
+                   | above
+                   | below
+                   | hsides
+                   | lhs
+                   | rhs
+                   | vsides
+                   | box
+                   | border )               #IMPLIED">
+
+    <!-- The rules attribute defines which rules to draw between cells:
+
+         If rules is absent then assume:
+
+           "none" if border is absent or border="0" otherwise "all"
+    -->
+    <!ENTITY % rules.attrib"rules        ( none
+                   | groups
+                   | rows
+                   | cols
+                   | all )                  #IMPLIED">
+
+    <!-- horizontal alignment attributes for cell contents
+    -->
+    <!ENTITY % CellHAlign.attrib"align        ( left
+                   | center
+                   | right
+                   | justify
+                   | char )                 #IMPLIED
+      char         %Character.datatype;     #IMPLIED
+      charoff      %Length.datatype;        #IMPLIED">
+
+    <!-- vertical alignment attribute for cell contents
+    -->
+    <!ENTITY % CellVAlign.attrib"valign       ( top
+                   | middle
+                   | bottom
+                   | baseline )             #IMPLIED">
+
+    <!-- scope is simpler than axes attribute for common tables
+    -->
+    <!ENTITY % scope.attrib"scope        ( row
+                   | col
+                   | rowgroup
+                   | colgroup )             #IMPLIED">
+
+    <!-- table: Table Element .............................. -->
+
+    <!ENTITY % table.element  "INCLUDE" ><![%table.element;[<!ENTITY % table.content"( %caption.qname;?, ( %col.qname;* | %colgroup.qname;* ),
+      (( %thead.qname;?, %tfoot.qname;?, %tbody.qname;+ ) | ( %tr.qname;+ )))"><!ELEMENT %table.qname;  %table.content; ><!-- end of table.element -->]]>
+
+    <!ENTITY % table.attlist  "INCLUDE" ><![%table.attlist;[<!ATTLIST %table.qname;%Common.attrib;summary      %Text.datatype;          #IMPLIEDwidth        %Length.datatype;        #IMPLIEDborder       %Pixels.datatype;        #IMPLIED%frame.attrib;%rules.attrib;cellspacing  %Length.datatype;        #IMPLIEDcellpadding  %Length.datatype;        #IMPLIED><!-- end of table.attlist -->]]>
+
+    <!-- caption: Table Caption ............................ -->
+
+    <!ENTITY % caption.element  "INCLUDE" ><![%caption.element;[<!ENTITY % caption.content"( #PCDATA | %Inline.mix; )*"><!ELEMENT %caption.qname;  %caption.content; ><!-- end of caption.element -->]]>
+
+    <!ENTITY % caption.attlist  "INCLUDE" ><![%caption.attlist;[<!ATTLIST %caption.qname;%Common.attrib;><!-- end of caption.attlist -->]]>
+
+    <!-- thead: Table Header ............................... -->
+
+    <!-- Use thead to duplicate headers when breaking table
+         across page boundaries, or for static headers when
+         tbody sections are rendered in scrolling panel.
+    -->
+
+    <!ENTITY % thead.element  "INCLUDE" ><![%thead.element;[<!ENTITY % thead.content  "( %tr.qname; )+" ><!ELEMENT %thead.qname;  %thead.content; ><!-- end of thead.element -->]]>
+
+    <!ENTITY % thead.attlist  "INCLUDE" ><![%thead.attlist;[<!ATTLIST %thead.qname;%Common.attrib;%CellHAlign.attrib;%CellVAlign.attrib;><!-- end of thead.attlist -->]]>
+
+    <!-- tfoot: Table Footer ............................... -->
+
+    <!-- Use tfoot to duplicate footers when breaking table
+         across page boundaries, or for static footers when
+         tbody sections are rendered in scrolling panel.
+    -->
+
+    <!ENTITY % tfoot.element  "INCLUDE" ><![%tfoot.element;[<!ENTITY % tfoot.content  "( %tr.qname; )+" ><!ELEMENT %tfoot.qname;  %tfoot.content; ><!-- end of tfoot.element -->]]>
+
+    <!ENTITY % tfoot.attlist  "INCLUDE" ><![%tfoot.attlist;[<!ATTLIST %tfoot.qname;%Common.attrib;%CellHAlign.attrib;%CellVAlign.attrib;><!-- end of tfoot.attlist -->]]>
+
+    <!-- tbody: Table Body ................................. -->
+
+    <!-- Use multiple tbody sections when rules are needed
+         between groups of table rows.
+    -->
+
+    <!ENTITY % tbody.element  "INCLUDE" ><![%tbody.element;[<!ENTITY % tbody.content  "( %tr.qname; )+" ><!ELEMENT %tbody.qname;  %tbody.content; ><!-- end of tbody.element -->]]>
+
+    <!ENTITY % tbody.attlist  "INCLUDE" ><![%tbody.attlist;[<!ATTLIST %tbody.qname;%Common.attrib;%CellHAlign.attrib;%CellVAlign.attrib;><!-- end of tbody.attlist -->]]>
+
+    <!-- colgroup: Table Column Group ...................... -->
+
+    <!-- colgroup groups a set of col elements. It allows you
+         to group several semantically-related columns together.
+    -->
+
+    <!ENTITY % colgroup.element  "INCLUDE" ><![%colgroup.element;[<!ENTITY % colgroup.content  "( %col.qname; )*" ><!ELEMENT %colgroup.qname;  %colgroup.content; ><!-- end of colgroup.element -->]]>
+
+    <!ENTITY % colgroup.attlist  "INCLUDE" ><![%colgroup.attlist;[<!ATTLIST %colgroup.qname;%Common.attrib;span         %Number.datatype;        '1'width        %MultiLength.datatype;   #IMPLIED%CellHAlign.attrib;%CellVAlign.attrib;><!-- end of colgroup.attlist -->]]>
+
+    <!-- col: Table Column ................................. -->
+
+    <!-- col elements define the alignment properties for
+         cells in one or more columns.
+
+         The width attribute specifies the width of the
+         columns, e.g.
+
+           width="64"        width in screen pixels
+           width="0.5*"      relative width of 0.5
+
+         The span attribute causes the attributes of one
+         col element to apply to more than one column.
+    -->
+
+    <!ENTITY % col.element  "INCLUDE" ><![%col.element;[<!ENTITY % col.content  "EMPTY" ><!ELEMENT %col.qname;  %col.content; ><!-- end of col.element -->]]>
+
+    <!ENTITY % col.attlist  "INCLUDE" ><![%col.attlist;[<!ATTLIST %col.qname;%Common.attrib;span         %Number.datatype;        '1'width        %MultiLength.datatype;   #IMPLIED%CellHAlign.attrib;%CellVAlign.attrib;><!-- end of col.attlist -->]]>
+
+    <!-- tr: Table Row ..................................... -->
+
+    <!ENTITY % tr.element  "INCLUDE" ><![%tr.element;[<!ENTITY % tr.content  "( %th.qname; | %td.qname; )+" ><!ELEMENT %tr.qname;  %tr.content; ><!-- end of tr.element -->]]>
+
+    <!ENTITY % tr.attlist  "INCLUDE" ><![%tr.attlist;[<!ATTLIST %tr.qname;%Common.attrib;%CellHAlign.attrib;%CellVAlign.attrib;><!-- end of tr.attlist -->]]>
+
+    <!-- th: Table Header Cell ............................. -->
+
+    <!-- th is for header cells, td for data,
+         but for cells acting as both use td
+    -->
+
+    <!ENTITY % th.element  "INCLUDE" ><![%th.element;[<!ENTITY % th.content"( #PCDATA | %Flow.mix; )*"><!ELEMENT %th.qname;  %th.content; ><!-- end of th.element -->]]>
+
+    <!ENTITY % th.attlist  "INCLUDE" ><![%th.attlist;[<!ATTLIST %th.qname;%Common.attrib;abbr         %Text.datatype;          #IMPLIEDaxis         CDATA                    #IMPLIEDheaders      IDREFS                   #IMPLIED%scope.attrib;rowspan      %Number.datatype;        '1'colspan      %Number.datatype;        '1'%CellHAlign.attrib;%CellVAlign.attrib;><!-- end of th.attlist -->]]>
+
+    <!-- td: Table Data Cell ............................... -->
+
+    <!ENTITY % td.element  "INCLUDE" ><![%td.element;[<!ENTITY % td.content"( #PCDATA | %Flow.mix; )*"><!ELEMENT %td.qname;  %td.content; ><!-- end of td.element -->]]>
+
+    <!ENTITY % td.attlist  "INCLUDE" ><![%td.attlist;[<!ATTLIST %td.qname;%Common.attrib;abbr         %Text.datatype;          #IMPLIEDaxis         CDATA                    #IMPLIEDheaders      IDREFS                   #IMPLIED%scope.attrib;rowspan      %Number.datatype;        '1'colspan      %Number.datatype;        '1'%CellHAlign.attrib;%CellVAlign.attrib;><!-- end of td.attlist -->]]>
+
+    <!-- end of xhtml-table-1.mod -->

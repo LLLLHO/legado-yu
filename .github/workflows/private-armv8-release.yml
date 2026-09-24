@@ -1,1 +1,123 @@
-bmFtZTogUHJpdmF0ZSBBcm12OCBSZWxlYXNlCgpvbjoKICB3b3JrZmxvd19kaXNwYXRjaDoKCnBlcm1pc3Npb25zOgogIGNvbnRlbnRzOiB3cml0ZQoKam9iczoKICBidWlsZC1hcm12OC1yZWxlYXNlOgogICAgcnVucy1vbjogdWJ1bnR1LWxhdGVzdAoKICAgIHN0ZXBzOgogICAgICAtIG5hbWU6IENoZWNrb3V0CiAgICAgICAgdXNlczogYWN0aW9ucy9jaGVja291dEB2NAogICAgICAgIHdpdGg6CiAgICAgICAgICBmZXRjaC1kZXB0aDogMAoKICAgICAgLSBuYW1lOiBTZXQgdXAgSkRLIDE3CiAgICAgICAgdXNlczogYWN0aW9ucy9zZXR1cC1qYXZhQHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIGRpc3RyaWJ1dGlvbjogdGVtdXJpbgogICAgICAgICAgamF2YS12ZXJzaW9uOiAxNwogICAgICAgICAgY2FjaGU6IGdyYWRsZQoKICAgICAgLSBuYW1lOiBSZXN0b3JlIGluY3JlbWVudGFsIGJ1aWxkIGNhY2hlCiAgICAgICAgaWQ6IGluY3JlbWVudGFsLWNhY2hlCiAgICAgICAgdXNlczogYWN0aW9ucy9jYWNoZS9yZXN0b3JlQHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIHBhdGg6IHwKICAgICAgICAgICAgLmdyYWRsZQogICAgICAgICAgICAua290bGluCiAgICAgICAgICAgIGJ1aWxkCiAgICAgICAgICAgIGFwcC9idWlsZAogICAgICAgICAgICBtb2R1bGVzL2Jvb2svYnVpbGQKICAgICAgICAgICAgbW9kdWxlcy9yaGluby9idWlsZAogICAgICAgICAga2V5OiBhbmRyb2lkLWluY3JlbWVudGFsLSR7eyBydW5uZXIub3MgfX0tJHt7IGdpdGh1Yi5yZWZfbmFtZSB9fS0ke3sgZ2l0aHViLnJ1bl9pZCB9fQogICAgICAgICAgcmVzdG9yZS1rZXlzOiB8CiAgICAgICAgICAgIGFuZHJvaWQtaW5jcmVtZW50YWwtJHt7IHJ1bm5lci5vcyB9fS0ke3sgZ2l0aHViLnJlZl9uYW1lIH19LQogICAgICAgICAgICBhbmRyb2lkLWluY3JlbWVudGFsLSR7eyBydW5uZXIub3MgfX0tCgogICAgICAtIG5hbWU6IEdyYW50IGdyYWRsZXcgcGVybWlzc2lvbgogICAgICAgIHJ1bjogY2htb2QgK3ggZ3JhZGxldwoKICAgICAgLSBuYW1lOiBDb25maWd1cmUgcmVsZWFzZSBzaWduaW5nCiAgICAgICAgcnVuOiB8CiAgICAgICAgICB7CiAgICAgICAgICAgIGVjaG8KICAgICAgICAgICAgZWNobyAiUkVMRUFTRV9LRVlfQUxJQVM9bGVnYWRvLWNpLWRlYnVnIgogICAgICAgICAgICBlY2hvICJSRUxFQVNFX0tFWV9QQVNTV09SRD0ke3sgc2VjcmV0cy5DSV9ERUJVR19LRVlfUEFTU1dPUkQgfX0iCiAgICAgICAgICAgIGVjaG8gIlJFTEVBU0VfU1RPUkVfUEFTU1dPUkQ9JHt7IHNlY3JldHMuQ0lfREVCVUdfU1RPUkVfUEFTU1dPUkQgfX0iCiAgICAgICAgICAgIGVjaG8gIlJFTEVBU0VfU1RPUkVfRklMRT0uL2NpLWRlYnVnLmtleXN0b3JlIgogICAgICAgICAgfSA+PiBncmFkbGUucHJvcGVydGllcwoKICAgICAgLSBuYW1lOiBQcmVwYXJlIHJlbGVhc2UgdmVyc2lvbgogICAgICAgIGlkOiB2ZXJzaW9uCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBWRVJTSU9OX05BTUU9IjMuJChUWj1Bc2lhL1NoYW5naGFpIGRhdGUgKyV5LiVtJWQlSCVNKSIKICAgICAgICAgIFZFUlNJT05fQ09ERT0kKCgkKGRhdGUgLXUgKyVzKSAvIDYwKSkKICAgICAgICAgIFRBR19OQU1FPSJwcml2YXRlLWFybXY4LSR7VkVSU0lPTl9OQU1FfSIKICAgICAgICAgIHsKICAgICAgICAgICAgZWNobyAibmFtZT0ke1ZFUlNJT05fTkFNRX0iCiAgICAgICAgICAgIGVjaG8gImNvZGU9JHtWRVJTSU9OX0NPREV9IgogICAgICAgICAgICBlY2hvICJ0YWc9JHtUQUdfTkFNRX0iCiAgICAgICAgICB9ID4+ICIkR0lUSFVCX09VVFBVVCIKCiAgICAgICAgICBjYXQgPiByZWxlYXNlLW5vdGVzLm1kIDw8J0VPRicKICAgICAgICAgIFByaXZhdGUgYXJtNjQtdjhhIHJlbGVhc2UgYnVpbGQuCgogICAgICAgICAgVGhpcyB3b3JrZmxvdyBidWlsZHMgb25seSB0aGUgYXJtdjgvYXJtNjQtdjhhIHJlbGVhc2UgQVBLIGZyb20gdGhlIHByaXZhdGUgcmVwb3NpdG9yeS4KICAgICAgICAgIEVPRgoKICAgICAgLSBuYW1lOiBCdWlsZCBhcm02NC12OGEgcmVsZWFzZSBBUEsKICAgICAgICBydW46IHwKICAgICAgICAgIHJtIC1yZiByZWxlYXNlLWFwa3MgYXBwL2J1aWxkL291dHB1dHMvYXBrL2FwcC9yZWxlYXNlCiAgICAgICAgICBta2RpciAtcCByZWxlYXNlLWFwa3MKICAgICAgICAgIC4vZ3JhZGxldyA6YXBwOmFzc2VtYmxlQXBwUmVsZWFzZSBcCiAgICAgICAgICAgIC1QYWJpPWFybTY0LXY4YSBcCiAgICAgICAgICAgIC1QVkVSU0lPTl9OQU1FPSIke3sgc3RlcHMudmVyc2lvbi5vdXRwdXRzLm5hbWUgfX0iIFwKICAgICAgICAgICAgLVBWRVJTSU9OX0NPREU9IiR7eyBzdGVwcy52ZXJzaW9uLm91dHB1dHMuY29kZSB9fSIgXAogICAgICAgICAgICAtLWJ1aWxkLWNhY2hlIFwKICAgICAgICAgICAgLS1zdGFja3RyYWNlCiAgICAgICAgICBBUEtfUEFUSD0kKGZpbmQgYXBwL2J1aWxkL291dHB1dHMvYXBrL2FwcC9yZWxlYXNlIC10eXBlIGYgLW5hbWUgJyouYXBrJyB8IGhlYWQgLW4gMSkKICAgICAgICAgIHRlc3QgLW4gIiRBUEtfUEFUSCIKICAgICAgICAgIGNwICIkQVBLX1BBVEgiICJyZWxlYXNlLWFwa3MvbGVnYWRvLWFybTY0LXY4YV9hcHBfJHt7IHN0ZXBzLnZlcnNpb24ub3V0cHV0cy5uYW1lIH19XyR7eyBzdGVwcy52ZXJzaW9uLm91dHB1dHMuY29kZSB9fS5hcGsiCgogICAgICAtIG5hbWU6IFZlcmlmeSBBUEsgc2lnbmluZyBjZXJ0aWZpY2F0ZQogICAgICAgIHJ1bjogfAogICAgICAgICAgQVBLX1BBVEg9JChmaW5kIHJlbGVhc2UtYXBrcyAtdHlwZSBmIC1uYW1lICcqLmFwaycgfCBoZWFkIC1uIDEpCiAgICAgICAgICBBUEtTSUdORVI9JChmaW5kICIkQU5EUk9JRF9IT01FL2J1aWxkLXRvb2xzIiAtdHlwZSBmIC1uYW1lIGFwa3NpZ25lciB8IHNvcnQgLVYgfCB0YWlsIC1uIDEpCiAgICAgICAgICB0ZXN0IC1uICIkQVBLU0lHTkVSIgogICAgICAgICAgIiRBUEtTSUdORVIiIHZlcmlmeSAtLXByaW50LWNlcnRzICIkQVBLX1BBVEgiIHwgdGVlIGFway1jZXJ0LnR4dAogICAgICAgICAgZ3JlcCAtRXFpICdkNjo/NDQ6PzFmOj8xODo/ZDM6PzQxOj8zYTo/ODE6P2MwOj9lODo/MmU6PzUxOj9mNTo/NTA6P2M1Oj81ODo/YzU6P2Q3Oj85Mjo/MTM6P2U5Oj8yMTo/YjA6PzJkOj9lYzo/MzA6P2JkOj8zNDo/NzM6P2Q0Oj9mMjo/YjYnIGFway1jZXJ0LnR4dAoKICAgICAgLSBuYW1lOiBTYXZlIGluY3JlbWVudGFsIGJ1aWxkIGNhY2hlCiAgICAgICAgaWY6IGFsd2F5cygpCiAgICAgICAgdXNlczogYWN0aW9ucy9jYWNoZS9zYXZlQHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIHBhdGg6IHwKICAgICAgICAgICAgLmdyYWRsZQogICAgICAgICAgICAua290bGluCiAgICAgICAgICAgIGJ1aWxkCiAgICAgICAgICAgIGFwcC9idWlsZAogICAgICAgICAgICBtb2R1bGVzL2Jvb2svYnVpbGQKICAgICAgICAgICAgbW9kdWxlcy9yaGluby9idWlsZAogICAgICAgICAga2V5OiBhbmRyb2lkLWluY3JlbWVudGFsLSR7eyBydW5uZXIub3MgfX0tJHt7IGdpdGh1Yi5yZWZfbmFtZSB9fS0ke3sgZ2l0aHViLnJ1bl9pZCB9fQoKICAgICAgLSBuYW1lOiBVcGxvYWQgQVBLIGFydGlmYWN0CiAgICAgICAgdXNlczogYWN0aW9ucy91cGxvYWQtYXJ0aWZhY3RAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgbmFtZTogbGVnYWRvLWFybTY0LXY4YS1yZWxlYXNlCiAgICAgICAgICBwYXRoOiByZWxlYXNlLWFwa3MvKi5hcGsKCiAgICAgIC0gbmFtZTogUHVibGlzaCBHaXRIdWIgcmVsZWFzZQogICAgICAgIHVzZXM6IHNvZnRwcm9wcy9hY3Rpb24tZ2gtcmVsZWFzZUB2MgogICAgICAgIHdpdGg6CiAgICAgICAgICB0YWdfbmFtZTogJHt7IHN0ZXBzLnZlcnNpb24ub3V0cHV0cy50YWcgfX0KICAgICAgICAgIG5hbWU6IExlZ2FkbyBwcml2YXRlIGFybTY0LXY4YSAke3sgc3RlcHMudmVyc2lvbi5vdXRwdXRzLm5hbWUgfX0KICAgICAgICAgIHByZXJlbGVhc2U6IGZhbHNlCiAgICAgICAgICBtYWtlX2xhdGVzdDogdHJ1ZQogICAgICAgICAgZ2VuZXJhdGVfcmVsZWFzZV9ub3RlczogZmFsc2UKICAgICAgICAgIGZpbGVzOiByZWxlYXNlLWFwa3MvKi5hcGsKICAgICAgICAgIGJvZHlfcGF0aDogcmVsZWFzZS1ub3Rlcy5tZAo=
+name: Private Armv8 Release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-armv8-release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: gradle
+
+      - name: Restore incremental build cache
+        id: incremental-cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            .gradle
+            .kotlin
+            build
+            app/build
+            modules/book/build
+            modules/rhino/build
+          key: android-incremental-${{ runner.os }}-${{ github.ref_name }}-${{ github.run_id }}
+          restore-keys: |
+            android-incremental-${{ runner.os }}-${{ github.ref_name }}-
+            android-incremental-${{ runner.os }}-
+
+      - name: Grant gradlew permission
+        run: chmod +x gradlew
+
+      - name: Configure release signing
+        run: |
+          {
+            echo
+            echo "RELEASE_KEY_ALIAS=legado-ci-debug"
+            echo "RELEASE_KEY_PASSWORD=${{ secrets.CI_DEBUG_KEY_PASSWORD }}"
+            echo "RELEASE_STORE_PASSWORD=${{ secrets.CI_DEBUG_STORE_PASSWORD }}"
+            echo "RELEASE_STORE_FILE=./ci-debug.keystore"
+          } >> gradle.properties
+
+      - name: Prepare release version
+        id: version
+        run: |
+          VERSION_NAME="3.$(TZ=Asia/Shanghai date +%y.%m%d%H%M)"
+          VERSION_CODE=$(($(date -u +%s) / 60))
+          TAG_NAME="private-armv8-${VERSION_NAME}"
+          {
+            echo "name=${VERSION_NAME}"
+            echo "code=${VERSION_CODE}"
+            echo "tag=${TAG_NAME}"
+          } >> "$GITHUB_OUTPUT"
+
+          cat > release-notes.md <<'EOF'
+          Private arm64-v8a release build.
+
+          This workflow builds only the armv8/arm64-v8a release APK from the private repository.
+          EOF
+
+      - name: Build arm64-v8a release APK
+        run: |
+          rm -rf release-apks app/build/outputs/apk/app/release
+          mkdir -p release-apks
+          ./gradlew :app:assembleAppRelease \
+            -Pabi=arm64-v8a \
+            -PVERSION_NAME="${{ steps.version.outputs.name }}" \
+            -PVERSION_CODE="${{ steps.version.outputs.code }}" \
+            --build-cache \
+            --stacktrace
+          APK_PATH=$(find app/build/outputs/apk/app/release -type f -name '*.apk' | head -n 1)
+          test -n "$APK_PATH"
+          cp "$APK_PATH" "release-apks/legado-arm64-v8a_app_${{ steps.version.outputs.name }}_${{ steps.version.outputs.code }}.apk"
+
+      - name: Verify APK signing certificate
+        run: |
+          APK_PATH=$(find release-apks -type f -name '*.apk' | head -n 1)
+          APKSIGNER=$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -n 1)
+          test -n "$APKSIGNER"
+          "$APKSIGNER" verify --print-certs "$APK_PATH" | tee apk-cert.txt
+          grep -Eqi 'd6:?44:?1f:?18:?d3:?41:?3a:?81:?c0:?e8:?2e:?51:?f5:?50:?c5:?58:?c5:?d7:?92:?13:?e9:?21:?b0:?2d:?ec:?30:?bd:?34:?73:?d4:?f2:?b6' apk-cert.txt
+
+      - name: Save incremental build cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            .gradle
+            .kotlin
+            build
+            app/build
+            modules/book/build
+            modules/rhino/build
+          key: android-incremental-${{ runner.os }}-${{ github.ref_name }}-${{ github.run_id }}
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: legado-arm64-v8a-release
+          path: release-apks/*.apk
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.version.outputs.tag }}
+          name: Legado private arm64-v8a ${{ steps.version.outputs.name }}
+          prerelease: false
+          make_latest: true
+          generate_release_notes: false
+          files: release-apks/*.apk
+          body_path: release-notes.md

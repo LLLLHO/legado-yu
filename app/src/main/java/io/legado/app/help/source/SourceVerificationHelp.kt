@@ -1,1 +1,124 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuc291cmNlCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5CYXNlU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbi5Ob1N0YWNrVHJhY2VFeGNlcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5DYWNoZU1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5JbnRlbnREYXRhCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uLlZlcmlmaWNhdGlvbkNvZGVBY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5icm93c2VyLldlYlZpZXdBY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc01haW5UaHJlYWQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhcnRBY3Rpdml0eQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5sb2Nrcy5Mb2NrU3VwcG9ydAppbXBvcnQga290bGluLnRpbWUuRHVyYXRpb24uQ29tcGFuaW9uLm1pbnV0ZXMKCi8qKgogKiDmupDpqozor4EKICovCm9iamVjdCBTb3VyY2VWZXJpZmljYXRpb25IZWxwIHsKCiAgICBwcml2YXRlIHZhbCB3YWl0VGltZSA9IDEubWludXRlcy5pbldob2xlTmFub3NlY29uZHMKCiAgICBwcml2YXRlIGZ1biBnZXRWZXJpZmljYXRpb25SZXN1bHRLZXkoc291cmNlOiBCYXNlU291cmNlKSA9CiAgICAgICAgZ2V0VmVyaWZpY2F0aW9uUmVzdWx0S2V5KHNvdXJjZS5nZXRLZXkoKSkKCiAgICBwcml2YXRlIGZ1biBnZXRWZXJpZmljYXRpb25SZXN1bHRLZXkoc291cmNlS2V5OiBTdHJpbmcpID0gIiR7c291cmNlS2V5fV92ZXJpZmljYXRpb25SZXN1bHQiCgogICAgLyoqCiAgICAgKiDojrflj5bkuabmupDpqozor4Hnu5PmnpwKICAgICAqIOWbvueJh+mqjOivgeeggSDpmLLniKwg5ruR5Yqo6aqM6K+B56CBIOeCueWHu+Wtl+espiDnrYnnrYkKICAgICAqLwogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGdldFZlcmlmaWNhdGlvblJlc3VsdCgKICAgICAgICBzb3VyY2U6IEJhc2VTb3VyY2U/LAogICAgICAgIHVybDogU3RyaW5nLAogICAgICAgIHRpdGxlOiBTdHJpbmcsCiAgICAgICAgdXNlQnJvd3NlcjogQm9vbGVhbiwKICAgICAgICByZWZldGNoQWZ0ZXJTdWNjZXNzOiBCb29sZWFuID0gdHJ1ZSwKICAgICAgICBodG1sOiBTdHJpbmc/ID0gbnVsbAogICAgKTogUGFpcjxTdHJpbmcsIFN0cmluZz4gewogICAgICAgIHNvdXJjZQogICAgICAgICAgICA/OiB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oImdldFZlcmlmaWNhdGlvblJlc3VsdCBwYXJhbWV0ZXIgc291cmNlIGNhbm5vdCBiZSBudWxsIikKICAgICAgICByZXF1aXJlKHVybC5sZW5ndGggPCA2NCAqIDEwMjQpIHsgImdldFZlcmlmaWNhdGlvblJlc3VsdCBwYXJhbWV0ZXIgdXJsIHRvbyBsb25nIiB9CiAgICAgICAgY2hlY2soIWlzTWFpblRocmVhZCkgeyAiZ2V0VmVyaWZpY2F0aW9uUmVzdWx0IG11c3QgYmUgY2FsbGVkIG9uIGEgYmFja2dyb3VuZCB0aHJlYWQiIH0KCiAgICAgICAgY2xlYXJSZXN1bHQoc291cmNlLmdldEtleSgpKQoKICAgICAgICBpZiAoIXVzZUJyb3dzZXIpIHsKICAgICAgICAgICAgYXBwQ3R4LnN0YXJ0QWN0aXZpdHk8VmVyaWZpY2F0aW9uQ29kZUFjdGl2aXR5PiB7CiAgICAgICAgICAgICAgICBwdXRFeHRyYSgiaW1hZ2VVcmwiLCB1cmwpCiAgICAgICAgICAgICAgICBwdXRFeHRyYSgic291cmNlT3JpZ2luIiwgc291cmNlLmdldEtleSgpKQogICAgICAgICAgICAgICAgcHV0RXh0cmEoInNvdXJjZU5hbWUiLCBzb3VyY2UuZ2V0VGFnKCkpCiAgICAgICAgICAgICAgICBwdXRFeHRyYSgic291cmNlVHlwZSIsIHNvdXJjZS5nZXRTb3VyY2VUeXBlKCkpCiAgICAgICAgICAgICAgICBJbnRlbnREYXRhLnB1dChnZXRWZXJpZmljYXRpb25SZXN1bHRLZXkoc291cmNlKSwgVGhyZWFkLmN1cnJlbnRUaHJlYWQoKSkKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHN0YXJ0QnJvd3Nlcihzb3VyY2UsIHVybCwgdGl0bGUsIHRydWUsIHJlZmV0Y2hBZnRlclN1Y2Nlc3MsIGh0bWwpCiAgICAgICAgfQoKICAgICAgICB2YXIgd2FpdFVzZXJJbnB1dCA9IGZhbHNlCiAgICAgICAgd2hpbGUgKGdldFJlc3VsdChzb3VyY2UuZ2V0S2V5KCkpID09IG51bGwpIHsKICAgICAgICAgICAgaWYgKCF3YWl0VXNlcklucHV0ICYmIGh0bWwgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgQXBwTG9nLnB1dERlYnVnKCLnrYnlvoXov5Tlm57pqozor4Hnu5PmnpwuLi4iKQogICAgICAgICAgICAgICAgd2FpdFVzZXJJbnB1dCA9IHRydWUKICAgICAgICAgICAgfQogICAgICAgICAgICBMb2NrU3VwcG9ydC5wYXJrTmFub3ModGhpcywgd2FpdFRpbWUpCiAgICAgICAgfQogICAgICAgIHZhbCByZXN1bHQgPSBnZXRSZXN1bHQoc291cmNlLmdldEtleSgpKSA/OiB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIumqjOivgee7k+aenOS4uuepuiIpCiAgICAgICAgY2xlYXJSZXN1bHQoc291cmNlLmdldEtleSgpKQogICAgICAgIGlmIChyZXN1bHQuc2Vjb25kLmlzRW1wdHkoKSkgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLpqozor4Hnu5PmnpzkuLrnqboiKQogICAgICAgIHJldHVybiByZXN1bHQKICAgIH0KCiAgICAvKioKICAgICAqIOWQr+WKqOWGhee9rua1j+iniOWZqAogICAgICogQHBhcmFtIHNhdmVSZXN1bHQg5L+d5a2Y572R6aG15rqQ5Luj56CB5Yiw5pWw5o2u5bqTCiAgICAgKi8KICAgIGZ1biBzdGFydEJyb3dzZXIoCiAgICAgICAgc291cmNlOiBCYXNlU291cmNlPywKICAgICAgICB1cmw6IFN0cmluZywKICAgICAgICB0aXRsZTogU3RyaW5nLAogICAgICAgIHNhdmVSZXN1bHQ6IEJvb2xlYW4/ID0gZmFsc2UsCiAgICAgICAgcmVmZXRjaEFmdGVyU3VjY2VzczogQm9vbGVhbj8gPSB0cnVlLAogICAgICAgIGh0bWw6IFN0cmluZz8gPSBudWxsCiAgICApIHsKICAgICAgICBzb3VyY2UgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJzdGFydEJyb3dzZXIgcGFyYW1ldGVyIHNvdXJjZSBjYW5ub3QgYmUgbnVsbCIpCiAgICAgICAgcmVxdWlyZSh1cmwubGVuZ3RoIDwgNjQgKiAxMDI0KSB7ICJzdGFydEJyb3dzZXIgcGFyYW1ldGVyIHVybCB0b28gbG9uZyIgfQogICAgICAgIGFwcEN0eC5zdGFydEFjdGl2aXR5PFdlYlZpZXdBY3Rpdml0eT4gewogICAgICAgICAgICBwdXRFeHRyYSgidGl0bGUiLCB0aXRsZSkKICAgICAgICAgICAgcHV0RXh0cmEoInVybCIsIHVybCkKICAgICAgICAgICAgcHV0RXh0cmEoInNvdXJjZU9yaWdpbiIsIHNvdXJjZS5nZXRLZXkoKSkKICAgICAgICAgICAgcHV0RXh0cmEoInNvdXJjZU5hbWUiLCBzb3VyY2UuZ2V0VGFnKCkpCiAgICAgICAgICAgIHB1dEV4dHJhKCJzb3VyY2VUeXBlIiwgc291cmNlLmdldFNvdXJjZVR5cGUoKSkKICAgICAgICAgICAgcHV0RXh0cmEoInNvdXJjZVZlcmlmaWNhdGlvbkVuYWJsZSIsIHNhdmVSZXN1bHQpCiAgICAgICAgICAgIHB1dEV4dHJhKCJyZWZldGNoQWZ0ZXJTdWNjZXNzIiwgcmVmZXRjaEFmdGVyU3VjY2VzcykKICAgICAgICAgICAgcHV0RXh0cmEoImh0bWwiLCBodG1sKQogICAgICAgICAgICBJbnRlbnREYXRhLnB1dChnZXRWZXJpZmljYXRpb25SZXN1bHRLZXkoc291cmNlKSwgVGhyZWFkLmN1cnJlbnRUaHJlYWQoKSkKICAgICAgICB9CiAgICB9CgoKICAgIGZ1biBjaGVja1Jlc3VsdChzb3VyY2VLZXk6IFN0cmluZykgewogICAgICAgIGdldFJlc3VsdChzb3VyY2VLZXkpID86IHNldFJlc3VsdChzb3VyY2VLZXksICIiKQogICAgICAgIHZhbCB0aHJlYWQgPSBJbnRlbnREYXRhLmdldDxUaHJlYWQ+KGdldFZlcmlmaWNhdGlvblJlc3VsdEtleShzb3VyY2VLZXkpKQogICAgICAgIExvY2tTdXBwb3J0LnVucGFyayh0aHJlYWQpCiAgICB9CgogICAgZnVuIHNldFJlc3VsdChzb3VyY2VLZXk6IFN0cmluZywgcmVzdWx0OiBTdHJpbmcsIHVybDogU3RyaW5nID0gIiIpIHsKICAgICAgICBDYWNoZU1hbmFnZXIucHV0TWVtb3J5KGdldFZlcmlmaWNhdGlvblJlc3VsdEtleShzb3VyY2VLZXkpLCAodXJsIHRvIHJlc3VsdCkpCiAgICB9CgogICAgZnVuIGdldFJlc3VsdChzb3VyY2VLZXk6IFN0cmluZyk6IFBhaXI8U3RyaW5nLCBTdHJpbmc+PyB7CiAgICAgICAgdmFsIHBhaXIgPSBDYWNoZU1hbmFnZXIuZ2V0RnJvbU1lbW9yeShnZXRWZXJpZmljYXRpb25SZXN1bHRLZXkoc291cmNlS2V5KSkgYXM/IFBhaXI8KiwgKj4KICAgICAgICAgICAgPzogcmV0dXJuIG51bGwKICAgICAgICBpZiAocGFpci5maXJzdCBpcyBTdHJpbmcgJiYgcGFpci5zZWNvbmQgaXMgIFN0cmluZykgewogICAgICAgICAgICByZXR1cm4gcGFpci5maXJzdCBhcyBTdHJpbmcgdG8gcGFpci5zZWNvbmQgYXMgU3RyaW5nCiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgZnVuIGNsZWFyUmVzdWx0KHNvdXJjZUtleTogU3RyaW5nKSB7CiAgICAgICAgQ2FjaGVNYW5hZ2VyLmRlbGV0ZShnZXRWZXJpZmljYXRpb25SZXN1bHRLZXkoc291cmNlS2V5KSkKICAgIH0KfQo=
+package io.legado.app.help.source
+
+import io.legado.app.constant.AppLog
+import io.legado.app.data.entities.BaseSource
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.CacheManager
+import io.legado.app.help.IntentData
+import io.legado.app.ui.association.VerificationCodeActivity
+import io.legado.app.ui.browser.WebViewActivity
+import io.legado.app.utils.isMainThread
+import io.legado.app.utils.startActivity
+import splitties.init.appCtx
+import java.util.concurrent.locks.LockSupport
+import kotlin.time.Duration.Companion.minutes
+
+/**
+ * 源验证
+ */
+object SourceVerificationHelp {
+
+    private val waitTime = 1.minutes.inWholeNanoseconds
+
+    private fun getVerificationResultKey(source: BaseSource) =
+        getVerificationResultKey(source.getKey())
+
+    private fun getVerificationResultKey(sourceKey: String) = "${sourceKey}_verificationResult"
+
+    /**
+     * 获取书源验证结果
+     * 图片验证码 防爬 滑动验证码 点击字符 等等
+     */
+    @Synchronized
+    fun getVerificationResult(
+        source: BaseSource?,
+        url: String,
+        title: String,
+        useBrowser: Boolean,
+        refetchAfterSuccess: Boolean = true,
+        html: String? = null
+    ): Pair<String, String> {
+        source
+            ?: throw NoStackTraceException("getVerificationResult parameter source cannot be null")
+        require(url.length < 64 * 1024) { "getVerificationResult parameter url too long" }
+        check(!isMainThread) { "getVerificationResult must be called on a background thread" }
+
+        clearResult(source.getKey())
+
+        if (!useBrowser) {
+            appCtx.startActivity<VerificationCodeActivity> {
+                putExtra("imageUrl", url)
+                putExtra("sourceOrigin", source.getKey())
+                putExtra("sourceName", source.getTag())
+                putExtra("sourceType", source.getSourceType())
+                IntentData.put(getVerificationResultKey(source), Thread.currentThread())
+            }
+        } else {
+            startBrowser(source, url, title, true, refetchAfterSuccess, html)
+        }
+
+        var waitUserInput = false
+        while (getResult(source.getKey()) == null) {
+            if (!waitUserInput && html == null) {
+                AppLog.putDebug("等待返回验证结果...")
+                waitUserInput = true
+            }
+            LockSupport.parkNanos(this, waitTime)
+        }
+        val result = getResult(source.getKey()) ?: throw NoStackTraceException("验证结果为空")
+        clearResult(source.getKey())
+        if (result.second.isEmpty()) throw NoStackTraceException("验证结果为空")
+        return result
+    }
+
+    /**
+     * 启动内置浏览器
+     * @param saveResult 保存网页源代码到数据库
+     */
+    fun startBrowser(
+        source: BaseSource?,
+        url: String,
+        title: String,
+        saveResult: Boolean? = false,
+        refetchAfterSuccess: Boolean? = true,
+        html: String? = null
+    ) {
+        source ?: throw NoStackTraceException("startBrowser parameter source cannot be null")
+        require(url.length < 64 * 1024) { "startBrowser parameter url too long" }
+        appCtx.startActivity<WebViewActivity> {
+            putExtra("title", title)
+            putExtra("url", url)
+            putExtra("sourceOrigin", source.getKey())
+            putExtra("sourceName", source.getTag())
+            putExtra("sourceType", source.getSourceType())
+            putExtra("sourceVerificationEnable", saveResult)
+            putExtra("refetchAfterSuccess", refetchAfterSuccess)
+            putExtra("html", html)
+            IntentData.put(getVerificationResultKey(source), Thread.currentThread())
+        }
+    }
+
+
+    fun checkResult(sourceKey: String) {
+        getResult(sourceKey) ?: setResult(sourceKey, "")
+        val thread = IntentData.get<Thread>(getVerificationResultKey(sourceKey))
+        LockSupport.unpark(thread)
+    }
+
+    fun setResult(sourceKey: String, result: String, url: String = "") {
+        CacheManager.putMemory(getVerificationResultKey(sourceKey), (url to result))
+    }
+
+    fun getResult(sourceKey: String): Pair<String, String>? {
+        val pair = CacheManager.getFromMemory(getVerificationResultKey(sourceKey)) as? Pair<*, *>
+            ?: return null
+        if (pair.first is String && pair.second is  String) {
+            return pair.first as String to pair.second as String
+        }
+        return null
+    }
+
+    fun clearResult(sourceKey: String) {
+        CacheManager.delete(getVerificationResultKey(sourceKey))
+    }
+}

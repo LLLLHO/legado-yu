@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5keW5hbWljbGF5b3V0CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5JbnREZWYKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uU3RyaW5nUmVzCgppbnRlcmZhY2UgVmlld1N3aXRjaGVyIHsKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgU0hPV19DT05URU5UX1ZJRVcgPSAwCiAgICAgICAgY29uc3QgdmFsIFNIT1dfRVJST1JfVklFVyA9IDEKICAgICAgICBjb25zdCB2YWwgU0hPV19FTVBUWV9WSUVXID0gMgogICAgICAgIGNvbnN0IHZhbCBTSE9XX1BST0dSRVNTX1ZJRVcgPSAzCiAgICB9CgogICAgQFJldGVudGlvbihBbm5vdGF0aW9uUmV0ZW50aW9uLlNPVVJDRSkKICAgIEBJbnREZWYoU0hPV19DT05URU5UX1ZJRVcsIFNIT1dfRVJST1JfVklFVywgU0hPV19FTVBUWV9WSUVXLCBTSE9XX1BST0dSRVNTX1ZJRVcpCiAgICBhbm5vdGF0aW9uIGNsYXNzIFZpc2liaWxpdHkKCiAgICBmdW4gc2hvd0Vycm9yVmlldyhtZXNzYWdlOiBDaGFyU2VxdWVuY2UpCgogICAgZnVuIHNob3dFcnJvclZpZXcoQFN0cmluZ1JlcyBtZXNzYWdlSWQ6IEludCkKCiAgICBmdW4gc2hvd0VtcHR5VmlldygpCgogICAgZnVuIHNob3dQcm9ncmVzc1ZpZXcoKQoKICAgIGZ1biBzaG93Q29udGVudFZpZXcoKQoKfQ==
+package io.legado.app.ui.widget.dynamiclayout
+
+import androidx.annotation.IntDef
+import androidx.annotation.StringRes
+
+interface ViewSwitcher {
+
+    companion object {
+        const val SHOW_CONTENT_VIEW = 0
+        const val SHOW_ERROR_VIEW = 1
+        const val SHOW_EMPTY_VIEW = 2
+        const val SHOW_PROGRESS_VIEW = 3
+    }
+
+    @Retention(AnnotationRetention.SOURCE)
+    @IntDef(SHOW_CONTENT_VIEW, SHOW_ERROR_VIEW, SHOW_EMPTY_VIEW, SHOW_PROGRESS_VIEW)
+    annotation class Visibility
+
+    fun showErrorView(message: CharSequence)
+
+    fun showErrorView(@StringRes messageId: Int)
+
+    fun showEmptyView()
+
+    fun showProgressView()
+
+    fun showContentView()
+
+}

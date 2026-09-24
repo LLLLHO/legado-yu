@@ -1,1 +1,74 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRBcnJheUVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlJ1bGUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBvcmcuanVuaXQucnVsZXMuVGVtcG9yYXJ5Rm9sZGVyCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEudXRpbC56aXAuWmlwRW50cnkKaW1wb3J0IGphdmEudXRpbC56aXAuWmlwT3V0cHV0U3RyZWFtCgpjbGFzcyBaaXBFcHViQXJjaGl2ZVRlc3QgewoKICAgIEBnZXQ6UnVsZQogICAgdmFsIHRlbXBvcmFyeUZvbGRlciA9IFRlbXBvcmFyeUZvbGRlcigpCgogICAgQFRlc3QKICAgIGZ1biBgcmVzb3VyY2UgbG9va3VwIGZhbGxzIGJhY2sgdG8gYXJjaGl2ZSBwYXRoIGNhc2UgaW5zZW5zaXRpdmVseWAoKSB7CiAgICAgICAgdmFsIGVudHJpZXMgPSBsaW5rZWRNYXBPZigKICAgICAgICAgICAgIk9FQlBTL1RleHQvQ2hhcHRlci5YSFRNTCIgdG8gImNoYXB0ZXIiLnRvQnl0ZUFycmF5KCksCiAgICAgICAgICAgICJPRUJQUy9TdHlsZXMvQm9vay5DU1MiIHRvICJjc3MiLnRvQnl0ZUFycmF5KCksCiAgICAgICAgICAgICJPRUJQUy9JbWFnZXMvQ292ZXIuUE5HIiB0byBieXRlQXJyYXlPZigxLCAyLCAzKSwKICAgICAgICAgICAgIk9FQlBTL0ZvbnRzL1JlYWRlci5XT0ZGMiIgdG8gYnl0ZUFycmF5T2YoNCwgNSwgNiwgNykKICAgICAgICApCiAgICAgICAgdmFsIGFyY2hpdmUgPSBaaXBFcHViQXJjaGl2ZShjcmVhdGVBcmNoaXZlKGVudHJpZXMpKQoKICAgICAgICBhcmNoaXZlLnVzZSB7CiAgICAgICAgICAgIGFzc2VydFRydWUoaXQuZXhpc3RzKCJvZWJwcy90ZXh0L2NoYXB0ZXIueGh0bWwiKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCJjaGFwdGVyIiwgaXQucmVhZFRleHQoIm9lYnBzL3RleHQvY2hhcHRlci54aHRtbCIpKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoImNzcyIsIGl0LnJlYWRUZXh0KCJPRUJQUy9zdHlsZXMvYm9vay5jc3MiKSkKICAgICAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMoYnl0ZUFycmF5T2YoMSwgMiwgMyksIGl0LnJlYWRCeXRlcygib2VicHMvaW1hZ2VzL2NvdmVyLnBuZyIpKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoNEwsIGl0LmVudHJ5U2l6ZSgib2VicHMvZm9udHMvcmVhZGVyLndvZmYyIikpCiAgICAgICAgICAgIGFzc2VydEFycmF5RXF1YWxzKAogICAgICAgICAgICAgICAgYnl0ZUFycmF5T2YoNCwgNSwgNiwgNyksCiAgICAgICAgICAgICAgICBpdC5vcGVuU3RyZWFtKCJvZWJwcy9mb250cy9yZWFkZXIud29mZjIiKS51c2UgeyBzdHJlYW0gLT4gc3RyZWFtLnJlYWRCeXRlcygpIH0KICAgICAgICAgICAgKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoIk9FQlBTL0ltYWdlcy9Db3Zlci5QTkciLCBpdC5jYW5vbmljYWxQYXRoKCJvZWJwcy9pbWFnZXMvY292ZXIucG5nIikpCiAgICAgICAgICAgIGFzc2VydEZhbHNlKGl0LmV4aXN0cygiT0VCUFMvSW1hZ2VzL21pc3NpbmcucG5nIikpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGV4YWN0IHBhdGggd2lucyB3aGVuIGFyY2hpdmUgY29udGFpbnMgY2FzZSB2YXJpYW50c2AoKSB7CiAgICAgICAgdmFsIGFyY2hpdmUgPSBaaXBFcHViQXJjaGl2ZSgKICAgICAgICAgICAgY3JlYXRlQXJjaGl2ZSgKICAgICAgICAgICAgICAgIGxpbmtlZE1hcE9mKAogICAgICAgICAgICAgICAgICAgICJPRUJQUy9JbWFnZXMvQ292ZXIucG5nIiB0byAidXBwZXIiLnRvQnl0ZUFycmF5KCksCiAgICAgICAgICAgICAgICAgICAgIk9FQlBTL2ltYWdlcy9jb3Zlci5wbmciIHRvICJsb3dlciIudG9CeXRlQXJyYXkoKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgKQoKICAgICAgICBhcmNoaXZlLnVzZSB7CiAgICAgICAgICAgIGFzc2VydEVxdWFscygidXBwZXIiLCBpdC5yZWFkVGV4dCgiT0VCUFMvSW1hZ2VzL0NvdmVyLnBuZyIpKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoImxvd2VyIiwgaXQucmVhZFRleHQoIk9FQlBTL2ltYWdlcy9jb3Zlci5wbmciKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCJPRUJQUy9JbWFnZXMvQ292ZXIucG5nIiwgaXQuY2Fub25pY2FsUGF0aCgiT0VCUFMvSW1hZ2VzL0NvdmVyLnBuZyIpKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoIk9FQlBTL2ltYWdlcy9jb3Zlci5wbmciLCBpdC5jYW5vbmljYWxQYXRoKCJPRUJQUy9pbWFnZXMvY292ZXIucG5nIikpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNyZWF0ZUFyY2hpdmUoZW50cmllczogTWFwPFN0cmluZywgQnl0ZUFycmF5Pik6IEZpbGUgewogICAgICAgIHJldHVybiB0ZW1wb3JhcnlGb2xkZXIubmV3RmlsZSgiZml4dHVyZS0ke1N5c3RlbS5uYW5vVGltZSgpfS5lcHViIikuYWxzbyB7IGZpbGUgLT4KICAgICAgICAgICAgWmlwT3V0cHV0U3RyZWFtKGZpbGUub3V0cHV0U3RyZWFtKCkpLnVzZSB7IG91dHB1dCAtPgogICAgICAgICAgICAgICAgZW50cmllcy5mb3JFYWNoIHsgKG5hbWUsIGJ5dGVzKSAtPgogICAgICAgICAgICAgICAgICAgIG91dHB1dC5wdXROZXh0RW50cnkoWmlwRW50cnkobmFtZSkpCiAgICAgICAgICAgICAgICAgICAgb3V0cHV0LndyaXRlKGJ5dGVzKQogICAgICAgICAgICAgICAgICAgIG91dHB1dC5jbG9zZUVudHJ5KCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.archive
+
+import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.io.File
+import java.util.zip.ZipEntry
+import java.util.zip.ZipOutputStream
+
+class ZipEpubArchiveTest {
+
+    @get:Rule
+    val temporaryFolder = TemporaryFolder()
+
+    @Test
+    fun `resource lookup falls back to archive path case insensitively`() {
+        val entries = linkedMapOf(
+            "OEBPS/Text/Chapter.XHTML" to "chapter".toByteArray(),
+            "OEBPS/Styles/Book.CSS" to "css".toByteArray(),
+            "OEBPS/Images/Cover.PNG" to byteArrayOf(1, 2, 3),
+            "OEBPS/Fonts/Reader.WOFF2" to byteArrayOf(4, 5, 6, 7)
+        )
+        val archive = ZipEpubArchive(createArchive(entries))
+
+        archive.use {
+            assertTrue(it.exists("oebps/text/chapter.xhtml"))
+            assertEquals("chapter", it.readText("oebps/text/chapter.xhtml"))
+            assertEquals("css", it.readText("OEBPS/styles/book.css"))
+            assertArrayEquals(byteArrayOf(1, 2, 3), it.readBytes("oebps/images/cover.png"))
+            assertEquals(4L, it.entrySize("oebps/fonts/reader.woff2"))
+            assertArrayEquals(
+                byteArrayOf(4, 5, 6, 7),
+                it.openStream("oebps/fonts/reader.woff2").use { stream -> stream.readBytes() }
+            )
+            assertEquals("OEBPS/Images/Cover.PNG", it.canonicalPath("oebps/images/cover.png"))
+            assertFalse(it.exists("OEBPS/Images/missing.png"))
+        }
+    }
+
+    @Test
+    fun `exact path wins when archive contains case variants`() {
+        val archive = ZipEpubArchive(
+            createArchive(
+                linkedMapOf(
+                    "OEBPS/Images/Cover.png" to "upper".toByteArray(),
+                    "OEBPS/images/cover.png" to "lower".toByteArray()
+                )
+            )
+        )
+
+        archive.use {
+            assertEquals("upper", it.readText("OEBPS/Images/Cover.png"))
+            assertEquals("lower", it.readText("OEBPS/images/cover.png"))
+            assertEquals("OEBPS/Images/Cover.png", it.canonicalPath("OEBPS/Images/Cover.png"))
+            assertEquals("OEBPS/images/cover.png", it.canonicalPath("OEBPS/images/cover.png"))
+        }
+    }
+
+    private fun createArchive(entries: Map<String, ByteArray>): File {
+        return temporaryFolder.newFile("fixture-${System.nanoTime()}.epub").also { file ->
+            ZipOutputStream(file.outputStream()).use { output ->
+                entries.forEach { (name, bytes) ->
+                    output.putNextEntry(ZipEntry(name))
+                    output.write(bytes)
+                    output.closeEntry()
+                }
+            }
+        }
+    }
+}

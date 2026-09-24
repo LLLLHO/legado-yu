@@ -1,1 +1,132 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5zb3VyY2UuZWRpdAoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQudGV4dC5FZGl0YWJsZQppbXBvcnQgYW5kcm9pZC50ZXh0LlRleHRXYXRjaGVyCmltcG9ydCBhbmRyb2lkLnZpZXcuTGF5b3V0SW5mbGF0ZXIKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkeC5yZWN5Y2xlcnZpZXcud2lkZ2V0LlJlY3ljbGVyVmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkl0ZW1Tb3VyY2VFZGl0QmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5JdGVtU291cmNlRWRpdENoZWNrQm94QmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvZGUuYWRkSnNQYXR0ZXJuCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb2RlLmFkZEpzb25QYXR0ZXJuCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb2RlLmFkZExlZ2Fkb1BhdHRlcm4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnRleHQuRWRpdEVudGl0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc1RydWUKCmNsYXNzIFJzc1NvdXJjZUVkaXRBZGFwdGVyIDogUmVjeWNsZXJWaWV3LkFkYXB0ZXI8UmVjeWNsZXJWaWV3LlZpZXdIb2xkZXI+KCkgewoKICAgIHZhbCBlZGl0RW50aXR5TWF4TGluZSA9IEFwcENvbmZpZy5zb3VyY2VFZGl0TWF4TGluZQoKICAgIHZhciBlZGl0RW50aXRpZXM6IEFycmF5TGlzdDxFZGl0RW50aXR5PiA9IEFycmF5TGlzdCgpCiAgICAgICAgQFN1cHByZXNzTGludCgiTm90aWZ5RGF0YVNldENoYW5nZWQiKQogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICBmaWVsZCA9IHZhbHVlCiAgICAgICAgICAgIG5vdGlmeURhdGFTZXRDaGFuZ2VkKCkKICAgICAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldEl0ZW1WaWV3VHlwZShwb3NpdGlvbjogSW50KTogSW50IHsKICAgICAgICB2YWwgaXRlbSA9IGVkaXRFbnRpdGllc1twb3NpdGlvbl0KICAgICAgICByZXR1cm4gaXRlbS52aWV3VHlwZQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZVZpZXdIb2xkZXIocGFyZW50OiBWaWV3R3JvdXAsIHZpZXdUeXBlOiBJbnQpOiBSZWN5Y2xlclZpZXcuVmlld0hvbGRlciB7CiAgICAgICAgcmV0dXJuIHdoZW4gKHZpZXdUeXBlKSB7CiAgICAgICAgICAgIEVkaXRFbnRpdHkuVmlld1R5cGUuY2hlY2tCb3ggLT4gewogICAgICAgICAgICAgICAgdmFsIGJpbmRpbmcgPSBJdGVtU291cmNlRWRpdENoZWNrQm94QmluZGluZwogICAgICAgICAgICAgICAgICAgIC5pbmZsYXRlKExheW91dEluZmxhdGVyLmZyb20ocGFyZW50LmNvbnRleHQpLCBwYXJlbnQsIGZhbHNlKQogICAgICAgICAgICAgICAgQ2hlY2tCb3hWaWV3SG9sZGVyKGJpbmRpbmcpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgdmFsIGJpbmRpbmcgPSBJdGVtU291cmNlRWRpdEJpbmRpbmcKICAgICAgICAgICAgICAgICAgICAuaW5mbGF0ZShMYXlvdXRJbmZsYXRlci5mcm9tKHBhcmVudC5jb250ZXh0KSwgcGFyZW50LCBmYWxzZSkKICAgICAgICAgICAgICAgIGJpbmRpbmcuZWRpdFRleHQuYWRkTGVnYWRvUGF0dGVybigpCiAgICAgICAgICAgICAgICBiaW5kaW5nLmVkaXRUZXh0LmFkZEpzb25QYXR0ZXJuKCkKICAgICAgICAgICAgICAgIGJpbmRpbmcuZWRpdFRleHQuYWRkSnNQYXR0ZXJuKCkKICAgICAgICAgICAgICAgIEVkaXRUZXh0Vmlld0hvbGRlcihiaW5kaW5nKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkJpbmRWaWV3SG9sZGVyKGhvbGRlcjogUmVjeWNsZXJWaWV3LlZpZXdIb2xkZXIsIHBvc2l0aW9uOiBJbnQpIHsKICAgICAgICB3aGVuIChob2xkZXIpIHsKICAgICAgICAgICAgaXMgQ2hlY2tCb3hWaWV3SG9sZGVyIC0+IGhvbGRlci5iaW5kKGVkaXRFbnRpdGllc1twb3NpdGlvbl0pCiAgICAgICAgICAgIGlzIEVkaXRUZXh0Vmlld0hvbGRlciAtPiBob2xkZXIuYmluZChlZGl0RW50aXRpZXNbcG9zaXRpb25dKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0SXRlbUNvdW50KCk6IEludCB7CiAgICAgICAgcmV0dXJuIGVkaXRFbnRpdGllcy5zaXplCiAgICB9CgogICAgaW5uZXIgY2xhc3MgRWRpdFRleHRWaWV3SG9sZGVyKHZhbCBiaW5kaW5nOiBJdGVtU291cmNlRWRpdEJpbmRpbmcpIDoKICAgICAgICBSZWN5Y2xlclZpZXcuVmlld0hvbGRlcihiaW5kaW5nLnJvb3QpIHsKCiAgICAgICAgZnVuIGJpbmQoZWRpdEVudGl0eTogRWRpdEVudGl0eSkgPSBiaW5kaW5nLnJ1biB7CiAgICAgICAgICAgIGVkaXRUZXh0Lm1heExpbmVzID0gZWRpdEVudGl0eU1heExpbmUKICAgICAgICAgICAgaWYgKGVkaXRUZXh0LmdldFRhZyhSLmlkLnRhZzEpID09IG51bGwpIHsKICAgICAgICAgICAgICAgIHZhbCBsaXN0ZW5lciA9IG9iamVjdCA6IFZpZXcuT25BdHRhY2hTdGF0ZUNoYW5nZUxpc3RlbmVyIHsKICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25WaWV3QXR0YWNoZWRUb1dpbmRvdyh2OiBWaWV3KSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGVkaXRUZXh0LmlzQ3Vyc29yVmlzaWJsZSA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgIGVkaXRUZXh0LmlzQ3Vyc29yVmlzaWJsZSA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgZWRpdFRleHQuaXNGb2N1c2FibGUgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgIGVkaXRUZXh0LmlzRm9jdXNhYmxlSW5Ub3VjaE1vZGUgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25WaWV3RGV0YWNoZWRGcm9tV2luZG93KHY6IFZpZXcpIHsKCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZWRpdFRleHQuYWRkT25BdHRhY2hTdGF0ZUNoYW5nZUxpc3RlbmVyKGxpc3RlbmVyKQogICAgICAgICAgICAgICAgZWRpdFRleHQuc2V0VGFnKFIuaWQudGFnMSwgbGlzdGVuZXIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWRpdFRleHQuZ2V0VGFnKFIuaWQudGFnMik/LmxldCB7CiAgICAgICAgICAgICAgICBpZiAoaXQgaXMgVGV4dFdhdGNoZXIpIHsKICAgICAgICAgICAgICAgICAgICBlZGl0VGV4dC5yZW1vdmVUZXh0Q2hhbmdlZExpc3RlbmVyKGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGVkaXRUZXh0LnNldFRleHQoZWRpdEVudGl0eS52YWx1ZSkKICAgICAgICAgICAgdGV4dElucHV0TGF5b3V0LmhpbnQgPSBlZGl0RW50aXR5LmhpbnQKICAgICAgICAgICAgdmFsIHRleHRXYXRjaGVyID0gb2JqZWN0IDogVGV4dFdhdGNoZXIgewogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGJlZm9yZVRleHRDaGFuZ2VkKAogICAgICAgICAgICAgICAgICAgIHM6IENoYXJTZXF1ZW5jZSwKICAgICAgICAgICAgICAgICAgICBzdGFydDogSW50LAogICAgICAgICAgICAgICAgICAgIGNvdW50OiBJbnQsCiAgICAgICAgICAgICAgICAgICAgYWZ0ZXI6IEludAogICAgICAgICAgICAgICAgKSB7CgogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblRleHRDaGFuZ2VkKHM6IENoYXJTZXF1ZW5jZSwgc3RhcnQ6IEludCwgYmVmb3JlOiBJbnQsIGNvdW50OiBJbnQpIHsKCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGFmdGVyVGV4dENoYW5nZWQoczogRWRpdGFibGU/KSB7CiAgICAgICAgICAgICAgICAgICAgZWRpdEVudGl0eS52YWx1ZSA9IChzPy50b1N0cmluZygpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGVkaXRUZXh0LmFkZFRleHRDaGFuZ2VkTGlzdGVuZXIodGV4dFdhdGNoZXIpCiAgICAgICAgICAgIGVkaXRUZXh0LnNldFRhZyhSLmlkLnRhZzIsIHRleHRXYXRjaGVyKQogICAgICAgICAgICBlZGl0VGV4dC5jbGVhckZvY3VzKCkKICAgICAgICB9CiAgICB9CgogICAgY2xhc3MgQ2hlY2tCb3hWaWV3SG9sZGVyKHZhbCBiaW5kaW5nOiBJdGVtU291cmNlRWRpdENoZWNrQm94QmluZGluZykgOgogICAgICAgIFJlY3ljbGVyVmlldy5WaWV3SG9sZGVyKGJpbmRpbmcucm9vdCkgewoKICAgICAgICBmdW4gYmluZChlZGl0RW50aXR5OiBFZGl0RW50aXR5KSA9IGJpbmRpbmcucnVuIHsKICAgICAgICAgICAgY2hlY2tCb3gudGV4dCA9IGVkaXRFbnRpdHkuaGludAogICAgICAgICAgICBjaGVja0JveC5pc0NoZWNrZWQgPSBlZGl0RW50aXR5LnZhbHVlLmlzVHJ1ZSgpCiAgICAgICAgICAgIGNoZWNrQm94LnNldE9uVXNlckNoZWNrZWRDaGFuZ2VMaXN0ZW5lciB7IGlzQ2hlY2tlZCAtPgogICAgICAgICAgICAgICAgZWRpdEVudGl0eS52YWx1ZSA9IGlzQ2hlY2tlZC50b1N0cmluZygpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgfQoKCn0=
+package io.legado.app.ui.rss.source.edit
+
+import android.annotation.SuppressLint
+import android.text.Editable
+import android.text.TextWatcher
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.recyclerview.widget.RecyclerView
+import io.legado.app.R
+import io.legado.app.databinding.ItemSourceEditBinding
+import io.legado.app.databinding.ItemSourceEditCheckBoxBinding
+import io.legado.app.help.config.AppConfig
+import io.legado.app.ui.widget.code.addJsPattern
+import io.legado.app.ui.widget.code.addJsonPattern
+import io.legado.app.ui.widget.code.addLegadoPattern
+import io.legado.app.ui.widget.text.EditEntity
+import io.legado.app.utils.isTrue
+
+class RssSourceEditAdapter : RecyclerView.Adapter<RecyclerView.ViewHolder>() {
+
+    val editEntityMaxLine = AppConfig.sourceEditMaxLine
+
+    var editEntities: ArrayList<EditEntity> = ArrayList()
+        @SuppressLint("NotifyDataSetChanged")
+        set(value) {
+            field = value
+            notifyDataSetChanged()
+        }
+
+    override fun getItemViewType(position: Int): Int {
+        val item = editEntities[position]
+        return item.viewType
+    }
+
+    override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): RecyclerView.ViewHolder {
+        return when (viewType) {
+            EditEntity.ViewType.checkBox -> {
+                val binding = ItemSourceEditCheckBoxBinding
+                    .inflate(LayoutInflater.from(parent.context), parent, false)
+                CheckBoxViewHolder(binding)
+            }
+
+            else -> {
+                val binding = ItemSourceEditBinding
+                    .inflate(LayoutInflater.from(parent.context), parent, false)
+                binding.editText.addLegadoPattern()
+                binding.editText.addJsonPattern()
+                binding.editText.addJsPattern()
+                EditTextViewHolder(binding)
+            }
+        }
+    }
+
+    override fun onBindViewHolder(holder: RecyclerView.ViewHolder, position: Int) {
+        when (holder) {
+            is CheckBoxViewHolder -> holder.bind(editEntities[position])
+            is EditTextViewHolder -> holder.bind(editEntities[position])
+        }
+    }
+
+    override fun getItemCount(): Int {
+        return editEntities.size
+    }
+
+    inner class EditTextViewHolder(val binding: ItemSourceEditBinding) :
+        RecyclerView.ViewHolder(binding.root) {
+
+        fun bind(editEntity: EditEntity) = binding.run {
+            editText.maxLines = editEntityMaxLine
+            if (editText.getTag(R.id.tag1) == null) {
+                val listener = object : View.OnAttachStateChangeListener {
+                    override fun onViewAttachedToWindow(v: View) {
+                        editText.isCursorVisible = false
+                        editText.isCursorVisible = true
+                        editText.isFocusable = true
+                        editText.isFocusableInTouchMode = true
+                    }
+
+                    override fun onViewDetachedFromWindow(v: View) {
+
+                    }
+                }
+                editText.addOnAttachStateChangeListener(listener)
+                editText.setTag(R.id.tag1, listener)
+            }
+            editText.getTag(R.id.tag2)?.let {
+                if (it is TextWatcher) {
+                    editText.removeTextChangedListener(it)
+                }
+            }
+            editText.setText(editEntity.value)
+            textInputLayout.hint = editEntity.hint
+            val textWatcher = object : TextWatcher {
+                override fun beforeTextChanged(
+                    s: CharSequence,
+                    start: Int,
+                    count: Int,
+                    after: Int
+                ) {
+
+                }
+
+                override fun onTextChanged(s: CharSequence, start: Int, before: Int, count: Int) {
+
+                }
+
+                override fun afterTextChanged(s: Editable?) {
+                    editEntity.value = (s?.toString())
+                }
+            }
+            editText.addTextChangedListener(textWatcher)
+            editText.setTag(R.id.tag2, textWatcher)
+            editText.clearFocus()
+        }
+    }
+
+    class CheckBoxViewHolder(val binding: ItemSourceEditCheckBoxBinding) :
+        RecyclerView.ViewHolder(binding.root) {
+
+        fun bind(editEntity: EditEntity) = binding.run {
+            checkBox.text = editEntity.hint
+            checkBox.isChecked = editEntity.value.isTrue()
+            checkBox.setOnUserCheckedChangeListener { isChecked ->
+                editEntity.value = isChecked.toString()
+            }
+        }
+
+    }
+
+
+}

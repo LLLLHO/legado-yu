@@ -1,1 +1,166 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMuRG5zU2NvcGUKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5Qcmlvcml0eQppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLmxvYWQuRGF0YVNvdXJjZQppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLmxvYWQuSHR0cEV4Y2VwdGlvbgppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLmxvYWQuT3B0aW9ucwppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLmxvYWQuZGF0YS5EYXRhRmV0Y2hlcgppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLmxvYWQubW9kZWwuR2xpZGVVcmwKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS51dGlsLkNvbnRlbnRMZW5ndGhJbnB1dFN0cmVhbQppbXBvcnQgY29tLnNjcmlwdC5yaGluby5ydW5TY3JpcHRXaXRoQ29udGV4dAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJhc2VTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLk5vU3RhY2tUcmFjZUV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvcm91dGluZS5Db3JvdXRpbmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmFkZEhlYWRlcnMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmltYWdlSHR0cENsaWVudCBhcyBva0h0dHBDbGllbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLm9rSHR0cENsaWVudE1hbmdhCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuc291cmNlLlNvdXJjZUhlbHAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUmVhZE1hbmdhCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVVcmwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuSW1hZ2VVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc1dpZmlDb25uZWN0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycy5JTwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLlN1cGVydmlzb3JKb2IKaW1wb3J0IG9raHR0cDMuQ2FsbAppbXBvcnQgb2todHRwMy5SZXF1ZXN0CmltcG9ydCBva2h0dHAzLlJlc3BvbnNlCmltcG9ydCBva2h0dHAzLlJlc3BvbnNlQm9keQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheUlucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtCgoKY2xhc3MgT2tIdHRwU3RyZWFtRmV0Y2hlcigKICAgIHByaXZhdGUgdmFsIHVybDogR2xpZGVVcmwsCiAgICBwcml2YXRlIHZhbCBvcHRpb25zOiBPcHRpb25zLAopIDoKICAgIERhdGFGZXRjaGVyPElucHV0U3RyZWFtPiwgb2todHRwMy5DYWxsYmFjayB7CiAgICBwcml2YXRlIHZhciBzdHJlYW06IElucHV0U3RyZWFtPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHJlc3BvbnNlQm9keTogUmVzcG9uc2VCb2R5PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGNhbGxiYWNrOiBEYXRhRmV0Y2hlci5EYXRhQ2FsbGJhY2s8aW4gSW5wdXRTdHJlYW0+PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHNvdXJjZTogQmFzZVNvdXJjZT8gPSBudWxsCiAgICBwcml2YXRlIHZhbCBtYW5nYSA9IG9wdGlvbnMuZ2V0KE9rSHR0cE1vZGVsTG9hZGVyLm1hbmdhT3B0aW9uKSA9PSB0cnVlCiAgICBwcml2YXRlIHZhbCBjb3JvdXRpbmVDb250ZXh0ID0gU3VwZXJ2aXNvckpvYigpCiAgICBwcml2YXRlIHZhbCBjb3JvdXRpbmVTY29wZSA9IENvcm91dGluZVNjb3BlKGNvcm91dGluZUNvbnRleHQpCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBhbmFseXplZFVybDogR2xpZGVVcmwKCiAgICBAVm9sYXRpbGUKICAgIHByaXZhdGUgdmFyIGNhbGw6IENhbGw/ID0gbnVsbAoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgdmFsIGZhaWxVcmwgPSBoYXNoU2V0T2Y8U3RyaW5nPigpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGxvYWREYXRhKHByaW9yaXR5OiBQcmlvcml0eSwgY2FsbGJhY2s6IERhdGFGZXRjaGVyLkRhdGFDYWxsYmFjazxpbiBJbnB1dFN0cmVhbT4pIHsKICAgICAgICBpZiAoZmFpbFVybC5jb250YWlucyh1cmwudG9TdHJpbmdVcmwoKSkpIHsKICAgICAgICAgICAgY2FsbGJhY2sub25Mb2FkRmFpbGVkKE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi6Lez6L+H5Yqg6L295aSx6LSl55qE5Zu+54mHIikpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgbG9hZE9ubHlXaWZpID0gb3B0aW9ucy5nZXQoT2tIdHRwTW9kZWxMb2FkZXIubG9hZE9ubHlXaWZpT3B0aW9uKSA/OiBmYWxzZQogICAgICAgIGlmIChsb2FkT25seVdpZmkgJiYgIWFwcEN0eC5pc1dpZmlDb25uZWN0KSB7CiAgICAgICAgICAgIGNhbGxiYWNrLm9uTG9hZEZhaWxlZChOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuWPquWcqHdpZmnliqDovb3lm77niYciKSkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQoKICAgICAgICBvcHRpb25zLmdldChPa0h0dHBNb2RlbExvYWRlci5zb3VyY2VPcmlnaW5PcHRpb24pPy5sZXQgeyBzb3VyY2VVcmwgLT4KICAgICAgICAgICAgc291cmNlID0gU291cmNlSGVscC5nZXRTb3VyY2Uoc291cmNlVXJsKQogICAgICAgIH0KCiAgICAgICAgYW5hbHl6ZWRVcmwgPSBBbmFseXplVXJsKAogICAgICAgICAgICB1cmwudG9TdHJpbmcoKSwKICAgICAgICAgICAgZG5zU2NvcGUgPSBEbnNTY29wZS5JTUFHRSwKICAgICAgICAgICAgc291cmNlID0gc291cmNlLAogICAgICAgICAgICBjb3JvdXRpbmVDb250ZXh0ID0gY29yb3V0aW5lQ29udGV4dAogICAgICAgICkuZ2V0R2xpZGVVcmwoKQoKICAgICAgICB2YWwgcmVxdWVzdEJ1aWxkZXIgPSBSZXF1ZXN0LkJ1aWxkZXIoKS51cmwoYW5hbHl6ZWRVcmwudG9TdHJpbmdVcmwoKSkKICAgICAgICByZXF1ZXN0QnVpbGRlci5hZGRIZWFkZXJzKGFuYWx5emVkVXJsLmhlYWRlcnMpCiAgICAgICAgdmFsIHJlcXVlc3Q6IFJlcXVlc3QgPSByZXF1ZXN0QnVpbGRlci5idWlsZCgpCiAgICAgICAgdGhpcy5jYWxsYmFjayA9IGNhbGxiYWNrCiAgICAgICAgY2FsbCA9IGlmIChtYW5nYSkgewogICAgICAgICAgICBva0h0dHBDbGllbnRNYW5nYS5uZXdDYWxsKHJlcXVlc3QpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgb2tIdHRwQ2xpZW50Lm5ld0NhbGwocmVxdWVzdCkKICAgICAgICB9CiAgICAgICAgY2FsbD8uZW5xdWV1ZSh0aGlzKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBjbGVhbnVwKCkgewogICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHN0cmVhbT8uY2xvc2UoKQogICAgICAgIH0KICAgICAgICByZXNwb25zZUJvZHk/LmNsb3NlKCkKICAgICAgICBjb3JvdXRpbmVDb250ZXh0LmNhbmNlbCgpCiAgICAgICAgY2FsbGJhY2sgPSBudWxsCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGNhbmNlbCgpIHsKICAgICAgICBjYWxsPy5jYW5jZWwoKQogICAgICAgIGNvcm91dGluZUNvbnRleHQuY2FuY2VsKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0RGF0YUNsYXNzKCk6IENsYXNzPElucHV0U3RyZWFtPiB7CiAgICAgICAgcmV0dXJuIElucHV0U3RyZWFtOjpjbGFzcy5qYXZhCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldERhdGFTb3VyY2UoKTogRGF0YVNvdXJjZSB7CiAgICAgICAgcmV0dXJuIERhdGFTb3VyY2UuUkVNT1RFCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRmFpbHVyZShjYWxsOiBDYWxsLCBlOiBJT0V4Y2VwdGlvbikgewogICAgICAgIGNhbGxiYWNrPy5vbkxvYWRGYWlsZWQoZSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25SZXNwb25zZShjYWxsOiBDYWxsLCByZXNwb25zZTogUmVzcG9uc2UpIHsKICAgICAgICByZXNwb25zZUJvZHkgPSByZXNwb25zZS5ib2R5CiAgICAgICAgaWYgKCFyZXNwb25zZS5pc1N1Y2Nlc3NmdWwpIHsKICAgICAgICAgICAgaWYgKCFtYW5nYSkgewogICAgICAgICAgICAgICAgZmFpbFVybC5hZGQodXJsLnRvU3RyaW5nVXJsKCkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgY2FsbGJhY2s/Lm9uTG9hZEZhaWxlZChIdHRwRXhjZXB0aW9uKHJlc3BvbnNlLm1lc3NhZ2UsIHJlc3BvbnNlLmNvZGUpKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgaWYgKEltYWdlVXRpbHMuc2tpcERlY29kZShzb3VyY2UsICFtYW5nYSkpIHsKICAgICAgICAgICAgb25TdHJlYW1SZWFkeShyZXNwb25zZUJvZHkhIS5ieXRlU3RyZWFtKCkpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBDb3JvdXRpbmUuYXN5bmMoY29yb3V0aW5lU2NvcGUsIGV4ZWN1dGVDb250ZXh0ID0gSU8pIHsKICAgICAgICAgICAgdmFsIGRlY29kZVJlc3VsdCA9IHJ1blNjcmlwdFdpdGhDb250ZXh0KGNvcm91dGluZUNvbnRleHQpIHsKICAgICAgICAgICAgICAgIGlmIChtYW5nYSkgewogICAgICAgICAgICAgICAgICAgIEltYWdlVXRpbHMuZGVjb2RlKAogICAgICAgICAgICAgICAgICAgICAgICB1cmwudG9TdHJpbmcoKSwKICAgICAgICAgICAgICAgICAgICAgICAgcmVzcG9uc2VCb2R5ISEuYnl0ZXMoKSwKICAgICAgICAgICAgICAgICAgICAgICAgaXNDb3ZlciA9IGZhbHNlLAogICAgICAgICAgICAgICAgICAgICAgICBzb3VyY2UsCiAgICAgICAgICAgICAgICAgICAgICAgIFJlYWRNYW5nYS5ib29rCiAgICAgICAgICAgICAgICAgICAgKT8uaW5wdXRTdHJlYW0oKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBJbWFnZVV0aWxzLmRlY29kZSgKICAgICAgICAgICAgICAgICAgICAgICAgYW5hbHl6ZWRVcmwudG9TdHJpbmdVcmwoKSwgcmVzcG9uc2VCb2R5ISEuYnl0ZVN0cmVhbSgpLAogICAgICAgICAgICAgICAgICAgICAgICBpc0NvdmVyID0gdHJ1ZSwgc291cmNlCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIG9uU3RyZWFtUmVhZHkoZGVjb2RlUmVzdWx0KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBvblN0cmVhbVJlYWR5KGlucHV0U3RyZWFtOiBJbnB1dFN0cmVhbT8pIHsKICAgICAgICBpZiAoaW5wdXRTdHJlYW0gPT0gbnVsbCkgewogICAgICAgICAgICBpZiAoIW1hbmdhKSB7CiAgICAgICAgICAgICAgICBmYWlsVXJsLmFkZCh1cmwudG9TdHJpbmdVcmwoKSkKICAgICAgICAgICAgfQogICAgICAgICAgICBjYWxsYmFjaz8ub25Mb2FkRmFpbGVkKE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi5bCB6Z2i5LqM5qyh6Kej5a+G5aSx6LSlIikpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIGNvbnRlbnRMZW5ndGg6IExvbmcgPQogICAgICAgICAgICAgICAgaWYgKGlucHV0U3RyZWFtIGlzIEJ5dGVBcnJheUlucHV0U3RyZWFtKSBpbnB1dFN0cmVhbS5hdmFpbGFibGUoKS50b0xvbmcoKQogICAgICAgICAgICAgICAgZWxzZSByZXNwb25zZUJvZHkhIS5jb250ZW50TGVuZ3RoKCkKICAgICAgICAgICAgc3RyZWFtID0gQ29udGVudExlbmd0aElucHV0U3RyZWFtLm9idGFpbihpbnB1dFN0cmVhbSwgY29udGVudExlbmd0aCkKICAgICAgICAgICAgY2FsbGJhY2s/Lm9uRGF0YVJlYWR5KHN0cmVhbSkKICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.help.glide
+
+import io.legado.app.help.http.dns.DnsScope
+import com.bumptech.glide.Priority
+import com.bumptech.glide.load.DataSource
+import com.bumptech.glide.load.HttpException
+import com.bumptech.glide.load.Options
+import com.bumptech.glide.load.data.DataFetcher
+import com.bumptech.glide.load.model.GlideUrl
+import com.bumptech.glide.util.ContentLengthInputStream
+import com.script.rhino.runScriptWithContext
+import io.legado.app.data.entities.BaseSource
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.help.http.addHeaders
+import io.legado.app.help.http.imageHttpClient as okHttpClient
+import io.legado.app.help.http.okHttpClientManga
+import io.legado.app.help.source.SourceHelp
+import io.legado.app.model.ReadManga
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import io.legado.app.utils.ImageUtils
+import io.legado.app.utils.isWifiConnect
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.SupervisorJob
+import okhttp3.Call
+import okhttp3.Request
+import okhttp3.Response
+import okhttp3.ResponseBody
+import splitties.init.appCtx
+import java.io.ByteArrayInputStream
+import java.io.IOException
+import java.io.InputStream
+
+
+class OkHttpStreamFetcher(
+    private val url: GlideUrl,
+    private val options: Options,
+) :
+    DataFetcher<InputStream>, okhttp3.Callback {
+    private var stream: InputStream? = null
+    private var responseBody: ResponseBody? = null
+    private var callback: DataFetcher.DataCallback<in InputStream>? = null
+    private var source: BaseSource? = null
+    private val manga = options.get(OkHttpModelLoader.mangaOption) == true
+    private val coroutineContext = SupervisorJob()
+    private val coroutineScope = CoroutineScope(coroutineContext)
+    private lateinit var analyzedUrl: GlideUrl
+
+    @Volatile
+    private var call: Call? = null
+
+    companion object {
+        private val failUrl = hashSetOf<String>()
+    }
+
+    override fun loadData(priority: Priority, callback: DataFetcher.DataCallback<in InputStream>) {
+        if (failUrl.contains(url.toStringUrl())) {
+            callback.onLoadFailed(NoStackTraceException("跳过加载失败的图片"))
+            return
+        }
+        val loadOnlyWifi = options.get(OkHttpModelLoader.loadOnlyWifiOption) ?: false
+        if (loadOnlyWifi && !appCtx.isWifiConnect) {
+            callback.onLoadFailed(NoStackTraceException("只在wifi加载图片"))
+            return
+        }
+
+        options.get(OkHttpModelLoader.sourceOriginOption)?.let { sourceUrl ->
+            source = SourceHelp.getSource(sourceUrl)
+        }
+
+        analyzedUrl = AnalyzeUrl(
+            url.toString(),
+            dnsScope = DnsScope.IMAGE,
+            source = source,
+            coroutineContext = coroutineContext
+        ).getGlideUrl()
+
+        val requestBuilder = Request.Builder().url(analyzedUrl.toStringUrl())
+        requestBuilder.addHeaders(analyzedUrl.headers)
+        val request: Request = requestBuilder.build()
+        this.callback = callback
+        call = if (manga) {
+            okHttpClientManga.newCall(request)
+        } else {
+            okHttpClient.newCall(request)
+        }
+        call?.enqueue(this)
+    }
+
+    override fun cleanup() {
+        kotlin.runCatching {
+            stream?.close()
+        }
+        responseBody?.close()
+        coroutineContext.cancel()
+        callback = null
+    }
+
+    override fun cancel() {
+        call?.cancel()
+        coroutineContext.cancel()
+    }
+
+    override fun getDataClass(): Class<InputStream> {
+        return InputStream::class.java
+    }
+
+    override fun getDataSource(): DataSource {
+        return DataSource.REMOTE
+    }
+
+    override fun onFailure(call: Call, e: IOException) {
+        callback?.onLoadFailed(e)
+    }
+
+    override fun onResponse(call: Call, response: Response) {
+        responseBody = response.body
+        if (!response.isSuccessful) {
+            if (!manga) {
+                failUrl.add(url.toStringUrl())
+            }
+            callback?.onLoadFailed(HttpException(response.message, response.code))
+            return
+        }
+        if (ImageUtils.skipDecode(source, !manga)) {
+            onStreamReady(responseBody!!.byteStream())
+            return
+        }
+        Coroutine.async(coroutineScope, executeContext = IO) {
+            val decodeResult = runScriptWithContext(coroutineContext) {
+                if (manga) {
+                    ImageUtils.decode(
+                        url.toString(),
+                        responseBody!!.bytes(),
+                        isCover = false,
+                        source,
+                        ReadManga.book
+                    )?.inputStream()
+                } else {
+                    ImageUtils.decode(
+                        analyzedUrl.toStringUrl(), responseBody!!.byteStream(),
+                        isCover = true, source
+                    )
+                }
+            }
+            onStreamReady(decodeResult)
+        }
+    }
+
+    private fun onStreamReady(inputStream: InputStream?) {
+        if (inputStream == null) {
+            if (!manga) {
+                failUrl.add(url.toStringUrl())
+            }
+            callback?.onLoadFailed(NoStackTraceException("封面二次解密失败"))
+        } else {
+            val contentLength: Long =
+                if (inputStream is ByteArrayInputStream) inputStream.available().toLong()
+                else responseBody!!.contentLength()
+            stream = ContentLengthInputStream.obtain(inputStream, contentLength)
+            callback?.onDataReady(stream)
+        }
+    }
+
+}

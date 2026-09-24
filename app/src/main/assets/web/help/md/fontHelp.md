@@ -1,1 +1,128 @@
-IyDnu5/kuIDlrZfkvZMgYEBmb250OmAg5biu5YqpCgrpq5jnuqfmoIfpopjvvIhMb3R0aWXvvInjgIHmsJTms6HvvIhTVkfvvInjgIF1c2VodG1sIOetiemDveWPr+S7pSoq5oyJ5qyh6Ieq6YCJ5a2X5L2TKirvvIzkuI3nu5Hlrprmn5DkuKrlhajlsYDlm7rlrprlrZfkvZPjgIIKCiMjIOWGmeazlQoKYGBgdGV4dApAZm9udDrlrZfkvZPlkI3lrZcKYGBgCgotIGDlrZfkvZPlkI3lrZdgIOW7uuiurueUqOWtl+S9k+W6k+mHjOeahCoq5paH5Lu25ZCNKioKLSDlrozmlbTnpLrkvovvvJpgQGZvbnQ6U291cmNlSGFuLnR0ZmAKLSDkuZ/lj6/nnIHnlaXmianlsZXlkI3vvJpgQGZvbnQ6U291cmNlSGFuYO+8iOS8muaMieaWh+S7tuWQjeWMuemFje+8iQoKIyMg5oCO5LmI6YCJ55So5a2X5L2TCgoxLiAqKuaJi+Whqyoq77ya5ZyoIExvdHRpZSDlrZfkvZPlrZfmrrXjgIFTVkcgYGZvbnQtZmFtaWx5YOOAgUhUTUwgYGZvbnQtZmFtaWx5YCDph4zlhpkgYEBmb250Onh4eGAKMi4gKirlvLnnqpfpgInmi6kqKu+8mueVjOmdouWPr+iwg+eUqCBgQXBwRm9udC5waWNrT3JUeXBlKC4uLilg77yI5omL5aGrICsg5a2X5L2T5bqT77yJ5oiWIGBBcHBGb250LnBpY2soLi4uKWDvvIjku4XlrZfkvZPlupPvvInvvIzpgInkuK3lkI7lhpnlhaUgYEBmb250OuaWh+S7tuWQjWAKMy4g5q+P5qyh5byV55So5ZCE6Ieq5L+d5a2Y6Ieq5bex55qEIHJlZu+8jCoq5LqS5LiN5b2x5ZONKioKCiMjIOaUr+aMgeeahOW8leeUqAoKfCDlhpnms5UgfCDlkKvkuYkgfAp8LS0tfC0tLXwKfCBgQGZvbnQ65ZCN5a2XYCB8IOS7juW6lOeUqOWtl+S9k+W6kyAvIOeUqOaIt+Wtl+S9k+aWh+S7tuWkueWMuemFjSB8Cnwg6KO45ZCN56ewIGBTb3VyY2VIYW4udHRmYCB8IOetieWQjCBgQGZvbnQ6U291cmNlSGFuLnR0ZmAgfAp8IGByZWFkZXJgIHwg6Lef6ZqP5q2j5paH6ZiF6K+75a2X5L2TIHwKfCBgcmVhZGVyOnRpdGxlYCB8IOi3n+maj+mYheivu+agh+mimOWtl+S9kyB8CnwgYHN5c3RlbWAgfCDns7vnu5/pu5jorqTml6Dooaznur8gfAp8IGBzeXN0ZW06c2VyaWZgIC8gYHN5c3RlbTptb25vYCB8IOezu+e7n+ihrOe6vyAvIOetieWuvSB8Cnwg57ud5a+56Lev5b6EIC8gYGNvbnRlbnQ6Ly9gIHwg5YW85a655Y6G5Y+y5YaZ5rOVIHwKfCBgcGFja2FnZTouLi5gIHwg6auY57qn5qCH6aKYL+awlOazoeWMheWGheWtl+S9kyB8CgojIyDmib7kuI3liLDlrZfkvZPml7YKCjEuIGBAZm9udDrkuI3lrZjlnKjnmoTlrZfkvZNg77yaKirkuI3ltKnmuoMqKu+8jOWbnumAgOWIsOato+aWhy/moIfpopjlrZfkvZPvvIzlho3lm57pgIDns7vnu5/pu5jorqQKMi4g5oOz5Lil5qC85o6i5rWL5piv5ZCm5a2Y5Zyo77ya55SoIGBBcHBGb250LnRyeVR5cGVmYWNlKC4uLilg77yM5om+5LiN5Yiw6L+U5ZueIGBudWxsYAoKIyMg56S65L6LCgojIyMg6auY57qn5qCH6aKYIExvdHRpZQoK5Zyo5a2X5L2T5a2X5q6177yIYGZgIC8gZm9udCBuYW1l77yJ5YaZ77yaCgpgYGB0ZXh0CkBmb250OuaAnea6kOm7keS9ky50dGYKYGBgCgrmiJblj6rlhpnmlofku7blkI3vvJoKCmBgYHRleHQK5oCd5rqQ6buR5L2TLnR0ZgpgYGAKCuaIluW8ueeql+mAieaLqeWQjuiHquWKqOWGmeWFpSBgQGZvbnQ64oCmYOOAggoKIyMjIOawlOazoSBTVkcKCmBgYHN2Zwpmb250LWZhbWlseT0iQGZvbnQ65oCd5rqQ6buR5L2TLnR0ZiIKYGBgCgrmiJYKCmBgYHN2Zwpmb250LWZhbWlseT0icmVhZGVyIgpgYGAKCiMjIyB1c2VodG1s77yI5q2j5paH77yJCgpgYGBodG1sCjx1c2VodG1sPgo8cCBzdHlsZT0iZm9udC1mYW1pbHk6IEBmb250OuS7k+iAs+S7iualty50dGY7IGZvbnQtc2l6ZTogMThweDsiPgogIOi/meaYryB1c2VodG1sIOmHjOeahOS7k+iAs+S7iualtwo8L3A+CjwvdXNlaHRtbD4KYGBgCgrkuZ/mlK/mjIHvvJoKCmBgYGh0bWwKPHVzZWh0bWw+Cjxmb250IGZhY2U9IkBmb250OuS7k+iAs+S7iualty50dGYiPuS7k+iAs+S7iualtzwvZm9udD4KPHNwYW4gc3R5bGU9ImZvbnQtZmFtaWx5OiByZWFkZXIiPui3n+maj+ato+aWh+Wtl+S9kzwvc3Bhbj4KPC91c2VodG1sPgpgYGAKCuivtOaYju+8mumYheivu+WZqOato+aWhyBgdXNlaHRtbGAg5bey5pSv5oyBIGBmb250LWZhbWlseWAgLyBgPGZvbnQgZmFjZT5gIOKGkiBgQGZvbnQ6YO+8iOe7jyBBcHBGb25077yJ44CC5a2X5L2T6ZyA5ZyoIEFwcCDlrZfkvZPlupPvvJvmib7kuI3liLDliJnlm57pgIDmraPmlocv57O757uf5a2X5L2T44CCCgojIyDku6PnoIEKCmBgYGtvdGxpbgovLyDop6PmnpDvvIjmib7kuI3liLDliJnlm57pgIDvvIkKQXBwRm9udC50eXBlZmFjZSgiQGZvbnQ6U291cmNlSGFuLnR0ZiIpCkFwcEZvbnQudHJ5VHlwZWZhY2UoIkBmb250OuayoeaciSIpIC8vIG51bGzvvIzosIPnlKjmlrnlho0gZmFsbGJhY2sKCi8vIOaJi+WhqyArIOWtl+S9k+W6k+W8ueeql++8iOaOqOiNkOe7mSBVSe+8iQpBcHBGb250LnBpY2tPclR5cGUoYWN0aXZpdHksIGN1cnJlbnRSZWYpIHsgcmVmIC0+IC8qIOWGmeWFpSByZWYgKi8gfQoKLy8g5LuF5a2X5L2T5bqT5by556qXCkFwcEZvbnQucGljayhmcmFnbWVudCwgY3VycmVudFJlZikgeyByZWYgLT4gLyog5YaZ5YWlIHJlZiAqLyB9CgovLyDpmIXor7vlrZfkvZPlj5jmm7TlkI7muIXnvJPlrZgKQXBwRm9udC5vblJlYWRlckZvbnRDaGFuZ2VkKCkKYGBgCgojIyDms6jmhI8KCi0g5o6o6I2Q57uf5LiA5YaZ5oiQIGBAZm9udDrlkI3lrZdg77yM5L6/5LqO5qih5p2/6L+B56e75LiO5o6S5p+lCi0g5a2X5L2T6ZyA5bey5Ye6546w5Zyo44CM5a2X5L2T44CN6K6+572u55qE5a2X5L2T5paH5Lu25aS55oiW5bqU55SoIGBmb250YCDnm67lvZUKLSDnm67liY3ljLnphY3mianlsZXlkI3vvJpgLnR0ZmAgLyBgLm90ZmAKLSDluK7liqnlhaXlj6PvvJpgc2hvd0hlbHAoImZvbnRIZWxwIilgCgojIyDkuabmupAgLyBKUwoKYGBganMKLy8gSlNPTiDmlbDnu4TvvJpbe3JlZiwgZGlzcGxheU5hbWUsIHBhdGhPclVyaX0sIC4uLl0KdmFyIGZvbnRzID0gSlNPTi5wYXJzZShqYXZhLmdldEZvbnRMaXN0KCkpOwovLyByZWYg6buY6K6k5bimIEBmb250OiDliY3nvIDvvIzlj6/nm7TmjqXnlKjkuo4gZm9udC1mYW1pbHkgLyBMb3R0aWUgLyDmsJTms6EKLy8gamF2YS5nZXRGb250TGlzdChmYWxzZSkg5pe2IHJlZiDku4XkuLrmlofku7blkI0KCmZvciAodmFyIGkgPSAwOyBpIDwgZm9udHMubGVuZ3RoOyBpKyspIHsKICAvLyBmb250c1tpXS5yZWYgICAgICAgICAg5L6LICJAZm9udDrku5PogLPku4rmpbcudHRmIgogIC8vIGZvbnRzW2ldLmRpc3BsYXlOYW1lICDkvosgIuS7k+iAs+S7iualty50dGYiCiAgLy8gZm9udHNbaV0ucGF0aE9yVXJpICAgIOacrOWcsOi3r+W+hOaIliBjb250ZW50IFVyaQp9CmBgYAoK
+# 统一字体 `@font:` 帮助
+
+高级标题（Lottie）、气泡（SVG）、usehtml 等都可以**按次自选字体**，不绑定某个全局固定字体。
+
+## 写法
+
+```text
+@font:字体名字
+```
+
+- `字体名字` 建议用字体库里的**文件名**
+- 完整示例：`@font:SourceHan.ttf`
+- 也可省略扩展名：`@font:SourceHan`（会按文件名匹配）
+
+## 怎么选用字体
+
+1. **手填**：在 Lottie 字体字段、SVG `font-family`、HTML `font-family` 里写 `@font:xxx`
+2. **弹窗选择**：界面可调用 `AppFont.pickOrType(...)`（手填 + 字体库）或 `AppFont.pick(...)`（仅字体库），选中后写入 `@font:文件名`
+3. 每次引用各自保存自己的 ref，**互不影响**
+
+## 支持的引用
+
+| 写法 | 含义 |
+|---|---|
+| `@font:名字` | 从应用字体库 / 用户字体文件夹匹配 |
+| 裸名称 `SourceHan.ttf` | 等同 `@font:SourceHan.ttf` |
+| `reader` | 跟随正文阅读字体 |
+| `reader:title` | 跟随阅读标题字体 |
+| `system` | 系统默认无衬线 |
+| `system:serif` / `system:mono` | 系统衬线 / 等宽 |
+| 绝对路径 / `content://` | 兼容历史写法 |
+| `package:...` | 高级标题/气泡包内字体 |
+
+## 找不到字体时
+
+1. `@font:不存在的字体`：**不崩溃**，回退到正文/标题字体，再回退系统默认
+2. 想严格探测是否存在：用 `AppFont.tryTypeface(...)`，找不到返回 `null`
+
+## 示例
+
+### 高级标题 Lottie
+
+在字体字段（`f` / font name）写：
+
+```text
+@font:思源黑体.ttf
+```
+
+或只写文件名：
+
+```text
+思源黑体.ttf
+```
+
+或弹窗选择后自动写入 `@font:…`。
+
+### 气泡 SVG
+
+```svg
+font-family="@font:思源黑体.ttf"
+```
+
+或
+
+```svg
+font-family="reader"
+```
+
+### usehtml（正文）
+
+```html
+<usehtml>
+<p style="font-family: @font:仓耳今楷.ttf; font-size: 18px;">
+  这是 usehtml 里的仓耳今楷
+</p>
+</usehtml>
+```
+
+也支持：
+
+```html
+<usehtml>
+<font face="@font:仓耳今楷.ttf">仓耳今楷</font>
+<span style="font-family: reader">跟随正文字体</span>
+</usehtml>
+```
+
+说明：阅读器正文 `usehtml` 已支持 `font-family` / `<font face>` → `@font:`（经 AppFont）。字体需在 App 字体库；找不到则回退正文/系统字体。
+
+## 代码
+
+```kotlin
+// 解析（找不到则回退）
+AppFont.typeface("@font:SourceHan.ttf")
+AppFont.tryTypeface("@font:没有") // null，调用方再 fallback
+
+// 手填 + 字体库弹窗（推荐给 UI）
+AppFont.pickOrType(activity, currentRef) { ref -> /* 写入 ref */ }
+
+// 仅字体库弹窗
+AppFont.pick(fragment, currentRef) { ref -> /* 写入 ref */ }
+
+// 阅读字体变更后清缓存
+AppFont.onReaderFontChanged()
+```
+
+## 注意
+
+- 推荐统一写成 `@font:名字`，便于模板迁移与排查
+- 字体需已出现在「字体」设置的字体文件夹或应用 `font` 目录
+- 目前匹配扩展名：`.ttf` / `.otf`
+- 帮助入口：`showHelp("fontHelp")`
+
+## 书源 / JS
+
+```js
+// JSON 数组：[{ref, displayName, pathOrUri}, ...]
+var fonts = JSON.parse(java.getFontList());
+// ref 默认带 @font: 前缀，可直接用于 font-family / Lottie / 气泡
+// java.getFontList(false) 时 ref 仅为文件名
+
+for (var i = 0; i < fonts.length; i++) {
+  // fonts[i].ref          例 "@font:仓耳今楷.ttf"
+  // fonts[i].displayName  例 "仓耳今楷.ttf"
+  // fonts[i].pathOrUri    本地路径或 content Uri
+}
+```
+

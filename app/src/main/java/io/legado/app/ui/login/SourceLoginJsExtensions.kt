@@ -1,1 +1,134 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmxvZ2luCgppbXBvcnQgYW5kcm9pZC53ZWJraXQuSmF2YXNjcmlwdEludGVyZmFjZQppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LmFwcC5BcHBDb21wYXRBY3Rpdml0eQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuRXZlbnRCdXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5CYXNlU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuSHR0cFRUUwppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5SZWFkQWxvdWQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUmVhZEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkucnNzLnJlYWQuUnNzSnNFeHRlbnNpb25zCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5kaWFsb2cuQm90dG9tV2ViVmlld0RpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5GaWxlVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucG9zdEV2ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNlbmRUb0NsaXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2hvd0RpYWxvZ0ZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzLklPCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEubGFuZy5yZWYuV2Vha1JlZmVyZW5jZQoKQFN1cHByZXNzKCJ1bnVzZWQiKQpjbGFzcyBTb3VyY2VMb2dpbkpzRXh0ZW5zaW9ucygKICAgIGFjdGl2aXR5OiBBcHBDb21wYXRBY3Rpdml0eT8sCiAgICBzb3VyY2U6IEJhc2VTb3VyY2U/LAogICAgYm9va1R5cGU6IEludCA9IDAsCiAgICBjYWxsYmFjazogQ2FsbGJhY2s/ID0gbnVsbAopIDogUnNzSnNFeHRlbnNpb25zKGFjdGl2aXR5LCBzb3VyY2UsIGJvb2tUeXBlKSB7CiAgICBwcml2YXRlIHZhbCBjYWxsYmFja1JlZjogV2Vha1JlZmVyZW5jZTxDYWxsYmFjaz4gPSBXZWFrUmVmZXJlbmNlKGNhbGxiYWNrKQogICAgaW50ZXJmYWNlIENhbGxiYWNrIHsKICAgICAgICBmdW4gdXBVaURhdGEoZGF0YTogTWFwPFN0cmluZywgQW55Pz4/KQogICAgICAgIGZ1biByZVVpVmlldyhkZWx0YVVwOiBCb29sZWFuID0gZmFsc2UpCiAgICAgICAgZnVuIHNob3dCcm93c2VyKAogICAgICAgICAgICB1cmw6IFN0cmluZywKICAgICAgICAgICAgaHRtbDogU3RyaW5nPyA9IG51bGwsCiAgICAgICAgICAgIHByZWxvYWRKczogU3RyaW5nPyA9IG51bGwsCiAgICAgICAgICAgIGNvbmZpZzogU3RyaW5nPyA9IG51bGwKICAgICAgICApOiBCb29sZWFuID0gZmFsc2UKICAgICAgICBmdW4gb3BlbigKICAgICAgICAgICAgbmFtZTogU3RyaW5nLAogICAgICAgICAgICB1cmw6IFN0cmluZz8gPSBudWxsLAogICAgICAgICAgICB0aXRsZTogU3RyaW5nPyA9IG51bGwsCiAgICAgICAgICAgIG9yaWdpbjogU3RyaW5nPyA9IG51bGwKICAgICAgICApOiBCb29sZWFuID0gZmFsc2UKICAgIH0KCiAgICBmdW4gdXBMb2dpbkRhdGEoZGF0YTogTWFwPFN0cmluZywgQW55Pz4/KSB7CiAgICAgICAgY2FsbGJhY2tSZWYuZ2V0KCk/LnVwVWlEYXRhKGRhdGEpCiAgICB9CgogICAgQEp2bU92ZXJsb2FkcwogICAgZnVuIHJlTG9naW5WaWV3KGRlbHRhVXA6IEJvb2xlYW4gPSBmYWxzZSkgewogICAgICAgIGNhbGxiYWNrUmVmLmdldCgpPy5yZVVpVmlldyhkZWx0YVVwKQogICAgfQoKICAgIGZ1biByZWZyZXNoRXhwbG9yZSgpIHsKICAgICAgICBjYWxsYmFja1JlZi5nZXQoKT8ucmVVaVZpZXcoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbk9wZW4oCiAgICAgICAgbmFtZTogU3RyaW5nLAogICAgICAgIHVybDogU3RyaW5nPywKICAgICAgICB0aXRsZTogU3RyaW5nPywKICAgICAgICBvcmlnaW46IFN0cmluZz8KICAgICk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBjYWxsYmFja1JlZi5nZXQoKT8ub3BlbihuYW1lLCB1cmwsIHRpdGxlLCBvcmlnaW4pID09IHRydWUKICAgIH0KCiAgICBmdW4gcmVmcmVzaEJvb2tJbmZvKCkgewogICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5SRUZSRVNIX0JPT0tfSU5GTywgdHJ1ZSkKICAgIH0KCiAgICBmdW4gcmVmcmVzaEJvb2tUb2MoKSB7CiAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLlJFRlJFU0hfQk9PS19UT0MsIHRydWUpCiAgICB9CgogICAgZnVuIHJlZnJlc2hDb250ZW50KCkgewogICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5SRUZSRVNIX0JPT0tfQ09OVEVOVCwgdHJ1ZSkKICAgIH0KCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIHJlZnJlc2hQYXJhZ3JhcGgoKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIFJlYWRCb29rLnJlZnJlc2hDdXJyZW50UGFyYWdyYXBoUnVsZVJlc3VsdCgpCiAgICB9CgogICAgZnVuIGNvcHlUZXh0KHRleHQ6IFN0cmluZykgewogICAgICAgIGFjdGl2aXR5UmVmLmdldCgpPy5zZW5kVG9DbGlwKHRleHQpCiAgICB9CgogICAgZnVuIGNsZWFyVHRzQ2FjaGUoKSB7CiAgICAgICAgaWYgKGdldFNvdXJjZSgpICFpcyBIdHRwVFRTKSByZXR1cm4KICAgICAgICB2YWwgYWN0aXZpdHkgPSBhY3Rpdml0eVJlZi5nZXQoKSA/OiByZXR1cm4KICAgICAgICBhY3Rpdml0eS5saWZlY3ljbGVTY29wZS5sYXVuY2goSU8pIHsKICAgICAgICAgICAgUmVhZEFsb3VkLnVwUmVhZEFsb3VkQ2xhc3MoKQogICAgICAgICAgICB2YWwgdHRzRm9sZGVyUGF0aCA9ICIke2FjdGl2aXR5LmNhY2hlRGlyLmFic29sdXRlUGF0aH0ke0ZpbGUuc2VwYXJhdG9yfWh0dHBUVFMke0ZpbGUuc2VwYXJhdG9yfSIKICAgICAgICAgICAgRmlsZVV0aWxzLmxpc3REaXJzQW5kRmlsZXModHRzRm9sZGVyUGF0aCk/LmZvckVhY2ggewogICAgICAgICAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZShpdC5hYnNvbHV0ZVBhdGgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYWN0aXZpdHkudG9hc3RPblVpKFIuc3RyaW5nLmNsZWFyX2NhY2hlX3N1Y2Nlc3MpCiAgICAgICAgfQogICAgfQoKICAgIEBKdm1PdmVybG9hZHMKICAgIGZ1biBzaG93QnJvd3Nlcih1cmw6IFN0cmluZywgaHRtbDogU3RyaW5nPyA9IG51bGwsIHByZWxvYWRKczogU3RyaW5nPyA9IG51bGwsIGNvbmZpZzogU3RyaW5nPyA9IG51bGwpIHsKICAgICAgICB2YWwgc291cmNlID0gZ2V0U291cmNlKCkgPzogcmV0dXJuCiAgICAgICAgaWYgKGNhbGxiYWNrUmVmLmdldCgpPy5zaG93QnJvd3Nlcih1cmwsIGh0bWwsIHByZWxvYWRKcywgY29uZmlnKSA9PSB0cnVlKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgYWN0aXZpdHkgPSBhY3Rpdml0eVJlZi5nZXQoKSA/OiByZXR1cm4KICAgICAgICBhY3Rpdml0eS5ydW5PblVpVGhyZWFkIHsKICAgICAgICAgICAgaWYgKGFjdGl2aXR5LmlzRmluaXNoaW5nIHx8IGFjdGl2aXR5LmlzRGVzdHJveWVkKSByZXR1cm5AcnVuT25VaVRocmVhZAogICAgICAgICAgICAvLyDku47lvLnlh7roj5zljZXnrYnnnqzml7bkuIrkuIvmlofop6blj5Hml7bmtLvliqjlj6/og73kuI3lnKggU1RBUlRFRO+8jOaPkOS6pCBEaWFsb2dGcmFnbWVudCDkuovliqHkvJrlvILluLjpgIDlh7rvvJsKICAgICAgICAgICAgLy8g5Yqg55Sf5ZG95ZGo5pyf5a6I5Y2rICsg5YWc5bqV5o2V6I6377yM6YG/5YWN5bSp5rqD44CCCiAgICAgICAgICAgIGlmICghYWN0aXZpdHkubGlmZWN5Y2xlLmN1cnJlbnRTdGF0ZS5pc0F0TGVhc3QoYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZS5TdGF0ZS5TVEFSVEVEKSkgewogICAgICAgICAgICAgICAgcmV0dXJuQHJ1bk9uVWlUaHJlYWQKICAgICAgICAgICAgfQogICAgICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICBhY3Rpdml0eS5zaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgICAgICAgICAgICAgQm90dG9tV2ViVmlld0RpYWxvZygKICAgICAgICAgICAgICAgICAgICAgICAgc291cmNlLmdldEtleSgpLAogICAgICAgICAgICAgICAgICAgICAgICBib29rVHlwZSwKICAgICAgICAgICAgICAgICAgICAgICAgdXJsLAogICAgICAgICAgICAgICAgICAgICAgICBodG1sLAogICAgICAgICAgICAgICAgICAgICAgICBwcmVsb2FkSnMsCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbmZpZwogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.ui.login
+
+import android.webkit.JavascriptInterface
+import androidx.appcompat.app.AppCompatActivity
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.constant.EventBus
+import io.legado.app.data.entities.BaseSource
+import io.legado.app.data.entities.HttpTTS
+import io.legado.app.model.ReadAloud
+import io.legado.app.model.ReadBook
+import io.legado.app.ui.rss.read.RssJsExtensions
+import io.legado.app.ui.widget.dialog.BottomWebViewDialog
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.sendToClip
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.toastOnUi
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.launch
+import java.io.File
+import java.lang.ref.WeakReference
+
+@Suppress("unused")
+class SourceLoginJsExtensions(
+    activity: AppCompatActivity?,
+    source: BaseSource?,
+    bookType: Int = 0,
+    callback: Callback? = null
+) : RssJsExtensions(activity, source, bookType) {
+    private val callbackRef: WeakReference<Callback> = WeakReference(callback)
+    interface Callback {
+        fun upUiData(data: Map<String, Any?>?)
+        fun reUiView(deltaUp: Boolean = false)
+        fun showBrowser(
+            url: String,
+            html: String? = null,
+            preloadJs: String? = null,
+            config: String? = null
+        ): Boolean = false
+        fun open(
+            name: String,
+            url: String? = null,
+            title: String? = null,
+            origin: String? = null
+        ): Boolean = false
+    }
+
+    fun upLoginData(data: Map<String, Any?>?) {
+        callbackRef.get()?.upUiData(data)
+    }
+
+    @JvmOverloads
+    fun reLoginView(deltaUp: Boolean = false) {
+        callbackRef.get()?.reUiView(deltaUp)
+    }
+
+    fun refreshExplore() {
+        callbackRef.get()?.reUiView()
+    }
+
+    override fun onOpen(
+        name: String,
+        url: String?,
+        title: String?,
+        origin: String?
+    ): Boolean {
+        return callbackRef.get()?.open(name, url, title, origin) == true
+    }
+
+    fun refreshBookInfo() {
+        postEvent(EventBus.REFRESH_BOOK_INFO, true)
+    }
+
+    fun refreshBookToc() {
+        postEvent(EventBus.REFRESH_BOOK_TOC, true)
+    }
+
+    fun refreshContent() {
+        postEvent(EventBus.REFRESH_BOOK_CONTENT, true)
+    }
+
+    @JavascriptInterface
+    fun refreshParagraph(): Boolean {
+        return ReadBook.refreshCurrentParagraphRuleResult()
+    }
+
+    fun copyText(text: String) {
+        activityRef.get()?.sendToClip(text)
+    }
+
+    fun clearTtsCache() {
+        if (getSource() !is HttpTTS) return
+        val activity = activityRef.get() ?: return
+        activity.lifecycleScope.launch(IO) {
+            ReadAloud.upReadAloudClass()
+            val ttsFolderPath = "${activity.cacheDir.absolutePath}${File.separator}httpTTS${File.separator}"
+            FileUtils.listDirsAndFiles(ttsFolderPath)?.forEach {
+                FileUtils.delete(it.absolutePath)
+            }
+            activity.toastOnUi(R.string.clear_cache_success)
+        }
+    }
+
+    @JvmOverloads
+    fun showBrowser(url: String, html: String? = null, preloadJs: String? = null, config: String? = null) {
+        val source = getSource() ?: return
+        if (callbackRef.get()?.showBrowser(url, html, preloadJs, config) == true) {
+            return
+        }
+        val activity = activityRef.get() ?: return
+        activity.runOnUiThread {
+            if (activity.isFinishing || activity.isDestroyed) return@runOnUiThread
+            // 从弹出菜单等瞬时上下文触发时活动可能不在 STARTED，提交 DialogFragment 事务会异常退出；
+            // 加生命周期守卫 + 兜底捕获，避免崩溃。
+            if (!activity.lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.STARTED)) {
+                return@runOnUiThread
+            }
+            runCatching {
+                activity.showDialogFragment(
+                    BottomWebViewDialog(
+                        source.getKey(),
+                        bookType,
+                        url,
+                        html,
+                        preloadJs,
+                        config
+                    )
+                )
+            }
+        }
+    }
+
+}

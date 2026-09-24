@@ -1,1 +1,65 @@
-aW1wb3J0IGJvZHlfMCBmcm9tICcuLi9hc3NldHMvaW1ncy90aGVtZXMvYm9keV8wLnBuZycKaW1wb3J0IGNvbnRlbnRfMCBmcm9tICcuLi9hc3NldHMvaW1ncy90aGVtZXMvY29udGVudF8wLnBuZycKaW1wb3J0IHBvcHVwXzAgZnJvbSAnLi4vYXNzZXRzL2ltZ3MvdGhlbWVzL3BvcHVwXzAucG5nJwppbXBvcnQgYm9keV8xIGZyb20gJy4uL2Fzc2V0cy9pbWdzL3RoZW1lcy9ib2R5XzEucG5nJwppbXBvcnQgY29udGVudF8xIGZyb20gJy4uL2Fzc2V0cy9pbWdzL3RoZW1lcy9jb250ZW50XzEucG5nJwppbXBvcnQgcG9wdXBfMSBmcm9tICcuLi9hc3NldHMvaW1ncy90aGVtZXMvcG9wdXBfMS5wbmcnCmltcG9ydCBib2R5XzIgZnJvbSAnLi4vYXNzZXRzL2ltZ3MvdGhlbWVzL2JvZHlfMi5wbmcnCmltcG9ydCBjb250ZW50XzIgZnJvbSAnLi4vYXNzZXRzL2ltZ3MvdGhlbWVzL2NvbnRlbnRfMi5wbmcnCmltcG9ydCBwb3B1cF8yIGZyb20gJy4uL2Fzc2V0cy9pbWdzL3RoZW1lcy9wb3B1cF8yLnBuZycKaW1wb3J0IGJvZHlfMyBmcm9tICcuLi9hc3NldHMvaW1ncy90aGVtZXMvYm9keV8zLnBuZycKaW1wb3J0IGNvbnRlbnRfMyBmcm9tICcuLi9hc3NldHMvaW1ncy90aGVtZXMvY29udGVudF8zLnBuZycKaW1wb3J0IHBvcHVwXzMgZnJvbSAnLi4vYXNzZXRzL2ltZ3MvdGhlbWVzL3BvcHVwXzMucG5nJwppbXBvcnQgYm9keV81IGZyb20gJy4uL2Fzc2V0cy9pbWdzL3RoZW1lcy9ib2R5XzUucG5nJwppbXBvcnQgY29udGVudF81IGZyb20gJy4uL2Fzc2V0cy9pbWdzL3RoZW1lcy9jb250ZW50XzUucG5nJwppbXBvcnQgcG9wdXBfNSBmcm9tICcuLi9hc3NldHMvaW1ncy90aGVtZXMvcG9wdXBfNS5wbmcnCmltcG9ydCBib2R5XzYgZnJvbSAnLi4vYXNzZXRzL2ltZ3MvdGhlbWVzL2JvZHlfNi5wbmcnCmltcG9ydCBjb250ZW50XzYgZnJvbSAnLi4vYXNzZXRzL2ltZ3MvdGhlbWVzL2NvbnRlbnRfNi5wbmcnCmltcG9ydCBwb3B1cF82IGZyb20gJy4uL2Fzc2V0cy9pbWdzL3RoZW1lcy9wb3B1cF82LnBuZycKY29uc3Qgc2V0dGluZ3MgPSB7CiAgdGhlbWVzOiBbCiAgICB7CiAgICAgIGJvZHk6ICcjZWRlN2RhIHVybCgnICsgYm9keV8wICsgJykgcmVwZWF0JywKICAgICAgY29udGVudDogJyNlZGU3ZGEgdXJsKCcgKyBjb250ZW50XzAgKyAnKSByZXBlYXQnLAogICAgICBwb3B1cDogJyNlZGU3ZGEgdXJsKCcgKyBwb3B1cF8wICsgJykgcmVwZWF0JywKICAgIH0sCiAgICB7CiAgICAgIGJvZHk6ICcjZWRlN2RhIHVybCgnICsgYm9keV8xICsgJykgcmVwZWF0JywKICAgICAgY29udGVudDogJyNlZGU3ZGEgdXJsKCcgKyBjb250ZW50XzEgKyAnKSByZXBlYXQnLAogICAgICBwb3B1cDogJyNlZGU3ZGEgdXJsKCcgKyBwb3B1cF8xICsgJykgcmVwZWF0JywKICAgIH0sCiAgICB7CiAgICAgIGJvZHk6ICcjZWRlN2RhIHVybCgnICsgYm9keV8yICsgJykgcmVwZWF0JywKICAgICAgY29udGVudDogJyNlZGU3ZGEgdXJsKCcgKyBjb250ZW50XzIgKyAnKSByZXBlYXQnLAogICAgICBwb3B1cDogJyNlZGU3ZGEgdXJsKCcgKyBwb3B1cF8yICsgJykgcmVwZWF0JywKICAgIH0sCiAgICB7CiAgICAgIGJvZHk6ICcjZWRlN2RhIHVybCgnICsgYm9keV8zICsgJykgcmVwZWF0JywKICAgICAgY29udGVudDogJyNlZGU3ZGEgdXJsKCcgKyBjb250ZW50XzMgKyAnKSByZXBlYXQnLAogICAgICBwb3B1cDogJyNlZGU3ZGEgdXJsKCcgKyBwb3B1cF8zICsgJykgcmVwZWF0JywKICAgIH0sCiAgICB7CiAgICAgIGJvZHk6ICcjZWJjZWNlIHJlcGVhdCcsCiAgICAgIGNvbnRlbnQ6ICcjZjVlNGU0IHJlcGVhdCcsCiAgICAgIHBvcHVwOiAnI2ZhZWNlYiByZXBlYXQnLAogICAgfSwKICAgIHsKICAgICAgYm9keTogJyNlZGU3ZGEgdXJsKCcgKyBib2R5XzUgKyAnKSByZXBlYXQnLAogICAgICBjb250ZW50OiAnI2VkZTdkYSB1cmwoJyArIGNvbnRlbnRfNSArICcpIHJlcGVhdCcsCiAgICAgIHBvcHVwOiAnI2VkZTdkYSB1cmwoJyArIHBvcHVwXzUgKyAnKSByZXBlYXQnLAogICAgfSwKICAgIHsKICAgICAgYm9keTogJyNlZGU3ZGEgdXJsKCcgKyBib2R5XzYgKyAnKSByZXBlYXQnLAogICAgICBjb250ZW50OiAnI2VkZTdkYSB1cmwoJyArIGNvbnRlbnRfNiArICcpIHJlcGVhdCcsCiAgICAgIHBvcHVwOiAnI2VkZTdkYSB1cmwoJyArIHBvcHVwXzYgKyAnKSByZXBlYXQnLAogICAgfSwKICBdLAogIGZvbnRzOiBbCiAgICAnTWljcm9zb2Z0IFlhSGVpLCBQaW5nRmFuZ1NDLVJlZ3VsYXIsIEhlbHZldGljYU5ldWUtTGlnaHQsIEhlbHZldGljYSBOZXVlIExpZ2h0LCBzYW5zLXNlcmlmJywKCiAgICAnUGluZ0ZhbmdTQy1SZWd1bGFyLCAtYXBwbGUtc3lzdGVtLCBTaW1zdW4nLAoKICAgICdLYWl0aScsCiAgXSwKfQpleHBvcnQgZGVmYXVsdCBzZXR0aW5ncwo=
+import body_0 from '../assets/imgs/themes/body_0.png'
+import content_0 from '../assets/imgs/themes/content_0.png'
+import popup_0 from '../assets/imgs/themes/popup_0.png'
+import body_1 from '../assets/imgs/themes/body_1.png'
+import content_1 from '../assets/imgs/themes/content_1.png'
+import popup_1 from '../assets/imgs/themes/popup_1.png'
+import body_2 from '../assets/imgs/themes/body_2.png'
+import content_2 from '../assets/imgs/themes/content_2.png'
+import popup_2 from '../assets/imgs/themes/popup_2.png'
+import body_3 from '../assets/imgs/themes/body_3.png'
+import content_3 from '../assets/imgs/themes/content_3.png'
+import popup_3 from '../assets/imgs/themes/popup_3.png'
+import body_5 from '../assets/imgs/themes/body_5.png'
+import content_5 from '../assets/imgs/themes/content_5.png'
+import popup_5 from '../assets/imgs/themes/popup_5.png'
+import body_6 from '../assets/imgs/themes/body_6.png'
+import content_6 from '../assets/imgs/themes/content_6.png'
+import popup_6 from '../assets/imgs/themes/popup_6.png'
+const settings = {
+  themes: [
+    {
+      body: '#ede7da url(' + body_0 + ') repeat',
+      content: '#ede7da url(' + content_0 + ') repeat',
+      popup: '#ede7da url(' + popup_0 + ') repeat',
+    },
+    {
+      body: '#ede7da url(' + body_1 + ') repeat',
+      content: '#ede7da url(' + content_1 + ') repeat',
+      popup: '#ede7da url(' + popup_1 + ') repeat',
+    },
+    {
+      body: '#ede7da url(' + body_2 + ') repeat',
+      content: '#ede7da url(' + content_2 + ') repeat',
+      popup: '#ede7da url(' + popup_2 + ') repeat',
+    },
+    {
+      body: '#ede7da url(' + body_3 + ') repeat',
+      content: '#ede7da url(' + content_3 + ') repeat',
+      popup: '#ede7da url(' + popup_3 + ') repeat',
+    },
+    {
+      body: '#ebcece repeat',
+      content: '#f5e4e4 repeat',
+      popup: '#faeceb repeat',
+    },
+    {
+      body: '#ede7da url(' + body_5 + ') repeat',
+      content: '#ede7da url(' + content_5 + ') repeat',
+      popup: '#ede7da url(' + popup_5 + ') repeat',
+    },
+    {
+      body: '#ede7da url(' + body_6 + ') repeat',
+      content: '#ede7da url(' + content_6 + ') repeat',
+      popup: '#ede7da url(' + popup_6 + ') repeat',
+    },
+  ],
+  fonts: [
+    'Microsoft YaHei, PingFangSC-Regular, HelveticaNeue-Light, Helvetica Neue Light, sans-serif',
+
+    'PingFangSC-Regular, -apple-system, Simsun',
+
+    'Kaiti',
+  ],
+}
+export default settings

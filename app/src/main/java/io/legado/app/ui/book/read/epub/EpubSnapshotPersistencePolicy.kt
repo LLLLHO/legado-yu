@@ -1,1 +1,60 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUubGF5b3V0LkVwdWJSZWFkZXJDaHJvbWVEYXRhCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZS5FcHViUmVhZGVyVGVtcGxhdGUKaW1wb3J0IG9yZy5qc291cC5Kc291cAppbXBvcnQgb2tpby5CeXRlU3RyaW5nLkNvbXBhbmlvbi5kZWNvZGVCYXNlNjQKCmludGVybmFsIG9iamVjdCBFcHViU25hcHNob3RQZXJzaXN0ZW5jZVBvbGljeSB7CiAgICAvKiogVW52ZXJzaW9uZWQgcmVzb3VyY2VzIG9yIHVzZXIgYW5pbWF0aW9uIG11c3QgbmV2ZXIgYmVjb21lIGNyb3NzLXNlc3Npb24gcGl4ZWxzLiAqLwogICAgZnVuIHN1cHBvcnRzKAogICAgICAgIHRlbXBsYXRlOiBFcHViUmVhZGVyVGVtcGxhdGU/LAogICAgICAgIHJldmlld2VkOiBFcHViUmVhZGVyVGVtcGxhdGU/LAogICAgICAgIHNvdXJjZUh0bWw6IFN0cmluZz8sCiAgICAgICAgaGFzUGVuZGluZ1Jlc291cmNlczogQm9vbGVhbiwKICAgICAgICBmaWVsZHM6IEVwdWJSZWFkZXJDaHJvbWVEYXRhCiAgICApOiBCb29sZWFuIHsKICAgICAgICBpZiAodGVtcGxhdGUgPT0gbnVsbCB8fCByZXZpZXdlZCA9PSBudWxsIHx8IHNvdXJjZUh0bWwgPT0gbnVsbCB8fCBoYXNQZW5kaW5nUmVzb3VyY2VzIHx8CiAgICAgICAgICAgIHJldmlld2VkLmlkICFpbiBzZXRPZigiYnVpbHRpbi5hc3VrYV9zeW5jIiwgImJ1aWx0aW4ubWluZWNyYWZ0X2xpdmUiLCAiYnVpbHRpbi5sb3JkX29mX215c3RlcmllcyIpIHx8CiAgICAgICAgICAgICFFcHViVGVtcGxhdGVGcmFtZVBvbGljeS5zdXBwb3J0cyh0ZW1wbGF0ZSwgcmV2aWV3ZWQpCiAgICAgICAgKSByZXR1cm4gZmFsc2UKICAgICAgICBpZiAocmV2aWV3ZWQuaWQgaW4gc2V0T2YoImJ1aWx0aW4ubWluZWNyYWZ0X2xpdmUiLCAiYnVpbHRpbi5sb3JkX29mX215c3RlcmllcyIpICYmCiAgICAgICAgICAgICFSZWdleCgiKD86WzAxXT9cXGR8MlswLTNdKVs677yaXVswLTVdXFxkIikubWF0Y2hlcyhmaWVsZHMudGltZUxhYmVsLnRyaW0oKSkKICAgICAgICApIHJldHVybiBmYWxzZSAvLyBUaGUgdGhlbWUgb3RoZXJ3aXNlIGZhbGxzIGJhY2sgdG8gdGhlIGxvY2FsIGNsb2NrLgogICAgICAgIHZhbCBkb2N1bWVudCA9IEpzb3VwLnBhcnNlKHNvdXJjZUh0bWwpCiAgICAgICAgaWYgKGRvY3VtZW50LnNlbGVjdCgic2NyaXB0LGlmcmFtZSxvYmplY3QsZW1iZWQsdmlkZW8sYXVkaW8sY2FudmFzLHN2ZyxtYXRoLGxpbmsiKS5pc05vdEVtcHR5KCkpIHJldHVybiBmYWxzZQogICAgICAgIHZhbCBzdHlsZXMgPSBkb2N1bWVudC5zZWxlY3QoInN0eWxlIikuam9pblRvU3RyaW5nKCJcbiIpIHsgaXQuZGF0YSgpIH0gKwogICAgICAgICAgICBkb2N1bWVudC5zZWxlY3QoIltzdHlsZV0iKS5qb2luVG9TdHJpbmcoIlxuIikgeyBpdC5hdHRyKCJzdHlsZSIpIH0KICAgICAgICBpZiAoUmVnZXgoInVybFxccypcXCh8QGltcG9ydHxAa2V5ZnJhbWVzfGFuaW1hdGlvbnx0cmFuc2l0aW9uIiwgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UpCiAgICAgICAgICAgICAgICAuY29udGFpbnNNYXRjaEluKHN0eWxlcykKICAgICAgICApIHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiBkb2N1bWVudC5hbGxFbGVtZW50cy5hbGwgeyBlbGVtZW50IC0+CiAgICAgICAgICAgIGVsZW1lbnQuYXR0cmlidXRlcygpLm5vbmUgeyBpdC5rZXkuc3RhcnRzV2l0aCgib24iLCB0cnVlKSB9ICYmCiAgICAgICAgICAgICAgICAhZWxlbWVudC5oYXNBdHRyKCJzcmNzZXQiKSAmJiAhZWxlbWVudC5oYXNBdHRyKCJwb3N0ZXIiKSAmJiAhZWxlbWVudC5oYXNBdHRyKCJiYWNrZ3JvdW5kIikgJiYKICAgICAgICAgICAgICAgICghZWxlbWVudC5oYXNBdHRyKCJzcmMiKSB8fCBzdGFibGVJbWFnZShlbGVtZW50LmF0dHIoInNyYyIpKSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RhYmxlSW1hZ2Uoc291cmNlOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICBpZiAoc291cmNlLnN0YXJ0c1dpdGgoImRhdGE6aW1hZ2UvanBlZztiYXNlNjQsIiwgdHJ1ZSkpIHJldHVybiB0cnVlCiAgICAgICAgaWYgKCFzb3VyY2Uuc3RhcnRzV2l0aCgiZGF0YTppbWFnZS9wbmc7YmFzZTY0LCIsIHRydWUpKSByZXR1cm4gZmFsc2UKICAgICAgICAvLyBQTkcgaXMgc3VwcG9ydGVkLCBBUE5HIGlzIG5vdDogaXRzIGN1cnJlbnQgYW5pbWF0aW9uIGZyYW1lIGlzIG5vdCBwYXJ0IG9mIHRoZSBrZXkuCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIGJ5dGVzID0gc291cmNlLnN1YnN0cmluZ0FmdGVyKCcsJykuZGVjb2RlQmFzZTY0KCk/LnRvQnl0ZUFycmF5KCkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgICAgIGlmIChieXRlcy5zaXplIDwgOCkgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgIHZhciBvZmZzZXQgPSA4CiAgICAgICAgICAgIHdoaWxlIChvZmZzZXQgKyAxMiA8PSBieXRlcy5zaXplKSB7CiAgICAgICAgICAgICAgICB2YWwgbGVuZ3RoID0gKDAuLjMpLmZvbGQoMEwpIHsgdmFsdWUsIGkgLT4gKHZhbHVlIHNobCA4KSBvciAoYnl0ZXNbb2Zmc2V0ICsgaV0udG9Mb25nKCkgYW5kIDI1NSkgfQogICAgICAgICAgICAgICAgaWYgKGxlbmd0aCA+IGJ5dGVzLnNpemUgLSBvZmZzZXQgLSAxMikgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICB2YWwgdHlwZSA9IFN0cmluZyhieXRlcywgb2Zmc2V0ICsgNCwgNCwgQ2hhcnNldHMuVVNfQVNDSUkpCiAgICAgICAgICAgICAgICBpZiAodHlwZSA9PSAiYWNUTCIpIHJldHVybiBmYWxzZQogICAgICAgICAgICAgICAgaWYgKHR5cGUgPT0gIklFTkQiKSByZXR1cm4gdHJ1ZQogICAgICAgICAgICAgICAgb2Zmc2V0ICs9IGxlbmd0aC50b0ludCgpICsgMTIKICAgICAgICAgICAgfQogICAgICAgICAgICBmYWxzZQogICAgICAgIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQogICAgfQoKICAgIGZ1biByZXN0b3JlT3JkZXIocGFnZTogSW50LCBjb3VudDogSW50KTogTGlzdDxJbnQ+ID0KICAgICAgICBsaXN0T2YocGFnZSwgcGFnZSArIDEsIHBhZ2UgKyAyLCBwYWdlIC0gMSwgcGFnZSAtIDIpLmZpbHRlciB7IGl0IGluIDAgdW50aWwgY291bnQgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import io.legado.app.model.localBook.epubcore.layout.EpubReaderChromeData
+import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplate
+import org.jsoup.Jsoup
+import okio.ByteString.Companion.decodeBase64
+
+internal object EpubSnapshotPersistencePolicy {
+    /** Unversioned resources or user animation must never become cross-session pixels. */
+    fun supports(
+        template: EpubReaderTemplate?,
+        reviewed: EpubReaderTemplate?,
+        sourceHtml: String?,
+        hasPendingResources: Boolean,
+        fields: EpubReaderChromeData
+    ): Boolean {
+        if (template == null || reviewed == null || sourceHtml == null || hasPendingResources ||
+            reviewed.id !in setOf("builtin.asuka_sync", "builtin.minecraft_live", "builtin.lord_of_mysteries") ||
+            !EpubTemplateFramePolicy.supports(template, reviewed)
+        ) return false
+        if (reviewed.id in setOf("builtin.minecraft_live", "builtin.lord_of_mysteries") &&
+            !Regex("(?:[01]?\\d|2[0-3])[:：][0-5]\\d").matches(fields.timeLabel.trim())
+        ) return false // The theme otherwise falls back to the local clock.
+        val document = Jsoup.parse(sourceHtml)
+        if (document.select("script,iframe,object,embed,video,audio,canvas,svg,math,link").isNotEmpty()) return false
+        val styles = document.select("style").joinToString("\n") { it.data() } +
+            document.select("[style]").joinToString("\n") { it.attr("style") }
+        if (Regex("url\\s*\\(|@import|@keyframes|animation|transition", RegexOption.IGNORE_CASE)
+                .containsMatchIn(styles)
+        ) return false
+        return document.allElements.all { element ->
+            element.attributes().none { it.key.startsWith("on", true) } &&
+                !element.hasAttr("srcset") && !element.hasAttr("poster") && !element.hasAttr("background") &&
+                (!element.hasAttr("src") || stableImage(element.attr("src")))
+        }
+    }
+
+    private fun stableImage(source: String): Boolean {
+        if (source.startsWith("data:image/jpeg;base64,", true)) return true
+        if (!source.startsWith("data:image/png;base64,", true)) return false
+        // PNG is supported, APNG is not: its current animation frame is not part of the key.
+        return runCatching {
+            val bytes = source.substringAfter(',').decodeBase64()?.toByteArray() ?: return false
+            if (bytes.size < 8) return false
+            var offset = 8
+            while (offset + 12 <= bytes.size) {
+                val length = (0..3).fold(0L) { value, i -> (value shl 8) or (bytes[offset + i].toLong() and 255) }
+                if (length > bytes.size - offset - 12) return false
+                val type = String(bytes, offset + 4, 4, Charsets.US_ASCII)
+                if (type == "acTL") return false
+                if (type == "IEND") return true
+                offset += length.toInt() + 12
+            }
+            false
+        }.getOrDefault(false)
+    }
+
+    fun restoreOrder(page: Int, count: Int): List<Int> =
+        listOf(page, page + 1, page + 2, page - 1, page - 2).filter { it in 0 until count }
+}

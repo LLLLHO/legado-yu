@@ -1,1 +1,222 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KICAgIDwhLS0gWEhUTUwgMS4xIERvY3VtZW50IE1vZGVsIE1vZHVsZSAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CiAgICA8IS0tIGZpbGU6IHhodG1sMTEtbW9kZWwtMS5tb2QKCiAgICAgICAgIFRoaXMgaXMgWEhUTUwgMS4xLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDAxIFczQyAoTUlULCBJTlJJQSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sMTEtbW9kZWwtMS5tb2QsdiAxLjEzIDIwMDEvMDUvMjkgMTY6Mzc6MDEgYWhieSBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VOVElUSUVTIFhIVE1MIDEuMSBEb2N1bWVudCBNb2RlbCAxLjAvL0VOIgogICAgICAgICAgIFNZU1RFTSAiaHR0cDovL3d3dy53My5vcmcvVFIveGh0bWwxMS9EVEQveGh0bWwxMS1tb2RlbC0xLm1vZCIKCiAgICAgICAgIFJldmlzaW9uczoKICAgICAgICAgKG5vbmUpCiAgICAgICAgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gWEhUTUwgMS4xIERvY3VtZW50IE1vZGVsCgogICAgICAgICBUaGlzIG1vZHVsZSBkZXNjcmliZXMgdGhlIGdyb3VwaW5ncyBvZiBlbGVtZW50cyB0aGF0IG1ha2UgdXAKICAgICAgICAgY29tbW9uIGNvbnRlbnQgbW9kZWxzIGZvciBYSFRNTCBlbGVtZW50cy4KCiAgICAgICAgIFhIVE1MIGhhcyB0aHJlZSBiYXNpYyBjb250ZW50IG1vZGVsczoKCiAgICAgICAgICAgICAlSW5saW5lLm1peDsgIGNoYXJhY3Rlci1sZXZlbCBlbGVtZW50cwogICAgICAgICAgICAgJUJsb2NrLm1peDsgICBibG9jay1saWtlIGVsZW1lbnRzLCBlZy4sIHBhcmFncmFwaHMgYW5kIGxpc3RzCiAgICAgICAgICAgICAlRmxvdy5taXg7ICAgIGFueSBibG9jayBvciBpbmxpbmUgZWxlbWVudHMKCiAgICAgICAgIEFueSBwYXJhbWV0ZXIgZW50aXRpZXMgZGVjbGFyZWQgaW4gdGhpcyBtb2R1bGUgbWF5IGJlIHVzZWQKICAgICAgICAgdG8gY3JlYXRlIGVsZW1lbnQgY29udGVudCBtb2RlbHMsIGJ1dCB0aGUgYWJvdmUgdGhyZWUgYXJlCiAgICAgICAgIGNvbnNpZGVyZWQgJ2dsb2JhbCcgKGluc29mYXIgYXMgdGhhdCB0ZXJtIGFwcGxpZXMgaGVyZSkuCgogICAgICAgICBUaGUgcmVzZXJ2ZWQgd29yZCAnI1BDREFUQScgKGluZGljYXRpbmcgYSB0ZXh0IHN0cmluZykgaXMgbm93CiAgICAgICAgIGluY2x1ZGVkIGV4cGxpY2l0bHkgd2l0aCBlYWNoIGVsZW1lbnQgZGVjbGFyYXRpb24gdGhhdCBpcwogICAgICAgICBkZWNsYXJlZCBhcyBtaXhlZCBjb250ZW50LCBhcyBYTUwgcmVxdWlyZXMgdGhhdCB0aGlzIHRva2VuCiAgICAgICAgIG9jY3VyIGZpcnN0IGluIGEgY29udGVudCBtb2RlbCBzcGVjaWZpY2F0aW9uLgogICAgLS0+CiAgICA8IS0tIEV4dGVuZGluZyB0aGUgTW9kZWwKCiAgICAgICAgIFdoaWxlIGluIHNvbWUgY2FzZXMgdGhpcyBtb2R1bGUgbWF5IG5lZWQgdG8gYmUgcmV3cml0dGVuIHRvCiAgICAgICAgIGFjY29tbW9kYXRlIGNoYW5nZXMgdG8gdGhlIGRvY3VtZW50IG1vZGVsLCBtaW5vciBleHRlbnNpb25zCiAgICAgICAgIG1heSBiZSBhY2NvbXBsaXNoZWQgYnkgcmVkZWNsYXJpbmcgYW55IG9mIHRoZSB0aHJlZSAqLmV4dHJhOwogICAgICAgICBwYXJhbWV0ZXIgZW50aXRpZXMgdG8gY29udGFpbiBleHRlbnNpb24gZWxlbWVudCB0eXBlcyBhcyBmb2xsb3dzOgoKICAgICAgICAgICAgICVNaXNjLmV4dHJhOyAgICB3aG9zZSBwYXJlbnQgbWF5IGJlIGFueSBibG9jayBvcgogICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlubGluZSBlbGVtZW50LgoKICAgICAgICAgICAgICVJbmxpbmUuZXh0cmE7ICB3aG9zZSBwYXJlbnQgbWF5IGJlIGFueSBpbmxpbmUgZWxlbWVudC4KCiAgICAgICAgICAgICAlQmxvY2suZXh0cmE7ICAgd2hvc2UgcGFyZW50IG1heSBiZSBhbnkgYmxvY2sgZWxlbWVudC4KCiAgICAgICAgIElmIHVzZWQsIHRoZXNlIHBhcmFtZXRlciBlbnRpdGllcyBtdXN0IGJlIGFuIE9SLXNlcGFyYXRlZAogICAgICAgICBsaXN0IGJlZ2lubmluZyB3aXRoIGFuIE9SIHNlcGFyYXRvciAoInwiKSwgZWcuLCAifCBhIHwgYiB8IGMiCgogICAgICAgICBBbGwgYmxvY2sgYW5kIGlubGluZSAqLmNsYXNzIHBhcmFtZXRlciBlbnRpdGllcyBub3QgcGFydAogICAgICAgICBvZiB0aGUgKnN0cnVjdC5jbGFzcyBjbGFzc2VzIGJlZ2luIHdpdGggInwgIiB0byBhbGxvdyBmb3IKICAgICAgICAgZXhjbHVzaW9uIGZyb20gbWl4ZXMuCiAgICAtLT4KCiAgICA8IS0tIC4uLi4uLi4uLi4uLi4uICBPcHRpb25hbCBFbGVtZW50cyBpbiBoZWFkICAuLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCFFTlRJVFkgJSBIZWFkT3B0cy5taXgiKCAlc2NyaXB0LnFuYW1lOyB8ICVzdHlsZS5xbmFtZTsgfCAlbWV0YS5xbmFtZTsKICAgICAgfCAlbGluay5xbmFtZTsgfCAlb2JqZWN0LnFuYW1lOyApKiI+CgogICAgPCEtLSAuLi4uLi4uLi4uLi4uLi4uLiAgTWlzY2VsbGFuZW91cyBFbGVtZW50cyAgLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gaW5zIGFuZCBkZWwgYXJlIHVzZWQgdG8gZGVub3RlIGVkaXRpbmcgY2hhbmdlcwogICAgLS0+CiAgICA8IUVOVElUWSAlIEVkaXQuY2xhc3MgInwgJWlucy5xbmFtZTsgfCAlZGVsLnFuYW1lOyIgPgoKICAgIDwhLS0gc2NyaXB0IGFuZCBub3NjcmlwdCBhcmUgdXNlZCB0byBjb250YWluIHNjcmlwdHMKICAgICAgICAgYW5kIGFsdGVybmF0aXZlIGNvbnRlbnQKICAgIC0tPgogICAgPCFFTlRJVFkgJSBTY3JpcHQuY2xhc3MgInwgJXNjcmlwdC5xbmFtZTsgfCAlbm9zY3JpcHQucW5hbWU7IiA+CgogICAgPCFFTlRJVFkgJSBNaXNjLmV4dHJhICIiID4KCiAgICA8IS0tIFRoZXNlIGVsZW1lbnRzIGFyZSBuZWl0aGVyIGJsb2NrIG5vciBpbmxpbmUsIGFuZCBjYW4KICAgICAgICAgZXNzZW50aWFsbHkgYmUgdXNlZCBhbnl3aGVyZSBpbiB0aGUgZG9jdW1lbnQgYm9keS4KICAgIC0tPgogICAgPCFFTlRJVFkgJSBNaXNjLmNsYXNzIiVFZGl0LmNsYXNzOwogICAgICAlU2NyaXB0LmNsYXNzOwogICAgICAlTWlzYy5leHRyYTsiPgoKICAgIDwhLS0gLi4uLi4uLi4uLi4uLi4uLi4uLi4gIElubGluZSBFbGVtZW50cyAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IUVOVElUWSAlIElubFN0cnVjdC5jbGFzcyAiJWJyLnFuYW1lOyB8ICVzcGFuLnFuYW1lOyIgPgoKICAgIDwhRU5USVRZICUgSW5sUGhyYXMuY2xhc3MifCAlZW0ucW5hbWU7IHwgJXN0cm9uZy5xbmFtZTsgfCAlZGZuLnFuYW1lOyB8ICVjb2RlLnFuYW1lOwogICAgICB8ICVzYW1wLnFuYW1lOyB8ICVrYmQucW5hbWU7IHwgJXZhci5xbmFtZTsgfCAlY2l0ZS5xbmFtZTsKICAgICAgfCAlYWJici5xbmFtZTsgfCAlYWNyb255bS5xbmFtZTsgfCAlcS5xbmFtZTsiID4KCiAgICA8IUVOVElUWSAlIElubFByZXMuY2xhc3MifCAldHQucW5hbWU7IHwgJWkucW5hbWU7IHwgJWIucW5hbWU7IHwgJWJpZy5xbmFtZTsKICAgICAgfCAlc21hbGwucW5hbWU7IHwgJXN1Yi5xbmFtZTsgfCAlc3VwLnFuYW1lOyIgPgoKICAgIDwhRU5USVRZICUgSTE4bi5jbGFzcyAifCAlYmRvLnFuYW1lOyIgPgoKICAgIDwhRU5USVRZICUgQW5jaG9yLmNsYXNzICJ8ICVhLnFuYW1lOyIgPgoKICAgIDwhRU5USVRZICUgSW5sU3BlY2lhbC5jbGFzcyJ8ICVpbWcucW5hbWU7IHwgJW1hcC5xbmFtZTsKICAgICAgfCAlb2JqZWN0LnFuYW1lOyIgPgoKICAgIDwhRU5USVRZICUgSW5sRm9ybS5jbGFzcyJ8ICVpbnB1dC5xbmFtZTsgfCAlc2VsZWN0LnFuYW1lOyB8ICV0ZXh0YXJlYS5xbmFtZTsKICAgICAgfCAlbGFiZWwucW5hbWU7IHwgJWJ1dHRvbi5xbmFtZTsiID4KCiAgICA8IUVOVElUWSAlIElubGluZS5leHRyYSAiIiA+CgogICAgPCFFTlRJVFkgJSBSdWJ5LmNsYXNzICJ8ICVydWJ5LnFuYW1lOyIgPgoKICAgIDwhLS0gJUlubGluZS5jbGFzczsgaW5jbHVkZXMgYWxsIGlubGluZSBlbGVtZW50cywKICAgICAgICAgdXNlZCBhcyBhIGNvbXBvbmVudCBpbiBtaXhlcwogICAgLS0+CiAgICA8IUVOVElUWSAlIElubGluZS5jbGFzcyIlSW5sU3RydWN0LmNsYXNzOwogICAgICAlSW5sUGhyYXMuY2xhc3M7CiAgICAgICVJbmxQcmVzLmNsYXNzOwogICAgICAlSTE4bi5jbGFzczsKICAgICAgJUFuY2hvci5jbGFzczsKICAgICAgJUlubFNwZWNpYWwuY2xhc3M7CiAgICAgICVJbmxGb3JtLmNsYXNzOwogICAgICAlUnVieS5jbGFzczsKICAgICAgJUlubGluZS5leHRyYTsiPgoKICAgIDwhLS0gJUlubE5vUnVieS5jbGFzczsgaW5jbHVkZXMgYWxsIGlubGluZSBlbGVtZW50cwogICAgICAgICBleGNlcHQgcnVieSwgdXNlZCBhcyBhIGNvbXBvbmVudCBpbiBtaXhlcwogICAgLS0+CiAgICA8IUVOVElUWSAlIElubE5vUnVieS5jbGFzcyIlSW5sU3RydWN0LmNsYXNzOwogICAgICAlSW5sUGhyYXMuY2xhc3M7CiAgICAgICVJbmxQcmVzLmNsYXNzOwogICAgICAlSTE4bi5jbGFzczsKICAgICAgJUFuY2hvci5jbGFzczsKICAgICAgJUlubFNwZWNpYWwuY2xhc3M7CiAgICAgICVJbmxGb3JtLmNsYXNzOwogICAgICAlSW5saW5lLmV4dHJhOyI+CgogICAgPCEtLSAlTm9SdWJ5LmNvbnRlbnQ7IGluY2x1ZGVzIGFsbCBpbmxpbmVzIGV4Y2VwdCBydWJ5CiAgICAtLT4KICAgIDwhRU5USVRZICUgTm9SdWJ5LmNvbnRlbnQiKCAjUENEQVRBCiAgICAgIHwgJUlubE5vUnVieS5jbGFzczsKICAgICAgJU1pc2MuY2xhc3M7ICkqIj4KCiAgICA8IS0tICVJbmxOb0FuY2hvci5jbGFzczsgaW5jbHVkZXMgYWxsIG5vbi1hbmNob3IgaW5saW5lcywKICAgICAgICAgdXNlZCBhcyBhIGNvbXBvbmVudCBpbiBtaXhlcwogICAgLS0+CiAgICA8IUVOVElUWSAlIElubE5vQW5jaG9yLmNsYXNzIiVJbmxTdHJ1Y3QuY2xhc3M7CiAgICAgICVJbmxQaHJhcy5jbGFzczsKICAgICAgJUlubFByZXMuY2xhc3M7CiAgICAgICVJMThuLmNsYXNzOwogICAgICAlSW5sU3BlY2lhbC5jbGFzczsKICAgICAgJUlubEZvcm0uY2xhc3M7CiAgICAgICVSdWJ5LmNsYXNzOwogICAgICAlSW5saW5lLmV4dHJhOyI+CgogICAgPCEtLSAlSW5sTm9BbmNob3IubWl4OyBpbmNsdWRlcyBhbGwgbm9uLWFuY2hvciBpbmxpbmVzCiAgICAtLT4KICAgIDwhRU5USVRZICUgSW5sTm9BbmNob3IubWl4IiVJbmxOb0FuY2hvci5jbGFzczsKICAgICAgJU1pc2MuY2xhc3M7Ij4KCiAgICA8IS0tICVJbmxpbmUubWl4OyBpbmNsdWRlcyBhbGwgaW5saW5lIGVsZW1lbnRzLCBpbmNsdWRpbmcgJU1pc2MuY2xhc3M7CiAgICAtLT4KICAgIDwhRU5USVRZICUgSW5saW5lLm1peCIlSW5saW5lLmNsYXNzOwogICAgICAlTWlzYy5jbGFzczsiPgoKICAgIDwhLS0gLi4uLi4uLi4uLi4uLi4uLi4uLi4uICBCbG9jayBFbGVtZW50cyAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tIEluIHRoZSBIVE1MIDQuMCBEVEQsIGhlYWRpbmcgYW5kIGxpc3QgZWxlbWVudHMgd2VyZSBpbmNsdWRlZAogICAgICAgICBpbiB0aGUgJWJsb2NrOyBwYXJhbWV0ZXIgZW50aXR5LiBUaGUgJUhlYWRpbmcuY2xhc3M7IGFuZAogICAgICAgICAlTGlzdC5jbGFzczsgcGFyYW1ldGVyIGVudGl0aWVzIG11c3Qgbm93IGJlIGluY2x1ZGVkIGV4cGxpY2l0bHkKICAgICAgICAgb24gZWxlbWVudCBkZWNsYXJhdGlvbnMgd2hlcmUgZGVzaXJlZC4KICAgIC0tPgoKICAgIDwhRU5USVRZICUgSGVhZGluZy5jbGFzcyIlaDEucW5hbWU7IHwgJWgyLnFuYW1lOyB8ICVoMy5xbmFtZTsKICAgICAgfCAlaDQucW5hbWU7IHwgJWg1LnFuYW1lOyB8ICVoNi5xbmFtZTsiID4KCiAgICA8IUVOVElUWSAlIExpc3QuY2xhc3MgIiV1bC5xbmFtZTsgfCAlb2wucW5hbWU7IHwgJWRsLnFuYW1lOyIgPgoKICAgIDwhRU5USVRZICUgVGFibGUuY2xhc3MgInwgJXRhYmxlLnFuYW1lOyIgPgoKICAgIDwhRU5USVRZICUgRm9ybS5jbGFzcyAgInwgJWZvcm0ucW5hbWU7IiA+CgogICAgPCFFTlRJVFkgJSBGaWVsZHNldC5jbGFzcyAgInwgJWZpZWxkc2V0LnFuYW1lOyIgPgoKICAgIDwhRU5USVRZICUgQmxrU3RydWN0LmNsYXNzICIlcC5xbmFtZTsgfCAlZGl2LnFuYW1lOyIgPgoKICAgIDwhRU5USVRZICUgQmxrUGhyYXMuY2xhc3MifCAlcHJlLnFuYW1lOyB8ICVibG9ja3F1b3RlLnFuYW1lOyB8ICVhZGRyZXNzLnFuYW1lOyIgPgoKICAgIDwhRU5USVRZICUgQmxrUHJlcy5jbGFzcyAifCAlaHIucW5hbWU7IiA+CgogICAgPCFFTlRJVFkgJSBCbGtTcGVjaWFsLmNsYXNzIiVUYWJsZS5jbGFzczsKICAgICAgJUZvcm0uY2xhc3M7CiAgICAgICVGaWVsZHNldC5jbGFzczsiPgoKICAgIDwhRU5USVRZICUgQmxvY2suZXh0cmEgIiIgPgoKICAgIDwhLS0gJUJsb2NrLmNsYXNzOyBpbmNsdWRlcyBhbGwgYmxvY2sgZWxlbWVudHMsCiAgICAgICAgIHVzZWQgYXMgYW4gY29tcG9uZW50IGluIG1peGVzCiAgICAtLT4KICAgIDwhRU5USVRZICUgQmxvY2suY2xhc3MiJUJsa1N0cnVjdC5jbGFzczsKICAgICAgJUJsa1BocmFzLmNsYXNzOwogICAgICAlQmxrUHJlcy5jbGFzczsKICAgICAgJUJsa1NwZWNpYWwuY2xhc3M7CiAgICAgICVCbG9jay5leHRyYTsiPgoKICAgIDwhLS0gJUJsb2NrLm1peDsgaW5jbHVkZXMgYWxsIGJsb2NrIGVsZW1lbnRzIHBsdXMgJU1pc2MuY2xhc3M7CiAgICAtLT4KICAgIDwhRU5USVRZICUgQmxvY2subWl4IiVIZWFkaW5nLmNsYXNzOwogICAgICB8ICVMaXN0LmNsYXNzOwogICAgICB8ICVCbG9jay5jbGFzczsKICAgICAgJU1pc2MuY2xhc3M7Ij4KCiAgICA8IS0tIC4uLi4uLi4uLi4uLi4uLi4gIEFsbCBDb250ZW50IEVsZW1lbnRzICAuLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSAlRmxvdy5taXg7IGluY2x1ZGVzIGFsbCB0ZXh0IGNvbnRlbnQsIGJsb2NrIGFuZCBpbmxpbmUKICAgIC0tPgogICAgPCFFTlRJVFkgJSBGbG93Lm1peCIlSGVhZGluZy5jbGFzczsKICAgICAgfCAlTGlzdC5jbGFzczsKICAgICAgfCAlQmxvY2suY2xhc3M7CiAgICAgIHwgJUlubGluZS5jbGFzczsKICAgICAgJU1pc2MuY2xhc3M7Ij4KCiAgICA8IS0tIGVuZCBvZiB4aHRtbDExLW1vZGVsLTEubW9kIC0tPgoKCg==
+<!-- ....................................................................... -->
+    <!-- XHTML 1.1 Document Model Module  ...................................... -->
+    <!-- file: xhtml11-model-1.mod
+
+         This is XHTML 1.1, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2001 W3C (MIT, INRIA, Keio), All Rights Reserved.
+         Revision: $Id: xhtml11-model-1.mod,v 1.13 2001/05/29 16:37:01 ahby Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ENTITIES XHTML 1.1 Document Model 1.0//EN"
+           SYSTEM "http://www.w3.org/TR/xhtml11/DTD/xhtml11-model-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- XHTML 1.1 Document Model
+
+         This module describes the groupings of elements that make up
+         common content models for XHTML elements.
+
+         XHTML has three basic content models:
+
+             %Inline.mix;  character-level elements
+             %Block.mix;   block-like elements, eg., paragraphs and lists
+             %Flow.mix;    any block or inline elements
+
+         Any parameter entities declared in this module may be used
+         to create element content models, but the above three are
+         considered 'global' (insofar as that term applies here).
+
+         The reserved word '#PCDATA' (indicating a text string) is now
+         included explicitly with each element declaration that is
+         declared as mixed content, as XML requires that this token
+         occur first in a content model specification.
+    -->
+    <!-- Extending the Model
+
+         While in some cases this module may need to be rewritten to
+         accommodate changes to the document model, minor extensions
+         may be accomplished by redeclaring any of the three *.extra;
+         parameter entities to contain extension element types as follows:
+
+             %Misc.extra;    whose parent may be any block or
+                             inline element.
+
+             %Inline.extra;  whose parent may be any inline element.
+
+             %Block.extra;   whose parent may be any block element.
+
+         If used, these parameter entities must be an OR-separated
+         list beginning with an OR separator ("|"), eg., "| a | b | c"
+
+         All block and inline *.class parameter entities not part
+         of the *struct.class classes begin with "| " to allow for
+         exclusion from mixes.
+    -->
+
+    <!-- ..............  Optional Elements in head  .................. -->
+
+    <!ENTITY % HeadOpts.mix"( %script.qname; | %style.qname; | %meta.qname;
+      | %link.qname; | %object.qname; )*">
+
+    <!-- .................  Miscellaneous Elements  .................. -->
+
+    <!-- ins and del are used to denote editing changes
+    -->
+    <!ENTITY % Edit.class "| %ins.qname; | %del.qname;" >
+
+    <!-- script and noscript are used to contain scripts
+         and alternative content
+    -->
+    <!ENTITY % Script.class "| %script.qname; | %noscript.qname;" >
+
+    <!ENTITY % Misc.extra "" >
+
+    <!-- These elements are neither block nor inline, and can
+         essentially be used anywhere in the document body.
+    -->
+    <!ENTITY % Misc.class"%Edit.class;
+      %Script.class;
+      %Misc.extra;">
+
+    <!-- ....................  Inline Elements  ...................... -->
+
+    <!ENTITY % InlStruct.class "%br.qname; | %span.qname;" >
+
+    <!ENTITY % InlPhras.class"| %em.qname; | %strong.qname; | %dfn.qname; | %code.qname;
+      | %samp.qname; | %kbd.qname; | %var.qname; | %cite.qname;
+      | %abbr.qname; | %acronym.qname; | %q.qname;" >
+
+    <!ENTITY % InlPres.class"| %tt.qname; | %i.qname; | %b.qname; | %big.qname;
+      | %small.qname; | %sub.qname; | %sup.qname;" >
+
+    <!ENTITY % I18n.class "| %bdo.qname;" >
+
+    <!ENTITY % Anchor.class "| %a.qname;" >
+
+    <!ENTITY % InlSpecial.class"| %img.qname; | %map.qname;
+      | %object.qname;" >
+
+    <!ENTITY % InlForm.class"| %input.qname; | %select.qname; | %textarea.qname;
+      | %label.qname; | %button.qname;" >
+
+    <!ENTITY % Inline.extra "" >
+
+    <!ENTITY % Ruby.class "| %ruby.qname;" >
+
+    <!-- %Inline.class; includes all inline elements,
+         used as a component in mixes
+    -->
+    <!ENTITY % Inline.class"%InlStruct.class;
+      %InlPhras.class;
+      %InlPres.class;
+      %I18n.class;
+      %Anchor.class;
+      %InlSpecial.class;
+      %InlForm.class;
+      %Ruby.class;
+      %Inline.extra;">
+
+    <!-- %InlNoRuby.class; includes all inline elements
+         except ruby, used as a component in mixes
+    -->
+    <!ENTITY % InlNoRuby.class"%InlStruct.class;
+      %InlPhras.class;
+      %InlPres.class;
+      %I18n.class;
+      %Anchor.class;
+      %InlSpecial.class;
+      %InlForm.class;
+      %Inline.extra;">
+
+    <!-- %NoRuby.content; includes all inlines except ruby
+    -->
+    <!ENTITY % NoRuby.content"( #PCDATA
+      | %InlNoRuby.class;
+      %Misc.class; )*">
+
+    <!-- %InlNoAnchor.class; includes all non-anchor inlines,
+         used as a component in mixes
+    -->
+    <!ENTITY % InlNoAnchor.class"%InlStruct.class;
+      %InlPhras.class;
+      %InlPres.class;
+      %I18n.class;
+      %InlSpecial.class;
+      %InlForm.class;
+      %Ruby.class;
+      %Inline.extra;">
+
+    <!-- %InlNoAnchor.mix; includes all non-anchor inlines
+    -->
+    <!ENTITY % InlNoAnchor.mix"%InlNoAnchor.class;
+      %Misc.class;">
+
+    <!-- %Inline.mix; includes all inline elements, including %Misc.class;
+    -->
+    <!ENTITY % Inline.mix"%Inline.class;
+      %Misc.class;">
+
+    <!-- .....................  Block Elements  ...................... -->
+
+    <!-- In the HTML 4.0 DTD, heading and list elements were included
+         in the %block; parameter entity. The %Heading.class; and
+         %List.class; parameter entities must now be included explicitly
+         on element declarations where desired.
+    -->
+
+    <!ENTITY % Heading.class"%h1.qname; | %h2.qname; | %h3.qname;
+      | %h4.qname; | %h5.qname; | %h6.qname;" >
+
+    <!ENTITY % List.class "%ul.qname; | %ol.qname; | %dl.qname;" >
+
+    <!ENTITY % Table.class "| %table.qname;" >
+
+    <!ENTITY % Form.class  "| %form.qname;" >
+
+    <!ENTITY % Fieldset.class  "| %fieldset.qname;" >
+
+    <!ENTITY % BlkStruct.class "%p.qname; | %div.qname;" >
+
+    <!ENTITY % BlkPhras.class"| %pre.qname; | %blockquote.qname; | %address.qname;" >
+
+    <!ENTITY % BlkPres.class "| %hr.qname;" >
+
+    <!ENTITY % BlkSpecial.class"%Table.class;
+      %Form.class;
+      %Fieldset.class;">
+
+    <!ENTITY % Block.extra "" >
+
+    <!-- %Block.class; includes all block elements,
+         used as an component in mixes
+    -->
+    <!ENTITY % Block.class"%BlkStruct.class;
+      %BlkPhras.class;
+      %BlkPres.class;
+      %BlkSpecial.class;
+      %Block.extra;">
+
+    <!-- %Block.mix; includes all block elements plus %Misc.class;
+    -->
+    <!ENTITY % Block.mix"%Heading.class;
+      | %List.class;
+      | %Block.class;
+      %Misc.class;">
+
+    <!-- ................  All Content Elements  .................. -->
+
+    <!-- %Flow.mix; includes all text content, block and inline
+    -->
+    <!ENTITY % Flow.mix"%Heading.class;
+      | %List.class;
+      | %Block.class;
+      | %Inline.class;
+      %Misc.class;">
+
+    <!-- end of xhtml11-model-1.mod -->
+
+

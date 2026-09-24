@@ -1,1 +1,37 @@
-LyoKICogRGVjb21waWxlZCB3aXRoIENGUiAwLjE1Mi4KICovCnBhY2thZ2UgY29tLnNjcmlwdAoKaW1wb3J0IGphdmEuaW8uUmVhZGVyCmltcG9ydCBqYXZhLmlvLldyaXRlcgoKaW50ZXJmYWNlIFNjcmlwdENvbnRleHQgewoKICAgIHZhciBlcnJvcldyaXRlcjogV3JpdGVyCgogICAgdmFyIHJlYWRlcjogUmVhZGVyCgogICAgdmFsIHNjb3BlczogTGlzdDxJbnQ+CgogICAgdmFyIHdyaXRlcjogV3JpdGVyCgogICAgZnVuIGdldEF0dHJpYnV0ZShuYW1lOiBTdHJpbmcpOiBBbnk/CgogICAgZnVuIGdldEF0dHJpYnV0ZShuYW1lOiBTdHJpbmcsIHNjb3BlOiBJbnQpOiBBbnk/CgogICAgZnVuIGdldEF0dHJpYnV0ZXNTY29wZShuYW1lOiBTdHJpbmcpOiBJbnQKCiAgICBmdW4gZ2V0QmluZGluZ3Moc2NvcGU6IEludCk6IEJpbmRpbmdzPwoKICAgIGZ1biByZW1vdmVBdHRyaWJ1dGUobmFtZTogU3RyaW5nLCBzY29wZTogSW50KTogQW55PwoKICAgIGZ1biBzZXRBdHRyaWJ1dGUobmFtZTogU3RyaW5nLCB2YWx1ZTogQW55Pywgc2NvcGU6IEludCkKCiAgICBmdW4gc2V0QmluZGluZ3MoYmluZGluZ3M6IEJpbmRpbmdzPywgc2NvcGU6IEludCkKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgRU5HSU5FX1NDT1BFID0gMTAwCiAgICAgICAgY29uc3QgdmFsIEdMT0JBTF9TQ09QRSA9IDIwMAogICAgfQp9
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.script
+
+import java.io.Reader
+import java.io.Writer
+
+interface ScriptContext {
+
+    var errorWriter: Writer
+
+    var reader: Reader
+
+    val scopes: List<Int>
+
+    var writer: Writer
+
+    fun getAttribute(name: String): Any?
+
+    fun getAttribute(name: String, scope: Int): Any?
+
+    fun getAttributesScope(name: String): Int
+
+    fun getBindings(scope: Int): Bindings?
+
+    fun removeAttribute(name: String, scope: Int): Any?
+
+    fun setAttribute(name: String, value: Any?, scope: Int)
+
+    fun setBindings(bindings: Bindings?, scope: Int)
+
+    companion object {
+        const val ENGINE_SCOPE = 100
+        const val GLOBAL_SCOPE = 200
+    }
+}

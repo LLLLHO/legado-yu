@@ -1,1 +1,59 @@
-LyoKICogTGljZW5zZWQgdG8gdGhlIEFwYWNoZSBTb2Z0d2FyZSBGb3VuZGF0aW9uIChBU0YpIHVuZGVyIG9uZSBvciBtb3JlCiAqIGNvbnRyaWJ1dG9yIGxpY2Vuc2UgYWdyZWVtZW50cy4gIFNlZSB0aGUgTk9USUNFIGZpbGUgZGlzdHJpYnV0ZWQgd2l0aAogKiB0aGlzIHdvcmsgZm9yIGFkZGl0aW9uYWwgaW5mb3JtYXRpb24gcmVnYXJkaW5nIGNvcHlyaWdodCBvd25lcnNoaXAuCiAqIFRoZSBBU0YgbGljZW5zZXMgdGhpcyBmaWxlIHRvIFlvdSB1bmRlciB0aGUgQXBhY2hlIExpY2Vuc2UsIFZlcnNpb24gMi4wCiAqICh0aGUgIkxpY2Vuc2UiKTsgeW91IG1heSBub3QgdXNlIHRoaXMgZmlsZSBleGNlcHQgaW4gY29tcGxpYW5jZSB3aXRoCiAqIHRoZSBMaWNlbnNlLiAgWW91IG1heSBvYnRhaW4gYSBjb3B5IG9mIHRoZSBMaWNlbnNlIGF0CiAqCiAqICAgICAgaHR0cDovL3d3dy5hcGFjaGUub3JnL2xpY2Vuc2VzL0xJQ0VOU0UtMi4wCiAqCiAqIFVubGVzcyByZXF1aXJlZCBieSBhcHBsaWNhYmxlIGxhdyBvciBhZ3JlZWQgdG8gaW4gd3JpdGluZywgc29mdHdhcmUKICogZGlzdHJpYnV0ZWQgdW5kZXIgdGhlIExpY2Vuc2UgaXMgZGlzdHJpYnV0ZWQgb24gYW4gIkFTIElTIiBCQVNJUywKICogV0lUSE9VVCBXQVJSQU5USUVTIE9SIENPTkRJVElPTlMgT0YgQU5ZIEtJTkQsIGVpdGhlciBleHByZXNzIG9yIGltcGxpZWQuCiAqIFNlZSB0aGUgTGljZW5zZSBmb3IgdGhlIHNwZWNpZmljIGxhbmd1YWdlIGdvdmVybmluZyBwZXJtaXNzaW9ucyBhbmQKICogbGltaXRhdGlvbnMgdW5kZXIgdGhlIExpY2Vuc2UuCiAqLwoKcGFja2FnZSBtZS5hZzJzLmVwdWJsaWIudXRpbC5jb21tb25zLmlvOwoKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb247CmltcG9ydCBqYXZhLnV0aWwuT2JqZWN0czsKaW1wb3J0IGphdmEudXRpbC5mdW5jdGlvbi5Db25zdW1lcjsKCi8qKgogKiBMaWtlIHtAbGluayBDb25zdW1lcn0gYnV0IHRocm93cyB7QGxpbmsgSU9FeGNlcHRpb259LgogKgogKiBAcGFyYW0gPFQ+IHRoZSB0eXBlIG9mIHRoZSBpbnB1dCB0byB0aGUgb3BlcmF0aW9ucy4KICogQHNpbmNlIDIuNwogKi8KQEZ1bmN0aW9uYWxJbnRlcmZhY2UKcHVibGljIGludGVyZmFjZSBJT0NvbnN1bWVyPFQ+IHsKCiAgICAvKioKICAgICAqIFBlcmZvcm1zIHRoaXMgb3BlcmF0aW9uIG9uIHRoZSBnaXZlbiBhcmd1bWVudC4KICAgICAqCiAgICAgKiBAcGFyYW0gdCB0aGUgaW5wdXQgYXJndW1lbnQKICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gaWYgYW4gSS9PIGVycm9yIG9jY3Vycy4KICAgICAqLwogICAgdm9pZCBhY2NlcHQoVCB0KSB0aHJvd3MgSU9FeGNlcHRpb247CgogICAgLyoqCiAgICAgKiBSZXR1cm5zIGEgY29tcG9zZWQge0Bjb2RlIElvQ29uc3VtZXJ9IHRoYXQgcGVyZm9ybXMsIGluIHNlcXVlbmNlLCB0aGlzIG9wZXJhdGlvbiBmb2xsb3dlZCBieSB0aGUge0Bjb2RlIGFmdGVyfQogICAgICogb3BlcmF0aW9uLiBJZiBwZXJmb3JtaW5nIGVpdGhlciBvcGVyYXRpb24gdGhyb3dzIGFuIGV4Y2VwdGlvbiwgaXQgaXMgcmVsYXllZCB0byB0aGUgY2FsbGVyIG9mIHRoZSBjb21wb3NlZAogICAgICogb3BlcmF0aW9uLiBJZiBwZXJmb3JtaW5nIHRoaXMgb3BlcmF0aW9uIHRocm93cyBhbiBleGNlcHRpb24sIHRoZSB7QGNvZGUgYWZ0ZXJ9IG9wZXJhdGlvbiB3aWxsIG5vdCBiZSBwZXJmb3JtZWQuCiAgICAgKgogICAgICogQHBhcmFtIGFmdGVyIHRoZSBvcGVyYXRpb24gdG8gcGVyZm9ybSBhZnRlciB0aGlzIG9wZXJhdGlvbgogICAgICogQHJldHVybiBhIGNvbXBvc2VkIHtAY29kZSBDb25zdW1lcn0gdGhhdCBwZXJmb3JtcyBpbiBzZXF1ZW5jZSB0aGlzIG9wZXJhdGlvbiBmb2xsb3dlZCBieSB0aGUge0Bjb2RlIGFmdGVyfQogICAgICogb3BlcmF0aW9uCiAgICAgKiBAdGhyb3dzIE51bGxQb2ludGVyRXhjZXB0aW9uIGlmIHtAY29kZSBhZnRlcn0gaXMgbnVsbAogICAgICovCiAgICBAU3VwcHJlc3NXYXJuaW5ncygidW51c2VkIikKICAgIGRlZmF1bHQgSU9Db25zdW1lcjxUPiBhbmRUaGVuKGZpbmFsIElPQ29uc3VtZXI8PyBzdXBlciBUPiBhZnRlcikgewogICAgICAgIE9iamVjdHMucmVxdWlyZU5vbk51bGwoYWZ0ZXIpOwogICAgICAgIHJldHVybiAoZmluYWwgVCB0KSAtPiB7CiAgICAgICAgICAgIGFjY2VwdCh0KTsKICAgICAgICAgICAgYWZ0ZXIuYWNjZXB0KHQpOwogICAgICAgIH07CiAgICB9Cn0K
+/*
+ * Licensed to the Apache Software Foundation (ASF) under one or more
+ * contributor license agreements.  See the NOTICE file distributed with
+ * this work for additional information regarding copyright ownership.
+ * The ASF licenses this file to You under the Apache License, Version 2.0
+ * (the "License"); you may not use this file except in compliance with
+ * the License.  You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+package me.ag2s.epublib.util.commons.io;
+
+import java.io.IOException;
+import java.util.Objects;
+import java.util.function.Consumer;
+
+/**
+ * Like {@link Consumer} but throws {@link IOException}.
+ *
+ * @param <T> the type of the input to the operations.
+ * @since 2.7
+ */
+@FunctionalInterface
+public interface IOConsumer<T> {
+
+    /**
+     * Performs this operation on the given argument.
+     *
+     * @param t the input argument
+     * @throws IOException if an I/O error occurs.
+     */
+    void accept(T t) throws IOException;
+
+    /**
+     * Returns a composed {@code IoConsumer} that performs, in sequence, this operation followed by the {@code after}
+     * operation. If performing either operation throws an exception, it is relayed to the caller of the composed
+     * operation. If performing this operation throws an exception, the {@code after} operation will not be performed.
+     *
+     * @param after the operation to perform after this operation
+     * @return a composed {@code Consumer} that performs in sequence this operation followed by the {@code after}
+     * operation
+     * @throws NullPointerException if {@code after} is null
+     */
+    @SuppressWarnings("unused")
+    default IOConsumer<T> andThen(final IOConsumer<? super T> after) {
+        Objects.requireNonNull(after);
+        return (final T t) -> {
+            accept(t);
+            after.accept(t);
+        };
+    }
+}

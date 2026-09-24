@@ -1,1 +1,98 @@
-IyDlrprml7bku7vliqHluK7liqkKCuWumuaXtuS7u+WKoeeUseS6lOWtl+autSBDcm9uIOmpseWKqO+8jOaMieiuoeWIkuaJp+ihjOWQjOatpSBKYXZhU2NyaXB044CC6ISa5pys546v5aKD5LiO5Lmm5rqQ6KeE5YiZ5LiA6Ie077yM5bm25aSN55So55m75b2V44CBQ29va2llIOS4jue8k+WtmOiDveWKm+OAguiEmuacrOeahOacgOe7iOi/lOWbnuWAvOS8muaMiei/lOWbnuWNj+iuruino+aekOS4uuabtOaWsOebruW9leaIluWPkemAgemAmuefpeetieWKqOS9nOOAggoKIyMgQ3JvbiDooajovr7lvI8KCuagvOW8j+S4uiBg5YiGIOaXtiDml6Ug5pyIIOWRqGDvvIzkvb/nlKjnqbrmoLzliIbpmpTvvIzmjInorr7lpIfmnKzlnLDml7bljLrov5DooYzvvIzmnIDlsI/nspLluqbkuLrkuIDliIbpkp/jgIIKCnwg6KGo6L6+5byPIHwg6K+05piOIHwKfC0tLS0tLS0tfC0tLS0tLXwKfCBgKi81ICogKiAqICpgIHwg5q+PIDUg5YiG6ZKfIHwKfCBgMCA5ICogKiAqYCB8IOavj+WkqSAwOTowMCB8CnwgYDAgOSAqICogMWAgfCDmr4/lkajkuIAgMDk6MDAgfAp8IGAwIDAgMSAqICpgIHwg5q+P5pyIIDEg5pelIDAwOjAwIHwKfCBgMCA4LDIwICogKiAqYCB8IOavj+WkqSAwODowMCDlkowgMjA6MDAgfAp8IGAqLzMwIDYtMjMgKiAqICpgIHwgMDY6MDAg6IezIDIzOjAwIOS5i+mXtOavjyAzMCDliIbpkp8gfAoK5Y+v5L2/55So55qE56ym5Y+377yaCgotIGAqYCDooajnpLrku7vmhI/lgLzvvIxgP2Ag5LiOIGAqYCDnm7jlkIwKLSBgLGAg6KGo56S65aSa5Liq5YC8Ci0gYC1gIOihqOekuuiMg+WbtAotIGAvYCDooajnpLrmraXplb8KCuWPluWAvOiMg+WbtO+8muWIhiBgMC01OWDvvIzml7YgYDAtMjNg77yM5pelIGAxLTMxYO+8jOaciCBgMS0xMmDvvIzlkaggYDAtN2DvvIzlhbbkuK3lkajml6Xlj6/lhpkgYDBgIOaIliBgN2DjgIIKCuaXpeS4juWRqOWQjOaXtuWPl+mZkOaXtuaMiSBPUiDljLnphY3jgILkvovlpoIgYDMwIDkgMS03ICogMWAg5Lya5Yy56YWN5q+P5pyIIDEg6IezIDcg5pel55qEIDA5OjMw77yM5Lul5Y+K5q+P5Liq5ZGo5LiA55qEIDA5OjMw44CCCgojIyDov5Tlm57ljY/orq4KCuiEmuacrOWPr+S7pei/lOWbnuWKqOS9nOaVsOe7hO+8mgoKYGBganNvbgpbCiAgeyAidHlwZSI6ICJyZWZyZXNoVG9jIiwgImJvb2tVcmwiOiAiaHR0cHM6Ly8uLi4iIH0sCiAgeyAidHlwZSI6ICJub3RpZnkiLCAidGl0bGUiOiAi5a6M5oiQIiwgImNvbnRlbnQiOiAi5YWo6YOo5pu05paw5a6M5q+VIiB9Cl0KYGBgCgrkuZ/lj6/ku6Xov5Tlm57ljZXkuKrliqjkvZzlr7nosaHvvJoKCmBgYGpzb24KeyAidHlwZSI6ICJub3RpZnkiLCAidGl0bGUiOiAi562+5YiwIiwgImNvbnRlbnQiOiAi5bey562+5YiwIHt0aW1lfSIgfQpgYGAKCuaIluWwhuWKqOS9nOaVsOe7hOaUvuWcqCBgYWN0aW9uc2Ag5a2X5q615Lit77yaCgpgYGBqc29uCnsKICAiYWN0aW9ucyI6IFsKICAgIHsgInR5cGUiOiAicmVmcmVzaFRvYyIsICJib29rVXJsIjogImh0dHBzOi8vLi4uIiB9CiAgXQp9CmBgYAoK6L+U5ZueIGBudWxsYCDmiJbml6Dms5Xop6PmnpDnmoTnu5Pmnpzml7bop4bkuLrmsqHmnInliqjkvZzjgIIKCiMjIOabtOaWsOS5puexjeebruW9lQoKYHJlZnJlc2hUb2NgIOaMiSBgYm9va1VybGAg57K+56Gu5p+l5om+5Lmm5p625Lit55qE5Lmm57GN5bm25Yi35paw55uu5b2V77yM5Y+v6YCJ5Y+R6YCB5pu05paw6YCa55+l5oiW57yT5a2Y5paw56ug6IqC44CCCgpgYGBqc29uCnsKICAidHlwZSI6ICJyZWZyZXNoVG9jIiwKICAiYm9va1VybCI6ICJodHRwczovL2V4YW1wbGUuY29tL2Jvb2svMTIzIiwKICAibm90aWZ5IjogewogICAgImVuYWJsZSI6IHRydWUsCiAgICAibWluQ291bnQiOiAxLAogICAgInRpdGxlIjogIuOAintib29rfeOAi+abtOaWsOS6hiIsCiAgICAiY29udGVudCI6ICLmlrDlop4ge25ld0NvdW50fSDnq6BcbuacgOaWsO+8mntjaGFwdGVyfVxu5pe26Ze077yae3RpbWV9IgogIH0sCiAgImNhY2hlIjogewogICAgImVuYWJsZSI6IHRydWUKICB9Cn0KYGBgCgrpgJrnn6XmlofmoYjmlK/mjIEgYHtib29rfWDjgIFge2F1dGhvcn1g44CBYHtuZXdDb3VudH1g44CBYHtjaGFwdGVyfWAg5ZKMIGB7dGltZX1gIOWNoOS9jeespuOAguayoeacieaWsOWinueroOiKguaXtuS4jeS8muWPkemAgemAmuefpeOAggoKIyMg5Y+R6YCB6YCa55+lCgpgYGBqc29uCnsKICAidHlwZSI6ICJub3RpZnkiLAogICJ0aXRsZSI6ICLmr4/ml6Xnrb7liLAiLAogICJjb250ZW50IjogIuW3suWujOaIkFxu5pe26Ze077yae3RpbWV9IiwKICAibGV2ZWwiOiAiaGlnaCIsCiAgImlkIjogMQp9CmBgYAoKYGxldmVsYCDlj6/kvb/nlKggYGhpZ2hg44CBYGVycm9yYOOAgWBmYWlsYOOAgWBmYWlsZWRgIOaIliBgbG93YO+8m+ebuOWQjCBgaWRgIOeahOmAmuefpeS8muS6kuebuOabv+aNouOAgumAmuefpeaWh+ahiOaUr+aMgSBge3Rhc2t9YCDlkowgYHt0aW1lfWAg5Y2g5L2N56ym44CCCgojIyDku7vliqHlrZfmrrUKCue8lui+kemhteWPr+S7pemFjee9ruWQjeensOOAgeWQr+eUqOeKtuaAgeOAgUNyb27jgIHohJrmnKzlkozlpIfms6jvvIzku6Xlj4ror7fmsYLlpLTjgIFKYXZhU2NyaXB0IOW6k+OAgeW5tuWPkeeOh+OAgeeZu+W9lSBVUkzjgIHnmbvlvZUgVUnjgIHnmbvlvZXmo4Dmn6XohJrmnKzlkowgQ29va2llSmFy44CC6ISa5pys5Y+v55u05o6l5aGr5YaZIEphdmFTY3JpcHTvvIzkuZ/lhbzlrrnlpJblsYIgYEBqczpgIOaIliBgPGpzPi4uLjwvanM+YCDljIXoo7njgIIKCuS4iuasoei/kOihjOaXtumXtOOAgeaJp+ihjOe7k+aenOOAgemUmeivr+WSjOaXpeW/l+eUseW6lOeUqOe7tOaKpO+8jOWvvOWFpeaXtuS4jemcgOimgeWhq+WGmeOAguWumuaXtuS7u+WKoeaAu+W8gOWFs+W8gOWQr+WQju+8jOW3suWQr+eUqOeahOS7u+WKoeaJjeS8muaMiSBDcm9uIOiHquWKqOaJp+ihjOOAggo=
+# 定时任务帮助
+
+定时任务由五字段 Cron 驱动，按计划执行同步 JavaScript。脚本环境与书源规则一致，并复用登录、Cookie 与缓存能力。脚本的最终返回值会按返回协议解析为更新目录或发送通知等动作。
+
+## Cron 表达式
+
+格式为 `分 时 日 月 周`，使用空格分隔，按设备本地时区运行，最小粒度为一分钟。
+
+| 表达式 | 说明 |
+|--------|------|
+| `*/5 * * * *` | 每 5 分钟 |
+| `0 9 * * *` | 每天 09:00 |
+| `0 9 * * 1` | 每周一 09:00 |
+| `0 0 1 * *` | 每月 1 日 00:00 |
+| `0 8,20 * * *` | 每天 08:00 和 20:00 |
+| `*/30 6-23 * * *` | 06:00 至 23:00 之间每 30 分钟 |
+
+可使用的符号：
+
+- `*` 表示任意值，`?` 与 `*` 相同
+- `,` 表示多个值
+- `-` 表示范围
+- `/` 表示步长
+
+取值范围：分 `0-59`，时 `0-23`，日 `1-31`，月 `1-12`，周 `0-7`，其中周日可写 `0` 或 `7`。
+
+日与周同时受限时按 OR 匹配。例如 `30 9 1-7 * 1` 会匹配每月 1 至 7 日的 09:30，以及每个周一的 09:30。
+
+## 返回协议
+
+脚本可以返回动作数组：
+
+```json
+[
+  { "type": "refreshToc", "bookUrl": "https://..." },
+  { "type": "notify", "title": "完成", "content": "全部更新完毕" }
+]
+```
+
+也可以返回单个动作对象：
+
+```json
+{ "type": "notify", "title": "签到", "content": "已签到 {time}" }
+```
+
+或将动作数组放在 `actions` 字段中：
+
+```json
+{
+  "actions": [
+    { "type": "refreshToc", "bookUrl": "https://..." }
+  ]
+}
+```
+
+返回 `null` 或无法解析的结果时视为没有动作。
+
+## 更新书籍目录
+
+`refreshToc` 按 `bookUrl` 精确查找书架中的书籍并刷新目录，可选发送更新通知或缓存新章节。
+
+```json
+{
+  "type": "refreshToc",
+  "bookUrl": "https://example.com/book/123",
+  "notify": {
+    "enable": true,
+    "minCount": 1,
+    "title": "《{book}》更新了",
+    "content": "新增 {newCount} 章\n最新：{chapter}\n时间：{time}"
+  },
+  "cache": {
+    "enable": true
+  }
+}
+```
+
+通知文案支持 `{book}`、`{author}`、`{newCount}`、`{chapter}` 和 `{time}` 占位符。没有新增章节时不会发送通知。
+
+## 发送通知
+
+```json
+{
+  "type": "notify",
+  "title": "每日签到",
+  "content": "已完成\n时间：{time}",
+  "level": "high",
+  "id": 1
+}
+```
+
+`level` 可使用 `high`、`error`、`fail`、`failed` 或 `low`；相同 `id` 的通知会互相替换。通知文案支持 `{task}` 和 `{time}` 占位符。
+
+## 任务字段
+
+编辑页可以配置名称、启用状态、Cron、脚本和备注，以及请求头、JavaScript 库、并发率、登录 URL、登录 UI、登录检查脚本和 CookieJar。脚本可直接填写 JavaScript，也兼容外层 `@js:` 或 `<js>...</js>` 包裹。
+
+上次运行时间、执行结果、错误和日志由应用维护，导入时不需要填写。定时任务总开关开启后，已启用的任务才会按 Cron 自动执行。

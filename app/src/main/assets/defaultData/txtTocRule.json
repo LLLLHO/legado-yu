@@ -1,1 +1,210 @@
-WwogIHsKICAgICJpZCI6IC0xLAogICAgImVuYWJsZSI6IHRydWUsCiAgICAibmFtZSI6ICLnm67lvZUo5Y6756m655m9KSIsCiAgICAicnVsZSI6ICIoPzw9W+OAgFxcc10pKD865bqP56ugfOallOWtkHzmraPmlocoPyHlrox857uTKXznu4jnq6B85ZCO6K6wfOWwvuWjsHznlarlpJZ856ysXFxzezAsNH1bXFxk44CH6Zu25LiA5LqM5Lik5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2B55m+5Y2D5LiH5aO56LSw5Y+B6IKG5LyN6ZmG5p+S5o2M546W5ou+5L2w5LufXSs/XFxzezAsNH0oPzrnq6B86IqCKD8h6K++KXzljbd86ZuGKD8hW+WQiOWSjF0pKSkuezAsMzB9JCIsCiAgICAiZXhhbXBsZSI6ICLnrKzkuIDnq6Ag5YGH6KOF56ys5LiA56ug5YmN6Z2i5pyJ56m655m95L2G5oiR5LiN6KaBIiwKICAgICJzZXJpYWxOdW1iZXIiOiAwCiAgfSwKICB7CiAgICAiaWQiOiAtMiwKICAgICJlbmFibGUiOiB0cnVlLAogICAgIm5hbWUiOiAi55uu5b2VIiwKICAgICJydWxlIjogIl5bIOOAgFxcdF17MCw0fSg/OuW6j+eroHzmpZTlrZB85q2j5paHKD8h5a6MfOe7kyl857uI56ugfOWQjuiusHzlsL7lo7B855Wq5aSWfOesrFxcc3swLDR9W1xcZOOAh+mbtuS4gOS6jOS4pOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgeeZvuWNg+S4h+Wjuei0sOWPgeiChuS8jemZhuafkuaNjOeOluaLvuS9sOS7n10rP1xcc3swLDR9KD8656ugfOiKgig/Ieivvil85Y23fOmbhig/IVvlkIjlkoxdKXzpg6goPyFb5YiG6LWb5ri4XSl856+HKD8h5bygKSkpLnswLDMwfSQiLAogICAgImV4YW1wbGUiOiAi56ys5LiA56ugIOagh+WHhueahOeypOivreWwseaYr+i/meagtyIsCiAgICAic2VyaWFsTnVtYmVyIjogMQogIH0sCiAgewogICAgImlkIjogLTMsCiAgICAiZW5hYmxlIjogZmFsc2UsCiAgICAibmFtZSI6ICLnm67lvZUo5Yy56YWN566A5LuLKSIsCiAgICAicnVsZSI6ICIoPzw9W+OAgFxcc10pKD86KD865YaF5a65fOaWh+eroCk/566A5LuLfOaWh+ahiHzliY3oqIB85bqP56ugfOallOWtkHzmraPmlocoPyHlrox857uTKXznu4jnq6B85ZCO6K6wfOWwvuWjsHznlarlpJZ856ysXFxzezAsNH1bXFxk44CH6Zu25LiA5LqM5Lik5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2B55m+5Y2D5LiH5aO56LSw5Y+B6IKG5LyN6ZmG5p+S5o2M546W5ou+5L2w5LufXSs/XFxzezAsNH0oPzrnq6B86IqCKD8h6K++KXzljbd86ZuGKD8hW+WQiOWSjF0pfOmDqCg/IVvliIbotZvmuLhdKXzlm54oPyFb5ZCI5p2l5LqL5Y67XSl85Zy6KD8hW+WSjOWQiOavlOeUteaYr10pfOevhyg/IeW8oCkpKS57MCwzMH0kIiwKICAgICJleGFtcGxlIjogIueugOS7iyDogIHlpKvor7jokZvmnZHlpKsiLAogICAgInNlcmlhbE51bWJlciI6IDIKICB9LAogIHsKICAgICJpZCI6IC00LAogICAgImVuYWJsZSI6IGZhbHNlLAogICAgIm5hbWUiOiAi55uu5b2VKOWPpOWFuOOAgei9u+Wwj+ivtOWkh+eUqCkiLAogICAgInJ1bGUiOiAiXlsg44CAXFx0XXswLDR9KD865bqP56ugfOallOWtkHzmraPmlocoPyHlrox857uTKXznu4jnq6B85ZCO6K6wfOWwvuWjsHznlarlpJZ856ysXFxzezAsNH1bXFxk44CH6Zu25LiA5LqM5Lik5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2B55m+5Y2D5LiH5aO56LSw5Y+B6IKG5LyN6ZmG5p+S5o2M546W5ou+5L2w5LufXSs/XFxzezAsNH0oPzrnq6B86IqCKD8h6K++KXzljbd86ZuGKD8hW+WQiOWSjF0pfOmDqCg/IVvliIbotZvmuLhdKXzlm54oPyFb5ZCI5p2l5LqL5Y67XSl85Zy6KD8hW+WSjOWQiOavlOeUteaYr10pfOivnXznr4coPyHlvKApKSkuezAsMzB9JCIsCiAgICAiZXhhbXBsZSI6ICLnrKzkuIDnq6Ag5q+U5LiK6Z2i5Y+q5aSa5LqG5Zue5ZKM6K+dIiwKICAgICJzZXJpYWxOdW1iZXIiOiAzCiAgfSwKICB7CiAgICAiaWQiOiAtNSwKICAgICJlbmFibGUiOiBmYWxzZSwKICAgICJuYW1lIjogIuaVsOWtlyjnuq/mlbDlrZfmoIfpopgpIiwKICAgICJydWxlIjogIig/PD1b44CAXFxzXSlcXGQrXFwuP1sg44CAXFx0XXswLDR9JCIsCiAgICAiZXhhbXBsZSI6ICIxMiIsCiAgICAic2VyaWFsTnVtYmVyIjogNAogIH0sCiAgewogICAgImlkIjogLTYsCiAgICAiZW5hYmxlIjogZmFsc2UsCiAgICAibmFtZSI6ICLlpKflhpnmlbDlrZco57qv5pWw5a2X5qCH6aKYKSIsCiAgICAicnVsZSI6ICIoPzw9W+OAgFxcc10pW+mbtuS4gOS6jOS4pOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgeeZvuWNg+S4h+Wjuei0sOWPgeiChuS8jemZhuafkuaNjOeOluaLvuS9sOS7n117MSwxMn1bIOOAgFxcdF17MCw0fSQiLAogICAgImV4YW1wbGUiOiAi5LiA55m+5LiD5Y2BIiwKICAgICJzZXJpYWxOdW1iZXIiOiA1CiAgfSwKICB7CiAgICAiaWQiOiAtNywKICAgICJlbmFibGUiOiBmYWxzZSwKICAgICJuYW1lIjogIuaVsOWtl+a3t+WQiCjnuq/mlbDlrZfmoIfpopgpIiwKICAgICJydWxlIjogIig/PD1b44CAXFxzXSlb6Zu25LiA5LqM5Lik5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2B55m+5Y2D5LiH5aO56LSw5Y+B6IKG5LyN6ZmG5p+S5o2M546W5ou+5L2w5LufXFxkXXsxLDEyfVsg44CAXFx0XXswLDR9JCIsCiAgICAiZXhhbXBsZSI6ICIxMlxu5LiA55m+5LiD5Y2BIiwKICAgICJzZXJpYWxOdW1iZXIiOiA2CiAgfSwKICB7CiAgICAiaWQiOiAtOCwKICAgICJlbmFibGUiOiB0cnVlLAogICAgIm5hbWUiOiAi5pWw5a2XIOWIhumalOespiDmoIfpopjlkI3np7AiLAogICAgInJ1bGUiOiAiXlsg44CAXFx0XXswLDR9XFxkezEsNX1bOu+8miwu77yMIOOAgV/igJRcXC1dLnsxLDMwfSQiLAogICAgImV4YW1wbGUiOiAiMeOAgei/meS4quWwseaYr+agh+mimCIsCiAgICAic2VyaWFsTnVtYmVyIjogNwogIH0sCiAgewogICAgImlkIjogLTksCiAgICAiZW5hYmxlIjogdHJ1ZSwKICAgICJuYW1lIjogIuWkp+WGmeaVsOWtlyDliIbpmpTnrKYg5qCH6aKY5ZCN56ewIiwKICAgICJydWxlIjogIl5bIOOAgFxcdF17MCw0fSg/OuW6j+eroHzmpZTlrZB85q2j5paHKD8h5a6MfOe7kyl857uI56ugfOWQjuiusHzlsL7lo7B855Wq5aSWfFvpm7bkuIDkuozkuKTkuInlm5vkupTlha3kuIPlhavkuZ3ljYHnmb7ljYPkuIflo7notLDlj4HogobkvI3pmYbmn5LmjYznjpbmi77kvbDku59dezEsOH3nq6A/KVsg44CBX+KAlFxcLV0uezEsMzB9JCIsCiAgICAiZXhhbXBsZSI6ICLkuIDjgIHlj6rmnInliY3pnaLnmoTmlbDlrZfmnInlt67liKtcbuS6jOWNgeWbm+eroCDmiJHnno7nvJbnmoTmoIfpopgiLAogICAgInNlcmlhbE51bWJlciI6IDgKICB9LAogIHsKICAgICJpZCI6IC0xMCwKICAgICJlbmFibGUiOiBmYWxzZSwKICAgICJuYW1lIjogIuaVsOWtl+a3t+WQiCDliIbpmpTnrKYg5qCH6aKY5ZCN56ewIiwKICAgICJydWxlIjogIl5bIOOAgFxcdF17MCw0fSg/OuW6j+eroHzmpZTlrZB85q2j5paHKD8h5a6MfOe7kyl857uI56ugfOWQjuiusHzlsL7lo7B855Wq5aSWfFvpm7bkuIDkuozkuKTkuInlm5vkupTlha3kuIPlhavkuZ3ljYHnmb7ljYPkuIflo7notLDlj4HogobkvI3pmYbmn5LmjYznjpbmi77kvbDku59dezEsOH3nq6A/WyDjgIFf4oCUXFwtXXxcXGR7MSw1feeroD9bOu+8miwu77yMIOOAgV/igJRcXC1dKS57MCwzMH0kIiwKICAgICJleGFtcGxlIjogIjHjgIHkurrlj4LlhazpuKFcbuS6jOeZvuS6jOWNgeeroCBib3kgbmV4dCBkb29yIiwKICAgICJzZXJpYWxOdW1iZXIiOiA5CiAgfSwKICB7CiAgICAiaWQiOiAtMTEsCiAgICAiZW5hYmxlIjogdHJ1ZSwKICAgICJuYW1lIjogIuato+aWhyDmoIfpopgv5bqP5Y+3IiwKICAgICJydWxlIjogIl5bIOOAgFxcdF17MCw0feato+aWh1sg44CAXXsxLDR9LnswLDIwfSQiLAogICAgImV4YW1wbGUiOiAi5q2j5paHIOaIkeWltuW4uOWxsei1teWtkOm+mSIsCiAgICAic2VyaWFsTnVtYmVyIjogMTAKICB9LAogIHsKICAgICJpZCI6IC0xMiwKICAgICJlbmFibGUiOiB0cnVlLAogICAgIm5hbWUiOiAiQ2hhcHRlci9TZWN0aW9uL1BhcnQvRXBpc29kZSDluo/lj7cg5qCH6aKYIiwKICAgICJydWxlIjogIl5bIOOAgFxcdF17MCw0fSg/OltDY11oYXB0ZXJ8W1NzXWVjdGlvbnxbUHBdYXJ0fO+8sO+8oe+8su+8tHxbTm5dW29PXVsu44CBXXxbRWVdcGlzb2RlfCg/OuWGheWuuXzmlofnq6ApP+eugOS7i3zmlofmoYh85YmN6KiAfOW6j+eroHzmpZTlrZB85q2j5paHKD8h5a6MfOe7kyl857uI56ugfOWQjuiusHzlsL7lo7B855Wq5aSWKVxcc3swLDR9XFxkezEsNH0uezAsMzB9JCIsCiAgICAiZXhhbXBsZSI6ICJDaGFwdGVyIDEgTXlHcmFuZG1hSXNOQiIsCiAgICAic2VyaWFsTnVtYmVyIjogMTEKICB9LAogIHsKICAgICJpZCI6IC0xMywKICAgICJlbmFibGUiOiBmYWxzZSwKICAgICJuYW1lIjogIkNoYXB0ZXIo5Y67566A5LuLKSIsCiAgICAicnVsZSI6ICJeWyDjgIBcXHRdezAsNH0oPzpbQ2NdaGFwdGVyfFtTc11lY3Rpb258W1BwXWFydHzvvLDvvKHvvLLvvLR8W05uXVtPb11cXC58W0VlXXBpc29kZSlcXHN7MCw0fVxcZHsxLDR9LnswLDMwfSQiLAogICAgImV4YW1wbGUiOiAiQ2hhcHRlciAxIE15R3JhbmRtYUlzTkIiLAogICAgInNlcmlhbE51bWJlciI6IDEyCiAgfSwKICB7CiAgICAiaWQiOiAtMTQsCiAgICAiZW5hYmxlIjogdHJ1ZSwKICAgICJuYW1lIjogIueJueauiuespuWPtyDluo/lj7cg5qCH6aKYIiwKICAgICJydWxlIjogIig/PD1bXFxz44CAXSlb44CQ44CU44CW44CM44CO44CI77y7XFxbXSg/OuesrHxbQ2NdaGFwdGVyKVtcXGTpm7bkuIDkuozkuKTkuInlm5vkupTlha3kuIPlhavkuZ3ljYHnmb7ljYPkuIflo7notLDlj4HogobkvI3pmYbmn5LmjYznjpbmi77kvbDku59dezEsMTB9W+eroOiKgl0uezAsMjB9JCIsCiAgICAiZXhhbXBsZSI6ICLjgJDnrKzkuIDnq6Ag5ZCO6Z2i55qE56ym5Y+35Y+v5Lul5rKh5pyJIiwKICAgICJzZXJpYWxOdW1iZXIiOiAxMwogIH0sCiAgewogICAgImlkIjogLTE1LAogICAgImVuYWJsZSI6IGZhbHNlLAogICAgIm5hbWUiOiAi54m55q6K56ym5Y+3IOagh+mimCjmiJDlr7kpIiwKICAgICJydWxlIjogIig/PD1bXFxz44CAXXswLDR9KSg/OltcXFvjgIjjgIzjgI7jgJbjgJTjgIrvvIjjgJBcXChdLnsxLDMwfVtcXCnjgJHvvInjgIvjgJXjgJfjgI/jgI3jgIlcXF1dP3woPzrlhoXlrrl85paH56ugKT/nroDku4t85paH5qGIfOWJjeiogHzluo/nq6B85qWU5a2QfOato+aWhyg/IeWujHznu5MpfOe7iOeroHzlkI7orrB85bC+5aOwfOeVquWklilbIOOAgF17MCw0fSQiLAogICAgImV4YW1wbGUiOiAi44CO5Yqg5Liq55u06KeS5byV5Y+35pu05LiT5Lia44CPXG4oMTEp5oiR5aW25bi45bGx6LW15a2Q6IGLIiwKICAgICJzZXJpYWxOdW1iZXIiOiAxNAogIH0sCiAgewogICAgImlkIjogLTE2LAogICAgImVuYWJsZSI6IHRydWUsCiAgICAibmFtZSI6ICLnibnmrornrKblj7cg5qCH6aKYKOWNleS4qikiLAogICAgInJ1bGUiOiAiKD88PVtcXHPjgIBdezAsNH0pKD86W+KYhuKYheKcpuKcp10uezEsMzB9fCg/OuWGheWuuXzmlofnq6ApP+eugOS7i3zmlofmoYh85YmN6KiAfOW6j+eroHzmpZTlrZB85q2j5paHKD8h5a6MfOe7kyl857uI56ugfOWQjuiusHzlsL7lo7B855Wq5aSWKVsg44CAXXswLDR9JCIsCiAgICAiZXhhbXBsZSI6ICLimIbjgIHmmYvmsZ/kvZzogIXmnIDllpzmrKLnmoTmoLzlvI8iLAogICAgInNlcmlhbE51bWJlciI6IDE1CiAgfSwKICB7CiAgICAiaWQiOiAtMTcsCiAgICAiZW5hYmxlIjogdHJ1ZSwKICAgICJuYW1lIjogIueroC/ljbcg5bqP5Y+3IOagh+mimCIsCiAgICAicnVsZSI6ICJeWyBcXHTjgIBdezAsNH0oPzooPzrlhoXlrrl85paH56ugKT/nroDku4t85paH5qGIfOWJjeiogHzluo/nq6B85qWU5a2QfOato+aWhyg/IeWujHznu5MpfOe7iOeroHzlkI7orrB85bC+5aOwfOeVquWklnxb5Y2356ugXVtcXGTpm7bkuIDkuozkuKTkuInlm5vkupTlha3kuIPlhavkuZ3ljYHnmb7ljYPkuIflo7notLDlj4HogobkvI3pmYbmn5LmjYznjpbmi77kvbDku59dezEsOH0pWyDjgIBdezAsNH0uezAsMzB9JCIsCiAgICAiZXhhbXBsZSI6ICLljbfkupQg5byA5rqQ55ub5LiWIiwKICAgICJzZXJpYWxOdW1iZXIiOiAxNgogIH0sCiAgewogICAgImlkIjogLTE4LAogICAgImVuYWJsZSI6IGZhbHNlLAogICAgIm5hbWUiOiAi6aG25qC85qCH6aKYIiwKICAgICJydWxlIjogIl5cXFMuezEsMjB9JCIsCiAgICAiZXhhbXBsZSI6ICIyMOWtl+S7peWGhemhtuagvOWGmeeahOmDveaYr+agh+mimCIsCiAgICAic2VyaWFsTnVtYmVyIjogMTcKICB9LAogIHsKICAgICJpZCI6IC0xOSwKICAgICJlbmFibGUiOiBmYWxzZSwKICAgICJuYW1lIjogIuWPjOagh+mimCjliY3lkJEpIiwKICAgICJydWxlIjogIig/bSkoPzw9WyBcXHTjgIBdezAsNH0p56ysW1xcZOOAh+mbtuS4gOS6jOS4pOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgeeZvuWNg+S4h+Wjuei0sOWPgeiChuS8jemZhuafkuaNjOeOluaLvuS9sOS7n117MSw4feeroC57MCwzMH0kKD89W1xcc+OAgF17MCw4feesrFtcXGTpm7bkuIDkuozkuKTkuInlm5vkupTlha3kuIPlhavkuZ3ljYHnmb7ljYPkuIflo7notLDlj4HogobkvI3pmYbmn5LmjYznjpbmi77kvbDku59dezEsOH3nq6ApIiwKICAgICJleGFtcGxlIjogIuesrOS4gOeroCDnnJ/mraPnmoTmoIfpophcbuesrOS4gOeroCDov5nkuKrkuI3opoEiLAogICAgInNlcmlhbE51bWJlciI6IDE4CiAgfSwKICB7CiAgICAiaWQiOiAtMjAsCiAgICAiZW5hYmxlIjogZmFsc2UsCiAgICAibmFtZSI6ICLlj4zmoIfpopgo5ZCO5ZCRKSIsCiAgICAicnVsZSI6ICIoP20pKD88PVsgXFx044CAXXswLDR956ysW1xcZOOAh+mbtuS4gOS6jOS4pOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgeeZvuWNg+S4h+Wjuei0sOWPgeiChuS8jemZhuafkuaNjOeOluaLvuS9sOS7n117MSw4feeroC57MCwzMH0kW1xcc+OAgF17MCw4fSnnrKxbXFxk6Zu25LiA5LqM5Lik5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2B55m+5Y2D5LiH5aO56LSw5Y+B6IKG5LyN6ZmG5p+S5o2M546W5ou+5L2w5LufXXsxLDh956ugLnswLDMwfSQiLAogICAgImV4YW1wbGUiOiAi56ys5LiA56ugIOi/meS4quagh+mimOS4jeimgVxu56ys5LiA56ug55yf5q2j55qE5qCH6aKYIiwKICAgICJzZXJpYWxOdW1iZXIiOiAxOQogIH0sCiAgewogICAgImlkIjogLTIxLAogICAgImVuYWJsZSI6IHRydWUsCiAgICAibmFtZSI6ICLkuablkI0g5ous5Y+3IOW6j+WPtyIsCiAgICAicnVsZSI6ICJeW+S4gC3pvqVdezEsMjB9WyDjgIBcXHRdezAsNH1bKO+8iF1bXFxk44CH6Zu25LiA5LqM5Lik5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2B55m+5Y2D5LiH5aO56LSw5Y+B6IKG5LyN6ZmG5p+S5o2M546W5ou+5L2w5LufXXsxLDh9WynvvIldWyDjgIBcXHRdezAsNH0kIiwKICAgICJleGFtcGxlIjogIuagh+mimOWQjumdouaVsOWtl+acieaLrOWPtygxMikiLAogICAgInNlcmlhbE51bWJlciI6IDIwCiAgfSwKICB7CiAgICAiaWQiOiAtMjIsCiAgICAiZW5hYmxlIjogdHJ1ZSwKICAgICJuYW1lIjogIuS5puWQjSDluo/lj7ciLAogICAgInJ1bGUiOiAiXlvkuIAt6b6lXXsxLDIwfVsg44CAXFx0XXswLDR9W1xcZOOAh+mbtuS4gOS6jOS4pOS4ieWbm+S6lOWFreS4g+WFq+S5neWNgeeZvuWNg+S4h+Wjuei0sOWPgeiChuS8jemZhuafkuaNjOeOluaLvuS9sOS7n117MSw4fVsg44CAXFx0XXswLDR9JCIsCiAgICAiZXhhbXBsZSI6ICLmoIfpopjlkI7pnaLmlbDlrZfmsqHmnInmi6zlj7cxMjQiLAogICAgInNlcmlhbE51bWJlciI6IDIxCiAgfSwKICB7CiAgICAiaWQiOiAtMjMsCiAgICAiZW5hYmxlIjogZmFsc2UsCiAgICAibmFtZSI6ICLnibnlrprlrZfnrKYg5qCH6aKYIOeJueWumuespuWPtyIsCiAgICAicnVsZSI6ICIoPzw9XFw9ezMsNn0pLnsxLDQwfT8oPz1cXD0pIiwKICAgICJleGFtcGxlIjogIj09Pei1t+i/meenjeagh+mimOW5suS7gOS5iD09PSIsCiAgICAic2VyaWFsTnVtYmVyIjogMjIKICB9LAogIHsKICAgICJpZCI6IC0yNCwKICAgICJlbmFibGUiOiB0cnVlLAogICAgIm5hbWUiOiAi5a2X5pWw5YiG5YmyIOWIhuiKgumYheivuyIsCiAgICAicnVsZSI6ICIoPzw9WyDjgIBcXHRdezAsNH0pKD86LnswLDE1feWIhlvpobXoioLnq6DmrrVd6ZiF6K+7Wy1fIF1856ysXFxzezAsNH1bXFxk6Zu25LiA5LqM5Lik5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2B55m+5Y2D5LiHXXsxLDZ9XFxzezAsNH1b6aG16IqCXSkuezAsMzB9JCIsCiAgICAiZXhhbXBsZSI6ICLliIboioJ85YiG6aG1fOWIhuautemYheivu1xu56ys5LiA6aG1IiwKICAgICJzZXJpYWxOdW1iZXIiOiAyMwogIH0sCiAgewogICAgImlkIjogLTI1LAogICAgImVuYWJsZSI6IGZhbHNlLAogICAgIm5hbWUiOiAi6YCa55So6KeE5YiZIiwKICAgICJydWxlIjogIig/aW0pXi57MCw2fSg/OlvlvJXmpZRd5a2QfOato+aWhyg/IeWujHznu5MpfFvlvJXluo/liY1d6KiAfFvluo/nu4hd56ugfOaJiemhtXxb5LiK5Lit5LiLXVvpg6jnr4fljbddfOWNt+mmluivrXzlkI7orrB85bC+5aOwfOeVquWklnw9ezIsNH1856ysXFxzezAsNH1bXFxk44CH6Zu25LiA5LqM5Lik5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2B55m+5Y2D5LiH5aO56LSw5Y+B6IKG5LyN6ZmG5p+S5o2M546W5ou+5L2w5LufXSs/XFxzezAsNH0oPzrnq6B86IqCKD8h6K++KXzljbd86aG1W+OAgSDjgIBdfOmbhig/IVvlkIjlkoxdKXzpg6goPyFb5YiG5piv6Zeo6JC9XSl856+HKD8h5bygKSkpLnswLDQwfSR8Xi57MCw2fVtcXGTjgIfpm7bkuIDkuozkuKTkuInlm5vkupTlha3kuIPlhavkuZ3ljYHnmb7ljYPkuIflo7notLDlj4HogobkvI3pmYbmn5LmjYznjpbmi77kvbDku59hLXpdezEsOH1b44CBLiDjgIBdLnswLDIwfSQiLAogICAgImV4YW1wbGUiOiAi5r+A6L+b6KeE5YiZLOmAgumFjeabtOWkmumdnuW4uOeUqOagvOW8jyIsCiAgICAic2VyaWFsTnVtYmVyIjogMjQKICB9LAogIHsKICAgICJpZCI6IC0xMDAsCiAgICAiZW5hYmxlIjogZmFsc2UsCiAgICAibmFtZSI6ICLpu5jorqTliIbnq6Dop4TliJkiLAogICAgInJ1bGUiOiAiIiwKICAgICJleGFtcGxlIjogIuWFnOW6leinhOWIme+8jOivt+WLv+aUueWKqOatpOWGheWuuSIsCiAgICAic2VyaWFsTnVtYmVyIjogOTkKICB9Cl0K
+[
+  {
+    "id": -1,
+    "enable": true,
+    "name": "目录(去空白)",
+    "rule": "(?<=[　\\s])(?:序章|楔子|正文(?!完|结)|终章|后记|尾声|番外|第\\s{0,4}[\\d〇零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]+?\\s{0,4}(?:章|节(?!课)|卷|集(?![合和]))).{0,30}$",
+    "example": "第一章 假装第一章前面有空白但我不要",
+    "serialNumber": 0
+  },
+  {
+    "id": -2,
+    "enable": true,
+    "name": "目录",
+    "rule": "^[ 　\\t]{0,4}(?:序章|楔子|正文(?!完|结)|终章|后记|尾声|番外|第\\s{0,4}[\\d〇零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]+?\\s{0,4}(?:章|节(?!课)|卷|集(?![合和])|部(?![分赛游])|篇(?!张))).{0,30}$",
+    "example": "第一章 标准的粤语就是这样",
+    "serialNumber": 1
+  },
+  {
+    "id": -3,
+    "enable": false,
+    "name": "目录(匹配简介)",
+    "rule": "(?<=[　\\s])(?:(?:内容|文章)?简介|文案|前言|序章|楔子|正文(?!完|结)|终章|后记|尾声|番外|第\\s{0,4}[\\d〇零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]+?\\s{0,4}(?:章|节(?!课)|卷|集(?![合和])|部(?![分赛游])|回(?![合来事去])|场(?![和合比电是])|篇(?!张))).{0,30}$",
+    "example": "简介 老夫诸葛村夫",
+    "serialNumber": 2
+  },
+  {
+    "id": -4,
+    "enable": false,
+    "name": "目录(古典、轻小说备用)",
+    "rule": "^[ 　\\t]{0,4}(?:序章|楔子|正文(?!完|结)|终章|后记|尾声|番外|第\\s{0,4}[\\d〇零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]+?\\s{0,4}(?:章|节(?!课)|卷|集(?![合和])|部(?![分赛游])|回(?![合来事去])|场(?![和合比电是])|话|篇(?!张))).{0,30}$",
+    "example": "第一章 比上面只多了回和话",
+    "serialNumber": 3
+  },
+  {
+    "id": -5,
+    "enable": false,
+    "name": "数字(纯数字标题)",
+    "rule": "(?<=[　\\s])\\d+\\.?[ 　\\t]{0,4}$",
+    "example": "12",
+    "serialNumber": 4
+  },
+  {
+    "id": -6,
+    "enable": false,
+    "name": "大写数字(纯数字标题)",
+    "rule": "(?<=[　\\s])[零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]{1,12}[ 　\\t]{0,4}$",
+    "example": "一百七十",
+    "serialNumber": 5
+  },
+  {
+    "id": -7,
+    "enable": false,
+    "name": "数字混合(纯数字标题)",
+    "rule": "(?<=[　\\s])[零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟\\d]{1,12}[ 　\\t]{0,4}$",
+    "example": "12\n一百七十",
+    "serialNumber": 6
+  },
+  {
+    "id": -8,
+    "enable": true,
+    "name": "数字 分隔符 标题名称",
+    "rule": "^[ 　\\t]{0,4}\\d{1,5}[:：,.， 、_—\\-].{1,30}$",
+    "example": "1、这个就是标题",
+    "serialNumber": 7
+  },
+  {
+    "id": -9,
+    "enable": true,
+    "name": "大写数字 分隔符 标题名称",
+    "rule": "^[ 　\\t]{0,4}(?:序章|楔子|正文(?!完|结)|终章|后记|尾声|番外|[零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]{1,8}章?)[ 、_—\\-].{1,30}$",
+    "example": "一、只有前面的数字有差别\n二十四章 我瞎编的标题",
+    "serialNumber": 8
+  },
+  {
+    "id": -10,
+    "enable": false,
+    "name": "数字混合 分隔符 标题名称",
+    "rule": "^[ 　\\t]{0,4}(?:序章|楔子|正文(?!完|结)|终章|后记|尾声|番外|[零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]{1,8}章?[ 、_—\\-]|\\d{1,5}章?[:：,.， 、_—\\-]).{0,30}$",
+    "example": "1、人参公鸡\n二百二十章 boy next door",
+    "serialNumber": 9
+  },
+  {
+    "id": -11,
+    "enable": true,
+    "name": "正文 标题/序号",
+    "rule": "^[ 　\\t]{0,4}正文[ 　]{1,4}.{0,20}$",
+    "example": "正文 我奶常山赵子龙",
+    "serialNumber": 10
+  },
+  {
+    "id": -12,
+    "enable": true,
+    "name": "Chapter/Section/Part/Episode 序号 标题",
+    "rule": "^[ 　\\t]{0,4}(?:[Cc]hapter|[Ss]ection|[Pp]art|ＰＡＲＴ|[Nn][oO][.、]|[Ee]pisode|(?:内容|文章)?简介|文案|前言|序章|楔子|正文(?!完|结)|终章|后记|尾声|番外)\\s{0,4}\\d{1,4}.{0,30}$",
+    "example": "Chapter 1 MyGrandmaIsNB",
+    "serialNumber": 11
+  },
+  {
+    "id": -13,
+    "enable": false,
+    "name": "Chapter(去简介)",
+    "rule": "^[ 　\\t]{0,4}(?:[Cc]hapter|[Ss]ection|[Pp]art|ＰＡＲＴ|[Nn][Oo]\\.|[Ee]pisode)\\s{0,4}\\d{1,4}.{0,30}$",
+    "example": "Chapter 1 MyGrandmaIsNB",
+    "serialNumber": 12
+  },
+  {
+    "id": -14,
+    "enable": true,
+    "name": "特殊符号 序号 标题",
+    "rule": "(?<=[\\s　])[【〔〖「『〈［\\[](?:第|[Cc]hapter)[\\d零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]{1,10}[章节].{0,20}$",
+    "example": "【第一章 后面的符号可以没有",
+    "serialNumber": 13
+  },
+  {
+    "id": -15,
+    "enable": false,
+    "name": "特殊符号 标题(成对)",
+    "rule": "(?<=[\\s　]{0,4})(?:[\\[〈「『〖〔《（【\\(].{1,30}[\\)】）》〕〗』」〉\\]]?|(?:内容|文章)?简介|文案|前言|序章|楔子|正文(?!完|结)|终章|后记|尾声|番外)[ 　]{0,4}$",
+    "example": "『加个直角引号更专业』\n(11)我奶常山赵子聋",
+    "serialNumber": 14
+  },
+  {
+    "id": -16,
+    "enable": true,
+    "name": "特殊符号 标题(单个)",
+    "rule": "(?<=[\\s　]{0,4})(?:[☆★✦✧].{1,30}|(?:内容|文章)?简介|文案|前言|序章|楔子|正文(?!完|结)|终章|后记|尾声|番外)[ 　]{0,4}$",
+    "example": "☆、晋江作者最喜欢的格式",
+    "serialNumber": 15
+  },
+  {
+    "id": -17,
+    "enable": true,
+    "name": "章/卷 序号 标题",
+    "rule": "^[ \\t　]{0,4}(?:(?:内容|文章)?简介|文案|前言|序章|楔子|正文(?!完|结)|终章|后记|尾声|番外|[卷章][\\d零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]{1,8})[ 　]{0,4}.{0,30}$",
+    "example": "卷五 开源盛世",
+    "serialNumber": 16
+  },
+  {
+    "id": -18,
+    "enable": false,
+    "name": "顶格标题",
+    "rule": "^\\S.{1,20}$",
+    "example": "20字以内顶格写的都是标题",
+    "serialNumber": 17
+  },
+  {
+    "id": -19,
+    "enable": false,
+    "name": "双标题(前向)",
+    "rule": "(?m)(?<=[ \\t　]{0,4})第[\\d〇零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]{1,8}章.{0,30}$(?=[\\s　]{0,8}第[\\d零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]{1,8}章)",
+    "example": "第一章 真正的标题\n第一章 这个不要",
+    "serialNumber": 18
+  },
+  {
+    "id": -20,
+    "enable": false,
+    "name": "双标题(后向)",
+    "rule": "(?m)(?<=[ \\t　]{0,4}第[\\d〇零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]{1,8}章.{0,30}$[\\s　]{0,8})第[\\d零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]{1,8}章.{0,30}$",
+    "example": "第一章 这个标题不要\n第一章真正的标题",
+    "serialNumber": 19
+  },
+  {
+    "id": -21,
+    "enable": true,
+    "name": "书名 括号 序号",
+    "rule": "^[一-龥]{1,20}[ 　\\t]{0,4}[(（][\\d〇零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]{1,8}[)）][ 　\\t]{0,4}$",
+    "example": "标题后面数字有括号(12)",
+    "serialNumber": 20
+  },
+  {
+    "id": -22,
+    "enable": true,
+    "name": "书名 序号",
+    "rule": "^[一-龥]{1,20}[ 　\\t]{0,4}[\\d〇零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]{1,8}[ 　\\t]{0,4}$",
+    "example": "标题后面数字没有括号124",
+    "serialNumber": 21
+  },
+  {
+    "id": -23,
+    "enable": false,
+    "name": "特定字符 标题 特定符号",
+    "rule": "(?<=\\={3,6}).{1,40}?(?=\\=)",
+    "example": "===起这种标题干什么===",
+    "serialNumber": 22
+  },
+  {
+    "id": -24,
+    "enable": true,
+    "name": "字数分割 分节阅读",
+    "rule": "(?<=[ 　\\t]{0,4})(?:.{0,15}分[页节章段]阅读[-_ ]|第\\s{0,4}[\\d零一二两三四五六七八九十百千万]{1,6}\\s{0,4}[页节]).{0,30}$",
+    "example": "分节|分页|分段阅读\n第一页",
+    "serialNumber": 23
+  },
+  {
+    "id": -25,
+    "enable": false,
+    "name": "通用规则",
+    "rule": "(?im)^.{0,6}(?:[引楔]子|正文(?!完|结)|[引序前]言|[序终]章|扉页|[上中下][部篇卷]|卷首语|后记|尾声|番外|={2,4}|第\\s{0,4}[\\d〇零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟]+?\\s{0,4}(?:章|节(?!课)|卷|页[、 　]|集(?![合和])|部(?![分是门落])|篇(?!张))).{0,40}$|^.{0,6}[\\d〇零一二两三四五六七八九十百千万壹贰叁肆伍陆柒捌玖拾佰仟a-z]{1,8}[、. 　].{0,20}$",
+    "example": "激进规则,适配更多非常用格式",
+    "serialNumber": 24
+  },
+  {
+    "id": -100,
+    "enable": false,
+    "name": "默认分章规则",
+    "rule": "",
+    "example": "兜底规则，请勿改动此内容",
+    "serialNumber": 99
+  }
+]

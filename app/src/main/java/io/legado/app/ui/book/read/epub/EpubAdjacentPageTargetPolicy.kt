@@ -1,1 +1,98 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KAogICAgdmFsIGNoYXB0ZXJJbmRleDogSW50LAogICAgdmFsIHBhZ2VJbmRleDogSW50LAogICAgdmFsIG9wZW5BdEVuZDogQm9vbGVhbgopCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJBZGphY2VudFBhZ2VQbGFuKAogICAgdmFsIHByZXZpb3VzOiBFcHViQWRqYWNlbnRQYWdlUmVxdWVzdD8sCiAgICB2YWwgbmV4dDogRXB1YkFkamFjZW50UGFnZVJlcXVlc3Q/LAogICAgdmFsIHByZXZpb3VzUHJlZmV0Y2g6IEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0PyA9IG51bGwsCiAgICB2YWwgbmV4dFByZWZldGNoOiBFcHViQWRqYWNlbnRQYWdlUmVxdWVzdD8gPSBudWxsLAogICAgdmFsIGFkZGl0aW9uYWxQcmVmZXRjaDogTGlzdDxFcHViQWRqYWNlbnRQYWdlUmVxdWVzdD4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCBwcmVmZXRjaE9yZGVyOiBMaXN0PEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0PiA9IGVtcHR5TGlzdCgpCikKCmludGVybmFsIG9iamVjdCBFcHViQWRqYWNlbnRQYWdlVGFyZ2V0UG9saWN5IHsKCiAgICBmdW4gcGxhbigKICAgICAgICBjaGFwdGVySW5kZXg6IEludCwKICAgICAgICBwYWdlSW5kZXg6IEludCwKICAgICAgICBwYWdlQ291bnQ6IEludCwKICAgICAgICBwcmV2aW91c0NoYXB0ZXJJbmRleDogSW50PywKICAgICAgICBuZXh0Q2hhcHRlckluZGV4OiBJbnQ/LAogICAgICAgIHByZWZldGNoRGlzdGFuY2U6IEludCA9IDIsCiAgICAgICAgcHJldmlvdXNDaGFwdGVyUGFnZUNvdW50OiBJbnQ/ID0gbnVsbCwKICAgICAgICBuZXh0Q2hhcHRlclBhZ2VDb3VudDogSW50PyA9IG51bGwsCiAgICAgICAgZm9yd2FyZEZpcnN0OiBCb29sZWFuID0gdHJ1ZSwKICAgICAgICBjYWNoZUNhcGFjaXR5OiBJbnQgPSBJbnQuTUFYX1ZBTFVFLAogICAgICAgIHdhcm1OZXh0Q2hhcHRlcjogQm9vbGVhbiA9IGZhbHNlCiAgICApOiBFcHViQWRqYWNlbnRQYWdlUGxhbiB7CiAgICAgICAgaWYgKGNoYXB0ZXJJbmRleCA8IDAgfHwgcGFnZUNvdW50IDw9IDAgfHwgcGFnZUluZGV4ICFpbiAwIHVudGlsIHBhZ2VDb3VudCkgewogICAgICAgICAgICByZXR1cm4gRXB1YkFkamFjZW50UGFnZVBsYW4obnVsbCwgbnVsbCkKICAgICAgICB9CiAgICAgICAgZnVuIHRhcmdldChvZmZzZXQ6IEludCk6IEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0PyB7CiAgICAgICAgICAgIHZhbCBpbmRleCA9IHBhZ2VJbmRleC50b0xvbmcoKSArIG9mZnNldAogICAgICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgICAgICBpbmRleCBpbiAwTCB1bnRpbCBwYWdlQ291bnQudG9Mb25nKCkgLT4KICAgICAgICAgICAgICAgICAgICBFcHViQWRqYWNlbnRQYWdlUmVxdWVzdChjaGFwdGVySW5kZXgsIGluZGV4LnRvSW50KCksIG9wZW5BdEVuZCA9IGZhbHNlKQogICAgICAgICAgICAgICAgaW5kZXggPT0gLTFMIC0+IHByZXZpb3VzQ2hhcHRlckluZGV4Py5sZXQgewogICAgICAgICAgICAgICAgICAgIEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KGl0LCAwLCBvcGVuQXRFbmQgPSB0cnVlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaW5kZXggPCAtMUwgLT4gcHJldmlvdXNDaGFwdGVySW5kZXg/LmxldCB7IGNoYXB0ZXIgLT4KICAgICAgICAgICAgICAgICAgICBwcmV2aW91c0NoYXB0ZXJQYWdlQ291bnQ/LnRha2VJZiB7IGl0ID4gMCB9Py5sZXQgeyBjb3VudCAtPgogICAgICAgICAgICAgICAgICAgICAgICAoY291bnQudG9Mb25nKCkgKyBpbmRleCkudGFrZUlmIHsgaXQgaW4gMEwgdW50aWwgY291bnQudG9Mb25nKCkgfT8ubGV0IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KGNoYXB0ZXIsIGl0LnRvSW50KCksIG9wZW5BdEVuZCA9IGZhbHNlKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZWxzZSAtPiBuZXh0Q2hhcHRlckluZGV4Py5sZXQgeyBjaGFwdGVyIC0+CiAgICAgICAgICAgICAgICAgICAgdmFsIG5leHRJbmRleCA9IGluZGV4IC0gcGFnZUNvdW50CiAgICAgICAgICAgICAgICAgICAgbmV4dEluZGV4LnRha2VJZiB7IGl0ID09IDBMIHx8IGl0IGluIDBMIHVudGlsIChuZXh0Q2hhcHRlclBhZ2VDb3VudCA/OiAwKS50b0xvbmcoKSB9Py5sZXQgewogICAgICAgICAgICAgICAgICAgICAgICBFcHViQWRqYWNlbnRQYWdlUmVxdWVzdChjaGFwdGVyLCBpdC50b0ludCgpLCBvcGVuQXRFbmQgPSBmYWxzZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIGRpc3RhbmNlID0gcHJlZmV0Y2hEaXN0YW5jZS5jb2VyY2VJbigxLCA0KQogICAgICAgIHZhbCBkaXJlY3Rpb24gPSBpZiAoZm9yd2FyZEZpcnN0KSAxIGVsc2UgLTEKICAgICAgICB2YWwgb3JkZXJlZCA9ICgxLi5kaXN0YW5jZSkuZmxhdE1hcCB7IHN0ZXAgLT4KICAgICAgICAgICAgbGlzdE9mTm90TnVsbCh0YXJnZXQoZGlyZWN0aW9uICogc3RlcCksIHRhcmdldCgtZGlyZWN0aW9uICogc3RlcCkpCiAgICAgICAgfS50b011dGFibGVMaXN0KCkKICAgICAgICAvLyBPbmNlIHRoZSBuZXh0IGNoYXB0ZXIgaGFzIHBhZ2luYXRlZCwgd2FybSBpdHMgb3BlbmluZyBpbW1lZGlhdGVseTsKICAgICAgICAvLyB0aGUgcm9sbGluZyBjdXJyZW50LXBhZ2Ugd2luZG93IGFsd2F5cyBoYXMgZmlyc3QgY2xhaW0gb24gY2FwYWNpdHkuCiAgICAgICAgaWYgKHdhcm1OZXh0Q2hhcHRlciAmJiBuZXh0Q2hhcHRlckluZGV4ICE9IG51bGwpIHsKICAgICAgICAgICAgcmVwZWF0KG1pbk9mKGRpc3RhbmNlLCAobmV4dENoYXB0ZXJQYWdlQ291bnQgPzogMSkuY29lcmNlQXRMZWFzdCgxKSkpIHsgaW5kZXggLT4KICAgICAgICAgICAgICAgIG9yZGVyZWQgKz0gRXB1YkFkamFjZW50UGFnZVJlcXVlc3QobmV4dENoYXB0ZXJJbmRleCwgaW5kZXgsIG9wZW5BdEVuZCA9IGZhbHNlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBFcHViQWRqYWNlbnRQYWdlUGxhbigKICAgICAgICAgICAgcHJldmlvdXMgPSB0YXJnZXQoLTEpLAogICAgICAgICAgICBuZXh0ID0gdGFyZ2V0KDEpLAogICAgICAgICAgICBwcmV2aW91c1ByZWZldGNoID0gdGFyZ2V0KC0yKS50YWtlSWYgeyBkaXN0YW5jZSA+PSAyIH0sCiAgICAgICAgICAgIG5leHRQcmVmZXRjaCA9IHRhcmdldCgyKS50YWtlSWYgeyBkaXN0YW5jZSA+PSAyIH0sCiAgICAgICAgICAgIGFkZGl0aW9uYWxQcmVmZXRjaCA9ICgzLi5kaXN0YW5jZSkuZmxhdE1hcCB7IHN0ZXAgLT4KICAgICAgICAgICAgICAgIGxpc3RPZk5vdE51bGwodGFyZ2V0KC1zdGVwKSwgdGFyZ2V0KHN0ZXApKQogICAgICAgICAgICB9LAogICAgICAgICAgICBwcmVmZXRjaE9yZGVyID0gb3JkZXJlZC5kaXN0aW5jdCgpLnRha2UoY2FjaGVDYXBhY2l0eS5jb2VyY2VBdExlYXN0KDApKQogICAgICAgICkKICAgIH0KCiAgICBmdW4gcGxhbigKICAgICAgICBjaGFwdGVySW5kZXg6IEludCwKICAgICAgICBwYWdlSW5kZXg6IEludCwKICAgICAgICBwYWdlQ291bnQ6IEludCwKICAgICAgICBwcmV2aW91c0NoYXB0ZXJBdmFpbGFibGU6IEJvb2xlYW4sCiAgICAgICAgbmV4dENoYXB0ZXJBdmFpbGFibGU6IEJvb2xlYW4KICAgICk6IEVwdWJBZGphY2VudFBhZ2VQbGFuIHsKICAgICAgICByZXR1cm4gcGxhbigKICAgICAgICAgICAgY2hhcHRlckluZGV4ID0gY2hhcHRlckluZGV4LAogICAgICAgICAgICBwYWdlSW5kZXggPSBwYWdlSW5kZXgsCiAgICAgICAgICAgIHBhZ2VDb3VudCA9IHBhZ2VDb3VudCwKICAgICAgICAgICAgcHJldmlvdXNDaGFwdGVySW5kZXggPSAoY2hhcHRlckluZGV4IC0gMSkudGFrZUlmIHsgcHJldmlvdXNDaGFwdGVyQXZhaWxhYmxlICYmIGl0ID49IDAgfSwKICAgICAgICAgICAgbmV4dENoYXB0ZXJJbmRleCA9IChjaGFwdGVySW5kZXggKyAxKS50YWtlSWYgeyBuZXh0Q2hhcHRlckF2YWlsYWJsZSB9CiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+internal data class EpubAdjacentPageRequest(
+    val chapterIndex: Int,
+    val pageIndex: Int,
+    val openAtEnd: Boolean
+)
+
+internal data class EpubAdjacentPagePlan(
+    val previous: EpubAdjacentPageRequest?,
+    val next: EpubAdjacentPageRequest?,
+    val previousPrefetch: EpubAdjacentPageRequest? = null,
+    val nextPrefetch: EpubAdjacentPageRequest? = null,
+    val additionalPrefetch: List<EpubAdjacentPageRequest> = emptyList(),
+    val prefetchOrder: List<EpubAdjacentPageRequest> = emptyList()
+)
+
+internal object EpubAdjacentPageTargetPolicy {
+
+    fun plan(
+        chapterIndex: Int,
+        pageIndex: Int,
+        pageCount: Int,
+        previousChapterIndex: Int?,
+        nextChapterIndex: Int?,
+        prefetchDistance: Int = 2,
+        previousChapterPageCount: Int? = null,
+        nextChapterPageCount: Int? = null,
+        forwardFirst: Boolean = true,
+        cacheCapacity: Int = Int.MAX_VALUE,
+        warmNextChapter: Boolean = false
+    ): EpubAdjacentPagePlan {
+        if (chapterIndex < 0 || pageCount <= 0 || pageIndex !in 0 until pageCount) {
+            return EpubAdjacentPagePlan(null, null)
+        }
+        fun target(offset: Int): EpubAdjacentPageRequest? {
+            val index = pageIndex.toLong() + offset
+            return when {
+                index in 0L until pageCount.toLong() ->
+                    EpubAdjacentPageRequest(chapterIndex, index.toInt(), openAtEnd = false)
+                index == -1L -> previousChapterIndex?.let {
+                    EpubAdjacentPageRequest(it, 0, openAtEnd = true)
+                }
+                index < -1L -> previousChapterIndex?.let { chapter ->
+                    previousChapterPageCount?.takeIf { it > 0 }?.let { count ->
+                        (count.toLong() + index).takeIf { it in 0L until count.toLong() }?.let {
+                            EpubAdjacentPageRequest(chapter, it.toInt(), openAtEnd = false)
+                        }
+                    }
+                }
+                else -> nextChapterIndex?.let { chapter ->
+                    val nextIndex = index - pageCount
+                    nextIndex.takeIf { it == 0L || it in 0L until (nextChapterPageCount ?: 0).toLong() }?.let {
+                        EpubAdjacentPageRequest(chapter, it.toInt(), openAtEnd = false)
+                    }
+                }
+            }
+        }
+        val distance = prefetchDistance.coerceIn(1, 4)
+        val direction = if (forwardFirst) 1 else -1
+        val ordered = (1..distance).flatMap { step ->
+            listOfNotNull(target(direction * step), target(-direction * step))
+        }.toMutableList()
+        // Once the next chapter has paginated, warm its opening immediately;
+        // the rolling current-page window always has first claim on capacity.
+        if (warmNextChapter && nextChapterIndex != null) {
+            repeat(minOf(distance, (nextChapterPageCount ?: 1).coerceAtLeast(1))) { index ->
+                ordered += EpubAdjacentPageRequest(nextChapterIndex, index, openAtEnd = false)
+            }
+        }
+        return EpubAdjacentPagePlan(
+            previous = target(-1),
+            next = target(1),
+            previousPrefetch = target(-2).takeIf { distance >= 2 },
+            nextPrefetch = target(2).takeIf { distance >= 2 },
+            additionalPrefetch = (3..distance).flatMap { step ->
+                listOfNotNull(target(-step), target(step))
+            },
+            prefetchOrder = ordered.distinct().take(cacheCapacity.coerceAtLeast(0))
+        )
+    }
+
+    fun plan(
+        chapterIndex: Int,
+        pageIndex: Int,
+        pageCount: Int,
+        previousChapterAvailable: Boolean,
+        nextChapterAvailable: Boolean
+    ): EpubAdjacentPagePlan {
+        return plan(
+            chapterIndex = chapterIndex,
+            pageIndex = pageIndex,
+            pageCount = pageCount,
+            previousChapterIndex = (chapterIndex - 1).takeIf { previousChapterAvailable && it >= 0 },
+            nextChapterIndex = (chapterIndex + 1).takeIf { nextChapterAvailable }
+        )
+    }
+}

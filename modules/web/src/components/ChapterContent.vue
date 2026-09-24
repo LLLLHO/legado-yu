@@ -1,1 +1,139 @@
-PHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9InRpdGxlIiBkYXRhLWNoYXB0ZXJwb3M9IjAiIHJlZj0idGl0bGVSZWYiPnt7IHRpdGxlIH19PC9kaXY+CiAgPGRpdgogICAgdi1mb3I9IihwYXJhLCBpbmRleCkgaW4gY29udGVudHMiCiAgICA6a2V5PSJpbmRleCIKICAgIHJlZj0icGFyYWdyYXBoUmVmIgogICAgOmRhdGEtY2hhcHRlcnBvcz0iY2hhcHRlclBvc1tpbmRleF0iCiAgPgogICAgPHAgOnN0eWxlPSJ7IGZvbnRGYW1pbHksIGZvbnRTaXplIH0iIHYtaHRtbD0ic2FuaXRpemVDb250ZW50KHBhcmEpIiAvPgogIDwvZGl2Pgo8L3RlbXBsYXRlPgoKPHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IGxhenlSZWdleCB9IGZyb20gJ0AvdXRpbHMvdXRpbHMnCmltcG9ydCBqdW1wIGZyb20gJ0AvcGx1Z2lucy9qdW1wJwppbXBvcnQgdHlwZSB7IHdlYlJlYWRDb25maWcgfSBmcm9tICdAL3dlYicKaW1wb3J0IERPTVB1cmlmeSBmcm9tICdkb21wdXJpZnknCgpjb25zdCBwcm9wcyA9IGRlZmluZVByb3BzPHsKICBjaGFwdGVySW5kZXg6IG51bWJlcgogIGNvbnRlbnRzOiBBcnJheTxzdHJpbmc+CiAgdGl0bGU6IHN0cmluZwogIHNwYWNpbmc6IHdlYlJlYWRDb25maWdbJ3NwYWNpbmcnXQogIGZvbnRGYW1pbHk6IHN0cmluZwogIGZvbnRTaXplOiBzdHJpbmcKfT4oKQoKY29uc3QgaW1nUGF0dGVybkFsbCA9IGxhenlSZWdleCgnPGltZ1xcYltePl0qPicsICdnaScpCmNvbnN0IHBhcmFncmFwaEJ1YmJsZVBhdHRlcm5BbGwgPSBsYXp5UmVnZXgoCiAgJzxzcGFuW14+XSpjbGFzcz1bXCdcIl1bXlwnXCJdKmxlZ2Fkby1wYXJhZ3JhcGgtYnViYmxlW15cJ1wiXSpbXCdcIl1bXj5dKj4uKj88L3NwYW4+JywKICAnZ2knLAopCgpjb25zdCByZW1vdmVIaWRkZW5Db250ZW50ID0gKGNvbnRlbnQ6IHN0cmluZykgPT4KICBjb250ZW50CiAgICAucmVwbGFjZShpbWdQYXR0ZXJuQWxsKCksICcnKQogICAgLnJlcGxhY2UocGFyYWdyYXBoQnViYmxlUGF0dGVybkFsbCgpLCAnJykKCmNvbnN0IHNhbml0aXplQ29udGVudCA9IChjb250ZW50OiBzdHJpbmcpID0+CiAgU3RyaW5nKAogICAgRE9NUHVyaWZ5LnNhbml0aXplKHJlbW92ZUhpZGRlbkNvbnRlbnQoY29udGVudCksIHsKICAgICAgQUxMT1dFRF9UQUdTOiBbCiAgICAgICAgJ2JyJywKICAgICAgICAnYicsCiAgICAgICAgJ3N0cm9uZycsCiAgICAgICAgJ2knLAogICAgICAgICdlbScsCiAgICAgICAgJ3UnLAogICAgICAgICdzJywKICAgICAgICAnZGVsJywKICAgICAgICAnc3BhbicsCiAgICAgICAgJ3J1YnknLAogICAgICAgICdydCcsCiAgICAgICAgJ3JwJywKICAgICAgXSwKICAgICAgQUxMT1dFRF9BVFRSOiBbJ2NsYXNzJ10sCiAgICAgIEFMTE9XX0RBVEFfQVRUUjogZmFsc2UsCiAgICB9KSwKICApCgpjb25zdCBjYWxjdWxhdGVXb3JkQ291bnQgPSAocGFyYWdyYXBoOiBzdHJpbmcpID0+IHsKICByZXR1cm4gcmVtb3ZlSGlkZGVuQ29udGVudChwYXJhZ3JhcGgpLmxlbmd0aAp9CmNvbnN0IGNoYXB0ZXJQb3MgPSBjb21wdXRlZCgoKSA9PiB7CiAgbGV0IHBvcyA9IC0xCiAgcmV0dXJuIEFycmF5LmZyb20ocHJvcHMuY29udGVudHMsIGNvbnRlbnQgPT4gewogICAgcG9zICs9IGNhbGN1bGF0ZVdvcmRDb3VudChjb250ZW50KSArIDEgLy/orqHnrpfkuIrkuIDmrrXnmoTmjaLooYznrKYKICAgIHJldHVybiBwb3MKICB9KQp9KQoKY29uc3QgdGl0bGVSZWYgPSByZWY8SFRNTEVsZW1lbnQ+KCkKY29uc3QgcGFyYWdyYXBoUmVmID0gcmVmPEhUTUxQYXJhZ3JhcGhFbGVtZW50W10+KCkKY29uc3Qgc2Nyb2xsVG9SZWFkZWRMZW5ndGggPSAobGVuZ3RoOiBudW1iZXIpID0+IHsKICBpZiAobGVuZ3RoID09PSAwKSByZXR1cm4KICBjb25zdCBwYXJhZ3JhcGhJbmRleCA9IGNoYXB0ZXJQb3MudmFsdWUuZmluZEluZGV4KAogICAgd29yZENvdW50ID0+IHdvcmRDb3VudCA+PSBsZW5ndGgsCiAgKQogIGlmIChwYXJhZ3JhcGhJbmRleCA9PT0gLTEpIHJldHVybgogIG5leHRUaWNrKCgpID0+IHsKICAgIGp1bXAocGFyYWdyYXBoUmVmLnZhbHVlIVtwYXJhZ3JhcGhJbmRleF0sIHsKICAgICAgZHVyYXRpb246IDAsCiAgICB9KQogIH0pCn0KZGVmaW5lRXhwb3NlKHsKICBzY3JvbGxUb1JlYWRlZExlbmd0aCwKfSkKbGV0IGludGVyc2VjdGlvbk9ic2VydmVyOiBJbnRlcnNlY3Rpb25PYnNlcnZlciB8IG51bGwgPSBudWxsCmNvbnN0IGVtaXQgPSBkZWZpbmVFbWl0cyhbJ3JlYWRlZExlbmd0aENoYW5nZSddKQpvbk1vdW50ZWQoKCkgPT4gewogIGludGVyc2VjdGlvbk9ic2VydmVyID0gbmV3IEludGVyc2VjdGlvbk9ic2VydmVyKAogICAgZW50cmllcyA9PiB7CiAgICAgIGZvciAoY29uc3QgeyB0YXJnZXQsIGlzSW50ZXJzZWN0aW5nIH0gb2YgZW50cmllcykgewogICAgICAgIGlmIChpc0ludGVyc2VjdGluZykgewogICAgICAgICAgZW1pdCgKICAgICAgICAgICAgJ3JlYWRlZExlbmd0aENoYW5nZScsCiAgICAgICAgICAgIHByb3BzLmNoYXB0ZXJJbmRleCwKICAgICAgICAgICAgcGFyc2VJbnQoKHRhcmdldCBhcyBIVE1MRWxlbWVudCkuZGF0YXNldC5jaGFwdGVycG9zIGFzIHN0cmluZyksCiAgICAgICAgICApCiAgICAgICAgfQogICAgICB9CiAgICB9LAogICAgewogICAgICByb290TWFyZ2luOiBgMHB4IDBweCAtJHt3aW5kb3cuaW5uZXJIZWlnaHQgLSAyNH1weCAwcHhgLAogICAgfSwKICApCiAgaW50ZXJzZWN0aW9uT2JzZXJ2ZXIub2JzZXJ2ZSh0aXRsZVJlZi52YWx1ZSEpCiAgcGFyYWdyYXBoUmVmLnZhbHVlIS5mb3JFYWNoKGVsZW1lbnQgPT4gewogICAgaW50ZXJzZWN0aW9uT2JzZXJ2ZXIhLm9ic2VydmUoZWxlbWVudCkKICB9KQp9KQoKb25Vbm1vdW50ZWQoKCkgPT4gewogIGludGVyc2VjdGlvbk9ic2VydmVyPy5kaXNjb25uZWN0KCkKICBpbnRlcnNlY3Rpb25PYnNlcnZlciA9IG51bGwKfSkKPC9zY3JpcHQ+Cgo8c3R5bGUgbGFuZz0ic2NzcyIgc2NvcGVkPgoudGl0bGUgewogIG1hcmdpbi1ib3R0b206IDU3cHg7CiAgZm9udDoKICAgIDI0cHggLyAzMnB4IFBpbmdGYW5nU0MtUmVndWxhciwKICAgIEhlbHZldGljYU5ldWUtTGlnaHQsCiAgICAnSGVsdmV0aWNhIE5ldWUgTGlnaHQnLAogICAgJ01pY3Jvc29mdCBZYUhlaScsCiAgICBzYW5zLXNlcmlmOwp9CgpwIHsKICBkaXNwbGF5OiBibG9jazsKICB3b3JkLXdyYXA6IGJyZWFrLXdvcmQ7CiAgLyogICB3b3JkLWJyZWFrOiBicmVhay1hbGw7ICovCiAgbGV0dGVyLXNwYWNpbmc6IGNhbGModi1iaW5kKCdwcm9wcy5zcGFjaW5nLmxldHRlcicpICogMWVtKTsKICBsaW5lLWhlaWdodDogY2FsYygxICsgdi1iaW5kKCdwcm9wcy5zcGFjaW5nLmxpbmUnKSk7CiAgbWFyZ2luOiBjYWxjKHYtYmluZCgncHJvcHMuc3BhY2luZy5wYXJhZ3JhcGgnKSAqIDFlbSkgMDsKfQo8L3N0eWxlPgo=
+<template>
+  <div class="title" data-chapterpos="0" ref="titleRef">{{ title }}</div>
+  <div
+    v-for="(para, index) in contents"
+    :key="index"
+    ref="paragraphRef"
+    :data-chapterpos="chapterPos[index]"
+  >
+    <p :style="{ fontFamily, fontSize }" v-html="sanitizeContent(para)" />
+  </div>
+</template>
+
+<script setup lang="ts">
+import { lazyRegex } from '@/utils/utils'
+import jump from '@/plugins/jump'
+import type { webReadConfig } from '@/web'
+import DOMPurify from 'dompurify'
+
+const props = defineProps<{
+  chapterIndex: number
+  contents: Array<string>
+  title: string
+  spacing: webReadConfig['spacing']
+  fontFamily: string
+  fontSize: string
+}>()
+
+const imgPatternAll = lazyRegex('<img\\b[^>]*>', 'gi')
+const paragraphBubblePatternAll = lazyRegex(
+  '<span[^>]*class=[\'\"][^\'\"]*legado-paragraph-bubble[^\'\"]*[\'\"][^>]*>.*?</span>',
+  'gi',
+)
+
+const removeHiddenContent = (content: string) =>
+  content
+    .replace(imgPatternAll(), '')
+    .replace(paragraphBubblePatternAll(), '')
+
+const sanitizeContent = (content: string) =>
+  String(
+    DOMPurify.sanitize(removeHiddenContent(content), {
+      ALLOWED_TAGS: [
+        'br',
+        'b',
+        'strong',
+        'i',
+        'em',
+        'u',
+        's',
+        'del',
+        'span',
+        'ruby',
+        'rt',
+        'rp',
+      ],
+      ALLOWED_ATTR: ['class'],
+      ALLOW_DATA_ATTR: false,
+    }),
+  )
+
+const calculateWordCount = (paragraph: string) => {
+  return removeHiddenContent(paragraph).length
+}
+const chapterPos = computed(() => {
+  let pos = -1
+  return Array.from(props.contents, content => {
+    pos += calculateWordCount(content) + 1 //计算上一段的换行符
+    return pos
+  })
+})
+
+const titleRef = ref<HTMLElement>()
+const paragraphRef = ref<HTMLParagraphElement[]>()
+const scrollToReadedLength = (length: number) => {
+  if (length === 0) return
+  const paragraphIndex = chapterPos.value.findIndex(
+    wordCount => wordCount >= length,
+  )
+  if (paragraphIndex === -1) return
+  nextTick(() => {
+    jump(paragraphRef.value![paragraphIndex], {
+      duration: 0,
+    })
+  })
+}
+defineExpose({
+  scrollToReadedLength,
+})
+let intersectionObserver: IntersectionObserver | null = null
+const emit = defineEmits(['readedLengthChange'])
+onMounted(() => {
+  intersectionObserver = new IntersectionObserver(
+    entries => {
+      for (const { target, isIntersecting } of entries) {
+        if (isIntersecting) {
+          emit(
+            'readedLengthChange',
+            props.chapterIndex,
+            parseInt((target as HTMLElement).dataset.chapterpos as string),
+          )
+        }
+      }
+    },
+    {
+      rootMargin: `0px 0px -${window.innerHeight - 24}px 0px`,
+    },
+  )
+  intersectionObserver.observe(titleRef.value!)
+  paragraphRef.value!.forEach(element => {
+    intersectionObserver!.observe(element)
+  })
+})
+
+onUnmounted(() => {
+  intersectionObserver?.disconnect()
+  intersectionObserver = null
+})
+</script>
+
+<style lang="scss" scoped>
+.title {
+  margin-bottom: 57px;
+  font:
+    24px / 32px PingFangSC-Regular,
+    HelveticaNeue-Light,
+    'Helvetica Neue Light',
+    'Microsoft YaHei',
+    sans-serif;
+}
+
+p {
+  display: block;
+  word-wrap: break-word;
+  /*   word-break: break-all; */
+  letter-spacing: calc(v-bind('props.spacing.letter') * 1em);
+  line-height: calc(1 + v-bind('props.spacing.line'));
+  margin: calc(v-bind('props.spacing.paragraph') * 1em) 0;
+}
+</style>

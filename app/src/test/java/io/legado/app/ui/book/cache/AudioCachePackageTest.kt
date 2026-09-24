@@ -1,1 +1,185 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suY2FjaGUKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbk9iamVjdAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlJ1bGUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBvcmcuanVuaXQucnVsZXMuVGVtcG9yYXJ5Rm9sZGVyCgpjbGFzcyBBdWRpb0NhY2hlUGFja2FnZVRlc3QgewoKICAgIEBnZXQ6UnVsZQogICAgdmFsIHRlbXBvcmFyeUZvbGRlciA9IFRlbXBvcmFyeUZvbGRlcigpCgogICAgQFRlc3QKICAgIGZ1biBsZWdhY3lNYW5pZmVzdElzTmV2ZXJUcmVhdGVkQXNDb21wbGV0ZSgpIHsKICAgICAgICB2YWwgbWFuaWZlc3QgPSBHU09OLmZyb21Kc29uT2JqZWN0PEF1ZGlvQ2FjaGVNYW5pZmVzdD4oCiAgICAgICAgICAgICIiInsiYm9va05hbWUiOiJCb29rIiwiYXV0aG9yIjoiQXV0aG9yIiwiYm9va1VybCI6ImJvb2siLCJjaGFwdGVycyI6W119IiIiCiAgICAgICAgKS5nZXRPclRocm93KCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIG1hbmlmZXN0LnNjaGVtYVZlcnNpb24pCiAgICAgICAgYXNzZXJ0RmFsc2UobWFuaWZlc3QuaGFzQ29tcGxldGVDYXRhbG9nKQogICAgICAgIG1hbmlmZXN0LnZhbGlkYXRlRm9yUmVzdG9yZSgiYm9vayIpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBpbmNvbXBsZXRlUmVzdG9yZUtlZXBzRXhpc3RpbmdDYXRhbG9nQW5kVm9sdW1lcygpIHsKICAgICAgICB2YWwgZXhpc3RpbmcgPSBsaXN0T2YoCiAgICAgICAgICAgIGNoYXB0ZXIoMCwgInZvbHVtZSIsIGlzVm9sdW1lID0gdHJ1ZSksCiAgICAgICAgICAgIGNoYXB0ZXIoMSwgIm9uZSIsIHJlc291cmNlVXJsID0gImF1ZGlvLTEiKSwKICAgICAgICAgICAgY2hhcHRlcigyLCAidHdvIiksCiAgICAgICAgICAgIGNoYXB0ZXIoMywgInZvbHVtZS0yIiwgaXNWb2x1bWUgPSB0cnVlKSwKICAgICAgICAgICAgY2hhcHRlcig0LCAiZm91ciIpCiAgICAgICAgKQogICAgICAgIHZhbCBpbmNvbWluZyA9IGxpc3RPZihjaGFwdGVyKDIsICJ0d28iLCByZXNvdXJjZVVybCA9ICJhdWRpby0yIikpCgogICAgICAgIHZhbCBtZXJnZWQgPSBtZXJnZVJlc3RvcmVkQXVkaW9DYXRhbG9nKGV4aXN0aW5nLCBpbmNvbWluZywgcmVwbGFjZUNhdGFsb2cgPSBmYWxzZSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDUsIG1lcmdlZC5zaXplKQogICAgICAgIGFzc2VydEVxdWFscygyLCBtZXJnZWQuY291bnQgeyBpdC5pc1ZvbHVtZSB9KQogICAgICAgIGFzc2VydEVxdWFscygiYXVkaW8tMiIsIG1lcmdlZC5maXJzdCB7IGl0LmluZGV4ID09IDIgfS5yZXNvdXJjZVVybCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGltcG9ydGVkQXVkaW9SZXNvdXJjZVVybFJlcGxhY2VzU3RhbGVEYXRhYmFzZVVybCgpIHsKICAgICAgICB2YWwgZXhpc3RpbmcgPSBsaXN0T2YoY2hhcHRlcigxLCAib25lIiwgcmVzb3VyY2VVcmwgPSAib2xkLWF1ZGlvIikpCiAgICAgICAgdmFsIGluY29taW5nID0gbGlzdE9mKGNoYXB0ZXIoMSwgIm9uZSIsIHJlc291cmNlVXJsID0gInJlc3RvcmVkLWF1ZGlvIikpCgogICAgICAgIHZhbCBtZXJnZWQgPSBtZXJnZVJlc3RvcmVkQXVkaW9DYXRhbG9nKAogICAgICAgICAgICBleGlzdGluZyA9IGV4aXN0aW5nLAogICAgICAgICAgICBpbmNvbWluZyA9IGluY29taW5nLAogICAgICAgICAgICByZXBsYWNlQ2F0YWxvZyA9IGZhbHNlLAogICAgICAgICAgICBwcmVmZXJJbmNvbWluZ1Jlc291cmNlVXJsID0geyB0cnVlIH0KICAgICAgICApCgogICAgICAgIGFzc2VydEVxdWFscygicmVzdG9yZWQtYXVkaW8iLCBtZXJnZWQuc2luZ2xlKCkucmVzb3VyY2VVcmwpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBjb21wbGV0ZVJlc3RvcmVDYW5SZXBsYWNlQ2F0YWxvZygpIHsKICAgICAgICB2YWwgZXhpc3RpbmcgPSBsaXN0T2YoY2hhcHRlcigwLCAib2xkIiksIGNoYXB0ZXIoMSwgIm9sZC0yIikpCiAgICAgICAgdmFsIGluY29taW5nID0gbGlzdE9mKGNoYXB0ZXIoMCwgIm5ldyIpKQoKICAgICAgICB2YWwgcmVzdG9yZWQgPSBtZXJnZVJlc3RvcmVkQXVkaW9DYXRhbG9nKGV4aXN0aW5nLCBpbmNvbWluZywgcmVwbGFjZUNhdGFsb2cgPSB0cnVlKQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJuZXciKSwgcmVzdG9yZWQubWFwIHsgaXQudGl0bGUgfSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGFjdHVhbEZpbGVDb3VudElnbm9yZXNJbnZhbGlkQW5kRW1wdHlGaWxlcygpIHsKICAgICAgICB2YWwgZGlyID0gdGVtcG9yYXJ5Rm9sZGVyLm5ld0ZvbGRlcigiYXVkaW8iKQogICAgICAgIGRpci5yZXNvbHZlKCIwXzBfNF9jYWNoZS5iaW4iKS53cml0ZUJ5dGVzKGJ5dGVBcnJheU9mKDEsIDIsIDMsIDQpKQogICAgICAgIGRpci5yZXNvbHZlKCIxXzEwXzJfb3RoZXIuYmluIikud3JpdGVCeXRlcyhieXRlQXJyYXlPZigxLCAyKSkKICAgICAgICBkaXIucmVzb2x2ZSgiaW52YWxpZC5iaW4iKS53cml0ZUJ5dGVzKGJ5dGVBcnJheU9mKDEpKQogICAgICAgIGRpci5yZXNvbHZlKCIwXzIwXzBfZW1wdHkuYmluIikud3JpdGVCeXRlcyhieXRlQXJyYXlPZigxKSkKICAgICAgICBkaXIucmVzb2x2ZSgiMF8zMF8xX3plcm8uYmluIikud3JpdGVCeXRlcyhieXRlQXJyYXlPZigpKQoKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgY291bnRJbXBvcnRhYmxlQXVkaW9GaWxlcyhkaXIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gbWFuaWZlc3RSZWplY3RzRHVwbGljYXRlT3JVbnNhZmVDYWNoZURpcmVjdG9yaWVzKCkgewogICAgICAgIHZhbCBkdXBsaWNhdGUgPSBBdWRpb0NhY2hlTWFuaWZlc3QoCiAgICAgICAgICAgIGJvb2tVcmwgPSAiYm9vayIsCiAgICAgICAgICAgIGNoYXB0ZXJzID0gbGlzdE9mKAogICAgICAgICAgICAgICAgQXVkaW9DYWNoZU1hbmlmZXN0LkNoYXB0ZXIoaW5kZXggPSAwLCB0aXRsZSA9ICJvbmUiLCBjYWNoZURpciA9ICJzYW1lIiksCiAgICAgICAgICAgICAgICBBdWRpb0NhY2hlTWFuaWZlc3QuQ2hhcHRlcihpbmRleCA9IDEsIHRpdGxlID0gInR3byIsIGNhY2hlRGlyID0gInNhbWUiKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIHZhbCB1bnNhZmUgPSBBdWRpb0NhY2hlTWFuaWZlc3QoCiAgICAgICAgICAgIGJvb2tVcmwgPSAiYm9vayIsCiAgICAgICAgICAgIGNoYXB0ZXJzID0gbGlzdE9mKAogICAgICAgICAgICAgICAgQXVkaW9DYWNoZU1hbmlmZXN0LkNoYXB0ZXIoaW5kZXggPSAwLCB0aXRsZSA9ICJvbmUiLCBjYWNoZURpciA9ICIuLi9vdXRzaWRlIikKICAgICAgICAgICAgKQogICAgICAgICkKCiAgICAgICAgYXNzZXJ0VHJ1ZShydW5DYXRjaGluZyB7IGR1cGxpY2F0ZS52YWxpZGF0ZUZvclJlc3RvcmUoImJvb2siKSB9LmlzRmFpbHVyZSkKICAgICAgICBhc3NlcnRUcnVlKHJ1bkNhdGNoaW5nIHsgdW5zYWZlLnZhbGlkYXRlRm9yUmVzdG9yZSgiYm9vayIpIH0uaXNGYWlsdXJlKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gbWFuaWZlc3RBbGxvd3NNdWx0aXBsZVZvbHVtZUhlYWRlcnNXaXRoQmxhbmtVcmxzKCkgewogICAgICAgIHZhbCBtYW5pZmVzdCA9IEF1ZGlvQ2FjaGVNYW5pZmVzdCgKICAgICAgICAgICAgYm9va1VybCA9ICJib29rIiwKICAgICAgICAgICAgY2hhcHRlcnMgPSBsaXN0T2YoCiAgICAgICAgICAgICAgICBBdWRpb0NhY2hlTWFuaWZlc3QuQ2hhcHRlcihpbmRleCA9IDAsIHRpdGxlID0gInZvbHVtZS0xIiwgaXNWb2x1bWUgPSB0cnVlLCB1cmwgPSAiIiksCiAgICAgICAgICAgICAgICBBdWRpb0NhY2hlTWFuaWZlc3QuQ2hhcHRlcihpbmRleCA9IDIsIHRpdGxlID0gInZvbHVtZS0yIiwgaXNWb2x1bWUgPSB0cnVlLCB1cmwgPSAiIikKICAgICAgICAgICAgKQogICAgICAgICkKCiAgICAgICAgbWFuaWZlc3QudmFsaWRhdGVGb3JSZXN0b3JlKCJib29rIikKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIG1hbmlmZXN0UmVqZWN0c0ludmFsaWRJbmRleGVzQW5kT3ZlcnNpemVkRmllbGRzKCkgewogICAgICAgIHZhbCBpbnZhbGlkSW5kZXggPSBBdWRpb0NhY2hlTWFuaWZlc3QoCiAgICAgICAgICAgIGJvb2tVcmwgPSAiYm9vayIsCiAgICAgICAgICAgIGNoYXB0ZXJzID0gbGlzdE9mKEF1ZGlvQ2FjaGVNYW5pZmVzdC5DaGFwdGVyKGluZGV4ID0gLTEsIHRpdGxlID0gIm9uZSIpKQogICAgICAgICkKICAgICAgICB2YWwgb3ZlcnNpemVkVGl0bGUgPSBBdWRpb0NhY2hlTWFuaWZlc3QoCiAgICAgICAgICAgIGJvb2tVcmwgPSAiYm9vayIsCiAgICAgICAgICAgIGNoYXB0ZXJzID0gbGlzdE9mKAogICAgICAgICAgICAgICAgQXVkaW9DYWNoZU1hbmlmZXN0LkNoYXB0ZXIoaW5kZXggPSAwLCB0aXRsZSA9ICJ4Ii5yZXBlYXQoMjAgKiAxMDI0KSkKICAgICAgICAgICAgKQogICAgICAgICkKCiAgICAgICAgYXNzZXJ0VHJ1ZShydW5DYXRjaGluZyB7IGludmFsaWRJbmRleC52YWxpZGF0ZUZvclJlc3RvcmUoImJvb2siKSB9LmlzRmFpbHVyZSkKICAgICAgICBhc3NlcnRUcnVlKHJ1bkNhdGNoaW5nIHsgb3ZlcnNpemVkVGl0bGUudmFsaWRhdGVGb3JSZXN0b3JlKCJib29rIikgfS5pc0ZhaWx1cmUpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBwYWNrYWdlTWVyZ2VQcmVzZXJ2ZXNSZW1vdGVPbmx5Q2hhcHRlckFuZFVzZXNMb2NhbENhY2hlZENoYXB0ZXIoKSB7CiAgICAgICAgdmFsIHJlbW90ZSA9IGxpc3RPZigKICAgICAgICAgICAgQXVkaW9DYWNoZU1hbmlmZXN0LkNoYXB0ZXIoCiAgICAgICAgICAgICAgICBpbmRleCA9IDAsCiAgICAgICAgICAgICAgICB0aXRsZSA9ICJyZW1vdGUtb25seSIsCiAgICAgICAgICAgICAgICB1cmwgPSAicmVtb3RlLW9ubHkiLAogICAgICAgICAgICAgICAgcmVzb3VyY2VVcmwgPSAicmVtb3RlLWF1ZGlvIiwKICAgICAgICAgICAgICAgIGNhY2hlRGlyID0gInJlbW90ZS0wIiwKICAgICAgICAgICAgICAgIGZpbGVDb3VudCA9IDEKICAgICAgICAgICAgKSwKICAgICAgICAgICAgQXVkaW9DYWNoZU1hbmlmZXN0LkNoYXB0ZXIoCiAgICAgICAgICAgICAgICBpbmRleCA9IDEsCiAgICAgICAgICAgICAgICB0aXRsZSA9ICJzaGFyZWQiLAogICAgICAgICAgICAgICAgdXJsID0gInNoYXJlZCIsCiAgICAgICAgICAgICAgICByZXNvdXJjZVVybCA9ICJvbGQtYXVkaW8iLAogICAgICAgICAgICAgICAgY2FjaGVEaXIgPSAicmVtb3RlLTEiLAogICAgICAgICAgICAgICAgZmlsZUNvdW50ID0gMgogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIHZhbCBsb2NhbCA9IGxpc3RPZigKICAgICAgICAgICAgY2hhcHRlcigxLCAic2hhcmVkIiwgcmVzb3VyY2VVcmwgPSAibmV3LWF1ZGlvIikuY29weSh1cmwgPSAic2hhcmVkIiksCiAgICAgICAgICAgIGNoYXB0ZXIoMiwgImxvY2FsLW9ubHkiLCByZXNvdXJjZVVybCA9ICJsb2NhbC1hdWRpbyIpCiAgICAgICAgKQoKICAgICAgICB2YWwgbWVyZ2VkID0gbWVyZ2VBdWRpb1BhY2thZ2VDaGFwdGVycyhyZW1vdGUsIGxvY2FsKSB7IGl0LnJlc291cmNlVXJsICE9IG51bGwgfQoKICAgICAgICBhc3NlcnRFcXVhbHMoMywgbWVyZ2VkLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJyZW1vdGUtMCIsIG1lcmdlZC5maXJzdCB7IGl0LmNoYXB0ZXIudXJsID09ICJyZW1vdGUtb25seSIgfS5jaGFwdGVyLmNhY2hlRGlyKQogICAgICAgIHZhbCBzaGFyZWQgPSBtZXJnZWQuZmlyc3QgeyBpdC5jaGFwdGVyLnVybCA9PSAic2hhcmVkIiB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJyZW1vdGUtMSIsIHNoYXJlZC5jaGFwdGVyLmNhY2hlRGlyKQogICAgICAgIGFzc2VydEVxdWFscygibmV3LWF1ZGlvIiwgc2hhcmVkLmNoYXB0ZXIucmVzb3VyY2VVcmwpCiAgICAgICAgYXNzZXJ0VHJ1ZShzaGFyZWQucmVwbGFjZVBhY2thZ2VkRmlsZXMpCiAgICAgICAgYXNzZXJ0VHJ1ZShtZXJnZWQuZmlyc3QgeyBpdC5jaGFwdGVyLnRpdGxlID09ICJsb2NhbC1vbmx5IiB9LmNoYXB0ZXIuY2FjaGVEaXIhIS5zdGFydHNXaXRoKCJjXzJfIikpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2hhcHRlcigKICAgICAgICBpbmRleDogSW50LAogICAgICAgIHRpdGxlOiBTdHJpbmcsCiAgICAgICAgaXNWb2x1bWU6IEJvb2xlYW4gPSBmYWxzZSwKICAgICAgICByZXNvdXJjZVVybDogU3RyaW5nPyA9IG51bGwKICAgICk6IEJvb2tDaGFwdGVyIHsKICAgICAgICByZXR1cm4gQm9va0NoYXB0ZXIoCiAgICAgICAgICAgIHVybCA9ICJjaGFwdGVyLSRpbmRleCIsCiAgICAgICAgICAgIHRpdGxlID0gdGl0bGUsCiAgICAgICAgICAgIGlzVm9sdW1lID0gaXNWb2x1bWUsCiAgICAgICAgICAgIGJvb2tVcmwgPSAiYm9vayIsCiAgICAgICAgICAgIGluZGV4ID0gaW5kZXgsCiAgICAgICAgICAgIHJlc291cmNlVXJsID0gcmVzb3VyY2VVcmwKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.ui.book.cache
+
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+
+class AudioCachePackageTest {
+
+    @get:Rule
+    val temporaryFolder = TemporaryFolder()
+
+    @Test
+    fun legacyManifestIsNeverTreatedAsComplete() {
+        val manifest = GSON.fromJsonObject<AudioCacheManifest>(
+            """{"bookName":"Book","author":"Author","bookUrl":"book","chapters":[]}"""
+        ).getOrThrow()
+
+        assertEquals(1, manifest.schemaVersion)
+        assertFalse(manifest.hasCompleteCatalog)
+        manifest.validateForRestore("book")
+    }
+
+    @Test
+    fun incompleteRestoreKeepsExistingCatalogAndVolumes() {
+        val existing = listOf(
+            chapter(0, "volume", isVolume = true),
+            chapter(1, "one", resourceUrl = "audio-1"),
+            chapter(2, "two"),
+            chapter(3, "volume-2", isVolume = true),
+            chapter(4, "four")
+        )
+        val incoming = listOf(chapter(2, "two", resourceUrl = "audio-2"))
+
+        val merged = mergeRestoredAudioCatalog(existing, incoming, replaceCatalog = false)
+
+        assertEquals(5, merged.size)
+        assertEquals(2, merged.count { it.isVolume })
+        assertEquals("audio-2", merged.first { it.index == 2 }.resourceUrl)
+    }
+
+    @Test
+    fun importedAudioResourceUrlReplacesStaleDatabaseUrl() {
+        val existing = listOf(chapter(1, "one", resourceUrl = "old-audio"))
+        val incoming = listOf(chapter(1, "one", resourceUrl = "restored-audio"))
+
+        val merged = mergeRestoredAudioCatalog(
+            existing = existing,
+            incoming = incoming,
+            replaceCatalog = false,
+            preferIncomingResourceUrl = { true }
+        )
+
+        assertEquals("restored-audio", merged.single().resourceUrl)
+    }
+
+    @Test
+    fun completeRestoreCanReplaceCatalog() {
+        val existing = listOf(chapter(0, "old"), chapter(1, "old-2"))
+        val incoming = listOf(chapter(0, "new"))
+
+        val restored = mergeRestoredAudioCatalog(existing, incoming, replaceCatalog = true)
+
+        assertEquals(listOf("new"), restored.map { it.title })
+    }
+
+    @Test
+    fun actualFileCountIgnoresInvalidAndEmptyFiles() {
+        val dir = temporaryFolder.newFolder("audio")
+        dir.resolve("0_0_4_cache.bin").writeBytes(byteArrayOf(1, 2, 3, 4))
+        dir.resolve("1_10_2_other.bin").writeBytes(byteArrayOf(1, 2))
+        dir.resolve("invalid.bin").writeBytes(byteArrayOf(1))
+        dir.resolve("0_20_0_empty.bin").writeBytes(byteArrayOf(1))
+        dir.resolve("0_30_1_zero.bin").writeBytes(byteArrayOf())
+
+        assertEquals(2, countImportableAudioFiles(dir))
+    }
+
+    @Test
+    fun manifestRejectsDuplicateOrUnsafeCacheDirectories() {
+        val duplicate = AudioCacheManifest(
+            bookUrl = "book",
+            chapters = listOf(
+                AudioCacheManifest.Chapter(index = 0, title = "one", cacheDir = "same"),
+                AudioCacheManifest.Chapter(index = 1, title = "two", cacheDir = "same")
+            )
+        )
+        val unsafe = AudioCacheManifest(
+            bookUrl = "book",
+            chapters = listOf(
+                AudioCacheManifest.Chapter(index = 0, title = "one", cacheDir = "../outside")
+            )
+        )
+
+        assertTrue(runCatching { duplicate.validateForRestore("book") }.isFailure)
+        assertTrue(runCatching { unsafe.validateForRestore("book") }.isFailure)
+    }
+
+    @Test
+    fun manifestAllowsMultipleVolumeHeadersWithBlankUrls() {
+        val manifest = AudioCacheManifest(
+            bookUrl = "book",
+            chapters = listOf(
+                AudioCacheManifest.Chapter(index = 0, title = "volume-1", isVolume = true, url = ""),
+                AudioCacheManifest.Chapter(index = 2, title = "volume-2", isVolume = true, url = "")
+            )
+        )
+
+        manifest.validateForRestore("book")
+    }
+
+    @Test
+    fun manifestRejectsInvalidIndexesAndOversizedFields() {
+        val invalidIndex = AudioCacheManifest(
+            bookUrl = "book",
+            chapters = listOf(AudioCacheManifest.Chapter(index = -1, title = "one"))
+        )
+        val oversizedTitle = AudioCacheManifest(
+            bookUrl = "book",
+            chapters = listOf(
+                AudioCacheManifest.Chapter(index = 0, title = "x".repeat(20 * 1024))
+            )
+        )
+
+        assertTrue(runCatching { invalidIndex.validateForRestore("book") }.isFailure)
+        assertTrue(runCatching { oversizedTitle.validateForRestore("book") }.isFailure)
+    }
+
+    @Test
+    fun packageMergePreservesRemoteOnlyChapterAndUsesLocalCachedChapter() {
+        val remote = listOf(
+            AudioCacheManifest.Chapter(
+                index = 0,
+                title = "remote-only",
+                url = "remote-only",
+                resourceUrl = "remote-audio",
+                cacheDir = "remote-0",
+                fileCount = 1
+            ),
+            AudioCacheManifest.Chapter(
+                index = 1,
+                title = "shared",
+                url = "shared",
+                resourceUrl = "old-audio",
+                cacheDir = "remote-1",
+                fileCount = 2
+            )
+        )
+        val local = listOf(
+            chapter(1, "shared", resourceUrl = "new-audio").copy(url = "shared"),
+            chapter(2, "local-only", resourceUrl = "local-audio")
+        )
+
+        val merged = mergeAudioPackageChapters(remote, local) { it.resourceUrl != null }
+
+        assertEquals(3, merged.size)
+        assertEquals("remote-0", merged.first { it.chapter.url == "remote-only" }.chapter.cacheDir)
+        val shared = merged.first { it.chapter.url == "shared" }
+        assertEquals("remote-1", shared.chapter.cacheDir)
+        assertEquals("new-audio", shared.chapter.resourceUrl)
+        assertTrue(shared.replacePackagedFiles)
+        assertTrue(merged.first { it.chapter.title == "local-only" }.chapter.cacheDir!!.startsWith("c_2_"))
+    }
+
+    private fun chapter(
+        index: Int,
+        title: String,
+        isVolume: Boolean = false,
+        resourceUrl: String? = null
+    ): BookChapter {
+        return BookChapter(
+            url = "chapter-$index",
+            title = title,
+            isVolume = isVolume,
+            bookUrl = "book",
+            index = index,
+            resourceUrl = resourceUrl
+        )
+    }
+}

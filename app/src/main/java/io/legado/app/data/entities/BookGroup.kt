@@ -1,1 +1,81 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5vcy5QYXJjZWxhYmxlCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGtvdGxpbngucGFyY2VsaXplLlBhcmNlbGl6ZQoKQFN1cHByZXNzKCJDb25zdFByb3BlcnR5TmFtZSIpCkBQYXJjZWxpemUKQEVudGl0eSh0YWJsZU5hbWUgPSAiYm9va19ncm91cHMiKQpkYXRhIGNsYXNzIEJvb2tHcm91cCgKICAgIEBQcmltYXJ5S2V5CiAgICB2YWwgZ3JvdXBJZDogTG9uZyA9IDBiMSwKICAgIHZhciBncm91cE5hbWU6IFN0cmluZyA9ICIiLAogICAgdmFyIGNvdmVyOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciBvcmRlcjogSW50ID0gMCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIxIikKICAgIHZhciBlbmFibGVSZWZyZXNoOiBCb29sZWFuID0gdHJ1ZSwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIxIikKICAgIHZhciBzaG93OiBCb29sZWFuID0gdHJ1ZSwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICItMSIpCiAgICB2YXIgYm9va1NvcnQ6IEludCA9IC0xLAogICAgLy8g5Y+q5pu05paw5bey6K+7CiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgb25seVVwZGF0ZVJlYWQ6IEJvb2xlYW4gPSBmYWxzZQopIDogUGFyY2VsYWJsZSB7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIElkUm9vdCA9IC0xMDBMCiAgICAgICAgY29uc3QgdmFsIElkQWxsID0gLTFMCiAgICAgICAgY29uc3QgdmFsIElkTG9jYWwgPSAtMkwKICAgICAgICBjb25zdCB2YWwgSWRBdWRpbyA9IC0zTAogICAgICAgIGNvbnN0IHZhbCBJZE5ldE5vbmUgPSAtNEwKICAgICAgICBjb25zdCB2YWwgSWRMb2NhbE5vbmUgPSAtNUwKICAgICAgICBjb25zdCB2YWwgSWRWaWRlbyA9IC02TAogICAgICAgIGNvbnN0IHZhbCBJZEVycm9yID0gLTExTAogICAgfQoKICAgIGZ1biBnZXRNYW5hZ2VOYW1lKGNvbnRleHQ6IENvbnRleHQpOiBTdHJpbmcgewogICAgICAgIHJldHVybiB3aGVuIChncm91cElkKSB7CiAgICAgICAgICAgIElkQWxsIC0+ICIkZ3JvdXBOYW1lKCR7Y29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuYWxsKX0pIgogICAgICAgICAgICBJZEF1ZGlvIC0+ICIkZ3JvdXBOYW1lKCR7Y29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuYXVkaW8pfSkiCiAgICAgICAgICAgIElkTG9jYWwgLT4gIiRncm91cE5hbWUoJHtjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5sb2NhbCl9KSIKICAgICAgICAgICAgSWROZXROb25lIC0+ICIkZ3JvdXBOYW1lKCR7Y29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcubmV0X25vX2dyb3VwKX0pIgogICAgICAgICAgICBJZExvY2FsTm9uZSAtPiAiJGdyb3VwTmFtZSgke2NvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmxvY2FsX25vX2dyb3VwKX0pIgogICAgICAgICAgICBJZFZpZGVvIC0+ICIkZ3JvdXBOYW1lKCR7Y29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcudmlkZW8pfSkiCiAgICAgICAgICAgIElkRXJyb3IgLT4gIiRncm91cE5hbWUoJHtjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy51cGRhdGVfYm9va19mYWlsKX0pIgogICAgICAgICAgICBlbHNlIC0+IGdyb3VwTmFtZQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZ2V0UmVhbEJvb2tTb3J0KCk6IEludCB7CiAgICAgICAgaWYgKGJvb2tTb3J0IDwgMCkgewogICAgICAgICAgICByZXR1cm4gQXBwQ29uZmlnLmJvb2tzaGVsZlNvcnQKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGJvb2tTb3J0CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGhhc2hDb2RlKCk6IEludCB7CiAgICAgICAgcmV0dXJuIGdyb3VwSWQuaGFzaENvZGUoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBlcXVhbHMob3RoZXI6IEFueT8pOiBCb29sZWFuIHsKICAgICAgICBpZiAob3RoZXIgaXMgQm9va0dyb3VwKSB7CiAgICAgICAgICAgIHJldHVybiBvdGhlci5ncm91cElkID09IGdyb3VwSWQKICAgICAgICAgICAgICAgICAgICAmJiBvdGhlci5ncm91cE5hbWUgPT0gZ3JvdXBOYW1lCiAgICAgICAgICAgICAgICAgICAgJiYgb3RoZXIuY292ZXIgPT0gY292ZXIKICAgICAgICAgICAgICAgICAgICAmJiBvdGhlci5ib29rU29ydCA9PSBib29rU29ydAogICAgICAgICAgICAgICAgICAgICYmIG90aGVyLmVuYWJsZVJlZnJlc2ggPT0gZW5hYmxlUmVmcmVzaAogICAgICAgICAgICAgICAgICAgICYmIG90aGVyLm9ubHlVcGRhdGVSZWFkID09IG9ubHlVcGRhdGVSZWFkCiAgICAgICAgICAgICAgICAgICAgJiYgb3RoZXIuc2hvdyA9PSBzaG93CiAgICAgICAgICAgICAgICAgICAgJiYgb3RoZXIub3JkZXIgPT0gb3JkZXIKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICB9Cgp9
+package io.legado.app.data.entities
+
+import android.content.Context
+import android.os.Parcelable
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+import io.legado.app.R
+import io.legado.app.help.config.AppConfig
+import kotlinx.parcelize.Parcelize
+
+@Suppress("ConstPropertyName")
+@Parcelize
+@Entity(tableName = "book_groups")
+data class BookGroup(
+    @PrimaryKey
+    val groupId: Long = 0b1,
+    var groupName: String = "",
+    var cover: String? = null,
+    var order: Int = 0,
+    @ColumnInfo(defaultValue = "1")
+    var enableRefresh: Boolean = true,
+    @ColumnInfo(defaultValue = "1")
+    var show: Boolean = true,
+    @ColumnInfo(defaultValue = "-1")
+    var bookSort: Int = -1,
+    // 只更新已读
+    @ColumnInfo(defaultValue = "0")
+    var onlyUpdateRead: Boolean = false
+) : Parcelable {
+
+    companion object {
+        const val IdRoot = -100L
+        const val IdAll = -1L
+        const val IdLocal = -2L
+        const val IdAudio = -3L
+        const val IdNetNone = -4L
+        const val IdLocalNone = -5L
+        const val IdVideo = -6L
+        const val IdError = -11L
+    }
+
+    fun getManageName(context: Context): String {
+        return when (groupId) {
+            IdAll -> "$groupName(${context.getString(R.string.all)})"
+            IdAudio -> "$groupName(${context.getString(R.string.audio)})"
+            IdLocal -> "$groupName(${context.getString(R.string.local)})"
+            IdNetNone -> "$groupName(${context.getString(R.string.net_no_group)})"
+            IdLocalNone -> "$groupName(${context.getString(R.string.local_no_group)})"
+            IdVideo -> "$groupName(${context.getString(R.string.video)})"
+            IdError -> "$groupName(${context.getString(R.string.update_book_fail)})"
+            else -> groupName
+        }
+    }
+
+    fun getRealBookSort(): Int {
+        if (bookSort < 0) {
+            return AppConfig.bookshelfSort
+        }
+        return bookSort
+    }
+
+    override fun hashCode(): Int {
+        return groupId.hashCode()
+    }
+
+    override fun equals(other: Any?): Boolean {
+        if (other is BookGroup) {
+            return other.groupId == groupId
+                    && other.groupName == groupName
+                    && other.cover == cover
+                    && other.bookSort == bookSort
+                    && other.enableRefresh == enableRefresh
+                    && other.onlyUpdateRead == onlyUpdateRead
+                    && other.show == show
+                    && other.order == order
+        }
+        return false
+    }
+
+}

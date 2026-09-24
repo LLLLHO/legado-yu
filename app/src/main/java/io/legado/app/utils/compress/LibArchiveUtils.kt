@@ -1,1 +1,373 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLmNvbXByZXNzCgppbXBvcnQgYW5kcm9pZC5vcy5QYXJjZWxGaWxlRGVzY3JpcHRvcgppbXBvcnQgYW5kcm9pZC5zeXN0ZW0uRXJybm9FeGNlcHRpb24KaW1wb3J0IGFuZHJvaWQuc3lzdGVtLk9zCmltcG9ydCBhbmRyb2lkLnN5c3RlbS5Pc0NvbnN0YW50cwppbXBvcnQgYW5kcm9pZC5zeXN0ZW0uT3NDb25zdGFudHMuU19JU0RJUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuaWN1NGouQ2hhcnNldERldGVjdG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzU2FtZU9yU3ViRmlsZU9mCmltcG9ydCBtZS56aGFuZ2hhaS5hbmRyb2lkLmxpYmFyY2hpdmUuQXJjaGl2ZQppbXBvcnQgbWUuemhhbmdoYWkuYW5kcm9pZC5saWJhcmNoaXZlLkFyY2hpdmVFbnRyeQppbXBvcnQgbWUuemhhbmdoYWkuYW5kcm9pZC5saWJhcmNoaXZlLkFyY2hpdmVFeGNlcHRpb24KaW1wb3J0IG9raW8uQnVmZmVyCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uRmlsZURlc2NyaXB0b3IKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSW50ZXJydXB0ZWRJT0V4Y2VwdGlvbgppbXBvcnQgamF2YS5uaW8uQnl0ZUJ1ZmZlcgppbXBvcnQgamF2YS5uaW8uY2hhbm5lbHMuU2Vla2FibGVCeXRlQ2hhbm5lbAppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5DaGFyc2V0CmltcG9ydCBqYXZhLm5pby5jaGFyc2V0LlN0YW5kYXJkQ2hhcnNldHMKCgpvYmplY3QgTGliQXJjaGl2ZVV0aWxzIHsKCiAgICBAVGhyb3dzKEFyY2hpdmVFeGNlcHRpb246OmNsYXNzKQogICAgZnVuIG9wZW5BcmNoaXZlKAogICAgICAgIGlucHV0U3RyZWFtOiBJbnB1dFN0cmVhbSwKICAgICk6IExvbmcgewogICAgICAgIHZhbCBhcmNoaXZlOiBMb25nID0gQXJjaGl2ZS5yZWFkTmV3KCkKICAgICAgICB2YXIgc3VjY2Vzc2Z1bCA9IGZhbHNlCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgQXJjaGl2ZS5zZXRDaGFyc2V0KGFyY2hpdmUsIFN0YW5kYXJkQ2hhcnNldHMuVVRGXzgubmFtZSgpLnRvQnl0ZUFycmF5KCkpCiAgICAgICAgICAgIEFyY2hpdmUucmVhZFN1cHBvcnRGaWx0ZXJBbGwoYXJjaGl2ZSkKICAgICAgICAgICAgQXJjaGl2ZS5yZWFkU3VwcG9ydEZvcm1hdEFsbChhcmNoaXZlKQogICAgICAgICAgICBBcmNoaXZlLnJlYWRTZXRDYWxsYmFja0RhdGEoYXJjaGl2ZSwgbnVsbCkKICAgICAgICAgICAgdmFsIGJ1ZmZlciA9IEJ5dGVCdWZmZXIuYWxsb2NhdGUoREVGQVVMVF9CVUZGRVJfU0laRSkKICAgICAgICAgICAgQXJjaGl2ZS5yZWFkU2V0UmVhZENhbGxiYWNrPEFueT8+KGFyY2hpdmUpIHsgXywgXyAtPgogICAgICAgICAgICAgICAgYnVmZmVyLmNsZWFyKCkKICAgICAgICAgICAgICAgIHZhbCBieXRlc1JlYWQgPSB0cnkgewogICAgICAgICAgICAgICAgICAgIGlucHV0U3RyZWFtLnJlYWQoYnVmZmVyLmFycmF5KCkpCiAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIHRocm93IEFyY2hpdmVFeGNlcHRpb24oQXJjaGl2ZS5FUlJOT19GQVRBTCwgIklucHV0U3RyZWFtLnJlYWQiLCBlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGJ5dGVzUmVhZCAhPSAtMSkgewogICAgICAgICAgICAgICAgICAgIGJ1ZmZlci5saW1pdChieXRlc1JlYWQpCiAgICAgICAgICAgICAgICAgICAgYnVmZmVyCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBBcmNoaXZlLnJlYWRTZXRTa2lwQ2FsbGJhY2s8QW55Pz4oYXJjaGl2ZSkgeyBfLCBfLCByZXF1ZXN0IC0+CiAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgIGlucHV0U3RyZWFtLnNraXAocmVxdWVzdCkKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgQXJjaGl2ZUV4Y2VwdGlvbihBcmNoaXZlLkVSUk5PX0ZBVEFMLCAiSW5wdXRTdHJlYW0uc2tpcCIsIGUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgQXJjaGl2ZS5yZWFkT3BlbjEoYXJjaGl2ZSkKICAgICAgICAgICAgc3VjY2Vzc2Z1bCA9IHRydWUKICAgICAgICAgICAgcmV0dXJuIGFyY2hpdmUKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBpZiAoIXN1Y2Nlc3NmdWwpIHsKICAgICAgICAgICAgICAgIEFyY2hpdmUuZnJlZShhcmNoaXZlKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIH0KCgogICAgQFRocm93cyhBcmNoaXZlRXhjZXB0aW9uOjpjbGFzcykKICAgIHByaXZhdGUgZnVuIG9wZW5BcmNoaXZlKAogICAgICAgIGNoYW5uZWw6IFNlZWthYmxlQnl0ZUNoYW5uZWwsCiAgICApOiBMb25nIHsKICAgICAgICB2YWwgYXJjaGl2ZTogTG9uZyA9IEFyY2hpdmUucmVhZE5ldygpCiAgICAgICAgdmFyIHN1Y2Nlc3NmdWwgPSBmYWxzZQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIEFyY2hpdmUuc2V0Q2hhcnNldChhcmNoaXZlLCBTdGFuZGFyZENoYXJzZXRzLlVURl84Lm5hbWUoKS50b0J5dGVBcnJheSgpKQogICAgICAgICAgICBBcmNoaXZlLnJlYWRTdXBwb3J0RmlsdGVyQWxsKGFyY2hpdmUpCiAgICAgICAgICAgIEFyY2hpdmUucmVhZFN1cHBvcnRGb3JtYXRBbGwoYXJjaGl2ZSkKICAgICAgICAgICAgQXJjaGl2ZS5yZWFkU2V0Q2FsbGJhY2tEYXRhKGFyY2hpdmUsIG51bGwpCiAgICAgICAgICAgIHZhbCBidWZmZXIgPSBCeXRlQnVmZmVyLmFsbG9jYXRlRGlyZWN0KERFRkFVTFRfQlVGRkVSX1NJWkUpCiAgICAgICAgICAgIEFyY2hpdmUucmVhZFNldFJlYWRDYWxsYmFjazxBbnk/PihhcmNoaXZlKSB7IF8sIF8gLT4KICAgICAgICAgICAgICAgIGJ1ZmZlci5jbGVhcigpCiAgICAgICAgICAgICAgICB2YWwgYnl0ZXNSZWFkID0gdHJ5IHsKICAgICAgICAgICAgICAgICAgICBjaGFubmVsLnJlYWQoYnVmZmVyKQogICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICB0aHJvdyBBcmNoaXZlRXhjZXB0aW9uKEFyY2hpdmUuRVJSTk9fRkFUQUwsICJTZWVrYWJsZUJ5dGVDaGFubmVsLnJlYWQiLCBlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGJ5dGVzUmVhZCAhPSAtMSkgewogICAgICAgICAgICAgICAgICAgIGJ1ZmZlci5mbGlwKCkKICAgICAgICAgICAgICAgICAgICBidWZmZXIKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgbnVsbAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIEFyY2hpdmUucmVhZFNldFNraXBDYWxsYmFjazxBbnk/PihhcmNoaXZlKSB7IF8sIF8sIHJlcXVlc3QgLT4KICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgY2hhbm5lbC5wb3NpdGlvbihjaGFubmVsLnBvc2l0aW9uKCkgKyByZXF1ZXN0KQogICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICB0aHJvdyBBcmNoaXZlRXhjZXB0aW9uKEFyY2hpdmUuRVJSTk9fRkFUQUwsICJTZWVrYWJsZUJ5dGVDaGFubmVsLnBvc2l0aW9uIiwgZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJlcXVlc3QKICAgICAgICAgICAgfQogICAgICAgICAgICBBcmNoaXZlLnJlYWRTZXRTZWVrQ2FsbGJhY2s8QW55Pz4oYXJjaGl2ZSkgeyBfLCBfLCBvZmZzZXQsIHdoZW5jZSAtPgogICAgICAgICAgICAgICAgdmFsIG5ld1Bvc2l0aW9uOiBMb25nCiAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgIG5ld1Bvc2l0aW9uID0gd2hlbiAod2hlbmNlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIE9zQ29uc3RhbnRzLlNFRUtfU0VUIC0+IG9mZnNldAogICAgICAgICAgICAgICAgICAgICAgICBPc0NvbnN0YW50cy5TRUVLX0NVUiAtPiBjaGFubmVsLnBvc2l0aW9uKCkgKyBvZmZzZXQKICAgICAgICAgICAgICAgICAgICAgICAgT3NDb25zdGFudHMuU0VFS19FTkQgLT4gY2hhbm5lbC5zaXplKCkgKyBvZmZzZXQKICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiB0aHJvdyBBcmNoaXZlRXhjZXB0aW9uKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgQXJjaGl2ZS5FUlJOT19GQVRBTCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJVbmtub3duIHdoZW5jZSAkd2hlbmNlIgogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGNoYW5uZWwucG9zaXRpb24obmV3UG9zaXRpb24pCiAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIHRocm93IEFyY2hpdmVFeGNlcHRpb24oQXJjaGl2ZS5FUlJOT19GQVRBTCwgIlNlZWthYmxlQnl0ZUNoYW5uZWwucG9zaXRpb24iLCBlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgbmV3UG9zaXRpb24KICAgICAgICAgICAgfQogICAgICAgICAgICBBcmNoaXZlLnJlYWRPcGVuMShhcmNoaXZlKQogICAgICAgICAgICBzdWNjZXNzZnVsID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gYXJjaGl2ZQoKCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgaWYgKCFzdWNjZXNzZnVsKSB7CiAgICAgICAgICAgICAgICBBcmNoaXZlLmZyZWUoYXJjaGl2ZSkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICB9CgoKICAgIEBUaHJvd3MoQXJjaGl2ZUV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBwcml2YXRlIGZ1biBvcGVuQXJjaGl2ZSgKICAgICAgICBwZmQ6IFBhcmNlbEZpbGVEZXNjcmlwdG9yLAogICAgICAgIHVzZUNiOiBCb29sZWFuID0gdHJ1ZQogICAgKTogTG9uZyB7CiAgICAgICAgdmFsIGFyY2hpdmU6IExvbmcgPSBBcmNoaXZlLnJlYWROZXcoKQogICAgICAgIHZhciBzdWNjZXNzZnVsID0gZmFsc2UKICAgICAgICB0cnkgewogICAgICAgICAgICBBcmNoaXZlLnNldENoYXJzZXQoYXJjaGl2ZSwgU3RhbmRhcmRDaGFyc2V0cy5VVEZfOC5uYW1lKCkudG9CeXRlQXJyYXkoKSkKICAgICAgICAgICAgQXJjaGl2ZS5yZWFkU3VwcG9ydEZpbHRlckFsbChhcmNoaXZlKQogICAgICAgICAgICBBcmNoaXZlLnJlYWRTdXBwb3J0Rm9ybWF0QWxsKGFyY2hpdmUpCiAgICAgICAgICAgIGlmICh1c2VDYikgewogICAgICAgICAgICAgICAgQXJjaGl2ZS5yZWFkU2V0Q2FsbGJhY2tEYXRhKGFyY2hpdmUsIHBmZC5maWxlRGVzY3JpcHRvcikKICAgICAgICAgICAgICAgIHZhbCBidWZmZXIgPSBCeXRlQnVmZmVyLmFsbG9jYXRlRGlyZWN0KERFRkFVTFRfQlVGRkVSX1NJWkUpCiAgICAgICAgICAgICAgICBBcmNoaXZlLnJlYWRTZXRSZWFkQ2FsbGJhY2s8QW55PigKICAgICAgICAgICAgICAgICAgICBhcmNoaXZlCiAgICAgICAgICAgICAgICApIHsgXzogTG9uZywgZmQ6IEFueT8gLT4KICAgICAgICAgICAgICAgICAgICBidWZmZXIuY2xlYXIoKQogICAgICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgICAgIE9zLnJlYWQoZmQgYXMgRmlsZURlc2NyaXB0b3I/LCBidWZmZXIpCiAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogRXJybm9FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgQXJjaGl2ZUV4Y2VwdGlvbihBcmNoaXZlLkVSUk5PX0ZBVEFMLCAiT3MucmVhZCIsIGUpCiAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogSW50ZXJydXB0ZWRJT0V4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBBcmNoaXZlRXhjZXB0aW9uKEFyY2hpdmUuRVJSTk9fRkFUQUwsICJPcy5yZWFkIiwgZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgYnVmZmVyLmZsaXAoKQogICAgICAgICAgICAgICAgICAgIGJ1ZmZlcgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgQXJjaGl2ZS5yZWFkU2V0U2tpcENhbGxiYWNrPEFueT4oCiAgICAgICAgICAgICAgICAgICAgYXJjaGl2ZQogICAgICAgICAgICAgICAgKSB7IF86IExvbmcsIGZkOiBBbnk/LCByZXF1ZXN0OiBMb25nIC0+CiAgICAgICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICAgICAgT3MubHNlZWsoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmZCBhcyBGaWxlRGVzY3JpcHRvcj8sIHJlcXVlc3QsIE9zQ29uc3RhbnRzLlNFRUtfQ1VSCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBFcnJub0V4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBBcmNoaXZlRXhjZXB0aW9uKEFyY2hpdmUuRVJSTk9fRkFUQUwsICJPcy5sc2VlayIsIGUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHJlcXVlc3QKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIEFyY2hpdmUucmVhZFNldFNlZWtDYWxsYmFjazxBbnk+KAogICAgICAgICAgICAgICAgICAgIGFyY2hpdmUKICAgICAgICAgICAgICAgICkgeyBfOiBMb25nLCBmZDogQW55Pywgb2Zmc2V0OiBMb25nLCB3aGVuY2U6IEludCAtPgogICAgICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybkByZWFkU2V0U2Vla0NhbGxiYWNrIE9zLmxzZWVrKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZmQgYXMgRmlsZURlc2NyaXB0b3I/LCBvZmZzZXQsIHdoZW5jZQogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogRXJybm9FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgQXJjaGl2ZUV4Y2VwdGlvbihBcmNoaXZlLkVSUk5PX0ZBVEFMLCAiT3MubHNlZWsiLCBlKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIEFyY2hpdmUucmVhZE9wZW4xKGFyY2hpdmUpCgogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgQXJjaGl2ZS5yZWFkT3BlbkZkKGFyY2hpdmUsIHBmZC5mZCwgREVGQVVMVF9CVUZGRVJfU0laRS50b0xvbmcoKSkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgc3VjY2Vzc2Z1bCA9IHRydWUKICAgICAgICAgICAgcmV0dXJuIGFyY2hpdmUKCgogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIGlmICghc3VjY2Vzc2Z1bCkgewogICAgICAgICAgICAgICAgQXJjaGl2ZS5mcmVlKGFyY2hpdmUpCiAgICAgICAgICAgIH0KICAgICAgICB9CgoKICAgIH0KCiAgICAvKioKICAgICAqIOino+WOi+aWh+S7tgogICAgICovCiAgICBAVGhyb3dzKE51bGxQb2ludGVyRXhjZXB0aW9uOjpjbGFzcywgU2VjdXJpdHlFeGNlcHRpb246OmNsYXNzKQogICAgZnVuIHVuQXJjaGl2ZSgKICAgICAgICBwZmQ6IFBhcmNlbEZpbGVEZXNjcmlwdG9yLAogICAgICAgIGRlc3REaXI6IEZpbGUsCiAgICAgICAgZmlsdGVyOiAoKFN0cmluZykgLT4gQm9vbGVhbik/ID0gbnVsbAogICAgKTogTGlzdDxGaWxlPiB7CiAgICAgICAgcmV0dXJuIHVuQXJjaGl2ZShvcGVuQXJjaGl2ZShwZmQpLCBkZXN0RGlyLCBmaWx0ZXIpCiAgICB9CgogICAgLyoqCiAgICAgKiDop6PljosKICAgICAqLwogICAgQFRocm93cyhOdWxsUG9pbnRlckV4Y2VwdGlvbjo6Y2xhc3MsIFNlY3VyaXR5RXhjZXB0aW9uOjpjbGFzcykKICAgIHByaXZhdGUgZnVuIHVuQXJjaGl2ZSgKICAgICAgICBhcmNoaXZlOiBMb25nLAogICAgICAgIGRlc3REaXI6IEZpbGU/LAogICAgICAgIGZpbHRlcjogKChTdHJpbmcpIC0+IEJvb2xlYW4pPyA9IG51bGwKICAgICk6IExpc3Q8RmlsZT4gewogICAgICAgIGRlc3REaXIgPzogdGhyb3cgTnVsbFBvaW50ZXJFeGNlcHRpb24oIuino+WOi+i3r+W+hOS4jeiDveS4uuepuiIpCiAgICAgICAgdmFsIGZpbGVzID0gYXJyYXlMaXN0T2Y8RmlsZT4oKQoKCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFyIGVudHJ5OiBMb25nCgogICAgICAgICAgICB3aGlsZSAoQXJjaGl2ZS5yZWFkTmV4dEhlYWRlcihhcmNoaXZlKS5hbHNvIHsgZW50cnkgPSBpdCB9ICE9IDBMKSB7CiAgICAgICAgICAgICAgICB2YWwgZW50cnlOYW1lID0KICAgICAgICAgICAgICAgICAgICBnZXRFbnRyeVN0cmluZyhBcmNoaXZlRW50cnkucGF0aG5hbWVVdGY4KGVudHJ5KSwgQXJjaGl2ZUVudHJ5LnBhdGhuYW1lKGVudHJ5KSkKICAgICAgICAgICAgICAgICAgICAgICAgPzogY29udGludWUKICAgICAgICAgICAgICAgIHZhbCBlbnRyeUZpbGUgPSBGaWxlKGRlc3REaXIsIGVudHJ5TmFtZSkKICAgICAgICAgICAgICAgIGlmICghZW50cnlGaWxlLmlzU2FtZU9yU3ViRmlsZU9mKGRlc3REaXIpKSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgU2VjdXJpdHlFeGNlcHRpb24oIuWOi+e8qeaWh+S7tuWPquiDveino+WOi+WIsOaMh+Wumui3r+W+hCIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgZW50cnlTdGF0ID0gQXJjaGl2ZUVudHJ5LnN0YXQoZW50cnkpCgogICAgICAgICAgICAgICAgLy/liKTmlq3mmK/lkKbmmK/mlofku7blpLkKICAgICAgICAgICAgICAgIGlmIChlbnRyeVN0YXQuaXNEaXIoKSkgewogICAgICAgICAgICAgICAgICAgIGlmICghZW50cnlGaWxlLmV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGVudHJ5RmlsZS5ta2RpcnMoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgfQoKCgogICAgICAgICAgICAgICAgaWYgKGVudHJ5RmlsZS5wYXJlbnRGaWxlPy5leGlzdHMoKSAhPSB0cnVlKSB7CiAgICAgICAgICAgICAgICAgICAgZW50cnlGaWxlLnBhcmVudEZpbGU/Lm1rZGlycygpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoZmlsdGVyICE9IG51bGwgJiYgIWZpbHRlci5pbnZva2UoZW50cnlOYW1lKSkgY29udGludWUKICAgICAgICAgICAgICAgIGlmICghZW50cnlGaWxlLmV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICAgICAgZW50cnlGaWxlLmNyZWF0ZU5ld0ZpbGUoKQogICAgICAgICAgICAgICAgICAgIGVudHJ5RmlsZS5zZXRSZWFkYWJsZSh0cnVlKQogICAgICAgICAgICAgICAgICAgIGVudHJ5RmlsZS5zZXRFeGVjdXRhYmxlKHRydWUpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgUGFyY2VsRmlsZURlc2NyaXB0b3Iub3BlbihlbnRyeUZpbGUsIFBhcmNlbEZpbGVEZXNjcmlwdG9yLk1PREVfV1JJVEVfT05MWSkudXNlIHsKICAgICAgICAgICAgICAgICAgICBBcmNoaXZlLnJlYWREYXRhSW50b0ZkKGFyY2hpdmUsIGl0LmZkKQogICAgICAgICAgICAgICAgICAgIGZpbGVzLmFkZChlbnRyeUZpbGUpCiAgICAgICAgICAgICAgICB9CgoKICAgICAgICAgICAgfQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIEFyY2hpdmUuZnJlZShhcmNoaXZlKQogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIGZpbGVzCgogICAgfQoKICAgIGZ1biBnZXRGaWxlc05hbWUocGZkOiBQYXJjZWxGaWxlRGVzY3JpcHRvciwgZmlsdGVyOiAoKFN0cmluZykgLT4gQm9vbGVhbik/KTogTGlzdDxTdHJpbmc+IHsKICAgICAgICByZXR1cm4gZ2V0RmlsZXNOYW1lKG9wZW5BcmNoaXZlKHBmZCksIGZpbHRlcikKICAgIH0KCiAgICBmdW4gZ2V0Qnl0ZUFycmF5Q29udGVudChpbnB1dFN0cmVhbTogSW5wdXRTdHJlYW0sIHBhdGg6IFN0cmluZyk6IEJ5dGVBcnJheT8gewogICAgICAgIHZhbCBhcmNoaXZlID0gb3BlbkFyY2hpdmUoaW5wdXRTdHJlYW0pCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFyIGVudHJ5OiBMb25nCiAgICAgICAgICAgIHdoaWxlIChBcmNoaXZlLnJlYWROZXh0SGVhZGVyKGFyY2hpdmUpLmFsc28geyBlbnRyeSA9IGl0IH0gIT0gMEwpIHsKICAgICAgICAgICAgICAgIHZhbCBlbnRyeU5hbWUgPQogICAgICAgICAgICAgICAgICAgIGdldEVudHJ5U3RyaW5nKEFyY2hpdmVFbnRyeS5wYXRobmFtZVV0ZjgoZW50cnkpLCBBcmNoaXZlRW50cnkucGF0aG5hbWUoZW50cnkpKQogICAgICAgICAgICAgICAgICAgICAgICA/OiBjb250aW51ZQoKICAgICAgICAgICAgICAgIHZhbCBlbnRyeVN0YXQgPSBBcmNoaXZlRW50cnkuc3RhdChlbnRyeSkKCiAgICAgICAgICAgICAgICAvL+WIpOaWreaYr+WQpuaYr+aWh+S7tuWkuQogICAgICAgICAgICAgICAgaWYgKGVudHJ5U3RhdC5pc0RpcigpKSB7CiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBpZiAoZW50cnlOYW1lID09IHBhdGgpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgYnl0ZUJ1ZmZlciA9IEJ5dGVCdWZmZXIuYWxsb2NhdGVEaXJlY3QoREVGQVVMVF9CVUZGRVJfU0laRSkKICAgICAgICAgICAgICAgICAgICB2YWwgYnVmZmVyID0gQnVmZmVyKCkKICAgICAgICAgICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgICAgICAgICBBcmNoaXZlLnJlYWREYXRhKGFyY2hpdmUsIGJ5dGVCdWZmZXIpCiAgICAgICAgICAgICAgICAgICAgICAgIGJ5dGVCdWZmZXIuZmxpcCgpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghYnl0ZUJ1ZmZlci5oYXNSZW1haW5pbmcoKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGJ1ZmZlci5yZWFkQnl0ZUFycmF5KCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBidWZmZXIud3JpdGUoYnl0ZUJ1ZmZlcikKICAgICAgICAgICAgICAgICAgICAgICAgYnl0ZUJ1ZmZlci5jbGVhcigpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQoKCiAgICAgICAgICAgIH0KICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBBcmNoaXZlLmZyZWUoYXJjaGl2ZSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBAVGhyb3dzKFNlY3VyaXR5RXhjZXB0aW9uOjpjbGFzcykKICAgIHByaXZhdGUgZnVuIGdldEZpbGVzTmFtZSgKICAgICAgICBhcmNoaXZlOiBMb25nLAogICAgICAgIGZpbHRlcjogKChTdHJpbmcpIC0+IEJvb2xlYW4pPyA9IG51bGwKICAgICk6IExpc3Q8U3RyaW5nPiB7CiAgICAgICAgdmFsIGZpbGVOYW1lcyA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdHJ5IHsKCgogICAgICAgICAgICB2YXIgZW50cnk6IExvbmcKCiAgICAgICAgICAgIHdoaWxlIChBcmNoaXZlLnJlYWROZXh0SGVhZGVyKGFyY2hpdmUpLmFsc28geyBlbnRyeSA9IGl0IH0gIT0gMEwpIHsKICAgICAgICAgICAgICAgIHZhbCBmaWxlTmFtZSA9CiAgICAgICAgICAgICAgICAgICAgZ2V0RW50cnlTdHJpbmcoQXJjaGl2ZUVudHJ5LnBhdGhuYW1lVXRmOChlbnRyeSksIEFyY2hpdmVFbnRyeS5wYXRobmFtZShlbnRyeSkpCiAgICAgICAgICAgICAgICAgICAgICAgID86IGNvbnRpbnVlCgoKICAgICAgICAgICAgICAgIHZhbCBlbnRyeVN0YXQgPSBBcmNoaXZlRW50cnkuc3RhdChlbnRyeSkKCiAgICAgICAgICAgICAgICBpZiAoZW50cnlTdGF0LmlzRGlyKCkpIHsKICAgICAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGlmIChmaWx0ZXIgIT0gbnVsbCAmJiBmaWx0ZXIuaW52b2tlKGZpbGVOYW1lKSkKICAgICAgICAgICAgICAgICAgICBmaWxlTmFtZXMuYWRkKGZpbGVOYW1lKQoKCiAgICAgICAgICAgIH0KICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBBcmNoaXZlLmZyZWUoYXJjaGl2ZSkKICAgICAgICB9CgogICAgICAgIHJldHVybiBmaWxlTmFtZXMKICAgIH0KCiAgICBwcml2YXRlIGZ1biBBcmNoaXZlRW50cnkuU3RydWN0U3RhdC5pc0RpcigpID0gU19JU0RJUih0aGlzLnN0TW9kZSkKCiAgICBwcml2YXRlIGZ1biBnZXRFbnRyeVN0cmluZyh1dGY4OiBTdHJpbmc/LCBieXRlczogQnl0ZUFycmF5Pyk6IFN0cmluZz8gewogICAgICAgIHJldHVybiB1dGY4ID86IG5ld1N0cmluZ0Zyb21CeXRlcyhieXRlcykKICAgIH0KCiAgICBwcml2YXRlIGZ1biBuZXdTdHJpbmdGcm9tQnl0ZXMoYnl0ZXM6IEJ5dGVBcnJheT8pOiBTdHJpbmc/IHsKICAgICAgICBieXRlcyA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBjZCA9IENoYXJzZXREZXRlY3RvcigpCiAgICAgICAgY2Quc2V0VGV4dChieXRlcykKICAgICAgICB2YWwgYyA9IGNkLmRldGVjdEFsbCgpLmZpcnN0KCkubmFtZQogICAgICAgIHJldHVybiBTdHJpbmcoYnl0ZXMsIENoYXJzZXQuZm9yTmFtZShjKSkKCiAgICB9Cgp9Cg==
+package io.legado.app.utils.compress
+
+import android.os.ParcelFileDescriptor
+import android.system.ErrnoException
+import android.system.Os
+import android.system.OsConstants
+import android.system.OsConstants.S_ISDIR
+import io.legado.app.lib.icu4j.CharsetDetector
+import io.legado.app.utils.isSameOrSubFileOf
+import me.zhanghai.android.libarchive.Archive
+import me.zhanghai.android.libarchive.ArchiveEntry
+import me.zhanghai.android.libarchive.ArchiveException
+import okio.Buffer
+import java.io.File
+import java.io.FileDescriptor
+import java.io.IOException
+import java.io.InputStream
+import java.io.InterruptedIOException
+import java.nio.ByteBuffer
+import java.nio.channels.SeekableByteChannel
+import java.nio.charset.Charset
+import java.nio.charset.StandardCharsets
+
+
+object LibArchiveUtils {
+
+    @Throws(ArchiveException::class)
+    fun openArchive(
+        inputStream: InputStream,
+    ): Long {
+        val archive: Long = Archive.readNew()
+        var successful = false
+        try {
+            Archive.setCharset(archive, StandardCharsets.UTF_8.name().toByteArray())
+            Archive.readSupportFilterAll(archive)
+            Archive.readSupportFormatAll(archive)
+            Archive.readSetCallbackData(archive, null)
+            val buffer = ByteBuffer.allocate(DEFAULT_BUFFER_SIZE)
+            Archive.readSetReadCallback<Any?>(archive) { _, _ ->
+                buffer.clear()
+                val bytesRead = try {
+                    inputStream.read(buffer.array())
+                } catch (e: IOException) {
+                    throw ArchiveException(Archive.ERRNO_FATAL, "InputStream.read", e)
+                }
+                if (bytesRead != -1) {
+                    buffer.limit(bytesRead)
+                    buffer
+                } else {
+                    null
+                }
+            }
+            Archive.readSetSkipCallback<Any?>(archive) { _, _, request ->
+                try {
+                    inputStream.skip(request)
+                } catch (e: IOException) {
+                    throw ArchiveException(Archive.ERRNO_FATAL, "InputStream.skip", e)
+                }
+            }
+            Archive.readOpen1(archive)
+            successful = true
+            return archive
+        } finally {
+            if (!successful) {
+                Archive.free(archive)
+            }
+        }
+
+    }
+
+
+    @Throws(ArchiveException::class)
+    private fun openArchive(
+        channel: SeekableByteChannel,
+    ): Long {
+        val archive: Long = Archive.readNew()
+        var successful = false
+        try {
+            Archive.setCharset(archive, StandardCharsets.UTF_8.name().toByteArray())
+            Archive.readSupportFilterAll(archive)
+            Archive.readSupportFormatAll(archive)
+            Archive.readSetCallbackData(archive, null)
+            val buffer = ByteBuffer.allocateDirect(DEFAULT_BUFFER_SIZE)
+            Archive.readSetReadCallback<Any?>(archive) { _, _ ->
+                buffer.clear()
+                val bytesRead = try {
+                    channel.read(buffer)
+                } catch (e: IOException) {
+                    throw ArchiveException(Archive.ERRNO_FATAL, "SeekableByteChannel.read", e)
+                }
+                if (bytesRead != -1) {
+                    buffer.flip()
+                    buffer
+                } else {
+                    null
+                }
+            }
+            Archive.readSetSkipCallback<Any?>(archive) { _, _, request ->
+                try {
+                    channel.position(channel.position() + request)
+                } catch (e: IOException) {
+                    throw ArchiveException(Archive.ERRNO_FATAL, "SeekableByteChannel.position", e)
+                }
+                request
+            }
+            Archive.readSetSeekCallback<Any?>(archive) { _, _, offset, whence ->
+                val newPosition: Long
+                try {
+                    newPosition = when (whence) {
+                        OsConstants.SEEK_SET -> offset
+                        OsConstants.SEEK_CUR -> channel.position() + offset
+                        OsConstants.SEEK_END -> channel.size() + offset
+                        else -> throw ArchiveException(
+                            Archive.ERRNO_FATAL,
+                            "Unknown whence $whence"
+                        )
+                    }
+                    channel.position(newPosition)
+                } catch (e: IOException) {
+                    throw ArchiveException(Archive.ERRNO_FATAL, "SeekableByteChannel.position", e)
+                }
+                newPosition
+            }
+            Archive.readOpen1(archive)
+            successful = true
+            return archive
+
+
+        } finally {
+            if (!successful) {
+                Archive.free(archive)
+            }
+        }
+
+    }
+
+
+    @Throws(ArchiveException::class)
+    private fun openArchive(
+        pfd: ParcelFileDescriptor,
+        useCb: Boolean = true
+    ): Long {
+        val archive: Long = Archive.readNew()
+        var successful = false
+        try {
+            Archive.setCharset(archive, StandardCharsets.UTF_8.name().toByteArray())
+            Archive.readSupportFilterAll(archive)
+            Archive.readSupportFormatAll(archive)
+            if (useCb) {
+                Archive.readSetCallbackData(archive, pfd.fileDescriptor)
+                val buffer = ByteBuffer.allocateDirect(DEFAULT_BUFFER_SIZE)
+                Archive.readSetReadCallback<Any>(
+                    archive
+                ) { _: Long, fd: Any? ->
+                    buffer.clear()
+                    try {
+                        Os.read(fd as FileDescriptor?, buffer)
+                    } catch (e: ErrnoException) {
+                        throw ArchiveException(Archive.ERRNO_FATAL, "Os.read", e)
+                    } catch (e: InterruptedIOException) {
+                        throw ArchiveException(Archive.ERRNO_FATAL, "Os.read", e)
+                    }
+                    buffer.flip()
+                    buffer
+                }
+                Archive.readSetSkipCallback<Any>(
+                    archive
+                ) { _: Long, fd: Any?, request: Long ->
+                    try {
+                        Os.lseek(
+                            fd as FileDescriptor?, request, OsConstants.SEEK_CUR
+                        )
+                    } catch (e: ErrnoException) {
+                        throw ArchiveException(Archive.ERRNO_FATAL, "Os.lseek", e)
+                    }
+                    request
+                }
+                Archive.readSetSeekCallback<Any>(
+                    archive
+                ) { _: Long, fd: Any?, offset: Long, whence: Int ->
+                    try {
+                        return@readSetSeekCallback Os.lseek(
+                            fd as FileDescriptor?, offset, whence
+                        )
+                    } catch (e: ErrnoException) {
+                        throw ArchiveException(Archive.ERRNO_FATAL, "Os.lseek", e)
+                    }
+                }
+                Archive.readOpen1(archive)
+
+            } else {
+                Archive.readOpenFd(archive, pfd.fd, DEFAULT_BUFFER_SIZE.toLong())
+            }
+
+            successful = true
+            return archive
+
+
+        } finally {
+            if (!successful) {
+                Archive.free(archive)
+            }
+        }
+
+
+    }
+
+    /**
+     * 解压文件
+     */
+    @Throws(NullPointerException::class, SecurityException::class)
+    fun unArchive(
+        pfd: ParcelFileDescriptor,
+        destDir: File,
+        filter: ((String) -> Boolean)? = null
+    ): List<File> {
+        return unArchive(openArchive(pfd), destDir, filter)
+    }
+
+    /**
+     * 解压
+     */
+    @Throws(NullPointerException::class, SecurityException::class)
+    private fun unArchive(
+        archive: Long,
+        destDir: File?,
+        filter: ((String) -> Boolean)? = null
+    ): List<File> {
+        destDir ?: throw NullPointerException("解压路径不能为空")
+        val files = arrayListOf<File>()
+
+
+        try {
+            var entry: Long
+
+            while (Archive.readNextHeader(archive).also { entry = it } != 0L) {
+                val entryName =
+                    getEntryString(ArchiveEntry.pathnameUtf8(entry), ArchiveEntry.pathname(entry))
+                        ?: continue
+                val entryFile = File(destDir, entryName)
+                if (!entryFile.isSameOrSubFileOf(destDir)) {
+                    throw SecurityException("压缩文件只能解压到指定路径")
+                }
+                val entryStat = ArchiveEntry.stat(entry)
+
+                //判断是否是文件夹
+                if (entryStat.isDir()) {
+                    if (!entryFile.exists()) {
+                        entryFile.mkdirs()
+                    }
+                    continue
+                }
+
+
+
+                if (entryFile.parentFile?.exists() != true) {
+                    entryFile.parentFile?.mkdirs()
+                }
+                if (filter != null && !filter.invoke(entryName)) continue
+                if (!entryFile.exists()) {
+                    entryFile.createNewFile()
+                    entryFile.setReadable(true)
+                    entryFile.setExecutable(true)
+                }
+
+                ParcelFileDescriptor.open(entryFile, ParcelFileDescriptor.MODE_WRITE_ONLY).use {
+                    Archive.readDataIntoFd(archive, it.fd)
+                    files.add(entryFile)
+                }
+
+
+            }
+        } finally {
+            Archive.free(archive)
+        }
+
+        return files
+
+    }
+
+    fun getFilesName(pfd: ParcelFileDescriptor, filter: ((String) -> Boolean)?): List<String> {
+        return getFilesName(openArchive(pfd), filter)
+    }
+
+    fun getByteArrayContent(inputStream: InputStream, path: String): ByteArray? {
+        val archive = openArchive(inputStream)
+        try {
+            var entry: Long
+            while (Archive.readNextHeader(archive).also { entry = it } != 0L) {
+                val entryName =
+                    getEntryString(ArchiveEntry.pathnameUtf8(entry), ArchiveEntry.pathname(entry))
+                        ?: continue
+
+                val entryStat = ArchiveEntry.stat(entry)
+
+                //判断是否是文件夹
+                if (entryStat.isDir()) {
+                    continue
+                }
+
+                if (entryName == path) {
+                    val byteBuffer = ByteBuffer.allocateDirect(DEFAULT_BUFFER_SIZE)
+                    val buffer = Buffer()
+                    while (true) {
+                        Archive.readData(archive, byteBuffer)
+                        byteBuffer.flip()
+                        if (!byteBuffer.hasRemaining()) {
+                            return buffer.readByteArray()
+                        }
+                        buffer.write(byteBuffer)
+                        byteBuffer.clear()
+                    }
+                }
+
+
+            }
+        } finally {
+            Archive.free(archive)
+        }
+        return null
+    }
+
+    @Throws(SecurityException::class)
+    private fun getFilesName(
+        archive: Long,
+        filter: ((String) -> Boolean)? = null
+    ): List<String> {
+        val fileNames = mutableListOf<String>()
+        try {
+
+
+            var entry: Long
+
+            while (Archive.readNextHeader(archive).also { entry = it } != 0L) {
+                val fileName =
+                    getEntryString(ArchiveEntry.pathnameUtf8(entry), ArchiveEntry.pathname(entry))
+                        ?: continue
+
+
+                val entryStat = ArchiveEntry.stat(entry)
+
+                if (entryStat.isDir()) {
+                    continue
+                }
+
+                if (filter != null && filter.invoke(fileName))
+                    fileNames.add(fileName)
+
+
+            }
+        } finally {
+            Archive.free(archive)
+        }
+
+        return fileNames
+    }
+
+    private fun ArchiveEntry.StructStat.isDir() = S_ISDIR(this.stMode)
+
+    private fun getEntryString(utf8: String?, bytes: ByteArray?): String? {
+        return utf8 ?: newStringFromBytes(bytes)
+    }
+
+    private fun newStringFromBytes(bytes: ByteArray?): String? {
+        bytes ?: return null
+        val cd = CharsetDetector()
+        cd.setText(bytes)
+        val c = cd.detectAll().first().name
+        return String(bytes, Charset.forName(c))
+
+    }
+
+}

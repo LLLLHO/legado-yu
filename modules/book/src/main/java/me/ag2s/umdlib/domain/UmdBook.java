@@ -1,1 +1,88 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi5kb21haW47CgppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsKaW1wb3J0IGphdmEuaW8uT3V0cHV0U3RyZWFtOwoKaW1wb3J0IG1lLmFnMnMudW1kbGliLnRvb2wuV3JhcE91dHB1dFN0cmVhbTsKCnB1YmxpYyBjbGFzcyBVbWRCb29rIHsKCiAgICBwdWJsaWMgaW50IGdldE51bSgpIHsKICAgICAgICByZXR1cm4gbnVtOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldE51bShpbnQgbnVtKSB7CiAgICAgICAgdGhpcy5udW0gPSBudW07CiAgICB9CgogICAgcHJpdmF0ZSBpbnQgbnVtOwoKCiAgICAvKioKICAgICAqIEhlYWRlciBQYXJ0IG9mIFVNRCBib29rCiAgICAgKi8KICAgIHByaXZhdGUgVW1kSGVhZGVyIGhlYWRlciA9IG5ldyBVbWRIZWFkZXIoKTsKICAgIC8qKgogICAgICogRGV0YWlsIGNoYXB0ZXJzIFBhcnQgb2YgVU1EIGJvb2sKICAgICAqIChpbmNsdWRlIFRpdGxlcyAmIENvbnRlbnRzIG9mIGVhY2ggY2hhcHRlcikKICAgICAqLwogICAgcHJpdmF0ZSBVbWRDaGFwdGVycyBjaGFwdGVycyA9IG5ldyBVbWRDaGFwdGVycygpOwoKICAgIC8qKgogICAgICogQ292ZXIgUGFydCBvZiBVTUQgYm9vayAoZm9yIGV4YW1wbGUsIGFuZCBKUEVHIGZpbGUpCiAgICAgKi8KICAgIHByaXZhdGUgVW1kQ292ZXIgY292ZXIgPSBuZXcgVW1kQ292ZXIoKTsKCiAgICAvKioKICAgICAqIEVuZCBQYXJ0IG9mIFVNRCBib29rCiAgICAgKi8KICAgIHByaXZhdGUgVW1kRW5kIGVuZCA9IG5ldyBVbWRFbmQoKTsKCiAgICAvKioKICAgICAqIEJ1aWxkIHRoZSBVTUQgZmlsZS4KICAgICAqCiAgICAgKiBAcGFyYW0gb3MgT3V0cHV0U3RyZWFtCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uCiAgICAgKi8KICAgIHB1YmxpYyB2b2lkIGJ1aWxkVW1kKE91dHB1dFN0cmVhbSBvcykgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBXcmFwT3V0cHV0U3RyZWFtIHdvcyA9IG5ldyBXcmFwT3V0cHV0U3RyZWFtKG9zKTsKCiAgICAgICAgaGVhZGVyLmJ1aWxkSGVhZGVyKHdvcyk7CiAgICAgICAgY2hhcHRlcnMuYnVpbGRDaGFwdGVycyh3b3MpOwogICAgICAgIGNvdmVyLmJ1aWxkQ292ZXIod29zKTsKICAgICAgICBlbmQuYnVpbGRFbmQod29zKTsKICAgIH0KCiAgICBwdWJsaWMgVW1kSGVhZGVyIGdldEhlYWRlcigpIHsKICAgICAgICByZXR1cm4gaGVhZGVyOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldEhlYWRlcihVbWRIZWFkZXIgaGVhZGVyKSB7CiAgICAgICAgdGhpcy5oZWFkZXIgPSBoZWFkZXI7CiAgICB9CgogICAgcHVibGljIFVtZENoYXB0ZXJzIGdldENoYXB0ZXJzKCkgewogICAgICAgIHJldHVybiBjaGFwdGVyczsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRDaGFwdGVycyhVbWRDaGFwdGVycyBjaGFwdGVycykgewogICAgICAgIHRoaXMuY2hhcHRlcnMgPSBjaGFwdGVyczsKICAgIH0KCiAgICBwdWJsaWMgVW1kQ292ZXIgZ2V0Q292ZXIoKSB7CiAgICAgICAgcmV0dXJuIGNvdmVyOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldENvdmVyKFVtZENvdmVyIGNvdmVyKSB7CiAgICAgICAgdGhpcy5jb3ZlciA9IGNvdmVyOwogICAgfQoKICAgIHB1YmxpYyBVbWRFbmQgZ2V0RW5kKCkgewogICAgICAgIHJldHVybiBlbmQ7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0RW5kKFVtZEVuZCBlbmQpIHsKICAgICAgICB0aGlzLmVuZCA9IGVuZDsKICAgIH0KCn0K
+package me.ag2s.umdlib.domain;
+
+import java.io.IOException;
+import java.io.OutputStream;
+
+import me.ag2s.umdlib.tool.WrapOutputStream;
+
+public class UmdBook {
+
+    public int getNum() {
+        return num;
+    }
+
+    public void setNum(int num) {
+        this.num = num;
+    }
+
+    private int num;
+
+
+    /**
+     * Header Part of UMD book
+     */
+    private UmdHeader header = new UmdHeader();
+    /**
+     * Detail chapters Part of UMD book
+     * (include Titles & Contents of each chapter)
+     */
+    private UmdChapters chapters = new UmdChapters();
+
+    /**
+     * Cover Part of UMD book (for example, and JPEG file)
+     */
+    private UmdCover cover = new UmdCover();
+
+    /**
+     * End Part of UMD book
+     */
+    private UmdEnd end = new UmdEnd();
+
+    /**
+     * Build the UMD file.
+     *
+     * @param os OutputStream
+     * @throws IOException
+     */
+    public void buildUmd(OutputStream os) throws IOException {
+        WrapOutputStream wos = new WrapOutputStream(os);
+
+        header.buildHeader(wos);
+        chapters.buildChapters(wos);
+        cover.buildCover(wos);
+        end.buildEnd(wos);
+    }
+
+    public UmdHeader getHeader() {
+        return header;
+    }
+
+    public void setHeader(UmdHeader header) {
+        this.header = header;
+    }
+
+    public UmdChapters getChapters() {
+        return chapters;
+    }
+
+    public void setChapters(UmdChapters chapters) {
+        this.chapters = chapters;
+    }
+
+    public UmdCover getCover() {
+        return cover;
+    }
+
+    public void setCover(UmdCover cover) {
+        this.cover = cover;
+    }
+
+    public UmdEnd getEnd() {
+        return end;
+    }
+
+    public void setEnd(UmdEnd end) {
+        this.end = end;
+    }
+
+}

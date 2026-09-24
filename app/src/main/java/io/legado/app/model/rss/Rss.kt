@@ -1,1 +1,160 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLnJzcwoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NBcnRpY2xlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUnNzU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29yb3V0aW5lLkNvcm91dGluZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuU3RyUmVzcG9uc2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC53ZWJWaWV3LldlYlZpZXdQb29sCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLkRlYnVnCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVSdWxlLkNvbXBhbmlvbi5zZXRDb3JvdXRpbmVDb250ZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVVcmwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuYW5hbHl6ZVJ1bGUuUnVsZURhdGEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTmV0d29ya1V0aWxzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmN1cnJlbnRDb3JvdXRpbmVDb250ZXh0CmltcG9ydCBrb3RsaW4uY29yb3V0aW5lcy5Db3JvdXRpbmVDb250ZXh0CgpAU3VwcHJlc3MoIk1lbWJlclZpc2liaWxpdHlDYW5CZVByaXZhdGUiKQpvYmplY3QgUnNzIHsKCiAgICBmdW4gZ2V0QXJ0aWNsZXMoCiAgICAgICAgc2NvcGU6IENvcm91dGluZVNjb3BlLAogICAgICAgIHNvcnROYW1lOiBTdHJpbmcsCiAgICAgICAgc29ydFVybDogU3RyaW5nLAogICAgICAgIHJzc1NvdXJjZTogUnNzU291cmNlLAogICAgICAgIHBhZ2U6IEludCwKICAgICAgICBrZXk6IFN0cmluZz8gPSBudWxsLAogICAgICAgIGNvbnRleHQ6IENvcm91dGluZUNvbnRleHQgPSBEaXNwYXRjaGVycy5JTywKICAgICAgICB3ZWJWaWV3UG9vbFNjb3BlOiBXZWJWaWV3UG9vbC5TY29wZSA9IFdlYlZpZXdQb29sLlNjb3BlLkdMT0JBTAogICAgKTogQ29yb3V0aW5lPFBhaXI8TXV0YWJsZUxpc3Q8UnNzQXJ0aWNsZT4sIFN0cmluZz8+PiB7CiAgICAgICAgcmV0dXJuIENvcm91dGluZS5hc3luYyhzY29wZSwgY29udGV4dCkgewogICAgICAgICAgICBnZXRBcnRpY2xlc0F3YWl0KHNvcnROYW1lLCBzb3J0VXJsLCByc3NTb3VyY2UsIHBhZ2UsIGtleSwgd2ViVmlld1Bvb2xTY29wZSkKICAgICAgICB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gZ2V0QXJ0aWNsZXNBd2FpdCgKICAgICAgICBzb3J0TmFtZTogU3RyaW5nLAogICAgICAgIHNvcnRVcmw6IFN0cmluZywKICAgICAgICByc3NTb3VyY2U6IFJzc1NvdXJjZSwKICAgICAgICBwYWdlOiBJbnQsCiAgICAgICAga2V5OiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICB3ZWJWaWV3UG9vbFNjb3BlOiBXZWJWaWV3UG9vbC5TY29wZSA9IFdlYlZpZXdQb29sLlNjb3BlLkdMT0JBTAogICAgKTogUGFpcjxNdXRhYmxlTGlzdDxSc3NBcnRpY2xlPiwgU3RyaW5nPz4gewogICAgICAgIHZhbCBydWxlRGF0YSA9IFJ1bGVEYXRhKCkKICAgICAgICB2YWwgYW5hbHl6ZVVybCA9IEFuYWx5emVVcmwoCiAgICAgICAgICAgIHNvcnRVcmwsCiAgICAgICAgICAgIHBhZ2UgPSBwYWdlLAogICAgICAgICAgICBrZXkgPSBrZXksCiAgICAgICAgICAgIGJhc2VVcmwgPSByc3NTb3VyY2Uuc291cmNlVXJsLAogICAgICAgICAgICBzb3VyY2UgPSByc3NTb3VyY2UsCiAgICAgICAgICAgIHJ1bGVEYXRhID0gcnVsZURhdGEsCiAgICAgICAgICAgIGNvcm91dGluZUNvbnRleHQgPSBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLAogICAgICAgICAgICBoYXNMb2dpbkhlYWRlciA9IGZhbHNlLAogICAgICAgICAgICB3ZWJWaWV3UG9vbFNjb3BlID0gd2ViVmlld1Bvb2xTY29wZQogICAgICAgICkKICAgICAgICB2YWwgY2hlY2tKcyA9IHJzc1NvdXJjZS5sb2dpbkNoZWNrSnMKICAgICAgICB2YWwgcmVzID0ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgYW5hbHl6ZVVybC5nZXRTdHJSZXNwb25zZUF3YWl0KCkubGV0IHsKICAgICAgICAgICAgICAgIGlmICghY2hlY2tKcy5pc051bGxPckJsYW5rKCkpIHsgLy/mo4DmtYvmupDmmK/lkKblt7LnmbvlvZUKICAgICAgICAgICAgICAgICAgICBhbmFseXplVXJsLmV2YWxKUyhjaGVja0pzLCBpdCkgYXMgU3RyUmVzcG9uc2UKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgaXQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0uZ2V0T3JFbHNlIHsgdGhyb3dhYmxlIC0+CiAgICAgICAgICAgIGlmICghY2hlY2tKcy5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgICAgIHZhbCBlcnJSZXNwb25zZSA9IGFuYWx5emVVcmwuZ2V0RXJyU3RyUmVzcG9uc2UodGhyb3dhYmxlKQogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICAoYW5hbHl6ZVVybC5ldmFsSlMoY2hlY2tKcywgZXJyUmVzcG9uc2UpIGFzIFN0clJlc3BvbnNlKS5hbHNvIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGl0LmNvZGUoKSA9PSA1MDApIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IHRocm93YWJsZQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBjYXRjaCAoXzogVGhyb3dhYmxlKSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgdGhyb3dhYmxlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB0aHJvdyB0aHJvd2FibGUKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBjaGVja1JlZGlyZWN0KHJzc1NvdXJjZSwgcmVzKQogICAgICAgIERlYnVnLmxvZyhyc3NTb3VyY2Uuc291cmNlVXJsLCAi4omh6I635Y+W5oiQ5YqfOiR7YW5hbHl6ZVVybC5ydWxlVXJsfSIpCiAgICAgICAgcmV0dXJuIFJzc1BhcnNlckJ5UnVsZS5wYXJzZVhNTChzb3J0TmFtZSwgc29ydFVybCwgcmVzLnVybCwgcmVzLmJvZHksIHJzc1NvdXJjZSwgcnVsZURhdGEpCiAgICB9CgogICAgZnVuIGdldENvbnRlbnQoCiAgICAgICAgc2NvcGU6IENvcm91dGluZVNjb3BlLAogICAgICAgIHJzc0FydGljbGU6IFJzc0FydGljbGUsCiAgICAgICAgcnVsZUNvbnRlbnQ6IFN0cmluZywKICAgICAgICByc3NTb3VyY2U6IFJzc1NvdXJjZSwKICAgICAgICBjb250ZXh0OiBDb3JvdXRpbmVDb250ZXh0ID0gRGlzcGF0Y2hlcnMuSU8KICAgICk6IENvcm91dGluZTxTdHJpbmc+IHsKICAgICAgICByZXR1cm4gQ29yb3V0aW5lLmFzeW5jKHNjb3BlLCBjb250ZXh0KSB7CiAgICAgICAgICAgIGdldENvbnRlbnRBd2FpdChyc3NBcnRpY2xlLCBydWxlQ29udGVudCwgcnNzU291cmNlKQogICAgICAgIH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biBnZXRDb250ZW50QXdhaXQoCiAgICAgICAgcnNzQXJ0aWNsZTogUnNzQXJ0aWNsZSwKICAgICAgICBydWxlQ29udGVudDogU3RyaW5nLAogICAgICAgIHJzc1NvdXJjZTogUnNzU291cmNlLAogICAgKTogU3RyaW5nIHsKICAgICAgICB2YWwgYW5hbHl6ZVVybCA9IEFuYWx5emVVcmwoCiAgICAgICAgICAgIHJzc0FydGljbGUubGluaywKICAgICAgICAgICAgYmFzZVVybCA9IHJzc0FydGljbGUub3JpZ2luLAogICAgICAgICAgICBzb3VyY2UgPSByc3NTb3VyY2UsCiAgICAgICAgICAgIHJ1bGVEYXRhID0gcnNzQXJ0aWNsZSwKICAgICAgICAgICAgY29yb3V0aW5lQ29udGV4dCA9IGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCksCiAgICAgICAgICAgIGhhc0xvZ2luSGVhZGVyID0gZmFsc2UKICAgICAgICApCiAgICAgICAgdmFsIGNoZWNrSnMgPSByc3NTb3VyY2UubG9naW5DaGVja0pzCiAgICAgICAgdmFsIHJlcyA9IGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGFuYWx5emVVcmwuZ2V0U3RyUmVzcG9uc2VBd2FpdCgpLmxldCB7CiAgICAgICAgICAgICAgICBpZiAoIWNoZWNrSnMuaXNOdWxsT3JCbGFuaygpKSB7IC8v5qOA5rWL5rqQ5piv5ZCm5bey55m75b2VCiAgICAgICAgICAgICAgICAgICAgYW5hbHl6ZVVybC5ldmFsSlMoY2hlY2tKcywgaXQpIGFzIFN0clJlc3BvbnNlCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGl0CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9LmdldE9yRWxzZSB7IHRocm93YWJsZSAtPgogICAgICAgICAgICBpZiAoIWNoZWNrSnMuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgICAgICB2YWwgZXJyUmVzcG9uc2UgPSBhbmFseXplVXJsLmdldEVyclN0clJlc3BvbnNlKHRocm93YWJsZSkKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgKGFuYWx5emVVcmwuZXZhbEpTKGNoZWNrSnMsIGVyclJlc3BvbnNlKSBhcyBTdHJSZXNwb25zZSkuYWxzbyB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpdC5jb2RlKCkgPT0gNTAwKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyB0aHJvd2FibGUKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0gY2F0Y2ggKF86IFRocm93YWJsZSkgewogICAgICAgICAgICAgICAgICAgIHRocm93IHRocm93YWJsZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdGhyb3cgdGhyb3dhYmxlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgY2hlY2tSZWRpcmVjdChyc3NTb3VyY2UsIHJlcykKICAgICAgICBEZWJ1Zy5sb2cocnNzU291cmNlLnNvdXJjZVVybCwgIuKJoeiOt+WPluaIkOWKnzoke3Jzc1NvdXJjZS5zb3VyY2VVcmx9IikKICAgICAgICBEZWJ1Zy5sb2cocnNzU291cmNlLnNvdXJjZVVybCwgcmVzLmJvZHkgPzogIiIsIHN0YXRlID0gMjApCiAgICAgICAgdmFsIGFuYWx5emVSdWxlID0gQW5hbHl6ZVJ1bGUocnNzQXJ0aWNsZSwgcnNzU291cmNlKQogICAgICAgIGFuYWx5emVSdWxlLnNldENvbnRlbnQocmVzLmJvZHkpCiAgICAgICAgICAgIC5zZXRCYXNlVXJsKE5ldHdvcmtVdGlscy5nZXRBYnNvbHV0ZVVSTChyc3NBcnRpY2xlLm9yaWdpbiwgcnNzQXJ0aWNsZS5saW5rKSkKICAgICAgICAgICAgLnNldENvcm91dGluZUNvbnRleHQoY3VycmVudENvcm91dGluZUNvbnRleHQoKSkKICAgICAgICAgICAgLnNldFJlZGlyZWN0VXJsKHJlcy51cmwpCiAgICAgICAgcmV0dXJuIGFuYWx5emVSdWxlLmdldFN0cmluZyhydWxlQ29udGVudCkKICAgIH0KCiAgICAvKioKICAgICAqIOajgOa1i+mHjeWumuWQkQogICAgICovCiAgICBwcml2YXRlIGZ1biBjaGVja1JlZGlyZWN0KHJzc1NvdXJjZTogUnNzU291cmNlLCByZXNwb25zZTogU3RyUmVzcG9uc2UpIHsKICAgICAgICByZXNwb25zZS5yYXcucHJpb3JSZXNwb25zZT8ubGV0IHsKICAgICAgICAgICAgaWYgKGl0LmlzUmVkaXJlY3QpIHsKICAgICAgICAgICAgICAgIERlYnVnLmxvZyhyc3NTb3VyY2Uuc291cmNlVXJsLCAi4omh5qOA5rWL5Yiw6YeN5a6a5ZCRKCR7aXQuY29kZX0pIikKICAgICAgICAgICAgICAgIERlYnVnLmxvZyhyc3NTb3VyY2Uuc291cmNlVXJsLCAi4pSM6YeN5a6a5ZCR5ZCO5Zyw5Z2AIikKICAgICAgICAgICAgICAgIERlYnVnLmxvZyhyc3NTb3VyY2Uuc291cmNlVXJsLCAi4pSUJHtyZXNwb25zZS51cmx9IikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.model.rss
+
+import io.legado.app.data.entities.RssArticle
+import io.legado.app.data.entities.RssSource
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.help.http.StrResponse
+import io.legado.app.help.webView.WebViewPool
+import io.legado.app.model.Debug
+import io.legado.app.model.analyzeRule.AnalyzeRule
+import io.legado.app.model.analyzeRule.AnalyzeRule.Companion.setCoroutineContext
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import io.legado.app.model.analyzeRule.RuleData
+import io.legado.app.utils.NetworkUtils
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.currentCoroutineContext
+import kotlin.coroutines.CoroutineContext
+
+@Suppress("MemberVisibilityCanBePrivate")
+object Rss {
+
+    fun getArticles(
+        scope: CoroutineScope,
+        sortName: String,
+        sortUrl: String,
+        rssSource: RssSource,
+        page: Int,
+        key: String? = null,
+        context: CoroutineContext = Dispatchers.IO,
+        webViewPoolScope: WebViewPool.Scope = WebViewPool.Scope.GLOBAL
+    ): Coroutine<Pair<MutableList<RssArticle>, String?>> {
+        return Coroutine.async(scope, context) {
+            getArticlesAwait(sortName, sortUrl, rssSource, page, key, webViewPoolScope)
+        }
+    }
+
+    suspend fun getArticlesAwait(
+        sortName: String,
+        sortUrl: String,
+        rssSource: RssSource,
+        page: Int,
+        key: String? = null,
+        webViewPoolScope: WebViewPool.Scope = WebViewPool.Scope.GLOBAL
+    ): Pair<MutableList<RssArticle>, String?> {
+        val ruleData = RuleData()
+        val analyzeUrl = AnalyzeUrl(
+            sortUrl,
+            page = page,
+            key = key,
+            baseUrl = rssSource.sourceUrl,
+            source = rssSource,
+            ruleData = ruleData,
+            coroutineContext = currentCoroutineContext(),
+            hasLoginHeader = false,
+            webViewPoolScope = webViewPoolScope
+        )
+        val checkJs = rssSource.loginCheckJs
+        val res = kotlin.runCatching {
+            analyzeUrl.getStrResponseAwait().let {
+                if (!checkJs.isNullOrBlank()) { //检测源是否已登录
+                    analyzeUrl.evalJS(checkJs, it) as StrResponse
+                } else {
+                    it
+                }
+            }
+        }.getOrElse { throwable ->
+            if (!checkJs.isNullOrBlank()) {
+                val errResponse = analyzeUrl.getErrStrResponse(throwable)
+                try {
+                    (analyzeUrl.evalJS(checkJs, errResponse) as StrResponse).also {
+                        if (it.code() == 500) {
+                            throw throwable
+                        }
+                    }
+                } catch (_: Throwable) {
+                    throw throwable
+                }
+            } else {
+                throw throwable
+            }
+        }
+        checkRedirect(rssSource, res)
+        Debug.log(rssSource.sourceUrl, "≡获取成功:${analyzeUrl.ruleUrl}")
+        return RssParserByRule.parseXML(sortName, sortUrl, res.url, res.body, rssSource, ruleData)
+    }
+
+    fun getContent(
+        scope: CoroutineScope,
+        rssArticle: RssArticle,
+        ruleContent: String,
+        rssSource: RssSource,
+        context: CoroutineContext = Dispatchers.IO
+    ): Coroutine<String> {
+        return Coroutine.async(scope, context) {
+            getContentAwait(rssArticle, ruleContent, rssSource)
+        }
+    }
+
+    suspend fun getContentAwait(
+        rssArticle: RssArticle,
+        ruleContent: String,
+        rssSource: RssSource,
+    ): String {
+        val analyzeUrl = AnalyzeUrl(
+            rssArticle.link,
+            baseUrl = rssArticle.origin,
+            source = rssSource,
+            ruleData = rssArticle,
+            coroutineContext = currentCoroutineContext(),
+            hasLoginHeader = false
+        )
+        val checkJs = rssSource.loginCheckJs
+        val res = kotlin.runCatching {
+            analyzeUrl.getStrResponseAwait().let {
+                if (!checkJs.isNullOrBlank()) { //检测源是否已登录
+                    analyzeUrl.evalJS(checkJs, it) as StrResponse
+                } else {
+                    it
+                }
+            }
+        }.getOrElse { throwable ->
+            if (!checkJs.isNullOrBlank()) {
+                val errResponse = analyzeUrl.getErrStrResponse(throwable)
+                try {
+                    (analyzeUrl.evalJS(checkJs, errResponse) as StrResponse).also {
+                        if (it.code() == 500) {
+                            throw throwable
+                        }
+                    }
+                } catch (_: Throwable) {
+                    throw throwable
+                }
+            } else {
+                throw throwable
+            }
+        }
+        checkRedirect(rssSource, res)
+        Debug.log(rssSource.sourceUrl, "≡获取成功:${rssSource.sourceUrl}")
+        Debug.log(rssSource.sourceUrl, res.body ?: "", state = 20)
+        val analyzeRule = AnalyzeRule(rssArticle, rssSource)
+        analyzeRule.setContent(res.body)
+            .setBaseUrl(NetworkUtils.getAbsoluteURL(rssArticle.origin, rssArticle.link))
+            .setCoroutineContext(currentCoroutineContext())
+            .setRedirectUrl(res.url)
+        return analyzeRule.getString(ruleContent)
+    }
+
+    /**
+     * 检测重定向
+     */
+    private fun checkRedirect(rssSource: RssSource, response: StrResponse) {
+        response.raw.priorResponse?.let {
+            if (it.isRedirect) {
+                Debug.log(rssSource.sourceUrl, "≡检测到重定向(${it.code})")
+                Debug.log(rssSource.sourceUrl, "┌重定向后地址")
+                Debug.log(rssSource.sourceUrl, "└${response.url}")
+            }
+        }
+    }
+}

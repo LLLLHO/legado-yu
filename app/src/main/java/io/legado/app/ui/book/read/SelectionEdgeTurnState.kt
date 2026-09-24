@@ -1,1 +1,72 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKLyoqIE9uZSBoZWxkIHBvaW50ZXIgbWF5IHJlcXVlc3Qgb25lIHBhZ2UgYXQgYSB0aW1lOyBmYWlsZWQgYm91bmRhcmllcyByZXF1aXJlIHJlLWVudHJ5LiAqLwppbnRlcm5hbCBjbGFzcyBTZWxlY3Rpb25FZGdlVHVyblN0YXRlKAogICAgcHJpdmF0ZSB2YWwgZHdlbGxNaWxsaXM6IExvbmcgPSA1MDBMLAogICAgcHJpdmF0ZSB2YWwgcmVwZWF0TWlsbGlzOiBMb25nID0gNjUwTAopIHsKICAgIGRhdGEgY2xhc3MgUmVxdWVzdCh2YWwgaWQ6IExvbmcsIHZhbCBkaXJlY3Rpb246IEludCkKCiAgICBwcml2YXRlIHZhciBzZXJpYWwgPSAwTAogICAgcHJpdmF0ZSB2YXIgYWN0aXZlID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIGRpcmVjdGlvbiA9IDAKICAgIHByaXZhdGUgdmFyIGJsb2NrZWREaXJlY3Rpb24gPSAwCiAgICBwcml2YXRlIHZhciBkdWVBdCA9IExvbmcuTUFYX1ZBTFVFCiAgICBwcml2YXRlIHZhciBwZW5kaW5nOiBSZXF1ZXN0PyA9IG51bGwKCiAgICBmdW4gYmVnaW4oKSB7CiAgICAgICAgY2FuY2VsKCkKICAgICAgICBhY3RpdmUgPSB0cnVlCiAgICB9CgogICAgZnVuIHVwZGF0ZShuZXh0RGlyZWN0aW9uOiBJbnQsIG5vdzogTG9uZykgewogICAgICAgIGlmICghYWN0aXZlKSByZXR1cm4KICAgICAgICB2YWwgbmV4dCA9IG5leHREaXJlY3Rpb24uY29lcmNlSW4oLTEsIDEpCiAgICAgICAgaWYgKG5leHQgPT0gZGlyZWN0aW9uKSByZXR1cm4KICAgICAgICBkaXJlY3Rpb24gPSBuZXh0CiAgICAgICAgYmxvY2tlZERpcmVjdGlvbiA9IDAKICAgICAgICBkdWVBdCA9IGlmIChuZXh0ID09IDApIExvbmcuTUFYX1ZBTFVFIGVsc2Ugbm93ICsgZHdlbGxNaWxsaXMKICAgIH0KCiAgICBmdW4gZGVsYXkobm93OiBMb25nKTogTG9uZz8gewogICAgICAgIGlmICghYWN0aXZlIHx8IGRpcmVjdGlvbiA9PSAwIHx8IGRpcmVjdGlvbiA9PSBibG9ja2VkRGlyZWN0aW9uIHx8IHBlbmRpbmcgIT0gbnVsbCkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gKGR1ZUF0IC0gbm93KS5jb2VyY2VBdExlYXN0KDBMKQogICAgfQoKICAgIGZ1biByZXF1ZXN0KG5vdzogTG9uZyk6IFJlcXVlc3Q/IHsKICAgICAgICBpZiAoZGVsYXkobm93KSAhPSAwTCkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gUmVxdWVzdCgrK3NlcmlhbCwgZGlyZWN0aW9uKS5hbHNvIHsgcGVuZGluZyA9IGl0IH0KICAgIH0KCiAgICBmdW4gY29tcGxldGUocmVxdWVzdDogUmVxdWVzdCwgY2hhbmdlZDogQm9vbGVhbiwgbm93OiBMb25nKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKCFhY3RpdmUgfHwgcGVuZGluZyAhPSByZXF1ZXN0KSByZXR1cm4gZmFsc2UKICAgICAgICBwZW5kaW5nID0gbnVsbAogICAgICAgIGlmIChkaXJlY3Rpb24gPT0gcmVxdWVzdC5kaXJlY3Rpb24pIHsKICAgICAgICAgICAgaWYgKGNoYW5nZWQpIGR1ZUF0ID0gbm93ICsgcmVwZWF0TWlsbGlzIGVsc2UgYmxvY2tlZERpcmVjdGlvbiA9IGRpcmVjdGlvbgogICAgICAgIH0KICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIGZ1biBjYW5jZWwoKSB7CiAgICAgICAgc2VyaWFsKysKICAgICAgICBhY3RpdmUgPSBmYWxzZQogICAgICAgIGRpcmVjdGlvbiA9IDAKICAgICAgICBibG9ja2VkRGlyZWN0aW9uID0gMAogICAgICAgIGR1ZUF0ID0gTG9uZy5NQVhfVkFMVUUKICAgICAgICBwZW5kaW5nID0gbnVsbAogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGZ1biBkaXJlY3Rpb25BdCh5OiBGbG9hdCwgdG9wOiBGbG9hdCwgYm90dG9tOiBGbG9hdCwgZWRnZVNpemU6IEZsb2F0KTogSW50IHsKICAgICAgICAgICAgaWYgKCF5LmlzRmluaXRlKCkgfHwgIXRvcC5pc0Zpbml0ZSgpIHx8ICFib3R0b20uaXNGaW5pdGUoKSB8fAogICAgICAgICAgICAgICAgIWVkZ2VTaXplLmlzRmluaXRlKCkgfHwgYm90dG9tIDw9IHRvcCB8fCBlZGdlU2l6ZSA8PSAwZgogICAgICAgICAgICApIHJldHVybiAwCiAgICAgICAgICAgIHZhbCBlZGdlID0gZWRnZVNpemUuY29lcmNlQXRNb3N0KChib3R0b20gLSB0b3ApIC8gM2YpCiAgICAgICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAgICAgIHkgPD0gdG9wICsgZWRnZSAtPiAtMQogICAgICAgICAgICAgICAgeSA+PSBib3R0b20gLSBlZGdlIC0+IDEKICAgICAgICAgICAgICAgIGVsc2UgLT4gMAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.ui.book.read
+
+/** One held pointer may request one page at a time; failed boundaries require re-entry. */
+internal class SelectionEdgeTurnState(
+    private val dwellMillis: Long = 500L,
+    private val repeatMillis: Long = 650L
+) {
+    data class Request(val id: Long, val direction: Int)
+
+    private var serial = 0L
+    private var active = false
+    private var direction = 0
+    private var blockedDirection = 0
+    private var dueAt = Long.MAX_VALUE
+    private var pending: Request? = null
+
+    fun begin() {
+        cancel()
+        active = true
+    }
+
+    fun update(nextDirection: Int, now: Long) {
+        if (!active) return
+        val next = nextDirection.coerceIn(-1, 1)
+        if (next == direction) return
+        direction = next
+        blockedDirection = 0
+        dueAt = if (next == 0) Long.MAX_VALUE else now + dwellMillis
+    }
+
+    fun delay(now: Long): Long? {
+        if (!active || direction == 0 || direction == blockedDirection || pending != null) return null
+        return (dueAt - now).coerceAtLeast(0L)
+    }
+
+    fun request(now: Long): Request? {
+        if (delay(now) != 0L) return null
+        return Request(++serial, direction).also { pending = it }
+    }
+
+    fun complete(request: Request, changed: Boolean, now: Long): Boolean {
+        if (!active || pending != request) return false
+        pending = null
+        if (direction == request.direction) {
+            if (changed) dueAt = now + repeatMillis else blockedDirection = direction
+        }
+        return true
+    }
+
+    fun cancel() {
+        serial++
+        active = false
+        direction = 0
+        blockedDirection = 0
+        dueAt = Long.MAX_VALUE
+        pending = null
+    }
+
+    companion object {
+        fun directionAt(y: Float, top: Float, bottom: Float, edgeSize: Float): Int {
+            if (!y.isFinite() || !top.isFinite() || !bottom.isFinite() ||
+                !edgeSize.isFinite() || bottom <= top || edgeSize <= 0f
+            ) return 0
+            val edge = edgeSize.coerceAtMost((bottom - top) / 3f)
+            return when {
+                y <= top + edge -> -1
+                y >= bottom - edge -> 1
+                else -> 0
+            }
+        }
+    }
+}

@@ -1,1 +1,57 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLmNvbHVtbgoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3RGCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuSW1hZ2VQcm92aWRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5SZWFkQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5Db250ZW50VGV4dFZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuVGV4dExpbmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuVGV4dExpbmUuQ29tcGFuaW9uLmVtcHR5VGV4dExpbmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZHBUb1B4CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgovKioKICog5Zu+54mH5YiXCiAqLwpAS2VlcApkYXRhIGNsYXNzIEltYWdlQ29sdW1uKAogICAgb3ZlcnJpZGUgdmFyIHN0YXJ0OiBGbG9hdCwKICAgIG92ZXJyaWRlIHZhciBlbmQ6IEZsb2F0LAogICAgdmFyIHNyYzogU3RyaW5nLAogICAgdmFyIGNsaWNrOiBTdHJpbmc/ID0gbnVsbAopIDogQmFzZUNvbHVtbiB7CgogICAgb3ZlcnJpZGUgdmFyIHRleHRMaW5lOiBUZXh0TGluZSA9IGVtcHR5VGV4dExpbmUKICAgIG92ZXJyaWRlIGZ1biBkcmF3KHZpZXc6IENvbnRlbnRUZXh0VmlldywgY2FudmFzOiBDYW52YXMpIHsKICAgICAgICB2YWwgYm9vayA9IFJlYWRCb29rLmJvb2sgPzogcmV0dXJuCgogICAgICAgIHZhbCBoZWlnaHQgPSB0ZXh0TGluZS5oZWlnaHQKCiAgICAgICAgdmFsIGJpdG1hcCA9IEltYWdlUHJvdmlkZXIuZ2V0SW1hZ2UoCiAgICAgICAgICAgIGJvb2ssCiAgICAgICAgICAgIHNyYywKICAgICAgICAgICAgKGVuZCAtIHN0YXJ0KS50b0ludCgpLAogICAgICAgICAgICBoZWlnaHQudG9JbnQoKQogICAgICAgICkKCiAgICAgICAgdmFsIHJlY3RGID0gaWYgKHRleHRMaW5lLmlzSW1hZ2UpIHsKICAgICAgICAgICAgUmVjdEYoc3RhcnQsIDBmLCBlbmQsIGhlaWdodCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAvKuS7peWuveW6puS4uuWfuuWHhuS/neaMgeWbvueJh+eahOWOn+Wni+avlOS+i+WPoOWKoO+8jOW9k2RpduS4uui0n+aVsOaXtu+8jOWFgeiuuOmrmOW6puavlOWtl+espuabtOmrmCovCiAgICAgICAgICAgIHZhbCBoID0gKGVuZCAtIHN0YXJ0KSAvIGJpdG1hcC53aWR0aCAqIGJpdG1hcC5oZWlnaHQKICAgICAgICAgICAgdmFsIGRpdiA9IChoZWlnaHQgLSBoKSAvIDIKICAgICAgICAgICAgUmVjdEYoc3RhcnQsIGRpdiwgZW5kLCBoZWlnaHQgLSBkaXYpCiAgICAgICAgfQogICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGNhbnZhcy5kcmF3Qml0bWFwKGJpdG1hcCwgbnVsbCwgcmVjdEYsIHZpZXcuaW1hZ2VQYWludCkKICAgICAgICB9Lm9uRmFpbHVyZSB7IGUgLT4KICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaShlLmxvY2FsaXplZE1lc3NhZ2UpCiAgICAgICAgfQogICAgfQogICAgb3ZlcnJpZGUgZnVuIGlzVG91Y2goeDogRmxvYXQpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4geCA+IHN0YXJ0ICYmIHggPCBlbmQgKyAyMC5kcFRvUHgoKQogICAgfQoKfQo=
+package io.legado.app.ui.book.read.page.entities.column
+
+import android.graphics.Canvas
+import android.graphics.RectF
+import androidx.annotation.Keep
+import io.legado.app.model.ImageProvider
+import io.legado.app.model.ReadBook
+import io.legado.app.ui.book.read.page.ContentTextView
+import io.legado.app.ui.book.read.page.entities.TextLine
+import io.legado.app.ui.book.read.page.entities.TextLine.Companion.emptyTextLine
+import io.legado.app.utils.dpToPx
+import io.legado.app.utils.toastOnUi
+import splitties.init.appCtx
+
+/**
+ * 图片列
+ */
+@Keep
+data class ImageColumn(
+    override var start: Float,
+    override var end: Float,
+    var src: String,
+    var click: String? = null
+) : BaseColumn {
+
+    override var textLine: TextLine = emptyTextLine
+    override fun draw(view: ContentTextView, canvas: Canvas) {
+        val book = ReadBook.book ?: return
+
+        val height = textLine.height
+
+        val bitmap = ImageProvider.getImage(
+            book,
+            src,
+            (end - start).toInt(),
+            height.toInt()
+        )
+
+        val rectF = if (textLine.isImage) {
+            RectF(start, 0f, end, height)
+        } else {
+            /*以宽度为基准保持图片的原始比例叠加，当div为负数时，允许高度比字符更高*/
+            val h = (end - start) / bitmap.width * bitmap.height
+            val div = (height - h) / 2
+            RectF(start, div, end, height - div)
+        }
+        kotlin.runCatching {
+            canvas.drawBitmap(bitmap, null, rectF, view.imagePaint)
+        }.onFailure { e ->
+            appCtx.toastOnUi(e.localizedMessage)
+        }
+    }
+    override fun isTouch(x: Float): Boolean {
+        return x > start && x < end + 20.dpToPx()
+    }
+
+}

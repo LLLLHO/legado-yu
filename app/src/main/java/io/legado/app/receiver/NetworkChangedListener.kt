@@ -1,1 +1,77 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnJlY2VpdmVyCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkJyb2FkY2FzdFJlY2VpdmVyCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudEZpbHRlcgppbXBvcnQgYW5kcm9pZC5uZXQuQ29ubmVjdGl2aXR5TWFuYWdlcgppbXBvcnQgYW5kcm9pZC5uZXQuTmV0d29yawppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgc3BsaXR0aWVzLnN5c3RlbXNlcnZpY2VzLmNvbm5lY3Rpdml0eU1hbmFnZXIKCi8qKgogKiDnm5HmtYvnvZHnu5zlj5jljJYKICovCkBTdXBwcmVzc0xpbnQoIk9ic29sZXRlU2RrSW50IikKY2xhc3MgTmV0d29ya0NoYW5nZWRMaXN0ZW5lcihwcml2YXRlIHZhbCBjb250ZXh0OiBDb250ZXh0KSB7CgogICAgdmFyIG9uTmV0d29ya0NoYW5nZWQ6ICgoKSAtPiBVbml0KT8gPSBudWxsCgogICAgcHJpdmF0ZSB2YWwgcmVjZWl2ZXI6IE5ldHdvcmtDaGFuZ2VkUmVjZWl2ZXI/IGJ5IGxhenkgewogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPCBCdWlsZC5WRVJTSU9OX0NPREVTLk4pIHsKICAgICAgICAgICAgTmV0d29ya0NoYW5nZWRSZWNlaXZlcigpCiAgICAgICAgfQogICAgICAgIHJldHVybkBsYXp5IG51bGwKICAgIH0KCiAgICBwcml2YXRlIHZhbCBuZXR3b3JrQ2FsbGJhY2s6IENvbm5lY3Rpdml0eU1hbmFnZXIuTmV0d29ya0NhbGxiYWNrPyBieSBsYXp5IHsKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTikgewogICAgICAgICAgICByZXR1cm5AbGF6eSBvYmplY3QgOiBDb25uZWN0aXZpdHlNYW5hZ2VyLk5ldHdvcmtDYWxsYmFjaygpIHsKICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkF2YWlsYWJsZShuZXR3b3JrOiBOZXR3b3JrKSB7CiAgICAgICAgICAgICAgICAgICAgb25OZXR3b3JrQ2hhbmdlZD8uaW52b2tlKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm5AbGF6eSBudWxsCiAgICB9CgogICAgQFN1cHByZXNzTGludCgiTWlzc2luZ1Blcm1pc3Npb24iLCAiVW5zcGVjaWZpZWRSZWdpc3RlclJlY2VpdmVyRmxhZyIpCiAgICBmdW4gcmVnaXN0ZXIoKSB7CiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk4pIHsKICAgICAgICAgICAgbmV0d29ya0NhbGxiYWNrPy5sZXQgewogICAgICAgICAgICAgICAgY29ubmVjdGl2aXR5TWFuYWdlci5yZWdpc3RlckRlZmF1bHROZXR3b3JrQ2FsbGJhY2soaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZWNlaXZlcj8ubGV0IHsKICAgICAgICAgICAgICAgIGNvbnRleHQucmVnaXN0ZXJSZWNlaXZlcihpdCwgaXQuZmlsdGVyKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biB1blJlZ2lzdGVyKCkgewogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5OKSB7CiAgICAgICAgICAgIG5ldHdvcmtDYWxsYmFjaz8ubGV0IHsKICAgICAgICAgICAgICAgIGNvbm5lY3Rpdml0eU1hbmFnZXIudW5yZWdpc3Rlck5ldHdvcmtDYWxsYmFjayhpdCkKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHJlY2VpdmVyPy5sZXQgewogICAgICAgICAgICAgICAgY29udGV4dC51bnJlZ2lzdGVyUmVjZWl2ZXIoaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgaW5uZXIgY2xhc3MgTmV0d29ya0NoYW5nZWRSZWNlaXZlciA6IEJyb2FkY2FzdFJlY2VpdmVyKCkgewoKICAgICAgICB2YWwgZmlsdGVyID0gSW50ZW50RmlsdGVyKCkuYXBwbHkgewogICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgYWRkQWN0aW9uKENvbm5lY3Rpdml0eU1hbmFnZXIuQ09OTkVDVElWSVRZX0FDVElPTikKICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBvblJlY2VpdmUoY29udGV4dDogQ29udGV4dCwgaW50ZW50OiBJbnRlbnQpIHsKICAgICAgICAgICAgb25OZXR3b3JrQ2hhbmdlZD8uaW52b2tlKCkKICAgICAgICB9CgogICAgfQoKfQ==
+package io.legado.app.receiver
+
+import android.annotation.SuppressLint
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
+import android.net.ConnectivityManager
+import android.net.Network
+import android.os.Build
+import splitties.systemservices.connectivityManager
+
+/**
+ * 监测网络变化
+ */
+@SuppressLint("ObsoleteSdkInt")
+class NetworkChangedListener(private val context: Context) {
+
+    var onNetworkChanged: (() -> Unit)? = null
+
+    private val receiver: NetworkChangedReceiver? by lazy {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.N) {
+            NetworkChangedReceiver()
+        }
+        return@lazy null
+    }
+
+    private val networkCallback: ConnectivityManager.NetworkCallback? by lazy {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+            return@lazy object : ConnectivityManager.NetworkCallback() {
+                override fun onAvailable(network: Network) {
+                    onNetworkChanged?.invoke()
+                }
+            }
+        }
+        return@lazy null
+    }
+
+    @SuppressLint("MissingPermission", "UnspecifiedRegisterReceiverFlag")
+    fun register() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+            networkCallback?.let {
+                connectivityManager.registerDefaultNetworkCallback(it)
+            }
+        } else {
+            receiver?.let {
+                context.registerReceiver(it, it.filter)
+            }
+        }
+    }
+
+    fun unRegister() {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N) {
+            networkCallback?.let {
+                connectivityManager.unregisterNetworkCallback(it)
+            }
+        } else {
+            receiver?.let {
+                context.unregisterReceiver(it)
+            }
+        }
+    }
+
+    inner class NetworkChangedReceiver : BroadcastReceiver() {
+
+        val filter = IntentFilter().apply {
+            @Suppress("DEPRECATION")
+            addAction(ConnectivityManager.CONNECTIVITY_ACTION)
+        }
+
+        override fun onReceive(context: Context, intent: Intent) {
+            onNetworkChanged?.invoke()
+        }
+
+    }
+
+}

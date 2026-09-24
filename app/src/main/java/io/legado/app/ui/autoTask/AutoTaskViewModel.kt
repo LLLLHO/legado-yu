@@ -1,1 +1,93 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmF1dG9UYXNrCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQXV0b1Rhc2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQXV0b1Rhc2tSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnNlcnZpY2UuQXV0b1Rhc2tTZXJ2aWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TaGFyaW5nU3RhcnRlZAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuY2F0Y2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmVtaXRBbGwKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZsb3dPbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuc3RhdGVJbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAoKLyoqIE93bnMgdGFzayBtdXRhdGlvbnM7IHRoZSBSb29tIGZsb3cgcmVtYWlucyB0aGUgc2luZ2xlIGxpc3Qgc291cmNlIG9mIHRydXRoLiAqLwpjbGFzcyBBdXRvVGFza1ZpZXdNb2RlbChhcHBsaWNhdGlvbjogQXBwbGljYXRpb24pIDogQmFzZVZpZXdNb2RlbChhcHBsaWNhdGlvbikgewoKICAgIHZhbCBydWxlc0Zsb3cgPSBmbG93IHsKICAgICAgICBlbWl0QWxsKEF1dG9UYXNrLmZsb3dBbGwoKSkKICAgIH0KICAgICAgICAuY2F0Y2ggeyBlcnJvciAtPgogICAgICAgICAgICBjb250ZXh0LnRvYXN0T25VaShlcnJvci5sb2NhbGl6ZWRNZXNzYWdlLm9yRW1wdHkoKSkKICAgICAgICAgICAgZW1pdChlbXB0eUxpc3QoKSkKICAgICAgICB9CiAgICAgICAgLmZsb3dPbihEaXNwYXRjaGVycy5JTykKICAgICAgICAuc3RhdGVJbigKICAgICAgICAgICAgc2NvcGUgPSB2aWV3TW9kZWxTY29wZSwKICAgICAgICAgICAgc3RhcnRlZCA9IFNoYXJpbmdTdGFydGVkLldoaWxlU3Vic2NyaWJlZCg1XzAwMEwpLAogICAgICAgICAgICBpbml0aWFsVmFsdWUgPSBlbXB0eUxpc3QoKQogICAgICAgICkKCiAgICBmdW4gcmVmcmVzaCgpIHsKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2goRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyBBdXRvVGFzay5hbGwoKSB9CiAgICAgICAgICAgICAgICAub25GYWlsdXJlIHsgY29udGV4dC50b2FzdE9uVWkoaXQubG9jYWxpemVkTWVzc2FnZS5vckVtcHR5KCkpIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHRvZ2dsZUVuYWJsZWQoaWQ6IFN0cmluZywgZW5hYmxlZDogQm9vbGVhbikgewogICAgICAgIG11dGF0ZSB7CiAgICAgICAgICAgIGNoZWNrKEF1dG9UYXNrLnNldEVuYWJsZWQoaWQsIGVuYWJsZWQpKSB7ICJUYXNrIG5vdCBmb3VuZCIgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gdXBkYXRlRW5hYmxlZChpZHM6IENvbGxlY3Rpb248U3RyaW5nPiwgZW5hYmxlZDogQm9vbGVhbikgewogICAgICAgIHZhbCBzZWxlY3RlZCA9IGlkcy50b1NldCgpCiAgICAgICAgaWYgKHNlbGVjdGVkLmlzRW1wdHkoKSkgcmV0dXJuCiAgICAgICAgbXV0YXRlIHsKICAgICAgICAgICAgdmFsIHVwZGF0ZWQgPSBBdXRvVGFzay5hbGwoKS5tYXAgeyBydWxlIC0+CiAgICAgICAgICAgICAgICBpZiAocnVsZS5pZCBpbiBzZWxlY3RlZCkgcnVsZS5jb3B5KGVuYWJsZSA9IGVuYWJsZWQpIGVsc2UgcnVsZQogICAgICAgICAgICB9CiAgICAgICAgICAgIEF1dG9UYXNrLnVwc2VydCh1cGRhdGVkKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gdXBkYXRlQ3JvbihpZHM6IENvbGxlY3Rpb248U3RyaW5nPiwgY3JvbjogU3RyaW5nKSB7CiAgICAgICAgdmFsIHNlbGVjdGVkID0gaWRzLnRvU2V0KCkKICAgICAgICBpZiAoc2VsZWN0ZWQuaXNFbXB0eSgpKSByZXR1cm4KICAgICAgICBtdXRhdGUgewogICAgICAgICAgICB2YWwgdXBkYXRlZCA9IEF1dG9UYXNrLmFsbCgpLm1hcCB7IHJ1bGUgLT4KICAgICAgICAgICAgICAgIGlmIChydWxlLmlkIGluIHNlbGVjdGVkKSBydWxlLmNvcHkoY3JvbiA9IGNyb24pIGVsc2UgcnVsZQogICAgICAgICAgICB9CiAgICAgICAgICAgIEF1dG9UYXNrLnVwc2VydCh1cGRhdGVkKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGVsZXRlKGlkczogQ29sbGVjdGlvbjxTdHJpbmc+KSB7CiAgICAgICAgdmFsIGRpc3RpbmN0ID0gaWRzLmZpbHRlciB7IGl0LmlzTm90QmxhbmsoKSB9LmRpc3RpbmN0KCkKICAgICAgICBpZiAoZGlzdGluY3QuaXNFbXB0eSgpKSByZXR1cm4KICAgICAgICBtdXRhdGUgeyBBdXRvVGFzay5kZWxldGUoKmRpc3RpbmN0LnRvVHlwZWRBcnJheSgpKSB9CiAgICB9CgogICAgZnVuIHJlb3JkZXIob3JkZXJlZDogTGlzdDxBdXRvVGFza1J1bGU+KSB7CiAgICAgICAgaWYgKG9yZGVyZWQuaXNFbXB0eSgpKSByZXR1cm4KICAgICAgICBtdXRhdGUgeyBBdXRvVGFzay5yZW9yZGVyKG9yZGVyZWQubWFwKEF1dG9UYXNrUnVsZTo6aWQpKSB9CiAgICB9CgogICAgZnVuIHJ1bk5vdyhpZDogU3RyaW5nKSB7CiAgICAgICAgQXV0b1Rhc2tTZXJ2aWNlLnJ1bk5vdyhjb250ZXh0LCBpZCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBtdXRhdGUoYmxvY2s6ICgpIC0+IFVuaXQpIHsKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2goRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcoYmxvY2spLm9uRmFpbHVyZSB7IGVycm9yIC0+CiAgICAgICAgICAgICAgICBjb250ZXh0LnRvYXN0T25VaShlcnJvci5sb2NhbGl6ZWRNZXNzYWdlLm9yRW1wdHkoKSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.ui.autoTask
+
+import android.app.Application
+import androidx.lifecycle.viewModelScope
+import io.legado.app.base.BaseViewModel
+import io.legado.app.model.AutoTask
+import io.legado.app.model.AutoTaskRule
+import io.legado.app.service.AutoTaskService
+import io.legado.app.utils.toastOnUi
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.emitAll
+import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+
+/** Owns task mutations; the Room flow remains the single list source of truth. */
+class AutoTaskViewModel(application: Application) : BaseViewModel(application) {
+
+    val rulesFlow = flow {
+        emitAll(AutoTask.flowAll())
+    }
+        .catch { error ->
+            context.toastOnUi(error.localizedMessage.orEmpty())
+            emit(emptyList())
+        }
+        .flowOn(Dispatchers.IO)
+        .stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.WhileSubscribed(5_000L),
+            initialValue = emptyList()
+        )
+
+    fun refresh() {
+        viewModelScope.launch(Dispatchers.IO) {
+            runCatching { AutoTask.all() }
+                .onFailure { context.toastOnUi(it.localizedMessage.orEmpty()) }
+        }
+    }
+
+    fun toggleEnabled(id: String, enabled: Boolean) {
+        mutate {
+            check(AutoTask.setEnabled(id, enabled)) { "Task not found" }
+        }
+    }
+
+    fun updateEnabled(ids: Collection<String>, enabled: Boolean) {
+        val selected = ids.toSet()
+        if (selected.isEmpty()) return
+        mutate {
+            val updated = AutoTask.all().map { rule ->
+                if (rule.id in selected) rule.copy(enable = enabled) else rule
+            }
+            AutoTask.upsert(updated)
+        }
+    }
+
+    fun updateCron(ids: Collection<String>, cron: String) {
+        val selected = ids.toSet()
+        if (selected.isEmpty()) return
+        mutate {
+            val updated = AutoTask.all().map { rule ->
+                if (rule.id in selected) rule.copy(cron = cron) else rule
+            }
+            AutoTask.upsert(updated)
+        }
+    }
+
+    fun delete(ids: Collection<String>) {
+        val distinct = ids.filter { it.isNotBlank() }.distinct()
+        if (distinct.isEmpty()) return
+        mutate { AutoTask.delete(*distinct.toTypedArray()) }
+    }
+
+    fun reorder(ordered: List<AutoTaskRule>) {
+        if (ordered.isEmpty()) return
+        mutate { AutoTask.reorder(ordered.map(AutoTaskRule::id)) }
+    }
+
+    fun runNow(id: String) {
+        AutoTaskService.runNow(context, id)
+    }
+
+    private fun mutate(block: () -> Unit) {
+        viewModelScope.launch(Dispatchers.IO) {
+            runCatching(block).onFailure { error ->
+                context.toastOnUi(error.localizedMessage.orEmpty())
+            }
+        }
+    }
+}

@@ -1,1 +1,170 @@
-Ly8gwqkgMjAxNiBhbmQgbGF0ZXI6IFVuaWNvZGUsIEluYy4gYW5kIG90aGVycy4KLy8gTGljZW5zZSAmIHRlcm1zIG9mIHVzZTogaHR0cDovL3d3dy51bmljb2RlLm9yZy9jb3B5cmlnaHQuaHRtbAovKgogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKgogKiBDb3B5cmlnaHQgKEMpIDIwMDUgLSAyMDEyLCBJbnRlcm5hdGlvbmFsIEJ1c2luZXNzIE1hY2hpbmVzIENvcnBvcmF0aW9uIGFuZCAgKgogKiBvdGhlcnMuIEFsbCBSaWdodHMgUmVzZXJ2ZWQuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKgogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKgogKi8KcGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5pY3U0ajsKCi8qKgogKiBjbGFzcyBDaGFyc2V0UmVjb2dfMjAyMiAgcGFydCBvZiB0aGUgSUNVIGNoYXJzZXQgZGV0ZWN0aW9uIGltbGVtZW50YXRpb24uCiAqIFRoaXMgaXMgYSBzdXBlcmNsYXNzIGZvciB0aGUgaW5kaXZpZHVhbCBkZXRlY3RvcnMgZm9yCiAqIGVhY2ggb2YgdGhlIGRldGVjdGFibGUgbWVtYmVycyBvZiB0aGUgSVNPIDIwMjIgZmFtaWx5CiAqIG9mIGVuY29kaW5ncy4KICogPHA+CiAqIFRoZSBzZXBhcmF0ZSBjbGFzc2VzIGFyZSBuZXN0ZWQgd2l0aGluIHRoaXMgY2xhc3MuCiAqLwphYnN0cmFjdCBjbGFzcyBDaGFyc2V0UmVjb2dfMjAyMiBleHRlbmRzIENoYXJzZXRSZWNvZ25pemVyIHsKCgogICAgLyoqCiAgICAgKiBNYXRjaGluZyBmdW5jdGlvbiBzaGFyZWQgYW1vbmcgdGhlIDIwMjIgZGV0ZWN0b3JzIEpQLCBDTiBhbmQgS1IKICAgICAqIENvdW50cyB1cCB0aGUgbnVtYmVyIG9mIGxlZ2FsIGFuIHVucmVjb2duaXplZCBlc2NhcGUgc2VxdWVuY2VzIGluCiAgICAgKiB0aGUgc2FtcGxlIG9mIHRleHQsIGFuZCBjb21wdXRlcyBhIHNjb3JlIGJhc2VkIG9uIHRoZSB0b3RhbCBudW1iZXIgJgogICAgICogdGhlIHByb3BvcnRpb24gdGhhdCBmaXQgdGhlIGVuY29kaW5nLgogICAgICoKICAgICAqIEBwYXJhbSB0ZXh0ICAgICAgICAgICAgdGhlIGJ5dGUgYnVmZmVyIGNvbnRhaW5pbmcgdGV4dCB0byBhbmFseXNlCiAgICAgKiBAcGFyYW0gdGV4dExlbiAgICAgICAgIHRoZSBzaXplIG9mIHRoZSB0ZXh0IGluIHRoZSBieXRlLgogICAgICogQHBhcmFtIGVzY2FwZVNlcXVlbmNlcyB0aGUgYnl0ZSBlc2NhcGUgc2VxdWVuY2VzIHRvIHRlc3QgZm9yLgogICAgICogQHJldHVybiBtYXRjaCBxdWFsaXR5LCBpbiB0aGUgcmFuZ2Ugb2YgMC0xMDAuCiAgICAgKi8KICAgIGludCBtYXRjaChieXRlW10gdGV4dCwgaW50IHRleHRMZW4sIGJ5dGVbXVtdIGVzY2FwZVNlcXVlbmNlcykgewogICAgICAgIGludCBpLCBqOwogICAgICAgIGludCBlc2NOOwogICAgICAgIGludCBoaXRzID0gMDsKICAgICAgICBpbnQgbWlzc2VzID0gMDsKICAgICAgICBpbnQgc2hpZnRzID0gMDsKICAgICAgICBpbnQgcXVhbGl0eTsKICAgICAgICBzY2FuSW5wdXQ6CiAgICAgICAgZm9yIChpID0gMDsgaSA8IHRleHRMZW47IGkrKykgewogICAgICAgICAgICBpZiAodGV4dFtpXSA9PSAweDFiKSB7CiAgICAgICAgICAgICAgICBjaGVja0VzY2FwZXM6CiAgICAgICAgICAgICAgICBmb3IgKGVzY04gPSAwOyBlc2NOIDwgZXNjYXBlU2VxdWVuY2VzLmxlbmd0aDsgZXNjTisrKSB7CiAgICAgICAgICAgICAgICAgICAgYnl0ZVtdIHNlcSA9IGVzY2FwZVNlcXVlbmNlc1tlc2NOXTsKCiAgICAgICAgICAgICAgICAgICAgaWYgKCh0ZXh0TGVuIC0gaSkgPCBzZXEubGVuZ3RoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgZm9yIChqID0gMTsgaiA8IHNlcS5sZW5ndGg7IGorKykgewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoc2VxW2pdICE9IHRleHRbaSArIGpdKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb250aW51ZSBjaGVja0VzY2FwZXM7CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIGhpdHMrKzsKICAgICAgICAgICAgICAgICAgICBpICs9IHNlcS5sZW5ndGggLSAxOwogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlIHNjYW5JbnB1dDsKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBtaXNzZXMrKzsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKHRleHRbaV0gPT0gMHgwZSB8fCB0ZXh0W2ldID09IDB4MGYpIHsKICAgICAgICAgICAgICAgIC8vIFNoaWZ0IGluL291dAogICAgICAgICAgICAgICAgc2hpZnRzKys7CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGlmIChoaXRzID09IDApIHsKICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgfQoKICAgICAgICAvLwogICAgICAgIC8vIEluaXRpYWwgcXVhbGl0eSBpcyBiYXNlZCBvbiByZWxhdGl2ZSBwcm9wb3J0aW9uIG9mIHJlY29uZ2l6ZWQgdnMuCiAgICAgICAgLy8gICB1bnJlY29nbml6ZWQgZXNjYXBlIHNlcXVlbmNlcy4KICAgICAgICAvLyAgIEFsbCBnb29kOiAgcXVhbGl0eSA9IDEwMDsKICAgICAgICAvLyAgIGhhbGYgb3IgbGVzcyBnb29kOiBxdWFsaXR5ID0gMDsKICAgICAgICAvLyAgIGxpbmVhciBpbmJldHdlZW4uCiAgICAgICAgcXVhbGl0eSA9ICgxMDAgKiBoaXRzIC0gMTAwICogbWlzc2VzKSAvIChoaXRzICsgbWlzc2VzKTsKCiAgICAgICAgLy8gQmFjayBvZmYgcXVhbGl0eSBpZiB0aGVyZSB3ZXJlIHRvbyBmZXcgZXNjYXBlIHNlcXVlbmNlcyBzZWVuLgogICAgICAgIC8vICAgSW5jbHVkZSBzaGlmdHMgaW4gdGhpcyBjb21wdXRhdGlvbiwgc28gdGhhdCBLUiBkb2VzIG5vdCBnZXQgcGVuYWxpemVkCiAgICAgICAgLy8gICBmb3IgaGF2aW5nIG9ubHkgYSBzaW5nbGUgRXNjYXBlIHNlcXVlbmNlLCBidXQgbWFueSBzaGlmdHMuCiAgICAgICAgaWYgKGhpdHMgKyBzaGlmdHMgPCA1KSB7CiAgICAgICAgICAgIHF1YWxpdHkgLT0gKDUgLSAoaGl0cyArIHNoaWZ0cykpICogMTA7CiAgICAgICAgfQoKICAgICAgICBpZiAocXVhbGl0eSA8IDApIHsKICAgICAgICAgICAgcXVhbGl0eSA9IDA7CiAgICAgICAgfQogICAgICAgIHJldHVybiBxdWFsaXR5OwogICAgfQoKCiAgICBzdGF0aWMgY2xhc3MgQ2hhcnNldFJlY29nXzIwMjJKUCBleHRlbmRzIENoYXJzZXRSZWNvZ18yMDIyIHsKICAgICAgICBwcml2YXRlIGZpbmFsIGJ5dGVbXVtdIGVzY2FwZVNlcXVlbmNlcyA9IHsKICAgICAgICAgICAgICAgIHsweDFiLCAweDI0LCAweDI4LCAweDQzfSwgICAvLyBLUyBYIDEwMDE6MTk5MgogICAgICAgICAgICAgICAgezB4MWIsIDB4MjQsIDB4MjgsIDB4NDR9LCAgIC8vIEpJUyBYIDIxMi0xOTkwCiAgICAgICAgICAgICAgICB7MHgxYiwgMHgyNCwgMHg0MH0sICAgICAgICAgLy8gSklTIEMgNjIyNi0xOTc4CiAgICAgICAgICAgICAgICB7MHgxYiwgMHgyNCwgMHg0MX0sICAgICAgICAgLy8gR0IgMjMxMi04MAogICAgICAgICAgICAgICAgezB4MWIsIDB4MjQsIDB4NDJ9LCAgICAgICAgIC8vIEpJUyBYIDIwOC0xOTgzCiAgICAgICAgICAgICAgICB7MHgxYiwgMHgyNiwgMHg0MH0sICAgICAgICAgLy8gSklTIFggMjA4IDE5OTAsIDE5OTcKICAgICAgICAgICAgICAgIHsweDFiLCAweDI4LCAweDQyfSwgICAgICAgICAvLyBBU0NJSQogICAgICAgICAgICAgICAgezB4MWIsIDB4MjgsIDB4NDh9LCAgICAgICAgIC8vIEpJUy1Sb21hbgogICAgICAgICAgICAgICAgezB4MWIsIDB4MjgsIDB4NDl9LCAgICAgICAgIC8vIEhhbGYtd2lkdGgga2F0YWthbmEKICAgICAgICAgICAgICAgIHsweDFiLCAweDI4LCAweDRhfSwgICAgICAgICAvLyBKSVMtUm9tYW4KICAgICAgICAgICAgICAgIHsweDFiLCAweDJlLCAweDQxfSwgICAgICAgICAvLyBJU08gODg1OS0xCiAgICAgICAgICAgICAgICB7MHgxYiwgMHgyZSwgMHg0Nn0gICAgICAgICAgLy8gSVNPIDg4NTktNwogICAgICAgIH07CgogICAgICAgIEBPdmVycmlkZQogICAgICAgIFN0cmluZyBnZXROYW1lKCkgewogICAgICAgICAgICByZXR1cm4gIklTTy0yMDIyLUpQIjsKICAgICAgICB9CgogICAgICAgIEBPdmVycmlkZQogICAgICAgIENoYXJzZXRNYXRjaCBtYXRjaChDaGFyc2V0RGV0ZWN0b3IgZGV0KSB7CiAgICAgICAgICAgIGludCBjb25maWRlbmNlID0gbWF0Y2goZGV0LmZJbnB1dEJ5dGVzLCBkZXQuZklucHV0TGVuLCBlc2NhcGVTZXF1ZW5jZXMpOwogICAgICAgICAgICByZXR1cm4gY29uZmlkZW5jZSA9PSAwID8gbnVsbCA6IG5ldyBDaGFyc2V0TWF0Y2goZGV0LCB0aGlzLCBjb25maWRlbmNlKTsKICAgICAgICB9CiAgICB9CgogICAgc3RhdGljIGNsYXNzIENoYXJzZXRSZWNvZ18yMDIyS1IgZXh0ZW5kcyBDaGFyc2V0UmVjb2dfMjAyMiB7CiAgICAgICAgcHJpdmF0ZSBmaW5hbCBieXRlW11bXSBlc2NhcGVTZXF1ZW5jZXMgPSB7CiAgICAgICAgICAgICAgICB7MHgxYiwgMHgyNCwgMHgyOSwgMHg0M30KICAgICAgICB9OwoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBTdHJpbmcgZ2V0TmFtZSgpIHsKICAgICAgICAgICAgcmV0dXJuICJJU08tMjAyMi1LUiI7CiAgICAgICAgfQoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBDaGFyc2V0TWF0Y2ggbWF0Y2goQ2hhcnNldERldGVjdG9yIGRldCkgewogICAgICAgICAgICBpbnQgY29uZmlkZW5jZSA9IG1hdGNoKGRldC5mSW5wdXRCeXRlcywgZGV0LmZJbnB1dExlbiwgZXNjYXBlU2VxdWVuY2VzKTsKICAgICAgICAgICAgcmV0dXJuIGNvbmZpZGVuY2UgPT0gMCA/IG51bGwgOiBuZXcgQ2hhcnNldE1hdGNoKGRldCwgdGhpcywgY29uZmlkZW5jZSk7CiAgICAgICAgfQogICAgfQoKICAgIHN0YXRpYyBjbGFzcyBDaGFyc2V0UmVjb2dfMjAyMkNOIGV4dGVuZHMgQ2hhcnNldFJlY29nXzIwMjIgewogICAgICAgIHByaXZhdGUgZmluYWwgYnl0ZVtdW10gZXNjYXBlU2VxdWVuY2VzID0gewogICAgICAgICAgICAgICAgezB4MWIsIDB4MjQsIDB4MjksIDB4NDF9LCAgIC8vIEdCIDIzMTItODAKICAgICAgICAgICAgICAgIHsweDFiLCAweDI0LCAweDI5LCAweDQ3fSwgICAvLyBDTlMgMTE2NDMtMTk5MiBQbGFuZSAxCiAgICAgICAgICAgICAgICB7MHgxYiwgMHgyNCwgMHgyQSwgMHg0OH0sICAgLy8gQ05TIDExNjQzLTE5OTIgUGxhbmUgMgogICAgICAgICAgICAgICAgezB4MWIsIDB4MjQsIDB4MjksIDB4NDV9LCAgIC8vIElTTy1JUi0xNjUKICAgICAgICAgICAgICAgIHsweDFiLCAweDI0LCAweDJCLCAweDQ5fSwgICAvLyBDTlMgMTE2NDMtMTk5MiBQbGFuZSAzCiAgICAgICAgICAgICAgICB7MHgxYiwgMHgyNCwgMHgyQiwgMHg0QX0sICAgLy8gQ05TIDExNjQzLTE5OTIgUGxhbmUgNAogICAgICAgICAgICAgICAgezB4MWIsIDB4MjQsIDB4MkIsIDB4NEJ9LCAgIC8vIENOUyAxMTY0My0xOTkyIFBsYW5lIDUKICAgICAgICAgICAgICAgIHsweDFiLCAweDI0LCAweDJCLCAweDRDfSwgICAvLyBDTlMgMTE2NDMtMTk5MiBQbGFuZSA2CiAgICAgICAgICAgICAgICB7MHgxYiwgMHgyNCwgMHgyQiwgMHg0RH0sICAgLy8gQ05TIDExNjQzLTE5OTIgUGxhbmUgNwogICAgICAgICAgICAgICAgezB4MWIsIDB4NGV9LCAgICAgICAgICAgICAgIC8vIFNTMgogICAgICAgICAgICAgICAgezB4MWIsIDB4NGZ9LCAgICAgICAgICAgICAgIC8vIFNTMwogICAgICAgIH07CgogICAgICAgIEBPdmVycmlkZQogICAgICAgIFN0cmluZyBnZXROYW1lKCkgewogICAgICAgICAgICByZXR1cm4gIklTTy0yMDIyLUNOIjsKICAgICAgICB9CgogICAgICAgIEBPdmVycmlkZQogICAgICAgIENoYXJzZXRNYXRjaCBtYXRjaChDaGFyc2V0RGV0ZWN0b3IgZGV0KSB7CiAgICAgICAgICAgIGludCBjb25maWRlbmNlID0gbWF0Y2goZGV0LmZJbnB1dEJ5dGVzLCBkZXQuZklucHV0TGVuLCBlc2NhcGVTZXF1ZW5jZXMpOwogICAgICAgICAgICByZXR1cm4gY29uZmlkZW5jZSA9PSAwID8gbnVsbCA6IG5ldyBDaGFyc2V0TWF0Y2goZGV0LCB0aGlzLCBjb25maWRlbmNlKTsKICAgICAgICB9CiAgICB9Cgp9Cgo=
+// © 2016 and later: Unicode, Inc. and others.
+// License & terms of use: http://www.unicode.org/copyright.html
+/*
+ *******************************************************************************
+ * Copyright (C) 2005 - 2012, International Business Machines Corporation and  *
+ * others. All Rights Reserved.                                                *
+ *******************************************************************************
+ */
+package io.legado.app.lib.icu4j;
+
+/**
+ * class CharsetRecog_2022  part of the ICU charset detection imlementation.
+ * This is a superclass for the individual detectors for
+ * each of the detectable members of the ISO 2022 family
+ * of encodings.
+ * <p>
+ * The separate classes are nested within this class.
+ */
+abstract class CharsetRecog_2022 extends CharsetRecognizer {
+
+
+    /**
+     * Matching function shared among the 2022 detectors JP, CN and KR
+     * Counts up the number of legal an unrecognized escape sequences in
+     * the sample of text, and computes a score based on the total number &
+     * the proportion that fit the encoding.
+     *
+     * @param text            the byte buffer containing text to analyse
+     * @param textLen         the size of the text in the byte.
+     * @param escapeSequences the byte escape sequences to test for.
+     * @return match quality, in the range of 0-100.
+     */
+    int match(byte[] text, int textLen, byte[][] escapeSequences) {
+        int i, j;
+        int escN;
+        int hits = 0;
+        int misses = 0;
+        int shifts = 0;
+        int quality;
+        scanInput:
+        for (i = 0; i < textLen; i++) {
+            if (text[i] == 0x1b) {
+                checkEscapes:
+                for (escN = 0; escN < escapeSequences.length; escN++) {
+                    byte[] seq = escapeSequences[escN];
+
+                    if ((textLen - i) < seq.length) {
+                        continue;
+                    }
+
+                    for (j = 1; j < seq.length; j++) {
+                        if (seq[j] != text[i + j]) {
+                            continue checkEscapes;
+                        }
+                    }
+
+                    hits++;
+                    i += seq.length - 1;
+                    continue scanInput;
+                }
+
+                misses++;
+            }
+
+            if (text[i] == 0x0e || text[i] == 0x0f) {
+                // Shift in/out
+                shifts++;
+            }
+        }
+
+        if (hits == 0) {
+            return 0;
+        }
+
+        //
+        // Initial quality is based on relative proportion of recongized vs.
+        //   unrecognized escape sequences.
+        //   All good:  quality = 100;
+        //   half or less good: quality = 0;
+        //   linear inbetween.
+        quality = (100 * hits - 100 * misses) / (hits + misses);
+
+        // Back off quality if there were too few escape sequences seen.
+        //   Include shifts in this computation, so that KR does not get penalized
+        //   for having only a single Escape sequence, but many shifts.
+        if (hits + shifts < 5) {
+            quality -= (5 - (hits + shifts)) * 10;
+        }
+
+        if (quality < 0) {
+            quality = 0;
+        }
+        return quality;
+    }
+
+
+    static class CharsetRecog_2022JP extends CharsetRecog_2022 {
+        private final byte[][] escapeSequences = {
+                {0x1b, 0x24, 0x28, 0x43},   // KS X 1001:1992
+                {0x1b, 0x24, 0x28, 0x44},   // JIS X 212-1990
+                {0x1b, 0x24, 0x40},         // JIS C 6226-1978
+                {0x1b, 0x24, 0x41},         // GB 2312-80
+                {0x1b, 0x24, 0x42},         // JIS X 208-1983
+                {0x1b, 0x26, 0x40},         // JIS X 208 1990, 1997
+                {0x1b, 0x28, 0x42},         // ASCII
+                {0x1b, 0x28, 0x48},         // JIS-Roman
+                {0x1b, 0x28, 0x49},         // Half-width katakana
+                {0x1b, 0x28, 0x4a},         // JIS-Roman
+                {0x1b, 0x2e, 0x41},         // ISO 8859-1
+                {0x1b, 0x2e, 0x46}          // ISO 8859-7
+        };
+
+        @Override
+        String getName() {
+            return "ISO-2022-JP";
+        }
+
+        @Override
+        CharsetMatch match(CharsetDetector det) {
+            int confidence = match(det.fInputBytes, det.fInputLen, escapeSequences);
+            return confidence == 0 ? null : new CharsetMatch(det, this, confidence);
+        }
+    }
+
+    static class CharsetRecog_2022KR extends CharsetRecog_2022 {
+        private final byte[][] escapeSequences = {
+                {0x1b, 0x24, 0x29, 0x43}
+        };
+
+        @Override
+        String getName() {
+            return "ISO-2022-KR";
+        }
+
+        @Override
+        CharsetMatch match(CharsetDetector det) {
+            int confidence = match(det.fInputBytes, det.fInputLen, escapeSequences);
+            return confidence == 0 ? null : new CharsetMatch(det, this, confidence);
+        }
+    }
+
+    static class CharsetRecog_2022CN extends CharsetRecog_2022 {
+        private final byte[][] escapeSequences = {
+                {0x1b, 0x24, 0x29, 0x41},   // GB 2312-80
+                {0x1b, 0x24, 0x29, 0x47},   // CNS 11643-1992 Plane 1
+                {0x1b, 0x24, 0x2A, 0x48},   // CNS 11643-1992 Plane 2
+                {0x1b, 0x24, 0x29, 0x45},   // ISO-IR-165
+                {0x1b, 0x24, 0x2B, 0x49},   // CNS 11643-1992 Plane 3
+                {0x1b, 0x24, 0x2B, 0x4A},   // CNS 11643-1992 Plane 4
+                {0x1b, 0x24, 0x2B, 0x4B},   // CNS 11643-1992 Plane 5
+                {0x1b, 0x24, 0x2B, 0x4C},   // CNS 11643-1992 Plane 6
+                {0x1b, 0x24, 0x2B, 0x4D},   // CNS 11643-1992 Plane 7
+                {0x1b, 0x4e},               // SS2
+                {0x1b, 0x4f},               // SS3
+        };
+
+        @Override
+        String getName() {
+            return "ISO-2022-CN";
+        }
+
+        @Override
+        CharsetMatch match(CharsetDetector det) {
+            int confidence = match(det.fInputBytes, det.fInputLen, escapeSequences);
+            return confidence == 0 ? null : new CharsetMatch(det, this, confidence);
+        }
+    }
+
+}
+

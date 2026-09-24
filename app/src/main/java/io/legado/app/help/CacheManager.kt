@@ -1,1 +1,218 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcAppbXBvcnQgYW5kcm9pZC53ZWJraXQuSmF2YXNjcmlwdEludGVyZmFjZQppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBhbmRyb2lkeC5jb2xsZWN0aW9uLkxydUNhY2hlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5DYWNoZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5hbmFseXplUnVsZS5RdWVyeVRURgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5BQ2FjaGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMubWVtb3J5U2l6ZQoKcHJpdmF0ZSB2YWwgcXVlcnlUVEZNYXAgPSBMcnVDYWNoZTxTdHJpbmcsIFF1ZXJ5VFRGPig0KQoKLyoqCiAqIOacgOWkmuWPque8k+WtmDUwTeeahOaVsOaNrizpmLLmraJPT00KICovCnByaXZhdGUgdmFsIG1lbW9yeUxydUNhY2hlID0gb2JqZWN0IDogTHJ1Q2FjaGU8U3RyaW5nLCBBbnk+KDEwMjQgKiAxMDI0ICogNTApIHsKCiAgICBvdmVycmlkZSBmdW4gc2l6ZU9mKGtleTogU3RyaW5nLCB2YWx1ZTogQW55KTogSW50IHsKICAgICAgICByZXR1cm4gdmFsdWUuZXN0aW1hdGVkTWVtb3J5U2l6ZSgpLmNvZXJjZUF0TGVhc3QoMSkKICAgIH0KCn0KCnByaXZhdGUgZnVuIEFueT8uZXN0aW1hdGVkTWVtb3J5U2l6ZSgpOiBJbnQgewogICAgdmFsIHNpemUgPSB3aGVuICh0aGlzKSB7CiAgICAgICAgbnVsbCAtPiAwTAogICAgICAgIGlzIFN0cmluZyAtPiBtZW1vcnlTaXplKCkudG9Mb25nKCkKICAgICAgICBpcyBDaGFyU2VxdWVuY2UgLT4gdG9TdHJpbmcoKS5tZW1vcnlTaXplKCkudG9Mb25nKCkKICAgICAgICBpcyBCeXRlQXJyYXkgLT4gc2l6ZS50b0xvbmcoKQogICAgICAgIGlzIEJpdG1hcCAtPiBydW5DYXRjaGluZyB7IGFsbG9jYXRpb25CeXRlQ291bnQgfS5nZXRPckVsc2UgeyByb3dCeXRlcyAqIGhlaWdodCB9LnRvTG9uZygpCiAgICAgICAgaXMgSW50LCBpcyBGbG9hdCAtPiA0TAogICAgICAgIGlzIExvbmcsIGlzIERvdWJsZSAtPiA4TAogICAgICAgIGlzIEJvb2xlYW4sIGlzIEJ5dGUgLT4gMUwKICAgICAgICBpcyBTaG9ydCwgaXMgQ2hhciAtPiAyTAogICAgICAgIGlzIFBhaXI8KiwgKj4gLT4gMTZMICsgZmlyc3QuZXN0aW1hdGVkTWVtb3J5U2l6ZSgpICsgc2Vjb25kLmVzdGltYXRlZE1lbW9yeVNpemUoKQogICAgICAgIGlzIENvbGxlY3Rpb248Kj4gLT4gZm9sZCgxNkwpIHsgYWNjLCBpdGVtIC0+IGFjYyArIGl0ZW0uZXN0aW1hdGVkTWVtb3J5U2l6ZSgpIH0KICAgICAgICBpcyBNYXA8KiwgKj4gLT4gZW50cmllcy5mb2xkKDMyTCkgeyBhY2MsIGVudHJ5IC0+CiAgICAgICAgICAgIGFjYyArIGVudHJ5LmtleS5lc3RpbWF0ZWRNZW1vcnlTaXplKCkgKyBlbnRyeS52YWx1ZS5lc3RpbWF0ZWRNZW1vcnlTaXplKCkKICAgICAgICB9CiAgICAgICAgZWxzZSAtPiB0b1N0cmluZygpLm1lbW9yeVNpemUoKS50b0xvbmcoKQogICAgfQogICAgcmV0dXJuIHNpemUuY29lcmNlSW4oMEwsIEludC5NQVhfVkFMVUUudG9Mb25nKCkpLnRvSW50KCkKfQoKb2JqZWN0IEFwcENhY2hlTWFuYWdlciB7CgogICAgZnVuIHB1dChrZXk6IFN0cmluZywgcXVlcnlUVEY6IFF1ZXJ5VFRGKSB7CiAgICAgICAgcXVlcnlUVEZNYXAucHV0KGtleSwgcXVlcnlUVEYpCiAgICB9CgogICAgZnVuIGdldFF1ZXJ5VFRGKGtleTogU3RyaW5nKTogUXVlcnlUVEY/IHsKICAgICAgICByZXR1cm4gcXVlcnlUVEZNYXBba2V5XQogICAgfQoKICAgIGZ1biBjbGVhclNvdXJjZVZhcmlhYmxlcygpIHsKICAgICAgICBtZW1vcnlMcnVDYWNoZS5zbmFwc2hvdCgpLmtleXMuZm9yRWFjaCB7CiAgICAgICAgICAgIGlmIChpdC5zdGFydHNXaXRoKCJ2XyIpCiAgICAgICAgICAgICAgICB8fCBpdC5zdGFydHNXaXRoKCJ1c2VySW5mb18iKQogICAgICAgICAgICAgICAgfHwgaXQuc3RhcnRzV2l0aCgibG9naW5IZWFkZXJfIikKICAgICAgICAgICAgICAgIHx8IGl0LnN0YXJ0c1dpdGgoInNvdXJjZVZhcmlhYmxlXyIpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgbWVtb3J5THJ1Q2FjaGUucmVtb3ZlKGl0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKfQoKCkBLZWVwCkBTdXBwcmVzcygidW51c2VkIikKb2JqZWN0IENhY2hlTWFuYWdlciB7CgogICAgLyoqCiAgICAgKiBzYXZlVGltZSDljZXkvY3kuLrnp5IKICAgICAqLwogICAgQEp2bU92ZXJsb2FkcwogICAgZnVuIHB1dChrZXk6IFN0cmluZywgdmFsdWU6IEFueSwgc2F2ZVRpbWU6IEludCA9IDApIHsKICAgICAgICB2YWwgZGVhZGxpbmUgPQogICAgICAgICAgICBpZiAoc2F2ZVRpbWUgPT0gMCkgMCBlbHNlIFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpICsgc2F2ZVRpbWUgKiAxMDAwCiAgICAgICAgd2hlbiAodmFsdWUpIHsKICAgICAgICAgICAgaXMgQnl0ZUFycmF5IC0+IEFDYWNoZS5nZXQoKS5wdXQoa2V5LCB2YWx1ZSwgc2F2ZVRpbWUpCiAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgdmFsIHZhbHVlU3RyID0gdmFsdWUudG9TdHJpbmcoKQogICAgICAgICAgICAgICAgcHV0TWVtb3J5KGtleSwgdmFsdWVTdHIpCiAgICAgICAgICAgICAgICB2YWwgY2FjaGUgPSBDYWNoZShrZXksIHZhbHVlU3RyLCBkZWFkbGluZSkKICAgICAgICAgICAgICAgIGFwcERiLmNhY2hlRGFvLmluc2VydChjYWNoZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcHV0TWVtb3J5KGtleTogU3RyaW5nLCB2YWx1ZTogQW55KSB7CiAgICAgICAgbWVtb3J5THJ1Q2FjaGUucHV0KGtleSwgdmFsdWUpCiAgICB9CgogICAgLy/ku47lhoXlrZjkuK3ojrflj5bmlbDmja4g5L2/55SobHJ1Q2FjaGUKICAgIGZ1biBnZXRGcm9tTWVtb3J5KGtleTogU3RyaW5nKTogQW55PyB7CiAgICAgICAgcmV0dXJuIG1lbW9yeUxydUNhY2hlW2tleV0KICAgIH0KCiAgICBmdW4gZGVsZXRlTWVtb3J5KGtleTogU3RyaW5nKSB7CiAgICAgICAgbWVtb3J5THJ1Q2FjaGUucmVtb3ZlKGtleSkKICAgIH0KCiAgICBmdW4gZ2V0KGtleTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgZ2V0RnJvbU1lbW9yeShrZXkpPy5sZXQgewogICAgICAgICAgICBpZiAoaXQgaXMgU3RyaW5nKSByZXR1cm4gaXQKICAgICAgICB9CiAgICAgICAgdmFsIGNhY2hlID0gYXBwRGIuY2FjaGVEYW8uZ2V0KGtleSkKICAgICAgICBpZiAoY2FjaGUgIT0gbnVsbCAmJiAoY2FjaGUuZGVhZGxpbmUgPT0gMEwgfHwgY2FjaGUuZGVhZGxpbmUgPiBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSkpIHsKICAgICAgICAgICAgcmV0dXJuIGNhY2hlLnZhbHVlPy5hbHNvIHsKICAgICAgICAgICAgICAgIHB1dE1lbW9yeShrZXksIGl0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgZnVuIGdldChrZXk6IFN0cmluZywgb25seURpc2s6IEJvb2xlYW4pOiBTdHJpbmc/IHsKICAgICAgICBpZiAoIW9ubHlEaXNrKSB7CiAgICAgICAgICAgIHJldHVybiBnZXQoa2V5KQogICAgICAgIH0KICAgICAgICB2YWwgY2FjaGUgPSBhcHBEYi5jYWNoZURhby5nZXQoa2V5KQogICAgICAgIGlmIChjYWNoZSAhPSBudWxsICYmIChjYWNoZS5kZWFkbGluZSA9PSAwTCB8fCBjYWNoZS5kZWFkbGluZSA+IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpKSkgewogICAgICAgICAgICByZXR1cm4gY2FjaGUudmFsdWUKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBmdW4gZ2V0SW50KGtleTogU3RyaW5nKTogSW50PyB7CiAgICAgICAgZ2V0RnJvbU1lbW9yeShrZXkpPy5sZXQgewogICAgICAgICAgICBpZiAoaXQgaXMgSW50KSByZXR1cm4gaXQKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGdldChrZXksIHRydWUpPy50b0ludE9yTnVsbCgpCiAgICB9CgogICAgZnVuIGdldExvbmcoa2V5OiBTdHJpbmcpOiBMb25nPyB7CiAgICAgICAgZ2V0RnJvbU1lbW9yeShrZXkpPy5sZXQgewogICAgICAgICAgICBpZiAoaXQgaXMgTG9uZykgcmV0dXJuIGl0CiAgICAgICAgfQogICAgICAgIHJldHVybiBnZXQoa2V5LCB0cnVlKT8udG9Mb25nT3JOdWxsKCkKICAgIH0KCiAgICBmdW4gZ2V0RG91YmxlKGtleTogU3RyaW5nKTogRG91YmxlPyB7CiAgICAgICAgZ2V0RnJvbU1lbW9yeShrZXkpPy5sZXQgewogICAgICAgICAgICBpZiAoaXQgaXMgRG91YmxlKSByZXR1cm4gaXQKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGdldChrZXksIHRydWUpPy50b0RvdWJsZU9yTnVsbCgpCiAgICB9CgogICAgZnVuIGdldEZsb2F0KGtleTogU3RyaW5nKTogRmxvYXQ/IHsKICAgICAgICBnZXRGcm9tTWVtb3J5KGtleSk/LmxldCB7CiAgICAgICAgICAgIGlmIChpdCBpcyBGbG9hdCkgcmV0dXJuIGl0CiAgICAgICAgfQogICAgICAgIHJldHVybiBnZXQoa2V5LCB0cnVlKT8udG9GbG9hdE9yTnVsbCgpCiAgICB9CgogICAgZnVuIGdldEJ5dGVBcnJheShrZXk6IFN0cmluZyk6IEJ5dGVBcnJheT8gewogICAgICAgIHJldHVybiBBQ2FjaGUuZ2V0KCkuZ2V0QXNCaW5hcnkoa2V5KQogICAgfQoKICAgIGZ1biBwdXRGaWxlKGtleTogU3RyaW5nLCB2YWx1ZTogU3RyaW5nLCBzYXZlVGltZTogSW50ID0gMCkgewogICAgICAgIEFDYWNoZS5nZXQoKS5wdXQoa2V5LCB2YWx1ZSwgc2F2ZVRpbWUpCiAgICB9CgogICAgZnVuIGdldEZpbGUoa2V5OiBTdHJpbmcpOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gQUNhY2hlLmdldCgpLmdldEFzU3RyaW5nKGtleSkKICAgIH0KCiAgICBmdW4gZGVsZXRlKGtleTogU3RyaW5nKSB7CiAgICAgICAgYXBwRGIuY2FjaGVEYW8uZGVsZXRlKGtleSkKICAgICAgICBkZWxldGVNZW1vcnkoa2V5KQogICAgICAgIEFDYWNoZS5nZXQoKS5yZW1vdmUoa2V5KQogICAgfQp9CgpAS2VlcApAU3VwcHJlc3MoInVudXNlZCIpCm9iamVjdCBXZWJDYWNoZU1hbmFnZXIgewogICAgQEp2bU92ZXJsb2FkcwogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBwdXQoa2V5OiBTdHJpbmcsIHZhbHVlOiBTdHJpbmcsIHNhdmVUaW1lOiBJbnQgPSAwKSB7CiAgICAgICAgQ2FjaGVNYW5hZ2VyLnB1dChrZXksIHZhbHVlLCBzYXZlVGltZSkKICAgIH0KICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gcHV0TWVtb3J5KGtleTogU3RyaW5nLCB2YWx1ZTogU3RyaW5nKSB7CiAgICAgICAgbWVtb3J5THJ1Q2FjaGUucHV0KGtleSwgdmFsdWUpCiAgICB9CiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIGdldEZyb21NZW1vcnkoa2V5OiBTdHJpbmcpOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gbWVtb3J5THJ1Q2FjaGVba2V5XT8udG9TdHJpbmcoKQogICAgfQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBkZWxldGVNZW1vcnkoa2V5OiBTdHJpbmcpIHsKICAgICAgICBtZW1vcnlMcnVDYWNoZS5yZW1vdmUoa2V5KQogICAgfQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBnZXQoa2V5OiBTdHJpbmcpOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gQ2FjaGVNYW5hZ2VyLmdldChrZXkpCiAgICB9CiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIGdldChrZXk6IFN0cmluZywgb25seURpc2s6IEJvb2xlYW4pOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gQ2FjaGVNYW5hZ2VyLmdldChrZXksIG9ubHlEaXNrKQogICAgfQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBwdXRGaWxlKGtleTogU3RyaW5nLCB2YWx1ZTogU3RyaW5nLCBzYXZlVGltZTogSW50ID0gMCkgewogICAgICAgIENhY2hlTWFuYWdlci5wdXRGaWxlKGtleSwgdmFsdWUsIHNhdmVUaW1lKQogICAgfQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBnZXRGaWxlKGtleTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIENhY2hlTWFuYWdlci5nZXRGaWxlKGtleSkKICAgIH0KICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gZGVsZXRlKGtleTogU3RyaW5nKSB7CiAgICAgICAgQ2FjaGVNYW5hZ2VyLmRlbGV0ZShrZXkpCiAgICB9Cn0K
+package io.legado.app.help
+
+import android.graphics.Bitmap
+import android.webkit.JavascriptInterface
+import androidx.annotation.Keep
+import androidx.collection.LruCache
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Cache
+import io.legado.app.model.analyzeRule.QueryTTF
+import io.legado.app.utils.ACache
+import io.legado.app.utils.memorySize
+
+private val queryTTFMap = LruCache<String, QueryTTF>(4)
+
+/**
+ * 最多只缓存50M的数据,防止OOM
+ */
+private val memoryLruCache = object : LruCache<String, Any>(1024 * 1024 * 50) {
+
+    override fun sizeOf(key: String, value: Any): Int {
+        return value.estimatedMemorySize().coerceAtLeast(1)
+    }
+
+}
+
+private fun Any?.estimatedMemorySize(): Int {
+    val size = when (this) {
+        null -> 0L
+        is String -> memorySize().toLong()
+        is CharSequence -> toString().memorySize().toLong()
+        is ByteArray -> size.toLong()
+        is Bitmap -> runCatching { allocationByteCount }.getOrElse { rowBytes * height }.toLong()
+        is Int, is Float -> 4L
+        is Long, is Double -> 8L
+        is Boolean, is Byte -> 1L
+        is Short, is Char -> 2L
+        is Pair<*, *> -> 16L + first.estimatedMemorySize() + second.estimatedMemorySize()
+        is Collection<*> -> fold(16L) { acc, item -> acc + item.estimatedMemorySize() }
+        is Map<*, *> -> entries.fold(32L) { acc, entry ->
+            acc + entry.key.estimatedMemorySize() + entry.value.estimatedMemorySize()
+        }
+        else -> toString().memorySize().toLong()
+    }
+    return size.coerceIn(0L, Int.MAX_VALUE.toLong()).toInt()
+}
+
+object AppCacheManager {
+
+    fun put(key: String, queryTTF: QueryTTF) {
+        queryTTFMap.put(key, queryTTF)
+    }
+
+    fun getQueryTTF(key: String): QueryTTF? {
+        return queryTTFMap[key]
+    }
+
+    fun clearSourceVariables() {
+        memoryLruCache.snapshot().keys.forEach {
+            if (it.startsWith("v_")
+                || it.startsWith("userInfo_")
+                || it.startsWith("loginHeader_")
+                || it.startsWith("sourceVariable_")
+            ) {
+                memoryLruCache.remove(it)
+            }
+        }
+    }
+
+}
+
+
+@Keep
+@Suppress("unused")
+object CacheManager {
+
+    /**
+     * saveTime 单位为秒
+     */
+    @JvmOverloads
+    fun put(key: String, value: Any, saveTime: Int = 0) {
+        val deadline =
+            if (saveTime == 0) 0 else System.currentTimeMillis() + saveTime * 1000
+        when (value) {
+            is ByteArray -> ACache.get().put(key, value, saveTime)
+            else -> {
+                val valueStr = value.toString()
+                putMemory(key, valueStr)
+                val cache = Cache(key, valueStr, deadline)
+                appDb.cacheDao.insert(cache)
+            }
+        }
+    }
+
+    fun putMemory(key: String, value: Any) {
+        memoryLruCache.put(key, value)
+    }
+
+    //从内存中获取数据 使用lruCache
+    fun getFromMemory(key: String): Any? {
+        return memoryLruCache[key]
+    }
+
+    fun deleteMemory(key: String) {
+        memoryLruCache.remove(key)
+    }
+
+    fun get(key: String): String? {
+        getFromMemory(key)?.let {
+            if (it is String) return it
+        }
+        val cache = appDb.cacheDao.get(key)
+        if (cache != null && (cache.deadline == 0L || cache.deadline > System.currentTimeMillis())) {
+            return cache.value?.also {
+                putMemory(key, it)
+            }
+        }
+        return null
+    }
+
+    fun get(key: String, onlyDisk: Boolean): String? {
+        if (!onlyDisk) {
+            return get(key)
+        }
+        val cache = appDb.cacheDao.get(key)
+        if (cache != null && (cache.deadline == 0L || cache.deadline > System.currentTimeMillis())) {
+            return cache.value
+        }
+        return null
+    }
+
+    fun getInt(key: String): Int? {
+        getFromMemory(key)?.let {
+            if (it is Int) return it
+        }
+        return get(key, true)?.toIntOrNull()
+    }
+
+    fun getLong(key: String): Long? {
+        getFromMemory(key)?.let {
+            if (it is Long) return it
+        }
+        return get(key, true)?.toLongOrNull()
+    }
+
+    fun getDouble(key: String): Double? {
+        getFromMemory(key)?.let {
+            if (it is Double) return it
+        }
+        return get(key, true)?.toDoubleOrNull()
+    }
+
+    fun getFloat(key: String): Float? {
+        getFromMemory(key)?.let {
+            if (it is Float) return it
+        }
+        return get(key, true)?.toFloatOrNull()
+    }
+
+    fun getByteArray(key: String): ByteArray? {
+        return ACache.get().getAsBinary(key)
+    }
+
+    fun putFile(key: String, value: String, saveTime: Int = 0) {
+        ACache.get().put(key, value, saveTime)
+    }
+
+    fun getFile(key: String): String? {
+        return ACache.get().getAsString(key)
+    }
+
+    fun delete(key: String) {
+        appDb.cacheDao.delete(key)
+        deleteMemory(key)
+        ACache.get().remove(key)
+    }
+}
+
+@Keep
+@Suppress("unused")
+object WebCacheManager {
+    @JvmOverloads
+    @JavascriptInterface
+    fun put(key: String, value: String, saveTime: Int = 0) {
+        CacheManager.put(key, value, saveTime)
+    }
+    @JavascriptInterface
+    fun putMemory(key: String, value: String) {
+        memoryLruCache.put(key, value)
+    }
+    @JavascriptInterface
+    fun getFromMemory(key: String): String? {
+        return memoryLruCache[key]?.toString()
+    }
+    @JavascriptInterface
+    fun deleteMemory(key: String) {
+        memoryLruCache.remove(key)
+    }
+    @JavascriptInterface
+    fun get(key: String): String? {
+        return CacheManager.get(key)
+    }
+    @JavascriptInterface
+    fun get(key: String, onlyDisk: Boolean): String? {
+        return CacheManager.get(key, onlyDisk)
+    }
+    @JavascriptInterface
+    fun putFile(key: String, value: String, saveTime: Int = 0) {
+        CacheManager.putFile(key, value, saveTime)
+    }
+    @JavascriptInterface
+    fun getFile(key: String): String? {
+        return CacheManager.getFile(key)
+    }
+    @JavascriptInterface
+    fun delete(key: String) {
+        CacheManager.delete(key)
+    }
+}

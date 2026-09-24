@@ -1,1 +1,287 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ3N5VmlkZW8KCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLnRleHQuVGV4dFV0aWxzCmltcG9ydCBtYXN0ZXIuZmxhbWUuZGFubWFrdS5kYW5tYWt1Lm1vZGVsLkFscGhhVmFsdWUKaW1wb3J0IG1hc3Rlci5mbGFtZS5kYW5tYWt1LmRhbm1ha3UubW9kZWwuQmFzZURhbm1ha3UKaW1wb3J0IG1hc3Rlci5mbGFtZS5kYW5tYWt1LmRhbm1ha3UubW9kZWwuRHVyYXRpb24KaW1wb3J0IG1hc3Rlci5mbGFtZS5kYW5tYWt1LmRhbm1ha3UubW9kZWwuSURpc3BsYXllcgppbXBvcnQgbWFzdGVyLmZsYW1lLmRhbm1ha3UuZGFubWFrdS5tb2RlbC5hbmRyb2lkLkRhbm1ha3VGYWN0b3J5CmltcG9ydCBtYXN0ZXIuZmxhbWUuZGFubWFrdS5kYW5tYWt1Lm1vZGVsLmFuZHJvaWQuRGFubWFrdXMKaW1wb3J0IG1hc3Rlci5mbGFtZS5kYW5tYWt1LmRhbm1ha3UucGFyc2VyLkJhc2VEYW5tYWt1UGFyc2VyCmltcG9ydCBtYXN0ZXIuZmxhbWUuZGFubWFrdS5kYW5tYWt1LnBhcnNlci5hbmRyb2lkLkFuZHJvaWRGaWxlU291cmNlCmltcG9ydCBtYXN0ZXIuZmxhbWUuZGFubWFrdS5kYW5tYWt1LnV0aWwuRGFubWFrdVV0aWxzCmltcG9ydCBvcmcuanNvbi5KU09OQXJyYXkKaW1wb3J0IG9yZy5qc29uLkpTT05FeGNlcHRpb24KaW1wb3J0IG9yZy54bWwuc2F4LkF0dHJpYnV0ZXMKaW1wb3J0IG9yZy54bWwuc2F4LklucHV0U291cmNlCmltcG9ydCBvcmcueG1sLnNheC5TQVhFeGNlcHRpb24KaW1wb3J0IG9yZy54bWwuc2F4LmhlbHBlcnMuRGVmYXVsdEhhbmRsZXIKaW1wb3J0IG9yZy54bWwuc2F4LmhlbHBlcnMuWE1MUmVhZGVyRmFjdG9yeQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKY2xhc3MgQmlsaURhbm11a3VQYXJzZXIgOiBCYXNlRGFubWFrdVBhcnNlcigpIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFRSVUVfU1RSSU5HID0gInRydWUiCiAgICAgICAgaW5pdCB7CiAgICAgICAgICAgIFN5c3RlbS5zZXRQcm9wZXJ0eSgib3JnLnhtbC5zYXguZHJpdmVyIiwgIm9yZy54bWxwdWxsLnYxLnNheDIuRHJpdmVyIikKICAgICAgICB9CiAgICB9CiAgICBwcml2YXRlIHZhciBtRGlzcFNjYWxlWDogRmxvYXQgPSAwZgogICAgcHJpdmF0ZSB2YXIgbURpc3BTY2FsZVk6IEZsb2F0ID0gMGYKCiAgICBwdWJsaWMgb3ZlcnJpZGUgZnVuIHBhcnNlKCk6IERhbm1ha3VzPyB7CiAgICAgICAgaWYgKG1EYXRhU291cmNlICE9IG51bGwpIHsKICAgICAgICAgICAgdmFsIHNvdXJjZSA9IG1EYXRhU291cmNlIGFzIEFuZHJvaWRGaWxlU291cmNlCiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB2YWwgeG1sUmVhZGVyID0gWE1MUmVhZGVyRmFjdG9yeS5jcmVhdGVYTUxSZWFkZXIoKQogICAgICAgICAgICAgICAgdmFsIGNvbnRlbnRIYW5kbGVyID0gWG1sQ29udGVudEhhbmRsZXIoKQogICAgICAgICAgICAgICAgeG1sUmVhZGVyLmNvbnRlbnRIYW5kbGVyID0gY29udGVudEhhbmRsZXIKICAgICAgICAgICAgICAgIHhtbFJlYWRlci5wYXJzZShJbnB1dFNvdXJjZShzb3VyY2UuZGF0YSgpKSkKICAgICAgICAgICAgICAgIHJldHVybiBjb250ZW50SGFuZGxlci5yZXN1bHQKICAgICAgICAgICAgfSBjYXRjaCAoZTogU0FYRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgaW5uZXIgY2xhc3MgWG1sQ29udGVudEhhbmRsZXIgOiBEZWZhdWx0SGFuZGxlcigpIHsKICAgICAgICB2YXIgcmVzdWx0OiBEYW5tYWt1cyA9IERhbm1ha3VzKCkKCiAgICAgICAgdmFyIGl0ZW06IEJhc2VEYW5tYWt1PyA9IG51bGwKCiAgICAgICAgdmFyIGNvbXBsZXRlZDogQm9vbGVhbiA9IGZhbHNlCgogICAgICAgIHZhciBpbmRleDogSW50ID0gMAoKICAgICAgICBAVGhyb3dzKFNBWEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICAgICAgb3ZlcnJpZGUgZnVuIHN0YXJ0RG9jdW1lbnQoKSB7CiAgICAgICAgfQoKICAgICAgICBAVGhyb3dzKFNBWEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICAgICAgb3ZlcnJpZGUgZnVuIGVuZERvY3VtZW50KCkgewogICAgICAgICAgICBjb21wbGV0ZWQgPSB0cnVlCiAgICAgICAgfQoKICAgICAgICBAVGhyb3dzKFNBWEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICAgICAgb3ZlcnJpZGUgZnVuIHN0YXJ0RWxlbWVudCgKICAgICAgICAgICAgdXJpOiBTdHJpbmc/LAogICAgICAgICAgICBsb2NhbE5hbWU6IFN0cmluZywKICAgICAgICAgICAgcU5hbWU6IFN0cmluZz8sCiAgICAgICAgICAgIGF0dHJpYnV0ZXM6IEF0dHJpYnV0ZXMKICAgICAgICApIHsKICAgICAgICAgICAgdmFyIHRhZ05hbWU6IFN0cmluZyA9IChpZiAobG9jYWxOYW1lLmxlbmd0aCAhPSAwKSBsb2NhbE5hbWUgZWxzZSBxTmFtZSkhIQogICAgICAgICAgICB0YWdOYW1lID0gdGFnTmFtZS5sb3dlcmNhc2UoTG9jYWxlLmdldERlZmF1bHQoKSkudHJpbSB7IGl0IDw9ICcgJyB9CiAgICAgICAgICAgIGlmICh0YWdOYW1lID09ICJkIikgewogICAgICAgICAgICAgICAgLy8gPGQgcD0iMjMuODI2MDAwMjEzNjIzLDEsMjUsMTY3NzcyMTUsMTQyMjIwMTA4NCwwLDA1NzA3NWU5LDc1NzA3NjkwMCI+5oiR5LuO5pyq6KeB6L+H5aaC5q2k5Y6a6aKc5peg6IC75LmL54y0PC9kPgogICAgICAgICAgICAgICAgLy8gMDrml7bpl7Qo5by55bmV5Ye6546w5pe26Ze0KQogICAgICAgICAgICAgICAgLy8gMTrnsbvlnosoMeS7juWPs+iHs+W3pua7muWKqOW8ueW5lXw25LuO5bem6Iez5Y+z5rua5Yqo5by55bmVfDXpobbnq6/lm7rlrprlvLnluZV8NOW6leerr+WbuuWumuW8ueW5lXw36auY57qn5by55bmVfDjohJrmnKzlvLnluZUpCiAgICAgICAgICAgICAgICAvLyAyOuWtl+WPtwogICAgICAgICAgICAgICAgLy8gMzrpopzoibIKICAgICAgICAgICAgICAgIC8vIDQ65pe26Ze05oizID8KICAgICAgICAgICAgICAgIC8vIDU65by55bmV5rGgaWQKICAgICAgICAgICAgICAgIC8vIDY655So5oi3aGFzaAogICAgICAgICAgICAgICAgLy8gNzrlvLnluZVpZAogICAgICAgICAgICAgICAgdmFsIHBWYWx1ZSA9IGF0dHJpYnV0ZXMuZ2V0VmFsdWUoInAiKQogICAgICAgICAgICAgICAgLy8gcGFyc2UgcCB2YWx1ZSB0byBkYW5tYWt1CiAgICAgICAgICAgICAgICB2YWwgdmFsdWVzOiBBcnJheTxTdHJpbmc/PiA9CiAgICAgICAgICAgICAgICAgICAgcFZhbHVlLnNwbGl0KCIsIi50b1JlZ2V4KCkpLmRyb3BMYXN0V2hpbGUgeyBpdC5pc0VtcHR5KCkgfS50b1R5cGVkQXJyYXkoKQogICAgICAgICAgICAgICAgaWYgKHZhbHVlcy5zaXplID4gMCkgewogICAgICAgICAgICAgICAgICAgIHZhbCB0aW1lID0gKHZhbHVlc1swXSEhLnRvRmxvYXQoKSAqIDEwMDApLnRvTG9uZygpIC8vIOWHuueOsOaXtumXtAogICAgICAgICAgICAgICAgICAgIHZhbCB0eXBlID0gdmFsdWVzWzFdISEudG9JbnQoKSAvLyDlvLnluZXnsbvlnosKICAgICAgICAgICAgICAgICAgICB2YWwgdGV4dFNpemUgPSB2YWx1ZXNbMl0hIS50b0Zsb2F0KCkgLy8g5a2X5L2T5aSn5bCPCiAgICAgICAgICAgICAgICAgICAgdmFsIGNvbG9yID0KICAgICAgICAgICAgICAgICAgICAgICAgKCgweDAwMDAwMDAwZmYwMDAwMDBMIG9yIHZhbHVlc1szXSEhLnRvTG9uZygpKSBhbmQgMHgwMDAwMDAwMGZmZmZmZmZmTCkudG9JbnQoKSAvLyDpopzoibIKICAgICAgICAgICAgICAgICAgICAvLyBpbnQgcG9vbFR5cGUgPSBJbnRlZ2VyLnBhcnNlSW50KHZhbHVlc1s1XSk7IC8vIOW8ueW5leaxoOexu+Wei++8iOW/veeVpQogICAgICAgICAgICAgICAgICAgIGl0ZW0gPSBtQ29udGV4dC5tRGFubWFrdUZhY3RvcnkuY3JlYXRlRGFubWFrdSh0eXBlLCBtQ29udGV4dCkKICAgICAgICAgICAgICAgICAgICBpZiAoaXRlbSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW0hIS5zZXRUaW1lKHRpbWUpCiAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW0hIS50ZXh0U2l6ZSA9IHRleHRTaXplICogKG1EaXNwRGVuc2l0eSAtIDAuNmYpCiAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW0hIS50ZXh0Q29sb3IgPSBjb2xvcgogICAgICAgICAgICAgICAgICAgICAgICBpdGVtISEudGV4dFNoYWRvd0NvbG9yID0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChjb2xvciA8PSBDb2xvci5CTEFDSykgQ29sb3IuV0hJVEUgZWxzZSBDb2xvci5CTEFDSwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgQFRocm93cyhTQVhFeGNlcHRpb246OmNsYXNzKQogICAgICAgIG92ZXJyaWRlIGZ1biBlbmRFbGVtZW50KHVyaTogU3RyaW5nPywgbG9jYWxOYW1lOiBTdHJpbmcsIHFOYW1lOiBTdHJpbmc/KSB7CiAgICAgICAgICAgIGlmIChpdGVtICE9IG51bGwgJiYgaXRlbSEhLnRleHQgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgaWYgKGl0ZW0hIS5kdXJhdGlvbiAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHRhZ05hbWU6IFN0cmluZyA9IChpZiAobG9jYWxOYW1lLmxlbmd0aCAhPSAwKSBsb2NhbE5hbWUgZWxzZSBxTmFtZSkhIQogICAgICAgICAgICAgICAgICAgIGlmICh0YWdOYW1lLmVxdWFscygiZCIsIGlnbm9yZUNhc2UgPSB0cnVlKSkgewogICAgICAgICAgICAgICAgICAgICAgICBpdGVtISEuc2V0VGltZXIobVRpbWVyKQogICAgICAgICAgICAgICAgICAgICAgICBpdGVtISEuZmxhZ3MgPSBtQ29udGV4dC5tR2xvYmFsRmxhZ1ZhbHVlcwogICAgICAgICAgICAgICAgICAgICAgICB2YWwgbG9jayA9IHJlc3VsdC5vYnRhaW5TeW5jaHJvbml6ZXIoKQogICAgICAgICAgICAgICAgICAgICAgICBzeW5jaHJvbml6ZWQobG9jaykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVzdWx0LmFkZEl0ZW0oaXRlbSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGl0ZW0gPSBudWxsCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBjaGFyYWN0ZXJzKGNoOiBDaGFyQXJyYXksIHN0YXJ0OiBJbnQsIGxlbmd0aDogSW50KSB7CiAgICAgICAgICAgIGlmIChpdGVtICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIERhbm1ha3VVdGlscy5maWxsVGV4dChpdGVtLCBkZWNvZGVYbWxTdHJpbmcoU3RyaW5nKGNoLCBzdGFydCwgbGVuZ3RoKSkpCiAgICAgICAgICAgICAgICBpdGVtISEuaW5kZXggPSBpbmRleCsrCgogICAgICAgICAgICAgICAgLy8gaW5pdGlhbCBzcGVjYWlsIGRhbm1ha3UgZGF0YQogICAgICAgICAgICAgICAgdmFsIHRleHQgPSBpdGVtISEudGV4dC50b1N0cmluZygpLnRyaW0geyBpdCA8PSAnICcgfQogICAgICAgICAgICAgICAgaWYgKGl0ZW0hIS5nZXRUeXBlKCkgPT0gQmFzZURhbm1ha3UuVFlQRV9TUEVDSUFMICYmIHRleHQuc3RhcnRzV2l0aCgiWyIpCiAgICAgICAgICAgICAgICAgICAgJiYgdGV4dC5lbmRzV2l0aCgiXSIpCiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAvL3RleHQgPSB0ZXh0LnN1YnN0cmluZygxLCB0ZXh0Lmxlbmd0aCgpIC0gMSk7CiAgICAgICAgICAgICAgICAgICAgdmFyIHRleHRBcnI6IEFycmF5PFN0cmluZz8+PyA9IG51bGwgLy90ZXh0LnNwbGl0KCIsIiwgLTEpOwogICAgICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBqc29uQXJyYXkgPSBKU09OQXJyYXkodGV4dCkKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dEFyciA9IGFycmF5T2ZOdWxsczxTdHJpbmc+KGpzb25BcnJheS5sZW5ndGgoKSkKICAgICAgICAgICAgICAgICAgICAgICAgZm9yIChpIGluIHRleHRBcnIuaW5kaWNlcykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGV4dEFycltpXSA9IGpzb25BcnJheS5nZXRTdHJpbmcoaSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEpTT05FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgZS5wcmludFN0YWNrVHJhY2UoKQogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgaWYgKHRleHRBcnIgPT0gbnVsbCB8fCB0ZXh0QXJyLnNpemUgPCA1IHx8IFRleHRVdGlscy5pc0VtcHR5KHRleHRBcnJbNF0pKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW0gPSBudWxsCiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpdGVtISEudGV4dCA9IHRleHRBcnJbNF0KICAgICAgICAgICAgICAgICAgICB2YXIgYmVnaW5YID0gdGV4dEFyclswXSEhLnRvRmxvYXQoKQogICAgICAgICAgICAgICAgICAgIHZhciBiZWdpblkgPSB0ZXh0QXJyWzFdISEudG9GbG9hdCgpCiAgICAgICAgICAgICAgICAgICAgdmFyIGVuZFggPSBiZWdpblgKICAgICAgICAgICAgICAgICAgICB2YXIgZW5kWSA9IGJlZ2luWQogICAgICAgICAgICAgICAgICAgIHZhbCBhbHBoYUFycjogQXJyYXk8U3RyaW5nPz4gPQogICAgICAgICAgICAgICAgICAgICAgICB0ZXh0QXJyWzJdISEuc3BsaXQoIi0iLnRvUmVnZXgoKSkuZHJvcExhc3RXaGlsZSB7IGl0LmlzRW1wdHkoKSB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAudG9UeXBlZEFycmF5KCkKICAgICAgICAgICAgICAgICAgICB2YWwgYmVnaW5BbHBoYSA9IChBbHBoYVZhbHVlLk1BWCAqIGFscGhhQXJyWzBdISEudG9GbG9hdCgpKS50b0ludCgpCiAgICAgICAgICAgICAgICAgICAgdmFyIGVuZEFscGhhID0gYmVnaW5BbHBoYQogICAgICAgICAgICAgICAgICAgIGlmIChhbHBoYUFyci5zaXplID4gMSkgewogICAgICAgICAgICAgICAgICAgICAgICBlbmRBbHBoYSA9IChBbHBoYVZhbHVlLk1BWCAqIGFscGhhQXJyWzFdISEudG9GbG9hdCgpKS50b0ludCgpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHZhbCBhbHBoYUR1cmFpb24gPSAodGV4dEFyclszXSEhLnRvRmxvYXQoKSAqIDEwMDApLnRvTG9uZygpCiAgICAgICAgICAgICAgICAgICAgdmFyIHRyYW5zbGF0aW9uRHVyYXRpb24gPSBhbHBoYUR1cmFpb24KICAgICAgICAgICAgICAgICAgICB2YXIgdHJhbnNsYXRpb25TdGFydERlbGF5OiBMb25nID0gMAogICAgICAgICAgICAgICAgICAgIHZhciByb3RhdGVZID0gMGYKICAgICAgICAgICAgICAgICAgICB2YXIgcm90YXRlWiA9IDBmCiAgICAgICAgICAgICAgICAgICAgaWYgKHRleHRBcnIuc2l6ZSA+PSA3KSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHJvdGF0ZVogPSB0ZXh0QXJyWzVdISEudG9GbG9hdCgpCiAgICAgICAgICAgICAgICAgICAgICAgIHJvdGF0ZVkgPSB0ZXh0QXJyWzZdISEudG9GbG9hdCgpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmICh0ZXh0QXJyLnNpemUgPj0gMTEpIHsKICAgICAgICAgICAgICAgICAgICAgICAgZW5kWCA9IHRleHRBcnJbN10hIS50b0Zsb2F0KCkKICAgICAgICAgICAgICAgICAgICAgICAgZW5kWSA9IHRleHRBcnJbOF0hIS50b0Zsb2F0KCkKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCIiICE9IHRleHRBcnJbOV0pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRyYW5zbGF0aW9uRHVyYXRpb24gPSB0ZXh0QXJyWzldISEudG9JbnQoKS50b0xvbmcoKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICgiIiAhPSB0ZXh0QXJyWzEwXSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdHJhbnNsYXRpb25TdGFydERlbGF5ID0gKHRleHRBcnJbMTBdISEudG9GbG9hdCgpKS50b0xvbmcoKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmIChpc1BlcmNlbnRhZ2VOdW1iZXIoYmVnaW5YKSkgewogICAgICAgICAgICAgICAgICAgICAgICBiZWdpblggKj0gRGFubWFrdUZhY3RvcnkuQklMSV9QTEFZRVJfV0lEVEgKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaWYgKGlzUGVyY2VudGFnZU51bWJlcihiZWdpblkpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGJlZ2luWSAqPSBEYW5tYWt1RmFjdG9yeS5CSUxJX1BMQVlFUl9IRUlHSFQKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaWYgKGlzUGVyY2VudGFnZU51bWJlcihlbmRYKSkgewogICAgICAgICAgICAgICAgICAgICAgICBlbmRYICo9IERhbm1ha3VGYWN0b3J5LkJJTElfUExBWUVSX1dJRFRICiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmIChpc1BlcmNlbnRhZ2VOdW1iZXIoZW5kWSkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgZW5kWSAqPSBEYW5tYWt1RmFjdG9yeS5CSUxJX1BMQVlFUl9IRUlHSFQKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaXRlbSEhLmR1cmF0aW9uID0gRHVyYXRpb24oYWxwaGFEdXJhaW9uKQogICAgICAgICAgICAgICAgICAgIGl0ZW0hIS5yb3RhdGlvblogPSByb3RhdGVaCiAgICAgICAgICAgICAgICAgICAgaXRlbSEhLnJvdGF0aW9uWSA9IHJvdGF0ZVkKICAgICAgICAgICAgICAgICAgICBtQ29udGV4dC5tRGFubWFrdUZhY3RvcnkuZmlsbFRyYW5zbGF0aW9uRGF0YSgKICAgICAgICAgICAgICAgICAgICAgICAgaXRlbSwKICAgICAgICAgICAgICAgICAgICAgICAgYmVnaW5YLAogICAgICAgICAgICAgICAgICAgICAgICBiZWdpblksCiAgICAgICAgICAgICAgICAgICAgICAgIGVuZFgsCiAgICAgICAgICAgICAgICAgICAgICAgIGVuZFksCiAgICAgICAgICAgICAgICAgICAgICAgIHRyYW5zbGF0aW9uRHVyYXRpb24sCiAgICAgICAgICAgICAgICAgICAgICAgIHRyYW5zbGF0aW9uU3RhcnREZWxheSwKICAgICAgICAgICAgICAgICAgICAgICAgbURpc3BTY2FsZVgsCiAgICAgICAgICAgICAgICAgICAgICAgIG1EaXNwU2NhbGVZCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIG1Db250ZXh0Lm1EYW5tYWt1RmFjdG9yeS5maWxsQWxwaGFEYXRhKGl0ZW0sIGJlZ2luQWxwaGEsIGVuZEFscGhhLCBhbHBoYUR1cmFpb24pCgogICAgICAgICAgICAgICAgICAgIGlmICh0ZXh0QXJyLnNpemUgPj0gMTIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgLy8g5piv5ZCm5pyJ5o+P6L65CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghVGV4dFV0aWxzLmlzRW1wdHkodGV4dEFyclsxMV0pICYmIFRSVUVfU1RSSU5HID09IHRleHRBcnJbMTFdKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpdGVtISEudGV4dFNoYWRvd0NvbG9yID0gQ29sb3IuVFJBTlNQQVJFTlQKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAodGV4dEFyci5zaXplID49IDEzKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIC8vVE9ETyDlrZfkvZMgdGV4dEFyclsxMl0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaWYgKHRleHRBcnIuc2l6ZSA+PSAxNCkgewogICAgICAgICAgICAgICAgICAgICAgICAvL1RPRE8g5piv5ZCm5pyJ5Yqo55S757yT5YayKGVhc2luZykKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaWYgKHRleHRBcnIuc2l6ZSA+PSAxNSkgewogICAgICAgICAgICAgICAgICAgICAgICAvLyDot6/lvoTmlbDmja4KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCIiICE9IHRleHRBcnJbMTRdKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgbW90aW9uUGF0aFN0cmluZyA9IHRleHRBcnJbMTRdISEuc3Vic3RyaW5nKDEpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgcG9pbnRTdHJBcnJheTogQXJyYXk8U3RyaW5nPz4gPQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vdGlvblBhdGhTdHJpbmcuc3BsaXQoIkwiLnRvUmVnZXgoKSkuZHJvcExhc3RXaGlsZSB7IGl0LmlzRW1wdHkoKSB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC50b1R5cGVkQXJyYXkoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHBvaW50U3RyQXJyYXkgIT0gbnVsbCAmJiBwb2ludFN0ckFycmF5LnNpemUgPiAwKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHBvaW50cyA9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEFycmF5PEZsb2F0QXJyYXk/Pihwb2ludFN0ckFycmF5LnNpemUpIHsgRmxvYXRBcnJheSgyKSB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9yIChpIGluIHBvaW50U3RyQXJyYXkuaW5kaWNlcykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgcG9pbnRBcnJheTogQXJyYXk8U3RyaW5nPz4gPQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcG9pbnRTdHJBcnJheVtpXSEhLnNwbGl0KCIsIi50b1JlZ2V4KCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLmRyb3BMYXN0V2hpbGUgeyBpdC5pc0VtcHR5KCkgfS50b1R5cGVkQXJyYXkoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwb2ludHNbaV0hIVswXSA9IHBvaW50QXJyYXlbMF0hIS50b0Zsb2F0KCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcG9pbnRzW2ldISFbMV0gPSBwb2ludEFycmF5WzFdISEudG9GbG9hdCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIERhbm1ha3VGYWN0b3J5LmZpbGxMaW5lUGF0aERhdGEoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW0sIHBvaW50cywgbURpc3BTY2FsZVgsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1EaXNwU2NhbGVZCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBkZWNvZGVYbWxTdHJpbmcodGl0bGU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgICAgIHZhciB0aXRsZSA9IHRpdGxlCiAgICAgICAgICAgIGlmICh0aXRsZS5jb250YWlucygiJmFtcDsiKSkgewogICAgICAgICAgICAgICAgdGl0bGUgPSB0aXRsZS5yZXBsYWNlKCImYW1wOyIsICImIikKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAodGl0bGUuY29udGFpbnMoIiZxdW90OyIpKSB7CiAgICAgICAgICAgICAgICB0aXRsZSA9IHRpdGxlLnJlcGxhY2UoIiZxdW90OyIsICJcIiIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHRpdGxlLmNvbnRhaW5zKCImZ3Q7IikpIHsKICAgICAgICAgICAgICAgIHRpdGxlID0gdGl0bGUucmVwbGFjZSgiJmd0OyIsICI+IikKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAodGl0bGUuY29udGFpbnMoIiZsdDsiKSkgewogICAgICAgICAgICAgICAgdGl0bGUgPSB0aXRsZS5yZXBsYWNlKCImbHQ7IiwgIjwiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiB0aXRsZQogICAgICAgIH0KCgogICAgfQoKICAgIHByaXZhdGUgZnVuIGlzUGVyY2VudGFnZU51bWJlcihudW1iZXI6IEZsb2F0KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIG51bWJlciA+PSAwZiAmJiBudW1iZXIgPD0gMWYKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2V0RGlzcGxheWVyKGRpc3A6IElEaXNwbGF5ZXI/KTogQmFzZURhbm1ha3VQYXJzZXIgewogICAgICAgIHN1cGVyLnNldERpc3BsYXllcihkaXNwKQogICAgICAgIG1EaXNwU2NhbGVYID0gbURpc3BXaWR0aCAvIERhbm1ha3VGYWN0b3J5LkJJTElfUExBWUVSX1dJRFRICiAgICAgICAgbURpc3BTY2FsZVkgPSBtRGlzcEhlaWdodCAvIERhbm1ha3VGYWN0b3J5LkJJTElfUExBWUVSX0hFSUdIVAogICAgICAgIHJldHVybiB0aGlzCiAgICB9Cn0=
+package io.legado.app.help.gsyVideo
+
+import android.graphics.Color
+import android.text.TextUtils
+import master.flame.danmaku.danmaku.model.AlphaValue
+import master.flame.danmaku.danmaku.model.BaseDanmaku
+import master.flame.danmaku.danmaku.model.Duration
+import master.flame.danmaku.danmaku.model.IDisplayer
+import master.flame.danmaku.danmaku.model.android.DanmakuFactory
+import master.flame.danmaku.danmaku.model.android.Danmakus
+import master.flame.danmaku.danmaku.parser.BaseDanmakuParser
+import master.flame.danmaku.danmaku.parser.android.AndroidFileSource
+import master.flame.danmaku.danmaku.util.DanmakuUtils
+import org.json.JSONArray
+import org.json.JSONException
+import org.xml.sax.Attributes
+import org.xml.sax.InputSource
+import org.xml.sax.SAXException
+import org.xml.sax.helpers.DefaultHandler
+import org.xml.sax.helpers.XMLReaderFactory
+import java.io.IOException
+import java.util.Locale
+
+class BiliDanmukuParser : BaseDanmakuParser() {
+    companion object {
+        private const val TRUE_STRING = "true"
+        init {
+            System.setProperty("org.xml.sax.driver", "org.xmlpull.v1.sax2.Driver")
+        }
+    }
+    private var mDispScaleX: Float = 0f
+    private var mDispScaleY: Float = 0f
+
+    public override fun parse(): Danmakus? {
+        if (mDataSource != null) {
+            val source = mDataSource as AndroidFileSource
+            try {
+                val xmlReader = XMLReaderFactory.createXMLReader()
+                val contentHandler = XmlContentHandler()
+                xmlReader.contentHandler = contentHandler
+                xmlReader.parse(InputSource(source.data()))
+                return contentHandler.result
+            } catch (e: SAXException) {
+                e.printStackTrace()
+            } catch (e: IOException) {
+                e.printStackTrace()
+            }
+        }
+
+        return null
+    }
+
+    inner class XmlContentHandler : DefaultHandler() {
+        var result: Danmakus = Danmakus()
+
+        var item: BaseDanmaku? = null
+
+        var completed: Boolean = false
+
+        var index: Int = 0
+
+        @Throws(SAXException::class)
+        override fun startDocument() {
+        }
+
+        @Throws(SAXException::class)
+        override fun endDocument() {
+            completed = true
+        }
+
+        @Throws(SAXException::class)
+        override fun startElement(
+            uri: String?,
+            localName: String,
+            qName: String?,
+            attributes: Attributes
+        ) {
+            var tagName: String = (if (localName.length != 0) localName else qName)!!
+            tagName = tagName.lowercase(Locale.getDefault()).trim { it <= ' ' }
+            if (tagName == "d") {
+                // <d p="23.826000213623,1,25,16777215,1422201084,0,057075e9,757076900">我从未见过如此厚颜无耻之猴</d>
+                // 0:时间(弹幕出现时间)
+                // 1:类型(1从右至左滚动弹幕|6从左至右滚动弹幕|5顶端固定弹幕|4底端固定弹幕|7高级弹幕|8脚本弹幕)
+                // 2:字号
+                // 3:颜色
+                // 4:时间戳 ?
+                // 5:弹幕池id
+                // 6:用户hash
+                // 7:弹幕id
+                val pValue = attributes.getValue("p")
+                // parse p value to danmaku
+                val values: Array<String?> =
+                    pValue.split(",".toRegex()).dropLastWhile { it.isEmpty() }.toTypedArray()
+                if (values.size > 0) {
+                    val time = (values[0]!!.toFloat() * 1000).toLong() // 出现时间
+                    val type = values[1]!!.toInt() // 弹幕类型
+                    val textSize = values[2]!!.toFloat() // 字体大小
+                    val color =
+                        ((0x00000000ff000000L or values[3]!!.toLong()) and 0x00000000ffffffffL).toInt() // 颜色
+                    // int poolType = Integer.parseInt(values[5]); // 弹幕池类型（忽略
+                    item = mContext.mDanmakuFactory.createDanmaku(type, mContext)
+                    if (item != null) {
+                        item!!.setTime(time)
+                        item!!.textSize = textSize * (mDispDensity - 0.6f)
+                        item!!.textColor = color
+                        item!!.textShadowColor =
+                            if (color <= Color.BLACK) Color.WHITE else Color.BLACK
+                    }
+                }
+            }
+        }
+
+        @Throws(SAXException::class)
+        override fun endElement(uri: String?, localName: String, qName: String?) {
+            if (item != null && item!!.text != null) {
+                if (item!!.duration != null) {
+                    val tagName: String = (if (localName.length != 0) localName else qName)!!
+                    if (tagName.equals("d", ignoreCase = true)) {
+                        item!!.setTimer(mTimer)
+                        item!!.flags = mContext.mGlobalFlagValues
+                        val lock = result.obtainSynchronizer()
+                        synchronized(lock) {
+                            result.addItem(item)
+                        }
+                    }
+                }
+                item = null
+            }
+        }
+
+        override fun characters(ch: CharArray, start: Int, length: Int) {
+            if (item != null) {
+                DanmakuUtils.fillText(item, decodeXmlString(String(ch, start, length)))
+                item!!.index = index++
+
+                // initial specail danmaku data
+                val text = item!!.text.toString().trim { it <= ' ' }
+                if (item!!.getType() == BaseDanmaku.TYPE_SPECIAL && text.startsWith("[")
+                    && text.endsWith("]")
+                ) {
+                    //text = text.substring(1, text.length() - 1);
+                    var textArr: Array<String?>? = null //text.split(",", -1);
+                    try {
+                        val jsonArray = JSONArray(text)
+                        textArr = arrayOfNulls<String>(jsonArray.length())
+                        for (i in textArr.indices) {
+                            textArr[i] = jsonArray.getString(i)
+                        }
+                    } catch (e: JSONException) {
+                        e.printStackTrace()
+                    }
+
+                    if (textArr == null || textArr.size < 5 || TextUtils.isEmpty(textArr[4])) {
+                        item = null
+                        return
+                    }
+                    item!!.text = textArr[4]
+                    var beginX = textArr[0]!!.toFloat()
+                    var beginY = textArr[1]!!.toFloat()
+                    var endX = beginX
+                    var endY = beginY
+                    val alphaArr: Array<String?> =
+                        textArr[2]!!.split("-".toRegex()).dropLastWhile { it.isEmpty() }
+                            .toTypedArray()
+                    val beginAlpha = (AlphaValue.MAX * alphaArr[0]!!.toFloat()).toInt()
+                    var endAlpha = beginAlpha
+                    if (alphaArr.size > 1) {
+                        endAlpha = (AlphaValue.MAX * alphaArr[1]!!.toFloat()).toInt()
+                    }
+                    val alphaDuraion = (textArr[3]!!.toFloat() * 1000).toLong()
+                    var translationDuration = alphaDuraion
+                    var translationStartDelay: Long = 0
+                    var rotateY = 0f
+                    var rotateZ = 0f
+                    if (textArr.size >= 7) {
+                        rotateZ = textArr[5]!!.toFloat()
+                        rotateY = textArr[6]!!.toFloat()
+                    }
+                    if (textArr.size >= 11) {
+                        endX = textArr[7]!!.toFloat()
+                        endY = textArr[8]!!.toFloat()
+                        if ("" != textArr[9]) {
+                            translationDuration = textArr[9]!!.toInt().toLong()
+                        }
+                        if ("" != textArr[10]) {
+                            translationStartDelay = (textArr[10]!!.toFloat()).toLong()
+                        }
+                    }
+                    if (isPercentageNumber(beginX)) {
+                        beginX *= DanmakuFactory.BILI_PLAYER_WIDTH
+                    }
+                    if (isPercentageNumber(beginY)) {
+                        beginY *= DanmakuFactory.BILI_PLAYER_HEIGHT
+                    }
+                    if (isPercentageNumber(endX)) {
+                        endX *= DanmakuFactory.BILI_PLAYER_WIDTH
+                    }
+                    if (isPercentageNumber(endY)) {
+                        endY *= DanmakuFactory.BILI_PLAYER_HEIGHT
+                    }
+                    item!!.duration = Duration(alphaDuraion)
+                    item!!.rotationZ = rotateZ
+                    item!!.rotationY = rotateY
+                    mContext.mDanmakuFactory.fillTranslationData(
+                        item,
+                        beginX,
+                        beginY,
+                        endX,
+                        endY,
+                        translationDuration,
+                        translationStartDelay,
+                        mDispScaleX,
+                        mDispScaleY
+                    )
+                    mContext.mDanmakuFactory.fillAlphaData(item, beginAlpha, endAlpha, alphaDuraion)
+
+                    if (textArr.size >= 12) {
+                        // 是否有描边
+                        if (!TextUtils.isEmpty(textArr[11]) && TRUE_STRING == textArr[11]) {
+                            item!!.textShadowColor = Color.TRANSPARENT
+                        }
+                    }
+                    if (textArr.size >= 13) {
+                        //TODO 字体 textArr[12]
+                    }
+                    if (textArr.size >= 14) {
+                        //TODO 是否有动画缓冲(easing)
+                    }
+                    if (textArr.size >= 15) {
+                        // 路径数据
+                        if ("" != textArr[14]) {
+                            val motionPathString = textArr[14]!!.substring(1)
+                            val pointStrArray: Array<String?> =
+                                motionPathString.split("L".toRegex()).dropLastWhile { it.isEmpty() }
+                                    .toTypedArray()
+                            if (pointStrArray != null && pointStrArray.size > 0) {
+                                val points =
+                                    Array<FloatArray?>(pointStrArray.size) { FloatArray(2) }
+                                for (i in pointStrArray.indices) {
+                                    val pointArray: Array<String?> =
+                                        pointStrArray[i]!!.split(",".toRegex())
+                                            .dropLastWhile { it.isEmpty() }.toTypedArray()
+                                    points[i]!![0] = pointArray[0]!!.toFloat()
+                                    points[i]!![1] = pointArray[1]!!.toFloat()
+                                }
+                                DanmakuFactory.fillLinePathData(
+                                    item, points, mDispScaleX,
+                                    mDispScaleY
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        private fun decodeXmlString(title: String): String {
+            var title = title
+            if (title.contains("&amp;")) {
+                title = title.replace("&amp;", "&")
+            }
+            if (title.contains("&quot;")) {
+                title = title.replace("&quot;", "\"")
+            }
+            if (title.contains("&gt;")) {
+                title = title.replace("&gt;", ">")
+            }
+            if (title.contains("&lt;")) {
+                title = title.replace("&lt;", "<")
+            }
+            return title
+        }
+
+
+    }
+
+    private fun isPercentageNumber(number: Float): Boolean {
+        return number >= 0f && number <= 1f
+    }
+
+    override fun setDisplayer(disp: IDisplayer?): BaseDanmakuParser {
+        super.setDisplayer(disp)
+        mDispScaleX = mDispWidth / DanmakuFactory.BILI_PLAYER_WIDTH
+        mDispScaleY = mDispHeight / DanmakuFactory.BILI_PLAYER_HEIGHT
+        return this
+    }
+}

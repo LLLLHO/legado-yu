@@ -1,1 +1,195 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5hbmltYQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNhbnZhcwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYWludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3RGCmltcG9ydCBhbmRyb2lkLm9zLkxvb3BlcgppbXBvcnQgYW5kcm9pZC51dGlsLkF0dHJpYnV0ZVNldAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKCkBTdXBwcmVzcygidW51c2VkIiwgIk1lbWJlclZpc2liaWxpdHlDYW5CZVByaXZhdGUiKQpjbGFzcyBSZWZyZXNoUHJvZ3Jlc3NCYXIgQEp2bU92ZXJsb2FkcyBjb25zdHJ1Y3RvcigKICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICBhdHRyczogQXR0cmlidXRlU2V0PyA9IG51bGwKKSA6IFZpZXcoY29udGV4dCwgYXR0cnMpIHsKICAgIHByaXZhdGUgdmFyIGEgPSAxCiAgICBwcml2YXRlIHZhciBkdXJQcm9ncmVzcyA9IDAKICAgIHByaXZhdGUgdmFyIHNlY29uZER1clByb2dyZXNzID0gMAogICAgdmFyIG1heFByb2dyZXNzID0gMTAwCiAgICB2YXIgc2Vjb25kTWF4UHJvZ3Jlc3MgPSAxMDAKICAgIHZhciBiZ0NvbG9yID0gMHgwMDAwMDAwMAogICAgdmFyIHNlY29uZENvbG9yID0gLTB4M2UzZTNmCiAgICB2YXIgZm9udENvbG9yID0gLTB4YzljOWNhCiAgICB2YXIgc3BlZWQgPSAyCiAgICB2YXIgc2Vjb25kRmluYWxQcm9ncmVzcyA9IDAKICAgICAgICBwcml2YXRlIHNldAogICAgcHJpdmF0ZSB2YXIgcGFpbnQ6IFBhaW50ID0gUGFpbnQoKQogICAgcHJpdmF0ZSB2YWwgYmdSZWN0ID0gUmVjdCgpCiAgICBwcml2YXRlIHZhbCBzZWNvbmRSZWN0ID0gUmVjdCgpCiAgICBwcml2YXRlIHZhbCBmb250UmVjdEYgPSBSZWN0RigpCgogICAgdmFyIGlzQXV0b0xvYWRpbmc6IEJvb2xlYW4gPSBmYWxzZQogICAgICAgIHNldChsb2FkaW5nKSB7CiAgICAgICAgICAgIGZpZWxkID0gbG9hZGluZwogICAgICAgICAgICBpZiAoIWxvYWRpbmcpIHsKICAgICAgICAgICAgICAgIHNlY29uZER1clByb2dyZXNzID0gMAogICAgICAgICAgICAgICAgc2Vjb25kRmluYWxQcm9ncmVzcyA9IDAKICAgICAgICAgICAgfQogICAgICAgICAgICBtYXhQcm9ncmVzcyA9IDAKCiAgICAgICAgICAgIGludmFsaWRhdGUoKQogICAgICAgIH0KCiAgICBpbml0IHsKICAgICAgICBwYWludC5zdHlsZSA9IFBhaW50LlN0eWxlLkZJTEwKCiAgICAgICAgdmFsIGEgPSBjb250ZXh0Lm9idGFpblN0eWxlZEF0dHJpYnV0ZXMoYXR0cnMsIFIuc3R5bGVhYmxlLlJlZnJlc2hQcm9ncmVzc0JhcikKICAgICAgICBzcGVlZCA9IGEuZ2V0RGltZW5zaW9uUGl4ZWxTaXplKFIuc3R5bGVhYmxlLlJlZnJlc2hQcm9ncmVzc0Jhcl9zcGVlZCwgc3BlZWQpCiAgICAgICAgbWF4UHJvZ3Jlc3MgPSBhLmdldEludChSLnN0eWxlYWJsZS5SZWZyZXNoUHJvZ3Jlc3NCYXJfbWF4X3Byb2dyZXNzLCBtYXhQcm9ncmVzcykKICAgICAgICBkdXJQcm9ncmVzcyA9IGEuZ2V0SW50KFIuc3R5bGVhYmxlLlJlZnJlc2hQcm9ncmVzc0Jhcl9kdXJfcHJvZ3Jlc3MsIGR1clByb2dyZXNzKQogICAgICAgIHNlY29uZER1clByb2dyZXNzID0gYS5nZXREaW1lbnNpb25QaXhlbFNpemUoCiAgICAgICAgICAgIFIuc3R5bGVhYmxlLlJlZnJlc2hQcm9ncmVzc0Jhcl9zZWNvbmRfZHVyX3Byb2dyZXNzLAogICAgICAgICAgICBzZWNvbmREdXJQcm9ncmVzcwogICAgICAgICkKICAgICAgICBzZWNvbmRGaW5hbFByb2dyZXNzID0gc2Vjb25kRHVyUHJvZ3Jlc3MKICAgICAgICBzZWNvbmRNYXhQcm9ncmVzcyA9IGEuZ2V0RGltZW5zaW9uUGl4ZWxTaXplKAogICAgICAgICAgICBSLnN0eWxlYWJsZS5SZWZyZXNoUHJvZ3Jlc3NCYXJfc2Vjb25kX21heF9wcm9ncmVzcywKICAgICAgICAgICAgc2Vjb25kTWF4UHJvZ3Jlc3MKICAgICAgICApCiAgICAgICAgYmdDb2xvciA9IGEuZ2V0Q29sb3IoUi5zdHlsZWFibGUuUmVmcmVzaFByb2dyZXNzQmFyX2JnX2NvbG9yLCBiZ0NvbG9yKQogICAgICAgIHNlY29uZENvbG9yID0gYS5nZXRDb2xvcihSLnN0eWxlYWJsZS5SZWZyZXNoUHJvZ3Jlc3NCYXJfc2Vjb25kX2NvbG9yLCBzZWNvbmRDb2xvcikKICAgICAgICBmb250Q29sb3IgPSBhLmdldENvbG9yKFIuc3R5bGVhYmxlLlJlZnJlc2hQcm9ncmVzc0Jhcl9mb250X2NvbG9yLCBmb250Q29sb3IpCiAgICAgICAgYS5yZWN5Y2xlKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EcmF3KGNhbnZhczogQ2FudmFzKSB7CiAgICAgICAgc3VwZXIub25EcmF3KGNhbnZhcykKCiAgICAgICAgcGFpbnQuY29sb3IgPSBiZ0NvbG9yCiAgICAgICAgYmdSZWN0LnNldCgwLCAwLCBtZWFzdXJlZFdpZHRoLCBtZWFzdXJlZEhlaWdodCkKICAgICAgICBjYW52YXMuZHJhd1JlY3QoYmdSZWN0LCBwYWludCkKCiAgICAgICAgaWYgKHNlY29uZER1clByb2dyZXNzID4gMCAmJiBzZWNvbmRNYXhQcm9ncmVzcyA+IDApIHsKICAgICAgICAgICAgdmFyIHNlY29uZER1ciA9IHNlY29uZER1clByb2dyZXNzCiAgICAgICAgICAgIGlmIChzZWNvbmREdXIgPiBzZWNvbmRNYXhQcm9ncmVzcykgewogICAgICAgICAgICAgICAgc2Vjb25kRHVyID0gc2Vjb25kTWF4UHJvZ3Jlc3MKICAgICAgICAgICAgfQogICAgICAgICAgICBwYWludC5jb2xvciA9IHNlY29uZENvbG9yCiAgICAgICAgICAgIHZhbCB0ZW1wVyA9CiAgICAgICAgICAgICAgICAobWVhc3VyZWRXaWR0aC50b0Zsb2F0KCkgKiAxLjBmICogKHNlY29uZER1ciAqIDEuMGYgLyBzZWNvbmRNYXhQcm9ncmVzcykpLnRvSW50KCkKICAgICAgICAgICAgc2Vjb25kUmVjdC5zZXQoCiAgICAgICAgICAgICAgICBtZWFzdXJlZFdpZHRoIC8gMiAtIHRlbXBXIC8gMiwKICAgICAgICAgICAgICAgIDAsCiAgICAgICAgICAgICAgICBtZWFzdXJlZFdpZHRoIC8gMiArIHRlbXBXIC8gMiwKICAgICAgICAgICAgICAgIG1lYXN1cmVkSGVpZ2h0CiAgICAgICAgICAgICkKICAgICAgICAgICAgY2FudmFzLmRyYXdSZWN0KHNlY29uZFJlY3QsIHBhaW50KQogICAgICAgIH0KCiAgICAgICAgaWYgKGR1clByb2dyZXNzID4gMCAmJiBtYXhQcm9ncmVzcyA+IDApIHsKICAgICAgICAgICAgcGFpbnQuY29sb3IgPSBmb250Q29sb3IKICAgICAgICAgICAgZm9udFJlY3RGLnNldCgKICAgICAgICAgICAgICAgIDBmLAogICAgICAgICAgICAgICAgMGYsCiAgICAgICAgICAgICAgICBtZWFzdXJlZFdpZHRoLnRvRmxvYXQoKSAqIDEuMGYgKiAoZHVyUHJvZ3Jlc3MgKiAxLjBmIC8gbWF4UHJvZ3Jlc3MpLAogICAgICAgICAgICAgICAgbWVhc3VyZWRIZWlnaHQudG9GbG9hdCgpCiAgICAgICAgICAgICkKICAgICAgICAgICAgY2FudmFzLmRyYXdSZWN0KGZvbnRSZWN0RiwgcGFpbnQpCiAgICAgICAgfQoKICAgICAgICBpZiAodGhpcy5pc0F1dG9Mb2FkaW5nKSB7CiAgICAgICAgICAgIGlmIChzZWNvbmREdXJQcm9ncmVzcyA+PSBzZWNvbmRNYXhQcm9ncmVzcykgewogICAgICAgICAgICAgICAgYSA9IC0xCiAgICAgICAgICAgIH0gZWxzZSBpZiAoc2Vjb25kRHVyUHJvZ3Jlc3MgPD0gMCkgewogICAgICAgICAgICAgICAgYSA9IDEKICAgICAgICAgICAgfQogICAgICAgICAgICBzZWNvbmREdXJQcm9ncmVzcyArPSBhICogc3BlZWQKICAgICAgICAgICAgaWYgKHNlY29uZER1clByb2dyZXNzIDwgMCkKICAgICAgICAgICAgICAgIHNlY29uZER1clByb2dyZXNzID0gMAogICAgICAgICAgICBlbHNlIGlmIChzZWNvbmREdXJQcm9ncmVzcyA+IHNlY29uZE1heFByb2dyZXNzKQogICAgICAgICAgICAgICAgc2Vjb25kRHVyUHJvZ3Jlc3MgPSBzZWNvbmRNYXhQcm9ncmVzcwogICAgICAgICAgICBzZWNvbmRGaW5hbFByb2dyZXNzID0gc2Vjb25kRHVyUHJvZ3Jlc3MKICAgICAgICAgICAgaW52YWxpZGF0ZSgpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgaWYgKHNlY29uZER1clByb2dyZXNzICE9IHNlY29uZEZpbmFsUHJvZ3Jlc3MpIHsKICAgICAgICAgICAgICAgIGlmIChzZWNvbmREdXJQcm9ncmVzcyA+IHNlY29uZEZpbmFsUHJvZ3Jlc3MpIHsKICAgICAgICAgICAgICAgICAgICBzZWNvbmREdXJQcm9ncmVzcyAtPSBzcGVlZAogICAgICAgICAgICAgICAgICAgIGlmIChzZWNvbmREdXJQcm9ncmVzcyA8IHNlY29uZEZpbmFsUHJvZ3Jlc3MpIHsKICAgICAgICAgICAgICAgICAgICAgICAgc2Vjb25kRHVyUHJvZ3Jlc3MgPSBzZWNvbmRGaW5hbFByb2dyZXNzCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBzZWNvbmREdXJQcm9ncmVzcyArPSBzcGVlZAogICAgICAgICAgICAgICAgICAgIGlmIChzZWNvbmREdXJQcm9ncmVzcyA+IHNlY29uZEZpbmFsUHJvZ3Jlc3MpIHsKICAgICAgICAgICAgICAgICAgICAgICAgc2Vjb25kRHVyUHJvZ3Jlc3MgPSBzZWNvbmRGaW5hbFByb2dyZXNzCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdGhpcy5pbnZhbGlkYXRlKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZ2V0RHVyUHJvZ3Jlc3MoKTogSW50IHsKICAgICAgICByZXR1cm4gZHVyUHJvZ3Jlc3MKICAgIH0KCiAgICBmdW4gc2V0RHVyUHJvZ3Jlc3MoZHVyUHJvZ3Jlc3M6IEludCkgewogICAgICAgIHZhciBkdXJQcm9ncmVzczEgPSBkdXJQcm9ncmVzcwogICAgICAgIGlmIChkdXJQcm9ncmVzczEgPCAwKSB7CiAgICAgICAgICAgIGR1clByb2dyZXNzMSA9IDAKICAgICAgICB9CiAgICAgICAgaWYgKGR1clByb2dyZXNzMSA+IG1heFByb2dyZXNzKSB7CiAgICAgICAgICAgIGR1clByb2dyZXNzMSA9IG1heFByb2dyZXNzCiAgICAgICAgfQogICAgICAgIHRoaXMuZHVyUHJvZ3Jlc3MgPSBkdXJQcm9ncmVzczEKICAgICAgICBpZiAoTG9vcGVyLm15TG9vcGVyKCkgPT0gTG9vcGVyLmdldE1haW5Mb29wZXIoKSkgewogICAgICAgICAgICB0aGlzLmludmFsaWRhdGUoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRoaXMucG9zdEludmFsaWRhdGUoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZ2V0U2Vjb25kRHVyUHJvZ3Jlc3MoKTogSW50IHsKICAgICAgICByZXR1cm4gc2Vjb25kRHVyUHJvZ3Jlc3MKICAgIH0KCiAgICBmdW4gc2V0U2Vjb25kRHVyUHJvZ3Jlc3Moc2Vjb25kRHVyOiBJbnQpIHsKICAgICAgICB0aGlzLnNlY29uZER1clByb2dyZXNzID0gc2Vjb25kRHVyCiAgICAgICAgdGhpcy5zZWNvbmRGaW5hbFByb2dyZXNzID0gc2Vjb25kRHVyUHJvZ3Jlc3MKICAgICAgICBpZiAoTG9vcGVyLm15TG9vcGVyKCkgPT0gTG9vcGVyLmdldE1haW5Mb29wZXIoKSkgewogICAgICAgICAgICB0aGlzLmludmFsaWRhdGUoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRoaXMucG9zdEludmFsaWRhdGUoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2V0U2Vjb25kRHVyUHJvZ3Jlc3NXaXRoQW5pbShzZWNvbmREdXI6IEludCkgewogICAgICAgIHZhciBzZWNvbmREdXIxID0gc2Vjb25kRHVyCiAgICAgICAgaWYgKHNlY29uZER1cjEgPCAwKSB7CiAgICAgICAgICAgIHNlY29uZER1cjEgPSAwCiAgICAgICAgfQogICAgICAgIGlmIChzZWNvbmREdXIxID4gc2Vjb25kTWF4UHJvZ3Jlc3MpIHsKICAgICAgICAgICAgc2Vjb25kRHVyMSA9IHNlY29uZE1heFByb2dyZXNzCiAgICAgICAgfQogICAgICAgIHRoaXMuc2Vjb25kRmluYWxQcm9ncmVzcyA9IHNlY29uZER1cjEKICAgICAgICBpZiAoTG9vcGVyLm15TG9vcGVyKCkgPT0gTG9vcGVyLmdldE1haW5Mb29wZXIoKSkgewogICAgICAgICAgICB0aGlzLmludmFsaWRhdGUoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRoaXMucG9zdEludmFsaWRhdGUoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gY2xlYW4oKSB7CiAgICAgICAgZHVyUHJvZ3Jlc3MgPSAwCiAgICAgICAgc2Vjb25kRHVyUHJvZ3Jlc3MgPSAwCiAgICAgICAgc2Vjb25kRmluYWxQcm9ncmVzcyA9IDAKICAgICAgICBpZiAoTG9vcGVyLm15TG9vcGVyKCkgPT0gTG9vcGVyLmdldE1haW5Mb29wZXIoKSkgewogICAgICAgICAgICB0aGlzLmludmFsaWRhdGUoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRoaXMucG9zdEludmFsaWRhdGUoKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.ui.widget.anima
+
+import android.content.Context
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.graphics.Rect
+import android.graphics.RectF
+import android.os.Looper
+import android.util.AttributeSet
+import android.view.View
+
+import io.legado.app.R
+
+@Suppress("unused", "MemberVisibilityCanBePrivate")
+class RefreshProgressBar @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : View(context, attrs) {
+    private var a = 1
+    private var durProgress = 0
+    private var secondDurProgress = 0
+    var maxProgress = 100
+    var secondMaxProgress = 100
+    var bgColor = 0x00000000
+    var secondColor = -0x3e3e3f
+    var fontColor = -0xc9c9ca
+    var speed = 2
+    var secondFinalProgress = 0
+        private set
+    private var paint: Paint = Paint()
+    private val bgRect = Rect()
+    private val secondRect = Rect()
+    private val fontRectF = RectF()
+
+    var isAutoLoading: Boolean = false
+        set(loading) {
+            field = loading
+            if (!loading) {
+                secondDurProgress = 0
+                secondFinalProgress = 0
+            }
+            maxProgress = 0
+
+            invalidate()
+        }
+
+    init {
+        paint.style = Paint.Style.FILL
+
+        val a = context.obtainStyledAttributes(attrs, R.styleable.RefreshProgressBar)
+        speed = a.getDimensionPixelSize(R.styleable.RefreshProgressBar_speed, speed)
+        maxProgress = a.getInt(R.styleable.RefreshProgressBar_max_progress, maxProgress)
+        durProgress = a.getInt(R.styleable.RefreshProgressBar_dur_progress, durProgress)
+        secondDurProgress = a.getDimensionPixelSize(
+            R.styleable.RefreshProgressBar_second_dur_progress,
+            secondDurProgress
+        )
+        secondFinalProgress = secondDurProgress
+        secondMaxProgress = a.getDimensionPixelSize(
+            R.styleable.RefreshProgressBar_second_max_progress,
+            secondMaxProgress
+        )
+        bgColor = a.getColor(R.styleable.RefreshProgressBar_bg_color, bgColor)
+        secondColor = a.getColor(R.styleable.RefreshProgressBar_second_color, secondColor)
+        fontColor = a.getColor(R.styleable.RefreshProgressBar_font_color, fontColor)
+        a.recycle()
+    }
+
+    override fun onDraw(canvas: Canvas) {
+        super.onDraw(canvas)
+
+        paint.color = bgColor
+        bgRect.set(0, 0, measuredWidth, measuredHeight)
+        canvas.drawRect(bgRect, paint)
+
+        if (secondDurProgress > 0 && secondMaxProgress > 0) {
+            var secondDur = secondDurProgress
+            if (secondDur > secondMaxProgress) {
+                secondDur = secondMaxProgress
+            }
+            paint.color = secondColor
+            val tempW =
+                (measuredWidth.toFloat() * 1.0f * (secondDur * 1.0f / secondMaxProgress)).toInt()
+            secondRect.set(
+                measuredWidth / 2 - tempW / 2,
+                0,
+                measuredWidth / 2 + tempW / 2,
+                measuredHeight
+            )
+            canvas.drawRect(secondRect, paint)
+        }
+
+        if (durProgress > 0 && maxProgress > 0) {
+            paint.color = fontColor
+            fontRectF.set(
+                0f,
+                0f,
+                measuredWidth.toFloat() * 1.0f * (durProgress * 1.0f / maxProgress),
+                measuredHeight.toFloat()
+            )
+            canvas.drawRect(fontRectF, paint)
+        }
+
+        if (this.isAutoLoading) {
+            if (secondDurProgress >= secondMaxProgress) {
+                a = -1
+            } else if (secondDurProgress <= 0) {
+                a = 1
+            }
+            secondDurProgress += a * speed
+            if (secondDurProgress < 0)
+                secondDurProgress = 0
+            else if (secondDurProgress > secondMaxProgress)
+                secondDurProgress = secondMaxProgress
+            secondFinalProgress = secondDurProgress
+            invalidate()
+        } else {
+            if (secondDurProgress != secondFinalProgress) {
+                if (secondDurProgress > secondFinalProgress) {
+                    secondDurProgress -= speed
+                    if (secondDurProgress < secondFinalProgress) {
+                        secondDurProgress = secondFinalProgress
+                    }
+                } else {
+                    secondDurProgress += speed
+                    if (secondDurProgress > secondFinalProgress) {
+                        secondDurProgress = secondFinalProgress
+                    }
+                }
+                this.invalidate()
+            }
+        }
+    }
+
+    fun getDurProgress(): Int {
+        return durProgress
+    }
+
+    fun setDurProgress(durProgress: Int) {
+        var durProgress1 = durProgress
+        if (durProgress1 < 0) {
+            durProgress1 = 0
+        }
+        if (durProgress1 > maxProgress) {
+            durProgress1 = maxProgress
+        }
+        this.durProgress = durProgress1
+        if (Looper.myLooper() == Looper.getMainLooper()) {
+            this.invalidate()
+        } else {
+            this.postInvalidate()
+        }
+    }
+
+    fun getSecondDurProgress(): Int {
+        return secondDurProgress
+    }
+
+    fun setSecondDurProgress(secondDur: Int) {
+        this.secondDurProgress = secondDur
+        this.secondFinalProgress = secondDurProgress
+        if (Looper.myLooper() == Looper.getMainLooper()) {
+            this.invalidate()
+        } else {
+            this.postInvalidate()
+        }
+    }
+
+    fun setSecondDurProgressWithAnim(secondDur: Int) {
+        var secondDur1 = secondDur
+        if (secondDur1 < 0) {
+            secondDur1 = 0
+        }
+        if (secondDur1 > secondMaxProgress) {
+            secondDur1 = secondMaxProgress
+        }
+        this.secondFinalProgress = secondDur1
+        if (Looper.myLooper() == Looper.getMainLooper()) {
+            this.invalidate()
+        } else {
+            this.postInvalidate()
+        }
+    }
+
+    fun clean() {
+        durProgress = 0
+        secondDurProgress = 0
+        secondFinalProgress = 0
+        if (Looper.myLooper() == Looper.getMainLooper()) {
+            this.invalidate()
+        } else {
+            this.postInvalidate()
+        }
+    }
+}

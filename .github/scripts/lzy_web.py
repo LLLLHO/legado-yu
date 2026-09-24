@@ -1,1 +1,98 @@
-aW1wb3J0IHJlcXVlc3RzLCBvcywgZGF0ZXRpbWUsIHN5cwoKIyBDb29raWUg5LitIHBocGRpc2tfaW5mbyDnmoTlgLwKY29va2llX3BocGRpc2tfaW5mbyA9IG9zLmVudmlyb24uZ2V0KCdwaHBkaXNrX2luZm8nKQojIENvb2tpZSDkuK0geWxvZ2luIOeahOWAvApjb29raWVfeWxvZ2luID0gb3MuZW52aXJvbi5nZXQoJ3lsb2dpbicpCgojIOivt+axguWktApoZWFkZXJzID0gewogICAgJ1VzZXItQWdlbnQnOiAnTW96aWxsYS81LjAgKFdpbmRvd3MgTlQgMTAuMDsgV2luNjQ7IHg2NCkgQXBwbGVXZWJLaXQvNTM3LjM2IChLSFRNTCwgbGlrZSBHZWNrbykgQ2hyb21lLzg5LjAuNDM4OS43MiBTYWZhcmkvNTM3LjM2IEVkZy84OS4wLjc3NC40NScsCiAgICAnQWNjZXB0LUxhbmd1YWdlJzogJ3poLUNOLHpoO3E9MC45JywKICAgICdSZWZlcmVyJzogJ2h0dHBzOi8vcGMud29vem9vby5jb20vYWNjb3VudC5waHA/YWN0aW9uPWxvZ2luJwp9CgojIOWwj+mlvOW5sgpjb29raWUgPSB7CiAgICAneWxvZ2luJzogY29va2llX3lsb2dpbiwKICAgICdwaHBkaXNrX2luZm8nOiBjb29raWVfcGhwZGlza19pbmZvCn0KCgojIOaXpeW/l+aJk+WNsApkZWYgbG9nKG1zZyk6CiAgICB1dGNfdGltZSA9IGRhdGV0aW1lLmRhdGV0aW1lLnV0Y25vdygpCiAgICBjaGluYV90aW1lID0gdXRjX3RpbWUgKyBkYXRldGltZS50aW1lZGVsdGEoaG91cnM9OCkKICAgIHByaW50KGYiW3tjaGluYV90aW1lLnN0cmZ0aW1lKCclWS4lbS4lZCAlSDolTTolUycpfV0ge21zZ30iKQoKCiMg5qOA5p+l5piv5ZCm5bey55m75b2VCmRlZiBsb2dpbl9ieV9jb29raWUoKToKICAgIHVybF9hY2NvdW50ID0gImh0dHBzOi8vcGMud29vem9vby5jb20vYWNjb3VudC5waHAiCiAgICBpZiBjb29raWVbJ3BocGRpc2tfaW5mbyddIGlzIE5vbmU6CiAgICAgICAgbG9nKCdFUlJPUjog6K+35oyH5a6aIENvb2tpZSDkuK0gcGhwZGlza19pbmZvIOeahOWAvO+8gScpCiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICBpZiBjb29raWVbJ3lsb2dpbiddIGlzIE5vbmU6CiAgICAgICAgbG9nKCdFUlJPUjog6K+35oyH5a6aIENvb2tpZSDkuK0geWxvZ2luIOeahOWAvO+8gScpCiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICByZXMgPSByZXF1ZXN0cy5nZXQodXJsX2FjY291bnQsIGhlYWRlcnM9aGVhZGVycywgY29va2llcz1jb29raWUsIHZlcmlmeT1UcnVlKQogICAgaWYgJ+e9keebmOeUqOaIt+eZu+W9lScgaW4gcmVzLnRleHQ6CiAgICAgICAgbG9nKCdFUlJPUjog55m75b2V5aSx6LSlLOivt+abtOaWsENvb2tpZScpCiAgICAgICAgcmV0dXJuIEZhbHNlCiAgICBlbHNlOgogICAgICAgIGxvZygn55m75b2V5oiQ5YqfJykKICAgICAgICByZXR1cm4gVHJ1ZQoKCiMg5LiK5Lyg5paH5Lu2CmRlZiB1cGxvYWRfZmlsZShmaWxlX2RpciwgZm9sZGVyX2lkKToKICAgIGZpbGVfbmFtZSA9IG9zLnBhdGguYmFzZW5hbWUoZmlsZV9kaXIpCiAgICB1cmxfdXBsb2FkID0gImh0dHBzOi8vdXAud29vem9vby5jb20vZmlsZXVwLnBocCIKICAgIGhlYWRlcnNbJ1JlZmVyZXInXSA9IGYnaHR0cHM6Ly91cC53b296b29vLmNvbS9teWRpc2sucGhwP2l0ZW09ZmlsZXMmYWN0aW9uPWluZGV4JnU9e2Nvb2tpZV95bG9naW59JwogICAgcG9zdF9kYXRhID0gewogICAgICAgICJ0YXNrIjogIjEiLAogICAgICAgICJmb2xkZXJfaWQiOiBmb2xkZXJfaWQsCiAgICAgICAgImlkIjogIldVX0ZJTEVfMCIsCiAgICAgICAgIm5hbWUiOiBmaWxlX25hbWUsCiAgICB9CiAgICBmaWxlcyA9IHsndXBsb2FkX2ZpbGUnOiAoZmlsZV9uYW1lLCBvcGVuKGZpbGVfZGlyLCAicmIiKSwgJ2FwcGxpY2F0aW9uL29jdGV0LXN0cmVhbScpfQogICAgcmVzID0gcmVxdWVzdHMucG9zdCh1cmxfdXBsb2FkLCBkYXRhPXBvc3RfZGF0YSwgZmlsZXM9ZmlsZXMsIGhlYWRlcnM9aGVhZGVycywgY29va2llcz1jb29raWUsIHRpbWVvdXQ9MTIwKS5qc29uKCkKICAgIGxvZyhmIntmaWxlX2Rpcn0gLT4ge3Jlc1snaW5mbyddfSIpCiAgICByZXR1cm4gcmVzWyd6dCddID09IDEKCgojIOS4iuS8oOaWh+S7tuWkueWGheeahOaWh+S7tgpkZWYgdXBsb2FkX2ZvbGRlcihmb2xkZXJfZGlyLCBmb2xkZXJfaWQpOgogICAgZmlsZV9saXN0ID0gc29ydGVkKG9zLmxpc3RkaXIoZm9sZGVyX2RpciksIHJldmVyc2U9VHJ1ZSkKICAgIGZvciBmaWxlIGluIGZpbGVfbGlzdDoKICAgICAgICBwYXRoID0gb3MucGF0aC5qb2luKGZvbGRlcl9kaXIsIGZpbGUpCiAgICAgICAgaWYgb3MucGF0aC5pc2ZpbGUocGF0aCk6CiAgICAgICAgICAgIHVwbG9hZF9maWxlKHBhdGgsIGZvbGRlcl9pZCkKICAgICAgICBlbHNlOgogICAgICAgICAgICB1cGxvYWRfZm9sZGVyKHBhdGgsIGZvbGRlcl9pZCkKCgojIOS4iuS8oApkZWYgdXBsb2FkKGRpciwgZm9sZGVyX2lkKToKICAgIGlmIGRpciBpcyBOb25lOgogICAgICAgIGxvZygnRVJST1I6IOivt+aMh+WumuS4iuS8oOeahOaWh+S7tui3r+W+hCcpCiAgICAgICAgcmV0dXJuCiAgICBpZiBmb2xkZXJfaWQgaXMgTm9uZToKICAgICAgICBsb2coJ0VSUk9SOiDor7fmjIflrprok53lpY/kupHnmoTmlofku7blpLlpZCcpCiAgICAgICAgcmV0dXJuCiAgICBpZiBvcy5wYXRoLmlzZmlsZShkaXIpOgogICAgICAgIHVwbG9hZF9maWxlKGRpciwgc3RyKGZvbGRlcl9pZCkpCiAgICBlbHNlOgogICAgICAgIHVwbG9hZF9mb2xkZXIoZGlyLCBzdHIoZm9sZGVyX2lkKSkKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgYXJndiA9IHN5cy5hcmd2WzE6XQogICAgaWYgbGVuKGFyZ3YpICE9IDI6CiAgICAgICAgbG9nKCdFUlJPUjog5Y+C5pWw6ZSZ6K+vLOivt+S7pei/meenjeagvOW8j+mHjeaWsOWwneivlVxucHl0aG9uIGx6eV93ZWIucHkg6ZyA5LiK5Lyg55qE6Lev5b6EIOiTneWlj+S6keaWh+S7tuWkuWlkJykKICAgICMg6ZyA5LiK5Lyg55qE6Lev5b6ECiAgICB1cGxvYWRfcGF0aCA9IGFyZ3ZbMF0KICAgICMg6JOd5aWP5LqR5paH5Lu25aS5aWQKICAgIGx6eV9mb2xkZXJfaWQgPSBhcmd2WzFdCiAgICBpZiBsb2dpbl9ieV9jb29raWUoKToKICAgICAgICB1cGxvYWQodXBsb2FkX3BhdGgsIGx6eV9mb2xkZXJfaWQpCg==
+import requests, os, datetime, sys
+
+# Cookie 中 phpdisk_info 的值
+cookie_phpdisk_info = os.environ.get('phpdisk_info')
+# Cookie 中 ylogin 的值
+cookie_ylogin = os.environ.get('ylogin')
+
+# 请求头
+headers = {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/89.0.4389.72 Safari/537.36 Edg/89.0.774.45',
+    'Accept-Language': 'zh-CN,zh;q=0.9',
+    'Referer': 'https://pc.woozooo.com/account.php?action=login'
+}
+
+# 小饼干
+cookie = {
+    'ylogin': cookie_ylogin,
+    'phpdisk_info': cookie_phpdisk_info
+}
+
+
+# 日志打印
+def log(msg):
+    utc_time = datetime.datetime.utcnow()
+    china_time = utc_time + datetime.timedelta(hours=8)
+    print(f"[{china_time.strftime('%Y.%m.%d %H:%M:%S')}] {msg}")
+
+
+# 检查是否已登录
+def login_by_cookie():
+    url_account = "https://pc.woozooo.com/account.php"
+    if cookie['phpdisk_info'] is None:
+        log('ERROR: 请指定 Cookie 中 phpdisk_info 的值！')
+        return False
+    if cookie['ylogin'] is None:
+        log('ERROR: 请指定 Cookie 中 ylogin 的值！')
+        return False
+    res = requests.get(url_account, headers=headers, cookies=cookie, verify=True)
+    if '网盘用户登录' in res.text:
+        log('ERROR: 登录失败,请更新Cookie')
+        return False
+    else:
+        log('登录成功')
+        return True
+
+
+# 上传文件
+def upload_file(file_dir, folder_id):
+    file_name = os.path.basename(file_dir)
+    url_upload = "https://up.woozooo.com/fileup.php"
+    headers['Referer'] = f'https://up.woozooo.com/mydisk.php?item=files&action=index&u={cookie_ylogin}'
+    post_data = {
+        "task": "1",
+        "folder_id": folder_id,
+        "id": "WU_FILE_0",
+        "name": file_name,
+    }
+    files = {'upload_file': (file_name, open(file_dir, "rb"), 'application/octet-stream')}
+    res = requests.post(url_upload, data=post_data, files=files, headers=headers, cookies=cookie, timeout=120).json()
+    log(f"{file_dir} -> {res['info']}")
+    return res['zt'] == 1
+
+
+# 上传文件夹内的文件
+def upload_folder(folder_dir, folder_id):
+    file_list = sorted(os.listdir(folder_dir), reverse=True)
+    for file in file_list:
+        path = os.path.join(folder_dir, file)
+        if os.path.isfile(path):
+            upload_file(path, folder_id)
+        else:
+            upload_folder(path, folder_id)
+
+
+# 上传
+def upload(dir, folder_id):
+    if dir is None:
+        log('ERROR: 请指定上传的文件路径')
+        return
+    if folder_id is None:
+        log('ERROR: 请指定蓝奏云的文件夹id')
+        return
+    if os.path.isfile(dir):
+        upload_file(dir, str(folder_id))
+    else:
+        upload_folder(dir, str(folder_id))
+
+
+if __name__ == '__main__':
+    argv = sys.argv[1:]
+    if len(argv) != 2:
+        log('ERROR: 参数错误,请以这种格式重新尝试\npython lzy_web.py 需上传的路径 蓝奏云文件夹id')
+    # 需上传的路径
+    upload_path = argv[0]
+    # 蓝奏云文件夹id
+    lzy_folder_id = argv[1]
+    if login_by_cookie():
+        upload(upload_path, lzy_folder_id)

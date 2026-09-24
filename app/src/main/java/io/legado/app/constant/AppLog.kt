@@ -1,1 +1,63 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmNvbnN0YW50CgppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTG9nVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKCm9iamVjdCBBcHBMb2cgewoKICAgIHByaXZhdGUgdmFsIG1Mb2dzID0gYXJyYXlMaXN0T2Y8VHJpcGxlPExvbmcsIFN0cmluZywgVGhyb3dhYmxlPz4+KCkKCiAgICB2YWwgbG9ncyBnZXQoKSA9IG1Mb2dzLnRvTGlzdCgpCgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIHB1dChtZXNzYWdlOiBTdHJpbmc/LCB0aHJvd2FibGU6IFRocm93YWJsZT8gPSBudWxsLCB0b2FzdDogQm9vbGVhbiA9IGZhbHNlKSB7CiAgICAgICAgbWVzc2FnZSA/OiByZXR1cm4KICAgICAgICBpZiAodG9hc3QpIHsKICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaShtZXNzYWdlKQogICAgICAgIH0KICAgICAgICBpZiAobUxvZ3Muc2l6ZSA+IDEwMCkgewogICAgICAgICAgICBtTG9ncy5yZW1vdmVMYXN0T3JOdWxsKCkKICAgICAgICB9CiAgICAgICAgaWYgKHRocm93YWJsZSA9PSBudWxsKSB7CiAgICAgICAgICAgIExvZ1V0aWxzLmQoIkFwcExvZyIsIG1lc3NhZ2UpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgTG9nVXRpbHMuZCgiQXBwTG9nIiwgIiRtZXNzYWdlXG4ke3Rocm93YWJsZS5zdGFja1RyYWNlVG9TdHJpbmcoKX0iKQogICAgICAgIH0KICAgICAgICBtTG9ncy5hZGQoMCwgVHJpcGxlKFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLCBtZXNzYWdlLCB0aHJvd2FibGUpKQogICAgICAgIGlmIChBcHBDb25maWcucmVjb3JkTG9nKSB7CiAgICAgICAgICAgIHZhbCBzdGFja1RyYWNlID0gVGhyZWFkLmN1cnJlbnRUaHJlYWQoKS5zdGFja1RyYWNlCiAgICAgICAgICAgIExvZy5lKHN0YWNrVHJhY2VbM10uY2xhc3NOYW1lLCBtZXNzYWdlLCB0aHJvd2FibGUpCiAgICAgICAgfQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBwdXROb3RTYXZlKG1lc3NhZ2U6IFN0cmluZz8sIHRocm93YWJsZTogVGhyb3dhYmxlPyA9IG51bGwsIHRvYXN0OiBCb29sZWFuID0gZmFsc2UpIHsKICAgICAgICBtZXNzYWdlID86IHJldHVybgogICAgICAgIGlmICh0b2FzdCkgewogICAgICAgICAgICBhcHBDdHgudG9hc3RPblVpKG1lc3NhZ2UpCiAgICAgICAgfQogICAgICAgIGlmIChtTG9ncy5zaXplID4gMTAwKSB7CiAgICAgICAgICAgIG1Mb2dzLnJlbW92ZUxhc3RPck51bGwoKQogICAgICAgIH0KICAgICAgICBtTG9ncy5hZGQoMCwgVHJpcGxlKFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLCBtZXNzYWdlLCB0aHJvd2FibGUpKQogICAgICAgIGlmIChBcHBDb25maWcucmVjb3JkTG9nKSB7CiAgICAgICAgICAgIHZhbCBzdGFja1RyYWNlID0gVGhyZWFkLmN1cnJlbnRUaHJlYWQoKS5zdGFja1RyYWNlCiAgICAgICAgICAgIExvZy5lKHN0YWNrVHJhY2VbM10uY2xhc3NOYW1lLCBtZXNzYWdlLCB0aHJvd2FibGUpCiAgICAgICAgfQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBjbGVhcigpIHsKICAgICAgICBtTG9ncy5jbGVhcigpCiAgICB9CgogICAgZnVuIHB1dERlYnVnKG1lc3NhZ2U6IFN0cmluZz8sIHRocm93YWJsZTogVGhyb3dhYmxlPyA9IG51bGwpIHsKICAgICAgICBpZiAoQXBwQ29uZmlnLnJlY29yZExvZykgewogICAgICAgICAgICBwdXQobWVzc2FnZSwgdGhyb3dhYmxlKQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.constant
+
+import android.util.Log
+import io.legado.app.help.config.AppConfig
+import io.legado.app.utils.LogUtils
+import io.legado.app.utils.toastOnUi
+import splitties.init.appCtx
+
+object AppLog {
+
+    private val mLogs = arrayListOf<Triple<Long, String, Throwable?>>()
+
+    val logs get() = mLogs.toList()
+
+    @Synchronized
+    fun put(message: String?, throwable: Throwable? = null, toast: Boolean = false) {
+        message ?: return
+        if (toast) {
+            appCtx.toastOnUi(message)
+        }
+        if (mLogs.size > 100) {
+            mLogs.removeLastOrNull()
+        }
+        if (throwable == null) {
+            LogUtils.d("AppLog", message)
+        } else {
+            LogUtils.d("AppLog", "$message\n${throwable.stackTraceToString()}")
+        }
+        mLogs.add(0, Triple(System.currentTimeMillis(), message, throwable))
+        if (AppConfig.recordLog) {
+            val stackTrace = Thread.currentThread().stackTrace
+            Log.e(stackTrace[3].className, message, throwable)
+        }
+    }
+
+    @Synchronized
+    fun putNotSave(message: String?, throwable: Throwable? = null, toast: Boolean = false) {
+        message ?: return
+        if (toast) {
+            appCtx.toastOnUi(message)
+        }
+        if (mLogs.size > 100) {
+            mLogs.removeLastOrNull()
+        }
+        mLogs.add(0, Triple(System.currentTimeMillis(), message, throwable))
+        if (AppConfig.recordLog) {
+            val stackTrace = Thread.currentThread().stackTrace
+            Log.e(stackTrace[3].className, message, throwable)
+        }
+    }
+
+    @Synchronized
+    fun clear() {
+        mLogs.clear()
+    }
+
+    fun putDebug(message: String?, throwable: Throwable? = null) {
+        if (AppConfig.recordLog) {
+            put(message, throwable)
+        }
+    }
+
+}

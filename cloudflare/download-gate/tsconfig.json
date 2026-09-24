@@ -1,1 +1,12 @@
-ewogICJjb21waWxlck9wdGlvbnMiOiB7CiAgICAidGFyZ2V0IjogIkVTMjAyMiIsCiAgICAibW9kdWxlIjogIkVTMjAyMiIsCiAgICAibW9kdWxlUmVzb2x1dGlvbiI6ICJCdW5kbGVyIiwKICAgICJzdHJpY3QiOiB0cnVlLAogICAgInR5cGVzIjogWyJAY2xvdWRmbGFyZS93b3JrZXJzLXR5cGVzIl0sCiAgICAibm9FbWl0IjogdHJ1ZSwKICAgICJza2lwTGliQ2hlY2siOiB0cnVlCiAgfSwKICAiaW5jbHVkZSI6IFsic3JjLyoqLyoudHMiXQp9Cg==
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "types": ["@cloudflare/workers-types"],
+    "noEmit": true,
+    "skipLibCheck": true
+  },
+  "include": ["src/**/*.ts"]
+}

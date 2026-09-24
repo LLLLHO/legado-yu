@@ -1,1 +1,190 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFjdGl2aXR5CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3VsdC5jb250cmFjdC5BY3Rpdml0eVJlc3VsdENvbnRyYWN0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkNvbXBvc2VWaWV3CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLlZpZXdDb21wb3NpdGlvblN0cmF0ZWd5CmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUubGlmZWN5Y2xlU2NvcGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VBY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5BY3Rpdml0eVRoZW1lTWFuYWdlQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuRXB1YkxvYWRpbmdUZW1wbGF0ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5FcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29kZS5Db2RlRWRpdEFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmZpbGUuSGFuZGxlRmlsZUNvbnRyYWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkFwcE1hbmFnZW1lbnRNZW51QWN0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkNvbXBvc2VBY3Rpb25MaXN0RGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkNvbXBvc2VDb25maXJtRGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkxlZ2Fkb0NvbXBvc2VUaGVtZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pbnB1dFN0cmVhbQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zaG93RGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhcnRBY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlld2JpbmRpbmdkZWxlZ2F0ZS52aWV3QmluZGluZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKCmNsYXNzIEVwdWJMb2FkaW5nVGVtcGxhdGVNYW5hZ2VBY3Rpdml0eSA6IEJhc2VBY3Rpdml0eTxBY3Rpdml0eVRoZW1lTWFuYWdlQmluZGluZz4oKSB7CiAgICBvdmVycmlkZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhBY3Rpdml0eVRoZW1lTWFuYWdlQmluZGluZzo6aW5mbGF0ZSkKICAgIHByaXZhdGUgdmFsIHRlbXBsYXRlcyA9IG11dGFibGVTdGF0ZU9mKEVwdWJMb2FkaW5nVGVtcGxhdGUuYnVpbHRpbnMpCiAgICBwcml2YXRlIHZhbCBzZWxlY3RlZElkID0gbXV0YWJsZVN0YXRlT2YoRXB1YkxvYWRpbmdUZW1wbGF0ZS5kZWZhdWx0LmlkKQogICAgcHJpdmF0ZSB2YWwgcHJldmlld05pZ2h0ID0gbXV0YWJsZVN0YXRlT2YoQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSkKICAgIHByaXZhdGUgdmFyIGVkaXRpbmdJZDogU3RyaW5nPyA9IG51bGwKCiAgICBwcml2YXRlIHZhbCBlZGl0b3IgPSByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0KEFjdGl2aXR5UmVzdWx0Q29udHJhY3RzLlN0YXJ0QWN0aXZpdHlGb3JSZXN1bHQoKSkgeyByZXN1bHQgLT4KICAgICAgICBpZiAocmVzdWx0LnJlc3VsdENvZGUgIT0gQWN0aXZpdHkuUkVTVUxUX09LKSByZXR1cm5AcmVnaXN0ZXJGb3JBY3Rpdml0eVJlc3VsdAogICAgICAgIHZhbCB0ZXh0ID0gcmVzdWx0LmRhdGE/LmdldFN0cmluZ0V4dHJhKCJ0ZXh0IikgPzogcmV0dXJuQHJlZ2lzdGVyRm9yQWN0aXZpdHlSZXN1bHQKICAgICAgICBydW5DYXRjaGluZyB7IEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5zYXZlKHRoaXMsIHRleHQsIGVkaXRpbmdJZCkgfQogICAgICAgICAgICAub25TdWNjZXNzIHsgZWRpdGluZ0lkID0gbnVsbDsgcmVsb2FkKCkgfQogICAgICAgICAgICAub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgIHRvYXN0T25VaShpdC5sb2NhbGl6ZWRNZXNzYWdlID86IGdldFN0cmluZyhSLnN0cmluZy53cm9uZ19mb3JtYXQpKQogICAgICAgICAgICAgICAgbGF1bmNoRWRpdG9yKHRleHQsIGVkaXRpbmdJZCkKICAgICAgICAgICAgfQogICAgfQogICAgcHJpdmF0ZSB2YWwgaW1wb3J0ZXIgPSByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0KEhhbmRsZUZpbGVDb250cmFjdCgpKSB7IHJlc3VsdCAtPgogICAgICAgIHZhbCB1cmkgPSByZXN1bHQudXJpID86IHJldHVybkByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0CiAgICAgICAgbGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHZhbCBzb3VyY2UgPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgICAgICAgICAgICAgIHVyaS5pbnB1dFN0cmVhbSh0aGlzQEVwdWJMb2FkaW5nVGVtcGxhdGVNYW5hZ2VBY3Rpdml0eSkuZ2V0T3JUaHJvdygpLnVzZSB7IGlucHV0IC0+CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBsaW1pdCA9IEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5NQVhfSU1QT1JUX0JZVEVTCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBvdXRwdXQgPSBqYXZhLmlvLkJ5dGVBcnJheU91dHB1dFN0cmVhbSgpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBidWZmZXIgPSBCeXRlQXJyYXkoNDA5NikKICAgICAgICAgICAgICAgICAgICAgICAgdmFyIHJlYWQgPSBpbnB1dC5yZWFkKGJ1ZmZlcikKICAgICAgICAgICAgICAgICAgICAgICAgd2hpbGUgKHJlYWQgPj0gMCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVxdWlyZShvdXRwdXQuc2l6ZSgpICsgcmVhZCA8PSBsaW1pdCkgeyAi5qih5p2/5paH5Lu26L+H5aSnIiB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdXRwdXQud3JpdGUoYnVmZmVyLCAwLCByZWFkKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVhZCA9IGlucHV0LnJlYWQoYnVmZmVyKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIG91dHB1dC50b1N0cmluZyhDaGFyc2V0cy5VVEZfOC5uYW1lKCkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLnNhdmUodGhpc0BFcHViTG9hZGluZ1RlbXBsYXRlTWFuYWdlQWN0aXZpdHksIHNvdXJjZSkKICAgICAgICAgICAgICAgIHJlbG9hZCgpCiAgICAgICAgICAgICAgICB0b2FzdE9uVWkoUi5zdHJpbmcuc3VjY2VzcykKICAgICAgICAgICAgfSBjYXRjaCAoZTogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBlCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgdG9hc3RPblVpKGUubG9jYWxpemVkTWVzc2FnZSA/OiBnZXRTdHJpbmcoUi5zdHJpbmcud3JvbmdfZm9ybWF0KSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIHByaXZhdGUgdmFsIGV4cG9ydGVyID0gcmVnaXN0ZXJGb3JBY3Rpdml0eVJlc3VsdChIYW5kbGVGaWxlQ29udHJhY3QoKSkgeyByZXN1bHQgLT4KICAgICAgICBpZiAocmVzdWx0LnVyaSAhPSBudWxsKSB0b2FzdE9uVWkoUi5zdHJpbmcuZXhwb3J0X3N1Y2Nlc3MpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlDcmVhdGVkKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIGVkaXRpbmdJZCA9IHNhdmVkSW5zdGFuY2VTdGF0ZT8uZ2V0U3RyaW5nKCJlZGl0aW5nSWQiKQogICAgICAgIHByZXZpZXdOaWdodC52YWx1ZSA9IHNhdmVkSW5zdGFuY2VTdGF0ZT8uZ2V0Qm9vbGVhbigicHJldmlld05pZ2h0IikgPzogQXBwQ29uZmlnLmlzTmlnaHRUaGVtZQogICAgICAgIGJpbmRpbmcudGl0bGVCYXIudGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZXB1Yl9sb2FkaW5nX3RlbXBsYXRlcykKICAgICAgICBiaW5kaW5nLnRhYkJhci52aXNpYmlsaXR5ID0gVmlldy5HT05FCiAgICAgICAgYmluZGluZy50dlN1bW1hcnkudmlzaWJpbGl0eSA9IFZpZXcuR09ORQogICAgICAgIGJpbmRpbmcuYnRuQWRkLnZpc2liaWxpdHkgPSBWaWV3LkdPTkUKICAgICAgICB2YWwgY29udGFpbmVyID0gYmluZGluZy5yZWN5Y2xlclZpZXcucGFyZW50IGFzIFZpZXdHcm91cAogICAgICAgIHZhbCBpbmRleCA9IGNvbnRhaW5lci5pbmRleE9mQ2hpbGQoYmluZGluZy5yZWN5Y2xlclZpZXcpCiAgICAgICAgdmFsIHBhcmFtcyA9IGJpbmRpbmcucmVjeWNsZXJWaWV3LmxheW91dFBhcmFtcwogICAgICAgIGNvbnRhaW5lci5yZW1vdmVWaWV3KGJpbmRpbmcucmVjeWNsZXJWaWV3KQogICAgICAgIGNvbnRhaW5lci5hZGRWaWV3KENvbXBvc2VWaWV3KHRoaXMpLmFwcGx5IHsKICAgICAgICAgICAgbGF5b3V0UGFyYW1zID0gcGFyYW1zCiAgICAgICAgICAgIHNldFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5KFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5LkRpc3Bvc2VPblZpZXdUcmVlTGlmZWN5Y2xlRGVzdHJveWVkKQogICAgICAgICAgICBzZXRDb250ZW50IHsKICAgICAgICAgICAgICAgIExlZ2Fkb0NvbXBvc2VUaGVtZSB7CiAgICAgICAgICAgICAgICAgICAgRXB1YkxvYWRpbmdUZW1wbGF0ZU1hbmFnZVNjcmVlbih0ZW1wbGF0ZXMudmFsdWUsIHNlbGVjdGVkSWQudmFsdWUsIHByZXZpZXdOaWdodC52YWx1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgb25OaWdodENoYW5nZWQgPSB7IHByZXZpZXdOaWdodC52YWx1ZSA9IGl0IH0sCiAgICAgICAgICAgICAgICAgICAgICAgIG9uQXBwbHkgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBFcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUuYXBwbHkodGhpc0BFcHViTG9hZGluZ1RlbXBsYXRlTWFuYWdlQWN0aXZpdHksIGl0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVsb2FkKCkKICAgICAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICAgICAgb25QcmV2aWV3ID0gOjpwcmV2aWV3LCBvbk1vcmVBY3Rpb25zID0gOjphY3Rpb25zLCBvbkFkZCA9IDo6YWRkKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfSwgaW5kZXgpCiAgICAgICAgcmVsb2FkKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25SZXN1bWUoKSB7CiAgICAgICAgc3VwZXIub25SZXN1bWUoKQogICAgICAgIHJlbG9hZCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU2F2ZUluc3RhbmNlU3RhdGUob3V0U3RhdGU6IEJ1bmRsZSkgewogICAgICAgIG91dFN0YXRlLnB1dFN0cmluZygiZWRpdGluZ0lkIiwgZWRpdGluZ0lkKQogICAgICAgIG91dFN0YXRlLnB1dEJvb2xlYW4oInByZXZpZXdOaWdodCIsIHByZXZpZXdOaWdodC52YWx1ZSkKICAgICAgICBzdXBlci5vblNhdmVJbnN0YW5jZVN0YXRlKG91dFN0YXRlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlbG9hZCgpIHsKICAgICAgICB0ZW1wbGF0ZXMudmFsdWUgPSBFcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUuYWxsKHRoaXMpCiAgICAgICAgc2VsZWN0ZWRJZC52YWx1ZSA9IEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5zZWxlY3RlZCh0aGlzKS5pZAogICAgfQoKICAgIHByaXZhdGUgZnVuIHByZXZpZXcodGVtcGxhdGU6IEVwdWJMb2FkaW5nVGVtcGxhdGUpIHsKICAgICAgICBzdGFydEFjdGl2aXR5PEVwdWJMb2FkaW5nVGVtcGxhdGVQcmV2aWV3QWN0aXZpdHk+IHsKICAgICAgICAgICAgcHV0RXh0cmEoInRlbXBsYXRlSWQiLCB0ZW1wbGF0ZS5pZCkKICAgICAgICAgICAgcHV0RXh0cmEoIm5pZ2h0IiwgcHJldmlld05pZ2h0LnZhbHVlKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBsYXVuY2hFZGl0b3IodGV4dDogU3RyaW5nLCBpZDogU3RyaW5nPykgewogICAgICAgIGVkaXRpbmdJZCA9IGlkCiAgICAgICAgZWRpdG9yLmxhdW5jaChJbnRlbnQodGhpcywgQ29kZUVkaXRBY3Rpdml0eTo6Y2xhc3MuamF2YSkuYXBwbHkgewogICAgICAgICAgICBwdXRFeHRyYSgidGl0bGUiLCBnZXRTdHJpbmcoUi5zdHJpbmcuZXB1Yl9sb2FkaW5nX3RlbXBsYXRlcykpCiAgICAgICAgICAgIHB1dEV4dHJhKCJ0ZXh0IiwgdGV4dCkKICAgICAgICAgICAgLy8gVGhlIGJ1bmRsZWQgSmF2YVNjcmlwdCBncmFtbWFyIGFsc28gaGlnaGxpZ2h0cyBKU09OOyBubyBKU09OIGdyYW1tYXIgaXMgcmVnaXN0ZXJlZC4KICAgICAgICAgICAgcHV0RXh0cmEoImxhbmd1YWdlTmFtZSIsICJzb3VyY2UuanMiKQogICAgICAgIH0pCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29weSh0ZW1wbGF0ZTogRXB1YkxvYWRpbmdUZW1wbGF0ZSkgewogICAgICAgIHZhbCBkcmFmdCA9IHRlbXBsYXRlLmNvcHkobmFtZSA9IGdldFN0cmluZyhSLnN0cmluZy5lcHViX2xvYWRpbmdfY29weV9uYW1lLCB0ZW1wbGF0ZS5uYW1lLnRha2UoNDgpKSkKICAgICAgICBsYXVuY2hFZGl0b3IoRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLmVuY29kZShkcmFmdCksIG51bGwpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYWRkKCkgewogICAgICAgIHNob3dEaWFsb2dGcmFnbWVudChDb21wb3NlQWN0aW9uTGlzdERpYWxvZy5jcmVhdGUoCiAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmVwdWJfbG9hZGluZ19hZGQpLAogICAgICAgICAgICBsYWJlbHMgPSBsaXN0T2YoZ2V0U3RyaW5nKFIuc3RyaW5nLmVwdWJfbG9hZGluZ19jb3B5KSwgZ2V0U3RyaW5nKFIuc3RyaW5nLmVwdWJfbG9hZGluZ19pbXBvcnQpKSwKICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNhbmNlbCkKICAgICAgICApIHsgaW5kZXggLT4KICAgICAgICAgICAgaWYgKGluZGV4ID09IDApIGNvcHkoRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLnNlbGVjdGVkKHRoaXMpKQogICAgICAgICAgICBlbHNlIGltcG9ydGVyLmxhdW5jaCB7CiAgICAgICAgICAgICAgICBtb2RlID0gSGFuZGxlRmlsZUNvbnRyYWN0LkZJTEUKICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmVwdWJfbG9hZGluZ19pbXBvcnQpCiAgICAgICAgICAgICAgICBhbGxvd0V4dGVuc2lvbnMgPSBhcnJheU9mKCJqc29uIikKICAgICAgICAgICAgfQogICAgICAgIH0pCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYWN0aW9ucyh0ZW1wbGF0ZTogRXB1YkxvYWRpbmdUZW1wbGF0ZSk6IExpc3Q8QXBwTWFuYWdlbWVudE1lbnVBY3Rpb24+ID0gYnVpbGRMaXN0IHsKICAgICAgICBhZGQoQXBwTWFuYWdlbWVudE1lbnVBY3Rpb24oZ2V0U3RyaW5nKFIuc3RyaW5nLmVwdWJfbG9hZGluZ19jb3B5KSkgeyBjb3B5KHRlbXBsYXRlKSB9KQogICAgICAgIGlmICghdGVtcGxhdGUuYnVpbHRJbikgYWRkKEFwcE1hbmFnZW1lbnRNZW51QWN0aW9uKGdldFN0cmluZyhSLnN0cmluZy5lZGl0KSkgewogICAgICAgICAgICBsYXVuY2hFZGl0b3IoRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLmVuY29kZSh0ZW1wbGF0ZSksIHRlbXBsYXRlLmlkKQogICAgICAgIH0pCiAgICAgICAgYWRkKEFwcE1hbmFnZW1lbnRNZW51QWN0aW9uKGdldFN0cmluZyhSLnN0cmluZy5lcHViX2xvYWRpbmdfZXhwb3J0KSkgewogICAgICAgICAgICBleHBvcnRlci5sYXVuY2ggewogICAgICAgICAgICAgICAgbW9kZSA9IEhhbmRsZUZpbGVDb250cmFjdC5FWFBPUlQKICAgICAgICAgICAgICAgIGZpbGVEYXRhID0gSGFuZGxlRmlsZUNvbnRyYWN0LkZpbGVEYXRhKAogICAgICAgICAgICAgICAgICAgIHRlbXBsYXRlLm5hbWUucmVwbGFjZShSZWdleCgiIiJbXFwvOio/Ijw+fF0iIiIpLCAiXyIpICsgIi5qc29uIiwKICAgICAgICAgICAgICAgICAgICBFcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUuZW5jb2RlKHRlbXBsYXRlKS50b0J5dGVBcnJheShDaGFyc2V0cy5VVEZfOCksICJhcHBsaWNhdGlvbi9qc29uIikKICAgICAgICAgICAgfQogICAgICAgIH0pCiAgICAgICAgaWYgKCF0ZW1wbGF0ZS5idWlsdEluKSBhZGQoQXBwTWFuYWdlbWVudE1lbnVBY3Rpb24oZ2V0U3RyaW5nKFIuc3RyaW5nLmRlbGV0ZSkpIHsKICAgICAgICAgICAgc2hvd0RpYWxvZ0ZyYWdtZW50KENvbXBvc2VDb25maXJtRGlhbG9nLmNyZWF0ZSgKICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmRlbGV0ZSksIG1lc3NhZ2UgPSB0ZW1wbGF0ZS5uYW1lLAogICAgICAgICAgICAgICAgcG9zaXRpdmVUZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmRlbGV0ZSksIG5lZ2F0aXZlVGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5jYW5jZWwpLAogICAgICAgICAgICAgICAgZGFuZ2VyUG9zaXRpdmUgPSB0cnVlLCBvblBvc2l0aXZlID0gewogICAgICAgICAgICAgICAgICAgIEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZS5kZWxldGUodGhpc0BFcHViTG9hZGluZ1RlbXBsYXRlTWFuYWdlQWN0aXZpdHksIHRlbXBsYXRlKQogICAgICAgICAgICAgICAgICAgIHJlbG9hZCgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkpCiAgICAgICAgfSkKICAgIH0KfQo=
+package io.legado.app.ui.config
+
+import android.app.Activity
+import android.content.Intent
+import android.os.Bundle
+import android.view.View
+import android.view.ViewGroup
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.BaseActivity
+import io.legado.app.databinding.ActivityThemeManageBinding
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.EpubLoadingTemplate
+import io.legado.app.help.config.EpubLoadingTemplateStore
+import io.legado.app.ui.code.CodeEditActivity
+import io.legado.app.ui.file.HandleFileContract
+import io.legado.app.ui.widget.compose.AppManagementMenuAction
+import io.legado.app.ui.widget.compose.ComposeActionListDialog
+import io.legado.app.ui.widget.compose.ComposeConfirmDialog
+import io.legado.app.ui.widget.compose.LegadoComposeTheme
+import io.legado.app.utils.inputStream
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.startActivity
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+class EpubLoadingTemplateManageActivity : BaseActivity<ActivityThemeManageBinding>() {
+    override val binding by viewBinding(ActivityThemeManageBinding::inflate)
+    private val templates = mutableStateOf(EpubLoadingTemplate.builtins)
+    private val selectedId = mutableStateOf(EpubLoadingTemplate.default.id)
+    private val previewNight = mutableStateOf(AppConfig.isNightTheme)
+    private var editingId: String? = null
+
+    private val editor = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+        if (result.resultCode != Activity.RESULT_OK) return@registerForActivityResult
+        val text = result.data?.getStringExtra("text") ?: return@registerForActivityResult
+        runCatching { EpubLoadingTemplateStore.save(this, text, editingId) }
+            .onSuccess { editingId = null; reload() }
+            .onFailure {
+                toastOnUi(it.localizedMessage ?: getString(R.string.wrong_format))
+                launchEditor(text, editingId)
+            }
+    }
+    private val importer = registerForActivityResult(HandleFileContract()) { result ->
+        val uri = result.uri ?: return@registerForActivityResult
+        lifecycleScope.launch {
+            try {
+                val source = withContext(Dispatchers.IO) {
+                    uri.inputStream(this@EpubLoadingTemplateManageActivity).getOrThrow().use { input ->
+                        val limit = EpubLoadingTemplateStore.MAX_IMPORT_BYTES
+                        val output = java.io.ByteArrayOutputStream()
+                        val buffer = ByteArray(4096)
+                        var read = input.read(buffer)
+                        while (read >= 0) {
+                            require(output.size() + read <= limit) { "模板文件过大" }
+                            output.write(buffer, 0, read)
+                            read = input.read(buffer)
+                        }
+                        output.toString(Charsets.UTF_8.name())
+                    }
+                }
+                EpubLoadingTemplateStore.save(this@EpubLoadingTemplateManageActivity, source)
+                reload()
+                toastOnUi(R.string.success)
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                toastOnUi(e.localizedMessage ?: getString(R.string.wrong_format))
+            }
+        }
+    }
+    private val exporter = registerForActivityResult(HandleFileContract()) { result ->
+        if (result.uri != null) toastOnUi(R.string.export_success)
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        editingId = savedInstanceState?.getString("editingId")
+        previewNight.value = savedInstanceState?.getBoolean("previewNight") ?: AppConfig.isNightTheme
+        binding.titleBar.title = getString(R.string.epub_loading_templates)
+        binding.tabBar.visibility = View.GONE
+        binding.tvSummary.visibility = View.GONE
+        binding.btnAdd.visibility = View.GONE
+        val container = binding.recyclerView.parent as ViewGroup
+        val index = container.indexOfChild(binding.recyclerView)
+        val params = binding.recyclerView.layoutParams
+        container.removeView(binding.recyclerView)
+        container.addView(ComposeView(this).apply {
+            layoutParams = params
+            setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+            setContent {
+                LegadoComposeTheme {
+                    EpubLoadingTemplateManageScreen(templates.value, selectedId.value, previewNight.value,
+                        onNightChanged = { previewNight.value = it },
+                        onApply = {
+                            EpubLoadingTemplateStore.apply(this@EpubLoadingTemplateManageActivity, it)
+                            reload()
+                        },
+                        onPreview = ::preview, onMoreActions = ::actions, onAdd = ::add)
+                }
+            }
+        }, index)
+        reload()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        reload()
+    }
+
+    override fun onSaveInstanceState(outState: Bundle) {
+        outState.putString("editingId", editingId)
+        outState.putBoolean("previewNight", previewNight.value)
+        super.onSaveInstanceState(outState)
+    }
+
+    private fun reload() {
+        templates.value = EpubLoadingTemplateStore.all(this)
+        selectedId.value = EpubLoadingTemplateStore.selected(this).id
+    }
+
+    private fun preview(template: EpubLoadingTemplate) {
+        startActivity<EpubLoadingTemplatePreviewActivity> {
+            putExtra("templateId", template.id)
+            putExtra("night", previewNight.value)
+        }
+    }
+
+    private fun launchEditor(text: String, id: String?) {
+        editingId = id
+        editor.launch(Intent(this, CodeEditActivity::class.java).apply {
+            putExtra("title", getString(R.string.epub_loading_templates))
+            putExtra("text", text)
+            // The bundled JavaScript grammar also highlights JSON; no JSON grammar is registered.
+            putExtra("languageName", "source.js")
+        })
+    }
+
+    private fun copy(template: EpubLoadingTemplate) {
+        val draft = template.copy(name = getString(R.string.epub_loading_copy_name, template.name.take(48)))
+        launchEditor(EpubLoadingTemplateStore.encode(draft), null)
+    }
+
+    private fun add() {
+        showDialogFragment(ComposeActionListDialog.create(
+            title = getString(R.string.epub_loading_add),
+            labels = listOf(getString(R.string.epub_loading_copy), getString(R.string.epub_loading_import)),
+            negativeText = getString(R.string.cancel)
+        ) { index ->
+            if (index == 0) copy(EpubLoadingTemplateStore.selected(this))
+            else importer.launch {
+                mode = HandleFileContract.FILE
+                title = getString(R.string.epub_loading_import)
+                allowExtensions = arrayOf("json")
+            }
+        })
+    }
+
+    private fun actions(template: EpubLoadingTemplate): List<AppManagementMenuAction> = buildList {
+        add(AppManagementMenuAction(getString(R.string.epub_loading_copy)) { copy(template) })
+        if (!template.builtIn) add(AppManagementMenuAction(getString(R.string.edit)) {
+            launchEditor(EpubLoadingTemplateStore.encode(template), template.id)
+        })
+        add(AppManagementMenuAction(getString(R.string.epub_loading_export)) {
+            exporter.launch {
+                mode = HandleFileContract.EXPORT
+                fileData = HandleFileContract.FileData(
+                    template.name.replace(Regex("""[\\/:*?"<>|]"""), "_") + ".json",
+                    EpubLoadingTemplateStore.encode(template).toByteArray(Charsets.UTF_8), "application/json")
+            }
+        })
+        if (!template.builtIn) add(AppManagementMenuAction(getString(R.string.delete)) {
+            showDialogFragment(ComposeConfirmDialog.create(
+                title = getString(R.string.delete), message = template.name,
+                positiveText = getString(R.string.delete), negativeText = getString(R.string.cancel),
+                dangerPositive = true, onPositive = {
+                    EpubLoadingTemplateStore.delete(this@EpubLoadingTemplateManageActivity, template)
+                    reload()
+                }
+            ))
+        })
+    }
+}

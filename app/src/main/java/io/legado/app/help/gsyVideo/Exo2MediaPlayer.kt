@@ -1,1 +1,131 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ3N5VmlkZW8KCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkLm9zLkhhbmRsZXIKaW1wb3J0IGFuZHJvaWQub3MuTG9vcGVyCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLk9wdEluCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuY29tbW9uLkMKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5jb21tb24uTWVkaWFJdGVtCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuY29tbW9uLlBsYXllcgppbXBvcnQgYW5kcm9pZHgubWVkaWEzLmNvbW1vbi5UaW1lbGluZQppbXBvcnQgYW5kcm9pZHgubWVkaWEzLmNvbW1vbi51dGlsLlVuc3RhYmxlQXBpCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuZGF0YXNvdXJjZS5EZWZhdWx0SHR0cERhdGFTb3VyY2UKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5kYXRhc291cmNlLlJlc29sdmluZ0RhdGFTb3VyY2UKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5leG9wbGF5ZXIuRGVmYXVsdExvYWRDb250cm9sCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuZXhvcGxheWVyLkRlZmF1bHRSZW5kZXJlcnNGYWN0b3J5CmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuZXhvcGxheWVyLkRlZmF1bHRSZW5kZXJlcnNGYWN0b3J5LkV4dGVuc2lvblJlbmRlcmVyTW9kZQppbXBvcnQgYW5kcm9pZHgubWVkaWEzLmV4b3BsYXllci5FeG9QbGF5ZXIKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5leG9wbGF5ZXIuZGFzaC5EYXNoTWVkaWFTb3VyY2UKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5leG9wbGF5ZXIuc291cmNlLkRlZmF1bHRNZWRpYVNvdXJjZUZhY3RvcnkKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5leG9wbGF5ZXIudHJhY2tzZWxlY3Rpb24uRGVmYXVsdFRyYWNrU2VsZWN0b3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5leG9wbGF5ZXIuRXhvUGxheWVySGVscGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlZpZGVvUGxheQppbXBvcnQgdHYuZGFubWFrdS5pamsubWVkaWEuZXhvMi5JamtFeG8yTWVkaWFQbGF5ZXIKaW1wb3J0IHR2LmRhbm1ha3UuaWprLm1lZGlhLmV4bzIuZGVtby5FdmVudExvZ2dlcgoKY2xhc3MgRXhvMk1lZGlhUGxheWVyKGNvbnRleHQ6IENvbnRleHQpIDogSWprRXhvMk1lZGlhUGxheWVyKGNvbnRleHQpIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIFRBRyA9ICJHU1lFeG8yTWVkaWFQbGF5ZXIiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1BPU0lUSU9OX0ZPUl9TRUVLX1RPX1BSRVZJT1VTOiBMb25nID0gMzAwMAogICAgfQogICAgcHJpdmF0ZSB2YWwgd2luZG93ID0gVGltZWxpbmUuV2luZG93KCkKCiAgICAvKioKICAgICAqIOS4iuS4gOmbhgogICAgICovCiAgICBmdW4gcHJldmlvdXMoKSB7CiAgICAgICAgaWYgKG1JbnRlcm5hbFBsYXllciA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgdGltZWxpbmU6IFRpbWVsaW5lID0gbUludGVybmFsUGxheWVyLmN1cnJlbnRUaW1lbGluZQogICAgICAgIGlmICh0aW1lbGluZS5pc0VtcHR5KSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgd2luZG93SW5kZXg6IEludCA9IG1JbnRlcm5hbFBsYXllci5jdXJyZW50TWVkaWFJdGVtSW5kZXgKICAgICAgICB0aW1lbGluZS5nZXRXaW5kb3cod2luZG93SW5kZXgsIHdpbmRvdykKICAgICAgICB2YWwgcHJldmlvdXNXaW5kb3dJbmRleDogSW50ID0gbUludGVybmFsUGxheWVyLnByZXZpb3VzTWVkaWFJdGVtSW5kZXgKICAgICAgICBpZiAocHJldmlvdXNXaW5kb3dJbmRleCAhPSBDLklOREVYX1VOU0VUCiAgICAgICAgICAgICYmIChtSW50ZXJuYWxQbGF5ZXIuY3VycmVudFBvc2l0aW9uIDw9IE1BWF9QT1NJVElPTl9GT1JfU0VFS19UT19QUkVWSU9VUwogICAgICAgICAgICAgICAgICAgIHx8ICh3aW5kb3cuaXNEeW5hbWljICYmICF3aW5kb3cuaXNTZWVrYWJsZSkpCiAgICAgICAgKSB7CiAgICAgICAgICAgIG1JbnRlcm5hbFBsYXllci5zZWVrVG8ocHJldmlvdXNXaW5kb3dJbmRleCwgQy5USU1FX1VOU0VUKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIG1JbnRlcm5hbFBsYXllci5zZWVrVG8oMCkKICAgICAgICB9CiAgICB9CgogICAgQE9wdEluKFVuc3RhYmxlQXBpOjpjbGFzcykKICAgIG92ZXJyaWRlIGZ1biBwcmVwYXJlQXN5bmNJbnRlcm5hbCgpIHsKICAgICAgICBIYW5kbGVyKExvb3Blci5teUxvb3BlcigpISEpLnBvc3QgewogICAgICAgICAgICBpZiAobVRyYWNrU2VsZWN0b3IgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgbVRyYWNrU2VsZWN0b3IgPSBEZWZhdWx0VHJhY2tTZWxlY3RvcihtQXBwQ29udGV4dCkKICAgICAgICAgICAgfQogICAgICAgICAgICBtRXZlbnRMb2dnZXIgPSBFdmVudExvZ2dlcihtVHJhY2tTZWxlY3RvcikKICAgICAgICAgICAgdmFsIHByZWZlckV4dGVuc2lvbkRlY29kZXJzID0gdHJ1ZQogICAgICAgICAgICB2YWwgdXNlRXh0ZW5zaW9uUmVuZGVyZXJzID0gdHJ1ZSAvL+aYr+WQpuW8gOWQr+aJqeWxlQogICAgICAgICAgICB2YWwgZXh0ZW5zaW9uUmVuZGVyZXJNb2RlOiBARXh0ZW5zaW9uUmVuZGVyZXJNb2RlIEludCA9CiAgICAgICAgICAgICAgICBpZiAodXNlRXh0ZW5zaW9uUmVuZGVyZXJzKSAoaWYgKHByZWZlckV4dGVuc2lvbkRlY29kZXJzKSBEZWZhdWx0UmVuZGVyZXJzRmFjdG9yeS5FWFRFTlNJT05fUkVOREVSRVJfTU9ERV9QUkVGRVIgZWxzZSBEZWZhdWx0UmVuZGVyZXJzRmFjdG9yeS5FWFRFTlNJT05fUkVOREVSRVJfTU9ERV9PTikgZWxzZSBEZWZhdWx0UmVuZGVyZXJzRmFjdG9yeS5FWFRFTlNJT05fUkVOREVSRVJfTU9ERV9PRkYKICAgICAgICAgICAgaWYgKG1SZW5kZXJlckZhY3RvcnkgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgbVJlbmRlcmVyRmFjdG9yeSA9IERlZmF1bHRSZW5kZXJlcnNGYWN0b3J5KG1BcHBDb250ZXh0KQogICAgICAgICAgICAgICAgbVJlbmRlcmVyRmFjdG9yeS5zZXRFeHRlbnNpb25SZW5kZXJlck1vZGUoZXh0ZW5zaW9uUmVuZGVyZXJNb2RlKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChtTG9hZENvbnRyb2wgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgbUxvYWRDb250cm9sID0gRGVmYXVsdExvYWRDb250cm9sKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBtSW50ZXJuYWxQbGF5ZXIgPQogICAgICAgICAgICAgICAgRXhvUGxheWVyLkJ1aWxkZXIobUFwcENvbnRleHQsIG1SZW5kZXJlckZhY3RvcnkpLnNldExvb3BlcihMb29wZXIubXlMb29wZXIoKSEhKQogICAgICAgICAgICAgICAgICAgIC5zZXRUcmFja1NlbGVjdG9yKG1UcmFja1NlbGVjdG9yKS5zZXRMb2FkQ29udHJvbChtTG9hZENvbnRyb2wpCiAgICAgICAgICAgICAgICAgICAgLnNldE1lZGlhU291cmNlRmFjdG9yeSgKICAgICAgICAgICAgICAgICAgICAgICAgRGVmYXVsdE1lZGlhU291cmNlRmFjdG9yeSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFJlc29sdmluZ0RhdGFTb3VyY2UuRmFjdG9yeShFeG9QbGF5ZXJIZWxwZXIuY2FjaGVEYXRhU291cmNlRmFjdG9yeSl7IGl0IH0KICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLnNldExpdmVUYXJnZXRPZmZzZXRNcyg1MDAwKSAvL+ebtOaSreaXtuW7tjXnp5IKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICAgICAgbUludGVybmFsUGxheWVyLmFkZExpc3RlbmVyKHRoaXNARXhvMk1lZGlhUGxheWVyKQogICAgICAgICAgICBtSW50ZXJuYWxQbGF5ZXIuYWRkQW5hbHl0aWNzTGlzdGVuZXIodGhpc0BFeG8yTWVkaWFQbGF5ZXIpCiAgICAgICAgICAgIG1JbnRlcm5hbFBsYXllci5hZGRMaXN0ZW5lcihtRXZlbnRMb2dnZXIpCiAgICAgICAgICAgIGlmIChtU3BlZWRQbGF5YmFja1BhcmFtZXRlcnMgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgbUludGVybmFsUGxheWVyLnBsYXliYWNrUGFyYW1ldGVycyA9IG1TcGVlZFBsYXliYWNrUGFyYW1ldGVycwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChpc0xvb3BpbmcpIHsKICAgICAgICAgICAgICAgIG1JbnRlcm5hbFBsYXllci5yZXBlYXRNb2RlID0gUGxheWVyLlJFUEVBVF9NT0RFX0FMTAogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChtU3VyZmFjZSAhPSBudWxsKSBtSW50ZXJuYWxQbGF5ZXIuc2V0VmlkZW9TdXJmYWNlKG1TdXJmYWNlKQogICAgICAgICAgICBtSW50ZXJuYWxQbGF5ZXIuc2V0TWVkaWFTb3VyY2UobU1lZGlhU291cmNlKQogICAgICAgICAgICBtSW50ZXJuYWxQbGF5ZXIucHJlcGFyZSgpCiAgICAgICAgICAgIG1JbnRlcm5hbFBsYXllci5wbGF5V2hlblJlYWR5ID0gZmFsc2UKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDkuIvkuIDpm4YKICAgICAqLwogICAgZnVuIG5leHQoKSB7CiAgICAgICAgaWYgKG1JbnRlcm5hbFBsYXllciA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgdGltZWxpbmU6IFRpbWVsaW5lID0gbUludGVybmFsUGxheWVyLmN1cnJlbnRUaW1lbGluZQogICAgICAgIGlmICh0aW1lbGluZS5pc0VtcHR5KSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgd2luZG93SW5kZXg6IEludCA9IG1JbnRlcm5hbFBsYXllci5jdXJyZW50TWVkaWFJdGVtSW5kZXgKICAgICAgICB2YWwgbmV4dFdpbmRvd0luZGV4OiBJbnQgPSBtSW50ZXJuYWxQbGF5ZXIubmV4dE1lZGlhSXRlbUluZGV4CiAgICAgICAgaWYgKG5leHRXaW5kb3dJbmRleCAhPSBDLklOREVYX1VOU0VUKSB7CiAgICAgICAgICAgIG1JbnRlcm5hbFBsYXllci5zZWVrVG8obmV4dFdpbmRvd0luZGV4LCBDLlRJTUVfVU5TRVQpCiAgICAgICAgfSBlbHNlIGlmICh0aW1lbGluZS5nZXRXaW5kb3cod2luZG93SW5kZXgsIHdpbmRvdykuaXNEeW5hbWljKSB7CiAgICAgICAgICAgIG1JbnRlcm5hbFBsYXllci5zZWVrVG8od2luZG93SW5kZXgsIEMuVElNRV9VTlNFVCkKICAgICAgICB9CiAgICB9CgogICAgdmFsIGN1cnJlbnRXaW5kb3dJbmRleDogSW50CiAgICAgICAgZ2V0KCkgewogICAgICAgICAgICBpZiAobUludGVybmFsUGxheWVyID09IG51bGwpIHsKICAgICAgICAgICAgICAgIHJldHVybiAwCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIG1JbnRlcm5hbFBsYXllci5jdXJyZW50TWVkaWFJdGVtSW5kZXgKICAgICAgICB9CgoKfQo=
+package io.legado.app.help.gsyVideo
+
+import android.content.Context
+import android.net.Uri
+import android.os.Handler
+import android.os.Looper
+import androidx.annotation.OptIn
+import androidx.media3.common.C
+import androidx.media3.common.MediaItem
+import androidx.media3.common.Player
+import androidx.media3.common.Timeline
+import androidx.media3.common.util.UnstableApi
+import androidx.media3.datasource.DefaultHttpDataSource
+import androidx.media3.datasource.ResolvingDataSource
+import androidx.media3.exoplayer.DefaultLoadControl
+import androidx.media3.exoplayer.DefaultRenderersFactory
+import androidx.media3.exoplayer.DefaultRenderersFactory.ExtensionRendererMode
+import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.exoplayer.dash.DashMediaSource
+import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
+import androidx.media3.exoplayer.trackselection.DefaultTrackSelector
+import io.legado.app.help.exoplayer.ExoPlayerHelper
+import io.legado.app.model.VideoPlay
+import tv.danmaku.ijk.media.exo2.IjkExo2MediaPlayer
+import tv.danmaku.ijk.media.exo2.demo.EventLogger
+
+class Exo2MediaPlayer(context: Context) : IjkExo2MediaPlayer(context) {
+    companion object {
+        private const val TAG = "GSYExo2MediaPlayer"
+        private const val MAX_POSITION_FOR_SEEK_TO_PREVIOUS: Long = 3000
+    }
+    private val window = Timeline.Window()
+
+    /**
+     * 上一集
+     */
+    fun previous() {
+        if (mInternalPlayer == null) {
+            return
+        }
+        val timeline: Timeline = mInternalPlayer.currentTimeline
+        if (timeline.isEmpty) {
+            return
+        }
+        val windowIndex: Int = mInternalPlayer.currentMediaItemIndex
+        timeline.getWindow(windowIndex, window)
+        val previousWindowIndex: Int = mInternalPlayer.previousMediaItemIndex
+        if (previousWindowIndex != C.INDEX_UNSET
+            && (mInternalPlayer.currentPosition <= MAX_POSITION_FOR_SEEK_TO_PREVIOUS
+                    || (window.isDynamic && !window.isSeekable))
+        ) {
+            mInternalPlayer.seekTo(previousWindowIndex, C.TIME_UNSET)
+        } else {
+            mInternalPlayer.seekTo(0)
+        }
+    }
+
+    @OptIn(UnstableApi::class)
+    override fun prepareAsyncInternal() {
+        Handler(Looper.myLooper()!!).post {
+            if (mTrackSelector == null) {
+                mTrackSelector = DefaultTrackSelector(mAppContext)
+            }
+            mEventLogger = EventLogger(mTrackSelector)
+            val preferExtensionDecoders = true
+            val useExtensionRenderers = true //是否开启扩展
+            val extensionRendererMode: @ExtensionRendererMode Int =
+                if (useExtensionRenderers) (if (preferExtensionDecoders) DefaultRenderersFactory.EXTENSION_RENDERER_MODE_PREFER else DefaultRenderersFactory.EXTENSION_RENDERER_MODE_ON) else DefaultRenderersFactory.EXTENSION_RENDERER_MODE_OFF
+            if (mRendererFactory == null) {
+                mRendererFactory = DefaultRenderersFactory(mAppContext)
+                mRendererFactory.setExtensionRendererMode(extensionRendererMode)
+            }
+            if (mLoadControl == null) {
+                mLoadControl = DefaultLoadControl()
+            }
+            mInternalPlayer =
+                ExoPlayer.Builder(mAppContext, mRendererFactory).setLooper(Looper.myLooper()!!)
+                    .setTrackSelector(mTrackSelector).setLoadControl(mLoadControl)
+                    .setMediaSourceFactory(
+                        DefaultMediaSourceFactory(
+                            ResolvingDataSource.Factory(ExoPlayerHelper.cacheDataSourceFactory){ it }
+                        )
+                            .setLiveTargetOffsetMs(5000) //直播时延5秒
+                    )
+                    .build()
+            mInternalPlayer.addListener(this@Exo2MediaPlayer)
+            mInternalPlayer.addAnalyticsListener(this@Exo2MediaPlayer)
+            mInternalPlayer.addListener(mEventLogger)
+            if (mSpeedPlaybackParameters != null) {
+                mInternalPlayer.playbackParameters = mSpeedPlaybackParameters
+            }
+            if (isLooping) {
+                mInternalPlayer.repeatMode = Player.REPEAT_MODE_ALL
+            }
+            if (mSurface != null) mInternalPlayer.setVideoSurface(mSurface)
+            mInternalPlayer.setMediaSource(mMediaSource)
+            mInternalPlayer.prepare()
+            mInternalPlayer.playWhenReady = false
+        }
+    }
+
+    /**
+     * 下一集
+     */
+    fun next() {
+        if (mInternalPlayer == null) {
+            return
+        }
+        val timeline: Timeline = mInternalPlayer.currentTimeline
+        if (timeline.isEmpty) {
+            return
+        }
+        val windowIndex: Int = mInternalPlayer.currentMediaItemIndex
+        val nextWindowIndex: Int = mInternalPlayer.nextMediaItemIndex
+        if (nextWindowIndex != C.INDEX_UNSET) {
+            mInternalPlayer.seekTo(nextWindowIndex, C.TIME_UNSET)
+        } else if (timeline.getWindow(windowIndex, window).isDynamic) {
+            mInternalPlayer.seekTo(windowIndex, C.TIME_UNSET)
+        }
+    }
+
+    val currentWindowIndex: Int
+        get() {
+            if (mInternalPlayer == null) {
+                return 0
+            }
+            return mInternalPlayer.currentMediaItemIndex
+        }
+
+
+}

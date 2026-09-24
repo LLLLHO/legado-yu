@@ -1,1 +1,43 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgamF2YS5uaW8uQnl0ZUJ1ZmZlcgppbXBvcnQgamF2YS5uaW8uQ2hhckJ1ZmZlcgppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5Db2RpbmdFcnJvckFjdGlvbgppbXBvcnQgamF2YS5zZWN1cml0eS5NZXNzYWdlRGlnZXN0CgppbnRlcm5hbCBvYmplY3QgVXRmOFNoYTI1NiB7CgogICAgZnVuIGRpZ2VzdEhleChzb3VyY2U6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGRpZ2VzdCA9IE1lc3NhZ2VEaWdlc3QuZ2V0SW5zdGFuY2UoIlNIQS0yNTYiKQogICAgICAgIHZhbCBlbmNvZGVyID0gQ2hhcnNldHMuVVRGXzgubmV3RW5jb2RlcigpCiAgICAgICAgICAgIC5vbk1hbGZvcm1lZElucHV0KENvZGluZ0Vycm9yQWN0aW9uLlJFUExBQ0UpCiAgICAgICAgICAgIC5vblVubWFwcGFibGVDaGFyYWN0ZXIoQ29kaW5nRXJyb3JBY3Rpb24uUkVQTEFDRSkKICAgICAgICB2YWwgY2hhcnMgPSBDaGFyQnVmZmVyLndyYXAoc291cmNlKQogICAgICAgIHZhbCBieXRlcyA9IEJ5dGVCdWZmZXIuYWxsb2NhdGUoQlVGRkVSX0JZVEVTKQogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIHZhbCByZXN1bHQgPSBlbmNvZGVyLmVuY29kZShjaGFycywgYnl0ZXMsIHRydWUpCiAgICAgICAgICAgIGJ5dGVzLmZsaXAoKQogICAgICAgICAgICBkaWdlc3QudXBkYXRlKGJ5dGVzKQogICAgICAgICAgICBieXRlcy5jbGVhcigpCiAgICAgICAgICAgIHdoZW4gewogICAgICAgICAgICAgICAgcmVzdWx0LmlzT3ZlcmZsb3cgLT4gY29udGludWUKICAgICAgICAgICAgICAgIHJlc3VsdC5pc1VuZGVyZmxvdyAtPiBicmVhawogICAgICAgICAgICAgICAgZWxzZSAtPiByZXN1bHQudGhyb3dFeGNlcHRpb24oKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIHZhbCByZXN1bHQgPSBlbmNvZGVyLmZsdXNoKGJ5dGVzKQogICAgICAgICAgICBieXRlcy5mbGlwKCkKICAgICAgICAgICAgZGlnZXN0LnVwZGF0ZShieXRlcykKICAgICAgICAgICAgYnl0ZXMuY2xlYXIoKQogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIHJlc3VsdC5pc092ZXJmbG93IC0+IGNvbnRpbnVlCiAgICAgICAgICAgICAgICByZXN1bHQuaXNVbmRlcmZsb3cgLT4gYnJlYWsKICAgICAgICAgICAgICAgIGVsc2UgLT4gcmVzdWx0LnRocm93RXhjZXB0aW9uKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gZGlnZXN0LmRpZ2VzdCgpLmpvaW5Ub1N0cmluZygiIikgeyAiJTAyeCIuZm9ybWF0KGl0KSB9CiAgICB9CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgQlVGRkVSX0JZVEVTID0gOCAqIDEwMjQKfQo=
+package io.legado.app.utils
+
+import java.nio.ByteBuffer
+import java.nio.CharBuffer
+import java.nio.charset.CodingErrorAction
+import java.security.MessageDigest
+
+internal object Utf8Sha256 {
+
+    fun digestHex(source: String): String {
+        val digest = MessageDigest.getInstance("SHA-256")
+        val encoder = Charsets.UTF_8.newEncoder()
+            .onMalformedInput(CodingErrorAction.REPLACE)
+            .onUnmappableCharacter(CodingErrorAction.REPLACE)
+        val chars = CharBuffer.wrap(source)
+        val bytes = ByteBuffer.allocate(BUFFER_BYTES)
+        while (true) {
+            val result = encoder.encode(chars, bytes, true)
+            bytes.flip()
+            digest.update(bytes)
+            bytes.clear()
+            when {
+                result.isOverflow -> continue
+                result.isUnderflow -> break
+                else -> result.throwException()
+            }
+        }
+        while (true) {
+            val result = encoder.flush(bytes)
+            bytes.flip()
+            digest.update(bytes)
+            bytes.clear()
+            when {
+                result.isOverflow -> continue
+                result.isUnderflow -> break
+                else -> result.throwException()
+            }
+        }
+        return digest.digest().joinToString("") { "%02x".format(it) }
+    }
+
+    private const val BUFFER_BYTES = 8 * 1024
+}

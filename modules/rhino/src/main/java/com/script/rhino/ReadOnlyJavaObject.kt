@@ -1,1 +1,43 @@
-cGFja2FnZSBjb20uc2NyaXB0LnJoaW5vCgppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5OYXRpdmVKYXZhT2JqZWN0CmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0LlNjcmlwdGFibGUKCmNsYXNzIFJlYWRPbmx5SmF2YU9iamVjdChzY29wZTogU2NyaXB0YWJsZT8sIGphdmFPYmplY3Q6IEFueSwgc3RhdGljVHlwZTogQ2xhc3M8Kj4/KSA6CiAgICBOYXRpdmVKYXZhT2JqZWN0KHNjb3BlLCBqYXZhT2JqZWN0LCBzdGF0aWNUeXBlKSB7CgogICAgb3ZlcnJpZGUgZnVuIGhhcyhuYW1lOiBTdHJpbmcsIHN0YXJ0OiBTY3JpcHRhYmxlKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKG5hbWUubGVuZ3RoID4gMyAmJiBuYW1lLnN0YXJ0c1dpdGgoInNldCIpKSB7CiAgICAgICAgICAgIHZhbCBuYW1lID0gbmFtZS5zdWJzdHJpbmcoMykucmVwbGFjZUZpcnN0Q2hhciB7IGl0Lmxvd2VyY2FzZSgpIH0KICAgICAgICAgICAgaWYgKHN1cGVyLmhhcyhuYW1lLCBzdGFydCkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBzdXBlci5oYXMobmFtZSwgc3RhcnQpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldChuYW1lOiBTdHJpbmcsIHN0YXJ0OiBTY3JpcHRhYmxlKTogQW55PyB7CiAgICAgICAgaWYgKG5hbWUubGVuZ3RoID4gMyAmJiBuYW1lLnN0YXJ0c1dpdGgoInNldCIpKSB7CiAgICAgICAgICAgIHZhbCBuYW1lID0gbmFtZS5zdWJzdHJpbmcoMykucmVwbGFjZUZpcnN0Q2hhciB7IGl0Lmxvd2VyY2FzZSgpIH0KICAgICAgICAgICAgaWYgKHN1cGVyLmhhcyhuYW1lLCBzdGFydCkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBOT1RfRk9VTkQKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gc3VwZXIuZ2V0KG5hbWUsIHN0YXJ0KQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBwdXQoCiAgICAgICAgbmFtZTogU3RyaW5nPywKICAgICAgICBzdGFydDogU2NyaXB0YWJsZT8sCiAgICAgICAgdmFsdWU6IEFueT8KICAgICkgewogICAgICAgIC8vIGRvIG5vdGhpbmcKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICB2YWwgZmFjdG9yeSA9IEphdmFPYmplY3RXcmFwRmFjdG9yeSB7IHNjb3BlLCBqYXZhT2JqZWN0LCBzdGF0aWNUeXBlIC0+CiAgICAgICAgICAgIFJlYWRPbmx5SmF2YU9iamVjdChzY29wZSwgamF2YU9iamVjdCwgc3RhdGljVHlwZSkKICAgICAgICB9CiAgICB9Cgp9Cg==
+package com.script.rhino
+
+import org.mozilla.javascript.NativeJavaObject
+import org.mozilla.javascript.Scriptable
+
+class ReadOnlyJavaObject(scope: Scriptable?, javaObject: Any, staticType: Class<*>?) :
+    NativeJavaObject(scope, javaObject, staticType) {
+
+    override fun has(name: String, start: Scriptable): Boolean {
+        if (name.length > 3 && name.startsWith("set")) {
+            val name = name.substring(3).replaceFirstChar { it.lowercase() }
+            if (super.has(name, start)) {
+                return false
+            }
+        }
+        return super.has(name, start)
+    }
+
+    override fun get(name: String, start: Scriptable): Any? {
+        if (name.length > 3 && name.startsWith("set")) {
+            val name = name.substring(3).replaceFirstChar { it.lowercase() }
+            if (super.has(name, start)) {
+                return NOT_FOUND
+            }
+        }
+        return super.get(name, start)
+    }
+
+    override fun put(
+        name: String?,
+        start: Scriptable?,
+        value: Any?
+    ) {
+        // do nothing
+    }
+
+    companion object {
+        val factory = JavaObjectWrapFactory { scope, javaObject, staticType ->
+            ReadOnlyJavaObject(scope, javaObject, staticType)
+        }
+    }
+
+}

@@ -1,1 +1,252 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIudXRpbC5jb21tb25zLmlvOwoKLyoKICogTGljZW5zZWQgdG8gdGhlIEFwYWNoZSBTb2Z0d2FyZSBGb3VuZGF0aW9uIChBU0YpIHVuZGVyIG9uZSBvciBtb3JlCiAqIGNvbnRyaWJ1dG9yIGxpY2Vuc2UgYWdyZWVtZW50cy4gIFNlZSB0aGUgTk9USUNFIGZpbGUgZGlzdHJpYnV0ZWQgd2l0aAogKiB0aGlzIHdvcmsgZm9yIGFkZGl0aW9uYWwgaW5mb3JtYXRpb24gcmVnYXJkaW5nIGNvcHlyaWdodCBvd25lcnNoaXAuCiAqIFRoZSBBU0YgbGljZW5zZXMgdGhpcyBmaWxlIHRvIFlvdSB1bmRlciB0aGUgQXBhY2hlIExpY2Vuc2UsIFZlcnNpb24gMi4wCiAqICh0aGUgIkxpY2Vuc2UiKTsgeW91IG1heSBub3QgdXNlIHRoaXMgZmlsZSBleGNlcHQgaW4gY29tcGxpYW5jZSB3aXRoCiAqIHRoZSBMaWNlbnNlLiAgWW91IG1heSBvYnRhaW4gYSBjb3B5IG9mIHRoZSBMaWNlbnNlIGF0CiAqCiAqICAgICAgaHR0cDovL3d3dy5hcGFjaGUub3JnL2xpY2Vuc2VzL0xJQ0VOU0UtMi4wCiAqCiAqIFVubGVzcyByZXF1aXJlZCBieSBhcHBsaWNhYmxlIGxhdyBvciBhZ3JlZWQgdG8gaW4gd3JpdGluZywgc29mdHdhcmUKICogZGlzdHJpYnV0ZWQgdW5kZXIgdGhlIExpY2Vuc2UgaXMgZGlzdHJpYnV0ZWQgb24gYW4gIkFTIElTIiBCQVNJUywKICogV0lUSE9VVCBXQVJSQU5USUVTIE9SIENPTkRJVElPTlMgT0YgQU5ZIEtJTkQsIGVpdGhlciBleHByZXNzIG9yIGltcGxpZWQuCiAqIFNlZSB0aGUgTGljZW5zZSBmb3IgdGhlIHNwZWNpZmljIGxhbmd1YWdlIGdvdmVybmluZyBwZXJtaXNzaW9ucyBhbmQKICogbGltaXRhdGlvbnMgdW5kZXIgdGhlIExpY2Vuc2UuCiAqLwoKCmltcG9ydCBzdGF0aWMgbWUuYWcycy5lcHVibGliLnV0aWwuSU9VdGlsLkVPRjsKCmltcG9ydCBqYXZhLmlvLkZpbHRlcklucHV0U3RyZWFtOwppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsKaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW07CgppbXBvcnQgbWUuYWcycy5lcHVibGliLnV0aWwuSU9VdGlsOwoKCi8qKgogKiBBIFByb3h5IHN0cmVhbSB3aGljaCBhY3RzIGFzIGV4cGVjdGVkLCB0aGF0IGlzIGl0IHBhc3NlcyB0aGUgbWV0aG9kCiAqIGNhbGxzIG9uIHRvIHRoZSBwcm94aWVkIHN0cmVhbSBhbmQgZG9lc24ndCBjaGFuZ2Ugd2hpY2ggbWV0aG9kcyBhcmUKICogYmVpbmcgY2FsbGVkLgogKiA8cD4KICogSXQgaXMgYW4gYWx0ZXJuYXRpdmUgYmFzZSBjbGFzcyB0byBGaWx0ZXJJbnB1dFN0cmVhbQogKiB0byBpbmNyZWFzZSByZXVzYWJpbGl0eSwgYmVjYXVzZSBGaWx0ZXJJbnB1dFN0cmVhbSBjaGFuZ2VzIHRoZQogKiBtZXRob2RzIGJlaW5nIGNhbGxlZCwgc3VjaCBhcyByZWFkKGJ5dGVbXSkgdG8gcmVhZChieXRlW10sIGludCwgaW50KS4KICogPC9wPgogKiA8cD4KICogU2VlIHRoZSBwcm90ZWN0ZWQgbWV0aG9kcyBmb3Igd2F5cyBpbiB3aGljaCBhIHN1YmNsYXNzIGNhbiBlYXNpbHkgZGVjb3JhdGUKICogYSBzdHJlYW0gd2l0aCBjdXN0b20gcHJlLSwgcG9zdC0gb3IgZXJyb3IgcHJvY2Vzc2luZyBmdW5jdGlvbmFsaXR5LgogKiA8L3A+CiAqLwpwdWJsaWMgYWJzdHJhY3QgY2xhc3MgUHJveHlJbnB1dFN0cmVhbSBleHRlbmRzIEZpbHRlcklucHV0U3RyZWFtIHsKCiAgICAvKioKICAgICAqIENvbnN0cnVjdHMgYSBuZXcgUHJveHlJbnB1dFN0cmVhbS4KICAgICAqCiAgICAgKiBAcGFyYW0gcHJveHkgdGhlIElucHV0U3RyZWFtIHRvIGRlbGVnYXRlIHRvCiAgICAgKi8KICAgIHB1YmxpYyBQcm94eUlucHV0U3RyZWFtKGZpbmFsIElucHV0U3RyZWFtIHByb3h5KSB7CiAgICAgICAgc3VwZXIocHJveHkpOwogICAgICAgIC8vIHRoZSBwcm94eSBpcyBzdG9yZWQgaW4gYSBwcm90ZWN0ZWQgc3VwZXJjbGFzcyB2YXJpYWJsZSBuYW1lZCAnaW4nCiAgICB9CgogICAgLyoqCiAgICAgKiBJbnZva2VzIHRoZSBkZWxlZ2F0ZSdzIDxjb2RlPnJlYWQoKTwvY29kZT4gbWV0aG9kLgogICAgICoKICAgICAqIEByZXR1cm4gdGhlIGJ5dGUgcmVhZCBvciAtMSBpZiB0aGUgZW5kIG9mIHN0cmVhbQogICAgICogQHRocm93cyBJT0V4Y2VwdGlvbiBpZiBhbiBJL08gZXJyb3Igb2NjdXJzCiAgICAgKi8KICAgIEBPdmVycmlkZQogICAgcHVibGljIGludCByZWFkKCkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBiZWZvcmVSZWFkKDEpOwogICAgICAgICAgICBmaW5hbCBpbnQgYiA9IGluLnJlYWQoKTsKICAgICAgICAgICAgYWZ0ZXJSZWFkKGIgIT0gRU9GID8gMSA6IEVPRik7CiAgICAgICAgICAgIHJldHVybiBiOwogICAgICAgIH0gY2F0Y2ggKGZpbmFsIElPRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgaGFuZGxlSU9FeGNlcHRpb24oZSk7CiAgICAgICAgICAgIHJldHVybiBFT0Y7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogSW52b2tlcyB0aGUgZGVsZWdhdGUncyA8Y29kZT5yZWFkKGJ5dGVbXSk8L2NvZGU+IG1ldGhvZC4KICAgICAqCiAgICAgKiBAcGFyYW0gYnRzIHRoZSBidWZmZXIgdG8gcmVhZCB0aGUgYnl0ZXMgaW50bwogICAgICogQHJldHVybiB0aGUgbnVtYmVyIG9mIGJ5dGVzIHJlYWQgb3IgRU9GIGlmIHRoZSBlbmQgb2Ygc3RyZWFtCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uIGlmIGFuIEkvTyBlcnJvciBvY2N1cnMKICAgICAqLwogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgaW50IHJlYWQoZmluYWwgYnl0ZVtdIGJ0cykgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBiZWZvcmVSZWFkKElPVXRpbC5sZW5ndGgoYnRzKSk7CiAgICAgICAgICAgIGZpbmFsIGludCBuID0gaW4ucmVhZChidHMpOwogICAgICAgICAgICBhZnRlclJlYWQobik7CiAgICAgICAgICAgIHJldHVybiBuOwogICAgICAgIH0gY2F0Y2ggKGZpbmFsIElPRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgaGFuZGxlSU9FeGNlcHRpb24oZSk7CiAgICAgICAgICAgIHJldHVybiBFT0Y7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogSW52b2tlcyB0aGUgZGVsZWdhdGUncyA8Y29kZT5yZWFkKGJ5dGVbXSwgaW50LCBpbnQpPC9jb2RlPiBtZXRob2QuCiAgICAgKgogICAgICogQHBhcmFtIGJ0cyB0aGUgYnVmZmVyIHRvIHJlYWQgdGhlIGJ5dGVzIGludG8KICAgICAqIEBwYXJhbSBvZmYgVGhlIHN0YXJ0IG9mZnNldAogICAgICogQHBhcmFtIGxlbiBUaGUgbnVtYmVyIG9mIGJ5dGVzIHRvIHJlYWQKICAgICAqIEByZXR1cm4gdGhlIG51bWJlciBvZiBieXRlcyByZWFkIG9yIC0xIGlmIHRoZSBlbmQgb2Ygc3RyZWFtCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uIGlmIGFuIEkvTyBlcnJvciBvY2N1cnMKICAgICAqLwogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgaW50IHJlYWQoZmluYWwgYnl0ZVtdIGJ0cywgZmluYWwgaW50IG9mZiwgZmluYWwgaW50IGxlbikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBiZWZvcmVSZWFkKGxlbik7CiAgICAgICAgICAgIGZpbmFsIGludCBuID0gaW4ucmVhZChidHMsIG9mZiwgbGVuKTsKICAgICAgICAgICAgYWZ0ZXJSZWFkKG4pOwogICAgICAgICAgICByZXR1cm4gbjsKICAgICAgICB9IGNhdGNoIChmaW5hbCBJT0V4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIGhhbmRsZUlPRXhjZXB0aW9uKGUpOwogICAgICAgICAgICByZXR1cm4gRU9GOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIEludm9rZXMgdGhlIGRlbGVnYXRlJ3MgPGNvZGU+c2tpcChsb25nKTwvY29kZT4gbWV0aG9kLgogICAgICoKICAgICAqIEBwYXJhbSBsbiB0aGUgbnVtYmVyIG9mIGJ5dGVzIHRvIHNraXAKICAgICAqIEByZXR1cm4gdGhlIGFjdHVhbCBudW1iZXIgb2YgYnl0ZXMgc2tpcHBlZAogICAgICogQHRocm93cyBJT0V4Y2VwdGlvbiBpZiBhbiBJL08gZXJyb3Igb2NjdXJzCiAgICAgKi8KICAgIEBPdmVycmlkZQogICAgcHVibGljIGxvbmcgc2tpcChmaW5hbCBsb25nIGxuKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJldHVybiBpbi5za2lwKGxuKTsKICAgICAgICB9IGNhdGNoIChmaW5hbCBJT0V4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIGhhbmRsZUlPRXhjZXB0aW9uKGUpOwogICAgICAgICAgICByZXR1cm4gMDsKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBJbnZva2VzIHRoZSBkZWxlZ2F0ZSdzIDxjb2RlPmF2YWlsYWJsZSgpPC9jb2RlPiBtZXRob2QuCiAgICAgKgogICAgICogQHJldHVybiB0aGUgbnVtYmVyIG9mIGF2YWlsYWJsZSBieXRlcwogICAgICogQHRocm93cyBJT0V4Y2VwdGlvbiBpZiBhbiBJL08gZXJyb3Igb2NjdXJzCiAgICAgKi8KICAgIEBPdmVycmlkZQogICAgcHVibGljIGludCBhdmFpbGFibGUoKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJldHVybiBzdXBlci5hdmFpbGFibGUoKTsKICAgICAgICB9IGNhdGNoIChmaW5hbCBJT0V4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIGhhbmRsZUlPRXhjZXB0aW9uKGUpOwogICAgICAgICAgICByZXR1cm4gMDsKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBJbnZva2VzIHRoZSBkZWxlZ2F0ZSdzIDxjb2RlPmNsb3NlKCk8L2NvZGU+IG1ldGhvZC4KICAgICAqCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uIGlmIGFuIEkvTyBlcnJvciBvY2N1cnMKICAgICAqLwogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBjbG9zZSgpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgSU9VdGlsLmNsb3NlKGluLCB0aGlzOjpoYW5kbGVJT0V4Y2VwdGlvbik7CiAgICB9CgogICAgLyoqCiAgICAgKiBJbnZva2VzIHRoZSBkZWxlZ2F0ZSdzIDxjb2RlPm1hcmsoaW50KTwvY29kZT4gbWV0aG9kLgogICAgICoKICAgICAqIEBwYXJhbSByZWFkbGltaXQgcmVhZCBhaGVhZCBsaW1pdAogICAgICovCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBzeW5jaHJvbml6ZWQgdm9pZCBtYXJrKGZpbmFsIGludCByZWFkbGltaXQpIHsKICAgICAgICBpbi5tYXJrKHJlYWRsaW1pdCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBJbnZva2VzIHRoZSBkZWxlZ2F0ZSdzIDxjb2RlPnJlc2V0KCk8L2NvZGU+IG1ldGhvZC4KICAgICAqCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uIGlmIGFuIEkvTyBlcnJvciBvY2N1cnMKICAgICAqLwogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgc3luY2hyb25pemVkIHZvaWQgcmVzZXQoKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGluLnJlc2V0KCk7CiAgICAgICAgfSBjYXRjaCAoZmluYWwgSU9FeGNlcHRpb24gZSkgewogICAgICAgICAgICBoYW5kbGVJT0V4Y2VwdGlvbihlKTsKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBJbnZva2VzIHRoZSBkZWxlZ2F0ZSdzIDxjb2RlPm1hcmtTdXBwb3J0ZWQoKTwvY29kZT4gbWV0aG9kLgogICAgICoKICAgICAqIEByZXR1cm4gdHJ1ZSBpZiBtYXJrIGlzIHN1cHBvcnRlZCwgb3RoZXJ3aXNlIGZhbHNlCiAgICAgKi8KICAgIEBPdmVycmlkZQogICAgcHVibGljIGJvb2xlYW4gbWFya1N1cHBvcnRlZCgpIHsKICAgICAgICByZXR1cm4gaW4ubWFya1N1cHBvcnRlZCgpOwogICAgfQoKICAgIC8qKgogICAgICogSW52b2tlZCBieSB0aGUgcmVhZCBtZXRob2RzIGJlZm9yZSB0aGUgY2FsbCBpcyBwcm94aWVkLiBUaGUgbnVtYmVyCiAgICAgKiBvZiBieXRlcyB0aGF0IHRoZSBjYWxsZXIgd2FudGVkIHRvIHJlYWQgKDEgZm9yIHRoZSB7QGxpbmsgI3JlYWQoKX0KICAgICAqIG1ldGhvZCwgYnVmZmVyIGxlbmd0aCBmb3Ige0BsaW5rICNyZWFkKGJ5dGVbXSl9LCBldGMuKSBpcyBnaXZlbiBhcwogICAgICogYW4gYXJndW1lbnQuCiAgICAgKiA8cD4KICAgICAqIFN1YmNsYXNzZXMgY2FuIG92ZXJyaWRlIHRoaXMgbWV0aG9kIHRvIGFkZCBjb21tb24gcHJlLXByb2Nlc3NpbmcKICAgICAqIGZ1bmN0aW9uYWxpdHkgd2l0aG91dCBoYXZpbmcgdG8gb3ZlcnJpZGUgYWxsIHRoZSByZWFkIG1ldGhvZHMuCiAgICAgKiBUaGUgZGVmYXVsdCBpbXBsZW1lbnRhdGlvbiBkb2VzIG5vdGhpbmcuCiAgICAgKiA8cD4KICAgICAqIE5vdGUgdGhpcyBtZXRob2QgaXMgPGVtPm5vdDwvZW0+IGNhbGxlZCBmcm9tIHtAbGluayAjc2tpcChsb25nKX0gb3IKICAgICAqIHtAbGluayAjcmVzZXQoKX0uIFlvdSBuZWVkIHRvIGV4cGxpY2l0bHkgb3ZlcnJpZGUgdGhvc2UgbWV0aG9kcyBpZgogICAgICogeW91IHdhbnQgdG8gYWRkIHByZS1wcm9jZXNzaW5nIHN0ZXBzIGFsc28gdG8gdGhlbS4KICAgICAqCiAgICAgKiBAcGFyYW0gbiBudW1iZXIgb2YgYnl0ZXMgdGhhdCB0aGUgY2FsbGVyIGFza2VkIHRvIGJlIHJlYWQKICAgICAqIEBzaW5jZSAyLjAKICAgICAqLwogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCgogICAgcHJvdGVjdGVkIHZvaWQgYmVmb3JlUmVhZChmaW5hbCBpbnQgbikgewogICAgICAgIC8vIG5vLW9wCiAgICB9CgogICAgLyoqCiAgICAgKiBJbnZva2VkIGJ5IHRoZSByZWFkIG1ldGhvZHMgYWZ0ZXIgdGhlIHByb3hpZWQgY2FsbCBoYXMgcmV0dXJuZWQKICAgICAqIHN1Y2Nlc3NmdWxseS4gVGhlIG51bWJlciBvZiBieXRlcyByZXR1cm5lZCB0byB0aGUgY2FsbGVyIChvciAtMSBpZgogICAgICogdGhlIGVuZCBvZiBzdHJlYW0gd2FzIHJlYWNoZWQpIGlzIGdpdmVuIGFzIGFuIGFyZ3VtZW50LgogICAgICogPHA+CiAgICAgKiBTdWJjbGFzc2VzIGNhbiBvdmVycmlkZSB0aGlzIG1ldGhvZCB0byBhZGQgY29tbW9uIHBvc3QtcHJvY2Vzc2luZwogICAgICogZnVuY3Rpb25hbGl0eSB3aXRob3V0IGhhdmluZyB0byBvdmVycmlkZSBhbGwgdGhlIHJlYWQgbWV0aG9kcy4KICAgICAqIFRoZSBkZWZhdWx0IGltcGxlbWVudGF0aW9uIGRvZXMgbm90aGluZy4KICAgICAqIDxwPgogICAgICogTm90ZSB0aGlzIG1ldGhvZCBpcyA8ZW0+bm90PC9lbT4gY2FsbGVkIGZyb20ge0BsaW5rICNza2lwKGxvbmcpfSBvcgogICAgICoge0BsaW5rICNyZXNldCgpfS4gWW91IG5lZWQgdG8gZXhwbGljaXRseSBvdmVycmlkZSB0aG9zZSBtZXRob2RzIGlmCiAgICAgKiB5b3Ugd2FudCB0byBhZGQgcG9zdC1wcm9jZXNzaW5nIHN0ZXBzIGFsc28gdG8gdGhlbS4KICAgICAqCiAgICAgKiBAcGFyYW0gbiBudW1iZXIgb2YgYnl0ZXMgcmVhZCwgb3IgLTEgaWYgdGhlIGVuZCBvZiBzdHJlYW0gd2FzIHJlYWNoZWQKICAgICAqIEBzaW5jZSAyLjAKICAgICAqLwogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCiAgICBwcm90ZWN0ZWQgdm9pZCBhZnRlclJlYWQoZmluYWwgaW50IG4pIHsKICAgICAgICAvLyBuby1vcAogICAgfQoKICAgIC8qKgogICAgICogSGFuZGxlIGFueSBJT0V4Y2VwdGlvbnMgdGhyb3duLgogICAgICogPHA+CiAgICAgKiBUaGlzIG1ldGhvZCBwcm92aWRlcyBhIHBvaW50IHRvIGltcGxlbWVudCBjdXN0b20gZXhjZXB0aW9uCiAgICAgKiBoYW5kbGluZy4gVGhlIGRlZmF1bHQgYmVoYXZpb3IgaXMgdG8gcmUtdGhyb3cgdGhlIGV4Y2VwdGlvbi4KICAgICAqCiAgICAgKiBAcGFyYW0gZSBUaGUgSU9FeGNlcHRpb24gdGhyb3duCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uIGlmIGFuIEkvTyBlcnJvciBvY2N1cnMKICAgICAqIEBzaW5jZSAyLjAKICAgICAqLwogICAgcHJvdGVjdGVkIHZvaWQgaGFuZGxlSU9FeGNlcHRpb24oZmluYWwgSU9FeGNlcHRpb24gZSkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICB0aHJvdyBlOwogICAgfQoKfQo=
+package me.ag2s.epublib.util.commons.io;
+
+/*
+ * Licensed to the Apache Software Foundation (ASF) under one or more
+ * contributor license agreements.  See the NOTICE file distributed with
+ * this work for additional information regarding copyright ownership.
+ * The ASF licenses this file to You under the Apache License, Version 2.0
+ * (the "License"); you may not use this file except in compliance with
+ * the License.  You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+
+import static me.ag2s.epublib.util.IOUtil.EOF;
+
+import java.io.FilterInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+
+import me.ag2s.epublib.util.IOUtil;
+
+
+/**
+ * A Proxy stream which acts as expected, that is it passes the method
+ * calls on to the proxied stream and doesn't change which methods are
+ * being called.
+ * <p>
+ * It is an alternative base class to FilterInputStream
+ * to increase reusability, because FilterInputStream changes the
+ * methods being called, such as read(byte[]) to read(byte[], int, int).
+ * </p>
+ * <p>
+ * See the protected methods for ways in which a subclass can easily decorate
+ * a stream with custom pre-, post- or error processing functionality.
+ * </p>
+ */
+public abstract class ProxyInputStream extends FilterInputStream {
+
+    /**
+     * Constructs a new ProxyInputStream.
+     *
+     * @param proxy the InputStream to delegate to
+     */
+    public ProxyInputStream(final InputStream proxy) {
+        super(proxy);
+        // the proxy is stored in a protected superclass variable named 'in'
+    }
+
+    /**
+     * Invokes the delegate's <code>read()</code> method.
+     *
+     * @return the byte read or -1 if the end of stream
+     * @throws IOException if an I/O error occurs
+     */
+    @Override
+    public int read() throws IOException {
+        try {
+            beforeRead(1);
+            final int b = in.read();
+            afterRead(b != EOF ? 1 : EOF);
+            return b;
+        } catch (final IOException e) {
+            handleIOException(e);
+            return EOF;
+        }
+    }
+
+    /**
+     * Invokes the delegate's <code>read(byte[])</code> method.
+     *
+     * @param bts the buffer to read the bytes into
+     * @return the number of bytes read or EOF if the end of stream
+     * @throws IOException if an I/O error occurs
+     */
+    @Override
+    public int read(final byte[] bts) throws IOException {
+        try {
+            beforeRead(IOUtil.length(bts));
+            final int n = in.read(bts);
+            afterRead(n);
+            return n;
+        } catch (final IOException e) {
+            handleIOException(e);
+            return EOF;
+        }
+    }
+
+    /**
+     * Invokes the delegate's <code>read(byte[], int, int)</code> method.
+     *
+     * @param bts the buffer to read the bytes into
+     * @param off The start offset
+     * @param len The number of bytes to read
+     * @return the number of bytes read or -1 if the end of stream
+     * @throws IOException if an I/O error occurs
+     */
+    @Override
+    public int read(final byte[] bts, final int off, final int len) throws IOException {
+        try {
+            beforeRead(len);
+            final int n = in.read(bts, off, len);
+            afterRead(n);
+            return n;
+        } catch (final IOException e) {
+            handleIOException(e);
+            return EOF;
+        }
+    }
+
+    /**
+     * Invokes the delegate's <code>skip(long)</code> method.
+     *
+     * @param ln the number of bytes to skip
+     * @return the actual number of bytes skipped
+     * @throws IOException if an I/O error occurs
+     */
+    @Override
+    public long skip(final long ln) throws IOException {
+        try {
+            return in.skip(ln);
+        } catch (final IOException e) {
+            handleIOException(e);
+            return 0;
+        }
+    }
+
+    /**
+     * Invokes the delegate's <code>available()</code> method.
+     *
+     * @return the number of available bytes
+     * @throws IOException if an I/O error occurs
+     */
+    @Override
+    public int available() throws IOException {
+        try {
+            return super.available();
+        } catch (final IOException e) {
+            handleIOException(e);
+            return 0;
+        }
+    }
+
+    /**
+     * Invokes the delegate's <code>close()</code> method.
+     *
+     * @throws IOException if an I/O error occurs
+     */
+    @Override
+    public void close() throws IOException {
+        IOUtil.close(in, this::handleIOException);
+    }
+
+    /**
+     * Invokes the delegate's <code>mark(int)</code> method.
+     *
+     * @param readlimit read ahead limit
+     */
+    @Override
+    public synchronized void mark(final int readlimit) {
+        in.mark(readlimit);
+    }
+
+    /**
+     * Invokes the delegate's <code>reset()</code> method.
+     *
+     * @throws IOException if an I/O error occurs
+     */
+    @Override
+    public synchronized void reset() throws IOException {
+        try {
+            in.reset();
+        } catch (final IOException e) {
+            handleIOException(e);
+        }
+    }
+
+    /**
+     * Invokes the delegate's <code>markSupported()</code> method.
+     *
+     * @return true if mark is supported, otherwise false
+     */
+    @Override
+    public boolean markSupported() {
+        return in.markSupported();
+    }
+
+    /**
+     * Invoked by the read methods before the call is proxied. The number
+     * of bytes that the caller wanted to read (1 for the {@link #read()}
+     * method, buffer length for {@link #read(byte[])}, etc.) is given as
+     * an argument.
+     * <p>
+     * Subclasses can override this method to add common pre-processing
+     * functionality without having to override all the read methods.
+     * The default implementation does nothing.
+     * <p>
+     * Note this method is <em>not</em> called from {@link #skip(long)} or
+     * {@link #reset()}. You need to explicitly override those methods if
+     * you want to add pre-processing steps also to them.
+     *
+     * @param n number of bytes that the caller asked to be read
+     * @since 2.0
+     */
+    @SuppressWarnings("unused")
+
+    protected void beforeRead(final int n) {
+        // no-op
+    }
+
+    /**
+     * Invoked by the read methods after the proxied call has returned
+     * successfully. The number of bytes returned to the caller (or -1 if
+     * the end of stream was reached) is given as an argument.
+     * <p>
+     * Subclasses can override this method to add common post-processing
+     * functionality without having to override all the read methods.
+     * The default implementation does nothing.
+     * <p>
+     * Note this method is <em>not</em> called from {@link #skip(long)} or
+     * {@link #reset()}. You need to explicitly override those methods if
+     * you want to add post-processing steps also to them.
+     *
+     * @param n number of bytes read, or -1 if the end of stream was reached
+     * @since 2.0
+     */
+    @SuppressWarnings("unused")
+    protected void afterRead(final int n) {
+        // no-op
+    }
+
+    /**
+     * Handle any IOExceptions thrown.
+     * <p>
+     * This method provides a point to implement custom exception
+     * handling. The default behavior is to re-throw the exception.
+     *
+     * @param e The IOException thrown
+     * @throws IOException if an I/O error occurs
+     * @since 2.0
+     */
+    protected void handleIOException(final IOException e) throws IOException {
+        throw e;
+    }
+
+}

@@ -1,1 +1,140 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEFycmF5RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5Db3VudERvd25MYXRjaAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuRXhlY3V0b3JzCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5UaW1lVW5pdAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuYXRvbWljLkF0b21pY0ludGVnZXIKCmNsYXNzIEVwdWJEaXJlY3RSZXNvdXJjZUNhY2hlVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgcmV1c2VzIHNtYWxsIHJlc291cmNlcyB3aXRob3V0IGxvYWRpbmcgdHdpY2VgKCkgewogICAgICAgIHZhbCBjYWNoZSA9IEVwdWJEaXJlY3RSZXNvdXJjZUNhY2hlKG1heEVudHJ5Qnl0ZXMgPSA4LCBtYXhUb3RhbEJ5dGVzID0gMTYpCiAgICAgICAgdmFyIGxvYWRzID0gMAoKICAgICAgICByZXBlYXQoMikgewogICAgICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhieXRlQXJyYXlPZigxLCAyLCAzKSwgY2FjaGUuZ2V0T3JMb2FkKCJpbWFnZSIsIDMpIHsKICAgICAgICAgICAgICAgIGxvYWRzKysKICAgICAgICAgICAgICAgIGJ5dGVBcnJheU9mKDEsIDIsIDMpCiAgICAgICAgICAgIH0pCiAgICAgICAgfQoKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgbG9hZHMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc2tpcHMgb3ZlcnNpemVkIGFuZCB1bmtub3duIHJlc291cmNlc2AoKSB7CiAgICAgICAgdmFsIGNhY2hlID0gRXB1YkRpcmVjdFJlc291cmNlQ2FjaGUobWF4RW50cnlCeXRlcyA9IDQsIG1heFRvdGFsQnl0ZXMgPSA4KQogICAgICAgIHZhciBsb2FkcyA9IDAKCiAgICAgICAgYXNzZXJ0TnVsbChjYWNoZS5nZXRPckxvYWQoImxhcmdlIiwgNSkgeyBsb2FkcysrOyBCeXRlQXJyYXkoNSkgfSkKICAgICAgICBhc3NlcnROdWxsKGNhY2hlLmdldE9yTG9hZCgidW5rbm93biIsIG51bGwpIHsgbG9hZHMrKzsgQnl0ZUFycmF5KDEpIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIGxvYWRzKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGV2aWN0cyBsZWFzdCByZWNlbnRseSB1c2VkIGVudHJpZXMgd2l0aGluIGJ5dGUgYnVkZ2V0YCgpIHsKICAgICAgICB2YWwgY2FjaGUgPSBFcHViRGlyZWN0UmVzb3VyY2VDYWNoZShtYXhFbnRyeUJ5dGVzID0gNCwgbWF4VG90YWxCeXRlcyA9IDYpCiAgICAgICAgY2FjaGUuZ2V0T3JMb2FkKCJhIiwgMykgeyBieXRlQXJyYXlPZigxLCAxLCAxKSB9CiAgICAgICAgY2FjaGUuZ2V0T3JMb2FkKCJiIiwgMykgeyBieXRlQXJyYXlPZigyLCAyLCAyKSB9CiAgICAgICAgY2FjaGUuZ2V0T3JMb2FkKCJhIiwgMykgeyBlcnJvcigiYSBtdXN0IGJlIGNhY2hlZCIpIH0KICAgICAgICBjYWNoZS5nZXRPckxvYWQoImMiLCAzKSB7IGJ5dGVBcnJheU9mKDMsIDMsIDMpIH0KICAgICAgICB2YXIgcmVsb2FkcyA9IDAKCiAgICAgICAgY2FjaGUuZ2V0T3JMb2FkKCJiIiwgMykgeyByZWxvYWRzKys7IGJ5dGVBcnJheU9mKDIsIDIsIDIpIH0KCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHJlbG9hZHMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY29hbGVzY2VzIGNvbmN1cnJlbnQgbG9hZHMgZm9yIHRoZSBzYW1lIHJlc291cmNlYCgpIHsKICAgICAgICB2YWwgY2FjaGUgPSBFcHViRGlyZWN0UmVzb3VyY2VDYWNoZShtYXhFbnRyeUJ5dGVzID0gOCwgbWF4VG90YWxCeXRlcyA9IDE2KQogICAgICAgIHZhbCBwb29sID0gRXhlY3V0b3JzLm5ld0ZpeGVkVGhyZWFkUG9vbCgyKQogICAgICAgIHZhbCBsb2FkZXJFbnRlcmVkID0gQ291bnREb3duTGF0Y2goMSkKICAgICAgICB2YWwgcmVsZWFzZUxvYWRlciA9IENvdW50RG93bkxhdGNoKDEpCiAgICAgICAgdmFsIGxvYWRzID0gQXRvbWljSW50ZWdlcigpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIGZpcnN0ID0gcG9vbC5zdWJtaXQ8Qnl0ZUFycmF5Pz4gewogICAgICAgICAgICAgICAgY2FjaGUuZ2V0T3JMb2FkKCJzaGFyZWQuY3NzIiwgMykgewogICAgICAgICAgICAgICAgICAgIGxvYWRzLmluY3JlbWVudEFuZEdldCgpCiAgICAgICAgICAgICAgICAgICAgbG9hZGVyRW50ZXJlZC5jb3VudERvd24oKQogICAgICAgICAgICAgICAgICAgIHJlbGVhc2VMb2FkZXIuYXdhaXQoKQogICAgICAgICAgICAgICAgICAgIGJ5dGVBcnJheU9mKDEsIDIsIDMpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXNzZXJ0VHJ1ZShsb2FkZXJFbnRlcmVkLmF3YWl0KDIsIFRpbWVVbml0LlNFQ09ORFMpKQogICAgICAgICAgICB2YWwgc2Vjb25kID0gcG9vbC5zdWJtaXQ8Qnl0ZUFycmF5Pz4gewogICAgICAgICAgICAgICAgY2FjaGUuZ2V0T3JMb2FkKCJzaGFyZWQuY3NzIiwgMykgewogICAgICAgICAgICAgICAgICAgIGxvYWRzLmluY3JlbWVudEFuZEdldCgpCiAgICAgICAgICAgICAgICAgICAgYnl0ZUFycmF5T2YoNCwgNSwgNikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICByZWxlYXNlTG9hZGVyLmNvdW50RG93bigpCgogICAgICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhieXRlQXJyYXlPZigxLCAyLCAzKSwgZmlyc3QuZ2V0KDIsIFRpbWVVbml0LlNFQ09ORFMpKQogICAgICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhieXRlQXJyYXlPZigxLCAyLCAzKSwgc2Vjb25kLmdldCgyLCBUaW1lVW5pdC5TRUNPTkRTKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIGxvYWRzLmdldCgpKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJlbGVhc2VMb2FkZXIuY291bnREb3duKCkKICAgICAgICAgICAgcG9vbC5zaHV0ZG93bk5vdygpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGRpZmZlcmVudCByZXNvdXJjZXMgc3RpbGwgbG9hZCBjb25jdXJyZW50bHlgKCkgewogICAgICAgIHZhbCBjYWNoZSA9IEVwdWJEaXJlY3RSZXNvdXJjZUNhY2hlKG1heEVudHJ5Qnl0ZXMgPSA4LCBtYXhUb3RhbEJ5dGVzID0gMTYpCiAgICAgICAgdmFsIHBvb2wgPSBFeGVjdXRvcnMubmV3Rml4ZWRUaHJlYWRQb29sKDIpCiAgICAgICAgdmFsIGxvYWRlcnNFbnRlcmVkID0gQ291bnREb3duTGF0Y2goMikKICAgICAgICB2YWwgcmVsZWFzZUxvYWRlcnMgPSBDb3VudERvd25MYXRjaCgxKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBmaXJzdCA9IHBvb2wuc3VibWl0PEJ5dGVBcnJheT8+IHsKICAgICAgICAgICAgICAgIGNhY2hlLmdldE9yTG9hZCgiYS5jc3MiLCAxKSB7CiAgICAgICAgICAgICAgICAgICAgbG9hZGVyc0VudGVyZWQuY291bnREb3duKCkKICAgICAgICAgICAgICAgICAgICByZWxlYXNlTG9hZGVycy5hd2FpdCgpCiAgICAgICAgICAgICAgICAgICAgYnl0ZUFycmF5T2YoMSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgc2Vjb25kID0gcG9vbC5zdWJtaXQ8Qnl0ZUFycmF5Pz4gewogICAgICAgICAgICAgICAgY2FjaGUuZ2V0T3JMb2FkKCJiLmNzcyIsIDEpIHsKICAgICAgICAgICAgICAgICAgICBsb2FkZXJzRW50ZXJlZC5jb3VudERvd24oKQogICAgICAgICAgICAgICAgICAgIHJlbGVhc2VMb2FkZXJzLmF3YWl0KCkKICAgICAgICAgICAgICAgICAgICBieXRlQXJyYXlPZigyKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBhc3NlcnRUcnVlKGxvYWRlcnNFbnRlcmVkLmF3YWl0KDIsIFRpbWVVbml0LlNFQ09ORFMpKQogICAgICAgICAgICByZWxlYXNlTG9hZGVycy5jb3VudERvd24oKQogICAgICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhieXRlQXJyYXlPZigxKSwgZmlyc3QuZ2V0KDIsIFRpbWVVbml0LlNFQ09ORFMpKQogICAgICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhieXRlQXJyYXlPZigyKSwgc2Vjb25kLmdldCgyLCBUaW1lVW5pdC5TRUNPTkRTKSkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICByZWxlYXNlTG9hZGVycy5jb3VudERvd24oKQogICAgICAgICAgICBwb29sLnNodXRkb3duTm93KCkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZmFpbGVkIGxvYWQgY2FuIGJlIHJldHJpZWRgKCkgewogICAgICAgIHZhbCBjYWNoZSA9IEVwdWJEaXJlY3RSZXNvdXJjZUNhY2hlKG1heEVudHJ5Qnl0ZXMgPSA4LCBtYXhUb3RhbEJ5dGVzID0gMTYpCiAgICAgICAgdmFsIGxvYWRzID0gQXRvbWljSW50ZWdlcigpCgogICAgICAgIHZhbCBmYWlsdXJlID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBjYWNoZS5nZXRPckxvYWQoInJldHJ5LmNzcyIsIDMpIHsKICAgICAgICAgICAgICAgIGxvYWRzLmluY3JlbWVudEFuZEdldCgpCiAgICAgICAgICAgICAgICBlcnJvcigiZmlyc3QgbG9hZCBmYWlsZWQiKQogICAgICAgICAgICB9CiAgICAgICAgfS5leGNlcHRpb25Pck51bGwoKQogICAgICAgIHZhbCByZWNvdmVyZWQgPSBjYWNoZS5nZXRPckxvYWQoInJldHJ5LmNzcyIsIDMpIHsKICAgICAgICAgICAgbG9hZHMuaW5jcmVtZW50QW5kR2V0KCkKICAgICAgICAgICAgYnl0ZUFycmF5T2YoMSwgMiwgMykKICAgICAgICB9CgogICAgICAgIGFzc2VydFRydWUoZmFpbHVyZSBpcyBJbGxlZ2FsU3RhdGVFeGNlcHRpb24pCiAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMoYnl0ZUFycmF5T2YoMSwgMiwgMyksIHJlY292ZXJlZCkKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgbG9hZHMuZ2V0KCkpCiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.direct
+
+import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.util.concurrent.CountDownLatch
+import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.atomic.AtomicInteger
+
+class EpubDirectResourceCacheTest {
+
+    @Test
+    fun `reuses small resources without loading twice`() {
+        val cache = EpubDirectResourceCache(maxEntryBytes = 8, maxTotalBytes = 16)
+        var loads = 0
+
+        repeat(2) {
+            assertArrayEquals(byteArrayOf(1, 2, 3), cache.getOrLoad("image", 3) {
+                loads++
+                byteArrayOf(1, 2, 3)
+            })
+        }
+
+        assertEquals(1, loads)
+    }
+
+    @Test
+    fun `skips oversized and unknown resources`() {
+        val cache = EpubDirectResourceCache(maxEntryBytes = 4, maxTotalBytes = 8)
+        var loads = 0
+
+        assertNull(cache.getOrLoad("large", 5) { loads++; ByteArray(5) })
+        assertNull(cache.getOrLoad("unknown", null) { loads++; ByteArray(1) })
+        assertEquals(0, loads)
+    }
+
+    @Test
+    fun `evicts least recently used entries within byte budget`() {
+        val cache = EpubDirectResourceCache(maxEntryBytes = 4, maxTotalBytes = 6)
+        cache.getOrLoad("a", 3) { byteArrayOf(1, 1, 1) }
+        cache.getOrLoad("b", 3) { byteArrayOf(2, 2, 2) }
+        cache.getOrLoad("a", 3) { error("a must be cached") }
+        cache.getOrLoad("c", 3) { byteArrayOf(3, 3, 3) }
+        var reloads = 0
+
+        cache.getOrLoad("b", 3) { reloads++; byteArrayOf(2, 2, 2) }
+
+        assertEquals(1, reloads)
+    }
+
+    @Test
+    fun `coalesces concurrent loads for the same resource`() {
+        val cache = EpubDirectResourceCache(maxEntryBytes = 8, maxTotalBytes = 16)
+        val pool = Executors.newFixedThreadPool(2)
+        val loaderEntered = CountDownLatch(1)
+        val releaseLoader = CountDownLatch(1)
+        val loads = AtomicInteger()
+        try {
+            val first = pool.submit<ByteArray?> {
+                cache.getOrLoad("shared.css", 3) {
+                    loads.incrementAndGet()
+                    loaderEntered.countDown()
+                    releaseLoader.await()
+                    byteArrayOf(1, 2, 3)
+                }
+            }
+            assertTrue(loaderEntered.await(2, TimeUnit.SECONDS))
+            val second = pool.submit<ByteArray?> {
+                cache.getOrLoad("shared.css", 3) {
+                    loads.incrementAndGet()
+                    byteArrayOf(4, 5, 6)
+                }
+            }
+            releaseLoader.countDown()
+
+            assertArrayEquals(byteArrayOf(1, 2, 3), first.get(2, TimeUnit.SECONDS))
+            assertArrayEquals(byteArrayOf(1, 2, 3), second.get(2, TimeUnit.SECONDS))
+            assertEquals(1, loads.get())
+        } finally {
+            releaseLoader.countDown()
+            pool.shutdownNow()
+        }
+    }
+
+    @Test
+    fun `different resources still load concurrently`() {
+        val cache = EpubDirectResourceCache(maxEntryBytes = 8, maxTotalBytes = 16)
+        val pool = Executors.newFixedThreadPool(2)
+        val loadersEntered = CountDownLatch(2)
+        val releaseLoaders = CountDownLatch(1)
+        try {
+            val first = pool.submit<ByteArray?> {
+                cache.getOrLoad("a.css", 1) {
+                    loadersEntered.countDown()
+                    releaseLoaders.await()
+                    byteArrayOf(1)
+                }
+            }
+            val second = pool.submit<ByteArray?> {
+                cache.getOrLoad("b.css", 1) {
+                    loadersEntered.countDown()
+                    releaseLoaders.await()
+                    byteArrayOf(2)
+                }
+            }
+
+            assertTrue(loadersEntered.await(2, TimeUnit.SECONDS))
+            releaseLoaders.countDown()
+            assertArrayEquals(byteArrayOf(1), first.get(2, TimeUnit.SECONDS))
+            assertArrayEquals(byteArrayOf(2), second.get(2, TimeUnit.SECONDS))
+        } finally {
+            releaseLoaders.countDown()
+            pool.shutdownNow()
+        }
+    }
+
+    @Test
+    fun `failed load can be retried`() {
+        val cache = EpubDirectResourceCache(maxEntryBytes = 8, maxTotalBytes = 16)
+        val loads = AtomicInteger()
+
+        val failure = runCatching {
+            cache.getOrLoad("retry.css", 3) {
+                loads.incrementAndGet()
+                error("first load failed")
+            }
+        }.exceptionOrNull()
+        val recovered = cache.getOrLoad("retry.css", 3) {
+            loads.incrementAndGet()
+            byteArrayOf(1, 2, 3)
+        }
+
+        assertTrue(failure is IllegalStateException)
+        assertArrayEquals(byteArrayOf(1, 2, 3), recovered)
+        assertEquals(2, loads.get())
+    }
+}

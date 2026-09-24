@@ -1,1 +1,118 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIudXRpbDsKCmltcG9ydCBqYXZhLmlvLkNoYXJBcnJheVdyaXRlcjsKaW1wb3J0IGphdmEubmlvLmNoYXJzZXQuQ2hhcnNldDsKaW1wb3J0IGphdmEudXRpbC5CaXRTZXQ7CmltcG9ydCBqYXZhLnV0aWwuT2JqZWN0czsKCmltcG9ydCBrb3RsaW4udGV4dC5DaGFyc2V0czsKCnB1YmxpYyBjbGFzcyBVUkxFbmNvZGVVdGlsIHsKCiAgICBzdGF0aWMgQml0U2V0IGRvbnROZWVkRW5jb2Rpbmc7CiAgICBzdGF0aWMgZmluYWwgaW50IGNhc2VEaWZmID0gKCdhJyAtICdBJyk7CgogICAgc3RhdGljIHsKICAgICAgICBkb250TmVlZEVuY29kaW5nID0gbmV3IEJpdFNldCgyNTYpOwogICAgICAgIGludCBpOwogICAgICAgIGZvciAoaSA9ICdhJzsgaSA8PSAneic7IGkrKykgewogICAgICAgICAgICBkb250TmVlZEVuY29kaW5nLnNldChpKTsKICAgICAgICB9CiAgICAgICAgZm9yIChpID0gJ0EnOyBpIDw9ICdaJzsgaSsrKSB7CiAgICAgICAgICAgIGRvbnROZWVkRW5jb2Rpbmcuc2V0KGkpOwogICAgICAgIH0KICAgICAgICBmb3IgKGkgPSAnMCc7IGkgPD0gJzknOyBpKyspIHsKICAgICAgICAgICAgZG9udE5lZWRFbmNvZGluZy5zZXQoaSk7CiAgICAgICAgfQogICAgICAgIFN0cmluZyBtYXJrID0gIi1fLiF+KicoKSI7CiAgICAgICAgZm9yIChpID0gMDsgaSA8IG1hcmsubGVuZ3RoKCk7IGkrKykgewogICAgICAgICAgICBkb250TmVlZEVuY29kaW5nLnNldChtYXJrLmNoYXJBdChpKSk7CiAgICAgICAgfQogICAgICAgIFN0cmluZyByZXZlcnNlZCA9ICI7Lz86QCY9KyQsIyI7CiAgICAgICAgZm9yIChpID0gMDsgaSA8IHJldmVyc2VkLmxlbmd0aCgpOyBpKyspIHsKICAgICAgICAgICAgZG9udE5lZWRFbmNvZGluZy5zZXQocmV2ZXJzZWQuY2hhckF0KGkpKTsKICAgICAgICB9CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZW5jb2RlKFN0cmluZyBzLCBDaGFyc2V0IGNoYXJzZXQpIHsKICAgICAgICBPYmplY3RzLnJlcXVpcmVOb25OdWxsKGNoYXJzZXQsICJjaGFyc2V0Iik7CgogICAgICAgIGJvb2xlYW4gbmVlZFRvQ2hhbmdlID0gZmFsc2U7CiAgICAgICAgU3RyaW5nQnVpbGRlciBvdXQgPSBuZXcgU3RyaW5nQnVpbGRlcihzLmxlbmd0aCgpKTsKICAgICAgICBDaGFyQXJyYXlXcml0ZXIgY2hhckFycmF5V3JpdGVyID0gbmV3IENoYXJBcnJheVdyaXRlcigpOwoKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHMubGVuZ3RoKCk7ICkgewogICAgICAgICAgICBpbnQgYyA9IHMuY2hhckF0KGkpOwogICAgICAgICAgICAvL1N5c3RlbS5vdXQucHJpbnRsbigiRXhhbWluaW5nIGNoYXJhY3RlcjogIiArIGMpOwogICAgICAgICAgICBpZiAoZG9udE5lZWRFbmNvZGluZy5nZXQoYykpIHsKICAgICAgICAgICAgICAgIC8vU3lzdGVtLm91dC5wcmludGxuKCJTdG9yaW5nOiAiICsgYyk7CiAgICAgICAgICAgICAgICBvdXQuYXBwZW5kKChjaGFyKSBjKTsKICAgICAgICAgICAgICAgIGkrKzsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIC8vIGNvbnZlcnQgdG8gZXh0ZXJuYWwgZW5jb2RpbmcgYmVmb3JlIGhleCBjb252ZXJzaW9uCiAgICAgICAgICAgICAgICBkbyB7CiAgICAgICAgICAgICAgICAgICAgY2hhckFycmF5V3JpdGVyLndyaXRlKGMpOwogICAgICAgICAgICAgICAgICAgIC8qCiAgICAgICAgICAgICAgICAgICAgICogSWYgdGhpcyBjaGFyYWN0ZXIgcmVwcmVzZW50cyB0aGUgc3RhcnQgb2YgYSBVbmljb2RlCiAgICAgICAgICAgICAgICAgICAgICogc3Vycm9nYXRlIHBhaXIsIHRoZW4gcGFzcyBpbiB0d28gY2hhcmFjdGVycy4gSXQncyBub3QKICAgICAgICAgICAgICAgICAgICAgKiBjbGVhciB3aGF0IHNob3VsZCBiZSBkb25lIGlmIGEgYnl0ZSByZXNlcnZlZCBpbiB0aGUKICAgICAgICAgICAgICAgICAgICAgKiBzdXJyb2dhdGUgcGFpcnMgcmFuZ2Ugb2NjdXJzIG91dHNpZGUgb2YgYSBsZWdhbAogICAgICAgICAgICAgICAgICAgICAqIHN1cnJvZ2F0ZSBwYWlyLiBGb3Igbm93LCBqdXN0IHRyZWF0IGl0IGFzIGlmIGl0IHdlcmUKICAgICAgICAgICAgICAgICAgICAgKiBhbnkgb3RoZXIgY2hhcmFjdGVyLgogICAgICAgICAgICAgICAgICAgICAqLwogICAgICAgICAgICAgICAgICAgIGlmIChjID49IDB4RDgwMCAmJiBjIDw9IDB4REJGRikgewogICAgICAgICAgICAgICAgICAgICAgICAvKgogICAgICAgICAgICAgICAgICAgICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbihJbnRlZ2VyLnRvSGV4U3RyaW5nKGMpCiAgICAgICAgICAgICAgICAgICAgICAgICAgKyAiIGlzIGhpZ2ggc3Vycm9nYXRlIik7CiAgICAgICAgICAgICAgICAgICAgICAgICovCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICgoaSArIDEpIDwgcy5sZW5ndGgoKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaW50IGQgPSAoaW50KSBzLmNoYXJBdChpICsgMSk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAvKgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTeXN0ZW0ub3V0LnByaW50bG4oIlx0RXhhbWluaW5nICIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKyBJbnRlZ2VyLnRvSGV4U3RyaW5nKGQpKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICovCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoZCA+PSAweERDMDAgJiYgZCA8PSAweERGRkYpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvKgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU3lzdGVtLm91dC5wcmludGxuKCJcdCIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICsgSW50ZWdlci50b0hleFN0cmluZyhkKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKyAiIGlzIGxvdyBzdXJyb2dhdGUiKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAqLwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNoYXJBcnJheVdyaXRlci53cml0ZShkKTsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpKys7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaSsrOwogICAgICAgICAgICAgICAgfSB3aGlsZSAoaSA8IHMubGVuZ3RoKCkgJiYgIWRvbnROZWVkRW5jb2RpbmcuZ2V0KChjID0gKGludCkgcy5jaGFyQXQoaSkpKSk7CgogICAgICAgICAgICAgICAgY2hhckFycmF5V3JpdGVyLmZsdXNoKCk7CiAgICAgICAgICAgICAgICBTdHJpbmcgc3RyID0gbmV3IFN0cmluZyhjaGFyQXJyYXlXcml0ZXIudG9DaGFyQXJyYXkoKSk7CiAgICAgICAgICAgICAgICBieXRlW10gYmEgPSBzdHIuZ2V0Qnl0ZXMoY2hhcnNldCk7CiAgICAgICAgICAgICAgICBmb3IgKGludCBqID0gMDsgaiA8IGJhLmxlbmd0aDsgaisrKSB7CiAgICAgICAgICAgICAgICAgICAgb3V0LmFwcGVuZCgnJScpOwogICAgICAgICAgICAgICAgICAgIGNoYXIgY2ggPSBDaGFyYWN0ZXIuZm9yRGlnaXQoKGJhW2pdID4+IDQpICYgMHhGLCAxNik7CiAgICAgICAgICAgICAgICAgICAgLy8gY29udmVydGluZyB0byB1c2UgdXBwZXJjYXNlIGxldHRlciBhcyBwYXJ0IG9mCiAgICAgICAgICAgICAgICAgICAgLy8gdGhlIGhleCB2YWx1ZSBpZiBjaCBpcyBhIGxldHRlci4KICAgICAgICAgICAgICAgICAgICBpZiAoQ2hhcmFjdGVyLmlzTGV0dGVyKGNoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBjaCAtPSBjYXNlRGlmZjsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgb3V0LmFwcGVuZChjaCk7CiAgICAgICAgICAgICAgICAgICAgY2ggPSBDaGFyYWN0ZXIuZm9yRGlnaXQoYmFbal0gJiAweEYsIDE2KTsKICAgICAgICAgICAgICAgICAgICBpZiAoQ2hhcmFjdGVyLmlzTGV0dGVyKGNoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBjaCAtPSBjYXNlRGlmZjsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgb3V0LmFwcGVuZChjaCk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBjaGFyQXJyYXlXcml0ZXIucmVzZXQoKTsKICAgICAgICAgICAgICAgIG5lZWRUb0NoYW5nZSA9IHRydWU7CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHJldHVybiAobmVlZFRvQ2hhbmdlID8gb3V0LnRvU3RyaW5nKCkgOiBzKTsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIFN0cmluZyBlbmNvZGUoU3RyaW5nIHMpIHsKICAgICAgICByZXR1cm4gZW5jb2RlKHMsIENoYXJzZXRzLlVURl84KTsKICAgIH0KCn0K
+package me.ag2s.epublib.util;
+
+import java.io.CharArrayWriter;
+import java.nio.charset.Charset;
+import java.util.BitSet;
+import java.util.Objects;
+
+import kotlin.text.Charsets;
+
+public class URLEncodeUtil {
+
+    static BitSet dontNeedEncoding;
+    static final int caseDiff = ('a' - 'A');
+
+    static {
+        dontNeedEncoding = new BitSet(256);
+        int i;
+        for (i = 'a'; i <= 'z'; i++) {
+            dontNeedEncoding.set(i);
+        }
+        for (i = 'A'; i <= 'Z'; i++) {
+            dontNeedEncoding.set(i);
+        }
+        for (i = '0'; i <= '9'; i++) {
+            dontNeedEncoding.set(i);
+        }
+        String mark = "-_.!~*'()";
+        for (i = 0; i < mark.length(); i++) {
+            dontNeedEncoding.set(mark.charAt(i));
+        }
+        String reversed = ";/?:@&=+$,#";
+        for (i = 0; i < reversed.length(); i++) {
+            dontNeedEncoding.set(reversed.charAt(i));
+        }
+    }
+
+    public static String encode(String s, Charset charset) {
+        Objects.requireNonNull(charset, "charset");
+
+        boolean needToChange = false;
+        StringBuilder out = new StringBuilder(s.length());
+        CharArrayWriter charArrayWriter = new CharArrayWriter();
+
+        for (int i = 0; i < s.length(); ) {
+            int c = s.charAt(i);
+            //System.out.println("Examining character: " + c);
+            if (dontNeedEncoding.get(c)) {
+                //System.out.println("Storing: " + c);
+                out.append((char) c);
+                i++;
+            } else {
+                // convert to external encoding before hex conversion
+                do {
+                    charArrayWriter.write(c);
+                    /*
+                     * If this character represents the start of a Unicode
+                     * surrogate pair, then pass in two characters. It's not
+                     * clear what should be done if a byte reserved in the
+                     * surrogate pairs range occurs outside of a legal
+                     * surrogate pair. For now, just treat it as if it were
+                     * any other character.
+                     */
+                    if (c >= 0xD800 && c <= 0xDBFF) {
+                        /*
+                          System.out.println(Integer.toHexString(c)
+                          + " is high surrogate");
+                        */
+                        if ((i + 1) < s.length()) {
+                            int d = (int) s.charAt(i + 1);
+                            /*
+                              System.out.println("\tExamining "
+                              + Integer.toHexString(d));
+                            */
+                            if (d >= 0xDC00 && d <= 0xDFFF) {
+                                /*
+                                  System.out.println("\t"
+                                  + Integer.toHexString(d)
+                                  + " is low surrogate");
+                                */
+                                charArrayWriter.write(d);
+                                i++;
+                            }
+                        }
+                    }
+                    i++;
+                } while (i < s.length() && !dontNeedEncoding.get((c = (int) s.charAt(i))));
+
+                charArrayWriter.flush();
+                String str = new String(charArrayWriter.toCharArray());
+                byte[] ba = str.getBytes(charset);
+                for (int j = 0; j < ba.length; j++) {
+                    out.append('%');
+                    char ch = Character.forDigit((ba[j] >> 4) & 0xF, 16);
+                    // converting to use uppercase letter as part of
+                    // the hex value if ch is a letter.
+                    if (Character.isLetter(ch)) {
+                        ch -= caseDiff;
+                    }
+                    out.append(ch);
+                    ch = Character.forDigit(ba[j] & 0xF, 16);
+                    if (Character.isLetter(ch)) {
+                        ch -= caseDiff;
+                    }
+                    out.append(ch);
+                }
+                charArrayWriter.reset();
+                needToChange = true;
+            }
+        }
+
+        return (needToChange ? out.toString() : s);
+    }
+
+    public static String encode(String s) {
+        return encode(s, Charsets.UTF_8);
+    }
+
+}

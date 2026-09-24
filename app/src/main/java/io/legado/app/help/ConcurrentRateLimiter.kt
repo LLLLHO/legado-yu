@@ -1,1 +1,133 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQmFzZVNvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5leGNlcHRpb24uQ29uY3VycmVudEV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5hbmFseXplUnVsZS5BbmFseXplVXJsLkNvbmN1cnJlbnRSZWNvcmQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5kZWxheQppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuQ29uY3VycmVudEhhc2hNYXAKCmNsYXNzIENvbmN1cnJlbnRSYXRlTGltaXRlcihzb3VyY2U6IEJhc2VTb3VyY2U/KSB7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgdmFsIGNvbmN1cnJlbnRSZWNvcmRNYXAgPSBDb25jdXJyZW50SGFzaE1hcDxTdHJpbmcsIENvbmN1cnJlbnRSZWNvcmQ+KCkKICAgICAgICAvKioKICAgICAgICAgKiDmm7TmlrDlubblj5HnjocKICAgICAgICAgKi8KICAgICAgICBmdW4gdXBkYXRlQ29uY3VycmVudFJhdGUoa2V5OiBTdHJpbmcsIGNvbmN1cnJlbnRSYXRlOiBTdHJpbmcpIHsKICAgICAgICAgICAgY29uY3VycmVudFJlY29yZE1hcC5jb21wdXRlKGtleSkgeyBfLCByZWNvcmQgLT4KICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHJhdGVJbmRleCA9IGNvbmN1cnJlbnRSYXRlLmluZGV4T2YoIi8iKQogICAgICAgICAgICAgICAgICAgIHdoZW4gewogICAgICAgICAgICAgICAgICAgICAgICByYXRlSW5kZXggPiAwIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBhY2Nlc3NMaW1pdCA9IGNvbmN1cnJlbnRSYXRlLnRha2UocmF0ZUluZGV4KS50b0ludCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgaW50ZXJ2YWwgPSBjb25jdXJyZW50UmF0ZS5zdWJzdHJpbmcocmF0ZUluZGV4ICsgMSkudG9JbnQoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGFjY2Vzc0xpbWl0IDw9IDAgfHwgaW50ZXJ2YWwgPD0gMCkgdGhyb3cgTnVtYmVyRm9ybWF0RXhjZXB0aW9uKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIENvbmN1cnJlbnRSZWNvcmQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVjb3JkPy50aW1lID86IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFjY2Vzc0xpbWl0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGludGVydmFsLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlY29yZD8uZnJlcXVlbmN5ID86IDAKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBjb25jdXJyZW50UmF0ZS50b0ludCgpID4gMCAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBDb25jdXJyZW50UmVjb3JkKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlY29yZD8udGltZSA/OiBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAxLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvbmN1cnJlbnRSYXRlLnRvSW50KCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVjb3JkPy5mcmVxdWVuY3kgPzogMAogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gcmVjb3JkCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBjYXRjaCAoXzogTnVtYmVyRm9ybWF0RXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgcmVjb3JkCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2YWwgY29uY3VycmVudFJhdGUgPSBzb3VyY2U/LmNvbmN1cnJlbnRSYXRlCiAgICBwcml2YXRlIHZhbCBrZXkgPSBzb3VyY2U/LmdldEtleSgpCiAgICAvKioKICAgICAqIOW8gOWni+iuv+mXrizlubblj5HliKTmlq0KICAgICAqLwogICAgQFRocm93cyhDb25jdXJyZW50RXhjZXB0aW9uOjpjbGFzcykKICAgIHByaXZhdGUgZnVuIGZldGNoU3RhcnQoKTogQ29uY3VycmVudFJlY29yZD8gewogICAgICAgIGlmIChjb25jdXJyZW50UmF0ZS5pc051bGxPckVtcHR5KCkgfHwgY29uY3VycmVudFJhdGUgPT0gIjAiKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQogICAgICAgIHZhbCBrZXkgPSBrZXkgPzogcmV0dXJuIG51bGwKICAgICAgICB2YXIgaXNOZXdSZWNvcmQgPSBmYWxzZQogICAgICAgIHZhbCBmZXRjaFJlY29yZCA9IGNvbmN1cnJlbnRSZWNvcmRNYXAuY29tcHV0ZUlmQWJzZW50KGtleSkgewogICAgICAgICAgICBpc05ld1JlY29yZCA9IHRydWUKICAgICAgICAgICAgdmFsIHJhdGVJbmRleCA9IGNvbmN1cnJlbnRSYXRlLmluZGV4T2YoIi8iKQogICAgICAgICAgICBpZiAocmF0ZUluZGV4ID4gMCkgewogICAgICAgICAgICAgICAgdmFsIGFjY2Vzc0xpbWl0ID0gY29uY3VycmVudFJhdGUudGFrZShyYXRlSW5kZXgpLnRvSW50T3JOdWxsKCkgPzogMQogICAgICAgICAgICAgICAgdmFsIGludGVydmFsID0gY29uY3VycmVudFJhdGUuc3Vic3RyaW5nKHJhdGVJbmRleCArIDEpLnRvSW50T3JOdWxsKCkgPzogMAogICAgICAgICAgICAgICAgQ29uY3VycmVudFJlY29yZChTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwgYWNjZXNzTGltaXQsIGludGVydmFsLCAxKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGVsc2UgewogICAgICAgICAgICAgICAgQ29uY3VycmVudFJlY29yZChTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwxLGNvbmN1cnJlbnRSYXRlLnRvSW50T3JOdWxsKCkgPzogMCwgMSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoaXNOZXdSZWNvcmQpIHJldHVybiBmZXRjaFJlY29yZAogICAgICAgIHZhbCB3YWl0VGltZTogTG9uZyA9IHN5bmNocm9uaXplZChmZXRjaFJlY29yZCkgewogICAgICAgICAgICAvL+W5tuWPkeaOp+WItuS4uiDmrKHmlbAv5q+r56eSICwg6Z2e5bm25Y+R5a6e6ZmF5Li6MS/mr6vnp5IKICAgICAgICAgICAgdmFsIG5leHRUaW1lID0gZmV0Y2hSZWNvcmQudGltZSArIGZldGNoUmVjb3JkLmludGVydmFsLnRvTG9uZygpCiAgICAgICAgICAgIHZhbCBub3dUaW1lID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICAgICAgaWYgKG5vd1RpbWUgPj0gbmV4dFRpbWUpIHsKICAgICAgICAgICAgICAgIC8v5bey57uP6L+H5LqG6ZmQ5Yi25pe26Ze0LOmHjee9ruW8gOWni+aXtumXtAogICAgICAgICAgICAgICAgZmV0Y2hSZWNvcmQudGltZSA9IG5vd1RpbWUKICAgICAgICAgICAgICAgIGZldGNoUmVjb3JkLmZyZXF1ZW5jeSA9IDEKICAgICAgICAgICAgICAgIHJldHVybkBzeW5jaHJvbml6ZWQgMAogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChmZXRjaFJlY29yZC5mcmVxdWVuY3kgPCBmZXRjaFJlY29yZC5hY2Nlc3NMaW1pdCkgewogICAgICAgICAgICAgICAgZmV0Y2hSZWNvcmQuZnJlcXVlbmN5ICsrCiAgICAgICAgICAgICAgICByZXR1cm5Ac3luY2hyb25pemVkIDAKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHJldHVybkBzeW5jaHJvbml6ZWQgbmV4dFRpbWUgLSBub3dUaW1lCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKHdhaXRUaW1lID4gMCkgewogICAgICAgICAgICB0aHJvdyBDb25jdXJyZW50RXhjZXB0aW9uKAogICAgICAgICAgICAgICAgIuagueaNruW5tuWPkeeOh+i/mOmcgOetieW+hSR7d2FpdFRpbWV95q+r56eS5omN5Y+v5Lul6K6/6ZeuIiwKICAgICAgICAgICAgICAgIHdhaXRUaW1lID0gd2FpdFRpbWUKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICByZXR1cm4gZmV0Y2hSZWNvcmQKICAgIH0KCiAgICAvKioKICAgICAqIOiOt+WPluW5tuWPkeiusOW9le+8jOiLpeWkhOS6juW5tuWPkemZkOWItueKtuaAgeS4i+WImeS8muetieW+hQogICAgICovCiAgICBzdXNwZW5kIGZ1biBnZXRDb25jdXJyZW50UmVjb3JkKCk6IENvbmN1cnJlbnRSZWNvcmQ/IHsKICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgcmV0dXJuIGZldGNoU3RhcnQoKQogICAgICAgICAgICB9IGNhdGNoIChlOiBDb25jdXJyZW50RXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBkZWxheShlLndhaXRUaW1lKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBnZXRDb25jdXJyZW50UmVjb3JkQmxvY2tpbmcoKTogQ29uY3VycmVudFJlY29yZD8gewogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICByZXR1cm4gZmV0Y2hTdGFydCgpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IENvbmN1cnJlbnRFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIFRocmVhZC5zbGVlcChlLndhaXRUaW1lKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHN1c3BlbmQgaW5saW5lIGZ1biA8VD4gd2l0aExpbWl0KGJsb2NrOiAoKSAtPiBUKTogVCB7CiAgICAgICAgZ2V0Q29uY3VycmVudFJlY29yZCgpCiAgICAgICAgcmV0dXJuIGJsb2NrKCkKICAgIH0KCiAgICBpbmxpbmUgZnVuIDxUPiB3aXRoTGltaXRCbG9ja2luZyhibG9jazogKCkgLT4gVCk6IFQgewogICAgICAgIGdldENvbmN1cnJlbnRSZWNvcmRCbG9ja2luZygpCiAgICAgICAgcmV0dXJuIGJsb2NrKCkKICAgIH0KCn0K
+package io.legado.app.help
+
+import io.legado.app.data.entities.BaseSource
+import io.legado.app.exception.ConcurrentException
+import io.legado.app.model.analyzeRule.AnalyzeUrl.ConcurrentRecord
+import kotlinx.coroutines.delay
+import java.util.concurrent.ConcurrentHashMap
+
+class ConcurrentRateLimiter(source: BaseSource?) {
+
+    companion object {
+        val concurrentRecordMap = ConcurrentHashMap<String, ConcurrentRecord>()
+        /**
+         * 更新并发率
+         */
+        fun updateConcurrentRate(key: String, concurrentRate: String) {
+            concurrentRecordMap.compute(key) { _, record ->
+                try {
+                    val rateIndex = concurrentRate.indexOf("/")
+                    when {
+                        rateIndex > 0 -> {
+                            val accessLimit = concurrentRate.take(rateIndex).toInt()
+                            val interval = concurrentRate.substring(rateIndex + 1).toInt()
+                            if (accessLimit <= 0 || interval <= 0) throw NumberFormatException()
+                            ConcurrentRecord(
+                                record?.time ?: System.currentTimeMillis(),
+                                accessLimit,
+                                interval,
+                                record?.frequency ?: 0
+                            )
+                        }
+                        concurrentRate.toInt() > 0 -> {
+                            ConcurrentRecord(
+                                record?.time ?: System.currentTimeMillis(),
+                                1,
+                                concurrentRate.toInt(),
+                                record?.frequency ?: 0
+                            )
+                        }
+                        else -> record
+                    }
+                } catch (_: NumberFormatException) {
+                    record
+                }
+            }
+        }
+    }
+
+    private val concurrentRate = source?.concurrentRate
+    private val key = source?.getKey()
+    /**
+     * 开始访问,并发判断
+     */
+    @Throws(ConcurrentException::class)
+    private fun fetchStart(): ConcurrentRecord? {
+        if (concurrentRate.isNullOrEmpty() || concurrentRate == "0") {
+            return null
+        }
+        val key = key ?: return null
+        var isNewRecord = false
+        val fetchRecord = concurrentRecordMap.computeIfAbsent(key) {
+            isNewRecord = true
+            val rateIndex = concurrentRate.indexOf("/")
+            if (rateIndex > 0) {
+                val accessLimit = concurrentRate.take(rateIndex).toIntOrNull() ?: 1
+                val interval = concurrentRate.substring(rateIndex + 1).toIntOrNull() ?: 0
+                ConcurrentRecord(System.currentTimeMillis(), accessLimit, interval, 1)
+            }
+            else {
+                ConcurrentRecord(System.currentTimeMillis(),1,concurrentRate.toIntOrNull() ?: 0, 1)
+            }
+        }
+        if (isNewRecord) return fetchRecord
+        val waitTime: Long = synchronized(fetchRecord) {
+            //并发控制为 次数/毫秒 , 非并发实际为1/毫秒
+            val nextTime = fetchRecord.time + fetchRecord.interval.toLong()
+            val nowTime = System.currentTimeMillis()
+            if (nowTime >= nextTime) {
+                //已经过了限制时间,重置开始时间
+                fetchRecord.time = nowTime
+                fetchRecord.frequency = 1
+                return@synchronized 0
+            }
+            if (fetchRecord.frequency < fetchRecord.accessLimit) {
+                fetchRecord.frequency ++
+                return@synchronized 0
+            } else {
+                return@synchronized nextTime - nowTime
+            }
+        }
+        if (waitTime > 0) {
+            throw ConcurrentException(
+                "根据并发率还需等待${waitTime}毫秒才可以访问",
+                waitTime = waitTime
+            )
+        }
+        return fetchRecord
+    }
+
+    /**
+     * 获取并发记录，若处于并发限制状态下则会等待
+     */
+    suspend fun getConcurrentRecord(): ConcurrentRecord? {
+        while (true) {
+            try {
+                return fetchStart()
+            } catch (e: ConcurrentException) {
+                delay(e.waitTime)
+            }
+        }
+    }
+
+    fun getConcurrentRecordBlocking(): ConcurrentRecord? {
+        while (true) {
+            try {
+                return fetchStart()
+            } catch (e: ConcurrentException) {
+                Thread.sleep(e.waitTime)
+            }
+        }
+    }
+
+    suspend inline fun <T> withLimit(block: () -> T): T {
+        getConcurrentRecord()
+        return block()
+    }
+
+    inline fun <T> withLimitBlocking(block: () -> T): T {
+        getConcurrentRecordBlocking()
+        return block()
+    }
+
+}

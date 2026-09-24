@@ -1,1 +1,38 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS52aWV3CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuQXBwQ29tcGF0UmFkaW9CdXR0b24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmFjY2VudENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmFwcGx5VGludAoKY2xhc3MgVGhlbWVSYWRpb0J1dHRvbihjb250ZXh0OiBDb250ZXh0LCBhdHRyczogQXR0cmlidXRlU2V0KSA6CiAgICBBcHBDb21wYXRSYWRpb0J1dHRvbihjb250ZXh0LCBhdHRycykgewoKICAgIHByaXZhdGUgdmFyIGlzVXNlckFjdGlvbiA9IGZhbHNlCgogICAgaW5pdCB7CiAgICAgICAgaWYgKCFpc0luRWRpdE1vZGUpIHsKICAgICAgICAgICAgYXBwbHlUaW50KGNvbnRleHQuYWNjZW50Q29sb3IpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBwZXJmb3JtQ2xpY2soKTogQm9vbGVhbiB7CiAgICAgICAgaXNVc2VyQWN0aW9uID0gdHJ1ZQogICAgICAgIHZhbCByZXN1bHQgPSBzdXBlci5wZXJmb3JtQ2xpY2soKQogICAgICAgIGlzVXNlckFjdGlvbiA9IGZhbHNlCiAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgfQoKICAgIGZ1biBzZXRPblVzZXJDaGVja2VkQ2hhbmdlTGlzdGVuZXIobGlzdGVuZXI6ICgoQm9vbGVhbikgLT4gVW5pdCk/KSB7CiAgICAgICAgaWYgKGxpc3RlbmVyID09IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuIHN1cGVyLnNldE9uQ2hlY2tlZENoYW5nZUxpc3RlbmVyKG51bGwpCiAgICAgICAgfQogICAgICAgIHN1cGVyLnNldE9uQ2hlY2tlZENoYW5nZUxpc3RlbmVyIHsgXywgaXNDaGVja2VkIC0+CiAgICAgICAgICAgIGlmIChpc1VzZXJBY3Rpb24pIHsKICAgICAgICAgICAgICAgIGxpc3RlbmVyLmludm9rZShpc0NoZWNrZWQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.lib.theme.view
+
+import android.content.Context
+import android.util.AttributeSet
+import androidx.appcompat.widget.AppCompatRadioButton
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.utils.applyTint
+
+class ThemeRadioButton(context: Context, attrs: AttributeSet) :
+    AppCompatRadioButton(context, attrs) {
+
+    private var isUserAction = false
+
+    init {
+        if (!isInEditMode) {
+            applyTint(context.accentColor)
+        }
+    }
+
+    override fun performClick(): Boolean {
+        isUserAction = true
+        val result = super.performClick()
+        isUserAction = false
+        return result
+    }
+
+    fun setOnUserCheckedChangeListener(listener: ((Boolean) -> Unit)?) {
+        if (listener == null) {
+            return super.setOnCheckedChangeListener(null)
+        }
+        super.setOnCheckedChangeListener { _, isChecked ->
+            if (isUserAction) {
+                listener.invoke(isChecked)
+            }
+        }
+    }
+
+}

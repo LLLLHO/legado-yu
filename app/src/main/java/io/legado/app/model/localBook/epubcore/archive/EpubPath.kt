@@ -1,1 +1,113 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlCgppbXBvcnQgamF2YS5uZXQuVVJMRGVjb2RlcgppbXBvcnQgamF2YS5uZXQuVVJJCgpvYmplY3QgRXB1YlBhdGggewoKICAgIGZ1biBub3JtYWxpemUocGF0aDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgcmF3ID0gc3RyaXBEZWNvcmF0aW9ucyhwYXRoKS5yZXBsYWNlKCdcXCcsICcvJykKICAgICAgICB2YWwgcGFydHMgPSBBcnJheURlcXVlPFN0cmluZz4oKQogICAgICAgIHJhdy5zcGxpdCgnLycpLmZvckVhY2ggeyBwYXJ0IC0+CiAgICAgICAgICAgIHdoZW4gewogICAgICAgICAgICAgICAgcGFydC5pc0VtcHR5KCkgfHwgcGFydCA9PSAiLiIgLT4gVW5pdAogICAgICAgICAgICAgICAgcGFydCA9PSAiLi4iIC0+IGlmIChwYXJ0cy5pc05vdEVtcHR5KCkpIHBhcnRzLnJlbW92ZUxhc3QoKQogICAgICAgICAgICAgICAgZWxzZSAtPiBwYXJ0cy5hZGRMYXN0KHBhcnQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHBhcnRzLmpvaW5Ub1N0cmluZygiLyIpCiAgICB9CgogICAgZnVuIHJlc29sdmUoYmFzZVBhdGg6IFN0cmluZywgaHJlZjogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgZnJhZ21lbnQgPSBmcmFnbWVudChocmVmKQogICAgICAgIHZhbCBjbGVhbkhyZWYgPSBzdHJpcERlY29yYXRpb25zKGhyZWYpCiAgICAgICAgaWYgKGNsZWFuSHJlZi5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgcmV0dXJuIHdpdGhGcmFnbWVudChub3JtYWxpemUoYmFzZVBhdGgpLCBmcmFnbWVudCkKICAgICAgICB9CiAgICAgICAgaWYgKGNsZWFuSHJlZi5zdGFydHNXaXRoKCIvLyIpIHx8IGhhc1NjaGVtZShjbGVhbkhyZWYpKSB7CiAgICAgICAgICAgIHJldHVybiBocmVmCiAgICAgICAgfQogICAgICAgIGlmIChiYXNlUGF0aC5zdGFydHNXaXRoKCIvLyIpIHx8IGhhc1NjaGVtZShiYXNlUGF0aCkpIHsKICAgICAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsgVVJJKGJhc2VQYXRoKS5yZXNvbHZlKGhyZWYpLnRvU3RyaW5nKCkgfS5nZXRPckRlZmF1bHQoaHJlZikKICAgICAgICB9CiAgICAgICAgdmFsIG5vcm1hbGl6ZWRCYXNlID0gbm9ybWFsaXplKGJhc2VQYXRoKQogICAgICAgIHZhbCBiYXNlRGlyID0gaWYgKHN0cmlwRGVjb3JhdGlvbnMoYmFzZVBhdGgpLnJlcGxhY2UoJ1xcJywgJy8nKS5lbmRzV2l0aCgnLycpKSB7CiAgICAgICAgICAgIG5vcm1hbGl6ZWRCYXNlCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbm9ybWFsaXplZEJhc2Uuc3Vic3RyaW5nQmVmb3JlTGFzdCgnLycsICIiKQogICAgICAgIH0KICAgICAgICB2YWwgY29tYmluZWQgPSB3aGVuIHsKICAgICAgICAgICAgY2xlYW5IcmVmLnN0YXJ0c1dpdGgoJy8nKSAtPiBjbGVhbkhyZWYudHJpbVN0YXJ0KCcvJykKICAgICAgICAgICAgYmFzZURpci5pc0JsYW5rKCkgLT4gY2xlYW5IcmVmCiAgICAgICAgICAgIGVsc2UgLT4gIiRiYXNlRGlyLyRjbGVhbkhyZWYiCiAgICAgICAgfQogICAgICAgIHJldHVybiB3aXRoRnJhZ21lbnQobm9ybWFsaXplKGRlY29kZVBhdGgoY29tYmluZWQpKSwgZnJhZ21lbnQpCiAgICB9CgogICAgZnVuIGZyYWdtZW50KGhyZWY6IFN0cmluZz8pOiBTdHJpbmc/IHsKICAgICAgICBpZiAoaHJlZi5pc051bGxPckJsYW5rKCkpIHJldHVybiBudWxsCiAgICAgICAgdmFsIGluZGV4ID0gaHJlZi5pbmRleE9mKCcjJykKICAgICAgICByZXR1cm4gaWYgKGluZGV4ID49IDAgJiYgaW5kZXggKyAxIDwgaHJlZi5sZW5ndGgpIGhyZWYuc3Vic3RyaW5nKGluZGV4ICsgMSkgZWxzZSBudWxsCiAgICB9CgogICAgZnVuIHN0cmlwRnJhZ21lbnQocGF0aDogU3RyaW5nKTogU3RyaW5nID0gcGF0aC5zdWJzdHJpbmdCZWZvcmUoJyMnKQoKICAgIGZ1biBlbmNvZGVGcmFnbWVudChmcmFnbWVudDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gZW5jb2RlQ29tcG9uZW50KGRlY29kZUNvbXBvbmVudChmcmFnbWVudCkpCiAgICB9CgogICAgZnVuIGRlY29kZWRGcmFnbWVudChocmVmOiBTdHJpbmc/KTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIGZyYWdtZW50KGhyZWYpPy5sZXQoOjpkZWNvZGVDb21wb25lbnQpCiAgICB9CgogICAgZnVuIGVuY29kZVBhdGhTZWdtZW50KHNlZ21lbnQ6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGVuY29kZUNvbXBvbmVudChkZWNvZGVDb21wb25lbnQoc2VnbWVudCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZW5jb2RlQ29tcG9uZW50KGRlY29kZWQ6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGJ1aWxkU3RyaW5nKGRlY29kZWQubGVuZ3RoKSB7CiAgICAgICAgICAgIGRlY29kZWQudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpLmZvckVhY2ggeyBieXRlIC0+CiAgICAgICAgICAgICAgICB2YWwgdmFsdWUgPSBieXRlLnRvSW50KCkgYW5kIDB4ZmYKICAgICAgICAgICAgICAgIGlmICgodmFsdWUgaW4gJ2EnLmNvZGUuLid6Jy5jb2RlKSB8fAogICAgICAgICAgICAgICAgICAgICh2YWx1ZSBpbiAnQScuY29kZS4uJ1onLmNvZGUpIHx8CiAgICAgICAgICAgICAgICAgICAgKHZhbHVlIGluICcwJy5jb2RlLi4nOScuY29kZSkgfHwKICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9PSAnLScuY29kZSB8fCB2YWx1ZSA9PSAnLicuY29kZSB8fCB2YWx1ZSA9PSAnXycuY29kZSB8fCB2YWx1ZSA9PSAnficuY29kZQogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgYXBwZW5kKHZhbHVlLnRvQ2hhcigpKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBhcHBlbmQoJyUnKQogICAgICAgICAgICAgICAgICAgIGFwcGVuZChIRVhbdmFsdWUgdXNociA0XSkKICAgICAgICAgICAgICAgICAgICBhcHBlbmQoSEVYW3ZhbHVlIGFuZCAweDBmXSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc3RyaXBEZWNvcmF0aW9ucyhwYXRoOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBwYXRoLnN1YnN0cmluZ0JlZm9yZSgnIycpLnN1YnN0cmluZ0JlZm9yZSgnPycpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gd2l0aEZyYWdtZW50KHBhdGg6IFN0cmluZywgZnJhZ21lbnQ6IFN0cmluZz8pOiBTdHJpbmcgewogICAgICAgIHJldHVybiBpZiAoZnJhZ21lbnQuaXNOdWxsT3JCbGFuaygpKSBwYXRoIGVsc2UgIiRwYXRoIyRmcmFnbWVudCIKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWNvZGVQYXRoKHBhdGg6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGRlY29kZUNvbXBvbmVudChwYXRoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlY29kZUNvbXBvbmVudCh2YWx1ZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBVUkxEZWNvZGVyLmRlY29kZSh2YWx1ZS5yZXBsYWNlKCIrIiwgIiUyQiIpLCBDaGFyc2V0cy5VVEZfOC5uYW1lKCkpCiAgICAgICAgfS5nZXRPckRlZmF1bHQodmFsdWUpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaGFzU2NoZW1lKHBhdGg6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHZhbCBzZXBhcmF0b3IgPSBwYXRoLmluZGV4T2YoJzonKQogICAgICAgIGlmIChzZXBhcmF0b3IgPD0gMCB8fCAhcGF0aFswXS5pc0xldHRlcigpKSByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gcGF0aC5zdWJzdHJpbmcoMSwgc2VwYXJhdG9yKS5hbGwgeyBjaGFyIC0+CiAgICAgICAgICAgIGNoYXIuaXNMZXR0ZXJPckRpZ2l0KCkgfHwgY2hhciA9PSAnKycgfHwgY2hhciA9PSAnLScgfHwgY2hhciA9PSAnLicKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgSEVYID0gIjAxMjM0NTY3ODlBQkNERUYiCn0K
+package io.legado.app.model.localBook.epubcore.archive
+
+import java.net.URLDecoder
+import java.net.URI
+
+object EpubPath {
+
+    fun normalize(path: String): String {
+        val raw = stripDecorations(path).replace('\\', '/')
+        val parts = ArrayDeque<String>()
+        raw.split('/').forEach { part ->
+            when {
+                part.isEmpty() || part == "." -> Unit
+                part == ".." -> if (parts.isNotEmpty()) parts.removeLast()
+                else -> parts.addLast(part)
+            }
+        }
+        return parts.joinToString("/")
+    }
+
+    fun resolve(basePath: String, href: String): String {
+        val fragment = fragment(href)
+        val cleanHref = stripDecorations(href)
+        if (cleanHref.isBlank()) {
+            return withFragment(normalize(basePath), fragment)
+        }
+        if (cleanHref.startsWith("//") || hasScheme(cleanHref)) {
+            return href
+        }
+        if (basePath.startsWith("//") || hasScheme(basePath)) {
+            return runCatching { URI(basePath).resolve(href).toString() }.getOrDefault(href)
+        }
+        val normalizedBase = normalize(basePath)
+        val baseDir = if (stripDecorations(basePath).replace('\\', '/').endsWith('/')) {
+            normalizedBase
+        } else {
+            normalizedBase.substringBeforeLast('/', "")
+        }
+        val combined = when {
+            cleanHref.startsWith('/') -> cleanHref.trimStart('/')
+            baseDir.isBlank() -> cleanHref
+            else -> "$baseDir/$cleanHref"
+        }
+        return withFragment(normalize(decodePath(combined)), fragment)
+    }
+
+    fun fragment(href: String?): String? {
+        if (href.isNullOrBlank()) return null
+        val index = href.indexOf('#')
+        return if (index >= 0 && index + 1 < href.length) href.substring(index + 1) else null
+    }
+
+    fun stripFragment(path: String): String = path.substringBefore('#')
+
+    fun encodeFragment(fragment: String): String {
+        return encodeComponent(decodeComponent(fragment))
+    }
+
+    fun decodedFragment(href: String?): String? {
+        return fragment(href)?.let(::decodeComponent)
+    }
+
+    fun encodePathSegment(segment: String): String {
+        return encodeComponent(decodeComponent(segment))
+    }
+
+    private fun encodeComponent(decoded: String): String {
+        return buildString(decoded.length) {
+            decoded.toByteArray(Charsets.UTF_8).forEach { byte ->
+                val value = byte.toInt() and 0xff
+                if ((value in 'a'.code..'z'.code) ||
+                    (value in 'A'.code..'Z'.code) ||
+                    (value in '0'.code..'9'.code) ||
+                    value == '-'.code || value == '.'.code || value == '_'.code || value == '~'.code
+                ) {
+                    append(value.toChar())
+                } else {
+                    append('%')
+                    append(HEX[value ushr 4])
+                    append(HEX[value and 0x0f])
+                }
+            }
+        }
+    }
+
+    fun stripDecorations(path: String): String {
+        return path.substringBefore('#').substringBefore('?')
+    }
+
+    private fun withFragment(path: String, fragment: String?): String {
+        return if (fragment.isNullOrBlank()) path else "$path#$fragment"
+    }
+
+    private fun decodePath(path: String): String {
+        return decodeComponent(path)
+    }
+
+    private fun decodeComponent(value: String): String {
+        return runCatching {
+            URLDecoder.decode(value.replace("+", "%2B"), Charsets.UTF_8.name())
+        }.getOrDefault(value)
+    }
+
+    private fun hasScheme(path: String): Boolean {
+        val separator = path.indexOf(':')
+        if (separator <= 0 || !path[0].isLetter()) return false
+        return path.substring(1, separator).all { char ->
+            char.isLetterOrDigit() || char == '+' || char == '-' || char == '.'
+        }
+    }
+
+    private const val HEX = "0123456789ABCDEF"
+}

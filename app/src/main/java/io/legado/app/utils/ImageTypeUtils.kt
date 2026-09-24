@@ -1,1 +1,116 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgamF2YS5pby5GaWxlCgpvYmplY3QgSW1hZ2VUeXBlVXRpbHMgewoKICAgIGZ1biBpc0dpZihmaWxlOiBGaWxlPyk6IEJvb2xlYW4gewogICAgICAgIGlmIChmaWxlID09IG51bGwgfHwgIWZpbGUuaXNGaWxlKSByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBmaWxlLmlucHV0U3RyZWFtKCkudXNlIHsgaW5wdXQgLT4KICAgICAgICAgICAgICAgIHZhbCBoZWFkZXIgPSBCeXRlQXJyYXkoNikKICAgICAgICAgICAgICAgIGlmIChpbnB1dC5yZWFkKGhlYWRlcikgIT0gaGVhZGVyLnNpemUpIHJldHVybkB1c2UgZmFsc2UKICAgICAgICAgICAgICAgIGhlYWRlci5jb250ZW50RXF1YWxzKGdpZjg3SGVhZGVyKSB8fCBoZWFkZXIuY29udGVudEVxdWFscyhnaWY4OUhlYWRlcikKICAgICAgICAgICAgfQogICAgICAgIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQogICAgfQoKICAgIGZ1biBpc1dlYnAoZmlsZTogRmlsZT8pOiBCb29sZWFuIHsKICAgICAgICBpZiAoZmlsZSA9PSBudWxsIHx8ICFmaWxlLmlzRmlsZSkgcmV0dXJuIGZhbHNlCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgZmlsZS5pbnB1dFN0cmVhbSgpLnVzZSB7IGlucHV0IC0+CiAgICAgICAgICAgICAgICB2YWwgaGVhZGVyID0gQnl0ZUFycmF5KDEyKQogICAgICAgICAgICAgICAgaWYgKGlucHV0LnJlYWQoaGVhZGVyKSAhPSBoZWFkZXIuc2l6ZSkgcmV0dXJuQHVzZSBmYWxzZQogICAgICAgICAgICAgICAgaGVhZGVyLnN0YXJ0c1dpdGgocmlmZkhlYWRlcikgJiYgaGVhZGVyLnNsaWNlQXJyYXkoOCB1bnRpbCAxMikuY29udGVudEVxdWFscyh3ZWJwSGVhZGVyKQogICAgICAgICAgICB9CiAgICAgICAgfS5nZXRPckRlZmF1bHQoZmFsc2UpCiAgICB9CgogICAgZnVuIGlzQW5pbWF0ZWRXZWJwKGZpbGU6IEZpbGU/KTogQm9vbGVhbiB7CiAgICAgICAgaWYgKGZpbGUgPT0gbnVsbCB8fCAhZmlsZS5pc0ZpbGUpIHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGZpbGUuaW5wdXRTdHJlYW0oKS5idWZmZXJlZCgpLnVzZSB7IGlucHV0IC0+CiAgICAgICAgICAgICAgICB2YWwgaGVhZGVyID0gQnl0ZUFycmF5KDEyKQogICAgICAgICAgICAgICAgaWYgKGlucHV0LnJlYWQoaGVhZGVyKSAhPSBoZWFkZXIuc2l6ZSkgcmV0dXJuQHVzZSBmYWxzZQogICAgICAgICAgICAgICAgaWYgKCFoZWFkZXIuc3RhcnRzV2l0aChyaWZmSGVhZGVyKSB8fCAhaGVhZGVyLnNsaWNlQXJyYXkoOCB1bnRpbCAxMikuY29udGVudEVxdWFscyh3ZWJwSGVhZGVyKSkgewogICAgICAgICAgICAgICAgICAgIHJldHVybkB1c2UgZmFsc2UKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCBjaHVua0hlYWRlciA9IEJ5dGVBcnJheSg4KQogICAgICAgICAgICAgICAgdmFyIHNjYW5uZWQgPSAxMkwKICAgICAgICAgICAgICAgIHZhbCBtYXhTY2FuID0gbWluT2YoZmlsZS5sZW5ndGgoKSwgNTEyICogMTAyNEwpCiAgICAgICAgICAgICAgICB3aGlsZSAoc2Nhbm5lZCArIGNodW5rSGVhZGVyLnNpemUgPD0gbWF4U2NhbiAmJiBpbnB1dC5yZWFkKGNodW5rSGVhZGVyKSA9PSBjaHVua0hlYWRlci5zaXplKSB7CiAgICAgICAgICAgICAgICAgICAgc2Nhbm5lZCArPSBjaHVua0hlYWRlci5zaXplCiAgICAgICAgICAgICAgICAgICAgdmFsIGNodW5rVHlwZSA9IGNodW5rSGVhZGVyLnNsaWNlQXJyYXkoMCB1bnRpbCA0KQogICAgICAgICAgICAgICAgICAgIHZhbCBjaHVua1NpemUgPSBjaHVua0hlYWRlci5yZWFkTGl0dGxlRW5kaWFuSW50KDQpLmNvZXJjZUF0TGVhc3QoMCkKICAgICAgICAgICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgICAgICAgICAgY2h1bmtUeXBlLmNvbnRlbnRFcXVhbHMoYW5pbUhlYWRlcikgLT4gcmV0dXJuQHVzZSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgIGNodW5rVHlwZS5jb250ZW50RXF1YWxzKHZwOHhIZWFkZXIpIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBmbGFncyA9IGlucHV0LnJlYWQoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGZsYWdzIDwgMCkgcmV0dXJuQHVzZSBmYWxzZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2Nhbm5lZCArPSAxCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoKGZsYWdzIGFuZCAweDAyKSAhPSAwKSByZXR1cm5AdXNlIHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCByZW1haW5pbmcgPSBjaHVua1NpemUgLSAxCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAocmVtYWluaW5nID4gMCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlucHV0LnNraXBGdWxseShyZW1haW5pbmcgKyBjaHVua1NpemUucGFkZGluZ0J5dGUoKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzY2FubmVkICs9IHJlbWFpbmluZyArIGNodW5rU2l6ZS5wYWRkaW5nQnl0ZSgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgc2tpcCA9IGNodW5rU2l6ZSArIGNodW5rU2l6ZS5wYWRkaW5nQnl0ZSgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnB1dC5za2lwRnVsbHkoc2tpcCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNjYW5uZWQgKz0gc2tpcAogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZmFsc2UKICAgICAgICAgICAgfQogICAgICAgIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQogICAgfQoKICAgIGZ1biBpc0FuaW1hdGVkSW1hZ2UoZmlsZTogRmlsZT8pOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gaXNHaWYoZmlsZSkgfHwgaXNBbmltYXRlZFdlYnAoZmlsZSkKICAgIH0KCiAgICBmdW4gcHJlZmVycmVkUmFzdGVyRXh0ZW5zaW9uKGZpbGU6IEZpbGU/LCBmYWxsYmFjazogU3RyaW5nID0gImpwZyIpOiBTdHJpbmcgewogICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAgaXNHaWYoZmlsZSkgLT4gImdpZiIKICAgICAgICAgICAgaXNXZWJwKGZpbGUpIC0+ICJ3ZWJwIgogICAgICAgICAgICBmaWxlPy5leHRlbnNpb24/LmlzTm90QmxhbmsoKSA9PSB0cnVlIC0+IGZpbGUuZXh0ZW5zaW9uCiAgICAgICAgICAgIGVsc2UgLT4gZmFsbGJhY2sKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gQnl0ZUFycmF5LnN0YXJ0c1dpdGgocHJlZml4OiBCeXRlQXJyYXkpOiBCb29sZWFuIHsKICAgICAgICBpZiAoc2l6ZSA8IHByZWZpeC5zaXplKSByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gcHJlZml4LmluZGljZXMuYWxsIHsgdGhpc1tpdF0gPT0gcHJlZml4W2l0XSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gQnl0ZUFycmF5LnJlYWRMaXR0bGVFbmRpYW5JbnQob2Zmc2V0OiBJbnQpOiBJbnQgewogICAgICAgIHJldHVybiAodGhpc1tvZmZzZXRdLnRvSW50KCkgYW5kIDB4RkYpIG9yCiAgICAgICAgICAgICgodGhpc1tvZmZzZXQgKyAxXS50b0ludCgpIGFuZCAweEZGKSBzaGwgOCkgb3IKICAgICAgICAgICAgKCh0aGlzW29mZnNldCArIDJdLnRvSW50KCkgYW5kIDB4RkYpIHNobCAxNikgb3IKICAgICAgICAgICAgKCh0aGlzW29mZnNldCArIDNdLnRvSW50KCkgYW5kIDB4RkYpIHNobCAyNCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBJbnQucGFkZGluZ0J5dGUoKTogSW50ID0gaWYgKHRoaXMgJSAyID09IDApIDAgZWxzZSAxCgogICAgcHJpdmF0ZSBmdW4gamF2YS5pby5JbnB1dFN0cmVhbS5za2lwRnVsbHkoYnl0ZUNvdW50OiBJbnQpIHsKICAgICAgICB2YXIgcmVtYWluaW5nID0gYnl0ZUNvdW50LnRvTG9uZygpCiAgICAgICAgd2hpbGUgKHJlbWFpbmluZyA+IDApIHsKICAgICAgICAgICAgdmFsIHNraXBwZWQgPSBza2lwKHJlbWFpbmluZykKICAgICAgICAgICAgaWYgKHNraXBwZWQgPD0gMEwpIHsKICAgICAgICAgICAgICAgIGlmIChyZWFkKCkgPT0gLTEpIHJldHVybgogICAgICAgICAgICAgICAgcmVtYWluaW5nLS0KICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHJlbWFpbmluZyAtPSBza2lwcGVkCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSB2YWwgZ2lmODdIZWFkZXIgPSBieXRlQXJyYXlPZigweDQ3LCAweDQ5LCAweDQ2LCAweDM4LCAweDM3LCAweDYxKQogICAgcHJpdmF0ZSB2YWwgZ2lmODlIZWFkZXIgPSBieXRlQXJyYXlPZigweDQ3LCAweDQ5LCAweDQ2LCAweDM4LCAweDM5LCAweDYxKQogICAgcHJpdmF0ZSB2YWwgcmlmZkhlYWRlciA9IGJ5dGVBcnJheU9mKDB4NTIsIDB4NDksIDB4NDYsIDB4NDYpCiAgICBwcml2YXRlIHZhbCB3ZWJwSGVhZGVyID0gYnl0ZUFycmF5T2YoMHg1NywgMHg0NSwgMHg0MiwgMHg1MCkKICAgIHByaXZhdGUgdmFsIHZwOHhIZWFkZXIgPSBieXRlQXJyYXlPZigweDU2LCAweDUwLCAweDM4LCAweDU4KQogICAgcHJpdmF0ZSB2YWwgYW5pbUhlYWRlciA9IGJ5dGVBcnJheU9mKDB4NDEsIDB4NEUsIDB4NDksIDB4NEQpCn0K
+package io.legado.app.utils
+
+import java.io.File
+
+object ImageTypeUtils {
+
+    fun isGif(file: File?): Boolean {
+        if (file == null || !file.isFile) return false
+        return runCatching {
+            file.inputStream().use { input ->
+                val header = ByteArray(6)
+                if (input.read(header) != header.size) return@use false
+                header.contentEquals(gif87Header) || header.contentEquals(gif89Header)
+            }
+        }.getOrDefault(false)
+    }
+
+    fun isWebp(file: File?): Boolean {
+        if (file == null || !file.isFile) return false
+        return runCatching {
+            file.inputStream().use { input ->
+                val header = ByteArray(12)
+                if (input.read(header) != header.size) return@use false
+                header.startsWith(riffHeader) && header.sliceArray(8 until 12).contentEquals(webpHeader)
+            }
+        }.getOrDefault(false)
+    }
+
+    fun isAnimatedWebp(file: File?): Boolean {
+        if (file == null || !file.isFile) return false
+        return runCatching {
+            file.inputStream().buffered().use { input ->
+                val header = ByteArray(12)
+                if (input.read(header) != header.size) return@use false
+                if (!header.startsWith(riffHeader) || !header.sliceArray(8 until 12).contentEquals(webpHeader)) {
+                    return@use false
+                }
+                val chunkHeader = ByteArray(8)
+                var scanned = 12L
+                val maxScan = minOf(file.length(), 512 * 1024L)
+                while (scanned + chunkHeader.size <= maxScan && input.read(chunkHeader) == chunkHeader.size) {
+                    scanned += chunkHeader.size
+                    val chunkType = chunkHeader.sliceArray(0 until 4)
+                    val chunkSize = chunkHeader.readLittleEndianInt(4).coerceAtLeast(0)
+                    when {
+                        chunkType.contentEquals(animHeader) -> return@use true
+                        chunkType.contentEquals(vp8xHeader) -> {
+                            val flags = input.read()
+                            if (flags < 0) return@use false
+                            scanned += 1
+                            if ((flags and 0x02) != 0) return@use true
+                            val remaining = chunkSize - 1
+                            if (remaining > 0) {
+                                input.skipFully(remaining + chunkSize.paddingByte())
+                                scanned += remaining + chunkSize.paddingByte()
+                            }
+                        }
+                        else -> {
+                            val skip = chunkSize + chunkSize.paddingByte()
+                            input.skipFully(skip)
+                            scanned += skip
+                        }
+                    }
+                }
+                false
+            }
+        }.getOrDefault(false)
+    }
+
+    fun isAnimatedImage(file: File?): Boolean {
+        return isGif(file) || isAnimatedWebp(file)
+    }
+
+    fun preferredRasterExtension(file: File?, fallback: String = "jpg"): String {
+        return when {
+            isGif(file) -> "gif"
+            isWebp(file) -> "webp"
+            file?.extension?.isNotBlank() == true -> file.extension
+            else -> fallback
+        }
+    }
+
+    private fun ByteArray.startsWith(prefix: ByteArray): Boolean {
+        if (size < prefix.size) return false
+        return prefix.indices.all { this[it] == prefix[it] }
+    }
+
+    private fun ByteArray.readLittleEndianInt(offset: Int): Int {
+        return (this[offset].toInt() and 0xFF) or
+            ((this[offset + 1].toInt() and 0xFF) shl 8) or
+            ((this[offset + 2].toInt() and 0xFF) shl 16) or
+            ((this[offset + 3].toInt() and 0xFF) shl 24)
+    }
+
+    private fun Int.paddingByte(): Int = if (this % 2 == 0) 0 else 1
+
+    private fun java.io.InputStream.skipFully(byteCount: Int) {
+        var remaining = byteCount.toLong()
+        while (remaining > 0) {
+            val skipped = skip(remaining)
+            if (skipped <= 0L) {
+                if (read() == -1) return
+                remaining--
+            } else {
+                remaining -= skipped
+            }
+        }
+    }
+
+    private val gif87Header = byteArrayOf(0x47, 0x49, 0x46, 0x38, 0x37, 0x61)
+    private val gif89Header = byteArrayOf(0x47, 0x49, 0x46, 0x38, 0x39, 0x61)
+    private val riffHeader = byteArrayOf(0x52, 0x49, 0x46, 0x46)
+    private val webpHeader = byteArrayOf(0x57, 0x45, 0x42, 0x50)
+    private val vp8xHeader = byteArrayOf(0x56, 0x50, 0x38, 0x58)
+    private val animHeader = byteArrayOf(0x41, 0x4E, 0x49, 0x4D)
+}

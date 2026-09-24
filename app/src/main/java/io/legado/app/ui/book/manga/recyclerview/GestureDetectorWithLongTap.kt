@@ -1,1 +1,64 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EucmVjeWNsZXJ2aWV3CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQub3MuSGFuZGxlcgppbXBvcnQgYW5kcm9pZC5vcy5Mb29wZXIKaW1wb3J0IGFuZHJvaWQudmlldy5HZXN0dXJlRGV0ZWN0b3IKaW1wb3J0IGFuZHJvaWQudmlldy5Nb3Rpb25FdmVudAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdDb25maWd1cmF0aW9uCmltcG9ydCBrb3RsaW4ubWF0aC5hYnMKCm9wZW4gY2xhc3MgR2VzdHVyZURldGVjdG9yV2l0aExvbmdUYXAoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgbGlzdGVuZXI6IExpc3RlbmVyLAopIDogR2VzdHVyZURldGVjdG9yKGNvbnRleHQsIGxpc3RlbmVyKSB7CgogICAgcHJpdmF0ZSB2YWwgaGFuZGxlciA9IEhhbmRsZXIoTG9vcGVyLmdldE1haW5Mb29wZXIoKSkKICAgIHByaXZhdGUgdmFsIHNsb3AgPSBWaWV3Q29uZmlndXJhdGlvbi5nZXQoY29udGV4dCkuc2NhbGVkVG91Y2hTbG9wCiAgICBwcml2YXRlIHZhbCBsb25nVGFwVGltZSA9IFZpZXdDb25maWd1cmF0aW9uLmdldExvbmdQcmVzc1RpbWVvdXQoKS50b0xvbmcoKQogICAgcHJpdmF0ZSB2YWwgZG91YmxlVGFwVGltZSA9IFZpZXdDb25maWd1cmF0aW9uLmdldERvdWJsZVRhcFRpbWVvdXQoKS50b0xvbmcoKQoKICAgIHByaXZhdGUgdmFyIGRvd25YID0gMGYKICAgIHByaXZhdGUgdmFyIGRvd25ZID0gMGYKICAgIHByaXZhdGUgdmFyIGxhc3RVcCA9IDBMCiAgICBwcml2YXRlIHZhciBsYXN0RG93bkV2ZW50OiBNb3Rpb25FdmVudD8gPSBudWxsCgoKICAgIHByaXZhdGUgdmFsIGxvbmdUYXBGbiA9IFJ1bm5hYmxlIHsgbGlzdGVuZXIub25Mb25nVGFwQ29uZmlybWVkKGxhc3REb3duRXZlbnQhISkgfQoKICAgIG92ZXJyaWRlIGZ1biBvblRvdWNoRXZlbnQoZXY6IE1vdGlvbkV2ZW50KTogQm9vbGVhbiB7CiAgICAgICAgd2hlbiAoZXYuYWN0aW9uTWFza2VkKSB7CiAgICAgICAgICAgIE1vdGlvbkV2ZW50LkFDVElPTl9ET1dOIC0+IHsKICAgICAgICAgICAgICAgIGxhc3REb3duRXZlbnQ/LnJlY3ljbGUoKQogICAgICAgICAgICAgICAgbGFzdERvd25FdmVudCA9IE1vdGlvbkV2ZW50Lm9idGFpbihldikKCiAgICAgICAgICAgICAgICBpZiAoZXYuZG93blRpbWUgLSBsYXN0VXAgPiBkb3VibGVUYXBUaW1lKSB7CiAgICAgICAgICAgICAgICAgICAgZG93blggPSBldi5yYXdYCiAgICAgICAgICAgICAgICAgICAgZG93blkgPSBldi5yYXdZCiAgICAgICAgICAgICAgICAgICAgaGFuZGxlci5wb3N0RGVsYXllZChsb25nVGFwRm4sIGxvbmdUYXBUaW1lKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fTU9WRSAtPiB7CiAgICAgICAgICAgICAgICBpZiAoYWJzKGV2LnJhd1ggLSBkb3duWCkgPiBzbG9wIHx8IGFicyhldi5yYXdZIC0gZG93blkpID4gc2xvcCkgewogICAgICAgICAgICAgICAgICAgIGhhbmRsZXIucmVtb3ZlQ2FsbGJhY2tzKGxvbmdUYXBGbikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgTW90aW9uRXZlbnQuQUNUSU9OX1VQIC0+IHsKICAgICAgICAgICAgICAgIGxhc3RVcCA9IGV2LmV2ZW50VGltZQogICAgICAgICAgICAgICAgaGFuZGxlci5yZW1vdmVDYWxsYmFja3MobG9uZ1RhcEZuKQogICAgICAgICAgICB9CgogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fQ0FOQ0VMLCBNb3Rpb25FdmVudC5BQ1RJT05fUE9JTlRFUl9ET1dOIC0+IHsKICAgICAgICAgICAgICAgIGhhbmRsZXIucmVtb3ZlQ2FsbGJhY2tzKGxvbmdUYXBGbikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gc3VwZXIub25Ub3VjaEV2ZW50KGV2KQogICAgfQoKICAgIG9wZW4gY2xhc3MgTGlzdGVuZXIgOiBTaW1wbGVPbkdlc3R1cmVMaXN0ZW5lcigpIHsKICAgICAgICBvcGVuIGZ1biBvbkxvbmdUYXBDb25maXJtZWQoZXY6IE1vdGlvbkV2ZW50KSB7CiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.ui.book.manga.recyclerview
+
+import android.content.Context
+import android.os.Handler
+import android.os.Looper
+import android.view.GestureDetector
+import android.view.MotionEvent
+import android.view.ViewConfiguration
+import kotlin.math.abs
+
+open class GestureDetectorWithLongTap(
+    context: Context,
+    listener: Listener,
+) : GestureDetector(context, listener) {
+
+    private val handler = Handler(Looper.getMainLooper())
+    private val slop = ViewConfiguration.get(context).scaledTouchSlop
+    private val longTapTime = ViewConfiguration.getLongPressTimeout().toLong()
+    private val doubleTapTime = ViewConfiguration.getDoubleTapTimeout().toLong()
+
+    private var downX = 0f
+    private var downY = 0f
+    private var lastUp = 0L
+    private var lastDownEvent: MotionEvent? = null
+
+
+    private val longTapFn = Runnable { listener.onLongTapConfirmed(lastDownEvent!!) }
+
+    override fun onTouchEvent(ev: MotionEvent): Boolean {
+        when (ev.actionMasked) {
+            MotionEvent.ACTION_DOWN -> {
+                lastDownEvent?.recycle()
+                lastDownEvent = MotionEvent.obtain(ev)
+
+                if (ev.downTime - lastUp > doubleTapTime) {
+                    downX = ev.rawX
+                    downY = ev.rawY
+                    handler.postDelayed(longTapFn, longTapTime)
+                }
+            }
+
+            MotionEvent.ACTION_MOVE -> {
+                if (abs(ev.rawX - downX) > slop || abs(ev.rawY - downY) > slop) {
+                    handler.removeCallbacks(longTapFn)
+                }
+            }
+
+            MotionEvent.ACTION_UP -> {
+                lastUp = ev.eventTime
+                handler.removeCallbacks(longTapFn)
+            }
+
+            MotionEvent.ACTION_CANCEL, MotionEvent.ACTION_POINTER_DOWN -> {
+                handler.removeCallbacks(longTapFn)
+            }
+        }
+        return super.onTouchEvent(ev)
+    }
+
+    open class Listener : SimpleOnGestureListener() {
+        open fun onLongTapConfirmed(ev: MotionEvent) {
+        }
+    }
+}

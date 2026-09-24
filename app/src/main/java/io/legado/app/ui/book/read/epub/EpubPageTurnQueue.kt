@@ -1,1 +1,66 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgamF2YS51dGlsLkFycmF5RGVxdWUKCmludGVybmFsIGNsYXNzIEVwdWJQYWdlVHVyblF1ZXVlKAogICAgcHJpdmF0ZSB2YWwgbWF4UnVuczogSW50LAogICAgcHJpdmF0ZSB2YWwgbWF4VHVybnM6IEludCA9IERFRkFVTFRfTUFYX1RVUk5TCikgewoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBSdW4oCiAgICAgICAgdmFsIGxvZ2ljYWxEaXJlY3Rpb246IEludCwKICAgICAgICB2YXIgY291bnQ6IEludAogICAgKQoKICAgIHByaXZhdGUgdmFsIHJ1bnMgPSBBcnJheURlcXVlPFJ1bj4oKQogICAgcHJpdmF0ZSB2YXIgcGVuZGluZ1R1cm5zID0gMAoKICAgIGluaXQgewogICAgICAgIHJlcXVpcmUobWF4UnVucyA+IDApCiAgICAgICAgcmVxdWlyZShtYXhUdXJucyA+IDApCiAgICB9CgogICAgdmFsIGlzRW1wdHk6IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IHJ1bnMuaXNFbXB0eSgpCgogICAgdmFsIHJ1bkNvdW50OiBJbnQKICAgICAgICBnZXQoKSA9IHJ1bnMuc2l6ZQoKICAgIGZ1biBlbnF1ZXVlKGxvZ2ljYWxEaXJlY3Rpb246IEludCk6IEJvb2xlYW4gewogICAgICAgIGlmIChwZW5kaW5nVHVybnMgPj0gbWF4VHVybnMpIHJldHVybiBmYWxzZQogICAgICAgIHZhbCBkaXJlY3Rpb24gPSBub3JtYWxpemUobG9naWNhbERpcmVjdGlvbikKICAgICAgICB2YWwgdGFpbCA9IHJ1bnMucGVla0xhc3QoKQogICAgICAgIGlmICh0YWlsPy5sb2dpY2FsRGlyZWN0aW9uID09IGRpcmVjdGlvbiAmJiB0YWlsLmNvdW50IDwgSW50Lk1BWF9WQUxVRSkgewogICAgICAgICAgICB0YWlsLmNvdW50KysKICAgICAgICAgICAgcGVuZGluZ1R1cm5zKysKICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CiAgICAgICAgaWYgKHJ1bnMuc2l6ZSA+PSBtYXhSdW5zKSByZXR1cm4gZmFsc2UKICAgICAgICBydW5zLmFkZExhc3QoUnVuKGRpcmVjdGlvbiwgY291bnQgPSAxKSkKICAgICAgICBwZW5kaW5nVHVybnMrKwogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgZnVuIHBlZWtEaXJlY3Rpb24oKTogSW50PyA9IHJ1bnMucGVla0ZpcnN0KCk/LmxvZ2ljYWxEaXJlY3Rpb24KCiAgICBmdW4gbWFya0hlYWRIYW5kbGVkKCk6IEJvb2xlYW4gewogICAgICAgIHZhbCBoZWFkID0gcnVucy5wZWVrRmlyc3QoKSA/OiByZXR1cm4gZmFsc2UKICAgICAgICBoZWFkLmNvdW50LS0KICAgICAgICBwZW5kaW5nVHVybnMtLQogICAgICAgIGlmIChoZWFkLmNvdW50IDw9IDApIHJ1bnMucmVtb3ZlRmlyc3QoKQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgZnVuIGNsZWFyKCkgewogICAgICAgIHJ1bnMuY2xlYXIoKQogICAgICAgIHBlbmRpbmdUdXJucyA9IDAKICAgIH0KCiAgICBwcml2YXRlIGZ1biBub3JtYWxpemUobG9naWNhbERpcmVjdGlvbjogSW50KTogSW50IHsKICAgICAgICByZXR1cm4gaWYgKGxvZ2ljYWxEaXJlY3Rpb24gPCAwKSAtMSBlbHNlIDEKICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBERUZBVUxUX01BWF9UVVJOUyA9IDI0CiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import java.util.ArrayDeque
+
+internal class EpubPageTurnQueue(
+    private val maxRuns: Int,
+    private val maxTurns: Int = DEFAULT_MAX_TURNS
+) {
+
+    private data class Run(
+        val logicalDirection: Int,
+        var count: Int
+    )
+
+    private val runs = ArrayDeque<Run>()
+    private var pendingTurns = 0
+
+    init {
+        require(maxRuns > 0)
+        require(maxTurns > 0)
+    }
+
+    val isEmpty: Boolean
+        get() = runs.isEmpty()
+
+    val runCount: Int
+        get() = runs.size
+
+    fun enqueue(logicalDirection: Int): Boolean {
+        if (pendingTurns >= maxTurns) return false
+        val direction = normalize(logicalDirection)
+        val tail = runs.peekLast()
+        if (tail?.logicalDirection == direction && tail.count < Int.MAX_VALUE) {
+            tail.count++
+            pendingTurns++
+            return true
+        }
+        if (runs.size >= maxRuns) return false
+        runs.addLast(Run(direction, count = 1))
+        pendingTurns++
+        return true
+    }
+
+    fun peekDirection(): Int? = runs.peekFirst()?.logicalDirection
+
+    fun markHeadHandled(): Boolean {
+        val head = runs.peekFirst() ?: return false
+        head.count--
+        pendingTurns--
+        if (head.count <= 0) runs.removeFirst()
+        return true
+    }
+
+    fun clear() {
+        runs.clear()
+        pendingTurns = 0
+    }
+
+    private fun normalize(logicalDirection: Int): Int {
+        return if (logicalDirection < 0) -1 else 1
+    }
+
+    private companion object {
+        const val DEFAULT_MAX_TURNS = 24
+    }
+}

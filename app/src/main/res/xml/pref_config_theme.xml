@@ -1,1 +1,77 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGFuZHJvaWR4LnByZWZlcmVuY2UuUHJlZmVyZW5jZVNjcmVlbiB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICB4bWxuczphcHA9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMtYXV0byI+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLkljb25MaXN0UHJlZmVyZW5jZQogICAgICAgIGFuZHJvaWQ6ZGVmYXVsdFZhbHVlPSJpY19sYXVuY2hlciIKICAgICAgICBhbmRyb2lkOmVudHJpZXM9IkBhcnJheS9pY29uX25hbWVzIgogICAgICAgIGFuZHJvaWQ6ZW50cnlWYWx1ZXM9IkBhcnJheS9pY29ucyIKICAgICAgICBhbmRyb2lkOmtleT0ibGF1bmNoZXJJY29uIgogICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iQHN0cmluZy9jaGFuZ2VfaWNvbl9zdW1tYXJ5IgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvY2hhbmdlX2ljb24iCiAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIKICAgICAgICBhcHA6aWNvbnM9IkBhcnJheS9pY29ucyIgLz4KCiAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuU3dpdGNoUHJlZmVyZW5jZQogICAgICAgIGFuZHJvaWQ6ZGVmYXVsdFZhbHVlPSJmYWxzZSIKICAgICAgICBhbmRyb2lkOmtleT0ibWFpblRyYW5zcGFyZW50U3RhdHVzQmFyIgogICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iQHN0cmluZy9tYWluX3N0YXR1c19iYXJfaW1tZXJzaW9uIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvbWFpbl9pbW1lcnNpb25fc3RhdHVzX2JhciIKICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5Td2l0Y2hQcmVmZXJlbmNlCiAgICAgICAgYW5kcm9pZDpkZWZhdWx0VmFsdWU9InRydWUiCiAgICAgICAgYW5kcm9pZDprZXk9ImltbWVyc2l2ZU1hbmFnZUJhciIKICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IkBzdHJpbmcvbWFuYWdlX2Jhcl9pbW1lcnNpb25fc3VtbWFyeSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL21hbmFnZV9iYXJfaW1tZXJzaW9uIgogICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiIC8+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICBhbmRyb2lkOmtleT0idGhlbWVfbWFuYWdlIgogICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iQHN0cmluZy90aGVtZV9saXN0X3N1bW1hcnkiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy90aGVtZV9saXN0IgogICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiIC8+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICBhbmRyb2lkOmtleT0ibmF2aWdhdGlvbl9iYXJfbWFuYWdlIgogICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iQHN0cmluZy9uYXZpZ2F0aW9uX2Jhcl9tYW5hZ2Vfc3VtbWFyeSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL25hdmlnYXRpb25fYmFyX21hbmFnZSIKICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlCiAgICAgICAgYW5kcm9pZDprZXk9ImRpc2NvdmVyeVN1YnNjcmlwdGlvblNldHRpbmdzIgogICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iQHN0cmluZy9kaXNjb3Zlcnlfc3Vic2NyaXB0aW9uX3NldHRpbmdzX3N1bW1hcnkiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9kaXNjb3Zlcnlfc3Vic2NyaXB0aW9uX3NldHRpbmdzX3RpdGxlIgogICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiIC8+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICBhbmRyb2lkOmtleT0idG9wX2Jhcl9tYW5hZ2UiCiAgICAgICAgYW5kcm9pZDpzdW1tYXJ5PSJAc3RyaW5nL3RvcF9iYXJfbWFuYWdlX3N1bW1hcnkiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy90b3BfYmFyX21hbmFnZSIKICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlCiAgICAgICAgYW5kcm9pZDprZXk9ImJvb2tfaW5mb19tYW5hZ2UiCiAgICAgICAgYW5kcm9pZDpzdW1tYXJ5PSJAc3RyaW5nL2Jvb2tfaW5mb19tYW5hZ2Vfc3VtbWFyeSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2Jvb2tfaW5mb19tYW5hZ2UiCiAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZQogICAgICAgIGFuZHJvaWQ6a2V5PSJidWJibGVfbWFuYWdlIgogICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iQHN0cmluZy9idWJibGVfbWFuYWdlX3N1bW1hcnkiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9idWJibGVfbWFuYWdlIgogICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiIC8+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICBhbmRyb2lkOmtleT0iZXB1Yl9sb2FkaW5nX3RlbXBsYXRlcyIKICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IkBzdHJpbmcvZXB1Yl9sb2FkaW5nX3RlbXBsYXRlc19zdW1tYXJ5IgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvZXB1Yl9sb2FkaW5nX3RlbXBsYXRlcyIKICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlCiAgICAgICAgYW5kcm9pZDprZXk9ImNvdmVyQ29uZmlnIgogICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iQHN0cmluZy9jb3Zlcl9jb25maWdfc3VtbWFyeSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2NvdmVyX2NvbmZpZyIKICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKPC9hbmRyb2lkeC5wcmVmZXJlbmNlLlByZWZlcmVuY2VTY3JlZW4+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <io.legado.app.lib.prefs.IconListPreference
+        android:defaultValue="ic_launcher"
+        android:entries="@array/icon_names"
+        android:entryValues="@array/icons"
+        android:key="launcherIcon"
+        android:summary="@string/change_icon_summary"
+        android:title="@string/change_icon"
+        app:iconSpaceReserved="false"
+        app:icons="@array/icons" />
+
+    <io.legado.app.lib.prefs.SwitchPreference
+        android:defaultValue="false"
+        android:key="mainTransparentStatusBar"
+        android:summary="@string/main_status_bar_immersion"
+        android:title="@string/main_immersion_status_bar"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.SwitchPreference
+        android:defaultValue="true"
+        android:key="immersiveManageBar"
+        android:summary="@string/manage_bar_immersion_summary"
+        android:title="@string/manage_bar_immersion"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="theme_manage"
+        android:summary="@string/theme_list_summary"
+        android:title="@string/theme_list"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="navigation_bar_manage"
+        android:summary="@string/navigation_bar_manage_summary"
+        android:title="@string/navigation_bar_manage"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="discoverySubscriptionSettings"
+        android:summary="@string/discovery_subscription_settings_summary"
+        android:title="@string/discovery_subscription_settings_title"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="top_bar_manage"
+        android:summary="@string/top_bar_manage_summary"
+        android:title="@string/top_bar_manage"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="book_info_manage"
+        android:summary="@string/book_info_manage_summary"
+        android:title="@string/book_info_manage"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="bubble_manage"
+        android:summary="@string/bubble_manage_summary"
+        android:title="@string/bubble_manage"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="epub_loading_templates"
+        android:summary="@string/epub_loading_templates_summary"
+        android:title="@string/epub_loading_templates"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="coverConfig"
+        android:summary="@string/cover_config_summary"
+        android:title="@string/cover_config"
+        app:iconSpaceReserved="false" />
+
+</androidx.preference.PreferenceScreen>

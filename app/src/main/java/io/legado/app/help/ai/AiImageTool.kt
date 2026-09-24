@@ -1,1 +1,90 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBvcmcuanNvbi5KU09OQXJyYXkKaW1wb3J0IG9yZy5qc29uLkpTT05PYmplY3QKCm9iamVjdCBBaUltYWdlVG9vbCB7CiAgICBmdW4gcmVzb2x2ZWRUb29scygpOiBMaXN0PEFpUmVzb2x2ZWRUb29sPiA9IGxpc3RPZigKICAgICAgICBBaVJlc29sdmVkVG9vbCgKICAgICAgICAgICAgbmFtZSA9ICJnZW5lcmF0ZV9pbWFnZSIsCiAgICAgICAgICAgIGRlZmluaXRpb24gPSBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgcHV0KCJ0eXBlIiwgImZ1bmN0aW9uIikKICAgICAgICAgICAgICAgIHB1dCgiZnVuY3Rpb24iLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIHB1dCgibmFtZSIsICJnZW5lcmF0ZV9pbWFnZSIpCiAgICAgICAgICAgICAgICAgICAgcHV0KCJkZXNjcmlwdGlvbiIsICJHZW5lcmF0ZSBhbiBpbWFnZSBhbmQgcmV0dXJuIGFuIGltYWdlIHVybCBvciBkYXRhIHVybC4iKQogICAgICAgICAgICAgICAgICAgIHB1dCgicGFyYW1ldGVycyIsIEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJvYmplY3QiKQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoInByb3BlcnRpZXMiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJwcm9tcHQiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJzdHJpbmciKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgiZGVzY3JpcHRpb24iLCAiSW1hZ2UgcHJvbXB0IikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwdXQoInByb3ZpZGVySWQiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJzdHJpbmciKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgiZGVzY3JpcHRpb24iLCAiT3B0aW9uYWwgaW1hZ2UgcHJvdmlkZXIgaWQuIFVzZSBvbmx5IHdoZW4gdXNlciBleHBsaWNpdGx5IHNlbGVjdHMgYW4gaW1hZ2UgbW9kZWw7IG90aGVyd2lzZSBvbWl0IGl0LiIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoInJlcXVpcmVkIiwgSlNPTkFycmF5KCkucHV0KCJwcm9tcHQiKSkKICAgICAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgfSwKICAgICAgICAgICAgZXhlY3V0ZSA9IHsgYXJncyAtPgogICAgICAgICAgICAgICAgdmFsIHByb21wdCA9IGFyZ3M/Lm9wdFN0cmluZygicHJvbXB0Iikub3JFbXB0eSgpLnRyaW0oKQogICAgICAgICAgICAgICAgaWYgKHByb21wdC5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICBKU09OT2JqZWN0KCkucHV0KCJvayIsIGZhbHNlKS5wdXQoInN1Y2Nlc3MiLCBmYWxzZSkucHV0KCJlcnJvciIsICJwcm9tcHQgaXMgZW1wdHkiKS50b1N0cmluZygpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHZhbCBwcm92aWRlcklkID0gYXJncz8ub3B0U3RyaW5nKCJwcm92aWRlcklkIikub3JFbXB0eSgpLnRyaW0oKQogICAgICAgICAgICAgICAgICAgIHZhbCBwcm92aWRlciA9IGlmIChwcm92aWRlcklkLmlzQmxhbmsoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBudWxsCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgQWlJbWFnZVNlcnZpY2UucHJvdmlkZXJCeUlkT3JOdWxsKHByb3ZpZGVySWQpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmIChwcm92aWRlcklkLmlzTm90QmxhbmsoKSAmJiBwcm92aWRlciA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEpTT05PYmplY3QoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLnB1dCgib2siLCBmYWxzZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5wdXQoInN1Y2Nlc3MiLCBmYWxzZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5wdXQoImVycm9yIiwgImltYWdlIHByb3ZpZGVyIGlzIHVuYXZhaWxhYmxlOiAkcHJvdmlkZXJJZCIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAudG9TdHJpbmcoKQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCB0YXJnZXRQcm92aWRlciA9IHByb3ZpZGVyID86IEFpSW1hZ2VTZXJ2aWNlLmN1cnJlbnRQcm92aWRlck9yTnVsbCgpCiAgICAgICAgICAgICAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBpbWFnZSA9IEFpSW1hZ2VTZXJ2aWNlLmdlbmVyYXRlQW5kU3RvcmUoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJvbXB0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByb3ZpZGVyLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1ldGFkYXRhID0gQWlJbWFnZUdhbGxlcnlNYW5hZ2VyLkltYWdlTWV0YWRhdGEoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNvdXJjZVR5cGUgPSBBaUltYWdlR2FsbGVyeU1hbmFnZXIuU09VUkNFX1RZUEVfQ0hBVCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc291cmNlVGV4dCA9IHByb21wdAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEpTT05PYmplY3QoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5wdXQoIm9rIiwgdHJ1ZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAucHV0KCJzdWNjZXNzIiwgdHJ1ZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAucHV0KCJ0eXBlIiwgImltYWdlIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAucHV0KCJpbWFnZUlkIiwgaW1hZ2UuaWQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLnB1dCgiaW1hZ2VQYXRoIiwgaW1hZ2UubG9jYWxQYXRoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5wdXQoIm5hbWUiLCBpbWFnZS5uYW1lKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5wdXQoInByb21wdCIsIHByb21wdCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAucHV0KCJwcm92aWRlciIsIGltYWdlLnByb3ZpZGVyTmFtZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAucHV0KCJtb2RlbCIsIGltYWdlLm1vZGVsKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC50b1N0cmluZygpCiAgICAgICAgICAgICAgICAgICAgICAgIH0uZ2V0T3JFbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEpTT05PYmplY3QoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5wdXQoIm9rIiwgZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLnB1dCgic3VjY2VzcyIsIGZhbHNlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5wdXQoImVycm9yIiwgaXQubG9jYWxpemVkTWVzc2FnZSA/OiBpdC5qYXZhQ2xhc3Muc2ltcGxlTmFtZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0YXJnZXRQcm92aWRlcj8ubGV0IHsgY3VycmVudCAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJwcm92aWRlciIsIGN1cnJlbnQuZGlzcGxheU5hbWUoKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgicHJvdmlkZXJUeXBlIiwgY3VycmVudC50eXBlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJiYXNlVXJsIiwgY3VycmVudC5iYXNlVXJsKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJtb2RlbCIsIGN1cnJlbnQubW9kZWwpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLnRvU3RyaW5nKCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICkKICAgICkKfQo=
+package io.legado.app.help.ai
+
+import org.json.JSONArray
+import org.json.JSONObject
+
+object AiImageTool {
+    fun resolvedTools(): List<AiResolvedTool> = listOf(
+        AiResolvedTool(
+            name = "generate_image",
+            definition = JSONObject().apply {
+                put("type", "function")
+                put("function", JSONObject().apply {
+                    put("name", "generate_image")
+                    put("description", "Generate an image and return an image url or data url.")
+                    put("parameters", JSONObject().apply {
+                        put("type", "object")
+                        put("properties", JSONObject().apply {
+                            put("prompt", JSONObject().apply {
+                                put("type", "string")
+                                put("description", "Image prompt")
+                            })
+                            put("providerId", JSONObject().apply {
+                                put("type", "string")
+                                put("description", "Optional image provider id. Use only when user explicitly selects an image model; otherwise omit it.")
+                            })
+                        })
+                        put("required", JSONArray().put("prompt"))
+                    })
+                })
+            },
+            execute = { args ->
+                val prompt = args?.optString("prompt").orEmpty().trim()
+                if (prompt.isBlank()) {
+                    JSONObject().put("ok", false).put("success", false).put("error", "prompt is empty").toString()
+                } else {
+                    val providerId = args?.optString("providerId").orEmpty().trim()
+                    val provider = if (providerId.isBlank()) {
+                        null
+                    } else {
+                        AiImageService.providerByIdOrNull(providerId)
+                    }
+                    if (providerId.isNotBlank() && provider == null) {
+                        JSONObject()
+                            .put("ok", false)
+                            .put("success", false)
+                            .put("error", "image provider is unavailable: $providerId")
+                            .toString()
+                    } else {
+                        val targetProvider = provider ?: AiImageService.currentProviderOrNull()
+                        runCatching {
+                            val image = AiImageService.generateAndStore(
+                                prompt,
+                                provider,
+                                metadata = AiImageGalleryManager.ImageMetadata(
+                                    sourceType = AiImageGalleryManager.SOURCE_TYPE_CHAT,
+                                    sourceText = prompt
+                                )
+                            )
+                            JSONObject()
+                                .put("ok", true)
+                                .put("success", true)
+                                .put("type", "image")
+                                .put("imageId", image.id)
+                                .put("imagePath", image.localPath)
+                                .put("name", image.name)
+                                .put("prompt", prompt)
+                                .put("provider", image.providerName)
+                                .put("model", image.model)
+                                .toString()
+                        }.getOrElse {
+                            JSONObject()
+                                .put("ok", false)
+                                .put("success", false)
+                                .put("error", it.localizedMessage ?: it.javaClass.simpleName)
+                                .apply {
+                                    targetProvider?.let { current ->
+                                        put("provider", current.displayName())
+                                        put("providerType", current.type)
+                                        put("baseUrl", current.baseUrl)
+                                        put("model", current.model)
+                                    }
+                                }
+                                .toString()
+                        }
+                    }
+                }
+            }
+        )
+    )
+}

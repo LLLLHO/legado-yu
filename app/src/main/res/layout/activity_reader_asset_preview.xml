@@ -1,1 +1,10 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPExpbmVhckxheW91dCB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiIHhtbG5zOmFwcD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy1hdXRvIgogICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCIgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJtYXRjaF9wYXJlbnQiIGFuZHJvaWQ6b3JpZW50YXRpb249InZlcnRpY2FsIj4KICAgIDxpby5sZWdhZG8uYXBwLnVpLndpZGdldC5UaXRsZUJhciBhbmRyb2lkOmlkPSJAK2lkL3RpdGxlX2JhciIgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCIgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiCiAgICAgICAgYXBwOmRpc3BsYXlIb21lQXNVcD0idHJ1ZSIgYXBwOnRpdGxlPSJAc3RyaW5nL3JlYWRlcl9hc3NldHNfcHJldmlldyIgLz4KICAgIDxUZXh0VmlldyBhbmRyb2lkOmlkPSJAK2lkL3R2X2luZm8iIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0id3JhcF9jb250ZW50IgogICAgICAgIGFuZHJvaWQ6cGFkZGluZz0iMTZkcCIgYW5kcm9pZDp0ZXh0U2l6ZT0iMTRzcCIgLz4KICAgIDxXZWJWaWV3IGFuZHJvaWQ6aWQ9IkAraWQvcHJldmlldyIgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCIgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSIwZHAiIGFuZHJvaWQ6bGF5b3V0X3dlaWdodD0iMSIKICAgICAgICBhbmRyb2lkOmltcG9ydGFudEZvckF1dG9maWxsPSJub0V4Y2x1ZGVEZXNjZW5kYW50cyIgLz4KPC9MaW5lYXJMYXlvdXQ+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <io.legado.app.ui.widget.TitleBar android:id="@+id/title_bar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        app:displayHomeAsUp="true" app:title="@string/reader_assets_preview" />
+    <TextView android:id="@+id/tv_info" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="16dp" android:textSize="14sp" />
+    <WebView android:id="@+id/preview" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:importantForAutofill="noExcludeDescendants" />
+</LinearLayout>

@@ -1,1 +1,45 @@
-IyBUbyBnZXQgc3RhcnRlZCB3aXRoIERlcGVuZGFib3QgdmVyc2lvbiB1cGRhdGVzLCB5b3UnbGwgbmVlZCB0byBzcGVjaWZ5IHdoaWNoCiMgcGFja2FnZSBlY29zeXN0ZW1zIHRvIHVwZGF0ZSBhbmQgd2hlcmUgdGhlIHBhY2thZ2UgbWFuaWZlc3RzIGFyZSBsb2NhdGVkLgojIFBsZWFzZSBzZWUgdGhlIGRvY3VtZW50YXRpb24gZm9yIGFsbCBjb25maWd1cmF0aW9uIG9wdGlvbnM6CiMgaHR0cHM6Ly9kb2NzLmdpdGh1Yi5jb20vZ2l0aHViL2FkbWluaXN0ZXJpbmctYS1yZXBvc2l0b3J5L2NvbmZpZ3VyYXRpb24tb3B0aW9ucy1mb3ItZGVwZW5kZW5jeS11cGRhdGVzCgp2ZXJzaW9uOiAyCnJlZ2lzdHJpZXM6CiAgbWF2ZW4tZ29vZ2xlOgogICAgdHlwZTogbWF2ZW4tcmVwb3NpdG9yeQogICAgIyB1cmw6IGh0dHBzOi8vbWF2ZW4uZ29vZ2xlLmNvbQogICAgdXJsOiBodHRwczovL2RsLmdvb2dsZS5jb20vZGwvYW5kcm9pZC9tYXZlbjIvCiAgICBwYXNzd29yZDogZHVtbXkKICAgIHVzZXJuYW1lOiBkdW1teQogIG1hdmVuLWNlbnRyYWw6CiAgICB0eXBlOiBtYXZlbi1yZXBvc2l0b3J5CiAgICB1cmw6IGh0dHBzOi8vcmVwbzEubWF2ZW4ub3JnL21hdmVuMi8KICAgIHBhc3N3b3JkOiBkdW1teQogICAgdXNlcm5hbWU6IGR1bW15CiAgbWF2ZW4taml0cGFjazoKICAgIHR5cGU6IG1hdmVuLXJlcG9zaXRvcnkKICAgIHVybDogaHR0cHM6Ly9qaXRwYWNrLmlvCiAgICBwYXNzd29yZDogZHVtbXkKICAgIHVzZXJuYW1lOiBkdW1teQoKdXBkYXRlczoKICAtIHBhY2thZ2UtZWNvc3lzdGVtOiBncmFkbGUKICAgIGRpcmVjdG9yeTogIi8iCiAgICBzY2hlZHVsZToKICAgICAgaW50ZXJ2YWw6ICJ3ZWVrbHkiCiAgICByZWdpc3RyaWVzOiAiKiIKICAgIG9wZW4tcHVsbC1yZXF1ZXN0cy1saW1pdDogMjAKICAgIGdyb3VwczoKICAgICAga290bGluX0tTUDoKICAgICAgICBwYXR0ZXJuczoKICAgICAgICAgIC0gIm9yZy5qZXRicmFpbnMua290bGluOioiCiAgICAgICAgICAtICJjb20uZ29vZ2xlLmRldnRvb2xzLmtzcCIKICAjIE1haW50YWluIGRlcGVuZGVuY2llcyBmb3IgR2l0SHViIEFjdGlvbnMKICAtIHBhY2thZ2UtZWNvc3lzdGVtOiAiZ2l0aHViLWFjdGlvbnMiCiAgICBkaXJlY3Rvcnk6ICIvIgogICAgc2NoZWR1bGU6CiAgICAgIGludGVydmFsOiAid2Vla2x5IgogIC0gcGFja2FnZS1lY29zeXN0ZW06IG5wbQogICAgZGlyZWN0b3J5OiAibW9kdWxlcy93ZWIiCiAgICBzY2hlZHVsZToKICAgICAgaW50ZXJ2YWw6ICJ3ZWVrbHkiCg==
+# To get started with Dependabot version updates, you'll need to specify which
+# package ecosystems to update and where the package manifests are located.
+# Please see the documentation for all configuration options:
+# https://docs.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
+
+version: 2
+registries:
+  maven-google:
+    type: maven-repository
+    # url: https://maven.google.com
+    url: https://dl.google.com/dl/android/maven2/
+    password: dummy
+    username: dummy
+  maven-central:
+    type: maven-repository
+    url: https://repo1.maven.org/maven2/
+    password: dummy
+    username: dummy
+  maven-jitpack:
+    type: maven-repository
+    url: https://jitpack.io
+    password: dummy
+    username: dummy
+
+updates:
+  - package-ecosystem: gradle
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    registries: "*"
+    open-pull-requests-limit: 20
+    groups:
+      kotlin_KSP:
+        patterns:
+          - "org.jetbrains.kotlin:*"
+          - "com.google.devtools.ksp"
+  # Maintain dependencies for GitHub Actions
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: npm
+    directory: "modules/web"
+    schedule:
+      interval: "weekly"

@@ -1,1 +1,171 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJBZGphY2VudFBhZ2VUYXJnZXRQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGBhIHJlYWR5IG5leHQgY2hhcHRlciBnZXRzIGFuIG9wZW5pbmcgc25hcHNob3Qgd2hpbGUgcmVhZGluZyB0aGUgbWlkZGxlIG9mIHRoaXMgY2hhcHRlcmAoKSB7CiAgICAgICAgdmFsIHBsYW4gPSBFcHViQWRqYWNlbnRQYWdlVGFyZ2V0UG9saWN5LnBsYW4oCiAgICAgICAgICAgIDEyLCAxMCwgMzAsIDcsIDIwLCBwcmVmZXRjaERpc3RhbmNlID0gNCwKICAgICAgICAgICAgbmV4dENoYXB0ZXJQYWdlQ291bnQgPSAxOCwgY2FjaGVDYXBhY2l0eSA9IDksIHdhcm1OZXh0Q2hhcHRlciA9IHRydWUKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBsaXN0T2YoMTEsIDksIDEyLCA4LCAxMywgNywgMTQsIDYpLm1hcCB7IEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDEyLCBpdCwgZmFsc2UpIH0gKwogICAgICAgICAgICAgICAgRXB1YkFkamFjZW50UGFnZVJlcXVlc3QoMjAsIDAsIGZhbHNlKSwKICAgICAgICAgICAgcGxhbi5wcmVmZXRjaE9yZGVyCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHNwYXJlIGNhcGFjaXR5IHByZXBhcmVzIHNldmVyYWwgbmV4dCBjaGFwdGVyIHBhZ2VzIHdpdGhvdXQgZXZpY3RpbmcgbmVhciBwYWdlc2AoKSB7CiAgICAgICAgdmFsIHBsYW4gPSBFcHViQWRqYWNlbnRQYWdlVGFyZ2V0UG9saWN5LnBsYW4oCiAgICAgICAgICAgIDEyLCAxMCwgMzAsIDcsIDIwLCBwcmVmZXRjaERpc3RhbmNlID0gNCwKICAgICAgICAgICAgbmV4dENoYXB0ZXJQYWdlQ291bnQgPSAyLCBjYWNoZUNhcGFjaXR5ID0gMTMsIHdhcm1OZXh0Q2hhcHRlciA9IHRydWUKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEwLCBwbGFuLnByZWZldGNoT3JkZXIuc2l6ZSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDAsIDEpLm1hcCB7IEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDIwLCBpdCwgZmFsc2UpIH0sIHBsYW4ucHJlZmV0Y2hPcmRlci50YWtlTGFzdCgyKSkKICAgICAgICB2YWwgc21hbGwgPSBFcHViQWRqYWNlbnRQYWdlVGFyZ2V0UG9saWN5LnBsYW4oCiAgICAgICAgICAgIDEyLCAxMCwgMzAsIDcsIDIwLCBwcmVmZXRjaERpc3RhbmNlID0gNCwKICAgICAgICAgICAgbmV4dENoYXB0ZXJQYWdlQ291bnQgPSAxOCwgY2FjaGVDYXBhY2l0eSA9IDMsIHdhcm1OZXh0Q2hhcHRlciA9IHRydWUKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigxMSwgOSwgMTIpLm1hcCB7IEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDEyLCBpdCwgZmFsc2UpIH0sIHNtYWxsLnByZWZldGNoT3JkZXIpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBrbm93biBuZXh0IGNoYXB0ZXIgZmlsbHMgdGhlIHJvbGxpbmcgd2luZG93IGJlZm9yZSBjcm9zc2luZyB0aGUgY2hhcHRlciBib3VuZGFyeWAoKSB7CiAgICAgICAgdmFsIHBsYW4gPSBFcHViQWRqYWNlbnRQYWdlVGFyZ2V0UG9saWN5LnBsYW4oCiAgICAgICAgICAgIDEyLCAzLCA1LCA3LCAyMCwgcHJlZmV0Y2hEaXN0YW5jZSA9IDQsCiAgICAgICAgICAgIHByZXZpb3VzQ2hhcHRlclBhZ2VDb3VudCA9IDEwLCBuZXh0Q2hhcHRlclBhZ2VDb3VudCA9IDYKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBsaXN0T2YoRXB1YkFkamFjZW50UGFnZVJlcXVlc3QoMTIsIDQsIGZhbHNlKSwgRXB1YkFkamFjZW50UGFnZVJlcXVlc3QoMTIsIDIsIGZhbHNlKSwKICAgICAgICAgICAgICAgIEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDIwLCAwLCBmYWxzZSksIEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDEyLCAxLCBmYWxzZSksCiAgICAgICAgICAgICAgICBFcHViQWRqYWNlbnRQYWdlUmVxdWVzdCgyMCwgMSwgZmFsc2UpLCBFcHViQWRqYWNlbnRQYWdlUmVxdWVzdCgxMiwgMCwgZmFsc2UpLAogICAgICAgICAgICAgICAgRXB1YkFkamFjZW50UGFnZVJlcXVlc3QoMjAsIDIsIGZhbHNlKSwgRXB1YkFkamFjZW50UGFnZVJlcXVlc3QoNywgMCwgdHJ1ZSkpLAogICAgICAgICAgICBwbGFuLnByZWZldGNoT3JkZXIKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYmFja3dhcmQgcmVhZGluZyBwcmlvcml0aXplcyBhbHJlYWR5IHBhZ2luYXRlZCBwcmV2aW91cyBjaGFwdGVyIHBhZ2VzYCgpIHsKICAgICAgICB2YWwgcGxhbiA9IEVwdWJBZGphY2VudFBhZ2VUYXJnZXRQb2xpY3kucGxhbigKICAgICAgICAgICAgMTIsIDAsIDgsIDcsIDIwLCBwcmVmZXRjaERpc3RhbmNlID0gNCwKICAgICAgICAgICAgcHJldmlvdXNDaGFwdGVyUGFnZUNvdW50ID0gMywgbmV4dENoYXB0ZXJQYWdlQ291bnQgPSAxLCBmb3J3YXJkRmlyc3QgPSBmYWxzZQogICAgICAgICkKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YkFkamFjZW50UGFnZVJlcXVlc3QoNywgMCwgdHJ1ZSksIHBsYW4ucHJlZmV0Y2hPcmRlclswXSkKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YkFkamFjZW50UGFnZVJlcXVlc3QoNywgMSwgZmFsc2UpLCBwbGFuLnByZWZldGNoT3JkZXJbMl0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDcsIDAsIGZhbHNlKSwgcGxhbi5wcmVmZXRjaE9yZGVyWzRdKQogICAgICAgIGFzc2VydEVxdWFscyg3LCBwbGFuLnByZWZldGNoT3JkZXIuc2l6ZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzaG9ydCBjaGFwdGVyIHdpbmRvd3MgbmVpdGhlciBkdXBsaWNhdGUgYm91bmRhcmllcyBub3IgZ3Vlc3Mgbm9uZXhpc3RlbnQgcGFnZXNgKCkgewogICAgICAgIHZhbCBwbGFuID0gRXB1YkFkamFjZW50UGFnZVRhcmdldFBvbGljeS5wbGFuKAogICAgICAgICAgICAxMiwgMCwgMSwgNywgMjAsIHByZWZldGNoRGlzdGFuY2UgPSA0LAogICAgICAgICAgICBwcmV2aW91c0NoYXB0ZXJQYWdlQ291bnQgPSAxLCBuZXh0Q2hhcHRlclBhZ2VDb3VudCA9IDIsCiAgICAgICAgICAgIGNhY2hlQ2FwYWNpdHkgPSA5LCB3YXJtTmV4dENoYXB0ZXIgPSB0cnVlCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoRXB1YkFkamFjZW50UGFnZVJlcXVlc3QoMjAsIDAsIGZhbHNlKSwgRXB1YkFkamFjZW50UGFnZVJlcXVlc3QoNywgMCwgdHJ1ZSksCiAgICAgICAgICAgIEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDIwLCAxLCBmYWxzZSkpLCBwbGFuLnByZWZldGNoT3JkZXIpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc21vb3RoIHByZWZldGNoIGtlZXBzIGZvdXIgcGFnZXMgcmVhZHkgb24gZWFjaCBzaWRlIGluIG5lYXJlc3QgZmlyc3Qgb3JkZXJgKCkgewogICAgICAgIHZhbCBwbGFuID0gRXB1YkFkamFjZW50UGFnZVRhcmdldFBvbGljeS5wbGFuKDEyLCA1LCAxMiwgbnVsbCwgbnVsbCwgcHJlZmV0Y2hEaXN0YW5jZSA9IDQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBsaXN0T2YoMiwgOCwgMSwgOSkubWFwIHsgRXB1YkFkamFjZW50UGFnZVJlcXVlc3QoMTIsIGl0LCBmYWxzZSkgfSwKICAgICAgICAgICAgcGxhbi5hZGRpdGlvbmFsUHJlZmV0Y2gKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZXhwYW5kZWQgd2luZG93IGluY2x1ZGVzIGEgY2hhcHRlciBib3VuZGFyeSBvbmNlIHdpdGhvdXQgZ3Vlc3NpbmcgdW5rbm93biBwYWdlc2AoKSB7CiAgICAgICAgdmFsIHBsYW4gPSBFcHViQWRqYWNlbnRQYWdlVGFyZ2V0UG9saWN5LnBsYW4oMTIsIDIsIDUsIDcsIDIwLCBwcmVmZXRjaERpc3RhbmNlID0gNCkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDcsIDAsIHRydWUpLCBFcHViQWRqYWNlbnRQYWdlUmVxdWVzdCgyMCwgMCwgZmFsc2UpKSwKICAgICAgICAgICAgcGxhbi5hZGRpdGlvbmFsUHJlZmV0Y2gpCiAgICAgICAgdmFsIG5lYXJPbmx5ID0gRXB1YkFkamFjZW50UGFnZVRhcmdldFBvbGljeS5wbGFuKDEyLCAyLCA1LCA3LCAyMCwgcHJlZmV0Y2hEaXN0YW5jZSA9IDEpCiAgICAgICAgYXNzZXJ0TnVsbChuZWFyT25seS5wcmV2aW91c1ByZWZldGNoKQogICAgICAgIGFzc2VydE51bGwobmVhck9ubHkubmV4dFByZWZldGNoKQogICAgICAgIGFzc2VydEVxdWFscyhlbXB0eUxpc3Q8RXB1YkFkamFjZW50UGFnZVJlcXVlc3Q+KCksIG5lYXJPbmx5LmFkZGl0aW9uYWxQcmVmZXRjaCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBodWdlIHBhZ2UgY291bnRzIGRvIG5vdCBvdmVyZmxvdyBpbnRvIGluY29ycmVjdCB0YXJnZXRzYCgpIHsKICAgICAgICB2YWwgcGxhbiA9IEVwdWJBZGphY2VudFBhZ2VUYXJnZXRQb2xpY3kucGxhbigxMiwgSW50Lk1BWF9WQUxVRSAtIDEsIEludC5NQVhfVkFMVUUsIDcsIDIwLCA0KQogICAgICAgIGFzc2VydEVxdWFscyhFcHViQWRqYWNlbnRQYWdlUmVxdWVzdCgyMCwgMCwgZmFsc2UpLCBwbGFuLm5leHQpCiAgICAgICAgYXNzZXJ0TnVsbChwbGFuLm5leHRQcmVmZXRjaCkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKEludC5NQVhfVkFMVUUgLSA0LCBJbnQuTUFYX1ZBTFVFIC0gNSkubWFwIHsKICAgICAgICAgICAgRXB1YkFkamFjZW50UGFnZVJlcXVlc3QoMTIsIGl0LCBmYWxzZSkKICAgICAgICB9LCBwbGFuLmFkZGl0aW9uYWxQcmVmZXRjaCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzYW1lIGNoYXB0ZXIgbmVpZ2hib3VycyBkbyBub3QgZGVwZW5kIG9uIGNoYXB0ZXIgcHJlbG9hZGAoKSB7CiAgICAgICAgdmFsIHBsYW4gPSBFcHViQWRqYWNlbnRQYWdlVGFyZ2V0UG9saWN5LnBsYW4oCiAgICAgICAgICAgIGNoYXB0ZXJJbmRleCA9IDEyLAogICAgICAgICAgICBwYWdlSW5kZXggPSAzLAogICAgICAgICAgICBwYWdlQ291bnQgPSA4LAogICAgICAgICAgICBwcmV2aW91c0NoYXB0ZXJBdmFpbGFibGUgPSBmYWxzZSwKICAgICAgICAgICAgbmV4dENoYXB0ZXJBdmFpbGFibGUgPSBmYWxzZQogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDEyLCAyLCBmYWxzZSksIHBsYW4ucHJldmlvdXMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDEyLCA0LCBmYWxzZSksIHBsYW4ubmV4dCkKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YkFkamFjZW50UGFnZVJlcXVlc3QoMTIsIDEsIGZhbHNlKSwgcGxhbi5wcmV2aW91c1ByZWZldGNoKQogICAgICAgIGFzc2VydEVxdWFscyhFcHViQWRqYWNlbnRQYWdlUmVxdWVzdCgxMiwgNSwgZmFsc2UpLCBwbGFuLm5leHRQcmVmZXRjaCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBjaGFwdGVyIGVkZ2VzIHJlcXVpcmUgYSBwcmVwYXJlZCBhZGphY2VudCBjaGFwdGVyYCgpIHsKICAgICAgICB2YWwgZmlyc3RQYWdlID0gRXB1YkFkamFjZW50UGFnZVRhcmdldFBvbGljeS5wbGFuKDcsIDAsIDUsIGZhbHNlLCB0cnVlKQogICAgICAgIGFzc2VydE51bGwoZmlyc3RQYWdlLnByZXZpb3VzKQogICAgICAgIGFzc2VydEVxdWFscyhFcHViQWRqYWNlbnRQYWdlUmVxdWVzdCg3LCAxLCBmYWxzZSksIGZpcnN0UGFnZS5uZXh0KQogICAgICAgIGFzc2VydEVxdWFscyhFcHViQWRqYWNlbnRQYWdlUmVxdWVzdCg3LCAyLCBmYWxzZSksIGZpcnN0UGFnZS5uZXh0UHJlZmV0Y2gpCgogICAgICAgIHZhbCBsYXN0UGFnZSA9IEVwdWJBZGphY2VudFBhZ2VUYXJnZXRQb2xpY3kucGxhbig3LCA0LCA1LCB0cnVlLCB0cnVlKQogICAgICAgIGFzc2VydEVxdWFscyhFcHViQWRqYWNlbnRQYWdlUmVxdWVzdCg3LCAzLCBmYWxzZSksIGxhc3RQYWdlLnByZXZpb3VzKQogICAgICAgIGFzc2VydEVxdWFscyhFcHViQWRqYWNlbnRQYWdlUmVxdWVzdCg4LCAwLCBmYWxzZSksIGxhc3RQYWdlLm5leHQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDcsIDIsIGZhbHNlKSwgbGFzdFBhZ2UucHJldmlvdXNQcmVmZXRjaCkKICAgICAgICBhc3NlcnROdWxsKGxhc3RQYWdlLm5leHRQcmVmZXRjaCkKCiAgICAgICAgdmFsIHByZXZpb3VzQm91bmRhcnkgPSBFcHViQWRqYWNlbnRQYWdlVGFyZ2V0UG9saWN5LnBsYW4oNywgMCwgMSwgdHJ1ZSwgZmFsc2UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDYsIDAsIHRydWUpLCBwcmV2aW91c0JvdW5kYXJ5LnByZXZpb3VzKQogICAgICAgIGFzc2VydE51bGwocHJldmlvdXNCb3VuZGFyeS5uZXh0KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHR3byBwYWdlIHdpbmRvdyByZWFjaGVzIGEgcHJlcGFyZWQgY2hhcHRlciBiZWZvcmUgdGhlIGJvdW5kYXJ5IHR1cm5gKCkgewogICAgICAgIHZhbCBiZWZvcmVMYXN0ID0gRXB1YkFkamFjZW50UGFnZVRhcmdldFBvbGljeS5wbGFuKDcsIDMsIDUsIHRydWUsIHRydWUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDcsIDQsIGZhbHNlKSwgYmVmb3JlTGFzdC5uZXh0KQogICAgICAgIGFzc2VydEVxdWFscyhFcHViQWRqYWNlbnRQYWdlUmVxdWVzdCg4LCAwLCBmYWxzZSksIGJlZm9yZUxhc3QubmV4dFByZWZldGNoKQoKICAgICAgICB2YWwgYWZ0ZXJGaXJzdCA9IEVwdWJBZGphY2VudFBhZ2VUYXJnZXRQb2xpY3kucGxhbig3LCAxLCA1LCB0cnVlLCB0cnVlKQogICAgICAgIGFzc2VydEVxdWFscyhFcHViQWRqYWNlbnRQYWdlUmVxdWVzdCg3LCAwLCBmYWxzZSksIGFmdGVyRmlyc3QucHJldmlvdXMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJBZGphY2VudFBhZ2VSZXF1ZXN0KDYsIDAsIHRydWUpLCBhZnRlckZpcnN0LnByZXZpb3VzUHJlZmV0Y2gpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgaW52YWxpZCBjdXJyZW50IHBvc2l0aW9uIHByb2R1Y2VzIG5vIHRhcmdldGAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBFcHViQWRqYWNlbnRQYWdlUGxhbihudWxsLCBudWxsKSwKICAgICAgICAgICAgRXB1YkFkamFjZW50UGFnZVRhcmdldFBvbGljeS5wbGFuKDIsIDMsIDMsIHRydWUsIHRydWUpCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGNoYXB0ZXIgYm91bmRhcnkgdGFyZ2V0cyB1c2UgcmVhZGFibGUgbmVpZ2hib3VycyBpbnN0ZWFkIG9mIGFyaXRobWV0aWMgaW5kZXhlc2AoKSB7CiAgICAgICAgdmFsIHBsYW4gPSBFcHViQWRqYWNlbnRQYWdlVGFyZ2V0UG9saWN5LnBsYW4oCiAgICAgICAgICAgIGNoYXB0ZXJJbmRleCA9IDMsCiAgICAgICAgICAgIHBhZ2VJbmRleCA9IDAsCiAgICAgICAgICAgIHBhZ2VDb3VudCA9IDEsCiAgICAgICAgICAgIHByZXZpb3VzQ2hhcHRlckluZGV4ID0gMCwKICAgICAgICAgICAgbmV4dENoYXB0ZXJJbmRleCA9IDcKICAgICAgICApCgogICAgICAgIGFzc2VydEVxdWFscyhFcHViQWRqYWNlbnRQYWdlUmVxdWVzdCgwLCAwLCB0cnVlKSwgcGxhbi5wcmV2aW91cykKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YkFkamFjZW50UGFnZVJlcXVlc3QoNywgMCwgZmFsc2UpLCBwbGFuLm5leHQpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class EpubAdjacentPageTargetPolicyTest {
+
+    @Test
+    fun `a ready next chapter gets an opening snapshot while reading the middle of this chapter`() {
+        val plan = EpubAdjacentPageTargetPolicy.plan(
+            12, 10, 30, 7, 20, prefetchDistance = 4,
+            nextChapterPageCount = 18, cacheCapacity = 9, warmNextChapter = true
+        )
+        assertEquals(
+            listOf(11, 9, 12, 8, 13, 7, 14, 6).map { EpubAdjacentPageRequest(12, it, false) } +
+                EpubAdjacentPageRequest(20, 0, false),
+            plan.prefetchOrder
+        )
+    }
+
+    @Test
+    fun `spare capacity prepares several next chapter pages without evicting near pages`() {
+        val plan = EpubAdjacentPageTargetPolicy.plan(
+            12, 10, 30, 7, 20, prefetchDistance = 4,
+            nextChapterPageCount = 2, cacheCapacity = 13, warmNextChapter = true
+        )
+        assertEquals(10, plan.prefetchOrder.size)
+        assertEquals(listOf(0, 1).map { EpubAdjacentPageRequest(20, it, false) }, plan.prefetchOrder.takeLast(2))
+        val small = EpubAdjacentPageTargetPolicy.plan(
+            12, 10, 30, 7, 20, prefetchDistance = 4,
+            nextChapterPageCount = 18, cacheCapacity = 3, warmNextChapter = true
+        )
+        assertEquals(listOf(11, 9, 12).map { EpubAdjacentPageRequest(12, it, false) }, small.prefetchOrder)
+    }
+
+    @Test
+    fun `a known next chapter fills the rolling window before crossing the chapter boundary`() {
+        val plan = EpubAdjacentPageTargetPolicy.plan(
+            12, 3, 5, 7, 20, prefetchDistance = 4,
+            previousChapterPageCount = 10, nextChapterPageCount = 6
+        )
+        assertEquals(
+            listOf(EpubAdjacentPageRequest(12, 4, false), EpubAdjacentPageRequest(12, 2, false),
+                EpubAdjacentPageRequest(20, 0, false), EpubAdjacentPageRequest(12, 1, false),
+                EpubAdjacentPageRequest(20, 1, false), EpubAdjacentPageRequest(12, 0, false),
+                EpubAdjacentPageRequest(20, 2, false), EpubAdjacentPageRequest(7, 0, true)),
+            plan.prefetchOrder
+        )
+    }
+
+    @Test
+    fun `backward reading prioritizes already paginated previous chapter pages`() {
+        val plan = EpubAdjacentPageTargetPolicy.plan(
+            12, 0, 8, 7, 20, prefetchDistance = 4,
+            previousChapterPageCount = 3, nextChapterPageCount = 1, forwardFirst = false
+        )
+        assertEquals(EpubAdjacentPageRequest(7, 0, true), plan.prefetchOrder[0])
+        assertEquals(EpubAdjacentPageRequest(7, 1, false), plan.prefetchOrder[2])
+        assertEquals(EpubAdjacentPageRequest(7, 0, false), plan.prefetchOrder[4])
+        assertEquals(7, plan.prefetchOrder.size)
+    }
+
+    @Test
+    fun `short chapter windows neither duplicate boundaries nor guess nonexistent pages`() {
+        val plan = EpubAdjacentPageTargetPolicy.plan(
+            12, 0, 1, 7, 20, prefetchDistance = 4,
+            previousChapterPageCount = 1, nextChapterPageCount = 2,
+            cacheCapacity = 9, warmNextChapter = true
+        )
+        assertEquals(listOf(EpubAdjacentPageRequest(20, 0, false), EpubAdjacentPageRequest(7, 0, true),
+            EpubAdjacentPageRequest(20, 1, false)), plan.prefetchOrder)
+    }
+
+    @Test
+    fun `smooth prefetch keeps four pages ready on each side in nearest first order`() {
+        val plan = EpubAdjacentPageTargetPolicy.plan(12, 5, 12, null, null, prefetchDistance = 4)
+        assertEquals(
+            listOf(2, 8, 1, 9).map { EpubAdjacentPageRequest(12, it, false) },
+            plan.additionalPrefetch
+        )
+    }
+
+    @Test
+    fun `expanded window includes a chapter boundary once without guessing unknown pages`() {
+        val plan = EpubAdjacentPageTargetPolicy.plan(12, 2, 5, 7, 20, prefetchDistance = 4)
+        assertEquals(listOf(EpubAdjacentPageRequest(7, 0, true), EpubAdjacentPageRequest(20, 0, false)),
+            plan.additionalPrefetch)
+        val nearOnly = EpubAdjacentPageTargetPolicy.plan(12, 2, 5, 7, 20, prefetchDistance = 1)
+        assertNull(nearOnly.previousPrefetch)
+        assertNull(nearOnly.nextPrefetch)
+        assertEquals(emptyList<EpubAdjacentPageRequest>(), nearOnly.additionalPrefetch)
+    }
+
+    @Test
+    fun `huge page counts do not overflow into incorrect targets`() {
+        val plan = EpubAdjacentPageTargetPolicy.plan(12, Int.MAX_VALUE - 1, Int.MAX_VALUE, 7, 20, 4)
+        assertEquals(EpubAdjacentPageRequest(20, 0, false), plan.next)
+        assertNull(plan.nextPrefetch)
+        assertEquals(listOf(Int.MAX_VALUE - 4, Int.MAX_VALUE - 5).map {
+            EpubAdjacentPageRequest(12, it, false)
+        }, plan.additionalPrefetch)
+    }
+
+    @Test
+    fun `same chapter neighbours do not depend on chapter preload`() {
+        val plan = EpubAdjacentPageTargetPolicy.plan(
+            chapterIndex = 12,
+            pageIndex = 3,
+            pageCount = 8,
+            previousChapterAvailable = false,
+            nextChapterAvailable = false
+        )
+
+        assertEquals(EpubAdjacentPageRequest(12, 2, false), plan.previous)
+        assertEquals(EpubAdjacentPageRequest(12, 4, false), plan.next)
+        assertEquals(EpubAdjacentPageRequest(12, 1, false), plan.previousPrefetch)
+        assertEquals(EpubAdjacentPageRequest(12, 5, false), plan.nextPrefetch)
+    }
+
+    @Test
+    fun `chapter edges require a prepared adjacent chapter`() {
+        val firstPage = EpubAdjacentPageTargetPolicy.plan(7, 0, 5, false, true)
+        assertNull(firstPage.previous)
+        assertEquals(EpubAdjacentPageRequest(7, 1, false), firstPage.next)
+        assertEquals(EpubAdjacentPageRequest(7, 2, false), firstPage.nextPrefetch)
+
+        val lastPage = EpubAdjacentPageTargetPolicy.plan(7, 4, 5, true, true)
+        assertEquals(EpubAdjacentPageRequest(7, 3, false), lastPage.previous)
+        assertEquals(EpubAdjacentPageRequest(8, 0, false), lastPage.next)
+        assertEquals(EpubAdjacentPageRequest(7, 2, false), lastPage.previousPrefetch)
+        assertNull(lastPage.nextPrefetch)
+
+        val previousBoundary = EpubAdjacentPageTargetPolicy.plan(7, 0, 1, true, false)
+        assertEquals(EpubAdjacentPageRequest(6, 0, true), previousBoundary.previous)
+        assertNull(previousBoundary.next)
+    }
+
+    @Test
+    fun `two page window reaches a prepared chapter before the boundary turn`() {
+        val beforeLast = EpubAdjacentPageTargetPolicy.plan(7, 3, 5, true, true)
+        assertEquals(EpubAdjacentPageRequest(7, 4, false), beforeLast.next)
+        assertEquals(EpubAdjacentPageRequest(8, 0, false), beforeLast.nextPrefetch)
+
+        val afterFirst = EpubAdjacentPageTargetPolicy.plan(7, 1, 5, true, true)
+        assertEquals(EpubAdjacentPageRequest(7, 0, false), afterFirst.previous)
+        assertEquals(EpubAdjacentPageRequest(6, 0, true), afterFirst.previousPrefetch)
+    }
+
+    @Test
+    fun `invalid current position produces no target`() {
+        assertEquals(
+            EpubAdjacentPagePlan(null, null),
+            EpubAdjacentPageTargetPolicy.plan(2, 3, 3, true, true)
+        )
+    }
+
+    @Test
+    fun `chapter boundary targets use readable neighbours instead of arithmetic indexes`() {
+        val plan = EpubAdjacentPageTargetPolicy.plan(
+            chapterIndex = 3,
+            pageIndex = 0,
+            pageCount = 1,
+            previousChapterIndex = 0,
+            nextChapterIndex = 7
+        )
+
+        assertEquals(EpubAdjacentPageRequest(0, 0, true), plan.previous)
+        assertEquals(EpubAdjacentPageRequest(7, 0, false), plan.next)
+    }
+}

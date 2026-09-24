@@ -1,1 +1,110 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnJlY2VpdmVyCgppbXBvcnQgYW5kcm9pZC5hcHAuUGVuZGluZ0ludGVudAppbXBvcnQgYW5kcm9pZC5hcHAuVGFza1N0YWNrQnVpbGRlcgppbXBvcnQgYW5kcm9pZC5hcHB3aWRnZXQuQXBwV2lkZ2V0TWFuYWdlcgppbXBvcnQgYW5kcm9pZC5hcHB3aWRnZXQuQXBwV2lkZ2V0UHJvdmlkZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db21wb25lbnROYW1lCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC53aWRnZXQuUmVtb3RlVmlld3MKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5hYm91dC5SZWFkUmVjb3JkQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYWJvdXQuUmVhZFJlY29yZFdpZGdldFN0b3JlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLm1haW4uTWFpbkFjdGl2aXR5CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLlN1cGVydmlzb3JKb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKCmNsYXNzIFJlYWRSYW5rV2lkZ2V0UHJvdmlkZXIgOiBBcHBXaWRnZXRQcm92aWRlcigpIHsKCiAgICBvdmVycmlkZSBmdW4gb25VcGRhdGUoY29udGV4dDogQ29udGV4dCwgbWFuYWdlcjogQXBwV2lkZ2V0TWFuYWdlciwgYXBwV2lkZ2V0SWRzOiBJbnRBcnJheSkgewogICAgICAgIHVwZGF0ZVdpZGdldHMoY29udGV4dCwgbWFuYWdlciwgYXBwV2lkZ2V0SWRzKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblJlY2VpdmUoY29udGV4dDogQ29udGV4dCwgaW50ZW50OiBJbnRlbnQpIHsKICAgICAgICBzdXBlci5vblJlY2VpdmUoY29udGV4dCwgaW50ZW50KQogICAgICAgIGlmIChpbnRlbnQuYWN0aW9uID09IEFDVElPTl9VUERBVEUpIHsKICAgICAgICAgICAgdXBkYXRlQWxsKGNvbnRleHQsIGZvcmNlID0gdHJ1ZSkKICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQUNUSU9OX1VQREFURSA9ICJpby5sZWdhZG8uYXBwLmFjdGlvbi5VUERBVEVfUkVBRF9SQU5LX1dJREdFVCIKICAgICAgICBwcml2YXRlIHZhbCBzY29wZSA9IENvcm91dGluZVNjb3BlKFN1cGVydmlzb3JKb2IoKSArIERpc3BhdGNoZXJzLklPKQogICAgICAgIEBWb2xhdGlsZQogICAgICAgIHByaXZhdGUgdmFyIGxhc3RSZWZyZXNoVGltZSA9IDBMCgogICAgICAgIGZ1biB1cGRhdGVBbGwoY29udGV4dDogQ29udGV4dCwgZm9yY2U6IEJvb2xlYW4gPSBmYWxzZSkgewogICAgICAgICAgICB2YWwgbm93ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICAgICAgaWYgKCFmb3JjZSAmJiBub3cgLSBsYXN0UmVmcmVzaFRpbWUgPCAzMF8wMDBMKSByZXR1cm4KICAgICAgICAgICAgbGFzdFJlZnJlc2hUaW1lID0gbm93CiAgICAgICAgICAgIHZhbCBhcHBDb250ZXh0ID0gY29udGV4dC5hcHBsaWNhdGlvbkNvbnRleHQKICAgICAgICAgICAgdmFsIG1hbmFnZXIgPSBBcHBXaWRnZXRNYW5hZ2VyLmdldEluc3RhbmNlKGFwcENvbnRleHQpCiAgICAgICAgICAgIHZhbCBpZHMgPSBtYW5hZ2VyLmdldEFwcFdpZGdldElkcyhDb21wb25lbnROYW1lKGFwcENvbnRleHQsIFJlYWRSYW5rV2lkZ2V0UHJvdmlkZXI6OmNsYXNzLmphdmEpKQogICAgICAgICAgICBpZiAoaWRzLmlzTm90RW1wdHkoKSkgdXBkYXRlV2lkZ2V0cyhhcHBDb250ZXh0LCBtYW5hZ2VyLCBpZHMpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biB1cGRhdGVXaWRnZXRzKGNvbnRleHQ6IENvbnRleHQsIG1hbmFnZXI6IEFwcFdpZGdldE1hbmFnZXIsIGFwcFdpZGdldElkczogSW50QXJyYXkpIHsKICAgICAgICAgICAgc2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgICAgIHZhbCB2aWV3cyA9IGJ1aWxkUmVtb3RlVmlld3MoY29udGV4dCkKICAgICAgICAgICAgICAgIGFwcFdpZGdldElkcy5mb3JFYWNoIHsgaWQgLT4gbWFuYWdlci51cGRhdGVBcHBXaWRnZXQoaWQsIHZpZXdzKSB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGJ1aWxkUmVtb3RlVmlld3MoY29udGV4dDogQ29udGV4dCk6IFJlbW90ZVZpZXdzIHsKICAgICAgICAgICAgdmFsIGl0ZW1zID0gUmVhZFJlY29yZFdpZGdldFN0b3JlLmJ1aWxkUmFua0l0ZW1zKDUpCiAgICAgICAgICAgIHZhbCBuYW1lSWRzID0gaW50QXJyYXlPZigKICAgICAgICAgICAgICAgIFIuaWQudHZXaWRnZXRSYW5rTmFtZTEsCiAgICAgICAgICAgICAgICBSLmlkLnR2V2lkZ2V0UmFua05hbWUyLAogICAgICAgICAgICAgICAgUi5pZC50dldpZGdldFJhbmtOYW1lMywKICAgICAgICAgICAgICAgIFIuaWQudHZXaWRnZXRSYW5rTmFtZTQsCiAgICAgICAgICAgICAgICBSLmlkLnR2V2lkZ2V0UmFua05hbWU1CiAgICAgICAgICAgICkKICAgICAgICAgICAgdmFsIHRpbWVJZHMgPSBpbnRBcnJheU9mKAogICAgICAgICAgICAgICAgUi5pZC50dldpZGdldFJhbmtUaW1lMSwKICAgICAgICAgICAgICAgIFIuaWQudHZXaWRnZXRSYW5rVGltZTIsCiAgICAgICAgICAgICAgICBSLmlkLnR2V2lkZ2V0UmFua1RpbWUzLAogICAgICAgICAgICAgICAgUi5pZC50dldpZGdldFJhbmtUaW1lNCwKICAgICAgICAgICAgICAgIFIuaWQudHZXaWRnZXRSYW5rVGltZTUKICAgICAgICAgICAgKQogICAgICAgICAgICByZXR1cm4gUmVtb3RlVmlld3MoY29udGV4dC5wYWNrYWdlTmFtZSwgUi5sYXlvdXQud2lkZ2V0X3JlYWRfcmFuaykuYXBwbHkgewogICAgICAgICAgICAgICAgc2V0VGV4dFZpZXdUZXh0KFIuaWQudHZXaWRnZXRSYW5rVGl0bGUsIGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLnJlYWRfcmVjb3JkX3JlYWRfcmFuaykpCiAgICAgICAgICAgICAgICBuYW1lSWRzLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIHZpZXdJZCAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBpdGVtID0gaXRlbXMuZ2V0T3JOdWxsKGluZGV4KQogICAgICAgICAgICAgICAgICAgIHNldFRleHRWaWV3VGV4dCh2aWV3SWQsIGl0ZW0/LmRpc3BsYXlOYW1lID86ICIiKQogICAgICAgICAgICAgICAgICAgIHNldFRleHRWaWV3VGV4dCh0aW1lSWRzW2luZGV4XSwgaXRlbT8ucmVhZFRpbWU/LmxldCB7IGZvcm1hdER1cmluZyhjb250ZXh0LCBpdCkgfS5vckVtcHR5KCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBzZXRPbkNsaWNrUGVuZGluZ0ludGVudChSLmlkLnJlYWRSYW5rV2lkZ2V0Um9vdCwgb3BlblJlYWRSZWNvcmRJbnRlbnQoY29udGV4dCkpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIG9wZW5SZWFkUmVjb3JkSW50ZW50KGNvbnRleHQ6IENvbnRleHQpOiBQZW5kaW5nSW50ZW50IHsKICAgICAgICAgICAgdmFsIG1haW5JbnRlbnQgPSBJbnRlbnQoY29udGV4dCwgTWFpbkFjdGl2aXR5OjpjbGFzcy5qYXZhKQogICAgICAgICAgICB2YWwgcmVjb3JkSW50ZW50ID0gSW50ZW50KGNvbnRleHQsIFJlYWRSZWNvcmRBY3Rpdml0eTo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgcmV0dXJuIFRhc2tTdGFja0J1aWxkZXIuY3JlYXRlKGNvbnRleHQpCiAgICAgICAgICAgICAgICAuYWRkTmV4dEludGVudChtYWluSW50ZW50KQogICAgICAgICAgICAgICAgLmFkZE5leHRJbnRlbnQocmVjb3JkSW50ZW50KQogICAgICAgICAgICAgICAgLmdldFBlbmRpbmdJbnRlbnQoCiAgICAgICAgICAgICAgICAgICAgMzAsCiAgICAgICAgICAgICAgICAgICAgUGVuZGluZ0ludGVudC5GTEFHX1VQREFURV9DVVJSRU5UIG9yIFBlbmRpbmdJbnRlbnQuRkxBR19JTU1VVEFCTEUKICAgICAgICAgICAgICAgICkgPzogUGVuZGluZ0ludGVudC5nZXRBY3Rpdml0eSgKICAgICAgICAgICAgICAgIGNvbnRleHQsCiAgICAgICAgICAgICAgICAzMCwKICAgICAgICAgICAgICAgIHJlY29yZEludGVudCwKICAgICAgICAgICAgICAgIFBlbmRpbmdJbnRlbnQuRkxBR19VUERBVEVfQ1VSUkVOVCBvciBQZW5kaW5nSW50ZW50LkZMQUdfSU1NVVRBQkxFCiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGZvcm1hdER1cmluZyhjb250ZXh0OiBDb250ZXh0LCBtc3M6IExvbmcpOiBTdHJpbmcgewogICAgICAgICAgICB2YWwgZGF5cyA9IG1zcyAvICgxMDAwICogNjAgKiA2MCAqIDI0KQogICAgICAgICAgICB2YWwgaG91cnMgPSAobXNzICUgKDEwMDAgKiA2MCAqIDYwICogMjQpKSAvICgxMDAwICogNjAgKiA2MCkKICAgICAgICAgICAgdmFsIG1pbnV0ZXMgPSAobXNzICUgKDEwMDAgKiA2MCAqIDYwKSkgLyAoMTAwMCAqIDYwKQogICAgICAgICAgICB2YWwgZCA9IGlmIChkYXlzID4gMCkgY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuZHVyYXRpb25fZGF5LCBkYXlzKSBlbHNlICIiCiAgICAgICAgICAgIHZhbCBoID0gaWYgKGhvdXJzID4gMCkgY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuZHVyYXRpb25faG91ciwgaG91cnMpIGVsc2UgIiIKICAgICAgICAgICAgdmFsIG0gPSBpZiAobWludXRlcyA+IDApIGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmR1cmF0aW9uX21pbnV0ZSwgbWludXRlcykgZWxzZSAiIgogICAgICAgICAgICByZXR1cm4gIiRkJGgkbSIuaWZCbGFuayB7IGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmR1cmF0aW9uX3plcm8pIH0KICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.receiver
+
+import android.app.PendingIntent
+import android.app.TaskStackBuilder
+import android.appwidget.AppWidgetManager
+import android.appwidget.AppWidgetProvider
+import android.content.ComponentName
+import android.content.Context
+import android.content.Intent
+import android.widget.RemoteViews
+import io.legado.app.R
+import io.legado.app.ui.about.ReadRecordActivity
+import io.legado.app.ui.about.ReadRecordWidgetStore
+import io.legado.app.ui.main.MainActivity
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
+
+class ReadRankWidgetProvider : AppWidgetProvider() {
+
+    override fun onUpdate(context: Context, manager: AppWidgetManager, appWidgetIds: IntArray) {
+        updateWidgets(context, manager, appWidgetIds)
+    }
+
+    override fun onReceive(context: Context, intent: Intent) {
+        super.onReceive(context, intent)
+        if (intent.action == ACTION_UPDATE) {
+            updateAll(context, force = true)
+        }
+    }
+
+    companion object {
+        private const val ACTION_UPDATE = "io.legado.app.action.UPDATE_READ_RANK_WIDGET"
+        private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+        @Volatile
+        private var lastRefreshTime = 0L
+
+        fun updateAll(context: Context, force: Boolean = false) {
+            val now = System.currentTimeMillis()
+            if (!force && now - lastRefreshTime < 30_000L) return
+            lastRefreshTime = now
+            val appContext = context.applicationContext
+            val manager = AppWidgetManager.getInstance(appContext)
+            val ids = manager.getAppWidgetIds(ComponentName(appContext, ReadRankWidgetProvider::class.java))
+            if (ids.isNotEmpty()) updateWidgets(appContext, manager, ids)
+        }
+
+        private fun updateWidgets(context: Context, manager: AppWidgetManager, appWidgetIds: IntArray) {
+            scope.launch {
+                val views = buildRemoteViews(context)
+                appWidgetIds.forEach { id -> manager.updateAppWidget(id, views) }
+            }
+        }
+
+        private fun buildRemoteViews(context: Context): RemoteViews {
+            val items = ReadRecordWidgetStore.buildRankItems(5)
+            val nameIds = intArrayOf(
+                R.id.tvWidgetRankName1,
+                R.id.tvWidgetRankName2,
+                R.id.tvWidgetRankName3,
+                R.id.tvWidgetRankName4,
+                R.id.tvWidgetRankName5
+            )
+            val timeIds = intArrayOf(
+                R.id.tvWidgetRankTime1,
+                R.id.tvWidgetRankTime2,
+                R.id.tvWidgetRankTime3,
+                R.id.tvWidgetRankTime4,
+                R.id.tvWidgetRankTime5
+            )
+            return RemoteViews(context.packageName, R.layout.widget_read_rank).apply {
+                setTextViewText(R.id.tvWidgetRankTitle, context.getString(R.string.read_record_read_rank))
+                nameIds.forEachIndexed { index, viewId ->
+                    val item = items.getOrNull(index)
+                    setTextViewText(viewId, item?.displayName ?: "")
+                    setTextViewText(timeIds[index], item?.readTime?.let { formatDuring(context, it) }.orEmpty())
+                }
+                setOnClickPendingIntent(R.id.readRankWidgetRoot, openReadRecordIntent(context))
+            }
+        }
+
+        private fun openReadRecordIntent(context: Context): PendingIntent {
+            val mainIntent = Intent(context, MainActivity::class.java)
+            val recordIntent = Intent(context, ReadRecordActivity::class.java)
+            return TaskStackBuilder.create(context)
+                .addNextIntent(mainIntent)
+                .addNextIntent(recordIntent)
+                .getPendingIntent(
+                    30,
+                    PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+                ) ?: PendingIntent.getActivity(
+                context,
+                30,
+                recordIntent,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+            )
+        }
+
+        private fun formatDuring(context: Context, mss: Long): String {
+            val days = mss / (1000 * 60 * 60 * 24)
+            val hours = (mss % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
+            val minutes = (mss % (1000 * 60 * 60)) / (1000 * 60)
+            val d = if (days > 0) context.getString(R.string.duration_day, days) else ""
+            val h = if (hours > 0) context.getString(R.string.duration_hour, hours) else ""
+            val m = if (minutes > 0) context.getString(R.string.duration_minute, minutes) else ""
+            return "$d$h$m".ifBlank { context.getString(R.string.duration_zero) }
+        }
+    }
+}

@@ -1,1 +1,41 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IGphdmEudXRpbC5VVUlECgovKiogSW1hZ2VzIGFyZSBjb250ZW50LWFkZHJlc3NlZCBmaWxlcywgbmV2ZXIgYmFzZTY0IGZpZWxkcyBpbiB0aGUgcnVsZSBpbmRleC4gKi8KQEtlZXAKZGF0YSBjbGFzcyBIaWdobGlnaHRSdWxlKAogICAgdmFsIGlkOiBTdHJpbmcgPSBVVUlELnJhbmRvbVVVSUQoKS50b1N0cmluZygpLAogICAgdmFsIG5hbWU6IFN0cmluZyA9ICIiLAogICAgdmFsIGtleXdvcmQ6IFN0cmluZyA9ICIiLAogICAgdmFsIGlzUmVnZXg6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBpc011bHRpbGluZTogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIHNvcnRPcmRlcjogSW50ID0gMCwKICAgIHZhbCBnbG9iYWw6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIGJvb2tVcmw6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIHNvdXJjZUJvb2tJZDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgdGl0bGVPbmx5OiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgYXBwbHlUb1N0eWxlZEJvb2tzOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBncm91cE5hbWU6IFN0cmluZyA9ICIiLAogICAgdmFsIHN0eWxlVHlwZTogU3RyaW5nID0gInRleHRDb2xvciIsCiAgICB2YWwgc3R5bGVDb2xvclR5cGU6IFN0cmluZyA9ICJhY2NlbnQiLAogICAgdmFsIHN0eWxlTW9kZTogU3RyaW5nID0gIiIsCiAgICB2YWwgc3R5bGVDc3NUZXh0OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBhc3NldDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgaW1hZ2VXaWR0aDogSW50ID0gMCwKICAgIHZhbCBpbWFnZUhlaWdodDogSW50ID0gMCwKICAgIHZhbCBpbXBvcnRXYXJuaW5nOiBTdHJpbmcgPSAiIgopIHsKICAgIGZ1biBkaXNwbGF5TmFtZSgpOiBTdHJpbmcgPSBuYW1lLmlmQmxhbmsgeyBrZXl3b3JkLnRha2UoNjApLmlmQmxhbmsgeyAi5qCH6aKY6auY5LquIiB9IH0KICAgIGZ1biBhcHBsaWVzVG8odXJsOiBTdHJpbmcsIHN0eWxlZDogQm9vbGVhbik6IEJvb2xlYW4gPQogICAgICAgIGVuYWJsZWQgJiYgKGdsb2JhbCB8fCBib29rVXJsID09IHVybCkgJiYgKCFzdHlsZWQgfHwgYXBwbHlUb1N0eWxlZEJvb2tzKQp9CgpkYXRhIGNsYXNzIEhpZ2hsaWdodFBhY2thZ2UoCiAgICB2YWwgcnVsZXM6IExpc3Q8SGlnaGxpZ2h0UnVsZT4sCiAgICB2YWwgYXNzZXRzOiBNYXA8U3RyaW5nLCBCeXRlQXJyYXk+LAogICAgdmFsIHdhcm5pbmdzOiBMaXN0PFN0cmluZz4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCByZXNvdXJjZXM6IExpc3Q8aW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRlci5SZWFkZXJBc3NldFBheWxvYWQ+ID0gZW1wdHlMaXN0KCkKKQo=
+package io.legado.app.help.book.highlight
+
+import androidx.annotation.Keep
+import java.util.UUID
+
+/** Images are content-addressed files, never base64 fields in the rule index. */
+@Keep
+data class HighlightRule(
+    val id: String = UUID.randomUUID().toString(),
+    val name: String = "",
+    val keyword: String = "",
+    val isRegex: Boolean = false,
+    val isMultiline: Boolean = false,
+    val enabled: Boolean = true,
+    val sortOrder: Int = 0,
+    val global: Boolean = true,
+    val bookUrl: String? = null,
+    val sourceBookId: String? = null,
+    val titleOnly: Boolean = false,
+    val applyToStyledBooks: Boolean = true,
+    val groupName: String = "",
+    val styleType: String = "textColor",
+    val styleColorType: String = "accent",
+    val styleMode: String = "",
+    val styleCssText: String = "",
+    val asset: String? = null,
+    val imageWidth: Int = 0,
+    val imageHeight: Int = 0,
+    val importWarning: String = ""
+) {
+    fun displayName(): String = name.ifBlank { keyword.take(60).ifBlank { "标题高亮" } }
+    fun appliesTo(url: String, styled: Boolean): Boolean =
+        enabled && (global || bookUrl == url) && (!styled || applyToStyledBooks)
+}
+
+data class HighlightPackage(
+    val rules: List<HighlightRule>,
+    val assets: Map<String, ByteArray>,
+    val warnings: List<String> = emptyList(),
+    val resources: List<io.legado.app.help.reader.ReaderAssetPayload> = emptyList()
+)

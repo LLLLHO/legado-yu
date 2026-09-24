@@ -1,1 +1,72 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIudXRpbDsKCmltcG9ydCBqYXZhLnV0aWwuQ29sbGVjdGlvbjsKaW1wb3J0IGphdmEudXRpbC5FbnVtZXJhdGlvbjsKaW1wb3J0IGphdmEudXRpbC5JdGVyYXRvcjsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwoKcHVibGljIGNsYXNzIENvbGxlY3Rpb25VdGlsIHsKCiAgICAvKioKICAgICAqIFdyYXBzIGFuIEVudW1lcmF0aW9uIGFyb3VuZCBhbiBJdGVyYXRvcgogICAgICoKICAgICAqIEBwYXJhbSA8VD4KICAgICAqIEBhdXRob3IgcGF1bC5zaWVnbWFubgogICAgICovCiAgICBwcml2YXRlIHN0YXRpYyBjbGFzcyBJdGVyYXRvckVudW1lcmF0aW9uQWRhcHRlcjxUPiBpbXBsZW1lbnRzIEVudW1lcmF0aW9uPFQ+IHsKCiAgICAgICAgcHJpdmF0ZSBmaW5hbCBJdGVyYXRvcjxUPiBpdGVyYXRvcjsKCiAgICAgICAgcHVibGljIEl0ZXJhdG9yRW51bWVyYXRpb25BZGFwdGVyKEl0ZXJhdG9yPFQ+IGl0ZXIpIHsKICAgICAgICAgICAgdGhpcy5pdGVyYXRvciA9IGl0ZXI7CiAgICAgICAgfQoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBwdWJsaWMgYm9vbGVhbiBoYXNNb3JlRWxlbWVudHMoKSB7CiAgICAgICAgICAgIHJldHVybiBpdGVyYXRvci5oYXNOZXh0KCk7CiAgICAgICAgfQoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBwdWJsaWMgVCBuZXh0RWxlbWVudCgpIHsKICAgICAgICAgICAgcmV0dXJuIGl0ZXJhdG9yLm5leHQoKTsKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBDcmVhdGVzIGFuIEVudW1lcmF0aW9uIG91dCBvZiB0aGUgZ2l2ZW4gSXRlcmF0b3IuCiAgICAgKgogICAgICogQHBhcmFtIDxUPiBnCiAgICAgKiBAcGFyYW0gaXQgIGcKICAgICAqIEByZXR1cm4gYW4gRW51bWVyYXRpb24gY3JlYXRlZCBvdXQgb2YgdGhlIGdpdmVuIEl0ZXJhdG9yLgogICAgICovCiAgICBAU3VwcHJlc3NXYXJuaW5ncygidW51c2VkIikKICAgIHB1YmxpYyBzdGF0aWMgPFQ+IEVudW1lcmF0aW9uPFQ+IGNyZWF0ZUVudW1lcmF0aW9uRnJvbUl0ZXJhdG9yKAogICAgICAgICAgICBJdGVyYXRvcjxUPiBpdCkgewogICAgICAgIHJldHVybiBuZXcgSXRlcmF0b3JFbnVtZXJhdGlvbkFkYXB0ZXI8PihpdCk7CiAgICB9CgoKICAgIC8qKgogICAgICogUmV0dXJucyB0aGUgZmlyc3QgZWxlbWVudCBvZiB0aGUgbGlzdCwgbnVsbCBpZiB0aGUgbGlzdCBpcyBudWxsIG9yIGVtcHR5LgogICAgICoKICAgICAqIEBwYXJhbSA8VD4gIGYKICAgICAqIEBwYXJhbSBsaXN0IGYKICAgICAqIEByZXR1cm4gdGhlIGZpcnN0IGVsZW1lbnQgb2YgdGhlIGxpc3QsIG51bGwgaWYgdGhlIGxpc3QgaXMgbnVsbCBvciBlbXB0eS4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyA8VD4gVCBmaXJzdChMaXN0PFQ+IGxpc3QpIHsKICAgICAgICBpZiAobGlzdCA9PSBudWxsIHx8IGxpc3QuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgICAgICByZXR1cm4gbGlzdC5nZXQoMCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBXaGV0aGVyIHRoZSBnaXZlbiBjb2xsZWN0aW9uIGlzIG51bGwgb3IgaGFzIG5vIGVsZW1lbnRzLgogICAgICoKICAgICAqIEBwYXJhbSBjb2xsZWN0aW9uIGcKICAgICAqIEByZXR1cm4gV2hldGhlciB0aGUgZ2l2ZW4gY29sbGVjdGlvbiBpcyBudWxsIG9yIGhhcyBubyBlbGVtZW50cy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBib29sZWFuIGlzRW1wdHkoQ29sbGVjdGlvbjw/PiBjb2xsZWN0aW9uKSB7CiAgICAgICAgcmV0dXJuIGNvbGxlY3Rpb24gPT0gbnVsbCB8fCBjb2xsZWN0aW9uLmlzRW1wdHkoKTsKICAgIH0KfQo=
+package me.ag2s.epublib.util;
+
+import java.util.Collection;
+import java.util.Enumeration;
+import java.util.Iterator;
+import java.util.List;
+
+public class CollectionUtil {
+
+    /**
+     * Wraps an Enumeration around an Iterator
+     *
+     * @param <T>
+     * @author paul.siegmann
+     */
+    private static class IteratorEnumerationAdapter<T> implements Enumeration<T> {
+
+        private final Iterator<T> iterator;
+
+        public IteratorEnumerationAdapter(Iterator<T> iter) {
+            this.iterator = iter;
+        }
+
+        @Override
+        public boolean hasMoreElements() {
+            return iterator.hasNext();
+        }
+
+        @Override
+        public T nextElement() {
+            return iterator.next();
+        }
+    }
+
+    /**
+     * Creates an Enumeration out of the given Iterator.
+     *
+     * @param <T> g
+     * @param it  g
+     * @return an Enumeration created out of the given Iterator.
+     */
+    @SuppressWarnings("unused")
+    public static <T> Enumeration<T> createEnumerationFromIterator(
+            Iterator<T> it) {
+        return new IteratorEnumerationAdapter<>(it);
+    }
+
+
+    /**
+     * Returns the first element of the list, null if the list is null or empty.
+     *
+     * @param <T>  f
+     * @param list f
+     * @return the first element of the list, null if the list is null or empty.
+     */
+    public static <T> T first(List<T> list) {
+        if (list == null || list.isEmpty()) {
+            return null;
+        }
+        return list.get(0);
+    }
+
+    /**
+     * Whether the given collection is null or has no elements.
+     *
+     * @param collection g
+     * @return Whether the given collection is null or has no elements.
+     */
+    public static boolean isEmpty(Collection<?> collection) {
+        return collection == null || collection.isEmpty();
+    }
+}

@@ -1,1 +1,65 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLmNvbXByZXNzCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRBcnJheUVxdWFscwppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5GaWxlT3V0cHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLnV0aWwuemlwLlppcEVudHJ5CmltcG9ydCBqYXZhLnV0aWwuemlwLlppcE91dHB1dFN0cmVhbQppbXBvcnQga290bGluLmlvLnBhdGguY3JlYXRlVGVtcERpcmVjdG9yeQoKY2xhc3MgU2FmZVppcEV4dHJhY3RvclRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gZXh0cmFjdHNQYWNrYWdlV2l0aGluTGltaXRzKCkgewogICAgICAgIHdpdGhaaXAobWFwT2YoInRoZW1lLmpzb24iIHRvIGJ5dGVBcnJheU9mKDEsIDIsIDMpKSkgeyB6aXAsIHJvb3QgLT4KICAgICAgICAgICAgdmFsIG91dHB1dCA9IEZpbGUocm9vdCwgIm91dCIpCiAgICAgICAgICAgIFNhZmVaaXBFeHRyYWN0b3IuZXh0cmFjdCh6aXAsIG91dHB1dCwgbGltaXRzKCkpCgogICAgICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhieXRlQXJyYXlPZigxLCAyLCAzKSwgRmlsZShvdXRwdXQsICJ0aGVtZS5qc29uIikucmVhZEJ5dGVzKCkpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0KGV4cGVjdGVkID0gSU9FeGNlcHRpb246OmNsYXNzKQogICAgZnVuIHJlamVjdHNUcmF2ZXJzYWxFbnRyeSgpIHsKICAgICAgICB3aXRoWmlwKG1hcE9mKCIuLi9vdXRzaWRlIiB0byBieXRlQXJyYXlPZigxKSkpIHsgemlwLCByb290IC0+CiAgICAgICAgICAgIFNhZmVaaXBFeHRyYWN0b3IuZXh0cmFjdCh6aXAsIEZpbGUocm9vdCwgIm91dCIpLCBsaW1pdHMoKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QoZXhwZWN0ZWQgPSBJT0V4Y2VwdGlvbjo6Y2xhc3MpCiAgICBmdW4gcmVqZWN0c0V4cGFuZGVkVG90YWxCZXlvbmRMaW1pdCgpIHsKICAgICAgICB3aXRoWmlwKG1hcE9mKCJsYXJnZS5iaW4iIHRvIEJ5dGVBcnJheSgxNykpKSB7IHppcCwgcm9vdCAtPgogICAgICAgICAgICBTYWZlWmlwRXh0cmFjdG9yLmV4dHJhY3QoCiAgICAgICAgICAgICAgICB6aXAsCiAgICAgICAgICAgICAgICBGaWxlKHJvb3QsICJvdXQiKSwKICAgICAgICAgICAgICAgIGxpbWl0cygpLmNvcHkobWF4RW50cnlCeXRlcyA9IDE2LCBtYXhUb3RhbEJ5dGVzID0gMTYpCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbGltaXRzKCkgPSBTYWZlWmlwTGltaXRzKAogICAgICAgIG1heEVudHJpZXMgPSA4LAogICAgICAgIG1heEVudHJ5Qnl0ZXMgPSAxMDI0LAogICAgICAgIG1heFRvdGFsQnl0ZXMgPSAyMDQ4LAogICAgICAgIG1heENvbXByZXNzaW9uUmF0aW8gPSAxMDAwCiAgICApCgogICAgcHJpdmF0ZSBmdW4gd2l0aFppcChlbnRyaWVzOiBNYXA8U3RyaW5nLCBCeXRlQXJyYXk+LCBibG9jazogKEZpbGUsIEZpbGUpIC0+IFVuaXQpIHsKICAgICAgICB2YWwgcm9vdCA9IGNyZWF0ZVRlbXBEaXJlY3RvcnkoInNhZmVfemlwXyIpLnRvRmlsZSgpCiAgICAgICAgdmFsIHppcCA9IEZpbGUocm9vdCwgInBhY2thZ2UuemlwIikKICAgICAgICB0cnkgewogICAgICAgICAgICBaaXBPdXRwdXRTdHJlYW0oRmlsZU91dHB1dFN0cmVhbSh6aXApKS51c2UgeyBvdXRwdXQgLT4KICAgICAgICAgICAgICAgIGVudHJpZXMuZm9yRWFjaCB7IChuYW1lLCBieXRlcykgLT4KICAgICAgICAgICAgICAgICAgICBvdXRwdXQucHV0TmV4dEVudHJ5KFppcEVudHJ5KG5hbWUpKQogICAgICAgICAgICAgICAgICAgIG91dHB1dC53cml0ZShieXRlcykKICAgICAgICAgICAgICAgICAgICBvdXRwdXQuY2xvc2VFbnRyeSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYmxvY2soemlwLCByb290KQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJvb3QuZGVsZXRlUmVjdXJzaXZlbHkoKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.utils.compress
+
+import org.junit.Assert.assertArrayEquals
+import org.junit.Test
+import java.io.File
+import java.io.FileOutputStream
+import java.io.IOException
+import java.util.zip.ZipEntry
+import java.util.zip.ZipOutputStream
+import kotlin.io.path.createTempDirectory
+
+class SafeZipExtractorTest {
+
+    @Test
+    fun extractsPackageWithinLimits() {
+        withZip(mapOf("theme.json" to byteArrayOf(1, 2, 3))) { zip, root ->
+            val output = File(root, "out")
+            SafeZipExtractor.extract(zip, output, limits())
+
+            assertArrayEquals(byteArrayOf(1, 2, 3), File(output, "theme.json").readBytes())
+        }
+    }
+
+    @Test(expected = IOException::class)
+    fun rejectsTraversalEntry() {
+        withZip(mapOf("../outside" to byteArrayOf(1))) { zip, root ->
+            SafeZipExtractor.extract(zip, File(root, "out"), limits())
+        }
+    }
+
+    @Test(expected = IOException::class)
+    fun rejectsExpandedTotalBeyondLimit() {
+        withZip(mapOf("large.bin" to ByteArray(17))) { zip, root ->
+            SafeZipExtractor.extract(
+                zip,
+                File(root, "out"),
+                limits().copy(maxEntryBytes = 16, maxTotalBytes = 16)
+            )
+        }
+    }
+
+    private fun limits() = SafeZipLimits(
+        maxEntries = 8,
+        maxEntryBytes = 1024,
+        maxTotalBytes = 2048,
+        maxCompressionRatio = 1000
+    )
+
+    private fun withZip(entries: Map<String, ByteArray>, block: (File, File) -> Unit) {
+        val root = createTempDirectory("safe_zip_").toFile()
+        val zip = File(root, "package.zip")
+        try {
+            ZipOutputStream(FileOutputStream(zip)).use { output ->
+                entries.forEach { (name, bytes) ->
+                    output.putNextEntry(ZipEntry(name))
+                    output.write(bytes)
+                    output.closeEntry()
+                }
+            }
+            block(zip, root)
+        } finally {
+            root.deleteRecursively()
+        }
+    }
+}

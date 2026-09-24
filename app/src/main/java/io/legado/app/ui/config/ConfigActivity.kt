@@ -1,1 +1,216 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuR3Jhdml0eQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkZyYW1lTGF5b3V0LkxheW91dFBhcmFtcyBhcyBGcmFtZUxheW91dFBhcmFtcwppbXBvcnQgYW5kcm9pZC53aWRnZXQuRnJhbWVMYXlvdXQKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkxpbmVhckxheW91dAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkudmlld01vZGVscwppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LndpZGdldC5Ub29sYmFyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zdGF0dXNCYXJzUGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbkJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuTG9jYWxUZXh0U3R5bGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zaXRpb25Mb2NhbFByb3ZpZGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Db21wb3NlVmlldwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5WaWV3Q29tcG9zaXRpb25TdHJhdGVneQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMucGFpbnRlclJlc291cmNlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250V2VpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dE92ZXJmbG93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3LldpbmRvd0luc2V0c0NvbXBhdAppbXBvcnQgYW5kcm9pZHguZnJhZ21lbnQuYXBwLkZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5WTUJhc2VBY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5FdmVudEJ1cwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5yZW1lbWJlckFwcFNldHRpbmdQYWxldHRlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRwVG9QeAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5vYnNlcnZlRXZlbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2V0T25BcHBseVdpbmRvd0luc2V0c0xpc3RlbmVyQ29tcGF0CmltcG9ydCBhbmRyb2lkeC52aWV3YmluZGluZy5WaWV3QmluZGluZwoKcHJpdmF0ZSBjb25zdCB2YWwgQ09ORklHX01FTlVfSE9TVF9XSURUSF9EUCA9IDEyOAoKY2xhc3MgQ29uZmlnQWN0aXZpdHkgOiBWTUJhc2VBY3Rpdml0eTxWaWV3QmluZGluZywgQ29uZmlnVmlld01vZGVsPigpIHsKCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciB0aXRsZUNvbXBvc2VWaWV3OiBDb21wb3NlVmlldwogICAgcHJpdmF0ZSBsYXRlaW5pdCB2YXIgbWVudVRvb2xiYXI6IFRvb2xiYXIKICAgIHByaXZhdGUgdmFyIHRpdGxlVGV4dCBieSBtdXRhYmxlU3RhdGVPZigiIikKCiAgICBvdmVycmlkZSB2YWwgYmluZGluZzogVmlld0JpbmRpbmcgYnkgbGF6eSB7CiAgICAgICAgdGl0bGVUZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLnNldHRpbmcpCiAgICAgICAgdGl0bGVDb21wb3NlVmlldyA9IENvbXBvc2VWaWV3KHRoaXMpCiAgICAgICAgbWVudVRvb2xiYXIgPSBUb29sYmFyKHRoaXMpLmFwcGx5IHsKICAgICAgICAgICAgdGl0bGUgPSAiIgogICAgICAgICAgICBzdWJ0aXRsZSA9ICIiCiAgICAgICAgICAgIHNldEJhY2tncm91bmRDb2xvcihhbmRyb2lkLmdyYXBoaWNzLkNvbG9yLlRSQU5TUEFSRU5UKQogICAgICAgICAgICBzZXRDb250ZW50SW5zZXRzQWJzb2x1dGUoMCwgMCkKICAgICAgICAgICAgY29udGVudEluc2V0U3RhcnRXaXRoTmF2aWdhdGlvbiA9IDAKICAgICAgICAgICAgY29udGVudEluc2V0RW5kV2l0aEFjdGlvbnMgPSAwCiAgICAgICAgfQogICAgICAgIHZhbCB0b3BCYXJIb3N0ID0gRnJhbWVMYXlvdXQodGhpcykuYXBwbHkgewogICAgICAgICAgICBhZGRWaWV3KAogICAgICAgICAgICAgICAgdGl0bGVDb21wb3NlVmlldywKICAgICAgICAgICAgICAgIEZyYW1lTGF5b3V0UGFyYW1zKAogICAgICAgICAgICAgICAgICAgIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5ULAogICAgICAgICAgICAgICAgICAgIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuV1JBUF9DT05URU5UCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKICAgICAgICAgICAgYWRkVmlldygKICAgICAgICAgICAgICAgIG1lbnVUb29sYmFyLAogICAgICAgICAgICAgICAgRnJhbWVMYXlvdXRQYXJhbXMoCiAgICAgICAgICAgICAgICAgICAgQ09ORklHX01FTlVfSE9TVF9XSURUSF9EUC5kcFRvUHgoKSwKICAgICAgICAgICAgICAgICAgICA1Ni5kcFRvUHgoKSwKICAgICAgICAgICAgICAgICAgICBHcmF2aXR5LkVORCBvciBHcmF2aXR5LkJPVFRPTQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgICAgIHNldE9uQXBwbHlXaW5kb3dJbnNldHNMaXN0ZW5lckNvbXBhdCB7IF8sIHdpbmRvd0luc2V0cyAtPgogICAgICAgICAgICAgICAgdmFsIHRvcCA9IHdpbmRvd0luc2V0cy5nZXRJbnNldHMoV2luZG93SW5zZXRzQ29tcGF0LlR5cGUuc3RhdHVzQmFycygpKS50b3AKICAgICAgICAgICAgICAgIChtZW51VG9vbGJhci5sYXlvdXRQYXJhbXMgYXM/IEZyYW1lTGF5b3V0UGFyYW1zKT8ubGV0IHsgcGFyYW1zIC0+CiAgICAgICAgICAgICAgICAgICAgaWYgKHBhcmFtcy50b3BNYXJnaW4gIT0gdG9wKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHBhcmFtcy50b3BNYXJnaW4gPSB0b3AKICAgICAgICAgICAgICAgICAgICAgICAgbWVudVRvb2xiYXIubGF5b3V0UGFyYW1zID0gcGFyYW1zCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgd2luZG93SW5zZXRzCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIHJvb3QgPSBMaW5lYXJMYXlvdXQodGhpcykuYXBwbHkgewogICAgICAgICAgICBvcmllbnRhdGlvbiA9IExpbmVhckxheW91dC5WRVJUSUNBTAogICAgICAgICAgICBsYXlvdXRQYXJhbXMgPSBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zKAogICAgICAgICAgICAgICAgVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQsCiAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVAogICAgICAgICAgICApCiAgICAgICAgICAgIGFkZFZpZXcoCiAgICAgICAgICAgICAgICB0b3BCYXJIb3N0LAogICAgICAgICAgICAgICAgTGluZWFyTGF5b3V0LkxheW91dFBhcmFtcygKICAgICAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwKICAgICAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLldSQVBfQ09OVEVOVAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgICAgIGFkZFZpZXcoCiAgICAgICAgICAgICAgICBGcmFtZUxheW91dCh0aGlzQENvbmZpZ0FjdGl2aXR5KS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgaWQgPSBSLmlkLmNvbmZpZ0ZyYW1lTGF5b3V0CiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgTGluZWFyTGF5b3V0LkxheW91dFBhcmFtcygKICAgICAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwKICAgICAgICAgICAgICAgICAgICAwLAogICAgICAgICAgICAgICAgICAgIDFmCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgb2JqZWN0IDogVmlld0JpbmRpbmcgewogICAgICAgICAgICBvdmVycmlkZSBmdW4gZ2V0Um9vdCgpOiBWaWV3ID0gcm9vdAogICAgICAgIH0KICAgIH0KICAgIG92ZXJyaWRlIHZhbCB2aWV3TW9kZWwgYnkgdmlld01vZGVsczxDb25maWdWaWV3TW9kZWw+KCkKCiAgICBvdmVycmlkZSBmdW4gb25BY3Rpdml0eUNyZWF0ZWQoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgc2V0U3VwcG9ydEFjdGlvbkJhcihtZW51VG9vbGJhcikKICAgICAgICBzdXBwb3J0QWN0aW9uQmFyPy5zZXREaXNwbGF5U2hvd1RpdGxlRW5hYmxlZChmYWxzZSkKICAgICAgICBzdXBwb3J0QWN0aW9uQmFyPy5zZXREaXNwbGF5SG9tZUFzVXBFbmFibGVkKGZhbHNlKQogICAgICAgIHRpdGxlQ29tcG9zZVZpZXcuc2V0Vmlld0NvbXBvc2l0aW9uU3RyYXRlZ3koCiAgICAgICAgICAgIFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5LkRpc3Bvc2VPblZpZXdUcmVlTGlmZWN5Y2xlRGVzdHJveWVkCiAgICAgICAgKQogICAgICAgIHRpdGxlQ29tcG9zZVZpZXcuc2V0Q29udGVudCB7CiAgICAgICAgICAgIENvbmZpZ1RvcEJhcigKICAgICAgICAgICAgICAgIHRpdGxlID0gdGl0bGVUZXh0LAogICAgICAgICAgICAgICAgb25CYWNrID0gOjpzdXBwb3J0RmluaXNoQWZ0ZXJUcmFuc2l0aW9uCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgd2hlbiAodmFsIGNvbmZpZ1RhZyA9IGludGVudC5nZXRTdHJpbmdFeHRyYSgiY29uZmlnVGFnIikpIHsKICAgICAgICAgICAgQ29uZmlnVGFnLk9USEVSX0NPTkZJRyAtPiByZXBsYWNlRnJhZ21lbnQoY29uZmlnVGFnLCBPdGhlckNvbmZpZ0ZyYWdtZW50OjpjbGFzcy5qYXZhKQogICAgICAgICAgICBDb25maWdUYWcuTkVUV09SS19ETlNfQ09ORklHIC0+IHJlcGxhY2VGcmFnbWVudChjb25maWdUYWcsIE5ldHdvcmtEbnNDb25maWdGcmFnbWVudDo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgQ29uZmlnVGFnLlRIRU1FX0NPTkZJRyAtPiByZXBsYWNlRnJhZ21lbnQoY29uZmlnVGFnLCBUaGVtZUNvbmZpZ0ZyYWdtZW50OjpjbGFzcy5qYXZhKQogICAgICAgICAgICBDb25maWdUYWcuQkFDS1VQX0NPTkZJRyAtPiByZXBsYWNlRnJhZ21lbnQoY29uZmlnVGFnLCBCYWNrdXBDb25maWdGcmFnbWVudDo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgQ29uZmlnVGFnLkFJX0NPTkZJRyAtPiByZXBsYWNlRnJhZ21lbnQoY29uZmlnVGFnLCBBaUNvbmZpZ0ZyYWdtZW50OjpjbGFzcy5qYXZhKQogICAgICAgICAgICBDb25maWdUYWcuQ09WRVJfQ09ORklHIC0+IHJlcGxhY2VGcmFnbWVudChjb25maWdUYWcsIENvdmVyQ29uZmlnRnJhZ21lbnQ6OmNsYXNzLmphdmEpCiAgICAgICAgICAgIENvbmZpZ1RhZy5XRUxDT01FX0NPTkZJRyAtPiByZXBsYWNlRnJhZ21lbnQoY29uZmlnVGFnLCBXZWxjb21lQ29uZmlnRnJhZ21lbnQ6OmNsYXNzLmphdmEpCiAgICAgICAgICAgIENvbmZpZ1RhZy5ESVNDT1ZFUllfU1VCU0NSSVBUSU9OX0NPTkZJRyAtPgogICAgICAgICAgICAgICAgcmVwbGFjZUZyYWdtZW50KGNvbmZpZ1RhZywgRGlzY292ZXJ5U3Vic2NyaXB0aW9uQ29uZmlnRnJhZ21lbnQ6OmNsYXNzLmphdmEpCiAgICAgICAgICAgIENvbmZpZ1RhZy5ESVNDT1ZFUllfQ09ORklHIC0+IHJlcGxhY2VGcmFnbWVudChjb25maWdUYWcsIERpc2NvdmVyeUNvbmZpZ0ZyYWdtZW50OjpjbGFzcy5qYXZhKQogICAgICAgICAgICBDb25maWdUYWcuU1VCU0NSSVBUSU9OX0NPTkZJRyAtPiByZXBsYWNlRnJhZ21lbnQoY29uZmlnVGFnLCBTdWJzY3JpcHRpb25Db25maWdGcmFnbWVudDo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgZWxzZSAtPiBmaW5pc2goKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2V0VGl0bGUocmVzSWQ6IEludCkgewogICAgICAgIHN1cGVyLnNldFRpdGxlKHJlc0lkKQogICAgICAgIHRpdGxlVGV4dCA9IGdldFN0cmluZyhyZXNJZCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2V0VGl0bGUodGl0bGU6IENoYXJTZXF1ZW5jZT8pIHsKICAgICAgICBzdXBlci5zZXRUaXRsZSh0aXRsZSkKICAgICAgICB0aXRsZVRleHQgPSB0aXRsZT8udG9TdHJpbmcoKS5vckVtcHR5KCkKICAgIH0KCiAgICBmdW4gPFQgOiBGcmFnbWVudD4gcmVwbGFjZUZyYWdtZW50KGNvbmZpZ1RhZzogU3RyaW5nLCBmcmFnbWVudENsYXNzOiBDbGFzczxUPikgewogICAgICAgIGludGVudC5wdXRFeHRyYSgiY29uZmlnVGFnIiwgY29uZmlnVGFnKQogICAgICAgIHZhbCBjb25maWdGcmFnbWVudCA9IHN1cHBvcnRGcmFnbWVudE1hbmFnZXIuZmluZEZyYWdtZW50QnlUYWcoY29uZmlnVGFnKQogICAgICAgICAgICA/OiBmcmFnbWVudENsYXNzLm5ld0luc3RhbmNlKCkKICAgICAgICBzdXBwb3J0RnJhZ21lbnRNYW5hZ2VyLmJlZ2luVHJhbnNhY3Rpb24oKQogICAgICAgICAgICAucmVwbGFjZShSLmlkLmNvbmZpZ0ZyYW1lTGF5b3V0LCBjb25maWdGcmFnbWVudCwgY29uZmlnVGFnKQogICAgICAgICAgICAuY29tbWl0KCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb2JzZXJ2ZUxpdmVCdXMoKSB7CiAgICAgICAgc3VwZXIub2JzZXJ2ZUxpdmVCdXMoKQogICAgICAgIG9ic2VydmVFdmVudDxTdHJpbmc+KEV2ZW50QnVzLlJFQ1JFQVRFKSB7CiAgICAgICAgICAgIHJlY3JlYXRlKCkKICAgICAgICB9CiAgICB9Cgp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBDb25maWdUb3BCYXIoCiAgICB0aXRsZTogU3RyaW5nLAogICAgb25CYWNrOiAoKSAtPiBVbml0CikgewogICAgdmFsIHBhbGV0dGUgPSByZW1lbWJlckFwcFNldHRpbmdQYWxldHRlKCkKICAgIENvbXBvc2l0aW9uTG9jYWxQcm92aWRlcigKICAgICAgICBMb2NhbFRleHRTdHlsZSBwcm92aWRlcyBMb2NhbFRleHRTdHlsZS5jdXJyZW50LmNvcHkoZm9udEZhbWlseSA9IHBhbGV0dGUuYm9keUZvbnRGYW1pbHkpCiAgICApIHsKICAgICAgICBSb3coCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgLnN0YXR1c0JhcnNQYWRkaW5nKCkKICAgICAgICAgICAgICAgIC5oZWlnaHQoNTYuZHApLAogICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5CiAgICAgICAgKSB7CiAgICAgICAgICAgIEljb25CdXR0b24ob25DbGljayA9IG9uQmFjaykgewogICAgICAgICAgICAgICAgSWNvbigKICAgICAgICAgICAgICAgICAgICBwYWludGVyID0gcGFpbnRlclJlc291cmNlKFIuZHJhd2FibGUuaWNfYXJyb3dfYmFjayksCiAgICAgICAgICAgICAgICAgICAgY29udGVudERlc2NyaXB0aW9uID0gbnVsbCwKICAgICAgICAgICAgICAgICAgICB0aW50ID0gcGFsZXR0ZS5wcmltYXJ5VGV4dAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICB0ZXh0ID0gdGl0bGUsCiAgICAgICAgICAgICAgICBjb2xvciA9IHBhbGV0dGUucHJpbWFyeVRleHQsCiAgICAgICAgICAgICAgICBmb250RmFtaWx5ID0gcGFsZXR0ZS50aXRsZUZvbnRGYW1pbHksCiAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDIwLnNwLAogICAgICAgICAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuU2VtaUJvbGQsCiAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcywKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKQogICAgICAgICAgICApCiAgICAgICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoKENPTkZJR19NRU5VX0hPU1RfV0lEVEhfRFAuZHApKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.ui.config
+
+import android.os.Bundle
+import android.view.Gravity
+import android.view.View
+import android.view.ViewGroup
+import android.widget.FrameLayout.LayoutParams as FrameLayoutParams
+import android.widget.FrameLayout
+import android.widget.LinearLayout
+import androidx.activity.viewModels
+import androidx.appcompat.widget.Toolbar
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.width
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.LocalTextStyle
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.core.view.WindowInsetsCompat
+import androidx.fragment.app.Fragment
+import io.legado.app.R
+import io.legado.app.base.VMBaseActivity
+import io.legado.app.constant.EventBus
+import io.legado.app.ui.widget.compose.rememberAppSettingPalette
+import io.legado.app.utils.dpToPx
+import io.legado.app.utils.observeEvent
+import io.legado.app.utils.setOnApplyWindowInsetsListenerCompat
+import androidx.viewbinding.ViewBinding
+
+private const val CONFIG_MENU_HOST_WIDTH_DP = 128
+
+class ConfigActivity : VMBaseActivity<ViewBinding, ConfigViewModel>() {
+
+    private lateinit var titleComposeView: ComposeView
+    private lateinit var menuToolbar: Toolbar
+    private var titleText by mutableStateOf("")
+
+    override val binding: ViewBinding by lazy {
+        titleText = getString(R.string.setting)
+        titleComposeView = ComposeView(this)
+        menuToolbar = Toolbar(this).apply {
+            title = ""
+            subtitle = ""
+            setBackgroundColor(android.graphics.Color.TRANSPARENT)
+            setContentInsetsAbsolute(0, 0)
+            contentInsetStartWithNavigation = 0
+            contentInsetEndWithActions = 0
+        }
+        val topBarHost = FrameLayout(this).apply {
+            addView(
+                titleComposeView,
+                FrameLayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT
+                )
+            )
+            addView(
+                menuToolbar,
+                FrameLayoutParams(
+                    CONFIG_MENU_HOST_WIDTH_DP.dpToPx(),
+                    56.dpToPx(),
+                    Gravity.END or Gravity.BOTTOM
+                )
+            )
+            setOnApplyWindowInsetsListenerCompat { _, windowInsets ->
+                val top = windowInsets.getInsets(WindowInsetsCompat.Type.statusBars()).top
+                (menuToolbar.layoutParams as? FrameLayoutParams)?.let { params ->
+                    if (params.topMargin != top) {
+                        params.topMargin = top
+                        menuToolbar.layoutParams = params
+                    }
+                }
+                windowInsets
+            }
+        }
+        val root = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            layoutParams = ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.MATCH_PARENT
+            )
+            addView(
+                topBarHost,
+                LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    ViewGroup.LayoutParams.WRAP_CONTENT
+                )
+            )
+            addView(
+                FrameLayout(this@ConfigActivity).apply {
+                    id = R.id.configFrameLayout
+                },
+                LinearLayout.LayoutParams(
+                    ViewGroup.LayoutParams.MATCH_PARENT,
+                    0,
+                    1f
+                )
+            )
+        }
+        object : ViewBinding {
+            override fun getRoot(): View = root
+        }
+    }
+    override val viewModel by viewModels<ConfigViewModel>()
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        setSupportActionBar(menuToolbar)
+        supportActionBar?.setDisplayShowTitleEnabled(false)
+        supportActionBar?.setDisplayHomeAsUpEnabled(false)
+        titleComposeView.setViewCompositionStrategy(
+            ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed
+        )
+        titleComposeView.setContent {
+            ConfigTopBar(
+                title = titleText,
+                onBack = ::supportFinishAfterTransition
+            )
+        }
+        when (val configTag = intent.getStringExtra("configTag")) {
+            ConfigTag.OTHER_CONFIG -> replaceFragment(configTag, OtherConfigFragment::class.java)
+            ConfigTag.NETWORK_DNS_CONFIG -> replaceFragment(configTag, NetworkDnsConfigFragment::class.java)
+            ConfigTag.THEME_CONFIG -> replaceFragment(configTag, ThemeConfigFragment::class.java)
+            ConfigTag.BACKUP_CONFIG -> replaceFragment(configTag, BackupConfigFragment::class.java)
+            ConfigTag.AI_CONFIG -> replaceFragment(configTag, AiConfigFragment::class.java)
+            ConfigTag.COVER_CONFIG -> replaceFragment(configTag, CoverConfigFragment::class.java)
+            ConfigTag.WELCOME_CONFIG -> replaceFragment(configTag, WelcomeConfigFragment::class.java)
+            ConfigTag.DISCOVERY_SUBSCRIPTION_CONFIG ->
+                replaceFragment(configTag, DiscoverySubscriptionConfigFragment::class.java)
+            ConfigTag.DISCOVERY_CONFIG -> replaceFragment(configTag, DiscoveryConfigFragment::class.java)
+            ConfigTag.SUBSCRIPTION_CONFIG -> replaceFragment(configTag, SubscriptionConfigFragment::class.java)
+            else -> finish()
+        }
+    }
+
+    override fun setTitle(resId: Int) {
+        super.setTitle(resId)
+        titleText = getString(resId)
+    }
+
+    override fun setTitle(title: CharSequence?) {
+        super.setTitle(title)
+        titleText = title?.toString().orEmpty()
+    }
+
+    fun <T : Fragment> replaceFragment(configTag: String, fragmentClass: Class<T>) {
+        intent.putExtra("configTag", configTag)
+        val configFragment = supportFragmentManager.findFragmentByTag(configTag)
+            ?: fragmentClass.newInstance()
+        supportFragmentManager.beginTransaction()
+            .replace(R.id.configFrameLayout, configFragment, configTag)
+            .commit()
+    }
+
+    override fun observeLiveBus() {
+        super.observeLiveBus()
+        observeEvent<String>(EventBus.RECREATE) {
+            recreate()
+        }
+    }
+
+}
+
+@Composable
+private fun ConfigTopBar(
+    title: String,
+    onBack: () -> Unit
+) {
+    val palette = rememberAppSettingPalette()
+    CompositionLocalProvider(
+        LocalTextStyle provides LocalTextStyle.current.copy(fontFamily = palette.bodyFontFamily)
+    ) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .statusBarsPadding()
+                .height(56.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            IconButton(onClick = onBack) {
+                Icon(
+                    painter = painterResource(R.drawable.ic_arrow_back),
+                    contentDescription = null,
+                    tint = palette.primaryText
+                )
+            }
+            Text(
+                text = title,
+                color = palette.primaryText,
+                fontFamily = palette.titleFontFamily,
+                fontSize = 20.sp,
+                fontWeight = FontWeight.SemiBold,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.weight(1f)
+            )
+            Spacer(modifier = Modifier.width(CONFIG_MENU_HOST_WIDTH_DP.dp))
+        }
+    }
+}

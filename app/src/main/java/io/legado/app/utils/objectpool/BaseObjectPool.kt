@@ -1,1 +1,19 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLm9iamVjdHBvb2wKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLkNhbGxTdXBlcgppbXBvcnQgYW5kcm9pZHguY29yZS51dGlsLlBvb2xzCgphYnN0cmFjdCBjbGFzcyBCYXNlT2JqZWN0UG9vbDxUIDogQW55PihzaXplOiBJbnQpIDogT2JqZWN0UG9vbDxUPiB7CgogICAgb3BlbiB2YWwgcG9vbCA9IFBvb2xzLlNpbXBsZVBvb2w8VD4oc2l6ZSkKCiAgICBvdmVycmlkZSBmdW4gb2J0YWluKCk6IFQgewogICAgICAgIHJldHVybiBwb29sLmFjcXVpcmUoKSA/OiBjcmVhdGUoKQogICAgfQoKICAgIEBDYWxsU3VwZXIKICAgIG92ZXJyaWRlIGZ1biByZWN5Y2xlKHRhcmdldDogVCkgewogICAgICAgIHBvb2wucmVsZWFzZSh0YXJnZXQpCiAgICB9Cgp9Cg==
+package io.legado.app.utils.objectpool
+
+import androidx.annotation.CallSuper
+import androidx.core.util.Pools
+
+abstract class BaseObjectPool<T : Any>(size: Int) : ObjectPool<T> {
+
+    open val pool = Pools.SimplePool<T>(size)
+
+    override fun obtain(): T {
+        return pool.acquire() ?: create()
+    }
+
+    @CallSuper
+    override fun recycle(target: T) {
+        pool.release(target)
+    }
+
+}

@@ -1,1 +1,159 @@
-CnBhY2thZ2UgbWUuYWcycy51bWRsaWIudG9vbDsKCmltcG9ydCBqYXZhLmlvLkJ1ZmZlcmVkSW5wdXRTdHJlYW07CmltcG9ydCBqYXZhLmlvLkJ1ZmZlcmVkT3V0cHV0U3RyZWFtOwppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlPdXRwdXRTdHJlYW07CmltcG9ydCBqYXZhLmlvLkZpbGU7CmltcG9ydCBqYXZhLmlvLkZpbGVJbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbTsKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb247CmltcG9ydCBqYXZhLnV0aWwuT2JqZWN0czsKaW1wb3J0IGphdmEudXRpbC5SYW5kb207CmltcG9ydCBqYXZhLnV0aWwuemlwLkRhdGFGb3JtYXRFeGNlcHRpb247CmltcG9ydCBqYXZhLnV0aWwuemlwLkluZmxhdGVyOwppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5TdGFuZGFyZENoYXJzZXRzOwoKCnB1YmxpYyBjbGFzcyBVbWRVdGlscyB7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgaW50IEVPRiA9IC0xOwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgaW50IEJVRkZFUl9TSVpFID0gOCAqIDEwMjQ7CgoKICAgIC8qKgogICAgICog5bCG5a2X56ym5Liy57yW56CB5oiQVW5pY29kZeW9ouW8j+eahGJ5dGVbXQogICAgICoKICAgICAqIEBwYXJhbSBzIOimgee8lueggeeahOWtl+espuS4sgogICAgICogQHJldHVybiDnvJbnoIHlpb3nmoRieXRlW10KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBieXRlW10gc3RyaW5nVG9Vbmljb2RlQnl0ZXMoU3RyaW5nIHMpIHsKICAgICAgICBpZiAocyA9PSBudWxsKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBOdWxsUG9pbnRlckV4Y2VwdGlvbigpOwogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIHMuZ2V0Qnl0ZXMoU3RhbmRhcmRDaGFyc2V0cy5VVEZfMTZMRSk7CiAgICB9CgogICAgLyoqCiAgICAgKiDlsIbnvJbnoIHmiJBVbmljb2Rl5b2i5byP55qEYnl0ZVtd6Kej56CB5oiQ5Y6f5aeL5a2X56ym5LiyCiAgICAgKgogICAgICogQHBhcmFtIGJ5dGVzIOe8lueggeaIkFVuaWNvZGXlvaLlvI/nmoRieXRlW10KICAgICAqIEByZXR1cm4g5Y6f5aeL5a2X56ym5LiyCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIHVuaWNvZGVCeXRlc1RvU3RyaW5nKGJ5dGVbXSBieXRlcykgewogICAgICAgIC8v5L+u5aSN5LiA5Lqb5paH5Lu25bGe5oCn56m65YC855qE6Zeu6aKYCiAgICAgICAgaWYgKGJ5dGVzPT1udWxsKXsKICAgICAgICAgICAgcmV0dXJuICIiOwogICAgICAgIH0KICAgICAgICByZXR1cm4gbmV3IFN0cmluZyhieXRlcywgU3RhbmRhcmRDaGFyc2V0cy5VVEZfMTZMRSk7CiAgICB9CgogICAgLyoqCiAgICAgKiDlsIZieXRlW13ovazljJbmiJBIZXjlvaLlvI8KICAgICAqCiAgICAgKiBAcGFyYW0gYkFyciBieXRlW10KICAgICAqIEByZXR1cm4g55uu5qCHSEVY5a2X56ym5LiyCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIHRvSGV4KGJ5dGVbXSBiQXJyKSB7CiAgICAgICAgU3RyaW5nQnVpbGRlciBzYiA9IG5ldyBTdHJpbmdCdWlsZGVyKGJBcnIubGVuZ3RoKTsKICAgICAgICBTdHJpbmcgc1RtcDsKCiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBiQXJyLmxlbmd0aDsgaSsrKSB7CiAgICAgICAgICAgIHNUbXAgPSBJbnRlZ2VyLnRvSGV4U3RyaW5nKDB4RkYgJiBiQXJyW2ldKTsKICAgICAgICAgICAgaWYgKHNUbXAubGVuZ3RoKCkgPCAyKQogICAgICAgICAgICAgICAgc2IuYXBwZW5kKDApOwogICAgICAgICAgICBzYi5hcHBlbmQoc1RtcC50b1VwcGVyQ2FzZSgpKTsKICAgICAgICB9CgogICAgICAgIHJldHVybiBzYi50b1N0cmluZygpOwogICAgfQoKICAgIC8qKgogICAgICog6Kej5Y6L57ypemlw55qEYnl0ZVtdCiAgICAgKgogICAgICogQHBhcmFtIGNvbXByZXNzIHppcHBlcmVkIGJ5dGVbXQogICAgICogQHJldHVybiBkZWNvbXByZXNzZWQgYnl0ZVtdCiAgICAgKiBAdGhyb3dzIEV4Y2VwdGlvbiDop6PnoIHml7blpLHotKXml7YKICAgICAqLwogICAgcHVibGljIHN0YXRpYyBieXRlW10gZGVjb21wcmVzcyhieXRlW10gY29tcHJlc3MpIHRocm93cyBFeGNlcHRpb24gewogICAgICAgIHJldHVybiBkZWNvbXByZXNzKGNvbXByZXNzLCBJbnRlZ2VyLk1BWF9WQUxVRSk7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBieXRlW10gZGVjb21wcmVzcyhieXRlW10gY29tcHJlc3MsIGludCBtYXhPdXRwdXRCeXRlcykgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBPYmplY3RzLnJlcXVpcmVOb25OdWxsKGNvbXByZXNzLCAiY29tcHJlc3MiKTsKICAgICAgICBpZiAobWF4T3V0cHV0Qnl0ZXMgPCAwKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIm1heE91dHB1dEJ5dGVzIG11c3Qgbm90IGJlIG5lZ2F0aXZlIik7CiAgICAgICAgfQogICAgICAgIEluZmxhdGVyIGluZmxhdGVyID0gbmV3IEluZmxhdGVyKCk7CiAgICAgICAgaW50IGluaXRpYWxDYXBhY2l0eSA9IE1hdGgubWluKGNvbXByZXNzLmxlbmd0aCwgTWF0aC5taW4obWF4T3V0cHV0Qnl0ZXMsIEJVRkZFUl9TSVpFKSk7CiAgICAgICAgQnl0ZUFycmF5T3V0cHV0U3RyZWFtIGJhb3MgPSBuZXcgQnl0ZUFycmF5T3V0cHV0U3RyZWFtKGluaXRpYWxDYXBhY2l0eSk7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgaW5mbGF0ZXIuc2V0SW5wdXQoY29tcHJlc3MpOwogICAgICAgICAgICBieXRlW10gYnVmZiA9IG5ldyBieXRlW0JVRkZFUl9TSVpFXTsKICAgICAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgICAgIGludCBjb3VudDsKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgY291bnQgPSBpbmZsYXRlci5pbmZsYXRlKGJ1ZmYpOwogICAgICAgICAgICAgICAgfSBjYXRjaCAoRGF0YUZvcm1hdEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCJJbnZhbGlkIHpsaWIgZGF0YSIsIGUpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGNvdW50ID4gMCkgewogICAgICAgICAgICAgICAgICAgIGlmIChjb3VudCA+IG1heE91dHB1dEJ5dGVzIC0gYmFvcy5zaXplKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCJEZWNvbXByZXNzZWQgZGF0YSBleGNlZWRzIGxpbWl0IG9mICIgKyBtYXhPdXRwdXRCeXRlcyArICIgYnl0ZXMiKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgYmFvcy53cml0ZShidWZmLCAwLCBjb3VudCk7CiAgICAgICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoaW5mbGF0ZXIuZmluaXNoZWQoKSkgewogICAgICAgICAgICAgICAgICAgIHJldHVybiBiYW9zLnRvQnl0ZUFycmF5KCk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoaW5mbGF0ZXIubmVlZHNEaWN0aW9uYXJ5KCkpIHsKICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgSU9FeGNlcHRpb24oIlpsaWIgc3RyZWFtIHJlcXVpcmVzIGEgcHJlc2V0IGRpY3Rpb25hcnkiKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChpbmZsYXRlci5uZWVkc0lucHV0KCkpIHsKICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgSU9FeGNlcHRpb24oIlRydW5jYXRlZCB6bGliIHN0cmVhbSIpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdGhyb3cgbmV3IElPRXhjZXB0aW9uKCJabGliIGRlY29tcHJlc3Npb24gbWFkZSBubyBwcm9ncmVzcyIpOwogICAgICAgICAgICB9CiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgaW5mbGF0ZXIuZW5kKCk7CiAgICAgICAgfQogICAgfQoKCiAgICBwdWJsaWMgc3RhdGljIHZvaWQgc2F2ZUZpbGUoRmlsZSBmLCBieXRlW10gY29udGVudCkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICB0cnkgKEZpbGVPdXRwdXRTdHJlYW0gZm9zID0gbmV3IEZpbGVPdXRwdXRTdHJlYW0oZikpIHsKICAgICAgICAgICAgQnVmZmVyZWRPdXRwdXRTdHJlYW0gYm9zID0gbmV3IEJ1ZmZlcmVkT3V0cHV0U3RyZWFtKGZvcyk7CiAgICAgICAgICAgIGJvcy53cml0ZShjb250ZW50KTsKICAgICAgICAgICAgYm9zLmZsdXNoKCk7CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgYnl0ZVtdIHJlYWRGaWxlKEZpbGUgZikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICB0cnkgKEZpbGVJbnB1dFN0cmVhbSBmaXMgPSBuZXcgRmlsZUlucHV0U3RyZWFtKGYpKSB7CiAgICAgICAgICAgIEJ5dGVBcnJheU91dHB1dFN0cmVhbSBiYW9zID0gbmV3IEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpOwogICAgICAgICAgICBCdWZmZXJlZElucHV0U3RyZWFtIGJpcyA9IG5ldyBCdWZmZXJlZElucHV0U3RyZWFtKGZpcyk7CiAgICAgICAgICAgIGludCBjaDsKICAgICAgICAgICAgd2hpbGUgKChjaCA9IGJpcy5yZWFkKCkpID49IDApIHsKICAgICAgICAgICAgICAgIGJhb3Mud3JpdGUoY2gpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGJhb3MuZmx1c2goKTsKICAgICAgICAgICAgcmV0dXJuIGJhb3MudG9CeXRlQXJyYXkoKTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgUmFuZG9tIHJhbmRvbSA9IG5ldyBSYW5kb20oKTsKCiAgICBwdWJsaWMgc3RhdGljIGJ5dGVbXSBnZW5SYW5kb21CeXRlcyhpbnQgbGVuKSB7CiAgICAgICAgaWYgKGxlbiA8PSAwKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkxlbmd0aCBtdXN0ID4gMDogIiArIGxlbik7CiAgICAgICAgfQogICAgICAgIGJ5dGVbXSByZXQgPSBuZXcgYnl0ZVtsZW5dOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgcmV0Lmxlbmd0aDsgaSsrKSB7CiAgICAgICAgICAgIHJldFtpXSA9IChieXRlKSByYW5kb20ubmV4dEludCgyNTYpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gcmV0OwogICAgfQoKfQo=
+
+package me.ag2s.umdlib.tool;
+
+import java.io.BufferedInputStream;
+import java.io.BufferedOutputStream;
+import java.io.ByteArrayOutputStream;
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.FileOutputStream;
+import java.io.IOException;
+import java.util.Objects;
+import java.util.Random;
+import java.util.zip.DataFormatException;
+import java.util.zip.Inflater;
+import java.nio.charset.StandardCharsets;
+
+
+public class UmdUtils {
+
+    private static final int EOF = -1;
+    private static final int BUFFER_SIZE = 8 * 1024;
+
+
+    /**
+     * 将字符串编码成Unicode形式的byte[]
+     *
+     * @param s 要编码的字符串
+     * @return 编码好的byte[]
+     */
+    public static byte[] stringToUnicodeBytes(String s) {
+        if (s == null) {
+            throw new NullPointerException();
+        }
+
+        return s.getBytes(StandardCharsets.UTF_16LE);
+    }
+
+    /**
+     * 将编码成Unicode形式的byte[]解码成原始字符串
+     *
+     * @param bytes 编码成Unicode形式的byte[]
+     * @return 原始字符串
+     */
+    public static String unicodeBytesToString(byte[] bytes) {
+        //修复一些文件属性空值的问题
+        if (bytes==null){
+            return "";
+        }
+        return new String(bytes, StandardCharsets.UTF_16LE);
+    }
+
+    /**
+     * 将byte[]转化成Hex形式
+     *
+     * @param bArr byte[]
+     * @return 目标HEX字符串
+     */
+    public static String toHex(byte[] bArr) {
+        StringBuilder sb = new StringBuilder(bArr.length);
+        String sTmp;
+
+        for (int i = 0; i < bArr.length; i++) {
+            sTmp = Integer.toHexString(0xFF & bArr[i]);
+            if (sTmp.length() < 2)
+                sb.append(0);
+            sb.append(sTmp.toUpperCase());
+        }
+
+        return sb.toString();
+    }
+
+    /**
+     * 解压缩zip的byte[]
+     *
+     * @param compress zippered byte[]
+     * @return decompressed byte[]
+     * @throws Exception 解码时失败时
+     */
+    public static byte[] decompress(byte[] compress) throws Exception {
+        return decompress(compress, Integer.MAX_VALUE);
+    }
+
+    public static byte[] decompress(byte[] compress, int maxOutputBytes) throws IOException {
+        Objects.requireNonNull(compress, "compress");
+        if (maxOutputBytes < 0) {
+            throw new IllegalArgumentException("maxOutputBytes must not be negative");
+        }
+        Inflater inflater = new Inflater();
+        int initialCapacity = Math.min(compress.length, Math.min(maxOutputBytes, BUFFER_SIZE));
+        ByteArrayOutputStream baos = new ByteArrayOutputStream(initialCapacity);
+        try {
+            inflater.setInput(compress);
+            byte[] buff = new byte[BUFFER_SIZE];
+            while (true) {
+                int count;
+                try {
+                    count = inflater.inflate(buff);
+                } catch (DataFormatException e) {
+                    throw new IOException("Invalid zlib data", e);
+                }
+                if (count > 0) {
+                    if (count > maxOutputBytes - baos.size()) {
+                        throw new IOException("Decompressed data exceeds limit of " + maxOutputBytes + " bytes");
+                    }
+                    baos.write(buff, 0, count);
+                    continue;
+                }
+                if (inflater.finished()) {
+                    return baos.toByteArray();
+                }
+                if (inflater.needsDictionary()) {
+                    throw new IOException("Zlib stream requires a preset dictionary");
+                }
+                if (inflater.needsInput()) {
+                    throw new IOException("Truncated zlib stream");
+                }
+                throw new IOException("Zlib decompression made no progress");
+            }
+        } finally {
+            inflater.end();
+        }
+    }
+
+
+    public static void saveFile(File f, byte[] content) throws IOException {
+        try (FileOutputStream fos = new FileOutputStream(f)) {
+            BufferedOutputStream bos = new BufferedOutputStream(fos);
+            bos.write(content);
+            bos.flush();
+        }
+    }
+
+    public static byte[] readFile(File f) throws IOException {
+        try (FileInputStream fis = new FileInputStream(f)) {
+            ByteArrayOutputStream baos = new ByteArrayOutputStream();
+            BufferedInputStream bis = new BufferedInputStream(fis);
+            int ch;
+            while ((ch = bis.read()) >= 0) {
+                baos.write(ch);
+            }
+            baos.flush();
+            return baos.toByteArray();
+        }
+    }
+
+    private static final Random random = new Random();
+
+    public static byte[] genRandomBytes(int len) {
+        if (len <= 0) {
+            throw new IllegalArgumentException("Length must > 0: " + len);
+        }
+        byte[] ret = new byte[len];
+        for (int i = 0; i < ret.length; i++) {
+            ret[i] = (byte) random.nextInt(256);
+        }
+        return ret;
+    }
+
+}

@@ -1,1 +1,25 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAud2ViVmlldwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuTXV0YWJsZUNvbnRleHRXcmFwcGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLnJzcy5yZWFkLlZpc2libGVXZWJWaWV3CgpjbGFzcyBQb29sZWRXZWJWaWV3KAogICAgdmFsIHJlYWxXZWJWaWV3OiBWaXNpYmxlV2ViVmlldywgLy8g55yf5q2j55qEV2ViVmlld+WunuS+iwogICAgdmFsIGlkOiBTdHJpbmcsIC8vIOWUr+S4gOagh+ivhgogICAgdmFsIHNjb3BlOiBXZWJWaWV3UG9vbC5TY29wZSA9IFdlYlZpZXdQb29sLlNjb3BlLkdMT0JBTAopIHsKICAgIHZhciBpc0luVXNlOiBCb29sZWFuID0gZmFsc2UgLy8g5piv5ZCm5q2j5Zyo6KKr5L2/55SoCiAgICB2YXIgbGFzdFVzZVRpbWU6IExvbmcgPSAwIC8vIOacgOWQjuS4gOasoeiiq+S9v+eUqOeahOaXtumXtOaIswogICAgdmFyIHJlc2V0VG9rZW46IEludCA9IDAKICAgIHZhciBpc0Rlc3Ryb3llZDogQm9vbGVhbiA9IGZhbHNlCgogICAgZnVuIHVwQ29udGV4dChjb250ZXh0OiBDb250ZXh0KTogUG9vbGVkV2ViVmlldyB7CiAgICAgICAgKHJlYWxXZWJWaWV3LmNvbnRleHQgYXMgTXV0YWJsZUNvbnRleHRXcmFwcGVyKS5sZXQgewogICAgICAgICAgICBpZiAoaXQuYmFzZUNvbnRleHQgIT0gY29udGV4dCkgewogICAgICAgICAgICAgICAgaXQuYmFzZUNvbnRleHQgPSBjb250ZXh0CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRoaXMKICAgIH0KfQo=
+package io.legado.app.help.webView
+
+import android.content.Context
+import android.content.MutableContextWrapper
+import io.legado.app.ui.rss.read.VisibleWebView
+
+class PooledWebView(
+    val realWebView: VisibleWebView, // 真正的WebView实例
+    val id: String, // 唯一标识
+    val scope: WebViewPool.Scope = WebViewPool.Scope.GLOBAL
+) {
+    var isInUse: Boolean = false // 是否正在被使用
+    var lastUseTime: Long = 0 // 最后一次被使用的时间戳
+    var resetToken: Int = 0
+    var isDestroyed: Boolean = false
+
+    fun upContext(context: Context): PooledWebView {
+        (realWebView.context as MutableContextWrapper).let {
+            if (it.baseContext != context) {
+                it.baseContext = context
+            }
+        }
+        return this
+    }
+}

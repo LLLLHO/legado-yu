@@ -1,1 +1,51 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgamF2YS5pby5GaWxlCgppbnRlcm5hbCBvYmplY3QgQWR2YW5jZWRUaXRsZVBhY2thZ2VTdG9yYWdlIHsKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfU1RBTEVfU1RBR0lOR19ESVJFQ1RPUklFUyA9IDI1NgogICAgcHJpdmF0ZSB2YWwgc3RhZ2luZ05hbWVQYXR0ZXJuID0gUmVnZXgoCiAgICAgICAgIl5cXC5bQS1aYS16MC05Xy1dezEsNjR9XFwuc3RhZ2luZy1bMC05YS1mQS1GLV17MzZ9JCIKICAgICkKCiAgICBmdW4gcmVxdWlyZURpcmVjdG9yeU1hdGNoZXNJZCgKICAgICAgICBkaXJlY3RvcnlOYW1lOiBTdHJpbmcsCiAgICAgICAgY29uZmlnSWQ6IFN0cmluZywKICAgICAgICByZXF1aXJlTWF0Y2g6IEJvb2xlYW4KICAgICkgewogICAgICAgIGlmIChyZXF1aXJlTWF0Y2gpIHsKICAgICAgICAgICAgcmVxdWlyZShjb25maWdJZCA9PSBkaXJlY3RvcnlOYW1lKSB7CiAgICAgICAgICAgICAgICAiQWR2YW5jZWQgdGl0bGUgZGlyZWN0b3J5IGRvZXMgbm90IG1hdGNoIGl0cyBpZCIKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gY2xlYW51cFN0YWxlU3RhZ2luZ0RpcmVjdG9yaWVzKHJvb3Q6IEZpbGUpOiBJbnQgewogICAgICAgIGlmICghcm9vdC5pc0RpcmVjdG9yeSkgcmV0dXJuIDAKICAgICAgICB2YWwgcGFyZW50ID0gcnVuQ2F0Y2hpbmcgeyByb290LmNhbm9uaWNhbEZpbGUgfS5nZXRPck51bGwoKSA/OiByZXR1cm4gMAogICAgICAgIHZhciBkZWxldGVkID0gMAogICAgICAgIHBhcmVudC5saXN0RmlsZXMoKQogICAgICAgICAgICAub3JFbXB0eSgpCiAgICAgICAgICAgIC5hc1NlcXVlbmNlKCkKICAgICAgICAgICAgLmZpbHRlciB7IGl0LmlzRGlyZWN0b3J5ICYmIGlzU3RhZ2luZ0RpcmVjdG9yeU5hbWUoaXQubmFtZSkgfQogICAgICAgICAgICAudGFrZShNQVhfU1RBTEVfU1RBR0lOR19ESVJFQ1RPUklFUykKICAgICAgICAgICAgLmZvckVhY2ggeyBkaXJlY3RvcnkgLT4KICAgICAgICAgICAgICAgIGlmIChkZWxldGVTdGFnaW5nRGlyZWN0b3J5KHBhcmVudCwgZGlyZWN0b3J5KSkgZGVsZXRlZCsrCiAgICAgICAgICAgIH0KICAgICAgICByZXR1cm4gZGVsZXRlZAogICAgfQoKICAgIGZ1biBkZWxldGVTdGFnaW5nRGlyZWN0b3J5KHJvb3Q6IEZpbGUsIGRpcmVjdG9yeTogRmlsZSk6IEJvb2xlYW4gewogICAgICAgIGlmICghaXNTdGFnaW5nRGlyZWN0b3J5TmFtZShkaXJlY3RvcnkubmFtZSkpIHJldHVybiBmYWxzZQogICAgICAgIHZhbCBwYXJlbnQgPSBydW5DYXRjaGluZyB7IHJvb3QuY2Fub25pY2FsRmlsZSB9LmdldE9yTnVsbCgpID86IHJldHVybiBmYWxzZQogICAgICAgIHZhbCB0YXJnZXQgPSBydW5DYXRjaGluZyB7IGRpcmVjdG9yeS5jYW5vbmljYWxGaWxlIH0uZ2V0T3JOdWxsKCkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgaWYgKHRhcmdldC5wYXJlbnRGaWxlICE9IHBhcmVudCkgcmV0dXJuIGZhbHNlCiAgICAgICAgaWYgKCF0YXJnZXQuZXhpc3RzKCkpIHJldHVybiB0cnVlCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdGFyZ2V0LmRlbGV0ZVJlY3Vyc2l2ZWx5KCkgfHwgIXRhcmdldC5leGlzdHMoKQogICAgICAgIH0uZ2V0T3JEZWZhdWx0KGZhbHNlKQogICAgfQoKICAgIGZ1biBpc1N0YWdpbmdEaXJlY3RvcnlOYW1lKG5hbWU6IFN0cmluZyk6IEJvb2xlYW4gPSBzdGFnaW5nTmFtZVBhdHRlcm4ubWF0Y2hlcyhuYW1lKQp9Cg==
+package io.legado.app.help.config
+
+import java.io.File
+
+internal object AdvancedTitlePackageStorage {
+
+    private const val MAX_STALE_STAGING_DIRECTORIES = 256
+    private val stagingNamePattern = Regex(
+        "^\\.[A-Za-z0-9_-]{1,64}\\.staging-[0-9a-fA-F-]{36}$"
+    )
+
+    fun requireDirectoryMatchesId(
+        directoryName: String,
+        configId: String,
+        requireMatch: Boolean
+    ) {
+        if (requireMatch) {
+            require(configId == directoryName) {
+                "Advanced title directory does not match its id"
+            }
+        }
+    }
+
+    fun cleanupStaleStagingDirectories(root: File): Int {
+        if (!root.isDirectory) return 0
+        val parent = runCatching { root.canonicalFile }.getOrNull() ?: return 0
+        var deleted = 0
+        parent.listFiles()
+            .orEmpty()
+            .asSequence()
+            .filter { it.isDirectory && isStagingDirectoryName(it.name) }
+            .take(MAX_STALE_STAGING_DIRECTORIES)
+            .forEach { directory ->
+                if (deleteStagingDirectory(parent, directory)) deleted++
+            }
+        return deleted
+    }
+
+    fun deleteStagingDirectory(root: File, directory: File): Boolean {
+        if (!isStagingDirectoryName(directory.name)) return false
+        val parent = runCatching { root.canonicalFile }.getOrNull() ?: return false
+        val target = runCatching { directory.canonicalFile }.getOrNull() ?: return false
+        if (target.parentFile != parent) return false
+        if (!target.exists()) return true
+        return runCatching {
+            target.deleteRecursively() || !target.exists()
+        }.getOrDefault(false)
+    }
+
+    fun isStagingDirectoryName(name: String): Boolean = stagingNamePattern.matches(name)
+}

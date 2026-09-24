@@ -1,1 +1,9 @@
-cGFja2FnZSBjb20uc2NyaXB0LnJoaW5vCgppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5TY3JpcHRhYmxlCgpmdW4gaW50ZXJmYWNlIEphdmFPYmplY3RXcmFwRmFjdG9yeSB7CgogICAgZnVuIHdyYXAoc2NvcGU6IFNjcmlwdGFibGU/LCBqYXZhT2JqZWN0OiBBbnksIHN0YXRpY1R5cGU6IENsYXNzPCo+Pyk6IFNjcmlwdGFibGUKCn0K
+package com.script.rhino
+
+import org.mozilla.javascript.Scriptable
+
+fun interface JavaObjectWrapFactory {
+
+    fun wrap(scope: Scriptable?, javaObject: Any, staticType: Class<*>?): Scriptable
+
+}

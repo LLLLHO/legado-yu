@@ -1,1 +1,167 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlR5cGVmYWNlCmltcG9ydCBhbmRyb2lkLnRleHQuU3Bhbm5hYmxlCmltcG9ydCBhbmRyb2lkLnRleHQuU3Bhbm5lZAppbXBvcnQgYW5kcm9pZC50ZXh0LlRleHRQYWludAppbXBvcnQgYW5kcm9pZC50ZXh0LnN0eWxlLk1ldHJpY0FmZmVjdGluZ1NwYW4KaW1wb3J0IGFuZHJvaWQudGV4dC5zdHlsZS5UeXBlZmFjZVNwYW4KaW1wb3J0IG9yZy5qc291cC5Kc291cAppbXBvcnQgb3JnLmpzb3VwLm5vZGVzLkVsZW1lbnQKaW1wb3J0IG9yZy5qc291cC5ub2Rlcy5UZXh0Tm9kZQppbXBvcnQgb3JnLmpzb3VwLnBhcnNlci5UYWcKCi8qKgogKiBTcGFuIHRoYXQgcmVzb2x2ZXMgZm9udHMgdGhyb3VnaCBbQXBwRm9udF0sIGluY2x1ZGluZyBgQGZvbnQ6bmFtZWAuCiAqLwpjbGFzcyBBcHBGb250U3Bhbih2YWwgcmVmOiBTdHJpbmcpIDogTWV0cmljQWZmZWN0aW5nU3BhbigpIHsKICAgIG92ZXJyaWRlIGZ1biB1cGRhdGVEcmF3U3RhdGUodHA6IFRleHRQYWludCkgPSBhcHBseSh0cCkKICAgIG92ZXJyaWRlIGZ1biB1cGRhdGVNZWFzdXJlU3RhdGUodHA6IFRleHRQYWludCkgPSBhcHBseSh0cCkKCiAgICBwcml2YXRlIGZ1biBhcHBseSh0cDogVGV4dFBhaW50KSB7CiAgICAgICAgdmFsIHN0eWxlID0gQXBwRm9udC5TdHlsZSgKICAgICAgICAgICAgYm9sZCA9IHRwLmlzRmFrZUJvbGRUZXh0IHx8IHRwLnR5cGVmYWNlPy5pc0JvbGQgPT0gdHJ1ZSwKICAgICAgICAgICAgaXRhbGljID0gdHAudGV4dFNrZXdYICE9IDBmIHx8IHRwLnR5cGVmYWNlPy5pc0l0YWxpYyA9PSB0cnVlLAogICAgICAgICkKICAgICAgICB0cC50eXBlZmFjZSA9IEFwcEZvbnQudHlwZWZhY2UocmVmLCBzdHlsZSwgZmFsbGJhY2sgPSB0cC50eXBlZmFjZSA/OiBBcHBGb250LnJlYWRlcigpKQogICAgfQp9CgovKioKICogdXNlaHRtbCBoZWxwZXJzOiB0dXJuIENTUyBgZm9udC1mYW1pbHlgIGludG8gYDxmb250IGZhY2U+YCB0aGVuIFtBcHBGb250U3Bhbl0uCiAqLwpvYmplY3QgSHRtbEFwcEZvbnQgewoKICAgIHByaXZhdGUgdmFsIGZvbnRGYW1pbHlSZWdleCA9IFJlZ2V4KCIiIig/aSlmb250LWZhbWlseVxzKjpccyooW147XSspIiIiKQoKICAgIC8qKgogICAgICogQ29udmVydCBgc3R5bGU9ImZvbnQtZmFtaWx5OiAuLi4iYCBpbnRvIGA8Zm9udCBmYWNlPSIuLi4iPmAgc28gQW5kcm9pZCBIdG1sCiAgICAgKiBjYW4gZW1pdCBbVHlwZWZhY2VTcGFuXXMuIEFsc28gcmV3cml0ZXMgYmFyZSBgQGZvbnQ6YCBvbiBleGlzdGluZyBmb250IHRhZ3MuCiAgICAgKi8KICAgIGZ1biBwcmVwYXJlKGh0bWw6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgaWYgKGh0bWwuaXNCbGFuaygpKSByZXR1cm4gaHRtbAogICAgICAgIHZhbCBsb3dlciA9IGh0bWwubG93ZXJjYXNlKCkKICAgICAgICBpZiAoImZvbnQtZmFtaWx5IiAhaW4gbG93ZXIgJiYgImZhY2U9IiAhaW4gbG93ZXIgJiYgIkBmb250OiIgIWluIGxvd2VyKSB7CiAgICAgICAgICAgIHJldHVybiBodG1sCiAgICAgICAgfQogICAgICAgIHZhbCBib2R5ID0gSnNvdXAucGFyc2VCb2R5RnJhZ21lbnQoaHRtbCkuYm9keSgpCiAgICAgICAgLy8gZGVlcGVzdCBmaXJzdCBzbyBuZXN0ZWQgc3R5bGVzIHdyYXAgY29ycmVjdGx5CiAgICAgICAgYm9keS5zZWxlY3QoIioiKS50b0xpc3QoKS5hc1JldmVyc2VkKCkuZm9yRWFjaCB7IGluamVjdEZhY2UoaXQpIH0KICAgICAgICByZXR1cm4gYm9keS5odG1sKCkKICAgIH0KCiAgICBmdW4gYXBwbHlTcGFucyhzcGFubmVkOiBTcGFubmFibGUpIHsKICAgICAgICB2YWwgc3BhbnMgPSBzcGFubmVkLmdldFNwYW5zKDAsIHNwYW5uZWQubGVuZ3RoLCBUeXBlZmFjZVNwYW46OmNsYXNzLmphdmEpCiAgICAgICAgZm9yIChzcGFuIGluIHNwYW5zKSB7CiAgICAgICAgICAgIHZhbCBmYW1pbHkgPSBzcGFuLmZhbWlseT8udHJpbSgpLm9yRW1wdHkoKQogICAgICAgICAgICBpZiAoZmFtaWx5LmlzRW1wdHkoKSkgY29udGludWUKICAgICAgICAgICAgdmFsIHN0YXJ0ID0gc3Bhbm5lZC5nZXRTcGFuU3RhcnQoc3BhbikKICAgICAgICAgICAgdmFsIGVuZCA9IHNwYW5uZWQuZ2V0U3BhbkVuZChzcGFuKQogICAgICAgICAgICBpZiAoc3RhcnQgPCAwIHx8IGVuZCA8PSBzdGFydCkgY29udGludWUKICAgICAgICAgICAgdmFsIGZsYWdzID0gc3Bhbm5lZC5nZXRTcGFuRmxhZ3Moc3BhbikKICAgICAgICAgICAgc3Bhbm5lZC5yZW1vdmVTcGFuKHNwYW4pCiAgICAgICAgICAgIHZhbCByZWYgPSBub3JtYWxpemVSZWYoZmFtaWx5KQogICAgICAgICAgICBpZiAocmVmLmlzRW1wdHkoKSkgY29udGludWUKICAgICAgICAgICAgc3Bhbm5lZC5zZXRTcGFuKEFwcEZvbnRTcGFuKHJlZiksIHN0YXJ0LCBlbmQsIGZsYWdzKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZXh0cmFjdFJlZihzcGFubmVkOiBTcGFubmVkLCBpbmRleDogSW50KTogU3RyaW5nPyB7CiAgICAgICAgaWYgKGluZGV4IDwgMCB8fCBpbmRleCA+PSBzcGFubmVkLmxlbmd0aCkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgc3BhbnMgPSBzcGFubmVkLmdldFNwYW5zKGluZGV4LCBpbmRleCArIDEsIEFwcEZvbnRTcGFuOjpjbGFzcy5qYXZhKQogICAgICAgIHJldHVybiBzcGFucy5taW5CeU9yTnVsbCB7CiAgICAgICAgICAgIHNwYW5uZWQuZ2V0U3BhbkVuZChpdCkgLSBzcGFubmVkLmdldFNwYW5TdGFydChpdCkKICAgICAgICB9Py5yZWYKICAgIH0KCiAgICBmdW4gcmVzb2x2ZVR5cGVmYWNlKAogICAgICAgIHNwYW5uZWQ6IFNwYW5uZWQsCiAgICAgICAgaW5kZXg6IEludCwKICAgICAgICBib2xkOiBCb29sZWFuLAogICAgICAgIGl0YWxpYzogQm9vbGVhbiwKICAgICk6IFR5cGVmYWNlPyB7CiAgICAgICAgdmFsIHJlZiA9IGV4dHJhY3RSZWYoc3Bhbm5lZCwgaW5kZXgpID86IHJldHVybiBudWxsCiAgICAgICAgLy8gUHJlZmVyIHRyeVR5cGVmYWNlIHNvIG1pc3NpbmcgQGZvbnQgZG9lcyBub3Qgc2lsZW50bHkgbG9vayBpZGVudGljYWwKICAgICAgICAvLyBvbmx5IHdoZW4gbm8gcmVhbCBmaWxlOyBzdGlsbCBmYWxsIGJhY2sgdG8gcmVhZGVyIGZvciBkaXNwbGF5LgogICAgICAgIEFwcEZvbnQudHJ5VHlwZWZhY2UocmVmLCBBcHBGb250LlN0eWxlKGJvbGQgPSBib2xkLCBpdGFsaWMgPSBpdGFsaWMpKT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICByZXR1cm4gQXBwRm9udC50eXBlZmFjZSgKICAgICAgICAgICAgcmVmLAogICAgICAgICAgICBBcHBGb250LlN0eWxlKGJvbGQgPSBib2xkLCBpdGFsaWMgPSBpdGFsaWMpLAogICAgICAgICAgICBmYWxsYmFjayA9IEFwcEZvbnQucmVhZGVyKCksCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGluamVjdEZhY2UoZWw6IEVsZW1lbnQpIHsKICAgICAgICBpZiAoZWwubm9ybWFsTmFtZSgpID09ICJhcHBmb250IikgcmV0dXJuCiAgICAgICAgdmFsIHN0eWxlID0gZWwuYXR0cigic3R5bGUiKQogICAgICAgIHZhbCBmcm9tU3R5bGUgPSBleHRyYWN0Rm9udEZhbWlseShzdHlsZSkKICAgICAgICB2YWwgZnJvbUZhY2UgPSBlbC5hdHRyKCJmYWNlIikudGFrZUlmIHsKICAgICAgICAgICAgaXQuaXNOb3RCbGFuaygpICYmIGVsLm5vcm1hbE5hbWUoKSA9PSAiZm9udCIKICAgICAgICB9CiAgICAgICAgdmFsIGZhbWlseSA9IChmcm9tU3R5bGUgPzogZnJvbUZhY2UpPy50cmltKCk/LnRyaW0oJyInLCAnXCcnKQogICAgICAgICAgICA/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgID86IHJldHVybgoKICAgICAgICBpZiAoZnJvbVN0eWxlICE9IG51bGwpIHsKICAgICAgICAgICAgdmFsIG5ld1N0eWxlID0gZm9udEZhbWlseVJlZ2V4LnJlcGxhY2Uoc3R5bGUsICIiKQogICAgICAgICAgICAgICAgLnJlcGxhY2UoUmVnZXgoIiIiO1xzKjsrIiIiKSwgIjsiKQogICAgICAgICAgICAgICAgLnRyaW0oKQogICAgICAgICAgICAgICAgLnRyaW0oJzsnKQogICAgICAgICAgICAgICAgLnRyaW0oKQogICAgICAgICAgICBpZiAobmV3U3R5bGUuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBlbC5yZW1vdmVBdHRyKCJzdHlsZSIpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBlbC5hdHRyKCJzdHlsZSIsIG5ld1N0eWxlKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBpZiAoZWwubm9ybWFsTmFtZSgpID09ICJmb250IikgewogICAgICAgICAgICBlbC5hdHRyKCJmYWNlIiwgZmFtaWx5KQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CgogICAgICAgIC8vIFdyYXAgYWxsIGN1cnJlbnQgY2hpbGRyZW4gKGluY2x1ZGluZyB0ZXh0IG5vZGVzKSB3aXRoIDxmb250IGZhY2U9Ii4uLiI+CiAgICAgICAgaWYgKGVsLmNoaWxkTm9kZVNpemUoKSA9PSAwKSB7CiAgICAgICAgICAgIC8vIGVtcHR5IGVsZW1lbnQgd2l0aCBvbmx5IG93biB0ZXh0IGFscmVhZHkgbW92ZWQ/IHNraXAKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHZhbCBmb250ID0gRWxlbWVudChUYWcudmFsdWVPZigiZm9udCIpLCBlbC5iYXNlVXJpKCkpLmF0dHIoImZhY2UiLCBmYW1pbHkpCiAgICAgICAgd2hpbGUgKGVsLmNoaWxkTm9kZVNpemUoKSA+IDApIHsKICAgICAgICAgICAgZm9udC5hcHBlbmRDaGlsZChlbC5jaGlsZE5vZGUoMCkpCiAgICAgICAgfQogICAgICAgIC8vIGlmIGVsZW1lbnQgaGFkIG5vIGNoaWxkcmVuIGJ1dCBoYXMgdGV4dCwgVGV4dE5vZGUgcGF0aCBhYm92ZSBjb3ZlcnMgaXQKICAgICAgICBpZiAoZm9udC5jaGlsZE5vZGVTaXplKCkgPT0gMCAmJiBlbC5vd25UZXh0KCkuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIGZvbnQuYXBwZW5kQ2hpbGQoVGV4dE5vZGUoZWwub3duVGV4dCgpKSkKICAgICAgICAgICAgZWwudGV4dCgiIikKICAgICAgICB9CiAgICAgICAgZWwuYXBwZW5kQ2hpbGQoZm9udCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBleHRyYWN0Rm9udEZhbWlseShzdHlsZTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgaWYgKHN0eWxlLmlzQmxhbmsoKSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgbWF0Y2ggPSBmb250RmFtaWx5UmVnZXguZmluZChzdHlsZSkgPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gbWF0Y2guZ3JvdXBWYWx1ZXNbMV0KICAgICAgICAgICAgLnNwbGl0KCcsJykKICAgICAgICAgICAgLmZpcnN0T3JOdWxsKCkKICAgICAgICAgICAgPy50cmltKCkKICAgICAgICAgICAgPy50cmltKCciJywgJ1wnJykKICAgICAgICAgICAgPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIG5vcm1hbGl6ZVJlZihmYW1pbHk6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIHJhdyA9IGZhbWlseS50cmltKCkKICAgICAgICBpZiAocmF3LmlzRW1wdHkoKSkgcmV0dXJuICIiCiAgICAgICAgdmFsIGxvd2VyID0gcmF3Lmxvd2VyY2FzZSgpCiAgICAgICAgaWYgKGxvd2VyID09ICJyZWFkZXIiIHx8IGxvd2VyID09ICJyZWFkZXI6Ym9keSIgfHwgbG93ZXIgPT0gInJlYWRlcjp0aXRsZSIpIHJldHVybiBsb3dlcgogICAgICAgIGlmIChsb3dlciA9PSAic3lzdGVtIiB8fCBsb3dlci5zdGFydHNXaXRoKCJzeXN0ZW06IikpIHJldHVybiBsb3dlcgogICAgICAgIGlmIChsb3dlciBpbiBzZXRPZigKICAgICAgICAgICAgICAgICJzZXJpZiIsICJzYW5zLXNlcmlmIiwgIm1vbm9zcGFjZSIsICJjdXJzaXZlIiwgImZhbnRhc3kiLAogICAgICAgICAgICAgICAgInN5c3RlbS11aSIsICJ1aS1zYW5zLXNlcmlmIiwgInVpLXNlcmlmIiwgInVpLW1vbm9zcGFjZSIsCiAgICAgICAgICAgICAgICAiaW5oZXJpdCIsICJpbml0aWFsIiwgInVuc2V0IiwgImRlZmF1bHQiCiAgICAgICAgICAgICkKICAgICAgICApIHsKICAgICAgICAgICAgcmV0dXJuICIiCiAgICAgICAgfQogICAgICAgIHJldHVybiBBcHBGb250LmNhbm9uaWNhbGl6ZShyYXcpLmlmRW1wdHkgeyByYXcgfQogICAgfQp9Cg==
+package io.legado.app.help
+
+import android.graphics.Typeface
+import android.text.Spannable
+import android.text.Spanned
+import android.text.TextPaint
+import android.text.style.MetricAffectingSpan
+import android.text.style.TypefaceSpan
+import org.jsoup.Jsoup
+import org.jsoup.nodes.Element
+import org.jsoup.nodes.TextNode
+import org.jsoup.parser.Tag
+
+/**
+ * Span that resolves fonts through [AppFont], including `@font:name`.
+ */
+class AppFontSpan(val ref: String) : MetricAffectingSpan() {
+    override fun updateDrawState(tp: TextPaint) = apply(tp)
+    override fun updateMeasureState(tp: TextPaint) = apply(tp)
+
+    private fun apply(tp: TextPaint) {
+        val style = AppFont.Style(
+            bold = tp.isFakeBoldText || tp.typeface?.isBold == true,
+            italic = tp.textSkewX != 0f || tp.typeface?.isItalic == true,
+        )
+        tp.typeface = AppFont.typeface(ref, style, fallback = tp.typeface ?: AppFont.reader())
+    }
+}
+
+/**
+ * usehtml helpers: turn CSS `font-family` into `<font face>` then [AppFontSpan].
+ */
+object HtmlAppFont {
+
+    private val fontFamilyRegex = Regex("""(?i)font-family\s*:\s*([^;]+)""")
+
+    /**
+     * Convert `style="font-family: ..."` into `<font face="...">` so Android Html
+     * can emit [TypefaceSpan]s. Also rewrites bare `@font:` on existing font tags.
+     */
+    fun prepare(html: String): String {
+        if (html.isBlank()) return html
+        val lower = html.lowercase()
+        if ("font-family" !in lower && "face=" !in lower && "@font:" !in lower) {
+            return html
+        }
+        val body = Jsoup.parseBodyFragment(html).body()
+        // deepest first so nested styles wrap correctly
+        body.select("*").toList().asReversed().forEach { injectFace(it) }
+        return body.html()
+    }
+
+    fun applySpans(spanned: Spannable) {
+        val spans = spanned.getSpans(0, spanned.length, TypefaceSpan::class.java)
+        for (span in spans) {
+            val family = span.family?.trim().orEmpty()
+            if (family.isEmpty()) continue
+            val start = spanned.getSpanStart(span)
+            val end = spanned.getSpanEnd(span)
+            if (start < 0 || end <= start) continue
+            val flags = spanned.getSpanFlags(span)
+            spanned.removeSpan(span)
+            val ref = normalizeRef(family)
+            if (ref.isEmpty()) continue
+            spanned.setSpan(AppFontSpan(ref), start, end, flags)
+        }
+    }
+
+    fun extractRef(spanned: Spanned, index: Int): String? {
+        if (index < 0 || index >= spanned.length) return null
+        val spans = spanned.getSpans(index, index + 1, AppFontSpan::class.java)
+        return spans.minByOrNull {
+            spanned.getSpanEnd(it) - spanned.getSpanStart(it)
+        }?.ref
+    }
+
+    fun resolveTypeface(
+        spanned: Spanned,
+        index: Int,
+        bold: Boolean,
+        italic: Boolean,
+    ): Typeface? {
+        val ref = extractRef(spanned, index) ?: return null
+        // Prefer tryTypeface so missing @font does not silently look identical
+        // only when no real file; still fall back to reader for display.
+        AppFont.tryTypeface(ref, AppFont.Style(bold = bold, italic = italic))?.let { return it }
+        return AppFont.typeface(
+            ref,
+            AppFont.Style(bold = bold, italic = italic),
+            fallback = AppFont.reader(),
+        )
+    }
+
+    private fun injectFace(el: Element) {
+        if (el.normalName() == "appfont") return
+        val style = el.attr("style")
+        val fromStyle = extractFontFamily(style)
+        val fromFace = el.attr("face").takeIf {
+            it.isNotBlank() && el.normalName() == "font"
+        }
+        val family = (fromStyle ?: fromFace)?.trim()?.trim('"', '\'')
+            ?.takeIf { it.isNotBlank() }
+            ?: return
+
+        if (fromStyle != null) {
+            val newStyle = fontFamilyRegex.replace(style, "")
+                .replace(Regex(""";\s*;+"""), ";")
+                .trim()
+                .trim(';')
+                .trim()
+            if (newStyle.isEmpty()) {
+                el.removeAttr("style")
+            } else {
+                el.attr("style", newStyle)
+            }
+        }
+
+        if (el.normalName() == "font") {
+            el.attr("face", family)
+            return
+        }
+
+        // Wrap all current children (including text nodes) with <font face="...">
+        if (el.childNodeSize() == 0) {
+            // empty element with only own text already moved? skip
+            return
+        }
+        val font = Element(Tag.valueOf("font"), el.baseUri()).attr("face", family)
+        while (el.childNodeSize() > 0) {
+            font.appendChild(el.childNode(0))
+        }
+        // if element had no children but has text, TextNode path above covers it
+        if (font.childNodeSize() == 0 && el.ownText().isNotEmpty()) {
+            font.appendChild(TextNode(el.ownText()))
+            el.text("")
+        }
+        el.appendChild(font)
+    }
+
+    private fun extractFontFamily(style: String): String? {
+        if (style.isBlank()) return null
+        val match = fontFamilyRegex.find(style) ?: return null
+        return match.groupValues[1]
+            .split(',')
+            .firstOrNull()
+            ?.trim()
+            ?.trim('"', '\'')
+            ?.takeIf { it.isNotBlank() }
+    }
+
+    private fun normalizeRef(family: String): String {
+        val raw = family.trim()
+        if (raw.isEmpty()) return ""
+        val lower = raw.lowercase()
+        if (lower == "reader" || lower == "reader:body" || lower == "reader:title") return lower
+        if (lower == "system" || lower.startsWith("system:")) return lower
+        if (lower in setOf(
+                "serif", "sans-serif", "monospace", "cursive", "fantasy",
+                "system-ui", "ui-sans-serif", "ui-serif", "ui-monospace",
+                "inherit", "initial", "unset", "default"
+            )
+        ) {
+            return ""
+        }
+        return AppFont.canonicalize(raw).ifEmpty { raw }
+    }
+}

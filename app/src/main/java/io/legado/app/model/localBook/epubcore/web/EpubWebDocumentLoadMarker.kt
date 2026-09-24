@@ -1,1 +1,58 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS53ZWIKCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5FcHViUmVnZXgKCi8qKgogKiBJZGVudGlmaWVzIHRoZSBkb2N1bWVudCBiZWxvbmdpbmcgdG8gYSBwYXJ0aWN1bGFyIFdlYlZpZXcgbG9hZCBnZW5lcmF0aW9uLgogKgogKiBgb25QYWdlRmluaXNoZWRgIGlzIG5vdCByZWxpYWJsZSBmb3IgaGlkZGVuIFdlYlZpZXdzIG9uIGV2ZXJ5IENocm9taXVtIGJ1aWxkLAogKiBhbmQgaXRzIGNhbGxiYWNrIFVSTCBjYW4gYmUgbm9ybWFsaXplZCBkaWZmZXJlbnRseSBmcm9tIGxvYWREYXRhV2l0aEJhc2VVUkwuCiAqIFRoZSBtYXJrZXIgbGV0cyBjYWxsZXJzIHZlcmlmeSB0aGUgbGl2ZSBET00gYmVmb3JlIHByb2NlZWRpbmcgd2l0aG91dCB0cmVhdGluZwogKiBhbiBvbGQgZG9jdW1lbnQgY2FsbGJhY2sgYXMgdGhlIG5ld2x5IHJlcXVlc3RlZCBjaGFwdGVyLgogKi8KaW50ZXJuYWwgb2JqZWN0IEVwdWJXZWJEb2N1bWVudExvYWRNYXJrZXIgewoKICAgIGZ1biBpbmplY3QoaHRtbDogU3RyaW5nLCB0b2tlbjogTG9uZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIG1hcmtlciA9IHRhZyh0b2tlbikKICAgICAgICB2YWwgaGVhZENsb3NlID0gSGVhZENsb3NlLmZpbmQoaHRtbCkKICAgICAgICBpZiAoaGVhZENsb3NlICE9IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuIGh0bWwuc3Vic3RyaW5nKDAsIGhlYWRDbG9zZS5yYW5nZS5maXJzdCkgKyBtYXJrZXIgKyBodG1sLnN1YnN0cmluZyhoZWFkQ2xvc2UucmFuZ2UuZmlyc3QpCiAgICAgICAgfQogICAgICAgIHZhbCBoZWFkU2VsZkNsb3NpbmcgPSBIZWFkU2VsZkNsb3NpbmcuZmluZChodG1sKQogICAgICAgIGlmIChoZWFkU2VsZkNsb3NpbmcgIT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gaHRtbC5yZXBsYWNlUmFuZ2UoaGVhZFNlbGZDbG9zaW5nLnJhbmdlLCAiPGhlYWQ+JG1hcmtlcjwvaGVhZD4iKQogICAgICAgIH0KICAgICAgICB2YWwgaGVhZE9wZW4gPSBIZWFkT3Blbi5maW5kKGh0bWwpCiAgICAgICAgaWYgKGhlYWRPcGVuICE9IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuIGh0bWwucmVwbGFjZVJhbmdlKGhlYWRPcGVuLnJhbmdlLCBoZWFkT3Blbi52YWx1ZSArIG1hcmtlcikKICAgICAgICB9CiAgICAgICAgdmFsIGh0bWxPcGVuID0gSHRtbE9wZW4uZmluZChodG1sKQogICAgICAgIGlmIChodG1sT3BlbiAhPSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBodG1sLnJlcGxhY2VSYW5nZShodG1sT3Blbi5yYW5nZSwgaHRtbE9wZW4udmFsdWUgKyAiPGhlYWQ+JG1hcmtlcjwvaGVhZD4iKQogICAgICAgIH0KICAgICAgICByZXR1cm4gIjwhZG9jdHlwZSBodG1sPjxodG1sPjxoZWFkPiRtYXJrZXI8L2hlYWQ+PGJvZHk+JGh0bWw8L2JvZHk+PC9odG1sPiIKICAgIH0KCiAgICBmdW4gdGFnKHRva2VuOiBMb25nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gIjxtZXRhIGlkPVwiJE1hcmtlcklkXCIgZGF0YS10b2tlbj1cIiR0b2tlblwiPiIKICAgIH0KCiAgICBmdW4gcmVhZHlTY3JpcHQodG9rZW46IExvbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiAiKGZ1bmN0aW9uKCl7dmFyIG1hcmtlcj1kb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnJE1hcmtlcklkJyk7IiArCiAgICAgICAgICAgICJyZXR1cm4gISEobWFya2VyJiZtYXJrZXIuZ2V0QXR0cmlidXRlKCdkYXRhLXRva2VuJyk9PT0nJHRva2VuJyYmIiArCiAgICAgICAgICAgICJkb2N1bWVudC5yZWFkeVN0YXRlIT09J2xvYWRpbmcnKTt9KSgpIgogICAgfQoKICAgIGZ1biBpc1JlYWR5UmVzdWx0KHJhdzogU3RyaW5nPyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiByYXc/LnRyaW0oKSA9PSAidHJ1ZSIKICAgIH0KCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNYXJrZXJJZCA9ICJsZWdhZG8tZXB1Yi1kb2N1bWVudC1sb2FkLW1hcmtlciIKICAgIHByaXZhdGUgdmFsIEhlYWRDbG9zZSA9IEVwdWJSZWdleC5jb21waWxlKCI8L2hlYWRcXHMqPiIsIFJlZ2V4T3B0aW9uLklHTk9SRV9DQVNFKQogICAgcHJpdmF0ZSB2YWwgSGVhZFNlbGZDbG9zaW5nID0gRXB1YlJlZ2V4LmNvbXBpbGUoCiAgICAgICAgIjxoZWFkXFxiW14+XSo/L1xccyo+IiwKICAgICAgICBSZWdleE9wdGlvbi5JR05PUkVfQ0FTRQogICAgKQogICAgcHJpdmF0ZSB2YWwgSGVhZE9wZW4gPSBFcHViUmVnZXguY29tcGlsZSgiPGhlYWRcXGJbXj5dKj4iLCBSZWdleE9wdGlvbi5JR05PUkVfQ0FTRSkKICAgIHByaXZhdGUgdmFsIEh0bWxPcGVuID0gRXB1YlJlZ2V4LmNvbXBpbGUoIjxodG1sXFxiW14+XSo+IiwgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UpCn0K
+package io.legado.app.model.localBook.epubcore.web
+
+import io.legado.app.model.localBook.epubcore.EpubRegex
+
+/**
+ * Identifies the document belonging to a particular WebView load generation.
+ *
+ * `onPageFinished` is not reliable for hidden WebViews on every Chromium build,
+ * and its callback URL can be normalized differently from loadDataWithBaseURL.
+ * The marker lets callers verify the live DOM before proceeding without treating
+ * an old document callback as the newly requested chapter.
+ */
+internal object EpubWebDocumentLoadMarker {
+
+    fun inject(html: String, token: Long): String {
+        val marker = tag(token)
+        val headClose = HeadClose.find(html)
+        if (headClose != null) {
+            return html.substring(0, headClose.range.first) + marker + html.substring(headClose.range.first)
+        }
+        val headSelfClosing = HeadSelfClosing.find(html)
+        if (headSelfClosing != null) {
+            return html.replaceRange(headSelfClosing.range, "<head>$marker</head>")
+        }
+        val headOpen = HeadOpen.find(html)
+        if (headOpen != null) {
+            return html.replaceRange(headOpen.range, headOpen.value + marker)
+        }
+        val htmlOpen = HtmlOpen.find(html)
+        if (htmlOpen != null) {
+            return html.replaceRange(htmlOpen.range, htmlOpen.value + "<head>$marker</head>")
+        }
+        return "<!doctype html><html><head>$marker</head><body>$html</body></html>"
+    }
+
+    fun tag(token: Long): String {
+        return "<meta id=\"$MarkerId\" data-token=\"$token\">"
+    }
+
+    fun readyScript(token: Long): String {
+        return "(function(){var marker=document.getElementById('$MarkerId');" +
+            "return !!(marker&&marker.getAttribute('data-token')==='$token'&&" +
+            "document.readyState!=='loading');})()"
+    }
+
+    fun isReadyResult(raw: String?): Boolean {
+        return raw?.trim() == "true"
+    }
+
+    private const val MarkerId = "legado-epub-document-load-marker"
+    private val HeadClose = EpubRegex.compile("</head\\s*>", RegexOption.IGNORE_CASE)
+    private val HeadSelfClosing = EpubRegex.compile(
+        "<head\\b[^>]*?/\\s*>",
+        RegexOption.IGNORE_CASE
+    )
+    private val HeadOpen = EpubRegex.compile("<head\\b[^>]*>", RegexOption.IGNORE_CASE)
+    private val HtmlOpen = EpubRegex.compile("<html\\b[^>]*>", RegexOption.IGNORE_CASE)
+}

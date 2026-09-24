@@ -1,1 +1,60 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKCkBFbnRpdHkoCiAgICB0YWJsZU5hbWUgPSAiYWlfYWdlbnRfam9icyIsCiAgICBpbmRpY2VzID0gWwogICAgICAgIEluZGV4KHZhbHVlID0gWyJzZXNzaW9uSWQiLCAiY3JlYXRlZEF0Il0pLAogICAgICAgIEluZGV4KHZhbHVlID0gWyJzdGF0dXMiLCAidXBkYXRlZEF0Il0pLAogICAgICAgIEluZGV4KHZhbHVlID0gWyJ0eXBlIiwgInVwZGF0ZWRBdCJdKQogICAgXQopCmRhdGEgY2xhc3MgQWlBZ2VudEpvYigKICAgIEBQcmltYXJ5S2V5CiAgICB2YWwgam9iSWQ6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgc2Vzc2lvbklkOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIHR5cGU6IFN0cmluZyA9IFRZUEVfQ0hBVCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIHN0YXR1czogU3RyaW5nID0gU1RBVFVTX1BFTkRJTkcsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBpbnB1dEpzb246IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgY2hlY2twb2ludEpzb246IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgb3V0cHV0SnNvbjogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBlcnJvcjogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgcmV0cnlDb3VudDogSW50ID0gMCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIyIikKICAgIHZhbCBtYXhSZXRyeTogSW50ID0gMiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhbCBuZXh0UnVuQXQ6IExvbmcgPSAwTCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhbCBsZWFzZVVudGlsOiBMb25nID0gMEwsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgY3JlYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCksCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgdXBkYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgVFlQRV9DSEFUID0gImNoYXQiCiAgICAgICAgY29uc3QgdmFsIFRZUEVfUkVBRF9BSSA9ICJyZWFkX2FpIgogICAgICAgIGNvbnN0IHZhbCBUWVBFX1JPTEVfQVNTSUdOID0gInJvbGVfYXNzaWduIgogICAgICAgIGNvbnN0IHZhbCBUWVBFX0FVRElPX0FTU0lHTiA9ICJhdWRpb19hc3NpZ24iCgogICAgICAgIGNvbnN0IHZhbCBTVEFUVVNfUEVORElORyA9ICJwZW5kaW5nIgogICAgICAgIGNvbnN0IHZhbCBTVEFUVVNfUlVOTklORyA9ICJydW5uaW5nIgogICAgICAgIGNvbnN0IHZhbCBTVEFUVVNfV0FJVElOR19SRVNVTUUgPSAid2FpdGluZ19yZXN1bWUiCiAgICAgICAgY29uc3QgdmFsIFNUQVRVU19ET05FID0gImRvbmUiCiAgICAgICAgY29uc3QgdmFsIFNUQVRVU19GQUlMRUQgPSAiZmFpbGVkIgogICAgICAgIGNvbnN0IHZhbCBTVEFUVVNfQ0FOQ0VMTEVEID0gImNhbmNlbGxlZCIKICAgICAgICBjb25zdCB2YWwgU1RBVFVTX0lOVEVSUlVQVEVEID0gImludGVycnVwdGVkIgogICAgfQp9Cg==
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(
+    tableName = "ai_agent_jobs",
+    indices = [
+        Index(value = ["sessionId", "createdAt"]),
+        Index(value = ["status", "updatedAt"]),
+        Index(value = ["type", "updatedAt"])
+    ]
+)
+data class AiAgentJob(
+    @PrimaryKey
+    val jobId: String = "",
+    @ColumnInfo(defaultValue = "")
+    val sessionId: String = "",
+    @ColumnInfo(defaultValue = "")
+    val type: String = TYPE_CHAT,
+    @ColumnInfo(defaultValue = "")
+    val status: String = STATUS_PENDING,
+    @ColumnInfo(defaultValue = "")
+    val inputJson: String = "",
+    @ColumnInfo(defaultValue = "")
+    val checkpointJson: String = "",
+    @ColumnInfo(defaultValue = "")
+    val outputJson: String = "",
+    @ColumnInfo(defaultValue = "")
+    val error: String = "",
+    @ColumnInfo(defaultValue = "0")
+    val retryCount: Int = 0,
+    @ColumnInfo(defaultValue = "2")
+    val maxRetry: Int = 2,
+    @ColumnInfo(defaultValue = "0")
+    val nextRunAt: Long = 0L,
+    @ColumnInfo(defaultValue = "0")
+    val leaseUntil: Long = 0L,
+    @ColumnInfo(defaultValue = "0")
+    val createdAt: Long = System.currentTimeMillis(),
+    @ColumnInfo(defaultValue = "0")
+    val updatedAt: Long = System.currentTimeMillis()
+) {
+    companion object {
+        const val TYPE_CHAT = "chat"
+        const val TYPE_READ_AI = "read_ai"
+        const val TYPE_ROLE_ASSIGN = "role_assign"
+        const val TYPE_AUDIO_ASSIGN = "audio_assign"
+
+        const val STATUS_PENDING = "pending"
+        const val STATUS_RUNNING = "running"
+        const val STATUS_WAITING_RESUME = "waiting_resume"
+        const val STATUS_DONE = "done"
+        const val STATUS_FAILED = "failed"
+        const val STATUS_CANCELLED = "cancelled"
+        const val STATUS_INTERRUPTED = "interrupted"
+    }
+}

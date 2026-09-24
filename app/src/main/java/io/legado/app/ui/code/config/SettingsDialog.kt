@@ -1,1 +1,112 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvZGUuY29uZmlnCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5EaWFsb2dJbnRlcmZhY2UKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgaW8uZ2l0aHViLnJvc2Vtb2Uuc29yYS53aWRnZXQuQ29kZUVkaXRvci5GTEFHX0RSQVdfTElORV9TRVBBUkFUT1IKaW1wb3J0IGlvLmdpdGh1Yi5yb3NlbW9lLnNvcmEud2lkZ2V0LkNvZGVFZGl0b3IuRkxBR19EUkFXX1dISVRFU1BBQ0VfRk9SX0VNUFRZX0xJTkUKaW1wb3J0IGlvLmdpdGh1Yi5yb3NlbW9lLnNvcmEud2lkZ2V0LkNvZGVFZGl0b3IuRkxBR19EUkFXX1dISVRFU1BBQ0VfSU5ORVIKaW1wb3J0IGlvLmdpdGh1Yi5yb3NlbW9lLnNvcmEud2lkZ2V0LkNvZGVFZGl0b3IuRkxBR19EUkFXX1dISVRFU1BBQ0VfSU5fU0VMRUNUSU9OCmltcG9ydCBpby5naXRodWIucm9zZW1vZS5zb3JhLndpZGdldC5Db2RlRWRpdG9yLkZMQUdfRFJBV19XSElURVNQQUNFX0xFQURJTkcKaW1wb3J0IGlvLmdpdGh1Yi5yb3NlbW9lLnNvcmEud2lkZ2V0LkNvZGVFZGl0b3IuRkxBR19EUkFXX1dISVRFU1BBQ0VfVFJBSUxJTkcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuRGlhbG9nRWRpdFNldHRpbmdzQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0Lm51bWJlci5OdW1iZXJQaWNrZXJEaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHV0UHJlZkJvb2xlYW4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHV0UHJlZkludAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCgpjbGFzcyBTZXR0aW5nc0RpYWxvZyhwcml2YXRlIHZhbCBjb250ZXh0OiBDb250ZXh0LCBwcml2YXRlIHZhbCBjYWxsQmFjazogQ2FsbEJhY2spIDoKICAgIEJhc2VEaWFsb2dGcmFnbWVudChSLmxheW91dC5kaWFsb2dfZWRpdF9zZXR0aW5ncykgewogICAgcHJpdmF0ZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhEaWFsb2dFZGl0U2V0dGluZ3NCaW5kaW5nOjpiaW5kKQogICAgcHJpdmF0ZSB2YWwgZWRpdE5vblByaW50YWJsZSA9IEFwcENvbmZpZy5lZGl0Tm9uUHJpbnRhYmxlCgogICAgb3ZlcnJpZGUgZnVuIG9uRnJhZ21lbnRDcmVhdGVkKHZpZXc6IFZpZXcsIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIGluaXREYXRhKCkKICAgICAgICBpbml0VmlldygpCiAgICB9CgoKICAgIEBTdXBwcmVzc0xpbnQoIlNldFRleHRJMThuIikKICAgIHByaXZhdGUgZnVuIGluaXREYXRhKCkgewogICAgICAgIGJpbmRpbmcucnVuIHsKICAgICAgICAgICAgdHZGb250U2l6ZS50ZXh0ID0gQXBwQ29uZmlnLmVkaXRGb250U2NhbGUudG9Gb250U2l6ZVN0cigpCiAgICAgICAgICAgIGNiQXV0b0NvbXBsZXRlLmlzQ2hlY2tlZCA9IEFwcENvbmZpZy5lZGl0QXV0b0NvbXBsZXRlCiAgICAgICAgICAgIEZMQUdEUkFXV0hJVEVTUEFDRUxFQURJTkcuaXNDaGVja2VkID0gZWRpdE5vblByaW50YWJsZSBhbmQgRkxBR19EUkFXX1dISVRFU1BBQ0VfTEVBRElORyAhPSAwCiAgICAgICAgICAgIEZMQUdEUkFXV0hJVEVTUEFDRUlOTkVSLmlzQ2hlY2tlZCA9IGVkaXROb25QcmludGFibGUgYW5kIEZMQUdfRFJBV19XSElURVNQQUNFX0lOTkVSICE9IDAKICAgICAgICAgICAgRkxBR0RSQVdXSElURVNQQUNFVFJBSUxJTkcuaXNDaGVja2VkID0gZWRpdE5vblByaW50YWJsZSBhbmQgRkxBR19EUkFXX1dISVRFU1BBQ0VfVFJBSUxJTkcgIT0gMAogICAgICAgICAgICBGTEFHRFJBV1dISVRFU1BBQ0VGT1JFTVBUWUxJTkUuaXNDaGVja2VkID0gZWRpdE5vblByaW50YWJsZSBhbmQgRkxBR19EUkFXX1dISVRFU1BBQ0VfRk9SX0VNUFRZX0xJTkUgIT0gMAogICAgICAgICAgICBGTEFHRFJBV0xJTkVTRVBBUkFUT1IuaXNDaGVja2VkID0gZWRpdE5vblByaW50YWJsZSBhbmQgRkxBR19EUkFXX0xJTkVfU0VQQVJBVE9SICE9IDAKICAgICAgICAgICAgRkxBR0RSQVdXSElURVNQQUNFSU5TRUxFQ1RJT04uaXNDaGVja2VkID0gZWRpdE5vblByaW50YWJsZSBhbmQgRkxBR19EUkFXX1dISVRFU1BBQ0VfSU5fU0VMRUNUSU9OICE9IDAKICAgICAgICB9CiAgICB9CgogICAgQFN1cHByZXNzTGludCgiU2V0VGV4dEkxOG4iKQogICAgcHJpdmF0ZSBmdW4gaW5pdFZpZXcoKSB7CiAgICAgICAgYmluZGluZy5ydW4gewogICAgICAgICAgICB0dkZvbnRTaXplLnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgICAgICBOdW1iZXJQaWNrZXJEaWFsb2cocmVxdWlyZUNvbnRleHQoKSkKICAgICAgICAgICAgICAgICAgICAuc2V0VGl0bGUoZ2V0U3RyaW5nKFIuc3RyaW5nLmZvbnRfc2NhbGUpKQogICAgICAgICAgICAgICAgICAgIC5zZXRNYXhWYWx1ZSgzNikKICAgICAgICAgICAgICAgICAgICAuc2V0TWluVmFsdWUoOSkKICAgICAgICAgICAgICAgICAgICAuc2V0VmFsdWUoQXBwQ29uZmlnLmVkaXRGb250U2NhbGUpCiAgICAgICAgICAgICAgICAgICAgLnNldEN1c3RvbUJ1dHRvbigoUi5zdHJpbmcuYnRuX2RlZmF1bHRfcykpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcHV0UHJlZkludChQcmVmZXJLZXkuZWRpdEZvbnRTY2FsZSwgMTYpCiAgICAgICAgICAgICAgICAgICAgICAgIGNhbGxCYWNrLnVwRWRpdChmb250U2l6ZSA9IDE2KQogICAgICAgICAgICAgICAgICAgICAgICB0dkZvbnRTaXplLnRleHQgPSAxNi50b0ZvbnRTaXplU3RyKCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLnNob3cgewogICAgICAgICAgICAgICAgICAgICAgICBwdXRQcmVmSW50KFByZWZlcktleS5lZGl0Rm9udFNjYWxlLCBpdCkKICAgICAgICAgICAgICAgICAgICAgICAgY2FsbEJhY2sudXBFZGl0KGZvbnRTaXplID0gaXQpCiAgICAgICAgICAgICAgICAgICAgICAgIHR2Rm9udFNpemUudGV4dCA9IGl0LnRvRm9udFNpemVTdHIoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBjYkF1dG9Db21wbGV0ZS5zZXRPbkNoZWNrZWRDaGFuZ2VMaXN0ZW5lciB7IF8sIGlzQ2hlY2tlZCAtPgogICAgICAgICAgICAgICAgcHV0UHJlZkJvb2xlYW4oUHJlZmVyS2V5LmVkaXRBdXRvQ29tcGxldGUsIGlzQ2hlY2tlZCkKICAgICAgICAgICAgICAgIGNhbGxCYWNrLnVwRWRpdChhdXRvQ29tcGxldGUgPSBpc0NoZWNrZWQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRGlzbWlzcyhkaWFsb2c6IERpYWxvZ0ludGVyZmFjZSkgewogICAgICAgIHN1cGVyLm9uRGlzbWlzcyhkaWFsb2cpCiAgICAgICAgYmluZGluZy5ydW4gewogICAgICAgICAgICB2YXIgZWRpdE5vblByaW50YWJsZSA9IDAKICAgICAgICAgICAgaWYgKEZMQUdEUkFXV0hJVEVTUEFDRUxFQURJTkcuaXNDaGVja2VkKSB7CiAgICAgICAgICAgICAgICBlZGl0Tm9uUHJpbnRhYmxlID0gZWRpdE5vblByaW50YWJsZSBvciBGTEFHX0RSQVdfV0hJVEVTUEFDRV9MRUFESU5HCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKEZMQUdEUkFXV0hJVEVTUEFDRUlOTkVSLmlzQ2hlY2tlZCkgewogICAgICAgICAgICAgICAgZWRpdE5vblByaW50YWJsZSA9IGVkaXROb25QcmludGFibGUgb3IgRkxBR19EUkFXX1dISVRFU1BBQ0VfSU5ORVIKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoRkxBR0RSQVdXSElURVNQQUNFVFJBSUxJTkcuaXNDaGVja2VkKSB7CiAgICAgICAgICAgICAgICBlZGl0Tm9uUHJpbnRhYmxlID0gZWRpdE5vblByaW50YWJsZSBvciBGTEFHX0RSQVdfV0hJVEVTUEFDRV9UUkFJTElORwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChGTEFHRFJBV1dISVRFU1BBQ0VGT1JFTVBUWUxJTkUuaXNDaGVja2VkKSB7CiAgICAgICAgICAgICAgICBlZGl0Tm9uUHJpbnRhYmxlID0gZWRpdE5vblByaW50YWJsZSBvciBGTEFHX0RSQVdfV0hJVEVTUEFDRV9GT1JfRU1QVFlfTElORQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChGTEFHRFJBV0xJTkVTRVBBUkFUT1IuaXNDaGVja2VkKSB7CiAgICAgICAgICAgICAgICBlZGl0Tm9uUHJpbnRhYmxlID0gZWRpdE5vblByaW50YWJsZSBvciBGTEFHX0RSQVdfTElORV9TRVBBUkFUT1IKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoRkxBR0RSQVdXSElURVNQQUNFSU5TRUxFQ1RJT04uaXNDaGVja2VkKSB7CiAgICAgICAgICAgICAgICBlZGl0Tm9uUHJpbnRhYmxlID0gZWRpdE5vblByaW50YWJsZSBvciBGTEFHX0RSQVdfV0hJVEVTUEFDRV9JTl9TRUxFQ1RJT04KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoZWRpdE5vblByaW50YWJsZSAhPSB0aGlzQFNldHRpbmdzRGlhbG9nLmVkaXROb25QcmludGFibGUpIHsKICAgICAgICAgICAgICAgIHB1dFByZWZJbnQoUHJlZmVyS2V5LmVkaXROb25QcmludGFibGUsIGVkaXROb25QcmludGFibGUpCiAgICAgICAgICAgICAgICBjYWxsQmFjay51cEVkaXQoZWRpdE5vblByaW50YWJsZSA9IGVkaXROb25QcmludGFibGUpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gSW50LnRvRm9udFNpemVTdHIoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuZm9udF9zaXplLCB0aGlzKQogICAgfQogICAgaW50ZXJmYWNlIENhbGxCYWNrIHsKICAgICAgICBmdW4gdXBFZGl0KGZvbnRTaXplOiBJbnQ/ID0gbnVsbCwgYXV0b0NvbXBsZXRlOiBCb29sZWFuPyA9IG51bGwsIGF1dG9XYXJwOiBCb29sZWFuPyA9IG51bGwsIGVkaXROb25QcmludGFibGU6IEludD8gPSBudWxsKQogICAgfQoKfQ==
+package io.legado.app.ui.code.config
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.content.DialogInterface
+import android.os.Bundle
+import android.view.View
+import io.github.rosemoe.sora.widget.CodeEditor.FLAG_DRAW_LINE_SEPARATOR
+import io.github.rosemoe.sora.widget.CodeEditor.FLAG_DRAW_WHITESPACE_FOR_EMPTY_LINE
+import io.github.rosemoe.sora.widget.CodeEditor.FLAG_DRAW_WHITESPACE_INNER
+import io.github.rosemoe.sora.widget.CodeEditor.FLAG_DRAW_WHITESPACE_IN_SELECTION
+import io.github.rosemoe.sora.widget.CodeEditor.FLAG_DRAW_WHITESPACE_LEADING
+import io.github.rosemoe.sora.widget.CodeEditor.FLAG_DRAW_WHITESPACE_TRAILING
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.constant.PreferKey
+import io.legado.app.databinding.DialogEditSettingsBinding
+import io.legado.app.help.config.AppConfig
+import io.legado.app.ui.widget.number.NumberPickerDialog
+import io.legado.app.utils.putPrefBoolean
+import io.legado.app.utils.putPrefInt
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+class SettingsDialog(private val context: Context, private val callBack: CallBack) :
+    BaseDialogFragment(R.layout.dialog_edit_settings) {
+    private val binding by viewBinding(DialogEditSettingsBinding::bind)
+    private val editNonPrintable = AppConfig.editNonPrintable
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        initData()
+        initView()
+    }
+
+
+    @SuppressLint("SetTextI18n")
+    private fun initData() {
+        binding.run {
+            tvFontSize.text = AppConfig.editFontScale.toFontSizeStr()
+            cbAutoComplete.isChecked = AppConfig.editAutoComplete
+            FLAGDRAWWHITESPACELEADING.isChecked = editNonPrintable and FLAG_DRAW_WHITESPACE_LEADING != 0
+            FLAGDRAWWHITESPACEINNER.isChecked = editNonPrintable and FLAG_DRAW_WHITESPACE_INNER != 0
+            FLAGDRAWWHITESPACETRAILING.isChecked = editNonPrintable and FLAG_DRAW_WHITESPACE_TRAILING != 0
+            FLAGDRAWWHITESPACEFOREMPTYLINE.isChecked = editNonPrintable and FLAG_DRAW_WHITESPACE_FOR_EMPTY_LINE != 0
+            FLAGDRAWLINESEPARATOR.isChecked = editNonPrintable and FLAG_DRAW_LINE_SEPARATOR != 0
+            FLAGDRAWWHITESPACEINSELECTION.isChecked = editNonPrintable and FLAG_DRAW_WHITESPACE_IN_SELECTION != 0
+        }
+    }
+
+    @SuppressLint("SetTextI18n")
+    private fun initView() {
+        binding.run {
+            tvFontSize.setOnClickListener {
+                NumberPickerDialog(requireContext())
+                    .setTitle(getString(R.string.font_scale))
+                    .setMaxValue(36)
+                    .setMinValue(9)
+                    .setValue(AppConfig.editFontScale)
+                    .setCustomButton((R.string.btn_default_s)) {
+                        putPrefInt(PreferKey.editFontScale, 16)
+                        callBack.upEdit(fontSize = 16)
+                        tvFontSize.text = 16.toFontSizeStr()
+                    }
+                    .show {
+                        putPrefInt(PreferKey.editFontScale, it)
+                        callBack.upEdit(fontSize = it)
+                        tvFontSize.text = it.toFontSizeStr()
+                    }
+            }
+            cbAutoComplete.setOnCheckedChangeListener { _, isChecked ->
+                putPrefBoolean(PreferKey.editAutoComplete, isChecked)
+                callBack.upEdit(autoComplete = isChecked)
+            }
+        }
+    }
+
+    override fun onDismiss(dialog: DialogInterface) {
+        super.onDismiss(dialog)
+        binding.run {
+            var editNonPrintable = 0
+            if (FLAGDRAWWHITESPACELEADING.isChecked) {
+                editNonPrintable = editNonPrintable or FLAG_DRAW_WHITESPACE_LEADING
+            }
+            if (FLAGDRAWWHITESPACEINNER.isChecked) {
+                editNonPrintable = editNonPrintable or FLAG_DRAW_WHITESPACE_INNER
+            }
+            if (FLAGDRAWWHITESPACETRAILING.isChecked) {
+                editNonPrintable = editNonPrintable or FLAG_DRAW_WHITESPACE_TRAILING
+            }
+            if (FLAGDRAWWHITESPACEFOREMPTYLINE.isChecked) {
+                editNonPrintable = editNonPrintable or FLAG_DRAW_WHITESPACE_FOR_EMPTY_LINE
+            }
+            if (FLAGDRAWLINESEPARATOR.isChecked) {
+                editNonPrintable = editNonPrintable or FLAG_DRAW_LINE_SEPARATOR
+            }
+            if (FLAGDRAWWHITESPACEINSELECTION.isChecked) {
+                editNonPrintable = editNonPrintable or FLAG_DRAW_WHITESPACE_IN_SELECTION
+            }
+            if (editNonPrintable != this@SettingsDialog.editNonPrintable) {
+                putPrefInt(PreferKey.editNonPrintable, editNonPrintable)
+                callBack.upEdit(editNonPrintable = editNonPrintable)
+            }
+        }
+    }
+
+    private fun Int.toFontSizeStr(): String {
+        return context.getString(R.string.font_size, this)
+    }
+    interface CallBack {
+        fun upEdit(fontSize: Int? = null, autoComplete: Boolean? = null, autoWarp: Boolean? = null, editNonPrintable: Int? = null)
+    }
+
+}

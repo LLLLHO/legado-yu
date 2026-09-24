@@ -1,1 +1,188 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5FdmVudEJ1cwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLkNvbXBvc2VTZXR0aW5nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ0FjdGlvblNwZWMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ0Nob2ljZU9wdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuY29tcG9zZS5TZXR0aW5nQ2hvaWNlU3BlYwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuY29tcG9zZS5TZXR0aW5nUGFnZVNwZWMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ1NlY3Rpb25TcGVjCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnNob3dDb21wb3NlQ2hvaWNlTGlzdERpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wb3N0RXZlbnQKCmNsYXNzIERpc2NvdmVyeVN1YnNjcmlwdGlvbkNvbmZpZ0ZyYWdtZW50IDogQ29tcG9zZVNldHRpbmdGcmFnbWVudCgpIHsKCiAgICBvdmVycmlkZSB2YWwgdGl0bGVSZXM6IEludCA9IFIuc3RyaW5nLmRpc2NvdmVyeV9zdWJzY3JpcHRpb25fc2V0dGluZ3NfdGl0bGUKCiAgICBvdmVycmlkZSBmdW4gYnVpbGRQYWdlU3BlYygpOiBTZXR0aW5nUGFnZVNwZWMgewogICAgICAgIHZhbCBkaXNjb3ZlcnlNb2RlID0gQXBwQ29uZmlnLmRpc2NvdmVyeVBhZ2VNb2RlCiAgICAgICAgdmFsIHVzZU1vZGVyblJzcyA9IGJvb2xlYW5TZXR0aW5nKFByZWZlcktleS5tb2Rlcm5Sc3NQYWdlLCB0cnVlKQogICAgICAgIHJldHVybiBTZXR0aW5nUGFnZVNwZWMoCiAgICAgICAgICAgIHRpdGxlUmVzID0gdGl0bGVSZXMsCiAgICAgICAgICAgIHNlY3Rpb25zID0gbGlzdE9mKAogICAgICAgICAgICAgICAgU2V0dGluZ1NlY3Rpb25TcGVjKAogICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmRpc2NvdmVyeV9zZXR0aW5nc190aXRsZSksCiAgICAgICAgICAgICAgICAgICAgaXRlbXMgPSBsaXN0T2YoCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdDaG9pY2VTcGVjKAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gS0VZX0RJU0NPVkVSWV9NT0RFLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcubW9kZXJuX2Rpc2NvdmVyeV9wYWdlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9wdGlvbnMgPSBwYWdlTW9kZU9wdGlvbnMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZW50cmllc1JlcyA9IFIuYXJyYXkuZGlzY292ZXJ5X3BhZ2VfbW9kZV9lbnRyaWVzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlc1JlcyA9IFIuYXJyYXkuZGlzY292ZXJ5X3BhZ2VfbW9kZV92YWx1ZXMKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZFZhbHVlID0gZGlzY292ZXJ5TW9kZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1bW1hcnkgPSBwYWdlTW9kZUxhYmVsKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVudHJpZXNSZXMgPSBSLmFycmF5LmRpc2NvdmVyeV9wYWdlX21vZGVfZW50cmllcywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZXNSZXMgPSBSLmFycmF5LmRpc2NvdmVyeV9wYWdlX21vZGVfdmFsdWVzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkVmFsdWUgPSBkaXNjb3ZlcnlNb2RlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25TZWxlY3RlZCA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBBcHBDb25maWcuZGlzY292ZXJ5UGFnZU1vZGUgPSBpdAogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlYXJjaEtleXMgPSBsaXN0T2YoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUHJlZmVyS2V5LmRpc2NvdmVyeVBhZ2VNb2RlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFByZWZlcktleS5tb2Rlcm5EaXNjb3ZlcnlQYWdlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEtFWV9TRUFSQ0hfSlVNUF9ESVNDT1ZFUllfTU9ERQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICBTZXR0aW5nQWN0aW9uU3BlYygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS5kaXNjb3ZlcnlQYWdlTGF5b3V0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZGlzY292ZXJ5X3BhZ2VfbGF5b3V0KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1bW1hcnkgPSBkaXNjb3ZlcnlMYXlvdXRTdW1tYXJ5KCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2aXNpYmxlID0gZGlzY292ZXJ5TW9kZSA9PSBBcHBDb25maWcuRElTQ09WRVJZX1BBR0VfTU9ERV9NT0RFUk4sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gOjpzaG93RGlzY292ZXJ5TGF5b3V0RGlhbG9nCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgU2V0dGluZ1NlY3Rpb25TcGVjKAogICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLnN1YnNjcmlwdGlvbl9zZXR0aW5nc190aXRsZSksCiAgICAgICAgICAgICAgICAgICAgaXRlbXMgPSBsaXN0T2YoCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdDaG9pY2VTcGVjKAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gS0VZX1JTU19NT0RFLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcubW9kZXJuX3Jzc19wYWdlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9wdGlvbnMgPSBwYWdlTW9kZU9wdGlvbnMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZW50cmllc1JlcyA9IFIuYXJyYXkucnNzX3BhZ2VfbW9kZV9lbnRyaWVzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlc1JlcyA9IFIuYXJyYXkucGFnZV9tb2RlX3ZhbHVlcwogICAgICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkVmFsdWUgPSBpZiAodXNlTW9kZXJuUnNzKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUEFHRV9NT0RFX01PREVSTgogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBQQUdFX01PREVfTEVHQUNZCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IHBhZ2VNb2RlTGFiZWwoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZW50cmllc1JlcyA9IFIuYXJyYXkucnNzX3BhZ2VfbW9kZV9lbnRyaWVzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlc1JlcyA9IFIuYXJyYXkucGFnZV9tb2RlX3ZhbHVlcywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZFZhbHVlID0gaWYgKHVzZU1vZGVyblJzcykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBQQUdFX01PREVfTU9ERVJOCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUEFHRV9NT0RFX0xFR0FDWQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvblNlbGVjdGVkID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZUJvb2xlYW5TZXR0aW5nKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBQcmVmZXJLZXkubW9kZXJuUnNzUGFnZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaXQgPT0gUEFHRV9NT0RFX01PREVSTgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZWFyY2hLZXlzID0gbGlzdE9mKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFByZWZlcktleS5tb2Rlcm5Sc3NQYWdlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEtFWV9TRUFSQ0hfSlVNUF9NT0RFUk5fUlNTX1BBR0UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgS0VZX1NFQVJDSF9KVU1QX1JTU19NT0RFCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG5vcm1hbGl6ZVRhcmdldEtleShyYXdLZXk6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHdoZW4gKHJhd0tleSkgewogICAgICAgICAgICBQcmVmZXJLZXkuZGlzY292ZXJ5UGFnZU1vZGUsCiAgICAgICAgICAgIFByZWZlcktleS5tb2Rlcm5EaXNjb3ZlcnlQYWdlLAogICAgICAgICAgICBLRVlfU0VBUkNIX0pVTVBfRElTQ09WRVJZX01PREUgLT4gS0VZX0RJU0NPVkVSWV9NT0RFCiAgICAgICAgICAgIFByZWZlcktleS5tb2Rlcm5Sc3NQYWdlLAogICAgICAgICAgICBLRVlfU0VBUkNIX0pVTVBfTU9ERVJOX1JTU19QQUdFLAogICAgICAgICAgICBLRVlfU0VBUkNIX0pVTVBfUlNTX01PREUgLT4gS0VZX1JTU19NT0RFCiAgICAgICAgICAgIGVsc2UgLT4gcmF3S2V5CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblNldHRpbmdQcmVmZXJlbmNlQ2hhbmdlZChrZXk6IFN0cmluZykgewogICAgICAgIHdoZW4gKGtleSkgewogICAgICAgICAgICBQcmVmZXJLZXkuZGlzY292ZXJ5UGFnZU1vZGUsCiAgICAgICAgICAgIFByZWZlcktleS5tb2Rlcm5EaXNjb3ZlcnlQYWdlLAogICAgICAgICAgICBQcmVmZXJLZXkubW9kZXJuUnNzUGFnZSwKICAgICAgICAgICAgUHJlZmVyS2V5LmRpc2NvdmVyeVBhZ2VMYXlvdXQgLT4gcG9zdEV2ZW50KEV2ZW50QnVzLk5PVElGWV9NQUlOLCBmYWxzZSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2hvd0Rpc2NvdmVyeUxheW91dERpYWxvZygpIHsKICAgICAgICBzaG93Q29tcG9zZUNob2ljZUxpc3REaWFsb2coCiAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmRpc2NvdmVyeV9wYWdlX2xheW91dCksCiAgICAgICAgICAgIGxhYmVscyA9IERJU0NPVkVSWV9MQVlPVVRfVkFMVUVTLm1hcCg6OmRpc2NvdmVyeUxheW91dExhYmVsKSwKICAgICAgICAgICAgc2VsZWN0ZWRJbmRleCA9IERJU0NPVkVSWV9MQVlPVVRfVkFMVUVTLmluZGV4T2YoQXBwQ29uZmlnLmRpc2NvdmVyeVBhZ2VMYXlvdXQpLAogICAgICAgICAgICBuZWdhdGl2ZVRleHQgPSBnZXRTdHJpbmcoUi5zdHJpbmcuY2FuY2VsKSwKICAgICAgICAgICAgb25TZWxlY3RlZCA9IHsgaW5kZXggLT4KICAgICAgICAgICAgICAgIHZhbCB2YWx1ZSA9IERJU0NPVkVSWV9MQVlPVVRfVkFMVUVTLmdldE9yTnVsbChpbmRleCkgPzogcmV0dXJuQHNob3dDb21wb3NlQ2hvaWNlTGlzdERpYWxvZwogICAgICAgICAgICAgICAgQXBwQ29uZmlnLmRpc2NvdmVyeVBhZ2VMYXlvdXQgPSB2YWx1ZQogICAgICAgICAgICAgICAgcmVmcmVzaFNldHRpbmdzKCkKICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkaXNjb3ZlcnlMYXlvdXRTdW1tYXJ5KCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGdldFN0cmluZygKICAgICAgICAgICAgUi5zdHJpbmcuZGlzY292ZXJ5X3BhZ2VfbGF5b3V0X3N1bW1hcnksCiAgICAgICAgICAgIGRpc2NvdmVyeUxheW91dExhYmVsKEFwcENvbmZpZy5kaXNjb3ZlcnlQYWdlTGF5b3V0KQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkaXNjb3ZlcnlMYXlvdXRMYWJlbCh2YWx1ZTogSW50KTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gd2hlbiAodmFsdWUpIHsKICAgICAgICAgICAgMiAtPiBnZXRTdHJpbmcoUi5zdHJpbmcuZGlzY292ZXJ5X3BhZ2VfbGF5b3V0X3dhdGVyZmFsbCkKICAgICAgICAgICAgMyAtPiBnZXRTdHJpbmcoUi5zdHJpbmcuZGlzY292ZXJ5X3BhZ2VfbGF5b3V0X2dyaWQpCiAgICAgICAgICAgIGVsc2UgLT4gZ2V0U3RyaW5nKFIuc3RyaW5nLmRpc2NvdmVyeV9wYWdlX2xheW91dF9saXN0KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBwYWdlTW9kZU9wdGlvbnMoCiAgICAgICAgZW50cmllc1JlczogSW50LAogICAgICAgIHZhbHVlc1JlczogSW50CiAgICApOiBMaXN0PFNldHRpbmdDaG9pY2VPcHRpb24+IHsKICAgICAgICB2YWwgZW50cmllcyA9IHJlc291cmNlcy5nZXRTdHJpbmdBcnJheShlbnRyaWVzUmVzKQogICAgICAgIHZhbCB2YWx1ZXMgPSByZXNvdXJjZXMuZ2V0U3RyaW5nQXJyYXkodmFsdWVzUmVzKQogICAgICAgIHJldHVybiB2YWx1ZXMubWFwSW5kZXhlZCB7IGluZGV4LCB2YWx1ZSAtPgogICAgICAgICAgICBTZXR0aW5nQ2hvaWNlT3B0aW9uKAogICAgICAgICAgICAgICAgdmFsdWUgPSB2YWx1ZSwKICAgICAgICAgICAgICAgIGxhYmVsID0gZW50cmllcy5nZXRPckVsc2UoaW5kZXgpIHsgdmFsdWUgfQogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhZ2VNb2RlTGFiZWwoCiAgICAgICAgZW50cmllc1JlczogSW50LAogICAgICAgIHZhbHVlc1JlczogSW50LAogICAgICAgIHNlbGVjdGVkVmFsdWU6IFN0cmluZwogICAgKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gcGFnZU1vZGVPcHRpb25zKGVudHJpZXNSZXMsIHZhbHVlc1JlcykKICAgICAgICAgICAgLmZpcnN0T3JOdWxsIHsgaXQudmFsdWUgPT0gc2VsZWN0ZWRWYWx1ZSB9CiAgICAgICAgICAgID8ubGFiZWwKICAgICAgICAgICAgPy50b1N0cmluZygpCiAgICAgICAgICAgIC5vckVtcHR5KCkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBQQUdFX01PREVfTU9ERVJOID0gIm1vZGVybiIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBQQUdFX01PREVfTEVHQUNZID0gImxlZ2FjeSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBLRVlfRElTQ09WRVJZX01PREUgPSAibW9kZXJuRGlzY292ZXJ5TW9kZSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBLRVlfUlNTX01PREUgPSAibW9kZXJuUnNzTW9kZSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBLRVlfU0VBUkNIX0pVTVBfTU9ERVJOX1JTU19QQUdFID0gInNlYXJjaF9qdW1wX21vZGVyblJzc1BhZ2UiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgS0VZX1NFQVJDSF9KVU1QX0RJU0NPVkVSWV9NT0RFID0gInNlYXJjaF9qdW1wX21vZGVybkRpc2NvdmVyeU1vZGUiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgS0VZX1NFQVJDSF9KVU1QX1JTU19NT0RFID0gInNlYXJjaF9qdW1wX21vZGVyblJzc01vZGUiCiAgICAgICAgcHJpdmF0ZSB2YWwgRElTQ09WRVJZX0xBWU9VVF9WQUxVRVMgPSBsaXN0T2YoMSwgMiwgMykKICAgIH0KfQo=
+package io.legado.app.ui.config
+
+import io.legado.app.R
+import io.legado.app.constant.EventBus
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AppConfig
+import io.legado.app.ui.config.compose.ComposeSettingFragment
+import io.legado.app.ui.config.compose.SettingActionSpec
+import io.legado.app.ui.config.compose.SettingChoiceOption
+import io.legado.app.ui.config.compose.SettingChoiceSpec
+import io.legado.app.ui.config.compose.SettingPageSpec
+import io.legado.app.ui.config.compose.SettingSectionSpec
+import io.legado.app.ui.widget.compose.showComposeChoiceListDialog
+import io.legado.app.utils.postEvent
+
+class DiscoverySubscriptionConfigFragment : ComposeSettingFragment() {
+
+    override val titleRes: Int = R.string.discovery_subscription_settings_title
+
+    override fun buildPageSpec(): SettingPageSpec {
+        val discoveryMode = AppConfig.discoveryPageMode
+        val useModernRss = booleanSetting(PreferKey.modernRssPage, true)
+        return SettingPageSpec(
+            titleRes = titleRes,
+            sections = listOf(
+                SettingSectionSpec(
+                    title = getString(R.string.discovery_settings_title),
+                    items = listOf(
+                        SettingChoiceSpec(
+                            key = KEY_DISCOVERY_MODE,
+                            title = getString(R.string.modern_discovery_page),
+                            options = pageModeOptions(
+                                entriesRes = R.array.discovery_page_mode_entries,
+                                valuesRes = R.array.discovery_page_mode_values
+                            ),
+                            selectedValue = discoveryMode,
+                            summary = pageModeLabel(
+                                entriesRes = R.array.discovery_page_mode_entries,
+                                valuesRes = R.array.discovery_page_mode_values,
+                                selectedValue = discoveryMode
+                            ),
+                            onSelected = {
+                                AppConfig.discoveryPageMode = it
+                            },
+                            searchKeys = listOf(
+                                PreferKey.discoveryPageMode,
+                                PreferKey.modernDiscoveryPage,
+                                KEY_SEARCH_JUMP_DISCOVERY_MODE
+                            )
+                        ),
+                        SettingActionSpec(
+                            key = PreferKey.discoveryPageLayout,
+                            title = getString(R.string.discovery_page_layout),
+                            summary = discoveryLayoutSummary(),
+                            visible = discoveryMode == AppConfig.DISCOVERY_PAGE_MODE_MODERN,
+                            onClick = ::showDiscoveryLayoutDialog
+                        )
+                    )
+                ),
+                SettingSectionSpec(
+                    title = getString(R.string.subscription_settings_title),
+                    items = listOf(
+                        SettingChoiceSpec(
+                            key = KEY_RSS_MODE,
+                            title = getString(R.string.modern_rss_page),
+                            options = pageModeOptions(
+                                entriesRes = R.array.rss_page_mode_entries,
+                                valuesRes = R.array.page_mode_values
+                            ),
+                            selectedValue = if (useModernRss) {
+                                PAGE_MODE_MODERN
+                            } else {
+                                PAGE_MODE_LEGACY
+                            },
+                            summary = pageModeLabel(
+                                entriesRes = R.array.rss_page_mode_entries,
+                                valuesRes = R.array.page_mode_values,
+                                selectedValue = if (useModernRss) {
+                                    PAGE_MODE_MODERN
+                                } else {
+                                    PAGE_MODE_LEGACY
+                                }
+                            ),
+                            onSelected = {
+                                updateBooleanSetting(
+                                    PreferKey.modernRssPage,
+                                    it == PAGE_MODE_MODERN
+                                )
+                            },
+                            searchKeys = listOf(
+                                PreferKey.modernRssPage,
+                                KEY_SEARCH_JUMP_MODERN_RSS_PAGE,
+                                KEY_SEARCH_JUMP_RSS_MODE
+                            )
+                        )
+                    )
+                )
+            )
+        )
+    }
+
+    override fun normalizeTargetKey(rawKey: String): String {
+        return when (rawKey) {
+            PreferKey.discoveryPageMode,
+            PreferKey.modernDiscoveryPage,
+            KEY_SEARCH_JUMP_DISCOVERY_MODE -> KEY_DISCOVERY_MODE
+            PreferKey.modernRssPage,
+            KEY_SEARCH_JUMP_MODERN_RSS_PAGE,
+            KEY_SEARCH_JUMP_RSS_MODE -> KEY_RSS_MODE
+            else -> rawKey
+        }
+    }
+
+    override fun onSettingPreferenceChanged(key: String) {
+        when (key) {
+            PreferKey.discoveryPageMode,
+            PreferKey.modernDiscoveryPage,
+            PreferKey.modernRssPage,
+            PreferKey.discoveryPageLayout -> postEvent(EventBus.NOTIFY_MAIN, false)
+        }
+    }
+
+    private fun showDiscoveryLayoutDialog() {
+        showComposeChoiceListDialog(
+            title = getString(R.string.discovery_page_layout),
+            labels = DISCOVERY_LAYOUT_VALUES.map(::discoveryLayoutLabel),
+            selectedIndex = DISCOVERY_LAYOUT_VALUES.indexOf(AppConfig.discoveryPageLayout),
+            negativeText = getString(R.string.cancel),
+            onSelected = { index ->
+                val value = DISCOVERY_LAYOUT_VALUES.getOrNull(index) ?: return@showComposeChoiceListDialog
+                AppConfig.discoveryPageLayout = value
+                refreshSettings()
+            }
+        )
+    }
+
+    private fun discoveryLayoutSummary(): String {
+        return getString(
+            R.string.discovery_page_layout_summary,
+            discoveryLayoutLabel(AppConfig.discoveryPageLayout)
+        )
+    }
+
+    private fun discoveryLayoutLabel(value: Int): String {
+        return when (value) {
+            2 -> getString(R.string.discovery_page_layout_waterfall)
+            3 -> getString(R.string.discovery_page_layout_grid)
+            else -> getString(R.string.discovery_page_layout_list)
+        }
+    }
+
+    private fun pageModeOptions(
+        entriesRes: Int,
+        valuesRes: Int
+    ): List<SettingChoiceOption> {
+        val entries = resources.getStringArray(entriesRes)
+        val values = resources.getStringArray(valuesRes)
+        return values.mapIndexed { index, value ->
+            SettingChoiceOption(
+                value = value,
+                label = entries.getOrElse(index) { value }
+            )
+        }
+    }
+
+    private fun pageModeLabel(
+        entriesRes: Int,
+        valuesRes: Int,
+        selectedValue: String
+    ): String {
+        return pageModeOptions(entriesRes, valuesRes)
+            .firstOrNull { it.value == selectedValue }
+            ?.label
+            ?.toString()
+            .orEmpty()
+    }
+
+    companion object {
+        private const val PAGE_MODE_MODERN = "modern"
+        private const val PAGE_MODE_LEGACY = "legacy"
+        private const val KEY_DISCOVERY_MODE = "modernDiscoveryMode"
+        private const val KEY_RSS_MODE = "modernRssMode"
+        private const val KEY_SEARCH_JUMP_MODERN_RSS_PAGE = "search_jump_modernRssPage"
+        private const val KEY_SEARCH_JUMP_DISCOVERY_MODE = "search_jump_modernDiscoveryMode"
+        private const val KEY_SEARCH_JUMP_RSS_MODE = "search_jump_modernRssMode"
+        private val DISCOVERY_LAYOUT_VALUES = listOf(1, 2, 3)
+    }
+}

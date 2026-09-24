@@ -1,1 +1,16 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGxheWVyLWxpc3QgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIj4KCiAgICA8aXRlbT4KICAgICAgICA8c2hhcGUgYW5kcm9pZDpzaGFwZT0icmVjdGFuZ2xlIj4KICAgICAgICAgICAgPHNvbGlkIGFuZHJvaWQ6Y29sb3I9IkBjb2xvci9iYWNrZ3JvdW5kIiAvPgogICAgICAgIDwvc2hhcGU+CiAgICA8L2l0ZW0+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOndpZHRoPSIxMTJkcCIKICAgICAgICBhbmRyb2lkOmhlaWdodD0iMTEyZHAiCiAgICAgICAgYW5kcm9pZDpkcmF3YWJsZT0iQGRyYXdhYmxlL3NwbGFzaF9pY29uX3NhZmUiCiAgICAgICAgYW5kcm9pZDpncmF2aXR5PSJjZW50ZXIiIC8+Cgo8L2xheWVyLWxpc3Q+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/background" />
+        </shape>
+    </item>
+
+    <item
+        android:width="112dp"
+        android:height="112dp"
+        android:drawable="@drawable/splash_icon_safe"
+        android:gravity="center" />
+
+</layer-list>

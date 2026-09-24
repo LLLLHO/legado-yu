@@ -1,1 +1,85 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJQYWdlVHVyblZpc3VhbFN0YXRlVGVzdCB7CiAgICBAVGVzdAogICAgZnVuIHVucHJlcGFyZWRQYWdlQ2Fubm90RXhwb3NlQUJsYW5rVGFyZ2V0RHVyaW5nRHJhZ09yU2V0dGxlKCkgewogICAgICAgIHZhbCBzdGF0ZSA9IEVwdWJQYWdlVHVyblZpc3VhbFN0YXRlKGZhbHNlKQogICAgICAgIGxpc3RPZigwLjFmLCAwLjVmLCAxZikuZm9yRWFjaCB7IGFzc2VydEVxdWFscygwZiwgc3RhdGUudmlzaWJsZVByb2dyZXNzKGl0KSwgMGYpIH0KICAgICAgICBhc3NlcnRGYWxzZShzdGF0ZS5jYW5BbmltYXRlKQogICAgICAgIGFzc2VydEZhbHNlKHN0YXRlLmZpbmlzaEFuaW1hdGlvbigpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcHJlcGFyZWRUYXJnZXRTdGFydHNJbW1lZGlhdGVseVdpdGhvdXRXYWl0aW5nRm9yV2ViVmlldygpIHsKICAgICAgICB2YWwgc3RhdGUgPSBFcHViUGFnZVR1cm5WaXN1YWxTdGF0ZSh0cnVlKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUuY2FuQW5pbWF0ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoMC42Ziwgc3RhdGUudmlzaWJsZVByb2dyZXNzKDAuNmYpLCAwZikKICAgICAgICBhc3NlcnRGYWxzZShzdGF0ZS5saXZlVGFyZ2V0UmVhZHkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBhTGF0ZVByZXBhcmVkVGFyZ2V0VW5sb2Nrc1RoZURyYWdXaXRob3V0QWNjZXB0aW5nVGhlTGl2ZVBhZ2UoKSB7CiAgICAgICAgdmFsIHN0YXRlID0gRXB1YlBhZ2VUdXJuVmlzdWFsU3RhdGUoZmFsc2UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDBmLCBzdGF0ZS52aXNpYmxlUHJvZ3Jlc3MoMC4wOGYpLCAwZikKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLnByZXBhcmVUYXJnZXQoKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMC4wOGYsIHN0YXRlLnZpc2libGVQcm9ncmVzcygwLjA4ZiksIDBmKQogICAgICAgIGFzc2VydEZhbHNlKHN0YXRlLmxpdmVUYXJnZXRSZWFkeSkKICAgICAgICBhc3NlcnRGYWxzZShzdGF0ZS5maW5pc2hBbmltYXRpb24oKSkKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLmNvbW1pdExpdmVUYXJnZXQoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGFMYXRlQml0bWFwQ2Fubm90UmVwbGFjZVBpeGVsc0FscmVhZHlVc2VkQnlUaGVUdXJuKCkgewogICAgICAgIHZhbCBwcmVwYXJlZCA9IEVwdWJQYWdlVHVyblZpc3VhbFN0YXRlKHRydWUpCiAgICAgICAgYXNzZXJ0RmFsc2UocHJlcGFyZWQucHJlcGFyZVRhcmdldCgpKQogICAgICAgIHZhbCBsaXZlID0gRXB1YlBhZ2VUdXJuVmlzdWFsU3RhdGUoZmFsc2UpCiAgICAgICAgbGl2ZS5jb21taXRMaXZlVGFyZ2V0KCkKICAgICAgICBhc3NlcnRGYWxzZShsaXZlLnByZXBhcmVUYXJnZXQoKSkKICAgICAgICB2YWwgY2FuY2VsbGVkID0gRXB1YlBhZ2VUdXJuVmlzdWFsU3RhdGUoZmFsc2UpCiAgICAgICAgY2FuY2VsbGVkLmZpbmlzaEFuaW1hdGlvbigpCiAgICAgICAgYXNzZXJ0RmFsc2UoY2FuY2VsbGVkLnByZXBhcmVUYXJnZXQoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHNsb3dXZWJWaWV3S2VlcHNUaGVDb21wbGV0ZUZpbmFsRnJhbWVVbnRpbEl0c0NvbW1pdCgpIHsKICAgICAgICB2YWwgc3RhdGUgPSBFcHViUGFnZVR1cm5WaXN1YWxTdGF0ZSh0cnVlKQogICAgICAgIGFzc2VydEZhbHNlKHN0YXRlLmZpbmlzaEFuaW1hdGlvbigpKQogICAgICAgIGFzc2VydEZhbHNlKHN0YXRlLmNhblJlbGVhc2UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDFmLCBzdGF0ZS52aXNpYmxlUHJvZ3Jlc3MoMWYpLCAwZikKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLmNvbW1pdExpdmVUYXJnZXQoKSkKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLmNhblJlbGVhc2UpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBlYXJseVdlYlZpZXdDb21taXREb2VzTm90UmVtb3ZlQW5VbmZpbmlzaGVkQW5pbWF0aW9uKCkgewogICAgICAgIHZhbCBzdGF0ZSA9IEVwdWJQYWdlVHVyblZpc3VhbFN0YXRlKHRydWUpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhdGUuY29tbWl0TGl2ZVRhcmdldCgpKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUuZmluaXNoQW5pbWF0aW9uKCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBsaXZlVmlld3BvcnRDYW5TdXBwbHlBblVuY2FjaGVkVGFyZ2V0V2l0aG91dEV4cG9zaW5nQmFja2dyb3VuZCgpIHsKICAgICAgICB2YWwgc3RhdGUgPSBFcHViUGFnZVR1cm5WaXN1YWxTdGF0ZShmYWxzZSkKICAgICAgICBhc3NlcnRFcXVhbHMoMGYsIHN0YXRlLnZpc2libGVQcm9ncmVzcygwLjhmKSwgMGYpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhdGUuY29tbWl0TGl2ZVRhcmdldCgpKQogICAgICAgIGFzc2VydEVxdWFscygwLjhmLCBzdGF0ZS52aXNpYmxlUHJvZ3Jlc3MoMC44ZiksIDBmKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUuZmluaXNoQW5pbWF0aW9uKCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBpbnZhbGlkUHJvZ3Jlc3NBbmRSZXBlYXRlZENhbGxiYWNrc1JlbWFpbkJvdW5kZWQoKSB7CiAgICAgICAgdmFsIHN0YXRlID0gRXB1YlBhZ2VUdXJuVmlzdWFsU3RhdGUodHJ1ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoMGYsIHN0YXRlLnZpc2libGVQcm9ncmVzcyhGbG9hdC5OYU4pLCAwZikKICAgICAgICBhc3NlcnRFcXVhbHMoMGYsIHN0YXRlLnZpc2libGVQcm9ncmVzcygtMWYpLCAwZikKICAgICAgICBhc3NlcnRFcXVhbHMoMWYsIHN0YXRlLnZpc2libGVQcm9ncmVzcygyZiksIDBmKQogICAgICAgIHN0YXRlLmNvbW1pdExpdmVUYXJnZXQoKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUuZmluaXNoQW5pbWF0aW9uKCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShzdGF0ZS5maW5pc2hBbmltYXRpb24oKSkKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLmNvbW1pdExpdmVUYXJnZXQoKSkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubPageTurnVisualStateTest {
+    @Test
+    fun unpreparedPageCannotExposeABlankTargetDuringDragOrSettle() {
+        val state = EpubPageTurnVisualState(false)
+        listOf(0.1f, 0.5f, 1f).forEach { assertEquals(0f, state.visibleProgress(it), 0f) }
+        assertFalse(state.canAnimate)
+        assertFalse(state.finishAnimation())
+    }
+
+    @Test
+    fun preparedTargetStartsImmediatelyWithoutWaitingForWebView() {
+        val state = EpubPageTurnVisualState(true)
+        assertTrue(state.canAnimate)
+        assertEquals(0.6f, state.visibleProgress(0.6f), 0f)
+        assertFalse(state.liveTargetReady)
+    }
+
+    @Test
+    fun aLatePreparedTargetUnlocksTheDragWithoutAcceptingTheLivePage() {
+        val state = EpubPageTurnVisualState(false)
+        assertEquals(0f, state.visibleProgress(0.08f), 0f)
+        assertTrue(state.prepareTarget())
+        assertEquals(0.08f, state.visibleProgress(0.08f), 0f)
+        assertFalse(state.liveTargetReady)
+        assertFalse(state.finishAnimation())
+        assertTrue(state.commitLiveTarget())
+    }
+
+    @Test
+    fun aLateBitmapCannotReplacePixelsAlreadyUsedByTheTurn() {
+        val prepared = EpubPageTurnVisualState(true)
+        assertFalse(prepared.prepareTarget())
+        val live = EpubPageTurnVisualState(false)
+        live.commitLiveTarget()
+        assertFalse(live.prepareTarget())
+        val cancelled = EpubPageTurnVisualState(false)
+        cancelled.finishAnimation()
+        assertFalse(cancelled.prepareTarget())
+    }
+
+    @Test
+    fun slowWebViewKeepsTheCompleteFinalFrameUntilItsCommit() {
+        val state = EpubPageTurnVisualState(true)
+        assertFalse(state.finishAnimation())
+        assertFalse(state.canRelease)
+        assertEquals(1f, state.visibleProgress(1f), 0f)
+        assertTrue(state.commitLiveTarget())
+        assertTrue(state.canRelease)
+    }
+
+    @Test
+    fun earlyWebViewCommitDoesNotRemoveAnUnfinishedAnimation() {
+        val state = EpubPageTurnVisualState(true)
+        assertFalse(state.commitLiveTarget())
+        assertTrue(state.finishAnimation())
+    }
+
+    @Test
+    fun liveViewportCanSupplyAnUncachedTargetWithoutExposingBackground() {
+        val state = EpubPageTurnVisualState(false)
+        assertEquals(0f, state.visibleProgress(0.8f), 0f)
+        assertFalse(state.commitLiveTarget())
+        assertEquals(0.8f, state.visibleProgress(0.8f), 0f)
+        assertTrue(state.finishAnimation())
+    }
+
+    @Test
+    fun invalidProgressAndRepeatedCallbacksRemainBounded() {
+        val state = EpubPageTurnVisualState(true)
+        assertEquals(0f, state.visibleProgress(Float.NaN), 0f)
+        assertEquals(0f, state.visibleProgress(-1f), 0f)
+        assertEquals(1f, state.visibleProgress(2f), 0f)
+        state.commitLiveTarget()
+        assertTrue(state.finishAnimation())
+        assertTrue(state.finishAnimation())
+        assertTrue(state.commitLiveTarget())
+    }
+}

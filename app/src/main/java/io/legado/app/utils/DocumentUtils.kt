@@ -1,1 +1,46 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZHguZG9jdW1lbnRmaWxlLnByb3ZpZGVyLkRvY3VtZW50RmlsZQoKQFN1cHByZXNzKCJNZW1iZXJWaXNpYmlsaXR5Q2FuQmVQcml2YXRlIikKb2JqZWN0IERvY3VtZW50VXRpbHMgewoKICAgIGZ1biBleGlzdHMocm9vdDogRG9jdW1lbnRGaWxlLCBmaWxlTmFtZTogU3RyaW5nLCB2YXJhcmcgc3ViRGlyczogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIHBhcmVudCA9IGdldERpckRvY3VtZW50KHJvb3QsICpzdWJEaXJzKSA/OiByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gcGFyZW50LmZpbmRGaWxlKGZpbGVOYW1lKT8uZXhpc3RzKCkgPzogZmFsc2UKICAgIH0KCiAgICBmdW4gZGVsZXRlKHJvb3Q6IERvY3VtZW50RmlsZSwgZmlsZU5hbWU6IFN0cmluZywgdmFyYXJnIHN1YkRpcnM6IFN0cmluZykgewogICAgICAgIHZhbCBwYXJlbnQ6IERvY3VtZW50RmlsZT8gPSBjcmVhdGVGb2xkZXJJZk5vdEV4aXN0KHJvb3QsICpzdWJEaXJzKQogICAgICAgIHBhcmVudD8uZmluZEZpbGUoZmlsZU5hbWUpPy5kZWxldGUoKQogICAgfQoKICAgIGZ1biBjcmVhdGVGaWxlSWZOb3RFeGlzdCgKICAgICAgICByb290OiBEb2N1bWVudEZpbGUsCiAgICAgICAgZmlsZU5hbWU6IFN0cmluZywKICAgICAgICB2YXJhcmcgc3ViRGlyczogU3RyaW5nCiAgICApOiBEb2N1bWVudEZpbGU/IHsKICAgICAgICB2YWwgcGFyZW50OiBEb2N1bWVudEZpbGU/ID0gY3JlYXRlRm9sZGVySWZOb3RFeGlzdChyb290LCAqc3ViRGlycykKICAgICAgICByZXR1cm4gcGFyZW50Py5maW5kRmlsZShmaWxlTmFtZSkgPzogcGFyZW50Py5jcmVhdGVGaWxlKCIiLCBmaWxlTmFtZSkKICAgIH0KCiAgICBmdW4gY3JlYXRlRm9sZGVySWZOb3RFeGlzdChyb290OiBEb2N1bWVudEZpbGUsIHZhcmFyZyBzdWJEaXJzOiBTdHJpbmcpOiBEb2N1bWVudEZpbGU/IHsKICAgICAgICB2YXIgcGFyZW50OiBEb2N1bWVudEZpbGU/ID0gcm9vdAogICAgICAgIGZvciAoc3ViRGlyTmFtZSBpbiBzdWJEaXJzKSB7CiAgICAgICAgICAgIHZhbCBzdWJEaXIgPSBwYXJlbnQ/LmZpbmRGaWxlKHN1YkRpck5hbWUpCiAgICAgICAgICAgICAgICA/OiBwYXJlbnQ/LmNyZWF0ZURpcmVjdG9yeShzdWJEaXJOYW1lKQogICAgICAgICAgICBwYXJlbnQgPSBzdWJEaXIKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHBhcmVudAogICAgfQoKICAgIGZ1biBnZXREaXJEb2N1bWVudChyb290OiBEb2N1bWVudEZpbGUsIHZhcmFyZyBzdWJEaXJzOiBTdHJpbmcpOiBEb2N1bWVudEZpbGU/IHsKICAgICAgICB2YXIgcGFyZW50ID0gcm9vdAogICAgICAgIGZvciAoc3ViRGlyTmFtZSBpbiBzdWJEaXJzKSB7CiAgICAgICAgICAgIHZhbCBzdWJEaXIgPSBwYXJlbnQuZmluZEZpbGUoc3ViRGlyTmFtZSkKICAgICAgICAgICAgcGFyZW50ID0gc3ViRGlyID86IHJldHVybiBudWxsCiAgICAgICAgfQogICAgICAgIHJldHVybiBwYXJlbnQKICAgIH0KCn0=
+package io.legado.app.utils
+
+import androidx.documentfile.provider.DocumentFile
+
+@Suppress("MemberVisibilityCanBePrivate")
+object DocumentUtils {
+
+    fun exists(root: DocumentFile, fileName: String, vararg subDirs: String): Boolean {
+        val parent = getDirDocument(root, *subDirs) ?: return false
+        return parent.findFile(fileName)?.exists() ?: false
+    }
+
+    fun delete(root: DocumentFile, fileName: String, vararg subDirs: String) {
+        val parent: DocumentFile? = createFolderIfNotExist(root, *subDirs)
+        parent?.findFile(fileName)?.delete()
+    }
+
+    fun createFileIfNotExist(
+        root: DocumentFile,
+        fileName: String,
+        vararg subDirs: String
+    ): DocumentFile? {
+        val parent: DocumentFile? = createFolderIfNotExist(root, *subDirs)
+        return parent?.findFile(fileName) ?: parent?.createFile("", fileName)
+    }
+
+    fun createFolderIfNotExist(root: DocumentFile, vararg subDirs: String): DocumentFile? {
+        var parent: DocumentFile? = root
+        for (subDirName in subDirs) {
+            val subDir = parent?.findFile(subDirName)
+                ?: parent?.createDirectory(subDirName)
+            parent = subDir
+        }
+        return parent
+    }
+
+    fun getDirDocument(root: DocumentFile, vararg subDirs: String): DocumentFile? {
+        var parent = root
+        for (subDirName in subDirs) {
+            val subDir = parent.findFile(subDirName)
+            parent = subDir ?: return null
+        }
+        return parent
+    }
+
+}

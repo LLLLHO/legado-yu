@@ -1,1 +1,12 @@
-a2JkIHsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIGJhY2tncm91bmQ6IHJnYmEoMTI1LCAxMjUsIDEyNSwgMC4xKTsKICBib3JkZXItcmFkaXVzOiAzcHg7CiAgYm9yZGVyOiAwOwogIHBhZGRpbmc6IDRweCA1cHg7CiAgZm9udC13ZWlnaHQ6IGJvbGQ7CiAgYm94LXNoYWRvdzoKICAgIGluc2V0IDAgLTJweCAwIDAgI2NkY2RlNiwKICAgIGluc2V0IDAgMCAxcHggMXB4ICNmZmYsCiAgICAwIDFweCAycHggMXB4IHJnYmEoMzAsIDM1LCA5MCwgMC40KTsKfQo=
+kbd {
+  align-items: center;
+  background: rgba(125, 125, 125, 0.1);
+  border-radius: 3px;
+  border: 0;
+  padding: 4px 5px;
+  font-weight: bold;
+  box-shadow:
+    inset 0 -2px 0 0 #cdcde6,
+    inset 0 0 1px 1px #fff,
+    0 1px 2px 1px rgba(30, 35, 90, 0.4);
+}

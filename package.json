@@ -1,1 +1,28 @@
-ewogICJuYW1lIjogImxlZ2FkbyIsCiAgInZlcnNpb24iOiAiMS4wLjAiLAogICJkZXZEZXBlbmRlbmNpZXMiOiB7CiAgICAiY3otY29udmVudGlvbmFsLWNoYW5nZWxvZyI6ICJeMy4xLjAiCiAgfSwKICAiY29uZmlnIjogewogICAgImNvbW1pdGl6ZW4iOiB7CiAgICAgICJwYXRoIjogIi4vbm9kZV9tb2R1bGVzL2N6LWNvbnZlbnRpb25hbC1jaGFuZ2Vsb2ciCiAgICB9CiAgfSwKICAiZGVzY3JpcHRpb24iOiAiWyFbQ29tbWl0aXplbiBmcmllbmRseV0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9jb21taXRpemVuLWZyaWVuZGx5LWJyaWdodGdyZWVuLnN2ZyldKGh0dHA6Ly9jb21taXRpemVuLmdpdGh1Yi5pby9jei1jbGkvKSIsCiAgIm1haW4iOiAiaW5kZXguanMiLAogICJzY3JpcHRzIjogewogICAgInRlc3QiOiAiZWNobyBcIkVycm9yOiBubyB0ZXN0IHNwZWNpZmllZFwiICYmIGV4aXQgMSIKICB9LAogICJyZXBvc2l0b3J5IjogewogICAgInR5cGUiOiAiZ2l0IiwKICAgICJ1cmwiOiAiZ2l0K2h0dHBzOi8vZ2l0aHViLmNvbS9nZWRvb3IvbGVnYWRvLmdpdCIKICB9LAogICJrZXl3b3JkcyI6IFtdLAogICJhdXRob3IiOiAiIiwKICAibGljZW5zZSI6ICJJU0MiLAogICJidWdzIjogewogICAgInVybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZ2Vkb29yL2xlZ2Fkby9pc3N1ZXMiCiAgfSwKICAiaG9tZXBhZ2UiOiAiaHR0cHM6Ly9naXRodWIuY29tL2dlZG9vci9sZWdhZG8jcmVhZG1lIgp9Cg==
+{
+  "name": "legado",
+  "version": "1.0.0",
+  "devDependencies": {
+    "cz-conventional-changelog": "^3.1.0"
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-conventional-changelog"
+    }
+  },
+  "description": "[![Commitizen friendly](https://img.shields.io/badge/commitizen-friendly-brightgreen.svg)](http://commitizen.github.io/cz-cli/)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gedoor/legado.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gedoor/legado/issues"
+  },
+  "homepage": "https://github.com/gedoor/legado#readme"
+}

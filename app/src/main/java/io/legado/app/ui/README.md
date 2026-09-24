@@ -1,1 +1,26 @@
-IyDmlL7nva7kuI7nlYzpnaLmnInlhbPnmoTnsbsKCiogYWJvdXQg5YWz5LqO55WM6Z2iCiogYXNzb2NpYXRpb24g5a+85YWl5Lmm5rqQ55WM6Z2iCiogYm9va1xhdWRpbyDpn7PpopHmkq3mlL7nlYzpnaIKKiBib29rXGFycmFuZ2Ug5Lmm5p625pW055CG55WM6Z2iCiogYm9va1xpbmZvIOS5puexjeS/oeaBr+afpeeciwoqIGJvb2tccmVhZCDkuabnsY3pmIXor7vnlYzpnaIKKiBib29rXHNlYXJjaCDmkJzntKLkuabnsY3nlYzpnaIKKiBib29rXHNvdXJjZSDkuabmupDnlYzpnaIKKiBib29rXGNoYW5nZUNvdmVyIOWwgemdouaNoua6kOeVjOmdogoqIGJvb2tcY2hhbmdlU291cmNlIOaNoua6kOeVjOmdogoqIGJvb2tcdG9jIOebruW9leeVjOmdogoqIGJvb2tcZG93bmxvYWQg5LiL6L2955WM6Z2iCiogYm9va1xleHBsb3JlIOWPkeeOsOeVjOmdogoqIGJvb2tcbG9jYWwg5Lmm57GN5a+85YWl55WM6Z2iCiogZG9jdW1lbnQg5paH5Lu26YCJ5oup55WM6Z2iCiogY29uZmlnIOmFjee9rueVjOmdogoqIG1haW4g5Li755WM6Z2iCiogcXJDb2RlIOS6jOe7tOeggeaJq+aPj+eVjOmdogoqIHJlcGxhY2VSdWxlIOabv+aNouWHgOWMlueVjOmdogoqIHJzc1xhcnRpY2xlIOiuoumYheadoeebrueVjOmdogoqIHJzc1xyZWFkIOiuoumYhemYheivu+eVjOmdogoqIHJzc1xzb3VyY2Ug6K6i6ZiF5rqQ55WM6Z2iCiogd2VsY29tZSDmrKLov47nlYzpnaIKKiB3aWRnZXQg6Ieq5a6a5LmJ5o+S5Lu2
+# 放置与界面有关的类
+
+* about 关于界面
+* association 导入书源界面
+* book\audio 音频播放界面
+* book\arrange 书架整理界面
+* book\info 书籍信息查看
+* book\read 书籍阅读界面
+* book\search 搜索书籍界面
+* book\source 书源界面
+* book\changeCover 封面换源界面
+* book\changeSource 换源界面
+* book\toc 目录界面
+* book\download 下载界面
+* book\explore 发现界面
+* book\local 书籍导入界面
+* document 文件选择界面
+* config 配置界面
+* main 主界面
+* qrCode 二维码扫描界面
+* replaceRule 替换净化界面
+* rss\article 订阅条目界面
+* rss\read 订阅阅读界面
+* rss\source 订阅源界面
+* welcome 欢迎界面
+* widget 自定义插件

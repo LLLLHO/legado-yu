@@ -1,1 +1,85 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlcgoKaW1wb3J0IGFuZHJvaWQudmlldy5hbmltYXRpb24uSW50ZXJwb2xhdG9yCmltcG9ydCBhbmRyb2lkLnZpZXcuYW5pbWF0aW9uLkxpbmVhckludGVycG9sYXRvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLmFkYXB0ZXIuYW5pbWF0aW9ucy4qCgovKioKICogQ3JlYXRlZCBieSBJbnZpbmNpYmxlIG9uIDIwMTcvMTIvMTUuCiAqLwpAU3VwcHJlc3MoInVudXNlZCIpCmNsYXNzIEl0ZW1BbmltYXRpb24gcHJpdmF0ZSBjb25zdHJ1Y3RvcigpIHsKCiAgICB2YXIgaXRlbUFuaW1FbmFibGVkID0gZmFsc2UKICAgIHZhciBpdGVtQW5pbUZpcnN0T25seSA9IHRydWUKICAgIHZhciBpdGVtQW5pbWF0aW9uOiBCYXNlQW5pbWF0aW9uPyA9IG51bGwKICAgIHZhciBpdGVtQW5pbUludGVycG9sYXRvcjogSW50ZXJwb2xhdG9yID0gTGluZWFySW50ZXJwb2xhdG9yKCkKICAgIHZhciBpdGVtQW5pbUR1cmF0aW9uOiBMb25nID0gMzAwTAogICAgdmFyIGl0ZW1BbmltU3RhcnRQb3NpdGlvbjogSW50ID0gLTEKCiAgICBmdW4gaW50ZXJwb2xhdG9yKGludGVycG9sYXRvcjogSW50ZXJwb2xhdG9yKSA9IGFwcGx5IHsKICAgICAgICBpdGVtQW5pbUludGVycG9sYXRvciA9IGludGVycG9sYXRvcgogICAgfQoKICAgIGZ1biBkdXJhdGlvbihkdXJhdGlvbjogTG9uZykgPSBhcHBseSB7CiAgICAgICAgaXRlbUFuaW1EdXJhdGlvbiA9IGR1cmF0aW9uCiAgICB9CgogICAgZnVuIHN0YXJ0UG9zaXRpb24oc3RhcnRQb3M6IEludCkgPSBhcHBseSB7CiAgICAgICAgaXRlbUFuaW1TdGFydFBvc2l0aW9uID0gc3RhcnRQb3MKICAgIH0KCiAgICBmdW4gYW5pbWF0aW9uKGFuaW1hdGlvblR5cGU6IEludCA9IE5PTkUsIGFuaW1hdGlvbjogQmFzZUFuaW1hdGlvbj8gPSBudWxsKSA9IGFwcGx5IHsKICAgICAgICBpZiAoYW5pbWF0aW9uICE9IG51bGwpIHsKICAgICAgICAgICAgaXRlbUFuaW1hdGlvbiA9IGFuaW1hdGlvbgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHdoZW4gKGFuaW1hdGlvblR5cGUpIHsKICAgICAgICAgICAgICAgIEZBREVfSU4gLT4gaXRlbUFuaW1hdGlvbiA9IEFscGhhSW5BbmltYXRpb24oKQogICAgICAgICAgICAgICAgU0NBTEVfSU4gLT4gaXRlbUFuaW1hdGlvbiA9IFNjYWxlSW5BbmltYXRpb24oKQogICAgICAgICAgICAgICAgQk9UVE9NX1NMSURFX0lOIC0+IGl0ZW1BbmltYXRpb24gPSBTbGlkZUluQm90dG9tQW5pbWF0aW9uKCkKICAgICAgICAgICAgICAgIExFRlRfU0xJREVfSU4gLT4gaXRlbUFuaW1hdGlvbiA9IFNsaWRlSW5MZWZ0QW5pbWF0aW9uKCkKICAgICAgICAgICAgICAgIFJJR0hUX1NMSURFX0lOIC0+IGl0ZW1BbmltYXRpb24gPSBTbGlkZUluUmlnaHRBbmltYXRpb24oKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBlbmFibGVkKGVuYWJsZWQ6IEJvb2xlYW4pID0gYXBwbHkgewogICAgICAgIGl0ZW1BbmltRW5hYmxlZCA9IGVuYWJsZWQKICAgIH0KCiAgICBmdW4gZmlyc3RPbmx5KGZpcnN0T25seTogQm9vbGVhbikgPSBhcHBseSB7CiAgICAgICAgaXRlbUFuaW1GaXJzdE9ubHkgPSBmaXJzdE9ubHkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgTk9ORTogSW50ID0gMHgwMDAwMDAwMAoKICAgICAgICAvKioKICAgICAgICAgKiBVc2Ugd2l0aCBbLm9wZW5Mb2FkQW5pbWF0aW9uXQogICAgICAgICAqLwogICAgICAgIGNvbnN0IHZhbCBGQURFX0lOOiBJbnQgPSAweDAwMDAwMDAxCgogICAgICAgIC8qKgogICAgICAgICAqIFVzZSB3aXRoIFsub3BlbkxvYWRBbmltYXRpb25dCiAgICAgICAgICovCiAgICAgICAgY29uc3QgdmFsIFNDQUxFX0lOOiBJbnQgPSAweDAwMDAwMDAyCgogICAgICAgIC8qKgogICAgICAgICAqIFVzZSB3aXRoIFsub3BlbkxvYWRBbmltYXRpb25dCiAgICAgICAgICovCiAgICAgICAgY29uc3QgdmFsIEJPVFRPTV9TTElERV9JTjogSW50ID0gMHgwMDAwMDAwMwoKICAgICAgICAvKioKICAgICAgICAgKiBVc2Ugd2l0aCBbLm9wZW5Mb2FkQW5pbWF0aW9uXQogICAgICAgICAqLwogICAgICAgIGNvbnN0IHZhbCBMRUZUX1NMSURFX0lOOiBJbnQgPSAweDAwMDAwMDA0CgogICAgICAgIC8qKgogICAgICAgICAqIFVzZSB3aXRoIFsub3BlbkxvYWRBbmltYXRpb25dCiAgICAgICAgICovCiAgICAgICAgY29uc3QgdmFsIFJJR0hUX1NMSURFX0lOOiBJbnQgPSAweDAwMDAwMDA1CgogICAgICAgIGZ1biBjcmVhdGUoKSA9IEl0ZW1BbmltYXRpb24oKQoKICAgIH0KfQ==
+package io.legado.app.base.adapter
+
+import android.view.animation.Interpolator
+import android.view.animation.LinearInterpolator
+import io.legado.app.base.adapter.animations.*
+
+/**
+ * Created by Invincible on 2017/12/15.
+ */
+@Suppress("unused")
+class ItemAnimation private constructor() {
+
+    var itemAnimEnabled = false
+    var itemAnimFirstOnly = true
+    var itemAnimation: BaseAnimation? = null
+    var itemAnimInterpolator: Interpolator = LinearInterpolator()
+    var itemAnimDuration: Long = 300L
+    var itemAnimStartPosition: Int = -1
+
+    fun interpolator(interpolator: Interpolator) = apply {
+        itemAnimInterpolator = interpolator
+    }
+
+    fun duration(duration: Long) = apply {
+        itemAnimDuration = duration
+    }
+
+    fun startPosition(startPos: Int) = apply {
+        itemAnimStartPosition = startPos
+    }
+
+    fun animation(animationType: Int = NONE, animation: BaseAnimation? = null) = apply {
+        if (animation != null) {
+            itemAnimation = animation
+        } else {
+            when (animationType) {
+                FADE_IN -> itemAnimation = AlphaInAnimation()
+                SCALE_IN -> itemAnimation = ScaleInAnimation()
+                BOTTOM_SLIDE_IN -> itemAnimation = SlideInBottomAnimation()
+                LEFT_SLIDE_IN -> itemAnimation = SlideInLeftAnimation()
+                RIGHT_SLIDE_IN -> itemAnimation = SlideInRightAnimation()
+            }
+        }
+    }
+
+    fun enabled(enabled: Boolean) = apply {
+        itemAnimEnabled = enabled
+    }
+
+    fun firstOnly(firstOnly: Boolean) = apply {
+        itemAnimFirstOnly = firstOnly
+    }
+
+    companion object {
+        const val NONE: Int = 0x00000000
+
+        /**
+         * Use with [.openLoadAnimation]
+         */
+        const val FADE_IN: Int = 0x00000001
+
+        /**
+         * Use with [.openLoadAnimation]
+         */
+        const val SCALE_IN: Int = 0x00000002
+
+        /**
+         * Use with [.openLoadAnimation]
+         */
+        const val BOTTOM_SLIDE_IN: Int = 0x00000003
+
+        /**
+         * Use with [.openLoadAnimation]
+         */
+        const val LEFT_SLIDE_IN: Int = 0x00000004
+
+        /**
+         * Use with [.openLoadAnimation]
+         */
+        const val RIGHT_SLIDE_IN: Int = 0x00000005
+
+        fun create() = ItemAnimation()
+
+    }
+}

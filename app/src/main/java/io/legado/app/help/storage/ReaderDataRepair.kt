@@ -1,1 +1,257 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuc3RvcmFnZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5TaGFyZWRQcmVmZXJlbmNlcwppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LmVkaXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuUHJlZmVyS2V5CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFkdmFuY2VkVGlwUGFja2FnZU1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQWR2YW5jZWRUaXRsZVBhY2thZ2VNYW5hZ2VyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLlJlYWRCb29rQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcwppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgpvYmplY3QgUmVhZGVyRGF0YVJlcGFpciB7CgogICAgY29uc3QgdmFsIFJFUEFJUl9WRVJTSU9OID0gMTEyCiAgICBwcml2YXRlIGNvbnN0IHZhbCBUQUcgPSAiUmVhZGVyRGF0YVJlcGFpciIKCiAgICBkYXRhIGNsYXNzIFJlcG9ydCgKICAgICAgICB2YWwgY2hhbmdlZDogQm9vbGVhbiwKICAgICAgICB2YWwgcHJlZkNoYW5nZWQ6IEludCwKICAgICAgICB2YWwgcHJlZlJlbW92ZWQ6IEludCwKICAgICAgICB2YWwgcmVhZENvbmZpZ0NoYW5nZWQ6IEJvb2xlYW4sCiAgICAgICAgdmFsIHNoYXJlQ29uZmlnQ2hhbmdlZDogQm9vbGVhbgogICAgKQoKICAgIHByaXZhdGUgdmFsIGludEtleXMgPSBzZXRPZigKICAgICAgICBQcmVmZXJLZXkucmVhZFN0eWxlU2VsZWN0LAogICAgICAgIFByZWZlcktleS5lcHViUmVhZFN0eWxlU2VsZWN0LAogICAgICAgIFByZWZlcktleS5jb21pY1N0eWxlU2VsZWN0LAogICAgICAgIFByZWZlcktleS5hdXRvUmVhZFNwZWVkLAogICAgICAgIFByZWZlcktleS5hdXRvUmVhZE1vZGUsCiAgICAgICAgUHJlZmVyS2V5LmFkdmFuY2VkVGl0bGVIZWlnaHRGYWN0b3IsCiAgICAgICAgUHJlZmVyS2V5LmJvb2tzaGVsZkxheW91dCwKICAgICAgICBQcmVmZXJLZXkuYm9va3NoZWxmU29ydCwKICAgICAgICBQcmVmZXJLZXkuZXhwb3J0VHlwZSwKICAgICAgICBQcmVmZXJLZXkuY2hpbmVzZUNvbnZlcnRlclR5cGUsCiAgICAgICAgUHJlZmVyS2V5LnN5c3RlbVR5cGVmYWNlcywKICAgICAgICBQcmVmZXJLZXkubG9jYWxCb29rSW1wb3J0U29ydAogICAgKQoKICAgIHByaXZhdGUgdmFsIGJvb2xlYW5LZXlzID0gc2V0T2YoCiAgICAgICAgUHJlZmVyS2V5LnNoYXJlTGF5b3V0LAogICAgICAgIFByZWZlcktleS5lcHViU2hhcmVMYXlvdXQsCiAgICAgICAgImVwdWJMYXlvdXQuIiArIFByZWZlcktleS50ZXh0RnVsbEp1c3RpZnksCiAgICAgICAgUHJlZmVyS2V5LmhpZGVTdGF0dXNCYXIsCiAgICAgICAgUHJlZmVyS2V5LmhpZGVOYXZpZ2F0aW9uQmFyLAogICAgICAgIFByZWZlcktleS5yZWFkQm9keVRvTGgsCiAgICAgICAgUHJlZmVyS2V5LnVzZVpoTGF5b3V0LAogICAgICAgIFByZWZlcktleS50ZXh0RnVsbEp1c3RpZnksCiAgICAgICAgUHJlZmVyS2V5LnRleHRCb3R0b21KdXN0aWZ5LAogICAgICAgIFByZWZlcktleS5vcHRpbWl6ZVJlbmRlciwKICAgICAgICBQcmVmZXJLZXkuYm9va3NoZWxmUmV0dXJuVG9Ub3BBZnRlclJlYWQsCiAgICAgICAgUHJlZmVyS2V5LmJvb2tDb3ZlclNoYWRvdywKICAgICAgICBQcmVmZXJLZXkuYWlDaGF0QXV0b1NwZWFrRW5hYmxlZCwKICAgICAgICBQcmVmZXJLZXkud2VsY29tZVNob3dUZXh0LAogICAgICAgIFByZWZlcktleS53ZWxjb21lU2hvd1RleHREYXJrCiAgICApCgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIHJlcGFpcihmb3JjZTogQm9vbGVhbiA9IGZhbHNlKTogUmVwb3J0IHsKICAgICAgICB2YWwgcHJlZnMgPSBhcHBDdHguZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzCiAgICAgICAgdmFsIG1hcmtlciA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgcHJlZnMuZ2V0SW50KFByZWZlcktleS5yZWFkZXJEYXRhUmVwYWlyVmVyc2lvbiwgMCkKICAgICAgICB9LmdldE9yRGVmYXVsdCgwKQogICAgICAgIGlmICghZm9yY2UgJiYgbWFya2VyID49IFJFUEFJUl9WRVJTSU9OKSB7CiAgICAgICAgICAgIHJldHVybiBSZXBvcnQoCiAgICAgICAgICAgICAgICBjaGFuZ2VkID0gZmFsc2UsCiAgICAgICAgICAgICAgICBwcmVmQ2hhbmdlZCA9IDAsCiAgICAgICAgICAgICAgICBwcmVmUmVtb3ZlZCA9IDAsCiAgICAgICAgICAgICAgICByZWFkQ29uZmlnQ2hhbmdlZCA9IGZhbHNlLAogICAgICAgICAgICAgICAgc2hhcmVDb25maWdDaGFuZ2VkID0gZmFsc2UKICAgICAgICAgICAgKQogICAgICAgIH0KCiAgICAgICAgdmFsIHByZWZSZXBvcnQgPSByZXBhaXJQcmVmZXJlbmNlcyhwcmVmcykKICAgICAgICB2YXIgY29uZmlnUmVwYWlyRmFpbGVkID0gZmFsc2UKICAgICAgICB2YWwgY29uZmlnUmVwb3J0ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBSZWFkQm9va0NvbmZpZy5yZXBhaXJBbmRSZWxvYWQoKQogICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgY29uZmlnUmVwYWlyRmFpbGVkID0gdHJ1ZQogICAgICAgICAgICBMb2cuZShUQUcsICJyZXBhaXIgcmVhZCBjb25maWcgZmFpbGVkIiwgaXQpCiAgICAgICAgfS5nZXRPckRlZmF1bHQoUmVhZEJvb2tDb25maWcuUmVwYWlyUmVzdWx0KHJlYWRDb25maWdDaGFuZ2VkID0gZmFsc2UsIHNoYXJlQ29uZmlnQ2hhbmdlZCA9IGZhbHNlKSkKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIEFkdmFuY2VkVGl0bGVQYWNrYWdlTWFuYWdlci5pbnZhbGlkYXRlKCkKICAgICAgICAgICAgQWR2YW5jZWRUaXBQYWNrYWdlTWFuYWdlci5oZWFkZXIuaW52YWxpZGF0ZSgpCiAgICAgICAgICAgIEFkdmFuY2VkVGlwUGFja2FnZU1hbmFnZXIuZm9vdGVyLmludmFsaWRhdGUoKQogICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgTG9nLmUoVEFHLCAiaW52YWxpZGF0ZSBhZHZhbmNlZCBwYWNrYWdlcyBmYWlsZWQiLCBpdCkKICAgICAgICB9CgogICAgICAgIGlmICghY29uZmlnUmVwYWlyRmFpbGVkKSB7CiAgICAgICAgICAgIHByZWZzLmVkaXQoY29tbWl0ID0gdHJ1ZSkgewogICAgICAgICAgICAgICAgcHV0SW50KFByZWZlcktleS5yZWFkZXJEYXRhUmVwYWlyVmVyc2lvbiwgUkVQQUlSX1ZFUlNJT04pCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIHJlcG9ydCA9IFJlcG9ydCgKICAgICAgICAgICAgY2hhbmdlZCA9IHByZWZSZXBvcnQuY2hhbmdlZCA+IDAgfHwgcHJlZlJlcG9ydC5yZW1vdmVkID4gMCB8fAogICAgICAgICAgICAgICAgICAgIGNvbmZpZ1JlcG9ydC5yZWFkQ29uZmlnQ2hhbmdlZCB8fCBjb25maWdSZXBvcnQuc2hhcmVDb25maWdDaGFuZ2VkLAogICAgICAgICAgICBwcmVmQ2hhbmdlZCA9IHByZWZSZXBvcnQuY2hhbmdlZCwKICAgICAgICAgICAgcHJlZlJlbW92ZWQgPSBwcmVmUmVwb3J0LnJlbW92ZWQsCiAgICAgICAgICAgIHJlYWRDb25maWdDaGFuZ2VkID0gY29uZmlnUmVwb3J0LnJlYWRDb25maWdDaGFuZ2VkLAogICAgICAgICAgICBzaGFyZUNvbmZpZ0NoYW5nZWQgPSBjb25maWdSZXBvcnQuc2hhcmVDb25maWdDaGFuZ2VkCiAgICAgICAgKQogICAgICAgIGlmIChyZXBvcnQuY2hhbmdlZCkgewogICAgICAgICAgICBMb2cudyhUQUcsICJyZWFkZXIgZGF0YSByZXBhaXJlZDogJHJlcG9ydCIpCiAgICAgICAgfQogICAgICAgIHJldHVybiByZXBvcnQKICAgIH0KCiAgICBmdW4gcmVwYWlyT25BcHBTdGFydCgpIHsKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHJlcGFpcihmb3JjZSA9IGZhbHNlKQogICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgTG9nLmUoVEFHLCAiYXBwIHN0YXJ0IHJlcGFpciBmYWlsZWQiLCBpdCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlcGFpckFmdGVyUmVzdG9yZSgpIHsKICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHJlcGFpcihmb3JjZSA9IHRydWUpCiAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICBMb2cuZShUQUcsICJyZXN0b3JlIHJlcGFpciBmYWlsZWQiLCBpdCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIFByZWZSZXBvcnQodmFsIGNoYW5nZWQ6IEludCwgdmFsIHJlbW92ZWQ6IEludCkKCiAgICBwcml2YXRlIGZ1biByZXBhaXJQcmVmZXJlbmNlcyhwcmVmczogU2hhcmVkUHJlZmVyZW5jZXMpOiBQcmVmUmVwb3J0IHsKICAgICAgICB2YWwgYWxsID0gcHJlZnMuYWxsCiAgICAgICAgdmFsIGVkaXQgPSBwcmVmcy5lZGl0KCkKICAgICAgICB2YXIgY2hhbmdlZCA9IDAKICAgICAgICB2YXIgcmVtb3ZlZCA9IDAKCiAgICAgICAgZnVuIHB1dEludElmTmVlZGVkKGtleTogU3RyaW5nLCB2YWx1ZTogSW50KSB7CiAgICAgICAgICAgIGlmIChhbGxba2V5XSA9PSB2YWx1ZSAmJiBhbGxba2V5XSBpcyBJbnQpIHJldHVybgogICAgICAgICAgICBlZGl0LnB1dEludChrZXksIHZhbHVlKQogICAgICAgICAgICBjaGFuZ2VkICs9IDEKICAgICAgICB9CgogICAgICAgIGZ1biBwdXRCb29sZWFuSWZOZWVkZWQoa2V5OiBTdHJpbmcsIHZhbHVlOiBCb29sZWFuKSB7CiAgICAgICAgICAgIGlmIChhbGxba2V5XSA9PSB2YWx1ZSAmJiBhbGxba2V5XSBpcyBCb29sZWFuKSByZXR1cm4KICAgICAgICAgICAgZWRpdC5wdXRCb29sZWFuKGtleSwgdmFsdWUpCiAgICAgICAgICAgIGNoYW5nZWQgKz0gMQogICAgICAgIH0KCiAgICAgICAgZnVuIHJlbW92ZUtleShrZXk6IFN0cmluZykgewogICAgICAgICAgICBlZGl0LnJlbW92ZShrZXkpCiAgICAgICAgICAgIHJlbW92ZWQgKz0gMQogICAgICAgIH0KCiAgICAgICAgaW50S2V5cy5mb3JFYWNoIHsga2V5IC0+CiAgICAgICAgICAgIHZhbCByYXcgPSBhbGxba2V5XSA/OiByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICB3aGVuIChyYXcpIHsKICAgICAgICAgICAgICAgIGlzIEludCAtPiBVbml0CiAgICAgICAgICAgICAgICBpcyBOdW1iZXIgLT4gcHV0SW50SWZOZWVkZWQoa2V5LCByYXcudG9JbnQoKSkKICAgICAgICAgICAgICAgIGlzIFN0cmluZyAtPiByYXcudHJpbSgpLnRvSW50T3JOdWxsKCk/LmxldCB7IHB1dEludElmTmVlZGVkKGtleSwgaXQpIH0gPzogcmVtb3ZlS2V5KGtleSkKICAgICAgICAgICAgICAgIGlzIEJvb2xlYW4gLT4gcHV0SW50SWZOZWVkZWQoa2V5LCBpZiAocmF3KSAxIGVsc2UgMCkKICAgICAgICAgICAgICAgIGVsc2UgLT4gcmVtb3ZlS2V5KGtleSkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgYm9vbGVhbktleXMuZm9yRWFjaCB7IGtleSAtPgogICAgICAgICAgICB2YWwgcmF3ID0gYWxsW2tleV0gPzogcmV0dXJuQGZvckVhY2gKICAgICAgICAgICAgd2hlbiAocmF3KSB7CiAgICAgICAgICAgICAgICBpcyBCb29sZWFuIC0+IFVuaXQKICAgICAgICAgICAgICAgIGlzIFN0cmluZyAtPiBwYXJzZUJvb2xlYW4ocmF3KT8ubGV0IHsgcHV0Qm9vbGVhbklmTmVlZGVkKGtleSwgaXQpIH0gPzogcmVtb3ZlS2V5KGtleSkKICAgICAgICAgICAgICAgIGlzIE51bWJlciAtPiBwdXRCb29sZWFuSWZOZWVkZWQoa2V5LCByYXcudG9JbnQoKSAhPSAwKQogICAgICAgICAgICAgICAgZWxzZSAtPiByZW1vdmVLZXkoa2V5KQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICB2YWwgbWF4UmVhZFN0eWxlID0gcnVuQ2F0Y2hpbmcgeyBSZWFkQm9va0NvbmZpZy5sYXN0U3R5bGVJbmRleChlcHViID0gZmFsc2UpIH0KICAgICAgICAgICAgLmdldE9yRGVmYXVsdCgwKQogICAgICAgICAgICAuY29lcmNlQXRMZWFzdCgwKQogICAgICAgIGNvZXJjZUludFByZWYoYWxsLCBQcmVmZXJLZXkucmVhZFN0eWxlU2VsZWN0LCAwLCBtYXhSZWFkU3R5bGUsIGVkaXQpPy5sZXQgewogICAgICAgICAgICBpZiAoaXQpIGNoYW5nZWQgKz0gMSBlbHNlIHJlbW92ZWQgKz0gMQogICAgICAgIH0KICAgICAgICBjb2VyY2VJbnRQcmVmKGFsbCwgUHJlZmVyS2V5LmNvbWljU3R5bGVTZWxlY3QsIDAsIG1heFJlYWRTdHlsZSwgZWRpdCk/LmxldCB7CiAgICAgICAgICAgIGlmIChpdCkgY2hhbmdlZCArPSAxIGVsc2UgcmVtb3ZlZCArPSAxCiAgICAgICAgfQogICAgICAgIGNvZXJjZUludFByZWYoYWxsLCBQcmVmZXJLZXkuZXB1YlJlYWRTdHlsZVNlbGVjdCwgMCwgUmVhZEJvb2tDb25maWcubGFzdFN0eWxlSW5kZXgoZXB1YiA9IHRydWUpLCBlZGl0KT8ubGV0IHsKICAgICAgICAgICAgaWYgKGl0KSBjaGFuZ2VkICs9IDEgZWxzZSByZW1vdmVkICs9IDEKICAgICAgICB9CiAgICAgICAgY29lcmNlSW50UHJlZihhbGwsIFByZWZlcktleS5hdXRvUmVhZFNwZWVkLCAxLCAxMDAwLCBlZGl0KT8ubGV0IHsKICAgICAgICAgICAgaWYgKGl0KSBjaGFuZ2VkICs9IDEgZWxzZSByZW1vdmVkICs9IDEKICAgICAgICB9CiAgICAgICAgY29lcmNlSW50UHJlZihhbGwsIFByZWZlcktleS5hdXRvUmVhZE1vZGUsIDAsIDEsIGVkaXQpPy5sZXQgewogICAgICAgICAgICBpZiAoaXQpIGNoYW5nZWQgKz0gMSBlbHNlIHJlbW92ZWQgKz0gMQogICAgICAgIH0KICAgICAgICBjb2VyY2VJbnRQcmVmKGFsbCwgUHJlZmVyS2V5LmFkdmFuY2VkVGl0bGVIZWlnaHRGYWN0b3IsIDMwLCAxMjAsIGVkaXQpPy5sZXQgewogICAgICAgICAgICBpZiAoaXQpIGNoYW5nZWQgKz0gMSBlbHNlIHJlbW92ZWQgKz0gMQogICAgICAgIH0KCiAgICAgICAgaWYgKGNoYW5nZWQgPiAwIHx8IHJlbW92ZWQgPiAwKSB7CiAgICAgICAgICAgIGVkaXQuY29tbWl0KCkKICAgICAgICAgICAgcmVsb2FkUmVhZFByZWZzKCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIFByZWZSZXBvcnQoY2hhbmdlZCwgcmVtb3ZlZCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwYXJzZUJvb2xlYW4ocmF3OiBTdHJpbmcpOiBCb29sZWFuPyB7CiAgICAgICAgcmV0dXJuIHdoZW4gKHJhdy50cmltKCkubG93ZXJjYXNlKCkpIHsKICAgICAgICAgICAgInRydWUiLCAiMSIgLT4gdHJ1ZQogICAgICAgICAgICAiZmFsc2UiLCAiMCIgLT4gZmFsc2UKICAgICAgICAgICAgZWxzZSAtPiBudWxsCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvZXJjZUludFByZWYoCiAgICAgICAgYWxsOiBNYXA8U3RyaW5nLCAqPiwKICAgICAgICBrZXk6IFN0cmluZywKICAgICAgICBtaW46IEludCwKICAgICAgICBtYXg6IEludCwKICAgICAgICBlZGl0OiBTaGFyZWRQcmVmZXJlbmNlcy5FZGl0b3IKICAgICk6IEJvb2xlYW4/IHsKICAgICAgICB2YWwgcmF3ID0gYWxsW2tleV0gPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgdmFsdWUgPSB3aGVuIChyYXcpIHsKICAgICAgICAgICAgaXMgSW50IC0+IHJhdwogICAgICAgICAgICBpcyBOdW1iZXIgLT4gcmF3LnRvSW50KCkKICAgICAgICAgICAgaXMgU3RyaW5nIC0+IHJhdy50cmltKCkudG9JbnRPck51bGwoKQogICAgICAgICAgICBpcyBCb29sZWFuIC0+IGlmIChyYXcpIDEgZWxzZSAwCiAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgIH0gPzogcnVuIHsKICAgICAgICAgICAgZWRpdC5yZW1vdmUoa2V5KQogICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICB9CiAgICAgICAgdmFsIGZpeGVkID0gdmFsdWUuY29lcmNlSW4obWluLCBtYXgpCiAgICAgICAgaWYgKGZpeGVkID09IHZhbHVlICYmIHJhdyBpcyBJbnQpIHJldHVybiBudWxsCiAgICAgICAgZWRpdC5wdXRJbnQoa2V5LCBmaXhlZCkKICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlbG9hZFJlYWRQcmVmcygpIHsKICAgICAgICBSZWFkQm9va0NvbmZpZy5yZWFkQm9keVRvTGggPSBhcHBDdHguZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzCiAgICAgICAgICAgIC5nZXRCb29sZWFuQ29tcGF0KFByZWZlcktleS5yZWFkQm9keVRvTGgsIHRydWUpCiAgICAgICAgUmVhZEJvb2tDb25maWcuYXV0b1JlYWRTcGVlZCA9IGFwcEN0eC5kZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMKICAgICAgICAgICAgLmdldEludENvbXBhdChQcmVmZXJLZXkuYXV0b1JlYWRTcGVlZCwgMTApCiAgICAgICAgUmVhZEJvb2tDb25maWcuYXV0b1JlYWRNb2RlID0gYXBwQ3R4LmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcwogICAgICAgICAgICAuZ2V0SW50Q29tcGF0KFByZWZlcktleS5hdXRvUmVhZE1vZGUsIFJlYWRCb29rQ29uZmlnLkFVVE9fUkVBRF9NT0RFX1NDUk9MTCkKICAgICAgICBSZWFkQm9va0NvbmZpZy5jb21pY1N0eWxlU2VsZWN0ID0gYXBwQ3R4LmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcwogICAgICAgICAgICAuZ2V0SW50Q29tcGF0KFByZWZlcktleS5jb21pY1N0eWxlU2VsZWN0LCBhcHBDdHguZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmdldEludENvbXBhdChQcmVmZXJLZXkucmVhZFN0eWxlU2VsZWN0LCAwKSkKICAgICAgICBSZWFkQm9va0NvbmZpZy5oaWRlU3RhdHVzQmFyID0gYXBwQ3R4LmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcwogICAgICAgICAgICAuZ2V0Qm9vbGVhbkNvbXBhdChQcmVmZXJLZXkuaGlkZVN0YXR1c0JhciwgZmFsc2UpCiAgICAgICAgUmVhZEJvb2tDb25maWcuaGlkZU5hdmlnYXRpb25CYXIgPSBhcHBDdHguZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzCiAgICAgICAgICAgIC5nZXRCb29sZWFuQ29tcGF0KFByZWZlcktleS5oaWRlTmF2aWdhdGlvbkJhciwgZmFsc2UpCiAgICAgICAgUmVhZEJvb2tDb25maWcudXNlWmhMYXlvdXQgPSBhcHBDdHguZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzCiAgICAgICAgICAgIC5nZXRCb29sZWFuQ29tcGF0KFByZWZlcktleS51c2VaaExheW91dCwgZmFsc2UpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gU2hhcmVkUHJlZmVyZW5jZXMuZ2V0SW50Q29tcGF0KGtleTogU3RyaW5nLCBkZWZWYWx1ZTogSW50KTogSW50IHsKICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgeyBnZXRJbnQoa2V5LCBkZWZWYWx1ZSkgfS5nZXRPckRlZmF1bHQoZGVmVmFsdWUpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gU2hhcmVkUHJlZmVyZW5jZXMuZ2V0Qm9vbGVhbkNvbXBhdChrZXk6IFN0cmluZywgZGVmVmFsdWU6IEJvb2xlYW4pOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgeyBnZXRCb29sZWFuKGtleSwgZGVmVmFsdWUpIH0uZ2V0T3JEZWZhdWx0KGRlZlZhbHVlKQogICAgfQp9Cg==
+package io.legado.app.help.storage
+
+import android.content.SharedPreferences
+import android.util.Log
+import androidx.core.content.edit
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AdvancedTipPackageManager
+import io.legado.app.help.config.AdvancedTitlePackageManager
+import io.legado.app.help.config.ReadBookConfig
+import io.legado.app.utils.defaultSharedPreferences
+import splitties.init.appCtx
+
+object ReaderDataRepair {
+
+    const val REPAIR_VERSION = 112
+    private const val TAG = "ReaderDataRepair"
+
+    data class Report(
+        val changed: Boolean,
+        val prefChanged: Int,
+        val prefRemoved: Int,
+        val readConfigChanged: Boolean,
+        val shareConfigChanged: Boolean
+    )
+
+    private val intKeys = setOf(
+        PreferKey.readStyleSelect,
+        PreferKey.epubReadStyleSelect,
+        PreferKey.comicStyleSelect,
+        PreferKey.autoReadSpeed,
+        PreferKey.autoReadMode,
+        PreferKey.advancedTitleHeightFactor,
+        PreferKey.bookshelfLayout,
+        PreferKey.bookshelfSort,
+        PreferKey.exportType,
+        PreferKey.chineseConverterType,
+        PreferKey.systemTypefaces,
+        PreferKey.localBookImportSort
+    )
+
+    private val booleanKeys = setOf(
+        PreferKey.shareLayout,
+        PreferKey.epubShareLayout,
+        "epubLayout." + PreferKey.textFullJustify,
+        PreferKey.hideStatusBar,
+        PreferKey.hideNavigationBar,
+        PreferKey.readBodyToLh,
+        PreferKey.useZhLayout,
+        PreferKey.textFullJustify,
+        PreferKey.textBottomJustify,
+        PreferKey.optimizeRender,
+        PreferKey.bookshelfReturnToTopAfterRead,
+        PreferKey.bookCoverShadow,
+        PreferKey.aiChatAutoSpeakEnabled,
+        PreferKey.welcomeShowText,
+        PreferKey.welcomeShowTextDark
+    )
+
+    @Synchronized
+    fun repair(force: Boolean = false): Report {
+        val prefs = appCtx.defaultSharedPreferences
+        val marker = runCatching {
+            prefs.getInt(PreferKey.readerDataRepairVersion, 0)
+        }.getOrDefault(0)
+        if (!force && marker >= REPAIR_VERSION) {
+            return Report(
+                changed = false,
+                prefChanged = 0,
+                prefRemoved = 0,
+                readConfigChanged = false,
+                shareConfigChanged = false
+            )
+        }
+
+        val prefReport = repairPreferences(prefs)
+        var configRepairFailed = false
+        val configReport = runCatching {
+            ReadBookConfig.repairAndReload()
+        }.onFailure {
+            configRepairFailed = true
+            Log.e(TAG, "repair read config failed", it)
+        }.getOrDefault(ReadBookConfig.RepairResult(readConfigChanged = false, shareConfigChanged = false))
+        runCatching {
+            AdvancedTitlePackageManager.invalidate()
+            AdvancedTipPackageManager.header.invalidate()
+            AdvancedTipPackageManager.footer.invalidate()
+        }.onFailure {
+            Log.e(TAG, "invalidate advanced packages failed", it)
+        }
+
+        if (!configRepairFailed) {
+            prefs.edit(commit = true) {
+                putInt(PreferKey.readerDataRepairVersion, REPAIR_VERSION)
+            }
+        }
+        val report = Report(
+            changed = prefReport.changed > 0 || prefReport.removed > 0 ||
+                    configReport.readConfigChanged || configReport.shareConfigChanged,
+            prefChanged = prefReport.changed,
+            prefRemoved = prefReport.removed,
+            readConfigChanged = configReport.readConfigChanged,
+            shareConfigChanged = configReport.shareConfigChanged
+        )
+        if (report.changed) {
+            Log.w(TAG, "reader data repaired: $report")
+        }
+        return report
+    }
+
+    fun repairOnAppStart() {
+        runCatching {
+            repair(force = false)
+        }.onFailure {
+            Log.e(TAG, "app start repair failed", it)
+        }
+    }
+
+    fun repairAfterRestore() {
+        runCatching {
+            repair(force = true)
+        }.onFailure {
+            Log.e(TAG, "restore repair failed", it)
+        }
+    }
+
+    private data class PrefReport(val changed: Int, val removed: Int)
+
+    private fun repairPreferences(prefs: SharedPreferences): PrefReport {
+        val all = prefs.all
+        val edit = prefs.edit()
+        var changed = 0
+        var removed = 0
+
+        fun putIntIfNeeded(key: String, value: Int) {
+            if (all[key] == value && all[key] is Int) return
+            edit.putInt(key, value)
+            changed += 1
+        }
+
+        fun putBooleanIfNeeded(key: String, value: Boolean) {
+            if (all[key] == value && all[key] is Boolean) return
+            edit.putBoolean(key, value)
+            changed += 1
+        }
+
+        fun removeKey(key: String) {
+            edit.remove(key)
+            removed += 1
+        }
+
+        intKeys.forEach { key ->
+            val raw = all[key] ?: return@forEach
+            when (raw) {
+                is Int -> Unit
+                is Number -> putIntIfNeeded(key, raw.toInt())
+                is String -> raw.trim().toIntOrNull()?.let { putIntIfNeeded(key, it) } ?: removeKey(key)
+                is Boolean -> putIntIfNeeded(key, if (raw) 1 else 0)
+                else -> removeKey(key)
+            }
+        }
+
+        booleanKeys.forEach { key ->
+            val raw = all[key] ?: return@forEach
+            when (raw) {
+                is Boolean -> Unit
+                is String -> parseBoolean(raw)?.let { putBooleanIfNeeded(key, it) } ?: removeKey(key)
+                is Number -> putBooleanIfNeeded(key, raw.toInt() != 0)
+                else -> removeKey(key)
+            }
+        }
+
+        val maxReadStyle = runCatching { ReadBookConfig.lastStyleIndex(epub = false) }
+            .getOrDefault(0)
+            .coerceAtLeast(0)
+        coerceIntPref(all, PreferKey.readStyleSelect, 0, maxReadStyle, edit)?.let {
+            if (it) changed += 1 else removed += 1
+        }
+        coerceIntPref(all, PreferKey.comicStyleSelect, 0, maxReadStyle, edit)?.let {
+            if (it) changed += 1 else removed += 1
+        }
+        coerceIntPref(all, PreferKey.epubReadStyleSelect, 0, ReadBookConfig.lastStyleIndex(epub = true), edit)?.let {
+            if (it) changed += 1 else removed += 1
+        }
+        coerceIntPref(all, PreferKey.autoReadSpeed, 1, 1000, edit)?.let {
+            if (it) changed += 1 else removed += 1
+        }
+        coerceIntPref(all, PreferKey.autoReadMode, 0, 1, edit)?.let {
+            if (it) changed += 1 else removed += 1
+        }
+        coerceIntPref(all, PreferKey.advancedTitleHeightFactor, 30, 120, edit)?.let {
+            if (it) changed += 1 else removed += 1
+        }
+
+        if (changed > 0 || removed > 0) {
+            edit.commit()
+            reloadReadPrefs()
+        }
+        return PrefReport(changed, removed)
+    }
+
+    private fun parseBoolean(raw: String): Boolean? {
+        return when (raw.trim().lowercase()) {
+            "true", "1" -> true
+            "false", "0" -> false
+            else -> null
+        }
+    }
+
+    private fun coerceIntPref(
+        all: Map<String, *>,
+        key: String,
+        min: Int,
+        max: Int,
+        edit: SharedPreferences.Editor
+    ): Boolean? {
+        val raw = all[key] ?: return null
+        val value = when (raw) {
+            is Int -> raw
+            is Number -> raw.toInt()
+            is String -> raw.trim().toIntOrNull()
+            is Boolean -> if (raw) 1 else 0
+            else -> null
+        } ?: run {
+            edit.remove(key)
+            return false
+        }
+        val fixed = value.coerceIn(min, max)
+        if (fixed == value && raw is Int) return null
+        edit.putInt(key, fixed)
+        return true
+    }
+
+    private fun reloadReadPrefs() {
+        ReadBookConfig.readBodyToLh = appCtx.defaultSharedPreferences
+            .getBooleanCompat(PreferKey.readBodyToLh, true)
+        ReadBookConfig.autoReadSpeed = appCtx.defaultSharedPreferences
+            .getIntCompat(PreferKey.autoReadSpeed, 10)
+        ReadBookConfig.autoReadMode = appCtx.defaultSharedPreferences
+            .getIntCompat(PreferKey.autoReadMode, ReadBookConfig.AUTO_READ_MODE_SCROLL)
+        ReadBookConfig.comicStyleSelect = appCtx.defaultSharedPreferences
+            .getIntCompat(PreferKey.comicStyleSelect, appCtx.defaultSharedPreferences.getIntCompat(PreferKey.readStyleSelect, 0))
+        ReadBookConfig.hideStatusBar = appCtx.defaultSharedPreferences
+            .getBooleanCompat(PreferKey.hideStatusBar, false)
+        ReadBookConfig.hideNavigationBar = appCtx.defaultSharedPreferences
+            .getBooleanCompat(PreferKey.hideNavigationBar, false)
+        ReadBookConfig.useZhLayout = appCtx.defaultSharedPreferences
+            .getBooleanCompat(PreferKey.useZhLayout, false)
+    }
+
+    private fun SharedPreferences.getIntCompat(key: String, defValue: Int): Int {
+        return runCatching { getInt(key, defValue) }.getOrDefault(defValue)
+    }
+
+    private fun SharedPreferences.getBooleanCompat(key: String, defValue: Boolean): Boolean {
+        return runCatching { getBoolean(key, defValue) }.getOrDefault(defValue)
+    }
+}

@@ -1,1 +1,121 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suY2FjaGUKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3LmlzVmlzaWJsZQppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5EaWZmVXRpbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5EaWZmUmVjeWNsZXJBZGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5JdGVtVmlld0hvbGRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5JdGVtQ2FjaGVDaGFwdGVyQmluZGluZwoKY2xhc3MgQ2FjaGVDaGFwdGVyQWRhcHRlcigKICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICBwcml2YXRlIHZhbCBjYWxsYmFjazogQ2FsbGJhY2sKKSA6CiAgICBEaWZmUmVjeWNsZXJBZGFwdGVyPENhY2hlQ2hhcHRlckl0ZW0sIEl0ZW1DYWNoZUNoYXB0ZXJCaW5kaW5nPihjb250ZXh0KSB7CgogICAgcHJpdmF0ZSB2YWwgc2VsZWN0ZWRLZXlzID0gbGlua2VkU2V0T2Y8U3RyaW5nPigpCiAgICB2YXIgc2VsZWN0aW9uTW9kZTogQm9vbGVhbiA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICBvdmVycmlkZSB2YWwgZGlmZkl0ZW1DYWxsYmFjazogRGlmZlV0aWwuSXRlbUNhbGxiYWNrPENhY2hlQ2hhcHRlckl0ZW0+ID0KICAgICAgICBvYmplY3QgOiBEaWZmVXRpbC5JdGVtQ2FsbGJhY2s8Q2FjaGVDaGFwdGVySXRlbT4oKSB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBhcmVJdGVtc1RoZVNhbWUob2xkSXRlbTogQ2FjaGVDaGFwdGVySXRlbSwgbmV3SXRlbTogQ2FjaGVDaGFwdGVySXRlbSk6IEJvb2xlYW4gewogICAgICAgICAgICAgICAgcmV0dXJuIG9sZEl0ZW0uY2hhcHRlci5ib29rVXJsID09IG5ld0l0ZW0uY2hhcHRlci5ib29rVXJsICYmCiAgICAgICAgICAgICAgICAgICAgb2xkSXRlbS5jaGFwdGVyLnVybCA9PSBuZXdJdGVtLmNoYXB0ZXIudXJsCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBhcmVDb250ZW50c1RoZVNhbWUob2xkSXRlbTogQ2FjaGVDaGFwdGVySXRlbSwgbmV3SXRlbTogQ2FjaGVDaGFwdGVySXRlbSk6IEJvb2xlYW4gewogICAgICAgICAgICAgICAgcmV0dXJuIG9sZEl0ZW0uY2hhcHRlci50aXRsZSA9PSBuZXdJdGVtLmNoYXB0ZXIudGl0bGUgJiYKICAgICAgICAgICAgICAgICAgICBvbGRJdGVtLmNoYXB0ZXIuaW5kZXggPT0gbmV3SXRlbS5jaGFwdGVyLmluZGV4ICYmCiAgICAgICAgICAgICAgICAgICAgb2xkSXRlbS5jYWNoZWQgPT0gbmV3SXRlbS5jYWNoZWQKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0Vmlld0JpbmRpbmcocGFyZW50OiBWaWV3R3JvdXApOiBJdGVtQ2FjaGVDaGFwdGVyQmluZGluZyB7CiAgICAgICAgcmV0dXJuIEl0ZW1DYWNoZUNoYXB0ZXJCaW5kaW5nLmluZmxhdGUoaW5mbGF0ZXIsIHBhcmVudCwgZmFsc2UpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGNvbnZlcnQoCiAgICAgICAgaG9sZGVyOiBJdGVtVmlld0hvbGRlciwKICAgICAgICBiaW5kaW5nOiBJdGVtQ2FjaGVDaGFwdGVyQmluZGluZywKICAgICAgICBpdGVtOiBDYWNoZUNoYXB0ZXJJdGVtLAogICAgICAgIHBheWxvYWRzOiBNdXRhYmxlTGlzdDxBbnk+CiAgICApID0gYmluZGluZy5ydW4gewogICAgICAgIGlmIChwYXlsb2Fkcy5hbnkgeyBpdCA9PT0gUEFZTE9BRF9TRUxFQ1RJT04gfSkgewogICAgICAgICAgICB1cGRhdGVTZWxlY3Rpb25TdGF0ZSh0aGlzLCBpdGVtKQogICAgICAgICAgICByZXR1cm5AcnVuCiAgICAgICAgfQogICAgICAgIHR2VGl0bGUudGV4dCA9ICIke2l0ZW0uY2hhcHRlci5pbmRleCArIDF9LiAke2l0ZW0uY2hhcHRlci50aXRsZX0iCiAgICAgICAgdHZTdGF0ZS5zZXRUZXh0KGlmIChpdGVtLmNhY2hlZCkgUi5zdHJpbmcuY2FjaGVfbWFuYWdlX2NhY2hlZCBlbHNlIFIuc3RyaW5nLmNhY2hlX21hbmFnZV9ub3RfY2FjaGVkKQogICAgICAgIHVwZGF0ZVNlbGVjdGlvblN0YXRlKHRoaXMsIGl0ZW0pCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBkYXRlU2VsZWN0aW9uU3RhdGUoYmluZGluZzogSXRlbUNhY2hlQ2hhcHRlckJpbmRpbmcsIGl0ZW06IENhY2hlQ2hhcHRlckl0ZW0pID0gYmluZGluZy5ydW4gewogICAgICAgIGNiU2VsZWN0LmlzVmlzaWJsZSA9IHNlbGVjdGlvbk1vZGUKICAgICAgICBjYlNlbGVjdC5pc0NoZWNrZWQgPSBzZWxlY3RlZEtleXMuY29udGFpbnMoaXRlbS5rZXkpCiAgICAgICAgcm9vdC5pc1NlbGVjdGVkID0gc2VsZWN0ZWRLZXlzLmNvbnRhaW5zKGl0ZW0ua2V5KQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biByZWdpc3Rlckxpc3RlbmVyKGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsIGJpbmRpbmc6IEl0ZW1DYWNoZUNoYXB0ZXJCaW5kaW5nKSB7CiAgICAgICAgYmluZGluZy5yb290LnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIGdldEl0ZW0oaG9sZGVyLmxheW91dFBvc2l0aW9uKT8ubGV0KGNhbGxiYWNrOjpvbkNoYXB0ZXJDbGljaykKICAgICAgICB9CiAgICAgICAgYmluZGluZy5yb290LnNldE9uTG9uZ0NsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBnZXRJdGVtKGhvbGRlci5sYXlvdXRQb3NpdGlvbik/LmxldChjYWxsYmFjazo6b25DaGFwdGVyTG9uZ0NsaWNrKQogICAgICAgICAgICB0cnVlCiAgICAgICAgfQogICAgICAgIGJpbmRpbmcuY2JTZWxlY3Quc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgZ2V0SXRlbShob2xkZXIubGF5b3V0UG9zaXRpb24pPy5sZXQoY2FsbGJhY2s6Om9uQ2hhcHRlckNsaWNrKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2V0U2VsZWN0aW9uTW9kZShlbmFibGVkOiBCb29sZWFuKSB7CiAgICAgICAgaWYgKHNlbGVjdGlvbk1vZGUgPT0gZW5hYmxlZCkgcmV0dXJuCiAgICAgICAgc2VsZWN0aW9uTW9kZSA9IGVuYWJsZWQKICAgICAgICBpZiAoIWVuYWJsZWQpIHsKICAgICAgICAgICAgc2VsZWN0ZWRLZXlzLmNsZWFyKCkKICAgICAgICB9CiAgICAgICAgbm90aWZ5RGF0YVNldENoYW5nZWQoKQogICAgfQoKICAgIGZ1biB0b2dnbGVTZWxlY3Rpb24oaXRlbTogQ2FjaGVDaGFwdGVySXRlbSkgewogICAgICAgIGlmIChzZWxlY3RlZEtleXMuY29udGFpbnMoaXRlbS5rZXkpKSB7CiAgICAgICAgICAgIHNlbGVjdGVkS2V5cy5yZW1vdmUoaXRlbS5rZXkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgc2VsZWN0ZWRLZXlzLmFkZChpdGVtLmtleSkKICAgICAgICB9CiAgICAgICAgZ2V0SXRlbXMoKS5pbmRleE9mRmlyc3QgeyBpdC5rZXkgPT0gaXRlbS5rZXkgfQogICAgICAgICAgICAudGFrZUlmIHsgaXQgPj0gMCB9CiAgICAgICAgICAgID8ubGV0IHsgbm90aWZ5SXRlbUNoYW5nZWQoaXQsIFBBWUxPQURfU0VMRUNUSU9OKSB9CiAgICB9CgogICAgZnVuIHNlbGVjdEFsbFZpc2libGUoKSB7CiAgICAgICAgc2VsZWN0ZWRLZXlzLmNsZWFyKCkKICAgICAgICBnZXRJdGVtcygpLmZvckVhY2ggeyBzZWxlY3RlZEtleXMuYWRkKGl0LmtleSkgfQogICAgICAgIG5vdGlmeURhdGFTZXRDaGFuZ2VkKCkKICAgIH0KCiAgICBmdW4gY2xlYXJTZWxlY3Rpb24oKSB7CiAgICAgICAgc2VsZWN0ZWRLZXlzLmNsZWFyKCkKICAgICAgICBub3RpZnlEYXRhU2V0Q2hhbmdlZCgpCiAgICB9CgogICAgZnVuIGdldFNlbGVjdGVkSXRlbXMoKTogTGlzdDxDYWNoZUNoYXB0ZXJJdGVtPiB7CiAgICAgICAgaWYgKHNlbGVjdGVkS2V5cy5pc0VtcHR5KCkpIHJldHVybiBlbXB0eUxpc3QoKQogICAgICAgIHJldHVybiBnZXRJdGVtcygpLmZpbHRlciB7IHNlbGVjdGVkS2V5cy5jb250YWlucyhpdC5rZXkpIH0KICAgIH0KCiAgICBpbnRlcmZhY2UgQ2FsbGJhY2sgewogICAgICAgIGZ1biBvbkNoYXB0ZXJDbGljayhpdGVtOiBDYWNoZUNoYXB0ZXJJdGVtKQogICAgICAgIGZ1biBvbkNoYXB0ZXJMb25nQ2xpY2soaXRlbTogQ2FjaGVDaGFwdGVySXRlbSkKICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgdmFsIFBBWUxPQURfU0VMRUNUSU9OID0gQW55KCkKICAgIH0KfQoKcHJpdmF0ZSB2YWwgQ2FjaGVDaGFwdGVySXRlbS5rZXk6IFN0cmluZwogICAgZ2V0KCkgPSAiJHtjaGFwdGVyLmJvb2tVcmx9XHUwMDAwJHtjaGFwdGVyLmluZGV4fVx1MDAwMCR7Y2hhcHRlci51cmx9Igo=
+package io.legado.app.ui.book.cache
+
+import android.content.Context
+import android.view.ViewGroup
+import androidx.core.view.isVisible
+import androidx.recyclerview.widget.DiffUtil
+import io.legado.app.R
+import io.legado.app.base.adapter.DiffRecyclerAdapter
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.databinding.ItemCacheChapterBinding
+
+class CacheChapterAdapter(
+    context: Context,
+    private val callback: Callback
+) :
+    DiffRecyclerAdapter<CacheChapterItem, ItemCacheChapterBinding>(context) {
+
+    private val selectedKeys = linkedSetOf<String>()
+    var selectionMode: Boolean = false
+        private set
+
+    override val diffItemCallback: DiffUtil.ItemCallback<CacheChapterItem> =
+        object : DiffUtil.ItemCallback<CacheChapterItem>() {
+            override fun areItemsTheSame(oldItem: CacheChapterItem, newItem: CacheChapterItem): Boolean {
+                return oldItem.chapter.bookUrl == newItem.chapter.bookUrl &&
+                    oldItem.chapter.url == newItem.chapter.url
+            }
+
+            override fun areContentsTheSame(oldItem: CacheChapterItem, newItem: CacheChapterItem): Boolean {
+                return oldItem.chapter.title == newItem.chapter.title &&
+                    oldItem.chapter.index == newItem.chapter.index &&
+                    oldItem.cached == newItem.cached
+            }
+        }
+
+    override fun getViewBinding(parent: ViewGroup): ItemCacheChapterBinding {
+        return ItemCacheChapterBinding.inflate(inflater, parent, false)
+    }
+
+    override fun convert(
+        holder: ItemViewHolder,
+        binding: ItemCacheChapterBinding,
+        item: CacheChapterItem,
+        payloads: MutableList<Any>
+    ) = binding.run {
+        if (payloads.any { it === PAYLOAD_SELECTION }) {
+            updateSelectionState(this, item)
+            return@run
+        }
+        tvTitle.text = "${item.chapter.index + 1}. ${item.chapter.title}"
+        tvState.setText(if (item.cached) R.string.cache_manage_cached else R.string.cache_manage_not_cached)
+        updateSelectionState(this, item)
+    }
+
+    private fun updateSelectionState(binding: ItemCacheChapterBinding, item: CacheChapterItem) = binding.run {
+        cbSelect.isVisible = selectionMode
+        cbSelect.isChecked = selectedKeys.contains(item.key)
+        root.isSelected = selectedKeys.contains(item.key)
+    }
+
+    override fun registerListener(holder: ItemViewHolder, binding: ItemCacheChapterBinding) {
+        binding.root.setOnClickListener {
+            getItem(holder.layoutPosition)?.let(callback::onChapterClick)
+        }
+        binding.root.setOnLongClickListener {
+            getItem(holder.layoutPosition)?.let(callback::onChapterLongClick)
+            true
+        }
+        binding.cbSelect.setOnClickListener {
+            getItem(holder.layoutPosition)?.let(callback::onChapterClick)
+        }
+    }
+
+    fun setSelectionMode(enabled: Boolean) {
+        if (selectionMode == enabled) return
+        selectionMode = enabled
+        if (!enabled) {
+            selectedKeys.clear()
+        }
+        notifyDataSetChanged()
+    }
+
+    fun toggleSelection(item: CacheChapterItem) {
+        if (selectedKeys.contains(item.key)) {
+            selectedKeys.remove(item.key)
+        } else {
+            selectedKeys.add(item.key)
+        }
+        getItems().indexOfFirst { it.key == item.key }
+            .takeIf { it >= 0 }
+            ?.let { notifyItemChanged(it, PAYLOAD_SELECTION) }
+    }
+
+    fun selectAllVisible() {
+        selectedKeys.clear()
+        getItems().forEach { selectedKeys.add(it.key) }
+        notifyDataSetChanged()
+    }
+
+    fun clearSelection() {
+        selectedKeys.clear()
+        notifyDataSetChanged()
+    }
+
+    fun getSelectedItems(): List<CacheChapterItem> {
+        if (selectedKeys.isEmpty()) return emptyList()
+        return getItems().filter { selectedKeys.contains(it.key) }
+    }
+
+    interface Callback {
+        fun onChapterClick(item: CacheChapterItem)
+        fun onChapterLongClick(item: CacheChapterItem)
+    }
+
+    private companion object {
+        private val PAYLOAD_SELECTION = Any()
+    }
+}
+
+private val CacheChapterItem.key: String
+    get() = "${chapter.bookUrl}\u0000${chapter.index}\u0000${chapter.url}"

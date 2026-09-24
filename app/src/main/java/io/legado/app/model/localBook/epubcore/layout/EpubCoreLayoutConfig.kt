@@ -1,1 +1,77 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQKCmltcG9ydCBhbmRyb2lkLnRleHQuTGF5b3V0CmltcG9ydCBhbmRyb2lkLnRleHQuVGV4dFBhaW50CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZS5FcHViUmVhZGVyVGVtcGxhdGUKCmRhdGEgY2xhc3MgRXB1YkNvcmVMYXlvdXRDb25maWcoCiAgICB2YWwgcGFnZVdpZHRoUHg6IEludCwKICAgIHZhbCBwYWdlSGVpZ2h0UHg6IEludCwKICAgIHZhbCBwYWRkaW5nTGVmdFB4OiBJbnQgPSAwLAogICAgdmFsIHBhZGRpbmdUb3BQeDogSW50ID0gMCwKICAgIHZhbCBwYWRkaW5nUmlnaHRQeDogSW50ID0gMCwKICAgIHZhbCBwYWRkaW5nQm90dG9tUHg6IEludCA9IDAsCiAgICB2YWwgcmVhZGVyUGFkZGluZ0xlZnRQeDogSW50ID0gMCwKICAgIHZhbCByZWFkZXJQYWRkaW5nVG9wUHg6IEludCA9IDAsCiAgICB2YWwgcmVhZGVyUGFkZGluZ1JpZ2h0UHg6IEludCA9IDAsCiAgICB2YWwgcmVhZGVyUGFkZGluZ0JvdHRvbVB4OiBJbnQgPSAwLAogICAgdmFsIHJlYWRlclNhZmVJbnNldExlZnRQeDogSW50ID0gMCwKICAgIHZhbCByZWFkZXJTYWZlSW5zZXRUb3BQeDogSW50ID0gMCwKICAgIHZhbCByZWFkZXJTYWZlSW5zZXRSaWdodFB4OiBJbnQgPSAwLAogICAgdmFsIHJlYWRlclNhZmVJbnNldEJvdHRvbVB4OiBJbnQgPSAwLAogICAgdmFsIHBhcmFncmFwaFNwYWNpbmdQeDogRmxvYXQgPSAxNmYsCiAgICB2YWwgcGFyYWdyYXBoSW5kZW50UHg6IEZsb2F0ID0gMGYsCiAgICB2YWwgdGV4dFBhaW50OiBUZXh0UGFpbnQsCiAgICB2YWwgdGV4dEZvbnRXZWlnaHQ6IEludCA9IDQwMCwKICAgIHZhbCB0ZXh0Rm9udEl0YWxpYzogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIHJlYWRlckZvbnRGYW1pbHk6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIHJlYWRlckZvbnRVcmw6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIHJlYWRlckZvbnRQYXRoOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCByZWFkZXJGb250UmV2aXNpb246IFN0cmluZz8gPSBudWxsLAogICAgdmFsIHJlYWRlckZvbnRNaW1lVHlwZTogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgcmVhZGVyRm9udExlbmd0aDogTG9uZz8gPSBudWxsLAogICAgdmFsIHJlYWRlckZvbnRPdmVycmlkZVB1Ymxpc2hlcjogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGFsaWdubWVudDogTGF5b3V0LkFsaWdubWVudCA9IExheW91dC5BbGlnbm1lbnQuQUxJR05fTk9STUFMLAogICAgdmFsIHRleHRGdWxsSnVzdGlmeTogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIHRleHRCb3R0b21KdXN0aWZ5OiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBsaW5lSGVpZ2h0UHg6IEZsb2F0ID0gdGV4dFBhaW50LnRleHRTaXplLAogICAgdmFsIHNjcm9sbE1vZGU6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBiYWNrZ3JvdW5kQ29sb3I6IEludCA9IENvbG9yLldISVRFLAogICAgdmFsIHNlbGVjdGlvbkNvbG9yOiBJbnQgPSBDb2xvci5hcmdiKDIwLCAwLCAwLCAwKSwKICAgIHZhbCByZWFkZXJCYWNrZ3JvdW5kSW1hZ2U6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCByZWFkZXJDaHJvbWU6IEVwdWJSZWFkZXJDaHJvbWVDb25maWcgPSBFcHViUmVhZGVyQ2hyb21lQ29uZmlnLkRJU0FCTEVELAogICAgdmFsIHJlYWRlclRlbXBsYXRlOiBFcHViUmVhZGVyVGVtcGxhdGU/ID0gbnVsbAopIHsKICAgIHZhbCBob3Jpem9udGFsUGFkZGluZ1B4OiBJbnQKICAgICAgICBnZXQoKSA9IHBhZGRpbmdMZWZ0UHggKyBwYWRkaW5nUmlnaHRQeAoKICAgIHZhbCB2ZXJ0aWNhbFBhZGRpbmdQeDogSW50CiAgICAgICAgZ2V0KCkgPSBwYWRkaW5nVG9wUHggKyBwYWRkaW5nQm90dG9tUHgKCiAgICB2YWwgY29udGVudFdpZHRoUHg6IEludAogICAgICAgIGdldCgpID0gKHBhZ2VXaWR0aFB4IC0gaG9yaXpvbnRhbFBhZGRpbmdQeCkuY29lcmNlQXRMZWFzdCgxKQoKICAgIHZhbCBjb250ZW50SGVpZ2h0UHg6IEludAogICAgICAgIGdldCgpID0gKAogICAgICAgICAgICBwYWdlSGVpZ2h0UHggLSB2ZXJ0aWNhbFBhZGRpbmdQeCAtCiAgICAgICAgICAgICAgICByZWFkZXJDaHJvbWUucmVzZXJ2ZWRIZWFkZXJIZWlnaHRQeCAtIHJlYWRlckNocm9tZS5yZXNlcnZlZEZvb3RlckhlaWdodFB4CiAgICAgICAgICAgICkuY29lcmNlQXRMZWFzdCgxKQoKICAgIHZhbCByZWFkZXJDb250ZW50UGFkZGluZ1RvcFB4OiBJbnQKICAgICAgICBnZXQoKSA9IHJlYWRlclBhZGRpbmdUb3BQeCArIHJlYWRlckNocm9tZS5yZXNlcnZlZEhlYWRlckhlaWdodFB4CgogICAgdmFsIHJlYWRlckNvbnRlbnRQYWRkaW5nQm90dG9tUHg6IEludAogICAgICAgIGdldCgpID0gcmVhZGVyUGFkZGluZ0JvdHRvbVB4ICsgcmVhZGVyQ2hyb21lLnJlc2VydmVkRm9vdGVySGVpZ2h0UHgKCiAgICAvKioKICAgICAqIEVtcHR5IGZvciB0aGUgZGlzYWJsZWQvZGVmYXVsdCBjb250cmFjdCBzbyBleGlzdGluZyBjaGFwdGVyIGtleXMgcmVtYWluCiAgICAgKiBieXRlLWZvci1ieXRlIGNvbXBhdGlibGUgdW50aWwgY2hyb21lIGdlb21ldHJ5IGlzIGFjdHVhbGx5IGluIHVzZS4KICAgICAqLwogICAgdmFsIHJlYWRlckNocm9tZUdlb21ldHJ5S2V5OiBTdHJpbmcKICAgICAgICBnZXQoKSA9IHJlYWRlckNocm9tZS50YWtlSWYgewogICAgICAgICAgICBpdC5yZXNlcnZlZEhlYWRlckhlaWdodFB4ID4gMCB8fCBpdC5yZXNlcnZlZEZvb3RlckhlaWdodFB4ID4gMAogICAgICAgIH0/Lmdlb21ldHJ5S2V5KCkub3JFbXB0eSgpCgogICAgdmFsIHJlYWRlclRlbXBsYXRlS2V5OiBTdHJpbmcgPSByZWFkZXJUZW1wbGF0ZT8uY29udGVudEhhc2goKS5vckVtcHR5KCkKfQo=
+package io.legado.app.model.localBook.epubcore.layout
+
+import android.text.Layout
+import android.text.TextPaint
+import android.graphics.Color
+import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplate
+
+data class EpubCoreLayoutConfig(
+    val pageWidthPx: Int,
+    val pageHeightPx: Int,
+    val paddingLeftPx: Int = 0,
+    val paddingTopPx: Int = 0,
+    val paddingRightPx: Int = 0,
+    val paddingBottomPx: Int = 0,
+    val readerPaddingLeftPx: Int = 0,
+    val readerPaddingTopPx: Int = 0,
+    val readerPaddingRightPx: Int = 0,
+    val readerPaddingBottomPx: Int = 0,
+    val readerSafeInsetLeftPx: Int = 0,
+    val readerSafeInsetTopPx: Int = 0,
+    val readerSafeInsetRightPx: Int = 0,
+    val readerSafeInsetBottomPx: Int = 0,
+    val paragraphSpacingPx: Float = 16f,
+    val paragraphIndentPx: Float = 0f,
+    val textPaint: TextPaint,
+    val textFontWeight: Int = 400,
+    val textFontItalic: Boolean = false,
+    val readerFontFamily: String? = null,
+    val readerFontUrl: String? = null,
+    val readerFontPath: String? = null,
+    val readerFontRevision: String? = null,
+    val readerFontMimeType: String? = null,
+    val readerFontLength: Long? = null,
+    val readerFontOverridePublisher: Boolean = false,
+    val alignment: Layout.Alignment = Layout.Alignment.ALIGN_NORMAL,
+    val textFullJustify: Boolean = false,
+    val textBottomJustify: Boolean = true,
+    val lineHeightPx: Float = textPaint.textSize,
+    val scrollMode: Boolean = false,
+    val backgroundColor: Int = Color.WHITE,
+    val selectionColor: Int = Color.argb(20, 0, 0, 0),
+    val readerBackgroundImage: Boolean = false,
+    val readerChrome: EpubReaderChromeConfig = EpubReaderChromeConfig.DISABLED,
+    val readerTemplate: EpubReaderTemplate? = null
+) {
+    val horizontalPaddingPx: Int
+        get() = paddingLeftPx + paddingRightPx
+
+    val verticalPaddingPx: Int
+        get() = paddingTopPx + paddingBottomPx
+
+    val contentWidthPx: Int
+        get() = (pageWidthPx - horizontalPaddingPx).coerceAtLeast(1)
+
+    val contentHeightPx: Int
+        get() = (
+            pageHeightPx - verticalPaddingPx -
+                readerChrome.reservedHeaderHeightPx - readerChrome.reservedFooterHeightPx
+            ).coerceAtLeast(1)
+
+    val readerContentPaddingTopPx: Int
+        get() = readerPaddingTopPx + readerChrome.reservedHeaderHeightPx
+
+    val readerContentPaddingBottomPx: Int
+        get() = readerPaddingBottomPx + readerChrome.reservedFooterHeightPx
+
+    /**
+     * Empty for the disabled/default contract so existing chapter keys remain
+     * byte-for-byte compatible until chrome geometry is actually in use.
+     */
+    val readerChromeGeometryKey: String
+        get() = readerChrome.takeIf {
+            it.reservedHeaderHeightPx > 0 || it.reservedFooterHeightPx > 0
+        }?.geometryKey().orEmpty()
+
+    val readerTemplateKey: String = readerTemplate?.contentHash().orEmpty()
+}

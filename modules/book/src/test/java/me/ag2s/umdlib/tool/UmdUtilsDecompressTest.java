@@ -1,1 +1,91 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi50b29sOwoKaW1wb3J0IG9yZy5qdW5pdC5UZXN0OwoKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5T3V0cHV0U3RyZWFtOwppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsKaW1wb3J0IGphdmEudXRpbC5BcnJheXM7CmltcG9ydCBqYXZhLnV0aWwuemlwLkRlZmxhdGVyOwppbXBvcnQgamF2YS51dGlsLnppcC5EZWZsYXRlck91dHB1dFN0cmVhbTsKCmltcG9ydCBzdGF0aWMgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRBcnJheUVxdWFsczsKCnB1YmxpYyBjbGFzcyBVbWRVdGlsc0RlY29tcHJlc3NUZXN0IHsKCiAgICBAVGVzdAogICAgcHVibGljIHZvaWQgZW1wdHlEYXRhTWF5VXNlWmVyb0xpbWl0KCkgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMobmV3IGJ5dGVbMF0sIFVtZFV0aWxzLmRlY29tcHJlc3MoY29tcHJlc3MobmV3IGJ5dGVbMF0pLCAwKSk7CiAgICB9CgogICAgQFRlc3QoZXhwZWN0ZWQgPSBJT0V4Y2VwdGlvbi5jbGFzcykKICAgIHB1YmxpYyB2b2lkIHplcm9MaW1pdFJlamVjdHNOb25FbXB0eURhdGEoKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBVbWRVdGlscy5kZWNvbXByZXNzKGNvbXByZXNzKG5ldyBieXRlW117MX0pLCAwKTsKICAgIH0KCiAgICBAVGVzdChleHBlY3RlZCA9IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbi5jbGFzcykKICAgIHB1YmxpYyB2b2lkIG5lZ2F0aXZlTGltaXRJc1JlamVjdGVkKCkgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgVW1kVXRpbHMuZGVjb21wcmVzcyhjb21wcmVzcyhuZXcgYnl0ZVswXSksIC0xKTsKICAgIH0KCiAgICBAVGVzdAogICAgcHVibGljIHZvaWQgbGVnYWN5RW50cnlQb2ludFJlbWFpbnNDb21wYXRpYmxlKCkgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgYnl0ZVtdIG9yaWdpbmFsID0gImxlZ2FjeSIuZ2V0Qnl0ZXMoamF2YS5uaW8uY2hhcnNldC5TdGFuZGFyZENoYXJzZXRzLlVURl84KTsKCiAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMob3JpZ2luYWwsIFVtZFV0aWxzLmRlY29tcHJlc3MoY29tcHJlc3Mob3JpZ2luYWwpKSk7CiAgICB9CgogICAgQFRlc3QKICAgIHB1YmxpYyB2b2lkIHZhbGlkRGF0YU1heUV4YWN0bHlGaWxsTGltaXQoKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBieXRlW10gb3JpZ2luYWwgPSBuZXcgYnl0ZVsxNl8zODRdOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgb3JpZ2luYWwubGVuZ3RoOyBpKyspIHsKICAgICAgICAgICAgb3JpZ2luYWxbaV0gPSAoYnl0ZSkgaTsKICAgICAgICB9CgogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKG9yaWdpbmFsLCBVbWRVdGlscy5kZWNvbXByZXNzKGNvbXByZXNzKG9yaWdpbmFsKSwgb3JpZ2luYWwubGVuZ3RoKSk7CiAgICB9CgogICAgQFRlc3QoZXhwZWN0ZWQgPSBJT0V4Y2VwdGlvbi5jbGFzcykKICAgIHB1YmxpYyB2b2lkIG91dHB1dEJleW9uZExpbWl0SXNSZWplY3RlZCgpIHRocm93cyBFeGNlcHRpb24gewogICAgICAgIGJ5dGVbXSBvcmlnaW5hbCA9IG5ldyBieXRlWzEwMjQgKiAxMDI0XTsKCiAgICAgICAgVW1kVXRpbHMuZGVjb21wcmVzcyhjb21wcmVzcyhvcmlnaW5hbCksIDY0ICogMTAyNCk7CiAgICB9CgogICAgQFRlc3QodGltZW91dCA9IDEwMDAsIGV4cGVjdGVkID0gSU9FeGNlcHRpb24uY2xhc3MpCiAgICBwdWJsaWMgdm9pZCB0cnVuY2F0ZWRJbnB1dEZhaWxzV2l0aG91dExvb3BpbmcoKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBieXRlW10gY29tcHJlc3NlZCA9IGNvbXByZXNzKCJjb250ZW50Ii5nZXRCeXRlcyhqYXZhLm5pby5jaGFyc2V0LlN0YW5kYXJkQ2hhcnNldHMuVVRGXzgpKTsKCiAgICAgICAgVW1kVXRpbHMuZGVjb21wcmVzcyhBcnJheXMuY29weU9mKGNvbXByZXNzZWQsIGNvbXByZXNzZWQubGVuZ3RoIC0gMSksIDEwMjQpOwogICAgfQoKICAgIEBUZXN0KHRpbWVvdXQgPSAxMDAwLCBleHBlY3RlZCA9IElPRXhjZXB0aW9uLmNsYXNzKQogICAgcHVibGljIHZvaWQgcHJlc2V0RGljdGlvbmFyeUZhaWxzV2l0aG91dExvb3BpbmcoKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBieXRlW10gZGljdGlvbmFyeSA9ICJzaGFyZWQgZGljdGlvbmFyeSIuZ2V0Qnl0ZXMoamF2YS5uaW8uY2hhcnNldC5TdGFuZGFyZENoYXJzZXRzLlVURl84KTsKICAgICAgICBieXRlW10gZGF0YSA9ICJzaGFyZWQgZGljdGlvbmFyeSBjb250ZW50Ii5nZXRCeXRlcyhqYXZhLm5pby5jaGFyc2V0LlN0YW5kYXJkQ2hhcnNldHMuVVRGXzgpOwogICAgICAgIERlZmxhdGVyIGRlZmxhdGVyID0gbmV3IERlZmxhdGVyKCk7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgZGVmbGF0ZXIuc2V0RGljdGlvbmFyeShkaWN0aW9uYXJ5KTsKICAgICAgICAgICAgZGVmbGF0ZXIuc2V0SW5wdXQoZGF0YSk7CiAgICAgICAgICAgIGRlZmxhdGVyLmZpbmlzaCgpOwogICAgICAgICAgICBieXRlW10gY29tcHJlc3NlZCA9IG5ldyBieXRlWzEyOF07CiAgICAgICAgICAgIGludCBsZW5ndGggPSBkZWZsYXRlci5kZWZsYXRlKGNvbXByZXNzZWQpOwoKICAgICAgICAgICAgVW1kVXRpbHMuZGVjb21wcmVzcyhBcnJheXMuY29weU9mKGNvbXByZXNzZWQsIGxlbmd0aCksIDEwMjQpOwogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIGRlZmxhdGVyLmVuZCgpOwogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdChleHBlY3RlZCA9IElPRXhjZXB0aW9uLmNsYXNzKQogICAgcHVibGljIHZvaWQgY29ycnVwdElucHV0SXNSZXBvcnRlZEFzSW9GYWlsdXJlKCkgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgVW1kVXRpbHMuZGVjb21wcmVzcyhuZXcgYnl0ZVtdezEsIDIsIDMsIDR9LCAxMDI0KTsKICAgIH0KCiAgICBwcml2YXRlIGJ5dGVbXSBjb21wcmVzcyhieXRlW10gZGF0YSkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBCeXRlQXJyYXlPdXRwdXRTdHJlYW0gb3V0cHV0ID0gbmV3IEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpOwogICAgICAgIHRyeSAoRGVmbGF0ZXJPdXRwdXRTdHJlYW0gZGVmbGF0ZXIgPSBuZXcgRGVmbGF0ZXJPdXRwdXRTdHJlYW0ob3V0cHV0KSkgewogICAgICAgICAgICBkZWZsYXRlci53cml0ZShkYXRhKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG91dHB1dC50b0J5dGVBcnJheSgpOwogICAgfQp9Cg==
+package me.ag2s.umdlib.tool;
+
+import org.junit.Test;
+
+import java.io.ByteArrayOutputStream;
+import java.io.IOException;
+import java.util.Arrays;
+import java.util.zip.Deflater;
+import java.util.zip.DeflaterOutputStream;
+
+import static org.junit.Assert.assertArrayEquals;
+
+public class UmdUtilsDecompressTest {
+
+    @Test
+    public void emptyDataMayUseZeroLimit() throws Exception {
+        assertArrayEquals(new byte[0], UmdUtils.decompress(compress(new byte[0]), 0));
+    }
+
+    @Test(expected = IOException.class)
+    public void zeroLimitRejectsNonEmptyData() throws Exception {
+        UmdUtils.decompress(compress(new byte[]{1}), 0);
+    }
+
+    @Test(expected = IllegalArgumentException.class)
+    public void negativeLimitIsRejected() throws Exception {
+        UmdUtils.decompress(compress(new byte[0]), -1);
+    }
+
+    @Test
+    public void legacyEntryPointRemainsCompatible() throws Exception {
+        byte[] original = "legacy".getBytes(java.nio.charset.StandardCharsets.UTF_8);
+
+        assertArrayEquals(original, UmdUtils.decompress(compress(original)));
+    }
+
+    @Test
+    public void validDataMayExactlyFillLimit() throws Exception {
+        byte[] original = new byte[16_384];
+        for (int i = 0; i < original.length; i++) {
+            original[i] = (byte) i;
+        }
+
+        assertArrayEquals(original, UmdUtils.decompress(compress(original), original.length));
+    }
+
+    @Test(expected = IOException.class)
+    public void outputBeyondLimitIsRejected() throws Exception {
+        byte[] original = new byte[1024 * 1024];
+
+        UmdUtils.decompress(compress(original), 64 * 1024);
+    }
+
+    @Test(timeout = 1000, expected = IOException.class)
+    public void truncatedInputFailsWithoutLooping() throws Exception {
+        byte[] compressed = compress("content".getBytes(java.nio.charset.StandardCharsets.UTF_8));
+
+        UmdUtils.decompress(Arrays.copyOf(compressed, compressed.length - 1), 1024);
+    }
+
+    @Test(timeout = 1000, expected = IOException.class)
+    public void presetDictionaryFailsWithoutLooping() throws Exception {
+        byte[] dictionary = "shared dictionary".getBytes(java.nio.charset.StandardCharsets.UTF_8);
+        byte[] data = "shared dictionary content".getBytes(java.nio.charset.StandardCharsets.UTF_8);
+        Deflater deflater = new Deflater();
+        try {
+            deflater.setDictionary(dictionary);
+            deflater.setInput(data);
+            deflater.finish();
+            byte[] compressed = new byte[128];
+            int length = deflater.deflate(compressed);
+
+            UmdUtils.decompress(Arrays.copyOf(compressed, length), 1024);
+        } finally {
+            deflater.end();
+        }
+    }
+
+    @Test(expected = IOException.class)
+    public void corruptInputIsReportedAsIoFailure() throws Exception {
+        UmdUtils.decompress(new byte[]{1, 2, 3, 4}, 1024);
+    }
+
+    private byte[] compress(byte[] data) throws IOException {
+        ByteArrayOutputStream output = new ByteArrayOutputStream();
+        try (DeflaterOutputStream deflater = new DeflaterOutputStream(output)) {
+            deflater.write(data);
+        }
+        return output.toByteArray();
+    }
+}

@@ -1,1 +1,40 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBCYXNlIEVsZW1lbnQgTW9kdWxlICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1iYXNlLTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDA1IFczQyAoTUlULCBFUkNJTSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLWJhc2UtMS5tb2QsdiAxLjEgMjAxMC8wNy8yOSAxMzo0Mjo0NiBiZXJ0YWlscyBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VMRU1FTlRTIFhIVE1MIEJhc2UgRWxlbWVudCAxLjAvL0VOIgogICAgICAgICAgIFNZU1RFTSAiaHR0cDovL3d3dy53My5vcmcvTWFya1VwL0RURC94aHRtbC1iYXNlLTEubW9kIgoKICAgICAgICAgUmV2aXNpb25zOgogICAgICAgICAobm9uZSkKICAgICAgICAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBCYXNlIGVsZW1lbnQKCiAgICAgICAgICAgIGJhc2UKCiAgICAgICAgIFRoaXMgbW9kdWxlIGRlY2xhcmVzIHRoZSBiYXNlIGVsZW1lbnQgdHlwZSBhbmQgaXRzIGF0dHJpYnV0ZXMsCiAgICAgICAgIHVzZWQgdG8gZGVmaW5lIGEgYmFzZSBVUkkgYWdhaW5zdCB3aGljaCByZWxhdGl2ZSBVUklzIGluIHRoZQogICAgICAgICBkb2N1bWVudCB3aWxsIGJlIHJlc29sdmVkLgoKICAgICAgICAgTm90ZSB0aGF0IHRoaXMgbW9kdWxlIGFsc28gcmVkZWNsYXJlcyB0aGUgY29udGVudCBtb2RlbCBmb3IKICAgICAgICAgdGhlIGhlYWQgZWxlbWVudCB0byBpbmNsdWRlIHRoZSBiYXNlIGVsZW1lbnQuCiAgICAtLT4KCiAgICA8IS0tIGJhc2U6IERvY3VtZW50IEJhc2UgVVJJIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IUVOVElUWSAlIGJhc2UuZWxlbWVudCAgIklOQ0xVREUiID48IVslYmFzZS5lbGVtZW50O1s8IUVOVElUWSAlIGJhc2UuY29udGVudCAgIkVNUFRZIiA+PCFFTlRJVFkgJSBiYXNlLnFuYW1lICAiYmFzZSIgPjwhRUxFTUVOVCAlYmFzZS5xbmFtZTsgICViYXNlLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBiYXNlLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBiYXNlLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJWJhc2UuYXR0bGlzdDtbPCFBVFRMSVNUICViYXNlLnFuYW1lOyVYSFRNTC54bWxucy5hdHRyaWI7aHJlZiAgICAgICAgICVVUkkuZGF0YXR5cGU7ICAgICAgICAgICAjUkVRVUlSRUQ+PCEtLSBlbmQgb2YgYmFzZS5hdHRsaXN0IC0tPl1dPgoKICAgIDwhRU5USVRZICUgaGVhZC5jb250ZW50IiggJUhlYWRPcHRzLm1peDssCiAgICAgKCAoICV0aXRsZS5xbmFtZTssICVIZWFkT3B0cy5taXg7LCAoICViYXNlLnFuYW1lOywgJUhlYWRPcHRzLm1peDsgKT8gKQogICAgIHwgKCAlYmFzZS5xbmFtZTssICVIZWFkT3B0cy5taXg7LCAoICV0aXRsZS5xbmFtZTssICVIZWFkT3B0cy5taXg7ICkpKSkiPgoKICAgIDwhLS0gZW5kIG9mIHhodG1sLWJhc2UtMS5tb2QgLS0+Cg==
+<!-- ...................................................................... -->
+    <!-- XHTML Base Element Module  ........................................... -->
+    <!-- file: xhtml-base-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-base-1.mod,v 1.1 2010/07/29 13:42:46 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Base Element 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-base-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Base element
+
+            base
+
+         This module declares the base element type and its attributes,
+         used to define a base URI against which relative URIs in the
+         document will be resolved.
+
+         Note that this module also redeclares the content model for
+         the head element to include the base element.
+    -->
+
+    <!-- base: Document Base URI ........................... -->
+
+    <!ENTITY % base.element  "INCLUDE" ><![%base.element;[<!ENTITY % base.content  "EMPTY" ><!ENTITY % base.qname  "base" ><!ELEMENT %base.qname;  %base.content; ><!-- end of base.element -->]]>
+
+    <!ENTITY % base.attlist  "INCLUDE" ><![%base.attlist;[<!ATTLIST %base.qname;%XHTML.xmlns.attrib;href         %URI.datatype;           #REQUIRED><!-- end of base.attlist -->]]>
+
+    <!ENTITY % head.content"( %HeadOpts.mix;,
+     ( ( %title.qname;, %HeadOpts.mix;, ( %base.qname;, %HeadOpts.mix; )? )
+     | ( %base.qname;, %HeadOpts.mix;, ( %title.qname;, %HeadOpts.mix; ))))">
+
+    <!-- end of xhtml-base-1.mod -->

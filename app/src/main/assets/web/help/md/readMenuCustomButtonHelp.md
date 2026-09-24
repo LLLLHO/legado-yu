@@ -1,1 +1,94 @@
-IyDoh6rlrprkuYnmjInplK4KCuiHquWumuS5ieaMiemUrueUqOS6jue7meato+aWh+iPnOWNleWinuWKoOWPr+aJp+ihjOaMiemSruOAguWug+eUseS4pOmDqOWIhue7hOaIkO+8mgoKLSBg5oyJ6ZKuIEpTYO+8muefreaMieaJp+ihjO+8jOW/hemhu+WumuS5iSBgZnVuY3Rpb24gcnVuKClgCi0gYOeZu+W9lSBVSSAvIOeZu+W9lSBVUkxg77ya6ZW/5oyJ6L+b5YWl55m75b2V5rWB56iLCgojIyDop6blj5HmlrnlvI8KCiMjIyDnn63mjIkKCueCueWHu+aMiemUruaXtuaJp+ihjCBgZnVuY3Rpb24gcnVuKClg44CCCgrlj6/nlKjlr7nosaHvvJoKCi0gYGJvb2tg77ya5b2T5YmN5Lmm57GNCi0gYGNoYXB0ZXJg77ya5b2T5YmN56ug6IqCCi0gYGNvbnRlbnRg44CBYHNyY2DjgIFgcmVzdWx0YO+8muW9k+WJjeeroOiKguato+aWhwotIGB0aXRsZWDvvJrlvZPliY3nq6DoioLmoIfpopgKLSBgYmFzZVVybGDvvJrlvZPliY3nq6DoioLor7fmsYLlnLDlnYAKLSBgYm9va1NvdXJjZWDjgIFgcmVhZFNvdXJjZWDvvJrlvZPliY3pmIXor7vkuabmupAKLSBgYnV0dG9uYO+8muiHquWumuS5ieaMiemUruacrOi6qwotIGBzb3VyY2Vg77ya5oyJ6ZSu5omn6KGM5LiK5LiL5paHCi0gYGphdmFg77ya6L6F5Yqp5a+56LGhCi0gYGNhY2hlYOOAgWBjb29raWVg77ya57yT5a2Y5LiOIENvb2tpZSDlt6XlhbcKCiMjIyDplb/mjIkKCumVv+aMieaMiemUruS8mui/m+WFpeeZu+W9leeVjOmdou+8mgoKLSBgbG9naW5VaWAg6LSf6LSj55Sf5oiQ55m75b2V6KGo5Y2VCi0g54K55Ye755m75b2V5oyJ6ZKu5ZCO5omn6KGMIGBsb2dpblVybGAg5Lit55qEIGBmdW5jdGlvbiBsb2dpbigpYAotIOWmguaenCBgbG9naW5VaWAg5Li656m677yM5Lmf5Y+v5Lul5Y+q5YaZIGBsb2dpblVybGAKCumVv+aMieeZu+W9leWPr+eUqOWvueixoe+8mgoKLSBgYm9va2AKLSBgY2hhcHRlcmAKLSBgcmVzdWx0YO+8muihqOWNleaVsOaNriBNYXAKLSBgaXNMb25nQ2xpY2tg77ya5piv5ZCm6ZW/5oyJ6Kem5Y+RCi0gYHNvdXJjZWAKLSBgamF2YWAKLSBgY2FjaGVgCi0gYGNvb2tpZWAKCiMjIGBsb2dpblVpYCDlhpnms5UKCmBsb2dpblVpYCDph4zlpoLmnpzopoHlhpnlm7rlrprmloflrZfvvIzlv4XpobvnlKjljZXlvJXlj7fljIXotbfmnaXvvIzlkKbliJnkvJrooqvlvZPmiJAgSlMg6KGo6L6+5byP5omn6KGM44CCCgrmraPnoa7lhpnms5XvvJoKCmBgYGpzCkBqczoKSlNPTi5zdHJpbmdpZnkoWwogIHtuYW1lOiJib29rTmFtZSIsIHR5cGU6InRleHQiLCB2aWV3TmFtZToiJ+S5puWQjSciLCBkZWZhdWx0OmJvb2sgPyBib29rLm5hbWUgOiAiIn0sCiAge25hbWU6ImNoYXB0ZXJUaXRsZSIsIHR5cGU6InRleHQiLCB2aWV3TmFtZToiJ+eroOiKguWQjSciLCBkZWZhdWx0OmNoYXB0ZXIgPyBjaGFwdGVyLnRpdGxlIDogIiJ9LAogIHtuYW1lOiJzdWJtaXQiLCB0eXBlOiJidXR0b24iLCB2aWV3TmFtZToiJ+aPkOS6pCciLCBhY3Rpb246ImphdmEudG9hc3QoSlNPTi5zdHJpbmdpZnkocmVzdWx0KSkifQpdKQpgYGAKCiMjIOa1i+ivleS+i+eoiwoKIyMjIOaMiemSriBKUwoKYGBganMKZnVuY3Rpb24gcnVuKCkgewogIGphdmEudG9hc3QoCiAgICAi5Lmm5ZCN77yaIiArIChib29rID8gYm9vay5uYW1lIDogImJvb2s9bnVsbCIpICsKICAgICJcbueroOiKgu+8miIgKyAoY2hhcHRlciA/IGNoYXB0ZXIudGl0bGUgOiAiY2hhcHRlcj1udWxsIikgKwogICAgIlxu5q2j5paH6ZW/5bqm77yaIiArICgoY29udGVudCB8fCAiIikubGVuZ3RoKQogICk7CiAgcmV0dXJuIHRydWU7Cn0KYGBgCgojIyMg55m75b2VIFVSTAoKYGBganMKZnVuY3Rpb24gbG9naW4oKSB7CiAgamF2YS50b2FzdCgKICAgICLnmbvlvZXmj5DkuqRcbuS5puWQje+8miIgKyAoYm9vayA/IGJvb2submFtZSA6ICJib29rPW51bGwiKSArCiAgICAiXG7nq6DoioLvvJoiICsgKGNoYXB0ZXIgPyBjaGFwdGVyLnRpdGxlIDogImNoYXB0ZXI9bnVsbCIpICsKICAgICJcbuihqOWNle+8miIgKyBKU09OLnN0cmluZ2lmeShyZXN1bHQpCiAgKTsKICByZXR1cm4gdHJ1ZTsKfQpgYGAKCiMjIOazqOaEjwoKLSDlj6rmnIkgYGZ1bmN0aW9uIHJ1bigpYCDmiY3kvJrooqvnn63mjInmiafooYwKLSDlj6rmnIkgYGZ1bmN0aW9uIGxvZ2luKClgIOaJjeS8muiiq+eZu+W9leaMiemSruaJp+ihjAotIOS4jeW7uuiuruWcqOi/memHjOebtOaOpeS/ruaUueato+aWh+WGheWuuQotIOauteiQveinhOWImeWSjOiHquWumuS5ieaMiemUrumDvei1sOWQjOS4gOWll+eZu+W9leeVjOmdou+8jGB2aWV3TmFtZWAg55qE5Zu65a6a5paH5pys5ZCM5qC36KaB5YaZ5oiQIGAiJ+aWh+acrCciYCDnmoTlvaLlvI8K
+# 自定义按键
+
+自定义按键用于给正文菜单增加可执行按钮。它由两部分组成：
+
+- `按钮 JS`：短按执行，必须定义 `function run()`
+- `登录 UI / 登录 URL`：长按进入登录流程
+
+## 触发方式
+
+### 短按
+
+点击按键时执行 `function run()`。
+
+可用对象：
+
+- `book`：当前书籍
+- `chapter`：当前章节
+- `content`、`src`、`result`：当前章节正文
+- `title`：当前章节标题
+- `baseUrl`：当前章节请求地址
+- `bookSource`、`readSource`：当前阅读书源
+- `button`：自定义按键本身
+- `source`：按键执行上下文
+- `java`：辅助对象
+- `cache`、`cookie`：缓存与 Cookie 工具
+
+### 长按
+
+长按按键会进入登录界面：
+
+- `loginUi` 负责生成登录表单
+- 点击登录按钮后执行 `loginUrl` 中的 `function login()`
+- 如果 `loginUi` 为空，也可以只写 `loginUrl`
+
+长按登录可用对象：
+
+- `book`
+- `chapter`
+- `result`：表单数据 Map
+- `isLongClick`：是否长按触发
+- `source`
+- `java`
+- `cache`
+- `cookie`
+
+## `loginUi` 写法
+
+`loginUi` 里如果要写固定文字，必须用单引号包起来，否则会被当成 JS 表达式执行。
+
+正确写法：
+
+```js
+@js:
+JSON.stringify([
+  {name:"bookName", type:"text", viewName:"'书名'", default:book ? book.name : ""},
+  {name:"chapterTitle", type:"text", viewName:"'章节名'", default:chapter ? chapter.title : ""},
+  {name:"submit", type:"button", viewName:"'提交'", action:"java.toast(JSON.stringify(result))"}
+])
+```
+
+## 测试例程
+
+### 按钮 JS
+
+```js
+function run() {
+  java.toast(
+    "书名：" + (book ? book.name : "book=null") +
+    "\n章节：" + (chapter ? chapter.title : "chapter=null") +
+    "\n正文长度：" + ((content || "").length)
+  );
+  return true;
+}
+```
+
+### 登录 URL
+
+```js
+function login() {
+  java.toast(
+    "登录提交\n书名：" + (book ? book.name : "book=null") +
+    "\n章节：" + (chapter ? chapter.title : "chapter=null") +
+    "\n表单：" + JSON.stringify(result)
+  );
+  return true;
+}
+```
+
+## 注意
+
+- 只有 `function run()` 才会被短按执行
+- 只有 `function login()` 才会被登录按钮执行
+- 不建议在这里直接修改正文内容
+- 段落规则和自定义按键都走同一套登录界面，`viewName` 的固定文本同样要写成 `"'文本'"` 的形式

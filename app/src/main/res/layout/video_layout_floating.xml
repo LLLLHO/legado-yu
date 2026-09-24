@@ -1,1 +1,67 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPFJlbGF0aXZlTGF5b3V0IHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCIKICAgIHhtbG5zOnRvb2xzPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS90b29scyIKICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9Im1hdGNoX3BhcmVudCIKICAgIGFuZHJvaWQ6YmFja2dyb3VuZD0iQGRyYXdhYmxlL2Zsb2F0aW5nX3JvdW5kZWRfYmFja2dyb3VuZCIKICAgIGFuZHJvaWQ6Y2xpcENoaWxkcmVuPSJ0cnVlIgogICAgYW5kcm9pZDpjbGlwVG9PdXRsaW5lPSJ0cnVlIgogICAgYW5kcm9pZDpjbGlwVG9QYWRkaW5nPSJ0cnVlIgogICAgdG9vbHM6bGF5b3V0X2hlaWdodD0iMzAwZHAiCiAgICB0b29sczpsYXlvdXRfd2lkdGg9IjQwMGRwIj4KCiAgICA8RnJhbWVMYXlvdXQKICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL3N1cmZhY2VfY29udGFpbmVyIgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJtYXRjaF9wYXJlbnQiCiAgICAgICAgYW5kcm9pZDpncmF2aXR5PSJjZW50ZXIiCiAgICAgICAgdG9vbHM6YmFja2dyb3VuZD0iQGRyYXdhYmxlL2ltYWdlX3Jzc19hcnRpY2xlIiAvPgoKICAgIDxMaW5lYXJMYXlvdXQKICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2xheW91dF90b3AiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9Im1hdGNoX3BhcmVudCIKICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IjQ4ZHAiCiAgICAgICAgYW5kcm9pZDpncmF2aXR5PSJjZW50ZXJfdmVydGljYWwiPgoKICAgICAgICA8SW1hZ2VWaWV3CiAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvYmFjayIKICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IjM2ZHAiCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0iMzZkcCIKICAgICAgICAgICAgYW5kcm9pZDpwYWRkaW5nU3RhcnQ9IjZkcCIKICAgICAgICAgICAgYW5kcm9pZDpzY2FsZVR5cGU9ImNlbnRlckluc2lkZSIKICAgICAgICAgICAgYW5kcm9pZDpzcmM9IkBkcmF3YWJsZS9pY19jbG9zZV93aXRoX19zaGFkb3ciCiAgICAgICAgICAgIHRvb2xzOmlnbm9yZT0iUnRsU3ltbWV0cnkiIC8+CiAgICAgICAgPFNwYWNlCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSIwZHAiCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0iMWRwIgogICAgICAgICAgICBhbmRyb2lkOmxheW91dF93ZWlnaHQ9IjEiIC8+CiAgICAgICAgPEltYWdlVmlldwogICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2Z1bGxzY3JlZW5CIgogICAgICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0iMzZkcCIKICAgICAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSIzNmRwIgogICAgICAgICAgICBhbmRyb2lkOnBhZGRpbmdFbmQ9IjEwZHAiCiAgICAgICAgICAgIGFuZHJvaWQ6c2NhbGVUeXBlPSJjZW50ZXIiCiAgICAgICAgICAgIGFuZHJvaWQ6bGF5b3V0X2FsaWduUGFyZW50RW5kPSJ0cnVlIgogICAgICAgICAgICBhbmRyb2lkOmxheW91dF9hbGlnblBhcmVudFRvcD0idHJ1ZSIKICAgICAgICAgICAgYW5kcm9pZDpzcmM9IkBkcmF3YWJsZS9pY19mdWxsc2NyZWVuIgogICAgICAgICAgICB0b29sczppZ25vcmU9IlJ0bFN5bW1ldHJ5IiAvPgogICAgPC9MaW5lYXJMYXlvdXQ+CgogICAgPG1vZS5jb2RlZXN0LmVudmlld3MuRU5QbGF5VmlldwogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvc3RhcnQiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IjM1ZHAiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSIzNWRwIgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X2FsaWduUGFyZW50Qm90dG9tPSJ0cnVlIgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X2NlbnRlckhvcml6b250YWw9InRydWUiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfbWFyZ2luQm90dG9tPSIyMGRwIiAvPgoKICAgIDxQcm9ncmVzc0JhcgogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvYm90dG9tX3Byb2dyZXNzYmFyIgogICAgICAgIHN0eWxlPSI/YW5kcm9pZDphdHRyL3Byb2dyZXNzQmFyU3R5bGVIb3Jpem9udGFsIgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJtYXRjaF9wYXJlbnQiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSIxLjVkcCIKICAgICAgICBhbmRyb2lkOmxheW91dF9hbGlnblBhcmVudEJvdHRvbT0idHJ1ZSIKICAgICAgICBhbmRyb2lkOm1heD0iMTAwIgogICAgICAgIGFuZHJvaWQ6cHJvZ3Jlc3NEcmF3YWJsZT0iQGRyYXdhYmxlL3ZpZGVvX3Byb2dyZXNzIiAvPgoKPC9SZWxhdGl2ZUxheW91dD4K
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/floating_rounded_background"
+    android:clipChildren="true"
+    android:clipToOutline="true"
+    android:clipToPadding="true"
+    tools:layout_height="300dp"
+    tools:layout_width="400dp">
+
+    <FrameLayout
+        android:id="@+id/surface_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        tools:background="@drawable/image_rss_article" />
+
+    <LinearLayout
+        android:id="@+id/layout_top"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:gravity="center_vertical">
+
+        <ImageView
+            android:id="@+id/back"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:paddingStart="6dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_close_with__shadow"
+            tools:ignore="RtlSymmetry" />
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+        <ImageView
+            android:id="@+id/fullscreenB"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:paddingEnd="10dp"
+            android:scaleType="center"
+            android:layout_alignParentEnd="true"
+            android:layout_alignParentTop="true"
+            android:src="@drawable/ic_fullscreen"
+            tools:ignore="RtlSymmetry" />
+    </LinearLayout>
+
+    <moe.codeest.enviews.ENPlayView
+        android:id="@+id/start"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="20dp" />
+
+    <ProgressBar
+        android:id="@+id/bottom_progressbar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="1.5dp"
+        android:layout_alignParentBottom="true"
+        android:max="100"
+        android:progressDrawable="@drawable/video_progress" />
+
+</RelativeLayout>

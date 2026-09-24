@@ -1,1 +1,156 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuTWVudUl0ZW0KaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQud2lkZ2V0LlRvb2xiYXIKaW1wb3J0IGFuZHJvaWR4LmZyYWdtZW50LmFwcC52aWV3TW9kZWxzCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUubG9hZC5EYXRhU291cmNlCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUubG9hZC5lbmdpbmUuRGlza0NhY2hlU3RyYXRlZ3kKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLmVuZ2luZS5HbGlkZUV4Y2VwdGlvbgppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLnJlcXVlc3QuUmVxdWVzdExpc3RlbmVyCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUucmVxdWVzdC5SZXF1ZXN0T3B0aW9ucwppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLnJlcXVlc3QudGFyZ2V0LlRhcmdldAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZURpYWxvZ0ZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkRpYWxvZ1ZlcmlmaWNhdGlvbkNvZGVWaWV3QmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmdsaWRlLkltYWdlTG9hZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUuT2tIdHRwTW9kZWxMb2FkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5zb3VyY2UuU291cmNlVmVyaWZpY2F0aW9uSGVscAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuZGlhbG9ncy5hbGVydAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUucHJpbWFyeUNvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLkltYWdlUHJvdmlkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmRpYWxvZy5QaG90b0RpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hcHBseVRpbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2V0TGF5b3V0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNob3dEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCgovKioKICog5Zu+54mH6aqM6K+B56CB5a+56K+d5qGGCiAqIOe7k+aenOS/neWtmOWcqOWGheWtmOS4rQogKiB2YWwga2V5ID0gIiR7c291cmNlT3JpZ2luID86ICIifV92ZXJpZmljYXRpb25SZXN1bHQiCiAqIENhY2hlTWFuYWdlci5nZXQoa2V5KQogKi8KY2xhc3MgVmVyaWZpY2F0aW9uQ29kZURpYWxvZygpIDogQmFzZURpYWxvZ0ZyYWdtZW50KFIubGF5b3V0LmRpYWxvZ192ZXJpZmljYXRpb25fY29kZV92aWV3KSwKICAgIFRvb2xiYXIuT25NZW51SXRlbUNsaWNrTGlzdGVuZXIgewoKICAgIGNvbnN0cnVjdG9yKAogICAgICAgIGltYWdlVXJsOiBTdHJpbmcsCiAgICAgICAgc291cmNlT3JpZ2luOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBzb3VyY2VOYW1lOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBzb3VyY2VUeXBlOiBJbnQKICAgICkgOiB0aGlzKCkgewogICAgICAgIGFyZ3VtZW50cyA9IEJ1bmRsZSgpLmFwcGx5IHsKICAgICAgICAgICAgcHV0U3RyaW5nKCJpbWFnZVVybCIsIGltYWdlVXJsKQogICAgICAgICAgICBwdXRTdHJpbmcoInNvdXJjZU9yaWdpbiIsIHNvdXJjZU9yaWdpbikKICAgICAgICAgICAgcHV0U3RyaW5nKCJzb3VyY2VOYW1lIiwgc291cmNlTmFtZSkKICAgICAgICAgICAgcHV0SW50KCJzb3VyY2VUeXBlIiwgc291cmNlVHlwZSkKICAgICAgICB9CiAgICB9CgogICAgdmFsIGJpbmRpbmcgYnkgdmlld0JpbmRpbmcoRGlhbG9nVmVyaWZpY2F0aW9uQ29kZVZpZXdCaW5kaW5nOjpiaW5kKQogICAgdmFsIHZpZXdNb2RlbCBieSB2aWV3TW9kZWxzPFZlcmlmaWNhdGlvbkNvZGVWaWV3TW9kZWw+KCkKCiAgICBvdmVycmlkZSBmdW4gb25TdGFydCgpIHsKICAgICAgICBzdXBlci5vblN0YXJ0KCkKICAgICAgICBzZXRMYXlvdXQoMWYsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuV1JBUF9DT05URU5UKQogICAgfQoKICAgIHByaXZhdGUgdmFyIHNvdXJjZU9yaWdpbjogU3RyaW5nPyA9IG51bGwKCiAgICBvdmVycmlkZSBmdW4gb25GcmFnbWVudENyZWF0ZWQodmlldzogVmlldywgc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KTogVW5pdCA9IGJpbmRpbmcucnVuIHsKICAgICAgICBpbml0TWVudSgpCiAgICAgICAgdmFsIGFyZ3VtZW50cyA9IGFyZ3VtZW50cyA/OiByZXR1cm5AcnVuCiAgICAgICAgdmlld01vZGVsLmluaXREYXRhKGFyZ3VtZW50cykKICAgICAgICB0b29sQmFyLnNldEJhY2tncm91bmRDb2xvcihwcmltYXJ5Q29sb3IpCiAgICAgICAgdG9vbEJhci5zdWJ0aXRsZSA9IGFyZ3VtZW50cy5nZXRTdHJpbmcoInNvdXJjZU5hbWUiKQogICAgICAgIHNvdXJjZU9yaWdpbiA9IGFyZ3VtZW50cy5nZXRTdHJpbmcoInNvdXJjZU9yaWdpbiIpCiAgICAgICAgdmFsIGltYWdlVXJsID0gYXJndW1lbnRzLmdldFN0cmluZygiaW1hZ2VVcmwiKSA/OiByZXR1cm5AcnVuCiAgICAgICAgbG9hZEltYWdlKGltYWdlVXJsLCBzb3VyY2VPcmlnaW4pCiAgICAgICAgdmVyaWZpY2F0aW9uQ29kZUltYWdlVmlldy5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBzaG93RGlhbG9nRnJhZ21lbnQoUGhvdG9EaWFsb2coaW1hZ2VVcmwsIHNvdXJjZU9yaWdpbikpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGluaXRNZW51KCkgewogICAgICAgIGJpbmRpbmcudG9vbEJhci5zZXRPbk1lbnVJdGVtQ2xpY2tMaXN0ZW5lcih0aGlzKQogICAgICAgIGJpbmRpbmcudG9vbEJhci5pbmZsYXRlTWVudShSLm1lbnUudmVyaWZpY2F0aW9uX2NvZGUpCiAgICAgICAgYmluZGluZy50b29sQmFyLm1lbnUuYXBwbHlUaW50KHJlcXVpcmVDb250ZXh0KCkpCiAgICB9CgogICAgQFN1cHByZXNzTGludCgiQ2hlY2tSZXN1bHQiKQogICAgcHJpdmF0ZSBmdW4gbG9hZEltYWdlKHVybDogU3RyaW5nLCBzb3VyY2VVcmw6IFN0cmluZz8pIHsKICAgICAgICBJbWFnZVByb3ZpZGVyLnJlbW92ZSh1cmwpCiAgICAgICAgSW1hZ2VMb2FkZXIubG9hZEJpdG1hcChyZXF1aXJlQ29udGV4dCgpLCB1cmwpLmFwcGx5IHsKICAgICAgICAgICAgc291cmNlVXJsPy5sZXQgewogICAgICAgICAgICAgICAgYXBwbHkoUmVxdWVzdE9wdGlvbnMoKS5zZXQoT2tIdHRwTW9kZWxMb2FkZXIuc291cmNlT3JpZ2luT3B0aW9uLCBpdCkpCiAgICAgICAgICAgIH0KICAgICAgICB9LmVycm9yKFIuZHJhd2FibGUuaW1hZ2VfbG9hZGluZ19lcnJvcikKICAgICAgICAgICAgLmRpc2tDYWNoZVN0cmF0ZWd5KERpc2tDYWNoZVN0cmF0ZWd5Lk5PTkUpCiAgICAgICAgICAgIC5za2lwTWVtb3J5Q2FjaGUodHJ1ZSkKICAgICAgICAgICAgLmxpc3RlbmVyKG9iamVjdCA6IFJlcXVlc3RMaXN0ZW5lcjxCaXRtYXA+IHsKICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkxvYWRGYWlsZWQoCiAgICAgICAgICAgICAgICAgICAgZTogR2xpZGVFeGNlcHRpb24/LAogICAgICAgICAgICAgICAgICAgIG1vZGVsOiBBbnk/LAogICAgICAgICAgICAgICAgICAgIHRhcmdldDogVGFyZ2V0PEJpdG1hcD8+LAogICAgICAgICAgICAgICAgICAgIGlzRmlyc3RSZXNvdXJjZTogQm9vbGVhbgogICAgICAgICAgICAgICAgKTogQm9vbGVhbiB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUmVzb3VyY2VSZWFkeSgKICAgICAgICAgICAgICAgICAgICByZXNvdXJjZTogQml0bWFwLAogICAgICAgICAgICAgICAgICAgIG1vZGVsOiBBbnksCiAgICAgICAgICAgICAgICAgICAgdGFyZ2V0OiBUYXJnZXQ8Qml0bWFwPz4/LAogICAgICAgICAgICAgICAgICAgIGRhdGFTb3VyY2U6IERhdGFTb3VyY2UsCiAgICAgICAgICAgICAgICAgICAgaXNGaXJzdFJlc291cmNlOiBCb29sZWFuCiAgICAgICAgICAgICAgICApOiBCb29sZWFuIHsKICAgICAgICAgICAgICAgICAgICB2YWwgYml0bWFwID0gcmVzb3VyY2UuY29weShyZXNvdXJjZS5jb25maWchISwgdHJ1ZSkKICAgICAgICAgICAgICAgICAgICBJbWFnZVByb3ZpZGVyLnB1dCh1cmwsIGJpdG1hcCkgLy8g5Lyg57uZIFBob3RvRGlhbG9nCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0pCiAgICAgICAgICAgIC5pbnRvKGJpbmRpbmcudmVyaWZpY2F0aW9uQ29kZUltYWdlVmlldykKICAgIH0KCiAgICBAU3VwcHJlc3NMaW50KCJJbmZsYXRlUGFyYW1zIikKICAgIG92ZXJyaWRlIGZ1biBvbk1lbnVJdGVtQ2xpY2soaXRlbTogTWVudUl0ZW0pOiBCb29sZWFuIHsKICAgICAgICB3aGVuIChpdGVtLml0ZW1JZCkgewogICAgICAgICAgICBSLmlkLm1lbnVfb2sgLT4gewogICAgICAgICAgICAgICAgdmFsIHZlcmlmaWNhdGlvbkNvZGUgPSBiaW5kaW5nLnZlcmlmaWNhdGlvbkNvZGUudGV4dC50b1N0cmluZygpCiAgICAgICAgICAgICAgICBTb3VyY2VWZXJpZmljYXRpb25IZWxwLnNldFJlc3VsdChzb3VyY2VPcmlnaW4hISwgdmVyaWZpY2F0aW9uQ29kZSkKICAgICAgICAgICAgICAgIGRpc21pc3MoKQogICAgICAgICAgICB9CgogICAgICAgICAgICBSLmlkLm1lbnVfZGlzYWJsZV9zb3VyY2UgLT4gewogICAgICAgICAgICAgICAgdmlld01vZGVsLmRpc2FibGVTb3VyY2UgewogICAgICAgICAgICAgICAgICAgIGRpc21pc3MoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBSLmlkLm1lbnVfZGVsZXRlX3NvdXJjZSAtPiB7CiAgICAgICAgICAgICAgICBhbGVydChSLnN0cmluZy5kcmF3KSB7CiAgICAgICAgICAgICAgICAgICAgc2V0TWVzc2FnZShnZXRTdHJpbmcoUi5zdHJpbmcuc3VyZV9kZWwpICsgIlxuIiArIHZpZXdNb2RlbC5zb3VyY2VOYW1lKQogICAgICAgICAgICAgICAgICAgIG5vQnV0dG9uKCkKICAgICAgICAgICAgICAgICAgICB5ZXNCdXR0b24gewogICAgICAgICAgICAgICAgICAgICAgICB2aWV3TW9kZWwuZGVsZXRlU291cmNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRpc21pc3MoKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3koKSB7CiAgICAgICAgU291cmNlVmVyaWZpY2F0aW9uSGVscC5jaGVja1Jlc3VsdChzb3VyY2VPcmlnaW4hISkKICAgICAgICBzdXBlci5vbkRlc3Ryb3koKQogICAgICAgIGFjdGl2aXR5Py5maW5pc2goKQogICAgfQoKfQo=
+package io.legado.app.ui.association
+
+import android.annotation.SuppressLint
+import android.graphics.Bitmap
+import android.os.Bundle
+import android.view.MenuItem
+import android.view.View
+import android.view.ViewGroup
+import androidx.appcompat.widget.Toolbar
+import androidx.fragment.app.viewModels
+import com.bumptech.glide.load.DataSource
+import com.bumptech.glide.load.engine.DiskCacheStrategy
+import com.bumptech.glide.load.engine.GlideException
+import com.bumptech.glide.request.RequestListener
+import com.bumptech.glide.request.RequestOptions
+import com.bumptech.glide.request.target.Target
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.databinding.DialogVerificationCodeViewBinding
+import io.legado.app.help.glide.ImageLoader
+import io.legado.app.help.glide.OkHttpModelLoader
+import io.legado.app.help.source.SourceVerificationHelp
+import io.legado.app.lib.dialogs.alert
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.model.ImageProvider
+import io.legado.app.ui.widget.dialog.PhotoDialog
+import io.legado.app.utils.applyTint
+import io.legado.app.utils.setLayout
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+/**
+ * 图片验证码对话框
+ * 结果保存在内存中
+ * val key = "${sourceOrigin ?: ""}_verificationResult"
+ * CacheManager.get(key)
+ */
+class VerificationCodeDialog() : BaseDialogFragment(R.layout.dialog_verification_code_view),
+    Toolbar.OnMenuItemClickListener {
+
+    constructor(
+        imageUrl: String,
+        sourceOrigin: String? = null,
+        sourceName: String? = null,
+        sourceType: Int
+    ) : this() {
+        arguments = Bundle().apply {
+            putString("imageUrl", imageUrl)
+            putString("sourceOrigin", sourceOrigin)
+            putString("sourceName", sourceName)
+            putInt("sourceType", sourceType)
+        }
+    }
+
+    val binding by viewBinding(DialogVerificationCodeViewBinding::bind)
+    val viewModel by viewModels<VerificationCodeViewModel>()
+
+    override fun onStart() {
+        super.onStart()
+        setLayout(1f, ViewGroup.LayoutParams.WRAP_CONTENT)
+    }
+
+    private var sourceOrigin: String? = null
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?): Unit = binding.run {
+        initMenu()
+        val arguments = arguments ?: return@run
+        viewModel.initData(arguments)
+        toolBar.setBackgroundColor(primaryColor)
+        toolBar.subtitle = arguments.getString("sourceName")
+        sourceOrigin = arguments.getString("sourceOrigin")
+        val imageUrl = arguments.getString("imageUrl") ?: return@run
+        loadImage(imageUrl, sourceOrigin)
+        verificationCodeImageView.setOnClickListener {
+            showDialogFragment(PhotoDialog(imageUrl, sourceOrigin))
+        }
+    }
+
+    private fun initMenu() {
+        binding.toolBar.setOnMenuItemClickListener(this)
+        binding.toolBar.inflateMenu(R.menu.verification_code)
+        binding.toolBar.menu.applyTint(requireContext())
+    }
+
+    @SuppressLint("CheckResult")
+    private fun loadImage(url: String, sourceUrl: String?) {
+        ImageProvider.remove(url)
+        ImageLoader.loadBitmap(requireContext(), url).apply {
+            sourceUrl?.let {
+                apply(RequestOptions().set(OkHttpModelLoader.sourceOriginOption, it))
+            }
+        }.error(R.drawable.image_loading_error)
+            .diskCacheStrategy(DiskCacheStrategy.NONE)
+            .skipMemoryCache(true)
+            .listener(object : RequestListener<Bitmap> {
+                override fun onLoadFailed(
+                    e: GlideException?,
+                    model: Any?,
+                    target: Target<Bitmap?>,
+                    isFirstResource: Boolean
+                ): Boolean {
+                    return false
+                }
+
+                override fun onResourceReady(
+                    resource: Bitmap,
+                    model: Any,
+                    target: Target<Bitmap?>?,
+                    dataSource: DataSource,
+                    isFirstResource: Boolean
+                ): Boolean {
+                    val bitmap = resource.copy(resource.config!!, true)
+                    ImageProvider.put(url, bitmap) // 传给 PhotoDialog
+                    return false
+                }
+            })
+            .into(binding.verificationCodeImageView)
+    }
+
+    @SuppressLint("InflateParams")
+    override fun onMenuItemClick(item: MenuItem): Boolean {
+        when (item.itemId) {
+            R.id.menu_ok -> {
+                val verificationCode = binding.verificationCode.text.toString()
+                SourceVerificationHelp.setResult(sourceOrigin!!, verificationCode)
+                dismiss()
+            }
+
+            R.id.menu_disable_source -> {
+                viewModel.disableSource {
+                    dismiss()
+                }
+            }
+
+            R.id.menu_delete_source -> {
+                alert(R.string.draw) {
+                    setMessage(getString(R.string.sure_del) + "\n" + viewModel.sourceName)
+                    noButton()
+                    yesButton {
+                        viewModel.deleteSource {
+                            dismiss()
+                        }
+                    }
+                }
+            }
+        }
+        return false
+    }
+
+    override fun onDestroy() {
+        SourceVerificationHelp.checkResult(sourceOrigin!!)
+        super.onDestroy()
+        activity?.finish()
+    }
+
+}

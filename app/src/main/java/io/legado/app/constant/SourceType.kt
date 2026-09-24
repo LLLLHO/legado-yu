@@ -1,1 +1,16 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmNvbnN0YW50CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5JbnREZWYKCkBTdXBwcmVzcygiQ29uc3RQcm9wZXJ0eU5hbWUiKQpvYmplY3QgU291cmNlVHlwZSB7CgogICAgY29uc3QgdmFsIGJvb2sgPSAwCiAgICBjb25zdCB2YWwgcnNzID0gMQoKICAgIEBUYXJnZXQoQW5ub3RhdGlvblRhcmdldC5WQUxVRV9QQVJBTUVURVIpCiAgICBAUmV0ZW50aW9uKEFubm90YXRpb25SZXRlbnRpb24uU09VUkNFKQogICAgQEludERlZihib29rLCByc3MpCiAgICBhbm5vdGF0aW9uIGNsYXNzIFR5cGUKCn0K
+package io.legado.app.constant
+
+import androidx.annotation.IntDef
+
+@Suppress("ConstPropertyName")
+object SourceType {
+
+    const val book = 0
+    const val rss = 1
+
+    @Target(AnnotationTarget.VALUE_PARAMETER)
+    @Retention(AnnotationRetention.SOURCE)
+    @IntDef(book, rss)
+    annotation class Type
+
+}

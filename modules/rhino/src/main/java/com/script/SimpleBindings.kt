@@ -1,1 +1,54 @@
-LyoKICogRGVjb21waWxlZCB3aXRoIENGUiAwLjE1Mi4KICovCnBhY2thZ2UgY29tLnNjcmlwdAoKY2xhc3MgU2ltcGxlQmluZGluZ3MgQEp2bU92ZXJsb2FkcyBjb25zdHJ1Y3RvcigKICAgIHByaXZhdGUgdmFsIG1hcDogTXV0YWJsZU1hcDxTdHJpbmcsIEFueT8+ID0gSGFzaE1hcCgpCikgOiBCaW5kaW5ncyB7CgogICAgb3ZlcnJpZGUgZnVuIHB1dChrZXk6IFN0cmluZywgdmFsdWU6IEFueT8pOiBBbnk/IHsKICAgICAgICByZXR1cm4gbWFwLnB1dChrZXksIHZhbHVlKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBwdXRBbGwoZnJvbTogTWFwPG91dCBTdHJpbmcsIEFueT8+KSB7CiAgICAgICAgbWFwLnB1dEFsbChmcm9tKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBjbGVhcigpIHsKICAgICAgICBtYXAuY2xlYXIoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBjb250YWluc0tleShrZXk6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBtYXAuY29udGFpbnNLZXkoa2V5KQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBjb250YWluc1ZhbHVlKHZhbHVlOiBBbnk/KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIG1hcC5jb250YWluc1ZhbHVlKHZhbHVlKQogICAgfQoKICAgIG92ZXJyaWRlIHZhbCBlbnRyaWVzOiBNdXRhYmxlU2V0PE11dGFibGVNYXAuTXV0YWJsZUVudHJ5PFN0cmluZywgQW55Pz4+CiAgICAgICAgZ2V0KCkgPSBtYXAuZW50cmllcwoKICAgIG92ZXJyaWRlIG9wZXJhdG9yIGZ1biBnZXQoa2V5OiBTdHJpbmcpOiBBbnk/IHsKICAgICAgICByZXR1cm4gbWFwW2tleV0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gaXNFbXB0eSgpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gbWFwLmlzRW1wdHkoKQogICAgfQoKICAgIG92ZXJyaWRlIHZhbCBrZXlzOiBNdXRhYmxlU2V0PFN0cmluZz4KICAgICAgICBnZXQoKSA9IG1hcC5rZXlzCgogICAgb3ZlcnJpZGUgZnVuIHJlbW92ZShrZXk6IFN0cmluZyk6IEFueT8gewogICAgICAgIHJldHVybiBtYXAucmVtb3ZlKGtleSkKICAgIH0KCiAgICBvdmVycmlkZSB2YWwgc2l6ZTogSW50CiAgICAgICAgZ2V0KCkgPSBtYXAuc2l6ZQoKICAgIG92ZXJyaWRlIHZhbCB2YWx1ZXM6IE11dGFibGVDb2xsZWN0aW9uPEFueT8+CiAgICAgICAgZ2V0KCkgPSBtYXAudmFsdWVzCgp9
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.script
+
+class SimpleBindings @JvmOverloads constructor(
+    private val map: MutableMap<String, Any?> = HashMap()
+) : Bindings {
+
+    override fun put(key: String, value: Any?): Any? {
+        return map.put(key, value)
+    }
+
+    override fun putAll(from: Map<out String, Any?>) {
+        map.putAll(from)
+    }
+
+    override fun clear() {
+        map.clear()
+    }
+
+    override fun containsKey(key: String): Boolean {
+        return map.containsKey(key)
+    }
+
+    override fun containsValue(value: Any?): Boolean {
+        return map.containsValue(value)
+    }
+
+    override val entries: MutableSet<MutableMap.MutableEntry<String, Any?>>
+        get() = map.entries
+
+    override operator fun get(key: String): Any? {
+        return map[key]
+    }
+
+    override fun isEmpty(): Boolean {
+        return map.isEmpty()
+    }
+
+    override val keys: MutableSet<String>
+        get() = map.keys
+
+    override fun remove(key: String): Any? {
+        return map.remove(key)
+    }
+
+    override val size: Int
+        get() = map.size
+
+    override val values: MutableCollection<Any?>
+        get() = map.values
+
+}

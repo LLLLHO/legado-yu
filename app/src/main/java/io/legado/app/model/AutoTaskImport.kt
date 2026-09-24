@@ -1,1 +1,235 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25FbGVtZW50CmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvbk9iamVjdAppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25QYXJzZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgoKLyoqCiAqIEZvcm1hdCBhbmQgY29tcGFyaXNvbiBjb250cmFjdCBzaGFyZWQgYnkgbG9jYWwsIFVSTCBhbmQgY2xpcGJvYXJkIGltcG9ydHMuCiAqIEtlZXBpbmcgdGhpcyBpbmRlcGVuZGVudCBmcm9tIEFuZHJvaWQgbWFrZXMgbWFsZm9ybWVkIGlucHV0IHRlc3RhYmxlIGJlZm9yZQogKiBhbnkgUm9vbSBtdXRhdGlvbiBvciBVSSBjYWxsYmFjayBpcyBpbnZvbHZlZC4KICovCm9iamVjdCBBdXRvVGFza0ltcG9ydCB7CiAgICBjb25zdCB2YWwgTUFYX0lNUE9SVF9CWVRFUyA9IDRMICogMTAyNEwgKiAxMDI0TAogICAgY29uc3QgdmFsIE1BWF9UQVNLUyA9IDI1NgoKICAgIGVudW0gY2xhc3MgU3RhdGUgewogICAgICAgIE5FVywKICAgICAgICBVUERBVEUsCiAgICAgICAgRVhJU1RJTkcKICAgIH0KCiAgICBkYXRhIGNsYXNzIEVudHJ5KAogICAgICAgIHZhbCBydWxlOiBBdXRvVGFza1J1bGUsCiAgICAgICAgdmFsIGV4aXN0aW5nOiBBdXRvVGFza1J1bGU/LAogICAgICAgIHZhbCBzdGF0ZTogU3RhdGUKICAgICkKCiAgICAvKiogU3RhYmxlLCBjb25maWd1cmF0aW9uLW9ubHkgZXhwb3J0IHNoYXBlOyBydW50aW1lIGxvZ3MgbmV2ZXIgbGVhdmUgdGhlIGRldmljZS4gKi8KICAgIHByaXZhdGUgZGF0YSBjbGFzcyBFeHBvcnRSdWxlKAogICAgICAgIHZhbCBpZDogU3RyaW5nLAogICAgICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICAgICAgdmFsIGVuYWJsZTogQm9vbGVhbiwKICAgICAgICB2YWwgY3JvbjogU3RyaW5nPywKICAgICAgICB2YWwgbG9naW5Vcmw6IFN0cmluZz8sCiAgICAgICAgdmFsIGxvZ2luVWk6IFN0cmluZz8sCiAgICAgICAgdmFsIGxvZ2luQ2hlY2tKczogU3RyaW5nPywKICAgICAgICB2YWwgY29tbWVudDogU3RyaW5nPywKICAgICAgICB2YWwgc2NyaXB0OiBTdHJpbmcsCiAgICAgICAgdmFsIGhlYWRlcjogU3RyaW5nPywKICAgICAgICB2YWwganNMaWI6IFN0cmluZz8sCiAgICAgICAgdmFsIGNvbmN1cnJlbnRSYXRlOiBTdHJpbmc/LAogICAgICAgIHZhbCBlbmFibGVkQ29va2llSmFyOiBCb29sZWFuCiAgICApCgogICAgZnVuIHBhcnNlKHJhdzogU3RyaW5nKTogUmVzdWx0PExpc3Q8QXV0b1Rhc2tSdWxlPj4gPSBydW5DYXRjaGluZyB7CiAgICAgICAgdmFsIHRleHQgPSByYXcudHJpbSgpCiAgICAgICAgcmVxdWlyZSh0ZXh0LmlzTm90RW1wdHkoKSkgeyAiQXV0byB0YXNrIGltcG9ydCBpcyBlbXB0eSIgfQogICAgICAgIHJlcXVpcmUodXRmOEJ5dGVDb3VudCh0ZXh0KSA8PSBNQVhfSU1QT1JUX0JZVEVTKSB7CiAgICAgICAgICAgICJBdXRvIHRhc2sgaW1wb3J0IGV4Y2VlZHMgdGhlIDQgTWlCIGxpbWl0IgogICAgICAgIH0KCiAgICAgICAgdmFsIHJvb3QgPSB0cnkgewogICAgICAgICAgICBKc29uUGFyc2VyLnBhcnNlU3RyaW5nKHRleHQpCiAgICAgICAgfSBjYXRjaCAoZXJyb3I6IFRocm93YWJsZSkgewogICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiSW52YWxpZCBhdXRvIHRhc2sgSlNPTiIsIGVycm9yKQogICAgICAgIH0KICAgICAgICB2YWwgZWxlbWVudHMgPSBleHRyYWN0RWxlbWVudHMocm9vdCkKICAgICAgICByZXF1aXJlKGVsZW1lbnRzLmlzTm90RW1wdHkoKSkgeyAiQXV0byB0YXNrIGltcG9ydCBpcyBlbXB0eSIgfQogICAgICAgIHJlcXVpcmUoZWxlbWVudHMuc2l6ZSA8PSBNQVhfVEFTS1MpIHsKICAgICAgICAgICAgIkF1dG8gdGFzayBpbXBvcnQgY29udGFpbnMgdG9vIG1hbnkgdGFza3MgKG1heCAkTUFYX1RBU0tTKSIKICAgICAgICB9CgogICAgICAgIHZhbCBwYXJzZWQgPSBlbGVtZW50cy5tYXBJbmRleGVkIHsgaW5kZXgsIGVsZW1lbnQgLT4KICAgICAgICAgICAgaWYgKCFlbGVtZW50LmlzSnNvbk9iamVjdCkgewogICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIkF1dG8gdGFzayBlbnRyeSAke2luZGV4ICsgMX0gbXVzdCBiZSBhbiBvYmplY3QiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBHU09OLmZyb21Kc29uKGVsZW1lbnQsIEF1dG9UYXNrUnVsZTo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgICAgICAgICA/OiB0aHJvdyBJT0V4Y2VwdGlvbigiQXV0byB0YXNrIGVudHJ5ICR7aW5kZXggKyAxfSBpcyBlbXB0eSIpCiAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgdGhyb3cgZXJyb3IKICAgICAgICAgICAgfSBjYXRjaCAoZXJyb3I6IFRocm93YWJsZSkgewogICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIkludmFsaWQgYXV0byB0YXNrIGVudHJ5ICR7aW5kZXggKyAxfSIsIGVycm9yKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICAvLyBSZXVzZSB0aGUgbGVnYWN5IGRldGVybWluaXN0aWMgSUQgcmVwYWlyIHNvIGFuIGltcG9ydCBjYW4gbmV2ZXIKICAgICAgICAvLyBzaWxlbnRseSBvdmVyd3JpdGUgdHdvIGVudHJpZXMgdGhhdCBjYXJyaWVkIHRoZSBzYW1lIG9yIGJsYW5rIElELgogICAgICAgIEF1dG9UYXNrTGVnYWN5TWlncmF0aW9uLm5vcm1hbGl6ZShwYXJzZWQpCiAgICAgICAgICAgIC5tYXBJbmRleGVkIHsgaW5kZXgsIHJ1bGUgLT4KICAgICAgICAgICAgICAgIHZhbCBzb3VyY2UgPSBlbGVtZW50c1tpbmRleF0uYXNKc29uT2JqZWN0CiAgICAgICAgICAgICAgICBub3JtYWxpemVSdWxlKGluZGV4LCBydWxlLCBzb3VyY2UpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLmFsc28geyBydWxlcyAtPgogICAgICAgICAgICAgICAgcnVsZXMuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgcnVsZSAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBlcnJvcnMgPSBBdXRvVGFza1J1bGVWYWxpZGF0b3IudmFsaWRhdGUocnVsZSkKICAgICAgICAgICAgICAgICAgICBpZiAoZXJyb3JzLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJJbnZhbGlkIGF1dG8gdGFzayBlbnRyeSAke2luZGV4ICsgMX06ICIgKwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVycm9ycy5qb2luVG9TdHJpbmcgeyAiJHtpdC5maWVsZH06JHtpdC5jb2RlfSIgfQogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHZhbGlkYXRlVGV4dFNhZmV0eShpbmRleCwgcnVsZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgfQoKICAgIGZ1biBjb21wYXJlKAogICAgICAgIGltcG9ydGVkOiBMaXN0PEF1dG9UYXNrUnVsZT4sCiAgICAgICAgbG9jYWw6IExpc3Q8QXV0b1Rhc2tSdWxlPgogICAgKTogTGlzdDxFbnRyeT4gewogICAgICAgIHZhbCBsb2NhbEJ5SWQgPSBsb2NhbC5hc3NvY2lhdGVCeSB7IGl0LmlkLnRyaW0oKSB9CiAgICAgICAgcmV0dXJuIGltcG9ydGVkLm1hcCB7IHJ1bGUgLT4KICAgICAgICAgICAgdmFsIGV4aXN0aW5nID0gbG9jYWxCeUlkW3J1bGUuaWQudHJpbSgpXQogICAgICAgICAgICB2YWwgc3RhdGUgPSB3aGVuIHsKICAgICAgICAgICAgICAgIGV4aXN0aW5nID09IG51bGwgLT4gU3RhdGUuTkVXCiAgICAgICAgICAgICAgICBjb21wYXJhYmxlKHJ1bGUpICE9IGNvbXBhcmFibGUoZXhpc3RpbmcpIC0+IFN0YXRlLlVQREFURQogICAgICAgICAgICAgICAgZWxzZSAtPiBTdGF0ZS5FWElTVElORwogICAgICAgICAgICB9CiAgICAgICAgICAgIEVudHJ5KHJ1bGUsIGV4aXN0aW5nLCBzdGF0ZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGV4cG9ydEpzb24ocnVsZXM6IENvbGxlY3Rpb248QXV0b1Rhc2tSdWxlPik6IFN0cmluZyA9CiAgICAgICAgR1NPTi50b0pzb24ocnVsZXMubWFwIHsgcnVsZSAtPgogICAgICAgICAgICBFeHBvcnRSdWxlKAogICAgICAgICAgICAgICAgaWQgPSBydWxlLmlkLAogICAgICAgICAgICAgICAgbmFtZSA9IHJ1bGUubmFtZSwKICAgICAgICAgICAgICAgIGVuYWJsZSA9IHJ1bGUuZW5hYmxlLAogICAgICAgICAgICAgICAgY3JvbiA9IHJ1bGUuY3JvbiwKICAgICAgICAgICAgICAgIGxvZ2luVXJsID0gcnVsZS5sb2dpblVybCwKICAgICAgICAgICAgICAgIGxvZ2luVWkgPSBydWxlLmxvZ2luVWksCiAgICAgICAgICAgICAgICBsb2dpbkNoZWNrSnMgPSBydWxlLmxvZ2luQ2hlY2tKcywKICAgICAgICAgICAgICAgIGNvbW1lbnQgPSBydWxlLmNvbW1lbnQsCiAgICAgICAgICAgICAgICBzY3JpcHQgPSBydWxlLm5vcm1hbGl6ZWRTY3JpcHQoKSwKICAgICAgICAgICAgICAgIGhlYWRlciA9IHJ1bGUuaGVhZGVyLAogICAgICAgICAgICAgICAganNMaWIgPSBydWxlLmpzTGliLAogICAgICAgICAgICAgICAgY29uY3VycmVudFJhdGUgPSBydWxlLmNvbmN1cnJlbnRSYXRlLAogICAgICAgICAgICAgICAgZW5hYmxlZENvb2tpZUphciA9IHJ1bGUuZW5hYmxlZENvb2tpZUphcgogICAgICAgICAgICApCiAgICAgICAgfSkKCiAgICBwcml2YXRlIGZ1biBleHRyYWN0RWxlbWVudHMocm9vdDogSnNvbkVsZW1lbnQpOiBMaXN0PEpzb25FbGVtZW50PiB7CiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICByb290LmlzSnNvbkFycmF5IC0+IHJvb3QuYXNKc29uQXJyYXkudG9MaXN0KCkKICAgICAgICAgICAgcm9vdC5pc0pzb25PYmplY3QgLT4gewogICAgICAgICAgICAgICAgdmFsIG9iamVjdFJvb3QgPSByb290LmFzSnNvbk9iamVjdAogICAgICAgICAgICAgICAgdmFsIGVudmVsb3BlS2V5ID0gbGlzdE9mKCJ0YXNrcyIsICJydWxlcyIpCiAgICAgICAgICAgICAgICAgICAgLmZpcnN0T3JOdWxsIHsgb2JqZWN0Um9vdC5oYXMoaXQpIH0KICAgICAgICAgICAgICAgIGlmIChlbnZlbG9wZUtleSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgbGlzdE9mKHJvb3QpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHZhbCBwYXlsb2FkID0gb2JqZWN0Um9vdC5nZXQoZW52ZWxvcGVLZXkpCiAgICAgICAgICAgICAgICAgICAgaWYgKHBheWxvYWQgPT0gbnVsbCB8fCAhcGF5bG9hZC5pc0pzb25BcnJheSkgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiQXV0byB0YXNrIHBhY2thZ2UgJyRlbnZlbG9wZUtleScgbXVzdCBiZSBhbiBhcnJheSIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHBheWxvYWQuYXNKc29uQXJyYXkudG9MaXN0KCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBlbHNlIC0+IHRocm93IElPRXhjZXB0aW9uKCJBdXRvIHRhc2sgaW1wb3J0IG11c3QgYmUgYSBKU09OIG9iamVjdCBvciBhcnJheSIpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIG5vcm1hbGl6ZVJ1bGUoCiAgICAgICAgaW5kZXg6IEludCwKICAgICAgICBydWxlOiBBdXRvVGFza1J1bGUsCiAgICAgICAgc291cmNlOiBKc29uT2JqZWN0CiAgICApOiBBdXRvVGFza1J1bGUgewogICAgICAgIHJldHVybiBydWxlLmNvcHkoCiAgICAgICAgICAgIGlkID0gcnVsZS5pZC50cmltKCksCiAgICAgICAgICAgIG5hbWUgPSBydWxlLm5hbWUudHJpbSgpLAogICAgICAgICAgICBlbmFibGUgPSBzb3VyY2UuZ2V0KCJlbmFibGUiKT8udGFrZVVubGVzcyB7IGl0LmlzSnNvbk51bGwgfT8uYXNCb29sZWFuCiAgICAgICAgICAgICAgICA/OiBzb3VyY2UuZ2V0KCJlbmFibGVkIik/LnRha2VVbmxlc3MgeyBpdC5pc0pzb25OdWxsIH0/LmFzQm9vbGVhbgogICAgICAgICAgICAgICAgPzogdHJ1ZSwKICAgICAgICAgICAgY3JvbiA9IHJ1bGUuY3Jvbj8udHJpbSgpPy50YWtlSWYoU3RyaW5nOjppc05vdEVtcHR5KSA/OiBBdXRvVGFza1J1bGUuREVGQVVMVF9DUk9OLAogICAgICAgICAgICBjb21tZW50ID0gcnVsZS5jb21tZW50Py50cmltKCk/LnRha2VJZihTdHJpbmc6OmlzTm90RW1wdHkpLAogICAgICAgICAgICBzY3JpcHQgPSBydWxlLm5vcm1hbGl6ZWRTY3JpcHQoKSwKICAgICAgICAgICAgaGVhZGVyID0gcnVsZS5oZWFkZXI/LnRyaW0oKT8udGFrZUlmKFN0cmluZzo6aXNOb3RFbXB0eSksCiAgICAgICAgICAgIGpzTGliID0gcnVsZS5qc0xpYj8udHJpbSgpPy50YWtlSWYoU3RyaW5nOjppc05vdEVtcHR5KSwKICAgICAgICAgICAgY29uY3VycmVudFJhdGUgPSBydWxlLmNvbmN1cnJlbnRSYXRlPy50cmltKCk/LnRha2VJZihTdHJpbmc6OmlzTm90RW1wdHkpLAogICAgICAgICAgICBsb2dpblVybCA9IHJ1bGUubG9naW5Vcmw/LnRyaW0oKT8udGFrZUlmKFN0cmluZzo6aXNOb3RFbXB0eSksCiAgICAgICAgICAgIGxvZ2luVWkgPSBydWxlLmxvZ2luVWk/LnRyaW0oKT8udGFrZUlmKFN0cmluZzo6aXNOb3RFbXB0eSksCiAgICAgICAgICAgIGxvZ2luQ2hlY2tKcyA9IHJ1bGUubG9naW5DaGVja0pzPy50cmltKCk/LnRha2VJZihTdHJpbmc6OmlzTm90RW1wdHkpLAogICAgICAgICAgICBlbmFibGVkQ29va2llSmFyID0gc291cmNlLmdldCgiZW5hYmxlZENvb2tpZUphciIpPy50YWtlVW5sZXNzIHsgaXQuaXNKc29uTnVsbCB9CiAgICAgICAgICAgICAgICA/LmFzQm9vbGVhbiA/OiB0cnVlLAogICAgICAgICAgICBsYXN0UnVuQXQgPSAwTCwKICAgICAgICAgICAgbGFzdFJlc3VsdCA9IG51bGwsCiAgICAgICAgICAgIGxhc3RFcnJvciA9IG51bGwsCiAgICAgICAgICAgIGxhc3RMb2cgPSBudWxsLAogICAgICAgICAgICBzb3J0T3JkZXIgPSBpbmRleAogICAgICAgICkKICAgIH0KCiAgICAvKiogUnVudGltZSBmaWVsZHMgYW5kIG9yZGVyaW5nIGFyZSBsb2NhbCBzdGF0ZSwgbm90IGltcG9ydGVkIGNvbmZpZ3VyYXRpb24uICovCiAgICBwcml2YXRlIGZ1biBjb21wYXJhYmxlKHJ1bGU6IEF1dG9UYXNrUnVsZSk6IEF1dG9UYXNrUnVsZSA9IHJ1bGUuY29weSgKICAgICAgICBzb3J0T3JkZXIgPSAwLAogICAgICAgIGxhc3RSdW5BdCA9IDBMLAogICAgICAgIGxhc3RSZXN1bHQgPSBudWxsLAogICAgICAgIGxhc3RFcnJvciA9IG51bGwsCiAgICAgICAgbGFzdExvZyA9IG51bGwKICAgICkKCiAgICBwcml2YXRlIGZ1biB2YWxpZGF0ZVRleHRTYWZldHkoaW5kZXg6IEludCwgcnVsZTogQXV0b1Rhc2tSdWxlKSB7CiAgICAgICAgdmFsIHZhbHVlcyA9IGxpc3RPZigKICAgICAgICAgICAgcnVsZS5pZCwKICAgICAgICAgICAgcnVsZS5uYW1lLAogICAgICAgICAgICBydWxlLmNyb24sCiAgICAgICAgICAgIHJ1bGUuY29tbWVudCwKICAgICAgICAgICAgcnVsZS5zY3JpcHQsCiAgICAgICAgICAgIHJ1bGUuaGVhZGVyLAogICAgICAgICAgICBydWxlLmpzTGliLAogICAgICAgICAgICBydWxlLmNvbmN1cnJlbnRSYXRlLAogICAgICAgICAgICBydWxlLmxvZ2luVXJsLAogICAgICAgICAgICBydWxlLmxvZ2luVWksCiAgICAgICAgICAgIHJ1bGUubG9naW5DaGVja0pzCiAgICAgICAgKQogICAgICAgIGlmICh2YWx1ZXMuYW55IHsgdmFsdWUgLT4gdmFsdWU/LmFueSB7IGl0ID09ICdcdTAwMDAnIH0gPT0gdHJ1ZSB9KSB7CiAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJBdXRvIHRhc2sgZW50cnkgJHtpbmRleCArIDF9IGNvbnRhaW5zIGFuIGludmFsaWQgTlVMIGNoYXJhY3RlciIpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHV0ZjhCeXRlQ291bnQodmFsdWU6IFN0cmluZyk6IExvbmcgewogICAgICAgIHZhciBjb3VudCA9IDBMCiAgICAgICAgdmFyIGluZGV4ID0gMAogICAgICAgIHdoaWxlIChpbmRleCA8IHZhbHVlLmxlbmd0aCkgewogICAgICAgICAgICB2YWwgY2hhcmFjdGVyID0gdmFsdWVbaW5kZXhdCiAgICAgICAgICAgIGNvdW50ICs9IHdoZW4gewogICAgICAgICAgICAgICAgY2hhcmFjdGVyLmNvZGUgPCAweDgwIC0+IDEKICAgICAgICAgICAgICAgIGNoYXJhY3Rlci5jb2RlIDwgMHg4MDAgLT4gMgogICAgICAgICAgICAgICAgY2hhcmFjdGVyLmlzSGlnaFN1cnJvZ2F0ZSgpICYmCiAgICAgICAgICAgICAgICAgICAgaW5kZXggKyAxIDwgdmFsdWUubGVuZ3RoICYmCiAgICAgICAgICAgICAgICAgICAgdmFsdWVbaW5kZXggKyAxXS5pc0xvd1N1cnJvZ2F0ZSgpIC0+IHsKICAgICAgICAgICAgICAgICAgICBpbmRleCsrCiAgICAgICAgICAgICAgICAgICAgNAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZWxzZSAtPiAzCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGNvdW50ID4gTUFYX0lNUE9SVF9CWVRFUykgcmV0dXJuIGNvdW50CiAgICAgICAgICAgIGluZGV4KysKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGNvdW50CiAgICB9Cn0K
+package io.legado.app.model
+
+import com.google.gson.JsonElement
+import com.google.gson.JsonObject
+import com.google.gson.JsonParser
+import io.legado.app.utils.GSON
+import java.io.IOException
+
+/**
+ * Format and comparison contract shared by local, URL and clipboard imports.
+ * Keeping this independent from Android makes malformed input testable before
+ * any Room mutation or UI callback is involved.
+ */
+object AutoTaskImport {
+    const val MAX_IMPORT_BYTES = 4L * 1024L * 1024L
+    const val MAX_TASKS = 256
+
+    enum class State {
+        NEW,
+        UPDATE,
+        EXISTING
+    }
+
+    data class Entry(
+        val rule: AutoTaskRule,
+        val existing: AutoTaskRule?,
+        val state: State
+    )
+
+    /** Stable, configuration-only export shape; runtime logs never leave the device. */
+    private data class ExportRule(
+        val id: String,
+        val name: String,
+        val enable: Boolean,
+        val cron: String?,
+        val loginUrl: String?,
+        val loginUi: String?,
+        val loginCheckJs: String?,
+        val comment: String?,
+        val script: String,
+        val header: String?,
+        val jsLib: String?,
+        val concurrentRate: String?,
+        val enabledCookieJar: Boolean
+    )
+
+    fun parse(raw: String): Result<List<AutoTaskRule>> = runCatching {
+        val text = raw.trim()
+        require(text.isNotEmpty()) { "Auto task import is empty" }
+        require(utf8ByteCount(text) <= MAX_IMPORT_BYTES) {
+            "Auto task import exceeds the 4 MiB limit"
+        }
+
+        val root = try {
+            JsonParser.parseString(text)
+        } catch (error: Throwable) {
+            throw IOException("Invalid auto task JSON", error)
+        }
+        val elements = extractElements(root)
+        require(elements.isNotEmpty()) { "Auto task import is empty" }
+        require(elements.size <= MAX_TASKS) {
+            "Auto task import contains too many tasks (max $MAX_TASKS)"
+        }
+
+        val parsed = elements.mapIndexed { index, element ->
+            if (!element.isJsonObject) {
+                throw IOException("Auto task entry ${index + 1} must be an object")
+            }
+            try {
+                GSON.fromJson(element, AutoTaskRule::class.java)
+                    ?: throw IOException("Auto task entry ${index + 1} is empty")
+            } catch (error: IOException) {
+                throw error
+            } catch (error: Throwable) {
+                throw IOException("Invalid auto task entry ${index + 1}", error)
+            }
+        }
+
+        // Reuse the legacy deterministic ID repair so an import can never
+        // silently overwrite two entries that carried the same or blank ID.
+        AutoTaskLegacyMigration.normalize(parsed)
+            .mapIndexed { index, rule ->
+                val source = elements[index].asJsonObject
+                normalizeRule(index, rule, source)
+            }
+            .also { rules ->
+                rules.forEachIndexed { index, rule ->
+                    val errors = AutoTaskRuleValidator.validate(rule)
+                    if (errors.isNotEmpty()) {
+                        throw IOException(
+                            "Invalid auto task entry ${index + 1}: " +
+                                errors.joinToString { "${it.field}:${it.code}" }
+                        )
+                    }
+                    validateTextSafety(index, rule)
+                }
+            }
+    }
+
+    fun compare(
+        imported: List<AutoTaskRule>,
+        local: List<AutoTaskRule>
+    ): List<Entry> {
+        val localById = local.associateBy { it.id.trim() }
+        return imported.map { rule ->
+            val existing = localById[rule.id.trim()]
+            val state = when {
+                existing == null -> State.NEW
+                comparable(rule) != comparable(existing) -> State.UPDATE
+                else -> State.EXISTING
+            }
+            Entry(rule, existing, state)
+        }
+    }
+
+    fun exportJson(rules: Collection<AutoTaskRule>): String =
+        GSON.toJson(rules.map { rule ->
+            ExportRule(
+                id = rule.id,
+                name = rule.name,
+                enable = rule.enable,
+                cron = rule.cron,
+                loginUrl = rule.loginUrl,
+                loginUi = rule.loginUi,
+                loginCheckJs = rule.loginCheckJs,
+                comment = rule.comment,
+                script = rule.normalizedScript(),
+                header = rule.header,
+                jsLib = rule.jsLib,
+                concurrentRate = rule.concurrentRate,
+                enabledCookieJar = rule.enabledCookieJar
+            )
+        })
+
+    private fun extractElements(root: JsonElement): List<JsonElement> {
+        return when {
+            root.isJsonArray -> root.asJsonArray.toList()
+            root.isJsonObject -> {
+                val objectRoot = root.asJsonObject
+                val envelopeKey = listOf("tasks", "rules")
+                    .firstOrNull { objectRoot.has(it) }
+                if (envelopeKey == null) {
+                    listOf(root)
+                } else {
+                    val payload = objectRoot.get(envelopeKey)
+                    if (payload == null || !payload.isJsonArray) {
+                        throw IOException("Auto task package '$envelopeKey' must be an array")
+                    }
+                    payload.asJsonArray.toList()
+                }
+            }
+            else -> throw IOException("Auto task import must be a JSON object or array")
+        }
+    }
+
+    private fun normalizeRule(
+        index: Int,
+        rule: AutoTaskRule,
+        source: JsonObject
+    ): AutoTaskRule {
+        return rule.copy(
+            id = rule.id.trim(),
+            name = rule.name.trim(),
+            enable = source.get("enable")?.takeUnless { it.isJsonNull }?.asBoolean
+                ?: source.get("enabled")?.takeUnless { it.isJsonNull }?.asBoolean
+                ?: true,
+            cron = rule.cron?.trim()?.takeIf(String::isNotEmpty) ?: AutoTaskRule.DEFAULT_CRON,
+            comment = rule.comment?.trim()?.takeIf(String::isNotEmpty),
+            script = rule.normalizedScript(),
+            header = rule.header?.trim()?.takeIf(String::isNotEmpty),
+            jsLib = rule.jsLib?.trim()?.takeIf(String::isNotEmpty),
+            concurrentRate = rule.concurrentRate?.trim()?.takeIf(String::isNotEmpty),
+            loginUrl = rule.loginUrl?.trim()?.takeIf(String::isNotEmpty),
+            loginUi = rule.loginUi?.trim()?.takeIf(String::isNotEmpty),
+            loginCheckJs = rule.loginCheckJs?.trim()?.takeIf(String::isNotEmpty),
+            enabledCookieJar = source.get("enabledCookieJar")?.takeUnless { it.isJsonNull }
+                ?.asBoolean ?: true,
+            lastRunAt = 0L,
+            lastResult = null,
+            lastError = null,
+            lastLog = null,
+            sortOrder = index
+        )
+    }
+
+    /** Runtime fields and ordering are local state, not imported configuration. */
+    private fun comparable(rule: AutoTaskRule): AutoTaskRule = rule.copy(
+        sortOrder = 0,
+        lastRunAt = 0L,
+        lastResult = null,
+        lastError = null,
+        lastLog = null
+    )
+
+    private fun validateTextSafety(index: Int, rule: AutoTaskRule) {
+        val values = listOf(
+            rule.id,
+            rule.name,
+            rule.cron,
+            rule.comment,
+            rule.script,
+            rule.header,
+            rule.jsLib,
+            rule.concurrentRate,
+            rule.loginUrl,
+            rule.loginUi,
+            rule.loginCheckJs
+        )
+        if (values.any { value -> value?.any { it == '\u0000' } == true }) {
+            throw IOException("Auto task entry ${index + 1} contains an invalid NUL character")
+        }
+    }
+
+    private fun utf8ByteCount(value: String): Long {
+        var count = 0L
+        var index = 0
+        while (index < value.length) {
+            val character = value[index]
+            count += when {
+                character.code < 0x80 -> 1
+                character.code < 0x800 -> 2
+                character.isHighSurrogate() &&
+                    index + 1 < value.length &&
+                    value[index + 1].isLowSurrogate() -> {
+                    index++
+                    4
+                }
+                else -> 3
+            }
+            if (count > MAX_IMPORT_BYTES) return count
+            index++
+        }
+        return count
+    }
+}

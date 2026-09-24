@@ -1,1 +1,16 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS52aWV3CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlByb2dyZXNzQmFyCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hY2NlbnRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hcHBseVRpbnQKCmNsYXNzIFRoZW1lUHJvZ3Jlc3NCYXIoY29udGV4dDogQ29udGV4dCwgYXR0cnM6IEF0dHJpYnV0ZVNldCkgOiBQcm9ncmVzc0Jhcihjb250ZXh0LCBhdHRycykgewoKICAgIGluaXQgewogICAgICAgIGlmICghaXNJbkVkaXRNb2RlKSB7CiAgICAgICAgICAgIGFwcGx5VGludChjb250ZXh0LmFjY2VudENvbG9yKQogICAgICAgIH0KICAgIH0KfQ==
+package io.legado.app.lib.theme.view
+
+import android.content.Context
+import android.util.AttributeSet
+import android.widget.ProgressBar
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.utils.applyTint
+
+class ThemeProgressBar(context: Context, attrs: AttributeSet) : ProgressBar(context, attrs) {
+
+    init {
+        if (!isInEditMode) {
+            applyTint(context.accentColor)
+        }
+    }
+}

@@ -1,1 +1,105 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuc3RvcmFnZQoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQga290bGluLmlvLnBhdGguY3JlYXRlVGVtcERpcmVjdG9yeQoKY2xhc3MgUmVzdG9yZUpvdXJuYWxTdGF0ZVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gc3RhdGVDYXNSZXF1aXJlc01hdGNoaW5nR2VuZXJhdGlvbkFuZFN0YXR1cygpIHsKICAgICAgICB2YWwgY3VycmVudCA9IFJlc3RvcmVKb3VybmFsLlN0YXRlKAogICAgICAgICAgICBzdGF0dXMgPSAicGVuZGluZyIsCiAgICAgICAgICAgIGdlbmVyYXRpb24gPSAibmV3LWdlbmVyYXRpb24iCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRUcnVlKAogICAgICAgICAgICByZXN0b3JlSm91cm5hbFN0YXRlTWF0Y2hlcygKICAgICAgICAgICAgICAgIGN1cnJlbnQsCiAgICAgICAgICAgICAgICAibmV3LWdlbmVyYXRpb24iLAogICAgICAgICAgICAgICAgc2V0T2YoInBlbmRpbmciKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICByZXN0b3JlSm91cm5hbFN0YXRlTWF0Y2hlcygKICAgICAgICAgICAgICAgIGN1cnJlbnQsCiAgICAgICAgICAgICAgICAib2xkLWdlbmVyYXRpb24iLAogICAgICAgICAgICAgICAgc2V0T2YoInBlbmRpbmciKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICByZXN0b3JlSm91cm5hbFN0YXRlTWF0Y2hlcygKICAgICAgICAgICAgICAgIGN1cnJlbnQsCiAgICAgICAgICAgICAgICAibmV3LWdlbmVyYXRpb24iLAogICAgICAgICAgICAgICAgc2V0T2YoImFwcGx5aW5nIikKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGFjdGl2ZVJlc3RvcmVBbmRSb2xsYmFja093bmVyR2F0ZUNsYWltcygpIHsKICAgICAgICBhc3NlcnRUcnVlKGNhbkNsYWltUmVzdG9yZVJvbGxiYWNrKG51bGwsIG51bGwsIG51bGwpKQogICAgICAgIGFzc2VydFRydWUoY2FuQ2xhaW1SZXN0b3JlUm9sbGJhY2soImFjdGl2ZSIsIG51bGwsICJhY3RpdmUiKSkKICAgICAgICBhc3NlcnRGYWxzZShjYW5DbGFpbVJlc3RvcmVSb2xsYmFjaygiYWN0aXZlIiwgbnVsbCwgbnVsbCkpCiAgICAgICAgYXNzZXJ0RmFsc2UoY2FuQ2xhaW1SZXN0b3JlUm9sbGJhY2soImFjdGl2ZSIsIG51bGwsICJvdGhlciIpKQogICAgICAgIGFzc2VydEZhbHNlKGNhbkNsYWltUmVzdG9yZVJvbGxiYWNrKG51bGwsICJyb2xsYmFjay1vd25lciIsIG51bGwpKQogICAgICAgIGFzc2VydEZhbHNlKGNhbkNsYWltUmVzdG9yZVJvbGxiYWNrKCJhY3RpdmUiLCAicm9sbGJhY2stb3duZXIiLCAiYWN0aXZlIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBwcmVwYXJpbmdKb3VybmFsUmVxdWlyZXNTdGF0ZUFuZEV2ZXJ5RXhpc3RpbmdTbmFwc2hvdCgpIHsKICAgICAgICB2YWwgdGVtcCA9IGNyZWF0ZVRlbXBEaXJlY3RvcnkoInJlc3RvcmUtam91cm5hbC1zdGF0ZS0iKS50b0ZpbGUoKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBwcmVwYXJpbmcgPSBGaWxlKAogICAgICAgICAgICAgICAgdGVtcCwKICAgICAgICAgICAgICAgICIucmVzdG9yZV9qb3VybmFsLnByZXBhcmluZy1nZW5lcmF0aW9uIgogICAgICAgICAgICApLmFwcGx5IHsgbWtkaXJzKCkgfQogICAgICAgICAgICB2YWwgcHVibGlzaGVkID0gRmlsZSh0ZW1wLCAicmVzdG9yZV9qb3VybmFsIikKICAgICAgICAgICAgdmFsIHNuYXBzaG90ID0gRmlsZShwcmVwYXJpbmcsICJzbmFwc2hvdC8wIikuYXBwbHkgewogICAgICAgICAgICAgICAgcGFyZW50RmlsZT8ubWtkaXJzKCkKICAgICAgICAgICAgICAgIHdyaXRlVGV4dCgic25hcHNob3QiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBzdGF0ZSA9IFJlc3RvcmVKb3VybmFsLlN0YXRlKAogICAgICAgICAgICAgICAgc3RhdHVzID0gImFwcGx5aW5nIiwKICAgICAgICAgICAgICAgIGdlbmVyYXRpb24gPSAiZ2VuZXJhdGlvbiIsCiAgICAgICAgICAgICAgICBlbnRyaWVzID0gYXJyYXlMaXN0T2YoCiAgICAgICAgICAgICAgICAgICAgUmVzdG9yZUpvdXJuYWwuRW50cnkoCiAgICAgICAgICAgICAgICAgICAgICAgIHRhcmdldFBhdGggPSBGaWxlKHRlbXAsICJ0YXJnZXQiKS5hYnNvbHV0ZVBhdGgsCiAgICAgICAgICAgICAgICAgICAgICAgIHNuYXBzaG90UGF0aCA9IEZpbGUocHVibGlzaGVkLCAic25hcHNob3QvMCIpLmFic29sdXRlUGF0aCwKICAgICAgICAgICAgICAgICAgICAgICAgZGlyZWN0b3J5ID0gZmFsc2UsCiAgICAgICAgICAgICAgICAgICAgICAgIGV4aXN0ZWQgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCgogICAgICAgICAgICBhc3NlcnRGYWxzZShyZXN0b3JlSm91cm5hbFByZXBhcmluZ1N0YXRlSXNDb21wbGV0ZShwcmVwYXJpbmcsIHB1Ymxpc2hlZCwgc3RhdGUpKQogICAgICAgICAgICBGaWxlKHByZXBhcmluZywgInN0YXRlLmpzb24iKS53cml0ZVRleHQoInN0YXRlIikKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShyZXN0b3JlSm91cm5hbFByZXBhcmluZ1N0YXRlSXNDb21wbGV0ZShwcmVwYXJpbmcsIHB1Ymxpc2hlZCwgc3RhdGUpKQogICAgICAgICAgICBhc3NlcnRUcnVlKHNuYXBzaG90LmRlbGV0ZSgpKQogICAgICAgICAgICBhc3NlcnRGYWxzZShyZXN0b3JlSm91cm5hbFByZXBhcmluZ1N0YXRlSXNDb21wbGV0ZShwcmVwYXJpbmcsIHB1Ymxpc2hlZCwgc3RhdGUpKQoKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShzbmFwc2hvdC5ta2RpcnMoKSkKICAgICAgICAgICAgYXNzZXJ0RmFsc2UocmVzdG9yZUpvdXJuYWxQcmVwYXJpbmdTdGF0ZUlzQ29tcGxldGUocHJlcGFyaW5nLCBwdWJsaXNoZWQsIHN0YXRlKSkKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShzbmFwc2hvdC5kZWxldGUoKSkKICAgICAgICAgICAgc25hcHNob3Qud3JpdGVUZXh0KCJzbmFwc2hvdCIpCiAgICAgICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICAgICAgcmVzdG9yZUpvdXJuYWxQcmVwYXJpbmdTdGF0ZUlzQ29tcGxldGUoCiAgICAgICAgICAgICAgICAgICAgcHJlcGFyaW5nLAogICAgICAgICAgICAgICAgICAgIHB1Ymxpc2hlZCwKICAgICAgICAgICAgICAgICAgICBzdGF0ZS5jb3B5KHN0YXR1cyA9ICJwZW5kaW5nIikKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgICAgICBhc3NlcnRGYWxzZSgKICAgICAgICAgICAgICAgIHJlc3RvcmVKb3VybmFsUHJlcGFyaW5nU3RhdGVJc0NvbXBsZXRlKAogICAgICAgICAgICAgICAgICAgIHByZXBhcmluZywKICAgICAgICAgICAgICAgICAgICBwdWJsaXNoZWQsCiAgICAgICAgICAgICAgICAgICAgc3RhdGUuY29weShnZW5lcmF0aW9uID0gbnVsbCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHRlbXAuZGVsZXRlUmVjdXJzaXZlbHkoKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.help.storage
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.File
+import kotlin.io.path.createTempDirectory
+
+class RestoreJournalStateTest {
+
+    @Test
+    fun stateCasRequiresMatchingGenerationAndStatus() {
+        val current = RestoreJournal.State(
+            status = "pending",
+            generation = "new-generation"
+        )
+
+        assertTrue(
+            restoreJournalStateMatches(
+                current,
+                "new-generation",
+                setOf("pending")
+            )
+        )
+        assertFalse(
+            restoreJournalStateMatches(
+                current,
+                "old-generation",
+                setOf("pending")
+            )
+        )
+        assertFalse(
+            restoreJournalStateMatches(
+                current,
+                "new-generation",
+                setOf("applying")
+            )
+        )
+    }
+
+    @Test
+    fun activeRestoreAndRollbackOwnerGateClaims() {
+        assertTrue(canClaimRestoreRollback(null, null, null))
+        assertTrue(canClaimRestoreRollback("active", null, "active"))
+        assertFalse(canClaimRestoreRollback("active", null, null))
+        assertFalse(canClaimRestoreRollback("active", null, "other"))
+        assertFalse(canClaimRestoreRollback(null, "rollback-owner", null))
+        assertFalse(canClaimRestoreRollback("active", "rollback-owner", "active"))
+    }
+
+    @Test
+    fun preparingJournalRequiresStateAndEveryExistingSnapshot() {
+        val temp = createTempDirectory("restore-journal-state-").toFile()
+        try {
+            val preparing = File(
+                temp,
+                ".restore_journal.preparing-generation"
+            ).apply { mkdirs() }
+            val published = File(temp, "restore_journal")
+            val snapshot = File(preparing, "snapshot/0").apply {
+                parentFile?.mkdirs()
+                writeText("snapshot")
+            }
+            val state = RestoreJournal.State(
+                status = "applying",
+                generation = "generation",
+                entries = arrayListOf(
+                    RestoreJournal.Entry(
+                        targetPath = File(temp, "target").absolutePath,
+                        snapshotPath = File(published, "snapshot/0").absolutePath,
+                        directory = false,
+                        existed = true
+                    )
+                )
+            )
+
+            assertFalse(restoreJournalPreparingStateIsComplete(preparing, published, state))
+            File(preparing, "state.json").writeText("state")
+            assertTrue(restoreJournalPreparingStateIsComplete(preparing, published, state))
+            assertTrue(snapshot.delete())
+            assertFalse(restoreJournalPreparingStateIsComplete(preparing, published, state))
+
+            assertTrue(snapshot.mkdirs())
+            assertFalse(restoreJournalPreparingStateIsComplete(preparing, published, state))
+            assertTrue(snapshot.delete())
+            snapshot.writeText("snapshot")
+            assertFalse(
+                restoreJournalPreparingStateIsComplete(
+                    preparing,
+                    published,
+                    state.copy(status = "pending")
+                )
+            )
+            assertFalse(
+                restoreJournalPreparingStateIsComplete(
+                    preparing,
+                    published,
+                    state.copy(generation = null)
+                )
+            )
+        } finally {
+            temp.deleteRecursively()
+        }
+    }
+}

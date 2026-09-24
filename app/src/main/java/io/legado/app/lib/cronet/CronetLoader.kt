@@ -1,1 +1,375 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jcm9uZXQKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLkFwcGxpY2F0aW9uSW5mbwppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC50ZXh0LlRleHRVdGlscwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBpby5sZWdhZG8uYXBwLkJ1aWxkQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29yb3V0aW5lLkNvcm91dGluZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuQ3JvbmV0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkRlYnVnTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnByaW50T25EZWJ1ZwppbXBvcnQgb3JnLmNocm9taXVtLm5ldC5Dcm9uZXRFbmdpbmUKaW1wb3J0IG9yZy5qc29uLkpTT05PYmplY3QKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgamF2YS5pby5CdWZmZXJlZFJlYWRlcgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLkZpbGVJbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5GaWxlT3V0cHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtUmVhZGVyCmltcG9ydCBqYXZhLmlvLk91dHB1dFN0cmVhbQppbXBvcnQgamF2YS5tYXRoLkJpZ0ludGVnZXIKaW1wb3J0IGphdmEubmV0Lkh0dHBVUkxDb25uZWN0aW9uCmltcG9ydCBqYXZhLm5ldC5VUkwKaW1wb3J0IGphdmEuc2VjdXJpdHkuTWVzc2FnZURpZ2VzdAppbXBvcnQgamF2YS51dGlsLk9iamVjdHMKCkBTdXBwcmVzcygiQ29uc3RQcm9wZXJ0eU5hbWUiKQpAS2VlcApvYmplY3QgQ3JvbmV0TG9hZGVyIDogQ3JvbmV0RW5naW5lLkJ1aWxkZXIuTGlicmFyeUxvYWRlcigpLCBDcm9uZXQuTG9hZGVySW50ZXJmYWNlIHsKICAgIC8vaHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2Nocm9taXVtLWNyb25ldC9hbmRyb2lkLzkyLjAuNDUxNS4xNTkvUmVsZWFzZS9jcm9uZXQvbGlicy9hcm02NC12OGEvbGliY3JvbmV0LjkyLjAuNDUxNS4xNTkuc28KCiAgICBwcml2YXRlIGNvbnN0IHZhbCBzb1ZlcnNpb24gPSBCdWlsZENvbmZpZy5Dcm9uZXRfVmVyc2lvbgogICAgcHJpdmF0ZSBjb25zdCB2YWwgc29OYW1lID0gImxpYmNyb25ldC4kc29WZXJzaW9uLnNvIgogICAgcHJpdmF0ZSB2YWwgc29Vcmw6IFN0cmluZwogICAgcHJpdmF0ZSB2YWwgc29GaWxlOiBGaWxlCiAgICBwcml2YXRlIHZhbCBkb3dubG9hZEZpbGU6IEZpbGUKICAgIHByaXZhdGUgdmFyIGNwdUFiaTogU3RyaW5nPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIG1kNTogU3RyaW5nCiAgICB2YXIgZG93bmxvYWQgPSBmYWxzZQoKICAgIEBWb2xhdGlsZQogICAgcHJpdmF0ZSB2YXIgY2FjaGVJbnN0YWxsID0gZmFsc2UKCiAgICBpbml0IHsKICAgICAgICBzb1VybCA9ICgiaHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2Nocm9taXVtLWNyb25ldC9hbmRyb2lkLyIKICAgICAgICAgICAgICAgICsgc29WZXJzaW9uICsgIi9SZWxlYXNlL2Nyb25ldC9saWJzLyIKICAgICAgICAgICAgICAgICsgZ2V0Q3B1QWJpKGFwcEN0eCkgKyAiLyIgKyBzb05hbWUpCiAgICAgICAgbWQ1ID0gZ2V0TWQ1KGFwcEN0eCkKICAgICAgICB2YWwgZGlyID0gYXBwQ3R4LmdldERpcigiY3JvbmV0IiwgQ29udGV4dC5NT0RFX1BSSVZBVEUpCiAgICAgICAgc29GaWxlID0gRmlsZShkaXIudG9TdHJpbmcoKSArICIvIiArIGdldENwdUFiaShhcHBDdHgpLCBzb05hbWUpCiAgICAgICAgZG93bmxvYWRGaWxlID0gRmlsZShhcHBDdHguY2FjaGVEaXIudG9TdHJpbmcoKSArICIvc29fZG93bmxvYWQiLCBzb05hbWUpCiAgICAgICAgRGVidWdMb2cuZChqYXZhQ2xhc3Muc2ltcGxlTmFtZSwgInNvTmFtZSs6JHNvTmFtZSIpCiAgICAgICAgRGVidWdMb2cuZChqYXZhQ2xhc3Muc2ltcGxlTmFtZSwgImRlc3RTdWNjZXNzRmlsZTokc29GaWxlIikKICAgICAgICBEZWJ1Z0xvZy5kKGphdmFDbGFzcy5zaW1wbGVOYW1lLCAidGVtcEZpbGU6JGRvd25sb2FkRmlsZSIpCiAgICAgICAgRGVidWdMb2cuZChqYXZhQ2xhc3Muc2ltcGxlTmFtZSwgInNvVXJsOiRzb1VybCIpCiAgICB9CgogICAgLyoqCiAgICAgKiDliKTmlq1Dcm9uZXTmmK/lkKblronoo4XlrozmiJAKICAgICAqLwogICAgb3ZlcnJpZGUgZnVuIGluc3RhbGwoKTogQm9vbGVhbiB7CiAgICAgICAgc3luY2hyb25pemVkKHRoaXMpIHsKICAgICAgICAgICAgaWYgKGNhY2hlSW5zdGFsbCkgewogICAgICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgaWYgKG1kNS5sZW5ndGggIT0gMzIgfHwgIXNvRmlsZS5leGlzdHMoKSB8fCBtZDUgIT0gZ2V0RmlsZU1ENShzb0ZpbGUpKSB7CiAgICAgICAgICAgIGNhY2hlSW5zdGFsbCA9IGZhbHNlCiAgICAgICAgICAgIHJldHVybiBjYWNoZUluc3RhbGwKICAgICAgICB9CiAgICAgICAgY2FjaGVJbnN0YWxsID0gc29GaWxlLmV4aXN0cygpCiAgICAgICAgcmV0dXJuIGNhY2hlSW5zdGFsbAogICAgfQoKCiAgICAvKioKICAgICAqIOmihOWKoOi9vUNyb25ldAogICAgICovCiAgICBvdmVycmlkZSBmdW4gcHJlRG93bmxvYWQoKSB7CiAgICAgICAgQ29yb3V0aW5lLmFzeW5jIHsKICAgICAgICAgICAgLy9tZDUgPSBnZXRVcmxNZDUobWQ1VXJsKQogICAgICAgICAgICBpZiAoc29GaWxlLmV4aXN0cygpICYmIG1kNSA9PSBnZXRGaWxlTUQ1KHNvRmlsZSkpIHsKICAgICAgICAgICAgICAgIERlYnVnTG9nLmQoamF2YUNsYXNzLnNpbXBsZU5hbWUsICJTbyDlupPlt7LlrZjlnKgiKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgZG93bmxvYWQoc29VcmwsIG1kNSwgZG93bmxvYWRGaWxlLCBzb0ZpbGUpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgRGVidWdMb2cuZChqYXZhQ2xhc3Muc2ltcGxlTmFtZSwgc29OYW1lKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXRNZDUoY29udGV4dDogQ29udGV4dCk6IFN0cmluZyB7CiAgICAgICAgdmFsIHN0cmluZ0J1aWxkZXIgPSBTdHJpbmdCdWlsZGVyKCkKICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgLy/ojrflj5Zhc3NldHPotYTmupDnrqHnkIblmagKICAgICAgICAgICAgdmFsIGFzc2V0TWFuYWdlciA9IGNvbnRleHQuYXNzZXRzCiAgICAgICAgICAgIC8v6YCa6L+H566h55CG5Zmo5omT5byA5paH5Lu25bm26K+75Y+WCiAgICAgICAgICAgIHZhbCBiZiA9IEJ1ZmZlcmVkUmVhZGVyKAogICAgICAgICAgICAgICAgSW5wdXRTdHJlYW1SZWFkZXIoCiAgICAgICAgICAgICAgICAgICAgYXNzZXRNYW5hZ2VyLm9wZW4oImNyb25ldC5qc29uIikKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgICAgICB2YXIgbGluZTogU3RyaW5nPwogICAgICAgICAgICB3aGlsZSAoYmYucmVhZExpbmUoKS5hbHNvIHsgbGluZSA9IGl0IH0gIT0gbnVsbCkgewogICAgICAgICAgICAgICAgc3RyaW5nQnVpbGRlci5hcHBlbmQobGluZSkKICAgICAgICAgICAgfQogICAgICAgICAgICBKU09OT2JqZWN0KHN0cmluZ0J1aWxkZXIudG9TdHJpbmcoKSkub3B0U3RyaW5nKGdldENwdUFiaShjb250ZXh0KSwgIiIpCiAgICAgICAgfSBjYXRjaCAoZTogamF2YS5sYW5nLkV4Y2VwdGlvbikgewogICAgICAgICAgICByZXR1cm4gIiIKICAgICAgICB9CiAgICB9CgogICAgQFN1cHByZXNzTGludCgiVW5zYWZlRHluYW1pY2FsbHlMb2FkZWRDb2RlIikKICAgIG92ZXJyaWRlIGZ1biBsb2FkTGlicmFyeShsaWJOYW1lOiBTdHJpbmcpIHsKICAgICAgICBEZWJ1Z0xvZy5kKGphdmFDbGFzcy5zaW1wbGVOYW1lLCAibGliTmFtZTokbGliTmFtZSIpCiAgICAgICAgdmFsIHN0YXJ0ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICBAU3VwcHJlc3MoIlNhbWVQYXJhbWV0ZXJWYWx1ZSIpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgLy/pnZ5jcm9uZXTnmoRzb+iwg+eUqOezu+e7n+aWueazleWKoOi9vQogICAgICAgICAgICBpZiAoIWxpYk5hbWUuY29udGFpbnMoImNyb25ldCIpKSB7CiAgICAgICAgICAgICAgICBTeXN0ZW0ubG9hZExpYnJhcnkobGliTmFtZSkKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIC8v5Lul5LiL6YC76L6R5Li6Y3JvbmV05Yqg6L2977yM5LyY5YWI5Yqg6L295pys5Zyw77yM5ZCm5YiZ5LuO6L+c56iL5Yqg6L29CiAgICAgICAgICAgIC8v6aaW5YWI6LCD55So57O757uf6KGM5Li66L+b6KGM5Yqg6L29CiAgICAgICAgICAgIFN5c3RlbS5sb2FkTGlicmFyeShsaWJOYW1lKQogICAgICAgICAgICBEZWJ1Z0xvZy5kKGphdmFDbGFzcy5zaW1wbGVOYW1lLCAibG9hZCBmcm9tIHN5c3RlbSIpCiAgICAgICAgfSBjYXRjaCAoZTogVGhyb3dhYmxlKSB7CiAgICAgICAgICAgIC8v5aaC5p6c5om+5LiN5Yiw77yM5YiZ5LuO6L+c56iL5LiL6L29CiAgICAgICAgICAgIC8v5Yig6Zmk5Y6G5Y+y5paH5Lu2CiAgICAgICAgICAgIGRlbGV0ZUhpc3RvcnlGaWxlKE9iamVjdHMucmVxdWlyZU5vbk51bGwoc29GaWxlLnBhcmVudEZpbGUpLCBzb0ZpbGUpCiAgICAgICAgICAgIC8vbWQ1ID0gZ2V0VXJsTWQ1KG1kNVVybCkKICAgICAgICAgICAgRGVidWdMb2cuZChqYXZhQ2xhc3Muc2ltcGxlTmFtZSwgInNvTUQ1OiRtZDUiKQogICAgICAgICAgICBpZiAobWQ1Lmxlbmd0aCAhPSAzMiB8fCBzb1VybC5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgIC8v5aaC5p6cbWQ15oiW5LiL6L2955qEdXJs5Li656m677yM5YiZ6LCD55So57O757uf6KGM5Li66L+b6KGM5Yqg6L29CiAgICAgICAgICAgICAgICBTeXN0ZW0ubG9hZExpYnJhcnkobGliTmFtZSkKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICghc29GaWxlLmV4aXN0cygpIHx8ICFzb0ZpbGUuaXNGaWxlKSB7CiAgICAgICAgICAgICAgICBzb0ZpbGUuZGVsZXRlKCkKICAgICAgICAgICAgICAgIGRvd25sb2FkKHNvVXJsLCBtZDUsIGRvd25sb2FkRmlsZSwgc29GaWxlKQogICAgICAgICAgICAgICAgLy/lpoLmnpzmlofku7bkuI3lrZjlnKjmiJbkuI3mmK/mlofku7bvvIzliJnosIPnlKjns7vnu5/ooYzkuLrov5vooYzliqDovb0KICAgICAgICAgICAgICAgIFN5c3RlbS5sb2FkTGlicmFyeShsaWJOYW1lKQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHNvRmlsZS5leGlzdHMoKSkgewogICAgICAgICAgICAgICAgLy/lpoLmnpzmlofku7blrZjlnKjvvIzliJnmoKHpqoxtZDXlgLwKICAgICAgICAgICAgICAgIHZhbCBmaWxlTUQ1ID0gZ2V0RmlsZU1ENShzb0ZpbGUpCiAgICAgICAgICAgICAgICBpZiAoZmlsZU1ENSAhPSBudWxsICYmIGZpbGVNRDUuZXF1YWxzKG1kNSwgaWdub3JlQ2FzZSA9IHRydWUpKSB7CiAgICAgICAgICAgICAgICAgICAgLy9tZDXlgLzkuIDmoLfvvIzliJnliqDovb0KICAgICAgICAgICAgICAgICAgICBTeXN0ZW0ubG9hZChzb0ZpbGUuYWJzb2x1dGVQYXRoKQogICAgICAgICAgICAgICAgICAgIERlYnVnTG9nLmQoamF2YUNsYXNzLnNpbXBsZU5hbWUsICJsb2FkIGZyb206JHNvRmlsZSIpCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAvL21kNeS4jeS4gOagt+WImeWIoOmZpAogICAgICAgICAgICAgICAgc29GaWxlLmRlbGV0ZSgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLy/kuI3lrZjlnKjliJnkuIvovb0KICAgICAgICAgICAgZG93bmxvYWQoc29VcmwsIG1kNSwgZG93bmxvYWRGaWxlLCBzb0ZpbGUpCiAgICAgICAgICAgIC8v5L2/55So57O757uf5Yqg6L295pa55rOVCiAgICAgICAgICAgIFN5c3RlbS5sb2FkTGlicmFyeShsaWJOYW1lKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIERlYnVnTG9nLmQoamF2YUNsYXNzLnNpbXBsZU5hbWUsICJ0aW1lOiIgKyAoU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkgLSBzdGFydCkpCiAgICAgICAgfQogICAgfQoKICAgIEBTdXBwcmVzc0xpbnQoIkRpc2NvdXJhZ2VkUHJpdmF0ZUFwaSIpCiAgICBwcml2YXRlIGZ1biBnZXRDcHVBYmkoY29udGV4dDogQ29udGV4dCk6IFN0cmluZz8gewogICAgICAgIGlmIChjcHVBYmkgIT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gY3B1QWJpCiAgICAgICAgfQogICAgICAgIC8vIDUuMOS7peS4ikFwcGxpY2F0aW9u5omN5pyJcHJpbWFyeUNwdUFiaeWtl+autQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBhcHBJbmZvID0gY29udGV4dC5hcHBsaWNhdGlvbkluZm8KICAgICAgICAgICAgdmFsIGFiaUZpZWxkID0gQXBwbGljYXRpb25JbmZvOjpjbGFzcy5qYXZhLmdldERlY2xhcmVkRmllbGQoInByaW1hcnlDcHVBYmkiKQogICAgICAgICAgICBhYmlGaWVsZC5pc0FjY2Vzc2libGUgPSB0cnVlCiAgICAgICAgICAgIGNwdUFiaSA9IGFiaUZpZWxkLmdldChhcHBJbmZvKSBhcyBTdHJpbmc/CiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICB9CiAgICAgICAgaWYgKFRleHRVdGlscy5pc0VtcHR5KGNwdUFiaSkpIHsKICAgICAgICAgICAgY3B1QWJpID0gQnVpbGQuU1VQUE9SVEVEX0FCSVNbMF0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGNwdUFiaQogICAgfQoKCiAgICAvKioKICAgICAqIOWIoOmZpOWOhuWPsuaWh+S7tgogICAgICovCiAgICBwcml2YXRlIGZ1biBkZWxldGVIaXN0b3J5RmlsZShkaXI6IEZpbGUsIGN1cnJlbnRGaWxlOiBGaWxlPykgewogICAgICAgIHZhbCBmaWxlcyA9IGRpci5saXN0RmlsZXMoKQogICAgICAgIEBTdXBwcmVzcygiU2FtZVBhcmFtZXRlclZhbHVlIikKICAgICAgICBpZiAoZmlsZXMgIT0gbnVsbCAmJiBmaWxlcy5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgZm9yIChmIGluIGZpbGVzKSB7CiAgICAgICAgICAgICAgICBpZiAoZi5leGlzdHMoKSAmJiAoY3VycmVudEZpbGUgPT0gbnVsbCB8fCBmLmFic29sdXRlUGF0aCAhPSBjdXJyZW50RmlsZS5hYnNvbHV0ZVBhdGgpKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGRlbGV0ZSA9IGYuZGVsZXRlKCkKICAgICAgICAgICAgICAgICAgICBEZWJ1Z0xvZy5kKGphdmFDbGFzcy5zaW1wbGVOYW1lLCAiZGVsZXRlIGZpbGU6ICRmIHJlc3VsdDogJGRlbGV0ZSIpCiAgICAgICAgICAgICAgICAgICAgaWYgKCFkZWxldGUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgZi5kZWxldGVPbkV4aXQoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOS4i+i9veaWh+S7tgogICAgICovCiAgICBwcml2YXRlIGZ1biBkb3dubG9hZEZpbGVJZk5vdEV4aXN0KHVybDogU3RyaW5nLCBkZXN0RmlsZTogRmlsZSk6IEJvb2xlYW4gewogICAgICAgIHZhciBpbnB1dFN0cmVhbTogSW5wdXRTdHJlYW0/ID0gbnVsbAogICAgICAgIHZhciBvdXRwdXRTdHJlYW06IE91dHB1dFN0cmVhbT8gPSBudWxsCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIGNvbm5lY3Rpb24gPSBVUkwodXJsKS5vcGVuQ29ubmVjdGlvbigpIGFzIEh0dHBVUkxDb25uZWN0aW9uCiAgICAgICAgICAgIGlucHV0U3RyZWFtID0gY29ubmVjdGlvbi5pbnB1dFN0cmVhbQogICAgICAgICAgICBpZiAoZGVzdEZpbGUuZXhpc3RzKCkpIHsKICAgICAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZGVzdEZpbGUucGFyZW50RmlsZSEhLm1rZGlycygpCiAgICAgICAgICAgIGRlc3RGaWxlLmNyZWF0ZU5ld0ZpbGUoKQogICAgICAgICAgICBvdXRwdXRTdHJlYW0gPSBGaWxlT3V0cHV0U3RyZWFtKGRlc3RGaWxlKQogICAgICAgICAgICB2YWwgYnVmZmVyID0gQnl0ZUFycmF5KDMyNzY4KQogICAgICAgICAgICB2YXIgcmVhZDogSW50CiAgICAgICAgICAgIHdoaWxlIChpbnB1dFN0cmVhbS5yZWFkKGJ1ZmZlcikuYWxzbyB7IHJlYWQgPSBpdCB9ICE9IC0xKSB7CiAgICAgICAgICAgICAgICBvdXRwdXRTdHJlYW0ud3JpdGUoYnVmZmVyLCAwLCByZWFkKQogICAgICAgICAgICAgICAgb3V0cHV0U3RyZWFtLmZsdXNoKCkKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgIH0gY2F0Y2ggKGU6IFRocm93YWJsZSkgewogICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgICAgIGlmIChkZXN0RmlsZS5leGlzdHMoKSAmJiAhZGVzdEZpbGUuZGVsZXRlKCkpIHsKICAgICAgICAgICAgICAgIGRlc3RGaWxlLmRlbGV0ZU9uRXhpdCgpCiAgICAgICAgICAgIH0KICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBpZiAoaW5wdXRTdHJlYW0gIT0gbnVsbCkgewogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICBpbnB1dFN0cmVhbS5jbG9zZSgpCiAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAob3V0cHV0U3RyZWFtICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgb3V0cHV0U3RyZWFtLmNsb3NlKCkKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgZS5wcmludE9uRGVidWcoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZQogICAgfQoKICAgIC8qKgogICAgICog5LiL6L295bm25ou36LSd5paH5Lu2CiAgICAgKi8KICAgIEBTdXBwcmVzcygiU2FtZVBhcmFtZXRlclZhbHVlIikKICAgIEBTeW5jaHJvbml6ZWQKICAgIHByaXZhdGUgZnVuIGRvd25sb2FkKAogICAgICAgIHVybDogU3RyaW5nLAogICAgICAgIG1kNTogU3RyaW5nPywKICAgICAgICBkb3dubG9hZFRlbXBGaWxlOiBGaWxlLAogICAgICAgIGRlc3RTdWNjZXNzRmlsZTogRmlsZQogICAgKSB7CiAgICAgICAgaWYgKGRvd25sb2FkKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBkb3dubG9hZCA9IHRydWUKCiAgICAgICAgQ29yb3V0aW5lLmFzeW5jIHsKICAgICAgICAgICAgdmFsIHJlc3VsdCA9IGRvd25sb2FkRmlsZUlmTm90RXhpc3QodXJsLCBkb3dubG9hZFRlbXBGaWxlKQogICAgICAgICAgICBEZWJ1Z0xvZy5kKGphdmFDbGFzcy5zaW1wbGVOYW1lLCAiZG93bmxvYWQgcmVzdWx0OiRyZXN1bHQiKQogICAgICAgICAgICAvL+aWh+S7tm1kNeWGjeasoeagoemqjAogICAgICAgICAgICB2YWwgZmlsZU1ENSA9IGdldEZpbGVNRDUoZG93bmxvYWRUZW1wRmlsZSkKICAgICAgICAgICAgaWYgKG1kNSAhPSBudWxsICYmICFtZDUuZXF1YWxzKGZpbGVNRDUsIGlnbm9yZUNhc2UgPSB0cnVlKSkgewogICAgICAgICAgICAgICAgdmFsIGRlbGV0ZSA9IGRvd25sb2FkVGVtcEZpbGUuZGVsZXRlKCkKICAgICAgICAgICAgICAgIGlmICghZGVsZXRlKSB7CiAgICAgICAgICAgICAgICAgICAgZG93bmxvYWRUZW1wRmlsZS5kZWxldGVPbkV4aXQoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZG93bmxvYWQgPSBmYWxzZQogICAgICAgICAgICAgICAgcmV0dXJuQGFzeW5jCiAgICAgICAgICAgIH0KICAgICAgICAgICAgRGVidWdMb2cuZChqYXZhQ2xhc3Muc2ltcGxlTmFtZSwgImRvd25sb2FkIHN1Y2Nlc3MsIGNvcHkgdG8gJGRlc3RTdWNjZXNzRmlsZSIpCiAgICAgICAgICAgIC8v5LiL6L295oiQ5Yqf5ou36LSd5paH5Lu2CiAgICAgICAgICAgIGNvcHlGaWxlKGRvd25sb2FkVGVtcEZpbGUsIGRlc3RTdWNjZXNzRmlsZSkKICAgICAgICAgICAgY2FjaGVJbnN0YWxsID0gZmFsc2UKICAgICAgICAgICAgdmFsIHBhcmVudEZpbGUgPSBkb3dubG9hZFRlbXBGaWxlLnBhcmVudEZpbGUKICAgICAgICAgICAgQFN1cHByZXNzKCJTYW1lUGFyYW1ldGVyVmFsdWUiKQogICAgICAgICAgICAoZGVsZXRlSGlzdG9yeUZpbGUocGFyZW50RmlsZSEhLCBudWxsKSkKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDmi7fotJ3mlofku7YKICAgICAqLwogICAgcHJpdmF0ZSBmdW4gY29weUZpbGUoc291cmNlOiBGaWxlPywgZGVzdDogRmlsZT8pOiBCb29sZWFuIHsKICAgICAgICBpZiAoc291cmNlID09IG51bGwgfHwgIXNvdXJjZS5leGlzdHMoKSB8fCAhc291cmNlLmlzRmlsZSB8fCBkZXN0ID09IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgfQogICAgICAgIGlmIChzb3VyY2UuYWJzb2x1dGVQYXRoID09IGRlc3QuYWJzb2x1dGVQYXRoKSB7CiAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgfQogICAgICAgIHZhciBmaWxlSW5wdXRTdHJlYW06IEZpbGVJbnB1dFN0cmVhbT8gPSBudWxsCiAgICAgICAgdmFyIG9zOiBGaWxlT3V0cHV0U3RyZWFtPyA9IG51bGwKICAgICAgICB2YWwgcGFyZW50ID0gZGVzdC5wYXJlbnRGaWxlCiAgICAgICAgaWYgKHBhcmVudCAhPSBudWxsICYmICFwYXJlbnQuZXhpc3RzKCkpIHsKICAgICAgICAgICAgdmFsIG1rZGlycyA9IHBhcmVudC5ta2RpcnMoKQogICAgICAgICAgICBpZiAoIW1rZGlycykgewogICAgICAgICAgICAgICAgcGFyZW50Lm1rZGlycygpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgZmlsZUlucHV0U3RyZWFtID0gRmlsZUlucHV0U3RyZWFtKHNvdXJjZSkKICAgICAgICAgICAgb3MgPSBGaWxlT3V0cHV0U3RyZWFtKGRlc3QsIGZhbHNlKQogICAgICAgICAgICB2YWwgYnVmZmVyID0gQnl0ZUFycmF5KDEwMjQgKiA1MTIpCiAgICAgICAgICAgIHZhciBsZW5ndGg6IEludAogICAgICAgICAgICB3aGlsZSAoZmlsZUlucHV0U3RyZWFtLnJlYWQoYnVmZmVyKS5hbHNvIHsgbGVuZ3RoID0gaXQgfSA+IDApIHsKICAgICAgICAgICAgICAgIG9zLndyaXRlKGJ1ZmZlciwgMCwgbGVuZ3RoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBpZiAoZmlsZUlucHV0U3RyZWFtICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgZmlsZUlucHV0U3RyZWFtLmNsb3NlKCkKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAob3MgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICBvcy5jbG9zZSgpCiAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICB9CgogICAgLyoqCiAgICAgKiDojrflvpfmlofku7ZtZDUKICAgICAqLwogICAgcHJpdmF0ZSBmdW4gZ2V0RmlsZU1ENShmaWxlOiBGaWxlKTogU3RyaW5nPyB7CiAgICAgICAgdmFyIGZpbGVJbnB1dFN0cmVhbTogRmlsZUlucHV0U3RyZWFtPyA9IG51bGwKICAgICAgICB0cnkgewogICAgICAgICAgICBmaWxlSW5wdXRTdHJlYW0gPSBGaWxlSW5wdXRTdHJlYW0oZmlsZSkKICAgICAgICAgICAgdmFsIG1kNSA9IE1lc3NhZ2VEaWdlc3QuZ2V0SW5zdGFuY2UoIk1ENSIpCiAgICAgICAgICAgIHZhbCBidWZmZXIgPSBCeXRlQXJyYXkoMTAyNCkKICAgICAgICAgICAgdmFyIG51bVJlYWQ6IEludAogICAgICAgICAgICB3aGlsZSAoZmlsZUlucHV0U3RyZWFtLnJlYWQoYnVmZmVyKS5hbHNvIHsgbnVtUmVhZCA9IGl0IH0gPiAwKSB7CiAgICAgICAgICAgICAgICBtZDUudXBkYXRlKGJ1ZmZlciwgMCwgbnVtUmVhZCkKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gU3RyaW5nLmZvcm1hdCgiJTAzMngiLCBCaWdJbnRlZ2VyKDEsIG1kNS5kaWdlc3QoKSkpLmxvd2VyY2FzZSgpCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICB9IGNhdGNoIChlOiBPdXRPZk1lbW9yeUVycm9yKSB7CiAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBpZiAoZmlsZUlucHV0U3RyZWFtICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgZmlsZUlucHV0U3RyZWFtLmNsb3NlKCkKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKfQ==
+package io.legado.app.lib.cronet
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.content.pm.ApplicationInfo
+import android.os.Build
+import android.text.TextUtils
+import androidx.annotation.Keep
+import io.legado.app.BuildConfig
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.help.http.Cronet
+import io.legado.app.utils.DebugLog
+import io.legado.app.utils.printOnDebug
+import org.chromium.net.CronetEngine
+import org.json.JSONObject
+import splitties.init.appCtx
+import java.io.BufferedReader
+import java.io.File
+import java.io.FileInputStream
+import java.io.FileOutputStream
+import java.io.IOException
+import java.io.InputStream
+import java.io.InputStreamReader
+import java.io.OutputStream
+import java.math.BigInteger
+import java.net.HttpURLConnection
+import java.net.URL
+import java.security.MessageDigest
+import java.util.Objects
+
+@Suppress("ConstPropertyName")
+@Keep
+object CronetLoader : CronetEngine.Builder.LibraryLoader(), Cronet.LoaderInterface {
+    //https://storage.googleapis.com/chromium-cronet/android/92.0.4515.159/Release/cronet/libs/arm64-v8a/libcronet.92.0.4515.159.so
+
+    private const val soVersion = BuildConfig.Cronet_Version
+    private const val soName = "libcronet.$soVersion.so"
+    private val soUrl: String
+    private val soFile: File
+    private val downloadFile: File
+    private var cpuAbi: String? = null
+    private var md5: String
+    var download = false
+
+    @Volatile
+    private var cacheInstall = false
+
+    init {
+        soUrl = ("https://storage.googleapis.com/chromium-cronet/android/"
+                + soVersion + "/Release/cronet/libs/"
+                + getCpuAbi(appCtx) + "/" + soName)
+        md5 = getMd5(appCtx)
+        val dir = appCtx.getDir("cronet", Context.MODE_PRIVATE)
+        soFile = File(dir.toString() + "/" + getCpuAbi(appCtx), soName)
+        downloadFile = File(appCtx.cacheDir.toString() + "/so_download", soName)
+        DebugLog.d(javaClass.simpleName, "soName+:$soName")
+        DebugLog.d(javaClass.simpleName, "destSuccessFile:$soFile")
+        DebugLog.d(javaClass.simpleName, "tempFile:$downloadFile")
+        DebugLog.d(javaClass.simpleName, "soUrl:$soUrl")
+    }
+
+    /**
+     * 判断Cronet是否安装完成
+     */
+    override fun install(): Boolean {
+        synchronized(this) {
+            if (cacheInstall) {
+                return true
+            }
+        }
+
+        if (md5.length != 32 || !soFile.exists() || md5 != getFileMD5(soFile)) {
+            cacheInstall = false
+            return cacheInstall
+        }
+        cacheInstall = soFile.exists()
+        return cacheInstall
+    }
+
+
+    /**
+     * 预加载Cronet
+     */
+    override fun preDownload() {
+        Coroutine.async {
+            //md5 = getUrlMd5(md5Url)
+            if (soFile.exists() && md5 == getFileMD5(soFile)) {
+                DebugLog.d(javaClass.simpleName, "So 库已存在")
+            } else {
+                download(soUrl, md5, downloadFile, soFile)
+            }
+            DebugLog.d(javaClass.simpleName, soName)
+        }
+    }
+
+    private fun getMd5(context: Context): String {
+        val stringBuilder = StringBuilder()
+        return try {
+            //获取assets资源管理器
+            val assetManager = context.assets
+            //通过管理器打开文件并读取
+            val bf = BufferedReader(
+                InputStreamReader(
+                    assetManager.open("cronet.json")
+                )
+            )
+            var line: String?
+            while (bf.readLine().also { line = it } != null) {
+                stringBuilder.append(line)
+            }
+            JSONObject(stringBuilder.toString()).optString(getCpuAbi(context), "")
+        } catch (e: java.lang.Exception) {
+            return ""
+        }
+    }
+
+    @SuppressLint("UnsafeDynamicallyLoadedCode")
+    override fun loadLibrary(libName: String) {
+        DebugLog.d(javaClass.simpleName, "libName:$libName")
+        val start = System.currentTimeMillis()
+        @Suppress("SameParameterValue")
+        try {
+            //非cronet的so调用系统方法加载
+            if (!libName.contains("cronet")) {
+                System.loadLibrary(libName)
+                return
+            }
+            //以下逻辑为cronet加载，优先加载本地，否则从远程加载
+            //首先调用系统行为进行加载
+            System.loadLibrary(libName)
+            DebugLog.d(javaClass.simpleName, "load from system")
+        } catch (e: Throwable) {
+            //如果找不到，则从远程下载
+            //删除历史文件
+            deleteHistoryFile(Objects.requireNonNull(soFile.parentFile), soFile)
+            //md5 = getUrlMd5(md5Url)
+            DebugLog.d(javaClass.simpleName, "soMD5:$md5")
+            if (md5.length != 32 || soUrl.isEmpty()) {
+                //如果md5或下载的url为空，则调用系统行为进行加载
+                System.loadLibrary(libName)
+                return
+            }
+            if (!soFile.exists() || !soFile.isFile) {
+                soFile.delete()
+                download(soUrl, md5, downloadFile, soFile)
+                //如果文件不存在或不是文件，则调用系统行为进行加载
+                System.loadLibrary(libName)
+                return
+            }
+            if (soFile.exists()) {
+                //如果文件存在，则校验md5值
+                val fileMD5 = getFileMD5(soFile)
+                if (fileMD5 != null && fileMD5.equals(md5, ignoreCase = true)) {
+                    //md5值一样，则加载
+                    System.load(soFile.absolutePath)
+                    DebugLog.d(javaClass.simpleName, "load from:$soFile")
+                    return
+                }
+                //md5不一样则删除
+                soFile.delete()
+            }
+            //不存在则下载
+            download(soUrl, md5, downloadFile, soFile)
+            //使用系统加载方法
+            System.loadLibrary(libName)
+        } finally {
+            DebugLog.d(javaClass.simpleName, "time:" + (System.currentTimeMillis() - start))
+        }
+    }
+
+    @SuppressLint("DiscouragedPrivateApi")
+    private fun getCpuAbi(context: Context): String? {
+        if (cpuAbi != null) {
+            return cpuAbi
+        }
+        // 5.0以上Application才有primaryCpuAbi字段
+        try {
+            val appInfo = context.applicationInfo
+            val abiField = ApplicationInfo::class.java.getDeclaredField("primaryCpuAbi")
+            abiField.isAccessible = true
+            cpuAbi = abiField.get(appInfo) as String?
+        } catch (e: Exception) {
+            e.printOnDebug()
+        }
+        if (TextUtils.isEmpty(cpuAbi)) {
+            cpuAbi = Build.SUPPORTED_ABIS[0]
+        }
+        return cpuAbi
+    }
+
+
+    /**
+     * 删除历史文件
+     */
+    private fun deleteHistoryFile(dir: File, currentFile: File?) {
+        val files = dir.listFiles()
+        @Suppress("SameParameterValue")
+        if (files != null && files.isNotEmpty()) {
+            for (f in files) {
+                if (f.exists() && (currentFile == null || f.absolutePath != currentFile.absolutePath)) {
+                    val delete = f.delete()
+                    DebugLog.d(javaClass.simpleName, "delete file: $f result: $delete")
+                    if (!delete) {
+                        f.deleteOnExit()
+                    }
+                }
+            }
+        }
+    }
+
+    /**
+     * 下载文件
+     */
+    private fun downloadFileIfNotExist(url: String, destFile: File): Boolean {
+        var inputStream: InputStream? = null
+        var outputStream: OutputStream? = null
+        try {
+            val connection = URL(url).openConnection() as HttpURLConnection
+            inputStream = connection.inputStream
+            if (destFile.exists()) {
+                return true
+            }
+            destFile.parentFile!!.mkdirs()
+            destFile.createNewFile()
+            outputStream = FileOutputStream(destFile)
+            val buffer = ByteArray(32768)
+            var read: Int
+            while (inputStream.read(buffer).also { read = it } != -1) {
+                outputStream.write(buffer, 0, read)
+                outputStream.flush()
+            }
+            return true
+        } catch (e: Throwable) {
+            e.printOnDebug()
+            if (destFile.exists() && !destFile.delete()) {
+                destFile.deleteOnExit()
+            }
+        } finally {
+            if (inputStream != null) {
+                try {
+                    inputStream.close()
+                } catch (e: IOException) {
+                    e.printOnDebug()
+                }
+            }
+            if (outputStream != null) {
+                try {
+                    outputStream.close()
+                } catch (e: IOException) {
+                    e.printOnDebug()
+                }
+            }
+        }
+        return false
+    }
+
+    /**
+     * 下载并拷贝文件
+     */
+    @Suppress("SameParameterValue")
+    @Synchronized
+    private fun download(
+        url: String,
+        md5: String?,
+        downloadTempFile: File,
+        destSuccessFile: File
+    ) {
+        if (download) {
+            return
+        }
+        download = true
+
+        Coroutine.async {
+            val result = downloadFileIfNotExist(url, downloadTempFile)
+            DebugLog.d(javaClass.simpleName, "download result:$result")
+            //文件md5再次校验
+            val fileMD5 = getFileMD5(downloadTempFile)
+            if (md5 != null && !md5.equals(fileMD5, ignoreCase = true)) {
+                val delete = downloadTempFile.delete()
+                if (!delete) {
+                    downloadTempFile.deleteOnExit()
+                }
+                download = false
+                return@async
+            }
+            DebugLog.d(javaClass.simpleName, "download success, copy to $destSuccessFile")
+            //下载成功拷贝文件
+            copyFile(downloadTempFile, destSuccessFile)
+            cacheInstall = false
+            val parentFile = downloadTempFile.parentFile
+            @Suppress("SameParameterValue")
+            (deleteHistoryFile(parentFile!!, null))
+        }
+    }
+
+    /**
+     * 拷贝文件
+     */
+    private fun copyFile(source: File?, dest: File?): Boolean {
+        if (source == null || !source.exists() || !source.isFile || dest == null) {
+            return false
+        }
+        if (source.absolutePath == dest.absolutePath) {
+            return true
+        }
+        var fileInputStream: FileInputStream? = null
+        var os: FileOutputStream? = null
+        val parent = dest.parentFile
+        if (parent != null && !parent.exists()) {
+            val mkdirs = parent.mkdirs()
+            if (!mkdirs) {
+                parent.mkdirs()
+            }
+        }
+        try {
+            fileInputStream = FileInputStream(source)
+            os = FileOutputStream(dest, false)
+            val buffer = ByteArray(1024 * 512)
+            var length: Int
+            while (fileInputStream.read(buffer).also { length = it } > 0) {
+                os.write(buffer, 0, length)
+            }
+            return true
+        } catch (e: Exception) {
+            e.printOnDebug()
+        } finally {
+            if (fileInputStream != null) {
+                try {
+                    fileInputStream.close()
+                } catch (e: Exception) {
+                    e.printOnDebug()
+                }
+            }
+            if (os != null) {
+                try {
+                    os.close()
+                } catch (e: Exception) {
+                    e.printOnDebug()
+                }
+            }
+        }
+        return false
+    }
+
+    /**
+     * 获得文件md5
+     */
+    private fun getFileMD5(file: File): String? {
+        var fileInputStream: FileInputStream? = null
+        try {
+            fileInputStream = FileInputStream(file)
+            val md5 = MessageDigest.getInstance("MD5")
+            val buffer = ByteArray(1024)
+            var numRead: Int
+            while (fileInputStream.read(buffer).also { numRead = it } > 0) {
+                md5.update(buffer, 0, numRead)
+            }
+            return String.format("%032x", BigInteger(1, md5.digest())).lowercase()
+        } catch (e: Exception) {
+            e.printOnDebug()
+        } catch (e: OutOfMemoryError) {
+            e.printOnDebug()
+        } finally {
+            if (fileInputStream != null) {
+                try {
+                    fileInputStream.close()
+                } catch (e: Exception) {
+                    e.printOnDebug()
+                }
+            }
+        }
+        return null
+    }
+
+}

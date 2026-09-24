@@ -1,1 +1,71 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGFuZHJvaWR4LnByZWZlcmVuY2UuUHJlZmVyZW5jZVNjcmVlbiB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICB4bWxuczphcHA9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMtYXV0byI+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICBhbmRyb2lkOmtleT0iY29udHJpYnV0b3JzIgogICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iQHN0cmluZy9jb250cmlidXRvcnNfc3VtbWFyeV9zaWdtYSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2NvbnRyaWJ1dG9ycyIKICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlCiAgICAgICAgYW5kcm9pZDprZXk9InVwZGF0ZV9sb2ciCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy91cGRhdGVfbG9nIgogICAgICAgIGFwcDphbGxvd0RpdmlkZXJBYm92ZT0iZmFsc2UiCiAgICAgICAgYXBwOmFsbG93RGl2aWRlckJlbG93PSJmYWxzZSIKICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlCiAgICAgICAgYW5kcm9pZDprZXk9ImNoZWNrX3VwZGF0ZSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2NoZWNrX3VwZGF0ZSIKICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQWJvdmU9ImZhbHNlIgogICAgICAgIGFwcDphbGxvd0RpdmlkZXJCZWxvdz0iZmFsc2UiCiAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZQogICAgICAgIGFuZHJvaWQ6a2V5PSJ1cGRhdGVfYWNjZWxlcmF0aW9uX21hbmFnZSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3VwZGF0ZV9hY2NlbGVyYXRpb25fbWFuYWdlIgogICAgICAgIGFwcDphbGxvd0RpdmlkZXJBYm92ZT0iZmFsc2UiCiAgICAgICAgYXBwOmFsbG93RGl2aWRlckJlbG93PSJmYWxzZSIKICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlQ2F0ZWdvcnkKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL290aGVyIgogICAgICAgIGFwcDphbGxvd0RpdmlkZXJBYm92ZT0idHJ1ZSIKICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQmVsb3c9ImZhbHNlIgogICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiCiAgICAgICAgYXBwOmxheW91dD0iQGxheW91dC92aWV3X3ByZWZlcmVuY2VfY2F0ZWdvcnkiPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmtleT0iY3Jhc2hMb2ciCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvY3Jhc2hfbG9nIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmtleT0ic2F2ZUxvZyIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9zYXZlX2xvZyIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImNyZWF0ZUhlYXBEdW1wIgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2NyZWF0ZV9oZWFwX2R1bXAiCiAgICAgICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiIC8+CgogICAgICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlCiAgICAgICAgICAgIGFuZHJvaWQ6a2V5PSJwcml2YWN5UG9saWN5IgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3ByaXZhY3lfcG9saWN5IgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmtleT0ibGljZW5zZSIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9saWNlbnNlIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmtleT0iZGlzY2xhaW1lciIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9kaXNjbGFpbWVyIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgIDwvaW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZUNhdGVnb3J5PgoKPC9hbmRyb2lkeC5wcmVmZXJlbmNlLlByZWZlcmVuY2VTY3JlZW4+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="contributors"
+        android:summary="@string/contributors_summary_sigma"
+        android:title="@string/contributors"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="update_log"
+        android:title="@string/update_log"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="check_update"
+        android:title="@string/check_update"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="update_acceleration_manage"
+        android:title="@string/update_acceleration_manage"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.PreferenceCategory
+        android:title="@string/other"
+        app:allowDividerAbove="true"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false"
+        app:layout="@layout/view_preference_category">
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="crashLog"
+            android:title="@string/crash_log"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="saveLog"
+            android:title="@string/save_log"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="createHeapDump"
+            android:title="@string/create_heap_dump"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="privacyPolicy"
+            android:title="@string/privacy_policy"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="license"
+            android:title="@string/license"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="disclaimer"
+            android:title="@string/disclaimer"
+            app:iconSpaceReserved="false" />
+
+    </io.legado.app.lib.prefs.PreferenceCategory>
+
+</androidx.preference.PreferenceScreen>

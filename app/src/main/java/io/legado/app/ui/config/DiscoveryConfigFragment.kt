@@ -1,1 +1,139 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5FdmVudEJ1cwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLkNvbXBvc2VTZXR0aW5nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ0FjdGlvblNwZWMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ0Nob2ljZU9wdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuY29tcG9zZS5TZXR0aW5nQ2hvaWNlU3BlYwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuY29tcG9zZS5TZXR0aW5nUGFnZVNwZWMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ1NlY3Rpb25TcGVjCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnNob3dDb21wb3NlQ2hvaWNlTGlzdERpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wb3N0RXZlbnQKCmNsYXNzIERpc2NvdmVyeUNvbmZpZ0ZyYWdtZW50IDogQ29tcG9zZVNldHRpbmdGcmFnbWVudCgpIHsKCiAgICBvdmVycmlkZSB2YWwgdGl0bGVSZXM6IEludCA9IFIuc3RyaW5nLmRpc2NvdmVyeV9zZXR0aW5nc190aXRsZQoKICAgIG92ZXJyaWRlIGZ1biBidWlsZFBhZ2VTcGVjKCk6IFNldHRpbmdQYWdlU3BlYyB7CiAgICAgICAgdmFsIGRpc2NvdmVyeU1vZGUgPSBBcHBDb25maWcuZGlzY292ZXJ5UGFnZU1vZGUKICAgICAgICByZXR1cm4gU2V0dGluZ1BhZ2VTcGVjKAogICAgICAgICAgICB0aXRsZVJlcyA9IHRpdGxlUmVzLAogICAgICAgICAgICBzZWN0aW9ucyA9IGxpc3RPZigKICAgICAgICAgICAgICAgIFNldHRpbmdTZWN0aW9uU3BlYygKICAgICAgICAgICAgICAgICAgICBpdGVtcyA9IGxpc3RPZigKICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ0Nob2ljZVNwZWMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBLRVlfRElTQ09WRVJZX01PREUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5tb2Rlcm5fZGlzY292ZXJ5X3BhZ2UpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb3B0aW9ucyA9IHBhZ2VNb2RlT3B0aW9ucygKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbnRyaWVzUmVzID0gUi5hcnJheS5kaXNjb3ZlcnlfcGFnZV9tb2RlX2VudHJpZXMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWVzUmVzID0gUi5hcnJheS5kaXNjb3ZlcnlfcGFnZV9tb2RlX3ZhbHVlcwogICAgICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkVmFsdWUgPSBkaXNjb3ZlcnlNb2RlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IHBhZ2VNb2RlTGFiZWwoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZW50cmllc1JlcyA9IFIuYXJyYXkuZGlzY292ZXJ5X3BhZ2VfbW9kZV9lbnRyaWVzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlc1JlcyA9IFIuYXJyYXkuZGlzY292ZXJ5X3BhZ2VfbW9kZV92YWx1ZXMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWRWYWx1ZSA9IGRpc2NvdmVyeU1vZGUKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvblNlbGVjdGVkID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEFwcENvbmZpZy5kaXNjb3ZlcnlQYWdlTW9kZSA9IGl0CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VhcmNoS2V5cyA9IGxpc3RPZigKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBQcmVmZXJLZXkuZGlzY292ZXJ5UGFnZU1vZGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUHJlZmVyS2V5Lm1vZGVybkRpc2NvdmVyeVBhZ2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgS0VZX1NFQVJDSF9KVU1QX0RJU0NPVkVSWV9NT0RFCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdBY3Rpb25TcGVjKAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LmRpc2NvdmVyeVBhZ2VMYXlvdXQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5kaXNjb3ZlcnlfcGFnZV9sYXlvdXQpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGRpc2NvdmVyeUxheW91dFN1bW1hcnkoKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZpc2libGUgPSBkaXNjb3ZlcnlNb2RlID09IEFwcENvbmZpZy5ESVNDT1ZFUllfUEFHRV9NT0RFX01PREVSTiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSA6OnNob3dEaXNjb3ZlcnlMYXlvdXREaWFsb2cKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gbm9ybWFsaXplVGFyZ2V0S2V5KHJhd0tleTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gd2hlbiAocmF3S2V5KSB7CiAgICAgICAgICAgIFByZWZlcktleS5kaXNjb3ZlcnlQYWdlTW9kZSwKICAgICAgICAgICAgUHJlZmVyS2V5Lm1vZGVybkRpc2NvdmVyeVBhZ2UsCiAgICAgICAgICAgIEtFWV9TRUFSQ0hfSlVNUF9ESVNDT1ZFUllfTU9ERSAtPiBLRVlfRElTQ09WRVJZX01PREUKICAgICAgICAgICAgZWxzZSAtPiByYXdLZXkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU2V0dGluZ1ByZWZlcmVuY2VDaGFuZ2VkKGtleTogU3RyaW5nKSB7CiAgICAgICAgd2hlbiAoa2V5KSB7CiAgICAgICAgICAgIFByZWZlcktleS5kaXNjb3ZlcnlQYWdlTW9kZSwKICAgICAgICAgICAgUHJlZmVyS2V5Lm1vZGVybkRpc2NvdmVyeVBhZ2UsCiAgICAgICAgICAgIFByZWZlcktleS5kaXNjb3ZlcnlQYWdlTGF5b3V0IC0+IHBvc3RFdmVudChFdmVudEJ1cy5OT1RJRllfTUFJTiwgZmFsc2UpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNob3dEaXNjb3ZlcnlMYXlvdXREaWFsb2coKSB7CiAgICAgICAgc2hvd0NvbXBvc2VDaG9pY2VMaXN0RGlhbG9nKAogICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5kaXNjb3ZlcnlfcGFnZV9sYXlvdXQpLAogICAgICAgICAgICBsYWJlbHMgPSBESVNDT1ZFUllfTEFZT1VUX1ZBTFVFUy5tYXAoOjpkaXNjb3ZlcnlMYXlvdXRMYWJlbCksCiAgICAgICAgICAgIHNlbGVjdGVkSW5kZXggPSBESVNDT1ZFUllfTEFZT1VUX1ZBTFVFUy5pbmRleE9mKEFwcENvbmZpZy5kaXNjb3ZlcnlQYWdlTGF5b3V0KSwKICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNhbmNlbCksCiAgICAgICAgICAgIG9uU2VsZWN0ZWQgPSB7IGluZGV4IC0+CiAgICAgICAgICAgICAgICB2YWwgdmFsdWUgPSBESVNDT1ZFUllfTEFZT1VUX1ZBTFVFUy5nZXRPck51bGwoaW5kZXgpID86IHJldHVybkBzaG93Q29tcG9zZUNob2ljZUxpc3REaWFsb2cKICAgICAgICAgICAgICAgIEFwcENvbmZpZy5kaXNjb3ZlcnlQYWdlTGF5b3V0ID0gdmFsdWUKICAgICAgICAgICAgICAgIHJlZnJlc2hTZXR0aW5ncygpCiAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGlzY292ZXJ5TGF5b3V0U3VtbWFyeSgpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBnZXRTdHJpbmcoCiAgICAgICAgICAgIFIuc3RyaW5nLmRpc2NvdmVyeV9wYWdlX2xheW91dF9zdW1tYXJ5LAogICAgICAgICAgICBkaXNjb3ZlcnlMYXlvdXRMYWJlbChBcHBDb25maWcuZGlzY292ZXJ5UGFnZUxheW91dCkKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGlzY292ZXJ5TGF5b3V0TGFiZWwodmFsdWU6IEludCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHdoZW4gKHZhbHVlKSB7CiAgICAgICAgICAgIDIgLT4gZ2V0U3RyaW5nKFIuc3RyaW5nLmRpc2NvdmVyeV9wYWdlX2xheW91dF93YXRlcmZhbGwpCiAgICAgICAgICAgIDMgLT4gZ2V0U3RyaW5nKFIuc3RyaW5nLmRpc2NvdmVyeV9wYWdlX2xheW91dF9ncmlkKQogICAgICAgICAgICBlbHNlIC0+IGdldFN0cmluZyhSLnN0cmluZy5kaXNjb3ZlcnlfcGFnZV9sYXlvdXRfbGlzdCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGFnZU1vZGVPcHRpb25zKAogICAgICAgIGVudHJpZXNSZXM6IEludCwKICAgICAgICB2YWx1ZXNSZXM6IEludAogICAgKTogTGlzdDxTZXR0aW5nQ2hvaWNlT3B0aW9uPiB7CiAgICAgICAgdmFsIGVudHJpZXMgPSByZXNvdXJjZXMuZ2V0U3RyaW5nQXJyYXkoZW50cmllc1JlcykKICAgICAgICB2YWwgdmFsdWVzID0gcmVzb3VyY2VzLmdldFN0cmluZ0FycmF5KHZhbHVlc1JlcykKICAgICAgICByZXR1cm4gdmFsdWVzLm1hcEluZGV4ZWQgeyBpbmRleCwgdmFsdWUgLT4KICAgICAgICAgICAgU2V0dGluZ0Nob2ljZU9wdGlvbigKICAgICAgICAgICAgICAgIHZhbHVlID0gdmFsdWUsCiAgICAgICAgICAgICAgICBsYWJlbCA9IGVudHJpZXMuZ2V0T3JFbHNlKGluZGV4KSB7IHZhbHVlIH0KICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBwYWdlTW9kZUxhYmVsKAogICAgICAgIGVudHJpZXNSZXM6IEludCwKICAgICAgICB2YWx1ZXNSZXM6IEludCwKICAgICAgICBzZWxlY3RlZFZhbHVlOiBTdHJpbmcKICAgICk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHBhZ2VNb2RlT3B0aW9ucyhlbnRyaWVzUmVzLCB2YWx1ZXNSZXMpCiAgICAgICAgICAgIC5maXJzdE9yTnVsbCB7IGl0LnZhbHVlID09IHNlbGVjdGVkVmFsdWUgfQogICAgICAgICAgICA/LmxhYmVsCiAgICAgICAgICAgID8udG9TdHJpbmcoKQogICAgICAgICAgICAub3JFbXB0eSgpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgS0VZX0RJU0NPVkVSWV9NT0RFID0gIm1vZGVybkRpc2NvdmVyeU1vZGUiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgS0VZX1NFQVJDSF9KVU1QX0RJU0NPVkVSWV9NT0RFID0gInNlYXJjaF9qdW1wX21vZGVybkRpc2NvdmVyeU1vZGUiCiAgICAgICAgcHJpdmF0ZSB2YWwgRElTQ09WRVJZX0xBWU9VVF9WQUxVRVMgPSBsaXN0T2YoMSwgMiwgMykKICAgIH0KfQo=
+package io.legado.app.ui.config
+
+import io.legado.app.R
+import io.legado.app.constant.EventBus
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AppConfig
+import io.legado.app.ui.config.compose.ComposeSettingFragment
+import io.legado.app.ui.config.compose.SettingActionSpec
+import io.legado.app.ui.config.compose.SettingChoiceOption
+import io.legado.app.ui.config.compose.SettingChoiceSpec
+import io.legado.app.ui.config.compose.SettingPageSpec
+import io.legado.app.ui.config.compose.SettingSectionSpec
+import io.legado.app.ui.widget.compose.showComposeChoiceListDialog
+import io.legado.app.utils.postEvent
+
+class DiscoveryConfigFragment : ComposeSettingFragment() {
+
+    override val titleRes: Int = R.string.discovery_settings_title
+
+    override fun buildPageSpec(): SettingPageSpec {
+        val discoveryMode = AppConfig.discoveryPageMode
+        return SettingPageSpec(
+            titleRes = titleRes,
+            sections = listOf(
+                SettingSectionSpec(
+                    items = listOf(
+                        SettingChoiceSpec(
+                            key = KEY_DISCOVERY_MODE,
+                            title = getString(R.string.modern_discovery_page),
+                            options = pageModeOptions(
+                                entriesRes = R.array.discovery_page_mode_entries,
+                                valuesRes = R.array.discovery_page_mode_values
+                            ),
+                            selectedValue = discoveryMode,
+                            summary = pageModeLabel(
+                                entriesRes = R.array.discovery_page_mode_entries,
+                                valuesRes = R.array.discovery_page_mode_values,
+                                selectedValue = discoveryMode
+                            ),
+                            onSelected = {
+                                AppConfig.discoveryPageMode = it
+                            },
+                            searchKeys = listOf(
+                                PreferKey.discoveryPageMode,
+                                PreferKey.modernDiscoveryPage,
+                                KEY_SEARCH_JUMP_DISCOVERY_MODE
+                            )
+                        ),
+                        SettingActionSpec(
+                            key = PreferKey.discoveryPageLayout,
+                            title = getString(R.string.discovery_page_layout),
+                            summary = discoveryLayoutSummary(),
+                            visible = discoveryMode == AppConfig.DISCOVERY_PAGE_MODE_MODERN,
+                            onClick = ::showDiscoveryLayoutDialog
+                        )
+                    )
+                )
+            )
+        )
+    }
+
+    override fun normalizeTargetKey(rawKey: String): String {
+        return when (rawKey) {
+            PreferKey.discoveryPageMode,
+            PreferKey.modernDiscoveryPage,
+            KEY_SEARCH_JUMP_DISCOVERY_MODE -> KEY_DISCOVERY_MODE
+            else -> rawKey
+        }
+    }
+
+    override fun onSettingPreferenceChanged(key: String) {
+        when (key) {
+            PreferKey.discoveryPageMode,
+            PreferKey.modernDiscoveryPage,
+            PreferKey.discoveryPageLayout -> postEvent(EventBus.NOTIFY_MAIN, false)
+        }
+    }
+
+    private fun showDiscoveryLayoutDialog() {
+        showComposeChoiceListDialog(
+            title = getString(R.string.discovery_page_layout),
+            labels = DISCOVERY_LAYOUT_VALUES.map(::discoveryLayoutLabel),
+            selectedIndex = DISCOVERY_LAYOUT_VALUES.indexOf(AppConfig.discoveryPageLayout),
+            negativeText = getString(R.string.cancel),
+            onSelected = { index ->
+                val value = DISCOVERY_LAYOUT_VALUES.getOrNull(index) ?: return@showComposeChoiceListDialog
+                AppConfig.discoveryPageLayout = value
+                refreshSettings()
+            }
+        )
+    }
+
+    private fun discoveryLayoutSummary(): String {
+        return getString(
+            R.string.discovery_page_layout_summary,
+            discoveryLayoutLabel(AppConfig.discoveryPageLayout)
+        )
+    }
+
+    private fun discoveryLayoutLabel(value: Int): String {
+        return when (value) {
+            2 -> getString(R.string.discovery_page_layout_waterfall)
+            3 -> getString(R.string.discovery_page_layout_grid)
+            else -> getString(R.string.discovery_page_layout_list)
+        }
+    }
+
+    private fun pageModeOptions(
+        entriesRes: Int,
+        valuesRes: Int
+    ): List<SettingChoiceOption> {
+        val entries = resources.getStringArray(entriesRes)
+        val values = resources.getStringArray(valuesRes)
+        return values.mapIndexed { index, value ->
+            SettingChoiceOption(
+                value = value,
+                label = entries.getOrElse(index) { value }
+            )
+        }
+    }
+
+    private fun pageModeLabel(
+        entriesRes: Int,
+        valuesRes: Int,
+        selectedValue: String
+    ): String {
+        return pageModeOptions(entriesRes, valuesRes)
+            .firstOrNull { it.value == selectedValue }
+            ?.label
+            ?.toString()
+            .orEmpty()
+    }
+
+    companion object {
+        private const val KEY_DISCOVERY_MODE = "modernDiscoveryMode"
+        private const val KEY_SEARCH_JUMP_DISCOVERY_MODE = "search_jump_modernDiscoveryMode"
+        private val DISCOVERY_LAYOUT_VALUES = listOf(1, 2, 3)
+    }
+}

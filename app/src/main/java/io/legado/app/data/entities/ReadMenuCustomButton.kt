@@ -1,1 +1,45 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbGFibGUKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5jb21tb24uQwppbXBvcnQgYW5kcm9pZHgucm9vbS5Db2x1bW5JbmZvCmltcG9ydCBhbmRyb2lkeC5yb29tLkVudGl0eQppbXBvcnQgYW5kcm9pZHgucm9vbS5JbmRleAppbXBvcnQgYW5kcm9pZHgucm9vbS5QcmltYXJ5S2V5CmltcG9ydCBrb3RsaW54LnBhcmNlbGl6ZS5QYXJjZWxpemUKCkBQYXJjZWxpemUKQEVudGl0eSgKICAgIHRhYmxlTmFtZSA9ICJyZWFkX21lbnVfY3VzdG9tX2J1dHRvbnMiLAogICAgaW5kaWNlcyA9IFtJbmRleCh2YWx1ZSA9IFsiaWQiXSldCikKZGF0YSBjbGFzcyBSZWFkTWVudUN1c3RvbUJ1dHRvbigKICAgIEBQcmltYXJ5S2V5KGF1dG9HZW5lcmF0ZSA9IHRydWUpCiAgICB2YXIgaWQ6IExvbmcgPSAwTCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFyIG5hbWU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YXIgaWNvblBhdGg6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YXIganNMaWI6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YXIgbG9naW5Vcmw6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YXIgbG9naW5VaTogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgZW5hYmxlZENvb2tpZUphcjogQm9vbGVhbiA9IGZhbHNlLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YXIgc2NyaXB0OiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIzMDAwIikKICAgIHZhciB0aW1lb3V0TWlsbGlzZWNvbmQ6IExvbmcgPSAzMDAwTCwKICAgIEBDb2x1bW5JbmZvKG5hbWUgPSAic29ydE9yZGVyIiwgZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFyIG9yZGVyOiBJbnQgPSAwLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFyIHVwZGF0ZVRpbWU6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQopIDogUGFyY2VsYWJsZSB7CgogICAgZnVuIGRpc3BsYXlOYW1lKCk6IFN0cmluZyA9IG5hbWUuaWZCbGFuayB7ICLoh6rlrprkuYnmjInplK4iIH0KCiAgICBmdW4gdmFsaWRUaW1lb3V0KCk6IExvbmcgPSB0aW1lb3V0TWlsbGlzZWNvbmQudGFrZUlmIHsgaXQgPiAwIH0KICAgICAgICA/OiBDLkRFRkFVTFRfTUFYX1NFRUtfVE9fUFJFVklPVVNfUE9TSVRJT05fTVMKfQo=
+package io.legado.app.data.entities
+
+import android.os.Parcelable
+import androidx.media3.common.C
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+import kotlinx.parcelize.Parcelize
+
+@Parcelize
+@Entity(
+    tableName = "read_menu_custom_buttons",
+    indices = [Index(value = ["id"])]
+)
+data class ReadMenuCustomButton(
+    @PrimaryKey(autoGenerate = true)
+    var id: Long = 0L,
+    @ColumnInfo(defaultValue = "")
+    var name: String = "",
+    @ColumnInfo(defaultValue = "")
+    var iconPath: String = "",
+    @ColumnInfo(defaultValue = "")
+    var jsLib: String = "",
+    @ColumnInfo(defaultValue = "")
+    var loginUrl: String = "",
+    @ColumnInfo(defaultValue = "")
+    var loginUi: String = "",
+    @ColumnInfo(defaultValue = "0")
+    var enabledCookieJar: Boolean = false,
+    @ColumnInfo(defaultValue = "")
+    var script: String = "",
+    @ColumnInfo(defaultValue = "3000")
+    var timeoutMillisecond: Long = 3000L,
+    @ColumnInfo(name = "sortOrder", defaultValue = "0")
+    var order: Int = 0,
+    @ColumnInfo(defaultValue = "0")
+    var updateTime: Long = System.currentTimeMillis()
+) : Parcelable {
+
+    fun displayName(): String = name.ifBlank { "自定义按键" }
+
+    fun validTimeout(): Long = timeoutMillisecond.takeIf { it > 0 }
+        ?: C.DEFAULT_MAX_SEEK_TO_PREVIOUS_POSITION_MS
+}

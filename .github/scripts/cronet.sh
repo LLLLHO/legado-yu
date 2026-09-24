@@ -1,1 +1,92 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAoKI+WIhuaUr1N0YWJsZSBEZXYgQmV0YQpicmFuY2g9JDEKI2FwaSDmnIDlpKflgY/np7sKbWF4X29mZnNldD0kMgoKWyAteiAkMSBdICYmIGJyYW5jaD1TdGFibGUKWyAteiAkMiBdICYmIG1heF9vZmZzZXQ9MwpbIC16ICRHSVRIVUJfRU5WIF0gJiYgZWNobyAiRXJyb3I6IFVuZXhwZWN0ZWQgZ2l0aHViIHdvcmtmbG93IGVudmlyb25tZW50IiAmJiBleGl0CgpvZmZzZXQ9MAoKZnVuY3Rpb24gZmV0Y2hfdmVyc2lvbigpIHsKICAgICMg6I635Y+W5pyA5pawY3JvbmV054mI5pysCiAgICBsYXN0ZXN0X2Nyb25ldF92ZXJzaW9uPWBjdXJsIC1zICJodHRwczovL2Nocm9taXVtZGFzaC5hcHBzcG90LmNvbS9mZXRjaF9yZWxlYXNlcz9jaGFubmVsPSRicmFuY2gmcGxhdGZvcm09QW5kcm9pZCZudW09MSZvZmZzZXQ9JG9mZnNldCIgfCBqcSAuWzBdLnZlcnNpb24gLXJgCiAgICBlY2hvICJsYXN0ZXN0X2Nyb25ldF92ZXJzaW9uOiAkbGFzdGVzdF9jcm9uZXRfdmVyc2lvbiIKICAgICNsYXN0ZXN0X2Nyb25ldF92ZXJzaW9uPTEwMC4wLjQ4NDUuMAogICAgbGFzdGVzdF9jcm9uZXRfbWFpbl92ZXJzaW9uPSR7bGFzdGVzdF9jcm9uZXRfdmVyc2lvbiUlXC4qfS4wLjAuMAogICAgY2hlY2tfdmVyc2lvbl9leGl0Cn0KZnVuY3Rpb24gY2hlY2tfdmVyc2lvbl9leGl0KCkgewogICAgIyDmo4Dmn6XniYjmnKzmmK/lkKblrZjlnKgKICAgIGxvY2FsIGphcl91cmw9Imh0dHBzOi8vc3RvcmFnZS5nb29nbGVhcGlzLmNvbS9jaHJvbWl1bS1jcm9uZXQvYW5kcm9pZC8kbGFzdGVzdF9jcm9uZXRfdmVyc2lvbi9SZWxlYXNlL2Nyb25ldC9jcm9uZXRfYXBpLmphciIKICAgIHN0YXR1c0NvZGU9JChjdXJsIC1zIC1JIC13ICV7aHR0cF9jb2RlfSAiJGphcl91cmwiIC1vIC9kZXYvbnVsbCkKICAgIGlmIFsgJHN0YXR1c0NvZGUgPT0gIjQwNCIgXTsgdGhlbgogICAgICAgIGVjaG8gInN0b3JhZ2UuZ29vZ2xlYXBpcy5jb20gcmV0dXJuIDQwNCBmb3IgY3JvbmV0ICRsYXN0ZXN0X2Nyb25ldF92ZXJzaW9uIgogICAgICAgIGlmIFtbICRtYXhfb2Zmc2V0ID4gJG9mZnNldCBdXTsgdGhlbgogICAgICAgICAgICBvZmZzZXQ9JChleHByICRvZmZzZXQgKyAxKQogICAgICAgICAgICBlY2hvICJyZXRyeSB3aXRoIG9mZnNldCAkb2Zmc2V0IgogICAgICAgICAgICBmZXRjaF92ZXJzaW9uCiAgICAgICAgZWxzZQogICAgICAgICAgICBleGl0CiAgICAgICAgZmkKICAgIGZpCn0KZnVuY3Rpb24gdmVyc2lvbl9jb21wYXJlKCkgewogICAgIyDniYjmnKzlj7fmr5TovoMg5pys5Zyw54mI5pys5bCP5LqO6L+c56iL54mI5pys5pe26L+U5ZueMAogICAgbG9jYWwgbG9jYWxfdmVyc2lvbj0kMQogICAgbG9jYWwgcmVtb3RlX3ZlcnNpb249JDIKICAgIGlmIFtbICRsb2NhbF92ZXJzaW9uID09ICRyZW1vdGVfdmVyc2lvbiBdXTsgdGhlbgogICAgICAgIHJldHVybiAxCiAgICBmaQogICAgaWYgW1sgJChwcmludGYgJyVzXG4nICIkMSIgIiQyIiB8IHNvcnQgLVYgfCBoZWFkIC1uMSkgPT0gJHJlbW90ZV92ZXJzaW9uIF1dOyB0aGVuCiAgICAgICAgcmV0dXJuIDEKICAgIGVsc2UKICAgICAgICByZXR1cm4gMAogICAgZmkKfQoKIyDmt7vliqDlj5jph4/liLBnaXRodWIgZW52CmZ1bmN0aW9uIHdyaXRlX2dpdGh1Yl9lbnZfdmFyaWFibGUoKSB7CiAgICBlY2hvICIkMT0kMiIgPj4gJEdJVEhVQl9FTlYKfQoKZnVuY3Rpb24gc3luY19wcm9ndWFyZF9ydWxlcygpIHsKICAgIGxvY2FsIHJhd19naXRodWJfZ2l0PSJodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vY2hyb21pdW0vY2hyb21pdW0vJGxhc3Rlc3RfY3JvbmV0X3ZlcnNpb24iCiAgICBsb2NhbCBwcm9ndWFyZF9wYXRocz0oCiAgICAgIGNvbXBvbmVudHMvY3JvbmV0L2FuZHJvaWQvY3JvbmV0X2NvbWJpbmVkX2ltcGxfbmF0aXZlX3Byb2d1YXJkX2dvbGRlbi5jZmcKICAgICkKICAgIGxvY2FsIHByb2d1YXJkX3J1bGVzX3BhdGg9IiRHSVRIVUJfV09SS1NQQUNFL2FwcC9jcm9uZXQtcHJvZ3VhcmQtcnVsZXMucHJvIgogICAgcm0gLWYgJHByb2d1YXJkX3J1bGVzX3BhdGgKICAgIGVjaG8gImZldGNoIGNyb25ldCBwcm9ndWFyZCBydWxlcyBmcm9tIHVwc3RyZWFtICRyYXdfZ2l0aHViX2dpdCIKICAgIGZvciBwYXRoIGluICR7cHJvZ3VhcmRfcGF0aHNbQF19CiAgICBkbwogICAgICAgIGVjaG8gImZldGNoaW5nICRwYXRoIC4uLiIKICAgICAgICBjdXJsICIkcmF3X2dpdGh1Yl9naXQvJHBhdGgiID4+ICRwcm9ndWFyZF9ydWxlc19wYXRoCiAgICBkb25lCn0KIyMjIyMjIyMjIwojIOiOt+WPluacrOWcsGNyb25ldOeJiOacrApwYXRoPSRHSVRIVUJfV09SS1NQQUNFL2dyYWRsZS5wcm9wZXJ0aWVzCmN1cnJlbnRfY3JvbmV0X3ZlcnNpb249YGNhdCAkcGF0aCB8IGdyZXAgQ3JvbmV0VmVyc2lvbiB8IHNlZCBzL0Nyb25ldFZlcnNpb249Ly9gCmVjaG8gImN1cnJlbnRfY3JvbmV0X3ZlcnNpb246ICRjdXJyZW50X2Nyb25ldF92ZXJzaW9uIgoKZWNobyAiZmV0Y2ggJGJyYW5jaCByZWxlYXNlIGluZm8gZnJvbSBodHRwczovL2Nocm9taXVtZGFzaC5hcHBzcG90LmNvbSAuLi4iCmZldGNoX3ZlcnNpb24KCmlmIHZlcnNpb25fY29tcGFyZSAkY3VycmVudF9jcm9uZXRfdmVyc2lvbiAkbGFzdGVzdF9jcm9uZXRfdmVyc2lvbjsgdGhlbgogICAgIyDmm7TmlrBncmFkbGUucHJvcGVydGllcwogICAgc2VkIC1pIHMvQ3JvbmV0VmVyc2lvbj0uKi9Dcm9uZXRWZXJzaW9uPSRsYXN0ZXN0X2Nyb25ldF92ZXJzaW9uLyAkcGF0aAogICAgc2VkIC1pIHMvQ3JvbmV0TWFpblZlcnNpb249LiovQ3JvbmV0TWFpblZlcnNpb249JGxhc3Rlc3RfY3JvbmV0X21haW5fdmVyc2lvbi8gJHBhdGgKICAgICMg5pu05pawY3JvbmV0X3Byb2d1YXJkX3J1bGVzLnBybwogICAgc3luY19wcm9ndWFyZF9ydWxlcwogICAgIyDmm7TmlrBjcm9uZXTniYjmnKwKICAgIHNlZCAtaSAicy8jIyBjcm9uZXTniYjmnKw6IC4qLyMjIGNyb25ldOeJiOacrDogJGxhc3Rlc3RfY3JvbmV0X3ZlcnNpb24vIiAkR0lUSFVCX1dPUktTUEFDRS9hcHAvc3JjL21haW4vYXNzZXRzL3VwZGF0ZUxvZy5tZAogICAgIyDnlJ/miJBwdWxsIHJlcXVlc3Tkv6Hmga8KICAgIHdyaXRlX2dpdGh1Yl9lbnZfdmFyaWFibGUgUFJfVElUTEUgIkJ1bXAgY3JvbmV0IGZyb20gJGN1cnJlbnRfY3JvbmV0X3ZlcnNpb24gdG8gJGxhc3Rlc3RfY3JvbmV0X3ZlcnNpb24iCiAgICB3cml0ZV9naXRodWJfZW52X3ZhcmlhYmxlIFBSX0JPRFkgIkNoYW5nZXMgaW4gdGhlIFtHaXQgbG9nXShodHRwczovL2Nocm9taXVtLmdvb2dsZXNvdXJjZS5jb20vY2hyb21pdW0vc3JjLytsb2cvJGN1cnJlbnRfY3JvbmV0X3ZlcnNpb24uLiRsYXN0ZXN0X2Nyb25ldF92ZXJzaW9uKSIKICAgICMg55Sf5oiQY3JvbmV0IGZsYWcKICAgIHdyaXRlX2dpdGh1Yl9lbnZfdmFyaWFibGUgY3JvbmV0IG9rCmZpCg==
+#!/usr/bin/env bash
+
+#分支Stable Dev Beta
+branch=$1
+#api 最大偏移
+max_offset=$2
+
+[ -z $1 ] && branch=Stable
+[ -z $2 ] && max_offset=3
+[ -z $GITHUB_ENV ] && echo "Error: Unexpected github workflow environment" && exit
+
+offset=0
+
+function fetch_version() {
+    # 获取最新cronet版本
+    lastest_cronet_version=`curl -s "https://chromiumdash.appspot.com/fetch_releases?channel=$branch&platform=Android&num=1&offset=$offset" | jq .[0].version -r`
+    echo "lastest_cronet_version: $lastest_cronet_version"
+    #lastest_cronet_version=100.0.4845.0
+    lastest_cronet_main_version=${lastest_cronet_version%%\.*}.0.0.0
+    check_version_exit
+}
+function check_version_exit() {
+    # 检查版本是否存在
+    local jar_url="https://storage.googleapis.com/chromium-cronet/android/$lastest_cronet_version/Release/cronet/cronet_api.jar"
+    statusCode=$(curl -s -I -w %{http_code} "$jar_url" -o /dev/null)
+    if [ $statusCode == "404" ]; then
+        echo "storage.googleapis.com return 404 for cronet $lastest_cronet_version"
+        if [[ $max_offset > $offset ]]; then
+            offset=$(expr $offset + 1)
+            echo "retry with offset $offset"
+            fetch_version
+        else
+            exit
+        fi
+    fi
+}
+function version_compare() {
+    # 版本号比较 本地版本小于远程版本时返回0
+    local local_version=$1
+    local remote_version=$2
+    if [[ $local_version == $remote_version ]]; then
+        return 1
+    fi
+    if [[ $(printf '%s\n' "$1" "$2" | sort -V | head -n1) == $remote_version ]]; then
+        return 1
+    else
+        return 0
+    fi
+}
+
+# 添加变量到github env
+function write_github_env_variable() {
+    echo "$1=$2" >> $GITHUB_ENV
+}
+
+function sync_proguard_rules() {
+    local raw_github_git="https://raw.githubusercontent.com/chromium/chromium/$lastest_cronet_version"
+    local proguard_paths=(
+      components/cronet/android/cronet_combined_impl_native_proguard_golden.cfg
+    )
+    local proguard_rules_path="$GITHUB_WORKSPACE/app/cronet-proguard-rules.pro"
+    rm -f $proguard_rules_path
+    echo "fetch cronet proguard rules from upstream $raw_github_git"
+    for path in ${proguard_paths[@]}
+    do
+        echo "fetching $path ..."
+        curl "$raw_github_git/$path" >> $proguard_rules_path
+    done
+}
+##########
+# 获取本地cronet版本
+path=$GITHUB_WORKSPACE/gradle.properties
+current_cronet_version=`cat $path | grep CronetVersion | sed s/CronetVersion=//`
+echo "current_cronet_version: $current_cronet_version"
+
+echo "fetch $branch release info from https://chromiumdash.appspot.com ..."
+fetch_version
+
+if version_compare $current_cronet_version $lastest_cronet_version; then
+    # 更新gradle.properties
+    sed -i s/CronetVersion=.*/CronetVersion=$lastest_cronet_version/ $path
+    sed -i s/CronetMainVersion=.*/CronetMainVersion=$lastest_cronet_main_version/ $path
+    # 更新cronet_proguard_rules.pro
+    sync_proguard_rules
+    # 更新cronet版本
+    sed -i "s/## cronet版本: .*/## cronet版本: $lastest_cronet_version/" $GITHUB_WORKSPACE/app/src/main/assets/updateLog.md
+    # 生成pull request信息
+    write_github_env_variable PR_TITLE "Bump cronet from $current_cronet_version to $lastest_cronet_version"
+    write_github_env_variable PR_BODY "Changes in the [Git log](https://chromium.googlesource.com/chromium/src/+log/$current_cronet_version..$lastest_cronet_version)"
+    # 生成cronet flag
+    write_github_env_variable cronet ok
+fi

@@ -1,1 +1,48 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5yZWN5Y2xlcgoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuTW90aW9uRXZlbnQKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuUmVjeWNsZXJWaWV3CmltcG9ydCBrb3RsaW4ubWF0aC5hYnMKCmNsYXNzIFJlY3ljbGVyVmlld0F0UGFnZXIyIDogUmVjeWNsZXJWaWV3IHsKCiAgICBjb25zdHJ1Y3Rvcihjb250ZXh0OiBDb250ZXh0KSA6IHN1cGVyKGNvbnRleHQpCiAgICBjb25zdHJ1Y3Rvcihjb250ZXh0OiBDb250ZXh0LCBhdHRyczogQXR0cmlidXRlU2V0PykgOiBzdXBlcihjb250ZXh0LCBhdHRycykKICAgIGNvbnN0cnVjdG9yKGNvbnRleHQ6IENvbnRleHQsIGF0dHJzOiBBdHRyaWJ1dGVTZXQ/LCBkZWZTdHlsZUF0dHI6IEludCkgOiBzdXBlcigKICAgICAgICBjb250ZXh0LAogICAgICAgIGF0dHJzLAogICAgICAgIGRlZlN0eWxlQXR0cgogICAgKQoKICAgIHByaXZhdGUgdmFyIHN0YXJ0WCA9IDAKICAgIHByaXZhdGUgdmFyIHN0YXJ0WSA9IDAKCiAgICBvdmVycmlkZSBmdW4gZGlzcGF0Y2hUb3VjaEV2ZW50KGV2OiBNb3Rpb25FdmVudCk6IEJvb2xlYW4gewogICAgICAgIHdoZW4gKGV2LmFjdGlvbikgewogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fRE9XTiAtPiB7CiAgICAgICAgICAgICAgICBzdGFydFggPSBldi54LnRvSW50KCkKICAgICAgICAgICAgICAgIHN0YXJ0WSA9IGV2LnkudG9JbnQoKQogICAgICAgICAgICAgICAgcGFyZW50LnJlcXVlc3REaXNhbGxvd0ludGVyY2VwdFRvdWNoRXZlbnQodHJ1ZSkKICAgICAgICAgICAgfQogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fTU9WRSAtPiB7CiAgICAgICAgICAgICAgICB2YWwgZW5kWCA9IGV2LngudG9JbnQoKQogICAgICAgICAgICAgICAgdmFsIGVuZFkgPSBldi55LnRvSW50KCkKICAgICAgICAgICAgICAgIHZhbCBkaXNYID0gYWJzKGVuZFggLSBzdGFydFgpCiAgICAgICAgICAgICAgICB2YWwgZGlzWSA9IGFicyhlbmRZIC0gc3RhcnRZKQogICAgICAgICAgICAgICAgaWYgKGRpc1ggPiBkaXNZKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGRpc1ggPiA1MCkgewogICAgICAgICAgICAgICAgICAgICAgICBwYXJlbnQucmVxdWVzdERpc2FsbG93SW50ZXJjZXB0VG91Y2hFdmVudChmYWxzZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHBhcmVudC5yZXF1ZXN0RGlzYWxsb3dJbnRlcmNlcHRUb3VjaEV2ZW50KHRydWUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgTW90aW9uRXZlbnQuQUNUSU9OX1VQLAogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fQ0FOQ0VMIC0+IHBhcmVudC5yZXF1ZXN0RGlzYWxsb3dJbnRlcmNlcHRUb3VjaEV2ZW50KGZhbHNlKQogICAgICAgIH0KICAgICAgICByZXR1cm4gc3VwZXIuZGlzcGF0Y2hUb3VjaEV2ZW50KGV2KQogICAgfQoKfQ==
+package io.legado.app.ui.widget.recycler
+
+import android.content.Context
+import android.util.AttributeSet
+import android.view.MotionEvent
+import androidx.recyclerview.widget.RecyclerView
+import kotlin.math.abs
+
+class RecyclerViewAtPager2 : RecyclerView {
+
+    constructor(context: Context) : super(context)
+    constructor(context: Context, attrs: AttributeSet?) : super(context, attrs)
+    constructor(context: Context, attrs: AttributeSet?, defStyleAttr: Int) : super(
+        context,
+        attrs,
+        defStyleAttr
+    )
+
+    private var startX = 0
+    private var startY = 0
+
+    override fun dispatchTouchEvent(ev: MotionEvent): Boolean {
+        when (ev.action) {
+            MotionEvent.ACTION_DOWN -> {
+                startX = ev.x.toInt()
+                startY = ev.y.toInt()
+                parent.requestDisallowInterceptTouchEvent(true)
+            }
+            MotionEvent.ACTION_MOVE -> {
+                val endX = ev.x.toInt()
+                val endY = ev.y.toInt()
+                val disX = abs(endX - startX)
+                val disY = abs(endY - startY)
+                if (disX > disY) {
+                    if (disX > 50) {
+                        parent.requestDisallowInterceptTouchEvent(false)
+                    }
+                } else {
+                    parent.requestDisallowInterceptTouchEvent(true)
+                }
+            }
+            MotionEvent.ACTION_UP,
+            MotionEvent.ACTION_CANCEL -> parent.requestDisallowInterceptTouchEvent(false)
+        }
+        return super.dispatchTouchEvent(ev)
+    }
+
+}

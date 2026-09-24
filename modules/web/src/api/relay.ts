@@ -1,1 +1,131 @@
-Y29uc3QgUkVMQVlfUEFUSF9QQVRURVJOID0KICAvXlwvZFwvKFtBLVphLXowLTlfLV17MjIsNjR9XC5bQS1aYS16MC05Xy1dezIyfSkoPzpcL3wkKS8KY29uc3QgUkVMQVlfVE9LRU5fS0VZID0gJ2xlZ2Fkb19yZWxheV90b2tlbicKY29uc3QgUkVMQVlfVE9LRU5fUEFUVEVSTiA9IC9eW0EtWmEtejAtOV8tXXsxNiw2NH1cLltBLVphLXowLTlfLV17MzIsNjR9JC8KCmV4cG9ydCB0eXBlIFJlbGF5Qm9vdHN0cmFwID0gewogIGRldmljZUlkOiBzdHJpbmcKICBodHRwQmFzZTogc3RyaW5nCiAgd2Vic29ja2V0QmFzZTogc3RyaW5nCn0KCmNvbnN0IHBhcnNlUmVsYXlVcmwgPSAoaW5wdXQ6IHN0cmluZyB8IFVSTCk6IFJlbGF5Qm9vdHN0cmFwIHwgbnVsbCA9PiB7CiAgdHJ5IHsKICAgIGNvbnN0IHVybCA9IG5ldyBVUkwoaW5wdXQpCiAgICBjb25zdCBtYXRjaCA9IFJFTEFZX1BBVEhfUEFUVEVSTi5leGVjKHVybC5wYXRobmFtZSkKICAgIGlmICghbWF0Y2gpIHJldHVybiBudWxsCgogICAgY29uc3QgYmFzZVBhdGggPSBgL2QvJHttYXRjaFsxXX0vYAogICAgY29uc3QgaHR0cFVybCA9IG5ldyBVUkwoYmFzZVBhdGgsIHVybC5vcmlnaW4pCiAgICBjb25zdCB3ZWJzb2NrZXRVcmwgPSBuZXcgVVJMKGJhc2VQYXRoLCB1cmwub3JpZ2luKQogICAgd2Vic29ja2V0VXJsLnByb3RvY29sID0gdXJsLnByb3RvY29sID09PSAnaHR0cHM6JyA/ICd3c3M6JyA6ICd3czonCgogICAgcmV0dXJuIHsKICAgICAgZGV2aWNlSWQ6IG1hdGNoWzFdLAogICAgICBodHRwQmFzZTogaHR0cFVybC50b1N0cmluZygpLAogICAgICB3ZWJzb2NrZXRCYXNlOiB3ZWJzb2NrZXRVcmwudG9TdHJpbmcoKSwKICAgIH0KICB9IGNhdGNoIHsKICAgIHJldHVybiBudWxsCiAgfQp9Cgpjb25zdCByZWFkVG9rZW5Gcm9tSGFzaCA9ICgpOiBzdHJpbmcgfCBudWxsID0+IHsKICBjb25zdCBoYXNoID0gbG9jYXRpb24uaGFzaAogIGlmICghaGFzaCkgcmV0dXJuIG51bGwKCiAgY29uc3QgcXVlcnlJbmRleCA9IGhhc2guaW5kZXhPZignPycpCiAgY29uc3Qgcm91dGVQYXJ0ID0gcXVlcnlJbmRleCA+PSAwID8gaGFzaC5zbGljZSgwLCBxdWVyeUluZGV4KSA6ICcjLycKICBjb25zdCBwYXJhbWV0ZXJUZXh0ID0KICAgIHF1ZXJ5SW5kZXggPj0gMCA/IGhhc2guc2xpY2UocXVlcnlJbmRleCArIDEpIDogaGFzaC5zbGljZSgxKQogIGNvbnN0IHBhcmFtZXRlcnMgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKHBhcmFtZXRlclRleHQpCiAgY29uc3QgdG9rZW4gPSBwYXJhbWV0ZXJzLmdldCgncmVsYXlfdG9rZW4nKSB8fCBwYXJhbWV0ZXJzLmdldCgndG9rZW4nKQogIGlmICghdG9rZW4pIHJldHVybiBudWxsCgogIHBhcmFtZXRlcnMuZGVsZXRlKCdyZWxheV90b2tlbicpCiAgcGFyYW1ldGVycy5kZWxldGUoJ3Rva2VuJykKICBjb25zdCByZW1haW5pbmcgPSBwYXJhbWV0ZXJzLnRvU3RyaW5nKCkKICBjb25zdCBuZXh0SGFzaCA9IGAke3JvdXRlUGFydCB8fCAnIy8nfSR7cmVtYWluaW5nID8gYD8ke3JlbWFpbmluZ31gIDogJyd9YAogIGhpc3RvcnkucmVwbGFjZVN0YXRlKAogICAgbnVsbCwKICAgICcnLAogICAgYCR7bG9jYXRpb24ucGF0aG5hbWV9JHtsb2NhdGlvbi5zZWFyY2h9JHtuZXh0SGFzaH1gLAogICkKICByZXR1cm4gUkVMQVlfVE9LRU5fUEFUVEVSTi50ZXN0KHRva2VuKSA/IHRva2VuIDogbnVsbAp9Cgpjb25zdCBzdG9yZVJlbGF5VG9rZW4gPSAodG9rZW46IHN0cmluZykgPT4gewogIHRyeSB7CiAgICBzZXNzaW9uU3RvcmFnZS5zZXRJdGVtKFJFTEFZX1RPS0VOX0tFWSwgdG9rZW4pCiAgfSBjYXRjaCB7CiAgICAvLyBTdHJpY3QgcHJpdmFjeSBtb2RlcyBtYXkgZGlzYWJsZSBzdG9yYWdlLiBGYWlsaW5nIGNsb3NlZCBpcyBzYWZlciB0aGFuCiAgICAvLyBjb3B5aW5nIHRoZSBjYXBhYmlsaXR5IGludG8gcGVyc2lzdGVudCBzdG9yYWdlLgogIH0KfQoKY29uc3QgY3VycmVudFJlbGF5ID0gcGFyc2VSZWxheVVybChsb2NhdGlvbi5ocmVmKQpjb25zdCBmcmFnbWVudFRva2VuID0gY3VycmVudFJlbGF5ID8gcmVhZFRva2VuRnJvbUhhc2goKSA6IG51bGwKbGV0IGluTWVtb3J5UmVsYXlUb2tlbiA9IGZyYWdtZW50VG9rZW4KaWYgKGZyYWdtZW50VG9rZW4pIHN0b3JlUmVsYXlUb2tlbihmcmFnbWVudFRva2VuKQoKZXhwb3J0IGNvbnN0IGdldFJlbGF5Qm9vdHN0cmFwID0gKCkgPT4gY3VycmVudFJlbGF5CgpleHBvcnQgY29uc3QgZ2V0UmVsYXlCb290c3RyYXBGb3JVcmwgPSAoaW5wdXQ6IHN0cmluZyB8IFVSTCkgPT4KICBwYXJzZVJlbGF5VXJsKGlucHV0KQoKZXhwb3J0IGNvbnN0IGdldFJlbGF5VG9rZW4gPSAoKTogc3RyaW5nIHwgbnVsbCA9PiB7CiAgdHJ5IHsKICAgIGNvbnN0IHRva2VuID0gc2Vzc2lvblN0b3JhZ2UuZ2V0SXRlbShSRUxBWV9UT0tFTl9LRVkpCiAgICBpZiAodG9rZW4gJiYgUkVMQVlfVE9LRU5fUEFUVEVSTi50ZXN0KHRva2VuKSkgcmV0dXJuIHRva2VuCiAgfSBjYXRjaCB7CiAgICAvLyBGYWxsIGJhY2sgdG8gdGhlIGNhcGFiaWxpdHkgcmV0YWluZWQgaW4gbW9kdWxlIG1lbW9yeS4KICB9CiAgcmV0dXJuIGluTWVtb3J5UmVsYXlUb2tlbgp9CgpleHBvcnQgY29uc3QgaXNDdXJyZW50UmVsYXlSZXF1ZXN0ID0gKGlucHV0OiBzdHJpbmcgfCBVUkwpOiBib29sZWFuID0+IHsKICBpZiAoIWN1cnJlbnRSZWxheSkgcmV0dXJuIGZhbHNlCiAgY29uc3QgY2FuZGlkYXRlID0gcGFyc2VSZWxheVVybChpbnB1dCkKICByZXR1cm4gKAogICAgY2FuZGlkYXRlPy5kZXZpY2VJZCA9PT0gY3VycmVudFJlbGF5LmRldmljZUlkICYmCiAgICBjYW5kaWRhdGUuaHR0cEJhc2UgPT09IGN1cnJlbnRSZWxheS5odHRwQmFzZQogICkKfQoKZXhwb3J0IGNvbnN0IGdldFJlbGF5QXV0aG9yaXphdGlvbiA9IChpbnB1dDogc3RyaW5nIHwgVVJMKTogc3RyaW5nIHwgbnVsbCA9PiB7CiAgaWYgKCFpc0N1cnJlbnRSZWxheVJlcXVlc3QoaW5wdXQpKSByZXR1cm4gbnVsbAogIGNvbnN0IHRva2VuID0gZ2V0UmVsYXlUb2tlbigpCiAgcmV0dXJuIHRva2VuID8gYEJlYXJlciAke3Rva2VufWAgOiBudWxsCn0KCmV4cG9ydCBjb25zdCBpbml0aWFsaXplUmVsYXlTZXNzaW9uID0gYXN5bmMgKCk6IFByb21pc2U8dm9pZD4gPT4gewogIGlmICghY3VycmVudFJlbGF5KSByZXR1cm4KICBjb25zdCB0b2tlbiA9IGdldFJlbGF5VG9rZW4oKQogIGlmICghdG9rZW4pIHJldHVybgoKICBjb25zdCBhYm9ydENvbnRyb2xsZXIgPSBuZXcgQWJvcnRDb250cm9sbGVyKCkKICBjb25zdCB0aW1lb3V0ID0gd2luZG93LnNldFRpbWVvdXQoKCkgPT4gYWJvcnRDb250cm9sbGVyLmFib3J0KCksIDEwXzAwMCkKICBjb25zdCByZXNwb25zZSA9IGF3YWl0IGZldGNoKG5ldyBVUkwoJ19zZXNzaW9uJywgY3VycmVudFJlbGF5Lmh0dHBCYXNlKSwgewogICAgbWV0aG9kOiAnUE9TVCcsCiAgICBjcmVkZW50aWFsczogJ3NhbWUtb3JpZ2luJywKICAgIGNhY2hlOiAnbm8tc3RvcmUnLAogICAgcmVmZXJyZXJQb2xpY3k6ICduby1yZWZlcnJlcicsCiAgICBzaWduYWw6IGFib3J0Q29udHJvbGxlci5zaWduYWwsCiAgICBoZWFkZXJzOiB7CiAgICAgICdDb250ZW50LVR5cGUnOiAnYXBwbGljYXRpb24vanNvbicsCiAgICAgIEF1dGhvcml6YXRpb246IGBCZWFyZXIgJHt0b2tlbn1gLAogICAgfSwKICAgIGJvZHk6IEpTT04uc3RyaW5naWZ5KHsgdG9rZW4gfSksCiAgfSkuZmluYWxseSgoKSA9PiB3aW5kb3cuY2xlYXJUaW1lb3V0KHRpbWVvdXQpKQoKICBpZiAoIXJlc3BvbnNlLm9rKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoYFJlbGF5IHNlc3Npb24gZXhjaGFuZ2UgZmFpbGVkOiAke3Jlc3BvbnNlLnN0YXR1c31gKQogIH0KCiAgdHJ5IHsKICAgIHNlc3Npb25TdG9yYWdlLnJlbW92ZUl0ZW0oUkVMQVlfVE9LRU5fS0VZKQogIH0gY2F0Y2ggewogICAgLy8gVGhlIEh0dHBPbmx5IHNlc3Npb24gY29va2llIGlzIGF1dGhvcml0YXRpdmUgYWZ0ZXIgYSBzdWNjZXNzZnVsIGV4Y2hhbmdlLgogIH0KICBpbk1lbW9yeVJlbGF5VG9rZW4gPSBudWxsCn0K
+const RELAY_PATH_PATTERN =
+  /^\/d\/([A-Za-z0-9_-]{22,64}\.[A-Za-z0-9_-]{22})(?:\/|$)/
+const RELAY_TOKEN_KEY = 'legado_relay_token'
+const RELAY_TOKEN_PATTERN = /^[A-Za-z0-9_-]{16,64}\.[A-Za-z0-9_-]{32,64}$/
+
+export type RelayBootstrap = {
+  deviceId: string
+  httpBase: string
+  websocketBase: string
+}
+
+const parseRelayUrl = (input: string | URL): RelayBootstrap | null => {
+  try {
+    const url = new URL(input)
+    const match = RELAY_PATH_PATTERN.exec(url.pathname)
+    if (!match) return null
+
+    const basePath = `/d/${match[1]}/`
+    const httpUrl = new URL(basePath, url.origin)
+    const websocketUrl = new URL(basePath, url.origin)
+    websocketUrl.protocol = url.protocol === 'https:' ? 'wss:' : 'ws:'
+
+    return {
+      deviceId: match[1],
+      httpBase: httpUrl.toString(),
+      websocketBase: websocketUrl.toString(),
+    }
+  } catch {
+    return null
+  }
+}
+
+const readTokenFromHash = (): string | null => {
+  const hash = location.hash
+  if (!hash) return null
+
+  const queryIndex = hash.indexOf('?')
+  const routePart = queryIndex >= 0 ? hash.slice(0, queryIndex) : '#/'
+  const parameterText =
+    queryIndex >= 0 ? hash.slice(queryIndex + 1) : hash.slice(1)
+  const parameters = new URLSearchParams(parameterText)
+  const token = parameters.get('relay_token') || parameters.get('token')
+  if (!token) return null
+
+  parameters.delete('relay_token')
+  parameters.delete('token')
+  const remaining = parameters.toString()
+  const nextHash = `${routePart || '#/'}${remaining ? `?${remaining}` : ''}`
+  history.replaceState(
+    null,
+    '',
+    `${location.pathname}${location.search}${nextHash}`,
+  )
+  return RELAY_TOKEN_PATTERN.test(token) ? token : null
+}
+
+const storeRelayToken = (token: string) => {
+  try {
+    sessionStorage.setItem(RELAY_TOKEN_KEY, token)
+  } catch {
+    // Strict privacy modes may disable storage. Failing closed is safer than
+    // copying the capability into persistent storage.
+  }
+}
+
+const currentRelay = parseRelayUrl(location.href)
+const fragmentToken = currentRelay ? readTokenFromHash() : null
+let inMemoryRelayToken = fragmentToken
+if (fragmentToken) storeRelayToken(fragmentToken)
+
+export const getRelayBootstrap = () => currentRelay
+
+export const getRelayBootstrapForUrl = (input: string | URL) =>
+  parseRelayUrl(input)
+
+export const getRelayToken = (): string | null => {
+  try {
+    const token = sessionStorage.getItem(RELAY_TOKEN_KEY)
+    if (token && RELAY_TOKEN_PATTERN.test(token)) return token
+  } catch {
+    // Fall back to the capability retained in module memory.
+  }
+  return inMemoryRelayToken
+}
+
+export const isCurrentRelayRequest = (input: string | URL): boolean => {
+  if (!currentRelay) return false
+  const candidate = parseRelayUrl(input)
+  return (
+    candidate?.deviceId === currentRelay.deviceId &&
+    candidate.httpBase === currentRelay.httpBase
+  )
+}
+
+export const getRelayAuthorization = (input: string | URL): string | null => {
+  if (!isCurrentRelayRequest(input)) return null
+  const token = getRelayToken()
+  return token ? `Bearer ${token}` : null
+}
+
+export const initializeRelaySession = async (): Promise<void> => {
+  if (!currentRelay) return
+  const token = getRelayToken()
+  if (!token) return
+
+  const abortController = new AbortController()
+  const timeout = window.setTimeout(() => abortController.abort(), 10_000)
+  const response = await fetch(new URL('_session', currentRelay.httpBase), {
+    method: 'POST',
+    credentials: 'same-origin',
+    cache: 'no-store',
+    referrerPolicy: 'no-referrer',
+    signal: abortController.signal,
+    headers: {
+      'Content-Type': 'application/json',
+      Authorization: `Bearer ${token}`,
+    },
+    body: JSON.stringify({ token }),
+  }).finally(() => window.clearTimeout(timeout))
+
+  if (!response.ok) {
+    throw new Error(`Relay session exchange failed: ${response.status}`)
+  }
+
+  try {
+    sessionStorage.removeItem(RELAY_TOKEN_KEY)
+  } catch {
+    // The HttpOnly session cookie is authoritative after a successful exchange.
+  }
+  inMemoryRelayToken = null
+}

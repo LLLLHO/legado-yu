@@ -1,1 +1,68 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKCkBFbnRpdHkoCiAgICB0YWJsZU5hbWUgPSAiYWlfcmVhZF9hbG91ZF91c2FnZV9yZWNvcmRzIiwKICAgIGluZGljZXMgPSBbCiAgICAgICAgSW5kZXgodmFsdWUgPSBbInR5cGUiLCAiY3JlYXRlZEF0Il0pLAogICAgICAgIEluZGV4KHZhbHVlID0gWyJib29rVXJsIiwgImNoYXB0ZXJJbmRleCJdKSwKICAgICAgICBJbmRleCh2YWx1ZSA9IFsiY2FjaGVLZXkiXSkKICAgIF0KKQpkYXRhIGNsYXNzIEFpUmVhZEFsb3VkVXNhZ2VSZWNvcmQoCiAgICBAUHJpbWFyeUtleShhdXRvR2VuZXJhdGUgPSB0cnVlKQogICAgdmFsIGlkOiBMb25nID0gMEwsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCB0eXBlOiBTdHJpbmcgPSBUWVBFX1JPTEUsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBzdGF0dXM6IFN0cmluZyA9IFNUQVRVU19TVUNDRVNTLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgYm9va1VybDogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBib29rTmFtZTogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBjaGFwdGVyVGl0bGU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFsIGNoYXB0ZXJJbmRleDogSW50ID0gMCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIGNhY2hlS2V5OiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIGJhdGNoTmFtZTogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBwcm92aWRlck5hbWU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgbW9kZWxJZDogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgZWxhcHNlZE1pbGxpczogTG9uZyA9IDBMLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFsIHJlcXVlc3RDb3VudDogSW50ID0gMSwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhbCBpbnB1dFRva2VuczogSW50ID0gMCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhbCBjYWNoZWRJbnB1dFRva2VuczogSW50ID0gMCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhbCBvdXRwdXRUb2tlbnM6IEludCA9IDAsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgdG90YWxUb2tlbnM6IEludCA9IDAsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBzdW1tYXJ5OiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIGVycm9yOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhbCBjcmVhdGVkQXQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQopIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBUWVBFX1JPTEUgPSAicm9sZSIKICAgICAgICBjb25zdCB2YWwgVFlQRV9CR00gPSAiYmdtIgogICAgICAgIGNvbnN0IHZhbCBUWVBFX1NGWCA9ICJzZngiCiAgICAgICAgY29uc3QgdmFsIFRZUEVfQVVESU8gPSAiYXVkaW8iCgogICAgICAgIGNvbnN0IHZhbCBTVEFUVVNfU1VDQ0VTUyA9ICJzdWNjZXNzIgogICAgICAgIGNvbnN0IHZhbCBTVEFUVVNfRkFJTEVEID0gImZhaWxlZCIKICAgICAgICBjb25zdCB2YWwgU1RBVFVTX0NBQ0hFID0gImNhY2hlIgogICAgfQp9Cg==
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(
+    tableName = "ai_read_aloud_usage_records",
+    indices = [
+        Index(value = ["type", "createdAt"]),
+        Index(value = ["bookUrl", "chapterIndex"]),
+        Index(value = ["cacheKey"])
+    ]
+)
+data class AiReadAloudUsageRecord(
+    @PrimaryKey(autoGenerate = true)
+    val id: Long = 0L,
+    @ColumnInfo(defaultValue = "")
+    val type: String = TYPE_ROLE,
+    @ColumnInfo(defaultValue = "")
+    val status: String = STATUS_SUCCESS,
+    @ColumnInfo(defaultValue = "")
+    val bookUrl: String = "",
+    @ColumnInfo(defaultValue = "")
+    val bookName: String = "",
+    @ColumnInfo(defaultValue = "")
+    val chapterTitle: String = "",
+    @ColumnInfo(defaultValue = "0")
+    val chapterIndex: Int = 0,
+    @ColumnInfo(defaultValue = "")
+    val cacheKey: String = "",
+    @ColumnInfo(defaultValue = "")
+    val batchName: String = "",
+    @ColumnInfo(defaultValue = "")
+    val providerName: String = "",
+    @ColumnInfo(defaultValue = "")
+    val modelId: String = "",
+    @ColumnInfo(defaultValue = "0")
+    val elapsedMillis: Long = 0L,
+    @ColumnInfo(defaultValue = "0")
+    val requestCount: Int = 1,
+    @ColumnInfo(defaultValue = "0")
+    val inputTokens: Int = 0,
+    @ColumnInfo(defaultValue = "0")
+    val cachedInputTokens: Int = 0,
+    @ColumnInfo(defaultValue = "0")
+    val outputTokens: Int = 0,
+    @ColumnInfo(defaultValue = "0")
+    val totalTokens: Int = 0,
+    @ColumnInfo(defaultValue = "")
+    val summary: String = "",
+    @ColumnInfo(defaultValue = "")
+    val error: String = "",
+    @ColumnInfo(defaultValue = "0")
+    val createdAt: Long = System.currentTimeMillis()
+) {
+    companion object {
+        const val TYPE_ROLE = "role"
+        const val TYPE_BGM = "bgm"
+        const val TYPE_SFX = "sfx"
+        const val TYPE_AUDIO = "audio"
+
+        const val STATUS_SUCCESS = "success"
+        const val STATUS_FAILED = "failed"
+        const val STATUS_CACHE = "cache"
+    }
+}

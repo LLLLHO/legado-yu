@@ -1,1 +1,91 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlNlYXJjaEJvb2sKCm9iamVjdCBTZWFyY2hCb29rTWVyZ2VVdGlscyB7CgogICAgZnVuIGFwcGVuZFJlcGxhY2luZygKICAgICAgICBjdXJyZW50OiBDb2xsZWN0aW9uPFNlYXJjaEJvb2s+LAogICAgICAgIGluY29taW5nOiBDb2xsZWN0aW9uPFNlYXJjaEJvb2s+CiAgICApOiBMaXN0PFNlYXJjaEJvb2s+IHsKICAgICAgICBpZiAoY3VycmVudC5pc0VtcHR5KCkpIHJldHVybiBpbmNvbWluZy5kaXN0aW5jdFJlcGxhY2luZygpCiAgICAgICAgaWYgKGluY29taW5nLmlzRW1wdHkoKSkgcmV0dXJuIGN1cnJlbnQudG9MaXN0KCkKICAgICAgICB2YWwgcmVzdWx0ID0gbGlua2VkTWFwT2Y8U3RyaW5nLCBTZWFyY2hCb29rPigpCiAgICAgICAgY3VycmVudC5mb3JFYWNoIHsgYm9vayAtPgogICAgICAgICAgICByZXN1bHRbYm9vay5zdGFibGVTZWFyY2hCb29rS2V5KCldID0gYm9vawogICAgICAgIH0KICAgICAgICBpbmNvbWluZy5mb3JFYWNoIHsgYm9vayAtPgogICAgICAgICAgICB2YWwga2V5ID0gYm9vay5zdGFibGVTZWFyY2hCb29rS2V5KCkKICAgICAgICAgICAgcmVzdWx0W2tleV0gPSByZXN1bHRba2V5XT8ubGV0IHsgbWVyZ2VTZWFyY2hCb29rKGl0LCBib29rKSB9ID86IGJvb2sKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlc3VsdC52YWx1ZXMudG9MaXN0KCkKICAgIH0KCiAgICBmdW4gcHJlcGVuZFJlcGxhY2luZygKICAgICAgICBjdXJyZW50OiBDb2xsZWN0aW9uPFNlYXJjaEJvb2s+LAogICAgICAgIGluY29taW5nOiBDb2xsZWN0aW9uPFNlYXJjaEJvb2s+CiAgICApOiBMaXN0PFNlYXJjaEJvb2s+IHsKICAgICAgICBpZiAoaW5jb21pbmcuaXNFbXB0eSgpKSByZXR1cm4gY3VycmVudC50b0xpc3QoKQogICAgICAgIGlmIChjdXJyZW50LmlzRW1wdHkoKSkgcmV0dXJuIGluY29taW5nLmRpc3RpbmN0UmVwbGFjaW5nKCkKICAgICAgICB2YWwgcmVzdWx0ID0gbGlua2VkTWFwT2Y8U3RyaW5nLCBTZWFyY2hCb29rPigpCiAgICAgICAgaW5jb21pbmcuZm9yRWFjaCB7IGJvb2sgLT4KICAgICAgICAgICAgcmVzdWx0W2Jvb2suc3RhYmxlU2VhcmNoQm9va0tleSgpXSA9IGJvb2sKICAgICAgICB9CiAgICAgICAgY3VycmVudC5mb3JFYWNoIHsgYm9vayAtPgogICAgICAgICAgICB2YWwga2V5ID0gYm9vay5zdGFibGVTZWFyY2hCb29rS2V5KCkKICAgICAgICAgICAgcmVzdWx0W2tleV0gPSByZXN1bHRba2V5XT8ubGV0IHsgaW5jb21pbmdCb29rIC0+CiAgICAgICAgICAgICAgICBtZXJnZVNlYXJjaEJvb2soYm9vaywgaW5jb21pbmdCb29rKQogICAgICAgICAgICB9ID86IGJvb2sKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlc3VsdC52YWx1ZXMudG9MaXN0KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBDb2xsZWN0aW9uPFNlYXJjaEJvb2s+LmRpc3RpbmN0UmVwbGFjaW5nKCk6IExpc3Q8U2VhcmNoQm9vaz4gewogICAgICAgIHZhbCByZXN1bHQgPSBsaW5rZWRNYXBPZjxTdHJpbmcsIFNlYXJjaEJvb2s+KCkKICAgICAgICBmb3JFYWNoIHsgYm9vayAtPgogICAgICAgICAgICB2YWwga2V5ID0gYm9vay5zdGFibGVTZWFyY2hCb29rS2V5KCkKICAgICAgICAgICAgcmVzdWx0W2tleV0gPSByZXN1bHRba2V5XT8ubGV0IHsgbWVyZ2VTZWFyY2hCb29rKGl0LCBib29rKSB9ID86IGJvb2sKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlc3VsdC52YWx1ZXMudG9MaXN0KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBtZXJnZVNlYXJjaEJvb2sob2xkOiBTZWFyY2hCb29rLCBuZXc6IFNlYXJjaEJvb2spOiBTZWFyY2hCb29rIHsKICAgICAgICB2YWwgbWVyZ2VkID0gbmV3LmNvcHkoCiAgICAgICAgICAgIG9yaWdpbiA9IG5ldy5vcmlnaW4uaWZCbGFuayB7IG9sZC5vcmlnaW4gfSwKICAgICAgICAgICAgb3JpZ2luTmFtZSA9IG5ldy5vcmlnaW5OYW1lLmlmQmxhbmsgeyBvbGQub3JpZ2luTmFtZSB9LAogICAgICAgICAgICBuYW1lID0gbmV3Lm5hbWUuaWZCbGFuayB7IG9sZC5uYW1lIH0sCiAgICAgICAgICAgIGF1dGhvciA9IG5ldy5hdXRob3IuaWZCbGFuayB7IG9sZC5hdXRob3IgfSwKICAgICAgICAgICAga2luZCA9IG5ldy5raW5kLmlmTWVhbmluZ2Z1bCgpID86IG9sZC5raW5kLAogICAgICAgICAgICBjb3ZlclVybCA9IG5ldy5jb3ZlclVybC5pZk1lYW5pbmdmdWwoKSA/OiBvbGQuY292ZXJVcmwsCiAgICAgICAgICAgIGludHJvID0gbmV3LmludHJvLmlmTWVhbmluZ2Z1bCgpID86IG9sZC5pbnRybywKICAgICAgICAgICAgd29yZENvdW50ID0gbmV3LndvcmRDb3VudC5pZk1lYW5pbmdmdWwoKSA/OiBvbGQud29yZENvdW50LAogICAgICAgICAgICBsYXRlc3RDaGFwdGVyVGl0bGUgPSBuZXcubGF0ZXN0Q2hhcHRlclRpdGxlLmlmTWVhbmluZ2Z1bCgpID86IG9sZC5sYXRlc3RDaGFwdGVyVGl0bGUsCiAgICAgICAgICAgIHRvY1VybCA9IG5ldy50b2NVcmwuaWZCbGFuayB7IG9sZC50b2NVcmwgfSwKICAgICAgICAgICAgdmFyaWFibGUgPSBuZXcudmFyaWFibGUuaWZNZWFuaW5nZnVsKCkgPzogb2xkLnZhcmlhYmxlLAogICAgICAgICAgICBjaGFwdGVyV29yZENvdW50VGV4dCA9IG5ldy5jaGFwdGVyV29yZENvdW50VGV4dC5pZk1lYW5pbmdmdWwoKSA/OiBvbGQuY2hhcHRlcldvcmRDb3VudFRleHQsCiAgICAgICAgICAgIGNoYXB0ZXJXb3JkQ291bnQgPSBuZXcuY2hhcHRlcldvcmRDb3VudC50YWtlSWYgeyBpdCA+PSAwIH0gPzogb2xkLmNoYXB0ZXJXb3JkQ291bnQsCiAgICAgICAgICAgIHJlc3BvbmRUaW1lID0gbmV3LnJlc3BvbmRUaW1lLnRha2VJZiB7IGl0ID49IDAgfSA/OiBvbGQucmVzcG9uZFRpbWUKICAgICAgICApCiAgICAgICAgdmFsIG9yaWdpbnMgPSBsaW5rZWRTZXRPZjxTdHJpbmc+KCkKICAgICAgICBvcmlnaW5zLmFkZEFsbChvbGQub3JpZ2lucykKICAgICAgICBvcmlnaW5zLmFkZEFsbChuZXcub3JpZ2lucykKICAgICAgICBvcmlnaW5zLmFkZChvbGQub3JpZ2luKQogICAgICAgIG9yaWdpbnMuYWRkKG5ldy5vcmlnaW4pCiAgICAgICAgb3JpZ2lucy5maWx0ZXIgeyBpdC5pc05vdEJsYW5rKCkgfS5mb3JFYWNoKG1lcmdlZDo6YWRkT3JpZ2luKQogICAgICAgIHJldHVybiBtZXJnZWQKICAgIH0KCiAgICBwcml2YXRlIGZ1biBTdHJpbmc/LmlmTWVhbmluZ2Z1bCgpOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gdGhpcz8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgIH0KfQoKZnVuIFNlYXJjaEJvb2suc3RhYmxlU2VhcmNoQm9va0tleSgpOiBTdHJpbmcgewogICAgdmFsIHNvdXJjZUtleSA9IG9yaWdpbi5pZkJsYW5rIHsgb3JpZ2luTmFtZSB9CiAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgYm9va1VybC5pc05vdEJsYW5rKCkgLT4gIiRzb3VyY2VLZXl8JGJvb2tVcmwiCiAgICAgICAgbmFtZS5pc05vdEJsYW5rKCkgfHwgYXV0aG9yLmlzTm90QmxhbmsoKSAtPiAiJHNvdXJjZUtleXwkbmFtZXwkYXV0aG9yIgogICAgICAgIGNvdmVyVXJsPy5pc05vdEJsYW5rKCkgPT0gdHJ1ZSAtPiAiJHNvdXJjZUtleXwke2NvdmVyVXJsLm9yRW1wdHkoKX0iCiAgICAgICAgZWxzZSAtPiAiJHNvdXJjZUtleXwkdGltZSIKICAgIH0KfQo=
+package io.legado.app.utils
+
+import io.legado.app.data.entities.SearchBook
+
+object SearchBookMergeUtils {
+
+    fun appendReplacing(
+        current: Collection<SearchBook>,
+        incoming: Collection<SearchBook>
+    ): List<SearchBook> {
+        if (current.isEmpty()) return incoming.distinctReplacing()
+        if (incoming.isEmpty()) return current.toList()
+        val result = linkedMapOf<String, SearchBook>()
+        current.forEach { book ->
+            result[book.stableSearchBookKey()] = book
+        }
+        incoming.forEach { book ->
+            val key = book.stableSearchBookKey()
+            result[key] = result[key]?.let { mergeSearchBook(it, book) } ?: book
+        }
+        return result.values.toList()
+    }
+
+    fun prependReplacing(
+        current: Collection<SearchBook>,
+        incoming: Collection<SearchBook>
+    ): List<SearchBook> {
+        if (incoming.isEmpty()) return current.toList()
+        if (current.isEmpty()) return incoming.distinctReplacing()
+        val result = linkedMapOf<String, SearchBook>()
+        incoming.forEach { book ->
+            result[book.stableSearchBookKey()] = book
+        }
+        current.forEach { book ->
+            val key = book.stableSearchBookKey()
+            result[key] = result[key]?.let { incomingBook ->
+                mergeSearchBook(book, incomingBook)
+            } ?: book
+        }
+        return result.values.toList()
+    }
+
+    private fun Collection<SearchBook>.distinctReplacing(): List<SearchBook> {
+        val result = linkedMapOf<String, SearchBook>()
+        forEach { book ->
+            val key = book.stableSearchBookKey()
+            result[key] = result[key]?.let { mergeSearchBook(it, book) } ?: book
+        }
+        return result.values.toList()
+    }
+
+    private fun mergeSearchBook(old: SearchBook, new: SearchBook): SearchBook {
+        val merged = new.copy(
+            origin = new.origin.ifBlank { old.origin },
+            originName = new.originName.ifBlank { old.originName },
+            name = new.name.ifBlank { old.name },
+            author = new.author.ifBlank { old.author },
+            kind = new.kind.ifMeaningful() ?: old.kind,
+            coverUrl = new.coverUrl.ifMeaningful() ?: old.coverUrl,
+            intro = new.intro.ifMeaningful() ?: old.intro,
+            wordCount = new.wordCount.ifMeaningful() ?: old.wordCount,
+            latestChapterTitle = new.latestChapterTitle.ifMeaningful() ?: old.latestChapterTitle,
+            tocUrl = new.tocUrl.ifBlank { old.tocUrl },
+            variable = new.variable.ifMeaningful() ?: old.variable,
+            chapterWordCountText = new.chapterWordCountText.ifMeaningful() ?: old.chapterWordCountText,
+            chapterWordCount = new.chapterWordCount.takeIf { it >= 0 } ?: old.chapterWordCount,
+            respondTime = new.respondTime.takeIf { it >= 0 } ?: old.respondTime
+        )
+        val origins = linkedSetOf<String>()
+        origins.addAll(old.origins)
+        origins.addAll(new.origins)
+        origins.add(old.origin)
+        origins.add(new.origin)
+        origins.filter { it.isNotBlank() }.forEach(merged::addOrigin)
+        return merged
+    }
+
+    private fun String?.ifMeaningful(): String? {
+        return this?.takeIf { it.isNotBlank() }
+    }
+}
+
+fun SearchBook.stableSearchBookKey(): String {
+    val sourceKey = origin.ifBlank { originName }
+    return when {
+        bookUrl.isNotBlank() -> "$sourceKey|$bookUrl"
+        name.isNotBlank() || author.isNotBlank() -> "$sourceKey|$name|$author"
+        coverUrl?.isNotBlank() == true -> "$sourceKey|${coverUrl.orEmpty()}"
+        else -> "$sourceKey|$time"
+    }
+}

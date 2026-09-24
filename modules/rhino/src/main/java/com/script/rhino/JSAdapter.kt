@@ -1,1 +1,307 @@
-LyoKICogQ29weXJpZ2h0IChjKSAyMDA1LCBPcmFjbGUgYW5kL29yIGl0cyBhZmZpbGlhdGVzLiBBbGwgcmlnaHRzIHJlc2VydmVkLgogKiBETyBOT1QgQUxURVIgT1IgUkVNT1ZFIENPUFlSSUdIVCBOT1RJQ0VTIE9SIFRISVMgRklMRSBIRUFERVIuCiAqCiAqIFRoaXMgY29kZSBpcyBmcmVlIHNvZnR3YXJlOyB5b3UgY2FuIHJlZGlzdHJpYnV0ZSBpdCBhbmQvb3IgbW9kaWZ5IGl0CiAqIHVuZGVyIHRoZSB0ZXJtcyBvZiB0aGUgR05VIEdlbmVyYWwgUHVibGljIExpY2Vuc2UgdmVyc2lvbiAyIG9ubHksIGFzCiAqIHB1Ymxpc2hlZCBieSB0aGUgRnJlZSBTb2Z0d2FyZSBGb3VuZGF0aW9uLiAgT3JhY2xlIGRlc2lnbmF0ZXMgdGhpcwogKiBwYXJ0aWN1bGFyIGZpbGUgYXMgc3ViamVjdCB0byB0aGUgIkNsYXNzcGF0aCIgZXhjZXB0aW9uIGFzIHByb3ZpZGVkCiAqIGJ5IE9yYWNsZSBpbiB0aGUgTElDRU5TRSBmaWxlIHRoYXQgYWNjb21wYW5pZWQgdGhpcyBjb2RlLgogKgogKiBUaGlzIGNvZGUgaXMgZGlzdHJpYnV0ZWQgaW4gdGhlIGhvcGUgdGhhdCBpdCB3aWxsIGJlIHVzZWZ1bCwgYnV0IFdJVEhPVVQKICogQU5ZIFdBUlJBTlRZOyB3aXRob3V0IGV2ZW4gdGhlIGltcGxpZWQgd2FycmFudHkgb2YgTUVSQ0hBTlRBQklMSVRZIG9yCiAqIEZJVE5FU1MgRk9SIEEgUEFSVElDVUxBUiBQVVJQT1NFLiAgU2VlIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZQogKiB2ZXJzaW9uIDIgZm9yIG1vcmUgZGV0YWlscyAoYSBjb3B5IGlzIGluY2x1ZGVkIGluIHRoZSBMSUNFTlNFIGZpbGUgdGhhdAogKiBhY2NvbXBhbmllZCB0aGlzIGNvZGUpLgogKgogKiBZb3Ugc2hvdWxkIGhhdmUgcmVjZWl2ZWQgYSBjb3B5IG9mIHRoZSBHTlUgR2VuZXJhbCBQdWJsaWMgTGljZW5zZSB2ZXJzaW9uCiAqIDIgYWxvbmcgd2l0aCB0aGlzIHdvcms7IGlmIG5vdCwgd3JpdGUgdG8gdGhlIEZyZWUgU29mdHdhcmUgRm91bmRhdGlvbiwKICogSW5jLiwgNTEgRnJhbmtsaW4gU3QsIEZpZnRoIEZsb29yLCBCb3N0b24sIE1BIDAyMTEwLTEzMDEgVVNBLgogKgogKiBQbGVhc2UgY29udGFjdCBPcmFjbGUsIDUwMCBPcmFjbGUgUGFya3dheSwgUmVkd29vZCBTaG9yZXMsIENBIDk0MDY1IFVTQQogKiBvciB2aXNpdCB3d3cub3JhY2xlLmNvbSBpZiB5b3UgbmVlZCBhZGRpdGlvbmFsIGluZm9ybWF0aW9uIG9yIGhhdmUgYW55CiAqIHF1ZXN0aW9ucy4KICovCnBhY2thZ2UgY29tLnNjcmlwdC5yaGlubwoKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuKgppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5GdW5jdGlvbgoKLyoqCiAqIEpTQWRhcHRlciBpcyBqYXZhLmxhbmcucmVmbGVjdC5Qcm94eSBlcXVpdmFsZW50IGZvciBKYXZhU2NyaXB0LiBKU0FkYXB0ZXIKICogY2FsbHMgc3BlY2lhbGx5IG5hbWVkIEphdmFTY3JpcHQgbWV0aG9kcyBvbiBhbiBhZGFwdGVlIG9iamVjdCB3aGVuIHByb3BlcnR5CiAqIGFjY2VzcyBpcyBhdHRlbXB0ZWQgb24gaXQuCiAqCiAqIEV4YW1wbGU6CiAqCiAqIHZhciB5ID0gewogKiBfX2dldF9fICAgIDogZnVuY3Rpb24gKG5hbWUpIHsgLi4uIH0KICogX19oYXNfXyAgICA6IGZ1bmN0aW9uIChuYW1lKSB7IC4uLiB9CiAqIF9fcHV0X18gICAgOiBmdW5jdGlvbiAobmFtZSwgdmFsdWUpIHsuLi59CiAqIF9fZGVsZXRlX18gOiBmdW5jdGlvbiAobmFtZSkgeyAuLi4gfQogKiBfX2dldElkc19fIDogZnVuY3Rpb24gKCkgeyAuLi4gfQogKiB9OwogKgogKiB2YXIgeCA9IG5ldyBKU0FkYXB0ZXIoeSk7CiAqCiAqIHguaTsgICAgICAgICAgICAgICAgICAgICAgICAvLyBjYWxscyB5Ll9fZ2V0X18KICogaSBpbiB4OyAgICAgICAgICAgICAgICAgICAgIC8vIGNhbGxzIHkuX19oYXNfXwogKiB4LnAgPSAxMDsgICAgICAgICAgICAgICAgICAgLy8gY2FsbHMgeS5fX3B1dF9fCiAqIGRlbGV0ZSB4LnA7ICAgICAgICAgICAgICAgICAvLyBjYWxscyB5Ll9fZGVsZXRlX18KICogZm9yIChpIGluIHgpIHsgcHJpbnQoaSk7IH0gIC8vIGNhbGxzIHkuX19nZXRJZHNfXwogKgogKiBJZiBhIHNwZWNpYWwgSmF2YVNjcmlwdCBtZXRob2QgaXMgbm90IGZvdW5kIGluIHRoZSBhZGFwdGVlLCB0aGVuIEpTQWRhcHRlcgogKiBmb3J3YXJkcyB0aGUgcHJvcGVydHkgYWNjZXNzIHRvIHRoZSBhZGFwdGVlIGl0c2VsZi4KICoKICogSmF2YVNjcmlwdCBjYWxsZXIgb2YgYWRhcHRlciBvYmplY3QgaXMgaXNvbGF0ZWQgZnJvbSB0aGUgZmFjdCB0aGF0CiAqIHRoZSBwcm9wZXJ0eSBhY2Nlc3MvbXV0YXRpb24vZGVsZXRpb24gYXJlIHJlYWxseSBjYWxscyB0bwogKiBKYXZhU2NyaXB0IG1ldGhvZHMgb24gYWRhcHRlZS4gIFVzZSBjYXNlcyBpbmNsdWRlICdzbWFydCcKICogcHJvcGVydGllcywgcHJvcGVydHkgYWNjZXNzIHRyYWNpbmcvZGVidWdnaW5nLCBlbmNhcHR1bGF0aW9uIHdpdGgKICogZWFzeSBjbGllbnQgYWNjZXNzIC0gaW4gc2hvcnQgSmF2YVNjcmlwdCBiZWNvbWVzIG1vcmUgIlNlbGYiIGxpa2UuCiAqCiAqIE5vdGUgdGhhdCBSaGlubyBhbHJlYWR5IHN1cHBvcnRzIHNwZWNpYWwgcHJvcGVydGllcyBsaWtlIF9fcHJvdG9fXwogKiAodG8gc2V0LCBnZXQgcHJvdG90eXBlKSwgX19wYXJlbnRfXyAodG8gc2V0LCBnZXQgcGFyZW50IHNjb3BlKS4gV2UKICogZm9sbG93IHRoZSBzYW1lIGRvdWJsZSB1bmRlcnNjb3JlIG5hbWVpbmcgY29udmVudGlvbiBoZXJlLiBTaW1pbGFybHkKICogdGhlIG5hbWUgSlNBZGFwdGVyIGlzIGRlcml2ZWQgZnJvbSBKYXZhQWRhcHRlciAtLSB3aGljaCBpcyBhIGZhY2lsaXR5CiAqIHRvIGV4dGVuZCwgaW1wbGVtZW50IEphdmEgY2xhc3Nlcy9pbnRlcmZhY2VzIGJ5IEphdmFTY3JpcHQuCiAqCiAqIEBhdXRob3IgQS4gU3VuZGFyYXJhamFuCiAqIEBzaW5jZSAxLjYKICovCkBTdXBwcmVzcygidW51c2VkIiwgIlVOVVNFRF9QQVJBTUVURVIiKQpjbGFzcyBKU0FkYXB0ZXIgcHJpdmF0ZSBjb25zdHJ1Y3Rvcih2YXIgYWRhcHRlZTogU2NyaXB0YWJsZSkgOiBTY3JpcHRhYmxlLCBGdW5jdGlvbiB7CiAgICBwcml2YXRlIHZhciBwcm90b3R5cGU6IFNjcmlwdGFibGU/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgcGFyZW50OiBTY3JpcHRhYmxlPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGlzUHJvdG90eXBlID0gZmFsc2UKCiAgICBvdmVycmlkZSBmdW4gZ2V0Q2xhc3NOYW1lKCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuICJKU0FkYXB0ZXIiCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldChuYW1lOiBTdHJpbmcsIHN0YXJ0OiBTY3JpcHRhYmxlKTogQW55IHsKICAgICAgICB2YWwgZnVuYyA9IGdldEFkYXB0ZWVGdW5jdGlvbihHRVRfUFJPUCkKICAgICAgICByZXR1cm4gaWYgKGZ1bmMgIT0gbnVsbCkgewogICAgICAgICAgICB0aGlzLmNhbGwoZnVuYywgYXJyYXlPZihuYW1lKSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBhZGFwdGVlW25hbWUsIGFkYXB0ZWVdCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXQoaW5kZXg6IEludCwgc3RhcnQ6IFNjcmlwdGFibGUpOiBBbnkgewogICAgICAgIHZhbCBmdW5jID0gZ2V0QWRhcHRlZUZ1bmN0aW9uKEdFVF9QUk9QKQogICAgICAgIHJldHVybiBpZiAoZnVuYyAhPSBudWxsKSB7CiAgICAgICAgICAgIHRoaXMuY2FsbChmdW5jLCBhcnJheU9mKGluZGV4KSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBhZGFwdGVlW2luZGV4LCBhZGFwdGVlXQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gaGFzKG5hbWU6IFN0cmluZywgc3RhcnQ6IFNjcmlwdGFibGUpOiBCb29sZWFuIHsKICAgICAgICB2YWwgZnVuYyA9IGdldEFkYXB0ZWVGdW5jdGlvbihIQVNfUFJPUCkKICAgICAgICByZXR1cm4gaWYgKGZ1bmMgIT0gbnVsbCkgewogICAgICAgICAgICB2YWwgcmVzID0gdGhpcy5jYWxsKGZ1bmMsIGFycmF5T2YobmFtZSkpCiAgICAgICAgICAgIENvbnRleHQudG9Cb29sZWFuKHJlcykKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBhZGFwdGVlLmhhcyhuYW1lLCBhZGFwdGVlKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gaGFzKGluZGV4OiBJbnQsIHN0YXJ0OiBTY3JpcHRhYmxlKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGZ1bmMgPSBnZXRBZGFwdGVlRnVuY3Rpb24oSEFTX1BST1ApCiAgICAgICAgcmV0dXJuIGlmIChmdW5jICE9IG51bGwpIHsKICAgICAgICAgICAgdmFsIHJlcyA9IHRoaXMuY2FsbChmdW5jLCBhcnJheU9mKGluZGV4KSkKICAgICAgICAgICAgQ29udGV4dC50b0Jvb2xlYW4ocmVzKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGFkYXB0ZWUuaGFzKGluZGV4LCBhZGFwdGVlKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcHV0KG5hbWU6IFN0cmluZywgc3RhcnQ6IFNjcmlwdGFibGUsIHZhbHVlOiBBbnkpIHsKICAgICAgICBpZiAoc3RhcnQgPT09IHRoaXMpIHsKICAgICAgICAgICAgdmFsIGZ1bmMgPSBnZXRBZGFwdGVlRnVuY3Rpb24oUFVUX1BST1ApCiAgICAgICAgICAgIGlmIChmdW5jICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIHRoaXMuY2FsbChmdW5jLCBhcnJheU9mKG5hbWUsIHZhbHVlKSkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGFkYXB0ZWUucHV0KG5hbWUsIGFkYXB0ZWUsIHZhbHVlKQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgc3RhcnQucHV0KG5hbWUsIHN0YXJ0LCB2YWx1ZSkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHB1dChpbmRleDogSW50LCBzdGFydDogU2NyaXB0YWJsZSwgdmFsdWU6IEFueSkgewogICAgICAgIGlmIChzdGFydCA9PT0gdGhpcykgewogICAgICAgICAgICB2YWwgZnVuYyA9IGdldEFkYXB0ZWVGdW5jdGlvbihQVVRfUFJPUCkKICAgICAgICAgICAgaWYgKGZ1bmMgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgdGhpcy5jYWxsKGZ1bmMsIGFycmF5T2YoaW5kZXgsIHZhbHVlKSkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGFkYXB0ZWUucHV0KGluZGV4LCBhZGFwdGVlLCB2YWx1ZSkKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHN0YXJ0LnB1dChpbmRleCwgc3RhcnQsIHZhbHVlKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZGVsZXRlKG5hbWU6IFN0cmluZykgewogICAgICAgIHZhbCBmdW5jID0gZ2V0QWRhcHRlZUZ1bmN0aW9uKERFTF9QUk9QKQogICAgICAgIGlmIChmdW5jICE9IG51bGwpIHsKICAgICAgICAgICAgdGhpcy5jYWxsKGZ1bmMsIGFycmF5T2YobmFtZSkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgYWRhcHRlZS5kZWxldGUobmFtZSkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGRlbGV0ZShpbmRleDogSW50KSB7CiAgICAgICAgdmFsIGZ1bmMgPSBnZXRBZGFwdGVlRnVuY3Rpb24oREVMX1BST1ApCiAgICAgICAgaWYgKGZ1bmMgIT0gbnVsbCkgewogICAgICAgICAgICB0aGlzLmNhbGwoZnVuYywgYXJyYXlPZihpbmRleCkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgYWRhcHRlZS5kZWxldGUoaW5kZXgpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRQcm90b3R5cGUoKTogU2NyaXB0YWJsZT8gewogICAgICAgIHJldHVybiBwcm90b3R5cGUKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2V0UHJvdG90eXBlKHByb3RvdHlwZTogU2NyaXB0YWJsZT8pIHsKICAgICAgICB0aGlzLnByb3RvdHlwZSA9IHByb3RvdHlwZQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRQYXJlbnRTY29wZSgpOiBTY3JpcHRhYmxlPyB7CiAgICAgICAgcmV0dXJuIHBhcmVudAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRQYXJlbnRTY29wZShwYXJlbnQ6IFNjcmlwdGFibGU/KSB7CiAgICAgICAgdGhpcy5wYXJlbnQgPSBwYXJlbnQKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0SWRzKCk6IEFycmF5PEFueT8+IHsKICAgICAgICB2YWwgZnVuYyA9IGdldEFkYXB0ZWVGdW5jdGlvbihHRVRfUFJPUElEUykKICAgICAgICByZXR1cm4gaWYgKGZ1bmMgPT0gbnVsbCkgewogICAgICAgICAgICBhZGFwdGVlLmlkcwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCB2YWwxID0gdGhpcy5jYWxsKGZ1bmMsIGFycmF5T2ZOdWxscygwKSkKICAgICAgICAgICAgdmFsIHJlczogQXJyYXk8QW55Pz4KICAgICAgICAgICAgd2hlbiAodmFsMSkgewogICAgICAgICAgICAgICAgaXMgTmF0aXZlQXJyYXkgLT4gewogICAgICAgICAgICAgICAgICAgIHJlcyA9IGFycmF5T2ZOdWxscyh2YWwxLmxlbmd0aC50b0ludCgpKQogICAgICAgICAgICAgICAgICAgIGZvciAoaW5kZXggaW4gcmVzLmluZGljZXMpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcmVzW2luZGV4XSA9IG1hcFRvSWQodmFsMVtpbmRleCwgdmFsMV0pCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHJlcwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgIWlzIE5hdGl2ZUphdmFBcnJheSAtPiB7CiAgICAgICAgICAgICAgICAgICAgQ29udGV4dC5lbXB0eUFyZ3MKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgICAgIHZhbCB0bXAgPSB2YWwxLnVud3JhcCgpCiAgICAgICAgICAgICAgICAgICAgaWYgKHRtcC5qYXZhQ2xhc3MgPT0gQXJyYXk8QW55Pjo6Y2xhc3MuamF2YSkgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgYXJyYXkgPSB0bXAgYXMgQXJyYXk8Kj4KICAgICAgICAgICAgICAgICAgICAgICAgcmVzID0gYXJyYXlPZk51bGxzKGFycmF5LnNpemUpCiAgICAgICAgICAgICAgICAgICAgICAgIGZvciAoaW5kZXggaW4gYXJyYXkuaW5kaWNlcykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVzW2luZGV4XSA9IG1hcFRvSWQoYXJyYXlbaW5kZXhdKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgcmVzID0gQ29udGV4dC5lbXB0eUFyZ3MKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgcmVzCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGhhc0luc3RhbmNlKHNjcmlwdGFibGU6IFNjcmlwdGFibGUpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gaWYgKHNjcmlwdGFibGUgaXMgSlNBZGFwdGVyKSB7CiAgICAgICAgICAgIHRydWUKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YXIgcHJvdG8gPSBzY3JpcHRhYmxlLnByb3RvdHlwZQogICAgICAgICAgICB3aGlsZSAocHJvdG8gIT0gbnVsbCkgewogICAgICAgICAgICAgICAgaWYgKHByb3RvID09IHRoaXMpIHsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcHJvdG8gPSBwcm90by5wcm90b3R5cGUKICAgICAgICAgICAgfQogICAgICAgICAgICBmYWxzZQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0RGVmYXVsdFZhbHVlKGhpbnQ6IENsYXNzPCo+Pyk6IEFueSB7CiAgICAgICAgcmV0dXJuIGFkYXB0ZWUuZ2V0RGVmYXVsdFZhbHVlKGhpbnQpCiAgICB9CgogICAgQFRocm93cyhSaGlub0V4Y2VwdGlvbjo6Y2xhc3MpCiAgICBvdmVycmlkZSBmdW4gY2FsbChjeDogQ29udGV4dCwgc2NvcGU6IFNjcmlwdGFibGUsIHRoaXNPYmo6IFNjcmlwdGFibGUsIGFyZ3M6IEFycmF5PEFueT4pOiBBbnkgewogICAgICAgIHJldHVybiBpZiAoaXNQcm90b3R5cGUpIHsKICAgICAgICAgICAgY29uc3RydWN0KGN4LCBzY29wZSwgYXJncykKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwgdG1wID0gYWRhcHRlZQogICAgICAgICAgICBpZiAodG1wIGlzIEZ1bmN0aW9uKSB7CiAgICAgICAgICAgICAgICB0bXAuY2FsbChjeCwgc2NvcGUsIHRtcCwgYXJncykKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHRocm93IENvbnRleHQucmVwb3J0UnVudGltZUVycm9yKCJUeXBlRXJyb3I6IG5vdCBhIGZ1bmN0aW9uIikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBAVGhyb3dzKFJoaW5vRXhjZXB0aW9uOjpjbGFzcykKICAgIG92ZXJyaWRlIGZ1biBjb25zdHJ1Y3QoY3g6IENvbnRleHQsIHNjb3BlOiBTY3JpcHRhYmxlLCBhcmdzOiBBcnJheTxBbnk+KTogU2NyaXB0YWJsZSB7CiAgICAgICAgdmFsIHRtcDogU2NyaXB0YWJsZT8KICAgICAgICByZXR1cm4gaWYgKGlzUHJvdG90eXBlKSB7CiAgICAgICAgICAgIHRtcCA9IFNjcmlwdGFibGVPYmplY3QuZ2V0VG9wTGV2ZWxTY29wZShzY29wZSkKICAgICAgICAgICAgaWYgKGFyZ3MuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBKU0FkYXB0ZXIoQ29udGV4dC50b09iamVjdChhcmdzWzBdLCB0bXApKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdGhyb3cgQ29udGV4dC5yZXBvcnRSdW50aW1lRXJyb3IoIkpTQWRhcHRlciByZXF1aXJlcyBhZGFwdGVlIikKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRtcCA9IGFkYXB0ZWUKICAgICAgICAgICAgaWYgKHRtcCBpcyBGdW5jdGlvbikgewogICAgICAgICAgICAgICAgdG1wLmNvbnN0cnVjdChjeCwgc2NvcGUsIGFyZ3MpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB0aHJvdyBDb250ZXh0LnJlcG9ydFJ1bnRpbWVFcnJvcigiVHlwZUVycm9yOiBub3QgYSBjb25zdHJ1Y3RvciIpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbWFwVG9JZCh0bXA6IEFueT8pOiBBbnkgewogICAgICAgIHJldHVybiBpZiAodG1wIGlzIERvdWJsZSkgdG1wLnRvSW50KCkgZWxzZSBDb250ZXh0LnRvU3RyaW5nKHRtcCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXRBZGFwdGVlRnVuY3Rpb24obmFtZTogU3RyaW5nKTogRnVuY3Rpb24/IHsKICAgICAgICB2YWwgbyA9IFNjcmlwdGFibGVPYmplY3QuZ2V0UHJvcGVydHkoYWRhcHRlZSwgbmFtZSkKICAgICAgICByZXR1cm4gbyBhcz8gRnVuY3Rpb24KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjYWxsKGZ1bmM6IEZ1bmN0aW9uLCBhcmdzOiBBcnJheTxBbnk/Pik6IEFueSB7CiAgICAgICAgdmFsIGN4ID0gQ29udGV4dC5nZXRDdXJyZW50Q29udGV4dCgpCiAgICAgICAgdmFsIHRoaXNPYmogPSBhZGFwdGVlCiAgICAgICAgdmFsIHNjb3BlID0gZnVuYy5wYXJlbnRTY29wZQogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICBmdW5jLmNhbGwoY3gsIHNjb3BlLCB0aGlzT2JqLCBhcmdzKQogICAgICAgIH0gY2F0Y2ggKHJlOiBSaGlub0V4Y2VwdGlvbikgewogICAgICAgICAgICB0aHJvdyBDb250ZXh0LnJlcG9ydFJ1bnRpbWVFcnJvcihyZS5tZXNzYWdlKQogICAgICAgIH0KICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBHRVRfUFJPUCA9ICJfX2dldF9fIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEhBU19QUk9QID0gIl9faGFzX18iCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgUFVUX1BST1AgPSAiX19wdXRfXyIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERUxfUFJPUCA9ICJfX2RlbGV0ZV9fIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEdFVF9QUk9QSURTID0gIl9fZ2V0SWRzX18iCgogICAgICAgIEBUaHJvd3MoUmhpbm9FeGNlcHRpb246OmNsYXNzKQogICAgICAgIGZ1biBpbml0KGN4OiBDb250ZXh0LCBzY29wZTogU2NyaXB0YWJsZSwgc2VhbGVkOiBCb29sZWFuKSB7CiAgICAgICAgICAgIHZhbCBvYmogPSBKU0FkYXB0ZXIoY3gubmV3T2JqZWN0KHNjb3BlKSkKICAgICAgICAgICAgb2JqLnBhcmVudFNjb3BlID0gc2NvcGUKICAgICAgICAgICAgb2JqLnNldFByb3RvdHlwZShnZXRGdW5jdGlvblByb3RvdHlwZShzY29wZSkpCiAgICAgICAgICAgIG9iai5pc1Byb3RvdHlwZSA9IHRydWUKICAgICAgICAgICAgU2NyaXB0YWJsZU9iamVjdC5kZWZpbmVQcm9wZXJ0eShzY29wZSwgIkpTQWRhcHRlciIsIG9iaiwgMikKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGdldEZ1bmN0aW9uUHJvdG90eXBlKHNjb3BlOiBTY3JpcHRhYmxlKTogU2NyaXB0YWJsZSB7CiAgICAgICAgICAgIHJldHVybiBTY3JpcHRhYmxlT2JqZWN0LmdldEZ1bmN0aW9uUHJvdG90eXBlKHNjb3BlKQogICAgICAgIH0KICAgIH0KfQ==
+/*
+ * Copyright (c) 2005, Oracle and/or its affiliates. All rights reserved.
+ * DO NOT ALTER OR REMOVE COPYRIGHT NOTICES OR THIS FILE HEADER.
+ *
+ * This code is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU General Public License version 2 only, as
+ * published by the Free Software Foundation.  Oracle designates this
+ * particular file as subject to the "Classpath" exception as provided
+ * by Oracle in the LICENSE file that accompanied this code.
+ *
+ * This code is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+ * FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License
+ * version 2 for more details (a copy is included in the LICENSE file that
+ * accompanied this code).
+ *
+ * You should have received a copy of the GNU General Public License version
+ * 2 along with this work; if not, write to the Free Software Foundation,
+ * Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA.
+ *
+ * Please contact Oracle, 500 Oracle Parkway, Redwood Shores, CA 94065 USA
+ * or visit www.oracle.com if you need additional information or have any
+ * questions.
+ */
+package com.script.rhino
+
+import org.mozilla.javascript.*
+import org.mozilla.javascript.Function
+
+/**
+ * JSAdapter is java.lang.reflect.Proxy equivalent for JavaScript. JSAdapter
+ * calls specially named JavaScript methods on an adaptee object when property
+ * access is attempted on it.
+ *
+ * Example:
+ *
+ * var y = {
+ * __get__    : function (name) { ... }
+ * __has__    : function (name) { ... }
+ * __put__    : function (name, value) {...}
+ * __delete__ : function (name) { ... }
+ * __getIds__ : function () { ... }
+ * };
+ *
+ * var x = new JSAdapter(y);
+ *
+ * x.i;                        // calls y.__get__
+ * i in x;                     // calls y.__has__
+ * x.p = 10;                   // calls y.__put__
+ * delete x.p;                 // calls y.__delete__
+ * for (i in x) { print(i); }  // calls y.__getIds__
+ *
+ * If a special JavaScript method is not found in the adaptee, then JSAdapter
+ * forwards the property access to the adaptee itself.
+ *
+ * JavaScript caller of adapter object is isolated from the fact that
+ * the property access/mutation/deletion are really calls to
+ * JavaScript methods on adaptee.  Use cases include 'smart'
+ * properties, property access tracing/debugging, encaptulation with
+ * easy client access - in short JavaScript becomes more "Self" like.
+ *
+ * Note that Rhino already supports special properties like __proto__
+ * (to set, get prototype), __parent__ (to set, get parent scope). We
+ * follow the same double underscore nameing convention here. Similarly
+ * the name JSAdapter is derived from JavaAdapter -- which is a facility
+ * to extend, implement Java classes/interfaces by JavaScript.
+ *
+ * @author A. Sundararajan
+ * @since 1.6
+ */
+@Suppress("unused", "UNUSED_PARAMETER")
+class JSAdapter private constructor(var adaptee: Scriptable) : Scriptable, Function {
+    private var prototype: Scriptable? = null
+    private var parent: Scriptable? = null
+    private var isPrototype = false
+
+    override fun getClassName(): String {
+        return "JSAdapter"
+    }
+
+    override fun get(name: String, start: Scriptable): Any {
+        val func = getAdapteeFunction(GET_PROP)
+        return if (func != null) {
+            this.call(func, arrayOf(name))
+        } else {
+            adaptee[name, adaptee]
+        }
+    }
+
+    override fun get(index: Int, start: Scriptable): Any {
+        val func = getAdapteeFunction(GET_PROP)
+        return if (func != null) {
+            this.call(func, arrayOf(index))
+        } else {
+            adaptee[index, adaptee]
+        }
+    }
+
+    override fun has(name: String, start: Scriptable): Boolean {
+        val func = getAdapteeFunction(HAS_PROP)
+        return if (func != null) {
+            val res = this.call(func, arrayOf(name))
+            Context.toBoolean(res)
+        } else {
+            adaptee.has(name, adaptee)
+        }
+    }
+
+    override fun has(index: Int, start: Scriptable): Boolean {
+        val func = getAdapteeFunction(HAS_PROP)
+        return if (func != null) {
+            val res = this.call(func, arrayOf(index))
+            Context.toBoolean(res)
+        } else {
+            adaptee.has(index, adaptee)
+        }
+    }
+
+    override fun put(name: String, start: Scriptable, value: Any) {
+        if (start === this) {
+            val func = getAdapteeFunction(PUT_PROP)
+            if (func != null) {
+                this.call(func, arrayOf(name, value))
+            } else {
+                adaptee.put(name, adaptee, value)
+            }
+        } else {
+            start.put(name, start, value)
+        }
+    }
+
+    override fun put(index: Int, start: Scriptable, value: Any) {
+        if (start === this) {
+            val func = getAdapteeFunction(PUT_PROP)
+            if (func != null) {
+                this.call(func, arrayOf(index, value))
+            } else {
+                adaptee.put(index, adaptee, value)
+            }
+        } else {
+            start.put(index, start, value)
+        }
+    }
+
+    override fun delete(name: String) {
+        val func = getAdapteeFunction(DEL_PROP)
+        if (func != null) {
+            this.call(func, arrayOf(name))
+        } else {
+            adaptee.delete(name)
+        }
+    }
+
+    override fun delete(index: Int) {
+        val func = getAdapteeFunction(DEL_PROP)
+        if (func != null) {
+            this.call(func, arrayOf(index))
+        } else {
+            adaptee.delete(index)
+        }
+    }
+
+    override fun getPrototype(): Scriptable? {
+        return prototype
+    }
+
+    override fun setPrototype(prototype: Scriptable?) {
+        this.prototype = prototype
+    }
+
+    override fun getParentScope(): Scriptable? {
+        return parent
+    }
+
+    override fun setParentScope(parent: Scriptable?) {
+        this.parent = parent
+    }
+
+    override fun getIds(): Array<Any?> {
+        val func = getAdapteeFunction(GET_PROPIDS)
+        return if (func == null) {
+            adaptee.ids
+        } else {
+            val val1 = this.call(func, arrayOfNulls(0))
+            val res: Array<Any?>
+            when (val1) {
+                is NativeArray -> {
+                    res = arrayOfNulls(val1.length.toInt())
+                    for (index in res.indices) {
+                        res[index] = mapToId(val1[index, val1])
+                    }
+                    res
+                }
+                !is NativeJavaArray -> {
+                    Context.emptyArgs
+                }
+                else -> {
+                    val tmp = val1.unwrap()
+                    if (tmp.javaClass == Array<Any>::class.java) {
+                        val array = tmp as Array<*>
+                        res = arrayOfNulls(array.size)
+                        for (index in array.indices) {
+                            res[index] = mapToId(array[index])
+                        }
+                    } else {
+                        res = Context.emptyArgs
+                    }
+                    res
+                }
+            }
+        }
+    }
+
+    override fun hasInstance(scriptable: Scriptable): Boolean {
+        return if (scriptable is JSAdapter) {
+            true
+        } else {
+            var proto = scriptable.prototype
+            while (proto != null) {
+                if (proto == this) {
+                    return true
+                }
+                proto = proto.prototype
+            }
+            false
+        }
+    }
+
+    override fun getDefaultValue(hint: Class<*>?): Any {
+        return adaptee.getDefaultValue(hint)
+    }
+
+    @Throws(RhinoException::class)
+    override fun call(cx: Context, scope: Scriptable, thisObj: Scriptable, args: Array<Any>): Any {
+        return if (isPrototype) {
+            construct(cx, scope, args)
+        } else {
+            val tmp = adaptee
+            if (tmp is Function) {
+                tmp.call(cx, scope, tmp, args)
+            } else {
+                throw Context.reportRuntimeError("TypeError: not a function")
+            }
+        }
+    }
+
+    @Throws(RhinoException::class)
+    override fun construct(cx: Context, scope: Scriptable, args: Array<Any>): Scriptable {
+        val tmp: Scriptable?
+        return if (isPrototype) {
+            tmp = ScriptableObject.getTopLevelScope(scope)
+            if (args.isNotEmpty()) {
+                JSAdapter(Context.toObject(args[0], tmp))
+            } else {
+                throw Context.reportRuntimeError("JSAdapter requires adaptee")
+            }
+        } else {
+            tmp = adaptee
+            if (tmp is Function) {
+                tmp.construct(cx, scope, args)
+            } else {
+                throw Context.reportRuntimeError("TypeError: not a constructor")
+            }
+        }
+    }
+
+    private fun mapToId(tmp: Any?): Any {
+        return if (tmp is Double) tmp.toInt() else Context.toString(tmp)
+    }
+
+    private fun getAdapteeFunction(name: String): Function? {
+        val o = ScriptableObject.getProperty(adaptee, name)
+        return o as? Function
+    }
+
+    private fun call(func: Function, args: Array<Any?>): Any {
+        val cx = Context.getCurrentContext()
+        val thisObj = adaptee
+        val scope = func.parentScope
+        return try {
+            func.call(cx, scope, thisObj, args)
+        } catch (re: RhinoException) {
+            throw Context.reportRuntimeError(re.message)
+        }
+    }
+
+    companion object {
+        private const val GET_PROP = "__get__"
+        private const val HAS_PROP = "__has__"
+        private const val PUT_PROP = "__put__"
+        private const val DEL_PROP = "__delete__"
+        private const val GET_PROPIDS = "__getIds__"
+
+        @Throws(RhinoException::class)
+        fun init(cx: Context, scope: Scriptable, sealed: Boolean) {
+            val obj = JSAdapter(cx.newObject(scope))
+            obj.parentScope = scope
+            obj.setPrototype(getFunctionPrototype(scope))
+            obj.isPrototype = true
+            ScriptableObject.defineProperty(scope, "JSAdapter", obj, 2)
+        }
+
+        private fun getFunctionPrototype(scope: Scriptable): Scriptable {
+            return ScriptableObject.getFunctionPrototype(scope)
+        }
+    }
+}

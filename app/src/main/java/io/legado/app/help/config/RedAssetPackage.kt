@@ -1,1 +1,112 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5GaWxlVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0RmlsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc1NhbWVPclN1YkZpbGVPZgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLkZpbGVPdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEudXRpbC56aXAuWmlwRmlsZQoKaW50ZXJuYWwgb2JqZWN0IFJlZEFzc2V0UGFja2FnZSB7CgogICAgZW51bSBjbGFzcyBLaW5kIHsKICAgICAgICBUaGVtZVppcCwKICAgICAgICBOYXZpZ2F0aW9uQmFyLAogICAgICAgIENvdmVyQ29sbGVjdGlvbiwKICAgICAgICBVbmtub3duCiAgICB9CgogICAgcHJpdmF0ZSB2YWwgaW1hZ2VFeHRlbnNpb25zID0gc2V0T2YoImpwZyIsICJqcGVnIiwgInBuZyIsICJ3ZWJwIiwgImJtcCIsICJnaWYiKQogICAgcHJpdmF0ZSB2YWwgbmF2aWdhdGlvbkljb25FeHRlbnNpb25zID0gaW1hZ2VFeHRlbnNpb25zICsgc2V0T2YoInN2ZyIsICJpY28iKQogICAgcHJpdmF0ZSB2YWwgbmF2aWdhdGlvbktleXMgPSBzZXRPZigKICAgICAgICAiaG9tZSIsICJib29rc2hlbGYiLCAiYm9va2Nhc2UiLCAiYm9vayIsICJib29rcyIsCiAgICAgICAgImZlYXR1cmUiLCAiZGlzY292ZXJ5IiwgImV4cGxvcmUiLCAiZmluZCIsCiAgICAgICAgIm5vdGVzIiwgInJzcyIsICJzdWJzY3JpYmUiLCAic3Vic2NyaXB0aW9uIiwgImZlZWQiLAogICAgICAgICJzdGF0aXN0aWNzIiwgInN0YXRzIiwgInJlYWRyZWNvcmQiLCAicmVjb3JkIiwgImhpc3RvcnkiLAogICAgICAgICJzZXR0aW5ncyIsICJteSIsICJtaW5lIiwgInByb2ZpbGUiLCAidXNlciIsICJjb25maWciLAogICAgICAgICJzZWFyY2giLCAiZmluZHNlYXJjaCIKICAgICkKCiAgICBmdW4gemlwUGF5bG9hZChmaWxlOiBGaWxlLCB0ZW1wRGlyOiBGaWxlKTogRmlsZT8gewogICAgICAgIHZhbCBoZWFkZXIgPSBmaWxlLmlucHV0U3RyZWFtKCkudXNlIHsgaW5wdXQgLT4KICAgICAgICAgICAgQnl0ZUFycmF5KDgpLmFsc28geyBieXRlcyAtPgogICAgICAgICAgICAgICAgdmFsIGNvdW50ID0gaW5wdXQucmVhZChieXRlcykKICAgICAgICAgICAgICAgIGlmIChjb3VudCA8IDgpIHJldHVybiBudWxsCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIGhhc1JlZEhlYWRlciA9IGhlYWRlclswXSA9PSAnUicuY29kZS50b0J5dGUoKSAmJgogICAgICAgICAgICBoZWFkZXJbMV0gPT0gJ0UnLmNvZGUudG9CeXRlKCkgJiYKICAgICAgICAgICAgaGVhZGVyWzJdID09ICdEJy5jb2RlLnRvQnl0ZSgpCiAgICAgICAgdmFsIHppcE9mZnNldCA9IGlmIChoYXNSZWRIZWFkZXIgJiYgaGVhZGVyWzRdID09ICdQJy5jb2RlLnRvQnl0ZSgpICYmIGhlYWRlcls1XSA9PSAnSycuY29kZS50b0J5dGUoKSkgewogICAgICAgICAgICA0TAogICAgICAgIH0gZWxzZSBpZiAoaGVhZGVyWzBdID09ICdQJy5jb2RlLnRvQnl0ZSgpICYmIGhlYWRlclsxXSA9PSAnSycuY29kZS50b0J5dGUoKSkgewogICAgICAgICAgICAwTAogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQogICAgICAgIHZhbCB0YXJnZXQgPSB0ZW1wRGlyLmdldEZpbGUoInJlZF9hc3NldF8ke1N5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpfS56aXAiKQogICAgICAgIGZpbGUuaW5wdXRTdHJlYW0oKS51c2UgeyBpbnB1dCAtPgogICAgICAgICAgICBpZiAoemlwT2Zmc2V0ID4gMEwpIGlucHV0LnNraXAoemlwT2Zmc2V0KQogICAgICAgICAgICBGaWxlT3V0cHV0U3RyZWFtKHRhcmdldCkudXNlIHsgb3V0cHV0IC0+IGlucHV0LmNvcHlUbyhvdXRwdXQpIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRhcmdldC50YWtlSWYgeyBpdC5pc0ZpbGUgJiYgaXQubGVuZ3RoKCkgPiAwTCB9CiAgICB9CgogICAgZnVuIGNsYXNzaWZ5WmlwKHppcEZpbGU6IEZpbGUpOiBLaW5kIHsKICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBaaXBGaWxlKHppcEZpbGUpLnVzZSB7IHppcCAtPgogICAgICAgICAgICAgICAgdmFsIG5hbWVzID0gemlwLmVudHJpZXMoKS5hc1NlcXVlbmNlKCkKICAgICAgICAgICAgICAgICAgICAuZmlsdGVyTm90IHsgaXQuaXNEaXJlY3RvcnkgfQogICAgICAgICAgICAgICAgICAgIC5tYXAgeyBpdC5uYW1lLnN1YnN0cmluZ0FmdGVyTGFzdCgnLycpLmxvd2VyY2FzZSgpIH0KICAgICAgICAgICAgICAgICAgICAudG9MaXN0KCkKICAgICAgICAgICAgICAgIHdoZW4gewogICAgICAgICAgICAgICAgICAgIG5hbWVzLmFueSB7IGl0ID09ICJ0aGVtZS5qc29uIiB9IC0+IEtpbmQuVGhlbWVaaXAKICAgICAgICAgICAgICAgICAgICBuYW1lcy5hbnkgeyBpdCA9PSAicmVlZGVuX3RoZW1lLmpzb24iIH0gLT4gS2luZC5UaGVtZVppcAogICAgICAgICAgICAgICAgICAgIG5hbWVzLmFueSB7IGl0ID09ICJuYXZpZ2F0aW9uLmpzb24iIH0gLT4gS2luZC5OYXZpZ2F0aW9uQmFyCiAgICAgICAgICAgICAgICAgICAgbmFtZXMuYW55IHsgaXQgPT0gImNvbGxlY3Rpb24uanNvbiIgfSAtPiBLaW5kLkNvdmVyQ29sbGVjdGlvbgogICAgICAgICAgICAgICAgICAgIGhhc05hdmlnYXRpb25JY29ucyhuYW1lcykgLT4gS2luZC5OYXZpZ2F0aW9uQmFyCiAgICAgICAgICAgICAgICAgICAgbmFtZXMuaXNOb3RFbXB0eSgpICYmIG5hbWVzLmFsbCg6OmlzSW1hZ2VOYW1lKSAtPiBLaW5kLkNvdmVyQ29sbGVjdGlvbgogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gS2luZC5Vbmtub3duCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9LmdldE9yRGVmYXVsdChLaW5kLlVua25vd24pCiAgICB9CgogICAgZnVuIHVuemlwU2VjdXJlKHppcEZpbGU6IEZpbGUsIHRhcmdldERpcjogRmlsZSkgewogICAgICAgIGlmICh0YXJnZXREaXIuZXhpc3RzKCkpIHsKICAgICAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZSh0YXJnZXREaXIsIGRlbGV0ZVJvb3REaXIgPSB0cnVlKQogICAgICAgIH0KICAgICAgICB0YXJnZXREaXIubWtkaXJzKCkKICAgICAgICBaaXBGaWxlKHppcEZpbGUpLnVzZSB7IHppcCAtPgogICAgICAgICAgICB6aXAuZW50cmllcygpLmFzU2VxdWVuY2UoKS5mb3JFYWNoIHsgZW50cnkgLT4KICAgICAgICAgICAgICAgIHZhbCB0YXJnZXQgPSBGaWxlKHRhcmdldERpciwgZW50cnkubmFtZSkKICAgICAgICAgICAgICAgIGlmICghdGFyZ2V0LmlzU2FtZU9yU3ViRmlsZU9mKHRhcmdldERpcikpIHsKICAgICAgICAgICAgICAgICAgICB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkludmFsaWQgUkVEIHBhY2thZ2UiKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGVudHJ5LmlzRGlyZWN0b3J5KSB7CiAgICAgICAgICAgICAgICAgICAgdGFyZ2V0Lm1rZGlycygpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHRhcmdldC5wYXJlbnRGaWxlPy5ta2RpcnMoKQogICAgICAgICAgICAgICAgICAgIHppcC5nZXRJbnB1dFN0cmVhbShlbnRyeSkudXNlIHsgaW5wdXQgLT4KICAgICAgICAgICAgICAgICAgICAgICAgRmlsZU91dHB1dFN0cmVhbSh0YXJnZXQpLnVzZSB7IG91dHB1dCAtPiBpbnB1dC5jb3B5VG8ob3V0cHV0KSB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBpc0ltYWdlTmFtZShuYW1lOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gbmFtZS5zdWJzdHJpbmdBZnRlckxhc3QoJy4nLCAiIikubG93ZXJjYXNlKCkgaW4gaW1hZ2VFeHRlbnNpb25zCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaGFzTmF2aWdhdGlvbkljb25zKG5hbWVzOiBMaXN0PFN0cmluZz4pOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gbmF2aWdhdGlvbktleXMuY291bnQgeyBrZXkgLT4KICAgICAgICAgICAgbmFtZXMuYW55IHsgbmFtZSAtPgogICAgICAgICAgICAgICAgdmFsIGV4dGVuc2lvbiA9IG5hbWUuc3Vic3RyaW5nQWZ0ZXJMYXN0KCcuJywgIiIpCiAgICAgICAgICAgICAgICBpZiAoZXh0ZW5zaW9uICFpbiBuYXZpZ2F0aW9uSWNvbkV4dGVuc2lvbnMpIHJldHVybkBhbnkgZmFsc2UKICAgICAgICAgICAgICAgIHZhbCBzdGVtID0gbmFtZS5zdWJzdHJpbmdCZWZvcmVMYXN0KCcuJywgbmFtZSkKICAgICAgICAgICAgICAgIHN0ZW0gPT0ga2V5IHx8IHN0ZW0gPT0gIiR7a2V5fV9ub3JtYWwiIHx8IHN0ZW0gPT0gIiR7a2V5fV9zZWxlY3RlZCIKICAgICAgICAgICAgfQogICAgICAgIH0gPj0gMwogICAgfQp9Cg==
+package io.legado.app.help.config
+
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.getFile
+import io.legado.app.utils.isSameOrSubFileOf
+import java.io.File
+import java.io.FileOutputStream
+import java.util.zip.ZipFile
+
+internal object RedAssetPackage {
+
+    enum class Kind {
+        ThemeZip,
+        NavigationBar,
+        CoverCollection,
+        Unknown
+    }
+
+    private val imageExtensions = setOf("jpg", "jpeg", "png", "webp", "bmp", "gif")
+    private val navigationIconExtensions = imageExtensions + setOf("svg", "ico")
+    private val navigationKeys = setOf(
+        "home", "bookshelf", "bookcase", "book", "books",
+        "feature", "discovery", "explore", "find",
+        "notes", "rss", "subscribe", "subscription", "feed",
+        "statistics", "stats", "readrecord", "record", "history",
+        "settings", "my", "mine", "profile", "user", "config",
+        "search", "findsearch"
+    )
+
+    fun zipPayload(file: File, tempDir: File): File? {
+        val header = file.inputStream().use { input ->
+            ByteArray(8).also { bytes ->
+                val count = input.read(bytes)
+                if (count < 8) return null
+            }
+        }
+        val hasRedHeader = header[0] == 'R'.code.toByte() &&
+            header[1] == 'E'.code.toByte() &&
+            header[2] == 'D'.code.toByte()
+        val zipOffset = if (hasRedHeader && header[4] == 'P'.code.toByte() && header[5] == 'K'.code.toByte()) {
+            4L
+        } else if (header[0] == 'P'.code.toByte() && header[1] == 'K'.code.toByte()) {
+            0L
+        } else {
+            return null
+        }
+        val target = tempDir.getFile("red_asset_${System.currentTimeMillis()}.zip")
+        file.inputStream().use { input ->
+            if (zipOffset > 0L) input.skip(zipOffset)
+            FileOutputStream(target).use { output -> input.copyTo(output) }
+        }
+        return target.takeIf { it.isFile && it.length() > 0L }
+    }
+
+    fun classifyZip(zipFile: File): Kind {
+        return runCatching {
+            ZipFile(zipFile).use { zip ->
+                val names = zip.entries().asSequence()
+                    .filterNot { it.isDirectory }
+                    .map { it.name.substringAfterLast('/').lowercase() }
+                    .toList()
+                when {
+                    names.any { it == "theme.json" } -> Kind.ThemeZip
+                    names.any { it == "reeden_theme.json" } -> Kind.ThemeZip
+                    names.any { it == "navigation.json" } -> Kind.NavigationBar
+                    names.any { it == "collection.json" } -> Kind.CoverCollection
+                    hasNavigationIcons(names) -> Kind.NavigationBar
+                    names.isNotEmpty() && names.all(::isImageName) -> Kind.CoverCollection
+                    else -> Kind.Unknown
+                }
+            }
+        }.getOrDefault(Kind.Unknown)
+    }
+
+    fun unzipSecure(zipFile: File, targetDir: File) {
+        if (targetDir.exists()) {
+            FileUtils.delete(targetDir, deleteRootDir = true)
+        }
+        targetDir.mkdirs()
+        ZipFile(zipFile).use { zip ->
+            zip.entries().asSequence().forEach { entry ->
+                val target = File(targetDir, entry.name)
+                if (!target.isSameOrSubFileOf(targetDir)) {
+                    throw IllegalArgumentException("Invalid RED package")
+                }
+                if (entry.isDirectory) {
+                    target.mkdirs()
+                } else {
+                    target.parentFile?.mkdirs()
+                    zip.getInputStream(entry).use { input ->
+                        FileOutputStream(target).use { output -> input.copyTo(output) }
+                    }
+                }
+            }
+        }
+    }
+
+    fun isImageName(name: String): Boolean {
+        return name.substringAfterLast('.', "").lowercase() in imageExtensions
+    }
+
+    private fun hasNavigationIcons(names: List<String>): Boolean {
+        return navigationKeys.count { key ->
+            names.any { name ->
+                val extension = name.substringAfterLast('.', "")
+                if (extension !in navigationIconExtensions) return@any false
+                val stem = name.substringBeforeLast('.', name)
+                stem == key || stem == "${key}_normal" || stem == "${key}_selected"
+            }
+        } >= 3
+    }
+}

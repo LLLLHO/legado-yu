@@ -1,1 +1,64 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuUGFnZUFuaW0KaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViVGVtcGxhdGVQYWdlQW5pbWF0aW9uUHJlZmVyZW5jZXNUZXN0IHsKICAgIHByaXZhdGUgdmFsIHN0b3JlZCA9IG11dGFibGVNYXBPZjxTdHJpbmcsIEludD4oKQogICAgcHJpdmF0ZSBmdW4gcHJlZmVyZW5jZXMoKSA9IEVwdWJUZW1wbGF0ZVBhZ2VBbmltYXRpb25QcmVmZXJlbmNlcygKICAgICAgICByZWFkID0geyBrZXksIGZhbGxiYWNrIC0+IHN0b3JlZFtrZXldID86IGZhbGxiYWNrIH0sCiAgICAgICAgd3JpdGUgPSB7IGtleSwgdmFsdWUgLT4gc3RvcmVkW2tleV0gPSB2YWx1ZSB9CiAgICApCgogICAgQFRlc3QKICAgIGZ1biBzd2l0Y2hpbmdUZW1wbGF0ZXNBbmRSZW9wZW5pbmdLZWVwc0luZGVwZW5kZW50Q2hvaWNlcygpIHsKICAgICAgICBwcmVmZXJlbmNlcygpLnNlbGVjdCgiYnVpbHRpbi5hc3VrYV9zeW5jIiwgUGFnZUFuaW0uc2ltdWxhdGlvblBhZ2VBbmltKQogICAgICAgIHByZWZlcmVuY2VzKCkuc2VsZWN0KCJidWlsdGluLmxvcmRfb2ZfbXlzdGVyaWVzIiwgUGFnZUFuaW0uc2Nyb2xsUGFnZUFuaW0pCiAgICAgICAgdmFsIHJlb3BlbmVkID0gcHJlZmVyZW5jZXMoKQogICAgICAgIGFzc2VydEVxdWFscyhQYWdlQW5pbS5zaW11bGF0aW9uUGFnZUFuaW0sIHJlb3BlbmVkLnNlbGVjdGVkKCJidWlsdGluLmFzdWthX3N5bmMiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoUGFnZUFuaW0uc2Nyb2xsUGFnZUFuaW0sIHJlb3BlbmVkLnNlbGVjdGVkKCJidWlsdGluLmxvcmRfb2ZfbXlzdGVyaWVzIikpCiAgICAgICAgYXNzZXJ0TnVsbChyZW9wZW5lZC5zZWxlY3RlZCgiYnVpbHRpbi5taW5lY3JhZnRfbGl2ZSIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gZm9sbG93aW5nUmVhZGluZ1NldHRpbmdzQ2xlYXJzT25seVRoZUNob3NlblRlbXBsYXRlT3ZlcnJpZGUoKSB7CiAgICAgICAgdmFsIHByZWZlcmVuY2VzID0gcHJlZmVyZW5jZXMoKQogICAgICAgIHByZWZlcmVuY2VzLnNlbGVjdCgiZmlyc3QiLCBQYWdlQW5pbS5jb3ZlclBhZ2VBbmltKQogICAgICAgIHByZWZlcmVuY2VzLnNlbGVjdCgic2Vjb25kIiwgUGFnZUFuaW0ubm9BbmltKQogICAgICAgIHByZWZlcmVuY2VzLnNlbGVjdCgiZmlyc3QiLCBudWxsKQogICAgICAgIGFzc2VydE51bGwocHJlZmVyZW5jZXMoKS5zZWxlY3RlZCgiZmlyc3QiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoUGFnZUFuaW0ubm9BbmltLCBwcmVmZXJlbmNlcygpLnNlbGVjdGVkKCJzZWNvbmQiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGFsbFJlYWRlckFuaW1hdGlvbnNTdXJ2aXZlUHJlZmVyZW5jZVJlbG9hZCgpIHsKICAgICAgICBmb3IgKGFuaW1hdGlvbiBpbiBsaXN0T2YoUGFnZUFuaW0uY292ZXJQYWdlQW5pbSwgUGFnZUFuaW0ubGlua2VkQ292ZXJQYWdlQW5pbSwKICAgICAgICAgICAgUGFnZUFuaW0uc2xpZGVQYWdlQW5pbSwgUGFnZUFuaW0uc2ltdWxhdGlvblBhZ2VBbmltLCBQYWdlQW5pbS5zY3JvbGxQYWdlQW5pbSwgUGFnZUFuaW0ubm9BbmltKSkgewogICAgICAgICAgICBwcmVmZXJlbmNlcygpLnNlbGVjdCgidGVtcGxhdGUiLCBhbmltYXRpb24pCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhhbmltYXRpb24sIHByZWZlcmVuY2VzKCkuc2VsZWN0ZWQoInRlbXBsYXRlIikpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0KGV4cGVjdGVkID0gSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBpbnZhbGlkQW5pbWF0aW9uSXNSZWplY3RlZCgpIHsKICAgICAgICBwcmVmZXJlbmNlcygpLnNlbGVjdCgidGVtcGxhdGUiLCA5OSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGludmFsaWRTdG9yZWRWYWx1ZUZhbGxzQmFja1dpdGhvdXRBZmZlY3RpbmdPdGhlclRlbXBsYXRlcygpIHsKICAgICAgICBzdG9yZWRbInJlYWRlclRlbXBsYXRlUGFnZUFuaW1hdGlvbi5iYWQiXSA9IDk5CiAgICAgICAgcHJlZmVyZW5jZXMoKS5zZWxlY3QoInZhbGlkIiwgUGFnZUFuaW0uc2xpZGVQYWdlQW5pbSkKICAgICAgICBhc3NlcnROdWxsKHByZWZlcmVuY2VzKCkuc2VsZWN0ZWQoImJhZCIpKQogICAgICAgIGFzc2VydEVxdWFscyhQYWdlQW5pbS5zbGlkZVBhZ2VBbmltLCBwcmVmZXJlbmNlcygpLnNlbGVjdGVkKCJ2YWxpZCIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gc2Nyb2xsVGVtcGxhdGVPdmVycmlkZXNSZW1lbWJlcmVkQW5pbWF0aW9uQW5kUmVzdG9yZXNJdFdoZW5DaGFuZ2VkQmFjaygpIHsKICAgICAgICBwcmVmZXJlbmNlcygpLnNlbGVjdCgidXNlci5jb252ZXJ0ZWQiLCBQYWdlQW5pbS5zaW11bGF0aW9uUGFnZUFuaW0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKFBhZ2VBbmltLnNjcm9sbFBhZ2VBbmltLCBwcmVmZXJlbmNlcygpLnNlbGVjdGVkKCJ1c2VyLmNvbnZlcnRlZCIsIHNjcm9sbGluZyA9IHRydWUpKQogICAgICAgIGFzc2VydEVxdWFscyhQYWdlQW5pbS5zY3JvbGxQYWdlQW5pbSwgcHJlZmVyZW5jZXMoKS5zZWxlY3RlZCgibmV3LnNjcm9sbCIsIHNjcm9sbGluZyA9IHRydWUpKQogICAgICAgIGFzc2VydEVxdWFscyhQYWdlQW5pbS5zaW11bGF0aW9uUGFnZUFuaW0sIHByZWZlcmVuY2VzKCkuc2VsZWN0ZWQoInVzZXIuY29udmVydGVkIiwgc2Nyb2xsaW5nID0gZmFsc2UpKQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.template
+
+import io.legado.app.constant.PageAnim
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class EpubTemplatePageAnimationPreferencesTest {
+    private val stored = mutableMapOf<String, Int>()
+    private fun preferences() = EpubTemplatePageAnimationPreferences(
+        read = { key, fallback -> stored[key] ?: fallback },
+        write = { key, value -> stored[key] = value }
+    )
+
+    @Test
+    fun switchingTemplatesAndReopeningKeepsIndependentChoices() {
+        preferences().select("builtin.asuka_sync", PageAnim.simulationPageAnim)
+        preferences().select("builtin.lord_of_mysteries", PageAnim.scrollPageAnim)
+        val reopened = preferences()
+        assertEquals(PageAnim.simulationPageAnim, reopened.selected("builtin.asuka_sync"))
+        assertEquals(PageAnim.scrollPageAnim, reopened.selected("builtin.lord_of_mysteries"))
+        assertNull(reopened.selected("builtin.minecraft_live"))
+    }
+
+    @Test
+    fun followingReadingSettingsClearsOnlyTheChosenTemplateOverride() {
+        val preferences = preferences()
+        preferences.select("first", PageAnim.coverPageAnim)
+        preferences.select("second", PageAnim.noAnim)
+        preferences.select("first", null)
+        assertNull(preferences().selected("first"))
+        assertEquals(PageAnim.noAnim, preferences().selected("second"))
+    }
+
+    @Test
+    fun allReaderAnimationsSurvivePreferenceReload() {
+        for (animation in listOf(PageAnim.coverPageAnim, PageAnim.linkedCoverPageAnim,
+            PageAnim.slidePageAnim, PageAnim.simulationPageAnim, PageAnim.scrollPageAnim, PageAnim.noAnim)) {
+            preferences().select("template", animation)
+            assertEquals(animation, preferences().selected("template"))
+        }
+    }
+
+    @Test(expected = IllegalArgumentException::class)
+    fun invalidAnimationIsRejected() {
+        preferences().select("template", 99)
+    }
+
+    @Test
+    fun invalidStoredValueFallsBackWithoutAffectingOtherTemplates() {
+        stored["readerTemplatePageAnimation.bad"] = 99
+        preferences().select("valid", PageAnim.slidePageAnim)
+        assertNull(preferences().selected("bad"))
+        assertEquals(PageAnim.slidePageAnim, preferences().selected("valid"))
+    }
+
+    @Test
+    fun scrollTemplateOverridesRememberedAnimationAndRestoresItWhenChangedBack() {
+        preferences().select("user.converted", PageAnim.simulationPageAnim)
+        assertEquals(PageAnim.scrollPageAnim, preferences().selected("user.converted", scrolling = true))
+        assertEquals(PageAnim.scrollPageAnim, preferences().selected("new.scroll", scrolling = true))
+        assertEquals(PageAnim.simulationPageAnim, preferences().selected("user.converted", scrolling = false))
+    }
+}

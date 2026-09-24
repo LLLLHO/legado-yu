@@ -1,1 +1,167 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlCgppbXBvcnQgamF2YS5zZWN1cml0eS5NZXNzYWdlRGlnZXN0CmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROb3RFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgTG90dGllSW1hZ2VNZW1vcnlQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGNhbGN1bGF0ZXNEaXNwbGF5ZWRBc3NldFNpemVGcm9tQ29tcG9zaXRpb25TY2FsZSgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIExvdHRpZURlY29kZVNpemUoNTYzLCAxODgpLAogICAgICAgICAgICBMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5kZWNvZGVTaXplKDYwMCwgMjAwLCA5MDAsIDMwMCwgMTAwMCwgNDAwKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGNhcHNFZGdlQW5kUGl4ZWxzV2hpbGVLZWVwaW5nQXNwZWN0UmF0aW8oKSB7CiAgICAgICAgdmFsIHNpemUgPSBMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5kZWNvZGVTaXplKDI0MDAsIDYwMCwgMjQwMCwgNjAwLCAyNDAwLCA2MDApISEKICAgICAgICBhc3NlcnRFcXVhbHMoMTIwMCwgc2l6ZS53aWR0aCkKICAgICAgICBhc3NlcnRFcXVhbHMoMzAwLCBzaXplLmhlaWdodCkKICAgICAgICBhc3NlcnRUcnVlKHNpemUud2lkdGgudG9Mb25nKCkgKiBzaXplLmhlaWdodCA8PSBMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5NQVhfUElYRUxTKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcmVqZWN0c0ludmFsaWREaW1lbnNpb25zKCkgewogICAgICAgIGFzc2VydE51bGwoTG90dGllSW1hZ2VNZW1vcnlQb2xpY3kuZGVjb2RlU2l6ZSgwLCAxMDAsIDEwMCwgMTAwLCAxMDAsIDEwMCkpCiAgICAgICAgYXNzZXJ0TnVsbChMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5kZWNvZGVTaXplKDEwMCwgMTAwLCAtMSwgMTAwLCAxMDAsIDEwMCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByYXN0ZXJGaXROZXZlclVwc2NhbGVzU291cmNlKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgTG90dGllRGVjb2RlU2l6ZSg0MDAsIDIwMCksCiAgICAgICAgICAgIExvdHRpZUltYWdlTWVtb3J5UG9saWN5LmZpdFNvdXJjZUludG8oNDAwLCAyMDAsIExvdHRpZURlY29kZVNpemUoMTAwMCwgMTAwMCkpCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgTG90dGllRGVjb2RlU2l6ZSgyMDAsIDEwMCksCiAgICAgICAgICAgIExvdHRpZUltYWdlTWVtb3J5UG9saWN5LmZpdFNvdXJjZUludG8oNDAwLCAyMDAsIExvdHRpZURlY29kZVNpemUoMjAwLCAyMDApKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGNhY2hlQnVkZ2V0SXNCb3VuZGVkKCkgewogICAgICAgIGFzc2VydEVxdWFscyg4ICogMTAyNCAqIDEwMjQsIExvdHRpZUltYWdlTWVtb3J5UG9saWN5LmNhY2hlQnVkZ2V0Qnl0ZXMoNjRMICogMTAyNCAqIDEwMjQpKQogICAgICAgIGFzc2VydEVxdWFscygxNiAqIDEwMjQgKiAxMDI0LCBMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5jYWNoZUJ1ZGdldEJ5dGVzKDJMICogMTAyNCAqIDEwMjQgKiAxMDI0KSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGJ5dGVDaGFyZ2VVc2VzQWxsb2NhdGlvblRoZW5TYWZlRmFsbGJhY2soKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKDEyMzQsIExvdHRpZUltYWdlTWVtb3J5UG9saWN5LmNoYXJnZUJ5dGVzKDEyMzQsIDEwMCwgMjApKQogICAgICAgIGFzc2VydEVxdWFscygyMDAwLCBMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5jaGFyZ2VCeXRlcygwLCAxMDAsIDIwKSkKICAgICAgICBhc3NlcnRFcXVhbHMoSW50Lk1BWF9WQUxVRSwgTG90dGllSW1hZ2VNZW1vcnlQb2xpY3kuY2hhcmdlQnl0ZXMoMCwgSW50Lk1BWF9WQUxVRSwgSW50Lk1BWF9WQUxVRSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBjYWNoZUtleVVzZXNTdGFibGVTdHJvbmdEaWdlc3RBbmREaW1lbnNpb25zKCkgewogICAgICAgIHZhbCBmaXJzdERpZ2VzdCA9IExvdHRpZUltYWdlTWVtb3J5UG9saWN5LnNvdXJjZVNoYTI1NigiZGF0YTppbWFnZS9zdmcreG1sO2Jhc2U2NCxhYmMiKQogICAgICAgIHZhbCBzZWNvbmREaWdlc3QgPSBMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5zb3VyY2VTaGEyNTYoImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsYWJkIikKICAgICAgICBhc3NlcnRFcXVhbHMoZmlyc3REaWdlc3QsIExvdHRpZUltYWdlTWVtb3J5UG9saWN5LnNvdXJjZVNoYTI1NigiZGF0YTppbWFnZS9zdmcreG1sO2Jhc2U2NCxhYmMiKSkKICAgICAgICBhc3NlcnROb3RFcXVhbHMoZmlyc3REaWdlc3QsIHNlY29uZERpZ2VzdCkKICAgICAgICBhc3NlcnRFcXVhbHMoNjQsIGZpcnN0RGlnZXN0Lmxlbmd0aCkKICAgICAgICBhc3NlcnROb3RFcXVhbHMoCiAgICAgICAgICAgIExvdHRpZUltYWdlQ2FjaGVLZXkoZmlyc3REaWdlc3QsIDEwMCwgMTAwKSwKICAgICAgICAgICAgTG90dGllSW1hZ2VDYWNoZUtleShmaXJzdERpZ2VzdCwgMjAwLCAxMDApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gY29tcG9zaXRpb25CdWRnZXRSZWplY3RzQWdncmVnYXRlSW1hZ2VQcmVzc3VyZSgpIHsKICAgICAgICBhc3NlcnRUcnVlKAogICAgICAgICAgICBMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5maXRzQ29tcG9zaXRpb25CdWRnZXQoCiAgICAgICAgICAgICAgICBsaXN0T2YoTG90dGllRGVjb2RlU2l6ZSgxMjAwLCAxMjAwKSwgTG90dGllRGVjb2RlU2l6ZSgxMjAwLCAxMjAwKSkKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICBhc3NlcnRUcnVlKAogICAgICAgICAgICAhTG90dGllSW1hZ2VNZW1vcnlQb2xpY3kuZml0c0NvbXBvc2l0aW9uQnVkZ2V0KAogICAgICAgICAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAgICAgICAgIExvdHRpZURlY29kZVNpemUoMTIwMCwgMTIwMCksCiAgICAgICAgICAgICAgICAgICAgTG90dGllRGVjb2RlU2l6ZSgxMjAwLCAxMjAwKSwKICAgICAgICAgICAgICAgICAgICBMb3R0aWVEZWNvZGVTaXplKDQwMCwgNDAwKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydFRydWUoIUxvdHRpZUltYWdlTWVtb3J5UG9saWN5LmZpdHNDb21wb3NpdGlvbkJ1ZGdldChsaXN0T2YoTG90dGllRGVjb2RlU2l6ZSgwLCAxMCkpKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGNvbXBvc2l0aW9uQnVkZ2V0U2NhbGVTaHJpbmtzT3ZlcnNpemVkUGFja2FnZXNJbnN0ZWFkT2ZSZWZ1c2luZygpIHsKICAgICAgICB2YWwgd2l0aGluQnVkZ2V0ID0gbGlzdE9mKExvdHRpZURlY29kZVNpemUoMTAwMCwgMTAwMCksIExvdHRpZURlY29kZVNpemUoMTAwMCwgMTAwMCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDFmLCBMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5jb21wb3NpdGlvbkJ1ZGdldFNjYWxlKHdpdGhpbkJ1ZGdldCkpCgogICAgICAgIHZhbCBvdmVyc2l6ZWQgPSBsaXN0T2YoCiAgICAgICAgICAgIExvdHRpZURlY29kZVNpemUoMTIwMCwgMTIwMCksCiAgICAgICAgICAgIExvdHRpZURlY29kZVNpemUoMTIwMCwgMTIwMCksCiAgICAgICAgICAgIExvdHRpZURlY29kZVNpemUoMTIwMCwgMTIwMCkKICAgICAgICApCiAgICAgICAgdmFsIHNjYWxlID0gTG90dGllSW1hZ2VNZW1vcnlQb2xpY3kuY29tcG9zaXRpb25CdWRnZXRTY2FsZShvdmVyc2l6ZWQpCiAgICAgICAgYXNzZXJ0VHJ1ZShzY2FsZSA8IDFmKQogICAgICAgIGFzc2VydFRydWUoc2NhbGUgPiAwZikKCiAgICAgICAgLy8gU2NhbGluZyBkb3duIG11c3QgYnJpbmcgdGhlIGFnZ3JlZ2F0ZSBjb3N0IGJhY2sgaW5zaWRlIHRoZSBidWRnZXQuCiAgICAgICAgdmFsIHNjYWxlZCA9IG92ZXJzaXplZC5tYXAgeyBMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5zY2FsZWQoaXQsIHNjYWxlKSB9CiAgICAgICAgdmFsIHBpeGVscyA9IHNjYWxlZC5zdW1PZiB7IGl0LndpZHRoLnRvTG9uZygpICogaXQuaGVpZ2h0LnRvTG9uZygpIH0KICAgICAgICBhc3NlcnRUcnVlKHBpeGVscyA8PSBMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5NQVhfQ09NUE9TSVRJT05fUElYRUxTKQogICAgICAgIHNjYWxlZC5mb3JFYWNoIHsgYXNzZXJ0VHJ1ZShpdC53aWR0aCA+PSAxICYmIGl0LmhlaWdodCA+PSAxKSB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBkaWdlc3RNYXRjaGVzVXRmOFNoYTI1NigpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgICJiYTc4MTZiZjhmMDFjZmVhNDE0MTQwZGU1ZGFlMjIyM2IwMDM2MWEzOTYxNzdhOWNiNDEwZmY2MWYyMDAxNWFkIiwKICAgICAgICAgICAgTG90dGllSW1hZ2VNZW1vcnlQb2xpY3kuc291cmNlU2hhMjU2KCJhYmMiKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGRpZ2VzdEhhbmRsZXNMYXJnZVNvdXJjZXNBY3Jvc3NFbmNvZGVyQnVmZmVyQm91bmRhcmllcygpIHsKICAgICAgICBsaXN0T2YoOF8xOTEsIDhfMTkyLCA4XzE5MywgMjIwXzAwMCkuZm9yRWFjaCB7IGxlbmd0aCAtPgogICAgICAgICAgICB2YWwgc291cmNlID0gIkEiLnJlcGVhdChsZW5ndGgpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhyZWZlcmVuY2VTaGEyNTYoc291cmNlKSwgTG90dGllSW1hZ2VNZW1vcnlQb2xpY3kuc291cmNlU2hhMjU2KHNvdXJjZSkpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gZGlnZXN0SGFuZGxlc011bHRpYnl0ZVRleHRBY3Jvc3NFbmNvZGVyQnVmZmVyQm91bmRhcnkoKSB7CiAgICAgICAgdmFsIHNvdXJjZSA9ICJBIi5yZXBlYXQoOF8xOTEpICsgIlx1ZDgzZFx1ZGUwMFx1NGUyZFx1NjU4NyIgKyAiQiIucmVwZWF0KDE2XzM4NCkKICAgICAgICBhc3NlcnRFcXVhbHMocmVmZXJlbmNlU2hhMjU2KHNvdXJjZSksIExvdHRpZUltYWdlTWVtb3J5UG9saWN5LnNvdXJjZVNoYTI1Nihzb3VyY2UpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gZGlnZXN0UmVwbGFjZXNNYWxmb3JtZWRVdGYxNkxpa2VTdGFuZGFyZFV0ZjhFbmNvZGluZygpIHsKICAgICAgICBsaXN0T2YoInByZWZpeFx1RDgwMHN1ZmZpeCIsICJwcmVmaXhcdURDMDBzdWZmaXgiKS5mb3JFYWNoIHsgc291cmNlIC0+CiAgICAgICAgICAgIGFzc2VydEVxdWFscyhyZWZlcmVuY2VTaGEyNTYoc291cmNlKSwgTG90dGllSW1hZ2VNZW1vcnlQb2xpY3kuc291cmNlU2hhMjU2KHNvdXJjZSkpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gc2FtcGxlU2l6ZUhhbmRsZXNFeHRyZW1lQXNwZWN0UmF0aW9zV2l0aG91dEh1Z2VJbnRlcm1lZGlhdGVCaXRtYXAoKSB7CiAgICAgICAgdmFsIHRhcmdldCA9IExvdHRpZUltYWdlTWVtb3J5UG9saWN5LmZpdFNvdXJjZUludG8oCiAgICAgICAgICAgIDEwMF8wMDAsCiAgICAgICAgICAgIDFfMDAwLAogICAgICAgICAgICBMb3R0aWVEZWNvZGVTaXplKDI1NiwgMjU2KQogICAgICAgICkhIQoKICAgICAgICBhc3NlcnRFcXVhbHMoTG90dGllRGVjb2RlU2l6ZSgyNTYsIDIpLCB0YXJnZXQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDI1NiwgTG90dGllSW1hZ2VNZW1vcnlQb2xpY3kuc2FtcGxlU2l6ZSgxMDBfMDAwLCAxXzAwMCwgdGFyZ2V0KSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGRpZ2VzdERvZXNOb3RSZXVzZUtub3duU3RyaW5nSGFzaENvbGxpc2lvbigpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoIkZCIi5oYXNoQ29kZSgpLCAiRWEiLmhhc2hDb2RlKCkpCiAgICAgICAgYXNzZXJ0Tm90RXF1YWxzKAogICAgICAgICAgICBMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5zb3VyY2VTaGEyNTYoIkZCIiksCiAgICAgICAgICAgIExvdHRpZUltYWdlTWVtb3J5UG9saWN5LnNvdXJjZVNoYTI1NigiRWEiKQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWZlcmVuY2VTaGEyNTYoc291cmNlOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBNZXNzYWdlRGlnZXN0LmdldEluc3RhbmNlKCJTSEEtMjU2IikKICAgICAgICAgICAgLmRpZ2VzdChzb3VyY2UudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpKQogICAgICAgICAgICAuam9pblRvU3RyaW5nKCIiKSB7ICIlMDJ4Ii5mb3JtYXQoaXQpIH0KICAgIH0KfQo=
+package io.legado.app.ui.book.read.page
+
+import java.security.MessageDigest
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class LottieImageMemoryPolicyTest {
+
+    @Test
+    fun calculatesDisplayedAssetSizeFromCompositionScale() {
+        assertEquals(
+            LottieDecodeSize(563, 188),
+            LottieImageMemoryPolicy.decodeSize(600, 200, 900, 300, 1000, 400)
+        )
+    }
+
+    @Test
+    fun capsEdgeAndPixelsWhileKeepingAspectRatio() {
+        val size = LottieImageMemoryPolicy.decodeSize(2400, 600, 2400, 600, 2400, 600)!!
+        assertEquals(1200, size.width)
+        assertEquals(300, size.height)
+        assertTrue(size.width.toLong() * size.height <= LottieImageMemoryPolicy.MAX_PIXELS)
+    }
+
+    @Test
+    fun rejectsInvalidDimensions() {
+        assertNull(LottieImageMemoryPolicy.decodeSize(0, 100, 100, 100, 100, 100))
+        assertNull(LottieImageMemoryPolicy.decodeSize(100, 100, -1, 100, 100, 100))
+    }
+
+    @Test
+    fun rasterFitNeverUpscalesSource() {
+        assertEquals(
+            LottieDecodeSize(400, 200),
+            LottieImageMemoryPolicy.fitSourceInto(400, 200, LottieDecodeSize(1000, 1000))
+        )
+        assertEquals(
+            LottieDecodeSize(200, 100),
+            LottieImageMemoryPolicy.fitSourceInto(400, 200, LottieDecodeSize(200, 200))
+        )
+    }
+
+    @Test
+    fun cacheBudgetIsBounded() {
+        assertEquals(8 * 1024 * 1024, LottieImageMemoryPolicy.cacheBudgetBytes(64L * 1024 * 1024))
+        assertEquals(16 * 1024 * 1024, LottieImageMemoryPolicy.cacheBudgetBytes(2L * 1024 * 1024 * 1024))
+    }
+
+    @Test
+    fun byteChargeUsesAllocationThenSafeFallback() {
+        assertEquals(1234, LottieImageMemoryPolicy.chargeBytes(1234, 100, 20))
+        assertEquals(2000, LottieImageMemoryPolicy.chargeBytes(0, 100, 20))
+        assertEquals(Int.MAX_VALUE, LottieImageMemoryPolicy.chargeBytes(0, Int.MAX_VALUE, Int.MAX_VALUE))
+    }
+
+    @Test
+    fun cacheKeyUsesStableStrongDigestAndDimensions() {
+        val firstDigest = LottieImageMemoryPolicy.sourceSha256("data:image/svg+xml;base64,abc")
+        val secondDigest = LottieImageMemoryPolicy.sourceSha256("data:image/svg+xml;base64,abd")
+        assertEquals(firstDigest, LottieImageMemoryPolicy.sourceSha256("data:image/svg+xml;base64,abc"))
+        assertNotEquals(firstDigest, secondDigest)
+        assertEquals(64, firstDigest.length)
+        assertNotEquals(
+            LottieImageCacheKey(firstDigest, 100, 100),
+            LottieImageCacheKey(firstDigest, 200, 100)
+        )
+    }
+
+    @Test
+    fun compositionBudgetRejectsAggregateImagePressure() {
+        assertTrue(
+            LottieImageMemoryPolicy.fitsCompositionBudget(
+                listOf(LottieDecodeSize(1200, 1200), LottieDecodeSize(1200, 1200))
+            )
+        )
+        assertTrue(
+            !LottieImageMemoryPolicy.fitsCompositionBudget(
+                listOf(
+                    LottieDecodeSize(1200, 1200),
+                    LottieDecodeSize(1200, 1200),
+                    LottieDecodeSize(400, 400)
+                )
+            )
+        )
+        assertTrue(!LottieImageMemoryPolicy.fitsCompositionBudget(listOf(LottieDecodeSize(0, 10))))
+    }
+
+    @Test
+    fun compositionBudgetScaleShrinksOversizedPackagesInsteadOfRefusing() {
+        val withinBudget = listOf(LottieDecodeSize(1000, 1000), LottieDecodeSize(1000, 1000))
+        assertEquals(1f, LottieImageMemoryPolicy.compositionBudgetScale(withinBudget))
+
+        val oversized = listOf(
+            LottieDecodeSize(1200, 1200),
+            LottieDecodeSize(1200, 1200),
+            LottieDecodeSize(1200, 1200)
+        )
+        val scale = LottieImageMemoryPolicy.compositionBudgetScale(oversized)
+        assertTrue(scale < 1f)
+        assertTrue(scale > 0f)
+
+        // Scaling down must bring the aggregate cost back inside the budget.
+        val scaled = oversized.map { LottieImageMemoryPolicy.scaled(it, scale) }
+        val pixels = scaled.sumOf { it.width.toLong() * it.height.toLong() }
+        assertTrue(pixels <= LottieImageMemoryPolicy.MAX_COMPOSITION_PIXELS)
+        scaled.forEach { assertTrue(it.width >= 1 && it.height >= 1) }
+    }
+
+    @Test
+    fun digestMatchesUtf8Sha256() {
+        assertEquals(
+            "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+            LottieImageMemoryPolicy.sourceSha256("abc")
+        )
+    }
+
+    @Test
+    fun digestHandlesLargeSourcesAcrossEncoderBufferBoundaries() {
+        listOf(8_191, 8_192, 8_193, 220_000).forEach { length ->
+            val source = "A".repeat(length)
+            assertEquals(referenceSha256(source), LottieImageMemoryPolicy.sourceSha256(source))
+        }
+    }
+
+    @Test
+    fun digestHandlesMultibyteTextAcrossEncoderBufferBoundary() {
+        val source = "A".repeat(8_191) + "\ud83d\ude00\u4e2d\u6587" + "B".repeat(16_384)
+        assertEquals(referenceSha256(source), LottieImageMemoryPolicy.sourceSha256(source))
+    }
+
+    @Test
+    fun digestReplacesMalformedUtf16LikeStandardUtf8Encoding() {
+        listOf("prefix\uD800suffix", "prefix\uDC00suffix").forEach { source ->
+            assertEquals(referenceSha256(source), LottieImageMemoryPolicy.sourceSha256(source))
+        }
+    }
+
+    @Test
+    fun sampleSizeHandlesExtremeAspectRatiosWithoutHugeIntermediateBitmap() {
+        val target = LottieImageMemoryPolicy.fitSourceInto(
+            100_000,
+            1_000,
+            LottieDecodeSize(256, 256)
+        )!!
+
+        assertEquals(LottieDecodeSize(256, 2), target)
+        assertEquals(256, LottieImageMemoryPolicy.sampleSize(100_000, 1_000, target))
+    }
+
+    @Test
+    fun digestDoesNotReuseKnownStringHashCollision() {
+        assertEquals("FB".hashCode(), "Ea".hashCode())
+        assertNotEquals(
+            LottieImageMemoryPolicy.sourceSha256("FB"),
+            LottieImageMemoryPolicy.sourceSha256("Ea")
+        )
+    }
+
+    private fun referenceSha256(source: String): String {
+        return MessageDigest.getInstance("SHA-256")
+            .digest(source.toByteArray(Charsets.UTF_8))
+            .joinToString("") { "%02x".format(it) }
+    }
+}

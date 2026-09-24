@@ -1,1 +1,490 @@
-CgpwYWNrYWdlIG1lLmFnMnMuZXB1YmxpYi51dGlsLnppcDsKCmltcG9ydCBzdGF0aWMgbWUuYWcycy5iYXNlLlBmZEhlbHBlci5zZWVrOwoKaW1wb3J0IGFuZHJvaWQub3MuUGFyY2VsRmlsZURlc2NyaXB0b3I7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Ob25OdWxsOwoKaW1wb3J0IGphdmEuaW8uQnVmZmVyZWRJbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEuaW8uRGF0YUlucHV0OwppbXBvcnQgamF2YS5pby5FT0ZFeGNlcHRpb247CmltcG9ydCBqYXZhLmlvLkZpbGU7CmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEudXRpbC5FbnVtZXJhdGlvbjsKaW1wb3J0IGphdmEudXRpbC5IYXNoTWFwOwppbXBvcnQgamF2YS51dGlsLkl0ZXJhdG9yOwppbXBvcnQgamF2YS51dGlsLk5vU3VjaEVsZW1lbnRFeGNlcHRpb247CmltcG9ydCBqYXZhLnV0aWwuemlwLkluZmxhdGVyOwppbXBvcnQgamF2YS51dGlsLnppcC5JbmZsYXRlcklucHV0U3RyZWFtOwppbXBvcnQgamF2YS51dGlsLnppcC5aaXBPdXRwdXRTdHJlYW07CgppbXBvcnQgbWUuYWcycy5iYXNlLlBmZEhlbHBlcjsKCi8qKgogKiBUaGlzIGNsYXNzIHJlcHJlc2VudHMgYSBaaXAgYXJjaGl2ZS4gIFlvdSBjYW4gYXNrIGZvciB0aGUgY29udGFpbmVkCiAqIGVudHJpZXMsIG9yIGdldCBhbiBpbnB1dCBzdHJlYW0gZm9yIGEgZmlsZSBlbnRyeS4gIFRoZSBlbnRyeSBpcwogKiBhdXRvbWF0aWNhbGx5IGRlY29tcHJlc3NlZC4KICogPHA+CiAqIFRoaXMgY2xhc3MgaXMgdGhyZWFkIHNhZmU6ICBZb3UgY2FuIG9wZW4gaW5wdXQgc3RyZWFtcyBmb3IgYXJiaXRyYXJ5CiAqIGVudHJpZXMgaW4gZGlmZmVyZW50IHRocmVhZHMuCiAqCiAqIEBhdXRob3IgSm9jaGVuIEhvZW5pY2tlCiAqIEBhdXRob3IgQXJ0dXIgQmllc2lhZG93c2tpCiAqLwpwdWJsaWMgY2xhc3MgQW5kcm9pZFppcEZpbGUgaW1wbGVtZW50cyBaaXBDb25zdGFudHMgewoKICAgIC8qKgogICAgICogTW9kZSBmbGFnIHRvIG9wZW4gYSB6aXAgZmlsZSBmb3IgcmVhZGluZy4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBpbnQgT1BFTl9SRUFEID0gMHgxOwoKICAgIC8qKgogICAgICogTW9kZSBmbGFnIHRvIGRlbGV0ZSBhIHppcCBmaWxlIGFmdGVyIHJlYWRpbmcuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgaW50IE9QRU5fREVMRVRFID0gMHg0OwoKICAgIC8vIE5hbWUgb2YgdGhpcyB6aXAgZmlsZS4KICAgIHByaXZhdGUgZmluYWwgU3RyaW5nIG5hbWU7CgogICAgLy8gRmlsZSBmcm9tIHdoaWNoIHppcCBlbnRyaWVzIGFyZSByZWFkLgogICAgLy9wcml2YXRlIGZpbmFsIFJhbmRvbUFjY2Vzc0ZpbGUgcmFmOwoKICAgIHByaXZhdGUgZmluYWwgUGFyY2VsRmlsZURlc2NyaXB0b3IgcGZkOwoKICAgIC8vIFRoZSBlbnRyaWVzIG9mIHRoaXMgemlwIGZpbGUgd2hlbiBpbml0aWFsaXplZCBhbmQgbm90IHlldCBjbG9zZWQuCiAgICBwcml2YXRlIEhhc2hNYXA8U3RyaW5nLCBBbmRyb2lkWmlwRW50cnk+IGVudHJpZXM7CgogICAgcHJpdmF0ZSBib29sZWFuIGNsb3NlZCA9IGZhbHNlOwoKICAgIC8qKgogICAgICogT3BlbnMgYSBaaXAgZmlsZSB3aXRoIHRoZSBnaXZlbiBuYW1lIGZvciByZWFkaW5nLgogICAgICoKICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gIGlmIGEgaS9vIGVycm9yIG9jY3VyZWQuCiAgICAgKiBAdGhyb3dzIFppcEV4Y2VwdGlvbiBpZiB0aGUgZmlsZSBkb2Vzbid0IGNvbnRhaW4gYSB2YWxpZCB6aXAKICAgICAqICAgICAgICAgICAgICAgICAgICAgIGFyY2hpdmUuCiAgICAgKi8KICAgIHB1YmxpYyBBbmRyb2lkWmlwRmlsZShATm9uTnVsbCBQYXJjZWxGaWxlRGVzY3JpcHRvciBwZmQsIFN0cmluZyBuYW1lKSB0aHJvd3MgWmlwRXhjZXB0aW9uLCBJT0V4Y2VwdGlvbiB7CiAgICAgICAgdGhpcy5wZmQgPSBwZmQ7CiAgICAgICAgdGhpcy5uYW1lID0gbmFtZTsKICAgIH0KCiAgICAvKioKICAgICAqIE9wZW5zIGEgWmlwIGZpbGUgcmVhZGluZyB0aGUgZ2l2ZW4gRmlsZS4KICAgICAqCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uICBpZiBhIGkvbyBlcnJvciBvY2N1cmVkLgogICAgICogQHRocm93cyBaaXBFeGNlcHRpb24gaWYgdGhlIGZpbGUgZG9lc24ndCBjb250YWluIGEgdmFsaWQgemlwCiAgICAgKiAgICAgICAgICAgICAgICAgICAgICBhcmNoaXZlLgogICAgICovCiAgICBwdWJsaWMgQW5kcm9pZFppcEZpbGUoRmlsZSBmaWxlKSB0aHJvd3MgWmlwRXhjZXB0aW9uLCBJT0V4Y2VwdGlvbiB7CiAgICAgICAgdGhpcy5wZmQgPSBQYXJjZWxGaWxlRGVzY3JpcHRvci5vcGVuKGZpbGUsIFBhcmNlbEZpbGVEZXNjcmlwdG9yLk1PREVfUkVBRF9PTkxZKTsKICAgICAgICB0aGlzLm5hbWUgPSBmaWxlLmdldFBhdGgoKTsKICAgIH0KCiAgICAvKioKICAgICAqIE9wZW5zIGEgWmlwIGZpbGUgcmVhZGluZyB0aGUgZ2l2ZW4gRmlsZSBpbiB0aGUgZ2l2ZW4gbW9kZS4KICAgICAqIDxwPgogICAgICogSWYgdGhlIE9QRU5fREVMRVRFIG1vZGUgaXMgc3BlY2lmaWVkLCB0aGUgemlwIGZpbGUgd2lsbCBiZSBkZWxldGVkIGF0CiAgICAgKiBzb21lIHRpbWUgbW9tZW50IGFmdGVyIGl0IGlzIG9wZW5lZC4gSXQgd2lsbCBiZSBkZWxldGVkIGJlZm9yZSB0aGUgemlwCiAgICAgKiBmaWxlIGlzIGNsb3NlZCBvciB0aGUgVmlydHVhbCBNYWNoaW5lIGV4aXRzLgogICAgICogPHA+CiAgICAgKiBUaGUgY29udGVudHMgb2YgdGhlIHppcCBmaWxlIHdpbGwgYmUgYWNjZXNzaWJsZSB1bnRpbCBpdCBpcyBjbG9zZWQuCiAgICAgKiA8cD4KICAgICAqIFRoZSBPUEVOX0RFTEVURSBtb2RlIGlzIGN1cnJlbnRseSB1bmltcGxlbWVudGVkIGluIHRoaXMgbGlicmFyeQogICAgICoKICAgICAqIEBwYXJhbSBtb2RlIE11c3QgYmUgb25lIG9mIE9QRU5fUkVBRCBvciBPUEVOX1JFQUQgfCBPUEVOX0RFTEVURQogICAgICogQHRocm93cyBJT0V4Y2VwdGlvbiAgaWYgYSBpL28gZXJyb3Igb2NjdXJlZC4KICAgICAqIEB0aHJvd3MgWmlwRXhjZXB0aW9uIGlmIHRoZSBmaWxlIGRvZXNuJ3QgY29udGFpbiBhIHZhbGlkIHppcAogICAgICogICAgICAgICAgICAgICAgICAgICAgYXJjaGl2ZS4KICAgICAqIEBzaW5jZSBKREsxLjMKICAgICAqLwovLyAgICBwdWJsaWMgQW5kcm9pZFppcEZpbGUoRmlsZSBmaWxlLCBpbnQgbW9kZSkgdGhyb3dzIFppcEV4Y2VwdGlvbiwgSU9FeGNlcHRpb24gewovLyAgICAgICAgaWYgKChtb2RlICYgT1BFTl9ERUxFVEUpICE9IDApIHsKLy8gICAgICAgICAgICB0aHJvdyBuZXcgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uCi8vICAgICAgICAgICAgICAgICAgICAoIk9QRU5fREVMRVRFIG1vZGUgbm90IHN1cHBvcnRlZCB5ZXQgaW4gbmV0LnNmLmphenpsaWIuQW5kcm9pZFppcEZpbGUiKTsKLy8gICAgICAgIH0KLy8gICAgICAgIHRoaXMucmFmID0gbmV3IFJhbmRvbUFjY2Vzc0ZpbGUoZmlsZSwgInIiKTsKLy8gICAgICAgIHRoaXMubmFtZSA9IGZpbGUuZ2V0UGF0aCgpOwovLyAgICB9CgogICAgLyoqCiAgICAgKiBSZWFkIGFuIHVuc2lnbmVkIHNob3J0IGluIGxpdHRsZSBlbmRpYW4gYnl0ZSBvcmRlciBmcm9tIHRoZSBnaXZlbgogICAgICogRGF0YUlucHV0IHN0cmVhbSB1c2luZyB0aGUgZ2l2ZW4gYnl0ZSBidWZmZXIuCiAgICAgKgogICAgICogQHBhcmFtIGRpIERhdGFJbnB1dCBzdHJlYW0gdG8gcmVhZCBmcm9tLgogICAgICogQHBhcmFtIGIgIHRoZSBieXRlIGJ1ZmZlciB0byByZWFkIGluIChtdXN0IGJlIGF0IGxlYXN0IDIgYnl0ZXMgbG9uZykuCiAgICAgKiBAcmV0dXJuIFRoZSB2YWx1ZSByZWFkLgogICAgICogQHRocm93cyBJT0V4Y2VwdGlvbiAgaWYgYSBpL28gZXJyb3Igb2NjdXJlZC4KICAgICAqIEB0aHJvd3MgRU9GRXhjZXB0aW9uIGlmIHRoZSBmaWxlIGVuZHMgcHJlbWF0dXJlbHkKICAgICAqLwogICAgcHJpdmF0ZSBmaW5hbCBpbnQgcmVhZExlU2hvcnQoRGF0YUlucHV0IGRpLCBieXRlW10gYikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBkaS5yZWFkRnVsbHkoYiwgMCwgMik7CiAgICAgICAgcmV0dXJuIChiWzBdICYgMHhmZikgfCAoYlsxXSAmIDB4ZmYpIDw8IDg7CiAgICB9CgogICAgcHJpdmF0ZSBmaW5hbCBpbnQgcmVhZExlU2hvcnQoUGFyY2VsRmlsZURlc2NyaXB0b3IgcGZkLCBieXRlW10gYikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBQZmRIZWxwZXIucmVhZEZ1bGx5KHBmZCwgYiwgMCwgMik7Ly9kaS5yZWFkRnVsbHkoYiwgMCwgMik7CiAgICAgICAgcmV0dXJuIChiWzBdICYgMHhmZikgfCAoYlsxXSAmIDB4ZmYpIDw8IDg7CiAgICB9CgogICAgLyoqCiAgICAgKiBSZWFkIGFuIGludCBpbiBsaXR0bGUgZW5kaWFuIGJ5dGUgb3JkZXIgZnJvbSB0aGUgZ2l2ZW4KICAgICAqIERhdGFJbnB1dCBzdHJlYW0gdXNpbmcgdGhlIGdpdmVuIGJ5dGUgYnVmZmVyLgogICAgICoKICAgICAqIEBwYXJhbSBkaSBEYXRhSW5wdXQgc3RyZWFtIHRvIHJlYWQgZnJvbS4KICAgICAqIEBwYXJhbSBiICB0aGUgYnl0ZSBidWZmZXIgdG8gcmVhZCBpbiAobXVzdCBiZSBhdCBsZWFzdCA0IGJ5dGVzIGxvbmcpLgogICAgICogQHJldHVybiBUaGUgdmFsdWUgcmVhZC4KICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gIGlmIGEgaS9vIGVycm9yIG9jY3VyZWQuCiAgICAgKiBAdGhyb3dzIEVPRkV4Y2VwdGlvbiBpZiB0aGUgZmlsZSBlbmRzIHByZW1hdHVyZWx5CiAgICAgKi8KICAgIHByaXZhdGUgZmluYWwgaW50IHJlYWRMZUludChEYXRhSW5wdXQgZGksIGJ5dGVbXSBiKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGRpLnJlYWRGdWxseShiLCAwLCA0KTsKICAgICAgICByZXR1cm4gKChiWzBdICYgMHhmZikgfCAoYlsxXSAmIDB4ZmYpIDw8IDgpCiAgICAgICAgICAgICAgICB8ICgoYlsyXSAmIDB4ZmYpIHwgKGJbM10gJiAweGZmKSA8PCA4KSA8PCAxNjsKICAgIH0KCiAgICBwcml2YXRlIGZpbmFsIGludCByZWFkTGVJbnQoUGFyY2VsRmlsZURlc2NyaXB0b3IgcGZkLCBieXRlW10gYikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBQZmRIZWxwZXIucmVhZEZ1bGx5KHBmZCwgYiwgMCwgNCk7Ly9kaS5yZWFkRnVsbHkoYiwgMCwgNCk7CiAgICAgICAgcmV0dXJuICgoYlswXSAmIDB4ZmYpIHwgKGJbMV0gJiAweGZmKSA8PCA4KQogICAgICAgICAgICAgICAgfCAoKGJbMl0gJiAweGZmKSB8IChiWzNdICYgMHhmZikgPDwgOCkgPDwgMTY7CiAgICB9CgoKICAgIC8qKgogICAgICogUmVhZCBhbiB1bnNpZ25lZCBzaG9ydCBpbiBsaXR0bGUgZW5kaWFuIGJ5dGUgb3JkZXIgZnJvbSB0aGUgZ2l2ZW4KICAgICAqIGJ5dGUgYnVmZmVyIGF0IHRoZSBnaXZlbiBvZmZzZXQuCiAgICAgKgogICAgICogQHBhcmFtIGIgICB0aGUgYnl0ZSBhcnJheSB0byByZWFkIGZyb20uCiAgICAgKiBAcGFyYW0gb2ZmIHRoZSBvZmZzZXQgdG8gcmVhZCBmcm9tLgogICAgICogQHJldHVybiBUaGUgdmFsdWUgcmVhZC4KICAgICAqLwogICAgcHJpdmF0ZSBmaW5hbCBpbnQgcmVhZExlU2hvcnQoYnl0ZVtdIGIsIGludCBvZmYpIHsKICAgICAgICByZXR1cm4gKGJbb2ZmXSAmIDB4ZmYpIHwgKGJbb2ZmICsgMV0gJiAweGZmKSA8PCA4OwogICAgfQoKICAgIC8qKgogICAgICogUmVhZCBhbiBpbnQgaW4gbGl0dGxlIGVuZGlhbiBieXRlIG9yZGVyIGZyb20gdGhlIGdpdmVuCiAgICAgKiBieXRlIGJ1ZmZlciBhdCB0aGUgZ2l2ZW4gb2Zmc2V0LgogICAgICoKICAgICAqIEBwYXJhbSBiICAgdGhlIGJ5dGUgYXJyYXkgdG8gcmVhZCBmcm9tLgogICAgICogQHBhcmFtIG9mZiB0aGUgb2Zmc2V0IHRvIHJlYWQgZnJvbS4KICAgICAqIEByZXR1cm4gVGhlIHZhbHVlIHJlYWQuCiAgICAgKi8KICAgIHByaXZhdGUgZmluYWwgaW50IHJlYWRMZUludChieXRlW10gYiwgaW50IG9mZikgewogICAgICAgIHJldHVybiAoKGJbb2ZmXSAmIDB4ZmYpIHwgKGJbb2ZmICsgMV0gJiAweGZmKSA8PCA4KQogICAgICAgICAgICAgICAgfCAoKGJbb2ZmICsgMl0gJiAweGZmKSB8IChiW29mZiArIDNdICYgMHhmZikgPDwgOCkgPDwgMTY7CiAgICB9CgoKICAgIC8qKgogICAgICogUmVhZCB0aGUgY2VudHJhbCBkaXJlY3Rvcnkgb2YgYSB6aXAgZmlsZSBhbmQgZmlsbCB0aGUgZW50cmllcwogICAgICogYXJyYXkuICBUaGlzIGlzIGNhbGxlZCBleGFjdGx5IG9uY2Ugd2hlbiBmaXJzdCBuZWVkZWQuIEl0IGlzIGNhbGxlZAogICAgICogd2hpbGUgaG9sZGluZyB0aGUgbG9jayBvbiA8Y29kZT5yYWY8L2NvZGU+LgogICAgICoKICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gIGlmIGEgaS9vIGVycm9yIG9jY3VyZWQuCiAgICAgKiBAdGhyb3dzIFppcEV4Y2VwdGlvbiBpZiB0aGUgY2VudHJhbCBkaXJlY3RvcnkgaXMgbWFsZm9ybWVkCiAgICAgKi8KICAgIHByaXZhdGUgdm9pZCByZWFkRW50cmllcygpIHRocm93cyBaaXBFeGNlcHRpb24sIElPRXhjZXB0aW9uIHsKICAgICAgICAvKiBTZWFyY2ggZm9yIHRoZSBFbmQgT2YgQ2VudHJhbCBEaXJlY3RvcnkuICBXaGVuIGEgemlwIGNvbW1lbnQgaXMKICAgICAgICAgKiBwcmVzZW50IHRoZSBkaXJlY3RvcnkgbWF5IHN0YXJ0IGVhcmxpZXIuCiAgICAgICAgICogRklYTUU6IFRoaXMgc2VhcmNoZXMgdGhlIHdob2xlIGZpbGUgaW4gYSB2ZXJ5IHNsb3cgbWFubmVyIGlmIHRoZQogICAgICAgICAqIGZpbGUgaXNuJ3QgYSB6aXAgZmlsZS4KICAgICAgICAgKi8KICAgICAgICAvL2xvbmcgcG9zID0gcmFmLmxlbmd0aCgpIC0gRU5ESERSOwogICAgICAgIGxvbmcgcG9zID0gUGZkSGVscGVyLmxlbmd0aChwZmQpIC0gRU5ESERSOwogICAgICAgIGJ5dGVbXSBlYnMgPSBuZXcgYnl0ZVtDRU5IRFJdOwoKICAgICAgICBkbyB7CiAgICAgICAgICAgIGlmIChwb3MgPCAwKQogICAgICAgICAgICAgICAgdGhyb3cgbmV3IFppcEV4Y2VwdGlvbgogICAgICAgICAgICAgICAgICAgICAgICAoImNlbnRyYWwgZGlyZWN0b3J5IG5vdCBmb3VuZCwgcHJvYmFibHkgbm90IGEgemlwIGZpbGU6ICIgKyBuYW1lKTsKICAgICAgICAgICAgLy9yYWYuc2Vlayhwb3MtLSk7CiAgICAgICAgICAgIHNlZWsocGZkLCBwb3MtLSk7CiAgICAgICAgfQogICAgICAgIC8vd2hpbGUgKHJlYWRMZUludChyYWYsIGVicykgIT0gRU5EU0lHKTsKICAgICAgICB3aGlsZSAocmVhZExlSW50KHBmZCwgZWJzKSAhPSBFTkRTSUcpOwoKICAgICAgICBpZiAoUGZkSGVscGVyLnNraXBCeXRlcyhwZmQsIEVORFRPVCAtIEVORE5SRCkgIT0gRU5EVE9UIC0gRU5ETlJEKQogICAgICAgICAgICB0aHJvdyBuZXcgRU9GRXhjZXB0aW9uKG5hbWUpOwogICAgICAgIC8vaW50IGNvdW50ID0gcmVhZExlU2hvcnQocmFmLCBlYnMpOwogICAgICAgIGludCBjb3VudCA9IHJlYWRMZVNob3J0KHBmZCwgZWJzKTsKICAgICAgICBpZiAoUGZkSGVscGVyLnNraXBCeXRlcyhwZmQsIEVORE9GRiAtIEVORFNJWikgIT0gRU5ET0ZGIC0gRU5EU0laKQogICAgICAgICAgICB0aHJvdyBuZXcgRU9GRXhjZXB0aW9uKG5hbWUpOwogICAgICAgIGludCBjZW50cmFsT2Zmc2V0ID0gcmVhZExlSW50KHBmZCwgZWJzKTsKCiAgICAgICAgZW50cmllcyA9IG5ldyBIYXNoTWFwPD4oY291bnQgKyBjb3VudCAvIDIpOwogICAgICAgIC8vcmFmLnNlZWsoY2VudHJhbE9mZnNldCk7CiAgICAgICAgc2VlayhwZmQsIGNlbnRyYWxPZmZzZXQpOwoKICAgICAgICBieXRlW10gYnVmZmVyID0gbmV3IGJ5dGVbMTZdOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgY291bnQ7IGkrKykgewogICAgICAgICAgICAvL3JhZi5yZWFkRnVsbHkoZWJzKTsKICAgICAgICAgICAgUGZkSGVscGVyLnJlYWRGdWxseShwZmQsIGVicyk7CiAgICAgICAgICAgIGlmIChyZWFkTGVJbnQoZWJzLCAwKSAhPSBDRU5TSUcpCiAgICAgICAgICAgICAgICB0aHJvdyBuZXcgWmlwRXhjZXB0aW9uKCJXcm9uZyBDZW50cmFsIERpcmVjdG9yeSBzaWduYXR1cmU6ICIgKyBuYW1lKTsKCiAgICAgICAgICAgIGludCBtZXRob2QgPSByZWFkTGVTaG9ydChlYnMsIENFTkhPVyk7CiAgICAgICAgICAgIGludCBkb3N0aW1lID0gcmVhZExlSW50KGVicywgQ0VOVElNKTsKICAgICAgICAgICAgaW50IGNyYyA9IHJlYWRMZUludChlYnMsIENFTkNSQyk7CiAgICAgICAgICAgIGludCBjc2l6ZSA9IHJlYWRMZUludChlYnMsIENFTlNJWik7CiAgICAgICAgICAgIGludCBzaXplID0gcmVhZExlSW50KGVicywgQ0VOTEVOKTsKICAgICAgICAgICAgaW50IG5hbWVMZW4gPSByZWFkTGVTaG9ydChlYnMsIENFTk5BTSk7CiAgICAgICAgICAgIGludCBleHRyYUxlbiA9IHJlYWRMZVNob3J0KGVicywgQ0VORVhUKTsKICAgICAgICAgICAgaW50IGNvbW1lbnRMZW4gPSByZWFkTGVTaG9ydChlYnMsIENFTkNPTSk7CgogICAgICAgICAgICBpbnQgb2Zmc2V0ID0gcmVhZExlSW50KGVicywgQ0VOT0ZGKTsKCiAgICAgICAgICAgIGludCBuZWVkQnVmZmVyID0gTWF0aC5tYXgobmFtZUxlbiwgY29tbWVudExlbik7CiAgICAgICAgICAgIGlmIChidWZmZXIubGVuZ3RoIDwgbmVlZEJ1ZmZlcikKICAgICAgICAgICAgICAgIGJ1ZmZlciA9IG5ldyBieXRlW25lZWRCdWZmZXJdOwoKICAgICAgICAgICAgUGZkSGVscGVyLnJlYWRGdWxseShwZmQsIGJ1ZmZlciwgMCwgbmFtZUxlbik7CiAgICAgICAgICAgIFN0cmluZyBuYW1lID0gbmV3IFN0cmluZyhidWZmZXIsIDAsIG5hbWVMZW4pOwoKICAgICAgICAgICAgQW5kcm9pZFppcEVudHJ5IGVudHJ5ID0gbmV3IEFuZHJvaWRaaXBFbnRyeShuYW1lLCBuYW1lTGVuKTsKICAgICAgICAgICAgZW50cnkuc2V0TWV0aG9kKG1ldGhvZCk7CiAgICAgICAgICAgIGVudHJ5LnNldENyYyhjcmMgJiAweGZmZmZmZmZmTCk7CiAgICAgICAgICAgIGVudHJ5LnNldFNpemUoc2l6ZSAmIDB4ZmZmZmZmZmZMKTsKICAgICAgICAgICAgZW50cnkuc2V0Q29tcHJlc3NlZFNpemUoY3NpemUgJiAweGZmZmZmZmZmTCk7CiAgICAgICAgICAgIGVudHJ5LnNldFRpbWUoZG9zdGltZSk7CiAgICAgICAgICAgIGlmIChleHRyYUxlbiA+IDApIHsKICAgICAgICAgICAgICAgIGJ5dGVbXSBleHRyYSA9IG5ldyBieXRlW2V4dHJhTGVuXTsKICAgICAgICAgICAgICAgIFBmZEhlbHBlci5yZWFkRnVsbHkocGZkLCBleHRyYSk7CiAgICAgICAgICAgICAgICBlbnRyeS5zZXRFeHRyYShleHRyYSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGNvbW1lbnRMZW4gPiAwKSB7CiAgICAgICAgICAgICAgICBQZmRIZWxwZXIucmVhZEZ1bGx5KHBmZCwgYnVmZmVyLCAwLCBjb21tZW50TGVuKTsKICAgICAgICAgICAgICAgIGVudHJ5LnNldENvbW1lbnQobmV3IFN0cmluZyhidWZmZXIsIDAsIGNvbW1lbnRMZW4pKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBlbnRyeS5vZmZzZXQgPSBvZmZzZXQ7CiAgICAgICAgICAgIC8vWmlwRW50cnlIZWxwZXIuc2V0T2Zmc2V0KGVudHJ5LG9mZnNldCk7CgogICAgICAgICAgICAvL2VudHJ5LiA9IG9mZnNldDsKICAgICAgICAgICAgZW50cmllcy5wdXQobmFtZSwgZW50cnkpOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIENsb3NlcyB0aGUgQW5kcm9pZFppcEZpbGUuICBUaGlzIGFsc28gY2xvc2VzIGFsbCBpbnB1dCBzdHJlYW1zIGdpdmVuIGJ5CiAgICAgKiB0aGlzIGNsYXNzLiAgQWZ0ZXIgdGhpcyBpcyBjYWxsZWQsIG5vIGZ1cnRoZXIgbWV0aG9kIHNob3VsZCBiZQogICAgICogY2FsbGVkLgogICAgICoKICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gaWYgYSBpL28gZXJyb3Igb2NjdXJlZC4KICAgICAqLwogICAgcHVibGljIHZvaWQgY2xvc2UoKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHN5bmNocm9uaXplZCAocGZkKSB7CiAgICAgICAgICAgIGNsb3NlZCA9IHRydWU7CiAgICAgICAgICAgIGVudHJpZXMgPSBudWxsOwogICAgICAgICAgICBwZmQuY2xvc2UoKTsKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBDYWxscyB0aGUgPGNvZGU+Y2xvc2UoKTwvY29kZT4gbWV0aG9kIHdoZW4gdGhpcyBBbmRyb2lkWmlwRmlsZSBoYXMgbm90IHlldAogICAgICogYmVlbiBleHBsaWNpdGx5IGNsb3NlZC4KICAgICAqLwogICAgcHJvdGVjdGVkIHZvaWQgZmluYWxpemUoKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGlmICghY2xvc2VkICYmIHBmZCAhPSBudWxsKSBjbG9zZSgpOwogICAgfQoKICAgIC8qKgogICAgICogUmV0dXJucyBhbiBlbnVtZXJhdGlvbiBvZiBhbGwgWmlwIGVudHJpZXMgaW4gdGhpcyBaaXAgZmlsZS4KICAgICAqLwogICAgcHVibGljIEVudW1lcmF0aW9uPEFuZHJvaWRaaXBFbnRyeT4gZW50cmllcygpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICByZXR1cm4gbmV3IFppcEVudHJ5RW51bWVyYXRpb24oZ2V0RW50cmllcygpLnZhbHVlcygpLml0ZXJhdG9yKCkpOwogICAgICAgIH0gY2F0Y2ggKElPRXhjZXB0aW9uIGlvZSkgewogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBDaGVja3MgdGhhdCB0aGUgQW5kcm9pZFppcEZpbGUgaXMgc3RpbGwgb3BlbiBhbmQgcmVhZHMgZW50cmllcyB3aGVuIG5lY2Vzc2FyeS4KICAgICAqCiAgICAgKiBAdGhyb3dzIElsbGVnYWxTdGF0ZUV4Y2VwdGlvbiB3aGVuIHRoZSBBbmRyb2lkWmlwRmlsZSBoYXMgYWxyZWFkeSBiZWVuIGNsb3NlZC4KICAgICAqIEB0aHJvd3MgamF2YSwgICAgICAgICAgICAgICAgIElPRWV4Y2VwdGlvbiAgICAgICAgICB3aGVuIHRoZSBlbnRyaWVzIGNvdWxkIG5vdCBiZSByZWFkLgogICAgICovCiAgICBwcml2YXRlIEhhc2hNYXA8U3RyaW5nLCBBbmRyb2lkWmlwRW50cnk+IGdldEVudHJpZXMoKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHN5bmNocm9uaXplZCAocGZkKSB7CiAgICAgICAgICAgIGlmIChjbG9zZWQpCiAgICAgICAgICAgICAgICB0aHJvdyBuZXcgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJBbmRyb2lkWmlwRmlsZSBoYXMgY2xvc2VkOiAiICsgbmFtZSk7CgogICAgICAgICAgICBpZiAoZW50cmllcyA9PSBudWxsKQogICAgICAgICAgICAgICAgcmVhZEVudHJpZXMoKTsKCiAgICAgICAgICAgIHJldHVybiBlbnRyaWVzOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFNlYXJjaGVzIGZvciBhIHppcCBlbnRyeSBpbiB0aGlzIGFyY2hpdmUgd2l0aCB0aGUgZ2l2ZW4gbmFtZS4KICAgICAqCiAgICAgKiBAcGFyYW0gbmFtZSBuYW1lLiBNYXkgY29udGFpbiBkaXJlY3RvcnkgY29tcG9uZW50cyBzZXBhcmF0ZWQgYnkKICAgICAqICAgICAgICAgICAgIHNsYXNoZXMgKCcvJykuCiAgICAgKiBAcmV0dXJuIHRoZSB6aXAgZW50cnksIG9yIG51bGwgaWYgbm8gZW50cnkgd2l0aCB0aGF0IG5hbWUgZXhpc3RzLgogICAgICovCiAgICBwdWJsaWMgQW5kcm9pZFppcEVudHJ5IGdldEVudHJ5KFN0cmluZyBuYW1lKSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgSGFzaE1hcDxTdHJpbmcsIEFuZHJvaWRaaXBFbnRyeT4gZW50cmllcyA9IGdldEVudHJpZXMoKTsKICAgICAgICAgICAgQW5kcm9pZFppcEVudHJ5IGVudHJ5ID0gZW50cmllcy5nZXQobmFtZSk7CiAgICAgICAgICAgIHJldHVybiBlbnRyeSAhPSBudWxsID8gKEFuZHJvaWRaaXBFbnRyeSkgZW50cnkuY2xvbmUoKSA6IG51bGw7CiAgICAgICAgfSBjYXRjaCAoSU9FeGNlcHRpb24gaW9lKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KCgogICAgLy9hY2Nlc3Mgc2hvdWxkIGJlIHByb3RlY3RlZCBieSBzeW5jaHJvbml6ZWQocmFmKQogICAgcHJpdmF0ZSBmaW5hbCBieXRlW10gbG9jQnVmID0gbmV3IGJ5dGVbTE9DSERSXTsKCiAgICAvKioKICAgICAqIENoZWNrcywgaWYgdGhlIGxvY2FsIGhlYWRlciBvZiB0aGUgZW50cnkgYXQgaW5kZXggaSBtYXRjaGVzIHRoZQogICAgICogY2VudHJhbCBkaXJlY3RvcnksIGFuZCByZXR1cm5zIHRoZSBvZmZzZXQgdG8gdGhlIGRhdGEuCiAgICAgKgogICAgICogQHBhcmFtIGVudHJ5IHRvIGNoZWNrLgogICAgICogQHJldHVybiB0aGUgc3RhcnQgb2Zmc2V0IG9mIHRoZSAoY29tcHJlc3NlZCkgZGF0YS4KICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gIGlmIGEgaS9vIGVycm9yIG9jY3VyZWQuCiAgICAgKiBAdGhyb3dzIFppcEV4Y2VwdGlvbiBpZiB0aGUgbG9jYWwgaGVhZGVyIGRvZXNuJ3QgbWF0Y2ggdGhlCiAgICAgKiAgICAgICAgICAgICAgICAgICAgICBjZW50cmFsIGRpcmVjdG9yeSBoZWFkZXIKICAgICAqLwogICAgcHJpdmF0ZSBsb25nIGNoZWNrTG9jYWxIZWFkZXIoQW5kcm9pZFppcEVudHJ5IGVudHJ5KSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHN5bmNocm9uaXplZCAocGZkKSB7CiAgICAgICAgICAgIHNlZWsocGZkLCBlbnRyeS5vZmZzZXQpOwogICAgICAgICAgICBQZmRIZWxwZXIucmVhZEZ1bGx5KHBmZCwgbG9jQnVmKTsKCiAgICAgICAgICAgIGlmIChyZWFkTGVJbnQobG9jQnVmLCAwKSAhPSBMT0NTSUcpCiAgICAgICAgICAgICAgICB0aHJvdyBuZXcgWmlwRXhjZXB0aW9uKCJXcm9uZyBMb2NhbCBoZWFkZXIgc2lnbmF0dXJlOiAiICsgbmFtZSk7CgogICAgICAgICAgICBpZiAoZW50cnkuZ2V0TWV0aG9kKCkgIT0gcmVhZExlU2hvcnQobG9jQnVmLCBMT0NIT1cpKQogICAgICAgICAgICAgICAgdGhyb3cgbmV3IFppcEV4Y2VwdGlvbigiQ29tcHJlc3Npb24gbWV0aG9kIG1pc21hdGNoOiAiICsgbmFtZSk7CgogICAgICAgICAgICBpZiAoZW50cnkuZ2V0TmFtZUxlbigpICE9IHJlYWRMZVNob3J0KGxvY0J1ZiwgTE9DTkFNKSkKICAgICAgICAgICAgICAgIHRocm93IG5ldyBaaXBFeGNlcHRpb24oImZpbGUgbmFtZSBsZW5ndGggbWlzbWF0Y2g6ICIgKyBuYW1lKTsKCiAgICAgICAgICAgIGludCBleHRyYUxlbiA9IGVudHJ5LmdldE5hbWVMZW4oKSArIHJlYWRMZVNob3J0KGxvY0J1ZiwgTE9DRVhUKTsKICAgICAgICAgICAgcmV0dXJuIGVudHJ5Lm9mZnNldCArIExPQ0hEUiArIGV4dHJhTGVuOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIENyZWF0ZXMgYW4gaW5wdXQgc3RyZWFtIHJlYWRpbmcgdGhlIGdpdmVuIHppcCBlbnRyeSBhcwogICAgICogdW5jb21wcmVzc2VkIGRhdGEuICBOb3JtYWxseSB6aXAgZW50cnkgc2hvdWxkIGJlIGFuIGVudHJ5CiAgICAgKiByZXR1cm5lZCBieSBnZXRFbnRyeSgpIG9yIGVudHJpZXMoKS4KICAgICAqCiAgICAgKiBAcGFyYW0gZW50cnkgdGhlIGVudHJ5IHRvIGNyZWF0ZSBhbiBJbnB1dFN0cmVhbSBmb3IuCiAgICAgKiBAcmV0dXJuIHRoZSBpbnB1dCBzdHJlYW0uCiAgICAgKiBAdGhyb3dzIElPRXhjZXB0aW9uICBpZiBhIGkvbyBlcnJvciBvY2N1cmVkLgogICAgICogQHRocm93cyBaaXBFeGNlcHRpb24gaWYgdGhlIFppcCBhcmNoaXZlIGlzIG1hbGZvcm1lZC4KICAgICAqLwogICAgcHVibGljIElucHV0U3RyZWFtIGdldElucHV0U3RyZWFtKEFuZHJvaWRaaXBFbnRyeSBlbnRyeSkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBIYXNoTWFwPFN0cmluZywgQW5kcm9pZFppcEVudHJ5PiBlbnRyaWVzID0gZ2V0RW50cmllcygpOwogICAgICAgIFN0cmluZyBuYW1lID0gZW50cnkuZ2V0TmFtZSgpOwogICAgICAgIEFuZHJvaWRaaXBFbnRyeSB6aXBFbnRyeSA9IGVudHJpZXMuZ2V0KG5hbWUpOwogICAgICAgIGlmICh6aXBFbnRyeSA9PSBudWxsKQogICAgICAgICAgICB0aHJvdyBuZXcgTm9TdWNoRWxlbWVudEV4Y2VwdGlvbihuYW1lKTsKCiAgICAgICAgbG9uZyBzdGFydCA9IGNoZWNrTG9jYWxIZWFkZXIoemlwRW50cnkpOwogICAgICAgIGludCBtZXRob2QgPSB6aXBFbnRyeS5nZXRNZXRob2QoKTsKICAgICAgICBJbnB1dFN0cmVhbSBpcyA9IG5ldyBCdWZmZXJlZElucHV0U3RyZWFtKG5ldyBQYXJ0aWFsSW5wdXRTdHJlYW0KICAgICAgICAgICAgICAgIChwZmQsIHN0YXJ0LCB6aXBFbnRyeS5nZXRDb21wcmVzc2VkU2l6ZSgpKSk7CiAgICAgICAgc3dpdGNoIChtZXRob2QpIHsKICAgICAgICAgICAgY2FzZSBaaXBPdXRwdXRTdHJlYW0uU1RPUkVEOgogICAgICAgICAgICAgICAgcmV0dXJuIGlzOwogICAgICAgICAgICBjYXNlIFppcE91dHB1dFN0cmVhbS5ERUZMQVRFRDoKICAgICAgICAgICAgICAgIHJldHVybiBuZXcgSW5mbGF0ZXJJbnB1dFN0cmVhbShpcywgbmV3IEluZmxhdGVyKHRydWUpKTsKICAgICAgICAgICAgZGVmYXVsdDoKICAgICAgICAgICAgICAgIHRocm93IG5ldyBaaXBFeGNlcHRpb24oIlVua25vd24gY29tcHJlc3Npb24gbWV0aG9kICIgKyBtZXRob2QpOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFJldHVybnMgdGhlIChwYXRoKSBuYW1lIG9mIHRoaXMgemlwIGZpbGUuCiAgICAgKi8KICAgIHB1YmxpYyBTdHJpbmcgZ2V0TmFtZSgpIHsKICAgICAgICByZXR1cm4gbmFtZTsKICAgIH0KCiAgICAvKioKICAgICAqIFJldHVybnMgdGhlIG51bWJlciBvZiBlbnRyaWVzIGluIHRoaXMgemlwIGZpbGUuCiAgICAgKi8KICAgIHB1YmxpYyBpbnQgc2l6ZSgpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICByZXR1cm4gZ2V0RW50cmllcygpLnNpemUoKTsKICAgICAgICB9IGNhdGNoIChJT0V4Y2VwdGlvbiBpb2UpIHsKICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIGNsYXNzIFppcEVudHJ5RW51bWVyYXRpb24gaW1wbGVtZW50cyBFbnVtZXJhdGlvbjxBbmRyb2lkWmlwRW50cnk+IHsKICAgICAgICBwcml2YXRlIGZpbmFsIEl0ZXJhdG9yPEFuZHJvaWRaaXBFbnRyeT4gZWxlbWVudHM7CgogICAgICAgIHB1YmxpYyBaaXBFbnRyeUVudW1lcmF0aW9uKEl0ZXJhdG9yPEFuZHJvaWRaaXBFbnRyeT4gZWxlbWVudHMpIHsKICAgICAgICAgICAgdGhpcy5lbGVtZW50cyA9IGVsZW1lbnRzOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIGJvb2xlYW4gaGFzTW9yZUVsZW1lbnRzKCkgewogICAgICAgICAgICByZXR1cm4gZWxlbWVudHMuaGFzTmV4dCgpOwogICAgICAgIH0KCiAgICAgICAgcHVibGljIEFuZHJvaWRaaXBFbnRyeSBuZXh0RWxlbWVudCgpIHsKICAgICAgICAgICAgLyogV2UgcmV0dXJuIGEgY2xvbmUsIGp1c3QgdG8gYmUgc2FmZSB0aGF0IHRoZSB1c2VyIGRvZXNuJ3QKICAgICAgICAgICAgICogY2hhbmdlIHRoZSBlbnRyeS4KICAgICAgICAgICAgICovCiAgICAgICAgICAgIHJldHVybiAoQW5kcm9pZFppcEVudHJ5KSAoZWxlbWVudHMubmV4dCgpKS5jbG9uZSgpOwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBjbGFzcyBQYXJ0aWFsSW5wdXRTdHJlYW0gZXh0ZW5kcyBJbnB1dFN0cmVhbSB7CiAgICAgICAgcHJpdmF0ZSBmaW5hbCBQYXJjZWxGaWxlRGVzY3JpcHRvciBwZmQ7CiAgICAgICAgbG9uZyBmaWxlcG9zLCBlbmQ7CgogICAgICAgIHB1YmxpYyBQYXJ0aWFsSW5wdXRTdHJlYW0oUGFyY2VsRmlsZURlc2NyaXB0b3IgcGZkLCBsb25nIHN0YXJ0LCBsb25nIGxlbikgewogICAgICAgICAgICB0aGlzLnBmZCA9IHBmZDsKICAgICAgICAgICAgZmlsZXBvcyA9IHN0YXJ0OwogICAgICAgICAgICBlbmQgPSBzdGFydCArIGxlbjsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyBpbnQgYXZhaWxhYmxlKCkgewogICAgICAgICAgICBsb25nIGFtb3VudCA9IGVuZCAtIGZpbGVwb3M7CiAgICAgICAgICAgIGlmIChhbW91bnQgPiBJbnRlZ2VyLk1BWF9WQUxVRSkKICAgICAgICAgICAgICAgIHJldHVybiBJbnRlZ2VyLk1BWF9WQUxVRTsKICAgICAgICAgICAgcmV0dXJuIChpbnQpIGFtb3VudDsKICAgICAgICB9CgogICAgICAgIHB1YmxpYyBpbnQgcmVhZCgpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgICAgIGlmIChmaWxlcG9zID09IGVuZCkKICAgICAgICAgICAgICAgIHJldHVybiAtMTsKICAgICAgICAgICAgc3luY2hyb25pemVkIChwZmQpIHsKICAgICAgICAgICAgICAgIHNlZWsocGZkLCBmaWxlcG9zKyspOwogICAgICAgICAgICAgICAgcmV0dXJuIFBmZEhlbHBlci5yZWFkKHBmZCk7CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHB1YmxpYyBpbnQgcmVhZChieXRlW10gYiwgaW50IG9mZiwgaW50IGxlbikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICAgICAgaWYgKGxlbiA+IGVuZCAtIGZpbGVwb3MpIHsKICAgICAgICAgICAgICAgIGxlbiA9IChpbnQpIChlbmQgLSBmaWxlcG9zKTsKICAgICAgICAgICAgICAgIGlmIChsZW4gPT0gMCkKICAgICAgICAgICAgICAgICAgICByZXR1cm4gLTE7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgc3luY2hyb25pemVkIChwZmQpIHsKICAgICAgICAgICAgICAgIHNlZWsocGZkLCBmaWxlcG9zKTsKICAgICAgICAgICAgICAgIGludCBjb3VudCA9IFBmZEhlbHBlci5yZWFkKHBmZCwgYiwgb2ZmLCBsZW4pOwogICAgICAgICAgICAgICAgaWYgKGNvdW50ID4gMCkKICAgICAgICAgICAgICAgICAgICBmaWxlcG9zICs9IGxlbjsKICAgICAgICAgICAgICAgIHJldHVybiBjb3VudDsKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcHVibGljIGxvbmcgc2tpcChsb25nIGFtb3VudCkgewogICAgICAgICAgICBpZiAoYW1vdW50IDwgMCkKICAgICAgICAgICAgICAgIHRocm93IG5ldyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oKTsKICAgICAgICAgICAgaWYgKGFtb3VudCA+IGVuZCAtIGZpbGVwb3MpCiAgICAgICAgICAgICAgICBhbW91bnQgPSBlbmQgLSBmaWxlcG9zOwogICAgICAgICAgICBmaWxlcG9zICs9IGFtb3VudDsKICAgICAgICAgICAgcmV0dXJuIGFtb3VudDsKICAgICAgICB9CiAgICB9Cn0K
+
+
+package me.ag2s.epublib.util.zip;
+
+import static me.ag2s.base.PfdHelper.seek;
+
+import android.os.ParcelFileDescriptor;
+
+import androidx.annotation.NonNull;
+
+import java.io.BufferedInputStream;
+import java.io.DataInput;
+import java.io.EOFException;
+import java.io.File;
+import java.io.IOException;
+import java.io.InputStream;
+import java.util.Enumeration;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.NoSuchElementException;
+import java.util.zip.Inflater;
+import java.util.zip.InflaterInputStream;
+import java.util.zip.ZipOutputStream;
+
+import me.ag2s.base.PfdHelper;
+
+/**
+ * This class represents a Zip archive.  You can ask for the contained
+ * entries, or get an input stream for a file entry.  The entry is
+ * automatically decompressed.
+ * <p>
+ * This class is thread safe:  You can open input streams for arbitrary
+ * entries in different threads.
+ *
+ * @author Jochen Hoenicke
+ * @author Artur Biesiadowski
+ */
+public class AndroidZipFile implements ZipConstants {
+
+    /**
+     * Mode flag to open a zip file for reading.
+     */
+    public static final int OPEN_READ = 0x1;
+
+    /**
+     * Mode flag to delete a zip file after reading.
+     */
+    public static final int OPEN_DELETE = 0x4;
+
+    // Name of this zip file.
+    private final String name;
+
+    // File from which zip entries are read.
+    //private final RandomAccessFile raf;
+
+    private final ParcelFileDescriptor pfd;
+
+    // The entries of this zip file when initialized and not yet closed.
+    private HashMap<String, AndroidZipEntry> entries;
+
+    private boolean closed = false;
+
+    /**
+     * Opens a Zip file with the given name for reading.
+     *
+     * @throws IOException  if a i/o error occured.
+     * @throws ZipException if the file doesn't contain a valid zip
+     *                      archive.
+     */
+    public AndroidZipFile(@NonNull ParcelFileDescriptor pfd, String name) throws ZipException, IOException {
+        this.pfd = pfd;
+        this.name = name;
+    }
+
+    /**
+     * Opens a Zip file reading the given File.
+     *
+     * @throws IOException  if a i/o error occured.
+     * @throws ZipException if the file doesn't contain a valid zip
+     *                      archive.
+     */
+    public AndroidZipFile(File file) throws ZipException, IOException {
+        this.pfd = ParcelFileDescriptor.open(file, ParcelFileDescriptor.MODE_READ_ONLY);
+        this.name = file.getPath();
+    }
+
+    /**
+     * Opens a Zip file reading the given File in the given mode.
+     * <p>
+     * If the OPEN_DELETE mode is specified, the zip file will be deleted at
+     * some time moment after it is opened. It will be deleted before the zip
+     * file is closed or the Virtual Machine exits.
+     * <p>
+     * The contents of the zip file will be accessible until it is closed.
+     * <p>
+     * The OPEN_DELETE mode is currently unimplemented in this library
+     *
+     * @param mode Must be one of OPEN_READ or OPEN_READ | OPEN_DELETE
+     * @throws IOException  if a i/o error occured.
+     * @throws ZipException if the file doesn't contain a valid zip
+     *                      archive.
+     * @since JDK1.3
+     */
+//    public AndroidZipFile(File file, int mode) throws ZipException, IOException {
+//        if ((mode & OPEN_DELETE) != 0) {
+//            throw new IllegalArgumentException
+//                    ("OPEN_DELETE mode not supported yet in net.sf.jazzlib.AndroidZipFile");
+//        }
+//        this.raf = new RandomAccessFile(file, "r");
+//        this.name = file.getPath();
+//    }
+
+    /**
+     * Read an unsigned short in little endian byte order from the given
+     * DataInput stream using the given byte buffer.
+     *
+     * @param di DataInput stream to read from.
+     * @param b  the byte buffer to read in (must be at least 2 bytes long).
+     * @return The value read.
+     * @throws IOException  if a i/o error occured.
+     * @throws EOFException if the file ends prematurely
+     */
+    private final int readLeShort(DataInput di, byte[] b) throws IOException {
+        di.readFully(b, 0, 2);
+        return (b[0] & 0xff) | (b[1] & 0xff) << 8;
+    }
+
+    private final int readLeShort(ParcelFileDescriptor pfd, byte[] b) throws IOException {
+        PfdHelper.readFully(pfd, b, 0, 2);//di.readFully(b, 0, 2);
+        return (b[0] & 0xff) | (b[1] & 0xff) << 8;
+    }
+
+    /**
+     * Read an int in little endian byte order from the given
+     * DataInput stream using the given byte buffer.
+     *
+     * @param di DataInput stream to read from.
+     * @param b  the byte buffer to read in (must be at least 4 bytes long).
+     * @return The value read.
+     * @throws IOException  if a i/o error occured.
+     * @throws EOFException if the file ends prematurely
+     */
+    private final int readLeInt(DataInput di, byte[] b) throws IOException {
+        di.readFully(b, 0, 4);
+        return ((b[0] & 0xff) | (b[1] & 0xff) << 8)
+                | ((b[2] & 0xff) | (b[3] & 0xff) << 8) << 16;
+    }
+
+    private final int readLeInt(ParcelFileDescriptor pfd, byte[] b) throws IOException {
+        PfdHelper.readFully(pfd, b, 0, 4);//di.readFully(b, 0, 4);
+        return ((b[0] & 0xff) | (b[1] & 0xff) << 8)
+                | ((b[2] & 0xff) | (b[3] & 0xff) << 8) << 16;
+    }
+
+
+    /**
+     * Read an unsigned short in little endian byte order from the given
+     * byte buffer at the given offset.
+     *
+     * @param b   the byte array to read from.
+     * @param off the offset to read from.
+     * @return The value read.
+     */
+    private final int readLeShort(byte[] b, int off) {
+        return (b[off] & 0xff) | (b[off + 1] & 0xff) << 8;
+    }
+
+    /**
+     * Read an int in little endian byte order from the given
+     * byte buffer at the given offset.
+     *
+     * @param b   the byte array to read from.
+     * @param off the offset to read from.
+     * @return The value read.
+     */
+    private final int readLeInt(byte[] b, int off) {
+        return ((b[off] & 0xff) | (b[off + 1] & 0xff) << 8)
+                | ((b[off + 2] & 0xff) | (b[off + 3] & 0xff) << 8) << 16;
+    }
+
+
+    /**
+     * Read the central directory of a zip file and fill the entries
+     * array.  This is called exactly once when first needed. It is called
+     * while holding the lock on <code>raf</code>.
+     *
+     * @throws IOException  if a i/o error occured.
+     * @throws ZipException if the central directory is malformed
+     */
+    private void readEntries() throws ZipException, IOException {
+        /* Search for the End Of Central Directory.  When a zip comment is
+         * present the directory may start earlier.
+         * FIXME: This searches the whole file in a very slow manner if the
+         * file isn't a zip file.
+         */
+        //long pos = raf.length() - ENDHDR;
+        long pos = PfdHelper.length(pfd) - ENDHDR;
+        byte[] ebs = new byte[CENHDR];
+
+        do {
+            if (pos < 0)
+                throw new ZipException
+                        ("central directory not found, probably not a zip file: " + name);
+            //raf.seek(pos--);
+            seek(pfd, pos--);
+        }
+        //while (readLeInt(raf, ebs) != ENDSIG);
+        while (readLeInt(pfd, ebs) != ENDSIG);
+
+        if (PfdHelper.skipBytes(pfd, ENDTOT - ENDNRD) != ENDTOT - ENDNRD)
+            throw new EOFException(name);
+        //int count = readLeShort(raf, ebs);
+        int count = readLeShort(pfd, ebs);
+        if (PfdHelper.skipBytes(pfd, ENDOFF - ENDSIZ) != ENDOFF - ENDSIZ)
+            throw new EOFException(name);
+        int centralOffset = readLeInt(pfd, ebs);
+
+        entries = new HashMap<>(count + count / 2);
+        //raf.seek(centralOffset);
+        seek(pfd, centralOffset);
+
+        byte[] buffer = new byte[16];
+        for (int i = 0; i < count; i++) {
+            //raf.readFully(ebs);
+            PfdHelper.readFully(pfd, ebs);
+            if (readLeInt(ebs, 0) != CENSIG)
+                throw new ZipException("Wrong Central Directory signature: " + name);
+
+            int method = readLeShort(ebs, CENHOW);
+            int dostime = readLeInt(ebs, CENTIM);
+            int crc = readLeInt(ebs, CENCRC);
+            int csize = readLeInt(ebs, CENSIZ);
+            int size = readLeInt(ebs, CENLEN);
+            int nameLen = readLeShort(ebs, CENNAM);
+            int extraLen = readLeShort(ebs, CENEXT);
+            int commentLen = readLeShort(ebs, CENCOM);
+
+            int offset = readLeInt(ebs, CENOFF);
+
+            int needBuffer = Math.max(nameLen, commentLen);
+            if (buffer.length < needBuffer)
+                buffer = new byte[needBuffer];
+
+            PfdHelper.readFully(pfd, buffer, 0, nameLen);
+            String name = new String(buffer, 0, nameLen);
+
+            AndroidZipEntry entry = new AndroidZipEntry(name, nameLen);
+            entry.setMethod(method);
+            entry.setCrc(crc & 0xffffffffL);
+            entry.setSize(size & 0xffffffffL);
+            entry.setCompressedSize(csize & 0xffffffffL);
+            entry.setTime(dostime);
+            if (extraLen > 0) {
+                byte[] extra = new byte[extraLen];
+                PfdHelper.readFully(pfd, extra);
+                entry.setExtra(extra);
+            }
+            if (commentLen > 0) {
+                PfdHelper.readFully(pfd, buffer, 0, commentLen);
+                entry.setComment(new String(buffer, 0, commentLen));
+            }
+            entry.offset = offset;
+            //ZipEntryHelper.setOffset(entry,offset);
+
+            //entry. = offset;
+            entries.put(name, entry);
+        }
+    }
+
+    /**
+     * Closes the AndroidZipFile.  This also closes all input streams given by
+     * this class.  After this is called, no further method should be
+     * called.
+     *
+     * @throws IOException if a i/o error occured.
+     */
+    public void close() throws IOException {
+        synchronized (pfd) {
+            closed = true;
+            entries = null;
+            pfd.close();
+        }
+    }
+
+    /**
+     * Calls the <code>close()</code> method when this AndroidZipFile has not yet
+     * been explicitly closed.
+     */
+    protected void finalize() throws IOException {
+        if (!closed && pfd != null) close();
+    }
+
+    /**
+     * Returns an enumeration of all Zip entries in this Zip file.
+     */
+    public Enumeration<AndroidZipEntry> entries() {
+        try {
+            return new ZipEntryEnumeration(getEntries().values().iterator());
+        } catch (IOException ioe) {
+            return null;
+        }
+    }
+
+    /**
+     * Checks that the AndroidZipFile is still open and reads entries when necessary.
+     *
+     * @throws IllegalStateException when the AndroidZipFile has already been closed.
+     * @throws java,                 IOEexception          when the entries could not be read.
+     */
+    private HashMap<String, AndroidZipEntry> getEntries() throws IOException {
+        synchronized (pfd) {
+            if (closed)
+                throw new IllegalStateException("AndroidZipFile has closed: " + name);
+
+            if (entries == null)
+                readEntries();
+
+            return entries;
+        }
+    }
+
+    /**
+     * Searches for a zip entry in this archive with the given name.
+     *
+     * @param name name. May contain directory components separated by
+     *             slashes ('/').
+     * @return the zip entry, or null if no entry with that name exists.
+     */
+    public AndroidZipEntry getEntry(String name) {
+        try {
+            HashMap<String, AndroidZipEntry> entries = getEntries();
+            AndroidZipEntry entry = entries.get(name);
+            return entry != null ? (AndroidZipEntry) entry.clone() : null;
+        } catch (IOException ioe) {
+            return null;
+        }
+    }
+
+
+    //access should be protected by synchronized(raf)
+    private final byte[] locBuf = new byte[LOCHDR];
+
+    /**
+     * Checks, if the local header of the entry at index i matches the
+     * central directory, and returns the offset to the data.
+     *
+     * @param entry to check.
+     * @return the start offset of the (compressed) data.
+     * @throws IOException  if a i/o error occured.
+     * @throws ZipException if the local header doesn't match the
+     *                      central directory header
+     */
+    private long checkLocalHeader(AndroidZipEntry entry) throws IOException {
+        synchronized (pfd) {
+            seek(pfd, entry.offset);
+            PfdHelper.readFully(pfd, locBuf);
+
+            if (readLeInt(locBuf, 0) != LOCSIG)
+                throw new ZipException("Wrong Local header signature: " + name);
+
+            if (entry.getMethod() != readLeShort(locBuf, LOCHOW))
+                throw new ZipException("Compression method mismatch: " + name);
+
+            if (entry.getNameLen() != readLeShort(locBuf, LOCNAM))
+                throw new ZipException("file name length mismatch: " + name);
+
+            int extraLen = entry.getNameLen() + readLeShort(locBuf, LOCEXT);
+            return entry.offset + LOCHDR + extraLen;
+        }
+    }
+
+    /**
+     * Creates an input stream reading the given zip entry as
+     * uncompressed data.  Normally zip entry should be an entry
+     * returned by getEntry() or entries().
+     *
+     * @param entry the entry to create an InputStream for.
+     * @return the input stream.
+     * @throws IOException  if a i/o error occured.
+     * @throws ZipException if the Zip archive is malformed.
+     */
+    public InputStream getInputStream(AndroidZipEntry entry) throws IOException {
+        HashMap<String, AndroidZipEntry> entries = getEntries();
+        String name = entry.getName();
+        AndroidZipEntry zipEntry = entries.get(name);
+        if (zipEntry == null)
+            throw new NoSuchElementException(name);
+
+        long start = checkLocalHeader(zipEntry);
+        int method = zipEntry.getMethod();
+        InputStream is = new BufferedInputStream(new PartialInputStream
+                (pfd, start, zipEntry.getCompressedSize()));
+        switch (method) {
+            case ZipOutputStream.STORED:
+                return is;
+            case ZipOutputStream.DEFLATED:
+                return new InflaterInputStream(is, new Inflater(true));
+            default:
+                throw new ZipException("Unknown compression method " + method);
+        }
+    }
+
+    /**
+     * Returns the (path) name of this zip file.
+     */
+    public String getName() {
+        return name;
+    }
+
+    /**
+     * Returns the number of entries in this zip file.
+     */
+    public int size() {
+        try {
+            return getEntries().size();
+        } catch (IOException ioe) {
+            return 0;
+        }
+    }
+
+    private static class ZipEntryEnumeration implements Enumeration<AndroidZipEntry> {
+        private final Iterator<AndroidZipEntry> elements;
+
+        public ZipEntryEnumeration(Iterator<AndroidZipEntry> elements) {
+            this.elements = elements;
+        }
+
+        public boolean hasMoreElements() {
+            return elements.hasNext();
+        }
+
+        public AndroidZipEntry nextElement() {
+            /* We return a clone, just to be safe that the user doesn't
+             * change the entry.
+             */
+            return (AndroidZipEntry) (elements.next()).clone();
+        }
+    }
+
+    private static class PartialInputStream extends InputStream {
+        private final ParcelFileDescriptor pfd;
+        long filepos, end;
+
+        public PartialInputStream(ParcelFileDescriptor pfd, long start, long len) {
+            this.pfd = pfd;
+            filepos = start;
+            end = start + len;
+        }
+
+        public int available() {
+            long amount = end - filepos;
+            if (amount > Integer.MAX_VALUE)
+                return Integer.MAX_VALUE;
+            return (int) amount;
+        }
+
+        public int read() throws IOException {
+            if (filepos == end)
+                return -1;
+            synchronized (pfd) {
+                seek(pfd, filepos++);
+                return PfdHelper.read(pfd);
+            }
+        }
+
+        public int read(byte[] b, int off, int len) throws IOException {
+            if (len > end - filepos) {
+                len = (int) (end - filepos);
+                if (len == 0)
+                    return -1;
+            }
+            synchronized (pfd) {
+                seek(pfd, filepos);
+                int count = PfdHelper.read(pfd, b, off, len);
+                if (count > 0)
+                    filepos += len;
+                return count;
+            }
+        }
+
+        public long skip(long amount) {
+            if (amount < 0)
+                throw new IllegalArgumentException();
+            if (amount > end - filepos)
+                amount = end - filepos;
+            filepos += amount;
+            return amount;
+        }
+    }
+}

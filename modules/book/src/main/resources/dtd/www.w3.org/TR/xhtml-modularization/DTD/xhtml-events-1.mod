@@ -1,1 +1,97 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBJbnRyaW5zaWMgRXZlbnRzIE1vZHVsZSAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1ldmVudHMtMS5tb2QKCiAgICAgICAgIFRoaXMgaXMgWEhUTUwsIGEgcmVmb3JtdWxhdGlvbiBvZiBIVE1MIGFzIGEgbW9kdWxhciBYTUwgYXBwbGljYXRpb24uCiAgICAgICAgIENvcHlyaWdodCAxOTk4LTIwMDUgVzNDIChNSVQsIEVSQ0lNLCBLZWlvKSwgQWxsIFJpZ2h0cyBSZXNlcnZlZC4KICAgICAgICAgUmV2aXNpb246ICRJZDogeGh0bWwtZXZlbnRzLTEubW9kLHYgMS4xIDIwMTAvMDcvMjkgMTM6NDI6NDcgYmVydGFpbHMgRXhwICQgU01JCgogICAgICAgICBUaGlzIERURCBtb2R1bGUgaXMgaWRlbnRpZmllZCBieSB0aGUgUFVCTElDIGFuZCBTWVNURU0gaWRlbnRpZmllcnM6CgogICAgICAgICAgIFBVQkxJQyAiLS8vVzNDLy9FTlRJVElFUyBYSFRNTCBJbnRyaW5zaWMgRXZlbnRzIDEuMC8vRU4iCiAgICAgICAgICAgU1lTVEVNICJodHRwOi8vd3d3LnczLm9yZy9NYXJrVXAvRFREL3hodG1sLWV2ZW50cy0xLm1vZCIKCiAgICAgICAgIFJldmlzaW9uczoKICAgICAgICAgKG5vbmUpCiAgICAgICAgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gSW50cmluc2ljIEV2ZW50IEF0dHJpYnV0ZXMKCiAgICAgICAgIFRoZXNlIGFyZSB0aGUgZXZlbnQgYXR0cmlidXRlcyBkZWZpbmVkIGluIEhUTUwgNCwKICAgICAgICAgU2VjdGlvbiAxOC4yLjMgIkludHJpbnNpYyBFdmVudHMiLiBUaGlzIG1vZHVsZSBtdXN0IGJlCiAgICAgICAgIGluc3RhbnRpYXRlZCBwcmlvciB0byB0aGUgQXR0cmlidXRlcyBNb2R1bGUgYnV0IGFmdGVyCiAgICAgICAgIHRoZSBEYXRhdHlwZSBNb2R1bGUgaW4gdGhlIE1vZHVsYXIgRnJhbWV3b3JrIG1vZHVsZS4KCiAgICAgICAgIk5vdGU6IEF1dGhvcnMgb2YgSFRNTCBkb2N1bWVudHMgYXJlIGFkdmlzZWQgdGhhdCBjaGFuZ2VzCiAgICAgICAgIGFyZSBsaWtlbHkgdG8gb2NjdXIgaW4gdGhlIHJlYWxtIG9mIGludHJpbnNpYyBldmVudHMKICAgICAgICAgKGUuZy4sIGhvdyBzY3JpcHRzIGFyZSBib3VuZCB0byBldmVudHMpLiBSZXNlYXJjaCBpbgogICAgICAgICB0aGlzIHJlYWxtIGlzIGNhcnJpZWQgb24gYnkgbWVtYmVycyBvZiB0aGUgVzNDIERvY3VtZW50CiAgICAgICAgIE9iamVjdCBNb2RlbCBXb3JraW5nIEdyb3VwIChzZWUgdGhlIFczQyBXZWIgc2l0ZSBhdAogICAgICAgICBodHRwOi8vd3d3LnczLm9yZy8gZm9yIG1vcmUgaW5mb3JtYXRpb24pLiIKICAgIC0tPgogICAgPCEtLSBOT1RFOiBCZWNhdXNlIHRoZSBBVFRMSVNUIGRlY2xhcmF0aW9ucyBpbiB0aGlzIG1vZHVsZSBvY2N1cgogICAgICAgICBiZWZvcmUgdGhlaXIgcmVzcGVjdGl2ZSBFTEVNRU5UIGRlY2xhcmF0aW9ucyBpbiBvdGhlcgogICAgICAgICBtb2R1bGVzLCB0aGVyZSBtYXkgYmUgYSBkZXBlbmRlbmN5IG9uIHRoaXMgbW9kdWxlIHRoYXQKICAgICAgICAgc2hvdWxkIGJlIGNvbnNpZGVyZWQgaWYgYW55IG9mIHRoZSBwYXJhbWV0ZXIgZW50aXRpZXMgdXNlZAogICAgICAgICBmb3IgZWxlbWVudCB0eXBlIG5hbWVzIChlZy4sICVhLnFuYW1lOykgYXJlIHJlZGVjbGFyZWQuCiAgICAtLT4KCiAgICA8IUVOVElUWSAlIEV2ZW50cy5hdHRyaWIib25jbGljayAgICAgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRAogICAgICBvbmRibGNsaWNrICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVECiAgICAgIG9ubW91c2Vkb3duICAlU2NyaXB0LmRhdGF0eXBlOyAgICAgICAgI0lNUExJRUQKICAgICAgb25tb3VzZXVwICAgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRAogICAgICBvbm1vdXNlb3ZlciAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVECiAgICAgIG9ubW91c2Vtb3ZlICAlU2NyaXB0LmRhdGF0eXBlOyAgICAgICAgI0lNUExJRUQKICAgICAgb25tb3VzZW91dCAgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRAogICAgICBvbmtleXByZXNzICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVECiAgICAgIG9ua2V5ZG93biAgICAlU2NyaXB0LmRhdGF0eXBlOyAgICAgICAgI0lNUExJRUQKICAgICAgb25rZXl1cCAgICAgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRCI+CgogICAgPCFbJVhIVE1MLmdsb2JhbC5hdHRycy5wcmVmaXhlZDtbPCFFTlRJVFkgJSBYSFRNTC5nbG9iYWwuZXZlbnRzLmF0dHJpYiIlWEhUTUwucHJlZml4OzpvbmNsaWNrICAgICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVECiAgICAgICVYSFRNTC5wcmVmaXg7Om9uZGJsY2xpY2sgICAlU2NyaXB0LmRhdGF0eXBlOyAgICAgICAgI0lNUExJRUQKICAgICAgJVhIVE1MLnByZWZpeDs6b25tb3VzZWRvd24gICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRAogICAgICAlWEhUTUwucHJlZml4Ozpvbm1vdXNldXAgICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVECiAgICAgICVYSFRNTC5wcmVmaXg7Om9ubW91c2VvdmVyICAlU2NyaXB0LmRhdGF0eXBlOyAgICAgICAgI0lNUExJRUQKICAgICAgJVhIVE1MLnByZWZpeDs6b25tb3VzZW1vdmUgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRAogICAgICAlWEhUTUwucHJlZml4Ozpvbm1vdXNlb3V0ICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVECiAgICAgICVYSFRNTC5wcmVmaXg7Om9ua2V5cHJlc3MgICAlU2NyaXB0LmRhdGF0eXBlOyAgICAgICAgI0lNUExJRUQKICAgICAgJVhIVE1MLnByZWZpeDs6b25rZXlkb3duICAgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRAogICAgICAlWEhUTUwucHJlZml4OzpvbmtleXVwICAgICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEIj5dXT4KCiAgICA8IS0tIGFkZGl0aW9uYWwgYXR0cmlidXRlcyBvbiBhbmNob3IgZWxlbWVudAogICAgLS0+CiAgICA8IUFUVExJU1QgJWEucW5hbWU7b25mb2N1cyAgICAgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAgI0lNUExJRURvbmJsdXIgICAgICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICAjSU1QTElFRD4KCiAgICA8IS0tIGFkZGl0aW9uYWwgYXR0cmlidXRlcyBvbiBmb3JtIGVsZW1lbnQKICAgIC0tPgogICAgPCFBVFRMSVNUICVmb3JtLnFuYW1lO29uc3VibWl0ICAgICAlU2NyaXB0LmRhdGF0eXBlOyAgICAgICAgI0lNUExJRURvbnJlc2V0ICAgICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEPgoKICAgIDwhLS0gYWRkaXRpb25hbCBhdHRyaWJ1dGVzIG9uIGxhYmVsIGVsZW1lbnQKICAgIC0tPgogICAgPCFBVFRMSVNUICVsYWJlbC5xbmFtZTtvbmZvY3VzICAgICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEb25ibHVyICAgICAgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRD4KCiAgICA8IS0tIGFkZGl0aW9uYWwgYXR0cmlidXRlcyBvbiBpbnB1dCBlbGVtZW50CiAgICAtLT4KICAgIDwhQVRUTElTVCAlaW5wdXQucW5hbWU7b25mb2N1cyAgICAgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRG9uYmx1ciAgICAgICAlU2NyaXB0LmRhdGF0eXBlOyAgICAgICAgI0lNUExJRURvbnNlbGVjdCAgICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEb25jaGFuZ2UgICAgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRD4KCiAgICA8IS0tIGFkZGl0aW9uYWwgYXR0cmlidXRlcyBvbiBzZWxlY3QgZWxlbWVudAogICAgLS0+CiAgICA8IUFUVExJU1QgJXNlbGVjdC5xbmFtZTtvbmZvY3VzICAgICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEb25ibHVyICAgICAgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRG9uY2hhbmdlICAgICAlU2NyaXB0LmRhdGF0eXBlOyAgICAgICAgI0lNUExJRUQ+CgogICAgPCEtLSBhZGRpdGlvbmFsIGF0dHJpYnV0ZXMgb24gdGV4dGFyZWEgZWxlbWVudAogICAgLS0+CiAgICA8IUFUVExJU1QgJXRleHRhcmVhLnFuYW1lO29uZm9jdXMgICAgICAlU2NyaXB0LmRhdGF0eXBlOyAgICAgICAgI0lNUExJRURvbmJsdXIgICAgICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEb25zZWxlY3QgICAgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRG9uY2hhbmdlICAgICAlU2NyaXB0LmRhdGF0eXBlOyAgICAgICAgI0lNUExJRUQ+CgogICAgPCEtLSBhZGRpdGlvbmFsIGF0dHJpYnV0ZXMgb24gYnV0dG9uIGVsZW1lbnQKICAgIC0tPgogICAgPCFBVFRMSVNUICVidXR0b24ucW5hbWU7b25mb2N1cyAgICAgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRG9uYmx1ciAgICAgICAlU2NyaXB0LmRhdGF0eXBlOyAgICAgICAgI0lNUExJRUQ+CgogICAgPCEtLSBhZGRpdGlvbmFsIGF0dHJpYnV0ZXMgb24gYm9keSBlbGVtZW50CiAgICAtLT4KICAgIDwhQVRUTElTVCAlYm9keS5xbmFtZTtvbmxvYWQgICAgICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEb251bmxvYWQgICAgICVTY3JpcHQuZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRD4KCiAgICA8IS0tIGFkZGl0aW9uYWwgYXR0cmlidXRlcyBvbiBhcmVhIGVsZW1lbnQKICAgIC0tPgogICAgPCFBVFRMSVNUICVhcmVhLnFuYW1lO29uZm9jdXMgICAgICAlU2NyaXB0LmRhdGF0eXBlOyAgICAgICAgI0lNUExJRURvbmJsdXIgICAgICAgJVNjcmlwdC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEPgoKICAgIDwhLS0gZW5kIG9mIHhodG1sLWV2ZW50cy0xLm1vZCAtLT4K
+<!-- ...................................................................... -->
+    <!-- XHTML Intrinsic Events Module  ....................................... -->
+    <!-- file: xhtml-events-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-events-1.mod,v 1.1 2010/07/29 13:42:47 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ENTITIES XHTML Intrinsic Events 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-events-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Intrinsic Event Attributes
+
+         These are the event attributes defined in HTML 4,
+         Section 18.2.3 "Intrinsic Events". This module must be
+         instantiated prior to the Attributes Module but after
+         the Datatype Module in the Modular Framework module.
+
+        "Note: Authors of HTML documents are advised that changes
+         are likely to occur in the realm of intrinsic events
+         (e.g., how scripts are bound to events). Research in
+         this realm is carried on by members of the W3C Document
+         Object Model Working Group (see the W3C Web site at
+         http://www.w3.org/ for more information)."
+    -->
+    <!-- NOTE: Because the ATTLIST declarations in this module occur
+         before their respective ELEMENT declarations in other
+         modules, there may be a dependency on this module that
+         should be considered if any of the parameter entities used
+         for element type names (eg., %a.qname;) are redeclared.
+    -->
+
+    <!ENTITY % Events.attrib"onclick      %Script.datatype;        #IMPLIED
+      ondblclick   %Script.datatype;        #IMPLIED
+      onmousedown  %Script.datatype;        #IMPLIED
+      onmouseup    %Script.datatype;        #IMPLIED
+      onmouseover  %Script.datatype;        #IMPLIED
+      onmousemove  %Script.datatype;        #IMPLIED
+      onmouseout   %Script.datatype;        #IMPLIED
+      onkeypress   %Script.datatype;        #IMPLIED
+      onkeydown    %Script.datatype;        #IMPLIED
+      onkeyup      %Script.datatype;        #IMPLIED">
+
+    <![%XHTML.global.attrs.prefixed;[<!ENTITY % XHTML.global.events.attrib"%XHTML.prefix;:onclick      %Script.datatype;        #IMPLIED
+      %XHTML.prefix;:ondblclick   %Script.datatype;        #IMPLIED
+      %XHTML.prefix;:onmousedown  %Script.datatype;        #IMPLIED
+      %XHTML.prefix;:onmouseup    %Script.datatype;        #IMPLIED
+      %XHTML.prefix;:onmouseover  %Script.datatype;        #IMPLIED
+      %XHTML.prefix;:onmousemove  %Script.datatype;        #IMPLIED
+      %XHTML.prefix;:onmouseout   %Script.datatype;        #IMPLIED
+      %XHTML.prefix;:onkeypress   %Script.datatype;        #IMPLIED
+      %XHTML.prefix;:onkeydown    %Script.datatype;        #IMPLIED
+      %XHTML.prefix;:onkeyup      %Script.datatype;        #IMPLIED">]]>
+
+    <!-- additional attributes on anchor element
+    -->
+    <!ATTLIST %a.qname;onfocus      %Script.datatype;         #IMPLIEDonblur       %Script.datatype;         #IMPLIED>
+
+    <!-- additional attributes on form element
+    -->
+    <!ATTLIST %form.qname;onsubmit     %Script.datatype;        #IMPLIEDonreset      %Script.datatype;        #IMPLIED>
+
+    <!-- additional attributes on label element
+    -->
+    <!ATTLIST %label.qname;onfocus      %Script.datatype;        #IMPLIEDonblur       %Script.datatype;        #IMPLIED>
+
+    <!-- additional attributes on input element
+    -->
+    <!ATTLIST %input.qname;onfocus      %Script.datatype;        #IMPLIEDonblur       %Script.datatype;        #IMPLIEDonselect     %Script.datatype;        #IMPLIEDonchange     %Script.datatype;        #IMPLIED>
+
+    <!-- additional attributes on select element
+    -->
+    <!ATTLIST %select.qname;onfocus      %Script.datatype;        #IMPLIEDonblur       %Script.datatype;        #IMPLIEDonchange     %Script.datatype;        #IMPLIED>
+
+    <!-- additional attributes on textarea element
+    -->
+    <!ATTLIST %textarea.qname;onfocus      %Script.datatype;        #IMPLIEDonblur       %Script.datatype;        #IMPLIEDonselect     %Script.datatype;        #IMPLIEDonchange     %Script.datatype;        #IMPLIED>
+
+    <!-- additional attributes on button element
+    -->
+    <!ATTLIST %button.qname;onfocus      %Script.datatype;        #IMPLIEDonblur       %Script.datatype;        #IMPLIED>
+
+    <!-- additional attributes on body element
+    -->
+    <!ATTLIST %body.qname;onload       %Script.datatype;        #IMPLIEDonunload     %Script.datatype;        #IMPLIED>
+
+    <!-- additional attributes on area element
+    -->
+    <!ATTLIST %area.qname;onfocus      %Script.datatype;        #IMPLIEDonblur       %Script.datatype;        #IMPLIED>
+
+    <!-- end of xhtml-events-1.mod -->

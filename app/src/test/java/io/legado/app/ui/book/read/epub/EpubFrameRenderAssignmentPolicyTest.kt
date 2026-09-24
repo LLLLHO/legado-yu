@@ -1,1 +1,256 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJGcmFtZVJlbmRlckFzc2lnbm1lbnRQb2xpY3lUZXN0IHsKICAgIEBUZXN0CiAgICBmdW4gYHNoYXJlZCBzdGFydHVwIGJ1ZGdldCBkZWZlcnMgY29sZCBmcmFtZXMgYnV0IGxldHMgYSB3YXJtIHJlbmRlcmVyIGZpbmlzaCBuZWFyYnkgcGFnZXNgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2Y8SW50Pz4obnVsbCwgbnVsbCksIEVwdWJGcmFtZVJlbmRlckFzc2lnbm1lbnRQb2xpY3kuYXNzaWduKAogICAgICAgICAgICBjdXJyZW50ID0gbGlzdE9mKG51bGwsIG51bGwpLCB3YW50ZWQgPSBsaXN0T2YoMSwgMiksIGNhY2hlZCA9IGVtcHR5U2V0KCksIHN1c3BlbmRlZCA9IGZhbHNlLAogICAgICAgICAgICByZXVzYWJsZSA9IHsgXywgXyAtPiBmYWxzZSB9LCBhbGxvd0NvbGRTdGFydCA9IGZhbHNlCiAgICAgICAgKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDEsIG51bGwpLCBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbigKICAgICAgICAgICAgY3VycmVudCA9IGxpc3RPZihudWxsLCBudWxsKSwgd2FudGVkID0gbGlzdE9mKDEsIDExKSwgY2FjaGVkID0gZW1wdHlTZXQoKSwgc3VzcGVuZGVkID0gZmFsc2UsCiAgICAgICAgICAgIHJldXNhYmxlID0geyBpbmRleCwgdGFyZ2V0IC0+IGluZGV4ID09IDAgJiYgdGFyZ2V0IDwgMTAgfSwgYWxsb3dDb2xkU3RhcnQgPSBmYWxzZQogICAgICAgICkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigxLCBudWxsKSwgRXB1YkZyYW1lUmVuZGVyQXNzaWdubWVudFBvbGljeS5hc3NpZ24oCiAgICAgICAgICAgIGN1cnJlbnQgPSBsaXN0T2YoMSwgbnVsbCksIHdhbnRlZCA9IGxpc3RPZigyLCAzKSwgY2FjaGVkID0gZW1wdHlTZXQoKSwgc3VzcGVuZGVkID0gZmFsc2UsCiAgICAgICAgICAgIHJldXNhYmxlID0geyBfLCBfIC0+IGZhbHNlIH0sIHNhbWVEb2N1bWVudCA9IHsgXywgXyAtPiB0cnVlIH0sIGFsbG93Q29sZFN0YXJ0ID0gZmFsc2UKICAgICAgICApKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGEgd2FybSBmYXIgY2FwdHVyZSB5aWVsZHMgaW1tZWRpYXRlbHkgdG8gYSBtaXNzaW5nIG5lYXIgcGFnZWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigzLCBudWxsKSwgRXB1YkZyYW1lUmVuZGVyQXNzaWdubWVudFBvbGljeS5hc3NpZ24oCiAgICAgICAgICAgIGN1cnJlbnQgPSBsaXN0T2YoMSwgbnVsbCksIHdhbnRlZCA9IGxpc3RPZigzLCAyLCAxLCA0KSwgY2FjaGVkID0gZW1wdHlTZXQoKSwgc3VzcGVuZGVkID0gZmFsc2UsCiAgICAgICAgICAgIHJldXNhYmxlID0geyBpbmRleCwgXyAtPiBpbmRleCA9PSAwIH0sIHVyZ2VudCA9IHNldE9mKDMsIDIpCiAgICAgICAgKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBuZWFyIHBhZ2UgcHJpb3JpdHkgbmV2ZXIgcmVzdGFydHMgYSBuZWVkZWQgY29sZCBjaGFwdGVyIGxheW91dGAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigxLCBudWxsKSwgRXB1YkZyYW1lUmVuZGVyQXNzaWdubWVudFBvbGljeS5hc3NpZ24oCiAgICAgICAgICAgIGN1cnJlbnQgPSBsaXN0T2YoMSwgbnVsbCksIHdhbnRlZCA9IGxpc3RPZigzLCAyLCA0KSwgY2FjaGVkID0gZW1wdHlTZXQoKSwgc3VzcGVuZGVkID0gZmFsc2UsCiAgICAgICAgICAgIHJldXNhYmxlID0geyBfLCBfIC0+IGZhbHNlIH0sIHNhbWVEb2N1bWVudCA9IHsgXywgXyAtPiB0cnVlIH0sIHVyZ2VudCA9IHNldE9mKDMsIDIpCiAgICAgICAgKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhbiBpZGxlIHdhcm0gcmVuZGVyZXIgaGFuZGxlcyB1cmdlbnQgd29yayB3aXRob3V0IGNhbmNlbGxpbmcgYW5vdGhlciBjYXB0dXJlYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDEsIDMpLCBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbigKICAgICAgICAgICAgY3VycmVudCA9IGxpc3RPZigxLCBudWxsKSwgd2FudGVkID0gbGlzdE9mKDMsIDIsIDEpLCBjYWNoZWQgPSBlbXB0eVNldCgpLCBzdXNwZW5kZWQgPSBmYWxzZSwKICAgICAgICAgICAgcmV1c2FibGUgPSB7IF8sIF8gLT4gdHJ1ZSB9LCB1cmdlbnQgPSBzZXRPZigzKQogICAgICAgICkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYW4gdXJnZW50IHBhZ2UgYWxyZWFkeSBpbiBmbGlnaHQgZG9lcyBub3QgZXZpY3QgdXNlZnVsIGZhciB3b3JrYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDEsIDMpLCBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbigKICAgICAgICAgICAgY3VycmVudCA9IGxpc3RPZigxLCAzKSwgd2FudGVkID0gbGlzdE9mKDMsIDEsIDIpLCBjYWNoZWQgPSBlbXB0eVNldCgpLCBzdXNwZW5kZWQgPSBmYWxzZSwKICAgICAgICAgICAgcmV1c2FibGUgPSB7IF8sIF8gLT4gdHJ1ZSB9LCB1cmdlbnQgPSBzZXRPZigzKQogICAgICAgICkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZHJhZyBzdXNwZW5zaW9uIHByZXZlbnRzIHVyZ2VudCB3b3JrIGZyb20gY2FuY2VsbGluZyBhbmQgcmVzdGFydGluZyB3YXJtIGNhcHR1cmVzYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDEsIG51bGwpLCBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbigKICAgICAgICAgICAgY3VycmVudCA9IGxpc3RPZigxLCBudWxsKSwgd2FudGVkID0gbGlzdE9mKDMsIDEsIDIpLCBjYWNoZWQgPSBlbXB0eVNldCgpLCBzdXNwZW5kZWQgPSB0cnVlLAogICAgICAgICAgICByZXVzYWJsZSA9IHsgaW5kZXgsIF8gLT4gaW5kZXggPT0gMCB9LCB1cmdlbnQgPSBzZXRPZigzKQogICAgICAgICkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBmaW5nZXIgZG93biBjYW4gcHJlcGFyZSBtaXNzaW5nIG5laWdoYm91cnMgb24gYW4gaWRsZSB3YXJtIHJlbmRlcmVyYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDMsIG51bGwpLCBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbigKICAgICAgICAgICAgY3VycmVudCA9IGxpc3RPZihudWxsLCBudWxsKSwgd2FudGVkID0gbGlzdE9mKDMsIDEsIDQpLCBjYWNoZWQgPSBlbXB0eVNldCgpLCBzdXNwZW5kZWQgPSB0cnVlLAogICAgICAgICAgICByZXVzYWJsZSA9IHsgaW5kZXgsIF8gLT4gaW5kZXggPT0gMCB9LCB1cmdlbnQgPSBzZXRPZigzLCAxKSwKICAgICAgICAgICAgd2FybVRhcmdldHNXaGlsZVN1c3BlbmRlZCA9IHNldE9mKDMsIDEpCiAgICAgICAgKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBnZXN0dXJlIHByZXBhcmF0aW9uIHN0YXJ0cyBuZWl0aGVyIGEgY29sZCBkb2N1bWVudCBub3IgYW4gdW5yZWxhdGVkIGZhciBwYWdlYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mPEludD8+KG51bGwsIG51bGwpLCBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbigKICAgICAgICAgICAgY3VycmVudCA9IGxpc3RPZihudWxsLCBudWxsKSwgd2FudGVkID0gbGlzdE9mKDMsIDEsIDQpLCBjYWNoZWQgPSBlbXB0eVNldCgpLCBzdXNwZW5kZWQgPSB0cnVlLAogICAgICAgICAgICByZXVzYWJsZSA9IHsgaW5kZXgsIHRhcmdldCAtPiBpbmRleCA9PSAwICYmIHRhcmdldCA9PSA0IH0sIHVyZ2VudCA9IHNldE9mKDMpLAogICAgICAgICAgICB3YXJtVGFyZ2V0c1doaWxlU3VzcGVuZGVkID0gc2V0T2YoMykKICAgICAgICApKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRoZSBhY3R1YWwgZHJhZyB0YXJnZXQgY2FuIHJlcGxhY2UgZmFyIHdvcmsgd2l0aG91dCByZXN0YXJ0aW5nIGNoYXB0ZXIgcGFnaW5hdGlvbmAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigzLCAxMSksIEVwdWJGcmFtZVJlbmRlckFzc2lnbm1lbnRQb2xpY3kuYXNzaWduKAogICAgICAgICAgICBjdXJyZW50ID0gbGlzdE9mKDQsIDExKSwgd2FudGVkID0gbGlzdE9mKDMsIDQsIDEyKSwgY2FjaGVkID0gZW1wdHlTZXQoKSwgc3VzcGVuZGVkID0gdHJ1ZSwKICAgICAgICAgICAgcmV1c2FibGUgPSB7IGluZGV4LCB0YXJnZXQgLT4gaW5kZXggPT0gMCAmJiB0YXJnZXQgPCAxMCB9LAogICAgICAgICAgICBzYW1lRG9jdW1lbnQgPSB7IGZpcnN0LCBzZWNvbmQgLT4gZmlyc3QgLyAxMCA9PSBzZWNvbmQgLyAxMCB9LCB1cmdlbnQgPSBzZXRPZigzKSwKICAgICAgICAgICAgd2FybVRhcmdldHNXaGlsZVN1c3BlbmRlZCA9IHNldE9mKDMpCiAgICAgICAgKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGhlbGQgdGFyZ2V0IGxlYXZlcyB3YXJtIHdvcmtlcnMgaWRsZSB0aHJvdWdob3V0IHRoZSBkcmFnYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mPEludD8+KG51bGwsIG51bGwsIG51bGwpLCBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbigKICAgICAgICAgICAgY3VycmVudCA9IGxpc3RPZihudWxsLCBudWxsLCBudWxsKSwgd2FudGVkID0gbGlzdE9mKDExLCA5LCAxMiwgOCwgMTMpLCBjYWNoZWQgPSBzZXRPZigxMSksCiAgICAgICAgICAgIHN1c3BlbmRlZCA9IHRydWUsIHJldXNhYmxlID0geyBfLCBfIC0+IHRydWUgfSwgdXJnZW50ID0gc2V0T2YoMTEpLAogICAgICAgICAgICB3YXJtVGFyZ2V0c1doaWxlU3VzcGVuZGVkID0gc2V0T2YoMTEpCiAgICAgICAgKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDksIDEyLCA4KSwgRXB1YkZyYW1lUmVuZGVyQXNzaWdubWVudFBvbGljeS5hc3NpZ24oCiAgICAgICAgICAgIGN1cnJlbnQgPSBsaXN0T2YobnVsbCwgbnVsbCwgbnVsbCksIHdhbnRlZCA9IGxpc3RPZigxMSwgOSwgMTIsIDgsIDEzKSwgY2FjaGVkID0gc2V0T2YoMTEpLAogICAgICAgICAgICBzdXNwZW5kZWQgPSBmYWxzZSwgcmV1c2FibGUgPSB7IF8sIF8gLT4gdHJ1ZSB9LCB1cmdlbnQgPSBzZXRPZigxMSwgOSkKICAgICAgICApKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGdlc3R1cmUgd29yayBuZXZlciBzdGFydHMgYSBjb2xkIGNoYXB0ZXIgb3IgcmVwbGFjZXMgYW4gdXJnZW50IGNhcHR1cmVgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMTEsIG51bGwpLCBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbigKICAgICAgICAgICAgY3VycmVudCA9IGxpc3RPZigxMSwgbnVsbCksIHdhbnRlZCA9IGxpc3RPZigxMSwgMTIsIDEzKSwgY2FjaGVkID0gZW1wdHlTZXQoKSwKICAgICAgICAgICAgc3VzcGVuZGVkID0gdHJ1ZSwgcmV1c2FibGUgPSB7IGluZGV4LCBfIC0+IGluZGV4ID09IDAgfSwgdXJnZW50ID0gc2V0T2YoMTEpLAogICAgICAgICAgICB3YXJtVGFyZ2V0c1doaWxlU3VzcGVuZGVkID0gc2V0T2YoMTEpCiAgICAgICAgKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mPEludD8+KG51bGwsIG51bGwpLCBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbigKICAgICAgICAgICAgY3VycmVudCA9IGxpc3RPZihudWxsLCBudWxsKSwgd2FudGVkID0gbGlzdE9mKDExLCAxMiksIGNhY2hlZCA9IHNldE9mKDExKSwKICAgICAgICAgICAgc3VzcGVuZGVkID0gdHJ1ZSwgcmV1c2FibGUgPSB7IF8sIF8gLT4gZmFsc2UgfSwgdXJnZW50ID0gc2V0T2YoMTEpLAogICAgICAgICAgICB3YXJtVGFyZ2V0c1doaWxlU3VzcGVuZGVkID0gc2V0T2YoMTEpCiAgICAgICAgKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGZhcnRoZXIgcGFnZSBiZWNvbWluZyB0aGUgbmV4dCBwYWdlIGtlZXBzIGl0cyByZW5kZXJlcmAoKSB7CiAgICAgICAgdmFsIHJlc3VsdCA9IGFzc2lnbihsaXN0T2YoOSwgOCwgMTEsIDEyKSwgbGlzdE9mKDEwLCAxMiwgOSwgMTMpLCBzZXRPZigxMCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZig5LCAxMywgbnVsbCwgMTIpLCByZXN1bHQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHJlc3VsdC5jb3VudCB7IGl0ID09IDEyIH0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcmV2ZXJzaW5nIGRpcmVjdGlvbiByZXVzZXMgdXNlZnVsIHdvcmsgcmVnYXJkbGVzcyBvZiBpdHMgb2xkIHNsb3RgKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgbGlzdE9mKDgsIDksIDYsIDUpLAogICAgICAgICAgICBhc3NpZ24obGlzdE9mKDgsIDksIDEyLCAxMyksIGxpc3RPZig2LCA4LCA1LCA5LCA0LCAxMCwgMywgMTEpLCBlbXB0eVNldCgpKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBuZWFyIHBhZ2VzIHRha2UgcHJpb3JpdHkgd2hlbiBvbGQgdGFza3Mgbm8gbG9uZ2VyIG1hdGNoYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDE5LCAyMSksIGFzc2lnbihsaXN0T2YoOCwgMTIpLCBsaXN0T2YoMTksIDIxLCAxOCwgMjIpLCBlbXB0eVNldCgpKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzdXNwZW5kaW5nIHdvcmsga2VlcHMgdXNlZnVsIHJlbmRlcnMgYW5kIHN0YXJ0cyBubyByZXBsYWNlbWVudHNgKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgbGlzdE9mKDksIG51bGwsIG51bGwsIDEyKSwKICAgICAgICAgICAgRXB1YkZyYW1lUmVuZGVyQXNzaWdubWVudFBvbGljeS5hc3NpZ24obGlzdE9mKDksIDgsIDExLCAxMiksIGxpc3RPZigxMCwgMTIsIDksIDEzKSwgZW1wdHlTZXQoKSwgdHJ1ZSkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY2FjaGVkIGFuZCBkdXBsaWNhdGUgdGFyZ2V0cyBuZXZlciBnZXQgYSByZWR1bmRhbnQgcmVuZGVyZXJgKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgbGlzdE9mKDEzLCAxMiwgbnVsbCwgbnVsbCksCiAgICAgICAgICAgIGFzc2lnbihsaXN0T2YoMTAsIDEyLCAxMiwgbnVsbCksIGxpc3RPZigxMCwgMTIsIDEyLCAxMyksIHNldE9mKDEwKSkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBsb25nIHNlcXVlbmNlIG9mIHR1cm5zIHJldGFpbnMgaW4gZmxpZ2h0IG5leHQgcGFnZXMgd2l0aG91dCBzdGFydmF0aW9uYCgpIHsKICAgICAgICB2YXIgY3VycmVudDogTGlzdDxJbnQ/PiA9IGxpc3RPZig4LCA5LCAxMSwgMTIpCiAgICAgICAgZm9yIChwYWdlIGluIDExLi40MCkgewogICAgICAgICAgICB2YWwgd2FudGVkID0gKDEuLjQpLmZsYXRNYXAgeyBsaXN0T2YocGFnZSAtIGl0LCBwYWdlICsgaXQpIH0KICAgICAgICAgICAgdmFsIGNhY2hlZCA9IHNldE9mKHBhZ2UgLSAxKSAvLyBPdXRnb2luZyBhbmltYXRpb24gc291cmNlIGlzIGF2YWlsYWJsZSBpbW1lZGlhdGVseS4KICAgICAgICAgICAgdmFsIHJldGFpbmVkID0gY3VycmVudC5maWx0ZXJOb3ROdWxsKCkuZmlsdGVyIHsgaXQgaW4gd2FudGVkICYmIGl0ICFpbiBjYWNoZWQgfQogICAgICAgICAgICB2YWwgbmV4dCA9IGFzc2lnbihjdXJyZW50LCB3YW50ZWQsIGNhY2hlZCkKICAgICAgICAgICAgcmV0YWluZWQuZm9yRWFjaCB7IHRhcmdldCAtPiBhc3NlcnRFcXVhbHMoY3VycmVudC5pbmRleE9mKHRhcmdldCksIG5leHQuaW5kZXhPZih0YXJnZXQpKSB9CiAgICAgICAgICAgIGFzc2VydEVxdWFscyhuZXh0LmZpbHRlck5vdE51bGwoKS5kaXN0aW5jdCgpLCBuZXh0LmZpbHRlck5vdE51bGwoKSkKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShuZXh0LmNvbnRhaW5zKHBhZ2UgKyAxKSkKICAgICAgICAgICAgLy8gRmluaXNoIHRoZSBuZWFyZXN0IHJlcXVlc3QsIGFsbG93aW5nIHRoZSBpZGxlIHdvcmtlciB0byB3YXJtIGZhcnRoZXIgYWhlYWQuCiAgICAgICAgICAgIGN1cnJlbnQgPSBuZXh0Lm1hcCB7IGl0LnRha2VVbmxlc3MgeyB0YXJnZXQgLT4gdGFyZ2V0ID09IHBhZ2UgKyAxIH0gfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBhc3NpZ24oY3VycmVudDogTGlzdDxJbnQ/Piwgd2FudGVkOiBMaXN0PEludD4sIGNhY2hlZDogU2V0PEludD4pOiBMaXN0PEludD8+ID0KICAgICAgICBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbihjdXJyZW50LCB3YW50ZWQsIGNhY2hlZCwgc3VzcGVuZGVkID0gZmFsc2UpCgogICAgQFRlc3QKICAgIGZ1biBgZm91ciBlbXB0eSB3b3JrZXJzIHN0YXJ0IG9ubHkgb25lIGNvbGQgY2hhcHRlcmAoKSB7CiAgICAgICAgdmFsIHJlc3VsdCA9IEVwdWJGcmFtZVJlbmRlckFzc2lnbm1lbnRQb2xpY3kuYXNzaWduKAogICAgICAgICAgICBjdXJyZW50ID0gbGlzdE9mPEludD8+KG51bGwsIG51bGwsIG51bGwsIG51bGwpLAogICAgICAgICAgICB3YW50ZWQgPSBsaXN0T2YoMSwgMiwgMywgNCksIGNhY2hlZCA9IGVtcHR5U2V0KCksIHN1c3BlbmRlZCA9IGZhbHNlLAogICAgICAgICAgICByZXVzYWJsZSA9IHsgXywgXyAtPiBmYWxzZSB9CiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMSwgbnVsbCwgbnVsbCwgbnVsbCksIHJlc3VsdCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBvbmUgd2FybSBjaGFwdGVyIHNlcnZlcyBzdWNjZXNzaXZlIHBhZ2VzIHdpdGhvdXQgbG9hZGluZyBleHRyYSBjb3BpZXNgKCkgewogICAgICAgIHZhbCB3YXJtID0gbXV0YWJsZVNldE9mPEludD4oKQogICAgICAgIHZhciBjb21wbGV0ZWQgPSAwCiAgICAgICAgdmFsIHdhbnRlZCA9ICgxLi44KS50b0xpc3QoKQogICAgICAgIHZhbCBjYWNoZWQgPSBtdXRhYmxlU2V0T2Y8SW50PigpCiAgICAgICAgcmVwZWF0KDgpIHsKICAgICAgICAgICAgdmFsIHJlc3VsdCA9IEVwdWJGcmFtZVJlbmRlckFzc2lnbm1lbnRQb2xpY3kuYXNzaWduKAogICAgICAgICAgICAgICAgY3VycmVudCA9IExpc3Q8SW50Pz4oNCkgeyBudWxsIH0sIHdhbnRlZCA9IHdhbnRlZCwKICAgICAgICAgICAgICAgIGNhY2hlZCA9IGNhY2hlZCwgc3VzcGVuZGVkID0gZmFsc2UsIHJldXNhYmxlID0geyBpbmRleCwgXyAtPiBpbmRleCBpbiB3YXJtIH0KICAgICAgICAgICAgKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcmVzdWx0LmNvdW50IHsgaXQgIT0gbnVsbCB9KQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoY29tcGxldGVkICsgMSwgcmVzdWx0WzBdKQogICAgICAgICAgICB3YXJtLmFkZCgwKQogICAgICAgICAgICBjYWNoZWQuYWRkKGNoZWNrTm90TnVsbChyZXN1bHRbMF0pKQogICAgICAgICAgICBjb21wbGV0ZWQrKwogICAgICAgIH0KICAgICAgICBhc3NlcnRFcXVhbHMod2FudGVkLnRvU2V0KCksIGNhY2hlZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBhIGJ1c3kgd2FybSBjaGFwdGVyIGRvZXMgbm90IGNyZWF0ZSBjb2xkIGR1cGxpY2F0ZXNgKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgbGlzdE9mKDIsIG51bGwsIG51bGwsIG51bGwpLAogICAgICAgICAgICBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbigKICAgICAgICAgICAgICAgIGN1cnJlbnQgPSBsaXN0T2YoMiwgbnVsbCwgbnVsbCwgbnVsbCksIHdhbnRlZCA9IGxpc3RPZigxLCAyLCAzLCA0KSwKICAgICAgICAgICAgICAgIGNhY2hlZCA9IGVtcHR5U2V0KCksIHN1c3BlbmRlZCA9IGZhbHNlLCByZXVzYWJsZSA9IHsgaW5kZXgsIF8gLT4gaW5kZXggPT0gMCB9CiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgd2FybSBmcmFtZXMgY2FuIGZpbmlzaCB3aGlsZSBvbmUgb3RoZXIgY2hhcHRlciBzdGFydHNgKCkgewogICAgICAgIHZhbCByZXN1bHQgPSBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbigKICAgICAgICAgICAgY3VycmVudCA9IGxpc3RPZjxJbnQ/PihudWxsLCBudWxsLCBudWxsLCBudWxsKSwKICAgICAgICAgICAgd2FudGVkID0gbGlzdE9mKDIsIDExLCAxMiwgMyksIGNhY2hlZCA9IGVtcHR5U2V0KCksIHN1c3BlbmRlZCA9IGZhbHNlLAogICAgICAgICAgICByZXVzYWJsZSA9IHsgaW5kZXgsIHRhcmdldCAtPiBpbmRleCA9PSAwICYmIHRhcmdldCA8IDEwIH0KICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigyLCAxMSwgbnVsbCwgbnVsbCksIHJlc3VsdCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwYWdlIGNoYW5nZXMga2VlcCBuZWVkZWQgY29sZCBkb2N1bWVudCBsb2FkaW5nIGluc3RlYWQgb2YgcmVzdGFydGluZ2AoKSB7CiAgICAgICAgZm9yIChwYWdlIGluIDMuLjgpIHsKICAgICAgICAgICAgdmFsIHJlc3VsdCA9IEVwdWJGcmFtZVJlbmRlckFzc2lnbm1lbnRQb2xpY3kuYXNzaWduKAogICAgICAgICAgICAgICAgY3VycmVudCA9IGxpc3RPZigxLCBudWxsLCBudWxsLCBudWxsKSwgd2FudGVkID0gbGlzdE9mKHBhZ2UsIHBhZ2UgKyAxKSwKICAgICAgICAgICAgICAgIGNhY2hlZCA9IGVtcHR5U2V0KCksIHN1c3BlbmRlZCA9IGZhbHNlLCByZXVzYWJsZSA9IHsgXywgXyAtPiBmYWxzZSB9LAogICAgICAgICAgICAgICAgc2FtZURvY3VtZW50ID0geyBmaXJzdCwgc2Vjb25kIC0+IGZpcnN0IC8gMTAgPT0gc2Vjb25kIC8gMTAgfQogICAgICAgICAgICApCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMSwgbnVsbCwgbnVsbCwgbnVsbCksIHJlc3VsdCkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYSBubyBsb25nZXIgbmVlZGVkIGNvbGQgZG9jdW1lbnQgZ2l2ZXMgd2F5IHRvIHRoZSBuZXcgY2hhcHRlcmAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBsaXN0T2YoMTEsIG51bGwpLAogICAgICAgICAgICBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbigKICAgICAgICAgICAgICAgIGN1cnJlbnQgPSBsaXN0T2YoMSwgbnVsbCksIHdhbnRlZCA9IGxpc3RPZigxMSwgMTIpLCBjYWNoZWQgPSBlbXB0eVNldCgpLCBzdXNwZW5kZWQgPSBmYWxzZSwKICAgICAgICAgICAgICAgIHJldXNhYmxlID0geyBfLCBfIC0+IGZhbHNlIH0sIHNhbWVEb2N1bWVudCA9IHsgZmlyc3QsIHNlY29uZCAtPiBmaXJzdCAvIDEwID09IHNlY29uZCAvIDEwIH0KICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBkdXBsaWNhdGUgY29sZCB0YXJnZXRzIHJldGFpbiBvbmx5IG9uZSB3b3JrZXJgKCkgewogICAgICAgIHZhbCByZXN1bHQgPSBFcHViRnJhbWVSZW5kZXJBc3NpZ25tZW50UG9saWN5LmFzc2lnbigKICAgICAgICAgICAgY3VycmVudCA9IGxpc3RPZigxLCAxLCBudWxsKSwgd2FudGVkID0gbGlzdE9mKDEsIDIsIDMpLCBjYWNoZWQgPSBlbXB0eVNldCgpLCBzdXNwZW5kZWQgPSBmYWxzZSwKICAgICAgICAgICAgcmV1c2FibGUgPSB7IF8sIF8gLT4gZmFsc2UgfSwgc2FtZURvY3VtZW50ID0geyBfLCBfIC0+IHRydWUgfQogICAgICAgICkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDEsIG51bGwsIG51bGwpLCByZXN1bHQpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubFrameRenderAssignmentPolicyTest {
+    @Test
+    fun `shared startup budget defers cold frames but lets a warm renderer finish nearby pages`() {
+        assertEquals(listOf<Int?>(null, null), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(null, null), wanted = listOf(1, 2), cached = emptySet(), suspended = false,
+            reusable = { _, _ -> false }, allowColdStart = false
+        ))
+        assertEquals(listOf(1, null), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(null, null), wanted = listOf(1, 11), cached = emptySet(), suspended = false,
+            reusable = { index, target -> index == 0 && target < 10 }, allowColdStart = false
+        ))
+        assertEquals(listOf(1, null), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(1, null), wanted = listOf(2, 3), cached = emptySet(), suspended = false,
+            reusable = { _, _ -> false }, sameDocument = { _, _ -> true }, allowColdStart = false
+        ))
+    }
+
+    @Test
+    fun `a warm far capture yields immediately to a missing near page`() {
+        assertEquals(listOf(3, null), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(1, null), wanted = listOf(3, 2, 1, 4), cached = emptySet(), suspended = false,
+            reusable = { index, _ -> index == 0 }, urgent = setOf(3, 2)
+        ))
+    }
+
+    @Test
+    fun `near page priority never restarts a needed cold chapter layout`() {
+        assertEquals(listOf(1, null), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(1, null), wanted = listOf(3, 2, 4), cached = emptySet(), suspended = false,
+            reusable = { _, _ -> false }, sameDocument = { _, _ -> true }, urgent = setOf(3, 2)
+        ))
+    }
+
+    @Test
+    fun `an idle warm renderer handles urgent work without cancelling another capture`() {
+        assertEquals(listOf(1, 3), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(1, null), wanted = listOf(3, 2, 1), cached = emptySet(), suspended = false,
+            reusable = { _, _ -> true }, urgent = setOf(3)
+        ))
+    }
+
+    @Test
+    fun `an urgent page already in flight does not evict useful far work`() {
+        assertEquals(listOf(1, 3), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(1, 3), wanted = listOf(3, 1, 2), cached = emptySet(), suspended = false,
+            reusable = { _, _ -> true }, urgent = setOf(3)
+        ))
+    }
+
+    @Test
+    fun `drag suspension prevents urgent work from cancelling and restarting warm captures`() {
+        assertEquals(listOf(1, null), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(1, null), wanted = listOf(3, 1, 2), cached = emptySet(), suspended = true,
+            reusable = { index, _ -> index == 0 }, urgent = setOf(3)
+        ))
+    }
+
+    @Test
+    fun `a finger down can prepare missing neighbours on an idle warm renderer`() {
+        assertEquals(listOf(3, null), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(null, null), wanted = listOf(3, 1, 4), cached = emptySet(), suspended = true,
+            reusable = { index, _ -> index == 0 }, urgent = setOf(3, 1),
+            warmTargetsWhileSuspended = setOf(3, 1)
+        ))
+    }
+
+    @Test
+    fun `gesture preparation starts neither a cold document nor an unrelated far page`() {
+        assertEquals(listOf<Int?>(null, null), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(null, null), wanted = listOf(3, 1, 4), cached = emptySet(), suspended = true,
+            reusable = { index, target -> index == 0 && target == 4 }, urgent = setOf(3),
+            warmTargetsWhileSuspended = setOf(3)
+        ))
+    }
+
+    @Test
+    fun `the actual drag target can replace far work without restarting chapter pagination`() {
+        assertEquals(listOf(3, 11), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(4, 11), wanted = listOf(3, 4, 12), cached = emptySet(), suspended = true,
+            reusable = { index, target -> index == 0 && target < 10 },
+            sameDocument = { first, second -> first / 10 == second / 10 }, urgent = setOf(3),
+            warmTargetsWhileSuspended = setOf(3)
+        ))
+    }
+
+    @Test
+    fun `a held target leaves warm workers idle throughout the drag`() {
+        assertEquals(listOf<Int?>(null, null, null), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(null, null, null), wanted = listOf(11, 9, 12, 8, 13), cached = setOf(11),
+            suspended = true, reusable = { _, _ -> true }, urgent = setOf(11),
+            warmTargetsWhileSuspended = setOf(11)
+        ))
+        assertEquals(listOf(9, 12, 8), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(null, null, null), wanted = listOf(11, 9, 12, 8, 13), cached = setOf(11),
+            suspended = false, reusable = { _, _ -> true }, urgent = setOf(11, 9)
+        ))
+    }
+
+    @Test
+    fun `gesture work never starts a cold chapter or replaces an urgent capture`() {
+        assertEquals(listOf(11, null), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(11, null), wanted = listOf(11, 12, 13), cached = emptySet(),
+            suspended = true, reusable = { index, _ -> index == 0 }, urgent = setOf(11),
+            warmTargetsWhileSuspended = setOf(11)
+        ))
+        assertEquals(listOf<Int?>(null, null), EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(null, null), wanted = listOf(11, 12), cached = setOf(11),
+            suspended = true, reusable = { _, _ -> false }, urgent = setOf(11),
+            warmTargetsWhileSuspended = setOf(11)
+        ))
+    }
+
+    @Test
+    fun `a farther page becoming the next page keeps its renderer`() {
+        val result = assign(listOf(9, 8, 11, 12), listOf(10, 12, 9, 13), setOf(10))
+        assertEquals(listOf(9, 13, null, 12), result)
+        assertEquals(1, result.count { it == 12 })
+    }
+
+    @Test
+    fun `reversing direction reuses useful work regardless of its old slot`() {
+        assertEquals(
+            listOf(8, 9, 6, 5),
+            assign(listOf(8, 9, 12, 13), listOf(6, 8, 5, 9, 4, 10, 3, 11), emptySet())
+        )
+    }
+
+    @Test
+    fun `near pages take priority when old tasks no longer match`() {
+        assertEquals(listOf(19, 21), assign(listOf(8, 12), listOf(19, 21, 18, 22), emptySet()))
+    }
+
+    @Test
+    fun `suspending work keeps useful renders and starts no replacements`() {
+        assertEquals(
+            listOf(9, null, null, 12),
+            EpubFrameRenderAssignmentPolicy.assign(listOf(9, 8, 11, 12), listOf(10, 12, 9, 13), emptySet(), true)
+        )
+    }
+
+    @Test
+    fun `cached and duplicate targets never get a redundant renderer`() {
+        assertEquals(
+            listOf(13, 12, null, null),
+            assign(listOf(10, 12, 12, null), listOf(10, 12, 12, 13), setOf(10))
+        )
+    }
+
+    @Test
+    fun `a long sequence of turns retains in flight next pages without starvation`() {
+        var current: List<Int?> = listOf(8, 9, 11, 12)
+        for (page in 11..40) {
+            val wanted = (1..4).flatMap { listOf(page - it, page + it) }
+            val cached = setOf(page - 1) // Outgoing animation source is available immediately.
+            val retained = current.filterNotNull().filter { it in wanted && it !in cached }
+            val next = assign(current, wanted, cached)
+            retained.forEach { target -> assertEquals(current.indexOf(target), next.indexOf(target)) }
+            assertEquals(next.filterNotNull().distinct(), next.filterNotNull())
+            assertTrue(next.contains(page + 1))
+            // Finish the nearest request, allowing the idle worker to warm farther ahead.
+            current = next.map { it.takeUnless { target -> target == page + 1 } }
+        }
+    }
+
+    private fun assign(current: List<Int?>, wanted: List<Int>, cached: Set<Int>): List<Int?> =
+        EpubFrameRenderAssignmentPolicy.assign(current, wanted, cached, suspended = false)
+
+    @Test
+    fun `four empty workers start only one cold chapter`() {
+        val result = EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf<Int?>(null, null, null, null),
+            wanted = listOf(1, 2, 3, 4), cached = emptySet(), suspended = false,
+            reusable = { _, _ -> false }
+        )
+        assertEquals(listOf(1, null, null, null), result)
+    }
+
+    @Test
+    fun `one warm chapter serves successive pages without loading extra copies`() {
+        val warm = mutableSetOf<Int>()
+        var completed = 0
+        val wanted = (1..8).toList()
+        val cached = mutableSetOf<Int>()
+        repeat(8) {
+            val result = EpubFrameRenderAssignmentPolicy.assign(
+                current = List<Int?>(4) { null }, wanted = wanted,
+                cached = cached, suspended = false, reusable = { index, _ -> index in warm }
+            )
+            assertEquals(1, result.count { it != null })
+            assertEquals(completed + 1, result[0])
+            warm.add(0)
+            cached.add(checkNotNull(result[0]))
+            completed++
+        }
+        assertEquals(wanted.toSet(), cached)
+    }
+
+    @Test
+    fun `a busy warm chapter does not create cold duplicates`() {
+        assertEquals(
+            listOf(2, null, null, null),
+            EpubFrameRenderAssignmentPolicy.assign(
+                current = listOf(2, null, null, null), wanted = listOf(1, 2, 3, 4),
+                cached = emptySet(), suspended = false, reusable = { index, _ -> index == 0 }
+            )
+        )
+    }
+
+    @Test
+    fun `warm frames can finish while one other chapter starts`() {
+        val result = EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf<Int?>(null, null, null, null),
+            wanted = listOf(2, 11, 12, 3), cached = emptySet(), suspended = false,
+            reusable = { index, target -> index == 0 && target < 10 }
+        )
+        assertEquals(listOf(2, 11, null, null), result)
+    }
+
+    @Test
+    fun `page changes keep needed cold document loading instead of restarting`() {
+        for (page in 3..8) {
+            val result = EpubFrameRenderAssignmentPolicy.assign(
+                current = listOf(1, null, null, null), wanted = listOf(page, page + 1),
+                cached = emptySet(), suspended = false, reusable = { _, _ -> false },
+                sameDocument = { first, second -> first / 10 == second / 10 }
+            )
+            assertEquals(listOf(1, null, null, null), result)
+        }
+    }
+
+    @Test
+    fun `a no longer needed cold document gives way to the new chapter`() {
+        assertEquals(
+            listOf(11, null),
+            EpubFrameRenderAssignmentPolicy.assign(
+                current = listOf(1, null), wanted = listOf(11, 12), cached = emptySet(), suspended = false,
+                reusable = { _, _ -> false }, sameDocument = { first, second -> first / 10 == second / 10 }
+            )
+        )
+    }
+
+    @Test
+    fun `duplicate cold targets retain only one worker`() {
+        val result = EpubFrameRenderAssignmentPolicy.assign(
+            current = listOf(1, 1, null), wanted = listOf(1, 2, 3), cached = emptySet(), suspended = false,
+            reusable = { _, _ -> false }, sameDocument = { _, _ -> true }
+        )
+        assertEquals(listOf(1, null, null), result)
+    }
+}

@@ -1,1 +1,89 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC4qCmltcG9ydCBvcmcuanVuaXQuUnVsZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IG9yZy5qdW5pdC5ydWxlcy5UZW1wb3JhcnlGb2xkZXIKaW1wb3J0IGphdmEuaW8uRmlsZQoKY2xhc3MgRXB1YlNuYXBzaG90RGlza1N0b3JlVGVzdCB7CiAgICBAZ2V0OlJ1bGUgdmFsIHRlbXBvcmFyeSA9IFRlbXBvcmFyeUZvbGRlcigpCiAgICBwcml2YXRlIHZhbCBrZXkgPSBFcHViU25hcHNob3REb2N1bWVudEtleS5jcmVhdGUoImJvb2s6Ly8xIiwgImFjdHVhbCBzb3VyY2UiLCAidGhlbWUiLCAidmlld3BvcnQiLCAiZmllbGRzIikKICAgIHByaXZhdGUgdmFsIHBpeGVscyA9IEVwdWJTbmFwc2hvdERpc2tTdG9yZS5QaXhlbHMoMjAsIDMwLCBCeXRlQXJyYXkoMjQwMCkgeyAoaXQgKiAxNykudG9CeXRlKCkgfSkKCiAgICBAVGVzdCBmdW4gYGEgbmV3IHN0b3JlIHJlc3RvcmVzIGV4YWN0IHBpeGVscyBvbmx5IGZvciB0aGUgc2FtZSBjb250ZW50IGxheW91dCBwYWdlIGFuZCBjb3VudGAoKSB7CiAgICAgICAgdmFsIGRpcmVjdG9yeSA9IHRlbXBvcmFyeS5uZXdGb2xkZXIoKQogICAgICAgIGFzc2VydFRydWUoRXB1YlNuYXBzaG90RGlza1N0b3JlKGRpcmVjdG9yeSkud3JpdGUoa2V5LCAyLCAxMiwgcGl4ZWxzKSkKICAgICAgICB2YWwgcmVzdG9yZWQgPSBFcHViU25hcHNob3REaXNrU3RvcmUoZGlyZWN0b3J5KS5yZWFkKGtleSwgMiwgMTIsIDIwLCAzMCkKICAgICAgICBhc3NlcnROb3ROdWxsKHJlc3RvcmVkKQogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKHBpeGVscy5ieXRlcywgcmVzdG9yZWQhIS5ieXRlcykKICAgICAgICBhc3NlcnROdWxsKEVwdWJTbmFwc2hvdERpc2tTdG9yZShkaXJlY3RvcnkpLnJlYWQoa2V5LCAzLCAxMiwgMjAsIDMwKSkKICAgICAgICBhc3NlcnROdWxsKEVwdWJTbmFwc2hvdERpc2tTdG9yZShkaXJlY3RvcnkpLnJlYWQoCiAgICAgICAgICAgIEVwdWJTbmFwc2hvdERvY3VtZW50S2V5LmNyZWF0ZSgiYm9vazovLzEiLCAibmV3IHNvdXJjZSIsICJ0aGVtZSIsICJ2aWV3cG9ydCIsICJmaWVsZHMiKSwgMiwgMTIsIDIwLCAzMCkpCiAgICAgICAgYXNzZXJ0TnVsbChFcHViU25hcHNob3REaXNrU3RvcmUoZGlyZWN0b3J5KS5yZWFkKGtleSwgMiwgMTMsIDIwLCAzMCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBzb3VyY2UgdGhlbWUgc2FmZSBpbnNldHMgZm9udHMgYW5kIGNocm9tZSBhbGwgaW52YWxpZGF0ZSBzdGFibGUga2V5c2AoKSB7CiAgICAgICAgdmFsIGlucHV0cyA9IGFycmF5T2YoInNvdXJjZSIsICJ0ZW1wbGF0ZSIsICIxMDgweDI0MDAgdG9wPTcyIiwgImZvbnQtdjEiLCAiMTI6MDEiKQogICAgICAgIHZhbCBvcmlnaW5hbCA9IEVwdWJTbmFwc2hvdERvY3VtZW50S2V5LmNyZWF0ZSgiYm9vayIsICppbnB1dHMpCiAgICAgICAgaW5wdXRzLmluZGljZXMuZm9yRWFjaCB7IGluZGV4IC0+CiAgICAgICAgICAgIGFzc2VydE5vdEVxdWFscyhvcmlnaW5hbCwgRXB1YlNuYXBzaG90RG9jdW1lbnRLZXkuY3JlYXRlKCJib29rIiwgKmlucHV0cy5jb3B5T2YoKS5hbHNvIHsgaXRbaW5kZXhdICs9ICJjaGFuZ2VkIiB9KSkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0Tm90RXF1YWxzKG9yaWdpbmFsLCBFcHViU25hcHNob3REb2N1bWVudEtleS5jcmVhdGUoImFub3RoZXItYm9vayIsICppbnB1dHMpKQogICAgICAgIGFzc2VydE5vdEVxdWFscyhFcHViU25hcHNob3REb2N1bWVudEtleS5jcmVhdGUoImJvb2siLCAiYWIiLCAiYyIpLCBFcHViU25hcHNob3REb2N1bWVudEtleS5jcmVhdGUoImJvb2siLCAiYSIsICJiYyIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgY29ycnVwdCB0cnVuY2F0ZWQgYW5kIHdyb25nIHNpemUgZW50cmllcyBhcmUgbWlzc2VzIGFuZCBjYW4gYmUgcmVwbGFjZWRgKCkgewogICAgICAgIHZhbCBkaXJlY3RvcnkgPSB0ZW1wb3JhcnkubmV3Rm9sZGVyKCkKICAgICAgICB2YWwgc3RvcmUgPSBFcHViU25hcHNob3REaXNrU3RvcmUoZGlyZWN0b3J5KQogICAgICAgIGFzc2VydFRydWUoc3RvcmUud3JpdGUoa2V5LCAwLCA0LCBwaXhlbHMpKQogICAgICAgIHZhbCBmaWxlID0gZGlyZWN0b3J5Lmxpc3RGaWxlcygpISEuc2luZ2xlKCkKICAgICAgICB2YWwgZW5jb2RlZCA9IGZpbGUucmVhZEJ5dGVzKCkKICAgICAgICBmaWxlLndyaXRlQnl0ZXMoZW5jb2RlZC5jb3B5T2YoZW5jb2RlZC5zaXplIC0gNSkpCiAgICAgICAgYXNzZXJ0TnVsbChzdG9yZS5yZWFkKGtleSwgMCwgNCwgMjAsIDMwKSkKICAgICAgICBhc3NlcnRGYWxzZShmaWxlLmV4aXN0cygpKQogICAgICAgIGFzc2VydFRydWUoc3RvcmUud3JpdGUoa2V5LCAwLCA0LCBwaXhlbHMpKQogICAgICAgIGZpbGUud3JpdGVCeXRlcyhmaWxlLnJlYWRCeXRlcygpLmFsc28geyBpdFtpdC5zaXplIC0gOF0gPSAoaXRbaXQuc2l6ZSAtIDhdLnRvSW50KCkgeG9yIDEpLnRvQnl0ZSgpIH0pCiAgICAgICAgYXNzZXJ0TnVsbChzdG9yZS5yZWFkKGtleSwgMCwgNCwgMjAsIDMwKSkKICAgICAgICBhc3NlcnRUcnVlKHN0b3JlLndyaXRlKGtleSwgMCwgNCwgcGl4ZWxzKSkKICAgICAgICBhc3NlcnROdWxsKHN0b3JlLnJlYWQoa2V5LCAwLCA0LCAzMCwgMjApKQogICAgICAgIGFzc2VydEZhbHNlKHN0b3JlLndyaXRlKGtleSwgMCwgNCwgcGl4ZWxzLmNvcHkoYnl0ZXMgPSBCeXRlQXJyYXkoMSkpKSkKICAgICAgICBhc3NlcnROdWxsKEVwdWJTbmFwc2hvdERpc2tTdG9yZS52YWxpZFNpemUoSW50Lk1BWF9WQUxVRSwgSW50Lk1BWF9WQUxVRSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBmaXZlIHJlY2VudCBmcmFtZXMgc3Vydml2ZSBhIHJlb3BlbiBhbmQgcXVvdGFzIGV2aWN0IG9sZGVyIGJvb2tzYCgpIHsKICAgICAgICB2YWwgZGlyZWN0b3J5ID0gdGVtcG9yYXJ5Lm5ld0ZvbGRlcigpCiAgICAgICAgdmFyIGNsb2NrID0gMV83MDBfMDAwXzAwMF8wMDBMCiAgICAgICAgdmFsIHN0b3JlID0gRXB1YlNuYXBzaG90RGlza1N0b3JlKGRpcmVjdG9yeSwgbm93ID0geyBjbG9jaysrIH0pCiAgICAgICAgZm9yIChwYWdlIGluIDAuLjYpIGFzc2VydFRydWUoc3RvcmUud3JpdGUoa2V5LCBwYWdlLCAyMCwgcGl4ZWxzKSkKICAgICAgICBhc3NlcnRFcXVhbHMoNSwgZGlyZWN0b3J5Lmxpc3RGaWxlcygpISEuc2l6ZSkKICAgICAgICBhc3NlcnROdWxsKHN0b3JlLnJlYWQoa2V5LCAwLCAyMCwgMjAsIDMwKSkKICAgICAgICBmb3IgKHBhZ2UgaW4gMi4uNikgYXNzZXJ0Tm90TnVsbChzdG9yZS5yZWFkKGtleSwgcGFnZSwgMjAsIDIwLCAzMCkpCiAgICAgICAgdmFsIGVudHJ5U2l6ZSA9IGRpcmVjdG9yeS5saXN0RmlsZXMoKSEhLmZpcnN0KCkubGVuZ3RoKCkKICAgICAgICB2YWwgbGltaXRlZCA9IEVwdWJTbmFwc2hvdERpc2tTdG9yZShkaXJlY3RvcnksIGJ5dGVMaW1pdCA9IGVudHJ5U2l6ZSAqIDIsIG5vdyA9IHsgY2xvY2srKyB9KQogICAgICAgIGFzc2VydFRydWUobGltaXRlZC53cml0ZShFcHViU25hcHNob3REb2N1bWVudEtleS5jcmVhdGUoIm90aGVyIiwgImRvY3VtZW50IiksIDAsIDEsIHBpeGVscykpCiAgICAgICAgYXNzZXJ0VHJ1ZShkaXJlY3RvcnkubGlzdEZpbGVzKCkhIS5zdW1PZihGaWxlOjpsZW5ndGgpIDw9IGVudHJ5U2l6ZSAqIDIpCiAgICB9CgogICAgQFRlc3QgZnVuIGBwYXJ0aWFsIHRlbXBvcmFyeSBmaWxlcyBhcmUgbmV2ZXIgdmlzaWJsZSBhcyBjb21wbGV0ZWQgc25hcHNob3RzYCgpIHsKICAgICAgICB2YWwgZGlyZWN0b3J5ID0gdGVtcG9yYXJ5Lm5ld0ZvbGRlcigpCiAgICAgICAgRmlsZShkaXJlY3RvcnksICJlcHViLWZyYW1lLWludGVycnVwdGVkLnRtcCIpLndyaXRlVGV4dCgiaW5jb21wbGV0ZSIpCiAgICAgICAgdmFsIHN0b3JlID0gRXB1YlNuYXBzaG90RGlza1N0b3JlKGRpcmVjdG9yeSkKICAgICAgICBhc3NlcnROdWxsKHN0b3JlLnJlYWQoa2V5LCAwLCAxLCAyMCwgMzApKQogICAgICAgIGFzc2VydFRydWUoc3RvcmUud3JpdGUoa2V5LCAwLCAxLCBwaXhlbHMpKQogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKHBpeGVscy5ieXRlcywgc3RvcmUucmVhZChrZXksIDAsIDEsIDIwLCAzMCkhIS5ieXRlcykKICAgIH0KCiAgICBAVGVzdCBmdW4gYHJhdyBjb3BpZXMgYXJlIGJvdW5kZWQgYW5kIGEgbGF0ZSBkdXBsaWNhdGUgcmVsZWFzZSBjYW5ub3QgcmVsZWFzZSB0aGUgbmV3IG93bmVyYCgpIHsKICAgICAgICB2YWwgYnVkZ2V0ID0gRXB1YlNuYXBzaG90QnVmZmVyQnVkZ2V0KDEwMCkKICAgICAgICBhc3NlcnROdWxsKGJ1ZGdldC5hY3F1aXJlKDEwMSkpCiAgICAgICAgdmFsIGZpcnN0ID0gYnVkZ2V0LmFjcXVpcmUoMTAwKSEhCiAgICAgICAgYXNzZXJ0TnVsbChidWRnZXQuYWNxdWlyZSgxKSkKICAgICAgICBmaXJzdC5jbG9zZSgpCiAgICAgICAgdmFsIHNlY29uZCA9IGJ1ZGdldC5hY3F1aXJlKDYwKSEhCiAgICAgICAgZmlyc3QuY2xvc2UoKQogICAgICAgIGFzc2VydE51bGwoYnVkZ2V0LmFjcXVpcmUoNDApKQogICAgICAgIHNlY29uZC5jbG9zZSgpCiAgICAgICAgYXNzZXJ0Tm90TnVsbChidWRnZXQuYWNxdWlyZSgxMDApKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.*
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.io.File
+
+class EpubSnapshotDiskStoreTest {
+    @get:Rule val temporary = TemporaryFolder()
+    private val key = EpubSnapshotDocumentKey.create("book://1", "actual source", "theme", "viewport", "fields")
+    private val pixels = EpubSnapshotDiskStore.Pixels(20, 30, ByteArray(2400) { (it * 17).toByte() })
+
+    @Test fun `a new store restores exact pixels only for the same content layout page and count`() {
+        val directory = temporary.newFolder()
+        assertTrue(EpubSnapshotDiskStore(directory).write(key, 2, 12, pixels))
+        val restored = EpubSnapshotDiskStore(directory).read(key, 2, 12, 20, 30)
+        assertNotNull(restored)
+        assertArrayEquals(pixels.bytes, restored!!.bytes)
+        assertNull(EpubSnapshotDiskStore(directory).read(key, 3, 12, 20, 30))
+        assertNull(EpubSnapshotDiskStore(directory).read(
+            EpubSnapshotDocumentKey.create("book://1", "new source", "theme", "viewport", "fields"), 2, 12, 20, 30))
+        assertNull(EpubSnapshotDiskStore(directory).read(key, 2, 13, 20, 30))
+    }
+
+    @Test fun `source theme safe insets fonts and chrome all invalidate stable keys`() {
+        val inputs = arrayOf("source", "template", "1080x2400 top=72", "font-v1", "12:01")
+        val original = EpubSnapshotDocumentKey.create("book", *inputs)
+        inputs.indices.forEach { index ->
+            assertNotEquals(original, EpubSnapshotDocumentKey.create("book", *inputs.copyOf().also { it[index] += "changed" }))
+        }
+        assertNotEquals(original, EpubSnapshotDocumentKey.create("another-book", *inputs))
+        assertNotEquals(EpubSnapshotDocumentKey.create("book", "ab", "c"), EpubSnapshotDocumentKey.create("book", "a", "bc"))
+    }
+
+    @Test fun `corrupt truncated and wrong size entries are misses and can be replaced`() {
+        val directory = temporary.newFolder()
+        val store = EpubSnapshotDiskStore(directory)
+        assertTrue(store.write(key, 0, 4, pixels))
+        val file = directory.listFiles()!!.single()
+        val encoded = file.readBytes()
+        file.writeBytes(encoded.copyOf(encoded.size - 5))
+        assertNull(store.read(key, 0, 4, 20, 30))
+        assertFalse(file.exists())
+        assertTrue(store.write(key, 0, 4, pixels))
+        file.writeBytes(file.readBytes().also { it[it.size - 8] = (it[it.size - 8].toInt() xor 1).toByte() })
+        assertNull(store.read(key, 0, 4, 20, 30))
+        assertTrue(store.write(key, 0, 4, pixels))
+        assertNull(store.read(key, 0, 4, 30, 20))
+        assertFalse(store.write(key, 0, 4, pixels.copy(bytes = ByteArray(1))))
+        assertNull(EpubSnapshotDiskStore.validSize(Int.MAX_VALUE, Int.MAX_VALUE))
+    }
+
+    @Test fun `five recent frames survive a reopen and quotas evict older books`() {
+        val directory = temporary.newFolder()
+        var clock = 1_700_000_000_000L
+        val store = EpubSnapshotDiskStore(directory, now = { clock++ })
+        for (page in 0..6) assertTrue(store.write(key, page, 20, pixels))
+        assertEquals(5, directory.listFiles()!!.size)
+        assertNull(store.read(key, 0, 20, 20, 30))
+        for (page in 2..6) assertNotNull(store.read(key, page, 20, 20, 30))
+        val entrySize = directory.listFiles()!!.first().length()
+        val limited = EpubSnapshotDiskStore(directory, byteLimit = entrySize * 2, now = { clock++ })
+        assertTrue(limited.write(EpubSnapshotDocumentKey.create("other", "document"), 0, 1, pixels))
+        assertTrue(directory.listFiles()!!.sumOf(File::length) <= entrySize * 2)
+    }
+
+    @Test fun `partial temporary files are never visible as completed snapshots`() {
+        val directory = temporary.newFolder()
+        File(directory, "epub-frame-interrupted.tmp").writeText("incomplete")
+        val store = EpubSnapshotDiskStore(directory)
+        assertNull(store.read(key, 0, 1, 20, 30))
+        assertTrue(store.write(key, 0, 1, pixels))
+        assertArrayEquals(pixels.bytes, store.read(key, 0, 1, 20, 30)!!.bytes)
+    }
+
+    @Test fun `raw copies are bounded and a late duplicate release cannot release the new owner`() {
+        val budget = EpubSnapshotBufferBudget(100)
+        assertNull(budget.acquire(101))
+        val first = budget.acquire(100)!!
+        assertNull(budget.acquire(1))
+        first.close()
+        val second = budget.acquire(60)!!
+        first.close()
+        assertNull(budget.acquire(40))
+        second.close()
+        assertNotNull(budget.acquire(100))
+    }
+}

@@ -1,1 +1,37 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wcmVmcwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLndpZGdldC5UZXh0VmlldwppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5FZGl0VGV4dFByZWZlcmVuY2UuT25CaW5kRWRpdFRleHRMaXN0ZW5lcgppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlVmlld0hvbGRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hY2NlbnRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hcHBseVRpbnQKCmNsYXNzIEVkaXRUZXh0UHJlZmVyZW5jZShjb250ZXh0OiBDb250ZXh0LCBhdHRyczogQXR0cmlidXRlU2V0KSA6CiAgICBhbmRyb2lkeC5wcmVmZXJlbmNlLkVkaXRUZXh0UHJlZmVyZW5jZShjb250ZXh0LCBhdHRycykgewoKICAgIHByaXZhdGUgdmFyIG1PbkJpbmRFZGl0VGV4dExpc3RlbmVyOiBPbkJpbmRFZGl0VGV4dExpc3RlbmVyPyA9IG51bGwKICAgIHByaXZhdGUgdmFsIG9uQmluZEVkaXRUZXh0TGlzdGVuZXIgPSBPbkJpbmRFZGl0VGV4dExpc3RlbmVyIHsgZWRpdFRleHQgLT4KICAgICAgICBlZGl0VGV4dC5hcHBseVRpbnQoY29udGV4dC5hY2NlbnRDb2xvcikKICAgICAgICBtT25CaW5kRWRpdFRleHRMaXN0ZW5lcj8ub25CaW5kRWRpdFRleHQoZWRpdFRleHQpCiAgICB9CgogICAgaW5pdCB7CiAgICAgICAgLy8gaXNQZXJzaXN0ZW50ID0gdHJ1ZQogICAgICAgIGxheW91dFJlc291cmNlID0gUi5sYXlvdXQudmlld19wcmVmZXJlbmNlCiAgICAgICAgc3VwZXIuc2V0T25CaW5kRWRpdFRleHRMaXN0ZW5lcihvbkJpbmRFZGl0VGV4dExpc3RlbmVyKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkJpbmRWaWV3SG9sZGVyKGhvbGRlcjogUHJlZmVyZW5jZVZpZXdIb2xkZXIpIHsKICAgICAgICBzdXBlci5vbkJpbmRWaWV3SG9sZGVyKGhvbGRlcikKICAgICAgICBQcmVmZXJlbmNlLmJpbmRWaWV3PFRleHRWaWV3Pihjb250ZXh0LCBob2xkZXIsIGljb24sIHRpdGxlLCBzdW1tYXJ5LCBudWxsLCBudWxsKQogICAgICAgIFByZWZlcmVuY2VJdGVtU3R5bGUuYXBwbHkodGhpcywgaG9sZGVyKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRPbkJpbmRFZGl0VGV4dExpc3RlbmVyKG9uQmluZEVkaXRUZXh0TGlzdGVuZXI6IE9uQmluZEVkaXRUZXh0TGlzdGVuZXI/KSB7CiAgICAgICAgbU9uQmluZEVkaXRUZXh0TGlzdGVuZXIgPSBvbkJpbmRFZGl0VGV4dExpc3RlbmVyCiAgICB9Cgp9Cg==
+package io.legado.app.lib.prefs
+
+import android.content.Context
+import android.util.AttributeSet
+import android.widget.TextView
+import androidx.preference.EditTextPreference.OnBindEditTextListener
+import androidx.preference.PreferenceViewHolder
+import io.legado.app.R
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.utils.applyTint
+
+class EditTextPreference(context: Context, attrs: AttributeSet) :
+    androidx.preference.EditTextPreference(context, attrs) {
+
+    private var mOnBindEditTextListener: OnBindEditTextListener? = null
+    private val onBindEditTextListener = OnBindEditTextListener { editText ->
+        editText.applyTint(context.accentColor)
+        mOnBindEditTextListener?.onBindEditText(editText)
+    }
+
+    init {
+        // isPersistent = true
+        layoutResource = R.layout.view_preference
+        super.setOnBindEditTextListener(onBindEditTextListener)
+    }
+
+    override fun onBindViewHolder(holder: PreferenceViewHolder) {
+        super.onBindViewHolder(holder)
+        Preference.bindView<TextView>(context, holder, icon, title, summary, null, null)
+        PreferenceItemStyle.apply(this, holder)
+    }
+
+    override fun setOnBindEditTextListener(onBindEditTextListener: OnBindEditTextListener?) {
+        mOnBindEditTextListener = onBindEditTextListener
+    }
+
+}

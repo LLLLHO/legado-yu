@@ -1,1 +1,71 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5hbmFseXplUnVsZS5BbmFseXplVXJsCmltcG9ydCBqYXZhLm5ldC5VUkwKaW1wb3J0IGphdmEudXRpbC5yZWdleC5QYXR0ZXJuCgpAU3VwcHJlc3MoIlJlZ0V4cFJlZHVuZGFudEVzY2FwZSIpCm9iamVjdCBIdG1sRm9ybWF0dGVyIHsKICAgIHByaXZhdGUgdmFsIG5ic3BSZWdleCA9ICIoJm5ic3A7KSsiLnRvUmVnZXgoKQogICAgcHJpdmF0ZSB2YWwgZXNwUmVnZXggPSAiKCZlbnNwO3wmZW1zcDspIi50b1JlZ2V4KCkKICAgIHByaXZhdGUgdmFsIG5vUHJpbnRSZWdleCA9ICIoJnRoaW5zcDt8Jnp3bmo7fCZ6d2o7fFx1MjAwOXxcdTIwMEN8XHUyMDBEKSIudG9SZWdleCgpCiAgICBwcml2YXRlIHZhbCB3cmFwSHRtbFJlZ2V4ID0gIjwvPyg/OmRpdnxwfGJyfGhyfGhcXGR8YXJ0aWNsZXxkZHxkbClbXj5dKj4iLnRvUmVnZXgoKQogICAgcHJpdmF0ZSB2YWwgY29tbWVudFJlZ2V4ID0gIjwhLS1bXj5dKi0tPiIudG9SZWdleCgpIC8v5rOo6YeKCiAgICBwcml2YXRlIHZhbCBub3RJbWdIdG1sUmVnZXggPSAiPC8/KD8haW1nKVthLXpBLVpdKyg/PVsgPl0pW148Pl0qPiIudG9SZWdleCgpCiAgICBwcml2YXRlIHZhbCBvdGhlckh0bWxSZWdleCA9ICI8Lz9bYS16QS1aXSsoPz1bID5dKVtePD5dKj4iLnRvUmVnZXgoKQogICAgcHJpdmF0ZSB2YWwgZm9ybWF0SW1hZ2VQYXR0ZXJuID0gUGF0dGVybi5jb21waWxlKAogICAgICAgICI8aW1nW14+XSpcXHNzcmNcXHMqPVxccypbJ1wiXShbXidcIns+XSpcXHsoPzpbXnt9XXxcXHtbXn0+XStcXH0pK1xcfSlbJ1wiXVtePl0qPnw8aW1nW14+XSpcXHNkYXRhLSg/OnNyY3xvcmlnaW5hbHxzcmNzZXQpXFxzKj1cXHMqWydcIl0oW14nXCI+XSspWydcIl1bXj5dKj58PGltZ1tePl0qXFxzc3JjXFxzKj1cXHMqXCIoW15cIj5dKylcIltePl0qPnw8aW1nW14+XSpcXHMoPzpkYXRhLVtePT5dKnxzcmMpPVxccypbJ1wiXShbXidcIj5dKilbJ1wiXVtePl0qPiIsCiAgICAgICAgUGF0dGVybi5DQVNFX0lOU0VOU0lUSVZFCiAgICApCiAgICBwcml2YXRlIHZhbCBpbmRlbnQxUmVnZXggPSAiXFxzKlxcbitcXHMqIi50b1JlZ2V4KCkKICAgIHByaXZhdGUgdmFsIGluZGVudDJSZWdleCA9ICJeW1xcblxcc10rIi50b1JlZ2V4KCkKICAgIHByaXZhdGUgdmFsIGxhc3RSZWdleCA9ICJbXFxuXFxzXSskIi50b1JlZ2V4KCkKCiAgICBmdW4gZm9ybWF0KGh0bWw6IFN0cmluZz8sIG90aGVyUmVnZXg6IFJlZ2V4ID0gb3RoZXJIdG1sUmVnZXgpOiBTdHJpbmcgewogICAgICAgIGh0bWwgPzogcmV0dXJuICIiCiAgICAgICAgcmV0dXJuIGh0bWwucmVwbGFjZShuYnNwUmVnZXgsICIgIikKICAgICAgICAgICAgLnJlcGxhY2UoZXNwUmVnZXgsICIgIikKICAgICAgICAgICAgLnJlcGxhY2Uobm9QcmludFJlZ2V4LCAiIikKICAgICAgICAgICAgLnJlcGxhY2Uod3JhcEh0bWxSZWdleCwgIlxuIikKICAgICAgICAgICAgLnJlcGxhY2UoY29tbWVudFJlZ2V4LCAiIikKICAgICAgICAgICAgLnJlcGxhY2Uob3RoZXJSZWdleCwgIiIpCiAgICAgICAgICAgIC5yZXBsYWNlKGluZGVudDFSZWdleCwgIlxu44CA44CAIikKICAgICAgICAgICAgLnJlcGxhY2UoaW5kZW50MlJlZ2V4LCAi44CA44CAIikKICAgICAgICAgICAgLnJlcGxhY2UobGFzdFJlZ2V4LCAiIikKICAgIH0KCiAgICBmdW4gZm9ybWF0S2VlcEltZyhodG1sOiBTdHJpbmc/LCByZWRpcmVjdFVybDogVVJMPyA9IG51bGwpOiBTdHJpbmcgewogICAgICAgIGh0bWwgPzogcmV0dXJuICIiCiAgICAgICAgdmFsIGtlZXBJbWdIdG1sID0gZm9ybWF0KGh0bWwsIG5vdEltZ0h0bWxSZWdleCkKCiAgICAgICAgLy/mraPliJnnmoTigJx84oCd5aSE5LqO6aG256uv6ICM5LiN5aSE5LqO77yI77yJ5Lit5pe277yM5YW35pyJ57G75Ly8fHznmoTnhpTmlq3mlYjmnpzvvIzmlYXku6XmraTmnLrliLbnroDljJbljp/mnaXnmoTku6PnoIEKICAgICAgICB2YWwgbWF0Y2hlciA9IGZvcm1hdEltYWdlUGF0dGVybi5tYXRjaGVyKGtlZXBJbWdIdG1sKQogICAgICAgIHZhciBhcHBlbmRQb3MgPSAwCiAgICAgICAgdmFsIHNiID0gU3RyaW5nQnVpbGRlcigpCiAgICAgICAgd2hpbGUgKG1hdGNoZXIuZmluZCgpKSB7CiAgICAgICAgICAgIHZhciBwYXJhbSA9ICIiCiAgICAgICAgICAgIHNiLmFwcGVuZCgKICAgICAgICAgICAgICAgIGtlZXBJbWdIdG1sLnN1YnN0cmluZyhhcHBlbmRQb3MsIG1hdGNoZXIuc3RhcnQoKSksICI8aW1nIHNyYz1cIiR7CiAgICAgICAgICAgICAgICAgICAgTmV0d29ya1V0aWxzLmdldEFic29sdXRlVVJMKAogICAgICAgICAgICAgICAgICAgICAgICByZWRpcmVjdFVybCwKICAgICAgICAgICAgICAgICAgICAgICAgbWF0Y2hlci5ncm91cCgxKT8ubGV0IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCB1cmxNYXRjaGVyID0gQW5hbHl6ZVVybC5wYXJhbVBhdHRlcm4ubWF0Y2hlcihpdCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmICh1cmxNYXRjaGVyLmZpbmQoKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBhcmFtID0gJywnICsgaXQuc3Vic3RyaW5nKHVybE1hdGNoZXIuZW5kKCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaXQuc3Vic3RyaW5nKDAsIHVybE1hdGNoZXIuc3RhcnQoKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSBpdAogICAgICAgICAgICAgICAgICAgICAgICB9ID86IG1hdGNoZXIuZ3JvdXAoMikgPzogbWF0Y2hlci5ncm91cCgzKSA/OiBtYXRjaGVyLmdyb3VwKDQpISEKICAgICAgICAgICAgICAgICAgICApICsgcGFyYW0KICAgICAgICAgICAgICAgIH1cIj4iCiAgICAgICAgICAgICkKICAgICAgICAgICAgYXBwZW5kUG9zID0gbWF0Y2hlci5lbmQoKQogICAgICAgIH0KICAgICAgICBpZiAoYXBwZW5kUG9zIDwga2VlcEltZ0h0bWwubGVuZ3RoKSBzYi5hcHBlbmQoCiAgICAgICAgICAgIGtlZXBJbWdIdG1sLnN1YnN0cmluZygKICAgICAgICAgICAgICAgIGFwcGVuZFBvcywKICAgICAgICAgICAgICAgIGtlZXBJbWdIdG1sLmxlbmd0aAogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIHJldHVybiBzYi50b1N0cmluZygpCiAgICB9Cn0K
+package io.legado.app.utils
+
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import java.net.URL
+import java.util.regex.Pattern
+
+@Suppress("RegExpRedundantEscape")
+object HtmlFormatter {
+    private val nbspRegex = "(&nbsp;)+".toRegex()
+    private val espRegex = "(&ensp;|&emsp;)".toRegex()
+    private val noPrintRegex = "(&thinsp;|&zwnj;|&zwj;|\u2009|\u200C|\u200D)".toRegex()
+    private val wrapHtmlRegex = "</?(?:div|p|br|hr|h\\d|article|dd|dl)[^>]*>".toRegex()
+    private val commentRegex = "<!--[^>]*-->".toRegex() //注释
+    private val notImgHtmlRegex = "</?(?!img)[a-zA-Z]+(?=[ >])[^<>]*>".toRegex()
+    private val otherHtmlRegex = "</?[a-zA-Z]+(?=[ >])[^<>]*>".toRegex()
+    private val formatImagePattern = Pattern.compile(
+        "<img[^>]*\\ssrc\\s*=\\s*['\"]([^'\"{>]*\\{(?:[^{}]|\\{[^}>]+\\})+\\})['\"][^>]*>|<img[^>]*\\sdata-(?:src|original|srcset)\\s*=\\s*['\"]([^'\">]+)['\"][^>]*>|<img[^>]*\\ssrc\\s*=\\s*\"([^\">]+)\"[^>]*>|<img[^>]*\\s(?:data-[^=>]*|src)=\\s*['\"]([^'\">]*)['\"][^>]*>",
+        Pattern.CASE_INSENSITIVE
+    )
+    private val indent1Regex = "\\s*\\n+\\s*".toRegex()
+    private val indent2Regex = "^[\\n\\s]+".toRegex()
+    private val lastRegex = "[\\n\\s]+$".toRegex()
+
+    fun format(html: String?, otherRegex: Regex = otherHtmlRegex): String {
+        html ?: return ""
+        return html.replace(nbspRegex, " ")
+            .replace(espRegex, " ")
+            .replace(noPrintRegex, "")
+            .replace(wrapHtmlRegex, "\n")
+            .replace(commentRegex, "")
+            .replace(otherRegex, "")
+            .replace(indent1Regex, "\n　　")
+            .replace(indent2Regex, "　　")
+            .replace(lastRegex, "")
+    }
+
+    fun formatKeepImg(html: String?, redirectUrl: URL? = null): String {
+        html ?: return ""
+        val keepImgHtml = format(html, notImgHtmlRegex)
+
+        //正则的“|”处于顶端而不处于（）中时，具有类似||的熔断效果，故以此机制简化原来的代码
+        val matcher = formatImagePattern.matcher(keepImgHtml)
+        var appendPos = 0
+        val sb = StringBuilder()
+        while (matcher.find()) {
+            var param = ""
+            sb.append(
+                keepImgHtml.substring(appendPos, matcher.start()), "<img src=\"${
+                    NetworkUtils.getAbsoluteURL(
+                        redirectUrl,
+                        matcher.group(1)?.let {
+                            val urlMatcher = AnalyzeUrl.paramPattern.matcher(it)
+                            if (urlMatcher.find()) {
+                                param = ',' + it.substring(urlMatcher.end())
+                                it.substring(0, urlMatcher.start())
+                            } else it
+                        } ?: matcher.group(2) ?: matcher.group(3) ?: matcher.group(4)!!
+                    ) + param
+                }\">"
+            )
+            appendPos = matcher.end()
+        }
+        if (appendPos < keepImgHtml.length) sb.append(
+            keepImgHtml.substring(
+                appendPos,
+                keepImgHtml.length
+            )
+        )
+        return sb.toString()
+    }
+}

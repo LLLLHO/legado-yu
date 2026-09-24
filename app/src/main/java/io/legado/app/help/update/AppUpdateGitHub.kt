@@ -1,1 +1,85 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAudXBkYXRlCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcENvbnN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbi5Ob1N0YWNrVHJhY2VFeGNlcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb3JvdXRpbmUuQ29yb3V0aW5lCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5uZXdDYWxsUmVzcG9uc2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLm9rSHR0cENsaWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAudGV4dAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uQXJyYXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZnJvbUpzb25PYmplY3QKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQoKQEtlZXAKQFN1cHByZXNzKCJ1bnVzZWQiKQpvYmplY3QgQXBwVXBkYXRlR2l0SHViIDogQXBwVXBkYXRlLkFwcFVwZGF0ZUludGVyZmFjZSB7CgogICAgcHJpdmF0ZSB2YWwgY2hlY2tWYXJpYW50OiBBcHBWYXJpYW50CiAgICAgICAgZ2V0KCkgPSBBcHBWYXJpYW50Lk9GRklDSUFMCgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBnZXRMYXRlc3RSZWxlYXNlKCk6IExpc3Q8QXBwUmVsZWFzZUluZm8+IHsKICAgICAgICB2YWwgcmVwbyA9ICIke0FwcFVwZGF0ZUNvbmZpZy5VUERBVEVfR0lUSFVCX09XTkVSfS8ke0FwcFVwZGF0ZUNvbmZpZy5VUERBVEVfR0lUSFVCX1JFUE99IgogICAgICAgIHZhbCBsYXN0UmVsZWFzZVVybCA9IGlmIChjaGVja1ZhcmlhbnQuaXNCZXRhKCkpIHsKICAgICAgICAgICAgImh0dHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3MvJHJlcG8vcmVsZWFzZXMvdGFncy9sYXRlc3QtYXJtNjQtZGVidWciCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgImh0dHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3MvJHJlcG8vcmVsZWFzZXM/cGVyX3BhZ2U9MTAiCiAgICAgICAgfQogICAgICAgIHZhbCByZXMgPSBva0h0dHBDbGllbnQubmV3Q2FsbFJlc3BvbnNlIHsKICAgICAgICAgICAgdXJsKEFwcFVwZGF0ZUNvbmZpZy5hcHBseUdpdGh1YlByb3h5KGxhc3RSZWxlYXNlVXJsKSkKICAgICAgICB9CiAgICAgICAgaWYgKCFyZXMuaXNTdWNjZXNzZnVsKSB7CiAgICAgICAgICAgIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi6I635Y+W5paw54mI5pys5Ye66ZSZKCR7cmVzLmNvZGV9KSIpCiAgICAgICAgfQogICAgICAgIHZhbCBib2R5ID0gcmVzLmJvZHkudGV4dCgpCiAgICAgICAgaWYgKGJvZHkuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi6I635Y+W5paw54mI5pys5Ye66ZSZIikKICAgICAgICB9CiAgICAgICAgaWYgKCFjaGVja1ZhcmlhbnQuaXNCZXRhKCkpIHsKICAgICAgICAgICAgcmV0dXJuIEdTT04uZnJvbUpzb25BcnJheTxHaXRodWJSZWxlYXNlPihib2R5KQogICAgICAgICAgICAgICAgLmdldE9yRWxzZSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLojrflj5bmlrDniYjmnKzlh7rplJkiICsgaXQubG9jYWxpemVkTWVzc2FnZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC5maWx0ZXJOb3QgeyBpdC5pc1ByZVJlbGVhc2UgfQogICAgICAgICAgICAgICAgLmZsYXRNYXAgeyBpdC5naXRSZWxlYXNlVG9BcHBSZWxlYXNlSW5mbygpIH0KICAgICAgICAgICAgICAgIC5zb3J0ZWRCeURlc2NlbmRpbmcgeyBpdC5jcmVhdGVkQXQgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gR1NPTi5mcm9tSnNvbk9iamVjdDxHaXRodWJSZWxlYXNlPihib2R5KQogICAgICAgICAgICAuZ2V0T3JFbHNlIHsKICAgICAgICAgICAgICAgIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi6I635Y+W5paw54mI5pys5Ye66ZSZIiArIGl0LmxvY2FsaXplZE1lc3NhZ2UpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLmdpdFJlbGVhc2VUb0FwcFJlbGVhc2VJbmZvKCkKICAgICAgICAgICAgLnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0LmNyZWF0ZWRBdCB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGNoZWNrKAogICAgICAgIHNjb3BlOiBDb3JvdXRpbmVTY29wZSwKICAgICk6IENvcm91dGluZTxBcHBVcGRhdGUuVXBkYXRlSW5mbz4gewogICAgICAgIHJldHVybiBDb3JvdXRpbmUuYXN5bmMoc2NvcGUpIHsKICAgICAgICAgICAgY2hlY2tOb3coKQogICAgICAgIH0udGltZW91dCgxMDAwMCkKICAgIH0KCiAgICBzdXNwZW5kIGZ1biBjaGVja05vdygpOiBBcHBVcGRhdGUuVXBkYXRlSW5mbyB7CiAgICAgICAgcmV0dXJuIGdldExhdGVzdFJlbGVhc2UoKQogICAgICAgICAgICAuZmlsdGVyIHsgaXQuYXBwVmFyaWFudCA9PSBjaGVja1ZhcmlhbnQgfQogICAgICAgICAgICAuZmlsdGVyIHsgaXQuc3VwcG9ydHNEZXZpY2VBYmkoKSB9CiAgICAgICAgICAgIC5maXJzdE9yTnVsbCB7CiAgICAgICAgICAgICAgICBpZiAoaXQudmVyc2lvbkNvZGUgPiAwTCkgewogICAgICAgICAgICAgICAgICAgIGl0LnZlcnNpb25Db2RlID4gQXBwQ29uc3QuYXBwSW5mby52ZXJzaW9uQ29kZQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBpdC52ZXJzaW9uTmFtZSA+IEFwcENvbnN0LmFwcEluZm8udmVyc2lvbk5hbWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICA/LmxldCB7CiAgICAgICAgICAgICAgICBBcHBVcGRhdGUuVXBkYXRlSW5mbygKICAgICAgICAgICAgICAgICAgICB0YWdOYW1lID0gaXQudmVyc2lvbk5hbWUsCiAgICAgICAgICAgICAgICAgICAgdXBkYXRlTG9nID0gaXQubm90ZSwKICAgICAgICAgICAgICAgICAgICBkb3dubG9hZFVybCA9IEFwcFVwZGF0ZUNvbmZpZy5hcHBseUdpdGh1YlByb3h5KGl0LmRvd25sb2FkVXJsKSwKICAgICAgICAgICAgICAgICAgICBmaWxlTmFtZSA9IGl0Lm5hbWUsCiAgICAgICAgICAgICAgICAgICAgdmVyc2lvbkNvZGUgPSBpdC52ZXJzaW9uQ29kZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgID86IHRocm93IEFwcFVwZGF0ZS5sYXRlc3RWZXJzaW9uRXJyb3IoKQogICAgfQp9Cg==
+package io.legado.app.help.update
+
+import androidx.annotation.Keep
+import io.legado.app.constant.AppConst
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.help.http.newCallResponse
+import io.legado.app.help.http.okHttpClient
+import io.legado.app.help.http.text
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonArray
+import io.legado.app.utils.fromJsonObject
+import kotlinx.coroutines.CoroutineScope
+
+@Keep
+@Suppress("unused")
+object AppUpdateGitHub : AppUpdate.AppUpdateInterface {
+
+    private val checkVariant: AppVariant
+        get() = AppVariant.OFFICIAL
+
+    private suspend fun getLatestRelease(): List<AppReleaseInfo> {
+        val lastReleaseUrl = if (checkVariant.isBeta()) {
+            "https://api.github.com/repos/Rimchars/legado/releases/tags/latest-arm64-debug"
+        } else {
+            "https://api.github.com/repos/Rimchars/legado/releases?per_page=10"
+        }
+        val res = okHttpClient.newCallResponse {
+            url(AppUpdateConfig.applyGithubProxy(lastReleaseUrl))
+        }
+        if (!res.isSuccessful) {
+            throw NoStackTraceException("获取新版本出错(${res.code})")
+        }
+        val body = res.body.text()
+        if (body.isBlank()) {
+            throw NoStackTraceException("获取新版本出错")
+        }
+        if (!checkVariant.isBeta()) {
+            return GSON.fromJsonArray<GithubRelease>(body)
+                .getOrElse {
+                    throw NoStackTraceException("获取新版本出错" + it.localizedMessage)
+                }
+                .filterNot { it.isPreRelease }
+                .flatMap { it.gitReleaseToAppReleaseInfo() }
+                .sortedByDescending { it.createdAt }
+        }
+        return GSON.fromJsonObject<GithubRelease>(body)
+            .getOrElse {
+                throw NoStackTraceException("获取新版本出错" + it.localizedMessage)
+            }
+            .gitReleaseToAppReleaseInfo()
+            .sortedByDescending { it.createdAt }
+    }
+
+    override fun check(
+        scope: CoroutineScope,
+    ): Coroutine<AppUpdate.UpdateInfo> {
+        return Coroutine.async(scope) {
+            checkNow()
+        }.timeout(10000)
+    }
+
+    suspend fun checkNow(): AppUpdate.UpdateInfo {
+        return getLatestRelease()
+            .filter { it.appVariant == checkVariant }
+            .filter { it.supportsDeviceAbi() }
+            .firstOrNull {
+                if (it.versionCode > 0L) {
+                    it.versionCode > AppConst.appInfo.versionCode
+                } else {
+                    it.versionName > AppConst.appInfo.versionName
+                }
+            }
+            ?.let {
+                AppUpdate.UpdateInfo(
+                    tagName = it.versionName,
+                    updateLog = it.note,
+                    downloadUrl = AppUpdateConfig.applyGithubProxy(it.downloadUrl),
+                    fileName = it.name,
+                    versionCode = it.versionCode
+                )
+            }
+            ?: throw AppUpdate.latestVersionError()
+    }
+}

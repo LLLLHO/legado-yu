@@ -1,1 +1,106 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLlZpZXdDb21wb3NpdGlvblN0cmF0ZWd5CmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUubGlmZWN5Y2xlU2NvcGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuQWN0aXZpdHlBaVdvcmxkQm9va01hbmFnZUJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLm5ld0NhbGxSZXNwb25zZUJvZHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmltcG9ydEh0dHBDbGllbnQgYXMgb2tIdHRwQ2xpZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmZpbGUuSGFuZGxlRmlsZUNvbnRyYWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLm1haW4uYWkuY29tcG9zZS5BaVdvcmxkQm9va0ltcG9ydFBheWxvYWQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkubWFpbi5haS5jb21wb3NlLkFpV29ybGRCb29rTWFuYWdlUm91dGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2Uuc2hvd0NvbXBvc2VUZXh0SW5wdXREaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucmVhZFRleHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CgpjbGFzcyBBaVdvcmxkQm9va01hbmFnZUFjdGl2aXR5IDogQmFzZUFjdGl2aXR5PEFjdGl2aXR5QWlXb3JsZEJvb2tNYW5hZ2VCaW5kaW5nPigKICAgIGZ1bGxTY3JlZW4gPSBmYWxzZSwKICAgIGltYWdlQmcgPSBmYWxzZQopIHsKCiAgICBvdmVycmlkZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhBY3Rpdml0eUFpV29ybGRCb29rTWFuYWdlQmluZGluZzo6aW5mbGF0ZSkKICAgIHByaXZhdGUgdmFyIGltcG9ydFBheWxvYWQgYnkgbXV0YWJsZVN0YXRlT2Y8QWlXb3JsZEJvb2tJbXBvcnRQYXlsb2FkPz4obnVsbCkKICAgIHByaXZhdGUgdmFyIGltcG9ydFJlcXVlc3RJZCA9IDBMCiAgICBwcml2YXRlIHZhbCBpbXBvcnRXb3JsZEJvb2sgPSByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0KEhhbmRsZUZpbGVDb250cmFjdCgpKSB7IHJlc3VsdCAtPgogICAgICAgIHJlc3VsdC51cmk/LmxldCB7IHVyaSAtPgogICAgICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICB1cmkucmVhZFRleHQodGhpc0BBaVdvcmxkQm9va01hbmFnZUFjdGl2aXR5KQogICAgICAgICAgICAgICAgfS5vblN1Y2Nlc3MoOjplbWl0SW1wb3J0UGF5bG9hZCkKICAgICAgICAgICAgICAgICAgICAub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgICAgICAgICAgdG9hc3RPblVpKGl0LmxvY2FsaXplZE1lc3NhZ2UgPzogIuS4lueVjOS5puaWh+S7tuivu+WPluWksei0pSIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkFjdGl2aXR5Q3JlYXRlZChzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBiaW5kaW5nLmNvbXBvc2VSb290LnNldFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5KAogICAgICAgICAgICBWaWV3Q29tcG9zaXRpb25TdHJhdGVneS5EaXNwb3NlT25WaWV3VHJlZUxpZmVjeWNsZURlc3Ryb3llZAogICAgICAgICkKICAgICAgICBiaW5kaW5nLmNvbXBvc2VSb290LnNldENvbnRlbnQgewogICAgICAgICAgICBBaVdvcmxkQm9va01hbmFnZVJvdXRlKAogICAgICAgICAgICAgICAgaW5pdGlhbFRhcmdldFR5cGUgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoRVhUUkFfVEFSR0VUX1RZUEUpLm9yRW1wdHkoKSwKICAgICAgICAgICAgICAgIGluaXRpYWxUYXJnZXRLZXkgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoRVhUUkFfVEFSR0VUX0tFWSkub3JFbXB0eSgpLAogICAgICAgICAgICAgICAgaW1wb3J0UGF5bG9hZCA9IGltcG9ydFBheWxvYWQsCiAgICAgICAgICAgICAgICBvbkltcG9ydENvbnN1bWVkID0geyBpbXBvcnRQYXlsb2FkID0gbnVsbCB9LAogICAgICAgICAgICAgICAgb25SZXF1ZXN0SW1wb3J0TG9jYWwgPSA6OmxhdW5jaEltcG9ydEZpbGUsCiAgICAgICAgICAgICAgICBvblJlcXVlc3RJbXBvcnROZXR3b3JrID0gOjpzaG93SW1wb3J0VXJsRGlhbG9nLAogICAgICAgICAgICAgICAgb25CYWNrID0gOjpmaW5pc2gKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBsYXVuY2hJbXBvcnRGaWxlKCkgewogICAgICAgIGltcG9ydFdvcmxkQm9vay5sYXVuY2ggewogICAgICAgICAgICBtb2RlID0gSGFuZGxlRmlsZUNvbnRyYWN0LkZJTEUKICAgICAgICAgICAgdGl0bGUgPSAi5a+85YWl5LiW55WM5LmmIgogICAgICAgICAgICBhbGxvd0V4dGVuc2lvbnMgPSBhcnJheU9mKCJqc29uIikKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2hvd0ltcG9ydFVybERpYWxvZygpIHsKICAgICAgICBzaG93Q29tcG9zZVRleHRJbnB1dERpYWxvZygKICAgICAgICAgICAgdGl0bGUgPSAi572R57uc5a+85YWl5LiW55WM5LmmIiwKICAgICAgICAgICAgaGludCA9ICJodHRwczovLy4uLiIsCiAgICAgICAgICAgIG9uUG9zaXRpdmUgPSB7IHZhbHVlIC0+CiAgICAgICAgICAgICAgICB2YWwgdXJsID0gdmFsdWUudHJpbSgpCiAgICAgICAgICAgICAgICBpZiAodXJsLmlzTm90RW1wdHkoKSkgaW1wb3J0V29ybGRCb29rRnJvbVVybCh1cmwpCiAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW1wb3J0V29ybGRCb29rRnJvbVVybCh1cmw6IFN0cmluZykgewogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgICAgICAgICAgICAgIG9rSHR0cENsaWVudC5uZXdDYWxsUmVzcG9uc2VCb2R5IHsgdXJsKHVybCkgfS51c2UgeyBpdC5zdHJpbmcoKSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0ub25TdWNjZXNzKDo6ZW1pdEltcG9ydFBheWxvYWQpCiAgICAgICAgICAgICAgICAub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgICAgICB0b2FzdE9uVWkoaXQubG9jYWxpemVkTWVzc2FnZSA/OiAi5LiW55WM5Lmm5LiL6L295aSx6LSlIikKICAgICAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZW1pdEltcG9ydFBheWxvYWQocmF3OiBTdHJpbmcpIHsKICAgICAgICBpZiAocmF3LmlzQmxhbmsoKSkgewogICAgICAgICAgICB0b2FzdE9uVWkoIuS4lueVjOS5puWGheWuueS4uuepuiIpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpbXBvcnRQYXlsb2FkID0gQWlXb3JsZEJvb2tJbXBvcnRQYXlsb2FkKCsraW1wb3J0UmVxdWVzdElkLCByYXcpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEVYVFJBX1RBUkdFVF9UWVBFID0gInRhcmdldFR5cGUiCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX1RBUkdFVF9LRVkgPSAidGFyZ2V0S2V5IgogICAgfQp9Cg==
+package io.legado.app.ui.config
+
+import android.os.Bundle
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.base.BaseActivity
+import io.legado.app.databinding.ActivityAiWorldBookManageBinding
+import io.legado.app.help.http.newCallResponseBody
+import io.legado.app.help.http.importHttpClient as okHttpClient
+import io.legado.app.ui.file.HandleFileContract
+import io.legado.app.ui.main.ai.compose.AiWorldBookImportPayload
+import io.legado.app.ui.main.ai.compose.AiWorldBookManageRoute
+import io.legado.app.ui.widget.compose.showComposeTextInputDialog
+import io.legado.app.utils.readText
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+class AiWorldBookManageActivity : BaseActivity<ActivityAiWorldBookManageBinding>(
+    fullScreen = false,
+    imageBg = false
+) {
+
+    override val binding by viewBinding(ActivityAiWorldBookManageBinding::inflate)
+    private var importPayload by mutableStateOf<AiWorldBookImportPayload?>(null)
+    private var importRequestId = 0L
+    private val importWorldBook = registerForActivityResult(HandleFileContract()) { result ->
+        result.uri?.let { uri ->
+            lifecycleScope.launch {
+                kotlin.runCatching {
+                    uri.readText(this@AiWorldBookManageActivity)
+                }.onSuccess(::emitImportPayload)
+                    .onFailure {
+                        toastOnUi(it.localizedMessage ?: "世界书文件读取失败")
+                    }
+            }
+        }
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        binding.composeRoot.setViewCompositionStrategy(
+            ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed
+        )
+        binding.composeRoot.setContent {
+            AiWorldBookManageRoute(
+                initialTargetType = intent.getStringExtra(EXTRA_TARGET_TYPE).orEmpty(),
+                initialTargetKey = intent.getStringExtra(EXTRA_TARGET_KEY).orEmpty(),
+                importPayload = importPayload,
+                onImportConsumed = { importPayload = null },
+                onRequestImportLocal = ::launchImportFile,
+                onRequestImportNetwork = ::showImportUrlDialog,
+                onBack = ::finish
+            )
+        }
+    }
+
+    private fun launchImportFile() {
+        importWorldBook.launch {
+            mode = HandleFileContract.FILE
+            title = "导入世界书"
+            allowExtensions = arrayOf("json")
+        }
+    }
+
+    private fun showImportUrlDialog() {
+        showComposeTextInputDialog(
+            title = "网络导入世界书",
+            hint = "https://...",
+            onPositive = { value ->
+                val url = value.trim()
+                if (url.isNotEmpty()) importWorldBookFromUrl(url)
+            }
+        )
+    }
+
+    private fun importWorldBookFromUrl(url: String) {
+        lifecycleScope.launch {
+            kotlin.runCatching {
+                withContext(Dispatchers.IO) {
+                    okHttpClient.newCallResponseBody { url(url) }.use { it.string() }
+                }
+            }.onSuccess(::emitImportPayload)
+                .onFailure {
+                    toastOnUi(it.localizedMessage ?: "世界书下载失败")
+                }
+        }
+    }
+
+    private fun emitImportPayload(raw: String) {
+        if (raw.isBlank()) {
+            toastOnUi("世界书内容为空")
+            return
+        }
+        importPayload = AiWorldBookImportPayload(++importRequestId, raw)
+    }
+
+    companion object {
+        const val EXTRA_TARGET_TYPE = "targetType"
+        const val EXTRA_TARGET_KEY = "targetKey"
+    }
+}

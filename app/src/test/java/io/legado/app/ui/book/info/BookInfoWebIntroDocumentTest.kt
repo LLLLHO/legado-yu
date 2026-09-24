@@ -1,1 +1,120 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBhbmRyb2lkLndlYmtpdC5WYWx1ZUNhbGxiYWNrCmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJWaWV3CmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LioKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBvcmcuanVuaXQucnVubmVyLlJ1bldpdGgKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuQ29udGV4dAppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5TY3JpcHRhYmxlCmltcG9ydCBvcmcucm9ib2xlY3RyaWMuUm9ib2xlY3RyaWNUZXN0UnVubmVyCmltcG9ydCBvcmcucm9ib2xlY3RyaWMuUnVudGltZUVudmlyb25tZW50CmltcG9ydCBvcmcucm9ib2xlY3RyaWMuYW5ub3RhdGlvbi5Db25maWcKCkBSdW5XaXRoKFJvYm9sZWN0cmljVGVzdFJ1bm5lcjo6Y2xhc3MpCkBDb25maWcoc2RrID0gWzI4XSwgYXBwbGljYXRpb24gPSBBcHBsaWNhdGlvbjo6Y2xhc3MsIG1hbmlmZXN0ID0gQ29uZmlnLk5PTkUpCmNsYXNzIEJvb2tJbmZvV2ViSW50cm9Eb2N1bWVudFRlc3QgewogICAgcHJpdmF0ZSBjbGFzcyBSZWNvcmRpbmdXZWJWaWV3IDogV2ViVmlldyhSdW50aW1lRW52aXJvbm1lbnQuZ2V0QXBwbGljYXRpb24oKSkgewogICAgICAgIHZhbCBsb2FkcyA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIHNjcmlwdHMgPSBtdXRhYmxlTGlzdE9mPFBhaXI8U3RyaW5nLCBWYWx1ZUNhbGxiYWNrPFN0cmluZz4/Pj4oKQogICAgICAgIG92ZXJyaWRlIGZ1biBsb2FkRGF0YVdpdGhCYXNlVVJMKGJhc2VVcmw6IFN0cmluZz8sIGRhdGE6IFN0cmluZywgbWltZVR5cGU6IFN0cmluZz8sIGVuY29kaW5nOiBTdHJpbmc/LCBoaXN0b3J5VXJsOiBTdHJpbmc/KSB7CiAgICAgICAgICAgIGxvYWRzICs9IGRhdGEKICAgICAgICB9CiAgICAgICAgb3ZlcnJpZGUgZnVuIGV2YWx1YXRlSmF2YXNjcmlwdChzY3JpcHQ6IFN0cmluZywgcmVzdWx0Q2FsbGJhY2s6IFZhbHVlQ2FsbGJhY2s8U3RyaW5nPj8pIHsKICAgICAgICAgICAgc2NyaXB0cyArPSBzY3JpcHQgdG8gcmVzdWx0Q2FsbGJhY2sKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBjbGFzcyBGaXh0dXJlIHsKICAgICAgICB2YWwgd2ViVmlldyA9IFJlY29yZGluZ1dlYlZpZXcoKQogICAgICAgIHZhciB0b2tlbiA9IDBMCiAgICAgICAgdmFsIGFwcGxpZWQgPSBtdXRhYmxlTGlzdE9mPExvbmc+KCkKICAgICAgICB2YWwgZG9jdW1lbnQgPSBCb29rSW5mb1dlYkludHJvRG9jdW1lbnQod2ViVmlldywgeyArK3Rva2VuIH0sIHsgaXQgPiAwICYmIGl0ID09IHRva2VuIH0sIGFwcGxpZWQ6OmFkZCkKICAgICAgICB2YWwgY29udGVudCA9IEJvb2tJbmZvV2ViSW50cm9Eb2N1bWVudC5Db250ZW50KCJib29rIiwgInNvdXJjZSIsICJodHRwczovL2Jvb2sudGVzdCIsICI8YnV0dG9uIGlkPSdtb3JlJz5Nb3JlPC9idXR0b24+IikKICAgICAgICB2YWwgdGhlbWUgPSBCb29rSW5mb1dlYkludHJvRG9jdW1lbnQuVGhlbWUoIiMxMTIyMzMiLCAiOnJvb3QgeyAtLWFjY2VudDogIzMzNDQ1NTsgfSIpCiAgICB9CgogICAgcHJpdmF0ZSBpbmxpbmUgZnVuIHdpdGhGaXh0dXJlKGJsb2NrOiAoRml4dHVyZSkgLT4gVW5pdCkgewogICAgICAgIHZhbCBmaXh0dXJlID0gRml4dHVyZSgpCiAgICAgICAgdHJ5IHsgYmxvY2soZml4dHVyZSkgfSBmaW5hbGx5IHsgZml4dHVyZS53ZWJWaWV3LmRlc3Ryb3koKSB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBjb3ZlciBjb2xvcnMgYW5kIHVucmVsYXRlZCByZWNvbXBvc2l0aW9ucyBsZWF2ZSB0aGUgc291cmNlIGRvY3VtZW50IGxvYWRlZCBvbmNlYCgpID0gd2l0aEZpeHR1cmUgeyBmIC0+CiAgICAgICAgZi5kb2N1bWVudC51cGRhdGUoZi5jb250ZW50LCBmLnRoZW1lKQogICAgICAgIHJlcGVhdCgzMCkgeyBmLmRvY3VtZW50LnVwZGF0ZShmLmNvbnRlbnQsIGYudGhlbWUpIH0KICAgICAgICBmLmRvY3VtZW50LnVwZGF0ZShmLmNvbnRlbnQsIGYudGhlbWUuY29weSh0ZXh0Q29sb3IgPSAiI2ZmZWVkZCIpKQogICAgICAgIGYuZG9jdW1lbnQudXBkYXRlKGYuY29udGVudCwgZi50aGVtZS5jb3B5KGNzcyA9ICI6cm9vdCB7IC0tYWNjZW50OiByZWQ7IH0iKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgZi53ZWJWaWV3LmxvYWRzLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDFMLCBmLnRva2VuKQogICAgICAgIGFzc2VydFRydWUoZi53ZWJWaWV3LmxvYWRzLnNpbmdsZSgpLmNvbnRhaW5zKGYuY29udGVudC5odG1sKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgZi53ZWJWaWV3LnNjcmlwdHMuc2l6ZSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGNoYW5naW5nIHRoZSBib29rIHNvdXJjZSBvciBpbnRybyBzdGlsbCBsb2FkcyBhIGZyZXNoIGRvY3VtZW50YCgpID0gd2l0aEZpeHR1cmUgeyBmIC0+CiAgICAgICAgZi5kb2N1bWVudC51cGRhdGUoZi5jb250ZW50LCBmLnRoZW1lKQogICAgICAgIGYuZG9jdW1lbnQudXBkYXRlKGYuY29udGVudC5jb3B5KGJvb2tVcmwgPSAiYW5vdGhlci1ib29rIiksIGYudGhlbWUpCiAgICAgICAgZi5kb2N1bWVudC51cGRhdGUoZi5jb250ZW50LmNvcHkoc291cmNlVXJsID0gImFub3RoZXItc291cmNlIiksIGYudGhlbWUpCiAgICAgICAgZi5kb2N1bWVudC51cGRhdGUoZi5jb250ZW50LmNvcHkoaHRtbCA9ICJuZXcgaW50cm8iKSwgZi50aGVtZSkKICAgICAgICBhc3NlcnRFcXVhbHMoNCwgZi53ZWJWaWV3LmxvYWRzLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDRMLCBmLnRva2VuKQogICAgICAgIGFzc2VydFRydWUoZi53ZWJWaWV3LmxvYWRzLmxhc3QoKS5jb250YWlucygibmV3IGludHJvIikpCiAgICB9CgogICAgQFRlc3QgZnVuIGBwYWdlIGNvbXBsZXRpb24gcmVhcHBsaWVzIHRoZSBsYXRlc3QgdGhlbWUgYW5kIGlnbm9yZXMgb2xkIGNhbGxiYWNrc2AoKSA9IHdpdGhGaXh0dXJlIHsgZiAtPgogICAgICAgIGYuZG9jdW1lbnQudXBkYXRlKGYuY29udGVudCwgZi50aGVtZSkKICAgICAgICB2YWwgbmV3VGhlbWUgPSBmLnRoZW1lLmNvcHkoY3NzID0gImJvZHkgeyBjb2xvcjogcmVkOyB9IikKICAgICAgICBmLmRvY3VtZW50LnVwZGF0ZShmLmNvbnRlbnQsIG5ld1RoZW1lKQogICAgICAgIHZhbCBsYXRlQ2FsbGJhY2sgPSBmLndlYlZpZXcuc2NyaXB0cy5sYXN0KCkuc2Vjb25kCiAgICAgICAgZi5kb2N1bWVudC5vblBhZ2VGaW5pc2hlZCgxKQogICAgICAgIGFzc2VydEVxdWFscyhCb29rSW5mb1dlYkludHJvRG9jdW1lbnQudGhlbWVTY3JpcHQobmV3VGhlbWUsIDEpLCBmLndlYlZpZXcuc2NyaXB0cy5sYXN0KCkuZmlyc3QpCiAgICAgICAgZi5kb2N1bWVudC51cGRhdGUoZi5jb250ZW50LmNvcHkoYm9va1VybCA9ICJuZXh0IiksIGYudGhlbWUpCiAgICAgICAgbGF0ZUNhbGxiYWNrPy5vblJlY2VpdmVWYWx1ZSgidHJ1ZSIpCiAgICAgICAgdmFsIGNhbGxzID0gZi53ZWJWaWV3LnNjcmlwdHMuc2l6ZQogICAgICAgIGYuZG9jdW1lbnQub25QYWdlRmluaXNoZWQoMSkKICAgICAgICBhc3NlcnRFcXVhbHMoY2FsbHMsIGYud2ViVmlldy5zY3JpcHRzLnNpemUpCiAgICAgICAgYXNzZXJ0VHJ1ZShmLmFwcGxpZWQuaXNFbXB0eSgpKQogICAgICAgIGYuZG9jdW1lbnQub25QYWdlRmluaXNoZWQoMikKICAgICAgICBmLndlYlZpZXcuc2NyaXB0cy5sYXN0KCkuc2Vjb25kPy5vblJlY2VpdmVWYWx1ZSgidHJ1ZSIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigyTCksIGYuYXBwbGllZCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbkRvY3VtZW50KGJsb2NrOiAoQ29udGV4dCwgU2NyaXB0YWJsZSkgLT4gVW5pdCkgewogICAgICAgIHZhbCBjb250ZXh0ID0gQ29udGV4dC5lbnRlcigpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgY29udGV4dC5vcHRpbWl6YXRpb25MZXZlbCA9IC0xCiAgICAgICAgICAgIHZhbCBzY29wZSA9IGNvbnRleHQuaW5pdFN0YW5kYXJkT2JqZWN0cygpCiAgICAgICAgICAgIGNvbnRleHQuZXZhbHVhdGVTdHJpbmcoc2NvcGUsICIiIgogICAgICAgICAgICAgICAgdmFyIG93bmVyID0geyBjb250ZW50OiAnNycgfTsKICAgICAgICAgICAgICAgIHZhciBiYXNlID0geyB0ZXh0Q29udGVudDogJ29sZC1iYXNlJyB9OwogICAgICAgICAgICAgICAgdmFyIHRoZW1lID0geyB0ZXh0Q29udGVudDogJ29sZC10aGVtZScgfTsKICAgICAgICAgICAgICAgIHZhciBzb3VyY2VCdXR0b24gPSB7IGV4cGFuZGVkOiB0cnVlLCBjbGlja3M6IDQgfTsKICAgICAgICAgICAgICAgIHZhciBkb2N1bWVudCA9IHsgZ2V0RWxlbWVudEJ5SWQ6IGZ1bmN0aW9uKGlkKSB7CiAgICAgICAgICAgICAgICAgIGlmIChpZCA9PT0gJ2xlZ2Fkby1ib29rLWluZm8tZG9jdW1lbnQnKSByZXR1cm4gb3duZXI7CiAgICAgICAgICAgICAgICAgIGlmIChpZCA9PT0gJ2xlZ2Fkby1ib29rLWluZm8tYmFzZScpIHJldHVybiBiYXNlOwogICAgICAgICAgICAgICAgICBpZiAoaWQgPT09ICdsZWdhZG8tYm9vay1pbmZvLXRoZW1lJykgcmV0dXJuIHRoZW1lOwogICAgICAgICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICAgICAgICAgIH19OwogICAgICAgICAgICAiIiIudHJpbUluZGVudCgpLCAiaW50cm8tZml4dHVyZSIsIDEsIG51bGwpCiAgICAgICAgICAgIGJsb2NrKGNvbnRleHQsIHNjb3BlKQogICAgICAgIH0gZmluYWxseSB7IENvbnRleHQuZXhpdCgpIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gYHRoZW1lIHNjcmlwdCBwcmVzZXJ2ZXMgc291cmNlIHN0YXRlIGFuZCBzYWZlbHkgdHJhbnNmZXJzIENTUyBzdHJpbmdzYCgpID0gaW5Eb2N1bWVudCB7IGNvbnRleHQsIHNjb3BlIC0+CiAgICAgICAgdmFsIGNzcyA9ICJib2R5OjphZnRlciB7IGNvbnRlbnQ6ICdcInF1b3RlZFwiIFxcIHRleHQnOyB9XG46cm9vdCB7IC0tYWNjZW50OiByZWQ7IH0iCiAgICAgICAgdmFsIHRoZW1lID0gQm9va0luZm9XZWJJbnRyb0RvY3VtZW50LlRoZW1lKCIjYWJjZGVmIiwgY3NzKQogICAgICAgIHZhbCByZXN1bHQgPSBjb250ZXh0LmV2YWx1YXRlU3RyaW5nKHNjb3BlLCBCb29rSW5mb1dlYkludHJvRG9jdW1lbnQudGhlbWVTY3JpcHQodGhlbWUsIDcpLCAidGhlbWUiLCAxLCBudWxsKQogICAgICAgIGFzc2VydEVxdWFscyh0cnVlLCByZXN1bHQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGNzcywgY29udGV4dC5ldmFsdWF0ZVN0cmluZyhzY29wZSwgInRoZW1lLnRleHRDb250ZW50IiwgImNoZWNrIiwgMSwgbnVsbCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHRydWUsIGNvbnRleHQuZXZhbHVhdGVTdHJpbmcoc2NvcGUsICJzb3VyY2VCdXR0b24uZXhwYW5kZWQgJiYgc291cmNlQnV0dG9uLmNsaWNrcyA9PT0gNCIsICJjaGVjayIsIDEsIG51bGwpKQogICAgICAgIGFzc2VydFRydWUoQ29udGV4dC50b1N0cmluZyhjb250ZXh0LmV2YWx1YXRlU3RyaW5nKHNjb3BlLCAiYmFzZS50ZXh0Q29udGVudCIsICJjaGVjayIsIDEsIG51bGwpKS5jb250YWlucygiI2FiY2RlZiIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgcXVldWVkIHN0eWxlcyBjYW5ub3QgbW9kaWZ5IGFub3RoZXIgZG9jdW1lbnQgb3IgYSBmb2xsb3dlZCBsaW5rYCgpID0gaW5Eb2N1bWVudCB7IGNvbnRleHQsIHNjb3BlIC0+CiAgICAgICAgdmFsIHNjcmlwdCA9IEJvb2tJbmZvV2ViSW50cm9Eb2N1bWVudC50aGVtZVNjcmlwdChCb29rSW5mb1dlYkludHJvRG9jdW1lbnQuVGhlbWUoInJlZCIsICJuZXctdGhlbWUiKSwgOCkKICAgICAgICBhc3NlcnRFcXVhbHMoZmFsc2UsIGNvbnRleHQuZXZhbHVhdGVTdHJpbmcoc2NvcGUsIHNjcmlwdCwgIm9sZC10b2tlbiIsIDEsIG51bGwpKQogICAgICAgIGNvbnRleHQuZXZhbHVhdGVTdHJpbmcoc2NvcGUsICJvd25lciA9IG51bGwiLCAibmF2aWdhdGlvbiIsIDEsIG51bGwpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGZhbHNlLCBjb250ZXh0LmV2YWx1YXRlU3RyaW5nKHNjb3BlLCBzY3JpcHQsICJmb2xsb3dlZC1saW5rIiwgMSwgbnVsbCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJvbGQtdGhlbWUiLCBjb250ZXh0LmV2YWx1YXRlU3RyaW5nKHNjb3BlLCAidGhlbWUudGV4dENvbnRlbnQiLCAiY2hlY2siLCAxLCBudWxsKSkKICAgIH0KfQo=
+package io.legado.app.ui.book.info
+
+import android.app.Application
+import android.webkit.ValueCallback
+import android.webkit.WebView
+import org.junit.Assert.*
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.mozilla.javascript.Context
+import org.mozilla.javascript.Scriptable
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
+import org.robolectric.annotation.Config
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [28], application = Application::class, manifest = Config.NONE)
+class BookInfoWebIntroDocumentTest {
+    private class RecordingWebView : WebView(RuntimeEnvironment.getApplication()) {
+        val loads = mutableListOf<String>()
+        val scripts = mutableListOf<Pair<String, ValueCallback<String>?>>()
+        override fun loadDataWithBaseURL(baseUrl: String?, data: String, mimeType: String?, encoding: String?, historyUrl: String?) {
+            loads += data
+        }
+        override fun evaluateJavascript(script: String, resultCallback: ValueCallback<String>?) {
+            scripts += script to resultCallback
+        }
+    }
+
+    private class Fixture {
+        val webView = RecordingWebView()
+        var token = 0L
+        val applied = mutableListOf<Long>()
+        val document = BookInfoWebIntroDocument(webView, { ++token }, { it > 0 && it == token }, applied::add)
+        val content = BookInfoWebIntroDocument.Content("book", "source", "https://book.test", "<button id='more'>More</button>")
+        val theme = BookInfoWebIntroDocument.Theme("#112233", ":root { --accent: #334455; }")
+    }
+
+    private inline fun withFixture(block: (Fixture) -> Unit) {
+        val fixture = Fixture()
+        try { block(fixture) } finally { fixture.webView.destroy() }
+    }
+
+    @Test fun `cover colors and unrelated recompositions leave the source document loaded once`() = withFixture { f ->
+        f.document.update(f.content, f.theme)
+        repeat(30) { f.document.update(f.content, f.theme) }
+        f.document.update(f.content, f.theme.copy(textColor = "#ffeedd"))
+        f.document.update(f.content, f.theme.copy(css = ":root { --accent: red; }"))
+        assertEquals(1, f.webView.loads.size)
+        assertEquals(1L, f.token)
+        assertTrue(f.webView.loads.single().contains(f.content.html))
+        assertEquals(2, f.webView.scripts.size)
+    }
+
+    @Test fun `changing the book source or intro still loads a fresh document`() = withFixture { f ->
+        f.document.update(f.content, f.theme)
+        f.document.update(f.content.copy(bookUrl = "another-book"), f.theme)
+        f.document.update(f.content.copy(sourceUrl = "another-source"), f.theme)
+        f.document.update(f.content.copy(html = "new intro"), f.theme)
+        assertEquals(4, f.webView.loads.size)
+        assertEquals(4L, f.token)
+        assertTrue(f.webView.loads.last().contains("new intro"))
+    }
+
+    @Test fun `page completion reapplies the latest theme and ignores old callbacks`() = withFixture { f ->
+        f.document.update(f.content, f.theme)
+        val newTheme = f.theme.copy(css = "body { color: red; }")
+        f.document.update(f.content, newTheme)
+        val lateCallback = f.webView.scripts.last().second
+        f.document.onPageFinished(1)
+        assertEquals(BookInfoWebIntroDocument.themeScript(newTheme, 1), f.webView.scripts.last().first)
+        f.document.update(f.content.copy(bookUrl = "next"), f.theme)
+        lateCallback?.onReceiveValue("true")
+        val calls = f.webView.scripts.size
+        f.document.onPageFinished(1)
+        assertEquals(calls, f.webView.scripts.size)
+        assertTrue(f.applied.isEmpty())
+        f.document.onPageFinished(2)
+        f.webView.scripts.last().second?.onReceiveValue("true")
+        assertEquals(listOf(2L), f.applied)
+    }
+
+    private fun inDocument(block: (Context, Scriptable) -> Unit) {
+        val context = Context.enter()
+        try {
+            context.optimizationLevel = -1
+            val scope = context.initStandardObjects()
+            context.evaluateString(scope, """
+                var owner = { content: '7' };
+                var base = { textContent: 'old-base' };
+                var theme = { textContent: 'old-theme' };
+                var sourceButton = { expanded: true, clicks: 4 };
+                var document = { getElementById: function(id) {
+                  if (id === 'legado-book-info-document') return owner;
+                  if (id === 'legado-book-info-base') return base;
+                  if (id === 'legado-book-info-theme') return theme;
+                  return null;
+                }};
+            """.trimIndent(), "intro-fixture", 1, null)
+            block(context, scope)
+        } finally { Context.exit() }
+    }
+
+    @Test fun `theme script preserves source state and safely transfers CSS strings`() = inDocument { context, scope ->
+        val css = "body::after { content: '\"quoted\" \\ text'; }\n:root { --accent: red; }"
+        val theme = BookInfoWebIntroDocument.Theme("#abcdef", css)
+        val result = context.evaluateString(scope, BookInfoWebIntroDocument.themeScript(theme, 7), "theme", 1, null)
+        assertEquals(true, result)
+        assertEquals(css, context.evaluateString(scope, "theme.textContent", "check", 1, null))
+        assertEquals(true, context.evaluateString(scope, "sourceButton.expanded && sourceButton.clicks === 4", "check", 1, null))
+        assertTrue(Context.toString(context.evaluateString(scope, "base.textContent", "check", 1, null)).contains("#abcdef"))
+    }
+
+    @Test fun `queued styles cannot modify another document or a followed link`() = inDocument { context, scope ->
+        val script = BookInfoWebIntroDocument.themeScript(BookInfoWebIntroDocument.Theme("red", "new-theme"), 8)
+        assertEquals(false, context.evaluateString(scope, script, "old-token", 1, null))
+        context.evaluateString(scope, "owner = null", "navigation", 1, null)
+        assertEquals(false, context.evaluateString(scope, script, "followed-link", 1, null))
+        assertEquals("old-theme", context.evaluateString(scope, "theme.textContent", "check", 1, null))
+    }
+}

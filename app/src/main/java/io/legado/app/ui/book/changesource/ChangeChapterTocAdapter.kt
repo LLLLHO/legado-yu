@@ -1,1 +1,71 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suY2hhbmdlc291cmNlCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLmFkYXB0ZXIuSXRlbVZpZXdIb2xkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5hZGFwdGVyLlJlY3ljbGVyQWRhcHRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkl0ZW1DaGFwdGVyTGlzdEJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLlRoZW1lVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmFjY2VudENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5wcmltYXJ5VGV4dENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldENvbXBhdENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdvbmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlzaWJsZQoKY2xhc3MgQ2hhbmdlQ2hhcHRlclRvY0FkYXB0ZXIoY29udGV4dDogQ29udGV4dCwgdmFsIGNhbGxiYWNrOiBDYWxsYmFjaykgOgogICAgUmVjeWNsZXJBZGFwdGVyPEJvb2tDaGFwdGVyLCBJdGVtQ2hhcHRlckxpc3RCaW5kaW5nPihjb250ZXh0KSB7CgogICAgdmFyIGR1ckNoYXB0ZXJJbmRleCA9IDAKCiAgICBvdmVycmlkZSBmdW4gZ2V0Vmlld0JpbmRpbmcocGFyZW50OiBWaWV3R3JvdXApOiBJdGVtQ2hhcHRlckxpc3RCaW5kaW5nIHsKICAgICAgICByZXR1cm4gSXRlbUNoYXB0ZXJMaXN0QmluZGluZy5pbmZsYXRlKGluZmxhdGVyLCBwYXJlbnQsIGZhbHNlKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBjb252ZXJ0KAogICAgICAgIGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsCiAgICAgICAgYmluZGluZzogSXRlbUNoYXB0ZXJMaXN0QmluZGluZywKICAgICAgICBpdGVtOiBCb29rQ2hhcHRlciwKICAgICAgICBwYXlsb2FkczogTXV0YWJsZUxpc3Q8QW55PgogICAgKSB7CiAgICAgICAgYmluZGluZy5ydW4gewogICAgICAgICAgICB2YWwgaXNEdXIgPSBkdXJDaGFwdGVySW5kZXggPT0gaXRlbS5pbmRleAogICAgICAgICAgICBpZiAoaXNEdXIpIHsKICAgICAgICAgICAgICAgIHR2Q2hhcHRlck5hbWUuc2V0VGV4dENvbG9yKGNvbnRleHQuYWNjZW50Q29sb3IpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB0dkNoYXB0ZXJOYW1lLnNldFRleHRDb2xvcihjb250ZXh0LnByaW1hcnlUZXh0Q29sb3IpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdHZDaGFwdGVyTmFtZS50ZXh0ID0gaXRlbS50aXRsZQogICAgICAgICAgICBpZiAoaXRlbS5pc1ZvbHVtZSkgewogICAgICAgICAgICAgICAgLy/ljbflkI3vvIzlpoLnrKzkuIDljbcg56qB5Ye65pi+56S6CiAgICAgICAgICAgICAgICB0dkNoYXB0ZXJJdGVtLnNldEJhY2tncm91bmRDb2xvcihjb250ZXh0LmdldENvbXBhdENvbG9yKFIuY29sb3IuYnRuX2JnX3ByZXNzKSkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIC8v5pmu6YCa56ug6IqCIOS/neaMgeS4jeWPmAogICAgICAgICAgICAgICAgdHZDaGFwdGVySXRlbS5iYWNrZ3JvdW5kID0KICAgICAgICAgICAgICAgICAgICBUaGVtZVV0aWxzLnJlc29sdmVEcmF3YWJsZShjb250ZXh0LCBhbmRyb2lkLlIuYXR0ci5zZWxlY3RhYmxlSXRlbUJhY2tncm91bmQpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKCFpdGVtLnRhZy5pc051bGxPckVtcHR5KCkgJiYgIWl0ZW0uaXNWb2x1bWUpIHsKICAgICAgICAgICAgICAgIC8v5Y235ZCN5LiN5pi+56S6dGFnKOabtOaWsOaXtumXtOinhOWImSkKICAgICAgICAgICAgICAgIHR2VGFnLnRleHQgPSBpdGVtLnRhZwogICAgICAgICAgICAgICAgdHZUYWcudmlzaWJsZSgpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB0dlRhZy5nb25lKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBpdkNoZWNrZWQuc2V0SW1hZ2VSZXNvdXJjZShSLmRyYXdhYmxlLmljX2NoZWNrKQogICAgICAgICAgICBpdkNoZWNrZWQudmlzaWJsZShpc0R1cikKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHJlZ2lzdGVyTGlzdGVuZXIoaG9sZGVyOiBJdGVtVmlld0hvbGRlciwgYmluZGluZzogSXRlbUNoYXB0ZXJMaXN0QmluZGluZykgewogICAgICAgIGhvbGRlci5pdGVtVmlldy5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBnZXRJdGVtKGhvbGRlci5sYXlvdXRQb3NpdGlvbik/LmxldCB7CiAgICAgICAgICAgICAgICBjYWxsYmFjay5jbGlja0NoYXB0ZXIoaXQsIGdldEl0ZW0oaG9sZGVyLmxheW91dFBvc2l0aW9uICsgMSk/LnVybCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBpbnRlcmZhY2UgQ2FsbGJhY2sgewogICAgICAgIGZ1biBjbGlja0NoYXB0ZXIoYm9va0NoYXB0ZXI6IEJvb2tDaGFwdGVyLCBuZXh0Q2hhcHRlclVybDogU3RyaW5nPykKICAgIH0KfQo=
+package io.legado.app.ui.book.changesource
+
+import android.content.Context
+import android.view.ViewGroup
+import io.legado.app.R
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.databinding.ItemChapterListBinding
+import io.legado.app.lib.theme.ThemeUtils
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.utils.getCompatColor
+import io.legado.app.utils.gone
+import io.legado.app.utils.visible
+
+class ChangeChapterTocAdapter(context: Context, val callback: Callback) :
+    RecyclerAdapter<BookChapter, ItemChapterListBinding>(context) {
+
+    var durChapterIndex = 0
+
+    override fun getViewBinding(parent: ViewGroup): ItemChapterListBinding {
+        return ItemChapterListBinding.inflate(inflater, parent, false)
+    }
+
+    override fun convert(
+        holder: ItemViewHolder,
+        binding: ItemChapterListBinding,
+        item: BookChapter,
+        payloads: MutableList<Any>
+    ) {
+        binding.run {
+            val isDur = durChapterIndex == item.index
+            if (isDur) {
+                tvChapterName.setTextColor(context.accentColor)
+            } else {
+                tvChapterName.setTextColor(context.primaryTextColor)
+            }
+            tvChapterName.text = item.title
+            if (item.isVolume) {
+                //卷名，如第一卷 突出显示
+                tvChapterItem.setBackgroundColor(context.getCompatColor(R.color.btn_bg_press))
+            } else {
+                //普通章节 保持不变
+                tvChapterItem.background =
+                    ThemeUtils.resolveDrawable(context, android.R.attr.selectableItemBackground)
+            }
+            if (!item.tag.isNullOrEmpty() && !item.isVolume) {
+                //卷名不显示tag(更新时间规则)
+                tvTag.text = item.tag
+                tvTag.visible()
+            } else {
+                tvTag.gone()
+            }
+            ivChecked.setImageResource(R.drawable.ic_check)
+            ivChecked.visible(isDur)
+        }
+    }
+
+    override fun registerListener(holder: ItemViewHolder, binding: ItemChapterListBinding) {
+        holder.itemView.setOnClickListener {
+            getItem(holder.layoutPosition)?.let {
+                callback.clickChapter(it, getItem(holder.layoutPosition + 1)?.url)
+            }
+        }
+    }
+
+    interface Callback {
+        fun clickChapter(bookChapter: BookChapter, nextChapterUrl: String?)
+    }
+}

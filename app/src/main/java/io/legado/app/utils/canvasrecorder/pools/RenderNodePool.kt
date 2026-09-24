@@ -1,1 +1,18 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLmNhbnZhc3JlY29yZGVyLnBvb2xzCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZW5kZXJOb2RlCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLlJlcXVpcmVzQXBpCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLm9iamVjdHBvb2wuQmFzZU9iamVjdFBvb2wKCkBSZXF1aXJlc0FwaShCdWlsZC5WRVJTSU9OX0NPREVTLlEpCmNsYXNzIFJlbmRlck5vZGVQb29sIDogQmFzZU9iamVjdFBvb2w8UmVuZGVyTm9kZT4oNjQpIHsKCiAgICBvdmVycmlkZSBmdW4gcmVjeWNsZSh0YXJnZXQ6IFJlbmRlck5vZGUpIHsKICAgICAgICB0YXJnZXQuZGlzY2FyZERpc3BsYXlMaXN0KCkKICAgICAgICBzdXBlci5yZWN5Y2xlKHRhcmdldCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gY3JlYXRlKCk6IFJlbmRlck5vZGUgPSBSZW5kZXJOb2RlKCJDYW52YXNSZWNvcmRlciIpCgp9Cg==
+package io.legado.app.utils.canvasrecorder.pools
+
+import android.graphics.RenderNode
+import android.os.Build
+import androidx.annotation.RequiresApi
+import io.legado.app.utils.objectpool.BaseObjectPool
+
+@RequiresApi(Build.VERSION_CODES.Q)
+class RenderNodePool : BaseObjectPool<RenderNode>(64) {
+
+    override fun recycle(target: RenderNode) {
+        target.discardDisplayList()
+        super.recycle(target)
+    }
+
+    override fun create(): RenderNode = RenderNode("CanvasRecorder")
+
+}

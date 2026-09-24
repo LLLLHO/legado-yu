@@ -1,1 +1,11 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi53ZWJkYXYKCm9wZW4gY2xhc3MgV2ViRGF2RXhjZXB0aW9uKG1zZzogU3RyaW5nKSA6IEV4Y2VwdGlvbihtc2cpIHsKCiAgICBvdmVycmlkZSBmdW4gZmlsbEluU3RhY2tUcmFjZSgpOiBUaHJvd2FibGUgewogICAgICAgIHJldHVybiB0aGlzCiAgICB9Cgp9CgpjbGFzcyBPYmplY3ROb3RGb3VuZEV4Y2VwdGlvbihtc2c6IFN0cmluZykgOiBXZWJEYXZFeGNlcHRpb24obXNnKQ==
+package io.legado.app.lib.webdav
+
+open class WebDavException(msg: String) : Exception(msg) {
+
+    override fun fillInStackTrace(): Throwable {
+        return this
+    }
+
+}
+
+class ObjectNotFoundException(msg: String) : WebDavException(msg)

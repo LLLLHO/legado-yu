@@ -1,1 +1,161 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW1wb3J0CgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuU2VhcmNoVmlldwppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLlZpZXdNb2RlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuVk1CYXNlQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwUGF0dGVybgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5BY3Rpdml0eUltcG9ydEJvb2tCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuZGlhbG9ncy5hbGVydAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuZGlhbG9ncy5zZWxlY3RvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUucHJpbWFyeVRleHRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suTG9jYWxCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmZpbGUuSGFuZGxlRmlsZUNvbnRyYWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkFyY2hpdmVVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5GaWxlRG9jCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmFwcGx5VGludAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zdGFydEFjdGl2aXR5Rm9yQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlld2JpbmRpbmdkZWxlZ2F0ZS52aWV3QmluZGluZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN1c3BlbmRDYW5jZWxsYWJsZUNvcm91dGluZQppbXBvcnQga290bGluLmNvcm91dGluZXMucmVzdW1lCgphYnN0cmFjdCBjbGFzcyBCYXNlSW1wb3J0Qm9va0FjdGl2aXR5PFZNIDogVmlld01vZGVsPiA6CiAgICBWTUJhc2VBY3Rpdml0eTxBY3Rpdml0eUltcG9ydEJvb2tCaW5kaW5nLCBWTT4oKSB7CgogICAgZmluYWwgb3ZlcnJpZGUgdmFsIGJpbmRpbmcgYnkgdmlld0JpbmRpbmcoQWN0aXZpdHlJbXBvcnRCb29rQmluZGluZzo6aW5mbGF0ZSkKCiAgICBwcml2YXRlIHZhciBsb2NhbEJvb2tUcmVlU2VsZWN0TGlzdGVuZXI6ICgoQm9vbGVhbikgLT4gVW5pdCk/ID0gbnVsbAogICAgcHJvdGVjdGVkIHZhbCBzZWFyY2hWaWV3OiBTZWFyY2hWaWV3IGJ5IGxhenkgewogICAgICAgIGJpbmRpbmcudGl0bGVCYXIuZmluZFZpZXdCeUlkKFIuaWQuc2VhcmNoX3ZpZXcpCiAgICB9CgogICAgdmFsIGxvY2FsQm9va1RyZWVTZWxlY3QgPSByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0KEhhbmRsZUZpbGVDb250cmFjdCgpKSB7CiAgICAgICAgaXQudXJpPy5sZXQgeyB0cmVlVXJpIC0+CiAgICAgICAgICAgIEFwcENvbmZpZy5kZWZhdWx0Qm9va1RyZWVVcmkgPSB0cmVlVXJpLnRvU3RyaW5nKCkKICAgICAgICAgICAgbG9jYWxCb29rVHJlZVNlbGVjdExpc3RlbmVyPy5pbnZva2UodHJ1ZSkKICAgICAgICB9ID86IGxvY2FsQm9va1RyZWVTZWxlY3RMaXN0ZW5lcj8uaW52b2tlKGZhbHNlKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGUpCiAgICAgICAgaW5pdFNlYXJjaFZpZXcoKQogICAgfQoKICAgIC8qKgogICAgICog6K6+572u5Lmm57GN5L+d5a2Y5L2N572uCiAgICAgKi8KICAgIHByb3RlY3RlZCBzdXNwZW5kIGZ1biBzZXRCb29rU3RvcmFnZSgpID0gc3VzcGVuZENhbmNlbGxhYmxlQ29yb3V0aW5lIHNjQHsgYmxvY2sgLT4KICAgICAgICBsb2NhbEJvb2tUcmVlU2VsZWN0TGlzdGVuZXIgPSB7CiAgICAgICAgICAgIGxvY2FsQm9va1RyZWVTZWxlY3RMaXN0ZW5lciA9IG51bGwKICAgICAgICAgICAgYmxvY2sucmVzdW1lKGl0KQogICAgICAgIH0KICAgICAgICAvL+a1i+ivleS5puexjeS/neWtmOS9jee9ruaYr+WQpuiuvue9rgogICAgICAgIGlmICghQXBwQ29uZmlnLmRlZmF1bHRCb29rVHJlZVVyaS5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgbG9jYWxCb29rVHJlZVNlbGVjdExpc3RlbmVyID0gbnVsbAogICAgICAgICAgICBibG9jay5yZXN1bWUodHJ1ZSkKICAgICAgICAgICAgcmV0dXJuQHNjCiAgICAgICAgfQogICAgICAgIC8v5rWL6K+V6K+75YaZPz8KICAgICAgICB2YWwgc3RvcmFnZUhlbHAgPSBTdHJpbmcoYXNzZXRzLm9wZW4oInN0b3JhZ2VIZWxwLm1kIikucmVhZEJ5dGVzKCkpCiAgICAgICAgdmFsIGhpbnQgPSBnZXRTdHJpbmcoUi5zdHJpbmcuc2VsZWN0X2Jvb2tfZm9sZGVyKQogICAgICAgIGFsZXJ0KGhpbnQsIHN0b3JhZ2VIZWxwKSB7CiAgICAgICAgICAgIG9rQnV0dG9uIHsKICAgICAgICAgICAgICAgIGxvY2FsQm9va1RyZWVTZWxlY3QubGF1bmNoIHsKICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGhpbnQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBjYW5jZWxCdXR0b24gewogICAgICAgICAgICAgICAgbG9jYWxCb29rVHJlZVNlbGVjdExpc3RlbmVyID0gbnVsbAogICAgICAgICAgICAgICAgYmxvY2sucmVzdW1lKGZhbHNlKQogICAgICAgICAgICB9CiAgICAgICAgICAgIG9uQ2FuY2VsbGVkIHsKICAgICAgICAgICAgICAgIGxvY2FsQm9va1RyZWVTZWxlY3RMaXN0ZW5lciA9IG51bGwKICAgICAgICAgICAgICAgIGJsb2NrLnJlc3VtZShmYWxzZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBhYnN0cmFjdCBmdW4gb25TZWFyY2hUZXh0Q2hhbmdlKG5ld1RleHQ6IFN0cmluZz8pCgogICAgcHJvdGVjdGVkIGZ1biBzdGFydFJlYWRCb29rKGJvb2s6IEJvb2spIHsKICAgICAgICBzdGFydEFjdGl2aXR5Rm9yQm9vayhib29rKQogICAgfQoKICAgIHByb3RlY3RlZCBmdW4gb25BcmNoaXZlRmlsZUNsaWNrKGZpbGVEb2M6IEZpbGVEb2MpIHsKICAgICAgICB2YWwgZmlsZU5hbWVzID0gQXJjaGl2ZVV0aWxzLmdldEFyY2hpdmVGaWxlc05hbWUoZmlsZURvYykgewogICAgICAgICAgICBpdC5tYXRjaGVzKEFwcFBhdHRlcm4uYm9va0ZpbGVSZWdleCkKICAgICAgICB9CiAgICAgICAgaWYgKGZpbGVOYW1lcy5zaXplID09IDEpIHsKICAgICAgICAgICAgdmFsIG5hbWUgPSBmaWxlTmFtZXNbMF0KICAgICAgICAgICAgYXBwRGIuYm9va0Rhby5nZXRCb29rQnlGaWxlTmFtZShuYW1lKT8ubGV0IHsKICAgICAgICAgICAgICAgIHN0YXJ0UmVhZEJvb2soaXQpCiAgICAgICAgICAgIH0gPzogc2hvd0ltcG9ydEFsZXJ0KGZpbGVEb2MsIG5hbWUpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgc2hvd1NlbGVjdEJvb2tSZWFkQWxlcnQoZmlsZURvYywgZmlsZU5hbWVzKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG93U2VsZWN0Qm9va1JlYWRBbGVydChmaWxlRG9jOiBGaWxlRG9jLCBmaWxlTmFtZXM6IExpc3Q8U3RyaW5nPikgewogICAgICAgIGlmIChmaWxlTmFtZXMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgIHRvYXN0T25VaShSLnN0cmluZy51bnN1cHBvcnRfYXJjaGl2ZWZpbGVfZW50cnkpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBzZWxlY3RvcigKICAgICAgICAgICAgUi5zdHJpbmcuc3RhcnRfcmVhZCwKICAgICAgICAgICAgZmlsZU5hbWVzCiAgICAgICAgKSB7IF8sIG5hbWUsIF8gLT4KICAgICAgICAgICAgYXBwRGIuYm9va0Rhby5nZXRCb29rQnlGaWxlTmFtZShuYW1lKT8ubGV0IHsKICAgICAgICAgICAgICAgIHN0YXJ0UmVhZEJvb2soaXQpCiAgICAgICAgICAgIH0gPzogc2hvd0ltcG9ydEFsZXJ0KGZpbGVEb2MsIG5hbWUpCiAgICAgICAgfQogICAgfQoKICAgIC8qIOa3u+WKoOWOi+e8qeWMheWGheaMh+WumuaWh+S7tuWIsOS5puaetiAqLwogICAgcHJpdmF0ZSBpbmxpbmUgZnVuIGFkZEFyY2hpdmVUb0Jvb2tTaGVsZigKICAgICAgICBmaWxlRG9jOiBGaWxlRG9jLAogICAgICAgIGZpbGVOYW1lOiBTdHJpbmcsCiAgICAgICAgb25TdWNjZXNzOiAoQm9vaykgLT4gVW5pdAogICAgKSB7CiAgICAgICAgTG9jYWxCb29rLmltcG9ydEFyY2hpdmVGaWxlKGZpbGVEb2MudXJpLCBmaWxlTmFtZSkgewogICAgICAgICAgICBpdC5jb250YWlucyhmaWxlTmFtZSkKICAgICAgICB9LmZpcnN0T3JOdWxsKCk/LnJ1biB7CiAgICAgICAgICAgIG9uU3VjY2Vzcy5pbnZva2UodGhpcykKICAgICAgICB9CiAgICB9CgogICAgLyog5o+Q56S65piv5ZCm6YeN5paw5a+85YWl5omA54K55Ye755qE5Y6L57yp5paH5Lu2ICovCiAgICBwcml2YXRlIGZ1biBzaG93SW1wb3J0QWxlcnQoZmlsZURvYzogRmlsZURvYywgZmlsZU5hbWU6IFN0cmluZykgewogICAgICAgIGFsZXJ0KAogICAgICAgICAgICBSLnN0cmluZy5kcmF3LAogICAgICAgICAgICBSLnN0cmluZy5ub19ib29rX2ZvdW5kX2Jvb2tzaGVsZgogICAgICAgICkgewogICAgICAgICAgICBva0J1dHRvbiB7CiAgICAgICAgICAgICAgICBhZGRBcmNoaXZlVG9Cb29rU2hlbGYoZmlsZURvYywgZmlsZU5hbWUpIHsKICAgICAgICAgICAgICAgICAgICBzdGFydFJlYWRCb29rKGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIG5vQnV0dG9uKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdFNlYXJjaFZpZXcoKSB7CiAgICAgICAgc2VhcmNoVmlldy5hcHBseVRpbnQocHJpbWFyeVRleHRDb2xvcikKICAgICAgICBzZWFyY2hWaWV3LmlzU3VibWl0QnV0dG9uRW5hYmxlZCA9IHRydWUKICAgICAgICBzZWFyY2hWaWV3LnNldE9uUXVlcnlUZXh0TGlzdGVuZXIob2JqZWN0IDogU2VhcmNoVmlldy5PblF1ZXJ5VGV4dExpc3RlbmVyIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUXVlcnlUZXh0U3VibWl0KHF1ZXJ5OiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICAgICAgfQoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUXVlcnlUZXh0Q2hhbmdlKG5ld1RleHQ6IFN0cmluZz8pOiBCb29sZWFuIHsKICAgICAgICAgICAgICAgIG9uU2VhcmNoVGV4dENoYW5nZShuZXdUZXh0KQogICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgIH0KICAgICAgICB9KQogICAgfQoKfQ==
+package io.legado.app.ui.book.import
+
+import android.os.Bundle
+import androidx.appcompat.widget.SearchView
+import androidx.lifecycle.ViewModel
+import io.legado.app.R
+import io.legado.app.base.VMBaseActivity
+import io.legado.app.constant.AppPattern
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Book
+import io.legado.app.databinding.ActivityImportBookBinding
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.dialogs.alert
+import io.legado.app.lib.dialogs.selector
+import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.model.localBook.LocalBook
+import io.legado.app.ui.file.HandleFileContract
+import io.legado.app.utils.ArchiveUtils
+import io.legado.app.utils.FileDoc
+import io.legado.app.utils.applyTint
+import io.legado.app.utils.startActivityForBook
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.suspendCancellableCoroutine
+import kotlin.coroutines.resume
+
+abstract class BaseImportBookActivity<VM : ViewModel> :
+    VMBaseActivity<ActivityImportBookBinding, VM>() {
+
+    final override val binding by viewBinding(ActivityImportBookBinding::inflate)
+
+    private var localBookTreeSelectListener: ((Boolean) -> Unit)? = null
+    protected val searchView: SearchView by lazy {
+        binding.titleBar.findViewById(R.id.search_view)
+    }
+
+    val localBookTreeSelect = registerForActivityResult(HandleFileContract()) {
+        it.uri?.let { treeUri ->
+            AppConfig.defaultBookTreeUri = treeUri.toString()
+            localBookTreeSelectListener?.invoke(true)
+        } ?: localBookTreeSelectListener?.invoke(false)
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        initSearchView()
+    }
+
+    /**
+     * 设置书籍保存位置
+     */
+    protected suspend fun setBookStorage() = suspendCancellableCoroutine sc@{ block ->
+        localBookTreeSelectListener = {
+            localBookTreeSelectListener = null
+            block.resume(it)
+        }
+        //测试书籍保存位置是否设置
+        if (!AppConfig.defaultBookTreeUri.isNullOrBlank()) {
+            localBookTreeSelectListener = null
+            block.resume(true)
+            return@sc
+        }
+        //测试读写??
+        val storageHelp = String(assets.open("storageHelp.md").readBytes())
+        val hint = getString(R.string.select_book_folder)
+        alert(hint, storageHelp) {
+            okButton {
+                localBookTreeSelect.launch {
+                    title = hint
+                }
+            }
+            cancelButton {
+                localBookTreeSelectListener = null
+                block.resume(false)
+            }
+            onCancelled {
+                localBookTreeSelectListener = null
+                block.resume(false)
+            }
+        }
+    }
+
+    abstract fun onSearchTextChange(newText: String?)
+
+    protected fun startReadBook(book: Book) {
+        startActivityForBook(book)
+    }
+
+    protected fun onArchiveFileClick(fileDoc: FileDoc) {
+        val fileNames = ArchiveUtils.getArchiveFilesName(fileDoc) {
+            it.matches(AppPattern.bookFileRegex)
+        }
+        if (fileNames.size == 1) {
+            val name = fileNames[0]
+            appDb.bookDao.getBookByFileName(name)?.let {
+                startReadBook(it)
+            } ?: showImportAlert(fileDoc, name)
+        } else {
+            showSelectBookReadAlert(fileDoc, fileNames)
+        }
+    }
+
+    private fun showSelectBookReadAlert(fileDoc: FileDoc, fileNames: List<String>) {
+        if (fileNames.isEmpty()) {
+            toastOnUi(R.string.unsupport_archivefile_entry)
+            return
+        }
+        selector(
+            R.string.start_read,
+            fileNames
+        ) { _, name, _ ->
+            appDb.bookDao.getBookByFileName(name)?.let {
+                startReadBook(it)
+            } ?: showImportAlert(fileDoc, name)
+        }
+    }
+
+    /* 添加压缩包内指定文件到书架 */
+    private inline fun addArchiveToBookShelf(
+        fileDoc: FileDoc,
+        fileName: String,
+        onSuccess: (Book) -> Unit
+    ) {
+        LocalBook.importArchiveFile(fileDoc.uri, fileName) {
+            it.contains(fileName)
+        }.firstOrNull()?.run {
+            onSuccess.invoke(this)
+        }
+    }
+
+    /* 提示是否重新导入所点击的压缩文件 */
+    private fun showImportAlert(fileDoc: FileDoc, fileName: String) {
+        alert(
+            R.string.draw,
+            R.string.no_book_found_bookshelf
+        ) {
+            okButton {
+                addArchiveToBookShelf(fileDoc, fileName) {
+                    startReadBook(it)
+                }
+            }
+            noButton()
+        }
+    }
+
+    private fun initSearchView() {
+        searchView.applyTint(primaryTextColor)
+        searchView.isSubmitButtonEnabled = true
+        searchView.setOnQueryTextListener(object : SearchView.OnQueryTextListener {
+            override fun onQueryTextSubmit(query: String?): Boolean {
+                return false
+            }
+
+            override fun onQueryTextChange(newText: String?): Boolean {
+                onSearchTextChange(newText)
+                return false
+            }
+        })
+    }
+
+}

@@ -1,1 +1,263 @@
-bmFtZTogQW5kcm9pZCBGYXN0IFJlbGVhc2UKCm9uOgogIHdvcmtmbG93X2Rpc3BhdGNoOgoKcGVybWlzc2lvbnM6CiAgY29udGVudHM6IHdyaXRlCgpqb2JzOgogIGJ1aWxkLXJlbGVhc2UtYWJpOgogICAgcnVucy1vbjogdWJ1bnR1LWxhdGVzdAoKICAgIHN0ZXBzOgogICAgICAtIG5hbWU6IENoZWNrb3V0CiAgICAgICAgdXNlczogYWN0aW9ucy9jaGVja291dEB2NAogICAgICAgIHdpdGg6CiAgICAgICAgICBmZXRjaC1kZXB0aDogMAoKICAgICAgLSBuYW1lOiBTZXQgdXAgSkRLIDE3CiAgICAgICAgdXNlczogYWN0aW9ucy9zZXR1cC1qYXZhQHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIGRpc3RyaWJ1dGlvbjogdGVtdXJpbgogICAgICAgICAgamF2YS12ZXJzaW9uOiAxNwogICAgICAgICAgY2FjaGU6IGdyYWRsZQoKICAgICAgLSBuYW1lOiBHcmFudCBncmFkbGV3IHBlcm1pc3Npb24KICAgICAgICBydW46IGNobW9kICt4IGdyYWRsZXcKCiAgICAgIC0gbmFtZTogUmVsZWFzZSBBcGsgU2lnbgogICAgICAgIHJ1bjogfAogICAgICAgICAgZWNobyAtZSAiXG4iID4+IGdyYWRsZS5wcm9wZXJ0aWVzCiAgICAgICAgICBlY2hvIFJFTEVBU0VfS0VZX0FMSUFTPScke3sgc2VjcmV0cy5DSV9ERUJVR19LRVlfQUxJQVMgfX0nID4+IGdyYWRsZS5wcm9wZXJ0aWVzCiAgICAgICAgICBlY2hvIFJFTEVBU0VfS0VZX1BBU1NXT1JEPScke3sgc2VjcmV0cy5DSV9ERUJVR19LRVlfUEFTU1dPUkQgfX0nID4+IGdyYWRsZS5wcm9wZXJ0aWVzCiAgICAgICAgICBlY2hvIFJFTEVBU0VfU1RPUkVfUEFTU1dPUkQ9JyR7eyBzZWNyZXRzLkNJX0RFQlVHX1NUT1JFX1BBU1NXT1JEIH19JyA+PiBncmFkbGUucHJvcGVydGllcwogICAgICAgICAgZWNobyBSRUxFQVNFX1NUT1JFX0ZJTEU9Jy4va2V5LmprcycgPj4gZ3JhZGxlLnByb3BlcnRpZXMKICAgICAgICAgIGVjaG8gJHt7IHNlY3JldHMuQ0lfREVCVUdfS0VZX1NUT1JFX0I2NCB9fSB8IGJhc2U2NCAtLWRlY29kZSA+ICRHSVRIVUJfV09SS1NQQUNFL2FwcC9rZXkuamtzCgogICAgICAtIG5hbWU6IFByZXBhcmUgcmVsZWFzZSB2ZXJzaW9uCiAgICAgICAgaWQ6IHZlcnNpb24KICAgICAgICBydW46IHwKICAgICAgICAgIFZFUlNJT05fTkFNRT0iMy4kKFRaPUFzaWEvU2hhbmdoYWkgZGF0ZSArJXkuJW0lZCVIJU0pIgogICAgICAgICAgVkVSU0lPTl9DT0RFPSQoKCQoZGF0ZSAtdSArJXMpIC8gNjApKQogICAgICAgICAgVEFHX05BTUU9ImFyY2hpdmUtdjMtJHtWRVJTSU9OX05BTUV9IgogICAgICAgICAgewogICAgICAgICAgICBlY2hvICJuYW1lPSR7VkVSU0lPTl9OQU1FfSIKICAgICAgICAgICAgZWNobyAiY29kZT0ke1ZFUlNJT05fQ09ERX0iCiAgICAgICAgICAgIGVjaG8gInRhZz0ke1RBR19OQU1FfSIKICAgICAgICAgIH0gPj4gIiRHSVRIVUJfT1VUUFVUIgoKICAgICAgICAgIGNhdCA+IHJlbGVhc2Utbm90ZXMubWQgPDwnRU9GJwogICAgICAgICAg6ZiF6K+7IEFyY2hpdmUg5Y+R546w5aWX5Lu25LiO56iz5a6a5oCn5pu05pawCgogICAgICAgICAg5pys5qyh5pu05paw57un57ut5a6M5ZaE5Y+R546w6aG14oCc5aWX5Lu24oCd5qih5byP77yM5bm25Zu057uV6aG25qCP5Yqo55S744CB5aWX5Lu25Yqg6L2944CB5Lmm5bCB5pi+56S644CB5YaF5a2Y5Y2g55So5ZKM5a+85YWl5a+85Ye656iz5a6a5oCn5YGa5LqG5LiA6L2u5L+u5aSN44CCCgogICAgICAgICAg5paw5aKe77yaCiAgICAgICAgICAtIOaWsOWinuWPkeeOsOmhteKAnOWll+S7tuKAneaooeW8j++8jOWPr+WcqOKAnOeVjOmdouiuvue9riAtIOWPkeeOsOS4juiuoumYhSAtIOWPkeeOsOmhteaooeW8j+KAneS4remAieaLqeOAggogICAgICAgICAgLSDmlrDlop7lj5HnjrDlpZfku7bnrqHnkIbpobXvvIzmlK/mjIHmlrDlu7rlpZfku7bjgIHorr7kuLrlvZPliY3lpZfku7bjgIHph43lkb3lkI3jgIHorr7nva7liKvlkI3lkozliKDpmaTlpZfku7bjgIIKICAgICAgICAgIC0g5paw5aKe5aWX5Lu26K+m5oOF6aG177yM5pSv5oyB57uZ5Y2V5Liq5aWX5Lu25re75Yqg44CB57yW6L6R44CB5Yig6Zmk5o6n5Lu244CCCiAgICAgICAgICAtIOaWsOWinumaj+acuuaOqOiNkOOAgVRhZyDmjInplK7moI/jgIHmqKrmjpLmu5HliqjjgIHmjpLooYzmppzliJfooajlkozngJHluIPmtYHnrYnlpZfku7bmjqfku7bjgIIKICAgICAgICAgIC0g5paw5aKe5aWX5Lu26YCP5piO5bqm5YCN546H6K6+572u77yM55So5LqO5Zyo5Li76aKY6YCP5piO5bqm5Z+656GA5LiK5Y2V54us5aKe5by65aWX5Lu25Y2h54mH5LiN6YCP5piO5bqm44CCCiAgICAgICAgICAtIOaWsOWinuaWsOeJiOWPkeeOsOmhteiusOS9j+S4iuasoemAieS4reeahCBUYWfvvIzph43mlrDov5vlhaXlkI7kuI3lho3mr4/mrKHlm57liLDpu5jorqTliIbnsbvjgIIKCiAgICAgICAgICDkv67lpI3vvJoKICAgICAgICAgIC0g5L+u5aSN5aWX5Lu257yW6L6R6aG15ouW5ou95o6S5bqP5oq95pCQ44CB5ouW5LiN5Yqo55qE6Zeu6aKY44CCCiAgICAgICAgICAtIOS/ruWkjeWll+S7tue8lui+kemhteWxgue6p+agh+mimOmHjeWkjeOAgei/m+WFpeivpuaDheWQjuS7jeWDj+WBnOeVmeWcqOS4iuS4gOWxgueahOmXrumimOOAggogICAgICAgICAgLSDkv67lpI3lpZfku7bnqbrnirbmgIHmjInpkq7mloflrZfkuI3lsYXkuK3nmoTpl67popjjgIIKICAgICAgICAgIC0g5L+u5aSN5Lmm5bCB6aKE6KeI5Y2h54mH5omT5byA5ZCO57O757uf6L+U5Zue55u05o6l6YCA5Ye66aG16Z2i55qE6Zeu6aKY77yM546w5Zyo5LyY5YWI5YWz6Zet6aKE6KeI5Y2h54mH44CCCiAgICAgICAgICAtIOS/ruWkjeWPkeeOsOWSjOaQnOe0oui/m+WFpeivpuaDhemhteaXtuWwgemdoumHjeWkjeWKoOi9veWvvOiHtOmXquWKqOeahOmXrumimOOAggogICAgICAgICAgLSDkv67lpI3or6bmg4XpobXov5vlhaXml7bkuLvpopjoibLlhYjlj5jljJblho3mgaLlpI3nmoTpl67popjjgIIKICAgICAgICAgIC0g5L+u5aSN5aWX5Lu25Y2h54mH5LiN6YCP5piO5bqm5rKh5pyJ5Y+X5Yiw5YCN546H5b2x5ZON55qE6Zeu6aKY44CCCiAgICAgICAgICAtIOS/ruWkjeWwj+WwuuWvuOmYheivu+iDjOaZr+WPluiJsuaXtuWPr+iDvei2iueVjOW0qea6g+eahOmXrumimOOAggogICAgICAgICAgLSDkv67lpI3lj5HnjrDlpZfku7bliqDovb3lj5bmtojooqvlkJ7mjonvvIzliIfmjaLlpZfku7blkI7ml6fku7vliqHlj6/og73nu6fnu63lhpnlm57nirbmgIHnmoTpl67popjjgIIKICAgICAgICAgIC0g5L+u5aSNIEJHTS9TRlgg6Z+z6aKR5YyF5a+85Ye65aSn5paH5Lu25pe25YaF5a2Y5Y2g55So6L+H6auY55qE6Zeu6aKY44CCCiAgICAgICAgICAtIOS/ruWkjemfs+mikeWMheWvvOWFpeivu+WPliBjb25maWcueWFtbCDml6DkuIrpmZDnmoTpl67popjjgIIKICAgICAgICAgIC0g5L+u5aSN5Lmm5bqT5LqR5ZCM5q2lIGd6aXAg6Kej5Y6L5peg6Iao6IOA5LiK6ZmQ55qE6Zeu6aKY44CCCiAgICAgICAgICAtIOS/ruWkjSBQREYg6aG16Z2i5a+85Ye65Li65Zu+54mH5rWB5pe26aKd5aSW5aSN5Yi25aSn5Zu+54mH5pWw5o2u55qE6Zeu6aKY44CCCiAgICAgICAgICAtIOS/ruWkjeWklumDqCBFUFVCIOaooeadv+i1hOa6kOi/h+Wkp+aXtuWPr+iDveWvvOiHtOWGheWtmOWOi+WKm+i/h+mrmOeahOmXrumimOOAggogICAgICAgICAgLSDkv67lpI3lhoXnva7pmIXor7vog4zmma/popHnuYHliIfmjaLml7YgYXNzZXRzIOi+k+WFpea1geacquato+ehruWFs+mXreeahOmXrumimOOAggoKICAgICAgICAgIOiwg+aVtO+8mgogICAgICAgICAgLSDosIPmlbTluLjop4TpobbmoI/nrZvpgInlsZXlvIDliqjnlLvvvIzkvb/nlKjmm7Tmn5TlkoznmoTmm7Lnur/jgIHmt6HlhaXlkozovbvlvq7kvY3np7vvvIzlh4/lsJHlsZXlvIDnlJ/noazmhJ/jgIIKICAgICAgICAgIC0g6LCD5pW05Y+R546w5aWX5Lu26aaW6aG15pCc57Si5qCP44CB5LiJ54K56I+c5Y2V5ZKM5aWX5Lu25YWl5Y+j5qC35byP77yM5L2/5YW25pu06LS06L+R5b2T5YmN5Li76aKY6aOO5qC844CCCiAgICAgICAgICAtIOiwg+aVtOWPkeeOsOWll+S7tue8lui+kea1geeoi++8jOaMieKAnOWll+S7tuWIl+ihqCAtIOWll+S7tuivpuaDhSAtIOaOp+S7tue8lui+keKAneWIhuWxgueuoeeQhuOAggogICAgICAgICAgLSDosIPmlbTlpZfku7bmjqfku7bkuablsIHoo4HliarjgIHlnIbop5LlkozliJfooajop4bop4npo47moLzvvIzmj5DljYfmjqfku7bmlbTkvZPkuIDoh7TmgKfjgIIKICAgICAgICAgIC0g6LCD5pW05o6S6KGM5qac5ZKM5qiq5o6S5o6n5Lu25Yqg6L296YC76L6R77yM5YeP5bCR5ruR5Yqo5pe25YaF5a656Lez5Yqo44CCCiAgICAgICAgICAtIOiwg+aVtOWkh+S7veaBouWkjeWFpeW6k+aWueW8j++8jOmZjeS9juWkp+mHj+aVsOaNruaBouWkjeaXtueahOWGheWtmOWzsOWAvOOAggogICAgICAgICAgRU9GCgogICAgICAtIG5hbWU6IEJ1aWxkIGFybTY0IHJlbGVhc2UgQVBLCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBybSAtcmYgcmVsZWFzZS1hcGtzIGFwcC9idWlsZC9vdXRwdXRzL2Fway9hcHAvcmVsZWFzZQogICAgICAgICAgbWtkaXIgLXAgcmVsZWFzZS1hcGtzCiAgICAgICAgICAuL2dyYWRsZXcgOmFwcDpjbGVhbiA6YXBwOmFzc2VtYmxlQXBwUmVsZWFzZSBcCiAgICAgICAgICAgIC1QYWJpPWFybTY0LXY4YSBcCiAgICAgICAgICAgIC1QVkVSU0lPTl9OQU1FPSIke3sgc3RlcHMudmVyc2lvbi5vdXRwdXRzLm5hbWUgfX0iIFwKICAgICAgICAgICAgLVBWRVJTSU9OX0NPREU9IiR7eyBzdGVwcy52ZXJzaW9uLm91dHB1dHMuY29kZSB9fSIgXAogICAgICAgICAgICAtLXN0YWNrdHJhY2UKICAgICAgICAgIEFQS19QQVRIPSQoZmluZCBhcHAvYnVpbGQvb3V0cHV0cy9hcGsvYXBwL3JlbGVhc2UgLXR5cGUgZiAtbmFtZSAnKi5hcGsnIHwgaGVhZCAtbiAxKQogICAgICAgICAgY3AgIiRBUEtfUEFUSCIgInJlbGVhc2UtYXBrcy9sZWdhZG8tYXJtNjQtdjhhX2FwcF8ke3sgc3RlcHMudmVyc2lvbi5vdXRwdXRzLm5hbWUgfX1fJHt7IHN0ZXBzLnZlcnNpb24ub3V0cHV0cy5jb2RlIH19LmFwayIKCiAgICAgIC0gbmFtZTogQnVpbGQgYXJtZWFiaS12N2EgcmVsZWFzZSBBUEsKICAgICAgICBydW46IHwKICAgICAgICAgIHJtIC1yZiBhcHAvYnVpbGQvb3V0cHV0cy9hcGsvYXBwL3JlbGVhc2UKICAgICAgICAgIC4vZ3JhZGxldyA6YXBwOmNsZWFuIDphcHA6YXNzZW1ibGVBcHBSZWxlYXNlIFwKICAgICAgICAgICAgLVBhYmk9YXJtZWFiaS12N2EgXAogICAgICAgICAgICAtUFZFUlNJT05fTkFNRT0iJHt7IHN0ZXBzLnZlcnNpb24ub3V0cHV0cy5uYW1lIH19IiBcCiAgICAgICAgICAgIC1QVkVSU0lPTl9DT0RFPSIke3sgc3RlcHMudmVyc2lvbi5vdXRwdXRzLmNvZGUgfX0iIFwKICAgICAgICAgICAgLS1zdGFja3RyYWNlCiAgICAgICAgICBBUEtfUEFUSD0kKGZpbmQgYXBwL2J1aWxkL291dHB1dHMvYXBrL2FwcC9yZWxlYXNlIC10eXBlIGYgLW5hbWUgJyouYXBrJyB8IGhlYWQgLW4gMSkKICAgICAgICAgIGNwICIkQVBLX1BBVEgiICJyZWxlYXNlLWFwa3MvbGVnYWRvLWFybWVhYmktdjdhX2FwcF8ke3sgc3RlcHMudmVyc2lvbi5vdXRwdXRzLm5hbWUgfX1fJHt7IHN0ZXBzLnZlcnNpb24ub3V0cHV0cy5jb2RlIH19LmFwayIKCiAgICAgIC0gbmFtZTogVXBsb2FkIEFQSyBhcnRpZmFjdAogICAgICAgIHVzZXM6IGFjdGlvbnMvdXBsb2FkLWFydGlmYWN0QHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIG5hbWU6IGxlZ2Fkby1yZWxlYXNlLWFiaQogICAgICAgICAgcGF0aDogcmVsZWFzZS1hcGtzLyouYXBrCgogICAgICAtIG5hbWU6IENsZWFyIGV4aXN0aW5nIHZlcnNpb25lZCByZWxlYXNlIEFQS3MKICAgICAgICBlbnY6CiAgICAgICAgICBHSF9UT0tFTjogJHt7IGdpdGh1Yi50b2tlbiB9fQogICAgICAgIHJ1bjogfAogICAgICAgICAgUkVMRUFTRV9JRD0kKGdoIGFwaSByZXBvcy8ke3sgZ2l0aHViLnJlcG9zaXRvcnkgfX0vcmVsZWFzZXMvdGFncy8ke3sgc3RlcHMudmVyc2lvbi5vdXRwdXRzLnRhZyB9fSAtLWpxICcuaWQnIDI+L2Rldi9udWxsIHx8IHRydWUpCiAgICAgICAgICBpZiBbIC1uICIkUkVMRUFTRV9JRCIgXTsgdGhlbgogICAgICAgICAgICBnaCBhcGkgcmVwb3MvJHt7IGdpdGh1Yi5yZXBvc2l0b3J5IH19L3JlbGVhc2VzLyRSRUxFQVNFX0lEL2Fzc2V0cyAtLXBhZ2luYXRlIFwKICAgICAgICAgICAgICAtLWpxICcuW10gfCBzZWxlY3QoLm5hbWUgfCBlbmRzd2l0aCgiLmFwayIpKSB8IC5pZCcgXAogICAgICAgICAgICAgIHwgd2hpbGUgcmVhZCAtciBBU1NFVF9JRDsgZG8KICAgICAgICAgICAgICAgICAgZ2ggYXBpIC1YIERFTEVURSByZXBvcy8ke3sgZ2l0aHViLnJlcG9zaXRvcnkgfX0vcmVsZWFzZXMvYXNzZXRzLyRBU1NFVF9JRAogICAgICAgICAgICAgICAgZG9uZQogICAgICAgICAgZmkKCiAgICAgIC0gbmFtZTogUHVibGlzaCB2ZXJzaW9uZWQgcmVsZWFzZQogICAgICAgIHVzZXM6IHNvZnRwcm9wcy9hY3Rpb24tZ2gtcmVsZWFzZUB2MgogICAgICAgIHdpdGg6CiAgICAgICAgICB0YWdfbmFtZTogJHt7IHN0ZXBzLnZlcnNpb24ub3V0cHV0cy50YWcgfX0KICAgICAgICAgIG5hbWU6IOmYheivuyBBcmNoaXZlIOWPkeeOsOWll+S7tuS4jueos+WumuaAp+abtOaWsAogICAgICAgICAgcHJlcmVsZWFzZTogZmFsc2UKICAgICAgICAgIG1ha2VfbGF0ZXN0OiB0cnVlCiAgICAgICAgICBnZW5lcmF0ZV9yZWxlYXNlX25vdGVzOiBmYWxzZQogICAgICAgICAgZmlsZXM6IHJlbGVhc2UtYXBrcy8qLmFwawogICAgICAgICAgYm9keV9wYXRoOiByZWxlYXNlLW5vdGVzLm1kCgogICAgICAtIG5hbWU6IFJlZnJlc2ggYXBwIHVwZGF0ZSBjaGFubmVsCiAgICAgICAgZW52OgogICAgICAgICAgR0hfVE9LRU46ICR7eyBnaXRodWIudG9rZW4gfX0KICAgICAgICBydW46IHwKICAgICAgICAgIENIQU5ORUxfVEFHPSJsYXRlc3QtYXJtNjQtcmVsZWFzZSIKICAgICAgICAgIFJFTEVBU0VfSUQ9JChnaCBhcGkgcmVwb3MvJHt7IGdpdGh1Yi5yZXBvc2l0b3J5IH19L3JlbGVhc2VzL3RhZ3MvJENIQU5ORUxfVEFHIC0tanEgJy5pZCcgMj4vZGV2L251bGwgfHwgdHJ1ZSkKICAgICAgICAgIGlmIFsgLW4gIiRSRUxFQVNFX0lEIiBdOyB0aGVuCiAgICAgICAgICAgIGdoIGFwaSByZXBvcy8ke3sgZ2l0aHViLnJlcG9zaXRvcnkgfX0vcmVsZWFzZXMvJFJFTEVBU0VfSUQvYXNzZXRzIC0tcGFnaW5hdGUgXAogICAgICAgICAgICAgIC0tanEgJy5bXSB8IHNlbGVjdCgubmFtZSB8IGVuZHN3aXRoKCIuYXBrIikpIHwgLmlkJyBcCiAgICAgICAgICAgICAgfCB3aGlsZSByZWFkIC1yIEFTU0VUX0lEOyBkbwogICAgICAgICAgICAgICAgICBnaCBhcGkgLVggREVMRVRFIHJlcG9zLyR7eyBnaXRodWIucmVwb3NpdG9yeSB9fS9yZWxlYXNlcy9hc3NldHMvJEFTU0VUX0lECiAgICAgICAgICAgICAgICBkb25lCiAgICAgICAgICAgIGdoIHJlbGVhc2UgdXBsb2FkICIkQ0hBTk5FTF9UQUciIHJlbGVhc2UtYXBrcy8qLmFwayAtLWNsb2JiZXIKICAgICAgICAgICAgZ2ggcmVsZWFzZSBlZGl0ICIkQ0hBTk5FTF9UQUciIFwKICAgICAgICAgICAgICAtLXRpdGxlICLpmIXor7sgQXJjaGl2ZSDmm7TmlrDpgJrpgZMiIFwKICAgICAgICAgICAgICAtLW5vdGVzLWZpbGUgcmVsZWFzZS1ub3Rlcy5tZAogICAgICAgICAgZWxzZQogICAgICAgICAgICBnaCByZWxlYXNlIGNyZWF0ZSAiJENIQU5ORUxfVEFHIiByZWxlYXNlLWFwa3MvKi5hcGsgXAogICAgICAgICAgICAgIC0tdGl0bGUgIumYheivuyBBcmNoaXZlIOabtOaWsOmAmumBkyIgXAogICAgICAgICAgICAgIC0tbm90ZXMtZmlsZSByZWxlYXNlLW5vdGVzLm1kCiAgICAgICAgICBmaQoKICAgICAgLSBuYW1lOiBTeW5jIHJlbGVhc2UgdG8gR2l0ZWUKICAgICAgICBlbnY6CiAgICAgICAgICBHSVRFRV9UT0tFTjogJHt7IHNlY3JldHMuR0lURUVfVE9LRU4gfX0KICAgICAgICBydW46IHwKICAgICAgICAgIGlmIFsgLXogIiRHSVRFRV9UT0tFTiIgXTsgdGhlbgogICAgICAgICAgICBlY2hvICJHSVRFRV9UT0tFTiBpcyBub3QgY29uZmlndXJlZCwgc2tpcCBHaXRlZSByZWxlYXNlIHN5bmMuIgogICAgICAgICAgICBleGl0IDAKICAgICAgICAgIGZpCgogICAgICAgICAgc2V0ICtlCiAgICAgICAgICBBUEk9Imh0dHBzOi8vZ2l0ZWUuY29tL2FwaS92NS9yZXBvcy96emlqaS9sZWdhZG8iCiAgICAgICAgICBUQUdfTkFNRT0iJHt7IHN0ZXBzLnZlcnNpb24ub3V0cHV0cy50YWcgfX0iCiAgICAgICAgICBSRUxFQVNFX05BTUU9IumYheivuyBBcmNoaXZlIOWPkeeOsOWll+S7tuS4jueos+WumuaAp+abtOaWsCIKICAgICAgICAgIENIQU5ORUxfVEFHPSJsYXRlc3QtYXJtNjQtcmVsZWFzZSIKICAgICAgICAgIFRPS0VOX1FVRVJZPSIkKHB5dGhvbjMgLWMgJ2ltcG9ydCBvcywgdXJsbGliLnBhcnNlOyBwcmludCh1cmxsaWIucGFyc2UudXJsZW5jb2RlKHsiYWNjZXNzX3Rva2VuIjogb3MuZW52aXJvblsiR0lURUVfVE9LRU4iXX0pKScpIgoKICAgICAgICAgIGlmICEgZ2l0IHJldi1wYXJzZSAtcSAtLXZlcmlmeSAicmVmcy90YWdzLyRUQUdfTkFNRSIgPi9kZXYvbnVsbDsgdGhlbgogICAgICAgICAgICBnaXQgZmV0Y2ggb3JpZ2luICJyZWZzL3RhZ3MvJFRBR19OQU1FOnJlZnMvdGFncy8kVEFHX05BTUUiCiAgICAgICAgICBmaQoKICAgICAgICAgIEdJVEVFX1JFTU9URT0iaHR0cHM6Ly9vYXV0aDI6JHtHSVRFRV9UT0tFTn1AZ2l0ZWUuY29tL3p6aWppL2xlZ2Fkby5naXQiCiAgICAgICAgICBpZiBnaXQgbHMtcmVtb3RlIC0tZXhpdC1jb2RlIC0tdGFncyAiJEdJVEVFX1JFTU9URSIgInJlZnMvdGFncy8kVEFHX05BTUUiID4vZGV2L251bGwgMj4mMTsgdGhlbgogICAgICAgICAgICBlY2hvICJHaXRlZSB0YWcgYWxyZWFkeSBleGlzdHM6ICRUQUdfTkFNRSIKICAgICAgICAgIGVsc2UKICAgICAgICAgICAgZ2l0IHB1c2ggIiRHSVRFRV9SRU1PVEUiICJyZWZzL3RhZ3MvJFRBR19OQU1FOnJlZnMvdGFncy8kVEFHX05BTUUiCiAgICAgICAgICAgIGVjaG8gIlB1c2hlZCBHaXRlZSB0YWc6ICRUQUdfTkFNRSIKICAgICAgICAgIGZpCgogICAgICAgICAgZmluZF9yZWxlYXNlX2lkKCkgewogICAgICAgICAgICBjdXJsIC1mc1MgLUcgXAogICAgICAgICAgICAgIC0tZGF0YS11cmxlbmNvZGUgImFjY2Vzc190b2tlbj0kR0lURUVfVE9LRU4iIFwKICAgICAgICAgICAgICAiJEFQSS9yZWxlYXNlcy90YWdzLyQxIiBcCiAgICAgICAgICAgICAgfCBweXRob24zIC1jICdpbXBvcnQganNvbixzeXM7IHByaW50KGpzb24ubG9hZChzeXMuc3RkaW4pLmdldCgiaWQiLCAiIikpJwogICAgICAgICAgfQoKICAgICAgICAgIHVwc2VydF9yZWxlYXNlKCkgewogICAgICAgICAgICBsb2NhbCB0YWdfbmFtZT0iJDEiCiAgICAgICAgICAgIGxvY2FsIHJlbGVhc2VfbmFtZT0iJDIiCiAgICAgICAgICAgIGxvY2FsIHJlbGVhc2VfaWQKICAgICAgICAgICAgcmVsZWFzZV9pZD0iJChmaW5kX3JlbGVhc2VfaWQgIiR0YWdfbmFtZSIgMj4vZGV2L251bGwgfHwgdHJ1ZSkiCiAgICAgICAgICAgIGlmIFsgLW4gIiRyZWxlYXNlX2lkIiBdOyB0aGVuCiAgICAgICAgICAgICAgY3VybCAtZnNTIC1YIFBBVENIICIkQVBJL3JlbGVhc2VzLyRyZWxlYXNlX2lkIiBcCiAgICAgICAgICAgICAgICAtLWRhdGEtdXJsZW5jb2RlICJhY2Nlc3NfdG9rZW49JEdJVEVFX1RPS0VOIiBcCiAgICAgICAgICAgICAgICAtLWRhdGEtdXJsZW5jb2RlICJ0YWdfbmFtZT0kdGFnX25hbWUiIFwKICAgICAgICAgICAgICAgIC0tZGF0YS11cmxlbmNvZGUgIm5hbWU9JHJlbGVhc2VfbmFtZSIgXAogICAgICAgICAgICAgICAgLS1kYXRhLXVybGVuY29kZSAiYm9keT0kKGNhdCByZWxlYXNlLW5vdGVzLm1kKSIgXAogICAgICAgICAgICAgICAgLS1kYXRhLXVybGVuY29kZSAicHJlcmVsZWFzZT1mYWxzZSIgPi9kZXYvbnVsbAogICAgICAgICAgICBlbHNlCiAgICAgICAgICAgICAgcmVsZWFzZV9pZD0iJChjdXJsIC1mc1MgLVggUE9TVCAiJEFQSS9yZWxlYXNlcyIgXAogICAgICAgICAgICAgICAgLS1kYXRhLXVybGVuY29kZSAiYWNjZXNzX3Rva2VuPSRHSVRFRV9UT0tFTiIgXAogICAgICAgICAgICAgICAgLS1kYXRhLXVybGVuY29kZSAidGFnX25hbWU9JHRhZ19uYW1lIiBcCiAgICAgICAgICAgICAgICAtLWRhdGEtdXJsZW5jb2RlICJ0YXJnZXRfY29tbWl0aXNoPSR0YWdfbmFtZSIgXAogICAgICAgICAgICAgICAgLS1kYXRhLXVybGVuY29kZSAibmFtZT0kcmVsZWFzZV9uYW1lIiBcCiAgICAgICAgICAgICAgICAtLWRhdGEtdXJsZW5jb2RlICJib2R5PSQoY2F0IHJlbGVhc2Utbm90ZXMubWQpIiBcCiAgICAgICAgICAgICAgICAtLWRhdGEtdXJsZW5jb2RlICJwcmVyZWxlYXNlPWZhbHNlIiBcCiAgICAgICAgICAgICAgICB8IHB5dGhvbjMgLWMgJ2ltcG9ydCBqc29uLHN5czsgcHJpbnQoanNvbi5sb2FkKHN5cy5zdGRpbikuZ2V0KCJpZCIsICIiKSknKSIKICAgICAgICAgICAgZmkKICAgICAgICAgICAgZWNobyAiJHJlbGVhc2VfaWQiCiAgICAgICAgICB9CgogICAgICAgICAgdXBsb2FkX2Fwa3MoKSB7CiAgICAgICAgICAgIGxvY2FsIHJlbGVhc2VfaWQ9IiQxIgogICAgICAgICAgICBpZiBbIC16ICIkcmVsZWFzZV9pZCIgXTsgdGhlbgogICAgICAgICAgICAgIHJldHVybiAxCiAgICAgICAgICAgIGZpCiAgICAgICAgICAgIGN1cmwgLWZzUyAtRyBcCiAgICAgICAgICAgICAgLS1kYXRhLXVybGVuY29kZSAiYWNjZXNzX3Rva2VuPSRHSVRFRV9UT0tFTiIgXAogICAgICAgICAgICAgICIkQVBJL3JlbGVhc2VzLyRyZWxlYXNlX2lkL2F0dGFjaF9maWxlcyIgXAogICAgICAgICAgICAgIHwgcHl0aG9uMyAtYyAnaW1wb3J0IGpzb24sc3lzOyBkYXRhPWpzb24ubG9hZChzeXMuc3RkaW4pOyBbcHJpbnQoaXRlbS5nZXQoImlkIikpIGZvciBpdGVtIGluIGRhdGEgaWYgc3RyKGl0ZW0uZ2V0KCJuYW1lIiwgIiIpKS5lbmRzd2l0aCgiLmFwayIpXScgXAogICAgICAgICAgICAgIHwgd2hpbGUgcmVhZCAtciBhdHRhY2hfaWQ7IGRvCiAgICAgICAgICAgICAgICAgIGlmIFsgLW4gIiRhdHRhY2hfaWQiIF07IHRoZW4KICAgICAgICAgICAgICAgICAgICBjdXJsIC1mc1MgLVggREVMRVRFICIkQVBJL3JlbGVhc2VzLyRyZWxlYXNlX2lkL2F0dGFjaF9maWxlcy8kYXR0YWNoX2lkPyRUT0tFTl9RVUVSWSIgPi9kZXYvbnVsbAogICAgICAgICAgICAgICAgICBmaQogICAgICAgICAgICAgICAgZG9uZQogICAgICAgICAgICBmb3IgYXBrIGluIHJlbGVhc2UtYXBrcy8qLmFwazsgZG8KICAgICAgICAgICAgICBjdXJsIC1mc1MgLVggUE9TVCAiJEFQSS9yZWxlYXNlcy8kcmVsZWFzZV9pZC9hdHRhY2hfZmlsZXMiIFwKICAgICAgICAgICAgICAgIC1GICJhY2Nlc3NfdG9rZW49JEdJVEVFX1RPS0VOIiBcCiAgICAgICAgICAgICAgICAtRiAiZmlsZT1AJGFwayIgPi9kZXYvbnVsbCB8fCByZXR1cm4gMQogICAgICAgICAgICBkb25lCiAgICAgICAgICB9CgogICAgICAgICAgU1lOQ19GQUlMRUQ9MAogICAgICAgICAgVkVSU0lPTkVEX0lEPSIkKHVwc2VydF9yZWxlYXNlICIkVEFHX05BTUUiICIkUkVMRUFTRV9OQU1FIikiIHx8IFNZTkNfRkFJTEVEPTEKICAgICAgICAgIHVwbG9hZF9hcGtzICIkVkVSU0lPTkVEX0lEIiB8fCBTWU5DX0ZBSUxFRD0xCgogICAgICAgICAgaWYgZ2l0IGxzLXJlbW90ZSAtLWV4aXQtY29kZSAtLXRhZ3MgIiRHSVRFRV9SRU1PVEUiICJyZWZzL3RhZ3MvJENIQU5ORUxfVEFHIiA+L2Rldi9udWxsIDI+JjE7IHRoZW4KICAgICAgICAgICAgZWNobyAiR2l0ZWUgdXBkYXRlIGNoYW5uZWwgdGFnIGFscmVhZHkgZXhpc3RzOiAkQ0hBTk5FTF9UQUciCiAgICAgICAgICBlbHNlCiAgICAgICAgICAgIGdpdCBwdXNoICIkR0lURUVfUkVNT1RFIiAiSEVBRDpyZWZzL3RhZ3MvJENIQU5ORUxfVEFHIgogICAgICAgICAgICBlY2hvICJQdXNoZWQgR2l0ZWUgdXBkYXRlIGNoYW5uZWwgdGFnOiAkQ0hBTk5FTF9UQUciCiAgICAgICAgICBmaQoKICAgICAgICAgIENIQU5ORUxfSUQ9IiQodXBzZXJ0X3JlbGVhc2UgIiRDSEFOTkVMX1RBRyIgIumYheivu0FyY2hpdmUg5pu05paw6YCa6YGTIikiIHx8IFNZTkNfRkFJTEVEPTEKICAgICAgICAgIHVwbG9hZF9hcGtzICIkQ0hBTk5FTF9JRCIgfHwgU1lOQ19GQUlMRUQ9MQoKICAgICAgICAgIGlmIFsgIiRTWU5DX0ZBSUxFRCIgLW5lIDAgXTsgdGhlbgogICAgICAgICAgICBlY2hvICJHaXRlZSByZWxlYXNlIHN5bmMgZmFpbGVkLCBHaXRIdWIgcmVsZWFzZSBoYXMgYWxyZWFkeSBiZWVuIHB1Ymxpc2hlZC4iCiAgICAgICAgICAgIGV4aXQgMAogICAgICAgICAgZmkKICAgICAgICAgIGVjaG8gIkdpdGVlIHJlbGVhc2Ugc3luYyBmaW5pc2hlZC4iCg==
+name: Android Fast Release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-release-abi:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: gradle
+
+      - name: Grant gradlew permission
+        run: chmod +x gradlew
+
+      - name: Release Apk Sign
+        run: |
+          echo -e "\n" >> gradle.properties
+          echo RELEASE_KEY_ALIAS='${{ secrets.CI_DEBUG_KEY_ALIAS }}' >> gradle.properties
+          echo RELEASE_KEY_PASSWORD='${{ secrets.CI_DEBUG_KEY_PASSWORD }}' >> gradle.properties
+          echo RELEASE_STORE_PASSWORD='${{ secrets.CI_DEBUG_STORE_PASSWORD }}' >> gradle.properties
+          echo RELEASE_STORE_FILE='./key.jks' >> gradle.properties
+          echo ${{ secrets.CI_DEBUG_KEY_STORE_B64 }} | base64 --decode > $GITHUB_WORKSPACE/app/key.jks
+
+      - name: Prepare release version
+        id: version
+        run: |
+          VERSION_NAME="3.$(TZ=Asia/Shanghai date +%y.%m%d%H%M)"
+          VERSION_CODE=$(($(date -u +%s) / 60))
+          TAG_NAME="archive-v3-${VERSION_NAME}"
+          {
+            echo "name=${VERSION_NAME}"
+            echo "code=${VERSION_CODE}"
+            echo "tag=${TAG_NAME}"
+          } >> "$GITHUB_OUTPUT"
+
+          cat > release-notes.md <<'EOF'
+          阅读 Archive 发现套件与稳定性更新
+
+          本次更新继续完善发现页“套件”模式，并围绕顶栏动画、套件加载、书封显示、内存占用和导入导出稳定性做了一轮修复。
+
+          新增：
+          - 新增发现页“套件”模式，可在“界面设置 - 发现与订阅 - 发现页模式”中选择。
+          - 新增发现套件管理页，支持新建套件、设为当前套件、重命名、设置别名和删除套件。
+          - 新增套件详情页，支持给单个套件添加、编辑、删除控件。
+          - 新增随机推荐、Tag 按键栏、横排滑动、排行榜列表和瀑布流等套件控件。
+          - 新增套件透明度倍率设置，用于在主题透明度基础上单独增强套件卡片不透明度。
+          - 新增新版发现页记住上次选中的 Tag，重新进入后不再每次回到默认分类。
+
+          修复：
+          - 修复套件编辑页拖拽排序抽搐、拖不动的问题。
+          - 修复套件编辑页层级标题重复、进入详情后仍像停留在上一层的问题。
+          - 修复套件空状态按钮文字不居中的问题。
+          - 修复书封预览卡片打开后系统返回直接退出页面的问题，现在优先关闭预览卡片。
+          - 修复发现和搜索进入详情页时封面重复加载导致闪动的问题。
+          - 修复详情页进入时主题色先变化再恢复的问题。
+          - 修复套件卡片不透明度没有受到倍率影响的问题。
+          - 修复小尺寸阅读背景取色时可能越界崩溃的问题。
+          - 修复发现套件加载取消被吞掉，切换套件后旧任务可能继续写回状态的问题。
+          - 修复 BGM/SFX 音频包导出大文件时内存占用过高的问题。
+          - 修复音频包导入读取 config.yaml 无上限的问题。
+          - 修复书库云同步 gzip 解压无膨胀上限的问题。
+          - 修复 PDF 页面导出为图片流时额外复制大图片数据的问题。
+          - 修复外部 EPUB 模板资源过大时可能导致内存压力过高的问题。
+          - 修复内置阅读背景频繁切换时 assets 输入流未正确关闭的问题。
+
+          调整：
+          - 调整常规顶栏筛选展开动画，使用更柔和的曲线、淡入和轻微位移，减少展开生硬感。
+          - 调整发现套件首页搜索栏、三点菜单和套件入口样式，使其更贴近当前主题风格。
+          - 调整发现套件编辑流程，按“套件列表 - 套件详情 - 控件编辑”分层管理。
+          - 调整套件控件书封裁剪、圆角和列表视觉风格，提升控件整体一致性。
+          - 调整排行榜和横排控件加载逻辑，减少滑动时内容跳动。
+          - 调整备份恢复入库方式，降低大量数据恢复时的内存峰值。
+          EOF
+
+      - name: Build arm64 release APK
+        run: |
+          rm -rf release-apks app/build/outputs/apk/app/release
+          mkdir -p release-apks
+          ./gradlew :app:clean :app:assembleAppRelease \
+            -Pabi=arm64-v8a \
+            -PVERSION_NAME="${{ steps.version.outputs.name }}" \
+            -PVERSION_CODE="${{ steps.version.outputs.code }}" \
+            --stacktrace
+          APK_PATH=$(find app/build/outputs/apk/app/release -type f -name '*.apk' | head -n 1)
+          cp "$APK_PATH" "release-apks/legado-arm64-v8a_app_${{ steps.version.outputs.name }}_${{ steps.version.outputs.code }}.apk"
+
+      - name: Build armeabi-v7a release APK
+        run: |
+          rm -rf app/build/outputs/apk/app/release
+          ./gradlew :app:clean :app:assembleAppRelease \
+            -Pabi=armeabi-v7a \
+            -PVERSION_NAME="${{ steps.version.outputs.name }}" \
+            -PVERSION_CODE="${{ steps.version.outputs.code }}" \
+            --stacktrace
+          APK_PATH=$(find app/build/outputs/apk/app/release -type f -name '*.apk' | head -n 1)
+          cp "$APK_PATH" "release-apks/legado-armeabi-v7a_app_${{ steps.version.outputs.name }}_${{ steps.version.outputs.code }}.apk"
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: legado-release-abi
+          path: release-apks/*.apk
+
+      - name: Clear existing versioned release APKs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RELEASE_ID=$(gh api repos/${{ github.repository }}/releases/tags/${{ steps.version.outputs.tag }} --jq '.id' 2>/dev/null || true)
+          if [ -n "$RELEASE_ID" ]; then
+            gh api repos/${{ github.repository }}/releases/$RELEASE_ID/assets --paginate \
+              --jq '.[] | select(.name | endswith(".apk")) | .id' \
+              | while read -r ASSET_ID; do
+                  gh api -X DELETE repos/${{ github.repository }}/releases/assets/$ASSET_ID
+                done
+          fi
+
+      - name: Publish versioned release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.version.outputs.tag }}
+          name: 阅读 Archive 发现套件与稳定性更新
+          prerelease: false
+          make_latest: true
+          generate_release_notes: false
+          files: release-apks/*.apk
+          body_path: release-notes.md
+
+      - name: Refresh app update channel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          CHANNEL_TAG="latest-arm64-release"
+          RELEASE_ID=$(gh api repos/${{ github.repository }}/releases/tags/$CHANNEL_TAG --jq '.id' 2>/dev/null || true)
+          if [ -n "$RELEASE_ID" ]; then
+            gh api repos/${{ github.repository }}/releases/$RELEASE_ID/assets --paginate \
+              --jq '.[] | select(.name | endswith(".apk")) | .id' \
+              | while read -r ASSET_ID; do
+                  gh api -X DELETE repos/${{ github.repository }}/releases/assets/$ASSET_ID
+                done
+            gh release upload "$CHANNEL_TAG" release-apks/*.apk --clobber
+            gh release edit "$CHANNEL_TAG" \
+              --title "阅读 Archive 更新通道" \
+              --notes-file release-notes.md
+          else
+            gh release create "$CHANNEL_TAG" release-apks/*.apk \
+              --title "阅读 Archive 更新通道" \
+              --notes-file release-notes.md
+          fi
+
+      - name: Sync release to Gitee
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+        run: |
+          if [ -z "$GITEE_TOKEN" ]; then
+            echo "GITEE_TOKEN is not configured, skip Gitee release sync."
+            exit 0
+          fi
+
+          set +e
+          API="https://gitee.com/api/v5/repos/zziji/legado"
+          TAG_NAME="${{ steps.version.outputs.tag }}"
+          RELEASE_NAME="阅读 Archive 发现套件与稳定性更新"
+          CHANNEL_TAG="latest-arm64-release"
+          TOKEN_QUERY="$(python3 -c 'import os, urllib.parse; print(urllib.parse.urlencode({"access_token": os.environ["GITEE_TOKEN"]}))')"
+
+          if ! git rev-parse -q --verify "refs/tags/$TAG_NAME" >/dev/null; then
+            git fetch origin "refs/tags/$TAG_NAME:refs/tags/$TAG_NAME"
+          fi
+
+          GITEE_REMOTE="https://oauth2:${GITEE_TOKEN}@gitee.com/zziji/legado.git"
+          if git ls-remote --exit-code --tags "$GITEE_REMOTE" "refs/tags/$TAG_NAME" >/dev/null 2>&1; then
+            echo "Gitee tag already exists: $TAG_NAME"
+          else
+            git push "$GITEE_REMOTE" "refs/tags/$TAG_NAME:refs/tags/$TAG_NAME"
+            echo "Pushed Gitee tag: $TAG_NAME"
+          fi
+
+          find_release_id() {
+            curl -fsS -G \
+              --data-urlencode "access_token=$GITEE_TOKEN" \
+              "$API/releases/tags/$1" \
+              | python3 -c 'import json,sys; print(json.load(sys.stdin).get("id", ""))'
+          }
+
+          upsert_release() {
+            local tag_name="$1"
+            local release_name="$2"
+            local release_id
+            release_id="$(find_release_id "$tag_name" 2>/dev/null || true)"
+            if [ -n "$release_id" ]; then
+              curl -fsS -X PATCH "$API/releases/$release_id" \
+                --data-urlencode "access_token=$GITEE_TOKEN" \
+                --data-urlencode "tag_name=$tag_name" \
+                --data-urlencode "name=$release_name" \
+                --data-urlencode "body=$(cat release-notes.md)" \
+                --data-urlencode "prerelease=false" >/dev/null
+            else
+              release_id="$(curl -fsS -X POST "$API/releases" \
+                --data-urlencode "access_token=$GITEE_TOKEN" \
+                --data-urlencode "tag_name=$tag_name" \
+                --data-urlencode "target_commitish=$tag_name" \
+                --data-urlencode "name=$release_name" \
+                --data-urlencode "body=$(cat release-notes.md)" \
+                --data-urlencode "prerelease=false" \
+                | python3 -c 'import json,sys; print(json.load(sys.stdin).get("id", ""))')"
+            fi
+            echo "$release_id"
+          }
+
+          upload_apks() {
+            local release_id="$1"
+            if [ -z "$release_id" ]; then
+              return 1
+            fi
+            curl -fsS -G \
+              --data-urlencode "access_token=$GITEE_TOKEN" \
+              "$API/releases/$release_id/attach_files" \
+              | python3 -c 'import json,sys; data=json.load(sys.stdin); [print(item.get("id")) for item in data if str(item.get("name", "")).endswith(".apk")]' \
+              | while read -r attach_id; do
+                  if [ -n "$attach_id" ]; then
+                    curl -fsS -X DELETE "$API/releases/$release_id/attach_files/$attach_id?$TOKEN_QUERY" >/dev/null
+                  fi
+                done
+            for apk in release-apks/*.apk; do
+              curl -fsS -X POST "$API/releases/$release_id/attach_files" \
+                -F "access_token=$GITEE_TOKEN" \
+                -F "file=@$apk" >/dev/null || return 1
+            done
+          }
+
+          SYNC_FAILED=0
+          VERSIONED_ID="$(upsert_release "$TAG_NAME" "$RELEASE_NAME")" || SYNC_FAILED=1
+          upload_apks "$VERSIONED_ID" || SYNC_FAILED=1
+
+          if git ls-remote --exit-code --tags "$GITEE_REMOTE" "refs/tags/$CHANNEL_TAG" >/dev/null 2>&1; then
+            echo "Gitee update channel tag already exists: $CHANNEL_TAG"
+          else
+            git push "$GITEE_REMOTE" "HEAD:refs/tags/$CHANNEL_TAG"
+            echo "Pushed Gitee update channel tag: $CHANNEL_TAG"
+          fi
+
+          CHANNEL_ID="$(upsert_release "$CHANNEL_TAG" "阅读Archive 更新通道")" || SYNC_FAILED=1
+          upload_apks "$CHANNEL_ID" || SYNC_FAILED=1
+
+          if [ "$SYNC_FAILED" -ne 0 ]; then
+            echo "Gitee release sync failed, GitHub release has already been published."
+            exit 0
+          fi
+          echo "Gitee release sync finished."

@@ -1,1 +1,164 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sudG9jCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnZpZXdNb2RlbHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlSW50U3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5WaWV3Q29tcG9zaXRpb25TdHJhdGVneQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5FdmVudEJ1cwppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLlZNQmFzZUFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va21hcmsKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuQWN0aXZpdHlDaGFwdGVyTGlzdEJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmlzVmlkZW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUmVhZEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYWJvdXQuQXBwTG9nRGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2suYm9va21hcmsuQm9va21hcmtEaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay50b2MucnVsZS5UeHRUb2NSdWxlRGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmZpbGUuSGFuZGxlRmlsZUNvbnRyYWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5kaWFsb2cuV2FpdERpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5vYnNlcnZlRXZlbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2hvd0RpYWxvZ0ZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKCi8qKgogKiDnm67lvZUKICovCmNsYXNzIFRvY0FjdGl2aXR5IDogVk1CYXNlQWN0aXZpdHk8QWN0aXZpdHlDaGFwdGVyTGlzdEJpbmRpbmcsIFRvY1ZpZXdNb2RlbD4oKSwKICAgIFR4dFRvY1J1bGVEaWFsb2cuQ2FsbEJhY2sgewoKICAgIG92ZXJyaWRlIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKEFjdGl2aXR5Q2hhcHRlckxpc3RCaW5kaW5nOjppbmZsYXRlKQogICAgb3ZlcnJpZGUgdmFsIHZpZXdNb2RlbCBieSB2aWV3TW9kZWxzPFRvY1ZpZXdNb2RlbD4oKQoKICAgIHByaXZhdGUgdmFsIHdhaXREaWFsb2cgYnkgbGF6eSB7IFdhaXREaWFsb2codGhpcykgfQogICAgcHJpdmF0ZSB2YXIgY2FjaGVSZWZyZXNoVGljayA9IG11dGFibGVJbnRTdGF0ZU9mKDApCiAgICBwcml2YXRlIHZhciBjb250ZW50UmVmcmVzaFRpY2sgPSBtdXRhYmxlSW50U3RhdGVPZigwKQogICAgcHJpdmF0ZSB2YWwgZXhwb3J0RGlyID0gcmVnaXN0ZXJGb3JBY3Rpdml0eVJlc3VsdChIYW5kbGVGaWxlQ29udHJhY3QoKSkgewogICAgICAgIGl0LnVyaT8ubGV0IHsgdXJpIC0+CiAgICAgICAgICAgIHdoZW4gKGl0LnJlcXVlc3RDb2RlKSB7CiAgICAgICAgICAgICAgICAxIC0+IHZpZXdNb2RlbC5zYXZlQm9va21hcmsodXJpKQogICAgICAgICAgICAgICAgMiAtPiB2aWV3TW9kZWwuc2F2ZUJvb2ttYXJrTWQodXJpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkFjdGl2aXR5Q3JlYXRlZChzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICB2YWwgYm9va1VybCA9IGludGVudC5nZXRTdHJpbmdFeHRyYSgiYm9va1VybCIpLm9yRW1wdHkoKQogICAgICAgIGlmIChib29rVXJsLmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICB2aWV3TW9kZWwuaW5pdEJvb2soYm9va1VybCkKICAgICAgICB9CiAgICAgICAgYmluZGluZy5jb21wb3NlVmlldy5zZXRWaWV3Q29tcG9zaXRpb25TdHJhdGVneSgKICAgICAgICAgICAgVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kuRGlzcG9zZU9uVmlld1RyZWVMaWZlY3ljbGVEZXN0cm95ZWQKICAgICAgICApCiAgICAgICAgYmluZGluZy5jb21wb3NlVmlldy5zZXRDb250ZW50IHsKICAgICAgICAgICAgVG9jQ29tcG9zZVNjcmVlbigKICAgICAgICAgICAgICAgIGJvb2tVcmwgPSBib29rVXJsLAogICAgICAgICAgICAgICAgY29udGVudFJlZnJlc2hUaWNrID0gY29udGVudFJlZnJlc2hUaWNrLmludFZhbHVlLAogICAgICAgICAgICAgICAgY2FjaGVSZWZyZXNoVGljayA9IGNhY2hlUmVmcmVzaFRpY2suaW50VmFsdWUsCiAgICAgICAgICAgICAgICB2aWV3TW9kZWwgPSB2aWV3TW9kZWwsCiAgICAgICAgICAgICAgICBvbkJhY2sgPSB7IGZpbmlzaCgpIH0sCiAgICAgICAgICAgICAgICBvbkJvb2tMb2FkZWQgPSB7IGJvb2sgLT4KICAgICAgICAgICAgICAgICAgICB2aWV3TW9kZWwuYm9va0RhdGEudmFsdWUgPSBib29rCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgb25PcGVuQ2hhcHRlciA9IDo6b3BlbkNoYXB0ZXIsCiAgICAgICAgICAgICAgICBvbkVkaXRCb29rbWFyayA9IDo6ZWRpdEJvb2ttYXJrLAogICAgICAgICAgICAgICAgb25TaG93VG9jUnVsZSA9IHsgYm9vayAtPgogICAgICAgICAgICAgICAgICAgIHNob3dEaWFsb2dGcmFnbWVudChUeHRUb2NSdWxlRGlhbG9nKGJvb2s/LnRvY1VybCA/OiB2aWV3TW9kZWwuYm9va0RhdGEudmFsdWU/LnRvY1VybCkpCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgb25VcGRhdGVUb2MgPSA6OnVwQm9va0FuZFRvYywKICAgICAgICAgICAgICAgIG9uRXhwb3J0Qm9va21hcmsgPSB7CiAgICAgICAgICAgICAgICAgICAgZXhwb3J0RGlyLmxhdW5jaCB7IHJlcXVlc3RDb2RlID0gMSB9CiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgb25FeHBvcnRCb29rbWFya01kID0gewogICAgICAgICAgICAgICAgICAgIGV4cG9ydERpci5sYXVuY2ggeyByZXF1ZXN0Q29kZSA9IDIgfQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIG9uU2hvd0xvZyA9IHsKICAgICAgICAgICAgICAgICAgICBzaG93RGlhbG9nRnJhZ21lbnQ8QXBwTG9nRGlhbG9nPigpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9ic2VydmVMaXZlQnVzKCkgewogICAgICAgIG9ic2VydmVFdmVudDxQYWlyPEJvb2ssIEJvb2tDaGFwdGVyPj4oRXZlbnRCdXMuU0FWRV9DT05URU5UKSB7IChib29rLCBfKSAtPgogICAgICAgICAgICBpZiAoYm9vay5ib29rVXJsID09IHZpZXdNb2RlbC5ib29rVXJsKSB7CiAgICAgICAgICAgICAgICBjYWNoZVJlZnJlc2hUaWNrLmludFZhbHVlKysKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25SZXN1bWUoKSB7CiAgICAgICAgc3VwZXIub25SZXN1bWUoKQogICAgICAgIGNvbnRlbnRSZWZyZXNoVGljay5pbnRWYWx1ZSsrCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uVG9jUmVnZXhEaWFsb2dSZXN1bHQodG9jUmVnZXg6IFN0cmluZykgewogICAgICAgIHZpZXdNb2RlbC5ib29rRGF0YS52YWx1ZT8ubGV0IHsgYm9vayAtPgogICAgICAgICAgICBib29rLnRvY1VybCA9IHRvY1JlZ2V4CiAgICAgICAgICAgIHVwQm9va0FuZFRvYyhib29rKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cEJvb2tBbmRUb2MoYm9vazogQm9vaykgewogICAgICAgIHdhaXREaWFsb2cuc2hvdygpCiAgICAgICAgdmlld01vZGVsLnVwQm9va1RvY1J1bGUoYm9vaykgewogICAgICAgICAgICB3YWl0RGlhbG9nLmRpc21pc3MoKQogICAgICAgICAgICBjb250ZW50UmVmcmVzaFRpY2suaW50VmFsdWUrKwogICAgICAgICAgICBpZiAoUmVhZEJvb2suYm9vayA9PSBib29rKSB7CiAgICAgICAgICAgICAgICBpZiAoaXQgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIFJlYWRCb29rLnVwTXNnKG51bGwpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIFJlYWRCb29rLnVwTXNnKCJMb2FkVG9jRXJyb3I6JHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZWRpdEJvb2ttYXJrKGJvb2ttYXJrOiBCb29rbWFyaywgcG9zaXRpb246IEludCkgewogICAgICAgIHNob3dEaWFsb2dGcmFnbWVudChCb29rbWFya0RpYWxvZyhib29rbWFyaywgcG9zaXRpb24pKQogICAgfQoKICAgIHByaXZhdGUgZnVuIG9wZW5DaGFwdGVyKGJvb2s6IEJvb2ssIGNoYXB0ZXJMaXN0OiBMaXN0PEJvb2tDaGFwdGVyPiwgYm9va0NoYXB0ZXI6IEJvb2tDaGFwdGVyKSB7CiAgICAgICAgaWYgKGJvb2suaXNWaWRlbykgewogICAgICAgICAgICB2YWwgdm9sdW1lcyA9IGNoYXB0ZXJMaXN0LmZpbHRlciB7IGl0LmlzVm9sdW1lIH0KICAgICAgICAgICAgdmFyIGNoYXB0ZXJJblZvbHVtZUluZGV4ID0gMAogICAgICAgICAgICB2YXIgZHVyVm9sdW1lSW5kZXggPSAwCiAgICAgICAgICAgIGlmICh2b2x1bWVzLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgZm9yICgoaW5kZXgsIHZvbHVtZSkgaW4gdm9sdW1lcy5yZXZlcnNlZCgpLndpdGhJbmRleCgpKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGZpcnN0ID0gYm9va0NoYXB0ZXIuaW5kZXgKICAgICAgICAgICAgICAgICAgICBpZiAodm9sdW1lLmluZGV4IDwgZmlyc3QpIHsKICAgICAgICAgICAgICAgICAgICAgICAgY2hhcHRlckluVm9sdW1lSW5kZXggPSBmaXJzdCAtIHZvbHVtZS5pbmRleCAtIDEKICAgICAgICAgICAgICAgICAgICAgICAgZHVyVm9sdW1lSW5kZXggPSB2b2x1bWVzLnNpemUgLSBpbmRleCAtIDEKICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKHZvbHVtZS5pbmRleCA9PSBmaXJzdCkgewogICAgICAgICAgICAgICAgICAgICAgICBjaGFwdGVySW5Wb2x1bWVJbmRleCA9IDAKICAgICAgICAgICAgICAgICAgICAgICAgZHVyVm9sdW1lSW5kZXggPSB2b2x1bWVzLnNpemUgLSBpbmRleCAtIDEKICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBjaGFwdGVySW5Wb2x1bWVJbmRleCA9IGJvb2tDaGFwdGVyLmluZGV4CiAgICAgICAgICAgIH0KICAgICAgICAgICAgc2V0UmVzdWx0KAogICAgICAgICAgICAgICAgUkVTVUxUX09LLCBJbnRlbnQoKQogICAgICAgICAgICAgICAgICAgIC5wdXRFeHRyYSgiaW5kZXgiLCBib29rQ2hhcHRlci5pbmRleCkKICAgICAgICAgICAgICAgICAgICAucHV0RXh0cmEoImNoYXB0ZXJDaGFuZ2VkIiwgYm9va0NoYXB0ZXIuaW5kZXggIT0gYm9vay5kdXJDaGFwdGVySW5kZXgpCiAgICAgICAgICAgICAgICAgICAgLnB1dEV4dHJhKCJjaGFwdGVyVXJsIiwgYm9va0NoYXB0ZXIudXJsKQogICAgICAgICAgICAgICAgICAgIC5wdXRFeHRyYSgiY2hhcHRlclN0YXJ0RnJhZ21lbnRJZCIsIGJvb2tDaGFwdGVyLnN0YXJ0RnJhZ21lbnRJZC5vckVtcHR5KCkpCiAgICAgICAgICAgICAgICAgICAgLnB1dEV4dHJhKCJkdXJWb2x1bWVJbmRleCIsIGR1clZvbHVtZUluZGV4KQogICAgICAgICAgICAgICAgICAgIC5wdXRFeHRyYSgiY2hhcHRlckluVm9sdW1lSW5kZXgiLCBjaGFwdGVySW5Wb2x1bWVJbmRleCkKICAgICAgICAgICAgKQogICAgICAgICAgICBmaW5pc2goKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgc2V0UmVzdWx0KAogICAgICAgICAgICBSRVNVTFRfT0ssIEludGVudCgpCiAgICAgICAgICAgICAgICAucHV0RXh0cmEoImluZGV4IiwgYm9va0NoYXB0ZXIuaW5kZXgpCiAgICAgICAgICAgICAgICAucHV0RXh0cmEoImNoYXB0ZXJDaGFuZ2VkIiwgYm9va0NoYXB0ZXIuaW5kZXggIT0gYm9vay5kdXJDaGFwdGVySW5kZXgpCiAgICAgICAgICAgICAgICAucHV0RXh0cmEoImNoYXB0ZXJVcmwiLCBib29rQ2hhcHRlci51cmwpCiAgICAgICAgICAgICAgICAucHV0RXh0cmEoImNoYXB0ZXJTdGFydEZyYWdtZW50SWQiLCBib29rQ2hhcHRlci5zdGFydEZyYWdtZW50SWQub3JFbXB0eSgpKQogICAgICAgICkKICAgICAgICBmaW5pc2goKQogICAgfQp9Cg==
+package io.legado.app.ui.book.toc
+
+import android.content.Intent
+import android.os.Bundle
+import androidx.activity.viewModels
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import io.legado.app.constant.EventBus
+import io.legado.app.base.VMBaseActivity
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.data.entities.Bookmark
+import io.legado.app.databinding.ActivityChapterListBinding
+import io.legado.app.help.book.isVideo
+import io.legado.app.model.ReadBook
+import io.legado.app.ui.about.AppLogDialog
+import io.legado.app.ui.book.bookmark.BookmarkDialog
+import io.legado.app.ui.book.toc.rule.TxtTocRuleDialog
+import io.legado.app.ui.file.HandleFileContract
+import io.legado.app.ui.widget.dialog.WaitDialog
+import io.legado.app.utils.observeEvent
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+/**
+ * 目录
+ */
+class TocActivity : VMBaseActivity<ActivityChapterListBinding, TocViewModel>(),
+    TxtTocRuleDialog.CallBack {
+
+    override val binding by viewBinding(ActivityChapterListBinding::inflate)
+    override val viewModel by viewModels<TocViewModel>()
+
+    private val waitDialog by lazy { WaitDialog(this) }
+    private var cacheRefreshTick = mutableIntStateOf(0)
+    private var contentRefreshTick = mutableIntStateOf(0)
+    private val exportDir = registerForActivityResult(HandleFileContract()) {
+        it.uri?.let { uri ->
+            when (it.requestCode) {
+                1 -> viewModel.saveBookmark(uri)
+                2 -> viewModel.saveBookmarkMd(uri)
+            }
+        }
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        val bookUrl = intent.getStringExtra("bookUrl").orEmpty()
+        if (bookUrl.isNotBlank()) {
+            viewModel.initBook(bookUrl)
+        }
+        binding.composeView.setViewCompositionStrategy(
+            ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed
+        )
+        binding.composeView.setContent {
+            TocComposeScreen(
+                bookUrl = bookUrl,
+                contentRefreshTick = contentRefreshTick.intValue,
+                cacheRefreshTick = cacheRefreshTick.intValue,
+                viewModel = viewModel,
+                onBack = { finish() },
+                onBookLoaded = { book ->
+                    viewModel.bookData.value = book
+                },
+                onOpenChapter = ::openChapter,
+                onEditBookmark = ::editBookmark,
+                onShowTocRule = { book ->
+                    showDialogFragment(TxtTocRuleDialog(book?.tocUrl ?: viewModel.bookData.value?.tocUrl))
+                },
+                onUpdateToc = ::upBookAndToc,
+                onExportBookmark = {
+                    exportDir.launch { requestCode = 1 }
+                },
+                onExportBookmarkMd = {
+                    exportDir.launch { requestCode = 2 }
+                },
+                onShowLog = {
+                    showDialogFragment<AppLogDialog>()
+                }
+            )
+        }
+    }
+
+    override fun observeLiveBus() {
+        observeEvent<Pair<Book, BookChapter>>(EventBus.SAVE_CONTENT) { (book, _) ->
+            if (book.bookUrl == viewModel.bookUrl) {
+                cacheRefreshTick.intValue++
+            }
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        contentRefreshTick.intValue++
+    }
+
+    override fun onTocRegexDialogResult(tocRegex: String) {
+        viewModel.bookData.value?.let { book ->
+            book.tocUrl = tocRegex
+            upBookAndToc(book)
+        }
+    }
+
+    private fun upBookAndToc(book: Book) {
+        waitDialog.show()
+        viewModel.upBookTocRule(book) {
+            waitDialog.dismiss()
+            contentRefreshTick.intValue++
+            if (ReadBook.book == book) {
+                if (it == null) {
+                    ReadBook.upMsg(null)
+                } else {
+                    ReadBook.upMsg("LoadTocError:${it.localizedMessage}")
+                }
+            }
+        }
+    }
+
+    private fun editBookmark(bookmark: Bookmark, position: Int) {
+        showDialogFragment(BookmarkDialog(bookmark, position))
+    }
+
+    private fun openChapter(book: Book, chapterList: List<BookChapter>, bookChapter: BookChapter) {
+        if (book.isVideo) {
+            val volumes = chapterList.filter { it.isVolume }
+            var chapterInVolumeIndex = 0
+            var durVolumeIndex = 0
+            if (volumes.isNotEmpty()) {
+                for ((index, volume) in volumes.reversed().withIndex()) {
+                    val first = bookChapter.index
+                    if (volume.index < first) {
+                        chapterInVolumeIndex = first - volume.index - 1
+                        durVolumeIndex = volumes.size - index - 1
+                        break
+                    } else if (volume.index == first) {
+                        chapterInVolumeIndex = 0
+                        durVolumeIndex = volumes.size - index - 1
+                        break
+                    }
+                }
+            } else {
+                chapterInVolumeIndex = bookChapter.index
+            }
+            setResult(
+                RESULT_OK, Intent()
+                    .putExtra("index", bookChapter.index)
+                    .putExtra("chapterChanged", bookChapter.index != book.durChapterIndex)
+                    .putExtra("chapterUrl", bookChapter.url)
+                    .putExtra("chapterStartFragmentId", bookChapter.startFragmentId.orEmpty())
+                    .putExtra("durVolumeIndex", durVolumeIndex)
+                    .putExtra("chapterInVolumeIndex", chapterInVolumeIndex)
+            )
+            finish()
+            return
+        }
+        setResult(
+            RESULT_OK, Intent()
+                .putExtra("index", bookChapter.index)
+                .putExtra("chapterChanged", bookChapter.index != book.durChapterIndex)
+                .putExtra("chapterUrl", bookChapter.url)
+                .putExtra("chapterStartFragmentId", bookChapter.startFragmentId.orEmpty())
+        )
+        finish()
+    }
+}

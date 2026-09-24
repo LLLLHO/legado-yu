@@ -1,1 +1,1 @@
-ZW11bGF0b3IgLWF2ZCAlMSAtZG5zLXNlcnZlciA4LjguOC44IC1uby1zbmFwc2hvdC1sb2Fk
+emulator -avd %1 -dns-server 8.8.8.8 -no-snapshot-load

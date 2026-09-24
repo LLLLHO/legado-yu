@@ -1,1 +1,174 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW1wb3J0LnJlbW90ZQoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTXV0YWJsZUxpdmVEYXRhCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVZpZXdNb2RlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQm9va1R5cGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5leGNlcHRpb24uTm9TdGFja1RyYWNlRXhjZXB0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuQXBwV2ViRGF2CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIud2ViZGF2LkF1dGhvcml6YXRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuYW5hbHl6ZVJ1bGUuQ3VzdG9tVXJsCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5Mb2NhbEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwucmVtb3RlLlJlbW90ZUJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwucmVtb3RlLlJlbW90ZUJvb2tXZWJEYXYKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuQWxwaGFudW1Db21wYXJhdG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuY2hhbm5lbHMuYXdhaXRDbG9zZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuY2FsbGJhY2tGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5mbG93T24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcAppbXBvcnQgamF2YS51dGlsLkNvbGxlY3Rpb25zCgpjbGFzcyBSZW1vdGVCb29rVmlld01vZGVsKGFwcGxpY2F0aW9uOiBBcHBsaWNhdGlvbikgOiBCYXNlVmlld01vZGVsKGFwcGxpY2F0aW9uKSB7CiAgICB2YXIgc29ydEtleSA9IFJlbW90ZUJvb2tTb3J0LkRlZmF1bHQKICAgIHZhciBzb3J0QXNjZW5kaW5nID0gZmFsc2UKICAgIHZhbCBkaXJMaXN0ID0gYXJyYXlMaXN0T2Y8UmVtb3RlQm9vaz4oKQogICAgdmFsIHBlcm1pc3Npb25EZW5pYWxMaXZlRGF0YSA9IE11dGFibGVMaXZlRGF0YTxJbnQ+KCkKCiAgICB2YXIgZGF0YUNhbGxiYWNrOiBEYXRhQ2FsbGJhY2s/ID0gbnVsbAoKICAgIHZhbCBkYXRhRmxvdyA9IGNhbGxiYWNrRmxvdzxMaXN0PFJlbW90ZUJvb2s+PiB7CgogICAgICAgIHZhbCBsaXN0ID0gQ29sbGVjdGlvbnMuc3luY2hyb25pemVkTGlzdChBcnJheUxpc3Q8UmVtb3RlQm9vaz4oKSkKCiAgICAgICAgZGF0YUNhbGxiYWNrID0gb2JqZWN0IDogRGF0YUNhbGxiYWNrIHsKCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBzZXRJdGVtcyhyZW1vdGVGaWxlczogTGlzdDxSZW1vdGVCb29rPikgewogICAgICAgICAgICAgICAgbGlzdC5jbGVhcigpCiAgICAgICAgICAgICAgICBsaXN0LmFkZEFsbChyZW1vdGVGaWxlcykKICAgICAgICAgICAgICAgIHRyeVNlbmQobGlzdCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGFkZEl0ZW1zKHJlbW90ZUZpbGVzOiBMaXN0PFJlbW90ZUJvb2s+KSB7CiAgICAgICAgICAgICAgICBsaXN0LmFkZEFsbChyZW1vdGVGaWxlcykKICAgICAgICAgICAgICAgIHRyeVNlbmQobGlzdCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGNsZWFyKCkgewogICAgICAgICAgICAgICAgbGlzdC5jbGVhcigpCiAgICAgICAgICAgICAgICB0cnlTZW5kKGVtcHR5TGlzdCgpKQogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gc2NyZWVuKGtleTogU3RyaW5nPykgewogICAgICAgICAgICAgICAgaWYgKGtleS5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICB0cnlTZW5kKGxpc3QpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHRyeVNlbmQoCiAgICAgICAgICAgICAgICAgICAgICAgIGxpc3QuZmlsdGVyIHsgaXQuZmlsZW5hbWUuY29udGFpbnMoa2V5KSB9CiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBhd2FpdENsb3NlIHsKICAgICAgICAgICAgZGF0YUNhbGxiYWNrID0gbnVsbAogICAgICAgIH0KICAgIH0ubWFwIHsgbGlzdCAtPgogICAgICAgIGlmIChzb3J0QXNjZW5kaW5nKSB3aGVuIChzb3J0S2V5KSB7CiAgICAgICAgICAgIFJlbW90ZUJvb2tTb3J0Lk5hbWUgLT4gbGlzdC5zb3J0ZWRXaXRoKGNvbXBhcmVCeTxSZW1vdGVCb29rPiB7ICFpdC5pc0RpciB9CiAgICAgICAgICAgICAgICAgICAgdGhlbiBjb21wYXJlQnkoQWxwaGFudW1Db21wYXJhdG9yKSB7IGl0LmZpbGVuYW1lIH0pCgogICAgICAgICAgICBlbHNlIC0+IGxpc3Quc29ydGVkV2l0aChjb21wYXJlQnkoeyAhaXQuaXNEaXIgfSwgeyBpdC5sYXN0TW9kaWZ5IH0pKQogICAgICAgIH0gZWxzZSB3aGVuIChzb3J0S2V5KSB7CiAgICAgICAgICAgIFJlbW90ZUJvb2tTb3J0Lk5hbWUgLT4gbGlzdC5zb3J0ZWRXaXRoIHsgbzEsIG8yIC0+CiAgICAgICAgICAgICAgICB2YWwgY29tcGFyZSA9IC1jb21wYXJlVmFsdWVzKG8xLmlzRGlyLCBvMi5pc0RpcikKICAgICAgICAgICAgICAgIGlmIChjb21wYXJlID09IDApIHsKICAgICAgICAgICAgICAgICAgICByZXR1cm5Ac29ydGVkV2l0aCAtQWxwaGFudW1Db21wYXJhdG9yLmNvbXBhcmUobzEuZmlsZW5hbWUsIG8yLmZpbGVuYW1lKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmV0dXJuQHNvcnRlZFdpdGggY29tcGFyZQogICAgICAgICAgICB9CgogICAgICAgICAgICBlbHNlIC0+IGxpc3Quc29ydGVkV2l0aCB7IG8xLCBvMiAtPgogICAgICAgICAgICAgICAgdmFsIGNvbXBhcmUgPSAtY29tcGFyZVZhbHVlcyhvMS5pc0RpciwgbzIuaXNEaXIpCiAgICAgICAgICAgICAgICBpZiAoY29tcGFyZSA9PSAwKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuQHNvcnRlZFdpdGggLWNvbXBhcmVWYWx1ZXMobzEubGFzdE1vZGlmeSwgbzIubGFzdE1vZGlmeSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJldHVybkBzb3J0ZWRXaXRoIGNvbXBhcmUKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0uZmxvd09uKERpc3BhdGNoZXJzLklPKQoKICAgIHByaXZhdGUgdmFyIHJlbW90ZUJvb2tXZWJEYXY6IFJlbW90ZUJvb2tXZWJEYXY/ID0gbnVsbAogICAgdmFyIGlzRGVmYXVsdFdlYmRhdiA9IGZhbHNlCgogICAgZnVuIGluaXREYXRhKG9uU3VjY2VzczogKCkgLT4gVW5pdCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBpc0RlZmF1bHRXZWJkYXYgPSBmYWxzZQogICAgICAgICAgICBhcHBEYi5zZXJ2ZXJEYW8uZ2V0KEFwcENvbmZpZy5yZW1vdGVTZXJ2ZXJJZCk/LmdldFdlYkRhdkNvbmZpZygpPy5sZXQgewogICAgICAgICAgICAgICAgdmFsIGF1dGhvcml6YXRpb24gPSBBdXRob3JpemF0aW9uKGl0KQogICAgICAgICAgICAgICAgcmVtb3RlQm9va1dlYkRhdiA9IFJlbW90ZUJvb2tXZWJEYXYoaXQudXJsLCBhdXRob3JpemF0aW9uLCBBcHBDb25maWcucmVtb3RlU2VydmVySWQpCiAgICAgICAgICAgICAgICByZXR1cm5AZXhlY3V0ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlzRGVmYXVsdFdlYmRhdiA9IHRydWUKICAgICAgICAgICAgcmVtb3RlQm9va1dlYkRhdiA9IEFwcFdlYkRhdi5kZWZhdWx0Qm9va1dlYkRhdgogICAgICAgICAgICAgICAgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJ3ZWJEYXbmsqHmnInphY3nva4iKQogICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgIGNvbnRleHQudG9hc3RPblVpKCLliJ3lp4vljJZ3ZWJEYXblh7rplJk6JHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIpCiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICBvblN1Y2Nlc3MuaW52b2tlKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGxvYWRSZW1vdGVCb29rTGlzdChwYXRoOiBTdHJpbmc/LCBsb2FkQ2FsbGJhY2s6IChsb2FkaW5nOiBCb29sZWFuKSAtPiBVbml0KSB7CiAgICAgICAgZXhlY3V0ZUxhenkgewogICAgICAgICAgICB2YWwgYm9va1dlYkRhdiA9IHJlbW90ZUJvb2tXZWJEYXYKICAgICAgICAgICAgICAgID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi5rKh5pyJ6YWN572ud2ViRGF2IikKICAgICAgICAgICAgZGF0YUNhbGxiYWNrPy5jbGVhcigpCiAgICAgICAgICAgIHZhbCB1cmwgPSBwYXRoID86IGJvb2tXZWJEYXYucm9vdEJvb2tVcmwKICAgICAgICAgICAgdmFsIGJvb2tMaXN0ID0gYm9va1dlYkRhdi5nZXRSZW1vdGVCb29rTGlzdCh1cmwpCiAgICAgICAgICAgIGRhdGFDYWxsYmFjaz8uc2V0SXRlbXMoYm9va0xpc3QpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgQXBwTG9nLnB1dCgi6I635Y+Wd2ViRGF25Lmm57GN5Ye66ZSZXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgICAgIGNvbnRleHQudG9hc3RPblVpKCLojrflj5Z3ZWJEYXbkuabnsY3lh7rplJlcbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iKQogICAgICAgIH0ub25TdGFydCB7CiAgICAgICAgICAgIGxvYWRDYWxsYmFjay5pbnZva2UodHJ1ZSkKICAgICAgICB9Lm9uRmluYWxseSB7CiAgICAgICAgICAgIGxvYWRDYWxsYmFjay5pbnZva2UoZmFsc2UpCiAgICAgICAgfS5zdGFydCgpCiAgICB9CgogICAgZnVuIGFkZFRvQm9va3NoZWxmKHJlbW90ZUJvb2tzOiBIYXNoU2V0PFJlbW90ZUJvb2s+LCBmaW5hbGx5OiAoKSAtPiBVbml0KSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBib29rV2ViRGF2ID0gcmVtb3RlQm9va1dlYkRhdgogICAgICAgICAgICAgICAgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLmsqHmnInphY3nva53ZWJEYXYiKQogICAgICAgICAgICByZW1vdGVCb29rcy5mb3JFYWNoIHsgcmVtb3RlQm9vayAtPgogICAgICAgICAgICAgICAgdmFsIGRvd25sb2FkQm9va1VyaSA9IGJvb2tXZWJEYXYuZG93bmxvYWRSZW1vdGVCb29rKHJlbW90ZUJvb2spCiAgICAgICAgICAgICAgICBMb2NhbEJvb2suaW1wb3J0RmlsZXMoZG93bmxvYWRCb29rVXJpKS5mb3JFYWNoIHsgYm9vayAtPgogICAgICAgICAgICAgICAgICAgIGJvb2sub3JpZ2luID0gQm9va1R5cGUud2ViRGF2VGFnICsgQ3VzdG9tVXJsKHJlbW90ZUJvb2sucGF0aCkKICAgICAgICAgICAgICAgICAgICAgICAgLnB1dEF0dHJpYnV0ZSgic2VydmVySUQiLCBib29rV2ViRGF2LnNlcnZlcklEKQogICAgICAgICAgICAgICAgICAgICAgICAudG9TdHJpbmcoKQogICAgICAgICAgICAgICAgICAgIGJvb2suc2F2ZSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZW1vdGVCb29rLmlzT25Cb29rU2hlbGYgPSB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICBBcHBMb2cucHV0KCLlr7zlhaXlh7rplJlcbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iLCBpdCkKICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkoIuWvvOWFpeWHuumUmVxuJHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIpCiAgICAgICAgICAgIGlmIChpdCBpcyBTZWN1cml0eUV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgcGVybWlzc2lvbkRlbmlhbExpdmVEYXRhLnBvc3RWYWx1ZSgxKQogICAgICAgICAgICB9CiAgICAgICAgfS5vbkZpbmFsbHkgewogICAgICAgICAgICBmaW5hbGx5Lmludm9rZSgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biB1cGRhdGVDYWxsQmFja0Zsb3coZmlsdGVyS2V5OiBTdHJpbmc/KSB7CiAgICAgICAgZGF0YUNhbGxiYWNrPy5zY3JlZW4oZmlsdGVyS2V5KQogICAgfQoKICAgIGludGVyZmFjZSBEYXRhQ2FsbGJhY2sgewoKICAgICAgICBmdW4gc2V0SXRlbXMocmVtb3RlRmlsZXM6IExpc3Q8UmVtb3RlQm9vaz4pCgogICAgICAgIGZ1biBhZGRJdGVtcyhyZW1vdGVGaWxlczogTGlzdDxSZW1vdGVCb29rPikKCiAgICAgICAgZnVuIGNsZWFyKCkKCiAgICAgICAgZnVuIHNjcmVlbihrZXk6IFN0cmluZz8pCgogICAgfQp9
+package io.legado.app.ui.book.import.remote
+
+import android.app.Application
+import androidx.lifecycle.MutableLiveData
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.BookType
+import io.legado.app.data.appDb
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.AppWebDav
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.webdav.Authorization
+import io.legado.app.model.analyzeRule.CustomUrl
+import io.legado.app.model.localBook.LocalBook
+import io.legado.app.model.remote.RemoteBook
+import io.legado.app.model.remote.RemoteBookWebDav
+import io.legado.app.utils.AlphanumComparator
+import io.legado.app.utils.toastOnUi
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.channels.awaitClose
+import kotlinx.coroutines.flow.callbackFlow
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.flow.map
+import java.util.Collections
+
+class RemoteBookViewModel(application: Application) : BaseViewModel(application) {
+    var sortKey = RemoteBookSort.Default
+    var sortAscending = false
+    val dirList = arrayListOf<RemoteBook>()
+    val permissionDenialLiveData = MutableLiveData<Int>()
+
+    var dataCallback: DataCallback? = null
+
+    val dataFlow = callbackFlow<List<RemoteBook>> {
+
+        val list = Collections.synchronizedList(ArrayList<RemoteBook>())
+
+        dataCallback = object : DataCallback {
+
+            override fun setItems(remoteFiles: List<RemoteBook>) {
+                list.clear()
+                list.addAll(remoteFiles)
+                trySend(list)
+            }
+
+            override fun addItems(remoteFiles: List<RemoteBook>) {
+                list.addAll(remoteFiles)
+                trySend(list)
+            }
+
+            override fun clear() {
+                list.clear()
+                trySend(emptyList())
+            }
+
+            override fun screen(key: String?) {
+                if (key.isNullOrBlank()) {
+                    trySend(list)
+                } else {
+                    trySend(
+                        list.filter { it.filename.contains(key) }
+                    )
+                }
+            }
+        }
+
+        awaitClose {
+            dataCallback = null
+        }
+    }.map { list ->
+        if (sortAscending) when (sortKey) {
+            RemoteBookSort.Name -> list.sortedWith(compareBy<RemoteBook> { !it.isDir }
+                    then compareBy(AlphanumComparator) { it.filename })
+
+            else -> list.sortedWith(compareBy({ !it.isDir }, { it.lastModify }))
+        } else when (sortKey) {
+            RemoteBookSort.Name -> list.sortedWith { o1, o2 ->
+                val compare = -compareValues(o1.isDir, o2.isDir)
+                if (compare == 0) {
+                    return@sortedWith -AlphanumComparator.compare(o1.filename, o2.filename)
+                }
+                return@sortedWith compare
+            }
+
+            else -> list.sortedWith { o1, o2 ->
+                val compare = -compareValues(o1.isDir, o2.isDir)
+                if (compare == 0) {
+                    return@sortedWith -compareValues(o1.lastModify, o2.lastModify)
+                }
+                return@sortedWith compare
+            }
+        }
+    }.flowOn(Dispatchers.IO)
+
+    private var remoteBookWebDav: RemoteBookWebDav? = null
+    var isDefaultWebdav = false
+
+    fun initData(onSuccess: () -> Unit) {
+        execute {
+            isDefaultWebdav = false
+            appDb.serverDao.get(AppConfig.remoteServerId)?.getWebDavConfig()?.let {
+                val authorization = Authorization(it)
+                remoteBookWebDav = RemoteBookWebDav(it.url, authorization, AppConfig.remoteServerId)
+                return@execute
+            }
+            isDefaultWebdav = true
+            remoteBookWebDav = AppWebDav.defaultBookWebDav
+                ?: throw NoStackTraceException("webDav没有配置")
+        }.onError {
+            context.toastOnUi("初始化webDav出错:${it.localizedMessage}")
+        }.onSuccess {
+            onSuccess.invoke()
+        }
+    }
+
+    fun loadRemoteBookList(path: String?, loadCallback: (loading: Boolean) -> Unit) {
+        executeLazy {
+            val bookWebDav = remoteBookWebDav
+                ?: throw NoStackTraceException("没有配置webDav")
+            dataCallback?.clear()
+            val url = path ?: bookWebDav.rootBookUrl
+            val bookList = bookWebDav.getRemoteBookList(url)
+            dataCallback?.setItems(bookList)
+        }.onError {
+            AppLog.put("获取webDav书籍出错\n${it.localizedMessage}", it)
+            context.toastOnUi("获取webDav书籍出错\n${it.localizedMessage}")
+        }.onStart {
+            loadCallback.invoke(true)
+        }.onFinally {
+            loadCallback.invoke(false)
+        }.start()
+    }
+
+    fun addToBookshelf(remoteBooks: HashSet<RemoteBook>, finally: () -> Unit) {
+        execute {
+            val bookWebDav = remoteBookWebDav
+                ?: throw NoStackTraceException("没有配置webDav")
+            remoteBooks.forEach { remoteBook ->
+                val downloadBookUri = bookWebDav.downloadRemoteBook(remoteBook)
+                LocalBook.importFiles(downloadBookUri).forEach { book ->
+                    book.origin = BookType.webDavTag + CustomUrl(remoteBook.path)
+                        .putAttribute("serverID", bookWebDav.serverID)
+                        .toString()
+                    book.save()
+                }
+                remoteBook.isOnBookShelf = true
+            }
+        }.onError {
+            AppLog.put("导入出错\n${it.localizedMessage}", it)
+            context.toastOnUi("导入出错\n${it.localizedMessage}")
+            if (it is SecurityException) {
+                permissionDenialLiveData.postValue(1)
+            }
+        }.onFinally {
+            finally.invoke()
+        }
+    }
+
+    fun updateCallBackFlow(filterKey: String?) {
+        dataCallback?.screen(filterKey)
+    }
+
+    interface DataCallback {
+
+        fun setItems(remoteFiles: List<RemoteBook>)
+
+        fun addItems(remoteFiles: List<RemoteBook>)
+
+        fun clear()
+
+        fun screen(key: String?)
+
+    }
+}

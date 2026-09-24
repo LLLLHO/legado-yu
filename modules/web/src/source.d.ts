@@ -1,1 +1,165 @@
-LyoqIGh0dHBzOi8vZ2l0aHViLmNvbS9nZWRvb3IvbGVnYWRvL3RyZWUvbWFzdGVyL2FwcC9zcmMvbWFpbi9qYXZhL2lvL2xlZ2Fkby9hcHAvZGF0YS9lbnRpdGllcyAqLwp0eXBlIEJhc2VTb3VyY2UgPSB7CiAgLyoqCiAgICog5bm25Y+R546HCiAgICovCiAgY29uY3VycmVudFJhdGU/OiBzdHJpbmcKICAvKioKICAgKiDnmbvlvZXlnLDlnYAKICAgKi8KICBsb2dpblVybD86IHN0cmluZwoKICAvKioKICAgKiDnmbvlvZVVSQogICAqLwogIGxvZ2luVWk/OiBzdHJpbmcKCiAgLyoqCiAgICog6K+35rGC5aS0CiAgICovCiAgaGVhZGVyPzogc3RyaW5nCgogIC8qKgogICAqIOWQr+eUqGNvb2tpZUphcgogICAqLwogIGVuYWJsZWRDb29raWVKYXI/OiBib29sZWFuCgogIC8qKgogICAqIGpz5bqTCiAgICovCiAganNMaWI/OiBzdHJpbmcKfQp0eXBlIEJvb2tTb3VyZSA9IEJhc2VTb3VyY2UgJiB7CiAgLy8g5Zyw5Z2A77yM5YyF5ousIGh0dHAvaHR0cHMKICBib29rU291cmNlVXJsOiBzdHJpbmcKICAvLyDlkI3np7AKICBib29rU291cmNlTmFtZTogc3RyaW5nCiAgLy8g5YiG57uECiAgYm9va1NvdXJjZUdyb3VwPzogc3RyaW5nCiAgLy8g57G75Z6L77yMMCDmlofmnKzvvIwxIOmfs+mikSwgMiDlm77niYcsIDMg5paH5Lu277yI5oyH55qE5piv57G75Ly855+l6L2p6JeP5Lmm5Y+q5o+Q5L6b5LiL6L2955qE572R56uZ77yJCiAgYm9va1NvdXJjZVR5cGU6IG51bWJlcgogIC8vIOivpuaDhemhtXVybOato+WImQogIGJvb2tVcmxQYXR0ZXJuPzogc3RyaW5nCiAgLy8g5omL5Yqo5o6S5bqP57yW5Y+3CiAgY3VzdG9tT3JkZXI6IG51bWJlcgogIC8vIOaYr+WQpuWQr+eUqAogIGVuYWJsZWQ6IGJvb2xlYW4KICAvLyDlkK/nlKjlj5HnjrAKICBlbmFibGVkRXhwbG9yZTogYm9vbGVhbgogIC8vIOeZu+W9leajgOa1i2pzCiAgbG9naW5DaGVja0pzPzogc3RyaW5nCiAgLy8g5bCB6Z2i6Kej5a+GanMKICBjb3ZlckRlY29kZUpzPzogc3RyaW5nCiAgLy8g5rOo6YeKCiAgYm9va1NvdXJjZUNvbW1lbnQ/OiBzdHJpbmcKICAvLyDoh6rlrprkuYnlj5jph4/or7TmmI4KICB2YXJpYWJsZUNvbW1lbnQ/OiBzdHJpbmcKICAvLyDmnIDlkI7mm7TmlrDml7bpl7TvvIznlKjkuo7mjpLluo8KICBsYXN0VXBkYXRlVGltZTogbnVtYmVyCiAgLy8g5ZON5bqU5pe26Ze077yM55So5LqO5o6S5bqPCiAgcmVzcG9uZFRpbWU6IG51bWJlcgogIC8vIOaZuuiDveaOkuW6j+eahOadg+mHjQogIHdlaWdodDogbnVtYmVyCiAgLy8g5Y+R546wdXJsCiAgZXhwbG9yZVVybD86IHN0cmluZwogIC8vIOWPkeeOsOetm+mAieinhOWImQogIGV4cGxvcmVTY3JlZW4/OiBzdHJpbmcKICAvLyDlj5HnjrDop4TliJkKICBydWxlRXhwbG9yZT86IEV4cGxvcmVSdWxlCiAgLy8g5pCc57SidXJsCiAgc2VhcmNoVXJsPzogc3RyaW5nCiAgLy8g5pCc57Si6KeE5YiZCiAgcnVsZVNlYXJjaD86IFNlYXJjaFJ1bGUKICAvLyDkuabnsY3kv6Hmga/pobXop4TliJkKICBydWxlQm9va0luZm8/OiBCb29rSW5mb1J1bGUKICAvLyDnm67lvZXpobXop4TliJkKICBydWxlVG9jPzogVG9jUnVsZQogIC8vIOato+aWh+mhteinhOWImQogIHJ1bGVDb250ZW50PzogQ29udGVudFJ1bGUKICAvLyDmrrXor4Top4TliJkKICBydWxlUmV2aWV3PzogUmV2aWV3UnVsZQp9CnR5cGUgUnVsZVNlYXJjaCA9IHsKICBjaGVja0tleVdvcmQ/OiBzdHJpbmcKICBbcHJvcDogc3RyaW5nXTogc3RyaW5nCn0KLyogdHlwZSBFeHBsb3JlUnVsZSA9IHsKICAgIFtwcm9wOnN0cmluZ106IHN0cmluZwp9CnR5cGUgQm9va0luZm9SdWxlID0gewogICAgW3Byb3A6c3RyaW5nXTogc3RyaW5nCn0KdHlwZSBUb2NSdWxlID0gewogICAgW3Byb3A6c3RyaW5nXTogc3RyaW5nCn0KdHlwZSBDb250ZW50UnVsZSA9IHsKICAgIFtwcm9wOnN0cmluZ106IHN0cmluZwp9CnR5cGUgUmV2aWV3UnVsZSA9IHsKICAgIFtwcm9wOnN0cmluZ106IHN0cmluZwp9ICovCnR5cGUgUnNzU291cmNlID0gQmFzZVNvdXJjZSAmIHsKICBzb3VyY2VVcmw6IHN0cmluZwogIC8vIOWQjeensAogIHNvdXJjZU5hbWU6IHN0cmluZwogIC8vIOWbvuaghwogIHNvdXJjZUljb246IHN0cmluZwogIC8vIOWIhue7hAogIHNvdXJjZUdyb3VwPzogc3RyaW5nCiAgLy8g5rOo6YeKCiAgc291cmNlQ29tbWVudD86IHN0cmluZwogIC8vIOaYr+WQpuWQr+eUqAogIGVuYWJsZWQ6IGJvb2xlYW4KICAvLyDoh6rlrprkuYnlj5jph4/or7TmmI4KICB2YXJpYWJsZUNvbW1lbnQ/OiBzdHJpbmcKICAvKirnmbvlvZXmo4DmtYtqcyoqLwogIGxvZ2luQ2hlY2tKcz86IHN0cmluZwogIC8qKuWwgemdouino+WvhmpzKiovCiAgY292ZXJEZWNvZGVKcz86IHN0cmluZwogIC8qKuWIhuexu1VybCoqLwogIHNvcnRVcmw/OiBzdHJpbmcKICAvKirmmK/lkKbljZV1cmzmupAqKi8KICBzaW5nbGVVcmw6IGJvb2xlYW4KICAvKuWIl+ihqOinhOWImSovCiAgLyoq5YiX6KGo5qC35byPLDAsMSwyKiovCiAgYXJ0aWNsZVN0eWxlOiBudW1iZXIKICAvKirliJfooajop4TliJkqKi8KICBydWxlQXJ0aWNsZXM/OiBzdHJpbmcKICAvKirkuIvkuIDpobXop4TliJkqKi8KICBydWxlTmV4dFBhZ2U/OiBzdHJpbmcKICAvKirmoIfpopjop4TliJkqKi8KICBydWxlVGl0bGU/OiBzdHJpbmcKICAvKirlj5HluIPml6XmnJ/op4TliJkqKi8KICBydWxlUHViRGF0ZT86IHN0cmluZwogIC8qd2ViVmlld+inhOWImSovCiAgLyoq5o+P6L+w6KeE5YiZKiovCiAgcnVsZURlc2NyaXB0aW9uPzogc3RyaW5nCiAgLyoq5Zu+54mH6KeE5YiZKiovCiAgcnVsZUltYWdlPzogc3RyaW5nCiAgLyoq6ZO+5o6l6KeE5YiZKiovCiAgcnVsZUxpbms/OiBzdHJpbmcKICAvKirmraPmlofop4TliJkqKi8KICBydWxlQ29udGVudD86IHN0cmluZwogIC8qKuato+aWh3VybOeZveWQjeWNlSoqLwogIGNvbnRlbnRXaGl0ZWxpc3Q/OiBzdHJpbmcKICAvKirmraPmlod1cmzpu5HlkI3ljZUqKi8KICBjb250ZW50QmxhY2tsaXN0Pzogc3RyaW5nCiAgLyoqCiAgICog6Lez6L2sdXJs5oum5oiqLAogICAqIGpzLCDov5Tlm550cnVl5oum5oiqLGpz5Y+Y6YePdXJsLOWPr+S7pemAmui/h2pz5omT5byAdXJsLOavlOWmguiwg+eUqOmYheivu+aQnOe0oizmt7vliqDkuabmnrbnrYks566A5YyW6KeE5YiZ5YaZ5rOVLOS4jeeUqHdlYlZpZXcganPms6jlhaUKICAgKiAqKi8KICBzaG91bGRPdmVycmlkZVVybExvYWRpbmc/OiBzdHJpbmcKICAvKip3ZWJWaWV35qC35byPKiovCiAgc3R5bGU/OiBzdHJpbmcKICBlbmFibGVKczogYm9vbGVhbgogIGxvYWRXaXRoQmFzZVVybDogYm9vbGVhbgogIC8qKuazqOWFpWpzKiovCiAgaW5qZWN0SnM/OiBzdHJpbmcKICAvKuWFtuWug+inhOWImSovCiAgLyoq5pyA5ZCO5pu05paw5pe26Ze077yM55So5LqO5o6S5bqPKiovCiAgbGFzdFVwZGF0ZVRpbWU6IG51bWJlcgogIGN1c3RvbU9yZGVyOiBudW1iZXIKfQp0eXBlIFNvdXJjZSA9IEJvb2tTb3VyZSB8IFJzc1NvdXJjZQoKZXhwb3J0IHsgU291cmNlLCBCb29rU291cmUsIFJzc1NvdXJjZSB9Cg==
+/** https://github.com/gedoor/legado/tree/master/app/src/main/java/io/legado/app/data/entities */
+type BaseSource = {
+  /**
+   * 并发率
+   */
+  concurrentRate?: string
+  /**
+   * 登录地址
+   */
+  loginUrl?: string
+
+  /**
+   * 登录UI
+   */
+  loginUi?: string
+
+  /**
+   * 请求头
+   */
+  header?: string
+
+  /**
+   * 启用cookieJar
+   */
+  enabledCookieJar?: boolean
+
+  /**
+   * js库
+   */
+  jsLib?: string
+}
+type BookSoure = BaseSource & {
+  // 地址，包括 http/https
+  bookSourceUrl: string
+  // 名称
+  bookSourceName: string
+  // 分组
+  bookSourceGroup?: string
+  // 类型，0 文本，1 音频, 2 图片, 3 文件（指的是类似知轩藏书只提供下载的网站）
+  bookSourceType: number
+  // 详情页url正则
+  bookUrlPattern?: string
+  // 手动排序编号
+  customOrder: number
+  // 是否启用
+  enabled: boolean
+  // 启用发现
+  enabledExplore: boolean
+  // 登录检测js
+  loginCheckJs?: string
+  // 封面解密js
+  coverDecodeJs?: string
+  // 注释
+  bookSourceComment?: string
+  // 自定义变量说明
+  variableComment?: string
+  // 最后更新时间，用于排序
+  lastUpdateTime: number
+  // 响应时间，用于排序
+  respondTime: number
+  // 智能排序的权重
+  weight: number
+  // 发现url
+  exploreUrl?: string
+  // 发现筛选规则
+  exploreScreen?: string
+  // 发现规则
+  ruleExplore?: ExploreRule
+  // 搜索url
+  searchUrl?: string
+  // 搜索规则
+  ruleSearch?: SearchRule
+  // 书籍信息页规则
+  ruleBookInfo?: BookInfoRule
+  // 目录页规则
+  ruleToc?: TocRule
+  // 正文页规则
+  ruleContent?: ContentRule
+  // 段评规则
+  ruleReview?: ReviewRule
+}
+type RuleSearch = {
+  checkKeyWord?: string
+  [prop: string]: string
+}
+/* type ExploreRule = {
+    [prop:string]: string
+}
+type BookInfoRule = {
+    [prop:string]: string
+}
+type TocRule = {
+    [prop:string]: string
+}
+type ContentRule = {
+    [prop:string]: string
+}
+type ReviewRule = {
+    [prop:string]: string
+} */
+type RssSource = BaseSource & {
+  sourceUrl: string
+  // 名称
+  sourceName: string
+  // 图标
+  sourceIcon: string
+  // 分组
+  sourceGroup?: string
+  // 注释
+  sourceComment?: string
+  // 是否启用
+  enabled: boolean
+  // 自定义变量说明
+  variableComment?: string
+  /**登录检测js**/
+  loginCheckJs?: string
+  /**封面解密js**/
+  coverDecodeJs?: string
+  /**分类Url**/
+  sortUrl?: string
+  /**是否单url源**/
+  singleUrl: boolean
+  /*列表规则*/
+  /**列表样式,0,1,2**/
+  articleStyle: number
+  /**列表规则**/
+  ruleArticles?: string
+  /**下一页规则**/
+  ruleNextPage?: string
+  /**标题规则**/
+  ruleTitle?: string
+  /**发布日期规则**/
+  rulePubDate?: string
+  /*webView规则*/
+  /**描述规则**/
+  ruleDescription?: string
+  /**图片规则**/
+  ruleImage?: string
+  /**链接规则**/
+  ruleLink?: string
+  /**正文规则**/
+  ruleContent?: string
+  /**正文url白名单**/
+  contentWhitelist?: string
+  /**正文url黑名单**/
+  contentBlacklist?: string
+  /**
+   * 跳转url拦截,
+   * js, 返回true拦截,js变量url,可以通过js打开url,比如调用阅读搜索,添加书架等,简化规则写法,不用webView js注入
+   * **/
+  shouldOverrideUrlLoading?: string
+  /**webView样式**/
+  style?: string
+  enableJs: boolean
+  loadWithBaseUrl: boolean
+  /**注入js**/
+  injectJs?: string
+  /*其它规则*/
+  /**最后更新时间，用于排序**/
+  lastUpdateTime: number
+  customOrder: number
+}
+type Source = BookSoure | RssSource
+
+export { Source, BookSoure, RssSource }

@@ -1,1 +1,288 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCmltcG9ydCBjb20uZ29vZ2xlLmdzb24uR3NvbgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25FbGVtZW50CmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvbk9iamVjdAppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25QYXJzZXIKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5zdHJlYW0uSnNvbldyaXRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRlci5SZWFkZXJBc3NldEpzb25Db2RlYwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRlci5SZWFkZXJBc3NldFBheWxvYWQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5yZWFkZXIuUmVhZGVyQXNzZXRSZWZlcmVuY2VzCmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheUlucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheU91dHB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5PdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uT3V0cHV0U3RyZWFtV3JpdGVyCmltcG9ydCBqYXZhLm5pby5CeXRlQnVmZmVyCmltcG9ydCBqYXZhLnNlY3VyaXR5Lk1lc3NhZ2VEaWdlc3QKaW1wb3J0IGphdmEudXRpbC5CYXNlNjQKaW1wb3J0IGphdmEudXRpbC56aXAuR1pJUElucHV0U3RyZWFtCmltcG9ydCBqYXZhLnV0aWwuemlwLkdaSVBPdXRwdXRTdHJlYW0KCi8qKiBSRUQwMSBjb250YWlucyBnemlwIEpTT047IFJFRDEwIGRlc2NyaWJlcyBpdHMgcGF5bG9hZCBlbmNvZGluZyBpbiBhIEpTT04gaGVhZGVyLiAqLwpvYmplY3QgSGlnaGxpZ2h0UGFja2FnZVBhcnNlciB7CiAgICBjb25zdCB2YWwgTUFYX1BBQ0tBR0VfQllURVMgPSAyNCAqIDEwMjQgKiAxMDI0CiAgICBjb25zdCB2YWwgTUFYX0pTT05fQllURVMgPSA0OCAqIDEwMjQgKiAxMDI0CiAgICBjb25zdCB2YWwgTUFYX0lNQUdFX0JZVEVTID0gOCAqIDEwMjQgKiAxMDI0CiAgICBjb25zdCB2YWwgTUFYX1JVTEVTID0gMjA0OAoKICAgIGNsYXNzIEVuY3J5cHRlZFBhY2thZ2VFeGNlcHRpb24gOiBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oCiAgICAgICAgIuatpCAucmVkIOaWh+S7tuagh+aYjuS9v+eUqCBSZWVkZW4g55qEIEFFUy0yNTYtR0NNIOWKoOWvhuWwgeijhe+8jOW9k+WJjeWwmuS4jeaUr+aMgeivu+WPluOAgiIgKwogICAgICAgICAgICAi6L+Z5LiN5Luj6KGo5L2g5oiW6KeE5YiZ5L2c6ICF6K6+572u5LqG5a+G56CB44CCIgogICAgKQoKICAgIGZ1biByZWFkTGltaXRlZChpbnB1dDogSW5wdXRTdHJlYW0sIGxpbWl0OiBJbnQpOiBCeXRlQXJyYXkgewogICAgICAgIHZhbCBvdXRwdXQgPSBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKQogICAgICAgIHZhbCBidWZmZXIgPSBCeXRlQXJyYXkoODE5MikKICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICB2YWwgY291bnQgPSBpbnB1dC5yZWFkKGJ1ZmZlcikKICAgICAgICAgICAgaWYgKGNvdW50IDwgMCkgYnJlYWsKICAgICAgICAgICAgcmVxdWlyZShvdXRwdXQuc2l6ZSgpLnRvTG9uZygpICsgY291bnQgPD0gbGltaXQpIHsgIumrmOS6ruinhOWImeaWh+S7tui/h+WkpyIgfQogICAgICAgICAgICBvdXRwdXQud3JpdGUoYnVmZmVyLCAwLCBjb3VudCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG91dHB1dC50b0J5dGVBcnJheSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNSZWQoYnl0ZXM6IEJ5dGVBcnJheSk6IEJvb2xlYW4gPQogICAgICAgIGJ5dGVzLnNpemUgPj0gNCAmJiBieXRlc1swXSA9PSA4Mi50b0J5dGUoKSAmJiBieXRlc1sxXSA9PSA2OS50b0J5dGUoKSAmJiBieXRlc1syXSA9PSA2OC50b0J5dGUoKQoKICAgIHByaXZhdGUgZnVuIGNvbnRhaW5lckhlYWRlcihieXRlczogQnl0ZUFycmF5KTogUGFpcjxKc29uT2JqZWN0LCBJbnQ+IHsKICAgICAgICByZXF1aXJlKGJ5dGVzLnNpemUgaW4gOC4uTUFYX1BBQ0tBR0VfQllURVMpIHsgIlJFRCDmlofku7blpLTkuI3lrozmlbTmiJbmlofku7bov4flpKciIH0KICAgICAgICB2YWwgc2l6ZSA9IEJ5dGVCdWZmZXIud3JhcChieXRlcywgNCwgNCkuaW50CiAgICAgICAgcmVxdWlyZShzaXplIGluIDEuLjY1NTM2ICYmIHNpemUgPD0gYnl0ZXMuc2l6ZSAtIDgpIHsgIlJFRCDmlofku7blpLTkuI3lrozmlbTmiJbplb/luqbml6DmlYgiIH0KICAgICAgICB2YWwgbWV0YWRhdGEgPSBKc29uUGFyc2VyLnBhcnNlU3RyaW5nKFN0cmluZyhieXRlcywgOCwgc2l6ZSwgQ2hhcnNldHMuVVRGXzgpKQogICAgICAgIHJlcXVpcmUobWV0YWRhdGEuaXNKc29uT2JqZWN0KSB7ICJSRUQg5paH5Lu25aS05qC85byP6ZSZ6K+vIiB9CiAgICAgICAgcmV0dXJuIG1ldGFkYXRhLmFzSnNvbk9iamVjdCB0byAoOCArIHNpemUpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4ganNvbihieXRlczogQnl0ZUFycmF5KTogSnNvbkVsZW1lbnQgewogICAgICAgIHJlcXVpcmUoYnl0ZXMuc2l6ZSA8PSBNQVhfUEFDS0FHRV9CWVRFUykgeyAi6auY5Lqu6KeE5YiZ5paH5Lu26L+H5aSnIiB9CiAgICAgICAgdmFsIGRlY29kZWQgPSBpZiAoaXNSZWQoYnl0ZXMpKSB7CiAgICAgICAgICAgIHdoZW4gKGJ5dGVzWzNdLnRvSW50KCkgYW5kIDI1NSkgewogICAgICAgICAgICAgICAgMSAtPiBHWklQSW5wdXRTdHJlYW0oQnl0ZUFycmF5SW5wdXRTdHJlYW0oYnl0ZXMsIDQsIGJ5dGVzLnNpemUgLSA0KSkudXNlIHsKICAgICAgICAgICAgICAgICAgICByZWFkTGltaXRlZChpdCwgTUFYX0pTT05fQllURVMpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAxNiAtPiB7CiAgICAgICAgICAgICAgICAgICAgdmFsIChtZXRhZGF0YSwgcGF5bG9hZE9mZnNldCkgPSBjb250YWluZXJIZWFkZXIoYnl0ZXMpCiAgICAgICAgICAgICAgICAgICAgcmVxdWlyZShtZXRhZGF0YS5zdHJpbmcoInJlc291cmNlVHlwZSIpID09ICJoaWdobGlnaHRSdWxlIikgewogICAgICAgICAgICAgICAgICAgICAgICAi5LiN5piv6auY5Lqu6KeE5YiZ5paH5Lu277yI5pu/5o2i6KeE5YiZ44CB5Li76aKY5ZKM5Lmm57GN6K+35LuO5a+55bqU5YWl5Y+j5a+85YWl77yJIgogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAobWV0YWRhdGEuc3RyaW5nKCJhbGdvcml0aG0iKS5lcXVhbHMoImFlcy0yNTYtZ2NtLW1hbmlmZXN0IiwgdHJ1ZSkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcmVxdWlyZShtZXRhZGF0YS5pbnRlZ2VyKCJtYW5pZmVzdExlbmd0aCIsIC0xKSBpbiAxNi4uKGJ5dGVzLnNpemUgLSBwYXlsb2FkT2Zmc2V0KSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgIlJFRCDmlofku7blhoXlrrnkuI3lrozmlbTmiJbplb/luqbml6DmlYgiCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG5vbmNlID0gcnVuQ2F0Y2hpbmcgeyBCYXNlNjQuZ2V0RGVjb2RlcigpLmRlY29kZShtZXRhZGF0YS5zdHJpbmcoIm1hbmlmZXN0Tm9uY2UiKSkgfS5nZXRPck51bGwoKQogICAgICAgICAgICAgICAgICAgICAgICByZXF1aXJlKG5vbmNlPy5zaXplID09IDEyKSB7ICJSRUQg5paH5Lu255qE5Yqg5a+G5Y+C5pWw5LiN5a6M5pW05oiW5peg5pWIIiB9CiAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IEVuY3J5cHRlZFBhY2thZ2VFeGNlcHRpb24oKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBlcnJvcigi5b2T5YmN5bCa5LiN5pSv5oyB5q2kIC5yZWQg5paH5Lu255qE5bCB6KOF5pa55byPIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGVsc2UgLT4gZXJyb3IoIuS4jeaUr+aMgeeahCBSRUQg5paH5Lu254mI5pysIikKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSBieXRlcwogICAgICAgIHJldHVybiBKc29uUGFyc2VyLnBhcnNlU3RyaW5nKGRlY29kZWQudG9TdHJpbmcoQ2hhcnNldHMuVVRGXzgpLnJlbW92ZVByZWZpeCgiXHVGRUZGIikpCiAgICB9CgogICAgLyoqIFVzZWQgYmVmb3JlIGRpc3BhdGNoaW5nIGEgLnJlZCB0byB0aGUgZXhpc3RpbmcgdGhlbWUgaW1wb3J0ZXIuICovCiAgICBmdW4gcmVzb3VyY2VUeXBlKGJ5dGVzOiBCeXRlQXJyYXkpOiBTdHJpbmc/ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIGlmIChpc1JlZChieXRlcykgJiYgYnl0ZXNbM10gPT0gMTYudG9CeXRlKCkpIHsKICAgICAgICAgICAgY29udGFpbmVySGVhZGVyKGJ5dGVzKS5maXJzdC5zdHJpbmcoInJlc291cmNlVHlwZSIpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIHJvb3QgPSBqc29uKGJ5dGVzKQogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIHJvb3QuaXNKc29uT2JqZWN0IC0+IHJvb3QuYXNKc29uT2JqZWN0LnN0cmluZygidHlwZSIpLmlmQmxhbmsgewogICAgICAgICAgICAgICAgICAgIGlmIChpc1J1bGUocm9vdCkpICJoaWdobGlnaHRSdWxlIiBlbHNlICIiCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByb290LmlzSnNvbkFycmF5ICYmIHJvb3QuYXNKc29uQXJyYXkuc2l6ZSgpID4gMCAmJgogICAgICAgICAgICAgICAgICAgIHJvb3QuYXNKc29uQXJyYXkuYWxsKDo6aXNSdWxlKSAtPiAiaGlnaGxpZ2h0UnVsZSIKICAgICAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfS5nZXRPck51bGwoKQoKICAgIGZ1biBwYXJzZShieXRlczogQnl0ZUFycmF5LCBib29rVXJsOiBTdHJpbmc/ID0gbnVsbCk6IEhpZ2hsaWdodFBhY2thZ2UgewogICAgICAgIHZhbCByb290ID0ganNvbihieXRlcykKICAgICAgICB2YWwgcmVzb3VyY2VzID0gUmVhZGVyQXNzZXRKc29uQ29kZWMucmVhZChpZiAocm9vdC5pc0pzb25PYmplY3QpIHJvb3QuYXNKc29uT2JqZWN0LmdldCgicmVhZGVyQXNzZXRzIikgZWxzZSBudWxsKQogICAgICAgIHZhbCBlbnRyaWVzID0gd2hlbiB7CiAgICAgICAgICAgIHJvb3QuaXNKc29uQXJyYXkgLT4gcm9vdC5hc0pzb25BcnJheS50b0xpc3QoKQogICAgICAgICAgICByb290LmlzSnNvbk9iamVjdCAmJiByb290LmFzSnNvbk9iamVjdC5zdHJpbmcoInR5cGUiKSA9PSAiaGlnaGxpZ2h0UnVsZSIgLT4gewogICAgICAgICAgICAgICAgdmFsIGRhdGEgPSByb290LmFzSnNvbk9iamVjdC5nZXQoImRhdGEiKQogICAgICAgICAgICAgICAgcmVxdWlyZShkYXRhICE9IG51bGwgJiYgZGF0YS5pc0pzb25BcnJheSkgeyAi6auY5Lqu6KeE5YiZ57y65bCRIGRhdGEg5YiX6KGoIiB9CiAgICAgICAgICAgICAgICBkYXRhLmFzSnNvbkFycmF5LnRvTGlzdCgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaXNSdWxlKHJvb3QpIC0+IGxpc3RPZihyb290KQogICAgICAgICAgICBlbHNlIC0+IGVycm9yKCLkuI3mmK/pq5jkuq7op4TliJnljIXvvIjmm7/mjaLop4TliJnjgIHkuLvpopjlkozkuabnsY3or7fku47lr7nlupTlhaXlj6Plr7zlhaXvvIkiKQogICAgICAgIH0KICAgICAgICByZXF1aXJlKGVudHJpZXMuc2l6ZSBpbiAxLi5NQVhfUlVMRVMpIHsgIumrmOS6ruinhOWImeS4uuepuuaIluaVsOmHj+i2hei/h+S4iumZkCIgfQogICAgICAgIHZhbCBhc3NldHMgPSBsaW5rZWRNYXBPZjxTdHJpbmcsIEJ5dGVBcnJheT4oKQogICAgICAgIHZhbCB3YXJuaW5ncyA9IGFycmF5TGlzdE9mPFN0cmluZz4oKQogICAgICAgIHZhbCBydWxlcyA9IGVudHJpZXMubWFwSW5kZXhlZE5vdE51bGwgeyBpbmRleCwgZWxlbWVudCAtPgogICAgICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICByZXF1aXJlKGlzUnVsZShlbGVtZW50KSkgeyAi57y65bCRIGtleXdvcmQg5oiWIHN0eWxlVHlwZSIgfQogICAgICAgICAgICAgICAgdmFsIG9iaiA9IGVsZW1lbnQuYXNKc29uT2JqZWN0CiAgICAgICAgICAgICAgICB2YWwga2V5d29yZCA9IG9iai5zdHJpbmcoImtleXdvcmQiKQogICAgICAgICAgICAgICAgdmFsIGNzcyA9IG9iai5zdHJpbmcoInN0eWxlQ3NzVGV4dCIpCiAgICAgICAgICAgICAgICByZXF1aXJlKGtleXdvcmQubGVuZ3RoIDw9IDE2Mzg0ICYmIGNzcy5sZW5ndGggPD0gMzI3NjgpIHsgIuihqOi+vuW8j+aIluagt+W8j+i/h+mVvyIgfQogICAgICAgICAgICAgICAgdmFyIHdhcm5pbmcgPSAiIgogICAgICAgICAgICAgICAgdmFsIGVuY29kZWRJbWFnZSA9IG9iai5zdHJpbmcoImJhY2tncm91bmRJbWFnZURhdGEiKQogICAgICAgICAgICAgICAgdmFsIGltYWdlID0gaWYgKGVuY29kZWRJbWFnZS5pc05vdEJsYW5rKCkpIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICByZXF1aXJlKGVuY29kZWRJbWFnZS5sZW5ndGggPD0gTUFYX0lNQUdFX0JZVEVTICogMikgeyAi6IOM5pmv5Zu+54mH6L+H5aSnIiB9CiAgICAgICAgICAgICAgICAgICAgdmFsIGNvbXByZXNzZWQgPSBCYXNlNjQuZ2V0TWltZURlY29kZXIoKS5kZWNvZGUoZW5jb2RlZEltYWdlKQogICAgICAgICAgICAgICAgICAgIHZhbCBkZWNvZGVkID0gaWYgKGNvbXByZXNzZWQuc2l6ZSA+IDIgJiYgY29tcHJlc3NlZFswXSA9PSAzMS50b0J5dGUoKSAmJgogICAgICAgICAgICAgICAgICAgICAgICBjb21wcmVzc2VkWzFdID09IDEzOS50b0J5dGUoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBHWklQSW5wdXRTdHJlYW0oQnl0ZUFycmF5SW5wdXRTdHJlYW0oY29tcHJlc3NlZCkpLnVzZSB7IHJlYWRMaW1pdGVkKGl0LCBNQVhfSU1BR0VfQllURVMpIH0KICAgICAgICAgICAgICAgICAgICB9IGVsc2UgY29tcHJlc3NlZAogICAgICAgICAgICAgICAgICAgIHJlcXVpcmUoZGVjb2RlZC5zaXplIDw9IE1BWF9JTUFHRV9CWVRFUyAmJiBpbWFnZU1pbWUoZGVjb2RlZCkgIT0gbnVsbCkgeyAi5LiN5pSv5oyB55qE6IOM5pmv5Zu+54mHIiB9CiAgICAgICAgICAgICAgICAgICAgZGVjb2RlZAogICAgICAgICAgICAgICAgfS5nZXRPckVsc2UgewogICAgICAgICAgICAgICAgICAgIHdhcm5pbmcgPSAi6IOM5pmv5Zu+54mH5pyq5a+85YWl77yaIiArIChpdC5tZXNzYWdlID86ICLmoLzlvI/plJnor68iKQogICAgICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgICAgIH0gZWxzZSBudWxsCiAgICAgICAgICAgICAgICB2YWwgYXNzZXQgPSBpbWFnZT8ubGV0KDo6c2hhMjU2KQogICAgICAgICAgICAgICAgaWYgKGltYWdlICE9IG51bGwgJiYgYXNzZXQgIT0gbnVsbCAmJiAhYXNzZXRzLmNvbnRhaW5zS2V5KGFzc2V0KSkgewogICAgICAgICAgICAgICAgICAgIHJlcXVpcmUoYXNzZXRzLnZhbHVlcy5zdW1PZiB7IGl0LnNpemUudG9Mb25nKCkgfSArIGltYWdlLnNpemUgPD0gMzJMICogMTAyNCAqIDEwMjQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgIuiDjOaZr+WbvueJh+aAu+mHj+i/h+WkpyIKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgYXNzZXRzW2Fzc2V0XSA9IGltYWdlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgZGltZW5zaW9ucyA9IGltYWdlPy5sZXQoOjppbWFnZURpbWVuc2lvbnMpID86ICgwIHRvIDApCiAgICAgICAgICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFJ1bGUoCiAgICAgICAgICAgICAgICAgICAgbmFtZSA9IG9iai5zdHJpbmcoIm5hbWUiKS50YWtlKDUxMiksCiAgICAgICAgICAgICAgICAgICAga2V5d29yZCA9IGtleXdvcmQsCiAgICAgICAgICAgICAgICAgICAgaXNSZWdleCA9IG9iai5ib29sKCJpc1JlZ2V4IiksCiAgICAgICAgICAgICAgICAgICAgaXNNdWx0aWxpbmUgPSBvYmouYm9vbCgiaXNNdWx0aWxpbmUiKSwKICAgICAgICAgICAgICAgICAgICBlbmFibGVkID0gb2JqLmJvb2woImVuYWJsZWQiLCB0cnVlKSwKICAgICAgICAgICAgICAgICAgICBzb3J0T3JkZXIgPSBvYmouaW50ZWdlcigic29ydE9yZGVyIiwgaW5kZXgpLAogICAgICAgICAgICAgICAgICAgIGdsb2JhbCA9IG9iai5ib29sKCJnbG9iYWwiLCB0cnVlKSwKICAgICAgICAgICAgICAgICAgICBib29rVXJsID0gaWYgKG9iai5ib29sKCJnbG9iYWwiLCB0cnVlKSkgbnVsbCBlbHNlIGJvb2tVcmwsCiAgICAgICAgICAgICAgICAgICAgc291cmNlQm9va0lkID0gb2JqLnN0cmluZygiYm9va0lkIikuaWZCbGFuayB7IG51bGwgfSwKICAgICAgICAgICAgICAgICAgICB0aXRsZU9ubHkgPSBvYmouYm9vbCgidGl0bGVPbmx5IikgfHwgb2JqLnN0cmluZygidGFyZ2V0IikgPT0gInRpdGxlIiwKICAgICAgICAgICAgICAgICAgICBhcHBseVRvU3R5bGVkQm9va3MgPSBvYmouYm9vbCgiYXBwbHlUb1N0eWxlZEJvb2tzIiwgdHJ1ZSksCiAgICAgICAgICAgICAgICAgICAgZ3JvdXBOYW1lID0gb2JqLnN0cmluZygiZ3JvdXBOYW1lIikudGFrZSg1MTIpLAogICAgICAgICAgICAgICAgICAgIHN0eWxlVHlwZSA9IG9iai5zdHJpbmcoInN0eWxlVHlwZSIsICJ0ZXh0Q29sb3IiKSwKICAgICAgICAgICAgICAgICAgICBzdHlsZUNvbG9yVHlwZSA9IG9iai5zdHJpbmcoInN0eWxlQ29sb3JUeXBlIiwgImFjY2VudCIpLAogICAgICAgICAgICAgICAgICAgIHN0eWxlTW9kZSA9IG9iai5zdHJpbmcoInN0eWxlTW9kZSIpLAogICAgICAgICAgICAgICAgICAgIHN0eWxlQ3NzVGV4dCA9IGNzcywKICAgICAgICAgICAgICAgICAgICBhc3NldCA9IGFzc2V0LAogICAgICAgICAgICAgICAgICAgIGltYWdlV2lkdGggPSBkaW1lbnNpb25zLmZpcnN0LAogICAgICAgICAgICAgICAgICAgIGltYWdlSGVpZ2h0ID0gZGltZW5zaW9ucy5zZWNvbmQKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIHZhbCBpc3N1ZXMgPSBsaXN0T2ZOb3ROdWxsKAogICAgICAgICAgICAgICAgICAgIHdhcm5pbmcudGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0sCiAgICAgICAgICAgICAgICAgICAgSGlnaGxpZ2h0TWF0Y2hlci52YWxpZGF0aW9uRXJyb3IocnVsZSk/LmxldCB7ICLooajovr7lvI/kuI3lj6/nlKjvvJoiICsgaXQgfSwKICAgICAgICAgICAgICAgICAgICBpZiAoY3NzLmNvbnRhaW5zKCJyZWVkZW4tZm9udDoiLCB0cnVlKSkgIuacqumZhOW4piBSZWVkZW4g5a2X5L2T77yM5L2/55So5b2T5YmN6ZiF6K+75a2X5L2TIiBlbHNlIG51bGwsCiAgICAgICAgICAgICAgICAgICAgaWYgKCFydWxlLmdsb2JhbCAmJiBib29rVXJsID09IG51bGwpICLku4XpmZDljZXkuabvvIzpnIDlnKjnrqHnkIbpobXnu5HlrprkuabnsY0iIGVsc2UgbnVsbAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgcnVsZS5jb3B5KGltcG9ydFdhcm5pbmcgPSBpc3N1ZXMuam9pblRvU3RyaW5nKCLvvJsiKSkuYWxzbyB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGlzc3Vlcy5pc05vdEVtcHR5KCkpIHdhcm5pbmdzLmFkZChpdC5kaXNwbGF5TmFtZSgpICsgIu+8miIgKyBpdC5pbXBvcnRXYXJuaW5nKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9LmdldE9yRWxzZSB7CiAgICAgICAgICAgICAgICB3YXJuaW5ncy5hZGQoIuesrCAiICsgKGluZGV4ICsgMSkgKyAiIOadoeacquWvvOWFpe+8miIgKyAoaXQubWVzc2FnZSA/OiAi5qC85byP6ZSZ6K+vIikpCiAgICAgICAgICAgICAgICBudWxsCiAgICAgICAgICAgIH0KICAgICAgICB9LnNvcnRlZEJ5IHsgaXQuc29ydE9yZGVyIH0KICAgICAgICByZXF1aXJlKHJ1bGVzLmlzTm90RW1wdHkoKSkgeyB3YXJuaW5ncy5qb2luVG9TdHJpbmcoIlxuIikuaWZCbGFuayB7ICLmsqHmnInlj6/lr7zlhaXnmoTpq5jkuq7op4TliJkiIH0gfQogICAgICAgIHJldHVybiBIaWdobGlnaHRQYWNrYWdlKHJ1bGVzLCBhc3NldHMsIHdhcm5pbmdzLCByZXNvdXJjZXMpCiAgICB9CgogICAgZnVuIGV4cG9ydChydWxlczogTGlzdDxIaWdobGlnaHRSdWxlPiwgcmVzb3VyY2VzOiAoU3RyaW5nKSAtPiBSZWFkZXJBc3NldFBheWxvYWQ/ID0geyBudWxsIH0sCiAgICAgICAgICAgICAgIGFzc2V0OiAoU3RyaW5nKSAtPiBCeXRlQXJyYXk/KTogQnl0ZUFycmF5IHsKICAgICAgICByZXF1aXJlKHJ1bGVzLmlzTm90RW1wdHkoKSkgeyAi5rKh5pyJ5Y+v5a+85Ye655qE6auY5Lqu6KeE5YiZIiB9CiAgICAgICAgcmVxdWlyZShydWxlcy5zaXplIDw9IE1BWF9SVUxFUykgeyAi5LiA5qyh5pyA5aSa5a+85Ye6ICRNQVhfUlVMRVMg5p2h6auY5Lqu6KeE5YiZ77yM6K+35pCc57Si5ZCO5YiG5om55a+85Ye6IiB9CiAgICAgICAgdmFsIGdzb24gPSBHc29uKCkKICAgICAgICB2YWwgb3V0cHV0ID0gQnl0ZUFycmF5T3V0cHV0U3RyZWFtKCkKICAgICAgICB2YWwgcGFja2FnZU91dHB1dCA9IEV4cG9ydExpbWl0T3V0cHV0U3RyZWFtKG91dHB1dCwgTUFYX1BBQ0tBR0VfQllURVMpCiAgICAgICAgcGFja2FnZU91dHB1dC53cml0ZShieXRlQXJyYXlPZig4MiwgNjksIDY4LCAxKSkKICAgICAgICB2YWwganNvbk91dHB1dCA9IEV4cG9ydExpbWl0T3V0cHV0U3RyZWFtKEdaSVBPdXRwdXRTdHJlYW0ocGFja2FnZU91dHB1dCksIE1BWF9KU09OX0JZVEVTKQogICAgICAgIHZhbCBzZWVuQXNzZXRzID0gaGFzaFNldE9mPFN0cmluZz4oKQogICAgICAgIHZhciBhc3NldEJ5dGVzID0gMEwKICAgICAgICAvLyBFbWl0IG9uZSBydWxlIGF0IGEgdGltZS4gQSBzaGFyZWQgaW1hZ2UgaXMgcmVwZWF0ZWQgYnkgdGhlIFJFRCBmb3JtYXQsCiAgICAgICAgLy8gc28gZXZlbiBhIHNtYWxsIGNvbXByZXNzZWQgcGFja2FnZSBjYW4gZXhjZWVkIHRoZSBpbXBvcnQgSlNPTiBidWRnZXQuCiAgICAgICAgSnNvbldyaXRlcihPdXRwdXRTdHJlYW1Xcml0ZXIoanNvbk91dHB1dCwgQ2hhcnNldHMuVVRGXzgpKS51c2UgeyB3cml0ZXIgLT4KICAgICAgICAgICAgd3JpdGVyLmJlZ2luT2JqZWN0KCkubmFtZSgidmVyc2lvbiIpLnZhbHVlKDEpLm5hbWUoInR5cGUiKS52YWx1ZSgiaGlnaGxpZ2h0UnVsZSIpCiAgICAgICAgICAgICAgICAubmFtZSgiZGF0YSIpLmJlZ2luQXJyYXkoKQogICAgICAgICAgICBydWxlcy5mb3JFYWNoIHsgcnVsZSAtPgogICAgICAgICAgICAgICAgcmVxdWlyZShydWxlLmtleXdvcmQubGVuZ3RoIDw9IDE2Mzg0ICYmIHJ1bGUuc3R5bGVDc3NUZXh0Lmxlbmd0aCA8PSAzMjc2OCkgewogICAgICAgICAgICAgICAgICAgICIke3J1bGUuZGlzcGxheU5hbWUoKX3vvJrooajovr7lvI/miJbmoLflvI/ov4fplb/vvIzor7fkv67mlLnlkI7lho3lr7zlh7oiCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgb2JqID0gZ3Nvbi50b0pzb25UcmVlKHJ1bGUpLmFzSnNvbk9iamVjdAogICAgICAgICAgICAgICAgbGlzdE9mKCJpZCIsICJib29rVXJsIiwgInNvdXJjZUJvb2tJZCIsICJhc3NldCIsICJpbWFnZVdpZHRoIiwgImltYWdlSGVpZ2h0IiwgImltcG9ydFdhcm5pbmciKQogICAgICAgICAgICAgICAgICAgIC5mb3JFYWNoKG9iajo6cmVtb3ZlKQogICAgICAgICAgICAgICAgcnVsZS5zb3VyY2VCb29rSWQ/LmxldCB7IG9iai5hZGRQcm9wZXJ0eSgiYm9va0lkIiwgaXQpIH0KICAgICAgICAgICAgICAgIHJ1bGUuYXNzZXQ/LmxldCB7IGlkIC0+CiAgICAgICAgICAgICAgICAgICAgdmFsIGJ5dGVzID0gcmVxdWlyZU5vdE51bGwoYXNzZXQoaWQpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICIke3J1bGUuZGlzcGxheU5hbWUoKX3vvJrog4zmma/lm77niYfnvLrlpLHvvIzor7fph43mlrDlr7zlhaXljp/op4TliJnlkI7lho3lr7zlh7oiCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHJlcXVpcmUoYnl0ZXMuc2l6ZSA8PSBNQVhfSU1BR0VfQllURVMgJiYgaW1hZ2VNaW1lKGJ5dGVzKSAhPSBudWxsICYmIHNoYTI1NihieXRlcykgPT0gaWQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgIiR7cnVsZS5kaXNwbGF5TmFtZSgpfe+8muiDjOaZr+WbvueJh+aNn+Wdj+aIlui/h+Wkp++8jOivt+mHjeaWsOWvvOWFpeWOn+inhOWImeWQjuWGjeWvvOWHuiIKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaW1hZ2VEaW1lbnNpb25zKGJ5dGVzKQogICAgICAgICAgICAgICAgICAgIGlmIChzZWVuQXNzZXRzLmFkZChpZCkpIGFzc2V0Qnl0ZXMgKz0gYnl0ZXMuc2l6ZQogICAgICAgICAgICAgICAgICAgIHJlcXVpcmUoYXNzZXRCeXRlcyA8PSAzMkwgKiAxMDI0ICogMTAyNCkgeyAi6IOM5pmv5Zu+54mH5oC76YeP6L+H5aSn77yM6K+35pCc57Si5ZCO5YiG5om55a+85Ye6IiB9CiAgICAgICAgICAgICAgICAgICAgdmFsIGNvbXByZXNzZWQgPSBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKQogICAgICAgICAgICAgICAgICAgIEdaSVBPdXRwdXRTdHJlYW0oY29tcHJlc3NlZCkudXNlIHsgaXQud3JpdGUoYnl0ZXMpIH0KICAgICAgICAgICAgICAgICAgICBvYmouYWRkUHJvcGVydHkoImJhY2tncm91bmRJbWFnZURhdGEiLCBCYXNlNjQuZ2V0RW5jb2RlcigpLmVuY29kZVRvU3RyaW5nKGNvbXByZXNzZWQudG9CeXRlQXJyYXkoKSkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBnc29uLnRvSnNvbihvYmosIHdyaXRlcikKICAgICAgICAgICAgfQogICAgICAgICAgICB3cml0ZXIuZW5kQXJyYXkoKQogICAgICAgICAgICB2YWwgcmVmZXJlbmNlZCA9IHJ1bGVzLmZsYXRNYXAgeyBSZWFkZXJBc3NldFJlZmVyZW5jZXMuaWRzKGl0LnN0eWxlQ3NzVGV4dCkgfS50b1NldCgpCiAgICAgICAgICAgIGlmIChyZWZlcmVuY2VkLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgd3JpdGVyLm5hbWUoInJlYWRlckFzc2V0cyIpCiAgICAgICAgICAgICAgICBSZWFkZXJBc3NldEpzb25Db2RlYy53cml0ZSh3cml0ZXIsIHJlZmVyZW5jZWQsIHJlc291cmNlcykKICAgICAgICAgICAgfQogICAgICAgICAgICB3cml0ZXIuZW5kT2JqZWN0KCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG91dHB1dC50b0J5dGVBcnJheSgpCiAgICB9CgogICAgcHJpdmF0ZSBjbGFzcyBFeHBvcnRMaW1pdE91dHB1dFN0cmVhbShwcml2YXRlIHZhbCBvdXRwdXQ6IE91dHB1dFN0cmVhbSwgcHJpdmF0ZSB2YWwgbGltaXQ6IEludCkgOiBPdXRwdXRTdHJlYW0oKSB7CiAgICAgICAgcHJpdmF0ZSB2YXIgY291bnQgPSAwTAogICAgICAgIHByaXZhdGUgZnVuIHJlc2VydmUoc2l6ZTogSW50KSB7CiAgICAgICAgICAgIHJlcXVpcmUoY291bnQgKyBzaXplIDw9IGxpbWl0KSB7ICLlr7zlh7rmlofku7blhoXlrrnov4flpKfvvIzor7fmkJzntKLlkI7liIbmibnlr7zlh7oiIH0KICAgICAgICAgICAgY291bnQgKz0gc2l6ZQogICAgICAgIH0KICAgICAgICBvdmVycmlkZSBmdW4gd3JpdGUodmFsdWU6IEludCkgeyByZXNlcnZlKDEpOyBvdXRwdXQud3JpdGUodmFsdWUpIH0KICAgICAgICBvdmVycmlkZSBmdW4gd3JpdGUoYnl0ZXM6IEJ5dGVBcnJheSwgb2Zmc2V0OiBJbnQsIGxlbmd0aDogSW50KSB7CiAgICAgICAgICAgIHJlc2VydmUobGVuZ3RoKQogICAgICAgICAgICBvdXRwdXQud3JpdGUoYnl0ZXMsIG9mZnNldCwgbGVuZ3RoKQogICAgICAgIH0KICAgICAgICBvdmVycmlkZSBmdW4gZmx1c2goKSA9IG91dHB1dC5mbHVzaCgpCiAgICAgICAgb3ZlcnJpZGUgZnVuIGNsb3NlKCkgPSBvdXRwdXQuY2xvc2UoKQogICAgfQoKICAgIGZ1biBzaGEyNTYoYnl0ZXM6IEJ5dGVBcnJheSk6IFN0cmluZyA9IE1lc3NhZ2VEaWdlc3QuZ2V0SW5zdGFuY2UoIlNIQS0yNTYiKS5kaWdlc3QoYnl0ZXMpCiAgICAgICAgLmpvaW5Ub1N0cmluZygiIikgeyAiJTAyeCIuZm9ybWF0KGl0LnRvSW50KCkgYW5kIDI1NSkgfQoKICAgIGZ1biBpbWFnZU1pbWUoYnl0ZXM6IEJ5dGVBcnJheSk6IFN0cmluZz8gPSB3aGVuIHsKICAgICAgICBieXRlcy5zaXplID49IDI0ICYmIGJ5dGVzLnRha2UoOCkgPT0gbGlzdE9mKDEzNywgODAsIDc4LCA3MSwgMTMsIDEwLCAyNiwgMTApLm1hcChJbnQ6OnRvQnl0ZSkgLT4gImltYWdlL3BuZyIKICAgICAgICBieXRlcy5zaXplID49IDMgJiYgYnl0ZXNbMF0gPT0gMjU1LnRvQnl0ZSgpICYmIGJ5dGVzWzFdID09IDIxNi50b0J5dGUoKSAtPiAiaW1hZ2UvanBlZyIKICAgICAgICBieXRlcy5zaXplID49IDEyICYmIFN0cmluZyhieXRlcywgMCwgNCwgQ2hhcnNldHMuVVNfQVNDSUkpID09ICJSSUZGIiAmJgogICAgICAgICAgICBTdHJpbmcoYnl0ZXMsIDgsIDQsIENoYXJzZXRzLlVTX0FTQ0lJKSA9PSAiV0VCUCIgLT4gImltYWdlL3dlYnAiCiAgICAgICAgYnl0ZXMuc2l6ZSA+PSA2ICYmIFN0cmluZyhieXRlcywgMCwgNiwgQ2hhcnNldHMuVVNfQVNDSUkpIGluIHNldE9mKCJHSUY4N2EiLCAiR0lGODlhIikgLT4gImltYWdlL2dpZiIKICAgICAgICBlbHNlIC0+IG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbWFnZURpbWVuc2lvbnMoYnl0ZXM6IEJ5dGVBcnJheSk6IFBhaXI8SW50LCBJbnQ+IHsKICAgICAgICBpZiAoaW1hZ2VNaW1lKGJ5dGVzKSAhPSAiaW1hZ2UvcG5nIikgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgaW8ubGVnYWRvLmFwcC5oZWxwLnJlYWRlci5SZWFkZXJBc3NldEZvcm1hdC5pbnNwZWN0KGJ5dGVzKS5sZXQgeyBpdC53aWR0aCB0byBpdC5oZWlnaHQgfQogICAgICAgIH0uZ2V0T3JEZWZhdWx0KDAgdG8gMCkKICAgICAgICB2YWwgd2lkdGggPSBCeXRlQnVmZmVyLndyYXAoYnl0ZXMsIDE2LCA0KS5pbnQKICAgICAgICB2YWwgaGVpZ2h0ID0gQnl0ZUJ1ZmZlci53cmFwKGJ5dGVzLCAyMCwgNCkuaW50CiAgICAgICAgcmVxdWlyZSh3aWR0aCBpbiAxLi4xNjM4NCAmJiBoZWlnaHQgaW4gMS4uMTYzODQgJiYgd2lkdGgudG9Mb25nKCkgKiBoZWlnaHQgPD0gMzJfMDAwXzAwMCkgewogICAgICAgICAgICAi6IOM5pmv5Zu+54mH5bC65a+46L+H5aSnIgogICAgICAgIH0KICAgICAgICByZXR1cm4gd2lkdGggdG8gaGVpZ2h0CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNSdWxlKHZhbHVlOiBKc29uRWxlbWVudCk6IEJvb2xlYW4gPQogICAgICAgIHZhbHVlLmlzSnNvbk9iamVjdCAmJiB2YWx1ZS5hc0pzb25PYmplY3QuaGFzKCJrZXl3b3JkIikgJiYKICAgICAgICAgICAgKHZhbHVlLmFzSnNvbk9iamVjdC5oYXMoInN0eWxlVHlwZSIpIHx8IHZhbHVlLmFzSnNvbk9iamVjdC5oYXMoInN0eWxlQ3NzVGV4dCIpKQoKICAgIHByaXZhdGUgZnVuIEpzb25PYmplY3Quc3RyaW5nKGtleTogU3RyaW5nLCBmYWxsYmFjazogU3RyaW5nID0gIiIpOiBTdHJpbmcgPQogICAgICAgIGdldChrZXkpPy50YWtlSWYgeyBpdC5pc0pzb25QcmltaXRpdmUgfT8uYXNTdHJpbmcgPzogZmFsbGJhY2sKICAgIHByaXZhdGUgZnVuIEpzb25PYmplY3QuYm9vbChrZXk6IFN0cmluZywgZmFsbGJhY2s6IEJvb2xlYW4gPSBmYWxzZSk6IEJvb2xlYW4gPQogICAgICAgIGdldChrZXkpPy50YWtlSWYgeyBpdC5pc0pzb25QcmltaXRpdmUgfT8uYXNCb29sZWFuID86IGZhbGxiYWNrCiAgICBwcml2YXRlIGZ1biBKc29uT2JqZWN0LmludGVnZXIoa2V5OiBTdHJpbmcsIGZhbGxiYWNrOiBJbnQpOiBJbnQgPQogICAgICAgIGdldChrZXkpPy50YWtlSWYgeyBpdC5pc0pzb25QcmltaXRpdmUgfT8uYXNJbnQgPzogZmFsbGJhY2sKfQo=
+package io.legado.app.help.book.highlight
+
+import com.google.gson.Gson
+import com.google.gson.JsonElement
+import com.google.gson.JsonObject
+import com.google.gson.JsonParser
+import com.google.gson.stream.JsonWriter
+import io.legado.app.help.reader.ReaderAssetJsonCodec
+import io.legado.app.help.reader.ReaderAssetPayload
+import io.legado.app.help.reader.ReaderAssetReferences
+import java.io.ByteArrayInputStream
+import java.io.ByteArrayOutputStream
+import java.io.InputStream
+import java.io.OutputStream
+import java.io.OutputStreamWriter
+import java.nio.ByteBuffer
+import java.security.MessageDigest
+import java.util.Base64
+import java.util.zip.GZIPInputStream
+import java.util.zip.GZIPOutputStream
+
+/** RED01 contains gzip JSON; RED10 describes its payload encoding in a JSON header. */
+object HighlightPackageParser {
+    const val MAX_PACKAGE_BYTES = 24 * 1024 * 1024
+    const val MAX_JSON_BYTES = 48 * 1024 * 1024
+    const val MAX_IMAGE_BYTES = 8 * 1024 * 1024
+    const val MAX_RULES = 2048
+
+    class EncryptedPackageException : IllegalArgumentException(
+        "此 .red 文件标明使用 Reeden 的 AES-256-GCM 加密封装，当前尚不支持读取。" +
+            "这不代表你或规则作者设置了密码。"
+    )
+
+    fun readLimited(input: InputStream, limit: Int): ByteArray {
+        val output = ByteArrayOutputStream()
+        val buffer = ByteArray(8192)
+        while (true) {
+            val count = input.read(buffer)
+            if (count < 0) break
+            require(output.size().toLong() + count <= limit) { "高亮规则文件过大" }
+            output.write(buffer, 0, count)
+        }
+        return output.toByteArray()
+    }
+
+    private fun isRed(bytes: ByteArray): Boolean =
+        bytes.size >= 4 && bytes[0] == 82.toByte() && bytes[1] == 69.toByte() && bytes[2] == 68.toByte()
+
+    private fun containerHeader(bytes: ByteArray): Pair<JsonObject, Int> {
+        require(bytes.size in 8..MAX_PACKAGE_BYTES) { "RED 文件头不完整或文件过大" }
+        val size = ByteBuffer.wrap(bytes, 4, 4).int
+        require(size in 1..65536 && size <= bytes.size - 8) { "RED 文件头不完整或长度无效" }
+        val metadata = JsonParser.parseString(String(bytes, 8, size, Charsets.UTF_8))
+        require(metadata.isJsonObject) { "RED 文件头格式错误" }
+        return metadata.asJsonObject to (8 + size)
+    }
+
+    private fun json(bytes: ByteArray): JsonElement {
+        require(bytes.size <= MAX_PACKAGE_BYTES) { "高亮规则文件过大" }
+        val decoded = if (isRed(bytes)) {
+            when (bytes[3].toInt() and 255) {
+                1 -> GZIPInputStream(ByteArrayInputStream(bytes, 4, bytes.size - 4)).use {
+                    readLimited(it, MAX_JSON_BYTES)
+                }
+                16 -> {
+                    val (metadata, payloadOffset) = containerHeader(bytes)
+                    require(metadata.string("resourceType") == "highlightRule") {
+                        "不是高亮规则文件（替换规则、主题和书籍请从对应入口导入）"
+                    }
+                    if (metadata.string("algorithm").equals("aes-256-gcm-manifest", true)) {
+                        require(metadata.integer("manifestLength", -1) in 16..(bytes.size - payloadOffset)) {
+                            "RED 文件内容不完整或长度无效"
+                        }
+                        val nonce = runCatching { Base64.getDecoder().decode(metadata.string("manifestNonce")) }.getOrNull()
+                        require(nonce?.size == 12) { "RED 文件的加密参数不完整或无效" }
+                        throw EncryptedPackageException()
+                    }
+                    error("当前尚不支持此 .red 文件的封装方式")
+                }
+                else -> error("不支持的 RED 文件版本")
+            }
+        } else bytes
+        return JsonParser.parseString(decoded.toString(Charsets.UTF_8).removePrefix("\uFEFF"))
+    }
+
+    /** Used before dispatching a .red to the existing theme importer. */
+    fun resourceType(bytes: ByteArray): String? = runCatching {
+        if (isRed(bytes) && bytes[3] == 16.toByte()) {
+            containerHeader(bytes).first.string("resourceType")
+        } else {
+            val root = json(bytes)
+            when {
+                root.isJsonObject -> root.asJsonObject.string("type").ifBlank {
+                    if (isRule(root)) "highlightRule" else ""
+                }
+                root.isJsonArray && root.asJsonArray.size() > 0 &&
+                    root.asJsonArray.all(::isRule) -> "highlightRule"
+                else -> null
+            }
+        }
+    }.getOrNull()
+
+    fun parse(bytes: ByteArray, bookUrl: String? = null): HighlightPackage {
+        val root = json(bytes)
+        val resources = ReaderAssetJsonCodec.read(if (root.isJsonObject) root.asJsonObject.get("readerAssets") else null)
+        val entries = when {
+            root.isJsonArray -> root.asJsonArray.toList()
+            root.isJsonObject && root.asJsonObject.string("type") == "highlightRule" -> {
+                val data = root.asJsonObject.get("data")
+                require(data != null && data.isJsonArray) { "高亮规则缺少 data 列表" }
+                data.asJsonArray.toList()
+            }
+            isRule(root) -> listOf(root)
+            else -> error("不是高亮规则包（替换规则、主题和书籍请从对应入口导入）")
+        }
+        require(entries.size in 1..MAX_RULES) { "高亮规则为空或数量超过上限" }
+        val assets = linkedMapOf<String, ByteArray>()
+        val warnings = arrayListOf<String>()
+        val rules = entries.mapIndexedNotNull { index, element ->
+            runCatching {
+                require(isRule(element)) { "缺少 keyword 或 styleType" }
+                val obj = element.asJsonObject
+                val keyword = obj.string("keyword")
+                val css = obj.string("styleCssText")
+                require(keyword.length <= 16384 && css.length <= 32768) { "表达式或样式过长" }
+                var warning = ""
+                val encodedImage = obj.string("backgroundImageData")
+                val image = if (encodedImage.isNotBlank()) runCatching {
+                    require(encodedImage.length <= MAX_IMAGE_BYTES * 2) { "背景图片过大" }
+                    val compressed = Base64.getMimeDecoder().decode(encodedImage)
+                    val decoded = if (compressed.size > 2 && compressed[0] == 31.toByte() &&
+                        compressed[1] == 139.toByte()) {
+                        GZIPInputStream(ByteArrayInputStream(compressed)).use { readLimited(it, MAX_IMAGE_BYTES) }
+                    } else compressed
+                    require(decoded.size <= MAX_IMAGE_BYTES && imageMime(decoded) != null) { "不支持的背景图片" }
+                    decoded
+                }.getOrElse {
+                    warning = "背景图片未导入：" + (it.message ?: "格式错误")
+                    null
+                } else null
+                val asset = image?.let(::sha256)
+                if (image != null && asset != null && !assets.containsKey(asset)) {
+                    require(assets.values.sumOf { it.size.toLong() } + image.size <= 32L * 1024 * 1024) {
+                        "背景图片总量过大"
+                    }
+                    assets[asset] = image
+                }
+                val dimensions = image?.let(::imageDimensions) ?: (0 to 0)
+                val rule = HighlightRule(
+                    name = obj.string("name").take(512),
+                    keyword = keyword,
+                    isRegex = obj.bool("isRegex"),
+                    isMultiline = obj.bool("isMultiline"),
+                    enabled = obj.bool("enabled", true),
+                    sortOrder = obj.integer("sortOrder", index),
+                    global = obj.bool("global", true),
+                    bookUrl = if (obj.bool("global", true)) null else bookUrl,
+                    sourceBookId = obj.string("bookId").ifBlank { null },
+                    titleOnly = obj.bool("titleOnly") || obj.string("target") == "title",
+                    applyToStyledBooks = obj.bool("applyToStyledBooks", true),
+                    groupName = obj.string("groupName").take(512),
+                    styleType = obj.string("styleType", "textColor"),
+                    styleColorType = obj.string("styleColorType", "accent"),
+                    styleMode = obj.string("styleMode"),
+                    styleCssText = css,
+                    asset = asset,
+                    imageWidth = dimensions.first,
+                    imageHeight = dimensions.second
+                )
+                val issues = listOfNotNull(
+                    warning.takeIf { it.isNotBlank() },
+                    HighlightMatcher.validationError(rule)?.let { "表达式不可用：" + it },
+                    if (css.contains("reeden-font:", true)) "未附带 Reeden 字体，使用当前阅读字体" else null,
+                    if (!rule.global && bookUrl == null) "仅限单书，需在管理页绑定书籍" else null
+                )
+                rule.copy(importWarning = issues.joinToString("；")).also {
+                    if (issues.isNotEmpty()) warnings.add(it.displayName() + "：" + it.importWarning)
+                }
+            }.getOrElse {
+                warnings.add("第 " + (index + 1) + " 条未导入：" + (it.message ?: "格式错误"))
+                null
+            }
+        }.sortedBy { it.sortOrder }
+        require(rules.isNotEmpty()) { warnings.joinToString("\n").ifBlank { "没有可导入的高亮规则" } }
+        return HighlightPackage(rules, assets, warnings, resources)
+    }
+
+    fun export(rules: List<HighlightRule>, resources: (String) -> ReaderAssetPayload? = { null },
+               asset: (String) -> ByteArray?): ByteArray {
+        require(rules.isNotEmpty()) { "没有可导出的高亮规则" }
+        require(rules.size <= MAX_RULES) { "一次最多导出 $MAX_RULES 条高亮规则，请搜索后分批导出" }
+        val gson = Gson()
+        val output = ByteArrayOutputStream()
+        val packageOutput = ExportLimitOutputStream(output, MAX_PACKAGE_BYTES)
+        packageOutput.write(byteArrayOf(82, 69, 68, 1))
+        val jsonOutput = ExportLimitOutputStream(GZIPOutputStream(packageOutput), MAX_JSON_BYTES)
+        val seenAssets = hashSetOf<String>()
+        var assetBytes = 0L
+        // Emit one rule at a time. A shared image is repeated by the RED format,
+        // so even a small compressed package can exceed the import JSON budget.
+        JsonWriter(OutputStreamWriter(jsonOutput, Charsets.UTF_8)).use { writer ->
+            writer.beginObject().name("version").value(1).name("type").value("highlightRule")
+                .name("data").beginArray()
+            rules.forEach { rule ->
+                require(rule.keyword.length <= 16384 && rule.styleCssText.length <= 32768) {
+                    "${rule.displayName()}：表达式或样式过长，请修改后再导出"
+                }
+                val obj = gson.toJsonTree(rule).asJsonObject
+                listOf("id", "bookUrl", "sourceBookId", "asset", "imageWidth", "imageHeight", "importWarning")
+                    .forEach(obj::remove)
+                rule.sourceBookId?.let { obj.addProperty("bookId", it) }
+                rule.asset?.let { id ->
+                    val bytes = requireNotNull(asset(id)) {
+                        "${rule.displayName()}：背景图片缺失，请重新导入原规则后再导出"
+                    }
+                    require(bytes.size <= MAX_IMAGE_BYTES && imageMime(bytes) != null && sha256(bytes) == id) {
+                        "${rule.displayName()}：背景图片损坏或过大，请重新导入原规则后再导出"
+                    }
+                    imageDimensions(bytes)
+                    if (seenAssets.add(id)) assetBytes += bytes.size
+                    require(assetBytes <= 32L * 1024 * 1024) { "背景图片总量过大，请搜索后分批导出" }
+                    val compressed = ByteArrayOutputStream()
+                    GZIPOutputStream(compressed).use { it.write(bytes) }
+                    obj.addProperty("backgroundImageData", Base64.getEncoder().encodeToString(compressed.toByteArray()))
+                }
+                gson.toJson(obj, writer)
+            }
+            writer.endArray()
+            val referenced = rules.flatMap { ReaderAssetReferences.ids(it.styleCssText) }.toSet()
+            if (referenced.isNotEmpty()) {
+                writer.name("readerAssets")
+                ReaderAssetJsonCodec.write(writer, referenced, resources)
+            }
+            writer.endObject()
+        }
+        return output.toByteArray()
+    }
+
+    private class ExportLimitOutputStream(private val output: OutputStream, private val limit: Int) : OutputStream() {
+        private var count = 0L
+        private fun reserve(size: Int) {
+            require(count + size <= limit) { "导出文件内容过大，请搜索后分批导出" }
+            count += size
+        }
+        override fun write(value: Int) { reserve(1); output.write(value) }
+        override fun write(bytes: ByteArray, offset: Int, length: Int) {
+            reserve(length)
+            output.write(bytes, offset, length)
+        }
+        override fun flush() = output.flush()
+        override fun close() = output.close()
+    }
+
+    fun sha256(bytes: ByteArray): String = MessageDigest.getInstance("SHA-256").digest(bytes)
+        .joinToString("") { "%02x".format(it.toInt() and 255) }
+
+    fun imageMime(bytes: ByteArray): String? = when {
+        bytes.size >= 24 && bytes.take(8) == listOf(137, 80, 78, 71, 13, 10, 26, 10).map(Int::toByte) -> "image/png"
+        bytes.size >= 3 && bytes[0] == 255.toByte() && bytes[1] == 216.toByte() -> "image/jpeg"
+        bytes.size >= 12 && String(bytes, 0, 4, Charsets.US_ASCII) == "RIFF" &&
+            String(bytes, 8, 4, Charsets.US_ASCII) == "WEBP" -> "image/webp"
+        bytes.size >= 6 && String(bytes, 0, 6, Charsets.US_ASCII) in setOf("GIF87a", "GIF89a") -> "image/gif"
+        else -> null
+    }
+
+    private fun imageDimensions(bytes: ByteArray): Pair<Int, Int> {
+        if (imageMime(bytes) != "image/png") return runCatching {
+            io.legado.app.help.reader.ReaderAssetFormat.inspect(bytes).let { it.width to it.height }
+        }.getOrDefault(0 to 0)
+        val width = ByteBuffer.wrap(bytes, 16, 4).int
+        val height = ByteBuffer.wrap(bytes, 20, 4).int
+        require(width in 1..16384 && height in 1..16384 && width.toLong() * height <= 32_000_000) {
+            "背景图片尺寸过大"
+        }
+        return width to height
+    }
+
+    private fun isRule(value: JsonElement): Boolean =
+        value.isJsonObject && value.asJsonObject.has("keyword") &&
+            (value.asJsonObject.has("styleType") || value.asJsonObject.has("styleCssText"))
+
+    private fun JsonObject.string(key: String, fallback: String = ""): String =
+        get(key)?.takeIf { it.isJsonPrimitive }?.asString ?: fallback
+    private fun JsonObject.bool(key: String, fallback: Boolean = false): Boolean =
+        get(key)?.takeIf { it.isJsonPrimitive }?.asBoolean ?: fallback
+    private fun JsonObject.integer(key: String, fallback: Int): Int =
+        get(key)?.takeIf { it.isJsonPrimitive }?.asInt ?: fallback
+}

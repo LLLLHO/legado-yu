@@ -1,1 +1,111 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWR4LmNvcmUubmV0LnRvVXJpCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwQ29uc3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuUmVhZEJvb2tDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmRlY29tcHJlc3NlZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAubmV3Q2FsbFJlc3BvbnNlQm9keQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuaW1wb3J0SHR0cENsaWVudCBhcyBva0h0dHBDbGllbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLnRleHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuRmlsZVV0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmV4dGVybmFsQ2FjaGUKaW1wb3J0IG9raHR0cDMuTWVkaWFUeXBlLkNvbXBhbmlvbi50b01lZGlhVHlwZQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgpjbGFzcyBPbkxpbmVJbXBvcnRWaWV3TW9kZWwoYXBwOiBBcHBsaWNhdGlvbikgOiBCYXNlQXNzb2NpYXRpb25WaWV3TW9kZWwoYXBwKSB7CgogICAgZnVuIGdldFRleHQodXJsOiBTdHJpbmcsIHN1Y2Nlc3M6ICh0ZXh0OiBTdHJpbmcpIC0+IFVuaXQpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgb2tIdHRwQ2xpZW50Lm5ld0NhbGxSZXNwb25zZUJvZHkgewogICAgICAgICAgICAgICAgaWYgKHVybC5lbmRzV2l0aCgiI3JlcXVlc3RXaXRob3V0VUEiKSkgewogICAgICAgICAgICAgICAgICAgIHVybCh1cmwuc3Vic3RyaW5nQmVmb3JlTGFzdCgiI3JlcXVlc3RXaXRob3V0VUEiKSkKICAgICAgICAgICAgICAgICAgICBoZWFkZXIoQXBwQ29uc3QuVUFfTkFNRSwgIm51bGwiKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICB1cmwodXJsKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9LmRlY29tcHJlc3NlZCgpLnRleHQoInV0Zi04IikKICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIHN1Y2Nlc3MuaW52b2tlKGl0KQogICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgIGVycm9yTGl2ZS5wb3N0VmFsdWUoCiAgICAgICAgICAgICAgICBpdC5sb2NhbGl6ZWRNZXNzYWdlID86IGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLnVua25vd25fZXJyb3IpCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGdldEJ5dGVzKHVybDogU3RyaW5nLCBzdWNjZXNzOiAoYnl0ZXM6IEJ5dGVBcnJheSkgLT4gVW5pdCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBva0h0dHBDbGllbnQubmV3Q2FsbFJlc3BvbnNlQm9keSB7CiAgICAgICAgICAgICAgICBpZiAodXJsLmVuZHNXaXRoKCIjcmVxdWVzdFdpdGhvdXRVQSIpKSB7CiAgICAgICAgICAgICAgICAgICAgdXJsKHVybC5zdWJzdHJpbmdCZWZvcmVMYXN0KCIjcmVxdWVzdFdpdGhvdXRVQSIpKQogICAgICAgICAgICAgICAgICAgIGhlYWRlcihBcHBDb25zdC5VQV9OQU1FLCAibnVsbCIpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHVybCh1cmwpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0uYnl0ZXMoKQogICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgc3VjY2Vzcy5pbnZva2UoaXQpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgZXJyb3JMaXZlLnBvc3RWYWx1ZSgKICAgICAgICAgICAgICAgIGl0LmxvY2FsaXplZE1lc3NhZ2UgPzogY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcudW5rbm93bl9lcnJvcikKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gaW1wb3J0UmVhZENvbmZpZyhieXRlczogQnl0ZUFycmF5LCBmaW5hbGx5OiAodGl0bGU6IFN0cmluZywgbXNnOiBTdHJpbmcpIC0+IFVuaXQpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIGNvbmZpZyA9IFJlYWRCb29rQ29uZmlnLmltcG9ydChieXRlcykKICAgICAgICAgICAgUmVhZEJvb2tDb25maWcuY29uZmlnTGlzdC5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBjIC0+CiAgICAgICAgICAgICAgICBpZiAoYy5uYW1lID09IGNvbmZpZy5uYW1lKSB7CiAgICAgICAgICAgICAgICAgICAgUmVhZEJvb2tDb25maWcuY29uZmlnTGlzdFtpbmRleF0gPSBjb25maWcKICAgICAgICAgICAgICAgICAgICByZXR1cm5AZXhlY3V0ZSBjb25maWcubmFtZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgUmVhZEJvb2tDb25maWcuY29uZmlnTGlzdC5hZGQoY29uZmlnKQogICAgICAgICAgICAgICAgcmV0dXJuQGV4ZWN1dGUgY29uZmlnLm5hbWUKICAgICAgICAgICAgfQogICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgZmluYWxseS5pbnZva2UoY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuc3VjY2VzcyksICLlr7zlhaXmjpLniYjmiJDlip8iKQogICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgIGZpbmFsbHkuaW52b2tlKAogICAgICAgICAgICAgICAgY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuZXJyb3IpLAogICAgICAgICAgICAgICAgaXQubG9jYWxpemVkTWVzc2FnZSA/OiBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy51bmtub3duX2Vycm9yKQogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkZXRlcm1pbmVUeXBlKHVybDogU3RyaW5nLCBmaW5hbGx5OiAodGl0bGU6IFN0cmluZywgbXNnOiBTdHJpbmcpIC0+IFVuaXQpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIHJzID0gb2tIdHRwQ2xpZW50Lm5ld0NhbGxSZXNwb25zZUJvZHkgewogICAgICAgICAgICAgICAgaWYgKHVybC5lbmRzV2l0aCgiI3JlcXVlc3RXaXRob3V0VUEiKSkgewogICAgICAgICAgICAgICAgICAgIHVybCh1cmwuc3Vic3RyaW5nQmVmb3JlTGFzdCgiI3JlcXVlc3RXaXRob3V0VUEiKSkKICAgICAgICAgICAgICAgICAgICBoZWFkZXIoQXBwQ29uc3QuVUFfTkFNRSwgIm51bGwiKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICB1cmwodXJsKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHdoZW4gKHJzLmNvbnRlbnRUeXBlKCkpIHsKICAgICAgICAgICAgICAgICJhcHBsaWNhdGlvbi96aXAiLnRvTWVkaWFUeXBlKCksCiAgICAgICAgICAgICAgICAiYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtIi50b01lZGlhVHlwZSgpIC0+IHsKICAgICAgICAgICAgICAgICAgICBpbXBvcnRSZWFkQ29uZmlnKHJzLmJ5dGVzKCksIGZpbmFsbHkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgICAgICB2YWwgaW5wdXRTdHJlYW0gPSBycy5ieXRlU3RyZWFtKCkKICAgICAgICAgICAgICAgICAgICB2YWwgZmlsZSA9IEZpbGVVdGlscy5jcmVhdGVGaWxlSWZOb3RFeGlzdCgKICAgICAgICAgICAgICAgICAgICAgICAgYXBwQ3R4LmV4dGVybmFsQ2FjaGUsCiAgICAgICAgICAgICAgICAgICAgICAgICJkb3dubG9hZCIsCiAgICAgICAgICAgICAgICAgICAgICAgICJzY2hlbWVfaW1wb3J0X2NhY2hlLmpzb24iCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIGZpbGUub3V0cHV0U3RyZWFtKCkudXNlIHsgb3V0IC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGlucHV0U3RyZWFtLnVzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpdC5jb3B5VG8ob3V0KQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGltcG9ydEpzb24oZmlsZS50b1VyaSgpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKfQ==
+package io.legado.app.ui.association
+
+import android.app.Application
+import androidx.core.net.toUri
+import io.legado.app.R
+import io.legado.app.constant.AppConst
+import io.legado.app.help.config.ReadBookConfig
+import io.legado.app.help.http.decompressed
+import io.legado.app.help.http.newCallResponseBody
+import io.legado.app.help.http.importHttpClient as okHttpClient
+import io.legado.app.help.http.text
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.externalCache
+import okhttp3.MediaType.Companion.toMediaType
+import splitties.init.appCtx
+
+class OnLineImportViewModel(app: Application) : BaseAssociationViewModel(app) {
+
+    fun getText(url: String, success: (text: String) -> Unit) {
+        execute {
+            okHttpClient.newCallResponseBody {
+                if (url.endsWith("#requestWithoutUA")) {
+                    url(url.substringBeforeLast("#requestWithoutUA"))
+                    header(AppConst.UA_NAME, "null")
+                } else {
+                    url(url)
+                }
+            }.decompressed().text("utf-8")
+        }.onSuccess {
+            success.invoke(it)
+        }.onError {
+            errorLive.postValue(
+                it.localizedMessage ?: context.getString(R.string.unknown_error)
+            )
+        }
+    }
+
+    fun getBytes(url: String, success: (bytes: ByteArray) -> Unit) {
+        execute {
+            okHttpClient.newCallResponseBody {
+                if (url.endsWith("#requestWithoutUA")) {
+                    url(url.substringBeforeLast("#requestWithoutUA"))
+                    header(AppConst.UA_NAME, "null")
+                } else {
+                    url(url)
+                }
+            }.bytes()
+        }.onSuccess {
+            success.invoke(it)
+        }.onError {
+            errorLive.postValue(
+                it.localizedMessage ?: context.getString(R.string.unknown_error)
+            )
+        }
+    }
+
+    fun importReadConfig(bytes: ByteArray, finally: (title: String, msg: String) -> Unit) {
+        execute {
+            val config = ReadBookConfig.import(bytes)
+            ReadBookConfig.configList.forEachIndexed { index, c ->
+                if (c.name == config.name) {
+                    ReadBookConfig.configList[index] = config
+                    return@execute config.name
+                }
+                ReadBookConfig.configList.add(config)
+                return@execute config.name
+            }
+        }.onSuccess {
+            finally.invoke(context.getString(R.string.success), "导入排版成功")
+        }.onError {
+            finally.invoke(
+                context.getString(R.string.error),
+                it.localizedMessage ?: context.getString(R.string.unknown_error)
+            )
+        }
+    }
+
+    fun determineType(url: String, finally: (title: String, msg: String) -> Unit) {
+        execute {
+            val rs = okHttpClient.newCallResponseBody {
+                if (url.endsWith("#requestWithoutUA")) {
+                    url(url.substringBeforeLast("#requestWithoutUA"))
+                    header(AppConst.UA_NAME, "null")
+                } else {
+                    url(url)
+                }
+            }
+            when (rs.contentType()) {
+                "application/zip".toMediaType(),
+                "application/octet-stream".toMediaType() -> {
+                    importReadConfig(rs.bytes(), finally)
+                }
+                else -> {
+                    val inputStream = rs.byteStream()
+                    val file = FileUtils.createFileIfNotExist(
+                        appCtx.externalCache,
+                        "download",
+                        "scheme_import_cache.json"
+                    )
+                    file.outputStream().use { out ->
+                        inputStream.use {
+                            it.copyTo(out)
+                        }
+                    }
+                    importJson(file.toUri())
+                }
+            }
+        }
+    }
+
+}

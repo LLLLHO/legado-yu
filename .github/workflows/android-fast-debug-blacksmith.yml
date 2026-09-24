@@ -1,1 +1,53 @@
-bmFtZTogQW5kcm9pZCBGYXN0IERlYnVnIEJsYWNrc21pdGgKCm9uOgogIHdvcmtmbG93X2Rpc3BhdGNoOgoKcGVybWlzc2lvbnM6CiAgY29udGVudHM6IHdyaXRlCgpqb2JzOgogIGJ1aWxkLWRlYnVnLWFybTY0OgogICAgcnVucy1vbjogYmxhY2tzbWl0aC00dmNwdS11YnVudHUtMjQwNAoKICAgIHN0ZXBzOgogICAgICAtIG5hbWU6IENoZWNrb3V0CiAgICAgICAgdXNlczogYWN0aW9ucy9jaGVja291dEB2NAogICAgICAgIHdpdGg6CiAgICAgICAgICBmZXRjaC1kZXB0aDogMAoKICAgICAgLSBuYW1lOiBTZXQgdXAgSkRLIDE3CiAgICAgICAgdXNlczogYWN0aW9ucy9zZXR1cC1qYXZhQHY0CiAgICAgICAgd2l0aDoKICAgICAgICAgIGRpc3RyaWJ1dGlvbjogdGVtdXJpbgogICAgICAgICAgamF2YS12ZXJzaW9uOiAxNwogICAgICAgICAgY2FjaGU6IGdyYWRsZQoKICAgICAgLSBuYW1lOiBHcmFudCBncmFkbGV3IHBlcm1pc3Npb24KICAgICAgICBydW46IGNobW9kICt4IGdyYWRsZXcKCiAgICAgIC0gbmFtZTogQnVpbGQgYXJtNjQgZGVidWcgQVBLCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBWRVJTSU9OX0NPREU9JCgoJChkYXRlIC11ICslcykgLyA2MCkpCiAgICAgICAgICAuL2dyYWRsZXcgOmFwcDphc3NlbWJsZUFwcERlYnVnIFwKICAgICAgICAgICAgLVBhYmk9YXJtNjQtdjhhIFwKICAgICAgICAgICAgLVBWRVJTSU9OX0NPREU9IiRWRVJTSU9OX0NPREUiIFwKICAgICAgICAgICAgLVBSRUxFQVNFX1NUT1JFX0ZJTEU9Y2ktZGVidWcua2V5c3RvcmUgXAogICAgICAgICAgICAtUFJFTEVBU0VfU1RPUkVfUEFTU1dPUkQ9bGVnYWRvLWNpLWRlYnVnIFwKICAgICAgICAgICAgLVBSRUxFQVNFX0tFWV9BTElBUz1sZWdhZG8tY2ktZGVidWcgXAogICAgICAgICAgICAtUFJFTEVBU0VfS0VZX1BBU1NXT1JEPWxlZ2Fkby1jaS1kZWJ1ZyBcCiAgICAgICAgICAgIC0tc3RhY2t0cmFjZQoKICAgICAgLSBuYW1lOiBSZXNvbHZlIEFQSwogICAgICAgIGlkOiBhcGsKICAgICAgICBydW46IHwKICAgICAgICAgIEFQS19QQVRIPSQoZmluZCBhcHAvYnVpbGQvb3V0cHV0cy9hcGsgLXR5cGUgZiAtbmFtZSAnKi5hcGsnIHwgaGVhZCAtbiAxKQogICAgICAgICAgQVBLX05BTUU9JChiYXNlbmFtZSAiJEFQS19QQVRIIikKICAgICAgICAgIGVjaG8gInBhdGg9JEFQS19QQVRIIiA+PiAiJEdJVEhVQl9PVVRQVVQiCiAgICAgICAgICBlY2hvICJuYW1lPSRBUEtfTkFNRSIgPj4gIiRHSVRIVUJfT1VUUFVUIgoKICAgICAgLSBuYW1lOiBVcGxvYWQgQVBLIGFydGlmYWN0CiAgICAgICAgdXNlczogYWN0aW9ucy91cGxvYWQtYXJ0aWZhY3RAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgbmFtZTogbGVnYWRvLWRlYnVnLWFybTY0LWJsYWNrc21pdGgKICAgICAgICAgIHBhdGg6ICR7eyBzdGVwcy5hcGsub3V0cHV0cy5wYXRoIH19Cg==
+name: Android Fast Debug Blacksmith
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-debug-arm64:
+    runs-on: blacksmith-4vcpu-ubuntu-2404
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: gradle
+
+      - name: Grant gradlew permission
+        run: chmod +x gradlew
+
+      - name: Build arm64 debug APK
+        run: |
+          VERSION_CODE=$(($(date -u +%s) / 60))
+          ./gradlew :app:assembleAppDebug \
+            -Pabi=arm64-v8a \
+            -PVERSION_CODE="$VERSION_CODE" \
+            -PRELEASE_STORE_FILE=ci-debug.keystore \
+            -PRELEASE_STORE_PASSWORD=legado-ci-debug \
+            -PRELEASE_KEY_ALIAS=legado-ci-debug \
+            -PRELEASE_KEY_PASSWORD=legado-ci-debug \
+            --stacktrace
+
+      - name: Resolve APK
+        id: apk
+        run: |
+          APK_PATH=$(find app/build/outputs/apk -type f -name '*.apk' | head -n 1)
+          APK_NAME=$(basename "$APK_PATH")
+          echo "path=$APK_PATH" >> "$GITHUB_OUTPUT"
+          echo "name=$APK_NAME" >> "$GITHUB_OUTPUT"
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: legado-debug-arm64-blacksmith
+          path: ${{ steps.apk.outputs.path }}

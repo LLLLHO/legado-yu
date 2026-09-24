@@ -1,1 +1,107 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgYW5kcm9pZHguY29sbGVjdGlvbi5McnVDYWNoZQppbXBvcnQgY29tLmdvb2dsZS5nc29uLnJlZmxlY3QuVHlwZVRva2VuCmltcG9ydCBjb20uc2NyaXB0LlNjcmlwdEJpbmRpbmdzCmltcG9ydCBjb20uc2NyaXB0LnJoaW5vLlJoaW5vU2NyaXB0RW5naW5lCmltcG9ydCBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbi5Ob1N0YWNrVHJhY2VFeGNlcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLm5ld0NhbGxTdHJSZXNwb25zZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuZ2V0SHR0cENsaWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuZG5zLkRuc1Njb3BlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkFDYWNoZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLk1ENVV0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzQWJzVXJsCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzSnNvbk9iamVjdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnJ1bkJsb2NraW5nCmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0LlNjcmlwdGFibGUKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuU2NyaXB0YWJsZU9iamVjdAppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEubGFuZy5yZWYuV2Vha1JlZmVyZW5jZQppbXBvcnQga290bGluLmNvcm91dGluZXMuQ29yb3V0aW5lQ29udGV4dAoKb2JqZWN0IFNoYXJlZEpzU2NvcGUgewoKICAgIHByaXZhdGUgdmFsIGNhY2hlRm9sZGVyID0gRmlsZShhcHBDdHguY2FjaGVEaXIsICJzaGFyZUpzIikKICAgIHByaXZhdGUgdmFsIGFDYWNoZSA9IEFDYWNoZS5nZXQoY2FjaGVGb2xkZXIpCgogICAgcHJpdmF0ZSB2YWwgc2NvcGVNYXAgPSBMcnVDYWNoZTxTdHJpbmcsIFdlYWtSZWZlcmVuY2U8U2NyaXB0YWJsZT4+KDE2KQoKICAgIGZ1biBnZXRTY29wZShqc0xpYjogU3RyaW5nPywgY29yb3V0aW5lQ29udGV4dDogQ29yb3V0aW5lQ29udGV4dD8sIGRuc1Njb3BlOiBEbnNTY29wZSA9IERuc1Njb3BlLlJFQURJTkcpOiBTY3JpcHRhYmxlPyB7CiAgICAgICAgaWYgKGpzTGliLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgICB2YWwga2V5ID0gTUQ1VXRpbHMubWQ1RW5jb2RlKGpzTGliKQogICAgICAgIHZhciBzY29wZSA9IHNjb3BlTWFwW2tleV0/LmdldCgpCiAgICAgICAgaWYgKHNjb3BlID09IG51bGwpIHsKICAgICAgICAgICAgc2NvcGUgPSBSaGlub1NjcmlwdEVuZ2luZS5ydW4gewogICAgICAgICAgICAgICAgZ2V0UnVudGltZVNjb3BlKFNjcmlwdEJpbmRpbmdzKCkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGpzTGliLmlzSnNvbk9iamVjdCgpKSB7CiAgICAgICAgICAgICAgICB2YWwganNNYXA6IE1hcDxTdHJpbmcsIFN0cmluZz4gPSBHU09OLmZyb21Kc29uKAogICAgICAgICAgICAgICAgICAgIGpzTGliLAogICAgICAgICAgICAgICAgICAgIFR5cGVUb2tlbi5nZXRQYXJhbWV0ZXJpemVkKAogICAgICAgICAgICAgICAgICAgICAgICBNYXA6OmNsYXNzLmphdmEsCiAgICAgICAgICAgICAgICAgICAgICAgIFN0cmluZzo6Y2xhc3MuamF2YSwKICAgICAgICAgICAgICAgICAgICAgICAgU3RyaW5nOjpjbGFzcy5qYXZhCiAgICAgICAgICAgICAgICAgICAgKS50eXBlCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBqc01hcC52YWx1ZXMuZm9yRWFjaCB7IHZhbHVlIC0+CiAgICAgICAgICAgICAgICAgICAgaWYgKHZhbHVlLmlzQWJzVXJsKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGZpbGVOYW1lID0gTUQ1VXRpbHMubWQ1RW5jb2RlKHZhbHVlKQogICAgICAgICAgICAgICAgICAgICAgICB2YXIganMgPSBhQ2FjaGUuZ2V0QXNTdHJpbmcoZmlsZU5hbWUpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChqcyA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBqcyA9IHJ1bkJsb2NraW5nIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBnZXRIdHRwQ2xpZW50KGRuc1Njb3BlKS5uZXdDYWxsU3RyUmVzcG9uc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1cmwodmFsdWUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfS5ib2R5CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoanMgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFDYWNoZS5wdXQoZmlsZU5hbWUsIGpzKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuS4i+i9vWpzTGliLSR7dmFsdWV95aSx6LSlIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBSaGlub1NjcmlwdEVuZ2luZS5ldmFsKGpzLCBzY29wZSwgY29yb3V0aW5lQ29udGV4dCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBSaGlub1NjcmlwdEVuZ2luZS5ldmFsKGpzTGliLCBzY29wZSwgY29yb3V0aW5lQ29udGV4dCkKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoc2NvcGUgaXMgU2NyaXB0YWJsZU9iamVjdCkgewogICAgICAgICAgICAgICAgLyoqCiAgICAgICAgICAgICAgICAgKiDpmLvmraLmlrDlhajlsYDlop7liqDvvIjljbPlh73mlbDlhoXmnKrnlKh2YXLnmoTpmpDmgKflhajlsYDlj5jph4/liJvlu7rvvIks5Lya55u05o6l6ZqQ5oCn5Yib5bu65aSx6LSlLOaPkOekuuWPmOmHj+acquWumuS5iQogICAgICAgICAgICAgICAgICovCiAgICAgICAgICAgICAgICBzY29wZS5wcmV2ZW50RXh0ZW5zaW9ucygpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgc2NvcGVNYXAucHV0KGtleSwgV2Vha1JlZmVyZW5jZShzY29wZSkpCiAgICAgICAgfQogICAgICAgIHJldHVybiBzY29wZQogICAgfQoKICAgIGZ1biByZW1vdmUoanNMaWI6IFN0cmluZz8pIHsKICAgICAgICBpZiAoanNMaWIuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpZiAoanNMaWIuaXNKc29uT2JqZWN0KCkpIHsKICAgICAgICAgICAgdmFsIGpzTWFwOiBNYXA8U3RyaW5nLCBTdHJpbmc+ID0gR1NPTi5mcm9tSnNvbigKICAgICAgICAgICAgICAgIGpzTGliLAogICAgICAgICAgICAgICAgVHlwZVRva2VuLmdldFBhcmFtZXRlcml6ZWQoCiAgICAgICAgICAgICAgICAgICAgTWFwOjpjbGFzcy5qYXZhLAogICAgICAgICAgICAgICAgICAgIFN0cmluZzo6Y2xhc3MuamF2YSwKICAgICAgICAgICAgICAgICAgICBTdHJpbmc6OmNsYXNzLmphdmEKICAgICAgICAgICAgICAgICkudHlwZQogICAgICAgICAgICApCiAgICAgICAgICAgIGpzTWFwLnZhbHVlcy5mb3JFYWNoIHsgdmFsdWUgLT4KICAgICAgICAgICAgICAgIGlmICh2YWx1ZS5pc0Fic1VybCgpKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGZpbGVOYW1lID0gTUQ1VXRpbHMubWQ1RW5jb2RlKHZhbHVlKQogICAgICAgICAgICAgICAgICAgIGFDYWNoZS5yZW1vdmUoZmlsZU5hbWUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIGtleSA9IE1ENVV0aWxzLm1kNUVuY29kZShqc0xpYikKICAgICAgICBzY29wZU1hcC5yZW1vdmUoa2V5KQogICAgfQoKfQo=
+package io.legado.app.model
+
+import androidx.collection.LruCache
+import com.google.gson.reflect.TypeToken
+import com.script.ScriptBindings
+import com.script.rhino.RhinoScriptEngine
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.http.newCallStrResponse
+import io.legado.app.help.http.getHttpClient
+import io.legado.app.help.http.dns.DnsScope
+import io.legado.app.utils.ACache
+import io.legado.app.utils.GSON
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.isAbsUrl
+import io.legado.app.utils.isJsonObject
+import kotlinx.coroutines.runBlocking
+import org.mozilla.javascript.Scriptable
+import org.mozilla.javascript.ScriptableObject
+import splitties.init.appCtx
+import java.io.File
+import java.lang.ref.WeakReference
+import kotlin.coroutines.CoroutineContext
+
+object SharedJsScope {
+
+    private val cacheFolder = File(appCtx.cacheDir, "shareJs")
+    private val aCache = ACache.get(cacheFolder)
+
+    private val scopeMap = LruCache<String, WeakReference<Scriptable>>(16)
+
+    fun getScope(jsLib: String?, coroutineContext: CoroutineContext?, dnsScope: DnsScope = DnsScope.READING): Scriptable? {
+        if (jsLib.isNullOrBlank()) {
+            return null
+        }
+        val key = MD5Utils.md5Encode(jsLib)
+        var scope = scopeMap[key]?.get()
+        if (scope == null) {
+            scope = RhinoScriptEngine.run {
+                getRuntimeScope(ScriptBindings())
+            }
+            if (jsLib.isJsonObject()) {
+                val jsMap: Map<String, String> = GSON.fromJson(
+                    jsLib,
+                    TypeToken.getParameterized(
+                        Map::class.java,
+                        String::class.java,
+                        String::class.java
+                    ).type
+                )
+                jsMap.values.forEach { value ->
+                    if (value.isAbsUrl()) {
+                        val fileName = MD5Utils.md5Encode(value)
+                        var js = aCache.getAsString(fileName)
+                        if (js == null) {
+                            js = runBlocking {
+                                getHttpClient(dnsScope).newCallStrResponse {
+                                    url(value)
+                                }.body
+                            }
+                            if (js != null) {
+                                aCache.put(fileName, js)
+                            } else {
+                                throw NoStackTraceException("下载jsLib-${value}失败")
+                            }
+                        }
+                        RhinoScriptEngine.eval(js, scope, coroutineContext)
+                    }
+                }
+            } else {
+                RhinoScriptEngine.eval(jsLib, scope, coroutineContext)
+            }
+            if (scope is ScriptableObject) {
+                /**
+                 * 阻止新全局增加（即函数内未用var的隐性全局变量创建）,会直接隐性创建失败,提示变量未定义
+                 */
+                scope.preventExtensions()
+            }
+            scopeMap.put(key, WeakReference(scope))
+        }
+        return scope
+    }
+
+    fun remove(jsLib: String?) {
+        if (jsLib.isNullOrBlank()) {
+            return
+        }
+        if (jsLib.isJsonObject()) {
+            val jsMap: Map<String, String> = GSON.fromJson(
+                jsLib,
+                TypeToken.getParameterized(
+                    Map::class.java,
+                    String::class.java,
+                    String::class.java
+                ).type
+            )
+            jsMap.values.forEach { value ->
+                if (value.isAbsUrl()) {
+                    val fileName = MD5Utils.md5Encode(value)
+                    aCache.remove(fileName)
+                }
+            }
+        }
+        val key = MD5Utils.md5Encode(jsLib)
+        scopeMap.remove(key)
+    }
+
+}

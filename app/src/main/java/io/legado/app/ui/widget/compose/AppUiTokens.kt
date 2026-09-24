@@ -1,1 +1,23 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCgovKioKICogU2hhcmVkIGRpYWxvZyB3aWR0aCB0aWVycy4gQ29udGVudCB0eXBlIGNob29zZXMgdGhlIHRpZXIgd2hpbGUgZXZlcnkgZGlhbG9nIGluIHRoYXQgdGllcgogKiBrZWVwcyB0aGUgc2FtZSBwaG9uZSB3aWR0aCBhbmQgdGFibGV0IGNhcC4KICovCmVudW0gY2xhc3MgQXBwRGlhbG9nU2l6ZSgKICAgIHZhbCB3aWR0aEZyYWN0aW9uOiBGbG9hdCwKICAgIHZhbCBtYXhXaWR0aERwOiBJbnQKKSB7CiAgICBDb25maXJtKHdpZHRoRnJhY3Rpb24gPSAwLjkyZiwgbWF4V2lkdGhEcCA9IDYyMCksCiAgICBGb3JtKHdpZHRoRnJhY3Rpb24gPSAwLjk0ZiwgbWF4V2lkdGhEcCA9IDY2MCksCiAgICBNYW5hZ2VtZW50KHdpZHRoRnJhY3Rpb24gPSAwLjk2ZiwgbWF4V2lkdGhEcCA9IDcwMCksCiAgICBXaWRlKHdpZHRoRnJhY3Rpb24gPSAwLjk4ZiwgbWF4V2lkdGhEcCA9IDc2MCkKfQoKb2JqZWN0IEFwcExpc3RTcGFjaW5nIHsKICAgIHZhbCBDb21wYWN0ID0gNi5kcAogICAgdmFsIE5vcm1hbCA9IDguZHAKICAgIHZhbCBTZWN0aW9uID0gMTIuZHAKfQo=
+package io.legado.app.ui.widget.compose
+
+import androidx.compose.ui.unit.dp
+
+/**
+ * Shared dialog width tiers. Content type chooses the tier while every dialog in that tier
+ * keeps the same phone width and tablet cap.
+ */
+enum class AppDialogSize(
+    val widthFraction: Float,
+    val maxWidthDp: Int
+) {
+    Confirm(widthFraction = 0.92f, maxWidthDp = 620),
+    Form(widthFraction = 0.94f, maxWidthDp = 660),
+    Management(widthFraction = 0.96f, maxWidthDp = 700),
+    Wide(widthFraction = 0.98f, maxWidthDp = 760)
+}
+
+object AppListSpacing {
+    val Compact = 6.dp
+    val Normal = 8.dp
+    val Section = 12.dp
+}

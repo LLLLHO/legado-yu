@@ -1,1 +1,66 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViVG9jUGFyZW50SHJlZlBvbGljeVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYHNhbWUgZG9jdW1lbnQgcGFyZW50IHdpdGggYSBjaGlsZCBmcmFnbWVudCBiZWNvbWVzIHN0cnVjdHVyYWxgKCkgewogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIEVwdWJUb2NQYXJlbnRIcmVmUG9saWN5LnNob3VsZEJlY29tZVN0cnVjdHVyYWwoCiAgICAgICAgICAgICAgICBpc1ZvbHVtZSA9IHRydWUsCiAgICAgICAgICAgICAgICBwYXJlbnRVcmwgPSAiT1BTL2NoYXB0ZXIueGh0bWwjcGFydCIsCiAgICAgICAgICAgICAgICBuZXh0Q2hhcHRlclVybCA9ICJPUFMvY2hhcHRlci54aHRtbCNzZWN0aW9uLTEiCiAgICAgICAgICAgICkKICAgICAgICApCiAgICAgICAgYXNzZXJ0VHJ1ZSgKICAgICAgICAgICAgRXB1YlRvY1BhcmVudEhyZWZQb2xpY3kuc2hvdWxkQmVjb21lU3RydWN0dXJhbCgKICAgICAgICAgICAgICAgIGlzVm9sdW1lID0gdHJ1ZSwKICAgICAgICAgICAgICAgIHBhcmVudFVybCA9ICJPUFMvY2hhcHRlci54aHRtbCIsCiAgICAgICAgICAgICAgICBuZXh0Q2hhcHRlclVybCA9ICJPUFMvY2hhcHRlci54aHRtbCNzZWN0aW9uLTEiCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZXhhY3QgZHVwbGljYXRlIHBhcmVudCByZW1haW5zIHN0cnVjdHVyYWxgKCkgewogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIEVwdWJUb2NQYXJlbnRIcmVmUG9saWN5LnNob3VsZEJlY29tZVN0cnVjdHVyYWwoCiAgICAgICAgICAgICAgICBpc1ZvbHVtZSA9IHRydWUsCiAgICAgICAgICAgICAgICBwYXJlbnRVcmwgPSAiT1BTL2NoYXB0ZXIueGh0bWwjc2VjdGlvbi0xIiwKICAgICAgICAgICAgICAgIG5leHRDaGFwdGVyVXJsID0gIk9QUy9jaGFwdGVyLnhodG1sI3NlY3Rpb24tMSIKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBvcmRpbmFyeSBjaGFwdGVyIGFuZCBleGlzdGluZyBzdHJ1Y3R1cmFsIGl0ZW0gYXJlIHVuY2hhbmdlZGAoKSB7CiAgICAgICAgYXNzZXJ0RmFsc2UoCiAgICAgICAgICAgIEVwdWJUb2NQYXJlbnRIcmVmUG9saWN5LnNob3VsZEJlY29tZVN0cnVjdHVyYWwoCiAgICAgICAgICAgICAgICBpc1ZvbHVtZSA9IGZhbHNlLAogICAgICAgICAgICAgICAgcGFyZW50VXJsID0gIk9QUy9jaGFwdGVyLnhodG1sIiwKICAgICAgICAgICAgICAgIG5leHRDaGFwdGVyVXJsID0gIk9QUy9jaGFwdGVyLnhodG1sIgogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViVG9jUGFyZW50SHJlZlBvbGljeS5zaG91bGRCZWNvbWVTdHJ1Y3R1cmFsKAogICAgICAgICAgICAgICAgaXNWb2x1bWUgPSB0cnVlLAogICAgICAgICAgICAgICAgcGFyZW50VXJsID0gInNraXA6MTpQYXJ0IiwKICAgICAgICAgICAgICAgIG5leHRDaGFwdGVyVXJsID0gIk9QUy9jaGFwdGVyLnhodG1sIgogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHBhcmVudCBhbmQgY2hpbGQgaW4gZGlmZmVyZW50IGRvY3VtZW50cyByZW1haW4gZGlzdGluY3RgKCkgewogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViVG9jUGFyZW50SHJlZlBvbGljeS5zaG91bGRCZWNvbWVTdHJ1Y3R1cmFsKAogICAgICAgICAgICAgICAgaXNWb2x1bWUgPSB0cnVlLAogICAgICAgICAgICAgICAgcGFyZW50VXJsID0gIk9QUy9wYXJ0LnhodG1sI29wZW5pbmciLAogICAgICAgICAgICAgICAgbmV4dENoYXB0ZXJVcmwgPSAiT1BTL2NoYXB0ZXItMS54aHRtbCNzZWN0aW9uLTEiCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.facade
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubTocParentHrefPolicyTest {
+
+    @Test
+    fun `same document parent with a child fragment becomes structural`() {
+        assertTrue(
+            EpubTocParentHrefPolicy.shouldBecomeStructural(
+                isVolume = true,
+                parentUrl = "OPS/chapter.xhtml#part",
+                nextChapterUrl = "OPS/chapter.xhtml#section-1"
+            )
+        )
+        assertTrue(
+            EpubTocParentHrefPolicy.shouldBecomeStructural(
+                isVolume = true,
+                parentUrl = "OPS/chapter.xhtml",
+                nextChapterUrl = "OPS/chapter.xhtml#section-1"
+            )
+        )
+    }
+
+    @Test
+    fun `exact duplicate parent remains structural`() {
+        assertTrue(
+            EpubTocParentHrefPolicy.shouldBecomeStructural(
+                isVolume = true,
+                parentUrl = "OPS/chapter.xhtml#section-1",
+                nextChapterUrl = "OPS/chapter.xhtml#section-1"
+            )
+        )
+    }
+
+    @Test
+    fun `ordinary chapter and existing structural item are unchanged`() {
+        assertFalse(
+            EpubTocParentHrefPolicy.shouldBecomeStructural(
+                isVolume = false,
+                parentUrl = "OPS/chapter.xhtml",
+                nextChapterUrl = "OPS/chapter.xhtml"
+            )
+        )
+        assertFalse(
+            EpubTocParentHrefPolicy.shouldBecomeStructural(
+                isVolume = true,
+                parentUrl = "skip:1:Part",
+                nextChapterUrl = "OPS/chapter.xhtml"
+            )
+        )
+    }
+
+    @Test
+    fun `parent and child in different documents remain distinct`() {
+        assertFalse(
+            EpubTocParentHrefPolicy.shouldBecomeStructural(
+                isVolume = true,
+                parentUrl = "OPS/part.xhtml#opening",
+                nextChapterUrl = "OPS/chapter-1.xhtml#section-1"
+            )
+        )
+    }
+}

@@ -1,1 +1,103 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vawoKaW50ZXJuYWwgZGF0YSBjbGFzcyBFcHViRG9tRG9jdW1lbnQoCiAgICB2YWwgaHJlZjogU3RyaW5nLAogICAgdmFsIHRpdGxlOiBTdHJpbmc/LAogICAgdmFsIGJvZHk6IEVwdWJEb21FbGVtZW50LAogICAgdmFsIGZvbnRGYWNlczogTGlzdDxFcHViRm9udEZhY2U+ID0gZW1wdHlMaXN0KCkKKQoKaW50ZXJuYWwgZGF0YSBjbGFzcyBFcHViRm9udEZhY2UoCiAgICB2YWwgZmFtaWx5OiBTdHJpbmcsCiAgICB2YWwgc3JjOiBTdHJpbmcsCiAgICB2YWwgd2VpZ2h0OiBTdHJpbmc/LAogICAgdmFsIHN0eWxlOiBTdHJpbmc/CikKCmludGVybmFsIHNlYWxlZCBjbGFzcyBFcHViRG9tTm9kZSB7CiAgICBhYnN0cmFjdCB2YWwgc291cmNlUGF0aDogU3RyaW5nCn0KCmludGVybmFsIGRhdGEgY2xhc3MgRXB1YkRvbUVsZW1lbnQoCiAgICB2YWwgdGFnTmFtZTogU3RyaW5nLAogICAgdmFsIGF0dHJpYnV0ZXM6IE1hcDxTdHJpbmcsIFN0cmluZz4sCiAgICB2YWwgc3R5bGU6IEVwdWJDb21wdXRlZFN0eWxlLAogICAgdmFsIGNoaWxkcmVuOiBMaXN0PEVwdWJEb21Ob2RlPiwKICAgIG92ZXJyaWRlIHZhbCBzb3VyY2VQYXRoOiBTdHJpbmcKKSA6IEVwdWJEb21Ob2RlKCkKCmludGVybmFsIGRhdGEgY2xhc3MgRXB1YkRvbVRleHQoCiAgICB2YWwgdGV4dDogU3RyaW5nLAogICAgb3ZlcnJpZGUgdmFsIHNvdXJjZVBhdGg6IFN0cmluZwopIDogRXB1YkRvbU5vZGUoKQoKaW50ZXJuYWwgZGF0YSBjbGFzcyBFcHViQ29tcHV0ZWRTdHlsZSgKICAgIHZhbCBkZWNsYXJhdGlvbnM6IE1hcDxTdHJpbmcsIEVwdWJTdHlsZVZhbHVlPgopIHsKICAgIG9wZXJhdG9yIGZ1biBnZXQobmFtZTogU3RyaW5nKTogU3RyaW5nPyA9IGRlY2xhcmF0aW9uc1tuYW1lXT8udmFsdWUKCiAgICBmdW4gd2l0aG91dEluaGVyaXRlZFRleHRJbmRlbnQoKTogRXB1YkNvbXB1dGVkU3R5bGUgewogICAgICAgIGlmICghZGVjbGFyYXRpb25zLmNvbnRhaW5zS2V5KCJ0ZXh0LWluZGVudCIpKSByZXR1cm4gdGhpcwogICAgICAgIHJldHVybiBFcHViQ29tcHV0ZWRTdHlsZShkZWNsYXJhdGlvbnMgLSAidGV4dC1pbmRlbnQiKQogICAgfQoKICAgIGZ1biBpbmhlcml0ZWRPbmx5KCk6IEVwdWJDb21wdXRlZFN0eWxlIHsKICAgICAgICB2YWwgaW5oZXJpdGVkID0gZGVjbGFyYXRpb25zCiAgICAgICAgICAgIC5maWx0ZXJLZXlzIHsgaXQgaW4gaW5oZXJpdGFibGVQcm9wZXJ0aWVzIH0KICAgICAgICAgICAgLm1hcFZhbHVlcyB7IChfLCB2YWx1ZSkgLT4KICAgICAgICAgICAgICAgIHZhbHVlLmNvcHkoc291cmNlUmFuayA9IC0xLCBzcGVjaWZpY2l0eSA9IDAsIHJ1bGVPcmRlciA9IC0xLCBkZWNsYXJhdGlvbk9yZGVyID0gLTEpCiAgICAgICAgICAgIH0KICAgICAgICByZXR1cm4gRXB1YkNvbXB1dGVkU3R5bGUoaW5oZXJpdGVkKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBlbXB0eSA9IEVwdWJDb21wdXRlZFN0eWxlKGVtcHR5TWFwKCkpCgogICAgICAgIHByaXZhdGUgdmFsIGluaGVyaXRhYmxlUHJvcGVydGllcyA9IHNldE9mKAogICAgICAgICAgICAiY29sb3IiLAogICAgICAgICAgICAiZm9udC1mYW1pbHkiLAogICAgICAgICAgICAiZm9udC1zaXplIiwKICAgICAgICAgICAgImZvbnQtc3R5bGUiLAogICAgICAgICAgICAiZm9udC13ZWlnaHQiLAogICAgICAgICAgICAiZm9udC12YXJpYW50IiwKICAgICAgICAgICAgImZvbnQtdmFyaWFudC1jYXBzIiwKICAgICAgICAgICAgImxldHRlci1zcGFjaW5nIiwKICAgICAgICAgICAgImxpbmUtaGVpZ2h0IiwKICAgICAgICAgICAgInRleHQtYWxpZ24iLAogICAgICAgICAgICAidGV4dC1kZWNvcmF0aW9uIiwKICAgICAgICAgICAgInRleHQtZGVjb3JhdGlvbi1jb2xvciIsCiAgICAgICAgICAgICJ0ZXh0LWRlY29yYXRpb24tbGluZSIsCiAgICAgICAgICAgICJ0ZXh0LWRlY29yYXRpb24tc3R5bGUiLAogICAgICAgICAgICAidGV4dC1zaGFkb3ciLAogICAgICAgICAgICAidGV4dC10cmFuc2Zvcm0iLAogICAgICAgICAgICAidmlzaWJpbGl0eSIsCiAgICAgICAgICAgICJ3aGl0ZS1zcGFjZSIsCiAgICAgICAgICAgICJ3b3JkLWJyZWFrIiwKICAgICAgICAgICAgIndvcmQtc3BhY2luZyIsCiAgICAgICAgICAgICJ3cml0aW5nLW1vZGUiLAogICAgICAgICAgICAiLWVwdWItd3JpdGluZy1tb2RlIiwKICAgICAgICAgICAgIi13ZWJraXQtd3JpdGluZy1tb2RlIiwKICAgICAgICAgICAgImRpcmVjdGlvbiIKICAgICAgICApCiAgICB9Cn0KCmludGVybmFsIGRhdGEgY2xhc3MgRXB1YlN0eWxlVmFsdWUoCiAgICB2YWwgdmFsdWU6IFN0cmluZywKICAgIHZhbCBpbXBvcnRhbnQ6IEJvb2xlYW4sCiAgICB2YWwgc291cmNlUmFuazogSW50LAogICAgdmFsIHNwZWNpZmljaXR5OiBJbnQsCiAgICB2YWwgcnVsZU9yZGVyOiBJbnQsCiAgICB2YWwgZGVjbGFyYXRpb25PcmRlcjogSW50CikgewogICAgZnVuIGhhc0hpZ2hlclByaW9yaXR5VGhhbihvdGhlcjogRXB1YlN0eWxlVmFsdWUpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gY29tcGFyZVZhbHVlc0J5KAogICAgICAgICAgICB0aGlzLAogICAgICAgICAgICBvdGhlciwKICAgICAgICAgICAgRXB1YlN0eWxlVmFsdWU6OnNvdXJjZVJhbmssCiAgICAgICAgICAgIEVwdWJTdHlsZVZhbHVlOjpzcGVjaWZpY2l0eSwKICAgICAgICAgICAgRXB1YlN0eWxlVmFsdWU6OnJ1bGVPcmRlciwKICAgICAgICAgICAgRXB1YlN0eWxlVmFsdWU6OmRlY2xhcmF0aW9uT3JkZXIKICAgICAgICApID4gMAogICAgfQp9Cg==
+package io.legado.app.model.localBook
+
+internal data class EpubDomDocument(
+    val href: String,
+    val title: String?,
+    val body: EpubDomElement,
+    val fontFaces: List<EpubFontFace> = emptyList()
+)
+
+internal data class EpubFontFace(
+    val family: String,
+    val src: String,
+    val weight: String?,
+    val style: String?
+)
+
+internal sealed class EpubDomNode {
+    abstract val sourcePath: String
+}
+
+internal data class EpubDomElement(
+    val tagName: String,
+    val attributes: Map<String, String>,
+    val style: EpubComputedStyle,
+    val children: List<EpubDomNode>,
+    override val sourcePath: String
+) : EpubDomNode()
+
+internal data class EpubDomText(
+    val text: String,
+    override val sourcePath: String
+) : EpubDomNode()
+
+internal data class EpubComputedStyle(
+    val declarations: Map<String, EpubStyleValue>
+) {
+    operator fun get(name: String): String? = declarations[name]?.value
+
+    fun withoutInheritedTextIndent(): EpubComputedStyle {
+        if (!declarations.containsKey("text-indent")) return this
+        return EpubComputedStyle(declarations - "text-indent")
+    }
+
+    fun inheritedOnly(): EpubComputedStyle {
+        val inherited = declarations
+            .filterKeys { it in inheritableProperties }
+            .mapValues { (_, value) ->
+                value.copy(sourceRank = -1, specificity = 0, ruleOrder = -1, declarationOrder = -1)
+            }
+        return EpubComputedStyle(inherited)
+    }
+
+    companion object {
+        val empty = EpubComputedStyle(emptyMap())
+
+        private val inheritableProperties = setOf(
+            "color",
+            "font-family",
+            "font-size",
+            "font-style",
+            "font-weight",
+            "font-variant",
+            "font-variant-caps",
+            "letter-spacing",
+            "line-height",
+            "text-align",
+            "text-decoration",
+            "text-decoration-color",
+            "text-decoration-line",
+            "text-decoration-style",
+            "text-shadow",
+            "text-transform",
+            "visibility",
+            "white-space",
+            "word-break",
+            "word-spacing",
+            "writing-mode",
+            "-epub-writing-mode",
+            "-webkit-writing-mode",
+            "direction"
+        )
+    }
+}
+
+internal data class EpubStyleValue(
+    val value: String,
+    val important: Boolean,
+    val sourceRank: Int,
+    val specificity: Int,
+    val ruleOrder: Int,
+    val declarationOrder: Int
+) {
+    fun hasHigherPriorityThan(other: EpubStyleValue): Boolean {
+        return compareValuesBy(
+            this,
+            other,
+            EpubStyleValue::sourceRank,
+            EpubStyleValue::specificity,
+            EpubStyleValue::ruleOrder,
+            EpubStyleValue::declarationOrder
+        ) > 0
+    }
+}

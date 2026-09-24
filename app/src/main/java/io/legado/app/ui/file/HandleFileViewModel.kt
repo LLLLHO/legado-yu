@@ -1,1 +1,172 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmZpbGUKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkeC5kb2N1bWVudGZpbGUucHJvdmlkZXIuRG9jdW1lbnRGaWxlCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTXV0YWJsZUxpdmVEYXRhCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVZpZXdNb2RlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5EaXJlY3RMaW5rVXBsb2FkCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLioKCmltcG9ydCBqYXZhLmlvLkJ1ZmZlcmVkSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5PdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEudXRpbC56aXAuWmlwSW5wdXRTdHJlYW0KCmNsYXNzIEhhbmRsZUZpbGVWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKCiAgICB2YWwgZXJyb3JMaXZlRGF0YSA9IE11dGFibGVMaXZlRGF0YTxTdHJpbmc+KCkKCiAgICBmdW4gdXBsb2FkKAogICAgICAgIGZpbGVOYW1lOiBTdHJpbmcsCiAgICAgICAgZmlsZTogQW55LAogICAgICAgIGNvbnRlbnRUeXBlOiBTdHJpbmcsCiAgICAgICAgc3VjY2VzczogKHVybDogU3RyaW5nKSAtPiBVbml0CiAgICApIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgRGlyZWN0TGlua1VwbG9hZC51cExvYWQoZmlsZU5hbWUsIGZpbGUsIGNvbnRlbnRUeXBlKQogICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgc3VjY2Vzcy5pbnZva2UoaXQpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgQXBwTG9nLnB1dCgi5LiK5Lyg5paH5Lu25aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgICAgIGl0LnByaW50T25EZWJ1ZygpCiAgICAgICAgICAgIGVycm9yTGl2ZURhdGEucG9zdFZhbHVlKGl0LmxvY2FsaXplZE1lc3NhZ2UpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzYXZlVG9Mb2NhbCgKICAgICAgICB1cmk6IFVyaSwKICAgICAgICBmaWxlTmFtZTogU3RyaW5nLAogICAgICAgIGRhdGE6IEFueSwKICAgICAgICBjb250ZW50VHlwZTogU3RyaW5nLAogICAgICAgIHN1Y2Nlc3M6ICh1cmk6IFVyaSkgLT4gVW5pdAogICAgKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHJldHVybkBleGVjdXRlIGlmICh1cmkuaXNDb250ZW50U2NoZW1lKCkpIHsKICAgICAgICAgICAgICAgIHZhbCBkb2MgPSBEb2N1bWVudEZpbGUuZnJvbVRyZWVVcmkoY29udGV4dCwgdXJpKSEhCiAgICAgICAgICAgICAgICBkb2MuZmluZEZpbGUoZmlsZU5hbWUpPy5kZWxldGUoKQogICAgICAgICAgICAgICAgdmFsIG5ld0RvYyA9IGRvYy5jcmVhdGVGaWxlKGNvbnRlbnRUeXBlLmlmQmxhbmsgeyAiYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtIiB9LCBmaWxlTmFtZSkKICAgICAgICAgICAgICAgICAgICA/OiBlcnJvcigiQ3JlYXRlIGZpbGUgZmFpbGVkIikKICAgICAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICB3cml0ZVRvVXJpKG5ld0RvYy51cmksIGRhdGEpCiAgICAgICAgICAgICAgICAgICAgdmVyaWZ5U2F2ZWRGaWxlKG5ld0RvYy51cmksIGZpbGVOYW1lLCBkYXRhLCBjb250ZW50VHlwZSkKICAgICAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgICAgICBuZXdEb2MuZGVsZXRlKCkKICAgICAgICAgICAgICAgICAgICB0aHJvdyBpdAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgbmV3RG9jLnVyaQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdmFsIGZpbGUgPSBGaWxlKHVyaS5wYXRoID86IHVyaS50b1N0cmluZygpKQogICAgICAgICAgICAgICAgdmFsIG5ld0ZpbGUgPSBGaWxlVXRpbHMuY3JlYXRlRmlsZVdpdGhSZXBsYWNlKEZpbGUoZmlsZSwgZmlsZU5hbWUpLmFic29sdXRlUGF0aCkKICAgICAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICB3cml0ZVRvRmlsZShuZXdGaWxlLCBkYXRhKQogICAgICAgICAgICAgICAgICAgIHZlcmlmeVNhdmVkRmlsZShVcmkuZnJvbUZpbGUobmV3RmlsZSksIGZpbGVOYW1lLCBkYXRhLCBjb250ZW50VHlwZSkKICAgICAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgICAgICBuZXdGaWxlLmRlbGV0ZSgpCiAgICAgICAgICAgICAgICAgICAgdGhyb3cgaXQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIFVyaS5mcm9tRmlsZShuZXdGaWxlKQogICAgICAgICAgICB9CiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgaXQucHJpbnRPbkRlYnVnKCkKICAgICAgICAgICAgZXJyb3JMaXZlRGF0YS5wb3N0VmFsdWUoaXQubG9jYWxpemVkTWVzc2FnZSkKICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIHN1Y2Nlc3MuaW52b2tlKGl0KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBBbnkudG9TYXZlQnl0ZXMoKTogQnl0ZUFycmF5IHsKICAgICAgICByZXR1cm4gd2hlbiAodGhpcykgewogICAgICAgICAgICBpcyBCeXRlQXJyYXkgLT4gdGhpcwogICAgICAgICAgICBpcyBTdHJpbmcgLT4gdG9CeXRlQXJyYXkoKQogICAgICAgICAgICBlbHNlIC0+IEdTT04udG9Kc29uKHRoaXMpLnRvQnl0ZUFycmF5KCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gd3JpdGVUb1VyaSh1cmk6IFVyaSwgZGF0YTogQW55KSB7CiAgICAgICAgb3BlblRydW5jYXRpbmdPdXRwdXRTdHJlYW0odXJpKS51c2UgeyBvdXRwdXQgLT4KICAgICAgICAgICAgd3JpdGVEYXRhKG91dHB1dCwgZGF0YSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gd3JpdGVUb0ZpbGUoZmlsZTogRmlsZSwgZGF0YTogQW55KSB7CiAgICAgICAgZmlsZS5vdXRwdXRTdHJlYW0oKS51c2UgeyBvdXRwdXQgLT4KICAgICAgICAgICAgd3JpdGVEYXRhKG91dHB1dCwgZGF0YSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gd3JpdGVEYXRhKG91dHB1dDogT3V0cHV0U3RyZWFtLCBkYXRhOiBBbnkpIHsKICAgICAgICBpZiAoZGF0YSBpcyBGaWxlKSB7CiAgICAgICAgICAgIGRhdGEuaW5wdXRTdHJlYW0oKS51c2UgeyBpbnB1dCAtPgogICAgICAgICAgICAgICAgaW5wdXQuY29weVRvKG91dHB1dCkKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIG91dHB1dC53cml0ZShkYXRhLnRvU2F2ZUJ5dGVzKCkpCiAgICAgICAgfQogICAgICAgIG91dHB1dC5mbHVzaCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb3BlblRydW5jYXRpbmdPdXRwdXRTdHJlYW0odXJpOiBVcmkpOiBPdXRwdXRTdHJlYW0gewogICAgICAgIHNlcXVlbmNlT2YoInJ3dCIsICJ3dCIsICJ3IikuZm9yRWFjaCB7IG1vZGUgLT4KICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgY29udGV4dC5jb250ZW50UmVzb2x2ZXIub3Blbk91dHB1dFN0cmVhbSh1cmksIG1vZGUpCiAgICAgICAgICAgIH0uZ2V0T3JOdWxsKCk/LmxldCB7CiAgICAgICAgICAgICAgICByZXR1cm4gaXQKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gY29udGV4dC5jb250ZW50UmVzb2x2ZXIub3Blbk91dHB1dFN0cmVhbSh1cmkpCiAgICAgICAgICAgID86IGVycm9yKCJPcGVuIGV4cG9ydCBvdXRwdXQgZmFpbGVkIikKICAgIH0KCiAgICBwcml2YXRlIGZ1biB2ZXJpZnlTYXZlZEZpbGUodXJpOiBVcmksIGZpbGVOYW1lOiBTdHJpbmcsIGRhdGE6IEFueSwgY29udGVudFR5cGU6IFN0cmluZykgewogICAgICAgIGlmIChkYXRhIGlzIEZpbGUpIHsKICAgICAgICAgICAgdmFsIHNhdmVkTGVuZ3RoID0gaWYgKHVyaS5pc0NvbnRlbnRTY2hlbWUoKSkgewogICAgICAgICAgICAgICAgRG9jdW1lbnRGaWxlLmZyb21TaW5nbGVVcmkoY29udGV4dCwgdXJpKT8ubGVuZ3RoKCkgPzogLTFMCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBGaWxlKHVyaS5wYXRoID86IHJldHVybikubGVuZ3RoKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoc2F2ZWRMZW5ndGggPiAwTCAmJiBzYXZlZExlbmd0aCAhPSBkYXRhLmxlbmd0aCgpKSB7CiAgICAgICAgICAgICAgICBlcnJvcigiRXhwb3J0IHNpemUgbWlzbWF0Y2g6IGV4cGVjdGVkICR7ZGF0YS5sZW5ndGgoKX0sIGFjdHVhbCAkc2F2ZWRMZW5ndGgiKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlmIChpc1ppcEV4cG9ydChmaWxlTmFtZSwgY29udGVudFR5cGUpKSB7CiAgICAgICAgICAgIG9wZW5TYXZlZElucHV0U3RyZWFtKHVyaSkudXNlIHsgaW5wdXQgLT4KICAgICAgICAgICAgICAgIHZlcmlmeVppcFJlYWRhYmxlKGlucHV0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIG9wZW5TYXZlZElucHV0U3RyZWFtKHVyaTogVXJpKTogSW5wdXRTdHJlYW0gewogICAgICAgIHJldHVybiBpZiAodXJpLmlzQ29udGVudFNjaGVtZSgpKSB7CiAgICAgICAgICAgIGNvbnRleHQuY29udGVudFJlc29sdmVyLm9wZW5JbnB1dFN0cmVhbSh1cmkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgRmlsZSh1cmkucGF0aCA/OiB1cmkudG9TdHJpbmcoKSkuaW5wdXRTdHJlYW0oKQogICAgICAgIH0gPzogZXJyb3IoIk9wZW4gZXhwb3J0ZWQgZmlsZSBmYWlsZWQiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGlzWmlwRXhwb3J0KGZpbGVOYW1lOiBTdHJpbmcsIGNvbnRlbnRUeXBlOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gZmlsZU5hbWUuZW5kc1dpdGgoIi56aXAiLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfHwKICAgICAgICAgICAgY29udGVudFR5cGUuY29udGFpbnMoInppcCIsIGlnbm9yZUNhc2UgPSB0cnVlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHZlcmlmeVppcFJlYWRhYmxlKGlucHV0OiBJbnB1dFN0cmVhbSkgewogICAgICAgIHZhciBlbnRyaWVzID0gMAogICAgICAgIHZhbCBidWZmZXIgPSBCeXRlQXJyYXkoREVGQVVMVF9CVUZGRVJfU0laRSkKICAgICAgICBaaXBJbnB1dFN0cmVhbShCdWZmZXJlZElucHV0U3RyZWFtKGlucHV0KSkudXNlIHsgemlwIC0+CiAgICAgICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgICAgICB2YWwgZW50cnkgPSB6aXAubmV4dEVudHJ5ID86IGJyZWFrCiAgICAgICAgICAgICAgICBpZiAoIWVudHJ5LmlzRGlyZWN0b3J5KSBlbnRyaWVzKysKICAgICAgICAgICAgICAgIHdoaWxlICh6aXAucmVhZChidWZmZXIpID49IDApIHsKICAgICAgICAgICAgICAgICAgICAvLyBEcmFpbiBlYWNoIGVudHJ5IHNvIENSQyBhbmQgc3RyZWFtIHN0cnVjdHVyZSBhcmUgdmVyaWZpZWQuCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB6aXAuY2xvc2VFbnRyeSgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKGVudHJpZXMgPT0gMCkgewogICAgICAgICAgICBlcnJvcigiWmlwIHZhbGlkYXRpb24gZmFpbGVkIGFmdGVyIGV4cG9ydCIpCiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.ui.file
+
+import android.app.Application
+import android.net.Uri
+import androidx.documentfile.provider.DocumentFile
+import androidx.lifecycle.MutableLiveData
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.AppLog
+import io.legado.app.help.DirectLinkUpload
+import io.legado.app.utils.*
+
+import java.io.BufferedInputStream
+import java.io.File
+import java.io.InputStream
+import java.io.OutputStream
+import java.util.zip.ZipInputStream
+
+class HandleFileViewModel(application: Application) : BaseViewModel(application) {
+
+    val errorLiveData = MutableLiveData<String>()
+
+    fun upload(
+        fileName: String,
+        file: Any,
+        contentType: String,
+        success: (url: String) -> Unit
+    ) {
+        execute {
+            DirectLinkUpload.upLoad(fileName, file, contentType)
+        }.onSuccess {
+            success.invoke(it)
+        }.onError {
+            AppLog.put("上传文件失败\n${it.localizedMessage}", it)
+            it.printOnDebug()
+            errorLiveData.postValue(it.localizedMessage)
+        }
+    }
+
+    fun saveToLocal(
+        uri: Uri,
+        fileName: String,
+        data: Any,
+        contentType: String,
+        success: (uri: Uri) -> Unit
+    ) {
+        execute {
+            return@execute if (uri.isContentScheme()) {
+                val doc = DocumentFile.fromTreeUri(context, uri)!!
+                doc.findFile(fileName)?.delete()
+                val newDoc = doc.createFile(contentType.ifBlank { "application/octet-stream" }, fileName)
+                    ?: error("Create file failed")
+                runCatching {
+                    writeToUri(newDoc.uri, data)
+                    verifySavedFile(newDoc.uri, fileName, data, contentType)
+                }.onFailure {
+                    newDoc.delete()
+                    throw it
+                }
+                newDoc.uri
+            } else {
+                val file = File(uri.path ?: uri.toString())
+                val newFile = FileUtils.createFileWithReplace(File(file, fileName).absolutePath)
+                runCatching {
+                    writeToFile(newFile, data)
+                    verifySavedFile(Uri.fromFile(newFile), fileName, data, contentType)
+                }.onFailure {
+                    newFile.delete()
+                    throw it
+                }
+                Uri.fromFile(newFile)
+            }
+        }.onError {
+            it.printOnDebug()
+            errorLiveData.postValue(it.localizedMessage)
+        }.onSuccess {
+            success.invoke(it)
+        }
+    }
+
+    private fun Any.toSaveBytes(): ByteArray {
+        return when (this) {
+            is ByteArray -> this
+            is String -> toByteArray()
+            else -> GSON.toJson(this).toByteArray()
+        }
+    }
+
+    private fun writeToUri(uri: Uri, data: Any) {
+        openTruncatingOutputStream(uri).use { output ->
+            writeData(output, data)
+        }
+    }
+
+    private fun writeToFile(file: File, data: Any) {
+        file.outputStream().use { output ->
+            writeData(output, data)
+        }
+    }
+
+    private fun writeData(output: OutputStream, data: Any) {
+        if (data is File) {
+            data.inputStream().use { input ->
+                input.copyTo(output)
+            }
+        } else {
+            output.write(data.toSaveBytes())
+        }
+        output.flush()
+    }
+
+    private fun openTruncatingOutputStream(uri: Uri): OutputStream {
+        sequenceOf("rwt", "wt", "w").forEach { mode ->
+            runCatching {
+                context.contentResolver.openOutputStream(uri, mode)
+            }.getOrNull()?.let {
+                return it
+            }
+        }
+        return context.contentResolver.openOutputStream(uri)
+            ?: error("Open export output failed")
+    }
+
+    private fun verifySavedFile(uri: Uri, fileName: String, data: Any, contentType: String) {
+        if (data is File) {
+            val savedLength = if (uri.isContentScheme()) {
+                DocumentFile.fromSingleUri(context, uri)?.length() ?: -1L
+            } else {
+                File(uri.path ?: return).length()
+            }
+            if (savedLength > 0L && savedLength != data.length()) {
+                error("Export size mismatch: expected ${data.length()}, actual $savedLength")
+            }
+        }
+        if (isZipExport(fileName, contentType)) {
+            openSavedInputStream(uri).use { input ->
+                verifyZipReadable(input)
+            }
+        }
+    }
+
+    private fun openSavedInputStream(uri: Uri): InputStream {
+        return if (uri.isContentScheme()) {
+            context.contentResolver.openInputStream(uri)
+        } else {
+            File(uri.path ?: uri.toString()).inputStream()
+        } ?: error("Open exported file failed")
+    }
+
+    private fun isZipExport(fileName: String, contentType: String): Boolean {
+        return fileName.endsWith(".zip", ignoreCase = true) ||
+            contentType.contains("zip", ignoreCase = true)
+    }
+
+    private fun verifyZipReadable(input: InputStream) {
+        var entries = 0
+        val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
+        ZipInputStream(BufferedInputStream(input)).use { zip ->
+            while (true) {
+                val entry = zip.nextEntry ?: break
+                if (!entry.isDirectory) entries++
+                while (zip.read(buffer) >= 0) {
+                    // Drain each entry so CRC and stream structure are verified.
+                }
+                zip.closeEntry()
+            }
+        }
+        if (entries == 0) {
+            error("Zip validation failed after export")
+        }
+    }
+
+}

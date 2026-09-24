@@ -1,1 +1,131 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlCgppbnRlcm5hbCBkYXRhIGNsYXNzIFN0eWxlZExvdHRpZUpzb24oCiAgICB2YWwganNvbjogU3RyaW5nLAogICAgdmFsIGNvbXBvc2l0aW9uU2l6ZTogTG90dGllRGVjb2RlU2l6ZT8KKQoKaW50ZXJuYWwgb2JqZWN0IEFkdmFuY2VkVGl0bGVMb3R0aWVLZXlzIHsKCiAgICBjb25zdCB2YWwgTUFYX1NUWUxBQkxFX0pTT05fQ0hBUlMgPSA1MTIgKiAxMDI0CiAgICBjb25zdCB2YWwgTUFYX1NUWUxBQkxFX0pTT05fVVRGOF9CWVRFUyA9IDUxMiAqIDEwMjQKCiAgICBmdW4gY2FuQXBwbHlGYWxsYmFja1N0eWxlKHJhd0pzb246IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIGlmIChyYXdKc29uLmxlbmd0aCA+IE1BWF9TVFlMQUJMRV9KU09OX0NIQVJTKSByZXR1cm4gZmFsc2UKICAgICAgICB2YXIgYnl0ZXMgPSAwCiAgICAgICAgdmFyIGluZGV4ID0gMAogICAgICAgIHdoaWxlIChpbmRleCA8IHJhd0pzb24ubGVuZ3RoKSB7CiAgICAgICAgICAgIHZhbCBjaGFyID0gcmF3SnNvbltpbmRleF0KICAgICAgICAgICAgYnl0ZXMgKz0gd2hlbiB7CiAgICAgICAgICAgICAgICBjaGFyLmNvZGUgPD0gMHg3ZiAtPiAxCiAgICAgICAgICAgICAgICBjaGFyLmNvZGUgPD0gMHg3ZmYgLT4gMgogICAgICAgICAgICAgICAgQ2hhcmFjdGVyLmlzSGlnaFN1cnJvZ2F0ZShjaGFyKSAmJgogICAgICAgICAgICAgICAgICAgIGluZGV4ICsgMSA8IHJhd0pzb24ubGVuZ3RoICYmCiAgICAgICAgICAgICAgICAgICAgQ2hhcmFjdGVyLmlzTG93U3Vycm9nYXRlKHJhd0pzb25baW5kZXggKyAxXSkgLT4gewogICAgICAgICAgICAgICAgICAgIGluZGV4KysKICAgICAgICAgICAgICAgICAgICA0CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBlbHNlIC0+IDMKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoYnl0ZXMgPiBNQVhfU1RZTEFCTEVfSlNPTl9VVEY4X0JZVEVTKSByZXR1cm4gZmFsc2UKICAgICAgICAgICAgaW5kZXgrKwogICAgICAgIH0KICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIGZ1biBzdHlsZWRKc29uKHJhd0pzb246IFN0cmluZywgZmFsbGJhY2tDb2xvcjogSW50LCB0ZXh0U2NhbGVCaXRzOiBJbnQpOiBTdHJpbmcgewogICAgICAgIHJldHVybiAiYWR2YW5jZWRfdGl0bGVfc3R5bGU6IiArCiAgICAgICAgICAgIExvdHRpZUltYWdlTWVtb3J5UG9saWN5LnNvdXJjZVNoYTI1NihyYXdKc29uKSArCiAgICAgICAgICAgICI6JGZhbGxiYWNrQ29sb3I6JHRleHRTY2FsZUJpdHMiCiAgICB9CgogICAgZnVuIGNvbXBvc2l0aW9uKHN0eWxlZEpzb246IFN0cmluZywgdmlld1dpZHRoOiBJbnQsIHZpZXdIZWlnaHQ6IEludCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuICJhZHZhbmNlZF90aXRsZToiICsKICAgICAgICAgICAgTG90dGllSW1hZ2VNZW1vcnlQb2xpY3kuc291cmNlU2hhMjU2KHN0eWxlZEpzb24pICsKICAgICAgICAgICAgIjokdmlld1dpZHRoOiR2aWV3SGVpZ2h0IgogICAgfQp9CgovKiogQWNjZXNzLW9yZGVyZWQgY2FjaGUgYm91bmRlZCBieSBib3RoIGNoYXJhY3RlciBjb3VudCBhbmQgc2VyaWFsaXplZCBVVEYtOCBzaXplLiAqLwppbnRlcm5hbCBjbGFzcyBTdHlsZWRMb3R0aWVKc29uQ2FjaGUoCiAgICBwcml2YXRlIHZhbCBtYXhDaGFyczogSW50LAogICAgcHJpdmF0ZSB2YWwgbWF4VXRmOEJ5dGVzOiBJbnQsCiAgICBwcml2YXRlIHZhbCBtYXhFbnRyeUNoYXJzOiBJbnQgPSBtYXhDaGFycyAvIDIsCiAgICBwcml2YXRlIHZhbCBtYXhFbnRyeVV0ZjhCeXRlczogSW50ID0gbWF4VXRmOEJ5dGVzIC8gMgopIHsKCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgRW50cnkoCiAgICAgICAgdmFsIHZhbHVlOiBTdHlsZWRMb3R0aWVKc29uLAogICAgICAgIHZhbCBjaGFyczogSW50LAogICAgICAgIHZhbCB1dGY4Qnl0ZXM6IEludAogICAgKQoKICAgIHByaXZhdGUgdmFsIGVudHJpZXMgPSBMaW5rZWRIYXNoTWFwPFN0cmluZywgRW50cnk+KDgsIDAuNzVmLCB0cnVlKQogICAgcHJpdmF0ZSB2YXIgY2hhckNvdW50ID0gMAogICAgcHJpdmF0ZSB2YXIgdXRmOEJ5dGVDb3VudCA9IDAKCiAgICBpbml0IHsKICAgICAgICByZXF1aXJlKG1heENoYXJzID4gMCAmJiBtYXhVdGY4Qnl0ZXMgPiAwKQogICAgICAgIHJlcXVpcmUobWF4RW50cnlDaGFycyBpbiAxLi5tYXhDaGFycykKICAgICAgICByZXF1aXJlKG1heEVudHJ5VXRmOEJ5dGVzIGluIDEuLm1heFV0ZjhCeXRlcykKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBvcGVyYXRvciBmdW4gZ2V0KGtleTogU3RyaW5nKTogU3R5bGVkTG90dGllSnNvbj8gPSBlbnRyaWVzW2tleV0/LnZhbHVlCgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIHB1dChrZXk6IFN0cmluZywgdmFsdWU6IFN0eWxlZExvdHRpZUpzb24pOiBCb29sZWFuIHsKICAgICAgICB2YWwgY2hhcnMgPSB2YWx1ZS5qc29uLmxlbmd0aAogICAgICAgIHZhbCB1dGY4Qnl0ZXMgPSB1dGY4U2l6ZSh2YWx1ZS5qc29uLCBtYXhFbnRyeVV0ZjhCeXRlcykKICAgICAgICBlbnRyaWVzLnJlbW92ZShrZXkpPy5sZXQoOjpzdWJ0cmFjdCkKICAgICAgICBpZiAoY2hhcnMgPiBtYXhFbnRyeUNoYXJzIHx8IHV0ZjhCeXRlcyA+IG1heEVudHJ5VXRmOEJ5dGVzKSByZXR1cm4gZmFsc2UKCiAgICAgICAgd2hpbGUgKGVudHJpZXMuaXNOb3RFbXB0eSgpICYmCiAgICAgICAgICAgIChjaGFyQ291bnQgKyBjaGFycyA+IG1heENoYXJzIHx8IHV0ZjhCeXRlQ291bnQgKyB1dGY4Qnl0ZXMgPiBtYXhVdGY4Qnl0ZXMpCiAgICAgICAgKSB7CiAgICAgICAgICAgIHZhbCBlbGRlc3QgPSBlbnRyaWVzLmVudHJpZXMuaXRlcmF0b3IoKS5uZXh0KCkKICAgICAgICAgICAgZW50cmllcy5yZW1vdmUoZWxkZXN0LmtleSkKICAgICAgICAgICAgc3VidHJhY3QoZWxkZXN0LnZhbHVlKQogICAgICAgIH0KICAgICAgICBlbnRyaWVzW2tleV0gPSBFbnRyeSh2YWx1ZSwgY2hhcnMsIHV0ZjhCeXRlcykKICAgICAgICBjaGFyQ291bnQgKz0gY2hhcnMKICAgICAgICB1dGY4Qnl0ZUNvdW50ICs9IHV0ZjhCeXRlcwogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGNsZWFyKCkgewogICAgICAgIGVudHJpZXMuY2xlYXIoKQogICAgICAgIGNoYXJDb3VudCA9IDAKICAgICAgICB1dGY4Qnl0ZUNvdW50ID0gMAogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGludGVybmFsIGZ1biBzdGF0cygpOiBUcmlwbGU8SW50LCBJbnQsIEludD4gPSBUcmlwbGUoZW50cmllcy5zaXplLCBjaGFyQ291bnQsIHV0ZjhCeXRlQ291bnQpCgogICAgcHJpdmF0ZSBmdW4gc3VidHJhY3QoZW50cnk6IEVudHJ5KSB7CiAgICAgICAgY2hhckNvdW50IC09IGVudHJ5LmNoYXJzCiAgICAgICAgdXRmOEJ5dGVDb3VudCAtPSBlbnRyeS51dGY4Qnl0ZXMKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1dGY4U2l6ZSh2YWx1ZTogU3RyaW5nLCBzdG9wQWZ0ZXI6IEludCk6IEludCB7CiAgICAgICAgdmFyIGJ5dGVzID0gMEwKICAgICAgICB2YXIgaW5kZXggPSAwCiAgICAgICAgd2hpbGUgKGluZGV4IDwgdmFsdWUubGVuZ3RoICYmIGJ5dGVzIDw9IHN0b3BBZnRlcikgewogICAgICAgICAgICB2YWwgY2hhciA9IHZhbHVlW2luZGV4XQogICAgICAgICAgICBieXRlcyArPSB3aGVuIHsKICAgICAgICAgICAgICAgIGNoYXIuY29kZSA8PSAweDdmIC0+IDEKICAgICAgICAgICAgICAgIGNoYXIuY29kZSA8PSAweDdmZiAtPiAyCiAgICAgICAgICAgICAgICBDaGFyYWN0ZXIuaXNIaWdoU3Vycm9nYXRlKGNoYXIpICYmCiAgICAgICAgICAgICAgICAgICAgaW5kZXggKyAxIDwgdmFsdWUubGVuZ3RoICYmCiAgICAgICAgICAgICAgICAgICAgQ2hhcmFjdGVyLmlzTG93U3Vycm9nYXRlKHZhbHVlW2luZGV4ICsgMV0pIC0+IHsKICAgICAgICAgICAgICAgICAgICBpbmRleCsrCiAgICAgICAgICAgICAgICAgICAgNAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZWxzZSAtPiAzCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaW5kZXgrKwogICAgICAgIH0KICAgICAgICByZXR1cm4gYnl0ZXMuY29lcmNlQXRNb3N0KEludC5NQVhfVkFMVUUudG9Mb25nKCkpLnRvSW50KCkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.page
+
+internal data class StyledLottieJson(
+    val json: String,
+    val compositionSize: LottieDecodeSize?
+)
+
+internal object AdvancedTitleLottieKeys {
+
+    const val MAX_STYLABLE_JSON_CHARS = 512 * 1024
+    const val MAX_STYLABLE_JSON_UTF8_BYTES = 512 * 1024
+
+    fun canApplyFallbackStyle(rawJson: String): Boolean {
+        if (rawJson.length > MAX_STYLABLE_JSON_CHARS) return false
+        var bytes = 0
+        var index = 0
+        while (index < rawJson.length) {
+            val char = rawJson[index]
+            bytes += when {
+                char.code <= 0x7f -> 1
+                char.code <= 0x7ff -> 2
+                Character.isHighSurrogate(char) &&
+                    index + 1 < rawJson.length &&
+                    Character.isLowSurrogate(rawJson[index + 1]) -> {
+                    index++
+                    4
+                }
+                else -> 3
+            }
+            if (bytes > MAX_STYLABLE_JSON_UTF8_BYTES) return false
+            index++
+        }
+        return true
+    }
+
+    fun styledJson(rawJson: String, fallbackColor: Int, textScaleBits: Int): String {
+        return "advanced_title_style:" +
+            LottieImageMemoryPolicy.sourceSha256(rawJson) +
+            ":$fallbackColor:$textScaleBits"
+    }
+
+    fun composition(styledJson: String, viewWidth: Int, viewHeight: Int): String {
+        return "advanced_title:" +
+            LottieImageMemoryPolicy.sourceSha256(styledJson) +
+            ":$viewWidth:$viewHeight"
+    }
+}
+
+/** Access-ordered cache bounded by both character count and serialized UTF-8 size. */
+internal class StyledLottieJsonCache(
+    private val maxChars: Int,
+    private val maxUtf8Bytes: Int,
+    private val maxEntryChars: Int = maxChars / 2,
+    private val maxEntryUtf8Bytes: Int = maxUtf8Bytes / 2
+) {
+
+    private data class Entry(
+        val value: StyledLottieJson,
+        val chars: Int,
+        val utf8Bytes: Int
+    )
+
+    private val entries = LinkedHashMap<String, Entry>(8, 0.75f, true)
+    private var charCount = 0
+    private var utf8ByteCount = 0
+
+    init {
+        require(maxChars > 0 && maxUtf8Bytes > 0)
+        require(maxEntryChars in 1..maxChars)
+        require(maxEntryUtf8Bytes in 1..maxUtf8Bytes)
+    }
+
+    @Synchronized
+    operator fun get(key: String): StyledLottieJson? = entries[key]?.value
+
+    @Synchronized
+    fun put(key: String, value: StyledLottieJson): Boolean {
+        val chars = value.json.length
+        val utf8Bytes = utf8Size(value.json, maxEntryUtf8Bytes)
+        entries.remove(key)?.let(::subtract)
+        if (chars > maxEntryChars || utf8Bytes > maxEntryUtf8Bytes) return false
+
+        while (entries.isNotEmpty() &&
+            (charCount + chars > maxChars || utf8ByteCount + utf8Bytes > maxUtf8Bytes)
+        ) {
+            val eldest = entries.entries.iterator().next()
+            entries.remove(eldest.key)
+            subtract(eldest.value)
+        }
+        entries[key] = Entry(value, chars, utf8Bytes)
+        charCount += chars
+        utf8ByteCount += utf8Bytes
+        return true
+    }
+
+    @Synchronized
+    fun clear() {
+        entries.clear()
+        charCount = 0
+        utf8ByteCount = 0
+    }
+
+    @Synchronized
+    internal fun stats(): Triple<Int, Int, Int> = Triple(entries.size, charCount, utf8ByteCount)
+
+    private fun subtract(entry: Entry) {
+        charCount -= entry.chars
+        utf8ByteCount -= entry.utf8Bytes
+    }
+
+    private fun utf8Size(value: String, stopAfter: Int): Int {
+        var bytes = 0L
+        var index = 0
+        while (index < value.length && bytes <= stopAfter) {
+            val char = value[index]
+            bytes += when {
+                char.code <= 0x7f -> 1
+                char.code <= 0x7ff -> 2
+                Character.isHighSurrogate(char) &&
+                    index + 1 < value.length &&
+                    Character.isLowSurrogate(value[index + 1]) -> {
+                    index++
+                    4
+                }
+                else -> 3
+            }
+            index++
+        }
+        return bytes.coerceAtMost(Int.MAX_VALUE.toLong()).toInt()
+    }
+}

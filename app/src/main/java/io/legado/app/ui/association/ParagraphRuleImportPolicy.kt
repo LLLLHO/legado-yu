@@ -1,1 +1,53 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlBhcmFncmFwaFJ1bGUKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgoKb2JqZWN0IFBhcmFncmFwaFJ1bGVJbXBvcnRQb2xpY3kgewogICAgY29uc3QgdmFsIE1BWF9FRElUQUJMRV9CWVRFUyA9IDRMICogMTAyNEwgKiAxMDI0TAogICAgY29uc3QgdmFsIE1BWF9QQUNLQUdFX0JZVEVTID0gMTZMICogMTAyNEwgKiAxMDI0TAoKICAgIGZ1biByZXF1aXJlUGFja2FnZUZpbGUoZmlsZTogRmlsZSkgewogICAgICAgIGlmICghZmlsZS5pc0ZpbGUgfHwgZmlsZS5sZW5ndGgoKSAhaW4gMS4uTUFYX1BBQ0tBR0VfQllURVMpIHsKICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIlBhcmFncmFwaCBydWxlIHBhY2thZ2UgZXhjZWVkcyB0aGUgMTYgTWlCIHNhZmV0eSBsaW1pdCIpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biByZXF1aXJlUGFja2FnZVRleHQocmF3OiBTdHJpbmcpIHsKICAgICAgICBpZiAocmF3LmlzRW1wdHkoKSB8fCB1dGY4Qnl0ZUNvdW50KHJhdywgTUFYX1BBQ0tBR0VfQllURVMpID4gTUFYX1BBQ0tBR0VfQllURVMpIHsKICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIlBhcmFncmFwaCBydWxlIHBhY2thZ2UgZXhjZWVkcyB0aGUgMTYgTWlCIHNhZmV0eSBsaW1pdCIpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBpc0VkaXRhYmxlKHJ1bGU6IFBhcmFncmFwaFJ1bGUpOiBCb29sZWFuIHsKICAgICAgICB2YXIgdG90YWwgPSAwTAogICAgICAgIGZvciAodmFsdWUgaW4gbGlzdE9mKHJ1bGUubmFtZSwgcnVsZS5zY3JpcHQsIHJ1bGUuanNMaWIsIHJ1bGUubG9naW5VaSwgcnVsZS5sb2dpblVybCkpIHsKICAgICAgICAgICAgdG90YWwgKz0gdXRmOEJ5dGVDb3VudCh2YWx1ZSwgTUFYX0VESVRBQkxFX0JZVEVTIC0gdG90YWwpCiAgICAgICAgICAgIGlmICh0b3RhbCA+IE1BWF9FRElUQUJMRV9CWVRFUykgcmV0dXJuIGZhbHNlCiAgICAgICAgfQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgaW50ZXJuYWwgZnVuIHV0ZjhCeXRlQ291bnQodmFsdWU6IFN0cmluZywgc3RvcEFmdGVyOiBMb25nID0gTG9uZy5NQVhfVkFMVUUpOiBMb25nIHsKICAgICAgICB2YXIgYnl0ZXMgPSAwTAogICAgICAgIHZhciBpbmRleCA9IDAKICAgICAgICB3aGlsZSAoaW5kZXggPCB2YWx1ZS5sZW5ndGgpIHsKICAgICAgICAgICAgdmFsIGNoYXIgPSB2YWx1ZVtpbmRleF0KICAgICAgICAgICAgYnl0ZXMgKz0gd2hlbiB7CiAgICAgICAgICAgICAgICBjaGFyLmNvZGUgPCAweDgwIC0+IDEKICAgICAgICAgICAgICAgIGNoYXIuY29kZSA8IDB4ODAwIC0+IDIKICAgICAgICAgICAgICAgIGNoYXIuaXNIaWdoU3Vycm9nYXRlKCkgJiYKICAgICAgICAgICAgICAgICAgICBpbmRleCArIDEgPCB2YWx1ZS5sZW5ndGggJiYKICAgICAgICAgICAgICAgICAgICB2YWx1ZVtpbmRleCArIDFdLmlzTG93U3Vycm9nYXRlKCkgLT4gewogICAgICAgICAgICAgICAgICAgIGluZGV4KysKICAgICAgICAgICAgICAgICAgICA0CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBlbHNlIC0+IDMKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoYnl0ZXMgPiBzdG9wQWZ0ZXIpIHJldHVybiBieXRlcwogICAgICAgICAgICBpbmRleCsrCiAgICAgICAgfQogICAgICAgIHJldHVybiBieXRlcwogICAgfQp9Cg==
+package io.legado.app.ui.association
+
+import io.legado.app.data.entities.ParagraphRule
+import java.io.File
+import java.io.IOException
+
+object ParagraphRuleImportPolicy {
+    const val MAX_EDITABLE_BYTES = 4L * 1024L * 1024L
+    const val MAX_PACKAGE_BYTES = 16L * 1024L * 1024L
+
+    fun requirePackageFile(file: File) {
+        if (!file.isFile || file.length() !in 1..MAX_PACKAGE_BYTES) {
+            throw IOException("Paragraph rule package exceeds the 16 MiB safety limit")
+        }
+    }
+
+    fun requirePackageText(raw: String) {
+        if (raw.isEmpty() || utf8ByteCount(raw, MAX_PACKAGE_BYTES) > MAX_PACKAGE_BYTES) {
+            throw IOException("Paragraph rule package exceeds the 16 MiB safety limit")
+        }
+    }
+
+    fun isEditable(rule: ParagraphRule): Boolean {
+        var total = 0L
+        for (value in listOf(rule.name, rule.script, rule.jsLib, rule.loginUi, rule.loginUrl)) {
+            total += utf8ByteCount(value, MAX_EDITABLE_BYTES - total)
+            if (total > MAX_EDITABLE_BYTES) return false
+        }
+        return true
+    }
+
+    internal fun utf8ByteCount(value: String, stopAfter: Long = Long.MAX_VALUE): Long {
+        var bytes = 0L
+        var index = 0
+        while (index < value.length) {
+            val char = value[index]
+            bytes += when {
+                char.code < 0x80 -> 1
+                char.code < 0x800 -> 2
+                char.isHighSurrogate() &&
+                    index + 1 < value.length &&
+                    value[index + 1].isLowSurrogate() -> {
+                    index++
+                    4
+                }
+                else -> 3
+            }
+            if (bytes > stopAfter) return bytes
+            index++
+        }
+        return bytes
+    }
+}

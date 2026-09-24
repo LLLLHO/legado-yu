@@ -1,1 +1,73 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IGFuZHJvaWQudGV4dC5MYXlvdXQKaW1wb3J0IGFuZHJvaWQudGV4dC5UZXh0UGFpbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmxheW91dC5FcHViQ29yZUxheW91dENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUubGF5b3V0LkVwdWJSZWFkZXJDaHJvbWVDb25maWcKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IG9yZy5qdW5pdC5ydW5uZXIuUnVuV2l0aAppbXBvcnQgb3JnLnJvYm9sZWN0cmljLlJvYm9sZWN0cmljVGVzdFJ1bm5lcgppbXBvcnQgb3JnLnJvYm9sZWN0cmljLmFubm90YXRpb24uQ29uZmlnCgpAUnVuV2l0aChSb2JvbGVjdHJpY1Rlc3RSdW5uZXI6OmNsYXNzKQpAQ29uZmlnKG1hbmlmZXN0ID0gQ29uZmlnLk5PTkUsIHNkayA9IFsyOF0sIGFwcGxpY2F0aW9uID0gYW5kcm9pZC5hcHAuQXBwbGljYXRpb246OmNsYXNzKQpjbGFzcyBFcHViVGVtcGxhdGVMYXlvdXRQb2xpY3lUZXN0IHsKICAgIHByaXZhdGUgdmFsIHRlbXBsYXRlID0gRXB1YlJlYWRlclRlbXBsYXRlKGlkID0gInRlc3QiLCBuYW1lID0gIlRlc3QiLAogICAgICAgIGZpcnN0UGFnZUh0bWwgPSAiPG1haW4gZGF0YS1yZWFkZXItZmxvdz0nYm9keSc+PC9tYWluPiIsCiAgICAgICAgb3RoZXJQYWdlSHRtbCA9ICI8bWFpbiBkYXRhLXJlYWRlci1mbG93PSdib2R5Jz48L21haW4+IiwgY3NzID0gIiIsIGphdmFzY3JpcHQgPSAiIikKCiAgICBwcml2YXRlIGZ1biBjb25maWcoKSA9IEVwdWJDb3JlTGF5b3V0Q29uZmlnKAogICAgICAgIHBhZ2VXaWR0aFB4ID0gMTA4MCwgcGFnZUhlaWdodFB4ID0gMjIwMCwgdGV4dFBhaW50ID0gVGV4dFBhaW50KCksCiAgICAgICAgcGFkZGluZ0xlZnRQeCA9IDcwLCBwYWRkaW5nVG9wUHggPSA5MCwgcmVhZGVyUGFkZGluZ0xlZnRQeCA9IDEyMCwgcmVhZGVyUGFkZGluZ0JvdHRvbVB4ID0gMTUwLAogICAgICAgIHJlYWRlclNhZmVJbnNldFRvcFB4ID0gMzYsIHJlYWRlclNhZmVJbnNldFJpZ2h0UHggPSAxOCwKICAgICAgICBwYXJhZ3JhcGhTcGFjaW5nUHggPSAxMDBmLCBwYXJhZ3JhcGhJbmRlbnRQeCA9IDIwMGYsCiAgICAgICAgcmVhZGVyRm9udFVybCA9ICJodHRwczovL2VwdWIubG9jYWwvb2xkLWZvbnQiLCByZWFkZXJGb250UGF0aCA9ICIvb2xkL2ZvbnQudHRmIiwKICAgICAgICByZWFkZXJGb250UmV2aXNpb24gPSAib2xkIiwgcmVhZGVyRm9udE92ZXJyaWRlUHVibGlzaGVyID0gdHJ1ZSwKICAgICAgICB0ZXh0Rm9udFdlaWdodCA9IDkwMCwgdGV4dEZvbnRJdGFsaWMgPSB0cnVlLCBhbGlnbm1lbnQgPSBMYXlvdXQuQWxpZ25tZW50LkFMSUdOX0NFTlRFUiwKICAgICAgICB0ZXh0RnVsbEp1c3RpZnkgPSB0cnVlLCB0ZXh0Qm90dG9tSnVzdGlmeSA9IHRydWUsIGxpbmVIZWlnaHRQeCA9IDBmLAogICAgICAgIHJlYWRlckJhY2tncm91bmRJbWFnZSA9IHRydWUsIGJhY2tncm91bmRDb2xvciA9IDB4ZmYwMGZmMDAudG9JbnQoKSwgc2Nyb2xsTW9kZSA9IHRydWUsCiAgICAgICAgcmVhZGVyVGVtcGxhdGUgPSB0ZW1wbGF0ZQogICAgKQoKICAgIEBUZXN0IGZ1biBgdGVtcGxhdGUgaXNvbGF0aW9uIGtlZXBzIG5hdmlnYXRpb24gYW5kIGRldmljZSBib3VuZHMgd2hpbGUgZHJvcHBpbmcgdGhlIHJlYWRlciB0aGVtZWAoKSB7CiAgICAgICAgdmFsIHNvdXJjZSA9IGNvbmZpZygpCiAgICAgICAgdmFsIGlzb2xhdGVkID0gRXB1YlRlbXBsYXRlTGF5b3V0UG9saWN5Lmlzb2xhdGUoc291cmNlLCAzZikKICAgICAgICBhc3NlcnRFcXVhbHMoc291cmNlLnBhZ2VXaWR0aFB4LCBpc29sYXRlZC5wYWdlV2lkdGhQeCkKICAgICAgICBhc3NlcnRFcXVhbHMoc291cmNlLnBhZ2VIZWlnaHRQeCwgaXNvbGF0ZWQucGFnZUhlaWdodFB4KQogICAgICAgIGFzc2VydEVxdWFscygzNiwgaXNvbGF0ZWQucmVhZGVyU2FmZUluc2V0VG9wUHgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDE4LCBpc29sYXRlZC5yZWFkZXJTYWZlSW5zZXRSaWdodFB4KQogICAgICAgIGFzc2VydEVxdWFscyh0ZW1wbGF0ZSwgaXNvbGF0ZWQucmVhZGVyVGVtcGxhdGUpCiAgICAgICAgYXNzZXJ0VHJ1ZShpc29sYXRlZC5zY3JvbGxNb2RlKQogICAgICAgIGFzc2VydEVxdWFscygwLCBpc29sYXRlZC5ob3Jpem9udGFsUGFkZGluZ1B4KQogICAgICAgIGFzc2VydEVxdWFscygwLCBpc29sYXRlZC52ZXJ0aWNhbFBhZGRpbmdQeCkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgaXNvbGF0ZWQucmVhZGVyUGFkZGluZ0xlZnRQeCkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgaXNvbGF0ZWQucmVhZGVyUGFkZGluZ0JvdHRvbVB4KQogICAgICAgIGFzc2VydEVxdWFscyhzb3VyY2UucGFnZVdpZHRoUHgsIGlzb2xhdGVkLmNvbnRlbnRXaWR0aFB4KQogICAgICAgIGFzc2VydEVxdWFscyhzb3VyY2UucGFnZUhlaWdodFB4LCBpc29sYXRlZC5jb250ZW50SGVpZ2h0UHgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJSZWFkZXJDaHJvbWVDb25maWcuRElTQUJMRUQsIGlzb2xhdGVkLnJlYWRlckNocm9tZSkKICAgICAgICBhc3NlcnRGYWxzZShpc29sYXRlZC50ZXh0Qm90dG9tSnVzdGlmeSkKICAgICAgICBhc3NlcnRGYWxzZShpc29sYXRlZC50ZXh0RnVsbEp1c3RpZnkpCiAgICAgICAgYXNzZXJ0RmFsc2UoaXNvbGF0ZWQucmVhZGVyQmFja2dyb3VuZEltYWdlKQogICAgICAgIGFzc2VydEZhbHNlKGlzb2xhdGVkLnJlYWRlckZvbnRPdmVycmlkZVB1Ymxpc2hlcikKICAgICAgICBhc3NlcnROdWxsKGlzb2xhdGVkLnJlYWRlckZvbnRVcmwpCiAgICAgICAgYXNzZXJ0TnVsbChpc29sYXRlZC5yZWFkZXJGb250UGF0aCkKICAgICAgICBhc3NlcnROdWxsKGlzb2xhdGVkLnJlYWRlckZvbnRSZXZpc2lvbikKICAgICAgICBhc3NlcnROb3RFcXVhbHMoc291cmNlLmJhY2tncm91bmRDb2xvciwgaXNvbGF0ZWQuYmFja2dyb3VuZENvbG9yKQogICAgICAgIGFzc2VydEVxdWFscyg1NGYsIGlzb2xhdGVkLnRleHRQYWludC50ZXh0U2l6ZSwgLjAxZikKICAgICAgICBhc3NlcnRFcXVhbHMoNDAwLCBpc29sYXRlZC50ZXh0Rm9udFdlaWdodCkKICAgICAgICBhc3NlcnRGYWxzZShpc29sYXRlZC50ZXh0Rm9udEl0YWxpYykKICAgIH0KCiAgICBAVGVzdCBmdW4gYG9yZGluYXJ5IGFuZCBwdWJsaXNoZXIgbGF5b3V0cyBrZWVwIHRoZWlyIGNvbmZpZ3VyYXRpb25gKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSBjb25maWcoKS5jb3B5KHJlYWRlclRlbXBsYXRlID0gbnVsbCkKICAgICAgICBhc3NlcnRTYW1lKHNvdXJjZSwgRXB1YlRlbXBsYXRlTGF5b3V0UG9saWN5Lmlzb2xhdGUoc291cmNlLCAzZikpCiAgICB9CgogICAgQFRlc3QgZnVuIGBzY3JvbGwgdGVtcGxhdGUgZm9yY2VzIHNjcm9sbGluZyBldmVuIHdoZW4gZ2xvYmFsIHNldHRpbmdzIHVzZSBob3Jpem9udGFsIHR1cm5zYCgpIHsKICAgICAgICB2YWwgc291cmNlID0gY29uZmlnKCkuY29weShzY3JvbGxNb2RlID0gZmFsc2UsIHJlYWRlclRlbXBsYXRlID0gdGVtcGxhdGUuY29weSgKICAgICAgICAgICAgc2NoZW1hVmVyc2lvbiA9IDIsIHR5cGUgPSAic2Nyb2xsIiwgc2Nyb2xsSHRtbCA9ICI8bWFpbiBkYXRhLXJlYWRlci1mbG93PSdib2R5Jz48L21haW4+IikpCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViVGVtcGxhdGVMYXlvdXRQb2xpY3kuaXNvbGF0ZShzb3VyY2UsIDNmKS5zY3JvbGxNb2RlKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJUZW1wbGF0ZUxheW91dFBvbGljeS5pc29sYXRlKHNvdXJjZS5jb3B5KHJlYWRlclRlbXBsYXRlID0gdGVtcGxhdGUpLCAzZikuc2Nyb2xsTW9kZSkKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.template
+
+import android.text.Layout
+import android.text.TextPaint
+import io.legado.app.model.localBook.epubcore.layout.EpubCoreLayoutConfig
+import io.legado.app.model.localBook.epubcore.layout.EpubReaderChromeConfig
+import org.junit.Assert.*
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+
+@RunWith(RobolectricTestRunner::class)
+@Config(manifest = Config.NONE, sdk = [28], application = android.app.Application::class)
+class EpubTemplateLayoutPolicyTest {
+    private val template = EpubReaderTemplate(id = "test", name = "Test",
+        firstPageHtml = "<main data-reader-flow='body'></main>",
+        otherPageHtml = "<main data-reader-flow='body'></main>", css = "", javascript = "")
+
+    private fun config() = EpubCoreLayoutConfig(
+        pageWidthPx = 1080, pageHeightPx = 2200, textPaint = TextPaint(),
+        paddingLeftPx = 70, paddingTopPx = 90, readerPaddingLeftPx = 120, readerPaddingBottomPx = 150,
+        readerSafeInsetTopPx = 36, readerSafeInsetRightPx = 18,
+        paragraphSpacingPx = 100f, paragraphIndentPx = 200f,
+        readerFontUrl = "https://epub.local/old-font", readerFontPath = "/old/font.ttf",
+        readerFontRevision = "old", readerFontOverridePublisher = true,
+        textFontWeight = 900, textFontItalic = true, alignment = Layout.Alignment.ALIGN_CENTER,
+        textFullJustify = true, textBottomJustify = true, lineHeightPx = 0f,
+        readerBackgroundImage = true, backgroundColor = 0xff00ff00.toInt(), scrollMode = true,
+        readerTemplate = template
+    )
+
+    @Test fun `template isolation keeps navigation and device bounds while dropping the reader theme`() {
+        val source = config()
+        val isolated = EpubTemplateLayoutPolicy.isolate(source, 3f)
+        assertEquals(source.pageWidthPx, isolated.pageWidthPx)
+        assertEquals(source.pageHeightPx, isolated.pageHeightPx)
+        assertEquals(36, isolated.readerSafeInsetTopPx)
+        assertEquals(18, isolated.readerSafeInsetRightPx)
+        assertEquals(template, isolated.readerTemplate)
+        assertTrue(isolated.scrollMode)
+        assertEquals(0, isolated.horizontalPaddingPx)
+        assertEquals(0, isolated.verticalPaddingPx)
+        assertEquals(0, isolated.readerPaddingLeftPx)
+        assertEquals(0, isolated.readerPaddingBottomPx)
+        assertEquals(source.pageWidthPx, isolated.contentWidthPx)
+        assertEquals(source.pageHeightPx, isolated.contentHeightPx)
+        assertEquals(EpubReaderChromeConfig.DISABLED, isolated.readerChrome)
+        assertFalse(isolated.textBottomJustify)
+        assertFalse(isolated.textFullJustify)
+        assertFalse(isolated.readerBackgroundImage)
+        assertFalse(isolated.readerFontOverridePublisher)
+        assertNull(isolated.readerFontUrl)
+        assertNull(isolated.readerFontPath)
+        assertNull(isolated.readerFontRevision)
+        assertNotEquals(source.backgroundColor, isolated.backgroundColor)
+        assertEquals(54f, isolated.textPaint.textSize, .01f)
+        assertEquals(400, isolated.textFontWeight)
+        assertFalse(isolated.textFontItalic)
+    }
+
+    @Test fun `ordinary and publisher layouts keep their configuration`() {
+        val source = config().copy(readerTemplate = null)
+        assertSame(source, EpubTemplateLayoutPolicy.isolate(source, 3f))
+    }
+
+    @Test fun `scroll template forces scrolling even when global settings use horizontal turns`() {
+        val source = config().copy(scrollMode = false, readerTemplate = template.copy(
+            schemaVersion = 2, type = "scroll", scrollHtml = "<main data-reader-flow='body'></main>"))
+        assertTrue(EpubTemplateLayoutPolicy.isolate(source, 3f).scrollMode)
+        assertFalse(EpubTemplateLayoutPolicy.isolate(source.copy(readerTemplate = template), 3f).scrollMode)
+    }
+}

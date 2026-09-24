@@ -1,1 +1,35 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNlbGVjdG9yIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+CiAgICA8aXRlbSBhbmRyb2lkOnN0YXRlX3ByZXNzZWQ9InRydWUiPgogICAgICAgIDxsYXllci1saXN0PgogICAgICAgICAgICA8aXRlbT4KICAgICAgICAgICAgICAgIDxzaGFwZSBhbmRyb2lkOnNoYXBlPSJyZWN0YW5nbGUiPgogICAgICAgICAgICAgICAgICAgIDxjb3JuZXJzIGFuZHJvaWQ6dG9wTGVmdFJhZGl1cz0iQGRpbWVuL3VpX3BhbmVsX3JhZGl1cyIgYW5kcm9pZDp0b3BSaWdodFJhZGl1cz0iQGRpbWVuL3VpX3BhbmVsX3JhZGl1cyIgLz4KICAgICAgICAgICAgICAgICAgICA8c29saWQgYW5kcm9pZDpjb2xvcj0iQGNvbG9yL2JhY2tncm91bmRfY2FyZCIgLz4KICAgICAgICAgICAgICAgIDwvc2hhcGU+CiAgICAgICAgICAgIDwvaXRlbT4KICAgICAgICAgICAgPGl0ZW0gYW5kcm9pZDpncmF2aXR5PSJib3R0b20iIGFuZHJvaWQ6bGVmdD0iMTZkcCIgYW5kcm9pZDpyaWdodD0iMTZkcCI+CiAgICAgICAgICAgICAgICA8c2hhcGUgYW5kcm9pZDpzaGFwZT0icmVjdGFuZ2xlIj4KICAgICAgICAgICAgICAgICAgICA8c2l6ZSBhbmRyb2lkOmhlaWdodD0iMWRwIiAvPgogICAgICAgICAgICAgICAgICAgIDxzb2xpZCBhbmRyb2lkOmNvbG9yPSJAY29sb3IvYmdfZGl2aWRlcl9saW5lIiAvPgogICAgICAgICAgICAgICAgPC9zaGFwZT4KICAgICAgICAgICAgPC9pdGVtPgogICAgICAgIDwvbGF5ZXItbGlzdD4KICAgIDwvaXRlbT4KICAgIDxpdGVtPgogICAgICAgIDxsYXllci1saXN0PgogICAgICAgICAgICA8aXRlbT4KICAgICAgICAgICAgICAgIDxzaGFwZSBhbmRyb2lkOnNoYXBlPSJyZWN0YW5nbGUiPgogICAgICAgICAgICAgICAgICAgIDxjb3JuZXJzIGFuZHJvaWQ6dG9wTGVmdFJhZGl1cz0iQGRpbWVuL3VpX3BhbmVsX3JhZGl1cyIgYW5kcm9pZDp0b3BSaWdodFJhZGl1cz0iQGRpbWVuL3VpX3BhbmVsX3JhZGl1cyIgLz4KICAgICAgICAgICAgICAgICAgICA8c29saWQgYW5kcm9pZDpjb2xvcj0iQGNvbG9yL2JhY2tncm91bmRfY2FyZCIgLz4KICAgICAgICAgICAgICAgIDwvc2hhcGU+CiAgICAgICAgICAgIDwvaXRlbT4KICAgICAgICAgICAgPGl0ZW0gYW5kcm9pZDpncmF2aXR5PSJib3R0b20iIGFuZHJvaWQ6bGVmdD0iMTZkcCIgYW5kcm9pZDpyaWdodD0iMTZkcCI+CiAgICAgICAgICAgICAgICA8c2hhcGUgYW5kcm9pZDpzaGFwZT0icmVjdGFuZ2xlIj4KICAgICAgICAgICAgICAgICAgICA8c2l6ZSBhbmRyb2lkOmhlaWdodD0iMWRwIiAvPgogICAgICAgICAgICAgICAgICAgIDxzb2xpZCBhbmRyb2lkOmNvbG9yPSJAY29sb3IvYmdfZGl2aWRlcl9saW5lIiAvPgogICAgICAgICAgICAgICAgPC9zaGFwZT4KICAgICAgICAgICAgPC9pdGVtPgogICAgICAgIDwvbGF5ZXItbGlzdD4KICAgIDwvaXRlbT4KPC9zZWxlY3Rvcj4K
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:topLeftRadius="@dimen/ui_panel_radius" android:topRightRadius="@dimen/ui_panel_radius" />
+                    <solid android:color="@color/background_card" />
+                </shape>
+            </item>
+            <item android:gravity="bottom" android:left="16dp" android:right="16dp">
+                <shape android:shape="rectangle">
+                    <size android:height="1dp" />
+                    <solid android:color="@color/bg_divider_line" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <corners android:topLeftRadius="@dimen/ui_panel_radius" android:topRightRadius="@dimen/ui_panel_radius" />
+                    <solid android:color="@color/background_card" />
+                </shape>
+            </item>
+            <item android:gravity="bottom" android:left="16dp" android:right="16dp">
+                <shape android:shape="rectangle">
+                    <size android:height="1dp" />
+                    <solid android:color="@color/bg_divider_line" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

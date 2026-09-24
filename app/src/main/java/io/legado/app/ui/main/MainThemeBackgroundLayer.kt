@@ -1,1 +1,163 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4KCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuUHJlZmVyS2V5CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlRoZW1lCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5UaGVtZUNvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5Db21wb3NlVGhlbWVJbWFnZUxheWVyCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkNvbXBvc2VUaGVtZUltYWdlQ3JvcAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5Db21wb3NlVGhlbWVJbWFnZVN0YXRlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkZpbGVVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5JbWFnZVR5cGVVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5NRDVVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5leHRlcm5hbEZpbGVzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZJbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZlN0cmluZwppbXBvcnQgamF2YS5pby5GaWxlCgpAQ29tcG9zYWJsZQpmdW4gTWFpblRoZW1lQmFja2dyb3VuZExheWVyKAogICAgdmVyc2lvbjogSW50LAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIKKSB7CiAgICB2YWwgY29udGV4dCA9IExvY2FsQ29udGV4dC5jdXJyZW50CiAgICB2YWwgc2lnbmF0dXJlID0gcmVtZW1iZXIodmVyc2lvbiwgY29udGV4dCkgewogICAgICAgIE1haW5UaGVtZUJhY2tncm91bmRTdGF0ZS5zaWduYXR1cmUoY29udGV4dCkKICAgIH0KICAgIHZhbCBzdGF0ZSA9IHJlbWVtYmVyKHNpZ25hdHVyZSkgewogICAgICAgIE1haW5UaGVtZUJhY2tncm91bmRTdGF0ZS5mcm9tKHNpZ25hdHVyZSkKICAgIH0KICAgIENvbXBvc2VUaGVtZUltYWdlTGF5ZXIoCiAgICAgICAgc3RhdGUgPSBDb21wb3NlVGhlbWVJbWFnZVN0YXRlKAogICAgICAgICAgICBmaWxlID0gc3RhdGUuZmlsZSwKICAgICAgICAgICAgYW5pbWF0ZWQgPSBzdGF0ZS5hbmltYXRlZCAmJiBzdGF0ZS5ibHVyID09IDAsCiAgICAgICAgICAgIGNyb3AgPSBzdGF0ZS5jcm9wLAogICAgICAgICAgICBmYWxsYmFja0NvbG9yID0gc3RhdGUuZmFsbGJhY2tDb2xvcgogICAgICAgICksCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllcgogICAgKQp9CgpkYXRhIGNsYXNzIE1haW5UaGVtZUJhY2tncm91bmRTdGF0ZSgKICAgIHZhbCBmaWxlOiBGaWxlPywKICAgIHZhbCBhbmltYXRlZDogQm9vbGVhbiwKICAgIHZhbCBibHVyOiBJbnQsCiAgICB2YWwgY3JvcDogQ29tcG9zZVRoZW1lSW1hZ2VDcm9wPywKICAgIHZhbCBmYWxsYmFja0NvbG9yOiBJbnQKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gc2lnbmF0dXJlKGNvbnRleHQ6IENvbnRleHQpOiBNYWluVGhlbWVCYWNrZ3JvdW5kU2lnbmF0dXJlIHsKICAgICAgICAgICAgdmFsIGZhbGxiYWNrQ29sb3IgPSBUaGVtZUNvbmZpZy5nZXRGYWxsYmFja0JhY2tncm91bmRDb2xvcihjb250ZXh0KQogICAgICAgICAgICB2YWwgdGhlbWVNb2RlID0gVGhlbWVDb25maWcuZ2V0VGhlbWUoKQogICAgICAgICAgICBpZiAoQXBwQ29uZmlnLmlzRUlua01vZGUpIHsKICAgICAgICAgICAgICAgIHJldHVybiBNYWluVGhlbWVCYWNrZ3JvdW5kU2lnbmF0dXJlKAogICAgICAgICAgICAgICAgICAgIHRoZW1lTW9kZSA9IHRoZW1lTW9kZSwKICAgICAgICAgICAgICAgICAgICByYXdQYXRoID0gbnVsbCwKICAgICAgICAgICAgICAgICAgICByZXNvbHZlZFBhdGggPSBudWxsLAogICAgICAgICAgICAgICAgICAgIGZpbGVMZW5ndGggPSAwTCwKICAgICAgICAgICAgICAgICAgICBmaWxlTGFzdE1vZGlmaWVkID0gMEwsCiAgICAgICAgICAgICAgICAgICAgYmx1ciA9IDAsCiAgICAgICAgICAgICAgICAgICAgY3JvcCA9IG51bGwsCiAgICAgICAgICAgICAgICAgICAgZmFsbGJhY2tDb2xvciA9IGZhbGxiYWNrQ29sb3IsCiAgICAgICAgICAgICAgICAgICAgZUlua01vZGUgPSB0cnVlCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGltYWdlS2V5ID0gd2hlbiAodGhlbWVNb2RlKSB7CiAgICAgICAgICAgICAgICBUaGVtZS5MaWdodCAtPiBQcmVmZXJLZXkuYmdJbWFnZQogICAgICAgICAgICAgICAgVGhlbWUuRGFyayAtPiBQcmVmZXJLZXkuYmdJbWFnZU4KICAgICAgICAgICAgICAgIGVsc2UgLT4gcmV0dXJuIE1haW5UaGVtZUJhY2tncm91bmRTaWduYXR1cmUoCiAgICAgICAgICAgICAgICAgICAgdGhlbWVNb2RlID0gdGhlbWVNb2RlLAogICAgICAgICAgICAgICAgICAgIHJhd1BhdGggPSBudWxsLAogICAgICAgICAgICAgICAgICAgIHJlc29sdmVkUGF0aCA9IG51bGwsCiAgICAgICAgICAgICAgICAgICAgZmlsZUxlbmd0aCA9IDBMLAogICAgICAgICAgICAgICAgICAgIGZpbGVMYXN0TW9kaWZpZWQgPSAwTCwKICAgICAgICAgICAgICAgICAgICBibHVyID0gMCwKICAgICAgICAgICAgICAgICAgICBjcm9wID0gbnVsbCwKICAgICAgICAgICAgICAgICAgICBmYWxsYmFja0NvbG9yID0gZmFsbGJhY2tDb2xvciwKICAgICAgICAgICAgICAgICAgICBlSW5rTW9kZSA9IGZhbHNlCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGJsdXJLZXkgPSB3aGVuICh0aGVtZU1vZGUpIHsKICAgICAgICAgICAgICAgIFRoZW1lLkxpZ2h0IC0+IFByZWZlcktleS5iZ0ltYWdlQmx1cnJpbmcKICAgICAgICAgICAgICAgIFRoZW1lLkRhcmsgLT4gUHJlZmVyS2V5LmJnSW1hZ2VOQmx1cnJpbmcKICAgICAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBjcm9wS2V5ID0gd2hlbiAodGhlbWVNb2RlKSB7CiAgICAgICAgICAgICAgICBUaGVtZS5MaWdodCAtPiBQcmVmZXJLZXkuYmdJbWFnZUNyb3AKICAgICAgICAgICAgICAgIFRoZW1lLkRhcmsgLT4gUHJlZmVyS2V5LmJnSW1hZ2VOQ3JvcAogICAgICAgICAgICAgICAgZWxzZSAtPiBudWxsCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHJhd1BhdGggPSBjb250ZXh0LmdldFByZWZTdHJpbmcoaW1hZ2VLZXkpPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICB2YWwgcmVzb2x2ZWRQYXRoID0gcmF3UGF0aD8ubGV0IHsgcmVzb2x2ZUJhY2tncm91bmRQYXRoKGNvbnRleHQsIGltYWdlS2V5LCBpdCkgfQogICAgICAgICAgICB2YWwgZmlsZSA9IHJlc29sdmVkUGF0aD8ubGV0KDo6RmlsZSk/LnRha2VJZiB7IGl0LmlzRmlsZSAmJiBpdC5jYW5SZWFkKCkgfQogICAgICAgICAgICByZXR1cm4gTWFpblRoZW1lQmFja2dyb3VuZFNpZ25hdHVyZSgKICAgICAgICAgICAgICAgIHRoZW1lTW9kZSA9IHRoZW1lTW9kZSwKICAgICAgICAgICAgICAgIHJhd1BhdGggPSByYXdQYXRoLAogICAgICAgICAgICAgICAgcmVzb2x2ZWRQYXRoID0gZmlsZT8uYWJzb2x1dGVQYXRoID86IHJlc29sdmVkUGF0aCwKICAgICAgICAgICAgICAgIGZpbGVMZW5ndGggPSBmaWxlPy5sZW5ndGgoKSA/OiAwTCwKICAgICAgICAgICAgICAgIGZpbGVMYXN0TW9kaWZpZWQgPSBmaWxlPy5sYXN0TW9kaWZpZWQoKSA/OiAwTCwKICAgICAgICAgICAgICAgIGJsdXIgPSBibHVyS2V5Py5sZXQgeyBjb250ZXh0LmdldFByZWZJbnQoaXQsIDApIH0gPzogMCwKICAgICAgICAgICAgICAgIGNyb3AgPSBUaGVtZUNvbmZpZy5ub3JtYWxpemVCYWNrZ3JvdW5kQ3JvcChjcm9wS2V5Py5sZXQgeyBjb250ZXh0LmdldFByZWZTdHJpbmcoaXQpIH0pLAogICAgICAgICAgICAgICAgZmFsbGJhY2tDb2xvciA9IGZhbGxiYWNrQ29sb3IsCiAgICAgICAgICAgICAgICBlSW5rTW9kZSA9IGZhbHNlCiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIGZ1biBmcm9tKGNvbnRleHQ6IENvbnRleHQpOiBNYWluVGhlbWVCYWNrZ3JvdW5kU3RhdGUgewogICAgICAgICAgICByZXR1cm4gZnJvbShzaWduYXR1cmUoY29udGV4dCkpCiAgICAgICAgfQoKICAgICAgICBmdW4gZnJvbShzaWduYXR1cmU6IE1haW5UaGVtZUJhY2tncm91bmRTaWduYXR1cmUpOiBNYWluVGhlbWVCYWNrZ3JvdW5kU3RhdGUgewogICAgICAgICAgICB2YWwgZmlsZSA9IHNpZ25hdHVyZS5yZXNvbHZlZFBhdGg/LmxldCg6OkZpbGUpPy50YWtlSWYgeyBpdC5pc0ZpbGUgJiYgaXQuY2FuUmVhZCgpIH0KICAgICAgICAgICAgcmV0dXJuIE1haW5UaGVtZUJhY2tncm91bmRTdGF0ZSgKICAgICAgICAgICAgICAgIGZpbGUgPSBmaWxlLAogICAgICAgICAgICAgICAgYW5pbWF0ZWQgPSBJbWFnZVR5cGVVdGlscy5pc0FuaW1hdGVkSW1hZ2UoZmlsZSksCiAgICAgICAgICAgICAgICBibHVyID0gc2lnbmF0dXJlLmJsdXIsCiAgICAgICAgICAgICAgICBjcm9wID0gc2lnbmF0dXJlLmNyb3AudG9Db21wb3NlQ3JvcCgpLAogICAgICAgICAgICAgICAgZmFsbGJhY2tDb2xvciA9IHNpZ25hdHVyZS5mYWxsYmFja0NvbG9yCiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIFN0cmluZz8udG9Db21wb3NlQ3JvcCgpOiBDb21wb3NlVGhlbWVJbWFnZUNyb3A/IHsKICAgICAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBUaGVtZUNvbmZpZy5ub3JtYWxpemVCYWNrZ3JvdW5kQ3JvcCh0aGlzKSA/OiByZXR1cm4gbnVsbAogICAgICAgICAgICB2YWwgcGFydHMgPSBub3JtYWxpemVkLnNwbGl0KCcsJykubWFwTm90TnVsbCB7IGl0LnRvRmxvYXRPck51bGwoKSB9CiAgICAgICAgICAgIGlmIChwYXJ0cy5zaXplICE9IDQpIHJldHVybiBudWxsCiAgICAgICAgICAgIHJldHVybiBDb21wb3NlVGhlbWVJbWFnZUNyb3AocGFydHNbMF0sIHBhcnRzWzFdLCBwYXJ0c1syXSwgcGFydHNbM10pCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biByZXNvbHZlQmFja2dyb3VuZFBhdGgoY29udGV4dDogQ29udGV4dCwgaW1hZ2VLZXk6IFN0cmluZywgcGF0aDogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgICAgIGlmICghcGF0aC5zdGFydHNXaXRoKCJodHRwIiwgaWdub3JlQ2FzZSA9IHRydWUpKSByZXR1cm4gcGF0aAogICAgICAgICAgICB2YWwgbmFtZSA9IHVybFRvQmFja2dyb3VuZEZpbGVOYW1lKHBhdGgpCiAgICAgICAgICAgIHZhbCBmaWxlUGF0aCA9IEZpbGVVdGlscy5nZXRQYXRoKGNvbnRleHQuZXh0ZXJuYWxGaWxlcywgaW1hZ2VLZXksIG5hbWUpCiAgICAgICAgICAgIHJldHVybiBmaWxlUGF0aC50YWtlSWYgeyBGaWxlVXRpbHMuZXhpc3QoaXQpIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIHVybFRvQmFja2dyb3VuZEZpbGVOYW1lKHVybDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICAgICAgdmFsIHN1ZmZpeCA9IHdoZW4gewogICAgICAgICAgICAgICAgdXJsLmNvbnRhaW5zKCIuOS5wbmciLCBpZ25vcmVDYXNlID0gdHJ1ZSkgLT4gIi45LnBuZyIKICAgICAgICAgICAgICAgIHVybC5jb250YWlucygiLnBuZyIsIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiAiLnBuZyIKICAgICAgICAgICAgICAgIHVybC5jb250YWlucygiLmdpZiIsIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiAiLmdpZiIKICAgICAgICAgICAgICAgIHVybC5jb250YWlucygid2VicCIsIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiAiLndlYnAiCiAgICAgICAgICAgICAgICBlbHNlIC0+ICIuanBnIgogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBNRDVVdGlscy5tZDVFbmNvZGUxNih1cmwpICsgc3VmZml4CiAgICAgICAgfQogICAgfQp9CgpkYXRhIGNsYXNzIE1haW5UaGVtZUJhY2tncm91bmRTaWduYXR1cmUoCiAgICB2YWwgdGhlbWVNb2RlOiBUaGVtZSwKICAgIHZhbCByYXdQYXRoOiBTdHJpbmc/LAogICAgdmFsIHJlc29sdmVkUGF0aDogU3RyaW5nPywKICAgIHZhbCBmaWxlTGVuZ3RoOiBMb25nLAogICAgdmFsIGZpbGVMYXN0TW9kaWZpZWQ6IExvbmcsCiAgICB2YWwgYmx1cjogSW50LAogICAgdmFsIGNyb3A6IFN0cmluZz8sCiAgICB2YWwgZmFsbGJhY2tDb2xvcjogSW50LAogICAgdmFsIGVJbmtNb2RlOiBCb29sZWFuCikK
+package io.legado.app.ui.main
+
+import android.content.Context
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import io.legado.app.constant.PreferKey
+import io.legado.app.constant.Theme
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.ThemeConfig
+import io.legado.app.ui.widget.compose.ComposeThemeImageLayer
+import io.legado.app.ui.widget.compose.ComposeThemeImageCrop
+import io.legado.app.ui.widget.compose.ComposeThemeImageState
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.ImageTypeUtils
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.externalFiles
+import io.legado.app.utils.getPrefInt
+import io.legado.app.utils.getPrefString
+import java.io.File
+
+@Composable
+fun MainThemeBackgroundLayer(
+    version: Int,
+    modifier: Modifier = Modifier
+) {
+    val context = LocalContext.current
+    val signature = remember(version, context) {
+        MainThemeBackgroundState.signature(context)
+    }
+    val state = remember(signature) {
+        MainThemeBackgroundState.from(signature)
+    }
+    ComposeThemeImageLayer(
+        state = ComposeThemeImageState(
+            file = state.file,
+            animated = state.animated && state.blur == 0,
+            crop = state.crop,
+            fallbackColor = state.fallbackColor
+        ),
+        modifier = modifier
+    )
+}
+
+data class MainThemeBackgroundState(
+    val file: File?,
+    val animated: Boolean,
+    val blur: Int,
+    val crop: ComposeThemeImageCrop?,
+    val fallbackColor: Int
+) {
+    companion object {
+        fun signature(context: Context): MainThemeBackgroundSignature {
+            val fallbackColor = ThemeConfig.getFallbackBackgroundColor(context)
+            val themeMode = ThemeConfig.getTheme()
+            if (AppConfig.isEInkMode) {
+                return MainThemeBackgroundSignature(
+                    themeMode = themeMode,
+                    rawPath = null,
+                    resolvedPath = null,
+                    fileLength = 0L,
+                    fileLastModified = 0L,
+                    blur = 0,
+                    crop = null,
+                    fallbackColor = fallbackColor,
+                    eInkMode = true
+                )
+            }
+            val imageKey = when (themeMode) {
+                Theme.Light -> PreferKey.bgImage
+                Theme.Dark -> PreferKey.bgImageN
+                else -> return MainThemeBackgroundSignature(
+                    themeMode = themeMode,
+                    rawPath = null,
+                    resolvedPath = null,
+                    fileLength = 0L,
+                    fileLastModified = 0L,
+                    blur = 0,
+                    crop = null,
+                    fallbackColor = fallbackColor,
+                    eInkMode = false
+                )
+            }
+            val blurKey = when (themeMode) {
+                Theme.Light -> PreferKey.bgImageBlurring
+                Theme.Dark -> PreferKey.bgImageNBlurring
+                else -> null
+            }
+            val cropKey = when (themeMode) {
+                Theme.Light -> PreferKey.bgImageCrop
+                Theme.Dark -> PreferKey.bgImageNCrop
+                else -> null
+            }
+            val rawPath = context.getPrefString(imageKey)?.takeIf { it.isNotBlank() }
+            val resolvedPath = rawPath?.let { resolveBackgroundPath(context, imageKey, it) }
+            val file = resolvedPath?.let(::File)?.takeIf { it.isFile && it.canRead() }
+            return MainThemeBackgroundSignature(
+                themeMode = themeMode,
+                rawPath = rawPath,
+                resolvedPath = file?.absolutePath ?: resolvedPath,
+                fileLength = file?.length() ?: 0L,
+                fileLastModified = file?.lastModified() ?: 0L,
+                blur = blurKey?.let { context.getPrefInt(it, 0) } ?: 0,
+                crop = ThemeConfig.normalizeBackgroundCrop(cropKey?.let { context.getPrefString(it) }),
+                fallbackColor = fallbackColor,
+                eInkMode = false
+            )
+        }
+
+        fun from(context: Context): MainThemeBackgroundState {
+            return from(signature(context))
+        }
+
+        fun from(signature: MainThemeBackgroundSignature): MainThemeBackgroundState {
+            val file = signature.resolvedPath?.let(::File)?.takeIf { it.isFile && it.canRead() }
+            return MainThemeBackgroundState(
+                file = file,
+                animated = ImageTypeUtils.isAnimatedImage(file),
+                blur = signature.blur,
+                crop = signature.crop.toComposeCrop(),
+                fallbackColor = signature.fallbackColor
+            )
+        }
+
+        private fun String?.toComposeCrop(): ComposeThemeImageCrop? {
+            val normalized = ThemeConfig.normalizeBackgroundCrop(this) ?: return null
+            val parts = normalized.split(',').mapNotNull { it.toFloatOrNull() }
+            if (parts.size != 4) return null
+            return ComposeThemeImageCrop(parts[0], parts[1], parts[2], parts[3])
+        }
+
+        private fun resolveBackgroundPath(context: Context, imageKey: String, path: String): String? {
+            if (!path.startsWith("http", ignoreCase = true)) return path
+            val name = urlToBackgroundFileName(path)
+            val filePath = FileUtils.getPath(context.externalFiles, imageKey, name)
+            return filePath.takeIf { FileUtils.exist(it) }
+        }
+
+        private fun urlToBackgroundFileName(url: String): String {
+            val suffix = when {
+                url.contains(".9.png", ignoreCase = true) -> ".9.png"
+                url.contains(".png", ignoreCase = true) -> ".png"
+                url.contains(".gif", ignoreCase = true) -> ".gif"
+                url.contains("webp", ignoreCase = true) -> ".webp"
+                else -> ".jpg"
+            }
+            return MD5Utils.md5Encode16(url) + suffix
+        }
+    }
+}
+
+data class MainThemeBackgroundSignature(
+    val themeMode: Theme,
+    val rawPath: String?,
+    val resolvedPath: String?,
+    val fileLength: Long,
+    val fileLastModified: Long,
+    val blur: Int,
+    val crop: String?,
+    val fallbackColor: Int,
+    val eInkMode: Boolean
+)

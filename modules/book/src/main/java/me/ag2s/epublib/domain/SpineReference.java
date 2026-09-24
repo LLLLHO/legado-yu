@@ -1,1 +1,52 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlOwoKCi8qKgogKiBBIFNlY3Rpb24gb2YgYSBib29rLgogKiBSZXByZXNlbnRzIGJvdGggYW4gaXRlbSBpbiB0aGUgcGFja2FnZSBkb2N1bWVudCBhbmQgYSBpdGVtIGluIHRoZSBpbmRleC4KICoKICogQGF1dGhvciBwYXVsCiAqLwpwdWJsaWMgY2xhc3MgU3BpbmVSZWZlcmVuY2UgZXh0ZW5kcyBSZXNvdXJjZVJlZmVyZW5jZSBpbXBsZW1lbnRzIFNlcmlhbGl6YWJsZSB7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBzZXJpYWxWZXJzaW9uVUlEID0gLTc5MjE2MDkxOTczNTE1MTAyNDhMOwogICAgcHJpdmF0ZSBib29sZWFuIGxpbmVhcjsvL2RlZmF1bHQgPSB0cnVlOwoKICAgIHB1YmxpYyBTcGluZVJlZmVyZW5jZShSZXNvdXJjZSByZXNvdXJjZSkgewogICAgICAgIHRoaXMocmVzb3VyY2UsIHRydWUpOwogICAgfQoKCiAgICBwdWJsaWMgU3BpbmVSZWZlcmVuY2UoUmVzb3VyY2UgcmVzb3VyY2UsIGJvb2xlYW4gbGluZWFyKSB7CiAgICAgICAgc3VwZXIocmVzb3VyY2UpOwogICAgICAgIHRoaXMubGluZWFyID0gbGluZWFyOwogICAgfQoKICAgIC8qKgogICAgICogTGluZWFyIGRlbm90ZXMgd2hldGhlciB0aGUgc2VjdGlvbiBpcyBQcmltYXJ5IG9yIEF1eGlsaWFyeS4KICAgICAqIFVzdWFsbHkgdGhlIGNvdmVyIHBhZ2UgaGFzIGxpbmVhciBzZXQgdG8gZmFsc2UgYW5kIGFsbCB0aGUgb3RoZXIgc2VjdGlvbnMKICAgICAqIGhhdmUgaXQgc2V0IHRvIHRydWUuCiAgICAgKiA8cD4KICAgICAqIEl0J3MgYW4gb3B0aW9uYWwgcHJvcGVydHkgdGhhdCByZWFkZXJzIG1heSBhbHNvIGlnbm9yZS4KICAgICAqCiAgICAgKiA8YmxvY2txdW90ZT5wcmltYXJ5IG9yIGF1eGlsaWFyeSBpcyB1c2VmdWwgZm9yIFJlYWRpbmcgU3lzdGVtcyB3aGljaAogICAgICogb3B0IHRvIHByZXNlbnQgYXV4aWxpYXJ5IGNvbnRlbnQgZGlmZmVyZW50bHkgdGhhbiBwcmltYXJ5IGNvbnRlbnQuCiAgICAgKiBGb3IgZXhhbXBsZSwgYSBSZWFkaW5nIFN5c3RlbSBtaWdodCBvcHQgdG8gcmVuZGVyIGF1eGlsaWFyeSBjb250ZW50IGluCiAgICAgKiBhIHBvcHVwIHdpbmRvdyBhcGFydCBmcm9tIHRoZSBtYWluIHdpbmRvdyB3aGljaCBwcmVzZW50cyB0aGUgcHJpbWFyeQogICAgICogY29udGVudC4gKEZvciBhbiBleGFtcGxlIG9mIHRoZSB0eXBlcyBvZiBjb250ZW50IHRoYXQgbWF5IGJlIGNvbnNpZGVyZWQKICAgICAqIGF1eGlsaWFyeSwgcmVmZXIgdG8gdGhlIGV4YW1wbGUgYmVsb3cgYW5kIHRoZSBzdWJzZXF1ZW50IGRpc2N1c3Npb24uKTwvYmxvY2txdW90ZT4KICAgICAqCiAgICAgKiBAcmV0dXJuIHdoZXRoZXIgdGhlIHNlY3Rpb24gaXMgUHJpbWFyeSBvciBBdXhpbGlhcnkuCiAgICAgKiBAc2VlIDxhIGhyZWY9Imh0dHA6Ly93d3cuaWRwZi5vcmcvZXB1Yi8yMC9zcGVjL09QRl8yLjAuMV9kcmFmdC5odG0jU2VjdGlvbjIuNCI+T1BGIFNwaW5lIHNwZWNpZmljYXRpb248L2E+CiAgICAgKi8KICAgIHB1YmxpYyBib29sZWFuIGlzTGluZWFyKCkgewogICAgICAgIHJldHVybiBsaW5lYXI7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0TGluZWFyKGJvb2xlYW4gbGluZWFyKSB7CiAgICAgICAgdGhpcy5saW5lYXIgPSBsaW5lYXI7CiAgICB9Cgp9Cg==
+package me.ag2s.epublib.domain;
+
+import java.io.Serializable;
+
+
+/**
+ * A Section of a book.
+ * Represents both an item in the package document and a item in the index.
+ *
+ * @author paul
+ */
+public class SpineReference extends ResourceReference implements Serializable {
+
+    private static final long serialVersionUID = -7921609197351510248L;
+    private boolean linear;//default = true;
+
+    public SpineReference(Resource resource) {
+        this(resource, true);
+    }
+
+
+    public SpineReference(Resource resource, boolean linear) {
+        super(resource);
+        this.linear = linear;
+    }
+
+    /**
+     * Linear denotes whether the section is Primary or Auxiliary.
+     * Usually the cover page has linear set to false and all the other sections
+     * have it set to true.
+     * <p>
+     * It's an optional property that readers may also ignore.
+     *
+     * <blockquote>primary or auxiliary is useful for Reading Systems which
+     * opt to present auxiliary content differently than primary content.
+     * For example, a Reading System might opt to render auxiliary content in
+     * a popup window apart from the main window which presents the primary
+     * content. (For an example of the types of content that may be considered
+     * auxiliary, refer to the example below and the subsequent discussion.)</blockquote>
+     *
+     * @return whether the section is Primary or Auxiliary.
+     * @see <a href="http://www.idpf.org/epub/20/spec/OPF_2.0.1_draft.htm#Section2.4">OPF Spine specification</a>
+     */
+    public boolean isLinear() {
+        return linear;
+    }
+
+    public void setLinear(boolean linear) {
+        this.linear = linear;
+    }
+
+}

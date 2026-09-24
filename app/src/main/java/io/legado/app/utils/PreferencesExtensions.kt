@@ -1,1 +1,131 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmFwcC5BY3Rpdml0eQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0V3JhcHBlcgppbXBvcnQgYW5kcm9pZC5jb250ZW50LlNoYXJlZFByZWZlcmVuY2VzCmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuZWRpdAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkRlZmF1bHRMaWZlY3ljbGVPYnNlcnZlcgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZU93bmVyCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEuaW8uRmlsZQoKLyoqCiAqIOiOt+WPluiHquWumuS5iei3r+W+hOeahFNoYXJlZFByZWZlcmVuY2VzLCDnlKjlj43lsITnlJ/miJAgU2hhcmVkUHJlZmVyZW5jZXMKICogQHBhcmFtIGRpciDnm67lvZXot6/lvoQKICogQHBhcmFtIGZpbGVOYW1lIOaWh+S7tuWQjSzkuI3pnIDopoEgJy54bWwnIOWQjue8gAogKiBAcmV0dXJuIFNoYXJlZFByZWZlcmVuY2VzCiAqLwpAU3VwcHJlc3NMaW50KCJEaXNjb3VyYWdlZFByaXZhdGVBcGkiKQpmdW4gQ29udGV4dC5nZXRTaGFyZWRQcmVmZXJlbmNlcygKICAgIGRpcjogU3RyaW5nLAogICAgZmlsZU5hbWU6IFN0cmluZwopOiBTaGFyZWRQcmVmZXJlbmNlcz8gewogICAgdHJ5IHsKICAgICAgICAvLyDojrflj5YgQ29udGV4dFdyYXBwZXLlr7nosaHkuK3nmoRtQmFzZeWPmOmHj+OAguivpeWPmOmHj+S/neWtmOS6hiBDb250ZXh0SW1wbCDlr7nosaEKICAgICAgICB2YWwgZmllbGRNQmFzZSA9IENvbnRleHRXcmFwcGVyOjpjbGFzcy5qYXZhLmdldERlY2xhcmVkRmllbGQoIm1CYXNlIikKICAgICAgICBmaWVsZE1CYXNlLmlzQWNjZXNzaWJsZSA9IHRydWUKICAgICAgICAvLyDojrflj5YgbUJhc2Xlj5jph48KICAgICAgICB2YWwgb2JqTUJhc2UgPSBmaWVsZE1CYXNlLmdldCh0aGlzKQogICAgICAgIC8vIOiOt+WPliBDb250ZXh0SW1wbOOAgm1QcmVmZXJlbmNlc0RpcuWPmOmHj++8jOivpeWPmOmHj+S/neWtmOS6huaVsOaNruaWh+S7tueahOS/neWtmOi3r+W+hAogICAgICAgIHZhbCBmaWVsZE1QcmVmZXJlbmNlc0RpciA9IG9iak1CYXNlLmphdmFDbGFzcy5nZXREZWNsYXJlZEZpZWxkKCJtUHJlZmVyZW5jZXNEaXIiKQogICAgICAgIGZpZWxkTVByZWZlcmVuY2VzRGlyLmlzQWNjZXNzaWJsZSA9IHRydWUKICAgICAgICAvLyDliJvlu7roh6rlrprkuYnot6/lvoQKICAgICAgICB2YWwgZmlsZSA9IEZpbGUoZGlyKQogICAgICAgIC8vIOS/ruaUuW1QcmVmZXJlbmNlc0RpcuWPmOmHj+eahOWAvAogICAgICAgIGZpZWxkTVByZWZlcmVuY2VzRGlyLnNldChvYmpNQmFzZSwgZmlsZSkKICAgICAgICAvLyDov5Tlm57kv67mlLnot6/lvoTku6XlkI7nmoQgU2hhcmVkUHJlZmVyZW5jZXMgOiVGSUxFX1BBVEglLyVmaWxlTmFtZSUueG1sCiAgICAgICAgcmV0dXJuIGdldFNoYXJlZFByZWZlcmVuY2VzKGZpbGVOYW1lLCBBY3Rpdml0eS5NT0RFX1BSSVZBVEUpCiAgICB9IGNhdGNoIChlOiBOb1N1Y2hGaWVsZEV4Y2VwdGlvbikgewogICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgIH0gY2F0Y2ggKGU6IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbikgewogICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgIH0gY2F0Y2ggKGU6IElsbGVnYWxBY2Nlc3NFeGNlcHRpb24pIHsKICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICB9CiAgICByZXR1cm4gbnVsbAp9CgpmdW4gU2hhcmVkUHJlZmVyZW5jZXMuZ2V0U3RyaW5nKGtleTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICByZXR1cm4gZ2V0U3RyaW5nKGtleSwgbnVsbCkKfQoKZnVuIFNoYXJlZFByZWZlcmVuY2VzLnB1dFN0cmluZyhrZXk6IFN0cmluZywgdmFsdWU6IFN0cmluZykgewogICAgZWRpdCB7CiAgICAgICAgcHV0U3RyaW5nKGtleSwgdmFsdWUpCiAgICB9Cn0KCmZ1biBTaGFyZWRQcmVmZXJlbmNlcy5nZXRCb29sZWFuKGtleTogU3RyaW5nKTogQm9vbGVhbiB7CiAgICByZXR1cm4gZ2V0Qm9vbGVhbihrZXksIGZhbHNlKQp9CgpmdW4gU2hhcmVkUHJlZmVyZW5jZXMucHV0Qm9vbGVhbihrZXk6IFN0cmluZywgdmFsdWU6IEJvb2xlYW4pIHsKICAgIGVkaXQgewogICAgICAgIHB1dEJvb2xlYW4oa2V5LCB2YWx1ZSkKICAgIH0KfQoKZnVuIFNoYXJlZFByZWZlcmVuY2VzLmdldEludChrZXk6IFN0cmluZyk6IEludCB7CiAgICByZXR1cm4gZ2V0SW50KGtleSwgMCkKfQoKZnVuIFNoYXJlZFByZWZlcmVuY2VzLnB1dEludChrZXk6IFN0cmluZywgdmFsdWU6IEludCkgewogICAgZWRpdCB7CiAgICAgICAgcHV0SW50KGtleSwgdmFsdWUpCiAgICB9Cn0KCmZ1biBTaGFyZWRQcmVmZXJlbmNlcy5nZXRMb25nKGtleTogU3RyaW5nKTogTG9uZyB7CiAgICByZXR1cm4gZ2V0TG9uZyhrZXksIDApCn0KCmZ1biBTaGFyZWRQcmVmZXJlbmNlcy5wdXRMb25nKGtleTogU3RyaW5nLCB2YWx1ZTogTG9uZykgewogICAgZWRpdCB7CiAgICAgICAgcHV0TG9uZyhrZXksIHZhbHVlKQogICAgfQp9CgpmdW4gU2hhcmVkUHJlZmVyZW5jZXMuZ2V0RmxvYXQoa2V5OiBTdHJpbmcpOiBGbG9hdCB7CiAgICByZXR1cm4gZ2V0RmxvYXQoa2V5LCAwZikKfQoKZnVuIFNoYXJlZFByZWZlcmVuY2VzLnB1dEZsb2F0KGtleTogU3RyaW5nLCB2YWx1ZTogRmxvYXQpIHsKICAgIGVkaXQgewogICAgICAgIHB1dEZsb2F0KGtleSwgdmFsdWUpCiAgICB9Cn0KCmZ1biBTaGFyZWRQcmVmZXJlbmNlcy5yZW1vdmUoa2V5OiBTdHJpbmcpIHsKICAgIGVkaXQgewogICAgICAgIHJlbW92ZShrZXkpCiAgICB9Cn0KCmZ1biBMaWZlY3ljbGVPd25lci5vYnNlcnZlU2hhcmVkUHJlZmVyZW5jZXMoCiAgICBwcmVmczogU2hhcmVkUHJlZmVyZW5jZXMgPSBhcHBDdHguZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLAogICAgbDogU2hhcmVkUHJlZmVyZW5jZXMuT25TaGFyZWRQcmVmZXJlbmNlQ2hhbmdlTGlzdGVuZXIKKSB7CiAgICB2YWwgb2JzZXJ2ZXIgPSBvYmplY3QgOiBEZWZhdWx0TGlmZWN5Y2xlT2JzZXJ2ZXIgewogICAgICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShvd25lcjogTGlmZWN5Y2xlT3duZXIpIHsKICAgICAgICAgICAgcHJlZnMucmVnaXN0ZXJPblNoYXJlZFByZWZlcmVuY2VDaGFuZ2VMaXN0ZW5lcihsKQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRGVzdHJveShvd25lcjogTGlmZWN5Y2xlT3duZXIpIHsKICAgICAgICAgICAgcHJlZnMudW5yZWdpc3Rlck9uU2hhcmVkUHJlZmVyZW5jZUNoYW5nZUxpc3RlbmVyKGwpCiAgICAgICAgICAgIGxpZmVjeWNsZS5yZW1vdmVPYnNlcnZlcih0aGlzKQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUGF1c2Uob3duZXI6IExpZmVjeWNsZU93bmVyKSB7CiAgICAgICAgICAgIHByZWZzLnVucmVnaXN0ZXJPblNoYXJlZFByZWZlcmVuY2VDaGFuZ2VMaXN0ZW5lcihsKQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUmVzdW1lKG93bmVyOiBMaWZlY3ljbGVPd25lcikgewogICAgICAgICAgICBwcmVmcy5yZWdpc3Rlck9uU2hhcmVkUHJlZmVyZW5jZUNoYW5nZUxpc3RlbmVyKGwpCiAgICAgICAgfQogICAgfQogICAgbGlmZWN5Y2xlLmFkZE9ic2VydmVyKG9ic2VydmVyKQp9Cg==
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import android.annotation.SuppressLint
+import android.app.Activity
+import android.content.Context
+import android.content.ContextWrapper
+import android.content.SharedPreferences
+import androidx.core.content.edit
+import androidx.lifecycle.DefaultLifecycleObserver
+import androidx.lifecycle.LifecycleOwner
+import splitties.init.appCtx
+import java.io.File
+
+/**
+ * 获取自定义路径的SharedPreferences, 用反射生成 SharedPreferences
+ * @param dir 目录路径
+ * @param fileName 文件名,不需要 '.xml' 后缀
+ * @return SharedPreferences
+ */
+@SuppressLint("DiscouragedPrivateApi")
+fun Context.getSharedPreferences(
+    dir: String,
+    fileName: String
+): SharedPreferences? {
+    try {
+        // 获取 ContextWrapper对象中的mBase变量。该变量保存了 ContextImpl 对象
+        val fieldMBase = ContextWrapper::class.java.getDeclaredField("mBase")
+        fieldMBase.isAccessible = true
+        // 获取 mBase变量
+        val objMBase = fieldMBase.get(this)
+        // 获取 ContextImpl。mPreferencesDir变量，该变量保存了数据文件的保存路径
+        val fieldMPreferencesDir = objMBase.javaClass.getDeclaredField("mPreferencesDir")
+        fieldMPreferencesDir.isAccessible = true
+        // 创建自定义路径
+        val file = File(dir)
+        // 修改mPreferencesDir变量的值
+        fieldMPreferencesDir.set(objMBase, file)
+        // 返回修改路径以后的 SharedPreferences :%FILE_PATH%/%fileName%.xml
+        return getSharedPreferences(fileName, Activity.MODE_PRIVATE)
+    } catch (e: NoSuchFieldException) {
+        e.printOnDebug()
+    } catch (e: IllegalArgumentException) {
+        e.printOnDebug()
+    } catch (e: IllegalAccessException) {
+        e.printOnDebug()
+    }
+    return null
+}
+
+fun SharedPreferences.getString(key: String): String? {
+    return getString(key, null)
+}
+
+fun SharedPreferences.putString(key: String, value: String) {
+    edit {
+        putString(key, value)
+    }
+}
+
+fun SharedPreferences.getBoolean(key: String): Boolean {
+    return getBoolean(key, false)
+}
+
+fun SharedPreferences.putBoolean(key: String, value: Boolean) {
+    edit {
+        putBoolean(key, value)
+    }
+}
+
+fun SharedPreferences.getInt(key: String): Int {
+    return getInt(key, 0)
+}
+
+fun SharedPreferences.putInt(key: String, value: Int) {
+    edit {
+        putInt(key, value)
+    }
+}
+
+fun SharedPreferences.getLong(key: String): Long {
+    return getLong(key, 0)
+}
+
+fun SharedPreferences.putLong(key: String, value: Long) {
+    edit {
+        putLong(key, value)
+    }
+}
+
+fun SharedPreferences.getFloat(key: String): Float {
+    return getFloat(key, 0f)
+}
+
+fun SharedPreferences.putFloat(key: String, value: Float) {
+    edit {
+        putFloat(key, value)
+    }
+}
+
+fun SharedPreferences.remove(key: String) {
+    edit {
+        remove(key)
+    }
+}
+
+fun LifecycleOwner.observeSharedPreferences(
+    prefs: SharedPreferences = appCtx.defaultSharedPreferences,
+    l: SharedPreferences.OnSharedPreferenceChangeListener
+) {
+    val observer = object : DefaultLifecycleObserver {
+        override fun onCreate(owner: LifecycleOwner) {
+            prefs.registerOnSharedPreferenceChangeListener(l)
+        }
+
+        override fun onDestroy(owner: LifecycleOwner) {
+            prefs.unregisterOnSharedPreferenceChangeListener(l)
+            lifecycle.removeObserver(this)
+        }
+
+        override fun onPause(owner: LifecycleOwner) {
+            prefs.unregisterOnSharedPreferenceChangeListener(l)
+        }
+
+        override fun onResume(owner: LifecycleOwner) {
+            prefs.registerOnSharedPreferenceChangeListener(l)
+        }
+    }
+    lifecycle.addObserver(observer)
+}

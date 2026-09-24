@@ -1,1 +1,7 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGluc2V0IHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCIKICAgIGFuZHJvaWQ6ZHJhd2FibGU9IkBkcmF3YWJsZS9pY19sYXVuY2hlcl9hZ2VudCIKICAgIGFuZHJvaWQ6aW5zZXRMZWZ0PSIxOGRwIgogICAgYW5kcm9pZDppbnNldFRvcD0iMThkcCIKICAgIGFuZHJvaWQ6aW5zZXRSaWdodD0iMThkcCIKICAgIGFuZHJvaWQ6aW5zZXRCb3R0b209IjE4ZHAiIC8+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_launcher_agent"
+    android:insetLeft="18dp"
+    android:insetTop="18dp"
+    android:insetRight="18dp"
+    android:insetBottom="18dp" />

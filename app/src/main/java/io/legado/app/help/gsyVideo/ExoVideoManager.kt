@@ -1,1 +1,75 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ3N5VmlkZW8KCmltcG9ydCBhbmRyb2lkLm9zLk1lc3NhZ2UKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uT3B0SW4KaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5jb21tb24udXRpbC5VbnN0YWJsZUFwaQppbXBvcnQgY29tLnNodXl1LmdzeXZpZGVvcGxheWVyLkdTWVZpZGVvQmFzZU1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgoKLyoqCuWfuuexu+euoeeQhuWZqAogKi8KY2xhc3MgRXhvVmlkZW9NYW5hZ2VyOiBHU1lWaWRlb0Jhc2VNYW5hZ2VyKCkgewogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgdmFsIFNNQUxMX0lEOiBJbnQgPSBSLmlkLnNtYWxsX2lkCiAgICAgICAgdmFsIEZVTExTQ1JFRU5fSUQ6IEludCA9IFIuaWQuZnVsbF9pZAogICAgICAgIHZhciBUQUc6IFN0cmluZyA9ICJHU1lFeG9WaWRlb01hbmFnZXIiCiAgICB9CgogICAgaW5pdCB7CiAgICAgICAgc3VwZXIuaW5pdCgpCiAgICB9CgogICAgQE9wdEluKFVuc3RhYmxlQXBpOjpjbGFzcykKICAgIG92ZXJyaWRlIGZ1biBnZXRQbGF5TWFuYWdlcigpOiBFeG9QbGF5ZXJNYW5hZ2VyIHsKICAgICAgICByZXR1cm4gRXhvUGxheWVyTWFuYWdlcigpCiAgICB9CgovLyAgICBmdW4gcHJlcGFyZSgKLy8gICAgICAgIHVybDogU3RyaW5nLAovLyAgICAgICAgbWFwSGVhZERhdGE6IE11dGFibGVNYXA8U3RyaW5nPywgU3RyaW5nPz4/LAovLyAgICAgICAgaW5kZXg6IEludCwKLy8gICAgICAgIGxvb3A6IEJvb2xlYW4sCi8vICAgICAgICBzcGVlZDogRmxvYXQsCi8vICAgICAgICBjYWNoZTogQm9vbGVhbiwKLy8gICAgICAgIGNhY2hlUGF0aDogRmlsZT8sCi8vICAgICAgICBvdmVycmlkZUV4dGVuc2lvbjogU3RyaW5nPwovLyAgICApIHsKLy8gICAgICAgIHZhbCBtc2cgPSBNZXNzYWdlKCkKLy8gICAgICAgIG1zZy53aGF0ID0gSEFORExFUl9QUkVQQVJFCi8vICAgICAgICBtc2cub2JqID1HU1lNb2RlbCh1cmwsIG1hcEhlYWREYXRhLCBsb29wLCBzcGVlZCwgY2FjaGUsIGNhY2hlUGF0aCwgb3ZlcnJpZGVFeHRlbnNpb24pCi8vICAgICAgICBzZW5kTWVzc2FnZShtc2cpCi8vICAgIH0KICAgIC8qKgogICAgICog5LiK5LiA6ZuGCiAgICAgKi8KICAgIEBPcHRJbihVbnN0YWJsZUFwaTo6Y2xhc3MpCiAgICBmdW4gcHJldmlvdXMoKSB7CiAgICAgICAgaWYgKHBsYXllck1hbmFnZXIgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgKHBsYXllck1hbmFnZXIgYXMgRXhvUGxheWVyTWFuYWdlcikucHJldmlvdXMoKQogICAgfQoKCiAgICBmdW4gc2V0RGlzcGxheU5ldyhob2xkZXI6IEFueT8pIHsKICAgICAgICB2YWwgbXNnID0gTWVzc2FnZSgpCiAgICAgICAgbXNnLndoYXQgPSBIQU5ETEVSX1NFVERJU1BMQVkKICAgICAgICBtc2cub2JqID0gaG9sZGVyCiAgICAgICAgaWYgKHBsYXllck1hbmFnZXIgIT0gbnVsbCkgewogICAgICAgICAgICBwbGF5ZXJNYW5hZ2VyLnNob3dEaXNwbGF5KG1zZykKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDkuIvkuIDpm4YKICAgICAqLwogICAgQE9wdEluKFVuc3RhYmxlQXBpOjpjbGFzcykKICAgIGZ1biBuZXh0KCkgewogICAgICAgIGlmIChwbGF5ZXJNYW5hZ2VyID09IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIChwbGF5ZXJNYW5hZ2VyIGFzIEV4b1BsYXllck1hbmFnZXIpLm5leHQoKQogICAgfQoKfQ==
+package io.legado.app.help.gsyVideo
+
+import android.os.Message
+import androidx.annotation.OptIn
+import androidx.media3.common.util.UnstableApi
+import com.shuyu.gsyvideoplayer.GSYVideoBaseManager
+import io.legado.app.R
+
+/**
+基类管理器
+ */
+class ExoVideoManager: GSYVideoBaseManager() {
+    companion object {
+        val SMALL_ID: Int = R.id.small_id
+        val FULLSCREEN_ID: Int = R.id.full_id
+        var TAG: String = "GSYExoVideoManager"
+    }
+
+    init {
+        super.init()
+    }
+
+    @OptIn(UnstableApi::class)
+    override fun getPlayManager(): ExoPlayerManager {
+        return ExoPlayerManager()
+    }
+
+//    fun prepare(
+//        url: String,
+//        mapHeadData: MutableMap<String?, String?>?,
+//        index: Int,
+//        loop: Boolean,
+//        speed: Float,
+//        cache: Boolean,
+//        cachePath: File?,
+//        overrideExtension: String?
+//    ) {
+//        val msg = Message()
+//        msg.what = HANDLER_PREPARE
+//        msg.obj =GSYModel(url, mapHeadData, loop, speed, cache, cachePath, overrideExtension)
+//        sendMessage(msg)
+//    }
+    /**
+     * 上一集
+     */
+    @OptIn(UnstableApi::class)
+    fun previous() {
+        if (playerManager == null) {
+            return
+        }
+        (playerManager as ExoPlayerManager).previous()
+    }
+
+
+    fun setDisplayNew(holder: Any?) {
+        val msg = Message()
+        msg.what = HANDLER_SETDISPLAY
+        msg.obj = holder
+        if (playerManager != null) {
+            playerManager.showDisplay(msg)
+        }
+    }
+
+    /**
+     * 下一集
+     */
+    @OptIn(UnstableApi::class)
+    fun next() {
+        if (playerManager == null) {
+            return
+        }
+        (playerManager as ExoPlayerManager).next()
+    }
+
+}

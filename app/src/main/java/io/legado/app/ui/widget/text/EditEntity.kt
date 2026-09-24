@@ -1,1 +1,31 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0CgppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgpkYXRhIGNsYXNzIEVkaXRFbnRpdHkoCiAgICB2YXIga2V5OiBTdHJpbmcsCiAgICB2YXIgdmFsdWU6IFN0cmluZz8sCiAgICB2YXIgaGludDogU3RyaW5nLAogICAgdmFsIHZpZXdUeXBlOiBJbnQgPSAwCikgewoKICAgIGNvbnN0cnVjdG9yKAogICAgICAgIGtleTogU3RyaW5nLAogICAgICAgIHZhbHVlOiBTdHJpbmc/LAogICAgICAgIGhpbnQ6IEludCwKICAgICAgICB2aWV3VHlwZTogSW50ID0gMAogICAgKSA6IHRoaXMoCiAgICAgICAga2V5LAogICAgICAgIHZhbHVlLAogICAgICAgIGFwcEN0eC5nZXRTdHJpbmcoaGludCksCiAgICAgICAgdmlld1R5cGUKICAgICkKCiAgICBAU3VwcHJlc3MoInVudXNlZCIpCiAgICBvYmplY3QgVmlld1R5cGUgewoKICAgICAgICBjb25zdCB2YWwgY2hlY2tCb3ggPSAxCgogICAgfQoKfQ==
+package io.legado.app.ui.widget.text
+
+import splitties.init.appCtx
+
+data class EditEntity(
+    var key: String,
+    var value: String?,
+    var hint: String,
+    val viewType: Int = 0
+) {
+
+    constructor(
+        key: String,
+        value: String?,
+        hint: Int,
+        viewType: Int = 0
+    ) : this(
+        key,
+        value,
+        appCtx.getString(hint),
+        viewType
+    )
+
+    @Suppress("unused")
+    object ViewType {
+
+        const val checkBox = 1
+
+    }
+
+}

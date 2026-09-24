@@ -1,1 +1,45 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMucnVsZQoKZGF0YSBjbGFzcyBSb3dVaSgKICAgIHZhbCBuYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhbCB0eXBlOiBTdHJpbmcgPSAidGV4dCIsCiAgICB2YWwgYWN0aW9uOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBjaGFyczogQXJyYXk8U3RyaW5nPz4/ID0gbnVsbCwKICAgIHZhbCBkZWZhdWx0OiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciB2aWV3TmFtZTogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgc3R5bGU6IEZsZXhDaGlsZFN0eWxlPyA9IG51bGwKKSB7CgogICAgQFN1cHByZXNzKCJDb25zdFByb3BlcnR5TmFtZSIpCiAgICBvYmplY3QgVHlwZSB7CgogICAgICAgIGNvbnN0IHZhbCB0ZXh0ID0gInRleHQiCiAgICAgICAgY29uc3QgdmFsIHBhc3N3b3JkID0gInBhc3N3b3JkIgogICAgICAgIGNvbnN0IHZhbCBidXR0b24gPSAiYnV0dG9uIgogICAgICAgIGNvbnN0IHZhbCB0b2dnbGUgPSAidG9nZ2xlIgogICAgICAgIGNvbnN0IHZhbCBzZWxlY3QgPSAic2VsZWN0IgoKICAgIH0KCiAgICBmdW4gc3R5bGUoKTogRmxleENoaWxkU3R5bGUgewogICAgICAgIHJldHVybiBzdHlsZSA/OiBGbGV4Q2hpbGRTdHlsZS5kZWZhdWx0U3R5bGUKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZXF1YWxzKG90aGVyOiBBbnk/KTogQm9vbGVhbiB7CiAgICAgICAgaWYgKG90aGVyIGlzIFJvd1VpKSB7CiAgICAgICAgICAgIHJldHVybiBvdGhlci5uYW1lID09IG5hbWUKICAgICAgICAgICAgICAgICAgICAmJiBvdGhlci50eXBlID09IHR5cGUKICAgICAgICAgICAgICAgICAgICAmJiBvdGhlci5hY3Rpb24gPT0gYWN0aW9uCiAgICAgICAgICAgICAgICAgICAgJiYgb3RoZXIuZGVmYXVsdCA9PSBkZWZhdWx0CiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBoYXNoQ29kZSgpOiBJbnQgewogICAgICAgIHZhciByZXN1bHQgPSBuYW1lLmhhc2hDb2RlKCkgKyB0eXBlLmhhc2hDb2RlKCkKICAgICAgICByZXN1bHQgPSAzMSAqIHJlc3VsdCArIChhY3Rpb24/Lmhhc2hDb2RlKCkgPzogMCkKICAgICAgICByZXN1bHQgPSAzMSAqIHJlc3VsdCArIChkZWZhdWx0Py5oYXNoQ29kZSgpID86IDApCiAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgfQoKfQ==
+package io.legado.app.data.entities.rule
+
+data class RowUi(
+    val name: String = "",
+    val type: String = "text",
+    val action: String? = null,
+    val chars: Array<String?>? = null,
+    val default: String? = null,
+    var viewName: String? = null,
+    val style: FlexChildStyle? = null
+) {
+
+    @Suppress("ConstPropertyName")
+    object Type {
+
+        const val text = "text"
+        const val password = "password"
+        const val button = "button"
+        const val toggle = "toggle"
+        const val select = "select"
+
+    }
+
+    fun style(): FlexChildStyle {
+        return style ?: FlexChildStyle.defaultStyle
+    }
+
+    override fun equals(other: Any?): Boolean {
+        if (other is RowUi) {
+            return other.name == name
+                    && other.type == type
+                    && other.action == action
+                    && other.default == default
+        }
+        return false
+    }
+
+    override fun hashCode(): Int {
+        var result = name.hashCode() + type.hashCode()
+        result = 31 * result + (action?.hashCode() ?: 0)
+        result = 31 * result + (default?.hashCode() ?: 0)
+        return result
+    }
+
+}

@@ -1,1 +1,177 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZHgudGVzdC5leHQuanVuaXQucnVubmVycy5BbmRyb2lkSlVuaXQ0CmltcG9ydCBhbmRyb2lkeC50ZXN0LnBsYXRmb3JtLmFwcC5JbnN0cnVtZW50YXRpb25SZWdpc3RyeQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQuZXB1Yi5FcHViRGlyZWN0UGFnZUFuaW1hdGlvblBvbGljeS5TdHlsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQuZXB1Yi5FcHViRGlyZWN0UGFnZUFuaW1hdGlvblBvbGljeS5UdXJuQWN0aW9uCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBvcmcuanVuaXQucnVubmVyLlJ1bldpdGgKCkBSdW5XaXRoKEFuZHJvaWRKVW5pdDQ6OmNsYXNzKQpjbGFzcyBFcHViRGlyZWN0UGFnZUFuaW1hdGlvbk92ZXJsYXlUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIHNpbXVsYXRpb25FbmRwb2ludHNDb250YWluVGhlV2hvbGVVbm1pcnJvcmVkUGFnZSgpID0gb25NYWluIHsKICAgICAgICBmb3IgKGFjdGlvbiBpbiBUdXJuQWN0aW9uLmVudHJpZXMpIHsKICAgICAgICAgICAgZm9yIChkaXJlY3Rpb24gaW4gbGlzdE9mKC0xLCAxKSkgewogICAgICAgICAgICAgICAgd2l0aE92ZXJsYXkoYWN0aW9uLCBkaXJlY3Rpb24pIHsgb3ZlcmxheSwgc291cmNlLCB0YXJnZXQgLT4KICAgICAgICAgICAgICAgICAgICBhc3NlcnRGcmFtZU1hdGNoZXMoc291cmNlLCByZW5kZXIob3ZlcmxheSwgMGYpKQogICAgICAgICAgICAgICAgICAgIGZvciAoc3RlcCBpbiAxLi4xOSkgcmVuZGVyKG92ZXJsYXksIHN0ZXAgLyAyMGYpLnJlY3ljbGUoKQogICAgICAgICAgICAgICAgICAgIGFzc2VydEZyYW1lTWF0Y2hlcyh0YXJnZXQsIHJlbmRlcihvdmVybGF5LCAxZikpCiAgICAgICAgICAgICAgICAgICAgb3ZlcmxheS5wcmVwYXJlU2V0dGxlKDBmKQogICAgICAgICAgICAgICAgICAgIGFzc2VydEZyYW1lTWF0Y2hlcyhzb3VyY2UsIHJlbmRlcihvdmVybGF5LCAwZikpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBzaW11bGF0aW9uUmVsZWFzZUtlZXBzVGhlRXhhY3REcmFnZ2VkRnJhbWVJbkJvdGhEaXJlY3Rpb25zKCkgPSBvbk1haW4gewogICAgICAgIGZvciAoYWN0aW9uIGluIFR1cm5BY3Rpb24uZW50cmllcykgewogICAgICAgICAgICBmb3IgKGRpcmVjdGlvbiBpbiBsaXN0T2YoLTEsIDEpKSB7CiAgICAgICAgICAgICAgICBmb3IgKHRhcmdldFByb2dyZXNzIGluIGxpc3RPZigwZiwgMWYpKSB7CiAgICAgICAgICAgICAgICAgICAgd2l0aE92ZXJsYXkoYWN0aW9uLCBkaXJlY3Rpb24pIHsgb3ZlcmxheSwgXywgXyAtPgogICAgICAgICAgICAgICAgICAgICAgICBvdmVybGF5LnVwZGF0ZURyYWcoMC4yM2YpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBiZWZvcmUgPSByZW5kZXIob3ZlcmxheSwgMC4zMWYpCiAgICAgICAgICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdmVybGF5LnByZXBhcmVTZXR0bGUodGFyZ2V0UHJvZ3Jlc3MpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBhc3NlcnRGcmFtZU1hdGNoZXMoYmVmb3JlLCByZW5kZXIob3ZlcmxheSwgMC4zMWYpKQogICAgICAgICAgICAgICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgYmVmb3JlLnJlY3ljbGUoKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gY29tcGxldGVkT3V0Z29pbmdTaW11bGF0aW9uS2VlcHNUaGVQcmVwYXJlZFBhZ2UoKSA9IG9uTWFpbiB7CiAgICAgICAgd2l0aE92ZXJsYXkoVHVybkFjdGlvbi5OZXh0LCAxKSB7IG92ZXJsYXksIF8sIHRhcmdldCAtPgogICAgICAgICAgICBvdmVybGF5LnJldmVhbExpdmVUYXJnZXQoKQogICAgICAgICAgICBvdmVybGF5LnByb2dyZXNzID0gMWYKICAgICAgICAgICAgdmFsIGZyYW1lID0gY2hlY2tOb3ROdWxsKHRhcmdldC5jb3B5KEJpdG1hcC5Db25maWcuQVJHQl84ODg4LCB0cnVlKSkKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIG92ZXJsYXkuZHJhdyhDYW52YXMoZnJhbWUpKQogICAgICAgICAgICAgICAgYXNzZXJ0VHJ1ZSgiZmluaXNoZWQgZm9sZCBtdXN0IGtlZXAgdGhlIGNvbXBsZXRlIHRhcmdldCIsIHRhcmdldC5zYW1lQXMoZnJhbWUpKQogICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgZnJhbWUucmVjeWNsZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBldmVyeVN0eWxlS2VlcHNJdHNDb21wbGV0ZVRhcmdldFVudGlsVGhlTGl2ZUNvbW1pdCgpID0gb25NYWluIHsKICAgICAgICBmb3IgKHN0eWxlIGluIFN0eWxlLmVudHJpZXMuZmlsdGVyIHsgaXQgIT0gU3R5bGUuTm9uZSB9KSB7CiAgICAgICAgICAgIGZvciAoYWN0aW9uIGluIFR1cm5BY3Rpb24uZW50cmllcykgewogICAgICAgICAgICAgICAgZm9yIChkaXJlY3Rpb24gaW4gbGlzdE9mKC0xLCAxKSkgewogICAgICAgICAgICAgICAgICAgIHdpdGhPdmVybGF5KGFjdGlvbiwgZGlyZWN0aW9uLCBzdHlsZSkgeyBvdmVybGF5LCBfLCB0YXJnZXQgLT4KICAgICAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RnJhbWVNYXRjaGVzKHRhcmdldCwgcmVuZGVyKG92ZXJsYXksIDFmKSkKICAgICAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RmFsc2Uob3ZlcmxheS5maW5pc2hBbmltYXRpb24oKSkKICAgICAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RnJhbWVNYXRjaGVzKHRhcmdldCwgcmVuZGVyKG92ZXJsYXksIDFmKSkKICAgICAgICAgICAgICAgICAgICAgICAgYXNzZXJ0VHJ1ZShvdmVybGF5LnJldmVhbExpdmVUYXJnZXQoKSkKICAgICAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RnJhbWVNYXRjaGVzKHRhcmdldCwgcmVuZGVyKG92ZXJsYXksIDFmKSkKICAgICAgICAgICAgICAgICAgICAgICAgYXNzZXJ0VHJ1ZShvdmVybGF5LmZpbmlzaEFuaW1hdGlvbigpKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIG1pc3NpbmdUYXJnZXROZXZlclJldmVhbHNFbXB0eVBpeGVsc1doaWxlRHJhZ2dpbmcoKSA9IG9uTWFpbiB7CiAgICAgICAgZm9yIChzdHlsZSBpbiBTdHlsZS5lbnRyaWVzLmZpbHRlciB7IGl0ICE9IFN0eWxlLk5vbmUgfSkgewogICAgICAgICAgICBmb3IgKGFjdGlvbiBpbiBUdXJuQWN0aW9uLmVudHJpZXMpIHsKICAgICAgICAgICAgICAgIHdpdGhPdmVybGF5KGFjdGlvbiwgMSwgc3R5bGUsIHByZXBhcmVkVGFyZ2V0ID0gZmFsc2UpIHsgb3ZlcmxheSwgc291cmNlLCBfIC0+CiAgICAgICAgICAgICAgICAgICAgZm9yIChzdGVwIGluIDAuLjEwKSBhc3NlcnRGcmFtZU1hdGNoZXMoc291cmNlLCByZW5kZXIob3ZlcmxheSwgc3RlcCAvIDEwZikpCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0RmFsc2Uob3ZlcmxheS5jYW5BbmltYXRlKQogICAgICAgICAgICAgICAgICAgIGFzc2VydEZhbHNlKG92ZXJsYXkuZmluaXNoQW5pbWF0aW9uKCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gd2l0aE92ZXJsYXkoCiAgICAgICAgYWN0aW9uOiBUdXJuQWN0aW9uLAogICAgICAgIGRpcmVjdGlvbjogSW50LAogICAgICAgIHN0eWxlOiBTdHlsZSA9IFN0eWxlLlNpbXVsYXRpb24sCiAgICAgICAgcHJlcGFyZWRUYXJnZXQ6IEJvb2xlYW4gPSB0cnVlLAogICAgICAgIGJsb2NrOiAoRXB1YkRpcmVjdFBhZ2VBbmltYXRpb25PdmVybGF5LCBCaXRtYXAsIEJpdG1hcCkgLT4gVW5pdAogICAgKSB7CiAgICAgICAgdmFsIHNvdXJjZSA9IHBhZ2VCaXRtYXAoQ29sb3IucmdiKDI0MCwgMjI2LCAxOTgpLCBDb2xvci5yZ2IoODAsIDIwLCAxMCkpCiAgICAgICAgdmFsIHRhcmdldCA9IHBhZ2VCaXRtYXAoQ29sb3IucmdiKDIwMSwgMjI0LCAyMzgpLCBDb2xvci5yZ2IoMTAsIDMwLCA5NSkpCiAgICAgICAgdmFsIG92ZXJsYXkgPSBFcHViRGlyZWN0UGFnZUFuaW1hdGlvbk92ZXJsYXkoCiAgICAgICAgICAgIGNvbnRleHQgPSBJbnN0cnVtZW50YXRpb25SZWdpc3RyeS5nZXRJbnN0cnVtZW50YXRpb24oKS50YXJnZXRDb250ZXh0LAogICAgICAgICAgICBzb3VyY2VCaXRtYXAgPSBzb3VyY2UsCiAgICAgICAgICAgIGFjdGlvbiA9IGFjdGlvbiwKICAgICAgICAgICAgZGlyZWN0aW9uID0gZGlyZWN0aW9uLAogICAgICAgICAgICBzdHlsZSA9IHN0eWxlLAogICAgICAgICAgICBiYWNrZ3JvdW5kQ29sb3IgPSBDb2xvci5XSElURSwKICAgICAgICAgICAgb3BhcXVlQmFja2dyb3VuZCA9IHRydWUsCiAgICAgICAgICAgIHRhcmdldEJpdG1hcCA9IHRhcmdldC50YWtlSWYgeyBwcmVwYXJlZFRhcmdldCB9LAogICAgICAgICAgICBzaW11bGF0aW9uU3RhcnRZRnJhY3Rpb24gPSAwLjFmCiAgICAgICAgKQogICAgICAgIG92ZXJsYXkubWVhc3VyZSgKICAgICAgICAgICAgVmlldy5NZWFzdXJlU3BlYy5tYWtlTWVhc3VyZVNwZWMoV0lEVEgsIFZpZXcuTWVhc3VyZVNwZWMuRVhBQ1RMWSksCiAgICAgICAgICAgIFZpZXcuTWVhc3VyZVNwZWMubWFrZU1lYXN1cmVTcGVjKEhFSUdIVCwgVmlldy5NZWFzdXJlU3BlYy5FWEFDVExZKQogICAgICAgICkKICAgICAgICBvdmVybGF5LmxheW91dCgwLCAwLCBXSURUSCwgSEVJR0hUKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGJsb2NrKG92ZXJsYXksIHNvdXJjZSwgdGFyZ2V0KQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIG92ZXJsYXkucmVsZWFzZSgpCiAgICAgICAgICAgIGlmICghdGFyZ2V0LmlzUmVjeWNsZWQpIHRhcmdldC5yZWN5Y2xlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGFnZUJpdG1hcChiYWNrZ3JvdW5kOiBJbnQsIGluazogSW50KTogQml0bWFwIHsKICAgICAgICB2YWwgYml0bWFwID0gQml0bWFwLmNyZWF0ZUJpdG1hcChXSURUSCwgSEVJR0hULCBCaXRtYXAuQ29uZmlnLkFSR0JfODg4OCkKICAgICAgICB2YWwgY2FudmFzID0gQ2FudmFzKGJpdG1hcCkKICAgICAgICBjYW52YXMuZHJhd0NvbG9yKGJhY2tncm91bmQpCiAgICAgICAgdmFsIHBhaW50ID0gUGFpbnQoKS5hcHBseSB7IGNvbG9yID0gaW5rIH0KICAgICAgICAvLyBBc3ltbWV0cmljIGNvbnRlbnQgZGV0ZWN0cyBhY2NpZGVudGFsbHkgbWlycm9yZWQgb3IgcGFydGlhbGx5IHJldmVhbGVkIHBhZ2VzLgogICAgICAgIGNhbnZhcy5kcmF3UmVjdCgxMmYsIDIwZiwgMzFmLCA5MGYsIHBhaW50KQogICAgICAgIGNhbnZhcy5kcmF3UmVjdCgxMmYsIDgwZiwgOTFmLCA5MGYsIHBhaW50KQogICAgICAgIGZvciAocm93IGluIDAuLjgpIGNhbnZhcy5kcmF3UmVjdCgyMGYsIDEyMGYgKyByb3cgKiAyMmYsIDE2MGYgKyByb3cgKiA3ZiwgMTI3ZiArIHJvdyAqIDIyZiwgcGFpbnQpCiAgICAgICAgcmV0dXJuIGJpdG1hcAogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlbmRlcihvdmVybGF5OiBFcHViRGlyZWN0UGFnZUFuaW1hdGlvbk92ZXJsYXksIHByb2dyZXNzOiBGbG9hdCk6IEJpdG1hcCB7CiAgICAgICAgb3ZlcmxheS5wcm9ncmVzcyA9IHByb2dyZXNzCiAgICAgICAgcmV0dXJuIEJpdG1hcC5jcmVhdGVCaXRtYXAoV0lEVEgsIEhFSUdIVCwgQml0bWFwLkNvbmZpZy5BUkdCXzg4ODgpLmFsc28gewogICAgICAgICAgICBvdmVybGF5LmRyYXcoQ2FudmFzKGl0KSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYXNzZXJ0RnJhbWVNYXRjaGVzKGV4cGVjdGVkOiBCaXRtYXAsIGFjdHVhbDogQml0bWFwKSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYXNzZXJ0VHJ1ZSgicGFnZSBmcmFtZSBkaWZmZXJzIGZyb20gaXRzIHNuYXBzaG90IiwgZXhwZWN0ZWQuc2FtZUFzKGFjdHVhbCkpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgYWN0dWFsLnJlY3ljbGUoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBvbk1haW4oYmxvY2s6ICgpIC0+IFVuaXQpIHsKICAgICAgICB2YXIgZmFpbHVyZTogVGhyb3dhYmxlPyA9IG51bGwKICAgICAgICBJbnN0cnVtZW50YXRpb25SZWdpc3RyeS5nZXRJbnN0cnVtZW50YXRpb24oKS5ydW5Pbk1haW5TeW5jIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIGJsb2NrKCkKICAgICAgICAgICAgfSBjYXRjaCAoZXJyb3I6IFRocm93YWJsZSkgewogICAgICAgICAgICAgICAgZmFpbHVyZSA9IGVycm9yCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgZmFpbHVyZT8ubGV0IHsgdGhyb3cgaXQgfQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFdJRFRIID0gMzIwCiAgICAgICAgY29uc3QgdmFsIEhFSUdIVCA9IDQ4MAogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Paint
+import android.view.View
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import io.legado.app.ui.book.read.epub.EpubDirectPageAnimationPolicy.Style
+import io.legado.app.ui.book.read.epub.EpubDirectPageAnimationPolicy.TurnAction
+import org.junit.Assert.assertTrue
+import org.junit.Assert.assertFalse
+import org.junit.Test
+import org.junit.runner.RunWith
+
+@RunWith(AndroidJUnit4::class)
+class EpubDirectPageAnimationOverlayTest {
+
+    @Test
+    fun simulationEndpointsContainTheWholeUnmirroredPage() = onMain {
+        for (action in TurnAction.entries) {
+            for (direction in listOf(-1, 1)) {
+                withOverlay(action, direction) { overlay, source, target ->
+                    assertFrameMatches(source, render(overlay, 0f))
+                    for (step in 1..19) render(overlay, step / 20f).recycle()
+                    assertFrameMatches(target, render(overlay, 1f))
+                    overlay.prepareSettle(0f)
+                    assertFrameMatches(source, render(overlay, 0f))
+                }
+            }
+        }
+    }
+
+    @Test
+    fun simulationReleaseKeepsTheExactDraggedFrameInBothDirections() = onMain {
+        for (action in TurnAction.entries) {
+            for (direction in listOf(-1, 1)) {
+                for (targetProgress in listOf(0f, 1f)) {
+                    withOverlay(action, direction) { overlay, _, _ ->
+                        overlay.updateDrag(0.23f)
+                        val before = render(overlay, 0.31f)
+                        try {
+                            overlay.prepareSettle(targetProgress)
+                            assertFrameMatches(before, render(overlay, 0.31f))
+                        } finally {
+                            before.recycle()
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    @Test
+    fun completedOutgoingSimulationKeepsThePreparedPage() = onMain {
+        withOverlay(TurnAction.Next, 1) { overlay, _, target ->
+            overlay.revealLiveTarget()
+            overlay.progress = 1f
+            val frame = checkNotNull(target.copy(Bitmap.Config.ARGB_8888, true))
+            try {
+                overlay.draw(Canvas(frame))
+                assertTrue("finished fold must keep the complete target", target.sameAs(frame))
+            } finally {
+                frame.recycle()
+            }
+        }
+    }
+
+    @Test
+    fun everyStyleKeepsItsCompleteTargetUntilTheLiveCommit() = onMain {
+        for (style in Style.entries.filter { it != Style.None }) {
+            for (action in TurnAction.entries) {
+                for (direction in listOf(-1, 1)) {
+                    withOverlay(action, direction, style) { overlay, _, target ->
+                        assertFrameMatches(target, render(overlay, 1f))
+                        assertFalse(overlay.finishAnimation())
+                        assertFrameMatches(target, render(overlay, 1f))
+                        assertTrue(overlay.revealLiveTarget())
+                        assertFrameMatches(target, render(overlay, 1f))
+                        assertTrue(overlay.finishAnimation())
+                    }
+                }
+            }
+        }
+    }
+
+    @Test
+    fun missingTargetNeverRevealsEmptyPixelsWhileDragging() = onMain {
+        for (style in Style.entries.filter { it != Style.None }) {
+            for (action in TurnAction.entries) {
+                withOverlay(action, 1, style, preparedTarget = false) { overlay, source, _ ->
+                    for (step in 0..10) assertFrameMatches(source, render(overlay, step / 10f))
+                    assertFalse(overlay.canAnimate)
+                    assertFalse(overlay.finishAnimation())
+                }
+            }
+        }
+    }
+
+    private fun withOverlay(
+        action: TurnAction,
+        direction: Int,
+        style: Style = Style.Simulation,
+        preparedTarget: Boolean = true,
+        block: (EpubDirectPageAnimationOverlay, Bitmap, Bitmap) -> Unit
+    ) {
+        val source = pageBitmap(Color.rgb(240, 226, 198), Color.rgb(80, 20, 10))
+        val target = pageBitmap(Color.rgb(201, 224, 238), Color.rgb(10, 30, 95))
+        val overlay = EpubDirectPageAnimationOverlay(
+            context = InstrumentationRegistry.getInstrumentation().targetContext,
+            sourceBitmap = source,
+            action = action,
+            direction = direction,
+            style = style,
+            backgroundColor = Color.WHITE,
+            opaqueBackground = true,
+            targetBitmap = target.takeIf { preparedTarget },
+            simulationStartYFraction = 0.1f
+        )
+        overlay.measure(
+            View.MeasureSpec.makeMeasureSpec(WIDTH, View.MeasureSpec.EXACTLY),
+            View.MeasureSpec.makeMeasureSpec(HEIGHT, View.MeasureSpec.EXACTLY)
+        )
+        overlay.layout(0, 0, WIDTH, HEIGHT)
+        try {
+            block(overlay, source, target)
+        } finally {
+            overlay.release()
+            if (!target.isRecycled) target.recycle()
+        }
+    }
+
+    private fun pageBitmap(background: Int, ink: Int): Bitmap {
+        val bitmap = Bitmap.createBitmap(WIDTH, HEIGHT, Bitmap.Config.ARGB_8888)
+        val canvas = Canvas(bitmap)
+        canvas.drawColor(background)
+        val paint = Paint().apply { color = ink }
+        // Asymmetric content detects accidentally mirrored or partially revealed pages.
+        canvas.drawRect(12f, 20f, 31f, 90f, paint)
+        canvas.drawRect(12f, 80f, 91f, 90f, paint)
+        for (row in 0..8) canvas.drawRect(20f, 120f + row * 22f, 160f + row * 7f, 127f + row * 22f, paint)
+        return bitmap
+    }
+
+    private fun render(overlay: EpubDirectPageAnimationOverlay, progress: Float): Bitmap {
+        overlay.progress = progress
+        return Bitmap.createBitmap(WIDTH, HEIGHT, Bitmap.Config.ARGB_8888).also {
+            overlay.draw(Canvas(it))
+        }
+    }
+
+    private fun assertFrameMatches(expected: Bitmap, actual: Bitmap) {
+        try {
+            assertTrue("page frame differs from its snapshot", expected.sameAs(actual))
+        } finally {
+            actual.recycle()
+        }
+    }
+
+    private fun onMain(block: () -> Unit) {
+        var failure: Throwable? = null
+        InstrumentationRegistry.getInstrumentation().runOnMainSync {
+            try {
+                block()
+            } catch (error: Throwable) {
+                failure = error
+            }
+        }
+        failure?.let { throw it }
+    }
+
+    private companion object {
+        const val WIDTH = 320
+        const val HEIGHT = 480
+    }
+}

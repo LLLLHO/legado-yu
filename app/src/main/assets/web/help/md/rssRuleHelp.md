@@ -1,1 +1,100 @@
-IyDorqLpmIXmupDop4TliJnluK7liqkKCiogW+mYheivuzMuMChMZWdhZG8p6KeE5YiZ6K+05piOXShodHRwczovL21nejAyMjcuZ2l0aHViLmlvL1RoZS10dXRvcmlhbC1vZi1MZWdhZG8vKeOAgAoqIFvkuabmupDluK7liqnmlofmoaNdKGh0dHBzOi8vbWd6MDIyNy5naXRodWIuaW8vVGhlLXR1dG9yaWFsLW9mLUxlZ2Fkby9SdWxlL3NvdXJjZS5odG1sKeOAgAoqIFvorqLpmIXmupDluK7liqnmlofmoaNdKGh0dHBzOi8vbWd6MDIyNy5naXRodWIuaW8vVGhlLXR1dG9yaWFsLW9mLUxlZ2Fkby9SdWxlL3Jzcy5odG1sKeOAgAoqIOi+heWKqemUruebmOKdk+S4reWPr+aPkuWFpVVSTOWPguaVsOaooeadvyzmiZPlvIDluK7liqksanPmlZnnqIss5q2j5YiZ5pWZ56iLLOmAieaLqeaWh+S7tgoqIOinhOWImeagh+W/lywge3suLi4uLi59feWGheS9v+eUqOinhOWImeW/hemhu+acieaYjuaYvueahOinhOWImeagh+W/lyzmsqHmnInop4TliJnmoIflv5flvZPkvZxqc+aJp+ihjApgYGAKQEAg6buY6K6k6KeE5YiZLOebtOaOpeWGmeaXtuWPr+S7peecgeeVpUBACkBYUGF0aDogeHBhdGjop4TliJks55u05o6l5YaZ5pe25LulLy/lvIDlpLTlj6/nnIHnlaVAWFBhdGgKQEpzb246IGpzb27op4TliJks55u05o6l5YaZ5pe25LulJC7lvIDlpLTlj6/nnIHnlaVASnNvbgo6IHJlZ2V46KeE5YiZLOS4jeWPr+ecgeeVpSzlj6rlj6/ku6XnlKjlnKjkuabnsY3liJfooajlkoznm67lvZXliJfooagKYGBgCioganNMaWLjgIHlubblj5HnjofjgIFDb29raWVKYXLjgIHnmbvlvZVVSeOAgeivt+axguWktOS7o+eQhuOAgeWwgemdouino+WvhuetiemHjeWkjeivtOaYjuingeS5pua6kOW4ruWKqQoKKiDorqLpmIXmupDnsbvlnosKPiDnvZHpobXvvJrnlKjlhoXnva7mtY/op4jlmajliqDovb3mraPmloflhoXlrrnjgIIgIAo+IOWbvueJh++8mumTvuaOpeinhOWImeaIluato+aWh+inhOWImeW+l+WIsOWbvueJh+mTvuaOpe+8jOeCueWHu+aWh+eroOWwseS8muaYvuekuumTvuaOpeWvueW6lOeahOWbvueJh+OAgiAgCj4g6KeG6aKR77ya6ZO+5o6l6KeE5YiZ5oiW5q2j5paH6KeE5YiZ5b6X5Yiw6KeG6aKR6ZO+5o6l77yM54K55Ye75paH56ug5bCx5Lya5L2/55So5YaF572u6KeG6aKR5pKt5pS+5Zmo6L+b6KGM5pKt5pS+44CCCgoqIOmihOWKoOi9vQo+IOWQr+eUqOWQjuS8muaPkOWJjemihOWKoOi9veebuOmCu+WIhuexu+WGheWuue+8jOeAkeW4g+a1geagt+W8j+aXtuS8muaPkOWJjeWKoOi9veS4i+S4gOmhteWGheWuueOAggoKKiDnvZHpobVKUwo+IGB3aW5kb3cuY2xvc2UoKWAg5YWz6Zet5rWP6KeI5Zmo55WM6Z2i44CCICAKPiBgc2NyZWVuLm9yaWVudGF0aW9uLmxvY2soKWAg5YWo5bGP5ZCO5Y+v5o6n5Yi25bGP5bmV5pa55ZCR44CCICAKCiog6aKE5rOo5YWlSnPop4TliJkgIAo+IOWcqOe9kemhteWKoOi9veWJjeWwseazqOWFpeWIsOe9kemhteeahGpz5Luj56CB44CCCgoqIOWcqOmihOazqOWFpUpz6KeE5YiZ6aKd5aSW5pSv5oyB55qE5YaF572u5rWP6KeI5Zmo5Ye95pWwICAKPiDpnIDopoHlnKjlhbblroPlnLDmlrnosIPnlKjnmoTor53vvIzlnKjpooTms6jlhaVKc+inhOWImeWwhumcgOimgeeahOWHveaVsOaMguWIsHdpbmRvd+S4iu+8jOexu+S8vOS6juS9v+eUqOWjsOaYjuOAggpgYGBqcwovL+WcqOmihOazqOWFpUpz6KeE5YiZ6YeMCndpbmRvdy5hamF4QXdhaXQgPSBhamF4QXdhaXQ7CndpbmRvdy5qYXZhID0gamF2YTsKLy/lnKjnvZHpobXlhoXlrrkKd2luZG93LmFqYXhBd2FpdCgiaHR0cHM6Ly9leGFtcGxlLmNvbSIpCi50aGVuKHI9PmFsZXJ0KHIpKTsKamF2YS50b2FzdCgi6LCD55SoamF2YeWHveaVsCIpOwpgYGAKCj4g5byC5q2l5Ye95pWw77yM5Ye95pWw5Y+C5pWw5ZKM6L+U5Zue57uT5p6c57G75Z6L5Z2H5Li65a2X56ym5LiyICAgIApgYGBqcwovL+aJp+ihjOmYheivu+WHveaVsOS7o+eggeWtl+espuS4su+8jOW5tui/lOWbnuWtl+espuS4sue7k+aenApydW4oImphdmEudG9hc3QoJ+aJp+ihjOaIkOWKnycpOyfmiJDlip8nIikKLnRoZW4ocj0+YWxlcnQocikpCi5jYXRjaChlPT5hbGVydCgi5omn6KGM5Ye66ZSZOiIrZSkpOwovL+eUqGphdmEuYWpheOW8guatpeiuv+mXrgphamF4QXdhaXQodXJsLCBjYWxsVGltZW91dCkKLy/nlKhqYXZhLmNvbm5lY3TlvILmraXorr/pl67vvIzov5Tlm57luo/liJfljJblkI7nmoTlk43lupQKY29ubmVjdEF3YWl0KHVybCwgaGVhZGVyLCBjYWxsVGltZW91dCkKLy/ov5Tlm57lk43lupTkvZPnu5PmnpwKZ2V0QXdhaXQodXJsLCBoZWFkZXIsIGNhbGxUaW1lb3V0KQovL+i/lOWbnuW6j+WIl+WMluWQjueahOWTjeW6lOWktApoZWFkQXdhaXQodXJsLCBoZWFkZXIsIGNhbGxUaW1lb3V0KQovL+i/lOWbnuWTjeW6lOS9k+e7k+aenApwb3N0QXdhaXQodXJsLCBib2R5LCBoZWFkZXIsIGNhbGxUaW1lb3V0KQovL+eUqGphdmEud2ViVmlld+W8guatpeiuv+mXrgp3ZWJWaWV3QXdhaXQoaHRtbCwgdXJsLCBqcywgY2FjaGVGaXJzdCkKLy/nlKhqYXZhLndlYlZpZXdHZXRTb3VyY2VBd2FpdOW8guatpeiuv+mXrgp3ZWJWaWV3R2V0U291cmNlQXdhaXQoaHRtbCwgdXJsLCBqcywgc291cmNlUmVnZXgsIGNhY2hlRmlyc3QsIGRlbGF5VGltZSkKLy/lkIxqYXZhLmNyZWF0ZVN5bW1ldHJpY0NyeXB0byh0cmFuc2Zvcm1hdGlvbiwga2V5LCBpdikuZGVjcnlwdFN0cihkYXRhKQpkZWNyeXB0U3RyQXdhaXQodHJhbnNmb3JtYXRpb24sIGtleSwgaXYsIGRhdGEpCi8v5ZCMamF2YS5jcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmVuY3J5cHRCYXNlNjQoZGF0YSkKZW5jcnlwdEJhc2U2NEF3YWl0KHRyYW5zZm9ybWF0aW9uLCBrZXksIGl2LCBkYXRhKQovL+WQjGphdmEuY3JlYXRlU3ltbWV0cmljQ3J5cHRvKHRyYW5zZm9ybWF0aW9uLCBrZXksIGl2KS5lbmNyeXB0SGV4KGRhdGEpCmVuY3J5cHRIZXhBd2FpdCh0cmFuc2Zvcm1hdGlvbiwga2V5LCBpdiwgZGF0YSkKLy/lkIxqYXZhLmNyZWF0ZVNpZ24oYWxnb3JpdGhtKS5zZXRQdWJsaWNLZXkocHVibGljS2V5KS5zZXRQcml2YXRlS2V5KHByaXZhdGVLZXkpLnNpZ25IZXgoZGF0YSkKY3JlYXRlU2lnbkhleEF3YWl0KGFsZ29yaXRobSwgcHVibGljS2V5LCBwcml2YXRlS2V5LCBkYXRhKQovL+WQjGphdmEuZG93bmxvYWRGaWxlKHVybCkKZG93bmxvYWRGaWxlQXdhaXQodXJsKQovL+WQjGphdmEucmVhZFR4dEZpbGUodXJsKQpyZWFkVHh0RmlsZUF3YWl0KHBhdGgpCi8v5ZCMamF2YS5pbXBvcnRTY3JpcHQodXJsKQppbXBvcnRTY3JpcHRBd2FpdCh1cmwpCi8v5ZCMamF2YS5nZXRTdHJpbmcocnVsZVN0ciwgbUNvbnRlbnQpCmdldFN0cmluZ0F3YWl0KHJ1bGVTdHIsIG1Db250ZW50KQoKYGBgCj4g5ZCM5q2l6LCD55SoICAKCuaUr+aMgeebtOaOpeiwg+eUqGphdmHjgIFzb3VyY2XlkoxjYWNoZeWvueixoeS4iueahOWHveaVsOOAgiAgCmphdmHlh73mlbDmlK/mjIHluqblkIxqc+aVmeeoi1tSc3NKc0V4dGVuc2lvbnNdKGh0dHBzOi8vZ2l0aHViLmNvbS9MdW95YWNoZW5nL2xlZ2Fkby9ibG9iL21haW4vYXBwL3NyYy9tYWluL2phdmEvaW8vbGVnYWRvL2FwcC91aS9yc3MvcmVhZC9Sc3NKc0V4dGVuc2lvbnMua3Qp44CCICAK6aKd5aSW5rOo5oSP77yM5Y+C5pWw5oiW6L+U5Zue57uT5p6c5Lu75oSP5LiA5Liq5LiN5bGe5LqO5a2X56ym5Liy44CB5pWw5a2X44CB5biD5bCU44CB56m655qE5Ye95pWw5peg5rOV5pSv5oyB77yMICAK5YaN5qyh5omT5byA5rWP6KeI5Zmoc3RhcnRCcm93c2Vy562J55u45YWz5Ye95pWw5LiN5pSv5oyB44CCCmBgYGpzCi8v6YOo5YiG56S65L6L5Y+C6ICDCmphdmEucHV0KCJjcyIsInYiKTsKamF2YS50b2FzdCgiY3MiKToKamF2YS5hamF4KCJodHRwczovL2V4YW1wbGUuY29tIik7CmphdmEuZ2V0KCJodHRwczovL2V4YW1wbGUuY29tIiwie30iKTsKamF2YS5iYXNlNjRFbmNvZGUoImNzIik7CmphdmEuYWVzRGVjb2RlVG9TdHJpbmcoInN0ciIsImtleSIsInRyYW4iLCJpdiIpOwpqYXZhLnNlYXJjaEJvb2soIuezu+e7nyIpOwpzb3VyY2UubG9naW4oKTsKc291cmNlLmdldExvZ2luSW5mbygpOwpjYWNoZS5wdXRNZW1vcnkoImNzIiwidiIpOwpgYGAKCg==
+# 订阅源规则帮助
+
+* [阅读3.0(Legado)规则说明](https://mgz0227.github.io/The-tutorial-of-Legado/)　
+* [书源帮助文档](https://mgz0227.github.io/The-tutorial-of-Legado/Rule/source.html)　
+* [订阅源帮助文档](https://mgz0227.github.io/The-tutorial-of-Legado/Rule/rss.html)　
+* 辅助键盘❓中可插入URL参数模板,打开帮助,js教程,正则教程,选择文件
+* 规则标志, {{......}}内使用规则必须有明显的规则标志,没有规则标志当作js执行
+```
+@@ 默认规则,直接写时可以省略@@
+@XPath: xpath规则,直接写时以//开头可省略@XPath
+@Json: json规则,直接写时以$.开头可省略@Json
+: regex规则,不可省略,只可以用在书籍列表和目录列表
+```
+* jsLib、并发率、CookieJar、登录UI、请求头代理、封面解密等重复说明见书源帮助
+
+* 订阅源类型
+> 网页：用内置浏览器加载正文内容。  
+> 图片：链接规则或正文规则得到图片链接，点击文章就会显示链接对应的图片。  
+> 视频：链接规则或正文规则得到视频链接，点击文章就会使用内置视频播放器进行播放。
+
+* 预加载
+> 启用后会提前预加载相邻分类内容，瀑布流样式时会提前加载下一页内容。
+
+* 网页JS
+> `window.close()` 关闭浏览器界面。  
+> `screen.orientation.lock()` 全屏后可控制屏幕方向。  
+
+* 预注入Js规则  
+> 在网页加载前就注入到网页的js代码。
+
+* 在预注入Js规则额外支持的内置浏览器函数  
+> 需要在其它地方调用的话，在预注入Js规则将需要的函数挂到window上，类似于使用声明。
+```js
+//在预注入Js规则里
+window.ajaxAwait = ajaxAwait;
+window.java = java;
+//在网页内容
+window.ajaxAwait("https://example.com")
+.then(r=>alert(r));
+java.toast("调用java函数");
+```
+
+> 异步函数，函数参数和返回结果类型均为字符串    
+```js
+//执行阅读函数代码字符串，并返回字符串结果
+run("java.toast('执行成功');'成功'")
+.then(r=>alert(r))
+.catch(e=>alert("执行出错:"+e));
+//用java.ajax异步访问
+ajaxAwait(url, callTimeout)
+//用java.connect异步访问，返回序列化后的响应
+connectAwait(url, header, callTimeout)
+//返回响应体结果
+getAwait(url, header, callTimeout)
+//返回序列化后的响应头
+headAwait(url, header, callTimeout)
+//返回响应体结果
+postAwait(url, body, header, callTimeout)
+//用java.webView异步访问
+webViewAwait(html, url, js, cacheFirst)
+//用java.webViewGetSourceAwait异步访问
+webViewGetSourceAwait(html, url, js, sourceRegex, cacheFirst, delayTime)
+//同java.createSymmetricCrypto(transformation, key, iv).decryptStr(data)
+decryptStrAwait(transformation, key, iv, data)
+//同java.createSymmetricCrypto(transformation, key, iv).encryptBase64(data)
+encryptBase64Await(transformation, key, iv, data)
+//同java.createSymmetricCrypto(transformation, key, iv).encryptHex(data)
+encryptHexAwait(transformation, key, iv, data)
+//同java.createSign(algorithm).setPublicKey(publicKey).setPrivateKey(privateKey).signHex(data)
+createSignHexAwait(algorithm, publicKey, privateKey, data)
+//同java.downloadFile(url)
+downloadFileAwait(url)
+//同java.readTxtFile(url)
+readTxtFileAwait(path)
+//同java.importScript(url)
+importScriptAwait(url)
+//同java.getString(ruleStr, mContent)
+getStringAwait(ruleStr, mContent)
+
+```
+> 同步调用  
+
+支持直接调用java、source和cache对象上的函数。  
+java函数支持度同js教程[RssJsExtensions](https://github.com/Luoyacheng/legado/blob/main/app/src/main/java/io/legado/app/ui/rss/read/RssJsExtensions.kt)。  
+额外注意，参数或返回结果任意一个不属于字符串、数字、布尔、空的函数无法支持，  
+再次打开浏览器startBrowser等相关函数不支持。
+```js
+//部分示例参考
+java.put("cs","v");
+java.toast("cs"):
+java.ajax("https://example.com");
+java.get("https://example.com","{}");
+java.base64Encode("cs");
+java.aesDecodeToString("str","key","tran","iv");
+java.searchBook("系统");
+source.login();
+source.getLoginInfo();
+cache.putMemory("cs","v");
+```
+

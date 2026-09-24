@@ -1,1 +1,552 @@
-Ly8gwqkgMjAxNiBhbmQgbGF0ZXI6IFVuaWNvZGUsIEluYy4gYW5kIG90aGVycy4KLy8gTGljZW5zZSAmIHRlcm1zIG9mIHVzZTogaHR0cDovL3d3dy51bmljb2RlLm9yZy9jb3B5cmlnaHQuaHRtbAovKgogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKgogKiBDb3B5cmlnaHQgKEMpIDIwMDUtMjAxMiwgSW50ZXJuYXRpb25hbCBCdXNpbmVzcyBNYWNoaW5lcyBDb3Jwb3JhdGlvbiBhbmQgKgogKiBvdGhlcnMuIEFsbCBSaWdodHMgUmVzZXJ2ZWQuICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKgogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKgogKgogKi8KcGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5pY3U0ajsKCmltcG9ydCBqYXZhLnV0aWwuQXJyYXlzOwoKLyoqCiAqIENoYXJzZXRSZWNvZ25pemVyIGltcGxlbWVuYXRpb24gZm9yIEFzaWFuICAtIGRvdWJsZSBvciBtdWx0aS1ieXRlIC0gY2hhcnNldHMuCiAqIE1hdGNoIGlzIGRldGVybWluZWQgbW9zdGx5IGJ5IHRoZSBpbnB1dCBkYXRhIGFkaGVyaW5nIHRvIHRoZQogKiBlbmNvZGluZyBzY2hlbWUgZm9yIHRoZSBjaGFyc2V0LCBhbmQsIG9wdGlvbmFsbHksCiAqIGZyZXF1ZW5jeS1vZi1vY2N1cmVuY2Ugb2YgY2hhcmFjdGVycy4KICogPHAvPgogKiBJbnN0YW5jZXMgb2YgdGhpcyBjbGFzcyBhcmUgc2luZ2xldG9ucywgb25lIHBlciBlbmNvZGluZwogKiBiZWluZyByZWNvZ25pemVkLiAgVGhleSBhcmUgY3JlYXRlZCBpbiB0aGUgbWFpbgogKiBDaGFyc2V0RGV0ZWN0b3IgY2xhc3MgYW5kIGtlcHQgaW4gdGhlIGdsb2JhbCBsaXN0IG9mIGF2YWlsYWJsZQogKiBlbmNvZGluZ3MgdG8gYmUgY2hlY2tlZC4gIFRoZSBzcGVjaWZpYyBlbmNvZGluZyBiZWluZyByZWNvZ25pemVkCiAqIGlzIGRldGVybWluZWQgYnkgc3ViY2xhc3MuCiAqLwphYnN0cmFjdCBjbGFzcyBDaGFyc2V0UmVjb2dfbWJjcyBleHRlbmRzIENoYXJzZXRSZWNvZ25pemVyIHsKCiAgICAvKioKICAgICAqIEdldCB0aGUgSUFOQSBuYW1lIG9mIHRoaXMgY2hhcnNldC4KICAgICAqCiAgICAgKiBAcmV0dXJuIHRoZSBjaGFyc2V0IG5hbWUuCiAgICAgKi8KICAgIEBPdmVycmlkZQogICAgYWJzdHJhY3QgU3RyaW5nIGdldE5hbWUoKTsKCgogICAgLyoqCiAgICAgKiBUZXN0IHRoZSBtYXRjaCBvZiB0aGlzIGNoYXJzZXQgd2l0aCB0aGUgaW5wdXQgdGV4dCBkYXRhCiAgICAgKiB3aGljaCBpcyBvYnRhaW5lZCB2aWEgdGhlIENoYXJzZXREZXRlY3RvciBvYmplY3QuCiAgICAgKgogICAgICogQHBhcmFtIGRldCBUaGUgQ2hhcnNldERldGVjdG9yLCB3aGljaCBjb250YWlucyB0aGUgaW5wdXQgdGV4dAogICAgICogICAgICAgICAgICB0byBiZSBjaGVja2VkIGZvciBiZWluZyBpbiB0aGlzIGNoYXJzZXQuCiAgICAgKiBAcmV0dXJuIFR3byB2YWx1ZXMgcGFja2VkIGludG8gb25lIGludCAgKERhbW4gamF2YSwgYW55aG93KQogICAgICogPGJyLz4KICAgICAqIGJpdHMgMC03OiAgdGhlIG1hdGNoIGNvbmZpZGVuY2UsIHJhbmdpbmcgZnJvbSAwLTEwMAogICAgICogPGJyLz4KICAgICAqIGJpdHMgOC0xNTogVGhlIG1hdGNoIHJlYXNvbiwgYW4gZW51bS1saWtlIHZhbHVlLgogICAgICovCiAgICBpbnQgbWF0Y2goQ2hhcnNldERldGVjdG9yIGRldCwgaW50W10gY29tbW9uQ2hhcnMpIHsKICAgICAgICBAU3VwcHJlc3NXYXJuaW5ncygidW51c2VkIikKICAgICAgICBpbnQgc2luZ2xlQnl0ZUNoYXJDb3VudCA9IDA7ICAvL1RPRE8gRG8gd2UgcmVhbGx5IG5lZWQgdGhpcz8KICAgICAgICBpbnQgZG91YmxlQnl0ZUNoYXJDb3VudCA9IDA7CiAgICAgICAgaW50IGNvbW1vbkNoYXJDb3VudCA9IDA7CiAgICAgICAgaW50IGJhZENoYXJDb3VudCA9IDA7CiAgICAgICAgaW50IHRvdGFsQ2hhckNvdW50ID0gMDsKICAgICAgICBpbnQgY29uZmlkZW5jZSA9IDA7CiAgICAgICAgaXRlcmF0ZWRDaGFyIGl0ZXIgPSBuZXcgaXRlcmF0ZWRDaGFyKCk7CgogICAgICAgIGRldGVjdEJsb2NrOgogICAgICAgIHsKICAgICAgICAgICAgZm9yIChpdGVyLnJlc2V0KCk7IG5leHRDaGFyKGl0ZXIsIGRldCk7ICkgewogICAgICAgICAgICAgICAgdG90YWxDaGFyQ291bnQrKzsKICAgICAgICAgICAgICAgIGlmIChpdGVyLmVycm9yKSB7CiAgICAgICAgICAgICAgICAgICAgYmFkQ2hhckNvdW50Kys7CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGxvbmcgY3YgPSBpdGVyLmNoYXJWYWx1ZSAmIDB4RkZGRkZGRkZMOwoKICAgICAgICAgICAgICAgICAgICBpZiAoY3YgPD0gMHhmZikgewogICAgICAgICAgICAgICAgICAgICAgICBzaW5nbGVCeXRlQ2hhckNvdW50Kys7CiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgZG91YmxlQnl0ZUNoYXJDb3VudCsrOwogICAgICAgICAgICAgICAgICAgICAgICBpZiAoY29tbW9uQ2hhcnMgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gTk9URTogVGhpcyBhc3N1bWVzIHRoYXQgdGhlcmUgYXJlIG5vIDQtYnl0ZSBjb21tb24gY2hhcnMuCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoQXJyYXlzLmJpbmFyeVNlYXJjaChjb21tb25DaGFycywgKGludCkgY3YpID49IDApIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb21tb25DaGFyQ291bnQrKzsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChiYWRDaGFyQ291bnQgPj0gMiAmJiBiYWRDaGFyQ291bnQgKiA1ID49IGRvdWJsZUJ5dGVDaGFyQ291bnQpIHsKICAgICAgICAgICAgICAgICAgICAvLyBCYWlsIG91dCBlYXJseSBpZiB0aGUgYnl0ZSBkYXRhIGlzIG5vdCBtYXRjaGluZyB0aGUgZW5jb2Rpbmcgc2NoZW1lLgogICAgICAgICAgICAgICAgICAgIGJyZWFrIGRldGVjdEJsb2NrOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoZG91YmxlQnl0ZUNoYXJDb3VudCA8PSAxMCAmJiBiYWRDaGFyQ291bnQgPT0gMCkgewogICAgICAgICAgICAgICAgLy8gTm90IG1hbnkgbXVsdGktYnl0ZSBjaGFycy4KICAgICAgICAgICAgICAgIGlmIChkb3VibGVCeXRlQ2hhckNvdW50ID09IDAgJiYgdG90YWxDaGFyQ291bnQgPCAxMCkgewogICAgICAgICAgICAgICAgICAgIC8vIFRoZXJlIHdlcmVuJ3QgYW55IG11bHRpYnl0ZSBzZXF1ZW5jZXMsIGFuZCB0aGVyZSB3YXMgYSBsb3cgZGVuc2l0eSBvZiBub24tQVNDSUkgc2luZ2xlIGJ5dGVzLgogICAgICAgICAgICAgICAgICAgIC8vIFdlIGRvbid0IGhhdmUgZW5vdWdoIGRhdGEgdG8gaGF2ZSBhbnkgY29uZmlkZW5jZS4KICAgICAgICAgICAgICAgICAgICAvLyBTdGF0aXN0aWNhbCBhbmFseXNpcyBvZiBzaW5nbGUgYnl0ZSBub24tQVNDSUkgY2hhcmN0ZXJzIHdvdWxkIHByb2JhYmx5IGhlbHAgaGVyZS4KICAgICAgICAgICAgICAgICAgICBjb25maWRlbmNlID0gMDsKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgLy8gICBBU0NJSSBvciBJU08gZmlsZT8gIEl0J3MgcHJvYmFibHkgbm90IG91ciBlbmNvZGluZywKICAgICAgICAgICAgICAgICAgICAvLyAgIGJ1dCBpcyBub3QgaW5jb21wYXRpYmxlIHdpdGggb3VyIGVuY29kaW5nLCBzbyBkb24ndCBnaXZlIGl0IGEgemVyby4KICAgICAgICAgICAgICAgICAgICBjb25maWRlbmNlID0gMTA7CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgYnJlYWsgZGV0ZWN0QmxvY2s7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIC8vCiAgICAgICAgICAgIC8vICBObyBtYXRjaCBpZiB0aGVyZSBhcmUgdG9vIG1hbnkgY2hhcmFjdGVycyB0aGF0IGRvbid0IGZpdCB0aGUgZW5jb2Rpbmcgc2NoZW1lLgogICAgICAgICAgICAvLyAgICAoc2hvdWxkIHdlIGhhdmUgemVybyB0b2xlcmFuY2UgZm9yIHRoZXNlPykKICAgICAgICAgICAgLy8KICAgICAgICAgICAgaWYgKGRvdWJsZUJ5dGVDaGFyQ291bnQgPCAyMCAqIGJhZENoYXJDb3VudCkgewogICAgICAgICAgICAgICAgY29uZmlkZW5jZSA9IDA7CiAgICAgICAgICAgICAgICBicmVhayBkZXRlY3RCbG9jazsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKGNvbW1vbkNoYXJzID09IG51bGwpIHsKICAgICAgICAgICAgICAgIC8vIFdlIGhhdmUgbm8gc3RhdGlzdGljcyBvbiBmcmVxdWVudGx5IG9jY3VyaW5nIGNoYXJhY3RlcnMuCiAgICAgICAgICAgICAgICAvLyAgQXNzZXNzIGNvbmZpZGVuY2UgcHVyZWx5IG9uIGhhdmluZyBhIHJlYXNvbmFibGUgbnVtYmVyIG9mCiAgICAgICAgICAgICAgICAvLyAgbXVsdGktYnl0ZSBjaGFyYWN0ZXJzICh0aGUgbW9yZSB0aGUgYmV0dGVyCiAgICAgICAgICAgICAgICBjb25maWRlbmNlID0gMzAgKyBkb3VibGVCeXRlQ2hhckNvdW50IC0gMjAgKiBiYWRDaGFyQ291bnQ7CiAgICAgICAgICAgICAgICBpZiAoY29uZmlkZW5jZSA+IDEwMCkgewogICAgICAgICAgICAgICAgICAgIGNvbmZpZGVuY2UgPSAxMDA7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAvLwogICAgICAgICAgICAgICAgLy8gRnJlcXVlbmN5IG9mIG9jY3VyZW5jZSBzdGF0aXN0aWNzIGV4aXN0LgogICAgICAgICAgICAgICAgLy8KICAgICAgICAgICAgICAgIGRvdWJsZSBtYXhWYWwgPSBNYXRoLmxvZygoZmxvYXQpIGRvdWJsZUJ5dGVDaGFyQ291bnQgLyA0KTsKICAgICAgICAgICAgICAgIGRvdWJsZSBzY2FsZUZhY3RvciA9IDkwLjAgLyBtYXhWYWw7CiAgICAgICAgICAgICAgICBjb25maWRlbmNlID0gKGludCkgKE1hdGgubG9nKGNvbW1vbkNoYXJDb3VudCArIDEpICogc2NhbGVGYWN0b3IgKyAxMCk7CiAgICAgICAgICAgICAgICBjb25maWRlbmNlID0gTWF0aC5taW4oY29uZmlkZW5jZSwgMTAwKTsKICAgICAgICAgICAgfQogICAgICAgIH0gICAvLyBlbmQgb2YgZGV0ZWN0QmxvY2s6CgogICAgICAgIHJldHVybiBjb25maWRlbmNlOwogICAgfQoKICAgIC8vICJDaGFyYWN0ZXIiICBpdGVyYXRlZCBjaGFyYWN0ZXIgY2xhc3MuCiAgICAvLyAgICBSZWNvZ25pemVycyBmb3Igc3BlY2lmaWMgbWJjcyBlbmNvZGluZ3MgbWFrZSB0aGVpciAiY2hhcmFjdGVycyIgYXZhaWxhYmxlCiAgICAvLyAgICBieSBwcm92aWRpbmcgYSBuZXh0Q2hhcigpIGZ1bmN0aW9uIHRoYXQgZmlsbHMgaW4gYW4gaW5zdGFuY2Ugb2YgaXRlcmF0ZWRDaGFyCiAgICAvLyAgICB3aXRoIHRoZSBuZXh0IGNoYXIgZnJvbSB0aGUgaW5wdXQuCiAgICAvLyAgICBUaGUgcmV0dXJuZWQgY2hhcmFjdGVycyBhcmUgbm90IGNvbnZlcnRlZCB0byBVbmljb2RlLCBidXQgcmVtYWluIGFzIHRoZSByYXcKICAgIC8vICAgIGJ5dGVzIChjb25jYXRlbmF0ZWQgaW50byBhbiBpbnQpIGZyb20gdGhlIGNvZGVwYWdlIGRhdGEuCiAgICAvLwogICAgLy8gIEZvciBBc2lhbiBjaGFyc2V0cywgdXNlIHRoZSByYXcgaW5wdXQgcmF0aGVyIHRoYW4gdGhlIGlucHV0IHRoYXQgaGFzIGJlZW4KICAgIC8vICAgc3RyaXBwZWQgb2YgbWFya3VwLiAgRGV0ZWN0aW9uIG9ubHkgY29uc2lkZXJzIG11bHRpLWJ5dGUgY2hhcnMsIGVmZmVjdGl2ZWx5CiAgICAvLyAgIHN0cmlwcGluZyBtYXJrdXAgYW55d2F5LCBhbmQgZG91YmxlIGJ5dGUgY2hhcnMgZG8gb2NjdXIgaW4gbWFya3VwIHRvby4KICAgIC8vCiAgICBzdGF0aWMgY2xhc3MgaXRlcmF0ZWRDaGFyIHsKICAgICAgICBpbnQgY2hhclZhbHVlID0gMDsgICAgICAgICAgICAgLy8gMS00IGJ5dGVzIGZyb20gdGhlIHJhdyBpbnB1dCBkYXRhCiAgICAgICAgaW50IG5leHRJbmRleCA9IDA7CiAgICAgICAgYm9vbGVhbiBlcnJvciA9IGZhbHNlOwogICAgICAgIGJvb2xlYW4gZG9uZSA9IGZhbHNlOwoKICAgICAgICB2b2lkIHJlc2V0KCkgewogICAgICAgICAgICBjaGFyVmFsdWUgPSAwOwogICAgICAgICAgICBuZXh0SW5kZXggPSAwOwogICAgICAgICAgICBlcnJvciA9IGZhbHNlOwogICAgICAgICAgICBkb25lID0gZmFsc2U7CiAgICAgICAgfQoKICAgICAgICBpbnQgbmV4dEJ5dGUoQ2hhcnNldERldGVjdG9yIGRldCkgewogICAgICAgICAgICBpZiAobmV4dEluZGV4ID49IGRldC5mUmF3TGVuZ3RoKSB7CiAgICAgICAgICAgICAgICBkb25lID0gdHJ1ZTsKICAgICAgICAgICAgICAgIHJldHVybiAtMTsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gZGV0LmZSYXdJbnB1dFtuZXh0SW5kZXgrK10gJiAweDAwZmY7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogR2V0IHRoZSBuZXh0IGNoYXJhY3RlciAoaG93ZXZlciBtYW55IGJ5dGVzIGl0IGlzKSBmcm9tIHRoZSBpbnB1dCBkYXRhCiAgICAgKiBTdWJjbGFzc2VzIGZvciBzcGVjaWZpYyBjaGFyc2V0IGVuY29kaW5ncyBtdXN0IGltcGxlbWVudCB0aGlzIGZ1bmN0aW9uCiAgICAgKiB0byBnZXQgY2hhcmFjdGVycyBhY2NvcmRpbmcgdG8gdGhlIHJ1bGVzIG9mIHRoZWlyIGVuY29kaW5nIHNjaGVtZS4KICAgICAqIDxwPgogICAgICogVGhpcyBmdW5jdGlvbiBpcyBub3QgYSBtZXRob2Qgb2YgY2xhc3MgaXRlcmF0ZWRDaGFyIG9ubHkgYmVjYXVzZQogICAgICogdGhhdCB3b3VsZCByZXF1aXJlIGEgbG90IG9mIGV4dHJhIGRlcml2ZWQgY2xhc3Nlcywgd2hpY2ggaXMgYXdrd2FyZC4KICAgICAqCiAgICAgKiBAcGFyYW0gaXQgIFRoZSBpdGVyYXRlZENoYXIgInN0cnVjdCIgaW50byB3aGljaCB0aGUgcmV0dXJuZWQgY2hhciBpcyBwbGFjZWQuCiAgICAgKiBAcGFyYW0gZGV0IFRoZSBjaGFyc2V0IGRldGVjdG9yLCB3aGljaCBpcyBuZWVkZWQgdG8gZ2V0IGF0IHRoZSBpbnB1dCBieXRlIGRhdGEKICAgICAqICAgICAgICAgICAgYmVpbmcgaXRlcmF0ZWQgb3Zlci4KICAgICAqIEByZXR1cm4gVHJ1ZSBpZiBhIGNoYXJhY3RlciB3YXMgcmV0dXJuZWQsIGZhbHNlIGF0IGVuZCBvZiBpbnB1dC4KICAgICAqLwogICAgYWJzdHJhY3QgYm9vbGVhbiBuZXh0Q2hhcihpdGVyYXRlZENoYXIgaXQsIENoYXJzZXREZXRlY3RvciBkZXQpOwoKCiAgICAvKioKICAgICAqIFNoaWZ0LUpJUyBjaGFyc2V0IHJlY29nbml6ZXIuCiAgICAgKi8KICAgIHN0YXRpYyBjbGFzcyBDaGFyc2V0UmVjb2dfc2ppcyBleHRlbmRzIENoYXJzZXRSZWNvZ19tYmNzIHsKICAgICAgICBzdGF0aWMgaW50W10gY29tbW9uQ2hhcnMgPQogICAgICAgICAgICAgICAgLy8gVE9ETzogIFRoaXMgc2V0IG9mIGRhdGEgY29tZXMgZnJvbSB0aGUgY2hhcmFjdGVyIGZyZXF1ZW5jeS0KICAgICAgICAgICAgICAgIC8vICAgICAgICBvZi1vY2N1cmVuY2UgYW5hbHlzaXMgdG9vbC4gIFRoZSBkYXRhIG5lZWRzIHRvIGJlIG1vdmVkCiAgICAgICAgICAgICAgICAvLyAgICAgICAgaW50byBhIHJlc291cmNlIGFuZCBsb2FkZWQgZnJvbSB0aGVyZS4KICAgICAgICAgICAgICAgIHsweDgxNDAsIDB4ODE0MSwgMHg4MTQyLCAweDgxNDUsIDB4ODE1YiwgMHg4MTY5LCAweDgxNmEsIDB4ODE3NSwgMHg4MTc2LCAweDgyYTAsCiAgICAgICAgICAgICAgICAgICAgICAgIDB4ODJhMiwgMHg4MmE0LCAweDgyYTksIDB4ODJhYSwgMHg4MmFiLCAweDgyYWQsIDB4ODJhZiwgMHg4MmIxLCAweDgyYjMsIDB4ODJiNSwKICAgICAgICAgICAgICAgICAgICAgICAgMHg4MmI3LCAweDgyYmQsIDB4ODJiZSwgMHg4MmMxLCAweDgyYzQsIDB4ODJjNSwgMHg4MmM2LCAweDgyYzgsIDB4ODJjOSwgMHg4MmNjLAogICAgICAgICAgICAgICAgICAgICAgICAweDgyY2QsIDB4ODJkYywgMHg4MmUwLCAweDgyZTcsIDB4ODJlOCwgMHg4MmU5LCAweDgyZWEsIDB4ODJmMCwgMHg4MmYxLCAweDgzNDEsCiAgICAgICAgICAgICAgICAgICAgICAgIDB4ODM0MywgMHg4MzRlLCAweDgzNGYsIDB4ODM1OCwgMHg4MzVlLCAweDgzNjIsIDB4ODM2NywgMHg4Mzc1LCAweDgzNzYsIDB4ODM4OSwKICAgICAgICAgICAgICAgICAgICAgICAgMHg4MzhhLCAweDgzOGIsIDB4ODM4ZCwgMHg4MzkzLCAweDhlOTYsIDB4OTNmYSwgMHg5NWFhfTsKCiAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgYm9vbGVhbiBuZXh0Q2hhcihpdGVyYXRlZENoYXIgaXQsIENoYXJzZXREZXRlY3RvciBkZXQpIHsKICAgICAgICAgICAgaXQuZXJyb3IgPSBmYWxzZTsKICAgICAgICAgICAgaW50IGZpcnN0Qnl0ZTsKICAgICAgICAgICAgZmlyc3RCeXRlID0gaXQuY2hhclZhbHVlID0gaXQubmV4dEJ5dGUoZGV0KTsKICAgICAgICAgICAgaWYgKGZpcnN0Qnl0ZSA8IDApIHsKICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKGZpcnN0Qnl0ZSA8PSAweDdmIHx8IChmaXJzdEJ5dGUgPiAweGEwICYmIGZpcnN0Qnl0ZSA8PSAweGRmKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGludCBzZWNvbmRCeXRlID0gaXQubmV4dEJ5dGUoZGV0KTsKICAgICAgICAgICAgaWYgKHNlY29uZEJ5dGUgPCAwKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaXQuY2hhclZhbHVlID0gKGZpcnN0Qnl0ZSA8PCA4KSB8IHNlY29uZEJ5dGU7CiAgICAgICAgICAgIGlmICghKChzZWNvbmRCeXRlID49IDB4NDAgJiYgc2Vjb25kQnl0ZSA8PSAweDdmKSB8fCAoc2Vjb25kQnl0ZSA+PSAweDgwICYmIHNlY29uZEJ5dGUgPD0gMHhmZikpKSB7CiAgICAgICAgICAgICAgICAvLyBJbGxlZ2FsIHNlY29uZCBieXRlIHZhbHVlLgogICAgICAgICAgICAgICAgaXQuZXJyb3IgPSB0cnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgIH0KCiAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgQ2hhcnNldE1hdGNoIG1hdGNoKENoYXJzZXREZXRlY3RvciBkZXQpIHsKICAgICAgICAgICAgaW50IGNvbmZpZGVuY2UgPSBtYXRjaChkZXQsIGNvbW1vbkNoYXJzKTsKICAgICAgICAgICAgcmV0dXJuIGNvbmZpZGVuY2UgPT0gMCA/IG51bGwgOiBuZXcgQ2hhcnNldE1hdGNoKGRldCwgdGhpcywgY29uZmlkZW5jZSk7CiAgICAgICAgfQoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBTdHJpbmcgZ2V0TmFtZSgpIHsKICAgICAgICAgICAgcmV0dXJuICJTaGlmdF9KSVMiOwogICAgICAgIH0KCiAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgcHVibGljIFN0cmluZyBnZXRMYW5ndWFnZSgpIHsKICAgICAgICAgICAgcmV0dXJuICJqYSI7CiAgICAgICAgfQoKCiAgICB9CgoKICAgIC8qKgogICAgICogQmlnNSBjaGFyc2V0IHJlY29nbml6ZXIuCiAgICAgKi8KICAgIHN0YXRpYyBjbGFzcyBDaGFyc2V0UmVjb2dfYmlnNSBleHRlbmRzIENoYXJzZXRSZWNvZ19tYmNzIHsKICAgICAgICBzdGF0aWMgaW50W10gY29tbW9uQ2hhcnMgPQogICAgICAgICAgICAgICAgLy8gVE9ETzogIFRoaXMgc2V0IG9mIGRhdGEgY29tZXMgZnJvbSB0aGUgY2hhcmFjdGVyIGZyZXF1ZW5jeS0KICAgICAgICAgICAgICAgIC8vICAgICAgICBvZi1vY2N1cmVuY2UgYW5hbHlzaXMgdG9vbC4gIFRoZSBkYXRhIG5lZWRzIHRvIGJlIG1vdmVkCiAgICAgICAgICAgICAgICAvLyAgICAgICAgaW50byBhIHJlc291cmNlIGFuZCBsb2FkZWQgZnJvbSB0aGVyZS4KICAgICAgICAgICAgICAgIHsweGExNDAsIDB4YTE0MSwgMHhhMTQyLCAweGExNDMsIDB4YTE0NywgMHhhMTQ5LCAweGExNzUsIDB4YTE3NiwgMHhhNDQwLCAweGE0NDYsCiAgICAgICAgICAgICAgICAgICAgICAgIDB4YTQ0NywgMHhhNDQ4LCAweGE0NTEsIDB4YTQ1NCwgMHhhNDU3LCAweGE0NjQsIDB4YTQ2YSwgMHhhNDZjLCAweGE0NzcsIDB4YTRhMywKICAgICAgICAgICAgICAgICAgICAgICAgMHhhNGE0LCAweGE0YTcsIDB4YTRjMSwgMHhhNGNlLCAweGE0ZDEsIDB4YTRkZiwgMHhhNGU4LCAweGE0ZmQsIDB4YTU0MCwgMHhhNTQ4LAogICAgICAgICAgICAgICAgICAgICAgICAweGE1NTgsIDB4YTU2OSwgMHhhNWNkLCAweGE1ZTcsIDB4YTY1NywgMHhhNjYxLCAweGE2NjIsIDB4YTY2OCwgMHhhNjcwLCAweGE2YTgsCiAgICAgICAgICAgICAgICAgICAgICAgIDB4YTZiMywgMHhhNmI5LCAweGE2ZDMsIDB4YTZkYiwgMHhhNmU2LCAweGE2ZjIsIDB4YTc0MCwgMHhhNzUxLCAweGE3NTksIDB4YTdkYSwKICAgICAgICAgICAgICAgICAgICAgICAgMHhhOGEzLCAweGE4YTUsIDB4YThhZCwgMHhhOGQxLCAweGE4ZDMsIDB4YThlNCwgMHhhOGZjLCAweGE5YzAsIDB4YTlkMiwgMHhhOWYzLAogICAgICAgICAgICAgICAgICAgICAgICAweGFhNmIsIDB4YWFiYSwgMHhhYWJlLCAweGFhY2MsIDB4YWFmYywgMHhhYzQ3LCAweGFjNGYsIDB4YWNiMCwgMHhhY2QyLCAweGFkNTksCiAgICAgICAgICAgICAgICAgICAgICAgIDB4YWVjOSwgMHhhZmUwLCAweGIwZWEsIDB4YjE2ZiwgMHhiMmIzLCAweGIyYzQsIDB4YjM2ZiwgMHhiNDRjLCAweGI0NGUsIDB4YjU0YywKICAgICAgICAgICAgICAgICAgICAgICAgMHhiNWE1LCAweGI1YmQsIDB4YjVkMCwgMHhiNWQ4LCAweGI2NzEsIDB4YjdlZCwgMHhiODY3LCAweGI5NDQsIDB4YmFkOCwgMHhiYjQ0LAogICAgICAgICAgICAgICAgICAgICAgICAweGJiYTEsIDB4YmRkMSwgMHhjMmM0LCAweGMzYjksIDB4YzQ0MCwgMHhjNDVmfTsKCiAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgYm9vbGVhbiBuZXh0Q2hhcihpdGVyYXRlZENoYXIgaXQsIENoYXJzZXREZXRlY3RvciBkZXQpIHsKICAgICAgICAgICAgaXQuZXJyb3IgPSBmYWxzZTsKICAgICAgICAgICAgaW50IGZpcnN0Qnl0ZTsKICAgICAgICAgICAgZmlyc3RCeXRlID0gaXQuY2hhclZhbHVlID0gaXQubmV4dEJ5dGUoZGV0KTsKICAgICAgICAgICAgaWYgKGZpcnN0Qnl0ZSA8IDApIHsKICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKGZpcnN0Qnl0ZSA8PSAweDdmIHx8IGZpcnN0Qnl0ZSA9PSAweGZmKSB7CiAgICAgICAgICAgICAgICAvLyBzaW5nbGUgYnl0ZSBjaGFyYWN0ZXIuCiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaW50IHNlY29uZEJ5dGUgPSBpdC5uZXh0Qnl0ZShkZXQpOwogICAgICAgICAgICBpZiAoc2Vjb25kQnl0ZSA8IDApIHsKICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBpdC5jaGFyVmFsdWUgPSAoaXQuY2hhclZhbHVlIDw8IDgpIHwgc2Vjb25kQnl0ZTsKCiAgICAgICAgICAgIGlmIChzZWNvbmRCeXRlIDwgMHg0MCB8fAogICAgICAgICAgICAgICAgICAgIHNlY29uZEJ5dGUgPT0gMHg3ZiB8fAogICAgICAgICAgICAgICAgICAgIHNlY29uZEJ5dGUgPT0gMHhmZikgewogICAgICAgICAgICAgICAgaXQuZXJyb3IgPSB0cnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgIH0KCiAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgQ2hhcnNldE1hdGNoIG1hdGNoKENoYXJzZXREZXRlY3RvciBkZXQpIHsKICAgICAgICAgICAgaW50IGNvbmZpZGVuY2UgPSBtYXRjaChkZXQsIGNvbW1vbkNoYXJzKTsKICAgICAgICAgICAgcmV0dXJuIGNvbmZpZGVuY2UgPT0gMCA/IG51bGwgOiBuZXcgQ2hhcnNldE1hdGNoKGRldCwgdGhpcywgY29uZmlkZW5jZSk7CiAgICAgICAgfQoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBTdHJpbmcgZ2V0TmFtZSgpIHsKICAgICAgICAgICAgcmV0dXJuICJCaWc1IjsKICAgICAgICB9CgoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBwdWJsaWMgU3RyaW5nIGdldExhbmd1YWdlKCkgewogICAgICAgICAgICByZXR1cm4gInpoIjsKICAgICAgICB9CiAgICB9CgoKICAgIC8qKgogICAgICogRVVDIGNoYXJzZXQgcmVjb2duaXplcnMuICBPbmUgYWJzdHJhY3QgY2xhc3MgdGhhdCBwcm92aWRlcyB0aGUgY29tbW9uIGZ1bmN0aW9uCiAgICAgKiBmb3IgZ2V0dGluZyB0aGUgbmV4dCBjaGFyYWN0ZXIgYWNjb3JkaW5nIHRvIHRoZSBFVUMgZW5jb2Rpbmcgc2NoZW1lLAogICAgICogYW5kIG5lc3RlZCBkZXJpdmVkIGNsYXNzZXMgZm9yIEVVQ19LUiwgRVVDX0pQLCBFVUNfQ04uCiAgICAgKi8KICAgIGFic3RyYWN0IHN0YXRpYyBjbGFzcyBDaGFyc2V0UmVjb2dfZXVjIGV4dGVuZHMgQ2hhcnNldFJlY29nX21iY3MgewoKICAgICAgICAvKgogICAgICAgICAqICAobm9uLUphdmFkb2MpCiAgICAgICAgICogIEdldCB0aGUgbmV4dCBjaGFyYWN0ZXIgdmFsdWUgZm9yIEVVQyBiYXNlZCBlbmNvZGluZ3MuCiAgICAgICAgICogIENoYXJhY3RlciAidmFsdWUiIGlzIHNpbXBseSB0aGUgcmF3IGJ5dGVzIHRoYXQgbWFrZSB1cCB0aGUgY2hhcmFjdGVyCiAgICAgICAgICogICAgIHBhY2tlZCBpbnRvIGFuIGludC4KICAgICAgICAgKi8KICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBib29sZWFuIG5leHRDaGFyKGl0ZXJhdGVkQ2hhciBpdCwgQ2hhcnNldERldGVjdG9yIGRldCkgewogICAgICAgICAgICBpdC5lcnJvciA9IGZhbHNlOwogICAgICAgICAgICBpbnQgZmlyc3RCeXRlOwogICAgICAgICAgICBpbnQgc2Vjb25kQnl0ZTsKICAgICAgICAgICAgaW50IHRoaXJkQnl0ZTsKICAgICAgICAgICAgLy9pbnQgZm91cnRoQnl0ZSA9IDA7CgogICAgICAgICAgICBidWlsZENoYXI6CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGZpcnN0Qnl0ZSA9IGl0LmNoYXJWYWx1ZSA9IGl0Lm5leHRCeXRlKGRldCk7CiAgICAgICAgICAgICAgICBpZiAoZmlyc3RCeXRlIDwgMCkgewogICAgICAgICAgICAgICAgICAgIC8vIFJhbiBvZmYgdGhlIGVuZCBvZiB0aGUgaW5wdXQgZGF0YQogICAgICAgICAgICAgICAgICAgIGl0LmRvbmUgPSB0cnVlOwogICAgICAgICAgICAgICAgICAgIGJyZWFrIGJ1aWxkQ2hhcjsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChmaXJzdEJ5dGUgPD0gMHg4ZCkgewogICAgICAgICAgICAgICAgICAgIC8vIHNpbmdsZSBieXRlIGNoYXIKICAgICAgICAgICAgICAgICAgICBicmVhayBidWlsZENoYXI7CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgc2Vjb25kQnl0ZSA9IGl0Lm5leHRCeXRlKGRldCk7CiAgICAgICAgICAgICAgICBpdC5jaGFyVmFsdWUgPSAoaXQuY2hhclZhbHVlIDw8IDgpIHwgc2Vjb25kQnl0ZTsKCiAgICAgICAgICAgICAgICBpZiAoZmlyc3RCeXRlID49IDB4QTEgJiYgZmlyc3RCeXRlIDw9IDB4ZmUpIHsKICAgICAgICAgICAgICAgICAgICAvLyBUd28gYnl0ZSBDaGFyCiAgICAgICAgICAgICAgICAgICAgaWYgKHNlY29uZEJ5dGUgPCAweGExKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGl0LmVycm9yID0gdHJ1ZTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgYnJlYWsgYnVpbGRDaGFyOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGZpcnN0Qnl0ZSA9PSAweDhlKSB7CiAgICAgICAgICAgICAgICAgICAgLy8gQ29kZSBTZXQgMi4KICAgICAgICAgICAgICAgICAgICAvLyAgIEluIEVVQy1KUCwgdG90YWwgY2hhciBzaXplIGlzIDIgYnl0ZXMsIG9ubHkgb25lIGJ5dGUgb2YgYWN0dWFsIGNoYXIgdmFsdWUuCiAgICAgICAgICAgICAgICAgICAgLy8gICBJbiBFVUMtVFcsIHRvdGFsIGNoYXIgc2l6ZSBpcyA0IGJ5dGVzLCB0aHJlZSBieXRlcyBjb250cmlidXRlIHRvIGNoYXIgdmFsdWUuCiAgICAgICAgICAgICAgICAgICAgLy8gV2UgZG9uJ3Qga25vdyB3aGljaCB3ZSd2ZSBnb3QuCiAgICAgICAgICAgICAgICAgICAgLy8gVHJlYXQgaXQgbGlrZSBFVUMtSlAuICBJZiB0aGUgZGF0YSByZWFsbHkgd2FzIEVVQy1UVywgdGhlIGZvbGxvd2luZyB0d28KICAgICAgICAgICAgICAgICAgICAvLyAgIGJ5dGVzIHdpbGwgbG9vayBsaWtlIGEgd2VsbCBmb3JtZWQgMiBieXRlIGNoYXIuCiAgICAgICAgICAgICAgICAgICAgaWYgKHNlY29uZEJ5dGUgPCAweGExKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGl0LmVycm9yID0gdHJ1ZTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgYnJlYWsgYnVpbGRDaGFyOwogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGlmIChmaXJzdEJ5dGUgPT0gMHg4ZikgewogICAgICAgICAgICAgICAgICAgIC8vIENvZGUgc2V0IDMuCiAgICAgICAgICAgICAgICAgICAgLy8gVGhyZWUgYnl0ZSB0b3RhbCBjaGFyIHNpemUsIHR3byBieXRlcyBvZiBhY3R1YWwgY2hhciB2YWx1ZS4KICAgICAgICAgICAgICAgICAgICB0aGlyZEJ5dGUgPSBpdC5uZXh0Qnl0ZShkZXQpOwogICAgICAgICAgICAgICAgICAgIGl0LmNoYXJWYWx1ZSA9IChpdC5jaGFyVmFsdWUgPDwgOCkgfCB0aGlyZEJ5dGU7CiAgICAgICAgICAgICAgICAgICAgaWYgKHRoaXJkQnl0ZSA8IDB4YTEpIHsKICAgICAgICAgICAgICAgICAgICAgICAgaXQuZXJyb3IgPSB0cnVlOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgcmV0dXJuICghaXQuZG9uZSk7CiAgICAgICAgfQoKICAgICAgICAvKioKICAgICAgICAgKiBUaGUgY2hhcnNldCByZWNvZ25pemUgZm9yIEVVQy1KUC4gIEEgc2luZ2xldG9uIGluc3RhbmNlIG9mIHRoaXMgY2xhc3MKICAgICAgICAgKiBpcyBjcmVhdGVkIGFuZCBrZXB0IGJ5IHRoZSBwdWJsaWMgQ2hhcnNldERldGVjdG9yIGNsYXNzCiAgICAgICAgICovCiAgICAgICAgc3RhdGljIGNsYXNzIENoYXJzZXRSZWNvZ19ldWNfanAgZXh0ZW5kcyBDaGFyc2V0UmVjb2dfZXVjIHsKICAgICAgICAgICAgc3RhdGljIGludFtdIGNvbW1vbkNoYXJzID0KICAgICAgICAgICAgICAgICAgICAvLyBUT0RPOiAgVGhpcyBzZXQgb2YgZGF0YSBjb21lcyBmcm9tIHRoZSBjaGFyYWN0ZXIgZnJlcXVlbmN5LQogICAgICAgICAgICAgICAgICAgIC8vICAgICAgICBvZi1vY2N1cmVuY2UgYW5hbHlzaXMgdG9vbC4gIFRoZSBkYXRhIG5lZWRzIHRvIGJlIG1vdmVkCiAgICAgICAgICAgICAgICAgICAgLy8gICAgICAgIGludG8gYSByZXNvdXJjZSBhbmQgbG9hZGVkIGZyb20gdGhlcmUuCiAgICAgICAgICAgICAgICAgICAgezB4YTFhMSwgMHhhMWEyLCAweGExYTMsIDB4YTFhNiwgMHhhMWJjLCAweGExY2EsIDB4YTFjYiwgMHhhMWQ2LCAweGExZDcsIDB4YTRhMiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YTRhNCwgMHhhNGE2LCAweGE0YTgsIDB4YTRhYSwgMHhhNGFiLCAweGE0YWMsIDB4YTRhZCwgMHhhNGFmLCAweGE0YjEsIDB4YTRiMywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YTRiNSwgMHhhNGI3LCAweGE0YjksIDB4YTRiYiwgMHhhNGJkLCAweGE0YmYsIDB4YTRjMCwgMHhhNGMxLCAweGE0YzMsIDB4YTRjNCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YTRjNiwgMHhhNGM3LCAweGE0YzgsIDB4YTRjOSwgMHhhNGNhLCAweGE0Y2IsIDB4YTRjZSwgMHhhNGNmLCAweGE0ZDAsIDB4YTRkZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YTRkZiwgMHhhNGUxLCAweGE0ZTIsIDB4YTRlNCwgMHhhNGU4LCAweGE0ZTksIDB4YTRlYSwgMHhhNGViLCAweGE0ZWMsIDB4YTRlZiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YTRmMiwgMHhhNGYzLCAweGE1YTIsIDB4YTVhMywgMHhhNWE0LCAweGE1YTYsIDB4YTVhNywgMHhhNWFhLCAweGE1YWQsIDB4YTVhZiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YTViMCwgMHhhNWIzLCAweGE1YjUsIDB4YTViNywgMHhhNWI4LCAweGE1YjksIDB4YTViZiwgMHhhNWMzLCAweGE1YzYsIDB4YTVjNywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YTVjOCwgMHhhNWM5LCAweGE1Y2IsIDB4YTVkMCwgMHhhNWQ1LCAweGE1ZDYsIDB4YTVkNywgMHhhNWRlLCAweGE1ZTAsIDB4YTVlMSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YTVlNSwgMHhhNWU5LCAweGE1ZWEsIDB4YTVlYiwgMHhhNWVjLCAweGE1ZWQsIDB4YTVmMywgMHhiOGE5LCAweGI5ZDQsIDB4YmFlZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YmJjOCwgMHhiZWYwLCAweGJmYjcsIDB4YzRlYSwgMHhjNmZjLCAweGM3YmQsIDB4Y2FiOCwgMHhjYWYzLCAweGNiZGMsIDB4Y2RkMX07CgogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgU3RyaW5nIGdldE5hbWUoKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gIkVVQy1KUCI7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIEBPdmVycmlkZQogICAgICAgICAgICBDaGFyc2V0TWF0Y2ggbWF0Y2goQ2hhcnNldERldGVjdG9yIGRldCkgewogICAgICAgICAgICAgICAgaW50IGNvbmZpZGVuY2UgPSBtYXRjaChkZXQsIGNvbW1vbkNoYXJzKTsKICAgICAgICAgICAgICAgIHJldHVybiBjb25maWRlbmNlID09IDAgPyBudWxsIDogbmV3IENoYXJzZXRNYXRjaChkZXQsIHRoaXMsIGNvbmZpZGVuY2UpOwogICAgICAgICAgICB9CgogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgcHVibGljIFN0cmluZyBnZXRMYW5ndWFnZSgpIHsKICAgICAgICAgICAgICAgIHJldHVybiAiamEiOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICAvKioKICAgICAgICAgKiBUaGUgY2hhcnNldCByZWNvZ25pemUgZm9yIEVVQy1LUi4gIEEgc2luZ2xldG9uIGluc3RhbmNlIG9mIHRoaXMgY2xhc3MKICAgICAgICAgKiBpcyBjcmVhdGVkIGFuZCBrZXB0IGJ5IHRoZSBwdWJsaWMgQ2hhcnNldERldGVjdG9yIGNsYXNzCiAgICAgICAgICovCiAgICAgICAgc3RhdGljIGNsYXNzIENoYXJzZXRSZWNvZ19ldWNfa3IgZXh0ZW5kcyBDaGFyc2V0UmVjb2dfZXVjIHsKICAgICAgICAgICAgc3RhdGljIGludFtdIGNvbW1vbkNoYXJzID0KICAgICAgICAgICAgICAgICAgICAvLyBUT0RPOiAgVGhpcyBzZXQgb2YgZGF0YSBjb21lcyBmcm9tIHRoZSBjaGFyYWN0ZXIgZnJlcXVlbmN5LQogICAgICAgICAgICAgICAgICAgIC8vICAgICAgICBvZi1vY2N1cmVuY2UgYW5hbHlzaXMgdG9vbC4gIFRoZSBkYXRhIG5lZWRzIHRvIGJlIG1vdmVkCiAgICAgICAgICAgICAgICAgICAgLy8gICAgICAgIGludG8gYSByZXNvdXJjZSBhbmQgbG9hZGVkIGZyb20gdGhlcmUuCiAgICAgICAgICAgICAgICAgICAgezB4YjBhMSwgMHhiMGIzLCAweGIwYzUsIDB4YjBjZCwgMHhiMGQ0LCAweGIwZTYsIDB4YjBlZCwgMHhiMGY4LCAweGIwZmEsIDB4YjBmYywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YjFiOCwgMHhiMWI5LCAweGIxYzcsIDB4YjFkNywgMHhiMWUyLCAweGIzYWEsIDB4YjNiYiwgMHhiNGMyLCAweGI0Y2YsIDB4YjRkOSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YjRlYiwgMHhiNWE1LCAweGI1YjUsIDB4YjViZiwgMHhiNWM3LCAweGI1ZTksIDB4YjZmMywgMHhiN2FmLCAweGI3YzIsIDB4YjdjZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YjhhNiwgMHhiOGFlLCAweGI4YjYsIDB4YjhiOCwgMHhiOGJiLCAweGI4ZTksIDB4YjlhYiwgMHhiOWFlLCAweGI5Y2MsIDB4YjljZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YjlmZCwgMHhiYWI4LCAweGJhY2UsIDB4YmFkMCwgMHhiYWYxLCAweGJiZTcsIDB4YmJmMywgMHhiYmZkLCAweGJjYWQsIDB4YmNiYSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YmNkMiwgMHhiY2Y2LCAweGJkYmEsIDB4YmRjMCwgMHhiZGMzLCAweGJkYzUsIDB4YmVjNiwgMHhiZWM4LCAweGJlZGYsIDB4YmVlZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YmVmOCwgMHhiZWZhLCAweGJmYTEsIDB4YmZhOSwgMHhiZmMwLCAweGJmZTQsIDB4YmZlYiwgMHhiZmVjLCAweGJmZjgsIDB4YzBhNywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YzBhZiwgMHhjMGI4LCAweGMwYmEsIDB4YzBiYiwgMHhjMGJkLCAweGMwYzcsIDB4YzBjYywgMHhjMGNlLCAweGMwY2YsIDB4YzBkNiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YzBkYSwgMHhjMGU1LCAweGMwZmIsIDB4YzBmYywgMHhjMWE0LCAweGMxYTYsIDB4YzFiNiwgMHhjMWQ2LCAweGMxZGYsIDB4YzFmNiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIDB4YzFmOCwgMHhjNGExLCAweGM1Y2QsIDB4YzZhZSwgMHhjN2NmLCAweGM3ZDEsIDB4YzdkMiwgMHhjN2Q4LCAweGM3ZTUsIDB4YzhhZH07CgogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgU3RyaW5nIGdldE5hbWUoKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gIkVVQy1LUiI7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIEBPdmVycmlkZQogICAgICAgICAgICBDaGFyc2V0TWF0Y2ggbWF0Y2goQ2hhcnNldERldGVjdG9yIGRldCkgewogICAgICAgICAgICAgICAgaW50IGNvbmZpZGVuY2UgPSBtYXRjaChkZXQsIGNvbW1vbkNoYXJzKTsKICAgICAgICAgICAgICAgIHJldHVybiBjb25maWRlbmNlID09IDAgPyBudWxsIDogbmV3IENoYXJzZXRNYXRjaChkZXQsIHRoaXMsIGNvbmZpZGVuY2UpOwogICAgICAgICAgICB9CgogICAgICAgICAgICBAT3ZlcnJpZGUKICAgICAgICAgICAgcHVibGljIFN0cmluZyBnZXRMYW5ndWFnZSgpIHsKICAgICAgICAgICAgICAgIHJldHVybiAia28iOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogR0ItMTgwMzAgcmVjb2duaXplci4gVXNlcyBzaW1wbGlmaWVkIENoaW5lc2Ugc3RhdGlzdGljcy4KICAgICAqLwogICAgc3RhdGljIGNsYXNzIENoYXJzZXRSZWNvZ19nYl8xODAzMCBleHRlbmRzIENoYXJzZXRSZWNvZ19tYmNzIHsKCiAgICAgICAgLyoKICAgICAgICAgKiAgKG5vbi1KYXZhZG9jKQogICAgICAgICAqICBHZXQgdGhlIG5leHQgY2hhcmFjdGVyIHZhbHVlIGZvciBFVUMgYmFzZWQgZW5jb2RpbmdzLgogICAgICAgICAqICBDaGFyYWN0ZXIgInZhbHVlIiBpcyBzaW1wbHkgdGhlIHJhdyBieXRlcyB0aGF0IG1ha2UgdXAgdGhlIGNoYXJhY3RlcgogICAgICAgICAqICAgICBwYWNrZWQgaW50byBhbiBpbnQuCiAgICAgICAgICovCiAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgYm9vbGVhbiBuZXh0Q2hhcihpdGVyYXRlZENoYXIgaXQsIENoYXJzZXREZXRlY3RvciBkZXQpIHsKICAgICAgICAgICAgaXQuZXJyb3IgPSBmYWxzZTsKICAgICAgICAgICAgaW50IGZpcnN0Qnl0ZTsKICAgICAgICAgICAgaW50IHNlY29uZEJ5dGU7CiAgICAgICAgICAgIGludCB0aGlyZEJ5dGU7CiAgICAgICAgICAgIGludCBmb3VydGhCeXRlOwoKICAgICAgICAgICAgYnVpbGRDaGFyOgogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBmaXJzdEJ5dGUgPSBpdC5jaGFyVmFsdWUgPSBpdC5uZXh0Qnl0ZShkZXQpOwoKICAgICAgICAgICAgICAgIGlmIChmaXJzdEJ5dGUgPCAwKSB7CiAgICAgICAgICAgICAgICAgICAgLy8gUmFuIG9mZiB0aGUgZW5kIG9mIHRoZSBpbnB1dCBkYXRhCiAgICAgICAgICAgICAgICAgICAgaXQuZG9uZSA9IHRydWU7CiAgICAgICAgICAgICAgICAgICAgYnJlYWsgYnVpbGRDaGFyOwogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGlmIChmaXJzdEJ5dGUgPD0gMHg4MCkgewogICAgICAgICAgICAgICAgICAgIC8vIHNpbmdsZSBieXRlIGNoYXIKICAgICAgICAgICAgICAgICAgICBicmVhayBidWlsZENoYXI7CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgc2Vjb25kQnl0ZSA9IGl0Lm5leHRCeXRlKGRldCk7CiAgICAgICAgICAgICAgICBpdC5jaGFyVmFsdWUgPSAoaXQuY2hhclZhbHVlIDw8IDgpIHwgc2Vjb25kQnl0ZTsKCiAgICAgICAgICAgICAgICBpZiAoZmlyc3RCeXRlID49IDB4ODEgJiYgZmlyc3RCeXRlIDw9IDB4RkUpIHsKICAgICAgICAgICAgICAgICAgICAvLyBUd28gYnl0ZSBDaGFyCiAgICAgICAgICAgICAgICAgICAgaWYgKChzZWNvbmRCeXRlID49IDB4NDAgJiYgc2Vjb25kQnl0ZSA8PSAweDdFKSB8fCAoc2Vjb25kQnl0ZSA+PSA4MCAmJiBzZWNvbmRCeXRlIDw9IDB4RkUpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrIGJ1aWxkQ2hhcjsKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIC8vIEZvdXIgYnl0ZSBjaGFyCiAgICAgICAgICAgICAgICAgICAgaWYgKHNlY29uZEJ5dGUgPj0gMHgzMCAmJiBzZWNvbmRCeXRlIDw9IDB4MzkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhpcmRCeXRlID0gaXQubmV4dEJ5dGUoZGV0KTsKCiAgICAgICAgICAgICAgICAgICAgICAgIGlmICh0aGlyZEJ5dGUgPj0gMHg4MSAmJiB0aGlyZEJ5dGUgPD0gMHhGRSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgZm91cnRoQnl0ZSA9IGl0Lm5leHRCeXRlKGRldCk7CgogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGZvdXJ0aEJ5dGUgPj0gMHgzMCAmJiBmb3VydGhCeXRlIDw9IDB4MzkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpdC5jaGFyVmFsdWUgPSAoaXQuY2hhclZhbHVlIDw8IDE2KSB8ICh0aGlyZEJ5dGUgPDwgOCkgfCBmb3VydGhCeXRlOwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrIGJ1aWxkQ2hhcjsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgaXQuZXJyb3IgPSB0cnVlOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICByZXR1cm4gKCFpdC5kb25lKTsKICAgICAgICB9CgogICAgICAgIHN0YXRpYyBpbnRbXSBjb21tb25DaGFycyA9CiAgICAgICAgICAgICAgICAvLyBUT0RPOiAgVGhpcyBzZXQgb2YgZGF0YSBjb21lcyBmcm9tIHRoZSBjaGFyYWN0ZXIgZnJlcXVlbmN5LQogICAgICAgICAgICAgICAgLy8gICAgICAgIG9mLW9jY3VyZW5jZSBhbmFseXNpcyB0b29sLiAgVGhlIGRhdGEgbmVlZHMgdG8gYmUgbW92ZWQKICAgICAgICAgICAgICAgIC8vICAgICAgICBpbnRvIGEgcmVzb3VyY2UgYW5kIGxvYWRlZCBmcm9tIHRoZXJlLgogICAgICAgICAgICAgICAgezB4YTFhMSwgMHhhMWEyLCAweGExYTMsIDB4YTFhNCwgMHhhMWIwLCAweGExYjEsIDB4YTFmMSwgMHhhMWYzLCAweGEzYTEsIDB4YTNhYywKICAgICAgICAgICAgICAgICAgICAgICAgMHhhM2JhLCAweGIxYTgsIDB4YjFiOCwgMHhiMWJlLCAweGIyYmIsIDB4YjNjOSwgMHhiM2Y2LCAweGI0ZjMsIDB4YjViZCwgMHhiNWM0LAogICAgICAgICAgICAgICAgICAgICAgICAweGI1ZTMsIDB4YjZhZiwgMHhiNmQ0LCAweGI2ZTAsIDB4YjdhMiwgMHhiN2E4LCAweGI3YmQsIDB4YjdkNiwgMHhiN2RkLCAweGI4YjQsCiAgICAgICAgICAgICAgICAgICAgICAgIDB4YjhkZiwgMHhiOGY2LCAweGI5YWIsIDB4YjljOSwgMHhiOWQ4LCAweGI5ZmEsIDB4YjlmZCwgMHhiYWNkLCAweGJiYTcsIDB4YmJkNiwKICAgICAgICAgICAgICAgICAgICAgICAgMHhiYmUxLCAweGJiZmEsIDB4YmNiYywgMHhiY2RiLCAweGJjZmUsIDB4YmRjYywgMHhiZWNkLCAweGJlZGQsIDB4YmZiNCwgMHhiZmM2LAogICAgICAgICAgICAgICAgICAgICAgICAweGJmYzksIDB4YzBiNCwgMHhjMGVkLCAweGMxY2IsIDB4YzJkYiwgMHhjM2M3LCAweGM0ZGMsIDB4YzRlYSwgMHhjNWNjLCAweGM2ZjcsCiAgICAgICAgICAgICAgICAgICAgICAgIDB4YzdmOCwgMHhjOGFiLCAweGM4Y2IsIDB4YzhkNSwgMHhjOGU3LCAweGM5Y2YsIDB4YzlmYSwgMHhjYWIxLCAweGNhYjUsIDB4Y2FjNywKICAgICAgICAgICAgICAgICAgICAgICAgMHhjYWQwLCAweGNhZDYsIDB4Y2FmNSwgMHhjYWZkLCAweGNjZWMsIDB4Y2RmOCwgMHhjZWFhLCAweGNlYzQsIDB4Y2VkMiwgMHhjZWU1LAogICAgICAgICAgICAgICAgICAgICAgICAweGNmYjUsIDB4Y2ZjMiwgMHhjZmQ2LCAweGQwYzIsIDB4ZDBjNSwgMHhkMGQwLCAweGQwZDQsIDB4ZDFhNywgMHhkMmFhLCAweGQyYjIsCiAgICAgICAgICAgICAgICAgICAgICAgIDB4ZDJiNSwgMHhkMmJiLCAweGQyZDQsIDB4ZDNjMywgMHhkM2QwLCAweGQzZmQsIDB4ZDRjMiwgMHhkNGRhLCAweGQ1ZTIsIDB4ZDZkMH07CgoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBTdHJpbmcgZ2V0TmFtZSgpIHsKICAgICAgICAgICAgcmV0dXJuICJHQjE4MDMwIjsKICAgICAgICB9CgogICAgICAgIEBPdmVycmlkZQogICAgICAgIENoYXJzZXRNYXRjaCBtYXRjaChDaGFyc2V0RGV0ZWN0b3IgZGV0KSB7CiAgICAgICAgICAgIGludCBjb25maWRlbmNlID0gbWF0Y2goZGV0LCBjb21tb25DaGFycyk7CiAgICAgICAgICAgIHJldHVybiBjb25maWRlbmNlID09IDAgPyBudWxsIDogbmV3IENoYXJzZXRNYXRjaChkZXQsIHRoaXMsIGNvbmZpZGVuY2UpOwogICAgICAgIH0KCiAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgcHVibGljIFN0cmluZyBnZXRMYW5ndWFnZSgpIHsKICAgICAgICAgICAgcmV0dXJuICJ6aCI7CiAgICAgICAgfQogICAgfQoKCn0K
+// © 2016 and later: Unicode, Inc. and others.
+// License & terms of use: http://www.unicode.org/copyright.html
+/*
+ ****************************************************************************
+ * Copyright (C) 2005-2012, International Business Machines Corporation and *
+ * others. All Rights Reserved.                                             *
+ ****************************************************************************
+ *
+ */
+package io.legado.app.lib.icu4j;
+
+import java.util.Arrays;
+
+/**
+ * CharsetRecognizer implemenation for Asian  - double or multi-byte - charsets.
+ * Match is determined mostly by the input data adhering to the
+ * encoding scheme for the charset, and, optionally,
+ * frequency-of-occurence of characters.
+ * <p/>
+ * Instances of this class are singletons, one per encoding
+ * being recognized.  They are created in the main
+ * CharsetDetector class and kept in the global list of available
+ * encodings to be checked.  The specific encoding being recognized
+ * is determined by subclass.
+ */
+abstract class CharsetRecog_mbcs extends CharsetRecognizer {
+
+    /**
+     * Get the IANA name of this charset.
+     *
+     * @return the charset name.
+     */
+    @Override
+    abstract String getName();
+
+
+    /**
+     * Test the match of this charset with the input text data
+     * which is obtained via the CharsetDetector object.
+     *
+     * @param det The CharsetDetector, which contains the input text
+     *            to be checked for being in this charset.
+     * @return Two values packed into one int  (Damn java, anyhow)
+     * <br/>
+     * bits 0-7:  the match confidence, ranging from 0-100
+     * <br/>
+     * bits 8-15: The match reason, an enum-like value.
+     */
+    int match(CharsetDetector det, int[] commonChars) {
+        @SuppressWarnings("unused")
+        int singleByteCharCount = 0;  //TODO Do we really need this?
+        int doubleByteCharCount = 0;
+        int commonCharCount = 0;
+        int badCharCount = 0;
+        int totalCharCount = 0;
+        int confidence = 0;
+        iteratedChar iter = new iteratedChar();
+
+        detectBlock:
+        {
+            for (iter.reset(); nextChar(iter, det); ) {
+                totalCharCount++;
+                if (iter.error) {
+                    badCharCount++;
+                } else {
+                    long cv = iter.charValue & 0xFFFFFFFFL;
+
+                    if (cv <= 0xff) {
+                        singleByteCharCount++;
+                    } else {
+                        doubleByteCharCount++;
+                        if (commonChars != null) {
+                            // NOTE: This assumes that there are no 4-byte common chars.
+                            if (Arrays.binarySearch(commonChars, (int) cv) >= 0) {
+                                commonCharCount++;
+                            }
+                        }
+                    }
+                }
+                if (badCharCount >= 2 && badCharCount * 5 >= doubleByteCharCount) {
+                    // Bail out early if the byte data is not matching the encoding scheme.
+                    break detectBlock;
+                }
+            }
+
+            if (doubleByteCharCount <= 10 && badCharCount == 0) {
+                // Not many multi-byte chars.
+                if (doubleByteCharCount == 0 && totalCharCount < 10) {
+                    // There weren't any multibyte sequences, and there was a low density of non-ASCII single bytes.
+                    // We don't have enough data to have any confidence.
+                    // Statistical analysis of single byte non-ASCII charcters would probably help here.
+                    confidence = 0;
+                } else {
+                    //   ASCII or ISO file?  It's probably not our encoding,
+                    //   but is not incompatible with our encoding, so don't give it a zero.
+                    confidence = 10;
+                }
+
+                break detectBlock;
+            }
+
+            //
+            //  No match if there are too many characters that don't fit the encoding scheme.
+            //    (should we have zero tolerance for these?)
+            //
+            if (doubleByteCharCount < 20 * badCharCount) {
+                confidence = 0;
+                break detectBlock;
+            }
+
+            if (commonChars == null) {
+                // We have no statistics on frequently occuring characters.
+                //  Assess confidence purely on having a reasonable number of
+                //  multi-byte characters (the more the better
+                confidence = 30 + doubleByteCharCount - 20 * badCharCount;
+                if (confidence > 100) {
+                    confidence = 100;
+                }
+            } else {
+                //
+                // Frequency of occurence statistics exist.
+                //
+                double maxVal = Math.log((float) doubleByteCharCount / 4);
+                double scaleFactor = 90.0 / maxVal;
+                confidence = (int) (Math.log(commonCharCount + 1) * scaleFactor + 10);
+                confidence = Math.min(confidence, 100);
+            }
+        }   // end of detectBlock:
+
+        return confidence;
+    }
+
+    // "Character"  iterated character class.
+    //    Recognizers for specific mbcs encodings make their "characters" available
+    //    by providing a nextChar() function that fills in an instance of iteratedChar
+    //    with the next char from the input.
+    //    The returned characters are not converted to Unicode, but remain as the raw
+    //    bytes (concatenated into an int) from the codepage data.
+    //
+    //  For Asian charsets, use the raw input rather than the input that has been
+    //   stripped of markup.  Detection only considers multi-byte chars, effectively
+    //   stripping markup anyway, and double byte chars do occur in markup too.
+    //
+    static class iteratedChar {
+        int charValue = 0;             // 1-4 bytes from the raw input data
+        int nextIndex = 0;
+        boolean error = false;
+        boolean done = false;
+
+        void reset() {
+            charValue = 0;
+            nextIndex = 0;
+            error = false;
+            done = false;
+        }
+
+        int nextByte(CharsetDetector det) {
+            if (nextIndex >= det.fRawLength) {
+                done = true;
+                return -1;
+            }
+            return det.fRawInput[nextIndex++] & 0x00ff;
+        }
+    }
+
+    /**
+     * Get the next character (however many bytes it is) from the input data
+     * Subclasses for specific charset encodings must implement this function
+     * to get characters according to the rules of their encoding scheme.
+     * <p>
+     * This function is not a method of class iteratedChar only because
+     * that would require a lot of extra derived classes, which is awkward.
+     *
+     * @param it  The iteratedChar "struct" into which the returned char is placed.
+     * @param det The charset detector, which is needed to get at the input byte data
+     *            being iterated over.
+     * @return True if a character was returned, false at end of input.
+     */
+    abstract boolean nextChar(iteratedChar it, CharsetDetector det);
+
+
+    /**
+     * Shift-JIS charset recognizer.
+     */
+    static class CharsetRecog_sjis extends CharsetRecog_mbcs {
+        static int[] commonChars =
+                // TODO:  This set of data comes from the character frequency-
+                //        of-occurence analysis tool.  The data needs to be moved
+                //        into a resource and loaded from there.
+                {0x8140, 0x8141, 0x8142, 0x8145, 0x815b, 0x8169, 0x816a, 0x8175, 0x8176, 0x82a0,
+                        0x82a2, 0x82a4, 0x82a9, 0x82aa, 0x82ab, 0x82ad, 0x82af, 0x82b1, 0x82b3, 0x82b5,
+                        0x82b7, 0x82bd, 0x82be, 0x82c1, 0x82c4, 0x82c5, 0x82c6, 0x82c8, 0x82c9, 0x82cc,
+                        0x82cd, 0x82dc, 0x82e0, 0x82e7, 0x82e8, 0x82e9, 0x82ea, 0x82f0, 0x82f1, 0x8341,
+                        0x8343, 0x834e, 0x834f, 0x8358, 0x835e, 0x8362, 0x8367, 0x8375, 0x8376, 0x8389,
+                        0x838a, 0x838b, 0x838d, 0x8393, 0x8e96, 0x93fa, 0x95aa};
+
+        @Override
+        boolean nextChar(iteratedChar it, CharsetDetector det) {
+            it.error = false;
+            int firstByte;
+            firstByte = it.charValue = it.nextByte(det);
+            if (firstByte < 0) {
+                return false;
+            }
+
+            if (firstByte <= 0x7f || (firstByte > 0xa0 && firstByte <= 0xdf)) {
+                return true;
+            }
+
+            int secondByte = it.nextByte(det);
+            if (secondByte < 0) {
+                return false;
+            }
+            it.charValue = (firstByte << 8) | secondByte;
+            if (!((secondByte >= 0x40 && secondByte <= 0x7f) || (secondByte >= 0x80 && secondByte <= 0xff))) {
+                // Illegal second byte value.
+                it.error = true;
+            }
+            return true;
+        }
+
+        @Override
+        CharsetMatch match(CharsetDetector det) {
+            int confidence = match(det, commonChars);
+            return confidence == 0 ? null : new CharsetMatch(det, this, confidence);
+        }
+
+        @Override
+        String getName() {
+            return "Shift_JIS";
+        }
+
+        @Override
+        public String getLanguage() {
+            return "ja";
+        }
+
+
+    }
+
+
+    /**
+     * Big5 charset recognizer.
+     */
+    static class CharsetRecog_big5 extends CharsetRecog_mbcs {
+        static int[] commonChars =
+                // TODO:  This set of data comes from the character frequency-
+                //        of-occurence analysis tool.  The data needs to be moved
+                //        into a resource and loaded from there.
+                {0xa140, 0xa141, 0xa142, 0xa143, 0xa147, 0xa149, 0xa175, 0xa176, 0xa440, 0xa446,
+                        0xa447, 0xa448, 0xa451, 0xa454, 0xa457, 0xa464, 0xa46a, 0xa46c, 0xa477, 0xa4a3,
+                        0xa4a4, 0xa4a7, 0xa4c1, 0xa4ce, 0xa4d1, 0xa4df, 0xa4e8, 0xa4fd, 0xa540, 0xa548,
+                        0xa558, 0xa569, 0xa5cd, 0xa5e7, 0xa657, 0xa661, 0xa662, 0xa668, 0xa670, 0xa6a8,
+                        0xa6b3, 0xa6b9, 0xa6d3, 0xa6db, 0xa6e6, 0xa6f2, 0xa740, 0xa751, 0xa759, 0xa7da,
+                        0xa8a3, 0xa8a5, 0xa8ad, 0xa8d1, 0xa8d3, 0xa8e4, 0xa8fc, 0xa9c0, 0xa9d2, 0xa9f3,
+                        0xaa6b, 0xaaba, 0xaabe, 0xaacc, 0xaafc, 0xac47, 0xac4f, 0xacb0, 0xacd2, 0xad59,
+                        0xaec9, 0xafe0, 0xb0ea, 0xb16f, 0xb2b3, 0xb2c4, 0xb36f, 0xb44c, 0xb44e, 0xb54c,
+                        0xb5a5, 0xb5bd, 0xb5d0, 0xb5d8, 0xb671, 0xb7ed, 0xb867, 0xb944, 0xbad8, 0xbb44,
+                        0xbba1, 0xbdd1, 0xc2c4, 0xc3b9, 0xc440, 0xc45f};
+
+        @Override
+        boolean nextChar(iteratedChar it, CharsetDetector det) {
+            it.error = false;
+            int firstByte;
+            firstByte = it.charValue = it.nextByte(det);
+            if (firstByte < 0) {
+                return false;
+            }
+
+            if (firstByte <= 0x7f || firstByte == 0xff) {
+                // single byte character.
+                return true;
+            }
+
+            int secondByte = it.nextByte(det);
+            if (secondByte < 0) {
+                return false;
+            }
+            it.charValue = (it.charValue << 8) | secondByte;
+
+            if (secondByte < 0x40 ||
+                    secondByte == 0x7f ||
+                    secondByte == 0xff) {
+                it.error = true;
+            }
+            return true;
+        }
+
+        @Override
+        CharsetMatch match(CharsetDetector det) {
+            int confidence = match(det, commonChars);
+            return confidence == 0 ? null : new CharsetMatch(det, this, confidence);
+        }
+
+        @Override
+        String getName() {
+            return "Big5";
+        }
+
+
+        @Override
+        public String getLanguage() {
+            return "zh";
+        }
+    }
+
+
+    /**
+     * EUC charset recognizers.  One abstract class that provides the common function
+     * for getting the next character according to the EUC encoding scheme,
+     * and nested derived classes for EUC_KR, EUC_JP, EUC_CN.
+     */
+    abstract static class CharsetRecog_euc extends CharsetRecog_mbcs {
+
+        /*
+         *  (non-Javadoc)
+         *  Get the next character value for EUC based encodings.
+         *  Character "value" is simply the raw bytes that make up the character
+         *     packed into an int.
+         */
+        @Override
+        boolean nextChar(iteratedChar it, CharsetDetector det) {
+            it.error = false;
+            int firstByte;
+            int secondByte;
+            int thirdByte;
+            //int fourthByte = 0;
+
+            buildChar:
+            {
+                firstByte = it.charValue = it.nextByte(det);
+                if (firstByte < 0) {
+                    // Ran off the end of the input data
+                    it.done = true;
+                    break buildChar;
+                }
+                if (firstByte <= 0x8d) {
+                    // single byte char
+                    break buildChar;
+                }
+
+                secondByte = it.nextByte(det);
+                it.charValue = (it.charValue << 8) | secondByte;
+
+                if (firstByte >= 0xA1 && firstByte <= 0xfe) {
+                    // Two byte Char
+                    if (secondByte < 0xa1) {
+                        it.error = true;
+                    }
+                    break buildChar;
+                }
+                if (firstByte == 0x8e) {
+                    // Code Set 2.
+                    //   In EUC-JP, total char size is 2 bytes, only one byte of actual char value.
+                    //   In EUC-TW, total char size is 4 bytes, three bytes contribute to char value.
+                    // We don't know which we've got.
+                    // Treat it like EUC-JP.  If the data really was EUC-TW, the following two
+                    //   bytes will look like a well formed 2 byte char.
+                    if (secondByte < 0xa1) {
+                        it.error = true;
+                    }
+                    break buildChar;
+                }
+
+                if (firstByte == 0x8f) {
+                    // Code set 3.
+                    // Three byte total char size, two bytes of actual char value.
+                    thirdByte = it.nextByte(det);
+                    it.charValue = (it.charValue << 8) | thirdByte;
+                    if (thirdByte < 0xa1) {
+                        it.error = true;
+                    }
+                }
+            }
+
+            return (!it.done);
+        }
+
+        /**
+         * The charset recognize for EUC-JP.  A singleton instance of this class
+         * is created and kept by the public CharsetDetector class
+         */
+        static class CharsetRecog_euc_jp extends CharsetRecog_euc {
+            static int[] commonChars =
+                    // TODO:  This set of data comes from the character frequency-
+                    //        of-occurence analysis tool.  The data needs to be moved
+                    //        into a resource and loaded from there.
+                    {0xa1a1, 0xa1a2, 0xa1a3, 0xa1a6, 0xa1bc, 0xa1ca, 0xa1cb, 0xa1d6, 0xa1d7, 0xa4a2,
+                            0xa4a4, 0xa4a6, 0xa4a8, 0xa4aa, 0xa4ab, 0xa4ac, 0xa4ad, 0xa4af, 0xa4b1, 0xa4b3,
+                            0xa4b5, 0xa4b7, 0xa4b9, 0xa4bb, 0xa4bd, 0xa4bf, 0xa4c0, 0xa4c1, 0xa4c3, 0xa4c4,
+                            0xa4c6, 0xa4c7, 0xa4c8, 0xa4c9, 0xa4ca, 0xa4cb, 0xa4ce, 0xa4cf, 0xa4d0, 0xa4de,
+                            0xa4df, 0xa4e1, 0xa4e2, 0xa4e4, 0xa4e8, 0xa4e9, 0xa4ea, 0xa4eb, 0xa4ec, 0xa4ef,
+                            0xa4f2, 0xa4f3, 0xa5a2, 0xa5a3, 0xa5a4, 0xa5a6, 0xa5a7, 0xa5aa, 0xa5ad, 0xa5af,
+                            0xa5b0, 0xa5b3, 0xa5b5, 0xa5b7, 0xa5b8, 0xa5b9, 0xa5bf, 0xa5c3, 0xa5c6, 0xa5c7,
+                            0xa5c8, 0xa5c9, 0xa5cb, 0xa5d0, 0xa5d5, 0xa5d6, 0xa5d7, 0xa5de, 0xa5e0, 0xa5e1,
+                            0xa5e5, 0xa5e9, 0xa5ea, 0xa5eb, 0xa5ec, 0xa5ed, 0xa5f3, 0xb8a9, 0xb9d4, 0xbaee,
+                            0xbbc8, 0xbef0, 0xbfb7, 0xc4ea, 0xc6fc, 0xc7bd, 0xcab8, 0xcaf3, 0xcbdc, 0xcdd1};
+
+            @Override
+            String getName() {
+                return "EUC-JP";
+            }
+
+            @Override
+            CharsetMatch match(CharsetDetector det) {
+                int confidence = match(det, commonChars);
+                return confidence == 0 ? null : new CharsetMatch(det, this, confidence);
+            }
+
+            @Override
+            public String getLanguage() {
+                return "ja";
+            }
+        }
+
+        /**
+         * The charset recognize for EUC-KR.  A singleton instance of this class
+         * is created and kept by the public CharsetDetector class
+         */
+        static class CharsetRecog_euc_kr extends CharsetRecog_euc {
+            static int[] commonChars =
+                    // TODO:  This set of data comes from the character frequency-
+                    //        of-occurence analysis tool.  The data needs to be moved
+                    //        into a resource and loaded from there.
+                    {0xb0a1, 0xb0b3, 0xb0c5, 0xb0cd, 0xb0d4, 0xb0e6, 0xb0ed, 0xb0f8, 0xb0fa, 0xb0fc,
+                            0xb1b8, 0xb1b9, 0xb1c7, 0xb1d7, 0xb1e2, 0xb3aa, 0xb3bb, 0xb4c2, 0xb4cf, 0xb4d9,
+                            0xb4eb, 0xb5a5, 0xb5b5, 0xb5bf, 0xb5c7, 0xb5e9, 0xb6f3, 0xb7af, 0xb7c2, 0xb7ce,
+                            0xb8a6, 0xb8ae, 0xb8b6, 0xb8b8, 0xb8bb, 0xb8e9, 0xb9ab, 0xb9ae, 0xb9cc, 0xb9ce,
+                            0xb9fd, 0xbab8, 0xbace, 0xbad0, 0xbaf1, 0xbbe7, 0xbbf3, 0xbbfd, 0xbcad, 0xbcba,
+                            0xbcd2, 0xbcf6, 0xbdba, 0xbdc0, 0xbdc3, 0xbdc5, 0xbec6, 0xbec8, 0xbedf, 0xbeee,
+                            0xbef8, 0xbefa, 0xbfa1, 0xbfa9, 0xbfc0, 0xbfe4, 0xbfeb, 0xbfec, 0xbff8, 0xc0a7,
+                            0xc0af, 0xc0b8, 0xc0ba, 0xc0bb, 0xc0bd, 0xc0c7, 0xc0cc, 0xc0ce, 0xc0cf, 0xc0d6,
+                            0xc0da, 0xc0e5, 0xc0fb, 0xc0fc, 0xc1a4, 0xc1a6, 0xc1b6, 0xc1d6, 0xc1df, 0xc1f6,
+                            0xc1f8, 0xc4a1, 0xc5cd, 0xc6ae, 0xc7cf, 0xc7d1, 0xc7d2, 0xc7d8, 0xc7e5, 0xc8ad};
+
+            @Override
+            String getName() {
+                return "EUC-KR";
+            }
+
+            @Override
+            CharsetMatch match(CharsetDetector det) {
+                int confidence = match(det, commonChars);
+                return confidence == 0 ? null : new CharsetMatch(det, this, confidence);
+            }
+
+            @Override
+            public String getLanguage() {
+                return "ko";
+            }
+        }
+    }
+
+    /**
+     * GB-18030 recognizer. Uses simplified Chinese statistics.
+     */
+    static class CharsetRecog_gb_18030 extends CharsetRecog_mbcs {
+
+        /*
+         *  (non-Javadoc)
+         *  Get the next character value for EUC based encodings.
+         *  Character "value" is simply the raw bytes that make up the character
+         *     packed into an int.
+         */
+        @Override
+        boolean nextChar(iteratedChar it, CharsetDetector det) {
+            it.error = false;
+            int firstByte;
+            int secondByte;
+            int thirdByte;
+            int fourthByte;
+
+            buildChar:
+            {
+                firstByte = it.charValue = it.nextByte(det);
+
+                if (firstByte < 0) {
+                    // Ran off the end of the input data
+                    it.done = true;
+                    break buildChar;
+                }
+
+                if (firstByte <= 0x80) {
+                    // single byte char
+                    break buildChar;
+                }
+
+                secondByte = it.nextByte(det);
+                it.charValue = (it.charValue << 8) | secondByte;
+
+                if (firstByte >= 0x81 && firstByte <= 0xFE) {
+                    // Two byte Char
+                    if ((secondByte >= 0x40 && secondByte <= 0x7E) || (secondByte >= 80 && secondByte <= 0xFE)) {
+                        break buildChar;
+                    }
+
+                    // Four byte char
+                    if (secondByte >= 0x30 && secondByte <= 0x39) {
+                        thirdByte = it.nextByte(det);
+
+                        if (thirdByte >= 0x81 && thirdByte <= 0xFE) {
+                            fourthByte = it.nextByte(det);
+
+                            if (fourthByte >= 0x30 && fourthByte <= 0x39) {
+                                it.charValue = (it.charValue << 16) | (thirdByte << 8) | fourthByte;
+                                break buildChar;
+                            }
+                        }
+                    }
+
+                    it.error = true;
+                }
+            }
+
+            return (!it.done);
+        }
+
+        static int[] commonChars =
+                // TODO:  This set of data comes from the character frequency-
+                //        of-occurence analysis tool.  The data needs to be moved
+                //        into a resource and loaded from there.
+                {0xa1a1, 0xa1a2, 0xa1a3, 0xa1a4, 0xa1b0, 0xa1b1, 0xa1f1, 0xa1f3, 0xa3a1, 0xa3ac,
+                        0xa3ba, 0xb1a8, 0xb1b8, 0xb1be, 0xb2bb, 0xb3c9, 0xb3f6, 0xb4f3, 0xb5bd, 0xb5c4,
+                        0xb5e3, 0xb6af, 0xb6d4, 0xb6e0, 0xb7a2, 0xb7a8, 0xb7bd, 0xb7d6, 0xb7dd, 0xb8b4,
+                        0xb8df, 0xb8f6, 0xb9ab, 0xb9c9, 0xb9d8, 0xb9fa, 0xb9fd, 0xbacd, 0xbba7, 0xbbd6,
+                        0xbbe1, 0xbbfa, 0xbcbc, 0xbcdb, 0xbcfe, 0xbdcc, 0xbecd, 0xbedd, 0xbfb4, 0xbfc6,
+                        0xbfc9, 0xc0b4, 0xc0ed, 0xc1cb, 0xc2db, 0xc3c7, 0xc4dc, 0xc4ea, 0xc5cc, 0xc6f7,
+                        0xc7f8, 0xc8ab, 0xc8cb, 0xc8d5, 0xc8e7, 0xc9cf, 0xc9fa, 0xcab1, 0xcab5, 0xcac7,
+                        0xcad0, 0xcad6, 0xcaf5, 0xcafd, 0xccec, 0xcdf8, 0xceaa, 0xcec4, 0xced2, 0xcee5,
+                        0xcfb5, 0xcfc2, 0xcfd6, 0xd0c2, 0xd0c5, 0xd0d0, 0xd0d4, 0xd1a7, 0xd2aa, 0xd2b2,
+                        0xd2b5, 0xd2bb, 0xd2d4, 0xd3c3, 0xd3d0, 0xd3fd, 0xd4c2, 0xd4da, 0xd5e2, 0xd6d0};
+
+
+        @Override
+        String getName() {
+            return "GB18030";
+        }
+
+        @Override
+        CharsetMatch match(CharsetDetector det) {
+            int confidence = match(det, commonChars);
+            return confidence == 0 ? null : new CharsetMatch(det, this, confidence);
+        }
+
+        @Override
+        public String getLanguage() {
+            return "zh";
+        }
+    }
+
+
+}

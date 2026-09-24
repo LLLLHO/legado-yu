@@ -1,1 +1,56 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wcmVmcwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQud2lkZ2V0LlN3aXRjaENvbXBhdAppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlVmlld0hvbGRlcgppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5Td2l0Y2hQcmVmZXJlbmNlQ29tcGF0CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmFjY2VudENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmFwcGx5VGludAoKY2xhc3MgU3dpdGNoUHJlZmVyZW5jZShjb250ZXh0OiBDb250ZXh0LCBhdHRyczogQXR0cmlidXRlU2V0KSA6CiAgICBTd2l0Y2hQcmVmZXJlbmNlQ29tcGF0KGNvbnRleHQsIGF0dHJzKSB7CgogICAgcHJpdmF0ZSB2YWwgaXNCb3R0b21CYWNrZ3JvdW5kOiBCb29sZWFuCiAgICBwcml2YXRlIHZhciBvbkxvbmdDbGljazogKChwcmVmZXJlbmNlOiBTd2l0Y2hQcmVmZXJlbmNlKSAtPiBCb29sZWFuKT8gPSBudWxsCgogICAgaW5pdCB7CiAgICAgICAgbGF5b3V0UmVzb3VyY2UgPSBSLmxheW91dC52aWV3X3ByZWZlcmVuY2UKICAgICAgICB2YWwgdHlwZWRBcnJheSA9IGNvbnRleHQub2J0YWluU3R5bGVkQXR0cmlidXRlcyhhdHRycywgUi5zdHlsZWFibGUuUHJlZmVyZW5jZSkKICAgICAgICBpc0JvdHRvbUJhY2tncm91bmQgPSB0eXBlZEFycmF5LmdldEJvb2xlYW4oUi5zdHlsZWFibGUuUHJlZmVyZW5jZV9pc0JvdHRvbUJhY2tncm91bmQsIGZhbHNlKQogICAgICAgIHR5cGVkQXJyYXkucmVjeWNsZSgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQmluZFZpZXdIb2xkZXIoaG9sZGVyOiBQcmVmZXJlbmNlVmlld0hvbGRlcikgewogICAgICAgIHN1cGVyLm9uQmluZFZpZXdIb2xkZXIoaG9sZGVyKQogICAgICAgIHZhbCB2ID0gUHJlZmVyZW5jZS5iaW5kVmlldzxTd2l0Y2hDb21wYXQ+KAogICAgICAgICAgICBjb250ZXh0LCBob2xkZXIsIGljb24sIHRpdGxlLCBzdW1tYXJ5LAogICAgICAgICAgICB3aWRnZXRMYXlvdXRSZXNvdXJjZSwKICAgICAgICAgICAgYW5kcm9pZHgucHJlZmVyZW5jZS5SLmlkLnN3aXRjaFdpZGdldCwKICAgICAgICAgICAgaXNCb3R0b21CYWNrZ3JvdW5kID0gaXNCb3R0b21CYWNrZ3JvdW5kCiAgICAgICAgKQogICAgICAgIGlmICh2IGlzIFN3aXRjaENvbXBhdCAmJiAhdi5pc0luRWRpdE1vZGUpIHsKICAgICAgICAgICAgdi5hcHBseVRpbnQoY29udGV4dC5hY2NlbnRDb2xvcikKICAgICAgICB9CiAgICAgICAgUHJlZmVyZW5jZUl0ZW1TdHlsZS5hcHBseSh0aGlzLCBob2xkZXIpCiAgICAgICAgb25Mb25nQ2xpY2s/LmxldCB7IGxpc3RlbmVyIC0+CiAgICAgICAgICAgIGhvbGRlci5pdGVtVmlldy5zZXRPbkxvbmdDbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgICAgIGxpc3RlbmVyLmludm9rZSh0aGlzKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBvbkxvbmdDbGljayhsaXN0ZW5lcjogKHByZWZlcmVuY2U6IFN3aXRjaFByZWZlcmVuY2UpIC0+IEJvb2xlYW4pIHsKICAgICAgICBvbkxvbmdDbGljayA9IGxpc3RlbmVyCiAgICB9CgogICAgZnVuIGhhc0xvbmdDbGlja0xpc3RlbmVyKCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBvbkxvbmdDbGljayAhPSBudWxsCiAgICB9CgogICAgZnVuIHBlcmZvcm1Mb25nQ2xpY2soKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIG9uTG9uZ0NsaWNrPy5pbnZva2UodGhpcykgPT0gdHJ1ZQogICAgfQoKfQo=
+package io.legado.app.lib.prefs
+
+import android.content.Context
+import android.util.AttributeSet
+import androidx.appcompat.widget.SwitchCompat
+import androidx.preference.PreferenceViewHolder
+import androidx.preference.SwitchPreferenceCompat
+import io.legado.app.R
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.utils.applyTint
+
+class SwitchPreference(context: Context, attrs: AttributeSet) :
+    SwitchPreferenceCompat(context, attrs) {
+
+    private val isBottomBackground: Boolean
+    private var onLongClick: ((preference: SwitchPreference) -> Boolean)? = null
+
+    init {
+        layoutResource = R.layout.view_preference
+        val typedArray = context.obtainStyledAttributes(attrs, R.styleable.Preference)
+        isBottomBackground = typedArray.getBoolean(R.styleable.Preference_isBottomBackground, false)
+        typedArray.recycle()
+    }
+
+    override fun onBindViewHolder(holder: PreferenceViewHolder) {
+        super.onBindViewHolder(holder)
+        val v = Preference.bindView<SwitchCompat>(
+            context, holder, icon, title, summary,
+            widgetLayoutResource,
+            androidx.preference.R.id.switchWidget,
+            isBottomBackground = isBottomBackground
+        )
+        if (v is SwitchCompat && !v.isInEditMode) {
+            v.applyTint(context.accentColor)
+        }
+        PreferenceItemStyle.apply(this, holder)
+        onLongClick?.let { listener ->
+            holder.itemView.setOnLongClickListener {
+                listener.invoke(this)
+            }
+        }
+    }
+
+    fun onLongClick(listener: (preference: SwitchPreference) -> Boolean) {
+        onLongClick = listener
+    }
+
+    fun hasLongClickListener(): Boolean {
+        return onLongClick != null
+    }
+
+    fun performLongClick(): Boolean {
+        return onLongClick?.invoke(this) == true
+    }
+
+}

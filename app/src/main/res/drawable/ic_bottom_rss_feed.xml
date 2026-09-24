@@ -1,1 +1,5 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHNlbGVjdG9yIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+CiAgICA8aXRlbSBhbmRyb2lkOmRyYXdhYmxlPSJAZHJhd2FibGUvaWNfYm90dG9tX3Jzc19mZWVkX2UiIGFuZHJvaWQ6c3RhdGVfY2hlY2tlZD0iZmFsc2UiIC8+CiAgICA8aXRlbSBhbmRyb2lkOmRyYXdhYmxlPSJAZHJhd2FibGUvaWNfYm90dG9tX3Jzc19mZWVkX3MiIGFuZHJvaWQ6c3RhdGVfY2hlY2tlZD0idHJ1ZSIgLz4KPC9zZWxlY3Rvcj4=
+<?xml version="1.0" encoding="UTF-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ic_bottom_rss_feed_e" android:state_checked="false" />
+    <item android:drawable="@drawable/ic_bottom_rss_feed_s" android:state_checked="true" />
+</selector>

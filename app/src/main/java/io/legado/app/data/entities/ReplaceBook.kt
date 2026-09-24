@@ -1,1 +1,19 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkJvb2tUeXBlCgpkYXRhIGNsYXNzIFJlcGxhY2VCb29rKAogICAgdmFsIGJvb2tVcmw6IFN0cmluZyA9ICIiLAogICAgdmFsIG9yaWdpbjogU3RyaW5nID0gIiIsCiAgICB2YWwgb3JpZ2luTmFtZTogU3RyaW5nID0gIiIsCiAgICB2YWwgdHlwZTogSW50ID0gQm9va1R5cGUudGV4dCwKICAgIHZhbCBuYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBhdXRob3I6IFN0cmluZyA9ICIiLAogICAgdmFsIGtpbmQ6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIGNvdmVyVXJsOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBpbnRybzogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgd29yZENvdW50OiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBsYXRlc3RDaGFwdGVyVGl0bGU6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIHRvY1VybDogU3RyaW5nID0gIiIsCiAgICB2YWwgb3JpZ2luT3JkZXI6IEludCA9IDAKICAgICk=
+package io.legado.app.data.entities
+
+import io.legado.app.constant.BookType
+
+data class ReplaceBook(
+    val bookUrl: String = "",
+    val origin: String = "",
+    val originName: String = "",
+    val type: Int = BookType.text,
+    val name: String = "",
+    val author: String = "",
+    val kind: String? = null,
+    val coverUrl: String? = null,
+    val intro: String? = null,
+    val wordCount: String? = null,
+    val latestChapterTitle: String? = null,
+    val tocUrl: String = "",
+    val originOrder: Int = 0
+    )

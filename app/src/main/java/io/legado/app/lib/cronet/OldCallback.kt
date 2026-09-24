@@ -1,1 +1,59 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jcm9uZXQKCmltcG9ydCBhbmRyb2lkLm9zLkNvbmRpdGlvblZhcmlhYmxlCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IG9raHR0cDMuQ2FsbAppbXBvcnQgb2todHRwMy5SZXF1ZXN0CmltcG9ydCBva2h0dHAzLlJlc3BvbnNlCmltcG9ydCBvcmcuY2hyb21pdW0ubmV0LlVybFJlcXVlc3QKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KCkBLZWVwCmNsYXNzIE9sZENhbGxiYWNrKG9yaWdpbmFsUmVxdWVzdDogUmVxdWVzdCwgbUNhbGw6IENhbGwsIHJlYWRUaW1lb3V0TWlsbGlzOiBJbnQpIDoKICAgIEFic0NhbGxCYWNrKG9yaWdpbmFsUmVxdWVzdCwgbUNhbGwsIHJlYWRUaW1lb3V0TWlsbGlzKSB7CgogICAgcHJpdmF0ZSB2YWwgbVJlc3BvbnNlQ29uZGl0aW9uID0gQ29uZGl0aW9uVmFyaWFibGUoKQogICAgcHJpdmF0ZSB2YXIgbUV4Y2VwdGlvbjogSU9FeGNlcHRpb24/ID0gbnVsbAoKICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgb3ZlcnJpZGUgZnVuIHdhaXRGb3JEb25lKHVybFJlcXVlc3Q6IFVybFJlcXVlc3QpOiBSZXNwb25zZSB7CiAgICAgICAgLy/ojrflj5Zva2h0dHAgY2FsbOeahOWujOaVtOivt+axgueahOi2heaXtuaXtumXtAogICAgICAgIHZhbCB0aW1lT3V0TXM6IExvbmcgPSBtQ2FsbC50aW1lb3V0KCkudGltZW91dE5hbm9zKCkgLyAxMDAwMDAwCiAgICAgICAgdXJsUmVxdWVzdC5zdGFydCgpCiAgICAgICAgc3RhcnRDaGVja0NhbmNlbEpvYih1cmxSZXF1ZXN0KQogICAgICAgIGlmICh0aW1lT3V0TXMgPiAwKSB7CiAgICAgICAgICAgIG1SZXNwb25zZUNvbmRpdGlvbi5ibG9jayh0aW1lT3V0TXMpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbVJlc3BvbnNlQ29uZGl0aW9uLmJsb2NrKCkKICAgICAgICB9CiAgICAgICAgLy9Db25kaXRpb25WYXJpYWJsZSDmraPluLhvcGVu5oiW6ICF6LaF5pe2b3BlbuWQju+8jOajgOafpXVybFJlcXVlc3TmmK/lkKblrozmiJAKICAgICAgICBpZiAoIXVybFJlcXVlc3QuaXNEb25lKSB7CiAgICAgICAgICAgIHVybFJlcXVlc3QuY2FuY2VsKCkKICAgICAgICAgICAgbUV4Y2VwdGlvbiA9IElPRXhjZXB0aW9uKCJDcm9uZXQgdGltZW91dCBhZnRlciB3YWl0ICIgKyB0aW1lT3V0TXMgKyAibXMiKQogICAgICAgIH0KCiAgICAgICAgaWYgKG1FeGNlcHRpb24gIT0gbnVsbCkgewogICAgICAgICAgICB0aHJvdyBtRXhjZXB0aW9uIGFzIElPRXhjZXB0aW9uCiAgICAgICAgfQogICAgICAgIHJldHVybiBtUmVzcG9uc2UKICAgIH0KCiAgICAvKioKICAgICAqIOW9k+WPkeeUn+mUmeivr+aXtu+8jOmAmuefpeWtkOexu+e7iOatoumYu+WhnuaKm+WHuumUmeivrwogICAgICogQHBhcmFtIGVycm9yCiAgICAgKi8KICAgIG92ZXJyaWRlIGZ1biBvbkVycm9yKGVycm9yOiBJT0V4Y2VwdGlvbikgewogICAgICAgIG1FeGNlcHRpb24gPSBlcnJvcgogICAgICAgIG1SZXNwb25zZUNvbmRpdGlvbi5vcGVuKCkKICAgIH0KCiAgICAvKioKICAgICAqIOivt+axguaIkOWKn+WQju+8jOmAmuefpeWtkOexu+e7k+adn+mYu+Whnu+8jOi/lOWbnnJlc3BvbnNlCiAgICAgKiBAcGFyYW0gcmVzcG9uc2UKICAgICAqLwogICAgb3ZlcnJpZGUgZnVuIG9uU3VjY2VzcyhyZXNwb25zZTogUmVzcG9uc2UpIHsKICAgICAgICBtUmVzcG9uc2VDb25kaXRpb24ub3BlbigpCiAgICB9CgoKfQ==
+package io.legado.app.lib.cronet
+
+import android.os.ConditionVariable
+import androidx.annotation.Keep
+import okhttp3.Call
+import okhttp3.Request
+import okhttp3.Response
+import org.chromium.net.UrlRequest
+import java.io.IOException
+
+@Keep
+class OldCallback(originalRequest: Request, mCall: Call, readTimeoutMillis: Int) :
+    AbsCallBack(originalRequest, mCall, readTimeoutMillis) {
+
+    private val mResponseCondition = ConditionVariable()
+    private var mException: IOException? = null
+
+    @Throws(IOException::class)
+    override fun waitForDone(urlRequest: UrlRequest): Response {
+        //获取okhttp call的完整请求的超时时间
+        val timeOutMs: Long = mCall.timeout().timeoutNanos() / 1000000
+        urlRequest.start()
+        startCheckCancelJob(urlRequest)
+        if (timeOutMs > 0) {
+            mResponseCondition.block(timeOutMs)
+        } else {
+            mResponseCondition.block()
+        }
+        //ConditionVariable 正常open或者超时open后，检查urlRequest是否完成
+        if (!urlRequest.isDone) {
+            urlRequest.cancel()
+            mException = IOException("Cronet timeout after wait " + timeOutMs + "ms")
+        }
+
+        if (mException != null) {
+            throw mException as IOException
+        }
+        return mResponse
+    }
+
+    /**
+     * 当发生错误时，通知子类终止阻塞抛出错误
+     * @param error
+     */
+    override fun onError(error: IOException) {
+        mException = error
+        mResponseCondition.open()
+    }
+
+    /**
+     * 请求成功后，通知子类结束阻塞，返回response
+     * @param response
+     */
+    override fun onSuccess(response: Response) {
+        mResponseCondition.open()
+    }
+
+
+}

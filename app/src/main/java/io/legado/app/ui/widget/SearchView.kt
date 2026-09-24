@@ -1,1 +1,132 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldAoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQuYXBwLlNlYXJjaGFibGVJbmZvCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGFpbnQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWQudGV4dC5TcGFubmFibGUKaW1wb3J0IGFuZHJvaWQudGV4dC5TcGFubmFibGVTdHJpbmdCdWlsZGVyCmltcG9ydCBhbmRyb2lkLnRleHQuc3R5bGUuSW1hZ2VTcGFuCmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnV0aWwuVHlwZWRWYWx1ZQppbXBvcnQgYW5kcm9pZC52aWV3LkdyYXZpdHkKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRleHRWaWV3CmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQud2lkZ2V0LlNlYXJjaFZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuVG9wQmFyU2VhcmNoU3R5bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnByaW1hcnlUZXh0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnNlY29uZGFyeVRleHRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wcmludE9uRGVidWcKCgpjbGFzcyBTZWFyY2hWaWV3IEBKdm1PdmVybG9hZHMgY29uc3RydWN0b3IoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgYXR0cnM6IEF0dHJpYnV0ZVNldD8gPSBudWxsCikgOiBTZWFyY2hWaWV3KGNvbnRleHQsIGF0dHJzKSB7CiAgICBwcml2YXRlIHZhciBtU2VhcmNoSGludEljb246IERyYXdhYmxlPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHRleHRWaWV3OiBUZXh0Vmlldz8gPSBudWxsCgogICAgQFN1cHByZXNzTGludCgiVXNlQ29tcGF0TG9hZGluZ0ZvckRyYXdhYmxlcyIpCiAgICBvdmVycmlkZSBmdW4gb25MYXlvdXQoCiAgICAgICAgY2hhbmdlZDogQm9vbGVhbiwKICAgICAgICBsZWZ0OiBJbnQsCiAgICAgICAgdG9wOiBJbnQsCiAgICAgICAgcmlnaHQ6IEludCwKICAgICAgICBib3R0b206IEludAogICAgKSB7CiAgICAgICAgc3VwZXIub25MYXlvdXQoY2hhbmdlZCwgbGVmdCwgdG9wLCByaWdodCwgYm90dG9tKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGlmICh0ZXh0VmlldyA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICB0ZXh0VmlldyA9IGZpbmRWaWV3QnlJZChhbmRyb2lkeC5hcHBjb21wYXQuUi5pZC5zZWFyY2hfc3JjX3RleHQpCiAgICAgICAgICAgICAgICBtU2VhcmNoSGludEljb24gPSB0aGlzLmNvbnRleHQuZ2V0RHJhd2FibGUoUi5kcmF3YWJsZS5pY19zZWFyY2hfaGludCkKICAgICAgICAgICAgfQogICAgICAgICAgICAvLyDmlLnlj5jlrZfkvZMKICAgICAgICAgICAgdGV4dFZpZXchIS5zZXRUZXh0U2l6ZShUeXBlZFZhbHVlLkNPTVBMRVhfVU5JVF9TUCwgMTRmKQogICAgICAgICAgICB0ZXh0VmlldyEhLmdyYXZpdHkgPSBHcmF2aXR5LkNFTlRFUl9WRVJUSUNBTAogICAgICAgICAgICB0ZXh0VmlldyEhLnNldFRleHRDb2xvcihjb250ZXh0LnByaW1hcnlUZXh0Q29sb3IpCiAgICAgICAgICAgIHRleHRWaWV3ISEuc2V0SGludFRleHRDb2xvcihjb250ZXh0LnNlY29uZGFyeVRleHRDb2xvcikKICAgICAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlZBTklMTEFfSUNFX0NSRUFNKSB7CiAgICAgICAgICAgICAgICB0ZXh0VmlldyEhLmlzTG9jYWxlUHJlZmVycmVkTGluZUhlaWdodEZvck1pbmltdW1Vc2VkID0gZmFsc2UKICAgICAgICAgICAgfQogICAgICAgICAgICBlbnN1cmVUcmFuc3BhcmVudFN1cmZhY2VzKCkKICAgICAgICAgICAgdXBkYXRlU2VhcmNoQmFja2dyb3VuZCgpCiAgICAgICAgICAgIHVwZGF0ZVF1ZXJ5SGludCgpCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZW5zdXJlVHJhbnNwYXJlbnRTdXJmYWNlcygpIHsKICAgICAgICB0ZXh0Vmlldz8uc2V0QmFja2dyb3VuZENvbG9yKENvbG9yLlRSQU5TUEFSRU5UKQogICAgICAgIGZpbmRWaWV3QnlJZDxhbmRyb2lkLnZpZXcuVmlldz8+KGFuZHJvaWR4LmFwcGNvbXBhdC5SLmlkLnNlYXJjaF9wbGF0ZSkKICAgICAgICAgICAgPy5zZXRCYWNrZ3JvdW5kQ29sb3IoQ29sb3IuVFJBTlNQQVJFTlQpCiAgICAgICAgZmluZFZpZXdCeUlkPGFuZHJvaWQudmlldy5WaWV3Pz4oYW5kcm9pZHguYXBwY29tcGF0LlIuaWQuc2VhcmNoX2VkaXRfZnJhbWUpCiAgICAgICAgICAgID8uc2V0QmFja2dyb3VuZENvbG9yKENvbG9yLlRSQU5TUEFSRU5UKQogICAgICAgIGZpbmRWaWV3QnlJZDxhbmRyb2lkLnZpZXcuVmlldz8+KGFuZHJvaWR4LmFwcGNvbXBhdC5SLmlkLnN1Ym1pdF9hcmVhKQogICAgICAgICAgICA/LnNldEJhY2tncm91bmRDb2xvcihDb2xvci5UUkFOU1BBUkVOVCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cGRhdGVTZWFyY2hCYWNrZ3JvdW5kKCkgewogICAgICAgIFRvcEJhclNlYXJjaFN0eWxlLmFwcGx5KHRoaXMpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0RGVjb3JhdGVkSGludChoaW50VGV4dDogQ2hhclNlcXVlbmNlKTogQ2hhclNlcXVlbmNlIHsKICAgICAgICAvLyBJZiB0aGUgZmllbGQgaXMgYWx3YXlzIGV4cGFuZGVkIG9yIHdlIGRvbid0IGhhdmUgYSBzZWFyY2ggaGludCBpY29uLAogICAgICAgIC8vIHRoZW4gZG9uJ3QgYWRkIHRoZSBzZWFyY2ggaWNvbiB0byB0aGUgaGludC4KICAgICAgICBpZiAobVNlYXJjaEhpbnRJY29uID09IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuIGhpbnRUZXh0CiAgICAgICAgfQogICAgICAgIHZhbCB0ZXh0U2l6ZSA9IHRleHRWaWV3ISEudGV4dFNpemUudG9JbnQoKQogICAgICAgIG1TZWFyY2hIaW50SWNvbiEhLnNldEJvdW5kcygwLCAwLCB0ZXh0U2l6ZSwgdGV4dFNpemUpCiAgICAgICAgdmFsIHNzYiA9IFNwYW5uYWJsZVN0cmluZ0J1aWxkZXIoIiAgICIpCiAgICAgICAgc3NiLnNldFNwYW4oQ2VudGVyZWRJbWFnZVNwYW4obVNlYXJjaEhpbnRJY29uKSwgMSwgMiwgU3Bhbm5hYmxlLlNQQU5fRVhDTFVTSVZFX0VYQ0xVU0lWRSkKICAgICAgICBzc2IuYXBwZW5kKGhpbnRUZXh0KQogICAgICAgIHJldHVybiBzc2IKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cGRhdGVRdWVyeUhpbnQoKSB7CiAgICAgICAgdGV4dFZpZXc/LmxldCB7CiAgICAgICAgICAgIGl0LmhpbnQgPSBnZXREZWNvcmF0ZWRIaW50KHF1ZXJ5SGludCA/OiAiIikKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldEljb25pZmllZEJ5RGVmYXVsdChpY29uaWZpZWQ6IEJvb2xlYW4pIHsKICAgICAgICBzdXBlci5zZXRJY29uaWZpZWRCeURlZmF1bHQoaWNvbmlmaWVkKQogICAgICAgIHVwZGF0ZVF1ZXJ5SGludCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldFNlYXJjaGFibGVJbmZvKHNlYXJjaGFibGU6IFNlYXJjaGFibGVJbmZvPykgewogICAgICAgIHN1cGVyLnNldFNlYXJjaGFibGVJbmZvKHNlYXJjaGFibGUpCiAgICAgICAgc2VhcmNoYWJsZT8ubGV0IHsKICAgICAgICAgICAgdXBkYXRlUXVlcnlIaW50KCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldFF1ZXJ5SGludChoaW50OiBDaGFyU2VxdWVuY2U/KSB7CiAgICAgICAgc3VwZXIuc2V0UXVlcnlIaW50KGhpbnQpCiAgICAgICAgdXBkYXRlUXVlcnlIaW50KCkKICAgIH0KCiAgICBpbnRlcm5hbCBjbGFzcyBDZW50ZXJlZEltYWdlU3BhbihkcmF3YWJsZTogRHJhd2FibGU/KSA6IEltYWdlU3BhbihkcmF3YWJsZSEhKSB7CiAgICAgICAgb3ZlcnJpZGUgZnVuIGRyYXcoCiAgICAgICAgICAgIGNhbnZhczogQ2FudmFzLCB0ZXh0OiBDaGFyU2VxdWVuY2UsCiAgICAgICAgICAgIHN0YXJ0OiBJbnQsIGVuZDogSW50LCB4OiBGbG9hdCwKICAgICAgICAgICAgdG9wOiBJbnQsIHk6IEludCwgYm90dG9tOiBJbnQsIHBhaW50OiBQYWludAogICAgICAgICkgewogICAgICAgICAgICAvLyBpbWFnZSB0byBkcmF3CiAgICAgICAgICAgIHZhbCBiID0gZHJhd2FibGUKICAgICAgICAgICAgLy8gZm9udCBtZXRyaWNzIG9mIHRleHQgdG8gYmUgcmVwbGFjZWQKICAgICAgICAgICAgdmFsIGZtID0gcGFpbnQuZm9udE1ldHJpY3NJbnQKICAgICAgICAgICAgdmFsIHRyYW5zWSA9ICgoeSArIGZtLmRlc2NlbnQgKyB5ICsgZm0uYXNjZW50KSAvIDIKICAgICAgICAgICAgICAgICAgICAtIGIuYm91bmRzLmJvdHRvbSAvIDIpCiAgICAgICAgICAgIGNhbnZhcy5zYXZlKCkKICAgICAgICAgICAgY2FudmFzLnRyYW5zbGF0ZSh4LCB0cmFuc1kudG9GbG9hdCgpKQogICAgICAgICAgICBiLmRyYXcoY2FudmFzKQogICAgICAgICAgICBjYW52YXMucmVzdG9yZSgpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.ui.widget
+
+import android.annotation.SuppressLint
+import android.app.SearchableInfo
+import android.content.Context
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Paint
+import android.graphics.drawable.Drawable
+import android.os.Build
+import android.text.Spannable
+import android.text.SpannableStringBuilder
+import android.text.style.ImageSpan
+import android.util.AttributeSet
+import android.util.TypedValue
+import android.view.Gravity
+import android.widget.TextView
+import androidx.appcompat.widget.SearchView
+import io.legado.app.R
+import io.legado.app.lib.theme.TopBarSearchStyle
+import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.lib.theme.secondaryTextColor
+import io.legado.app.utils.printOnDebug
+
+
+class SearchView @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : SearchView(context, attrs) {
+    private var mSearchHintIcon: Drawable? = null
+    private var textView: TextView? = null
+
+    @SuppressLint("UseCompatLoadingForDrawables")
+    override fun onLayout(
+        changed: Boolean,
+        left: Int,
+        top: Int,
+        right: Int,
+        bottom: Int
+    ) {
+        super.onLayout(changed, left, top, right, bottom)
+        try {
+            if (textView == null) {
+                textView = findViewById(androidx.appcompat.R.id.search_src_text)
+                mSearchHintIcon = this.context.getDrawable(R.drawable.ic_search_hint)
+            }
+            // 改变字体
+            textView!!.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f)
+            textView!!.gravity = Gravity.CENTER_VERTICAL
+            textView!!.setTextColor(context.primaryTextColor)
+            textView!!.setHintTextColor(context.secondaryTextColor)
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.VANILLA_ICE_CREAM) {
+                textView!!.isLocalePreferredLineHeightForMinimumUsed = false
+            }
+            ensureTransparentSurfaces()
+            updateSearchBackground()
+            updateQueryHint()
+        } catch (e: Exception) {
+            e.printOnDebug()
+        }
+    }
+
+    private fun ensureTransparentSurfaces() {
+        textView?.setBackgroundColor(Color.TRANSPARENT)
+        findViewById<android.view.View?>(androidx.appcompat.R.id.search_plate)
+            ?.setBackgroundColor(Color.TRANSPARENT)
+        findViewById<android.view.View?>(androidx.appcompat.R.id.search_edit_frame)
+            ?.setBackgroundColor(Color.TRANSPARENT)
+        findViewById<android.view.View?>(androidx.appcompat.R.id.submit_area)
+            ?.setBackgroundColor(Color.TRANSPARENT)
+    }
+
+    private fun updateSearchBackground() {
+        TopBarSearchStyle.apply(this)
+    }
+
+    private fun getDecoratedHint(hintText: CharSequence): CharSequence {
+        // If the field is always expanded or we don't have a search hint icon,
+        // then don't add the search icon to the hint.
+        if (mSearchHintIcon == null) {
+            return hintText
+        }
+        val textSize = textView!!.textSize.toInt()
+        mSearchHintIcon!!.setBounds(0, 0, textSize, textSize)
+        val ssb = SpannableStringBuilder("   ")
+        ssb.setSpan(CenteredImageSpan(mSearchHintIcon), 1, 2, Spannable.SPAN_EXCLUSIVE_EXCLUSIVE)
+        ssb.append(hintText)
+        return ssb
+    }
+
+    private fun updateQueryHint() {
+        textView?.let {
+            it.hint = getDecoratedHint(queryHint ?: "")
+        }
+    }
+
+    override fun setIconifiedByDefault(iconified: Boolean) {
+        super.setIconifiedByDefault(iconified)
+        updateQueryHint()
+    }
+
+    override fun setSearchableInfo(searchable: SearchableInfo?) {
+        super.setSearchableInfo(searchable)
+        searchable?.let {
+            updateQueryHint()
+        }
+    }
+
+    override fun setQueryHint(hint: CharSequence?) {
+        super.setQueryHint(hint)
+        updateQueryHint()
+    }
+
+    internal class CenteredImageSpan(drawable: Drawable?) : ImageSpan(drawable!!) {
+        override fun draw(
+            canvas: Canvas, text: CharSequence,
+            start: Int, end: Int, x: Float,
+            top: Int, y: Int, bottom: Int, paint: Paint
+        ) {
+            // image to draw
+            val b = drawable
+            // font metrics of text to be replaced
+            val fm = paint.fontMetricsInt
+            val transY = ((y + fm.descent + y + fm.ascent) / 2
+                    - b.bounds.bottom / 2)
+            canvas.save()
+            canvas.translate(x, transY.toFloat())
+            b.draw(canvas)
+            canvas.restore()
+        }
+    }
+}

@@ -1,1 +1,36 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMucnVsZQ0KDQppbXBvcnQgYW5kcm9pZC5vcy5QYXJjZWxhYmxlDQppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25EZXNlcmlhbGl6ZXINCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLklOSVRJQUxfR1NPTg0KaW1wb3J0IGtvdGxpbngucGFyY2VsaXplLlBhcmNlbGl6ZQ0KDQpAUGFyY2VsaXplDQpkYXRhIGNsYXNzIFJldmlld1J1bGUoDQogICAgdmFyIHJldmlld1VybDogU3RyaW5nPyA9IG51bGwsICAgICAgICAgIC8vIOauteivhFVSTA0KICAgIHZhciBhdmF0YXJSdWxlOiBTdHJpbmc/ID0gbnVsbCwgICAgICAgICAvLyDmrrXor4Tlj5HluIPogIXlpLTlg48NCiAgICB2YXIgY29udGVudFJ1bGU6IFN0cmluZz8gPSBudWxsLCAgICAgICAgLy8g5q616K+E5YaF5a65DQogICAgdmFyIHBvc3RUaW1lUnVsZTogU3RyaW5nPyA9IG51bGwsICAgICAgIC8vIOauteivhOWPkeW4g+aXtumXtA0KICAgIHZhciByZXZpZXdRdW90ZVVybDogU3RyaW5nPyA9IG51bGwsICAgICAvLyDojrflj5bmrrXor4Tlm57lpI1VUkwNCg0KICAgIC8vIOi/meS6m+WKn+iDveWwhuWcqOS7peS4iuWKn+iDveWujOaIkOS7peWQjuWunueOsA0KICAgIHZhciB2b3RlVXBVcmw6IFN0cmluZz8gPSBudWxsLCAgICAgICAgICAvLyDngrnotZ5VUkwNCiAgICB2YXIgdm90ZURvd25Vcmw6IFN0cmluZz8gPSBudWxsLCAgICAgICAgLy8g54K56LipVVJMDQogICAgdmFyIHBvc3RSZXZpZXdVcmw6IFN0cmluZz8gPSBudWxsLCAgICAgIC8vIOWPkemAgeWbnuWkjVVSTA0KICAgIHZhciBwb3N0UXVvdGVVcmw6IFN0cmluZz8gPSBudWxsLCAgICAgICAvLyDlj5HpgIHlm57lpI3mrrXor4RVUkwNCiAgICB2YXIgZGVsZXRlVXJsOiBTdHJpbmc/ID0gbnVsbCwgICAgICAgICAgLy8g5Yig6Zmk5q616K+EVVJMDQopIDogUGFyY2VsYWJsZSB7DQoNCiAgICBjb21wYW5pb24gb2JqZWN0IHsNCg0KICAgICAgICB2YWwganNvbkRlc2VyaWFsaXplciA9IEpzb25EZXNlcmlhbGl6ZXI8UmV2aWV3UnVsZT8+IHsganNvbiwgXywgXyAtPg0KICAgICAgICAgICAgd2hlbiB7DQogICAgICAgICAgICAgICAganNvbi5pc0pzb25PYmplY3QgLT4gSU5JVElBTF9HU09OLmZyb21Kc29uKGpzb24sIFJldmlld1J1bGU6OmNsYXNzLmphdmEpDQogICAgICAgICAgICAgICAganNvbi5pc0pzb25QcmltaXRpdmUgLT4gSU5JVElBTF9HU09OLmZyb21Kc29uKGpzb24uYXNTdHJpbmcsIFJldmlld1J1bGU6OmNsYXNzLmphdmEpDQogICAgICAgICAgICAgICAgZWxzZSAtPiBudWxsDQogICAgICAgICAgICB9DQogICAgICAgIH0NCg0KICAgIH0NCg0KfQ0K
+package io.legado.app.data.entities.rule
+
+import android.os.Parcelable
+import com.google.gson.JsonDeserializer
+import io.legado.app.utils.INITIAL_GSON
+import kotlinx.parcelize.Parcelize
+
+@Parcelize
+data class ReviewRule(
+    var reviewUrl: String? = null,          // 段评URL
+    var avatarRule: String? = null,         // 段评发布者头像
+    var contentRule: String? = null,        // 段评内容
+    var postTimeRule: String? = null,       // 段评发布时间
+    var reviewQuoteUrl: String? = null,     // 获取段评回复URL
+
+    // 这些功能将在以上功能完成以后实现
+    var voteUpUrl: String? = null,          // 点赞URL
+    var voteDownUrl: String? = null,        // 点踩URL
+    var postReviewUrl: String? = null,      // 发送回复URL
+    var postQuoteUrl: String? = null,       // 发送回复段评URL
+    var deleteUrl: String? = null,          // 删除段评URL
+) : Parcelable {
+
+    companion object {
+
+        val jsonDeserializer = JsonDeserializer<ReviewRule?> { json, _, _ ->
+            when {
+                json.isJsonObject -> INITIAL_GSON.fromJson(json, ReviewRule::class.java)
+                json.isJsonPrimitive -> INITIAL_GSON.fromJson(json.asString, ReviewRule::class.java)
+                else -> null
+            }
+        }
+
+    }
+
+}

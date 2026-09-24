@@ -1,1 +1,114 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlCgppbXBvcnQgamF2YS5pby5GaWx0ZXJJbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuYXRvbWljLkF0b21pY0Jvb2xlYW4KCmNsYXNzIEVwdWJBcmNoaXZlTGVhc2VHYXRlKAogICAgcHJpdmF0ZSB2YWwgZGVsZWdhdGU6IEVwdWJBcmNoaXZlCikgOiBFcHViQXJjaGl2ZSB7CgogICAgcHJpdmF0ZSB2YXIgYWN0aXZlTGVhc2VzID0gMAogICAgcHJpdmF0ZSB2YXIgY2xvc2luZyA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBjbG9zZUNsYWltZWQgPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgZHJhaW5lZCA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBjbG9zZUZhaWx1cmU6IFRocm93YWJsZT8gPSBudWxsCiAgICBwcml2YXRlIHZhbCBkcmFpbkNhbGxiYWNrcyA9IGFycmF5TGlzdE9mPChUaHJvd2FibGU/KSAtPiBVbml0PigpCgogICAgb3ZlcnJpZGUgZnVuIGV4aXN0cyhwYXRoOiBTdHJpbmcpOiBCb29sZWFuID0gd2l0aExlYXNlIHsgZGVsZWdhdGUuZXhpc3RzKHBhdGgpIH0KCiAgICBvdmVycmlkZSBmdW4gbGlzdCgpOiBMaXN0PFN0cmluZz4gPSB3aXRoTGVhc2UgeyBkZWxlZ2F0ZS5saXN0KCkgfQoKICAgIG92ZXJyaWRlIGZ1biBjYW5vbmljYWxQYXRoKHBhdGg6IFN0cmluZyk6IFN0cmluZz8gPSB3aXRoTGVhc2UgeyBkZWxlZ2F0ZS5jYW5vbmljYWxQYXRoKHBhdGgpIH0KCiAgICBvdmVycmlkZSBmdW4gcmVhZEJ5dGVzKHBhdGg6IFN0cmluZywgbWF4Qnl0ZXM6IExvbmcpOiBCeXRlQXJyYXkgewogICAgICAgIHJldHVybiB3aXRoTGVhc2UgeyBkZWxlZ2F0ZS5yZWFkQnl0ZXMocGF0aCwgbWF4Qnl0ZXMpIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZW50cnlTaXplKHBhdGg6IFN0cmluZyk6IExvbmc/ID0gd2l0aExlYXNlIHsgZGVsZWdhdGUuZW50cnlTaXplKHBhdGgpIH0KCiAgICBvdmVycmlkZSBmdW4gb3BlblN0cmVhbShwYXRoOiBTdHJpbmcpOiBJbnB1dFN0cmVhbSB7CiAgICAgICAgYWNxdWlyZUxlYXNlKCkKICAgICAgICB2YWwgc3RyZWFtID0gdHJ5IHsKICAgICAgICAgICAgZGVsZWdhdGUub3BlblN0cmVhbShwYXRoKQogICAgICAgIH0gY2F0Y2ggKHRocm93YWJsZTogVGhyb3dhYmxlKSB7CiAgICAgICAgICAgIHJlbGVhc2VMZWFzZSgpCiAgICAgICAgICAgIHRocm93IHRocm93YWJsZQogICAgICAgIH0KICAgICAgICByZXR1cm4gb2JqZWN0IDogRmlsdGVySW5wdXRTdHJlYW0oc3RyZWFtKSB7CiAgICAgICAgICAgIHByaXZhdGUgdmFsIHJlbGVhc2VkID0gQXRvbWljQm9vbGVhbihmYWxzZSkKCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpIHsKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgc3VwZXIuY2xvc2UoKQogICAgICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgICAgICBpZiAocmVsZWFzZWQuY29tcGFyZUFuZFNldChmYWxzZSwgdHJ1ZSkpIHJlbGVhc2VMZWFzZSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGNsb3NlKCkgewogICAgICAgIGNsb3NlV2hlbkRyYWluZWQge30KICAgIH0KCiAgICBmdW4gY2xvc2VXaGVuRHJhaW5lZChvbkRyYWluZWQ6IChUaHJvd2FibGU/KSAtPiBVbml0KSB7CiAgICAgICAgdmFyIGludm9rZUltbWVkaWF0ZWx5ID0gZmFsc2UKICAgICAgICB2YWwgY2xvc2VOb3cgPSBzeW5jaHJvbml6ZWQodGhpcykgewogICAgICAgICAgICBpZiAoZHJhaW5lZCkgewogICAgICAgICAgICAgICAgaW52b2tlSW1tZWRpYXRlbHkgPSB0cnVlCiAgICAgICAgICAgICAgICBmYWxzZQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgZHJhaW5DYWxsYmFja3MgKz0gb25EcmFpbmVkCiAgICAgICAgICAgICAgICBjbG9zaW5nID0gdHJ1ZQogICAgICAgICAgICAgICAgY2xhaW1DbG9zZUxvY2tlZCgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKGludm9rZUltbWVkaWF0ZWx5KSB7CiAgICAgICAgICAgIG9uRHJhaW5lZChjbG9zZUZhaWx1cmUpCiAgICAgICAgfSBlbHNlIGlmIChjbG9zZU5vdykgewogICAgICAgICAgICBjbG9zZURlbGVnYXRlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBpbmxpbmUgZnVuIDxUPiB3aXRoTGVhc2UoYmxvY2s6ICgpIC0+IFQpOiBUIHsKICAgICAgICBhY3F1aXJlTGVhc2UoKQogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICBibG9jaygpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgcmVsZWFzZUxlYXNlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYWNxdWlyZUxlYXNlKCkgewogICAgICAgIHN5bmNocm9uaXplZCh0aGlzKSB7CiAgICAgICAgICAgIGNoZWNrKCFjbG9zaW5nKSB7ICJFUFVCIGFyY2hpdmUgaXMgY2xvc2luZyIgfQogICAgICAgICAgICBhY3RpdmVMZWFzZXMrKwogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWxlYXNlTGVhc2UoKSB7CiAgICAgICAgdmFsIGNsb3NlTm93ID0gc3luY2hyb25pemVkKHRoaXMpIHsKICAgICAgICAgICAgY2hlY2soYWN0aXZlTGVhc2VzID4gMCkgeyAiRVBVQiBhcmNoaXZlIGxlYXNlIHVuZGVyZmxvdyIgfQogICAgICAgICAgICBhY3RpdmVMZWFzZXMtLQogICAgICAgICAgICBjbGFpbUNsb3NlTG9ja2VkKCkKICAgICAgICB9CiAgICAgICAgaWYgKGNsb3NlTm93KSBjbG9zZURlbGVnYXRlKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjbGFpbUNsb3NlTG9ja2VkKCk6IEJvb2xlYW4gewogICAgICAgIGlmICghY2xvc2luZyB8fCBhY3RpdmVMZWFzZXMgPiAwIHx8IGNsb3NlQ2xhaW1lZCkgcmV0dXJuIGZhbHNlCiAgICAgICAgY2xvc2VDbGFpbWVkID0gdHJ1ZQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2xvc2VEZWxlZ2F0ZSgpIHsKICAgICAgICB2YWwgZmFpbHVyZSA9IHJ1bkNhdGNoaW5nIHsgZGVsZWdhdGUuY2xvc2UoKSB9LmV4Y2VwdGlvbk9yTnVsbCgpCiAgICAgICAgdmFsIGNhbGxiYWNrcyA9IHN5bmNocm9uaXplZCh0aGlzKSB7CiAgICAgICAgICAgIGNsb3NlRmFpbHVyZSA9IGZhaWx1cmUKICAgICAgICAgICAgZHJhaW5lZCA9IHRydWUKICAgICAgICAgICAgZHJhaW5DYWxsYmFja3MudG9MaXN0KCkuYWxzbyB7IGRyYWluQ2FsbGJhY2tzLmNsZWFyKCkgfQogICAgICAgIH0KICAgICAgICBjYWxsYmFja3MuZm9yRWFjaCB7IGNhbGxiYWNrIC0+IHJ1bkNhdGNoaW5nIHsgY2FsbGJhY2soZmFpbHVyZSkgfSB9CiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.archive
+
+import java.io.FilterInputStream
+import java.io.InputStream
+import java.util.concurrent.atomic.AtomicBoolean
+
+class EpubArchiveLeaseGate(
+    private val delegate: EpubArchive
+) : EpubArchive {
+
+    private var activeLeases = 0
+    private var closing = false
+    private var closeClaimed = false
+    private var drained = false
+    private var closeFailure: Throwable? = null
+    private val drainCallbacks = arrayListOf<(Throwable?) -> Unit>()
+
+    override fun exists(path: String): Boolean = withLease { delegate.exists(path) }
+
+    override fun list(): List<String> = withLease { delegate.list() }
+
+    override fun canonicalPath(path: String): String? = withLease { delegate.canonicalPath(path) }
+
+    override fun readBytes(path: String, maxBytes: Long): ByteArray {
+        return withLease { delegate.readBytes(path, maxBytes) }
+    }
+
+    override fun entrySize(path: String): Long? = withLease { delegate.entrySize(path) }
+
+    override fun openStream(path: String): InputStream {
+        acquireLease()
+        val stream = try {
+            delegate.openStream(path)
+        } catch (throwable: Throwable) {
+            releaseLease()
+            throw throwable
+        }
+        return object : FilterInputStream(stream) {
+            private val released = AtomicBoolean(false)
+
+            override fun close() {
+                try {
+                    super.close()
+                } finally {
+                    if (released.compareAndSet(false, true)) releaseLease()
+                }
+            }
+        }
+    }
+
+    override fun close() {
+        closeWhenDrained {}
+    }
+
+    fun closeWhenDrained(onDrained: (Throwable?) -> Unit) {
+        var invokeImmediately = false
+        val closeNow = synchronized(this) {
+            if (drained) {
+                invokeImmediately = true
+                false
+            } else {
+                drainCallbacks += onDrained
+                closing = true
+                claimCloseLocked()
+            }
+        }
+        if (invokeImmediately) {
+            onDrained(closeFailure)
+        } else if (closeNow) {
+            closeDelegate()
+        }
+    }
+
+    private inline fun <T> withLease(block: () -> T): T {
+        acquireLease()
+        return try {
+            block()
+        } finally {
+            releaseLease()
+        }
+    }
+
+    private fun acquireLease() {
+        synchronized(this) {
+            check(!closing) { "EPUB archive is closing" }
+            activeLeases++
+        }
+    }
+
+    private fun releaseLease() {
+        val closeNow = synchronized(this) {
+            check(activeLeases > 0) { "EPUB archive lease underflow" }
+            activeLeases--
+            claimCloseLocked()
+        }
+        if (closeNow) closeDelegate()
+    }
+
+    private fun claimCloseLocked(): Boolean {
+        if (!closing || activeLeases > 0 || closeClaimed) return false
+        closeClaimed = true
+        return true
+    }
+
+    private fun closeDelegate() {
+        val failure = runCatching { delegate.close() }.exceptionOrNull()
+        val callbacks = synchronized(this) {
+            closeFailure = failure
+            drained = true
+            drainCallbacks.toList().also { drainCallbacks.clear() }
+        }
+        callbacks.forEach { callback -> runCatching { callback(failure) } }
+    }
+}

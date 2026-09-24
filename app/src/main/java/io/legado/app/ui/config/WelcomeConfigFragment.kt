@@ -1,1 +1,262 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmRucy5EbnNTY29wZQppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUubGlmZWN5Y2xlU2NvcGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5hZGRIZWFkZXJzCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5uZXdDYWxsUmVzcG9uc2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmltYWdlSHR0cENsaWVudCBhcyBva0h0dHBDbGllbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQm9va0NvdmVyCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVVcmwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuQ29tcG9zZVNldHRpbmdGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuY29tcG9zZS5TZXR0aW5nQWN0aW9uU3BlYwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuY29tcG9zZS5TZXR0aW5nUGFnZVNwZWMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ1NlY3Rpb25TcGVjCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLlNldHRpbmdTbGlkZXJTcGVjCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLlNldHRpbmdTd2l0Y2hTcGVjCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmZpbGUuSGFuZGxlRmlsZUNvbnRyYWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnNob3dDb21wb3NlQWN0aW9uTGlzdERpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5GaWxlVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTUQ1VXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZXh0ZXJuYWxGaWxlcwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pbnB1dFN0cmVhbQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wdXRQcmVmQm9vbGVhbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wdXRQcmVmU3RyaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnJlYWRVcmkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucmVtb3ZlUHJlZgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgamF2YS5pby5GaWxlT3V0cHV0U3RyZWFtCgpjbGFzcyBXZWxjb21lQ29uZmlnRnJhZ21lbnQgOiBDb21wb3NlU2V0dGluZ0ZyYWdtZW50KCkgewoKICAgIG92ZXJyaWRlIHZhbCB0aXRsZVJlczogSW50ID0gUi5zdHJpbmcud2VsY29tZV9zdHlsZQoKICAgIHByaXZhdGUgdmFsIHJlcXVlc3RXZWxjb21lSW1hZ2UgPSAyMjEKICAgIHByaXZhdGUgdmFsIHJlcXVlc3RXZWxjb21lSW1hZ2VEYXJrID0gMjIyCiAgICBwcml2YXRlIHZhbCBzZWxlY3RJbWFnZSA9IHJlZ2lzdGVyRm9yQWN0aXZpdHlSZXN1bHQoSGFuZGxlRmlsZUNvbnRyYWN0KCkpIHsKICAgICAgICBpdC51cmk/LmxldCB7IHVyaSAtPgogICAgICAgICAgICB3aGVuIChpdC5yZXF1ZXN0Q29kZSkgewogICAgICAgICAgICAgICAgcmVxdWVzdFdlbGNvbWVJbWFnZSAtPiBzZXRDb3ZlckZyb21VcmkoUHJlZmVyS2V5LndlbGNvbWVJbWFnZSwgdXJpKQogICAgICAgICAgICAgICAgcmVxdWVzdFdlbGNvbWVJbWFnZURhcmsgLT4gc2V0Q292ZXJGcm9tVXJpKFByZWZlcktleS53ZWxjb21lSW1hZ2VEYXJrLCB1cmkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uUmVzdW1lKCkgewogICAgICAgIHN1cGVyLm9uUmVzdW1lKCkKICAgICAgICB2YWwgd2VsY29tZVNob3dUaW1lID0gaW50U2V0dGluZyhQcmVmZXJLZXkud2VsY29tZVNob3dUaW1lLCAwKQogICAgICAgIHZhbCBzYWZlV2VsY29tZVNob3dUaW1lID0gd2VsY29tZVNob3dUaW1lLmNvZXJjZUluKDAsIDgwMCkKICAgICAgICBpZiAod2VsY29tZVNob3dUaW1lICE9IHNhZmVXZWxjb21lU2hvd1RpbWUpIHsKICAgICAgICAgICAgdXBkYXRlSW50U2V0dGluZyhQcmVmZXJLZXkud2VsY29tZVNob3dUaW1lLCBzYWZlV2VsY29tZVNob3dUaW1lKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gYnVpbGRQYWdlU3BlYygpOiBTZXR0aW5nUGFnZVNwZWMgewogICAgICAgIHJldHVybiBTZXR0aW5nUGFnZVNwZWMoCiAgICAgICAgICAgIHRpdGxlUmVzID0gdGl0bGVSZXMsCiAgICAgICAgICAgIHNlY3Rpb25zID0gbGlzdE9mKAogICAgICAgICAgICAgICAgU2V0dGluZ1NlY3Rpb25TcGVjKAogICAgICAgICAgICAgICAgICAgIGl0ZW1zID0gbGlzdE9mKAogICAgICAgICAgICAgICAgICAgICAgICBTZXR0aW5nU2xpZGVyU3BlYygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS53ZWxjb21lU2hvd1RpbWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy53ZWxjb21lX3Nob3dfdGltZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLndlbGNvbWVfc2hvd190aW1lX3N1bW1hcnkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBpbnRTZXR0aW5nKFByZWZlcktleS53ZWxjb21lU2hvd1RpbWUsIDApLmNvZXJjZUluKDAsIDgwMCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZVJhbmdlID0gMC4uODAwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1cGRhdGVJbnRTZXR0aW5nKFByZWZlcktleS53ZWxjb21lU2hvd1RpbWUsIGl0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICBTZXR0aW5nU3dpdGNoU3BlYygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS5jdXN0b21XZWxjb21lLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuY3VzdG9tX3dlbGNvbWUpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGdldFN0cmluZyhSLnN0cmluZy5jdXN0b21fd2VsY29tZV9zdW1tYXJ5KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNoZWNrZWQgPSBib29sZWFuU2V0dGluZyhQcmVmZXJLZXkuY3VzdG9tV2VsY29tZSwgZmFsc2UpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZUJvb2xlYW5TZXR0aW5nKFByZWZlcktleS5jdXN0b21XZWxjb21lLCBpdCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICBTZXR0aW5nU2VjdGlvblNwZWMoCiAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZGF5KSwKICAgICAgICAgICAgICAgICAgICBpdGVtcyA9IGxpc3RPZigKICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ0FjdGlvblNwZWMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBQcmVmZXJLZXkud2VsY29tZUltYWdlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuYmFja2dyb3VuZF9pbWFnZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gaW1hZ2VTdW1tYXJ5KEFwcENvbmZpZy53ZWxjb21lSW1hZ2UpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzaG93SW1hZ2VBY3Rpb25zKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBQcmVmZXJLZXkud2VsY29tZUltYWdlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXF1ZXN0Q29kZSA9IHJlcXVlc3RXZWxjb21lSW1hZ2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdTd2l0Y2hTcGVjKAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LndlbGNvbWVTaG93VGV4dCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLnNob3dfd2VsY29tZV90ZXh0KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1bW1hcnkgPSBnZXRTdHJpbmcoUi5zdHJpbmcud2VsY29tZV90ZXh0KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNoZWNrZWQgPSBib29sZWFuU2V0dGluZyhQcmVmZXJLZXkud2VsY29tZVNob3dUZXh0LCB0cnVlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1cGRhdGVCb29sZWFuU2V0dGluZyhQcmVmZXJLZXkud2VsY29tZVNob3dUZXh0LCBpdCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ1N3aXRjaFNwZWMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBQcmVmZXJLZXkud2VsY29tZVNob3dJY29uLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuc2hvd19pY29uKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1bW1hcnkgPSBnZXRTdHJpbmcoUi5zdHJpbmcuc2hvd19kZWZhdWx0X2Jvb2tfaWNvbiksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjaGVja2VkID0gYm9vbGVhblNldHRpbmcoUHJlZmVyS2V5LndlbGNvbWVTaG93SWNvbiwgdHJ1ZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdXBkYXRlQm9vbGVhblNldHRpbmcoUHJlZmVyS2V5LndlbGNvbWVTaG93SWNvbiwgaXQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgU2V0dGluZ1NlY3Rpb25TcGVjKAogICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLm5pZ2h0KSwKICAgICAgICAgICAgICAgICAgICBpdGVtcyA9IGxpc3RPZigKICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ0FjdGlvblNwZWMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBQcmVmZXJLZXkud2VsY29tZUltYWdlRGFyaywKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmJhY2tncm91bmRfaW1hZ2UpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGltYWdlU3VtbWFyeShBcHBDb25maWcud2VsY29tZUltYWdlRGFyayksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNob3dJbWFnZUFjdGlvbnMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS53ZWxjb21lSW1hZ2VEYXJrLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXF1ZXN0Q29kZSA9IHJlcXVlc3RXZWxjb21lSW1hZ2VEYXJrCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICBTZXR0aW5nU3dpdGNoU3BlYygKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS53ZWxjb21lU2hvd1RleHREYXJrLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuc2hvd193ZWxjb21lX3RleHQpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGdldFN0cmluZyhSLnN0cmluZy53ZWxjb21lX3RleHQpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY2hlY2tlZCA9IGJvb2xlYW5TZXR0aW5nKFByZWZlcktleS53ZWxjb21lU2hvd1RleHREYXJrLCB0cnVlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB1cGRhdGVCb29sZWFuU2V0dGluZyhQcmVmZXJLZXkud2VsY29tZVNob3dUZXh0RGFyaywgaXQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgIFNldHRpbmdTd2l0Y2hTcGVjKAogICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LndlbGNvbWVTaG93SWNvbkRhcmssCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5zaG93X2ljb24pLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyeSA9IGdldFN0cmluZyhSLnN0cmluZy5zaG93X2RlZmF1bHRfYm9va19pY29uKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNoZWNrZWQgPSBib29sZWFuU2V0dGluZyhQcmVmZXJLZXkud2VsY29tZVNob3dJY29uRGFyaywgdHJ1ZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNoZWNrZWRDaGFuZ2UgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdXBkYXRlQm9vbGVhblNldHRpbmcoUHJlZmVyS2V5LndlbGNvbWVTaG93SWNvbkRhcmssIGl0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGltYWdlU3VtbWFyeSh2YWx1ZTogU3RyaW5nPyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGlmICh2YWx1ZS5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgZ2V0U3RyaW5nKFIuc3RyaW5nLnNlbGVjdF9pbWFnZSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWx1ZQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG93SW1hZ2VBY3Rpb25zKAogICAgICAgIGtleTogU3RyaW5nLAogICAgICAgIHJlcXVlc3RDb2RlOiBJbnQKICAgICkgewogICAgICAgIGlmIChzdHJpbmdTZXR0aW5nKGtleSwgIiIpLmlzQmxhbmsoKSkgewogICAgICAgICAgICBsYXVuY2hJbWFnZVBpY2tlcihyZXF1ZXN0Q29kZSkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHNob3dDb21wb3NlQWN0aW9uTGlzdERpYWxvZygKICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuc2VsZWN0X2ltYWdlKSwKICAgICAgICAgICAgbGFiZWxzID0gbGlzdE9mKAogICAgICAgICAgICAgICAgZ2V0U3RyaW5nKFIuc3RyaW5nLmRlbGV0ZSksCiAgICAgICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuc2VsZWN0X2ltYWdlKQogICAgICAgICAgICApLAogICAgICAgICAgICBkYW5nZXJJbmRpY2VzID0gc2V0T2YoMCksCiAgICAgICAgICAgIG5lZ2F0aXZlVGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5jYW5jZWwpLAogICAgICAgICAgICBvblNlbGVjdGVkID0geyBpbmRleCAtPgogICAgICAgICAgICAgICAgaWYgKGluZGV4ID09IDApIHsKICAgICAgICAgICAgICAgICAgICByZW1vdmVQcmVmKGtleSkKICAgICAgICAgICAgICAgICAgICBCb29rQ292ZXIudXBEZWZhdWx0Q292ZXIoKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBsYXVuY2hJbWFnZVBpY2tlcihyZXF1ZXN0Q29kZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBsYXVuY2hJbWFnZVBpY2tlcihyZXF1ZXN0Q29kZTogSW50KSB7CiAgICAgICAgc2VsZWN0SW1hZ2UubGF1bmNoIHsKICAgICAgICAgICAgdGhpcy5yZXF1ZXN0Q29kZSA9IHJlcXVlc3RDb2RlCiAgICAgICAgICAgIG1vZGUgPSBIYW5kbGVGaWxlQ29udHJhY3QuSU1BR0UKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2V0Q292ZXJGcm9tVXJpKHByZWZlcmVuY2VLZXk6IFN0cmluZywgdXJpOiBVcmkpIHsKICAgICAgICBwdXRQcmVmQm9vbGVhbihQcmVmZXJLZXkuY3VzdG9tV2VsY29tZSwgdHJ1ZSkKICAgICAgICBpZiAodXJpLnNjaGVtZT8ubG93ZXJjYXNlKCkgaW4gbGlzdE9mKCJodHRwIiwgImh0dHBzIikpIHsKICAgICAgICAgICAgbGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaSgi5LiL6L295Zu+54mH5LitLi4uIikKICAgICAgICAgICAgICAgICAgICB2YWwgYW5hbHl6ZVVybCA9IEFuYWx5emVVcmwodXJpLnRvU3RyaW5nKCksIGRuc1Njb3BlID0gRG5zU2NvcGUuSU1BR0UpCiAgICAgICAgICAgICAgICAgICAgdmFsIHVybCA9IGFuYWx5emVVcmwudXJsTm9RdWVyeQogICAgICAgICAgICAgICAgICAgIHZhciBmaWxlID0gcmVxdWlyZUNvbnRleHQoKS5leHRlcm5hbEZpbGVzCiAgICAgICAgICAgICAgICAgICAgdmFsIHJlcyA9IG9rSHR0cENsaWVudC5uZXdDYWxsUmVzcG9uc2UoMCkgewogICAgICAgICAgICAgICAgICAgICAgICBhZGRIZWFkZXJzKGFuYWx5emVVcmwuaGVhZGVyTWFwKQogICAgICAgICAgICAgICAgICAgICAgICB1cmwodXJsKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB2YWwgY29udGVudFR5cGUgPSByZXMuaGVhZGVyKCJDb250ZW50LVR5cGUiKSA/OiAiaW1hZ2UvanBlZyIKICAgICAgICAgICAgICAgICAgICB2YWwgaW1hZ2VUeXBlID0gd2hlbiB7CiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnRlbnRUeXBlLmNvbnRhaW5zKCJwbmciLCBpZ25vcmVDYXNlID0gdHJ1ZSkgLT4gInBuZyIKICAgICAgICAgICAgICAgICAgICAgICAgY29udGVudFR5cGUuY29udGFpbnMoImdpZiIsIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiAiZ2lmIgogICAgICAgICAgICAgICAgICAgICAgICBjb250ZW50VHlwZS5jb250YWlucygid2VicCIsIGlnbm9yZUNhc2UgPSB0cnVlKSAtPiAid2VicCIKICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiAianBnIgogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB2YWwgc3VmZml4ID0gaWYgKHVybC5jb250YWlucygiLjkucG5nIiwgdHJ1ZSkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgIi45LnBuZyIKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAiLiRpbWFnZVR5cGUiCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHZhbCBmaWxlTmFtZSA9IE1ENVV0aWxzLm1kNUVuY29kZSh1cmwpICsgc3VmZml4CiAgICAgICAgICAgICAgICAgICAgZmlsZSA9IEZpbGVVdGlscy5jcmVhdGVGaWxlSWZOb3RFeGlzdChmaWxlLCAiY292ZXJzIiwgZmlsZU5hbWUpCiAgICAgICAgICAgICAgICAgICAgcmVzLmJvZHkuYnl0ZVN0cmVhbSgpLnVzZSB7IGlucHV0U3RyZWFtIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIEZpbGVPdXRwdXRTdHJlYW0oZmlsZSkudXNlIHsgb3V0cHV0U3RyZWFtIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnB1dFN0cmVhbS5jb3B5VG8ob3V0cHV0U3RyZWFtKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHB1dFByZWZTdHJpbmcocHJlZmVyZW5jZUtleSwgZmlsZS5hYnNvbHV0ZVBhdGgpCiAgICAgICAgICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaSgi6K6+5a6a5oiQ5YqfIikKICAgICAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgICAgICBhcHBDdHgudG9hc3RPblVpKGl0LmxvY2FsaXplZE1lc3NhZ2UpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHJlYWRVcmkodXJpKSB7IGZpbGVEb2MsIGlucHV0U3RyZWFtIC0+CiAgICAgICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICB2YXIgZmlsZSA9IHJlcXVpcmVDb250ZXh0KCkuZXh0ZXJuYWxGaWxlcwogICAgICAgICAgICAgICAgdmFsIHN1ZmZpeCA9IGlmIChmaWxlRG9jLm5hbWUuY29udGFpbnMoIi45LnBuZyIsIHRydWUpKSB7CiAgICAgICAgICAgICAgICAgICAgIi45LnBuZyIKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgIi4iICsgZmlsZURvYy5uYW1lLnN1YnN0cmluZ0FmdGVyTGFzdCgiLiIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgZmlsZU5hbWUgPSB1cmkuaW5wdXRTdHJlYW0ocmVxdWlyZUNvbnRleHQoKSkuZ2V0T3JUaHJvdygpLnVzZSB7CiAgICAgICAgICAgICAgICAgICAgTUQ1VXRpbHMubWQ1RW5jb2RlKGl0KSArIHN1ZmZpeAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZmlsZSA9IEZpbGVVdGlscy5jcmVhdGVGaWxlSWZOb3RFeGlzdChmaWxlLCAiY292ZXJzIiwgZmlsZU5hbWUpCiAgICAgICAgICAgICAgICBGaWxlT3V0cHV0U3RyZWFtKGZpbGUpLnVzZSB7CiAgICAgICAgICAgICAgICAgICAgaW5wdXRTdHJlYW0uY29weVRvKGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcHV0UHJlZlN0cmluZyhwcmVmZXJlbmNlS2V5LCBmaWxlLmFic29sdXRlUGF0aCkKICAgICAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaShpdC5sb2NhbGl6ZWRNZXNzYWdlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.ui.config
+
+import io.legado.app.help.http.dns.DnsScope
+import android.net.Uri
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.http.addHeaders
+import io.legado.app.help.http.newCallResponse
+import io.legado.app.help.http.imageHttpClient as okHttpClient
+import io.legado.app.model.BookCover
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import io.legado.app.ui.config.compose.ComposeSettingFragment
+import io.legado.app.ui.config.compose.SettingActionSpec
+import io.legado.app.ui.config.compose.SettingPageSpec
+import io.legado.app.ui.config.compose.SettingSectionSpec
+import io.legado.app.ui.config.compose.SettingSliderSpec
+import io.legado.app.ui.config.compose.SettingSwitchSpec
+import io.legado.app.ui.file.HandleFileContract
+import io.legado.app.ui.widget.compose.showComposeActionListDialog
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.externalFiles
+import io.legado.app.utils.inputStream
+import io.legado.app.utils.putPrefBoolean
+import io.legado.app.utils.putPrefString
+import io.legado.app.utils.readUri
+import io.legado.app.utils.removePref
+import io.legado.app.utils.toastOnUi
+import kotlinx.coroutines.launch
+import splitties.init.appCtx
+import java.io.FileOutputStream
+
+class WelcomeConfigFragment : ComposeSettingFragment() {
+
+    override val titleRes: Int = R.string.welcome_style
+
+    private val requestWelcomeImage = 221
+    private val requestWelcomeImageDark = 222
+    private val selectImage = registerForActivityResult(HandleFileContract()) {
+        it.uri?.let { uri ->
+            when (it.requestCode) {
+                requestWelcomeImage -> setCoverFromUri(PreferKey.welcomeImage, uri)
+                requestWelcomeImageDark -> setCoverFromUri(PreferKey.welcomeImageDark, uri)
+            }
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        val welcomeShowTime = intSetting(PreferKey.welcomeShowTime, 0)
+        val safeWelcomeShowTime = welcomeShowTime.coerceIn(0, 800)
+        if (welcomeShowTime != safeWelcomeShowTime) {
+            updateIntSetting(PreferKey.welcomeShowTime, safeWelcomeShowTime)
+        }
+    }
+
+    override fun buildPageSpec(): SettingPageSpec {
+        return SettingPageSpec(
+            titleRes = titleRes,
+            sections = listOf(
+                SettingSectionSpec(
+                    items = listOf(
+                        SettingSliderSpec(
+                            key = PreferKey.welcomeShowTime,
+                            title = getString(R.string.welcome_show_time),
+                            summary = getString(R.string.welcome_show_time_summary),
+                            value = intSetting(PreferKey.welcomeShowTime, 0).coerceIn(0, 800),
+                            valueRange = 0..800,
+                            onValueChange = {
+                                updateIntSetting(PreferKey.welcomeShowTime, it)
+                            }
+                        ),
+                        SettingSwitchSpec(
+                            key = PreferKey.customWelcome,
+                            title = getString(R.string.custom_welcome),
+                            summary = getString(R.string.custom_welcome_summary),
+                            checked = booleanSetting(PreferKey.customWelcome, false),
+                            onCheckedChange = {
+                                updateBooleanSetting(PreferKey.customWelcome, it)
+                            }
+                        )
+                    )
+                ),
+                SettingSectionSpec(
+                    title = getString(R.string.day),
+                    items = listOf(
+                        SettingActionSpec(
+                            key = PreferKey.welcomeImage,
+                            title = getString(R.string.background_image),
+                            summary = imageSummary(AppConfig.welcomeImage),
+                            onClick = {
+                                showImageActions(
+                                    key = PreferKey.welcomeImage,
+                                    requestCode = requestWelcomeImage
+                                )
+                            }
+                        ),
+                        SettingSwitchSpec(
+                            key = PreferKey.welcomeShowText,
+                            title = getString(R.string.show_welcome_text),
+                            summary = getString(R.string.welcome_text),
+                            checked = booleanSetting(PreferKey.welcomeShowText, true),
+                            onCheckedChange = {
+                                updateBooleanSetting(PreferKey.welcomeShowText, it)
+                            }
+                        ),
+                        SettingSwitchSpec(
+                            key = PreferKey.welcomeShowIcon,
+                            title = getString(R.string.show_icon),
+                            summary = getString(R.string.show_default_book_icon),
+                            checked = booleanSetting(PreferKey.welcomeShowIcon, true),
+                            onCheckedChange = {
+                                updateBooleanSetting(PreferKey.welcomeShowIcon, it)
+                            }
+                        )
+                    )
+                ),
+                SettingSectionSpec(
+                    title = getString(R.string.night),
+                    items = listOf(
+                        SettingActionSpec(
+                            key = PreferKey.welcomeImageDark,
+                            title = getString(R.string.background_image),
+                            summary = imageSummary(AppConfig.welcomeImageDark),
+                            onClick = {
+                                showImageActions(
+                                    key = PreferKey.welcomeImageDark,
+                                    requestCode = requestWelcomeImageDark
+                                )
+                            }
+                        ),
+                        SettingSwitchSpec(
+                            key = PreferKey.welcomeShowTextDark,
+                            title = getString(R.string.show_welcome_text),
+                            summary = getString(R.string.welcome_text),
+                            checked = booleanSetting(PreferKey.welcomeShowTextDark, true),
+                            onCheckedChange = {
+                                updateBooleanSetting(PreferKey.welcomeShowTextDark, it)
+                            }
+                        ),
+                        SettingSwitchSpec(
+                            key = PreferKey.welcomeShowIconDark,
+                            title = getString(R.string.show_icon),
+                            summary = getString(R.string.show_default_book_icon),
+                            checked = booleanSetting(PreferKey.welcomeShowIconDark, true),
+                            onCheckedChange = {
+                                updateBooleanSetting(PreferKey.welcomeShowIconDark, it)
+                            }
+                        )
+                    )
+                )
+            )
+        )
+    }
+
+    private fun imageSummary(value: String?): String {
+        return if (value.isNullOrBlank()) {
+            getString(R.string.select_image)
+        } else {
+            value
+        }
+    }
+
+    private fun showImageActions(
+        key: String,
+        requestCode: Int
+    ) {
+        if (stringSetting(key, "").isBlank()) {
+            launchImagePicker(requestCode)
+            return
+        }
+        showComposeActionListDialog(
+            title = getString(R.string.select_image),
+            labels = listOf(
+                getString(R.string.delete),
+                getString(R.string.select_image)
+            ),
+            dangerIndices = setOf(0),
+            negativeText = getString(R.string.cancel),
+            onSelected = { index ->
+                if (index == 0) {
+                    removePref(key)
+                    BookCover.upDefaultCover()
+                } else {
+                    launchImagePicker(requestCode)
+                }
+            }
+        )
+    }
+
+    private fun launchImagePicker(requestCode: Int) {
+        selectImage.launch {
+            this.requestCode = requestCode
+            mode = HandleFileContract.IMAGE
+        }
+    }
+
+    private fun setCoverFromUri(preferenceKey: String, uri: Uri) {
+        putPrefBoolean(PreferKey.customWelcome, true)
+        if (uri.scheme?.lowercase() in listOf("http", "https")) {
+            lifecycleScope.launch {
+                kotlin.runCatching {
+                    appCtx.toastOnUi("下载图片中...")
+                    val analyzeUrl = AnalyzeUrl(uri.toString(), dnsScope = DnsScope.IMAGE)
+                    val url = analyzeUrl.urlNoQuery
+                    var file = requireContext().externalFiles
+                    val res = okHttpClient.newCallResponse(0) {
+                        addHeaders(analyzeUrl.headerMap)
+                        url(url)
+                    }
+                    val contentType = res.header("Content-Type") ?: "image/jpeg"
+                    val imageType = when {
+                        contentType.contains("png", ignoreCase = true) -> "png"
+                        contentType.contains("gif", ignoreCase = true) -> "gif"
+                        contentType.contains("webp", ignoreCase = true) -> "webp"
+                        else -> "jpg"
+                    }
+                    val suffix = if (url.contains(".9.png", true)) {
+                        ".9.png"
+                    } else {
+                        ".$imageType"
+                    }
+                    val fileName = MD5Utils.md5Encode(url) + suffix
+                    file = FileUtils.createFileIfNotExist(file, "covers", fileName)
+                    res.body.byteStream().use { inputStream ->
+                        FileOutputStream(file).use { outputStream ->
+                            inputStream.copyTo(outputStream)
+                        }
+                    }
+                    putPrefString(preferenceKey, file.absolutePath)
+                }.onSuccess {
+                    appCtx.toastOnUi("设定成功")
+                }.onFailure {
+                    appCtx.toastOnUi(it.localizedMessage)
+                }
+            }
+            return
+        }
+        readUri(uri) { fileDoc, inputStream ->
+            kotlin.runCatching {
+                var file = requireContext().externalFiles
+                val suffix = if (fileDoc.name.contains(".9.png", true)) {
+                    ".9.png"
+                } else {
+                    "." + fileDoc.name.substringAfterLast(".")
+                }
+                val fileName = uri.inputStream(requireContext()).getOrThrow().use {
+                    MD5Utils.md5Encode(it) + suffix
+                }
+                file = FileUtils.createFileIfNotExist(file, "covers", fileName)
+                FileOutputStream(file).use {
+                    inputStream.copyTo(it)
+                }
+                putPrefString(preferenceKey, file.absolutePath)
+            }.onFailure {
+                appCtx.toastOnUi(it.localizedMessage)
+            }
+        }
+    }
+}

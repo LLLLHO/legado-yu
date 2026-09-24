@@ -1,1 +1,192 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5keW5hbWljbGF5b3V0CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld1N0dWIKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkZyYW1lTGF5b3V0CmltcG9ydCBhbmRyb2lkLndpZGdldC5Qcm9ncmVzc0JhcgppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LndpZGdldC5BcHBDb21wYXRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuQXBwQ29tcGF0SW1hZ2VWaWV3CmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQud2lkZ2V0LkFwcENvbXBhdFRleHRWaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKCkBTdXBwcmVzcygidW51c2VkIikKY2xhc3MgRHluYW1pY0ZyYW1lTGF5b3V0IEBKdm1PdmVybG9hZHMgY29uc3RydWN0b3IoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgYXR0cnM6IEF0dHJpYnV0ZVNldD8gPSBudWxsCikgOiBGcmFtZUxheW91dChjb250ZXh0LCBhdHRycyksIFZpZXdTd2l0Y2hlciB7CgogICAgcHJpdmF0ZSB2YXIgZXJyb3JWaWV3OiBWaWV3PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGVycm9ySW1hZ2U6IEFwcENvbXBhdEltYWdlVmlldz8gPSBudWxsCiAgICBwcml2YXRlIHZhciBlcnJvclRleHRWaWV3OiBBcHBDb21wYXRUZXh0Vmlldz8gPSBudWxsCiAgICBwcml2YXRlIHZhciBhY3Rpb25CdG46IEFwcENvbXBhdEJ1dHRvbj8gPSBudWxsCgogICAgcHJpdmF0ZSB2YXIgcHJvZ3Jlc3NWaWV3OiBWaWV3PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHByb2dyZXNzQmFyOiBQcm9ncmVzc0Jhcj8gPSBudWxsCgogICAgcHJpdmF0ZSB2YXIgY29udGVudFZpZXc6IFZpZXc/ID0gbnVsbAoKICAgIHByaXZhdGUgdmFyIGVycm9ySWNvbjogRHJhd2FibGU/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgZW1wdHlJY29uOiBEcmF3YWJsZT8gPSBudWxsCgogICAgcHJpdmF0ZSB2YXIgZXJyb3JBY3Rpb25EZXNjcmlwdGlvbjogQ2hhclNlcXVlbmNlPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGVtcHR5QWN0aW9uRGVzY3JpcHRpb246IENoYXJTZXF1ZW5jZT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBlbXB0eURlc2NyaXB0aW9uOiBDaGFyU2VxdWVuY2U/ID0gbnVsbAoKICAgIHByaXZhdGUgdmFyIGVycm9yQWN0aW9uOiBBY3Rpb24/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgZW1wdHlBY3Rpb246IEFjdGlvbj8gPSBudWxsCgogICAgcHJpdmF0ZSB2YXIgY2hhbmdlTGlzdGVuZXI6IE9uVmlzaWJpbGl0eUNoYW5nZUxpc3RlbmVyPyA9IG51bGwKCiAgICBpbml0IHsKICAgICAgICBWaWV3LmluZmxhdGUoY29udGV4dCwgUi5sYXlvdXQudmlld19keW5hbWljLCB0aGlzKQoKICAgICAgICB2YWwgYSA9IGNvbnRleHQub2J0YWluU3R5bGVkQXR0cmlidXRlcyhhdHRycywgUi5zdHlsZWFibGUuRHluYW1pY0ZyYW1lTGF5b3V0KQogICAgICAgIGVycm9ySWNvbiA9IGEuZ2V0RHJhd2FibGUoUi5zdHlsZWFibGUuRHluYW1pY0ZyYW1lTGF5b3V0X2Vycm9yU3JjKQogICAgICAgIGVtcHR5SWNvbiA9IGEuZ2V0RHJhd2FibGUoUi5zdHlsZWFibGUuRHluYW1pY0ZyYW1lTGF5b3V0X2VtcHR5U3JjKQoKICAgICAgICBlbXB0eUFjdGlvbkRlc2NyaXB0aW9uID0gYS5nZXRUZXh0KFIuc3R5bGVhYmxlLkR5bmFtaWNGcmFtZUxheW91dF9lbXB0eUFjdGlvbkRlc2NyaXB0aW9uKQogICAgICAgIGVtcHR5RGVzY3JpcHRpb24gPSBhLmdldFRleHQoUi5zdHlsZWFibGUuRHluYW1pY0ZyYW1lTGF5b3V0X2VtcHR5RGVzY3JpcHRpb24pCgogICAgICAgIGVycm9yQWN0aW9uRGVzY3JpcHRpb24gPSBhLmdldFRleHQoUi5zdHlsZWFibGUuRHluYW1pY0ZyYW1lTGF5b3V0X2Vycm9yQWN0aW9uRGVzY3JpcHRpb24pCiAgICAgICAgaWYgKGVycm9yQWN0aW9uRGVzY3JpcHRpb24gPT0gbnVsbCkgewogICAgICAgICAgICBlcnJvckFjdGlvbkRlc2NyaXB0aW9uID0gY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuZHluYW1pY19jbGlja19yZXRyeSkKICAgICAgICB9CiAgICAgICAgYS5yZWN5Y2xlKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25GaW5pc2hJbmZsYXRlKCkgewogICAgICAgIHN1cGVyLm9uRmluaXNoSW5mbGF0ZSgpCiAgICAgICAgaWYgKGNoaWxkQ291bnQgPiAyKSB7CiAgICAgICAgICAgIGNvbnRlbnRWaWV3ID0gZ2V0Q2hpbGRBdCgyKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2hvd0Vycm9yVmlldyhtZXNzYWdlOiBDaGFyU2VxdWVuY2UpIHsKICAgICAgICBlbnN1cmVFcnJvclZpZXcoKQoKICAgICAgICBzZXRWaWV3VmlzaWJsZShlcnJvclZpZXcsIHRydWUpCiAgICAgICAgc2V0Vmlld1Zpc2libGUoY29udGVudFZpZXcsIGZhbHNlKQogICAgICAgIHNldFZpZXdWaXNpYmxlKHByb2dyZXNzVmlldywgZmFsc2UpCgogICAgICAgIGVycm9yVGV4dFZpZXc/LnRleHQgPSBtZXNzYWdlCiAgICAgICAgZXJyb3JJbWFnZT8uc2V0SW1hZ2VEcmF3YWJsZShlcnJvckljb24pCgogICAgICAgIGFjdGlvbkJ0bj8ubGV0IHsKICAgICAgICAgICAgaXQudGFnID0gQUNUSU9OX1dIRU5fRVJST1IKICAgICAgICAgICAgaXQudmlzaWJpbGl0eSA9IFZpZXcuVklTSUJMRQogICAgICAgICAgICBpZiAoZXJyb3JBY3Rpb25EZXNjcmlwdGlvbiAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBpdC50ZXh0ID0gZXJyb3JBY3Rpb25EZXNjcmlwdGlvbgogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBkaXNwYXRjaFZpc2liaWxpdHlDaGFuZ2VkKFZpZXdTd2l0Y2hlci5TSE9XX0VSUk9SX1ZJRVcpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNob3dFcnJvclZpZXcobWVzc2FnZUlkOiBJbnQpIHsKICAgICAgICBzaG93RXJyb3JWaWV3KHJlc291cmNlcy5nZXRUZXh0KG1lc3NhZ2VJZCkpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNob3dFbXB0eVZpZXcoKSB7CiAgICAgICAgZW5zdXJlRXJyb3JWaWV3KCkKCiAgICAgICAgc2V0Vmlld1Zpc2libGUoZXJyb3JWaWV3LCB0cnVlKQogICAgICAgIHNldFZpZXdWaXNpYmxlKGNvbnRlbnRWaWV3LCBmYWxzZSkKICAgICAgICBzZXRWaWV3VmlzaWJsZShwcm9ncmVzc1ZpZXcsIGZhbHNlKQoKICAgICAgICBlcnJvclRleHRWaWV3Py50ZXh0ID0gZW1wdHlEZXNjcmlwdGlvbgogICAgICAgIGVycm9ySW1hZ2U/LnNldEltYWdlRHJhd2FibGUoZW1wdHlJY29uKQoKICAgICAgICBhY3Rpb25CdG4/LmxldCB7CiAgICAgICAgICAgIGl0LnRhZyA9IEFDVElPTl9XSEVOX0VNUFRZCiAgICAgICAgICAgIGlmIChlcnJvckFjdGlvbkRlc2NyaXB0aW9uICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIGl0LnZpc2liaWxpdHkgPSBWaWV3LlZJU0lCTEUKICAgICAgICAgICAgICAgIGl0LnRleHQgPSBlcnJvckFjdGlvbkRlc2NyaXB0aW9uCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBpdC52aXNpYmlsaXR5ID0gVmlldy5JTlZJU0lCTEUKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgZGlzcGF0Y2hWaXNpYmlsaXR5Q2hhbmdlZChWaWV3U3dpdGNoZXIuU0hPV19FTVBUWV9WSUVXKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzaG93UHJvZ3Jlc3NWaWV3KCkgewogICAgICAgIGVuc3VyZVByb2dyZXNzVmlldygpCgogICAgICAgIHNldFZpZXdWaXNpYmxlKGVycm9yVmlldywgZmFsc2UpCiAgICAgICAgc2V0Vmlld1Zpc2libGUoY29udGVudFZpZXcsIGZhbHNlKQogICAgICAgIHNldFZpZXdWaXNpYmxlKHByb2dyZXNzVmlldywgdHJ1ZSkKCiAgICAgICAgZGlzcGF0Y2hWaXNpYmlsaXR5Q2hhbmdlZChWaWV3U3dpdGNoZXIuU0hPV19QUk9HUkVTU19WSUVXKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzaG93Q29udGVudFZpZXcoKSB7CiAgICAgICAgc2V0Vmlld1Zpc2libGUoZXJyb3JWaWV3LCBmYWxzZSkKICAgICAgICBzZXRWaWV3VmlzaWJsZShjb250ZW50VmlldywgdHJ1ZSkKICAgICAgICBzZXRWaWV3VmlzaWJsZShwcm9ncmVzc1ZpZXcsIGZhbHNlKQoKICAgICAgICBkaXNwYXRjaFZpc2liaWxpdHlDaGFuZ2VkKFZpZXdTd2l0Y2hlci5TSE9XX0NPTlRFTlRfVklFVykKICAgIH0KCiAgICBmdW4gc2V0T25WaXNpYmlsaXR5Q2hhbmdlTGlzdGVuZXIobGlzdGVuZXI6IE9uVmlzaWJpbGl0eUNoYW5nZUxpc3RlbmVyKSB7CiAgICAgICAgY2hhbmdlTGlzdGVuZXIgPSBsaXN0ZW5lcgogICAgfQoKICAgIGZ1biBzZXRFcnJvckFjdGlvbihhY3Rpb246IEFjdGlvbikgewogICAgICAgIGVycm9yQWN0aW9uID0gYWN0aW9uCiAgICB9CgogICAgZnVuIHNldEVtcHR5QWN0aW9uKGFjdGlvbjogQWN0aW9uKSB7CiAgICAgICAgZW1wdHlBY3Rpb24gPSBhY3Rpb24KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzZXRWaWV3VmlzaWJsZSh2aWV3OiBWaWV3PywgdmlzaWJsZTogQm9vbGVhbikgewogICAgICAgIHZpZXc/LmxldCB7CiAgICAgICAgICAgIGl0LnZpc2liaWxpdHkgPSBpZiAodmlzaWJsZSkgVmlldy5WSVNJQkxFIGVsc2UgVmlldy5JTlZJU0lCTEUKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZW5zdXJlRXJyb3JWaWV3KCkgewogICAgICAgIGlmIChlcnJvclZpZXcgPT0gbnVsbCkgewogICAgICAgICAgICBlcnJvclZpZXcgPSBmaW5kVmlld0J5SWQ8Vmlld1N0dWI+KFIuaWQuZXJyb3Jfdmlld19zdHViKS5pbmZsYXRlKCkKICAgICAgICAgICAgZXJyb3JJbWFnZSA9IGVycm9yVmlldz8uZmluZFZpZXdCeUlkKFIuaWQuaXZfZXJyb3JfaW1hZ2UpCiAgICAgICAgICAgIGVycm9yVGV4dFZpZXcgPSBlcnJvclZpZXc/LmZpbmRWaWV3QnlJZChSLmlkLnR2X2Vycm9yX21lc3NhZ2UpCiAgICAgICAgICAgIGFjdGlvbkJ0biA9IGVycm9yVmlldz8uZmluZFZpZXdCeUlkKFIuaWQuYnRuX2Vycm9yX3JldHJ5KQoKICAgICAgICAgICAgYWN0aW9uQnRuPy5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICAgICAgd2hlbiAoaXQudGFnKSB7CiAgICAgICAgICAgICAgICAgICAgQUNUSU9OX1dIRU5fRU1QVFkgLT4gZW1wdHlBY3Rpb24/Lm9uQWN0aW9uKHRoaXNARHluYW1pY0ZyYW1lTGF5b3V0KQogICAgICAgICAgICAgICAgICAgIEFDVElPTl9XSEVOX0VSUk9SIC0+IGVycm9yQWN0aW9uPy5vbkFjdGlvbih0aGlzQER5bmFtaWNGcmFtZUxheW91dCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBlbnN1cmVQcm9ncmVzc1ZpZXcoKSB7CiAgICAgICAgaWYgKHByb2dyZXNzVmlldyA9PSBudWxsKSB7CiAgICAgICAgICAgIHByb2dyZXNzVmlldyA9IGZpbmRWaWV3QnlJZDxWaWV3U3R1Yj4oUi5pZC5wcm9ncmVzc192aWV3X3N0dWIpLmluZmxhdGUoKQogICAgICAgICAgICBwcm9ncmVzc0JhciA9IHByb2dyZXNzVmlldz8uZmluZFZpZXdCeUlkKFIuaWQubG9hZGluZ19wcm9ncmVzcykKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGlzcGF0Y2hWaXNpYmlsaXR5Q2hhbmdlZChAVmlld1N3aXRjaGVyLlZpc2liaWxpdHkgdmlzaWJpbGl0eTogSW50KSB7CiAgICAgICAgY2hhbmdlTGlzdGVuZXI/Lm9uVmlzaWJpbGl0eUNoYW5nZWQodmlzaWJpbGl0eSkKICAgIH0KCiAgICBpbnRlcmZhY2UgQWN0aW9uIHsKICAgICAgICBmdW4gb25BY3Rpb24oc3dpdGNoZXI6IFZpZXdTd2l0Y2hlcikKICAgIH0KCgogICAgaW50ZXJmYWNlIE9uVmlzaWJpbGl0eUNoYW5nZUxpc3RlbmVyIHsKCiAgICAgICAgZnVuIG9uVmlzaWJpbGl0eUNoYW5nZWQoQFZpZXdTd2l0Y2hlci5WaXNpYmlsaXR5IHZpc2liaWxpdHk6IEludCkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBQ1RJT05fV0hFTl9FUlJPUiA9ICJBQ1RJT05fV0hFTl9FUlJPUiIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBQ1RJT05fV0hFTl9FTVBUWSA9ICJBQ1RJT05fV0hFTl9FTVBUWSIKICAgIH0KfQo=
+package io.legado.app.ui.widget.dynamiclayout
+
+import android.content.Context
+import android.graphics.drawable.Drawable
+import android.util.AttributeSet
+import android.view.View
+import android.view.ViewStub
+import android.widget.FrameLayout
+import android.widget.ProgressBar
+import androidx.appcompat.widget.AppCompatButton
+import androidx.appcompat.widget.AppCompatImageView
+import androidx.appcompat.widget.AppCompatTextView
+import io.legado.app.R
+
+@Suppress("unused")
+class DynamicFrameLayout @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : FrameLayout(context, attrs), ViewSwitcher {
+
+    private var errorView: View? = null
+    private var errorImage: AppCompatImageView? = null
+    private var errorTextView: AppCompatTextView? = null
+    private var actionBtn: AppCompatButton? = null
+
+    private var progressView: View? = null
+    private var progressBar: ProgressBar? = null
+
+    private var contentView: View? = null
+
+    private var errorIcon: Drawable? = null
+    private var emptyIcon: Drawable? = null
+
+    private var errorActionDescription: CharSequence? = null
+    private var emptyActionDescription: CharSequence? = null
+    private var emptyDescription: CharSequence? = null
+
+    private var errorAction: Action? = null
+    private var emptyAction: Action? = null
+
+    private var changeListener: OnVisibilityChangeListener? = null
+
+    init {
+        View.inflate(context, R.layout.view_dynamic, this)
+
+        val a = context.obtainStyledAttributes(attrs, R.styleable.DynamicFrameLayout)
+        errorIcon = a.getDrawable(R.styleable.DynamicFrameLayout_errorSrc)
+        emptyIcon = a.getDrawable(R.styleable.DynamicFrameLayout_emptySrc)
+
+        emptyActionDescription = a.getText(R.styleable.DynamicFrameLayout_emptyActionDescription)
+        emptyDescription = a.getText(R.styleable.DynamicFrameLayout_emptyDescription)
+
+        errorActionDescription = a.getText(R.styleable.DynamicFrameLayout_errorActionDescription)
+        if (errorActionDescription == null) {
+            errorActionDescription = context.getString(R.string.dynamic_click_retry)
+        }
+        a.recycle()
+    }
+
+    override fun onFinishInflate() {
+        super.onFinishInflate()
+        if (childCount > 2) {
+            contentView = getChildAt(2)
+        }
+    }
+
+    override fun showErrorView(message: CharSequence) {
+        ensureErrorView()
+
+        setViewVisible(errorView, true)
+        setViewVisible(contentView, false)
+        setViewVisible(progressView, false)
+
+        errorTextView?.text = message
+        errorImage?.setImageDrawable(errorIcon)
+
+        actionBtn?.let {
+            it.tag = ACTION_WHEN_ERROR
+            it.visibility = View.VISIBLE
+            if (errorActionDescription != null) {
+                it.text = errorActionDescription
+            }
+        }
+
+        dispatchVisibilityChanged(ViewSwitcher.SHOW_ERROR_VIEW)
+    }
+
+    override fun showErrorView(messageId: Int) {
+        showErrorView(resources.getText(messageId))
+    }
+
+    override fun showEmptyView() {
+        ensureErrorView()
+
+        setViewVisible(errorView, true)
+        setViewVisible(contentView, false)
+        setViewVisible(progressView, false)
+
+        errorTextView?.text = emptyDescription
+        errorImage?.setImageDrawable(emptyIcon)
+
+        actionBtn?.let {
+            it.tag = ACTION_WHEN_EMPTY
+            if (errorActionDescription != null) {
+                it.visibility = View.VISIBLE
+                it.text = errorActionDescription
+            } else {
+                it.visibility = View.INVISIBLE
+            }
+        }
+
+        dispatchVisibilityChanged(ViewSwitcher.SHOW_EMPTY_VIEW)
+    }
+
+    override fun showProgressView() {
+        ensureProgressView()
+
+        setViewVisible(errorView, false)
+        setViewVisible(contentView, false)
+        setViewVisible(progressView, true)
+
+        dispatchVisibilityChanged(ViewSwitcher.SHOW_PROGRESS_VIEW)
+    }
+
+    override fun showContentView() {
+        setViewVisible(errorView, false)
+        setViewVisible(contentView, true)
+        setViewVisible(progressView, false)
+
+        dispatchVisibilityChanged(ViewSwitcher.SHOW_CONTENT_VIEW)
+    }
+
+    fun setOnVisibilityChangeListener(listener: OnVisibilityChangeListener) {
+        changeListener = listener
+    }
+
+    fun setErrorAction(action: Action) {
+        errorAction = action
+    }
+
+    fun setEmptyAction(action: Action) {
+        emptyAction = action
+    }
+
+    private fun setViewVisible(view: View?, visible: Boolean) {
+        view?.let {
+            it.visibility = if (visible) View.VISIBLE else View.INVISIBLE
+        }
+    }
+
+    private fun ensureErrorView() {
+        if (errorView == null) {
+            errorView = findViewById<ViewStub>(R.id.error_view_stub).inflate()
+            errorImage = errorView?.findViewById(R.id.iv_error_image)
+            errorTextView = errorView?.findViewById(R.id.tv_error_message)
+            actionBtn = errorView?.findViewById(R.id.btn_error_retry)
+
+            actionBtn?.setOnClickListener {
+                when (it.tag) {
+                    ACTION_WHEN_EMPTY -> emptyAction?.onAction(this@DynamicFrameLayout)
+                    ACTION_WHEN_ERROR -> errorAction?.onAction(this@DynamicFrameLayout)
+                }
+            }
+        }
+    }
+
+    private fun ensureProgressView() {
+        if (progressView == null) {
+            progressView = findViewById<ViewStub>(R.id.progress_view_stub).inflate()
+            progressBar = progressView?.findViewById(R.id.loading_progress)
+        }
+    }
+
+    private fun dispatchVisibilityChanged(@ViewSwitcher.Visibility visibility: Int) {
+        changeListener?.onVisibilityChanged(visibility)
+    }
+
+    interface Action {
+        fun onAction(switcher: ViewSwitcher)
+    }
+
+
+    interface OnVisibilityChangeListener {
+
+        fun onVisibilityChanged(@ViewSwitcher.Visibility visibility: Int)
+    }
+
+    companion object {
+        private const val ACTION_WHEN_ERROR = "ACTION_WHEN_ERROR"
+        private const val ACTION_WHEN_EMPTY = "ACTION_WHEN_EMPTY"
+    }
+}

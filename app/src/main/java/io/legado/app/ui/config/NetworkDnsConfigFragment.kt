@@ -1,1 +1,256 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuUHJlZmVyS2V5CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMuRG5zQmVuY2htYXJrCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMuRG5zRG9tYWluUnVsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuZG5zLkRuc0hvc3RzCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMuRG5zTmFtZXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmRucy5EbnNQcm9iZVJlc3VsdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuZG5zLkRuc1Njb3BlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMuRG9oUHJvdmlkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmRucy5OZXR3b3JrRG5zQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMuTmV0d29ya0Ruc1N0b3JlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLkNvbXBvc2VTZXR0aW5nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ0FjdGlvblNwZWMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ0l0ZW1TcGVjCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLlNldHRpbmdQYWdlU3BlYwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuY29tcG9zZS5TZXR0aW5nU2VjdGlvblNwZWMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ1N3aXRjaFNwZWMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2Uuc2hvd0NvbXBvc2VBY3Rpb25MaXN0RGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnNob3dDb21wb3NlQ2hvaWNlTGlzdERpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5zaG93Q29tcG9zZUNvbmZpcm1EaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2Uuc2hvd0NvbXBvc2VUZXh0Rm9ybURpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5zaG93Q29tcG9zZVRleHRJbnB1dERpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5yZXN0YXJ0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ2FuY2VsbGF0aW9uRXhjZXB0aW9uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU3RhcnQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnJ1bkludGVycnVwdGlibGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKLyoqIFRoZSBzYW1lIHBhZ2UgcmVuZGVyZXIsIHByZWZlcmVuY2VzLCBkaWFsb2dzLCB0aGVtZSBhbmQgc2VhcmNoIG5hdmlnYXRpb24gYXMKICogdGhlIG90aGVyIHNldHRpbmdzIHNjcmVlbnM7IG5vIHNlY29uZCBVSSBjb21wb25lbnQgc3lzdGVtLiAqLwpjbGFzcyBOZXR3b3JrRG5zQ29uZmlnRnJhZ21lbnQgOiBDb21wb3NlU2V0dGluZ0ZyYWdtZW50KCkgewogICAgb3ZlcnJpZGUgdmFsIHRpdGxlUmVzOiBJbnQgPSBSLnN0cmluZy5uZXR3b3JrX2Ruc190aXRsZQogICAgb3ZlcnJpZGUgdmFsIGF1dG9PcGVuVGFyZ2V0SXRlbTogQm9vbGVhbiA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBiZW5jaG1hcmtKb2I6IEpvYj8gPSBudWxsCiAgICBwcml2YXRlIHZhciBiZW5jaG1hcmtHZW5lcmF0aW9uID0gMEwKICAgIHByaXZhdGUgdmFyIHJlc3VsdHMgPSBlbXB0eUxpc3Q8RG5zUHJvYmVSZXN1bHQ+KCkKICAgIHByaXZhdGUgdmFyIHByb2dyZXNzID0gIiIKICAgIHByaXZhdGUgdmFyIGxhc3RFcnJvcjogU3RyaW5nPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGFwcGx5aW5nU2V0dGluZ3MgPSBmYWxzZQoKICAgIG92ZXJyaWRlIGZ1biBvblZpZXdDcmVhdGVkKHZpZXc6IFZpZXcsIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIHN1cGVyLm9uVmlld0NyZWF0ZWQodmlldywgc2F2ZWRJbnN0YW5jZVN0YXRlKQogICAgICAgIGlmIChOZXR3b3JrRG5zU3RvcmUuaGFzSW52YWxpZFNldHRpbmdzKHJlcXVpcmVDb250ZXh0KCkpKSBsYXN0RXJyb3IgPSAi5bey5L+d5a2Y55qEIEROUyDphY3nva7ml6DmlYjvvIzlvZPliY3kvb/nlKjns7vnu58gRE5T77yM6K+36YeN5paw5L+d5a2Y6YWN572u44CCIgogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3lWaWV3KCkgewogICAgICAgIGNhbmNlbEJlbmNobWFyaygpCiAgICAgICAgc3VwZXIub25EZXN0cm95VmlldygpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2FuY2VsQmVuY2htYXJrKCkgewogICAgICAgIGJlbmNobWFya0dlbmVyYXRpb24rKwogICAgICAgIGJlbmNobWFya0pvYj8uY2FuY2VsKCkKICAgICAgICBiZW5jaG1hcmtKb2IgPSBudWxsCiAgICAgICAgcHJvZ3Jlc3MgPSAiIgogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBidWlsZFBhZ2VTcGVjKCk6IFNldHRpbmdQYWdlU3BlYyB7CiAgICAgICAgdmFsIGNvbmZpZyA9IE5ldHdvcmtEbnNTdG9yZS5sb2FkKHJlcXVpcmVDb250ZXh0KCkpCiAgICAgICAgdmFsIHNlbGVjdGVkID0gRG9oUHJvdmlkZXIucHJlc2V0cy5maW5kIHsgaXQudXJsID09IGNvbmZpZy5lbmRwb2ludCAmJiBpdC5ib290c3RyYXAgPT0gY29uZmlnLmJvb3RzdHJhcCB9CiAgICAgICAgdmFsIHJ1bm5pbmcgPSBiZW5jaG1hcmtKb2I/LmlzQWN0aXZlID09IHRydWUKICAgICAgICB2YWwgc2VjdGlvbnMgPSBtdXRhYmxlTGlzdE9mKAogICAgICAgICAgICBTZXR0aW5nU2VjdGlvblNwZWMoaXRlbXMgPSBsaXN0T2YoCiAgICAgICAgICAgICAgICBTZXR0aW5nU3dpdGNoU3BlYyhQcmVmZXJLZXkubmV0d29ya0Ruc0NvbmZpZywgIuWQr+eUqCBEb0giLCBjb25maWcuZW5hYmxlZCwKICAgICAgICAgICAgICAgICAgICB7IHNhdmUoY29uZmlnLmNvcHkoZW5hYmxlZCA9IGl0KSkgfSwgIuS/neWtmOWQjumHjeWQr+eUn+aViO+8m+acquWQr+eUqOaXtui3n+maj+ezu+e7nyBETlMiKSwKICAgICAgICAgICAgICAgIGFjdGlvbigiZG5zX3Byb3ZpZGVyIiwgIkRvSCDmnI3liqEiLCBzZWxlY3RlZD8ubmFtZSA/OiAi6Ieq5a6a5LmJ5pyN5YqhIiwgOjpjaG9vc2VQcm92aWRlciksCiAgICAgICAgICAgICAgICBhY3Rpb24oImRuc19jdXN0b20iLCAi5pyN5Yqh5Zyw5Z2A5LiO5ZCv5YqoIElQIiwgc2VsZWN0ZWQ/LnVybCA/OiAi5bey5L+d5a2Y6Ieq5a6a5LmJIEhUVFBTIOWcsOWdgCIsIDo6ZWRpdEVuZHBvaW50KSwKICAgICAgICAgICAgICAgIGFjdGlvbigiZG5zX3Jlc3RhcnQiLCAi6YeN5ZCv5bm25bqU55SoIiwgbGFzdEVycm9yID86ICLliIbmtYHop4TliJnjgIFIb3N0cyDlkoznvZHnu5znu4Tku7blnKjph43lkK/lkI7kuIDotbfnlJ/mlYgiKSB7CiAgICAgICAgICAgICAgICAgICAgc2hvd0NvbXBvc2VDb25maXJtRGlhbG9nKCLph43lkK/lupTnlKgiLCAi5bey5L+d5a2Y55qE572R57uc6K6+572u5bCG5Zyo6YeN5ZCv5ZCO55Sf5pWI44CCIiwgb25Qb3NpdGl2ZSA9IDo6cmVzdGFydFdpdGhTYXZlZFNldHRpbmdzKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApKSwKICAgICAgICAgICAgU2V0dGluZ1NlY3Rpb25TcGVjKHRpdGxlID0gIuaMieWKn+iDvemAieaLqSIsIGl0ZW1zID0gRG5zU2NvcGUuZW50cmllcwogICAgICAgICAgICAgICAgLmZpbHRlciB7IGl0ICE9IERuc1Njb3BlLkFJIH0gLy8g6ZiF6K+7WVXvvJrpmpDol48gQUkgRE5TIOWIhua1geiuvue9rgogICAgICAgICAgICAgICAgLm1hcCB7IHNjb3BlIC0+CiAgICAgICAgICAgICAgICBTZXR0aW5nU3dpdGNoU3BlYygiZG5zX3Njb3BlXyR7c2NvcGUua2V5fSIsIHNjb3BlLnRpdGxlLCBzY29wZSBpbiBjb25maWcuc2NvcGVzLAogICAgICAgICAgICAgICAgICAgIHsgY2hlY2tlZCAtPiBzYXZlKGNvbmZpZy5jb3B5KHNjb3BlcyA9IGlmIChjaGVja2VkKSBjb25maWcuc2NvcGVzICsgc2NvcGUgZWxzZSBjb25maWcuc2NvcGVzIC0gc2NvcGUpKSB9LAogICAgICAgICAgICAgICAgICAgIGlmIChzY29wZSBpbiBjb25maWcuc2NvcGVzKSAiRG9IIOW8gOWQr+WQjuS9v+eUqCBEb0giIGVsc2UgIuS9v+eUqOezu+e7nyBETlMiKQogICAgICAgICAgICB9KSwKICAgICAgICAgICAgU2V0dGluZ1NlY3Rpb25TcGVjKHRpdGxlID0gIuWfn+WQjeS+i+WkliIsIGl0ZW1zID0gbGlzdE9mKAogICAgICAgICAgICAgICAgYWN0aW9uKCJkbnNfcnVsZV9hZGQiLCAi5re75Yqg5Z+f5ZCN6KeE5YiZIiwgIuWPr+S4uuWfn+WQjeaMh+WumiBEb0gg5oiW57O757ufIEROU++8jOS8mOWFiOS6juWKn+iDvemAieaLqSIpIHsgZWRpdFJ1bGUobnVsbCkgfQogICAgICAgICAgICApICsgY29uZmlnLnJ1bGVzLm1hcCB7IHJ1bGUgLT4KICAgICAgICAgICAgICAgIGFjdGlvbigiZG5zX3J1bGVfJHtydWxlLnBhdHRlcm59IiwgcnVsZS5wYXR0ZXJuLCBpZiAocnVsZS5kb2gpICLkvb/nlKggRG9IIiBlbHNlICLkvb/nlKjns7vnu58gRE5TIikgeyBlZGl0UnVsZShydWxlKSB9CiAgICAgICAgICAgIH0pLAogICAgICAgICAgICBTZXR0aW5nU2VjdGlvblNwZWModGl0bGUgPSAiRE5TIOa1i+mAnyIsIGl0ZW1zID0gYnVpbGRMaXN0IHsKICAgICAgICAgICAgICAgIGFkZChhY3Rpb24oImRuc190ZXN0X2hvc3QiLCAi5rWL6K+V5Z+f5ZCNIiwgc3RyaW5nU2V0dGluZyhURVNUX0hPU1QsICJleGFtcGxlLmNvbSIpKSB7IGVkaXRUZXN0SG9zdCgpIH0pCiAgICAgICAgICAgICAgICBhZGQoYWN0aW9uKCJkbnNfYmVuY2htYXJrIiwgaWYgKHJ1bm5pbmcpICLlgZzmraLmtYvpgJ8iIGVsc2UgIuW8gOWni+a1i+mAnyIsCiAgICAgICAgICAgICAgICAgICAgaWYgKHJ1bm5pbmcpIHByb2dyZXNzIGVsc2UgIuezu+e7nyBETlMg5LiO5ZCEIERvSCDmnI3liqHlkITmn6Xor6IgMyDmrKHvvIzlj6rmr5TovoPop6PmnpDogJfml7YiKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKHJ1bm5pbmcpIHsgY2FuY2VsQmVuY2htYXJrKCk7IHJlZnJlc2hTZXR0aW5ncygpIH0gZWxzZSBzdGFydEJlbmNobWFyaygpCiAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICAgcmVzdWx0cy5mb3JFYWNoIHsgcmVzdWx0IC0+CiAgICAgICAgICAgICAgICAgICAgYWRkKGFjdGlvbigiZG5zX3Jlc3VsdF8ke3Jlc3VsdC5wcm92aWRlcj8uaWQgPzogInN5c3RlbSJ9IiwgcmVzdWx0Lm5hbWUsCiAgICAgICAgICAgICAgICAgICAgICAgICLmiJDlip8gJHtyZXN1bHQuc3VjY2Vzc0NvdW50fS8ke3Jlc3VsdC5zYW1wbGVzLnNpemV9IMK3IOmmluasoSAke21zKHJlc3VsdC5maXJzdE1pbGxpc2Vjb25kcyl9IMK3IOS4reS9jeaVsCAke21zKHJlc3VsdC5tZWRpYW5NaWxsaXNlY29uZHMpfSIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgc2hvd1Jlc3VsdChyZXN1bHQpCiAgICAgICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSksCiAgICAgICAgICAgIFNldHRpbmdTZWN0aW9uU3BlYyh0aXRsZSA9ICLpq5jnuqciLCBpdGVtcyA9IGxpc3RPZigKICAgICAgICAgICAgICAgIFNldHRpbmdTd2l0Y2hTcGVjKCJkbnNfaXB2NiIsICLmn6Xor6IgSVB2NiDlnLDlnYAiLCBjb25maWcuaW5jbHVkZUlwdjYsIHsgc2F2ZShjb25maWcuY29weShpbmNsdWRlSXB2NiA9IGl0KSkgfSwgIuWQjOaXtuafpeivoiBBIOWSjCBBQUFB77yb57O757ufIEROUyDnlLHns7vnu5/lhrPlrpoiKSwKICAgICAgICAgICAgICAgIFNldHRpbmdTd2l0Y2hTcGVjKCJkbnNfbG9jYWwiLCAi5bGA5Z+f572R5ZCN56ew5L2/55So57O757ufIEROUyIsIGNvbmZpZy5sb2NhbE5hbWVzVXNlU3lzdGVtLCB7IHNhdmUoY29uZmlnLmNvcHkobG9jYWxOYW1lc1VzZVN5c3RlbSA9IGl0KSkgfSwgIuWNleagh+etvuWfn+WQjeOAgWxvY2FsaG9zdOOAgS5sb2NhbOOAgS5sYW4g562J77yb5Z+f5ZCN5L6L5aSW5Y+v6KaG55uWIiksCiAgICAgICAgICAgICAgICBTZXR0aW5nU3dpdGNoU3BlYygiZG5zX2ZhbGxiYWNrIiwgIkRvSCDlpLHotKXml7blm57pgIDns7vnu58gRE5TIiwgY29uZmlnLmZhbGxiYWNrVG9TeXN0ZW0sIHsgc2F2ZShjb25maWcuY29weShmYWxsYmFja1RvU3lzdGVtID0gaXQpKSB9LCAi5YWz6Zet5pe26Kej5p6Q5aSx6LSl5Lya5oql6ZSZ77yb5rWL6YCf5aeL57uI5LiN5Zue6YCAIiksCiAgICAgICAgICAgICAgICBhY3Rpb24oUHJlZmVyS2V5LmN1c3RvbUhvc3RzLCAi6Ieq5a6a5LmJIEhvc3RzIiwgIuaMh+WumuWcsOWdgOS8mOWFiOS6jiBEb0gg5ZKM5Z+f5ZCN6KeE5YiZIiwgOjplZGl0SG9zdHMpLAogICAgICAgICAgICAgICAgU2V0dGluZ1N3aXRjaFNwZWMoUHJlZmVyS2V5LmNyb25ldCwgIuS8mOWFiOS9v+eUqCBDcm9uZXQiLCBib29sZWFuU2V0dGluZyhQcmVmZXJLZXkuY3JvbmV0LCBmYWxzZSksCiAgICAgICAgICAgICAgICAgICAgeyB1cGRhdGVCb29sZWFuU2V0dGluZyhQcmVmZXJLZXkuY3JvbmV0LCBpdCkgfSwgIkRvSOOAgUhvc3Rz44CB5oyH5a6aIElQIOaIluaYvuW8j+S7o+eQhuivt+axguiHquWKqOS9v+eUqCBPa0h0dHDvvJvph43lkK/lkI7nlJ/mlYgiKSwKICAgICAgICAgICAgICAgIGFjdGlvbigiZG5zX2hlbHAiLCAi6KaG55uW6IyD5Zu05LiO5rWL6YCf6K+05piOIiwgIldlYlZpZXfjgIHku6PnkIbjgIHkuabmupDmjIflrpogSVAg5ZKM57O757ufIEROUyDnmoTljLrliKsiLCA6OnNob3dIZWxwKQogICAgICAgICAgICApKQogICAgICAgICkKICAgICAgICByZXR1cm4gU2V0dGluZ1BhZ2VTcGVjKHRpdGxlUmVzLCBzZWN0aW9ucykKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhY3Rpb24oa2V5OiBTdHJpbmcsIHRpdGxlOiBTdHJpbmcsIHN1bW1hcnk6IFN0cmluZywgY2xpY2s6ICgpIC0+IFVuaXQpOiBTZXR0aW5nSXRlbVNwZWMgPQogICAgICAgIFNldHRpbmdBY3Rpb25TcGVjKGtleSA9IGtleSwgdGl0bGUgPSB0aXRsZSwgc3VtbWFyeSA9IHN1bW1hcnksIG9uQ2xpY2sgPSBjbGljaykKCiAgICBwcml2YXRlIGZ1biBzYXZlKGNvbmZpZzogTmV0d29ya0Ruc0NvbmZpZykgewogICAgICAgIHJ1bkNhdGNoaW5nIHsgTmV0d29ya0Ruc1N0b3JlLnNhdmUocmVxdWlyZUNvbnRleHQoKSwgY29uZmlnKSB9CiAgICAgICAgICAgIC5vblN1Y2Nlc3MgeyBsYXN0RXJyb3IgPSBudWxsIH0KICAgICAgICAgICAgLm9uRmFpbHVyZSB7IGxhc3RFcnJvciA9IGl0Lm1lc3NhZ2UgPzogIkROUyDphY3nva7ml6DmlYgiIH0KICAgICAgICByZWZyZXNoU2V0dGluZ3MoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlc3RhcnRXaXRoU2F2ZWRTZXR0aW5ncygpIHsKICAgICAgICBpZiAoYXBwbHlpbmdTZXR0aW5ncykgcmV0dXJuCiAgICAgICAgYXBwbHlpbmdTZXR0aW5ncyA9IHRydWUKICAgICAgICB2YWwgY29udGV4dCA9IHJlcXVpcmVDb250ZXh0KCkKICAgICAgICB2aWV3TGlmZWN5Y2xlT3duZXIubGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHZhbCBzYXZlZCA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7IE5ldHdvcmtEbnNTdG9yZS5wZXJzaXN0QmVmb3JlUmVzdGFydChjb250ZXh0KSB9CiAgICAgICAgICAgICAgICBpZiAoc2F2ZWQpIGNvbnRleHQucmVzdGFydCgpIGVsc2UgewogICAgICAgICAgICAgICAgICAgIGxhc3RFcnJvciA9ICLorr7nva7mnKrog73lhpnlhaXvvIzor7fnqI3lkI7ph43or5XjgIIiCiAgICAgICAgICAgICAgICAgICAgcmVmcmVzaFNldHRpbmdzKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBmaW5hbGx5IHsgYXBwbHlpbmdTZXR0aW5ncyA9IGZhbHNlIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2hvb3NlUHJvdmlkZXIoKSB7CiAgICAgICAgdmFsIGNvbmZpZyA9IE5ldHdvcmtEbnNTdG9yZS5sb2FkKHJlcXVpcmVDb250ZXh0KCkpCiAgICAgICAgc2hvd0NvbXBvc2VDaG9pY2VMaXN0RGlhbG9nKCJEb0gg5pyN5YqhIiwgRG9oUHJvdmlkZXIucHJlc2V0cy5tYXAgeyBpdC5uYW1lIH0gKyAi6Ieq5a6a5LmJIiwKICAgICAgICAgICAgc2VsZWN0ZWRJbmRleCA9IERvaFByb3ZpZGVyLnByZXNldHMuaW5kZXhPZkZpcnN0IHsgaXQudXJsID09IGNvbmZpZy5lbmRwb2ludCAmJiBpdC5ib290c3RyYXAgPT0gY29uZmlnLmJvb3RzdHJhcCB9CiAgICAgICAgICAgICAgICAubGV0IHsgaWYgKGl0IDwgMCkgRG9oUHJvdmlkZXIucHJlc2V0cy5zaXplIGVsc2UgaXQgfSwKICAgICAgICAgICAgb25TZWxlY3RlZCA9IHsgaW5kZXggLT4KICAgICAgICAgICAgICAgIERvaFByb3ZpZGVyLnByZXNldHMuZ2V0T3JOdWxsKGluZGV4KT8ubGV0IHsgc2F2ZShjb25maWcuY29weShlbmRwb2ludCA9IGl0LnVybCwgYm9vdHN0cmFwID0gaXQuYm9vdHN0cmFwKSkgfSA/OiBlZGl0RW5kcG9pbnQoKQogICAgICAgICAgICB9KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVkaXRFbmRwb2ludCgpIHsKICAgICAgICB2YWwgY29uZmlnID0gTmV0d29ya0Ruc1N0b3JlLmxvYWQocmVxdWlyZUNvbnRleHQoKSkKICAgICAgICBmdW4gY2FuZGlkYXRlKHZhbHVlczogTGlzdDxTdHJpbmc+KTogTmV0d29ya0Ruc0NvbmZpZyA9IGNvbmZpZy5jb3B5KGVuZHBvaW50ID0gdmFsdWVzWzBdLnRyaW0oKSwKICAgICAgICAgICAgYm9vdHN0cmFwID0gdmFsdWVzWzFdLnNwbGl0KFJlZ2V4KCJbLO+8jFxcc10rIikpLmZpbHRlciB7IGl0LmlzTm90QmxhbmsoKSB9KQogICAgICAgIHNob3dDb21wb3NlVGV4dEZvcm1EaWFsb2coIkRvSCDmnI3liqEiLCBsYWJlbHMgPSBsaXN0T2YoIkhUVFBTIOafpeivouWcsOWdgCIsICLlkK/liqggSVDvvIjlj6/pgInvvIzlpJrkuKrnlKjpgJflj7fliIbpmpTvvIkiKSwKICAgICAgICAgICAgaW5pdGlhbFZhbHVlcyA9IGxpc3RPZihjb25maWcuZW5kcG9pbnQsIGNvbmZpZy5ib290c3RyYXAuam9pblRvU3RyaW5nKCIsICIpKSwKICAgICAgICAgICAgbWVzc2FnZSA9ICLlkK/liqggSVAg55So5LqO6L+e5o6lIERvSCDmnI3liqHvvIzku43moKHpqozljp/ln5/lkI3or4HkuabvvJvnlZnnqbrml7blj6/og73lhYjnlLHns7vnu5/op6PmnpDmnI3liqHln5/lkI3jgIIiLAogICAgICAgICAgICB2YWxpZGF0ZUlucHV0ID0geyB2YWx1ZXMgLT4gcnVuQ2F0Y2hpbmcgeyBjYW5kaWRhdGUodmFsdWVzKS52YWxpZGF0ZWQoKSB9LmlzU3VjY2VzcyB9LAogICAgICAgICAgICBvblBvc2l0aXZlID0geyBzYXZlKGNhbmRpZGF0ZShpdCkpIH0pCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZWRpdFJ1bGUob3JpZ2luYWw6IERuc0RvbWFpblJ1bGU/KSB7CiAgICAgICAgc2hvd0NvbXBvc2VUZXh0SW5wdXREaWFsb2coIuWfn+WQjeinhOWImSIsIGhpbnQgPSAiZXhhbXBsZS5jb20g5oiWICouZXhhbXBsZS5jb20iLCBpbml0aWFsVmFsdWUgPSBvcmlnaW5hbD8ucGF0dGVybi5vckVtcHR5KCksCiAgICAgICAgICAgIG1lc3NhZ2UgPSAi57K+56Gu5Z+f5ZCN5LyY5YWI77yb6YCa6YWN56ym5Y+q5Yy56YWN5a2Q5Z+f5ZCN44CCRG9IIOaAu+W8gOWFs+WFs+mXreaXtuWFqOmDqOi3n+maj+ezu+e7n+OAgiIsCiAgICAgICAgICAgIHZhbGlkYXRlSW5wdXQgPSB7IHJ1bkNhdGNoaW5nIHsgRG5zRG9tYWluUnVsZShpdCwgZmFsc2UpLm5vcm1hbGl6ZWQoKSB9LmlzU3VjY2VzcyB9LAogICAgICAgICAgICBuZXV0cmFsVGV4dCA9IGlmIChvcmlnaW5hbCA9PSBudWxsKSBudWxsIGVsc2UgIuWIoOmZpOinhOWImSIsCiAgICAgICAgICAgIG9uTmV1dHJhbCA9IGlmIChvcmlnaW5hbCA9PSBudWxsKSBudWxsIGVsc2UgeyB7CiAgICAgICAgICAgICAgICB2YWwgY29uZmlnID0gTmV0d29ya0Ruc1N0b3JlLmxvYWQocmVxdWlyZUNvbnRleHQoKSkKICAgICAgICAgICAgICAgIHNhdmUoY29uZmlnLmNvcHkocnVsZXMgPSBjb25maWcucnVsZXMuZmlsdGVyTm90IHsgaXQucGF0dGVybiA9PSBvcmlnaW5hbC5wYXR0ZXJuIH0pKQogICAgICAgICAgICB9IH0sCiAgICAgICAgICAgIG9uUG9zaXRpdmUgPSB7IHBhdHRlcm4gLT4KICAgICAgICAgICAgICAgIHNob3dDb21wb3NlQ2hvaWNlTGlzdERpYWxvZygiJHtwYXR0ZXJuLnRyaW0oKX0g5L2/55SoIiwgbGlzdE9mKCJEb0giLCAi57O757ufIEROUyIpLAogICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkSW5kZXggPSBpZiAob3JpZ2luYWw/LmRvaCAhPSBmYWxzZSkgMCBlbHNlIDEsCiAgICAgICAgICAgICAgICAgICAgb25TZWxlY3RlZCA9IHsgaW5kZXggLT4KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHJ1bGUgPSBEbnNEb21haW5SdWxlKHBhdHRlcm4sIGluZGV4ID09IDApLm5vcm1hbGl6ZWQoKQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgY29uZmlnID0gTmV0d29ya0Ruc1N0b3JlLmxvYWQocmVxdWlyZUNvbnRleHQoKSkKICAgICAgICAgICAgICAgICAgICAgICAgc2F2ZShjb25maWcuY29weShydWxlcyA9IGNvbmZpZy5ydWxlcy5maWx0ZXJOb3QgeyBpdC5wYXR0ZXJuID09IG9yaWdpbmFsPy5wYXR0ZXJuIHx8IGl0LnBhdHRlcm4gPT0gcnVsZS5wYXR0ZXJuIH0gKyBydWxlKSkKICAgICAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICB9KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVkaXRIb3N0cygpIHsKICAgICAgICBzaG93Q29tcG9zZVRleHRJbnB1dERpYWxvZygi6Ieq5a6a5LmJIEhvc3RzIiwgaW5pdGlhbFZhbHVlID0gc3RyaW5nU2V0dGluZyhQcmVmZXJLZXkuY3VzdG9tSG9zdHMsICIiKSwKICAgICAgICAgICAgaGludCA9ICJ7XCJleGFtcGxlLmNvbVwiOiBbXCIxOTIuMC4yLjFcIl19IiwgbWluTGluZXMgPSA0LCBtYXhMaW5lcyA9IDEyLAogICAgICAgICAgICBtZXNzYWdlID0gIuS/neWtmOWQjumHjeWQr+eUn+aViO+8jOS/neeVmeW3suaciSBIb3N0cyDmoLzlvI/jgIIiLAogICAgICAgICAgICB2YWxpZGF0ZUlucHV0ID0geyBydW5DYXRjaGluZyB7IERuc0hvc3RzLnBhcnNlKGl0LCBzdHJpY3QgPSB0cnVlKSB9LmlzU3VjY2VzcyB9LAogICAgICAgICAgICBvblBvc2l0aXZlID0geyB1cGRhdGVTdHJpbmdTZXR0aW5nKFByZWZlcktleS5jdXN0b21Ib3N0cywgaXQudHJpbSgpKSB9KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVkaXRUZXN0SG9zdCgpIHsKICAgICAgICBzaG93Q29tcG9zZVRleHRJbnB1dERpYWxvZygi5rWL6K+V5Z+f5ZCNIiwgaW5pdGlhbFZhbHVlID0gc3RyaW5nU2V0dGluZyhURVNUX0hPU1QsICJleGFtcGxlLmNvbSIpLAogICAgICAgICAgICB2YWxpZGF0ZUlucHV0ID0geyBEbnNOYW1lcy5ob3N0KGl0KT8ubGV0IHsgaG9zdCAtPiBEbnNOYW1lcy5saXRlcmFsKGhvc3QpID09IG51bGwgfSA9PSB0cnVlIH0sCiAgICAgICAgICAgIG9uUG9zaXRpdmUgPSB7CiAgICAgICAgICAgICAgICBjYW5jZWxCZW5jaG1hcmsoKQogICAgICAgICAgICAgICAgdXBkYXRlU3RyaW5nU2V0dGluZyhURVNUX0hPU1QsIHJlcXVpcmVOb3ROdWxsKERuc05hbWVzLmhvc3QoaXQpKSkKICAgICAgICAgICAgICAgIHJlc3VsdHMgPSBlbXB0eUxpc3QoKQogICAgICAgICAgICAgICAgcmVmcmVzaFNldHRpbmdzKCkKICAgICAgICAgICAgfSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzdGFydEJlbmNobWFyaygpIHsKICAgICAgICBpZiAoYmVuY2htYXJrSm9iICE9IG51bGwpIHJldHVybgogICAgICAgIHZhbCBnZW5lcmF0aW9uID0gKytiZW5jaG1hcmtHZW5lcmF0aW9uCiAgICAgICAgdmFsIGNvbmZpZyA9IE5ldHdvcmtEbnNTdG9yZS5sb2FkKHJlcXVpcmVDb250ZXh0KCkpCiAgICAgICAgdmFsIGhvc3QgPSBzdHJpbmdTZXR0aW5nKFRFU1RfSE9TVCwgImV4YW1wbGUuY29tIikKICAgICAgICByZXN1bHRzID0gZW1wdHlMaXN0KCkKICAgICAgICBiZW5jaG1hcmtKb2IgPSB2aWV3TGlmZWN5Y2xlT3duZXIubGlmZWN5Y2xlU2NvcGUubGF1bmNoKHN0YXJ0ID0gQ29yb3V0aW5lU3RhcnQuTEFaWSkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgZm9yIChwcm92aWRlciBpbiBEbnNCZW5jaG1hcmsucHJvdmlkZXJzKGNvbmZpZykpIHsKICAgICAgICAgICAgICAgICAgICBwcm9ncmVzcyA9ICLmraPlnKjmn6Xor6IgJHtwcm92aWRlcj8ubmFtZSA/OiAi57O757ufIEROUyJ9IMK3ICRob3N0IgogICAgICAgICAgICAgICAgICAgIHJlZnJlc2hTZXR0aW5ncygpCiAgICAgICAgICAgICAgICAgICAgdmFsIHJlc3VsdCA9IHJ1bkludGVycnVwdGlibGUoRGlzcGF0Y2hlcnMuSU8pIHsgRG5zQmVuY2htYXJrLm1lYXN1cmUoY29uZmlnLCBwcm92aWRlciwgaG9zdCkgfQogICAgICAgICAgICAgICAgICAgIGlmIChnZW5lcmF0aW9uID09IGJlbmNobWFya0dlbmVyYXRpb24pIHJlc3VsdHMgPSByZXN1bHRzICsgcmVzdWx0CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gY2F0Y2ggKGNhbmNlbGxlZDogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7IHRocm93IGNhbmNlbGxlZCB9CiAgICAgICAgICAgIGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIGlmIChnZW5lcmF0aW9uID09IGJlbmNobWFya0dlbmVyYXRpb24pIGxhc3RFcnJvciA9ICLmtYvpgJ/mnKrlrozmiJDvvIzor7fmo4Dmn6XmtYvor5Xln5/lkI3lkoznvZHnu5zlkI7ph43or5XjgIIiCiAgICAgICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgICAgICBpZiAoZ2VuZXJhdGlvbiA9PSBiZW5jaG1hcmtHZW5lcmF0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgYmVuY2htYXJrSm9iID0gbnVsbAogICAgICAgICAgICAgICAgICAgIHByb2dyZXNzID0gIiIKICAgICAgICAgICAgICAgICAgICBpZiAodmlldyAhPSBudWxsKSByZWZyZXNoU2V0dGluZ3MoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGJlbmNobWFya0pvYj8uc3RhcnQoKQogICAgICAgIHJlZnJlc2hTZXR0aW5ncygpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2hvd1Jlc3VsdChyZXN1bHQ6IERuc1Byb2JlUmVzdWx0KSB7CiAgICAgICAgdmFsIGRldGFpbHMgPSAi5rWL6K+V5Z+f5ZCN77yaJHtyZXN1bHQuaG9zdG5hbWV9XG4iICsgcmVzdWx0LnNhbXBsZXMubWFwSW5kZXhlZCB7IGluZGV4LCBzYW1wbGUgLT4KICAgICAgICAgICAgIuesrCAke2luZGV4ICsgMX0g5qyh77yaJHtzYW1wbGUubWlsbGlzZWNvbmRzPy5sZXQgeyAiJHttcyhpdCl977yMJHtzYW1wbGUuYWRkcmVzc0NvdW50fSDkuKrlnLDlnYAiIH0gPzogc2FtcGxlLmVycm9yfSIKICAgICAgICB9LmpvaW5Ub1N0cmluZygiXG4iKQogICAgICAgIHZhbCBwcm92aWRlciA9IHJlc3VsdC5wcm92aWRlcgogICAgICAgIHNob3dDb21wb3NlQWN0aW9uTGlzdERpYWxvZyhyZXN1bHQubmFtZSwgaWYgKHByb3ZpZGVyID09IG51bGwpIGxpc3RPZigi5YWz6ZetIikgZWxzZSBsaXN0T2YoIumAieS4uiBEb0gg5pyN5YqhIiwgIuWFs+mXrSIpLAogICAgICAgICAgICBtZXNzYWdlID0gZGV0YWlscywgb25TZWxlY3RlZCA9IHsgaW5kZXggLT4KICAgICAgICAgICAgICAgIGlmIChpbmRleCA9PSAwICYmIHByb3ZpZGVyICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgY29uZmlnID0gTmV0d29ya0Ruc1N0b3JlLmxvYWQocmVxdWlyZUNvbnRleHQoKSkKICAgICAgICAgICAgICAgICAgICBzYXZlKGNvbmZpZy5jb3B5KGVuZHBvaW50ID0gcHJvdmlkZXIudXJsLCBib290c3RyYXAgPSBwcm92aWRlci5ib290c3RyYXApKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9KQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNob3dIZWxwKCkgewogICAgICAgIHNob3dDb21wb3NlQ29uZmlybURpYWxvZygi6KaG55uW6IyD5Zu05LiO5rWL6YCf6K+05piOIiwgbWVzc2FnZSA9CiAgICAgICAgICAgICLkuabmupDmjIflrpogSVDjgIFIb3N0cyDkvJjlhYjkuo7ln5/lkI3op4TliJnvvIzln5/lkI3op4TliJnkvJjlhYjkuo7lip/og73pgInmi6njgIJcblxuIiArCiAgICAgICAgICAgICLliIbmtYHlj6rmjqfliLblupTnlKjlrp7pmYXlj5HotbfnmoTljp/nlJ/or7fmsYLjgILnmbvlvZXpobXjgIFXZWJWaWV3IOWtkOi1hOa6kOOAgeaooeadv+eahOWklumDqOiEmuacrOivt+axguOAgeezu+e7n+aIluesrOS4ieaWuSBUVFMg5LiN5Lya6Ieq5Yqo6Lef6ZqP44CC5Luj55CG6YCa5bi46LSf6LSj55uu5qCH5Z+f5ZCN6Kej5p6Q77yb5bqU55So5Y+v6IO95Y+q6Kej5p6Q5Luj55CG5pyN5Yqh5Zmo44CCXG5cbiIgKwogICAgICAgICAgICAi5rWL6YCf5L2/55So5b2T5YmN5L+d5a2Y55qE5pyN5Yqh5LiOIElQdjYg6YCJ6aG577yM55u05o6l5p+l6K+i5Z+f5ZCN77yM5LiN5L2/55SoIEhvc3Rz44CB5Lia5Yqh5YiG5rWB5oiW57O757uf5Zue6YCA44CCRG9IIOS4jeS9v+eUqOacrOWcsCBIVFRQIOe8k+WtmO+8jOmmluasoeWMheWQq+W7uui/nu+8jOWkjea1i+WPr+WkjeeUqOi/nuaOpe+8m+ezu+e7nyBETlMg55qE57yT5a2Y55Sx57O757uf5o6n5Yi244CC57uT5p6c5pivIEROUyDmn6Xor6LogJfml7bvvIzkuI3ku6PooajkuIvovb3pgJ/luqbjgIJcblxuIiArCiAgICAgICAgICAgICLnvZHnu5zorr7nva7jgIFIb3N0c+OAgUNyb25ldCDkv53lrZjlkI7ph43lkK/nlJ/mlYjvvJvmtYvpgJ/nu5PmnpzkuI3kvJroh6rliqjmm7TmjaLmnI3liqHllYbjgIIiLAogICAgICAgICAgICBzaG93TmVnYXRpdmUgPSBmYWxzZSwgb25Qb3NpdGl2ZSA9IHt9KQogICAgfQoKICAgIHByaXZhdGUgZnVuIG1zKHZhbHVlOiBEb3VibGU/KTogU3RyaW5nID0gdmFsdWU/LmxldCB7IFN0cmluZy5mb3JtYXQoTG9jYWxlLlJPT1QsICIlLjFmIG1zIiwgaXQpIH0gPzogIuWksei0pSIKICAgIGNvbXBhbmlvbiBvYmplY3QgeyBwcml2YXRlIGNvbnN0IHZhbCBURVNUX0hPU1QgPSAibmV0d29ya0Ruc1Rlc3RIb3N0IiB9Cn0K
+package io.legado.app.ui.config
+
+import android.os.Bundle
+import android.view.View
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.http.dns.DnsBenchmark
+import io.legado.app.help.http.dns.DnsDomainRule
+import io.legado.app.help.http.dns.DnsHosts
+import io.legado.app.help.http.dns.DnsNames
+import io.legado.app.help.http.dns.DnsProbeResult
+import io.legado.app.help.http.dns.DnsScope
+import io.legado.app.help.http.dns.DohProvider
+import io.legado.app.help.http.dns.NetworkDnsConfig
+import io.legado.app.help.http.dns.NetworkDnsStore
+import io.legado.app.ui.config.compose.ComposeSettingFragment
+import io.legado.app.ui.config.compose.SettingActionSpec
+import io.legado.app.ui.config.compose.SettingItemSpec
+import io.legado.app.ui.config.compose.SettingPageSpec
+import io.legado.app.ui.config.compose.SettingSectionSpec
+import io.legado.app.ui.config.compose.SettingSwitchSpec
+import io.legado.app.ui.widget.compose.showComposeActionListDialog
+import io.legado.app.ui.widget.compose.showComposeChoiceListDialog
+import io.legado.app.ui.widget.compose.showComposeConfirmDialog
+import io.legado.app.ui.widget.compose.showComposeTextFormDialog
+import io.legado.app.ui.widget.compose.showComposeTextInputDialog
+import io.legado.app.utils.restart
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineStart
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.runInterruptible
+import kotlinx.coroutines.withContext
+import java.util.Locale
+
+/** The same page renderer, preferences, dialogs, theme and search navigation as
+ * the other settings screens; no second UI component system. */
+class NetworkDnsConfigFragment : ComposeSettingFragment() {
+    override val titleRes: Int = R.string.network_dns_title
+    override val autoOpenTargetItem: Boolean = false
+    private var benchmarkJob: Job? = null
+    private var benchmarkGeneration = 0L
+    private var results = emptyList<DnsProbeResult>()
+    private var progress = ""
+    private var lastError: String? = null
+    private var applyingSettings = false
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        if (NetworkDnsStore.hasInvalidSettings(requireContext())) lastError = "已保存的 DNS 配置无效，当前使用系统 DNS，请重新保存配置。"
+    }
+
+    override fun onDestroyView() {
+        cancelBenchmark()
+        super.onDestroyView()
+    }
+
+    private fun cancelBenchmark() {
+        benchmarkGeneration++
+        benchmarkJob?.cancel()
+        benchmarkJob = null
+        progress = ""
+    }
+
+    override fun buildPageSpec(): SettingPageSpec {
+        val config = NetworkDnsStore.load(requireContext())
+        val selected = DohProvider.presets.find { it.url == config.endpoint && it.bootstrap == config.bootstrap }
+        val running = benchmarkJob?.isActive == true
+        val sections = mutableListOf(
+            SettingSectionSpec(items = listOf(
+                SettingSwitchSpec(PreferKey.networkDnsConfig, "启用 DoH", config.enabled,
+                    { save(config.copy(enabled = it)) }, "保存后重启生效；未启用时跟随系统 DNS"),
+                action("dns_provider", "DoH 服务", selected?.name ?: "自定义服务", ::chooseProvider),
+                action("dns_custom", "服务地址与启动 IP", selected?.url ?: "已保存自定义 HTTPS 地址", ::editEndpoint),
+                action("dns_restart", "重启并应用", lastError ?: "分流规则、Hosts 和网络组件在重启后一起生效") {
+                    showComposeConfirmDialog("重启应用", "已保存的网络设置将在重启后生效。", onPositive = ::restartWithSavedSettings)
+                }
+            )),
+            SettingSectionSpec(title = "按功能选择", items = DnsScope.entries.map { scope ->
+                SettingSwitchSpec("dns_scope_${scope.key}", scope.title, scope in config.scopes,
+                    { checked -> save(config.copy(scopes = if (checked) config.scopes + scope else config.scopes - scope)) },
+                    if (scope in config.scopes) "DoH 开启后使用 DoH" else "使用系统 DNS")
+            }),
+            SettingSectionSpec(title = "域名例外", items = listOf(
+                action("dns_rule_add", "添加域名规则", "可为域名指定 DoH 或系统 DNS，优先于功能选择") { editRule(null) }
+            ) + config.rules.map { rule ->
+                action("dns_rule_${rule.pattern}", rule.pattern, if (rule.doh) "使用 DoH" else "使用系统 DNS") { editRule(rule) }
+            }),
+            SettingSectionSpec(title = "DNS 测速", items = buildList {
+                add(action("dns_test_host", "测试域名", stringSetting(TEST_HOST, "example.com")) { editTestHost() })
+                add(action("dns_benchmark", if (running) "停止测速" else "开始测速",
+                    if (running) progress else "系统 DNS 与各 DoH 服务各查询 3 次，只比较解析耗时") {
+                    if (running) { cancelBenchmark(); refreshSettings() } else startBenchmark()
+                })
+                results.forEach { result ->
+                    add(action("dns_result_${result.provider?.id ?: "system"}", result.name,
+                        "成功 ${result.successCount}/${result.samples.size} · 首次 ${ms(result.firstMilliseconds)} · 中位数 ${ms(result.medianMilliseconds)}") {
+                        showResult(result)
+                    })
+                }
+            }),
+            SettingSectionSpec(title = "高级", items = listOf(
+                SettingSwitchSpec("dns_ipv6", "查询 IPv6 地址", config.includeIpv6, { save(config.copy(includeIpv6 = it)) }, "同时查询 A 和 AAAA；系统 DNS 由系统决定"),
+                SettingSwitchSpec("dns_local", "局域网名称使用系统 DNS", config.localNamesUseSystem, { save(config.copy(localNamesUseSystem = it)) }, "单标签域名、localhost、.local、.lan 等；域名例外可覆盖"),
+                SettingSwitchSpec("dns_fallback", "DoH 失败时回退系统 DNS", config.fallbackToSystem, { save(config.copy(fallbackToSystem = it)) }, "关闭时解析失败会报错；测速始终不回退"),
+                action(PreferKey.customHosts, "自定义 Hosts", "指定地址优先于 DoH 和域名规则", ::editHosts),
+                SettingSwitchSpec(PreferKey.cronet, "优先使用 Cronet", booleanSetting(PreferKey.cronet, false),
+                    { updateBooleanSetting(PreferKey.cronet, it) }, "DoH、Hosts、指定 IP 或显式代理请求自动使用 OkHttp；重启后生效"),
+                action("dns_help", "覆盖范围与测速说明", "WebView、代理、书源指定 IP 和系统 DNS 的区别", ::showHelp)
+            ))
+        )
+        return SettingPageSpec(titleRes, sections)
+    }
+
+    private fun action(key: String, title: String, summary: String, click: () -> Unit): SettingItemSpec =
+        SettingActionSpec(key = key, title = title, summary = summary, onClick = click)
+
+    private fun save(config: NetworkDnsConfig) {
+        runCatching { NetworkDnsStore.save(requireContext(), config) }
+            .onSuccess { lastError = null }
+            .onFailure { lastError = it.message ?: "DNS 配置无效" }
+        refreshSettings()
+    }
+
+    private fun restartWithSavedSettings() {
+        if (applyingSettings) return
+        applyingSettings = true
+        val context = requireContext()
+        viewLifecycleOwner.lifecycleScope.launch {
+            try {
+                val saved = withContext(Dispatchers.IO) { NetworkDnsStore.persistBeforeRestart(context) }
+                if (saved) context.restart() else {
+                    lastError = "设置未能写入，请稍后重试。"
+                    refreshSettings()
+                }
+            } finally { applyingSettings = false }
+        }
+    }
+
+    private fun chooseProvider() {
+        val config = NetworkDnsStore.load(requireContext())
+        showComposeChoiceListDialog("DoH 服务", DohProvider.presets.map { it.name } + "自定义",
+            selectedIndex = DohProvider.presets.indexOfFirst { it.url == config.endpoint && it.bootstrap == config.bootstrap }
+                .let { if (it < 0) DohProvider.presets.size else it },
+            onSelected = { index ->
+                DohProvider.presets.getOrNull(index)?.let { save(config.copy(endpoint = it.url, bootstrap = it.bootstrap)) } ?: editEndpoint()
+            })
+    }
+
+    private fun editEndpoint() {
+        val config = NetworkDnsStore.load(requireContext())
+        fun candidate(values: List<String>): NetworkDnsConfig = config.copy(endpoint = values[0].trim(),
+            bootstrap = values[1].split(Regex("[,，\\s]+")).filter { it.isNotBlank() })
+        showComposeTextFormDialog("DoH 服务", labels = listOf("HTTPS 查询地址", "启动 IP（可选，多个用逗号分隔）"),
+            initialValues = listOf(config.endpoint, config.bootstrap.joinToString(", ")),
+            message = "启动 IP 用于连接 DoH 服务，仍校验原域名证书；留空时可能先由系统解析服务域名。",
+            validateInput = { values -> runCatching { candidate(values).validated() }.isSuccess },
+            onPositive = { save(candidate(it)) })
+    }
+
+    private fun editRule(original: DnsDomainRule?) {
+        showComposeTextInputDialog("域名规则", hint = "example.com 或 *.example.com", initialValue = original?.pattern.orEmpty(),
+            message = "精确域名优先；通配符只匹配子域名。DoH 总开关关闭时全部跟随系统。",
+            validateInput = { runCatching { DnsDomainRule(it, false).normalized() }.isSuccess },
+            neutralText = if (original == null) null else "删除规则",
+            onNeutral = if (original == null) null else { {
+                val config = NetworkDnsStore.load(requireContext())
+                save(config.copy(rules = config.rules.filterNot { it.pattern == original.pattern }))
+            } },
+            onPositive = { pattern ->
+                showComposeChoiceListDialog("${pattern.trim()} 使用", listOf("DoH", "系统 DNS"),
+                    selectedIndex = if (original?.doh != false) 0 else 1,
+                    onSelected = { index ->
+                        val rule = DnsDomainRule(pattern, index == 0).normalized()
+                        val config = NetworkDnsStore.load(requireContext())
+                        save(config.copy(rules = config.rules.filterNot { it.pattern == original?.pattern || it.pattern == rule.pattern } + rule))
+                    })
+            })
+    }
+
+    private fun editHosts() {
+        showComposeTextInputDialog("自定义 Hosts", initialValue = stringSetting(PreferKey.customHosts, ""),
+            hint = "{\"example.com\": [\"192.0.2.1\"]}", minLines = 4, maxLines = 12,
+            message = "保存后重启生效，保留已有 Hosts 格式。",
+            validateInput = { runCatching { DnsHosts.parse(it, strict = true) }.isSuccess },
+            onPositive = { updateStringSetting(PreferKey.customHosts, it.trim()) })
+    }
+
+    private fun editTestHost() {
+        showComposeTextInputDialog("测试域名", initialValue = stringSetting(TEST_HOST, "example.com"),
+            validateInput = { DnsNames.host(it)?.let { host -> DnsNames.literal(host) == null } == true },
+            onPositive = {
+                cancelBenchmark()
+                updateStringSetting(TEST_HOST, requireNotNull(DnsNames.host(it)))
+                results = emptyList()
+                refreshSettings()
+            })
+    }
+
+    private fun startBenchmark() {
+        if (benchmarkJob != null) return
+        val generation = ++benchmarkGeneration
+        val config = NetworkDnsStore.load(requireContext())
+        val host = stringSetting(TEST_HOST, "example.com")
+        results = emptyList()
+        benchmarkJob = viewLifecycleOwner.lifecycleScope.launch(start = CoroutineStart.LAZY) {
+            try {
+                for (provider in DnsBenchmark.providers(config)) {
+                    progress = "正在查询 ${provider?.name ?: "系统 DNS"} · $host"
+                    refreshSettings()
+                    val result = runInterruptible(Dispatchers.IO) { DnsBenchmark.measure(config, provider, host) }
+                    if (generation == benchmarkGeneration) results = results + result
+                }
+            } catch (cancelled: CancellationException) { throw cancelled }
+            catch (_: Exception) {
+                if (generation == benchmarkGeneration) lastError = "测速未完成，请检查测试域名和网络后重试。"
+            } finally {
+                if (generation == benchmarkGeneration) {
+                    benchmarkJob = null
+                    progress = ""
+                    if (view != null) refreshSettings()
+                }
+            }
+        }
+        benchmarkJob?.start()
+        refreshSettings()
+    }
+
+    private fun showResult(result: DnsProbeResult) {
+        val details = "测试域名：${result.hostname}\n" + result.samples.mapIndexed { index, sample ->
+            "第 ${index + 1} 次：${sample.milliseconds?.let { "${ms(it)}，${sample.addressCount} 个地址" } ?: sample.error}"
+        }.joinToString("\n")
+        val provider = result.provider
+        showComposeActionListDialog(result.name, if (provider == null) listOf("关闭") else listOf("选为 DoH 服务", "关闭"),
+            message = details, onSelected = { index ->
+                if (index == 0 && provider != null) {
+                    val config = NetworkDnsStore.load(requireContext())
+                    save(config.copy(endpoint = provider.url, bootstrap = provider.bootstrap))
+                }
+            })
+    }
+
+    private fun showHelp() {
+        showComposeConfirmDialog("覆盖范围与测速说明", message =
+            "书源指定 IP、Hosts 优先于域名规则，域名规则优先于功能选择。\n\n" +
+            "分流只控制应用实际发起的原生请求。登录页、WebView 子资源、模板的外部脚本请求、系统或第三方 TTS 不会自动跟随。代理通常负责目标域名解析；应用可能只解析代理服务器。\n\n" +
+            "测速使用当前保存的服务与 IPv6 选项，直接查询域名，不使用 Hosts、业务分流或系统回退。DoH 不使用本地 HTTP 缓存，首次包含建连，复测可复用连接；系统 DNS 的缓存由系统控制。结果是 DNS 查询耗时，不代表下载速度。\n\n" +
+            "网络设置、Hosts、Cronet 保存后重启生效；测速结果不会自动更换服务商。",
+            showNegative = false, onPositive = {})
+    }
+
+    private fun ms(value: Double?): String = value?.let { String.format(Locale.ROOT, "%.1f ms", it) } ?: "失败"
+    companion object { private const val TEST_HOST = "networkDnsTestHost" }
+}

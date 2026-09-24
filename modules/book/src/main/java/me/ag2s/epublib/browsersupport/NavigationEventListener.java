@@ -1,1 +1,17 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuYnJvd3NlcnN1cHBvcnQ7CgovKioKICogSW1wbGVtZW50ZWQgYnkgY2xhc3NlcyB0aGF0IHdhbnQgdG8gYmUgbm90aWZpZWQgaWYgdGhlIHVzZXIgbW92ZXMgdG8KICogYW5vdGhlciBsb2NhdGlvbiBpbiB0aGUgYm9vay4KICoKICogQGF1dGhvciBwYXVsCiAqLwpwdWJsaWMgaW50ZXJmYWNlIE5hdmlnYXRpb25FdmVudExpc3RlbmVyIHsKCiAgICAvKioKICAgICAqIENhbGxlZCB3aGVuZXZlciB0aGUgdXNlciBuYXZpZ2F0ZXMgdG8gYW5vdGhlciBwb3NpdGlvbiBpbiB0aGUgYm9vay4KICAgICAqCiAgICAgKiBAcGFyYW0gbmF2aWdhdGlvbkV2ZW50IGYKICAgICAqLwogICAgdm9pZCBuYXZpZ2F0aW9uUGVyZm9ybWVkKE5hdmlnYXRpb25FdmVudCBuYXZpZ2F0aW9uRXZlbnQpOwp9
+package me.ag2s.epublib.browsersupport;
+
+/**
+ * Implemented by classes that want to be notified if the user moves to
+ * another location in the book.
+ *
+ * @author paul
+ */
+public interface NavigationEventListener {
+
+    /**
+     * Called whenever the user navigates to another position in the book.
+     *
+     * @param navigationEvent f
+     */
+    void navigationPerformed(NavigationEvent navigationEvent);
+}

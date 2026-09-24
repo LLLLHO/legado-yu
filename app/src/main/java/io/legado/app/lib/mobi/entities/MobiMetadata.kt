@@ -1,1 +1,13 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIE1vYmlNZXRhZGF0YSgKICAgIHZhbCBpZGVudGlmaWVyOiBTdHJpbmcsCiAgICB2YWwgdGl0bGU6IFN0cmluZywKICAgIHZhbCBhdXRob3I6IExpc3Q8U3RyaW5nPiwKICAgIHZhbCBwdWJsaXNoZXI6IFN0cmluZywKICAgIHZhbCBsYW5ndWFnZTogU3RyaW5nLAogICAgdmFsIHB1Ymxpc2hlZDogU3RyaW5nLAogICAgdmFsIGRlc2NyaXB0aW9uOiBTdHJpbmcsCiAgICB2YWwgc3ViamVjdDogTGlzdDxTdHJpbmc+LAogICAgdmFsIHJpZ2h0czogU3RyaW5nCikK
+package io.legado.app.lib.mobi.entities
+
+data class MobiMetadata(
+    val identifier: String,
+    val title: String,
+    val author: List<String>,
+    val publisher: String,
+    val language: String,
+    val published: String,
+    val description: String,
+    val subject: List<String>,
+    val rights: String
+)

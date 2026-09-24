@@ -1,1 +1,176 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmljdS50ZXh0LkNvbGxhdG9yCmltcG9ydCBhbmRyb2lkLmljdS51dGlsLlVMb2NhbGUKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZC50ZXh0LkVkaXRhYmxlCmltcG9ydCBjbi5odXRvb2wuY29yZS5uZXQuVVJMRW5jb2RlVXRpbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBQYXR0ZXJuCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcFBhdHRlcm4uZGF0YVVyaVJlZ2V4CmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEubGFuZy5DaGFyYWN0ZXIuY29kZVBvaW50Q291bnQKaW1wb3J0IGphdmEubGFuZy5DaGFyYWN0ZXIub2Zmc2V0QnlDb2RlUG9pbnRzCmltcG9ydCBqYXZhLm5ldC5JbmV0QWRkcmVzcwppbXBvcnQgamF2YS51dGlsLkxvY2FsZQppbXBvcnQgamF2YS51dGlsLnJlZ2V4LlBhdHRlcm4KaW1wb3J0IGFuZHJvaWR4LmNvcmUubmV0LnRvVXJpCgpmdW4gU3RyaW5nPy5zYWZlVHJpbSgpID0gaWYgKHRoaXMuaXNOdWxsT3JCbGFuaygpKSBudWxsIGVsc2UgdGhpcy50cmltKCkKCmZ1biBTdHJpbmc/LmlzQ29udGVudFNjaGVtZSgpOiBCb29sZWFuID0gdGhpcz8uc3RhcnRzV2l0aCgiY29udGVudDovLyIpID09IHRydWUKCmZ1biBTdHJpbmcudG9FZGl0YWJsZSgpOiBFZGl0YWJsZSA9IEVkaXRhYmxlLkZhY3RvcnkuZ2V0SW5zdGFuY2UoKS5uZXdFZGl0YWJsZSh0aGlzKQoKZnVuIFN0cmluZy5wYXJzZVRvVXJpKCk6IFVyaSB7CiAgICByZXR1cm4gaWYgKGlzVXJpKCkpIHRoaXMudG9VcmkoKSBlbHNlIHsKICAgICAgICBVcmkuZnJvbUZpbGUoRmlsZSh0aGlzKSkKICAgIH0KfQoKZnVuIFN0cmluZz8uaXNVcmkoKTogQm9vbGVhbiB7CiAgICB0aGlzID86IHJldHVybiBmYWxzZQogICAgcmV0dXJuIHRoaXMuc3RhcnRzV2l0aCgiZmlsZTovLyIsIHRydWUpIHx8IGlzQ29udGVudFNjaGVtZSgpCn0KCmZ1biBTdHJpbmc/LmlzQWJzVXJsKCkgPQogICAgdGhpcz8ubGV0IHsKICAgICAgICBpdC5zdGFydHNXaXRoKCJodHRwOi8vIiwgdHJ1ZSkgfHwgaXQuc3RhcnRzV2l0aCgiaHR0cHM6Ly8iLCB0cnVlKQogICAgfSA/OiBmYWxzZQoKZnVuIFN0cmluZz8uaXNEYXRhVXJsKCkgPQogICAgdGhpcz8ubGV0IHsKICAgICAgICB2YWwgY2xlYW4gPSBpdC50cmltKCkKICAgICAgICBjbGVhbi5zdGFydHNXaXRoKCJkYXRhNjQ6IiwgdHJ1ZSkgfHwKICAgICAgICAgICAgY2xlYW4uc3RhcnRzV2l0aCgiZGF0YToiLCB0cnVlKSAmJiBjbGVhbi5jb250YWlucygiO2Jhc2U2NCIsIHRydWUpICYmIGNsZWFuLmNvbnRhaW5zKCcsJykKICAgIH0gPzogZmFsc2UKCmZ1biBTdHJpbmc/LmlzSnNvbigpOiBCb29sZWFuID0KICAgIHRoaXM/LnJ1biB7CiAgICAgICAgdmFsIHN0ciA9IHRoaXMudHJpbSgpCiAgICAgICAgd2hlbiB7CiAgICAgICAgICAgIHN0ci5zdGFydHNXaXRoKCJ7IikgJiYgc3RyLmVuZHNXaXRoKCJ9IikgLT4gdHJ1ZQogICAgICAgICAgICBzdHIuc3RhcnRzV2l0aCgiWyIpICYmIHN0ci5lbmRzV2l0aCgiXSIpIC0+IHRydWUKICAgICAgICAgICAgZWxzZSAtPiBmYWxzZQogICAgICAgIH0KICAgIH0gPzogZmFsc2UKCmZ1biBTdHJpbmc/LmlzSnNvbk9iamVjdCgpOiBCb29sZWFuID0KICAgIHRoaXM/LnJ1biB7CiAgICAgICAgdmFsIHN0ciA9IHRoaXMudHJpbSgpCiAgICAgICAgc3RyLnN0YXJ0c1dpdGgoInsiKSAmJiBzdHIuZW5kc1dpdGgoIn0iKQogICAgfSA/OiBmYWxzZQoKZnVuIFN0cmluZz8uaXNKc29uQXJyYXkoKTogQm9vbGVhbiA9CiAgICB0aGlzPy5ydW4gewogICAgICAgIHZhbCBzdHIgPSB0aGlzLnRyaW0oKQogICAgICAgIHN0ci5zdGFydHNXaXRoKCJbIikgJiYgc3RyLmVuZHNXaXRoKCJdIikKICAgIH0gPzogZmFsc2UKCmZ1biBTdHJpbmc/LmlzWG1sKCk6IEJvb2xlYW4gPQogICAgdGhpcz8ucnVuIHsKICAgICAgICB2YWwgc3RyID0gdGhpcy50cmltKCkKICAgICAgICBzdHIuc3RhcnRzV2l0aCgiPCIpICYmIHN0ci5lbmRzV2l0aCgiPiIpCiAgICB9ID86IGZhbHNlCgpmdW4gU3RyaW5nPy5pc1RydWUobnVsbElzVHJ1ZTogQm9vbGVhbiA9IGZhbHNlKTogQm9vbGVhbiB7CiAgICBpZiAodGhpcy5pc051bGxPckJsYW5rKCkgfHwgdGhpcyA9PSAibnVsbCIpIHsKICAgICAgICByZXR1cm4gbnVsbElzVHJ1ZQogICAgfQogICAgcmV0dXJuICF0aGlzLnRyaW0oKS5tYXRjaGVzKCIoP2kpXig/OmZhbHNlfG5vfG5vdHwwfDAuMCkkIi50b1JlZ2V4KCkpCn0KCmZ1biBTdHJpbmcuaXNIZXgoKTogQm9vbGVhbiB7CiAgICByZXR1cm4gYWxsIHtjIC0+CiAgICAgICAgYyBpbiAnMCcuLic5JyB8fCBjIGluICdBJy4uJ0YnIHx8IGMgaW4gJ2EnLi4nZicKICAgIH0KfQoKZnVuIFN0cmluZy5zcGxpdE5vdEJsYW5rKHZhcmFyZyBkZWxpbWl0ZXI6IFN0cmluZywgbGltaXQ6IEludCA9IDApOiBBcnJheTxTdHJpbmc+ID0gcnVuIHsKICAgIHRoaXMuc3BsaXQoKmRlbGltaXRlciwgbGltaXQgPSBsaW1pdCkubWFwIHsgaXQudHJpbSgpIH0uZmlsdGVyTm90IHsgaXQuaXNCbGFuaygpIH0KICAgICAgICAudG9UeXBlZEFycmF5KCkKfQoKZnVuIFN0cmluZy5zcGxpdE5vdEJsYW5rKHJlZ2V4OiBSZWdleCwgbGltaXQ6IEludCA9IDApOiBBcnJheTxTdHJpbmc+ID0gcnVuIHsKICAgIHRoaXMuc3BsaXQocmVnZXgsIGxpbWl0KS5tYXAgeyBpdC50cmltKCkgfS5maWx0ZXJOb3QgeyBpdC5pc0JsYW5rKCkgfS50b1R5cGVkQXJyYXkoKQp9CgpAU3VwcHJlc3NMaW50KCJPYnNvbGV0ZVNka0ludCIpCmZ1biBTdHJpbmcuY25Db21wYXJlKG90aGVyOiBTdHJpbmcpOiBJbnQgewogICAgcmV0dXJuIGlmIChhbmRyb2lkLm9zLkJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBhbmRyb2lkLm9zLkJ1aWxkLlZFUlNJT05fQ09ERVMuTikgewogICAgICAgIENvbGxhdG9yLmdldEluc3RhbmNlKFVMb2NhbGUuU0lNUExJRklFRF9DSElORVNFKS5jb21wYXJlKHRoaXMsIG90aGVyKQogICAgfSBlbHNlIHsKICAgICAgICBqYXZhLnRleHQuQ29sbGF0b3IuZ2V0SW5zdGFuY2UoTG9jYWxlLkNISU5BKS5jb21wYXJlKHRoaXMsIG90aGVyKQogICAgfQp9CgovKioKICog5a2X56ym5Liy5omA5Y2g5YaF5a2Y5aSn5bCPCiAqLwpmdW4gU3RyaW5nPy5tZW1vcnlTaXplKCk6IEludCB7CiAgICB0aGlzID86IHJldHVybiAwCiAgICByZXR1cm4gNDAgKyAyICogbGVuZ3RoCn0KCi8qKgogKiDmmK/lkKbkuK3mlocKICovCmZ1biBTdHJpbmcuaXNDaGluZXNlKCk6IEJvb2xlYW4gewogICAgdmFsIHAgPSBQYXR0ZXJuLmNvbXBpbGUoIltcdTRlMDAtXHU5ZmE1XSIpCiAgICB2YWwgbSA9IHAubWF0Y2hlcih0aGlzKQogICAgcmV0dXJuIG0uZmluZCgpCn0KCi8qKgogKiDlsIblrZfnrKbkuLLmi4bliIbkuLrljZXkuKrlrZfnrKYs5YyF5ZCrZW1vamkKICovCmZ1biBDaGFyU2VxdWVuY2UudG9TdHJpbmdBcnJheSgpOiBBcnJheTxTdHJpbmc+IHsKICAgIHZhciBjb2RlUG9pbnRJbmRleCA9IDAKICAgIHJldHVybiB0cnkgewogICAgICAgIEFycmF5KGNvZGVQb2ludENvdW50KHRoaXMsIDAsIGxlbmd0aCkpIHsKICAgICAgICAgICAgdmFsIHN0YXJ0ID0gY29kZVBvaW50SW5kZXgKICAgICAgICAgICAgY29kZVBvaW50SW5kZXggPSBvZmZzZXRCeUNvZGVQb2ludHModGhpcywgc3RhcnQsIDEpCiAgICAgICAgICAgIHN1YnN0cmluZyhzdGFydCwgY29kZVBvaW50SW5kZXgpCiAgICAgICAgfQogICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgc3BsaXQoIiIpLnRvVHlwZWRBcnJheSgpCiAgICB9Cn0KCmZ1biBTdHJpbmcuZXNjYXBlUmVnZXgoKTogU3RyaW5nIHsKICAgIHJldHVybiByZXBsYWNlKEFwcFBhdHRlcm4ucmVnZXhDaGFyUmVnZXgsICJcXFxcJDAiKQp9CgpmdW4gU3RyaW5nLmVuY29kZVVSSSgpOiBTdHJpbmcgPSBVUkxFbmNvZGVVdGlsLmVuY29kZVF1ZXJ5KHRoaXMpCgpmdW4gU3RyaW5nLm5vcm1hbGl6ZUZpbGVOYW1lKCk6IFN0cmluZyB7CiAgICByZXR1cm4gcmVwbGFjZShBcHBQYXR0ZXJuLmZpbGVOYW1lUmVnZXgyLCAiXyIpCn0KCi8qKgogKiDlsIZpcOWtl+espuS4sui9rOS4ukluZXRBZGRyZXNzCiAqLwpmdW4gU3RyaW5nLnBhcnNlSXBzRnJvbVN0cmluZygpOiBMaXN0PEluZXRBZGRyZXNzPj8gPQogICAgc3BsaXQoIiwiKQogICAgICAgIC5tYXAgeyBpdC50cmltKCkgfQogICAgICAgIC5maWx0ZXIgeyBpdC5pc05vdEVtcHR5KCkgfQogICAgICAgIC5tYXBOb3ROdWxsIHsgaXQucnVuQ2F0Y2hpbmcgeyBJbmV0QWRkcmVzcy5nZXRCeU5hbWUodGhpcykgfS5nZXRPck51bGwoKSB9CiAgICAgICAgLnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9CgoKZnVuIFN0cmluZy5xdW90ZVJlcGxhY2VtZW50SnMoKTogU3RyaW5nIHsKICAgIGlmICghdGhpcy5jb250YWlucygnXFwnKSkgewogICAgICAgIHJldHVybiB0aGlzCiAgICB9CiAgICB2YWwgc2IgPSBTdHJpbmdCdWlsZGVyKCkKICAgIGZvciAoYyBpbiB0aGlzKSB7CiAgICAgICAgaWYgKGMgPT0gJ1xcJykgewogICAgICAgICAgICBzYi5hcHBlbmQoIlxcXFwiKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHNiLmFwcGVuZChjKQogICAgICAgIH0KICAgIH0KICAgIHJldHVybiBzYi50b1N0cmluZygpCn0K
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import android.annotation.SuppressLint
+import android.icu.text.Collator
+import android.icu.util.ULocale
+import android.net.Uri
+import android.text.Editable
+import cn.hutool.core.net.URLEncodeUtil
+import io.legado.app.constant.AppPattern
+import io.legado.app.constant.AppPattern.dataUriRegex
+import java.io.File
+import java.lang.Character.codePointCount
+import java.lang.Character.offsetByCodePoints
+import java.net.InetAddress
+import java.util.Locale
+import java.util.regex.Pattern
+import androidx.core.net.toUri
+
+fun String?.safeTrim() = if (this.isNullOrBlank()) null else this.trim()
+
+fun String?.isContentScheme(): Boolean = this?.startsWith("content://") == true
+
+fun String.toEditable(): Editable = Editable.Factory.getInstance().newEditable(this)
+
+fun String.parseToUri(): Uri {
+    return if (isUri()) this.toUri() else {
+        Uri.fromFile(File(this))
+    }
+}
+
+fun String?.isUri(): Boolean {
+    this ?: return false
+    return this.startsWith("file://", true) || isContentScheme()
+}
+
+fun String?.isAbsUrl() =
+    this?.let {
+        it.startsWith("http://", true) || it.startsWith("https://", true)
+    } ?: false
+
+fun String?.isDataUrl() =
+    this?.let {
+        val clean = it.trim()
+        clean.startsWith("data64:", true) ||
+            clean.startsWith("data:", true) && clean.contains(";base64", true) && clean.contains(',')
+    } ?: false
+
+fun String?.isJson(): Boolean =
+    this?.run {
+        val str = this.trim()
+        when {
+            str.startsWith("{") && str.endsWith("}") -> true
+            str.startsWith("[") && str.endsWith("]") -> true
+            else -> false
+        }
+    } ?: false
+
+fun String?.isJsonObject(): Boolean =
+    this?.run {
+        val str = this.trim()
+        str.startsWith("{") && str.endsWith("}")
+    } ?: false
+
+fun String?.isJsonArray(): Boolean =
+    this?.run {
+        val str = this.trim()
+        str.startsWith("[") && str.endsWith("]")
+    } ?: false
+
+fun String?.isXml(): Boolean =
+    this?.run {
+        val str = this.trim()
+        str.startsWith("<") && str.endsWith(">")
+    } ?: false
+
+fun String?.isTrue(nullIsTrue: Boolean = false): Boolean {
+    if (this.isNullOrBlank() || this == "null") {
+        return nullIsTrue
+    }
+    return !this.trim().matches("(?i)^(?:false|no|not|0|0.0)$".toRegex())
+}
+
+fun String.isHex(): Boolean {
+    return all {c ->
+        c in '0'..'9' || c in 'A'..'F' || c in 'a'..'f'
+    }
+}
+
+fun String.splitNotBlank(vararg delimiter: String, limit: Int = 0): Array<String> = run {
+    this.split(*delimiter, limit = limit).map { it.trim() }.filterNot { it.isBlank() }
+        .toTypedArray()
+}
+
+fun String.splitNotBlank(regex: Regex, limit: Int = 0): Array<String> = run {
+    this.split(regex, limit).map { it.trim() }.filterNot { it.isBlank() }.toTypedArray()
+}
+
+@SuppressLint("ObsoleteSdkInt")
+fun String.cnCompare(other: String): Int {
+    return if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.N) {
+        Collator.getInstance(ULocale.SIMPLIFIED_CHINESE).compare(this, other)
+    } else {
+        java.text.Collator.getInstance(Locale.CHINA).compare(this, other)
+    }
+}
+
+/**
+ * 字符串所占内存大小
+ */
+fun String?.memorySize(): Int {
+    this ?: return 0
+    return 40 + 2 * length
+}
+
+/**
+ * 是否中文
+ */
+fun String.isChinese(): Boolean {
+    val p = Pattern.compile("[\u4e00-\u9fa5]")
+    val m = p.matcher(this)
+    return m.find()
+}
+
+/**
+ * 将字符串拆分为单个字符,包含emoji
+ */
+fun CharSequence.toStringArray(): Array<String> {
+    var codePointIndex = 0
+    return try {
+        Array(codePointCount(this, 0, length)) {
+            val start = codePointIndex
+            codePointIndex = offsetByCodePoints(this, start, 1)
+            substring(start, codePointIndex)
+        }
+    } catch (e: Exception) {
+        split("").toTypedArray()
+    }
+}
+
+fun String.escapeRegex(): String {
+    return replace(AppPattern.regexCharRegex, "\\\\$0")
+}
+
+fun String.encodeURI(): String = URLEncodeUtil.encodeQuery(this)
+
+fun String.normalizeFileName(): String {
+    return replace(AppPattern.fileNameRegex2, "_")
+}
+
+/**
+ * 将ip字符串转为InetAddress
+ */
+fun String.parseIpsFromString(): List<InetAddress>? =
+    split(",")
+        .map { it.trim() }
+        .filter { it.isNotEmpty() }
+        .mapNotNull { it.runCatching { InetAddress.getByName(this) }.getOrNull() }
+        .takeIf { it.isNotEmpty() }
+
+
+fun String.quoteReplacementJs(): String {
+    if (!this.contains('\\')) {
+        return this
+    }
+    val sb = StringBuilder()
+    for (c in this) {
+        if (c == '\\') {
+            sb.append("\\\\")
+        } else {
+            sb.append(c)
+        }
+    }
+    return sb.toString()
+}

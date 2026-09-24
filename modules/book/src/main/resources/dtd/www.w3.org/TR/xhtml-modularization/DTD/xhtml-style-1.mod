@@ -1,1 +1,32 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBEb2N1bWVudCBTdHlsZSBTaGVldCBNb2R1bGUgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1zdHlsZS0xLm1vZAoKICAgICAgICAgVGhpcyBpcyBYSFRNTCwgYSByZWZvcm11bGF0aW9uIG9mIEhUTUwgYXMgYSBtb2R1bGFyIFhNTCBhcHBsaWNhdGlvbi4KICAgICAgICAgQ29weXJpZ2h0IDE5OTgtMjAwNSBXM0MgKE1JVCwgRVJDSU0sIEtlaW8pLCBBbGwgUmlnaHRzIFJlc2VydmVkLgogICAgICAgICBSZXZpc2lvbjogJElkOiB4aHRtbC1zdHlsZS0xLm1vZCx2IDEuMSAyMDEwLzA3LzI5IDEzOjQyOjQ4IGJlcnRhaWxzIEV4cCAkIFNNSQoKICAgICAgICAgVGhpcyBEVEQgbW9kdWxlIGlzIGlkZW50aWZpZWQgYnkgdGhlIFBVQkxJQyBhbmQgU1lTVEVNIGlkZW50aWZpZXJzOgoKICAgICAgICAgICBQVUJMSUMgIi0vL1czQy8vRFREIFhIVE1MIFN0eWxlIFNoZWV0cyAxLjAvL0VOIgogICAgICAgICAgIFNZU1RFTSAiaHR0cDovL3d3dy53My5vcmcvTWFya1VwL0RURC94aHRtbC1zdHlsZS0xLm1vZCIKCiAgICAgICAgIFJldmlzaW9uczoKICAgICAgICAgKG5vbmUpCiAgICAgICAgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gU3R5bGUgU2hlZXRzCgogICAgICAgICAgICBzdHlsZQoKICAgICAgICAgVGhpcyBtb2R1bGUgZGVjbGFyZXMgdGhlIHN0eWxlIGVsZW1lbnQgdHlwZSBhbmQgaXRzIGF0dHJpYnV0ZXMsCiAgICAgICAgIHVzZWQgdG8gZW1iZWQgc3R5bGUgc2hlZXQgaW5mb3JtYXRpb24gaW4gdGhlIGRvY3VtZW50IGhlYWQgZWxlbWVudC4KICAgIC0tPgoKICAgIDwhLS0gc3R5bGU6IFN0eWxlIFNoZWV0IEluZm9ybWF0aW9uIC4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgc3R5bGUuZWxlbWVudCAgIklOQ0xVREUiID48IVslc3R5bGUuZWxlbWVudDtbPCFFTlRJVFkgJSBzdHlsZS5jb250ZW50ICAiKCAjUENEQVRBICkiID48IUVOVElUWSAlIHN0eWxlLnFuYW1lICAic3R5bGUiID48IUVMRU1FTlQgJXN0eWxlLnFuYW1lOyAgJXN0eWxlLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBzdHlsZS5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgc3R5bGUuYXR0bGlzdCAgIklOQ0xVREUiID48IVslc3R5bGUuYXR0bGlzdDtbPCFBVFRMSVNUICVzdHlsZS5xbmFtZTslWEhUTUwueG1sbnMuYXR0cmliOyVpZC5hdHRyaWI7JXRpdGxlLmF0dHJpYjslSTE4bi5hdHRyaWI7eG1sOnNwYWNlICAgICggcHJlc2VydmUgKSAgICAgICAgICAgICAjRklYRUQgJ3ByZXNlcnZlJ3R5cGUgICAgICAgICAlQ29udGVudFR5cGUuZGF0YXR5cGU7ICAgI1JFUVVJUkVEbWVkaWEgICAgICAgICVNZWRpYURlc2MuZGF0YXR5cGU7ICAgICAjSU1QTElFRD48IS0tIGVuZCBvZiBzdHlsZS5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gZW5kIG9mIHhodG1sLXN0eWxlLTEubW9kIC0tPgo=
+<!-- ...................................................................... -->
+    <!-- XHTML Document Style Sheet Module  ................................... -->
+    <!-- file: xhtml-style-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-style-1.mod,v 1.1 2010/07/29 13:42:48 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//DTD XHTML Style Sheets 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-style-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Style Sheets
+
+            style
+
+         This module declares the style element type and its attributes,
+         used to embed style sheet information in the document head element.
+    -->
+
+    <!-- style: Style Sheet Information .................... -->
+
+    <!ENTITY % style.element  "INCLUDE" ><![%style.element;[<!ENTITY % style.content  "( #PCDATA )" ><!ENTITY % style.qname  "style" ><!ELEMENT %style.qname;  %style.content; ><!-- end of style.element -->]]>
+
+    <!ENTITY % style.attlist  "INCLUDE" ><![%style.attlist;[<!ATTLIST %style.qname;%XHTML.xmlns.attrib;%id.attrib;%title.attrib;%I18n.attrib;xml:space    ( preserve )             #FIXED 'preserve'type         %ContentType.datatype;   #REQUIREDmedia        %MediaDesc.datatype;     #IMPLIED><!-- end of style.attlist -->]]>
+
+    <!-- end of xhtml-style-1.mod -->

@@ -1,1 +1,304 @@
-KGZ1bmN0aW9uICgpIHsKICAndXNlIHN0cmljdCc7CgogIC8vIEJyb3dzZXItRE9NIHJlZ3Jlc3Npb24gY2FzZXMuIERlbGliZXJhdGVseSB1c2Uga25vd24gb2Zmc2V0cyBhbmQgZGFtYWdlZAogIC8vIHBhZ2luYXRpb24gb3V0cHV0cyBhcyB0aGUgb3JhY2xlLCBub3QgYSBzZWNvbmQgY29weSBvZiB0aGUgcHJvamVjdGlvbiBjb2RlLgogIHdpbmRvdy5ydW5SZWFkZXJUZW1wbGF0ZVNvdXJjZU1hcFRlc3RzID0gZnVuY3Rpb24gKCkgewogICAgdmFyIHJlc3VsdHMgPSBbXSwgYXBpID0gd2luZG93LlJlYWRlclRlbXBsYXRlU291cmNlTWFwOwogICAgZnVuY3Rpb24gZXF1YWwoYWN0dWFsLCBleHBlY3RlZCkgewogICAgICBpZiAoSlNPTi5zdHJpbmdpZnkoYWN0dWFsKSAhPT0gSlNPTi5zdHJpbmdpZnkoZXhwZWN0ZWQpKSB7CiAgICAgICAgdGhyb3cgbmV3IEVycm9yKCdleHBlY3RlZCAnICsgSlNPTi5zdHJpbmdpZnkoZXhwZWN0ZWQpICsgJywgZ290ICcgKyBKU09OLnN0cmluZ2lmeShhY3R1YWwpKTsKICAgICAgfQogICAgfQogICAgZnVuY3Rpb24gYXNzZXJ0KHZhbHVlLCBtZXNzYWdlKSB7IGlmICghdmFsdWUpIHRocm93IG5ldyBFcnJvcihtZXNzYWdlKTsgfQogICAgZnVuY3Rpb24gcmVqZWN0KGNhbGxiYWNrLCByZWFzb24pIHsKICAgICAgdmFyIGVycm9yOwogICAgICB0cnkgeyBjYWxsYmFjaygpOyB9IGNhdGNoIChjYXVnaHQpIHsgZXJyb3IgPSBjYXVnaHQ7IH0KICAgICAgYXNzZXJ0KGVycm9yICYmIGVycm9yLmNvZGUgPT09ICdSRUFERVJfVEVNUExBVEVfUEFHSU5BVElPTl9JTlRFR1JJVFknLCAnZXhwZWN0ZWQgaW50ZWdyaXR5IGZhaWx1cmUnKTsKICAgICAgaWYgKHJlYXNvbikgZXF1YWwoZXJyb3IucmVhc29uLCByZWFzb24pOwogICAgfQogICAgZnVuY3Rpb24gdGVzdChuYW1lLCBjYWxsYmFjaykgewogICAgICB2YXIgc3RhcnQgPSBwZXJmb3JtYW5jZS5ub3coKTsKICAgICAgdHJ5IHsgcmVzdWx0cy5wdXNoKHtuYW1lOiBuYW1lLCBwYXNzZWQ6IHRydWUsIGRldGFpbDogY2FsbGJhY2soKSwgbWlsbGlzZWNvbmRzOiBwZXJmb3JtYW5jZS5ub3coKSAtIHN0YXJ0fSk7IH0KICAgICAgY2F0Y2ggKGVycm9yKSB7IHJlc3VsdHMucHVzaCh7bmFtZTogbmFtZSwgcGFzc2VkOiBmYWxzZSwgZXJyb3I6IFN0cmluZyhlcnJvci5zdGFjayB8fCBlcnJvciksIG1pbGxpc2Vjb25kczogcGVyZm9ybWFuY2Uubm93KCkgLSBzdGFydH0pOyB9CiAgICB9CiAgICBmdW5jdGlvbiBib29rKHRleHRzKSB7CiAgICAgIHZhciBzb3VyY2UgPSBkb2N1bWVudC5jcmVhdGVEb2N1bWVudEZyYWdtZW50KCksIHJlY29yZHMgPSBuZXcgTWFwKCksIHBsYWluID0gJyc7CiAgICAgIHRleHRzLmZvckVhY2goZnVuY3Rpb24gKHRleHQsIGluZGV4KSB7CiAgICAgICAgdmFyIGlkID0gJ2Jsb2NrLScgKyBpbmRleCwgbm9kZSA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ3AnKSwgc3RhcnQgPSBwbGFpbi5sZW5ndGg7CiAgICAgICAgbm9kZS5zZXRBdHRyaWJ1dGUoJ2RhdGEtcmVhZGVyLWJsb2NrJywgaWQpOwogICAgICAgIG5vZGUuc2V0QXR0cmlidXRlKCdkYXRhLXJlYWRlci1raW5kJywgJ3BhcmFncmFwaCcpOwogICAgICAgIG5vZGUuc2V0QXR0cmlidXRlKCdkYXRhLWxlZ2Fkby10ZXh0LW9mZnNldCcsIFN0cmluZyhzdGFydCkpOwogICAgICAgIG5vZGUudGV4dENvbnRlbnQgPSB0ZXh0OwogICAgICAgIHNvdXJjZS5hcHBlbmRDaGlsZChub2RlKTsKICAgICAgICBwbGFpbiArPSB0ZXh0ICsgJ1xuJzsKICAgICAgICByZWNvcmRzLnNldChpZCwge2lkOiBpZCwga2luZDogJ3BhcmFncmFwaCcsIHN0YXJ0OiBzdGFydCwgZW5kOiBwbGFpbi5sZW5ndGgsIHRleHQ6IHRleHQsIGNhbm9uaWNhbDogdHJ1ZX0pOwogICAgICB9KTsKICAgICAgcmV0dXJuIHtzb3VyY2U6IHNvdXJjZSwgcmVjb3JkczogcmVjb3JkcywgcGxhaW46IHBsYWlufTsKICAgIH0KICAgIGZ1bmN0aW9uIGNhcHR1cmUoZml4dHVyZSkgeyByZXR1cm4gYXBpLmNhcHR1cmUoZml4dHVyZS5zb3VyY2UsIGZpeHR1cmUucGxhaW4sIGZpeHR1cmUucmVjb3Jkcyk7IH0KICAgIGZ1bmN0aW9uIHJlZ2lvbihub2RlcywgcGFnZUluZGV4KSB7CiAgICAgIHZhciBub2RlID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnZGl2Jyk7CiAgICAgIG5vZGVzLmZvckVhY2goZnVuY3Rpb24gKHBhcnQpIHsgbm9kZS5hcHBlbmRDaGlsZChwYXJ0LmNsb25lTm9kZSh0cnVlKSk7IH0pOwogICAgICByZXR1cm4ge3BhZ2VJbmRleDogcGFnZUluZGV4IHx8IDAsIG5vZGU6IG5vZGV9OwogICAgfQogICAgZnVuY3Rpb24gd2hvbGUoZml4dHVyZSkgeyByZXR1cm4gcmVnaW9uKFtmaXh0dXJlLnNvdXJjZV0sIDApOyB9CiAgICBmdW5jdGlvbiBzbGljZShub2RlLCBmcm9tLCB0bykgewogICAgICB2YXIgbm9kZXMgPSBbXSwgd2Fsa2VyID0gZG9jdW1lbnQuY3JlYXRlVHJlZVdhbGtlcihub2RlLCBOb2RlRmlsdGVyLlNIT1dfVEVYVCksIGN1cnJlbnQ7CiAgICAgIHdoaWxlICgoY3VycmVudCA9IHdhbGtlci5uZXh0Tm9kZSgpKSkgbm9kZXMucHVzaChjdXJyZW50KTsKICAgICAgZnVuY3Rpb24gcG9pbnQob2Zmc2V0KSB7CiAgICAgICAgZm9yICh2YXIgaW5kZXggPSAwOyBpbmRleCA8IG5vZGVzLmxlbmd0aDsgaW5kZXgrKykgewogICAgICAgICAgaWYgKG9mZnNldCA8PSBub2Rlc1tpbmRleF0uZGF0YS5sZW5ndGgpIHJldHVybiBbbm9kZXNbaW5kZXhdLCBvZmZzZXRdOwogICAgICAgICAgb2Zmc2V0IC09IG5vZGVzW2luZGV4XS5kYXRhLmxlbmd0aDsKICAgICAgICB9CiAgICAgICAgdGhyb3cgbmV3IEVycm9yKCdmaXh0dXJlIHNsaWNlIGlzIG91dHNpZGUgdGV4dCcpOwogICAgICB9CiAgICAgIHZhciBzdGFydCA9IHBvaW50KGZyb20pLCBlbmQgPSBwb2ludCh0byksIHJhbmdlID0gZG9jdW1lbnQuY3JlYXRlUmFuZ2UoKSwgY2xvbmUgPSBub2RlLmNsb25lTm9kZShmYWxzZSk7CiAgICAgIHJhbmdlLnNldFN0YXJ0KHN0YXJ0WzBdLCBzdGFydFsxXSk7IHJhbmdlLnNldEVuZChlbmRbMF0sIGVuZFsxXSk7CiAgICAgIGNsb25lLmFwcGVuZENoaWxkKHJhbmdlLmNsb25lQ29udGVudHMoKSk7CiAgICAgIHJldHVybiBjbG9uZTsKICAgIH0KICAgIGZ1bmN0aW9uIHJhbmdlcyhwYWdlcykgeyByZXR1cm4gcGFnZXMubWFwKGZ1bmN0aW9uIChwYWdlKSB7IHJldHVybiBbcGFnZS5zdGFydCwgcGFnZS5lbmRdOyB9KTsgfQogICAgZnVuY3Rpb24gcGljdHVyZShpZCkgewogICAgICB2YXIgaW1hZ2UgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdpbWcnKTsKICAgICAgaWYgKGlkKSBpbWFnZS5zZXRBdHRyaWJ1dGUoJ2RhdGEtbGVnYWRvLWltYWdlLWlkJywgaWQpOwogICAgICBpbWFnZS5zZXRBdHRyaWJ1dGUoJ3NyYycsICdkYXRhOmltYWdlL3N2Zyt4bWwsJTNDc3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjIiIGhlaWdodD0iMiIvJTNFJyk7CiAgICAgIHJldHVybiBpbWFnZTsKICAgIH0KCiAgICB0ZXN0KCd1bmNoYW5nZWQgVW5pY29kZSBwYXJhZ3JhcGhzIGFjcm9zcyB0aHJlZSBwYWdlcyBhbmQgdHdvIHJlZ2lvbnMnLCBmdW5jdGlvbiAoKSB7CiAgICAgIHZhciBmaXh0dXJlID0gYm9vayhbJ+eUsuS5meS4meS4gScsICfmtbfwn5iA5bGxJ10pLCBzbmFwc2hvdCA9IGNhcHR1cmUoZml4dHVyZSk7CiAgICAgIHZhciBhID0gZml4dHVyZS5zb3VyY2UuY2hpbGROb2Rlc1swXSwgYiA9IGZpeHR1cmUuc291cmNlLmNoaWxkTm9kZXNbMV07CiAgICAgIHZhciBwYWdlcyA9IHNuYXBzaG90LmNvbGxlY3QoWwogICAgICAgIHJlZ2lvbihbc2xpY2UoYSwgMCwgMildLCAwKSwKICAgICAgICByZWdpb24oW3NsaWNlKGEsIDIsIDQpXSwgMSksCiAgICAgICAgcmVnaW9uKFtzbGljZShiLCAwLCAxKV0sIDEpLAogICAgICAgIHJlZ2lvbihbc2xpY2UoYiwgMSwgNCldLCAyKQogICAgICBdLCAzKTsKICAgICAgZXF1YWwocmFuZ2VzKHBhZ2VzKSwgW1swLCAyXSwgWzIsIDZdLCBbNiwgMTBdXSk7CiAgICAgIGVxdWFsKHBhZ2VzWzFdLmZyYWdtZW50cywgW3tpZDogJ2Jsb2NrLTAnLCBzdGFydDogMiwgZW5kOiA1fSwge2lkOiAnYmxvY2stMScsIHN0YXJ0OiA1LCBlbmQ6IDZ9XSk7CiAgICB9KTsKICAgIHRlc3QoJ2lubGluZSBuZXN0ZWQgc3BhbnMgcHJlc2VydmUgZXhhY3Qgb3JpZ2luYWwgcG9zaXRpb25zJywgZnVuY3Rpb24gKCkgewogICAgICB2YXIgZml4dHVyZSA9IGJvb2soWydBQvCfmIBDRCddKSwgbm9kZSA9IGZpeHR1cmUuc291cmNlLmZpcnN0Q2hpbGQ7CiAgICAgIG5vZGUuaW5uZXJIVE1MID0gJ0E8c3Bhbj5CPGVtPvCfmIA8L2VtPkM8L3NwYW4+RCc7CiAgICAgIHZhciBzbmFwc2hvdCA9IGNhcHR1cmUoZml4dHVyZSk7CiAgICAgIGVxdWFsKHJhbmdlcyhzbmFwc2hvdC5jb2xsZWN0KFsKICAgICAgICByZWdpb24oW3NsaWNlKG5vZGUsIDAsIDIpXSwgMCksIHJlZ2lvbihbc2xpY2Uobm9kZSwgMiwgNCldLCAxKSwgcmVnaW9uKFtzbGljZShub2RlLCA0LCA2KV0sIDIpCiAgICAgIF0sIDMpKSwgW1swLCAyXSwgWzIsIDRdLCBbNCwgN11dKTsKICAgIH0pOwogICAgdGVzdCgnYXV0aG9yIGluc2VydGlvbiBtYXBzIGFkZGVkIGNoYXJhY3RlcnMgd2l0aG91dCBzaGlmdGluZyBzdXJ2aXZpbmcgc3VmZml4JywgZnVuY3Rpb24gKCkgewogICAgICB2YXIgZml4dHVyZSA9IGJvb2soWydhYmNkZWYnXSksIG5vZGUgPSBmaXh0dXJlLnNvdXJjZS5maXJzdENoaWxkOwogICAgICBub2RlLnRleHRDb250ZW50ID0gJ2FiYysrZGVmJzsKICAgICAgdmFyIHNuYXBzaG90ID0gY2FwdHVyZShmaXh0dXJlKTsKICAgICAgZXF1YWwocmFuZ2VzKHNuYXBzaG90LmNvbGxlY3QoWwogICAgICAgIHJlZ2lvbihbc2xpY2Uobm9kZSwgMCwgMyldLCAwKSwgcmVnaW9uKFtzbGljZShub2RlLCAzLCA1KV0sIDEpLCByZWdpb24oW3NsaWNlKG5vZGUsIDUsIDgpXSwgMikKICAgICAgXSwgMykpLCBbWzAsIDNdLCBbMywgM10sIFszLCA3XV0pOwogICAgfSk7CiAgICB0ZXN0KCdhdXRob3IgZGVsZXRpb24gcHJlc2VydmVzIGJvdGggc2lkZXMgb2YgdGhlIHJlbW92ZWQgY2Fub25pY2FsIGdhcCcsIGZ1bmN0aW9uICgpIHsKICAgICAgdmFyIGZpeHR1cmUgPSBib29rKFsnYWJjWFlaZGVmJ10pLCBub2RlID0gZml4dHVyZS5zb3VyY2UuZmlyc3RDaGlsZDsKICAgICAgbm9kZS50ZXh0Q29udGVudCA9ICdhYmNkZWYnOwogICAgICB2YXIgc25hcHNob3QgPSBjYXB0dXJlKGZpeHR1cmUpOwogICAgICBlcXVhbChyYW5nZXMoc25hcHNob3QuY29sbGVjdChbCiAgICAgICAgcmVnaW9uKFtzbGljZShub2RlLCAwLCAzKV0sIDApLCByZWdpb24oW3NsaWNlKG5vZGUsIDMsIDYpXSwgMSkKICAgICAgXSwgMikpLCBbWzAsIDNdLCBbNiwgMTBdXSk7CiAgICB9KTsKICAgIHRlc3QoJ2NoYW5nZWQgbWlkZGxlIHByZXNlcnZlcyBleGFjdCBwcmVmaXggYW5kIHN1ZmZpeCBhbmNob3JzJywgZnVuY3Rpb24gKCkgewogICAgICB2YXIgZml4dHVyZSA9IGJvb2soWyflvIDlpLRBQkNERUZH57uT5bC+J10pLCBub2RlID0gZml4dHVyZS5zb3VyY2UuZmlyc3RDaGlsZDsKICAgICAgbm9kZS50ZXh0Q29udGVudCA9ICflvIDlpLTmlLnlkI7nmoTmloflrZfnu5PlsL4nOwogICAgICB2YXIgc25hcHNob3QgPSBjYXB0dXJlKGZpeHR1cmUpOwogICAgICBlcXVhbChyYW5nZXMoc25hcHNob3QuY29sbGVjdChbCiAgICAgICAgcmVnaW9uKFtzbGljZShub2RlLCAwLCAyKV0sIDApLCByZWdpb24oW3NsaWNlKG5vZGUsIDIsIDcpXSwgMSksIHJlZ2lvbihbc2xpY2Uobm9kZSwgNywgOSldLCAyKQogICAgICBdLCAzKSksIFtbMCwgMl0sIFsyLCA5XSwgWzksIDEyXV0pOwogICAgfSk7CiAgICB0ZXN0KCdyZW9yZGVyZWQsIGRlbGV0ZWQsIGluc2VydGVkIGFuZCBjb3BpZWQgc291cmNlIGJsb2NrcyBhcmUgbGVnYWwnLCBmdW5jdGlvbiAoKSB7CiAgICAgIHZhciBmaXh0dXJlID0gYm9vayhbJ+eUsueUsicsICfkuZnkuZknLCAn5LiZ5LiZJ10pLCBhID0gZml4dHVyZS5zb3VyY2UuY2hpbGROb2Rlc1swXSwgYyA9IGZpeHR1cmUuc291cmNlLmNoaWxkTm9kZXNbMl07CiAgICAgIHZhciBhZGRlZCA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ3AnKTsgYWRkZWQudGV4dENvbnRlbnQgPSAn5L2c6ICF5paw5aKe6K+05piOJzsKICAgICAgZml4dHVyZS5zb3VyY2UucmVwbGFjZUNoaWxkcmVuKGMsIGFkZGVkLCBhLCBjLmNsb25lTm9kZSh0cnVlKSk7CiAgICAgIHZhciBzbmFwc2hvdCA9IGNhcHR1cmUoZml4dHVyZSk7CiAgICAgIHZhciBlbnRyaWVzID0gQXJyYXkuZnJvbShmaXh0dXJlLnNvdXJjZS5jaGlsZE5vZGVzKS5tYXAoZnVuY3Rpb24gKG5vZGUsIGluZGV4KSB7IHJldHVybiByZWdpb24oW25vZGVdLCBpbmRleCk7IH0pOwogICAgICBlcXVhbChyYW5nZXMoc25hcHNob3QuY29sbGVjdChlbnRyaWVzLCA0KSksIFtbNiwgOV0sIFs5LCA5XSwgWzAsIDNdLCBbNiwgOV1dKTsKICAgICAgYXNzZXJ0KG5ldyBTZXQoQXJyYXkuZnJvbShmaXh0dXJlLnNvdXJjZS5jaGlsZHJlbikubWFwKGZ1bmN0aW9uIChub2RlKSB7CiAgICAgICAgcmV0dXJuIG5vZGUuZ2V0QXR0cmlidXRlKCdkYXRhLXJlYWRlci1kaXNwbGF5LWJsb2NrJyk7CiAgICAgIH0pKS5zaXplID09PSA0LCAnc291cmNlIGNvcGllcyBtdXN0IGdldCBzZXBhcmF0ZSBkaXNwbGF5IGlkZW50aXRpZXMnKTsKICAgIH0pOwogICAgdGVzdCgnbmVzdGVkIG9yaWdpbmFsIGJsb2NrcyBkbyBub3QgY291bnQgdGhlaXIgaW5uZXIgdGV4dCB0d2ljZScsIGZ1bmN0aW9uICgpIHsKICAgICAgdmFyIGZpeHR1cmUgPSBib29rKFsnQUInLCAnQ0QnXSksIGEgPSBmaXh0dXJlLnNvdXJjZS5jaGlsZE5vZGVzWzBdLCBiID0gZml4dHVyZS5zb3VyY2UuY2hpbGROb2Rlc1sxXTsKICAgICAgYS5yZXBsYWNlQ2hpbGRyZW4oZG9jdW1lbnQuY3JlYXRlVGV4dE5vZGUoJ0EnKSwgYiwgZG9jdW1lbnQuY3JlYXRlVGV4dE5vZGUoJ0InKSk7CiAgICAgIHZhciBzbmFwc2hvdCA9IGNhcHR1cmUoZml4dHVyZSksIHBhZ2VzID0gc25hcHNob3QuY29sbGVjdChbd2hvbGUoZml4dHVyZSldLCAxKTsKICAgICAgZXF1YWwocGFnZXNbMF0uZnJhZ21lbnRzLCBbCiAgICAgICAge2lkOiAnYmxvY2stMCcsIHN0YXJ0OiAwLCBlbmQ6IDF9LCB7aWQ6ICdibG9jay0xJywgc3RhcnQ6IDMsIGVuZDogNn0sIHtpZDogJ2Jsb2NrLTAnLCBzdGFydDogMSwgZW5kOiAzfQogICAgICBdKTsKICAgICAgZXF1YWwocmFuZ2VzKHBhZ2VzKSwgW1swLCA2XV0pOwogICAgfSk7CiAgICB0ZXN0KCdiYXJlIGFuZCBuZXcgdW5tYXJrZWQgdGV4dCB1c2VzIG5laWdoYm9yaW5nIGNhbm9uaWNhbCBhbmNob3JzJywgZnVuY3Rpb24gKCkgewogICAgICB2YXIgZml4dHVyZSA9IGJvb2soWyfnlLLkuZknXSksIGZpcnN0ID0gZml4dHVyZS5zb3VyY2UuZmlyc3RDaGlsZDsKICAgICAgZml4dHVyZS5zb3VyY2UuaW5zZXJ0QmVmb3JlKGRvY3VtZW50LmNyZWF0ZVRleHROb2RlKCfmlrDlop7lvIDlpLQnKSwgZmlyc3QpOwogICAgICBmaXh0dXJlLnNvdXJjZS5hcHBlbmRDaGlsZChkb2N1bWVudC5jcmVhdGVUZXh0Tm9kZSgn5paw5aKe57uT5bC+JykpOwogICAgICB2YXIgYWRkZWQgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdwJyk7IGFkZGVkLnRleHRDb250ZW50ID0gJ+WwvuazqCc7IGZpeHR1cmUuc291cmNlLmFwcGVuZENoaWxkKGFkZGVkKTsKICAgICAgdmFyIHNuYXBzaG90ID0gY2FwdHVyZShmaXh0dXJlKTsKICAgICAgdmFyIGVudHJpZXMgPSBBcnJheS5mcm9tKGZpeHR1cmUuc291cmNlLmNoaWxkTm9kZXMpLm1hcChmdW5jdGlvbiAobm9kZSwgaW5kZXgpIHsgcmV0dXJuIHJlZ2lvbihbbm9kZV0sIGluZGV4KTsgfSk7CiAgICAgIGVxdWFsKHJhbmdlcyhzbmFwc2hvdC5jb2xsZWN0KGVudHJpZXMsIDQpKSwgW1swLCAwXSwgWzAsIDNdLCBbMywgM10sIFszLCAzXV0pOwogICAgfSk7CiAgICB0ZXN0KCdzb3VyY2UgY2FuIHJlcGxhY2UgZXZlcnkgY2Fub25pY2FsIG5vZGUgd2l0aCBhdXRob3IgY29udGVudCcsIGZ1bmN0aW9uICgpIHsKICAgICAgdmFyIGZpeHR1cmUgPSBib29rKFsn5Y6f5paHJ10pLCBub2RlID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnc2VjdGlvbicpOyBub2RlLnRleHRDb250ZW50ID0gJ+S9nOiAheWujOWFqOaUueWGmSc7CiAgICAgIGZpeHR1cmUuc291cmNlLnJlcGxhY2VDaGlsZHJlbihub2RlKTsKICAgICAgdmFyIHNuYXBzaG90ID0gY2FwdHVyZShmaXh0dXJlKTsKICAgICAgZXF1YWwocmFuZ2VzKHNuYXBzaG90LmNvbGxlY3QoW3dob2xlKGZpeHR1cmUpXSwgMSkpLCBbWzAsIDBdXSk7CiAgICB9KTsKICAgIHRlc3QoJ2NhcHR1cmUgZG9lcyBub3Qgd3JhcCBub2RlcyBhbmQgaXMgbXV0YXRpb24taWRlbXBvdGVudCcsIGZ1bmN0aW9uICgpIHsKICAgICAgdmFyIGZpeHR1cmUgPSBib29rKFsnQUJDJ10pLCBub2RlID0gZml4dHVyZS5zb3VyY2UuZmlyc3RDaGlsZDsKICAgICAgbm9kZS5pbm5lckhUTUwgPSAnQTxzcGFuPkI8L3NwYW4+Qyc7CiAgICAgIHZhciBub2RlcyA9IEFycmF5LmZyb20obm9kZS5jaGlsZE5vZGVzKSwgc25hcHNob3QgPSBjYXB0dXJlKGZpeHR1cmUpOwogICAgICBlcXVhbChBcnJheS5mcm9tKG5vZGUuY2hpbGROb2RlcykubWFwKGZ1bmN0aW9uIChjaGlsZCwgaW5kZXgpIHsgcmV0dXJuIGNoaWxkID09PSBub2Rlc1tpbmRleF07IH0pLCBbdHJ1ZSwgdHJ1ZSwgdHJ1ZV0pOwogICAgICB2YXIgb2JzZXJ2ZXIgPSBuZXcgTXV0YXRpb25PYnNlcnZlcihmdW5jdGlvbiAoKSB7fSk7CiAgICAgIG9ic2VydmVyLm9ic2VydmUoZml4dHVyZS5zb3VyY2UsIHthdHRyaWJ1dGVzOiB0cnVlLCBzdWJ0cmVlOiB0cnVlLCBjaGlsZExpc3Q6IHRydWUsIGNoYXJhY3RlckRhdGE6IHRydWV9KTsKICAgICAgdmFyIHNlY29uZCA9IGNhcHR1cmUoZml4dHVyZSk7CiAgICAgIGVxdWFsKG9ic2VydmVyLnRha2VSZWNvcmRzKCkubGVuZ3RoLCAwKTsKICAgICAgb2JzZXJ2ZXIuZGlzY29ubmVjdCgpOwogICAgICBlcXVhbChzbmFwc2hvdC5jb2xsZWN0KFt3aG9sZShmaXh0dXJlKV0sIDEpLCBzZWNvbmQuY29sbGVjdChbd2hvbGUoZml4dHVyZSldLCAxKSk7CiAgICB9KTsKICAgIHRlc3QoJ3BhZ2Utb25seSBpbmxpbmUgd3JhcHBpbmcgYW5kIG5vcm1hbGl6ZWQgdGV4dCBub2RlcyByZW1haW4gbG9zc2xlc3MnLCBmdW5jdGlvbiAoKSB7CiAgICAgIHZhciBmaXh0dXJlID0gYm9vayhbJ2FiY2RlZiddKSwgc25hcHNob3QgPSBjYXB0dXJlKGZpeHR1cmUpLCBvdXRwdXQgPSB3aG9sZShmaXh0dXJlKSwgbm9kZSA9IG91dHB1dC5ub2RlLmZpcnN0Q2hpbGQ7CiAgICAgIHZhciBtaWRkbGUgPSBub2RlLmZpcnN0Q2hpbGQuc3BsaXRUZXh0KDIpLCB0YWlsID0gbWlkZGxlLnNwbGl0VGV4dCgyKSwgc3BhbiA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoJ3NwYW4nKTsKICAgICAgbm9kZS5pbnNlcnRCZWZvcmUoc3BhbiwgdGFpbCk7IHNwYW4uYXBwZW5kQ2hpbGQobWlkZGxlKTsKICAgICAgZXF1YWwocmFuZ2VzKHNuYXBzaG90LmNvbGxlY3QoW291dHB1dF0sIDEpKSwgW1swLCA3XV0pOwogICAgfSk7CiAgICB0ZXN0KCdkZWxldGVkIHNvdXJjZSBpbWFnZXMgYXJlIGFsbG93ZWQgYW5kIGNvcGllZCBpbWFnZSBJRHMgYmVjb21lIHVuaXF1ZSBpbnN0YW5jZXMnLCBmdW5jdGlvbiAoKSB7CiAgICAgIHZhciBmaXh0dXJlID0gYm9vayhbJ+WJjeWQjiddKSwgbm9kZSA9IGZpeHR1cmUuc291cmNlLmZpcnN0Q2hpbGQsIG9yaWdpbmFsID0gcGljdHVyZSgnaW1hZ2UtMCcpOwogICAgICBub2RlLnJlcGxhY2VDaGlsZHJlbihkb2N1bWVudC5jcmVhdGVUZXh0Tm9kZSgn5YmNJyksIG9yaWdpbmFsLCBkb2N1bWVudC5jcmVhdGVUZXh0Tm9kZSgn5ZCOJykpOwogICAgICBjYXB0dXJlKGZpeHR1cmUpOwogICAgICBvcmlnaW5hbC5yZW1vdmUoKTsKICAgICAgdmFyIG9uZSA9IHBpY3R1cmUoJ2ltYWdlLTAnKTsgbm9kZS5hcHBlbmRDaGlsZChvbmUpOyBub2RlLmFwcGVuZENoaWxkKG9uZS5jbG9uZU5vZGUodHJ1ZSkpOwogICAgICB2YXIgc25hcHNob3QgPSBjYXB0dXJlKGZpeHR1cmUpLCBpbWFnZXMgPSBub2RlLnF1ZXJ5U2VsZWN0b3JBbGwoJ2ltZycpOwogICAgICBhc3NlcnQoaW1hZ2VzWzBdLmdldEF0dHJpYnV0ZSgnZGF0YS1yZWFkZXItZGlzcGxheS1pbWFnZScpICE9PSBpbWFnZXNbMV0uZ2V0QXR0cmlidXRlKCdkYXRhLXJlYWRlci1kaXNwbGF5LWltYWdlJyksICdkdXBsaWNhdGVkIHNvdXJjZSBpbWFnZSBJRHMgbmVlZCBuZXcgaW5zdGFuY2UgSURzJyk7CiAgICAgIGVxdWFsKHNuYXBzaG90LmltYWdlQ291bnQsIDIpOwogICAgICBlcXVhbChyYW5nZXMoc25hcHNob3QuY29sbGVjdChbd2hvbGUoZml4dHVyZSldLCAxKSksIFtbMCwgM11dKTsKICAgIH0pOwogICAgdGVzdCgnaW1hZ2Utb25seSBwYWdlcyBhbmQgZW1wdHktY2hhcHRlciBwbGFjZWhvbGRlciByZXRhaW4gemVyby13aWR0aCBhbmNob3JzJywgZnVuY3Rpb24gKCkgewogICAgICB2YXIgZml4dHVyZSA9IGJvb2soW10pLCBmaWd1cmUgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdmaWd1cmUnKTsKICAgICAgZmlndXJlLnNldEF0dHJpYnV0ZSgnZGF0YS1yZWFkZXItYmxvY2snLCAncGhvdG8nKTsgZmlndXJlLmFwcGVuZENoaWxkKHBpY3R1cmUoJ2ltYWdlLTAnKSk7CiAgICAgIGZpeHR1cmUuc291cmNlLmFwcGVuZENoaWxkKGZpZ3VyZSk7CiAgICAgIGZpeHR1cmUucmVjb3Jkcy5zZXQoJ3Bob3RvJywge2lkOiAncGhvdG8nLCBraW5kOiAnaW1hZ2UnLCBzdGFydDogMCwgZW5kOiAwLCB0ZXh0OiAnJywgY2Fub25pY2FsOiBmYWxzZX0pOwogICAgICB2YXIgc25hcHNob3QgPSBjYXB0dXJlKGZpeHR1cmUpLCBwYWdlcyA9IHNuYXBzaG90LmNvbGxlY3QoW3dob2xlKGZpeHR1cmUpXSwgMSk7CiAgICAgIGVxdWFsKHBhZ2VzWzBdLmZyYWdtZW50cywgW3tpZDogJ3Bob3RvJywgc3RhcnQ6IDAsIGVuZDogMH1dKTsKICAgICAgdmFyIHBsYWNlaG9sZGVyID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgncCcpOyBwbGFjZWhvbGRlci50ZXh0Q29udGVudCA9ICfmnKznq6DmmoLml6DmraPmlocnOwogICAgICBwbGFjZWhvbGRlci5zZXRBdHRyaWJ1dGUoJ2RhdGEtcmVhZGVyLWJsb2NrJywgJ2VtcHR5Jyk7IGZpeHR1cmUuc291cmNlLnJlcGxhY2VDaGlsZHJlbihwbGFjZWhvbGRlcik7CiAgICAgIGZpeHR1cmUucmVjb3JkcyA9IG5ldyBNYXAoW1snZW1wdHknLCB7aWQ6ICdlbXB0eScsIGtpbmQ6ICdwbGFjZWhvbGRlcicsIHN0YXJ0OiAwLCBlbmQ6IDAsIHRleHQ6ICcnLCBjYW5vbmljYWw6IGZhbHNlfV1dKTsKICAgICAgc25hcHNob3QgPSBjYXB0dXJlKGZpeHR1cmUpOwogICAgICBlcXVhbChzbmFwc2hvdC5jb2xsZWN0KFt3aG9sZShmaXh0dXJlKV0sIDEpWzBdLmZyYWdtZW50cywgW3tpZDogJ2VtcHR5Jywgc3RhcnQ6IDAsIGVuZDogMH1dKTsKICAgIH0pOwogICAgdGVzdCgnaW1hZ2UgYXQgYSBkZWxldGVkIG1pZGRsZSBoYXMgYSB2YWxpZCB6ZXJvLXdpZHRoIGNhbm9uaWNhbCBhbmNob3InLCBmdW5jdGlvbiAoKSB7CiAgICAgIHZhciBmaXh0dXJlID0gYm9vayhbJ2FiY1hZWmRlZiddKSwgbm9kZSA9IGZpeHR1cmUuc291cmNlLmZpcnN0Q2hpbGQ7CiAgICAgIG5vZGUucmVwbGFjZUNoaWxkcmVuKGRvY3VtZW50LmNyZWF0ZVRleHROb2RlKCdhYmMnKSwgcGljdHVyZSgnaW1hZ2UtMCcpLCBkb2N1bWVudC5jcmVhdGVUZXh0Tm9kZSgnZGVmJykpOwogICAgICB2YXIgc25hcHNob3QgPSBjYXB0dXJlKGZpeHR1cmUpLCBiZWZvcmUgPSBub2RlLmNsb25lTm9kZShmYWxzZSksIG9ubHkgPSBub2RlLmNsb25lTm9kZShmYWxzZSksIGFmdGVyID0gbm9kZS5jbG9uZU5vZGUoZmFsc2UpOwogICAgICBiZWZvcmUuYXBwZW5kQ2hpbGQobm9kZS5jaGlsZE5vZGVzWzBdLmNsb25lTm9kZSh0cnVlKSk7IG9ubHkuYXBwZW5kQ2hpbGQobm9kZS5jaGlsZE5vZGVzWzFdLmNsb25lTm9kZSh0cnVlKSk7IGFmdGVyLmFwcGVuZENoaWxkKG5vZGUuY2hpbGROb2Rlc1syXS5jbG9uZU5vZGUodHJ1ZSkpOwogICAgICBlcXVhbChyYW5nZXMoc25hcHNob3QuY29sbGVjdChbcmVnaW9uKFtiZWZvcmVdLCAwKSwgcmVnaW9uKFtvbmx5XSwgMSksIHJlZ2lvbihbYWZ0ZXJdLCAyKV0sIDMpKSwgW1swLCAzXSwgWzYsIDZdLCBbNiwgMTBdXSk7CiAgICB9KTsKICAgIHRlc3QoJ3NjcmlwdHMgYW5kIGlnbm9yZWQgYWN0aW9uIGxhYmVscyBkbyBub3QgYmVjb21lIGJvb2sgdGV4dCBidXQgaW1hZ2VzIHN0aWxsIGNvdW50JywgZnVuY3Rpb24gKCkgewogICAgICB2YXIgZml4dHVyZSA9IGJvb2soWyfliY3lkI4nXSksIG5vZGUgPSBmaXh0dXJlLnNvdXJjZS5maXJzdENoaWxkLCBhY3Rpb24gPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdhJyk7CiAgICAgIGFjdGlvbi5zZXRBdHRyaWJ1dGUoJ2RhdGEtbGVnYWRvLWltYWdlLWFjdGlvbicsICdpbWFnZS0wJyk7IGFjdGlvbi5hcHBlbmRDaGlsZChwaWN0dXJlKCdpbWFnZS0wJykpOyBhY3Rpb24uYXBwZW5kQ2hpbGQoZG9jdW1lbnQuY3JlYXRlVGV4dE5vZGUoJ+afpeeci+Wkp+WbvicpKTsKICAgICAgdmFyIHN0eWxlID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnc3R5bGUnKTsgc3R5bGUudGV4dENvbnRlbnQgPSAnLnh7Y29sb3I6cmVkfSc7CiAgICAgIHZhciBzY3JpcHQgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdzY3JpcHQnKTsgc2NyaXB0LnRleHRDb250ZW50ID0gJ3Rocm93IG5ldyBFcnJvcigibm90IGV4ZWN1dGVkIiknOwogICAgICB2YXIgYnV0dG9uID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnYnV0dG9uJyk7IGJ1dHRvbi5zZXRBdHRyaWJ1dGUoJ2RhdGEtcmVhZGVyLXRleHQtaWdub3JlJywgJycpOyBidXR0b24udGV4dENvbnRlbnQgPSAn5pu05aSaJzsKICAgICAgbm9kZS5yZXBsYWNlQ2hpbGRyZW4oZG9jdW1lbnQuY3JlYXRlVGV4dE5vZGUoJ+WJjScpLCBhY3Rpb24sIGRvY3VtZW50LmNyZWF0ZVRleHROb2RlKCflkI4nKSwgc3R5bGUsIHNjcmlwdCwgYnV0dG9uKTsKICAgICAgdmFyIHNuYXBzaG90ID0gY2FwdHVyZShmaXh0dXJlKSwgb3V0cHV0ID0gd2hvbGUoZml4dHVyZSk7CiAgICAgIG91dHB1dC5ub2RlLnF1ZXJ5U2VsZWN0b3IoJ2J1dHRvbicpLnRleHRDb250ZW50ID0gJ+S9nOiAheabtOaUueaMiemSric7CiAgICAgIGVxdWFsKHNuYXBzaG90LnRleHRMZW5ndGgsIDIpOyBlcXVhbChzbmFwc2hvdC5pbWFnZUNvdW50LCAxKTsKICAgICAgZXF1YWwocmFuZ2VzKHNuYXBzaG90LmNvbGxlY3QoW291dHB1dF0sIDEpKSwgW1swLCAzXV0pOwogICAgfSk7CiAgICB0ZXN0KCdjb21wbGV0ZSBhdXRob3IgZGVsZXRpb24gcHJvZHVjZXMgYSB2YWxpZCBlbXB0eSBzbmFwc2hvdCcsIGZ1bmN0aW9uICgpIHsKICAgICAgdmFyIGZpeHR1cmUgPSBib29rKFsn5YWo6YOo5Yig5Y67J10pLCBzbmFwc2hvdDsKICAgICAgZml4dHVyZS5zb3VyY2UucmVwbGFjZUNoaWxkcmVuKCk7IHNuYXBzaG90ID0gY2FwdHVyZShmaXh0dXJlKTsKICAgICAgZXF1YWwoc25hcHNob3QudGV4dExlbmd0aCwgMCk7CiAgICAgIGVxdWFsKHNuYXBzaG90LmNvbGxlY3QoW3dob2xlKGZpeHR1cmUpXSwgMiksIFt7c3RhcnQ6IDAsIGVuZDogMCwgZnJhZ21lbnRzOiBbXX0sIHtzdGFydDogMCwgZW5kOiAwLCBmcmFnbWVudHM6IFtdfV0pOwogICAgfSk7CiAgICB0ZXN0KCdvbmUgbWlzc2luZyBjaGFyYWN0ZXIgaXMgcmVqZWN0ZWQgZXZlbiB3aGVuIHBhZ2UgcG9zaXRpb25zIGxvb2sgcGxhdXNpYmxlJywgZnVuY3Rpb24gKCkgewogICAgICB2YXIgZml4dHVyZSA9IGJvb2soWydBQkNERUYnXSksIHNuYXBzaG90ID0gY2FwdHVyZShmaXh0dXJlKSwgb3V0cHV0ID0gd2hvbGUoZml4dHVyZSk7CiAgICAgIG91dHB1dC5ub2RlLmZpcnN0Q2hpbGQudGV4dENvbnRlbnQgPSAnQUJERUYnOwogICAgICByZWplY3QoZnVuY3Rpb24gKCkgeyBzbmFwc2hvdC5jb2xsZWN0KFtvdXRwdXRdLCAxKTsgfSwgJ3RleHQtY2hhbmdlZCcpOwogICAgfSk7CiAgICB0ZXN0KCdhIHJlcGVhdGVkIGNoYXJhY3RlciBpcyByZWplY3RlZCcsIGZ1bmN0aW9uICgpIHsKICAgICAgdmFyIGZpeHR1cmUgPSBib29rKFsnQUJDREVGJ10pLCBzbmFwc2hvdCA9IGNhcHR1cmUoZml4dHVyZSksIG91dHB1dCA9IHdob2xlKGZpeHR1cmUpOwogICAgICBvdXRwdXQubm9kZS5maXJzdENoaWxkLnRleHRDb250ZW50ID0gJ0FCQ0NERUYnOwogICAgICByZWplY3QoZnVuY3Rpb24gKCkgeyBzbmFwc2hvdC5jb2xsZWN0KFtvdXRwdXRdLCAxKTsgfSwgJ3RleHQtY2hhbmdlZCcpOwogICAgfSk7CiAgICB0ZXN0KCdzYW1lLXRleHQgcGFyYWdyYXBocyBzd2FwcGVkIGFmdGVyIGNhcHR1cmUgYXJlIHJlamVjdGVkJywgZnVuY3Rpb24gKCkgewogICAgICB2YXIgZml4dHVyZSA9IGJvb2soWyfph43lpI3lj6UnLCAn6YeN5aSN5Y+lJ10pLCBzbmFwc2hvdCA9IGNhcHR1cmUoZml4dHVyZSksIG91dHB1dCA9IHdob2xlKGZpeHR1cmUpOwogICAgICBvdXRwdXQubm9kZS5pbnNlcnRCZWZvcmUob3V0cHV0Lm5vZGUubGFzdENoaWxkLCBvdXRwdXQubm9kZS5maXJzdENoaWxkKTsKICAgICAgcmVqZWN0KGZ1bmN0aW9uICgpIHsgc25hcHNob3QuY29sbGVjdChbb3V0cHV0XSwgMSk7IH0sICdjb250ZW50LW9yZGVyJyk7CiAgICB9KTsKICAgIHRlc3QoJ3RydW5jYXRlZCBmaW5hbCBwYXJhZ3JhcGggY2Fubm90IHNpbGVudGx5IGNvbW1pdCcsIGZ1bmN0aW9uICgpIHsKICAgICAgdmFyIGZpeHR1cmUgPSBib29rKFsnQUJDREVGJ10pLCBzbmFwc2hvdCA9IGNhcHR1cmUoZml4dHVyZSk7CiAgICAgIHJlamVjdChmdW5jdGlvbiAoKSB7IHNuYXBzaG90LmNvbGxlY3QoW3JlZ2lvbihbc2xpY2UoZml4dHVyZS5zb3VyY2UuZmlyc3RDaGlsZCwgMCwgNCldLCAwKV0sIDEpOyB9LCAnbWlzc2luZy10ZXh0Jyk7CiAgICB9KTsKICAgIHRlc3QoJ21pc3NpbmcgZmluYWwgaW1hZ2UgaXMgcmVqZWN0ZWQnLCBmdW5jdGlvbiAoKSB7CiAgICAgIHZhciBmaXh0dXJlID0gYm9vayhbJ0FCQyddKTsgZml4dHVyZS5zb3VyY2UuZmlyc3RDaGlsZC5hcHBlbmRDaGlsZChwaWN0dXJlKCdpbWFnZS0wJykpOwogICAgICB2YXIgc25hcHNob3QgPSBjYXB0dXJlKGZpeHR1cmUpLCBvdXRwdXQgPSB3aG9sZShmaXh0dXJlKTsgb3V0cHV0Lm5vZGUucXVlcnlTZWxlY3RvcignaW1nJykucmVtb3ZlKCk7CiAgICAgIHJlamVjdChmdW5jdGlvbiAoKSB7IHNuYXBzaG90LmNvbGxlY3QoW291dHB1dF0sIDEpOyB9LCAnbWlzc2luZy1pbWFnZScpOwogICAgfSk7CiAgICB0ZXN0KCdwYWdpbmF0aW9uIGR1cGxpY2F0aW5nIGFuIGltYWdlIGlzIHJlamVjdGVkJywgZnVuY3Rpb24gKCkgewogICAgICB2YXIgZml4dHVyZSA9IGJvb2soW10pOyBmaXh0dXJlLnNvdXJjZS5hcHBlbmRDaGlsZChwaWN0dXJlKCdpbWFnZS0wJykpOwogICAgICB2YXIgc25hcHNob3QgPSBjYXB0dXJlKGZpeHR1cmUpLCBvdXRwdXQgPSB3aG9sZShmaXh0dXJlKTsgb3V0cHV0Lm5vZGUuYXBwZW5kQ2hpbGQob3V0cHV0Lm5vZGUuZmlyc3RDaGlsZC5jbG9uZU5vZGUodHJ1ZSkpOwogICAgICByZWplY3QoZnVuY3Rpb24gKCkgeyBzbmFwc2hvdC5jb2xsZWN0KFtvdXRwdXRdLCAxKTsgfSwgJ2R1cGxpY2F0ZS1pbWFnZScpOwogICAgfSk7CiAgICB0ZXN0KCdpbWFnZSBiZWZvcmUgaXRzIHNvdXJjZSB0ZXh0IGlzIHJlamVjdGVkJywgZnVuY3Rpb24gKCkgewogICAgICB2YXIgZml4dHVyZSA9IGJvb2soWydBQkMnXSk7IGZpeHR1cmUuc291cmNlLmZpcnN0Q2hpbGQuYXBwZW5kQ2hpbGQocGljdHVyZSgnaW1hZ2UtMCcpKTsKICAgICAgdmFyIHNuYXBzaG90ID0gY2FwdHVyZShmaXh0dXJlKSwgb3V0cHV0ID0gd2hvbGUoZml4dHVyZSksIHAgPSBvdXRwdXQubm9kZS5maXJzdENoaWxkOwogICAgICBwLmluc2VydEJlZm9yZShwLmxhc3RDaGlsZCwgcC5maXJzdENoaWxkKTsKICAgICAgcmVqZWN0KGZ1bmN0aW9uICgpIHsgc25hcHNob3QuY29sbGVjdChbb3V0cHV0XSwgMSk7IH0sICdjb250ZW50LW9yZGVyJyk7CiAgICB9KTsKICAgIHRlc3QoJ2FuIG91dHB1dC1vbmx5IGltYWdlIGNhbm5vdCBieXBhc3MgY29tcGxldGVuZXNzIHZhbGlkYXRpb24nLCBmdW5jdGlvbiAoKSB7CiAgICAgIHZhciBmaXh0dXJlID0gYm9vayhbJ0FCQyddKSwgc25hcHNob3QgPSBjYXB0dXJlKGZpeHR1cmUpLCBvdXRwdXQgPSB3aG9sZShmaXh0dXJlKTsKICAgICAgb3V0cHV0Lm5vZGUuYXBwZW5kQ2hpbGQocGljdHVyZSgnaW1hZ2UtMCcpKTsKICAgICAgcmVqZWN0KGZ1bmN0aW9uICgpIHsgc25hcHNob3QuY29sbGVjdChbb3V0cHV0XSwgMSk7IH0sICd1bmV4cGVjdGVkLWltYWdlJyk7CiAgICB9KTsKICAgIHRlc3QoJ3NuYXBzaG90IHJlbWFpbnMgaW1tdXRhYmxlIHdoZW4gc291cmNlIG9yIGNhbm9uaWNhbCByZWNvcmRzIGxhdGVyIGNoYW5nZScsIGZ1bmN0aW9uICgpIHsKICAgICAgdmFyIGZpeHR1cmUgPSBib29rKFsnQUJDJ10pLCBzbmFwc2hvdCA9IGNhcHR1cmUoZml4dHVyZSksIG91dHB1dCA9IHdob2xlKGZpeHR1cmUpOwogICAgICBmaXh0dXJlLnNvdXJjZS5maXJzdENoaWxkLnRleHRDb250ZW50ID0gJ1hZWic7IGZpeHR1cmUucmVjb3Jkcy5nZXQoJ2Jsb2NrLTAnKS5zdGFydCA9IDIwMDsKICAgICAgZXF1YWwocmFuZ2VzKHNuYXBzaG90LmNvbGxlY3QoW291dHB1dF0sIDEpKSwgW1swLCA0XV0pOwogICAgICByZWplY3QoZnVuY3Rpb24gKCkgeyBzbmFwc2hvdC5jb2xsZWN0KFt3aG9sZShmaXh0dXJlKV0sIDEpOyB9LCAndGV4dC1jaGFuZ2VkJyk7CiAgICB9KTsKICAgIHRlc3QoJ3N0YWxlIGRpc3BsYXkgbWFya2VycyBhcmUgcmVqZWN0ZWQnLCBmdW5jdGlvbiAoKSB7CiAgICAgIHZhciBmaXh0dXJlID0gYm9vayhbJ0FCQyddKSwgc25hcHNob3QgPSBjYXB0dXJlKGZpeHR1cmUpLCBvdXRwdXQgPSB3aG9sZShmaXh0dXJlKTsKICAgICAgb3V0cHV0Lm5vZGUuZmlyc3RDaGlsZC5zZXRBdHRyaWJ1dGUoJ2RhdGEtcmVhZGVyLWRpc3BsYXktYmxvY2snLCAnZnJvbS1hbm90aGVyLXNuYXBzaG90Jyk7CiAgICAgIHJlamVjdChmdW5jdGlvbiAoKSB7IHNuYXBzaG90LmNvbGxlY3QoW291dHB1dF0sIDEpOyB9LCAndW5rbm93bi1ibG9jaycpOwogICAgfSk7CiAgICB0ZXN0KCdpbnZhbGlkIHBhZ2Ugb3JkZXIgYW5kIHBhZ2UgY291bnQgYXJlIHJlamVjdGVkJywgZnVuY3Rpb24gKCkgewogICAgICB2YXIgZml4dHVyZSA9IGJvb2soWydBQkMnLCAnREVGJ10pLCBzbmFwc2hvdCA9IGNhcHR1cmUoZml4dHVyZSksIG5vZGVzID0gZml4dHVyZS5zb3VyY2UuY2hpbGROb2RlczsKICAgICAgcmVqZWN0KGZ1bmN0aW9uICgpIHsgc25hcHNob3QuY29sbGVjdChbcmVnaW9uKFtub2Rlc1swXV0sIDEpLCByZWdpb24oW25vZGVzWzFdXSwgMCldLCAyKTsgfSwgJ2ludmFsaWQtcGFnZXMnKTsKICAgICAgcmVqZWN0KGZ1bmN0aW9uICgpIHsgc25hcHNob3QuY29sbGVjdChbd2hvbGUoZml4dHVyZSldLCAwKTsgfSwgJ2ludmFsaWQtcGFnZXMnKTsKICAgIH0pOwogICAgdGVzdCgnbWFsZm9ybWVkIGNhbm9uaWNhbCBvZmZzZXRzIGFyZSByZWplY3RlZCBiZWZvcmUgY2FwdHVyZSBjaGFuZ2VzIERPTScsIGZ1bmN0aW9uICgpIHsKICAgICAgdmFyIGZpeHR1cmUgPSBib29rKFsnQUJDJ10pOyBmaXh0dXJlLnJlY29yZHMuZ2V0KCdibG9jay0wJykuc3RhcnQgPSAxOwogICAgICByZWplY3QoZnVuY3Rpb24gKCkgeyBjYXB0dXJlKGZpeHR1cmUpOyB9LCAnaW52YWxpZC1jYW5vbmljYWwtbWFwJyk7CiAgICAgIGVxdWFsKGZpeHR1cmUuc291cmNlLmZpcnN0Q2hpbGQuaGFzQXR0cmlidXRlKCdkYXRhLXJlYWRlci1kaXNwbGF5LWJsb2NrJyksIGZhbHNlKTsKICAgIH0pOwogICAgdGVzdCgncHJvcG9ydGlvbmFsIG1hcHBpbmcgbmV2ZXIgc3BsaXRzIGEgY2Fub25pY2FsIHN1cnJvZ2F0ZSBwYWlyJywgZnVuY3Rpb24gKCkgewogICAgICB2YXIgZml4dHVyZSA9IGJvb2soWydB8J+YgPCfmIDwn5iAWiddKSwgbm9kZSA9IGZpeHR1cmUuc291cmNlLmZpcnN0Q2hpbGQ7CiAgICAgIG5vZGUudGV4dENvbnRlbnQgPSAnQTEyMzQ1Wic7CiAgICAgIHZhciBzbmFwc2hvdCA9IGNhcHR1cmUoZml4dHVyZSksIGVudHJpZXMgPSBbXTsKICAgICAgZm9yICh2YXIgaW5kZXggPSAwOyBpbmRleCA8IDc7IGluZGV4KyspIGVudHJpZXMucHVzaChyZWdpb24oW3NsaWNlKG5vZGUsIGluZGV4LCBpbmRleCArIDEpXSwgaW5kZXgpKTsKICAgICAgdmFyIHBhZ2VzID0gc25hcHNob3QuY29sbGVjdChlbnRyaWVzLCA3KSwgaW52YWxpZCA9IG5ldyBTZXQoWzIsIDQsIDZdKTsKICAgICAgcGFnZXMuZm9yRWFjaChmdW5jdGlvbiAocGFnZSkgewogICAgICAgIHBhZ2UuZnJhZ21lbnRzLmZvckVhY2goZnVuY3Rpb24gKGZyYWdtZW50KSB7CiAgICAgICAgICBhc3NlcnQoIWludmFsaWQuaGFzKGZyYWdtZW50LnN0YXJ0KSAmJiAhaW52YWxpZC5oYXMoZnJhZ21lbnQuZW5kKSwgJ2Nhbm9uaWNhbCBzdXJyb2dhdGUgcGFpciB3YXMgc3BsaXQnKTsKICAgICAgICAgIGFzc2VydChmcmFnbWVudC5zdGFydCA8PSBmcmFnbWVudC5lbmQgJiYgZnJhZ21lbnQuZW5kIDw9IGZpeHR1cmUucGxhaW4ubGVuZ3RoLCAnaW52YWxpZCBwcm9qZWN0ZWQgcmFuZ2UnKTsKICAgICAgICB9KTsKICAgICAgfSk7CiAgICAgIGVxdWFsKHBhZ2VzWzZdLnN0YXJ0LCA3KTsgZXF1YWwocGFnZXNbNl0uZW5kLCA5KTsKICAgIH0pOwogICAgdGVzdCgnbG9uZyBjaGFwdGVyIGlzIGxpbmVhci1zaXplIGFuZCByZXRhaW5zIGV2ZXJ5IGZpbmFsIG9mZnNldCcsIGZ1bmN0aW9uICgpIHsKICAgICAgdmFyIHRleHQgPSAn6ZW/5q615q2j5paHIEFCQyDwn5iAIOS4juagt+W8j+WPmOWMluS4jeiDveaNn+WkseS9jee9ruOAgicucmVwZWF0KDI4KSwgdGV4dHMgPSBbXTsKICAgICAgZm9yICh2YXIgaW5kZXggPSAwOyBpbmRleCA8IDE1MDA7IGluZGV4KyspIHRleHRzLnB1c2goU3RyaW5nKGluZGV4KSArICc6JyArIHRleHQpOwogICAgICB2YXIgZml4dHVyZSA9IGJvb2sodGV4dHMpLCBzdGFydGVkID0gcGVyZm9ybWFuY2Uubm93KCksIHNuYXBzaG90ID0gY2FwdHVyZShmaXh0dXJlKSwgY2FwdHVyZWQgPSBwZXJmb3JtYW5jZS5ub3coKTsKICAgICAgdmFyIG5vZGVzID0gQXJyYXkuZnJvbShmaXh0dXJlLnNvdXJjZS5jaGlsZE5vZGVzKSwgZW50cmllcyA9IFtdOwogICAgICBmb3IgKHZhciBvZmZzZXQgPSAwOyBvZmZzZXQgPCBub2Rlcy5sZW5ndGg7IG9mZnNldCArPSAxMDApIGVudHJpZXMucHVzaChyZWdpb24obm9kZXMuc2xpY2Uob2Zmc2V0LCBvZmZzZXQgKyAxMDApLCBvZmZzZXQgLyAxMDApKTsKICAgICAgdmFyIHBhZ2VzID0gc25hcHNob3QuY29sbGVjdChlbnRyaWVzLCBlbnRyaWVzLmxlbmd0aCk7CiAgICAgIGVxdWFsKHBhZ2VzWzBdLnN0YXJ0LCAwKTsgZXF1YWwocGFnZXNbcGFnZXMubGVuZ3RoIC0gMV0uZW5kLCBmaXh0dXJlLnBsYWluLmxlbmd0aCk7CiAgICAgIGVxdWFsKHBhZ2VzLnJlZHVjZShmdW5jdGlvbiAodG90YWwsIHBhZ2UpIHsgcmV0dXJuIHRvdGFsICsgcGFnZS5mcmFnbWVudHMubGVuZ3RoOyB9LCAwKSwgMTUwMCk7CiAgICAgIHJldHVybiB7Y2Fub25pY2FsVXRmMTZMZW5ndGg6IGZpeHR1cmUucGxhaW4ubGVuZ3RoLCBjYXB0dXJlTXM6IGNhcHR1cmVkIC0gc3RhcnRlZCwgdG90YWxNczogcGVyZm9ybWFuY2Uubm93KCkgLSBzdGFydGVkfTsKICAgIH0pOwogICAgcmV0dXJuIHtwYXNzZWQ6IHJlc3VsdHMuZmlsdGVyKGZ1bmN0aW9uIChyZXN1bHQpIHsgcmV0dXJuIHJlc3VsdC5wYXNzZWQ7IH0pLmxlbmd0aCwKICAgICAgZmFpbGVkOiByZXN1bHRzLmZpbHRlcihmdW5jdGlvbiAocmVzdWx0KSB7IHJldHVybiAhcmVzdWx0LnBhc3NlZDsgfSkubGVuZ3RoLCByZXN1bHRzOiByZXN1bHRzLCBwaHlzaWNhbERldmljZVZlcmlmaWVkOiBmYWxzZX07CiAgfTsKfSkoKTsK
+(function () {
+  'use strict';
+
+  // Browser-DOM regression cases. Deliberately use known offsets and damaged
+  // pagination outputs as the oracle, not a second copy of the projection code.
+  window.runReaderTemplateSourceMapTests = function () {
+    var results = [], api = window.ReaderTemplateSourceMap;
+    function equal(actual, expected) {
+      if (JSON.stringify(actual) !== JSON.stringify(expected)) {
+        throw new Error('expected ' + JSON.stringify(expected) + ', got ' + JSON.stringify(actual));
+      }
+    }
+    function assert(value, message) { if (!value) throw new Error(message); }
+    function reject(callback, reason) {
+      var error;
+      try { callback(); } catch (caught) { error = caught; }
+      assert(error && error.code === 'READER_TEMPLATE_PAGINATION_INTEGRITY', 'expected integrity failure');
+      if (reason) equal(error.reason, reason);
+    }
+    function test(name, callback) {
+      var start = performance.now();
+      try { results.push({name: name, passed: true, detail: callback(), milliseconds: performance.now() - start}); }
+      catch (error) { results.push({name: name, passed: false, error: String(error.stack || error), milliseconds: performance.now() - start}); }
+    }
+    function book(texts) {
+      var source = document.createDocumentFragment(), records = new Map(), plain = '';
+      texts.forEach(function (text, index) {
+        var id = 'block-' + index, node = document.createElement('p'), start = plain.length;
+        node.setAttribute('data-reader-block', id);
+        node.setAttribute('data-reader-kind', 'paragraph');
+        node.setAttribute('data-legado-text-offset', String(start));
+        node.textContent = text;
+        source.appendChild(node);
+        plain += text + '\n';
+        records.set(id, {id: id, kind: 'paragraph', start: start, end: plain.length, text: text, canonical: true});
+      });
+      return {source: source, records: records, plain: plain};
+    }
+    function capture(fixture) { return api.capture(fixture.source, fixture.plain, fixture.records); }
+    function region(nodes, pageIndex) {
+      var node = document.createElement('div');
+      nodes.forEach(function (part) { node.appendChild(part.cloneNode(true)); });
+      return {pageIndex: pageIndex || 0, node: node};
+    }
+    function whole(fixture) { return region([fixture.source], 0); }
+    function slice(node, from, to) {
+      var nodes = [], walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT), current;
+      while ((current = walker.nextNode())) nodes.push(current);
+      function point(offset) {
+        for (var index = 0; index < nodes.length; index++) {
+          if (offset <= nodes[index].data.length) return [nodes[index], offset];
+          offset -= nodes[index].data.length;
+        }
+        throw new Error('fixture slice is outside text');
+      }
+      var start = point(from), end = point(to), range = document.createRange(), clone = node.cloneNode(false);
+      range.setStart(start[0], start[1]); range.setEnd(end[0], end[1]);
+      clone.appendChild(range.cloneContents());
+      return clone;
+    }
+    function ranges(pages) { return pages.map(function (page) { return [page.start, page.end]; }); }
+    function picture(id) {
+      var image = document.createElement('img');
+      if (id) image.setAttribute('data-legado-image-id', id);
+      image.setAttribute('src', 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="2" height="2"/%3E');
+      return image;
+    }
+
+    test('unchanged Unicode paragraphs across three pages and two regions', function () {
+      var fixture = book(['甲乙丙丁', '海😀山']), snapshot = capture(fixture);
+      var a = fixture.source.childNodes[0], b = fixture.source.childNodes[1];
+      var pages = snapshot.collect([
+        region([slice(a, 0, 2)], 0),
+        region([slice(a, 2, 4)], 1),
+        region([slice(b, 0, 1)], 1),
+        region([slice(b, 1, 4)], 2)
+      ], 3);
+      equal(ranges(pages), [[0, 2], [2, 6], [6, 10]]);
+      equal(pages[1].fragments, [{id: 'block-0', start: 2, end: 5}, {id: 'block-1', start: 5, end: 6}]);
+    });
+    test('inline nested spans preserve exact original positions', function () {
+      var fixture = book(['AB😀CD']), node = fixture.source.firstChild;
+      node.innerHTML = 'A<span>B<em>😀</em>C</span>D';
+      var snapshot = capture(fixture);
+      equal(ranges(snapshot.collect([
+        region([slice(node, 0, 2)], 0), region([slice(node, 2, 4)], 1), region([slice(node, 4, 6)], 2)
+      ], 3)), [[0, 2], [2, 4], [4, 7]]);
+    });
+    test('author insertion maps added characters without shifting surviving suffix', function () {
+      var fixture = book(['abcdef']), node = fixture.source.firstChild;
+      node.textContent = 'abc++def';
+      var snapshot = capture(fixture);
+      equal(ranges(snapshot.collect([
+        region([slice(node, 0, 3)], 0), region([slice(node, 3, 5)], 1), region([slice(node, 5, 8)], 2)
+      ], 3)), [[0, 3], [3, 3], [3, 7]]);
+    });
+    test('author deletion preserves both sides of the removed canonical gap', function () {
+      var fixture = book(['abcXYZdef']), node = fixture.source.firstChild;
+      node.textContent = 'abcdef';
+      var snapshot = capture(fixture);
+      equal(ranges(snapshot.collect([
+        region([slice(node, 0, 3)], 0), region([slice(node, 3, 6)], 1)
+      ], 2)), [[0, 3], [6, 10]]);
+    });
+    test('changed middle preserves exact prefix and suffix anchors', function () {
+      var fixture = book(['开头ABCDEFG结尾']), node = fixture.source.firstChild;
+      node.textContent = '开头改后的文字结尾';
+      var snapshot = capture(fixture);
+      equal(ranges(snapshot.collect([
+        region([slice(node, 0, 2)], 0), region([slice(node, 2, 7)], 1), region([slice(node, 7, 9)], 2)
+      ], 3)), [[0, 2], [2, 9], [9, 12]]);
+    });
+    test('reordered, deleted, inserted and copied source blocks are legal', function () {
+      var fixture = book(['甲甲', '乙乙', '丙丙']), a = fixture.source.childNodes[0], c = fixture.source.childNodes[2];
+      var added = document.createElement('p'); added.textContent = '作者新增说明';
+      fixture.source.replaceChildren(c, added, a, c.cloneNode(true));
+      var snapshot = capture(fixture);
+      var entries = Array.from(fixture.source.childNodes).map(function (node, index) { return region([node], index); });
+      equal(ranges(snapshot.collect(entries, 4)), [[6, 9], [9, 9], [0, 3], [6, 9]]);
+      assert(new Set(Array.from(fixture.source.children).map(function (node) {
+        return node.getAttribute('data-reader-display-block');
+      })).size === 4, 'source copies must get separate display identities');
+    });
+    test('nested original blocks do not count their inner text twice', function () {
+      var fixture = book(['AB', 'CD']), a = fixture.source.childNodes[0], b = fixture.source.childNodes[1];
+      a.replaceChildren(document.createTextNode('A'), b, document.createTextNode('B'));
+      var snapshot = capture(fixture), pages = snapshot.collect([whole(fixture)], 1);
+      equal(pages[0].fragments, [
+        {id: 'block-0', start: 0, end: 1}, {id: 'block-1', start: 3, end: 6}, {id: 'block-0', start: 1, end: 3}
+      ]);
+      equal(ranges(pages), [[0, 6]]);
+    });
+    test('bare and new unmarked text uses neighboring canonical anchors', function () {
+      var fixture = book(['甲乙']), first = fixture.source.firstChild;
+      fixture.source.insertBefore(document.createTextNode('新增开头'), first);
+      fixture.source.appendChild(document.createTextNode('新增结尾'));
+      var added = document.createElement('p'); added.textContent = '尾注'; fixture.source.appendChild(added);
+      var snapshot = capture(fixture);
+      var entries = Array.from(fixture.source.childNodes).map(function (node, index) { return region([node], index); });
+      equal(ranges(snapshot.collect(entries, 4)), [[0, 0], [0, 3], [3, 3], [3, 3]]);
+    });
+    test('source can replace every canonical node with author content', function () {
+      var fixture = book(['原文']), node = document.createElement('section'); node.textContent = '作者完全改写';
+      fixture.source.replaceChildren(node);
+      var snapshot = capture(fixture);
+      equal(ranges(snapshot.collect([whole(fixture)], 1)), [[0, 0]]);
+    });
+    test('capture does not wrap nodes and is mutation-idempotent', function () {
+      var fixture = book(['ABC']), node = fixture.source.firstChild;
+      node.innerHTML = 'A<span>B</span>C';
+      var nodes = Array.from(node.childNodes), snapshot = capture(fixture);
+      equal(Array.from(node.childNodes).map(function (child, index) { return child === nodes[index]; }), [true, true, true]);
+      var observer = new MutationObserver(function () {});
+      observer.observe(fixture.source, {attributes: true, subtree: true, childList: true, characterData: true});
+      var second = capture(fixture);
+      equal(observer.takeRecords().length, 0);
+      observer.disconnect();
+      equal(snapshot.collect([whole(fixture)], 1), second.collect([whole(fixture)], 1));
+    });
+    test('page-only inline wrapping and normalized text nodes remain lossless', function () {
+      var fixture = book(['abcdef']), snapshot = capture(fixture), output = whole(fixture), node = output.node.firstChild;
+      var middle = node.firstChild.splitText(2), tail = middle.splitText(2), span = document.createElement('span');
+      node.insertBefore(span, tail); span.appendChild(middle);
+      equal(ranges(snapshot.collect([output], 1)), [[0, 7]]);
+    });
+    test('deleted source images are allowed and copied image IDs become unique instances', function () {
+      var fixture = book(['前后']), node = fixture.source.firstChild, original = picture('image-0');
+      node.replaceChildren(document.createTextNode('前'), original, document.createTextNode('后'));
+      capture(fixture);
+      original.remove();
+      var one = picture('image-0'); node.appendChild(one); node.appendChild(one.cloneNode(true));
+      var snapshot = capture(fixture), images = node.querySelectorAll('img');
+      assert(images[0].getAttribute('data-reader-display-image') !== images[1].getAttribute('data-reader-display-image'), 'duplicated source image IDs need new instance IDs');
+      equal(snapshot.imageCount, 2);
+      equal(ranges(snapshot.collect([whole(fixture)], 1)), [[0, 3]]);
+    });
+    test('image-only pages and empty-chapter placeholder retain zero-width anchors', function () {
+      var fixture = book([]), figure = document.createElement('figure');
+      figure.setAttribute('data-reader-block', 'photo'); figure.appendChild(picture('image-0'));
+      fixture.source.appendChild(figure);
+      fixture.records.set('photo', {id: 'photo', kind: 'image', start: 0, end: 0, text: '', canonical: false});
+      var snapshot = capture(fixture), pages = snapshot.collect([whole(fixture)], 1);
+      equal(pages[0].fragments, [{id: 'photo', start: 0, end: 0}]);
+      var placeholder = document.createElement('p'); placeholder.textContent = '本章暂无正文';
+      placeholder.setAttribute('data-reader-block', 'empty'); fixture.source.replaceChildren(placeholder);
+      fixture.records = new Map([['empty', {id: 'empty', kind: 'placeholder', start: 0, end: 0, text: '', canonical: false}]]);
+      snapshot = capture(fixture);
+      equal(snapshot.collect([whole(fixture)], 1)[0].fragments, [{id: 'empty', start: 0, end: 0}]);
+    });
+    test('image at a deleted middle has a valid zero-width canonical anchor', function () {
+      var fixture = book(['abcXYZdef']), node = fixture.source.firstChild;
+      node.replaceChildren(document.createTextNode('abc'), picture('image-0'), document.createTextNode('def'));
+      var snapshot = capture(fixture), before = node.cloneNode(false), only = node.cloneNode(false), after = node.cloneNode(false);
+      before.appendChild(node.childNodes[0].cloneNode(true)); only.appendChild(node.childNodes[1].cloneNode(true)); after.appendChild(node.childNodes[2].cloneNode(true));
+      equal(ranges(snapshot.collect([region([before], 0), region([only], 1), region([after], 2)], 3)), [[0, 3], [6, 6], [6, 10]]);
+    });
+    test('scripts and ignored action labels do not become book text but images still count', function () {
+      var fixture = book(['前后']), node = fixture.source.firstChild, action = document.createElement('a');
+      action.setAttribute('data-legado-image-action', 'image-0'); action.appendChild(picture('image-0')); action.appendChild(document.createTextNode('查看大图'));
+      var style = document.createElement('style'); style.textContent = '.x{color:red}';
+      var script = document.createElement('script'); script.textContent = 'throw new Error("not executed")';
+      var button = document.createElement('button'); button.setAttribute('data-reader-text-ignore', ''); button.textContent = '更多';
+      node.replaceChildren(document.createTextNode('前'), action, document.createTextNode('后'), style, script, button);
+      var snapshot = capture(fixture), output = whole(fixture);
+      output.node.querySelector('button').textContent = '作者更改按钮';
+      equal(snapshot.textLength, 2); equal(snapshot.imageCount, 1);
+      equal(ranges(snapshot.collect([output], 1)), [[0, 3]]);
+    });
+    test('complete author deletion produces a valid empty snapshot', function () {
+      var fixture = book(['全部删去']), snapshot;
+      fixture.source.replaceChildren(); snapshot = capture(fixture);
+      equal(snapshot.textLength, 0);
+      equal(snapshot.collect([whole(fixture)], 2), [{start: 0, end: 0, fragments: []}, {start: 0, end: 0, fragments: []}]);
+    });
+    test('one missing character is rejected even when page positions look plausible', function () {
+      var fixture = book(['ABCDEF']), snapshot = capture(fixture), output = whole(fixture);
+      output.node.firstChild.textContent = 'ABDEF';
+      reject(function () { snapshot.collect([output], 1); }, 'text-changed');
+    });
+    test('a repeated character is rejected', function () {
+      var fixture = book(['ABCDEF']), snapshot = capture(fixture), output = whole(fixture);
+      output.node.firstChild.textContent = 'ABCCDEF';
+      reject(function () { snapshot.collect([output], 1); }, 'text-changed');
+    });
+    test('same-text paragraphs swapped after capture are rejected', function () {
+      var fixture = book(['重复句', '重复句']), snapshot = capture(fixture), output = whole(fixture);
+      output.node.insertBefore(output.node.lastChild, output.node.firstChild);
+      reject(function () { snapshot.collect([output], 1); }, 'content-order');
+    });
+    test('truncated final paragraph cannot silently commit', function () {
+      var fixture = book(['ABCDEF']), snapshot = capture(fixture);
+      reject(function () { snapshot.collect([region([slice(fixture.source.firstChild, 0, 4)], 0)], 1); }, 'missing-text');
+    });
+    test('missing final image is rejected', function () {
+      var fixture = book(['ABC']); fixture.source.firstChild.appendChild(picture('image-0'));
+      var snapshot = capture(fixture), output = whole(fixture); output.node.querySelector('img').remove();
+      reject(function () { snapshot.collect([output], 1); }, 'missing-image');
+    });
+    test('pagination duplicating an image is rejected', function () {
+      var fixture = book([]); fixture.source.appendChild(picture('image-0'));
+      var snapshot = capture(fixture), output = whole(fixture); output.node.appendChild(output.node.firstChild.cloneNode(true));
+      reject(function () { snapshot.collect([output], 1); }, 'duplicate-image');
+    });
+    test('image before its source text is rejected', function () {
+      var fixture = book(['ABC']); fixture.source.firstChild.appendChild(picture('image-0'));
+      var snapshot = capture(fixture), output = whole(fixture), p = output.node.firstChild;
+      p.insertBefore(p.lastChild, p.firstChild);
+      reject(function () { snapshot.collect([output], 1); }, 'content-order');
+    });
+    test('an output-only image cannot bypass completeness validation', function () {
+      var fixture = book(['ABC']), snapshot = capture(fixture), output = whole(fixture);
+      output.node.appendChild(picture('image-0'));
+      reject(function () { snapshot.collect([output], 1); }, 'unexpected-image');
+    });
+    test('snapshot remains immutable when source or canonical records later change', function () {
+      var fixture = book(['ABC']), snapshot = capture(fixture), output = whole(fixture);
+      fixture.source.firstChild.textContent = 'XYZ'; fixture.records.get('block-0').start = 200;
+      equal(ranges(snapshot.collect([output], 1)), [[0, 4]]);
+      reject(function () { snapshot.collect([whole(fixture)], 1); }, 'text-changed');
+    });
+    test('stale display markers are rejected', function () {
+      var fixture = book(['ABC']), snapshot = capture(fixture), output = whole(fixture);
+      output.node.firstChild.setAttribute('data-reader-display-block', 'from-another-snapshot');
+      reject(function () { snapshot.collect([output], 1); }, 'unknown-block');
+    });
+    test('invalid page order and page count are rejected', function () {
+      var fixture = book(['ABC', 'DEF']), snapshot = capture(fixture), nodes = fixture.source.childNodes;
+      reject(function () { snapshot.collect([region([nodes[0]], 1), region([nodes[1]], 0)], 2); }, 'invalid-pages');
+      reject(function () { snapshot.collect([whole(fixture)], 0); }, 'invalid-pages');
+    });
+    test('malformed canonical offsets are rejected before capture changes DOM', function () {
+      var fixture = book(['ABC']); fixture.records.get('block-0').start = 1;
+      reject(function () { capture(fixture); }, 'invalid-canonical-map');
+      equal(fixture.source.firstChild.hasAttribute('data-reader-display-block'), false);
+    });
+    test('proportional mapping never splits a canonical surrogate pair', function () {
+      var fixture = book(['A😀😀😀Z']), node = fixture.source.firstChild;
+      node.textContent = 'A12345Z';
+      var snapshot = capture(fixture), entries = [];
+      for (var index = 0; index < 7; index++) entries.push(region([slice(node, index, index + 1)], index));
+      var pages = snapshot.collect(entries, 7), invalid = new Set([2, 4, 6]);
+      pages.forEach(function (page) {
+        page.fragments.forEach(function (fragment) {
+          assert(!invalid.has(fragment.start) && !invalid.has(fragment.end), 'canonical surrogate pair was split');
+          assert(fragment.start <= fragment.end && fragment.end <= fixture.plain.length, 'invalid projected range');
+        });
+      });
+      equal(pages[6].start, 7); equal(pages[6].end, 9);
+    });
+    test('long chapter is linear-size and retains every final offset', function () {
+      var text = '长段正文 ABC 😀 与样式变化不能损失位置。'.repeat(28), texts = [];
+      for (var index = 0; index < 1500; index++) texts.push(String(index) + ':' + text);
+      var fixture = book(texts), started = performance.now(), snapshot = capture(fixture), captured = performance.now();
+      var nodes = Array.from(fixture.source.childNodes), entries = [];
+      for (var offset = 0; offset < nodes.length; offset += 100) entries.push(region(nodes.slice(offset, offset + 100), offset / 100));
+      var pages = snapshot.collect(entries, entries.length);
+      equal(pages[0].start, 0); equal(pages[pages.length - 1].end, fixture.plain.length);
+      equal(pages.reduce(function (total, page) { return total + page.fragments.length; }, 0), 1500);
+      return {canonicalUtf16Length: fixture.plain.length, captureMs: captured - started, totalMs: performance.now() - started};
+    });
+    return {passed: results.filter(function (result) { return result.passed; }).length,
+      failed: results.filter(function (result) { return !result.passed; }).length, results: results, physicalDeviceVerified: false};
+  };
+})();

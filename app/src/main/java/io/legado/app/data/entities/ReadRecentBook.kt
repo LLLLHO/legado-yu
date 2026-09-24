@@ -1,1 +1,11 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkVudGl0eQppbXBvcnQgYW5kcm9pZHgucm9vbS5QcmltYXJ5S2V5CgpARW50aXR5KHRhYmxlTmFtZSA9ICJyZWFkUmVjZW50Qm9va3MiKQpkYXRhIGNsYXNzIFJlYWRSZWNlbnRCb29rKAogICAgQFByaW1hcnlLZXkKICAgIHZhbCBib29rVXJsOiBTdHJpbmcsCiAgICB2YWwgbGFzdFJlYWQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQopCg==
+package io.legado.app.data.entities
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "readRecentBooks")
+data class ReadRecentBook(
+    @PrimaryKey
+    val bookUrl: String,
+    val lastRead: Long = System.currentTimeMillis()
+)

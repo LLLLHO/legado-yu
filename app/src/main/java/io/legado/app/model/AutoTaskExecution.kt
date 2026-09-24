@@ -1,1 +1,138 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLlRpbWVvdXRDYW5jZWxsYXRpb25FeGNlcHRpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jdXJyZW50Q29yb3V0aW5lQ29udGV4dAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmVuc3VyZUFjdGl2ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMuTXV0ZXgKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zeW5jLndpdGhMb2NrCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aFRpbWVvdXQKCmVudW0gY2xhc3MgQXV0b1Rhc2tSdW5TdGF0dXMgewogICAgU1VDQ0VTUywKICAgIE5PX0FDVElPTiwKICAgIElOVkFMSUQsCiAgICBGQUlMRUQsCiAgICBUSU1FRF9PVVQKfQoKZGF0YSBjbGFzcyBBdXRvVGFza0FjdGlvblJlc3VsdCgKICAgIHZhbCBoYW5kbGVkOiBCb29sZWFuLAogICAgdmFsIHN1bW1hcmllczogTGlzdDxTdHJpbmc+ID0gZW1wdHlMaXN0KCksCiAgICB2YWwgZGV0YWlsOiBTdHJpbmc/ID0gbnVsbAopCgpkYXRhIGNsYXNzIEF1dG9UYXNrUnVuUmVzdWx0KAogICAgdmFsIHJ1bGVJZDogU3RyaW5nLAogICAgdmFsIHN0YXR1czogQXV0b1Rhc2tSdW5TdGF0dXMsCiAgICB2YWwgc3RhcnRlZEF0OiBMb25nLAogICAgdmFsIGZpbmlzaGVkQXQ6IExvbmcsCiAgICB2YWwgc3VtbWFyaWVzOiBMaXN0PFN0cmluZz4gPSBlbXB0eUxpc3QoKSwKICAgIHZhbCBkZXRhaWw6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIGVycm9yOiBTdHJpbmc/ID0gbnVsbAopIHsKICAgIHZhbCBkdXJhdGlvbk1zOiBMb25nIGdldCgpID0gKGZpbmlzaGVkQXQgLSBzdGFydGVkQXQpLmNvZXJjZUF0TGVhc3QoMEwpCn0KCmZ1biBpbnRlcmZhY2UgQXV0b1Rhc2tTY3JpcHRFeGVjdXRvciB7CiAgICBzdXNwZW5kIGZ1biBleGVjdXRlKHJ1bGU6IEF1dG9UYXNrUnVsZSk6IEFueT8KfQoKZnVuIGludGVyZmFjZSBBdXRvVGFza0FjdGlvbkhhbmRsZXIgewogICAgc3VzcGVuZCBmdW4gaGFuZGxlKAogICAgICAgIHJ1bGU6IEF1dG9UYXNrUnVsZSwKICAgICAgICB2YWx1ZTogQW55PywKICAgICAgICBsb2dnZXI6IChTdHJpbmcpIC0+IFVuaXQKICAgICk6IEF1dG9UYXNrQWN0aW9uUmVzdWx0Cn0KCi8qKgogKiBSdW5zIG9uZSB0YXNrIGF0IGEgdGltZS4gVGhlIGNvbnNlcnZhdGl2ZSBnbG9iYWwgbG9jayBpcyBpbnRlbnRpb25hbDogYWxsCiAqIGJ1aWx0LWluIGFjdGlvbnMgbWF5IHRvdWNoIGJvb2tzLCBhbmQgc2VyaWFsaXppbmcgaGVyZSBwcmV2ZW50cyB0d28gcmVmcmVzaAogKiBvcGVyYXRpb25zIGZyb20gcmFjaW5nIG9uIHRoZSBzYW1lIGNoYXB0ZXIgdGFibGUuCiAqLwpjbGFzcyBBdXRvVGFza0V4ZWN1dGlvbkNvb3JkaW5hdG9yKAogICAgcHJpdmF0ZSB2YWwgc2NyaXB0RXhlY3V0b3I6IEF1dG9UYXNrU2NyaXB0RXhlY3V0b3IsCiAgICBwcml2YXRlIHZhbCBhY3Rpb25IYW5kbGVyOiBBdXRvVGFza0FjdGlvbkhhbmRsZXIsCiAgICBwcml2YXRlIHZhbCBub3c6ICgpIC0+IExvbmcgPSBTeXN0ZW06OmN1cnJlbnRUaW1lTWlsbGlzLAogICAgcHJpdmF0ZSB2YWwgZXhlY3V0aW9uTG9jazogTXV0ZXggPSBNdXRleCgpCikgewogICAgc3VzcGVuZCBmdW4gcnVuKAogICAgICAgIHJ1bGU6IEF1dG9UYXNrUnVsZSwKICAgICAgICB0aW1lb3V0TXM6IExvbmcgPSBERUZBVUxUX1RJTUVPVVRfTVMsCiAgICAgICAgbG9nZ2VyOiAoU3RyaW5nKSAtPiBVbml0ID0ge30KICAgICk6IEF1dG9UYXNrUnVuUmVzdWx0IHsKICAgICAgICB2YWwgc3RhcnRlZEF0ID0gbm93KCkKICAgICAgICB2YWwgdmFsaWRhdGlvbiA9IEF1dG9UYXNrUnVsZVZhbGlkYXRvci52YWxpZGF0ZShydWxlKQogICAgICAgIGlmICh2YWxpZGF0aW9uLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICB2YWwgZmluaXNoZWRBdCA9IG5vdygpCiAgICAgICAgICAgIHJldHVybiBBdXRvVGFza1J1blJlc3VsdCgKICAgICAgICAgICAgICAgIHJ1bGVJZCA9IHJ1bGUuaWQsCiAgICAgICAgICAgICAgICBzdGF0dXMgPSBBdXRvVGFza1J1blN0YXR1cy5JTlZBTElELAogICAgICAgICAgICAgICAgc3RhcnRlZEF0ID0gc3RhcnRlZEF0LAogICAgICAgICAgICAgICAgZmluaXNoZWRBdCA9IGZpbmlzaGVkQXQsCiAgICAgICAgICAgICAgICBlcnJvciA9IHZhbGlkYXRpb24uam9pblRvU3RyaW5nKCIsIikgeyAiJHtpdC5maWVsZH06JHtpdC5jb2RlfSIgfQogICAgICAgICAgICApCiAgICAgICAgfQoKICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgZXhlY3V0aW9uTG9jay53aXRoTG9jayB7CiAgICAgICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgICAgICB2YWwgZWZmZWN0aXZlUnVsZSA9IHJ1bGUuY29weShzY3JpcHQgPSBydWxlLm5vcm1hbGl6ZWRTY3JpcHQoKSkKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGFjdGlvblJlc3VsdCA9IHdpdGhUaW1lb3V0KHRpbWVvdXRNcy5jb2VyY2VJbihNSU5fVElNRU9VVF9NUywgTUFYX1RJTUVPVVRfTVMpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHZhbHVlID0gc2NyaXB0RXhlY3V0b3IuZXhlY3V0ZShlZmZlY3RpdmVSdWxlKQogICAgICAgICAgICAgICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgICAgICAgICAgICAgIGFjdGlvbkhhbmRsZXIuaGFuZGxlKGVmZmVjdGl2ZVJ1bGUsIHZhbHVlLCBsb2dnZXIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHZhbCBmaW5pc2hlZEF0ID0gbm93KCkKICAgICAgICAgICAgICAgICAgICBBdXRvVGFza1J1blJlc3VsdCgKICAgICAgICAgICAgICAgICAgICAgICAgcnVsZUlkID0gcnVsZS5pZCwKICAgICAgICAgICAgICAgICAgICAgICAgc3RhdHVzID0gaWYgKGFjdGlvblJlc3VsdC5oYW5kbGVkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBBdXRvVGFza1J1blN0YXR1cy5TVUNDRVNTCiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBBdXRvVGFza1J1blN0YXR1cy5OT19BQ1RJT04KICAgICAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICAgICAgc3RhcnRlZEF0ID0gc3RhcnRlZEF0LAogICAgICAgICAgICAgICAgICAgICAgICBmaW5pc2hlZEF0ID0gZmluaXNoZWRBdCwKICAgICAgICAgICAgICAgICAgICAgICAgc3VtbWFyaWVzID0gYWN0aW9uUmVzdWx0LnN1bW1hcmllcy50YWtlKE1BWF9TVU1NQVJJRVMpLAogICAgICAgICAgICAgICAgICAgICAgICBkZXRhaWwgPSBhY3Rpb25SZXN1bHQuZGV0YWlsPy50YWtlKE1BWF9ERVRBSUxfTEVOR1RIKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yOiBUaW1lb3V0Q2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGZpbmlzaGVkQXQgPSBub3coKQogICAgICAgICAgICAgICAgICAgIEF1dG9UYXNrUnVuUmVzdWx0KAogICAgICAgICAgICAgICAgICAgICAgICBydWxlSWQgPSBydWxlLmlkLAogICAgICAgICAgICAgICAgICAgICAgICBzdGF0dXMgPSBBdXRvVGFza1J1blN0YXR1cy5USU1FRF9PVVQsCiAgICAgICAgICAgICAgICAgICAgICAgIHN0YXJ0ZWRBdCA9IHN0YXJ0ZWRBdCwKICAgICAgICAgICAgICAgICAgICAgICAgZmluaXNoZWRBdCA9IGZpbmlzaGVkQXQsCiAgICAgICAgICAgICAgICAgICAgICAgIGVycm9yID0gZXJyb3IubWVzc2FnZSA/OiAidGFzayB0aW1lZCBvdXQiCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfSBjYXRjaCAoZXJyb3I6IENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIC8vIFN0cnVjdHVyZWQgY2FuY2VsbGF0aW9uIGJlbG9uZ3MgdG8gdGhlIGNhbGxlci4gRG8gbm90IHR1cm4KICAgICAgICAgICAgICAgICAgICAvLyBhIHN0b3BwZWQgc2VydmljZSBpbnRvIGEgc3VjY2Vzc2Z1bC9mYWlsZWQgdGFzayByZWNvcmQuCiAgICAgICAgICAgICAgICAgICAgdGhyb3cgZXJyb3IKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgZmluaXNoZWRBdCA9IG5vdygpCiAgICAgICAgICAgICAgICAgICAgQXV0b1Rhc2tSdW5SZXN1bHQoCiAgICAgICAgICAgICAgICAgICAgICAgIHJ1bGVJZCA9IHJ1bGUuaWQsCiAgICAgICAgICAgICAgICAgICAgICAgIHN0YXR1cyA9IEF1dG9UYXNrUnVuU3RhdHVzLkZBSUxFRCwKICAgICAgICAgICAgICAgICAgICAgICAgc3RhcnRlZEF0ID0gc3RhcnRlZEF0LAogICAgICAgICAgICAgICAgICAgICAgICBmaW5pc2hlZEF0ID0gZmluaXNoZWRBdCwKICAgICAgICAgICAgICAgICAgICAgICAgZXJyb3IgPSAoZXJyb3IubWVzc2FnZSA/OiBlcnJvci50b1N0cmluZygpKS50YWtlKE1BWF9ERVRBSUxfTEVOR1RIKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGVycm9yOiBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgdGhyb3cgZXJyb3IKICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIERFRkFVTFRfVElNRU9VVF9NUyA9IDIgKiA2MF8wMDBMCiAgICAgICAgY29uc3QgdmFsIE1JTl9USU1FT1VUX01TID0gMV8wMDBMCiAgICAgICAgY29uc3QgdmFsIE1BWF9USU1FT1VUX01TID0gMTAgKiA2MF8wMDBMCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1NVTU1BUklFUyA9IDY0CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0RFVEFJTF9MRU5HVEggPSA0XzAwMAogICAgfQp9Cg==
+package io.legado.app.model
+
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.TimeoutCancellationException
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withTimeout
+
+enum class AutoTaskRunStatus {
+    SUCCESS,
+    NO_ACTION,
+    INVALID,
+    FAILED,
+    TIMED_OUT
+}
+
+data class AutoTaskActionResult(
+    val handled: Boolean,
+    val summaries: List<String> = emptyList(),
+    val detail: String? = null
+)
+
+data class AutoTaskRunResult(
+    val ruleId: String,
+    val status: AutoTaskRunStatus,
+    val startedAt: Long,
+    val finishedAt: Long,
+    val summaries: List<String> = emptyList(),
+    val detail: String? = null,
+    val error: String? = null
+) {
+    val durationMs: Long get() = (finishedAt - startedAt).coerceAtLeast(0L)
+}
+
+fun interface AutoTaskScriptExecutor {
+    suspend fun execute(rule: AutoTaskRule): Any?
+}
+
+fun interface AutoTaskActionHandler {
+    suspend fun handle(
+        rule: AutoTaskRule,
+        value: Any?,
+        logger: (String) -> Unit
+    ): AutoTaskActionResult
+}
+
+/**
+ * Runs one task at a time. The conservative global lock is intentional: all
+ * built-in actions may touch books, and serializing here prevents two refresh
+ * operations from racing on the same chapter table.
+ */
+class AutoTaskExecutionCoordinator(
+    private val scriptExecutor: AutoTaskScriptExecutor,
+    private val actionHandler: AutoTaskActionHandler,
+    private val now: () -> Long = System::currentTimeMillis,
+    private val executionLock: Mutex = Mutex()
+) {
+    suspend fun run(
+        rule: AutoTaskRule,
+        timeoutMs: Long = DEFAULT_TIMEOUT_MS,
+        logger: (String) -> Unit = {}
+    ): AutoTaskRunResult {
+        val startedAt = now()
+        val validation = AutoTaskRuleValidator.validate(rule)
+        if (validation.isNotEmpty()) {
+            val finishedAt = now()
+            return AutoTaskRunResult(
+                ruleId = rule.id,
+                status = AutoTaskRunStatus.INVALID,
+                startedAt = startedAt,
+                finishedAt = finishedAt,
+                error = validation.joinToString(",") { "${it.field}:${it.code}" }
+            )
+        }
+
+        return try {
+            executionLock.withLock {
+                currentCoroutineContext().ensureActive()
+                val effectiveRule = rule.copy(script = rule.normalizedScript())
+                try {
+                    val actionResult = withTimeout(timeoutMs.coerceIn(MIN_TIMEOUT_MS, MAX_TIMEOUT_MS)) {
+                        currentCoroutineContext().ensureActive()
+                        val value = scriptExecutor.execute(effectiveRule)
+                        currentCoroutineContext().ensureActive()
+                        actionHandler.handle(effectiveRule, value, logger)
+                    }
+                    val finishedAt = now()
+                    AutoTaskRunResult(
+                        ruleId = rule.id,
+                        status = if (actionResult.handled) {
+                            AutoTaskRunStatus.SUCCESS
+                        } else {
+                            AutoTaskRunStatus.NO_ACTION
+                        },
+                        startedAt = startedAt,
+                        finishedAt = finishedAt,
+                        summaries = actionResult.summaries.take(MAX_SUMMARIES),
+                        detail = actionResult.detail?.take(MAX_DETAIL_LENGTH)
+                    )
+                } catch (error: TimeoutCancellationException) {
+                    val finishedAt = now()
+                    AutoTaskRunResult(
+                        ruleId = rule.id,
+                        status = AutoTaskRunStatus.TIMED_OUT,
+                        startedAt = startedAt,
+                        finishedAt = finishedAt,
+                        error = error.message ?: "task timed out"
+                    )
+                } catch (error: CancellationException) {
+                    // Structured cancellation belongs to the caller. Do not turn
+                    // a stopped service into a successful/failed task record.
+                    throw error
+                } catch (error: Throwable) {
+                    val finishedAt = now()
+                    AutoTaskRunResult(
+                        ruleId = rule.id,
+                        status = AutoTaskRunStatus.FAILED,
+                        startedAt = startedAt,
+                        finishedAt = finishedAt,
+                        error = (error.message ?: error.toString()).take(MAX_DETAIL_LENGTH)
+                    )
+                }
+            }
+        } catch (error: CancellationException) {
+            throw error
+        }
+    }
+
+    companion object {
+        const val DEFAULT_TIMEOUT_MS = 2 * 60_000L
+        const val MIN_TIMEOUT_MS = 1_000L
+        const val MAX_TIMEOUT_MS = 10 * 60_000L
+        private const val MAX_SUMMARIES = 64
+        private const val MAX_DETAIL_LENGTH = 4_000
+    }
+}

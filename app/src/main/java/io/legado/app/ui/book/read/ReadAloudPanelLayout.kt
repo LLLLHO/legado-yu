@@ -1,1 +1,28 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKb2JqZWN0IFJlYWRBbG91ZFBhbmVsTGF5b3V0IHsKCiAgICBmdW4gcGxheWJhY2tUYXJnZXRDaGFuZ2VkKAogICAgICAgIGN1cnJlbnRDdWVJbmRleDogSW50LAogICAgICAgIGN1cnJlbnRDaGFwdGVySW5kZXg6IEludCwKICAgICAgICBjdXJyZW50UGxhbktleTogU3RyaW5nLAogICAgICAgIG5leHRDdWVJbmRleDogSW50LAogICAgICAgIG5leHRDaGFwdGVySW5kZXg6IEludCwKICAgICAgICBuZXh0UGxhbktleTogU3RyaW5nCiAgICApOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gY3VycmVudEN1ZUluZGV4ICE9IG5leHRDdWVJbmRleCB8fAogICAgICAgICAgICAgICAgY3VycmVudENoYXB0ZXJJbmRleCAhPSBuZXh0Q2hhcHRlckluZGV4IHx8CiAgICAgICAgICAgICAgICBjdXJyZW50UGxhbktleSAhPSBuZXh0UGxhbktleQogICAgfQoKICAgIGZ1biBjZW50ZXJlZFNjcm9sbERlbHRhKAogICAgICAgIHZpZXdwb3J0U3RhcnRPZmZzZXQ6IEludCwKICAgICAgICB2aWV3cG9ydEVuZE9mZnNldDogSW50LAogICAgICAgIGl0ZW1PZmZzZXQ6IEludCwKICAgICAgICBpdGVtU2l6ZTogSW50CiAgICApOiBGbG9hdCB7CiAgICAgICAgdmFsIHZpZXdwb3J0Q2VudGVyID0gKHZpZXdwb3J0U3RhcnRPZmZzZXQgKyB2aWV3cG9ydEVuZE9mZnNldCkgLyAyZgogICAgICAgIHZhbCBpdGVtQ2VudGVyID0gaXRlbU9mZnNldCArIGl0ZW1TaXplLmNvZXJjZUF0TGVhc3QoMCkgLyAyZgogICAgICAgIHJldHVybiBpdGVtQ2VudGVyIC0gdmlld3BvcnRDZW50ZXIKICAgIH0KfQo=
+package io.legado.app.ui.book.read
+
+object ReadAloudPanelLayout {
+
+    fun playbackTargetChanged(
+        currentCueIndex: Int,
+        currentChapterIndex: Int,
+        currentPlanKey: String,
+        nextCueIndex: Int,
+        nextChapterIndex: Int,
+        nextPlanKey: String
+    ): Boolean {
+        return currentCueIndex != nextCueIndex ||
+                currentChapterIndex != nextChapterIndex ||
+                currentPlanKey != nextPlanKey
+    }
+
+    fun centeredScrollDelta(
+        viewportStartOffset: Int,
+        viewportEndOffset: Int,
+        itemOffset: Int,
+        itemSize: Int
+    ): Float {
+        val viewportCenter = (viewportStartOffset + viewportEndOffset) / 2f
+        val itemCenter = itemOffset + itemSize.coerceAtLeast(0) / 2f
+        return itemCenter - viewportCenter
+    }
+}

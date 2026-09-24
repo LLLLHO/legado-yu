@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUubGF5b3V0LkVwdWJSZWFkZXJDaHJvbWVEYXRhCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZS5FcHViUmVhZGVyVGVtcGxhdGUKCi8qKiBJZ25vcmUgZmllbGRzIG9ubHkgZm9yIGFuIGV4YWN0IGJ1bmRsZWQgc291cmNlIHRoYXQgbmV2ZXIgcmVhZHMgdGhvc2UgZmllbGRzLiAqLwppbnRlcm5hbCBvYmplY3QgRXB1YlRlbXBsYXRlRmllbGRQb2xpY3kgewogICAgcHJpdmF0ZSB2YWwgY2xvY2sgPSBSZWdleCgiKFswMV0/XFxkfDJbMC0zXSlbOu+8ml0oWzAtNV1cXGQpIikKCiAgICBmdW4gcmVuZGVyZWRGaWVsZHMoCiAgICAgICAgdGVtcGxhdGU6IEVwdWJSZWFkZXJUZW1wbGF0ZT8sCiAgICAgICAgcmV2aWV3ZWQ6IEVwdWJSZWFkZXJUZW1wbGF0ZT8sCiAgICAgICAgZGF0YTogRXB1YlJlYWRlckNocm9tZURhdGEKICAgICk6IEVwdWJSZWFkZXJDaHJvbWVEYXRhIHsKICAgICAgICBpZiAodGVtcGxhdGUgPT0gbnVsbCB8fCByZXZpZXdlZD8uaWQgIWluIHNldE9mKCJidWlsdGluLmFzdWthX3N5bmMiLCAiYnVpbHRpbi5sb3JkX29mX215c3RlcmllcyIpIHx8CiAgICAgICAgICAgICFFcHViVGVtcGxhdGVGcmFtZVBvbGljeS5zdXBwb3J0cyh0ZW1wbGF0ZSwgcmV2aWV3ZWQpCiAgICAgICAgKSByZXR1cm4gZGF0YQogICAgICAgIHZhbCB0aW1lID0gaWYgKHJldmlld2VkPy5pZCA9PSAiYnVpbHRpbi5sb3JkX29mX215c3RlcmllcyIpIHsKICAgICAgICAgICAgLy8gS2VlcCBhbGwgcmVuZGVyZXJzIGFuZCBwZXJzaXN0ZWQgcGl4ZWxzIG9uIHRoZSBzYW1lIGNsb2NrIGJ1Y2tldC4KICAgICAgICAgICAgLy8gQSBtaW51dGUgdGljayBtdXN0IG5vdCBkaXNjYXJkIHRoZSBzdXJyb3VuZGluZyBwYWdlIHNuYXBzaG90cy4KICAgICAgICAgICAgY2xvY2subWF0Y2hFbnRpcmUoZGF0YS50aW1lTGFiZWwudHJpbSgpKT8ubGV0IHsgbWF0Y2ggLT4KICAgICAgICAgICAgICAgIHZhbCBob3VyID0gbWF0Y2guZ3JvdXBWYWx1ZXNbMV0ucGFkU3RhcnQoMiwgJzAnKQogICAgICAgICAgICAgICAgdmFsIG1pbnV0ZSA9IChtYXRjaC5ncm91cFZhbHVlc1syXS50b0ludCgpIC8gMTUgKiAxNSkudG9TdHJpbmcoKS5wYWRTdGFydCgyLCAnMCcpCiAgICAgICAgICAgICAgICAiJGhvdXI6JG1pbnV0ZSIKICAgICAgICAgICAgfSA/OiBkYXRhLnRpbWVMYWJlbAogICAgICAgIH0gZWxzZSAiIgogICAgICAgIHJldHVybiBkYXRhLmNvcHkodGltZUxhYmVsID0gdGltZSwgYmF0dGVyeUxhYmVsID0gIiIsIGJhdHRlcnlQZXJjZW50YWdlTGFiZWwgPSAiIikKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import io.legado.app.model.localBook.epubcore.layout.EpubReaderChromeData
+import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplate
+
+/** Ignore fields only for an exact bundled source that never reads those fields. */
+internal object EpubTemplateFieldPolicy {
+    private val clock = Regex("([01]?\\d|2[0-3])[:：]([0-5]\\d)")
+
+    fun renderedFields(
+        template: EpubReaderTemplate?,
+        reviewed: EpubReaderTemplate?,
+        data: EpubReaderChromeData
+    ): EpubReaderChromeData {
+        if (template == null || reviewed?.id !in setOf("builtin.asuka_sync", "builtin.lord_of_mysteries") ||
+            !EpubTemplateFramePolicy.supports(template, reviewed)
+        ) return data
+        val time = if (reviewed?.id == "builtin.lord_of_mysteries") {
+            // Keep all renderers and persisted pixels on the same clock bucket.
+            // A minute tick must not discard the surrounding page snapshots.
+            clock.matchEntire(data.timeLabel.trim())?.let { match ->
+                val hour = match.groupValues[1].padStart(2, '0')
+                val minute = (match.groupValues[2].toInt() / 15 * 15).toString().padStart(2, '0')
+                "$hour:$minute"
+            } ?: data.timeLabel
+        } else ""
+        return data.copy(timeLabel = time, batteryLabel = "", batteryPercentageLabel = "")
+    }
+}

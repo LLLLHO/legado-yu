@@ -1,1 +1,57 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBvYmplY3QgRXB1YkRpcmVjdEFjdGl2YXRpb25WaXN1YWxQb2xpY3kgewoKICAgIGZ1biBjYW5OYXZpZ2F0ZSgKICAgICAgICByZXF1aXJlc1ZpZXdwb3J0Q29udGVudDogQm9vbGVhbiwKICAgICAgICByZXF1aXJlc1JlbmRlcmFibGVDb250ZW50OiBCb29sZWFuLAogICAgICAgIGhhc1JlbmRlcmFibGVDb250ZW50OiBCb29sZWFuLAogICAgICAgIGhhc1ZpZXdwb3J0Q29udGVudDogQm9vbGVhbiwKICAgICAgICBleHBlY3RlZFBhZ2VJbmRleDogSW50LAogICAgICAgIGFjdHVhbFBhZ2VJbmRleDogSW50CiAgICApOiBCb29sZWFuIHsKICAgICAgICAvLyBBdXRob3JlZCBFUFVCcyBjYW4gZGVsaWJlcmF0ZWx5IGNvbnRhaW4gYmxhbmsgY29sdW1ucyBvciBpbWFnZS1vbmx5IHBhZ2VzCiAgICAgICAgLy8gd2hvc2UgYnl0ZXMgYXJyaXZlIGxhdGVyLiBUaGVpciBsb2dpY2FsIG5hdmlnYXRpb24gbXVzdCByZW1haW4gYXZhaWxhYmxlLgogICAgICAgIHJldHVybiBpZiAocmVxdWlyZXNWaWV3cG9ydENvbnRlbnQpIHsKICAgICAgICAgICAgY2FuQ29tbWl0KAogICAgICAgICAgICAgICAgcmVxdWlyZXNSZW5kZXJhYmxlQ29udGVudCwgaGFzUmVuZGVyYWJsZUNvbnRlbnQsIGhhc1ZpZXdwb3J0Q29udGVudCwKICAgICAgICAgICAgICAgIGV4cGVjdGVkUGFnZUluZGV4LCBhY3R1YWxQYWdlSW5kZXgKICAgICAgICAgICAgKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGhhc1N0YWJsZVRhcmdldFBhZ2UoCiAgICAgICAgICAgICAgICByZXF1aXJlc1JlbmRlcmFibGVDb250ZW50LCBoYXNSZW5kZXJhYmxlQ29udGVudCwKICAgICAgICAgICAgICAgIGV4cGVjdGVkUGFnZUluZGV4LCBhY3R1YWxQYWdlSW5kZXgKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gaGFzU3RhYmxlVGFyZ2V0UGFnZSgKICAgICAgICByZXF1aXJlc1JlbmRlcmFibGVDb250ZW50OiBCb29sZWFuLAogICAgICAgIGhhc1JlbmRlcmFibGVDb250ZW50OiBCb29sZWFuLAogICAgICAgIGV4cGVjdGVkUGFnZUluZGV4OiBJbnQsCiAgICAgICAgYWN0dWFsUGFnZUluZGV4OiBJbnQKICAgICk6IEJvb2xlYW4gewogICAgICAgIGlmIChleHBlY3RlZFBhZ2VJbmRleCAhPSBhY3R1YWxQYWdlSW5kZXgpIHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiBFcHViRGlyZWN0UmVuZGVyYWJsZUNvbnRlbnRQb2xpY3kuY2FuQWN0aXZhdGUoCiAgICAgICAgICAgIHJlcXVpcmVzUmVuZGVyYWJsZUNvbnRlbnQsCiAgICAgICAgICAgIGhhc1JlbmRlcmFibGVDb250ZW50CiAgICAgICAgKQogICAgfQoKICAgIGZ1biBjYW5Db21taXQoCiAgICAgICAgcmVxdWlyZXNSZW5kZXJhYmxlQ29udGVudDogQm9vbGVhbiwKICAgICAgICBoYXNSZW5kZXJhYmxlQ29udGVudDogQm9vbGVhbiwKICAgICAgICBoYXNWaWV3cG9ydENvbnRlbnQ6IEJvb2xlYW4sCiAgICAgICAgZXhwZWN0ZWRQYWdlSW5kZXg6IEludCwKICAgICAgICBhY3R1YWxQYWdlSW5kZXg6IEludAogICAgKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKCFoYXNTdGFibGVUYXJnZXRQYWdlKAogICAgICAgICAgICAgICAgcmVxdWlyZXNSZW5kZXJhYmxlQ29udGVudCA9IHJlcXVpcmVzUmVuZGVyYWJsZUNvbnRlbnQsCiAgICAgICAgICAgICAgICBoYXNSZW5kZXJhYmxlQ29udGVudCA9IGhhc1JlbmRlcmFibGVDb250ZW50LAogICAgICAgICAgICAgICAgZXhwZWN0ZWRQYWdlSW5kZXggPSBleHBlY3RlZFBhZ2VJbmRleCwKICAgICAgICAgICAgICAgIGFjdHVhbFBhZ2VJbmRleCA9IGFjdHVhbFBhZ2VJbmRleAogICAgICAgICAgICApCiAgICAgICAgKSByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gIXJlcXVpcmVzUmVuZGVyYWJsZUNvbnRlbnQgfHwgaGFzVmlld3BvcnRDb250ZW50CiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+internal object EpubDirectActivationVisualPolicy {
+
+    fun canNavigate(
+        requiresViewportContent: Boolean,
+        requiresRenderableContent: Boolean,
+        hasRenderableContent: Boolean,
+        hasViewportContent: Boolean,
+        expectedPageIndex: Int,
+        actualPageIndex: Int
+    ): Boolean {
+        // Authored EPUBs can deliberately contain blank columns or image-only pages
+        // whose bytes arrive later. Their logical navigation must remain available.
+        return if (requiresViewportContent) {
+            canCommit(
+                requiresRenderableContent, hasRenderableContent, hasViewportContent,
+                expectedPageIndex, actualPageIndex
+            )
+        } else {
+            hasStableTargetPage(
+                requiresRenderableContent, hasRenderableContent,
+                expectedPageIndex, actualPageIndex
+            )
+        }
+    }
+
+    fun hasStableTargetPage(
+        requiresRenderableContent: Boolean,
+        hasRenderableContent: Boolean,
+        expectedPageIndex: Int,
+        actualPageIndex: Int
+    ): Boolean {
+        if (expectedPageIndex != actualPageIndex) return false
+        return EpubDirectRenderableContentPolicy.canActivate(
+            requiresRenderableContent,
+            hasRenderableContent
+        )
+    }
+
+    fun canCommit(
+        requiresRenderableContent: Boolean,
+        hasRenderableContent: Boolean,
+        hasViewportContent: Boolean,
+        expectedPageIndex: Int,
+        actualPageIndex: Int
+    ): Boolean {
+        if (!hasStableTargetPage(
+                requiresRenderableContent = requiresRenderableContent,
+                hasRenderableContent = hasRenderableContent,
+                expectedPageIndex = expectedPageIndex,
+                actualPageIndex = actualPageIndex
+            )
+        ) return false
+        return !requiresRenderableContent || hasViewportContent
+    }
+}

@@ -1,1 +1,13 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5hbmltYXRpb25zCgppbXBvcnQgYW5kcm9pZC5hbmltYXRpb24uQW5pbWF0b3IKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CgovKioKICogYWRhcHRlciBpdGVtIOWKqOeUuwogKi8KaW50ZXJmYWNlIEJhc2VBbmltYXRpb24gewoKICAgIGZ1biBnZXRBbmltYXRvcnModmlldzogVmlldyk6IEFycmF5PEFuaW1hdG9yPgoKfQo=
+package io.legado.app.base.adapter.animations
+
+import android.animation.Animator
+import android.view.View
+
+/**
+ * adapter item 动画
+ */
+interface BaseAnimation {
+
+    fun getAnimators(view: View): Array<Animator>
+
+}

@@ -1,1 +1,90 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgY29tLnNjcmlwdC5TY3JpcHRCaW5kaW5ncwppbXBvcnQgY29tLnNjcmlwdC5yaGluby5SaGlub1NjcmlwdEVuZ2luZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUmVwbGFjZUJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLlJlZ2V4VGltZW91dEV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLkNyYXNoSGFuZGxlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLlJlZ2V4SnNFeHRlbnNpb25zCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29yb3V0aW5lLkNvcm91dGluZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzLklPCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRXhwZXJpbWVudGFsQ29yb3V0aW5lc0FwaQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnJ1bkJsb2NraW5nCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc2VsZWN0cy5vblRpbWVvdXQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zZWxlY3RzLnNlbGVjdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN1c3BlbmRDYW5jZWxsYWJsZUNvcm91dGluZQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBrb3RsaW4uY29yb3V0aW5lcy5yZXN1bWUKaW1wb3J0IGtvdGxpbi5jb3JvdXRpbmVzLnJlc3VtZVdpdGhFeGNlcHRpb24KCnByaXZhdGUgdmFsIGhhbmRsZXIgYnkgbGF6eSB7IGJ1aWxkTWFpbkhhbmRsZXIoKSB9CgovKioKICog5bim5pyJ6LaF5pe25qOA5rWL55qE5q2j5YiZ5pu/5o2iCiAqLwpAT3B0SW4oRXhwZXJpbWVudGFsQ29yb3V0aW5lc0FwaTo6Y2xhc3MpCmZ1biBDaGFyU2VxdWVuY2UucmVwbGFjZSgKICAgIG5hbWU6IFN0cmluZywKICAgIHJlZ2V4OiBSZWdleCwKICAgIHJlcGxhY2VtZW50OiBTdHJpbmcsCiAgICB0aW1lb3V0OiBMb25nLAogICAgY2hhcHRlcjogQm9va0NoYXB0ZXI/ID0gbnVsbCwKICAgIGJvb2s6IFJlcGxhY2VCb29rPyA9IG51bGwKKTogU3RyaW5nIHsKICAgIHZhbCBjaGFyU2VxdWVuY2UgPSB0aGlzQHJlcGxhY2UKICAgIHZhbCBpc0pzID0gcmVwbGFjZW1lbnQuc3RhcnRzV2l0aCgiQGpzOiIpCiAgICB2YWwgcmVwbGFjZW1lbnQxID0gaWYgKGlzSnMpIHJlcGxhY2VtZW50LnN1YnN0cmluZyg0KSBlbHNlIHJlcGxhY2VtZW50CiAgICB2YWwgcmVKc0V4dGVuc2lvbnMgYnkgbGF6eSB7IFJlZ2V4SnNFeHRlbnNpb25zKG5hbWUpIH0KICAgIHJldHVybiBydW5CbG9ja2luZyB7CiAgICAgICAgc3VzcGVuZENhbmNlbGxhYmxlQ29yb3V0aW5lIHsgYmxvY2sgLT4KICAgICAgICAgICAgQ29yb3V0aW5lLmFzeW5jKGV4ZWN1dGVDb250ZXh0ID0gSU8pIHsKICAgICAgICAgICAgICAgIHZhbCBqb2IgPSBsYXVuY2ggewogICAgICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBwYXR0ZXJuID0gcmVnZXgudG9QYXR0ZXJuKCkKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG1hdGNoZXIgPSBwYXR0ZXJuLm1hdGNoZXIoY2hhclNlcXVlbmNlKQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgc3RyaW5nQnVmZmVyID0gU3RyaW5nQnVmZmVyKCkKICAgICAgICAgICAgICAgICAgICAgICAgd2hpbGUgKG1hdGNoZXIuZmluZCgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoaXNKcykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBqc1Jlc3VsdCA9IFJoaW5vU2NyaXB0RW5naW5lLnJ1biB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBiaW5kaW5ncyA9IFNjcmlwdEJpbmRpbmdzKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYmluZGluZ3NbInJlc3VsdCJdID0gbWF0Y2hlci5ncm91cCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJpbmRpbmdzWyJjaGFwdGVyIl0gPSBjaGFwdGVyCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJpbmRpbmdzWyJib29rIl0gPSBib29rCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJpbmRpbmdzWyJqYXZhIl0gPSByZUpzRXh0ZW5zaW9ucwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBldmFsKHJlcGxhY2VtZW50MSwgYmluZGluZ3MpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfS50b1N0cmluZygpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHF1b3RlZFJlc3VsdCA9IGpzUmVzdWx0LnF1b3RlUmVwbGFjZW1lbnRKcygpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbWF0Y2hlci5hcHBlbmRSZXBsYWNlbWVudChzdHJpbmdCdWZmZXIsIHF1b3RlZFJlc3VsdCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbWF0Y2hlci5hcHBlbmRSZXBsYWNlbWVudChzdHJpbmdCdWZmZXIsIHJlcGxhY2VtZW50MSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBtYXRjaGVyLmFwcGVuZFRhaWwoc3RyaW5nQnVmZmVyKQogICAgICAgICAgICAgICAgICAgICAgICBibG9jay5yZXN1bWUoc3RyaW5nQnVmZmVyLnRvU3RyaW5nKCkpCiAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGJsb2NrLnJlc3VtZVdpdGhFeGNlcHRpb24oZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBzZWxlY3QgewogICAgICAgICAgICAgICAgICAgIGpvYi5vbkpvaW4ge30KICAgICAgICAgICAgICAgICAgICBvblRpbWVvdXQodGltZW91dCkgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgdGltZW91dE1zZyA9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAi5pu/5o2i6LaF5pe2LDPnp5LlkI7ov5jmnKrnu5PmnZ/lsIbph43lkK/lupTnlKhcbuinhOWImeWQjeensDokbmFtZVxu5pu/5o2i6KeE5YiZOiRyZWdleFxu5pu/5o2i5YaF5a65OiRjaGFyU2VxdWVuY2UiCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBleGNlcHRpb24gPSBSZWdleFRpbWVvdXRFeGNlcHRpb24odGltZW91dE1zZykKICAgICAgICAgICAgICAgICAgICAgICAgYmxvY2suY2FuY2VsKGV4Y2VwdGlvbikKICAgICAgICAgICAgICAgICAgICAgICAgYXBwQ3R4LmxvbmdUb2FzdE9uVWkodGltZW91dE1zZykKICAgICAgICAgICAgICAgICAgICAgICAgQ3Jhc2hIYW5kbGVyLnNhdmVDcmFzaEluZm8yRmlsZShleGNlcHRpb24pCiAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdCB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBqb2Iub25Kb2luIHt9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvblRpbWVvdXQoMzAwMCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcEN0eC5yZXN0YXJ0KCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQ==
+package io.legado.app.utils
+
+import com.script.ScriptBindings
+import com.script.rhino.RhinoScriptEngine
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.data.entities.ReplaceBook
+import io.legado.app.exception.RegexTimeoutException
+import io.legado.app.help.CrashHandler
+import io.legado.app.help.RegexJsExtensions
+import io.legado.app.help.coroutine.Coroutine
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.selects.onTimeout
+import kotlinx.coroutines.selects.select
+import kotlinx.coroutines.suspendCancellableCoroutine
+import splitties.init.appCtx
+import kotlin.coroutines.resume
+import kotlin.coroutines.resumeWithException
+
+private val handler by lazy { buildMainHandler() }
+
+/**
+ * 带有超时检测的正则替换
+ */
+@OptIn(ExperimentalCoroutinesApi::class)
+fun CharSequence.replace(
+    name: String,
+    regex: Regex,
+    replacement: String,
+    timeout: Long,
+    chapter: BookChapter? = null,
+    book: ReplaceBook? = null
+): String {
+    val charSequence = this@replace
+    val isJs = replacement.startsWith("@js:")
+    val replacement1 = if (isJs) replacement.substring(4) else replacement
+    val reJsExtensions by lazy { RegexJsExtensions(name) }
+    return runBlocking {
+        suspendCancellableCoroutine { block ->
+            Coroutine.async(executeContext = IO) {
+                val job = launch {
+                    try {
+                        val pattern = regex.toPattern()
+                        val matcher = pattern.matcher(charSequence)
+                        val stringBuffer = StringBuffer()
+                        while (matcher.find()) {
+                            if (isJs) {
+                                val jsResult = RhinoScriptEngine.run {
+                                    val bindings = ScriptBindings()
+                                    bindings["result"] = matcher.group()
+                                    bindings["chapter"] = chapter
+                                    bindings["book"] = book
+                                    bindings["java"] = reJsExtensions
+                                    eval(replacement1, bindings)
+                                }.toString()
+                                val quotedResult = jsResult.quoteReplacementJs()
+                                matcher.appendReplacement(stringBuffer, quotedResult)
+                            } else {
+                                matcher.appendReplacement(stringBuffer, replacement1)
+                            }
+                        }
+                        matcher.appendTail(stringBuffer)
+                        block.resume(stringBuffer.toString())
+                    } catch (e: Exception) {
+                        block.resumeWithException(e)
+                    }
+                }
+                select {
+                    job.onJoin {}
+                    onTimeout(timeout) {
+                        val timeoutMsg =
+                            "替换超时,3秒后还未结束将重启应用\n规则名称:$name\n替换规则:$regex\n替换内容:$charSequence"
+                        val exception = RegexTimeoutException(timeoutMsg)
+                        block.cancel(exception)
+                        appCtx.longToastOnUi(timeoutMsg)
+                        CrashHandler.saveCrashInfo2File(exception)
+                        select {
+                            job.onJoin {}
+                            onTimeout(3000) {
+                                appCtx.restart()
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

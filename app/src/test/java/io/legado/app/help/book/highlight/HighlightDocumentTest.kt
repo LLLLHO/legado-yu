@@ -1,1 +1,216 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCmltcG9ydCBvcmcuanNvdXAuSnNvdXAKaW1wb3J0IG9yZy5qc291cC5ub2Rlcy5Ob2RlCmltcG9ydCBvcmcuanNvdXAubm9kZXMuVGV4dE5vZGUKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEhpZ2hsaWdodERvY3VtZW50VGVzdCB7CiAgICBwcml2YXRlIGZ1biByZW5kZXIoaHRtbDogU3RyaW5nLCB2YXJhcmcgcnVsZXM6IEhpZ2hsaWdodFJ1bGUpOiBTdHJpbmcgPQogICAgICAgIEhpZ2hsaWdodERvY3VtZW50LmFwcGx5KGh0bWwsIHJ1bGVzLnRvTGlzdCgpKSB7ICJodHRwczovL2Jvb2suZXB1Yi5sb2NhbC9oaWdobGlnaHQtYXNzZXQvIiArIGl0IH0KCiAgICBwcml2YXRlIGZ1biB3b3Jkcyhub2RlOiBOb2RlKTogU3RyaW5nID0gaWYgKG5vZGUgaXMgVGV4dE5vZGUpIG5vZGUud2hvbGVUZXh0IGVsc2UKICAgICAgICBub2RlLmNoaWxkTm9kZXMoKS5qb2luVG9TdHJpbmcoIiIpIHsgd29yZHMoaXQpIH0KCiAgICBAVGVzdCBmdW4gcHJlc2VydmVzRXhhY3RUZXh0QW5kT3JpZ2luYWxCbG9ja09mZnNldHMoKSB7CiAgICAgICAgdmFsIGh0bWwgPSAiIiI8cCBkYXRhLXJlYWRlci1ibG9jaz0iYmxvY2stMiIgZGF0YS1sZWdhZG8tdGV4dC1vZmZzZXQ9IjE3Ij7liY0gIOOAjOeUsiZhbXA7PGI+5LmZPC9iPuOAjSDwn5iAIOWQjjwvcD4iIiIKICAgICAgICB2YWwgcmVzdWx0ID0gSnNvdXAucGFyc2UocmVuZGVyKGh0bWwsIEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICLjgIxbXuOAjV0q44CNIiwgaXNSZWdleCA9IHRydWUpKSkKICAgICAgICBhc3NlcnRFcXVhbHMod29yZHMoSnNvdXAucGFyc2UoaHRtbCkuYm9keSgpKSwgd29yZHMocmVzdWx0LmJvZHkoKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIxNyIsIHJlc3VsdC5zZWxlY3RGaXJzdCgicCIpISEuYXR0cigiZGF0YS1sZWdhZG8tdGV4dC1vZmZzZXQiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoImJsb2NrLTIiLCByZXN1bHQuc2VsZWN0Rmlyc3QoInAiKSEhLmF0dHIoImRhdGEtcmVhZGVyLWJsb2NrIikpCiAgICB9CgogICAgQFRlc3QgZnVuIG9uZUJ1YmJsZVdyYXBzTmVzdGVkSW5saW5lTWFya3VwKCkgewogICAgICAgIHZhbCByZXN1bHQgPSBKc291cC5wYXJzZShyZW5kZXIoIjxwPuWJjeOAjDxiPuW8uuiwgzwvYj7mloflrZfjgI3lkI48L3A+IiwKICAgICAgICAgICAgSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIuOAjFte44CNXSrjgI0iLCBpc1JlZ2V4ID0gdHJ1ZSwgYXNzZXQgPSAiaW1hZ2UiKSkpCiAgICAgICAgdmFsIGJ1YmJsZSA9IHJlc3VsdC5zZWxlY3QoIltkYXRhLWxlZ2Fkby1oaWdobGlnaHRdIikuc2luZ2xlKCkKICAgICAgICBhc3NlcnRFcXVhbHMoIuOAjOW8uuiwg+aWh+Wtl+OAjSIsIGJ1YmJsZS50ZXh0KCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCLlvLrosIMiLCBidWJibGUuc2VsZWN0KCJiIikudGV4dCgpKQogICAgICAgIGFzc2VydEVxdWFscygxLCByZXN1bHQuc2VsZWN0KCJzdHlsZSIpLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIFJlZ2V4KCJodHRwczovL2Jvb2suZXB1Yi5sb2NhbC9oaWdobGlnaHQtYXNzZXQvaW1hZ2UiKS5maW5kQWxsKHJlc3VsdC5vdXRlckh0bWwoKSkuY291bnQoKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gc3BsaXR0aW5nTWFya3VwUmV0YWluc0xpbmtzQW5kVW5pcXVlRnJhZ21lbnRJZHMoKSB7CiAgICAgICAgdmFsIGh0bWwgPSAiIiI8cD48YSBpZD0iZnJhZ21lbnQiIGhyZWY9Im5leHQueGh0bWwiPuWJjeWRveS4reWQjjwvYT48L3A+IiIiCiAgICAgICAgdmFsIHJlc3VsdCA9IEpzb3VwLnBhcnNlKHJlbmRlcihodG1sLCBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAi5ZG95LitIikpKQogICAgICAgIGFzc2VydEVxdWFscygxLCByZXN1bHQuc2VsZWN0KCIjZnJhZ21lbnQiKS5zaXplKQogICAgICAgIGFzc2VydEVxdWFscygzLCByZXN1bHQuc2VsZWN0KCJhW2hyZWY9bmV4dC54aHRtbF0iKS5zaXplKQogICAgICAgIGFzc2VydEVxdWFscygi5YmN5ZG95Lit5ZCOIiwgcmVzdWx0LnNlbGVjdCgicCIpLnRleHQoKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gaW5saW5lSW1hZ2VzQW5kVGhlaXJDbGlja0FjdGlvbnNSZW1haW5FeGFjdGx5T25jZSgpIHsKICAgICAgICB2YWwgaHRtbCA9ICIiIjxwPuWJjTxpbWcgc3JjPSJvcmlnaW5hbC5wbmciIGRhdGEtbGVnYWRvLWltYWdlLWlkPSJpbWFnZS0xIj48YSBocmVmPSIjX19sZWdhZG9fc291cmNlX2ltYWdlX3giIGRhdGEtbGVnYWRvLWltYWdlLWFjdGlvbj0ieCI+PGltZyBzcmM9ImJ1YmJsZS5wbmciPjwvYT7lkb3kuK3lkI48aW1nIHNyYz0ibGFzdC5wbmciPjwvcD4iIiIKICAgICAgICB2YWwgcmVzdWx0ID0gSnNvdXAucGFyc2UocmVuZGVyKGh0bWwsIEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICLlkb3kuK0iKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigib3JpZ2luYWwucG5nIiwgImJ1YmJsZS5wbmciLCAibGFzdC5wbmciKSwgcmVzdWx0LnNlbGVjdCgiaW1nIikubWFwIHsgaXQuYXR0cigic3JjIikgfSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcmVzdWx0LnNlbGVjdCgiW2RhdGEtbGVnYWRvLWltYWdlLWFjdGlvbj14XSIpLnNpemUpCiAgICB9CgogICAgQFRlc3QgZnVuIGVtcHR5VGl0bGVSdWxlRGVjb3JhdGVzT25seVRoZVRpdGxlQXNPbmVCbG9jaygpIHsKICAgICAgICB2YWwgcmVzdWx0ID0gSnNvdXAucGFyc2UocmVuZGVyKCI8aDI+56ysPGI+5LiAPC9iPueroDwvaDI+PHA+5q2j5paHPC9wPiIsCiAgICAgICAgICAgIEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICIiLCB0aXRsZU9ubHkgPSB0cnVlLCBhc3NldCA9ICJpbWFnZSIpKSkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5zZWxlY3RGaXJzdCgiaDIiKSEhLmhhc0NsYXNzKCJsZWdhZG8taGlnaGxpZ2h0LTAiKSkKICAgICAgICBhc3NlcnRGYWxzZShyZXN1bHQuc2VsZWN0Rmlyc3QoInAiKSEhLmhhc0NsYXNzKCJsZWdhZG8taGlnaGxpZ2h0LTAiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgcmVzdWx0LnNlbGVjdCgiW2RhdGEtbGVnYWRvLWhpZ2hsaWdodF0iKS5zaXplKQogICAgfQoKICAgIEBUZXN0IGZ1biBjcm9zc1BhcmFncmFwaFJlZ2V4S2VlcHNCb3RoUGFyYWdyYXBoc0FuZEFsbFRoZWlyV29yZHMoKSB7CiAgICAgICAgdmFsIGh0bWwgPSAiPHA+5byA5aS0PC9wPjxwPueugOS7i++8muesrOS4gOihjDwvcD48cD7nrKzkuozooYw8L3A+PHA+57uT5p2fPC9wPiIKICAgICAgICB2YWwgcmVzdWx0ID0gSnNvdXAucGFyc2UocmVuZGVyKGh0bWwsIEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICLnroDku4vvvJpbXFxzXFxTXSo/KD89XFxu57uT5p2fKSIsIGlzUmVnZXggPSB0cnVlKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQsIHJlc3VsdC5zZWxlY3QoInAiKS5zaXplKQogICAgICAgIGFzc2VydEVxdWFscygyLCByZXN1bHQuc2VsZWN0KCJwLmxlZ2Fkby1oaWdobGlnaHQtMCIpLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHdvcmRzKEpzb3VwLnBhcnNlKGh0bWwpLmJvZHkoKSksIHdvcmRzKHJlc3VsdC5ib2R5KCkpKQogICAgfQoKICAgIEBUZXN0IGZ1biBtaXhlZEJvZHlBbmROZXN0ZWRCbG9ja3NBcmVCb3RoTWF0Y2hlZCgpIHsKICAgICAgICB2YWwgcmVzdWx0ID0gSnNvdXAucGFyc2UocmVuZGVyKCLlkb3kuK08ZGl2PjxwPuWRveS4rTwvcD48L2Rpdj7lsL7lkb3kuK0iLAogICAgICAgICAgICBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAi5ZG95LitIikpKQogICAgICAgIGFzc2VydFRydWUocmVzdWx0LmJvZHkoKS5odG1sKCkuc3RhcnRzV2l0aCgiPHNwYW4iKSkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5zZWxlY3RGaXJzdCgicCIpISEuaGFzQ2xhc3MoImxlZ2Fkby1oaWdobGlnaHQtMCIpKQogICAgICAgIGFzc2VydFRydWUocmVzdWx0LmJvZHkoKS5odG1sKCkuZW5kc1dpdGgoIuWRveS4rTwvc3Bhbj4iKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gc3R5bGVQcmVjZWRlbmNlRm9sbG93c1J1bGVPcmRlckluc3RlYWRPZkZpcnN0TWF0Y2hlZFBhcmFncmFwaCgpIHsKICAgICAgICB2YWwgZmlyc3QgPSBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAi5ZCOIiwgc3R5bGVDb2xvclR5cGUgPSAiYmx1ZSIpCiAgICAgICAgdmFsIHNlY29uZCA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICLlhYgiLCBzdHlsZUNvbG9yVHlwZSA9ICJyZWQiKQogICAgICAgIHZhbCBodG1sID0gcmVuZGVyKCI8cD7lhYg8L3A+PHA+5ZCOPC9wPiIsIGZpcnN0LCBzZWNvbmQpCiAgICAgICAgdmFsIHN0eWxlID0gSnNvdXAucGFyc2UoaHRtbCkuZ2V0RWxlbWVudEJ5SWQoImxlZ2Fkby1yZWVkZW4taGlnaGxpZ2h0LXN0eWxlIikhIS5odG1sKCkKICAgICAgICBhc3NlcnRUcnVlKHN0eWxlLmluZGV4T2YoIi5sZWdhZG8taGlnaGxpZ2h0LTAiKSA8IHN0eWxlLmluZGV4T2YoIi5sZWdhZG8taGlnaGxpZ2h0LTEiKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gb3ZlcmxhcHBpbmdSYW5nZXNDb21wb3NlT25TYW1lU3BhbldpdGhvdXREdXBsaWNhdGluZ1dvcmRzKCkgewogICAgICAgIHZhbCByZXN1bHQgPSBKc291cC5wYXJzZShyZW5kZXIoIjxwPmFiY2RlZjwvcD4iLCBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAiYWJjIiksIEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICJiY2RlIikpKQogICAgICAgIGFzc2VydEVxdWFscygiYWJjZGVmIiwgcmVzdWx0LnNlbGVjdEZpcnN0KCJwIikhIS50ZXh0KCkpCiAgICAgICAgdmFsIG92ZXJsYXAgPSByZXN1bHQuc2VsZWN0KCIubGVnYWRvLWhpZ2hsaWdodC0wLmxlZ2Fkby1oaWdobGlnaHQtMSIpLnNpbmdsZSgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJiYyIsIG92ZXJsYXAudGV4dCgpKQogICAgfQoKICAgIEBUZXN0IGZ1biBzY3JpcHRzU3R5bGVzQW5kUnVieUFubm90YXRpb25zQXJlTm90SGlnaGxpZ2h0VGFyZ2V0cygpIHsKICAgICAgICB2YWwgaHRtbCA9ICI8cD7ms6g8cnVieT7mraPmloc8cnQ+5ZG95LitPC9ydD48L3J1Ynk+PC9wPjxzY3JpcHQ+dmFyIHg9J+WRveS4rSc8L3NjcmlwdD48c3R5bGU+Lyrlkb3kuK0qLzwvc3R5bGU+IgogICAgICAgIGFzc2VydEVxdWFscyhodG1sLCByZW5kZXIoaHRtbCwgSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIuWRveS4rSIpKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gbm9NYXRjaEFuZERpc2FibGVkUnVsZXNSZXR1cm5UaGVPcmlnaW5hbERvY3VtZW50KCkgewogICAgICAgIHZhbCBodG1sID0gIjxwIGNsYXNzPSdvcmlnaW5hbCc+5q2j5paHPC9wPiIKICAgICAgICBhc3NlcnRFcXVhbHMoaHRtbCwgcmVuZGVyKGh0bWwsIEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICLml6AiKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGh0bWwsIHJlbmRlcihodG1sLCBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAi5q2j5paHIiwgZW5hYmxlZCA9IGZhbHNlKSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGFwcGx5aW5nQW5BbHJlYWR5UHJlcGFyZWREb2N1bWVudERvZXNOb3ROZXN0RGVjb3JhdGlvbnMoKSB7CiAgICAgICAgdmFsIHJ1bGUgPSBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAi5ZG95LitIikKICAgICAgICB2YWwgb25jZSA9IHJlbmRlcigiPHA+5YmN5ZG95Lit5ZCOPC9wPiIsIHJ1bGUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKG9uY2UsIHJlbmRlcihvbmNlLCBydWxlKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gaW5saW5lQnViYmxlc0Nhbm5vdFR1cm5Db25zZWN1dGl2ZVBhcmFncmFwaHNJbnRvT25lTGluZSgpIHsKICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICLigJxbXuKAnV0r4oCdIiwgaXNSZWdleCA9IHRydWUsIHN0eWxlQ3NzVGV4dCA9ICJkaXNwbGF5OmlubGluZTtwYWRkaW5nOjRweDsiKQogICAgICAgIHZhbCByZXN1bHQgPSBKc291cC5wYXJzZShyZW5kZXIoIjxwPuKAnOesrOS4gOauteKAnTwvcD48cD7igJznrKzkuozmrrXigJ08L3A+IiwgcnVsZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHJlc3VsdC5zZWxlY3QoInAgPiBzcGFuLmxlZ2Fkby1oaWdobGlnaHQtMCIpLnNpemUpCiAgICAgICAgYXNzZXJ0RmFsc2UocmVzdWx0LnNlbGVjdCgicCIpLmFueSB7IGl0Lmhhc0NsYXNzKCJsZWdhZG8taGlnaGxpZ2h0LTAiKSB9KQogICAgfQoKICAgIEBUZXN0IGZ1biBpbmxpbmVBcnR3b3JrRmxvd0tlZXBzUGFyYWdyYXBoT2Zmc2V0c0xpbmtzSW1hZ2VzQW5kQWxsTG9uZ1F1b3RlVGV4dCgpIHsKICAgICAgICB2YWwgaHRtbCA9ICIiIjxwIGRhdGEtcmVhZGVyLWJsb2NrPSJibG9jay0yIiBkYXRhLWxlZ2Fkby10ZXh0LW9mZnNldD0iMTciPuWJjeKAnDxiPuW8uuiwgzwvYj48YSBpZD0ibm90ZSIgaHJlZj0iI24iPumTvuaOpTwvYT48aW1nIHNyYz0iYnViYmxlLnBuZyI+JHsi6ZW/5a+56K+d8J+MhSIucmVwZWF0KDEwMDApfeKAneWQjjwvcD48cD7kuIvkuIDmrrU8L3A+IiIiCiAgICAgICAgdmFsIHJ1bGUgPSBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAi4oCcW17igJ1dK+KAnSIsIGlzUmVnZXggPSB0cnVlLCBhc3NldCA9ICJsb3R1cyIsCiAgICAgICAgICAgIHN0eWxlQ3NzVGV4dCA9ICJkaXNwbGF5OmlubGluZTtwYWRkaW5nOjEycHggMTZweDsiKQogICAgICAgIHZhbCByZXN1bHQgPSBKc291cC5wYXJzZShyZW5kZXIoaHRtbCwgcnVsZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHdvcmRzKEpzb3VwLnBhcnNlKGh0bWwpLmJvZHkoKSksIHdvcmRzKHJlc3VsdC5ib2R5KCkpKQogICAgICAgIGFzc2VydEVxdWFscygyLCByZXN1bHQuc2VsZWN0KCJwIikuc2l6ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoIjE3IiwgcmVzdWx0LnNlbGVjdEZpcnN0KCJwIikhIS5hdHRyKCJkYXRhLWxlZ2Fkby10ZXh0LW9mZnNldCIpKQogICAgICAgIGFzc2VydEVxdWFscygxLCByZXN1bHQuc2VsZWN0KCJwID4gW2RhdGEtbGVnYWRvLWhpZ2hsaWdodC1mbG93XSIpLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHJlc3VsdC5zZWxlY3QoIltkYXRhLWxlZ2Fkby1oaWdobGlnaHRdIikuc2l6ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcmVzdWx0LnNlbGVjdCgiI25vdGVbaHJlZj0jbl0iKS5zaXplKQogICAgICAgIGFzc2VydEVxdWFscygxLCByZXN1bHQuc2VsZWN0KCJpbWdbc3JjPWJ1YmJsZS5wbmddIikuc2l6ZSkKICAgICAgICBhc3NlcnRGYWxzZShyZXN1bHQuc2VsZWN0KCJzdHlsZSIpLmh0bWwoKS5jb250YWlucygiZGlzcGxheTppbmxpbmUtYmxvY2siKSkKICAgICAgICBhc3NlcnRFcXVhbHMoIuS4i+S4gOautSIsIHJlc3VsdC5zZWxlY3QoInAiKVsxXS50ZXh0KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIHBhcmFncmFwaEVkZ2VzRG9Ob3RBZGRBbkluZGVudEJ1dEludGVybmFsUXVvdGVzS2VlcFRoZWlyU2VwYXJhdGlvbigpIHsKICAgICAgICB2YWwgaHRtbCA9ICI8cD7igJzmrrXpppbigJ3lkI7mloc8L3A+PHA+5YmN5paH4oCc5q615bC+4oCdPC9wPjxwPuKAnOWujOaVtDxiPuW8leivrTwvYj7igJ08L3A+IiArCiAgICAgICAgICAgICI8cD7liY3mlofigJzkuK3pl7TigJ3lkI7mloc8L3A+PHA+IFxu4oCc5bim56m655m94oCdIFx0PC9wPiIKICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICLigJxbXuKAnV0r4oCdIiwgaXNSZWdleCA9IHRydWUsIGFzc2V0ID0gInJhYmJpdCIsCiAgICAgICAgICAgIHN0eWxlQ3NzVGV4dCA9ICJkaXNwbGF5OmlubGluZTtwYWRkaW5nOjlweCAxNnB4OyIpCiAgICAgICAgdmFsIHJlc3VsdCA9IEpzb3VwLnBhcnNlKHJlbmRlcihodG1sLCBydWxlKSkKICAgICAgICB2YWwgc3BhY2luZyA9IHJlc3VsdC5zZWxlY3QoIltkYXRhLWxlZ2Fkby1oaWdobGlnaHQtc3BhY2luZ10iKQogICAgICAgIGFzc2VydEVxdWFscyg1LCBzcGFjaW5nLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJtYXJnaW4tbGVmdDowIWltcG9ydGFudDsiLCBzcGFjaW5nWzBdLmF0dHIoInN0eWxlIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJtYXJnaW4tcmlnaHQ6MCFpbXBvcnRhbnQ7Iiwgc3BhY2luZ1sxXS5hdHRyKCJzdHlsZSIpKQogICAgICAgIGFzc2VydEVxdWFscygibWFyZ2luLWxlZnQ6MCFpbXBvcnRhbnQ7bWFyZ2luLXJpZ2h0OjAhaW1wb3J0YW50OyIsIHNwYWNpbmdbMl0uYXR0cigic3R5bGUiKSkKICAgICAgICBhc3NlcnRGYWxzZShzcGFjaW5nWzNdLmhhc0F0dHIoInN0eWxlIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHNwYWNpbmdbMl0uYXR0cigic3R5bGUiKSwgc3BhY2luZ1s0XS5hdHRyKCJzdHlsZSIpKQogICAgICAgIGFzc2VydEVxdWFscyh3b3JkcyhKc291cC5wYXJzZShodG1sKS5ib2R5KCkpLCB3b3JkcyhyZXN1bHQuYm9keSgpKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYXJ0d29ya0dhcHNSZXNwZWN0UHVuY3R1YXRpb25XaGl0ZXNwYWNlQW5kTm9uYnJlYWtpbmdCb3VuZGFyaWVzKCkgewogICAgICAgIHZhbCBydWxlID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIuagh+iusCIsIGFzc2V0ID0gInJhYmJpdCIsCiAgICAgICAgICAgIHN0eWxlQ3NzVGV4dCA9ICJkaXNwbGF5OmlubGluZTtwYWRkaW5nOjlweCAxNnB4OyIpCiAgICAgICAgdmFsIHByZWZpeGVzID0gbGlzdE9mKCLliY3vvJoiIHRvIHRydWUsICLliY3vvIwiIHRvIHRydWUsICLliY3vvJsiIHRvIHRydWUsICLliY3jgIIiIHRvIHRydWUsCiAgICAgICAgICAgICLliY0iIHRvIHRydWUsICLliY0gXHQiIHRvIHRydWUsICLliY3vvIgiIHRvIGZhbHNlLCAi5YmN44CQIiB0byBmYWxzZSwKICAgICAgICAgICAgIuWJjeOAjCIgdG8gZmFsc2UsICLliY3igJwiIHRvIGZhbHNlLCAi5YmNXHUwMGEwIiB0byBmYWxzZSwgIuWJjVx1MjA2MCIgdG8gZmFsc2UsCiAgICAgICAgICAgICLliY1cdUZFRkYiIHRvIGZhbHNlLCAi5YmNXHUyMDBEIiB0byBmYWxzZSwgIuWJjVx1MjAyRiIgdG8gZmFsc2UsICLliY1cdTIwMTEiIHRvIGZhbHNlKQogICAgICAgIHByZWZpeGVzLmZvckVhY2ggeyAocHJlZml4LCBicmVha2FibGUpIC0+CiAgICAgICAgICAgIHZhbCBodG1sID0gIjxwPiR7cHJlZml4feagh+iusOWQjjwvcD4iCiAgICAgICAgICAgIHZhbCByZXN1bHQgPSBKc291cC5wYXJzZShyZW5kZXIoaHRtbCwgcnVsZSkpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhwcmVmaXgsIGJyZWFrYWJsZSwgcmVzdWx0LnNlbGVjdCgiW2RhdGEtbGVnYWRvLWhpZ2hsaWdodC1nYXAtYmVmb3JlXSIpLmlzTm90RW1wdHkoKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKHdvcmRzKEpzb3VwLnBhcnNlKGh0bWwpLmJvZHkoKSksIHdvcmRzKHJlc3VsdC5ib2R5KCkpKQogICAgICAgIH0KICAgICAgICB2YWwgc3VmZml4ZXMgPSBsaXN0T2YoIuWQjiIgdG8gdHJ1ZSwgIiDlkI4iIHRvIHRydWUsICLvvIzlkI4iIHRvIGZhbHNlLCAi44CC5ZCOIiB0byBmYWxzZSwKICAgICAgICAgICAgIu+8m+WQjiIgdG8gZmFsc2UsICLvvJrlkI4iIHRvIGZhbHNlLCAi77yB5ZCOIiB0byBmYWxzZSwgIu+8n+WQjiIgdG8gZmFsc2UsCiAgICAgICAgICAgICLvvInlkI4iIHRvIGZhbHNlLCAi44CR5ZCOIiB0byBmYWxzZSwgIuOAjeWQjiIgdG8gZmFsc2UsICLigJ3lkI4iIHRvIGZhbHNlLCAiXHUwMGEw5ZCOIiB0byBmYWxzZSwKICAgICAgICAgICAgIlx1MjA2MOWQjiIgdG8gZmFsc2UsICJcdUZFRkblkI4iIHRvIGZhbHNlLCAiXHUyMDBE5ZCOIiB0byBmYWxzZSwgIlx1MjAyRuWQjiIgdG8gZmFsc2UpCiAgICAgICAgc3VmZml4ZXMuZm9yRWFjaCB7IChzdWZmaXgsIGJyZWFrYWJsZSkgLT4KICAgICAgICAgICAgdmFsIGh0bWwgPSAiPHA+5YmN5qCH6K6wJHtzdWZmaXh9PC9wPiIKICAgICAgICAgICAgdmFsIHJlc3VsdCA9IEpzb3VwLnBhcnNlKHJlbmRlcihodG1sLCBydWxlKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKHN1ZmZpeCwgYnJlYWthYmxlLCByZXN1bHQuc2VsZWN0KCJbZGF0YS1sZWdhZG8taGlnaGxpZ2h0LWdhcC1hZnRlcl0iKS5pc05vdEVtcHR5KCkpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyh3b3JkcyhKc291cC5wYXJzZShodG1sKS5ib2R5KCkpLCB3b3JkcyhyZXN1bHQuYm9keSgpKSkKICAgICAgICB9CiAgICAgICAgdmFsIGluc2lkZVdvcmQgPSBKc291cC5wYXJzZShyZW5kZXIoIjxwPmhpZ2hsaWdodDwvcD4iLCBydWxlLmNvcHkoa2V5d29yZCA9ICJobCIpKSkKICAgICAgICBhc3NlcnRUcnVlKGluc2lkZVdvcmQuc2VsZWN0KCJbZGF0YS1sZWdhZG8taGlnaGxpZ2h0LWdhcF0iKS5pc0VtcHR5KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGNvbGxhcHNpYmxlQXJ0d29ya0dhcHNEb05vdEFkZFNvdXJjZUNoYXJhY3RlcnNPckR1cGxpY2F0ZUlubGluZU9iamVjdHMoKSB7CiAgICAgICAgdmFsIGh0bWwgPSAiIiI8cCBkYXRhLWxlZ2Fkby10ZXh0LW9mZnNldD0iMzQiPuS7luivtO+8mjxhIGlkPSJxdW90ZSIgaHJlZj0iI25vdGUiPuKAnDxiPumrmOS6rjwvYj48aW1nIHNyYz0ibm90ZS5wbmciPuaWh+Wtl+KAnTwvYT4g54S25ZCO4oCc57un57ut4oCd44CCPC9wPiIiIgogICAgICAgIHZhbCBydWxlID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIuKAnFte4oCdXSvigJ0iLCBpc1JlZ2V4ID0gdHJ1ZSwgYXNzZXQgPSAicmFiYml0IiwKICAgICAgICAgICAgc3R5bGVDc3NUZXh0ID0gImRpc3BsYXk6aW5saW5lO3BhZGRpbmc6LjRlbSAuOGVtOyIpCiAgICAgICAgdmFsIHJlc3VsdCA9IEpzb3VwLnBhcnNlKHJlbmRlcihodG1sLCBydWxlKSkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5zZWxlY3QoIltkYXRhLWxlZ2Fkby1oaWdobGlnaHQtZ2FwXSIpLmlzTm90RW1wdHkoKSkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5zZWxlY3QoIltkYXRhLWxlZ2Fkby1oaWdobGlnaHQtZ2FwXSIpLmFsbCB7IGl0LmNoaWxkTm9kZVNpemUoKSA9PSAwICYmIGl0LmF0dHIoImFyaWEtaGlkZGVuIikgPT0gInRydWUiIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKHdvcmRzKEpzb3VwLnBhcnNlKGh0bWwpLmJvZHkoKSksIHdvcmRzKHJlc3VsdC5ib2R5KCkpKQogICAgICAgIGFzc2VydEVxdWFscygiMzQiLCByZXN1bHQuc2VsZWN0Rmlyc3QoInAiKSEhLmF0dHIoImRhdGEtbGVnYWRvLXRleHQtb2Zmc2V0IikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHJlc3VsdC5zZWxlY3QoIiNxdW90ZVtocmVmPSNub3RlXSIpLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHJlc3VsdC5zZWxlY3QoImltZ1tzcmM9bm90ZS5wbmddIikuc2l6ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoIumrmOS6riIsIHJlc3VsdC5zZWxlY3QoImIiKS50ZXh0KCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHJlc3VsdC5zZWxlY3QoIltkYXRhLWxlZ2Fkby1oaWdobGlnaHRdIikuc2l6ZSkKICAgIH0KCiAgICBAVGVzdCBmdW4gc291cmNlV2hpdGVzcGFjZU93bnNCb3RoQWRqYWNlbnRBcnR3b3JrR2Fwc1dpdGhvdXRMb3NpbmdNYXJrdXBPckJyZWFrcygpIHsKICAgICAgICB2YWwgaHRtbCA9ICIiIjxwPuWJjTxhIGlkPSJzcGFjZSIgaHJlZj0iI25vdGUiPiAmIzk7PC9hPuKAnOesrOS4gOauteKAnSA8Yj4gPC9iPuKAnOesrOS6jOauteKAnSDlkI48YnI+4oCc56ys5LiJ5q614oCdPC9wPiIiIgogICAgICAgIHZhbCBydWxlID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIuKAnFte4oCdXSvigJ0iLCBpc1JlZ2V4ID0gdHJ1ZSwgYXNzZXQgPSAicmFiYml0IiwKICAgICAgICAgICAgc3R5bGVDc3NUZXh0ID0gImRpc3BsYXk6aW5saW5lO3BhZGRpbmc6OXB4IDE2cHg7IikKICAgICAgICB2YWwgcmVzdWx0ID0gSnNvdXAucGFyc2UocmVuZGVyKGh0bWwsIHJ1bGUpKQogICAgICAgIGFzc2VydEVxdWFscyh3b3JkcyhKc291cC5wYXJzZShodG1sKS5ib2R5KCkpLCB3b3JkcyhyZXN1bHQuYm9keSgpKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcmVzdWx0LnNlbGVjdCgiI3NwYWNlW2hyZWY9I25vdGVdIikuc2l6ZSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcmVzdWx0LnNlbGVjdCgiYiIpLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHJlc3VsdC5zZWxlY3QoImJyIikuc2l6ZSkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5zZWxlY3QoIltkYXRhLWxlZ2Fkby1oaWdobGlnaHQtc291cmNlLWdhcF0iKS5hbnkgewogICAgICAgICAgICBpdC5oYXNDbGFzcygibGVnYWRvLWhpZ2hsaWdodC0wLWdhcC1iZWZvcmUiKSAmJiBpdC5oYXNDbGFzcygibGVnYWRvLWhpZ2hsaWdodC0wLWdhcC1hZnRlciIpCiAgICAgICAgfSkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5zZWxlY3QoIltkYXRhLWxlZ2Fkby1oaWdobGlnaHQtZ2FwPWJlZm9yZV0iKS5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShyZXN1bHQuc2VsZWN0KCJbZGF0YS1sZWdhZG8taGlnaGxpZ2h0LWdhcD1hZnRlcl0iKS5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDMsIHJlc3VsdC5zZWxlY3QoIltkYXRhLWxlZ2Fkby1oaWdobGlnaHRdIikuc2l6ZSkKICAgIH0KCiAgICBAVGVzdCBmdW4gY2xvc2luZ1F1b3RlQXJ0d29ya0dhcHNBbGxvd0Nqa1RleHRBbmRQcmVzZXJ2ZUZvbGxvd2luZ1B1bmN0dWF0aW9uKCkgewogICAgICAgIHZhbCBydWxlID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIuKAnOagh+iusOKAnSIsIGFzc2V0ID0gInJhYmJpdCIsCiAgICAgICAgICAgIHN0eWxlQ3NzVGV4dCA9ICJkaXNwbGF5OmlubGluZTtwYWRkaW5nOjlweCAxNnB4OyIpCiAgICAgICAgdmFsIHN1ZmZpeGVzID0gbGlzdE9mKCLlkI7mlociIHRvIHRydWUsICLjgYvjgaoiIHRvIHRydWUsICLjgqvjg4oiIHRvIHRydWUsICLtlZzquIAiIHRvIHRydWUsCiAgICAgICAgICAgICLvvIzlkI7mlociIHRvIGZhbHNlLCAi44CC5ZCO5paHIiB0byBmYWxzZSwgIu+8ieWQjuaWhyIgdG8gZmFsc2UsICLigJ3lkI7mlociIHRvIGZhbHNlLAogICAgICAgICAgICAiXHUwMGEw5ZCO5paHIiB0byBmYWxzZSwgIlx1MjA2MOWQjuaWhyIgdG8gZmFsc2UsICJcdTIwMETlkI7mlociIHRvIGZhbHNlKQogICAgICAgIHN1ZmZpeGVzLmZvckVhY2ggeyAoc3VmZml4LCBicmVha2FibGUpIC0+CiAgICAgICAgICAgIHZhbCBodG1sID0gIjxwPuWJje+8muKAnOagh+iusOKAnSR7c3VmZml4fTwvcD4iCiAgICAgICAgICAgIHZhbCByZXN1bHQgPSBKc291cC5wYXJzZShyZW5kZXIoaHRtbCwgcnVsZSkpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhzdWZmaXgsIGJyZWFrYWJsZSwgcmVzdWx0LnNlbGVjdCgiW2RhdGEtbGVnYWRvLWhpZ2hsaWdodC1nYXAtYWZ0ZXJdIikuaXNOb3RFbXB0eSgpKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMod29yZHMoSnNvdXAucGFyc2UoaHRtbCkuYm9keSgpKSwgd29yZHMocmVzdWx0LmJvZHkoKSkpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.help.book.highlight
+
+import org.jsoup.Jsoup
+import org.jsoup.nodes.Node
+import org.jsoup.nodes.TextNode
+import org.junit.Assert.*
+import org.junit.Test
+
+class HighlightDocumentTest {
+    private fun render(html: String, vararg rules: HighlightRule): String =
+        HighlightDocument.apply(html, rules.toList()) { "https://book.epub.local/highlight-asset/" + it }
+
+    private fun words(node: Node): String = if (node is TextNode) node.wholeText else
+        node.childNodes().joinToString("") { words(it) }
+
+    @Test fun preservesExactTextAndOriginalBlockOffsets() {
+        val html = """<p data-reader-block="block-2" data-legado-text-offset="17">前  「甲&amp;<b>乙</b>」 😀 后</p>"""
+        val result = Jsoup.parse(render(html, HighlightRule(keyword = "「[^」]*」", isRegex = true)))
+        assertEquals(words(Jsoup.parse(html).body()), words(result.body()))
+        assertEquals("17", result.selectFirst("p")!!.attr("data-legado-text-offset"))
+        assertEquals("block-2", result.selectFirst("p")!!.attr("data-reader-block"))
+    }
+
+    @Test fun oneBubbleWrapsNestedInlineMarkup() {
+        val result = Jsoup.parse(render("<p>前「<b>强调</b>文字」后</p>",
+            HighlightRule(keyword = "「[^」]*」", isRegex = true, asset = "image")))
+        val bubble = result.select("[data-legado-highlight]").single()
+        assertEquals("「强调文字」", bubble.text())
+        assertEquals("强调", bubble.select("b").text())
+        assertEquals(1, result.select("style").size)
+        assertEquals(1, Regex("https://book.epub.local/highlight-asset/image").findAll(result.outerHtml()).count())
+    }
+
+    @Test fun splittingMarkupRetainsLinksAndUniqueFragmentIds() {
+        val html = """<p><a id="fragment" href="next.xhtml">前命中后</a></p>"""
+        val result = Jsoup.parse(render(html, HighlightRule(keyword = "命中")))
+        assertEquals(1, result.select("#fragment").size)
+        assertEquals(3, result.select("a[href=next.xhtml]").size)
+        assertEquals("前命中后", result.select("p").text())
+    }
+
+    @Test fun inlineImagesAndTheirClickActionsRemainExactlyOnce() {
+        val html = """<p>前<img src="original.png" data-legado-image-id="image-1"><a href="#__legado_source_image_x" data-legado-image-action="x"><img src="bubble.png"></a>命中后<img src="last.png"></p>"""
+        val result = Jsoup.parse(render(html, HighlightRule(keyword = "命中")))
+        assertEquals(listOf("original.png", "bubble.png", "last.png"), result.select("img").map { it.attr("src") })
+        assertEquals(1, result.select("[data-legado-image-action=x]").size)
+    }
+
+    @Test fun emptyTitleRuleDecoratesOnlyTheTitleAsOneBlock() {
+        val result = Jsoup.parse(render("<h2>第<b>一</b>章</h2><p>正文</p>",
+            HighlightRule(keyword = "", titleOnly = true, asset = "image")))
+        assertTrue(result.selectFirst("h2")!!.hasClass("legado-highlight-0"))
+        assertFalse(result.selectFirst("p")!!.hasClass("legado-highlight-0"))
+        assertEquals(0, result.select("[data-legado-highlight]").size)
+    }
+
+    @Test fun crossParagraphRegexKeepsBothParagraphsAndAllTheirWords() {
+        val html = "<p>开头</p><p>简介：第一行</p><p>第二行</p><p>结束</p>"
+        val result = Jsoup.parse(render(html, HighlightRule(keyword = "简介：[\\s\\S]*?(?=\\n结束)", isRegex = true)))
+        assertEquals(4, result.select("p").size)
+        assertEquals(2, result.select("p.legado-highlight-0").size)
+        assertEquals(words(Jsoup.parse(html).body()), words(result.body()))
+    }
+
+    @Test fun mixedBodyAndNestedBlocksAreBothMatched() {
+        val result = Jsoup.parse(render("命中<div><p>命中</p></div>尾命中",
+            HighlightRule(keyword = "命中")))
+        assertTrue(result.body().html().startsWith("<span"))
+        assertTrue(result.selectFirst("p")!!.hasClass("legado-highlight-0"))
+        assertTrue(result.body().html().endsWith("命中</span>"))
+    }
+
+    @Test fun stylePrecedenceFollowsRuleOrderInsteadOfFirstMatchedParagraph() {
+        val first = HighlightRule(keyword = "后", styleColorType = "blue")
+        val second = HighlightRule(keyword = "先", styleColorType = "red")
+        val html = render("<p>先</p><p>后</p>", first, second)
+        val style = Jsoup.parse(html).getElementById("legado-reeden-highlight-style")!!.html()
+        assertTrue(style.indexOf(".legado-highlight-0") < style.indexOf(".legado-highlight-1"))
+    }
+
+    @Test fun overlappingRangesComposeOnSameSpanWithoutDuplicatingWords() {
+        val result = Jsoup.parse(render("<p>abcdef</p>", HighlightRule(keyword = "abc"), HighlightRule(keyword = "bcde")))
+        assertEquals("abcdef", result.selectFirst("p")!!.text())
+        val overlap = result.select(".legado-highlight-0.legado-highlight-1").single()
+        assertEquals("bc", overlap.text())
+    }
+
+    @Test fun scriptsStylesAndRubyAnnotationsAreNotHighlightTargets() {
+        val html = "<p>注<ruby>正文<rt>命中</rt></ruby></p><script>var x='命中'</script><style>/*命中*/</style>"
+        assertEquals(html, render(html, HighlightRule(keyword = "命中")))
+    }
+
+    @Test fun noMatchAndDisabledRulesReturnTheOriginalDocument() {
+        val html = "<p class='original'>正文</p>"
+        assertEquals(html, render(html, HighlightRule(keyword = "无")))
+        assertEquals(html, render(html, HighlightRule(keyword = "正文", enabled = false)))
+    }
+
+    @Test fun applyingAnAlreadyPreparedDocumentDoesNotNestDecorations() {
+        val rule = HighlightRule(keyword = "命中")
+        val once = render("<p>前命中后</p>", rule)
+        assertEquals(once, render(once, rule))
+    }
+
+    @Test fun inlineBubblesCannotTurnConsecutiveParagraphsIntoOneLine() {
+        val rule = HighlightRule(keyword = "“[^”]+”", isRegex = true, styleCssText = "display:inline;padding:4px;")
+        val result = Jsoup.parse(render("<p>“第一段”</p><p>“第二段”</p>", rule))
+        assertEquals(2, result.select("p > span.legado-highlight-0").size)
+        assertFalse(result.select("p").any { it.hasClass("legado-highlight-0") })
+    }
+
+    @Test fun inlineArtworkFlowKeepsParagraphOffsetsLinksImagesAndAllLongQuoteText() {
+        val html = """<p data-reader-block="block-2" data-legado-text-offset="17">前“<b>强调</b><a id="note" href="#n">链接</a><img src="bubble.png">${"长对话🌅".repeat(1000)}”后</p><p>下一段</p>"""
+        val rule = HighlightRule(keyword = "“[^”]+”", isRegex = true, asset = "lotus",
+            styleCssText = "display:inline;padding:12px 16px;")
+        val result = Jsoup.parse(render(html, rule))
+        assertEquals(words(Jsoup.parse(html).body()), words(result.body()))
+        assertEquals(2, result.select("p").size)
+        assertEquals("17", result.selectFirst("p")!!.attr("data-legado-text-offset"))
+        assertEquals(1, result.select("p > [data-legado-highlight-flow]").size)
+        assertEquals(1, result.select("[data-legado-highlight]").size)
+        assertEquals(1, result.select("#note[href=#n]").size)
+        assertEquals(1, result.select("img[src=bubble.png]").size)
+        assertFalse(result.select("style").html().contains("display:inline-block"))
+        assertEquals("下一段", result.select("p")[1].text())
+    }
+
+    @Test fun paragraphEdgesDoNotAddAnIndentButInternalQuotesKeepTheirSeparation() {
+        val html = "<p>“段首”后文</p><p>前文“段尾”</p><p>“完整<b>引语</b>”</p>" +
+            "<p>前文“中间”后文</p><p> \n“带空白” \t</p>"
+        val rule = HighlightRule(keyword = "“[^”]+”", isRegex = true, asset = "rabbit",
+            styleCssText = "display:inline;padding:9px 16px;")
+        val result = Jsoup.parse(render(html, rule))
+        val spacing = result.select("[data-legado-highlight-spacing]")
+        assertEquals(5, spacing.size)
+        assertEquals("margin-left:0!important;", spacing[0].attr("style"))
+        assertEquals("margin-right:0!important;", spacing[1].attr("style"))
+        assertEquals("margin-left:0!important;margin-right:0!important;", spacing[2].attr("style"))
+        assertFalse(spacing[3].hasAttr("style"))
+        assertEquals(spacing[2].attr("style"), spacing[4].attr("style"))
+        assertEquals(words(Jsoup.parse(html).body()), words(result.body()))
+    }
+
+    @Test fun artworkGapsRespectPunctuationWhitespaceAndNonbreakingBoundaries() {
+        val rule = HighlightRule(keyword = "标记", asset = "rabbit",
+            styleCssText = "display:inline;padding:9px 16px;")
+        val prefixes = listOf("前：" to true, "前，" to true, "前；" to true, "前。" to true,
+            "前" to true, "前 \t" to true, "前（" to false, "前【" to false,
+            "前「" to false, "前“" to false, "前\u00a0" to false, "前\u2060" to false,
+            "前\uFEFF" to false, "前\u200D" to false, "前\u202F" to false, "前\u2011" to false)
+        prefixes.forEach { (prefix, breakable) ->
+            val html = "<p>${prefix}标记后</p>"
+            val result = Jsoup.parse(render(html, rule))
+            assertEquals(prefix, breakable, result.select("[data-legado-highlight-gap-before]").isNotEmpty())
+            assertEquals(words(Jsoup.parse(html).body()), words(result.body()))
+        }
+        val suffixes = listOf("后" to true, " 后" to true, "，后" to false, "。后" to false,
+            "；后" to false, "：后" to false, "！后" to false, "？后" to false,
+            "）后" to false, "】后" to false, "」后" to false, "”后" to false, "\u00a0后" to false,
+            "\u2060后" to false, "\uFEFF后" to false, "\u200D后" to false, "\u202F后" to false)
+        suffixes.forEach { (suffix, breakable) ->
+            val html = "<p>前标记${suffix}</p>"
+            val result = Jsoup.parse(render(html, rule))
+            assertEquals(suffix, breakable, result.select("[data-legado-highlight-gap-after]").isNotEmpty())
+            assertEquals(words(Jsoup.parse(html).body()), words(result.body()))
+        }
+        val insideWord = Jsoup.parse(render("<p>highlight</p>", rule.copy(keyword = "hl")))
+        assertTrue(insideWord.select("[data-legado-highlight-gap]").isEmpty())
+    }
+
+    @Test fun collapsibleArtworkGapsDoNotAddSourceCharactersOrDuplicateInlineObjects() {
+        val html = """<p data-legado-text-offset="34">他说：<a id="quote" href="#note">“<b>高亮</b><img src="note.png">文字”</a> 然后“继续”。</p>"""
+        val rule = HighlightRule(keyword = "“[^”]+”", isRegex = true, asset = "rabbit",
+            styleCssText = "display:inline;padding:.4em .8em;")
+        val result = Jsoup.parse(render(html, rule))
+        assertTrue(result.select("[data-legado-highlight-gap]").isNotEmpty())
+        assertTrue(result.select("[data-legado-highlight-gap]").all { it.childNodeSize() == 0 && it.attr("aria-hidden") == "true" })
+        assertEquals(words(Jsoup.parse(html).body()), words(result.body()))
+        assertEquals("34", result.selectFirst("p")!!.attr("data-legado-text-offset"))
+        assertEquals(1, result.select("#quote[href=#note]").size)
+        assertEquals(1, result.select("img[src=note.png]").size)
+        assertEquals("高亮", result.select("b").text())
+        assertEquals(2, result.select("[data-legado-highlight]").size)
+    }
+
+    @Test fun sourceWhitespaceOwnsBothAdjacentArtworkGapsWithoutLosingMarkupOrBreaks() {
+        val html = """<p>前<a id="space" href="#note"> &#9;</a>“第一段” <b> </b>“第二段” 后<br>“第三段”</p>"""
+        val rule = HighlightRule(keyword = "“[^”]+”", isRegex = true, asset = "rabbit",
+            styleCssText = "display:inline;padding:9px 16px;")
+        val result = Jsoup.parse(render(html, rule))
+        assertEquals(words(Jsoup.parse(html).body()), words(result.body()))
+        assertEquals(1, result.select("#space[href=#note]").size)
+        assertEquals(1, result.select("b").size)
+        assertEquals(1, result.select("br").size)
+        assertTrue(result.select("[data-legado-highlight-source-gap]").any {
+            it.hasClass("legado-highlight-0-gap-before") && it.hasClass("legado-highlight-0-gap-after")
+        })
+        assertTrue(result.select("[data-legado-highlight-gap=before]").isEmpty())
+        assertTrue(result.select("[data-legado-highlight-gap=after]").isEmpty())
+        assertEquals(3, result.select("[data-legado-highlight]").size)
+    }
+
+    @Test fun closingQuoteArtworkGapsAllowCjkTextAndPreserveFollowingPunctuation() {
+        val rule = HighlightRule(keyword = "“标记”", asset = "rabbit",
+            styleCssText = "display:inline;padding:9px 16px;")
+        val suffixes = listOf("后文" to true, "かな" to true, "カナ" to true, "한글" to true,
+            "，后文" to false, "。后文" to false, "）后文" to false, "”后文" to false,
+            "\u00a0后文" to false, "\u2060后文" to false, "\u200D后文" to false)
+        suffixes.forEach { (suffix, breakable) ->
+            val html = "<p>前：“标记”${suffix}</p>"
+            val result = Jsoup.parse(render(html, rule))
+            assertEquals(suffix, breakable, result.select("[data-legado-highlight-gap-after]").isNotEmpty())
+            assertEquals(words(Jsoup.parse(html).body()), words(result.body()))
+        }
+    }
+}

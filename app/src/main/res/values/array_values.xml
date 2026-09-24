@@ -1,1 +1,72 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcyB4bWxuczp0b29scz0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vdG9vbHMiIHRvb2xzOmlnbm9yZT0iVHlwb3MiPgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0iaWNvbnMiPgogICAgICAgIDxpdGVtPmljX2xhdW5jaGVyPC9pdGVtPgogICAgICAgIDxpdGVtPmxhdW5jaGVyMTwvaXRlbT4KICAgICAgICA8aXRlbT5sYXVuY2hlcjI8L2l0ZW0+CiAgICAgICAgPGl0ZW0+bGF1bmNoZXIzPC9pdGVtPgogICAgICAgIDxpdGVtPmxhdW5jaGVyNDwvaXRlbT4KICAgICAgICA8aXRlbT5sYXVuY2hlcjU8L2l0ZW0+CiAgICAgICAgPGl0ZW0+bGF1bmNoZXI2PC9pdGVtPgogICAgICAgIDxpdGVtPmxhdW5jaGVyNzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0ic2NyZWVuX3RpbWVfb3V0X3ZhbHVlIj4KICAgICAgICA8aXRlbT4wPC9pdGVtPgogICAgICAgIDxpdGVtPjYwPC9pdGVtPgogICAgICAgIDxpdGVtPjMwMDwvaXRlbT4KICAgICAgICA8aXRlbT42MDA8L2l0ZW0+CiAgICAgICAgPGl0ZW0+LTE8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9InRoZW1lX21vZGVfdiI+CiAgICAgICAgPGl0ZW0+MDwvaXRlbT4KICAgICAgICA8aXRlbT4xPC9pdGVtPgogICAgICAgIDxpdGVtPjI8L2l0ZW0+CiAgICAgICAgPGl0ZW0+MzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0ic2NyZWVuX2RpcmVjdGlvbl92YWx1ZSI+CiAgICAgICAgPGl0ZW0+MDwvaXRlbT4KICAgICAgICA8aXRlbT4xPC9pdGVtPgogICAgICAgIDxpdGVtPjI8L2l0ZW0+CiAgICAgICAgPGl0ZW0+MzwvaXRlbT4KICAgICAgICA8aXRlbT40PC9pdGVtPgogICAgICAgIDxpdGVtPjU8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9ImNsaWNrX2ltYWdlX3dheV92YWx1ZSI+CiAgICAgICAgPGl0ZW0+MDwvaXRlbT4KICAgICAgICA8aXRlbT4xPC9pdGVtPgogICAgICAgIDxpdGVtPjI8L2l0ZW0+CiAgICAgICAgPGl0ZW0+MzwvaXRlbT4KICAgICAgICA8aXRlbT40PC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJkb3VibGVfcGFnZV92YWx1ZSI+CiAgICAgICAgPGl0ZW0+MDwvaXRlbT4KICAgICAgICA8aXRlbT4xPC9pdGVtPgogICAgICAgIDxpdGVtPjI8L2l0ZW0+CiAgICAgICAgPGl0ZW0+MzwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKICAgIDxzdHJpbmctYXJyYXkgbmFtZT0icHJvZ3Jlc3NfYmFyX2JlaGF2aW9yX3ZhbHVlIj4KICAgICAgICA8aXRlbT5wYWdlPC9pdGVtPgogICAgICAgIDxpdGVtPmNoYXB0ZXI8L2l0ZW0+CiAgICA8L3N0cmluZy1hcnJheT4KCiAgICA8c3RyaW5nLWFycmF5IG5hbWU9Imxhbmd1YWdlX3ZhbHVlIj4KICAgICAgICA8aXRlbT5hdXRvPC9pdGVtPgogICAgICAgIDxpdGVtPnpoPC9pdGVtPgogICAgICAgIDxpdGVtPnR3PC9pdGVtPgogICAgICAgIDxpdGVtPmVuPC9pdGVtPgogICAgPC9zdHJpbmctYXJyYXk+CgogICAgPHN0cmluZy1hcnJheSBuYW1lPSJib3R0b21fYmFyX2VmZmVjdF9tb2RlX3ZhbHVlcyI+CiAgICAgICAgPGl0ZW0+c29saWQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0+Z2xhc3M8L2l0ZW0+CiAgICAgICAgPGl0ZW0+ZnJvc3RlZDwvaXRlbT4KICAgIDwvc3RyaW5nLWFycmF5PgoKPC9yZXNvdXJjZXM+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="Typos">
+
+    <string-array name="icons">
+        <item>ic_launcher</item>
+        <item>launcher1</item>
+        <item>launcher2</item>
+        <item>launcher3</item>
+        <item>launcher4</item>
+        <item>launcher5</item>
+        <item>launcher6</item>
+        <item>launcher7</item>
+    </string-array>
+
+    <string-array name="screen_time_out_value">
+        <item>0</item>
+        <item>60</item>
+        <item>300</item>
+        <item>600</item>
+        <item>-1</item>
+    </string-array>
+
+    <string-array name="theme_mode_v">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <string-array name="screen_direction_value">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+
+    <string-array name="click_image_way_value">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+
+    <string-array name="double_page_value">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+
+    <string-array name="progress_bar_behavior_value">
+        <item>page</item>
+        <item>chapter</item>
+    </string-array>
+
+    <string-array name="language_value">
+        <item>auto</item>
+        <item>zh</item>
+        <item>tw</item>
+        <item>en</item>
+    </string-array>
+
+    <string-array name="bottom_bar_effect_mode_values">
+        <item>solid</item>
+        <item>glass</item>
+        <item>frosted</item>
+    </string-array>
+
+</resources>

@@ -1,1 +1,139 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5vcy5QYXJjZWxhYmxlCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkZvcmVpZ25LZXkKaW1wb3J0IGFuZHJvaWR4LnJvb20uSWdub3JlCmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5Cb29rVHlwZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uT2JqZWN0CmltcG9ydCBrb3RsaW54LnBhcmNlbGl6ZS5JZ25vcmVkT25QYXJjZWwKaW1wb3J0IGtvdGxpbngucGFyY2VsaXplLlBhcmNlbGl6ZQoKQFBhcmNlbGl6ZQpARW50aXR5KAogICAgdGFibGVOYW1lID0gInNlYXJjaEJvb2tzIiwKICAgIGluZGljZXMgPSBbKEluZGV4KHZhbHVlID0gWyJib29rVXJsIl0sIHVuaXF1ZSA9IHRydWUpKSwKICAgICAgICAoSW5kZXgodmFsdWUgPSBbIm9yaWdpbiJdLCB1bmlxdWUgPSBmYWxzZSkpXSwKICAgIGZvcmVpZ25LZXlzID0gWyhGb3JlaWduS2V5KAogICAgICAgIGVudGl0eSA9IEJvb2tTb3VyY2U6OmNsYXNzLAogICAgICAgIHBhcmVudENvbHVtbnMgPSBbImJvb2tTb3VyY2VVcmwiXSwKICAgICAgICBjaGlsZENvbHVtbnMgPSBbIm9yaWdpbiJdLAogICAgICAgIG9uRGVsZXRlID0gRm9yZWlnbktleS5DQVNDQURFCiAgICApKV0KKQpkYXRhIGNsYXNzIFNlYXJjaEJvb2soCiAgICBAUHJpbWFyeUtleQogICAgb3ZlcnJpZGUgdmFyIGJvb2tVcmw6IFN0cmluZyA9ICIiLAogICAgLyoqIOS5pua6kCAqLwogICAgdmFyIG9yaWdpbjogU3RyaW5nID0gIiIsCiAgICB2YXIgb3JpZ2luTmFtZTogU3RyaW5nID0gIiIsCiAgICAvKiogQm9va1R5cGUgKi8KICAgIHZhciB0eXBlOiBJbnQgPSBCb29rVHlwZS50ZXh0LAogICAgb3ZlcnJpZGUgdmFyIG5hbWU6IFN0cmluZyA9ICIiLAogICAgb3ZlcnJpZGUgdmFyIGF1dGhvcjogU3RyaW5nID0gIiIsCiAgICBvdmVycmlkZSB2YXIga2luZDogU3RyaW5nPyA9IG51bGwsCiAgICB2YXIgY292ZXJVcmw6IFN0cmluZz8gPSBudWxsLAogICAgdmFyIGludHJvOiBTdHJpbmc/ID0gbnVsbCwKICAgIG92ZXJyaWRlIHZhciB3b3JkQ291bnQ6IFN0cmluZz8gPSBudWxsLAogICAgdmFyIGxhdGVzdENoYXB0ZXJUaXRsZTogU3RyaW5nPyA9IG51bGwsCiAgICAvKiog55uu5b2V6aG1VXJsICh0b2M9dGFibGUgb2YgQ29udGVudHMpICovCiAgICB2YXIgdG9jVXJsOiBTdHJpbmcgPSAiIiwKICAgIHZhciB0aW1lOiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCksCiAgICBvdmVycmlkZSB2YXIgdmFyaWFibGU6IFN0cmluZz8gPSBudWxsLAogICAgdmFyIG9yaWdpbk9yZGVyOiBJbnQgPSAwLAogICAgdmFyIGNoYXB0ZXJXb3JkQ291bnRUZXh0OiBTdHJpbmc/ID0gbnVsbCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICItMSIpCiAgICB2YXIgY2hhcHRlcldvcmRDb3VudDogSW50ID0gLTEsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiLTEiKQogICAgdmFyIHJlc3BvbmRUaW1lOiBJbnQgPSAtMQopIDogUGFyY2VsYWJsZSwgQmFzZUJvb2ssIENvbXBhcmFibGU8U2VhcmNoQm9vaz4gewoKICAgIEBJZ25vcmUKICAgIEBJZ25vcmVkT25QYXJjZWwKICAgIG92ZXJyaWRlIHZhciBpbmZvSHRtbDogU3RyaW5nPyA9IG51bGwKCiAgICBASWdub3JlCiAgICBASWdub3JlZE9uUGFyY2VsCiAgICBvdmVycmlkZSB2YXIgdG9jSHRtbDogU3RyaW5nPyA9IG51bGwKCiAgICBvdmVycmlkZSBmdW4gZXF1YWxzKG90aGVyOiBBbnk/KSA9IG90aGVyIGlzIFNlYXJjaEJvb2sgJiYgb3RoZXIuYm9va1VybCA9PSBib29rVXJsCgogICAgb3ZlcnJpZGUgZnVuIGhhc2hDb2RlKCkgPSBib29rVXJsLmhhc2hDb2RlKCkKCiAgICBvdmVycmlkZSBmdW4gY29tcGFyZVRvKG90aGVyOiBTZWFyY2hCb29rKTogSW50IHsKICAgICAgICByZXR1cm4gb3RoZXIub3JpZ2luT3JkZXIgLSB0aGlzLm9yaWdpbk9yZGVyCiAgICB9CgogICAgQGRlbGVnYXRlOlRyYW5zaWVudAogICAgQGRlbGVnYXRlOklnbm9yZQogICAgQElnbm9yZWRPblBhcmNlbAogICAgb3ZlcnJpZGUgdmFsIHZhcmlhYmxlTWFwOiBIYXNoTWFwPFN0cmluZywgU3RyaW5nPiBieSBsYXp5IHsKICAgICAgICBHU09OLmZyb21Kc29uT2JqZWN0PEhhc2hNYXA8U3RyaW5nLCBTdHJpbmc+Pih2YXJpYWJsZSkuZ2V0T3JOdWxsKCkgPzogSGFzaE1hcCgpCiAgICB9CgogICAgQGRlbGVnYXRlOlRyYW5zaWVudAogICAgQGRlbGVnYXRlOklnbm9yZQogICAgQElnbm9yZWRPblBhcmNlbAogICAgdmFsIG9yaWdpbnM6IExpbmtlZEhhc2hTZXQ8U3RyaW5nPiBieSBsYXp5IHsgbGlua2VkU2V0T2Yob3JpZ2luKSB9CgogICAgZnVuIGFkZE9yaWdpbihvcmlnaW46IFN0cmluZykgewogICAgICAgIG9yaWdpbnMuYWRkKG9yaWdpbikKICAgIH0KCiAgICBmdW4gZ2V0RGlzcGxheUxhc3RDaGFwdGVyVGl0bGUoKTogU3RyaW5nIHsKICAgICAgICBsYXRlc3RDaGFwdGVyVGl0bGU/LmxldCB7CiAgICAgICAgICAgIGlmIChpdC5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBpdAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiAi5peg5pyA5paw56ug6IqCIgogICAgfQoKICAgIGZ1biB0cmltSW50cm8oY29udGV4dDogQ29udGV4dCk6IFN0cmluZyB7CiAgICAgICAgdmFsIHRyaW1JbnRybyA9IGludHJvPy50cmltKCkKICAgICAgICByZXR1cm4gaWYgKHRyaW1JbnRyby5pc051bGxPckVtcHR5KCkpIHsKICAgICAgICAgICAgY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuaW50cm9fc2hvd19udWxsKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmludHJvX3Nob3csIHRyaW1JbnRybykKICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlbGVhc2VIdG1sRGF0YSgpIHsKICAgICAgICBpbmZvSHRtbCA9IG51bGwKICAgICAgICB0b2NIdG1sID0gbnVsbAogICAgfQoKICAgIGZ1biBwcmltYXJ5U3RyKCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIG9yaWdpbiArIGJvb2tVcmwKICAgIH0KCiAgICBmdW4gc2FtZUJvb2tUeXBlTG9jYWwoYm9va1R5cGU6IEludCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB0eXBlIGFuZCBCb29rVHlwZS5hbGxCb29rVHlwZUxvY2FsID09IGJvb2tUeXBlIGFuZCBCb29rVHlwZS5hbGxCb29rVHlwZUxvY2FsCiAgICB9CgogICAgZnVuIHRvQm9vaygpID0gQm9vaygKICAgICAgICBuYW1lID0gbmFtZSwKICAgICAgICBhdXRob3IgPSBhdXRob3IsCiAgICAgICAga2luZCA9IGtpbmQsCiAgICAgICAgYm9va1VybCA9IGJvb2tVcmwsCiAgICAgICAgb3JpZ2luID0gb3JpZ2luLAogICAgICAgIG9yaWdpbk5hbWUgPSBvcmlnaW5OYW1lLAogICAgICAgIHR5cGUgPSB0eXBlLAogICAgICAgIHdvcmRDb3VudCA9IHdvcmRDb3VudCwKICAgICAgICBsYXRlc3RDaGFwdGVyVGl0bGUgPSBsYXRlc3RDaGFwdGVyVGl0bGUsCiAgICAgICAgY292ZXJVcmwgPSBjb3ZlclVybCwKICAgICAgICBpbnRybyA9IGludHJvLAogICAgICAgIHRvY1VybCA9IHRvY1VybCwKICAgICAgICBvcmlnaW5PcmRlciA9IG9yaWdpbk9yZGVyLAogICAgICAgIHZhcmlhYmxlID0gdmFyaWFibGUKICAgICkuYXBwbHkgewogICAgICAgIHRoaXMuaW5mb0h0bWwgPSB0aGlzQFNlYXJjaEJvb2suaW5mb0h0bWwKICAgICAgICB0aGlzLnRvY0h0bWwgPSB0aGlzQFNlYXJjaEJvb2sudG9jSHRtbAogICAgfQp9
+package io.legado.app.data.entities
+
+import android.content.Context
+import android.os.Parcelable
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.ForeignKey
+import androidx.room.Ignore
+import androidx.room.Index
+import androidx.room.PrimaryKey
+import io.legado.app.R
+import io.legado.app.constant.BookType
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import kotlinx.parcelize.IgnoredOnParcel
+import kotlinx.parcelize.Parcelize
+
+@Parcelize
+@Entity(
+    tableName = "searchBooks",
+    indices = [(Index(value = ["bookUrl"], unique = true)),
+        (Index(value = ["origin"], unique = false))],
+    foreignKeys = [(ForeignKey(
+        entity = BookSource::class,
+        parentColumns = ["bookSourceUrl"],
+        childColumns = ["origin"],
+        onDelete = ForeignKey.CASCADE
+    ))]
+)
+data class SearchBook(
+    @PrimaryKey
+    override var bookUrl: String = "",
+    /** 书源 */
+    var origin: String = "",
+    var originName: String = "",
+    /** BookType */
+    var type: Int = BookType.text,
+    override var name: String = "",
+    override var author: String = "",
+    override var kind: String? = null,
+    var coverUrl: String? = null,
+    var intro: String? = null,
+    override var wordCount: String? = null,
+    var latestChapterTitle: String? = null,
+    /** 目录页Url (toc=table of Contents) */
+    var tocUrl: String = "",
+    var time: Long = System.currentTimeMillis(),
+    override var variable: String? = null,
+    var originOrder: Int = 0,
+    var chapterWordCountText: String? = null,
+    @ColumnInfo(defaultValue = "-1")
+    var chapterWordCount: Int = -1,
+    @ColumnInfo(defaultValue = "-1")
+    var respondTime: Int = -1
+) : Parcelable, BaseBook, Comparable<SearchBook> {
+
+    @Ignore
+    @IgnoredOnParcel
+    override var infoHtml: String? = null
+
+    @Ignore
+    @IgnoredOnParcel
+    override var tocHtml: String? = null
+
+    override fun equals(other: Any?) = other is SearchBook && other.bookUrl == bookUrl
+
+    override fun hashCode() = bookUrl.hashCode()
+
+    override fun compareTo(other: SearchBook): Int {
+        return other.originOrder - this.originOrder
+    }
+
+    @delegate:Transient
+    @delegate:Ignore
+    @IgnoredOnParcel
+    override val variableMap: HashMap<String, String> by lazy {
+        GSON.fromJsonObject<HashMap<String, String>>(variable).getOrNull() ?: HashMap()
+    }
+
+    @delegate:Transient
+    @delegate:Ignore
+    @IgnoredOnParcel
+    val origins: LinkedHashSet<String> by lazy { linkedSetOf(origin) }
+
+    fun addOrigin(origin: String) {
+        origins.add(origin)
+    }
+
+    fun getDisplayLastChapterTitle(): String {
+        latestChapterTitle?.let {
+            if (it.isNotEmpty()) {
+                return it
+            }
+        }
+        return "无最新章节"
+    }
+
+    fun trimIntro(context: Context): String {
+        val trimIntro = intro?.trim()
+        return if (trimIntro.isNullOrEmpty()) {
+            context.getString(R.string.intro_show_null)
+        } else {
+            context.getString(R.string.intro_show, trimIntro)
+        }
+    }
+
+    fun releaseHtmlData() {
+        infoHtml = null
+        tocHtml = null
+    }
+
+    fun primaryStr(): String {
+        return origin + bookUrl
+    }
+
+    fun sameBookTypeLocal(bookType: Int): Boolean {
+        return type and BookType.allBookTypeLocal == bookType and BookType.allBookTypeLocal
+    }
+
+    fun toBook() = Book(
+        name = name,
+        author = author,
+        kind = kind,
+        bookUrl = bookUrl,
+        origin = origin,
+        originName = originName,
+        type = type,
+        wordCount = wordCount,
+        latestChapterTitle = latestChapterTitle,
+        coverUrl = coverUrl,
+        intro = intro,
+        tocUrl = tocUrl,
+        originOrder = originOrder,
+        variable = variable
+    ).apply {
+        this.infoHtml = this@SearchBook.infoHtml
+        this.tocHtml = this@SearchBook.tocHtml
+    }
+}

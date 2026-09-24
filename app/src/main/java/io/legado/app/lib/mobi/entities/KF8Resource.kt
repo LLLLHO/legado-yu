@@ -1,1 +1,7 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIEtGOFJlc291cmNlKAogICAgdmFsIHJlc291cmNlVHlwZTogU3RyaW5nLAogICAgdmFsIGlkOiBJbnQsCiAgICB2YWwgdHlwZTogU3RyaW5nCikK
+package io.legado.app.lib.mobi.entities
+
+data class KF8Resource(
+    val resourceType: String,
+    val id: Int,
+    val type: String
+)

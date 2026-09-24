@@ -1,1 +1,164 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suc2VhcmNoCgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLk11dGFibGVMaXZlRGF0YQppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va1NvdXJjZVBhcnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNwbGl0Tm90QmxhbmsKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAoKLyoqCiAqIOaQnOe0ouiMg+WbtAogKi8KQFN1cHByZXNzKCJ1bnVzZWQiKQpkYXRhIGNsYXNzIFNlYXJjaFNjb3BlKHByaXZhdGUgdmFyIHNjb3BlOiBTdHJpbmcpIHsKCiAgICBjb25zdHJ1Y3Rvcihncm91cHM6IExpc3Q8U3RyaW5nPikgOiB0aGlzKGdyb3Vwcy5qb2luVG9TdHJpbmcoIiwiKSkKCiAgICBjb25zdHJ1Y3Rvcihzb3VyY2U6IEJvb2tTb3VyY2UpIDogdGhpcygKICAgICAgICAiJHtzb3VyY2UuYm9va1NvdXJjZU5hbWUucmVwbGFjZSgiOiIsICIiKX06OiR7c291cmNlLmJvb2tTb3VyY2VVcmx9IgogICAgKQoKICAgIGNvbnN0cnVjdG9yKHNvdXJjZTogQm9va1NvdXJjZVBhcnQpIDogdGhpcygKICAgICAgICAiJHtzb3VyY2UuYm9va1NvdXJjZU5hbWUucmVwbGFjZSgiOiIsICIiKX06OiR7c291cmNlLmJvb2tTb3VyY2VVcmx9IgogICAgKQoKICAgIG92ZXJyaWRlIGZ1biB0b1N0cmluZygpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBzY29wZQogICAgfQoKICAgIHZhbCBzdGF0ZUxpdmVEYXRhID0gTXV0YWJsZUxpdmVEYXRhKHNjb3BlKQoKICAgIGZ1biB1cGRhdGUoc2NvcGU6IFN0cmluZywgcG9zdFZhbHVlOiBCb29sZWFuID0gdHJ1ZSwgc2F2ZTogQm9vbGVhbiA9IHRydWUpIHsKICAgICAgICB0aGlzLnNjb3BlID0gc2NvcGUKICAgICAgICBpZiAocG9zdFZhbHVlKSBzdGF0ZUxpdmVEYXRhLnBvc3RWYWx1ZShzY29wZSkKICAgICAgICBpZiAoc2F2ZSkgeyAvL+S4jeWvueWNleS5pua6kOeahOaQnOe0oui/m+ihjOe8k+WtmO+8jOmYsuatouS4i+asoeS+neaXp+S4uuWNleS5pua6kOaQnOe0ou+8iOWNleS5pua6kOaQnOe0oumcgOimgeavj+asoemDveaMh+Wumu+8iQogICAgICAgICAgICBzYXZlKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwZGF0ZShncm91cHM6IExpc3Q8U3RyaW5nPikgewogICAgICAgIHNjb3BlID0gZ3JvdXBzLmpvaW5Ub1N0cmluZygiLCIpCiAgICAgICAgc3RhdGVMaXZlRGF0YS5wb3N0VmFsdWUoc2NvcGUpCiAgICAgICAgc2F2ZSgpCiAgICB9CgogICAgZnVuIHVwZGF0ZShzb3VyY2U6IEJvb2tTb3VyY2UpIHsKICAgICAgICBzY29wZSA9ICIke3NvdXJjZS5ib29rU291cmNlTmFtZX06OiR7c291cmNlLmJvb2tTb3VyY2VVcmx9IgogICAgICAgIHN0YXRlTGl2ZURhdGEucG9zdFZhbHVlKHNjb3BlKQogICAgICAgIGlmICghaXNTb3VyY2UoKSkgewogICAgICAgICAgICBzYXZlKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGlzU291cmNlKCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBzY29wZS5jb250YWlucygiOjoiKQogICAgfQoKICAgIHZhbCBkaXNwbGF5OiBTdHJpbmcKICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIGlmIChzY29wZS5jb250YWlucygiOjoiKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIHNjb3BlLnN1YnN0cmluZ0JlZm9yZSgiOjoiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChzY29wZS5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmFsbF9zb3VyY2UpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHNjb3BlCiAgICAgICAgfQoKICAgIC8qKgogICAgICog5pCc57Si6IyD5Zu05pi+56S6CiAgICAgKi8KICAgIHZhbCBkaXNwbGF5TmFtZXM6IExpc3Q8U3RyaW5nPgogICAgICAgIGdldCgpIHsKICAgICAgICAgICAgdmFsIGxpc3QgPSBhcnJheUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICAgICAgaWYgKHNjb3BlLmNvbnRhaW5zKCI6OiIpKSB7CiAgICAgICAgICAgICAgICBsaXN0LmFkZChzY29wZS5zdWJzdHJpbmdCZWZvcmUoIjo6IikpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBzY29wZS5zcGxpdE5vdEJsYW5rKCIsIikuZm9yRWFjaCB7CiAgICAgICAgICAgICAgICAgICAgbGlzdC5hZGQoaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGxpc3QKICAgICAgICB9CgogICAgZnVuIHJlbW92ZShzY29wZTogU3RyaW5nKSB7CiAgICAgICAgaWYgKGlzU291cmNlKCkpIHsKICAgICAgICAgICAgdGhpcy5zY29wZSA9ICIiCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIHN0cmluZ0J1aWxkZXIgPSBTdHJpbmdCdWlsZGVyKCkKICAgICAgICAgICAgdGhpcy5zY29wZS5zcGxpdCgiLCIpLmZvckVhY2ggewogICAgICAgICAgICAgICAgaWYgKGl0ICE9IHNjb3BlKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKHN0cmluZ0J1aWxkZXIuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHN0cmluZ0J1aWxkZXIuYXBwZW5kKCIsIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgc3RyaW5nQnVpbGRlci5hcHBlbmQoaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdGhpcy5zY29wZSA9IHN0cmluZ0J1aWxkZXIudG9TdHJpbmcoKQogICAgICAgIH0KICAgICAgICBzdGF0ZUxpdmVEYXRhLnBvc3RWYWx1ZSh0aGlzLnNjb3BlKQogICAgfQoKICAgIC8qKgogICAgICog5pCc57Si6IyD5Zu05Lmm5rqQCiAgICAgKi8KICAgIGZ1biBnZXRCb29rU291cmNlUGFydHMoKTogTGlzdDxCb29rU291cmNlUGFydD4gewogICAgICAgIHZhbCBsaXN0ID0gaGFzaFNldE9mPEJvb2tTb3VyY2VQYXJ0PigpCiAgICAgICAgaWYgKHNjb3BlLmlzRW1wdHkoKSkgewogICAgICAgICAgICBsaXN0LmFkZEFsbChhcHBEYi5ib29rU291cmNlRGFvLmFsbEVuYWJsZWRQYXJ0KQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGlmIChzY29wZS5jb250YWlucygiOjoiKSkgewogICAgICAgICAgICAgICAgc2NvcGUuc3Vic3RyaW5nQWZ0ZXIoIjo6IikubGV0IHsKICAgICAgICAgICAgICAgICAgICBhcHBEYi5ib29rU291cmNlRGFvLmdldEJvb2tTb3VyY2VQYXJ0KGl0KT8ubGV0IHsgc291cmNlIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGxpc3QuYWRkKHNvdXJjZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB2YWwgb2xkU2NvcGUgPSBzY29wZS5zcGxpdE5vdEJsYW5rKCIsIikKICAgICAgICAgICAgICAgIHZhbCBuZXdTY29wZSA9IG9sZFNjb3BlLmZpbHRlciB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGJvb2tTb3VyY2VzID0gYXBwRGIuYm9va1NvdXJjZURhby5nZXRFbmFibGVkUGFydEJ5R3JvdXAoaXQpCiAgICAgICAgICAgICAgICAgICAgbGlzdC5hZGRBbGwoYm9va1NvdXJjZXMpCiAgICAgICAgICAgICAgICAgICAgYm9va1NvdXJjZXMuaXNOb3RFbXB0eSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAob2xkU2NvcGUuc2l6ZSAhPSBuZXdTY29wZS5zaXplKSB7CiAgICAgICAgICAgICAgICAgICAgdXBkYXRlKG5ld1Njb3BlKQogICAgICAgICAgICAgICAgICAgIHN0YXRlTGl2ZURhdGEucG9zdFZhbHVlKHNjb3BlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChsaXN0LmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgc2NvcGUgPSAiIgogICAgICAgICAgICAgICAgYXBwRGIuYm9va1NvdXJjZURhby5hbGxFbmFibGVkUGFydC5sZXQgewogICAgICAgICAgICAgICAgICAgIGlmIChpdC5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgc3RhdGVMaXZlRGF0YS5wb3N0VmFsdWUoc2NvcGUpCiAgICAgICAgICAgICAgICAgICAgICAgIGxpc3QuYWRkQWxsKGl0KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbGlzdC5zb3J0ZWRCeSB7IGl0LmN1c3RvbU9yZGVyIH0KICAgIH0KCiAgICBmdW4gZ2V0U2luZ2xlQm9va1NvdXJjZVBhcnQoKTogQm9va1NvdXJjZVBhcnQ/IHsKICAgICAgICBpZiAoIWlzU291cmNlKCkpIHsKICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGFwcERiLmJvb2tTb3VyY2VEYW8uZ2V0Qm9va1NvdXJjZVBhcnQoc2NvcGUuc3Vic3RyaW5nQWZ0ZXIoIjo6IikpCiAgICB9CgogICAgZnVuIGlzQWxsKCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBzY29wZS5pc0VtcHR5KCkKICAgIH0KCiAgICBmdW4gc2F2ZSgpIHsKICAgICAgICBBcHBDb25maWcuc2VhcmNoU2NvcGUgPSBzY29wZQogICAgICAgIGlmIChpc0FsbCgpIHx8IGlzU291cmNlKCkgfHwgc2NvcGUuY29udGFpbnMoIiwiKSkgewogICAgICAgICAgICBBcHBDb25maWcuc2VhcmNoR3JvdXAgPSAiIgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIEFwcENvbmZpZy5zZWFyY2hHcm91cCA9IHNjb3BlCiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.ui.book.search
+
+import androidx.lifecycle.MutableLiveData
+import io.legado.app.R
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BookSource
+import io.legado.app.data.entities.BookSourcePart
+import io.legado.app.help.config.AppConfig
+import io.legado.app.utils.splitNotBlank
+import splitties.init.appCtx
+
+/**
+ * 搜索范围
+ */
+@Suppress("unused")
+data class SearchScope(private var scope: String) {
+
+    constructor(groups: List<String>) : this(groups.joinToString(","))
+
+    constructor(source: BookSource) : this(
+        "${source.bookSourceName.replace(":", "")}::${source.bookSourceUrl}"
+    )
+
+    constructor(source: BookSourcePart) : this(
+        "${source.bookSourceName.replace(":", "")}::${source.bookSourceUrl}"
+    )
+
+    override fun toString(): String {
+        return scope
+    }
+
+    val stateLiveData = MutableLiveData(scope)
+
+    fun update(scope: String, postValue: Boolean = true, save: Boolean = true) {
+        this.scope = scope
+        if (postValue) stateLiveData.postValue(scope)
+        if (save) { //不对单书源的搜索进行缓存，防止下次依旧为单书源搜索（单书源搜索需要每次都指定）
+            save()
+        }
+    }
+
+    fun update(groups: List<String>) {
+        scope = groups.joinToString(",")
+        stateLiveData.postValue(scope)
+        save()
+    }
+
+    fun update(source: BookSource) {
+        scope = "${source.bookSourceName}::${source.bookSourceUrl}"
+        stateLiveData.postValue(scope)
+        if (!isSource()) {
+            save()
+        }
+    }
+
+    fun isSource(): Boolean {
+        return scope.contains("::")
+    }
+
+    val display: String
+        get() {
+            if (scope.contains("::")) {
+                return scope.substringBefore("::")
+            }
+            if (scope.isEmpty()) {
+                return appCtx.getString(R.string.all_source)
+            }
+            return scope
+        }
+
+    /**
+     * 搜索范围显示
+     */
+    val displayNames: List<String>
+        get() {
+            val list = arrayListOf<String>()
+            if (scope.contains("::")) {
+                list.add(scope.substringBefore("::"))
+            } else {
+                scope.splitNotBlank(",").forEach {
+                    list.add(it)
+                }
+            }
+            return list
+        }
+
+    fun remove(scope: String) {
+        if (isSource()) {
+            this.scope = ""
+        } else {
+            val stringBuilder = StringBuilder()
+            this.scope.split(",").forEach {
+                if (it != scope) {
+                    if (stringBuilder.isNotEmpty()) {
+                        stringBuilder.append(",")
+                    }
+                    stringBuilder.append(it)
+                }
+            }
+            this.scope = stringBuilder.toString()
+        }
+        stateLiveData.postValue(this.scope)
+    }
+
+    /**
+     * 搜索范围书源
+     */
+    fun getBookSourceParts(): List<BookSourcePart> {
+        val list = hashSetOf<BookSourcePart>()
+        if (scope.isEmpty()) {
+            list.addAll(appDb.bookSourceDao.allEnabledPart)
+        } else {
+            if (scope.contains("::")) {
+                scope.substringAfter("::").let {
+                    appDb.bookSourceDao.getBookSourcePart(it)?.let { source ->
+                        list.add(source)
+                    }
+                }
+            } else {
+                val oldScope = scope.splitNotBlank(",")
+                val newScope = oldScope.filter {
+                    val bookSources = appDb.bookSourceDao.getEnabledPartByGroup(it)
+                    list.addAll(bookSources)
+                    bookSources.isNotEmpty()
+                }
+                if (oldScope.size != newScope.size) {
+                    update(newScope)
+                    stateLiveData.postValue(scope)
+                }
+            }
+            if (list.isEmpty()) {
+                scope = ""
+                appDb.bookSourceDao.allEnabledPart.let {
+                    if (it.isNotEmpty()) {
+                        stateLiveData.postValue(scope)
+                        list.addAll(it)
+                    }
+                }
+            }
+        }
+        return list.sortedBy { it.customOrder }
+    }
+
+    fun getSingleBookSourcePart(): BookSourcePart? {
+        if (!isSource()) {
+            return null
+        }
+        return appDb.bookSourceDao.getBookSourcePart(scope.substringAfter("::"))
+    }
+
+    fun isAll(): Boolean {
+        return scope.isEmpty()
+    }
+
+    fun save() {
+        AppConfig.searchScope = scope
+        if (isAll() || isSource() || scope.contains(",")) {
+            AppConfig.searchGroup = ""
+        } else {
+            AppConfig.searchGroup = scope
+        }
+    }
+
+}

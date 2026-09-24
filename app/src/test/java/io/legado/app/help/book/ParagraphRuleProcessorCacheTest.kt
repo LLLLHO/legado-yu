@@ -1,1 +1,18 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFBhcmFncmFwaFJ1bGVQcm9jZXNzb3JDYWNoZVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gY2FjaGVFc3RpbWF0ZVRyYWNrc0NoYXB0ZXJUZXh0QW5kSW5kZXhlcygpIHsKICAgICAgICB2YWwgc21hbGwgPSBCb29rQ29udGVudChmYWxzZSwgbGlzdE9mKCJzaG9ydCIpLCBudWxsKQogICAgICAgIHZhbCBsYXJnZSA9IEJvb2tDb250ZW50KGZhbHNlLCBMaXN0KDEwMCkgeyAieCIucmVwZWF0KDEwMDApIH0sIG51bGwpCgogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIFBhcmFncmFwaFJ1bGVQcm9jZXNzb3IuZXN0aW1hdGVQcm9jZXNzQ2FjaGVCeXRlcyhsYXJnZSkgPgogICAgICAgICAgICAgICAgUGFyYWdyYXBoUnVsZVByb2Nlc3Nvci5lc3RpbWF0ZVByb2Nlc3NDYWNoZUJ5dGVzKHNtYWxsKQogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.help.book
+
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ParagraphRuleProcessorCacheTest {
+
+    @Test
+    fun cacheEstimateTracksChapterTextAndIndexes() {
+        val small = BookContent(false, listOf("short"), null)
+        val large = BookContent(false, List(100) { "x".repeat(1000) }, null)
+
+        assertTrue(
+            ParagraphRuleProcessor.estimateProcessCacheBytes(large) >
+                ParagraphRuleProcessor.estimateProcessCacheBytes(small)
+        )
+    }
+}

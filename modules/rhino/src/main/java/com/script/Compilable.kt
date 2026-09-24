@@ -1,1 +1,15 @@
-LyoKICogRGVjb21waWxlZCB3aXRoIENGUiAwLjE1Mi4KICovCnBhY2thZ2UgY29tLnNjcmlwdAoKaW1wb3J0IGphdmEuaW8uUmVhZGVyCgppbnRlcmZhY2UgQ29tcGlsYWJsZSB7CgogICAgQFRocm93cyhTY3JpcHRFeGNlcHRpb246OmNsYXNzKQogICAgZnVuIGNvbXBpbGUoc2NyaXB0OiBSZWFkZXIpOiBDb21waWxlZFNjcmlwdAoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBjb21waWxlKHNjcmlwdDogU3RyaW5nKTogQ29tcGlsZWRTY3JpcHQKfQ==
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.script
+
+import java.io.Reader
+
+interface Compilable {
+
+    @Throws(ScriptException::class)
+    fun compile(script: Reader): CompiledScript
+
+    @Throws(ScriptException::class)
+    fun compile(script: String): CompiledScript
+}

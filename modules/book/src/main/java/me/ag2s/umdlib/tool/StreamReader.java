@@ -1,1 +1,153 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi50b29sOwoKCmltcG9ydCBqYXZhLmlvLkVPRkV4Y2VwdGlvbjsKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb247CmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtOwoKcHVibGljIGNsYXNzIFN0cmVhbVJlYWRlciB7CiAgICBwcml2YXRlIGZpbmFsIElucHV0U3RyZWFtIGlzOwoKICAgIHB1YmxpYyBsb25nIGdldE9mZnNldCgpIHsKICAgICAgICByZXR1cm4gb2Zmc2V0OwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldE9mZnNldChsb25nIG9mZnNldCkgewogICAgICAgIHRoaXMub2Zmc2V0ID0gb2Zmc2V0OwogICAgfQoKICAgIHB1YmxpYyBsb25nIGdldFNpemUoKSB7CiAgICAgICAgcmV0dXJuIHNpemU7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0U2l6ZShsb25nIHNpemUpIHsKICAgICAgICB0aGlzLnNpemUgPSBzaXplOwogICAgfQoKICAgIHByaXZhdGUgbG9uZyBvZmZzZXQ7CiAgICBwcml2YXRlIGxvbmcgc2l6ZTsKCiAgICBwcml2YXRlIHZvaWQgaW5jQ291bnQoaW50IHZhbHVlKSB7CiAgICAgICAgb2Zmc2V0ICs9IHZhbHVlOwogICAgfQoKICAgIHB1YmxpYyBTdHJlYW1SZWFkZXIoSW5wdXRTdHJlYW0gaW5wdXRTdHJlYW0pIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgdGhpcy5pcyA9IGlucHV0U3RyZWFtOwogICAgICAgIC8vdGhpcy5zaXplPWlucHV0U3RyZWFtLmdldENoYW5uZWwoKS5zaXplKCk7CiAgICB9CgogICAgcHVibGljIHNob3J0IHJlYWRVaW50OCgpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgYnl0ZVtdIGIgPSBuZXcgYnl0ZVsxXTsKICAgICAgICByZWFkRnVsbHkoYiwgMCwgYi5sZW5ndGgpOwogICAgICAgIHJldHVybiAoc2hvcnQpICgoYlswXSAmIDB4RkYpKTsKCiAgICB9CgogICAgcHVibGljIGJ5dGUgcmVhZEJ5dGUoKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGJ5dGVbXSBiID0gbmV3IGJ5dGVbMV07CiAgICAgICAgcmVhZEZ1bGx5KGIsIDAsIGIubGVuZ3RoKTsKICAgICAgICByZXR1cm4gYlswXTsKICAgIH0KCiAgICBwdWJsaWMgYnl0ZVtdIHJlYWRCeXRlcyhpbnQgbGVuKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGlmIChsZW4gPCAwKSB7CiAgICAgICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbihsZW4pOwogICAgICAgICAgICB0aHJvdyBuZXcgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJMZW5ndGggbXVzdCA+IDA6ICIgKyBsZW4pOwogICAgICAgIH0KICAgICAgICBpZiAobGVuPT0wKXsKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQogICAgICAgIGJ5dGVbXSBiID0gbmV3IGJ5dGVbbGVuXTsKICAgICAgICByZWFkRnVsbHkoYiwgMCwgYi5sZW5ndGgpOwogICAgICAgIHJldHVybiBiOwogICAgfQoKICAgIHB1YmxpYyBTdHJpbmcgcmVhZEhleChpbnQgbGVuKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGlmIChsZW4gPCAxKSB7CiAgICAgICAgICAgIFN5c3RlbS5vdXQucHJpbnRsbihsZW4pOwogICAgICAgICAgICB0aHJvdyBuZXcgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJMZW5ndGggbXVzdCA+IDA6ICIgKyBsZW4pOwogICAgICAgIH0KICAgICAgICBieXRlW10gYiA9IG5ldyBieXRlW2xlbl07CiAgICAgICAgcmVhZEZ1bGx5KGIsIDAsIGIubGVuZ3RoKTsKICAgICAgICByZXR1cm4gVW1kVXRpbHMudG9IZXgoYik7CiAgICB9CgogICAgcHVibGljIHNob3J0IHJlYWRTaG9ydCgpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgYnl0ZVtdIGIgPSBuZXcgYnl0ZVsyXTsKICAgICAgICByZWFkRnVsbHkoYiwgMCwgYi5sZW5ndGgpOwogICAgICAgIHNob3J0IHggPSAoc2hvcnQpICgoKGJbMF0gJiAweEZGKSA8PCA4KSB8ICgoYlsxXSAmIDB4RkYpIDw8IDApKTsKICAgICAgICByZXR1cm4geDsKICAgIH0KCiAgICBwdWJsaWMgc2hvcnQgcmVhZFNob3J0TGUoKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGJ5dGVbXSBiID0gbmV3IGJ5dGVbMl07CiAgICAgICAgcmVhZEZ1bGx5KGIsIDAsIGIubGVuZ3RoKTsKICAgICAgICBzaG9ydCB4ID0gKHNob3J0KSAoKChiWzFdICYgMHhGRikgPDwgOCkgfCAoKGJbMF0gJiAweEZGKSA8PCAwKSk7CiAgICAgICAgcmV0dXJuIHg7CiAgICB9CgogICAgcHVibGljIGludCByZWFkSW50KCkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBieXRlW10gYiA9IG5ldyBieXRlWzRdOwogICAgICAgIHJlYWRGdWxseShiLCAwLCBiLmxlbmd0aCk7CiAgICAgICAgaW50IHggPSAoKGJbMF0gJiAweEZGKSA8PCAyNCkgfCAoKGJbMV0gJiAweEZGKSA8PCAxNikgfAogICAgICAgICAgICAgICAgKChiWzJdICYgMHhGRikgPDwgOCkgfCAoKGJbM10gJiAweEZGKSA8PCAwKTsKICAgICAgICByZXR1cm4geDsKICAgIH0KCiAgICBwdWJsaWMgaW50IHJlYWRJbnRMZSgpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgYnl0ZVtdIGIgPSBuZXcgYnl0ZVs0XTsKICAgICAgICByZWFkRnVsbHkoYiwgMCwgYi5sZW5ndGgpOwogICAgICAgIGludCB4ID0gKChiWzNdICYgMHhGRikgPDwgMjQpIHwgKChiWzJdICYgMHhGRikgPDwgMTYpIHwKICAgICAgICAgICAgICAgICgoYlsxXSAmIDB4RkYpIDw8IDgpIHwgKChiWzBdICYgMHhGRikgPDwgMCk7CiAgICAgICAgcmV0dXJuIHg7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2tpcChpbnQgbGVuKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGlmIChsZW4gPCAwKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkxlbmd0aCBtdXN0ID4gMDogIiArIGxlbik7CiAgICAgICAgfQogICAgICAgIGJ5dGVbXSBidWZmZXIgPSBuZXcgYnl0ZVtNYXRoLm1pbihsZW4sIDggKiAxMDI0KV07CiAgICAgICAgaW50IHJlbWFpbmluZyA9IGxlbjsKICAgICAgICB3aGlsZSAocmVtYWluaW5nID4gMCkgewogICAgICAgICAgICBpbnQgY291bnQgPSBNYXRoLm1pbihyZW1haW5pbmcsIGJ1ZmZlci5sZW5ndGgpOwogICAgICAgICAgICByZWFkRnVsbHkoYnVmZmVyLCAwLCBjb3VudCk7CiAgICAgICAgICAgIHJlbWFpbmluZyAtPSBjb3VudDsKICAgICAgICB9CiAgICB9CgoKICAgIHB1YmxpYyBieXRlW10gcmVhZChieXRlW10gYikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICByZWFkRnVsbHkoYiwgMCwgYi5sZW5ndGgpOwogICAgICAgIHJldHVybiBiOwogICAgfQoKICAgIHB1YmxpYyBieXRlW10gcmVhZChieXRlW10gYiwgaW50IG9mZiwgaW50IGxlbikgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICByZWFkRnVsbHkoYiwgb2ZmLCBsZW4pOwogICAgICAgIHJldHVybiBiOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCByZWFkRnVsbHkoYnl0ZVtdIGJ1ZmZlciwgaW50IG9mZnNldCwgaW50IGxlbmd0aCkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBpZiAob2Zmc2V0IDwgMCB8fCBsZW5ndGggPCAwIHx8IG9mZnNldCA+IGJ1ZmZlci5sZW5ndGggLSBsZW5ndGgpIHsKICAgICAgICAgICAgdGhyb3cgbmV3IEluZGV4T3V0T2ZCb3VuZHNFeGNlcHRpb24oKTsKICAgICAgICB9CiAgICAgICAgaW50IHRvdGFsUmVhZCA9IDA7CiAgICAgICAgd2hpbGUgKHRvdGFsUmVhZCA8IGxlbmd0aCkgewogICAgICAgICAgICBpbnQgcmVhZCA9IGlzLnJlYWQoYnVmZmVyLCBvZmZzZXQgKyB0b3RhbFJlYWQsIGxlbmd0aCAtIHRvdGFsUmVhZCk7CiAgICAgICAgICAgIGlmIChyZWFkIDwgMCkgewogICAgICAgICAgICAgICAgdGhyb3cgbmV3IEVPRkV4Y2VwdGlvbigiVW5leHBlY3RlZCBlbmQgb2Ygc3RyZWFtIGF0IG9mZnNldCAiICsgdGhpcy5vZmZzZXQpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChyZWFkID09IDApIHsKICAgICAgICAgICAgICAgIGludCB2YWx1ZSA9IGlzLnJlYWQoKTsKICAgICAgICAgICAgICAgIGlmICh2YWx1ZSA8IDApIHsKICAgICAgICAgICAgICAgICAgICB0aHJvdyBuZXcgRU9GRXhjZXB0aW9uKCJVbmV4cGVjdGVkIGVuZCBvZiBzdHJlYW0gYXQgb2Zmc2V0ICIgKyB0aGlzLm9mZnNldCk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBidWZmZXJbb2Zmc2V0ICsgdG90YWxSZWFkXSA9IChieXRlKSB2YWx1ZTsKICAgICAgICAgICAgICAgIHJlYWQgPSAxOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHRvdGFsUmVhZCArPSByZWFkOwogICAgICAgICAgICBpbmNDb3VudChyZWFkKTsKICAgICAgICB9CiAgICB9CgoKfQo=
+package me.ag2s.umdlib.tool;
+
+
+import java.io.EOFException;
+import java.io.IOException;
+import java.io.InputStream;
+
+public class StreamReader {
+    private final InputStream is;
+
+    public long getOffset() {
+        return offset;
+    }
+
+    public void setOffset(long offset) {
+        this.offset = offset;
+    }
+
+    public long getSize() {
+        return size;
+    }
+
+    public void setSize(long size) {
+        this.size = size;
+    }
+
+    private long offset;
+    private long size;
+
+    private void incCount(int value) {
+        offset += value;
+    }
+
+    public StreamReader(InputStream inputStream) throws IOException {
+        this.is = inputStream;
+        //this.size=inputStream.getChannel().size();
+    }
+
+    public short readUint8() throws IOException {
+        byte[] b = new byte[1];
+        readFully(b, 0, b.length);
+        return (short) ((b[0] & 0xFF));
+
+    }
+
+    public byte readByte() throws IOException {
+        byte[] b = new byte[1];
+        readFully(b, 0, b.length);
+        return b[0];
+    }
+
+    public byte[] readBytes(int len) throws IOException {
+        if (len < 0) {
+            System.out.println(len);
+            throw new IllegalArgumentException("Length must > 0: " + len);
+        }
+        if (len==0){
+            return null;
+        }
+        byte[] b = new byte[len];
+        readFully(b, 0, b.length);
+        return b;
+    }
+
+    public String readHex(int len) throws IOException {
+        if (len < 1) {
+            System.out.println(len);
+            throw new IllegalArgumentException("Length must > 0: " + len);
+        }
+        byte[] b = new byte[len];
+        readFully(b, 0, b.length);
+        return UmdUtils.toHex(b);
+    }
+
+    public short readShort() throws IOException {
+        byte[] b = new byte[2];
+        readFully(b, 0, b.length);
+        short x = (short) (((b[0] & 0xFF) << 8) | ((b[1] & 0xFF) << 0));
+        return x;
+    }
+
+    public short readShortLe() throws IOException {
+        byte[] b = new byte[2];
+        readFully(b, 0, b.length);
+        short x = (short) (((b[1] & 0xFF) << 8) | ((b[0] & 0xFF) << 0));
+        return x;
+    }
+
+    public int readInt() throws IOException {
+        byte[] b = new byte[4];
+        readFully(b, 0, b.length);
+        int x = ((b[0] & 0xFF) << 24) | ((b[1] & 0xFF) << 16) |
+                ((b[2] & 0xFF) << 8) | ((b[3] & 0xFF) << 0);
+        return x;
+    }
+
+    public int readIntLe() throws IOException {
+        byte[] b = new byte[4];
+        readFully(b, 0, b.length);
+        int x = ((b[3] & 0xFF) << 24) | ((b[2] & 0xFF) << 16) |
+                ((b[1] & 0xFF) << 8) | ((b[0] & 0xFF) << 0);
+        return x;
+    }
+
+    public void skip(int len) throws IOException {
+        if (len < 0) {
+            throw new IllegalArgumentException("Length must > 0: " + len);
+        }
+        byte[] buffer = new byte[Math.min(len, 8 * 1024)];
+        int remaining = len;
+        while (remaining > 0) {
+            int count = Math.min(remaining, buffer.length);
+            readFully(buffer, 0, count);
+            remaining -= count;
+        }
+    }
+
+
+    public byte[] read(byte[] b) throws IOException {
+        readFully(b, 0, b.length);
+        return b;
+    }
+
+    public byte[] read(byte[] b, int off, int len) throws IOException {
+        readFully(b, off, len);
+        return b;
+    }
+
+    private void readFully(byte[] buffer, int offset, int length) throws IOException {
+        if (offset < 0 || length < 0 || offset > buffer.length - length) {
+            throw new IndexOutOfBoundsException();
+        }
+        int totalRead = 0;
+        while (totalRead < length) {
+            int read = is.read(buffer, offset + totalRead, length - totalRead);
+            if (read < 0) {
+                throw new EOFException("Unexpected end of stream at offset " + this.offset);
+            }
+            if (read == 0) {
+                int value = is.read();
+                if (value < 0) {
+                    throw new EOFException("Unexpected end of stream at offset " + this.offset);
+                }
+                buffer[offset + totalRead] = (byte) value;
+                read = 1;
+            }
+            totalRead += read;
+            incCount(read);
+        }
+    }
+
+
+}

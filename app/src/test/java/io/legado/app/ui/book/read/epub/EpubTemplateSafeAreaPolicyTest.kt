@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQuZXB1Yi5FcHViVGVtcGxhdGVTYWZlQXJlYVBvbGljeS5JbnNldHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlRlbXBsYXRlU2FmZUFyZWFQb2xpY3lUZXN0IHsKICAgIEBUZXN0IGZ1biBgZWRnZSB0byBlZGdlIHJlYWRlciBwcm90ZWN0cyBib3RoIHN5c3RlbSBiYXJzYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoSW5zZXRzKHRvcCA9IDMyLCBib3R0b20gPSAyNCksCiAgICAgICAgICAgIEVwdWJUZW1wbGF0ZVNhZmVBcmVhUG9saWN5LnJlc29sdmUoMzkwLCA4NDQsIDAsIDAsIDM5MCwgODQ0LCBJbnNldHModG9wID0gMzIsIGJvdHRvbSA9IDI0KSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBhbiBhbHJlYWR5IGluc2V0IHZpZXdwb3J0IGRvZXMgbm90IHJlc2VydmUgdGhlIHNhbWUgYXJlYSB0d2ljZWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKEluc2V0cygpLAogICAgICAgICAgICBFcHViVGVtcGxhdGVTYWZlQXJlYVBvbGljeS5yZXNvbHZlKDM5MCwgODQ0LCAwLCAzMiwgMzkwLCA3ODgsIEluc2V0cyh0b3AgPSAzMiwgYm90dG9tID0gMjQpKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGEgc3RhdHVzIG92ZXJsYXkgYW5kIGEgZml0dGVkIG5hdmlnYXRpb24gYmFyIHJlc2VydmUgb25seSB0aGUgdG9wYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoSW5zZXRzKHRvcCA9IDMyKSwKICAgICAgICAgICAgRXB1YlRlbXBsYXRlU2FmZUFyZWFQb2xpY3kucmVzb2x2ZSgzOTAsIDg0NCwgMCwgMCwgMzkwLCA4MjAsIEluc2V0cyh0b3AgPSAzMiwgYm90dG9tID0gMjQpKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGxhbmRzY2FwZSBjdXRvdXRzIGFyZSByZWxhdGl2ZSB0byB0aGUgYWN0dWFsIHZpZXcgZWRnZXNgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhJbnNldHMobGVmdCA9IDE0LCByaWdodCA9IDE0KSwKICAgICAgICAgICAgRXB1YlRlbXBsYXRlU2FmZUFyZWFQb2xpY3kucmVzb2x2ZSg4NDQsIDM5MCwgMjAsIDAsIDgwNCwgMzkwLCBJbnNldHMobGVmdCA9IDM0LCByaWdodCA9IDM0KSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEluc2V0cygpLAogICAgICAgICAgICBFcHViVGVtcGxhdGVTYWZlQXJlYVBvbGljeS5yZXNvbHZlKDg0NCwgMzkwLCAwLCAwLCA4NDQsIDM5MCwgSW5zZXRzKCkpKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import io.legado.app.ui.book.read.epub.EpubTemplateSafeAreaPolicy.Insets
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class EpubTemplateSafeAreaPolicyTest {
+    @Test fun `edge to edge reader protects both system bars`() {
+        assertEquals(Insets(top = 32, bottom = 24),
+            EpubTemplateSafeAreaPolicy.resolve(390, 844, 0, 0, 390, 844, Insets(top = 32, bottom = 24)))
+    }
+
+    @Test fun `an already inset viewport does not reserve the same area twice`() {
+        assertEquals(Insets(),
+            EpubTemplateSafeAreaPolicy.resolve(390, 844, 0, 32, 390, 788, Insets(top = 32, bottom = 24)))
+    }
+
+    @Test fun `a status overlay and a fitted navigation bar reserve only the top`() {
+        assertEquals(Insets(top = 32),
+            EpubTemplateSafeAreaPolicy.resolve(390, 844, 0, 0, 390, 820, Insets(top = 32, bottom = 24)))
+    }
+
+    @Test fun `landscape cutouts are relative to the actual view edges`() {
+        assertEquals(Insets(left = 14, right = 14),
+            EpubTemplateSafeAreaPolicy.resolve(844, 390, 20, 0, 804, 390, Insets(left = 34, right = 34)))
+        assertEquals(Insets(),
+            EpubTemplateSafeAreaPolicy.resolve(844, 390, 0, 0, 844, 390, Insets()))
+    }
+}

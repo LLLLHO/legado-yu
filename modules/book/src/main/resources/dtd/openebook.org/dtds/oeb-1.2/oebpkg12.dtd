@@ -1,1 +1,277 @@
-PCEtLQoKVGl0bGU6CgogICAgIFRoZSBQYWNrYWdlIERvY3VtZW50IFR5cGUgRGVmaW5pdGlvbiAoRFREKSBmb3IgdGhlIE9wZW4KICAgICBlQm9vayBQdWJsaWNhdGlvbiBTdHJ1Y3R1cmUgVmVyc2lvbiAxLjIKCgpWZXJzaW9uOgoKICAgICAxLjIKCgpSZXZpc2lvbjoKCiAgICAgMjAwMjA5MzAteCAgKHN1cGVyY2VkZXMgMjAwMjA2MDUteCkKCgpSZXZpc2lvbiBIaXN0b3J5IE5vdGU6CgogICAgIFRoaXMgcmV2aXNpb24sIDIwMDIwOTMwLXgsIHdoaWNoIHN1cGVyY2VkZXMgdGhlIHByaW9yIHJldmlzaW9uCiAgICAgMjAwMjA2MDUteCwgc29sZWx5IHVwZGF0ZXMgdGhlIGVtYWlsIGFkZHJlc3NlcyB3aXRoaW4gdGhpcwogICAgIGNvbW1lbnQgcHJvbG9ndWUuIE5vIGNoYW5nZXMgd2hhdHNvdmVyIHdlcmUgbWFkZSB0byB0aGUgcGFyc2VkCiAgICAgY29udGVudCBvZiB0aGlzIERURC4KCgpQcmV2aW91cyBSZWxlYXNlZCBWZXJzaW9uOgoKICAgICAxLjAuMSAoUmV2aXNpb24gb2YgMDEtRmVicnVhcnktMjAwMSwgIkRvY3VtZW50IFR5cGUKICAgICAgICAgICAgRGVmaW5pdGlvbiBmb3IgdGhlIE9wZW4gZUJvb2sgcGFja2FnZSB2ZXJzaW9uCiAgICAgICAgICAgIDEuMC4xIikKCgpBdXRob3JzOgoKICAgICBWZXJzaW9uIDEuMDsgMS4wLjEKCiAgICAgICAgICBTdGV2ZSBEZVJvc2UgPHNqZEBzdGcuYnJvd24uZWR1PgogICAgICAgICAgR3VudGVyIEhpbGxlIDxoaWxsZUBhYmMuZGU+CiAgICAgICAgICBCZW4gVHJhZmZvcmQgPGJlbkBsZWdlbmRhcnkub3JnPgogICAgICAgICAgR2FycmV0IFdpbHNvbiA8Z2FycmV0QGdsb2JhbG1lbnRvci5jb20+CgogICAgIFRoaXMgVmVyc2lvbiAxLjIgdXBkYXRlZCBhbmQgZWRpdGVkIGJ5OgoKICAgICAgICAgIEpvbiBOb3JpbmcgPGpvbkBub3JpbmcubmFtZT4KICAgICAgICAgIEJlbmphbWluIEp1bmcgPGJlbmphbWluLmp1bmdAZGVlcHguY29tPgoKClVzYWdlOgoKICAgICA8P3htbCB2ZXJzaW9uPSIxLjAiPz4KICAgICA8IURPQ1RZUEUgcGFja2FnZQogICAgICAgICAgICAgICBQVUJMSUMgIisvL0lTQk4gMC05NjczMDA4LTEtOS8vRFREIE9FQiAxLjIgUGFja2FnZS8vRU4iCiAgICAgICAgICAgICAgICJodHRwOi8vb3BlbmVib29rLm9yZy9kdGRzL29lYi0xLjIvb2VicGtnMTIuZHRkIj4KICAgICA8cGFja2FnZSB1bmlxdWUtaWRlbnRpZmllcj0iZm9vIj4KICAgICAgICAgIG1ldGFkYXRhCiAgICAgICAgICBtYW5pZmVzdAogICAgICAgICAgc3BpbmUKICAgICAgICAgIHRvdXJzCiAgICAgICAgICBndWlkZQogICAgIDwvcGFja2FnZT4KCgpTdW1tYXJ5IERlc2NyaXB0aW9uOgoKICAgICBUaGlzIGlzIHRoZSBQYWNrYWdlIERvY3VtZW50IFR5cGUgRGVmaW5pdGlvbiAoRFREKSBmb3IKICAgICB0aGUgT3BlbiBlQm9vayBQdWJsaWNhdGlvbiBTdHJ1Y3R1cmUgdmVyc2lvbiAxLjIuCgogICAgIENoYW5nZXMgdG8gdGhpcyBEVEQgZnJvbSB2ZXJzaW9uIDEuMC4xIGluY2x1ZGU6CgogICAgICAgICAgYS4gVXBncmFkaW5nIHRoZSA8ZGMtbWV0YWRhdGE+IGNvbnRlbnQgbW9kZWwgdG8KICAgICAgICAgICAgIGZ1bGx5IGNvbmZvcm0gd2l0aCB0aGUgT0VCUFMgMS4yIHNwZWNpZmljYXRpb24KICAgICAgICAgICAgIHJlcXVpcmVtZW50cy4gU3BlY2lmaWNhbGx5LCA8ZGM6TGFuZ3VhZ2U+IGlzCiAgICAgICAgICAgICBub3cgcmVxdWlyZWQsIHdoaWxlIGluIE9FQlBTIDEuMC4xIGl0IHdhcwogICAgICAgICAgICAgb3B0aW9uYWwuCgogICAgICAgICAgYi4gVXBkYXRpbmcgdGhlIG1uZW1vbmljIGNoYXJhY3RlciBlbnRpdHkKICAgICAgICAgICAgIGRlY2xhcmF0aW9uIHRvIHJlZmVyIHRvIHZlcnNpb24gMS4yLgoKICAgICAgICAgIGMuIFVwZGF0aW5nIHRoZSB4bWxuczpkYyBuYW1lc3BhY2UgdG8gcmVmZXIgdG8KICAgICAgICAgICAgIHZlcnNpb24gMS4xIG9mIHRoZSBEdWJsaW4gQ29yZSBNZXRhZGF0YQogICAgICAgICAgICAgSW5pdGlhdGl2ZS4KCiAgICAgICAgICBkLiBFZGl0aW5nIGFuZCB1cGRhdGluZyB0aGUgdmFyaW91cyBub24tcGFyc2VkCiAgICAgICAgICAgICBjb21tZW50cy4KCiAgICAgICAgICBlLiBSZXZpc2luZyB0aGUgbGF5b3V0IChlLmcuLCB3aGl0ZSBzcGFjZQogICAgICAgICAgICAgYWx0ZXJhdGlvbikgdG8gYWlkIGluIHJlYWRhYmlsaXR5LgoKLS0+CgoKICAgIDwhLS0gKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqIC0tPgoKICAgIDwhLS0gWEhUTUwgTU5FTU9OSUMgQ0hBUkFDVEVSIEVOVElUSUVTIC4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgT0VCRW50aXRpZXNQVUJMSUMgIisvL0lTQk4gMC05NjczMDA4LTEtOS8vRFREIE9FQiAxLjIgRW50aXRpZXMvL0VOIiJodHRwOi8vb3BlbmVib29rLm9yZy9kdGRzL29lYi0xLjIvb2ViMTIuZW50Ij4KCiAgICAlT0VCRW50aXRpZXM7CgogICAgPCEtLSAqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiogLS0+CgogICAgPCEtLSBEQVRBVFlQRSBFTlRJVElFUyAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBVbmlmb3JtIFJlc291cmNlIElkZW50aWZpZXIgKFVSSSksIHBlciBbUkZDMjM5Nl0gLS0+CgogICAgPCFFTlRJVFkgJSBVUkkgIkNEQVRBIj4KCiAgICA8IS0tIExhbmd1YWdlIGNvZGUsIHBlciBbUkZDMzA2Nl0gLS0+CgogICAgPCFFTlRJVFkgJSBMYW5ndWFnZUNvZGUgIk5NVE9LRU4iPgoKICAgIDwhLS0gKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqIC0tPgoKICAgIDwhLS0gTkFNRVNQQUNFIEVOVElUSUVTIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgZGMueG1sbnMiJ2h0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvJyI+CgogICAgPCFFTlRJVFkgJSBvZWJway54bWxucyInaHR0cDovL29wZW5lYm9vay5vcmcvbmFtZXNwYWNlcy9vZWItcGFja2FnZS8xLjAvJyI+CgogICAgPCEtLSAqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiogLS0+CgogICAgPCEtLSBFTEVNRU5UIEVOVElUSUVTIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBUaGUgZW50aXR5ICdEQ01ldGFkYXRhT3B0JyBpbmNsdWRlcyB0aGUgMTIgb3B0aW9uYWwKICAgICAgICAgPGRjOlh4eD4gY2hpbGRyZW4gZWxlbWVudHMgb2YgPGRjLW1ldGFkYXRhPi4gSXQgd2lsbAogICAgICAgICBiZSB1c2VkIGluIHRoZSA8ZGMtbWV0YWRhdGE+IGNvbnRlbnQgbW9kZWwuIC0tPgoKICAgIDwhRU5USVRZICUgRENNZXRhZGF0YU9wdCJkYzpDb250cmlidXRvciB8CiAgICAgIGRjOkNvdmVyYWdlICAgIHwKICAgICAgZGM6Q3JlYXRvciAgICAgfAogICAgICBkYzpEYXRlICAgICAgICB8CiAgICAgIGRjOkRlc2NyaXB0aW9uIHwKICAgICAgZGM6Rm9ybWF0ICAgICAgfAogICAgICBkYzpQdWJsaXNoZXIgICB8CiAgICAgIGRjOlJlbGF0aW9uICAgIHwKICAgICAgZGM6UmlnaHRzICAgICAgfAogICAgICBkYzpTb3VyY2UgICAgICB8CiAgICAgIGRjOlN1YmplY3QgICAgIHwKICAgICAgZGM6VHlwZSAgICAgICAgIj4KCiAgICA8IS0tICoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiAtLT4KCiAgICA8IS0tIEFUVFJJQlVURSBFTlRJVElFUyAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IUVOVElUWSAlIENvcmVBdHRyaWJ1dGVzImlkICAgICAgICAgICAgICAgICBJRCAgICAgICAgICAgICAgI0lNUExJRUQiPgoKICAgIDwhRU5USVRZICUgSW50ZXJuYXRpb25hbEF0dHJpYnV0ZXMieG1sOmxhbmcgICAgICAgICAgICVMYW5ndWFnZUNvZGU7ICAjSU1QTElFRCI+CgogICAgPCFFTlRJVFkgJSBDb21tb25BdHRyaWJ1dGVzIiVDb3JlQXR0cmlidXRlczsKICAgICAgJUludGVybmF0aW9uYWxBdHRyaWJ1dGVzOyI+CgogICAgPCEtLSAnRENOYW1lc3BhY2VBdHRyaWJ1dGUnIGlzIGFuIGF0dHJpYnV0ZSBlbnRpdHkgZGVjbGFyaW5nCiAgICAgICAgIHRoZSBEdWJsaW4gQ29yZSBuYW1lc3BhY2UuIFVzZWQgb24gZWFjaCA8ZGM6WHh4PiBlbGVtZW50CiAgICAgICAgIHRvIGFjY29tbW9kYXRlIFhNTCBwYXJzZXJzIHdoaWNoIHVubmVjZXNzYXJpbHkgcmVxdWlyZQogICAgICAgICB0aGlzLiAtLT4KCiAgICA8IUVOVElUWSAlIERDTmFtZXNwYWNlQXR0cmlidXRlInhtbG5zOmRjICAgICAgICAgICAlVVJJOyAgICAgICAgICAgI0ZJWEVEICVkYy54bWxuczsiPgoKICAgIDwhLS0gKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqIC0tPgoKICAgIDwhLS0gRUxFTUVOVFMgQU5EIEFUVFJJQlVURVMgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gPHBhY2thZ2U+IG11c3QgaGF2ZSBhcyBjaGlsZHJlbiBlbGVtZW50cywgaW4gdGhpcyBvcmRlcjoKICAgICAgICAgPG1ldGFkYXRhPiwgPG1hbmlmZXN0PiwgYW5kIDxzcGluZT4sIGFuZCBvcHRpb25hbGx5IG1heQogICAgICAgICBpbmNsdWRlIDx0b3Vycz4gYW5kL29yIDxndWlkZT4uIFRoZSAndW5pcXVlLWlkZW50aWZpZXInCiAgICAgICAgIGF0dHJpYnV0ZSBpcyByZXF1aXJlZCBmb3IgPHBhY2thZ2U+IChzZWUgY29tbWVudCBmb3IKICAgICAgICAgPGRjOklkZW50aWZpZXI+LikgLS0+CgogICAgPCFFTEVNRU5UIHBhY2thZ2UgKG1ldGFkYXRhLCBtYW5pZmVzdCwgc3BpbmUsIHRvdXJzPywgZ3VpZGU/KT48IUFUVExJU1QgcGFja2FnZSVDb21tb25BdHRyaWJ1dGVzO3VuaXF1ZS1pZGVudGlmaWVyICBJRFJFRiAgICAgICAgICAgI1JFUVVJUkVEeG1sbnMgICAgICAgICAgICAgICVVUkk7ICAgICAgICAgICAjRklYRUQgJW9lYnBrLnhtbG5zOz4KCiAgICA8IS0tIDxtZXRhZGF0YT4gbXVzdCBjb250YWluIG9uZSA8ZGMtbWV0YWRhdGE+LCBhbmQKICAgICAgICAgb3B0aW9uYWxseSBjb250YWluIG9uZSA8eC1tZXRhZGF0YT4uIFRoZXJlIGFyZSBubwogICAgICAgICBhdHRyaWJ1dGVzIGZvciA8bWV0YWRhdGE+LiAtLT4KCiAgICA8IUVMRU1FTlQgbWV0YWRhdGEgKGRjLW1ldGFkYXRhLCB4LW1ldGFkYXRhPyk+CgogICAgPCEtLSA8ZGMtbWV0YWRhdGE+IG11c3QgY29udGFpbiBhdCBsZWFzdCBvbmUgPGRjOlRpdGxlPiwKICAgICAgICAgb25lIDxkYzpJZGVudGlmaWVyPiwgYW5kIG9uZSA8ZGM6TGFuZ3VhZ2U+LCBhbmQgbWF5CiAgICAgICAgIGNvbnRhaW4gb25lIG9yIG1vcmUgb2YgZWFjaCBvZiB0aGUgb3RoZXIgdHdlbHZlCiAgICAgICAgIG9wdGlvbmFsIDxkYzpYWFg+IGVsZW1lbnRzLCBhbGwgaW4gYW55IG9yZGVyLiAtLT4KCiAgICA8IUVMRU1FTlQgZGMtbWV0YWRhdGEoICglRENNZXRhZGF0YU9wdDspKiwoIChkYzpUaXRsZSwgKCVEQ01ldGFkYXRhT3B0OyB8IGRjOlRpdGxlKSosKCAoZGM6SWRlbnRpZmllciwgKCVEQ01ldGFkYXRhT3B0OyB8IGRjOlRpdGxlIHwgZGM6SWRlbnRpZmllcikqLGRjOkxhbmd1YWdlKSB8KGRjOkxhbmd1YWdlLCAoJURDTWV0YWRhdGFPcHQ7IHwgZGM6VGl0bGUgfCBkYzpMYW5ndWFnZSkqLGRjOklkZW50aWZpZXIpICkgKSB8KGRjOklkZW50aWZpZXIsICglRENNZXRhZGF0YU9wdDsgfCBkYzpJZGVudGlmaWVyKSosKCAoZGM6VGl0bGUsICglRENNZXRhZGF0YU9wdDsgfCBkYzpJZGVudGlmaWVyIHwgZGM6VGl0bGUpKixkYzpMYW5ndWFnZSkgfAoKICAgICAgICAoZGM6TGFuZ3VhZ2UsICglRENNZXRhZGF0YU9wdDsgfCBkYzpJZGVudGlmaWVyIHwgZGM6TGFuZ3VhZ2UpKixkYzpUaXRsZSkgKSApIHwoZGM6TGFuZ3VhZ2UsICglRENNZXRhZGF0YU9wdDsgfCBkYzpMYW5ndWFnZSkqLCggKGRjOklkZW50aWZpZXIsICglRENNZXRhZGF0YU9wdDsgfCBkYzpMYW5ndWFnZSB8IGRjOklkZW50aWZpZXIpKixkYzpUaXRsZSkgfChkYzpUaXRsZSwgKCVEQ01ldGFkYXRhT3B0OyB8IGRjOkxhbmd1YWdlIHwgZGM6VGl0bGUpKixkYzpJZGVudGlmaWVyKSApICkgKSwoJURDTWV0YWRhdGFPcHQ7IHwgZGM6VGl0bGUgfCBkYzpJZGVudGlmaWVyIHwgZGM6TGFuZ3VhZ2UpKiApPgoKICAgIDwhQVRUTElTVCBkYy1tZXRhZGF0YSVDb21tb25BdHRyaWJ1dGVzOyVEQ05hbWVzcGFjZUF0dHJpYnV0ZTt4bWxuczpvZWJwYWNrYWdlICAgJVVSSTsgICAgICAgICAgICNGSVhFRCAlb2VicGsueG1sbnM7PgoKICAgIDwhLS0gUmVxdWlyZWQgZWxlbWVudHMgZm9yIDxkYy1tZXRhZGF0YT4uIC0tPgoKICAgIDwhRUxFTUVOVCBkYzpUaXRsZSAoI1BDREFUQSk+PCFBVFRMSVNUIGRjOlRpdGxlJUNvbW1vbkF0dHJpYnV0ZXM7JURDTmFtZXNwYWNlQXR0cmlidXRlOz4KCiAgICA8IS0tIE9uZSA8ZGM6SWRlbnRpZmllcj4gbXVzdCBzcGVjaWZ5IGFuICdpZCcgaWRlbnRpY2FsIHRvCiAgICAgICAgIHRoZSB2YWx1ZSBvZiB0aGUgcmVxdWlyZWQgPHBhY2thZ2U+ICd1bmlxdWUtaWRlbnRpZmllcicKICAgICAgICAgYXR0cmlidXRlLiAtLT4KCiAgICA8IUVMRU1FTlQgZGM6SWRlbnRpZmllciAoI1BDREFUQSk+PCFBVFRMSVNUIGRjOklkZW50aWZpZXIlQ29tbW9uQXR0cmlidXRlczslRENOYW1lc3BhY2VBdHRyaWJ1dGU7c2NoZW1lICAgICAgICAgICAgIE5NVE9LRU4gICAgICAgICAjSU1QTElFRD4KCiAgICA8IUVMRU1FTlQgZGM6TGFuZ3VhZ2UgKCNQQ0RBVEEpPjwhQVRUTElTVCBkYzpMYW5ndWFnZSVDb21tb25BdHRyaWJ1dGVzOyVEQ05hbWVzcGFjZUF0dHJpYnV0ZTs+CgogICAgPCEtLSBPcHRpb25hbCBlbGVtZW50cyBmb3IgPGRjLW1ldGFkYXRhPi4gLS0+CgogICAgPCFFTEVNRU5UIGRjOkNvbnRyaWJ1dG9yICgjUENEQVRBKT48IUFUVExJU1QgZGM6Q29udHJpYnV0b3IlQ29tbW9uQXR0cmlidXRlczslRENOYW1lc3BhY2VBdHRyaWJ1dGU7ZmlsZS1hcyAgICAgICAgICAgIENEQVRBICAgICAgICAgICAjSU1QTElFRHJvbGUgICAgICAgICAgICAgICBOTVRPS0VOICAgICAgICAgI0lNUExJRUQ+CgogICAgPCFFTEVNRU5UIGRjOkNvdmVyYWdlICgjUENEQVRBKT48IUFUVExJU1QgZGM6Q292ZXJhZ2UlQ29tbW9uQXR0cmlidXRlczslRENOYW1lc3BhY2VBdHRyaWJ1dGU7PgoKICAgIDwhRUxFTUVOVCBkYzpDcmVhdG9yICgjUENEQVRBKT48IUFUVExJU1QgZGM6Q3JlYXRvciVDb21tb25BdHRyaWJ1dGVzOyVEQ05hbWVzcGFjZUF0dHJpYnV0ZTtmaWxlLWFzICAgICAgICAgICAgQ0RBVEEgICAgICAgICAgICNJTVBMSUVEcm9sZSAgICAgICAgICAgICAgIE5NVE9LRU4gICAgICAgICAjSU1QTElFRD4KCiAgICA8IUVMRU1FTlQgZGM6RGF0ZSAoI1BDREFUQSk+PCFBVFRMSVNUIGRjOkRhdGUlQ29tbW9uQXR0cmlidXRlczslRENOYW1lc3BhY2VBdHRyaWJ1dGU7ZXZlbnQgICAgICAgICAgICAgIE5NVE9LRU4gICAgICAgICAjSU1QTElFRD4KCiAgICA8IUVMRU1FTlQgZGM6RGVzY3JpcHRpb24gKCNQQ0RBVEEpPjwhQVRUTElTVCBkYzpEZXNjcmlwdGlvbiVDb21tb25BdHRyaWJ1dGVzOyVEQ05hbWVzcGFjZUF0dHJpYnV0ZTs+CgogICAgPCFFTEVNRU5UIGRjOkZvcm1hdCAoI1BDREFUQSk+PCFBVFRMSVNUIGRjOkZvcm1hdCVDb21tb25BdHRyaWJ1dGVzOyVEQ05hbWVzcGFjZUF0dHJpYnV0ZTs+CgogICAgPCFFTEVNRU5UIGRjOlB1Ymxpc2hlciAoI1BDREFUQSk+PCFBVFRMSVNUIGRjOlB1Ymxpc2hlciVDb21tb25BdHRyaWJ1dGVzOyVEQ05hbWVzcGFjZUF0dHJpYnV0ZTs+CgogICAgPCFFTEVNRU5UIGRjOlJlbGF0aW9uICgjUENEQVRBKT48IUFUVExJU1QgZGM6UmVsYXRpb24lQ29tbW9uQXR0cmlidXRlczslRENOYW1lc3BhY2VBdHRyaWJ1dGU7PgoKICAgIDwhRUxFTUVOVCBkYzpSaWdodHMgKCNQQ0RBVEEpPjwhQVRUTElTVCBkYzpSaWdodHMlQ29tbW9uQXR0cmlidXRlczslRENOYW1lc3BhY2VBdHRyaWJ1dGU7PgoKICAgIDwhRUxFTUVOVCBkYzpTb3VyY2UgKCNQQ0RBVEEpPjwhQVRUTElTVCBkYzpTb3VyY2UlQ29tbW9uQXR0cmlidXRlczslRENOYW1lc3BhY2VBdHRyaWJ1dGU7PgoKICAgIDwhRUxFTUVOVCBkYzpTdWJqZWN0ICgjUENEQVRBKT48IUFUVExJU1QgZGM6U3ViamVjdCVDb21tb25BdHRyaWJ1dGVzOyVEQ05hbWVzcGFjZUF0dHJpYnV0ZTs+CgogICAgPCFFTEVNRU5UIGRjOlR5cGUgKCNQQ0RBVEEpPgoKICAgIDwhQVRUTElTVCBkYzpUeXBlJUNvbW1vbkF0dHJpYnV0ZXM7JURDTmFtZXNwYWNlQXR0cmlidXRlOz4KCiAgICA8IS0tIDx4LW1ldGFkYXRhPiBtdXN0IGNvbnRhaW4gYXQgbGVhc3Qgb25lIDxtZXRhPi4gLS0+CgogICAgPCFFTEVNRU5UIHgtbWV0YWRhdGEgKG1ldGErKT48IUFUVExJU1QgeC1tZXRhZGF0YSAlQ29tbW9uQXR0cmlidXRlczs+CgogICAgPCEtLSBOb3RlIHRoYXQgJ2NvbnRlbnQnIGFuZCAnbmFtZScgYXJlIHJlcXVpcmVkIGF0dHJpYnV0ZXMKICAgICAgICAgZm9yIDxtZXRhPi4gLS0+CgogICAgPCFFTEVNRU5UIG1ldGEgRU1QVFk+PCFBVFRMSVNUIG1ldGElQ29tbW9uQXR0cmlidXRlcztjb250ZW50ICAgICAgICAgICAgQ0RBVEEgICAgICAgICAgICNSRVFVSVJFRG5hbWUgICAgICAgICAgICAgICBOTVRPS0VOICAgICAgICAgI1JFUVVJUkVEc2NoZW1lICAgICAgICAgICAgIENEQVRBICAgICAgICAgICAjSU1QTElFRD4KCiAgICA8IS0tIDxtYW5pZmVzdD4gbXVzdCBjb250YWluIGF0IGxlYXN0IG9uZSA8aXRlbT4uIC0tPgoKICAgIDwhRUxFTUVOVCBtYW5pZmVzdCAoaXRlbSspPjwhQVRUTElTVCBtYW5pZmVzdCAlQ29tbW9uQXR0cmlidXRlczs+CgogICAgPCEtLSBOb3RlIHRoYXQgJ2hyZWYnLCAnaWQnIGFuZCAnbWVkaWEtdHlwZScgYXJlIHJlcXVpcmVkCiAgICAgICAgIGF0dHJpYnV0ZXMgZm9yIDxpdGVtPi4gLS0+CgogICAgPCFFTEVNRU5UIGl0ZW0gRU1QVFk+PCFBVFRMSVNUIGl0ZW0lSW50ZXJuYXRpb25hbEF0dHJpYnV0ZXM7ZmFsbGJhY2sgICAgICAgICAgIElEUkVGICAgICAgICAgICAjSU1QTElFRGhyZWYgICAgICAgICAgICAgICAlVVJJOyAgICAgICAgICAgI1JFUVVJUkVEaWQgICAgICAgICAgICAgICAgIElEICAgICAgICAgICAgICAjUkVRVUlSRURtZWRpYS10eXBlICAgICAgICAgQ0RBVEEgICAgICAgICAgICNSRVFVSVJFRD4KCiAgICA8IS0tIDxzcGluZT4gbXVzdCBjb250YWluIGF0IGxlYXN0IG9uZSA8aXRlbXJlZj4uIC0tPgoKICAgIDwhRUxFTUVOVCBzcGluZSAoaXRlbXJlZispPjwhQVRUTElTVCBzcGluZSAlQ29tbW9uQXR0cmlidXRlczs+CgogICAgPCEtLSBOb3RlIHRoYXQgJ2lkcmVmJyBpcyBhIHJlcXVpcmVkIGF0dHJpYnV0ZSBmb3IKICAgICAgICAgPGl0ZW1yZWY+LiAtLT4KCiAgICA8IUVMRU1FTlQgaXRlbXJlZiBFTVBUWT48IUFUVExJU1QgaXRlbXJlZiVDb21tb25BdHRyaWJ1dGVzO2lkcmVmICAgICAgICAgICAgICBJRFJFRiAgICAgICAgICAgI1JFUVVJUkVEPgoKICAgIDwhLS0gPHRvdXJzPiBtdXN0IGNvbnRhaW4gYXQgbGVhc3Qgb25lIDx0b3VyPi4gLS0+CgogICAgPCFFTEVNRU5UIHRvdXJzICh0b3VyKyk+PCFBVFRMSVNUIHRvdXJzICVDb21tb25BdHRyaWJ1dGVzOz4KCiAgICA8IS0tIDx0b3VyPiBtdXN0IGNvbnRhaW4gYXQgbGVhc3Qgb25lIDxzaXRlPi4gTm90ZSB0aGF0CiAgICAgICAgICd0aXRsZScgaXMgYSByZXF1aXJlZCBhdHRyaWJ1dGUgZm9yIDx0b3VyPi4gLS0+CgogICAgPCFFTEVNRU5UIHRvdXIgKHNpdGUrKT48IUFUVExJU1QgdG91ciVDb21tb25BdHRyaWJ1dGVzO3RpdGxlICAgICAgICAgICAgICBDREFUQSAgICAgICAgICAgI1JFUVVJUkVEPgoKICAgIDwhLS0gTm90ZSB0aGF0ICdocmVmJyBhbmQgJ3RpdGxlJyBhcmUgcmVxdWlyZWQgYXR0cmlidXRlcwogICAgICAgICBmb3IgPHNpdGU+LiAtLT4KCiAgICA8IUVMRU1FTlQgc2l0ZSBFTVBUWT48IUFUVExJU1Qgc2l0ZSVDb21tb25BdHRyaWJ1dGVzO2hyZWYgICAgICAgICAgICAgICAlVVJJOyAgICAgICAgICAgI1JFUVVJUkVEdGl0bGUgICAgICAgICAgICAgIENEQVRBICAgICAgICAgICAjUkVRVUlSRUQ+CgogICAgPCEtLSA8Z3VpZGU+IG11c3QgY29udGFpbiBhdCBsZWFzdCBvbmUgPHJlZmVyZW5jZT4uIC0tPgoKICAgIDwhRUxFTUVOVCBndWlkZSAocmVmZXJlbmNlKyk+PCFBVFRMSVNUIGd1aWRlICVDb21tb25BdHRyaWJ1dGVzOz4KCiAgICA8IS0tIE5vdGUgdGhhdCAnaHJlZicsICd0aXRsZScgYW5kICd0eXBlJyBhcmUgcmVxdWlyZWQKICAgICAgICAgYXR0cmlidXRlcyBmb3IgPHJlZmVyZW5jZT4uIC0tPgoKICAgIDwhRUxFTUVOVCByZWZlcmVuY2UgRU1QVFk+PCFBVFRMSVNUIHJlZmVyZW5jZSVDb21tb25BdHRyaWJ1dGVzO2hyZWYgICAgICAgICAgICAgICAlVVJJOyAgICAgICAgICAgI1JFUVVJUkVEdGl0bGUgICAgICAgICAgICAgIENEQVRBICAgICAgICAgICAjUkVRVUlSRUR0eXBlICAgICAgICAgICAgICAgTk1UT0tFTiAgICAgICAgICNSRVFVSVJFRD4K
+<!--
+
+Title:
+
+     The Package Document Type Definition (DTD) for the Open
+     eBook Publication Structure Version 1.2
+
+
+Version:
+
+     1.2
+
+
+Revision:
+
+     20020930-x  (supercedes 20020605-x)
+
+
+Revision History Note:
+
+     This revision, 20020930-x, which supercedes the prior revision
+     20020605-x, solely updates the email addresses within this
+     comment prologue. No changes whatsover were made to the parsed
+     content of this DTD.
+
+
+Previous Released Version:
+
+     1.0.1 (Revision of 01-February-2001, "Document Type
+            Definition for the Open eBook package version
+            1.0.1")
+
+
+Authors:
+
+     Version 1.0; 1.0.1
+
+          Steve DeRose <sjd@stg.brown.edu>
+          Gunter Hille <hille@abc.de>
+          Ben Trafford <ben@legendary.org>
+          Garret Wilson <garret@globalmentor.com>
+
+     This Version 1.2 updated and edited by:
+
+          Jon Noring <jon@noring.name>
+          Benjamin Jung <benjamin.jung@deepx.com>
+
+
+Usage:
+
+     <?xml version="1.0"?>
+     <!DOCTYPE package
+               PUBLIC "+//ISBN 0-9673008-1-9//DTD OEB 1.2 Package//EN"
+               "http://openebook.org/dtds/oeb-1.2/oebpkg12.dtd">
+     <package unique-identifier="foo">
+          metadata
+          manifest
+          spine
+          tours
+          guide
+     </package>
+
+
+Summary Description:
+
+     This is the Package Document Type Definition (DTD) for
+     the Open eBook Publication Structure version 1.2.
+
+     Changes to this DTD from version 1.0.1 include:
+
+          a. Upgrading the <dc-metadata> content model to
+             fully conform with the OEBPS 1.2 specification
+             requirements. Specifically, <dc:Language> is
+             now required, while in OEBPS 1.0.1 it was
+             optional.
+
+          b. Updating the mnemonic character entity
+             declaration to refer to version 1.2.
+
+          c. Updating the xmlns:dc namespace to refer to
+             version 1.1 of the Dublin Core Metadata
+             Initiative.
+
+          d. Editing and updating the various non-parsed
+             comments.
+
+          e. Revising the layout (e.g., white space
+             alteration) to aid in readability.
+
+-->
+
+
+    <!-- *************************************************** -->
+
+    <!-- XHTML MNEMONIC CHARACTER ENTITIES ................. -->
+
+    <!ENTITY % OEBEntitiesPUBLIC "+//ISBN 0-9673008-1-9//DTD OEB 1.2 Entities//EN""http://openebook.org/dtds/oeb-1.2/oeb12.ent">
+
+    %OEBEntities;
+
+    <!-- *************************************************** -->
+
+    <!-- DATATYPE ENTITIES ................................. -->
+
+    <!-- Uniform Resource Identifier (URI), per [RFC2396] -->
+
+    <!ENTITY % URI "CDATA">
+
+    <!-- Language code, per [RFC3066] -->
+
+    <!ENTITY % LanguageCode "NMTOKEN">
+
+    <!-- *************************************************** -->
+
+    <!-- NAMESPACE ENTITIES ................................ -->
+
+    <!ENTITY % dc.xmlns"'http://purl.org/dc/elements/1.1/'">
+
+    <!ENTITY % oebpk.xmlns"'http://openebook.org/namespaces/oeb-package/1.0/'">
+
+    <!-- *************************************************** -->
+
+    <!-- ELEMENT ENTITIES .................................. -->
+
+    <!-- The entity 'DCMetadataOpt' includes the 12 optional
+         <dc:Xxx> children elements of <dc-metadata>. It will
+         be used in the <dc-metadata> content model. -->
+
+    <!ENTITY % DCMetadataOpt"dc:Contributor |
+      dc:Coverage    |
+      dc:Creator     |
+      dc:Date        |
+      dc:Description |
+      dc:Format      |
+      dc:Publisher   |
+      dc:Relation    |
+      dc:Rights      |
+      dc:Source      |
+      dc:Subject     |
+      dc:Type        ">
+
+    <!-- *************************************************** -->
+
+    <!-- ATTRIBUTE ENTITIES ................................ -->
+
+    <!ENTITY % CoreAttributes"id                 ID              #IMPLIED">
+
+    <!ENTITY % InternationalAttributes"xml:lang           %LanguageCode;  #IMPLIED">
+
+    <!ENTITY % CommonAttributes"%CoreAttributes;
+      %InternationalAttributes;">
+
+    <!-- 'DCNamespaceAttribute' is an attribute entity declaring
+         the Dublin Core namespace. Used on each <dc:Xxx> element
+         to accommodate XML parsers which unnecessarily require
+         this. -->
+
+    <!ENTITY % DCNamespaceAttribute"xmlns:dc           %URI;           #FIXED %dc.xmlns;">
+
+    <!-- *************************************************** -->
+
+    <!-- ELEMENTS AND ATTRIBUTES ........................... -->
+
+    <!-- <package> must have as children elements, in this order:
+         <metadata>, <manifest>, and <spine>, and optionally may
+         include <tours> and/or <guide>. The 'unique-identifier'
+         attribute is required for <package> (see comment for
+         <dc:Identifier>.) -->
+
+    <!ELEMENT package (metadata, manifest, spine, tours?, guide?)><!ATTLIST package%CommonAttributes;unique-identifier  IDREF           #REQUIREDxmlns              %URI;           #FIXED %oebpk.xmlns;>
+
+    <!-- <metadata> must contain one <dc-metadata>, and
+         optionally contain one <x-metadata>. There are no
+         attributes for <metadata>. -->
+
+    <!ELEMENT metadata (dc-metadata, x-metadata?)>
+
+    <!-- <dc-metadata> must contain at least one <dc:Title>,
+         one <dc:Identifier>, and one <dc:Language>, and may
+         contain one or more of each of the other twelve
+         optional <dc:XXX> elements, all in any order. -->
+
+    <!ELEMENT dc-metadata( (%DCMetadataOpt;)*,( (dc:Title, (%DCMetadataOpt; | dc:Title)*,( (dc:Identifier, (%DCMetadataOpt; | dc:Title | dc:Identifier)*,dc:Language) |(dc:Language, (%DCMetadataOpt; | dc:Title | dc:Language)*,dc:Identifier) ) ) |(dc:Identifier, (%DCMetadataOpt; | dc:Identifier)*,( (dc:Title, (%DCMetadataOpt; | dc:Identifier | dc:Title)*,dc:Language) |
+
+        (dc:Language, (%DCMetadataOpt; | dc:Identifier | dc:Language)*,dc:Title) ) ) |(dc:Language, (%DCMetadataOpt; | dc:Language)*,( (dc:Identifier, (%DCMetadataOpt; | dc:Language | dc:Identifier)*,dc:Title) |(dc:Title, (%DCMetadataOpt; | dc:Language | dc:Title)*,dc:Identifier) ) ) ),(%DCMetadataOpt; | dc:Title | dc:Identifier | dc:Language)* )>
+
+    <!ATTLIST dc-metadata%CommonAttributes;%DCNamespaceAttribute;xmlns:oebpackage   %URI;           #FIXED %oebpk.xmlns;>
+
+    <!-- Required elements for <dc-metadata>. -->
+
+    <!ELEMENT dc:Title (#PCDATA)><!ATTLIST dc:Title%CommonAttributes;%DCNamespaceAttribute;>
+
+    <!-- One <dc:Identifier> must specify an 'id' identical to
+         the value of the required <package> 'unique-identifier'
+         attribute. -->
+
+    <!ELEMENT dc:Identifier (#PCDATA)><!ATTLIST dc:Identifier%CommonAttributes;%DCNamespaceAttribute;scheme             NMTOKEN         #IMPLIED>
+
+    <!ELEMENT dc:Language (#PCDATA)><!ATTLIST dc:Language%CommonAttributes;%DCNamespaceAttribute;>
+
+    <!-- Optional elements for <dc-metadata>. -->
+
+    <!ELEMENT dc:Contributor (#PCDATA)><!ATTLIST dc:Contributor%CommonAttributes;%DCNamespaceAttribute;file-as            CDATA           #IMPLIEDrole               NMTOKEN         #IMPLIED>
+
+    <!ELEMENT dc:Coverage (#PCDATA)><!ATTLIST dc:Coverage%CommonAttributes;%DCNamespaceAttribute;>
+
+    <!ELEMENT dc:Creator (#PCDATA)><!ATTLIST dc:Creator%CommonAttributes;%DCNamespaceAttribute;file-as            CDATA           #IMPLIEDrole               NMTOKEN         #IMPLIED>
+
+    <!ELEMENT dc:Date (#PCDATA)><!ATTLIST dc:Date%CommonAttributes;%DCNamespaceAttribute;event              NMTOKEN         #IMPLIED>
+
+    <!ELEMENT dc:Description (#PCDATA)><!ATTLIST dc:Description%CommonAttributes;%DCNamespaceAttribute;>
+
+    <!ELEMENT dc:Format (#PCDATA)><!ATTLIST dc:Format%CommonAttributes;%DCNamespaceAttribute;>
+
+    <!ELEMENT dc:Publisher (#PCDATA)><!ATTLIST dc:Publisher%CommonAttributes;%DCNamespaceAttribute;>
+
+    <!ELEMENT dc:Relation (#PCDATA)><!ATTLIST dc:Relation%CommonAttributes;%DCNamespaceAttribute;>
+
+    <!ELEMENT dc:Rights (#PCDATA)><!ATTLIST dc:Rights%CommonAttributes;%DCNamespaceAttribute;>
+
+    <!ELEMENT dc:Source (#PCDATA)><!ATTLIST dc:Source%CommonAttributes;%DCNamespaceAttribute;>
+
+    <!ELEMENT dc:Subject (#PCDATA)><!ATTLIST dc:Subject%CommonAttributes;%DCNamespaceAttribute;>
+
+    <!ELEMENT dc:Type (#PCDATA)>
+
+    <!ATTLIST dc:Type%CommonAttributes;%DCNamespaceAttribute;>
+
+    <!-- <x-metadata> must contain at least one <meta>. -->
+
+    <!ELEMENT x-metadata (meta+)><!ATTLIST x-metadata %CommonAttributes;>
+
+    <!-- Note that 'content' and 'name' are required attributes
+         for <meta>. -->
+
+    <!ELEMENT meta EMPTY><!ATTLIST meta%CommonAttributes;content            CDATA           #REQUIREDname               NMTOKEN         #REQUIREDscheme             CDATA           #IMPLIED>
+
+    <!-- <manifest> must contain at least one <item>. -->
+
+    <!ELEMENT manifest (item+)><!ATTLIST manifest %CommonAttributes;>
+
+    <!-- Note that 'href', 'id' and 'media-type' are required
+         attributes for <item>. -->
+
+    <!ELEMENT item EMPTY><!ATTLIST item%InternationalAttributes;fallback           IDREF           #IMPLIEDhref               %URI;           #REQUIREDid                 ID              #REQUIREDmedia-type         CDATA           #REQUIRED>
+
+    <!-- <spine> must contain at least one <itemref>. -->
+
+    <!ELEMENT spine (itemref+)><!ATTLIST spine %CommonAttributes;>
+
+    <!-- Note that 'idref' is a required attribute for
+         <itemref>. -->
+
+    <!ELEMENT itemref EMPTY><!ATTLIST itemref%CommonAttributes;idref              IDREF           #REQUIRED>
+
+    <!-- <tours> must contain at least one <tour>. -->
+
+    <!ELEMENT tours (tour+)><!ATTLIST tours %CommonAttributes;>
+
+    <!-- <tour> must contain at least one <site>. Note that
+         'title' is a required attribute for <tour>. -->
+
+    <!ELEMENT tour (site+)><!ATTLIST tour%CommonAttributes;title              CDATA           #REQUIRED>
+
+    <!-- Note that 'href' and 'title' are required attributes
+         for <site>. -->
+
+    <!ELEMENT site EMPTY><!ATTLIST site%CommonAttributes;href               %URI;           #REQUIREDtitle              CDATA           #REQUIRED>
+
+    <!-- <guide> must contain at least one <reference>. -->
+
+    <!ELEMENT guide (reference+)><!ATTLIST guide %CommonAttributes;>
+
+    <!-- Note that 'href', 'title' and 'type' are required
+         attributes for <reference>. -->
+
+    <!ELEMENT reference EMPTY><!ATTLIST reference%CommonAttributes;href               %URI;           #REQUIREDtitle              CDATA           #REQUIREDtype               NMTOKEN         #REQUIRED>

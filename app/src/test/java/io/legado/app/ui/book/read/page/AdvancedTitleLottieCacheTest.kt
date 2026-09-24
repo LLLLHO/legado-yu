@@ -1,1 +1,88 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0Tm90RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEFkdmFuY2VkVGl0bGVMb3R0aWVDYWNoZVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gY29tcG9zaXRpb25LZXlzRG9Ob3RSZXVzZUtub3duSGFzaENvbGxpc2lvbigpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoIkZCIi5oYXNoQ29kZSgpLCAiRWEiLmhhc2hDb2RlKCkpCiAgICAgICAgYXNzZXJ0Tm90RXF1YWxzKAogICAgICAgICAgICBBZHZhbmNlZFRpdGxlTG90dGllS2V5cy5jb21wb3NpdGlvbigiRkIiLCAxMDAsIDQwKSwKICAgICAgICAgICAgQWR2YW5jZWRUaXRsZUxvdHRpZUtleXMuY29tcG9zaXRpb24oIkVhIiwgMTAwLCA0MCkKICAgICAgICApCiAgICAgICAgYXNzZXJ0Tm90RXF1YWxzKAogICAgICAgICAgICBBZHZhbmNlZFRpdGxlTG90dGllS2V5cy5zdHlsZWRKc29uKCJGQiIsIDB4ZmYwMCwgMSksCiAgICAgICAgICAgIEFkdmFuY2VkVGl0bGVMb3R0aWVLZXlzLnN0eWxlZEpzb24oIkVhIiwgMHhmZjAwLCAxKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGxhcmdlRW1iZWRkZWRBc3NldEJ1aWxkc1N0YWJsZUNhY2hlS2V5cygpIHsKICAgICAgICB2YWwganNvbiA9ICIiInsidyI6MTkyMCwiaCI6MTUzMCwiYXNzZXRzIjpbeyJwIjoiZGF0YTppbWFnZS9wbmc7YmFzZTY0LCR7IkEiLnJlcGVhdCgxOTBfMDAwKX0ifV0sImxheWVycyI6W3t9XX0iIiIKICAgICAgICB2YWwgc3R5bGVkS2V5ID0gQWR2YW5jZWRUaXRsZUxvdHRpZUtleXMuc3R5bGVkSnNvbihqc29uLCAweDEyMzQ1NiwgMSkKICAgICAgICB2YWwgY29tcG9zaXRpb25LZXkgPSBBZHZhbmNlZFRpdGxlTG90dGllS2V5cy5jb21wb3NpdGlvbihqc29uLCA5MDAsIDcxNykKCiAgICAgICAgYXNzZXJ0RXF1YWxzKHN0eWxlZEtleSwgQWR2YW5jZWRUaXRsZUxvdHRpZUtleXMuc3R5bGVkSnNvbihqc29uLCAweDEyMzQ1NiwgMSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGNvbXBvc2l0aW9uS2V5LCBBZHZhbmNlZFRpdGxlTG90dGllS2V5cy5jb21wb3NpdGlvbihqc29uLCA5MDAsIDcxNykpCiAgICAgICAgYXNzZXJ0VHJ1ZShzdHlsZWRLZXkuc3RhcnRzV2l0aCgiYWR2YW5jZWRfdGl0bGVfc3R5bGU6IikpCiAgICAgICAgYXNzZXJ0VHJ1ZShjb21wb3NpdGlvbktleS5zdGFydHNXaXRoKCJhZHZhbmNlZF90aXRsZToiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIG92ZXJzaXplZEpzb25Ta2lwc09iamVjdFRyZWVTdHlsaW5nKCkgewogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIEFkdmFuY2VkVGl0bGVMb3R0aWVLZXlzLmNhbkFwcGx5RmFsbGJhY2tTdHlsZSgKICAgICAgICAgICAgICAgICJ4Ii5yZXBlYXQoQWR2YW5jZWRUaXRsZUxvdHRpZUtleXMuTUFYX1NUWUxBQkxFX0pTT05fQ0hBUlMpCiAgICAgICAgICAgICkKICAgICAgICApCiAgICAgICAgYXNzZXJ0RmFsc2UoCiAgICAgICAgICAgIEFkdmFuY2VkVGl0bGVMb3R0aWVLZXlzLmNhbkFwcGx5RmFsbGJhY2tTdHlsZSgKICAgICAgICAgICAgICAgICJ4Ii5yZXBlYXQoQWR2YW5jZWRUaXRsZUxvdHRpZUtleXMuTUFYX1NUWUxBQkxFX0pTT05fQ0hBUlMgKyAxKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBBZHZhbmNlZFRpdGxlTG90dGllS2V5cy5jYW5BcHBseUZhbGxiYWNrU3R5bGUoCiAgICAgICAgICAgICAgICAiXHU0ZTJkIi5yZXBlYXQoQWR2YW5jZWRUaXRsZUxvdHRpZUtleXMuTUFYX1NUWUxBQkxFX0pTT05fVVRGOF9CWVRFUyAvIDMgKyAxKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gb3ZlcnNpemVkU3R5bGVkSnNvbklzTm90Q2FjaGVkKCkgewogICAgICAgIHZhbCBjYWNoZSA9IFN0eWxlZExvdHRpZUpzb25DYWNoZSgKICAgICAgICAgICAgbWF4Q2hhcnMgPSAxMiwKICAgICAgICAgICAgbWF4VXRmOEJ5dGVzID0gMTYsCiAgICAgICAgICAgIG1heEVudHJ5Q2hhcnMgPSA4LAogICAgICAgICAgICBtYXhFbnRyeVV0ZjhCeXRlcyA9IDgKICAgICAgICApCgogICAgICAgIGFzc2VydEZhbHNlKGNhY2hlLnB1dCgibGFyZ2UiLCBTdHlsZWRMb3R0aWVKc29uKCIxMjM0NTY3ODkiLCBudWxsKSkpCiAgICAgICAgYXNzZXJ0TnVsbChjYWNoZVsibGFyZ2UiXSkKICAgICAgICBhc3NlcnRFcXVhbHMoVHJpcGxlKDAsIDAsIDApLCBjYWNoZS5zdGF0cygpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gY2FjaGVFdmljdHNCeUNoYXJhY3RlckFuZFV0ZjhCdWRnZXRzKCkgewogICAgICAgIHZhbCBjYWNoZSA9IFN0eWxlZExvdHRpZUpzb25DYWNoZSgKICAgICAgICAgICAgbWF4Q2hhcnMgPSA4LAogICAgICAgICAgICBtYXhVdGY4Qnl0ZXMgPSA5LAogICAgICAgICAgICBtYXhFbnRyeUNoYXJzID0gOCwKICAgICAgICAgICAgbWF4RW50cnlVdGY4Qnl0ZXMgPSA5CiAgICAgICAgKQogICAgICAgIGFzc2VydFRydWUoY2FjaGUucHV0KCJhc2NpaSIsIFN0eWxlZExvdHRpZUpzb24oIjEyMzQiLCBudWxsKSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShjYWNoZS5wdXQoImNqayIsIFN0eWxlZExvdHRpZUpzb24oIlx1NGUyZFx1NjU4NyIsIExvdHRpZURlY29kZVNpemUoMTAsIDIwKSkpKQoKICAgICAgICBhc3NlcnROdWxsKGNhY2hlWyJhc2NpaSJdKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgU3R5bGVkTG90dGllSnNvbigiXHU0ZTJkXHU2NTg3IiwgTG90dGllRGVjb2RlU2l6ZSgxMCwgMjApKSwKICAgICAgICAgICAgY2FjaGVbImNqayJdCiAgICAgICAgKQogICAgICAgIGFzc2VydEVxdWFscyhUcmlwbGUoMSwgMiwgNiksIGNhY2hlLnN0YXRzKCkpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.page
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class AdvancedTitleLottieCacheTest {
+
+    @Test
+    fun compositionKeysDoNotReuseKnownHashCollision() {
+        assertEquals("FB".hashCode(), "Ea".hashCode())
+        assertNotEquals(
+            AdvancedTitleLottieKeys.composition("FB", 100, 40),
+            AdvancedTitleLottieKeys.composition("Ea", 100, 40)
+        )
+        assertNotEquals(
+            AdvancedTitleLottieKeys.styledJson("FB", 0xff00, 1),
+            AdvancedTitleLottieKeys.styledJson("Ea", 0xff00, 1)
+        )
+    }
+
+    @Test
+    fun largeEmbeddedAssetBuildsStableCacheKeys() {
+        val json = """{"w":1920,"h":1530,"assets":[{"p":"data:image/png;base64,${"A".repeat(190_000)}"}],"layers":[{}]}"""
+        val styledKey = AdvancedTitleLottieKeys.styledJson(json, 0x123456, 1)
+        val compositionKey = AdvancedTitleLottieKeys.composition(json, 900, 717)
+
+        assertEquals(styledKey, AdvancedTitleLottieKeys.styledJson(json, 0x123456, 1))
+        assertEquals(compositionKey, AdvancedTitleLottieKeys.composition(json, 900, 717))
+        assertTrue(styledKey.startsWith("advanced_title_style:"))
+        assertTrue(compositionKey.startsWith("advanced_title:"))
+    }
+
+    @Test
+    fun oversizedJsonSkipsObjectTreeStyling() {
+        assertTrue(
+            AdvancedTitleLottieKeys.canApplyFallbackStyle(
+                "x".repeat(AdvancedTitleLottieKeys.MAX_STYLABLE_JSON_CHARS)
+            )
+        )
+        assertFalse(
+            AdvancedTitleLottieKeys.canApplyFallbackStyle(
+                "x".repeat(AdvancedTitleLottieKeys.MAX_STYLABLE_JSON_CHARS + 1)
+            )
+        )
+        assertFalse(
+            AdvancedTitleLottieKeys.canApplyFallbackStyle(
+                "\u4e2d".repeat(AdvancedTitleLottieKeys.MAX_STYLABLE_JSON_UTF8_BYTES / 3 + 1)
+            )
+        )
+    }
+
+    @Test
+    fun oversizedStyledJsonIsNotCached() {
+        val cache = StyledLottieJsonCache(
+            maxChars = 12,
+            maxUtf8Bytes = 16,
+            maxEntryChars = 8,
+            maxEntryUtf8Bytes = 8
+        )
+
+        assertFalse(cache.put("large", StyledLottieJson("123456789", null)))
+        assertNull(cache["large"])
+        assertEquals(Triple(0, 0, 0), cache.stats())
+    }
+
+    @Test
+    fun cacheEvictsByCharacterAndUtf8Budgets() {
+        val cache = StyledLottieJsonCache(
+            maxChars = 8,
+            maxUtf8Bytes = 9,
+            maxEntryChars = 8,
+            maxEntryUtf8Bytes = 9
+        )
+        assertTrue(cache.put("ascii", StyledLottieJson("1234", null)))
+        assertTrue(cache.put("cjk", StyledLottieJson("\u4e2d\u6587", LottieDecodeSize(10, 20))))
+
+        assertNull(cache["ascii"])
+        assertEquals(
+            StyledLottieJson("\u4e2d\u6587", LottieDecodeSize(10, 20)),
+            cache["cjk"]
+        )
+        assertEquals(Triple(1, 2, 6), cache.stats())
+    }
+}

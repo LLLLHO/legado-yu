@@ -1,1 +1,95 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5jb25maWcKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlVmlld01vZGVsCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkV2ZW50QnVzCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5IdHRwVFRTCmltcG9ydCBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbi5Ob1N0YWNrVHJhY2VFeGNlcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5Db25jdXJyZW50UmF0ZUxpbWl0ZXIuQ29tcGFuaW9uLmNvbmN1cnJlbnRSZWNvcmRNYXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5yZWFkYWxvdWQuc3BlZWNoLlNwZWVjaFJvdXRlU2FuaXRpemVyCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlJlYWRBbG91ZAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRDbGlwVGV4dAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc0pzb25BcnJheQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc0pzb25PYmplY3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucG9zdEV2ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQoKY2xhc3MgSHR0cFR0c0VkaXRWaWV3TW9kZWwoYXBwOiBBcHBsaWNhdGlvbikgOiBCYXNlVmlld01vZGVsKGFwcCkgewoKICAgIHZhciBpZDogTG9uZz8gPSBudWxsCiAgICB2YXIgaHR0cFRUUzogSHR0cFRUUz8gPSBudWxsCgogICAgZnVuIGluaXREYXRhKGFyZ3VtZW50czogQnVuZGxlPywgc3VjY2VzczogKGh0dHBUVFM6IEh0dHBUVFMpIC0+IFVuaXQpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgaWYgKGlkID09IG51bGwpIHsKICAgICAgICAgICAgICAgIHZhbCBhcmd1bWVudElkID0gYXJndW1lbnRzPy5nZXRMb25nKCJpZCIpCiAgICAgICAgICAgICAgICBpZiAoYXJndW1lbnRJZCAhPSBudWxsICYmIGFyZ3VtZW50SWQgIT0gMEwpIHsKICAgICAgICAgICAgICAgICAgICBpZCA9IGFyZ3VtZW50SWQKICAgICAgICAgICAgICAgICAgICB2YWwgc291cmNlID0gYXBwRGIuaHR0cFRUU0Rhby5nZXQoYXJndW1lbnRJZCkKICAgICAgICAgICAgICAgICAgICBodHRwVFRTID0gc291cmNlCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuQGV4ZWN1dGUgc291cmNlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuQGV4ZWN1dGUgbnVsbAogICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgaXQ/LmxldCB7CiAgICAgICAgICAgICAgICBzdWNjZXNzLmludm9rZShpdCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2F2ZShodHRwVFRTOiBIdHRwVFRTLCBzdWNjZXNzOiAoKCkgLT4gVW5pdCk/ID0gbnVsbCkgewogICAgICAgIGlkID0gaHR0cFRUUy5pZAogICAgICAgIHRoaXMuaHR0cFRUUyA9IGh0dHBUVFMKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgYXBwRGIuaHR0cFRUU0Rhby5pbnNlcnQoaHR0cFRUUykKICAgICAgICAgICAgU3BlZWNoUm91dGVTYW5pdGl6ZXIuY2xlYW5JbnZhbGlkUm91dGVzKCkKICAgICAgICAgICAgY29uY3VycmVudFJlY29yZE1hcC5yZW1vdmUoaHR0cFRUUy5nZXRLZXkoKSkgLy/liKDpmaTlubblj5HpmZDliLbnvJPlrZgKICAgICAgICAgICAgUmVhZEFsb3VkLnJlZnJlc2hSZWFkQWxvdWRDbGFzcygpCiAgICAgICAgICAgIHBvc3RFdmVudCgKICAgICAgICAgICAgICAgIEV2ZW50QnVzLlJFQURfQUxPVURfQ09ORklHX0NIQU5HRUQsCiAgICAgICAgICAgICAgICBCdW5kbGUoKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgcHV0U3RyaW5nKAogICAgICAgICAgICAgICAgICAgICAgICBFdmVudEJ1cy5SRUFEX0FMT1VEX0NPTkZJR19TQ09QRSwKICAgICAgICAgICAgICAgICAgICAgICAgRXZlbnRCdXMuUkVBRF9BTE9VRF9DT05GSUdfU0NPUEVfRU5HSU5FCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApCiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICBzdWNjZXNzPy5pbnZva2UoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gaW1wb3J0RnJvbUNsaXAob25TdWNjZXNzOiAoaHR0cFRUUzogSHR0cFRUUykgLT4gVW5pdCkgewogICAgICAgIHZhbCB0ZXh0ID0gY29udGV4dC5nZXRDbGlwVGV4dCgpCiAgICAgICAgaWYgKHRleHQuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgIGNvbnRleHQudG9hc3RPblVpKCLliarotLTmnb/kuLrnqboiKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGltcG9ydFNvdXJjZSh0ZXh0LCBvblN1Y2Nlc3MpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBpbXBvcnRTb3VyY2UodGV4dDogU3RyaW5nLCBvblN1Y2Nlc3M6IChodHRwVFRTOiBIdHRwVFRTKSAtPiBVbml0KSB7CiAgICAgICAgdmFsIHRleHQxID0gdGV4dC50cmltKCkKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICB0ZXh0MS5pc0pzb25PYmplY3QoKSAtPiB7CiAgICAgICAgICAgICAgICAgICAgSHR0cFRUUy5mcm9tSnNvbih0ZXh0MSkuZ2V0T3JUaHJvdygpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB0ZXh0MS5pc0pzb25BcnJheSgpIC0+IHsKICAgICAgICAgICAgICAgICAgICBIdHRwVFRTLmZyb21Kc29uQXJyYXkodGV4dDEpLmdldE9yVGhyb3coKS5maXJzdCgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgICAgICB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuagvOW8j+S4jeWvuSIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIG9uU3VjY2Vzcy5pbnZva2UoaXQpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkoaXQubG9jYWxpemVkTWVzc2FnZSkKICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.ui.book.read.config
+
+import android.app.Application
+import android.os.Bundle
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.EventBus
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.HttpTTS
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.ConcurrentRateLimiter.Companion.concurrentRecordMap
+import io.legado.app.help.readaloud.speech.SpeechRouteSanitizer
+import io.legado.app.model.ReadAloud
+import io.legado.app.utils.getClipText
+import io.legado.app.utils.isJsonArray
+import io.legado.app.utils.isJsonObject
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.toastOnUi
+
+class HttpTtsEditViewModel(app: Application) : BaseViewModel(app) {
+
+    var id: Long? = null
+    var httpTTS: HttpTTS? = null
+
+    fun initData(arguments: Bundle?, success: (httpTTS: HttpTTS) -> Unit) {
+        execute {
+            if (id == null) {
+                val argumentId = arguments?.getLong("id")
+                if (argumentId != null && argumentId != 0L) {
+                    id = argumentId
+                    val source = appDb.httpTTSDao.get(argumentId)
+                    httpTTS = source
+                    return@execute source
+                }
+            }
+            return@execute null
+        }.onSuccess {
+            it?.let {
+                success.invoke(it)
+            }
+        }
+    }
+
+    fun save(httpTTS: HttpTTS, success: (() -> Unit)? = null) {
+        id = httpTTS.id
+        this.httpTTS = httpTTS
+        execute {
+            appDb.httpTTSDao.insert(httpTTS)
+            SpeechRouteSanitizer.cleanInvalidRoutes()
+            concurrentRecordMap.remove(httpTTS.getKey()) //删除并发限制缓存
+            ReadAloud.refreshReadAloudClass()
+            postEvent(
+                EventBus.READ_ALOUD_CONFIG_CHANGED,
+                Bundle().apply {
+                    putString(
+                        EventBus.READ_ALOUD_CONFIG_SCOPE,
+                        EventBus.READ_ALOUD_CONFIG_SCOPE_ENGINE
+                    )
+                }
+            )
+        }.onSuccess {
+            success?.invoke()
+        }
+    }
+
+    fun importFromClip(onSuccess: (httpTTS: HttpTTS) -> Unit) {
+        val text = context.getClipText()
+        if (text.isNullOrBlank()) {
+            context.toastOnUi("剪贴板为空")
+        } else {
+            importSource(text, onSuccess)
+        }
+    }
+
+    fun importSource(text: String, onSuccess: (httpTTS: HttpTTS) -> Unit) {
+        val text1 = text.trim()
+        execute {
+            when {
+                text1.isJsonObject() -> {
+                    HttpTTS.fromJson(text1).getOrThrow()
+                }
+                text1.isJsonArray() -> {
+                    HttpTTS.fromJsonArray(text1).getOrThrow().first()
+                }
+                else -> {
+                    throw NoStackTraceException("格式不对")
+                }
+            }
+        }.onSuccess {
+            onSuccess.invoke(it)
+        }.onError {
+            context.toastOnUi(it.localizedMessage)
+        }
+    }
+
+}

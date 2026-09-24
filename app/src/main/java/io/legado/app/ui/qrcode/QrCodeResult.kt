@@ -1,1 +1,23 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnFyY29kZQoKaW1wb3J0IGFuZHJvaWQuYXBwLkFjdGl2aXR5LlJFU1VMVF9PSwppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3VsdC5jb250cmFjdC5BY3Rpdml0eVJlc3VsdENvbnRyYWN0CgpjbGFzcyBRckNvZGVSZXN1bHQgOiBBY3Rpdml0eVJlc3VsdENvbnRyYWN0PFVuaXQ/LCBTdHJpbmc/PigpIHsKCiAgICBvdmVycmlkZSBmdW4gY3JlYXRlSW50ZW50KGNvbnRleHQ6IENvbnRleHQsIGlucHV0OiBVbml0Pyk6IEludGVudCB7CiAgICAgICAgcmV0dXJuIEludGVudChjb250ZXh0LCBRckNvZGVBY3Rpdml0eTo6Y2xhc3MuamF2YSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcGFyc2VSZXN1bHQocmVzdWx0Q29kZTogSW50LCBpbnRlbnQ6IEludGVudD8pOiBTdHJpbmc/IHsKICAgICAgICBpZiAocmVzdWx0Q29kZSA9PSBSRVNVTFRfT0spIHsKICAgICAgICAgICAgaW50ZW50Py5nZXRTdHJpbmdFeHRyYSgicmVzdWx0Iik/LmxldCB7CiAgICAgICAgICAgICAgICByZXR1cm4gaXQKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKfQ==
+package io.legado.app.ui.qrcode
+
+import android.app.Activity.RESULT_OK
+import android.content.Context
+import android.content.Intent
+import androidx.activity.result.contract.ActivityResultContract
+
+class QrCodeResult : ActivityResultContract<Unit?, String?>() {
+
+    override fun createIntent(context: Context, input: Unit?): Intent {
+        return Intent(context, QrCodeActivity::class.java)
+    }
+
+    override fun parseResult(resultCode: Int, intent: Intent?): String? {
+        if (resultCode == RESULT_OK) {
+            intent?.getStringExtra("result")?.let {
+                return it
+            }
+        }
+        return null
+    }
+
+}

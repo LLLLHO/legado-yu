@@ -1,1 +1,119 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Db2xvckludAppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5GbG9hdFJhbmdlCmltcG9ydCBhbmRyb2lkeC5jb3JlLmdyYXBoaWNzLkNvbG9yVXRpbHMKaW1wb3J0IGtvdGxpbi5tYXRoLm1heAppbXBvcnQga290bGluLm1hdGgubWluCmltcG9ydCBrb3RsaW4ubWF0aC5wb3cKaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9JbnQKaW1wb3J0IGtvdGxpbi5tYXRoLnNxcnQKCkBTdXBwcmVzcygidW51c2VkIiwgIk1lbWJlclZpc2liaWxpdHlDYW5CZVByaXZhdGUiKQpvYmplY3QgQ29sb3JVdGlscyB7CgogICAgZnVuIGlzQ29sb3JMaWdodChAQ29sb3JJbnQgY29sb3I6IEludCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBDb2xvclV0aWxzLmNhbGN1bGF0ZUx1bWluYW5jZShjb2xvcikgPj0gMC41CiAgICB9CgogICAgZnVuIGludFRvU3RyaW5nKGludENvbG9yOiBJbnQpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBTdHJpbmcuZm9ybWF0KCIjJTA2WCIsIDB4RkZGRkZGIGFuZCBpbnRDb2xvcikKICAgIH0KCiAgICBmdW4gc3RyaXBBbHBoYShAQ29sb3JJbnQgY29sb3I6IEludCk6IEludCB7CiAgICAgICAgcmV0dXJuIC0weDEwMDAwMDAgb3IgY29sb3IKICAgIH0KCiAgICBAQ29sb3JJbnQKICAgIGZ1biBzaGlmdENvbG9yKEBDb2xvckludCBjb2xvcjogSW50LCBARmxvYXRSYW5nZShmcm9tID0gMC4wLCB0byA9IDIuMCkgYnk6IEZsb2F0KTogSW50IHsKICAgICAgICBpZiAoYnkgPT0gMWYpIHJldHVybiBjb2xvcgogICAgICAgIHZhbCBhbHBoYSA9IENvbG9yLmFscGhhKGNvbG9yKQogICAgICAgIHZhbCBoc3YgPSBGbG9hdEFycmF5KDMpCiAgICAgICAgQ29sb3IuY29sb3JUb0hTVihjb2xvciwgaHN2KQogICAgICAgIGhzdlsyXSAqPSBieSAvLyB2YWx1ZSBjb21wb25lbnQKICAgICAgICByZXR1cm4gKGFscGhhIHNobCAyNCkgKyAoMHgwMGZmZmZmZiBhbmQgQ29sb3IuSFNWVG9Db2xvcihoc3YpKQogICAgfQoKICAgIEBDb2xvckludAogICAgZnVuIGRhcmtlbkNvbG9yKEBDb2xvckludCBjb2xvcjogSW50KTogSW50IHsKICAgICAgICByZXR1cm4gc2hpZnRDb2xvcihjb2xvciwgMC45ZikKICAgIH0KCiAgICBAQ29sb3JJbnQKICAgIGZ1biBsaWdodGVuQ29sb3IoQENvbG9ySW50IGNvbG9yOiBJbnQpOiBJbnQgewogICAgICAgIHJldHVybiBzaGlmdENvbG9yKGNvbG9yLCAxLjFmKQogICAgfQoKICAgIEBDb2xvckludAogICAgZnVuIGludmVydENvbG9yKEBDb2xvckludCBjb2xvcjogSW50KTogSW50IHsKICAgICAgICB2YWwgciA9IDI1NSAtIENvbG9yLnJlZChjb2xvcikKICAgICAgICB2YWwgZyA9IDI1NSAtIENvbG9yLmdyZWVuKGNvbG9yKQogICAgICAgIHZhbCBiID0gMjU1IC0gQ29sb3IuYmx1ZShjb2xvcikKICAgICAgICByZXR1cm4gQ29sb3IuYXJnYihDb2xvci5hbHBoYShjb2xvciksIHIsIGcsIGIpCiAgICB9CgogICAgQENvbG9ySW50CiAgICBmdW4gYWRqdXN0QWxwaGEoQENvbG9ySW50IGNvbG9yOiBJbnQsIEBGbG9hdFJhbmdlKGZyb20gPSAwLjAsIHRvID0gMS4wKSBmYWN0b3I6IEZsb2F0KTogSW50IHsKICAgICAgICB2YWwgYWxwaGEgPSAoQ29sb3IuYWxwaGEoY29sb3IpICogZmFjdG9yKS5yb3VuZFRvSW50KCkKICAgICAgICB2YWwgcmVkID0gQ29sb3IucmVkKGNvbG9yKQogICAgICAgIHZhbCBncmVlbiA9IENvbG9yLmdyZWVuKGNvbG9yKQogICAgICAgIHZhbCBibHVlID0gQ29sb3IuYmx1ZShjb2xvcikKICAgICAgICByZXR1cm4gQ29sb3IuYXJnYihhbHBoYSwgcmVkLCBncmVlbiwgYmx1ZSkKICAgIH0KCiAgICBAQ29sb3JJbnQKICAgIGZ1biB3aXRoQWxwaGEoQENvbG9ySW50IGJhc2VDb2xvcjogSW50LCBARmxvYXRSYW5nZShmcm9tID0gMC4wLCB0byA9IDEuMCkgYWxwaGE6IEZsb2F0KTogSW50IHsKICAgICAgICB2YWwgYSA9IG1pbigyNTUsIG1heCgwLCAoYWxwaGEgKiAyNTUpLnRvSW50KCkpKSBzaGwgMjQKICAgICAgICB2YWwgcmdiID0gMHgwMGZmZmZmZiBhbmQgYmFzZUNvbG9yCiAgICAgICAgcmV0dXJuIGEgKyByZ2IKICAgIH0KCiAgICAvKioKICAgICAqIFRha2VuIGZyb20gQ29sbGFwc2luZ1Rvb2xiYXJMYXlvdXQncyBDb2xsYXBzaW5nVGV4dEhlbHBlciBjbGFzcy4KICAgICAqLwogICAgZnVuIGJsZW5kQ29sb3JzKGNvbG9yMTogSW50LCBjb2xvcjI6IEludCwgQEZsb2F0UmFuZ2UoZnJvbSA9IDAuMCwgdG8gPSAxLjApIHJhdGlvOiBGbG9hdCk6IEludCB7CiAgICAgICAgdmFsIGludmVyc2VSYXRpbyA9IDFmIC0gcmF0aW8KICAgICAgICB2YWwgYSA9IENvbG9yLmFscGhhKGNvbG9yMSkgKiBpbnZlcnNlUmF0aW8gKyBDb2xvci5hbHBoYShjb2xvcjIpICogcmF0aW8KICAgICAgICB2YWwgciA9IENvbG9yLnJlZChjb2xvcjEpICogaW52ZXJzZVJhdGlvICsgQ29sb3IucmVkKGNvbG9yMikgKiByYXRpbwogICAgICAgIHZhbCBnID0gQ29sb3IuZ3JlZW4oY29sb3IxKSAqIGludmVyc2VSYXRpbyArIENvbG9yLmdyZWVuKGNvbG9yMikgKiByYXRpbwogICAgICAgIHZhbCBiID0gQ29sb3IuYmx1ZShjb2xvcjEpICogaW52ZXJzZVJhdGlvICsgQ29sb3IuYmx1ZShjb2xvcjIpICogcmF0aW8KICAgICAgICByZXR1cm4gQ29sb3IuYXJnYihhLnRvSW50KCksIHIudG9JbnQoKSwgZy50b0ludCgpLCBiLnRvSW50KCkpCiAgICB9CgogICAgZnVuIGFyZ2IocjogSW50LCBnOiBJbnQsIGI6IEludCk6IEludCB7CiAgICAgICAgcmV0dXJuIGFyZ2IoQnl0ZS5NQVhfVkFMVUUudG9JbnQoKSwgciwgZywgYikKICAgIH0KCiAgICBmdW4gYXJnYihhbHBoYTogSW50LCByOiBJbnQsIGc6IEludCwgYjogSW50KTogSW50IHsKICAgICAgICB2YWwgY29sb3JCeXRlQXJyID0KICAgICAgICAgICAgYnl0ZUFycmF5T2YoYWxwaGEudG9CeXRlKCksIHIudG9CeXRlKCksIGcudG9CeXRlKCksIGIudG9CeXRlKCkpCiAgICAgICAgcmV0dXJuIGJ5dGVBcnJUb0ludChjb2xvckJ5dGVBcnIpCiAgICB9CgogICAgZnVuIHJnYihhcmdiOiBJbnQpOiBJbnRBcnJheSB7CiAgICAgICAgcmV0dXJuIGludEFycmF5T2YoYXJnYiBzaHIgMTYgYW5kIDB4RkYsIGFyZ2Igc2hyIDggYW5kIDB4RkYsIGFyZ2IgYW5kIDB4RkYpCiAgICB9CgogICAgZnVuIGJ5dGVBcnJUb0ludChjb2xvckJ5dGVBcnI6IEJ5dGVBcnJheSk6IEludCB7CiAgICAgICAgcmV0dXJuICgoY29sb3JCeXRlQXJyWzBdLnRvSW50KCkgc2hsIDI0KSArIChjb2xvckJ5dGVBcnJbMV0udG9JbnQoKSBhbmQgMHhGRiBzaGwgMTYpCiAgICAgICAgICAgICAgICArIChjb2xvckJ5dGVBcnJbMl0udG9JbnQoKSBhbmQgMHhGRiBzaGwgOCkgKyAoY29sb3JCeXRlQXJyWzNdLnRvSW50KCkgYW5kIDB4RkYpKQogICAgfQoKICAgIC8qKgogICAgICogQ29tcHV0ZXMgdGhlIGRpZmZlcmVuY2UgYmV0d2VlbiB0d28gUkdCIGNvbG9ycyBieSBjb252ZXJ0aW5nIHRoZW0gdG8gdGhlIEwqYSpiIHNjYWxlIGFuZAogICAgICogY29tcGFyaW5nIHRoZW0gdXNpbmcgdGhlIENJRTc2IGFsZ29yaXRobSB7IGh0dHA6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQ29sb3JfZGlmZmVyZW5jZSNDSUU3Nn0KICAgICAqLwogICAgZnVuIGdldENvbG9yRGlmZmVyZW5jZShhOiBJbnQsIGI6IEludCk6IERvdWJsZSB7CiAgICAgICAgdmFsIGxhYjEgPSBEb3VibGVBcnJheSgzKQogICAgICAgIHZhbCBsYWIyID0gRG91YmxlQXJyYXkoMykKICAgICAgICBDb2xvclV0aWxzLmNvbG9yVG9MQUIoYSwgbGFiMSkKICAgICAgICBDb2xvclV0aWxzLmNvbG9yVG9MQUIoYiwgbGFiMikKICAgICAgICByZXR1cm4gc3FydCgKICAgICAgICAgICAgKGxhYjJbMF0gLSBsYWIxWzBdKQogICAgICAgICAgICAgICAgLnBvdygyLjApICsgKGxhYjJbMV0gLSBsYWIxWzFdKQogICAgICAgICAgICAgICAgLnBvdygyLjApICsgKGxhYjJbMl0gLSBsYWIxWzJdKQogICAgICAgICAgICAgICAgLnBvdygyLjApCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.utils
+
+import android.graphics.Color
+import androidx.annotation.ColorInt
+import androidx.annotation.FloatRange
+import androidx.core.graphics.ColorUtils
+import kotlin.math.max
+import kotlin.math.min
+import kotlin.math.pow
+import kotlin.math.roundToInt
+import kotlin.math.sqrt
+
+@Suppress("unused", "MemberVisibilityCanBePrivate")
+object ColorUtils {
+
+    fun isColorLight(@ColorInt color: Int): Boolean {
+        return ColorUtils.calculateLuminance(color) >= 0.5
+    }
+
+    fun intToString(intColor: Int): String {
+        return String.format("#%06X", 0xFFFFFF and intColor)
+    }
+
+    fun stripAlpha(@ColorInt color: Int): Int {
+        return -0x1000000 or color
+    }
+
+    @ColorInt
+    fun shiftColor(@ColorInt color: Int, @FloatRange(from = 0.0, to = 2.0) by: Float): Int {
+        if (by == 1f) return color
+        val alpha = Color.alpha(color)
+        val hsv = FloatArray(3)
+        Color.colorToHSV(color, hsv)
+        hsv[2] *= by // value component
+        return (alpha shl 24) + (0x00ffffff and Color.HSVToColor(hsv))
+    }
+
+    @ColorInt
+    fun darkenColor(@ColorInt color: Int): Int {
+        return shiftColor(color, 0.9f)
+    }
+
+    @ColorInt
+    fun lightenColor(@ColorInt color: Int): Int {
+        return shiftColor(color, 1.1f)
+    }
+
+    @ColorInt
+    fun invertColor(@ColorInt color: Int): Int {
+        val r = 255 - Color.red(color)
+        val g = 255 - Color.green(color)
+        val b = 255 - Color.blue(color)
+        return Color.argb(Color.alpha(color), r, g, b)
+    }
+
+    @ColorInt
+    fun adjustAlpha(@ColorInt color: Int, @FloatRange(from = 0.0, to = 1.0) factor: Float): Int {
+        val alpha = (Color.alpha(color) * factor).roundToInt()
+        val red = Color.red(color)
+        val green = Color.green(color)
+        val blue = Color.blue(color)
+        return Color.argb(alpha, red, green, blue)
+    }
+
+    @ColorInt
+    fun withAlpha(@ColorInt baseColor: Int, @FloatRange(from = 0.0, to = 1.0) alpha: Float): Int {
+        val a = min(255, max(0, (alpha * 255).toInt())) shl 24
+        val rgb = 0x00ffffff and baseColor
+        return a + rgb
+    }
+
+    /**
+     * Taken from CollapsingToolbarLayout's CollapsingTextHelper class.
+     */
+    fun blendColors(color1: Int, color2: Int, @FloatRange(from = 0.0, to = 1.0) ratio: Float): Int {
+        val inverseRatio = 1f - ratio
+        val a = Color.alpha(color1) * inverseRatio + Color.alpha(color2) * ratio
+        val r = Color.red(color1) * inverseRatio + Color.red(color2) * ratio
+        val g = Color.green(color1) * inverseRatio + Color.green(color2) * ratio
+        val b = Color.blue(color1) * inverseRatio + Color.blue(color2) * ratio
+        return Color.argb(a.toInt(), r.toInt(), g.toInt(), b.toInt())
+    }
+
+    fun argb(r: Int, g: Int, b: Int): Int {
+        return argb(Byte.MAX_VALUE.toInt(), r, g, b)
+    }
+
+    fun argb(alpha: Int, r: Int, g: Int, b: Int): Int {
+        val colorByteArr =
+            byteArrayOf(alpha.toByte(), r.toByte(), g.toByte(), b.toByte())
+        return byteArrToInt(colorByteArr)
+    }
+
+    fun rgb(argb: Int): IntArray {
+        return intArrayOf(argb shr 16 and 0xFF, argb shr 8 and 0xFF, argb and 0xFF)
+    }
+
+    fun byteArrToInt(colorByteArr: ByteArray): Int {
+        return ((colorByteArr[0].toInt() shl 24) + (colorByteArr[1].toInt() and 0xFF shl 16)
+                + (colorByteArr[2].toInt() and 0xFF shl 8) + (colorByteArr[3].toInt() and 0xFF))
+    }
+
+    /**
+     * Computes the difference between two RGB colors by converting them to the L*a*b scale and
+     * comparing them using the CIE76 algorithm { http://en.wikipedia.org/wiki/Color_difference#CIE76}
+     */
+    fun getColorDifference(a: Int, b: Int): Double {
+        val lab1 = DoubleArray(3)
+        val lab2 = DoubleArray(3)
+        ColorUtils.colorToLAB(a, lab1)
+        ColorUtils.colorToLAB(b, lab2)
+        return sqrt(
+            (lab2[0] - lab1[0])
+                .pow(2.0) + (lab2[1] - lab1[1])
+                .pow(2.0) + (lab2[2] - lab1[2])
+                .pow(2.0)
+        )
+    }
+}

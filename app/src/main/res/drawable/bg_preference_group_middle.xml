@@ -1,1 +1,33 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNlbGVjdG9yIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+CiAgICA8aXRlbSBhbmRyb2lkOnN0YXRlX3ByZXNzZWQ9InRydWUiPgogICAgICAgIDxsYXllci1saXN0PgogICAgICAgICAgICA8aXRlbT4KICAgICAgICAgICAgICAgIDxzaGFwZSBhbmRyb2lkOnNoYXBlPSJyZWN0YW5nbGUiPgogICAgICAgICAgICAgICAgICAgIDxzb2xpZCBhbmRyb2lkOmNvbG9yPSJAY29sb3IvYmFja2dyb3VuZF9jYXJkIiAvPgogICAgICAgICAgICAgICAgPC9zaGFwZT4KICAgICAgICAgICAgPC9pdGVtPgogICAgICAgICAgICA8aXRlbSBhbmRyb2lkOmdyYXZpdHk9ImJvdHRvbSIgYW5kcm9pZDpsZWZ0PSIxNmRwIiBhbmRyb2lkOnJpZ2h0PSIxNmRwIj4KICAgICAgICAgICAgICAgIDxzaGFwZSBhbmRyb2lkOnNoYXBlPSJyZWN0YW5nbGUiPgogICAgICAgICAgICAgICAgICAgIDxzaXplIGFuZHJvaWQ6aGVpZ2h0PSIxZHAiIC8+CiAgICAgICAgICAgICAgICAgICAgPHNvbGlkIGFuZHJvaWQ6Y29sb3I9IkBjb2xvci9iZ19kaXZpZGVyX2xpbmUiIC8+CiAgICAgICAgICAgICAgICA8L3NoYXBlPgogICAgICAgICAgICA8L2l0ZW0+CiAgICAgICAgPC9sYXllci1saXN0PgogICAgPC9pdGVtPgogICAgPGl0ZW0+CiAgICAgICAgPGxheWVyLWxpc3Q+CiAgICAgICAgICAgIDxpdGVtPgogICAgICAgICAgICAgICAgPHNoYXBlIGFuZHJvaWQ6c2hhcGU9InJlY3RhbmdsZSI+CiAgICAgICAgICAgICAgICAgICAgPHNvbGlkIGFuZHJvaWQ6Y29sb3I9IkBjb2xvci9iYWNrZ3JvdW5kX2NhcmQiIC8+CiAgICAgICAgICAgICAgICA8L3NoYXBlPgogICAgICAgICAgICA8L2l0ZW0+CiAgICAgICAgICAgIDxpdGVtIGFuZHJvaWQ6Z3Jhdml0eT0iYm90dG9tIiBhbmRyb2lkOmxlZnQ9IjE2ZHAiIGFuZHJvaWQ6cmlnaHQ9IjE2ZHAiPgogICAgICAgICAgICAgICAgPHNoYXBlIGFuZHJvaWQ6c2hhcGU9InJlY3RhbmdsZSI+CiAgICAgICAgICAgICAgICAgICAgPHNpemUgYW5kcm9pZDpoZWlnaHQ9IjFkcCIgLz4KICAgICAgICAgICAgICAgICAgICA8c29saWQgYW5kcm9pZDpjb2xvcj0iQGNvbG9yL2JnX2RpdmlkZXJfbGluZSIgLz4KICAgICAgICAgICAgICAgIDwvc2hhcGU+CiAgICAgICAgICAgIDwvaXRlbT4KICAgICAgICA8L2xheWVyLWxpc3Q+CiAgICA8L2l0ZW0+Cjwvc2VsZWN0b3I+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/background_card" />
+                </shape>
+            </item>
+            <item android:gravity="bottom" android:left="16dp" android:right="16dp">
+                <shape android:shape="rectangle">
+                    <size android:height="1dp" />
+                    <solid android:color="@color/bg_divider_line" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/background_card" />
+                </shape>
+            </item>
+            <item android:gravity="bottom" android:left="16dp" android:right="16dp">
+                <shape android:shape="rectangle">
+                    <size android:height="1dp" />
+                    <solid android:color="@color/bg_divider_line" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

@@ -1,1 +1,548 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5pbWFnZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuT3V0bGluZQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYWludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0RgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5UeXBlZmFjZQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5EcmF3YWJsZQppbXBvcnQgYW5kcm9pZC50ZXh0LlRleHRQYWludAppbXBvcnQgYW5kcm9pZC51dGlsLkF0dHJpYnV0ZVNldAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3T3V0bGluZVByb3ZpZGVyCmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQud2lkZ2V0LkFwcENvbXBhdEltYWdlVmlldwppbXBvcnQgYW5kcm9pZHguY29sbGVjdGlvbi5McnVDYWNoZQppbXBvcnQgYW5kcm9pZHguY29yZS5ncmFwaGljcy5jcmVhdGVCaXRtYXAKaW1wb3J0IGFuZHJvaWR4LmZyYWdtZW50LmFwcC5GcmFnbWVudAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZQppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLlByaW9yaXR5CmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUubG9hZC5EYXRhU291cmNlCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUubG9hZC5EZWNvZGVGb3JtYXQKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLmVuZ2luZS5HbGlkZUV4Y2VwdGlvbgppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLnJlcXVlc3QuUmVxdWVzdExpc3RlbmVyCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUucmVxdWVzdC5SZXF1ZXN0T3B0aW9ucwppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLnJlcXVlc3QudGFyZ2V0LlRhcmdldAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBQYXR0ZXJuCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlNlYXJjaEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5Db3ZlclRodW1ibmFpbENhY2hlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuQ292ZXJEaXNwbGF5UmVzb2x2ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkNvdmVyQ29sbGVjdGlvbk1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQ292ZXJDb2xsZWN0aW9uTWFuYWdlci5pc1JlYWxDb3ZlclBhdGgKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5nbGlkZS5JbWFnZUxvYWRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmdsaWRlLk9rSHR0cE1vZGVsTG9hZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5iYWNrZ3JvdW5kQ29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnNlY29uZGFyeVRleHRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudGl0bGVUZXh0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQm9va0NvdmVyCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkNvbG9yVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZHBUb1B4CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRleHRIZWlnaHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9TdHJpbmdBcnJheQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Kb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jaGFubmVscy5DaGFubmVsCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5lbnN1cmVBY3RpdmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoVGltZW91dE9yTnVsbAppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgovKioKICog5bCB6Z2iCiAqLwpAU3VwcHJlc3MoInVudXNlZCIpCmNsYXNzIENvdmVySW1hZ2VWaWV3IEBKdm1PdmVybG9hZHMgY29uc3RydWN0b3IoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgYXR0cnM6IEF0dHJpYnV0ZVNldD8gPSBudWxsCikgOiBBcHBDb21wYXRJbWFnZVZpZXcoY29udGV4dCwgYXR0cnMpIHsKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgdmFsIG5hbWVCaXRtYXBDYWNoZSBieSBsYXp5IHsgTHJ1Q2FjaGU8U3RyaW5nLCBCaXRtYXA+KDMzKSB9CiAgICAgICAgcHJpdmF0ZSB2YWwgbmVlZE5hbWVCaXRtYXAgYnkgbGF6eSB7IExydUNhY2hlPFN0cmluZywgQm9vbGVhbj4oOTkpIH0KICAgIH0KCiAgICBlbnVtIGNsYXNzIENvdmVyU3R5bGUoCiAgICAgICAgdmFsIHJhZGl1c0RwOiBGbG9hdCwKICAgICAgICB2YWwgZWxldmF0aW9uRHA6IEZsb2F0LAogICAgICAgIHZhbCBzdHJva2VXaWR0aERwOiBGbG9hdCwKICAgICAgICB2YWwgc3Ryb2tlQWxwaGE6IEZsb2F0CiAgICApIHsKICAgICAgICBGTEFUKDhmLCAwZiwgMGYsIDBmKSwKICAgICAgICBDT01QQUNUKDdmLCAxZiwgMGYsIDBmKSwKICAgICAgICBMSVNUKDhmLCAxLjVmLCAwZiwgMGYpLAogICAgICAgIEdSSUQoOGYsIDJmLCAwZiwgMGYpLAogICAgICAgIERFVEFJTCgxMmYsIDVmLCAwZiwgMGYpLAogICAgICAgIFBSRVZJRVcoMTBmLCA2ZiwgMGYsIDBmKQogICAgfQoKICAgIHByaXZhdGUgdmFyIHZpZXdXaWR0aDogRmxvYXQgPSAwZgogICAgcHJpdmF0ZSB2YXIgdmlld0hlaWdodDogRmxvYXQgPSAwZgogICAgcHJpdmF0ZSB2YXIgY3VycmVudEpvYjogSm9iPyA9IG51bGwKICAgIHByaXZhdGUgdmFsIHRyaWdnZXJDaGFubmVsID0gQ2hhbm5lbDxVbml0PihDaGFubmVsLkNPTkZMQVRFRCkKICAgIHByaXZhdGUgdmFsIG91dGxpbmVSZWN0ID0gUmVjdEYoKQogICAgcHJpdmF0ZSB2YWwgc3Ryb2tlUGFpbnQgPSBQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpLmFwcGx5IHsKICAgICAgICBzdHlsZSA9IFBhaW50LlN0eWxlLlNUUk9LRQogICAgfQogICAgcHJpdmF0ZSB2YXIgY292ZXJTdHlsZSA9IENvdmVyU3R5bGUuTElTVAogICAgcHJpdmF0ZSB2YXIgY292ZXJSYWRpdXNQeCA9IENvdmVyU3R5bGUuTElTVC5yYWRpdXNEcC5kcFRvUHgoKQogICAgcHJpdmF0ZSB2YXIgY292ZXJTdHJva2VXaWR0aFB4ID0gQ292ZXJTdHlsZS5MSVNULnN0cm9rZVdpZHRoRHAuZHBUb1B4KCkKICAgIHByaXZhdGUgdmFyIGNvdmVyU3Ryb2tlQWxwaGEgPSBDb3ZlclN0eWxlLkxJU1Quc3Ryb2tlQWxwaGEKICAgIHZhciBiaXRtYXBQYXRoOiBTdHJpbmc/ID0gbnVsbAogICAgICAgIHByaXZhdGUgc2V0CiAgICBwcml2YXRlIHZhciBsb2FkS2V5OiBTdHJpbmc/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgbG9hZGVkS2V5OiBTdHJpbmc/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgbmFtZTogU3RyaW5nPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGF1dGhvcjogU3RyaW5nPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGRyYXdOYW1lT3ZlcmxheUZvckN1cnJlbnRDb3ZlciA9IGZhbHNlCiAgICBwcml2YXRlIHZhbCBkcmF3Qm9va05hbWUgPSBCb29rQ292ZXIuZHJhd0Jvb2tOYW1lCiAgICBwcml2YXRlIHZhbCBkcmF3Qm9va0F1dGhvciBieSBsYXp5IHsgQm9va0NvdmVyLmRyYXdCb29rQXV0aG9yIH0KCiAgICBpbml0IHsKICAgICAgICBzZXRCYWNrZ3JvdW5kQ29sb3IoQ29sb3IuVFJBTlNQQVJFTlQpCiAgICAgICAgc2NhbGVUeXBlID0gU2NhbGVUeXBlLkNFTlRFUl9DUk9QCiAgICAgICAgc2V0Q292ZXJTdHlsZShDb3ZlclN0eWxlLkxJU1QpCiAgICB9CgogICAgZnVuIHNldENvdmVyU3R5bGUoc3R5bGU6IENvdmVyU3R5bGUpIHsKICAgICAgICB2YWwgc2hhZG93RWxldmF0aW9uID0gaWYgKEFwcENvbmZpZy5ib29rQ292ZXJTaGFkb3cpIHN0eWxlLmVsZXZhdGlvbkRwLmRwVG9QeCgpIGVsc2UgMGYKICAgICAgICBpZiAoY292ZXJTdHlsZSA9PSBzdHlsZSAmJiBlbGV2YXRpb24gPT0gc2hhZG93RWxldmF0aW9uKSByZXR1cm4KICAgICAgICBjb3ZlclN0eWxlID0gc3R5bGUKICAgICAgICBjb3ZlclJhZGl1c1B4ID0gc3R5bGUucmFkaXVzRHAuZHBUb1B4KCkKICAgICAgICBjb3ZlclN0cm9rZVdpZHRoUHggPSBzdHlsZS5zdHJva2VXaWR0aERwLmRwVG9QeCgpCiAgICAgICAgY292ZXJTdHJva2VBbHBoYSA9IHN0eWxlLnN0cm9rZUFscGhhCiAgICAgICAgZWxldmF0aW9uID0gc2hhZG93RWxldmF0aW9uCiAgICAgICAgdHJhbnNsYXRpb25aID0gMGYKICAgICAgICB1cGRhdGVPdXRsaW5lKCkKICAgICAgICBpbnZhbGlkYXRlT3V0bGluZSgpCiAgICAgICAgaW52YWxpZGF0ZSgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldExheW91dFBhcmFtcyhwYXJhbXM6IFZpZXdHcm91cC5MYXlvdXRQYXJhbXM/KSB7CiAgICAgICAgaWYgKHBhcmFtcyAhPSBudWxsKSB7CiAgICAgICAgICAgIHZhbCB3aWR0aCA9IHBhcmFtcy53aWR0aAogICAgICAgICAgICBpZiAod2lkdGggPj0gMCkgewogICAgICAgICAgICAgICAgcGFyYW1zLmhlaWdodCA9IHdpZHRoICogNCAvIDMKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHBhcmFtcy5oZWlnaHQgPSBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLldSQVBfQ09OVEVOVAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHN1cGVyLnNldExheW91dFBhcmFtcyhwYXJhbXMpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uTWVhc3VyZSh3aWR0aE1lYXN1cmVTcGVjOiBJbnQsIGhlaWdodE1lYXN1cmVTcGVjOiBJbnQpIHsKICAgICAgICB2YWwgbWVhc3VyZWRXaWR0aCA9IE1lYXN1cmVTcGVjLmdldFNpemUod2lkdGhNZWFzdXJlU3BlYykKICAgICAgICB2YWwgbWVhc3VyZWRIZWlnaHQgPSBtZWFzdXJlZFdpZHRoICogNCAvIDMKICAgICAgICBzdXBlci5vbk1lYXN1cmUoCiAgICAgICAgICAgIHdpZHRoTWVhc3VyZVNwZWMsCiAgICAgICAgICAgIE1lYXN1cmVTcGVjLm1ha2VNZWFzdXJlU3BlYyhtZWFzdXJlZEhlaWdodCwgTWVhc3VyZVNwZWMuRVhBQ1RMWSkKICAgICAgICApCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU2l6ZUNoYW5nZWQodzogSW50LCBoOiBJbnQsIG9sZHc6IEludCwgb2xkaDogSW50KSB7CiAgICAgICAgc3VwZXIub25TaXplQ2hhbmdlZCh3LCBoLCBvbGR3LCBvbGRoKQogICAgICAgIHVwZGF0ZU91dGxpbmUoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwZGF0ZU91dGxpbmUoKSB7CiAgICAgICAgb3V0bGluZVByb3ZpZGVyID0gb2JqZWN0IDogVmlld091dGxpbmVQcm92aWRlcigpIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGdldE91dGxpbmUodmlldzogVmlldywgb3V0bGluZTogT3V0bGluZSkgewogICAgICAgICAgICAgICAgaWYgKHdpZHRoIDw9IDAgfHwgaGVpZ2h0IDw9IDApIHJldHVybgogICAgICAgICAgICAgICAgb3V0bGluZS5zZXRSb3VuZFJlY3QoMCwgMCwgd2lkdGgsIGhlaWdodCwgY292ZXJSYWRpdXNQeCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBjbGlwVG9PdXRsaW5lID0gdHJ1ZQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRyYXcoY2FudmFzOiBDYW52YXMpIHsKICAgICAgICBzdXBlci5vbkRyYXcoY2FudmFzKQogICAgICAgIHZhbCBjdXJyZW50TmFtZSA9IHRoaXMubmFtZQogICAgICAgIGlmIChkcmF3Qm9va05hbWUgJiYgY3VycmVudE5hbWUgIT0gbnVsbCAmJiBkcmF3TmFtZU92ZXJsYXlGb3JDdXJyZW50Q292ZXIpIHsKICAgICAgICAgICAgdmFsIGN1cnJlbnRBdXRob3IgPSB0aGlzLmF1dGhvcgogICAgICAgICAgICB2YWwgcGF0aE5hbWUgPSBpZiAoZHJhd0Jvb2tBdXRob3IpewogICAgICAgICAgICAgICAgY3VycmVudE5hbWUgKyBjdXJyZW50QXV0aG9yCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBjdXJyZW50TmFtZQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBjYWNoZUtleSA9IG5hbWVCaXRtYXBDYWNoZUtleShwYXRoTmFtZSkKICAgICAgICAgICAgdmFsIGNhY2hlQml0bWFwID0gbmFtZUJpdG1hcENhY2hlW2NhY2hlS2V5XQogICAgICAgICAgICBpZiAoY2FjaGVCaXRtYXAgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgY2FudmFzLmRyYXdCaXRtYXAoY2FjaGVCaXRtYXAsIDBmLCAwZiwgbnVsbCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGRyYXdOYW1lQXV0aG9yKHBhdGhOYW1lLCBjdXJyZW50TmFtZSwgY3VycmVudEF1dGhvciwgZmFsc2UpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgZHJhd0NvdmVyU3Ryb2tlKGNhbnZhcykKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkcmF3Q292ZXJTdHJva2UoY2FudmFzOiBDYW52YXMpIHsKICAgICAgICBpZiAoY292ZXJTdHJva2VXaWR0aFB4IDw9IDBmIHx8IGNvdmVyU3Ryb2tlQWxwaGEgPD0gMGYgfHwgd2lkdGggPD0gMCB8fCBoZWlnaHQgPD0gMCkgcmV0dXJuCiAgICAgICAgdmFsIGluc2V0ID0gY292ZXJTdHJva2VXaWR0aFB4IC8gMmYKICAgICAgICBvdXRsaW5lUmVjdC5zZXQoaW5zZXQsIGluc2V0LCB3aWR0aCAtIGluc2V0LCBoZWlnaHQgLSBpbnNldCkKICAgICAgICBzdHJva2VQYWludC5zdHJva2VXaWR0aCA9IGNvdmVyU3Ryb2tlV2lkdGhQeAogICAgICAgIHN0cm9rZVBhaW50LmNvbG9yID0gQ29sb3JVdGlscy53aXRoQWxwaGEoY29udGV4dC5zZWNvbmRhcnlUZXh0Q29sb3IsIGNvdmVyU3Ryb2tlQWxwaGEpCiAgICAgICAgY2FudmFzLmRyYXdSb3VuZFJlY3Qob3V0bGluZVJlY3QsIGNvdmVyUmFkaXVzUHgsIGNvdmVyUmFkaXVzUHgsIHN0cm9rZVBhaW50KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRyYXdOYW1lQXV0aG9yKHBhdGhOYW1lOiBTdHJpbmcsIG5hbWU6IFN0cmluZywgYXV0aG9yOiBTdHJpbmc/LCBhc3luY0F3YWl0OiBCb29sZWFuID0gdHJ1ZSkgewogICAgICAgIGdlbmVyYXRlQ292ZXJBc3luYyhwYXRoTmFtZSwgbmFtZSwgYXV0aG9yLCBhc3luY0F3YWl0KQogICAgfQogICAgcHJpdmF0ZSBmdW4gZ2VuZXJhdGVDb3ZlckFzeW5jKHBhdGhOYW1lOiBTdHJpbmcsIG5hbWU6IFN0cmluZywgYXV0aG9yOiBTdHJpbmc/LCBhc3luY0F3YWl0OiBCb29sZWFuKSB7CiAgICAgICAgY3VycmVudEpvYj8uY2FuY2VsKCkKICAgICAgICBjdXJyZW50Sm9iID0gQ29yb3V0aW5lU2NvcGUoRGlzcGF0Y2hlcnMuRGVmYXVsdCkubGF1bmNoIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIGlmIChhc3luY0F3YWl0KSB7CiAgICAgICAgICAgICAgICAgICAgd2l0aFRpbWVvdXRPck51bGwoMTIwMCkgewogICAgICAgICAgICAgICAgICAgICAgICB0cmlnZ2VyQ2hhbm5lbC5yZWNlaXZlKCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmICh3aWR0aCA9PSAwKSB7CiAgICAgICAgICAgICAgICAgICAgdmFyIGF0dGVtcHRzID0gMAogICAgICAgICAgICAgICAgICAgIGRvIHsKICAgICAgICAgICAgICAgICAgICAgICAgZGVsYXkoMUwpCiAgICAgICAgICAgICAgICAgICAgICAgIGF0dGVtcHRzKysKICAgICAgICAgICAgICAgICAgICB9IHdoaWxlICh3aWR0aCA9PSAwICYmIGF0dGVtcHRzIDwgMjAwMCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgICAgICB2YWwgYml0bWFwID0gZ2VuZXJhdGVDb3ZlckJpdG1hcChuYW1lLCBhdXRob3IpCiAgICAgICAgICAgICAgICBlbnN1cmVBY3RpdmUoKQogICAgICAgICAgICAgICAgbmVlZE5hbWVCaXRtYXAucHV0KGJpdG1hcFBhdGgudG9TdHJpbmcoKSwgdHJ1ZSkKICAgICAgICAgICAgICAgIG5hbWVCaXRtYXBDYWNoZS5wdXQobmFtZUJpdG1hcENhY2hlS2V5KHBhdGhOYW1lKSwgYml0bWFwKQogICAgICAgICAgICAgICAgaW52YWxpZGF0ZSgpCiAgICAgICAgICAgIH0gY2F0Y2ggKF86IENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgewogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIGUucHJpbnRTdGFja1RyYWNlKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZW5lcmF0ZUNvdmVyQml0bWFwKG5hbWU6IFN0cmluZz8sIGF1dGhvcjogU3RyaW5nPyk6IEJpdG1hcCB7CiAgICAgICAgdmlld1dpZHRoID0gd2lkdGgudG9GbG9hdCgpCiAgICAgICAgdmlld0hlaWdodCA9IGhlaWdodC50b0Zsb2F0KCkKICAgICAgICB2YWwgYml0bWFwID0gY3JlYXRlQml0bWFwKHdpZHRoLCBoZWlnaHQpCiAgICAgICAgdmFsIGJpdG1hcENhbnZhcyA9IENhbnZhcyhiaXRtYXApCiAgICAgICAgdmFyIHN0YXJ0WCA9IHdpZHRoICogMC4yZgogICAgICAgIHZhciBzdGFydFkgPSB2aWV3SGVpZ2h0ICogMC4yZgogICAgICAgIHZhbCBiYWNrZ3JvdW5kQ29sb3IgPSBhcHBDdHguYmFja2dyb3VuZENvbG9yCiAgICAgICAgdmFsIG5hbWVDb2xvciA9IGFwcEN0eC50aXRsZVRleHRDb2xvcgogICAgICAgIHZhbCBhdXRob3JDb2xvciA9IGFwcEN0eC5zZWNvbmRhcnlUZXh0Q29sb3IKICAgICAgICB2YWwgbmFtZVBhaW50ID0gVGV4dFBhaW50KCkuYXBwbHkgewogICAgICAgICAgICB0eXBlZmFjZSA9IFR5cGVmYWNlLkRFRkFVTFRfQk9MRAogICAgICAgICAgICBpc0FudGlBbGlhcyA9IHRydWUKICAgICAgICAgICAgdGV4dEFsaWduID0gUGFpbnQuQWxpZ24uQ0VOVEVSCiAgICAgICAgfQogICAgICAgIG5hbWU/LnRvU3RyaW5nQXJyYXkoKT8ubGV0IHsgbmFtZSAtPgogICAgICAgICAgICB2YXIgbGluZSA9IDAKICAgICAgICAgICAgbmFtZVBhaW50LnRleHRTaXplID0gdmlld1dpZHRoIC8gNwogICAgICAgICAgICBuYW1lUGFpbnQuc3Ryb2tlV2lkdGggPSBuYW1lUGFpbnQudGV4dFNpemUgLyA2CiAgICAgICAgICAgIG5hbWUuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgY2hhciAtPgogICAgICAgICAgICAgICAgbmFtZVBhaW50LmNvbG9yID0gYmFja2dyb3VuZENvbG9yCiAgICAgICAgICAgICAgICBuYW1lUGFpbnQuc3R5bGUgPSBQYWludC5TdHlsZS5TVFJPS0UKICAgICAgICAgICAgICAgIGJpdG1hcENhbnZhcy5kcmF3VGV4dChjaGFyLCBzdGFydFgsIHN0YXJ0WSwgbmFtZVBhaW50KQogICAgICAgICAgICAgICAgbmFtZVBhaW50LmNvbG9yID0gbmFtZUNvbG9yCiAgICAgICAgICAgICAgICBuYW1lUGFpbnQuc3R5bGUgPSBQYWludC5TdHlsZS5GSUxMCiAgICAgICAgICAgICAgICBiaXRtYXBDYW52YXMuZHJhd1RleHQoY2hhciwgc3RhcnRYLCBzdGFydFksIG5hbWVQYWludCkKICAgICAgICAgICAgICAgIHN0YXJ0WSArPSBuYW1lUGFpbnQudGV4dEhlaWdodAogICAgICAgICAgICAgICAgaWYgKHN0YXJ0WSA+IHZpZXdIZWlnaHQgKiAwLjkpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoKG5hbWUuc2l6ZSAtIGluZGV4IC0gMSkgPT0gMSkgeyAvL+WPquWJqeS4gOS4quWtlwogICAgICAgICAgICAgICAgICAgICAgICBzdGFydFkgLT0gbmFtZVBhaW50LnRleHRIZWlnaHQgLyA1CiAgICAgICAgICAgICAgICAgICAgICAgIG5hbWVQYWludC50ZXh0U2l6ZSA9IHZpZXdXaWR0aCAvIDkKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuQGZvckVhY2hJbmRleGVkCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHN0YXJ0WCArPSBuYW1lUGFpbnQudGV4dFNpemUKICAgICAgICAgICAgICAgICAgICBsaW5lKysKICAgICAgICAgICAgICAgICAgICBuYW1lUGFpbnQudGV4dFNpemUgPSB2aWV3V2lkdGggLyAxMAogICAgICAgICAgICAgICAgICAgIHN0YXJ0WSA9IHZpZXdIZWlnaHQgKiAwLjJmICsgbmFtZVBhaW50LnRleHRIZWlnaHQgKiBsaW5lCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBlbHNlIGlmIChzdGFydFkgPiB2aWV3SGVpZ2h0ICogMC44ICYmIChuYW1lLnNpemUgLSBpbmRleCAtIDEpID4gMikgeyAvL+WJqeS9meWtl+aVsOWkp+S6jjIKICAgICAgICAgICAgICAgICAgICBzdGFydFggKz0gbmFtZVBhaW50LnRleHRTaXplCiAgICAgICAgICAgICAgICAgICAgbGluZSsrCiAgICAgICAgICAgICAgICAgICAgbmFtZVBhaW50LnRleHRTaXplID0gdmlld1dpZHRoIC8gMTAKICAgICAgICAgICAgICAgICAgICBzdGFydFkgPSB2aWV3SGVpZ2h0ICogMC4yZiArIG5hbWVQYWludC50ZXh0SGVpZ2h0ICogbGluZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlmICghZHJhd0Jvb2tBdXRob3IpewogICAgICAgICAgICByZXR1cm4gYml0bWFwCiAgICAgICAgfQogICAgICAgIHZhbCBhdXRob3JQYWludCA9IFRleHRQYWludChuYW1lUGFpbnQpLmFwcGx5IHsKICAgICAgICAgICAgdHlwZWZhY2UgPSBUeXBlZmFjZS5ERUZBVUxUCiAgICAgICAgfQogICAgICAgIGF1dGhvcj8udG9TdHJpbmdBcnJheSgpPy5sZXQgeyBhdXRob3IgLT4KICAgICAgICAgICAgYXV0aG9yUGFpbnQudGV4dFNpemUgPSB2aWV3V2lkdGggLyAxMAogICAgICAgICAgICBhdXRob3JQYWludC5zdHJva2VXaWR0aCA9IGF1dGhvclBhaW50LnRleHRTaXplIC8gNQogICAgICAgICAgICBzdGFydFggPSB3aWR0aCAqIDAuOGYKICAgICAgICAgICAgc3RhcnRZID0gdmlld0hlaWdodCAqIDAuOTVmIC0gYXV0aG9yLnNpemUgKiBhdXRob3JQYWludC50ZXh0SGVpZ2h0CiAgICAgICAgICAgIHN0YXJ0WSA9IG1heE9mKHN0YXJ0WSwgdmlld0hlaWdodCAqIDAuM2YpCiAgICAgICAgICAgIGF1dGhvci5mb3JFYWNoIHsKICAgICAgICAgICAgICAgIGF1dGhvclBhaW50LmNvbG9yID0gYmFja2dyb3VuZENvbG9yCiAgICAgICAgICAgICAgICBhdXRob3JQYWludC5zdHlsZSA9IFBhaW50LlN0eWxlLlNUUk9LRQogICAgICAgICAgICAgICAgYml0bWFwQ2FudmFzLmRyYXdUZXh0KGl0LCBzdGFydFgsIHN0YXJ0WSwgYXV0aG9yUGFpbnQpCiAgICAgICAgICAgICAgICBhdXRob3JQYWludC5jb2xvciA9IGF1dGhvckNvbG9yCiAgICAgICAgICAgICAgICBhdXRob3JQYWludC5zdHlsZSA9IFBhaW50LlN0eWxlLkZJTEwKICAgICAgICAgICAgICAgIGJpdG1hcENhbnZhcy5kcmF3VGV4dChpdCwgc3RhcnRYLCBzdGFydFksIGF1dGhvclBhaW50KQogICAgICAgICAgICAgICAgc3RhcnRZICs9IGF1dGhvclBhaW50LnRleHRIZWlnaHQKICAgICAgICAgICAgICAgIGlmIChzdGFydFkgPiB2aWV3SGVpZ2h0ICogMC45NSkgewogICAgICAgICAgICAgICAgICAgIHJldHVybkBsZXQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gYml0bWFwCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbmFtZUJpdG1hcENhY2hlS2V5KHBhdGhOYW1lOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBsaXN0T2YoCiAgICAgICAgICAgIHBhdGhOYW1lLAogICAgICAgICAgICB3aWR0aC50b1N0cmluZygpLAogICAgICAgICAgICBhcHBDdHguYmFja2dyb3VuZENvbG9yLnRvU3RyaW5nKCksCiAgICAgICAgICAgIGFwcEN0eC50aXRsZVRleHRDb2xvci50b1N0cmluZygpLAogICAgICAgICAgICBhcHBDdHguc2Vjb25kYXJ5VGV4dENvbG9yLnRvU3RyaW5nKCkKICAgICAgICApLmpvaW5Ub1N0cmluZygifCIpCiAgICB9CgogICAgZnVuIHNldEhlaWdodChoZWlnaHQ6IEludCkgewogICAgICAgIHZhbCB3aWR0aCA9IGhlaWdodCAqIDMgLyA0CiAgICAgICAgbWluaW11bVdpZHRoID0gd2lkdGgKICAgIH0KCiAgICBwcml2YXRlIHZhbCBnbGlkZUxpc3RlbmVyIGJ5IGxhenkgewogICAgICAgIG9iamVjdCA6IFJlcXVlc3RMaXN0ZW5lcjxEcmF3YWJsZT4gewoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uTG9hZEZhaWxlZCgKICAgICAgICAgICAgICAgIGU6IEdsaWRlRXhjZXB0aW9uPywKICAgICAgICAgICAgICAgIG1vZGVsOiBBbnk/LAogICAgICAgICAgICAgICAgdGFyZ2V0OiBUYXJnZXQ8RHJhd2FibGU+LAogICAgICAgICAgICAgICAgaXNGaXJzdFJlc291cmNlOiBCb29sZWFuCiAgICAgICAgICAgICk6IEJvb2xlYW4gewogICAgICAgICAgICAgICAgdHJpZ2dlckNoYW5uZWwudHJ5U2VuZChVbml0KQogICAgICAgICAgICAgICAgbmVlZE5hbWVCaXRtYXAucHV0KGJpdG1hcFBhdGgudG9TdHJpbmcoKSwgdHJ1ZSkKICAgICAgICAgICAgICAgIGxvYWRlZEtleSA9IG51bGwKICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25SZXNvdXJjZVJlYWR5KAogICAgICAgICAgICAgICAgcmVzb3VyY2U6IERyYXdhYmxlLAogICAgICAgICAgICAgICAgbW9kZWw6IEFueSwKICAgICAgICAgICAgICAgIHRhcmdldDogVGFyZ2V0PERyYXdhYmxlPj8sCiAgICAgICAgICAgICAgICBkYXRhU291cmNlOiBEYXRhU291cmNlLAogICAgICAgICAgICAgICAgaXNGaXJzdFJlc291cmNlOiBCb29sZWFuCiAgICAgICAgICAgICk6IEJvb2xlYW4gewogICAgICAgICAgICAgICAgY3VycmVudEpvYj8uY2FuY2VsKCkKICAgICAgICAgICAgICAgIGN1cnJlbnRKb2IgPSBudWxsCiAgICAgICAgICAgICAgICBuZWVkTmFtZUJpdG1hcC5yZW1vdmUoYml0bWFwUGF0aC50b1N0cmluZygpKQogICAgICAgICAgICAgICAgbG9hZGVkS2V5ID0gbG9hZEtleQogICAgICAgICAgICAgICAgaW52YWxpZGF0ZSgpCiAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICAgICAgfQoKICAgICAgICB9CiAgICB9CgogICAgZnVuIGxvYWQoCiAgICAgICAgc2VhcmNoQm9vazogU2VhcmNoQm9vaywKICAgICAgICBsb2FkT25seVdpZmk6IEJvb2xlYW4gPSBmYWxzZSwKICAgICAgICBmcmFnbWVudDogRnJhZ21lbnQ/ID0gbnVsbCwKICAgICAgICBsaWZlY3ljbGU6IExpZmVjeWNsZT8gPSBudWxsCiAgICApIHsKICAgICAgICB2YWwgZGlzcGxheSA9IENvdmVyRGlzcGxheVJlc29sdmVyLnJlc29sdmUoc2VhcmNoQm9vaykKICAgICAgICBsb2FkKAogICAgICAgICAgICBkaXNwbGF5LnBhdGgsCiAgICAgICAgICAgIGRpc3BsYXkubmFtZSwKICAgICAgICAgICAgZGlzcGxheS5hdXRob3IsCiAgICAgICAgICAgIGxvYWRPbmx5V2lmaSwKICAgICAgICAgICAgZGlzcGxheS5zb3VyY2VPcmlnaW4sCiAgICAgICAgICAgIGZyYWdtZW50LAogICAgICAgICAgICBsaWZlY3ljbGUsCiAgICAgICAgICAgIGZvcmNlUGF0aCA9IGRpc3BsYXkuZm9yY2VQYXRoLAogICAgICAgICAgICBhbGxvd05hbWVPdmVybGF5ID0gZGlzcGxheS5hbGxvd05hbWVPdmVybGF5CiAgICAgICAgKQogICAgfQoKICAgIGZ1biBsb2FkKAogICAgICAgIGJvb2s6IEJvb2ssCiAgICAgICAgbG9hZE9ubHlXaWZpOiBCb29sZWFuID0gZmFsc2UsCiAgICAgICAgZnJhZ21lbnQ6IEZyYWdtZW50PyA9IG51bGwsCiAgICAgICAgbGlmZWN5Y2xlOiBMaWZlY3ljbGU/ID0gbnVsbCwKICAgICAgICBvbkxvYWRGaW5pc2g6ICgoKSAtPiBVbml0KT8gPSBudWxsCiAgICApIHsKICAgICAgICB2YWwgZGlzcGxheSA9IENvdmVyRGlzcGxheVJlc29sdmVyLnJlc29sdmUoYm9vaykKICAgICAgICBsb2FkKAogICAgICAgICAgICBkaXNwbGF5LnBhdGgsCiAgICAgICAgICAgIGRpc3BsYXkubmFtZSwKICAgICAgICAgICAgZGlzcGxheS5hdXRob3IsCiAgICAgICAgICAgIGxvYWRPbmx5V2lmaSwKICAgICAgICAgICAgZGlzcGxheS5zb3VyY2VPcmlnaW4sCiAgICAgICAgICAgIGZyYWdtZW50LAogICAgICAgICAgICBsaWZlY3ljbGUsCiAgICAgICAgICAgIG9uTG9hZEZpbmlzaCwKICAgICAgICAgICAgZm9yY2VQYXRoID0gZGlzcGxheS5mb3JjZVBhdGgsCiAgICAgICAgICAgIGFsbG93TmFtZU92ZXJsYXkgPSBkaXNwbGF5LmFsbG93TmFtZU92ZXJsYXkKICAgICAgICApCiAgICB9CgogICAgZnVuIGxvYWRUaHVtYigKICAgICAgICBib29rOiBCb29rLAogICAgICAgIGxvYWRPbmx5V2lmaTogQm9vbGVhbiA9IGZhbHNlLAogICAgICAgIGZyYWdtZW50OiBGcmFnbWVudD8gPSBudWxsLAogICAgICAgIGxpZmVjeWNsZTogTGlmZWN5Y2xlPyA9IG51bGwKICAgICkgewogICAgICAgIHZhbCBkaXNwbGF5ID0gQ292ZXJEaXNwbGF5UmVzb2x2ZXIucmVzb2x2ZShib29rKQogICAgICAgIGxvYWQoCiAgICAgICAgICAgIGRpc3BsYXkucGF0aCwKICAgICAgICAgICAgZGlzcGxheS5uYW1lLAogICAgICAgICAgICBkaXNwbGF5LmF1dGhvciwKICAgICAgICAgICAgbG9hZE9ubHlXaWZpLAogICAgICAgICAgICBkaXNwbGF5LnNvdXJjZU9yaWdpbiwKICAgICAgICAgICAgZnJhZ21lbnQsCiAgICAgICAgICAgIGxpZmVjeWNsZSwKICAgICAgICAgICAgbnVsbCwKICAgICAgICAgICAgdHJ1ZSwKICAgICAgICAgICAgZm9yY2VQYXRoID0gZGlzcGxheS5mb3JjZVBhdGgsCiAgICAgICAgICAgIGFsbG93TmFtZU92ZXJsYXkgPSBkaXNwbGF5LmFsbG93TmFtZU92ZXJsYXkKICAgICAgICApCiAgICB9CgogICAgZnVuIGxvYWQoCiAgICAgICAgcGF0aDogU3RyaW5nPyA9IG51bGwsCiAgICAgICAgbmFtZTogU3RyaW5nPyA9IG51bGwsCiAgICAgICAgYXV0aG9yOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBsb2FkT25seVdpZmk6IEJvb2xlYW4gPSBmYWxzZSwKICAgICAgICBzb3VyY2VPcmlnaW46IFN0cmluZz8gPSBudWxsLAogICAgICAgIGZyYWdtZW50OiBGcmFnbWVudD8gPSBudWxsLAogICAgICAgIGxpZmVjeWNsZTogTGlmZWN5Y2xlPyA9IG51bGwsCiAgICAgICAgb25Mb2FkRmluaXNoOiAoKCkgLT4gVW5pdCk/ID0gbnVsbCwKICAgICAgICBwcmVmZXJUaHVtYjogQm9vbGVhbiA9IGZhbHNlLAogICAgICAgIGZvcmNlUGF0aDogQm9vbGVhbiA9IGZhbHNlLAogICAgICAgIGFsbG93TmFtZU92ZXJsYXk6IEJvb2xlYW4/ID0gbnVsbAogICAgKSB7CiAgICAgICAgdmFsIGN1cnJlbnRBdXRob3IgPSBhdXRob3I/LnJlcGxhY2UoQXBwUGF0dGVybi5iZFJlZ2V4LCAiIik/LnRyaW0oKT8uYWxzbyB7CiAgICAgICAgICAgIHRoaXMuYXV0aG9yID0gaXQKICAgICAgICB9CiAgICAgICAgdmFsIGN1cnJlbnROYW1lID0gbmFtZT8ucmVwbGFjZShBcHBQYXR0ZXJuLmJkUmVnZXgsICIiKT8udHJpbSgpPy5hbHNvIHsKICAgICAgICAgICAgdGhpcy5uYW1lID0gaXQKICAgICAgICB9CiAgICAgICAgdmFsIHVzZVRodW1iID0gcHJlZmVyVGh1bWIgJiYgIUFwcENvbmZpZy5sb2FkQ292ZXJIaWdoUXVhbGl0eQogICAgICAgIHZhbCBuZXdMb2FkS2V5ID0gbGlzdE9mKAogICAgICAgICAgICBwYXRoLm9yRW1wdHkoKSwKICAgICAgICAgICAgY3VycmVudE5hbWUub3JFbXB0eSgpLAogICAgICAgICAgICBjdXJyZW50QXV0aG9yLm9yRW1wdHkoKSwKICAgICAgICAgICAgc291cmNlT3JpZ2luLm9yRW1wdHkoKSwKICAgICAgICAgICAgbG9hZE9ubHlXaWZpLnRvU3RyaW5nKCksCiAgICAgICAgICAgIEFwcENvbmZpZy51c2VEZWZhdWx0Q292ZXIudG9TdHJpbmcoKSwKICAgICAgICAgICAgQ292ZXJDb2xsZWN0aW9uTWFuYWdlci5zZWxlY3Rpb25LZXkoKSwKICAgICAgICAgICAgdXNlVGh1bWIudG9TdHJpbmcoKSwKICAgICAgICAgICAgZm9yY2VQYXRoLnRvU3RyaW5nKCksCiAgICAgICAgICAgIGFsbG93TmFtZU92ZXJsYXkudG9TdHJpbmcoKQogICAgICAgICkuam9pblRvU3RyaW5nKCJ8IikKICAgICAgICBpZiAobG9hZGVkS2V5ID09IG5ld0xvYWRLZXkgJiYgZHJhd2FibGUgIT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgbG9hZEtleSA9IG5ld0xvYWRLZXkKICAgICAgICB0aGlzLmJpdG1hcFBhdGggPSBwYXRoCiAgICAgICAgdmFsIHRodW1iS2V5ID0gIiRzb3VyY2VPcmlnaW58JHBhdGh8JGN1cnJlbnROYW1lfCRjdXJyZW50QXV0aG9yIgogICAgICAgIHZhbCBoYXNSZWFsQ292ZXIgPSBwYXRoLmlzUmVhbENvdmVyUGF0aCgpCiAgICAgICAgZHJhd05hbWVPdmVybGF5Rm9yQ3VycmVudENvdmVyID0gYWxsb3dOYW1lT3ZlcmxheSA/OiAoQXBwQ29uZmlnLnVzZURlZmF1bHRDb3ZlciAmJiAhZm9yY2VQYXRoIHx8ICFoYXNSZWFsQ292ZXIpCiAgICAgICAgaWYgKEFwcENvbmZpZy51c2VEZWZhdWx0Q292ZXIgJiYgIWZvcmNlUGF0aCkgewogICAgICAgICAgICBsb2FkZWRLZXkgPSBuZXdMb2FkS2V5CiAgICAgICAgICAgIEltYWdlTG9hZGVyLmxvYWQoY29udGV4dCwgQm9va0NvdmVyLmRlZmF1bHREcmF3YWJsZSkKICAgICAgICAgICAgICAgIC5jZW50ZXJDcm9wKCkKICAgICAgICAgICAgICAgIC5pbnRvKHRoaXMpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgaWYgKGRyYXdOYW1lT3ZlcmxheUZvckN1cnJlbnRDb3ZlciAmJiBkcmF3Qm9va05hbWUgJiYgY3VycmVudE5hbWUgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgdmFsIHBhdGhOYW1lID0gaWYgKGRyYXdCb29rQXV0aG9yKXsKICAgICAgICAgICAgICAgICAgICBjdXJyZW50TmFtZSArIGN1cnJlbnRBdXRob3IKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgY3VycmVudE5hbWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGRyYXdOYW1lQXV0aG9yKHBhdGhOYW1lLCBjdXJyZW50TmFtZSwgY3VycmVudEF1dGhvciwgZmFsc2UpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFyIG9wdGlvbnMgPSBSZXF1ZXN0T3B0aW9ucygpCiAgICAgICAgICAgICAgICAuZm9ybWF0KERlY29kZUZvcm1hdC5QUkVGRVJfQVJHQl84ODg4KQogICAgICAgICAgICAgICAgLmRpc2FsbG93SGFyZHdhcmVDb25maWcoKQogICAgICAgICAgICAgICAgLnNldChPa0h0dHBNb2RlbExvYWRlci5sb2FkT25seVdpZmlPcHRpb24sIGxvYWRPbmx5V2lmaSkKICAgICAgICAgICAgaWYgKHNvdXJjZU9yaWdpbiAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBvcHRpb25zID0gb3B0aW9ucy5zZXQoT2tIdHRwTW9kZWxMb2FkZXIuc291cmNlT3JpZ2luT3B0aW9uLCBzb3VyY2VPcmlnaW4pCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHRodW1iRmlsZSA9IGlmICh1c2VUaHVtYikgQ292ZXJUaHVtYm5haWxDYWNoZS5leGlzdGluZyhjb250ZXh0LCB0aHVtYktleSkgZWxzZSBudWxsCiAgICAgICAgICAgIHZhciBidWlsZGVyID0gaWYgKHRodW1iRmlsZSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBJbWFnZUxvYWRlci5sb2FkKGNvbnRleHQsIHRodW1iRmlsZSkKICAgICAgICAgICAgfSBlbHNlIGlmIChmcmFnbWVudCAhPSBudWxsICYmIGxpZmVjeWNsZSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBJbWFnZUxvYWRlci5sb2FkKGZyYWdtZW50LCBsaWZlY3ljbGUsIHBhdGgpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBJbWFnZUxvYWRlci5sb2FkKGNvbnRleHQsIHBhdGgpLy9HbGlkZeiHquWKqOivhuWIq2h0dHA6Ly8sY29udGVudDovL+WSjGZpbGU6Ly8KICAgICAgICAgICAgfQogICAgICAgICAgICBidWlsZGVyID0gYnVpbGRlci5hcHBseShvcHRpb25zKQogICAgICAgICAgICAgICAgLmxldCB7CiAgICAgICAgICAgICAgICAgICAgaWYgKHRodW1iRmlsZSA9PSBudWxsKSBpdC5wbGFjZWhvbGRlcihCb29rQ292ZXIuZGVmYXVsdERyYXdhYmxlKSBlbHNlIGl0CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAuZXJyb3IoQm9va0NvdmVyLmRlZmF1bHREcmF3YWJsZSkKICAgICAgICAgICAgICAgIC5saXN0ZW5lcihnbGlkZUxpc3RlbmVyKQogICAgICAgICAgICBpZiAob25Mb2FkRmluaXNoICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIGJ1aWxkZXIgPSBidWlsZGVyLmFkZExpc3RlbmVyKG9iamVjdCA6IFJlcXVlc3RMaXN0ZW5lcjxEcmF3YWJsZT4gewogICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkxvYWRGYWlsZWQoCiAgICAgICAgICAgICAgICAgICAgICAgIGU6IEdsaWRlRXhjZXB0aW9uPywKICAgICAgICAgICAgICAgICAgICAgICAgbW9kZWw6IEFueT8sCiAgICAgICAgICAgICAgICAgICAgICAgIHRhcmdldDogVGFyZ2V0PERyYXdhYmxlPz4sCiAgICAgICAgICAgICAgICAgICAgICAgIGlzRmlyc3RSZXNvdXJjZTogQm9vbGVhbgogICAgICAgICAgICAgICAgICAgICk6IEJvb2xlYW4gewogICAgICAgICAgICAgICAgICAgICAgICBvbkxvYWRGaW5pc2guaW52b2tlKCkKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25SZXNvdXJjZVJlYWR5KAogICAgICAgICAgICAgICAgICAgICAgICByZXNvdXJjZTogRHJhd2FibGUsCiAgICAgICAgICAgICAgICAgICAgICAgIG1vZGVsOiBBbnksCiAgICAgICAgICAgICAgICAgICAgICAgIHRhcmdldDogVGFyZ2V0PERyYXdhYmxlPj8sCiAgICAgICAgICAgICAgICAgICAgICAgIGRhdGFTb3VyY2U6IERhdGFTb3VyY2UsCiAgICAgICAgICAgICAgICAgICAgICAgIGlzRmlyc3RSZXNvdXJjZTogQm9vbGVhbgogICAgICAgICAgICAgICAgICAgICk6IEJvb2xlYW4gewogICAgICAgICAgICAgICAgICAgICAgICBvbkxvYWRGaW5pc2guaW52b2tlKCkKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgfQogICAgICAgICAgICBidWlsZGVyCiAgICAgICAgICAgICAgICAucHJpb3JpdHkoUHJpb3JpdHkuSElHSCkKICAgICAgICAgICAgICAgIC5vdmVycmlkZShpZiAodXNlVGh1bWIpIDI0MCBlbHNlIFRhcmdldC5TSVpFX09SSUdJTkFMLCBpZiAodXNlVGh1bWIpIDMyMCBlbHNlIFRhcmdldC5TSVpFX09SSUdJTkFMKQogICAgICAgICAgICAgICAgLmNlbnRlckNyb3AoKQogICAgICAgICAgICAgICAgLmFkZExpc3RlbmVyKG9iamVjdCA6IFJlcXVlc3RMaXN0ZW5lcjxEcmF3YWJsZT4gewogICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkxvYWRGYWlsZWQoCiAgICAgICAgICAgICAgICAgICAgICAgIGU6IEdsaWRlRXhjZXB0aW9uPywKICAgICAgICAgICAgICAgICAgICAgICAgbW9kZWw6IEFueT8sCiAgICAgICAgICAgICAgICAgICAgICAgIHRhcmdldDogVGFyZ2V0PERyYXdhYmxlPz4sCiAgICAgICAgICAgICAgICAgICAgICAgIGlzRmlyc3RSZXNvdXJjZTogQm9vbGVhbgogICAgICAgICAgICAgICAgICAgICk6IEJvb2xlYW4gewogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblJlc291cmNlUmVhZHkoCiAgICAgICAgICAgICAgICAgICAgICAgIHJlc291cmNlOiBEcmF3YWJsZSwKICAgICAgICAgICAgICAgICAgICAgICAgbW9kZWw6IEFueSwKICAgICAgICAgICAgICAgICAgICAgICAgdGFyZ2V0OiBUYXJnZXQ8RHJhd2FibGU+PywKICAgICAgICAgICAgICAgICAgICAgICAgZGF0YVNvdXJjZTogRGF0YVNvdXJjZSwKICAgICAgICAgICAgICAgICAgICAgICAgaXNGaXJzdFJlc291cmNlOiBCb29sZWFuCiAgICAgICAgICAgICAgICAgICAgKTogQm9vbGVhbiB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICh1c2VUaHVtYiAmJiB0aHVtYkZpbGUgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgQ292ZXJUaHVtYm5haWxDYWNoZS5zYXZlQXN5bmMoY29udGV4dCwgdGh1bWJLZXksIHJlc291cmNlKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICAuaW50byh0aGlzKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EZXRhY2hlZEZyb21XaW5kb3coKSB7CiAgICAgICAgY3VycmVudEpvYj8uY2FuY2VsKCkKICAgICAgICBjdXJyZW50Sm9iID0gbnVsbAogICAgICAgIHN1cGVyLm9uRGV0YWNoZWRGcm9tV2luZG93KCkKICAgIH0KCn0K
+package io.legado.app.ui.widget.image
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Outline
+import android.graphics.Paint
+import android.graphics.RectF
+import android.graphics.Typeface
+import android.graphics.drawable.Drawable
+import android.text.TextPaint
+import android.util.AttributeSet
+import android.view.View
+import android.view.ViewGroup
+import android.view.ViewOutlineProvider
+import androidx.appcompat.widget.AppCompatImageView
+import androidx.collection.LruCache
+import androidx.core.graphics.createBitmap
+import androidx.fragment.app.Fragment
+import androidx.lifecycle.Lifecycle
+import com.bumptech.glide.Priority
+import com.bumptech.glide.load.DataSource
+import com.bumptech.glide.load.DecodeFormat
+import com.bumptech.glide.load.engine.GlideException
+import com.bumptech.glide.request.RequestListener
+import com.bumptech.glide.request.RequestOptions
+import com.bumptech.glide.request.target.Target
+import io.legado.app.constant.AppPattern
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.SearchBook
+import io.legado.app.help.CoverThumbnailCache
+import io.legado.app.help.CoverDisplayResolver
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.CoverCollectionManager
+import io.legado.app.help.config.CoverCollectionManager.isRealCoverPath
+import io.legado.app.help.glide.ImageLoader
+import io.legado.app.help.glide.OkHttpModelLoader
+import io.legado.app.lib.theme.backgroundColor
+import io.legado.app.lib.theme.secondaryTextColor
+import io.legado.app.lib.theme.titleTextColor
+import io.legado.app.model.BookCover
+import io.legado.app.utils.ColorUtils
+import io.legado.app.utils.dpToPx
+import io.legado.app.utils.textHeight
+import io.legado.app.utils.toStringArray
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeoutOrNull
+import splitties.init.appCtx
+
+/**
+ * 封面
+ */
+@Suppress("unused")
+class CoverImageView @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : AppCompatImageView(context, attrs) {
+    companion object {
+        private val nameBitmapCache by lazy { LruCache<String, Bitmap>(33) }
+        private val needNameBitmap by lazy { LruCache<String, Boolean>(99) }
+    }
+
+    enum class CoverStyle(
+        val radiusDp: Float,
+        val elevationDp: Float,
+        val strokeWidthDp: Float,
+        val strokeAlpha: Float
+    ) {
+        FLAT(8f, 0f, 0f, 0f),
+        COMPACT(7f, 1f, 0f, 0f),
+        LIST(8f, 1.5f, 0f, 0f),
+        GRID(8f, 2f, 0f, 0f),
+        DETAIL(12f, 5f, 0f, 0f),
+        PREVIEW(10f, 6f, 0f, 0f)
+    }
+
+    private var viewWidth: Float = 0f
+    private var viewHeight: Float = 0f
+    private var currentJob: Job? = null
+    private val triggerChannel = Channel<Unit>(Channel.CONFLATED)
+    private val outlineRect = RectF()
+    private val strokePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        style = Paint.Style.STROKE
+    }
+    private var coverStyle = CoverStyle.LIST
+    private var coverRadiusPx = CoverStyle.LIST.radiusDp.dpToPx()
+    private var coverStrokeWidthPx = CoverStyle.LIST.strokeWidthDp.dpToPx()
+    private var coverStrokeAlpha = CoverStyle.LIST.strokeAlpha
+    var bitmapPath: String? = null
+        private set
+    private var loadKey: String? = null
+    private var loadedKey: String? = null
+    private var name: String? = null
+    private var author: String? = null
+    private var drawNameOverlayForCurrentCover = false
+    private val drawBookName = BookCover.drawBookName
+    private val drawBookAuthor by lazy { BookCover.drawBookAuthor }
+
+    init {
+        setBackgroundColor(Color.TRANSPARENT)
+        scaleType = ScaleType.CENTER_CROP
+        setCoverStyle(CoverStyle.LIST)
+    }
+
+    fun setCoverStyle(style: CoverStyle) {
+        val shadowElevation = if (AppConfig.bookCoverShadow) style.elevationDp.dpToPx() else 0f
+        if (coverStyle == style && elevation == shadowElevation) return
+        coverStyle = style
+        coverRadiusPx = style.radiusDp.dpToPx()
+        coverStrokeWidthPx = style.strokeWidthDp.dpToPx()
+        coverStrokeAlpha = style.strokeAlpha
+        elevation = shadowElevation
+        translationZ = 0f
+        updateOutline()
+        invalidateOutline()
+        invalidate()
+    }
+
+    override fun setLayoutParams(params: ViewGroup.LayoutParams?) {
+        if (params != null) {
+            val width = params.width
+            if (width >= 0) {
+                params.height = width * 4 / 3
+            } else {
+                params.height = ViewGroup.LayoutParams.WRAP_CONTENT
+            }
+        }
+        super.setLayoutParams(params)
+    }
+
+    override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+        val measuredWidth = MeasureSpec.getSize(widthMeasureSpec)
+        val measuredHeight = measuredWidth * 4 / 3
+        super.onMeasure(
+            widthMeasureSpec,
+            MeasureSpec.makeMeasureSpec(measuredHeight, MeasureSpec.EXACTLY)
+        )
+    }
+
+    override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
+        super.onSizeChanged(w, h, oldw, oldh)
+        updateOutline()
+    }
+
+    private fun updateOutline() {
+        outlineProvider = object : ViewOutlineProvider() {
+            override fun getOutline(view: View, outline: Outline) {
+                if (width <= 0 || height <= 0) return
+                outline.setRoundRect(0, 0, width, height, coverRadiusPx)
+            }
+        }
+        clipToOutline = true
+    }
+
+    override fun onDraw(canvas: Canvas) {
+        super.onDraw(canvas)
+        val currentName = this.name
+        if (drawBookName && currentName != null && drawNameOverlayForCurrentCover) {
+            val currentAuthor = this.author
+            val pathName = if (drawBookAuthor){
+                currentName + currentAuthor
+            } else {
+                currentName
+            }
+            val cacheKey = nameBitmapCacheKey(pathName)
+            val cacheBitmap = nameBitmapCache[cacheKey]
+            if (cacheBitmap != null) {
+                canvas.drawBitmap(cacheBitmap, 0f, 0f, null)
+            } else {
+                drawNameAuthor(pathName, currentName, currentAuthor, false)
+            }
+        }
+        drawCoverStroke(canvas)
+    }
+
+    private fun drawCoverStroke(canvas: Canvas) {
+        if (coverStrokeWidthPx <= 0f || coverStrokeAlpha <= 0f || width <= 0 || height <= 0) return
+        val inset = coverStrokeWidthPx / 2f
+        outlineRect.set(inset, inset, width - inset, height - inset)
+        strokePaint.strokeWidth = coverStrokeWidthPx
+        strokePaint.color = ColorUtils.withAlpha(context.secondaryTextColor, coverStrokeAlpha)
+        canvas.drawRoundRect(outlineRect, coverRadiusPx, coverRadiusPx, strokePaint)
+    }
+
+    private fun drawNameAuthor(pathName: String, name: String, author: String?, asyncAwait: Boolean = true) {
+        generateCoverAsync(pathName, name, author, asyncAwait)
+    }
+    private fun generateCoverAsync(pathName: String, name: String, author: String?, asyncAwait: Boolean) {
+        currentJob?.cancel()
+        currentJob = CoroutineScope(Dispatchers.Default).launch {
+            try {
+                if (asyncAwait) {
+                    withTimeoutOrNull(1200) {
+                        triggerChannel.receive()
+                    }
+                    ensureActive()
+                }
+                if (width == 0) {
+                    var attempts = 0
+                    do {
+                        delay(1L)
+                        attempts++
+                    } while (width == 0 && attempts < 2000)
+                }
+                ensureActive()
+                val bitmap = generateCoverBitmap(name, author)
+                ensureActive()
+                needNameBitmap.put(bitmapPath.toString(), true)
+                nameBitmapCache.put(nameBitmapCacheKey(pathName), bitmap)
+                invalidate()
+            } catch (_: CancellationException) {
+            } catch (e: Exception) {
+                e.printStackTrace()
+            }
+        }
+    }
+
+    private fun generateCoverBitmap(name: String?, author: String?): Bitmap {
+        viewWidth = width.toFloat()
+        viewHeight = height.toFloat()
+        val bitmap = createBitmap(width, height)
+        val bitmapCanvas = Canvas(bitmap)
+        var startX = width * 0.2f
+        var startY = viewHeight * 0.2f
+        val backgroundColor = appCtx.backgroundColor
+        val nameColor = appCtx.titleTextColor
+        val authorColor = appCtx.secondaryTextColor
+        val namePaint = TextPaint().apply {
+            typeface = Typeface.DEFAULT_BOLD
+            isAntiAlias = true
+            textAlign = Paint.Align.CENTER
+        }
+        name?.toStringArray()?.let { name ->
+            var line = 0
+            namePaint.textSize = viewWidth / 7
+            namePaint.strokeWidth = namePaint.textSize / 6
+            name.forEachIndexed { index, char ->
+                namePaint.color = backgroundColor
+                namePaint.style = Paint.Style.STROKE
+                bitmapCanvas.drawText(char, startX, startY, namePaint)
+                namePaint.color = nameColor
+                namePaint.style = Paint.Style.FILL
+                bitmapCanvas.drawText(char, startX, startY, namePaint)
+                startY += namePaint.textHeight
+                if (startY > viewHeight * 0.9) {
+                    if ((name.size - index - 1) == 1) { //只剩一个字
+                        startY -= namePaint.textHeight / 5
+                        namePaint.textSize = viewWidth / 9
+                        return@forEachIndexed
+                    }
+                    startX += namePaint.textSize
+                    line++
+                    namePaint.textSize = viewWidth / 10
+                    startY = viewHeight * 0.2f + namePaint.textHeight * line
+                }
+                else if (startY > viewHeight * 0.8 && (name.size - index - 1) > 2) { //剩余字数大于2
+                    startX += namePaint.textSize
+                    line++
+                    namePaint.textSize = viewWidth / 10
+                    startY = viewHeight * 0.2f + namePaint.textHeight * line
+                }
+            }
+        }
+        if (!drawBookAuthor){
+            return bitmap
+        }
+        val authorPaint = TextPaint(namePaint).apply {
+            typeface = Typeface.DEFAULT
+        }
+        author?.toStringArray()?.let { author ->
+            authorPaint.textSize = viewWidth / 10
+            authorPaint.strokeWidth = authorPaint.textSize / 5
+            startX = width * 0.8f
+            startY = viewHeight * 0.95f - author.size * authorPaint.textHeight
+            startY = maxOf(startY, viewHeight * 0.3f)
+            author.forEach {
+                authorPaint.color = backgroundColor
+                authorPaint.style = Paint.Style.STROKE
+                bitmapCanvas.drawText(it, startX, startY, authorPaint)
+                authorPaint.color = authorColor
+                authorPaint.style = Paint.Style.FILL
+                bitmapCanvas.drawText(it, startX, startY, authorPaint)
+                startY += authorPaint.textHeight
+                if (startY > viewHeight * 0.95) {
+                    return@let
+                }
+            }
+        }
+        return bitmap
+    }
+
+    private fun nameBitmapCacheKey(pathName: String): String {
+        return listOf(
+            pathName,
+            width.toString(),
+            appCtx.backgroundColor.toString(),
+            appCtx.titleTextColor.toString(),
+            appCtx.secondaryTextColor.toString()
+        ).joinToString("|")
+    }
+
+    fun setHeight(height: Int) {
+        val width = height * 3 / 4
+        minimumWidth = width
+    }
+
+    private val glideListener by lazy {
+        object : RequestListener<Drawable> {
+
+            override fun onLoadFailed(
+                e: GlideException?,
+                model: Any?,
+                target: Target<Drawable>,
+                isFirstResource: Boolean
+            ): Boolean {
+                triggerChannel.trySend(Unit)
+                needNameBitmap.put(bitmapPath.toString(), true)
+                loadedKey = null
+                return false
+            }
+
+            override fun onResourceReady(
+                resource: Drawable,
+                model: Any,
+                target: Target<Drawable>?,
+                dataSource: DataSource,
+                isFirstResource: Boolean
+            ): Boolean {
+                currentJob?.cancel()
+                currentJob = null
+                needNameBitmap.remove(bitmapPath.toString())
+                loadedKey = loadKey
+                invalidate()
+                return false
+            }
+
+        }
+    }
+
+    fun load(
+        searchBook: SearchBook,
+        loadOnlyWifi: Boolean = false,
+        fragment: Fragment? = null,
+        lifecycle: Lifecycle? = null
+    ) {
+        val display = CoverDisplayResolver.resolve(searchBook)
+        load(
+            display.path,
+            display.name,
+            display.author,
+            loadOnlyWifi,
+            display.sourceOrigin,
+            fragment,
+            lifecycle,
+            forcePath = display.forcePath,
+            allowNameOverlay = display.allowNameOverlay
+        )
+    }
+
+    fun load(
+        book: Book,
+        loadOnlyWifi: Boolean = false,
+        fragment: Fragment? = null,
+        lifecycle: Lifecycle? = null,
+        onLoadFinish: (() -> Unit)? = null
+    ) {
+        val display = CoverDisplayResolver.resolve(book)
+        load(
+            display.path,
+            display.name,
+            display.author,
+            loadOnlyWifi,
+            display.sourceOrigin,
+            fragment,
+            lifecycle,
+            onLoadFinish,
+            forcePath = display.forcePath,
+            allowNameOverlay = display.allowNameOverlay
+        )
+    }
+
+    fun loadThumb(
+        book: Book,
+        loadOnlyWifi: Boolean = false,
+        fragment: Fragment? = null,
+        lifecycle: Lifecycle? = null
+    ) {
+        val display = CoverDisplayResolver.resolve(book)
+        load(
+            display.path,
+            display.name,
+            display.author,
+            loadOnlyWifi,
+            display.sourceOrigin,
+            fragment,
+            lifecycle,
+            null,
+            true,
+            forcePath = display.forcePath,
+            allowNameOverlay = display.allowNameOverlay
+        )
+    }
+
+    fun load(
+        path: String? = null,
+        name: String? = null,
+        author: String? = null,
+        loadOnlyWifi: Boolean = false,
+        sourceOrigin: String? = null,
+        fragment: Fragment? = null,
+        lifecycle: Lifecycle? = null,
+        onLoadFinish: (() -> Unit)? = null,
+        preferThumb: Boolean = false,
+        forcePath: Boolean = false,
+        allowNameOverlay: Boolean? = null
+    ) {
+        val currentAuthor = author?.replace(AppPattern.bdRegex, "")?.trim()?.also {
+            this.author = it
+        }
+        val currentName = name?.replace(AppPattern.bdRegex, "")?.trim()?.also {
+            this.name = it
+        }
+        val useThumb = preferThumb && !AppConfig.loadCoverHighQuality
+        val newLoadKey = listOf(
+            path.orEmpty(),
+            currentName.orEmpty(),
+            currentAuthor.orEmpty(),
+            sourceOrigin.orEmpty(),
+            loadOnlyWifi.toString(),
+            AppConfig.useDefaultCover.toString(),
+            CoverCollectionManager.selectionKey(),
+            useThumb.toString(),
+            forcePath.toString(),
+            allowNameOverlay.toString()
+        ).joinToString("|")
+        if (loadedKey == newLoadKey && drawable != null) {
+            return
+        }
+        loadKey = newLoadKey
+        this.bitmapPath = path
+        val thumbKey = "$sourceOrigin|$path|$currentName|$currentAuthor"
+        val hasRealCover = path.isRealCoverPath()
+        drawNameOverlayForCurrentCover = allowNameOverlay ?: (AppConfig.useDefaultCover && !forcePath || !hasRealCover)
+        if (AppConfig.useDefaultCover && !forcePath) {
+            loadedKey = newLoadKey
+            ImageLoader.load(context, BookCover.defaultDrawable)
+                .centerCrop()
+                .into(this)
+        } else {
+            if (drawNameOverlayForCurrentCover && drawBookName && currentName != null) {
+                val pathName = if (drawBookAuthor){
+                    currentName + currentAuthor
+                } else {
+                    currentName
+                }
+                drawNameAuthor(pathName, currentName, currentAuthor, false)
+            }
+            var options = RequestOptions()
+                .format(DecodeFormat.PREFER_ARGB_8888)
+                .disallowHardwareConfig()
+                .set(OkHttpModelLoader.loadOnlyWifiOption, loadOnlyWifi)
+            if (sourceOrigin != null) {
+                options = options.set(OkHttpModelLoader.sourceOriginOption, sourceOrigin)
+            }
+            val thumbFile = if (useThumb) CoverThumbnailCache.existing(context, thumbKey) else null
+            var builder = if (thumbFile != null) {
+                ImageLoader.load(context, thumbFile)
+            } else if (fragment != null && lifecycle != null) {
+                ImageLoader.load(fragment, lifecycle, path)
+            } else {
+                ImageLoader.load(context, path)//Glide自动识别http://,content://和file://
+            }
+            builder = builder.apply(options)
+                .let {
+                    if (thumbFile == null) it.placeholder(BookCover.defaultDrawable) else it
+                }
+                .error(BookCover.defaultDrawable)
+                .listener(glideListener)
+            if (onLoadFinish != null) {
+                builder = builder.addListener(object : RequestListener<Drawable> {
+                    override fun onLoadFailed(
+                        e: GlideException?,
+                        model: Any?,
+                        target: Target<Drawable?>,
+                        isFirstResource: Boolean
+                    ): Boolean {
+                        onLoadFinish.invoke()
+                        return false
+                    }
+
+                    override fun onResourceReady(
+                        resource: Drawable,
+                        model: Any,
+                        target: Target<Drawable>?,
+                        dataSource: DataSource,
+                        isFirstResource: Boolean
+                    ): Boolean {
+                        onLoadFinish.invoke()
+                        return false
+                    }
+                })
+            }
+            builder
+                .priority(Priority.HIGH)
+                .override(if (useThumb) 240 else Target.SIZE_ORIGINAL, if (useThumb) 320 else Target.SIZE_ORIGINAL)
+                .centerCrop()
+                .addListener(object : RequestListener<Drawable> {
+                    override fun onLoadFailed(
+                        e: GlideException?,
+                        model: Any?,
+                        target: Target<Drawable?>,
+                        isFirstResource: Boolean
+                    ): Boolean {
+                        return false
+                    }
+
+                    override fun onResourceReady(
+                        resource: Drawable,
+                        model: Any,
+                        target: Target<Drawable>?,
+                        dataSource: DataSource,
+                        isFirstResource: Boolean
+                    ): Boolean {
+                        if (useThumb && thumbFile == null) {
+                            CoverThumbnailCache.saveAsync(context, thumbKey, resource)
+                        }
+                        return false
+                    }
+                })
+                .into(this)
+        }
+    }
+
+    override fun onDetachedFromWindow() {
+        currentJob?.cancel()
+        currentJob = null
+        super.onDetachedFromWindow()
+    }
+
+}

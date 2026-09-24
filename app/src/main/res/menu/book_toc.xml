@@ -1,1 +1,74 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPG1lbnUgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgeG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iCiAgICB4bWxuczp0b29scz0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vdG9vbHMiCiAgICB0b29sczppZ25vcmU9IkFsd2F5c1Nob3dBY3Rpb24iPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X3NlYXJjaCIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3NlYXJjaCIKICAgICAgICBhcHA6YWN0aW9uVmlld0NsYXNzPSJhbmRyb2lkeC5hcHBjb21wYXQud2lkZ2V0LlNlYXJjaFZpZXciCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0iYWx3YXlzIiAvPgoKICAgIDxncm91cAogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9ncm91cF90ZXh0IgogICAgICAgIGFuZHJvaWQ6dmlzaWJsZT0iZmFsc2UiPgoKICAgICAgICA8aXRlbQogICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfdG9jX3JlZ2V4IgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3R4dF90b2NfcnVsZSIKICAgICAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgICAgIDxpdGVtCiAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9zcGxpdF9sb25nX2NoYXB0ZXIiCiAgICAgICAgICAgIGFuZHJvaWQ6Y2hlY2thYmxlPSJ0cnVlIgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3NwbGl0X2xvbmdfY2hhcHRlciIKICAgICAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPC9ncm91cD4KCiAgICA8Z3JvdXAKICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZ3JvdXBfdG9jIgogICAgICAgIGFuZHJvaWQ6dmlzaWJsZT0idHJ1ZSI+CgogICAgICAgIDxpdGVtCiAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9yZXZlcnNlX3RvYyIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9yZXZlcnNlX3RvYyIKICAgICAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgICAgIDxpdGVtCiAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV91c2VfcmVwbGFjZSIKICAgICAgICAgICAgYW5kcm9pZDpjaGVja2FibGU9InRydWUiCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvdXNlX3JlcGxhY2UiCiAgICAgICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIiAvPgoKICAgICAgICA8aXRlbQogICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfbG9hZF93b3JkX2NvdW50IgogICAgICAgICAgICBhbmRyb2lkOmNoZWNrYWJsZT0idHJ1ZSIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9sb2FkX3dvcmRfY291bnQiCiAgICAgICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIiAvPgoKICAgIDwvZ3JvdXA+CgogICAgPGdyb3VwCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2dyb3VwX2Jvb2ttYXJrIgogICAgICAgIGFuZHJvaWQ6dmlzaWJsZT0iZmFsc2UiPgoKICAgICAgICA8aXRlbQogICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfZXhwb3J0X2Jvb2ttYXJrIgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2V4cG9ydCIKICAgICAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgICAgIDxpdGVtCiAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9leHBvcnRfbWQiCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvZXhwb3J0X21kIgogICAgICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJuZXZlciIgLz4KCiAgICA8L2dyb3VwPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X2xvZyIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2xvZyIKICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJuZXZlciIgLz4KCjwvbWVudT4=
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="AlwaysShowAction">
+
+    <item
+        android:id="@+id/menu_search"
+        android:title="@string/search"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="always" />
+
+    <group
+        android:id="@+id/menu_group_text"
+        android:visible="false">
+
+        <item
+            android:id="@+id/menu_toc_regex"
+            android:title="@string/txt_toc_rule"
+            app:showAsAction="never" />
+
+        <item
+            android:id="@+id/menu_split_long_chapter"
+            android:checkable="true"
+            android:title="@string/split_long_chapter"
+            app:showAsAction="never" />
+
+    </group>
+
+    <group
+        android:id="@+id/menu_group_toc"
+        android:visible="true">
+
+        <item
+            android:id="@+id/menu_reverse_toc"
+            android:title="@string/reverse_toc"
+            app:showAsAction="never" />
+
+        <item
+            android:id="@+id/menu_use_replace"
+            android:checkable="true"
+            android:title="@string/use_replace"
+            app:showAsAction="never" />
+
+        <item
+            android:id="@+id/menu_load_word_count"
+            android:checkable="true"
+            android:title="@string/load_word_count"
+            app:showAsAction="never" />
+
+    </group>
+
+    <group
+        android:id="@+id/menu_group_bookmark"
+        android:visible="false">
+
+        <item
+            android:id="@+id/menu_export_bookmark"
+            android:title="@string/export"
+            app:showAsAction="never" />
+
+        <item
+            android:id="@+id/menu_export_md"
+            android:title="@string/export_md"
+            app:showAsAction="never" />
+
+    </group>
+
+    <item
+        android:id="@+id/menu_log"
+        android:title="@string/log"
+        app:showAsAction="never" />
+
+</menu>

@@ -1,1 +1,11 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLm9iamVjdHBvb2wKCmludGVyZmFjZSBPYmplY3RQb29sPFQ+IHsKCiAgICBmdW4gb2J0YWluKCk6IFQKCiAgICBmdW4gcmVjeWNsZSh0YXJnZXQ6IFQpCgogICAgZnVuIGNyZWF0ZSgpOiBUCgp9Cg==
+package io.legado.app.utils.objectpool
+
+interface ObjectPool<T> {
+
+    fun obtain(): T
+
+    fun recycle(target: T)
+
+    fun create(): T
+
+}

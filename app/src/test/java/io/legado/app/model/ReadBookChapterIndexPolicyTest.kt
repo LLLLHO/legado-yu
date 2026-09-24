@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgUmVhZEJvb2tDaGFwdGVySW5kZXhQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIHJlamVjdHNBZGphY2VudEluZGV4ZXNPdXRzaWRlS25vd25DaGFwdGVyTGlzdCgpIHsKICAgICAgICBhc3NlcnRGYWxzZShSZWFkQm9va0NoYXB0ZXJJbmRleFBvbGljeS5jYW5Mb2FkKC0xLCAxNDg1KSkKICAgICAgICBhc3NlcnRGYWxzZShSZWFkQm9va0NoYXB0ZXJJbmRleFBvbGljeS5jYW5Mb2FkKDE0ODUsIDE0ODUpKQogICAgICAgIGFzc2VydFRydWUoUmVhZEJvb2tDaGFwdGVySW5kZXhQb2xpY3kuY2FuTG9hZCgwLCAxNDg1KSkKICAgICAgICBhc3NlcnRUcnVlKFJlYWRCb29rQ2hhcHRlckluZGV4UG9saWN5LmNhbkxvYWQoMTQ4NCwgMTQ4NSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBrZWVwc01pc3NpbmdMaXN0T25Ob3JtYWxFcnJvclBhdGgoKSB7CiAgICAgICAgYXNzZXJ0RmFsc2UoUmVhZEJvb2tDaGFwdGVySW5kZXhQb2xpY3kuY2FuTG9hZCgtMSwgMCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShSZWFkQm9va0NoYXB0ZXJJbmRleFBvbGljeS5jYW5Mb2FkKDAsIDApKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gc2VsZWN0aW9uUmVxdWlyZXNBVmFsaWRLbm93bkluZGV4KCkgewogICAgICAgIGFzc2VydEZhbHNlKFJlYWRCb29rQ2hhcHRlckluZGV4UG9saWN5LmNhblNlbGVjdCgtMSwgMTQ4NSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoUmVhZEJvb2tDaGFwdGVySW5kZXhQb2xpY3kuY2FuU2VsZWN0KDE0ODUsIDE0ODUpKQogICAgICAgIGFzc2VydFRydWUoUmVhZEJvb2tDaGFwdGVySW5kZXhQb2xpY3kuY2FuU2VsZWN0KDAsIDE0ODUpKQogICAgfQp9Cg==
+package io.legado.app.model
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ReadBookChapterIndexPolicyTest {
+
+    @Test
+    fun rejectsAdjacentIndexesOutsideKnownChapterList() {
+        assertFalse(ReadBookChapterIndexPolicy.canLoad(-1, 1485))
+        assertFalse(ReadBookChapterIndexPolicy.canLoad(1485, 1485))
+        assertTrue(ReadBookChapterIndexPolicy.canLoad(0, 1485))
+        assertTrue(ReadBookChapterIndexPolicy.canLoad(1484, 1485))
+    }
+
+    @Test
+    fun keepsMissingListOnNormalErrorPath() {
+        assertFalse(ReadBookChapterIndexPolicy.canLoad(-1, 0))
+        assertTrue(ReadBookChapterIndexPolicy.canLoad(0, 0))
+    }
+
+    @Test
+    fun selectionRequiresAValidKnownIndex() {
+        assertFalse(ReadBookChapterIndexPolicy.canSelect(-1, 1485))
+        assertFalse(ReadBookChapterIndexPolicy.canSelect(1485, 1485))
+        assertTrue(ReadBookChapterIndexPolicy.canSelect(0, 1485))
+    }
+}

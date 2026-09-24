@@ -1,1 +1,68 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJEaXJlY3RQcmVmZXRjaFBvbGljeVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYGZvcndhcmQgY2hhcHRlciBpcyBwcmVwYXJlZCBiZWZvcmUgYmFja3dhcmQgY2hhcHRlcmAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZig0LCAyKSwgRXB1YkRpcmVjdFByZWZldGNoUG9saWN5LmNhbmRpZGF0ZXMoMywgOCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY2hhcHRlciBlZGdlcyBvbmx5IHJldHVybiB2YWxpZCBjYW5kaWRhdGVzYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDEpLCBFcHViRGlyZWN0UHJlZmV0Y2hQb2xpY3kuY2FuZGlkYXRlcygwLCAzKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDEpLCBFcHViRGlyZWN0UHJlZmV0Y2hQb2xpY3kuY2FuZGlkYXRlcygyLCAzKSkKICAgICAgICBhc3NlcnRUcnVlKEVwdWJEaXJlY3RQcmVmZXRjaFBvbGljeS5jYW5kaWRhdGVzKDAsIDEpLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzaW5nbGUgc2xvdCBrZWVwcyBmb3J3YXJkIGNhbmRpZGF0ZSBpbnN0ZWFkIG9mIGV2aWN0aW5nIGl0IHdpdGggYmFja3dhcmRgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoNCksIEVwdWJEaXJlY3RQcmVmZXRjaFBvbGljeS5jYW5kaWRhdGVzKDMsIDgsIGNhcGFjaXR5ID0gMSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViRGlyZWN0UHJlZmV0Y2hQb2xpY3kuY2FuZGlkYXRlcygzLCA4LCBjYXBhY2l0eSA9IDApLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwcmVmZXRjaCBhY2NlcHRzIG5vbiBjb250aWd1b3VzIHJlYWRhYmxlIGNoYXB0ZXIgaW5kZXhlc2AoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBsaXN0T2YoNywgMCksCiAgICAgICAgICAgIEVwdWJEaXJlY3RQcmVmZXRjaFBvbGljeS5jYW5kaWRhdGVzKAogICAgICAgICAgICAgICAgbmV4dENoYXB0ZXJJbmRleCA9IDcsCiAgICAgICAgICAgICAgICBwcmV2aW91c0NoYXB0ZXJJbmRleCA9IDAsCiAgICAgICAgICAgICAgICBjYXBhY2l0eSA9IDIKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIHZhbCByZWFkYWJsZUNoYXB0ZXJzID0gbGlzdE9mKDAsIDMsIDcsIDEyLCAxOSwgMjAsIDI0KQoKICAgIHByaXZhdGUgZnVuIGFkamFjZW50KGluZGV4OiBJbnQsIGRpcmVjdGlvbjogSW50KTogSW50PyA9CiAgICAgICAgcmVhZGFibGVDaGFwdGVycy5pbmRleE9mKGluZGV4KS50YWtlSWYgeyBpdCA+PSAwIH0KICAgICAgICAgICAgPy5sZXQgeyByZWFkYWJsZUNoYXB0ZXJzLmdldE9yTnVsbChpdCArIGRpcmVjdGlvbikgfQoKICAgIEBUZXN0CiAgICBmdW4gYGxhcmdlciBjYWNoZXMgd2FybSBtb3JlIHRoYW4gdGhlIGltbWVkaWF0ZSBuZWlnaGJvdXJzIGluIHJlYWRpbmcgb3JkZXJgKCkgewogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMTksIDcsIDIwLCAzKSwgRXB1YkRpcmVjdFByZWZldGNoUG9saWN5LmNhbmRpZGF0ZXMoMTIsIDQsIDo6YWRqYWNlbnQpKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMTksIDcsIDIwLCAzLCAyNCwgMCksIEVwdWJEaXJlY3RQcmVmZXRjaFBvbGljeS5jYW5kaWRhdGVzKDEyLCA2LCA6OmFkamFjZW50KSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBib29rIGVkZ2VzIHVzZSByZW1haW5pbmcgc2xvdHMgZm9yIGF2YWlsYWJsZSBjaGFwdGVyc2AoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigzLCA3LCAxMiwgMTksIDIwLCAyNCksIEVwdWJEaXJlY3RQcmVmZXRjaFBvbGljeS5jYW5kaWRhdGVzKDAsIDYsIDo6YWRqYWNlbnQpKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMjAsIDE5LCAxMiwgNywgMywgMCksIEVwdWJEaXJlY3RQcmVmZXRjaFBvbGljeS5jYW5kaWRhdGVzKDI0LCA2LCA6OmFkamFjZW50KSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDE5KSwgRXB1YkRpcmVjdFByZWZldGNoUG9saWN5LmNhbmRpZGF0ZXMoMTIsIDEsIDo6YWRqYWNlbnQpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGJyb2tlbiBhZGphY2VuY3kgYW5kIHVubGltaXRlZCBidWRnZXRzIGNhbm5vdCBjYXVzZSBhIHByZWZldGNoIGxvb3BgKCkgewogICAgICAgIGFzc2VydFRydWUoRXB1YkRpcmVjdFByZWZldGNoUG9saWN5LmNhbmRpZGF0ZXMoMTIsIDYpIHsgaW5kZXgsIF8gLT4gaW5kZXggfS5pc0VtcHR5KCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViRGlyZWN0UHJlZmV0Y2hQb2xpY3kuY2FuZGlkYXRlcygtMSwgNiwgOjphZGphY2VudCkuaXNFbXB0eSgpKQogICAgICAgIGFzc2VydFRydWUoRXB1YkRpcmVjdFByZWZldGNoUG9saWN5LmNhbmRpZGF0ZXMoMTIsIDAsIDo6YWRqYWNlbnQpLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDIpLCBFcHViRGlyZWN0UHJlZmV0Y2hQb2xpY3kuY2FuZGlkYXRlcygxLCA2KSB7IF8sIF8gLT4gMiB9KQogICAgICAgIGFzc2VydEVxdWFscyg2LCBFcHViRGlyZWN0UHJlZmV0Y2hQb2xpY3kuY2FuZGlkYXRlcygxMDAsIEludC5NQVhfVkFMVUUpIHsgaW5kZXgsIGRpcmVjdGlvbiAtPgogICAgICAgICAgICBpbmRleCArIGRpcmVjdGlvbgogICAgICAgIH0uc2l6ZSkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectPrefetchPolicyTest {
+
+    @Test
+    fun `forward chapter is prepared before backward chapter`() {
+        assertEquals(listOf(4, 2), EpubDirectPrefetchPolicy.candidates(3, 8))
+    }
+
+    @Test
+    fun `chapter edges only return valid candidates`() {
+        assertEquals(listOf(1), EpubDirectPrefetchPolicy.candidates(0, 3))
+        assertEquals(listOf(1), EpubDirectPrefetchPolicy.candidates(2, 3))
+        assertTrue(EpubDirectPrefetchPolicy.candidates(0, 1).isEmpty())
+    }
+
+    @Test
+    fun `single slot keeps forward candidate instead of evicting it with backward`() {
+        assertEquals(listOf(4), EpubDirectPrefetchPolicy.candidates(3, 8, capacity = 1))
+        assertTrue(EpubDirectPrefetchPolicy.candidates(3, 8, capacity = 0).isEmpty())
+    }
+
+    @Test
+    fun `prefetch accepts non contiguous readable chapter indexes`() {
+        assertEquals(
+            listOf(7, 0),
+            EpubDirectPrefetchPolicy.candidates(
+                nextChapterIndex = 7,
+                previousChapterIndex = 0,
+                capacity = 2
+            )
+        )
+    }
+
+    private val readableChapters = listOf(0, 3, 7, 12, 19, 20, 24)
+
+    private fun adjacent(index: Int, direction: Int): Int? =
+        readableChapters.indexOf(index).takeIf { it >= 0 }
+            ?.let { readableChapters.getOrNull(it + direction) }
+
+    @Test
+    fun `larger caches warm more than the immediate neighbours in reading order`() {
+        assertEquals(listOf(19, 7, 20, 3), EpubDirectPrefetchPolicy.candidates(12, 4, ::adjacent))
+        assertEquals(listOf(19, 7, 20, 3, 24, 0), EpubDirectPrefetchPolicy.candidates(12, 6, ::adjacent))
+    }
+
+    @Test
+    fun `book edges use remaining slots for available chapters`() {
+        assertEquals(listOf(3, 7, 12, 19, 20, 24), EpubDirectPrefetchPolicy.candidates(0, 6, ::adjacent))
+        assertEquals(listOf(20, 19, 12, 7, 3, 0), EpubDirectPrefetchPolicy.candidates(24, 6, ::adjacent))
+        assertEquals(listOf(19), EpubDirectPrefetchPolicy.candidates(12, 1, ::adjacent))
+    }
+
+    @Test
+    fun `broken adjacency and unlimited budgets cannot cause a prefetch loop`() {
+        assertTrue(EpubDirectPrefetchPolicy.candidates(12, 6) { index, _ -> index }.isEmpty())
+        assertTrue(EpubDirectPrefetchPolicy.candidates(-1, 6, ::adjacent).isEmpty())
+        assertTrue(EpubDirectPrefetchPolicy.candidates(12, 0, ::adjacent).isEmpty())
+        assertEquals(listOf(2), EpubDirectPrefetchPolicy.candidates(1, 6) { _, _ -> 2 })
+        assertEquals(6, EpubDirectPrefetchPolicy.candidates(100, Int.MAX_VALUE) { index, direction ->
+            index + direction
+        }.size)
+    }
+}

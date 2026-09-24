@@ -1,1 +1,109 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4ucnNzCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGNvbS5zY3JpcHQucmhpbm8ucnVuU2NyaXB0V2l0aENvbnRleHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlVmlld01vZGVsCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5zb3VyY2UuU291cmNlSGVscAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKCmNsYXNzIFJzc1ZpZXdNb2RlbChhcHBsaWNhdGlvbjogQXBwbGljYXRpb24pIDogQmFzZVZpZXdNb2RlbChhcHBsaWNhdGlvbikgewoKICAgIGZ1biB0b3BTb3VyY2UodmFyYXJnIHNvdXJjZXM6IFJzc1NvdXJjZSkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBzb3VyY2VzLnNvcnRCeSB7IGl0LmN1c3RvbU9yZGVyIH0KICAgICAgICAgICAgdmFsIG1pbk9yZGVyID0gYXBwRGIucnNzU291cmNlRGFvLm1pbk9yZGVyIC0gMQogICAgICAgICAgICB2YWwgYXJyYXkgPSBBcnJheShzb3VyY2VzLnNpemUpIHsKICAgICAgICAgICAgICAgIHNvdXJjZXNbaXRdLmNvcHkoY3VzdG9tT3JkZXIgPSBtaW5PcmRlciAtIGl0KQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLnJzc1NvdXJjZURhby51cGRhdGUoKmFycmF5KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYm90dG9tU291cmNlKHZhcmFyZyBzb3VyY2VzOiBSc3NTb3VyY2UpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgc291cmNlcy5zb3J0QnkgeyBpdC5jdXN0b21PcmRlciB9CiAgICAgICAgICAgIHZhbCBtYXhPcmRlciA9IGFwcERiLnJzc1NvdXJjZURhby5tYXhPcmRlciArIDEKICAgICAgICAgICAgdmFsIGFycmF5ID0gQXJyYXkoc291cmNlcy5zaXplKSB7CiAgICAgICAgICAgICAgICBzb3VyY2VzW2l0XS5jb3B5KGN1c3RvbU9yZGVyID0gbWF4T3JkZXIgKyBpdCkKICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBEYi5yc3NTb3VyY2VEYW8udXBkYXRlKCphcnJheSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRlbCh2YXJhcmcgcnNzU291cmNlOiBSc3NTb3VyY2UpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgU291cmNlSGVscC5kZWxldGVSc3NTb3VyY2VzKHJzc1NvdXJjZS50b0xpc3QoKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRpc2FibGUocnNzU291cmNlOiBSc3NTb3VyY2UpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgcnNzU291cmNlLmVuYWJsZWQgPSBmYWxzZQogICAgICAgICAgICBhcHBEYi5yc3NTb3VyY2VEYW8udXBkYXRlKHJzc1NvdXJjZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGdldFNpbmdsZVVybChyc3NTb3VyY2U6IFJzc1NvdXJjZSwgb25TdWNjZXNzOiAodXJsOiBTdHJpbmcpIC0+IFVuaXQpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFyIHNvcnRVcmwgPSByc3NTb3VyY2Uuc29ydFVybAogICAgICAgICAgICBpZiAoIXNvcnRVcmwuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgICAgICBpZiAoc29ydFVybC5zdGFydHNXaXRoKCI8anM+IiwgZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgfHwgc29ydFVybC5zdGFydHNXaXRoKCJAanM6IiwgZmFsc2UpCiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICB2YWwganNTdHIgPSBpZiAoc29ydFVybC5zdGFydHNXaXRoKCJAIikpIHsKICAgICAgICAgICAgICAgICAgICAgICAgc29ydFVybC5zdWJzdHJpbmcoNCkKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICBzb3J0VXJsLnN1YnN0cmluZyg0LCBzb3J0VXJsLmxhc3RJbmRleE9mKCI8IikpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHZhbCByZXN1bHQgPSBydW5TY3JpcHRXaXRoQ29udGV4dCB7CiAgICAgICAgICAgICAgICAgICAgICAgIHJzc1NvdXJjZS5ldmFsSlMoanNTdHIpPy50b1N0cmluZygpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmICghcmVzdWx0LmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBzb3J0VXJsID0gcmVzdWx0CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKHNvcnRVcmwuY29udGFpbnMoIjo6IikpIHsKICAgICAgICAgICAgICAgICAgICByZXR1cm5AZXhlY3V0ZSBzb3J0VXJsLnNwbGl0KCI6OiIpWzFdCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHJldHVybkBleGVjdXRlIHNvcnRVcmwKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICByc3NTb3VyY2Uuc291cmNlVXJsCiAgICAgICAgfS50aW1lb3V0KDEwMDAwKQogICAgICAgICAgICAub25TdWNjZXNzIHsKICAgICAgICAgICAgICAgIG9uU3VjY2Vzcy5pbnZva2UoaXQpCiAgICAgICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgICAgICBjb250ZXh0LnRvYXN0T25VaShpdC5sb2NhbGl6ZWRNZXNzYWdlKQogICAgICAgICAgICB9CiAgICB9CgogICAgZnVuICBsYXVuY2hSc3NXaXRoSHRtbChyc3NTb3VyY2U6IFJzc1NvdXJjZSwgbm9TdGFydEh0bWw6ICgpIC0+IFVuaXQsIGlzU3RhcnRIdG1sOiAoaHRtbDogU3RyaW5nKSAtPiBVbml0KSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBzdGFydEh0bWwgPSByc3NTb3VyY2Uuc3RhcnRIdG1sID86IHJldHVybkBleGVjdXRlIG51bGwKICAgICAgICAgICAgcmV0dXJuQGV4ZWN1dGUgd2hlbiB7CiAgICAgICAgICAgICAgICBzdGFydEh0bWwuc3RhcnRzV2l0aCgiQGpzOiIpIC0+IHJ1blNjcmlwdFdpdGhDb250ZXh0IHsKICAgICAgICAgICAgICAgICAgICByc3NTb3VyY2UuZXZhbEpTKHN0YXJ0SHRtbC5zdWJzdHJpbmcoNCkpLnRvU3RyaW5nKCkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBzdGFydEh0bWwuc3RhcnRzV2l0aCgiPGpzPiIpIC0+IHJ1blNjcmlwdFdpdGhDb250ZXh0IHsKICAgICAgICAgICAgICAgICAgICByc3NTb3VyY2UuZXZhbEpTKHN0YXJ0SHRtbC5zdWJzdHJpbmcoNCwgc3RhcnRIdG1sLmxhc3RJbmRleE9mKCI8IikpKS50b1N0cmluZygpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgZWxzZSAtPiBzdGFydEh0bWwKICAgICAgICAgICAgfQogICAgICAgIH0udGltZW91dCgxMDAwMCkKICAgICAgICAgICAgLm9uU3VjY2VzcyB7CiAgICAgICAgICAgICAgICBpZiAoaXQuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgICAgICAgICAgbm9TdGFydEh0bWwuaW52b2tlKCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgaXNTdGFydEh0bWwuaW52b2tlKGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkoaXQubG9jYWxpemVkTWVzc2FnZSkKICAgICAgICAgICAgfQogICAgfQoKCn0=
+package io.legado.app.ui.main.rss
+
+import android.app.Application
+import com.script.rhino.runScriptWithContext
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.RssSource
+import io.legado.app.help.source.SourceHelp
+import io.legado.app.utils.toastOnUi
+
+class RssViewModel(application: Application) : BaseViewModel(application) {
+
+    fun topSource(vararg sources: RssSource) {
+        execute {
+            sources.sortBy { it.customOrder }
+            val minOrder = appDb.rssSourceDao.minOrder - 1
+            val array = Array(sources.size) {
+                sources[it].copy(customOrder = minOrder - it)
+            }
+            appDb.rssSourceDao.update(*array)
+        }
+    }
+
+    fun bottomSource(vararg sources: RssSource) {
+        execute {
+            sources.sortBy { it.customOrder }
+            val maxOrder = appDb.rssSourceDao.maxOrder + 1
+            val array = Array(sources.size) {
+                sources[it].copy(customOrder = maxOrder + it)
+            }
+            appDb.rssSourceDao.update(*array)
+        }
+    }
+
+    fun del(vararg rssSource: RssSource) {
+        execute {
+            SourceHelp.deleteRssSources(rssSource.toList())
+        }
+    }
+
+    fun disable(rssSource: RssSource) {
+        execute {
+            rssSource.enabled = false
+            appDb.rssSourceDao.update(rssSource)
+        }
+    }
+
+    fun getSingleUrl(rssSource: RssSource, onSuccess: (url: String) -> Unit) {
+        execute {
+            var sortUrl = rssSource.sortUrl
+            if (!sortUrl.isNullOrBlank()) {
+                if (sortUrl.startsWith("<js>", false)
+                    || sortUrl.startsWith("@js:", false)
+                ) {
+                    val jsStr = if (sortUrl.startsWith("@")) {
+                        sortUrl.substring(4)
+                    } else {
+                        sortUrl.substring(4, sortUrl.lastIndexOf("<"))
+                    }
+                    val result = runScriptWithContext {
+                        rssSource.evalJS(jsStr)?.toString()
+                    }
+                    if (!result.isNullOrBlank()) {
+                        sortUrl = result
+                    }
+                }
+                if (sortUrl.contains("::")) {
+                    return@execute sortUrl.split("::")[1]
+                } else {
+                    return@execute sortUrl
+                }
+            }
+            rssSource.sourceUrl
+        }.timeout(10000)
+            .onSuccess {
+                onSuccess.invoke(it)
+            }.onError {
+                context.toastOnUi(it.localizedMessage)
+            }
+    }
+
+    fun  launchRssWithHtml(rssSource: RssSource, noStartHtml: () -> Unit, isStartHtml: (html: String) -> Unit) {
+        execute {
+            val startHtml = rssSource.startHtml ?: return@execute null
+            return@execute when {
+                startHtml.startsWith("@js:") -> runScriptWithContext {
+                    rssSource.evalJS(startHtml.substring(4)).toString()
+                }
+
+                startHtml.startsWith("<js>") -> runScriptWithContext {
+                    rssSource.evalJS(startHtml.substring(4, startHtml.lastIndexOf("<"))).toString()
+                }
+
+                else -> startHtml
+            }
+        }.timeout(10000)
+            .onSuccess {
+                if (it.isNullOrBlank()) {
+                    noStartHtml.invoke()
+                } else {
+                    isStartHtml.invoke(it)
+                }
+            }.onError {
+                context.toastOnUi(it.localizedMessage)
+            }
+    }
+
+
+}

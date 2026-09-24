@@ -1,1 +1,82 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBUdHNRdWV1ZVdpbmRvd1Rlc3QgewoKICAgIHByaXZhdGUgdmFsIHRva2VuID0gVHRzUXVldWVUb2tlbihzZXNzaW9uSWQgPSA3TCwgZ2VuZXJhdGlvbiA9IDExTCkKCiAgICBAVGVzdAogICAgZnVuIGBxdWV1ZSBpcyBib3VuZGVkIGFuZCBjb21wbGV0aW9uIG9wZW5zIG9uZSBzbG90YCgpIHsKICAgICAgICB2YWwgcXVldWUgPSBUdHNRdWV1ZVdpbmRvdyhjYXBhY2l0eSA9IDQpCiAgICAgICAgcXVldWUucmVzZXQodG9rZW4sIHN0YXJ0Q3VlSW5kZXggPSAwKQoKICAgICAgICB2YWwgcmVzZXJ2YXRpb25zID0gTGlzdCg0KSB7IHF1ZXVlLnJlc2VydmUodG9rZW4sIGN1ZUNvdW50ID0gMTApIHsgdHJ1ZSB9ISEgfQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDAsIDEsIDIsIDMpLCByZXNlcnZhdGlvbnMubWFwIHsgaXQuY3VlSW5kZXggfSkKICAgICAgICBhc3NlcnRUcnVlKHJlc2VydmF0aW9ucy5maXJzdCgpLmZsdXNoKQogICAgICAgIGFzc2VydFRydWUocmVzZXJ2YXRpb25zLmRyb3AoMSkubm9uZSB7IGl0LmZsdXNoIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQsIHF1ZXVlLnF1ZXVlZENvdW50KQogICAgICAgIGFzc2VydE51bGwocXVldWUucmVzZXJ2ZSh0b2tlbiwgY3VlQ291bnQgPSAxMCkgeyB0cnVlIH0pCgogICAgICAgIGFzc2VydFRydWUocXVldWUuY29tcGxldGUodG9rZW4sIGN1ZUluZGV4ID0gMCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQsIHF1ZXVlLnJlc2VydmUodG9rZW4sIGN1ZUNvdW50ID0gMTApIHsgdHJ1ZSB9ISEuY3VlSW5kZXgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQsIHF1ZXVlLnF1ZXVlZENvdW50KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHVucmVhZGFibGUgY3VlcyBkbyBub3QgY29uc3VtZSBxdWV1ZSBjYXBhY2l0eWAoKSB7CiAgICAgICAgdmFsIHF1ZXVlID0gVHRzUXVldWVXaW5kb3coY2FwYWNpdHkgPSAzKQogICAgICAgIHF1ZXVlLnJlc2V0KHRva2VuLCBzdGFydEN1ZUluZGV4ID0gMSkKCiAgICAgICAgdmFsIHJlc2VydmF0aW9ucyA9IExpc3QoMykgewogICAgICAgICAgICBxdWV1ZS5yZXNlcnZlKHRva2VuLCBjdWVDb3VudCA9IDgpIHsgaW5kZXggLT4gaW5kZXggJSAyID09IDAgfSEhCiAgICAgICAgfQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDIsIDQsIDYpLCByZXNlcnZhdGlvbnMubWFwIHsgaXQuY3VlSW5kZXggfSkKICAgICAgICBhc3NlcnRFcXVhbHMoMywgcXVldWUucXVldWVkQ291bnQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc3RhbGUgZ2VuZXJhdGlvbiBjYW5ub3QgY29tcGxldGUgb3IgcmVmaWxsIGEgcmVzZXQgcXVldWVgKCkgewogICAgICAgIHZhbCBxdWV1ZSA9IFR0c1F1ZXVlV2luZG93KGNhcGFjaXR5ID0gMikKICAgICAgICBxdWV1ZS5yZXNldCh0b2tlbiwgc3RhcnRDdWVJbmRleCA9IDApCiAgICAgICAgcXVldWUucmVzZXJ2ZSh0b2tlbiwgY3VlQ291bnQgPSA1KSB7IHRydWUgfQoKICAgICAgICB2YWwgcmVzdW1lZCA9IHRva2VuLmNvcHkoZ2VuZXJhdGlvbiA9IHRva2VuLmdlbmVyYXRpb24gKyAxKQogICAgICAgIHF1ZXVlLnJlc2V0KHJlc3VtZWQsIHN0YXJ0Q3VlSW5kZXggPSAzKQoKICAgICAgICBhc3NlcnRGYWxzZShxdWV1ZS5jb21wbGV0ZSh0b2tlbiwgY3VlSW5kZXggPSAwKSkKICAgICAgICBhc3NlcnROdWxsKHF1ZXVlLnJlc2VydmUodG9rZW4sIGN1ZUNvdW50ID0gNSkgeyB0cnVlIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKDMsIHF1ZXVlLnJlc2VydmUocmVzdW1lZCwgY3VlQ291bnQgPSA1KSB7IHRydWUgfSEhLmN1ZUluZGV4KQogICAgICAgIGFzc2VydEVxdWFscygxLCBxdWV1ZS5xdWV1ZWRDb3VudCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBjbGVhciByZWplY3RzIGNhbGxiYWNrcyBmcm9tIHBhdXNlZCBwbGF5YmFja2AoKSB7CiAgICAgICAgdmFsIHF1ZXVlID0gVHRzUXVldWVXaW5kb3coY2FwYWNpdHkgPSAyKQogICAgICAgIHF1ZXVlLnJlc2V0KHRva2VuLCBzdGFydEN1ZUluZGV4ID0gMCkKICAgICAgICBxdWV1ZS5yZXNlcnZlKHRva2VuLCBjdWVDb3VudCA9IDIpIHsgdHJ1ZSB9CgogICAgICAgIHF1ZXVlLmNsZWFyKCkKCiAgICAgICAgYXNzZXJ0RmFsc2UocXVldWUuaXNBY3RpdmUodG9rZW4pKQogICAgICAgIGFzc2VydEZhbHNlKHF1ZXVlLmNvbXBsZXRlKHRva2VuLCBjdWVJbmRleCA9IDApKQogICAgICAgIGFzc2VydE51bGwocXVldWUucmVzZXJ2ZSh0b2tlbiwgY3VlQ291bnQgPSAyKSB7IHRydWUgfSkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgcXVldWUucXVldWVkQ291bnQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcXVldWUgcmVwb3J0cyBleGhhdXN0aW9uIHdoZW4gbm8gcmVhZGFibGUgY3VlIHJlbWFpbnNgKCkgewogICAgICAgIHZhbCBxdWV1ZSA9IFR0c1F1ZXVlV2luZG93KGNhcGFjaXR5ID0gMikKICAgICAgICBxdWV1ZS5yZXNldCh0b2tlbiwgc3RhcnRDdWVJbmRleCA9IDIpCgogICAgICAgIGFzc2VydE51bGwocXVldWUucmVzZXJ2ZSh0b2tlbiwgY3VlQ291bnQgPSA1KSB7IGZhbHNlIH0pCiAgICAgICAgYXNzZXJ0VHJ1ZShxdWV1ZS5leGhhdXN0ZWQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHF1ZXVlLnF1ZXVlZENvdW50KQogICAgfQp9Cg==
+package io.legado.app.service
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class TtsQueueWindowTest {
+
+    private val token = TtsQueueToken(sessionId = 7L, generation = 11L)
+
+    @Test
+    fun `queue is bounded and completion opens one slot`() {
+        val queue = TtsQueueWindow(capacity = 4)
+        queue.reset(token, startCueIndex = 0)
+
+        val reservations = List(4) { queue.reserve(token, cueCount = 10) { true }!! }
+
+        assertEquals(listOf(0, 1, 2, 3), reservations.map { it.cueIndex })
+        assertTrue(reservations.first().flush)
+        assertTrue(reservations.drop(1).none { it.flush })
+        assertEquals(4, queue.queuedCount)
+        assertNull(queue.reserve(token, cueCount = 10) { true })
+
+        assertTrue(queue.complete(token, cueIndex = 0))
+        assertEquals(4, queue.reserve(token, cueCount = 10) { true }!!.cueIndex)
+        assertEquals(4, queue.queuedCount)
+    }
+
+    @Test
+    fun `unreadable cues do not consume queue capacity`() {
+        val queue = TtsQueueWindow(capacity = 3)
+        queue.reset(token, startCueIndex = 1)
+
+        val reservations = List(3) {
+            queue.reserve(token, cueCount = 8) { index -> index % 2 == 0 }!!
+        }
+
+        assertEquals(listOf(2, 4, 6), reservations.map { it.cueIndex })
+        assertEquals(3, queue.queuedCount)
+    }
+
+    @Test
+    fun `stale generation cannot complete or refill a reset queue`() {
+        val queue = TtsQueueWindow(capacity = 2)
+        queue.reset(token, startCueIndex = 0)
+        queue.reserve(token, cueCount = 5) { true }
+
+        val resumed = token.copy(generation = token.generation + 1)
+        queue.reset(resumed, startCueIndex = 3)
+
+        assertFalse(queue.complete(token, cueIndex = 0))
+        assertNull(queue.reserve(token, cueCount = 5) { true })
+        assertEquals(3, queue.reserve(resumed, cueCount = 5) { true }!!.cueIndex)
+        assertEquals(1, queue.queuedCount)
+    }
+
+    @Test
+    fun `clear rejects callbacks from paused playback`() {
+        val queue = TtsQueueWindow(capacity = 2)
+        queue.reset(token, startCueIndex = 0)
+        queue.reserve(token, cueCount = 2) { true }
+
+        queue.clear()
+
+        assertFalse(queue.isActive(token))
+        assertFalse(queue.complete(token, cueIndex = 0))
+        assertNull(queue.reserve(token, cueCount = 2) { true })
+        assertEquals(0, queue.queuedCount)
+    }
+
+    @Test
+    fun `queue reports exhaustion when no readable cue remains`() {
+        val queue = TtsQueueWindow(capacity = 2)
+        queue.reset(token, startCueIndex = 2)
+
+        assertNull(queue.reserve(token, cueCount = 5) { false })
+        assertTrue(queue.exhausted)
+        assertEquals(0, queue.queuedCount)
+    }
+}

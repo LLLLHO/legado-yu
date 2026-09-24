@@ -1,1 +1,73 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0Tm90RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBBdXRvVGFza0ltcG9ydFRlc3QgewoKCiAgICBAVGVzdAogICAgZnVuIHBhcnNlc09iamVjdEFycmF5QW5kRW52ZWxvcGUoKSB7CiAgICAgICAgdmFsIG9iamVjdFJ1bGUgPSBBdXRvVGFza0ltcG9ydC5wYXJzZSgKICAgICAgICAgICAgIiIieyJpZCI6Im9uZSIsIm5hbWUiOiIgT25lICIsInNjcmlwdCI6IkBqczogMSJ9IiIiCiAgICAgICAgKS5nZXRPclRocm93KCkuc2luZ2xlKCkKICAgICAgICBhc3NlcnRFcXVhbHMoIk9uZSIsIG9iamVjdFJ1bGUubmFtZSkKICAgICAgICBhc3NlcnRFcXVhbHMoIjEiLCBvYmplY3RSdWxlLnNjcmlwdCkKICAgICAgICBhc3NlcnRFcXVhbHMoQXV0b1Rhc2tSdWxlLkRFRkFVTFRfQ1JPTiwgb2JqZWN0UnVsZS5jcm9uKQoKICAgICAgICB2YWwgYXJyYXkgPSBBdXRvVGFza0ltcG9ydC5wYXJzZSgKICAgICAgICAgICAgIiIiW3siaWQiOiJhIiwibmFtZSI6IkEiLCJzY3JpcHQiOiIxIn0seyJpZCI6ImIiLCJuYW1lIjoiQiIsInNjcmlwdCI6IjIifV0iIiIKICAgICAgICApLmdldE9yVGhyb3coKQogICAgICAgIGFzc2VydEVxdWFscygyLCBhcnJheS5zaXplKQoKICAgICAgICB2YWwgZW52ZWxvcGUgPSBBdXRvVGFza0ltcG9ydC5wYXJzZSgKICAgICAgICAgICAgIiIieyJ0YXNrcyI6W3siaWQiOiJlIiwibmFtZSI6IkUiLCJzY3JpcHQiOiIzIn1dfSIiIgogICAgICAgICkuZ2V0T3JUaHJvdygpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJlIiwgZW52ZWxvcGUuc2luZ2xlKCkuaWQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByZXBhaXJzQmxhbmtBbmREdXBsaWNhdGVJZHNEZXRlcm1pbmlzdGljYWxseSgpIHsKICAgICAgICB2YWwgcmF3ID0gIiIiWwogICAgICAgICAgICB7ImlkIjoic2FtZSIsIm5hbWUiOiJBIiwic2NyaXB0IjoiMSJ9LAogICAgICAgICAgICB7ImlkIjoic2FtZSIsIm5hbWUiOiJCIiwic2NyaXB0IjoiMiJ9LAogICAgICAgICAgICB7ImlkIjoiIiwibmFtZSI6IkMiLCJzY3JpcHQiOiIzIn0KICAgICAgICBdIiIiCiAgICAgICAgdmFsIGZpcnN0ID0gQXV0b1Rhc2tJbXBvcnQucGFyc2UocmF3KS5nZXRPclRocm93KCkKICAgICAgICB2YWwgc2Vjb25kID0gQXV0b1Rhc2tJbXBvcnQucGFyc2UocmF3KS5nZXRPclRocm93KCkKICAgICAgICBhc3NlcnRFcXVhbHMoZmlyc3QubWFwIHsgaXQuaWQgfSwgc2Vjb25kLm1hcCB7IGl0LmlkIH0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKDMsIGZpcnN0Lm1hcCB7IGl0LmlkIH0udG9TZXQoKS5zaXplKQogICAgICAgIGFzc2VydE5vdEVxdWFscyhmaXJzdFswXS5pZCwgZmlyc3RbMV0uaWQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBjb21wYXJpc29uSWdub3Jlc0xvY2FsUnVudGltZUFuZE9yZGVyaW5nKCkgewogICAgICAgIHZhbCBpbXBvcnRlZCA9IEF1dG9UYXNrUnVsZSgKICAgICAgICAgICAgaWQgPSAidGFzayIsCiAgICAgICAgICAgIG5hbWUgPSAiVGFzayIsCiAgICAgICAgICAgIGNyb24gPSAiKi81ICogKiAqICoiLAogICAgICAgICAgICBzY3JpcHQgPSAiMSIsCiAgICAgICAgICAgIHNvcnRPcmRlciA9IDQKICAgICAgICApCiAgICAgICAgdmFsIGxvY2FsID0gaW1wb3J0ZWQuY29weSgKICAgICAgICAgICAgc29ydE9yZGVyID0gMCwKICAgICAgICAgICAgbGFzdFJ1bkF0ID0gOTlMLAogICAgICAgICAgICBsYXN0UmVzdWx0ID0gIm9sZCIsCiAgICAgICAgICAgIGxhc3RFcnJvciA9ICJvbGQgZXJyb3IiLAogICAgICAgICAgICBsYXN0TG9nID0gIm9sZCBsb2ciCiAgICAgICAgKQogICAgICAgIHZhbCBlbnRyeSA9IEF1dG9UYXNrSW1wb3J0LmNvbXBhcmUobGlzdE9mKGltcG9ydGVkKSwgbGlzdE9mKGxvY2FsKSkuc2luZ2xlKCkKICAgICAgICBhc3NlcnRFcXVhbHMoQXV0b1Rhc2tJbXBvcnQuU3RhdGUuRVhJU1RJTkcsIGVudHJ5LnN0YXRlKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gaW52YWxpZFRhc2tBbmRVbnN1cHBvcnRlZFJvb3RGYWlsKCkgewogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIEF1dG9UYXNrSW1wb3J0LnBhcnNlKCJ7XCJpZFwiOlwieFwiLFwibmFtZVwiOlwieFwiLFwic2NyaXB0XCI6XCJcIn0iKS5pc0ZhaWx1cmUKICAgICAgICApCiAgICAgICAgYXNzZXJ0VHJ1ZShBdXRvVGFza0ltcG9ydC5wYXJzZSgidHJ1ZSIpLmlzRmFpbHVyZSkKICAgICAgICBhc3NlcnRUcnVlKEF1dG9UYXNrSW1wb3J0LnBhcnNlKCJ7XCJ0YXNrc1wiOnt9fSIpLmlzRmFpbHVyZSkKICAgIH0KfQo=
+package io.legado.app.model
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class AutoTaskImportTest {
+
+
+    @Test
+    fun parsesObjectArrayAndEnvelope() {
+        val objectRule = AutoTaskImport.parse(
+            """{"id":"one","name":" One ","script":"@js: 1"}"""
+        ).getOrThrow().single()
+        assertEquals("One", objectRule.name)
+        assertEquals("1", objectRule.script)
+        assertEquals(AutoTaskRule.DEFAULT_CRON, objectRule.cron)
+
+        val array = AutoTaskImport.parse(
+            """[{"id":"a","name":"A","script":"1"},{"id":"b","name":"B","script":"2"}]"""
+        ).getOrThrow()
+        assertEquals(2, array.size)
+
+        val envelope = AutoTaskImport.parse(
+            """{"tasks":[{"id":"e","name":"E","script":"3"}]}"""
+        ).getOrThrow()
+        assertEquals("e", envelope.single().id)
+    }
+
+    @Test
+    fun repairsBlankAndDuplicateIdsDeterministically() {
+        val raw = """[
+            {"id":"same","name":"A","script":"1"},
+            {"id":"same","name":"B","script":"2"},
+            {"id":"","name":"C","script":"3"}
+        ]"""
+        val first = AutoTaskImport.parse(raw).getOrThrow()
+        val second = AutoTaskImport.parse(raw).getOrThrow()
+        assertEquals(first.map { it.id }, second.map { it.id })
+        assertEquals(3, first.map { it.id }.toSet().size)
+        assertNotEquals(first[0].id, first[1].id)
+    }
+
+    @Test
+    fun comparisonIgnoresLocalRuntimeAndOrdering() {
+        val imported = AutoTaskRule(
+            id = "task",
+            name = "Task",
+            cron = "*/5 * * * *",
+            script = "1",
+            sortOrder = 4
+        )
+        val local = imported.copy(
+            sortOrder = 0,
+            lastRunAt = 99L,
+            lastResult = "old",
+            lastError = "old error",
+            lastLog = "old log"
+        )
+        val entry = AutoTaskImport.compare(listOf(imported), listOf(local)).single()
+        assertEquals(AutoTaskImport.State.EXISTING, entry.state)
+    }
+
+    @Test
+    fun invalidTaskAndUnsupportedRootFail() {
+        assertTrue(
+            AutoTaskImport.parse("{\"id\":\"x\",\"name\":\"x\",\"script\":\"\"}").isFailure
+        )
+        assertTrue(AutoTaskImport.parse("true").isFailure)
+        assertTrue(AutoTaskImport.parse("{\"tasks\":{}}").isFailure)
+    }
+}

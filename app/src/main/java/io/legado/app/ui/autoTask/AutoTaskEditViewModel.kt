@@ -1,1 +1,37 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmF1dG9UYXNrCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS52aWV3TW9kZWxTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQXV0b1Rhc2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQXV0b1Rhc2tSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5hc1N0YXRlRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CgpjbGFzcyBBdXRvVGFza0VkaXRWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKCiAgICBwcml2YXRlIHZhbCBfdGFzayA9IE11dGFibGVTdGF0ZUZsb3c8QXV0b1Rhc2tSdWxlPz4obnVsbCkKICAgIHZhbCB0YXNrID0gX3Rhc2suYXNTdGF0ZUZsb3coKQoKICAgIGZ1biBsb2FkKGlkOiBTdHJpbmc/KSB7CiAgICAgICAgdmlld01vZGVsU2NvcGUubGF1bmNoKERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgICAgIF90YXNrLnZhbHVlID0gQXV0b1Rhc2suZ2V0KGlkLm9yRW1wdHkoKSkgPzogQXV0b1Rhc2tSdWxlKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNhdmUocnVsZTogQXV0b1Rhc2tSdWxlLCBvblN1Y2Nlc3M6IChBdXRvVGFza1J1bGUpIC0+IFVuaXQpIHsKICAgICAgICB2aWV3TW9kZWxTY29wZS5sYXVuY2goRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyBBdXRvVGFzay51cHNlcnQocnVsZSkgfQogICAgICAgICAgICAgICAgLm9uU3VjY2VzcyB7IHNhdmVkIC0+CiAgICAgICAgICAgICAgICAgICAgd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuTWFpbi5pbW1lZGlhdGUpIHsgb25TdWNjZXNzKHNhdmVkKSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAub25GYWlsdXJlIHsgZXJyb3IgLT4KICAgICAgICAgICAgICAgICAgICBjb250ZXh0LnRvYXN0T25VaShlcnJvci5sb2NhbGl6ZWRNZXNzYWdlLm9yRW1wdHkoKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.autoTask
+
+import android.app.Application
+import androidx.lifecycle.viewModelScope
+import io.legado.app.base.BaseViewModel
+import io.legado.app.model.AutoTask
+import io.legado.app.model.AutoTaskRule
+import io.legado.app.utils.toastOnUi
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+class AutoTaskEditViewModel(application: Application) : BaseViewModel(application) {
+
+    private val _task = MutableStateFlow<AutoTaskRule?>(null)
+    val task = _task.asStateFlow()
+
+    fun load(id: String?) {
+        viewModelScope.launch(Dispatchers.IO) {
+            _task.value = AutoTask.get(id.orEmpty()) ?: AutoTaskRule()
+        }
+    }
+
+    fun save(rule: AutoTaskRule, onSuccess: (AutoTaskRule) -> Unit) {
+        viewModelScope.launch(Dispatchers.IO) {
+            runCatching { AutoTask.upsert(rule) }
+                .onSuccess { saved ->
+                    withContext(Dispatchers.Main.immediate) { onSuccess(saved) }
+                }
+                .onFailure { error ->
+                    context.toastOnUi(error.localizedMessage.orEmpty())
+                }
+        }
+    }
+}

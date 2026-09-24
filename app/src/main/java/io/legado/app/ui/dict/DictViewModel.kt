@@ -1,1 +1,52 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmRpY3QKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5EaWN0UnVsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvcm91dGluZS5Db3JvdXRpbmUKCmNsYXNzIERpY3RWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKCiAgICBwcml2YXRlIHZhciBkaWN0Sm9iOiBDb3JvdXRpbmU8U3RyaW5nPj8gPSBudWxsCgogICAgZnVuIGluaXREYXRhKG9uU3VjY2VzczogKExpc3Q8RGljdFJ1bGU+KSAtPiBVbml0KSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGFwcERiLmRpY3RSdWxlRGFvLmVuYWJsZWQKICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIG9uU3VjY2Vzcy5pbnZva2UoaXQpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkaWN0KAogICAgICAgIGRpY3RSdWxlOiBEaWN0UnVsZSwKICAgICAgICB3b3JkOiBTdHJpbmcsCiAgICAgICAgb25GaW5hbGx5OiAoU3RyaW5nKSAtPiBVbml0CiAgICApIHsKICAgICAgICBkaWN0Sm9iPy5jYW5jZWwoKQogICAgICAgIGRpY3RKb2IgPSBleGVjdXRlIHsKICAgICAgICAgICAgZGljdFJ1bGUuc2VhcmNoKHdvcmQpCiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICBvbkZpbmFsbHkuaW52b2tlKGl0KQogICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgIG9uRmluYWxseS5pbnZva2UoaXQubG9jYWxpemVkTWVzc2FnZSA/OiAiRVJST1IiKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gb25CdXR0b25DbGljaygKICAgICAgICBkaWN0UnVsZTogRGljdFJ1bGUsCiAgICAgICAgbmFtZTogU3RyaW5nLAogICAgICAgIGNsaWNrOiBTdHJpbmcKICAgICkgewogICAgICAgIGlmIChjbGljay5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBkaWN0UnVsZS5idXR0b25DbGljayhuYW1lLCBjbGljaykKICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICBBcHBMb2cucHV0KCIkbmFtZSBjbGljayBlcnJvclxuJHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIsIGl0KQogICAgICAgIH0KICAgIH0KCn0=
+package io.legado.app.ui.dict
+
+import android.app.Application
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.DictRule
+import io.legado.app.help.coroutine.Coroutine
+
+class DictViewModel(application: Application) : BaseViewModel(application) {
+
+    private var dictJob: Coroutine<String>? = null
+
+    fun initData(onSuccess: (List<DictRule>) -> Unit) {
+        execute {
+            appDb.dictRuleDao.enabled
+        }.onSuccess {
+            onSuccess.invoke(it)
+        }
+    }
+
+    fun dict(
+        dictRule: DictRule,
+        word: String,
+        onFinally: (String) -> Unit
+    ) {
+        dictJob?.cancel()
+        dictJob = execute {
+            dictRule.search(word)
+        }.onSuccess {
+            onFinally.invoke(it)
+        }.onError {
+            onFinally.invoke(it.localizedMessage ?: "ERROR")
+        }
+    }
+
+    fun onButtonClick(
+        dictRule: DictRule,
+        name: String,
+        click: String
+    ) {
+        if (click.isBlank()) {
+            return
+        }
+        execute {
+            dictRule.buttonClick(name, click)
+        }.onError {
+            AppLog.put("$name click error\n${it.localizedMessage}", it)
+        }
+    }
+
+}

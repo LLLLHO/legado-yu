@@ -1,1 +1,7 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNldCB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICBhbmRyb2lkOmR1cmF0aW9uPSIyMDAiPgogICAgPHRyYW5zbGF0ZQogICAgICAgIGFuZHJvaWQ6ZnJvbVlEZWx0YT0iMCIKICAgICAgICBhbmRyb2lkOnRvWURlbHRhPSItMTAwJSIgLz4KPC9zZXQ+
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="200">
+    <translate
+        android:fromYDelta="0"
+        android:toYDelta="-100%" />
+</set>

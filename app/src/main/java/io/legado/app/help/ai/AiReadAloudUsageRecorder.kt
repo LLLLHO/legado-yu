@@ -1,1 +1,89 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5BaVJlYWRBbG91ZFVzYWdlUmVjb3JkCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuVGV4dENoYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkubWFpbi5haS5BaU1vZGVsQ29uZmlnCgpvYmplY3QgQWlSZWFkQWxvdWRVc2FnZVJlY29yZGVyIHsKCiAgICBkYXRhIGNsYXNzIFVzYWdlU25hcHNob3QoCiAgICAgICAgdmFsIGVsYXBzZWRNaWxsaXM6IExvbmcgPSAwTCwKICAgICAgICB2YWwgcmVxdWVzdENvdW50OiBJbnQgPSAxLAogICAgICAgIHZhbCB1c2FnZTogQWlVc2FnZVN0YXRzID0gQWlVc2FnZVN0YXRzKCkKICAgICkKCiAgICBjbGFzcyBUcmFja2VyIHsKICAgICAgICBwcml2YXRlIHZhbCBzdGFydEF0ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICBwcml2YXRlIHZhciByZXF1ZXN0Q291bnRlciA9IDAKICAgICAgICBwcml2YXRlIHZhciB1c2FnZSA9IEFpVXNhZ2VTdGF0cygpCgogICAgICAgIEBTeW5jaHJvbml6ZWQKICAgICAgICBmdW4gb25SZXF1ZXN0KCkgewogICAgICAgICAgICByZXF1ZXN0Q291bnRlciArPSAxCiAgICAgICAgfQoKICAgICAgICBAU3luY2hyb25pemVkCiAgICAgICAgZnVuIG9uVXNhZ2Uoc3RhdHM6IEFpVXNhZ2VTdGF0cykgewogICAgICAgICAgICB1c2FnZSArPSBzdGF0cwogICAgICAgIH0KCiAgICAgICAgQFN5bmNocm9uaXplZAogICAgICAgIGZ1biBzbmFwc2hvdCgpOiBVc2FnZVNuYXBzaG90IHsKICAgICAgICAgICAgcmV0dXJuIFVzYWdlU25hcHNob3QoCiAgICAgICAgICAgICAgICBlbGFwc2VkTWlsbGlzID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkgLSBzdGFydEF0LAogICAgICAgICAgICAgICAgcmVxdWVzdENvdW50ID0gcmVxdWVzdENvdW50ZXIuY29lcmNlQXRMZWFzdCgxKSwKICAgICAgICAgICAgICAgIHVzYWdlID0gdXNhZ2UKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVjb3JkKAogICAgICAgIHR5cGU6IFN0cmluZywKICAgICAgICBzdGF0dXM6IFN0cmluZywKICAgICAgICBib29rOiBCb29rPywKICAgICAgICBjaGFwdGVyOiBUZXh0Q2hhcHRlcj8sCiAgICAgICAgY2FjaGVLZXk6IFN0cmluZywKICAgICAgICBiYXRjaE5hbWU6IFN0cmluZywKICAgICAgICBtb2RlbENvbmZpZzogQWlNb2RlbENvbmZpZz8sCiAgICAgICAgc25hcHNob3Q6IFVzYWdlU25hcHNob3QsCiAgICAgICAgc3VtbWFyeTogU3RyaW5nID0gIiIsCiAgICAgICAgZXJyb3I6IFN0cmluZyA9ICIiCiAgICApIHsKICAgICAgICB2YWwgcHJvdmlkZXIgPSBtb2RlbENvbmZpZz8ubGV0IHsgQXBwQ29uZmlnLmFpUHJvdmlkZXJGb3JNb2RlbChpdCkgfQogICAgICAgIHZhbCB1c2FnZSA9IHNuYXBzaG90LnVzYWdlCiAgICAgICAgaWYgKHVzYWdlLnRvdGFsVG9rZW5zIDw9IDAgJiYKICAgICAgICAgICAgdXNhZ2UuaW5wdXRUb2tlbnMgPD0gMCAmJgogICAgICAgICAgICB1c2FnZS5vdXRwdXRUb2tlbnMgPD0gMCAmJgogICAgICAgICAgICB1c2FnZS5jYWNoZWRJbnB1dFRva2VucyA8PSAwICYmCiAgICAgICAgICAgIHN0YXR1cyA9PSBBaVJlYWRBbG91ZFVzYWdlUmVjb3JkLlNUQVRVU19DQUNIRQogICAgICAgICkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgYXBwRGIuYWlSZWFkQWxvdWRVc2FnZVJlY29yZERhby5pbnNlcnQoCiAgICAgICAgICAgIEFpUmVhZEFsb3VkVXNhZ2VSZWNvcmQoCiAgICAgICAgICAgICAgICB0eXBlID0gdHlwZSwKICAgICAgICAgICAgICAgIHN0YXR1cyA9IHN0YXR1cywKICAgICAgICAgICAgICAgIGJvb2tVcmwgPSBib29rPy5ib29rVXJsLm9yRW1wdHkoKSwKICAgICAgICAgICAgICAgIGJvb2tOYW1lID0gYm9vaz8ubmFtZS5vckVtcHR5KCksCiAgICAgICAgICAgICAgICBjaGFwdGVyVGl0bGUgPSBjaGFwdGVyPy5jaGFwdGVyPy50aXRsZS5vckVtcHR5KCksCiAgICAgICAgICAgICAgICBjaGFwdGVySW5kZXggPSBjaGFwdGVyPy5jaGFwdGVyPy5pbmRleCA/OiAtMSwKICAgICAgICAgICAgICAgIGNhY2hlS2V5ID0gY2FjaGVLZXksCiAgICAgICAgICAgICAgICBiYXRjaE5hbWUgPSBiYXRjaE5hbWUsCiAgICAgICAgICAgICAgICBwcm92aWRlck5hbWUgPSBwcm92aWRlcj8ubmFtZS5vckVtcHR5KCksCiAgICAgICAgICAgICAgICBtb2RlbElkID0gbW9kZWxDb25maWc/Lm1vZGVsSWQub3JFbXB0eSgpLAogICAgICAgICAgICAgICAgZWxhcHNlZE1pbGxpcyA9IHNuYXBzaG90LmVsYXBzZWRNaWxsaXMsCiAgICAgICAgICAgICAgICByZXF1ZXN0Q291bnQgPSBzbmFwc2hvdC5yZXF1ZXN0Q291bnQsCiAgICAgICAgICAgICAgICBpbnB1dFRva2VucyA9IHVzYWdlLmlucHV0VG9rZW5zLAogICAgICAgICAgICAgICAgY2FjaGVkSW5wdXRUb2tlbnMgPSB1c2FnZS5jYWNoZWRJbnB1dFRva2VucywKICAgICAgICAgICAgICAgIG91dHB1dFRva2VucyA9IHVzYWdlLm91dHB1dFRva2VucywKICAgICAgICAgICAgICAgIHRvdGFsVG9rZW5zID0gdXNhZ2UudG90YWxUb2tlbnMsCiAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gc3VtbWFyeS50YWtlKDI0MCksCiAgICAgICAgICAgICAgICBlcnJvciA9IGVycm9yLnRha2UoNTAwKSwKICAgICAgICAgICAgICAgIGNyZWF0ZWRBdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.help.ai
+
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.AiReadAloudUsageRecord
+import io.legado.app.data.entities.Book
+import io.legado.app.help.config.AppConfig
+import io.legado.app.ui.book.read.page.entities.TextChapter
+import io.legado.app.ui.main.ai.AiModelConfig
+
+object AiReadAloudUsageRecorder {
+
+    data class UsageSnapshot(
+        val elapsedMillis: Long = 0L,
+        val requestCount: Int = 1,
+        val usage: AiUsageStats = AiUsageStats()
+    )
+
+    class Tracker {
+        private val startAt = System.currentTimeMillis()
+        private var requestCounter = 0
+        private var usage = AiUsageStats()
+
+        @Synchronized
+        fun onRequest() {
+            requestCounter += 1
+        }
+
+        @Synchronized
+        fun onUsage(stats: AiUsageStats) {
+            usage += stats
+        }
+
+        @Synchronized
+        fun snapshot(): UsageSnapshot {
+            return UsageSnapshot(
+                elapsedMillis = System.currentTimeMillis() - startAt,
+                requestCount = requestCounter.coerceAtLeast(1),
+                usage = usage
+            )
+        }
+    }
+
+    fun record(
+        type: String,
+        status: String,
+        book: Book?,
+        chapter: TextChapter?,
+        cacheKey: String,
+        batchName: String,
+        modelConfig: AiModelConfig?,
+        snapshot: UsageSnapshot,
+        summary: String = "",
+        error: String = ""
+    ) {
+        val provider = modelConfig?.let { AppConfig.aiProviderForModel(it) }
+        val usage = snapshot.usage
+        if (usage.totalTokens <= 0 &&
+            usage.inputTokens <= 0 &&
+            usage.outputTokens <= 0 &&
+            usage.cachedInputTokens <= 0 &&
+            status == AiReadAloudUsageRecord.STATUS_CACHE
+        ) {
+            return
+        }
+        appDb.aiReadAloudUsageRecordDao.insert(
+            AiReadAloudUsageRecord(
+                type = type,
+                status = status,
+                bookUrl = book?.bookUrl.orEmpty(),
+                bookName = book?.name.orEmpty(),
+                chapterTitle = chapter?.chapter?.title.orEmpty(),
+                chapterIndex = chapter?.chapter?.index ?: -1,
+                cacheKey = cacheKey,
+                batchName = batchName,
+                providerName = provider?.name.orEmpty(),
+                modelId = modelConfig?.modelId.orEmpty(),
+                elapsedMillis = snapshot.elapsedMillis,
+                requestCount = snapshot.requestCount,
+                inputTokens = usage.inputTokens,
+                cachedInputTokens = usage.cachedInputTokens,
+                outputTokens = usage.outputTokens,
+                totalTokens = usage.totalTokens,
+                summary = summary.take(240),
+                error = error.take(500),
+                createdAt = System.currentTimeMillis()
+            )
+        )
+    }
+}

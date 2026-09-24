@@ -1,1 +1,107 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5yZWN5Y2xlcgoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuTGF5b3V0SW5mbGF0ZXIKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5GcmFtZUxheW91dAppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Db2xvclJlcwppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLlZpZXdMb2FkTW9yZUJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLmRpYWxvZ3MuYWxlcnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0Q29tcGF0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaW52aXNpYmxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpc2libGUKCkBTdXBwcmVzcygidW51c2VkIikKY2xhc3MgTG9hZE1vcmVWaWV3KGNvbnRleHQ6IENvbnRleHQsIGF0dHJzOiBBdHRyaWJ1dGVTZXQ/ID0gbnVsbCkgOiBGcmFtZUxheW91dChjb250ZXh0LCBhdHRycykgewogICAgcHJpdmF0ZSB2YWwgYmluZGluZyA9IFZpZXdMb2FkTW9yZUJpbmRpbmcuaW5mbGF0ZShMYXlvdXRJbmZsYXRlci5mcm9tKGNvbnRleHQpLCB0aGlzKQogICAgcHJpdmF0ZSB2YXIgZXJyb3JNc2cgPSAiIgoKICAgIHByaXZhdGUgdmFyIG9uQ2xpY2tMaXN0ZW5lcjogT25DbGlja0xpc3RlbmVyPyA9IG51bGwKCiAgICB2YXIgaXNMb2FkaW5nID0gZmFsc2UKICAgICAgICBwcml2YXRlIHNldAoKICAgIHZhciBoYXNNb3JlID0gdHJ1ZQogICAgICAgIHByaXZhdGUgc2V0CgogICAgaW5pdCB7CiAgICAgICAgc3VwZXIuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgaWYgKCFzaG93RXJyb3JEaWFsb2coaXQpKSB7CiAgICAgICAgICAgICAgICBvbkNsaWNrTGlzdGVuZXI/Lm9uQ2xpY2soaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldE9uQ2xpY2tMaXN0ZW5lcihsOiBPbkNsaWNrTGlzdGVuZXI/KSB7CiAgICAgICAgdGhpcy5vbkNsaWNrTGlzdGVuZXIgPSBsCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQXR0YWNoZWRUb1dpbmRvdygpIHsKICAgICAgICBzdXBlci5vbkF0dGFjaGVkVG9XaW5kb3coKQogICAgICAgIGxheW91dFBhcmFtcy53aWR0aCA9IExheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQKICAgIH0KCiAgICBmdW4gc3RhcnRMb2FkKCkgewogICAgICAgIGlzTG9hZGluZyA9IHRydWUKICAgICAgICBiaW5kaW5nLnR2VGV4dC5pbnZpc2libGUoKQogICAgICAgIGJpbmRpbmcucm90YXRlTG9hZGluZy52aXNpYmxlKCkKICAgIH0KCiAgICBmdW4gc3RvcExvYWQoKSB7CiAgICAgICAgaXNMb2FkaW5nID0gZmFsc2UKICAgICAgICBiaW5kaW5nLnJvdGF0ZUxvYWRpbmcuaW5WaXNpYmxlKCkKICAgIH0KCiAgICBmdW4gaGFzTW9yZSgpIHsKICAgICAgICBlcnJvck1zZyA9ICIiCiAgICAgICAgaGFzTW9yZSA9IHRydWUKICAgICAgICBzdGFydExvYWQoKQogICAgfQoKICAgIGZ1biBub01vcmUobXNnOiBTdHJpbmc/ID0gbnVsbCkgewogICAgICAgIHN0b3BMb2FkKCkKICAgICAgICBlcnJvck1zZyA9ICIiCiAgICAgICAgaGFzTW9yZSA9IGZhbHNlCiAgICAgICAgaWYgKG1zZyAhPSBudWxsKSB7CiAgICAgICAgICAgIGJpbmRpbmcudHZUZXh0LnRleHQgPSBtc2cKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBiaW5kaW5nLnR2VGV4dC5zZXRUZXh0KFIuc3RyaW5nLmJvdHRvbV9saW5lKQogICAgICAgIH0KICAgICAgICBiaW5kaW5nLnR2VGV4dC52aXNpYmxlKCkKICAgIH0KCiAgICBmdW4gZXJyb3IobXNnOiBTdHJpbmc/LCB0ZXh0OiBTdHJpbmcgPSAiIikgewogICAgICAgIHN0b3BMb2FkKCkKICAgICAgICBoYXNNb3JlID0gZmFsc2UKICAgICAgICBlcnJvck1zZyA9IG1zZyA/OiAiIgogICAgICAgIGJpbmRpbmcudHZUZXh0LnRleHQgPQogICAgICAgICAgICB0ZXh0LmlmRW1wdHkgeyBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5lcnJvcl9sb2FkX21zZywgIueCueWHu+afpeeci+ivpuaDhSIpIH0KICAgICAgICBiaW5kaW5nLnR2VGV4dC52aXNpYmxlKCkKICAgIH0KCiAgICBmdW4gc2V0TG9hZGluZ0NvbG9yKEBDb2xvclJlcyBjb2xvcjogSW50KSB7CiAgICAgICAgYmluZGluZy5yb3RhdGVMb2FkaW5nLmxvYWRpbmdDb2xvciA9IGNvbnRleHQuZ2V0Q29tcGF0Q29sb3IoY29sb3IpCiAgICB9CgogICAgZnVuIHNldExvYWRpbmdUZXh0Q29sb3IoQENvbG9yUmVzIGNvbG9yOiBJbnQpIHsKICAgICAgICBiaW5kaW5nLnR2VGV4dC5zZXRUZXh0Q29sb3IoY29udGV4dC5nZXRDb21wYXRDb2xvcihjb2xvcikpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2hvd0Vycm9yRGlhbG9nKHZpZXc6IFZpZXcpOiBCb29sZWFuIHsKICAgICAgICBpZiAoZXJyb3JNc2cuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KICAgICAgICBjb250ZXh0LmFsZXJ0KFIuc3RyaW5nLmVycm9yKSB7CiAgICAgICAgICAgIHNldE1lc3NhZ2UoZXJyb3JNc2cpCiAgICAgICAgICAgIGlmIChvbkNsaWNrTGlzdGVuZXIgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgbmV1dHJhbEJ1dHRvbihSLnN0cmluZy5yZXRyeSkgewogICAgICAgICAgICAgICAgICAgIG9uQ2xpY2tMaXN0ZW5lcj8ub25DbGljayh2aWV3KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiB0cnVlCiAgICB9Cgp9Cg==
+package io.legado.app.ui.widget.recycler
+
+import android.content.Context
+import android.util.AttributeSet
+import android.view.LayoutInflater
+import android.view.View
+import android.widget.FrameLayout
+import androidx.annotation.ColorRes
+import io.legado.app.R
+import io.legado.app.databinding.ViewLoadMoreBinding
+import io.legado.app.lib.dialogs.alert
+import io.legado.app.utils.getCompatColor
+import io.legado.app.utils.invisible
+import io.legado.app.utils.visible
+
+@Suppress("unused")
+class LoadMoreView(context: Context, attrs: AttributeSet? = null) : FrameLayout(context, attrs) {
+    private val binding = ViewLoadMoreBinding.inflate(LayoutInflater.from(context), this)
+    private var errorMsg = ""
+
+    private var onClickListener: OnClickListener? = null
+
+    var isLoading = false
+        private set
+
+    var hasMore = true
+        private set
+
+    init {
+        super.setOnClickListener {
+            if (!showErrorDialog(it)) {
+                onClickListener?.onClick(it)
+            }
+        }
+    }
+
+    override fun setOnClickListener(l: OnClickListener?) {
+        this.onClickListener = l
+    }
+
+    override fun onAttachedToWindow() {
+        super.onAttachedToWindow()
+        layoutParams.width = LayoutParams.MATCH_PARENT
+    }
+
+    fun startLoad() {
+        isLoading = true
+        binding.tvText.invisible()
+        binding.rotateLoading.visible()
+    }
+
+    fun stopLoad() {
+        isLoading = false
+        binding.rotateLoading.inVisible()
+    }
+
+    fun hasMore() {
+        errorMsg = ""
+        hasMore = true
+        startLoad()
+    }
+
+    fun noMore(msg: String? = null) {
+        stopLoad()
+        errorMsg = ""
+        hasMore = false
+        if (msg != null) {
+            binding.tvText.text = msg
+        } else {
+            binding.tvText.setText(R.string.bottom_line)
+        }
+        binding.tvText.visible()
+    }
+
+    fun error(msg: String?, text: String = "") {
+        stopLoad()
+        hasMore = false
+        errorMsg = msg ?: ""
+        binding.tvText.text =
+            text.ifEmpty { context.getString(R.string.error_load_msg, "点击查看详情") }
+        binding.tvText.visible()
+    }
+
+    fun setLoadingColor(@ColorRes color: Int) {
+        binding.rotateLoading.loadingColor = context.getCompatColor(color)
+    }
+
+    fun setLoadingTextColor(@ColorRes color: Int) {
+        binding.tvText.setTextColor(context.getCompatColor(color))
+    }
+
+    private fun showErrorDialog(view: View): Boolean {
+        if (errorMsg.isBlank()) {
+            return false
+        }
+        context.alert(R.string.error) {
+            setMessage(errorMsg)
+            if (onClickListener != null) {
+                neutralButton(R.string.retry) {
+                    onClickListener?.onClick(view)
+                }
+            }
+        }
+        return true
+    }
+
+}

@@ -1,1 +1,335 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZXhvcGxheWVyCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZHgubWVkaWEzLmNvbW1vbi5NZWRpYUl0ZW0KaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5kYXRhYmFzZS5TdGFuZGFsb25lRGF0YWJhc2VQcm92aWRlcgppbXBvcnQgYW5kcm9pZHgubWVkaWEzLmRhdGFzb3VyY2UuRGF0YVNwZWMKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5kYXRhc291cmNlLkZpbGVEYXRhU291cmNlCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuZGF0YXNvdXJjZS5SZXNvbHZpbmdEYXRhU291cmNlCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuZGF0YXNvdXJjZS5jYWNoZS5DYWNoZQppbXBvcnQgYW5kcm9pZHgubWVkaWEzLmRhdGFzb3VyY2UuY2FjaGUuQ2FjaGVEYXRhU2luawppbXBvcnQgYW5kcm9pZHgubWVkaWEzLmRhdGFzb3VyY2UuY2FjaGUuQ2FjaGVEYXRhU291cmNlCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuZGF0YXNvdXJjZS5jYWNoZS5DYWNoZVdyaXRlcgppbXBvcnQgYW5kcm9pZHgubWVkaWEzLmRhdGFzb3VyY2UuY2FjaGUuQ29udGVudE1ldGFkYXRhCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuZGF0YXNvdXJjZS5jYWNoZS5MZWFzdFJlY2VudGx5VXNlZENhY2hlRXZpY3RvcgppbXBvcnQgYW5kcm9pZHgubWVkaWEzLmRhdGFzb3VyY2UuY2FjaGUuU2ltcGxlQ2FjaGUKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5kYXRhc291cmNlLm9raHR0cC5Pa0h0dHBEYXRhU291cmNlCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuZXhvcGxheWVyLkRlZmF1bHRMb2FkQ29udHJvbAppbXBvcnQgYW5kcm9pZHgubWVkaWEzLmV4b3BsYXllci5FeG9QbGF5ZXIKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5leG9wbGF5ZXIuc291cmNlLkNvbmNhdGVuYXRpbmdNZWRpYVNvdXJjZTIKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5leG9wbGF5ZXIuc291cmNlLkRlZmF1bHRNZWRpYVNvdXJjZUZhY3RvcnkKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5leG9wbGF5ZXIuc291cmNlLk1lZGlhU291cmNlCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuZXhvcGxheWVyLnNvdXJjZS5Qcm9ncmVzc2l2ZU1lZGlhU291cmNlCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuZXh0cmFjdG9yLkRlZmF1bHRFeHRyYWN0b3JzRmFjdG9yeQppbXBvcnQgY29tLmdvb2dsZS5nc29uLnJlZmxlY3QuVHlwZVRva2VuCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5tZWRpYUh0dHBDbGllbnQgYXMgb2tIdHRwQ2xpZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTUQ1VXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZXh0ZXJuYWxDYWNoZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbkFycmF5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzSnNvbkFycmF5CmltcG9ydCBva2h0dHAzLkNhY2hlQ29udHJvbAppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LlRpbWVVbml0CgoKQFN1cHByZXNzKCJ1bnVzZWQiKQpAU3VwcHJlc3NMaW50KCJVbnNhZmVPcHRJblVzYWdlRXJyb3IiKQpvYmplY3QgRXhvUGxheWVySGVscGVyIHsKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBTUExJVF9UQUcgPSAiXHVEODNEXHVERUE3IgoKICAgIHByaXZhdGUgdmFsIG1hcFR5cGUgYnkgbGF6eSB7CiAgICAgICAgb2JqZWN0IDogVHlwZVRva2VuPE1hcDxTdHJpbmcsIFN0cmluZz4+KCkge30udHlwZQogICAgfQoKICAgIGZ1biBjcmVhdGVNZWRpYUl0ZW0odXJsOiBTdHJpbmcsIGhlYWRlcnM6IE1hcDxTdHJpbmcsIFN0cmluZz4pOiBNZWRpYUl0ZW0gewogICAgICAgIHZhbCBmb3JtYXRVcmwgPSB1cmwgKyBTUExJVF9UQUcgKyBHU09OLnRvSnNvbihoZWFkZXJzLCBtYXBUeXBlKQogICAgICAgIHZhbCBtZWRpYUl0ZW1CdWlsZGVyID0gTWVkaWFJdGVtLkJ1aWxkZXIoKS5zZXRVcmkoZm9ybWF0VXJsKQogICAgICAgIHJldHVybiBtZWRpYUl0ZW1CdWlsZGVyLmJ1aWxkKCkKICAgIH0KCiAgICBmdW4gY3JlYXRlTWVkaWFSZXF1ZXN0KHVybDogU3RyaW5nLCBoZWFkZXJzOiBNYXA8U3RyaW5nLCBTdHJpbmc+KTogTWVkaWFSZXF1ZXN0IHsKICAgICAgICByZXR1cm4gTWVkaWFSZXF1ZXN0KHVybCwgaGVhZGVycy50b01hcCgpKQogICAgfQoKICAgIGZ1biBjcmVhdGVIdHRwRXhvUGxheWVyKGNvbnRleHQ6IENvbnRleHQpOiBFeG9QbGF5ZXIgewogICAgICAgIHJldHVybiBFeG9QbGF5ZXIuQnVpbGRlcihjb250ZXh0KS5zZXRMb2FkQ29udHJvbCgKICAgICAgICAgICAgRGVmYXVsdExvYWRDb250cm9sLkJ1aWxkZXIoKS5zZXRCdWZmZXJEdXJhdGlvbnNNcygKICAgICAgICAgICAgICAgIERlZmF1bHRMb2FkQ29udHJvbC5ERUZBVUxUX01JTl9CVUZGRVJfTVMsCiAgICAgICAgICAgICAgICBEZWZhdWx0TG9hZENvbnRyb2wuREVGQVVMVF9NQVhfQlVGRkVSX01TLAogICAgICAgICAgICAgICAgRGVmYXVsdExvYWRDb250cm9sLkRFRkFVTFRfQlVGRkVSX0ZPUl9QTEFZQkFDS19NUyAvIDEwLAogICAgICAgICAgICAgICAgRGVmYXVsdExvYWRDb250cm9sLkRFRkFVTFRfQlVGRkVSX0ZPUl9QTEFZQkFDS19BRlRFUl9SRUJVRkZFUl9NUyAvIDEwCiAgICAgICAgICAgICkuYnVpbGQoKQogICAgICAgICkuc2V0TWVkaWFTb3VyY2VGYWN0b3J5KAogICAgICAgICAgICBEZWZhdWx0TWVkaWFTb3VyY2VGYWN0b3J5KAogICAgICAgICAgICAgICAgY29udGV4dCwKICAgICAgICAgICAgICAgIERlZmF1bHRFeHRyYWN0b3JzRmFjdG9yeSgpLnNldENvbnN0YW50Qml0cmF0ZVNlZWtpbmdFbmFibGVkKHRydWUpCiAgICAgICAgICAgICkuc2V0RGF0YVNvdXJjZUZhY3RvcnkocmVzb2x2aW5nRGF0YVNvdXJjZSkKICAgICAgICAgICAgICAgIC5zZXRMaXZlVGFyZ2V0T2Zmc2V0TXMoNTAwMCkKICAgICAgICApLmJ1aWxkKCkKICAgIH0KCgogICAgcHJpdmF0ZSB2YWwgcmVzb2x2aW5nRGF0YVNvdXJjZTogUmVzb2x2aW5nRGF0YVNvdXJjZS5GYWN0b3J5IGJ5IGxhenkgewogICAgICAgIFJlc29sdmluZ0RhdGFTb3VyY2UuRmFjdG9yeShhdWRpb1JlYWREYXRhU291cmNlRmFjdG9yeSkgewogICAgICAgICAgICB2YXIgcmVzID0gaXQKCiAgICAgICAgICAgIGlmIChpdC51cmkudG9TdHJpbmcoKS5jb250YWlucyhTUExJVF9UQUcpKSB7CiAgICAgICAgICAgICAgICB2YWwgdXJscyA9IGl0LnVyaS50b1N0cmluZygpLnNwbGl0KFNQTElUX1RBRykKICAgICAgICAgICAgICAgIHZhbCB1cmwgPSB1cmxzWzBdCiAgICAgICAgICAgICAgICByZXMgPSByZXMud2l0aFVyaShVcmkucGFyc2UodXJsKSkKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGhlYWRlcnM6IE1hcDxTdHJpbmcsIFN0cmluZz4gPSBHU09OLmZyb21Kc29uKHVybHNbMV0sIG1hcFR5cGUpCiAgICAgICAgICAgICAgICAgICAgb2todHRwRGF0YUZhY3Rvcnkuc2V0RGVmYXVsdFJlcXVlc3RQcm9wZXJ0aWVzKGhlYWRlcnMpCiAgICAgICAgICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgcmVzCgogICAgICAgIH0KICAgIH0KCgogICAgLyoqCiAgICAgKiDmlK/mjIHnvJPlrZjnmoREYXRhU291cmNlLkZhY3RvcnkKICAgICAqLwogICAgdmFsIGNhY2hlRGF0YVNvdXJjZUZhY3RvcnkgYnkgbGF6eSB7CiAgICAgICAgLy/kvb/nlKjoh6rlrprkuYnnmoRDYWNoZURhdGFTb3VyY2Xku6XmlK/mjIHorr7nva5VQQogICAgICAgIENhY2hlRGF0YVNvdXJjZS5GYWN0b3J5KCkKICAgICAgICAgICAgLnNldENhY2hlKGNhY2hlKQogICAgICAgICAgICAuc2V0VXBzdHJlYW1EYXRhU291cmNlRmFjdG9yeShva2h0dHBEYXRhRmFjdG9yeSkKICAgICAgICAgICAgLnNldENhY2hlUmVhZERhdGFTb3VyY2VGYWN0b3J5KEZpbGVEYXRhU291cmNlLkZhY3RvcnkoKSkKICAgICAgICAgICAgLnNldENhY2hlV3JpdGVEYXRhU2lua0ZhY3RvcnkoCiAgICAgICAgICAgICAgICBDYWNoZURhdGFTaW5rLkZhY3RvcnkoKQogICAgICAgICAgICAgICAgICAgIC5zZXRDYWNoZShjYWNoZSkKICAgICAgICAgICAgICAgICAgICAuc2V0RnJhZ21lbnRTaXplKENhY2hlRGF0YVNpbmsuREVGQVVMVF9GUkFHTUVOVF9TSVpFKQogICAgICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSB2YWwgYXVkaW9DYWNoZURhdGFTb3VyY2VGYWN0b3J5IGJ5IGxhenkgewogICAgICAgIENhY2hlRGF0YVNvdXJjZS5GYWN0b3J5KCkKICAgICAgICAgICAgLnNldENhY2hlKGF1ZGlvQ2FjaGUpCiAgICAgICAgICAgIC5zZXRVcHN0cmVhbURhdGFTb3VyY2VGYWN0b3J5KG9raHR0cERhdGFGYWN0b3J5KQogICAgICAgICAgICAuc2V0Q2FjaGVSZWFkRGF0YVNvdXJjZUZhY3RvcnkoRmlsZURhdGFTb3VyY2UuRmFjdG9yeSgpKQogICAgICAgICAgICAuc2V0Q2FjaGVXcml0ZURhdGFTaW5rRmFjdG9yeSgKICAgICAgICAgICAgICAgIENhY2hlRGF0YVNpbmsuRmFjdG9yeSgpCiAgICAgICAgICAgICAgICAgICAgLnNldENhY2hlKGF1ZGlvQ2FjaGUpCiAgICAgICAgICAgICAgICAgICAgLnNldEZyYWdtZW50U2l6ZShDYWNoZURhdGFTaW5rLkRFRkFVTFRfRlJBR01FTlRfU0laRSkKICAgICAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgdmFsIGF1ZGlvUmVhZERhdGFTb3VyY2VGYWN0b3J5IGJ5IGxhenkgewogICAgICAgIENhY2hlRGF0YVNvdXJjZS5GYWN0b3J5KCkKICAgICAgICAgICAgLnNldENhY2hlKGF1ZGlvQ2FjaGUpCiAgICAgICAgICAgIC5zZXRVcHN0cmVhbURhdGFTb3VyY2VGYWN0b3J5KG9raHR0cERhdGFGYWN0b3J5KQogICAgICAgICAgICAuc2V0Q2FjaGVSZWFkRGF0YVNvdXJjZUZhY3RvcnkoRmlsZURhdGFTb3VyY2UuRmFjdG9yeSgpKQogICAgICAgICAgICAuc2V0Q2FjaGVXcml0ZURhdGFTaW5rRmFjdG9yeShudWxsKQogICAgfQoKICAgIC8qKgogICAgICogT2todHRwIERhdGFTb3VyY2UuRmFjdG9yeQogICAgICovCiAgICBwcml2YXRlIHZhbCBva2h0dHBEYXRhRmFjdG9yeSBieSBsYXp5IHsKICAgICAgICB2YWwgY2xpZW50ID0gb2tIdHRwQ2xpZW50Lm5ld0J1aWxkZXIoKQogICAgICAgICAgICAuY2FsbFRpbWVvdXQoMCwgVGltZVVuaXQuU0VDT05EUykKICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICBPa0h0dHBEYXRhU291cmNlLkZhY3RvcnkoY2xpZW50KQogICAgICAgICAgICAuc2V0Q2FjaGVDb250cm9sKENhY2hlQ29udHJvbC5CdWlsZGVyKCkubWF4QWdlKDEsIFRpbWVVbml0LkRBWVMpLmJ1aWxkKCkpCiAgICB9CgogICAgLyoqCiAgICAgKiBFeG9wbGF5ZXIg5YaF572u55qE57yT5a2YCiAgICAgKi8KICAgIHByaXZhdGUgdmFsIGNhY2hlOiBDYWNoZSBieSBsYXp5IHsKICAgICAgICB2YWwgZGF0YWJhc2VQcm92aWRlciA9IFN0YW5kYWxvbmVEYXRhYmFzZVByb3ZpZGVyKGFwcEN0eCkKICAgICAgICByZXR1cm5AbGF6eSBTaW1wbGVDYWNoZSgKICAgICAgICAgICAgLy9FeG9wbGF5ZXLnmoTnvJPlrZjot6/lvoQKICAgICAgICAgICAgRmlsZShhcHBDdHguZXh0ZXJuYWxDYWNoZSwgImV4b3BsYXllciIpLAogICAgICAgICAgICAvLzEwME3nmoTnvJPlrZgKICAgICAgICAgICAgTGVhc3RSZWNlbnRseVVzZWRDYWNoZUV2aWN0b3IoKDEwMCAqIDEwMjQgKiAxMDI0KS50b0xvbmcoKSksCiAgICAgICAgICAgIC8v6K6w5b2V57yT5a2Y55qE5pWw5o2u5bqTCiAgICAgICAgICAgIGRhdGFiYXNlUHJvdmlkZXIKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSB2YWwgYXVkaW9DYWNoZTogQ2FjaGUgYnkgbGF6eSB7CiAgICAgICAgdmFsIGRhdGFiYXNlUHJvdmlkZXIgPSBTdGFuZGFsb25lRGF0YWJhc2VQcm92aWRlcihhcHBDdHgpCiAgICAgICAgcmV0dXJuQGxhenkgU2ltcGxlQ2FjaGUoCiAgICAgICAgICAgIEZpbGUoYXBwQ3R4LmV4dGVybmFsQ2FjaGUsICJhdWRpb19leG9wbGF5ZXIiKSwKICAgICAgICAgICAgTGVhc3RSZWNlbnRseVVzZWRDYWNoZUV2aWN0b3IoQVVESU9fT0ZGTElORV9DQUNIRV9NQVhfQllURVMpLAogICAgICAgICAgICBkYXRhYmFzZVByb3ZpZGVyCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgdmFsIGF1ZGlvQ29tcGxldGVNYXJrZXJEaXI6IEZpbGUgYnkgbGF6eSB7CiAgICAgICAgRmlsZShhcHBDdHguZXh0ZXJuYWxDYWNoZSwgImF1ZGlvX2V4b3BsYXllcl9jb21wbGV0ZSIpLmFwcGx5IHsgbWtkaXJzKCkgfQogICAgfQoKICAgIC8qKgogICAgICog6YCa6L+Ha290bGlu5omp5bGV5Ye95pWwK+WPjeWwhOWunueOsENhY2hlRGF0YVNvdXJjZS5GYWN0b3J56K6+572u6buY6K6k6K+35rGC5aS0CiAgICAgKiDpnIDopoHmt7vliqDmt7fmt4bop4TliJkgLWtlZXBjbGFzc21lbWJlcnMgY2xhc3MgY29tLmdvb2dsZS5hbmRyb2lkLmV4b3BsYXllcjIudXBzdHJlYW0uY2FjaGUuQ2FjaGVEYXRhU291cmNlJEZhY3Rvcnl7dXBzdHJlYW1EYXRhU291cmNlRmFjdG9yeTt9CiAgICAgKiBAcGFyYW0gaGVhZGVycwogICAgICogQHJldHVybgogICAgICovCi8vICAgIHByaXZhdGUgZnVuIENhY2hlRGF0YVNvdXJjZS5GYWN0b3J5LnNldERlZmF1bHRSZXF1ZXN0UHJvcGVydGllcyhoZWFkZXJzOiBNYXA8U3RyaW5nLCBTdHJpbmc+ID0gbWFwT2YoKSk6IENhY2hlRGF0YVNvdXJjZS5GYWN0b3J5IHsKLy8gICAgICAgIHZhbCBkZWNsYXJlZEZpZWxkID0gdGhpcy5qYXZhQ2xhc3MuZ2V0RGVjbGFyZWRGaWVsZCgidXBzdHJlYW1EYXRhU291cmNlRmFjdG9yeSIpCi8vICAgICAgICBkZWNsYXJlZEZpZWxkLmlzQWNjZXNzaWJsZSA9IHRydWUKLy8gICAgICAgIHZhbCBkZiA9IGRlY2xhcmVkRmllbGRbdGhpc10gYXMgRGF0YVNvdXJjZS5GYWN0b3J5Ci8vICAgICAgICBpZiAoZGYgaXMgT2tIdHRwRGF0YVNvdXJjZS5GYWN0b3J5KSB7Ci8vICAgICAgICAgICAgZGYuc2V0RGVmYXVsdFJlcXVlc3RQcm9wZXJ0aWVzKGhlYWRlcnMpCi8vICAgICAgICB9Ci8vICAgICAgICByZXR1cm4gdGhpcwovLyAgICB9CgoKICAgIGZ1biBnZXRNZWRpYVNvdXJjZShjb250ZXh0OiBDb250ZXh0LCB1cmw6IFN0cmluZyk6IE1lZGlhU291cmNlPyB7CiAgICAgICAgdmFsIHVyaXMgPSBHU09OLmZyb21Kc29uQXJyYXk8U3RyaW5nPih1cmwpLmdldE9yTnVsbCgpID86IHJldHVybiBudWxsCiAgICAgICAgaWYgKHVyaXMuaXNFbXB0eSgpKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBtZWRpYVNvdXJjZUJ1aWxkZXIgPSBDb25jYXRlbmF0aW5nTWVkaWFTb3VyY2UyLkJ1aWxkZXIoKQogICAgICAgIGZvciAodXJpIGluIHVyaXMpIHsKICAgICAgICAgICAgbWVkaWFTb3VyY2VCdWlsZGVyLmFkZCgKICAgICAgICAgICAgICAgIFByb2dyZXNzaXZlTWVkaWFTb3VyY2UuRmFjdG9yeShhdWRpb1JlYWREYXRhU291cmNlRmFjdG9yeSkKICAgICAgICAgICAgICAgICAgICAuY3JlYXRlTWVkaWFTb3VyY2UoTWVkaWFJdGVtLmZyb21VcmkodXJpKSksIDMwMDAKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICByZXR1cm4gbWVkaWFTb3VyY2VCdWlsZGVyLmJ1aWxkKCkKICAgIH0KCiAgICBmdW4gY2FjaGVNZWRpYSgKICAgICAgICByZXF1ZXN0OiBNZWRpYVJlcXVlc3QsCiAgICAgICAgcHJvZ3Jlc3M6ICgocmVxdWVzdExlbmd0aDogTG9uZywgYnl0ZXNDYWNoZWQ6IExvbmcsIG5ld0J5dGVzQ2FjaGVkOiBMb25nKSAtPiBVbml0KT8gPSBudWxsLAogICAgICAgIHNob3VsZENhbmNlbDogKCgpIC0+IEJvb2xlYW4pPyA9IG51bGwKICAgICk6IExvbmcgewogICAgICAgIHZhciB0b3RhbENhY2hlZCA9IDBMCiAgICAgICAgdmFsIHVybHMgPSBnZXRNZWRpYVVybHMocmVxdWVzdC51cmwpCiAgICAgICAgcmVxdWlyZSh1cmxzLmlzTm90RW1wdHkoKSkgeyAibWVkaWEgdXJsIGlzIGVtcHR5IiB9CiAgICAgICAgdXJscy5mb3JFYWNoIHsgdXJsIC0+CiAgICAgICAgICAgIGlmIChzaG91bGRDYW5jZWw/Lmludm9rZSgpID09IHRydWUpIHsKICAgICAgICAgICAgICAgIHRocm93IGtvdGxpbnguY29yb3V0aW5lcy5DYW5jZWxsYXRpb25FeGNlcHRpb24oImF1ZGlvIGNhY2hlIGNhbmNlbGxlZCIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGRhdGFTcGVjID0gRGF0YVNwZWMuQnVpbGRlcigpCiAgICAgICAgICAgICAgICAuc2V0VXJpKHVybCkKICAgICAgICAgICAgICAgIC5zZXRLZXkodXJsKQogICAgICAgICAgICAgICAgLnNldEh0dHBSZXF1ZXN0SGVhZGVycyhyZXF1ZXN0LmhlYWRlcnMpCiAgICAgICAgICAgICAgICAuYnVpbGQoKQogICAgICAgICAgICB2YXIgY2FjaGVkID0gMEwKICAgICAgICAgICAgQ2FjaGVXcml0ZXIoCiAgICAgICAgICAgICAgICBhdWRpb0NhY2hlRGF0YVNvdXJjZUZhY3RvcnkuY3JlYXRlRGF0YVNvdXJjZUZvckRvd25sb2FkaW5nKCksCiAgICAgICAgICAgICAgICBkYXRhU3BlYywKICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgKSB7IHJlcXVlc3RMZW5ndGgsIGJ5dGVzQ2FjaGVkLCBuZXdCeXRlc0NhY2hlZCAtPgogICAgICAgICAgICAgICAgaWYgKHNob3VsZENhbmNlbD8uaW52b2tlKCkgPT0gdHJ1ZSkgewogICAgICAgICAgICAgICAgICAgIHRocm93IGtvdGxpbnguY29yb3V0aW5lcy5DYW5jZWxsYXRpb25FeGNlcHRpb24oImF1ZGlvIGNhY2hlIGNhbmNlbGxlZCIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBjYWNoZWQgPSBieXRlc0NhY2hlZAogICAgICAgICAgICAgICAgcHJvZ3Jlc3M/Lmludm9rZShyZXF1ZXN0TGVuZ3RoLCBieXRlc0NhY2hlZCwgbmV3Qnl0ZXNDYWNoZWQpCiAgICAgICAgICAgIH0uY2FjaGUoKQogICAgICAgICAgICBtYXJrTWVkaWFVcmxDb21wbGV0ZSh1cmwpCiAgICAgICAgICAgIHRvdGFsQ2FjaGVkICs9IGNhY2hlZAogICAgICAgIH0KICAgICAgICByZXR1cm4gdG90YWxDYWNoZWQKICAgIH0KCiAgICBmdW4gaXNNZWRpYUNhY2hlZCh1cmw6IFN0cmluZz8pOiBCb29sZWFuIHsKICAgICAgICBpZiAodXJsLmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIHVybHMgPSBnZXRNZWRpYVVybHModXJsKQogICAgICAgIGlmICh1cmxzLmlzRW1wdHkoKSkgcmV0dXJuIGZhbHNlCiAgICAgICAgcmV0dXJuIHVybHMuYWxsIHsgaXNNZWRpYVVybENhY2hlZChpdCkgfQogICAgfQoKICAgIGZ1biByZW1vdmVNZWRpYUNhY2hlKHVybDogU3RyaW5nPykgewogICAgICAgIGlmICh1cmwuaXNOdWxsT3JCbGFuaygpKSByZXR1cm4KICAgICAgICBnZXRNZWRpYVVybHModXJsKS5mb3JFYWNoIHsKICAgICAgICAgICAgYXVkaW9DYWNoZS5yZW1vdmVSZXNvdXJjZShpdCkKICAgICAgICAgICAgbWVkaWFDb21wbGV0ZU1hcmtlcihpdCkuZGVsZXRlKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGNvcHlNZWRpYUNhY2hlKHVybDogU3RyaW5nPywgdGFyZ2V0RGlyOiBGaWxlKTogSW50IHsKICAgICAgICBpZiAodXJsLmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuIDAKICAgICAgICBpZiAoIXRhcmdldERpci5leGlzdHMoKSkgdGFyZ2V0RGlyLm1rZGlycygpCiAgICAgICAgdmFyIGNvdW50ID0gMAogICAgICAgIGdldE1lZGlhVXJscyh1cmwpLmZvckVhY2hJbmRleGVkIHsgdXJsSW5kZXgsIG1lZGlhVXJsIC0+CiAgICAgICAgICAgIGZvciAoc3BhbiBpbiBhdWRpb0NhY2hlLmdldENhY2hlZFNwYW5zKG1lZGlhVXJsKSkgewogICAgICAgICAgICAgICAgaWYgKCFzcGFuLmlzQ2FjaGVkKSBjb250aW51ZQogICAgICAgICAgICAgICAgdmFsIHNvdXJjZSA9IHNwYW4uZmlsZSA/OiBjb250aW51ZQogICAgICAgICAgICAgICAgaWYgKCFzb3VyY2UuZXhpc3RzKCkgfHwgIXNvdXJjZS5pc0ZpbGUpIGNvbnRpbnVlCiAgICAgICAgICAgICAgICB2YWwgbmFtZSA9ICIke3VybEluZGV4fV8ke3NwYW4ucG9zaXRpb259XyR7c3Bhbi5sZW5ndGh9XyR7c291cmNlLm5hbWV9IgogICAgICAgICAgICAgICAgc291cmNlLmNvcHlUbyhGaWxlKHRhcmdldERpciwgbmFtZSksIG92ZXJ3cml0ZSA9IHRydWUpCiAgICAgICAgICAgICAgICBjb3VudCsrCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGNvdW50CiAgICB9CgogICAgZnVuIGltcG9ydE1lZGlhQ2FjaGUodXJsOiBTdHJpbmc/LCBzb3VyY2VEaXI6IEZpbGUpOiBJbnQgewogICAgICAgIGlmICh1cmwuaXNOdWxsT3JCbGFuaygpIHx8ICFzb3VyY2VEaXIuZXhpc3RzKCkgfHwgIXNvdXJjZURpci5pc0RpcmVjdG9yeSkgcmV0dXJuIDAKICAgICAgICB2YWwgdXJscyA9IGdldE1lZGlhVXJscyh1cmwpCiAgICAgICAgaWYgKHVybHMuaXNFbXB0eSgpKSByZXR1cm4gMAogICAgICAgIHZhciBjb3VudCA9IDAKICAgICAgICBzb3VyY2VEaXIubGlzdEZpbGVzKCkKICAgICAgICAgICAgPy5maWx0ZXIgeyBpdC5pc0ZpbGUgfQogICAgICAgICAgICA/LmZvckVhY2ggeyBzb3VyY2UgLT4KICAgICAgICAgICAgICAgIHZhbCBwcmVmaXggPSBzb3VyY2UubmFtZS5zdWJzdHJpbmdCZWZvcmUoJ18nLCAiIikKICAgICAgICAgICAgICAgIHZhbCB1cmxJbmRleCA9IHByZWZpeC50b0ludE9yTnVsbCgpID86IHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgICAgICB2YWwgdGFyZ2V0VXJsID0gdXJscy5nZXRPck51bGwodXJsSW5kZXgpID86IHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgICAgICB2YWwgcmVtYWluID0gc291cmNlLm5hbWUuc3Vic3RyaW5nQWZ0ZXIoJ18nLCAiIikKICAgICAgICAgICAgICAgIHZhbCBwb3NpdGlvbiA9IHJlbWFpbi5zdWJzdHJpbmdCZWZvcmUoJ18nLCAiIikudG9Mb25nT3JOdWxsKCkgPzogcmV0dXJuQGZvckVhY2gKICAgICAgICAgICAgICAgIHZhbCBsZW5ndGhQYXJ0ID0gcmVtYWluLnN1YnN0cmluZ0FmdGVyKCIke3Bvc2l0aW9ufV8iLCAiIikKICAgICAgICAgICAgICAgIHZhbCBleHBlY3RlZExlbmd0aCA9IGxlbmd0aFBhcnQuc3Vic3RyaW5nQmVmb3JlKCdfJywgIiIpLnRvTG9uZ09yTnVsbCgpCiAgICAgICAgICAgICAgICAgICAgPzogc291cmNlLmxlbmd0aCgpCiAgICAgICAgICAgICAgICB2YWwgY2FjaGVGaWxlID0gYXVkaW9DYWNoZS5zdGFydEZpbGUodGFyZ2V0VXJsLCBwb3NpdGlvbiwgZXhwZWN0ZWRMZW5ndGgpCiAgICAgICAgICAgICAgICBjYWNoZUZpbGUucGFyZW50RmlsZT8ubWtkaXJzKCkKICAgICAgICAgICAgICAgIHNvdXJjZS5pbnB1dFN0cmVhbSgpLnVzZSB7IGlucHV0IC0+CiAgICAgICAgICAgICAgICAgICAgY2FjaGVGaWxlLm91dHB1dFN0cmVhbSgpLnVzZSB7IG91dHB1dCAtPgogICAgICAgICAgICAgICAgICAgICAgICBpbnB1dC5jb3B5VG8ob3V0cHV0KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGF1ZGlvQ2FjaGUuY29tbWl0RmlsZShjYWNoZUZpbGUsIHNvdXJjZS5sZW5ndGgoKSkKICAgICAgICAgICAgICAgIG1hcmtNZWRpYVVybENvbXBsZXRlKHRhcmdldFVybCkKICAgICAgICAgICAgICAgIGNvdW50KysKICAgICAgICAgICAgfQogICAgICAgIHJldHVybiBjb3VudAogICAgfQoKICAgIHByaXZhdGUgZnVuIGlzTWVkaWFVcmxDYWNoZWQodXJsOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgY29udGVudExlbmd0aCA9IENvbnRlbnRNZXRhZGF0YS5nZXRDb250ZW50TGVuZ3RoKGF1ZGlvQ2FjaGUuZ2V0Q29udGVudE1ldGFkYXRhKHVybCkpCiAgICAgICAgcmV0dXJuIGlmIChjb250ZW50TGVuZ3RoID4gMCkgewogICAgICAgICAgICBhdWRpb0NhY2hlLmlzQ2FjaGVkKHVybCwgMCwgY29udGVudExlbmd0aCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBtZWRpYUNvbXBsZXRlTWFya2VyKHVybCkuaXNGaWxlICYmCiAgICAgICAgICAgICAgICBhdWRpb0NhY2hlLmdldENhY2hlZEJ5dGVzKHVybCwgMCwgTG9uZy5NQVhfVkFMVUUpID4gMAogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBtYXJrTWVkaWFVcmxDb21wbGV0ZSh1cmw6IFN0cmluZykgewogICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgbWVkaWFDb21wbGV0ZU1hcmtlcih1cmwpLndyaXRlVGV4dChTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKS50b1N0cmluZygpKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBtZWRpYUNvbXBsZXRlTWFya2VyKHVybDogU3RyaW5nKTogRmlsZSB7CiAgICAgICAgcmV0dXJuIEZpbGUoYXVkaW9Db21wbGV0ZU1hcmtlckRpciwgTUQ1VXRpbHMubWQ1RW5jb2RlKHVybCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0TWVkaWFVcmxzKHVybDogU3RyaW5nKTogTGlzdDxTdHJpbmc+IHsKICAgICAgICBpZiAodXJsLmlzSnNvbkFycmF5KCkpIHsKICAgICAgICAgICAgR1NPTi5mcm9tSnNvbkFycmF5PFN0cmluZz4odXJsKS5nZXRPck51bGwoKT8uZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0/LmxldCB7CiAgICAgICAgICAgICAgICByZXR1cm4gaXQKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbGlzdE9mKHVybCkKICAgIH0KCiAgICBkYXRhIGNsYXNzIE1lZGlhUmVxdWVzdCgKICAgICAgICB2YWwgdXJsOiBTdHJpbmcsCiAgICAgICAgdmFsIGhlYWRlcnM6IE1hcDxTdHJpbmcsIFN0cmluZz4gPSBlbXB0eU1hcCgpCiAgICApCgogICAgcHJpdmF0ZSBjb25zdCB2YWwgQVVESU9fT0ZGTElORV9DQUNIRV9NQVhfQllURVMgPSA0TCAqIDEwMjQgKiAxMDI0ICogMTAyNAp9Cg==
+package io.legado.app.help.exoplayer
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.net.Uri
+import androidx.media3.common.MediaItem
+import androidx.media3.database.StandaloneDatabaseProvider
+import androidx.media3.datasource.DataSpec
+import androidx.media3.datasource.FileDataSource
+import androidx.media3.datasource.ResolvingDataSource
+import androidx.media3.datasource.cache.Cache
+import androidx.media3.datasource.cache.CacheDataSink
+import androidx.media3.datasource.cache.CacheDataSource
+import androidx.media3.datasource.cache.CacheWriter
+import androidx.media3.datasource.cache.ContentMetadata
+import androidx.media3.datasource.cache.LeastRecentlyUsedCacheEvictor
+import androidx.media3.datasource.cache.SimpleCache
+import androidx.media3.datasource.okhttp.OkHttpDataSource
+import androidx.media3.exoplayer.DefaultLoadControl
+import androidx.media3.exoplayer.ExoPlayer
+import androidx.media3.exoplayer.source.ConcatenatingMediaSource2
+import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
+import androidx.media3.exoplayer.source.MediaSource
+import androidx.media3.exoplayer.source.ProgressiveMediaSource
+import androidx.media3.extractor.DefaultExtractorsFactory
+import com.google.gson.reflect.TypeToken
+import io.legado.app.help.http.mediaHttpClient as okHttpClient
+import io.legado.app.utils.GSON
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.externalCache
+import io.legado.app.utils.fromJsonArray
+import io.legado.app.utils.isJsonArray
+import okhttp3.CacheControl
+import splitties.init.appCtx
+import java.io.File
+import java.util.concurrent.TimeUnit
+
+
+@Suppress("unused")
+@SuppressLint("UnsafeOptInUsageError")
+object ExoPlayerHelper {
+
+    private const val SPLIT_TAG = "\uD83D\uDEA7"
+
+    private val mapType by lazy {
+        object : TypeToken<Map<String, String>>() {}.type
+    }
+
+    fun createMediaItem(url: String, headers: Map<String, String>): MediaItem {
+        val formatUrl = url + SPLIT_TAG + GSON.toJson(headers, mapType)
+        val mediaItemBuilder = MediaItem.Builder().setUri(formatUrl)
+        return mediaItemBuilder.build()
+    }
+
+    fun createMediaRequest(url: String, headers: Map<String, String>): MediaRequest {
+        return MediaRequest(url, headers.toMap())
+    }
+
+    fun createHttpExoPlayer(context: Context): ExoPlayer {
+        return ExoPlayer.Builder(context).setLoadControl(
+            DefaultLoadControl.Builder().setBufferDurationsMs(
+                DefaultLoadControl.DEFAULT_MIN_BUFFER_MS,
+                DefaultLoadControl.DEFAULT_MAX_BUFFER_MS,
+                DefaultLoadControl.DEFAULT_BUFFER_FOR_PLAYBACK_MS / 10,
+                DefaultLoadControl.DEFAULT_BUFFER_FOR_PLAYBACK_AFTER_REBUFFER_MS / 10
+            ).build()
+        ).setMediaSourceFactory(
+            DefaultMediaSourceFactory(
+                context,
+                DefaultExtractorsFactory().setConstantBitrateSeekingEnabled(true)
+            ).setDataSourceFactory(resolvingDataSource)
+                .setLiveTargetOffsetMs(5000)
+        ).build()
+    }
+
+
+    private val resolvingDataSource: ResolvingDataSource.Factory by lazy {
+        ResolvingDataSource.Factory(audioReadDataSourceFactory) {
+            var res = it
+
+            if (it.uri.toString().contains(SPLIT_TAG)) {
+                val urls = it.uri.toString().split(SPLIT_TAG)
+                val url = urls[0]
+                res = res.withUri(Uri.parse(url))
+                try {
+                    val headers: Map<String, String> = GSON.fromJson(urls[1], mapType)
+                    okhttpDataFactory.setDefaultRequestProperties(headers)
+                } catch (_: Exception) {
+                }
+            }
+
+            res
+
+        }
+    }
+
+
+    /**
+     * 支持缓存的DataSource.Factory
+     */
+    val cacheDataSourceFactory by lazy {
+        //使用自定义的CacheDataSource以支持设置UA
+        CacheDataSource.Factory()
+            .setCache(cache)
+            .setUpstreamDataSourceFactory(okhttpDataFactory)
+            .setCacheReadDataSourceFactory(FileDataSource.Factory())
+            .setCacheWriteDataSinkFactory(
+                CacheDataSink.Factory()
+                    .setCache(cache)
+                    .setFragmentSize(CacheDataSink.DEFAULT_FRAGMENT_SIZE)
+            )
+    }
+
+    private val audioCacheDataSourceFactory by lazy {
+        CacheDataSource.Factory()
+            .setCache(audioCache)
+            .setUpstreamDataSourceFactory(okhttpDataFactory)
+            .setCacheReadDataSourceFactory(FileDataSource.Factory())
+            .setCacheWriteDataSinkFactory(
+                CacheDataSink.Factory()
+                    .setCache(audioCache)
+                    .setFragmentSize(CacheDataSink.DEFAULT_FRAGMENT_SIZE)
+            )
+    }
+
+    private val audioReadDataSourceFactory by lazy {
+        CacheDataSource.Factory()
+            .setCache(audioCache)
+            .setUpstreamDataSourceFactory(okhttpDataFactory)
+            .setCacheReadDataSourceFactory(FileDataSource.Factory())
+            .setCacheWriteDataSinkFactory(null)
+    }
+
+    /**
+     * Okhttp DataSource.Factory
+     */
+    private val okhttpDataFactory by lazy {
+        val client = okHttpClient.newBuilder()
+            .callTimeout(0, TimeUnit.SECONDS)
+            .build()
+        OkHttpDataSource.Factory(client)
+            .setCacheControl(CacheControl.Builder().maxAge(1, TimeUnit.DAYS).build())
+    }
+
+    /**
+     * Exoplayer 内置的缓存
+     */
+    private val cache: Cache by lazy {
+        val databaseProvider = StandaloneDatabaseProvider(appCtx)
+        return@lazy SimpleCache(
+            //Exoplayer的缓存路径
+            File(appCtx.externalCache, "exoplayer"),
+            //100M的缓存
+            LeastRecentlyUsedCacheEvictor((100 * 1024 * 1024).toLong()),
+            //记录缓存的数据库
+            databaseProvider
+        )
+    }
+
+    private val audioCache: Cache by lazy {
+        val databaseProvider = StandaloneDatabaseProvider(appCtx)
+        return@lazy SimpleCache(
+            File(appCtx.externalCache, "audio_exoplayer"),
+            LeastRecentlyUsedCacheEvictor(AUDIO_OFFLINE_CACHE_MAX_BYTES),
+            databaseProvider
+        )
+    }
+
+    private val audioCompleteMarkerDir: File by lazy {
+        File(appCtx.externalCache, "audio_exoplayer_complete").apply { mkdirs() }
+    }
+
+    /**
+     * 通过kotlin扩展函数+反射实现CacheDataSource.Factory设置默认请求头
+     * 需要添加混淆规则 -keepclassmembers class com.google.android.exoplayer2.upstream.cache.CacheDataSource$Factory{upstreamDataSourceFactory;}
+     * @param headers
+     * @return
+     */
+//    private fun CacheDataSource.Factory.setDefaultRequestProperties(headers: Map<String, String> = mapOf()): CacheDataSource.Factory {
+//        val declaredField = this.javaClass.getDeclaredField("upstreamDataSourceFactory")
+//        declaredField.isAccessible = true
+//        val df = declaredField[this] as DataSource.Factory
+//        if (df is OkHttpDataSource.Factory) {
+//            df.setDefaultRequestProperties(headers)
+//        }
+//        return this
+//    }
+
+
+    fun getMediaSource(context: Context, url: String): MediaSource? {
+        val uris = GSON.fromJsonArray<String>(url).getOrNull() ?: return null
+        if (uris.isEmpty()) return null
+        val mediaSourceBuilder = ConcatenatingMediaSource2.Builder()
+        for (uri in uris) {
+            mediaSourceBuilder.add(
+                ProgressiveMediaSource.Factory(audioReadDataSourceFactory)
+                    .createMediaSource(MediaItem.fromUri(uri)), 3000
+            )
+        }
+        return mediaSourceBuilder.build()
+    }
+
+    fun cacheMedia(
+        request: MediaRequest,
+        progress: ((requestLength: Long, bytesCached: Long, newBytesCached: Long) -> Unit)? = null,
+        shouldCancel: (() -> Boolean)? = null
+    ): Long {
+        var totalCached = 0L
+        val urls = getMediaUrls(request.url)
+        require(urls.isNotEmpty()) { "media url is empty" }
+        urls.forEach { url ->
+            if (shouldCancel?.invoke() == true) {
+                throw kotlinx.coroutines.CancellationException("audio cache cancelled")
+            }
+            val dataSpec = DataSpec.Builder()
+                .setUri(url)
+                .setKey(url)
+                .setHttpRequestHeaders(request.headers)
+                .build()
+            var cached = 0L
+            CacheWriter(
+                audioCacheDataSourceFactory.createDataSourceForDownloading(),
+                dataSpec,
+                null
+            ) { requestLength, bytesCached, newBytesCached ->
+                if (shouldCancel?.invoke() == true) {
+                    throw kotlinx.coroutines.CancellationException("audio cache cancelled")
+                }
+                cached = bytesCached
+                progress?.invoke(requestLength, bytesCached, newBytesCached)
+            }.cache()
+            markMediaUrlComplete(url)
+            totalCached += cached
+        }
+        return totalCached
+    }
+
+    fun isMediaCached(url: String?): Boolean {
+        if (url.isNullOrBlank()) return false
+        val urls = getMediaUrls(url)
+        if (urls.isEmpty()) return false
+        return urls.all { isMediaUrlCached(it) }
+    }
+
+    fun removeMediaCache(url: String?) {
+        if (url.isNullOrBlank()) return
+        getMediaUrls(url).forEach {
+            audioCache.removeResource(it)
+            mediaCompleteMarker(it).delete()
+        }
+    }
+
+    fun copyMediaCache(url: String?, targetDir: File): Int {
+        if (url.isNullOrBlank()) return 0
+        if (!targetDir.exists()) targetDir.mkdirs()
+        var count = 0
+        getMediaUrls(url).forEachIndexed { urlIndex, mediaUrl ->
+            for (span in audioCache.getCachedSpans(mediaUrl)) {
+                if (!span.isCached) continue
+                val source = span.file ?: continue
+                if (!source.exists() || !source.isFile) continue
+                val name = "${urlIndex}_${span.position}_${span.length}_${source.name}"
+                source.copyTo(File(targetDir, name), overwrite = true)
+                count++
+            }
+        }
+        return count
+    }
+
+    fun importMediaCache(url: String?, sourceDir: File): Int {
+        if (url.isNullOrBlank() || !sourceDir.exists() || !sourceDir.isDirectory) return 0
+        val urls = getMediaUrls(url)
+        if (urls.isEmpty()) return 0
+        var count = 0
+        sourceDir.listFiles()
+            ?.filter { it.isFile }
+            ?.forEach { source ->
+                val prefix = source.name.substringBefore('_', "")
+                val urlIndex = prefix.toIntOrNull() ?: return@forEach
+                val targetUrl = urls.getOrNull(urlIndex) ?: return@forEach
+                val remain = source.name.substringAfter('_', "")
+                val position = remain.substringBefore('_', "").toLongOrNull() ?: return@forEach
+                val lengthPart = remain.substringAfter("${position}_", "")
+                val expectedLength = lengthPart.substringBefore('_', "").toLongOrNull()
+                    ?: source.length()
+                val cacheFile = audioCache.startFile(targetUrl, position, expectedLength)
+                cacheFile.parentFile?.mkdirs()
+                source.inputStream().use { input ->
+                    cacheFile.outputStream().use { output ->
+                        input.copyTo(output)
+                    }
+                }
+                audioCache.commitFile(cacheFile, source.length())
+                markMediaUrlComplete(targetUrl)
+                count++
+            }
+        return count
+    }
+
+    private fun isMediaUrlCached(url: String): Boolean {
+        val contentLength = ContentMetadata.getContentLength(audioCache.getContentMetadata(url))
+        return if (contentLength > 0) {
+            audioCache.isCached(url, 0, contentLength)
+        } else {
+            mediaCompleteMarker(url).isFile &&
+                audioCache.getCachedBytes(url, 0, Long.MAX_VALUE) > 0
+        }
+    }
+
+    private fun markMediaUrlComplete(url: String) {
+        runCatching {
+            mediaCompleteMarker(url).writeText(System.currentTimeMillis().toString())
+        }
+    }
+
+    private fun mediaCompleteMarker(url: String): File {
+        return File(audioCompleteMarkerDir, MD5Utils.md5Encode(url))
+    }
+
+    private fun getMediaUrls(url: String): List<String> {
+        if (url.isJsonArray()) {
+            GSON.fromJsonArray<String>(url).getOrNull()?.filter { it.isNotBlank() }?.let {
+                return it
+            }
+        }
+        return listOf(url)
+    }
+
+    data class MediaRequest(
+        val url: String,
+        val headers: Map<String, String> = emptyMap()
+    )
+
+    private const val AUDIO_OFFLINE_CACHE_MAX_BYTES = 4L * 1024 * 1024 * 1024
+}

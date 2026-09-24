@@ -1,1 +1,10 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZAoKZGF0YSBjbGFzcyBDbG91ZFN0b3JhZ2VGaWxlKAogICAgdmFsIHBhdGg6IFN0cmluZywKICAgIHZhbCBkaXNwbGF5TmFtZTogU3RyaW5nLAogICAgdmFsIHNpemU6IExvbmcgPSAwLAogICAgdmFsIGxhc3RNb2RpZnk6IExvbmcgPSAwLAogICAgdmFsIGlzRGlyOiBCb29sZWFuID0gZmFsc2UKKQoK
+package io.legado.app.lib.cloud
+
+data class CloudStorageFile(
+    val path: String,
+    val displayName: String,
+    val size: Long = 0,
+    val lastModify: Long = 0,
+    val isDir: Boolean = false
+)
+

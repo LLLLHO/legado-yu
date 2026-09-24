@@ -1,1 +1,203 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvblBhcnNlcgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC4qCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlJbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlPdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEubmlvLkJ5dGVCdWZmZXIKaW1wb3J0IGphdmEudXRpbC5CYXNlNjQKaW1wb3J0IGphdmEudXRpbC56aXAuR1pJUE91dHB1dFN0cmVhbQoKY2xhc3MgSGlnaGxpZ2h0UGFja2FnZVBhcnNlclRlc3QgewogICAgcHJpdmF0ZSBmdW4gcmVkKGpzb246IFN0cmluZyk6IEJ5dGVBcnJheSA9IEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpLmFsc28geyBvdXRwdXQgLT4KICAgICAgICBvdXRwdXQud3JpdGUoYnl0ZUFycmF5T2YoODIsIDY5LCA2OCwgMSkpCiAgICAgICAgR1pJUE91dHB1dFN0cmVhbShvdXRwdXQpLnVzZSB7IGl0LndyaXRlKGpzb24udG9CeXRlQXJyYXkoKSkgfQogICAgfS50b0J5dGVBcnJheSgpCiAgICBwcml2YXRlIHZhbCBiYXNpYyA9ICIiInsibmFtZSI6IuOAjOOAjeS4iuiJsiIsImtleXdvcmQiOiLjgIwoW17jgI1dKinjgI0iLCJpc1JlZ2V4Ijp0cnVlLCJlbmFibGVkIjp0cnVlLCJnbG9iYWwiOnRydWUsInN0eWxlVHlwZSI6InRleHRDb2xvciIsInN0eWxlQ29sb3JUeXBlIjoidGVhbCJ9IiIiCiAgICBwcml2YXRlIGZ1biBwYWNrKHJ1bGU6IFN0cmluZyA9IGJhc2ljKSA9ICIiInsidmVyc2lvbiI6MSwidHlwZSI6ImhpZ2hsaWdodFJ1bGUiLCJkYXRhIjpbIiIiICsgcnVsZSArICJdfSIKICAgIHByaXZhdGUgZnVuIGNvbnRhaW5lcihtZXRhZGF0YTogU3RyaW5nLCBwYXlsb2FkOiBCeXRlQXJyYXkgPSBCeXRlQXJyYXkoMTcpKTogQnl0ZUFycmF5IHsKICAgICAgICB2YWwgaGVhZGVyID0gbWV0YWRhdGEudG9CeXRlQXJyYXkoKQogICAgICAgIHJldHVybiBieXRlQXJyYXlPZig4MiwgNjksIDY4LCAxNikgKyBCeXRlQnVmZmVyLmFsbG9jYXRlKDQpLnB1dEludChoZWFkZXIuc2l6ZSkuYXJyYXkoKSArIGhlYWRlciArIHBheWxvYWQKICAgIH0KICAgIHByaXZhdGUgdmFsIGVuY3J5cHRlZEhlYWRlciA9ICIiInsidmVyc2lvbiI6MiwicmVzb3VyY2VUeXBlIjoiaGlnaGxpZ2h0UnVsZSIsInBheWxvYWRUeXBlIjoiZGlyZWN0b3J5IiwiY29udGFpbmVyTW9kZSI6InJlZWRlblByaXZhdGUiLCJhbGdvcml0aG0iOiJhZXMtMjU2LWdjbS1tYW5pZmVzdCIsImFzc2V0TW9kZSI6InBsYWluLXNlcXVlbnRpYWwiLCJtYW5pZmVzdExlbmd0aCI6MTcsIm1hbmlmZXN0Tm9uY2UiOiI3alJyOVlUT0EvbllxY2FkIiwiY3JlYXRlZEJ5IjoicmVlZGVuIn0iIiIKCiAgICBAVGVzdCBmdW4gcmVhZHNMZWdhY3lHemlwRW52ZWxvcGUoKSB7CiAgICAgICAgdmFsIHJlc3VsdCA9IEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIucGFyc2UocmVkKHBhY2soKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCLjgIzjgI3kuIroibIiLCByZXN1bHQucnVsZXMuc2luZ2xlKCkubmFtZSkKICAgICAgICBhc3NlcnRFcXVhbHMoInRlYWwiLCByZXN1bHQucnVsZXMuc2luZ2xlKCkuc3R5bGVDb2xvclR5cGUpCiAgICAgICAgYXNzZXJ0VHJ1ZShyZXN1bHQucnVsZXMuc2luZ2xlKCkuaXNSZWdleCkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC53YXJuaW5ncy5pc0VtcHR5KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIHJlYWRzSnNvbkVudmVsb3BlQXJyYXlBbmRTaW5nbGVPYmplY3QoKSB7CiAgICAgICAgZm9yIChpbnB1dCBpbiBsaXN0T2YocGFjaygpLCAiWyIgKyBiYXNpYyArICJdIiwgYmFzaWMsICJcdUZFRkYiICsgcGFjaygpKSkgewogICAgICAgICAgICBhc3NlcnRFcXVhbHMoIuOAjOOAjeS4iuiJsiIsIEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIucGFyc2UoaW5wdXQudG9CeXRlQXJyYXkoKSkucnVsZXMuc2luZ2xlKCkubmFtZSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIHJvdXRlc0hpZ2hsaWdodFdpdGhvdXRIaWphY2tpbmdUaGVtZXNPclJlcGxhY2VtZW50UnVsZXMoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJoaWdobGlnaHRSdWxlIiwgSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5yZXNvdXJjZVR5cGUocmVkKHBhY2soKSkpKQogICAgICAgIGFzc2VydEVxdWFscygidGhlbWUiLCBIaWdobGlnaHRQYWNrYWdlUGFyc2VyLnJlc291cmNlVHlwZShyZWQoIiIieyJ0eXBlIjoidGhlbWUiLCJkYXRhIjpbXX0iIiIpKSkKICAgICAgICBhc3NlcnRFcXVhbHMoInB1cmlmeVJ1bGUiLCBIaWdobGlnaHRQYWNrYWdlUGFyc2VyLnJlc291cmNlVHlwZShyZWQoIiIieyJ0eXBlIjoicHVyaWZ5UnVsZSIsImRhdGEiOltdfSIiIikpKQogICAgICAgIGFzc2VydE51bGwoSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5yZXNvdXJjZVR5cGUoYnl0ZUFycmF5T2YoMCwgMSwgMikpKQogICAgfQoKICAgIEBUZXN0IGZ1biByZWplY3RzUmVwbGFjZW1lbnRQYWNrYWdlKCkgewogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsU3RhdGVFeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5wYXJzZShyZWQoIiIieyJ0eXBlIjoicHVyaWZ5UnVsZSIsImRhdGEiOltdfSIiIikpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biByZXBvcnRzRW5jcnlwdGlvbkRlY2xhcmVkQnlUaGVGaWxlV2l0aG91dEFzc3VtaW5nQVBhc3N3b3JkKCkgewogICAgICAgIHZhbCBieXRlcyA9IGNvbnRhaW5lcihlbmNyeXB0ZWRIZWFkZXIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJoaWdobGlnaHRSdWxlIiwgSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5yZXNvdXJjZVR5cGUoYnl0ZXMpKQogICAgICAgIHZhbCBlcnJvciA9IGFzc2VydFRocm93cyhIaWdobGlnaHRQYWNrYWdlUGFyc2VyLkVuY3J5cHRlZFBhY2thZ2VFeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5wYXJzZShieXRlcykKICAgICAgICB9CiAgICAgICAgYXNzZXJ0VHJ1ZShlcnJvci5tZXNzYWdlLm9yRW1wdHkoKS5jb250YWlucygiQUVTLTI1Ni1HQ00iKSkKICAgICAgICBhc3NlcnRUcnVlKGVycm9yLm1lc3NhZ2Uub3JFbXB0eSgpLmNvbnRhaW5zKCLkuI3ku6PooajkvaDmiJbop4TliJnkvZzogIXorr7nva7kuoblr4bnoIEiKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gbmV3ZXJDb250YWluZXJXaXRob3V0QWxnb3JpdGhtSXNOb3RBc3N1bWVkVG9CZUVuY3J5cHRlZCgpIHsKICAgICAgICB2YWwgYnl0ZXMgPSBjb250YWluZXIoIiIieyJyZXNvdXJjZVR5cGUiOiJoaWdobGlnaHRSdWxlIiwiY29udGFpbmVyTW9kZSI6InJlZWRlblByaXZhdGUifSIiIikKICAgICAgICBhc3NlcnRFcXVhbHMoImhpZ2hsaWdodFJ1bGUiLCBIaWdobGlnaHRQYWNrYWdlUGFyc2VyLnJlc291cmNlVHlwZShieXRlcykpCiAgICAgICAgdmFsIGVycm9yID0gYXNzZXJ0VGhyb3dzKElsbGVnYWxTdGF0ZUV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyBIaWdobGlnaHRQYWNrYWdlUGFyc2VyLnBhcnNlKGJ5dGVzKSB9CiAgICAgICAgYXNzZXJ0RmFsc2UoZXJyb3IubWVzc2FnZS5vckVtcHR5KCkuY29udGFpbnMoIuWKoOWvhiIpKQogICAgfQoKICAgIEBUZXN0IGZ1biB0cnVuY2F0ZWRDb250YWluZXJIZWFkZXJDYW5ub3RNYXNxdWVyYWRlQXNSZWFkYWJsZVBhY2thZ2UoKSB7CiAgICAgICAgdmFsIGJ5dGVzID0gYnl0ZUFycmF5T2YoODIsIDY5LCA2OCwgMTYsIDEyNywgMTI3LCAxMjcsIDEyNykKICAgICAgICBhc3NlcnROdWxsKEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIucmVzb3VyY2VUeXBlKGJ5dGVzKSkKICAgICAgICB2YWwgZXJyb3IgPSBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIucGFyc2UoYnl0ZXMpIH0KICAgICAgICBhc3NlcnRGYWxzZShlcnJvciBpcyBIaWdobGlnaHRQYWNrYWdlUGFyc2VyLkVuY3J5cHRlZFBhY2thZ2VFeGNlcHRpb24pCiAgICAgICAgYXNzZXJ0VHJ1ZShlcnJvci5tZXNzYWdlLm9yRW1wdHkoKS5jb250YWlucygi5paH5Lu25aS0IikpCiAgICB9CgogICAgQFRlc3QgZnVuIHRydW5jYXRlZEVuY3J5cHRlZFBheWxvYWRSZXBvcnRzRGFtYWdlQmVmb3JlQ29tcGF0aWJpbGl0eSgpIHsKICAgICAgICB2YWwgZXJyb3IgPSBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7CiAgICAgICAgICAgIEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIucGFyc2UoY29udGFpbmVyKGVuY3J5cHRlZEhlYWRlciwgQnl0ZUFycmF5KDIpKSkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0RmFsc2UoZXJyb3IgaXMgSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5FbmNyeXB0ZWRQYWNrYWdlRXhjZXB0aW9uKQogICAgICAgIGFzc2VydFRydWUoZXJyb3IubWVzc2FnZS5vckVtcHR5KCkuY29udGFpbnMoIuWGheWuueS4jeWujOaVtCIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBpbnZhbGlkTm9uY2VSZXBvcnRzSW52YWxpZFBhcmFtZXRlcnNCZWZvcmVDb21wYXRpYmlsaXR5KCkgewogICAgICAgIHZhbCBlcnJvciA9IGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5wYXJzZShjb250YWluZXIoZW5jcnlwdGVkSGVhZGVyLnJlcGxhY2UoIjdqUnI5WVRPQS9uWXFjYWQiLCAibm90LWJhc2U2NCIpKSkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0RmFsc2UoZXJyb3IgaXMgSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5FbmNyeXB0ZWRQYWNrYWdlRXhjZXB0aW9uKQogICAgICAgIGFzc2VydFRydWUoZXJyb3IubWVzc2FnZS5vckVtcHR5KCkuY29udGFpbnMoIuWPguaVsCIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBlbmNyeXB0ZWRUaGVtZUlzTm90VHJlYXRlZEFzQUhpZ2hsaWdodEZpbGUoKSB7CiAgICAgICAgdmFsIGJ5dGVzID0gY29udGFpbmVyKGVuY3J5cHRlZEhlYWRlci5yZXBsYWNlKCJoaWdobGlnaHRSdWxlIiwgInRoZW1lIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJ0aGVtZSIsIEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIucmVzb3VyY2VUeXBlKGJ5dGVzKSkKICAgICAgICB2YWwgZXJyb3IgPSBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIucGFyc2UoYnl0ZXMpIH0KICAgICAgICBhc3NlcnRGYWxzZShlcnJvciBpcyBIaWdobGlnaHRQYWNrYWdlUGFyc2VyLkVuY3J5cHRlZFBhY2thZ2VFeGNlcHRpb24pCiAgICAgICAgYXNzZXJ0VHJ1ZShlcnJvci5tZXNzYWdlLm9yRW1wdHkoKS5jb250YWlucygi5LiN5piv6auY5Lqu6KeE5YiZIikpCiAgICB9CgogICAgQFRlc3QgZnVuIHJlamVjdHNDb3JydXB0Q29tcHJlc3Npb25BbmRVbnN1cHBvcnRlZFZlcnNpb25zKCkgewogICAgICAgIGFzc2VydFRocm93cyhFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5wYXJzZShieXRlQXJyYXlPZig4MiwgNjksIDY4LCAxLCAxLCAyKSkgfQogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsU3RhdGVFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5wYXJzZShieXRlQXJyYXlPZig4MiwgNjksIDY4LCA5KSkgfQogICAgfQoKICAgIEBUZXN0IGZ1biByZWFkTGltaXRzQ291bnRBY3R1YWxEZWNvbXByZXNzZWRCeXRlcygpIHsKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7CiAgICAgICAgICAgIEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIucmVhZExpbWl0ZWQoQnl0ZUFycmF5SW5wdXRTdHJlYW0oQnl0ZUFycmF5KDEwMjUpKSwgMTAyNCkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKDEwMjQsIEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIucmVhZExpbWl0ZWQoQnl0ZUFycmF5SW5wdXRTdHJlYW0oQnl0ZUFycmF5KDEwMjQpKSwgMTAyNCkuc2l6ZSkKICAgIH0KCiAgICBAVGVzdCBmdW4gcHJlc2VydmVzU2NvcGVUaXRsZUFuZERpc2FibGVkRmxhZ3MoKSB7CiAgICAgICAgdmFsIHJ1bGUgPSAiIiJ7Im5hbWUiOiLmoIfpopgiLCJrZXl3b3JkIjoiIiwiZW5hYmxlZCI6ZmFsc2UsImdsb2JhbCI6ZmFsc2UsImJvb2tJZCI6IlJFRURFTi1JRCIsInRhcmdldCI6InRpdGxlIiwiaXNNdWx0aWxpbmUiOnRydWUsImFwcGx5VG9TdHlsZWRCb29rcyI6ZmFsc2UsImdyb3VwTmFtZSI6IuWIhue7hCIsInN0eWxlVHlwZSI6ImJhY2tncm91bmQiLCJzb3J0T3JkZXIiOjIzfSIiIgogICAgICAgIHZhbCBwYXJzZWQgPSBIaWdobGlnaHRQYWNrYWdlUGFyc2VyLnBhcnNlKHJlZChwYWNrKHJ1bGUpKSwgImxlZ2Fkby1ib29rIikucnVsZXMuc2luZ2xlKCkKICAgICAgICBhc3NlcnRFcXVhbHMoImxlZ2Fkby1ib29rIiwgcGFyc2VkLmJvb2tVcmwpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJSRUVERU4tSUQiLCBwYXJzZWQuc291cmNlQm9va0lkKQogICAgICAgIGFzc2VydFRydWUocGFyc2VkLnRpdGxlT25seSkKICAgICAgICBhc3NlcnRUcnVlKHBhcnNlZC5pc011bHRpbGluZSkKICAgICAgICBhc3NlcnRGYWxzZShwYXJzZWQuZW5hYmxlZCkKICAgICAgICBhc3NlcnRGYWxzZShwYXJzZWQuZ2xvYmFsKQogICAgICAgIGFzc2VydEZhbHNlKHBhcnNlZC5hcHBseVRvU3R5bGVkQm9va3MpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIzLCBwYXJzZWQuc29ydE9yZGVyKQogICAgfQoKICAgIEBUZXN0IGZ1biB1bmJvdW5kRm9yZWlnbkJvb2tOZXZlckJlY29tZXNHbG9iYWwoKSB7CiAgICAgICAgdmFsIG9iamVjdFZhbHVlID0gSnNvblBhcnNlci5wYXJzZVN0cmluZyhiYXNpYykuYXNKc29uT2JqZWN0LmFwcGx5IHsgYWRkUHJvcGVydHkoImdsb2JhbCIsIGZhbHNlKTsgYWRkUHJvcGVydHkoImJvb2tJZCIsICJmb3JlaWduIikgfQogICAgICAgIHZhbCBydWxlID0gSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5wYXJzZShvYmplY3RWYWx1ZS50b1N0cmluZygpLnRvQnl0ZUFycmF5KCkpLnJ1bGVzLnNpbmdsZSgpCiAgICAgICAgYXNzZXJ0TnVsbChydWxlLmJvb2tVcmwpCiAgICAgICAgYXNzZXJ0RmFsc2UocnVsZS5hcHBsaWVzVG8oImZvcmVpZ24iLCBmYWxzZSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShydWxlLmltcG9ydFdhcm5pbmcuY29udGFpbnMoIue7keWumiIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBvbmVEaXNhYmxlZEludmFsaWRFeHByZXNzaW9uRG9lc05vdERpc2NhcmRPdGhlclJ1bGVzKCkgewogICAgICAgIHZhbCBpbnZhbGlkID0gIiIieyJuYW1lIjoi5Z2P6KGo6L6+5byPIiwia2V5d29yZCI6IigiLCJpc1JlZ2V4Ijp0cnVlLCJlbmFibGVkIjpmYWxzZSwic3R5bGVUeXBlIjoidGV4dENvbG9yIn0iIiIKICAgICAgICB2YWwgcmVzdWx0ID0gSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5wYXJzZShyZWQocGFjayhiYXNpYyArICIsIiArIGludmFsaWQgKyAiLDUiKSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHJlc3VsdC5ydWxlcy5zaXplKQogICAgICAgIGFzc2VydEZhbHNlKHJlc3VsdC5ydWxlcy5sYXN0KCkuZW5hYmxlZCkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC53YXJuaW5ncy5hbnkgeyBpdC5jb250YWlucygi6KGo6L6+5byPIikgfSkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC53YXJuaW5ncy5hbnkgeyBpdC5jb250YWlucygi56ysIDMg5p2hIikgfSkKICAgIH0KCiAgICBAVGVzdCBmdW4gaW52YWxpZEltYWdlS2VlcHNUZXh0UnVsZUFuZEV4cGxhaW5zRmFsbGJhY2soKSB7CiAgICAgICAgdmFsIG9iaiA9IEpzb25QYXJzZXIucGFyc2VTdHJpbmcoYmFzaWMpLmFzSnNvbk9iamVjdC5hcHBseSB7IGFkZFByb3BlcnR5KCJiYWNrZ3JvdW5kSW1hZ2VEYXRhIiwgIm5vdCBhbiBpbWFnZSIpIH0KICAgICAgICB2YWwgcmVzdWx0ID0gSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5wYXJzZShvYmoudG9TdHJpbmcoKS50b0J5dGVBcnJheSgpKQogICAgICAgIGFzc2VydEVxdWFscygxLCByZXN1bHQucnVsZXMuc2l6ZSkKICAgICAgICBhc3NlcnROdWxsKHJlc3VsdC5ydWxlcy5zaW5nbGUoKS5hc3NldCkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC53YXJuaW5ncy5hbnkgeyBpdC5jb250YWlucygi6IOM5pmv5Zu+54mHIikgfSkKICAgIH0KCiAgICBAVGVzdCBmdW4gY29tcHJlc3NlZFBuZ1JvdW5kVHJpcHNXaXRob3V0S2VlcGluZ0Jhc2U2NEluUnVsZUluZGV4KCkgewogICAgICAgIHZhbCBwbmcgPSBCYXNlNjQuZ2V0RGVjb2RlcigpLmRlY29kZSgiaVZCT1J3MEtHZ29BQUFBTlNVaEVVZ0FBQUFFQUFBQUJDQVFBQUFDMUhBd0NBQUFBQzBsRVFWUjQybVA4L3g4QUF3TUNBTythRGVjQUFBQUFTVVZPUks1Q1lJST0iKQogICAgICAgIHZhbCBneiA9IEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpLmFsc28geyBvdXQgLT4gR1pJUE91dHB1dFN0cmVhbShvdXQpLnVzZSB7IGl0LndyaXRlKHBuZykgfSB9LnRvQnl0ZUFycmF5KCkKICAgICAgICB2YWwgb2JqID0gSnNvblBhcnNlci5wYXJzZVN0cmluZyhiYXNpYykuYXNKc29uT2JqZWN0LmFwcGx5IHsKICAgICAgICAgICAgYWRkUHJvcGVydHkoImJhY2tncm91bmRJbWFnZURhdGEiLCBCYXNlNjQuZ2V0RW5jb2RlcigpLmVuY29kZVRvU3RyaW5nKGd6KSkKICAgICAgICB9CiAgICAgICAgdmFsIHJlc3VsdCA9IEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIucGFyc2UocmVkKHBhY2sob2JqLnRvU3RyaW5nKCkpKSkKICAgICAgICB2YWwgcnVsZSA9IHJlc3VsdC5ydWxlcy5zaW5nbGUoKQogICAgICAgIGFzc2VydEVxdWFscygxLCBydWxlLmltYWdlV2lkdGgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHJ1bGUuaW1hZ2VIZWlnaHQpCiAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMocG5nLCByZXN1bHQuYXNzZXRzLmdldFZhbHVlKHJ1bGUuYXNzZXQhISkpCiAgICAgICAgdmFsIGV4cG9ydGVkID0gSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5leHBvcnQocmVzdWx0LnJ1bGVzKSB7IHJlc3VsdC5hc3NldHNbaXRdIH0KICAgICAgICB2YWwgYWdhaW4gPSBIaWdobGlnaHRQYWNrYWdlUGFyc2VyLnBhcnNlKGV4cG9ydGVkKQogICAgICAgIGFzc2VydEVxdWFscyhydWxlLmFzc2V0LCBhZ2Fpbi5ydWxlcy5zaW5nbGUoKS5hc3NldCkKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhwbmcsIGFnYWluLmFzc2V0cy5nZXRWYWx1ZShydWxlLmFzc2V0KSkKICAgIH0KCiAgICBAVGVzdCBmdW4gbWlzc2luZ0ZvbnRJc1ByZXNlcnZlZFdpdGhDbGVhckZhbGxiYWNrTm90aWNlKCkgewogICAgICAgIHZhbCBvYmogPSBKc29uUGFyc2VyLnBhcnNlU3RyaW5nKGJhc2ljKS5hc0pzb25PYmplY3QuYXBwbHkgewogICAgICAgICAgICBhZGRQcm9wZXJ0eSgic3R5bGVDc3NUZXh0IiwgImZvbnQtZmFtaWx5OiBcInJlZWRlbi1mb250OkhBU0hcIjsiKQogICAgICAgIH0KICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIucGFyc2Uob2JqLnRvU3RyaW5nKCkudG9CeXRlQXJyYXkoKSkucnVsZXMuc2luZ2xlKCkKICAgICAgICBhc3NlcnRUcnVlKHJ1bGUuc3R5bGVDc3NUZXh0LmNvbnRhaW5zKCJyZWVkZW4tZm9udDpIQVNIIikpCiAgICAgICAgYXNzZXJ0VHJ1ZShydWxlLmltcG9ydFdhcm5pbmcuY29udGFpbnMoIuW9k+WJjemYheivu+Wtl+S9kyIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBleHBvcnRSZWZ1c2VzTWlzc2luZ09yRGFtYWdlZEFydHdvcmtJbnN0ZWFkT2ZTaWxlbnRseURyb3BwaW5nSXQoKSB7CiAgICAgICAgdmFsIHBuZyA9IEJhc2U2NC5nZXREZWNvZGVyKCkuZGVjb2RlKCJpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBQUVBQUFBQkNBUUFBQUMxSEF3Q0FBQUFDMGxFUVZSNDJtUDgveDhBQXdNQ0FPK2FEZWNBQUFBQVNVVk9SSzVDWUlJPSIpCiAgICAgICAgdmFsIHJ1bGUgPSBIaWdobGlnaHRSdWxlKG5hbWUgPSAi5rCU5rOhIiwga2V5d29yZCA9ICLmloflrZciLCBhc3NldCA9IEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIuc2hhMjU2KHBuZykpCiAgICAgICAgdmFsIG1pc3NpbmcgPSBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7CiAgICAgICAgICAgIEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIuZXhwb3J0KGxpc3RPZihydWxlKSkgeyBudWxsIH0KICAgICAgICB9CiAgICAgICAgYXNzZXJ0VHJ1ZShtaXNzaW5nLm1lc3NhZ2Uub3JFbXB0eSgpLmNvbnRhaW5zKCLlm77niYfnvLrlpLEiKSkKICAgICAgICB2YWwgZGFtYWdlZCA9IGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5leHBvcnQobGlzdE9mKHJ1bGUpKSB7IHBuZy5jb3B5T2YoKS5hcHBseSB7IHRoaXNbbGFzdEluZGV4XSA9IDAgfSB9CiAgICAgICAgfQogICAgICAgIGFzc2VydFRydWUoZGFtYWdlZC5tZXNzYWdlLm9yRW1wdHkoKS5jb250YWlucygi5Zu+54mH5o2f5Z2PIikpCiAgICB9CgogICAgQFRlc3QgZnVuIGV4cG9ydEVuZm9yY2VzVGhlU2FtZVJ1bGVDb3VudEFuZFV0ZjhCdWRnZXRBc0ltcG9ydCgpIHsKICAgICAgICB2YWwgcnVsZSA9IEhpZ2hsaWdodFJ1bGUoa2V5d29yZCA9ICLmloflrZciLCBzdHlsZUNzc1RleHQgPSAi55SyIi5yZXBlYXQoMzI3NjgpKQogICAgICAgIHZhbCB0b29NYW55ID0gYXNzZXJ0VGhyb3dzKElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgewogICAgICAgICAgICBIaWdobGlnaHRQYWNrYWdlUGFyc2VyLmV4cG9ydChMaXN0KEhpZ2hsaWdodFBhY2thZ2VQYXJzZXIuTUFYX1JVTEVTICsgMSkgeyBydWxlIH0pIHsgbnVsbCB9CiAgICAgICAgfQogICAgICAgIGFzc2VydFRydWUodG9vTWFueS5tZXNzYWdlLm9yRW1wdHkoKS5jb250YWlucygi5YiG5om55a+85Ye6IikpCiAgICAgICAgLy8gVGhpcyBjb21wcmVzc2VzIHRvIGZhciBsZXNzIHRoYW4gMjQgTWlCLCBidXQgaXRzIGRlY29kZWQgVVRGLTggZXhjZWVkcwogICAgICAgIC8vIDQ4IE1pQi4gSXQgbXVzdCBmYWlsIGJlZm9yZSBwcm9kdWNpbmcgYSBwYWNrYWdlIHRoZSBpbXBvcnRlciByZWplY3RzLgogICAgICAgIHZhbCB0b29MYXJnZSA9IGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgSGlnaGxpZ2h0UGFja2FnZVBhcnNlci5leHBvcnQoTGlzdCg2MDApIHsgcnVsZSB9KSB7IG51bGwgfQogICAgICAgIH0KICAgICAgICBhc3NlcnRUcnVlKHRvb0xhcmdlLm1lc3NhZ2Uub3JFbXB0eSgpLmNvbnRhaW5zKCLliIbmibnlr7zlh7oiKSkKICAgIH0KfQo=
+package io.legado.app.help.book.highlight
+
+import com.google.gson.JsonParser
+import org.junit.Assert.*
+import org.junit.Test
+import java.io.ByteArrayInputStream
+import java.io.ByteArrayOutputStream
+import java.nio.ByteBuffer
+import java.util.Base64
+import java.util.zip.GZIPOutputStream
+
+class HighlightPackageParserTest {
+    private fun red(json: String): ByteArray = ByteArrayOutputStream().also { output ->
+        output.write(byteArrayOf(82, 69, 68, 1))
+        GZIPOutputStream(output).use { it.write(json.toByteArray()) }
+    }.toByteArray()
+    private val basic = """{"name":"「」上色","keyword":"「([^」]*)」","isRegex":true,"enabled":true,"global":true,"styleType":"textColor","styleColorType":"teal"}"""
+    private fun pack(rule: String = basic) = """{"version":1,"type":"highlightRule","data":[""" + rule + "]}"
+    private fun container(metadata: String, payload: ByteArray = ByteArray(17)): ByteArray {
+        val header = metadata.toByteArray()
+        return byteArrayOf(82, 69, 68, 16) + ByteBuffer.allocate(4).putInt(header.size).array() + header + payload
+    }
+    private val encryptedHeader = """{"version":2,"resourceType":"highlightRule","payloadType":"directory","containerMode":"reedenPrivate","algorithm":"aes-256-gcm-manifest","assetMode":"plain-sequential","manifestLength":17,"manifestNonce":"7jRr9YTOA/nYqcad","createdBy":"reeden"}"""
+
+    @Test fun readsLegacyGzipEnvelope() {
+        val result = HighlightPackageParser.parse(red(pack()))
+        assertEquals("「」上色", result.rules.single().name)
+        assertEquals("teal", result.rules.single().styleColorType)
+        assertTrue(result.rules.single().isRegex)
+        assertTrue(result.warnings.isEmpty())
+    }
+
+    @Test fun readsJsonEnvelopeArrayAndSingleObject() {
+        for (input in listOf(pack(), "[" + basic + "]", basic, "\uFEFF" + pack())) {
+            assertEquals("「」上色", HighlightPackageParser.parse(input.toByteArray()).rules.single().name)
+        }
+    }
+
+    @Test fun routesHighlightWithoutHijackingThemesOrReplacementRules() {
+        assertEquals("highlightRule", HighlightPackageParser.resourceType(red(pack())))
+        assertEquals("theme", HighlightPackageParser.resourceType(red("""{"type":"theme","data":[]}""")))
+        assertEquals("purifyRule", HighlightPackageParser.resourceType(red("""{"type":"purifyRule","data":[]}""")))
+        assertNull(HighlightPackageParser.resourceType(byteArrayOf(0, 1, 2)))
+    }
+
+    @Test fun rejectsReplacementPackage() {
+        assertThrows(IllegalStateException::class.java) {
+            HighlightPackageParser.parse(red("""{"type":"purifyRule","data":[]}"""))
+        }
+    }
+
+    @Test fun reportsEncryptionDeclaredByTheFileWithoutAssumingAPassword() {
+        val bytes = container(encryptedHeader)
+        assertEquals("highlightRule", HighlightPackageParser.resourceType(bytes))
+        val error = assertThrows(HighlightPackageParser.EncryptedPackageException::class.java) {
+            HighlightPackageParser.parse(bytes)
+        }
+        assertTrue(error.message.orEmpty().contains("AES-256-GCM"))
+        assertTrue(error.message.orEmpty().contains("不代表你或规则作者设置了密码"))
+    }
+
+    @Test fun newerContainerWithoutAlgorithmIsNotAssumedToBeEncrypted() {
+        val bytes = container("""{"resourceType":"highlightRule","containerMode":"reedenPrivate"}""")
+        assertEquals("highlightRule", HighlightPackageParser.resourceType(bytes))
+        val error = assertThrows(IllegalStateException::class.java) { HighlightPackageParser.parse(bytes) }
+        assertFalse(error.message.orEmpty().contains("加密"))
+    }
+
+    @Test fun truncatedContainerHeaderCannotMasqueradeAsReadablePackage() {
+        val bytes = byteArrayOf(82, 69, 68, 16, 127, 127, 127, 127)
+        assertNull(HighlightPackageParser.resourceType(bytes))
+        val error = assertThrows(IllegalArgumentException::class.java) { HighlightPackageParser.parse(bytes) }
+        assertFalse(error is HighlightPackageParser.EncryptedPackageException)
+        assertTrue(error.message.orEmpty().contains("文件头"))
+    }
+
+    @Test fun truncatedEncryptedPayloadReportsDamageBeforeCompatibility() {
+        val error = assertThrows(IllegalArgumentException::class.java) {
+            HighlightPackageParser.parse(container(encryptedHeader, ByteArray(2)))
+        }
+        assertFalse(error is HighlightPackageParser.EncryptedPackageException)
+        assertTrue(error.message.orEmpty().contains("内容不完整"))
+    }
+
+    @Test fun invalidNonceReportsInvalidParametersBeforeCompatibility() {
+        val error = assertThrows(IllegalArgumentException::class.java) {
+            HighlightPackageParser.parse(container(encryptedHeader.replace("7jRr9YTOA/nYqcad", "not-base64")))
+        }
+        assertFalse(error is HighlightPackageParser.EncryptedPackageException)
+        assertTrue(error.message.orEmpty().contains("参数"))
+    }
+
+    @Test fun encryptedThemeIsNotTreatedAsAHighlightFile() {
+        val bytes = container(encryptedHeader.replace("highlightRule", "theme"))
+        assertEquals("theme", HighlightPackageParser.resourceType(bytes))
+        val error = assertThrows(IllegalArgumentException::class.java) { HighlightPackageParser.parse(bytes) }
+        assertFalse(error is HighlightPackageParser.EncryptedPackageException)
+        assertTrue(error.message.orEmpty().contains("不是高亮规则"))
+    }
+
+    @Test fun rejectsCorruptCompressionAndUnsupportedVersions() {
+        assertThrows(Exception::class.java) { HighlightPackageParser.parse(byteArrayOf(82, 69, 68, 1, 1, 2)) }
+        assertThrows(IllegalStateException::class.java) { HighlightPackageParser.parse(byteArrayOf(82, 69, 68, 9)) }
+    }
+
+    @Test fun readLimitsCountActualDecompressedBytes() {
+        assertThrows(IllegalArgumentException::class.java) {
+            HighlightPackageParser.readLimited(ByteArrayInputStream(ByteArray(1025)), 1024)
+        }
+        assertEquals(1024, HighlightPackageParser.readLimited(ByteArrayInputStream(ByteArray(1024)), 1024).size)
+    }
+
+    @Test fun preservesScopeTitleAndDisabledFlags() {
+        val rule = """{"name":"标题","keyword":"","enabled":false,"global":false,"bookId":"REEDEN-ID","target":"title","isMultiline":true,"applyToStyledBooks":false,"groupName":"分组","styleType":"background","sortOrder":23}"""
+        val parsed = HighlightPackageParser.parse(red(pack(rule)), "legado-book").rules.single()
+        assertEquals("legado-book", parsed.bookUrl)
+        assertEquals("REEDEN-ID", parsed.sourceBookId)
+        assertTrue(parsed.titleOnly)
+        assertTrue(parsed.isMultiline)
+        assertFalse(parsed.enabled)
+        assertFalse(parsed.global)
+        assertFalse(parsed.applyToStyledBooks)
+        assertEquals(23, parsed.sortOrder)
+    }
+
+    @Test fun unboundForeignBookNeverBecomesGlobal() {
+        val objectValue = JsonParser.parseString(basic).asJsonObject.apply { addProperty("global", false); addProperty("bookId", "foreign") }
+        val rule = HighlightPackageParser.parse(objectValue.toString().toByteArray()).rules.single()
+        assertNull(rule.bookUrl)
+        assertFalse(rule.appliesTo("foreign", false))
+        assertTrue(rule.importWarning.contains("绑定"))
+    }
+
+    @Test fun oneDisabledInvalidExpressionDoesNotDiscardOtherRules() {
+        val invalid = """{"name":"坏表达式","keyword":"(","isRegex":true,"enabled":false,"styleType":"textColor"}"""
+        val result = HighlightPackageParser.parse(red(pack(basic + "," + invalid + ",5")))
+        assertEquals(2, result.rules.size)
+        assertFalse(result.rules.last().enabled)
+        assertTrue(result.warnings.any { it.contains("表达式") })
+        assertTrue(result.warnings.any { it.contains("第 3 条") })
+    }
+
+    @Test fun invalidImageKeepsTextRuleAndExplainsFallback() {
+        val obj = JsonParser.parseString(basic).asJsonObject.apply { addProperty("backgroundImageData", "not an image") }
+        val result = HighlightPackageParser.parse(obj.toString().toByteArray())
+        assertEquals(1, result.rules.size)
+        assertNull(result.rules.single().asset)
+        assertTrue(result.warnings.any { it.contains("背景图片") })
+    }
+
+    @Test fun compressedPngRoundTripsWithoutKeepingBase64InRuleIndex() {
+        val png = Base64.getDecoder().decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aDecAAAAASUVORK5CYII=")
+        val gz = ByteArrayOutputStream().also { out -> GZIPOutputStream(out).use { it.write(png) } }.toByteArray()
+        val obj = JsonParser.parseString(basic).asJsonObject.apply {
+            addProperty("backgroundImageData", Base64.getEncoder().encodeToString(gz))
+        }
+        val result = HighlightPackageParser.parse(red(pack(obj.toString())))
+        val rule = result.rules.single()
+        assertEquals(1, rule.imageWidth)
+        assertEquals(1, rule.imageHeight)
+        assertArrayEquals(png, result.assets.getValue(rule.asset!!))
+        val exported = HighlightPackageParser.export(result.rules) { result.assets[it] }
+        val again = HighlightPackageParser.parse(exported)
+        assertEquals(rule.asset, again.rules.single().asset)
+        assertArrayEquals(png, again.assets.getValue(rule.asset))
+    }
+
+    @Test fun missingFontIsPreservedWithClearFallbackNotice() {
+        val obj = JsonParser.parseString(basic).asJsonObject.apply {
+            addProperty("styleCssText", "font-family: \"reeden-font:HASH\";")
+        }
+        val rule = HighlightPackageParser.parse(obj.toString().toByteArray()).rules.single()
+        assertTrue(rule.styleCssText.contains("reeden-font:HASH"))
+        assertTrue(rule.importWarning.contains("当前阅读字体"))
+    }
+
+    @Test fun exportRefusesMissingOrDamagedArtworkInsteadOfSilentlyDroppingIt() {
+        val png = Base64.getDecoder().decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aDecAAAAASUVORK5CYII=")
+        val rule = HighlightRule(name = "气泡", keyword = "文字", asset = HighlightPackageParser.sha256(png))
+        val missing = assertThrows(IllegalArgumentException::class.java) {
+            HighlightPackageParser.export(listOf(rule)) { null }
+        }
+        assertTrue(missing.message.orEmpty().contains("图片缺失"))
+        val damaged = assertThrows(IllegalArgumentException::class.java) {
+            HighlightPackageParser.export(listOf(rule)) { png.copyOf().apply { this[lastIndex] = 0 } }
+        }
+        assertTrue(damaged.message.orEmpty().contains("图片损坏"))
+    }
+
+    @Test fun exportEnforcesTheSameRuleCountAndUtf8BudgetAsImport() {
+        val rule = HighlightRule(keyword = "文字", styleCssText = "甲".repeat(32768))
+        val tooMany = assertThrows(IllegalArgumentException::class.java) {
+            HighlightPackageParser.export(List(HighlightPackageParser.MAX_RULES + 1) { rule }) { null }
+        }
+        assertTrue(tooMany.message.orEmpty().contains("分批导出"))
+        // This compresses to far less than 24 MiB, but its decoded UTF-8 exceeds
+        // 48 MiB. It must fail before producing a package the importer rejects.
+        val tooLarge = assertThrows(IllegalArgumentException::class.java) {
+            HighlightPackageParser.export(List(600) { rule }) { null }
+        }
+        assertTrue(tooLarge.message.orEmpty().contains("分批导出"))
+    }
+}

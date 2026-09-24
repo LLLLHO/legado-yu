@@ -1,1 +1,35 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvZGUKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC53aWRnZXQuQXJyYXlBZGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgc3BsaXR0aWVzLnJlc291cmNlcy5jb2xvcgppbXBvcnQgamF2YS51dGlsLnJlZ2V4LlBhdHRlcm4KCnZhbCBsZWdhZG9QYXR0ZXJuOiBQYXR0ZXJuID0gUGF0dGVybi5jb21waWxlKCJcXHxcXHx8JiZ8JSV8QGpzOnxASnNvbjp8QGNzczp8QEB8QFhQYXRoOnxAd2VianM6IikKdmFsIGpzb25QYXR0ZXJuOiBQYXR0ZXJuID0gUGF0dGVybi5jb21waWxlKCJcIltBLVphLXowLTldKj9cIlxcOnxcInxcXHt8XFx9fFxcW3xcXF0iKQp2YWwgd3JhcFBhdHRlcm46IFBhdHRlcm4gPSBQYXR0ZXJuLmNvbXBpbGUoIlxcXFxuIikKdmFsIG9wZXJhdGlvblBhdHRlcm46IFBhdHRlcm4gPQogICAgUGF0dGVybi5jb21waWxlKCI6fD09fD58PHwhPXw+PXw8PXwtPnw9fCV8LXwtPXwlPXxcXCt8XFwtfFxcLT18XFwrPXxcXF58XFwmfFxcfDo6fFxcP3xcXCoiKQp2YWwganNQYXR0ZXJuOiBQYXR0ZXJuID0gUGF0dGVybi5jb21waWxlKCJcXGIoPzp2YXJ8bGV0fGNvbnN0KVxcYiIpCgpmdW4gQ29kZVZpZXcuYWRkTGVnYWRvUGF0dGVybigpIHsKICAgIGFkZFN5bnRheFBhdHRlcm4obGVnYWRvUGF0dGVybiwgYXBwQ3R4LmNvbG9yKFIuY29sb3IubWRfb3JhbmdlXzkwMCkpCn0KCmZ1biBDb2RlVmlldy5hZGRKc29uUGF0dGVybigpIHsKICAgIGFkZFN5bnRheFBhdHRlcm4oanNvblBhdHRlcm4sIGFwcEN0eC5jb2xvcihSLmNvbG9yLm1kX2JsdWVfODAwKSkKfQoKZnVuIENvZGVWaWV3LmFkZEpzUGF0dGVybigpIHsKICAgIGFkZFN5bnRheFBhdHRlcm4od3JhcFBhdHRlcm4sIGFwcEN0eC5jb2xvcihSLmNvbG9yLm1kX2JsdWVfZ3JleV81MDApKQogICAgYWRkU3ludGF4UGF0dGVybihvcGVyYXRpb25QYXR0ZXJuLCBhcHBDdHguY29sb3IoUi5jb2xvci5tZF9vcmFuZ2VfOTAwKSkKICAgIGFkZFN5bnRheFBhdHRlcm4oanNQYXR0ZXJuLCBhcHBDdHguY29sb3IoUi5jb2xvci5tZF9saWdodF9ibHVlXzYwMCkpCn0KCmZ1biBDb250ZXh0LmFycmF5QWRhcHRlcihrZXl3b3JkczogQXJyYXk8U3RyaW5nPik6IEFycmF5QWRhcHRlcjxTdHJpbmc+IHsKICAgIHJldHVybiBBcnJheUFkYXB0ZXIodGhpcywgUi5sYXlvdXQuaXRlbV8xbGluZV90ZXh0X2FuZF9kZWwsIFIuaWQudGV4dF92aWV3LCBrZXl3b3JkcykKfQ==
+@file:Suppress("unused")
+
+package io.legado.app.ui.widget.code
+
+import android.content.Context
+import android.widget.ArrayAdapter
+import io.legado.app.R
+import splitties.init.appCtx
+import splitties.resources.color
+import java.util.regex.Pattern
+
+val legadoPattern: Pattern = Pattern.compile("\\|\\||&&|%%|@js:|@Json:|@css:|@@|@XPath:|@webjs:")
+val jsonPattern: Pattern = Pattern.compile("\"[A-Za-z0-9]*?\"\\:|\"|\\{|\\}|\\[|\\]")
+val wrapPattern: Pattern = Pattern.compile("\\\\n")
+val operationPattern: Pattern =
+    Pattern.compile(":|==|>|<|!=|>=|<=|->|=|%|-|-=|%=|\\+|\\-|\\-=|\\+=|\\^|\\&|\\|::|\\?|\\*")
+val jsPattern: Pattern = Pattern.compile("\\b(?:var|let|const)\\b")
+
+fun CodeView.addLegadoPattern() {
+    addSyntaxPattern(legadoPattern, appCtx.color(R.color.md_orange_900))
+}
+
+fun CodeView.addJsonPattern() {
+    addSyntaxPattern(jsonPattern, appCtx.color(R.color.md_blue_800))
+}
+
+fun CodeView.addJsPattern() {
+    addSyntaxPattern(wrapPattern, appCtx.color(R.color.md_blue_grey_500))
+    addSyntaxPattern(operationPattern, appCtx.color(R.color.md_orange_900))
+    addSyntaxPattern(jsPattern, appCtx.color(R.color.md_light_blue_600))
+}
+
+fun Context.arrayAdapter(keywords: Array<String>): ArrayAdapter<String> {
+    return ArrayAdapter(this, R.layout.item_1line_text_and_del, R.id.text_view, keywords)
+}

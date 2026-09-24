@@ -1,1 +1,228 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLndlYkJvb2sKCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcENvbnN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tTb3VyY2VQYXJ0CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuU2VhcmNoQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5leGNlcHRpb24uTm9TdGFja1RyYWNlRXhjZXB0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnNlYXJjaC5TZWFyY2hTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRQcmVmQm9vbGVhbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5tYXBQYXJhbGxlbFNhZmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkV4ZWN1dG9yQ29yb3V0aW5lRGlzcGF0Y2hlcgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmFzQ29yb3V0aW5lRGlzcGF0Y2hlcgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmN1cnJlbnRDb3JvdXRpbmVDb250ZXh0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZW5zdXJlQWN0aXZlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5jYXRjaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuY29sbGVjdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmlyc3QKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm9uQ29tcGxldGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cub25FYWNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5vblN0YXJ0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aFRpbWVvdXQKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuRXhlY3V0b3JzCmltcG9ydCBrb3RsaW4ubWF0aC5taW4KCmNsYXNzIFNlYXJjaE1vZGVsKHByaXZhdGUgdmFsIHNjb3BlOiBDb3JvdXRpbmVTY29wZSwgcHJpdmF0ZSB2YWwgY2FsbEJhY2s6IENhbGxCYWNrKSB7CiAgICB2YWwgdGhyZWFkQ291bnQgPSBBcHBDb25maWcudGhyZWFkQ291bnQKICAgIHByaXZhdGUgdmFyIHNlYXJjaFBvb2w6IEV4ZWN1dG9yQ29yb3V0aW5lRGlzcGF0Y2hlcj8gPSBudWxsCiAgICBwcml2YXRlIHZhciBtU2VhcmNoSWQgPSAwTAogICAgcHJpdmF0ZSB2YXIgc2VhcmNoUGFnZSA9IDEKICAgIHByaXZhdGUgdmFyIHNlYXJjaEtleTogU3RyaW5nID0gIiIKICAgIHByaXZhdGUgdmFyIGJvb2tTb3VyY2VQYXJ0cyA9IGVtcHR5TGlzdDxCb29rU291cmNlUGFydD4oKQogICAgcHJpdmF0ZSB2YXIgc2VhcmNoQm9va3MgPSBhcnJheUxpc3RPZjxTZWFyY2hCb29rPigpCiAgICBwcml2YXRlIHZhciBzZWFyY2hKb2I6IEpvYj8gPSBudWxsCiAgICBwcml2YXRlIHZhciB3b3JraW5nU3RhdGUgPSBNdXRhYmxlU3RhdGVGbG93KHRydWUpCgoKICAgIHByaXZhdGUgZnVuIGluaXRTZWFyY2hQb29sKCkgewogICAgICAgIHNlYXJjaFBvb2w/LmNsb3NlKCkKICAgICAgICBzZWFyY2hQb29sID0gRXhlY3V0b3JzCiAgICAgICAgICAgIC5uZXdGaXhlZFRocmVhZFBvb2wobWluKHRocmVhZENvdW50LCBBcHBDb25zdC5NQVhfVEhSRUFEKSkuYXNDb3JvdXRpbmVEaXNwYXRjaGVyKCkKICAgIH0KCiAgICBmdW4gc2VhcmNoKHNlYXJjaElkOiBMb25nLCBrZXk6IFN0cmluZykgewogICAgICAgIGlmIChzZWFyY2hJZCAhPSBtU2VhcmNoSWQpIHsKICAgICAgICAgICAgaWYgKGtleS5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIHNlYXJjaEtleSA9IGtleQogICAgICAgICAgICBpZiAobVNlYXJjaElkICE9IDBMKSB7CiAgICAgICAgICAgICAgICBjbG9zZSgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgc2VhcmNoQm9va3MuY2xlYXIoKQogICAgICAgICAgICBib29rU291cmNlUGFydHMgPSBjYWxsQmFjay5nZXRTZWFyY2hTY29wZSgpLmdldEJvb2tTb3VyY2VQYXJ0cygpCiAgICAgICAgICAgIGlmIChib29rU291cmNlUGFydHMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBjYWxsQmFjay5vblNlYXJjaENhbmNlbChOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuWQr+eUqOS5pua6kOS4uuepuiIpKQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgbVNlYXJjaElkID0gc2VhcmNoSWQKICAgICAgICAgICAgc2VhcmNoUGFnZSA9IDEKICAgICAgICAgICAgaW5pdFNlYXJjaFBvb2woKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHNlYXJjaFBhZ2UrKwogICAgICAgIH0KICAgICAgICBzdGFydFNlYXJjaCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RhcnRTZWFyY2goKSB7CiAgICAgICAgdmFsIHByZWNpc2lvbiA9IGFwcEN0eC5nZXRQcmVmQm9vbGVhbihQcmVmZXJLZXkucHJlY2lzaW9uU2VhcmNoKQogICAgICAgIHZhciBoYXNNb3JlID0gZmFsc2UKICAgICAgICBzZWFyY2hKb2IgPSBzY29wZS5sYXVuY2goc2VhcmNoUG9vbCEhKSB7CiAgICAgICAgICAgIGZsb3cgewogICAgICAgICAgICAgICAgZm9yIChicyBpbiBib29rU291cmNlUGFydHMpIHsKICAgICAgICAgICAgICAgICAgICBicy5nZXRCb29rU291cmNlKCk/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgICAgIGVtaXQoaXQpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHdvcmtpbmdTdGF0ZS5maXJzdCB7IGl0IH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfS5vblN0YXJ0IHsKICAgICAgICAgICAgICAgIGNhbGxCYWNrLm9uU2VhcmNoU3RhcnQoKQogICAgICAgICAgICB9Lm1hcFBhcmFsbGVsU2FmZSh0aHJlYWRDb3VudCkgewogICAgICAgICAgICAgICAgd2l0aFRpbWVvdXQoMzAwMDBMKSB7CiAgICAgICAgICAgICAgICAgICAgV2ViQm9vay5zZWFyY2hCb29rQXdhaXQoCiAgICAgICAgICAgICAgICAgICAgICAgIGl0LCBzZWFyY2hLZXksIHNlYXJjaFBhZ2UsCiAgICAgICAgICAgICAgICAgICAgICAgIGZpbHRlciA9IHsgbmFtZSwgYXV0aG9yLCBraW5kIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAhcHJlY2lzaW9uIHx8IG5hbWUuY29udGFpbnMoc2VhcmNoS2V5KSB8fAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhdXRob3IuY29udGFpbnMoc2VhcmNoS2V5KSB8fAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBraW5kPy5jb250YWlucyhzZWFyY2hLZXkpID09IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfS5vbkVhY2ggeyBpdGVtcyAtPgogICAgICAgICAgICAgICAgZm9yIChib29rIGluIGl0ZW1zKSB7CiAgICAgICAgICAgICAgICAgICAgYm9vay5yZWxlYXNlSHRtbERhdGEoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaGFzTW9yZSA9IGhhc01vcmUgfHwgaXRlbXMuaXNOb3RFbXB0eSgpCiAgICAgICAgICAgICAgICBhcHBEYi5zZWFyY2hCb29rRGFvLmluc2VydCgqaXRlbXMudG9UeXBlZEFycmF5KCkpCiAgICAgICAgICAgICAgICBtZXJnZUl0ZW1zKGl0ZW1zLCBwcmVjaXNpb24pCiAgICAgICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgICAgICBjYWxsQmFjay5vblNlYXJjaFN1Y2Nlc3Moc2VhcmNoQm9va3MpCiAgICAgICAgICAgIH0ub25Db21wbGV0aW9uIHsKICAgICAgICAgICAgICAgIGlmIChpdCA9PSBudWxsKSBjYWxsQmFjay5vblNlYXJjaEZpbmlzaChzZWFyY2hCb29rcy5pc0VtcHR5KCksIGhhc01vcmUpCiAgICAgICAgICAgIH0uY2F0Y2ggewogICAgICAgICAgICAgICAgQXBwTG9nLnB1dCgi5Lmm5rqQ5pCc57Si5Ye66ZSZXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgICAgICAgICBjYWxsQmFjay5vblNlYXJjaENhbmNlbChpdCkKICAgICAgICAgICAgfS5jb2xsZWN0KCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBtZXJnZUl0ZW1zKG5ld0RhdGFTOiBMaXN0PFNlYXJjaEJvb2s+LCBwcmVjaXNpb246IEJvb2xlYW4pIHsKICAgICAgICBpZiAobmV3RGF0YVMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIHZhbCBjb3B5RGF0YSA9IEFycmF5TGlzdChzZWFyY2hCb29rcykKICAgICAgICAgICAgdmFsIGVxdWFsRGF0YSA9IGFycmF5TGlzdE9mPFNlYXJjaEJvb2s+KCkKICAgICAgICAgICAgdmFsIGNvbnRhaW5zRGF0YSA9IGFycmF5TGlzdE9mPFNlYXJjaEJvb2s+KCkKICAgICAgICAgICAgdmFsIHRhZ3NEYXRhID0gYXJyYXlMaXN0T2Y8U2VhcmNoQm9vaz4oKQogICAgICAgICAgICB2YWwgb3RoZXJEYXRhID0gYXJyYXlMaXN0T2Y8U2VhcmNoQm9vaz4oKQogICAgICAgICAgICBjb3B5RGF0YS5mb3JFYWNoIHsKICAgICAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgICAgIGlmIChpdC5uYW1lID09IHNlYXJjaEtleSB8fCBpdC5hdXRob3IgPT0gc2VhcmNoS2V5KSB7CiAgICAgICAgICAgICAgICAgICAgZXF1YWxEYXRhLmFkZChpdCkKICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAoaXQua2luZD8uY29udGFpbnMoc2VhcmNoS2V5KSA9PSB0cnVlKSB7CiAgICAgICAgICAgICAgICAgICAgdGFnc0RhdGEuYWRkKGl0KQogICAgICAgICAgICAgICAgfSBlbHNlIGlmIChpdC5uYW1lLmNvbnRhaW5zKHNlYXJjaEtleSkgfHwgaXQuYXV0aG9yLmNvbnRhaW5zKHNlYXJjaEtleSkpIHsKICAgICAgICAgICAgICAgICAgICBjb250YWluc0RhdGEuYWRkKGl0KQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBvdGhlckRhdGEuYWRkKGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIG5ld0RhdGFTLmZvckVhY2ggeyBuQm9vayAtPgogICAgICAgICAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgICAgICAgICAgaWYgKG5Cb29rLm5hbWUgPT0gc2VhcmNoS2V5IHx8IG5Cb29rLmF1dGhvciA9PSBzZWFyY2hLZXkpIHsKICAgICAgICAgICAgICAgICAgICB2YXIgaGFzU2FtZSA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgZXF1YWxEYXRhLmZvckVhY2ggeyBwQm9vayAtPgogICAgICAgICAgICAgICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChwQm9vay5uYW1lID09IG5Cb29rLm5hbWUgJiYgcEJvb2suYXV0aG9yID09IG5Cb29rLmF1dGhvcikgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcEJvb2suYWRkT3JpZ2luKG5Cb29rLm9yaWdpbikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGhhc1NhbWUgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaWYgKCFoYXNTYW1lKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGVxdWFsRGF0YS5hZGQobkJvb2spCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBlbHNlIGlmIChuQm9vay5raW5kPy5jb250YWlucyhzZWFyY2hLZXkpID09IHRydWUpIHsKICAgICAgICAgICAgICAgICAgICB2YXIgaGFzU2FtZSA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgdGFnc0RhdGEuZm9yRWFjaCB7IHBCb29rIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHBCb29rLm5hbWUgPT0gbkJvb2submFtZSAmJiBwQm9vay5hdXRob3IgPT0gbkJvb2suYXV0aG9yKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwQm9vay5hZGRPcmlnaW4obkJvb2sub3JpZ2luKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaGFzU2FtZSA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAoIWhhc1NhbWUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGFnc0RhdGEuYWRkKG5Cb29rKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAobkJvb2submFtZS5jb250YWlucyhzZWFyY2hLZXkpIHx8IG5Cb29rLmF1dGhvci5jb250YWlucyhzZWFyY2hLZXkpKSB7CiAgICAgICAgICAgICAgICAgICAgdmFyIGhhc1NhbWUgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgIGNvbnRhaW5zRGF0YS5mb3JFYWNoIHsgcEJvb2sgLT4KICAgICAgICAgICAgICAgICAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgICAgICAgICAgICAgICAgICBpZiAocEJvb2submFtZSA9PSBuQm9vay5uYW1lICYmIHBCb29rLmF1dGhvciA9PSBuQm9vay5hdXRob3IpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBCb29rLmFkZE9yaWdpbihuQm9vay5vcmlnaW4pCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBoYXNTYW1lID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmICghaGFzU2FtZSkgewogICAgICAgICAgICAgICAgICAgICAgICBjb250YWluc0RhdGEuYWRkKG5Cb29rKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAoIXByZWNpc2lvbikgewogICAgICAgICAgICAgICAgICAgIHZhciBoYXNTYW1lID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICBvdGhlckRhdGEuZm9yRWFjaCB7IHBCb29rIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHBCb29rLm5hbWUgPT0gbkJvb2submFtZSAmJiBwQm9vay5hdXRob3IgPT0gbkJvb2suYXV0aG9yKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwQm9vay5hZGRPcmlnaW4obkJvb2sub3JpZ2luKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaGFzU2FtZSA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAoIWhhc1NhbWUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgb3RoZXJEYXRhLmFkZChuQm9vaykKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgICAgICBlcXVhbERhdGEuc29ydEJ5RGVzY2VuZGluZyB7IGl0Lm9yaWdpbnMuc2l6ZSB9CiAgICAgICAgICAgIGVxdWFsRGF0YS5hZGRBbGwodGFnc0RhdGEuc29ydGVkQnlEZXNjZW5kaW5nIHsgaXQub3JpZ2lucy5zaXplIH0pCiAgICAgICAgICAgIGVxdWFsRGF0YS5hZGRBbGwoY29udGFpbnNEYXRhLnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0Lm9yaWdpbnMuc2l6ZSB9KQogICAgICAgICAgICBpZiAoIXByZWNpc2lvbikgewogICAgICAgICAgICAgICAgZXF1YWxEYXRhLmFkZEFsbChvdGhlckRhdGEpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgICAgICBzZWFyY2hCb29rcyA9IGVxdWFsRGF0YQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcGF1c2UoKSB7CiAgICAgICAgd29ya2luZ1N0YXRlLnZhbHVlID0gZmFsc2UKICAgIH0KCiAgICBmdW4gcmVzdW1lKCkgewogICAgICAgIHdvcmtpbmdTdGF0ZS52YWx1ZSA9IHRydWUKICAgIH0KCiAgICBmdW4gY2FuY2VsU2VhcmNoKCkgewogICAgICAgIGNsb3NlKCkKICAgICAgICBjYWxsQmFjay5vblNlYXJjaENhbmNlbCgpCiAgICB9CgogICAgZnVuIGNsb3NlKCkgewogICAgICAgIHNlYXJjaEpvYj8uY2FuY2VsKCkKICAgICAgICBzZWFyY2hQb29sPy5jbG9zZSgpCiAgICAgICAgc2VhcmNoUG9vbCA9IG51bGwKICAgICAgICBtU2VhcmNoSWQgPSAwTAogICAgfQoKICAgIGludGVyZmFjZSBDYWxsQmFjayB7CiAgICAgICAgZnVuIGdldFNlYXJjaFNjb3BlKCk6IFNlYXJjaFNjb3BlCiAgICAgICAgZnVuIG9uU2VhcmNoU3RhcnQoKQogICAgICAgIGZ1biBvblNlYXJjaFN1Y2Nlc3Moc2VhcmNoQm9va3M6IExpc3Q8U2VhcmNoQm9vaz4pCiAgICAgICAgZnVuIG9uU2VhcmNoRmluaXNoKGlzRW1wdHk6IEJvb2xlYW4sIGhhc01vcmU6IEJvb2xlYW4pCiAgICAgICAgZnVuIG9uU2VhcmNoQ2FuY2VsKGV4Y2VwdGlvbjogVGhyb3dhYmxlPyA9IG51bGwpCiAgICB9Cgp9Cg==
+package io.legado.app.model.webBook
+
+import io.legado.app.constant.AppConst
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.PreferKey
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BookSourcePart
+import io.legado.app.data.entities.SearchBook
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.config.AppConfig
+import io.legado.app.ui.book.search.SearchScope
+import io.legado.app.utils.getPrefBoolean
+import io.legado.app.utils.mapParallelSafe
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.ExecutorCoroutineDispatcher
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.asCoroutineDispatcher
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.collect
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.onCompletion
+import kotlinx.coroutines.flow.onEach
+import kotlinx.coroutines.flow.onStart
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withTimeout
+import splitties.init.appCtx
+import java.util.concurrent.Executors
+import kotlin.math.min
+
+class SearchModel(private val scope: CoroutineScope, private val callBack: CallBack) {
+    val threadCount = AppConfig.threadCount
+    private var searchPool: ExecutorCoroutineDispatcher? = null
+    private var mSearchId = 0L
+    private var searchPage = 1
+    private var searchKey: String = ""
+    private var bookSourceParts = emptyList<BookSourcePart>()
+    private var searchBooks = arrayListOf<SearchBook>()
+    private var searchJob: Job? = null
+    private var workingState = MutableStateFlow(true)
+
+
+    private fun initSearchPool() {
+        searchPool?.close()
+        searchPool = Executors
+            .newFixedThreadPool(min(threadCount, AppConst.MAX_THREAD)).asCoroutineDispatcher()
+    }
+
+    fun search(searchId: Long, key: String) {
+        if (searchId != mSearchId) {
+            if (key.isEmpty()) {
+                return
+            }
+            searchKey = key
+            if (mSearchId != 0L) {
+                close()
+            }
+            searchBooks.clear()
+            bookSourceParts = callBack.getSearchScope().getBookSourceParts()
+            if (bookSourceParts.isEmpty()) {
+                callBack.onSearchCancel(NoStackTraceException("启用书源为空"))
+                return
+            }
+            mSearchId = searchId
+            searchPage = 1
+            initSearchPool()
+        } else {
+            searchPage++
+        }
+        startSearch()
+    }
+
+    private fun startSearch() {
+        val precision = appCtx.getPrefBoolean(PreferKey.precisionSearch)
+        var hasMore = false
+        searchJob = scope.launch(searchPool!!) {
+            flow {
+                for (bs in bookSourceParts) {
+                    bs.getBookSource()?.let {
+                        emit(it)
+                    }
+                    workingState.first { it }
+                }
+            }.onStart {
+                callBack.onSearchStart()
+            }.mapParallelSafe(threadCount) {
+                withTimeout(30000L) {
+                    WebBook.searchBookAwait(
+                        it, searchKey, searchPage,
+                        filter = { name, author, kind ->
+                            !precision || name.contains(searchKey) ||
+                                    author.contains(searchKey) ||
+                                    kind?.contains(searchKey) == true
+                        })
+                }
+            }.onEach { items ->
+                for (book in items) {
+                    book.releaseHtmlData()
+                }
+                hasMore = hasMore || items.isNotEmpty()
+                appDb.searchBookDao.insert(*items.toTypedArray())
+                mergeItems(items, precision)
+                currentCoroutineContext().ensureActive()
+                callBack.onSearchSuccess(searchBooks)
+            }.onCompletion {
+                if (it == null) callBack.onSearchFinish(searchBooks.isEmpty(), hasMore)
+            }.catch {
+                AppLog.put("书源搜索出错\n${it.localizedMessage}", it)
+                callBack.onSearchCancel(it)
+            }.collect()
+        }
+    }
+
+    private suspend fun mergeItems(newDataS: List<SearchBook>, precision: Boolean) {
+        if (newDataS.isNotEmpty()) {
+            val copyData = ArrayList(searchBooks)
+            val equalData = arrayListOf<SearchBook>()
+            val containsData = arrayListOf<SearchBook>()
+            val tagsData = arrayListOf<SearchBook>()
+            val otherData = arrayListOf<SearchBook>()
+            copyData.forEach {
+                currentCoroutineContext().ensureActive()
+                if (it.name == searchKey || it.author == searchKey) {
+                    equalData.add(it)
+                } else if (it.kind?.contains(searchKey) == true) {
+                    tagsData.add(it)
+                } else if (it.name.contains(searchKey) || it.author.contains(searchKey)) {
+                    containsData.add(it)
+                } else {
+                    otherData.add(it)
+                }
+            }
+            newDataS.forEach { nBook ->
+                currentCoroutineContext().ensureActive()
+                if (nBook.name == searchKey || nBook.author == searchKey) {
+                    var hasSame = false
+                    equalData.forEach { pBook ->
+                        currentCoroutineContext().ensureActive()
+                        if (pBook.name == nBook.name && pBook.author == nBook.author) {
+                            pBook.addOrigin(nBook.origin)
+                            hasSame = true
+                        }
+                    }
+                    if (!hasSame) {
+                        equalData.add(nBook)
+                    }
+                } else if (nBook.kind?.contains(searchKey) == true) {
+                    var hasSame = false
+                    tagsData.forEach { pBook ->
+                        currentCoroutineContext().ensureActive()
+                        if (pBook.name == nBook.name && pBook.author == nBook.author) {
+                            pBook.addOrigin(nBook.origin)
+                            hasSame = true
+                        }
+                    }
+                    if (!hasSame) {
+                        tagsData.add(nBook)
+                    }
+                } else if (nBook.name.contains(searchKey) || nBook.author.contains(searchKey)) {
+                    var hasSame = false
+                    containsData.forEach { pBook ->
+                        currentCoroutineContext().ensureActive()
+                        if (pBook.name == nBook.name && pBook.author == nBook.author) {
+                            pBook.addOrigin(nBook.origin)
+                            hasSame = true
+                        }
+                    }
+                    if (!hasSame) {
+                        containsData.add(nBook)
+                    }
+                } else if (!precision) {
+                    var hasSame = false
+                    otherData.forEach { pBook ->
+                        currentCoroutineContext().ensureActive()
+                        if (pBook.name == nBook.name && pBook.author == nBook.author) {
+                            pBook.addOrigin(nBook.origin)
+                            hasSame = true
+                        }
+                    }
+                    if (!hasSame) {
+                        otherData.add(nBook)
+                    }
+                }
+            }
+            currentCoroutineContext().ensureActive()
+            equalData.sortByDescending { it.origins.size }
+            equalData.addAll(tagsData.sortedByDescending { it.origins.size })
+            equalData.addAll(containsData.sortedByDescending { it.origins.size })
+            if (!precision) {
+                equalData.addAll(otherData)
+            }
+            currentCoroutineContext().ensureActive()
+            searchBooks = equalData
+        }
+    }
+
+    fun pause() {
+        workingState.value = false
+    }
+
+    fun resume() {
+        workingState.value = true
+    }
+
+    fun cancelSearch() {
+        close()
+        callBack.onSearchCancel()
+    }
+
+    fun close() {
+        searchJob?.cancel()
+        searchPool?.close()
+        searchPool = null
+        mSearchId = 0L
+    }
+
+    interface CallBack {
+        fun getSearchScope(): SearchScope
+        fun onSearchStart()
+        fun onSearchSuccess(searchBooks: List<SearchBook>)
+        fun onSearchFinish(isEmpty: Boolean, hasMore: Boolean)
+        fun onSearchCancel(exception: Throwable? = null)
+    }
+
+}

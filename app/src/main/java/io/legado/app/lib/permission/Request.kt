@@ -1,1 +1,249 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wZXJtaXNzaW9uCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5jb250ZW50LnBtLlBhY2thZ2VNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLm9zLkVudmlyb25tZW50CmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLlN0cmluZ1JlcwppbXBvcnQgYW5kcm9pZHguY29yZS5hcHAuTm90aWZpY2F0aW9uTWFuYWdlckNvbXBhdAppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LkNvbnRleHRDb21wYXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhcnRBY3Rpdml0eQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBzcGxpdHRpZXMuc3lzdGVtc2VydmljZXMucG93ZXJNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLnByb3ZpZGVyLlNldHRpbmdzCgpAU3VwcHJlc3MoIk1lbWJlclZpc2liaWxpdHlDYW5CZVByaXZhdGUiKQppbnRlcm5hbCBjbGFzcyBSZXF1ZXN0IDogT25SZXF1ZXN0UGVybWlzc2lvbnNSZXN1bHRDYWxsYmFjayB7CgogICAgaW50ZXJuYWwgdmFsIHJlcXVlc3RUaW1lOiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgIHByaXZhdGUgdmFyIHJlcXVlc3RDb2RlOiBJbnQgPSBUWVBFX1JFUVVFU1RfUEVSTUlTU0lPTgogICAgcHJpdmF0ZSB2YXIgcGVybWlzc2lvbnM6IEFycmF5TGlzdDxTdHJpbmc+ID0gQXJyYXlMaXN0KCkKICAgIHByaXZhdGUgdmFyIGdyYW50ZWRDYWxsYmFjazogT25QZXJtaXNzaW9uc0dyYW50ZWRDYWxsYmFjaz8gPSBudWxsCiAgICBwcml2YXRlIHZhciBkZW5pZWRDYWxsYmFjazogT25QZXJtaXNzaW9uc0RlbmllZENhbGxiYWNrPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGVycm9yQ2FsbGJhY2s6IE9uRXJyb3JDYWxsYmFjaz8gPSBudWxsCiAgICBwcml2YXRlIHZhciByYXRpb25hbGU6IENoYXJTZXF1ZW5jZT8gPSBudWxsCgogICAgcHJpdmF0ZSB2YWwgZGVuaWVkUGVybWlzc2lvbnM6IEFycmF5PFN0cmluZz4/CiAgICAgICAgZ2V0KCkgewogICAgICAgICAgICByZXR1cm4gZ2V0RGVuaWVkUGVybWlzc2lvbnModGhpcy5wZXJtaXNzaW9ucy50b1R5cGVkQXJyYXkoKSkKICAgICAgICB9CgogICAgZnVuIGFkZFBlcm1pc3Npb25zKHZhcmFyZyBwZXJtaXNzaW9uczogU3RyaW5nKSB7CiAgICAgICAgdGhpcy5wZXJtaXNzaW9ucy5hZGRBbGwobGlzdE9mKCpwZXJtaXNzaW9ucykpCiAgICB9CgogICAgZnVuIHNldE9uR3JhbnRlZENhbGxiYWNrKGNhbGxiYWNrOiBPblBlcm1pc3Npb25zR3JhbnRlZENhbGxiYWNrKSB7CiAgICAgICAgZ3JhbnRlZENhbGxiYWNrID0gY2FsbGJhY2sKICAgIH0KCiAgICBmdW4gc2V0T25EZW5pZWRDYWxsYmFjayhjYWxsYmFjazogT25QZXJtaXNzaW9uc0RlbmllZENhbGxiYWNrKSB7CiAgICAgICAgZGVuaWVkQ2FsbGJhY2sgPSBjYWxsYmFjawogICAgfQoKICAgIGZ1biBzZXRPbkVycm9yQ2FsbEJhY2soY2FsbGJhY2s6IE9uRXJyb3JDYWxsYmFjaykgewogICAgICAgIGVycm9yQ2FsbGJhY2sgPSBjYWxsYmFjawogICAgfQoKICAgIGZ1biBzZXRSYXRpb25hbGUoQFN0cmluZ1JlcyByZXNJZDogSW50KSB7CiAgICAgICAgcmF0aW9uYWxlID0gYXBwQ3R4LmdldFN0cmluZyhyZXNJZCkKICAgIH0KCiAgICBmdW4gc2V0UmF0aW9uYWxlKHJhdGlvbmFsZTogQ2hhclNlcXVlbmNlKSB7CiAgICAgICAgdGhpcy5yYXRpb25hbGUgPSByYXRpb25hbGUKICAgIH0KCiAgICBAU3VwcHJlc3NMaW50KCJPYnNvbGV0ZVNka0ludCIpCiAgICBmdW4gc3RhcnQoKSB7CiAgICAgICAgUmVxdWVzdFBsdWdpbnMuc2V0T25SZXF1ZXN0UGVybWlzc2lvbnNDYWxsYmFjayh0aGlzKQoKICAgICAgICB2YWwgZGVuaWVkUGVybWlzc2lvbnMgPSBkZW5pZWRQZXJtaXNzaW9ucwogICAgICAgIHZhbCByYXRpb25hbGUgPSB0aGlzLnJhdGlvbmFsZQogICAgICAgIGlmIChkZW5pZWRQZXJtaXNzaW9ucyA9PSBudWxsKSB7CiAgICAgICAgICAgIG9uUGVybWlzc2lvbnNHcmFudGVkKCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlmIChyYXRpb25hbGUgPT0gbnVsbCkgewogICAgICAgICAgICBvblBlcm1pc3Npb25zRGVuaWVkKGRlbmllZFBlcm1pc3Npb25zKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA8IEJ1aWxkLlZFUlNJT05fQ09ERVMuTSkgewogICAgICAgICAgICB0b1NldHRpbmcoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGlmIChkZW5pZWRQZXJtaXNzaW9ucy5jb250YWlucyhQZXJtaXNzaW9ucy5TWVNURU1fQUxFUlRfV0lORE9XKSkgewogICAgICAgICAgICAgICAgdG9TeXN0ZW1BbGVydFdpbmRvd1NldHRpbmcoZGVuaWVkUGVybWlzc2lvbnMpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxzZSBpZiAoZGVuaWVkUGVybWlzc2lvbnMuY29udGFpbnMoUGVybWlzc2lvbnMuTUFOQUdFX0VYVEVSTkFMX1NUT1JBR0UpKSB7CiAgICAgICAgICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuUikgewogICAgICAgICAgICAgICAgICAgIHRvTWFuYWdlRmlsZVNldHRpbmcoZGVuaWVkUGVybWlzc2lvbnMpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSBpZiAoZGVuaWVkUGVybWlzc2lvbnMuY29udGFpbnMoUGVybWlzc2lvbnMuUE9TVF9OT1RJRklDQVRJT05TKSkgewogICAgICAgICAgICAgICAgdG9Ob3RpZmljYXRpb25TZXR0aW5nKGRlbmllZFBlcm1pc3Npb25zKQogICAgICAgICAgICB9IGVsc2UgaWYgKGRlbmllZFBlcm1pc3Npb25zLmNvbnRhaW5zKFBlcm1pc3Npb25zLlJFUVVFU1RfSUdOT1JFX0JBVFRFUllfT1BUSU1JWkFUSU9OUykpIHsKICAgICAgICAgICAgICAgIHRvSWdub3JlQmF0dGVyeVNldHRpbmcoZGVuaWVkUGVybWlzc2lvbnMpCiAgICAgICAgICAgIH0gZWxzZSBpZiAoZGVuaWVkUGVybWlzc2lvbnMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBhcHBDdHguc3RhcnRBY3Rpdml0eTxQZXJtaXNzaW9uQWN0aXZpdHk+IHsKICAgICAgICAgICAgICAgICAgICBwdXRFeHRyYShQZXJtaXNzaW9uQWN0aXZpdHkuS0VZX1JBVElPTkFMRSwgcmF0aW9uYWxlKQogICAgICAgICAgICAgICAgICAgIHB1dEV4dHJhKFBlcm1pc3Npb25BY3Rpdml0eS5LRVlfSU5QVVRfUkVRVUVTVF9UWVBFLCBUWVBFX1JFUVVFU1RfUEVSTUlTU0lPTikKICAgICAgICAgICAgICAgICAgICBwdXRFeHRyYShQZXJtaXNzaW9uQWN0aXZpdHkuS0VZX0lOUFVUX1BFUk1JU1NJT05TX0NPREUsIHJlcXVlc3RDb2RlKQogICAgICAgICAgICAgICAgICAgIHB1dEV4dHJhKFBlcm1pc3Npb25BY3Rpdml0eS5LRVlfSU5QVVRfUEVSTUlTU0lPTlMsIGRlbmllZFBlcm1pc3Npb25zKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBjbGVhcigpIHsKICAgICAgICBncmFudGVkQ2FsbGJhY2sgPSBudWxsCiAgICAgICAgZGVuaWVkQ2FsbGJhY2sgPSBudWxsCiAgICB9CgogICAgZnVuIGdldERlbmllZFBlcm1pc3Npb25zKHBlcm1pc3Npb25zOiBBcnJheTxTdHJpbmc+KTogQXJyYXk8U3RyaW5nPj8gewogICAgICAgIHZhbCBkZW5pZWRQZXJtaXNzaW9uTGlzdCA9IEFycmF5TGlzdDxTdHJpbmc+KCkKICAgICAgICBmb3IgKHBlcm1pc3Npb24gaW4gcGVybWlzc2lvbnMpIHsKICAgICAgICAgICAgd2hlbiAocGVybWlzc2lvbikgewogICAgICAgICAgICAgICAgUGVybWlzc2lvbnMuUE9TVF9OT1RJRklDQVRJT05TIC0+IHsKICAgICAgICAgICAgICAgICAgICBpZiAoIU5vdGlmaWNhdGlvbk1hbmFnZXJDb21wYXQuZnJvbShhcHBDdHgpLmFyZU5vdGlmaWNhdGlvbnNFbmFibGVkKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgZGVuaWVkUGVybWlzc2lvbkxpc3QuYWRkKHBlcm1pc3Npb24pCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIFBlcm1pc3Npb25zLk1BTkFHRV9FWFRFUk5BTF9TVE9SQUdFIC0+IHsKICAgICAgICAgICAgICAgICAgICBpZiAoUGVybWlzc2lvbnMuaXNNYW5hZ2VFeHRlcm5hbFN0b3JhZ2UoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoIUVudmlyb25tZW50LmlzRXh0ZXJuYWxTdG9yYWdlTWFuYWdlcigpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkZW5pZWRQZXJtaXNzaW9uTGlzdC5hZGQocGVybWlzc2lvbikKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBQZXJtaXNzaW9ucy5SRVFVRVNUX0lHTk9SRV9CQVRURVJZX09QVElNSVpBVElPTlMgLT4gewogICAgICAgICAgICAgICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5NKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghcG93ZXJNYW5hZ2VyLmlzSWdub3JpbmdCYXR0ZXJ5T3B0aW1pemF0aW9ucyhhcHBDdHgucGFja2FnZU5hbWUpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkZW5pZWRQZXJtaXNzaW9uTGlzdC5hZGQocGVybWlzc2lvbikKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBQZXJtaXNzaW9ucy5TWVNURU1fQUxFUlRfV0lORE9XIC0+IHsKICAgICAgICAgICAgICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTSkgewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoIVNldHRpbmdzLmNhbkRyYXdPdmVybGF5cyhhcHBDdHgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkZW5pZWRQZXJtaXNzaW9uTGlzdC5hZGQocGVybWlzc2lvbikKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgICAgICBpZiAoCiAgICAgICAgICAgICAgICAgICAgICAgIENvbnRleHRDb21wYXQuY2hlY2tTZWxmUGVybWlzc2lvbihhcHBDdHgsIHBlcm1pc3Npb24pCiAgICAgICAgICAgICAgICAgICAgICAgICE9IFBhY2thZ2VNYW5hZ2VyLlBFUk1JU1NJT05fR1JBTlRFRAogICAgICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgICAgICBkZW5pZWRQZXJtaXNzaW9uTGlzdC5hZGQocGVybWlzc2lvbikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIHNpemUgPSBkZW5pZWRQZXJtaXNzaW9uTGlzdC5zaXplCiAgICAgICAgaWYgKHNpemUgPiAwKSB7CiAgICAgICAgICAgIHJldHVybiBkZW5pZWRQZXJtaXNzaW9uTGlzdC50b1R5cGVkQXJyYXkoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKICAgIHByaXZhdGUgZnVuIG9uUGVybWlzc2lvbnNHcmFudGVkKCkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGdyYW50ZWRDYWxsYmFjaz8ub25QZXJtaXNzaW9uc0dyYW50ZWQoKQogICAgICAgIH0gY2F0Y2ggKGlnbm9yZTogRXhjZXB0aW9uKSB7CiAgICAgICAgfQoKICAgICAgICBSZXF1ZXN0UGx1Z2lucy5zUmVzdWx0Q2FsbGJhY2s/Lm9uUGVybWlzc2lvbnNHcmFudGVkKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBvblBlcm1pc3Npb25zRGVuaWVkKGRlbmllZFBlcm1pc3Npb25zOiBBcnJheTxTdHJpbmc+KSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgZGVuaWVkQ2FsbGJhY2s/Lm9uUGVybWlzc2lvbnNEZW5pZWQoZGVuaWVkUGVybWlzc2lvbnMpCiAgICAgICAgfSBjYXRjaCAoaWdub3JlOiBFeGNlcHRpb24pIHsKICAgICAgICB9CgogICAgICAgIFJlcXVlc3RQbHVnaW5zLnNSZXN1bHRDYWxsYmFjaz8ub25QZXJtaXNzaW9uc0RlbmllZChkZW5pZWRQZXJtaXNzaW9ucykKICAgIH0KCiAgICBwcml2YXRlIGZ1biB0b1NldHRpbmcoKSB7CiAgICAgICAgYXBwQ3R4LnN0YXJ0QWN0aXZpdHk8UGVybWlzc2lvbkFjdGl2aXR5PiB7CiAgICAgICAgICAgIHB1dEV4dHJhKFBlcm1pc3Npb25BY3Rpdml0eS5LRVlfUkFUSU9OQUxFLCByYXRpb25hbGUpCiAgICAgICAgICAgIHB1dEV4dHJhKFBlcm1pc3Npb25BY3Rpdml0eS5LRVlfSU5QVVRfUkVRVUVTVF9UWVBFLCBUWVBFX1JFUVVFU1RfU0VUVElORykKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdG9NYW5hZ2VGaWxlU2V0dGluZyhkZW5pZWRQZXJtaXNzaW9uczogQXJyYXk8U3RyaW5nPikgewogICAgICAgIGFwcEN0eC5zdGFydEFjdGl2aXR5PFBlcm1pc3Npb25BY3Rpdml0eT4gewogICAgICAgICAgICBwdXRFeHRyYShQZXJtaXNzaW9uQWN0aXZpdHkuS0VZX1JBVElPTkFMRSwgcmF0aW9uYWxlKQogICAgICAgICAgICBwdXRFeHRyYShQZXJtaXNzaW9uQWN0aXZpdHkuS0VZX0lOUFVUX1JFUVVFU1RfVFlQRSwgVFlQRV9NQU5BR0VfQUxMX0ZJTEVTX0FDQ0VTUykKICAgICAgICAgICAgcHV0RXh0cmEoUGVybWlzc2lvbkFjdGl2aXR5LktFWV9JTlBVVF9QRVJNSVNTSU9OU19DT0RFLCByZXF1ZXN0Q29kZSkKICAgICAgICAgICAgcHV0RXh0cmEoUGVybWlzc2lvbkFjdGl2aXR5LktFWV9JTlBVVF9QRVJNSVNTSU9OUywgZGVuaWVkUGVybWlzc2lvbnMpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHRvTm90aWZpY2F0aW9uU2V0dGluZyhkZW5pZWRQZXJtaXNzaW9uczogQXJyYXk8U3RyaW5nPikgewogICAgICAgIGFwcEN0eC5zdGFydEFjdGl2aXR5PFBlcm1pc3Npb25BY3Rpdml0eT4gewogICAgICAgICAgICBwdXRFeHRyYShQZXJtaXNzaW9uQWN0aXZpdHkuS0VZX1JBVElPTkFMRSwgcmF0aW9uYWxlKQogICAgICAgICAgICBwdXRFeHRyYShQZXJtaXNzaW9uQWN0aXZpdHkuS0VZX0lOUFVUX1JFUVVFU1RfVFlQRSwgVFlQRV9SRVFVRVNUX05PVElGSUNBVElPTlMpCiAgICAgICAgICAgIHB1dEV4dHJhKFBlcm1pc3Npb25BY3Rpdml0eS5LRVlfSU5QVVRfUEVSTUlTU0lPTlNfQ09ERSwgcmVxdWVzdENvZGUpCiAgICAgICAgICAgIHB1dEV4dHJhKFBlcm1pc3Npb25BY3Rpdml0eS5LRVlfSU5QVVRfUEVSTUlTU0lPTlMsIGRlbmllZFBlcm1pc3Npb25zKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB0b0lnbm9yZUJhdHRlcnlTZXR0aW5nKGRlbmllZFBlcm1pc3Npb25zOiBBcnJheTxTdHJpbmc+KSB7CiAgICAgICAgYXBwQ3R4LnN0YXJ0QWN0aXZpdHk8UGVybWlzc2lvbkFjdGl2aXR5PiB7CiAgICAgICAgICAgIHB1dEV4dHJhKFBlcm1pc3Npb25BY3Rpdml0eS5LRVlfUkFUSU9OQUxFLCByYXRpb25hbGUpCiAgICAgICAgICAgIHB1dEV4dHJhKAogICAgICAgICAgICAgICAgUGVybWlzc2lvbkFjdGl2aXR5LktFWV9JTlBVVF9SRVFVRVNUX1RZUEUsCiAgICAgICAgICAgICAgICBUWVBFX1JFUVVFU1RfSUdOT1JFX0JBVFRFUllfT1BUSU1JWkFUSU9OUwogICAgICAgICAgICApCiAgICAgICAgICAgIHB1dEV4dHJhKFBlcm1pc3Npb25BY3Rpdml0eS5LRVlfSU5QVVRfUEVSTUlTU0lPTlNfQ09ERSwgcmVxdWVzdENvZGUpCiAgICAgICAgICAgIHB1dEV4dHJhKFBlcm1pc3Npb25BY3Rpdml0eS5LRVlfSU5QVVRfUEVSTUlTU0lPTlMsIGRlbmllZFBlcm1pc3Npb25zKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB0b1N5c3RlbUFsZXJ0V2luZG93U2V0dGluZyhkZW5pZWRQZXJtaXNzaW9uczogQXJyYXk8U3RyaW5nPikgewogICAgICAgIGFwcEN0eC5zdGFydEFjdGl2aXR5PFBlcm1pc3Npb25BY3Rpdml0eT4gewogICAgICAgICAgICBwdXRFeHRyYShQZXJtaXNzaW9uQWN0aXZpdHkuS0VZX1JBVElPTkFMRSwgcmF0aW9uYWxlKQogICAgICAgICAgICBwdXRFeHRyYShQZXJtaXNzaW9uQWN0aXZpdHkuS0VZX0lOUFVUX1JFUVVFU1RfVFlQRSwgVFlQRV9TWVNURU1fQUxFUlRfV0lORE9XKQogICAgICAgICAgICBwdXRFeHRyYShQZXJtaXNzaW9uQWN0aXZpdHkuS0VZX0lOUFVUX1BFUk1JU1NJT05TX0NPREUsIHJlcXVlc3RDb2RlKQogICAgICAgICAgICBwdXRFeHRyYShQZXJtaXNzaW9uQWN0aXZpdHkuS0VZX0lOUFVUX1BFUk1JU1NJT05TLCBkZW5pZWRQZXJtaXNzaW9ucykKICAgICAgICB9CiAgICB9CgoKICAgIG92ZXJyaWRlIGZ1biBvblJlcXVlc3RQZXJtaXNzaW9uc1Jlc3VsdCgKICAgICAgICBwZXJtaXNzaW9uczogQXJyYXk8U3RyaW5nPiwKICAgICAgICBncmFudFJlc3VsdHM6IEludEFycmF5CiAgICApIHsKICAgICAgICB2YWwgZGVuaWVkUGVybWlzc2lvbnMgPSBnZXREZW5pZWRQZXJtaXNzaW9ucyhwZXJtaXNzaW9ucykKICAgICAgICBpZiAoZGVuaWVkUGVybWlzc2lvbnMgIT0gbnVsbCkgewogICAgICAgICAgICBvblBlcm1pc3Npb25zRGVuaWVkKGRlbmllZFBlcm1pc3Npb25zKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIG9uUGVybWlzc2lvbnNHcmFudGVkKCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU2V0dGluZ0FjdGl2aXR5UmVzdWx0KCkgewogICAgICAgIHZhbCBkZW5pZWRQZXJtaXNzaW9ucyA9IGRlbmllZFBlcm1pc3Npb25zCiAgICAgICAgaWYgKGRlbmllZFBlcm1pc3Npb25zID09IG51bGwpIHsKICAgICAgICAgICAgb25QZXJtaXNzaW9uc0dyYW50ZWQoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIG9uUGVybWlzc2lvbnNEZW5pZWQoZGVuaWVkUGVybWlzc2lvbnMpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkVycm9yKGU6IEV4Y2VwdGlvbikgewogICAgICAgIGVycm9yQ2FsbGJhY2s/Lm9uRXJyb3IoZSkKICAgICAgICBSZXF1ZXN0UGx1Z2lucy5zUmVzdWx0Q2FsbGJhY2s/Lm9uRXJyb3IoZSkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgVFlQRV9SRVFVRVNUX1BFUk1JU1NJT04gPSAxCiAgICAgICAgY29uc3QgdmFsIFRZUEVfUkVRVUVTVF9TRVRUSU5HID0gMgogICAgICAgIGNvbnN0IHZhbCBUWVBFX01BTkFHRV9BTExfRklMRVNfQUNDRVNTID0gMwogICAgICAgIGNvbnN0IHZhbCBUWVBFX1JFUVVFU1RfTk9USUZJQ0FUSU9OUyA9IDQKICAgICAgICBjb25zdCB2YWwgVFlQRV9SRVFVRVNUX0lHTk9SRV9CQVRURVJZX09QVElNSVpBVElPTlMgPSA1CiAgICAgICAgY29uc3QgdmFsIFRZUEVfU1lTVEVNX0FMRVJUX1dJTkRPVyA9IDYKICAgIH0KfQ==
+package io.legado.app.lib.permission
+
+import android.annotation.SuppressLint
+import android.content.pm.PackageManager
+import android.os.Build
+import android.os.Environment
+import androidx.annotation.StringRes
+import androidx.core.app.NotificationManagerCompat
+import androidx.core.content.ContextCompat
+import io.legado.app.utils.startActivity
+import splitties.init.appCtx
+import splitties.systemservices.powerManager
+import android.provider.Settings
+
+@Suppress("MemberVisibilityCanBePrivate")
+internal class Request : OnRequestPermissionsResultCallback {
+
+    internal val requestTime: Long = System.currentTimeMillis()
+    private var requestCode: Int = TYPE_REQUEST_PERMISSION
+    private var permissions: ArrayList<String> = ArrayList()
+    private var grantedCallback: OnPermissionsGrantedCallback? = null
+    private var deniedCallback: OnPermissionsDeniedCallback? = null
+    private var errorCallback: OnErrorCallback? = null
+    private var rationale: CharSequence? = null
+
+    private val deniedPermissions: Array<String>?
+        get() {
+            return getDeniedPermissions(this.permissions.toTypedArray())
+        }
+
+    fun addPermissions(vararg permissions: String) {
+        this.permissions.addAll(listOf(*permissions))
+    }
+
+    fun setOnGrantedCallback(callback: OnPermissionsGrantedCallback) {
+        grantedCallback = callback
+    }
+
+    fun setOnDeniedCallback(callback: OnPermissionsDeniedCallback) {
+        deniedCallback = callback
+    }
+
+    fun setOnErrorCallBack(callback: OnErrorCallback) {
+        errorCallback = callback
+    }
+
+    fun setRationale(@StringRes resId: Int) {
+        rationale = appCtx.getString(resId)
+    }
+
+    fun setRationale(rationale: CharSequence) {
+        this.rationale = rationale
+    }
+
+    @SuppressLint("ObsoleteSdkInt")
+    fun start() {
+        RequestPlugins.setOnRequestPermissionsCallback(this)
+
+        val deniedPermissions = deniedPermissions
+        val rationale = this.rationale
+        if (deniedPermissions == null) {
+            onPermissionsGranted()
+            return
+        }
+        if (rationale == null) {
+            onPermissionsDenied(deniedPermissions)
+            return
+        }
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) {
+            toSetting()
+        } else {
+            if (deniedPermissions.contains(Permissions.SYSTEM_ALERT_WINDOW)) {
+                toSystemAlertWindowSetting(deniedPermissions)
+            }
+            else if (deniedPermissions.contains(Permissions.MANAGE_EXTERNAL_STORAGE)) {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+                    toManageFileSetting(deniedPermissions)
+                }
+            } else if (deniedPermissions.contains(Permissions.POST_NOTIFICATIONS)) {
+                toNotificationSetting(deniedPermissions)
+            } else if (deniedPermissions.contains(Permissions.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS)) {
+                toIgnoreBatterySetting(deniedPermissions)
+            } else if (deniedPermissions.isNotEmpty()) {
+                appCtx.startActivity<PermissionActivity> {
+                    putExtra(PermissionActivity.KEY_RATIONALE, rationale)
+                    putExtra(PermissionActivity.KEY_INPUT_REQUEST_TYPE, TYPE_REQUEST_PERMISSION)
+                    putExtra(PermissionActivity.KEY_INPUT_PERMISSIONS_CODE, requestCode)
+                    putExtra(PermissionActivity.KEY_INPUT_PERMISSIONS, deniedPermissions)
+                }
+            }
+        }
+    }
+
+    fun clear() {
+        grantedCallback = null
+        deniedCallback = null
+    }
+
+    fun getDeniedPermissions(permissions: Array<String>): Array<String>? {
+        val deniedPermissionList = ArrayList<String>()
+        for (permission in permissions) {
+            when (permission) {
+                Permissions.POST_NOTIFICATIONS -> {
+                    if (!NotificationManagerCompat.from(appCtx).areNotificationsEnabled()) {
+                        deniedPermissionList.add(permission)
+                    }
+                }
+
+                Permissions.MANAGE_EXTERNAL_STORAGE -> {
+                    if (Permissions.isManageExternalStorage()) {
+                        if (!Environment.isExternalStorageManager()) {
+                            deniedPermissionList.add(permission)
+                        }
+                    }
+                }
+
+                Permissions.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS -> {
+                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                        if (!powerManager.isIgnoringBatteryOptimizations(appCtx.packageName)) {
+                            deniedPermissionList.add(permission)
+                        }
+                    }
+                }
+
+                Permissions.SYSTEM_ALERT_WINDOW -> {
+                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                        if (!Settings.canDrawOverlays(appCtx)) {
+                            deniedPermissionList.add(permission)
+                        }
+                    }
+                }
+
+                else -> {
+                    if (
+                        ContextCompat.checkSelfPermission(appCtx, permission)
+                        != PackageManager.PERMISSION_GRANTED
+                    ) {
+                        deniedPermissionList.add(permission)
+                    }
+                }
+            }
+        }
+        val size = deniedPermissionList.size
+        if (size > 0) {
+            return deniedPermissionList.toTypedArray()
+        }
+        return null
+    }
+
+    private fun onPermissionsGranted() {
+        try {
+            grantedCallback?.onPermissionsGranted()
+        } catch (ignore: Exception) {
+        }
+
+        RequestPlugins.sResultCallback?.onPermissionsGranted()
+    }
+
+    private fun onPermissionsDenied(deniedPermissions: Array<String>) {
+        try {
+            deniedCallback?.onPermissionsDenied(deniedPermissions)
+        } catch (ignore: Exception) {
+        }
+
+        RequestPlugins.sResultCallback?.onPermissionsDenied(deniedPermissions)
+    }
+
+    private fun toSetting() {
+        appCtx.startActivity<PermissionActivity> {
+            putExtra(PermissionActivity.KEY_RATIONALE, rationale)
+            putExtra(PermissionActivity.KEY_INPUT_REQUEST_TYPE, TYPE_REQUEST_SETTING)
+        }
+    }
+
+    private fun toManageFileSetting(deniedPermissions: Array<String>) {
+        appCtx.startActivity<PermissionActivity> {
+            putExtra(PermissionActivity.KEY_RATIONALE, rationale)
+            putExtra(PermissionActivity.KEY_INPUT_REQUEST_TYPE, TYPE_MANAGE_ALL_FILES_ACCESS)
+            putExtra(PermissionActivity.KEY_INPUT_PERMISSIONS_CODE, requestCode)
+            putExtra(PermissionActivity.KEY_INPUT_PERMISSIONS, deniedPermissions)
+        }
+    }
+
+    private fun toNotificationSetting(deniedPermissions: Array<String>) {
+        appCtx.startActivity<PermissionActivity> {
+            putExtra(PermissionActivity.KEY_RATIONALE, rationale)
+            putExtra(PermissionActivity.KEY_INPUT_REQUEST_TYPE, TYPE_REQUEST_NOTIFICATIONS)
+            putExtra(PermissionActivity.KEY_INPUT_PERMISSIONS_CODE, requestCode)
+            putExtra(PermissionActivity.KEY_INPUT_PERMISSIONS, deniedPermissions)
+        }
+    }
+
+    private fun toIgnoreBatterySetting(deniedPermissions: Array<String>) {
+        appCtx.startActivity<PermissionActivity> {
+            putExtra(PermissionActivity.KEY_RATIONALE, rationale)
+            putExtra(
+                PermissionActivity.KEY_INPUT_REQUEST_TYPE,
+                TYPE_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+            )
+            putExtra(PermissionActivity.KEY_INPUT_PERMISSIONS_CODE, requestCode)
+            putExtra(PermissionActivity.KEY_INPUT_PERMISSIONS, deniedPermissions)
+        }
+    }
+
+    private fun toSystemAlertWindowSetting(deniedPermissions: Array<String>) {
+        appCtx.startActivity<PermissionActivity> {
+            putExtra(PermissionActivity.KEY_RATIONALE, rationale)
+            putExtra(PermissionActivity.KEY_INPUT_REQUEST_TYPE, TYPE_SYSTEM_ALERT_WINDOW)
+            putExtra(PermissionActivity.KEY_INPUT_PERMISSIONS_CODE, requestCode)
+            putExtra(PermissionActivity.KEY_INPUT_PERMISSIONS, deniedPermissions)
+        }
+    }
+
+
+    override fun onRequestPermissionsResult(
+        permissions: Array<String>,
+        grantResults: IntArray
+    ) {
+        val deniedPermissions = getDeniedPermissions(permissions)
+        if (deniedPermissions != null) {
+            onPermissionsDenied(deniedPermissions)
+        } else {
+            onPermissionsGranted()
+        }
+    }
+
+    override fun onSettingActivityResult() {
+        val deniedPermissions = deniedPermissions
+        if (deniedPermissions == null) {
+            onPermissionsGranted()
+        } else {
+            onPermissionsDenied(deniedPermissions)
+        }
+    }
+
+    override fun onError(e: Exception) {
+        errorCallback?.onError(e)
+        RequestPlugins.sResultCallback?.onError(e)
+    }
+
+    companion object {
+        const val TYPE_REQUEST_PERMISSION = 1
+        const val TYPE_REQUEST_SETTING = 2
+        const val TYPE_MANAGE_ALL_FILES_ACCESS = 3
+        const val TYPE_REQUEST_NOTIFICATIONS = 4
+        const val TYPE_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS = 5
+        const val TYPE_SYSTEM_ALERT_WINDOW = 6
+    }
+}

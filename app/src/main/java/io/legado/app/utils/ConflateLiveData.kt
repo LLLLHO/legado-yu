@@ -1,1 +1,37 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5vcy5IYW5kbGVyCmltcG9ydCBhbmRyb2lkLm9zLkxvb3BlcgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpdmVEYXRhCgovKioKICog5ZCI5bm25Y+R6YCBLOWPquWPkemAgeacgOaWsOaVsOaNrgogKiBAcGFyYW0gZGVsYXkg5Y+R6YCB5pe26Ze06Ze06ZqUCiAqLwpjbGFzcyBDb25mbGF0ZUxpdmVEYXRhPFQ+KHZhbCBkZWxheTogSW50KSA6IExpdmVEYXRhPFQ+KCkgewogICAgcHJpdmF0ZSB2YWwgaGFuZGxlciA9IEhhbmRsZXIoTG9vcGVyLmdldE1haW5Mb29wZXIoKSkKICAgIHByaXZhdGUgdmFsIHNlbmRSdW5uYWJsZSA9IFJ1bm5hYmxlIHsgc2VuZERhdGEoKSB9CiAgICBwcml2YXRlIHZhciBwb3N0VGltZSA9IDBMCiAgICBwcml2YXRlIHZhciBkYXRhOiBUPyA9IG51bGwKCiAgICBwcml2YXRlIGZ1biBzZW5kRGF0YSgpIHsKICAgICAgICBkYXRhPy5sZXQgewogICAgICAgICAgICBzdXBlci5wb3N0VmFsdWUoaXQpCiAgICAgICAgfQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIHB1YmxpYyBvdmVycmlkZSBmdW4gcG9zdFZhbHVlKHZhbHVlOiBUKSB7CiAgICAgICAgZGF0YSA9IHZhbHVlCiAgICAgICAgdmFsIHBvc3REZWxheSA9IHBvc3RUaW1lICsgZGVsYXkgLSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgICAgIGlmIChwb3N0RGVsYXkgPiAwKSB7CiAgICAgICAgICAgIGhhbmRsZXIucmVtb3ZlQ2FsbGJhY2tzKHNlbmRSdW5uYWJsZSkKICAgICAgICAgICAgaGFuZGxlci5wb3N0RGVsYXllZChzZW5kUnVubmFibGUsIHBvc3REZWxheSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBoYW5kbGVyLnJlbW92ZUNhbGxiYWNrcyhzZW5kUnVubmFibGUpCiAgICAgICAgICAgIHBvc3RUaW1lID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICAgICAgc3VwZXIucG9zdFZhbHVlKHZhbHVlKQogICAgICAgIH0KICAgIH0KCn0=
+package io.legado.app.utils
+
+import android.os.Handler
+import android.os.Looper
+import androidx.lifecycle.LiveData
+
+/**
+ * 合并发送,只发送最新数据
+ * @param delay 发送时间间隔
+ */
+class ConflateLiveData<T>(val delay: Int) : LiveData<T>() {
+    private val handler = Handler(Looper.getMainLooper())
+    private val sendRunnable = Runnable { sendData() }
+    private var postTime = 0L
+    private var data: T? = null
+
+    private fun sendData() {
+        data?.let {
+            super.postValue(it)
+        }
+    }
+
+    @Synchronized
+    public override fun postValue(value: T) {
+        data = value
+        val postDelay = postTime + delay - System.currentTimeMillis()
+        if (postDelay > 0) {
+            handler.removeCallbacks(sendRunnable)
+            handler.postDelayed(sendRunnable, postDelay)
+        } else {
+            handler.removeCallbacks(sendRunnable)
+            postTime = System.currentTimeMillis()
+            super.postValue(value)
+        }
+    }
+
+}

@@ -1,1 +1,86 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQKCmltcG9ydCBqYXZhLnRleHQuRGVjaW1hbEZvcm1hdAoKLyoqCiAqIFJlc29sdmVzIHBhZ2Utc3BlY2lmaWMgbGFiZWxzIGFuZCB0aGUgc2l4IGNsYXNzaWMgcmVhZGVyLWluZm8gc2xvdHMuCiAqCiAqIFRoZSBjYWxjdWxhdGlvbiBpcyBkZWxpYmVyYXRlbHkgaW5kZXBlbmRlbnQgZnJvbSBBbmRyb2lkIHZpZXdzIGFuZCBXZWJWaWV3LgogKiBVcGRhdGluZyB0aGVzZSB2YWx1ZXMgbXVzdCBuZXZlciBhbHRlciBjaGFwdGVyIGxheW91dCBvciBjYWNoZSBpZGVudGl0eS4KICovCm9iamVjdCBFcHViUmVhZGVyQ2hyb21lRGF0YVBvbGljeSB7CgogICAgZGF0YSBjbGFzcyBQYWdlKAogICAgICAgIHZhbCBjaGFwdGVySW5kZXg6IEludCwKICAgICAgICB2YWwgY2hhcHRlclRpdGxlOiBTdHJpbmcsCiAgICAgICAgdmFsIHBhZ2VJbmRleDogSW50LAogICAgICAgIHZhbCBwYWdlQ291bnQ6IEludAogICAgKQoKICAgIGZ1biByZXNvbHZlKAogICAgICAgIGNvbmZpZzogRXB1YlJlYWRlckNocm9tZUNvbmZpZywKICAgICAgICB0ZW1wbGF0ZTogRXB1YlJlYWRlckNocm9tZURhdGEsCiAgICAgICAgcGFnZTogUGFnZQogICAgKTogRXB1YlJlYWRlckNocm9tZURhdGEgewogICAgICAgIHZhbCBzYWZlUGFnZUNvdW50ID0gcGFnZS5wYWdlQ291bnQuY29lcmNlQXRMZWFzdCgxKQogICAgICAgIHZhbCBzYWZlUGFnZUluZGV4ID0gcGFnZS5wYWdlSW5kZXguY29lcmNlSW4oMCwgc2FmZVBhZ2VDb3VudCAtIDEpCiAgICAgICAgdmFsIHNhZmVDaGFwdGVyQ291bnQgPSB0ZW1wbGF0ZS5jaGFwdGVyQ291bnQuY29lcmNlQXRMZWFzdCgwKQogICAgICAgIHZhbCBzYWZlQ2hhcHRlckluZGV4ID0gaWYgKHNhZmVDaGFwdGVyQ291bnQgPiAwKSB7CiAgICAgICAgICAgIHBhZ2UuY2hhcHRlckluZGV4LmNvZXJjZUluKDAsIHNhZmVDaGFwdGVyQ291bnQgLSAxKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHBhZ2UuY2hhcHRlckluZGV4LmNvZXJjZUF0TGVhc3QoMCkKICAgICAgICB9CiAgICAgICAgdmFsIHBhZ2VMYWJlbCA9ICIke3NhZmVQYWdlSW5kZXggKyAxfS8kc2FmZVBhZ2VDb3VudCIKICAgICAgICB2YWwgY2hhcHRlclByb2dyZXNzTGFiZWwgPSBpZiAoc2FmZUNoYXB0ZXJDb3VudCA+IDApIHsKICAgICAgICAgICAgIiR7c2FmZUNoYXB0ZXJJbmRleCArIDF9LyRzYWZlQ2hhcHRlckNvdW50IgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICIiCiAgICAgICAgfQogICAgICAgIHZhbCBwcm9ncmVzc0xhYmVsID0gaWYgKHNhZmVDaGFwdGVyQ291bnQgPiAwKSB7CiAgICAgICAgICAgIHZhbCBwcm9ncmVzcyA9ICgKICAgICAgICAgICAgICAgIHNhZmVDaGFwdGVySW5kZXgudG9Eb3VibGUoKSAvIHNhZmVDaGFwdGVyQ291bnQudG9Eb3VibGUoKSArCiAgICAgICAgICAgICAgICAgICAgKHNhZmVQYWdlSW5kZXggKyAxLjApIC8gc2FmZVBhZ2VDb3VudC50b0RvdWJsZSgpIC8gc2FmZUNoYXB0ZXJDb3VudC50b0RvdWJsZSgpCiAgICAgICAgICAgICAgICApLmNvZXJjZUluKDAuMCwgMS4wKQogICAgICAgICAgICBEZWNpbWFsRm9ybWF0KCIwLjAlIikuZm9ybWF0KHByb2dyZXNzKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRlbXBsYXRlLnByb2dyZXNzTGFiZWwKICAgICAgICB9CiAgICAgICAgdmFsIHJlc29sdmVkID0gdGVtcGxhdGUuY29weSgKICAgICAgICAgICAgY2hhcHRlclRpdGxlID0gcGFnZS5jaGFwdGVyVGl0bGUsCiAgICAgICAgICAgIHBhZ2VMYWJlbCA9IHBhZ2VMYWJlbCwKICAgICAgICAgICAgcHJvZ3Jlc3NMYWJlbCA9IHByb2dyZXNzTGFiZWwsCiAgICAgICAgICAgIGNoYXB0ZXJQcm9ncmVzc0xhYmVsID0gY2hhcHRlclByb2dyZXNzTGFiZWwsCiAgICAgICAgICAgIGNoYXB0ZXJGaXJzdFBhZ2UgPSBzYWZlUGFnZUluZGV4ID09IDAKICAgICAgICApCiAgICAgICAgcmV0dXJuIHJlc29sdmVkLmNvcHkoCiAgICAgICAgICAgIGhlYWRlckxlZnQgPSB0ZXh0KGNvbmZpZy5oZWFkZXJMZWZ0LCByZXNvbHZlZCksCiAgICAgICAgICAgIGhlYWRlckNlbnRlciA9IHRleHQoY29uZmlnLmhlYWRlckNlbnRlciwgcmVzb2x2ZWQpLAogICAgICAgICAgICBoZWFkZXJSaWdodCA9IHRleHQoY29uZmlnLmhlYWRlclJpZ2h0LCByZXNvbHZlZCksCiAgICAgICAgICAgIGZvb3RlckxlZnQgPSB0ZXh0KGNvbmZpZy5mb290ZXJMZWZ0LCByZXNvbHZlZCksCiAgICAgICAgICAgIGZvb3RlckNlbnRlciA9IHRleHQoY29uZmlnLmZvb3RlckNlbnRlciwgcmVzb2x2ZWQpLAogICAgICAgICAgICBmb290ZXJSaWdodCA9IHRleHQoY29uZmlnLmZvb3RlclJpZ2h0LCByZXNvbHZlZCkKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdGV4dChmaWVsZDogRXB1YlJlYWRlckNocm9tZUZpZWxkLCBkYXRhOiBFcHViUmVhZGVyQ2hyb21lRGF0YSk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHdoZW4gKGZpZWxkKSB7CiAgICAgICAgICAgIEVwdWJSZWFkZXJDaHJvbWVGaWVsZC5OT05FIC0+ICIiCiAgICAgICAgICAgIEVwdWJSZWFkZXJDaHJvbWVGaWVsZC5CT09LX05BTUUgLT4gZGF0YS5ib29rTmFtZQogICAgICAgICAgICBFcHViUmVhZGVyQ2hyb21lRmllbGQuQ0hBUFRFUl9USVRMRSAtPiBkYXRhLmNoYXB0ZXJUaXRsZQogICAgICAgICAgICBFcHViUmVhZGVyQ2hyb21lRmllbGQuVElNRSAtPiBkYXRhLnRpbWVMYWJlbAogICAgICAgICAgICBFcHViUmVhZGVyQ2hyb21lRmllbGQuQkFUVEVSWSAtPiBkYXRhLmJhdHRlcnlMYWJlbAogICAgICAgICAgICBFcHViUmVhZGVyQ2hyb21lRmllbGQuQkFUVEVSWV9QRVJDRU5UQUdFIC0+IGRhdGEuYmF0dGVyeVBlcmNlbnRhZ2VMYWJlbAogICAgICAgICAgICBFcHViUmVhZGVyQ2hyb21lRmllbGQuUEFHRSAtPiBkYXRhLnBhZ2VMYWJlbAogICAgICAgICAgICBFcHViUmVhZGVyQ2hyb21lRmllbGQuVE9UQUxfUFJPR1JFU1MgLT4gZGF0YS5wcm9ncmVzc0xhYmVsCiAgICAgICAgICAgIEVwdWJSZWFkZXJDaHJvbWVGaWVsZC5DSEFQVEVSX1BST0dSRVNTIC0+IGRhdGEuY2hhcHRlclByb2dyZXNzTGFiZWwKICAgICAgICAgICAgRXB1YlJlYWRlckNocm9tZUZpZWxkLlBBR0VfQU5EX1RPVEFMIC0+IGpvaW4oZGF0YS5wYWdlTGFiZWwsIGRhdGEucHJvZ3Jlc3NMYWJlbCkKICAgICAgICAgICAgRXB1YlJlYWRlckNocm9tZUZpZWxkLlRJTUVfQkFUVEVSWSAtPiBqb2luKGRhdGEudGltZUxhYmVsLCBkYXRhLmJhdHRlcnlMYWJlbCkKICAgICAgICAgICAgRXB1YlJlYWRlckNocm9tZUZpZWxkLlRJTUVfQkFUVEVSWV9QRVJDRU5UQUdFIC0+CiAgICAgICAgICAgICAgICBqb2luKGRhdGEudGltZUxhYmVsLCBkYXRhLmJhdHRlcnlQZXJjZW50YWdlTGFiZWwpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGpvaW4oZmlyc3Q6IFN0cmluZywgc2Vjb25kOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBsaXN0T2YoZmlyc3QsIHNlY29uZCkuZmlsdGVyKFN0cmluZzo6aXNOb3RCbGFuaykuam9pblRvU3RyaW5nKCIgIikKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.layout
+
+import java.text.DecimalFormat
+
+/**
+ * Resolves page-specific labels and the six classic reader-info slots.
+ *
+ * The calculation is deliberately independent from Android views and WebView.
+ * Updating these values must never alter chapter layout or cache identity.
+ */
+object EpubReaderChromeDataPolicy {
+
+    data class Page(
+        val chapterIndex: Int,
+        val chapterTitle: String,
+        val pageIndex: Int,
+        val pageCount: Int
+    )
+
+    fun resolve(
+        config: EpubReaderChromeConfig,
+        template: EpubReaderChromeData,
+        page: Page
+    ): EpubReaderChromeData {
+        val safePageCount = page.pageCount.coerceAtLeast(1)
+        val safePageIndex = page.pageIndex.coerceIn(0, safePageCount - 1)
+        val safeChapterCount = template.chapterCount.coerceAtLeast(0)
+        val safeChapterIndex = if (safeChapterCount > 0) {
+            page.chapterIndex.coerceIn(0, safeChapterCount - 1)
+        } else {
+            page.chapterIndex.coerceAtLeast(0)
+        }
+        val pageLabel = "${safePageIndex + 1}/$safePageCount"
+        val chapterProgressLabel = if (safeChapterCount > 0) {
+            "${safeChapterIndex + 1}/$safeChapterCount"
+        } else {
+            ""
+        }
+        val progressLabel = if (safeChapterCount > 0) {
+            val progress = (
+                safeChapterIndex.toDouble() / safeChapterCount.toDouble() +
+                    (safePageIndex + 1.0) / safePageCount.toDouble() / safeChapterCount.toDouble()
+                ).coerceIn(0.0, 1.0)
+            DecimalFormat("0.0%").format(progress)
+        } else {
+            template.progressLabel
+        }
+        val resolved = template.copy(
+            chapterTitle = page.chapterTitle,
+            pageLabel = pageLabel,
+            progressLabel = progressLabel,
+            chapterProgressLabel = chapterProgressLabel,
+            chapterFirstPage = safePageIndex == 0
+        )
+        return resolved.copy(
+            headerLeft = text(config.headerLeft, resolved),
+            headerCenter = text(config.headerCenter, resolved),
+            headerRight = text(config.headerRight, resolved),
+            footerLeft = text(config.footerLeft, resolved),
+            footerCenter = text(config.footerCenter, resolved),
+            footerRight = text(config.footerRight, resolved)
+        )
+    }
+
+    private fun text(field: EpubReaderChromeField, data: EpubReaderChromeData): String {
+        return when (field) {
+            EpubReaderChromeField.NONE -> ""
+            EpubReaderChromeField.BOOK_NAME -> data.bookName
+            EpubReaderChromeField.CHAPTER_TITLE -> data.chapterTitle
+            EpubReaderChromeField.TIME -> data.timeLabel
+            EpubReaderChromeField.BATTERY -> data.batteryLabel
+            EpubReaderChromeField.BATTERY_PERCENTAGE -> data.batteryPercentageLabel
+            EpubReaderChromeField.PAGE -> data.pageLabel
+            EpubReaderChromeField.TOTAL_PROGRESS -> data.progressLabel
+            EpubReaderChromeField.CHAPTER_PROGRESS -> data.chapterProgressLabel
+            EpubReaderChromeField.PAGE_AND_TOTAL -> join(data.pageLabel, data.progressLabel)
+            EpubReaderChromeField.TIME_BATTERY -> join(data.timeLabel, data.batteryLabel)
+            EpubReaderChromeField.TIME_BATTERY_PERCENTAGE ->
+                join(data.timeLabel, data.batteryPercentageLabel)
+        }
+    }
+
+    private fun join(first: String, second: String): String {
+        return listOf(first, second).filter(String::isNotBlank).joinToString(" ")
+    }
+}

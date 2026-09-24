@@ -1,1 +1,307 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5yZWFkCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZC51dGlsLkJhc2U2NAppbXBvcnQgYW5kcm9pZC53ZWJraXQuVVJMVXRpbAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLk11dGFibGVMaXZlRGF0YQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLnZpZXdNb2RlbFNjb3BlCmltcG9ydCBjb20uc2NyaXB0LnJoaW5vLnJ1blNjcmlwdFdpdGhDb250ZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVZpZXdNb2RlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBDb25zdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBDb25zdC5pbWFnZVBhdGhLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJzc0FydGljbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NTdGFyCmltcG9ydCBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbi5Ob1N0YWNrVHJhY2VFeGNlcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5UVFMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLm5ld0NhbGxSZXNwb25zZUJvZHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmltYWdlSHR0cENsaWVudCBhcyBva0h0dHBDbGllbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC53ZWJWaWV3LldlYkpzRXh0ZW5zaW9ucy5Db21wYW5pb24uSlNfVVJMCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVVcmwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwucnNzLlJzcwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5BQ2FjaGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLndyaXRlQnl0ZXMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycy5JTwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmN1cnJlbnRDb3JvdXRpbmVDb250ZXh0CmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEudXRpbC5EYXRlCgoKY2xhc3MgUmVhZFJzc1ZpZXdNb2RlbChhcHBsaWNhdGlvbjogQXBwbGljYXRpb24pIDogQmFzZVZpZXdNb2RlbChhcHBsaWNhdGlvbikgewogICAgdmFyIHJzc1NvdXJjZTogUnNzU291cmNlPyA9IG51bGwKICAgIHZhciByc3NBcnRpY2xlOiBSc3NBcnRpY2xlPyA9IG51bGwKICAgIHZhciB0dHM6IFRUUz8gPSBudWxsCiAgICB2YWwgY29udGVudExpdmVEYXRhID0gTXV0YWJsZUxpdmVEYXRhPFN0cmluZz4oKQogICAgdmFsIHVybExpdmVEYXRhID0gTXV0YWJsZUxpdmVEYXRhPEFuYWx5emVVcmw+KCkKICAgIHZhbCBodG1sTGl2ZURhdGEgPSBNdXRhYmxlTGl2ZURhdGE8U3RyaW5nPigpCiAgICB2YXIgcnNzU3RhcjogUnNzU3Rhcj8gPSBudWxsCiAgICB2YWwgdXBUdHNNZW51RGF0YSA9IE11dGFibGVMaXZlRGF0YTxCb29sZWFuPigpCiAgICB2YWwgdXBTdGFyTWVudURhdGEgPSBNdXRhYmxlTGl2ZURhdGE8Qm9vbGVhbj4oKQogICAgdmFsIHVwVGl0bGVEYXRhID0gTXV0YWJsZUxpdmVEYXRhPFN0cmluZz4oKQogICAgdmFyIGhlYWRlck1hcDogTWFwPFN0cmluZywgU3RyaW5nPiA9IGVtcHR5TWFwKCkKICAgIHZhciBvcmlnaW46IFN0cmluZz8gPSBudWxsCiAgICB2YXIgaGFzUHJlbG9hZEpzID0gZmFsc2UKCiAgICBmdW4gaW5pdERhdGEoaW50ZW50OiBJbnRlbnQsIHN1Y2Nlc3M6ICgoKSAtPiBVbml0KT8gPSBudWxsKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBvcmlnaW4gPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoIm9yaWdpbiIpID86IHJldHVybkBleGVjdXRlCiAgICAgICAgICAgIHRoaXNAUmVhZFJzc1ZpZXdNb2RlbC5vcmlnaW4gPSBvcmlnaW4KICAgICAgICAgICAgdmFsIHRpdGxlID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKCJ0aXRsZSIpID86IHJzc1NvdXJjZSEhLnNvdXJjZU5hbWUKICAgICAgICAgICAgdXBUaXRsZURhdGEucG9zdFZhbHVlKHRpdGxlKQogICAgICAgICAgICB2YWwgbGluayA9IGludGVudC5nZXRTdHJpbmdFeHRyYSgibGluayIpCiAgICAgICAgICAgIHJzc1NvdXJjZSA9IGFwcERiLnJzc1NvdXJjZURhby5nZXRCeUtleShvcmlnaW4pPy5hbHNvIHsKICAgICAgICAgICAgICAgIGhhc1ByZWxvYWRKcyA9ICFpdC5wcmVsb2FkSnMuaXNOdWxsT3JCbGFuaygpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaGVhZGVyTWFwID0gcnVuU2NyaXB0V2l0aENvbnRleHQgewogICAgICAgICAgICAgICAgcnNzU291cmNlPy5nZXRIZWFkZXJNYXAoKSA/OiBlbXB0eU1hcCgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGxpbmsgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgcnNzU3RhciA9IGFwcERiLnJzc1N0YXJEYW8uZ2V0KG9yaWdpbiwgbGluaykKICAgICAgICAgICAgICAgIHZhbCBzb3J0ID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKCJzb3J0IikKICAgICAgICAgICAgICAgIHJzc0FydGljbGUgPSByc3NTdGFyPy50b1Jzc0FydGljbGUoKQogICAgICAgICAgICAgICAgICAgID86IGlmIChzb3J0ID09IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgYXBwRGIucnNzQXJ0aWNsZURhby5nZXRCeUxpbmsob3JpZ2luLCBsaW5rKQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGFwcERiLnJzc0FydGljbGVEYW8uZ2V0KG9yaWdpbiwgbGluaywgc29ydCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByc3NBcnRpY2xlPy5sZXQgeyBhcnRpY2xlIC0+CiAgICAgICAgICAgICAgICAgICAgaWYgKCFhcnRpY2xlLmRlc2NyaXB0aW9uLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBjb250ZW50TGl2ZURhdGEucG9zdFZhbHVlKGFydGljbGUuZGVzY3JpcHRpb24hISkKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICByc3NTb3VyY2U/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgcnVsZUNvbnRlbnQgPSBpdC5ydWxlQ29udGVudAogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFydWxlQ29udGVudC5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBsb2FkQ29udGVudChhcnRpY2xlLCBydWxlQ29udGVudCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbG9hZFVybChhcnRpY2xlLmxpbmssIGFydGljbGUub3JpZ2luKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9ID86IGxvYWRVcmwoYXJ0aWNsZS5saW5rLCBhcnRpY2xlLm9yaWdpbikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9ID86IHJldHVybkBleGVjdXRlCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB2YWwgcnVsZUNvbnRlbnQgPSByc3NTb3VyY2U/LnJ1bGVDb250ZW50CiAgICAgICAgICAgICAgICB2YWwgc3RhcnRIdG1sID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKCJzdGFydEh0bWwiKQogICAgICAgICAgICAgICAgdmFsIG9wZW5VcmwgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoIm9wZW5VcmwiKQogICAgICAgICAgICAgICAgaWYgKHN0YXJ0SHRtbCAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgbG9hZFN0YXJ0SHRtbChzdGFydEh0bWwpCiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKHJ1bGVDb250ZW50LmlzTnVsbE9yQmxhbmsoKSB8fCByc3NTb3VyY2UhIS5zaW5nbGVVcmwpIHsKICAgICAgICAgICAgICAgICAgICBsb2FkVXJsKG9wZW5VcmwsIG9yaWdpbikKICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAob3BlblVybCAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHJzc0FydGljbGUgPSBhcHBEYi5yc3NBcnRpY2xlRGFvLmdldEJ5TGluayhvcmlnaW4sIG9wZW5VcmwpID86IFJzc0FydGljbGUoCiAgICAgICAgICAgICAgICAgICAgICAgIG9yaWdpbiwgdGl0bGUsIHRpdGxlLCBsaW5rID0gb3BlblVybCkKICAgICAgICAgICAgICAgICAgICBsb2FkQ29udGVudChyc3NBcnRpY2xlLCBydWxlQ29udGVudCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgc3VjY2Vzcz8uaW52b2tlKCkKICAgICAgICB9Lm9uRmluYWxseSB7CiAgICAgICAgICAgIHVwU3Rhck1lbnVEYXRhLnBvc3RWYWx1ZSh0cnVlKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGxvYWRVcmwodXJsOiBTdHJpbmc/LCBiYXNlVXJsOiBTdHJpbmcpIHsKICAgICAgICB2YWwgYW5hbHl6ZVVybCA9IEFuYWx5emVVcmwoCiAgICAgICAgICAgIG1VcmwgPSB1cmwgPzogYmFzZVVybCwKICAgICAgICAgICAgYmFzZVVybCA9IGJhc2VVcmwsCiAgICAgICAgICAgIHNvdXJjZSA9IHJzc1NvdXJjZSwKICAgICAgICAgICAgY29yb3V0aW5lQ29udGV4dCA9IGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCksCiAgICAgICAgICAgIGhhc0xvZ2luSGVhZGVyID0gZmFsc2UKICAgICAgICApCiAgICAgICAgdXJsTGl2ZURhdGEucG9zdFZhbHVlKGFuYWx5emVVcmwpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbG9hZENvbnRlbnQocnNzQXJ0aWNsZTogUnNzQXJ0aWNsZSwgcnVsZUNvbnRlbnQ6IFN0cmluZykgewogICAgICAgIHZhbCBzb3VyY2UgPSByc3NTb3VyY2UgPzogcmV0dXJuCiAgICAgICAgUnNzLmdldENvbnRlbnQodmlld01vZGVsU2NvcGUsIHJzc0FydGljbGUsIHJ1bGVDb250ZW50LCBzb3VyY2UpCiAgICAgICAgICAgIC5vblN1Y2Nlc3MoSU8pIHsgYm9keSAtPgogICAgICAgICAgICAgICAgcnNzQXJ0aWNsZS5kZXNjcmlwdGlvbiA9IGJvZHkKICAgICAgICAgICAgICAgIGFwcERiLnJzc0FydGljbGVEYW8uaW5zZXJ0KHJzc0FydGljbGUpCiAgICAgICAgICAgICAgICByc3NTdGFyPy5sZXQgewogICAgICAgICAgICAgICAgICAgIGl0LmRlc2NyaXB0aW9uID0gYm9keQogICAgICAgICAgICAgICAgICAgIGFwcERiLnJzc1N0YXJEYW8uaW5zZXJ0KGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdGhpc0BSZWFkUnNzVmlld01vZGVsLnJzc0FydGljbGUgPSByc3NBcnRpY2xlCiAgICAgICAgICAgICAgICBjb250ZW50TGl2ZURhdGEucG9zdFZhbHVlKGJvZHkpCiAgICAgICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgICAgICBjb250ZW50TGl2ZURhdGEucG9zdFZhbHVlKCLliqDovb3mraPmloflpLHotKVcbiR7aXQuc3RhY2tUcmFjZVRvU3RyaW5nKCl9IikKICAgICAgICAgICAgfQogICAgfQoKICAgIGZ1biByZWZyZXNoKGZpbmlzaDogKCkgLT4gVW5pdCkgewogICAgICAgIHZhbCByc3NBcnRpY2xlID0gcnNzQXJ0aWNsZSA/OiByZXR1cm4gZmluaXNoLmludm9rZSgpCiAgICAgICAgaWYgKCFyc3NBcnRpY2xlLmRlc2NyaXB0aW9uLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICByZXR1cm4gZmluaXNoLmludm9rZSgpCiAgICAgICAgfQogICAgICAgIHZhbCByc3NTb3VyY2UgPSByc3NTb3VyY2UgPzogbGV0IHsKICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaSgi6K6i6ZiF5rqQ5LiN5a2Y5ZyoIikKICAgICAgICAgICAgcmV0dXJuIGZpbmlzaC5pbnZva2UoKQogICAgICAgIH0KICAgICAgICB2YWwgcnVsZUNvbnRlbnQgPSByc3NTb3VyY2UucnVsZUNvbnRlbnQKICAgICAgICBpZiAoIXJ1bGVDb250ZW50LmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICBsb2FkQ29udGVudChyc3NBcnRpY2xlLCBydWxlQ29udGVudCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBmaW5pc2guaW52b2tlKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGZhdm9yaXRlKCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICByc3NTdGFyPy5sZXQgewogICAgICAgICAgICAgICAgYXBwRGIucnNzU3RhckRhby5kZWxldGUoaXQub3JpZ2luLCBpdC5saW5rKQogICAgICAgICAgICAgICAgcnNzU3RhciA9IG51bGwKICAgICAgICAgICAgfSA/OiByc3NBcnRpY2xlPy50b1N0YXIoKT8ubGV0IHsKICAgICAgICAgICAgICAgIGFwcERiLnJzc1N0YXJEYW8uaW5zZXJ0KGl0KQogICAgICAgICAgICAgICAgcnNzU3RhciA9IGl0CiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIHVwU3Rhck1lbnVEYXRhLnBvc3RWYWx1ZSh0cnVlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYWRkRmF2b3JpdGUoKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHJzc1N0YXIgPzogcnNzQXJ0aWNsZT8udG9TdGFyKCk/LmxldCB7CiAgICAgICAgICAgICAgICBhcHBEYi5yc3NTdGFyRGFvLmluc2VydChpdCkKICAgICAgICAgICAgICAgIHJzc1N0YXIgPSBpdAogICAgICAgICAgICB9CiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICB1cFN0YXJNZW51RGF0YS5wb3N0VmFsdWUodHJ1ZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwZGF0ZUZhdm9yaXRlKCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICByc3NBcnRpY2xlPy50b1N0YXIoKT8ubGV0IHsKICAgICAgICAgICAgICAgIGFwcERiLnJzc1N0YXJEYW8udXBkYXRlKGl0KQogICAgICAgICAgICAgICAgcnNzU3RhciA9IGl0CiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIHVwU3Rhck1lbnVEYXRhLnBvc3RWYWx1ZSh0cnVlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGVsRmF2b3JpdGUoKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHJzc1N0YXI/LmxldCB7CiAgICAgICAgICAgICAgICBhcHBEYi5yc3NTdGFyRGFvLmRlbGV0ZShpdC5vcmlnaW4sIGl0LmxpbmspCiAgICAgICAgICAgICAgICByc3NTdGFyID0gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICB1cFN0YXJNZW51RGF0YS5wb3N0VmFsdWUodHJ1ZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNhdmVJbWFnZSh3ZWJQaWM6IFN0cmluZz8sIHVyaTogVXJpKSB7CiAgICAgICAgd2ViUGljID86IHJldHVybgogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICB2YWwgZmlsZU5hbWUgPSAiJHtBcHBDb25zdC5maWxlTmFtZUZvcm1hdC5mb3JtYXQoRGF0ZShTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSkpfS5qcGciCiAgICAgICAgICAgIHZhbCBieXRlQXJyYXkgPSB3ZWJEYXRhMmJpdG1hcCh3ZWJQaWMpID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiTlVMTCIpCiAgICAgICAgICAgIHVyaS53cml0ZUJ5dGVzKGNvbnRleHQsIGZpbGVOYW1lLCBieXRlQXJyYXkpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgQUNhY2hlLmdldCgpLnJlbW92ZShpbWFnZVBhdGhLZXkpCiAgICAgICAgICAgIGNvbnRleHQudG9hc3RPblVpKCLkv53lrZjlm77niYflpLHotKU6JHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIpCiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICBjb250ZXh0LnRvYXN0T25VaSgi5L+d5a2Y5oiQ5YqfIikKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biB3ZWJEYXRhMmJpdG1hcChkYXRhOiBTdHJpbmcpOiBCeXRlQXJyYXk/IHsKICAgICAgICByZXR1cm4gaWYgKFVSTFV0aWwuaXNWYWxpZFVybChkYXRhKSkgewogICAgICAgICAgICBva0h0dHBDbGllbnQubmV3Q2FsbFJlc3BvbnNlQm9keSB7CiAgICAgICAgICAgICAgICB1cmwoZGF0YSkKICAgICAgICAgICAgfS5ieXRlcygpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQmFzZTY0LmRlY29kZShkYXRhLnNwbGl0KCIsIikudG9UeXBlZEFycmF5KClbMV0sIEJhc2U2NC5ERUZBVUxUKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gY2xIdG1sKGNvbnRlbnQ6IFN0cmluZywgc3R5bGU6IFN0cmluZz8pOiBTdHJpbmcgewogICAgICAgIHZhbCBodG1sQnVpbGRlciA9IFN0cmluZ0J1aWxkZXIoY29udGVudC5sZW5ndGggKyBKU19VUkwubGVuZ3RoICsgMjAwKQogICAgICAgIGlmIChoYXNQcmVsb2FkSnMpIHsKICAgICAgICAgICAgdmFsIGhlYWRJbmRleCA9IGNvbnRlbnQuaW5kZXhPZigiPGhlYWQ+IikKICAgICAgICAgICAgaWYgKGhlYWRJbmRleCA+PSAwKSB7CiAgICAgICAgICAgICAgICBodG1sQnVpbGRlci5hcHBlbmQoY29udGVudCwgMCwgaGVhZEluZGV4ICsgNikKICAgICAgICAgICAgICAgIGh0bWxCdWlsZGVyLmFwcGVuZChKU19VUkwpCiAgICAgICAgICAgICAgICBodG1sQnVpbGRlci5hcHBlbmQoY29udGVudCwgaGVhZEluZGV4ICsgNiwgY29udGVudC5sZW5ndGgpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBodG1sQnVpbGRlci5hcHBlbmQoIjxoZWFkPiIpLmFwcGVuZChKU19VUkwpLmFwcGVuZCgiPC9oZWFkPiIpCiAgICAgICAgICAgICAgICBodG1sQnVpbGRlci5hcHBlbmQoY29udGVudCkKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGh0bWxCdWlsZGVyLmFwcGVuZChjb250ZW50KQogICAgICAgIH0KICAgICAgICB2YWwgc3R5bGVFbmRJbmRleCA9IGh0bWxCdWlsZGVyLmluZGV4T2YoIjwvc3R5bGU+IikKICAgICAgICByZXR1cm4gaWYgKHN0eWxlRW5kSW5kZXggPj0gMCkgewogICAgICAgICAgICBpZiAoIXN0eWxlLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICAgICAgaHRtbEJ1aWxkZXIuaW5zZXJ0KHN0eWxlRW5kSW5kZXggKyA4LCAiPHN0eWxlPiRzdHlsZTwvc3R5bGU+IikudG9TdHJpbmcoKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaHRtbEJ1aWxkZXIudG9TdHJpbmcoKQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIGZpbmFsU3R5bGUgPSBzdHlsZS50YWtlSWYgeyAhaXQuaXNOdWxsT3JCbGFuaygpIH0gPzoKICAgICAgICAgICAgImltZ3ttYXgtd2lkdGg6MTAwJSAhaW1wb3J0YW50OyB3aWR0aDphdXRvOyBoZWlnaHQ6YXV0bzt9dmlkZW97b2JqZWN0LWZpdDpmaWxsOyBtYXgtd2lkdGg6MTAwJSAhaW1wb3J0YW50OyB3aWR0aDphdXRvOyBoZWlnaHQ6YXV0bzt9Ym9keXt3b3JkLXdyYXA6YnJlYWstd29yZDsgaGVpZ2h0OmF1dG87bWF4LXdpZHRoOiAxMDAlOyB3aWR0aDphdXRvO30iCiAgICAgICAgICAgIHZhbCBoZWFkRW5kSW5kZXggPSBodG1sQnVpbGRlci5pbmRleE9mKCI8L2hlYWQ+IikKICAgICAgICAgICAgaWYgKGhlYWRFbmRJbmRleCA+PSAwKSB7CiAgICAgICAgICAgICAgICBodG1sQnVpbGRlci5pbnNlcnQoaGVhZEVuZEluZGV4LCAiPHN0eWxlPiRmaW5hbFN0eWxlPC9zdHlsZT4iKS50b1N0cmluZygpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBodG1sQnVpbGRlci5pbnNlcnQoMCwgIjxzdHlsZT4kZmluYWxTdHlsZTwvc3R5bGU+IikudG9TdHJpbmcoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxvYWRTdGFydEh0bWwoc3RhcnRIdG1sOiBTdHJpbmcpIHsKICAgICAgICB2YWwgc291cmNlID0gcnNzU291cmNlID86IHJldHVybgogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICB2YWwgamF2YXNjcmlwdCA9IHJzc1NvdXJjZT8uc3RhcnRKcwogICAgICAgICAgICB2YXIgcHJvY2Vzc2VkSHRtbCA9IGlmICghamF2YXNjcmlwdC5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgICAgIHZhbCBib2R5RW5kSW5kZXggPSBzdGFydEh0bWwuaW5kZXhPZigiPC9ib2R5PiIpCiAgICAgICAgICAgICAgICBpZiAoYm9keUVuZEluZGV4ID49IDApIHsKICAgICAgICAgICAgICAgICAgICBTdHJpbmdCdWlsZGVyKHN0YXJ0SHRtbC5sZW5ndGggKyBqYXZhc2NyaXB0Lmxlbmd0aCArIDIwKQogICAgICAgICAgICAgICAgICAgICAgICAuYXBwZW5kKHN0YXJ0SHRtbCwgMCwgYm9keUVuZEluZGV4KQogICAgICAgICAgICAgICAgICAgICAgICAuYXBwZW5kKCI8c2NyaXB0PiRqYXZhc2NyaXB0PC9zY3JpcHQ+IikKICAgICAgICAgICAgICAgICAgICAgICAgLmFwcGVuZChzdGFydEh0bWwsIGJvZHlFbmRJbmRleCwgc3RhcnRIdG1sLmxlbmd0aCkKICAgICAgICAgICAgICAgICAgICAgICAgLnRvU3RyaW5nKCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgU3RyaW5nQnVpbGRlcihzdGFydEh0bWwubGVuZ3RoICsgamF2YXNjcmlwdC5sZW5ndGggKyAyNSkKICAgICAgICAgICAgICAgICAgICAgICAgLmFwcGVuZCgiPGJvZHk+IikKICAgICAgICAgICAgICAgICAgICAgICAgLmFwcGVuZChzdGFydEh0bWwpCiAgICAgICAgICAgICAgICAgICAgICAgIC5hcHBlbmQoIjxzY3JpcHQ+JGphdmFzY3JpcHQ8L3NjcmlwdD4iKQogICAgICAgICAgICAgICAgICAgICAgICAuYXBwZW5kKCI8L2JvZHk+IikKICAgICAgICAgICAgICAgICAgICAgICAgLnRvU3RyaW5nKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHN0YXJ0SHRtbAogICAgICAgICAgICB9CiAgICAgICAgICAgIHByb2Nlc3NlZEh0bWwgPSBjbEh0bWwocHJvY2Vzc2VkSHRtbCwgc291cmNlLnN0YXJ0U3R5bGUgPzogc291cmNlLnN0eWxlKQogICAgICAgICAgICBodG1sTGl2ZURhdGEucG9zdFZhbHVlKHByb2Nlc3NlZEh0bWwpCiAgICAgICAgfQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biByZWFkQWxvdWQodGV4dDogU3RyaW5nKSB7CiAgICAgICAgaWYgKHR0cyA9PSBudWxsKSB7CiAgICAgICAgICAgIHR0cyA9IFRUUygpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHNldFNwZWFrU3RhdGVMaXN0ZW5lcihvYmplY3QgOiBUVFMuU3BlYWtTdGF0ZUxpc3RlbmVyIHsKICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25TdGFydCgpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdXBUdHNNZW51RGF0YS5wb3N0VmFsdWUodHJ1ZSkKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkRvbmUoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHVwVHRzTWVudURhdGEucG9zdFZhbHVlKGZhbHNlKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdHRzPy5zcGVhayh0ZXh0KQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkNsZWFyZWQoKSB7CiAgICAgICAgc3VwZXIub25DbGVhcmVkKCkKICAgICAgICB0dHM/LmNsZWFyVHRzKCkKICAgIH0KCn0=
+package io.legado.app.ui.rss.read
+
+import android.app.Application
+import android.content.Intent
+import android.net.Uri
+import android.util.Base64
+import android.webkit.URLUtil
+import androidx.lifecycle.MutableLiveData
+import androidx.lifecycle.viewModelScope
+import com.script.rhino.runScriptWithContext
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.AppConst
+import io.legado.app.constant.AppConst.imagePathKey
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.RssArticle
+import io.legado.app.data.entities.RssSource
+import io.legado.app.data.entities.RssStar
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.TTS
+import io.legado.app.help.http.newCallResponseBody
+import io.legado.app.help.http.imageHttpClient as okHttpClient
+import io.legado.app.help.webView.WebJsExtensions.Companion.JS_URL
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import io.legado.app.model.rss.Rss
+import io.legado.app.utils.ACache
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.writeBytes
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.currentCoroutineContext
+import splitties.init.appCtx
+import java.util.Date
+
+
+class ReadRssViewModel(application: Application) : BaseViewModel(application) {
+    var rssSource: RssSource? = null
+    var rssArticle: RssArticle? = null
+    var tts: TTS? = null
+    val contentLiveData = MutableLiveData<String>()
+    val urlLiveData = MutableLiveData<AnalyzeUrl>()
+    val htmlLiveData = MutableLiveData<String>()
+    var rssStar: RssStar? = null
+    val upTtsMenuData = MutableLiveData<Boolean>()
+    val upStarMenuData = MutableLiveData<Boolean>()
+    val upTitleData = MutableLiveData<String>()
+    var headerMap: Map<String, String> = emptyMap()
+    var origin: String? = null
+    var hasPreloadJs = false
+
+    fun initData(intent: Intent, success: (() -> Unit)? = null) {
+        execute {
+            val origin = intent.getStringExtra("origin") ?: return@execute
+            this@ReadRssViewModel.origin = origin
+            val title = intent.getStringExtra("title") ?: rssSource!!.sourceName
+            upTitleData.postValue(title)
+            val link = intent.getStringExtra("link")
+            rssSource = appDb.rssSourceDao.getByKey(origin)?.also {
+                hasPreloadJs = !it.preloadJs.isNullOrBlank()
+            }
+            headerMap = runScriptWithContext {
+                rssSource?.getHeaderMap() ?: emptyMap()
+            }
+            if (link != null) {
+                rssStar = appDb.rssStarDao.get(origin, link)
+                val sort = intent.getStringExtra("sort")
+                rssArticle = rssStar?.toRssArticle()
+                    ?: if (sort == null) {
+                        appDb.rssArticleDao.getByLink(origin, link)
+                    } else {
+                        appDb.rssArticleDao.get(origin, link, sort)
+                    }
+                rssArticle?.let { article ->
+                    if (!article.description.isNullOrBlank()) {
+                        contentLiveData.postValue(article.description!!)
+                    } else {
+                        rssSource?.let {
+                            val ruleContent = it.ruleContent
+                            if (!ruleContent.isNullOrBlank()) {
+                                loadContent(article, ruleContent)
+                            } else {
+                                loadUrl(article.link, article.origin)
+                            }
+                        } ?: loadUrl(article.link, article.origin)
+                    }
+                } ?: return@execute
+            } else {
+                val ruleContent = rssSource?.ruleContent
+                val startHtml = intent.getStringExtra("startHtml")
+                val openUrl = intent.getStringExtra("openUrl")
+                if (startHtml != null) {
+                    loadStartHtml(startHtml)
+                } else if (ruleContent.isNullOrBlank() || rssSource!!.singleUrl) {
+                    loadUrl(openUrl, origin)
+                } else if (openUrl != null) {
+                    val rssArticle = appDb.rssArticleDao.getByLink(origin, openUrl) ?: RssArticle(
+                        origin, title, title, link = openUrl)
+                    loadContent(rssArticle, ruleContent)
+                }
+            }
+        }.onSuccess {
+            success?.invoke()
+        }.onFinally {
+            upStarMenuData.postValue(true)
+        }
+    }
+
+    private suspend fun loadUrl(url: String?, baseUrl: String) {
+        val analyzeUrl = AnalyzeUrl(
+            mUrl = url ?: baseUrl,
+            baseUrl = baseUrl,
+            source = rssSource,
+            coroutineContext = currentCoroutineContext(),
+            hasLoginHeader = false
+        )
+        urlLiveData.postValue(analyzeUrl)
+    }
+
+    private fun loadContent(rssArticle: RssArticle, ruleContent: String) {
+        val source = rssSource ?: return
+        Rss.getContent(viewModelScope, rssArticle, ruleContent, source)
+            .onSuccess(IO) { body ->
+                rssArticle.description = body
+                appDb.rssArticleDao.insert(rssArticle)
+                rssStar?.let {
+                    it.description = body
+                    appDb.rssStarDao.insert(it)
+                }
+                this@ReadRssViewModel.rssArticle = rssArticle
+                contentLiveData.postValue(body)
+            }.onError {
+                contentLiveData.postValue("加载正文失败\n${it.stackTraceToString()}")
+            }
+    }
+
+    fun refresh(finish: () -> Unit) {
+        val rssArticle = rssArticle ?: return finish.invoke()
+        if (!rssArticle.description.isNullOrBlank()) {
+            return finish.invoke()
+        }
+        val rssSource = rssSource ?: let {
+            appCtx.toastOnUi("订阅源不存在")
+            return finish.invoke()
+        }
+        val ruleContent = rssSource.ruleContent
+        if (!ruleContent.isNullOrBlank()) {
+            loadContent(rssArticle, ruleContent)
+        } else {
+            finish.invoke()
+        }
+    }
+
+    fun favorite() {
+        execute {
+            rssStar?.let {
+                appDb.rssStarDao.delete(it.origin, it.link)
+                rssStar = null
+            } ?: rssArticle?.toStar()?.let {
+                appDb.rssStarDao.insert(it)
+                rssStar = it
+            }
+        }.onSuccess {
+            upStarMenuData.postValue(true)
+        }
+    }
+
+    fun addFavorite() {
+        execute {
+            rssStar ?: rssArticle?.toStar()?.let {
+                appDb.rssStarDao.insert(it)
+                rssStar = it
+            }
+        }.onSuccess {
+            upStarMenuData.postValue(true)
+        }
+    }
+
+    fun updateFavorite() {
+        execute {
+            rssArticle?.toStar()?.let {
+                appDb.rssStarDao.update(it)
+                rssStar = it
+            }
+        }.onSuccess {
+            upStarMenuData.postValue(true)
+        }
+    }
+
+    fun delFavorite() {
+        execute {
+            rssStar?.let {
+                appDb.rssStarDao.delete(it.origin, it.link)
+                rssStar = null
+            }
+        }.onSuccess {
+            upStarMenuData.postValue(true)
+        }
+    }
+
+    fun saveImage(webPic: String?, uri: Uri) {
+        webPic ?: return
+        execute {
+            val fileName = "${AppConst.fileNameFormat.format(Date(System.currentTimeMillis()))}.jpg"
+            val byteArray = webData2bitmap(webPic) ?: throw NoStackTraceException("NULL")
+            uri.writeBytes(context, fileName, byteArray)
+        }.onError {
+            ACache.get().remove(imagePathKey)
+            context.toastOnUi("保存图片失败:${it.localizedMessage}")
+        }.onSuccess {
+            context.toastOnUi("保存成功")
+        }
+    }
+
+    private suspend fun webData2bitmap(data: String): ByteArray? {
+        return if (URLUtil.isValidUrl(data)) {
+            okHttpClient.newCallResponseBody {
+                url(data)
+            }.bytes()
+        } else {
+            Base64.decode(data.split(",").toTypedArray()[1], Base64.DEFAULT)
+        }
+    }
+
+    fun clHtml(content: String, style: String?): String {
+        val htmlBuilder = StringBuilder(content.length + JS_URL.length + 200)
+        if (hasPreloadJs) {
+            val headIndex = content.indexOf("<head>")
+            if (headIndex >= 0) {
+                htmlBuilder.append(content, 0, headIndex + 6)
+                htmlBuilder.append(JS_URL)
+                htmlBuilder.append(content, headIndex + 6, content.length)
+            } else {
+                htmlBuilder.append("<head>").append(JS_URL).append("</head>")
+                htmlBuilder.append(content)
+            }
+        } else {
+            htmlBuilder.append(content)
+        }
+        val styleEndIndex = htmlBuilder.indexOf("</style>")
+        return if (styleEndIndex >= 0) {
+            if (!style.isNullOrBlank()) {
+                htmlBuilder.insert(styleEndIndex + 8, "<style>$style</style>").toString()
+            } else {
+                htmlBuilder.toString()
+            }
+        } else {
+            val finalStyle = style.takeIf { !it.isNullOrBlank() } ?:
+            "img{max-width:100% !important; width:auto; height:auto;}video{object-fit:fill; max-width:100% !important; width:auto; height:auto;}body{word-wrap:break-word; height:auto;max-width: 100%; width:auto;}"
+            val headEndIndex = htmlBuilder.indexOf("</head>")
+            if (headEndIndex >= 0) {
+                htmlBuilder.insert(headEndIndex, "<style>$finalStyle</style>").toString()
+            } else {
+                htmlBuilder.insert(0, "<style>$finalStyle</style>").toString()
+            }
+        }
+    }
+
+    private fun loadStartHtml(startHtml: String) {
+        val source = rssSource ?: return
+        execute {
+            val javascript = rssSource?.startJs
+            var processedHtml = if (!javascript.isNullOrBlank()) {
+                val bodyEndIndex = startHtml.indexOf("</body>")
+                if (bodyEndIndex >= 0) {
+                    StringBuilder(startHtml.length + javascript.length + 20)
+                        .append(startHtml, 0, bodyEndIndex)
+                        .append("<script>$javascript</script>")
+                        .append(startHtml, bodyEndIndex, startHtml.length)
+                        .toString()
+                } else {
+                    StringBuilder(startHtml.length + javascript.length + 25)
+                        .append("<body>")
+                        .append(startHtml)
+                        .append("<script>$javascript</script>")
+                        .append("</body>")
+                        .toString()
+                }
+            } else {
+                startHtml
+            }
+            processedHtml = clHtml(processedHtml, source.startStyle ?: source.style)
+            htmlLiveData.postValue(processedHtml)
+        }
+    }
+
+    @Synchronized
+    fun readAloud(text: String) {
+        if (tts == null) {
+            tts = TTS().apply {
+                setSpeakStateListener(object : TTS.SpeakStateListener {
+                    override fun onStart() {
+                        upTtsMenuData.postValue(true)
+                    }
+
+                    override fun onDone() {
+                        upTtsMenuData.postValue(false)
+                    }
+                })
+            }
+        }
+        tts?.speak(text)
+    }
+
+    override fun onCleared() {
+        super.onCleared()
+        tts?.clearTts()
+    }
+
+}

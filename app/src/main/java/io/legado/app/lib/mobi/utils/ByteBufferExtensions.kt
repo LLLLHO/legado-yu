@@ -1,1 +1,72 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLnV0aWxzCgppbXBvcnQgamF2YS5uaW8uQnl0ZUJ1ZmZlcgppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5DaGFyc2V0CgpmdW4gQnl0ZUJ1ZmZlci5yZWFkQnl0ZUFycmF5KG9mZnNldDogSW50LCBsZW46IEludCk6IEJ5dGVBcnJheSB7CiAgICBwb3NpdGlvbihvZmZzZXQpCiAgICB2YWwgYiA9IEJ5dGVBcnJheShsZW4pCiAgICBnZXQoYikKICAgIHJldHVybiBiCn0KCmZ1biBCeXRlQnVmZmVyLnJlYWRCeXRlQXJyYXkobGVuOiBJbnQpOiBCeXRlQXJyYXkgewogICAgdmFsIGIgPSBCeXRlQXJyYXkobGVuKQogICAgZ2V0KGIpCiAgICByZXR1cm4gYgp9CgpmdW4gQnl0ZUJ1ZmZlci5yZWFkSW50QXJyYXkob2Zmc2V0OiBJbnQsIGxlbjogSW50KTogSW50QXJyYXkgewogICAgcG9zaXRpb24ob2Zmc2V0KQogICAgcmV0dXJuIEludEFycmF5KGxlbikgewogICAgICAgIGdldEludCgpCiAgICB9Cn0KCmZ1biBCeXRlQnVmZmVyLnJlYWRVSW50MTZBcnJheShvZmZzZXQ6IEludCwgbGVuOiBJbnQpOiBJbnRBcnJheSB7CiAgICBwb3NpdGlvbihvZmZzZXQpCiAgICByZXR1cm4gSW50QXJyYXkobGVuKSB7CiAgICAgICAgZ2V0U2hvcnQoKSBhbmQgMHhGRkZGCiAgICB9Cn0KCmZ1biBCeXRlQnVmZmVyLnJlYWRTdHJpbmcobGVuOiBJbnQpOiBTdHJpbmcgewogICAgcmV0dXJuIFN0cmluZyhyZWFkQnl0ZUFycmF5KGxlbikpCn0KCmZ1biBCeXRlQnVmZmVyLnJlYWRTdHJpbmcob2Zmc2V0OiBJbnQsIGxlbjogSW50KTogU3RyaW5nIHsKICAgIHJldHVybiBTdHJpbmcocmVhZEJ5dGVBcnJheShvZmZzZXQsIGxlbikpCn0KCmZ1biBCeXRlQnVmZmVyLnJlYWRTdHJpbmcob2Zmc2V0OiBJbnQsIGxlbjogSW50LCBjaGFyc2V0OiBDaGFyc2V0KTogU3RyaW5nIHsKICAgIHJldHVybiBTdHJpbmcocmVhZEJ5dGVBcnJheShvZmZzZXQsIGxlbiksIGNoYXJzZXQpCn0KCmZ1biBCeXRlQnVmZmVyLnJlYWRVSW50OChvZmZzZXQ6IEludCk6IEludCB7CiAgICBwb3NpdGlvbihvZmZzZXQpCiAgICByZXR1cm4gZ2V0KCkgYW5kIDB4RkYKfQoKZnVuIEJ5dGVCdWZmZXIucmVhZFVJbnQ4KCk6IEludCB7CiAgICByZXR1cm4gZ2V0KCkgYW5kIDB4RkYKfQoKZnVuIEJ5dGVCdWZmZXIucmVhZFVJbnQxNihvZmZzZXQ6IEludCk6IEludCB7CiAgICBwb3NpdGlvbihvZmZzZXQpCiAgICByZXR1cm4gZ2V0U2hvcnQoKSBhbmQgMHhGRkZGCn0KCmZ1biBCeXRlQnVmZmVyLnJlYWRVSW50MzIob2Zmc2V0OiBJbnQpOiBJbnQgewogICAgcG9zaXRpb24ob2Zmc2V0KQogICAgcmV0dXJuIGdldEludCgpCn0KCmZ1biBCeXRlQnVmZmVyLnJlYWRVSW50MzIoKTogSW50IHsKICAgIHJldHVybiBnZXRJbnQoKQp9CgpmdW4gQnl0ZUJ1ZmZlci5yZWFkVUludDY0KG9mZnNldDogSW50KTogTG9uZyB7CiAgICBwb3NpdGlvbihvZmZzZXQpCiAgICByZXR1cm4gZ2V0TG9uZygpCn0KCg==
+package io.legado.app.lib.mobi.utils
+
+import java.nio.ByteBuffer
+import java.nio.charset.Charset
+
+fun ByteBuffer.readByteArray(offset: Int, len: Int): ByteArray {
+    position(offset)
+    val b = ByteArray(len)
+    get(b)
+    return b
+}
+
+fun ByteBuffer.readByteArray(len: Int): ByteArray {
+    val b = ByteArray(len)
+    get(b)
+    return b
+}
+
+fun ByteBuffer.readIntArray(offset: Int, len: Int): IntArray {
+    position(offset)
+    return IntArray(len) {
+        getInt()
+    }
+}
+
+fun ByteBuffer.readUInt16Array(offset: Int, len: Int): IntArray {
+    position(offset)
+    return IntArray(len) {
+        getShort() and 0xFFFF
+    }
+}
+
+fun ByteBuffer.readString(len: Int): String {
+    return String(readByteArray(len))
+}
+
+fun ByteBuffer.readString(offset: Int, len: Int): String {
+    return String(readByteArray(offset, len))
+}
+
+fun ByteBuffer.readString(offset: Int, len: Int, charset: Charset): String {
+    return String(readByteArray(offset, len), charset)
+}
+
+fun ByteBuffer.readUInt8(offset: Int): Int {
+    position(offset)
+    return get() and 0xFF
+}
+
+fun ByteBuffer.readUInt8(): Int {
+    return get() and 0xFF
+}
+
+fun ByteBuffer.readUInt16(offset: Int): Int {
+    position(offset)
+    return getShort() and 0xFFFF
+}
+
+fun ByteBuffer.readUInt32(offset: Int): Int {
+    position(offset)
+    return getInt()
+}
+
+fun ByteBuffer.readUInt32(): Int {
+    return getInt()
+}
+
+fun ByteBuffer.readUInt64(offset: Int): Long {
+    position(offset)
+    return getLong()
+}
+

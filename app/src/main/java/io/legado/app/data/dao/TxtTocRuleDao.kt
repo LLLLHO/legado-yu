@@ -1,1 +1,45 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuVHh0VG9jUnVsZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwoKQERhbwppbnRlcmZhY2UgVHh0VG9jUnVsZURhbyB7CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIHR4dFRvY1J1bGVzIG9yZGVyIGJ5IHNlcmlhbE51bWJlciIpCiAgICBmdW4gb2JzZXJ2ZUFsbCgpOiBGbG93PExpc3Q8VHh0VG9jUnVsZT4+CgogICAgQGdldDpRdWVyeSgic2VsZWN0ICogZnJvbSB0eHRUb2NSdWxlcyBvcmRlciBieSBzZXJpYWxOdW1iZXIiKQogICAgdmFsIGFsbDogTGlzdDxUeHRUb2NSdWxlPgoKICAgIEBnZXQ6UXVlcnkoInNlbGVjdCAqIGZyb20gdHh0VG9jUnVsZXMgd2hlcmUgZW5hYmxlID0gMSBvcmRlciBieSBzZXJpYWxOdW1iZXIiKQogICAgdmFsIGVuYWJsZWQ6IExpc3Q8VHh0VG9jUnVsZT4KCiAgICBAZ2V0OlF1ZXJ5KCJzZWxlY3QgKiBmcm9tIHR4dFRvY1J1bGVzIHdoZXJlIGVuYWJsZSAhPSAxIG9yZGVyIGJ5IHNlcmlhbE51bWJlciIpCiAgICB2YWwgZGlzYWJsZWQ6IExpc3Q8VHh0VG9jUnVsZT4KCiAgICBAZ2V0OlF1ZXJ5KCJzZWxlY3QgY291bnQoKikgZnJvbSB0eHRUb2NSdWxlcyIpCiAgICB2YWwgY291bnQ6IEludAoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSB0eHRUb2NSdWxlcyB3aGVyZSBpZCA9IDppZCIpCiAgICBmdW4gZ2V0KGlkOiBMb25nKTogVHh0VG9jUnVsZT8KCiAgICBAZ2V0OlF1ZXJ5KCJzZWxlY3QgaWZOdWxsKG1pbihzZXJpYWxOdW1iZXIpLCAwKSBmcm9tIHR4dFRvY1J1bGVzIikKICAgIHZhbCBtaW5PcmRlcjogSW50CgogICAgQGdldDpRdWVyeSgic2VsZWN0IGlmTnVsbChtYXgoc2VyaWFsTnVtYmVyKSwgMCkgZnJvbSB0eHRUb2NSdWxlcyIpCiAgICB2YWwgbWF4T3JkZXI6IEludAoKICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQogICAgZnVuIGluc2VydCh2YXJhcmcgcnVsZTogVHh0VG9jUnVsZSkKCiAgICBAVXBkYXRlKG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biB1cGRhdGUodmFyYXJnIHJ1bGU6IFR4dFRvY1J1bGUpCgogICAgQERlbGV0ZQogICAgZnVuIGRlbGV0ZSh2YXJhcmcgcnVsZTogVHh0VG9jUnVsZSkKCiAgICBAUXVlcnkoImRlbGV0ZSBmcm9tIHR4dFRvY1J1bGVzIHdoZXJlIGlkIDwgMCIpCiAgICBmdW4gZGVsZXRlRGVmYXVsdCgpCn0=
+package io.legado.app.data.dao
+
+import androidx.room.*
+import io.legado.app.data.entities.TxtTocRule
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface TxtTocRuleDao {
+
+    @Query("select * from txtTocRules order by serialNumber")
+    fun observeAll(): Flow<List<TxtTocRule>>
+
+    @get:Query("select * from txtTocRules order by serialNumber")
+    val all: List<TxtTocRule>
+
+    @get:Query("select * from txtTocRules where enable = 1 order by serialNumber")
+    val enabled: List<TxtTocRule>
+
+    @get:Query("select * from txtTocRules where enable != 1 order by serialNumber")
+    val disabled: List<TxtTocRule>
+
+    @get:Query("select count(*) from txtTocRules")
+    val count: Int
+
+    @Query("select * from txtTocRules where id = :id")
+    fun get(id: Long): TxtTocRule?
+
+    @get:Query("select ifNull(min(serialNumber), 0) from txtTocRules")
+    val minOrder: Int
+
+    @get:Query("select ifNull(max(serialNumber), 0) from txtTocRules")
+    val maxOrder: Int
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg rule: TxtTocRule)
+
+    @Update(onConflict = OnConflictStrategy.REPLACE)
+    fun update(vararg rule: TxtTocRule)
+
+    @Delete
+    fun delete(vararg rule: TxtTocRule)
+
+    @Query("delete from txtTocRules where id < 0")
+    fun deleteDefault()
+}

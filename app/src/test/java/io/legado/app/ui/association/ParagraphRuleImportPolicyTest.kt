@@ -1,1 +1,26 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlBhcmFncmFwaFJ1bGUKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFBhcmFncmFwaFJ1bGVJbXBvcnRQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIHNtYWxsUnVsZVJlbWFpbnNFZGl0YWJsZSgpIHsKICAgICAgICBhc3NlcnRUcnVlKFBhcmFncmFwaFJ1bGVJbXBvcnRQb2xpY3kuaXNFZGl0YWJsZShQYXJhZ3JhcGhSdWxlKG5hbWUgPSAic21hbGwiLCBzY3JpcHQgPSAicmV0dXJuIHRydWUiKSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBvdmVyc2l6ZWRSdWxlVXNlc1JlYWRPbmx5TW9kZSgpIHsKICAgICAgICB2YWwgcnVsZSA9IFBhcmFncmFwaFJ1bGUoc2NyaXB0ID0gIngiLnJlcGVhdChQYXJhZ3JhcGhSdWxlSW1wb3J0UG9saWN5Lk1BWF9FRElUQUJMRV9CWVRFUy50b0ludCgpICsgMSkpCgogICAgICAgIGFzc2VydEZhbHNlKFBhcmFncmFwaFJ1bGVJbXBvcnRQb2xpY3kuaXNFZGl0YWJsZShydWxlKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHV0ZjhCdWRnZXRDb3VudHNNdWx0aWJ5dGVDaGFyYWN0ZXJzKCkgewogICAgICAgIGFzc2VydFRydWUoUGFyYWdyYXBoUnVsZUltcG9ydFBvbGljeS51dGY4Qnl0ZUNvdW50KCLkuaYiKSA9PSAzTCkKICAgIH0KfQo=
+package io.legado.app.ui.association
+
+import io.legado.app.data.entities.ParagraphRule
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class ParagraphRuleImportPolicyTest {
+
+    @Test
+    fun smallRuleRemainsEditable() {
+        assertTrue(ParagraphRuleImportPolicy.isEditable(ParagraphRule(name = "small", script = "return true")))
+    }
+
+    @Test
+    fun oversizedRuleUsesReadOnlyMode() {
+        val rule = ParagraphRule(script = "x".repeat(ParagraphRuleImportPolicy.MAX_EDITABLE_BYTES.toInt() + 1))
+
+        assertFalse(ParagraphRuleImportPolicy.isEditable(rule))
+    }
+
+    @Test
+    fun utf8BudgetCountsMultibyteCharacters() {
+        assertTrue(ParagraphRuleImportPolicy.utf8ByteCount("书") == 3L)
+    }
+}

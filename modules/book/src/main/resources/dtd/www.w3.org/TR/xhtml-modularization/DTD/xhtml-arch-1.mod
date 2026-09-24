@@ -1,1 +1,36 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBCYXNlIEFyY2hpdGVjdHVyZSBNb2R1bGUgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1hcmNoLTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDA1IFczQyAoTUlULCBFUkNJTSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLWFyY2gtMS5tb2QsdiAxLjEgMjAxMC8wNy8yOSAxMzo0Mjo0NiBiZXJ0YWlscyBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VMRU1FTlRTIFhIVE1MIEJhc2UgQXJjaGl0ZWN0dXJlIDEuMC8vRU4iCiAgICAgICAgICAgU1lTVEVNICJodHRwOi8vd3d3LnczLm9yZy9NYXJrVXAvRFREL3hodG1sLWFyY2gtMS5tb2QiCgogICAgICAgICBSZXZpc2lvbnM6CiAgICAgICAgIChub25lKQogICAgICAgICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tIFRoaXMgb3B0aW9uYWwgbW9kdWxlIGluY2x1ZGVzIGRlY2xhcmF0aW9ucyB0aGF0IGVuYWJsZSBYSFRNTCB0byBiZSB1c2VkCiAgICAgICAgIGFzIGEgYmFzZSBhcmNoaXRlY3R1cmUgYWNjb3JkaW5nIHRvIHRoZSAnQXJjaGl0ZWN0dXJhbCBGb3JtcyBEZWZpbml0aW9uCiAgICAgICAgIFJlcXVpcmVtZW50cycgKEFubmV4IEEuMywgSVNPL0lFQyAxMDc0NCwgMm5kIGVkaXRpb24pLiBGb3IgbW9yZSBpbmZvcm1hdGlvbgogICAgICAgICBvbiB1c2Ugb2YgYXJjaGl0ZWN0dXJhbCBmb3Jtcywgc2VlIHRoZSBIeVRpbWUgd2ViIHNpdGUgYXQ6CgogICAgICAgICAgICAgaHR0cDovL3d3dy5oeXRpbWUub3JnLwogICAgLS0+CgogICAgPD9JUzEwNzQ0IEFyY0Jhc2UgeGh0bWwgPz4KCiAgICA8IU5PVEFUSU9OIHhodG1sIFBVQkxJQyAiLS8vVzNDLy9OT1RBVElPTiBBRkRSIEFSQ0JBU0UgWEhUTUwgMS4xLy9FTiIgPgoKICAgIDwhLS0gRW50aXR5IGRlY2xhcmF0aW9uIGZvciBhc3NvY2lhdGVkIEFyY2hpdGVjdHVyYWwgRFRECiAgICAtLT4KICAgIDwhRU5USVRZIHhodG1sLWFyY2guZHRkUFVCTElDICItLy9XM0MvL0RURCBYSFRNTCBBcmNoaXRlY3R1cmUgMS4xLy9FTiIieGh0bWwxMS1hcmNoLmR0ZCIgPgoKICAgIDw/SVMxMDc0NDphcmNoIHhodG1scHVibGljLWlkICAgICAgID0gICItLy9XM0MvL05PVEFUSU9OIEFGRFIgQVJDQkFTRSBYSFRNTCAxLjEvL0VOImR0ZC1wdWJsaWMtaWQgICA9ICAiLS8vVzNDLy9EVEQgWEhUTUwgMS4xLy9FTiJkdGQtc3lzdGVtLWlkICAgPSAgInhodG1sMTEuZHRkImRvYy1lbGVtLWZvcm0gICA9ICAiaHRtbCJmb3JtLWF0dCAgICAgICAgPSAgImh0bWwicmVuYW1lci1hdHQgICAgID0gICJodG5hbWVzInN1cHByZXNzb3ItYXR0ICA9ICAiaHRzdXBwImRhdGEtaWdub3JlLWF0dCA9ICAiaHRpZ24iYXV0byAgICAgICAgICAgID0gICJBcmNBdXRvIm9wdGlvbnMgICAgICAgICA9ICAiSHRNb2RSZXEgSHRNb2RPcHQiSHRNb2RSZXEgICAgICAgID0gICJGcmFtZXdvcmsgVGV4dCBIeXBlcnRleHQgTGlzdHMgU3RydWN0dXJlIkh0TW9kT3B0ICAgICAgICA9ICAiU3RhbmRhcmQiPz4KCiAgICA8IS0tIGVuZCBvZiB4aHRtbC1hcmNoLTEubW9kIC0tPgo=
+<!-- ...................................................................... -->
+    <!-- XHTML Base Architecture Module  ...................................... -->
+    <!-- file: xhtml-arch-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-arch-1.mod,v 1.1 2010/07/29 13:42:46 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Base Architecture 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-arch-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- This optional module includes declarations that enable XHTML to be used
+         as a base architecture according to the 'Architectural Forms Definition
+         Requirements' (Annex A.3, ISO/IEC 10744, 2nd edition). For more information
+         on use of architectural forms, see the HyTime web site at:
+
+             http://www.hytime.org/
+    -->
+
+    <?IS10744 ArcBase xhtml ?>
+
+    <!NOTATION xhtml PUBLIC "-//W3C//NOTATION AFDR ARCBASE XHTML 1.1//EN" >
+
+    <!-- Entity declaration for associated Architectural DTD
+    -->
+    <!ENTITY xhtml-arch.dtdPUBLIC "-//W3C//DTD XHTML Architecture 1.1//EN""xhtml11-arch.dtd" >
+
+    <?IS10744:arch xhtmlpublic-id       =  "-//W3C//NOTATION AFDR ARCBASE XHTML 1.1//EN"dtd-public-id   =  "-//W3C//DTD XHTML 1.1//EN"dtd-system-id   =  "xhtml11.dtd"doc-elem-form   =  "html"form-att        =  "html"renamer-att     =  "htnames"suppressor-att  =  "htsupp"data-ignore-att =  "htign"auto            =  "ArcAuto"options         =  "HtModReq HtModOpt"HtModReq        =  "Framework Text Hypertext Lists Structure"HtModOpt        =  "Standard"?>
+
+    <!-- end of xhtml-arch-1.mod -->

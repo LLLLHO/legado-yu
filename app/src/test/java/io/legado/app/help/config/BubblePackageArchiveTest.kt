@@ -1,1 +1,107 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS5pby5SYW5kb21BY2Nlc3NGaWxlCmltcG9ydCBqYXZhLnV0aWwuemlwLlppcEVudHJ5CmltcG9ydCBqYXZhLnV0aWwuemlwLlppcE91dHB1dFN0cmVhbQppbXBvcnQga290bGluLmlvLnBhdGguY3JlYXRlVGVtcERpcmVjdG9yeQoKY2xhc3MgQnViYmxlUGFja2FnZUFyY2hpdmVUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGV4dHJhY3RzU2luZ2xlTWFuaWZlc3RBbmRBc3NldHMoKSB7CiAgICAgICAgdmFsIHJvb3QgPSBjcmVhdGVUZW1wRGlyZWN0b3J5KCJidWJibGUtYXJjaGl2ZS0iKS50b0ZpbGUoKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCB6aXAgPSBGaWxlKHJvb3QsICJwYWNrYWdlLnppcCIpCiAgICAgICAgICAgIHdyaXRlWmlwKHppcCwgbWFwT2YoInBhY2svYnViYmxlLmpzb24iIHRvICJ7fSIsICJwYWNrL2ljb24uc3ZnIiB0byAiPHN2Zy8+IikpCiAgICAgICAgICAgIHZhbCBkZXN0aW5hdGlvbiA9IEZpbGUocm9vdCwgIm91dCIpCgogICAgICAgICAgICB2YWwgcmVzdWx0ID0gQnViYmxlUGFja2FnZUFyY2hpdmUuZXh0cmFjdCh6aXAsIGRlc3RpbmF0aW9uKQoKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCJidWJibGUuanNvbiIsIHJlc3VsdC5tYW5pZmVzdEZpbGUubmFtZSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHJlc3VsdC5lbnRyeUNvdW50KQogICAgICAgICAgICBhc3NlcnRUcnVlKEZpbGUoZGVzdGluYXRpb24sICJwYWNrL2ljb24uc3ZnIikuaXNGaWxlKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJvb3QuZGVsZXRlUmVjdXJzaXZlbHkoKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlamVjdHNaaXBTbGlwQW5kRGVsZXRlc1BhcnRpYWxPdXRwdXQoKSB7CiAgICAgICAgdmFsIHJvb3QgPSBjcmVhdGVUZW1wRGlyZWN0b3J5KCJidWJibGUtYXJjaGl2ZS0iKS50b0ZpbGUoKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCB6aXAgPSBGaWxlKHJvb3QsICJwYWNrYWdlLnppcCIpCiAgICAgICAgICAgIHdyaXRlWmlwKHppcCwgbGlua2VkTWFwT2YoInNhZmUudHh0IiB0byAic2FmZSIsICIuLi9vdXRzaWRlLnR4dCIgdG8gImJhZCIpKQogICAgICAgICAgICB2YWwgZGVzdGluYXRpb24gPSBGaWxlKHJvb3QsICJvdXQiKQoKICAgICAgICAgICAgZXhwZWN0SU9FeGNlcHRpb24geyBCdWJibGVQYWNrYWdlQXJjaGl2ZS5leHRyYWN0KHppcCwgZGVzdGluYXRpb24pIH0KCiAgICAgICAgICAgIGFzc2VydEZhbHNlKGRlc3RpbmF0aW9uLmV4aXN0cygpKQogICAgICAgICAgICBhc3NlcnRGYWxzZShGaWxlKHJvb3QsICJvdXRzaWRlLnR4dCIpLmV4aXN0cygpKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJvb3QuZGVsZXRlUmVjdXJzaXZlbHkoKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlamVjdHNEdXBsaWNhdGVNYW5pZmVzdCgpIHsKICAgICAgICB2YWwgcm9vdCA9IGNyZWF0ZVRlbXBEaXJlY3RvcnkoImJ1YmJsZS1hcmNoaXZlLSIpLnRvRmlsZSgpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIHppcCA9IEZpbGUocm9vdCwgInBhY2thZ2UuemlwIikKICAgICAgICAgICAgd3JpdGVaaXAoemlwLCBtYXBPZigib25lL2J1YmJsZS5qc29uIiB0byAie30iLCAidHdvL2J1YmJsZS5qc29uIiB0byAie30iKSkKCiAgICAgICAgICAgIGV4cGVjdElPRXhjZXB0aW9uIHsgQnViYmxlUGFja2FnZUFyY2hpdmUuZXh0cmFjdCh6aXAsIEZpbGUocm9vdCwgIm91dCIpKSB9CiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgcm9vdC5kZWxldGVSZWN1cnNpdmVseSgpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcmVqZWN0c0hpZ2hseUNvbXByZXNzZWRFbnRyeSgpIHsKICAgICAgICB2YWwgcm9vdCA9IGNyZWF0ZVRlbXBEaXJlY3RvcnkoImJ1YmJsZS1hcmNoaXZlLSIpLnRvRmlsZSgpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIHppcCA9IEZpbGUocm9vdCwgInBhY2thZ2UuemlwIikKICAgICAgICAgICAgd3JpdGVaaXAoemlwLCBtYXBPZigiYnViYmxlLmpzb24iIHRvICJ7fSIsICJhc3NldC50eHQiIHRvICJhIi5yZXBlYXQoMl8wMDBfMDAwKSkpCgogICAgICAgICAgICBleHBlY3RJT0V4Y2VwdGlvbiB7IEJ1YmJsZVBhY2thZ2VBcmNoaXZlLmV4dHJhY3QoemlwLCBGaWxlKHJvb3QsICJvdXQiKSkgfQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJvb3QuZGVsZXRlUmVjdXJzaXZlbHkoKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlamVjdHNBcmNoaXZlQmV5b25kSGFyZExpbWl0QmVmb3JlRXh0cmFjdGlvbigpIHsKICAgICAgICB2YWwgcm9vdCA9IGNyZWF0ZVRlbXBEaXJlY3RvcnkoImJ1YmJsZS1hcmNoaXZlLSIpLnRvRmlsZSgpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIHppcCA9IEZpbGUocm9vdCwgInBhY2thZ2UuemlwIikKICAgICAgICAgICAgUmFuZG9tQWNjZXNzRmlsZSh6aXAsICJydyIpLnVzZSB7IGl0LnNldExlbmd0aCgyNTZMICogMTAyNEwgKiAxMDI0TCArIDFMKSB9CgogICAgICAgICAgICBleHBlY3RJT0V4Y2VwdGlvbiB7IEJ1YmJsZVBhY2thZ2VBcmNoaXZlLmV4dHJhY3QoemlwLCBGaWxlKHJvb3QsICJvdXQiKSkgfQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJvb3QuZGVsZXRlUmVjdXJzaXZlbHkoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB3cml0ZVppcChmaWxlOiBGaWxlLCBlbnRyaWVzOiBNYXA8U3RyaW5nLCBTdHJpbmc+KSB7CiAgICAgICAgWmlwT3V0cHV0U3RyZWFtKGZpbGUub3V0cHV0U3RyZWFtKCkpLnVzZSB7IG91dHB1dCAtPgogICAgICAgICAgICBmb3IgKChuYW1lLCBjb250ZW50KSBpbiBlbnRyaWVzKSB7CiAgICAgICAgICAgICAgICBvdXRwdXQucHV0TmV4dEVudHJ5KFppcEVudHJ5KG5hbWUpKQogICAgICAgICAgICAgICAgb3V0cHV0LndyaXRlKGNvbnRlbnQudG9CeXRlQXJyYXkoKSkKICAgICAgICAgICAgICAgIG91dHB1dC5jbG9zZUVudHJ5KCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBleHBlY3RJT0V4Y2VwdGlvbihibG9jazogKCkgLT4gVW5pdCkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGJsb2NrKCkKICAgICAgICAgICAgdGhyb3cgQXNzZXJ0aW9uRXJyb3IoImV4cGVjdGVkIElPRXhjZXB0aW9uIikKICAgICAgICB9IGNhdGNoIChfOiBJT0V4Y2VwdGlvbikgewogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.help.config
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.File
+import java.io.IOException
+import java.io.RandomAccessFile
+import java.util.zip.ZipEntry
+import java.util.zip.ZipOutputStream
+import kotlin.io.path.createTempDirectory
+
+class BubblePackageArchiveTest {
+
+    @Test
+    fun extractsSingleManifestAndAssets() {
+        val root = createTempDirectory("bubble-archive-").toFile()
+        try {
+            val zip = File(root, "package.zip")
+            writeZip(zip, mapOf("pack/bubble.json" to "{}", "pack/icon.svg" to "<svg/>"))
+            val destination = File(root, "out")
+
+            val result = BubblePackageArchive.extract(zip, destination)
+
+            assertEquals("bubble.json", result.manifestFile.name)
+            assertEquals(2, result.entryCount)
+            assertTrue(File(destination, "pack/icon.svg").isFile)
+        } finally {
+            root.deleteRecursively()
+        }
+    }
+
+    @Test
+    fun rejectsZipSlipAndDeletesPartialOutput() {
+        val root = createTempDirectory("bubble-archive-").toFile()
+        try {
+            val zip = File(root, "package.zip")
+            writeZip(zip, linkedMapOf("safe.txt" to "safe", "../outside.txt" to "bad"))
+            val destination = File(root, "out")
+
+            expectIOException { BubblePackageArchive.extract(zip, destination) }
+
+            assertFalse(destination.exists())
+            assertFalse(File(root, "outside.txt").exists())
+        } finally {
+            root.deleteRecursively()
+        }
+    }
+
+    @Test
+    fun rejectsDuplicateManifest() {
+        val root = createTempDirectory("bubble-archive-").toFile()
+        try {
+            val zip = File(root, "package.zip")
+            writeZip(zip, mapOf("one/bubble.json" to "{}", "two/bubble.json" to "{}"))
+
+            expectIOException { BubblePackageArchive.extract(zip, File(root, "out")) }
+        } finally {
+            root.deleteRecursively()
+        }
+    }
+
+    @Test
+    fun rejectsHighlyCompressedEntry() {
+        val root = createTempDirectory("bubble-archive-").toFile()
+        try {
+            val zip = File(root, "package.zip")
+            writeZip(zip, mapOf("bubble.json" to "{}", "asset.txt" to "a".repeat(2_000_000)))
+
+            expectIOException { BubblePackageArchive.extract(zip, File(root, "out")) }
+        } finally {
+            root.deleteRecursively()
+        }
+    }
+
+    @Test
+    fun rejectsArchiveBeyondHardLimitBeforeExtraction() {
+        val root = createTempDirectory("bubble-archive-").toFile()
+        try {
+            val zip = File(root, "package.zip")
+            RandomAccessFile(zip, "rw").use { it.setLength(256L * 1024L * 1024L + 1L) }
+
+            expectIOException { BubblePackageArchive.extract(zip, File(root, "out")) }
+        } finally {
+            root.deleteRecursively()
+        }
+    }
+
+    private fun writeZip(file: File, entries: Map<String, String>) {
+        ZipOutputStream(file.outputStream()).use { output ->
+            for ((name, content) in entries) {
+                output.putNextEntry(ZipEntry(name))
+                output.write(content.toByteArray())
+                output.closeEntry()
+            }
+        }
+    }
+
+    private fun expectIOException(block: () -> Unit) {
+        try {
+            block()
+            throw AssertionError("expected IOException")
+        } catch (_: IOException) {
+        }
+    }
+}

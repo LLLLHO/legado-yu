@@ -1,1 +1,23 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlbW90ZS1hY3Rpb25zCiAgICBhY3Rpb25zZXRfbGFiZWw9IkBzdHJpbmcvYXBwX25hbWUiCiAgICB2ZXJzaW9uPSIxLjIiPgogICAgPGFjdGlvbgogICAgICAgIGlkPSJuZXh0X3BhZ2UiCiAgICAgICAgbGFiZWw9IkBzdHJpbmcvbmV4dF9wYWdlIgogICAgICAgIHByaW9yaXR5PSIxIgogICAgICAgIHJlcGVhdGFibGU9InRydWUiCiAgICAgICAgcmVwZWF0YWJsZV9pbnRlcnZhbD0ic2hvcnQiCiAgICAgICAgdHJpZ2dlcl9rZXk9IlBBR0VfRE9XTiI+CiAgICAgICAgPHByZWZlcmVuY2UgbmFtZT0iZ2VzdHVyZSIgdmFsdWU9ImNsaWNrIiAvPgogICAgPC9hY3Rpb24+CiAgICA8YWN0aW9uCiAgICAgICAgaWQ9InByZXZfcGFnZSIKICAgICAgICBsYWJlbD0iQHN0cmluZy9wcmV2X3BhZ2UiCiAgICAgICAgcHJpb3JpdHk9IjIiCiAgICAgICAgcmVwZWF0YWJsZT0idHJ1ZSIKICAgICAgICByZXBlYXRhYmxlX2ludGVydmFsPSJzaG9ydCIKICAgICAgICB0cmlnZ2VyX2tleT0iUEFHRV9VUCI+CiAgICAgICAgPHByZWZlcmVuY2UgbmFtZT0iZ2VzdHVyZSIgdmFsdWU9ImRvdWJsZV9jbGljayIgLz4KICAgIDwvYWN0aW9uPgo8L3JlbW90ZS1hY3Rpb25zPg==
+<?xml version="1.0" encoding="utf-8"?>
+<remote-actions
+    actionset_label="@string/app_name"
+    version="1.2">
+    <action
+        id="next_page"
+        label="@string/next_page"
+        priority="1"
+        repeatable="true"
+        repeatable_interval="short"
+        trigger_key="PAGE_DOWN">
+        <preference name="gesture" value="click" />
+    </action>
+    <action
+        id="prev_page"
+        label="@string/prev_page"
+        priority="2"
+        repeatable="true"
+        repeatable_interval="short"
+        trigger_key="PAGE_UP">
+        <preference name="gesture" value="double_click" />
+    </action>
+</remote-actions>

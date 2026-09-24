@@ -1,1 +1,187 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGFpbnQKaW1wb3J0IGFuZHJvaWQub3MuU3lzdGVtQ2xvY2sKaW1wb3J0IGFuZHJvaWR4LmNvcmUuZ3JhcGhpY3Mud2l0aENsaXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLlJlYWRCb29rQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5UaGVtZVN0b3JlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLlBhZ2VEaXJlY3Rpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuY2FudmFzcmVjb3JkZXIuQ2FudmFzUmVjb3JkZXJGYWN0b3J5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmNhbnZhc3JlY29yZGVyLnJlY29yZElmTmVlZGVkCgovKioKICog6Ieq5Yqo57+76aG1CiAqLwpjbGFzcyBBdXRvUGFnZXIocHJpdmF0ZSB2YWwgcmVhZFZpZXc6IFJlYWRWaWV3KSA6IFJ1bm5hYmxlIHsKICAgIHByaXZhdGUgdmFyIHByb2dyZXNzID0gMAogICAgdmFyIGlzUnVubmluZyA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSBzZXQKICAgIHByaXZhdGUgdmFyIGlzUGF1c2luZyA9IGZhbHNlCiAgICBwcml2YXRlIHZhciBpc0VJbmtNb2RlID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIHNjcm9sbE9mZnNldFJlbWFpbiA9IDAuMAogICAgcHJpdmF0ZSB2YXIgc2Nyb2xsT2Zmc2V0ID0gMAogICAgcHJpdmF0ZSB2YXIgbGFzdFRpbWVNaWxsaXMgPSAwTAogICAgcHJpdmF0ZSB2YXIgY2FudmFzUmVjb3JkZXIgPSBDYW52YXNSZWNvcmRlckZhY3RvcnkuY3JlYXRlKCkKICAgIHByaXZhdGUgdmFsIHBhaW50IGJ5IGxhenkgeyBQYWludCgpIH0KICAgIHByaXZhdGUgdmFsIGlzVGltZWRNb2RlOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBSZWFkQm9va0NvbmZpZy5hdXRvUmVhZE1vZGUgPT0gUmVhZEJvb2tDb25maWcuQVVUT19SRUFEX01PREVfVElNRUQKCgogICAgZnVuIHN0YXJ0KCkgewogICAgICAgIGlzUnVubmluZyA9IHRydWUKICAgICAgICBpc0VJbmtNb2RlID0gQXBwQ29uZmlnLmlzRUlua01vZGUKICAgICAgICByZWFkVmlldy5jdXJQYWdlLnVwU2VsZWN0QWJsZShmYWxzZSkKICAgICAgICBpZiAoaXNUaW1lZE1vZGUgfHwgaXNFSW5rTW9kZSkgewogICAgICAgICAgICByZWFkVmlldy5wb3N0RGVsYXllZCh0aGlzLCBSZWFkQm9va0NvbmZpZy5hdXRvUmVhZFNwZWVkICogMTAwMEwpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcGFpbnQuY29sb3IgPSBUaGVtZVN0b3JlLmFjY2VudENvbG9yCiAgICAgICAgICAgIGxhc3RUaW1lTWlsbGlzID0gU3lzdGVtQ2xvY2sudXB0aW1lTWlsbGlzKCkKICAgICAgICAgICAgcmVhZFZpZXcucG9zdEludmFsaWRhdGVPbkFuaW1hdGlvbigpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzdG9wKCkgewogICAgICAgIGlmICghaXNSdW5uaW5nKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpc1J1bm5pbmcgPSBmYWxzZQogICAgICAgIGlzUGF1c2luZyA9IGZhbHNlCiAgICAgICAgaXNFSW5rTW9kZSA9IGZhbHNlCiAgICAgICAgcmVhZFZpZXcucmVtb3ZlQ2FsbGJhY2tzKHRoaXMpCiAgICAgICAgcmVhZFZpZXcuY3VyUGFnZS51cFNlbGVjdEFibGUoQXBwQ29uZmlnLnRleHRTZWxlY3RBYmxlKQogICAgICAgIHJlYWRWaWV3LnBvc3RJbnZhbGlkYXRlT25BbmltYXRpb24oKQogICAgICAgIHJlc2V0KCkKICAgICAgICBjYW52YXNSZWNvcmRlci5yZWN5Y2xlKCkKICAgIH0KCiAgICBmdW4gcGF1c2UoKSB7CiAgICAgICAgaWYgKCFpc1J1bm5pbmcpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlzUGF1c2luZyA9IHRydWUKICAgICAgICByZWFkVmlldy5yZW1vdmVDYWxsYmFja3ModGhpcykKICAgIH0KCiAgICBmdW4gcmVzdW1lKCkgewogICAgICAgIGlmICghaXNSdW5uaW5nKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpc1BhdXNpbmcgPSBmYWxzZQogICAgICAgIGlmIChpc1RpbWVkTW9kZSB8fCBpc0VJbmtNb2RlKSB7CiAgICAgICAgICAgIHJlYWRWaWV3LnBvc3REZWxheWVkKHRoaXMsIFJlYWRCb29rQ29uZmlnLmF1dG9SZWFkU3BlZWQgKiAxMDAwTCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBsYXN0VGltZU1pbGxpcyA9IFN5c3RlbUNsb2NrLnVwdGltZU1pbGxpcygpCiAgICAgICAgICAgIHJlYWRWaWV3LnBvc3RJbnZhbGlkYXRlT25BbmltYXRpb24oKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVzZXQoKSB7CiAgICAgICAgaWYgKGlzVGltZWRNb2RlIHx8IGlzRUlua01vZGUpIHsKICAgICAgICAgICAgcmVhZFZpZXcucmVtb3ZlQ2FsbGJhY2tzKHRoaXMpCiAgICAgICAgICAgIHJlYWRWaWV3LnBvc3REZWxheWVkKHRoaXMsIFJlYWRCb29rQ29uZmlnLmF1dG9SZWFkU3BlZWQgKiAxMDAwTCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBwcm9ncmVzcyA9IDAKICAgICAgICAgICAgc2Nyb2xsT2Zmc2V0UmVtYWluID0gMC4wCiAgICAgICAgICAgIHNjcm9sbE9mZnNldCA9IDAKICAgICAgICAgICAgY2FudmFzUmVjb3JkZXIuaW52YWxpZGF0ZSgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biB1cFJlY29yZGVyKCkgewogICAgICAgIGNhbnZhc1JlY29yZGVyLnJlY3ljbGUoKQogICAgICAgIGNhbnZhc1JlY29yZGVyID0gQ2FudmFzUmVjb3JkZXJGYWN0b3J5LmNyZWF0ZSgpCiAgICB9CgogICAgZnVuIG9uRHJhdyhjYW52YXM6IENhbnZhcykgewogICAgICAgIGlmICghaXNSdW5uaW5nIHx8IGlzRUlua01vZGUgfHwgaXNUaW1lZE1vZGUpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQoKICAgICAgICBpZiAocmVhZFZpZXcuaXNTY3JvbGwpIHsKICAgICAgICAgICAgaWYgKCFpc1BhdXNpbmcpIHsKICAgICAgICAgICAgICAgIHJlYWRWaWV3LmN1clBhZ2Uuc2Nyb2xsKC1zY3JvbGxPZmZzZXQpCiAgICAgICAgICAgICAgICBzY3JvbGxPZmZzZXQgPSAwCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwgYm90dG9tID0gcHJvZ3Jlc3MKICAgICAgICAgICAgdmFsIHdpZHRoID0gcmVhZFZpZXcud2lkdGgKCiAgICAgICAgICAgIGNhbnZhc1JlY29yZGVyLnJlY29yZElmTmVlZGVkKHJlYWRWaWV3Lm5leHRQYWdlKQogICAgICAgICAgICBjYW52YXMud2l0aENsaXAoMCwgMCwgd2lkdGgsIGJvdHRvbSkgewogICAgICAgICAgICAgICAgY2FudmFzUmVjb3JkZXIuZHJhdyh0aGlzKQogICAgICAgICAgICB9CgogICAgICAgICAgICBjYW52YXMuZHJhd1JlY3QoCiAgICAgICAgICAgICAgICAwZiwKICAgICAgICAgICAgICAgIGJvdHRvbS50b0Zsb2F0KCkgLSAxLAogICAgICAgICAgICAgICAgd2lkdGgudG9GbG9hdCgpLAogICAgICAgICAgICAgICAgYm90dG9tLnRvRmxvYXQoKSwKICAgICAgICAgICAgICAgIHBhaW50CiAgICAgICAgICAgICkKICAgICAgICAgICAgaWYgKCFpc1BhdXNpbmcpIHJlYWRWaWV3LnBvc3RJbnZhbGlkYXRlT25BbmltYXRpb24oKQogICAgICAgIH0KCiAgICB9CgogICAgZnVuIGNvbXB1dGVPZmZzZXQoKSB7CiAgICAgICAgaWYgKCFpc1J1bm5pbmcgfHwgaXNQYXVzaW5nIHx8IGlzRUlua01vZGUgfHwgaXNUaW1lZE1vZGUpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQoKICAgICAgICB2YWwgY3VycmVudFRpbWUgPSBTeXN0ZW1DbG9jay51cHRpbWVNaWxsaXMoKQogICAgICAgIHZhbCBlbGFwc2VkVGltZSA9IGN1cnJlbnRUaW1lIC0gbGFzdFRpbWVNaWxsaXMKICAgICAgICBsYXN0VGltZU1pbGxpcyA9IGN1cnJlbnRUaW1lCgogICAgICAgIHZhbCByZWFkVGltZSA9IFJlYWRCb29rQ29uZmlnLmF1dG9SZWFkU3BlZWQgKiAxMDAwLjAKICAgICAgICB2YWwgaGVpZ2h0ID0gcmVhZFZpZXcuaGVpZ2h0CiAgICAgICAgc2Nyb2xsT2Zmc2V0UmVtYWluICs9IGhlaWdodCAvIHJlYWRUaW1lICogZWxhcHNlZFRpbWUKICAgICAgICBpZiAoc2Nyb2xsT2Zmc2V0UmVtYWluIDwgMSkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgc2Nyb2xsT2Zmc2V0ID0gc2Nyb2xsT2Zmc2V0UmVtYWluLnRvSW50KCkKICAgICAgICB0aGlzLnNjcm9sbE9mZnNldFJlbWFpbiAtPSBzY3JvbGxPZmZzZXQKICAgICAgICBpZiAoIXJlYWRWaWV3LmlzU2Nyb2xsKSB7CiAgICAgICAgICAgIHByb2dyZXNzICs9IHNjcm9sbE9mZnNldAogICAgICAgICAgICBpZiAocHJvZ3Jlc3MgPj0gaGVpZ2h0KSB7CiAgICAgICAgICAgICAgICBpZiAoIXJlYWRWaWV3LmZpbGxQYWdlKFBhZ2VEaXJlY3Rpb24uTkVYVCkpIHsKICAgICAgICAgICAgICAgICAgICBzdG9wKCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgcmVzZXQoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBydW4oKSB7CiAgICAgICAgaWYgKCFpc1J1bm5pbmcgfHwgaXNQYXVzaW5nKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KCiAgICAgICAgaWYgKGlzVGltZWRNb2RlICYmICFpc0VJbmtNb2RlKSB7CiAgICAgICAgICAgIHZhbCBkZWxlZ2F0ZSA9IHJlYWRWaWV3LnBhZ2VEZWxlZ2F0ZQogICAgICAgICAgICBpZiAoZGVsZWdhdGU/LmlzUnVubmluZyA9PSB0cnVlKSB7CiAgICAgICAgICAgICAgICByZWFkVmlldy5wb3N0RGVsYXllZCh0aGlzLCAyNTBMKQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGRlbGVnYXRlICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIGRlbGVnYXRlLmlzQ2FuY2VsID0gZmFsc2UKICAgICAgICAgICAgICAgIGRlbGVnYXRlLm5leHRQYWdlQnlBbmltKHJlYWRWaWV3LmRlZmF1bHRBbmltYXRpb25TcGVlZCkKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICghcmVhZFZpZXcuZmlsbFBhZ2UoUGFnZURpcmVjdGlvbi5ORVhUKSkgewogICAgICAgICAgICAgICAgc3RvcCgpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICByZWFkVmlldy5wb3N0RGVsYXllZCh0aGlzLCBSZWFkQm9va0NvbmZpZy5hdXRvUmVhZFNwZWVkICogMTAwMEwpCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBpZiAoIXJlYWRWaWV3LmZpbGxQYWdlKFBhZ2VEaXJlY3Rpb24uTkVYVCkpIHsKICAgICAgICAgICAgICAgIHN0b3AoKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgcmVhZFZpZXcucG9zdERlbGF5ZWQodGhpcywgUmVhZEJvb2tDb25maWcuYXV0b1JlYWRTcGVlZCAqIDEwMDBMKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.ui.book.read.page
+
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.os.SystemClock
+import androidx.core.graphics.withClip
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.ReadBookConfig
+import io.legado.app.lib.theme.ThemeStore
+import io.legado.app.ui.book.read.page.entities.PageDirection
+import io.legado.app.utils.canvasrecorder.CanvasRecorderFactory
+import io.legado.app.utils.canvasrecorder.recordIfNeeded
+
+/**
+ * 自动翻页
+ */
+class AutoPager(private val readView: ReadView) : Runnable {
+    private var progress = 0
+    var isRunning = false
+        private set
+    private var isPausing = false
+    private var isEInkMode = false
+    private var scrollOffsetRemain = 0.0
+    private var scrollOffset = 0
+    private var lastTimeMillis = 0L
+    private var canvasRecorder = CanvasRecorderFactory.create()
+    private val paint by lazy { Paint() }
+    private val isTimedMode: Boolean
+        get() = ReadBookConfig.autoReadMode == ReadBookConfig.AUTO_READ_MODE_TIMED
+
+
+    fun start() {
+        isRunning = true
+        isEInkMode = AppConfig.isEInkMode
+        readView.curPage.upSelectAble(false)
+        if (isTimedMode || isEInkMode) {
+            readView.postDelayed(this, ReadBookConfig.autoReadSpeed * 1000L)
+        } else {
+            paint.color = ThemeStore.accentColor
+            lastTimeMillis = SystemClock.uptimeMillis()
+            readView.postInvalidateOnAnimation()
+        }
+    }
+
+    fun stop() {
+        if (!isRunning) {
+            return
+        }
+        isRunning = false
+        isPausing = false
+        isEInkMode = false
+        readView.removeCallbacks(this)
+        readView.curPage.upSelectAble(AppConfig.textSelectAble)
+        readView.postInvalidateOnAnimation()
+        reset()
+        canvasRecorder.recycle()
+    }
+
+    fun pause() {
+        if (!isRunning) {
+            return
+        }
+        isPausing = true
+        readView.removeCallbacks(this)
+    }
+
+    fun resume() {
+        if (!isRunning) {
+            return
+        }
+        isPausing = false
+        if (isTimedMode || isEInkMode) {
+            readView.postDelayed(this, ReadBookConfig.autoReadSpeed * 1000L)
+        } else {
+            lastTimeMillis = SystemClock.uptimeMillis()
+            readView.postInvalidateOnAnimation()
+        }
+    }
+
+    fun reset() {
+        if (isTimedMode || isEInkMode) {
+            readView.removeCallbacks(this)
+            readView.postDelayed(this, ReadBookConfig.autoReadSpeed * 1000L)
+        } else {
+            progress = 0
+            scrollOffsetRemain = 0.0
+            scrollOffset = 0
+            canvasRecorder.invalidate()
+        }
+    }
+
+    fun upRecorder() {
+        canvasRecorder.recycle()
+        canvasRecorder = CanvasRecorderFactory.create()
+    }
+
+    fun onDraw(canvas: Canvas) {
+        if (!isRunning || isEInkMode || isTimedMode) {
+            return
+        }
+
+        if (readView.isScroll) {
+            if (!isPausing) {
+                readView.curPage.scroll(-scrollOffset)
+                scrollOffset = 0
+            }
+        } else {
+            val bottom = progress
+            val width = readView.width
+
+            canvasRecorder.recordIfNeeded(readView.nextPage)
+            canvas.withClip(0, 0, width, bottom) {
+                canvasRecorder.draw(this)
+            }
+
+            canvas.drawRect(
+                0f,
+                bottom.toFloat() - 1,
+                width.toFloat(),
+                bottom.toFloat(),
+                paint
+            )
+            if (!isPausing) readView.postInvalidateOnAnimation()
+        }
+
+    }
+
+    fun computeOffset() {
+        if (!isRunning || isPausing || isEInkMode || isTimedMode) {
+            return
+        }
+
+        val currentTime = SystemClock.uptimeMillis()
+        val elapsedTime = currentTime - lastTimeMillis
+        lastTimeMillis = currentTime
+
+        val readTime = ReadBookConfig.autoReadSpeed * 1000.0
+        val height = readView.height
+        scrollOffsetRemain += height / readTime * elapsedTime
+        if (scrollOffsetRemain < 1) {
+            return
+        }
+        scrollOffset = scrollOffsetRemain.toInt()
+        this.scrollOffsetRemain -= scrollOffset
+        if (!readView.isScroll) {
+            progress += scrollOffset
+            if (progress >= height) {
+                if (!readView.fillPage(PageDirection.NEXT)) {
+                    stop()
+                } else {
+                    reset()
+                }
+            }
+        }
+    }
+
+    override fun run() {
+        if (!isRunning || isPausing) {
+            return
+        }
+
+        if (isTimedMode && !isEInkMode) {
+            val delegate = readView.pageDelegate
+            if (delegate?.isRunning == true) {
+                readView.postDelayed(this, 250L)
+                return
+            }
+            if (delegate != null) {
+                delegate.isCancel = false
+                delegate.nextPageByAnim(readView.defaultAnimationSpeed)
+                return
+            }
+            if (!readView.fillPage(PageDirection.NEXT)) {
+                stop()
+            } else {
+                readView.postDelayed(this, ReadBookConfig.autoReadSpeed * 1000L)
+            }
+        } else {
+            if (!readView.fillPage(PageDirection.NEXT)) {
+                stop()
+            } else {
+                readView.postDelayed(this, ReadBookConfig.autoReadSpeed * 1000L)
+            }
+        }
+    }
+
+}

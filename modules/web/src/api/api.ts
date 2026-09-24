@@ -1,1 +1,210 @@
-LyoqIGh0dHBzOi8vZ2l0aHViLmNvbS9nZWRvb3IvbGVnYWRvL3RyZWUvbWFzdGVyL2FwcC9zcmMvbWFpbi9qYXZhL2lvL2xlZ2Fkby9hcHAvYXBpICovCi8qKiBodHRwczovL2dpdGh1Yi5jb20vZ2Vkb29yL2xlZ2Fkby90cmVlL21hc3Rlci9hcHAvc3JjL21haW4vamF2YS9pby9sZWdhZG8vYXBwL3dlYiAqLwoKaW1wb3J0IHR5cGUgeyB3ZWJSZWFkQ29uZmlnIH0gZnJvbSAnQC93ZWInCmltcG9ydCBhamF4IGZyb20gJy4vYXhpb3MnCmltcG9ydCB0eXBlIHsKICBCYXNlQm9vaywKICBCb29rLAogIEJvb2tDaGFwdGVyLAogIEJvb2tQcm9ncmVzcywKfSBmcm9tICdAL2Jvb2snCmltcG9ydCB0eXBlIHsgU291cmNlIH0gZnJvbSAnQC9zb3VyY2UnCmltcG9ydCB7IGdldFJlbGF5QXV0aG9yaXphdGlvbiwgZ2V0UmVsYXlCb290c3RyYXAgfSBmcm9tICcuL3JlbGF5JwoKZXhwb3J0IHR5cGUgTGVhZ2RvQXBpUmVzcG9uc2U8VD4gPSB7CiAgaXNTdWNjZXNzOiBib29sZWFuCiAgZXJyb3JNc2c6IHN0cmluZwogIGRhdGE6IFQKfQoKZXhwb3J0IGxldCBsZWdhZG9faHR0cF9lbnRyeV9wb2ludCA9ICcnCmV4cG9ydCBsZXQgbGVnYWRvX3dlYlNvY2tldF9lbnRyeV9wb2ludCA9ICcnCgpsZXQgd3NPbkVycm9yOiB0eXBlb2YgV2ViU29ja2V0LnByb3RvdHlwZS5vbmVycm9yID0gKCkgPT4ge30KbGV0IHdzT25NZXNzYWdlOiB0eXBlb2YgV2ViU29ja2V0LnByb3RvdHlwZS5vbm1lc3NhZ2UgPSAoKSA9PiB7fQpleHBvcnQgY29uc3Qgc2V0V2Vic29ja2V0T25NZXNzYWdlID0gKGNhbGxiYWNrOiB0eXBlb2Ygd3NPbk1lc3NhZ2UpID0+CiAgKHdzT25NZXNzYWdlID0gY2FsbGJhY2spCmV4cG9ydCBjb25zdCBzZXRXZWJzb2NrZXRPbkVycm9yID0gKGNhbGxiYWNrOiB0eXBlb2Ygd3NPbkVycm9yKSA9PiB7CiAgLy9XZWJTb2NrZXQucHJvdG90eXBlLm9uZXJyb3IgPSBjYWxsYmFjawogIHdzT25FcnJvciA9IGNhbGxiYWNrCn0KCmV4cG9ydCBjb25zdCBzZXRBcGlFbnRyeVBvaW50ID0gKAogIGh0dHBfZW50cnlfcG9pbnQ6IHN0cmluZywKICB3ZWJTb2NrZXRfZW50cnlfcG9pbnQ6IHN0cmluZywKKSA9PiB7CiAgbGVnYWRvX2h0dHBfZW50cnlfcG9pbnQgPSBuZXcgVVJMKGh0dHBfZW50cnlfcG9pbnQpLnRvU3RyaW5nKCkKICBsZWdhZG9fd2ViU29ja2V0X2VudHJ5X3BvaW50ID0gbmV3IFVSTCh3ZWJTb2NrZXRfZW50cnlfcG9pbnQpLnRvU3RyaW5nKCkKICBhamF4LmRlZmF1bHRzLmJhc2VVUkwgPSBsZWdhZG9faHR0cF9lbnRyeV9wb2ludAp9CgovLyDkuabmnrZBUEkKLy8gSHR0cApjb25zdCBnZXRSZWFkQ29uZmlnID0gYXN5bmMgKGh0dHBfdXJsID0gbGVnYWRvX2h0dHBfZW50cnlfcG9pbnQpID0+IHsKICBjb25zdCB7IGRhdGEgfSA9IGF3YWl0IGFqYXguZ2V0PExlYWdkb0FwaVJlc3BvbnNlPHN0cmluZz4+KCdnZXRSZWFkQ29uZmlnJywgewogICAgYmFzZVVSTDogaHR0cF91cmwudG9TdHJpbmcoKSwKICAgIHRpbWVvdXQ6IDMwMDAsCiAgfSkKICBpZiAoZGF0YS5pc1N1Y2Nlc3MpIHsKICAgIHRyeSB7CiAgICAgIHJldHVybiBKU09OLnBhcnNlKGRhdGEuZGF0YSkgYXMgd2ViUmVhZENvbmZpZwogICAgfSBjYXRjaCB7fQogIH0KfQpjb25zdCBzYXZlUmVhZENvbmZpZyA9IChjb25maWc6IHdlYlJlYWRDb25maWcpID0+CiAgYWpheC5wb3N0PExlYWdkb0FwaVJlc3BvbnNlPHN0cmluZz4+KCdzYXZlUmVhZENvbmZpZycsIGNvbmZpZykKCi8qKiBAZGVwcmVjYXRlZDog5L2/55SoYEFQSS5zYXZlQm9va1Byb2dyZXNzV2l0aEJlYWNvbmDku6Xnoa7kv53lnKjpobXpnaLmiJbogIXnm7TmjqXlhbPpl63nmoTmg4XlhrXkuIvkv53lrZjov5vluqYgKi8KY29uc3Qgc2F2ZUJvb2tQcm9ncmVzcyA9IChib29rUHJvZ3Jlc3M6IEJvb2tQcm9ncmVzcykgPT4KICBhamF4LnBvc3QoJ3NhdmVCb29rUHJvZ3Jlc3MnLCBib29rUHJvZ3Jlc3MpCgovKirkuLvopoHlnKjnm7TmjqXlhbPpl63mtY/op4jlmajmg4XlhrXkuIvlj6/pnaDlj5HpgIHkuabnsY3ov5vluqYgKi8KY29uc3Qgc2F2ZUJvb2tQcm9ncmVzc1dpdGhCZWFjb24gPSAoYm9va1Byb2dyZXNzOiBCb29rUHJvZ3Jlc3MpID0+IHsKICBpZiAoIWJvb2tQcm9ncmVzcykgcmV0dXJuCiAgY29uc3QgdXJsID0gbmV3IFVSTCgnc2F2ZUJvb2tQcm9ncmVzcycsIGxlZ2Fkb19odHRwX2VudHJ5X3BvaW50KQogIGNvbnN0IGF1dGhvcml6YXRpb24gPSBnZXRSZWxheUF1dGhvcml6YXRpb24odXJsKQogIHZvaWQgZmV0Y2godXJsLCB7CiAgICBtZXRob2Q6ICdQT1NUJywKICAgIGJvZHk6IEpTT04uc3RyaW5naWZ5KGJvb2tQcm9ncmVzcyksCiAgICBrZWVwYWxpdmU6IHRydWUsCiAgICBjcmVkZW50aWFsczogJ3NhbWUtb3JpZ2luJywKICAgIGhlYWRlcnM6IHsKICAgICAgJ0NvbnRlbnQtVHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJywKICAgICAgLi4uKGF1dGhvcml6YXRpb24gPyB7IEF1dGhvcml6YXRpb246IGF1dGhvcml6YXRpb24gfSA6IHt9KSwKICAgIH0sCiAgfSkKfQoKY29uc3QgZ2V0Qm9va1NoZWxmID0gKCkgPT4gYWpheC5nZXQ8TGVhZ2RvQXBpUmVzcG9uc2U8Qm9va1tdPj4oJ2dldEJvb2tzaGVsZicpCgpjb25zdCBnZXRDaGFwdGVyTGlzdCA9ICgvKiogQHR5cGUge3N0cmluZ30gKi8gYm9va1VybDogc3RyaW5nKSA9PgogIGFqYXguZ2V0PExlYWdkb0FwaVJlc3BvbnNlPEJvb2tDaGFwdGVyW10+PigKICAgICdnZXRDaGFwdGVyTGlzdD91cmw9JyArIGVuY29kZVVSSUNvbXBvbmVudChib29rVXJsKSwKICApCgpjb25zdCBnZXRCb29rQ29udGVudCA9ICgKICAvKiogQHR5cGUge3N0cmluZ30gKi8gYm9va1VybDogc3RyaW5nLAogIC8qKiBAdHlwZSB7bnVtYmVyfSAqLyBjaGFwdGVySW5kZXg6IG51bWJlciwKKSA9PiB7CiAgY29uc3QgcGF0aCA9IGdldFJlbGF5Qm9vdHN0cmFwKCkgPyAnZ2V0Qm9va0NvbnRlbnRFeCcgOiAnZ2V0Qm9va0NvbnRlbnQnCiAgcmV0dXJuIGFqYXguZ2V0PExlYWdkb0FwaVJlc3BvbnNlPHN0cmluZz4+KAogICAgcGF0aCArICc/dXJsPScgKwogICAgICBlbmNvZGVVUklDb21wb25lbnQoYm9va1VybCkgKwogICAgICAnJmluZGV4PScgKwogICAgICBjaGFwdGVySW5kZXgsCiAgKQp9Cgpjb25zdCBkZWxldGVCb29rID0gKGJvb2s6IEJhc2VCb29rKSA9PgogIGFqYXgucG9zdDxMZWFnZG9BcGlSZXNwb25zZTxzdHJpbmc+PignZGVsZXRlQm9vaycsIGJvb2spCgpjb25zdCBpc0Jvb2tTb3VyY2UgPSAvYm9va1NvdXJjZS9pLnRlc3QobG9jYXRpb24uaHJlZikKCi8vIOa6kOe8lui+kUFQSQovLyBIdHRwCmNvbnN0IGdldFNvdXJjZXMgPSAoKSA9PgogIGlzQm9va1NvdXJjZSA/IGFqYXguZ2V0KCdnZXRCb29rU291cmNlcycpIDogYWpheC5nZXQoJ2dldFJzc1NvdXJjZXMnKQoKY29uc3Qgc2F2ZVNvdXJjZSA9IChkYXRhOiBTb3VyY2UpID0+CiAgaXNCb29rU291cmNlCiAgICA/IGFqYXgucG9zdDxMZWFnZG9BcGlSZXNwb25zZTxzdHJpbmc+Pignc2F2ZUJvb2tTb3VyY2UnLCBkYXRhKQogICAgOiBhamF4LnBvc3Q8TGVhZ2RvQXBpUmVzcG9uc2U8c3RyaW5nPj4oJ3NhdmVSc3NTb3VyY2UnLCBkYXRhKQoKY29uc3Qgc2F2ZVNvdXJjZXMgPSAoZGF0YTogU291cmNlW10pID0+CiAgaXNCb29rU291cmNlCiAgICA/IGFqYXgucG9zdDxMZWFnZG9BcGlSZXNwb25zZTxTb3VyY2VbXT4+KCdzYXZlQm9va1NvdXJjZXMnLCBkYXRhKQogICAgOiBhamF4LnBvc3Q8TGVhZ2RvQXBpUmVzcG9uc2U8U291cmNlW10+Pignc2F2ZVJzc1NvdXJjZXMnLCBkYXRhKQoKY29uc3QgZGVsZXRlU291cmNlID0gKGRhdGE6IFNvdXJjZVtdKSA9PgogIGlzQm9va1NvdXJjZQogICAgPyBhamF4LnBvc3Q8TGVhZ2RvQXBpUmVzcG9uc2U8c3RyaW5nPj4oJ2RlbGV0ZUJvb2tTb3VyY2VzJywgZGF0YSkKICAgIDogYWpheC5wb3N0PExlYWdkb0FwaVJlc3BvbnNlPHN0cmluZz4+KCdkZWxldGVSc3NTb3VyY2VzJywgZGF0YSkKCi8vIHdlYlNvY2tldApjb25zdCBkZWJ1ZyA9ICgKICAvKiogQHR5cGUge3N0cmluZ30gKi8gc291cmNlVXJsOiBzdHJpbmcsCiAgLyoqIEB0eXBlIHtzdHJpbmd9ICovIHNlYXJjaEtleTogc3RyaW5nLAogIC8qKiBAdHlwZSB7KGRhdGE6IHN0cmluZykgPT4gdm9pZH0gKi8gb25SZWNlaXZlOiAoZGF0YTogc3RyaW5nKSA9PiB2b2lkLAogIC8qKiBAdHlwZSB7KCkgPT4gdm9pZH0gKi8gb25GaW5pc2g6ICgpID0+IHZvaWQsCikgPT4gewogIGNvbnN0IHVybCA9IG5ldyBVUkwoCiAgICBgJHtpc0Jvb2tTb3VyY2UgPyAnYm9va1NvdXJjZScgOiAncnNzU291cmNlJ31EZWJ1Z2AsCiAgICBsZWdhZG9fd2ViU29ja2V0X2VudHJ5X3BvaW50LAogICkKCiAgY29uc3Qgc29ja2V0ID0gbmV3IFdlYlNvY2tldCh1cmwpCiAgc29ja2V0Lm9uZXJyb3IgPSB3c09uRXJyb3IKICBzb2NrZXQub25vcGVuID0gKCkgPT4gewogICAgc29ja2V0LnNlbmQoSlNPTi5zdHJpbmdpZnkoeyB0YWc6IHNvdXJjZVVybCwga2V5OiBzZWFyY2hLZXkgfSkpCiAgfQogIHNvY2tldC5vbm1lc3NhZ2UgPSBldmVudCA9PiB7CiAgICBvblJlY2VpdmUoZXZlbnQuZGF0YSkKICAgIHdzT25NZXNzYWdlPy5jYWxsKHNvY2tldCwgZXZlbnQpCiAgfQoKICBzb2NrZXQub25jbG9zZSA9ICgpID0+IHsKICAgIG9uRmluaXNoKCkKICB9Cn0KCi8qKgogKiDku47pmIXor7vojrflj5bpnIDopoHnibnlrprlpITnkIbnmoTkuabnsY3lsIHpnaIKICogQHBhcmFtIHtzdHJpbmd9IGNvdmVyVXJsCiAqLwpjb25zdCBnZXRQcm94eUNvdmVyVXJsID0gKGNvdmVyVXJsOiBzdHJpbmcpID0+IHsKICBpZiAoY292ZXJVcmwuc3RhcnRzV2l0aChsZWdhZG9faHR0cF9lbnRyeV9wb2ludCkpIHJldHVybiBjb3ZlclVybAogIHJldHVybiBuZXcgVVJMKAogICAgJ2NvdmVyP3BhdGg9JyArIGVuY29kZVVSSUNvbXBvbmVudChjb3ZlclVybCksCiAgICBsZWdhZG9faHR0cF9lbnRyeV9wb2ludCwKICApLnRvU3RyaW5nKCkKfQoKY29uc3QgZ2V0Qm9va0NvdmVyVXJsID0gKGJvb2tVcmw6IHN0cmluZykgPT4KICBuZXcgVVJMKAogICAgJ2dldEJvb2tDb3Zlcj91cmw9JyArIGVuY29kZVVSSUNvbXBvbmVudChib29rVXJsKSwKICAgIGxlZ2Fkb19odHRwX2VudHJ5X3BvaW50LAogICkudG9TdHJpbmcoKQovKioKICog5LuO6ZiF6K+76I635Y+W6ZyA6KaB54m55a6a5aSE55CG55qE5Zu+54mHCiAqIEBwYXJhbSB7c3RyaW5nfSBib29rVXJsCiAqIEBwYXJhbSB7c3RyaW5nfSBzcmMKICogQHBhcmFtIHtudW1iZXJ8YCR7bnVtYmVyfWB9IHdpZHRoCiAqLwpjb25zdCBnZXRQcm94eUltYWdlVXJsID0gKAogIGJvb2tVcmw6IHN0cmluZywKICBzcmM6IHN0cmluZywKICB3aWR0aDogbnVtYmVyIHwgYCR7bnVtYmVyfWAsCikgPT4gewogIGlmIChzcmMuc3RhcnRzV2l0aChsZWdhZG9faHR0cF9lbnRyeV9wb2ludCkpIHJldHVybiBzcmMKICByZXR1cm4gbmV3IFVSTCgKICAgICdpbWFnZT9wYXRoPScgKwogICAgICBlbmNvZGVVUklDb21wb25lbnQoc3JjKSArCiAgICAgICcmdXJsPScgKwogICAgICBlbmNvZGVVUklDb21wb25lbnQoYm9va1VybCkgKwogICAgICAnJndpZHRoPScgKwogICAgICB3aWR0aCwKICAgIGxlZ2Fkb19odHRwX2VudHJ5X3BvaW50LAogICkudG9TdHJpbmcoKQp9CgpleHBvcnQgZGVmYXVsdCB7CiAgZ2V0UmVhZENvbmZpZywKICBzYXZlUmVhZENvbmZpZywKICBzYXZlQm9va1Byb2dyZXNzLAogIHNhdmVCb29rUHJvZ3Jlc3NXaXRoQmVhY29uLAogIGdldEJvb2tTaGVsZiwKICBnZXRDaGFwdGVyTGlzdCwKICBnZXRCb29rQ29udGVudCwKICBkZWxldGVCb29rLAoKICBnZXRTb3VyY2VzLAogIHNhdmVTb3VyY2VzLAogIHNhdmVTb3VyY2UsCiAgZGVsZXRlU291cmNlLAogIGRlYnVnLAoKICBnZXRQcm94eUNvdmVyVXJsLAogIGdldEJvb2tDb3ZlclVybCwKICBnZXRQcm94eUltYWdlVXJsLAp9Cg==
+/** https://github.com/gedoor/legado/tree/master/app/src/main/java/io/legado/app/api */
+/** https://github.com/gedoor/legado/tree/master/app/src/main/java/io/legado/app/web */
+
+import type { webReadConfig } from '@/web'
+import ajax from './axios'
+import type {
+  BaseBook,
+  Book,
+  BookChapter,
+  BookProgress,
+} from '@/book'
+import type { Source } from '@/source'
+import { getRelayAuthorization, getRelayBootstrap } from './relay'
+
+export type LeagdoApiResponse<T> = {
+  isSuccess: boolean
+  errorMsg: string
+  data: T
+}
+
+export let legado_http_entry_point = ''
+export let legado_webSocket_entry_point = ''
+
+let wsOnError: typeof WebSocket.prototype.onerror = () => {}
+let wsOnMessage: typeof WebSocket.prototype.onmessage = () => {}
+export const setWebsocketOnMessage = (callback: typeof wsOnMessage) =>
+  (wsOnMessage = callback)
+export const setWebsocketOnError = (callback: typeof wsOnError) => {
+  //WebSocket.prototype.onerror = callback
+  wsOnError = callback
+}
+
+export const setApiEntryPoint = (
+  http_entry_point: string,
+  webSocket_entry_point: string,
+) => {
+  legado_http_entry_point = new URL(http_entry_point).toString()
+  legado_webSocket_entry_point = new URL(webSocket_entry_point).toString()
+  ajax.defaults.baseURL = legado_http_entry_point
+}
+
+// 书架API
+// Http
+const getReadConfig = async (http_url = legado_http_entry_point) => {
+  const { data } = await ajax.get<LeagdoApiResponse<string>>('getReadConfig', {
+    baseURL: http_url.toString(),
+    timeout: 3000,
+  })
+  if (data.isSuccess) {
+    try {
+      return JSON.parse(data.data) as webReadConfig
+    } catch {}
+  }
+}
+const saveReadConfig = (config: webReadConfig) =>
+  ajax.post<LeagdoApiResponse<string>>('saveReadConfig', config)
+
+/** @deprecated: 使用`API.saveBookProgressWithBeacon`以确保在页面或者直接关闭的情况下保存进度 */
+const saveBookProgress = (bookProgress: BookProgress) =>
+  ajax.post('saveBookProgress', bookProgress)
+
+/**主要在直接关闭浏览器情况下可靠发送书籍进度 */
+const saveBookProgressWithBeacon = (bookProgress: BookProgress) => {
+  if (!bookProgress) return
+  const url = new URL('saveBookProgress', legado_http_entry_point)
+  const authorization = getRelayAuthorization(url)
+  void fetch(url, {
+    method: 'POST',
+    body: JSON.stringify(bookProgress),
+    keepalive: true,
+    credentials: 'same-origin',
+    headers: {
+      'Content-Type': 'application/json',
+      ...(authorization ? { Authorization: authorization } : {}),
+    },
+  })
+}
+
+const getBookShelf = () => ajax.get<LeagdoApiResponse<Book[]>>('getBookshelf')
+
+const getChapterList = (/** @type {string} */ bookUrl: string) =>
+  ajax.get<LeagdoApiResponse<BookChapter[]>>(
+    'getChapterList?url=' + encodeURIComponent(bookUrl),
+  )
+
+const getBookContent = (
+  /** @type {string} */ bookUrl: string,
+  /** @type {number} */ chapterIndex: number,
+) => {
+  const path = getRelayBootstrap() ? 'getBookContentEx' : 'getBookContent'
+  return ajax.get<LeagdoApiResponse<string>>(
+    path + '?url=' +
+      encodeURIComponent(bookUrl) +
+      '&index=' +
+      chapterIndex,
+  )
+}
+
+const deleteBook = (book: BaseBook) =>
+  ajax.post<LeagdoApiResponse<string>>('deleteBook', book)
+
+const isBookSource = /bookSource/i.test(location.href)
+
+// 源编辑API
+// Http
+const getSources = () =>
+  isBookSource ? ajax.get('getBookSources') : ajax.get('getRssSources')
+
+const saveSource = (data: Source) =>
+  isBookSource
+    ? ajax.post<LeagdoApiResponse<string>>('saveBookSource', data)
+    : ajax.post<LeagdoApiResponse<string>>('saveRssSource', data)
+
+const saveSources = (data: Source[]) =>
+  isBookSource
+    ? ajax.post<LeagdoApiResponse<Source[]>>('saveBookSources', data)
+    : ajax.post<LeagdoApiResponse<Source[]>>('saveRssSources', data)
+
+const deleteSource = (data: Source[]) =>
+  isBookSource
+    ? ajax.post<LeagdoApiResponse<string>>('deleteBookSources', data)
+    : ajax.post<LeagdoApiResponse<string>>('deleteRssSources', data)
+
+// webSocket
+const debug = (
+  /** @type {string} */ sourceUrl: string,
+  /** @type {string} */ searchKey: string,
+  /** @type {(data: string) => void} */ onReceive: (data: string) => void,
+  /** @type {() => void} */ onFinish: () => void,
+) => {
+  const url = new URL(
+    `${isBookSource ? 'bookSource' : 'rssSource'}Debug`,
+    legado_webSocket_entry_point,
+  )
+
+  const socket = new WebSocket(url)
+  socket.onerror = wsOnError
+  socket.onopen = () => {
+    socket.send(JSON.stringify({ tag: sourceUrl, key: searchKey }))
+  }
+  socket.onmessage = event => {
+    onReceive(event.data)
+    wsOnMessage?.call(socket, event)
+  }
+
+  socket.onclose = () => {
+    onFinish()
+  }
+}
+
+/**
+ * 从阅读获取需要特定处理的书籍封面
+ * @param {string} coverUrl
+ */
+const getProxyCoverUrl = (coverUrl: string) => {
+  if (coverUrl.startsWith(legado_http_entry_point)) return coverUrl
+  return new URL(
+    'cover?path=' + encodeURIComponent(coverUrl),
+    legado_http_entry_point,
+  ).toString()
+}
+
+const getBookCoverUrl = (bookUrl: string) =>
+  new URL(
+    'getBookCover?url=' + encodeURIComponent(bookUrl),
+    legado_http_entry_point,
+  ).toString()
+/**
+ * 从阅读获取需要特定处理的图片
+ * @param {string} bookUrl
+ * @param {string} src
+ * @param {number|`${number}`} width
+ */
+const getProxyImageUrl = (
+  bookUrl: string,
+  src: string,
+  width: number | `${number}`,
+) => {
+  if (src.startsWith(legado_http_entry_point)) return src
+  return new URL(
+    'image?path=' +
+      encodeURIComponent(src) +
+      '&url=' +
+      encodeURIComponent(bookUrl) +
+      '&width=' +
+      width,
+    legado_http_entry_point,
+  ).toString()
+}
+
+export default {
+  getReadConfig,
+  saveReadConfig,
+  saveBookProgress,
+  saveBookProgressWithBeacon,
+  getBookShelf,
+  getChapterList,
+  getBookContent,
+  deleteBook,
+
+  getSources,
+  saveSources,
+  saveSource,
+  deleteSource,
+  debug,
+
+  getProxyCoverUrl,
+  getBookCoverUrl,
+  getProxyImageUrl,
+}

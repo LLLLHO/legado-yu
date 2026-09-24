@@ -1,1 +1,82 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBhbmRyb2lkLm9zLkhhbmRsZXIKaW1wb3J0IGFuZHJvaWQub3MuTG9vcGVyCmltcG9ydCBhbmRyb2lkLm9zLk1lc3NhZ2UKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJWaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5GcmFtZUxheW91dAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC53ZWJWaWV3LldlYkpzRXh0ZW5zaW9ucy5Db21wYW5pb24ubmFtZUNhY2hlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAud2ViVmlldy5XZWJKc0V4dGVuc2lvbnMuQ29tcGFuaW9uLm5hbWVKYXZhCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAud2ViVmlldy5XZWJKc0V4dGVuc2lvbnMuQ29tcGFuaW9uLm5hbWVTb3VyY2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IG9yZy5qdW5pdC5ydW5uZXIuUnVuV2l0aAppbXBvcnQgb3JnLnJvYm9sZWN0cmljLlJvYm9sZWN0cmljVGVzdFJ1bm5lcgppbXBvcnQgb3JnLnJvYm9sZWN0cmljLlJ1bnRpbWVFbnZpcm9ubWVudAppbXBvcnQgb3JnLnJvYm9sZWN0cmljLlNoYWRvd3Muc2hhZG93T2YKaW1wb3J0IG9yZy5yb2JvbGVjdHJpYy5hbm5vdGF0aW9uLkNvbmZpZwppbXBvcnQgc3BsaXR0aWVzLmluaXQuaW5qZWN0QXNBcHBDdHgKCkBSdW5XaXRoKFJvYm9sZWN0cmljVGVzdFJ1bm5lcjo6Y2xhc3MpCkBDb25maWcoc2RrID0gWzI4XSwgYXBwbGljYXRpb24gPSBBcHBsaWNhdGlvbjo6Y2xhc3MsIG1hbmlmZXN0ID0gQ29uZmlnLk5PTkUpCmNsYXNzIEJvb2tJbmZvVXNlV2ViSG9zdFRlc3QgewogICAgQFRlc3QgZnVuIGBwb3B1cHMgZm9sbG93IGRldGFpbCB2aXNpYmlsaXR5IGFuZCByZXRhaW4gdGhlIGRlZmF1bHQgZHJhd2luZyBsYXllcmAoKSB7CiAgICAgICAgdmFsIGNvbnRleHQgPSBSdW50aW1lRW52aXJvbm1lbnQuZ2V0QXBwbGljYXRpb24oKS5hbHNvIHsgaXQuaW5qZWN0QXNBcHBDdHgoKSB9CiAgICAgICAgdmFsIHdlYlZpZXcgPSBXZWJWaWV3KGNvbnRleHQpCiAgICAgICAgdmFsIGNvbnRhaW5lciA9IEZyYW1lTGF5b3V0KGNvbnRleHQpLmFwcGx5IHsgYWRkVmlldyh3ZWJWaWV3KSB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgQm9va0luZm9Vc2VXZWJIb3N0LmF0dGFjaFBvcHVwU3VwcG9ydChjb250YWluZXIsIHdlYlZpZXcsIGluaXRpYWxseVJlc3VtZWQgPSBmYWxzZSkKICAgICAgICAgICAgdmFsIHRyYW5zcG9ydCA9IHdlYlZpZXcuV2ViVmlld1RyYW5zcG9ydCgpCiAgICAgICAgICAgIHZhbCBtZXNzYWdlID0gTWVzc2FnZS5vYnRhaW4oSGFuZGxlcihMb29wZXIuZ2V0TWFpbkxvb3BlcigpKSkuYXBwbHkgeyBvYmogPSB0cmFuc3BvcnQgfQogICAgICAgICAgICBhc3NlcnRUcnVlKHdlYlZpZXcud2ViQ2hyb21lQ2xpZW50ISEub25DcmVhdGVXaW5kb3cod2ViVmlldywgdHJ1ZSwgdHJ1ZSwgbWVzc2FnZSkpCiAgICAgICAgICAgIHZhbCBwb3B1cCA9IGNoZWNrTm90TnVsbCh0cmFuc3BvcnQud2ViVmlldykKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShzaGFkb3dPZihwb3B1cCkud2FzT25QYXVzZUNhbGxlZCgpKQogICAgICAgICAgICBhc3NlcnRGYWxzZShzaGFkb3dPZihwb3B1cCkud2FzT25SZXN1bWVDYWxsZWQoKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKFZpZXcuTEFZRVJfVFlQRV9OT05FLCBwb3B1cC5sYXllclR5cGUpCiAgICAgICAgICAgIEJvb2tJbmZvVXNlV2ViSG9zdC5zZXRSZXN1bWVkKGNvbnRhaW5lciwgdHJ1ZSkKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShzaGFkb3dPZihwb3B1cCkud2FzT25SZXN1bWVDYWxsZWQoKSkKICAgICAgICAgICAgQm9va0luZm9Vc2VXZWJIb3N0LmNsZWFyUG9wdXBzKGNvbnRhaW5lcikKICAgICAgICAgICAgYXNzZXJ0TnVsbChwb3B1cC5wYXJlbnQpCiAgICAgICAgICAgIGFzc2VydFRydWUoc2hhZG93T2YocG9wdXApLndhc0Rlc3Ryb3lDYWxsZWQoKSkKICAgICAgICAgICAgYXNzZXJ0RmFsc2Uoc2hhZG93T2Yod2ViVmlldykud2FzRGVzdHJveUNhbGxlZCgpKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIEJvb2tJbmZvVXNlV2ViSG9zdC5jbGVhclBvcHVwcyhjb250YWluZXIpCiAgICAgICAgICAgIHdlYlZpZXcuZGVzdHJveSgpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgc2FtZSBzb3VyY2UgcHJlc2VydmVzIGl0cyBicmlkZ2UgYWNyb3NzIHVucmVsYXRlZCBVSSB1cGRhdGVzYCgpIHsKICAgICAgICB2YWwgY29udGV4dCA9IFJ1bnRpbWVFbnZpcm9ubWVudC5nZXRBcHBsaWNhdGlvbigpLmFsc28geyBpdC5pbmplY3RBc0FwcEN0eCgpIH0KICAgICAgICB2YWwgd2ViVmlldyA9IFdlYlZpZXcoY29udGV4dCkKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgc291cmNlID0gQm9va1NvdXJjZShib29rU291cmNlVXJsID0gImh0dHBzOi8vc291cmNlLnRlc3QiKQogICAgICAgICAgICBCb29rSW5mb1VzZVdlYkhvc3QuYmluZFNvdXJjZSh3ZWJWaWV3LCBzb3VyY2UpCiAgICAgICAgICAgIHZhbCBicmlkZ2UgPSBzaGFkb3dPZih3ZWJWaWV3KS5nZXRKYXZhc2NyaXB0SW50ZXJmYWNlKG5hbWVKYXZhKQogICAgICAgICAgICBhc3NlcnROb3ROdWxsKGJyaWRnZSkKICAgICAgICAgICAgcmVwZWF0KDUwKSB7IEJvb2tJbmZvVXNlV2ViSG9zdC5iaW5kU291cmNlKHdlYlZpZXcsIHNvdXJjZSkgfQogICAgICAgICAgICBhc3NlcnRTYW1lKGJyaWRnZSwgc2hhZG93T2Yod2ViVmlldykuZ2V0SmF2YXNjcmlwdEludGVyZmFjZShuYW1lSmF2YSkpCiAgICAgICAgICAgIGFzc2VydFNhbWUoc291cmNlLCBzaGFkb3dPZih3ZWJWaWV3KS5nZXRKYXZhc2NyaXB0SW50ZXJmYWNlKG5hbWVTb3VyY2UpKQogICAgICAgIH0gZmluYWxseSB7IHdlYlZpZXcuZGVzdHJveSgpIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gYHNvdXJjZSByZXBsYWNlbWVudCByZWJpbmRzIGFuZCBjbGVhcmluZyB0aGUgc291cmNlIHJlbW92ZXMgc3RhbGUgaW50ZXJmYWNlc2AoKSB7CiAgICAgICAgdmFsIGNvbnRleHQgPSBSdW50aW1lRW52aXJvbm1lbnQuZ2V0QXBwbGljYXRpb24oKS5hbHNvIHsgaXQuaW5qZWN0QXNBcHBDdHgoKSB9CiAgICAgICAgdmFsIHdlYlZpZXcgPSBXZWJWaWV3KGNvbnRleHQpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIHNvdXJjZSA9IEJvb2tTb3VyY2UoYm9va1NvdXJjZVVybCA9ICJodHRwczovL3NvdXJjZS50ZXN0IikKICAgICAgICAgICAgQm9va0luZm9Vc2VXZWJIb3N0LmJpbmRTb3VyY2Uod2ViVmlldywgc291cmNlKQogICAgICAgICAgICB2YWwgb2xkQnJpZGdlID0gc2hhZG93T2Yod2ViVmlldykuZ2V0SmF2YXNjcmlwdEludGVyZmFjZShuYW1lSmF2YSkKICAgICAgICAgICAgdmFsIHJlcGxhY2VtZW50ID0gc291cmNlLmNvcHkoKQogICAgICAgICAgICBCb29rSW5mb1VzZVdlYkhvc3QuYmluZFNvdXJjZSh3ZWJWaWV3LCByZXBsYWNlbWVudCkKICAgICAgICAgICAgYXNzZXJ0Tm90U2FtZShvbGRCcmlkZ2UsIHNoYWRvd09mKHdlYlZpZXcpLmdldEphdmFzY3JpcHRJbnRlcmZhY2UobmFtZUphdmEpKQogICAgICAgICAgICBhc3NlcnRTYW1lKHJlcGxhY2VtZW50LCBzaGFkb3dPZih3ZWJWaWV3KS5nZXRKYXZhc2NyaXB0SW50ZXJmYWNlKG5hbWVTb3VyY2UpKQogICAgICAgICAgICBCb29rSW5mb1VzZVdlYkhvc3QuYmluZFNvdXJjZSh3ZWJWaWV3LCBudWxsKQogICAgICAgICAgICBhc3NlcnROdWxsKHNoYWRvd09mKHdlYlZpZXcpLmdldEphdmFzY3JpcHRJbnRlcmZhY2UobmFtZUphdmEpKQogICAgICAgICAgICBhc3NlcnROdWxsKHNoYWRvd09mKHdlYlZpZXcpLmdldEphdmFzY3JpcHRJbnRlcmZhY2UobmFtZVNvdXJjZSkpCiAgICAgICAgICAgIGFzc2VydE5vdE51bGwoc2hhZG93T2Yod2ViVmlldykuZ2V0SmF2YXNjcmlwdEludGVyZmFjZShuYW1lQ2FjaGUpKQogICAgICAgIH0gZmluYWxseSB7IHdlYlZpZXcuZGVzdHJveSgpIH0KICAgIH0KfQo=
+package io.legado.app.ui.book.info
+
+import android.app.Application
+import android.os.Handler
+import android.os.Looper
+import android.os.Message
+import android.view.View
+import android.webkit.WebView
+import android.widget.FrameLayout
+import io.legado.app.data.entities.BookSource
+import io.legado.app.help.webView.WebJsExtensions.Companion.nameCache
+import io.legado.app.help.webView.WebJsExtensions.Companion.nameJava
+import io.legado.app.help.webView.WebJsExtensions.Companion.nameSource
+import org.junit.Assert.*
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
+import org.robolectric.Shadows.shadowOf
+import org.robolectric.annotation.Config
+import splitties.init.injectAsAppCtx
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [28], application = Application::class, manifest = Config.NONE)
+class BookInfoUseWebHostTest {
+    @Test fun `popups follow detail visibility and retain the default drawing layer`() {
+        val context = RuntimeEnvironment.getApplication().also { it.injectAsAppCtx() }
+        val webView = WebView(context)
+        val container = FrameLayout(context).apply { addView(webView) }
+        try {
+            BookInfoUseWebHost.attachPopupSupport(container, webView, initiallyResumed = false)
+            val transport = webView.WebViewTransport()
+            val message = Message.obtain(Handler(Looper.getMainLooper())).apply { obj = transport }
+            assertTrue(webView.webChromeClient!!.onCreateWindow(webView, true, true, message))
+            val popup = checkNotNull(transport.webView)
+            assertTrue(shadowOf(popup).wasOnPauseCalled())
+            assertFalse(shadowOf(popup).wasOnResumeCalled())
+            assertEquals(View.LAYER_TYPE_NONE, popup.layerType)
+            BookInfoUseWebHost.setResumed(container, true)
+            assertTrue(shadowOf(popup).wasOnResumeCalled())
+            BookInfoUseWebHost.clearPopups(container)
+            assertNull(popup.parent)
+            assertTrue(shadowOf(popup).wasDestroyCalled())
+            assertFalse(shadowOf(webView).wasDestroyCalled())
+        } finally {
+            BookInfoUseWebHost.clearPopups(container)
+            webView.destroy()
+        }
+    }
+
+    @Test fun `same source preserves its bridge across unrelated UI updates`() {
+        val context = RuntimeEnvironment.getApplication().also { it.injectAsAppCtx() }
+        val webView = WebView(context)
+        try {
+            val source = BookSource(bookSourceUrl = "https://source.test")
+            BookInfoUseWebHost.bindSource(webView, source)
+            val bridge = shadowOf(webView).getJavascriptInterface(nameJava)
+            assertNotNull(bridge)
+            repeat(50) { BookInfoUseWebHost.bindSource(webView, source) }
+            assertSame(bridge, shadowOf(webView).getJavascriptInterface(nameJava))
+            assertSame(source, shadowOf(webView).getJavascriptInterface(nameSource))
+        } finally { webView.destroy() }
+    }
+
+    @Test fun `source replacement rebinds and clearing the source removes stale interfaces`() {
+        val context = RuntimeEnvironment.getApplication().also { it.injectAsAppCtx() }
+        val webView = WebView(context)
+        try {
+            val source = BookSource(bookSourceUrl = "https://source.test")
+            BookInfoUseWebHost.bindSource(webView, source)
+            val oldBridge = shadowOf(webView).getJavascriptInterface(nameJava)
+            val replacement = source.copy()
+            BookInfoUseWebHost.bindSource(webView, replacement)
+            assertNotSame(oldBridge, shadowOf(webView).getJavascriptInterface(nameJava))
+            assertSame(replacement, shadowOf(webView).getJavascriptInterface(nameSource))
+            BookInfoUseWebHost.bindSource(webView, null)
+            assertNull(shadowOf(webView).getJavascriptInterface(nameJava))
+            assertNull(shadowOf(webView).getJavascriptInterface(nameSource))
+            assertNotNull(shadowOf(webView).getJavascriptInterface(nameCache))
+        } finally { webView.destroy() }
+    }
+}

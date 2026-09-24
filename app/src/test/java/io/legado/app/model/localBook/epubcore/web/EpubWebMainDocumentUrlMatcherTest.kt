@@ -1,1 +1,54 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS53ZWIKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViV2ViTWFpbkRvY3VtZW50VXJsTWF0Y2hlclRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYG1hdGNoZXMgY2FsbGJhY2sgd2hlbiB3ZWJ2aWV3IG9taXRzIHN5bnRoZXRpYyBsb2FkIHRva2VuYCgpIHsKICAgICAgICBhc3NlcnRUcnVlKAogICAgICAgICAgICBFcHViV2ViTWFpbkRvY3VtZW50VXJsTWF0Y2hlci5tYXRjaGVzKAogICAgICAgICAgICAgICAgImh0dHBzOi8vYjEyMy5lcHViLmxvY2FsL09QUy9UZXh0L2NoYXB0ZXIlMjAxLnhodG1sP19fbGVnYWRvX2xvYWRfXz00MSIsCiAgICAgICAgICAgICAgICAiaHR0cHM6Ly9iMTIzLmVwdWIubG9jYWwvT1BTL1RleHQvY2hhcHRlciUyMDEueGh0bWwiCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbWF0Y2hlcyBub3JtYWxpemVkIHBhdGggd2hpbGUgaWdub3JpbmcgZnJhZ21lbnRgKCkgewogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIEVwdWJXZWJNYWluRG9jdW1lbnRVcmxNYXRjaGVyLm1hdGNoZXMoCiAgICAgICAgICAgICAgICAiaHR0cHM6Ly9lcHViLmxvY2FsL09QUy9UZXh0Ly4uL1RleHQvY2hhcHRlciUyMDEueGh0bWwiLAogICAgICAgICAgICAgICAgImh0dHBzOi8vRVBVQi5sb2NhbC9PUFMvVGV4dC9jaGFwdGVyJTIwMS54aHRtbCNhbmNob3IiCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcmVqZWN0cyBhIGRpZmZlcmVudCBsb2FkIHRva2VuIG9yIGNoYXB0ZXJgKCkgewogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViV2ViTWFpbkRvY3VtZW50VXJsTWF0Y2hlci5tYXRjaGVzKAogICAgICAgICAgICAgICAgImh0dHBzOi8vZXB1Yi5sb2NhbC9PUFMvVGV4dC9jaGFwdGVyLnhodG1sP19fbGVnYWRvX2xvYWRfXz00MSIsCiAgICAgICAgICAgICAgICAiaHR0cHM6Ly9lcHViLmxvY2FsL09QUy9UZXh0L2NoYXB0ZXIueGh0bWw/X19sZWdhZG9fbG9hZF9fPTQyIgogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViV2ViTWFpbkRvY3VtZW50VXJsTWF0Y2hlci5tYXRjaGVzKAogICAgICAgICAgICAgICAgImh0dHBzOi8vZXB1Yi5sb2NhbC9PUFMvVGV4dC9jaGFwdGVyLnhodG1sP19fbGVnYWRvX2xvYWRfXz00MSIsCiAgICAgICAgICAgICAgICAiaHR0cHM6Ly9lcHViLmxvY2FsL09QUy9UZXh0L290aGVyLnhodG1sIgogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHJlamVjdHMgcXVlcnkgcGFyYW1ldGVycyBmb3IgYSB0b2tlbmxlc3MgbGF5b3V0IGRvY3VtZW50YCgpIHsKICAgICAgICBhc3NlcnRGYWxzZSgKICAgICAgICAgICAgRXB1YldlYk1haW5Eb2N1bWVudFVybE1hdGNoZXIubWF0Y2hlcygKICAgICAgICAgICAgICAgICJodHRwczovL2VwdWIubG9jYWwvT1BTL1RleHQvY2hhcHRlci54aHRtbCIsCiAgICAgICAgICAgICAgICAiaHR0cHM6Ly9lcHViLmxvY2FsL09QUy9UZXh0L2NoYXB0ZXIueGh0bWw/Y2FjaGU9MSIKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.web
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubWebMainDocumentUrlMatcherTest {
+
+    @Test
+    fun `matches callback when webview omits synthetic load token`() {
+        assertTrue(
+            EpubWebMainDocumentUrlMatcher.matches(
+                "https://b123.epub.local/OPS/Text/chapter%201.xhtml?__legado_load__=41",
+                "https://b123.epub.local/OPS/Text/chapter%201.xhtml"
+            )
+        )
+    }
+
+    @Test
+    fun `matches normalized path while ignoring fragment`() {
+        assertTrue(
+            EpubWebMainDocumentUrlMatcher.matches(
+                "https://epub.local/OPS/Text/../Text/chapter%201.xhtml",
+                "https://EPUB.local/OPS/Text/chapter%201.xhtml#anchor"
+            )
+        )
+    }
+
+    @Test
+    fun `rejects a different load token or chapter`() {
+        assertFalse(
+            EpubWebMainDocumentUrlMatcher.matches(
+                "https://epub.local/OPS/Text/chapter.xhtml?__legado_load__=41",
+                "https://epub.local/OPS/Text/chapter.xhtml?__legado_load__=42"
+            )
+        )
+        assertFalse(
+            EpubWebMainDocumentUrlMatcher.matches(
+                "https://epub.local/OPS/Text/chapter.xhtml?__legado_load__=41",
+                "https://epub.local/OPS/Text/other.xhtml"
+            )
+        )
+    }
+
+    @Test
+    fun `rejects query parameters for a tokenless layout document`() {
+        assertFalse(
+            EpubWebMainDocumentUrlMatcher.matches(
+                "https://epub.local/OPS/Text/chapter.xhtml",
+                "https://epub.local/OPS/Text/chapter.xhtml?cache=1"
+            )
+        )
+    }
+}

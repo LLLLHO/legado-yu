@@ -1,1 +1,182 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IGFuZHJvaWQudGV4dC5UZXh0UGFpbnQKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5Hc29uQnVpbGRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuZGlyZWN0LkVwdWJEaXJlY3REb2N1bWVudEJ1aWxkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmRpcmVjdC5FcHViRGlyZWN0U2Vzc2lvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuZGlyZWN0LlRleHRSZWFkZXJEb2N1bWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUubGF5b3V0LkVwdWJDb3JlTGF5b3V0Q29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQuRXB1YlJlYWRlckNocm9tZURhdGEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLmVwdWIuRXB1YlBhZ2VGcmFtZVRhcmdldAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC4qCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgamF2YS5pby5GaWxlCgpjbGFzcyBFcHViVGVtcGxhdGVJbnRlZ3JhdGlvblRlc3QgewogICAgcHJpdmF0ZSBmdW4gY29uZmlnKHRlbXBsYXRlOiBFcHViUmVhZGVyVGVtcGxhdGU/ID0gbnVsbCkgPSBFcHViQ29yZUxheW91dENvbmZpZygKICAgICAgICBwYWdlV2lkdGhQeCA9IDQwMCwgcGFnZUhlaWdodFB4ID0gNzAwLAogICAgICAgIHBhcmFncmFwaFNwYWNpbmdQeCA9IDEyZiwgcGFyYWdyYXBoSW5kZW50UHggPSAzNmYsIGxpbmVIZWlnaHRQeCA9IDI4ZiwKICAgICAgICB0ZXh0UGFpbnQgPSBvYmplY3QgOiBUZXh0UGFpbnQoKSB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBnZXRDb2xvcigpOiBJbnQgPSAweGZmMjIyMjIyLnRvSW50KCkKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGdldFRleHRTaXplKCk6IEZsb2F0ID0gMThmCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBnZXRMZXR0ZXJTcGFjaW5nKCk6IEZsb2F0ID0gMGYKICAgICAgICB9LCBiYWNrZ3JvdW5kQ29sb3IgPSAweGZmZjhmOGYyLnRvSW50KCksIHNlbGVjdGlvbkNvbG9yID0gMHgxNDAwMDAwMCwgcmVhZGVyVGVtcGxhdGUgPSB0ZW1wbGF0ZQogICAgKQoKICAgIHByaXZhdGUgZnVuIHRlbXBsYXRlKCkgPSBFcHViUmVhZGVyVGVtcGxhdGUoaWQgPSAidGVzdCIsIG5hbWUgPSAiVGVzdCIsCiAgICAgICAgZmlyc3RQYWdlSHRtbCA9ICI8bWFpbiBjbGFzcz1cIm9wZW5pbmdcIj48c2VjdGlvbiBkYXRhLXJlYWRlci1mbG93PVwiYm9keVwiPjwvc2VjdGlvbj48L21haW4+IiwKICAgICAgICBvdGhlclBhZ2VIdG1sID0gIjxtYWluPjxzZWN0aW9uIGRhdGEtcmVhZGVyLWZsb3c9XCJib2R5XCI+PC9zZWN0aW9uPjwvbWFpbj4iLAogICAgICAgIGNzcyA9ICJtYWlue2Rpc3BsYXk6Z3JpZDtoZWlnaHQ6MTAwJX0iLCBqYXZhc2NyaXB0ID0gIndpbmRvdy50ZW1wbGF0ZVJlYWR5ID0gdHJ1ZTsiKQoKICAgIHByaXZhdGUgZnVuIGNoYXB0ZXIoc291cmNlOiBTdHJpbmcsIHBsYWluOiBTdHJpbmcpID0gRXB1YkRpcmVjdERvY3VtZW50QnVpbGRlci5idWlsZCgKICAgICAgICBjaGFwdGVySW5kZXggPSAyLCBocmVmID0gInRleHQvMi9jaGFwdGVyLmh0bWwiLCB0aXRsZSA9ICLnq6DlkI3wn4yFIiwgc291cmNlSHRtbCA9IHNvdXJjZSwKICAgICAgICBjb25maWcgPSBjb25maWcoKSwgZGVuc2l0eSA9IDFmCiAgICApLmNvcHkoc291cmNlQ2hhcHRlclVybCA9ICJodHRwczovL2Jvb2sudGVzdC9jaGFwdGVyLzIiLCBwbGFpblRleHQgPSBwbGFpbikKCiAgICBAVGVzdCBmdW4gYHRlbXBsYXRlIGhvc3Qga2VlcHMgY2Fub25pY2FsIGRhdGEgYW5kIGF1dGhvciBzb3VyY2Ugb3V0IG9mIGl0cyBvd24gZG9jdW1lbnRgKCkgewogICAgICAgIHZhbCBjb250ZW50ID0gVGV4dFJlYWRlckRvY3VtZW50LnByZXBhcmUoIueroOWQjfCfjIUiLCAi5YmN5paHPGltZyBzcmM9J2JhZGdlLnBuZycgc3R5bGU9J3RleHQnIGNsaWNrPSdzb3VyY2VBY3Rpb24oKSc+5ZCO5paH44CCIikKICAgICAgICB2YWwgaHRtbCA9IGNvbnRlbnQuaHRtbCh0cnVlKSB7ICJodHRwczovL2VwdWIubG9jYWwvdGV4dC1pbWFnZS8yL2ltYWdlLTAiIH0KICAgICAgICB2YWwgb3JpZ2luYWwgPSBjaGFwdGVyKGh0bWwsIGNvbnRlbnQucGxhaW5UZXh0KHRydWUpKQogICAgICAgIHZhbCB3cmFwcGVkID0gRXB1YlRlbXBsYXRlRG9jdW1lbnQud3JhcChvcmlnaW5hbCwgaHRtbCwgdGVtcGxhdGUoKS5jb3B5KAogICAgICAgICAgICBqYXZhc2NyaXB0ID0gIjwvc2NyaXB0PjxzY3JpcHQ+cGFyZW50LmF0dGFjaygpPC9zY3JpcHQ+XHUyMDI4IgogICAgICAgICkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKG9yaWdpbmFsLnBsYWluVGV4dCwgd3JhcHBlZC5wbGFpblRleHQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKG9yaWdpbmFsLmhyZWYsIHdyYXBwZWQuaHJlZikKICAgICAgICBhc3NlcnRFcXVhbHMob3JpZ2luYWwuc291cmNlQ2hhcHRlclVybCwgd3JhcHBlZC5zb3VyY2VDaGFwdGVyVXJsKQogICAgICAgIGFzc2VydEVxdWFscyhodG1sLCB3cmFwcGVkLnRlbXBsYXRlU291cmNlSHRtbCkKICAgICAgICBhc3NlcnRGYWxzZSh3cmFwcGVkLmh0bWwuY29udGFpbnMoInBhcmVudC5hdHRhY2siKSkKICAgICAgICBhc3NlcnRGYWxzZSh3cmFwcGVkLmh0bWwuY29udGFpbnMoInNvdXJjZUFjdGlvbiIpKQogICAgICAgIGFzc2VydEZhbHNlKHdyYXBwZWQuaHRtbC5jb250YWlucygiZGF0YS1sZWdhZG8taW1hZ2UtYWN0aW9uIikpCiAgICAgICAgYXNzZXJ0VHJ1ZSh3cmFwcGVkLnRlbXBsYXRlU291cmNlSHRtbCEhLmNvbnRhaW5zKCJkYXRhLWxlZ2Fkby1pbWFnZS1hY3Rpb24iKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYHB1Ymxpc2hlciBlcHViIGNhbm5vdCBhY2NpZGVudGFsbHkgZW50ZXIgdGhlIG9yZGluYXJ5IHRleHQgdGVtcGxhdGUgcGF0aGAoKSB7CiAgICAgICAgdmFsIG9yaWdpbmFsID0gY2hhcHRlcigiPHA+5paH5pysPC9wPiIsICLmlofmnKxcbiIpLmNvcHkoc291cmNlQ2hhcHRlclVybCA9IG51bGwpCiAgICAgICAgYXNzZXJ0VGhyb3dzKElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyBFcHViVGVtcGxhdGVEb2N1bWVudC53cmFwKG9yaWdpbmFsLCAiPHA+5paH5pysPC9wPiIsIHRlbXBsYXRlKCkpIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gYHNhbWUgaG9zdCB3aXRoIGNoYW5nZWQgc291cmNlIG9yIGhpZ2hsaWdodHMgaW52YWxpZGF0ZXMgcGFnZSBmcmFtZXNgKCkgewogICAgICAgIHZhbCBvcmlnaW5hbCA9IEVwdWJUZW1wbGF0ZURvY3VtZW50LndyYXAoY2hhcHRlcigiPHA+5Y6f5paHPC9wPiIsICLljp/mlociKSwgIjxwPuWOn+aWhzwvcD4iLCB0ZW1wbGF0ZSgpKQogICAgICAgIHZhbCBjaGFuZ2VkID0gb3JpZ2luYWwuY29weSh0ZW1wbGF0ZVNvdXJjZUh0bWwgPSAiPHA+PHN0cm9uZz7ljp/mloc8L3N0cm9uZz48L3A+IikKICAgICAgICBhc3NlcnRFcXVhbHMob3JpZ2luYWwuaHRtbCwgY2hhbmdlZC5odG1sKQogICAgICAgIGFzc2VydE5vdEVxdWFscyhFcHViUGFnZUZyYW1lVGFyZ2V0LmNoYXB0ZXJDb250ZW50UmV2aXNpb24ob3JpZ2luYWwpLCBFcHViUGFnZUZyYW1lVGFyZ2V0LmNoYXB0ZXJDb250ZW50UmV2aXNpb24oY2hhbmdlZCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBpbnZhbGlkIHRlbXBsYXRlIG1hcmt1cCBpcyBhdHRyaWJ1dGVkIHRvIHRoYXQgdGVtcGxhdGUgcmV2aXNpb25gKCkgewogICAgICAgIHZhbCBvcmlnaW5hbCA9IGNoYXB0ZXIoIjxwPuaWh+acrDwvcD4iLCAi5paH5pysXG4iKQogICAgICAgIHZhbCBpbnZhbGlkID0gdGVtcGxhdGUoKS5jb3B5KGZpcnN0UGFnZUh0bWwgPSAiIikKICAgICAgICB2YWwgZmFpbHVyZSA9IGFzc2VydFRocm93cyhFcHViVGVtcGxhdGVFeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgRXB1YlRlbXBsYXRlRG9jdW1lbnQud3JhcChvcmlnaW5hbCwgIjxwPuaWh+acrDwvcD4iLCBpbnZhbGlkKQogICAgICAgIH0KICAgICAgICBhc3NlcnRFcXVhbHMoaW52YWxpZC5jb250ZW50SGFzaCgpLCBmYWlsdXJlLnRlbXBsYXRlSGFzaCkKICAgICAgICBhc3NlcnRUcnVlKGZhaWx1cmUubWVzc2FnZSEhLmlzTm90QmxhbmsoKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYHRlbXBsYXRlIHNvdXJjZSByZXZpc2lvbnMgaW52YWxpZGF0ZSBjaGFwdGVyIGFuZCBmcmFtZSBjYWNoZXNgKCkgewogICAgICAgIHZhbCBjb250ZW50ID0gVGV4dFJlYWRlckRvY3VtZW50LnByZXBhcmUoIueroOWQjfCfjIUiLCAi5rWL6K+V5q2j5paH44CCIikKICAgICAgICB2YWwgaHRtbCA9IGNvbnRlbnQuaHRtbCh0cnVlKSB7IGl0IH0KICAgICAgICB2YWwgb3JpZ2luYWwgPSBjaGFwdGVyKGh0bWwsIGNvbnRlbnQucGxhaW5UZXh0KHRydWUpKQogICAgICAgIHZhciBsb2FkcyA9IDAKICAgICAgICB2YWwgc2Vzc2lvbiA9IEVwdWJEaXJlY3RTZXNzaW9uKGJvb2tVcmwgPSAiYm9vayIsIGNoYXB0ZXJMb2FkZXIgPSB7IF8sIGNvbmZpZyAtPgogICAgICAgICAgICBsb2FkcysrCiAgICAgICAgICAgIGNvbmZpZy5yZWFkZXJUZW1wbGF0ZT8ubGV0IHsgRXB1YlRlbXBsYXRlRG9jdW1lbnQud3JhcChvcmlnaW5hbCwgaHRtbCwgaXQpIH0gPzogb3JpZ2luYWwKICAgICAgICB9LCByZXNvdXJjZUxvYWRlciA9IHsgXywgXyAtPiBudWxsIH0sIGxpbmtSZXNvbHZlciA9IHsgXywgXyAtPiBudWxsIH0sIGNsb3NlQWN0aW9uID0ge30pCiAgICAgICAgc2Vzc2lvbi51c2UgewogICAgICAgICAgICB2YWwgZmlyc3QgPSBjb25maWcodGVtcGxhdGUoKSkKICAgICAgICAgICAgdmFsIGNoYW5nZWQgPSBmaXJzdC5jb3B5KHJlYWRlclRlbXBsYXRlID0gdGVtcGxhdGUoKS5jb3B5KGphdmFzY3JpcHQgPSAid2luZG93LnRlbXBsYXRlUmVhZHkgPSAyOyIpKQogICAgICAgICAgICBzZXNzaW9uLnByZXBhcmVDaGFwdGVyKDIsIGZpcnN0KQogICAgICAgICAgICBzZXNzaW9uLnByZXBhcmVDaGFwdGVyKDIsIGZpcnN0KQogICAgICAgICAgICBzZXNzaW9uLnByZXBhcmVDaGFwdGVyKDIsIGNoYW5nZWQpCiAgICAgICAgICAgIGFzc2VydEVxdWFscygyLCBsb2FkcykKICAgICAgICAgICAgYXNzZXJ0Tm90RXF1YWxzKEVwdWJQYWdlRnJhbWVUYXJnZXQubGF5b3V0U2lnbmF0dXJlKGZpcnN0LCA0MDAsIDcwMCksCiAgICAgICAgICAgICAgICBFcHViUGFnZUZyYW1lVGFyZ2V0LmxheW91dFNpZ25hdHVyZShjaGFuZ2VkLCA0MDAsIDcwMCkpCiAgICAgICAgICAgIHZhbCBwcmVwYXJlZCA9IHNlc3Npb24ucHJlcGFyZUNoYXB0ZXIoMiwgY2hhbmdlZCkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDdMLCBFcHViUGFnZUZyYW1lVGFyZ2V0LnJlYWRlckNocm9tZUNvbnRlbnRSZXZpc2lvbihwcmVwYXJlZCwgY2hhbmdlZCwKICAgICAgICAgICAgICAgIEVwdWJSZWFkZXJDaHJvbWVEYXRhKGNvbnRlbnRSZXZpc2lvbiA9IDdMKSkpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgcmVhZGVyIHR5cG9ncmFwaHkgYmFja2dyb3VuZCBhbmQgZm9udCBjYW5ub3QgY2hhbmdlIHRoZSB0ZW1wbGF0ZSBkZWZhdWx0c2AoKSB7CiAgICAgICAgdmFsIG9yaWdpbmFsID0gY29uZmlnKCkuY29weShyZWFkZXJTYWZlSW5zZXRUb3BQeCA9IDI0KQogICAgICAgIHZhbCBjaGFuZ2VkID0gb3JpZ2luYWwuY29weSgKICAgICAgICAgICAgdGV4dFBhaW50ID0gb2JqZWN0IDogVGV4dFBhaW50KCkgewogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGdldENvbG9yKCk6IEludCA9IDB4ZmYwMGZmMDAudG9JbnQoKQogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGdldFRleHRTaXplKCk6IEZsb2F0ID0gMTIwZgogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGdldExldHRlclNwYWNpbmcoKTogRmxvYXQgPSAyZgogICAgICAgICAgICB9LAogICAgICAgICAgICBiYWNrZ3JvdW5kQ29sb3IgPSAweGZmMDAwMGZmLnRvSW50KCksIHJlYWRlckJhY2tncm91bmRJbWFnZSA9IHRydWUsCiAgICAgICAgICAgIHJlYWRlclBhZGRpbmdMZWZ0UHggPSAxMDAsIHBhcmFncmFwaEluZGVudFB4ID0gMjAwZiwgcGFyYWdyYXBoU3BhY2luZ1B4ID0gMTUwZiwKICAgICAgICAgICAgbGluZUhlaWdodFB4ID0gMGYsIHRleHRGb250V2VpZ2h0ID0gOTAwLCB0ZXh0Rm9udEl0YWxpYyA9IHRydWUsCiAgICAgICAgICAgIHJlYWRlckZvbnRVcmwgPSAiaHR0cHM6Ly9lcHViLmxvY2FsL29sZC1yZWFkZXItZm9udCIsIHJlYWRlckZvbnRSZXZpc2lvbiA9ICJvbGQtZm9udCIsCiAgICAgICAgICAgIHRleHRGdWxsSnVzdGlmeSA9IHRydWUsIHRleHRCb3R0b21KdXN0aWZ5ID0gdHJ1ZQogICAgICAgICkKICAgICAgICB2YWwgY3NzID0gRXB1YlRlbXBsYXRlRG9jdW1lbnQuYmFzZUNzcyhvcmlnaW5hbCwgMmYpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGNzcywgRXB1YlRlbXBsYXRlRG9jdW1lbnQuYmFzZUNzcyhjaGFuZ2VkLCAyZikpCiAgICAgICAgYXNzZXJ0VHJ1ZShjc3MuY29udGFpbnMoIi0tcmVhZGVyLXNhZmUtdG9wOjEyLjAwMHB4IikpCiAgICAgICAgYXNzZXJ0RmFsc2UoY3NzLmNvbnRhaW5zKCJvbGQtcmVhZGVyLWZvbnQiKSkKICAgICAgICBhc3NlcnRGYWxzZShjc3MuY29udGFpbnMoIiFpbXBvcnRhbnQiKSkKICAgICAgICBhc3NlcnRGYWxzZShjc3MuY29udGFpbnMoImNvbHVtbi13aWR0aCIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgdGVtcGxhdGUgY2hhcHRlciBpcyBidWlsdCBmcm9tIHNlbWFudGljIGNvbnRlbnQgYW5kIHZhbGlkYXRlcyBiZWZvcmUgZGVjb3JhdGlvbmAoKSB7CiAgICAgICAgdmFsIGNvbnRlbnQgPSBUZXh0UmVhZGVyRG9jdW1lbnQucHJlcGFyZSgi56ug5ZCN8J+MhSIsICLliY3mloc8aW1nIHNyYz0nYmFkZ2UucG5nJyBzdHlsZT0ndGV4dCc+5ZCO5paH44CCIikKICAgICAgICB2YWwgaHRtbCA9IGNvbnRlbnQuaHRtbCh0cnVlKSB7ICJodHRwczovL2VwdWIubG9jYWwvdGV4dC1pbWFnZS8yL2ltYWdlLTAiIH0KICAgICAgICB2YXIgZGVjb3JhdGlvbnMgPSAwCiAgICAgICAgdmFsIGRlY29yYXRlOiAoU3RyaW5nKSAtPiBTdHJpbmcgPSB7IHNvdXJjZSAtPgogICAgICAgICAgICBkZWNvcmF0aW9ucysrCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhodG1sLCBzb3VyY2UpCiAgICAgICAgICAgIHNvdXJjZS5yZXBsYWNlKCI8aGVhZD4iLCAiPGhlYWQ+PHN0eWxlIGlkPVwibGVnYWRvLXJlZWRlbi1oaWdobGlnaHQtc3R5bGVcIj5we2NvbG9yOnJlZH08L3N0eWxlPiIpCiAgICAgICAgfQogICAgICAgIGZ1biBjcmVhdGUodGVtcGxhdGU6IEVwdWJSZWFkZXJUZW1wbGF0ZSkgPSBFcHViVGVtcGxhdGVEb2N1bWVudC5jcmVhdGUoCiAgICAgICAgICAgIDIsICJ0ZXh0LzIvY2hhcHRlci5odG1sIiwgY29udGVudC50aXRsZSwgaHRtbCwgY29udGVudC5wbGFpblRleHQodHJ1ZSksCiAgICAgICAgICAgICJodHRwczovL2Jvb2sudGVzdC9jaGFwdGVyLzIiLCAiZXB1Yi5sb2NhbCIsIHRlbXBsYXRlLCBkZWNvcmF0ZQogICAgICAgICkKICAgICAgICBhc3NlcnRUaHJvd3MoRXB1YlRlbXBsYXRlRXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IGNyZWF0ZSh0ZW1wbGF0ZSgpLmNvcHkoZmlyc3RQYWdlSHRtbCA9ICIiKSkgfQogICAgICAgIGFzc2VydEVxdWFscygwLCBkZWNvcmF0aW9ucykKICAgICAgICB2YWwgY2hhcHRlciA9IGNyZWF0ZSh0ZW1wbGF0ZSgpKQogICAgICAgIGFzc2VydEVxdWFscygxLCBkZWNvcmF0aW9ucykKICAgICAgICBhc3NlcnRFcXVhbHMoY29udGVudC5wbGFpblRleHQodHJ1ZSksIGNoYXB0ZXIucGxhaW5UZXh0KQogICAgICAgIGFzc2VydEVxdWFscygiaHR0cHM6Ly9lcHViLmxvY2FsL3RleHQvMi9jaGFwdGVyLmh0bWwiLCBjaGFwdGVyLmJhc2VVcmwpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHRlbXBsYXRlKCksIGNoYXB0ZXIucmVhZGVyVGVtcGxhdGUpCiAgICAgICAgYXNzZXJ0RmFsc2UoY2hhcHRlci5odG1sLmNvbnRhaW5zKCJyZWFkZXItcGFyYWdyYXBoIikpCiAgICAgICAgYXNzZXJ0VHJ1ZShjaGFwdGVyLnRlbXBsYXRlU291cmNlSHRtbCEhLmNvbnRhaW5zKCJkYXRhLWxlZ2Fkby1pbWFnZS1pZCIpKQogICAgICAgIGFzc2VydFRydWUoY2hhcHRlci50ZW1wbGF0ZVNvdXJjZUh0bWwhIS5jb250YWlucygicmVhZGVyLXBhcmFncmFwaCIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgZXhwb3J0IGFjdHVhbCBvcmRpbmFyeSBjb250ZW50IGFuZCBhbGwgYnVpbHRpbnMgZm9yIGJyb3dzZXIgYWNjZXB0YW5jZWAoKSB7CiAgICAgICAgdmFsIHN2ZyA9ICJkYXRhOmltYWdlL3N2Zyt4bWwsJTNDc3ZnIHhtbG5zPSdodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2Zycgd2lkdGg9JzM2JyBoZWlnaHQ9JzI0JyUzRSUzQ3JlY3Qgd2lkdGg9JzM2JyBoZWlnaHQ9JzI0JyBmaWxsPSclMjM4OGFhY2MnLyUzRSUzQy9zdmclM0UiCiAgICAgICAgdmFsIHRleHQgPSBidWlsZFN0cmluZyB7CiAgICAgICAgICAgIHJlcGVhdCgzNSkgeyBpbmRleCAtPgogICAgICAgICAgICAgICAgYXBwZW5kKCI8cD7nrKwkaW5kZXgg5q6177yM5byA5aS08J+MheOAgiIpCiAgICAgICAgICAgICAgICByZXBlYXQoMTApIHsgYXBwZW5kKCLov5nmmK/lkKvmnInooYzlhoXlm77niYfkuI7moLflvI/nmoTmraPmlofvvIznlKjkuo7moLjlr7nliIbpobXliY3lkI7nmoTmloflrZfkvY3nva7jgIIiKSB9CiAgICAgICAgICAgICAgICBhcHBlbmQoIjxpbWcgc3JjPSdidWJibGUucG5nJyBzdHlsZT0ndGV4dCcgY2xpY2s9J3NvdXJjZUFjdGlvbigpJz7mrrXlsL7jgII8L3A+IikKICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBlbmQoIjxpbWcgc3JjPSdsYXN0LnBuZyc+IikKICAgICAgICB9CiAgICAgICAgdmFsIGNvbnRlbnQgPSBUZXh0UmVhZGVyRG9jdW1lbnQucHJlcGFyZSgi56ug5ZCN8J+MhSIsIHRleHQpCiAgICAgICAgdmFsIGh0bWwgPSBjb250ZW50Lmh0bWwodHJ1ZSkgeyBzdmcgfQogICAgICAgIHZhbCBkaXJlY3RvcnkgPSBGaWxlKCJidWlsZC9yZXBvcnRzL3JlYWRlci10ZW1wbGF0ZSIpLmFwcGx5IHsgbWtkaXJzKCkgfQogICAgICAgIHZhbCBhc3NldHMgPSBGaWxlKCJzcmMvbWFpbi9hc3NldHMvZXB1Yi90ZW1wbGF0ZXMiKQogICAgICAgIHZhbCBqc29uID0gR3NvbkJ1aWxkZXIoKS5kaXNhYmxlSHRtbEVzY2FwaW5nKCkuc2V0UHJldHR5UHJpbnRpbmcoKS5jcmVhdGUoKQogICAgICAgIHZhbCBidWlsdGluTmFtZXMgPSBsaXN0T2YoCiAgICAgICAgICAgICJtaW5lY3JhZnRfbGl2ZSIsICJhc3VrYV9zeW5jIiwgImxvcmRfb2ZfbXlzdGVyaWVzIiwgImRvcmFlbW9uX3Njcm9sbCIsICJ2ZXJ0aWNhbCIKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKGJ1aWx0aW5OYW1lcy5tYXAgeyAiYnVpbHRpbi4kaXQiIH0sIEVwdWJSZWFkZXJUZW1wbGF0ZVN0b3JlLmJ1aWx0aW5JZHMpCiAgICAgICAgYnVpbHRpbk5hbWVzLmZvckVhY2ggeyBuYW1lIC0+CiAgICAgICAgICAgIHZhbCB0ZW1wbGF0ZSA9IEVwdWJSZWFkZXJUZW1wbGF0ZS5mcm9tSnNvbihGaWxlKGFzc2V0cywgImJ1aWx0aW4uJG5hbWUuanNvbiIpLnJlYWRUZXh0KCkpCiAgICAgICAgICAgIGFzc2VydEVxdWFscygiYnVpbHRpbi4kbmFtZSIsIHRlbXBsYXRlLmlkKQogICAgICAgICAgICBGaWxlKGRpcmVjdG9yeSwgIiRuYW1lLmluaXQuanNvbiIpLndyaXRlVGV4dChqc29uLnRvSnNvbihtYXBPZigKICAgICAgICAgICAgICAgICJ0b2tlbiIgdG8gMTAxLCAidGVtcGxhdGUiIHRvIHRlbXBsYXRlLCAic291cmNlSHRtbCIgdG8gaHRtbCwKICAgICAgICAgICAgICAgICJwbGFpblRleHQiIHRvIGNvbnRlbnQucGxhaW5UZXh0KHRydWUpLCAiYmFzZVVybCIgdG8gImh0dHBzOi8vZXB1Yi5sb2NhbC90ZXh0LzIvY2hhcHRlci5odG1sIiwKICAgICAgICAgICAgICAgICJiYXNlQ3NzIiB0byBFcHViVGVtcGxhdGVEb2N1bWVudC5iYXNlQ3NzKGNvbmZpZyh0ZW1wbGF0ZSksIDFmKSwKICAgICAgICAgICAgICAgICJ0ZW1wbGF0ZU93bnNMYXlvdXQiIHRvIHRydWUsCiAgICAgICAgICAgICAgICAidGV4dEltYWdlTW9kZSIgdG8gIjAiLCAiZmllbGRzIiB0byBtYXBPZigiYm9va05hbWUiIHRvICLmqKHmnb/mtYvor5XkuaYiLCAiY2hhcHRlclRpdGxlIiB0byBjb250ZW50LnRpdGxlLAogICAgICAgICAgICAgICAgICAgICJ0aW1lIiB0byAiMTI6MzQiLCAiYmF0dGVyeSIgdG8gIjgwJSIsICJwcm9ncmVzcyIgdG8gIjIwLjAlIiksCiAgICAgICAgICAgICAgICAidmlld3BvcnQiIHRvIG1hcE9mKCJ3aWR0aCIgdG8gNDAwLCAiaGVpZ2h0IiB0byA3MDApCiAgICAgICAgICAgICkpKQogICAgICAgIH0KICAgICAgICBidWlsdGluTmFtZXMuZm9yRWFjaCB7IG5hbWUgLT4KICAgICAgICAgICAgYXNzZXJ0VHJ1ZShGaWxlKGRpcmVjdG9yeSwgIiRuYW1lLmluaXQuanNvbiIpLmlzRmlsZSkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.template
+
+import android.text.TextPaint
+import com.google.gson.GsonBuilder
+import io.legado.app.model.localBook.epubcore.direct.EpubDirectDocumentBuilder
+import io.legado.app.model.localBook.epubcore.direct.EpubDirectSession
+import io.legado.app.model.localBook.epubcore.direct.TextReaderDocument
+import io.legado.app.model.localBook.epubcore.layout.EpubCoreLayoutConfig
+import io.legado.app.model.localBook.epubcore.layout.EpubReaderChromeData
+import io.legado.app.ui.book.read.epub.EpubPageFrameTarget
+import org.junit.Assert.*
+import org.junit.Test
+import java.io.File
+
+class EpubTemplateIntegrationTest {
+    private fun config(template: EpubReaderTemplate? = null) = EpubCoreLayoutConfig(
+        pageWidthPx = 400, pageHeightPx = 700,
+        paragraphSpacingPx = 12f, paragraphIndentPx = 36f, lineHeightPx = 28f,
+        textPaint = object : TextPaint() {
+            override fun getColor(): Int = 0xff222222.toInt()
+            override fun getTextSize(): Float = 18f
+            override fun getLetterSpacing(): Float = 0f
+        }, backgroundColor = 0xfff8f8f2.toInt(), selectionColor = 0x14000000, readerTemplate = template
+    )
+
+    private fun template() = EpubReaderTemplate(id = "test", name = "Test",
+        firstPageHtml = "<main class=\"opening\"><section data-reader-flow=\"body\"></section></main>",
+        otherPageHtml = "<main><section data-reader-flow=\"body\"></section></main>",
+        css = "main{display:grid;height:100%}", javascript = "window.templateReady = true;")
+
+    private fun chapter(source: String, plain: String) = EpubDirectDocumentBuilder.build(
+        chapterIndex = 2, href = "text/2/chapter.html", title = "章名🌅", sourceHtml = source,
+        config = config(), density = 1f
+    ).copy(sourceChapterUrl = "https://book.test/chapter/2", plainText = plain)
+
+    @Test fun `template host keeps canonical data and author source out of its own document`() {
+        val content = TextReaderDocument.prepare("章名🌅", "前文<img src='badge.png' style='text' click='sourceAction()'>后文。")
+        val html = content.html(true) { "https://epub.local/text-image/2/image-0" }
+        val original = chapter(html, content.plainText(true))
+        val wrapped = EpubTemplateDocument.wrap(original, html, template().copy(
+            javascript = "</script><script>parent.attack()</script>\u2028"
+        ))
+        assertEquals(original.plainText, wrapped.plainText)
+        assertEquals(original.href, wrapped.href)
+        assertEquals(original.sourceChapterUrl, wrapped.sourceChapterUrl)
+        assertEquals(html, wrapped.templateSourceHtml)
+        assertFalse(wrapped.html.contains("parent.attack"))
+        assertFalse(wrapped.html.contains("sourceAction"))
+        assertFalse(wrapped.html.contains("data-legado-image-action"))
+        assertTrue(wrapped.templateSourceHtml!!.contains("data-legado-image-action"))
+    }
+
+    @Test fun `publisher epub cannot accidentally enter the ordinary text template path`() {
+        val original = chapter("<p>文本</p>", "文本\n").copy(sourceChapterUrl = null)
+        assertThrows(IllegalArgumentException::class.java) { EpubTemplateDocument.wrap(original, "<p>文本</p>", template()) }
+    }
+
+    @Test fun `same host with changed source or highlights invalidates page frames`() {
+        val original = EpubTemplateDocument.wrap(chapter("<p>原文</p>", "原文"), "<p>原文</p>", template())
+        val changed = original.copy(templateSourceHtml = "<p><strong>原文</strong></p>")
+        assertEquals(original.html, changed.html)
+        assertNotEquals(EpubPageFrameTarget.chapterContentRevision(original), EpubPageFrameTarget.chapterContentRevision(changed))
+    }
+
+    @Test fun `invalid template markup is attributed to that template revision`() {
+        val original = chapter("<p>文本</p>", "文本\n")
+        val invalid = template().copy(firstPageHtml = "")
+        val failure = assertThrows(EpubTemplateException::class.java) {
+            EpubTemplateDocument.wrap(original, "<p>文本</p>", invalid)
+        }
+        assertEquals(invalid.contentHash(), failure.templateHash)
+        assertTrue(failure.message!!.isNotBlank())
+    }
+
+    @Test fun `template source revisions invalidate chapter and frame caches`() {
+        val content = TextReaderDocument.prepare("章名🌅", "测试正文。")
+        val html = content.html(true) { it }
+        val original = chapter(html, content.plainText(true))
+        var loads = 0
+        val session = EpubDirectSession(bookUrl = "book", chapterLoader = { _, config ->
+            loads++
+            config.readerTemplate?.let { EpubTemplateDocument.wrap(original, html, it) } ?: original
+        }, resourceLoader = { _, _ -> null }, linkResolver = { _, _ -> null }, closeAction = {})
+        session.use {
+            val first = config(template())
+            val changed = first.copy(readerTemplate = template().copy(javascript = "window.templateReady = 2;"))
+            session.prepareChapter(2, first)
+            session.prepareChapter(2, first)
+            session.prepareChapter(2, changed)
+            assertEquals(2, loads)
+            assertNotEquals(EpubPageFrameTarget.layoutSignature(first, 400, 700),
+                EpubPageFrameTarget.layoutSignature(changed, 400, 700))
+            val prepared = session.prepareChapter(2, changed)
+            assertEquals(7L, EpubPageFrameTarget.readerChromeContentRevision(prepared, changed,
+                EpubReaderChromeData(contentRevision = 7L)))
+        }
+    }
+
+    @Test fun `reader typography background and font cannot change the template defaults`() {
+        val original = config().copy(readerSafeInsetTopPx = 24)
+        val changed = original.copy(
+            textPaint = object : TextPaint() {
+                override fun getColor(): Int = 0xff00ff00.toInt()
+                override fun getTextSize(): Float = 120f
+                override fun getLetterSpacing(): Float = 2f
+            },
+            backgroundColor = 0xff0000ff.toInt(), readerBackgroundImage = true,
+            readerPaddingLeftPx = 100, paragraphIndentPx = 200f, paragraphSpacingPx = 150f,
+            lineHeightPx = 0f, textFontWeight = 900, textFontItalic = true,
+            readerFontUrl = "https://epub.local/old-reader-font", readerFontRevision = "old-font",
+            textFullJustify = true, textBottomJustify = true
+        )
+        val css = EpubTemplateDocument.baseCss(original, 2f)
+        assertEquals(css, EpubTemplateDocument.baseCss(changed, 2f))
+        assertTrue(css.contains("--reader-safe-top:12.000px"))
+        assertFalse(css.contains("old-reader-font"))
+        assertFalse(css.contains("!important"))
+        assertFalse(css.contains("column-width"))
+    }
+
+    @Test fun `template chapter is built from semantic content and validates before decoration`() {
+        val content = TextReaderDocument.prepare("章名🌅", "前文<img src='badge.png' style='text'>后文。")
+        val html = content.html(true) { "https://epub.local/text-image/2/image-0" }
+        var decorations = 0
+        val decorate: (String) -> String = { source ->
+            decorations++
+            assertEquals(html, source)
+            source.replace("<head>", "<head><style id=\"legado-reeden-highlight-style\">p{color:red}</style>")
+        }
+        fun create(template: EpubReaderTemplate) = EpubTemplateDocument.create(
+            2, "text/2/chapter.html", content.title, html, content.plainText(true),
+            "https://book.test/chapter/2", "epub.local", template, decorate
+        )
+        assertThrows(EpubTemplateException::class.java) { create(template().copy(firstPageHtml = "")) }
+        assertEquals(0, decorations)
+        val chapter = create(template())
+        assertEquals(1, decorations)
+        assertEquals(content.plainText(true), chapter.plainText)
+        assertEquals("https://epub.local/text/2/chapter.html", chapter.baseUrl)
+        assertEquals(template(), chapter.readerTemplate)
+        assertFalse(chapter.html.contains("reader-paragraph"))
+        assertTrue(chapter.templateSourceHtml!!.contains("data-legado-image-id"))
+        assertTrue(chapter.templateSourceHtml!!.contains("reader-paragraph"))
+    }
+
+    @Test fun `export actual ordinary content and all builtins for browser acceptance`() {
+        val svg = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='24'%3E%3Crect width='36' height='24' fill='%2388aacc'/%3E%3C/svg%3E"
+        val text = buildString {
+            repeat(35) { index ->
+                append("<p>第$index 段，开头🌅。")
+                repeat(10) { append("这是含有行内图片与样式的正文，用于核对分页前后的文字位置。") }
+                append("<img src='bubble.png' style='text' click='sourceAction()'>段尾。</p>")
+            }
+            append("<img src='last.png'>")
+        }
+        val content = TextReaderDocument.prepare("章名🌅", text)
+        val html = content.html(true) { svg }
+        val directory = File("build/reports/reader-template").apply { mkdirs() }
+        val assets = File("src/main/assets/epub/templates")
+        val json = GsonBuilder().disableHtmlEscaping().setPrettyPrinting().create()
+        val builtinNames = listOf(
+            "minecraft_live", "asuka_sync", "lord_of_mysteries", "doraemon_scroll", "vertical"
+        )
+        assertEquals(builtinNames.map { "builtin.$it" }, EpubReaderTemplateStore.builtinIds)
+        builtinNames.forEach { name ->
+            val template = EpubReaderTemplate.fromJson(File(assets, "builtin.$name.json").readText())
+            assertEquals("builtin.$name", template.id)
+            File(directory, "$name.init.json").writeText(json.toJson(mapOf(
+                "token" to 101, "template" to template, "sourceHtml" to html,
+                "plainText" to content.plainText(true), "baseUrl" to "https://epub.local/text/2/chapter.html",
+                "baseCss" to EpubTemplateDocument.baseCss(config(template), 1f),
+                "templateOwnsLayout" to true,
+                "textImageMode" to "0", "fields" to mapOf("bookName" to "模板测试书", "chapterTitle" to content.title,
+                    "time" to "12:34", "battery" to "80%", "progress" to "20.0%"),
+                "viewport" to mapOf("width" to 400, "height" to 700)
+            )))
+        }
+        builtinNames.forEach { name ->
+            assertTrue(File(directory, "$name.init.json").isFile)
+        }
+    }
+}

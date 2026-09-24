@@ -1,1 +1,41 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQuRXB1YlJlYWRlckNocm9tZUNvbmZpZwoKLyoqCiAqIENvbnNlcnZhdGl2ZSBlbGlnaWJpbGl0eSBnYXRlIGZvciByZWFkZXItb3duZWQgY2hyb21lLgogKgogKiBPbmx5IG9yZGluYXJ5IHJlZmxvd2FibGUgY2hhcHRlcnMgYXJlIGVsaWdpYmxlLiBQdWJsaXNoZXIgYmFja2dyb3VuZHMgYXJlCiAqIGtlcHQgYnkgdGhlIGRvY3VtZW50IGl0c2VsZiBhbmQgdGhlcmVmb3JlIGRvIG5vdCBkaXNhYmxlIHRyYW5zcGFyZW50LAogKiBpbi1kb2N1bWVudCByZWFkZXIgY2hyb21lLiBGdWxsLXBhZ2UgYW5kIGludGVyYWN0aXZlIGNvbnRlbnQga2VlcHMgaXRzCiAqIGV4aXN0aW5nIHJlbmRlcmluZyBwYXRoIHVuY2hhbmdlZC4KICovCmludGVybmFsIG9iamVjdCBFcHViRGlyZWN0UmVhZGVyQ2hyb21lUG9saWN5IHsKCiAgICBkYXRhIGNsYXNzIElucHV0KAogICAgICAgIHZhbCBsYXlvdXRNb2RlOiBFcHViRGlyZWN0TGF5b3V0TW9kZSwKICAgICAgICB2YWwgZnVsbFBhZ2VBcnR3b3JrOiBCb29sZWFuID0gZmFsc2UsCiAgICAgICAgdmFsIGltcGxpY2l0U2luZ2xlUGFnZTogQm9vbGVhbiA9IGZhbHNlLAogICAgICAgIHZhbCBkdW9rYW5HYWxsZXJ5OiBCb29sZWFuID0gZmFsc2UsCiAgICAgICAgdmFsIHNjcmlwdGVkOiBCb29sZWFuID0gZmFsc2UsCiAgICAgICAgdmFsIHNjcm9sbE1vZGU6IEJvb2xlYW4gPSBmYWxzZQogICAgKQoKICAgIGZ1biBpc1N1cHBvcnRlZChpbnB1dDogSW5wdXQpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gaW5wdXQubGF5b3V0TW9kZSA9PSBFcHViRGlyZWN0TGF5b3V0TW9kZS5SRUZMT1dBQkxFICYmCiAgICAgICAgICAgICFpbnB1dC5mdWxsUGFnZUFydHdvcmsgJiYKICAgICAgICAgICAgIWlucHV0LmltcGxpY2l0U2luZ2xlUGFnZSAmJgogICAgICAgICAgICAhaW5wdXQuZHVva2FuR2FsbGVyeSAmJgogICAgICAgICAgICAhaW5wdXQuc2NyaXB0ZWQgJiYKICAgICAgICAgICAgIWlucHV0LnNjcm9sbE1vZGUKICAgIH0KCiAgICBmdW4gcmVzb2x2ZSgKICAgICAgICByZXF1ZXN0ZWQ6IEVwdWJSZWFkZXJDaHJvbWVDb25maWcsCiAgICAgICAgaW5wdXQ6IElucHV0LAogICAgICAgIHBhZ2VIZWlnaHRQeDogSW50CiAgICApOiBFcHViUmVhZGVyQ2hyb21lQ29uZmlnIHsKICAgICAgICBpZiAoIXJlcXVlc3RlZC5lbmFibGVkIHx8ICFpc1N1cHBvcnRlZChpbnB1dCkpIHJldHVybiBFcHViUmVhZGVyQ2hyb21lQ29uZmlnLkRJU0FCTEVECiAgICAgICAgcmV0dXJuIHJlcXVlc3RlZC5ub3JtYWxpemVkRm9yUGFnZShwYWdlSGVpZ2h0UHgpCiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.direct
+
+import io.legado.app.model.localBook.epubcore.layout.EpubReaderChromeConfig
+
+/**
+ * Conservative eligibility gate for reader-owned chrome.
+ *
+ * Only ordinary reflowable chapters are eligible. Publisher backgrounds are
+ * kept by the document itself and therefore do not disable transparent,
+ * in-document reader chrome. Full-page and interactive content keeps its
+ * existing rendering path unchanged.
+ */
+internal object EpubDirectReaderChromePolicy {
+
+    data class Input(
+        val layoutMode: EpubDirectLayoutMode,
+        val fullPageArtwork: Boolean = false,
+        val implicitSinglePage: Boolean = false,
+        val duokanGallery: Boolean = false,
+        val scripted: Boolean = false,
+        val scrollMode: Boolean = false
+    )
+
+    fun isSupported(input: Input): Boolean {
+        return input.layoutMode == EpubDirectLayoutMode.REFLOWABLE &&
+            !input.fullPageArtwork &&
+            !input.implicitSinglePage &&
+            !input.duokanGallery &&
+            !input.scripted &&
+            !input.scrollMode
+    }
+
+    fun resolve(
+        requested: EpubReaderChromeConfig,
+        input: Input,
+        pageHeightPx: Int
+    ): EpubReaderChromeConfig {
+        if (!requested.enabled || !isSupported(input)) return EpubReaderChromeConfig.DISABLED
+        return requested.normalizedForPage(pageHeightPx)
+    }
+}

@@ -1,1 +1,145 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvcmUuY29udGVudC5lZGl0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcwppbXBvcnQgb3JnLmpzb24uSlNPTkFycmF5CmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0CmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCmltcG9ydCBqYXZhLnV0aWwuVVVJRAoKLyoqIFNtYWxsLCBiYWNrZWQtdXAgcHJlZmVyZW5jZSBkb2N1bWVudHMuIE5vIGZpbGUgb3IgbmV0d29yayB3b3JrIGlzIG5lZWRlZCBmb3IgYnVpbHQtaW4gbG9hZGluZy4gKi8Kb2JqZWN0IEVwdWJMb2FkaW5nVGVtcGxhdGVTdG9yZSB7CiAgICBjb25zdCB2YWwgU0VMRUNUSU9OX0tFWSA9ICJlcHViTG9hZGluZ1RlbXBsYXRlIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgVEVNUExBVEVTX0tFWSA9ICJlcHViTG9hZGluZ1RlbXBsYXRlcyIKICAgIGNvbnN0IHZhbCBNQVhfSU1QT1JUX0JZVEVTID0gNDggKiAxMDI0CiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfVEVNUExBVEVTID0gMzIKICAgIHByaXZhdGUgY29uc3QgdmFsIFRZUEUgPSAibGVnYWRvLmVwdWIubG9hZGluZyIKICAgIHByaXZhdGUgdmFyIGNhY2hlZFJhdzogU3RyaW5nPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGNhY2hlZEN1c3RvbSA9IGVtcHR5TGlzdDxFcHViTG9hZGluZ1RlbXBsYXRlPigpCgogICAgZnVuIHNlbGVjdGVkKGNvbnRleHQ6IENvbnRleHQpOiBFcHViTG9hZGluZ1RlbXBsYXRlIHsKICAgICAgICB2YWwgcHJlZnMgPSBjb250ZXh0LmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcwogICAgICAgIHZhbCBpZCA9IHByZWZzLmdldFN0cmluZyhTRUxFQ1RJT05fS0VZLCBudWxsKQogICAgICAgIGlmIChpZCA9PSAiYnVpbHRpbi5sb2FkaW5nX3BvcnRhbCIpIHsKICAgICAgICAgICAgdmFsIGZhbGxiYWNrID0gRXB1YkxvYWRpbmdUZW1wbGF0ZS5kZWZhdWx0CiAgICAgICAgICAgIHByZWZzLmVkaXQgeyBwdXRTdHJpbmcoU0VMRUNUSU9OX0tFWSwgZmFsbGJhY2suaWQpIH0KICAgICAgICAgICAgcmV0dXJuIGZhbGxiYWNrCiAgICAgICAgfQogICAgICAgIEVwdWJMb2FkaW5nVGVtcGxhdGUuYnVpbHRpbnMuZmlyc3RPck51bGwgeyBpdC5pZCA9PSBpZCB9Py5sZXQgeyByZXR1cm4gaXQgfQogICAgICAgIGlmIChpZC5pc051bGxPckJsYW5rKCkpIHJldHVybiBFcHViTG9hZGluZ1RlbXBsYXRlLmRlZmF1bHQKICAgICAgICByZXR1cm4gYWxsKGNvbnRleHQpLmZpcnN0T3JOdWxsIHsgaXQuaWQgPT0gaWQgfSA/OiBFcHViTG9hZGluZ1RlbXBsYXRlLmRlZmF1bHQKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gYWxsKGNvbnRleHQ6IENvbnRleHQpOiBMaXN0PEVwdWJMb2FkaW5nVGVtcGxhdGU+IHsKICAgICAgICB2YWwgcmF3ID0gY29udGV4dC5kZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMuZ2V0U3RyaW5nKFRFTVBMQVRFU19LRVksICJbXSIpLm9yRW1wdHkoKQogICAgICAgIGlmIChjYWNoZWRSYXcgIT0gcmF3KSB7CiAgICAgICAgICAgIGNhY2hlZEN1c3RvbSA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHZhbCBhcnJheSA9IEpTT05BcnJheShyYXcpCiAgICAgICAgICAgICAgICAoMCB1bnRpbCBtaW5PZihhcnJheS5sZW5ndGgoKSwgTUFYX1RFTVBMQVRFUykpLm1hcE5vdE51bGwgeyBpbmRleCAtPgogICAgICAgICAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGpzb24gPSBhcnJheS5nZXRKU09OT2JqZWN0KGluZGV4KQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgaWQgPSBqc29uLmdldFN0cmluZygiaWQiKQogICAgICAgICAgICAgICAgICAgICAgICByZXF1aXJlKGlkLnN0YXJ0c1dpdGgoImxvY2FsLiIpICYmIGlkLmxlbmd0aCA8PSA4MCkKICAgICAgICAgICAgICAgICAgICAgICAgZGVjb2RlKGpzb24sIGlkKQogICAgICAgICAgICAgICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgICAgICAgICAgICAgIH0uZGlzdGluY3RCeSB7IGl0LmlkIH0KICAgICAgICAgICAgfS5nZXRPckRlZmF1bHQoZW1wdHlMaXN0KCkpCiAgICAgICAgICAgIGNhY2hlZFJhdyA9IHJhdwogICAgICAgIH0KICAgICAgICByZXR1cm4gRXB1YkxvYWRpbmdUZW1wbGF0ZS5idWlsdGlucyArIGNhY2hlZEN1c3RvbQogICAgfQoKICAgIGZ1biBhcHBseShjb250ZXh0OiBDb250ZXh0LCB0ZW1wbGF0ZTogRXB1YkxvYWRpbmdUZW1wbGF0ZSkgewogICAgICAgIHJlcXVpcmUoYWxsKGNvbnRleHQpLmFueSB7IGl0LmlkID09IHRlbXBsYXRlLmlkIH0pIHsgIuaooeadv+S4jeWtmOWcqCIgfQogICAgICAgIGNvbnRleHQuZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmVkaXQgeyBwdXRTdHJpbmcoU0VMRUNUSU9OX0tFWSwgdGVtcGxhdGUuaWQpIH0KICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gc2F2ZShjb250ZXh0OiBDb250ZXh0LCBzb3VyY2U6IFN0cmluZywgZWRpdGluZ0lkOiBTdHJpbmc/ID0gbnVsbCk6IEVwdWJMb2FkaW5nVGVtcGxhdGUgewogICAgICAgIHJlcXVpcmUoc291cmNlLnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KS5zaXplIDw9IE1BWF9JTVBPUlRfQllURVMpIHsgIuaooeadv+aWh+S7tui/h+WkpyIgfQogICAgICAgIHZhbCBjdXN0b20gPSBhbGwoY29udGV4dCkuZmlsdGVyTm90IHsgaXQuYnVpbHRJbiB9LnRvTXV0YWJsZUxpc3QoKQogICAgICAgIGlmIChlZGl0aW5nSWQgIT0gbnVsbCkgewogICAgICAgICAgICByZXF1aXJlKGN1c3RvbS5hbnkgeyBpdC5pZCA9PSBlZGl0aW5nSWQgfSkgeyAi6K+35YWI5aSN5Yi25YaF572u5qih5p2/77yM5YaN57yW6L6R5Ymv5pysIiB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmVxdWlyZShjdXN0b20uc2l6ZSA8IE1BWF9URU1QTEFURVMpIHsgIuacgOWkmuS/neWtmCAkTUFYX1RFTVBMQVRFUyDkuKroh6rlrprkuYnmqKHmnb8iIH0KICAgICAgICB9CiAgICAgICAgLy8gSW1wb3J0ZWQgSURzIG5ldmVyIG92ZXJ3cml0ZSBhbm90aGVyIHRlbXBsYXRlIG9yIGltcGVyc29uYXRlIGEgYnVpbHQtaW4uCiAgICAgICAgdmFsIHRlbXBsYXRlID0gZGVjb2RlKEpTT05PYmplY3Qoc291cmNlLnRyaW0oKS5yZW1vdmVQcmVmaXgoIlx1RkVGRiIpKSwgZWRpdGluZ0lkID86ICJsb2NhbC4ke1VVSUQucmFuZG9tVVVJRCgpfSIpCiAgICAgICAgdmFsIGluZGV4ID0gY3VzdG9tLmluZGV4T2ZGaXJzdCB7IGl0LmlkID09IHRlbXBsYXRlLmlkIH0KICAgICAgICBpZiAoaW5kZXggPCAwKSBjdXN0b20gKz0gdGVtcGxhdGUgZWxzZSBjdXN0b21baW5kZXhdID0gdGVtcGxhdGUKICAgICAgICBwZXJzaXN0KGNvbnRleHQsIGN1c3RvbSkKICAgICAgICByZXR1cm4gdGVtcGxhdGUKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gZGVsZXRlKGNvbnRleHQ6IENvbnRleHQsIHRlbXBsYXRlOiBFcHViTG9hZGluZ1RlbXBsYXRlKSB7CiAgICAgICAgcmVxdWlyZSghdGVtcGxhdGUuYnVpbHRJbikgeyAi5YaF572u5qih5p2/5LiN6IO95Yig6ZmkIiB9CiAgICAgICAgdmFsIGN1c3RvbSA9IGFsbChjb250ZXh0KS5maWx0ZXIgeyAhaXQuYnVpbHRJbiAmJiBpdC5pZCAhPSB0ZW1wbGF0ZS5pZCB9CiAgICAgICAgdmFsIHByZWZzID0gY29udGV4dC5kZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMKICAgICAgICBwcmVmcy5lZGl0IHsKICAgICAgICAgICAgcHV0U3RyaW5nKFRFTVBMQVRFU19LRVksIGVuY29kZUxpc3QoY3VzdG9tKSkKICAgICAgICAgICAgaWYgKHByZWZzLmdldFN0cmluZyhTRUxFQ1RJT05fS0VZLCBudWxsKSA9PSB0ZW1wbGF0ZS5pZCkgewogICAgICAgICAgICAgICAgcHV0U3RyaW5nKFNFTEVDVElPTl9LRVksIEVwdWJMb2FkaW5nVGVtcGxhdGUuZGVmYXVsdC5pZCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZW5jb2RlKHRlbXBsYXRlOiBFcHViTG9hZGluZ1RlbXBsYXRlKTogU3RyaW5nID0gZG9jdW1lbnQodGVtcGxhdGUpLnRvU3RyaW5nKDIpCgogICAgcHJpdmF0ZSBmdW4gcGVyc2lzdChjb250ZXh0OiBDb250ZXh0LCB0ZW1wbGF0ZXM6IExpc3Q8RXB1YkxvYWRpbmdUZW1wbGF0ZT4pIHsKICAgICAgICBjb250ZXh0LmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcy5lZGl0IHsgcHV0U3RyaW5nKFRFTVBMQVRFU19LRVksIGVuY29kZUxpc3QodGVtcGxhdGVzKSkgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVuY29kZUxpc3QodGVtcGxhdGVzOiBMaXN0PEVwdWJMb2FkaW5nVGVtcGxhdGU+KTogU3RyaW5nID0KICAgICAgICBKU09OQXJyYXkoKS5hcHBseSB7IHRlbXBsYXRlcy5mb3JFYWNoIHsgcHV0KGRvY3VtZW50KGl0KSkgfSB9LnRvU3RyaW5nKCkKCiAgICBwcml2YXRlIGZ1biBkb2N1bWVudCh0OiBFcHViTG9hZGluZ1RlbXBsYXRlKSA9IEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgcHV0KCJ0eXBlIiwgVFlQRSk7IHB1dCgidmVyc2lvbiIsIDEpOyBwdXQoImlkIiwgdC5pZCkKICAgICAgICBwdXQoIm5hbWUiLCB0Lm5hbWUpOyBwdXQoImRlc2NyaXB0aW9uIiwgdC5kZXNjcmlwdGlvbik7IHB1dCgic2NlbmUiLCB0LnNjZW5lLmtleSkKICAgICAgICBwdXQoImV5ZWJyb3ciLCB0LmV5ZWJyb3cpOyBwdXQoImNhcHRpb24iLCB0LmNhcHRpb24pCiAgICAgICAgcHV0KCJ0aXRsZUZvbnQiLCB0LnRpdGxlRm9udCk7IHB1dCgidGl0bGVTaXplIiwgdC50aXRsZVNpemUpOyBwdXQoImFydFNjYWxlIiwgdC5hcnRTY2FsZSkKICAgICAgICBwdXQoImRheSIsIHBhbGV0dGVEb2N1bWVudCh0LmRheSkpOyBwdXQoIm5pZ2h0IiwgcGFsZXR0ZURvY3VtZW50KHQubmlnaHQpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhbGV0dGVEb2N1bWVudChwOiBFcHViTG9hZGluZ1RlbXBsYXRlLlBhbGV0dGUpID0gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICBsaXN0T2YoImJhY2tncm91bmQiIHRvIHAuYmFja2dyb3VuZCwgImhvcml6b24iIHRvIHAuaG9yaXpvbiwgImluayIgdG8gcC5pbmssCiAgICAgICAgICAgICJtdXRlZCIgdG8gcC5tdXRlZCwgImFjY2VudCIgdG8gcC5hY2NlbnQsICJnbG93IiB0byBwLmdsb3cpLmZvckVhY2ggeyAoa2V5LCB2YWx1ZSkgLT4KICAgICAgICAgICAgcHV0KGtleSwgU3RyaW5nLmZvcm1hdChMb2NhbGUuUk9PVCwgIiMlMDZYIiwgdmFsdWUgYW5kIDB4ZmZmZmZmKSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVjb2RlKGpzb246IEpTT05PYmplY3QsIGlkOiBTdHJpbmcpOiBFcHViTG9hZGluZ1RlbXBsYXRlIHsKICAgICAgICByZXF1aXJlKGpzb24ub3B0U3RyaW5nKCJ0eXBlIikgPT0gVFlQRSAmJiBqc29uLm9wdEludCgidmVyc2lvbiIpID09IDEpIHsgIuS4jeaYr+aUr+aMgeeahOWKoOi9veaooeadvyIgfQogICAgICAgIGZ1biB0ZXh0KGtleTogU3RyaW5nLCBtYXg6IEludCwgcmVxdWlyZWQ6IEJvb2xlYW4gPSBmYWxzZSk6IFN0cmluZyB7CiAgICAgICAgICAgIHZhbCB2YWx1ZSA9IGpzb24ub3B0U3RyaW5nKGtleSkudHJpbSgpCiAgICAgICAgICAgIHJlcXVpcmUodmFsdWUubGVuZ3RoIDw9IG1heCAmJiAoIXJlcXVpcmVkIHx8IHZhbHVlLmlzTm90QmxhbmsoKSkpIHsgIiRrZXkg5YaF5a655LiN56ym5ZCI6KaB5rGCIiB9CiAgICAgICAgICAgIHJldHVybiB2YWx1ZQogICAgICAgIH0KICAgICAgICBmdW4gbnVtYmVyKGtleTogU3RyaW5nLCBkZWZhdWx0OiBEb3VibGUsIG1pbjogRG91YmxlLCBtYXg6IERvdWJsZSk6IEZsb2F0IHsKICAgICAgICAgICAgdmFsIHZhbHVlID0ganNvbi5vcHREb3VibGUoa2V5LCBkZWZhdWx0KQogICAgICAgICAgICByZXF1aXJlKHZhbHVlLmlzRmluaXRlKCkgJiYgdmFsdWUgaW4gbWluLi5tYXgpIHsgIiRrZXkg6LaF5Ye66IyD5Zu0ICgkbWlu4oCTJG1heCkiIH0KICAgICAgICAgICAgcmV0dXJuIHZhbHVlLnRvRmxvYXQoKQogICAgICAgIH0KICAgICAgICB2YWwgc2NlbmUgPSBFcHViTG9hZGluZ1RlbXBsYXRlLlNjZW5lLmVudHJpZXMuZmlyc3RPck51bGwgeyBpdC5rZXkgPT0ganNvbi5vcHRTdHJpbmcoInNjZW5lIikgfQogICAgICAgIHJlcXVpcmUoc2NlbmUgIT0gbnVsbCkgeyAic2NlbmUg5Y+v6YCJIHBvcnRhbOOAgWJvdGFuaWNhbOOAgWF1cm9yYSIgfQogICAgICAgIHZhbCBmb250ID0ganNvbi5vcHRTdHJpbmcoInRpdGxlRm9udCIsICJzZXJpZiIpCiAgICAgICAgcmVxdWlyZShmb250IGluIGxpc3RPZigic2VyaWYiLCAic2Fucy1zZXJpZiIsICJzYW5zLXNlcmlmLWxpZ2h0IikpIHsgIuS4jeaUr+aMgeeahOagh+mimOWtl+S9kyIgfQogICAgICAgIHJldHVybiBFcHViTG9hZGluZ1RlbXBsYXRlKGlkLCB0ZXh0KCJuYW1lIiwgNjAsIHRydWUpLCB0ZXh0KCJkZXNjcmlwdGlvbiIsIDEyMCksIHNjZW5lLAogICAgICAgICAgICB0ZXh0KCJleWVicm93IiwgNjApLCB0ZXh0KCJjYXB0aW9uIiwgMTIwKSwgZm9udCwKICAgICAgICAgICAgbnVtYmVyKCJ0aXRsZVNpemUiLCAyOC4wLCAxOC4wLCAzNi4wKSwgbnVtYmVyKCJhcnRTY2FsZSIsIDEuMCwgLjcsIDEuMiksCiAgICAgICAgICAgIHBhbGV0dGUoanNvbi5nZXRKU09OT2JqZWN0KCJkYXkiKSksIHBhbGV0dGUoanNvbi5nZXRKU09OT2JqZWN0KCJuaWdodCIpKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWNvZGVDb2xvcihqc29uOiBKU09OT2JqZWN0LCBuYW1lOiBTdHJpbmcpOiBJbnQgewogICAgICAgIHZhbCB2YWx1ZSA9IGpzb24uZ2V0U3RyaW5nKG5hbWUpCiAgICAgICAgcmVxdWlyZSh2YWx1ZS5tYXRjaGVzKFJlZ2V4KCIjWzAtOWEtZkEtRl17Nn0iKSkpIHsgIiRuYW1lIOivt+S9v+eUqCAjUlJHR0JCIOminOiJsiIgfQogICAgICAgIHJldHVybiBDb2xvci5wYXJzZUNvbG9yKHZhbHVlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhbGV0dGUoanNvbjogSlNPTk9iamVjdCkgPSBFcHViTG9hZGluZ1RlbXBsYXRlLlBhbGV0dGUoCiAgICAgICAgZGVjb2RlQ29sb3IoanNvbiwgImJhY2tncm91bmQiKSwgZGVjb2RlQ29sb3IoanNvbiwgImhvcml6b24iKSwgZGVjb2RlQ29sb3IoanNvbiwgImluayIpLAogICAgICAgIGRlY29kZUNvbG9yKGpzb24sICJtdXRlZCIpLCBkZWNvZGVDb2xvcihqc29uLCAiYWNjZW50IiksIGRlY29kZUNvbG9yKGpzb24sICJnbG93IikpCn0K
+package io.legado.app.help.config
+
+import android.content.Context
+import android.graphics.Color
+import androidx.core.content.edit
+import io.legado.app.utils.defaultSharedPreferences
+import org.json.JSONArray
+import org.json.JSONObject
+import java.util.Locale
+import java.util.UUID
+
+/** Small, backed-up preference documents. No file or network work is needed for built-in loading. */
+object EpubLoadingTemplateStore {
+    const val SELECTION_KEY = "epubLoadingTemplate"
+    private const val TEMPLATES_KEY = "epubLoadingTemplates"
+    const val MAX_IMPORT_BYTES = 48 * 1024
+    private const val MAX_TEMPLATES = 32
+    private const val TYPE = "legado.epub.loading"
+    private var cachedRaw: String? = null
+    private var cachedCustom = emptyList<EpubLoadingTemplate>()
+
+    fun selected(context: Context): EpubLoadingTemplate {
+        val prefs = context.defaultSharedPreferences
+        val id = prefs.getString(SELECTION_KEY, null)
+        if (id == "builtin.loading_portal") {
+            val fallback = EpubLoadingTemplate.default
+            prefs.edit { putString(SELECTION_KEY, fallback.id) }
+            return fallback
+        }
+        EpubLoadingTemplate.builtins.firstOrNull { it.id == id }?.let { return it }
+        if (id.isNullOrBlank()) return EpubLoadingTemplate.default
+        return all(context).firstOrNull { it.id == id } ?: EpubLoadingTemplate.default
+    }
+
+    @Synchronized
+    fun all(context: Context): List<EpubLoadingTemplate> {
+        val raw = context.defaultSharedPreferences.getString(TEMPLATES_KEY, "[]").orEmpty()
+        if (cachedRaw != raw) {
+            cachedCustom = runCatching {
+                val array = JSONArray(raw)
+                (0 until minOf(array.length(), MAX_TEMPLATES)).mapNotNull { index ->
+                    runCatching {
+                        val json = array.getJSONObject(index)
+                        val id = json.getString("id")
+                        require(id.startsWith("local.") && id.length <= 80)
+                        decode(json, id)
+                    }.getOrNull()
+                }.distinctBy { it.id }
+            }.getOrDefault(emptyList())
+            cachedRaw = raw
+        }
+        return EpubLoadingTemplate.builtins + cachedCustom
+    }
+
+    fun apply(context: Context, template: EpubLoadingTemplate) {
+        require(all(context).any { it.id == template.id }) { "模板不存在" }
+        context.defaultSharedPreferences.edit { putString(SELECTION_KEY, template.id) }
+    }
+
+    @Synchronized
+    fun save(context: Context, source: String, editingId: String? = null): EpubLoadingTemplate {
+        require(source.toByteArray(Charsets.UTF_8).size <= MAX_IMPORT_BYTES) { "模板文件过大" }
+        val custom = all(context).filterNot { it.builtIn }.toMutableList()
+        if (editingId != null) {
+            require(custom.any { it.id == editingId }) { "请先复制内置模板，再编辑副本" }
+        } else {
+            require(custom.size < MAX_TEMPLATES) { "最多保存 $MAX_TEMPLATES 个自定义模板" }
+        }
+        // Imported IDs never overwrite another template or impersonate a built-in.
+        val template = decode(JSONObject(source.trim().removePrefix("\uFEFF")), editingId ?: "local.${UUID.randomUUID()}")
+        val index = custom.indexOfFirst { it.id == template.id }
+        if (index < 0) custom += template else custom[index] = template
+        persist(context, custom)
+        return template
+    }
+
+    @Synchronized
+    fun delete(context: Context, template: EpubLoadingTemplate) {
+        require(!template.builtIn) { "内置模板不能删除" }
+        val custom = all(context).filter { !it.builtIn && it.id != template.id }
+        val prefs = context.defaultSharedPreferences
+        prefs.edit {
+            putString(TEMPLATES_KEY, encodeList(custom))
+            if (prefs.getString(SELECTION_KEY, null) == template.id) {
+                putString(SELECTION_KEY, EpubLoadingTemplate.default.id)
+            }
+        }
+    }
+
+    fun encode(template: EpubLoadingTemplate): String = document(template).toString(2)
+
+    private fun persist(context: Context, templates: List<EpubLoadingTemplate>) {
+        context.defaultSharedPreferences.edit { putString(TEMPLATES_KEY, encodeList(templates)) }
+    }
+
+    private fun encodeList(templates: List<EpubLoadingTemplate>): String =
+        JSONArray().apply { templates.forEach { put(document(it)) } }.toString()
+
+    private fun document(t: EpubLoadingTemplate) = JSONObject().apply {
+        put("type", TYPE); put("version", 1); put("id", t.id)
+        put("name", t.name); put("description", t.description); put("scene", t.scene.key)
+        put("eyebrow", t.eyebrow); put("caption", t.caption)
+        put("titleFont", t.titleFont); put("titleSize", t.titleSize); put("artScale", t.artScale)
+        put("day", paletteDocument(t.day)); put("night", paletteDocument(t.night))
+    }
+
+    private fun paletteDocument(p: EpubLoadingTemplate.Palette) = JSONObject().apply {
+        listOf("background" to p.background, "horizon" to p.horizon, "ink" to p.ink,
+            "muted" to p.muted, "accent" to p.accent, "glow" to p.glow).forEach { (key, value) ->
+            put(key, String.format(Locale.ROOT, "#%06X", value and 0xffffff))
+        }
+    }
+
+    private fun decode(json: JSONObject, id: String): EpubLoadingTemplate {
+        require(json.optString("type") == TYPE && json.optInt("version") == 1) { "不是支持的加载模板" }
+        fun text(key: String, max: Int, required: Boolean = false): String {
+            val value = json.optString(key).trim()
+            require(value.length <= max && (!required || value.isNotBlank())) { "$key 内容不符合要求" }
+            return value
+        }
+        fun number(key: String, default: Double, min: Double, max: Double): Float {
+            val value = json.optDouble(key, default)
+            require(value.isFinite() && value in min..max) { "$key 超出范围 ($min–$max)" }
+            return value.toFloat()
+        }
+        val scene = EpubLoadingTemplate.Scene.entries.firstOrNull { it.key == json.optString("scene") }
+        require(scene != null) { "scene 可选 portal、botanical、aurora" }
+        val font = json.optString("titleFont", "serif")
+        require(font in listOf("serif", "sans-serif", "sans-serif-light")) { "不支持的标题字体" }
+        return EpubLoadingTemplate(id, text("name", 60, true), text("description", 120), scene,
+            text("eyebrow", 60), text("caption", 120), font,
+            number("titleSize", 28.0, 18.0, 36.0), number("artScale", 1.0, .7, 1.2),
+            palette(json.getJSONObject("day")), palette(json.getJSONObject("night")))
+    }
+
+    private fun decodeColor(json: JSONObject, name: String): Int {
+        val value = json.getString(name)
+        require(value.matches(Regex("#[0-9a-fA-F]{6}"))) { "$name 请使用 #RRGGBB 颜色" }
+        return Color.parseColor(value)
+    }
+
+    private fun palette(json: JSONObject) = EpubLoadingTemplate.Palette(
+        decodeColor(json, "background"), decodeColor(json, "horizon"), decodeColor(json, "ink"),
+        decodeColor(json, "muted"), decodeColor(json, "accent"), decodeColor(json, "glow"))
+}

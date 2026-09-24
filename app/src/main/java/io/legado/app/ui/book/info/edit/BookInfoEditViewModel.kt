@@ -1,1 +1,63 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mby5lZGl0CgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWQuZGF0YWJhc2Uuc3FsaXRlLlNRTGl0ZUNvbnN0cmFpbnRFeGNlcHRpb24KaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5NdXRhYmxlTGl2ZURhdGEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlVmlld01vZGVsCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tHcm91cAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suQm9va1RhZ0hlbHBlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUmVhZEJvb2sKCmNsYXNzIEJvb2tJbmZvRWRpdFZpZXdNb2RlbChhcHBsaWNhdGlvbjogQXBwbGljYXRpb24pIDogQmFzZVZpZXdNb2RlbChhcHBsaWNhdGlvbikgewogICAgdmFyIGJvb2s6IEJvb2s/ID0gbnVsbAogICAgdmFsIGJvb2tEYXRhID0gTXV0YWJsZUxpdmVEYXRhPEJvb2s+KCkKCiAgICBmdW4gbG9hZEJvb2soYm9va1VybDogU3RyaW5nKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGJvb2sgPSBhcHBEYi5ib29rRGFvLmdldEJvb2soYm9va1VybCkKICAgICAgICAgICAgYm9vaz8ubGV0IHsKICAgICAgICAgICAgICAgIGJvb2tEYXRhLnBvc3RWYWx1ZShpdCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2F2ZUJvb2soYm9vazogQm9vaywgc3VjY2VzczogKCgpIC0+IFVuaXQpPykgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBpZiAoUmVhZEJvb2suYm9vaz8uYm9va1VybCA9PSBib29rLmJvb2tVcmwpIHsKICAgICAgICAgICAgICAgIFJlYWRCb29rLmJvb2sgPSBib29rCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXBwRGIuYm9va0Rhby51cGRhdGUoYm9vaykKICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIHN1Y2Nlc3M/Lmludm9rZSgpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgaWYgKGl0IGlzIFNRTGl0ZUNvbnN0cmFpbnRFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoIuS5puexjeS/oeaBr+S/neWtmOWksei0pe+8jOWtmOWcqOebuOWQjOS5puWQjeS9nOiAheS5puexjVxuJGl0IiwgaXQsIHRydWUpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCLkuabnsY3kv6Hmga/kv53lrZjlpLHotKVcbiRpdCIsIGl0LCB0cnVlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBsb2FkVGFnQ2FuZGlkYXRlcyhib29rOiBCb29rLCBzdWNjZXNzOiAoTGlzdDxTdHJpbmc+KSAtPiBVbml0KSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBjb25maWd1cmVkID0gQXBwQ29uZmlnLmJvb2tzaGVsZkdyb3VwVGFncwogICAgICAgICAgICAgICAgLmZpbHRlcktleXMgeyBncm91cElkIC0+CiAgICAgICAgICAgICAgICAgICAgZ3JvdXBJZCA9PSBCb29rR3JvdXAuSWRBbGwgfHwgYm9vay5ncm91cCBhbmQgZ3JvdXBJZCAhPSAwTAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLnZhbHVlcwogICAgICAgICAgICAgICAgLmZsYXR0ZW4oKQogICAgICAgICAgICB2YWwgZXhpc3RpbmcgPSBhcHBEYi5ib29rRGFvLmFsbFRhZ0luZm9zCiAgICAgICAgICAgICAgICAuZmlsdGVyIHsgaXQuZ3JvdXAgYW5kIGJvb2suZ3JvdXAgIT0gMEwgfHwgaXQuYm9va1VybCA9PSBib29rLmJvb2tVcmwgfQogICAgICAgICAgICAgICAgLmZsYXRNYXAgeyBCb29rVGFnSGVscGVyLnBhcnNlKGl0LmN1c3RvbVRhZykgfQogICAgICAgICAgICAoY29uZmlndXJlZCArIGV4aXN0aW5nKQogICAgICAgICAgICAgICAgLmRpc3RpbmN0KCkKICAgICAgICAgICAgICAgIC5zb3J0ZWQoKQogICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgc3VjY2VzcyhpdCkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.book.info.edit
+
+import android.app.Application
+import android.database.sqlite.SQLiteConstraintException
+import androidx.lifecycle.MutableLiveData
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookGroup
+import io.legado.app.help.book.BookTagHelper
+import io.legado.app.help.config.AppConfig
+import io.legado.app.model.ReadBook
+
+class BookInfoEditViewModel(application: Application) : BaseViewModel(application) {
+    var book: Book? = null
+    val bookData = MutableLiveData<Book>()
+
+    fun loadBook(bookUrl: String) {
+        execute {
+            book = appDb.bookDao.getBook(bookUrl)
+            book?.let {
+                bookData.postValue(it)
+            }
+        }
+    }
+
+    fun saveBook(book: Book, success: (() -> Unit)?) {
+        execute {
+            if (ReadBook.book?.bookUrl == book.bookUrl) {
+                ReadBook.book = book
+            }
+            appDb.bookDao.update(book)
+        }.onSuccess {
+            success?.invoke()
+        }.onError {
+            if (it is SQLiteConstraintException) {
+                AppLog.put("书籍信息保存失败，存在相同书名作者书籍\n$it", it, true)
+            } else {
+                AppLog.put("书籍信息保存失败\n$it", it, true)
+            }
+        }
+    }
+
+    fun loadTagCandidates(book: Book, success: (List<String>) -> Unit) {
+        execute {
+            val configured = AppConfig.bookshelfGroupTags
+                .filterKeys { groupId ->
+                    groupId == BookGroup.IdAll || book.group and groupId != 0L
+                }
+                .values
+                .flatten()
+            val existing = appDb.bookDao.allTagInfos
+                .filter { it.group and book.group != 0L || it.bookUrl == book.bookUrl }
+                .flatMap { BookTagHelper.parse(it.customTag) }
+            (configured + existing)
+                .distinct()
+                .sorted()
+        }.onSuccess {
+            success(it)
+        }
+    }
+}

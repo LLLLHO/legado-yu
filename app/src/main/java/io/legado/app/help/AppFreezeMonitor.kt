@@ -1,1 +1,144 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQnJvYWRjYXN0UmVjZWl2ZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50RmlsdGVyCmltcG9ydCBhbmRyb2lkLm9zLkhhbmRsZXIKaW1wb3J0IGFuZHJvaWQub3MuSGFuZGxlclRocmVhZAppbXBvcnQgYW5kcm9pZC5vcy5TeXN0ZW1DbG9jawppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTG9nVXRpbHMKCm9iamVjdCBBcHBGcmVlemVNb25pdG9yIHsKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBUQUcgPSAiQXBwRnJlZXplTW9uaXRvciIKCiAgICAvKioKICAgICAqIFdhdGNoZG9nIHRoYXQgY2FwdHVyZXMgdGhlIG1haW4gdGhyZWFkJ3Mgb3duIHN0YWNrIHdoaWxlIGl0IGlzIHN0aWxsIHN0dWNrLgogICAgICoKICAgICAqIEEgYmxvY2tlZCBtYWluIHRocmVhZCBwcm9kdWNlcyBubyBhcHBsaWNhdGlvbiBsb2dzIGFuZCB0aGUgc3lzdGVtJ3MgQU5SIHRyYWNlIGxhbmRzCiAgICAgKiBpbiAvZGF0YS9hbnIsIHdoaWNoIGFuIHVucm9vdGVkIGRldmljZSBjYW5ub3QgcmVhZCDigJQgc28gdGhlIG9uZSB0aGluZyBuZWVkZWQgdG8KICAgICAqIGlkZW50aWZ5IHRoZSBjdWxwcml0IGlzIGV4YWN0bHkgdGhlIHRoaW5nIHRoYXQgbmV2ZXIgcmVhY2hlcyB1cy4gUGluZyB0aGUgbWFpbgogICAgICogdGhyZWFkIG9uIGEgZml4ZWQgaW50ZXJ2YWw7IHdoZW4gYSBwaW5nIGhhcyBub3QgY29tZSBiYWNrIGluIHRpbWUsIGR1bXAgdGhlIGZyYW1lcwogICAgICogaXQgaXMgc2l0dGluZyBvbiB0byBsb2djYXQgKHRhZyBBcHBGcmVlemVNb25pdG9yKSB3aGVyZSBhbnkgbG9nIHJlYWRlciBjYW4gc2VlIHRoZW0uCiAgICAgKi8KICAgIHByaXZhdGUgb2JqZWN0IE1haW5UaHJlYWRTdGFsbFdhdGNoZG9nIHsKCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgUElOR19JTlRFUlZBTF9NUyA9IDEwMDBMCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgU1RBTExfVEhSRVNIT0xEX01TID0gMjAwMEwKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBSRVBFQVRfRFVNUF9NUyA9IDMwMDBMCgogICAgICAgIHByaXZhdGUgdmFsIG1haW5IYW5kbGVyID0gSGFuZGxlcihhbmRyb2lkLm9zLkxvb3Blci5nZXRNYWluTG9vcGVyKCkpCiAgICAgICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIHBpbmdTZXEgPSAwTAogICAgICAgIEBWb2xhdGlsZSBwcml2YXRlIHZhciBwb25nU2VxID0gMEwKICAgICAgICBAVm9sYXRpbGUgcHJpdmF0ZSB2YXIgcGluZ1NlbnRBdCA9IDBMCiAgICAgICAgQFZvbGF0aWxlIHByaXZhdGUgdmFyIGxhc3REdW1wQXQgPSAwTAogICAgICAgIHByaXZhdGUgdmFyIHN0YXJ0ZWQgPSBmYWxzZQoKICAgICAgICBmdW4gc3RhcnQoKSB7CiAgICAgICAgICAgIGlmIChzdGFydGVkKSByZXR1cm4KICAgICAgICAgICAgc3RhcnRlZCA9IHRydWUKICAgICAgICAgICAgaGFuZGxlci5wb3N0KG9iamVjdCA6IFJ1bm5hYmxlIHsKICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBydW4oKSB7CiAgICAgICAgICAgICAgICAgICAgY2hlY2soKQogICAgICAgICAgICAgICAgICAgIGhhbmRsZXIucG9zdERlbGF5ZWQodGhpcywgUElOR19JTlRFUlZBTF9NUykKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGNoZWNrKCkgewogICAgICAgICAgICB2YWwgbm93ID0gU3lzdGVtQ2xvY2sudXB0aW1lTWlsbGlzKCkKICAgICAgICAgICAgaWYgKHBpbmdTZXEgPT0gcG9uZ1NlcSkgewogICAgICAgICAgICAgICAgcGluZ1NlcSsrCiAgICAgICAgICAgICAgICBwaW5nU2VudEF0ID0gbm93CiAgICAgICAgICAgICAgICB2YWwgc2VxID0gcGluZ1NlcQogICAgICAgICAgICAgICAgbWFpbkhhbmRsZXIucG9zdCB7IHBvbmdTZXEgPSBzZXEgfQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHN0YWxsZWRGb3IgPSBub3cgLSBwaW5nU2VudEF0CiAgICAgICAgICAgIGlmIChzdGFsbGVkRm9yIDwgU1RBTExfVEhSRVNIT0xEX01TKSByZXR1cm4KICAgICAgICAgICAgaWYgKG5vdyAtIGxhc3REdW1wQXQgPCBSRVBFQVRfRFVNUF9NUykgcmV0dXJuCiAgICAgICAgICAgIGxhc3REdW1wQXQgPSBub3cKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgdmFsIG1haW4gPSBhbmRyb2lkLm9zLkxvb3Blci5nZXRNYWluTG9vcGVyKCkudGhyZWFkCiAgICAgICAgICAgICAgICB2YWwgZnJhbWVzID0gbWFpbi5zdGFja1RyYWNlCiAgICAgICAgICAgICAgICB2YWwgaGVhZGVyID0gIk1BSU4gVEhSRUFEIFNUQUxMRUQgJHtzdGFsbGVkRm9yfW1zIHN0YXRlPSR7bWFpbi5zdGF0ZX0gZnJhbWVzPSR7ZnJhbWVzLnNpemV9IgogICAgICAgICAgICAgICAgTG9nVXRpbHMuZChUQUcsIGhlYWRlcikKICAgICAgICAgICAgICAgIGFuZHJvaWQudXRpbC5Mb2cudyhUQUcsIGhlYWRlcikKICAgICAgICAgICAgICAgIC8vIE9uZSBmcmFtZSBwZXIgbGluZTogbG9nY2F0IHRydW5jYXRlcyBsb25nIHNpbmdsZSBtZXNzYWdlcywgYW5kIHRoZSB0b3AKICAgICAgICAgICAgICAgIC8vIGZyYW1lcyBhcmUgZXhhY3RseSB3aGF0IGlkZW50aWZpZXMgdGhlIGJsb2NraW5nIGNhbGwuCiAgICAgICAgICAgICAgICBmcmFtZXMudGFrZSg0NSkuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgZnJhbWUgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgbGluZSA9ICIgICMke2luZGV4fSAgJGZyYW1lIgogICAgICAgICAgICAgICAgICAgIExvZ1V0aWxzLmQoVEFHLCBsaW5lKQogICAgICAgICAgICAgICAgICAgIGFuZHJvaWQudXRpbC5Mb2cudyhUQUcsIGxpbmUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgdmFsIGhhbmRsZXIgYnkgbGF6eSB7CiAgICAgICAgSGFuZGxlcihIYW5kbGVyVGhyZWFkKCJBcHBGcmVlemVNb25pdG9yIikuYXBwbHkgeyBzdGFydCgpIH0ubG9vcGVyKQogICAgfQoKICAgIHZhbCBzY3JlZW5TdGF0dXNSZWNlaXZlciBieSBsYXp5IHsKICAgICAgICBTY3JlZW5TdGF0dXNSZWNlaXZlcigpCiAgICB9CgogICAgcHJpdmF0ZSB2YXIgcmVnaXN0ZXJlZFJlY2VpdmVyID0gZmFsc2UKCiAgICBAU3VwcHJlc3NMaW50KCJVbnNwZWNpZmllZFJlZ2lzdGVyUmVjZWl2ZXJGbGFnIikKICAgIGZ1biBpbml0KGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICBpZiAoIUFwcENvbmZpZy5yZWNvcmRMb2cpIHsKICAgICAgICAgICAgaWYgKHJlZ2lzdGVyZWRSZWNlaXZlcikgewogICAgICAgICAgICAgICAgcmVnaXN0ZXJlZFJlY2VpdmVyID0gZmFsc2UKICAgICAgICAgICAgICAgIGNvbnRleHQudW5yZWdpc3RlclJlY2VpdmVyKHNjcmVlblN0YXR1c1JlY2VpdmVyKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KCiAgICAgICAgaWYgKCFyZWdpc3RlcmVkUmVjZWl2ZXIpIHsKICAgICAgICAgICAgcmVnaXN0ZXJlZFJlY2VpdmVyID0gdHJ1ZQogICAgICAgICAgICBjb250ZXh0LnJlZ2lzdGVyUmVjZWl2ZXIoc2NyZWVuU3RhdHVzUmVjZWl2ZXIsIHNjcmVlblN0YXR1c1JlY2VpdmVyLmZpbHRlcikKICAgICAgICB9CiAgICAgICAgTWFpblRocmVhZFN0YWxsV2F0Y2hkb2cuc3RhcnQoKQoKICAgICAgICB2YXIgcHJldmlvdXMgPSBTeXN0ZW1DbG9jay51cHRpbWVNaWxsaXMoKQoKICAgICAgICB2YWwgcnVubmFibGUgPSBvYmplY3QgOiBSdW5uYWJsZSB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBydW4oKSB7CiAgICAgICAgICAgICAgICB2YWwgY3VycmVudCA9IFN5c3RlbUNsb2NrLnVwdGltZU1pbGxpcygpCiAgICAgICAgICAgICAgICB2YWwgZWxhcHNlZCA9IGN1cnJlbnQgLSBwcmV2aW91cwogICAgICAgICAgICAgICAgdmFsIGV4dHJhID0gZWxhcHNlZCAtIDMwMDAKCiAgICAgICAgICAgICAgICBpZiAoZXh0cmEgPiAzMDApIHsKICAgICAgICAgICAgICAgICAgICBMb2dVdGlscy5kKFRBRywgIuajgOa1i+WIsOW6lOeUqOiiq+ezu+e7n+WGu+e7k++8jOaXtumVv++8miRleHRyYSDmr6vnp5IiKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIHByZXZpb3VzID0gY3VycmVudAoKICAgICAgICAgICAgICAgIGlmIChBcHBDb25maWcucmVjb3JkTG9nKSB7CiAgICAgICAgICAgICAgICAgICAgaGFuZGxlci5wb3N0RGVsYXllZCh0aGlzLCAzMDAwKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGhhbmRsZXIucG9zdERlbGF5ZWQocnVubmFibGUsIDMwMDApCiAgICB9CgogICAgY2xhc3MgU2NyZWVuU3RhdHVzUmVjZWl2ZXIgOiBCcm9hZGNhc3RSZWNlaXZlcigpIHsKCiAgICAgICAgdmFsIGZpbHRlciA9IEludGVudEZpbHRlcigpLmFwcGx5IHsKICAgICAgICAgICAgYWRkQWN0aW9uKEludGVudC5BQ1RJT05fU0NSRUVOX09OKQogICAgICAgICAgICBhZGRBY3Rpb24oSW50ZW50LkFDVElPTl9TQ1JFRU5fT0ZGKQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUmVjZWl2ZShjb250ZXh0OiBDb250ZXh0PywgaW50ZW50OiBJbnRlbnQ/KSB7CiAgICAgICAgICAgIHdoZW4gKGludGVudD8uYWN0aW9uKSB7CiAgICAgICAgICAgICAgICBJbnRlbnQuQUNUSU9OX1NDUkVFTl9PTiAtPiBMb2dVdGlscy5kKFRBRywgIlNDUkVFTl9PTiIpCiAgICAgICAgICAgICAgICBJbnRlbnQuQUNUSU9OX1NDUkVFTl9PRkYgLT4gTG9nVXRpbHMuZChUQUcsICJTQ1JFRU5fT0ZGIikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.help
+
+import android.annotation.SuppressLint
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
+import android.os.Handler
+import android.os.HandlerThread
+import android.os.SystemClock
+import io.legado.app.help.config.AppConfig
+import io.legado.app.utils.LogUtils
+
+object AppFreezeMonitor {
+
+    private const val TAG = "AppFreezeMonitor"
+
+    /**
+     * Watchdog that captures the main thread's own stack while it is still stuck.
+     *
+     * A blocked main thread produces no application logs and the system's ANR trace lands
+     * in /data/anr, which an unrooted device cannot read — so the one thing needed to
+     * identify the culprit is exactly the thing that never reaches us. Ping the main
+     * thread on a fixed interval; when a ping has not come back in time, dump the frames
+     * it is sitting on to logcat (tag AppFreezeMonitor) where any log reader can see them.
+     */
+    private object MainThreadStallWatchdog {
+
+        private const val PING_INTERVAL_MS = 1000L
+        private const val STALL_THRESHOLD_MS = 2000L
+        private const val REPEAT_DUMP_MS = 3000L
+
+        private val mainHandler = Handler(android.os.Looper.getMainLooper())
+        @Volatile private var pingSeq = 0L
+        @Volatile private var pongSeq = 0L
+        @Volatile private var pingSentAt = 0L
+        @Volatile private var lastDumpAt = 0L
+        private var started = false
+
+        fun start() {
+            if (started) return
+            started = true
+            handler.post(object : Runnable {
+                override fun run() {
+                    check()
+                    handler.postDelayed(this, PING_INTERVAL_MS)
+                }
+            })
+        }
+
+        private fun check() {
+            val now = SystemClock.uptimeMillis()
+            if (pingSeq == pongSeq) {
+                pingSeq++
+                pingSentAt = now
+                val seq = pingSeq
+                mainHandler.post { pongSeq = seq }
+                return
+            }
+            val stalledFor = now - pingSentAt
+            if (stalledFor < STALL_THRESHOLD_MS) return
+            if (now - lastDumpAt < REPEAT_DUMP_MS) return
+            lastDumpAt = now
+            runCatching {
+                val main = android.os.Looper.getMainLooper().thread
+                val frames = main.stackTrace
+                val header = "MAIN THREAD STALLED ${stalledFor}ms state=${main.state} frames=${frames.size}"
+                LogUtils.d(TAG, header)
+                android.util.Log.w(TAG, header)
+                // One frame per line: logcat truncates long single messages, and the top
+                // frames are exactly what identifies the blocking call.
+                frames.take(45).forEachIndexed { index, frame ->
+                    val line = "  #${index}  $frame"
+                    LogUtils.d(TAG, line)
+                    android.util.Log.w(TAG, line)
+                }
+            }
+        }
+    }
+
+    val handler by lazy {
+        Handler(HandlerThread("AppFreezeMonitor").apply { start() }.looper)
+    }
+
+    val screenStatusReceiver by lazy {
+        ScreenStatusReceiver()
+    }
+
+    private var registeredReceiver = false
+
+    @SuppressLint("UnspecifiedRegisterReceiverFlag")
+    fun init(context: Context) {
+        if (!AppConfig.recordLog) {
+            if (registeredReceiver) {
+                registeredReceiver = false
+                context.unregisterReceiver(screenStatusReceiver)
+            }
+            return
+        }
+
+        if (!registeredReceiver) {
+            registeredReceiver = true
+            context.registerReceiver(screenStatusReceiver, screenStatusReceiver.filter)
+        }
+        MainThreadStallWatchdog.start()
+
+        var previous = SystemClock.uptimeMillis()
+
+        val runnable = object : Runnable {
+            override fun run() {
+                val current = SystemClock.uptimeMillis()
+                val elapsed = current - previous
+                val extra = elapsed - 3000
+
+                if (extra > 300) {
+                    LogUtils.d(TAG, "检测到应用被系统冻结，时长：$extra 毫秒")
+                }
+
+                previous = current
+
+                if (AppConfig.recordLog) {
+                    handler.postDelayed(this, 3000)
+                }
+            }
+        }
+        handler.postDelayed(runnable, 3000)
+    }
+
+    class ScreenStatusReceiver : BroadcastReceiver() {
+
+        val filter = IntentFilter().apply {
+            addAction(Intent.ACTION_SCREEN_ON)
+            addAction(Intent.ACTION_SCREEN_OFF)
+        }
+
+        override fun onReceive(context: Context?, intent: Intent?) {
+            when (intent?.action) {
+                Intent.ACTION_SCREEN_ON -> LogUtils.d(TAG, "SCREEN_ON")
+                Intent.ACTION_SCREEN_OFF -> LogUtils.d(TAG, "SCREEN_OFF")
+            }
+        }
+    }
+
+}

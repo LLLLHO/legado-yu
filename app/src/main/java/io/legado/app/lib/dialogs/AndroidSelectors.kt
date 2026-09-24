@@ -1,1 +1,90 @@
-LyoKICogQ29weXJpZ2h0IDIwMTYgSmV0QnJhaW5zIHMuci5vLgogKgogKiBMaWNlbnNlZCB1bmRlciB0aGUgQXBhY2hlIExpY2Vuc2UsIFZlcnNpb24gMi4wICh0aGUgIkxpY2Vuc2UiKTsKICogeW91IG1heSBub3QgdXNlIHRoaXMgZmlsZSBleGNlcHQgaW4gY29tcGxpYW5jZSB3aXRoIHRoZSBMaWNlbnNlLgogKiBZb3UgbWF5IG9idGFpbiBhIGNvcHkgb2YgdGhlIExpY2Vuc2UgYXQKICoKICogaHR0cDovL3d3dy5hcGFjaGUub3JnL2xpY2Vuc2VzL0xJQ0VOU0UtMi4wCiAqCiAqIFVubGVzcyByZXF1aXJlZCBieSBhcHBsaWNhYmxlIGxhdyBvciBhZ3JlZWQgdG8gaW4gd3JpdGluZywgc29mdHdhcmUKICogZGlzdHJpYnV0ZWQgdW5kZXIgdGhlIExpY2Vuc2UgaXMgZGlzdHJpYnV0ZWQgb24gYW4gIkFTIElTIiBCQVNJUywKICogV0lUSE9VVCBXQVJSQU5USUVTIE9SIENPTkRJVElPTlMgT0YgQU5ZIEtJTkQsIGVpdGhlciBleHByZXNzIG9yIGltcGxpZWQuCiAqIFNlZSB0aGUgTGljZW5zZSBmb3IgdGhlIHNwZWNpZmljIGxhbmd1YWdlIGdvdmVybmluZyBwZXJtaXNzaW9ucyBhbmQKICogbGltaXRhdGlvbnMgdW5kZXIgdGhlIExpY2Vuc2UuCiAqLwoKQGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAubGliLmRpYWxvZ3MKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkRpYWxvZ0ludGVyZmFjZQoKZnVuIENvbnRleHQuc2VsZWN0b3IoCiAgICBpdGVtczogTGlzdDxDaGFyU2VxdWVuY2U+LAogICAgb25DbGljazogKERpYWxvZ0ludGVyZmFjZSwgSW50KSAtPiBVbml0CikgewogICAgd2l0aChBbmRyb2lkQWxlcnRCdWlsZGVyKHRoaXMpKSB7CiAgICAgICAgaXRlbXMoaXRlbXMsIG9uQ2xpY2spCiAgICAgICAgc2hvdygpCiAgICB9Cn0KCmZ1biA8VD4gQ29udGV4dC5zZWxlY3RvcigKICAgIGl0ZW1zOiBMaXN0PFQ+LAogICAgb25DbGljazogKERpYWxvZ0ludGVyZmFjZSwgVCwgSW50KSAtPiBVbml0CikgewogICAgd2l0aChBbmRyb2lkQWxlcnRCdWlsZGVyKHRoaXMpKSB7CiAgICAgICAgaXRlbXMoaXRlbXMsIG9uQ2xpY2spCiAgICAgICAgc2hvdygpCiAgICB9Cn0KCmZ1biBDb250ZXh0LnNlbGVjdG9yKAogICAgdGl0bGU6IENoYXJTZXF1ZW5jZSwKICAgIGl0ZW1zOiBMaXN0PENoYXJTZXF1ZW5jZT4sCiAgICBvbkNsaWNrOiAoRGlhbG9nSW50ZXJmYWNlLCBJbnQpIC0+IFVuaXQKKSB7CiAgICB3aXRoKEFuZHJvaWRBbGVydEJ1aWxkZXIodGhpcykpIHsKICAgICAgICB0aGlzLnNldFRpdGxlKHRpdGxlKQogICAgICAgIGl0ZW1zKGl0ZW1zLCBvbkNsaWNrKQogICAgICAgIHNob3coKQogICAgfQp9CgpmdW4gPFQ+IENvbnRleHQuc2VsZWN0b3IoCiAgICB0aXRsZTogQ2hhclNlcXVlbmNlLAogICAgaXRlbXM6IExpc3Q8VD4sCiAgICBvbkNsaWNrOiAoRGlhbG9nSW50ZXJmYWNlLCBULCBJbnQpIC0+IFVuaXQKKSB7CiAgICB3aXRoKEFuZHJvaWRBbGVydEJ1aWxkZXIodGhpcykpIHsKICAgICAgICB0aGlzLnNldFRpdGxlKHRpdGxlKQogICAgICAgIGl0ZW1zKGl0ZW1zLCBvbkNsaWNrKQogICAgICAgIHNob3coKQogICAgfQp9CgpmdW4gQ29udGV4dC5zZWxlY3RvcigKICAgIHRpdGxlU291cmNlOiBJbnQsCiAgICBpdGVtczogTGlzdDxDaGFyU2VxdWVuY2U+LAogICAgb25DbGljazogKERpYWxvZ0ludGVyZmFjZSwgSW50KSAtPiBVbml0CikgewogICAgd2l0aChBbmRyb2lkQWxlcnRCdWlsZGVyKHRoaXMpKSB7CiAgICAgICAgdGhpcy5zZXRUaXRsZSh0aXRsZVNvdXJjZSkKICAgICAgICBpdGVtcyhpdGVtcywgb25DbGljaykKICAgICAgICBzaG93KCkKICAgIH0KfQoKZnVuIDxUPiBDb250ZXh0LnNlbGVjdG9yKAogICAgdGl0bGVTb3VyY2U6IEludCwKICAgIGl0ZW1zOiBMaXN0PFQ+LAogICAgb25DbGljazogKERpYWxvZ0ludGVyZmFjZSwgVCwgSW50KSAtPiBVbml0CikgewogICAgd2l0aChBbmRyb2lkQWxlcnRCdWlsZGVyKHRoaXMpKSB7CiAgICAgICAgdGhpcy5zZXRUaXRsZSh0aXRsZVNvdXJjZSkKICAgICAgICBpdGVtcyhpdGVtcywgb25DbGljaykKICAgICAgICBzaG93KCkKICAgIH0KfQo=
+/*
+ * Copyright 2016 JetBrains s.r.o.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ * http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+
+@file:Suppress("unused")
+
+package io.legado.app.lib.dialogs
+
+import android.content.Context
+import android.content.DialogInterface
+
+fun Context.selector(
+    items: List<CharSequence>,
+    onClick: (DialogInterface, Int) -> Unit
+) {
+    with(AndroidAlertBuilder(this)) {
+        items(items, onClick)
+        show()
+    }
+}
+
+fun <T> Context.selector(
+    items: List<T>,
+    onClick: (DialogInterface, T, Int) -> Unit
+) {
+    with(AndroidAlertBuilder(this)) {
+        items(items, onClick)
+        show()
+    }
+}
+
+fun Context.selector(
+    title: CharSequence,
+    items: List<CharSequence>,
+    onClick: (DialogInterface, Int) -> Unit
+) {
+    with(AndroidAlertBuilder(this)) {
+        this.setTitle(title)
+        items(items, onClick)
+        show()
+    }
+}
+
+fun <T> Context.selector(
+    title: CharSequence,
+    items: List<T>,
+    onClick: (DialogInterface, T, Int) -> Unit
+) {
+    with(AndroidAlertBuilder(this)) {
+        this.setTitle(title)
+        items(items, onClick)
+        show()
+    }
+}
+
+fun Context.selector(
+    titleSource: Int,
+    items: List<CharSequence>,
+    onClick: (DialogInterface, Int) -> Unit
+) {
+    with(AndroidAlertBuilder(this)) {
+        this.setTitle(titleSource)
+        items(items, onClick)
+        show()
+    }
+}
+
+fun <T> Context.selector(
+    titleSource: Int,
+    items: List<T>,
+    onClick: (DialogInterface, T, Int) -> Unit
+) {
+    with(AndroidAlertBuilder(this)) {
+        this.setTitle(titleSource)
+        items(items, onClick)
+        show()
+    }
+}

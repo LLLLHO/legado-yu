@@ -1,1 +1,30 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKCi8qKiBBbiBpbW11dGFibGUgaW5kZXggb3ZlciB0aGUgb3JpZ2luYWwgVE9DOyB0aXRsZXMsIHZvbHVtZSBmbGFncyBhbmQgVVJMcyBhcmUgbm90IHJld3JpdHRlbi4gKi8KaW50ZXJuYWwgY2xhc3MgVGV4dFJlYWRlckNoYXB0ZXJJbmRleChjaGFwdGVyczogTGlzdDxCb29rQ2hhcHRlcj4pIHsKICAgIHByaXZhdGUgdmFsIGNoYXB0ZXJzQnlJbmRleCA9IGNoYXB0ZXJzLmFzc29jaWF0ZUJ5IHsgaXQuaW5kZXggfQogICAgcHJpdmF0ZSB2YWwgaW5kZXhlcyA9IGNoYXB0ZXJzQnlJbmRleC5rZXlzLnNvcnRlZCgpCgogICAgaW5pdCB7CiAgICAgICAgcmVxdWlyZShjaGFwdGVyc0J5SW5kZXguc2l6ZSA9PSBjaGFwdGVycy5zaXplKSB7ICLnq6DoioLnm67lvZXljIXlkKvph43lpI3luo/lj7ciIH0KICAgIH0KCiAgICBmdW4gY2hhcHRlcihpbmRleDogSW50KTogQm9va0NoYXB0ZXI/ID0gY2hhcHRlcnNCeUluZGV4W2luZGV4XQoKICAgIGZ1biByZXNvbHZlKGluZGV4OiBJbnQpOiBJbnQ/ID0gaW5kZXgudGFrZUlmKGNoYXB0ZXJzQnlJbmRleDo6Y29udGFpbnNLZXkpCgogICAgZnVuIG1hdGNoZXMoaW5kZXg6IEludCwgY3VycmVudDogQm9va0NoYXB0ZXI/KTogQm9vbGVhbiB7CiAgICAgICAgdmFsIG9yaWdpbmFsID0gY2hhcHRlcihpbmRleCkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgcmV0dXJuIGN1cnJlbnQgIT0gbnVsbCAmJiBjdXJyZW50LmluZGV4ID09IG9yaWdpbmFsLmluZGV4ICYmCiAgICAgICAgICAgIGN1cnJlbnQuYm9va1VybCA9PSBvcmlnaW5hbC5ib29rVXJsICYmIGN1cnJlbnQudXJsID09IG9yaWdpbmFsLnVybAogICAgfQoKICAgIGZ1biBhZGphY2VudChpbmRleDogSW50LCBkaXJlY3Rpb246IEludCk6IEludD8gewogICAgICAgIHZhbCBwb3NpdGlvbiA9IGluZGV4ZXMuYmluYXJ5U2VhcmNoKGluZGV4KQogICAgICAgIHZhbCBpbnNlcnRpb24gPSBpZiAocG9zaXRpb24gPj0gMCkgcG9zaXRpb24gZWxzZSAtcG9zaXRpb24gLSAxCiAgICAgICAgdmFsIHRhcmdldCA9IGlmIChkaXJlY3Rpb24gPCAwKSBpbnNlcnRpb24gLSAxIGVsc2UgaWYgKHBvc2l0aW9uID49IDApIHBvc2l0aW9uICsgMSBlbHNlIGluc2VydGlvbgogICAgICAgIHJldHVybiBpbmRleGVzLmdldE9yTnVsbCh0YXJnZXQpCiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.direct
+
+import io.legado.app.data.entities.BookChapter
+
+/** An immutable index over the original TOC; titles, volume flags and URLs are not rewritten. */
+internal class TextReaderChapterIndex(chapters: List<BookChapter>) {
+    private val chaptersByIndex = chapters.associateBy { it.index }
+    private val indexes = chaptersByIndex.keys.sorted()
+
+    init {
+        require(chaptersByIndex.size == chapters.size) { "章节目录包含重复序号" }
+    }
+
+    fun chapter(index: Int): BookChapter? = chaptersByIndex[index]
+
+    fun resolve(index: Int): Int? = index.takeIf(chaptersByIndex::containsKey)
+
+    fun matches(index: Int, current: BookChapter?): Boolean {
+        val original = chapter(index) ?: return false
+        return current != null && current.index == original.index &&
+            current.bookUrl == original.bookUrl && current.url == original.url
+    }
+
+    fun adjacent(index: Int, direction: Int): Int? {
+        val position = indexes.binarySearch(index)
+        val insertion = if (position >= 0) position else -position - 1
+        val target = if (direction < 0) insertion - 1 else if (position >= 0) position + 1 else insertion
+        return indexes.getOrNull(target)
+    }
+}

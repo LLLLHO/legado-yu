@@ -1,1 +1,164 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHkKaW1wb3J0IGFuZHJvaWQuYXBwLkRpYWxvZwppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC52aWV3LkdyYXZpdHkKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuV2luZG93SW5zZXRzCmltcG9ydCBhbmRyb2lkLnZpZXcuV2luZG93SW5zZXRzQ29udHJvbGxlcgppbXBvcnQgYW5kcm9pZC52aWV3LldpbmRvd01hbmFnZXIKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC5hcHAuQWxlcnREaWFsb2cKaW1wb3J0IGFuZHJvaWR4LmNvcmUudmlldy5XaW5kb3dDb21wYXQKaW1wb3J0IGFuZHJvaWR4LmNvcmUudmlldy5XaW5kb3dJbnNldHNDb21wYXQKaW1wb3J0IGFuZHJvaWR4LmNvcmUudmlldy5XaW5kb3dJbnNldHNDb250cm9sbGVyQ29tcGF0LkJFSEFWSU9SX1NIT1dfVFJBTlNJRU5UX0JBUlNfQllfU1dJUEUKaW1wb3J0IGFuZHJvaWR4LmNvcmUudmlldy5mb3JFYWNoCmltcG9ydCBhbmRyb2lkeC5mcmFnbWVudC5hcHAuRGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLlNlbGVjdG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5UaGVtZVN0b3JlCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hY2NlbnRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYXBwbHlVaUJvZHlUeXBlZmFjZURlZXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnVpVHlwZWZhY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmRpYWxvZ1N1cmZhY2VCYWNrZ3JvdW5kCmltcG9ydCBzcGxpdHRpZXMuc3lzdGVtc2VydmljZXMud2luZG93TWFuYWdlcgoKZnVuIEFsZXJ0RGlhbG9nLmFwcGx5VGludCgpOiBBbGVydERpYWxvZyB7CiAgICBhcHBseU1vZGVybldpbmRvd1N0eWxlKCkKICAgIHZhbCBjb2xvclN0YXRlTGlzdCA9IFNlbGVjdG9yLmNvbG9yQnVpbGQoKQogICAgICAgIC5zZXREZWZhdWx0Q29sb3IoVGhlbWVTdG9yZS5hY2NlbnRDb2xvcihjb250ZXh0KSkKICAgICAgICAuc2V0UHJlc3NlZENvbG9yKENvbG9yVXRpbHMuZGFya2VuQ29sb3IoVGhlbWVTdG9yZS5hY2NlbnRDb2xvcihjb250ZXh0KSkpCiAgICAgICAgLmNyZWF0ZSgpCiAgICBpZiAoZ2V0QnV0dG9uKEFsZXJ0RGlhbG9nLkJVVFRPTl9ORUdBVElWRSkgIT0gbnVsbCkgewogICAgICAgIGdldEJ1dHRvbihBbGVydERpYWxvZy5CVVRUT05fTkVHQVRJVkUpLnNldFRleHRDb2xvcihjb2xvclN0YXRlTGlzdCkKICAgIH0KICAgIGlmIChnZXRCdXR0b24oQWxlcnREaWFsb2cuQlVUVE9OX1BPU0lUSVZFKSAhPSBudWxsKSB7CiAgICAgICAgZ2V0QnV0dG9uKEFsZXJ0RGlhbG9nLkJVVFRPTl9QT1NJVElWRSkuc2V0VGV4dENvbG9yKGNvbG9yU3RhdGVMaXN0KQogICAgfQogICAgaWYgKGdldEJ1dHRvbihBbGVydERpYWxvZy5CVVRUT05fTkVVVFJBTCkgIT0gbnVsbCkgewogICAgICAgIGdldEJ1dHRvbihBbGVydERpYWxvZy5CVVRUT05fTkVVVFJBTCkuc2V0VGV4dENvbG9yKGNvbG9yU3RhdGVMaXN0KQogICAgfQogICAgYXBwbHlNYXhXaWR0aElmRmxvYXRpbmcoKQogICAgd2luZG93Py5kZWNvclZpZXc/LmFwcGx5VWlCb2R5VHlwZWZhY2VEZWVwKGNvbnRleHQudWlUeXBlZmFjZSgpKQogICAgd2luZG93Py5kZWNvclZpZXc/LnBvc3QgewogICAgICAgIHdpbmRvdz8uZGVjb3JWaWV3Py5hcHBseVVpQm9keVR5cGVmYWNlRGVlcChjb250ZXh0LnVpVHlwZWZhY2UoKSkKICAgICAgICBsaXN0Vmlldz8uZm9yRWFjaCB7CiAgICAgICAgICAgIGl0LmFwcGx5VGludChjb250ZXh0LmFjY2VudENvbG9yKQogICAgICAgICAgICBpdC5hcHBseVVpQm9keVR5cGVmYWNlRGVlcChjb250ZXh0LnVpVHlwZWZhY2UoKSkKICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gdGhpcwp9CgpmdW4gRGlhbG9nLmFwcGx5TW9kZXJuV2luZG93U3R5bGUoKSB7CiAgICBpZiAoQXBwQ29uZmlnLmlzRUlua01vZGUpIHJldHVybgogICAgd2luZG93Py5sZXQgeyB3aW5kb3cgLT4KICAgICAgICB2YWwgYXR0ciA9IHdpbmRvdy5hdHRyaWJ1dGVzCiAgICAgICAgYXR0ci53aW5kb3dBbmltYXRpb25zID0gUi5zdHlsZS5BbmltRGlhbG9nQ2VudGVyCiAgICAgICAgd2luZG93LmF0dHJpYnV0ZXMgPSBhdHRyCiAgICAgICAgd2luZG93LnNldEJhY2tncm91bmREcmF3YWJsZShjb250ZXh0LmRpYWxvZ1N1cmZhY2VCYWNrZ3JvdW5kKQogICAgfQp9CgpmdW4gQWxlcnREaWFsb2cucmVxdWVzdElucHV0TWV0aG9kKCkgewogICAgd2luZG93Py5zZXRTb2Z0SW5wdXRNb2RlKFdpbmRvd01hbmFnZXIuTGF5b3V0UGFyYW1zLlNPRlRfSU5QVVRfU1RBVEVfQUxXQVlTX1ZJU0lCTEUpCn0KCmZ1biBEaWFsb2dGcmFnbWVudC5zZXRMYXlvdXQod2lkdGhNaXg6IEZsb2F0LCBoZWlnaHRNaXg6IEZsb2F0KSB7CiAgICBkaWFsb2c/LnNldExheW91dCh3aWR0aE1peCwgaGVpZ2h0TWl4KQp9CgpmdW4gRGlhbG9nLnNldExheW91dCh3aWR0aE1peDogRmxvYXQsIGhlaWdodE1peDogRmxvYXQpIHsKICAgIHZhbCBkbSA9IGNvbnRleHQud2luZG93TWFuYWdlci53aW5kb3dTaXplCiAgICB2YWwgaGVpZ2h0ID0gKGRtLmhlaWdodFBpeGVscyAqIGhlaWdodE1peCkudG9JbnQoKQogICAgd2luZG93Py5zZXRMYXlvdXQoCiAgICAgICAgcmVzb2x2ZUZsb2F0aW5nRGlhbG9nV2lkdGgoKGRtLndpZHRoUGl4ZWxzICogd2lkdGhNaXgpLnRvSW50KCksIGhlaWdodCksCiAgICAgICAgaGVpZ2h0CiAgICApCn0KCmZ1biBEaWFsb2dGcmFnbWVudC5zZXRMYXlvdXQod2lkdGg6IEludCwgaGVpZ2h0TWl4OiBGbG9hdCkgewogICAgZGlhbG9nPy5zZXRMYXlvdXQod2lkdGgsIGhlaWdodE1peCkKfQoKZnVuIERpYWxvZy5zZXRMYXlvdXQod2lkdGg6IEludCwgaGVpZ2h0TWl4OiBGbG9hdCkgewogICAgdmFsIGRtID0gY29udGV4dC53aW5kb3dNYW5hZ2VyLndpbmRvd1NpemUKICAgIHZhbCBoZWlnaHQgPSAoZG0uaGVpZ2h0UGl4ZWxzICogaGVpZ2h0TWl4KS50b0ludCgpCiAgICB3aW5kb3c/LnNldExheW91dCgKICAgICAgICByZXNvbHZlRmxvYXRpbmdEaWFsb2dXaWR0aCh3aWR0aCwgaGVpZ2h0KSwKICAgICAgICBoZWlnaHQKICAgICkKfQoKZnVuIERpYWxvZ0ZyYWdtZW50LnNldExheW91dCh3aWR0aE1peDogRmxvYXQsIGhlaWdodDogSW50KSB7CiAgICBkaWFsb2c/LnNldExheW91dCh3aWR0aE1peCwgaGVpZ2h0KQp9CgpmdW4gRGlhbG9nLnNldExheW91dCh3aWR0aE1peDogRmxvYXQsIGhlaWdodDogSW50KSB7CiAgICB2YWwgZG0gPSBjb250ZXh0LndpbmRvd01hbmFnZXIud2luZG93U2l6ZQogICAgd2luZG93Py5zZXRMYXlvdXQoCiAgICAgICAgcmVzb2x2ZUZsb2F0aW5nRGlhbG9nV2lkdGgoKGRtLndpZHRoUGl4ZWxzICogd2lkdGhNaXgpLnRvSW50KCksIGhlaWdodCksCiAgICAgICAgaGVpZ2h0CiAgICApCn0KCmZ1biBEaWFsb2dGcmFnbWVudC5zZXRMYXlvdXQod2lkdGg6IEludCwgaGVpZ2h0OiBJbnQpIHsKICAgIGRpYWxvZz8uc2V0TGF5b3V0KHdpZHRoLCBoZWlnaHQpCn0KCmZ1biBEaWFsb2cuc2V0TGF5b3V0KHdpZHRoOiBJbnQsIGhlaWdodDogSW50KSB7CiAgICB3aW5kb3c/LnNldExheW91dChyZXNvbHZlRmxvYXRpbmdEaWFsb2dXaWR0aCh3aWR0aCwgaGVpZ2h0KSwgaGVpZ2h0KQp9Cgpwcml2YXRlIGZ1biBEaWFsb2cuYXBwbHlNYXhXaWR0aElmRmxvYXRpbmcoKSB7CiAgICB2YWwgYXR0cnMgPSB3aW5kb3c/LmF0dHJpYnV0ZXMgPzogcmV0dXJuCiAgICB2YWwgd2lkdGggPSBhdHRycy53aWR0aAogICAgdmFsIGhlaWdodCA9IGF0dHJzLmhlaWdodAogICAgaWYgKHdpZHRoID4gMCB8fCB3aWR0aCA9PSBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQpIHsKICAgICAgICB3aW5kb3c/LnNldExheW91dChyZXNvbHZlRmxvYXRpbmdEaWFsb2dXaWR0aCh3aWR0aCwgaGVpZ2h0KSwgaGVpZ2h0KQogICAgfQp9Cgpwcml2YXRlIGZ1biBEaWFsb2cucmVzb2x2ZUZsb2F0aW5nRGlhbG9nV2lkdGgod2lkdGg6IEludCwgaGVpZ2h0OiBJbnQpOiBJbnQgewogICAgdmFsIGF0dHJzID0gd2luZG93Py5hdHRyaWJ1dGVzID86IHJldHVybiB3aWR0aAogICAgdmFsIGlzU2hlZXQgPSBhdHRycy5ncmF2aXR5IGFuZCBHcmF2aXR5LkJPVFRPTSA9PSBHcmF2aXR5LkJPVFRPTSB8fAogICAgICAgICAgICBhdHRycy5ncmF2aXR5IGFuZCBHcmF2aXR5LlRPUCA9PSBHcmF2aXR5LlRPUAogICAgdmFsIGlzRnVsbFNjcmVlbiA9IGhlaWdodCA9PSBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQKICAgIGlmIChpc1NoZWV0IHx8IGlzRnVsbFNjcmVlbikgcmV0dXJuIHdpZHRoCiAgICB2YWwgZG0gPSBjb250ZXh0LndpbmRvd01hbmFnZXIud2luZG93U2l6ZQogICAgdmFsIG1heFdpZHRoID0gbWluT2YoKGRtLndpZHRoUGl4ZWxzICogMC44OGYpLnRvSW50KCksIDUyMC5kcFRvUHgoKSkKICAgIHJldHVybiB3aGVuIHsKICAgICAgICB3aWR0aCA9PSBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQgLT4gbWF4V2lkdGgKICAgICAgICB3aWR0aCA+IG1heFdpZHRoIC0+IG1heFdpZHRoCiAgICAgICAgZWxzZSAtPiB3aWR0aAogICAgfQp9CgpmdW4gRGlhbG9nLnRvZ2dsZVN5c3RlbUJhcihzaG93OiBCb29sZWFuKSB7CiAgICB3aW5kb3c/LmxldCB7IHdpbmRvdyAtPgogICAgICAgIFdpbmRvd0NvbXBhdC5nZXRJbnNldHNDb250cm9sbGVyKHdpbmRvdywgd2luZG93LmRlY29yVmlldykucnVuIHsKICAgICAgICAgICAgaWYgKHNob3cpIHsKICAgICAgICAgICAgICAgIHNob3coV2luZG93SW5zZXRzQ29tcGF0LlR5cGUuc3lzdGVtQmFycygpKQogICAgICAgICAgICAgICAgd2luZG93LmNsZWFyRmxhZ3MoV2luZG93TWFuYWdlci5MYXlvdXRQYXJhbXMuRkxBR19MQVlPVVRfTk9fTElNSVRTKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaGlkZShXaW5kb3dJbnNldHNDb21wYXQuVHlwZS5zeXN0ZW1CYXJzKCkpCiAgICAgICAgICAgICAgICBzeXN0ZW1CYXJzQmVoYXZpb3IgPSBCRUhBVklPUl9TSE9XX1RSQU5TSUVOVF9CQVJTX0JZX1NXSVBFCiAgICAgICAgICAgICAgICB3aW5kb3cuYWRkRmxhZ3MoV2luZG93TWFuYWdlci5MYXlvdXRQYXJhbXMuRkxBR19MQVlPVVRfTk9fTElNSVRTKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgpmdW4gRGlhbG9nLmtlZXBTY3JlZW5PbihvbjogQm9vbGVhbikgewogICAgd2luZG93Py5sZXQgeyB3aW5kb3cgLT4KICAgICAgICB2YWwgaXNTY3JlZW5PbiA9CiAgICAgICAgICAgICh3aW5kb3cuYXR0cmlidXRlcy5mbGFncyBhbmQgV2luZG93TWFuYWdlci5MYXlvdXRQYXJhbXMuRkxBR19LRUVQX1NDUkVFTl9PTikgIT0gMAogICAgICAgIGlmIChvbiA9PSBpc1NjcmVlbk9uKSByZXR1cm4KICAgICAgICBpZiAob24pIHsKICAgICAgICAgICAgd2luZG93LmFkZEZsYWdzKFdpbmRvd01hbmFnZXIuTGF5b3V0UGFyYW1zLkZMQUdfS0VFUF9TQ1JFRU5fT04pCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgd2luZG93LmNsZWFyRmxhZ3MoV2luZG93TWFuYWdlci5MYXlvdXRQYXJhbXMuRkxBR19LRUVQX1NDUkVFTl9PTikKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.utils
+
+import android.app.Activity
+import android.app.Dialog
+import android.os.Build
+import android.view.Gravity
+import android.view.View
+import android.view.WindowInsets
+import android.view.WindowInsetsController
+import android.view.WindowManager
+import androidx.appcompat.app.AlertDialog
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+import androidx.core.view.forEach
+import androidx.fragment.app.DialogFragment
+import io.legado.app.R
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.theme.Selector
+import io.legado.app.lib.theme.ThemeStore
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.applyUiBodyTypefaceDeep
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.lib.theme.dialogSurfaceBackground
+import splitties.systemservices.windowManager
+
+fun AlertDialog.applyTint(): AlertDialog {
+    applyModernWindowStyle()
+    val colorStateList = Selector.colorBuild()
+        .setDefaultColor(ThemeStore.accentColor(context))
+        .setPressedColor(ColorUtils.darkenColor(ThemeStore.accentColor(context)))
+        .create()
+    if (getButton(AlertDialog.BUTTON_NEGATIVE) != null) {
+        getButton(AlertDialog.BUTTON_NEGATIVE).setTextColor(colorStateList)
+    }
+    if (getButton(AlertDialog.BUTTON_POSITIVE) != null) {
+        getButton(AlertDialog.BUTTON_POSITIVE).setTextColor(colorStateList)
+    }
+    if (getButton(AlertDialog.BUTTON_NEUTRAL) != null) {
+        getButton(AlertDialog.BUTTON_NEUTRAL).setTextColor(colorStateList)
+    }
+    applyMaxWidthIfFloating()
+    window?.decorView?.applyUiBodyTypefaceDeep(context.uiTypeface())
+    window?.decorView?.post {
+        window?.decorView?.applyUiBodyTypefaceDeep(context.uiTypeface())
+        listView?.forEach {
+            it.applyTint(context.accentColor)
+            it.applyUiBodyTypefaceDeep(context.uiTypeface())
+        }
+    }
+    return this
+}
+
+fun Dialog.applyModernWindowStyle() {
+    if (AppConfig.isEInkMode) return
+    window?.let { window ->
+        val attr = window.attributes
+        attr.windowAnimations = R.style.AnimDialogCenter
+        window.attributes = attr
+        window.setBackgroundDrawable(context.dialogSurfaceBackground)
+    }
+}
+
+fun AlertDialog.requestInputMethod() {
+    window?.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_VISIBLE)
+}
+
+fun DialogFragment.setLayout(widthMix: Float, heightMix: Float) {
+    dialog?.setLayout(widthMix, heightMix)
+}
+
+fun Dialog.setLayout(widthMix: Float, heightMix: Float) {
+    val dm = context.windowManager.windowSize
+    val height = (dm.heightPixels * heightMix).toInt()
+    window?.setLayout(
+        resolveFloatingDialogWidth((dm.widthPixels * widthMix).toInt(), height),
+        height
+    )
+}
+
+fun DialogFragment.setLayout(width: Int, heightMix: Float) {
+    dialog?.setLayout(width, heightMix)
+}
+
+fun Dialog.setLayout(width: Int, heightMix: Float) {
+    val dm = context.windowManager.windowSize
+    val height = (dm.heightPixels * heightMix).toInt()
+    window?.setLayout(
+        resolveFloatingDialogWidth(width, height),
+        height
+    )
+}
+
+fun DialogFragment.setLayout(widthMix: Float, height: Int) {
+    dialog?.setLayout(widthMix, height)
+}
+
+fun Dialog.setLayout(widthMix: Float, height: Int) {
+    val dm = context.windowManager.windowSize
+    window?.setLayout(
+        resolveFloatingDialogWidth((dm.widthPixels * widthMix).toInt(), height),
+        height
+    )
+}
+
+fun DialogFragment.setLayout(width: Int, height: Int) {
+    dialog?.setLayout(width, height)
+}
+
+fun Dialog.setLayout(width: Int, height: Int) {
+    window?.setLayout(resolveFloatingDialogWidth(width, height), height)
+}
+
+private fun Dialog.applyMaxWidthIfFloating() {
+    val attrs = window?.attributes ?: return
+    val width = attrs.width
+    val height = attrs.height
+    if (width > 0 || width == WindowManager.LayoutParams.MATCH_PARENT) {
+        window?.setLayout(resolveFloatingDialogWidth(width, height), height)
+    }
+}
+
+private fun Dialog.resolveFloatingDialogWidth(width: Int, height: Int): Int {
+    val attrs = window?.attributes ?: return width
+    val isSheet = attrs.gravity and Gravity.BOTTOM == Gravity.BOTTOM ||
+            attrs.gravity and Gravity.TOP == Gravity.TOP
+    val isFullScreen = height == WindowManager.LayoutParams.MATCH_PARENT
+    if (isSheet || isFullScreen) return width
+    val dm = context.windowManager.windowSize
+    val maxWidth = minOf((dm.widthPixels * 0.88f).toInt(), 520.dpToPx())
+    return when {
+        width == WindowManager.LayoutParams.MATCH_PARENT -> maxWidth
+        width > maxWidth -> maxWidth
+        else -> width
+    }
+}
+
+fun Dialog.toggleSystemBar(show: Boolean) {
+    window?.let { window ->
+        WindowCompat.getInsetsController(window, window.decorView).run {
+            if (show) {
+                show(WindowInsetsCompat.Type.systemBars())
+                window.clearFlags(WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS)
+            } else {
+                hide(WindowInsetsCompat.Type.systemBars())
+                systemBarsBehavior = BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
+                window.addFlags(WindowManager.LayoutParams.FLAG_LAYOUT_NO_LIMITS)
+            }
+        }
+    }
+}
+
+fun Dialog.keepScreenOn(on: Boolean) {
+    window?.let { window ->
+        val isScreenOn =
+            (window.attributes.flags and WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON) != 0
+        if (on == isScreenOn) return
+        if (on) {
+            window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+        } else {
+            window.clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
+        }
+    }
+}

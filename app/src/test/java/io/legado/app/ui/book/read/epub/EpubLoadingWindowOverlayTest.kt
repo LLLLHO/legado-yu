@@ -1,1 +1,123 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHkKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLm9zLkxvb3BlcgppbXBvcnQgYW5kcm9pZC52aWV3Lk1vdGlvbkV2ZW50CmltcG9ydCBhbmRyb2lkLndpZGdldC5GcmFtZUxheW91dAppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3LldpbmRvd0luc2V0c0NvbnRyb2xsZXJDb21wYXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuRXB1YkxvYWRpbmdUZW1wbGF0ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5FcHViTG9hZGluZ1RlbXBsYXRlU3RvcmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LioKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBvcmcuanVuaXQucnVubmVyLlJ1bldpdGgKaW1wb3J0IG9yZy5yb2JvbGVjdHJpYy5Sb2JvbGVjdHJpYwppbXBvcnQgb3JnLnJvYm9sZWN0cmljLlJvYm9sZWN0cmljVGVzdFJ1bm5lcgppbXBvcnQgb3JnLnJvYm9sZWN0cmljLlNoYWRvd3Muc2hhZG93T2YKaW1wb3J0IG9yZy5yb2JvbGVjdHJpYy5hbm5vdGF0aW9uLkNvbmZpZwoKQFJ1bldpdGgoUm9ib2xlY3RyaWNUZXN0UnVubmVyOjpjbGFzcykKQENvbmZpZyhzZGsgPSBbMjhdLCBhcHBsaWNhdGlvbiA9IEFwcGxpY2F0aW9uOjpjbGFzcywgbWFuaWZlc3QgPSBDb25maWcuTk9ORSkKY2xhc3MgRXB1YkxvYWRpbmdXaW5kb3dPdmVybGF5VGVzdCB7CiAgICBAVGVzdCBmdW4gYHdpbmRvdyBwcmVzZW50YXRpb24gY2hhbmdlcyBubyByZWFkZXIgYm91bmRzIG9yIGxheW91dCBmbGFncyBhbmQgcmVzdG9yZXMgc3lzdGVtIGNvbG9yc2AoKSB7CiAgICAgICAgdmFsIG93bmVyID0gUm9ib2xlY3RyaWMuYnVpbGRBY3Rpdml0eShBY3Rpdml0eTo6Y2xhc3MuamF2YSkuc2V0dXAoKQogICAgICAgIHZhbCBhY3Rpdml0eSA9IG93bmVyLmdldCgpCiAgICAgICAgYWN0aXZpdHkuZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzLmVkaXQoKS5jbGVhcigpLmNvbW1pdCgpCiAgICAgICAgdmFsIHJlYWRlciA9IEVwdWJSZWFkVmlldyhhY3Rpdml0eSkKICAgICAgICBhY3Rpdml0eS5zZXRDb250ZW50VmlldyhyZWFkZXIpCiAgICAgICAgcmVhZGVyLmxheW91dCgwLCAzNiwgMzYwLCA3MDApCiAgICAgICAgYWN0aXZpdHkud2luZG93LnN0YXR1c0JhckNvbG9yID0gQ29sb3IuUkVECiAgICAgICAgYWN0aXZpdHkud2luZG93Lm5hdmlnYXRpb25CYXJDb2xvciA9IENvbG9yLkJMVUUKICAgICAgICB2YWwgZGVjb3IgPSBhY3Rpdml0eS53aW5kb3cuZGVjb3JWaWV3CiAgICAgICAgdmFsIGZsYWdzID0gZGVjb3Iuc3lzdGVtVWlWaXNpYmlsaXR5CiAgICAgICAgdmFsIG92ZXJsYXkgPSBFcHViTG9hZGluZ1dpbmRvd092ZXJsYXkoYWN0aXZpdHkud2luZG93LCByZWFkZXIpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgcmVhZGVyLnNob3dMb2FkaW5nKCJQcmVwYXJpbmciKQogICAgICAgICAgICBvdmVybGF5LnVwZGF0ZSh0cnVlKQogICAgICAgICAgICBhc3NlcnRUcnVlKG92ZXJsYXkuaXNTaG93aW5nKQogICAgICAgICAgICBhc3NlcnRUcnVlKHJlYWRlci5sb2FkaW5nRHJhd25JbldpbmRvdykKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKENvbG9yLlRSQU5TUEFSRU5ULCBhY3Rpdml0eS53aW5kb3cuc3RhdHVzQmFyQ29sb3IpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhDb2xvci5UUkFOU1BBUkVOVCwgYWN0aXZpdHkud2luZG93Lm5hdmlnYXRpb25CYXJDb2xvcikKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDM2MCwgcmVhZGVyLndpZHRoKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoNjY0LCByZWFkZXIuaGVpZ2h0KQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMzYsIHJlYWRlci50b3ApCiAgICAgICAgICAgIHZhbCBsYXlvdXRGbGFncyA9IGFuZHJvaWQudmlldy5WaWV3LlNZU1RFTV9VSV9GTEFHX0xBWU9VVF9GVUxMU0NSRUVOIG9yCiAgICAgICAgICAgICAgICBhbmRyb2lkLnZpZXcuVmlldy5TWVNURU1fVUlfRkxBR19MQVlPVVRfSElERV9OQVZJR0FUSU9OIG9yIGFuZHJvaWQudmlldy5WaWV3LlNZU1RFTV9VSV9GTEFHX0xBWU9VVF9TVEFCTEUKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGZsYWdzIGFuZCBsYXlvdXRGbGFncywgZGVjb3Iuc3lzdGVtVWlWaXNpYmlsaXR5IGFuZCBsYXlvdXRGbGFncykKICAgICAgICAgICAgb3ZlcmxheS51cGRhdGUoZmFsc2UpCiAgICAgICAgICAgIGFzc2VydEZhbHNlKHJlYWRlci5sb2FkaW5nRHJhd25JbldpbmRvdykKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKENvbG9yLlJFRCwgYWN0aXZpdHkud2luZG93LnN0YXR1c0JhckNvbG9yKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoQ29sb3IuQkxVRSwgYWN0aXZpdHkud2luZG93Lm5hdmlnYXRpb25CYXJDb2xvcikKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHJlYWRlci5jaGlsZENvdW50KQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIG92ZXJsYXkuZGlzbWlzcygpCiAgICAgICAgICAgIG93bmVyLnBhdXNlKCkuc3RvcCgpLmRlc3Ryb3koKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gYGxvYWRpbmcgYW5kIGVycm9yIG92ZXJsYXlzIHBhc3MgdGFwcyB0byB0aGUgbWVudSBhbmQgZGlzYXBwZWFyIHdoZW4gY29udGVudCBjb21wbGV0ZXNgKCkgewogICAgICAgIHZhbCBvd25lciA9IFJvYm9sZWN0cmljLmJ1aWxkQWN0aXZpdHkoQWN0aXZpdHk6OmNsYXNzLmphdmEpLnNldHVwKCkKICAgICAgICB2YWwgYWN0aXZpdHkgPSBvd25lci5nZXQoKQogICAgICAgIHZhbCByZWFkZXIgPSBFcHViUmVhZFZpZXcoYWN0aXZpdHkpCiAgICAgICAgdmFsIHJvb3QgPSBGcmFtZUxheW91dChhY3Rpdml0eSkuYXBwbHkgeyBhZGRWaWV3KHJlYWRlcikgfQogICAgICAgIGFjdGl2aXR5LnNldENvbnRlbnRWaWV3KHJvb3QpCiAgICAgICAgcm9vdC5sYXlvdXQoMCwgMCwgMzYwLCA3NDApCiAgICAgICAgcmVhZGVyLmxheW91dCgwLCAwLCAzNjAsIDc0MCkKICAgICAgICB2YWwgb3ZlcmxheSA9IEVwdWJMb2FkaW5nV2luZG93T3ZlcmxheShhY3Rpdml0eS53aW5kb3csIHJlYWRlcikKICAgICAgICB2YXIgdGFwcyA9IDAKICAgICAgICByZWFkZXIuc2V0TGlzdGVuZXIob2JqZWN0IDogRXB1YlJlYWRWaWV3Lkxpc3RlbmVyIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uTG9hZGluZ1ByZXNlbnRhdGlvbkNoYW5nZWQoKSA9IG92ZXJsYXkudXBkYXRlKHJlYWRlci5oYXNMb2FkaW5nUHJlc2VudGF0aW9uKQogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25DZW50ZXJUYXAoeDogRmxvYXQsIHk6IEZsb2F0KSB7IHRhcHMrKzsgb3ZlcmxheS5kaXNtaXNzKCkgfQogICAgICAgIH0pCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgZm9yIChmYWlsZWQgaW4gbGlzdE9mKGZhbHNlLCB0cnVlKSkgewogICAgICAgICAgICAgICAgaWYgKGZhaWxlZCkgcmVhZGVyLnNldEVycm9yKCJVbmFibGUgdG8gcmVuZGVyIikgZWxzZSByZWFkZXIuc2hvd0xvYWRpbmcoIlByZXBhcmluZyIpCiAgICAgICAgICAgICAgICBhc3NlcnRUcnVlKG92ZXJsYXkuaXNTaG93aW5nKQogICAgICAgICAgICAgICAgZm9yIChhY3Rpb24gaW4gbGlzdE9mKE1vdGlvbkV2ZW50LkFDVElPTl9ET1dOLCBNb3Rpb25FdmVudC5BQ1RJT05fVVApKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGV2ZW50ID0gTW90aW9uRXZlbnQub2J0YWluKDAsIGlmIChhY3Rpb24gPT0gTW90aW9uRXZlbnQuQUNUSU9OX1VQKSAxNiBlbHNlIDAsCiAgICAgICAgICAgICAgICAgICAgICAgIGFjdGlvbiwgMTgwZiwgMzIwZiwgMCkKICAgICAgICAgICAgICAgICAgICB0cnkgeyBhc3NlcnRUcnVlKHJvb3QuZGlzcGF0Y2hUb3VjaEV2ZW50KGV2ZW50KSkgfSBmaW5hbGx5IHsgZXZlbnQucmVjeWNsZSgpIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHNoYWRvd09mKExvb3Blci5nZXRNYWluTG9vcGVyKCkpLmlkbGUoKQogICAgICAgICAgICAgICAgYXNzZXJ0RmFsc2Uob3ZlcmxheS5pc1Nob3dpbmcpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHRhcHMpCiAgICAgICAgICAgIHJlYWRlci5zaG93TG9hZGluZygiUHJlcGFyaW5nIikKICAgICAgICAgICAgcmVhZGVyLmNsZWFyTG9hZGluZygpCiAgICAgICAgICAgIGFzc2VydEZhbHNlKG92ZXJsYXkuaXNTaG93aW5nKQogICAgICAgICAgICBhc3NlcnRGYWxzZShyZWFkZXIubG9hZGluZ0RyYXduSW5XaW5kb3cpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgcmVhZGVyLnNldExpc3RlbmVyKG51bGwpCiAgICAgICAgICAgIG92ZXJsYXkuZGlzbWlzcygpCiAgICAgICAgICAgIG93bmVyLnBhdXNlKCkuc3RvcCgpLmRlc3Ryb3koKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gYGRheSBuaWdodCBpY29uIGNvbnRyYXN0IGZvbGxvd3MgbG9hZGluZyB0ZW1wbGF0ZSBhbmQgaG9zdCB1cGRhdGVzIHJlc3RvcmUgbGF0ZXN0IGNvbG9yc2AoKSB7CiAgICAgICAgdmFsIG93bmVyID0gUm9ib2xlY3RyaWMuYnVpbGRBY3Rpdml0eShBY3Rpdml0eTo6Y2xhc3MuamF2YSkuc2V0dXAoKQogICAgICAgIHZhbCBhY3Rpdml0eSA9IG93bmVyLmdldCgpCiAgICAgICAgRXB1YkxvYWRpbmdUZW1wbGF0ZVN0b3JlLmFwcGx5KGFjdGl2aXR5LAogICAgICAgICAgICBFcHViTG9hZGluZ1RlbXBsYXRlLmJ1aWx0aW5zLmZpcnN0IHsgaXQuc2NlbmUgPT0gRXB1YkxvYWRpbmdUZW1wbGF0ZS5TY2VuZS5CT1RBTklDQUwgfSkKICAgICAgICB2YWwgcmVhZGVyID0gRXB1YlJlYWRWaWV3KGFjdGl2aXR5KQogICAgICAgIGFjdGl2aXR5LnNldENvbnRlbnRWaWV3KHJlYWRlcikKICAgICAgICB2YWwgb3ZlcmxheSA9IEVwdWJMb2FkaW5nV2luZG93T3ZlcmxheShhY3Rpdml0eS53aW5kb3csIHJlYWRlcikKICAgICAgICB2YWwgYmFycyA9IFdpbmRvd0luc2V0c0NvbnRyb2xsZXJDb21wYXQoYWN0aXZpdHkud2luZG93LCBhY3Rpdml0eS53aW5kb3cuZGVjb3JWaWV3KQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJlYWRlci5zaG93TG9hZGluZygiUHJlcGFyaW5nIikKICAgICAgICAgICAgb3ZlcmxheS51cGRhdGUodHJ1ZSkKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShiYXJzLmlzQXBwZWFyYW5jZUxpZ2h0U3RhdHVzQmFycykKICAgICAgICAgICAgb3ZlcmxheS5yZXN0b3JlU3lzdGVtQmFycygpCiAgICAgICAgICAgIGFjdGl2aXR5LndpbmRvdy5zdGF0dXNCYXJDb2xvciA9IENvbG9yLkdSRUVOCiAgICAgICAgICAgIHJlYWRlci5sb2FkaW5nTmlnaHRNb2RlID0gdHJ1ZQogICAgICAgICAgICBvdmVybGF5LnVwZGF0ZSh0cnVlKQogICAgICAgICAgICBhc3NlcnRGYWxzZShiYXJzLmlzQXBwZWFyYW5jZUxpZ2h0U3RhdHVzQmFycykKICAgICAgICAgICAgb3ZlcmxheS5kaXNtaXNzKCkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKENvbG9yLkdSRUVOLCBhY3Rpdml0eS53aW5kb3cuc3RhdHVzQmFyQ29sb3IpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgb3ZlcmxheS5kaXNtaXNzKCkKICAgICAgICAgICAgb3duZXIucGF1c2UoKS5zdG9wKCkuZGVzdHJveSgpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import android.app.Activity
+import android.app.Application
+import android.graphics.Color
+import android.os.Looper
+import android.view.MotionEvent
+import android.widget.FrameLayout
+import androidx.core.view.WindowInsetsControllerCompat
+import io.legado.app.help.config.EpubLoadingTemplate
+import io.legado.app.help.config.EpubLoadingTemplateStore
+import io.legado.app.utils.defaultSharedPreferences
+import org.junit.Assert.*
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.Robolectric
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows.shadowOf
+import org.robolectric.annotation.Config
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [28], application = Application::class, manifest = Config.NONE)
+class EpubLoadingWindowOverlayTest {
+    @Test fun `window presentation changes no reader bounds or layout flags and restores system colors`() {
+        val owner = Robolectric.buildActivity(Activity::class.java).setup()
+        val activity = owner.get()
+        activity.defaultSharedPreferences.edit().clear().commit()
+        val reader = EpubReadView(activity)
+        activity.setContentView(reader)
+        reader.layout(0, 36, 360, 700)
+        activity.window.statusBarColor = Color.RED
+        activity.window.navigationBarColor = Color.BLUE
+        val decor = activity.window.decorView
+        val flags = decor.systemUiVisibility
+        val overlay = EpubLoadingWindowOverlay(activity.window, reader)
+        try {
+            reader.showLoading("Preparing")
+            overlay.update(true)
+            assertTrue(overlay.isShowing)
+            assertTrue(reader.loadingDrawnInWindow)
+            assertEquals(Color.TRANSPARENT, activity.window.statusBarColor)
+            assertEquals(Color.TRANSPARENT, activity.window.navigationBarColor)
+            assertEquals(360, reader.width)
+            assertEquals(664, reader.height)
+            assertEquals(36, reader.top)
+            val layoutFlags = android.view.View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN or
+                android.view.View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION or android.view.View.SYSTEM_UI_FLAG_LAYOUT_STABLE
+            assertEquals(flags and layoutFlags, decor.systemUiVisibility and layoutFlags)
+            overlay.update(false)
+            assertFalse(reader.loadingDrawnInWindow)
+            assertEquals(Color.RED, activity.window.statusBarColor)
+            assertEquals(Color.BLUE, activity.window.navigationBarColor)
+            assertEquals(0, reader.childCount)
+        } finally {
+            overlay.dismiss()
+            owner.pause().stop().destroy()
+        }
+    }
+
+    @Test fun `loading and error overlays pass taps to the menu and disappear when content completes`() {
+        val owner = Robolectric.buildActivity(Activity::class.java).setup()
+        val activity = owner.get()
+        val reader = EpubReadView(activity)
+        val root = FrameLayout(activity).apply { addView(reader) }
+        activity.setContentView(root)
+        root.layout(0, 0, 360, 740)
+        reader.layout(0, 0, 360, 740)
+        val overlay = EpubLoadingWindowOverlay(activity.window, reader)
+        var taps = 0
+        reader.setListener(object : EpubReadView.Listener {
+            override fun onLoadingPresentationChanged() = overlay.update(reader.hasLoadingPresentation)
+            override fun onCenterTap(x: Float, y: Float) { taps++; overlay.dismiss() }
+        })
+        try {
+            for (failed in listOf(false, true)) {
+                if (failed) reader.setError("Unable to render") else reader.showLoading("Preparing")
+                assertTrue(overlay.isShowing)
+                for (action in listOf(MotionEvent.ACTION_DOWN, MotionEvent.ACTION_UP)) {
+                    val event = MotionEvent.obtain(0, if (action == MotionEvent.ACTION_UP) 16 else 0,
+                        action, 180f, 320f, 0)
+                    try { assertTrue(root.dispatchTouchEvent(event)) } finally { event.recycle() }
+                }
+                shadowOf(Looper.getMainLooper()).idle()
+                assertFalse(overlay.isShowing)
+            }
+            assertEquals(2, taps)
+            reader.showLoading("Preparing")
+            reader.clearLoading()
+            assertFalse(overlay.isShowing)
+            assertFalse(reader.loadingDrawnInWindow)
+        } finally {
+            reader.setListener(null)
+            overlay.dismiss()
+            owner.pause().stop().destroy()
+        }
+    }
+
+    @Test fun `day night icon contrast follows loading template and host updates restore latest colors`() {
+        val owner = Robolectric.buildActivity(Activity::class.java).setup()
+        val activity = owner.get()
+        EpubLoadingTemplateStore.apply(activity,
+            EpubLoadingTemplate.builtins.first { it.scene == EpubLoadingTemplate.Scene.BOTANICAL })
+        val reader = EpubReadView(activity)
+        activity.setContentView(reader)
+        val overlay = EpubLoadingWindowOverlay(activity.window, reader)
+        val bars = WindowInsetsControllerCompat(activity.window, activity.window.decorView)
+        try {
+            reader.showLoading("Preparing")
+            overlay.update(true)
+            assertTrue(bars.isAppearanceLightStatusBars)
+            overlay.restoreSystemBars()
+            activity.window.statusBarColor = Color.GREEN
+            reader.loadingNightMode = true
+            overlay.update(true)
+            assertFalse(bars.isAppearanceLightStatusBars)
+            overlay.dismiss()
+            assertEquals(Color.GREEN, activity.window.statusBarColor)
+        } finally {
+            overlay.dismiss()
+            owner.pause().stop().destroy()
+        }
+    }
+}

@@ -1,1 +1,9 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EuZW50aXRpZXMKCmRhdGEgY2xhc3MgUmVhZGVyTG9hZGluZygKICAgIG92ZXJyaWRlIHZhbCBjaGFwdGVySW5kZXg6IEludCA9IDAsCiAgICBvdmVycmlkZSB2YWwgaW5kZXg6IEludCA9IDAsCiAgICB2YWwgbU1lc3NhZ2U6IFN0cmluZz8gPSBudWxsLAogICAgdmFsIGlzVm9sdW1lOiBCb29sZWFuID0gZmFsc2UKKSA6IEJhc2VNYW5nYVBhZ2UKCg==
+package io.legado.app.ui.book.manga.entities
+
+data class ReaderLoading(
+    override val chapterIndex: Int = 0,
+    override val index: Int = 0,
+    val mMessage: String? = null,
+    val isVolume: Boolean = false
+) : BaseMangaPage
+

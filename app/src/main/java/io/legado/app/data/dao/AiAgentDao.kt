@@ -1,1 +1,90 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5zZXJ0CmltcG9ydCBhbmRyb2lkeC5yb29tLk9uQ29uZmxpY3RTdHJhdGVneQppbXBvcnQgYW5kcm9pZHgucm9vbS5RdWVyeQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkFpQWdlbnRKb2IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5BaUFnZW50U2Vzc2lvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkFpQWdlbnRUcmFjZQoKQERhbwppbnRlcmZhY2UgQWlBZ2VudERhbyB7CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGFpX2FnZW50X3Nlc3Npb25zIFdIRVJFIHNlc3Npb25JZCA9IDpzZXNzaW9uSWQgTElNSVQgMSIpCiAgICBmdW4gc2Vzc2lvbihzZXNzaW9uSWQ6IFN0cmluZyk6IEFpQWdlbnRTZXNzaW9uPwoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBhaV9hZ2VudF9qb2JzIFdIRVJFIGpvYklkID0gOmpvYklkIExJTUlUIDEiKQogICAgZnVuIGpvYihqb2JJZDogU3RyaW5nKTogQWlBZ2VudEpvYj8KCiAgICBAUXVlcnkoCiAgICAgICAgIiIiCiAgICAgICAgU0VMRUNUICogRlJPTSBhaV9hZ2VudF9qb2JzCiAgICAgICAgV0hFUkUgc3RhdHVzIElOICgncGVuZGluZycsICdydW5uaW5nJywgJ3dhaXRpbmdfcmVzdW1lJykKICAgICAgICBPUkRFUiBCWSB1cGRhdGVkQXQgREVTQwogICAgICAgICIiIgogICAgKQogICAgZnVuIGFjdGl2ZUpvYnMoKTogTGlzdDxBaUFnZW50Sm9iPgoKICAgIEBRdWVyeSgKICAgICAgICAiIiIKICAgICAgICBTRUxFQ1QgKiBGUk9NIGFpX2FnZW50X2pvYnMKICAgICAgICBXSEVSRSBzdGF0dXMgPSAncnVubmluZycgQU5EIGxlYXNlVW50aWwgPiAwIEFORCBsZWFzZVVudGlsIDwgOm5vdwogICAgICAgIE9SREVSIEJZIHVwZGF0ZWRBdCBERVNDCiAgICAgICAgIiIiCiAgICApCiAgICBmdW4gZXhwaXJlZFJ1bm5pbmdKb2JzKG5vdzogTG9uZyk6IExpc3Q8QWlBZ2VudEpvYj4KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gYWlfYWdlbnRfdHJhY2VzIFdIRVJFIGpvYklkID0gOmpvYklkIE9SREVSIEJZIGNyZWF0ZWRBdCBBU0MiKQogICAgZnVuIHRyYWNlcyhqb2JJZDogU3RyaW5nKTogTGlzdDxBaUFnZW50VHJhY2U+CgogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LlJFUExBQ0UpCiAgICBmdW4gdXBzZXJ0U2Vzc2lvbihzZXNzaW9uOiBBaUFnZW50U2Vzc2lvbikKCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biB1cHNlcnRKb2Ioam9iOiBBaUFnZW50Sm9iKQoKICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQogICAgZnVuIGluc2VydFRyYWNlKHRyYWNlOiBBaUFnZW50VHJhY2UpCgogICAgQFF1ZXJ5KCJVUERBVEUgYWlfYWdlbnRfc2Vzc2lvbnMgU0VUIHN0YXR1cyA9IDpzdGF0dXMsIGxhc3RFcnJvciA9IDplcnJvciwgdXBkYXRlZEF0ID0gOnVwZGF0ZWRBdCBXSEVSRSBzZXNzaW9uSWQgPSA6c2Vzc2lvbklkIikKICAgIGZ1biB1cGRhdGVTZXNzaW9uU3RhdHVzKHNlc3Npb25JZDogU3RyaW5nLCBzdGF0dXM6IFN0cmluZywgZXJyb3I6IFN0cmluZyA9ICIiLCB1cGRhdGVkQXQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSkKCiAgICBAUXVlcnkoIlVQREFURSBhaV9hZ2VudF9qb2JzIFNFVCBzdGF0dXMgPSA6c3RhdHVzLCBlcnJvciA9IDplcnJvciwgb3V0cHV0SnNvbiA9IDpvdXRwdXRKc29uLCBsZWFzZVVudGlsID0gMCwgdXBkYXRlZEF0ID0gOnVwZGF0ZWRBdCBXSEVSRSBqb2JJZCA9IDpqb2JJZCIpCiAgICBmdW4gZmluaXNoSm9iKAogICAgICAgIGpvYklkOiBTdHJpbmcsCiAgICAgICAgc3RhdHVzOiBTdHJpbmcsCiAgICAgICAgZXJyb3I6IFN0cmluZyA9ICIiLAogICAgICAgIG91dHB1dEpzb246IFN0cmluZyA9ICIiLAogICAgICAgIHVwZGF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICApCgogICAgQFF1ZXJ5KCJVUERBVEUgYWlfYWdlbnRfam9icyBTRVQgc3RhdHVzID0gOnN0YXR1cywgY2hlY2twb2ludEpzb24gPSA6Y2hlY2twb2ludEpzb24sIGxlYXNlVW50aWwgPSA6bGVhc2VVbnRpbCwgdXBkYXRlZEF0ID0gOnVwZGF0ZWRBdCBXSEVSRSBqb2JJZCA9IDpqb2JJZCIpCiAgICBmdW4gdXBkYXRlSm9iQ2hlY2twb2ludCgKICAgICAgICBqb2JJZDogU3RyaW5nLAogICAgICAgIHN0YXR1czogU3RyaW5nLAogICAgICAgIGNoZWNrcG9pbnRKc29uOiBTdHJpbmcsCiAgICAgICAgbGVhc2VVbnRpbDogTG9uZywKICAgICAgICB1cGRhdGVkQXQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgKQoKICAgIEBRdWVyeSgKICAgICAgICAiIiIKICAgICAgICBVUERBVEUgYWlfYWdlbnRfam9icwogICAgICAgIFNFVCBzdGF0dXMgPSA6c3RhdHVzLAogICAgICAgICAgICBlcnJvciA9IDplcnJvciwKICAgICAgICAgICAgbGVhc2VVbnRpbCA9IDAsCiAgICAgICAgICAgIG5leHRSdW5BdCA9IDpuZXh0UnVuQXQsCiAgICAgICAgICAgIHJldHJ5Q291bnQgPSByZXRyeUNvdW50ICsgMSwKICAgICAgICAgICAgdXBkYXRlZEF0ID0gOnVwZGF0ZWRBdAogICAgICAgIFdIRVJFIGpvYklkID0gOmpvYklkCiAgICAgICAgIiIiCiAgICApCiAgICBmdW4gbWFya0pvYldhaXRpbmdSZXN1bWUoCiAgICAgICAgam9iSWQ6IFN0cmluZywKICAgICAgICBzdGF0dXM6IFN0cmluZyA9IEFpQWdlbnRKb2IuU1RBVFVTX1dBSVRJTkdfUkVTVU1FLAogICAgICAgIGVycm9yOiBTdHJpbmcgPSAiIiwKICAgICAgICBuZXh0UnVuQXQ6IExvbmcgPSAwTCwKICAgICAgICB1cGRhdGVkQXQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgKQp9Cg==
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import io.legado.app.data.entities.AiAgentJob
+import io.legado.app.data.entities.AiAgentSession
+import io.legado.app.data.entities.AiAgentTrace
+
+@Dao
+interface AiAgentDao {
+
+    @Query("SELECT * FROM ai_agent_sessions WHERE sessionId = :sessionId LIMIT 1")
+    fun session(sessionId: String): AiAgentSession?
+
+    @Query("SELECT * FROM ai_agent_jobs WHERE jobId = :jobId LIMIT 1")
+    fun job(jobId: String): AiAgentJob?
+
+    @Query(
+        """
+        SELECT * FROM ai_agent_jobs
+        WHERE status IN ('pending', 'running', 'waiting_resume')
+        ORDER BY updatedAt DESC
+        """
+    )
+    fun activeJobs(): List<AiAgentJob>
+
+    @Query(
+        """
+        SELECT * FROM ai_agent_jobs
+        WHERE status = 'running' AND leaseUntil > 0 AND leaseUntil < :now
+        ORDER BY updatedAt DESC
+        """
+    )
+    fun expiredRunningJobs(now: Long): List<AiAgentJob>
+
+    @Query("SELECT * FROM ai_agent_traces WHERE jobId = :jobId ORDER BY createdAt ASC")
+    fun traces(jobId: String): List<AiAgentTrace>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun upsertSession(session: AiAgentSession)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun upsertJob(job: AiAgentJob)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insertTrace(trace: AiAgentTrace)
+
+    @Query("UPDATE ai_agent_sessions SET status = :status, lastError = :error, updatedAt = :updatedAt WHERE sessionId = :sessionId")
+    fun updateSessionStatus(sessionId: String, status: String, error: String = "", updatedAt: Long = System.currentTimeMillis())
+
+    @Query("UPDATE ai_agent_jobs SET status = :status, error = :error, outputJson = :outputJson, leaseUntil = 0, updatedAt = :updatedAt WHERE jobId = :jobId")
+    fun finishJob(
+        jobId: String,
+        status: String,
+        error: String = "",
+        outputJson: String = "",
+        updatedAt: Long = System.currentTimeMillis()
+    )
+
+    @Query("UPDATE ai_agent_jobs SET status = :status, checkpointJson = :checkpointJson, leaseUntil = :leaseUntil, updatedAt = :updatedAt WHERE jobId = :jobId")
+    fun updateJobCheckpoint(
+        jobId: String,
+        status: String,
+        checkpointJson: String,
+        leaseUntil: Long,
+        updatedAt: Long = System.currentTimeMillis()
+    )
+
+    @Query(
+        """
+        UPDATE ai_agent_jobs
+        SET status = :status,
+            error = :error,
+            leaseUntil = 0,
+            nextRunAt = :nextRunAt,
+            retryCount = retryCount + 1,
+            updatedAt = :updatedAt
+        WHERE jobId = :jobId
+        """
+    )
+    fun markJobWaitingResume(
+        jobId: String,
+        status: String = AiAgentJob.STATUS_WAITING_RESUME,
+        error: String = "",
+        nextRunAt: Long = 0L,
+        updatedAt: Long = System.currentTimeMillis()
+    )
+}

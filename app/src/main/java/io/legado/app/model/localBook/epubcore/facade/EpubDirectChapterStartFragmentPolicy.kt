@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmludGVybmFsIG9iamVjdCBFcHViRGlyZWN0Q2hhcHRlclN0YXJ0RnJhZ21lbnRQb2xpY3kgewoKICAgIGZ1biByZXNvbHZlKAogICAgICAgIHJlcXVlc3RlZFVybDogU3RyaW5nLAogICAgICAgIHJlc29sdmVkVXJsOiBTdHJpbmcsCiAgICAgICAgcmVxdWVzdGVkSHJlZjogU3RyaW5nLAogICAgICAgIHJlc29sdmVkSHJlZjogU3RyaW5nLAogICAgICAgIHJlcXVlc3RlZEZyYWdtZW50OiBTdHJpbmc/LAogICAgICAgIG5vcm1hbGl6ZWRTdGFydEZyYWdtZW50SWQ6IFN0cmluZz8KICAgICk6IFN0cmluZz8gewogICAgICAgIHJldHVybiByZXF1ZXN0ZWRGcmFnbWVudAogICAgICAgICAgICA/LnRha2VJZiB7IHJlcXVlc3RlZFVybCAhPSByZXNvbHZlZFVybCAmJiByZXF1ZXN0ZWRIcmVmID09IHJlc29sdmVkSHJlZiB9CiAgICAgICAgICAgID86IG5vcm1hbGl6ZWRTdGFydEZyYWdtZW50SWQKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.facade
+
+internal object EpubDirectChapterStartFragmentPolicy {
+
+    fun resolve(
+        requestedUrl: String,
+        resolvedUrl: String,
+        requestedHref: String,
+        resolvedHref: String,
+        requestedFragment: String?,
+        normalizedStartFragmentId: String?
+    ): String? {
+        return requestedFragment
+            ?.takeIf { requestedUrl != resolvedUrl && requestedHref == resolvedHref }
+            ?: normalizedStartFragmentId
+    }
+}

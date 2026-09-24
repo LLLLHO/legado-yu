@@ -1,1 +1,83 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmltcG9ydCBvcmcuanVuaXQuQXNzdW1lLmFzc3VtZVRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLnRleHQuTGF5b3V0CmltcG9ydCBhbmRyb2lkLnRleHQuVGV4dFBhaW50CmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQuRXB1YkNvcmVMYXlvdXRDb25maWcKaW1wb3J0IGphdmEuaW8uRmlsZQoKY2xhc3MgRXB1YkN1cnJlbmN5UGVyZm9ybWFuY2VQcm9iZVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gbWVhc3VyZUN1cnJlbmN5V2FyU3RhZ2VzKCkgewogICAgICAgIHZhbCBmaWxlID0gRmlsZSgiQzovVXNlcnMvQWRtaW4vUGljdHVyZXMiKS5saXN0RmlsZXMoKQogICAgICAgICAgICA/LmZpcnN0T3JOdWxsIHsgaXQubmFtZS5lbmRzV2l0aCgiLmVwdWIiLCBpZ25vcmVDYXNlID0gdHJ1ZSkgJiYgaXQubmFtZS5jb250YWlucygi5oiY5LqJIikgfQogICAgICAgICAgICA/OiBGaWxlKCJDOi9Vc2Vycy9BZG1pbi9QaWN0dXJlcy9jdXJyZW5jeS13YXIuZXB1YiIpCiAgICAgICAgYXNzdW1lVHJ1ZShmaWxlLmlzRmlsZSkKICAgICAgICB2YWwgY2FjaGUgPSBGaWxlKCJidWlsZC90bXAvZXB1Yi1jdXJyZW5jeS1wZXJmb3JtYW5jZSIpLmFwcGx5IHsgbWtkaXJzKCkgfQogICAgICAgIHJlcGVhdCgyKSB7IHBhc3MgLT4KICAgICAgICAgICAgdmFyIGZhY2FkZTogRXB1YkNvcmVGYWNhZGU/ID0gbnVsbAogICAgICAgICAgICB2YWwgb3BlblN0YXJ0ID0gU3lzdGVtLm5hbm9UaW1lKCkKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIGZhY2FkZSA9IEVwdWJDb3JlRmFjYWRlLm9wZW4oCiAgICAgICAgICAgICAgICAgICAgZmlsZSA9IGZpbGUsCiAgICAgICAgICAgICAgICAgICAgYm9va1VybCA9ICJmaWxlOi8vJHtmaWxlLmFic29sdXRlUGF0aH0iLAogICAgICAgICAgICAgICAgICAgIGJvb2tDYWNoZURpciA9IGNhY2hlLAogICAgICAgICAgICAgICAgICAgIGJvb2tTaWduYXR1cmUgPSAiY3VycmVuY3ktcGVyZm9ybWFuY2UtJHBhc3MiCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB2YWwgb3Blbk1zID0gZWxhcHNlZE1zKG9wZW5TdGFydCkKICAgICAgICAgICAgICAgIHZhbCBjaGFwdGVyc1N0YXJ0ID0gU3lzdGVtLm5hbm9UaW1lKCkKICAgICAgICAgICAgICAgIHZhbCBjaGFwdGVycyA9IGZhY2FkZS5jaGFwdGVycygpCiAgICAgICAgICAgICAgICB2YWwgY2hhcHRlcnNNcyA9IGVsYXBzZWRNcyhjaGFwdGVyc1N0YXJ0KQogICAgICAgICAgICAgICAgdmFsIGNvdmVyU3RhcnQgPSBTeXN0ZW0ubmFub1RpbWUoKQogICAgICAgICAgICAgICAgdmFsIGNvdmVyID0gZmFjYWRlLmNvdmVyUmVzb3VyY2UoKQogICAgICAgICAgICAgICAgdmFsIGNvdmVyTXMgPSBlbGFwc2VkTXMoY292ZXJTdGFydCkKICAgICAgICAgICAgICAgIHZhbCBmaXJzdCA9IGNoYXB0ZXJzLmZpcnN0T3JOdWxsIHsgIWl0LnVybC5zdGFydHNXaXRoKCJza2lwOiIpIH0KICAgICAgICAgICAgICAgIHZhbCBjb25maWcgPSBFcHViQ29yZUxheW91dENvbmZpZygKICAgICAgICAgICAgICAgICAgICBwYWdlV2lkdGhQeCA9IDEwODAsCiAgICAgICAgICAgICAgICAgICAgcGFnZUhlaWdodFB4ID0gMTkyMCwKICAgICAgICAgICAgICAgICAgICB0ZXh0UGFpbnQgPSBvYmplY3QgOiBUZXh0UGFpbnQoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBnZXRDb2xvcigpOiBJbnQgPSBDb2xvci5CTEFDSwogICAgICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gZ2V0VGV4dFNpemUoKTogRmxvYXQgPSA0OGYKICAgICAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGdldExldHRlclNwYWNpbmcoKTogRmxvYXQgPSAwZgogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgYmFja2dyb3VuZENvbG9yID0gQ29sb3IuV0hJVEUsCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0aW9uQ29sb3IgPSAweDE0MDAwMDAwLAogICAgICAgICAgICAgICAgICAgIGFsaWdubWVudCA9IExheW91dC5BbGlnbm1lbnQuQUxJR05fTk9STUFMLAogICAgICAgICAgICAgICAgICAgIGxpbmVIZWlnaHRQeCA9IDU4ZgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgdmFsIGNhbmRpZGF0ZXMgPSBsaXN0T2ZOb3ROdWxsKAogICAgICAgICAgICAgICAgICAgIGNoYXB0ZXJzLmZpcnN0T3JOdWxsIHsgIWl0LnVybC5zdGFydHNXaXRoKCJza2lwOiIpIH0sCiAgICAgICAgICAgICAgICAgICAgY2hhcHRlcnMuZmlyc3RPck51bGwgeyBpdC51cmwuY29udGFpbnMoIiMiLCB0cnVlKSAmJiAhaXQudXJsLnN0YXJ0c1dpdGgoInNraXA6IikgfSwKICAgICAgICAgICAgICAgICAgICBjaGFwdGVycy5maXJzdE9yTnVsbCB7ICFpdC51cmwuc3RhcnRzV2l0aCgic2tpcDoiKSAmJiBpdC5pbmRleCA+IDEwMCB9LAogICAgICAgICAgICAgICAgICAgIGNoYXB0ZXJzLmZpcnN0T3JOdWxsIHsgIWl0LnVybC5zdGFydHNXaXRoKCJza2lwOiIpICYmIGl0LmluZGV4ID4gMzAwIH0KICAgICAgICAgICAgICAgICkuZGlzdGluY3RCeSB7IGl0LmluZGV4IH0KICAgICAgICAgICAgICAgIGNhbmRpZGF0ZXMuZm9yRWFjaCB7IGNhbmRpZGF0ZSAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBwcmVwU3RhcnQgPSBTeXN0ZW0ubmFub1RpbWUoKQogICAgICAgICAgICAgICAgICAgIHZhbCBwcmVwYXJlZCA9IGZhY2FkZS5wcmVwYXJlRGlyZWN0Q2hhcHRlcihjYW5kaWRhdGUsIGNvbmZpZykKICAgICAgICAgICAgICAgICAgICB2YWwgcHJlcE1zID0gZWxhcHNlZE1zKHByZXBTdGFydCkKICAgICAgICAgICAgICAgICAgICBwcmludGxuKAogICAgICAgICAgICAgICAgICAgICAgICAiQ1VSUkVOQ1lfUFJFUCBwYXNzPSRwYXNzIGluZGV4PSR7Y2FuZGlkYXRlLmluZGV4fSB1cmw9JHtjYW5kaWRhdGUudXJsLnRha2UoMTgwKX0gIiArCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAicHJlcE1zPSRwcmVwTXMgaHRtbENoYXJzPSR7cHJlcGFyZWQuaHRtbC5sZW5ndGh9IHBsYWluQ2hhcnM9JHtwcmVwYXJlZC5wbGFpblRleHQubGVuZ3RofSAiICsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJtb2RlPSR7cHJlcGFyZWQubGF5b3V0TW9kZX0gc3RhcnQ9JHtwcmVwYXJlZC5zdGFydEZyYWdtZW50SWR9IGVuZD0ke3ByZXBhcmVkLmVuZEZyYWdtZW50SWR9IgogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB2YWwgZHVtcCA9IEZpbGUoIm91dHB1dC9jdXJyZW5jeS1wcmVwYXJlZC0ke2NhbmRpZGF0ZS5pbmRleH0uaHRtbCIpCiAgICAgICAgICAgICAgICAgICAgZHVtcC5wYXJlbnRGaWxlPy5ta2RpcnMoKQogICAgICAgICAgICAgICAgICAgIGR1bXAud3JpdGVUZXh0KHByZXBhcmVkLmh0bWwpCiAgICAgICAgICAgICAgICAgICAgcHJpbnRsbigiQ1VSUkVOQ1lfRFVNUCBpbmRleD0ke2NhbmRpZGF0ZS5pbmRleH0gcGF0aD0ke2R1bXAuYWJzb2x1dGVQYXRofSIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBwcmludGxuKAogICAgICAgICAgICAgICAgICAgICJDVVJSRU5DWV9QRVJGIHBhc3M9JHBhc3Mgb3Blbk1zPSRvcGVuTXMgY2hhcHRlcnNNcz0kY2hhcHRlcnNNcyAiICsKICAgICAgICAgICAgICAgICAgICAgICAgImNoYXB0ZXJzPSR7Y2hhcHRlcnMuc2l6ZX0gY292ZXJNcz0kY292ZXJNcyBjb3ZlckJ5dGVzPSR7Y292ZXI/LmJ5dGVzPy5zaXplID86IDB9ICIgKwogICAgICAgICAgICAgICAgICAgICAgICAiZmlyc3Q9JHtmaXJzdD8udXJsfSIKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgIGZhY2FkZT8uY2xvc2UoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVsYXBzZWRNcyhzdGFydDogTG9uZyk6IExvbmcgPSAoU3lzdGVtLm5hbm9UaW1lKCkgLSBzdGFydCkgLyAxXzAwMF8wMDBMCn0K
+package io.legado.app.model.localBook.epubcore.facade
+
+import org.junit.Assume.assumeTrue
+import org.junit.Test
+import android.graphics.Color
+import android.text.Layout
+import android.text.TextPaint
+import io.legado.app.model.localBook.epubcore.layout.EpubCoreLayoutConfig
+import java.io.File
+
+class EpubCurrencyPerformanceProbeTest {
+
+    @Test
+    fun measureCurrencyWarStages() {
+        val file = File("C:/Users/Admin/Pictures").listFiles()
+            ?.firstOrNull { it.name.endsWith(".epub", ignoreCase = true) && it.name.contains("战争") }
+            ?: File("C:/Users/Admin/Pictures/currency-war.epub")
+        assumeTrue(file.isFile)
+        val cache = File("build/tmp/epub-currency-performance").apply { mkdirs() }
+        repeat(2) { pass ->
+            var facade: EpubCoreFacade? = null
+            val openStart = System.nanoTime()
+            try {
+                facade = EpubCoreFacade.open(
+                    file = file,
+                    bookUrl = "file://${file.absolutePath}",
+                    bookCacheDir = cache,
+                    bookSignature = "currency-performance-$pass"
+                )
+                val openMs = elapsedMs(openStart)
+                val chaptersStart = System.nanoTime()
+                val chapters = facade.chapters()
+                val chaptersMs = elapsedMs(chaptersStart)
+                val coverStart = System.nanoTime()
+                val cover = facade.coverResource()
+                val coverMs = elapsedMs(coverStart)
+                val first = chapters.firstOrNull { !it.url.startsWith("skip:") }
+                val config = EpubCoreLayoutConfig(
+                    pageWidthPx = 1080,
+                    pageHeightPx = 1920,
+                    textPaint = object : TextPaint() {
+                        override fun getColor(): Int = Color.BLACK
+                        override fun getTextSize(): Float = 48f
+                        override fun getLetterSpacing(): Float = 0f
+                    },
+                    backgroundColor = Color.WHITE,
+                    selectionColor = 0x14000000,
+                    alignment = Layout.Alignment.ALIGN_NORMAL,
+                    lineHeightPx = 58f
+                )
+                val candidates = listOfNotNull(
+                    chapters.firstOrNull { !it.url.startsWith("skip:") },
+                    chapters.firstOrNull { it.url.contains("#", true) && !it.url.startsWith("skip:") },
+                    chapters.firstOrNull { !it.url.startsWith("skip:") && it.index > 100 },
+                    chapters.firstOrNull { !it.url.startsWith("skip:") && it.index > 300 }
+                ).distinctBy { it.index }
+                candidates.forEach { candidate ->
+                    val prepStart = System.nanoTime()
+                    val prepared = facade.prepareDirectChapter(candidate, config)
+                    val prepMs = elapsedMs(prepStart)
+                    println(
+                        "CURRENCY_PREP pass=$pass index=${candidate.index} url=${candidate.url.take(180)} " +
+                            "prepMs=$prepMs htmlChars=${prepared.html.length} plainChars=${prepared.plainText.length} " +
+                            "mode=${prepared.layoutMode} start=${prepared.startFragmentId} end=${prepared.endFragmentId}"
+                    )
+                    val dump = File("output/currency-prepared-${candidate.index}.html")
+                    dump.parentFile?.mkdirs()
+                    dump.writeText(prepared.html)
+                    println("CURRENCY_DUMP index=${candidate.index} path=${dump.absolutePath}")
+                }
+                println(
+                    "CURRENCY_PERF pass=$pass openMs=$openMs chaptersMs=$chaptersMs " +
+                        "chapters=${chapters.size} coverMs=$coverMs coverBytes=${cover?.bytes?.size ?: 0} " +
+                        "first=${first?.url}"
+                )
+            } finally {
+                facade?.close()
+            }
+        }
+    }
+
+    private fun elapsedMs(start: Long): Long = (System.nanoTime() - start) / 1_000_000L
+}

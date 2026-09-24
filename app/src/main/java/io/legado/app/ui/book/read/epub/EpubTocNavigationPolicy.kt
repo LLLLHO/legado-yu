@@ -1,1 +1,31 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuYXJjaGl2ZS5FcHViUGF0aAoKaW50ZXJuYWwgb2JqZWN0IEVwdWJUb2NOYXZpZ2F0aW9uUG9saWN5IHsKCiAgICBkYXRhIGNsYXNzIFNlbGVjdGlvbigKICAgICAgICB2YWwgY2hhcHRlckluZGV4OiBJbnQsCiAgICAgICAgdmFsIGZyYWdtZW50SWQ6IFN0cmluZz8KICAgICkKCiAgICBmdW4gY2FuT3BlblBhcmVudChpc0VwdWI6IEJvb2xlYW4sIGlzVm9sdW1lOiBCb29sZWFuLCBjaGFwdGVyVXJsOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gaXNFcHViICYmIGlzVm9sdW1lICYmIGNoYXB0ZXJVcmwuaXNOb3RCbGFuaygpICYmICFjaGFwdGVyVXJsLnN0YXJ0c1dpdGgoInNraXA6IikKICAgIH0KCiAgICBmdW4gdGFyZ2V0RnJhZ21lbnRJZChjaGFwdGVyVXJsOiBTdHJpbmcsIHN0YXJ0RnJhZ21lbnRJZDogU3RyaW5nPyk6IFN0cmluZz8gewogICAgICAgIHJldHVybiBzdGFydEZyYWdtZW50SWQ/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgID86IEVwdWJQYXRoLmRlY29kZWRGcmFnbWVudChjaGFwdGVyVXJsKQogICAgfQoKICAgIGZ1biBzZWxlY3Rpb24oCiAgICAgICAgY2hhcHRlckluZGV4OiBJbnQsCiAgICAgICAgY2hhcHRlclVybDogU3RyaW5nLAogICAgICAgIHN0YXJ0RnJhZ21lbnRJZDogU3RyaW5nPwogICAgKTogU2VsZWN0aW9uIHsKICAgICAgICByZXR1cm4gU2VsZWN0aW9uKAogICAgICAgICAgICBjaGFwdGVySW5kZXggPSBjaGFwdGVySW5kZXgsCiAgICAgICAgICAgIGZyYWdtZW50SWQgPSB0YXJnZXRGcmFnbWVudElkKGNoYXB0ZXJVcmwsIHN0YXJ0RnJhZ21lbnRJZCkKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import io.legado.app.model.localBook.epubcore.archive.EpubPath
+
+internal object EpubTocNavigationPolicy {
+
+    data class Selection(
+        val chapterIndex: Int,
+        val fragmentId: String?
+    )
+
+    fun canOpenParent(isEpub: Boolean, isVolume: Boolean, chapterUrl: String): Boolean {
+        return isEpub && isVolume && chapterUrl.isNotBlank() && !chapterUrl.startsWith("skip:")
+    }
+
+    fun targetFragmentId(chapterUrl: String, startFragmentId: String?): String? {
+        return startFragmentId?.takeIf { it.isNotBlank() }
+            ?: EpubPath.decodedFragment(chapterUrl)
+    }
+
+    fun selection(
+        chapterIndex: Int,
+        chapterUrl: String,
+        startFragmentId: String?
+    ): Selection {
+        return Selection(
+            chapterIndex = chapterIndex,
+            fragmentId = targetFragmentId(chapterUrl, startFragmentId)
+        )
+    }
+}

@@ -1,1 +1,184 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLnV0aWwuQmFzZTY0CmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5hdG9taWMuQXRvbWljSW50ZWdlcgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRBcnJheUVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0Tm90RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5SdWxlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgb3JnLmp1bml0LnJ1bGVzLlRlbXBvcmFyeUZvbGRlcgoKY2xhc3MgTG90dGllRGVyaXZlZFJlc291cmNlQ2FjaGVUZXN0IHsKCiAgICBAZ2V0OlJ1bGUKICAgIHZhbCB0ZW1wb3JhcnlGb2xkZXIgPSBUZW1wb3JhcnlGb2xkZXIoKQoKICAgIEBUZXN0CiAgICBmdW4gZGVyaXZlc0V4YWN0UmVzb3VyY2VCeXRlc0FuZEtlZXBzT3JpZ2luYWxGYWxsYmFjaygpIHsKICAgICAgICB2YWwgYnl0ZXMgPSBwbmdCeXRlcyg2NCkKICAgICAgICB2YWwgc291cmNlID0gZGF0YVVybCgiaW1hZ2UvcG5nIiwgYnl0ZXMpCiAgICAgICAgdmFsIHJhdyA9IGxvdHRpZUpzb24oc291cmNlKQogICAgICAgIHZhbCBjb21waWxlciA9IGNvbXBpbGVyKCkKCiAgICAgICAgdmFsIHByZXBhcmVkID0gY29tcGlsZXIucHJlcGFyZShyYXcpCgogICAgICAgIGFzc2VydFRydWUocHJlcGFyZWQuZGVyaXZlZCkKICAgICAgICBhc3NlcnROb3RFcXVhbHMocmF3LCBwcmVwYXJlZC5qc29uKQogICAgICAgIGFzc2VydEVxdWFscygxLCBwcmVwYXJlZC5mYWxsYmFja0Fzc2V0cy5zaXplKQogICAgICAgIHZhbCAoYWxpYXMsIGZhbGxiYWNrKSA9IHByZXBhcmVkLmZhbGxiYWNrQXNzZXRzLmVudHJpZXMuc2luZ2xlKCkKICAgICAgICBhc3NlcnRFcXVhbHMoc291cmNlLCBmYWxsYmFjaykKICAgICAgICBhc3NlcnRUcnVlKGFsaWFzLnN0YXJ0c1dpdGgoTG90dGllRGVyaXZlZFJlc291cmNlQ29tcGlsZXIuUkVTT1VSQ0VfUFJFRklYKSkKICAgICAgICBhc3NlcnRUcnVlKHByZXBhcmVkLmpzb24uY29udGFpbnMoIlwicFwiOlwiJGFsaWFzXCIiKSkKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhieXRlcywgY29tcGlsZXIucmVzb3VyY2VGaWxlKGFsaWFzKSEhLnJlYWRCeXRlcygpKQogICAgICAgIGFzc2VydFRydWUocmF3LmNvbnRhaW5zKHNvdXJjZSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBkdXBsaWNhdGVBc3NldHNTaGFyZU9uZUZhbGxiYWNrQW5kUmVtYWluUHJlc2VudEluRGVyaXZlZEpzb24oKSB7CiAgICAgICAgdmFsIHNvdXJjZSA9IGRhdGFVcmwoImltYWdlL3BuZyIsIHBuZ0J5dGVzKDQ4KSkKICAgICAgICB2YWwgcmF3ID0gbG90dGllSnNvbihzb3VyY2UsIHNvdXJjZSkKCiAgICAgICAgdmFsIHByZXBhcmVkID0gY29tcGlsZXIoKS5wcmVwYXJlKHJhdykKCiAgICAgICAgYXNzZXJ0VHJ1ZShwcmVwYXJlZC5kZXJpdmVkKQogICAgICAgIGFzc2VydEVxdWFscygxLCBwcmVwYXJlZC5mYWxsYmFja0Fzc2V0cy5zaXplKQogICAgICAgIHZhbCBhbGlhcyA9IHByZXBhcmVkLmZhbGxiYWNrQXNzZXRzLmtleXMuc2luZ2xlKCkKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgUmVnZXgoUmVnZXguZXNjYXBlKGFsaWFzKSkuZmluZEFsbChwcmVwYXJlZC5qc29uKS5jb3VudCgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gd2FybURpc2tDYWNoZURvZXNOb3REZWNvZGVFbWJlZGRlZEJhc2U2NEFnYWluKCkgewogICAgICAgIHZhbCBkZWNvZGVDYWxscyA9IEF0b21pY0ludGVnZXIoKQogICAgICAgIHZhbCBzb3VyY2UgPSBkYXRhVXJsKCJpbWFnZS9wbmciLCBwbmdCeXRlcyg5NikpCiAgICAgICAgdmFsIHJhdyA9IGxvdHRpZUpzb24oc291cmNlKQogICAgICAgIHZhbCByb290ID0gdGVtcG9yYXJ5Rm9sZGVyLm5ld0ZvbGRlcigiY2FjaGUiKQogICAgICAgIHZhbCBmaXJzdCA9IGNvbXBpbGVyKHJvb3QpIHsgdmFsdWUgLT4KICAgICAgICAgICAgZGVjb2RlQ2FsbHMuaW5jcmVtZW50QW5kR2V0KCkKICAgICAgICAgICAgZGVjb2RlRGF0YVVybCh2YWx1ZSkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0VHJ1ZShmaXJzdC5wcmVwYXJlKHJhdykuZGVyaXZlZCkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgZGVjb2RlQ2FsbHMuZ2V0KCkpCgogICAgICAgIHZhbCBzZWNvbmQgPSBjb21waWxlcihyb290KSB7IHZhbHVlIC0+CiAgICAgICAgICAgIGRlY29kZUNhbGxzLmluY3JlbWVudEFuZEdldCgpCiAgICAgICAgICAgIGRlY29kZURhdGFVcmwodmFsdWUpCiAgICAgICAgfQogICAgICAgIHZhbCBwcmVwYXJlZCA9IHNlY29uZC5wcmVwYXJlKHJhdykKCiAgICAgICAgYXNzZXJ0VHJ1ZShwcmVwYXJlZC5kZXJpdmVkKQogICAgICAgIGFzc2VydEVxdWFscygxLCBkZWNvZGVDYWxscy5nZXQoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIG1pc3NpbmdSZXNvdXJjZUlzUmVidWlsdFdpdGhvdXRDaGFuZ2luZ0Rlcml2ZWREb2N1bWVudCgpIHsKICAgICAgICB2YWwgc291cmNlID0gZGF0YVVybCgiaW1hZ2UvcG5nIiwgcG5nQnl0ZXMoNzIpKQogICAgICAgIHZhbCByYXcgPSBsb3R0aWVKc29uKHNvdXJjZSkKICAgICAgICB2YWwgcm9vdCA9IHRlbXBvcmFyeUZvbGRlci5uZXdGb2xkZXIoImNhY2hlIikKICAgICAgICB2YWwgZmlyc3QgPSBjb21waWxlcihyb290KS5wcmVwYXJlKHJhdykKICAgICAgICB2YWwgYWxpYXMgPSBmaXJzdC5mYWxsYmFja0Fzc2V0cy5rZXlzLnNpbmdsZSgpCiAgICAgICAgdmFsIGZpbGUgPSBjb21waWxlcihyb290KS5yZXNvdXJjZUZpbGUoYWxpYXMpISEKICAgICAgICBhc3NlcnRUcnVlKGZpbGUuZGVsZXRlKCkpCgogICAgICAgIHZhbCBzZWNvbmQgPSBjb21waWxlcihyb290KS5wcmVwYXJlKHJhdykKCiAgICAgICAgYXNzZXJ0VHJ1ZShzZWNvbmQuZGVyaXZlZCkKICAgICAgICBhc3NlcnRFcXVhbHMoZmlyc3QuanNvbiwgc2Vjb25kLmpzb24pCiAgICAgICAgYXNzZXJ0VHJ1ZShmaWxlLmlzRmlsZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlc291cmNlV3JpdGVGYWlsdXJlU3RpbGxSZXR1cm5zU2VsZkNvbnRhaW5lZEZhbGxiYWNrKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSBkYXRhVXJsKCJpbWFnZS9wbmciLCBwbmdCeXRlcyg0MCkpCiAgICAgICAgdmFsIHJhdyA9IGxvdHRpZUpzb24oc291cmNlKQogICAgICAgIHZhbCBjb21waWxlciA9IExvdHRpZURlcml2ZWRSZXNvdXJjZUNvbXBpbGVyKAogICAgICAgICAgICBjYWNoZVJvb3QgPSB0ZW1wb3JhcnlGb2xkZXIubmV3Rm9sZGVyKCJjYWNoZSIpLAogICAgICAgICAgICBkZWNvZGVEYXRhVXJsID0gOjpkZWNvZGVEYXRhVXJsLAogICAgICAgICAgICB2YWxpZGF0ZURvY3VtZW50ID0gOjpoYXNMYXllcnMsCiAgICAgICAgICAgIHdyaXRlUmVzb3VyY2UgPSB7IF8sIF8gLT4gZXJyb3IoImluamVjdGVkIHdyaXRlIGZhaWx1cmUiKSB9CiAgICAgICAgKQoKICAgICAgICB2YWwgcHJlcGFyZWQgPSBjb21waWxlci5wcmVwYXJlKHJhdykKCiAgICAgICAgYXNzZXJ0VHJ1ZShwcmVwYXJlZC5kZXJpdmVkKQogICAgICAgIHZhbCBhbGlhcyA9IHByZXBhcmVkLmZhbGxiYWNrQXNzZXRzLmtleXMuc2luZ2xlKCkKICAgICAgICBhc3NlcnRFcXVhbHMoc291cmNlLCBwcmVwYXJlZC5mYWxsYmFja0Fzc2V0c1thbGlhc10pCiAgICAgICAgYXNzZXJ0RmFsc2UoY29tcGlsZXIucmVzb3VyY2VGaWxlKGFsaWFzKSEhLmV4aXN0cygpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gY29ycnVwdENhY2hlZERvY3VtZW50SXNSZWplY3RlZEFuZFJlcGxhY2VkKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSBkYXRhVXJsKCJpbWFnZS9wbmciLCBwbmdCeXRlcyg1NikpCiAgICAgICAgdmFsIHJhdyA9IGxvdHRpZUpzb24oc291cmNlKQogICAgICAgIHZhbCByb290ID0gdGVtcG9yYXJ5Rm9sZGVyLm5ld0ZvbGRlcigiY2FjaGUiKQogICAgICAgIHZhbCBmaXJzdENvbXBpbGVyID0gY29tcGlsZXIocm9vdCkKICAgICAgICB2YWwgZmlyc3QgPSBmaXJzdENvbXBpbGVyLnByZXBhcmUocmF3KQogICAgICAgIHZhbCBkb2N1bWVudCA9IEZpbGUoRmlsZShyb290LCAiZG9jdW1lbnRzIiksICIke2lvLmxlZ2Fkby5hcHAudXRpbHMuVXRmOFNoYTI1Ni5kaWdlc3RIZXgocmF3KX0uanNvbiIpCiAgICAgICAgZG9jdW1lbnQud3JpdGVUZXh0KCIiInsiYXNzZXRzIjpbeyJwIjoiJHtMb3R0aWVEZXJpdmVkUmVzb3VyY2VDb21waWxlci5SRVNPVVJDRV9QUkVGSVh9JHsiMCIucmVwZWF0KDY0KX0ucG5nIn1dLCJsYXllcnMiOlt7fV19IiIiKQoKICAgICAgICB2YWwgcmVwYWlyZWQgPSBjb21waWxlcihyb290KS5wcmVwYXJlKHJhdykKCiAgICAgICAgYXNzZXJ0VHJ1ZShyZXBhaXJlZC5kZXJpdmVkKQogICAgICAgIGFzc2VydEVxdWFscyhmaXJzdC5qc29uLCByZXBhaXJlZC5qc29uKQogICAgICAgIGFzc2VydEVxdWFscyhmaXJzdC5qc29uLCBkb2N1bWVudC5yZWFkVGV4dCgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gbWFsZm9ybWVkQW5kT3ZlcnNpemVkSW5wdXRzQWx3YXlzVXNlT3JpZ2luYWxEb2N1bWVudCgpIHsKICAgICAgICBsaXN0T2YoIiIsICJub3QganNvbiIsICJ7XCJsYXllcnNcIjpbXX0iKS5mb3JFYWNoIHsgcmF3IC0+CiAgICAgICAgICAgIHZhbCBwcmVwYXJlZCA9IGNvbXBpbGVyKCkucHJlcGFyZShyYXcpCiAgICAgICAgICAgIGFzc2VydEZhbHNlKHByZXBhcmVkLmRlcml2ZWQpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyhyYXcsIHByZXBhcmVkLmpzb24pCiAgICAgICAgICAgIGFzc2VydFRydWUocHJlcGFyZWQuZmFsbGJhY2tBc3NldHMuaXNFbXB0eSgpKQogICAgICAgIH0KICAgICAgICB2YWwgb3ZlcnNpemVkID0gIngiLnJlcGVhdCgyICogMTAyNCAqIDEwMjQgKyAxKQogICAgICAgIHZhbCBwcmVwYXJlZCA9IGNvbXBpbGVyKCkucHJlcGFyZShvdmVyc2l6ZWQpCiAgICAgICAgYXNzZXJ0RmFsc2UocHJlcGFyZWQuZGVyaXZlZCkKICAgICAgICBhc3NlcnRFcXVhbHMob3ZlcnNpemVkLCBwcmVwYXJlZC5qc29uKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYWxpYXNlc0Nhbm5vdEVzY2FwZURlZGljYXRlZFJlc291cmNlRGlyZWN0b3J5KCkgewogICAgICAgIHZhbCBjb21waWxlciA9IGNvbXBpbGVyKCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKG51bGwsIGNvbXBpbGVyLnJlc291cmNlRmlsZSgiLi4vb3V0c2lkZS5wbmciKSkKICAgICAgICBhc3NlcnRFcXVhbHMobnVsbCwgY29tcGlsZXIucmVzb3VyY2VGaWxlKExvdHRpZURlcml2ZWRSZXNvdXJjZUNvbXBpbGVyLlJFU09VUkNFX1BSRUZJWCArICIuLi9vdXRzaWRlLnBuZyIpKQogICAgICAgIGFzc2VydEVxdWFscyhudWxsLCBjb21waWxlci5yZXNvdXJjZUZpbGUoTG90dGllRGVyaXZlZFJlc291cmNlQ29tcGlsZXIuUkVTT1VSQ0VfUFJFRklYICsgImEiLnJlcGVhdCg2MykgKyAiLnBuZyIpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvbXBpbGVyKAogICAgICAgIHJvb3Q6IEZpbGUgPSB0ZW1wb3JhcnlGb2xkZXIubmV3Rm9sZGVyKCksCiAgICAgICAgZGVjb2RlcjogKFN0cmluZykgLT4gQnl0ZUFycmF5PyA9IDo6ZGVjb2RlRGF0YVVybAogICAgKSA9IExvdHRpZURlcml2ZWRSZXNvdXJjZUNvbXBpbGVyKAogICAgICAgIGNhY2hlUm9vdCA9IHJvb3QsCiAgICAgICAgZGVjb2RlRGF0YVVybCA9IGRlY29kZXIsCiAgICAgICAgdmFsaWRhdGVEb2N1bWVudCA9IDo6aGFzTGF5ZXJzCiAgICApCgogICAgcHJpdmF0ZSBmdW4gbG90dGllSnNvbih2YXJhcmcgc291cmNlczogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgYXNzZXRzID0gc291cmNlcy5tYXBJbmRleGVkIHsgaW5kZXgsIHNvdXJjZSAtPgogICAgICAgICAgICAiIiJ7ImlkIjoiaW1hZ2VfJGluZGV4IiwidyI6MiwiaCI6MiwidSI6ImltYWdlcy8iLCJwIjoiJHNvdXJjZSIsImUiOjF9IiIiCiAgICAgICAgfS5qb2luVG9TdHJpbmcoIiwiKQogICAgICAgIHJldHVybiAiIiJ7InYiOiI1LjcuMCIsInciOjIsImgiOjIsImFzc2V0cyI6WyRhc3NldHNdLCJsYXllcnMiOlt7fV0sInVua25vd24iOnsia2VwdCI6dHJ1ZX19IiIiCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGF0YVVybChtaW1lOiBTdHJpbmcsIGJ5dGVzOiBCeXRlQXJyYXkpOiBTdHJpbmcgewogICAgICAgIHJldHVybiAiZGF0YTokbWltZTtiYXNlNjQsIiArIEJhc2U2NC5nZXRFbmNvZGVyKCkuZW5jb2RlVG9TdHJpbmcoYnl0ZXMpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVjb2RlRGF0YVVybCh2YWx1ZTogU3RyaW5nKTogQnl0ZUFycmF5PyB7CiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsgQmFzZTY0LmdldERlY29kZXIoKS5kZWNvZGUodmFsdWUuc3Vic3RyaW5nQWZ0ZXIoJywnKSkgfS5nZXRPck51bGwoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGhhc0xheWVycyhqc29uOiBTdHJpbmcpOiBCb29sZWFuID0ganNvbi5jb250YWlucygiXCJsYXllcnNcIiIpCgogICAgcHJpdmF0ZSBmdW4gcG5nQnl0ZXMoc2l6ZTogSW50KTogQnl0ZUFycmF5IHsKICAgICAgICByZXR1cm4gQnl0ZUFycmF5KHNpemUuY29lcmNlQXRMZWFzdCg4KSkgeyBpbmRleCAtPiBpbmRleC50b0J5dGUoKSB9LmFwcGx5IHsKICAgICAgICAgICAgYnl0ZUFycmF5T2YoMHg4OS50b0J5dGUoKSwgMHg1MCwgMHg0RSwgMHg0NywgMHgwRCwgMHgwQSwgMHgxQSwgMHgwQSkKICAgICAgICAgICAgICAgIC5jb3B5SW50byh0aGlzKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.help.config
+
+import java.io.File
+import java.util.Base64
+import java.util.concurrent.atomic.AtomicInteger
+import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotEquals
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+
+class LottieDerivedResourceCacheTest {
+
+    @get:Rule
+    val temporaryFolder = TemporaryFolder()
+
+    @Test
+    fun derivesExactResourceBytesAndKeepsOriginalFallback() {
+        val bytes = pngBytes(64)
+        val source = dataUrl("image/png", bytes)
+        val raw = lottieJson(source)
+        val compiler = compiler()
+
+        val prepared = compiler.prepare(raw)
+
+        assertTrue(prepared.derived)
+        assertNotEquals(raw, prepared.json)
+        assertEquals(1, prepared.fallbackAssets.size)
+        val (alias, fallback) = prepared.fallbackAssets.entries.single()
+        assertEquals(source, fallback)
+        assertTrue(alias.startsWith(LottieDerivedResourceCompiler.RESOURCE_PREFIX))
+        assertTrue(prepared.json.contains("\"p\":\"$alias\""))
+        assertArrayEquals(bytes, compiler.resourceFile(alias)!!.readBytes())
+        assertTrue(raw.contains(source))
+    }
+
+    @Test
+    fun duplicateAssetsShareOneFallbackAndRemainPresentInDerivedJson() {
+        val source = dataUrl("image/png", pngBytes(48))
+        val raw = lottieJson(source, source)
+
+        val prepared = compiler().prepare(raw)
+
+        assertTrue(prepared.derived)
+        assertEquals(1, prepared.fallbackAssets.size)
+        val alias = prepared.fallbackAssets.keys.single()
+        assertEquals(2, Regex(Regex.escape(alias)).findAll(prepared.json).count())
+    }
+
+    @Test
+    fun warmDiskCacheDoesNotDecodeEmbeddedBase64Again() {
+        val decodeCalls = AtomicInteger()
+        val source = dataUrl("image/png", pngBytes(96))
+        val raw = lottieJson(source)
+        val root = temporaryFolder.newFolder("cache")
+        val first = compiler(root) { value ->
+            decodeCalls.incrementAndGet()
+            decodeDataUrl(value)
+        }
+        assertTrue(first.prepare(raw).derived)
+        assertEquals(1, decodeCalls.get())
+
+        val second = compiler(root) { value ->
+            decodeCalls.incrementAndGet()
+            decodeDataUrl(value)
+        }
+        val prepared = second.prepare(raw)
+
+        assertTrue(prepared.derived)
+        assertEquals(1, decodeCalls.get())
+    }
+
+    @Test
+    fun missingResourceIsRebuiltWithoutChangingDerivedDocument() {
+        val source = dataUrl("image/png", pngBytes(72))
+        val raw = lottieJson(source)
+        val root = temporaryFolder.newFolder("cache")
+        val first = compiler(root).prepare(raw)
+        val alias = first.fallbackAssets.keys.single()
+        val file = compiler(root).resourceFile(alias)!!
+        assertTrue(file.delete())
+
+        val second = compiler(root).prepare(raw)
+
+        assertTrue(second.derived)
+        assertEquals(first.json, second.json)
+        assertTrue(file.isFile)
+    }
+
+    @Test
+    fun resourceWriteFailureStillReturnsSelfContainedFallback() {
+        val source = dataUrl("image/png", pngBytes(40))
+        val raw = lottieJson(source)
+        val compiler = LottieDerivedResourceCompiler(
+            cacheRoot = temporaryFolder.newFolder("cache"),
+            decodeDataUrl = ::decodeDataUrl,
+            validateDocument = ::hasLayers,
+            writeResource = { _, _ -> error("injected write failure") }
+        )
+
+        val prepared = compiler.prepare(raw)
+
+        assertTrue(prepared.derived)
+        val alias = prepared.fallbackAssets.keys.single()
+        assertEquals(source, prepared.fallbackAssets[alias])
+        assertFalse(compiler.resourceFile(alias)!!.exists())
+    }
+
+    @Test
+    fun corruptCachedDocumentIsRejectedAndReplaced() {
+        val source = dataUrl("image/png", pngBytes(56))
+        val raw = lottieJson(source)
+        val root = temporaryFolder.newFolder("cache")
+        val firstCompiler = compiler(root)
+        val first = firstCompiler.prepare(raw)
+        val document = File(File(root, "documents"), "${io.legado.app.utils.Utf8Sha256.digestHex(raw)}.json")
+        document.writeText("""{"assets":[{"p":"${LottieDerivedResourceCompiler.RESOURCE_PREFIX}${"0".repeat(64)}.png"}],"layers":[{}]}""")
+
+        val repaired = compiler(root).prepare(raw)
+
+        assertTrue(repaired.derived)
+        assertEquals(first.json, repaired.json)
+        assertEquals(first.json, document.readText())
+    }
+
+    @Test
+    fun malformedAndOversizedInputsAlwaysUseOriginalDocument() {
+        listOf("", "not json", "{\"layers\":[]}").forEach { raw ->
+            val prepared = compiler().prepare(raw)
+            assertFalse(prepared.derived)
+            assertEquals(raw, prepared.json)
+            assertTrue(prepared.fallbackAssets.isEmpty())
+        }
+        val oversized = "x".repeat(2 * 1024 * 1024 + 1)
+        val prepared = compiler().prepare(oversized)
+        assertFalse(prepared.derived)
+        assertEquals(oversized, prepared.json)
+    }
+
+    @Test
+    fun aliasesCannotEscapeDedicatedResourceDirectory() {
+        val compiler = compiler()
+
+        assertEquals(null, compiler.resourceFile("../outside.png"))
+        assertEquals(null, compiler.resourceFile(LottieDerivedResourceCompiler.RESOURCE_PREFIX + "../outside.png"))
+        assertEquals(null, compiler.resourceFile(LottieDerivedResourceCompiler.RESOURCE_PREFIX + "a".repeat(63) + ".png"))
+    }
+
+    private fun compiler(
+        root: File = temporaryFolder.newFolder(),
+        decoder: (String) -> ByteArray? = ::decodeDataUrl
+    ) = LottieDerivedResourceCompiler(
+        cacheRoot = root,
+        decodeDataUrl = decoder,
+        validateDocument = ::hasLayers
+    )
+
+    private fun lottieJson(vararg sources: String): String {
+        val assets = sources.mapIndexed { index, source ->
+            """{"id":"image_$index","w":2,"h":2,"u":"images/","p":"$source","e":1}"""
+        }.joinToString(",")
+        return """{"v":"5.7.0","w":2,"h":2,"assets":[$assets],"layers":[{}],"unknown":{"kept":true}}"""
+    }
+
+    private fun dataUrl(mime: String, bytes: ByteArray): String {
+        return "data:$mime;base64," + Base64.getEncoder().encodeToString(bytes)
+    }
+
+    private fun decodeDataUrl(value: String): ByteArray? {
+        return runCatching { Base64.getDecoder().decode(value.substringAfter(',')) }.getOrNull()
+    }
+
+    private fun hasLayers(json: String): Boolean = json.contains("\"layers\"")
+
+    private fun pngBytes(size: Int): ByteArray {
+        return ByteArray(size.coerceAtLeast(8)) { index -> index.toByte() }.apply {
+            byteArrayOf(0x89.toByte(), 0x50, 0x4E, 0x47, 0x0D, 0x0A, 0x1A, 0x0A)
+                .copyInto(this)
+        }
+    }
+}

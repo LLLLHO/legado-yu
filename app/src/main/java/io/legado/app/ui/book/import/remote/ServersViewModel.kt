@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW1wb3J0LnJlbW90ZQoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVZpZXdNb2RlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuU2VydmVyCgpjbGFzcyBTZXJ2ZXJzVmlld01vZGVsKGFwcGxpY2F0aW9uOiBBcHBsaWNhdGlvbik6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKCgogICAgZnVuIGRlbGV0ZShzZXJ2ZXI6IFNlcnZlcikgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBhcHBEYi5zZXJ2ZXJEYW8uZGVsZXRlKHNlcnZlcikKICAgICAgICB9CiAgICB9Cgp9
+package io.legado.app.ui.book.import.remote
+
+import android.app.Application
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Server
+
+class ServersViewModel(application: Application): BaseViewModel(application) {
+
+
+    fun delete(server: Server) {
+        execute {
+            appDb.serverDao.delete(server)
+        }
+    }
+
+}

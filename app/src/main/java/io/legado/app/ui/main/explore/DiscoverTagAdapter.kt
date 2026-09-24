@@ -1,1 +1,21 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4uZXhwbG9yZQoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5ydWxlLkV4cGxvcmVLaW5kCgpkYXRhIGNsYXNzIERpc2NvdmVyVGFnSXRlbSgKICAgIHZhbCBraW5kOiBFeHBsb3JlS2luZCwKICAgIHZhbCB0ZXh0OiBTdHJpbmcsCiAgICB2YWwgcm9sZTogUm9sZSwKICAgIHZhbCBncm91cDogU3RyaW5nPyA9IG51bGwsCikgewogICAgZW51bSBjbGFzcyBSb2xlIHsKICAgICAgICBVcmxUYWcsCiAgICAgICAgR2xvYmFsU2VsZWN0LAogICAgICAgIFRvZ2dsZSwKICAgICAgICBBY3Rpb25CdXR0b24sCiAgICAgICAgU2NyaXB0VXJsCiAgICB9CgogICAgdmFsIGlzQnV0dG9uOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSByb2xlID09IFJvbGUuQWN0aW9uQnV0dG9uIHx8IHJvbGUgPT0gUm9sZS5TY3JpcHRVcmwgfHwgcm9sZSA9PSBSb2xlLlRvZ2dsZQp9Cg==
+package io.legado.app.ui.main.explore
+
+import io.legado.app.data.entities.rule.ExploreKind
+
+data class DiscoverTagItem(
+    val kind: ExploreKind,
+    val text: String,
+    val role: Role,
+    val group: String? = null,
+) {
+    enum class Role {
+        UrlTag,
+        GlobalSelect,
+        Toggle,
+        ActionButton,
+        ScriptUrl
+    }
+
+    val isButton: Boolean
+        get() = role == Role.ActionButton || role == Role.ScriptUrl || role == Role.Toggle
+}

@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YkRpcmVjdEFjdGl2YXRpb25HYXRlVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBzdGFsZUNhbGxiYWNrQ2Fubm90Q29tbWl0TmV3QWN0aXZhdGlvbigpIHsKICAgICAgICB2YWwgZ2F0ZSA9IEVwdWJEaXJlY3RBY3RpdmF0aW9uR2F0ZSgpCgogICAgICAgIGFzc2VydFRydWUoZ2F0ZS5iZWdpbigxTCkpCiAgICAgICAgZ2F0ZS5jbGVhcigpCiAgICAgICAgYXNzZXJ0VHJ1ZShnYXRlLmJlZ2luKDJMKSkKICAgICAgICBhc3NlcnRGYWxzZShnYXRlLmNvbXBsZXRlKDFMKSkKICAgICAgICBhc3NlcnRUcnVlKGdhdGUuY29tcGxldGUoMkwpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gZHVwbGljYXRlUmVhZHlDYWxsYmFja0Nhbm5vdFN0YXJ0U2Vjb25kQ29tbWl0KCkgewogICAgICAgIHZhbCBnYXRlID0gRXB1YkRpcmVjdEFjdGl2YXRpb25HYXRlKCkKCiAgICAgICAgYXNzZXJ0VHJ1ZShnYXRlLmJlZ2luKDdMKSkKICAgICAgICBhc3NlcnRGYWxzZShnYXRlLmJlZ2luKDdMKSkKICAgICAgICBhc3NlcnRUcnVlKGdhdGUuY2FuY2VsKDdMKSkKICAgICAgICBhc3NlcnRGYWxzZShnYXRlLmNvbXBsZXRlKDdMKSkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectActivationGateTest {
+
+    @Test
+    fun staleCallbackCannotCommitNewActivation() {
+        val gate = EpubDirectActivationGate()
+
+        assertTrue(gate.begin(1L))
+        gate.clear()
+        assertTrue(gate.begin(2L))
+        assertFalse(gate.complete(1L))
+        assertTrue(gate.complete(2L))
+    }
+
+    @Test
+    fun duplicateReadyCallbackCannotStartSecondCommit() {
+        val gate = EpubDirectActivationGate()
+
+        assertTrue(gate.begin(7L))
+        assertFalse(gate.begin(7L))
+        assertTrue(gate.cancel(7L))
+        assertFalse(gate.complete(7L))
+    }
+}

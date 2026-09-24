@@ -1,1 +1,6 @@
-Wyoue2pzLGpzeCxtanMsY2pzLHRzLHRzeCxtdHMsY3RzLHZ1ZX1dCmNoYXJzZXQgPSB1dGYtOAppbmRlbnRfc2l6ZSA9IDIKaW5kZW50X3N0eWxlID0gc3BhY2UKaW5zZXJ0X2ZpbmFsX25ld2xpbmUgPSB0cnVlCnRyaW1fdHJhaWxpbmdfd2hpdGVzcGFjZSA9IHRydWUK
+[*.{js,jsx,mjs,cjs,ts,tsx,mts,cts,vue}]
+charset = utf-8
+indent_size = 2
+indent_style = space
+insert_final_newline = true
+trim_trailing_whitespace = true

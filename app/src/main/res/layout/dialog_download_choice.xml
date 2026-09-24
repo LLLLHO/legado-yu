@@ -1,1 +1,83 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPExpbmVhckxheW91dCB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICB4bWxuczp0b29scz0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vdG9vbHMiCiAgICBhbmRyb2lkOmlkPSJAK2lkL2xsX2NvbnRlbnQiCiAgICBhbmRyb2lkOmxheW91dF93aWR0aD0ibWF0Y2hfcGFyZW50IgogICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiCiAgICBhbmRyb2lkOmdyYXZpdHk9ImNlbnRlciIKICAgIGFuZHJvaWQ6b3JpZW50YXRpb249Imhvcml6b250YWwiCiAgICBhbmRyb2lkOnBhZGRpbmc9IjE2ZHAiPgoKICAgIDxWaWV3CiAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IjBkcCIKICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IjBkcCIKICAgICAgICBhbmRyb2lkOmxheW91dF93ZWlnaHQ9IjEiIC8+CgogICAgPFRleHRWaWV3CiAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IndyYXBfY29udGVudCIKICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCIKICAgICAgICBhbmRyb2lkOmxheW91dF9ncmF2aXR5PSJjZW50ZXJfdmVydGljYWwiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfbWFyZ2luUmlnaHQ9IjVkcCIKICAgICAgICBhbmRyb2lkOnRleHQ9IkBzdHJpbmcvY2hhcHRlciIKICAgICAgICBhbmRyb2lkOnRleHRDb2xvcj0iQGNvbG9yL3ByaW1hcnlUZXh0IgogICAgICAgIGFuZHJvaWQ6dGV4dFNpemU9IjE2c3AiCiAgICAgICAgdG9vbHM6aWdub3JlPSJSdGxIYXJkY29kZWQiIC8+CgogICAgPEVkaXRUZXh0CiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9lZGl0X3N0YXJ0IgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJ3cmFwX2NvbnRlbnQiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfZ3Jhdml0eT0iY2VudGVyX3ZlcnRpY2FsIgogICAgICAgIGFuZHJvaWQ6YmFja2dyb3VuZD0iQGRyYXdhYmxlL2JnX2VkaXQiCiAgICAgICAgYW5kcm9pZDpoaW50PSJAc3RyaW5nL3N0YXJ0IgogICAgICAgIGFuZHJvaWQ6aW1wb3J0YW50Rm9yQXV0b2ZpbGw9Im5vIgogICAgICAgIGFuZHJvaWQ6aW5wdXRUeXBlPSJudW1iZXIiCiAgICAgICAgYW5kcm9pZDpsaW5lcz0iMSIKICAgICAgICBhbmRyb2lkOm1heExlbmd0aD0iNSIKICAgICAgICBhbmRyb2lkOm1pbldpZHRoPSI2MGRwIgogICAgICAgIGFuZHJvaWQ6cGFkZGluZ0xlZnQ9IjVkcCIKICAgICAgICBhbmRyb2lkOnBhZGRpbmdUb3A9IjRkcCIKICAgICAgICBhbmRyb2lkOnBhZGRpbmdSaWdodD0iNWRwIgogICAgICAgIGFuZHJvaWQ6cGFkZGluZ0JvdHRvbT0iNGRwIgogICAgICAgIGFuZHJvaWQ6dGV4dENvbG9yPSJAY29sb3IvcHJpbWFyeVRleHQiCiAgICAgICAgYW5kcm9pZDp0ZXh0Q3Vyc29yRHJhd2FibGU9IkBkcmF3YWJsZS9zaGFwZV90ZXh0X2N1cnNvciIKICAgICAgICBhbmRyb2lkOnRleHRTaXplPSIxNHNwIgogICAgICAgIHRvb2xzOmlnbm9yZT0iVG91Y2hUYXJnZXRTaXplQ2hlY2ssVGV4dENvbnRyYXN0Q2hlY2siIC8+CgogICAgPFRleHRWaWV3CiAgICAgICAgYW5kcm9pZDpsYXlvdXRfd2lkdGg9IndyYXBfY29udGVudCIKICAgICAgICBhbmRyb2lkOmxheW91dF9oZWlnaHQ9IndyYXBfY29udGVudCIKICAgICAgICBhbmRyb2lkOmxheW91dF9ncmF2aXR5PSJjZW50ZXJfdmVydGljYWwiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfbWFyZ2luTGVmdD0iNWRwIgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X21hcmdpblJpZ2h0PSI1ZHAiCiAgICAgICAgYW5kcm9pZDp0ZXh0PSJAc3RyaW5nL3RvIgogICAgICAgIGFuZHJvaWQ6dGV4dENvbG9yPSJAY29sb3IvcHJpbWFyeVRleHQiCiAgICAgICAgYW5kcm9pZDp0ZXh0U2l6ZT0iMTZzcCIgLz4KCiAgICA8RWRpdFRleHQKICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL2VkaXRfZW5kIgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dpZHRoPSJ3cmFwX2NvbnRlbnQiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfaGVpZ2h0PSJ3cmFwX2NvbnRlbnQiCiAgICAgICAgYW5kcm9pZDpsYXlvdXRfZ3Jhdml0eT0iY2VudGVyX3ZlcnRpY2FsIgogICAgICAgIGFuZHJvaWQ6YmFja2dyb3VuZD0iQGRyYXdhYmxlL2JnX2VkaXQiCiAgICAgICAgYW5kcm9pZDpoaW50PSJAc3RyaW5nL2VuZCIKICAgICAgICBhbmRyb2lkOmltcG9ydGFudEZvckF1dG9maWxsPSJubyIKICAgICAgICBhbmRyb2lkOmlucHV0VHlwZT0ibnVtYmVyIgogICAgICAgIGFuZHJvaWQ6bGluZXM9IjEiCiAgICAgICAgYW5kcm9pZDptYXhMZW5ndGg9IjUiCiAgICAgICAgYW5kcm9pZDptaW5XaWR0aD0iNjBkcCIKICAgICAgICBhbmRyb2lkOnBhZGRpbmdMZWZ0PSI1ZHAiCiAgICAgICAgYW5kcm9pZDpwYWRkaW5nVG9wPSI0ZHAiCiAgICAgICAgYW5kcm9pZDpwYWRkaW5nUmlnaHQ9IjVkcCIKICAgICAgICBhbmRyb2lkOnBhZGRpbmdCb3R0b209IjRkcCIKICAgICAgICBhbmRyb2lkOnRleHRDb2xvcj0iQGNvbG9yL3ByaW1hcnlUZXh0IgogICAgICAgIGFuZHJvaWQ6dGV4dEN1cnNvckRyYXdhYmxlPSJAZHJhd2FibGUvc2hhcGVfdGV4dF9jdXJzb3IiCiAgICAgICAgYW5kcm9pZDp0ZXh0U2l6ZT0iMTRzcCIKICAgICAgICB0b29sczppZ25vcmU9IlRvdWNoVGFyZ2V0U2l6ZUNoZWNrLFNwZWFrYWJsZVRleHRQcmVzZW50Q2hlY2ssVGV4dENvbnRyYXN0Q2hlY2siIC8+CgogICAgPFZpZXcKICAgICAgICBhbmRyb2lkOmxheW91dF93aWR0aD0iMGRwIgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0iMGRwIgogICAgICAgIGFuZHJvaWQ6bGF5b3V0X3dlaWdodD0iMSIgLz4KCjwvTGluZWFyTGF5b3V0Pgo=
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/ll_content"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:padding="16dp">
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginRight="5dp"
+        android:text="@string/chapter"
+        android:textColor="@color/primaryText"
+        android:textSize="16sp"
+        tools:ignore="RtlHardcoded" />
+
+    <EditText
+        android:id="@+id/edit_start"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/bg_edit"
+        android:hint="@string/start"
+        android:importantForAutofill="no"
+        android:inputType="number"
+        android:lines="1"
+        android:maxLength="5"
+        android:minWidth="60dp"
+        android:paddingLeft="5dp"
+        android:paddingTop="4dp"
+        android:paddingRight="5dp"
+        android:paddingBottom="4dp"
+        android:textColor="@color/primaryText"
+        android:textCursorDrawable="@drawable/shape_text_cursor"
+        android:textSize="14sp"
+        tools:ignore="TouchTargetSizeCheck,TextContrastCheck" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:text="@string/to"
+        android:textColor="@color/primaryText"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/edit_end"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/bg_edit"
+        android:hint="@string/end"
+        android:importantForAutofill="no"
+        android:inputType="number"
+        android:lines="1"
+        android:maxLength="5"
+        android:minWidth="60dp"
+        android:paddingLeft="5dp"
+        android:paddingTop="4dp"
+        android:paddingRight="5dp"
+        android:paddingBottom="4dp"
+        android:textColor="@color/primaryText"
+        android:textCursorDrawable="@drawable/shape_text_cursor"
+        android:textSize="14sp"
+        tools:ignore="TouchTargetSizeCheck,SpeakableTextPresentCheck,TextContrastCheck" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

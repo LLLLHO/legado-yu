@@ -1,1 +1,22 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuUGFnZUFuaW0KCi8qKiBSZWFkZXIgZ2VzdHVyZSBwcmVmZXJlbmNlcyBhcmUgbG9jYWwgdG8gZWFjaCB0ZW1wbGF0ZSwgaW5kZXBlbmRlbnQgb2YgaXRzIHJlbmRlcmluZyBzb3VyY2UuICovCmludGVybmFsIGNsYXNzIEVwdWJUZW1wbGF0ZVBhZ2VBbmltYXRpb25QcmVmZXJlbmNlcygKICAgIHByaXZhdGUgdmFsIHJlYWQ6IChTdHJpbmcsIEludCkgLT4gSW50LAogICAgcHJpdmF0ZSB2YWwgd3JpdGU6IChTdHJpbmcsIEludCkgLT4gVW5pdAopIHsKICAgIGZ1biBzZWxlY3RlZCh0ZW1wbGF0ZUlkOiBTdHJpbmcsIHNjcm9sbGluZzogQm9vbGVhbiA9IGZhbHNlKTogSW50PyA9CiAgICAgICAgaWYgKHNjcm9sbGluZykgUGFnZUFuaW0uc2Nyb2xsUGFnZUFuaW0gZWxzZSByZWFkKGtleSh0ZW1wbGF0ZUlkKSwgLTEpLnRha2VJZig6OnN1cHBvcnRlZCkKCiAgICBmdW4gc2VsZWN0KHRlbXBsYXRlSWQ6IFN0cmluZywgYW5pbWF0aW9uOiBJbnQ/KSB7CiAgICAgICAgcmVxdWlyZSh0ZW1wbGF0ZUlkLmlzTm90QmxhbmsoKSkgeyAi5qih5p2/IGlkIOS4jeiDveS4uuepuiIgfQogICAgICAgIHJlcXVpcmUoYW5pbWF0aW9uID09IG51bGwgfHwgc3VwcG9ydGVkKGFuaW1hdGlvbikpIHsgIuS4jeaUr+aMgeeahOe/u+mhteaWueW8jyIgfQogICAgICAgIHdyaXRlKGtleSh0ZW1wbGF0ZUlkKSwgYW5pbWF0aW9uID86IC0xKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGtleShpZDogU3RyaW5nKSA9ICJyZWFkZXJUZW1wbGF0ZVBhZ2VBbmltYXRpb24uIiArIGlkCgogICAgcHJpdmF0ZSBmdW4gc3VwcG9ydGVkKHZhbHVlOiBJbnQpID0gdmFsdWUgaW4gUGFnZUFuaW0uY292ZXJQYWdlQW5pbS4uUGFnZUFuaW0ubGlua2VkQ292ZXJQYWdlQW5pbQp9Cg==
+package io.legado.app.model.localBook.epubcore.template
+
+import io.legado.app.constant.PageAnim
+
+/** Reader gesture preferences are local to each template, independent of its rendering source. */
+internal class EpubTemplatePageAnimationPreferences(
+    private val read: (String, Int) -> Int,
+    private val write: (String, Int) -> Unit
+) {
+    fun selected(templateId: String, scrolling: Boolean = false): Int? =
+        if (scrolling) PageAnim.scrollPageAnim else read(key(templateId), -1).takeIf(::supported)
+
+    fun select(templateId: String, animation: Int?) {
+        require(templateId.isNotBlank()) { "模板 id 不能为空" }
+        require(animation == null || supported(animation)) { "不支持的翻页方式" }
+        write(key(templateId), animation ?: -1)
+    }
+
+    private fun key(id: String) = "readerTemplatePageAnimation." + id
+
+    private fun supported(value: Int) = value in PageAnim.coverPageAnim..PageAnim.linkedCoverPageAnim
+}

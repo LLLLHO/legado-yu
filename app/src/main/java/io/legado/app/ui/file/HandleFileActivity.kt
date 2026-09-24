@@ -1,1 +1,382 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmZpbGUKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLm9zLkVudmlyb25tZW50CmltcG9ydCBhbmRyb2lkLndlYmtpdC5NaW1lVHlwZU1hcAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkucmVzdWx0LmNvbnRyYWN0LkFjdGl2aXR5UmVzdWx0Q29udHJhY3RzCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS52aWV3TW9kZWxzCmltcG9ydCBhbmRyb2lkeC5jb3JlLm5ldC50b1VyaQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5WTUJhc2VBY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuQWN0aXZpdHlUcmFuc2x1Y2VuY2VCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkRpYWxvZ0VkaXRUZXh0QmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLkludGVudERhdGEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLmRpYWxvZ3MuU2VsZWN0SXRlbQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuZGlhbG9ncy5hbGVydAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIucGVybWlzc2lvbi5QZXJtaXNzaW9ucwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIucGVybWlzc2lvbi5QZXJtaXNzaW9uc0NvbXBhdAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5TZWxlY3RJbWFnZUNvbnRyYWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmNoZWNrV3JpdGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZXh0ZXJuYWxGaWxlcwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRKc29uQXJyYXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaXNDb250ZW50U2NoZW1lCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzU2FtZU9yU3ViRmlsZU9mCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmxhdW5jaAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlld2JpbmRpbmdkZWxlZ2F0ZS52aWV3QmluZGluZwppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLmlvLkZpbGUKCmNsYXNzIEhhbmRsZUZpbGVBY3Rpdml0eSA6CiAgICBWTUJhc2VBY3Rpdml0eTxBY3Rpdml0eVRyYW5zbHVjZW5jZUJpbmRpbmcsIEhhbmRsZUZpbGVWaWV3TW9kZWw+KCksCiAgICBGaWxlUGlja2VyRGlhbG9nLkNhbGxCYWNrIHsKCiAgICBvdmVycmlkZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhBY3Rpdml0eVRyYW5zbHVjZW5jZUJpbmRpbmc6OmluZmxhdGUpCiAgICBvdmVycmlkZSB2YWwgdmlld01vZGVsIGJ5IHZpZXdNb2RlbHM8SGFuZGxlRmlsZVZpZXdNb2RlbD4oKQogICAgcHJpdmF0ZSB2YXIgbW9kZSA9IDAKCiAgICBwcml2YXRlIHZhbCBzZWxlY3REb2NUcmVlID0KICAgICAgICByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0KEFjdGl2aXR5UmVzdWx0Q29udHJhY3RzLk9wZW5Eb2N1bWVudFRyZWUoKSkgeyB1cmkgLT4KICAgICAgICAgICAgdXJpPy5sZXQgewogICAgICAgICAgICAgICAgaWYgKHVyaS5pc0NvbnRlbnRTY2hlbWUoKSkgewogICAgICAgICAgICAgICAgICAgIHZhbCBtb2RlRmxhZ3MgPQogICAgICAgICAgICAgICAgICAgICAgICBJbnRlbnQuRkxBR19HUkFOVF9SRUFEX1VSSV9QRVJNSVNTSU9OIG9yIEludGVudC5GTEFHX0dSQU5UX1dSSVRFX1VSSV9QRVJNSVNTSU9OCiAgICAgICAgICAgICAgICAgICAgY29udGVudFJlc29sdmVyLnRha2VQZXJzaXN0YWJsZVVyaVBlcm1pc3Npb24odXJpLCBtb2RlRmxhZ3MpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBvblJlc3VsdChJbnRlbnQoKS5zZXREYXRhKHVyaSkpCiAgICAgICAgICAgIH0gPzogZmluaXNoKCkKICAgICAgICB9CgogICAgcHJpdmF0ZSB2YWwgc2VsZWN0RG9jID0gcmVnaXN0ZXJGb3JBY3Rpdml0eVJlc3VsdChBY3Rpdml0eVJlc3VsdENvbnRyYWN0cy5PcGVuRG9jdW1lbnQoKSkgewogICAgICAgIGl0Py5sZXQgewogICAgICAgICAgICBpZiAoaXQuaXNDb250ZW50U2NoZW1lKCkpIHsKICAgICAgICAgICAgICAgIHZhbCBtb2RlRmxhZ3MgPQogICAgICAgICAgICAgICAgICAgIEludGVudC5GTEFHX0dSQU5UX1JFQURfVVJJX1BFUk1JU1NJT04gb3IgSW50ZW50LkZMQUdfR1JBTlRfV1JJVEVfVVJJX1BFUk1JU1NJT04KICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgY29udGVudFJlc29sdmVyLnRha2VQZXJzaXN0YWJsZVVyaVBlcm1pc3Npb24oaXQsIG1vZGVGbGFncykKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKF86IFNlY3VyaXR5RXhjZXB0aW9uKSB7IH0KICAgICAgICAgICAgfQogICAgICAgICAgICBvblJlc3VsdChJbnRlbnQoKS5zZXREYXRhKGl0KSkKICAgICAgICB9ID86IGZpbmlzaCgpCiAgICB9CgogICAgcHJpdmF0ZSB2YWwgc2VsZWN0SW1hZ2UgPSByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0KFNlbGVjdEltYWdlQ29udHJhY3QoKSkgewogICAgICAgIGl0LnVyaT8ubGV0IHsgdXJpIC0+CiAgICAgICAgICAgIG9uUmVzdWx0KEludGVudCgpLnNldERhdGEodXJpKSkKICAgICAgICB9ID86IGZpbmlzaCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlDcmVhdGVkKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIG1vZGUgPSBpbnRlbnQuZ2V0SW50RXh0cmEoIm1vZGUiLCAwKQogICAgICAgIHZpZXdNb2RlbC5lcnJvckxpdmVEYXRhLm9ic2VydmUodGhpcykgewogICAgICAgICAgICB0b2FzdE9uVWkoaXQpCiAgICAgICAgICAgIGZpbmlzaCgpCiAgICAgICAgfQogICAgICAgIHZhbCBhbGxvd0V4dGVuc2lvbnMgPSBpbnRlbnQuZ2V0U3RyaW5nQXJyYXlFeHRyYSgiYWxsb3dFeHRlbnNpb25zIikKICAgICAgICB2YWwgc2VsZWN0TGlzdDogQXJyYXlMaXN0PFNlbGVjdEl0ZW08SW50Pj4gPSB3aGVuIChtb2RlKSB7CiAgICAgICAgICAgIEhhbmRsZUZpbGVDb250cmFjdC5ESVJfU1lTIC0+IGdldERpckFjdGlvbnModHJ1ZSkKICAgICAgICAgICAgSGFuZGxlRmlsZUNvbnRyYWN0LkRJUiAtPiBnZXREaXJBY3Rpb25zKCkKICAgICAgICAgICAgSGFuZGxlRmlsZUNvbnRyYWN0LkZJTEUgLT4gZ2V0RmlsZUFjdGlvbnMoKQogICAgICAgICAgICBIYW5kbGVGaWxlQ29udHJhY3QuRVhQT1JUIC0+IGFycmF5TGlzdE9mPFNlbGVjdEl0ZW08SW50Pj4oKS5hcHBseSB7CiAgICAgICAgICAgICAgICBpZiAoaW50ZW50LmdldEJvb2xlYW5FeHRyYSgic2hvd1VwbG9hZFVybCIsIHRydWUpKSB7CiAgICAgICAgICAgICAgICAgICAgYWRkKFNlbGVjdEl0ZW0oZ2V0U3RyaW5nKFIuc3RyaW5nLnVwbG9hZF91cmwpLCAxMTEpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYWRkQWxsKGdldERpckFjdGlvbnMoKSkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgSGFuZGxlRmlsZUNvbnRyYWN0LklNQUdFIC0+IGdldEltYWdlQWN0aW9ucygpCiAgICAgICAgICAgIGVsc2UgLT4gYXJyYXlMaXN0T2YoKQogICAgICAgIH0KICAgICAgICBpbnRlbnQuZ2V0SnNvbkFycmF5PFNlbGVjdEl0ZW08SW50Pj4oIm90aGVyQWN0aW9ucyIpPy5sZXQgewogICAgICAgICAgICBzZWxlY3RMaXN0LmFkZEFsbChpdCkKICAgICAgICB9CiAgICAgICAgdmFsIHRpdGxlID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKCJ0aXRsZSIpID86IGxldCB7CiAgICAgICAgICAgIHdoZW4gKG1vZGUpIHsKICAgICAgICAgICAgICAgIEhhbmRsZUZpbGVDb250cmFjdC5FWFBPUlQgLT4gcmV0dXJuQGxldCBnZXRTdHJpbmcoUi5zdHJpbmcuZXhwb3J0KQogICAgICAgICAgICAgICAgSGFuZGxlRmlsZUNvbnRyYWN0LkRJUiAtPiByZXR1cm5AbGV0IGdldFN0cmluZyhSLnN0cmluZy5zZWxlY3RfZm9sZGVyKQogICAgICAgICAgICAgICAgSGFuZGxlRmlsZUNvbnRyYWN0LklNQUdFIC0+IHJldHVybkBsZXQgZ2V0U3RyaW5nKFIuc3RyaW5nLnNlbGVjdF9pbWFnZSkKICAgICAgICAgICAgICAgIGVsc2UgLT4gcmV0dXJuQGxldCBnZXRTdHJpbmcoUi5zdHJpbmcuc2VsZWN0X2ZpbGUpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgYWxlcnQodGl0bGUpIHsKICAgICAgICAgICAgaXRlbXMoc2VsZWN0TGlzdCkgeyBfLCBpdGVtLCBfIC0+CiAgICAgICAgICAgICAgICB3aGVuIChpdGVtLnZhbHVlKSB7CiAgICAgICAgICAgICAgICAgICAgSGFuZGxlRmlsZUNvbnRyYWN0LkRJUiAtPiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3REb2NUcmVlLmxhdW5jaCgpCiAgICAgICAgICAgICAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICAgICAgICAgICAgICBBcHBMb2cucHV0KGdldFN0cmluZyhSLnN0cmluZy5vcGVuX3N5c19kaXJfcGlja2VyX2Vycm9yKSwgaXQsIHRydWUpCiAgICAgICAgICAgICAgICAgICAgICAgIGNoZWNrUGVybWlzc2lvbnMgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgRmlsZVBpY2tlckRpYWxvZy5zaG93KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1cHBvcnRGcmFnbWVudE1hbmFnZXIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kZSA9IEhhbmRsZUZpbGVDb250cmFjdC5ESVIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgSGFuZGxlRmlsZUNvbnRyYWN0LkZJTEUgLT4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0RG9jLmxhdW5jaCh0eXBlc09mRXh0ZW5zaW9ucyhhbGxvd0V4dGVuc2lvbnMpKQogICAgICAgICAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgICAgICAgICAgQXBwTG9nLnB1dChnZXRTdHJpbmcoUi5zdHJpbmcub3Blbl9zeXNfZGlyX3BpY2tlcl9lcnJvciksIGl0LCB0cnVlKQogICAgICAgICAgICAgICAgICAgICAgICBjaGVja1Blcm1pc3Npb25zIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEZpbGVQaWNrZXJEaWFsb2cuc2hvdygKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdXBwb3J0RnJhZ21lbnRNYW5hZ2VyLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGUgPSBIYW5kbGVGaWxlQ29udHJhY3QuRklMRSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbGxvd0V4dGVuc2lvbnMgPSBhbGxvd0V4dGVuc2lvbnMKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgSGFuZGxlRmlsZUNvbnRyYWN0LklNQUdFIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0SW1hZ2UubGF1bmNoKCkKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIDEwIC0+IGNoZWNrUGVybWlzc2lvbnMgewogICAgICAgICAgICAgICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgICAgICAgICAgICAgbGlmZWN5Y2xlU2NvcGUubGF1bmNoV2hlblJlc3VtZWQgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgRmlsZVBpY2tlckRpYWxvZy5zaG93KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1cHBvcnRGcmFnbWVudE1hbmFnZXIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kZSA9IEhhbmRsZUZpbGVDb250cmFjdC5ESVIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgMTEgLT4gY2hlY2tQZXJtaXNzaW9ucyB7CiAgICAgICAgICAgICAgICAgICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgICAgICAgICAgICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2hXaGVuUmVzdW1lZCB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBGaWxlUGlja2VyRGlhbG9nLnNob3coCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc3VwcG9ydEZyYWdtZW50TWFuYWdlciwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RlID0gSGFuZGxlRmlsZUNvbnRyYWN0LkZJTEUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYWxsb3dFeHRlbnNpb25zID0gYWxsb3dFeHRlbnNpb25zCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIDExMSAtPiBnZXRGaWxlRGF0YSgpPy5sZXQgewogICAgICAgICAgICAgICAgICAgICAgICB2aWV3TW9kZWwudXBsb2FkKGl0LmZpcnN0LCBpdC5zZWNvbmQsIGl0LnRoaXJkKSB7IHVybCAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHVyaSA9IHVybC50b1VyaSgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZXRSZXN1bHQoUkVTVUxUX09LLCBJbnRlbnQoKS5zZXREYXRhKHVyaSkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmaW5pc2goKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAxMTIgLT4gY2hlY2tQZXJtaXNzaW9ucyB7IC8vIOaJi+WKqOi+k+WFpeebruW9lei3r+W+hAogICAgICAgICAgICAgICAgICAgICAgICBzaG93SW5wdXREaXJlY3RvcnlEaWFsb2coKQogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgMTEzIC0+IGNoZWNrUGVybWlzc2lvbnMgeyAvLyDmiYvliqjovpPlhaXlm77niYfpk77mjqUKICAgICAgICAgICAgICAgICAgICAgICAgc2hvd0lucHV0SW1nU3JjRGlhbG9nKCkKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgcGF0aCA9IGl0ZW0udGl0bGUKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHVyaSA9IGlmIChwYXRoLmlzQ29udGVudFNjaGVtZSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwYXRoLnRvVXJpKCkKICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFVyaS5mcm9tRmlsZShGaWxlKHBhdGgpKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIG9uUmVzdWx0KEludGVudCgpLnNldERhdGEodXJpKSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgb25DYW5jZWxsZWQgewogICAgICAgICAgICAgICAgZmluaXNoKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG93SW5wdXREaXJlY3RvcnlEaWFsb2coKSB7CiAgICAgICAgdmFyIHNlbGVjdGlvblN1Ym1pdHRlZCA9IGZhbHNlCiAgICAgICAgdmFsIGFsZXJ0QmluZGluZyA9IERpYWxvZ0VkaXRUZXh0QmluZGluZy5pbmZsYXRlKGxheW91dEluZmxhdGVyKS5hcHBseSB7CiAgICAgICAgICAgIGVkaXRWaWV3LmhpbnQgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZW50ZXJfZGlyZWN0b3J5X3BhdGgpCiAgICAgICAgfQoKICAgICAgICBhbGVydChnZXRTdHJpbmcoUi5zdHJpbmcubWFudWFsX2lucHV0KSkgewogICAgICAgICAgICBjdXN0b21WaWV3IHsgYWxlcnRCaW5kaW5nLnJvb3QgfQogICAgICAgICAgICBva0J1dHRvbiB7CiAgICAgICAgICAgICAgICB2YWwgaW5wdXRQYXRoID0gYWxlcnRCaW5kaW5nLmVkaXRWaWV3LnRleHQudG9TdHJpbmcoKQogICAgICAgICAgICAgICAgaWYgKGlucHV0UGF0aC5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICB0b2FzdE9uVWkoZ2V0U3RyaW5nKFIuc3RyaW5nLmVtcHR5X2RpcmVjdG9yeV9pbnB1dCkpCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuQG9rQnV0dG9uCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgZmlsZSA9IEZpbGUoaW5wdXRQYXRoKQogICAgICAgICAgICAgICAgaWYgKGZpbGUuZXhpc3RzKCkgJiYKICAgICAgICAgICAgICAgICAgICBmaWxlLmlzRGlyZWN0b3J5ICYmCiAgICAgICAgICAgICAgICAgICAgaXNFeHRlcm5hbFN0b3JhZ2UoZmlsZSkgJiYKICAgICAgICAgICAgICAgICAgICBmaWxlLmNoZWNrV3JpdGUoKQogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgc2VsZWN0aW9uU3VibWl0dGVkID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgIG9uUmVzdWx0KEludGVudCgpLnNldERhdGEoVXJpLmZyb21GaWxlKGZpbGUpKSkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgdG9hc3RPblVpKGdldFN0cmluZyhSLnN0cmluZy5pbnZhbGlkX2RpcmVjdG9yeSkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgb25EaXNtaXNzIHsKICAgICAgICAgICAgICAgIC8vIENvbmZpcm1pbmcgZGlzbWlzc2VzIHRoZSBpbnB1dCBkaWFsb2cgdG9vLiBBbiBleHBvcnQgbXVzdCBzdGF5CiAgICAgICAgICAgICAgICAvLyBhbGl2ZSB1bnRpbCBpdHMgYXN5bmNocm9ub3VzIHNhdmUgaGFzIGNvbXBsZXRlZCBvciByZXBvcnRlZCBhbiBlcnJvci4KICAgICAgICAgICAgICAgIGlmICghc2VsZWN0aW9uU3VibWl0dGVkKSBmaW5pc2goKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhbmNlbEJ1dHRvbigpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNob3dJbnB1dEltZ1NyY0RpYWxvZygpIHsKICAgICAgICB2YWwgYWxlcnRCaW5kaW5nID0gRGlhbG9nRWRpdFRleHRCaW5kaW5nLmluZmxhdGUobGF5b3V0SW5mbGF0ZXIpLmFwcGx5IHsKICAgICAgICAgICAgZWRpdFZpZXcuaGludCA9IGdldFN0cmluZyhSLnN0cmluZy5lbnRlcl9pbWdfc3JjX3BhdGgpCiAgICAgICAgfQoKICAgICAgICBhbGVydChnZXRTdHJpbmcoUi5zdHJpbmcubWFudWFsX2lucHV0KSkgewogICAgICAgICAgICBjdXN0b21WaWV3IHsgYWxlcnRCaW5kaW5nLnJvb3QgfQogICAgICAgICAgICBva0J1dHRvbiB7CiAgICAgICAgICAgICAgICB2YWwgaW5wdXRQYXRoID0gYWxlcnRCaW5kaW5nLmVkaXRWaWV3LnRleHQudG9TdHJpbmcoKQogICAgICAgICAgICAgICAgaWYgKGlucHV0UGF0aC5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICB0b2FzdE9uVWkoZ2V0U3RyaW5nKFIuc3RyaW5nLmVtcHR5X2ltZ19zcmNfaW5wdXQpKQogICAgICAgICAgICAgICAgICAgIHJldHVybkBva0J1dHRvbgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGlucHV0UGF0aC5zdGFydHNXaXRoKCJodHRwIiwgdHJ1ZSkpIHsKICAgICAgICAgICAgICAgICAgICBvblJlc3VsdChJbnRlbnQoKS5zZXREYXRhKGlucHV0UGF0aC50b1VyaSgpKSkKICAgICAgICAgICAgICAgICAgICByZXR1cm5Ab2tCdXR0b24KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCBmaWxlID0gRmlsZShpbnB1dFBhdGgpCiAgICAgICAgICAgICAgICBpZiAoZmlsZS5leGlzdHMoKSAmJgogICAgICAgICAgICAgICAgICAgIGZpbGUuaXNGaWxlICYmCiAgICAgICAgICAgICAgICAgICAgaXNFeHRlcm5hbFN0b3JhZ2UoZmlsZSkgJiYKICAgICAgICAgICAgICAgICAgICBmaWxlLmNhblJlYWQoKQogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgb25SZXN1bHQoSW50ZW50KCkuc2V0RGF0YShVcmkuZnJvbUZpbGUoZmlsZSkpKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICB0b2FzdE9uVWkoZ2V0U3RyaW5nKFIuc3RyaW5nLmludmFsaWRfZmlsZV9wYXRoKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBvbkRpc21pc3MgewogICAgICAgICAgICAgICAgZmluaXNoKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBjYW5jZWxCdXR0b24oKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBpc0V4dGVybmFsU3RvcmFnZShwYXRoOiBGaWxlKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKHBhdGguaXNTYW1lT3JTdWJGaWxlT2YoRmlsZShhcHBDdHguZXh0ZXJuYWxGaWxlcy5wYXJlbnQhISkpKSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KICAgICAgICB0cnkgewogICAgICAgICAgICBpZiAoRW52aXJvbm1lbnQuaXNFeHRlcm5hbFN0b3JhZ2VFbXVsYXRlZChwYXRoKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKF86IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbikgewogICAgICAgIH0KICAgICAgICB0cnkgewogICAgICAgICAgICBpZiAoRW52aXJvbm1lbnQuaXNFeHRlcm5hbFN0b3JhZ2VSZW1vdmFibGUocGF0aCkpIHsKICAgICAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICB9IGNhdGNoIChfOiBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24pIHsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0RmlsZURhdGEoKTogVHJpcGxlPFN0cmluZywgQW55LCBTdHJpbmc+PyB7CiAgICAgICAgdmFsIGZpbGVOYW1lID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKCJmaWxlTmFtZSIpCiAgICAgICAgdmFsIGZpbGUgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoImZpbGVLZXkiKT8ubGV0IHsKICAgICAgICAgICAgSW50ZW50RGF0YS5nZXQ8QW55PihpdCkKICAgICAgICB9CiAgICAgICAgdmFsIGNvbnRlbnRUeXBlID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKCJjb250ZW50VHlwZSIpCiAgICAgICAgaWYgKGZpbGVOYW1lICE9IG51bGwgJiYgZmlsZSAhPSBudWxsICYmIGNvbnRlbnRUeXBlICE9IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuIFRyaXBsZShmaWxlTmFtZSwgZmlsZSwgY29udGVudFR5cGUpCiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0RGlyQWN0aW9ucyhvbmx5U3lzOiBCb29sZWFuID0gZmFsc2UpOiBBcnJheUxpc3Q8U2VsZWN0SXRlbTxJbnQ+PiB7CiAgICAgICAgcmV0dXJuIGlmIChvbmx5U3lzKSB7CiAgICAgICAgICAgIGFycmF5TGlzdE9mKAogICAgICAgICAgICAgICAgU2VsZWN0SXRlbShnZXRTdHJpbmcoUi5zdHJpbmcuc3lzX2ZvbGRlcl9waWNrZXIpLCBIYW5kbGVGaWxlQ29udHJhY3QuRElSKSwKICAgICAgICAgICAgICAgIFNlbGVjdEl0ZW0oZ2V0U3RyaW5nKFIuc3RyaW5nLm1hbnVhbF9pbnB1dCksIDExMikgLy8g5re75Yqg5omL5Yqo6L6T5YWl6YCJ6aG5CiAgICAgICAgICAgICkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBhcnJheUxpc3RPZigKICAgICAgICAgICAgICAgIFNlbGVjdEl0ZW0oZ2V0U3RyaW5nKFIuc3RyaW5nLnN5c19mb2xkZXJfcGlja2VyKSwgSGFuZGxlRmlsZUNvbnRyYWN0LkRJUiksCiAgICAgICAgICAgICAgICBTZWxlY3RJdGVtKGdldFN0cmluZyhSLnN0cmluZy5hcHBfZm9sZGVyX3BpY2tlciksIDEwKSwKICAgICAgICAgICAgICAgIFNlbGVjdEl0ZW0oZ2V0U3RyaW5nKFIuc3RyaW5nLm1hbnVhbF9pbnB1dCksIDExMikgLy8g5re75Yqg5omL5Yqo6L6T5YWl6YCJ6aG5CiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0RmlsZUFjdGlvbnMoKTogQXJyYXlMaXN0PFNlbGVjdEl0ZW08SW50Pj4gewogICAgICAgIHJldHVybiBhcnJheUxpc3RPZigKICAgICAgICAgICAgU2VsZWN0SXRlbShnZXRTdHJpbmcoUi5zdHJpbmcuc3lzX2ZpbGVfcGlja2VyKSwgSGFuZGxlRmlsZUNvbnRyYWN0LkZJTEUpLAogICAgICAgICAgICBTZWxlY3RJdGVtKGdldFN0cmluZyhSLnN0cmluZy5hcHBfZmlsZV9waWNrZXIpLCAxMSkKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0SW1hZ2VBY3Rpb25zKCk6IEFycmF5TGlzdDxTZWxlY3RJdGVtPEludD4+IHsKICAgICAgICByZXR1cm4gYXJyYXlMaXN0T2YoCiAgICAgICAgICAgIFNlbGVjdEl0ZW0oZ2V0U3RyaW5nKFIuc3RyaW5nLnN5c19pbWFnZV9waWNrZXIpLCBIYW5kbGVGaWxlQ29udHJhY3QuSU1BR0UpCiAgICAgICAgKS5hcHBseSB7CiAgICAgICAgICAgIGFkZEFsbChnZXRGaWxlQWN0aW9ucygpKQogICAgICAgICAgICBhZGQoU2VsZWN0SXRlbShnZXRTdHJpbmcoUi5zdHJpbmcubWFudWFsX2lucHV0X2ltZ19zcmMpLCAxMTMpKSAvL+aJi+WKqOi+k+WFpeWbvueJh+mTvuaOpQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjaGVja1Blcm1pc3Npb25zKHN1Y2Nlc3M6ICgoKSAtPiBVbml0KT8gPSBudWxsKSB7CiAgICAgICAgUGVybWlzc2lvbnNDb21wYXQuQnVpbGRlcigpCiAgICAgICAgICAgIC5hZGRQZXJtaXNzaW9ucygqUGVybWlzc2lvbnMuR3JvdXAuU1RPUkFHRSkKICAgICAgICAgICAgLnJhdGlvbmFsZShSLnN0cmluZy50aXBfcGVybV9yZXF1ZXN0X3N0b3JhZ2UpCiAgICAgICAgICAgIC5vbkdyYW50ZWQgewogICAgICAgICAgICAgICAgc3VjY2Vzcz8uaW52b2tlKCkKICAgICAgICAgICAgfQogICAgICAgICAgICAub25EZW5pZWQgewogICAgICAgICAgICAgICAgZmluaXNoKCkKICAgICAgICAgICAgfQogICAgICAgICAgICAub25FcnJvciB7CiAgICAgICAgICAgICAgICBmaW5pc2goKQogICAgICAgICAgICB9CiAgICAgICAgICAgIC5yZXF1ZXN0KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB0eXBlc09mRXh0ZW5zaW9ucyhhbGxvd0V4dGVuc2lvbnM6IEFycmF5PFN0cmluZz4/KTogQXJyYXk8U3RyaW5nPiB7CiAgICAgICAgdmFsIHR5cGVzID0gaGFzaFNldE9mPFN0cmluZz4oKQogICAgICAgIGlmIChhbGxvd0V4dGVuc2lvbnMuaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgIHR5cGVzLmFkZCgiKi8qIikKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBhbGxvd0V4dGVuc2lvbnMuZm9yRWFjaCB7CiAgICAgICAgICAgICAgICB3aGVuIChpdCkgewogICAgICAgICAgICAgICAgICAgICIqIiAtPiB0eXBlcy5hZGQoIiovKiIpCiAgICAgICAgICAgICAgICAgICAgInR4dCIsICJ4bWwiIC0+IHR5cGVzLmFkZCgidGV4dC8qIikKICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG1pbWUgPSBNaW1lVHlwZU1hcC5nZXRTaW5nbGV0b24oKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLmdldE1pbWVUeXBlRnJvbUV4dGVuc2lvbihpdCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgID86ICJhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW0iCiAgICAgICAgICAgICAgICAgICAgICAgIHR5cGVzLmFkZChtaW1lKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gdHlwZXMudG9UeXBlZEFycmF5KCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25SZXN1bHQoZGF0YTogSW50ZW50KSB7CiAgICAgICAgdmFsIHVyaSA9IGRhdGEuZGF0YQogICAgICAgIHVyaSA/OiBsZXQgewogICAgICAgICAgICBmaW5pc2goKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgaWYgKG1vZGUgPT0gSGFuZGxlRmlsZUNvbnRyYWN0LkVYUE9SVCkgewogICAgICAgICAgICB2YWwgZmlsZURhdGEgPSBnZXRGaWxlRGF0YSgpID86IHJ1biB7CiAgICAgICAgICAgICAgICB0b2FzdE9uVWkoUi5zdHJpbmcuZXJyb3IpCiAgICAgICAgICAgICAgICBmaW5pc2goKQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmlld01vZGVsLnNhdmVUb0xvY2FsKHVyaSwgZmlsZURhdGEuZmlyc3QsIGZpbGVEYXRhLnNlY29uZCwgZmlsZURhdGEudGhpcmQpIHsgc2F2ZWRVcmkgLT4KICAgICAgICAgICAgICAgIHNldFJlc3VsdChSRVNVTFRfT0ssIEludGVudCgpLnNldERhdGEoc2F2ZWRVcmkpKQogICAgICAgICAgICAgICAgZmluaXNoKCkKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGRhdGEucHV0RXh0cmEoInZhbHVlIiwgaW50ZW50LmdldFN0cmluZ0V4dHJhKCJ2YWx1ZSIpKQogICAgICAgICAgICBzZXRSZXN1bHQoUkVTVUxUX09LLCBkYXRhKQogICAgICAgICAgICBmaW5pc2goKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.ui.file
+
+import android.content.Intent
+import android.net.Uri
+import android.os.Bundle
+import android.os.Environment
+import android.webkit.MimeTypeMap
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.viewModels
+import androidx.core.net.toUri
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.VMBaseActivity
+import io.legado.app.constant.AppLog
+import io.legado.app.databinding.ActivityTranslucenceBinding
+import io.legado.app.databinding.DialogEditTextBinding
+import io.legado.app.help.IntentData
+import io.legado.app.lib.dialogs.SelectItem
+import io.legado.app.lib.dialogs.alert
+import io.legado.app.lib.permission.Permissions
+import io.legado.app.lib.permission.PermissionsCompat
+import io.legado.app.utils.SelectImageContract
+import io.legado.app.utils.checkWrite
+import io.legado.app.utils.externalFiles
+import io.legado.app.utils.getJsonArray
+import io.legado.app.utils.isContentScheme
+import io.legado.app.utils.isSameOrSubFileOf
+import io.legado.app.utils.launch
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import splitties.init.appCtx
+import java.io.File
+
+class HandleFileActivity :
+    VMBaseActivity<ActivityTranslucenceBinding, HandleFileViewModel>(),
+    FilePickerDialog.CallBack {
+
+    override val binding by viewBinding(ActivityTranslucenceBinding::inflate)
+    override val viewModel by viewModels<HandleFileViewModel>()
+    private var mode = 0
+
+    private val selectDocTree =
+        registerForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
+            uri?.let {
+                if (uri.isContentScheme()) {
+                    val modeFlags =
+                        Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION
+                    contentResolver.takePersistableUriPermission(uri, modeFlags)
+                }
+                onResult(Intent().setData(uri))
+            } ?: finish()
+        }
+
+    private val selectDoc = registerForActivityResult(ActivityResultContracts.OpenDocument()) {
+        it?.let {
+            if (it.isContentScheme()) {
+                val modeFlags =
+                    Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION
+                try {
+                    contentResolver.takePersistableUriPermission(it, modeFlags)
+                } catch (_: SecurityException) { }
+            }
+            onResult(Intent().setData(it))
+        } ?: finish()
+    }
+
+    private val selectImage = registerForActivityResult(SelectImageContract()) {
+        it.uri?.let { uri ->
+            onResult(Intent().setData(uri))
+        } ?: finish()
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        mode = intent.getIntExtra("mode", 0)
+        viewModel.errorLiveData.observe(this) {
+            toastOnUi(it)
+            finish()
+        }
+        val allowExtensions = intent.getStringArrayExtra("allowExtensions")
+        val selectList: ArrayList<SelectItem<Int>> = when (mode) {
+            HandleFileContract.DIR_SYS -> getDirActions(true)
+            HandleFileContract.DIR -> getDirActions()
+            HandleFileContract.FILE -> getFileActions()
+            HandleFileContract.EXPORT -> arrayListOf<SelectItem<Int>>().apply {
+                if (intent.getBooleanExtra("showUploadUrl", true)) {
+                    add(SelectItem(getString(R.string.upload_url), 111))
+                }
+                addAll(getDirActions())
+            }
+
+            HandleFileContract.IMAGE -> getImageActions()
+            else -> arrayListOf()
+        }
+        intent.getJsonArray<SelectItem<Int>>("otherActions")?.let {
+            selectList.addAll(it)
+        }
+        val title = intent.getStringExtra("title") ?: let {
+            when (mode) {
+                HandleFileContract.EXPORT -> return@let getString(R.string.export)
+                HandleFileContract.DIR -> return@let getString(R.string.select_folder)
+                HandleFileContract.IMAGE -> return@let getString(R.string.select_image)
+                else -> return@let getString(R.string.select_file)
+            }
+        }
+        alert(title) {
+            items(selectList) { _, item, _ ->
+                when (item.value) {
+                    HandleFileContract.DIR -> kotlin.runCatching {
+                        selectDocTree.launch()
+                    }.onFailure {
+                        AppLog.put(getString(R.string.open_sys_dir_picker_error), it, true)
+                        checkPermissions {
+                            FilePickerDialog.show(
+                                supportFragmentManager,
+                                mode = HandleFileContract.DIR
+                            )
+                        }
+                    }
+
+                    HandleFileContract.FILE -> kotlin.runCatching {
+                        selectDoc.launch(typesOfExtensions(allowExtensions))
+                    }.onFailure {
+                        AppLog.put(getString(R.string.open_sys_dir_picker_error), it, true)
+                        checkPermissions {
+                            FilePickerDialog.show(
+                                supportFragmentManager,
+                                mode = HandleFileContract.FILE,
+                                allowExtensions = allowExtensions
+                            )
+                        }
+                    }
+
+                    HandleFileContract.IMAGE -> {
+                        selectImage.launch()
+                    }
+
+                    10 -> checkPermissions {
+                        @Suppress("DEPRECATION")
+                        lifecycleScope.launchWhenResumed {
+                            FilePickerDialog.show(
+                                supportFragmentManager,
+                                mode = HandleFileContract.DIR
+                            )
+                        }
+                    }
+
+                    11 -> checkPermissions {
+                        @Suppress("DEPRECATION")
+                        lifecycleScope.launchWhenResumed {
+                            FilePickerDialog.show(
+                                supportFragmentManager,
+                                mode = HandleFileContract.FILE,
+                                allowExtensions = allowExtensions
+                            )
+                        }
+                    }
+
+                    111 -> getFileData()?.let {
+                        viewModel.upload(it.first, it.second, it.third) { url ->
+                            val uri = url.toUri()
+                            setResult(RESULT_OK, Intent().setData(uri))
+                            finish()
+                        }
+                    }
+
+                    112 -> checkPermissions { // 手动输入目录路径
+                        showInputDirectoryDialog()
+                    }
+
+                    113 -> checkPermissions { // 手动输入图片链接
+                        showInputImgSrcDialog()
+                    }
+
+                    else -> {
+                        val path = item.title
+                        val uri = if (path.isContentScheme()) {
+                            path.toUri()
+                        } else {
+                            Uri.fromFile(File(path))
+                        }
+                        onResult(Intent().setData(uri))
+                    }
+                }
+            }
+            onCancelled {
+                finish()
+            }
+        }
+    }
+
+    private fun showInputDirectoryDialog() {
+        var selectionSubmitted = false
+        val alertBinding = DialogEditTextBinding.inflate(layoutInflater).apply {
+            editView.hint = getString(R.string.enter_directory_path)
+        }
+
+        alert(getString(R.string.manual_input)) {
+            customView { alertBinding.root }
+            okButton {
+                val inputPath = alertBinding.editView.text.toString()
+                if (inputPath.isBlank()) {
+                    toastOnUi(getString(R.string.empty_directory_input))
+                    return@okButton
+                }
+                val file = File(inputPath)
+                if (file.exists() &&
+                    file.isDirectory &&
+                    isExternalStorage(file) &&
+                    file.checkWrite()
+                ) {
+                    selectionSubmitted = true
+                    onResult(Intent().setData(Uri.fromFile(file)))
+                } else {
+                    toastOnUi(getString(R.string.invalid_directory))
+                }
+            }
+            onDismiss {
+                // Confirming dismisses the input dialog too. An export must stay
+                // alive until its asynchronous save has completed or reported an error.
+                if (!selectionSubmitted) finish()
+            }
+            cancelButton()
+        }
+    }
+
+    private fun showInputImgSrcDialog() {
+        val alertBinding = DialogEditTextBinding.inflate(layoutInflater).apply {
+            editView.hint = getString(R.string.enter_img_src_path)
+        }
+
+        alert(getString(R.string.manual_input)) {
+            customView { alertBinding.root }
+            okButton {
+                val inputPath = alertBinding.editView.text.toString()
+                if (inputPath.isBlank()) {
+                    toastOnUi(getString(R.string.empty_img_src_input))
+                    return@okButton
+                }
+                if (inputPath.startsWith("http", true)) {
+                    onResult(Intent().setData(inputPath.toUri()))
+                    return@okButton
+                }
+                val file = File(inputPath)
+                if (file.exists() &&
+                    file.isFile &&
+                    isExternalStorage(file) &&
+                    file.canRead()
+                ) {
+                    onResult(Intent().setData(Uri.fromFile(file)))
+                } else {
+                    toastOnUi(getString(R.string.invalid_file_path))
+                }
+            }
+            onDismiss {
+                finish()
+            }
+            cancelButton()
+        }
+    }
+
+    private fun isExternalStorage(path: File): Boolean {
+        if (path.isSameOrSubFileOf(File(appCtx.externalFiles.parent!!))) {
+            return false
+        }
+        try {
+            if (Environment.isExternalStorageEmulated(path)) {
+                return true
+            }
+        } catch (_: IllegalArgumentException) {
+        }
+        try {
+            if (Environment.isExternalStorageRemovable(path)) {
+                return true
+            }
+        } catch (_: IllegalArgumentException) {
+        }
+        return false
+    }
+
+    private fun getFileData(): Triple<String, Any, String>? {
+        val fileName = intent.getStringExtra("fileName")
+        val file = intent.getStringExtra("fileKey")?.let {
+            IntentData.get<Any>(it)
+        }
+        val contentType = intent.getStringExtra("contentType")
+        if (fileName != null && file != null && contentType != null) {
+            return Triple(fileName, file, contentType)
+        }
+        return null
+    }
+
+    private fun getDirActions(onlySys: Boolean = false): ArrayList<SelectItem<Int>> {
+        return if (onlySys) {
+            arrayListOf(
+                SelectItem(getString(R.string.sys_folder_picker), HandleFileContract.DIR),
+                SelectItem(getString(R.string.manual_input), 112) // 添加手动输入选项
+            )
+        } else {
+            arrayListOf(
+                SelectItem(getString(R.string.sys_folder_picker), HandleFileContract.DIR),
+                SelectItem(getString(R.string.app_folder_picker), 10),
+                SelectItem(getString(R.string.manual_input), 112) // 添加手动输入选项
+            )
+        }
+    }
+
+    private fun getFileActions(): ArrayList<SelectItem<Int>> {
+        return arrayListOf(
+            SelectItem(getString(R.string.sys_file_picker), HandleFileContract.FILE),
+            SelectItem(getString(R.string.app_file_picker), 11)
+        )
+    }
+
+    private fun getImageActions(): ArrayList<SelectItem<Int>> {
+        return arrayListOf(
+            SelectItem(getString(R.string.sys_image_picker), HandleFileContract.IMAGE)
+        ).apply {
+            addAll(getFileActions())
+            add(SelectItem(getString(R.string.manual_input_img_src), 113)) //手动输入图片链接
+        }
+    }
+
+    private fun checkPermissions(success: (() -> Unit)? = null) {
+        PermissionsCompat.Builder()
+            .addPermissions(*Permissions.Group.STORAGE)
+            .rationale(R.string.tip_perm_request_storage)
+            .onGranted {
+                success?.invoke()
+            }
+            .onDenied {
+                finish()
+            }
+            .onError {
+                finish()
+            }
+            .request()
+    }
+
+    private fun typesOfExtensions(allowExtensions: Array<String>?): Array<String> {
+        val types = hashSetOf<String>()
+        if (allowExtensions.isNullOrEmpty()) {
+            types.add("*/*")
+        } else {
+            allowExtensions.forEach {
+                when (it) {
+                    "*" -> types.add("*/*")
+                    "txt", "xml" -> types.add("text/*")
+                    else -> {
+                        val mime = MimeTypeMap.getSingleton()
+                            .getMimeTypeFromExtension(it)
+                            ?: "application/octet-stream"
+                        types.add(mime)
+                    }
+                }
+            }
+        }
+        return types.toTypedArray()
+    }
+
+    override fun onResult(data: Intent) {
+        val uri = data.data
+        uri ?: let {
+            finish()
+            return
+        }
+        if (mode == HandleFileContract.EXPORT) {
+            val fileData = getFileData() ?: run {
+                toastOnUi(R.string.error)
+                finish()
+                return
+            }
+            viewModel.saveToLocal(uri, fileData.first, fileData.second, fileData.third) { savedUri ->
+                setResult(RESULT_OK, Intent().setData(savedUri))
+                finish()
+            }
+        } else {
+            data.putExtra("value", intent.getStringExtra("value"))
+            setResult(RESULT_OK, data)
+            finish()
+        }
+    }
+}

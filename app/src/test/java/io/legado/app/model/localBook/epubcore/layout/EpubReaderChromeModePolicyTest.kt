@@ -1,1 +1,31 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRTYW1lCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViUmVhZGVyQ2hyb21lTW9kZVBvbGljeVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYGRpcmVjdCBlcHViIHJlamVjdHMgb25seSB0aGUgbmF0aXZlIGFkdmFuY2VkIG1vZGVgKCkgewogICAgICAgIGFzc2VydFRydWUoRXB1YlJlYWRlckNocm9tZU1vZGVQb2xpY3kuaXNTdXBwb3J0ZWQodHJ1ZSwgbW9kZSA9IDEsIGFkdmFuY2VkTW9kZSA9IDMpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJSZWFkZXJDaHJvbWVNb2RlUG9saWN5LmlzU3VwcG9ydGVkKHRydWUsIG1vZGUgPSAzLCBhZHZhbmNlZE1vZGUgPSAzKSkKICAgICAgICBhc3NlcnRUcnVlKEVwdWJSZWFkZXJDaHJvbWVNb2RlUG9saWN5LmlzU3VwcG9ydGVkKGZhbHNlLCBtb2RlID0gMywgYWR2YW5jZWRNb2RlID0gMykpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZGlyZWN0IGVwdWIgcmVtb3ZlcyBhZHZhbmNlZCBjaG9pY2Ugd2l0aG91dCBjaGFuZ2luZyBvcmRpbmFyeSByZWFkZXIgbW9kZXNgKCkgewogICAgICAgIHZhbCBtb2RlcyA9IGxpbmtlZE1hcE9mKDAgdG8gImhpZGUiLCAxIHRvICJjbGFzc2ljIiwgMiB0byAic3RhdHVzIiwgMyB0byAiYWR2YW5jZWQiKQoKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIGxpbmtlZE1hcE9mKDAgdG8gImhpZGUiLCAxIHRvICJjbGFzc2ljIiwgMiB0byAic3RhdHVzIiksCiAgICAgICAgICAgIEVwdWJSZWFkZXJDaHJvbWVNb2RlUG9saWN5LnNlbGVjdGFibGVNb2Rlcyhtb2RlcywgdHJ1ZSwgYWR2YW5jZWRNb2RlID0gMykKICAgICAgICApCiAgICAgICAgYXNzZXJ0U2FtZSgKICAgICAgICAgICAgbW9kZXMsCiAgICAgICAgICAgIEVwdWJSZWFkZXJDaHJvbWVNb2RlUG9saWN5LnNlbGVjdGFibGVNb2Rlcyhtb2RlcywgZmFsc2UsIGFkdmFuY2VkTW9kZSA9IDMpCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.layout
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertSame
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubReaderChromeModePolicyTest {
+
+    @Test
+    fun `direct epub rejects only the native advanced mode`() {
+        assertTrue(EpubReaderChromeModePolicy.isSupported(true, mode = 1, advancedMode = 3))
+        assertFalse(EpubReaderChromeModePolicy.isSupported(true, mode = 3, advancedMode = 3))
+        assertTrue(EpubReaderChromeModePolicy.isSupported(false, mode = 3, advancedMode = 3))
+    }
+
+    @Test
+    fun `direct epub removes advanced choice without changing ordinary reader modes`() {
+        val modes = linkedMapOf(0 to "hide", 1 to "classic", 2 to "status", 3 to "advanced")
+
+        assertEquals(
+            linkedMapOf(0 to "hide", 1 to "classic", 2 to "status"),
+            EpubReaderChromeModePolicy.selectableModes(modes, true, advancedMode = 3)
+        )
+        assertSame(
+            modes,
+            EpubReaderChromeModePolicy.selectableModes(modes, false, advancedMode = 3)
+        )
+    }
+}

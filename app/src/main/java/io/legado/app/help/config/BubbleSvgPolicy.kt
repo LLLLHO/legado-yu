@@ -1,1 +1,62 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKaW50ZXJuYWwgb2JqZWN0IEJ1YmJsZVN2Z1BvbGljeSB7CiAgICBmdW4gZXNjYXBlVGV4dCh2YWx1ZTogU3RyaW5nKTogU3RyaW5nID0gdmFsdWUucmVwbGFjZSgiJiIsICImYW1wOyIpCiAgICAgICAgLnJlcGxhY2UoIjwiLCAiJmx0OyIpLnJlcGxhY2UoIj4iLCAiJmd0OyIpLnJlcGxhY2UoIlwiIiwgIiZxdW90OyIpLnJlcGxhY2UoIiciLCAiJmFwb3M7IikKCiAgICBwcml2YXRlIHZhbCBldmVudEhhbmRsZXJQYXR0ZXJuID0gUmVnZXgoIiIiXHNvblthLXpdK1xzKj0iIiIsIFJlZ2V4T3B0aW9uLklHTk9SRV9DQVNFKQogICAgcHJpdmF0ZSB2YWwgaHJlZlBhdHRlcm4gPSBSZWdleCgKICAgICAgICAiIiIoPzpocmVmfHhsaW5rOmhyZWYpXHMqPVxzKihbIiddKSguKj8pXDEiIiIsCiAgICAgICAgc2V0T2YoUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UsIFJlZ2V4T3B0aW9uLkRPVF9NQVRDSEVTX0FMTCkKICAgICkKICAgIHByaXZhdGUgdmFsIHVybFBhdHRlcm4gPSBSZWdleCgKICAgICAgICAiIiJ1cmxccypcKCguKj8pXCkiIiIsCiAgICAgICAgc2V0T2YoUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UsIFJlZ2V4T3B0aW9uLkRPVF9NQVRDSEVTX0FMTCkKICAgICkKCiAgICBmdW4gdmFsaWRhdGUoc3ZnOiBTdHJpbmcpIHsKICAgICAgICB2YWwgbG93ZXIgPSBzdmcubG93ZXJjYXNlKExvY2FsZS5ST09UKQogICAgICAgIHJlcXVpcmUoIjxzdmciIGluIGxvd2VyKSB7ICJidWJibGUgdGVtcGxhdGUgaXMgbm90IFNWRyIgfQogICAgICAgIHJlcXVpcmUoIjwhZG9jdHlwZSIgIWluIGxvd2VyICYmICI8IWVudGl0eSIgIWluIGxvd2VyKSB7ICJidWJibGUgU1ZHIGNvbnRhaW5zIFhNTCBlbnRpdGllcyIgfQogICAgICAgIHJlcXVpcmUoIjw/eG1sLXN0eWxlc2hlZXQiICFpbiBsb3dlcikgeyAiYnViYmxlIFNWRyBjb250YWlucyBhbiBleHRlcm5hbCBzdHlsZXNoZWV0IiB9CiAgICAgICAgcmVxdWlyZSgiPHNjcmlwdCIgIWluIGxvd2VyICYmICI8Zm9yZWlnbm9iamVjdCIgIWluIGxvd2VyKSB7ICJidWJibGUgU1ZHIGNvbnRhaW5zIGFjdGl2ZSBjb250ZW50IiB9CiAgICAgICAgcmVxdWlyZSghZXZlbnRIYW5kbGVyUGF0dGVybi5jb250YWluc01hdGNoSW4oc3ZnKSkgeyAiYnViYmxlIFNWRyBjb250YWlucyBldmVudCBoYW5kbGVycyIgfQogICAgICAgIGZvciAobWF0Y2ggaW4gaHJlZlBhdHRlcm4uZmluZEFsbChzdmcpKSB7CiAgICAgICAgICAgIHJlcXVpcmVTYWZlUmVmZXJlbmNlKG1hdGNoLmdyb3VwVmFsdWVzWzJdLnRyaW0oKSwgImV4dGVybmFsIHJlZmVyZW5jZSIpCiAgICAgICAgfQogICAgICAgIGZvciAobWF0Y2ggaW4gdXJsUGF0dGVybi5maW5kQWxsKHN2ZykpIHsKICAgICAgICAgICAgcmVxdWlyZVNhZmVSZWZlcmVuY2UobWF0Y2guZ3JvdXBWYWx1ZXNbMV0udHJpbSgpLnRyaW0oJyInLCAnXCcnKSwgImV4dGVybmFsIFVSTCIpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBwYWNrYWdlUmVmZXJlbmNlcyhzdmc6IFN0cmluZyk6IFNldDxTdHJpbmc+IHsKICAgICAgICByZXR1cm4gYnVpbGRTZXQgewogICAgICAgICAgICBocmVmUGF0dGVybi5maW5kQWxsKHN2ZykuZm9yRWFjaCB7IG1hdGNoIC0+CiAgICAgICAgICAgICAgICBtYXRjaC5ncm91cFZhbHVlc1syXS50cmltKCkudGFrZUlmKDo6aXNQYWNrYWdlUmVmZXJlbmNlKT8ubGV0KDo6YWRkKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHVybFBhdHRlcm4uZmluZEFsbChzdmcpLmZvckVhY2ggeyBtYXRjaCAtPgogICAgICAgICAgICAgICAgbWF0Y2guZ3JvdXBWYWx1ZXNbMV0udHJpbSgpLnRyaW0oJyInLCAnXCcnKQogICAgICAgICAgICAgICAgICAgIC50YWtlSWYoOjppc1BhY2thZ2VSZWZlcmVuY2UpCiAgICAgICAgICAgICAgICAgICAgPy5sZXQoOjphZGQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVxdWlyZVNhZmVSZWZlcmVuY2UodmFsdWU6IFN0cmluZywgZGVzY3JpcHRpb246IFN0cmluZykgewogICAgICAgIHJlcXVpcmUoCiAgICAgICAgICAgIHZhbHVlLnN0YXJ0c1dpdGgoIiMiKSB8fAogICAgICAgICAgICAgICAgdmFsdWUuc3RhcnRzV2l0aCgiZGF0YTppbWFnZS8iLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfHwKICAgICAgICAgICAgICAgIFBhY2thZ2VSZXNvdXJjZVBvbGljeS5pc1NhZmVSZWZlcmVuY2UodmFsdWUpCiAgICAgICAgKSB7CiAgICAgICAgICAgICJidWJibGUgU1ZHIGNvbnRhaW5zIGFuICRkZXNjcmlwdGlvbiIKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNQYWNrYWdlUmVmZXJlbmNlKHZhbHVlOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gIXZhbHVlLnN0YXJ0c1dpdGgoIiMiKSAmJgogICAgICAgICAgICAhdmFsdWUuc3RhcnRzV2l0aCgiZGF0YTppbWFnZS8iLCBpZ25vcmVDYXNlID0gdHJ1ZSkgJiYKICAgICAgICAgICAgUGFja2FnZVJlc291cmNlUG9saWN5LmlzU2FmZVJlZmVyZW5jZSh2YWx1ZSkKICAgIH0KfQo=
+package io.legado.app.help.config
+
+import java.util.Locale
+
+internal object BubbleSvgPolicy {
+    fun escapeText(value: String): String = value.replace("&", "&amp;")
+        .replace("<", "&lt;").replace(">", "&gt;").replace("\"", "&quot;").replace("'", "&apos;")
+
+    private val eventHandlerPattern = Regex("""\son[a-z]+\s*=""", RegexOption.IGNORE_CASE)
+    private val hrefPattern = Regex(
+        """(?:href|xlink:href)\s*=\s*(["'])(.*?)\1""",
+        setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)
+    )
+    private val urlPattern = Regex(
+        """url\s*\((.*?)\)""",
+        setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)
+    )
+
+    fun validate(svg: String) {
+        val lower = svg.lowercase(Locale.ROOT)
+        require("<svg" in lower) { "bubble template is not SVG" }
+        require("<!doctype" !in lower && "<!entity" !in lower) { "bubble SVG contains XML entities" }
+        require("<?xml-stylesheet" !in lower) { "bubble SVG contains an external stylesheet" }
+        require("<script" !in lower && "<foreignobject" !in lower) { "bubble SVG contains active content" }
+        require(!eventHandlerPattern.containsMatchIn(svg)) { "bubble SVG contains event handlers" }
+        for (match in hrefPattern.findAll(svg)) {
+            requireSafeReference(match.groupValues[2].trim(), "external reference")
+        }
+        for (match in urlPattern.findAll(svg)) {
+            requireSafeReference(match.groupValues[1].trim().trim('"', '\''), "external URL")
+        }
+    }
+
+    fun packageReferences(svg: String): Set<String> {
+        return buildSet {
+            hrefPattern.findAll(svg).forEach { match ->
+                match.groupValues[2].trim().takeIf(::isPackageReference)?.let(::add)
+            }
+            urlPattern.findAll(svg).forEach { match ->
+                match.groupValues[1].trim().trim('"', '\'')
+                    .takeIf(::isPackageReference)
+                    ?.let(::add)
+            }
+        }
+    }
+
+    private fun requireSafeReference(value: String, description: String) {
+        require(
+            value.startsWith("#") ||
+                value.startsWith("data:image/", ignoreCase = true) ||
+                PackageResourcePolicy.isSafeReference(value)
+        ) {
+            "bubble SVG contains an $description"
+        }
+    }
+
+    private fun isPackageReference(value: String): Boolean {
+        return !value.startsWith("#") &&
+            !value.startsWith("data:image/", ignoreCase = true) &&
+            PackageResourcePolicy.isSafeReference(value)
+    }
+}

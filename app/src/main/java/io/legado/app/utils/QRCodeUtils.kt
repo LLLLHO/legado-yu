@@ -1,1 +1,479 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwRmFjdG9yeQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGFpbnQKaW1wb3J0IGFuZHJvaWQudGV4dC5UZXh0UGFpbnQKaW1wb3J0IGFuZHJvaWQudGV4dC5UZXh0VXRpbHMKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uQ29sb3JJbnQKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uRmxvYXRSYW5nZQppbXBvcnQgY29tLmdvb2dsZS56eGluZy5CYXJjb2RlRm9ybWF0CmltcG9ydCBjb20uZ29vZ2xlLnp4aW5nLkJpbmFyeUJpdG1hcAppbXBvcnQgY29tLmdvb2dsZS56eGluZy5EZWNvZGVIaW50VHlwZQppbXBvcnQgY29tLmdvb2dsZS56eGluZy5FbmNvZGVIaW50VHlwZQppbXBvcnQgY29tLmdvb2dsZS56eGluZy5MdW1pbmFuY2VTb3VyY2UKaW1wb3J0IGNvbS5nb29nbGUuenhpbmcuTXVsdGlGb3JtYXRSZWFkZXIKaW1wb3J0IGNvbS5nb29nbGUuenhpbmcuTXVsdGlGb3JtYXRXcml0ZXIKaW1wb3J0IGNvbS5nb29nbGUuenhpbmcuUkdCTHVtaW5hbmNlU291cmNlCmltcG9ydCBjb20uZ29vZ2xlLnp4aW5nLlJlc3VsdAppbXBvcnQgY29tLmdvb2dsZS56eGluZy5Xcml0ZXJFeGNlcHRpb24KaW1wb3J0IGNvbS5nb29nbGUuenhpbmcuY29tbW9uLkdsb2JhbEhpc3RvZ3JhbUJpbmFyaXplcgppbXBvcnQgY29tLmdvb2dsZS56eGluZy5jb21tb24uSHlicmlkQmluYXJpemVyCmltcG9ydCBjb20uZ29vZ2xlLnp4aW5nLnFyY29kZS5RUkNvZGVXcml0ZXIKaW1wb3J0IGNvbS5nb29nbGUuenhpbmcucXJjb2RlLmRlY29kZXIuRXJyb3JDb3JyZWN0aW9uTGV2ZWwKaW1wb3J0IGNvbS5raW5nLnp4aW5nLkRlY29kZUZvcm1hdE1hbmFnZXIKaW1wb3J0IGphdmEudXRpbC5FbnVtTWFwCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKCgpAU3VwcHJlc3MoIk1lbWJlclZpc2liaWxpdHlDYW5CZVByaXZhdGUiLCAidW51c2VkIikKb2JqZWN0IFFSQ29kZVV0aWxzIHsKCiAgICBjb25zdCB2YWwgREVGQVVMVF9SRVFfV0lEVEggPSA0ODAKICAgIGNvbnN0IHZhbCBERUZBVUxUX1JFUV9IRUlHSFQgPSA2NDAKCiAgICAvKioKICAgICAqIOeUn+aIkOS6jOe7tOeggQogICAgICogQHBhcmFtIGNvbnRlbnQg5LqM57u056CB55qE5YaF5a65CiAgICAgKiBAcGFyYW0gaGVpZ2h0UGl4IOS6jOe7tOeggeeahOmrmAogICAgICogQHBhcmFtIGxvZ28g5LqM57u056CB5Lit6Ze055qEbG9nbwogICAgICogQHBhcmFtIHJhdGlvICBsb2dv5omA5Y2g5q+U5L6LIOWboOS4uuS6jOe7tOeggeeahOacgOWkp+WuuemUmeeOh+S4ujMwJe+8jOaJgOS7peW7uuiurnJhdGlv55qE6IyD5Zu05bCP5LqOMC4zCiAgICAgKiBAcGFyYW0gZXJyb3JDb3JyZWN0aW9uTGV2ZWwKICAgICAqLwogICAgZnVuIGNyZWF0ZVFSQ29kZSgKICAgICAgICBjb250ZW50OiBTdHJpbmcsCiAgICAgICAgaGVpZ2h0UGl4OiBJbnQgPSBERUZBVUxUX1JFUV9IRUlHSFQsCiAgICAgICAgbG9nbzogQml0bWFwPyA9IG51bGwsCiAgICAgICAgQEZsb2F0UmFuZ2UoZnJvbSA9IDAuMCwgdG8gPSAxLjApIHJhdGlvOiBGbG9hdCA9IDAuMmYsCiAgICAgICAgZXJyb3JDb3JyZWN0aW9uTGV2ZWw6IEVycm9yQ29ycmVjdGlvbkxldmVsID0gRXJyb3JDb3JyZWN0aW9uTGV2ZWwuSAogICAgKTogQml0bWFwPyB7CiAgICAgICAgLy/phY3nva7lj4LmlbAKICAgICAgICB2YWwgaGludHM6IE11dGFibGVNYXA8RW5jb2RlSGludFR5cGUsIEFueT4gPSBFbnVtTWFwKEVuY29kZUhpbnRUeXBlOjpjbGFzcy5qYXZhKQogICAgICAgIGhpbnRzW0VuY29kZUhpbnRUeXBlLkNIQVJBQ1RFUl9TRVRdID0gInV0Zi04IgogICAgICAgIC8v5a656ZSZ57qn5YirCiAgICAgICAgaGludHNbRW5jb2RlSGludFR5cGUuRVJST1JfQ09SUkVDVElPTl0gPSBlcnJvckNvcnJlY3Rpb25MZXZlbAogICAgICAgIC8v6K6+572u56m655m96L656Led55qE5a695bqmCiAgICAgICAgaGludHNbRW5jb2RlSGludFR5cGUuTUFSR0lOXSA9IDEgLy9kZWZhdWx0IGlzIDQKICAgICAgICByZXR1cm4gY3JlYXRlUVJDb2RlKGNvbnRlbnQsIGhlaWdodFBpeCwgbG9nbywgcmF0aW8sIGhpbnRzKQogICAgfQoKICAgIC8qKgogICAgICog55Sf5oiQ5LqM57u056CBCiAgICAgKiBAcGFyYW0gY29udGVudCDkuoznu7TnoIHnmoTlhoXlrrkKICAgICAqIEBwYXJhbSBoZWlnaHRQaXgg5LqM57u056CB55qE6auYCiAgICAgKiBAcGFyYW0gbG9nbyDkuoznu7TnoIHkuK3pl7TnmoRsb2dvCiAgICAgKiBAcGFyYW0gcmF0aW8gIGxvZ2/miYDljaDmr5Tkvosg5Zug5Li65LqM57u056CB55qE5pyA5aSn5a656ZSZ546H5Li6MzAl77yM5omA5Lul5bu66K6ucmF0aW/nmoTojIPlm7TlsI/kuo4wLjMKICAgICAqIEBwYXJhbSBoaW50cwogICAgICogQHBhcmFtIGNvZGVDb2xvciDkuoznu7TnoIHnmoTpopzoibIKICAgICAqIEByZXR1cm4KICAgICAqLwogICAgZnVuIGNyZWF0ZVFSQ29kZSgKICAgICAgICBjb250ZW50OiBTdHJpbmc/LAogICAgICAgIGhlaWdodFBpeDogSW50LAogICAgICAgIGxvZ286IEJpdG1hcD8sCiAgICAgICAgQEZsb2F0UmFuZ2UoZnJvbSA9IDAuMCwgdG8gPSAxLjApIHJhdGlvOiBGbG9hdCA9IDAuMmYsCiAgICAgICAgaGludHM6IE1hcDxFbmNvZGVIaW50VHlwZSwgKj4sCiAgICAgICAgY29kZUNvbG9yOiBJbnQgPSBDb2xvci5CTEFDSwogICAgKTogQml0bWFwPyB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgLy8g5Zu+5YOP5pWw5o2u6L2s5o2i77yM5L2/55So5LqG55+p6Zi16L2s5o2iCiAgICAgICAgICAgIHZhbCBiaXRNYXRyaXggPQogICAgICAgICAgICAgICAgUVJDb2RlV3JpdGVyKCkuZW5jb2RlKGNvbnRlbnQsIEJhcmNvZGVGb3JtYXQuUVJfQ09ERSwgaGVpZ2h0UGl4LCBoZWlnaHRQaXgsIGhpbnRzKQogICAgICAgICAgICB2YWwgcGl4ZWxzID0gSW50QXJyYXkoaGVpZ2h0UGl4ICogaGVpZ2h0UGl4KQogICAgICAgICAgICAvLyDkuIvpnaLov5nph4zmjInnhafkuoznu7TnoIHnmoTnrpfms5XvvIzpgJDkuKrnlJ/miJDkuoznu7TnoIHnmoTlm77niYfvvIwKICAgICAgICAgICAgLy8g5Lik5LiqZm9y5b6q546v5piv5Zu+54mH5qiq5YiX5omr5o+P55qE57uT5p6cCiAgICAgICAgICAgIGZvciAoeSBpbiAwIHVudGlsIGhlaWdodFBpeCkgewogICAgICAgICAgICAgICAgZm9yICh4IGluIDAgdW50aWwgaGVpZ2h0UGl4KSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGJpdE1hdHJpeFt4LCB5XSkgewogICAgICAgICAgICAgICAgICAgICAgICBwaXhlbHNbeSAqIGhlaWdodFBpeCArIHhdID0gY29kZUNvbG9yCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgcGl4ZWxzW3kgKiBoZWlnaHRQaXggKyB4XSA9IENvbG9yLldISVRFCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICAvLyDnlJ/miJDkuoznu7TnoIHlm77niYfnmoTmoLzlvI8KICAgICAgICAgICAgdmFyIGJpdG1hcDogQml0bWFwPyA9IEJpdG1hcC5jcmVhdGVCaXRtYXAoaGVpZ2h0UGl4LCBoZWlnaHRQaXgsIEJpdG1hcC5Db25maWcuQVJHQl84ODg4KQogICAgICAgICAgICBiaXRtYXAhIS5zZXRQaXhlbHMocGl4ZWxzLCAwLCBoZWlnaHRQaXgsIDAsIDAsIGhlaWdodFBpeCwgaGVpZ2h0UGl4KQogICAgICAgICAgICBpZiAobG9nbyAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBiaXRtYXAgPSBhZGRMb2dvKGJpdG1hcCwgbG9nbywgcmF0aW8pCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGJpdG1hcAogICAgICAgIH0gY2F0Y2ggKGU6IFdyaXRlckV4Y2VwdGlvbikgewogICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgLyoqCiAgICAgKiDlnKjkuoznu7TnoIHkuK3pl7Tmt7vliqBMb2dv5Zu+5qGICiAgICAgKiBAcGFyYW0gc3JjCiAgICAgKiBAcGFyYW0gbG9nbwogICAgICogQHBhcmFtIHJhdGlvICBsb2dv5omA5Y2g5q+U5L6LIOWboOS4uuS6jOe7tOeggeeahOacgOWkp+WuuemUmeeOh+S4ujMwJe+8jOaJgOS7peW7uuiurnJhdGlv55qE6IyD5Zu05bCP5LqOMC4zCiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGFkZExvZ28oCiAgICAgICAgc3JjOiBCaXRtYXA/LAogICAgICAgIGxvZ286IEJpdG1hcD8sCiAgICAgICAgQEZsb2F0UmFuZ2UoZnJvbSA9IDAuMCwgdG8gPSAxLjApIHJhdGlvOiBGbG9hdAogICAgKTogQml0bWFwPyB7CiAgICAgICAgaWYgKHNyYyA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQogICAgICAgIGlmIChsb2dvID09IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuIHNyYwogICAgICAgIH0KCiAgICAgICAgLy/ojrflj5blm77niYfnmoTlrr3pq5gKICAgICAgICB2YWwgc3JjV2lkdGggPSBzcmMud2lkdGgKICAgICAgICB2YWwgc3JjSGVpZ2h0ID0gc3JjLmhlaWdodAogICAgICAgIHZhbCBsb2dvV2lkdGggPSBsb2dvLndpZHRoCiAgICAgICAgdmFsIGxvZ29IZWlnaHQgPSBsb2dvLmhlaWdodAogICAgICAgIGlmIChzcmNXaWR0aCA9PSAwIHx8IHNyY0hlaWdodCA9PSAwKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQogICAgICAgIGlmIChsb2dvV2lkdGggPT0gMCB8fCBsb2dvSGVpZ2h0ID09IDApIHsKICAgICAgICAgICAgcmV0dXJuIHNyYwogICAgICAgIH0KCiAgICAgICAgLy9sb2dv5aSn5bCP5Li65LqM57u056CB5pW05L2T5aSn5bCPCiAgICAgICAgdmFsIHNjYWxlRmFjdG9yID0gc3JjV2lkdGggKiByYXRpbyAvIGxvZ29XaWR0aAogICAgICAgIHZhciBiaXRtYXA6IEJpdG1hcD8gPSBCaXRtYXAuY3JlYXRlQml0bWFwKHNyY1dpZHRoLCBzcmNIZWlnaHQsIEJpdG1hcC5Db25maWcuQVJHQl84ODg4KQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBjYW52YXMgPSBDYW52YXMoYml0bWFwISEpCiAgICAgICAgICAgIGNhbnZhcy5kcmF3Qml0bWFwKHNyYywgMGYsIDBmLCBudWxsKQogICAgICAgICAgICBjYW52YXMuc2NhbGUoCiAgICAgICAgICAgICAgICBzY2FsZUZhY3RvciwKICAgICAgICAgICAgICAgIHNjYWxlRmFjdG9yLAogICAgICAgICAgICAgICAgKHNyY1dpZHRoIC8gMikudG9GbG9hdCgpLAogICAgICAgICAgICAgICAgKHNyY0hlaWdodCAvIDIpLnRvRmxvYXQoKQogICAgICAgICAgICApCiAgICAgICAgICAgIGNhbnZhcy5kcmF3Qml0bWFwKAogICAgICAgICAgICAgICAgbG9nbywKICAgICAgICAgICAgICAgICgoc3JjV2lkdGggLSBsb2dvV2lkdGgpIC8gMikudG9GbG9hdCgpLAogICAgICAgICAgICAgICAgKChzcmNIZWlnaHQgLSBsb2dvSGVpZ2h0KSAvIDIpLnRvRmxvYXQoKSwKICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgKQogICAgICAgICAgICBjYW52YXMuc2F2ZSgpCiAgICAgICAgICAgIGNhbnZhcy5yZXN0b3JlKCkKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgYml0bWFwID0gbnVsbAogICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgfQogICAgICAgIHJldHVybiBiaXRtYXAKICAgIH0KCiAgICAvKioKICAgICAqIOino+aekOS4gOe7tOeggS/kuoznu7TnoIHlm77niYcKICAgICAqIEBwYXJhbSBiaXRtYXAg6Kej5p6Q55qE5Zu+54mHCiAgICAgKiBAcGFyYW0gaGludHMg6Kej5p6Q57yW56CB57G75Z6LCiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIGZ1biBwYXJzZUNvZGUoCiAgICAgICAgYml0bWFwOiBCaXRtYXAsCiAgICAgICAgcmVxV2lkdGg6IEludCA9IERFRkFVTFRfUkVRX1dJRFRILAogICAgICAgIHJlcUhlaWdodDogSW50ID0gREVGQVVMVF9SRVFfSEVJR0hULAogICAgICAgIGhpbnRzOiBNYXA8RGVjb2RlSGludFR5cGU/LCBBbnk/PiA9IERlY29kZUZvcm1hdE1hbmFnZXIuQUxMX0hJTlRTCiAgICApOiBTdHJpbmc/IHsKICAgICAgICB2YWwgcmVzdWx0ID0gcGFyc2VDb2RlUmVzdWx0KGJpdG1hcCwgcmVxV2lkdGgsIHJlcUhlaWdodCwgaGludHMpCiAgICAgICAgcmV0dXJuIHJlc3VsdD8udGV4dAogICAgfQoKICAgIC8qKgogICAgICog6Kej5p6Q5LiA57u056CBL+S6jOe7tOeggeWbvueJhwogICAgICogQHBhcmFtIGJpdG1hcCDop6PmnpDnmoTlm77niYcKICAgICAqIEBwYXJhbSBoaW50cyDop6PmnpDnvJbnoIHnsbvlnosKICAgICAqIEByZXR1cm4KICAgICAqLwogICAgZnVuIHBhcnNlQ29kZVJlc3VsdCgKICAgICAgICBiaXRtYXA6IEJpdG1hcCwKICAgICAgICByZXFXaWR0aDogSW50ID0gREVGQVVMVF9SRVFfV0lEVEgsCiAgICAgICAgcmVxSGVpZ2h0OiBJbnQgPSBERUZBVUxUX1JFUV9IRUlHSFQsCiAgICAgICAgaGludHM6IE1hcDxEZWNvZGVIaW50VHlwZT8sIEFueT8+ID0gRGVjb2RlRm9ybWF0TWFuYWdlci5BTExfSElOVFMKICAgICk6IFJlc3VsdD8gewogICAgICAgIGlmIChiaXRtYXAud2lkdGggPiByZXFXaWR0aCB8fCBiaXRtYXAuaGVpZ2h0ID4gcmVxSGVpZ2h0KSB7CiAgICAgICAgICAgIHZhbCBibSA9IGJpdG1hcC5yZXNpemVBbmRSZWN5Y2xlKHJlcVdpZHRoLCByZXFIZWlnaHQpCiAgICAgICAgICAgIHJldHVybiBwYXJzZUNvZGVSZXN1bHQoZ2V0UkdCTHVtaW5hbmNlU291cmNlKGJtKSwgaGludHMpCiAgICAgICAgfQogICAgICAgIHJldHVybiBwYXJzZUNvZGVSZXN1bHQoZ2V0UkdCTHVtaW5hbmNlU291cmNlKGJpdG1hcCksIGhpbnRzKQogICAgfQoKICAgIC8qKgogICAgICog6Kej5p6Q5LiA57u056CBL+S6jOe7tOeggeWbvueJhwogICAgICogQHBhcmFtIHNvdXJjZQogICAgICogQHBhcmFtIGhpbnRzCiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIGZ1biBwYXJzZUNvZGVSZXN1bHQoc291cmNlOiBMdW1pbmFuY2VTb3VyY2U/LCBoaW50czogTWFwPERlY29kZUhpbnRUeXBlPywgQW55Pz4/KTogUmVzdWx0PyB7CiAgICAgICAgdmFyIHJlc3VsdDogUmVzdWx0PyA9IG51bGwKICAgICAgICB2YWwgcmVhZGVyID0gTXVsdGlGb3JtYXRSZWFkZXIoKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJlYWRlci5zZXRIaW50cyhoaW50cykKICAgICAgICAgICAgaWYgKHNvdXJjZSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICByZXN1bHQgPSBkZWNvZGVJbnRlcm5hbChyZWFkZXIsIHNvdXJjZSkKICAgICAgICAgICAgICAgIGlmIChyZXN1bHQgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIHJlc3VsdCA9IGRlY29kZUludGVybmFsKHJlYWRlciwgc291cmNlLmludmVydCgpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKHJlc3VsdCA9PSBudWxsICYmIHNvdXJjZS5pc1JvdGF0ZVN1cHBvcnRlZCkgewogICAgICAgICAgICAgICAgICAgIHJlc3VsdCA9IGRlY29kZUludGVybmFsKHJlYWRlciwgc291cmNlLnJvdGF0ZUNvdW50ZXJDbG9ja3dpc2UoKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGU6IGphdmEubGFuZy5FeGNlcHRpb24pIHsKICAgICAgICAgICAgZS5wcmludE9uRGVidWcoKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJlYWRlci5yZXNldCgpCiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQKICAgIH0KCiAgICAvKioKICAgICAqIOino+aekOS6jOe7tOeggeWbvueJhwogICAgICogQHBhcmFtIGJpdG1hcFBhdGgg6ZyA6KaB6Kej5p6Q55qE5Zu+54mH6Lev5b6ECiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIGZ1biBwYXJzZVFSQ29kZShiaXRtYXBQYXRoOiBTdHJpbmc/KTogU3RyaW5nPyB7CiAgICAgICAgdmFsIHJlc3VsdCA9IHBhcnNlUVJDb2RlUmVzdWx0KGJpdG1hcFBhdGgpCiAgICAgICAgcmV0dXJuIHJlc3VsdD8udGV4dAogICAgfQoKICAgIC8qKgogICAgICog6Kej5p6Q5LqM57u056CB5Zu+54mHCiAgICAgKiBAcGFyYW0gYml0bWFwUGF0aCDpnIDopoHop6PmnpDnmoTlm77niYfot6/lvoQKICAgICAqIEBwYXJhbSByZXFXaWR0aCDor7fmsYLnm67moIflrr3luqbvvIzlpoLmnpzlrp7pmYXlm77niYflrr3luqblpKfkuo7mraTlgLzvvIzkvJroh6rliqjov5vooYzljovnvKnlpITnkIbvvIzlvZMgcmVxV2lkdGgg5ZKMIHJlcUhlaWdodOmDveWwj+S6juaIluetieS6jjDml7bvvIzliJnkuI3ov5vooYzljovnvKnlpITnkIYKICAgICAqIEBwYXJhbSByZXFIZWlnaHQg6K+35rGC55uu5qCH6auY5bqm77yM5aaC5p6c5a6e6ZmF5Zu+54mH6auY5bqm5aSn5LqO5q2k5YC877yM5Lya6Ieq5Yqo6L+b6KGM5Y6L57yp5aSE55CG77yM5b2TIHJlcVdpZHRoIOWSjCByZXFIZWlnaHTpg73lsI/kuo7miJbnrYnkuo4w5pe277yM5YiZ5LiN6L+b6KGM5Y6L57yp5aSE55CGCiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIGZ1biBwYXJzZVFSQ29kZVJlc3VsdCgKICAgICAgICBiaXRtYXBQYXRoOiBTdHJpbmc/LAogICAgICAgIHJlcVdpZHRoOiBJbnQgPSBERUZBVUxUX1JFUV9XSURUSCwKICAgICAgICByZXFIZWlnaHQ6IEludCA9IERFRkFVTFRfUkVRX0hFSUdIVAogICAgKTogUmVzdWx0PyB7CiAgICAgICAgcmV0dXJuIHBhcnNlQ29kZVJlc3VsdChiaXRtYXBQYXRoLCByZXFXaWR0aCwgcmVxSGVpZ2h0LCBEZWNvZGVGb3JtYXRNYW5hZ2VyLlFSX0NPREVfSElOVFMpCiAgICB9CgogICAgLyoqCiAgICAgKiDop6PmnpDkuIDnu7TnoIEv5LqM57u056CB5Zu+54mHCiAgICAgKiBAcGFyYW0gYml0bWFwUGF0aCDpnIDopoHop6PmnpDnmoTlm77niYfot6/lvoQKICAgICAqIEByZXR1cm4KICAgICAqLwogICAgZnVuIHBhcnNlQ29kZSgKICAgICAgICBiaXRtYXBQYXRoOiBTdHJpbmc/LAogICAgICAgIHJlcVdpZHRoOiBJbnQgPSBERUZBVUxUX1JFUV9XSURUSCwKICAgICAgICByZXFIZWlnaHQ6IEludCA9IERFRkFVTFRfUkVRX0hFSUdIVCwKICAgICAgICBoaW50czogTWFwPERlY29kZUhpbnRUeXBlPywgQW55Pz4gPSBEZWNvZGVGb3JtYXRNYW5hZ2VyLkFMTF9ISU5UUwogICAgKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIHBhcnNlQ29kZVJlc3VsdChiaXRtYXBQYXRoLCByZXFXaWR0aCwgcmVxSGVpZ2h0LCBoaW50cyk/LnRleHQKICAgIH0KCiAgICAvKioKICAgICAqIOino+aekOS4gOe7tOeggS/kuoznu7TnoIHlm77niYcKICAgICAqIEBwYXJhbSBiaXRtYXBQYXRoIOmcgOimgeino+aekOeahOWbvueJh+i3r+W+hAogICAgICogQHBhcmFtIHJlcVdpZHRoIOivt+axguebruagh+WuveW6pu+8jOWmguaenOWunumZheWbvueJh+WuveW6puWkp+S6juatpOWAvO+8jOS8muiHquWKqOi/m+ihjOWOi+e8qeWkhOeQhu+8jOW9kyByZXFXaWR0aCDlkowgcmVxSGVpZ2h06YO95bCP5LqO5oiW562J5LqOMOaXtu+8jOWImeS4jei/m+ihjOWOi+e8qeWkhOeQhgogICAgICogQHBhcmFtIHJlcUhlaWdodCDor7fmsYLnm67moIfpq5jluqbvvIzlpoLmnpzlrp7pmYXlm77niYfpq5jluqblpKfkuo7mraTlgLzvvIzkvJroh6rliqjov5vooYzljovnvKnlpITnkIbvvIzlvZMgcmVxV2lkdGgg5ZKMIHJlcUhlaWdodOmDveWwj+S6juaIluetieS6jjDml7bvvIzliJnkuI3ov5vooYzljovnvKnlpITnkIYKICAgICAqIEBwYXJhbSBoaW50cyDop6PmnpDnvJbnoIHnsbvlnosKICAgICAqIEByZXR1cm4KICAgICAqLwogICAgZnVuIHBhcnNlQ29kZVJlc3VsdCgKICAgICAgICBiaXRtYXBQYXRoOiBTdHJpbmc/LAogICAgICAgIHJlcVdpZHRoOiBJbnQgPSBERUZBVUxUX1JFUV9XSURUSCwKICAgICAgICByZXFIZWlnaHQ6IEludCA9IERFRkFVTFRfUkVRX0hFSUdIVCwKICAgICAgICBoaW50czogTWFwPERlY29kZUhpbnRUeXBlPywgQW55Pz4gPSBEZWNvZGVGb3JtYXRNYW5hZ2VyLkFMTF9ISU5UUwogICAgKTogUmVzdWx0PyB7CiAgICAgICAgdmFyIHJlc3VsdDogUmVzdWx0PyA9IG51bGwKICAgICAgICB2YWwgcmVhZGVyID0gTXVsdGlGb3JtYXRSZWFkZXIoKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJlYWRlci5zZXRIaW50cyhoaW50cykKICAgICAgICAgICAgdmFsIHNvdXJjZSA9IGdldFJHQkx1bWluYW5jZVNvdXJjZShjb21wcmVzc0JpdG1hcChiaXRtYXBQYXRoLCByZXFXaWR0aCwgcmVxSGVpZ2h0KSkKICAgICAgICAgICAgcmVzdWx0ID0gZGVjb2RlSW50ZXJuYWwocmVhZGVyLCBzb3VyY2UpCiAgICAgICAgICAgIGlmIChyZXN1bHQgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgcmVzdWx0ID0gZGVjb2RlSW50ZXJuYWwocmVhZGVyLCBzb3VyY2UuaW52ZXJ0KCkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHJlc3VsdCA9PSBudWxsICYmIHNvdXJjZS5pc1JvdGF0ZVN1cHBvcnRlZCkgewogICAgICAgICAgICAgICAgcmVzdWx0ID0gZGVjb2RlSW50ZXJuYWwocmVhZGVyLCBzb3VyY2Uucm90YXRlQ291bnRlckNsb2Nrd2lzZSgpKQogICAgICAgICAgICB9CiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICByZWFkZXIucmVzZXQoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVjb2RlSW50ZXJuYWwocmVhZGVyOiBNdWx0aUZvcm1hdFJlYWRlciwgc291cmNlOiBMdW1pbmFuY2VTb3VyY2UpOiBSZXN1bHQ/IHsKICAgICAgICB2YXIgcmVzdWx0OiBSZXN1bHQ/ID0gbnVsbAogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAvL+mHh+eUqEh5YnJpZEJpbmFyaXplcuino+aekAogICAgICAgICAgICAgICAgcmVzdWx0ID0gcmVhZGVyLmRlY29kZVdpdGhTdGF0ZShCaW5hcnlCaXRtYXAoSHlicmlkQmluYXJpemVyKHNvdXJjZSkpKQogICAgICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAocmVzdWx0ID09IG51bGwpIHsKICAgICAgICAgICAgICAgIC8v5aaC5p6c5rKh5pyJ6Kej5p6Q5oiQ5Yqf77yM5YaN6YeH55SoR2xvYmFsSGlzdG9ncmFtQmluYXJpemVy6Kej5p6Q5LiA5qyhCiAgICAgICAgICAgICAgICByZXN1bHQgPSByZWFkZXIuZGVjb2RlV2l0aFN0YXRlKEJpbmFyeUJpdG1hcChHbG9iYWxIaXN0b2dyYW1CaW5hcml6ZXIoc291cmNlKSkpCiAgICAgICAgICAgIH0KICAgICAgICB9IGNhdGNoIChfOiBFeGNlcHRpb24pIHsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgfQoKCiAgICAvKioKICAgICAqIOWOi+e8qeWbvueJhwogICAgICogQHBhcmFtIHBhdGgKICAgICAqIEByZXR1cm4KICAgICAqLwogICAgcHJpdmF0ZSBmdW4gY29tcHJlc3NCaXRtYXAocGF0aDogU3RyaW5nPywgcmVxV2lkdGg6IEludCwgcmVxSGVpZ2h0OiBJbnQpOiBCaXRtYXAgewogICAgICAgIGlmIChyZXFXaWR0aCA+IDAgJiYgcmVxSGVpZ2h0ID4gMCkgeyAvL+mDveWkp+S6jui/m+ihjOWIpOaWreaYr+WQpuWOi+e8qQogICAgICAgICAgICB2YWwgbmV3T3B0cyA9IEJpdG1hcEZhY3RvcnkuT3B0aW9ucygpCiAgICAgICAgICAgIC8vIOW8gOWni+ivu+WFpeWbvueJh++8jOatpOaXtuaKim9wdGlvbnMuaW5KdXN0RGVjb2RlQm91bmRzIOiuvuWbnnRydWXkuoYKICAgICAgICAgICAgbmV3T3B0cy5pbkp1c3REZWNvZGVCb3VuZHMgPSB0cnVlIC8v6I635Y+W5Y6f5aeL5Zu+54mH5aSn5bCPCiAgICAgICAgICAgIEJpdG1hcEZhY3RvcnkuZGVjb2RlRmlsZShwYXRoLCBuZXdPcHRzKSAvLyDmraTml7bov5Tlm55ibeS4uuepugogICAgICAgICAgICB2YWwgd2lkdGggPSBuZXdPcHRzLm91dFdpZHRoLnRvRmxvYXQoKQogICAgICAgICAgICB2YWwgaGVpZ2h0ID0gbmV3T3B0cy5vdXRIZWlnaHQudG9GbG9hdCgpCiAgICAgICAgICAgIC8vIOe8qeaUvuavlO+8jOeUseS6juaYr+WbuuWumuavlOS+i+e8qeaUvu+8jOWPqueUqOmrmOaIluiAheWuveWFtuS4reS4gOS4quaVsOaNrui/m+ihjOiuoeeul+WNs+WPrwogICAgICAgICAgICB2YXIgd1NpemUgPSAxIC8vIHdTaXplPTHooajnpLrkuI3nvKnmlL4KICAgICAgICAgICAgaWYgKHdpZHRoID4gcmVxV2lkdGgpIHsgLy8g5aaC5p6c5a695bqm5aSn55qE6K+d5qC55o2u5a695bqm5Zu65a6a5aSn5bCP57yp5pS+CiAgICAgICAgICAgICAgICB3U2l6ZSA9ICh3aWR0aCAvIHJlcVdpZHRoKS50b0ludCgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFyIGhTaXplID0gMSAvLyB3U2l6ZT0x6KGo56S65LiN57yp5pS+CiAgICAgICAgICAgIGlmIChoZWlnaHQgPiByZXFIZWlnaHQpIHsgLy8g5aaC5p6c6auY5bqm6auY55qE6K+d5qC55o2u5a695bqm5Zu65a6a5aSn5bCP57yp5pS+CiAgICAgICAgICAgICAgICBoU2l6ZSA9IChoZWlnaHQgLyByZXFIZWlnaHQpLnRvSW50KCkKICAgICAgICAgICAgfQogICAgICAgICAgICB2YXIgc2l6ZSA9IG1heCh3U2l6ZSwgaFNpemUpCiAgICAgICAgICAgIGlmIChzaXplIDw9IDApIHNpemUgPSAxCiAgICAgICAgICAgIG5ld09wdHMuaW5TYW1wbGVTaXplID0gc2l6ZSAvLyDorr7nva7nvKnmlL7mr5TkvosKICAgICAgICAgICAgLy8g6YeN5paw6K+75YWl5Zu+54mH77yM5rOo5oSP5q2k5pe25bey57uP5oqKb3B0aW9ucy5pbkp1c3REZWNvZGVCb3VuZHMg6K6+5ZueZmFsc2XkuoYKICAgICAgICAgICAgbmV3T3B0cy5pbkp1c3REZWNvZGVCb3VuZHMgPSBmYWxzZQogICAgICAgICAgICByZXR1cm4gQml0bWFwRmFjdG9yeS5kZWNvZGVGaWxlKHBhdGgsIG5ld09wdHMpCiAgICAgICAgfQogICAgICAgIHJldHVybiBCaXRtYXBGYWN0b3J5LmRlY29kZUZpbGUocGF0aCkKICAgIH0KCgogICAgLyoqCiAgICAgKiDojrflj5ZSR0JMdW1pbmFuY2VTb3VyY2UKICAgICAqIEBwYXJhbSBiaXRtYXAKICAgICAqIEByZXR1cm4KICAgICAqLwogICAgcHJpdmF0ZSBmdW4gZ2V0UkdCTHVtaW5hbmNlU291cmNlKGJpdG1hcDogQml0bWFwKTogUkdCTHVtaW5hbmNlU291cmNlIHsKICAgICAgICB2YWwgd2lkdGggPSBiaXRtYXAud2lkdGgKICAgICAgICB2YWwgaGVpZ2h0ID0gYml0bWFwLmhlaWdodAogICAgICAgIHZhbCBwaXhlbHMgPSBJbnRBcnJheSh3aWR0aCAqIGhlaWdodCkKICAgICAgICBiaXRtYXAuZ2V0UGl4ZWxzKHBpeGVscywgMCwgYml0bWFwLndpZHRoLCAwLCAwLCBiaXRtYXAud2lkdGgsIGJpdG1hcC5oZWlnaHQpCiAgICAgICAgcmV0dXJuIFJHQkx1bWluYW5jZVNvdXJjZSh3aWR0aCwgaGVpZ2h0LCBwaXhlbHMpCiAgICB9CgogICAgLyoqCiAgICAgKiDnlJ/miJDmnaHlvaLnoIEKICAgICAqIEBwYXJhbSBjb250ZW50CiAgICAgKiBAcGFyYW0gZm9ybWF0CiAgICAgKiBAcGFyYW0gZGVzaXJlZFdpZHRoCiAgICAgKiBAcGFyYW0gZGVzaXJlZEhlaWdodAogICAgICogQHBhcmFtIGhpbnRzCiAgICAgKiBAcGFyYW0gaXNTaG93VGV4dAogICAgICogQHBhcmFtIHRleHRTaXplCiAgICAgKiBAcGFyYW0gY29kZUNvbG9yCiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIGZ1biBjcmVhdGVCYXJDb2RlKAogICAgICAgIGNvbnRlbnQ6IFN0cmluZz8sCiAgICAgICAgZGVzaXJlZFdpZHRoOiBJbnQsCiAgICAgICAgZGVzaXJlZEhlaWdodDogSW50LAogICAgICAgIGZvcm1hdDogQmFyY29kZUZvcm1hdCA9IEJhcmNvZGVGb3JtYXQuQ09ERV8xMjgsCiAgICAgICAgaGludHM6IE1hcDxFbmNvZGVIaW50VHlwZT8sICo+PyA9IG51bGwsCiAgICAgICAgaXNTaG93VGV4dDogQm9vbGVhbiA9IHRydWUsCiAgICAgICAgdGV4dFNpemU6IEludCA9IDQwLAogICAgICAgIEBDb2xvckludCBjb2RlQ29sb3I6IEludCA9IENvbG9yLkJMQUNLCiAgICApOiBCaXRtYXA/IHsKICAgICAgICBpZiAoVGV4dFV0aWxzLmlzRW1wdHkoY29udGVudCkpIHsKICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICB9CiAgICAgICAgdmFsIHdyaXRlciA9IE11bHRpRm9ybWF0V3JpdGVyKCkKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgcmVzdWx0ID0gd3JpdGVyLmVuY29kZSgKICAgICAgICAgICAgICAgIGNvbnRlbnQsIGZvcm1hdCwgZGVzaXJlZFdpZHRoLAogICAgICAgICAgICAgICAgZGVzaXJlZEhlaWdodCwgaGludHMKICAgICAgICAgICAgKQogICAgICAgICAgICB2YWwgd2lkdGggPSByZXN1bHQud2lkdGgKICAgICAgICAgICAgdmFsIGhlaWdodCA9IHJlc3VsdC5oZWlnaHQKICAgICAgICAgICAgdmFsIHBpeGVscyA9IEludEFycmF5KHdpZHRoICogaGVpZ2h0KQogICAgICAgICAgICAvLyBBbGwgYXJlIDAsIG9yIGJsYWNrLCBieSBkZWZhdWx0CiAgICAgICAgICAgIGZvciAoeSBpbiAwIHVudGlsIGhlaWdodCkgewogICAgICAgICAgICAgICAgdmFsIG9mZnNldCA9IHkgKiB3aWR0aAogICAgICAgICAgICAgICAgZm9yICh4IGluIDAgdW50aWwgd2lkdGgpIHsKICAgICAgICAgICAgICAgICAgICBwaXhlbHNbb2Zmc2V0ICsgeF0gPSBpZiAocmVzdWx0W3gsIHldKSBjb2RlQ29sb3IgZWxzZSBDb2xvci5XSElURQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBiaXRtYXAgPSBCaXRtYXAuY3JlYXRlQml0bWFwKAogICAgICAgICAgICAgICAgd2lkdGgsIGhlaWdodCwKICAgICAgICAgICAgICAgIEJpdG1hcC5Db25maWcuQVJHQl84ODg4CiAgICAgICAgICAgICkKICAgICAgICAgICAgYml0bWFwLnNldFBpeGVscyhwaXhlbHMsIDAsIHdpZHRoLCAwLCAwLCB3aWR0aCwgaGVpZ2h0KQogICAgICAgICAgICByZXR1cm4gaWYgKGlzU2hvd1RleHQpIHsKICAgICAgICAgICAgICAgIGFkZENvZGUoYml0bWFwLCBjb250ZW50LCB0ZXh0U2l6ZSwgY29kZUNvbG9yLCB0ZXh0U2l6ZSAvIDIpCiAgICAgICAgICAgIH0gZWxzZSBiaXRtYXAKICAgICAgICB9IGNhdGNoIChlOiBXcml0ZXJFeGNlcHRpb24pIHsKICAgICAgICAgICAgZS5wcmludE9uRGVidWcoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKICAgIC8qKgogICAgICog5p2h5b2i56CB5LiL6Z2i5re75Yqg5paH5pys5L+h5oGvCiAgICAgKiBAcGFyYW0gc3JjCiAgICAgKiBAcGFyYW0gY29kZQogICAgICogQHBhcmFtIHRleHRTaXplCiAgICAgKiBAcGFyYW0gdGV4dENvbG9yCiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGFkZENvZGUoCiAgICAgICAgc3JjOiBCaXRtYXA/LAogICAgICAgIGNvZGU6IFN0cmluZz8sCiAgICAgICAgdGV4dFNpemU6IEludCwKICAgICAgICBAQ29sb3JJbnQgdGV4dENvbG9yOiBJbnQsCiAgICAgICAgb2Zmc2V0OiBJbnQKICAgICk6IEJpdG1hcD8gewogICAgICAgIGlmIChzcmMgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgICBpZiAoVGV4dFV0aWxzLmlzRW1wdHkoY29kZSkpIHsKICAgICAgICAgICAgcmV0dXJuIHNyYwogICAgICAgIH0KCiAgICAgICAgLy/ojrflj5blm77niYfnmoTlrr3pq5gKICAgICAgICB2YWwgc3JjV2lkdGggPSBzcmMud2lkdGgKICAgICAgICB2YWwgc3JjSGVpZ2h0ID0gc3JjLmhlaWdodAogICAgICAgIGlmIChzcmNXaWR0aCA8PSAwIHx8IHNyY0hlaWdodCA8PSAwKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQogICAgICAgIHZhciBiaXRtYXA6IEJpdG1hcD8gPSBCaXRtYXAuY3JlYXRlQml0bWFwKAogICAgICAgICAgICBzcmNXaWR0aCwKICAgICAgICAgICAgc3JjSGVpZ2h0ICsgdGV4dFNpemUgKyBvZmZzZXQgKiAyLAogICAgICAgICAgICBCaXRtYXAuQ29uZmlnLkFSR0JfODg4OAogICAgICAgICkKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgY2FudmFzID0gQ2FudmFzKGJpdG1hcCEhKQogICAgICAgICAgICBjYW52YXMuZHJhd0JpdG1hcChzcmMsIDBmLCAwZiwgbnVsbCkKICAgICAgICAgICAgdmFsIHBhaW50ID0gVGV4dFBhaW50KCkKICAgICAgICAgICAgcGFpbnQudGV4dFNpemUgPSB0ZXh0U2l6ZS50b0Zsb2F0KCkKICAgICAgICAgICAgcGFpbnQuY29sb3IgPSB0ZXh0Q29sb3IKICAgICAgICAgICAgcGFpbnQudGV4dEFsaWduID0gUGFpbnQuQWxpZ24uQ0VOVEVSCiAgICAgICAgICAgIGNhbnZhcy5kcmF3VGV4dCgKICAgICAgICAgICAgICAgIGNvZGUhISwKICAgICAgICAgICAgICAgIChzcmNXaWR0aCAvIDIpLnRvRmxvYXQoKSwKICAgICAgICAgICAgICAgIChzcmNIZWlnaHQgKyB0ZXh0U2l6ZSAvIDIgKyBvZmZzZXQpLnRvRmxvYXQoKSwKICAgICAgICAgICAgICAgIHBhaW50CiAgICAgICAgICAgICkKICAgICAgICAgICAgY2FudmFzLnNhdmUoKQogICAgICAgICAgICBjYW52YXMucmVzdG9yZSgpCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGJpdG1hcCA9IG51bGwKICAgICAgICAgICAgZS5wcmludE9uRGVidWcoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gYml0bWFwCiAgICB9CgoKfQ==
+package io.legado.app.utils
+
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Paint
+import android.text.TextPaint
+import android.text.TextUtils
+import androidx.annotation.ColorInt
+import androidx.annotation.FloatRange
+import com.google.zxing.BarcodeFormat
+import com.google.zxing.BinaryBitmap
+import com.google.zxing.DecodeHintType
+import com.google.zxing.EncodeHintType
+import com.google.zxing.LuminanceSource
+import com.google.zxing.MultiFormatReader
+import com.google.zxing.MultiFormatWriter
+import com.google.zxing.RGBLuminanceSource
+import com.google.zxing.Result
+import com.google.zxing.WriterException
+import com.google.zxing.common.GlobalHistogramBinarizer
+import com.google.zxing.common.HybridBinarizer
+import com.google.zxing.qrcode.QRCodeWriter
+import com.google.zxing.qrcode.decoder.ErrorCorrectionLevel
+import com.king.zxing.DecodeFormatManager
+import java.util.EnumMap
+import kotlin.math.max
+
+
+@Suppress("MemberVisibilityCanBePrivate", "unused")
+object QRCodeUtils {
+
+    const val DEFAULT_REQ_WIDTH = 480
+    const val DEFAULT_REQ_HEIGHT = 640
+
+    /**
+     * 生成二维码
+     * @param content 二维码的内容
+     * @param heightPix 二维码的高
+     * @param logo 二维码中间的logo
+     * @param ratio  logo所占比例 因为二维码的最大容错率为30%，所以建议ratio的范围小于0.3
+     * @param errorCorrectionLevel
+     */
+    fun createQRCode(
+        content: String,
+        heightPix: Int = DEFAULT_REQ_HEIGHT,
+        logo: Bitmap? = null,
+        @FloatRange(from = 0.0, to = 1.0) ratio: Float = 0.2f,
+        errorCorrectionLevel: ErrorCorrectionLevel = ErrorCorrectionLevel.H
+    ): Bitmap? {
+        //配置参数
+        val hints: MutableMap<EncodeHintType, Any> = EnumMap(EncodeHintType::class.java)
+        hints[EncodeHintType.CHARACTER_SET] = "utf-8"
+        //容错级别
+        hints[EncodeHintType.ERROR_CORRECTION] = errorCorrectionLevel
+        //设置空白边距的宽度
+        hints[EncodeHintType.MARGIN] = 1 //default is 4
+        return createQRCode(content, heightPix, logo, ratio, hints)
+    }
+
+    /**
+     * 生成二维码
+     * @param content 二维码的内容
+     * @param heightPix 二维码的高
+     * @param logo 二维码中间的logo
+     * @param ratio  logo所占比例 因为二维码的最大容错率为30%，所以建议ratio的范围小于0.3
+     * @param hints
+     * @param codeColor 二维码的颜色
+     * @return
+     */
+    fun createQRCode(
+        content: String?,
+        heightPix: Int,
+        logo: Bitmap?,
+        @FloatRange(from = 0.0, to = 1.0) ratio: Float = 0.2f,
+        hints: Map<EncodeHintType, *>,
+        codeColor: Int = Color.BLACK
+    ): Bitmap? {
+        try {
+            // 图像数据转换，使用了矩阵转换
+            val bitMatrix =
+                QRCodeWriter().encode(content, BarcodeFormat.QR_CODE, heightPix, heightPix, hints)
+            val pixels = IntArray(heightPix * heightPix)
+            // 下面这里按照二维码的算法，逐个生成二维码的图片，
+            // 两个for循环是图片横列扫描的结果
+            for (y in 0 until heightPix) {
+                for (x in 0 until heightPix) {
+                    if (bitMatrix[x, y]) {
+                        pixels[y * heightPix + x] = codeColor
+                    } else {
+                        pixels[y * heightPix + x] = Color.WHITE
+                    }
+                }
+            }
+
+            // 生成二维码图片的格式
+            var bitmap: Bitmap? = Bitmap.createBitmap(heightPix, heightPix, Bitmap.Config.ARGB_8888)
+            bitmap!!.setPixels(pixels, 0, heightPix, 0, 0, heightPix, heightPix)
+            if (logo != null) {
+                bitmap = addLogo(bitmap, logo, ratio)
+            }
+            return bitmap
+        } catch (e: WriterException) {
+            e.printOnDebug()
+        }
+        return null
+    }
+
+    /**
+     * 在二维码中间添加Logo图案
+     * @param src
+     * @param logo
+     * @param ratio  logo所占比例 因为二维码的最大容错率为30%，所以建议ratio的范围小于0.3
+     * @return
+     */
+    private fun addLogo(
+        src: Bitmap?,
+        logo: Bitmap?,
+        @FloatRange(from = 0.0, to = 1.0) ratio: Float
+    ): Bitmap? {
+        if (src == null) {
+            return null
+        }
+        if (logo == null) {
+            return src
+        }
+
+        //获取图片的宽高
+        val srcWidth = src.width
+        val srcHeight = src.height
+        val logoWidth = logo.width
+        val logoHeight = logo.height
+        if (srcWidth == 0 || srcHeight == 0) {
+            return null
+        }
+        if (logoWidth == 0 || logoHeight == 0) {
+            return src
+        }
+
+        //logo大小为二维码整体大小
+        val scaleFactor = srcWidth * ratio / logoWidth
+        var bitmap: Bitmap? = Bitmap.createBitmap(srcWidth, srcHeight, Bitmap.Config.ARGB_8888)
+        try {
+            val canvas = Canvas(bitmap!!)
+            canvas.drawBitmap(src, 0f, 0f, null)
+            canvas.scale(
+                scaleFactor,
+                scaleFactor,
+                (srcWidth / 2).toFloat(),
+                (srcHeight / 2).toFloat()
+            )
+            canvas.drawBitmap(
+                logo,
+                ((srcWidth - logoWidth) / 2).toFloat(),
+                ((srcHeight - logoHeight) / 2).toFloat(),
+                null
+            )
+            canvas.save()
+            canvas.restore()
+        } catch (e: Exception) {
+            bitmap = null
+            e.printOnDebug()
+        }
+        return bitmap
+    }
+
+    /**
+     * 解析一维码/二维码图片
+     * @param bitmap 解析的图片
+     * @param hints 解析编码类型
+     * @return
+     */
+    fun parseCode(
+        bitmap: Bitmap,
+        reqWidth: Int = DEFAULT_REQ_WIDTH,
+        reqHeight: Int = DEFAULT_REQ_HEIGHT,
+        hints: Map<DecodeHintType?, Any?> = DecodeFormatManager.ALL_HINTS
+    ): String? {
+        val result = parseCodeResult(bitmap, reqWidth, reqHeight, hints)
+        return result?.text
+    }
+
+    /**
+     * 解析一维码/二维码图片
+     * @param bitmap 解析的图片
+     * @param hints 解析编码类型
+     * @return
+     */
+    fun parseCodeResult(
+        bitmap: Bitmap,
+        reqWidth: Int = DEFAULT_REQ_WIDTH,
+        reqHeight: Int = DEFAULT_REQ_HEIGHT,
+        hints: Map<DecodeHintType?, Any?> = DecodeFormatManager.ALL_HINTS
+    ): Result? {
+        if (bitmap.width > reqWidth || bitmap.height > reqHeight) {
+            val bm = bitmap.resizeAndRecycle(reqWidth, reqHeight)
+            return parseCodeResult(getRGBLuminanceSource(bm), hints)
+        }
+        return parseCodeResult(getRGBLuminanceSource(bitmap), hints)
+    }
+
+    /**
+     * 解析一维码/二维码图片
+     * @param source
+     * @param hints
+     * @return
+     */
+    fun parseCodeResult(source: LuminanceSource?, hints: Map<DecodeHintType?, Any?>?): Result? {
+        var result: Result? = null
+        val reader = MultiFormatReader()
+        try {
+            reader.setHints(hints)
+            if (source != null) {
+                result = decodeInternal(reader, source)
+                if (result == null) {
+                    result = decodeInternal(reader, source.invert())
+                }
+                if (result == null && source.isRotateSupported) {
+                    result = decodeInternal(reader, source.rotateCounterClockwise())
+                }
+            }
+        } catch (e: java.lang.Exception) {
+            e.printOnDebug()
+        } finally {
+            reader.reset()
+        }
+        return result
+    }
+
+    /**
+     * 解析二维码图片
+     * @param bitmapPath 需要解析的图片路径
+     * @return
+     */
+    fun parseQRCode(bitmapPath: String?): String? {
+        val result = parseQRCodeResult(bitmapPath)
+        return result?.text
+    }
+
+    /**
+     * 解析二维码图片
+     * @param bitmapPath 需要解析的图片路径
+     * @param reqWidth 请求目标宽度，如果实际图片宽度大于此值，会自动进行压缩处理，当 reqWidth 和 reqHeight都小于或等于0时，则不进行压缩处理
+     * @param reqHeight 请求目标高度，如果实际图片高度大于此值，会自动进行压缩处理，当 reqWidth 和 reqHeight都小于或等于0时，则不进行压缩处理
+     * @return
+     */
+    fun parseQRCodeResult(
+        bitmapPath: String?,
+        reqWidth: Int = DEFAULT_REQ_WIDTH,
+        reqHeight: Int = DEFAULT_REQ_HEIGHT
+    ): Result? {
+        return parseCodeResult(bitmapPath, reqWidth, reqHeight, DecodeFormatManager.QR_CODE_HINTS)
+    }
+
+    /**
+     * 解析一维码/二维码图片
+     * @param bitmapPath 需要解析的图片路径
+     * @return
+     */
+    fun parseCode(
+        bitmapPath: String?,
+        reqWidth: Int = DEFAULT_REQ_WIDTH,
+        reqHeight: Int = DEFAULT_REQ_HEIGHT,
+        hints: Map<DecodeHintType?, Any?> = DecodeFormatManager.ALL_HINTS
+    ): String? {
+        return parseCodeResult(bitmapPath, reqWidth, reqHeight, hints)?.text
+    }
+
+    /**
+     * 解析一维码/二维码图片
+     * @param bitmapPath 需要解析的图片路径
+     * @param reqWidth 请求目标宽度，如果实际图片宽度大于此值，会自动进行压缩处理，当 reqWidth 和 reqHeight都小于或等于0时，则不进行压缩处理
+     * @param reqHeight 请求目标高度，如果实际图片高度大于此值，会自动进行压缩处理，当 reqWidth 和 reqHeight都小于或等于0时，则不进行压缩处理
+     * @param hints 解析编码类型
+     * @return
+     */
+    fun parseCodeResult(
+        bitmapPath: String?,
+        reqWidth: Int = DEFAULT_REQ_WIDTH,
+        reqHeight: Int = DEFAULT_REQ_HEIGHT,
+        hints: Map<DecodeHintType?, Any?> = DecodeFormatManager.ALL_HINTS
+    ): Result? {
+        var result: Result? = null
+        val reader = MultiFormatReader()
+        try {
+            reader.setHints(hints)
+            val source = getRGBLuminanceSource(compressBitmap(bitmapPath, reqWidth, reqHeight))
+            result = decodeInternal(reader, source)
+            if (result == null) {
+                result = decodeInternal(reader, source.invert())
+            }
+            if (result == null && source.isRotateSupported) {
+                result = decodeInternal(reader, source.rotateCounterClockwise())
+            }
+        } catch (e: Exception) {
+            e.printOnDebug()
+        } finally {
+            reader.reset()
+        }
+        return result
+    }
+
+    private fun decodeInternal(reader: MultiFormatReader, source: LuminanceSource): Result? {
+        var result: Result? = null
+        try {
+            try {
+                //采用HybridBinarizer解析
+                result = reader.decodeWithState(BinaryBitmap(HybridBinarizer(source)))
+            } catch (_: Exception) {
+            }
+            if (result == null) {
+                //如果没有解析成功，再采用GlobalHistogramBinarizer解析一次
+                result = reader.decodeWithState(BinaryBitmap(GlobalHistogramBinarizer(source)))
+            }
+        } catch (_: Exception) {
+        }
+        return result
+    }
+
+
+    /**
+     * 压缩图片
+     * @param path
+     * @return
+     */
+    private fun compressBitmap(path: String?, reqWidth: Int, reqHeight: Int): Bitmap {
+        if (reqWidth > 0 && reqHeight > 0) { //都大于进行判断是否压缩
+            val newOpts = BitmapFactory.Options()
+            // 开始读入图片，此时把options.inJustDecodeBounds 设回true了
+            newOpts.inJustDecodeBounds = true //获取原始图片大小
+            BitmapFactory.decodeFile(path, newOpts) // 此时返回bm为空
+            val width = newOpts.outWidth.toFloat()
+            val height = newOpts.outHeight.toFloat()
+            // 缩放比，由于是固定比例缩放，只用高或者宽其中一个数据进行计算即可
+            var wSize = 1 // wSize=1表示不缩放
+            if (width > reqWidth) { // 如果宽度大的话根据宽度固定大小缩放
+                wSize = (width / reqWidth).toInt()
+            }
+            var hSize = 1 // wSize=1表示不缩放
+            if (height > reqHeight) { // 如果高度高的话根据宽度固定大小缩放
+                hSize = (height / reqHeight).toInt()
+            }
+            var size = max(wSize, hSize)
+            if (size <= 0) size = 1
+            newOpts.inSampleSize = size // 设置缩放比例
+            // 重新读入图片，注意此时已经把options.inJustDecodeBounds 设回false了
+            newOpts.inJustDecodeBounds = false
+            return BitmapFactory.decodeFile(path, newOpts)
+        }
+        return BitmapFactory.decodeFile(path)
+    }
+
+
+    /**
+     * 获取RGBLuminanceSource
+     * @param bitmap
+     * @return
+     */
+    private fun getRGBLuminanceSource(bitmap: Bitmap): RGBLuminanceSource {
+        val width = bitmap.width
+        val height = bitmap.height
+        val pixels = IntArray(width * height)
+        bitmap.getPixels(pixels, 0, bitmap.width, 0, 0, bitmap.width, bitmap.height)
+        return RGBLuminanceSource(width, height, pixels)
+    }
+
+    /**
+     * 生成条形码
+     * @param content
+     * @param format
+     * @param desiredWidth
+     * @param desiredHeight
+     * @param hints
+     * @param isShowText
+     * @param textSize
+     * @param codeColor
+     * @return
+     */
+    fun createBarCode(
+        content: String?,
+        desiredWidth: Int,
+        desiredHeight: Int,
+        format: BarcodeFormat = BarcodeFormat.CODE_128,
+        hints: Map<EncodeHintType?, *>? = null,
+        isShowText: Boolean = true,
+        textSize: Int = 40,
+        @ColorInt codeColor: Int = Color.BLACK
+    ): Bitmap? {
+        if (TextUtils.isEmpty(content)) {
+            return null
+        }
+        val writer = MultiFormatWriter()
+        try {
+            val result = writer.encode(
+                content, format, desiredWidth,
+                desiredHeight, hints
+            )
+            val width = result.width
+            val height = result.height
+            val pixels = IntArray(width * height)
+            // All are 0, or black, by default
+            for (y in 0 until height) {
+                val offset = y * width
+                for (x in 0 until width) {
+                    pixels[offset + x] = if (result[x, y]) codeColor else Color.WHITE
+                }
+            }
+            val bitmap = Bitmap.createBitmap(
+                width, height,
+                Bitmap.Config.ARGB_8888
+            )
+            bitmap.setPixels(pixels, 0, width, 0, 0, width, height)
+            return if (isShowText) {
+                addCode(bitmap, content, textSize, codeColor, textSize / 2)
+            } else bitmap
+        } catch (e: WriterException) {
+            e.printOnDebug()
+        }
+        return null
+    }
+
+    /**
+     * 条形码下面添加文本信息
+     * @param src
+     * @param code
+     * @param textSize
+     * @param textColor
+     * @return
+     */
+    private fun addCode(
+        src: Bitmap?,
+        code: String?,
+        textSize: Int,
+        @ColorInt textColor: Int,
+        offset: Int
+    ): Bitmap? {
+        if (src == null) {
+            return null
+        }
+        if (TextUtils.isEmpty(code)) {
+            return src
+        }
+
+        //获取图片的宽高
+        val srcWidth = src.width
+        val srcHeight = src.height
+        if (srcWidth <= 0 || srcHeight <= 0) {
+            return null
+        }
+        var bitmap: Bitmap? = Bitmap.createBitmap(
+            srcWidth,
+            srcHeight + textSize + offset * 2,
+            Bitmap.Config.ARGB_8888
+        )
+        try {
+            val canvas = Canvas(bitmap!!)
+            canvas.drawBitmap(src, 0f, 0f, null)
+            val paint = TextPaint()
+            paint.textSize = textSize.toFloat()
+            paint.color = textColor
+            paint.textAlign = Paint.Align.CENTER
+            canvas.drawText(
+                code!!,
+                (srcWidth / 2).toFloat(),
+                (srcHeight + textSize / 2 + offset).toFloat(),
+                paint
+            )
+            canvas.save()
+            canvas.restore()
+        } catch (e: Exception) {
+            bitmap = null
+            e.printOnDebug()
+        }
+        return bitmap
+    }
+
+
+}

@@ -1,1 +1,106 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpdmVEYXRhCmltcG9ydCBhbmRyb2lkeC5yb29tLkRhbwppbXBvcnQgYW5kcm9pZHgucm9vbS5EZWxldGUKaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5zZXJ0CmltcG9ydCBhbmRyb2lkeC5yb29tLk9uQ29uZmxpY3RTdHJhdGVneQppbXBvcnQgYW5kcm9pZHgucm9vbS5RdWVyeQppbXBvcnQgYW5kcm9pZHgucm9vbS5VcGRhdGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQm9va1R5cGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rR3JvdXAKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cKCkBEYW8KaW50ZXJmYWNlIEJvb2tHcm91cERhbyB7CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGJvb2tfZ3JvdXBzIHdoZXJlIGdyb3VwSWQgPSA6aWQiKQogICAgZnVuIGdldEJ5SUQoaWQ6IExvbmcpOiBCb29rR3JvdXA/CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGJvb2tfZ3JvdXBzIHdoZXJlIGdyb3VwTmFtZSA9IDpncm91cE5hbWUiKQogICAgZnVuIGdldEJ5TmFtZShncm91cE5hbWU6IFN0cmluZyk6IEJvb2tHcm91cD8KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gYm9va19ncm91cHMgT1JERVIgQlkgYG9yZGVyYCIpCiAgICBmdW4gZmxvd0FsbCgpOiBGbG93PExpc3Q8Qm9va0dyb3VwPj4KCiAgICBAZ2V0OlF1ZXJ5KAogICAgICAgICIiIgogICAgICAgIHdpdGggY29uc3QgYXMgKFNFTEVDVCBzdW0oZ3JvdXBJZCkgc3VtR3JvdXBJZCBGUk9NIGJvb2tfZ3JvdXBzIHdoZXJlIGdyb3VwSWQgPiAwKQogICAgICAgIFNFTEVDVCBib29rX2dyb3Vwcy4qIEZST00gYm9va19ncm91cHMgam9pbiBjb25zdCAKICAgICAgICB3aGVyZSBzaG93ID4gMCAKICAgICAgICBhbmQgKAogICAgICAgICAgICAoZ3JvdXBJZCA+PSAwICBhbmQgZXhpc3RzIChzZWxlY3QgMSBmcm9tIGJvb2tzIHdoZXJlIGBncm91cGAgJiBib29rX2dyb3Vwcy5ncm91cElkID4gMCkpCiAgICAgICAgICAgIG9yIGdyb3VwSWQgPSAtMQogICAgICAgICAgICBvciAoZ3JvdXBJZCA9IC0yIGFuZCBleGlzdHMgKHNlbGVjdCAxIGZyb20gYm9va3Mgd2hlcmUgdHlwZSAmICR7Qm9va1R5cGUubG9jYWx9ID4gMCkpCiAgICAgICAgICAgIG9yIChncm91cElkID0gLTMgYW5kIGV4aXN0cyAoc2VsZWN0IDEgZnJvbSBib29rcyB3aGVyZSB0eXBlICYgJHtCb29rVHlwZS5hdWRpb30gPiAwKSkKICAgICAgICAgICAgb3IgKGdyb3VwSWQgPSAtNiBhbmQgZXhpc3RzIChzZWxlY3QgMSBmcm9tIGJvb2tzIHdoZXJlIHR5cGUgJiAke0Jvb2tUeXBlLnZpZGVvfSA+IDApKQogICAgICAgICAgICBvciAoZ3JvdXBJZCA9IC0xMSBhbmQgZXhpc3RzIChzZWxlY3QgMSBmcm9tIGJvb2tzIHdoZXJlIHR5cGUgJiAke0Jvb2tUeXBlLnVwZGF0ZUVycm9yfSA+IDApKQogICAgICAgICAgICBvciAoZ3JvdXBJZCA9IC00IAogICAgICAgICAgICAgICAgYW5kIGV4aXN0cyAoCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0IDEgZnJvbSBib29rcyAKICAgICAgICAgICAgICAgICAgICB3aGVyZSB0eXBlICYgJHtCb29rVHlwZS5hdWRpb30gPSAwCiAgICAgICAgICAgICAgICAgICAgYW5kIHR5cGUgJiAke0Jvb2tUeXBlLnZpZGVvfSA9IDAKICAgICAgICAgICAgICAgICAgICBhbmQgdHlwZSAmICR7Qm9va1R5cGUubG9jYWx9ID0gMAogICAgICAgICAgICAgICAgICAgIGFuZCBjb25zdC5zdW1Hcm91cElkICYgYGdyb3VwYCA9IDAKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgICAgICBvciAoZ3JvdXBJZCA9IC01CiAgICAgICAgICAgICAgICBhbmQgZXhpc3RzICgKICAgICAgICAgICAgICAgICAgICBzZWxlY3QgMSBmcm9tIGJvb2tzIAogICAgICAgICAgICAgICAgICAgIHdoZXJlIHR5cGUgJiAke0Jvb2tUeXBlLmF1ZGlvfSA9IDAKICAgICAgICAgICAgICAgICAgICBhbmQgdHlwZSAmICR7Qm9va1R5cGUudmlkZW99ID0gMAogICAgICAgICAgICAgICAgICAgIGFuZCB0eXBlICYgJHtCb29rVHlwZS5sb2NhbH0gPiAwCiAgICAgICAgICAgICAgICAgICAgYW5kIGNvbnN0LnN1bUdyb3VwSWQgJiBgZ3JvdXBgID0gMAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIE9SREVSIEJZIGBvcmRlcmAiIiIKICAgICkKICAgIHZhbCBzaG93OiBMaXZlRGF0YTxMaXN0PEJvb2tHcm91cD4+CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGJvb2tfZ3JvdXBzIHdoZXJlIGdyb3VwSWQgPj0gMCBPUkRFUiBCWSBgb3JkZXJgIikKICAgIGZ1biBmbG93U2VsZWN0KCk6IEZsb3c8TGlzdDxCb29rR3JvdXA+PgoKICAgIEBnZXQ6UXVlcnkoIlNFTEVDVCBzdW0oZ3JvdXBJZCkgRlJPTSBib29rX2dyb3VwcyB3aGVyZSBncm91cElkID49IDAiKQogICAgdmFsIGlkc1N1bTogTG9uZwoKICAgIEBnZXQ6UXVlcnkoIlNFTEVDVCBNQVgoYG9yZGVyYCkgRlJPTSBib29rX2dyb3VwcyB3aGVyZSBncm91cElkID49IDAiKQogICAgdmFsIG1heE9yZGVyOiBJbnQKCiAgICBAZ2V0OlF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGJvb2tfZ3JvdXBzIE9SREVSIEJZIGBvcmRlcmAiKQogICAgdmFsIGFsbDogTGlzdDxCb29rR3JvdXA+CgogICAgQGdldDpRdWVyeSgic2VsZWN0IGNvdW50KCopIDwgNjQgZnJvbSBib29rX2dyb3VwcyB3aGVyZSBncm91cElkID49IDAgb3IgZ3JvdXBJZCA9PSAke0xvbmcuTUlOX1ZBTFVFfSIpCiAgICB2YWwgY2FuQWRkR3JvdXA6IEJvb2xlYW4KCiAgICBAUXVlcnkoInVwZGF0ZSBib29rX2dyb3VwcyBzZXQgc2hvdyA9IDEgd2hlcmUgZ3JvdXBJZCA9IDpncm91cElkIikKICAgIGZ1biBlbmFibGVHcm91cChncm91cElkOiBMb25nKQoKICAgIEBRdWVyeSgic2VsZWN0IGdyb3VwTmFtZSBmcm9tIGJvb2tfZ3JvdXBzIHdoZXJlIGdyb3VwSWQgPiAwIGFuZCAoZ3JvdXBJZCAmIDppZCkgPiAwIikKICAgIGZ1biBnZXRHcm91cE5hbWVzKGlkOiBMb25nKTogTGlzdDxTdHJpbmc+CgogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LlJFUExBQ0UpCiAgICBmdW4gaW5zZXJ0KHZhcmFyZyBib29rR3JvdXA6IEJvb2tHcm91cCkKCiAgICBAVXBkYXRlCiAgICBmdW4gdXBkYXRlKHZhcmFyZyBib29rR3JvdXA6IEJvb2tHcm91cCkKCiAgICBARGVsZXRlCiAgICBmdW4gZGVsZXRlKHZhcmFyZyBib29rR3JvdXA6IEJvb2tHcm91cCkKCiAgICBmdW4gaXNJblJ1bGVzKGlkOiBMb25nKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKGlkIDwgMCkgewogICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgIH0KICAgICAgICByZXR1cm4gaWQgYW5kIChpZCAtIDEpID09IDBMCiAgICB9CgogICAgZnVuIGdldFVudXNlZElkKCk6IExvbmcgewogICAgICAgIHZhciBpZCA9IDFMCiAgICAgICAgdmFsIGlkc1N1bSA9IGlkc1N1bQogICAgICAgIHdoaWxlIChpZCBhbmQgaWRzU3VtICE9IDBMKSB7CiAgICAgICAgICAgIGlkID0gaWQuc2hsKDEpCiAgICAgICAgfQogICAgICAgIHJldHVybiBpZAogICAgfQp9
+package io.legado.app.data.dao
+
+import androidx.lifecycle.LiveData
+import androidx.room.Dao
+import androidx.room.Delete
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import androidx.room.Update
+import io.legado.app.constant.BookType
+import io.legado.app.data.entities.BookGroup
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface BookGroupDao {
+
+    @Query("select * from book_groups where groupId = :id")
+    fun getByID(id: Long): BookGroup?
+
+    @Query("select * from book_groups where groupName = :groupName")
+    fun getByName(groupName: String): BookGroup?
+
+    @Query("SELECT * FROM book_groups ORDER BY `order`")
+    fun flowAll(): Flow<List<BookGroup>>
+
+    @get:Query(
+        """
+        with const as (SELECT sum(groupId) sumGroupId FROM book_groups where groupId > 0)
+        SELECT book_groups.* FROM book_groups join const 
+        where show > 0 
+        and (
+            (groupId >= 0  and exists (select 1 from books where `group` & book_groups.groupId > 0))
+            or groupId = -1
+            or (groupId = -2 and exists (select 1 from books where type & ${BookType.local} > 0))
+            or (groupId = -3 and exists (select 1 from books where type & ${BookType.audio} > 0))
+            or (groupId = -6 and exists (select 1 from books where type & ${BookType.video} > 0))
+            or (groupId = -11 and exists (select 1 from books where type & ${BookType.updateError} > 0))
+            or (groupId = -4 
+                and exists (
+                    select 1 from books 
+                    where type & ${BookType.audio} = 0
+                    and type & ${BookType.video} = 0
+                    and type & ${BookType.local} = 0
+                    and const.sumGroupId & `group` = 0
+                )
+            )
+            or (groupId = -5
+                and exists (
+                    select 1 from books 
+                    where type & ${BookType.audio} = 0
+                    and type & ${BookType.video} = 0
+                    and type & ${BookType.local} > 0
+                    and const.sumGroupId & `group` = 0
+                )
+            )
+        )
+        ORDER BY `order`"""
+    )
+    val show: LiveData<List<BookGroup>>
+
+    @Query("SELECT * FROM book_groups where groupId >= 0 ORDER BY `order`")
+    fun flowSelect(): Flow<List<BookGroup>>
+
+    @get:Query("SELECT sum(groupId) FROM book_groups where groupId >= 0")
+    val idsSum: Long
+
+    @get:Query("SELECT MAX(`order`) FROM book_groups where groupId >= 0")
+    val maxOrder: Int
+
+    @get:Query("SELECT * FROM book_groups ORDER BY `order`")
+    val all: List<BookGroup>
+
+    @get:Query("select count(*) < 64 from book_groups where groupId >= 0 or groupId == ${Long.MIN_VALUE}")
+    val canAddGroup: Boolean
+
+    @Query("update book_groups set show = 1 where groupId = :groupId")
+    fun enableGroup(groupId: Long)
+
+    @Query("select groupName from book_groups where groupId > 0 and (groupId & :id) > 0")
+    fun getGroupNames(id: Long): List<String>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg bookGroup: BookGroup)
+
+    @Update
+    fun update(vararg bookGroup: BookGroup)
+
+    @Delete
+    fun delete(vararg bookGroup: BookGroup)
+
+    fun isInRules(id: Long): Boolean {
+        if (id < 0) {
+            return true
+        }
+        return id and (id - 1) == 0L
+    }
+
+    fun getUnusedId(): Long {
+        var id = 1L
+        val idsSum = idsSum
+        while (id and idsSum != 0L) {
+            id = id.shl(1)
+        }
+        return id
+    }
+}

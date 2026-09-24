@@ -1,1 +1,70 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC4qCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgQm9va0luZm9Ub2NMb2FkVHJhY2tlclRlc3QgewogICAgQFRlc3QgZnVuIGBib29rIGluZm9ybWF0aW9uIGFycml2aW5nIGRvZXMgbm90IHR1cm4gYW4gdW5maW5pc2hlZCBkaXJlY3RvcnkgaW50byBhbiBlcnJvcmAoKSB7CiAgICAgICAgdmFsIGV2ZW50cyA9IG11dGFibGVMaXN0T2Y8Qm9va0luZm9Ub2NMb2FkU3RhdGU+KCkKICAgICAgICB2YWwgdHJhY2tlciA9IEJvb2tJbmZvVG9jTG9hZFRyYWNrZXIoZXZlbnRzOjphZGQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEJvb2tJbmZvVG9jUGhhc2UuTk9UX0xPQURFRCwgdHJhY2tlci5waGFzZUZvcigiYm9vayIpKQogICAgICAgIHZhbCByZXF1ZXN0ID0gdHJhY2tlci5iZWdpbigiYm9vayIpCiAgICAgICAgcmVwZWF0KDIwKSB7CiAgICAgICAgICAgIGFzc2VydFRydWUodHJhY2tlci5waGFzZUZvcigiYm9vayIpLmlzTG9hZGluZykKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKFIuc3RyaW5nLmxvYWRpbmcsIHRyYWNrZXIucGhhc2VGb3IoImJvb2siKS5lbXB0eU1lc3NhZ2VSZXMpCiAgICAgICAgfQogICAgICAgIHRyYWNrZXIuY29tcGxldGUocmVxdWVzdCwgImJvb2siLCAxMDApCiAgICAgICAgYXNzZXJ0RXF1YWxzKEJvb2tJbmZvVG9jUGhhc2UuUkVBRFksIHRyYWNrZXIucGhhc2VGb3IoImJvb2siKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgZXZlbnRzLnNpemUpCiAgICB9CgogICAgQFRlc3QgZnVuIGBlbXB0eSBzdWNjZXNzIGFuZCBmYWlsdXJlIGhhdmUgZGlmZmVyZW50IG1lc3NhZ2VzIGFuZCBib3RoIGZpbmlzaCBsb2FkaW5nYCgpIHsKICAgICAgICB2YWwgdHJhY2tlciA9IEJvb2tJbmZvVG9jTG9hZFRyYWNrZXIge30KICAgICAgICB0cmFja2VyLmNvbXBsZXRlKHRyYWNrZXIuYmVnaW4oImJvb2siKSwgImJvb2siLCAwKQogICAgICAgIGFzc2VydEVxdWFscyhSLnN0cmluZy5jaGFwdGVyX2xpc3RfZW1wdHksIHRyYWNrZXIucGhhc2VGb3IoImJvb2siKS5lbXB0eU1lc3NhZ2VSZXMpCiAgICAgICAgYXNzZXJ0RmFsc2UodHJhY2tlci5waGFzZUZvcigiYm9vayIpLmlzTG9hZGluZykKICAgICAgICB0cmFja2VyLmZhaWwodHJhY2tlci5iZWdpbigiYm9vayIpLCAiYm9vayIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFIuc3RyaW5nLmVycm9yX2xvYWRfdG9jLCB0cmFja2VyLnBoYXNlRm9yKCJib29rIikuZW1wdHlNZXNzYWdlUmVzKQogICAgICAgIGFzc2VydEZhbHNlKHRyYWNrZXIucGhhc2VGb3IoImJvb2siKS5pc0xvYWRpbmcpCiAgICB9CgogICAgQFRlc3QgZnVuIGBsYXRlIHN1Y2Nlc3MgYW5kIGZhaWx1cmUgY2Fubm90IGZpbmlzaCBhIG5ld2VyIHJlZnJlc2hgKCkgewogICAgICAgIHZhbCBldmVudHMgPSBtdXRhYmxlTGlzdE9mPEJvb2tJbmZvVG9jTG9hZFN0YXRlPigpCiAgICAgICAgdmFsIHRyYWNrZXIgPSBCb29rSW5mb1RvY0xvYWRUcmFja2VyKGV2ZW50czo6YWRkKQogICAgICAgIHZhbCBvbGQgPSB0cmFja2VyLmJlZ2luKCJib29rIikKICAgICAgICB2YWwgY3VycmVudCA9IHRyYWNrZXIuYmVnaW4oImJvb2siKQogICAgICAgIHRyYWNrZXIuY29tcGxldGUob2xkLCAiYm9vayIsIDEwMCkKICAgICAgICB0cmFja2VyLmZhaWwob2xkLCAiYm9vayIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIGV2ZW50cy5zaXplKQogICAgICAgIGFzc2VydFRydWUodHJhY2tlci5waGFzZUZvcigiYm9vayIpLmlzTG9hZGluZykKICAgICAgICBhc3NlcnRGYWxzZSh0cmFja2VyLmlzQ3VycmVudChvbGQpKQogICAgICAgIHRyYWNrZXIuY29tcGxldGUoY3VycmVudCwgImJvb2siLCAxMDEpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEJvb2tJbmZvVG9jUGhhc2UuUkVBRFksIHRyYWNrZXIucGhhc2VGb3IoImJvb2siKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGEgc291cmNlLWRlcml2ZWQgYm9vayB1cmwgZmluaXNoZXMgdW5kZXIgdGhlIG5ldyBpZGVudGl0eWAoKSB7CiAgICAgICAgdmFsIHRyYWNrZXIgPSBCb29rSW5mb1RvY0xvYWRUcmFja2VyIHt9CiAgICAgICAgdmFsIHJlcXVlc3QgPSB0cmFja2VyLmJlZ2luKCJodHRwczovL3NvdXJjZS50ZXN0L29sZCIpCiAgICAgICAgdHJhY2tlci5jb21wbGV0ZShyZXF1ZXN0LCAiaHR0cHM6Ly9zb3VyY2UudGVzdC9uZXciLCAzMCkKICAgICAgICBhc3NlcnRFcXVhbHMoQm9va0luZm9Ub2NQaGFzZS5SRUFEWSwgdHJhY2tlci5waGFzZUZvcigiaHR0cHM6Ly9zb3VyY2UudGVzdC9uZXciKSkKICAgICAgICBhc3NlcnRFcXVhbHMoQm9va0luZm9Ub2NQaGFzZS5OT1RfTE9BREVELCB0cmFja2VyLnBoYXNlRm9yKCJodHRwczovL3NvdXJjZS50ZXN0L29sZCIpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgcHJldmlvdXMgc291cmNlIGZhaWx1cmUgY2Fubm90IHJlcGxhY2UgdGhlIHNlbGVjdGVkIHNvdXJjZSBzdGF0ZWAoKSB7CiAgICAgICAgdmFsIHRyYWNrZXIgPSBCb29rSW5mb1RvY0xvYWRUcmFja2VyIHt9CiAgICAgICAgdmFsIG9sZCA9IHRyYWNrZXIuYmVnaW4oInNvdXJjZS1hL2Jvb2siKQogICAgICAgIHZhbCBjdXJyZW50ID0gdHJhY2tlci5iZWdpbigic291cmNlLWIvYm9vayIpCiAgICAgICAgdHJhY2tlci5jb21wbGV0ZShjdXJyZW50LCAic291cmNlLWIvYm9vayIsIDcwKQogICAgICAgIHRyYWNrZXIuZmFpbChvbGQsICJzb3VyY2UtYS9ib29rIikKICAgICAgICBhc3NlcnRFcXVhbHMoQm9va0luZm9Ub2NQaGFzZS5SRUFEWSwgdHJhY2tlci5waGFzZUZvcigic291cmNlLWIvYm9vayIpKQogICAgICAgIGFzc2VydEVxdWFscyhCb29rSW5mb1RvY1BoYXNlLk5PVF9MT0FERUQsIHRyYWNrZXIucGhhc2VGb3IoInNvdXJjZS1hL2Jvb2siKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGFuIHVudHJhY2tlZCBkZXJpdmVkIGlkZW50aXR5IGNhbiB1c2UgYXZhaWxhYmxlIGNoYXB0ZXJzIHdpdGhvdXQgYmxvY2tpbmcgdGhlIHJlYWRlcmAoKSB7CiAgICAgICAgdmFsIHRyYWNrZXIgPSBCb29rSW5mb1RvY0xvYWRUcmFja2VyIHt9CiAgICAgICAgdHJhY2tlci5iZWdpbigib3JpZ2luYWwiKQogICAgICAgIGFzc2VydEVxdWFscyhCb29rSW5mb1RvY1BoYXNlLlJFQURZLCB0cmFja2VyLnBoYXNlRm9yKCJkZXJpdmVkIiwgQm9va0luZm9Ub2NQaGFzZS5SRUFEWSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEJvb2tJbmZvVG9jUGhhc2UuTE9BRElORywgdHJhY2tlci5waGFzZUZvcigib3JpZ2luYWwiLCBCb29rSW5mb1RvY1BoYXNlLlJFQURZKSkKICAgIH0KfQo=
+package io.legado.app.ui.book.info
+
+import io.legado.app.R
+import org.junit.Assert.*
+import org.junit.Test
+
+class BookInfoTocLoadTrackerTest {
+    @Test fun `book information arriving does not turn an unfinished directory into an error`() {
+        val events = mutableListOf<BookInfoTocLoadState>()
+        val tracker = BookInfoTocLoadTracker(events::add)
+        assertEquals(BookInfoTocPhase.NOT_LOADED, tracker.phaseFor("book"))
+        val request = tracker.begin("book")
+        repeat(20) {
+            assertTrue(tracker.phaseFor("book").isLoading)
+            assertEquals(R.string.loading, tracker.phaseFor("book").emptyMessageRes)
+        }
+        tracker.complete(request, "book", 100)
+        assertEquals(BookInfoTocPhase.READY, tracker.phaseFor("book"))
+        assertEquals(2, events.size)
+    }
+
+    @Test fun `empty success and failure have different messages and both finish loading`() {
+        val tracker = BookInfoTocLoadTracker {}
+        tracker.complete(tracker.begin("book"), "book", 0)
+        assertEquals(R.string.chapter_list_empty, tracker.phaseFor("book").emptyMessageRes)
+        assertFalse(tracker.phaseFor("book").isLoading)
+        tracker.fail(tracker.begin("book"), "book")
+        assertEquals(R.string.error_load_toc, tracker.phaseFor("book").emptyMessageRes)
+        assertFalse(tracker.phaseFor("book").isLoading)
+    }
+
+    @Test fun `late success and failure cannot finish a newer refresh`() {
+        val events = mutableListOf<BookInfoTocLoadState>()
+        val tracker = BookInfoTocLoadTracker(events::add)
+        val old = tracker.begin("book")
+        val current = tracker.begin("book")
+        tracker.complete(old, "book", 100)
+        tracker.fail(old, "book")
+        assertEquals(2, events.size)
+        assertTrue(tracker.phaseFor("book").isLoading)
+        assertFalse(tracker.isCurrent(old))
+        tracker.complete(current, "book", 101)
+        assertEquals(BookInfoTocPhase.READY, tracker.phaseFor("book"))
+    }
+
+    @Test fun `a source-derived book url finishes under the new identity`() {
+        val tracker = BookInfoTocLoadTracker {}
+        val request = tracker.begin("https://source.test/old")
+        tracker.complete(request, "https://source.test/new", 30)
+        assertEquals(BookInfoTocPhase.READY, tracker.phaseFor("https://source.test/new"))
+        assertEquals(BookInfoTocPhase.NOT_LOADED, tracker.phaseFor("https://source.test/old"))
+    }
+
+    @Test fun `previous source failure cannot replace the selected source state`() {
+        val tracker = BookInfoTocLoadTracker {}
+        val old = tracker.begin("source-a/book")
+        val current = tracker.begin("source-b/book")
+        tracker.complete(current, "source-b/book", 70)
+        tracker.fail(old, "source-a/book")
+        assertEquals(BookInfoTocPhase.READY, tracker.phaseFor("source-b/book"))
+        assertEquals(BookInfoTocPhase.NOT_LOADED, tracker.phaseFor("source-a/book"))
+    }
+
+    @Test fun `an untracked derived identity can use available chapters without blocking the reader`() {
+        val tracker = BookInfoTocLoadTracker {}
+        tracker.begin("original")
+        assertEquals(BookInfoTocPhase.READY, tracker.phaseFor("derived", BookInfoTocPhase.READY))
+        assertEquals(BookInfoTocPhase.LOADING, tracker.phaseFor("original", BookInfoTocPhase.READY))
+    }
+}

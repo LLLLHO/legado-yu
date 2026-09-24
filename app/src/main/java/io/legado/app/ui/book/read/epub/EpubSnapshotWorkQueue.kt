@@ -1,1 +1,81 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgamF2YS51dGlsLkFycmF5RGVxdWUKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkV4ZWN1dG9yCgovKiogQm91bmRlZCBkaXNrIHdvcms6IHJlc3RvcmUgcmVhZHMgcHJlY2VkZSBxdWV1ZWQgd3JpdGVzLCB3aXRoIG5vIGNvbmN1cnJlbnQgc3RvcmUgYWNjZXNzLiAqLwppbnRlcm5hbCBjbGFzcyBFcHViU25hcHNob3RXb3JrUXVldWUoCiAgICBwcml2YXRlIHZhbCBleGVjdXRvcjogRXhlY3V0b3IsCiAgICBwcml2YXRlIHZhbCBjYXBhY2l0eTogSW50ID0gOCwKICAgIHByaXZhdGUgdmFsIG1heGltdW1SZWFkQnVyc3Q6IEludCA9IDgKKSB7CiAgICBpbnRlcmZhY2UgVGlja2V0IHsKICAgICAgICAvKiogUnVubmluZyBJL08gcmV0YWlucyBvd25lcnNoaXAgYW5kIGNvbXBsZXRlcyBub3JtYWxseTsgb25seSBxdWV1ZWQgd29yayBpcyBjYW5jZWxsZWQuICovCiAgICAgICAgZnVuIGNhbmNlbCgpOiBCb29sZWFuCiAgICB9CgogICAgcHJpdmF0ZSB2YWwgbG9jayA9IEFueSgpCiAgICBwcml2YXRlIHZhbCBwZW5kaW5nID0gQXJyYXlEZXF1ZTxKb2I+KCkKICAgIHByaXZhdGUgdmFyIGRyYWluaW5nID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIHJlYWRCdXJzdCA9IDAKCiAgICBpbml0IHsgcmVxdWlyZShjYXBhY2l0eSA+IDAgJiYgbWF4aW11bVJlYWRCdXJzdCA+IDApIH0KCiAgICBwcml2YXRlIGlubmVyIGNsYXNzIEpvYigKICAgICAgICB2YWwgcmVzdG9yZTogQm9vbGVhbiwKICAgICAgICB2YWwgb25EaXNjYXJkOiAoKSAtPiBVbml0LAogICAgICAgIHZhbCB3b3JrOiAoKSAtPiBVbml0CiAgICApIDogVGlja2V0IHsKICAgICAgICBvdmVycmlkZSBmdW4gY2FuY2VsKCk6IEJvb2xlYW4gewogICAgICAgICAgICB2YWwgcmVtb3ZlZCA9IHN5bmNocm9uaXplZChsb2NrKSB7IHBlbmRpbmcucmVtb3ZlKHRoaXMpIH0KICAgICAgICAgICAgaWYgKHJlbW92ZWQpIGRpc2NhcmQoKQogICAgICAgICAgICByZXR1cm4gcmVtb3ZlZAogICAgICAgIH0KCiAgICAgICAgZnVuIGRpc2NhcmQoKSB7IHJ1bkNhdGNoaW5nKG9uRGlzY2FyZCkgfQogICAgfQoKICAgIGZ1biBzdWJtaXQocmVzdG9yZTogQm9vbGVhbiwgb25EaXNjYXJkOiAoKSAtPiBVbml0LCB3b3JrOiAoKSAtPiBVbml0KTogVGlja2V0IHsKICAgICAgICB2YWwgam9iID0gSm9iKHJlc3RvcmUsIG9uRGlzY2FyZCwgd29yaykKICAgICAgICB2YXIgc3RhcnQgPSBmYWxzZQogICAgICAgIHZhbCBhY2NlcHRlZCA9IHN5bmNocm9uaXplZChsb2NrKSB7CiAgICAgICAgICAgIGlmIChwZW5kaW5nLnNpemUgPj0gY2FwYWNpdHkpIGZhbHNlIGVsc2UgewogICAgICAgICAgICAgICAgcGVuZGluZy5hZGRMYXN0KGpvYikKICAgICAgICAgICAgICAgIGlmICghZHJhaW5pbmcpIHsgZHJhaW5pbmcgPSB0cnVlOyBzdGFydCA9IHRydWUgfQogICAgICAgICAgICAgICAgdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlmICghYWNjZXB0ZWQpIGpvYi5kaXNjYXJkKCkKICAgICAgICBlbHNlIGlmIChzdGFydCkgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgZXhlY3V0b3IuZXhlY3V0ZSg6OmRyYWluKQogICAgICAgICAgICB9IGNhdGNoIChfOiBSdW50aW1lRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICB2YWwgZGlzY2FyZGVkID0gc3luY2hyb25pemVkKGxvY2spIHsKICAgICAgICAgICAgICAgICAgICBkcmFpbmluZyA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgcGVuZGluZy50b0xpc3QoKS5hbHNvIHsgcGVuZGluZy5jbGVhcigpIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGRpc2NhcmRlZC5mb3JFYWNoKEpvYjo6ZGlzY2FyZCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gam9iCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZHJhaW4oKSB7CiAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgdmFsIGpvYiA9IHN5bmNocm9uaXplZChsb2NrKSB7CiAgICAgICAgICAgICAgICB2YWwgbmV4dCA9IGlmIChyZWFkQnVyc3QgPj0gbWF4aW11bVJlYWRCdXJzdCkgewogICAgICAgICAgICAgICAgICAgIHBlbmRpbmcuZmlyc3RPck51bGwgeyAhaXQucmVzdG9yZSB9ID86IHBlbmRpbmcucGVla0ZpcnN0KCkKICAgICAgICAgICAgICAgIH0gZWxzZSBwZW5kaW5nLmZpcnN0T3JOdWxsIHsgaXQucmVzdG9yZSB9ID86IHBlbmRpbmcucGVla0ZpcnN0KCkKICAgICAgICAgICAgICAgIGlmIChuZXh0ID09IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICBkcmFpbmluZyA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgcmVhZEJ1cnN0ID0gMAogICAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcGVuZGluZy5yZW1vdmUobmV4dCkKICAgICAgICAgICAgICAgIHJlYWRCdXJzdCA9IGlmIChuZXh0LnJlc3RvcmUpIChyZWFkQnVyc3QgKyAxKS5jb2VyY2VBdE1vc3QobWF4aW11bVJlYWRCdXJzdCkgZWxzZSAwCiAgICAgICAgICAgICAgICBuZXh0CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdHJ5IHsgam9iLndvcmsoKSB9IGNhdGNoIChfOiBUaHJvd2FibGUpIHsgam9iLmRpc2NhcmQoKSB9CiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import java.util.ArrayDeque
+import java.util.concurrent.Executor
+
+/** Bounded disk work: restore reads precede queued writes, with no concurrent store access. */
+internal class EpubSnapshotWorkQueue(
+    private val executor: Executor,
+    private val capacity: Int = 8,
+    private val maximumReadBurst: Int = 8
+) {
+    interface Ticket {
+        /** Running I/O retains ownership and completes normally; only queued work is cancelled. */
+        fun cancel(): Boolean
+    }
+
+    private val lock = Any()
+    private val pending = ArrayDeque<Job>()
+    private var draining = false
+    private var readBurst = 0
+
+    init { require(capacity > 0 && maximumReadBurst > 0) }
+
+    private inner class Job(
+        val restore: Boolean,
+        val onDiscard: () -> Unit,
+        val work: () -> Unit
+    ) : Ticket {
+        override fun cancel(): Boolean {
+            val removed = synchronized(lock) { pending.remove(this) }
+            if (removed) discard()
+            return removed
+        }
+
+        fun discard() { runCatching(onDiscard) }
+    }
+
+    fun submit(restore: Boolean, onDiscard: () -> Unit, work: () -> Unit): Ticket {
+        val job = Job(restore, onDiscard, work)
+        var start = false
+        val accepted = synchronized(lock) {
+            if (pending.size >= capacity) false else {
+                pending.addLast(job)
+                if (!draining) { draining = true; start = true }
+                true
+            }
+        }
+        if (!accepted) job.discard()
+        else if (start) {
+            try {
+                executor.execute(::drain)
+            } catch (_: RuntimeException) {
+                val discarded = synchronized(lock) {
+                    draining = false
+                    pending.toList().also { pending.clear() }
+                }
+                discarded.forEach(Job::discard)
+            }
+        }
+        return job
+    }
+
+    private fun drain() {
+        while (true) {
+            val job = synchronized(lock) {
+                val next = if (readBurst >= maximumReadBurst) {
+                    pending.firstOrNull { !it.restore } ?: pending.peekFirst()
+                } else pending.firstOrNull { it.restore } ?: pending.peekFirst()
+                if (next == null) {
+                    draining = false
+                    readBurst = 0
+                    return
+                }
+                pending.remove(next)
+                readBurst = if (next.restore) (readBurst + 1).coerceAtMost(maximumReadBurst) else 0
+                next
+            }
+            try { job.work() } catch (_: Throwable) { job.discard() }
+        }
+    }
+}

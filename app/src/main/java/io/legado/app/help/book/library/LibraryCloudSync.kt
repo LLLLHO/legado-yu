@@ -1,1 +1,259 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5saWJyYXJ5CgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLkJvb2tDbG91ZEVudHJ5TW9kZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suQm9va0Nsb3VkRW50cnlNb2RlU3RvcmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmlzTG9jYWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5OZXR3b3JrVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZnJvbUpzb25PYmplY3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZlN0cmluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wdXRQcmVmU3RyaW5nCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLlN1cGVydmlzb3JKb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zeW5jLk11dGV4CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3luYy53aXRoTG9jawppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLnRpbWUuTG9jYWxEYXRlCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5Db25jdXJyZW50SGFzaE1hcAoKb2JqZWN0IExpYnJhcnlDbG91ZFN5bmMgewoKICAgIHByaXZhdGUgdmFsIHNjb3BlID0gQ29yb3V0aW5lU2NvcGUoU3VwZXJ2aXNvckpvYigpICsgRGlzcGF0Y2hlcnMuSU8pCiAgICBwcml2YXRlIHZhbCB1cGxvYWRMb2NrcyA9IENvbmN1cnJlbnRIYXNoTWFwPFN0cmluZywgTXV0ZXg+KCkKICAgIHByaXZhdGUgdmFsIGRhaWx5VXBsb2FkTG9jayA9IE11dGV4KCkKICAgIHByaXZhdGUgdmFsIHNlc3Npb25zID0gQ29uY3VycmVudEhhc2hNYXA8U3RyaW5nLCBMaWJyYXJ5Q2xvdWRTZXNzaW9uPigpCiAgICBwcml2YXRlIHZhbCBhY3RpdmVCb29rcyA9IENvbmN1cnJlbnRIYXNoTWFwPFN0cmluZywgQm9vbGVhbj4oKQoKICAgIGZ1biBjbGVhclNlc3Npb25zKCkgewogICAgICAgIHNlc3Npb25zLmNsZWFyKCkKICAgIH0KCiAgICBmdW4gZW5xdWV1ZVVwbG9hZChib29rOiBCb29rLCBjaGFwdGVyOiBCb29rQ2hhcHRlciwgY29udGVudDogU3RyaW5nKSB7CiAgICAgICAgaWYgKCFjYW5VcGxvYWQoYm9vaywgY2hhcHRlciwgY29udGVudCkpIHJldHVybgogICAgICAgIHZhbCBjb25maWcgPSBMaWJyYXJ5Q29udGFpbmVyTWFuYWdlci5tYXRjaEZvclNvdXJjZShib29rLm9yaWdpbikgPzogcmV0dXJuCiAgICAgICAgdmFsIHVwbG9hZENvbnRlbnQgPSBMaWJyYXJ5Q2xvdWRDb250ZW50LnRvVXBsb2FkVGV4dChjb250ZW50KQogICAgICAgIGlmICghc2hvdWxkVXBsb2FkQ29udGVudChjb25maWcsIHVwbG9hZENvbnRlbnQpKSByZXR1cm4KICAgICAgICB2YWwgbG9ja0tleSA9ICIke2NvbmZpZy5pZH1cdTAwMUYke0xpYnJhcnlDbG91ZEtleXMuYm9va0tleShib29rKX1cdTAwMUYke0xpYnJhcnlDbG91ZEtleXMubGlicmFyeUNoYXB0ZXJLZXkoY2hhcHRlcil9IgogICAgICAgIHZhbCBsb2NrID0gdXBsb2FkTG9ja3MuZ2V0T3JQdXQobG9ja0tleSkgeyBNdXRleCgpIH0KICAgICAgICBzY29wZS5sYXVuY2ggewogICAgICAgICAgICBsb2NrLndpdGhMb2NrIHsKICAgICAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICB1cGxvYWRDaGFwdGVyKGNvbmZpZywgYm9vaywgY2hhcHRlciwgdXBsb2FkQ29udGVudCkKICAgICAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCLkuIrkvKDkuablupPnq6DoioLlpLHotKUgJHtib29rLm5hbWV9ICR7Y2hhcHRlci50aXRsZX1cbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iLCBpdCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biBvcGVuU2Vzc2lvbihib29rOiBCb29rKTogTGlicmFyeUNsb3VkU2Vzc2lvbiB7CiAgICAgICAgdmFsIGNvbmZpZyA9IHJlYWRDb25maWcoYm9vaykKICAgICAgICB2YWwga2V5ID0gc2Vzc2lvbktleShjb25maWcsIGJvb2spCiAgICAgICAgaWYgKGtleSAhPSBudWxsKSB7CiAgICAgICAgICAgIHNlc3Npb25zW2tleV0/LmxldCB7IHJldHVybiBpdCB9CiAgICAgICAgfQogICAgICAgIHZhbCBzZXNzaW9uID0gTGlicmFyeUNsb3VkU2Vzc2lvbi5vcGVuKGJvb2ssIGNvbmZpZykKICAgICAgICBpZiAoa2V5ICE9IG51bGwpIHsKICAgICAgICAgICAgc2Vzc2lvbnNba2V5XSA9IHNlc3Npb24KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHNlc3Npb24KICAgIH0KCiAgICBzdXNwZW5kIGZ1biByZWZyZXNoU2Vzc2lvbihib29rOiBCb29rKTogTGlicmFyeUNsb3VkU2Vzc2lvbiB7CiAgICAgICAgdmFsIGNvbmZpZyA9IHJlYWRDb25maWcoYm9vaykKICAgICAgICB2YWwga2V5ID0gc2Vzc2lvbktleShjb25maWcsIGJvb2spCiAgICAgICAgaWYgKGtleSAhPSBudWxsKSBzZXNzaW9ucy5yZW1vdmUoa2V5KQogICAgICAgIHJldHVybiBvcGVuU2Vzc2lvbihib29rKQogICAgfQoKICAgIGZ1biBzZXRDbG91ZFJlYWRpbmdBY3RpdmUoYm9vazogQm9vaywgYWN0aXZlOiBCb29sZWFuKSB7CiAgICAgICAgdmFsIGtleSA9IGFjdGl2ZUtleShib29rKQogICAgICAgIGlmIChhY3RpdmUpIHsKICAgICAgICAgICAgYWN0aXZlQm9va3Nba2V5XSA9IHRydWUKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBhY3RpdmVCb29rcy5yZW1vdmUoa2V5KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gaXNDbG91ZFJlYWRpbmdBY3RpdmUoYm9vazogQm9vayk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBhY3RpdmVCb29rc1thY3RpdmVLZXkoYm9vayldID09IHRydWUKICAgIH0KCiAgICBzdXNwZW5kIGZ1biB0cnlDbG91ZEZpcnN0KGJvb2s6IEJvb2ssIGNoYXB0ZXI6IEJvb2tDaGFwdGVyKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIHNlc3Npb24gPSBvcGVuU2Vzc2lvbihib29rKQogICAgICAgIHJldHVybiBzZXNzaW9uLmRvd25sb2FkQ3VycmVudENoYXB0ZXIoY2hhcHRlcikKICAgIH0KCiAgICBzdXNwZW5kIGZ1biB0cnlDbG91ZEZhbGxiYWNrKGJvb2s6IEJvb2ssIGNoYXB0ZXI6IEJvb2tDaGFwdGVyKTogU3RyaW5nPyB7CiAgICAgICAgcmVhZENvbmZpZyhib29rKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBzZXNzaW9uID0gb3BlblNlc3Npb24oYm9vaykKICAgICAgICByZXR1cm4gc2Vzc2lvbi5kb3dubG9hZEN1cnJlbnRDaGFwdGVyKGNoYXB0ZXIpCiAgICB9CgogICAgc3VzcGVuZCBmdW4gdHJ5QWN0aXZlQ2xvdWQoYm9vazogQm9vaywgY2hhcHRlcjogQm9va0NoYXB0ZXIpOiBTdHJpbmc/IHsKICAgICAgICBpZiAoIWlzQ2xvdWRSZWFkaW5nQWN0aXZlKGJvb2spKSByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiB0cnlDbG91ZEZpcnN0KGJvb2ssIGNoYXB0ZXIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZENvbmZpZyhib29rOiBCb29rKTogTGlicmFyeUNvbnRhaW5lckNvbmZpZz8gewogICAgICAgIGlmIChCb29rQ2xvdWRFbnRyeU1vZGVTdG9yZS5nZXQoYm9vay5ib29rVXJsKSAhPSBCb29rQ2xvdWRFbnRyeU1vZGUuTElCUkFSWV9DSEFQVEVSKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQogICAgICAgIHJldHVybiBMaWJyYXJ5Q29udGFpbmVyTWFuYWdlci5yZWFkQ29udGFpbmVyKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjYW5VcGxvYWQoYm9vazogQm9vaywgY2hhcHRlcjogQm9va0NoYXB0ZXIsIGNvbnRlbnQ6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIGlmIChib29rLmlzTG9jYWwpIHJldHVybiBmYWxzZQogICAgICAgIGlmIChjaGFwdGVyLmlzVm9sdW1lKSByZXR1cm4gZmFsc2UKICAgICAgICBpZiAoY29udGVudC5pc0JsYW5rKCkpIHJldHVybiBmYWxzZQogICAgICAgIGlmIChjb250ZW50LnN0YXJ0c1dpdGgoIuiOt+WPluato+aWh+Wksei0pSIpIHx8IGNvbnRlbnQuc3RhcnRzV2l0aCgi5Yqg6L295q2j5paH5aSx6LSlIikpIHJldHVybiBmYWxzZQogICAgICAgIGlmICghTmV0d29ya1V0aWxzLmlzQXZhaWxhYmxlKCkpIHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2hvdWxkVXBsb2FkQ29udGVudChjb25maWc6IExpYnJhcnlDb250YWluZXJDb25maWcsIGNvbnRlbnQ6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIGlmIChjb250ZW50LmlzQmxhbmsoKSkgcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIG1pbkNoYXJzID0gY29uZmlnLm1pblVwbG9hZENoYXJzCiAgICAgICAgaWYgKG1pbkNoYXJzIDw9IDApIHJldHVybiB0cnVlCiAgICAgICAgcmV0dXJuIExpYnJhcnlDbG91ZENvbnRlbnQubWVhbmluZ2Z1bENoYXJDb3VudChjb250ZW50KSA+PSBtaW5DaGFycwogICAgfQoKICAgIHByaXZhdGUgZnVuIHNlc3Npb25LZXkoY29uZmlnOiBMaWJyYXJ5Q29udGFpbmVyQ29uZmlnPywgYm9vazogQm9vayk6IFN0cmluZz8gewogICAgICAgIGNvbmZpZyA/OiByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiAiJHtjb25maWcuaWR9XHUwMDFGJHtMaWJyYXJ5Q2xvdWRLZXlzLnNoYXJlZEJvb2tLZXkoYm9vayl9IgogICAgfQoKICAgIHByaXZhdGUgZnVuIGFjdGl2ZUtleShib29rOiBCb29rKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gIiR7TGlicmFyeUNsb3VkS2V5cy5ib29rS2V5KGJvb2spfVx1MDAxRiR7Ym9vay5ib29rVXJsfSIKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHVwbG9hZENoYXB0ZXIoCiAgICAgICAgY29uZmlnOiBMaWJyYXJ5Q29udGFpbmVyQ29uZmlnLAogICAgICAgIGJvb2s6IEJvb2ssCiAgICAgICAgY2hhcHRlcjogQm9va0NoYXB0ZXIsCiAgICAgICAgY29udGVudDogU3RyaW5nCiAgICApIHsKICAgICAgICB2YWwgYmFja2VuZCA9IExpYnJhcnlDbG91ZEJhY2tlbmQoY29uZmlnKQogICAgICAgIHZhbCBzaGFyZWRCb29rS2V5ID0gTGlicmFyeUNsb3VkS2V5cy5zaGFyZWRCb29rS2V5KGJvb2spCiAgICAgICAgdmFsIGV4YWN0Qm9va0tleSA9IExpYnJhcnlDbG91ZEtleXMuYm9va0tleShib29rKQogICAgICAgIHZhbCBjaGFwdGVyS2V5ID0gTGlicmFyeUNsb3VkS2V5cy5saWJyYXJ5Q2hhcHRlcktleShjaGFwdGVyKQogICAgICAgIHZhbCBzb3VyY2VLZXkgPSBMaWJyYXJ5Q2xvdWRLZXlzLnNvdXJjZUtleShib29rLm9yaWdpbikKICAgICAgICB2YWwgbm93ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICB2YWwgc2hhcmVkQ3VycmVudFBhdGggPSBMaWJyYXJ5Q2xvdWRQYXRocy52M0N1cnJlbnRQYXRoKHNoYXJlZEJvb2tLZXksIGNoYXB0ZXJLZXkpCiAgICAgICAgdmFsIGV4YWN0Q3VycmVudFBhdGggPSBMaWJyYXJ5Q2xvdWRQYXRocy52M0N1cnJlbnRQYXRoKGV4YWN0Qm9va0tleSwgY2hhcHRlcktleSkKICAgICAgICB2YWwgY29udGVudEhhc2ggPSBMaWJyYXJ5Q2xvdWRLZXlzLmNvbnRlbnRIYXNoKGNvbnRlbnQpCiAgICAgICAgdmFsIHBheWxvYWQgPSBMaWJyYXJ5Q2hhcHRlclBheWxvYWRWMygKICAgICAgICAgICAgYm9va0tleSA9IHNoYXJlZEJvb2tLZXksCiAgICAgICAgICAgIGNoYXB0ZXJLZXkgPSBjaGFwdGVyS2V5LAogICAgICAgICAgICBzb3VyY2VLZXkgPSBzb3VyY2VLZXksCiAgICAgICAgICAgIG5hbWUgPSBib29rLm5hbWUsCiAgICAgICAgICAgIGF1dGhvciA9IGJvb2suZ2V0UmVhbEF1dGhvcigpLAogICAgICAgICAgICBub3JtYWxpemVkTmFtZSA9IExpYnJhcnlDbG91ZEtleXMubm9ybWFsaXplKGJvb2submFtZSksCiAgICAgICAgICAgIG5vcm1hbGl6ZWRBdXRob3IgPSBMaWJyYXJ5Q2xvdWRLZXlzLm5vcm1hbGl6ZShib29rLmdldFJlYWxBdXRob3IoKSksCiAgICAgICAgICAgIHRpdGxlID0gY2hhcHRlci50aXRsZSwKICAgICAgICAgICAgbm9ybWFsaXplZFRpdGxlID0gTGlicmFyeUNsb3VkS2V5cy5ub3JtYWxpemUoY2hhcHRlci50aXRsZSksCiAgICAgICAgICAgIHJlbGF4ZWRUaXRsZSA9IExpYnJhcnlDbG91ZEtleXMucmVsYXhlZFRpdGxlKGNoYXB0ZXIudGl0bGUpLAogICAgICAgICAgICBvcmRpbmFsVGl0bGUgPSBMaWJyYXJ5Q2xvdWRLZXlzLmNoYXB0ZXJPcmRpbmFsKGNoYXB0ZXIudGl0bGUpLm9yRW1wdHkoKSwKICAgICAgICAgICAgY2hhcHRlckluZGV4ID0gY2hhcHRlci5pbmRleCwKICAgICAgICAgICAgc291cmNlVXJsID0gYm9vay5vcmlnaW4sCiAgICAgICAgICAgIHNvdXJjZU5hbWUgPSBib29rLm9yaWdpbk5hbWUsCiAgICAgICAgICAgIHNvdXJjZUJvb2tVcmwgPSBib29rLmJvb2tVcmwsCiAgICAgICAgICAgIHNvdXJjZUNoYXB0ZXJJZGVudGl0eSA9IGNoYXB0ZXIuY29udGVudENhY2hlSWRlbnRpdHkoKSwKICAgICAgICAgICAgY29udGVudEhhc2ggPSBjb250ZW50SGFzaCwKICAgICAgICAgICAgY29udGVudCA9IGNvbnRlbnQsCiAgICAgICAgICAgIHVwZGF0ZWRBdCA9IG5vdwogICAgICAgICkKICAgICAgICB2YWwgc2hhcmVkU3RhdGUgPSByZWFkQ3VycmVudFN0YXRlKGJhY2tlbmQsIGNvbmZpZywgYm9vaywgY2hhcHRlciwgc2hhcmVkQ3VycmVudFBhdGgsIGNvbnRlbnRIYXNoKQogICAgICAgIGlmIChzaGFyZWRTdGF0ZSA9PSBDdXJyZW50U3RhdGUuTUFUQ0hFRCkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFsIHRhcmdldFBhdGggPSBpZiAoc2hhcmVkU3RhdGUgPT0gQ3VycmVudFN0YXRlLk1JU1NJTkcgfHwgc2hhcmVkU3RhdGUgPT0gQ3VycmVudFN0YXRlLkNPTlRFTlRfQ0hBTkdFRCkgewogICAgICAgICAgICBzaGFyZWRDdXJyZW50UGF0aAogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCBleGFjdFN0YXRlID0gcmVhZEN1cnJlbnRTdGF0ZShiYWNrZW5kLCBjb25maWcsIGJvb2ssIGNoYXB0ZXIsIGV4YWN0Q3VycmVudFBhdGgsIGNvbnRlbnRIYXNoKQogICAgICAgICAgICBpZiAoZXhhY3RTdGF0ZSA9PSBDdXJyZW50U3RhdGUuTUFUQ0hFRCkgcmV0dXJuCiAgICAgICAgICAgIGV4YWN0Q3VycmVudFBhdGgKICAgICAgICB9CiAgICAgICAgdmFsIHRhcmdldEJvb2tLZXkgPSBpZiAodGFyZ2V0UGF0aCA9PSBzaGFyZWRDdXJyZW50UGF0aCkgc2hhcmVkQm9va0tleSBlbHNlIGV4YWN0Qm9va0tleQogICAgICAgIGlmICghcmVzZXJ2ZURhaWx5VXBsb2FkKGNvbmZpZykpIHJldHVybgogICAgICAgIGJhY2tlbmQudXBsb2FkKAogICAgICAgICAgICB0YXJnZXRQYXRoLAogICAgICAgICAgICBMaWJyYXJ5Q2xvdWRDcnlwdG8uZW5jb2RlSnNvbihwYXlsb2FkLmNvcHkoYm9va0tleSA9IHRhcmdldEJvb2tLZXkpLCBjb25maWcucGFzc3dvcmQsIGd6aXAgPSB0cnVlKSwKICAgICAgICAgICAgImFwcGxpY2F0aW9uL2pzb24iCiAgICAgICAgKQogICAgICAgIHNlc3Npb25zLnJlbW92ZShzZXNzaW9uS2V5KGNvbmZpZywgYm9vaykpCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biByZXNlcnZlRGFpbHlVcGxvYWQoY29uZmlnOiBMaWJyYXJ5Q29udGFpbmVyQ29uZmlnKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGxpbWl0ID0gY29uZmlnLmRhaWx5VXBsb2FkTGltaXQKICAgICAgICBpZiAobGltaXQgPD0gMCkgcmV0dXJuIHRydWUKICAgICAgICByZXR1cm4gZGFpbHlVcGxvYWRMb2NrLndpdGhMb2NrIHsKICAgICAgICAgICAgdmFsIHRvZGF5ID0gTG9jYWxEYXRlLm5vdygpLnRvU3RyaW5nKCkKICAgICAgICAgICAgdmFsIHN0YXRlID0gcmVhZERhaWx5VXBsb2FkU3RhdGUoKQogICAgICAgICAgICB2YWwgY291bnRzID0gaWYgKHN0YXRlLmRheSA9PSB0b2RheSkgewogICAgICAgICAgICAgICAgc3RhdGUuY291bnRzLnRvTXV0YWJsZU1hcCgpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBtdXRhYmxlTWFwT2YoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBjdXJyZW50ID0gY291bnRzW2NvbmZpZy5pZF0gPzogMAogICAgICAgICAgICBpZiAoY3VycmVudCA+PSBsaW1pdCkgewogICAgICAgICAgICAgICAgZmFsc2UKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGNvdW50c1tjb25maWcuaWRdID0gY3VycmVudCArIDEKICAgICAgICAgICAgICAgIGFwcEN0eC5wdXRQcmVmU3RyaW5nKFBSRUZfREFJTFlfVVBMT0FEX1NUQVRFLCBHU09OLnRvSnNvbihMaWJyYXJ5RGFpbHlVcGxvYWRTdGF0ZSh0b2RheSwgY291bnRzKSkpCiAgICAgICAgICAgICAgICB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZERhaWx5VXBsb2FkU3RhdGUoKTogTGlicmFyeURhaWx5VXBsb2FkU3RhdGUgewogICAgICAgIHJldHVybiBHU09OLmZyb21Kc29uT2JqZWN0PExpYnJhcnlEYWlseVVwbG9hZFN0YXRlPigKICAgICAgICAgICAgYXBwQ3R4LmdldFByZWZTdHJpbmcoUFJFRl9EQUlMWV9VUExPQURfU1RBVEUpLm9yRW1wdHkoKQogICAgICAgICkuZ2V0T3JOdWxsKCkgPzogTGlicmFyeURhaWx5VXBsb2FkU3RhdGUoKQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gcmVhZEN1cnJlbnRTdGF0ZSgKICAgICAgICBiYWNrZW5kOiBMaWJyYXJ5Q2xvdWRCYWNrZW5kLAogICAgICAgIGNvbmZpZzogTGlicmFyeUNvbnRhaW5lckNvbmZpZywKICAgICAgICBib29rOiBCb29rLAogICAgICAgIGNoYXB0ZXI6IEJvb2tDaGFwdGVyLAogICAgICAgIHBhdGg6IFN0cmluZywKICAgICAgICBjb250ZW50SGFzaDogU3RyaW5nCiAgICApOiBDdXJyZW50U3RhdGUgewogICAgICAgIHZhbCBieXRlcyA9IGJhY2tlbmQuZG93bmxvYWRPck51bGwocGF0aCkgPzogcmV0dXJuIEN1cnJlbnRTdGF0ZS5NSVNTSU5HCiAgICAgICAgdmFsIHBheWxvYWQgPSBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBqc29uID0gTGlicmFyeUNsb3VkQ3J5cHRvLmRlY29kZVN0cmluZyhieXRlcywgY29uZmlnLnBhc3N3b3JkKQogICAgICAgICAgICBHU09OLmZyb21Kc29uT2JqZWN0PExpYnJhcnlDaGFwdGVyUGF5bG9hZFYzPihqc29uKS5nZXRPclRocm93KCkKICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgIEFwcExvZy5wdXQoIuivu+WPluS5puW6k2N1cnJlbnTnq6DoioLlpLHotKUgJHBhdGhcbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iLCBpdCkKICAgICAgICB9LmdldE9yTnVsbCgpID86IHJldHVybiBDdXJyZW50U3RhdGUuQ09ORkxJQ1QKICAgICAgICByZXR1cm4gaWYgKExpYnJhcnlDbG91ZEtleXMucGF5bG9hZE1hdGNoZXMoYm9vaywgY2hhcHRlciwgcGF5bG9hZCkpIHsKICAgICAgICAgICAgaWYgKHBheWxvYWQuY29udGVudEhhc2ggPT0gY29udGVudEhhc2gpIHsKICAgICAgICAgICAgICAgIEN1cnJlbnRTdGF0ZS5NQVRDSEVECiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBDdXJyZW50U3RhdGUuQ09OVEVOVF9DSEFOR0VECiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBDdXJyZW50U3RhdGUuQ09ORkxJQ1QKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgUFJFRl9EQUlMWV9VUExPQURfU1RBVEUgPSAibGlicmFyeUNsb3VkRGFpbHlVcGxvYWRTdGF0ZSIKCiAgICBwcml2YXRlIGVudW0gY2xhc3MgQ3VycmVudFN0YXRlIHsKICAgICAgICBNSVNTSU5HLAogICAgICAgIENPTlRFTlRfQ0hBTkdFRCwKICAgICAgICBNQVRDSEVELAogICAgICAgIENPTkZMSUNUCiAgICB9Cn0KCnByaXZhdGUgZGF0YSBjbGFzcyBMaWJyYXJ5RGFpbHlVcGxvYWRTdGF0ZSgKICAgIHZhbCBkYXk6IFN0cmluZyA9ICIiLAogICAgdmFsIGNvdW50czogTWFwPFN0cmluZywgSW50PiA9IGVtcHR5TWFwKCkKKQo=
+package io.legado.app.help.book.library
+
+import io.legado.app.constant.AppLog
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.help.book.BookCloudEntryMode
+import io.legado.app.help.book.BookCloudEntryModeStore
+import io.legado.app.help.book.isLocal
+import io.legado.app.utils.GSON
+import io.legado.app.utils.NetworkUtils
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.putPrefString
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import splitties.init.appCtx
+import java.time.LocalDate
+import java.util.concurrent.ConcurrentHashMap
+
+object LibraryCloudSync {
+
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    private val uploadLocks = ConcurrentHashMap<String, Mutex>()
+    private val dailyUploadLock = Mutex()
+    private val sessions = ConcurrentHashMap<String, LibraryCloudSession>()
+    private val activeBooks = ConcurrentHashMap<String, Boolean>()
+
+    fun clearSessions() {
+        sessions.clear()
+    }
+
+    fun enqueueUpload(book: Book, chapter: BookChapter, content: String) {
+        if (!canUpload(book, chapter, content)) return
+        val config = LibraryContainerManager.matchForSource(book.origin) ?: return
+        val uploadContent = LibraryCloudContent.toUploadText(content)
+        if (!shouldUploadContent(config, uploadContent)) return
+        val lockKey = "${config.id}\u001F${LibraryCloudKeys.bookKey(book)}\u001F${LibraryCloudKeys.libraryChapterKey(chapter)}"
+        val lock = uploadLocks.getOrPut(lockKey) { Mutex() }
+        scope.launch {
+            lock.withLock {
+                runCatching {
+                    uploadChapter(config, book, chapter, uploadContent)
+                }.onFailure {
+                    AppLog.put("上传书库章节失败 ${book.name} ${chapter.title}\n${it.localizedMessage}", it)
+                }
+            }
+        }
+    }
+
+    suspend fun openSession(book: Book): LibraryCloudSession {
+        val config = readConfig(book)
+        val key = sessionKey(config, book)
+        if (key != null) {
+            sessions[key]?.let { return it }
+        }
+        val session = LibraryCloudSession.open(book, config)
+        if (key != null) {
+            sessions[key] = session
+        }
+        return session
+    }
+
+    suspend fun refreshSession(book: Book): LibraryCloudSession {
+        val config = readConfig(book)
+        val key = sessionKey(config, book)
+        if (key != null) sessions.remove(key)
+        return openSession(book)
+    }
+
+    fun setCloudReadingActive(book: Book, active: Boolean) {
+        val key = activeKey(book)
+        if (active) {
+            activeBooks[key] = true
+        } else {
+            activeBooks.remove(key)
+        }
+    }
+
+    fun isCloudReadingActive(book: Book): Boolean {
+        return activeBooks[activeKey(book)] == true
+    }
+
+    suspend fun tryCloudFirst(book: Book, chapter: BookChapter): String? {
+        val session = openSession(book)
+        return session.downloadCurrentChapter(chapter)
+    }
+
+    suspend fun tryCloudFallback(book: Book, chapter: BookChapter): String? {
+        readConfig(book) ?: return null
+        val session = openSession(book)
+        return session.downloadCurrentChapter(chapter)
+    }
+
+    suspend fun tryActiveCloud(book: Book, chapter: BookChapter): String? {
+        if (!isCloudReadingActive(book)) return null
+        return tryCloudFirst(book, chapter)
+    }
+
+    private fun readConfig(book: Book): LibraryContainerConfig? {
+        if (BookCloudEntryModeStore.get(book.bookUrl) != BookCloudEntryMode.LIBRARY_CHAPTER) {
+            return null
+        }
+        return LibraryContainerManager.readContainer()
+    }
+
+    private fun canUpload(book: Book, chapter: BookChapter, content: String): Boolean {
+        if (book.isLocal) return false
+        if (chapter.isVolume) return false
+        if (content.isBlank()) return false
+        if (content.startsWith("获取正文失败") || content.startsWith("加载正文失败")) return false
+        if (!NetworkUtils.isAvailable()) return false
+        return true
+    }
+
+    private fun shouldUploadContent(config: LibraryContainerConfig, content: String): Boolean {
+        if (content.isBlank()) return false
+        val minChars = config.minUploadChars
+        if (minChars <= 0) return true
+        return LibraryCloudContent.meaningfulCharCount(content) >= minChars
+    }
+
+    private fun sessionKey(config: LibraryContainerConfig?, book: Book): String? {
+        config ?: return null
+        return "${config.id}\u001F${LibraryCloudKeys.sharedBookKey(book)}"
+    }
+
+    private fun activeKey(book: Book): String {
+        return "${LibraryCloudKeys.bookKey(book)}\u001F${book.bookUrl}"
+    }
+
+    private suspend fun uploadChapter(
+        config: LibraryContainerConfig,
+        book: Book,
+        chapter: BookChapter,
+        content: String
+    ) {
+        val backend = LibraryCloudBackend(config)
+        val sharedBookKey = LibraryCloudKeys.sharedBookKey(book)
+        val exactBookKey = LibraryCloudKeys.bookKey(book)
+        val chapterKey = LibraryCloudKeys.libraryChapterKey(chapter)
+        val sourceKey = LibraryCloudKeys.sourceKey(book.origin)
+        val now = System.currentTimeMillis()
+        val sharedCurrentPath = LibraryCloudPaths.v3CurrentPath(sharedBookKey, chapterKey)
+        val exactCurrentPath = LibraryCloudPaths.v3CurrentPath(exactBookKey, chapterKey)
+        val contentHash = LibraryCloudKeys.contentHash(content)
+        val payload = LibraryChapterPayloadV3(
+            bookKey = sharedBookKey,
+            chapterKey = chapterKey,
+            sourceKey = sourceKey,
+            name = book.name,
+            author = book.getRealAuthor(),
+            normalizedName = LibraryCloudKeys.normalize(book.name),
+            normalizedAuthor = LibraryCloudKeys.normalize(book.getRealAuthor()),
+            title = chapter.title,
+            normalizedTitle = LibraryCloudKeys.normalize(chapter.title),
+            relaxedTitle = LibraryCloudKeys.relaxedTitle(chapter.title),
+            ordinalTitle = LibraryCloudKeys.chapterOrdinal(chapter.title).orEmpty(),
+            chapterIndex = chapter.index,
+            sourceUrl = book.origin,
+            sourceName = book.originName,
+            sourceBookUrl = book.bookUrl,
+            sourceChapterIdentity = chapter.contentCacheIdentity(),
+            contentHash = contentHash,
+            content = content,
+            updatedAt = now
+        )
+        val sharedState = readCurrentState(backend, config, book, chapter, sharedCurrentPath, contentHash)
+        if (sharedState == CurrentState.MATCHED) {
+            return
+        }
+        val targetPath = if (sharedState == CurrentState.MISSING || sharedState == CurrentState.CONTENT_CHANGED) {
+            sharedCurrentPath
+        } else {
+            val exactState = readCurrentState(backend, config, book, chapter, exactCurrentPath, contentHash)
+            if (exactState == CurrentState.MATCHED) return
+            exactCurrentPath
+        }
+        val targetBookKey = if (targetPath == sharedCurrentPath) sharedBookKey else exactBookKey
+        if (!reserveDailyUpload(config)) return
+        backend.upload(
+            targetPath,
+            LibraryCloudCrypto.encodeJson(payload.copy(bookKey = targetBookKey), config.password, gzip = true),
+            "application/json"
+        )
+        sessions.remove(sessionKey(config, book))
+    }
+
+    private suspend fun reserveDailyUpload(config: LibraryContainerConfig): Boolean {
+        val limit = config.dailyUploadLimit
+        if (limit <= 0) return true
+        return dailyUploadLock.withLock {
+            val today = LocalDate.now().toString()
+            val state = readDailyUploadState()
+            val counts = if (state.day == today) {
+                state.counts.toMutableMap()
+            } else {
+                mutableMapOf()
+            }
+            val current = counts[config.id] ?: 0
+            if (current >= limit) {
+                false
+            } else {
+                counts[config.id] = current + 1
+                appCtx.putPrefString(PREF_DAILY_UPLOAD_STATE, GSON.toJson(LibraryDailyUploadState(today, counts)))
+                true
+            }
+        }
+    }
+
+    private fun readDailyUploadState(): LibraryDailyUploadState {
+        return GSON.fromJsonObject<LibraryDailyUploadState>(
+            appCtx.getPrefString(PREF_DAILY_UPLOAD_STATE).orEmpty()
+        ).getOrNull() ?: LibraryDailyUploadState()
+    }
+
+    private suspend fun readCurrentState(
+        backend: LibraryCloudBackend,
+        config: LibraryContainerConfig,
+        book: Book,
+        chapter: BookChapter,
+        path: String,
+        contentHash: String
+    ): CurrentState {
+        val bytes = backend.downloadOrNull(path) ?: return CurrentState.MISSING
+        val payload = runCatching {
+            val json = LibraryCloudCrypto.decodeString(bytes, config.password)
+            GSON.fromJsonObject<LibraryChapterPayloadV3>(json).getOrThrow()
+        }.onFailure {
+            AppLog.put("读取书库current章节失败 $path\n${it.localizedMessage}", it)
+        }.getOrNull() ?: return CurrentState.CONFLICT
+        return if (LibraryCloudKeys.payloadMatches(book, chapter, payload)) {
+            if (payload.contentHash == contentHash) {
+                CurrentState.MATCHED
+            } else {
+                CurrentState.CONTENT_CHANGED
+            }
+        } else {
+            CurrentState.CONFLICT
+        }
+    }
+
+    private const val PREF_DAILY_UPLOAD_STATE = "libraryCloudDailyUploadState"
+
+    private enum class CurrentState {
+        MISSING,
+        CONTENT_CHANGED,
+        MATCHED,
+        CONFLICT
+    }
+}
+
+private data class LibraryDailyUploadState(
+    val day: String = "",
+    val counts: Map<String, Int> = emptyMap()
+)

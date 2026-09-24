@@ -1,1 +1,1 @@
-ZW11bGF0b3IgLWF2ZCAkMSAtbm8tc25hcHNob3QtbG9hZA==
+emulator -avd $1 -no-snapshot-load

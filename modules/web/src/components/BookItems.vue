@@ -1,1 +1,178 @@
-PHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9ImJvb2tzLXdyYXBwZXIiPgogICAgPGRpdiBjbGFzcz0id3JhcHBlciI+CiAgICAgIDxkaXYKICAgICAgICBjbGFzcz0iYm9vayIKICAgICAgICB2LWZvcj0iYm9vayBpbiBib29rcyIKICAgICAgICA6a2V5PSJib29rLmJvb2tVcmwiCiAgICAgICAgQGNsaWNrPSJoYW5kbGVDbGljayhib29rKSIKICAgICAgPgogICAgICAgIDxkaXYgY2xhc3M9ImNvdmVyLWltZyI+CiAgICAgICAgICA8aW1nCiAgICAgICAgICAgIGNsYXNzPSJjb3ZlciIKICAgICAgICAgICAgOnNyYz0iZ2V0Q292ZXIoYm9vaykiCiAgICAgICAgICAgIDprZXk9ImJvb2suY292ZXJVcmwiCiAgICAgICAgICAgIEBlcnJvci5vbmNlPSJwcm94eUltYWdlKCRldmVudCwgYm9vaykiCiAgICAgICAgICAgIGFsdD0iIgogICAgICAgICAgICBsb2FkaW5nPSJsYXp5IgogICAgICAgICAgLz4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJpbmZvIj4KICAgICAgICAgIDxkaXYgY2xhc3M9Im5hbWUiPnt7IGJvb2submFtZSB9fTwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0ic3ViIj4KICAgICAgICAgICAgPGRpdiBjbGFzcz0iYXV0aG9yIj4KICAgICAgICAgICAgICB7eyBib29rLmF1dGhvciB9fQogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPGRpdiBjbGFzcz0idXBkYXRlLWluZm8iPgogICAgICAgICAgICAgIDxkaXYgY2xhc3M9ImRvdCI+4oCiPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzcz0ic2l6ZSI+5YWxe3sgKGJvb2sgYXMgQm9vaykudG90YWxDaGFwdGVyTnVtIH1956ugPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzcz0iZG90Ij7igKI8L2Rpdj4KICAgICAgICAgICAgICA8ZGl2IGNsYXNzPSJkYXRlIj4KICAgICAgICAgICAgICAgIHt7IGRhdGVGb3JtYXQoKGJvb2sgYXMgQm9vaykubGFzdENoZWNrVGltZSkgfX0KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImR1ci1jaGFwdGVyIj4KICAgICAgICAgICAg5bey6K+777yae3sgKGJvb2sgYXMgQm9vaykuZHVyQ2hhcHRlclRpdGxlIH19CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3M9Imxhc3QtY2hhcHRlciI+5pyA5paw77yae3sgYm9vay5sYXRlc3RDaGFwdGVyVGl0bGUgfX08L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KICA8L2Rpdj4KPC90ZW1wbGF0ZT4KPHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB0eXBlIHsgQm9vayB9IGZyb20gJ0AvYm9vaycKaW1wb3J0IHsgZGF0ZUZvcm1hdCwgaXNMZWdhZG9VcmwgfSBmcm9tICcuLi91dGlscy91dGlscycKaW1wb3J0IEFQSSBmcm9tICdAYXBpJwpjb25zdCBwcm9wcyA9IGRlZmluZVByb3BzPHsKICBib29rczogQm9va1tdCn0+KCkKCmNvbnN0IGVtaXQgPSBkZWZpbmVFbWl0cyhbJ2Jvb2tDbGljayddKQpjb25zdCBoYW5kbGVDbGljayA9IChib29rOiBCb29rKSA9PiBlbWl0KCdib29rQ2xpY2snLCBib29rKQpjb25zdCBnZXRDb3ZlciA9ICh7IGJvb2tVcmwsIGNvdmVyVXJsIH06IEJvb2spID0+IHsKICBpZiAoY292ZXJVcmwgPT09IHVuZGVmaW5lZCB8fCBpc0xlZ2Fkb1VybChjb3ZlclVybCkpIHsKICAgIHJldHVybiBBUEkuZ2V0Qm9va0NvdmVyVXJsKGJvb2tVcmwpCiAgfQogIHJldHVybiBjb3ZlclVybAp9CmNvbnN0IHByb3h5SW1hZ2UgPSAoZXZ0OiBFdmVudCwgYm9vazogQm9vaykgPT4gewogIGNvbnN0IHRhcmdldCA9IGV2dC50YXJnZXQgYXMgSFRNTEltYWdlRWxlbWVudAogIHRhcmdldC5zcmMgPSBBUEkuZ2V0Qm9va0NvdmVyVXJsKGJvb2suYm9va1VybCkKfQoKPC9zY3JpcHQ+Cgo8c3R5bGUgbGFuZz0ic2NzcyIgc2NvcGVkPgouYm9va3Mtd3JhcHBlciB7CiAgb3ZlcmZsb3c6IGF1dG87CgogIC53cmFwcGVyIHsKICAgIGRpc3BsYXk6IGdyaWQ7CiAgICBncmlkLXRlbXBsYXRlLWNvbHVtbnM6IHJlcGVhdChhdXRvLWZpbGwsIDM4MHB4KTsKICAgIGp1c3RpZnktY29udGVudDogc3BhY2UtYXJvdW5kOwogICAgZ3JpZC1nYXA6IDEwcHg7CgogICAgLmJvb2sgewogICAgICB1c2VyLXNlbGVjdDogbm9uZTsKICAgICAgZGlzcGxheTogZmxleDsKICAgICAgY3Vyc29yOiBwb2ludGVyOwogICAgICBtYXJnaW4tYm90dG9tOiAxOHB4OwogICAgICBwYWRkaW5nOiAyNHB4IDI0cHg7CiAgICAgIHdpZHRoOiAzNjBweDsKICAgICAgZmxleC1kaXJlY3Rpb246IHJvdzsKICAgICAganVzdGlmeS1jb250ZW50OiBzcGFjZS1hcm91bmQ7CgogICAgICAuY292ZXItaW1nIHsKICAgICAgICB3aWR0aDogODRweDsKICAgICAgICBoZWlnaHQ6IDExMnB4OwoKICAgICAgICAuY292ZXIgewogICAgICAgICAgd2lkdGg6IDg0cHg7CiAgICAgICAgICBoZWlnaHQ6IDExMnB4OwogICAgICAgIH0KICAgICAgfQoKICAgICAgLmluZm8gewogICAgICAgIGRpc3BsYXk6IGZsZXg7CiAgICAgICAgZmxleC1kaXJlY3Rpb246IGNvbHVtbjsKICAgICAgICBqdXN0aWZ5LWNvbnRlbnQ6IHNwYWNlLWFyb3VuZDsKICAgICAgICBhbGlnbi1pdGVtczogbGVmdDsKICAgICAgICBoZWlnaHQ6IDExMnB4OwogICAgICAgIG1hcmdpbi1sZWZ0OiAyMHB4OwogICAgICAgIGZsZXg6IDE7CiAgICAgICAgb3ZlcmZsb3c6IGhpZGRlbjsKCiAgICAgICAgLm5hbWUgewogICAgICAgICAgd2lkdGg6IGZpdC1jb250ZW50OwogICAgICAgICAgZm9udC1zaXplOiAxNnB4OwogICAgICAgICAgZm9udC13ZWlnaHQ6IDcwMDsKICAgICAgICAgIGNvbG9yOiAjMzMzNzNkOwogICAgICAgIH0KCiAgICAgICAgLnN1YiB7CiAgICAgICAgICBkaXNwbGF5OiBmbGV4OwogICAgICAgICAgZmxleC1kaXJlY3Rpb246IHJvdzsKICAgICAgICAgIGFsaWduLWl0ZW1zOiBiYXNlbGluZTsKICAgICAgICAgIGp1c3RpZnktY29udGVudDogZmxleC1zdGFydDsKICAgICAgICAgIGZvbnQtc2l6ZTogMTJweDsKICAgICAgICAgIGZvbnQtd2VpZ2h0OiA2MDA7CiAgICAgICAgICBjb2xvcjogIzZiNmI2YjsKICAgICAgICAgIC51cGRhdGUtaW5mbyB7CiAgICAgICAgICAgIGRpc3BsYXk6IGZsZXg7CiAgICAgICAgICAgIC5kb3QgewogICAgICAgICAgICAgIG1hcmdpbjogMCA3cHg7CiAgICAgICAgICAgIH0KICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIC5kdXItY2hhcHRlciwKICAgICAgICAubGFzdC1jaGFwdGVyIHsKICAgICAgICAgIGNvbG9yOiAjOTY5YmEzOwogICAgICAgICAgZm9udC1zaXplOiAxM3B4OwogICAgICAgICAgbWFyZ2luLXRvcDogM3B4OwogICAgICAgICAgZm9udC13ZWlnaHQ6IDUwMDsKICAgICAgICAgIHdvcmQtd3JhcDogYnJlYWstd29yZDsKICAgICAgICAgIG92ZXJmbG93OiBoaWRkZW47CiAgICAgICAgICB0ZXh0LW92ZXJmbG93OiBlbGxpcHNpczsKICAgICAgICAgIGRpc3BsYXk6IC13ZWJraXQtYm94OwogICAgICAgICAgLXdlYmtpdC1ib3gtb3JpZW50OiB2ZXJ0aWNhbDsKICAgICAgICAgIC13ZWJraXQtbGluZS1jbGFtcDogMTsKICAgICAgICAgIGxpbmUtY2xhbXA6IDE7CiAgICAgICAgICB0ZXh0LWFsaWduOiBsZWZ0OwogICAgICAgIH0KICAgICAgfQogICAgfQoKICAgIC5ib29rOmhvdmVyIHsKICAgICAgYmFja2dyb3VuZDogcmdiYSgwLCAwLCAwLCAwLjEpOwogICAgICB0cmFuc2l0aW9uLWR1cmF0aW9uOiAwLjVzOwogICAgfQogIH0KCiAgLndyYXBwZXI6bGFzdC1jaGlsZCB7CiAgICBtYXJnaW4tcmlnaHQ6IGF1dG87CiAgfQp9CgouYm9va3Mtd3JhcHBlcjo6LXdlYmtpdC1zY3JvbGxiYXIgewogIHdpZHRoOiAwICFpbXBvcnRhbnQ7Cn0KCkBtZWRpYSBzY3JlZW4gYW5kIChtYXgtd2lkdGg6IDc1MHB4KSB7CiAgLmJvb2tzLXdyYXBwZXIgewogICAgLndyYXBwZXIgewogICAgICBkaXNwbGF5OiBmbGV4OwogICAgICBmbGV4LWRpcmVjdGlvbjogY29sdW1uOwoKICAgICAgLmJvb2sgewogICAgICAgIGJveC1zaXppbmc6IGJvcmRlci1ib3g7CiAgICAgICAgd2lkdGg6IDEwMCU7CiAgICAgICAgbWFyZ2luLWJvdHRvbTogMDsKICAgICAgICBwYWRkaW5nOiAxMHB4IDIwcHg7CiAgICAgIH0KICAgIH0KICB9Cn0KPC9zdHlsZT4K
+<template>
+  <div class="books-wrapper">
+    <div class="wrapper">
+      <div
+        class="book"
+        v-for="book in books"
+        :key="book.bookUrl"
+        @click="handleClick(book)"
+      >
+        <div class="cover-img">
+          <img
+            class="cover"
+            :src="getCover(book)"
+            :key="book.coverUrl"
+            @error.once="proxyImage($event, book)"
+            alt=""
+            loading="lazy"
+          />
+        </div>
+        <div class="info">
+          <div class="name">{{ book.name }}</div>
+          <div class="sub">
+            <div class="author">
+              {{ book.author }}
+            </div>
+            <div class="update-info">
+              <div class="dot">•</div>
+              <div class="size">共{{ (book as Book).totalChapterNum }}章</div>
+              <div class="dot">•</div>
+              <div class="date">
+                {{ dateFormat((book as Book).lastCheckTime) }}
+              </div>
+            </div>
+          </div>
+          <div class="dur-chapter">
+            已读：{{ (book as Book).durChapterTitle }}
+          </div>
+          <div class="last-chapter">最新：{{ book.latestChapterTitle }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+<script setup lang="ts">
+import type { Book } from '@/book'
+import { dateFormat, isLegadoUrl } from '../utils/utils'
+import API from '@api'
+const props = defineProps<{
+  books: Book[]
+}>()
+
+const emit = defineEmits(['bookClick'])
+const handleClick = (book: Book) => emit('bookClick', book)
+const getCover = ({ bookUrl, coverUrl }: Book) => {
+  if (coverUrl === undefined || isLegadoUrl(coverUrl)) {
+    return API.getBookCoverUrl(bookUrl)
+  }
+  return coverUrl
+}
+const proxyImage = (evt: Event, book: Book) => {
+  const target = evt.target as HTMLImageElement
+  target.src = API.getBookCoverUrl(book.bookUrl)
+}
+
+</script>
+
+<style lang="scss" scoped>
+.books-wrapper {
+  overflow: auto;
+
+  .wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 380px);
+    justify-content: space-around;
+    grid-gap: 10px;
+
+    .book {
+      user-select: none;
+      display: flex;
+      cursor: pointer;
+      margin-bottom: 18px;
+      padding: 24px 24px;
+      width: 360px;
+      flex-direction: row;
+      justify-content: space-around;
+
+      .cover-img {
+        width: 84px;
+        height: 112px;
+
+        .cover {
+          width: 84px;
+          height: 112px;
+        }
+      }
+
+      .info {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: left;
+        height: 112px;
+        margin-left: 20px;
+        flex: 1;
+        overflow: hidden;
+
+        .name {
+          width: fit-content;
+          font-size: 16px;
+          font-weight: 700;
+          color: #33373d;
+        }
+
+        .sub {
+          display: flex;
+          flex-direction: row;
+          align-items: baseline;
+          justify-content: flex-start;
+          font-size: 12px;
+          font-weight: 600;
+          color: #6b6b6b;
+          .update-info {
+            display: flex;
+            .dot {
+              margin: 0 7px;
+            }
+          }
+        }
+
+        .dur-chapter,
+        .last-chapter {
+          color: #969ba3;
+          font-size: 13px;
+          margin-top: 3px;
+          font-weight: 500;
+          word-wrap: break-word;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          display: -webkit-box;
+          -webkit-box-orient: vertical;
+          -webkit-line-clamp: 1;
+          line-clamp: 1;
+          text-align: left;
+        }
+      }
+    }
+
+    .book:hover {
+      background: rgba(0, 0, 0, 0.1);
+      transition-duration: 0.5s;
+    }
+  }
+
+  .wrapper:last-child {
+    margin-right: auto;
+  }
+}
+
+.books-wrapper::-webkit-scrollbar {
+  width: 0 !important;
+}
+
+@media screen and (max-width: 750px) {
+  .books-wrapper {
+    .wrapper {
+      display: flex;
+      flex-direction: column;
+
+      .book {
+        box-sizing: border-box;
+        width: 100%;
+        margin-bottom: 0;
+        padding: 10px 20px;
+      }
+    }
+  }
+}
+</style>

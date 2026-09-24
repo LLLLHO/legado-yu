@@ -1,1 +1,128 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWR4LmNvcmUubmV0LnRvVXJpCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTXV0YWJsZUxpdmVEYXRhCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlVmlld01vZGVsCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcENvbnN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuRGljdFJ1bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLk5vU3RhY2tUcmFjZUV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAubmV3Q2FsbFJlc3BvbnNlQm9keQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuaW1wb3J0SHR0cENsaWVudCBhcyBva0h0dHBDbGllbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbkFycmF5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uT2JqZWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzQWJzVXJsCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzSnNvbkFycmF5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzSnNvbk9iamVjdAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc1VyaQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5yZWFkVGV4dAppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgpjbGFzcyBJbXBvcnREaWN0UnVsZVZpZXdNb2RlbChhcHA6IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwKSB7CgogICAgdmFsIGVycm9yTGl2ZURhdGEgPSBNdXRhYmxlTGl2ZURhdGE8U3RyaW5nPigpCiAgICB2YWwgc3VjY2Vzc0xpdmVEYXRhID0gTXV0YWJsZUxpdmVEYXRhPEludD4oKQoKICAgIHZhbCBhbGxTb3VyY2VzID0gYXJyYXlMaXN0T2Y8RGljdFJ1bGU+KCkKICAgIHZhbCBjaGVja1NvdXJjZXMgPSBhcnJheUxpc3RPZjxEaWN0UnVsZT8+KCkKICAgIHZhbCBzZWxlY3RTdGF0dXMgPSBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlTGlzdE9mPEJvb2xlYW4+KCkKCiAgICB2YWwgaXNTZWxlY3RBbGw6IEJvb2xlYW4KICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIHNlbGVjdFN0YXR1cy5mb3JFYWNoIHsKICAgICAgICAgICAgICAgIGlmICghaXQpIHsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgIH0KCiAgICB2YWwgc2VsZWN0Q291bnQ6IEludAogICAgICAgIGdldCgpIHsKICAgICAgICAgICAgdmFyIGNvdW50ID0gMAogICAgICAgICAgICBzZWxlY3RTdGF0dXMuZm9yRWFjaCB7CiAgICAgICAgICAgICAgICBpZiAoaXQpIHsKICAgICAgICAgICAgICAgICAgICBjb3VudCsrCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGNvdW50CiAgICAgICAgfQoKICAgIGZ1biBpbXBvcnRTZWxlY3QoZmluYWxseTogKCkgLT4gVW5pdCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICB2YWwgc2VsZWN0U291cmNlID0gYXJyYXlMaXN0T2Y8RGljdFJ1bGU+KCkKICAgICAgICAgICAgc2VsZWN0U3RhdHVzLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGIgLT4KICAgICAgICAgICAgICAgIGlmIChiKSB7CiAgICAgICAgICAgICAgICAgICAgc2VsZWN0U291cmNlLmFkZChhbGxTb3VyY2VzW2luZGV4XSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBEYi5kaWN0UnVsZURhby5pbnNlcnQoKnNlbGVjdFNvdXJjZS50b1R5cGVkQXJyYXkoKSkKICAgICAgICB9Lm9uRmluYWxseSB7CiAgICAgICAgICAgIGZpbmFsbHkuaW52b2tlKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGltcG9ydFNvdXJjZSh0ZXh0OiBTdHJpbmcpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgaW1wb3J0U291cmNlQXdhaXQodGV4dC50cmltKCkpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgZXJyb3JMaXZlRGF0YS5wb3N0VmFsdWUoIkltcG9ydEVycm9yOiR7aXQubG9jYWxpemVkTWVzc2FnZX0iKQogICAgICAgICAgICBBcHBMb2cucHV0KCJJbXBvcnRFcnJvcjoke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICBjb21wYXJpc29uU291cmNlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBpbXBvcnRTb3VyY2VBd2FpdCh0ZXh0OiBTdHJpbmcpIHsKICAgICAgICB3aGVuIHsKICAgICAgICAgICAgdGV4dC5pc0pzb25PYmplY3QoKSAtPiB7CiAgICAgICAgICAgICAgICBHU09OLmZyb21Kc29uT2JqZWN0PERpY3RSdWxlPih0ZXh0KS5nZXRPclRocm93KCkubGV0IHsKICAgICAgICAgICAgICAgICAgICBhbGxTb3VyY2VzLmFkZChpdCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgdGV4dC5pc0pzb25BcnJheSgpIC0+IEdTT04uZnJvbUpzb25BcnJheTxEaWN0UnVsZT4odGV4dCkuZ2V0T3JUaHJvdygpLmxldCB7IGl0ZW1zIC0+CiAgICAgICAgICAgICAgICBhbGxTb3VyY2VzLmFkZEFsbChpdGVtcykKICAgICAgICAgICAgfQoKICAgICAgICAgICAgdGV4dC5pc0Fic1VybCgpIC0+IHsKICAgICAgICAgICAgICAgIGltcG9ydFNvdXJjZVVybCh0ZXh0KQogICAgICAgICAgICB9CgogICAgICAgICAgICB0ZXh0LmlzVXJpKCkgLT4gewogICAgICAgICAgICAgICAgaW1wb3J0U291cmNlQXdhaXQodGV4dC50b1VyaSgpLnJlYWRUZXh0KGFwcEN0eCkpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGVsc2UgLT4gdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLndyb25nX2Zvcm1hdCkpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gaW1wb3J0U291cmNlVXJsKHVybDogU3RyaW5nKSB7CiAgICAgICAgb2tIdHRwQ2xpZW50Lm5ld0NhbGxSZXNwb25zZUJvZHkgewogICAgICAgICAgICBpZiAodXJsLmVuZHNXaXRoKCIjcmVxdWVzdFdpdGhvdXRVQSIpKSB7CiAgICAgICAgICAgICAgICB1cmwodXJsLnN1YnN0cmluZ0JlZm9yZUxhc3QoIiNyZXF1ZXN0V2l0aG91dFVBIikpCiAgICAgICAgICAgICAgICBoZWFkZXIoQXBwQ29uc3QuVUFfTkFNRSwgIm51bGwiKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdXJsKHVybCkKICAgICAgICAgICAgfQogICAgICAgIH0ucmVhZExpbWl0ZWRJbXBvcnRUZXh0KCkubGV0IHsKICAgICAgICAgICAgaW1wb3J0U291cmNlQXdhaXQoaXQpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvbXBhcmlzb25Tb3VyY2UoKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGFsbFNvdXJjZXMuZm9yRWFjaCB7CiAgICAgICAgICAgICAgICB2YWwgc291cmNlID0gYXBwRGIuZGljdFJ1bGVEYW8uZ2V0QnlOYW1lKGl0Lm5hbWUpCiAgICAgICAgICAgICAgICBjaGVja1NvdXJjZXMuYWRkKHNvdXJjZSkKICAgICAgICAgICAgICAgIHNlbGVjdFN0YXR1cy5hZGQoc291cmNlID09IG51bGwpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgc3VjY2Vzc0xpdmVEYXRhLnBvc3RWYWx1ZShhbGxTb3VyY2VzLnNpemUpCiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.ui.association
+
+import android.app.Application
+import androidx.core.net.toUri
+import androidx.lifecycle.MutableLiveData
+import io.legado.app.R
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.AppConst
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.DictRule
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.http.newCallResponseBody
+import io.legado.app.help.http.importHttpClient as okHttpClient
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonArray
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.isAbsUrl
+import io.legado.app.utils.isJsonArray
+import io.legado.app.utils.isJsonObject
+import io.legado.app.utils.isUri
+import io.legado.app.utils.readText
+import splitties.init.appCtx
+
+class ImportDictRuleViewModel(app: Application) : BaseViewModel(app) {
+
+    val errorLiveData = MutableLiveData<String>()
+    val successLiveData = MutableLiveData<Int>()
+
+    val allSources = arrayListOf<DictRule>()
+    val checkSources = arrayListOf<DictRule?>()
+    val selectStatus = androidx.compose.runtime.mutableStateListOf<Boolean>()
+
+    val isSelectAll: Boolean
+        get() {
+            selectStatus.forEach {
+                if (!it) {
+                    return false
+                }
+            }
+            return true
+        }
+
+    val selectCount: Int
+        get() {
+            var count = 0
+            selectStatus.forEach {
+                if (it) {
+                    count++
+                }
+            }
+            return count
+        }
+
+    fun importSelect(finally: () -> Unit) {
+        execute {
+            val selectSource = arrayListOf<DictRule>()
+            selectStatus.forEachIndexed { index, b ->
+                if (b) {
+                    selectSource.add(allSources[index])
+                }
+            }
+            appDb.dictRuleDao.insert(*selectSource.toTypedArray())
+        }.onFinally {
+            finally.invoke()
+        }
+    }
+
+    fun importSource(text: String) {
+        execute {
+            importSourceAwait(text.trim())
+        }.onError {
+            errorLiveData.postValue("ImportError:${it.localizedMessage}")
+            AppLog.put("ImportError:${it.localizedMessage}", it)
+        }.onSuccess {
+            comparisonSource()
+        }
+    }
+
+    private suspend fun importSourceAwait(text: String) {
+        when {
+            text.isJsonObject() -> {
+                GSON.fromJsonObject<DictRule>(text).getOrThrow().let {
+                    allSources.add(it)
+                }
+            }
+
+            text.isJsonArray() -> GSON.fromJsonArray<DictRule>(text).getOrThrow().let { items ->
+                allSources.addAll(items)
+            }
+
+            text.isAbsUrl() -> {
+                importSourceUrl(text)
+            }
+
+            text.isUri() -> {
+                importSourceAwait(text.toUri().readText(appCtx))
+            }
+
+            else -> throw NoStackTraceException(context.getString(R.string.wrong_format))
+        }
+    }
+
+    private suspend fun importSourceUrl(url: String) {
+        okHttpClient.newCallResponseBody {
+            if (url.endsWith("#requestWithoutUA")) {
+                url(url.substringBeforeLast("#requestWithoutUA"))
+                header(AppConst.UA_NAME, "null")
+            } else {
+                url(url)
+            }
+        }.readLimitedImportText().let {
+            importSourceAwait(it)
+        }
+    }
+
+    private fun comparisonSource() {
+        execute {
+            allSources.forEach {
+                val source = appDb.dictRuleDao.getByName(it.name)
+                checkSources.add(source)
+                selectStatus.add(source == null)
+            }
+            successLiveData.postValue(allSources.size)
+        }
+    }
+
+}

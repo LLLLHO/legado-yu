@@ -1,1 +1,18 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQnJvYWRjYXN0UmVjZWl2ZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CgovKiogUmVidWlsZHMgdGhlIHNpbmdsZSBhdXRvbWF0aWMtdGFzayB3YWtlLXVwIGFmdGVyIHN5c3RlbSB0aW1lIGNoYW5nZXMuICovCmNsYXNzIEF1dG9UYXNrQm9vdFJlY2VpdmVyIDogQnJvYWRjYXN0UmVjZWl2ZXIoKSB7CgogICAgb3ZlcnJpZGUgZnVuIG9uUmVjZWl2ZShjb250ZXh0OiBDb250ZXh0LCBpbnRlbnQ6IEludGVudD8pIHsKICAgICAgICB3aGVuIChpbnRlbnQ/LmFjdGlvbikgewogICAgICAgICAgICBJbnRlbnQuQUNUSU9OX0JPT1RfQ09NUExFVEVELAogICAgICAgICAgICBJbnRlbnQuQUNUSU9OX01ZX1BBQ0tBR0VfUkVQTEFDRUQsCiAgICAgICAgICAgIEludGVudC5BQ1RJT05fVElNRV9DSEFOR0VELAogICAgICAgICAgICBJbnRlbnQuQUNUSU9OX1RJTUVaT05FX0NIQU5HRUQgLT4gQXV0b1Rhc2tTZXJ2aWNlLnJlc3RvcmVTY2hlZHVsZShjb250ZXh0KQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.service
+
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+
+/** Rebuilds the single automatic-task wake-up after system time changes. */
+class AutoTaskBootReceiver : BroadcastReceiver() {
+
+    override fun onReceive(context: Context, intent: Intent?) {
+        when (intent?.action) {
+            Intent.ACTION_BOOT_COMPLETED,
+            Intent.ACTION_MY_PACKAGE_REPLACED,
+            Intent.ACTION_TIME_CHANGED,
+            Intent.ACTION_TIMEZONE_CHANGED -> AutoTaskService.restoreSchedule(context)
+        }
+    }
+}

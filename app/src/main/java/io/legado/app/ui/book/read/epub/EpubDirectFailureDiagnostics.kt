@@ -1,1 +1,71 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUudGVtcGxhdGUuRXB1YlRlbXBsYXRlRXhjZXB0aW9uCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5DYW5jZWxsYXRpb25FeGNlcHRpb24KCmludGVybmFsIG9iamVjdCBFcHViRGlyZWN0RmFpbHVyZURpYWdub3N0aWNzIHsKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfQ0FVU0VfREVQVEggPSAxMgoKICAgIC8qKiBTZWxlY3RpbmcgYSB0ZW1wbGF0ZSBkb2VzIG5vdCBtYWtlIGRvd25sb2FkL2ZvbnQvc291cmNlIGZhaWx1cmVzIHRlbXBsYXRlIGZhaWx1cmVzLiAqLwogICAgZnVuIHRlbXBsYXRlRmFpbHVyZSh0aHJvd2FibGU6IFRocm93YWJsZT8pOiBFcHViVGVtcGxhdGVFeGNlcHRpb24/IHsKICAgICAgICB2YWwgY2hhaW4gPSBjYXVzZUNoYWluKHRocm93YWJsZSkKICAgICAgICBpZiAoY2hhaW4uYW55IHsgaXQgaXMgQ2FuY2VsbGF0aW9uRXhjZXB0aW9uIH0pIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIGNoYWluLmZpbHRlcklzSW5zdGFuY2U8RXB1YlRlbXBsYXRlRXhjZXB0aW9uPigpLmZpcnN0T3JOdWxsKCkKICAgIH0KCiAgICBmdW4gdXNlck1lc3NhZ2UoZmFsbGJhY2s6IFN0cmluZywgdGhyb3dhYmxlOiBUaHJvd2FibGU/KTogU3RyaW5nIHsKICAgICAgICB2YWwgY2hhaW4gPSBjYXVzZUNoYWluKHRocm93YWJsZSkKICAgICAgICBpZiAoY2hhaW4uaXNFbXB0eSgpKSByZXR1cm4gZmFsbGJhY2sKICAgICAgICB2YWwgd3JhcHBlciA9IGNoYWluLmZpcnN0KCkKICAgICAgICB2YWwgcm9vdCA9IGNoYWluLmxhc3QoKQogICAgICAgIHZhbCByb290U3VtbWFyeSA9IHN1bW1hcnkocm9vdCkKICAgICAgICB2YWwgbWVzc2FnZSA9IGlmICh3cmFwcGVyID09PSByb290KSB7CiAgICAgICAgICAgIHJvb3RTdW1tYXJ5CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgIiRyb290U3VtbWFyeVxuV3JhcHBlZCBieSAke3N1bW1hcnkod3JhcHBlcil9IgogICAgICAgIH0KICAgICAgICB2YWwgaW5pdGlhbGl6YXRpb25TaXRlID0gaW5pdGlhbGl6YXRpb25TaXRlKGNoYWluKQogICAgICAgIHJldHVybiBpZiAoaW5pdGlhbGl6YXRpb25TaXRlID09IG51bGwpIG1lc3NhZ2UgZWxzZSAiJG1lc3NhZ2VcbkF0ICRpbml0aWFsaXphdGlvblNpdGUiCiAgICB9CgogICAgZnVuIGxvZ0NhdXNlQ2hhaW4odGhyb3dhYmxlOiBUaHJvd2FibGU/KTogU3RyaW5nIHsKICAgICAgICB2YWwgY2hhaW4gPSBjYXVzZUNoYWluKHRocm93YWJsZSkKICAgICAgICByZXR1cm4gaWYgKGNoYWluLmlzRW1wdHkoKSkgewogICAgICAgICAgICAibm9uZSIKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBjaGFpbi5qb2luVG9TdHJpbmcoIiA8LSAiLCB0cmFuc2Zvcm0gPSA6OnN1bW1hcnkpCiAgICAgICAgfQogICAgfQoKICAgIGludGVybmFsIGZ1biBjYXVzZUNoYWluKHRocm93YWJsZTogVGhyb3dhYmxlPyk6IExpc3Q8VGhyb3dhYmxlPiB7CiAgICAgICAgdmFsIGNoYWluID0gQXJyYXlMaXN0PFRocm93YWJsZT4oTUFYX0NBVVNFX0RFUFRIKQogICAgICAgIHZhciBjdXJyZW50ID0gdGhyb3dhYmxlCiAgICAgICAgd2hpbGUgKGN1cnJlbnQgIT0gbnVsbCAmJiBjaGFpbi5zaXplIDwgTUFYX0NBVVNFX0RFUFRIICYmIGNoYWluLm5vbmUgeyBpdCA9PT0gY3VycmVudCB9KSB7CiAgICAgICAgICAgIGNoYWluLmFkZChjdXJyZW50KQogICAgICAgICAgICBjdXJyZW50ID0gbmV4dENhdXNlKGN1cnJlbnQpCiAgICAgICAgfQogICAgICAgIHJldHVybiBjaGFpbgogICAgfQoKICAgIHByaXZhdGUgZnVuIG5leHRDYXVzZSh0aHJvd2FibGU6IFRocm93YWJsZSk6IFRocm93YWJsZT8gewogICAgICAgIHRocm93YWJsZS5jYXVzZT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICByZXR1cm4gKHRocm93YWJsZSBhcz8gRXhjZXB0aW9uSW5Jbml0aWFsaXplckVycm9yKT8uZXhjZXB0aW9uCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3VtbWFyeSh0aHJvd2FibGU6IFRocm93YWJsZSk6IFN0cmluZyB7CiAgICAgICAgdmFsIG1lc3NhZ2UgPSB0aHJvd2FibGUubWVzc2FnZT8udHJpbSgpLm9yRW1wdHkoKQogICAgICAgIHJldHVybiBpZiAobWVzc2FnZS5pc0VtcHR5KCkpIHRocm93YWJsZS5qYXZhQ2xhc3MubmFtZSBlbHNlICIke3Rocm93YWJsZS5qYXZhQ2xhc3MubmFtZX06ICRtZXNzYWdlIgogICAgfQoKICAgIHByaXZhdGUgZnVuIGluaXRpYWxpemF0aW9uU2l0ZShjaGFpbjogTGlzdDxUaHJvd2FibGU+KTogU3RhY2tUcmFjZUVsZW1lbnQ/IHsKICAgICAgICB2YWwgaW5pdGlhbGl6YXRpb25GYWlsdXJlID0gY2hhaW4uZmlyc3RPck51bGwgewogICAgICAgICAgICBpdCBpcyBFeGNlcHRpb25JbkluaXRpYWxpemVyRXJyb3IgfHwKICAgICAgICAgICAgICAgIGl0IGlzIE5vQ2xhc3NEZWZGb3VuZEVycm9yICYmIGl0Lm1lc3NhZ2U/LmNvbnRhaW5zKCJpbml0aWFsaXplIiwgaWdub3JlQ2FzZSA9IHRydWUpID09IHRydWUKICAgICAgICB9ID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIGNoYWluLmFzU2VxdWVuY2UoKQogICAgICAgICAgICAuZmxhdE1hcCB7IGl0LnN0YWNrVHJhY2UuYXNTZXF1ZW5jZSgpIH0KICAgICAgICAgICAgLmZpcnN0T3JOdWxsIHsgaXQubWV0aG9kTmFtZSA9PSAiPGNsaW5pdD4iIH0KICAgICAgICAgICAgPzogaW5pdGlhbGl6YXRpb25GYWlsdXJlLnN0YWNrVHJhY2UuZmlyc3RPck51bGwoKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import io.legado.app.model.localBook.epubcore.template.EpubTemplateException
+import java.util.concurrent.CancellationException
+
+internal object EpubDirectFailureDiagnostics {
+
+    private const val MAX_CAUSE_DEPTH = 12
+
+    /** Selecting a template does not make download/font/source failures template failures. */
+    fun templateFailure(throwable: Throwable?): EpubTemplateException? {
+        val chain = causeChain(throwable)
+        if (chain.any { it is CancellationException }) return null
+        return chain.filterIsInstance<EpubTemplateException>().firstOrNull()
+    }
+
+    fun userMessage(fallback: String, throwable: Throwable?): String {
+        val chain = causeChain(throwable)
+        if (chain.isEmpty()) return fallback
+        val wrapper = chain.first()
+        val root = chain.last()
+        val rootSummary = summary(root)
+        val message = if (wrapper === root) {
+            rootSummary
+        } else {
+            "$rootSummary\nWrapped by ${summary(wrapper)}"
+        }
+        val initializationSite = initializationSite(chain)
+        return if (initializationSite == null) message else "$message\nAt $initializationSite"
+    }
+
+    fun logCauseChain(throwable: Throwable?): String {
+        val chain = causeChain(throwable)
+        return if (chain.isEmpty()) {
+            "none"
+        } else {
+            chain.joinToString(" <- ", transform = ::summary)
+        }
+    }
+
+    internal fun causeChain(throwable: Throwable?): List<Throwable> {
+        val chain = ArrayList<Throwable>(MAX_CAUSE_DEPTH)
+        var current = throwable
+        while (current != null && chain.size < MAX_CAUSE_DEPTH && chain.none { it === current }) {
+            chain.add(current)
+            current = nextCause(current)
+        }
+        return chain
+    }
+
+    private fun nextCause(throwable: Throwable): Throwable? {
+        throwable.cause?.let { return it }
+        return (throwable as? ExceptionInInitializerError)?.exception
+    }
+
+    private fun summary(throwable: Throwable): String {
+        val message = throwable.message?.trim().orEmpty()
+        return if (message.isEmpty()) throwable.javaClass.name else "${throwable.javaClass.name}: $message"
+    }
+
+    private fun initializationSite(chain: List<Throwable>): StackTraceElement? {
+        val initializationFailure = chain.firstOrNull {
+            it is ExceptionInInitializerError ||
+                it is NoClassDefFoundError && it.message?.contains("initialize", ignoreCase = true) == true
+        } ?: return null
+        return chain.asSequence()
+            .flatMap { it.stackTrace.asSequence() }
+            .firstOrNull { it.methodName == "<clinit>" }
+            ?: initializationFailure.stackTrace.firstOrNull()
+    }
+}

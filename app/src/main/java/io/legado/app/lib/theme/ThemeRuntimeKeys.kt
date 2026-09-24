@@ -1,1 +1,153 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzCgpvYmplY3QgVGhlbWVSdW50aW1lS2V5cyB7CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgbGVnYWN5TmlnaHRNaWdyYXRlZEtleSA9ICJ0aGVtZU5pZ2h0RXh0TWlncmF0ZWQiCgogICAgLy8g5pel5aSc6ZSu5ouG5YiG5YmN77yM6L+Z5Lqb5a2X5q615pel5aSc5YWx55So5pen6ZSu44CC6aaW5qyh5Y2H57qn5pe25oqK5pen5YC85aSN5Yi25Yiw5aSc6Ze06ZSu77yMCiAgICAvLyDlkKbliJnlpJzpl7TmqKHlvI/nmoTlrZflj7cv5a2X5L2TL+minOiJsi/pgI/mmI7luqbnrYnkvJrlhajpg6jlm57okL3pu5jorqTlgLzjgIIKICAgIHByaXZhdGUgdmFsIGxlZ2FjeU5pZ2h0UGFpcnMgPSBsaXN0T2YoCiAgICAgICAgUHJlZmVyS2V5LmZvbnRTY2FsZSB0byBQcmVmZXJLZXkuZm9udFNjYWxlTiwKICAgICAgICBQcmVmZXJLZXkudWlGb250UGF0aCB0byBQcmVmZXJLZXkudWlGb250UGF0aE4sCiAgICAgICAgUHJlZmVyS2V5LnRpdGxlRm9udFBhdGggdG8gUHJlZmVyS2V5LnRpdGxlRm9udFBhdGhOLAogICAgICAgIFByZWZlcktleS51aUZvbnRDb2xvciB0byBQcmVmZXJLZXkudWlGb250Q29sb3JOLAogICAgICAgIFByZWZlcktleS50aXRsZUZvbnRDb2xvciB0byBQcmVmZXJLZXkudGl0bGVGb250Q29sb3JOLAogICAgICAgIFByZWZlcktleS51aUNvcm5lclNjYWxlIHRvIFByZWZlcktleS51aUNvcm5lclNjYWxlTiwKICAgICAgICBQcmVmZXJLZXkudWlMYXlvdXRBbHBoYSB0byBQcmVmZXJLZXkudWlMYXlvdXRBbHBoYU4sCiAgICAgICAgUHJlZmVyS2V5LmRpYWxvZ0FscGhhIHRvIFByZWZlcktleS5kaWFsb2dBbHBoYU4sCiAgICAgICAgUHJlZmVyS2V5LnVpQ29ybmVyU2VhcmNoRm9sbG93IHRvIFByZWZlcktleS51aUNvcm5lclNlYXJjaEZvbGxvd04sCiAgICAgICAgUHJlZmVyS2V5LnVpQ29ybmVyUmVwbHlGb2xsb3cgdG8gUHJlZmVyS2V5LnVpQ29ybmVyUmVwbHlGb2xsb3dOLAogICAgICAgIFByZWZlcktleS50aGVtZUNhcmRDb2xvciB0byBQcmVmZXJLZXkudGhlbWVDYXJkQ29sb3JOLAogICAgICAgIFByZWZlcktleS50aGVtZU11dGVkQ29sb3IgdG8gUHJlZmVyS2V5LnRoZW1lTXV0ZWRDb2xvck4sCiAgICAgICAgUHJlZmVyS2V5LnRoZW1lU2VhcmNoRmllbGRCYWNrZ3JvdW5kQ29sb3IgdG8gUHJlZmVyS2V5LnRoZW1lU2VhcmNoRmllbGRCYWNrZ3JvdW5kQ29sb3JOLAogICAgICAgIFByZWZlcktleS50aGVtZVRhYkJhY2tncm91bmRDb2xvciB0byBQcmVmZXJLZXkudGhlbWVUYWJCYWNrZ3JvdW5kQ29sb3JOLAogICAgICAgIFByZWZlcktleS50aGVtZVNoZWxmQ29sb3IgdG8gUHJlZmVyS2V5LnRoZW1lU2hlbGZDb2xvck4sCiAgICAgICAgUHJlZmVyS2V5LnRoZW1lQ2FyZFNoYWRvdyB0byBQcmVmZXJLZXkudGhlbWVDYXJkU2hhZG93TiwKICAgICAgICBQcmVmZXJLZXkudGhlbWVDYXJkQmFja2dyb3VuZEJsdXIgdG8gUHJlZmVyS2V5LnRoZW1lQ2FyZEJhY2tncm91bmRCbHVyTgogICAgKQoKICAgIGZ1biBtaWdyYXRlTGVnYWN5TmlnaHRWYWx1ZXMoY29udGV4dDogQ29udGV4dCkgewogICAgICAgIHZhbCBwcmVmcyA9IGNvbnRleHQuZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzCiAgICAgICAgaWYgKHByZWZzLmdldEJvb2xlYW4obGVnYWN5TmlnaHRNaWdyYXRlZEtleSwgZmFsc2UpKSByZXR1cm4KICAgICAgICB2YWwgYWxsID0gcHJlZnMuYWxsCiAgICAgICAgdmFsIGVkaXRvciA9IHByZWZzLmVkaXQoKQogICAgICAgIGxlZ2FjeU5pZ2h0UGFpcnMuZm9yRWFjaCB7IChkYXlLZXksIG5pZ2h0S2V5KSAtPgogICAgICAgICAgICBpZiAoIWFsbC5jb250YWluc0tleShuaWdodEtleSkpIHsKICAgICAgICAgICAgICAgIHdoZW4gKHZhbCB2YWx1ZSA9IGFsbFtkYXlLZXldKSB7CiAgICAgICAgICAgICAgICAgICAgaXMgSW50IC0+IGVkaXRvci5wdXRJbnQobmlnaHRLZXksIHZhbHVlKQogICAgICAgICAgICAgICAgICAgIGlzIEJvb2xlYW4gLT4gZWRpdG9yLnB1dEJvb2xlYW4obmlnaHRLZXksIHZhbHVlKQogICAgICAgICAgICAgICAgICAgIGlzIFN0cmluZyAtPiBlZGl0b3IucHV0U3RyaW5nKG5pZ2h0S2V5LCB2YWx1ZSkKICAgICAgICAgICAgICAgICAgICBpcyBGbG9hdCAtPiBlZGl0b3IucHV0RmxvYXQobmlnaHRLZXksIHZhbHVlKQogICAgICAgICAgICAgICAgICAgIGlzIExvbmcgLT4gZWRpdG9yLnB1dExvbmcobmlnaHRLZXksIHZhbHVlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGVkaXRvci5wdXRCb29sZWFuKGxlZ2FjeU5pZ2h0TWlncmF0ZWRLZXksIHRydWUpCiAgICAgICAgZWRpdG9yLmNvbW1pdCgpCiAgICB9CgogICAgZnVuIGZvbnRTY2FsZShpc05pZ2h0OiBCb29sZWFuID0gQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSk6IFN0cmluZyA9CiAgICAgICAgaWYgKGlzTmlnaHQpIFByZWZlcktleS5mb250U2NhbGVOIGVsc2UgUHJlZmVyS2V5LmZvbnRTY2FsZQoKICAgIGZ1biB1aUZvbnRQYXRoKGlzTmlnaHQ6IEJvb2xlYW4gPSBBcHBDb25maWcuaXNOaWdodFRoZW1lKTogU3RyaW5nID0KICAgICAgICBpZiAoaXNOaWdodCkgUHJlZmVyS2V5LnVpRm9udFBhdGhOIGVsc2UgUHJlZmVyS2V5LnVpRm9udFBhdGgKCiAgICBmdW4gdGl0bGVGb250UGF0aChpc05pZ2h0OiBCb29sZWFuID0gQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSk6IFN0cmluZyA9CiAgICAgICAgaWYgKGlzTmlnaHQpIFByZWZlcktleS50aXRsZUZvbnRQYXRoTiBlbHNlIFByZWZlcktleS50aXRsZUZvbnRQYXRoCgogICAgZnVuIHVpRm9udENvbG9yKGlzTmlnaHQ6IEJvb2xlYW4gPSBBcHBDb25maWcuaXNOaWdodFRoZW1lKTogU3RyaW5nID0KICAgICAgICBpZiAoaXNOaWdodCkgUHJlZmVyS2V5LnVpRm9udENvbG9yTiBlbHNlIFByZWZlcktleS51aUZvbnRDb2xvcgoKICAgIGZ1biB0aXRsZUZvbnRDb2xvcihpc05pZ2h0OiBCb29sZWFuID0gQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSk6IFN0cmluZyA9CiAgICAgICAgaWYgKGlzTmlnaHQpIFByZWZlcktleS50aXRsZUZvbnRDb2xvck4gZWxzZSBQcmVmZXJLZXkudGl0bGVGb250Q29sb3IKCiAgICBmdW4gdWlDb3JuZXJTY2FsZShpc05pZ2h0OiBCb29sZWFuID0gQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSk6IFN0cmluZyA9CiAgICAgICAgaWYgKGlzTmlnaHQpIFByZWZlcktleS51aUNvcm5lclNjYWxlTiBlbHNlIFByZWZlcktleS51aUNvcm5lclNjYWxlCgogICAgZnVuIHVpTGF5b3V0QWxwaGEoaXNOaWdodDogQm9vbGVhbiA9IEFwcENvbmZpZy5pc05pZ2h0VGhlbWUpOiBTdHJpbmcgPQogICAgICAgIGlmIChpc05pZ2h0KSBQcmVmZXJLZXkudWlMYXlvdXRBbHBoYU4gZWxzZSBQcmVmZXJLZXkudWlMYXlvdXRBbHBoYQoKICAgIGZ1biBkaWFsb2dBbHBoYShpc05pZ2h0OiBCb29sZWFuID0gQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSk6IFN0cmluZyA9CiAgICAgICAgaWYgKGlzTmlnaHQpIFByZWZlcktleS5kaWFsb2dBbHBoYU4gZWxzZSBQcmVmZXJLZXkuZGlhbG9nQWxwaGEKCiAgICBmdW4gdWlDb3JuZXJTZWFyY2hGb2xsb3coaXNOaWdodDogQm9vbGVhbiA9IEFwcENvbmZpZy5pc05pZ2h0VGhlbWUpOiBTdHJpbmcgPQogICAgICAgIGlmIChpc05pZ2h0KSBQcmVmZXJLZXkudWlDb3JuZXJTZWFyY2hGb2xsb3dOIGVsc2UgUHJlZmVyS2V5LnVpQ29ybmVyU2VhcmNoRm9sbG93CgogICAgZnVuIHVpQ29ybmVyUmVwbHlGb2xsb3coaXNOaWdodDogQm9vbGVhbiA9IEFwcENvbmZpZy5pc05pZ2h0VGhlbWUpOiBTdHJpbmcgPQogICAgICAgIGlmIChpc05pZ2h0KSBQcmVmZXJLZXkudWlDb3JuZXJSZXBseUZvbGxvd04gZWxzZSBQcmVmZXJLZXkudWlDb3JuZXJSZXBseUZvbGxvdwoKICAgIGZ1biB0aGVtZUNhcmRDb2xvcihpc05pZ2h0OiBCb29sZWFuID0gQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSk6IFN0cmluZyA9CiAgICAgICAgaWYgKGlzTmlnaHQpIFByZWZlcktleS50aGVtZUNhcmRDb2xvck4gZWxzZSBQcmVmZXJLZXkudGhlbWVDYXJkQ29sb3IKCiAgICBmdW4gdGhlbWVNdXRlZENvbG9yKGlzTmlnaHQ6IEJvb2xlYW4gPSBBcHBDb25maWcuaXNOaWdodFRoZW1lKTogU3RyaW5nID0KICAgICAgICBpZiAoaXNOaWdodCkgUHJlZmVyS2V5LnRoZW1lTXV0ZWRDb2xvck4gZWxzZSBQcmVmZXJLZXkudGhlbWVNdXRlZENvbG9yCgogICAgZnVuIHRoZW1lU2VhcmNoRmllbGRCYWNrZ3JvdW5kQ29sb3IoaXNOaWdodDogQm9vbGVhbiA9IEFwcENvbmZpZy5pc05pZ2h0VGhlbWUpOiBTdHJpbmcgPQogICAgICAgIGlmIChpc05pZ2h0KSBQcmVmZXJLZXkudGhlbWVTZWFyY2hGaWVsZEJhY2tncm91bmRDb2xvck4gZWxzZSBQcmVmZXJLZXkudGhlbWVTZWFyY2hGaWVsZEJhY2tncm91bmRDb2xvcgoKICAgIGZ1biB0aGVtZVRhYkJhY2tncm91bmRDb2xvcihpc05pZ2h0OiBCb29sZWFuID0gQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSk6IFN0cmluZyA9CiAgICAgICAgaWYgKGlzTmlnaHQpIFByZWZlcktleS50aGVtZVRhYkJhY2tncm91bmRDb2xvck4gZWxzZSBQcmVmZXJLZXkudGhlbWVUYWJCYWNrZ3JvdW5kQ29sb3IKCiAgICBmdW4gdGhlbWVTaGVsZkNvbG9yKGlzTmlnaHQ6IEJvb2xlYW4gPSBBcHBDb25maWcuaXNOaWdodFRoZW1lKTogU3RyaW5nID0KICAgICAgICBpZiAoaXNOaWdodCkgUHJlZmVyS2V5LnRoZW1lU2hlbGZDb2xvck4gZWxzZSBQcmVmZXJLZXkudGhlbWVTaGVsZkNvbG9yCgogICAgZnVuIHRoZW1lQ2FyZFNoYWRvdyhpc05pZ2h0OiBCb29sZWFuID0gQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSk6IFN0cmluZyA9CiAgICAgICAgaWYgKGlzTmlnaHQpIFByZWZlcktleS50aGVtZUNhcmRTaGFkb3dOIGVsc2UgUHJlZmVyS2V5LnRoZW1lQ2FyZFNoYWRvdwoKICAgIGZ1biB0aGVtZUNhcmRCYWNrZ3JvdW5kQmx1cihpc05pZ2h0OiBCb29sZWFuID0gQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSk6IFN0cmluZyA9CiAgICAgICAgaWYgKGlzTmlnaHQpIFByZWZlcktleS50aGVtZUNhcmRCYWNrZ3JvdW5kQmx1ck4gZWxzZSBQcmVmZXJLZXkudGhlbWVDYXJkQmFja2dyb3VuZEJsdXIKCiAgICBmdW4gYWN0aXZlQ29sb3JLZXkoa2V5OiBTdHJpbmcsIGlzTmlnaHQ6IEJvb2xlYW4gPSBBcHBDb25maWcuaXNOaWdodFRoZW1lKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gd2hlbiAoa2V5KSB7CiAgICAgICAgICAgIFByZWZlcktleS50aGVtZUNhcmRDb2xvciwgUHJlZmVyS2V5LnRoZW1lQ2FyZENvbG9yTiAtPiB0aGVtZUNhcmRDb2xvcihpc05pZ2h0KQogICAgICAgICAgICBQcmVmZXJLZXkudGhlbWVNdXRlZENvbG9yLCBQcmVmZXJLZXkudGhlbWVNdXRlZENvbG9yTiAtPiB0aGVtZU11dGVkQ29sb3IoaXNOaWdodCkKICAgICAgICAgICAgUHJlZmVyS2V5LnRoZW1lU2VhcmNoRmllbGRCYWNrZ3JvdW5kQ29sb3IsCiAgICAgICAgICAgIFByZWZlcktleS50aGVtZVNlYXJjaEZpZWxkQmFja2dyb3VuZENvbG9yTiAtPiB0aGVtZVNlYXJjaEZpZWxkQmFja2dyb3VuZENvbG9yKGlzTmlnaHQpCiAgICAgICAgICAgIFByZWZlcktleS50aGVtZVRhYkJhY2tncm91bmRDb2xvciwgUHJlZmVyS2V5LnRoZW1lVGFiQmFja2dyb3VuZENvbG9yTiAtPiB0aGVtZVRhYkJhY2tncm91bmRDb2xvcihpc05pZ2h0KQogICAgICAgICAgICBQcmVmZXJLZXkudGhlbWVTaGVsZkNvbG9yLCBQcmVmZXJLZXkudGhlbWVTaGVsZkNvbG9yTiAtPiB0aGVtZVNoZWxmQ29sb3IoaXNOaWdodCkKICAgICAgICAgICAgZWxzZSAtPiBrZXkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGFsbEtleXMoKTogU2V0PFN0cmluZz4gPSBzZXRPZigKICAgICAgICBQcmVmZXJLZXkuZm9udFNjYWxlLAogICAgICAgIFByZWZlcktleS5mb250U2NhbGVOLAogICAgICAgIFByZWZlcktleS51aUZvbnRQYXRoLAogICAgICAgIFByZWZlcktleS51aUZvbnRQYXRoTiwKICAgICAgICBQcmVmZXJLZXkudGl0bGVGb250UGF0aCwKICAgICAgICBQcmVmZXJLZXkudGl0bGVGb250UGF0aE4sCiAgICAgICAgUHJlZmVyS2V5LnVpRm9udENvbG9yLAogICAgICAgIFByZWZlcktleS51aUZvbnRDb2xvck4sCiAgICAgICAgUHJlZmVyS2V5LnRpdGxlRm9udENvbG9yLAogICAgICAgIFByZWZlcktleS50aXRsZUZvbnRDb2xvck4sCiAgICAgICAgUHJlZmVyS2V5LnVpQ29ybmVyU2NhbGUsCiAgICAgICAgUHJlZmVyS2V5LnVpQ29ybmVyU2NhbGVOLAogICAgICAgIFByZWZlcktleS51aUxheW91dEFscGhhLAogICAgICAgIFByZWZlcktleS51aUxheW91dEFscGhhTiwKICAgICAgICBQcmVmZXJLZXkuZGlhbG9nQWxwaGEsCiAgICAgICAgUHJlZmVyS2V5LmRpYWxvZ0FscGhhTiwKICAgICAgICBQcmVmZXJLZXkudWlDb3JuZXJTZWFyY2hGb2xsb3csCiAgICAgICAgUHJlZmVyS2V5LnVpQ29ybmVyU2VhcmNoRm9sbG93TiwKICAgICAgICBQcmVmZXJLZXkudWlDb3JuZXJSZXBseUZvbGxvdywKICAgICAgICBQcmVmZXJLZXkudWlDb3JuZXJSZXBseUZvbGxvd04sCiAgICAgICAgUHJlZmVyS2V5LnRoZW1lQ2FyZENvbG9yLAogICAgICAgIFByZWZlcktleS50aGVtZUNhcmRDb2xvck4sCiAgICAgICAgUHJlZmVyS2V5LnRoZW1lTXV0ZWRDb2xvciwKICAgICAgICBQcmVmZXJLZXkudGhlbWVNdXRlZENvbG9yTiwKICAgICAgICBQcmVmZXJLZXkudGhlbWVTZWFyY2hGaWVsZEJhY2tncm91bmRDb2xvciwKICAgICAgICBQcmVmZXJLZXkudGhlbWVTZWFyY2hGaWVsZEJhY2tncm91bmRDb2xvck4sCiAgICAgICAgUHJlZmVyS2V5LnRoZW1lVGFiQmFja2dyb3VuZENvbG9yLAogICAgICAgIFByZWZlcktleS50aGVtZVRhYkJhY2tncm91bmRDb2xvck4sCiAgICAgICAgUHJlZmVyS2V5LnRoZW1lU2hlbGZDb2xvciwKICAgICAgICBQcmVmZXJLZXkudGhlbWVTaGVsZkNvbG9yTiwKICAgICAgICBQcmVmZXJLZXkudGhlbWVDYXJkU2hhZG93LAogICAgICAgIFByZWZlcktleS50aGVtZUNhcmRTaGFkb3dOLAogICAgICAgIFByZWZlcktleS50aGVtZUNhcmRCYWNrZ3JvdW5kQmx1ciwKICAgICAgICBQcmVmZXJLZXkudGhlbWVDYXJkQmFja2dyb3VuZEJsdXJOCiAgICApCn0K
+package io.legado.app.lib.theme
+
+import android.content.Context
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AppConfig
+import io.legado.app.utils.defaultSharedPreferences
+
+object ThemeRuntimeKeys {
+
+    private const val legacyNightMigratedKey = "themeNightExtMigrated"
+
+    // 日夜键拆分前，这些字段日夜共用旧键。首次升级时把旧值复制到夜间键，
+    // 否则夜间模式的字号/字体/颜色/透明度等会全部回落默认值。
+    private val legacyNightPairs = listOf(
+        PreferKey.fontScale to PreferKey.fontScaleN,
+        PreferKey.uiFontPath to PreferKey.uiFontPathN,
+        PreferKey.titleFontPath to PreferKey.titleFontPathN,
+        PreferKey.uiFontColor to PreferKey.uiFontColorN,
+        PreferKey.titleFontColor to PreferKey.titleFontColorN,
+        PreferKey.uiCornerScale to PreferKey.uiCornerScaleN,
+        PreferKey.uiLayoutAlpha to PreferKey.uiLayoutAlphaN,
+        PreferKey.dialogAlpha to PreferKey.dialogAlphaN,
+        PreferKey.uiCornerSearchFollow to PreferKey.uiCornerSearchFollowN,
+        PreferKey.uiCornerReplyFollow to PreferKey.uiCornerReplyFollowN,
+        PreferKey.themeCardColor to PreferKey.themeCardColorN,
+        PreferKey.themeMutedColor to PreferKey.themeMutedColorN,
+        PreferKey.themeSearchFieldBackgroundColor to PreferKey.themeSearchFieldBackgroundColorN,
+        PreferKey.themeTabBackgroundColor to PreferKey.themeTabBackgroundColorN,
+        PreferKey.themeShelfColor to PreferKey.themeShelfColorN,
+        PreferKey.themeCardShadow to PreferKey.themeCardShadowN,
+        PreferKey.themeCardBackgroundBlur to PreferKey.themeCardBackgroundBlurN
+    )
+
+    fun migrateLegacyNightValues(context: Context) {
+        val prefs = context.defaultSharedPreferences
+        if (prefs.getBoolean(legacyNightMigratedKey, false)) return
+        val all = prefs.all
+        val editor = prefs.edit()
+        legacyNightPairs.forEach { (dayKey, nightKey) ->
+            if (!all.containsKey(nightKey)) {
+                when (val value = all[dayKey]) {
+                    is Int -> editor.putInt(nightKey, value)
+                    is Boolean -> editor.putBoolean(nightKey, value)
+                    is String -> editor.putString(nightKey, value)
+                    is Float -> editor.putFloat(nightKey, value)
+                    is Long -> editor.putLong(nightKey, value)
+                }
+            }
+        }
+        editor.putBoolean(legacyNightMigratedKey, true)
+        editor.commit()
+    }
+
+    fun fontScale(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.fontScaleN else PreferKey.fontScale
+
+    fun uiFontPath(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.uiFontPathN else PreferKey.uiFontPath
+
+    fun titleFontPath(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.titleFontPathN else PreferKey.titleFontPath
+
+    fun uiFontColor(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.uiFontColorN else PreferKey.uiFontColor
+
+    fun titleFontColor(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.titleFontColorN else PreferKey.titleFontColor
+
+    fun uiCornerScale(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.uiCornerScaleN else PreferKey.uiCornerScale
+
+    fun uiLayoutAlpha(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.uiLayoutAlphaN else PreferKey.uiLayoutAlpha
+
+    fun dialogAlpha(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.dialogAlphaN else PreferKey.dialogAlpha
+
+    fun uiCornerSearchFollow(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.uiCornerSearchFollowN else PreferKey.uiCornerSearchFollow
+
+    fun uiCornerReplyFollow(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.uiCornerReplyFollowN else PreferKey.uiCornerReplyFollow
+
+    fun themeCardColor(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.themeCardColorN else PreferKey.themeCardColor
+
+    fun themeMutedColor(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.themeMutedColorN else PreferKey.themeMutedColor
+
+    fun themeSearchFieldBackgroundColor(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.themeSearchFieldBackgroundColorN else PreferKey.themeSearchFieldBackgroundColor
+
+    fun themeTabBackgroundColor(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.themeTabBackgroundColorN else PreferKey.themeTabBackgroundColor
+
+    fun themeShelfColor(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.themeShelfColorN else PreferKey.themeShelfColor
+
+    fun themeCardShadow(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.themeCardShadowN else PreferKey.themeCardShadow
+
+    fun themeCardBackgroundBlur(isNight: Boolean = AppConfig.isNightTheme): String =
+        if (isNight) PreferKey.themeCardBackgroundBlurN else PreferKey.themeCardBackgroundBlur
+
+    fun activeColorKey(key: String, isNight: Boolean = AppConfig.isNightTheme): String {
+        return when (key) {
+            PreferKey.themeCardColor, PreferKey.themeCardColorN -> themeCardColor(isNight)
+            PreferKey.themeMutedColor, PreferKey.themeMutedColorN -> themeMutedColor(isNight)
+            PreferKey.themeSearchFieldBackgroundColor,
+            PreferKey.themeSearchFieldBackgroundColorN -> themeSearchFieldBackgroundColor(isNight)
+            PreferKey.themeTabBackgroundColor, PreferKey.themeTabBackgroundColorN -> themeTabBackgroundColor(isNight)
+            PreferKey.themeShelfColor, PreferKey.themeShelfColorN -> themeShelfColor(isNight)
+            else -> key
+        }
+    }
+
+    fun allKeys(): Set<String> = setOf(
+        PreferKey.fontScale,
+        PreferKey.fontScaleN,
+        PreferKey.uiFontPath,
+        PreferKey.uiFontPathN,
+        PreferKey.titleFontPath,
+        PreferKey.titleFontPathN,
+        PreferKey.uiFontColor,
+        PreferKey.uiFontColorN,
+        PreferKey.titleFontColor,
+        PreferKey.titleFontColorN,
+        PreferKey.uiCornerScale,
+        PreferKey.uiCornerScaleN,
+        PreferKey.uiLayoutAlpha,
+        PreferKey.uiLayoutAlphaN,
+        PreferKey.dialogAlpha,
+        PreferKey.dialogAlphaN,
+        PreferKey.uiCornerSearchFollow,
+        PreferKey.uiCornerSearchFollowN,
+        PreferKey.uiCornerReplyFollow,
+        PreferKey.uiCornerReplyFollowN,
+        PreferKey.themeCardColor,
+        PreferKey.themeCardColorN,
+        PreferKey.themeMutedColor,
+        PreferKey.themeMutedColorN,
+        PreferKey.themeSearchFieldBackgroundColor,
+        PreferKey.themeSearchFieldBackgroundColorN,
+        PreferKey.themeTabBackgroundColor,
+        PreferKey.themeTabBackgroundColorN,
+        PreferKey.themeShelfColor,
+        PreferKey.themeShelfColorN,
+        PreferKey.themeCardShadow,
+        PreferKey.themeCardShadowN,
+        PreferKey.themeCardBackgroundBlur,
+        PreferKey.themeCardBackgroundBlurN
+    )
+}

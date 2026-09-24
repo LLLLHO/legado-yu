@@ -1,1 +1,208 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvbXBsZXRhYmxlRGVmZXJyZWQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuTm9uQ2FuY2VsbGFibGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5ydW5CbG9ja2luZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aFRpbWVvdXQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy55aWVsZAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJEaXJlY3RQcmVmZXRjaFNjaGVkdWxlclRlc3QgewogICAgcHJpdmF0ZSBjbGFzcyBSZWFkZXIoc2NvcGU6IENvcm91dGluZVNjb3BlKSB7CiAgICAgICAgdmFyIGNsb2NrID0gMEwKICAgICAgICB2YWwgc2NoZWR1bGVyID0gRXB1YkRpcmVjdFByZWZldGNoU2NoZWR1bGVyPFN0cmluZz4oc2NvcGUsIHsgY2xvY2sgfSwgRGlzcGF0Y2hlcnMuVW5jb25maW5lZCkKICAgICAgICB2YWwgd2FybSA9IG11dGFibGVTZXRPZjxJbnQ+KCkKICAgICAgICB2YWwgZGVsaXZlcmVkID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICB2YWwgZXJyb3JzID0gbXV0YWJsZUxpc3RPZjxUaHJvd2FibGU+KCkKCiAgICAgICAgZnVuIHNjaGVkdWxlKAogICAgICAgICAgICBjYW5kaWRhdGVzOiBMaXN0PEludD4gPSBsaXN0T2YoMiksCiAgICAgICAgICAgIG93bmVyOiBTdHJpbmcgPSAiYm9vay1hOmZvbnQtYSIsCiAgICAgICAgICAgIGxhYmVsOiBTdHJpbmcgPSAiY3VycmVudCIsCiAgICAgICAgICAgIHByZXBhcmU6IHN1c3BlbmQgKEludCkgLT4gU3RyaW5nCiAgICAgICAgKSA9IHNjaGVkdWxlci5zY2hlZHVsZSgKICAgICAgICAgICAgb3duZXIgPSBvd25lciwKICAgICAgICAgICAgY2FuZGlkYXRlcyA9IGNhbmRpZGF0ZXMsCiAgICAgICAgICAgIHN0YWdnZXJNaWxsaXMgPSAwLAogICAgICAgICAgICBpc1ByZXBhcmVkID0geyBpdCBpbiB3YXJtIH0sCiAgICAgICAgICAgIHByZXBhcmUgPSBwcmVwYXJlLAogICAgICAgICAgICBvblByZXBhcmVkID0geyBpbmRleCwgdmFsdWUgLT4gd2FybS5hZGQoaW5kZXgpOyBkZWxpdmVyZWQuYWRkKCIkbGFiZWw6JHZhbHVlIikgfSwKICAgICAgICAgICAgb25GYWlsdXJlID0geyBfLCBlcnJvciAtPiBlcnJvcnMuYWRkKGVycm9yKSB9CiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0IGZ1biBgcGFnZSBub3RpZmljYXRpb25zIGtlZXAgYSBzbG93IG5leHQgY2hhcHRlciBhbGl2ZSBhbmQgdXNlIHRoZSBsYXRlc3QgY2FsbGJhY2tgKCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgd2l0aFRpbWVvdXQoNV8wMDApIHsKICAgICAgICAgICAgdmFsIHJlYWRlciA9IFJlYWRlcih0aGlzKQogICAgICAgICAgICB2YWwgZW50ZXJlZCA9IENvbXBsZXRhYmxlRGVmZXJyZWQ8VW5pdD4oKQogICAgICAgICAgICB2YWwgcmVzcG9uc2UgPSBDb21wbGV0YWJsZURlZmVycmVkPFN0cmluZz4oKQogICAgICAgICAgICB2YXIgZG93bmxvYWRzID0gMAogICAgICAgICAgICByZWFkZXIuc2NoZWR1bGUobGFiZWwgPSAiYmVmb3JlLXJlbmRlciIpIHsKICAgICAgICAgICAgICAgIGRvd25sb2FkcysrCiAgICAgICAgICAgICAgICBlbnRlcmVkLmNvbXBsZXRlKFVuaXQpCiAgICAgICAgICAgICAgICByZXNwb25zZS5hd2FpdCgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZW50ZXJlZC5hd2FpdCgpCiAgICAgICAgICAgIHJlcGVhdCgxMCkgewogICAgICAgICAgICAgICAgcmVhZGVyLnNjaGVkdWxlKGxhYmVsID0gImFmdGVyLXJlbmRlciIpIHsgZXJyb3IoIm11c3Qgam9pbiB0aGUgZmlyc3QgcHJlcGFyYXRpb24iKSB9CiAgICAgICAgICAgICAgICB5aWVsZCgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIGRvd25sb2FkcykKICAgICAgICAgICAgcmVzcG9uc2UuY29tcGxldGUoImNoYXB0ZXItMiIpCiAgICAgICAgICAgIHJlcGVhdCgzKSB7IHlpZWxkKCkgfQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJhZnRlci1yZW5kZXI6Y2hhcHRlci0yIiksIHJlYWRlci5kZWxpdmVyZWQpCiAgICAgICAgICAgIGFzc2VydFRydWUocmVhZGVyLmVycm9ycy5pc0VtcHR5KCkpCiAgICAgICAgICAgIHJlYWRlci5zY2hlZHVsZXIuY2FuY2VsKCkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBkaXJlY3RvcnkganVtcHMgY2FuY2VsIG9ic29sZXRlIHdvcmsgYW5kIGlnbm9yZSBhIGxhdGUgb2xkIHJlc3BvbnNlYCgpID0gcnVuQmxvY2tpbmcgewogICAgICAgIHdpdGhUaW1lb3V0KDVfMDAwKSB7CiAgICAgICAgICAgIHZhbCByZWFkZXIgPSBSZWFkZXIodGhpcykKICAgICAgICAgICAgdmFsIGVudGVyZWQgPSBDb21wbGV0YWJsZURlZmVycmVkPFVuaXQ+KCkKICAgICAgICAgICAgdmFsIG9sZFJlc3BvbnNlID0gQ29tcGxldGFibGVEZWZlcnJlZDxTdHJpbmc+KCkKICAgICAgICAgICAgcmVhZGVyLnNjaGVkdWxlKGNhbmRpZGF0ZXMgPSBsaXN0T2YoMiwgMCkpIHsgaW5kZXggLT4KICAgICAgICAgICAgICAgIGlmIChpbmRleCA9PSAyKSB7CiAgICAgICAgICAgICAgICAgICAgZW50ZXJlZC5jb21wbGV0ZShVbml0KQogICAgICAgICAgICAgICAgICAgIHdpdGhDb250ZXh0KE5vbkNhbmNlbGxhYmxlKSB7IG9sZFJlc3BvbnNlLmF3YWl0KCkgfQogICAgICAgICAgICAgICAgfSBlbHNlICJjaGFwdGVyLSRpbmRleCIKICAgICAgICAgICAgfQogICAgICAgICAgICBlbnRlcmVkLmF3YWl0KCkKICAgICAgICAgICAgcmVwZWF0KDMpIHsgeWllbGQoKSB9CiAgICAgICAgICAgIHJlYWRlci5kZWxpdmVyZWQuY2xlYXIoKQogICAgICAgICAgICByZWFkZXIuc2NoZWR1bGUoY2FuZGlkYXRlcyA9IGxpc3RPZigyMSwgMTkpKSB7ICJjaGFwdGVyLSRpdCIgfQogICAgICAgICAgICByZXBlYXQoMykgeyB5aWVsZCgpIH0KICAgICAgICAgICAgb2xkUmVzcG9uc2UuY29tcGxldGUoIm9ic29sZXRlIikKICAgICAgICAgICAgcmVwZWF0KDMpIHsgeWllbGQoKSB9CiAgICAgICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImN1cnJlbnQ6Y2hhcHRlci0yMSIsICJjdXJyZW50OmNoYXB0ZXItMTkiKSwgcmVhZGVyLmRlbGl2ZXJlZCkKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShyZWFkZXIuZXJyb3JzLmlzRW1wdHkoKSkKICAgICAgICAgICAgcmVhZGVyLnNjaGVkdWxlci5jYW5jZWwoKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gYGEgbmV3IGJvb2sgb3IgZm9udCBjYW5ub3QgcmVjZWl2ZSBhbiBvbGQgcHJlcGFyYXRpb24gZm9yIHRoZSBzYW1lIGluZGV4YCgpID0gcnVuQmxvY2tpbmcgewogICAgICAgIHdpdGhUaW1lb3V0KDVfMDAwKSB7CiAgICAgICAgICAgIHZhbCByZWFkZXIgPSBSZWFkZXIodGhpcykKICAgICAgICAgICAgdmFsIGVudGVyZWQgPSBDb21wbGV0YWJsZURlZmVycmVkPFVuaXQ+KCkKICAgICAgICAgICAgdmFsIG9sZFJlc3BvbnNlID0gQ29tcGxldGFibGVEZWZlcnJlZDxTdHJpbmc+KCkKICAgICAgICAgICAgcmVhZGVyLnNjaGVkdWxlIHsKICAgICAgICAgICAgICAgIGVudGVyZWQuY29tcGxldGUoVW5pdCkKICAgICAgICAgICAgICAgIHdpdGhDb250ZXh0KE5vbkNhbmNlbGxhYmxlKSB7IG9sZFJlc3BvbnNlLmF3YWl0KCkgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGVudGVyZWQuYXdhaXQoKQogICAgICAgICAgICByZWFkZXIuc2NoZWR1bGUob3duZXIgPSAiYm9vay1iOmZvbnQtYiIpIHsgIm5ldy1sYXlvdXQiIH0KICAgICAgICAgICAgcmVwZWF0KDMpIHsgeWllbGQoKSB9CiAgICAgICAgICAgIG9sZFJlc3BvbnNlLmNvbXBsZXRlKCJvbGQtbGF5b3V0IikKICAgICAgICAgICAgcmVwZWF0KDMpIHsgeWllbGQoKSB9CiAgICAgICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImN1cnJlbnQ6bmV3LWxheW91dCIpLCByZWFkZXIuZGVsaXZlcmVkKQogICAgICAgICAgICByZWFkZXIuc2NoZWR1bGVyLmNhbmNlbCgpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgYSBmb3JlZ3JvdW5kIGhhbmRvZmYgc3Vydml2ZXMgY2FuY2VsbGF0aW9uIG9mIHRoZSByZW1haW5pbmcgcHJlZmV0Y2ggcGxhbmAoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB3aXRoVGltZW91dCg1XzAwMCkgewogICAgICAgICAgICB2YWwgcmVhZGVyID0gUmVhZGVyKHRoaXMpCiAgICAgICAgICAgIHZhbCBlbnRlcmVkID0gQ29tcGxldGFibGVEZWZlcnJlZDxVbml0PigpCiAgICAgICAgICAgIHZhbCByZXNwb25zZSA9IENvbXBsZXRhYmxlRGVmZXJyZWQ8U3RyaW5nPigpCiAgICAgICAgICAgIHZhbCBmaW5pc2hlZCA9IENvbXBsZXRhYmxlRGVmZXJyZWQ8U3RyaW5nPigpCiAgICAgICAgICAgIHJlYWRlci5zY2hlZHVsZSB7CiAgICAgICAgICAgICAgICBlbnRlcmVkLmNvbXBsZXRlKFVuaXQpCiAgICAgICAgICAgICAgICByZXNwb25zZS5hd2FpdCgpLmFsc28geyBmaW5pc2hlZC5jb21wbGV0ZShpdCkgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGVudGVyZWQuYXdhaXQoKQogICAgICAgICAgICByZWFkZXIuc2NoZWR1bGVyLmhhbmRvZmYoMikKICAgICAgICAgICAgcmVhZGVyLnNjaGVkdWxlci5jYW5jZWwoKQogICAgICAgICAgICByZXNwb25zZS5jb21wbGV0ZSgiZm9yZWdyb3VuZC1yZXN1bHQiKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoImZvcmVncm91bmQtcmVzdWx0IiwgZmluaXNoZWQuYXdhaXQoKSkKICAgICAgICAgICAgcmVwZWF0KDMpIHsgeWllbGQoKSB9CiAgICAgICAgICAgIGFzc2VydFRydWUocmVhZGVyLmRlbGl2ZXJlZC5pc0VtcHR5KCkpCiAgICAgICAgICAgIGFzc2VydFRydWUocmVhZGVyLmVycm9ycy5pc0VtcHR5KCkpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgZmFpbGVkIHByZWxvYWRzIHdhaXQgYmVmb3JlIHJldHJ5aW5nIGFuZCByZWNvdmVyIHdoaWxlIHN0YXlpbmcgaW4gdGhlIGNoYXB0ZXJgKCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgdmFsIHJlYWRlciA9IFJlYWRlcih0aGlzKQogICAgICAgIHZhciBkb3dubG9hZHMgPSAwCiAgICAgICAgcmVhZGVyLnNjaGVkdWxlIHsgZG93bmxvYWRzKys7IGVycm9yKCJ0ZW1wb3JhcnkgbmV0d29yayBmYWlsdXJlIikgfQogICAgICAgIHJlcGVhdCgzKSB7IHlpZWxkKCkgfQogICAgICAgIHJlcGVhdCgxMCkgeyByZWFkZXIuc2NoZWR1bGUgeyBkb3dubG9hZHMrKzsgInRvby1lYXJseSIgfSB9CiAgICAgICAgcmVwZWF0KDMpIHsgeWllbGQoKSB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIGRvd25sb2FkcykKICAgICAgICByZWFkZXIuY2xvY2sgPSAzXzAwMAogICAgICAgIHJlYWRlci5zY2hlZHVsZSB7IGRvd25sb2FkcysrOyAicmVjb3ZlcmVkIiB9CiAgICAgICAgcmVwZWF0KDMpIHsgeWllbGQoKSB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIGRvd25sb2FkcykKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJjdXJyZW50OnJlY292ZXJlZCIpLCByZWFkZXIuZGVsaXZlcmVkKQogICAgICAgIGFzc2VydEVxdWFscygxLCByZWFkZXIuZXJyb3JzLnNpemUpCiAgICAgICAgcmVhZGVyLnNjaGVkdWxlci5jYW5jZWwoKQogICAgfQoKICAgIEBUZXN0IGZ1biBgZXZpY3RlZCB3YXJtIGNoYXB0ZXJzIHJlZmlsbCB3aXRob3V0IHJlc3RhcnRpbmcgYW4gYXZhaWxhYmxlIG5laWdoYm91cmAoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YWwgcmVhZGVyID0gUmVhZGVyKHRoaXMpCiAgICAgICAgdmFyIGRvd25sb2FkcyA9IDAKICAgICAgICByZWFkZXIuc2NoZWR1bGUoY2FuZGlkYXRlcyA9IGxpc3RPZigyLCAwKSkgeyBkb3dubG9hZHMrKzsgImNoYXB0ZXItJGl0IiB9CiAgICAgICAgcmVwZWF0KDMpIHsgeWllbGQoKSB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKHNldE9mKDIsIDApLCByZWFkZXIud2FybSkKICAgICAgICByZWFkZXIud2FybS5yZW1vdmUoMikKICAgICAgICByZWFkZXIuY2xvY2sgPSA1XzAwMAogICAgICAgIHJlYWRlci5zY2hlZHVsZShjYW5kaWRhdGVzID0gbGlzdE9mKDIsIDApKSB7IGRvd25sb2FkcysrOyAiY2hhcHRlci0kaXQiIH0KICAgICAgICByZXBlYXQoMykgeyB5aWVsZCgpIH0KICAgICAgICBhc3NlcnRFcXVhbHMoMywgZG93bmxvYWRzKQogICAgICAgIGFzc2VydEVxdWFscygyLCByZWFkZXIuZGVsaXZlcmVkLmNvdW50IHsgaXQgPT0gImN1cnJlbnQ6Y2hhcHRlci0yIiB9KQogICAgICAgIGFzc2VydEVxdWFscygxLCByZWFkZXIuZGVsaXZlcmVkLmNvdW50IHsgaXQgPT0gImN1cnJlbnQ6Y2hhcHRlci0wIiB9KQogICAgICAgIHJlYWRlci5zY2hlZHVsZXIuY2FuY2VsKCkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGVtcHR5IGFuZCBzaW5nbGUgc2xvdCBwbGFucyBuZXZlciBzdGFydCBleHRyYSBjaGFwdGVyIGRvd25sb2Fkc2AoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YWwgcmVhZGVyID0gUmVhZGVyKHRoaXMpCiAgICAgICAgdmFyIGRvd25sb2FkcyA9IDAKICAgICAgICByZWFkZXIuc2NoZWR1bGUoY2FuZGlkYXRlcyA9IGVtcHR5TGlzdCgpKSB7IGRvd25sb2FkcysrOyAidW5leHBlY3RlZCIgfQogICAgICAgIHJlcGVhdCgzKSB7IHlpZWxkKCkgfQogICAgICAgIGFzc2VydEVxdWFscygwLCBkb3dubG9hZHMpCiAgICAgICAgdmFsIGNhbmRpZGF0ZXMgPSBFcHViRGlyZWN0UHJlZmV0Y2hQb2xpY3kuY2FuZGlkYXRlcyg1LCAyMCwgY2FwYWNpdHkgPSAxKQogICAgICAgIHJlYWRlci5zY2hlZHVsZShjYW5kaWRhdGVzKSB7IGRvd25sb2FkcysrOyAiY2hhcHRlci0kaXQiIH0KICAgICAgICByZXBlYXQoMykgeyB5aWVsZCgpIH0KICAgICAgICBhc3NlcnRFcXVhbHMoMSwgZG93bmxvYWRzKQogICAgICAgIGFzc2VydFRydWUoNiBpbiByZWFkZXIud2FybSkKICAgICAgICBhc3NlcnRGYWxzZSg0IGluIHJlYWRlci53YXJtKQogICAgICAgIHJlYWRlci5zY2hlZHVsZXIuY2FuY2VsKCkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGRpc3RhbnQgcHJlcGFyYXRpb25zIHN0YXJ0IG9uIHNlcGFyYXRlIHN0YWdnZXIgc3RlcHNgKCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgd2l0aFRpbWVvdXQoNV8wMDApIHsKICAgICAgICAgICAgdmFsIGdhdGVzID0gbGlzdE9mKDgwTCwgMTYwTCwgMjQwTCkuYXNzb2NpYXRlV2l0aCB7IENvbXBsZXRhYmxlRGVmZXJyZWQ8VW5pdD4oKSB9CiAgICAgICAgICAgIHZhbCB3YWl0cyA9IG11dGFibGVMaXN0T2Y8TG9uZz4oKQogICAgICAgICAgICB2YWwgc3RhcnRlZCA9IG11dGFibGVMaXN0T2Y8SW50PigpCiAgICAgICAgICAgIHZhbCBkZWxpdmVyZWQgPSBtdXRhYmxlTGlzdE9mPEludD4oKQogICAgICAgICAgICB2YWwgc2NoZWR1bGVyID0gRXB1YkRpcmVjdFByZWZldGNoU2NoZWR1bGVyPEludD4oCiAgICAgICAgICAgICAgICB0aGlzLCB7IDBMIH0sIERpc3BhdGNoZXJzLlVuY29uZmluZWQsCiAgICAgICAgICAgICAgICB3YWl0QmVmb3JlUHJlcGFyYXRpb24gPSB7IG1pbGxpcyAtPiB3YWl0cy5hZGQobWlsbGlzKTsgZ2F0ZXMuZ2V0VmFsdWUobWlsbGlzKS5hd2FpdCgpIH0KICAgICAgICAgICAgKQogICAgICAgICAgICBzY2hlZHVsZXIuc2NoZWR1bGUoCiAgICAgICAgICAgICAgICBvd25lciA9ICJib29rIiwgY2FuZGlkYXRlcyA9IGxpc3RPZig1LCAzLCA2LCAyKSwgc3RhZ2dlck1pbGxpcyA9IDgwTCwKICAgICAgICAgICAgICAgIGlzUHJlcGFyZWQgPSB7IGZhbHNlIH0sIHByZXBhcmUgPSB7IHN0YXJ0ZWQuYWRkKGl0KTsgaXQgfSwKICAgICAgICAgICAgICAgIG9uUHJlcGFyZWQgPSB7IF8sIHJlc3VsdCAtPiBkZWxpdmVyZWQuYWRkKHJlc3VsdCkgfSwKICAgICAgICAgICAgICAgIG9uRmFpbHVyZSA9IHsgXywgZXJyb3IgLT4gdGhyb3cgZXJyb3IgfQogICAgICAgICAgICApCiAgICAgICAgICAgIHJlcGVhdCgzKSB7IHlpZWxkKCkgfQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDUpLCBzdGFydGVkKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDgwTCwgMTYwTCwgMjQwTCksIHdhaXRzKQogICAgICAgICAgICBnYXRlcy5nZXRWYWx1ZSg4MEwpLmNvbXBsZXRlKFVuaXQpCiAgICAgICAgICAgIHJlcGVhdCgzKSB7IHlpZWxkKCkgfQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDUsIDMpLCBkZWxpdmVyZWQpCiAgICAgICAgICAgIGdhdGVzLmdldFZhbHVlKDE2MEwpLmNvbXBsZXRlKFVuaXQpCiAgICAgICAgICAgIHJlcGVhdCgzKSB7IHlpZWxkKCkgfQogICAgICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDUsIDMsIDYpLCBkZWxpdmVyZWQpCiAgICAgICAgICAgIHNjaGVkdWxlci5jYW5jZWwoKQogICAgICAgICAgICBnYXRlcy5nZXRWYWx1ZSgyNDBMKS5jb21wbGV0ZShVbml0KQogICAgICAgICAgICByZXBlYXQoMykgeyB5aWVsZCgpIH0KICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZig1LCAzLCA2KSwgc3RhcnRlZCkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeout
+import kotlinx.coroutines.yield
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectPrefetchSchedulerTest {
+    private class Reader(scope: CoroutineScope) {
+        var clock = 0L
+        val scheduler = EpubDirectPrefetchScheduler<String>(scope, { clock }, Dispatchers.Unconfined)
+        val warm = mutableSetOf<Int>()
+        val delivered = mutableListOf<String>()
+        val errors = mutableListOf<Throwable>()
+
+        fun schedule(
+            candidates: List<Int> = listOf(2),
+            owner: String = "book-a:font-a",
+            label: String = "current",
+            prepare: suspend (Int) -> String
+        ) = scheduler.schedule(
+            owner = owner,
+            candidates = candidates,
+            staggerMillis = 0,
+            isPrepared = { it in warm },
+            prepare = prepare,
+            onPrepared = { index, value -> warm.add(index); delivered.add("$label:$value") },
+            onFailure = { _, error -> errors.add(error) }
+        )
+    }
+
+    @Test fun `page notifications keep a slow next chapter alive and use the latest callback`() = runBlocking {
+        withTimeout(5_000) {
+            val reader = Reader(this)
+            val entered = CompletableDeferred<Unit>()
+            val response = CompletableDeferred<String>()
+            var downloads = 0
+            reader.schedule(label = "before-render") {
+                downloads++
+                entered.complete(Unit)
+                response.await()
+            }
+            entered.await()
+            repeat(10) {
+                reader.schedule(label = "after-render") { error("must join the first preparation") }
+                yield()
+            }
+            assertEquals(1, downloads)
+            response.complete("chapter-2")
+            repeat(3) { yield() }
+            assertEquals(listOf("after-render:chapter-2"), reader.delivered)
+            assertTrue(reader.errors.isEmpty())
+            reader.scheduler.cancel()
+        }
+    }
+
+    @Test fun `directory jumps cancel obsolete work and ignore a late old response`() = runBlocking {
+        withTimeout(5_000) {
+            val reader = Reader(this)
+            val entered = CompletableDeferred<Unit>()
+            val oldResponse = CompletableDeferred<String>()
+            reader.schedule(candidates = listOf(2, 0)) { index ->
+                if (index == 2) {
+                    entered.complete(Unit)
+                    withContext(NonCancellable) { oldResponse.await() }
+                } else "chapter-$index"
+            }
+            entered.await()
+            repeat(3) { yield() }
+            reader.delivered.clear()
+            reader.schedule(candidates = listOf(21, 19)) { "chapter-$it" }
+            repeat(3) { yield() }
+            oldResponse.complete("obsolete")
+            repeat(3) { yield() }
+            assertEquals(listOf("current:chapter-21", "current:chapter-19"), reader.delivered)
+            assertTrue(reader.errors.isEmpty())
+            reader.scheduler.cancel()
+        }
+    }
+
+    @Test fun `a new book or font cannot receive an old preparation for the same index`() = runBlocking {
+        withTimeout(5_000) {
+            val reader = Reader(this)
+            val entered = CompletableDeferred<Unit>()
+            val oldResponse = CompletableDeferred<String>()
+            reader.schedule {
+                entered.complete(Unit)
+                withContext(NonCancellable) { oldResponse.await() }
+            }
+            entered.await()
+            reader.schedule(owner = "book-b:font-b") { "new-layout" }
+            repeat(3) { yield() }
+            oldResponse.complete("old-layout")
+            repeat(3) { yield() }
+            assertEquals(listOf("current:new-layout"), reader.delivered)
+            reader.scheduler.cancel()
+        }
+    }
+
+    @Test fun `a foreground handoff survives cancellation of the remaining prefetch plan`() = runBlocking {
+        withTimeout(5_000) {
+            val reader = Reader(this)
+            val entered = CompletableDeferred<Unit>()
+            val response = CompletableDeferred<String>()
+            val finished = CompletableDeferred<String>()
+            reader.schedule {
+                entered.complete(Unit)
+                response.await().also { finished.complete(it) }
+            }
+            entered.await()
+            reader.scheduler.handoff(2)
+            reader.scheduler.cancel()
+            response.complete("foreground-result")
+            assertEquals("foreground-result", finished.await())
+            repeat(3) { yield() }
+            assertTrue(reader.delivered.isEmpty())
+            assertTrue(reader.errors.isEmpty())
+        }
+    }
+
+    @Test fun `failed preloads wait before retrying and recover while staying in the chapter`() = runBlocking {
+        val reader = Reader(this)
+        var downloads = 0
+        reader.schedule { downloads++; error("temporary network failure") }
+        repeat(3) { yield() }
+        repeat(10) { reader.schedule { downloads++; "too-early" } }
+        repeat(3) { yield() }
+        assertEquals(1, downloads)
+        reader.clock = 3_000
+        reader.schedule { downloads++; "recovered" }
+        repeat(3) { yield() }
+        assertEquals(2, downloads)
+        assertEquals(listOf("current:recovered"), reader.delivered)
+        assertEquals(1, reader.errors.size)
+        reader.scheduler.cancel()
+    }
+
+    @Test fun `evicted warm chapters refill without restarting an available neighbour`() = runBlocking {
+        val reader = Reader(this)
+        var downloads = 0
+        reader.schedule(candidates = listOf(2, 0)) { downloads++; "chapter-$it" }
+        repeat(3) { yield() }
+        assertEquals(setOf(2, 0), reader.warm)
+        reader.warm.remove(2)
+        reader.clock = 5_000
+        reader.schedule(candidates = listOf(2, 0)) { downloads++; "chapter-$it" }
+        repeat(3) { yield() }
+        assertEquals(3, downloads)
+        assertEquals(2, reader.delivered.count { it == "current:chapter-2" })
+        assertEquals(1, reader.delivered.count { it == "current:chapter-0" })
+        reader.scheduler.cancel()
+    }
+
+    @Test fun `empty and single slot plans never start extra chapter downloads`() = runBlocking {
+        val reader = Reader(this)
+        var downloads = 0
+        reader.schedule(candidates = emptyList()) { downloads++; "unexpected" }
+        repeat(3) { yield() }
+        assertEquals(0, downloads)
+        val candidates = EpubDirectPrefetchPolicy.candidates(5, 20, capacity = 1)
+        reader.schedule(candidates) { downloads++; "chapter-$it" }
+        repeat(3) { yield() }
+        assertEquals(1, downloads)
+        assertTrue(6 in reader.warm)
+        assertFalse(4 in reader.warm)
+        reader.scheduler.cancel()
+    }
+
+    @Test fun `distant preparations start on separate stagger steps`() = runBlocking {
+        withTimeout(5_000) {
+            val gates = listOf(80L, 160L, 240L).associateWith { CompletableDeferred<Unit>() }
+            val waits = mutableListOf<Long>()
+            val started = mutableListOf<Int>()
+            val delivered = mutableListOf<Int>()
+            val scheduler = EpubDirectPrefetchScheduler<Int>(
+                this, { 0L }, Dispatchers.Unconfined,
+                waitBeforePreparation = { millis -> waits.add(millis); gates.getValue(millis).await() }
+            )
+            scheduler.schedule(
+                owner = "book", candidates = listOf(5, 3, 6, 2), staggerMillis = 80L,
+                isPrepared = { false }, prepare = { started.add(it); it },
+                onPrepared = { _, result -> delivered.add(result) },
+                onFailure = { _, error -> throw error }
+            )
+            repeat(3) { yield() }
+            assertEquals(listOf(5), started)
+            assertEquals(listOf(80L, 160L, 240L), waits)
+            gates.getValue(80L).complete(Unit)
+            repeat(3) { yield() }
+            assertEquals(listOf(5, 3), delivered)
+            gates.getValue(160L).complete(Unit)
+            repeat(3) { yield() }
+            assertEquals(listOf(5, 3, 6), delivered)
+            scheduler.cancel()
+            gates.getValue(240L).complete(Unit)
+            repeat(3) { yield() }
+            assertEquals(listOf(5, 3, 6), started)
+        }
+    }
+}

@@ -1,1 +1,337 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwQ29uc3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5hd2FpdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuZG5zLkFwcERucwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuZG5zLkRuc1Njb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Ob25DYW5jZWxsYWJsZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBva2h0dHAzLkNvbm5lY3Rpb25Qb29sCmltcG9ydCBva2h0dHAzLkRucwppbXBvcnQgb2todHRwMy5IdHRwVXJsCmltcG9ydCBva2h0dHAzLkh0dHBVcmwuQ29tcGFuaW9uLnRvSHR0cFVybE9yTnVsbAppbXBvcnQgb2todHRwMy5Pa0h0dHBDbGllbnQKaW1wb3J0IG9raHR0cDMuUmVxdWVzdAppbXBvcnQgb2todHRwMy5SZXNwb25zZQppbXBvcnQgamF2YS5pby5DbG9zZWFibGUKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQppbXBvcnQgamF2YS5uZXQuSW5ldEFkZHJlc3MKaW1wb3J0IGphdmEubmV0LlByb3h5CmltcG9ydCBqYXZhLnV0aWwuVVVJRAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuYXRvbWljLkF0b21pY0Jvb2xlYW4KaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LlRpbWVVbml0CgplbnVtIGNsYXNzIE9ubGluZUltcG9ydFBheWxvYWRUeXBlKAogICAgdmFsIHNvZnRMaW1pdEJ5dGVzOiBMb25nLAogICAgdmFsIG1heERvd25sb2FkQnl0ZXM6IExvbmcsCiAgICB2YWwgZmlsZVN1ZmZpeDogU3RyaW5nCikgewogICAgUEFSQUdSQVBIX1JVTEVTKAogICAgICAgIFBhcmFncmFwaFJ1bGVJbXBvcnRQb2xpY3kuTUFYX0VESVRBQkxFX0JZVEVTLAogICAgICAgIFBhcmFncmFwaFJ1bGVJbXBvcnRQb2xpY3kuTUFYX1BBQ0tBR0VfQllURVMsCiAgICAgICAgIi5qc29uIgogICAgKSwKICAgIEJVQkJMRV9QQUNLQUdFKAogICAgICAgIEJ1YmJsZUltcG9ydFBvbGljeS5TT0ZUX1BBQ0tBR0VfQllURVMsCiAgICAgICAgQnViYmxlSW1wb3J0UG9saWN5Lk1BWF9QQUNLQUdFX0JZVEVTLAogICAgICAgICIuemlwIgogICAgKQp9CgpvYmplY3QgQnViYmxlSW1wb3J0UG9saWN5IHsKICAgIGNvbnN0IHZhbCBTT0ZUX1BBQ0tBR0VfQllURVMgPSAzMkwgKiAxMDI0TCAqIDEwMjRMCiAgICBjb25zdCB2YWwgTUFYX1BBQ0tBR0VfQllURVMgPSAyNTZMICogMTAyNEwgKiAxMDI0TAp9CgpkYXRhIGNsYXNzIE9ubGluZUltcG9ydERvd25sb2FkKAogICAgdmFsIGZpbGU6IEZpbGUsCiAgICB2YWwgc291cmNlVXJsOiBTdHJpbmcsCiAgICB2YWwgZmluYWxVcmw6IFN0cmluZywKICAgIHZhbCBjb250ZW50VHlwZTogU3RyaW5nPywKICAgIHZhbCBzaXplOiBMb25nLAogICAgdmFsIHByaXZhdGVOZXR3b3JrOiBCb29sZWFuCikgOiBDbG9zZWFibGUgewogICAgb3ZlcnJpZGUgZnVuIGNsb3NlKCkgewogICAgICAgIGZpbGUuZGVsZXRlKCkKICAgIH0KfQoKZGF0YSBjbGFzcyBQcmVwYXJlZE9ubGluZUltcG9ydFVybCgKICAgIHZhbCB1cmw6IEh0dHBVcmwsCiAgICB2YWwgb21pdFVzZXJBZ2VudDogQm9vbGVhbgopCgpjbGFzcyBQcml2YXRlTmV0d29ya0NvbmZpcm1hdGlvblJlcXVpcmVkRXhjZXB0aW9uKGhvc3Q6IFN0cmluZykgOgogICAgSU9FeGNlcHRpb24oIlByaXZhdGUgbmV0d29yayBpbXBvcnQgcmVxdWlyZXMgY29uZmlybWF0aW9uOiAkaG9zdCIpCgpvYmplY3QgT25saW5lSW1wb3J0VXJsUG9saWN5IHsKCiAgICBmdW4gcHJlcGFyZShzb3VyY2VVcmw6IFN0cmluZyk6IFByZXBhcmVkT25saW5lSW1wb3J0VXJsIHsKICAgICAgICB2YWwgdHJpbW1lZCA9IHNvdXJjZVVybC50cmltKCkKICAgICAgICB2YWwgb21pdFVzZXJBZ2VudCA9IHRyaW1tZWQuZW5kc1dpdGgoUkVRVUVTVF9XSVRIT1VUX1VBX1NVRkZJWCkKICAgICAgICB2YWwgcmVxdWVzdFVybCA9IGlmIChvbWl0VXNlckFnZW50KSB0cmltbWVkLnJlbW92ZVN1ZmZpeChSRVFVRVNUX1dJVEhPVVRfVUFfU1VGRklYKSBlbHNlIHRyaW1tZWQKICAgICAgICB2YWwgcGFyc2VkID0gcmVxdWVzdFVybC50b0h0dHBVcmxPck51bGwoKQogICAgICAgICAgICA/OiB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkltcG9ydCBzb3VyY2UgbXVzdCBiZSBhbiBodHRwIG9yIGh0dHBzIFVSTCIpCiAgICAgICAgaWYgKHBhcnNlZC5zY2hlbWUgIT0gImh0dHAiICYmIHBhcnNlZC5zY2hlbWUgIT0gImh0dHBzIikgewogICAgICAgICAgICB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkltcG9ydCBzb3VyY2UgbXVzdCBiZSBhbiBodHRwIG9yIGh0dHBzIFVSTCIpCiAgICAgICAgfQogICAgICAgIGlmIChwYXJzZWQudXNlcm5hbWUuaXNOb3RFbXB0eSgpIHx8IHBhcnNlZC5wYXNzd29yZC5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJJbXBvcnQgVVJMcyBtdXN0IG5vdCBjb250YWluIGNyZWRlbnRpYWxzIikKICAgICAgICB9CiAgICAgICAgaWYgKHBhcnNlZC5ob3N0LmVxdWFscygibG9jYWxob3N0IiwgaWdub3JlQ2FzZSA9IHRydWUpKSB7CiAgICAgICAgICAgIHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiTG9jYWxob3N0IGltcG9ydCBVUkxzIGFyZSBub3QgYWxsb3dlZCIpCiAgICAgICAgfQogICAgICAgIHJldHVybiBQcmVwYXJlZE9ubGluZUltcG9ydFVybChwYXJzZWQsIG9taXRVc2VyQWdlbnQpCiAgICB9CgogICAgaW50ZXJuYWwgZnVuIHZhbGlkYXRlQWRkcmVzc2VzKAogICAgICAgIGhvc3Q6IFN0cmluZywKICAgICAgICBhZGRyZXNzZXM6IExpc3Q8SW5ldEFkZHJlc3M+LAogICAgICAgIGFsbG93UHJpdmF0ZU5ldHdvcms6IEJvb2xlYW4KICAgICk6IEJvb2xlYW4gewogICAgICAgIGlmIChhZGRyZXNzZXMuaXNFbXB0eSgpKSB0aHJvdyBJT0V4Y2VwdGlvbigiSW1wb3J0IGhvc3QgY291bGQgbm90IGJlIHJlc29sdmVkOiAkaG9zdCIpCiAgICAgICAgdmFyIHByaXZhdGVOZXR3b3JrID0gZmFsc2UKICAgICAgICBhZGRyZXNzZXMuZm9yRWFjaCB7IGFkZHJlc3MgLT4KICAgICAgICAgICAgaWYgKGFkZHJlc3MuaXNBbnlMb2NhbEFkZHJlc3MgfHwgYWRkcmVzcy5pc0xvb3BiYWNrQWRkcmVzcyB8fCBhZGRyZXNzLmlzTGlua0xvY2FsQWRkcmVzcyB8fCBhZGRyZXNzLmlzTXVsdGljYXN0QWRkcmVzcykgewogICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIlVuc2FmZSBpbXBvcnQgYWRkcmVzcyBpcyBub3QgYWxsb3dlZDogJGhvc3QiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChhZGRyZXNzLmlzU2l0ZUxvY2FsQWRkcmVzcyB8fCBhZGRyZXNzLmlzQ2FycmllckdyYWRlTmF0KCkgfHwgYWRkcmVzcy5pc0lwdjZVbmlxdWVMb2NhbCgpKSB7CiAgICAgICAgICAgICAgICBwcml2YXRlTmV0d29yayA9IHRydWUKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAocHJpdmF0ZU5ldHdvcmsgJiYgIWFsbG93UHJpdmF0ZU5ldHdvcmspIHsKICAgICAgICAgICAgdGhyb3cgUHJpdmF0ZU5ldHdvcmtDb25maXJtYXRpb25SZXF1aXJlZEV4Y2VwdGlvbihob3N0KQogICAgICAgIH0KICAgICAgICByZXR1cm4gcHJpdmF0ZU5ldHdvcmsKICAgIH0KCiAgICBpbnRlcm5hbCBmdW4gdmFsaWRhdGVSZWRpcmVjdChmcm9tOiBIdHRwVXJsLCBsb2NhdGlvbjogU3RyaW5nKTogSHR0cFVybCB7CiAgICAgICAgdmFsIHJlc29sdmVkID0gZnJvbS5yZXNvbHZlKGxvY2F0aW9uKSA/OiB0aHJvdyBJT0V4Y2VwdGlvbigiSW52YWxpZCBpbXBvcnQgcmVkaXJlY3QgVVJMIikKICAgICAgICB2YWwgcHJlcGFyZWQgPSBwcmVwYXJlKHJlc29sdmVkLnRvU3RyaW5nKCkpCiAgICAgICAgaWYgKGZyb20uaXNIdHRwcyAmJiAhcHJlcGFyZWQudXJsLmlzSHR0cHMpIHsKICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIkhUVFBTIGltcG9ydCByZWRpcmVjdHMgbXVzdCBub3QgZG93bmdyYWRlIHRvIEhUVFAiKQogICAgICAgIH0KICAgICAgICByZXR1cm4gcHJlcGFyZWQudXJsCiAgICB9CgogICAgaW50ZXJuYWwgZnVuIHZhbGlkYXRlTGl0ZXJhbEhvc3QodXJsOiBIdHRwVXJsLCBhbGxvd1ByaXZhdGVOZXR3b3JrOiBCb29sZWFuKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGhvc3QgPSB1cmwuaG9zdAogICAgICAgIHZhbCBsaXRlcmFsID0gd2hlbiB7CiAgICAgICAgICAgIGhvc3QuY29udGFpbnMoJzonKSAtPiB0cnVlCiAgICAgICAgICAgIGhvc3QuYWxsIHsgaXQuaXNEaWdpdCgpIHx8IGl0ID09ICcuJyB9ICYmIGhvc3QuY29udGFpbnMoJy4nKSAtPiB0cnVlCiAgICAgICAgICAgIGVsc2UgLT4gZmFsc2UKICAgICAgICB9CiAgICAgICAgaWYgKCFsaXRlcmFsKSByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gdmFsaWRhdGVBZGRyZXNzZXMoaG9zdCwgbGlzdE9mKEluZXRBZGRyZXNzLmdldEJ5TmFtZShob3N0KSksIGFsbG93UHJpdmF0ZU5ldHdvcmspCiAgICB9CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgUkVRVUVTVF9XSVRIT1VUX1VBX1NVRkZJWCA9ICIjcmVxdWVzdFdpdGhvdXRVQSIKCiAgICBwcml2YXRlIGZ1biBJbmV0QWRkcmVzcy5pc0NhcnJpZXJHcmFkZU5hdCgpOiBCb29sZWFuIHsKICAgICAgICB2YWwgcmF3ID0gYWRkcmVzcwogICAgICAgIHJldHVybiByYXcuc2l6ZSA9PSA0ICYmCiAgICAgICAgICAgIChyYXdbMF0udG9JbnQoKSBhbmQgMHhGRikgPT0gMTAwICYmCiAgICAgICAgICAgIChyYXdbMV0udG9JbnQoKSBhbmQgMHhGRikgaW4gNjQuLjEyNwogICAgfQoKICAgIHByaXZhdGUgZnVuIEluZXRBZGRyZXNzLmlzSXB2NlVuaXF1ZUxvY2FsKCk6IEJvb2xlYW4gewogICAgICAgIHZhbCByYXcgPSBhZGRyZXNzCiAgICAgICAgcmV0dXJuIHJhdy5zaXplID09IDE2ICYmIChyYXdbMF0udG9JbnQoKSBhbmQgMHhGRSkgPT0gMHhGQwogICAgfQp9CgppbnRlcm5hbCBjbGFzcyBHdWFyZGVkSW1wb3J0RG5zKAogICAgcHJpdmF0ZSB2YWwgZGVsZWdhdGU6IERucywKICAgIHByaXZhdGUgdmFsIGFsbG93UHJpdmF0ZU5ldHdvcms6IEJvb2xlYW4sCiAgICBwcml2YXRlIHZhbCBwcml2YXRlTmV0d29ya1NlZW46IEF0b21pY0Jvb2xlYW4KKSA6IERucyB7CiAgICBvdmVycmlkZSBmdW4gbG9va3VwKGhvc3RuYW1lOiBTdHJpbmcpOiBMaXN0PEluZXRBZGRyZXNzPiB7CiAgICAgICAgdmFsIGFkZHJlc3NlcyA9IGRlbGVnYXRlLmxvb2t1cChob3N0bmFtZSkKICAgICAgICBpZiAoT25saW5lSW1wb3J0VXJsUG9saWN5LnZhbGlkYXRlQWRkcmVzc2VzKGhvc3RuYW1lLCBhZGRyZXNzZXMsIGFsbG93UHJpdmF0ZU5ldHdvcmspKSB7CiAgICAgICAgICAgIHByaXZhdGVOZXR3b3JrU2Vlbi5zZXQodHJ1ZSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGFkZHJlc3NlcwogICAgfQp9CgppbnRlcm5hbCB2YWwgc2VjdXJlT25saW5lSW1wb3J0Q2xpZW50OiBPa0h0dHBDbGllbnQgYnkgbGF6eSB7CiAgICBjcmVhdGVTZWN1cmVPbmxpbmVJbXBvcnRDbGllbnQoQXBwRG5zLnJlc29sdmVyKERuc1Njb3BlLklNUE9SVCkpCn0KCmludGVybmFsIGZ1biBjcmVhdGVTZWN1cmVPbmxpbmVJbXBvcnRDbGllbnQocmVzb2x2ZXI6IERucyk6IE9rSHR0cENsaWVudCA9CiAgICBPa0h0dHBDbGllbnQuQnVpbGRlcigpCiAgICAgICAgLmRucyhyZXNvbHZlcikKICAgICAgICAuY29ubmVjdFRpbWVvdXQoMTUsIFRpbWVVbml0LlNFQ09ORFMpCiAgICAgICAgLndyaXRlVGltZW91dCgxNSwgVGltZVVuaXQuU0VDT05EUykKICAgICAgICAucmVhZFRpbWVvdXQoNjAsIFRpbWVVbml0LlNFQ09ORFMpCiAgICAgICAgLmNhbGxUaW1lb3V0KDYwLCBUaW1lVW5pdC5TRUNPTkRTKQogICAgICAgIC5yZXRyeU9uQ29ubmVjdGlvbkZhaWx1cmUodHJ1ZSkKICAgICAgICAuZm9sbG93UmVkaXJlY3RzKGZhbHNlKQogICAgICAgIC5mb2xsb3dTc2xSZWRpcmVjdHMoZmFsc2UpCiAgICAgICAgLnByb3h5KFByb3h5Lk5PX1BST1hZKQogICAgICAgIC5idWlsZCgpCgpjbGFzcyBPbmxpbmVJbXBvcnREb3dubG9hZGVyKAogICAgY29udGV4dDogQ29udGV4dCwKICAgIHByaXZhdGUgdmFsIGNsaWVudDogT2tIdHRwQ2xpZW50ID0gc2VjdXJlT25saW5lSW1wb3J0Q2xpZW50CikgewogICAgcHJpdmF0ZSB2YWwgY2FjaGVEaXIgPSBGaWxlKGNvbnRleHQuY2FjaGVEaXIsICJvbmxpbmVfaW1wb3J0IikuYXBwbHkgeyBta2RpcnMoKSB9CgogICAgc3VzcGVuZCBmdW4gZG93bmxvYWQoCiAgICAgICAgc291cmNlVXJsOiBTdHJpbmcsCiAgICAgICAgcGF5bG9hZFR5cGU6IE9ubGluZUltcG9ydFBheWxvYWRUeXBlLAogICAgICAgIGFsbG93UHJpdmF0ZU5ldHdvcms6IEJvb2xlYW4gPSBmYWxzZQogICAgKTogT25saW5lSW1wb3J0RG93bmxvYWQgewogICAgICAgIHZhbCB0YXJnZXQgPSBGaWxlKGNhY2hlRGlyLCAiaW1wb3J0XyR7VVVJRC5yYW5kb21VVUlEKCl9JHtwYXlsb2FkVHlwZS5maWxlU3VmZml4fSIpCiAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgICAgICAgICBkb3dubG9hZFRvRmlsZShzb3VyY2VVcmwsIHBheWxvYWRUeXBlLCBhbGxvd1ByaXZhdGVOZXR3b3JrLCB0YXJnZXQpCiAgICAgICAgICAgIH0KICAgICAgICB9IGNhdGNoIChlcnJvcjogVGhyb3dhYmxlKSB7CiAgICAgICAgICAgIHdpdGhDb250ZXh0KE5vbkNhbmNlbGxhYmxlICsgRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgICAgIHRhcmdldC5kZWxldGUoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHRocm93IGVycm9yCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gZG93bmxvYWRUb0ZpbGUoCiAgICAgICAgc291cmNlVXJsOiBTdHJpbmcsCiAgICAgICAgcGF5bG9hZFR5cGU6IE9ubGluZUltcG9ydFBheWxvYWRUeXBlLAogICAgICAgIGFsbG93UHJpdmF0ZU5ldHdvcms6IEJvb2xlYW4sCiAgICAgICAgdGFyZ2V0OiBGaWxlCiAgICApOiBPbmxpbmVJbXBvcnREb3dubG9hZCB7CiAgICAgICAgdmFsIHByZXBhcmVkID0gT25saW5lSW1wb3J0VXJsUG9saWN5LnByZXBhcmUoc291cmNlVXJsKQogICAgICAgIHZhbCBwcml2YXRlTmV0d29ya1NlZW4gPSBBdG9taWNCb29sZWFuKGZhbHNlKQogICAgICAgIHZhbCBndWFyZGVkQ2xpZW50ID0gY2xpZW50Lm5ld0J1aWxkZXIoKQogICAgICAgICAgICAuZG5zKEd1YXJkZWRJbXBvcnREbnMoY2xpZW50LmRucywgYWxsb3dQcml2YXRlTmV0d29yaywgcHJpdmF0ZU5ldHdvcmtTZWVuKSkKICAgICAgICAgICAgLmNvbm5lY3Rpb25Qb29sKENvbm5lY3Rpb25Qb29sKCkpCiAgICAgICAgICAgIC5wcm94eShQcm94eS5OT19QUk9YWSkKICAgICAgICAgICAgLmZvbGxvd1JlZGlyZWN0cyhmYWxzZSkKICAgICAgICAgICAgLmZvbGxvd1NzbFJlZGlyZWN0cyhmYWxzZSkKICAgICAgICAgICAgLmFkZE5ldHdvcmtJbnRlcmNlcHRvciB7IGNoYWluIC0+CiAgICAgICAgICAgICAgICB2YWwgcmVxdWVzdCA9IGNoYWluLnJlcXVlc3QoKS53aXRob3V0VXNlckFnZW50SWYocHJlcGFyZWQub21pdFVzZXJBZ2VudCkKICAgICAgICAgICAgICAgIHZhbCByb3V0ZSA9IGNoYWluLmNvbm5lY3Rpb24oKT8ucm91dGUoKQogICAgICAgICAgICAgICAgICAgID86IHRocm93IElPRXhjZXB0aW9uKCJJbXBvcnQgY29ubmVjdGlvbiByb3V0ZSBpcyB1bmF2YWlsYWJsZSIpCiAgICAgICAgICAgICAgICBpZiAocm91dGUucHJveHkudHlwZSgpICE9IFByb3h5LlR5cGUuRElSRUNUKSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIlByb3hpZWQgaW1wb3J0IGNvbm5lY3Rpb25zIGFyZSBub3QgYWxsb3dlZCIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgYWRkcmVzcyA9IHJvdXRlLnNvY2tldEFkZHJlc3MuYWRkcmVzcwogICAgICAgICAgICAgICAgaWYgKE9ubGluZUltcG9ydFVybFBvbGljeS52YWxpZGF0ZUFkZHJlc3NlcyhyZXF1ZXN0LnVybC5ob3N0LCBsaXN0T2YoYWRkcmVzcyksIGFsbG93UHJpdmF0ZU5ldHdvcmspKSB7CiAgICAgICAgICAgICAgICAgICAgcHJpdmF0ZU5ldHdvcmtTZWVuLnNldCh0cnVlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgY2hhaW4ucHJvY2VlZChyZXF1ZXN0KQogICAgICAgICAgICB9CiAgICAgICAgICAgIC5idWlsZCgpCgogICAgICAgIHZhciBjdXJyZW50VXJsID0gcHJlcGFyZWQudXJsCiAgICAgICAgdmFyIHJlZGlyZWN0Q291bnQgPSAwCiAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgaWYgKE9ubGluZUltcG9ydFVybFBvbGljeS52YWxpZGF0ZUxpdGVyYWxIb3N0KGN1cnJlbnRVcmwsIGFsbG93UHJpdmF0ZU5ldHdvcmspKSB7CiAgICAgICAgICAgICAgICBwcml2YXRlTmV0d29ya1NlZW4uc2V0KHRydWUpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHJlcXVlc3QgPSBSZXF1ZXN0LkJ1aWxkZXIoKQogICAgICAgICAgICAgICAgLnVybChjdXJyZW50VXJsKQogICAgICAgICAgICAgICAgLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICBpZiAoIXByZXBhcmVkLm9taXRVc2VyQWdlbnQpIGhlYWRlcihBcHBDb25zdC5VQV9OQU1FLCBBcHBDb25maWcudXNlckFnZW50KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICAgICAgdmFsIHJlc3BvbnNlID0gZ3VhcmRlZENsaWVudC5uZXdDYWxsKHJlcXVlc3QpLmF3YWl0KCkKICAgICAgICAgICAgaWYgKHJlc3BvbnNlLmNvZGUgaW4gUkVESVJFQ1RfQ09ERVMpIHsKICAgICAgICAgICAgICAgIHZhbCBsb2NhdGlvbiA9IHJlc3BvbnNlLmhlYWRlcigiTG9jYXRpb24iKQogICAgICAgICAgICAgICAgcmVzcG9uc2UuY2xvc2UoKQogICAgICAgICAgICAgICAgaWYgKGxvY2F0aW9uLmlzTnVsbE9yQmxhbmsoKSkgdGhyb3cgSU9FeGNlcHRpb24oIkltcG9ydCByZWRpcmVjdCBpcyBtaXNzaW5nIExvY2F0aW9uIikKICAgICAgICAgICAgICAgIGlmICgrK3JlZGlyZWN0Q291bnQgPiBNQVhfUkVESVJFQ1RTKSB0aHJvdyBJT0V4Y2VwdGlvbigiVG9vIG1hbnkgaW1wb3J0IHJlZGlyZWN0cyIpCiAgICAgICAgICAgICAgICBjdXJyZW50VXJsID0gT25saW5lSW1wb3J0VXJsUG9saWN5LnZhbGlkYXRlUmVkaXJlY3QoY3VycmVudFVybCwgbG9jYXRpb24pCiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBzYXZlRmluYWxSZXNwb25zZSgKICAgICAgICAgICAgICAgIHJlc3BvbnNlID0gcmVzcG9uc2UsCiAgICAgICAgICAgICAgICBzb3VyY2VVcmwgPSBzb3VyY2VVcmwsCiAgICAgICAgICAgICAgICBmaW5hbFVybCA9IGN1cnJlbnRVcmwsCiAgICAgICAgICAgICAgICBwYXlsb2FkVHlwZSA9IHBheWxvYWRUeXBlLAogICAgICAgICAgICAgICAgdGFyZ2V0ID0gdGFyZ2V0LAogICAgICAgICAgICAgICAgcHJpdmF0ZU5ldHdvcmsgPSBwcml2YXRlTmV0d29ya1NlZW4uZ2V0KCkKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzYXZlRmluYWxSZXNwb25zZSgKICAgICAgICByZXNwb25zZTogUmVzcG9uc2UsCiAgICAgICAgc291cmNlVXJsOiBTdHJpbmcsCiAgICAgICAgZmluYWxVcmw6IEh0dHBVcmwsCiAgICAgICAgcGF5bG9hZFR5cGU6IE9ubGluZUltcG9ydFBheWxvYWRUeXBlLAogICAgICAgIHRhcmdldDogRmlsZSwKICAgICAgICBwcml2YXRlTmV0d29yazogQm9vbGVhbgogICAgKTogT25saW5lSW1wb3J0RG93bmxvYWQgewogICAgICAgIHJlc3BvbnNlLnVzZSB7IGN1cnJlbnQgLT4KICAgICAgICAgICAgaWYgKCFjdXJyZW50LmlzU3VjY2Vzc2Z1bCkgewogICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIkltcG9ydCBkb3dubG9hZCBmYWlsZWQgd2l0aCBIVFRQICR7Y3VycmVudC5jb2RlfSIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGJvZHkgPSBjdXJyZW50LmJvZHkKICAgICAgICAgICAgdmFsIGRlY2xhcmVkTGVuZ3RoID0gYm9keS5jb250ZW50TGVuZ3RoKCkKICAgICAgICAgICAgaWYgKGRlY2xhcmVkTGVuZ3RoID4gcGF5bG9hZFR5cGUubWF4RG93bmxvYWRCeXRlcykgewogICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oCiAgICAgICAgICAgICAgICAgICAgIkltcG9ydCBkb3dubG9hZCBpcyB0b28gbGFyZ2U6ICRkZWNsYXJlZExlbmd0aCA+ICR7cGF5bG9hZFR5cGUubWF4RG93bmxvYWRCeXRlc30gYnl0ZXMiCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHNpemUgPSBib2R5LmJ5dGVTdHJlYW0oKS51c2UgeyBpbnB1dCAtPgogICAgICAgICAgICAgICAgaW5wdXQuY29weVRvRmlsZUxpbWl0ZWQodGFyZ2V0LCBwYXlsb2FkVHlwZS5tYXhEb3dubG9hZEJ5dGVzKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChzaXplIDw9IDBMKSB0aHJvdyBJT0V4Y2VwdGlvbigiSW1wb3J0IGRvd25sb2FkIGlzIGVtcHR5IikKICAgICAgICAgICAgcmV0dXJuIE9ubGluZUltcG9ydERvd25sb2FkKAogICAgICAgICAgICAgICAgZmlsZSA9IHRhcmdldCwKICAgICAgICAgICAgICAgIHNvdXJjZVVybCA9IHNvdXJjZVVybCwKICAgICAgICAgICAgICAgIGZpbmFsVXJsID0gZmluYWxVcmwudG9TdHJpbmcoKSwKICAgICAgICAgICAgICAgIGNvbnRlbnRUeXBlID0gYm9keS5jb250ZW50VHlwZSgpPy50b1N0cmluZygpLAogICAgICAgICAgICAgICAgc2l6ZSA9IHNpemUsCiAgICAgICAgICAgICAgICBwcml2YXRlTmV0d29yayA9IHByaXZhdGVOZXR3b3JrCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgTUFYX1JFRElSRUNUUyA9IDUKICAgICAgICB2YWwgUkVESVJFQ1RfQ09ERVMgPSBzZXRPZigzMDEsIDMwMiwgMzAzLCAzMDcsIDMwOCkKICAgIH0KfQoKaW50ZXJuYWwgZnVuIFJlcXVlc3Qud2l0aG91dFVzZXJBZ2VudElmKG9taXRVc2VyQWdlbnQ6IEJvb2xlYW4pOiBSZXF1ZXN0IHsKICAgIGlmICghb21pdFVzZXJBZ2VudCkgcmV0dXJuIHRoaXMKICAgIHJldHVybiBuZXdCdWlsZGVyKCkucmVtb3ZlSGVhZGVyKEFwcENvbnN0LlVBX05BTUUpLmJ1aWxkKCkKfQoKaW50ZXJuYWwgZnVuIElucHV0U3RyZWFtLmNvcHlUb0ZpbGVMaW1pdGVkKHRhcmdldDogRmlsZSwgbWF4Qnl0ZXM6IExvbmcpOiBMb25nIHsKICAgIHJlcXVpcmUobWF4Qnl0ZXMgPj0gMEwpIHsgIm1heEJ5dGVzIG11c3QgYmUgbm9uLW5lZ2F0aXZlIiB9CiAgICB0YXJnZXQucGFyZW50RmlsZT8ubWtkaXJzKCkKICAgIHZhciB0b3RhbCA9IDBMCiAgICB0YXJnZXQub3V0cHV0U3RyZWFtKCkudXNlIHsgb3V0cHV0IC0+CiAgICAgICAgdmFsIGJ1ZmZlciA9IEJ5dGVBcnJheShERUZBVUxUX0JVRkZFUl9TSVpFKQogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIHZhbCBjb3VudCA9IHJlYWQoYnVmZmVyKQogICAgICAgICAgICBpZiAoY291bnQgPCAwKSBicmVhawogICAgICAgICAgICBpZiAoY291bnQgPT0gMCkgewogICAgICAgICAgICAgICAgdmFsIHZhbHVlID0gcmVhZCgpCiAgICAgICAgICAgICAgICBpZiAodmFsdWUgPCAwKSBicmVhawogICAgICAgICAgICAgICAgdG90YWwrKwogICAgICAgICAgICAgICAgaWYgKHRvdGFsID4gbWF4Qnl0ZXMpIHsKICAgICAgICAgICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiSW1wb3J0IGRvd25sb2FkIGV4Y2VlZHMgbGltaXQgb2YgJG1heEJ5dGVzIGJ5dGVzIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIG91dHB1dC53cml0ZSh2YWx1ZSkKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdG90YWwgKz0gY291bnQudG9Mb25nKCkKICAgICAgICAgICAgaWYgKHRvdGFsID4gbWF4Qnl0ZXMpIHsKICAgICAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJJbXBvcnQgZG93bmxvYWQgZXhjZWVkcyBsaW1pdCBvZiAkbWF4Qnl0ZXMgYnl0ZXMiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIG91dHB1dC53cml0ZShidWZmZXIsIDAsIGNvdW50KQogICAgICAgIH0KICAgICAgICBvdXRwdXQuZmx1c2goKQogICAgfQogICAgcmV0dXJuIHRvdGFsCn0K
+package io.legado.app.ui.association
+
+import android.content.Context
+import io.legado.app.constant.AppConst
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.http.await
+import io.legado.app.help.http.dns.AppDns
+import io.legado.app.help.http.dns.DnsScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.withContext
+import okhttp3.ConnectionPool
+import okhttp3.Dns
+import okhttp3.HttpUrl
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import okhttp3.OkHttpClient
+import okhttp3.Request
+import okhttp3.Response
+import java.io.Closeable
+import java.io.File
+import java.io.IOException
+import java.io.InputStream
+import java.net.InetAddress
+import java.net.Proxy
+import java.util.UUID
+import java.util.concurrent.atomic.AtomicBoolean
+import java.util.concurrent.TimeUnit
+
+enum class OnlineImportPayloadType(
+    val softLimitBytes: Long,
+    val maxDownloadBytes: Long,
+    val fileSuffix: String
+) {
+    PARAGRAPH_RULES(
+        ParagraphRuleImportPolicy.MAX_EDITABLE_BYTES,
+        ParagraphRuleImportPolicy.MAX_PACKAGE_BYTES,
+        ".json"
+    ),
+    BUBBLE_PACKAGE(
+        BubbleImportPolicy.SOFT_PACKAGE_BYTES,
+        BubbleImportPolicy.MAX_PACKAGE_BYTES,
+        ".zip"
+    )
+}
+
+object BubbleImportPolicy {
+    const val SOFT_PACKAGE_BYTES = 32L * 1024L * 1024L
+    const val MAX_PACKAGE_BYTES = 256L * 1024L * 1024L
+}
+
+data class OnlineImportDownload(
+    val file: File,
+    val sourceUrl: String,
+    val finalUrl: String,
+    val contentType: String?,
+    val size: Long,
+    val privateNetwork: Boolean
+) : Closeable {
+    override fun close() {
+        file.delete()
+    }
+}
+
+data class PreparedOnlineImportUrl(
+    val url: HttpUrl,
+    val omitUserAgent: Boolean
+)
+
+class PrivateNetworkConfirmationRequiredException(host: String) :
+    IOException("Private network import requires confirmation: $host")
+
+object OnlineImportUrlPolicy {
+
+    fun prepare(sourceUrl: String): PreparedOnlineImportUrl {
+        val trimmed = sourceUrl.trim()
+        val omitUserAgent = trimmed.endsWith(REQUEST_WITHOUT_UA_SUFFIX)
+        val requestUrl = if (omitUserAgent) trimmed.removeSuffix(REQUEST_WITHOUT_UA_SUFFIX) else trimmed
+        val parsed = requestUrl.toHttpUrlOrNull()
+            ?: throw IllegalArgumentException("Import source must be an http or https URL")
+        if (parsed.scheme != "http" && parsed.scheme != "https") {
+            throw IllegalArgumentException("Import source must be an http or https URL")
+        }
+        if (parsed.username.isNotEmpty() || parsed.password.isNotEmpty()) {
+            throw IllegalArgumentException("Import URLs must not contain credentials")
+        }
+        if (parsed.host.equals("localhost", ignoreCase = true)) {
+            throw IllegalArgumentException("Localhost import URLs are not allowed")
+        }
+        return PreparedOnlineImportUrl(parsed, omitUserAgent)
+    }
+
+    internal fun validateAddresses(
+        host: String,
+        addresses: List<InetAddress>,
+        allowPrivateNetwork: Boolean
+    ): Boolean {
+        if (addresses.isEmpty()) throw IOException("Import host could not be resolved: $host")
+        var privateNetwork = false
+        addresses.forEach { address ->
+            if (address.isAnyLocalAddress || address.isLoopbackAddress || address.isLinkLocalAddress || address.isMulticastAddress) {
+                throw IOException("Unsafe import address is not allowed: $host")
+            }
+            if (address.isSiteLocalAddress || address.isCarrierGradeNat() || address.isIpv6UniqueLocal()) {
+                privateNetwork = true
+            }
+        }
+        if (privateNetwork && !allowPrivateNetwork) {
+            throw PrivateNetworkConfirmationRequiredException(host)
+        }
+        return privateNetwork
+    }
+
+    internal fun validateRedirect(from: HttpUrl, location: String): HttpUrl {
+        val resolved = from.resolve(location) ?: throw IOException("Invalid import redirect URL")
+        val prepared = prepare(resolved.toString())
+        if (from.isHttps && !prepared.url.isHttps) {
+            throw IOException("HTTPS import redirects must not downgrade to HTTP")
+        }
+        return prepared.url
+    }
+
+    internal fun validateLiteralHost(url: HttpUrl, allowPrivateNetwork: Boolean): Boolean {
+        val host = url.host
+        val literal = when {
+            host.contains(':') -> true
+            host.all { it.isDigit() || it == '.' } && host.contains('.') -> true
+            else -> false
+        }
+        if (!literal) return false
+        return validateAddresses(host, listOf(InetAddress.getByName(host)), allowPrivateNetwork)
+    }
+
+    private const val REQUEST_WITHOUT_UA_SUFFIX = "#requestWithoutUA"
+
+    private fun InetAddress.isCarrierGradeNat(): Boolean {
+        val raw = address
+        return raw.size == 4 &&
+            (raw[0].toInt() and 0xFF) == 100 &&
+            (raw[1].toInt() and 0xFF) in 64..127
+    }
+
+    private fun InetAddress.isIpv6UniqueLocal(): Boolean {
+        val raw = address
+        return raw.size == 16 && (raw[0].toInt() and 0xFE) == 0xFC
+    }
+}
+
+internal class GuardedImportDns(
+    private val delegate: Dns,
+    private val allowPrivateNetwork: Boolean,
+    private val privateNetworkSeen: AtomicBoolean
+) : Dns {
+    override fun lookup(hostname: String): List<InetAddress> {
+        val addresses = delegate.lookup(hostname)
+        if (OnlineImportUrlPolicy.validateAddresses(hostname, addresses, allowPrivateNetwork)) {
+            privateNetworkSeen.set(true)
+        }
+        return addresses
+    }
+}
+
+internal val secureOnlineImportClient: OkHttpClient by lazy {
+    createSecureOnlineImportClient(AppDns.resolver(DnsScope.IMPORT))
+}
+
+internal fun createSecureOnlineImportClient(resolver: Dns): OkHttpClient =
+    OkHttpClient.Builder()
+        .dns(resolver)
+        .connectTimeout(15, TimeUnit.SECONDS)
+        .writeTimeout(15, TimeUnit.SECONDS)
+        .readTimeout(60, TimeUnit.SECONDS)
+        .callTimeout(60, TimeUnit.SECONDS)
+        .retryOnConnectionFailure(true)
+        .followRedirects(false)
+        .followSslRedirects(false)
+        .proxy(Proxy.NO_PROXY)
+        .build()
+
+class OnlineImportDownloader(
+    context: Context,
+    private val client: OkHttpClient = secureOnlineImportClient
+) {
+    private val cacheDir = File(context.cacheDir, "online_import").apply { mkdirs() }
+
+    suspend fun download(
+        sourceUrl: String,
+        payloadType: OnlineImportPayloadType,
+        allowPrivateNetwork: Boolean = false
+    ): OnlineImportDownload {
+        val target = File(cacheDir, "import_${UUID.randomUUID()}${payloadType.fileSuffix}")
+        return try {
+            withContext(Dispatchers.IO) {
+                downloadToFile(sourceUrl, payloadType, allowPrivateNetwork, target)
+            }
+        } catch (error: Throwable) {
+            withContext(NonCancellable + Dispatchers.IO) {
+                target.delete()
+            }
+            throw error
+        }
+    }
+
+    private suspend fun downloadToFile(
+        sourceUrl: String,
+        payloadType: OnlineImportPayloadType,
+        allowPrivateNetwork: Boolean,
+        target: File
+    ): OnlineImportDownload {
+        val prepared = OnlineImportUrlPolicy.prepare(sourceUrl)
+        val privateNetworkSeen = AtomicBoolean(false)
+        val guardedClient = client.newBuilder()
+            .dns(GuardedImportDns(client.dns, allowPrivateNetwork, privateNetworkSeen))
+            .connectionPool(ConnectionPool())
+            .proxy(Proxy.NO_PROXY)
+            .followRedirects(false)
+            .followSslRedirects(false)
+            .addNetworkInterceptor { chain ->
+                val request = chain.request().withoutUserAgentIf(prepared.omitUserAgent)
+                val route = chain.connection()?.route()
+                    ?: throw IOException("Import connection route is unavailable")
+                if (route.proxy.type() != Proxy.Type.DIRECT) {
+                    throw IOException("Proxied import connections are not allowed")
+                }
+                val address = route.socketAddress.address
+                if (OnlineImportUrlPolicy.validateAddresses(request.url.host, listOf(address), allowPrivateNetwork)) {
+                    privateNetworkSeen.set(true)
+                }
+                chain.proceed(request)
+            }
+            .build()
+
+        var currentUrl = prepared.url
+        var redirectCount = 0
+        while (true) {
+            if (OnlineImportUrlPolicy.validateLiteralHost(currentUrl, allowPrivateNetwork)) {
+                privateNetworkSeen.set(true)
+            }
+            val request = Request.Builder()
+                .url(currentUrl)
+                .apply {
+                    if (!prepared.omitUserAgent) header(AppConst.UA_NAME, AppConfig.userAgent)
+                }
+                .build()
+            val response = guardedClient.newCall(request).await()
+            if (response.code in REDIRECT_CODES) {
+                val location = response.header("Location")
+                response.close()
+                if (location.isNullOrBlank()) throw IOException("Import redirect is missing Location")
+                if (++redirectCount > MAX_REDIRECTS) throw IOException("Too many import redirects")
+                currentUrl = OnlineImportUrlPolicy.validateRedirect(currentUrl, location)
+                continue
+            }
+            return saveFinalResponse(
+                response = response,
+                sourceUrl = sourceUrl,
+                finalUrl = currentUrl,
+                payloadType = payloadType,
+                target = target,
+                privateNetwork = privateNetworkSeen.get()
+            )
+        }
+    }
+
+    private fun saveFinalResponse(
+        response: Response,
+        sourceUrl: String,
+        finalUrl: HttpUrl,
+        payloadType: OnlineImportPayloadType,
+        target: File,
+        privateNetwork: Boolean
+    ): OnlineImportDownload {
+        response.use { current ->
+            if (!current.isSuccessful) {
+                throw IOException("Import download failed with HTTP ${current.code}")
+            }
+            val body = current.body
+            val declaredLength = body.contentLength()
+            if (declaredLength > payloadType.maxDownloadBytes) {
+                throw IOException(
+                    "Import download is too large: $declaredLength > ${payloadType.maxDownloadBytes} bytes"
+                )
+            }
+            val size = body.byteStream().use { input ->
+                input.copyToFileLimited(target, payloadType.maxDownloadBytes)
+            }
+            if (size <= 0L) throw IOException("Import download is empty")
+            return OnlineImportDownload(
+                file = target,
+                sourceUrl = sourceUrl,
+                finalUrl = finalUrl.toString(),
+                contentType = body.contentType()?.toString(),
+                size = size,
+                privateNetwork = privateNetwork
+            )
+        }
+    }
+
+    private companion object {
+        const val MAX_REDIRECTS = 5
+        val REDIRECT_CODES = setOf(301, 302, 303, 307, 308)
+    }
+}
+
+internal fun Request.withoutUserAgentIf(omitUserAgent: Boolean): Request {
+    if (!omitUserAgent) return this
+    return newBuilder().removeHeader(AppConst.UA_NAME).build()
+}
+
+internal fun InputStream.copyToFileLimited(target: File, maxBytes: Long): Long {
+    require(maxBytes >= 0L) { "maxBytes must be non-negative" }
+    target.parentFile?.mkdirs()
+    var total = 0L
+    target.outputStream().use { output ->
+        val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
+        while (true) {
+            val count = read(buffer)
+            if (count < 0) break
+            if (count == 0) {
+                val value = read()
+                if (value < 0) break
+                total++
+                if (total > maxBytes) {
+                    throw IOException("Import download exceeds limit of $maxBytes bytes")
+                }
+                output.write(value)
+                continue
+            }
+            total += count.toLong()
+            if (total > maxBytes) {
+                throw IOException("Import download exceeds limit of $maxBytes bytes")
+            }
+            output.write(buffer, 0, count)
+        }
+        output.flush()
+    }
+    return total
+}

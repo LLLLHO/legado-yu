@@ -1,1 +1,31 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLnJlbW90ZQoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uS2VlcAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIud2ViZGF2LldlYkRhdkZpbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLkxvY2FsQm9vawoKQEtlZXAKZGF0YSBjbGFzcyBSZW1vdGVCb29rKAogICAgdmFsIGZpbGVuYW1lOiBTdHJpbmcsCiAgICB2YWwgcGF0aDogU3RyaW5nLAogICAgdmFsIHNpemU6IExvbmcsCiAgICB2YWwgbGFzdE1vZGlmeTogTG9uZywKICAgIHZhciBjb250ZW50VHlwZTogU3RyaW5nID0gImZvbGRlciIsCiAgICB2YXIgaXNPbkJvb2tTaGVsZjogQm9vbGVhbiA9IGZhbHNlCikgewoKICAgIHZhbCBpc0RpciBnZXQoKSA9IGNvbnRlbnRUeXBlID09ICJmb2xkZXIiCgogICAgY29uc3RydWN0b3Iod2ViRGF2RmlsZTogV2ViRGF2RmlsZSkgOiB0aGlzKAogICAgICAgIHdlYkRhdkZpbGUuZGlzcGxheU5hbWUsCiAgICAgICAgd2ViRGF2RmlsZS5wYXRoLAogICAgICAgIHdlYkRhdkZpbGUuc2l6ZSwKICAgICAgICB3ZWJEYXZGaWxlLmxhc3RNb2RpZnkKICAgICkgewogICAgICAgIGlmICghd2ViRGF2RmlsZS5pc0RpcikgewogICAgICAgICAgICBjb250ZW50VHlwZSA9IHdlYkRhdkZpbGUuZGlzcGxheU5hbWUuc3Vic3RyaW5nQWZ0ZXJMYXN0KCIuIikKICAgICAgICAgICAgaXNPbkJvb2tTaGVsZiA9IExvY2FsQm9vay5pc09uQm9va1NoZWxmKHdlYkRhdkZpbGUuZGlzcGxheU5hbWUpCiAgICAgICAgfQogICAgfQoKfQ==
+package io.legado.app.model.remote
+
+import androidx.annotation.Keep
+import io.legado.app.lib.webdav.WebDavFile
+import io.legado.app.model.localBook.LocalBook
+
+@Keep
+data class RemoteBook(
+    val filename: String,
+    val path: String,
+    val size: Long,
+    val lastModify: Long,
+    var contentType: String = "folder",
+    var isOnBookShelf: Boolean = false
+) {
+
+    val isDir get() = contentType == "folder"
+
+    constructor(webDavFile: WebDavFile) : this(
+        webDavFile.displayName,
+        webDavFile.path,
+        webDavFile.size,
+        webDavFile.lastModify
+    ) {
+        if (!webDavFile.isDir) {
+            contentType = webDavFile.displayName.substringAfterLast(".")
+            isOnBookShelf = LocalBook.isOnBookShelf(webDavFile.displayName)
+        }
+    }
+
+}

@@ -1,1 +1,60 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgpmdW4gTGlzdDxGbG9hdD4uZmFzdFN1bSgpOiBGbG9hdCB7CiAgICB2YXIgc3VtID0gMGYKICAgIGZvciAoaSBpbiBpbmRpY2VzKSB7CiAgICAgICAgc3VtICs9IHRoaXNbaV0KICAgIH0KICAgIHJldHVybiBzdW0KfQoKaW5saW5lIGZ1biA8VD4gTGlzdDxUPi5mYXN0QmluYXJ5U2VhcmNoKAogICAgZnJvbUluZGV4OiBJbnQgPSAwLAogICAgdG9JbmRleDogSW50ID0gc2l6ZSwKICAgIGNvbXBhcmlzb246IChUKSAtPiBJbnQKKTogSW50IHsKICAgIHdoZW4gewogICAgICAgIGZyb21JbmRleCA+IHRvSW5kZXggLT4KICAgICAgICAgICAgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKAogICAgICAgICAgICAgICAgImZyb21JbmRleCAoJGZyb21JbmRleCkgaXMgZ3JlYXRlciB0aGFuIHRvSW5kZXggKCR0b0luZGV4KS4iCiAgICAgICAgICAgICkKCiAgICAgICAgZnJvbUluZGV4IDwgMCAtPgogICAgICAgICAgICB0aHJvdyBJbmRleE91dE9mQm91bmRzRXhjZXB0aW9uKCJmcm9tSW5kZXggKCRmcm9tSW5kZXgpIGlzIGxlc3MgdGhhbiB6ZXJvLiIpCgogICAgICAgIHRvSW5kZXggPiBzaXplIC0+CiAgICAgICAgICAgIHRocm93IEluZGV4T3V0T2ZCb3VuZHNFeGNlcHRpb24oInRvSW5kZXggKCR0b0luZGV4KSBpcyBncmVhdGVyIHRoYW4gc2l6ZSAoJHNpemUpLiIpCiAgICB9CgogICAgdmFyIGxvdyA9IGZyb21JbmRleAogICAgdmFyIGhpZ2ggPSB0b0luZGV4IC0gMQoKICAgIHdoaWxlIChsb3cgPD0gaGlnaCkgewogICAgICAgIHZhbCBtaWQgPSAobG93ICsgaGlnaCkudXNocigxKSAvLyBzYWZlIGZyb20gb3ZlcmZsb3dzCiAgICAgICAgdmFsIG1pZFZhbCA9IGdldChtaWQpCiAgICAgICAgdmFsIGNtcCA9IGNvbXBhcmlzb24obWlkVmFsKQoKICAgICAgICBpZiAoY21wIDwgMCkKICAgICAgICAgICAgbG93ID0gbWlkICsgMQogICAgICAgIGVsc2UgaWYgKGNtcCA+IDApCiAgICAgICAgICAgIGhpZ2ggPSBtaWQgLSAxCiAgICAgICAgZWxzZQogICAgICAgICAgICByZXR1cm4gbWlkIC8vIGtleSBmb3VuZAogICAgfQogICAgcmV0dXJuIC0obG93ICsgMSkgIC8vIGtleSBub3QgZm91bmQKfQoKaW5saW5lIGZ1biA8VCwgSyA6IENvbXBhcmFibGU8Sz4+IExpc3Q8VD4uZmFzdEJpbmFyeVNlYXJjaEJ5KAogICAga2V5OiBLPywKICAgIGZyb21JbmRleDogSW50ID0gMCwKICAgIHRvSW5kZXg6IEludCA9IHNpemUsCiAgICBjcm9zc2lubGluZSBzZWxlY3RvcjogKFQpIC0+IEs/Cik6IEludCA9IGZhc3RCaW5hcnlTZWFyY2goZnJvbUluZGV4LCB0b0luZGV4KSB7IGNvbXBhcmVWYWx1ZXMoc2VsZWN0b3IoaXQpLCBrZXkpIH0KCmZ1biA8VD4gTXV0YWJsZUxpc3Q8VD4ucmVtb3ZlTGFzdEVsZW1lbnQoKTogVCB7CiAgICByZXR1cm4gaWYgKGlzRW1wdHkoKSkgewogICAgICAgIHRocm93IE5vU3VjaEVsZW1lbnRFeGNlcHRpb24oIkxpc3QgaXMgZW1wdHkuIikKICAgIH0gZWxzZSB7CiAgICAgICAgcmVtb3ZlQXQobGFzdEluZGV4KQogICAgfQp9Cg==
+package io.legado.app.utils
+
+fun List<Float>.fastSum(): Float {
+    var sum = 0f
+    for (i in indices) {
+        sum += this[i]
+    }
+    return sum
+}
+
+inline fun <T> List<T>.fastBinarySearch(
+    fromIndex: Int = 0,
+    toIndex: Int = size,
+    comparison: (T) -> Int
+): Int {
+    when {
+        fromIndex > toIndex ->
+            throw IllegalArgumentException(
+                "fromIndex ($fromIndex) is greater than toIndex ($toIndex)."
+            )
+
+        fromIndex < 0 ->
+            throw IndexOutOfBoundsException("fromIndex ($fromIndex) is less than zero.")
+
+        toIndex > size ->
+            throw IndexOutOfBoundsException("toIndex ($toIndex) is greater than size ($size).")
+    }
+
+    var low = fromIndex
+    var high = toIndex - 1
+
+    while (low <= high) {
+        val mid = (low + high).ushr(1) // safe from overflows
+        val midVal = get(mid)
+        val cmp = comparison(midVal)
+
+        if (cmp < 0)
+            low = mid + 1
+        else if (cmp > 0)
+            high = mid - 1
+        else
+            return mid // key found
+    }
+    return -(low + 1)  // key not found
+}
+
+inline fun <T, K : Comparable<K>> List<T>.fastBinarySearchBy(
+    key: K?,
+    fromIndex: Int = 0,
+    toIndex: Int = size,
+    crossinline selector: (T) -> K?
+): Int = fastBinarySearch(fromIndex, toIndex) { compareValues(selector(it), key) }
+
+fun <T> MutableList<T>.removeLastElement(): T {
+    return if (isEmpty()) {
+        throw NoSuchElementException("List is empty.")
+    } else {
+        removeAt(lastIndex)
+    }
+}

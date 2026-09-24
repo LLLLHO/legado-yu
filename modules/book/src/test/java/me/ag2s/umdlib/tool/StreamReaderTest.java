@@ -1,1 +1,108 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi50b29sOwoKaW1wb3J0IG9yZy5qdW5pdC5UZXN0OwoKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5SW5wdXRTdHJlYW07CmltcG9ydCBqYXZhLmlvLkVPRkV4Y2VwdGlvbjsKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb247CmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtOwoKaW1wb3J0IHN0YXRpYyBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEFycmF5RXF1YWxzOwppbXBvcnQgc3RhdGljIG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzOwoKcHVibGljIGNsYXNzIFN0cmVhbVJlYWRlclRlc3QgewoKICAgIEBUZXN0CiAgICBwdWJsaWMgdm9pZCBmaXhlZFdpZHRoUmVhZHNIYW5kbGVGcmFnbWVudGVkSW5wdXQoKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBieXRlW10gZGF0YSA9IG5ldyBieXRlW117CiAgICAgICAgICAgICAgICAoYnl0ZSkgMHhGRiwgKGJ5dGUpIDB4ODAsCiAgICAgICAgICAgICAgICAweDEyLCAweDM0LAogICAgICAgICAgICAgICAgMHg3OCwgMHg1NiwKICAgICAgICAgICAgICAgIDB4MDEsIDB4MDIsIDB4MDMsIDB4MDQsCiAgICAgICAgICAgICAgICAweDc4LCAweDU2LCAweDM0LCAweDEyLAogICAgICAgICAgICAgICAgMHg0MSwgMHg0MgogICAgICAgIH07CiAgICAgICAgU3RyZWFtUmVhZGVyIHJlYWRlciA9IG5ldyBTdHJlYW1SZWFkZXIobmV3IEZyYWdtZW50ZWRJbnB1dFN0cmVhbShkYXRhLCAxKSk7CgogICAgICAgIGFzc2VydEVxdWFscygyNTUsIHJlYWRlci5yZWFkVWludDgoKSk7CiAgICAgICAgYXNzZXJ0RXF1YWxzKChieXRlKSAweDgwLCByZWFkZXIucmVhZEJ5dGUoKSk7CiAgICAgICAgYXNzZXJ0RXF1YWxzKChzaG9ydCkgMHgxMjM0LCByZWFkZXIucmVhZFNob3J0KCkpOwogICAgICAgIGFzc2VydEVxdWFscygoc2hvcnQpIDB4NTY3OCwgcmVhZGVyLnJlYWRTaG9ydExlKCkpOwogICAgICAgIGFzc2VydEVxdWFscygweDAxMDIwMzA0LCByZWFkZXIucmVhZEludCgpKTsKICAgICAgICBhc3NlcnRFcXVhbHMoMHgxMjM0NTY3OCwgcmVhZGVyLnJlYWRJbnRMZSgpKTsKICAgICAgICBhc3NlcnRFcXVhbHMoIjQxNDIiLCByZWFkZXIucmVhZEhleCgyKSk7CiAgICAgICAgYXNzZXJ0RXF1YWxzKGRhdGEubGVuZ3RoLCByZWFkZXIuZ2V0T2Zmc2V0KCkpOwogICAgfQoKICAgIEBUZXN0CiAgICBwdWJsaWMgdm9pZCBhcnJheVJlYWRzQW5kU2tpcEhhbmRsZUZyYWdtZW50ZWRJbnB1dCgpIHRocm93cyBFeGNlcHRpb24gewogICAgICAgIFN0cmVhbVJlYWRlciByZWFkZXIgPSBuZXcgU3RyZWFtUmVhZGVyKAogICAgICAgICAgICAgICAgbmV3IEZyYWdtZW50ZWRJbnB1dFN0cmVhbShuZXcgYnl0ZVtdezEsIDIsIDMsIDQsIDUsIDZ9LCAyKQogICAgICAgICk7CiAgICAgICAgYnl0ZVtdIHRhcmdldCA9IG5ldyBieXRlWzRdOwoKICAgICAgICByZWFkZXIuc2tpcCgxKTsKICAgICAgICByZWFkZXIucmVhZCh0YXJnZXQsIDEsIDIpOwogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKG5ldyBieXRlW117MCwgMiwgMywgMH0sIHRhcmdldCk7CiAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMobmV3IGJ5dGVbXXs0LCA1LCA2fSwgcmVhZGVyLnJlYWQobmV3IGJ5dGVbM10pKTsKICAgICAgICBhc3NlcnRFcXVhbHMoNiwgcmVhZGVyLmdldE9mZnNldCgpKTsKICAgIH0KCiAgICBAVGVzdAogICAgcHVibGljIHZvaWQgemVyb0xlbmd0aEJ1bGtSZWFkRG9lc05vdExvb3AoKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBTdHJlYW1SZWFkZXIgcmVhZGVyID0gbmV3IFN0cmVhbVJlYWRlcihuZXcgWmVyb1RoZW5EYXRhSW5wdXRTdHJlYW0obmV3IGJ5dGVbXXsxLCAyfSkpOwoKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhuZXcgYnl0ZVtdezEsIDJ9LCByZWFkZXIucmVhZEJ5dGVzKDIpKTsKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgcmVhZGVyLmdldE9mZnNldCgpKTsKICAgIH0KCiAgICBAVGVzdAogICAgcHVibGljIHZvaWQgZW9mUmVwb3J0c0FjdHVhbGx5Q29uc3VtZWRPZmZzZXQoKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBTdHJlYW1SZWFkZXIgcmVhZGVyID0gbmV3IFN0cmVhbVJlYWRlcihuZXcgQnl0ZUFycmF5SW5wdXRTdHJlYW0obmV3IGJ5dGVbXXsxLCAyfSkpOwoKICAgICAgICB0cnkgewogICAgICAgICAgICByZWFkZXIucmVhZEludCgpOwogICAgICAgIH0gY2F0Y2ggKEVPRkV4Y2VwdGlvbiBleHBlY3RlZCkgewogICAgICAgICAgICBhc3NlcnRFcXVhbHMoMiwgcmVhZGVyLmdldE9mZnNldCgpKTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICB0aHJvdyBuZXcgQXNzZXJ0aW9uRXJyb3IoIkV4cGVjdGVkIEVPRkV4Y2VwdGlvbiIpOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIGNsYXNzIEZyYWdtZW50ZWRJbnB1dFN0cmVhbSBleHRlbmRzIEJ5dGVBcnJheUlucHV0U3RyZWFtIHsKICAgICAgICBwcml2YXRlIGZpbmFsIGludCBtYXhSZWFkOwoKICAgICAgICBGcmFnbWVudGVkSW5wdXRTdHJlYW0oYnl0ZVtdIGRhdGEsIGludCBtYXhSZWFkKSB7CiAgICAgICAgICAgIHN1cGVyKGRhdGEpOwogICAgICAgICAgICB0aGlzLm1heFJlYWQgPSBtYXhSZWFkOwogICAgICAgIH0KCiAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgcHVibGljIHN5bmNocm9uaXplZCBpbnQgcmVhZChieXRlW10gYnVmZmVyLCBpbnQgb2Zmc2V0LCBpbnQgbGVuZ3RoKSB7CiAgICAgICAgICAgIHJldHVybiBzdXBlci5yZWFkKGJ1ZmZlciwgb2Zmc2V0LCBNYXRoLm1pbihsZW5ndGgsIG1heFJlYWQpKTsKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgY2xhc3MgWmVyb1RoZW5EYXRhSW5wdXRTdHJlYW0gZXh0ZW5kcyBJbnB1dFN0cmVhbSB7CiAgICAgICAgcHJpdmF0ZSBmaW5hbCBCeXRlQXJyYXlJbnB1dFN0cmVhbSBkZWxlZ2F0ZTsKICAgICAgICBwcml2YXRlIGJvb2xlYW4gcmV0dXJuZWRaZXJvOwoKICAgICAgICBaZXJvVGhlbkRhdGFJbnB1dFN0cmVhbShieXRlW10gZGF0YSkgewogICAgICAgICAgICBkZWxlZ2F0ZSA9IG5ldyBCeXRlQXJyYXlJbnB1dFN0cmVhbShkYXRhKTsKICAgICAgICB9CgogICAgICAgIEBPdmVycmlkZQogICAgICAgIHB1YmxpYyBpbnQgcmVhZChieXRlW10gYnVmZmVyLCBpbnQgb2Zmc2V0LCBpbnQgbGVuZ3RoKSB7CiAgICAgICAgICAgIGlmICghcmV0dXJuZWRaZXJvKSB7CiAgICAgICAgICAgICAgICByZXR1cm5lZFplcm8gPSB0cnVlOwogICAgICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGRlbGVnYXRlLnJlYWQoYnVmZmVyLCBvZmZzZXQsIGxlbmd0aCk7CiAgICAgICAgfQoKICAgICAgICBAT3ZlcnJpZGUKICAgICAgICBwdWJsaWMgaW50IHJlYWQoKSB7CiAgICAgICAgICAgIHJldHVybiBkZWxlZ2F0ZS5yZWFkKCk7CiAgICAgICAgfQogICAgfQp9Cg==
+package me.ag2s.umdlib.tool;
+
+import org.junit.Test;
+
+import java.io.ByteArrayInputStream;
+import java.io.EOFException;
+import java.io.IOException;
+import java.io.InputStream;
+
+import static org.junit.Assert.assertArrayEquals;
+import static org.junit.Assert.assertEquals;
+
+public class StreamReaderTest {
+
+    @Test
+    public void fixedWidthReadsHandleFragmentedInput() throws Exception {
+        byte[] data = new byte[]{
+                (byte) 0xFF, (byte) 0x80,
+                0x12, 0x34,
+                0x78, 0x56,
+                0x01, 0x02, 0x03, 0x04,
+                0x78, 0x56, 0x34, 0x12,
+                0x41, 0x42
+        };
+        StreamReader reader = new StreamReader(new FragmentedInputStream(data, 1));
+
+        assertEquals(255, reader.readUint8());
+        assertEquals((byte) 0x80, reader.readByte());
+        assertEquals((short) 0x1234, reader.readShort());
+        assertEquals((short) 0x5678, reader.readShortLe());
+        assertEquals(0x01020304, reader.readInt());
+        assertEquals(0x12345678, reader.readIntLe());
+        assertEquals("4142", reader.readHex(2));
+        assertEquals(data.length, reader.getOffset());
+    }
+
+    @Test
+    public void arrayReadsAndSkipHandleFragmentedInput() throws Exception {
+        StreamReader reader = new StreamReader(
+                new FragmentedInputStream(new byte[]{1, 2, 3, 4, 5, 6}, 2)
+        );
+        byte[] target = new byte[4];
+
+        reader.skip(1);
+        reader.read(target, 1, 2);
+        assertArrayEquals(new byte[]{0, 2, 3, 0}, target);
+        assertArrayEquals(new byte[]{4, 5, 6}, reader.read(new byte[3]));
+        assertEquals(6, reader.getOffset());
+    }
+
+    @Test
+    public void zeroLengthBulkReadDoesNotLoop() throws Exception {
+        StreamReader reader = new StreamReader(new ZeroThenDataInputStream(new byte[]{1, 2}));
+
+        assertArrayEquals(new byte[]{1, 2}, reader.readBytes(2));
+        assertEquals(2, reader.getOffset());
+    }
+
+    @Test
+    public void eofReportsActuallyConsumedOffset() throws Exception {
+        StreamReader reader = new StreamReader(new ByteArrayInputStream(new byte[]{1, 2}));
+
+        try {
+            reader.readInt();
+        } catch (EOFException expected) {
+            assertEquals(2, reader.getOffset());
+            return;
+        }
+        throw new AssertionError("Expected EOFException");
+    }
+
+    private static class FragmentedInputStream extends ByteArrayInputStream {
+        private final int maxRead;
+
+        FragmentedInputStream(byte[] data, int maxRead) {
+            super(data);
+            this.maxRead = maxRead;
+        }
+
+        @Override
+        public synchronized int read(byte[] buffer, int offset, int length) {
+            return super.read(buffer, offset, Math.min(length, maxRead));
+        }
+    }
+
+    private static final class ZeroThenDataInputStream extends InputStream {
+        private final ByteArrayInputStream delegate;
+        private boolean returnedZero;
+
+        ZeroThenDataInputStream(byte[] data) {
+            delegate = new ByteArrayInputStream(data);
+        }
+
+        @Override
+        public int read(byte[] buffer, int offset, int length) {
+            if (!returnedZero) {
+                returnedZero = true;
+                return 0;
+            }
+            return delegate.read(buffer, offset, length);
+        }
+
+        @Override
+        public int read() {
+            return delegate.read();
+        }
+    }
+}

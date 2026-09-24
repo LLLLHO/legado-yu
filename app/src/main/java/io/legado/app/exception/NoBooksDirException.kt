@@ -1,1 +1,6 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbgoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgpjbGFzcyBOb0Jvb2tzRGlyRXhjZXB0aW9uOiBOb1N0YWNrVHJhY2VFeGNlcHRpb24oYXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5ub19ib29rc19kaXIpKQ==
+package io.legado.app.exception
+
+import io.legado.app.R
+import splitties.init.appCtx
+
+class NoBooksDirException: NoStackTraceException(appCtx.getString(R.string.no_books_dir))

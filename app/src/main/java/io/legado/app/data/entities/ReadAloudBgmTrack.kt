@@ -1,1 +1,68 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKCkBFbnRpdHkoCiAgICB0YWJsZU5hbWUgPSAicmVhZF9hbG91ZF9iZ21fdHJhY2tzIiwKICAgIGluZGljZXMgPSBbCiAgICAgICAgSW5kZXgodmFsdWUgPSBbImdyb3VwSWQiLCAic29ydE9yZGVyIiwgImlkIl0pLAogICAgICAgIEluZGV4KHZhbHVlID0gWyJhc3NldFR5cGUiLCAiZW5hYmxlZCIsICJncm91cElkIiwgInNvcnRPcmRlciIsICJpZCJdKSwKICAgICAgICBJbmRleCh2YWx1ZSA9IFsiY2hlY2tzdW0iXSksCiAgICAgICAgSW5kZXgodmFsdWUgPSBbImVuYWJsZWQiXSkKICAgIF0KKQpkYXRhIGNsYXNzIFJlYWRBbG91ZEJnbVRyYWNrKAogICAgQFByaW1hcnlLZXkoYXV0b0dlbmVyYXRlID0gdHJ1ZSkKICAgIHZhbCBpZDogTG9uZyA9IDBMLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFsIGdyb3VwSWQ6IExvbmcgPSAwTCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICInYmdtJyIpCiAgICB2YWwgYXNzZXRUeXBlOiBTdHJpbmcgPSBUWVBFX0JHTSwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIG5hbWU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgZmlsZU5hbWU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgZmlsZVBhdGg6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgdGFnczogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBjaGVja3N1bTogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgZHVyYXRpb25NczogTG9uZyA9IDBMLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjEuMCIpCiAgICB2YWwgZGVmYXVsdFZvbHVtZTogRmxvYXQgPSAxLjBmLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjEiKQogICAgdmFsIGVuYWJsZWQ6IEJvb2xlYW4gPSB0cnVlLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFsIHNvcnRPcmRlcjogSW50ID0gMCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhbCBjcmVhdGVkQXQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhbCB1cGRhdGVkQXQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQopIHsKICAgIGZ1biBkaXNwbGF5TmFtZSgpOiBTdHJpbmcgPSBuYW1lLmlmQmxhbmsgewogICAgICAgIGZpbGVOYW1lLmlmQmxhbmsgewogICAgICAgICAgICBpZiAobm9ybWFsaXplZEFzc2V0VHlwZSgpID09IFRZUEVfU0ZYKSAi5pyq5ZG95ZCN6Z+z5pWIIiBlbHNlICLmnKrlkb3lkI3pn7PkuZAiCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBub3JtYWxpemVkQXNzZXRUeXBlKCk6IFN0cmluZyA9IG5vcm1hbGl6ZUFzc2V0VHlwZShhc3NldFR5cGUpCgogICAgZnVuIGFzc2V0VHlwZUxhYmVsKCk6IFN0cmluZyA9IGlmIChub3JtYWxpemVkQXNzZXRUeXBlKCkgPT0gVFlQRV9TRlgpICLpn7PmlYgiIGVsc2UgIumFjeS5kCIKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgVFlQRV9CR00gPSAiYmdtIgogICAgICAgIGNvbnN0IHZhbCBUWVBFX1NGWCA9ICJzZngiCgogICAgICAgIGZ1biBub3JtYWxpemVBc3NldFR5cGUodmFsdWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgICAgIHJldHVybiB3aGVuICh2YWx1ZSkgewogICAgICAgICAgICAgICAgVFlQRV9TRlggLT4gVFlQRV9TRlgKICAgICAgICAgICAgICAgIGVsc2UgLT4gVFlQRV9CR00KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(
+    tableName = "read_aloud_bgm_tracks",
+    indices = [
+        Index(value = ["groupId", "sortOrder", "id"]),
+        Index(value = ["assetType", "enabled", "groupId", "sortOrder", "id"]),
+        Index(value = ["checksum"]),
+        Index(value = ["enabled"])
+    ]
+)
+data class ReadAloudBgmTrack(
+    @PrimaryKey(autoGenerate = true)
+    val id: Long = 0L,
+    @ColumnInfo(defaultValue = "0")
+    val groupId: Long = 0L,
+    @ColumnInfo(defaultValue = "'bgm'")
+    val assetType: String = TYPE_BGM,
+    @ColumnInfo(defaultValue = "")
+    val name: String = "",
+    @ColumnInfo(defaultValue = "")
+    val fileName: String = "",
+    @ColumnInfo(defaultValue = "")
+    val filePath: String = "",
+    @ColumnInfo(defaultValue = "")
+    val tags: String = "",
+    @ColumnInfo(defaultValue = "")
+    val checksum: String = "",
+    @ColumnInfo(defaultValue = "0")
+    val durationMs: Long = 0L,
+    @ColumnInfo(defaultValue = "1.0")
+    val defaultVolume: Float = 1.0f,
+    @ColumnInfo(defaultValue = "1")
+    val enabled: Boolean = true,
+    @ColumnInfo(defaultValue = "0")
+    val sortOrder: Int = 0,
+    @ColumnInfo(defaultValue = "0")
+    val createdAt: Long = System.currentTimeMillis(),
+    @ColumnInfo(defaultValue = "0")
+    val updatedAt: Long = System.currentTimeMillis()
+) {
+    fun displayName(): String = name.ifBlank {
+        fileName.ifBlank {
+            if (normalizedAssetType() == TYPE_SFX) "未命名音效" else "未命名音乐"
+        }
+    }
+
+    fun normalizedAssetType(): String = normalizeAssetType(assetType)
+
+    fun assetTypeLabel(): String = if (normalizedAssetType() == TYPE_SFX) "音效" else "配乐"
+
+    companion object {
+        const val TYPE_BGM = "bgm"
+        const val TYPE_SFX = "sfx"
+
+        fun normalizeAssetType(value: String): String {
+            return when (value) {
+                TYPE_SFX -> TYPE_SFX
+                else -> TYPE_BGM
+            }
+        }
+    }
+}

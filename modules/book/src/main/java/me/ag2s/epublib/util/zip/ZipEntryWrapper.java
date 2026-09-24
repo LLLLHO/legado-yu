@@ -1,1 +1,75 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIudXRpbC56aXA7CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Ob25OdWxsOwoKaW1wb3J0IGphdmEudXRpbC56aXAuWmlwRW50cnk7CgpwdWJsaWMgY2xhc3MgWmlwRW50cnlXcmFwcGVyIHsKICAgIEBOb25OdWxsCiAgICBwcml2YXRlIGZpbmFsIE9iamVjdCB6aXBFbnRyeTsKCiAgICBwdWJsaWMgdm9pZCBjaGVja1R5cGUoKSB7CgogICAgICAgIGlmICh6aXBFbnRyeSBpbnN0YW5jZW9mIGphdmEudXRpbC56aXAuWmlwRW50cnkgfHwgemlwRW50cnkgaW5zdGFuY2VvZiBBbmRyb2lkWmlwRW50cnkpIHsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB0aHJvdyBuZXcgUnVudGltZUV4Y2VwdGlvbigi5L2/55So5LqG5LiN5pSv5oyB55qE57G7Iik7CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyBaaXBFbnRyeVdyYXBwZXIoQE5vbk51bGwgWmlwRW50cnkgemlwRW50cnkpIHsKICAgICAgICB0aGlzLnppcEVudHJ5ID0gemlwRW50cnk7CiAgICB9CgogICAgcHVibGljIFppcEVudHJ5V3JhcHBlcihATm9uTnVsbCBBbmRyb2lkWmlwRW50cnkgemlwRW50cnkpIHsKICAgICAgICB0aGlzLnppcEVudHJ5ID0gemlwRW50cnk7CiAgICB9CgogICAgcHVibGljIFppcEVudHJ5V3JhcHBlcihATm9uTnVsbCBPYmplY3QgZWxlbWVudCkgewoKICAgICAgICB0aGlzLnppcEVudHJ5ID0gZWxlbWVudDsKICAgICAgICBjaGVja1R5cGUoKTsKICAgIH0KCiAgICBwdWJsaWMgYm9vbGVhbiBpc0RpcmVjdG9yeSgpIHsKICAgICAgICBjaGVja1R5cGUoKTsKICAgICAgICBpZiAoemlwRW50cnkgaW5zdGFuY2VvZiBaaXBFbnRyeSkgewogICAgICAgICAgICByZXR1cm4gKChaaXBFbnRyeSkgemlwRW50cnkpLmlzRGlyZWN0b3J5KCk7CiAgICAgICAgfQogICAgICAgIGlmICh6aXBFbnRyeSBpbnN0YW5jZW9mIEFuZHJvaWRaaXBFbnRyeSkgewogICAgICAgICAgICByZXR1cm4gKChBbmRyb2lkWmlwRW50cnkpIHppcEVudHJ5KS5pc0RpcmVjdG9yeSgpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KCiAgICBwdWJsaWMgWmlwRW50cnkgZ2V0WmlwRW50cnkoKSB7CiAgICAgICAgcmV0dXJuIChaaXBFbnRyeSkgemlwRW50cnk7CiAgICB9CgogICAgcHVibGljIEFuZHJvaWRaaXBFbnRyeSBnZXRBbmRyb2lkWmlwRW50cnkoKSB7CiAgICAgICAgcmV0dXJuIChBbmRyb2lkWmlwRW50cnkpIHppcEVudHJ5OwogICAgfQoKICAgIHB1YmxpYyBTdHJpbmcgZ2V0TmFtZSgpIHsKICAgICAgICBjaGVja1R5cGUoKTsKICAgICAgICBpZiAoemlwRW50cnkgaW5zdGFuY2VvZiBaaXBFbnRyeSkgewogICAgICAgICAgICByZXR1cm4gKChaaXBFbnRyeSkgemlwRW50cnkpLmdldE5hbWUoKTsKICAgICAgICB9CiAgICAgICAgaWYgKHppcEVudHJ5IGluc3RhbmNlb2YgQW5kcm9pZFppcEVudHJ5KSB7CiAgICAgICAgICAgIHJldHVybiAoKEFuZHJvaWRaaXBFbnRyeSkgemlwRW50cnkpLmdldE5hbWUoKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGw7CiAgICB9CgogICAgcHVibGljIGxvbmcgZ2V0U2l6ZSgpIHsKICAgICAgICBjaGVja1R5cGUoKTsKICAgICAgICBpZiAoemlwRW50cnkgaW5zdGFuY2VvZiBaaXBFbnRyeSkgewogICAgICAgICAgICByZXR1cm4gKChaaXBFbnRyeSkgemlwRW50cnkpLmdldFNpemUoKTsKICAgICAgICB9CiAgICAgICAgaWYgKHppcEVudHJ5IGluc3RhbmNlb2YgQW5kcm9pZFppcEVudHJ5KSB7CiAgICAgICAgICAgIHJldHVybiAoKEFuZHJvaWRaaXBFbnRyeSkgemlwRW50cnkpLmdldFNpemUoKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIC0xOwogICAgfQoKCn0K
+package me.ag2s.epublib.util.zip;
+
+import androidx.annotation.NonNull;
+
+import java.util.zip.ZipEntry;
+
+public class ZipEntryWrapper {
+    @NonNull
+    private final Object zipEntry;
+
+    public void checkType() {
+
+        if (zipEntry instanceof java.util.zip.ZipEntry || zipEntry instanceof AndroidZipEntry) {
+        } else {
+            throw new RuntimeException("使用了不支持的类");
+        }
+    }
+
+    public ZipEntryWrapper(@NonNull ZipEntry zipEntry) {
+        this.zipEntry = zipEntry;
+    }
+
+    public ZipEntryWrapper(@NonNull AndroidZipEntry zipEntry) {
+        this.zipEntry = zipEntry;
+    }
+
+    public ZipEntryWrapper(@NonNull Object element) {
+
+        this.zipEntry = element;
+        checkType();
+    }
+
+    public boolean isDirectory() {
+        checkType();
+        if (zipEntry instanceof ZipEntry) {
+            return ((ZipEntry) zipEntry).isDirectory();
+        }
+        if (zipEntry instanceof AndroidZipEntry) {
+            return ((AndroidZipEntry) zipEntry).isDirectory();
+        }
+        return true;
+    }
+
+    public ZipEntry getZipEntry() {
+        return (ZipEntry) zipEntry;
+    }
+
+    public AndroidZipEntry getAndroidZipEntry() {
+        return (AndroidZipEntry) zipEntry;
+    }
+
+    public String getName() {
+        checkType();
+        if (zipEntry instanceof ZipEntry) {
+            return ((ZipEntry) zipEntry).getName();
+        }
+        if (zipEntry instanceof AndroidZipEntry) {
+            return ((AndroidZipEntry) zipEntry).getName();
+        }
+        return null;
+    }
+
+    public long getSize() {
+        checkType();
+        if (zipEntry instanceof ZipEntry) {
+            return ((ZipEntry) zipEntry).getSize();
+        }
+        if (zipEntry instanceof AndroidZipEntry) {
+            return ((AndroidZipEntry) zipEntry).getSize();
+        }
+        return -1;
+    }
+
+
+}

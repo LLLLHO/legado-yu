@@ -1,1 +1,368 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwLkNvbmZpZwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXBGYWN0b3J5CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkRyYXdhYmxlCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLk5pbmVQYXRjaERyYXdhYmxlCmltcG9ydCBjb20uZ29vZ2xlLmFuZHJvaWQucmVuZGVyc2NyaXB0LlRvb2xraXQKaW1wb3J0IGphdmEuaW8uKgppbXBvcnQga290bGluLm1hdGguKgoKCkBTdXBwcmVzcygiV2Vha2VyQWNjZXNzIiwgIk1lbWJlclZpc2liaWxpdHlDYW5CZVByaXZhdGUiKQpvYmplY3QgQml0bWFwVXRpbHMgewoKICAgIC8qKgogICAgICog5LuOcGF0aOS4reiOt+WPluWbvueJh+S/oeaBryzlnKjpgJrov4dCaXRtYXBGYWN0b3J5LmRlY29kZUZpbGUoU3RyaW5nIHBhdGgp5pa55rOV5bCG56qB56C06L2s5oiQQml0bWFw5pe277yMCiAgICAgKiDpgYfliLDlpKfkuIDkupvnmoTlm77niYfvvIzmiJHku6znu4/luLjkvJrpgYfliLBPT00oT3V0IE9mIE1lbW9yeSnnmoTpl67popjjgILmiYDku6XnlKjliLDkuobmiJHku6zkuIrpnaLmj5DliLDnmoRCaXRtYXBGYWN0b3J5Lk9wdGlvbnPov5nkuKrnsbvjgIIKICAgICAqCiAgICAgKiBAcGFyYW0gcGF0aCAgIOaWh+S7tui3r+W+hAogICAgICogQHBhcmFtIHdpZHRoICDmg7PopoHmmL7npLrnmoTlm77niYfnmoTlrr3luqYKICAgICAqIEBwYXJhbSBoZWlnaHQg5oOz6KaB5pi+56S655qE5Zu+54mH55qE6auY5bqmCiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgZnVuIGRlY29kZUJpdG1hcChwYXRoOiBTdHJpbmcsIHdpZHRoOiBJbnQsIGhlaWdodDogSW50PyA9IG51bGwpOiBCaXRtYXA/IHsKICAgICAgICB2YWwgZmlzID0gRmlsZUlucHV0U3RyZWFtKHBhdGgpCiAgICAgICAgcmV0dXJuIGZpcy51c2UgewogICAgICAgICAgICB2YWwgb3AgPSBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMoKQogICAgICAgICAgICAvLyBpbkp1c3REZWNvZGVCb3VuZHPlpoLmnpzorr7nva7kuLp0cnVlLOS7heS7hei/lOWbnuWbvueJh+WunumZheeahOWuveWSjOmrmCzlrr3lkozpq5jmmK/otYvlgLznu5lvcHRzLm91dFdpZHRoLG9wdHMub3V0SGVpZ2h0OwogICAgICAgICAgICBvcC5pbkp1c3REZWNvZGVCb3VuZHMgPSB0cnVlCiAgICAgICAgICAgIEJpdG1hcEZhY3RvcnkuZGVjb2RlRmlsZURlc2NyaXB0b3IoZmlzLmZkLCBudWxsLCBvcCkKICAgICAgICAgICAgb3AuaW5TYW1wbGVTaXplID0gY2FsY3VsYXRlSW5TYW1wbGVTaXplKG9wLCB3aWR0aCwgaGVpZ2h0KQogICAgICAgICAgICBvcC5pbkp1c3REZWNvZGVCb3VuZHMgPSBmYWxzZQogICAgICAgICAgICBCaXRtYXBGYWN0b3J5LmRlY29kZUZpbGVEZXNjcmlwdG9yKGZpcy5mZCwgbnVsbCwgb3ApCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog6Kej5p6Q54K55Lmd5Zu+54mHCiAgICAgKi8KICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgZnVuIGRlY29kZU5pbmVQYXRjaERyYXdhYmxlKHBhdGg6IFN0cmluZyk6IERyYXdhYmxlPyB7CiAgICAgICAgdmFsIGZpcyA9IEZpbGVJbnB1dFN0cmVhbShwYXRoKQogICAgICAgIHJldHVybiBmaXMudXNlIHsKICAgICAgICAgICAgTmluZVBhdGNoRHJhd2FibGUuY3JlYXRlRnJvbVN0cmVhbShmaXMsIG51bGwpCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICrorqHnrpcgSW5TYW1wbGVTaXpl44CC57y655yB6L+U5ZueMQogICAgICogQHBhcmFtIG9wdGlvbnMgQml0bWFwRmFjdG9yeS5PcHRpb25zLAogICAgICogQHBhcmFtIHdpZHRoICDmg7PopoHmmL7npLrnmoTlm77niYfnmoTlrr3luqYKICAgICAqIEBwYXJhbSBoZWlnaHQg5oOz6KaB5pi+56S655qE5Zu+54mH55qE6auY5bqmCiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGNhbGN1bGF0ZUluU2FtcGxlU2l6ZSgKICAgICAgICBvcHRpb25zOiBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMsCiAgICAgICAgd2lkdGg6IEludD8gPSBudWxsLAogICAgICAgIGhlaWdodDogSW50PyA9IG51bGwKICAgICk6IEludCB7CiAgICAgICAgLy/ojrflj5bmr5TkvovlpKflsI8KICAgICAgICB2YWwgd1JhdGlvID0gd2lkdGg/LmxldCB7IG9wdGlvbnMub3V0V2lkdGggLyBpdCB9ID86IC0xCiAgICAgICAgdmFsIGhSYXRpbyA9IGhlaWdodD8ubGV0IHsgb3B0aW9ucy5vdXRIZWlnaHQgLyBpdCB9ID86IC0xCiAgICAgICAgLy/lpoLmnpzotoXlh7rmjIflrprlpKflsI/vvIzliJnnvKnlsI/nm7jlupTnmoTmr5TkvosKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIHdSYXRpbyA+IDEgJiYgaFJhdGlvID4gMSAtPiBtYXgod1JhdGlvLCBoUmF0aW8pCiAgICAgICAgICAgIHdSYXRpbyA+IDEgLT4gd1JhdGlvCiAgICAgICAgICAgIGhSYXRpbyA+IDEgLT4gaFJhdGlvCiAgICAgICAgICAgIGVsc2UgLT4gMQogICAgICAgIH0KICAgIH0KCiAgICAvKiog5LuOcGF0aOS4reiOt+WPlkJpdG1hcOWbvueJhwogICAgICogQHBhcmFtIHBhdGgg5Zu+54mH6Lev5b6ECiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgZnVuIGRlY29kZUJpdG1hcChwYXRoOiBTdHJpbmcpOiBCaXRtYXA/IHsKICAgICAgICB2YWwgZmlzID0gRmlsZUlucHV0U3RyZWFtKHBhdGgpCiAgICAgICAgcmV0dXJuIGZpcy51c2UgewogICAgICAgICAgICB2YWwgb3B0cyA9IEJpdG1hcEZhY3RvcnkuT3B0aW9ucygpCiAgICAgICAgICAgIG9wdHMuaW5KdXN0RGVjb2RlQm91bmRzID0gdHJ1ZQoKICAgICAgICAgICAgQml0bWFwRmFjdG9yeS5kZWNvZGVGaWxlRGVzY3JpcHRvcihmaXMuZmQsIG51bGwsIG9wdHMpCiAgICAgICAgICAgIG9wdHMuaW5TYW1wbGVTaXplID0gY29tcHV0ZVNhbXBsZVNpemUob3B0cywgLTEsIDEyOCAqIDEyOCkKICAgICAgICAgICAgb3B0cy5pbkp1c3REZWNvZGVCb3VuZHMgPSBmYWxzZQogICAgICAgICAgICBCaXRtYXBGYWN0b3J5LmRlY29kZUZpbGVEZXNjcmlwdG9yKGZpcy5mZCwgbnVsbCwgb3B0cykKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDku6XmnIDnnIHlhoXlrZjnmoTmlrnlvI/or7vlj5bmnKzlnLDotYTmupDnmoTlm77niYcKICAgICAqIEBwYXJhbSBjb250ZXh0IOiuvuWkh+S4iuS4i+aWhwogICAgICogQHBhcmFtIHJlc0lkIOi1hOa6kElECiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIGZ1biBkZWNvZGVCaXRtYXAoY29udGV4dDogQ29udGV4dCwgcmVzSWQ6IEludCk6IEJpdG1hcD8gewogICAgICAgIHZhbCBvcHQgPSBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMoKQogICAgICAgIG9wdC5pblByZWZlcnJlZENvbmZpZyA9IENvbmZpZy5SR0JfNTY1CiAgICAgICAgcmV0dXJuIEJpdG1hcEZhY3RvcnkuZGVjb2RlUmVzb3VyY2UoY29udGV4dC5yZXNvdXJjZXMsIHJlc0lkLCBvcHQpCiAgICB9CgogICAgZnVuIGRlY29kZUJpdG1hcCgKICAgICAgICBpbnB1dEZhY3Rvcnk6ICgpIC0+IElucHV0U3RyZWFtPywKICAgICAgICB3aWR0aDogSW50LAogICAgICAgIGhlaWdodDogSW50PyA9IG51bGwsCiAgICAgICAgcHJlZmVycmVkQ29uZmlnOiBDb25maWc/ID0gbnVsbAogICAgKTogQml0bWFwPyB7CiAgICAgICAgdmFsIG9wdGlvbnMgPSBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMoKS5hcHBseSB7CiAgICAgICAgICAgIGluSnVzdERlY29kZUJvdW5kcyA9IHRydWUKICAgICAgICB9CiAgICAgICAgaW5wdXRGYWN0b3J5KCk/LnVzZSB7CiAgICAgICAgICAgIEJpdG1hcEZhY3RvcnkuZGVjb2RlU3RyZWFtKGl0LCBudWxsLCBvcHRpb25zKQogICAgICAgIH0gPzogcmV0dXJuIG51bGwKICAgICAgICBpZiAob3B0aW9ucy5vdXRXaWR0aCA8PSAwIHx8IG9wdGlvbnMub3V0SGVpZ2h0IDw9IDApIHJldHVybiBudWxsCiAgICAgICAgb3B0aW9ucy5pblNhbXBsZVNpemUgPSBjYWxjdWxhdGVJblNhbXBsZVNpemUob3B0aW9ucywgd2lkdGgsIGhlaWdodCkKICAgICAgICBvcHRpb25zLmluSnVzdERlY29kZUJvdW5kcyA9IGZhbHNlCiAgICAgICAgcHJlZmVycmVkQ29uZmlnPy5sZXQgeyBvcHRpb25zLmluUHJlZmVycmVkQ29uZmlnID0gaXQgfQogICAgICAgIHJldHVybiBpbnB1dEZhY3RvcnkoKT8udXNlIHsKICAgICAgICAgICAgQml0bWFwRmFjdG9yeS5kZWNvZGVTdHJlYW0oaXQsIG51bGwsIG9wdGlvbnMpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkZWNvZGVCaXRtYXAoCiAgICAgICAgYnl0ZXM6IEJ5dGVBcnJheSwKICAgICAgICB3aWR0aDogSW50LAogICAgICAgIGhlaWdodDogSW50PyA9IG51bGwsCiAgICAgICAgcHJlZmVycmVkQ29uZmlnOiBDb25maWc/ID0gbnVsbAogICAgKTogQml0bWFwPyB7CiAgICAgICAgdmFsIG9wdGlvbnMgPSBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMoKS5hcHBseSB7CiAgICAgICAgICAgIGluSnVzdERlY29kZUJvdW5kcyA9IHRydWUKICAgICAgICB9CiAgICAgICAgQml0bWFwRmFjdG9yeS5kZWNvZGVCeXRlQXJyYXkoYnl0ZXMsIDAsIGJ5dGVzLnNpemUsIG9wdGlvbnMpCiAgICAgICAgaWYgKG9wdGlvbnMub3V0V2lkdGggPD0gMCB8fCBvcHRpb25zLm91dEhlaWdodCA8PSAwKSByZXR1cm4gbnVsbAogICAgICAgIG9wdGlvbnMuaW5TYW1wbGVTaXplID0gY2FsY3VsYXRlSW5TYW1wbGVTaXplKG9wdGlvbnMsIHdpZHRoLCBoZWlnaHQpCiAgICAgICAgb3B0aW9ucy5pbkp1c3REZWNvZGVCb3VuZHMgPSBmYWxzZQogICAgICAgIHByZWZlcnJlZENvbmZpZz8ubGV0IHsgb3B0aW9ucy5pblByZWZlcnJlZENvbmZpZyA9IGl0IH0KICAgICAgICByZXR1cm4gQml0bWFwRmFjdG9yeS5kZWNvZGVCeXRlQXJyYXkoYnl0ZXMsIDAsIGJ5dGVzLnNpemUsIG9wdGlvbnMpCiAgICB9CgogICAgLyoqCiAgICAgKiBAcGFyYW0gY29udGV4dCDorr7lpIfkuIrkuIvmlocKICAgICAqIEBwYXJhbSByZXNJZCDotYTmupBJRAogICAgICogQHBhcmFtIHdpZHRoCiAgICAgKiBAcGFyYW0gaGVpZ2h0CiAgICAgKiBAcmV0dXJuCiAgICAgKi8KICAgIGZ1biBkZWNvZGVCaXRtYXAoY29udGV4dDogQ29udGV4dCwgcmVzSWQ6IEludCwgd2lkdGg6IEludCwgaGVpZ2h0OiBJbnQpOiBCaXRtYXA/IHsKICAgICAgICB2YWwgb3AgPSBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMoKQogICAgICAgIC8vIGluSnVzdERlY29kZUJvdW5kc+WmguaenOiuvue9ruS4unRydWUs5LuF5LuF6L+U5Zue5Zu+54mH5a6e6ZmF55qE5a695ZKM6auYLOWuveWSjOmrmOaYr+i1i+WAvOe7mW9wdHMub3V0V2lkdGgsb3B0cy5vdXRIZWlnaHQ7CiAgICAgICAgb3AuaW5KdXN0RGVjb2RlQm91bmRzID0gdHJ1ZQogICAgICAgIEJpdG1hcEZhY3RvcnkuZGVjb2RlUmVzb3VyY2UoY29udGV4dC5yZXNvdXJjZXMsIHJlc0lkLCBvcCkgLy/ojrflj5blsLrlr7jkv6Hmga8KICAgICAgICBvcC5pblNhbXBsZVNpemUgPSBjYWxjdWxhdGVJblNhbXBsZVNpemUob3AsIHdpZHRoLCBoZWlnaHQpCiAgICAgICAgb3AuaW5KdXN0RGVjb2RlQm91bmRzID0gZmFsc2UKICAgICAgICByZXR1cm4gQml0bWFwRmFjdG9yeS5kZWNvZGVSZXNvdXJjZShjb250ZXh0LnJlc291cmNlcywgcmVzSWQsIG9wKQogICAgfQoKICAgIC8qKgogICAgICogQHBhcmFtIGNvbnRleHQg6K6+5aSH5LiK5LiL5paHCiAgICAgKiBAcGFyYW0gZmlsZU5hbWVJbkFzc2V0cyBBc3NldHPph4zpnaLmlofku7bnmoTlkI3np7AKICAgICAqIEBwYXJhbSB3aWR0aCDlm77niYfnmoTlrr3luqYKICAgICAqIEBwYXJhbSBoZWlnaHQg5Zu+54mH55qE6auY5bqmCiAgICAgKiBAcmV0dXJuIEJpdG1hcAogICAgICogQHRocm93cyBJT0V4Y2VwdGlvbgogICAgICovCiAgICBAVGhyb3dzKElPRXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBkZWNvZGVBc3NldHNCaXRtYXAoCiAgICAgICAgY29udGV4dDogQ29udGV4dCwKICAgICAgICBmaWxlTmFtZUluQXNzZXRzOiBTdHJpbmcsCiAgICAgICAgd2lkdGg6IEludCwKICAgICAgICBoZWlnaHQ6IEludAogICAgKTogQml0bWFwPyB7CiAgICAgICAgY29udGV4dC5hc3NldHMub3BlbihmaWxlTmFtZUluQXNzZXRzKS51c2UgeyBpbnB1dFN0cmVhbSAtPgogICAgICAgICAgICB2YWwgb3AgPSBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMoKQogICAgICAgICAgICAvLyBpbkp1c3REZWNvZGVCb3VuZHPlpoLmnpzorr7nva7kuLp0cnVlLOS7heS7hei/lOWbnuWbvueJh+WunumZheeahOWuveWSjOmrmCzlrr3lkozpq5jmmK/otYvlgLznu5lvcHRzLm91dFdpZHRoLG9wdHMub3V0SGVpZ2h0OwogICAgICAgICAgICBvcC5pbkp1c3REZWNvZGVCb3VuZHMgPSB0cnVlCiAgICAgICAgICAgIEJpdG1hcEZhY3RvcnkuZGVjb2RlU3RyZWFtKGlucHV0U3RyZWFtLCBudWxsLCBvcCkgLy/ojrflj5blsLrlr7jkv6Hmga8KICAgICAgICAgICAgb3AuaW5TYW1wbGVTaXplID0gY2FsY3VsYXRlSW5TYW1wbGVTaXplKG9wLCB3aWR0aCwgaGVpZ2h0KQogICAgICAgICAgICBvcC5pbkp1c3REZWNvZGVCb3VuZHMgPSBmYWxzZQogICAgICAgICAgICByZXR1cm4gY29udGV4dC5hc3NldHMub3BlbihmaWxlTmFtZUluQXNzZXRzKS51c2UgeyBkZWNvZGVTdHJlYW0gLT4KICAgICAgICAgICAgICAgIEJpdG1hcEZhY3RvcnkuZGVjb2RlU3RyZWFtKGRlY29kZVN0cmVhbSwgbnVsbCwgb3ApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBAcGFyYW0gb3B0aW9ucwogICAgICogQHBhcmFtIG1pblNpZGVMZW5ndGgKICAgICAqIEBwYXJhbSBtYXhOdW1PZlBpeGVscwogICAgICogQHJldHVybgogICAgICog6K6+572u5oGw5b2T55qEaW5TYW1wbGVTaXpl5piv6Kej5Yaz6K+l6Zeu6aKY55qE5YWz6ZSu5LmL5LiA44CCQml0bWFwRmFjdG9yeS5PcHRpb25z5o+Q5L6b5LqG5Y+m5LiA5Liq5oiQ5ZGYaW5KdXN0RGVjb2RlQm91bmRz44CCCiAgICAgKiDorr7nva5pbkp1c3REZWNvZGVCb3VuZHPkuLp0cnVl5ZCO77yMZGVjb2RlRmlsZeW5tuS4jeWIhumFjeepuumXtO+8jOS9huWPr+iuoeeul+WHuuWOn+Wni+WbvueJh+eahOmVv+W6puWSjOWuveW6pu+8jOWNs29wdHMud2lkdGjlkoxvcHRzLmhlaWdodOOAggogICAgICog5pyJ5LqG6L+Z5Lik5Liq5Y+C5pWw77yM5YaN6YCa6L+H5LiA5a6a55qE566X5rOV77yM5Y2z5Y+v5b6X5Yiw5LiA5Liq5oGw5b2T55qEaW5TYW1wbGVTaXpl44CCCiAgICAgKiDmn6XnnItBbmRyb2lk5rqQ56CB77yMQW5kcm9pZOaPkOS+m+S6huS4i+mdoui/meenjeWKqOaAgeiuoeeul+eahOaWueazleOAggogICAgICovCiAgICBmdW4gY29tcHV0ZVNhbXBsZVNpemUoCiAgICAgICAgb3B0aW9uczogQml0bWFwRmFjdG9yeS5PcHRpb25zLAogICAgICAgIG1pblNpZGVMZW5ndGg6IEludCwKICAgICAgICBtYXhOdW1PZlBpeGVsczogSW50CiAgICApOiBJbnQgewogICAgICAgIHZhbCBpbml0aWFsU2l6ZSA9IGNvbXB1dGVJbml0aWFsU2FtcGxlU2l6ZShvcHRpb25zLCBtaW5TaWRlTGVuZ3RoLCBtYXhOdW1PZlBpeGVscykKICAgICAgICB2YXIgcm91bmRlZFNpemU6IEludAogICAgICAgIGlmIChpbml0aWFsU2l6ZSA8PSA4KSB7CiAgICAgICAgICAgIHJvdW5kZWRTaXplID0gMQogICAgICAgICAgICB3aGlsZSAocm91bmRlZFNpemUgPCBpbml0aWFsU2l6ZSkgewogICAgICAgICAgICAgICAgcm91bmRlZFNpemUgPSByb3VuZGVkU2l6ZSBzaGwgMQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcm91bmRlZFNpemUgPSAoaW5pdGlhbFNpemUgKyA3KSAvIDggKiA4CiAgICAgICAgfQogICAgICAgIHJldHVybiByb3VuZGVkU2l6ZQogICAgfQoKCiAgICBwcml2YXRlIGZ1biBjb21wdXRlSW5pdGlhbFNhbXBsZVNpemUoCiAgICAgICAgb3B0aW9uczogQml0bWFwRmFjdG9yeS5PcHRpb25zLAogICAgICAgIG1pblNpZGVMZW5ndGg6IEludCwKICAgICAgICBtYXhOdW1PZlBpeGVsczogSW50CiAgICApOiBJbnQgewoKICAgICAgICB2YWwgdyA9IG9wdGlvbnMub3V0V2lkdGgudG9Eb3VibGUoKQogICAgICAgIHZhbCBoID0gb3B0aW9ucy5vdXRIZWlnaHQudG9Eb3VibGUoKQoKICAgICAgICB2YWwgbG93ZXJCb3VuZCA9IHdoZW4gKG1heE51bU9mUGl4ZWxzKSB7CiAgICAgICAgICAgIC0xIC0+IDEKICAgICAgICAgICAgZWxzZSAtPiBjZWlsKHNxcnQodyAqIGggLyBtYXhOdW1PZlBpeGVscykpLnRvSW50KCkKICAgICAgICB9CgogICAgICAgIHZhbCB1cHBlckJvdW5kID0gd2hlbiAobWluU2lkZUxlbmd0aCkgewogICAgICAgICAgICAtMSAtPiAxMjgKICAgICAgICAgICAgZWxzZSAtPiBtaW4oCiAgICAgICAgICAgICAgICBmbG9vcih3IC8gbWluU2lkZUxlbmd0aCksCiAgICAgICAgICAgICAgICBmbG9vcihoIC8gbWluU2lkZUxlbmd0aCkKICAgICAgICAgICAgKS50b0ludCgpCiAgICAgICAgfQoKICAgICAgICBpZiAodXBwZXJCb3VuZCA8IGxvd2VyQm91bmQpIHsKICAgICAgICAgICAgLy8gcmV0dXJuIHRoZSBsYXJnZXIgb25lIHdoZW4gdGhlcmUgaXMgbm8gb3ZlcmxhcHBpbmcgem9uZS4KICAgICAgICAgICAgcmV0dXJuIGxvd2VyQm91bmQKICAgICAgICB9CgogICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAgbWF4TnVtT2ZQaXhlbHMgPT0gLTEgJiYgbWluU2lkZUxlbmd0aCA9PSAtMSAtPiB7CiAgICAgICAgICAgICAgICAxCiAgICAgICAgICAgIH0KICAgICAgICAgICAgbWluU2lkZUxlbmd0aCA9PSAtMSAtPiB7CiAgICAgICAgICAgICAgICBsb3dlckJvdW5kCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxzZSAtPiB7CiAgICAgICAgICAgICAgICB1cHBlckJvdW5kCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDlsIZCaXRtYXDovazmjaLmiJBJbnB1dFN0cmVhbQogICAgICoKICAgICAqIEBwYXJhbSBiaXRtYXAKICAgICAqIEByZXR1cm4KICAgICAqLwogICAgZnVuIHRvSW5wdXRTdHJlYW0oYml0bWFwOiBCaXRtYXApOiBJbnB1dFN0cmVhbSB7CiAgICAgICAgdmFsIGJvcyA9IEJ5dGVBcnJheU91dHB1dFN0cmVhbSgpCiAgICAgICAgYml0bWFwLmNvbXByZXNzKEJpdG1hcC5Db21wcmVzc0Zvcm1hdC5KUEVHLCA5MCAvKmlnbm9yZWQgZm9yIFBORyovLCBib3MpCiAgICAgICAgcmV0dXJuIEJ5dGVBcnJheUlucHV0U3RyZWFtKGJvcy50b0J5dGVBcnJheSgpKS5hbHNvIHsgYm9zLmNsb3NlKCkgfQogICAgfQoKfQoKZnVuIEJpdG1hcC5oYXNUcmFuc3BhcmVudFBpeGVscygpOiBCb29sZWFuIHsKICAgIGlmICghaGFzQWxwaGEoKSB8fCB3aWR0aCA8PSAwIHx8IGhlaWdodCA8PSAwIHx8IGlzUmVjeWNsZWQpIHJldHVybiBmYWxzZQogICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICB2YWwgcGl4ZWxDb3VudCA9IHdpZHRoLnRvTG9uZygpICogaGVpZ2h0LnRvTG9uZygpCiAgICAgICAgaWYgKHBpeGVsQ291bnQgPD0gVFJBTlNQQVJFTlRfUElYRUxfRlVMTF9TQ0FOX0xJTUlUKSB7CiAgICAgICAgICAgIHZhbCByb3cgPSBJbnRBcnJheSh3aWR0aCkKICAgICAgICAgICAgZm9yICh5IGluIDAgdW50aWwgaGVpZ2h0KSB7CiAgICAgICAgICAgICAgICBnZXRQaXhlbHMocm93LCAwLCB3aWR0aCwgMCwgeSwgd2lkdGgsIDEpCiAgICAgICAgICAgICAgICBmb3IgKHBpeGVsIGluIHJvdykgewogICAgICAgICAgICAgICAgICAgIGlmIChDb2xvci5hbHBoYShwaXhlbCkgPCAyNTUpIHJldHVybiB0cnVlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgfQogICAgICAgIHZhbCBzdGVwID0gY2VpbChzcXJ0KHBpeGVsQ291bnQudG9Eb3VibGUoKSAvIFRSQU5TUEFSRU5UX1BJWEVMX0ZVTExfU0NBTl9MSU1JVCkpLnRvSW50KCkKICAgICAgICAgICAgLmNvZXJjZUF0TGVhc3QoMikKICAgICAgICB2YXIgeSA9IDAKICAgICAgICB3aGlsZSAoeSA8IGhlaWdodCkgewogICAgICAgICAgICB2YXIgeCA9IDAKICAgICAgICAgICAgd2hpbGUgKHggPCB3aWR0aCkgewogICAgICAgICAgICAgICAgaWYgKENvbG9yLmFscGhhKGdldFBpeGVsKHgsIHkpKSA8IDI1NSkgcmV0dXJuIHRydWUKICAgICAgICAgICAgICAgIHggKz0gc3RlcAogICAgICAgICAgICB9CiAgICAgICAgICAgIHkgKz0gc3RlcAogICAgICAgIH0KICAgICAgICBmYWxzZQogICAgfS5nZXRPckRlZmF1bHQoaGFzQWxwaGEoKSkKfQoKcHJpdmF0ZSBjb25zdCB2YWwgVFJBTlNQQVJFTlRfUElYRUxfRlVMTF9TQ0FOX0xJTUlUID0gNTEyXzAwMEwKCmZ1biBCaXRtYXAucHJlZmVycmVkQ292ZXJFeHRlbnNpb24oKTogU3RyaW5nIHsKICAgIHJldHVybiBpZiAoaGFzVHJhbnNwYXJlbnRQaXhlbHMoKSkgInBuZyIgZWxzZSAianBnIgp9CgpmdW4gQml0bWFwLmNvbXByZXNzUHJlc2VydmluZ0FscGhhKG91dHB1dFN0cmVhbTogT3V0cHV0U3RyZWFtLCBqcGVnUXVhbGl0eTogSW50ID0gOTApOiBCb29sZWFuIHsKICAgIHZhbCB1c2VQbmcgPSBoYXNUcmFuc3BhcmVudFBpeGVscygpCiAgICByZXR1cm4gY29tcHJlc3MoCiAgICAgICAgaWYgKHVzZVBuZykgQml0bWFwLkNvbXByZXNzRm9ybWF0LlBORyBlbHNlIEJpdG1hcC5Db21wcmVzc0Zvcm1hdC5KUEVHLAogICAgICAgIGlmICh1c2VQbmcpIDEwMCBlbHNlIGpwZWdRdWFsaXR5LAogICAgICAgIG91dHB1dFN0cmVhbQogICAgKQp9CgovKioKICog6I635Y+W5oyH5a6a5a696auY55qE5Zu+54mHCiAqLwpmdW4gQml0bWFwLnJlc2l6ZUFuZFJlY3ljbGUobmV3V2lkdGg6IEludCwgbmV3SGVpZ2h0OiBJbnQpOiBCaXRtYXAgewogICAgLy/ojrflj5bmlrDnmoRiaXRtYXAKICAgIHZhbCBiaXRtYXAgPSBUb29sa2l0LnJlc2l6ZSh0aGlzLCBuZXdXaWR0aCwgbmV3SGVpZ2h0KQogICAgaWYgKGJpdG1hcCAhPT0gdGhpcyAmJiAhaXNSZWN5Y2xlZCkgewogICAgICAgIHJlY3ljbGUoKQogICAgfQogICAgcmV0dXJuIGJpdG1hcAp9CgovKioKICog6auY5pav5qih57OKCiAqLwpmdW4gQml0bWFwLnN0YWNrQmx1cihyYWRpdXM6IEludCA9IDgpOiBCaXRtYXAgewogICAgcmV0dXJuIFRvb2xraXQuYmx1cih0aGlzLCByYWRpdXMpCn0KCi8qKgogKiDlj5blubPlnYfoibIKICovCmZ1biBCaXRtYXAuZ2V0TWVhbkNvbG9yKCk6IEludCB7CiAgICB2YWwgd2lkdGg6IEludCA9IHRoaXMud2lkdGgKICAgIHZhbCBoZWlnaHQ6IEludCA9IHRoaXMuaGVpZ2h0CiAgICBpZiAod2lkdGggPD0gMCB8fCBoZWlnaHQgPD0gMCB8fCBpc1JlY3ljbGVkKSByZXR1cm4gQ29sb3IuVFJBTlNQQVJFTlQKICAgIHZhciBwaXhlbDogSW50CiAgICB2YXIgcGl4ZWxTdW1SZWQgPSAwCiAgICB2YXIgcGl4ZWxTdW1CbHVlID0gMAogICAgdmFyIHBpeGVsU3VtR3JlZW4gPSAwCiAgICBmb3IgKGkgaW4gMC4uOTkpIHsKICAgICAgICBmb3IgKGogaW4gNzAuLjk5KSB7CiAgICAgICAgICAgIHBpeGVsID0gdGhpcy5nZXRQaXhlbCgKICAgICAgICAgICAgICAgIChpICogd2lkdGggLyAxMDAudG9GbG9hdCgpKS5yb3VuZFRvSW50KCkuY29lcmNlSW4oMCwgd2lkdGggLSAxKSwKICAgICAgICAgICAgICAgIChqICogaGVpZ2h0IC8gMTAwLnRvRmxvYXQoKSkucm91bmRUb0ludCgpLmNvZXJjZUluKDAsIGhlaWdodCAtIDEpCiAgICAgICAgICAgICkKICAgICAgICAgICAgcGl4ZWxTdW1SZWQgKz0gQ29sb3IucmVkKHBpeGVsKQogICAgICAgICAgICBwaXhlbFN1bUdyZWVuICs9IENvbG9yLmdyZWVuKHBpeGVsKQogICAgICAgICAgICBwaXhlbFN1bUJsdWUgKz0gQ29sb3IuYmx1ZShwaXhlbCkKICAgICAgICB9CiAgICB9CiAgICB2YWwgYXZlcmFnZVBpeGVsUmVkID0gcGl4ZWxTdW1SZWQgLyAzMDAwCiAgICB2YWwgYXZlcmFnZVBpeGVsQmx1ZSA9IHBpeGVsU3VtQmx1ZSAvIDMwMDAKICAgIHZhbCBhdmVyYWdlUGl4ZWxHcmVlbiA9IHBpeGVsU3VtR3JlZW4gLyAzMDAwCiAgICByZXR1cm4gQ29sb3IucmdiKAogICAgICAgIGF2ZXJhZ2VQaXhlbFJlZCArIDMsCiAgICAgICAgYXZlcmFnZVBpeGVsR3JlZW4gKyAzLAogICAgICAgIGF2ZXJhZ2VQaXhlbEJsdWUgKyAzCiAgICApCgp9Cg==
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.Bitmap.Config
+import android.graphics.BitmapFactory
+import android.graphics.Color
+import android.graphics.drawable.Drawable
+import android.graphics.drawable.NinePatchDrawable
+import com.google.android.renderscript.Toolkit
+import java.io.*
+import kotlin.math.*
+
+
+@Suppress("WeakerAccess", "MemberVisibilityCanBePrivate")
+object BitmapUtils {
+
+    /**
+     * 从path中获取图片信息,在通过BitmapFactory.decodeFile(String path)方法将突破转成Bitmap时，
+     * 遇到大一些的图片，我们经常会遇到OOM(Out Of Memory)的问题。所以用到了我们上面提到的BitmapFactory.Options这个类。
+     *
+     * @param path   文件路径
+     * @param width  想要显示的图片的宽度
+     * @param height 想要显示的图片的高度
+     * @return
+     */
+    @Throws(IOException::class)
+    fun decodeBitmap(path: String, width: Int, height: Int? = null): Bitmap? {
+        val fis = FileInputStream(path)
+        return fis.use {
+            val op = BitmapFactory.Options()
+            // inJustDecodeBounds如果设置为true,仅仅返回图片实际的宽和高,宽和高是赋值给opts.outWidth,opts.outHeight;
+            op.inJustDecodeBounds = true
+            BitmapFactory.decodeFileDescriptor(fis.fd, null, op)
+            op.inSampleSize = calculateInSampleSize(op, width, height)
+            op.inJustDecodeBounds = false
+            BitmapFactory.decodeFileDescriptor(fis.fd, null, op)
+        }
+    }
+
+    /**
+     * 解析点九图片
+     */
+    @Throws(IOException::class)
+    fun decodeNinePatchDrawable(path: String): Drawable? {
+        val fis = FileInputStream(path)
+        return fis.use {
+            NinePatchDrawable.createFromStream(fis, null)
+        }
+    }
+
+    /**
+     *计算 InSampleSize。缺省返回1
+     * @param options BitmapFactory.Options,
+     * @param width  想要显示的图片的宽度
+     * @param height 想要显示的图片的高度
+     * @return
+     */
+    private fun calculateInSampleSize(
+        options: BitmapFactory.Options,
+        width: Int? = null,
+        height: Int? = null
+    ): Int {
+        //获取比例大小
+        val wRatio = width?.let { options.outWidth / it } ?: -1
+        val hRatio = height?.let { options.outHeight / it } ?: -1
+        //如果超出指定大小，则缩小相应的比例
+        return when {
+            wRatio > 1 && hRatio > 1 -> max(wRatio, hRatio)
+            wRatio > 1 -> wRatio
+            hRatio > 1 -> hRatio
+            else -> 1
+        }
+    }
+
+    /** 从path中获取Bitmap图片
+     * @param path 图片路径
+     * @return
+     */
+    @Throws(IOException::class)
+    fun decodeBitmap(path: String): Bitmap? {
+        val fis = FileInputStream(path)
+        return fis.use {
+            val opts = BitmapFactory.Options()
+            opts.inJustDecodeBounds = true
+
+            BitmapFactory.decodeFileDescriptor(fis.fd, null, opts)
+            opts.inSampleSize = computeSampleSize(opts, -1, 128 * 128)
+            opts.inJustDecodeBounds = false
+            BitmapFactory.decodeFileDescriptor(fis.fd, null, opts)
+        }
+    }
+
+    /**
+     * 以最省内存的方式读取本地资源的图片
+     * @param context 设备上下文
+     * @param resId 资源ID
+     * @return
+     */
+    fun decodeBitmap(context: Context, resId: Int): Bitmap? {
+        val opt = BitmapFactory.Options()
+        opt.inPreferredConfig = Config.RGB_565
+        return BitmapFactory.decodeResource(context.resources, resId, opt)
+    }
+
+    fun decodeBitmap(
+        inputFactory: () -> InputStream?,
+        width: Int,
+        height: Int? = null,
+        preferredConfig: Config? = null
+    ): Bitmap? {
+        val options = BitmapFactory.Options().apply {
+            inJustDecodeBounds = true
+        }
+        inputFactory()?.use {
+            BitmapFactory.decodeStream(it, null, options)
+        } ?: return null
+        if (options.outWidth <= 0 || options.outHeight <= 0) return null
+        options.inSampleSize = calculateInSampleSize(options, width, height)
+        options.inJustDecodeBounds = false
+        preferredConfig?.let { options.inPreferredConfig = it }
+        return inputFactory()?.use {
+            BitmapFactory.decodeStream(it, null, options)
+        }
+    }
+
+    fun decodeBitmap(
+        bytes: ByteArray,
+        width: Int,
+        height: Int? = null,
+        preferredConfig: Config? = null
+    ): Bitmap? {
+        val options = BitmapFactory.Options().apply {
+            inJustDecodeBounds = true
+        }
+        BitmapFactory.decodeByteArray(bytes, 0, bytes.size, options)
+        if (options.outWidth <= 0 || options.outHeight <= 0) return null
+        options.inSampleSize = calculateInSampleSize(options, width, height)
+        options.inJustDecodeBounds = false
+        preferredConfig?.let { options.inPreferredConfig = it }
+        return BitmapFactory.decodeByteArray(bytes, 0, bytes.size, options)
+    }
+
+    /**
+     * @param context 设备上下文
+     * @param resId 资源ID
+     * @param width
+     * @param height
+     * @return
+     */
+    fun decodeBitmap(context: Context, resId: Int, width: Int, height: Int): Bitmap? {
+        val op = BitmapFactory.Options()
+        // inJustDecodeBounds如果设置为true,仅仅返回图片实际的宽和高,宽和高是赋值给opts.outWidth,opts.outHeight;
+        op.inJustDecodeBounds = true
+        BitmapFactory.decodeResource(context.resources, resId, op) //获取尺寸信息
+        op.inSampleSize = calculateInSampleSize(op, width, height)
+        op.inJustDecodeBounds = false
+        return BitmapFactory.decodeResource(context.resources, resId, op)
+    }
+
+    /**
+     * @param context 设备上下文
+     * @param fileNameInAssets Assets里面文件的名称
+     * @param width 图片的宽度
+     * @param height 图片的高度
+     * @return Bitmap
+     * @throws IOException
+     */
+    @Throws(IOException::class)
+    fun decodeAssetsBitmap(
+        context: Context,
+        fileNameInAssets: String,
+        width: Int,
+        height: Int
+    ): Bitmap? {
+        context.assets.open(fileNameInAssets).use { inputStream ->
+            val op = BitmapFactory.Options()
+            // inJustDecodeBounds如果设置为true,仅仅返回图片实际的宽和高,宽和高是赋值给opts.outWidth,opts.outHeight;
+            op.inJustDecodeBounds = true
+            BitmapFactory.decodeStream(inputStream, null, op) //获取尺寸信息
+            op.inSampleSize = calculateInSampleSize(op, width, height)
+            op.inJustDecodeBounds = false
+            return context.assets.open(fileNameInAssets).use { decodeStream ->
+                BitmapFactory.decodeStream(decodeStream, null, op)
+            }
+        }
+    }
+
+    /**
+     * @param options
+     * @param minSideLength
+     * @param maxNumOfPixels
+     * @return
+     * 设置恰当的inSampleSize是解决该问题的关键之一。BitmapFactory.Options提供了另一个成员inJustDecodeBounds。
+     * 设置inJustDecodeBounds为true后，decodeFile并不分配空间，但可计算出原始图片的长度和宽度，即opts.width和opts.height。
+     * 有了这两个参数，再通过一定的算法，即可得到一个恰当的inSampleSize。
+     * 查看Android源码，Android提供了下面这种动态计算的方法。
+     */
+    fun computeSampleSize(
+        options: BitmapFactory.Options,
+        minSideLength: Int,
+        maxNumOfPixels: Int
+    ): Int {
+        val initialSize = computeInitialSampleSize(options, minSideLength, maxNumOfPixels)
+        var roundedSize: Int
+        if (initialSize <= 8) {
+            roundedSize = 1
+            while (roundedSize < initialSize) {
+                roundedSize = roundedSize shl 1
+            }
+        } else {
+            roundedSize = (initialSize + 7) / 8 * 8
+        }
+        return roundedSize
+    }
+
+
+    private fun computeInitialSampleSize(
+        options: BitmapFactory.Options,
+        minSideLength: Int,
+        maxNumOfPixels: Int
+    ): Int {
+
+        val w = options.outWidth.toDouble()
+        val h = options.outHeight.toDouble()
+
+        val lowerBound = when (maxNumOfPixels) {
+            -1 -> 1
+            else -> ceil(sqrt(w * h / maxNumOfPixels)).toInt()
+        }
+
+        val upperBound = when (minSideLength) {
+            -1 -> 128
+            else -> min(
+                floor(w / minSideLength),
+                floor(h / minSideLength)
+            ).toInt()
+        }
+
+        if (upperBound < lowerBound) {
+            // return the larger one when there is no overlapping zone.
+            return lowerBound
+        }
+
+        return when {
+            maxNumOfPixels == -1 && minSideLength == -1 -> {
+                1
+            }
+            minSideLength == -1 -> {
+                lowerBound
+            }
+            else -> {
+                upperBound
+            }
+        }
+    }
+
+    /**
+     * 将Bitmap转换成InputStream
+     *
+     * @param bitmap
+     * @return
+     */
+    fun toInputStream(bitmap: Bitmap): InputStream {
+        val bos = ByteArrayOutputStream()
+        bitmap.compress(Bitmap.CompressFormat.JPEG, 90 /*ignored for PNG*/, bos)
+        return ByteArrayInputStream(bos.toByteArray()).also { bos.close() }
+    }
+
+}
+
+fun Bitmap.hasTransparentPixels(): Boolean {
+    if (!hasAlpha() || width <= 0 || height <= 0 || isRecycled) return false
+    return runCatching {
+        val pixelCount = width.toLong() * height.toLong()
+        if (pixelCount <= TRANSPARENT_PIXEL_FULL_SCAN_LIMIT) {
+            val row = IntArray(width)
+            for (y in 0 until height) {
+                getPixels(row, 0, width, 0, y, width, 1)
+                for (pixel in row) {
+                    if (Color.alpha(pixel) < 255) return true
+                }
+            }
+            return false
+        }
+        val step = ceil(sqrt(pixelCount.toDouble() / TRANSPARENT_PIXEL_FULL_SCAN_LIMIT)).toInt()
+            .coerceAtLeast(2)
+        var y = 0
+        while (y < height) {
+            var x = 0
+            while (x < width) {
+                if (Color.alpha(getPixel(x, y)) < 255) return true
+                x += step
+            }
+            y += step
+        }
+        false
+    }.getOrDefault(hasAlpha())
+}
+
+private const val TRANSPARENT_PIXEL_FULL_SCAN_LIMIT = 512_000L
+
+fun Bitmap.preferredCoverExtension(): String {
+    return if (hasTransparentPixels()) "png" else "jpg"
+}
+
+fun Bitmap.compressPreservingAlpha(outputStream: OutputStream, jpegQuality: Int = 90): Boolean {
+    val usePng = hasTransparentPixels()
+    return compress(
+        if (usePng) Bitmap.CompressFormat.PNG else Bitmap.CompressFormat.JPEG,
+        if (usePng) 100 else jpegQuality,
+        outputStream
+    )
+}
+
+/**
+ * 获取指定宽高的图片
+ */
+fun Bitmap.resizeAndRecycle(newWidth: Int, newHeight: Int): Bitmap {
+    //获取新的bitmap
+    val bitmap = Toolkit.resize(this, newWidth, newHeight)
+    if (bitmap !== this && !isRecycled) {
+        recycle()
+    }
+    return bitmap
+}
+
+/**
+ * 高斯模糊
+ */
+fun Bitmap.stackBlur(radius: Int = 8): Bitmap {
+    return Toolkit.blur(this, radius)
+}
+
+/**
+ * 取平均色
+ */
+fun Bitmap.getMeanColor(): Int {
+    val width: Int = this.width
+    val height: Int = this.height
+    if (width <= 0 || height <= 0 || isRecycled) return Color.TRANSPARENT
+    var pixel: Int
+    var pixelSumRed = 0
+    var pixelSumBlue = 0
+    var pixelSumGreen = 0
+    for (i in 0..99) {
+        for (j in 70..99) {
+            pixel = this.getPixel(
+                (i * width / 100.toFloat()).roundToInt().coerceIn(0, width - 1),
+                (j * height / 100.toFloat()).roundToInt().coerceIn(0, height - 1)
+            )
+            pixelSumRed += Color.red(pixel)
+            pixelSumGreen += Color.green(pixel)
+            pixelSumBlue += Color.blue(pixel)
+        }
+    }
+    val averagePixelRed = pixelSumRed / 3000
+    val averagePixelBlue = pixelSumBlue / 3000
+    val averagePixelGreen = pixelSumGreen / 3000
+    return Color.rgb(
+        averagePixelRed + 3,
+        averagePixelGreen + 3,
+        averagePixelBlue + 3
+    )
+
+}

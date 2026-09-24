@@ -1,1 +1,149 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UucmVsYXkKCmltcG9ydCBpby5sZWdhZG8uYXBwLmFwaS5SZXR1cm5EYXRhCmltcG9ydCBpby5sZWdhZG8uYXBwLmFwaS5jb250cm9sbGVyLkJvb2tDb250cm9sbGVyCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jaGFubmVscy5DaGFubmVsCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuY29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhUaW1lb3V0CmltcG9ydCBva2h0dHAzLkh0dHBVcmwuQ29tcGFuaW9uLnRvSHR0cFVybE9yTnVsbAppbXBvcnQgamF2YS5pby5PdXRwdXRTdHJlYW1Xcml0ZXIKaW1wb3J0IGphdmEuaW8uUGlwZWRJbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5QaXBlZE91dHB1dFN0cmVhbQppbXBvcnQgb2tpby5CeXRlU3RyaW5nLkNvbXBhbmlvbi5kZWNvZGVCYXNlNjQKCmludGVybmFsIGNsYXNzIFJlbGF5Q3JlZGl0V2luZG93IHsKICAgIHByaXZhdGUgdmFsIGdyYW50cyA9IENoYW5uZWw8SW50PihjYXBhY2l0eSA9IDE2KQogICAgcHJpdmF0ZSB2YWwgbG9jayA9IEFueSgpCiAgICBwcml2YXRlIHZhciBhdmFpbGFibGUgPSAwCiAgICBwcml2YXRlIHZhciBvdXRzdGFuZGluZyA9IDAKCiAgICBmdW4gZ3JhbnQoYnl0ZXM6IEludCk6IEJvb2xlYW4gewogICAgICAgIGlmIChieXRlcyAhaW4gMS4uUmVsYXlQcm90b2NvbC5NQVhfVU5DT05TVU1FRF9CWVRFUykgcmV0dXJuIGZhbHNlCiAgICAgICAgc3luY2hyb25pemVkKGxvY2spIHsKICAgICAgICAgICAgaWYgKG91dHN0YW5kaW5nICsgYnl0ZXMgPiBSZWxheVByb3RvY29sLk1BWF9VTkNPTlNVTUVEX0JZVEVTKSByZXR1cm4gZmFsc2UKICAgICAgICAgICAgaWYgKCFncmFudHMudHJ5U2VuZChieXRlcykuaXNTdWNjZXNzKSByZXR1cm4gZmFsc2UKICAgICAgICAgICAgb3V0c3RhbmRpbmcgKz0gYnl0ZXMKICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gdGFrZShtYXhCeXRlczogSW50KTogSW50IHsKICAgICAgICB3aGlsZSAoYXZhaWxhYmxlIDw9IDApIGF2YWlsYWJsZSArPSB3aXRoVGltZW91dChSZWxheVByb3RvY29sLlJFUVVFU1RfVElNRU9VVF9NSUxMSVMpIHsgZ3JhbnRzLnJlY2VpdmUoKSB9CiAgICAgICAgcmV0dXJuIG1pbk9mKG1heEJ5dGVzLCBhdmFpbGFibGUpLmFsc28geyB0YWtlbiAtPgogICAgICAgICAgICBhdmFpbGFibGUgLT0gdGFrZW4KICAgICAgICAgICAgc3luY2hyb25pemVkKGxvY2spIHsgb3V0c3RhbmRpbmcgLT0gdGFrZW4gfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gY2xvc2UoKSA9IGdyYW50cy5jbG9zZSgpCn0KCmludGVybmFsIGNsYXNzIFJlbGF5UmVhZERpc3BhdGNoZXIoCiAgICBwcml2YXRlIHZhbCBzZW5kQ29udHJvbDogKFJlbGF5Q29udHJvbE1lc3NhZ2UpIC0+IEJvb2xlYW4sCiAgICBwcml2YXRlIHZhbCBzZW5kQmluYXJ5OiAoUmVsYXlQcm90b2NvbC5CaW5hcnlGcmFtZSkgLT4gQm9vbGVhbgopIHsKICAgIHN1c3BlbmQgZnVuIGRpc3BhdGNoKAogICAgICAgIHJlcXVlc3Q6IFJlbGF5Q29udHJvbE1lc3NhZ2UsCiAgICAgICAgZXBvY2g6IExvbmcsCiAgICAgICAgY3JlZGl0OiBSZWxheUNyZWRpdFdpbmRvdwogICAgKSA9IGNvcm91dGluZVNjb3BlIHsKICAgICAgICB2YWwgcmVxdWVzdElkID0gcmVxdWlyZU5vdE51bGwocmVxdWVzdC5yZXF1ZXN0SWQpCiAgICAgICAgdmFsIHJlcXVlc3RQYXRoID0gcmVxdWlyZU5vdE51bGwocmVxdWVzdC5wYXRoKQogICAgICAgIHZhbCBwYXJhbWV0ZXJzID0gcGFyc2VQYXJhbWV0ZXJzKHJlcXVlc3RQYXRoKQogICAgICAgIHZhbCByZXN1bHQgPSB3aXRoVGltZW91dChSZWxheVByb3RvY29sLlJFU1BPTlNFX1NUQVJUX1RJTUVPVVRfTUlMTElTKSB7CiAgICAgICAgICAgIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgICAgICAgICB3aGVuIChyZXF1ZXN0LnBhdGguc3Vic3RyaW5nQmVmb3JlKCc/JykpIHsKICAgICAgICAgICAgICAgICAgICAiL2dldEJvb2tzaGVsZiIgLT4gQm9va0NvbnRyb2xsZXIuYm9va3NoZWxmCiAgICAgICAgICAgICAgICAgICAgIi9nZXRDaGFwdGVyTGlzdCIgLT4gQm9va0NvbnRyb2xsZXIuZ2V0Q2hhcHRlckxpc3QocGFyYW1ldGVycykKICAgICAgICAgICAgICAgICAgICAiL2dldEJvb2tDb250ZW50IiAtPiBCb29rQ29udHJvbGxlci5nZXRCb29rQ29udGVudChwYXJhbWV0ZXJzKQogICAgICAgICAgICAgICAgICAgICIvZ2V0Qm9va0NvbnRlbnRFeCIgLT4gQm9va0NvbnRyb2xsZXIuZ2V0UmVsYXlCb29rQ29udGVudChwYXJhbWV0ZXJzKQogICAgICAgICAgICAgICAgICAgICIvZ2V0UmVhZENvbmZpZyIgLT4gQm9va0NvbnRyb2xsZXIuZ2V0V2ViUmVhZENvbmZpZygpCiAgICAgICAgICAgICAgICAgICAgIi9nZXRCb29rQ292ZXIiIC0+IEJvb2tDb250cm9sbGVyLmdldFJlbGF5Qm9va0NvdmVyKHBhcmFtZXRlcnMpCiAgICAgICAgICAgICAgICAgICAgIi9zYXZlQm9va1Byb2dyZXNzIiAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBib2R5ID0gcmVxdWlyZU5vdE51bGwocmVxdWVzdC5ib2R5QmFzZTY0KS5kZWNvZGVCYXNlNjQoKT8udXRmOCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICA/OiB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkludmFsaWQgcmVxdWVzdCBib2R5IikKICAgICAgICAgICAgICAgICAgICAgICAgQm9va0NvbnRyb2xsZXIuc2F2ZUJvb2tQcm9ncmVzcyhib2R5KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IFJldHVybkRhdGEoKS5zZXRFcnJvck1zZygiUm91dGUgaXMgbm90IGF2YWlsYWJsZSIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIGJpdG1hcCA9IHJlc3VsdC5kYXRhIGFzPyBCaXRtYXAKICAgICAgICBjaGVjayhzZW5kQ29udHJvbCgKICAgICAgICAgICAgUmVsYXlDb250cm9sTWVzc2FnZSgKICAgICAgICAgICAgICAgIHR5cGUgPSAiaHR0cF9yZXNwb25zZSIsCiAgICAgICAgICAgICAgICByZXF1ZXN0SWQgPSByZXF1ZXN0SWQsCiAgICAgICAgICAgICAgICBlcG9jaCA9IGVwb2NoLAogICAgICAgICAgICAgICAgc3RhdHVzID0gMjAwLAogICAgICAgICAgICAgICAgaGVhZGVycyA9IG1hcE9mKAogICAgICAgICAgICAgICAgICAgICJjb250ZW50LXR5cGUiIHRvIGlmIChiaXRtYXAgIT0gbnVsbCkgImltYWdlL3BuZyIgZWxzZSAiYXBwbGljYXRpb24vanNvbjsgY2hhcnNldD11dGYtOCIsCiAgICAgICAgICAgICAgICAgICAgImNhY2hlLWNvbnRyb2wiIHRvIGlmIChiaXRtYXAgIT0gbnVsbCkgInByaXZhdGUsIG1heC1hZ2U9ODY0MDAiIGVsc2UgInByaXZhdGUsIG5vLXN0b3JlIgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgKSkgeyAiVW5hYmxlIHRvIHF1ZXVlIHJlc3BvbnNlIG1ldGFkYXRhIiB9CgogICAgICAgIHZhbCBpbnB1dCA9IFBpcGVkSW5wdXRTdHJlYW0oNjQgKiAxMDI0KQogICAgICAgIHZhbCBvdXRwdXQgPSBQaXBlZE91dHB1dFN0cmVhbShpbnB1dCkKICAgICAgICB2YWwgcHJvZHVjZXIgPSBsYXVuY2goRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgb3V0cHV0LnVzZSB7IHN0cmVhbSAtPgogICAgICAgICAgICAgICAgaWYgKGJpdG1hcCAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgY2hlY2soYml0bWFwLmNvbXByZXNzKEJpdG1hcC5Db21wcmVzc0Zvcm1hdC5QTkcsIDkwLCBzdHJlYW0pKSB7ICJVbmFibGUgdG8gZW5jb2RlIGNvdmVyIiB9CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIE91dHB1dFN0cmVhbVdyaXRlcihzdHJlYW0sIENoYXJzZXRzLlVURl84KS51c2UgeyB3cml0ZXIgLT4gR1NPTi50b0pzb24ocmVzdWx0LCB3cml0ZXIpIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpbnB1dC51c2UgeyBzdHJlYW0gLT4KICAgICAgICAgICAgdmFsIGJ1ZmZlciA9IEJ5dGVBcnJheShSZWxheVByb3RvY29sLk1BWF9DSFVOS19CWVRFUykKICAgICAgICAgICAgdmFyIHNlcXVlbmNlID0gMAogICAgICAgICAgICB2YXIgdG90YWwgPSAwTAogICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgdmFsIHJlYWQgPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgeyBzdHJlYW0ucmVhZChidWZmZXIsIDAsIGJ1ZmZlci5zaXplKSB9CiAgICAgICAgICAgICAgICBpZiAocmVhZCA8IDApIGJyZWFrCiAgICAgICAgICAgICAgICB2YXIgb2Zmc2V0ID0gMAogICAgICAgICAgICAgICAgd2hpbGUgKG9mZnNldCA8IHJlYWQpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgcGVybWl0dGVkID0gY3JlZGl0LnRha2UocmVhZCAtIG9mZnNldCkKICAgICAgICAgICAgICAgICAgICB0b3RhbCArPSBwZXJtaXR0ZWQKICAgICAgICAgICAgICAgICAgICBjaGVjayh0b3RhbCA8PSBSZWxheVByb3RvY29sLk1BWF9CT0RZX0JZVEVTKSB7ICJSZXNwb25zZSBpcyB0b28gbGFyZ2UiIH0KICAgICAgICAgICAgICAgICAgICB2YWwgcGF5bG9hZCA9IGJ1ZmZlci5jb3B5T2ZSYW5nZShvZmZzZXQsIG9mZnNldCArIHBlcm1pdHRlZCkKICAgICAgICAgICAgICAgICAgICBjaGVjayhzZW5kQmluYXJ5KAogICAgICAgICAgICAgICAgICAgICAgICBSZWxheVByb3RvY29sLkJpbmFyeUZyYW1lKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgUmVsYXlQcm90b2NvbC5CaW5hcnlUeXBlLkh0dHBSZXNwb25zZUNodW5rLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZmxhZ3MgPSAwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVxdWVzdElkID0gcmVxdWVzdElkLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VxdWVuY2UgPSBzZXF1ZW5jZSsrLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcGF5bG9hZCA9IHBheWxvYWQKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICkpIHsgIlVuYWJsZSB0byBxdWV1ZSByZXNwb25zZSBib2R5IiB9CiAgICAgICAgICAgICAgICAgICAgb2Zmc2V0ICs9IHBlcm1pdHRlZAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHByb2R1Y2VyLmpvaW4oKQogICAgICAgIGNoZWNrKHNlbmRDb250cm9sKAogICAgICAgICAgICBSZWxheUNvbnRyb2xNZXNzYWdlKHR5cGUgPSAiaHR0cF9yZXNwb25zZV9lbmQiLCByZXF1ZXN0SWQgPSByZXF1ZXN0SWQsIGVwb2NoID0gZXBvY2gpCiAgICAgICAgKSkgeyAiVW5hYmxlIHRvIHF1ZXVlIHJlc3BvbnNlIGVuZCIgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlUGFyYW1ldGVycyh0YXJnZXQ6IFN0cmluZyk6IE1hcDxTdHJpbmcsIExpc3Q8U3RyaW5nPj4gewogICAgICAgIHZhbCB1cmwgPSAoImh0dHBzOi8vcmVsYXkuaW52YWxpZCIgKyB0YXJnZXQpLnRvSHR0cFVybE9yTnVsbCgpCiAgICAgICAgICAgID86IHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiSW52YWxpZCByZXF1ZXN0IHRhcmdldCIpCiAgICAgICAgcmVxdWlyZSh1cmwucXVlcnlTaXplIDw9IDMyKSB7ICJUb28gbWFueSBxdWVyeSBwYXJhbWV0ZXJzIiB9CiAgICAgICAgdmFsIHJlc3VsdCA9IExpbmtlZEhhc2hNYXA8U3RyaW5nLCBNdXRhYmxlTGlzdDxTdHJpbmc+PigpCiAgICAgICAgZm9yIChpbmRleCBpbiAwIHVudGlsIHVybC5xdWVyeVNpemUpIHsKICAgICAgICAgICAgdmFsIG5hbWUgPSB1cmwucXVlcnlQYXJhbWV0ZXJOYW1lKGluZGV4KQogICAgICAgICAgICB2YWwgdmFsdWUgPSB1cmwucXVlcnlQYXJhbWV0ZXJWYWx1ZShpbmRleCkub3JFbXB0eSgpCiAgICAgICAgICAgIHJlcXVpcmUobmFtZS5sZW5ndGggPD0gMTI4ICYmIHZhbHVlLmxlbmd0aCA8PSA4MTkyKSB7ICJRdWVyeSBwYXJhbWV0ZXIgaXMgdG9vIGxhcmdlIiB9CiAgICAgICAgICAgIHJlcXVpcmUobmFtZS5ub25lKDo6aXNDb250cm9sKSAmJiB2YWx1ZS5ub25lKDo6aXNDb250cm9sKSkgeyAiSW52YWxpZCBxdWVyeSBwYXJhbWV0ZXIiIH0KICAgICAgICAgICAgcmVzdWx0LmdldE9yUHV0KG5hbWUpIHsgQXJyYXlMaXN0KCkgfS5hZGQodmFsdWUpCiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpc0NvbnRyb2woY2hhcjogQ2hhcik6IEJvb2xlYW4gPSBjaGFyLmNvZGUgPCAweDIwIHx8IGNoYXIuY29kZSA9PSAweDdmCn0K
+package io.legado.app.service.relay
+
+import io.legado.app.api.ReturnData
+import io.legado.app.api.controller.BookController
+import android.graphics.Bitmap
+import io.legado.app.utils.GSON
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.channels.Channel
+import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeout
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import java.io.OutputStreamWriter
+import java.io.PipedInputStream
+import java.io.PipedOutputStream
+import okio.ByteString.Companion.decodeBase64
+
+internal class RelayCreditWindow {
+    private val grants = Channel<Int>(capacity = 16)
+    private val lock = Any()
+    private var available = 0
+    private var outstanding = 0
+
+    fun grant(bytes: Int): Boolean {
+        if (bytes !in 1..RelayProtocol.MAX_UNCONSUMED_BYTES) return false
+        synchronized(lock) {
+            if (outstanding + bytes > RelayProtocol.MAX_UNCONSUMED_BYTES) return false
+            if (!grants.trySend(bytes).isSuccess) return false
+            outstanding += bytes
+            return true
+        }
+    }
+
+    suspend fun take(maxBytes: Int): Int {
+        while (available <= 0) available += withTimeout(RelayProtocol.REQUEST_TIMEOUT_MILLIS) { grants.receive() }
+        return minOf(maxBytes, available).also { taken ->
+            available -= taken
+            synchronized(lock) { outstanding -= taken }
+        }
+    }
+
+    fun close() = grants.close()
+}
+
+internal class RelayReadDispatcher(
+    private val sendControl: (RelayControlMessage) -> Boolean,
+    private val sendBinary: (RelayProtocol.BinaryFrame) -> Boolean
+) {
+    suspend fun dispatch(
+        request: RelayControlMessage,
+        epoch: Long,
+        credit: RelayCreditWindow
+    ) = coroutineScope {
+        val requestId = requireNotNull(request.requestId)
+        val requestPath = requireNotNull(request.path)
+        val parameters = parseParameters(requestPath)
+        val result = withTimeout(RelayProtocol.RESPONSE_START_TIMEOUT_MILLIS) {
+            withContext(Dispatchers.IO) {
+                when (request.path.substringBefore('?')) {
+                    "/getBookshelf" -> BookController.bookshelf
+                    "/getChapterList" -> BookController.getChapterList(parameters)
+                    "/getBookContent" -> BookController.getBookContent(parameters)
+                    "/getBookContentEx" -> BookController.getRelayBookContent(parameters)
+                    "/getReadConfig" -> BookController.getWebReadConfig()
+                    "/getBookCover" -> BookController.getRelayBookCover(parameters)
+                    "/saveBookProgress" -> {
+                        val body = requireNotNull(request.bodyBase64).decodeBase64()?.utf8()
+                            ?: throw IllegalArgumentException("Invalid request body")
+                        BookController.saveBookProgress(body)
+                    }
+                    else -> ReturnData().setErrorMsg("Route is not available")
+                }
+            }
+        }
+        val bitmap = result.data as? Bitmap
+        check(sendControl(
+            RelayControlMessage(
+                type = "http_response",
+                requestId = requestId,
+                epoch = epoch,
+                status = 200,
+                headers = mapOf(
+                    "content-type" to if (bitmap != null) "image/png" else "application/json; charset=utf-8",
+                    "cache-control" to if (bitmap != null) "private, max-age=86400" else "private, no-store"
+                )
+            )
+        )) { "Unable to queue response metadata" }
+
+        val input = PipedInputStream(64 * 1024)
+        val output = PipedOutputStream(input)
+        val producer = launch(Dispatchers.IO) {
+            output.use { stream ->
+                if (bitmap != null) {
+                    check(bitmap.compress(Bitmap.CompressFormat.PNG, 90, stream)) { "Unable to encode cover" }
+                } else {
+                    OutputStreamWriter(stream, Charsets.UTF_8).use { writer -> GSON.toJson(result, writer) }
+                }
+            }
+        }
+        input.use { stream ->
+            val buffer = ByteArray(RelayProtocol.MAX_CHUNK_BYTES)
+            var sequence = 0
+            var total = 0L
+            while (true) {
+                val read = withContext(Dispatchers.IO) { stream.read(buffer, 0, buffer.size) }
+                if (read < 0) break
+                var offset = 0
+                while (offset < read) {
+                    val permitted = credit.take(read - offset)
+                    total += permitted
+                    check(total <= RelayProtocol.MAX_BODY_BYTES) { "Response is too large" }
+                    val payload = buffer.copyOfRange(offset, offset + permitted)
+                    check(sendBinary(
+                        RelayProtocol.BinaryFrame(
+                            RelayProtocol.BinaryType.HttpResponseChunk,
+                            flags = 0,
+                            requestId = requestId,
+                            sequence = sequence++,
+                            payload = payload
+                        )
+                    )) { "Unable to queue response body" }
+                    offset += permitted
+                }
+            }
+        }
+        producer.join()
+        check(sendControl(
+            RelayControlMessage(type = "http_response_end", requestId = requestId, epoch = epoch)
+        )) { "Unable to queue response end" }
+    }
+
+    private fun parseParameters(target: String): Map<String, List<String>> {
+        val url = ("https://relay.invalid" + target).toHttpUrlOrNull()
+            ?: throw IllegalArgumentException("Invalid request target")
+        require(url.querySize <= 32) { "Too many query parameters" }
+        val result = LinkedHashMap<String, MutableList<String>>()
+        for (index in 0 until url.querySize) {
+            val name = url.queryParameterName(index)
+            val value = url.queryParameterValue(index).orEmpty()
+            require(name.length <= 128 && value.length <= 8192) { "Query parameter is too large" }
+            require(name.none(::isControl) && value.none(::isControl)) { "Invalid query parameter" }
+            result.getOrPut(name) { ArrayList() }.add(value)
+        }
+        return result
+    }
+
+    private fun isControl(char: Char): Boolean = char.code < 0x20 || char.code == 0x7f
+}

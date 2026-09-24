@@ -1,1 +1,88 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCgpAU3VwcHJlc3MoIlJlZ0V4cFJlZHVuZGFudEVzY2FwZSIpCm9iamVjdCBSdWxlQ29tcGxldGUgewogICAgLy8g6ZyA6KaB6KGl5YWoCiAgICBwcml2YXRlIHZhbCBuZWVkQ29tcGxldGUgPSBSZWdleCgKICAgICAgICAiIiIoPzwhKEB8L3xefFt8JSZdezJ9KShhdHRyfHRleHR8b3duVGV4dHx0ZXh0Tm9kZXN8aHJlZnxjb250ZW50fGh0bWx8YWx0fGFsbHx2YWx1ZXxzcmMpKFwoXCkpPykoPzxzZXE+XCZ7Mn18JSV8XHx7Mn18JCkiIiIKICAgICkKCiAgICAvLyDkuI3og73ooaXlhagg5a2Y5ZyoanMvanNvbi97e3h4fX3nmoTlpI3mnYLmg4XlhrUKICAgIHByaXZhdGUgdmFsIG5vdENvbXBsZXRlID0gUmVnZXgoIiIiXjp8XiMjfFx7XHt8QGpzOnw8anM+fEBKc29uOnxcJFwuIiIiKQoKICAgIC8vIOS/ruato+S7juWbvueJh+iOt+WPluS/oeaBrwogICAgcHJpdmF0ZSB2YWwgZml4SW1nSW5mbyA9CiAgICAgICAgUmVnZXgoIiIiKD88PShefHRhZ1wufFtcKy9APn58ICZdKSlpbWcoPzxhdD4oXFtAPy4rXF18XC5bLVx3XSspPylbQC9dK3RleHQoXChcKSk/KD88c2VxPlwmezJ9fCUlfFx8ezJ9fCQpIiIiKQoKICAgIHByaXZhdGUgdmFsIGlzWHBhdGggPSBSZWdleCgiXi8vfF5AWHBhdGg6IikKCiAgICAvKioKICAgICAqIOWvueeugOWNleinhOWImei/m+ihjOihpeWFqO+8jOeugOWMlumDqOWIhuS5pua6kOinhOWImeeahOe8luWGmQogICAgICog5a+5SlNPVVAvWFBhdGgvQ1NT6KeE5YiZ55Sf5pWICiAgICAgKiBAYXV0aG9yIOW4jOW8pQogICAgICogQHJldHVybiDooaXlhajlkI7nmoTop4TliJkg5oiWIOWOn+inhOWImQogICAgICogQHBhcmFtIHJ1bGVzIOmcgOimgeihpeWFqOeahOinhOWImQogICAgICogQHBhcmFtIHByZVJ1bGUg6aKE5aSE55CG6KeE5YiZ5oiW5YiX6KGo6KeE5YiZCiAgICAgKiBAcGFyYW0gdHlwZSDooaXlhajnu5PmnpznmoTnsbvlnovvvIzlj6/pgInnmoTlgLzmnIk6CiAgICAgKiAgMSDmloflrZco6buY6K6kKQogICAgICogIDIg6ZO+5o6lCiAgICAgKiAgMyDlm77niYcKICAgICAqLwogICAgZnVuIGF1dG9Db21wbGV0ZSgKICAgICAgICBydWxlczogU3RyaW5nPywKICAgICAgICBwcmVSdWxlOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICB0eXBlOiBJbnQgPSAxCiAgICApOiBTdHJpbmc/IHsKICAgICAgICBpZiAocnVsZXMuaXNOdWxsT3JFbXB0eSgpIHx8IHJ1bGVzLmNvbnRhaW5zKG5vdENvbXBsZXRlKSB8fCBwcmVSdWxlPy5jb250YWlucyhub3RDb21wbGV0ZSkgPT0gdHJ1ZSkgewogICAgICAgICAgICByZXR1cm4gcnVsZXMKICAgICAgICB9CgogICAgICAgIC8qKiDlsL7pg6gjI+WIhuWJsueahOato+WImeaIlueUsSzliIblibLnmoTlj4LmlbAgKi8KICAgICAgICB2YWwgdGFpbFN0cjogU3RyaW5nCgogICAgICAgIC8qKiDliIblibLlrZfnrKYgKi8KICAgICAgICB2YWwgc3BsaXRTdHI6IFN0cmluZwoKICAgICAgICAvKiogIOeUqOS6juiOt+WPluaWh+Wtl+aXtua3u+WKoOeahOinhOWImSAqLwogICAgICAgIHZhbCB0ZXh0UnVsZTogU3RyaW5nCgogICAgICAgIC8qKiAg55So5LqO6I635Y+W6ZO+5o6l5pe25re75Yqg55qE6KeE5YiZICovCiAgICAgICAgdmFsIGxpbmtSdWxlOiBTdHJpbmcKCiAgICAgICAgLyoqICDnlKjkuo7ojrflj5blm77niYfml7bmt7vliqDnmoTop4TliJkgKi8KICAgICAgICB2YWwgaW1nUnVsZTogU3RyaW5nCgogICAgICAgIC8qKiAg55So5LqO6I635Y+W5Zu+54mHYWx05bGe5oCn5pe25re75Yqg55qE6KeE5YiZICovCiAgICAgICAgdmFsIGltZ1RleHQ6IFN0cmluZwoKICAgICAgICAvLyDliIbnprvlsL7pg6jop4TliJkKICAgICAgICB2YWwgcmVnZXhTcGxpdCA9IHJ1bGVzLnNwbGl0KCIiIiMjfCxceyIiIi50b1JlZ2V4KCksIDIpCiAgICAgICAgdmFsIGNsZWFuZWRSdWxlID0gcmVnZXhTcGxpdFswXQogICAgICAgIGlmIChyZWdleFNwbGl0LnNpemUgPiAxKSB7CiAgICAgICAgICAgIHNwbGl0U3RyID0gIiIiIyN8LFx7IiIiLnRvUmVnZXgoKS5maW5kKHJ1bGVzKT8udmFsdWUgPzogIiIKICAgICAgICAgICAgdGFpbFN0ciA9IHNwbGl0U3RyICsgcmVnZXhTcGxpdFsxXQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRhaWxTdHIgPSAiIgogICAgICAgIH0KICAgICAgICBpZiAoY2xlYW5lZFJ1bGUuY29udGFpbnMoaXNYcGF0aCkpIHsKICAgICAgICAgICAgdGV4dFJ1bGUgPSAiLy90ZXh0KClcJHtzZXF9IgogICAgICAgICAgICBsaW5rUnVsZSA9ICIvL0BocmVmXCR7c2VxfSIKICAgICAgICAgICAgaW1nUnVsZSA9ICIvL0BzcmNcJHtzZXF9IgogICAgICAgICAgICBpbWdUZXh0ID0gImltZ1wke2F0fS9AYWx0XCR7c2VxfSIKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB0ZXh0UnVsZSA9ICJAdGV4dFwke3NlcX0iCiAgICAgICAgICAgIGxpbmtSdWxlID0gIkBocmVmXCR7c2VxfSIKICAgICAgICAgICAgaW1nUnVsZSA9ICJAc3JjXCR7c2VxfSIKICAgICAgICAgICAgaW1nVGV4dCA9ICJpbWdcJHthdH1AYWx0XCR7c2VxfSIKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHdoZW4gKHR5cGUpIHsKICAgICAgICAgICAgMSAtPiBuZWVkQ29tcGxldGUucmVwbGFjZShjbGVhbmVkUnVsZSwgdGV4dFJ1bGUpLnJlcGxhY2UoZml4SW1nSW5mbywgaW1nVGV4dCkgKyB0YWlsU3RyCiAgICAgICAgICAgIDIgLT4gbmVlZENvbXBsZXRlLnJlcGxhY2UoY2xlYW5lZFJ1bGUsIGxpbmtSdWxlKSArIHRhaWxTdHIKICAgICAgICAgICAgMyAtPiBuZWVkQ29tcGxldGUucmVwbGFjZShjbGVhbmVkUnVsZSwgaW1nUnVsZSkgKyB0YWlsU3RyCiAgICAgICAgICAgIGVsc2UgLT4gcnVsZXMKICAgICAgICB9CiAgICB9CgoKfQo=
+package io.legado.app.help
+
+
+@Suppress("RegExpRedundantEscape")
+object RuleComplete {
+    // 需要补全
+    private val needComplete = Regex(
+        """(?<!(@|/|^|[|%&]{2})(attr|text|ownText|textNodes|href|content|html|alt|all|value|src)(\(\))?)(?<seq>\&{2}|%%|\|{2}|$)"""
+    )
+
+    // 不能补全 存在js/json/{{xx}}的复杂情况
+    private val notComplete = Regex("""^:|^##|\{\{|@js:|<js>|@Json:|\$\.""")
+
+    // 修正从图片获取信息
+    private val fixImgInfo =
+        Regex("""(?<=(^|tag\.|[\+/@>~| &]))img(?<at>(\[@?.+\]|\.[-\w]+)?)[@/]+text(\(\))?(?<seq>\&{2}|%%|\|{2}|$)""")
+
+    private val isXpath = Regex("^//|^@Xpath:")
+
+    /**
+     * 对简单规则进行补全，简化部分书源规则的编写
+     * 对JSOUP/XPath/CSS规则生效
+     * @author 希弥
+     * @return 补全后的规则 或 原规则
+     * @param rules 需要补全的规则
+     * @param preRule 预处理规则或列表规则
+     * @param type 补全结果的类型，可选的值有:
+     *  1 文字(默认)
+     *  2 链接
+     *  3 图片
+     */
+    fun autoComplete(
+        rules: String?,
+        preRule: String? = null,
+        type: Int = 1
+    ): String? {
+        if (rules.isNullOrEmpty() || rules.contains(notComplete) || preRule?.contains(notComplete) == true) {
+            return rules
+        }
+
+        /** 尾部##分割的正则或由,分割的参数 */
+        val tailStr: String
+
+        /** 分割字符 */
+        val splitStr: String
+
+        /**  用于获取文字时添加的规则 */
+        val textRule: String
+
+        /**  用于获取链接时添加的规则 */
+        val linkRule: String
+
+        /**  用于获取图片时添加的规则 */
+        val imgRule: String
+
+        /**  用于获取图片alt属性时添加的规则 */
+        val imgText: String
+
+        // 分离尾部规则
+        val regexSplit = rules.split("""##|,\{""".toRegex(), 2)
+        val cleanedRule = regexSplit[0]
+        if (regexSplit.size > 1) {
+            splitStr = """##|,\{""".toRegex().find(rules)?.value ?: ""
+            tailStr = splitStr + regexSplit[1]
+        } else {
+            tailStr = ""
+        }
+        if (cleanedRule.contains(isXpath)) {
+            textRule = "//text()\${seq}"
+            linkRule = "//@href\${seq}"
+            imgRule = "//@src\${seq}"
+            imgText = "img\${at}/@alt\${seq}"
+        } else {
+            textRule = "@text\${seq}"
+            linkRule = "@href\${seq}"
+            imgRule = "@src\${seq}"
+            imgText = "img\${at}@alt\${seq}"
+        }
+        return when (type) {
+            1 -> needComplete.replace(cleanedRule, textRule).replace(fixImgInfo, imgText) + tailStr
+            2 -> needComplete.replace(cleanedRule, linkRule) + tailStr
+            3 -> needComplete.replace(cleanedRule, imgRule) + tailStr
+            else -> rules
+        }
+    }
+
+
+}

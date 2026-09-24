@@ -1,1 +1,121 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jcm9uZXQKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHJpbnRPbkRlYnVnCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMucnVuQmxvY2tpbmcKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zdXNwZW5kQ2FuY2VsbGFibGVDb3JvdXRpbmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoVGltZW91dAppbXBvcnQgb2todHRwMy5DYWxsCmltcG9ydCBva2h0dHAzLkNvb2tpZUphcgppbXBvcnQgb2todHRwMy5IdHRwVXJsCmltcG9ydCBva2h0dHAzLkludGVyY2VwdG9yCmltcG9ydCBva2h0dHAzLlJlcXVlc3QKaW1wb3J0IG9raHR0cDMuUmVzcG9uc2UKaW1wb3J0IG9raHR0cDMuaW50ZXJuYWwuaHR0cC5yZWNlaXZlSGVhZGVycwppbXBvcnQgb3JnLmNocm9taXVtLm5ldC5VcmxSZXF1ZXN0CmltcG9ydCBvcmcuY2hyb21pdW0ubmV0LlVybFJlc3BvbnNlSW5mbwppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQga290bGluLmNvcm91dGluZXMucmVzdW1lCmltcG9ydCBrb3RsaW4uY29yb3V0aW5lcy5yZXN1bWVXaXRoRXhjZXB0aW9uCgpAS2VlcApAU3VwcHJlc3MoInVudXNlZCIpCmNsYXNzIENyb25ldENvcm91dGluZUludGVyY2VwdG9yKHByaXZhdGUgdmFsIGNvb2tpZUphcjogQ29va2llSmFyKSA6IEludGVyY2VwdG9yIHsKCiAgICBvdmVycmlkZSBmdW4gaW50ZXJjZXB0KGNoYWluOiBJbnRlcmNlcHRvci5DaGFpbik6IFJlc3BvbnNlIHsKICAgICAgICBpZiAoY2hhaW4uY2FsbCgpLmlzQ2FuY2VsZWQoKSkgewogICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiQ2FuY2VsZWQiKQogICAgICAgIH0KICAgICAgICB2YWwgb3JpZ2luYWw6IFJlcXVlc3QgPSBjaGFpbi5yZXF1ZXN0KCkKICAgICAgICAvL0Nyb25ldOacquWIneWni+WMlgogICAgICAgIHJldHVybiBpZiAoIUNyb25ldExvYWRlci5pbnN0YWxsKCkgfHwgY3JvbmV0RW5naW5lID09IG51bGwpIHsKICAgICAgICAgICAgY2hhaW4ucHJvY2VlZChvcmlnaW5hbCkKICAgICAgICB9IGVsc2UgdHJ5IHsKICAgICAgICAgICAgdmFsIGJ1aWxkZXI6IFJlcXVlc3QuQnVpbGRlciA9IG9yaWdpbmFsLm5ld0J1aWxkZXIoKQogICAgICAgICAgICAvL+enu+mZpEtlZXAtQWxpdmUs5omL5Yqo6K6+572u5Lya5a+86Ie0NDAwIEJhZFJlcXVlc3QKICAgICAgICAgICAgYnVpbGRlci5yZW1vdmVIZWFkZXIoIktlZXAtQWxpdmUiKQogICAgICAgICAgICBidWlsZGVyLnJlbW92ZUhlYWRlcigiQWNjZXB0LUVuY29kaW5nIikKICAgICAgICAgICAgaWYgKGNvb2tpZUphciAhPSBDb29raWVKYXIuTk9fQ09PS0lFUykgewogICAgICAgICAgICAgICAgdmFsIGNvb2tpZVN0ciA9IGdldENvb2tpZShvcmlnaW5hbC51cmwpCiAgICAgICAgICAgICAgICAvL+iuvue9rkNvb2tpZQogICAgICAgICAgICAgICAgaWYgKGNvb2tpZVN0ci5sZW5ndGggPiAzKSB7CiAgICAgICAgICAgICAgICAgICAgYnVpbGRlci5hZGRIZWFkZXIoIkNvb2tpZSIsIGNvb2tpZVN0cikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgdmFsIG5ld1JlcSA9IGJ1aWxkZXIuYnVpbGQoKQogICAgICAgICAgICB2YWwgdGltZW91dCA9IGNoYWluLmNhbGwoKS50aW1lb3V0KCkudGltZW91dE5hbm9zKCkgLyAxMDAwMDAwCiAgICAgICAgICAgIHJ1bkJsb2NraW5nKCkgewogICAgICAgICAgICAgICAgaWYgKHRpbWVvdXQgPiAwKSB7CiAgICAgICAgICAgICAgICAgICAgd2l0aFRpbWVvdXQodGltZW91dCkgewogICAgICAgICAgICAgICAgICAgICAgICBwcm9jZWVkV2l0aENyb25ldChuZXdSZXEsIGNoYWluLmNhbGwoKSwgY2hhaW4ucmVhZFRpbWVvdXRNaWxsaXMoKSkuYWxzbyB7IHJlc3BvbnNlIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb29raWVKYXIucmVjZWl2ZUhlYWRlcnMobmV3UmVxLnVybCwgcmVzcG9uc2UuaGVhZGVycykKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgcHJvY2VlZFdpdGhDcm9uZXQobmV3UmVxLCBjaGFpbi5jYWxsKCksIGNoYWluLnJlYWRUaW1lb3V0TWlsbGlzKCkpLmFsc28geyByZXNwb25zZSAtPgogICAgICAgICAgICAgICAgICAgICAgICBjb29raWVKYXIucmVjZWl2ZUhlYWRlcnMobmV3UmVxLnVybCwgcmVzcG9uc2UuaGVhZGVycykKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIC8v5LiN6IO95oqb5Ye66ZSZ6K+vLOaKm+WHuumUmeivr+S8muWvvOiHtOW6lOeUqOW0qea6gwogICAgICAgICAgICAvL+mBh+WIsENyb25ldOWkhOeQhuaciemXrumimOaXtueahOaDheWGte+8jOWmguivgeS5pui/h+acn+etieetie+8jOWbnumAgOWIsG9raHR0cOWkhOeQhgogICAgICAgICAgICBpZiAoIWUubWVzc2FnZS50b1N0cmluZygpLmNvbnRhaW5zKCJFUlJfQ0VSVF8iLCB0cnVlKQogICAgICAgICAgICAgICAgJiYgIWUubWVzc2FnZS50b1N0cmluZygpLmNvbnRhaW5zKCJFUlJfU1NMXyIsIHRydWUpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgZS5wcmludE9uRGVidWcoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNoYWluLnByb2NlZWQob3JpZ2luYWwpCiAgICAgICAgfQoKICAgIH0KCgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBwcm9jZWVkV2l0aENyb25ldCgKICAgICAgICByZXF1ZXN0OiBSZXF1ZXN0LAogICAgICAgIGNhbGw6IENhbGwsCiAgICAgICAgcmVhZFRpbWVvdXRNaWxsaXM6IEludAogICAgKTogUmVzcG9uc2UgPQogICAgICAgIHN1c3BlbmRDYW5jZWxsYWJsZUNvcm91dGluZTxSZXNwb25zZT4geyBjb3JvdXRpbmUgLT4KCiAgICAgICAgICAgIHZhbCBjYWxsQmFjayA9IG9iamVjdCA6IEFic0NhbGxCYWNrKHJlcXVlc3QsIGNhbGwsIHJlYWRUaW1lb3V0TWlsbGlzKSB7CiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gd2FpdEZvckRvbmUodXJsUmVxdWVzdDogVXJsUmVxdWVzdCk6IFJlc3BvbnNlIHsKICAgICAgICAgICAgICAgICAgICBUT0RPKCJOb3QgeWV0IGltcGxlbWVudGVkIikKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25FcnJvcihlcnJvcjogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICBjb3JvdXRpbmUucmVzdW1lV2l0aEV4Y2VwdGlvbihlcnJvcikKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25TdWNjZXNzKHJlc3BvbnNlOiBSZXNwb25zZSkgewogICAgICAgICAgICAgICAgICAgIGNvcm91dGluZS5yZXN1bWUocmVzcG9uc2UpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQ2FuY2VsZWQocmVxdWVzdDogVXJsUmVxdWVzdD8sIGluZm86IFVybFJlc3BvbnNlSW5mbz8pIHsKICAgICAgICAgICAgICAgICAgICBzdXBlci5vbkNhbmNlbGVkKHJlcXVlc3QsIGluZm8pCiAgICAgICAgICAgICAgICAgICAgY29yb3V0aW5lLmNhbmNlbCgpCiAgICAgICAgICAgICAgICB9CgoKICAgICAgICAgICAgfQoKICAgICAgICAgICAgdmFsIHJlcSA9IGJ1aWxkUmVxdWVzdChyZXF1ZXN0LCBjYWxsQmFjayk/LmFsc28geyBpdC5zdGFydCgpIH0KICAgICAgICAgICAgY29yb3V0aW5lLmludm9rZU9uQ2FuY2VsbGF0aW9uIHsKICAgICAgICAgICAgICAgIHJlcT8uY2FuY2VsKCkKICAgICAgICAgICAgfQoKCiAgICAgICAgfQoKCiAgICAvKiogUmV0dXJucyBhICdDb29raWUnIEhUVFAgcmVxdWVzdCBoZWFkZXIgd2l0aCBhbGwgY29va2llcywgbGlrZSBgYT1iOyBjPWRgLiAqLwogICAgcHJpdmF0ZSBmdW4gZ2V0Q29va2llKHVybDogSHR0cFVybCk6IFN0cmluZyA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICB2YWwgY29va2llcyA9IGNvb2tpZUphci5sb2FkRm9yUmVxdWVzdCh1cmwpCiAgICAgICAgY29va2llcy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBjb29raWUgLT4KICAgICAgICAgICAgaWYgKGluZGV4ID4gMCkgYXBwZW5kKCI7ICIpCiAgICAgICAgICAgIGFwcGVuZChjb29raWUubmFtZSkuYXBwZW5kKCc9JykuYXBwZW5kKGNvb2tpZS52YWx1ZSkKICAgICAgICB9CiAgICB9Cn0=
+package io.legado.app.lib.cronet
+
+import androidx.annotation.Keep
+import io.legado.app.utils.printOnDebug
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.suspendCancellableCoroutine
+import kotlinx.coroutines.withTimeout
+import okhttp3.Call
+import okhttp3.CookieJar
+import okhttp3.HttpUrl
+import okhttp3.Interceptor
+import okhttp3.Request
+import okhttp3.Response
+import okhttp3.internal.http.receiveHeaders
+import org.chromium.net.UrlRequest
+import org.chromium.net.UrlResponseInfo
+import java.io.IOException
+import kotlin.coroutines.resume
+import kotlin.coroutines.resumeWithException
+
+@Keep
+@Suppress("unused")
+class CronetCoroutineInterceptor(private val cookieJar: CookieJar) : Interceptor {
+
+    override fun intercept(chain: Interceptor.Chain): Response {
+        if (chain.call().isCanceled()) {
+            throw IOException("Canceled")
+        }
+        val original: Request = chain.request()
+        //Cronet未初始化
+        return if (!CronetLoader.install() || cronetEngine == null) {
+            chain.proceed(original)
+        } else try {
+            val builder: Request.Builder = original.newBuilder()
+            //移除Keep-Alive,手动设置会导致400 BadRequest
+            builder.removeHeader("Keep-Alive")
+            builder.removeHeader("Accept-Encoding")
+            if (cookieJar != CookieJar.NO_COOKIES) {
+                val cookieStr = getCookie(original.url)
+                //设置Cookie
+                if (cookieStr.length > 3) {
+                    builder.addHeader("Cookie", cookieStr)
+                }
+            }
+
+            val newReq = builder.build()
+            val timeout = chain.call().timeout().timeoutNanos() / 1000000
+            runBlocking() {
+                if (timeout > 0) {
+                    withTimeout(timeout) {
+                        proceedWithCronet(newReq, chain.call(), chain.readTimeoutMillis()).also { response ->
+                            cookieJar.receiveHeaders(newReq.url, response.headers)
+                        }
+                    }
+                } else {
+                    proceedWithCronet(newReq, chain.call(), chain.readTimeoutMillis()).also { response ->
+                        cookieJar.receiveHeaders(newReq.url, response.headers)
+                    }
+                }
+            }
+
+        } catch (e: Exception) {
+            //不能抛出错误,抛出错误会导致应用崩溃
+            //遇到Cronet处理有问题时的情况，如证书过期等等，回退到okhttp处理
+            if (!e.message.toString().contains("ERR_CERT_", true)
+                && !e.message.toString().contains("ERR_SSL_", true)
+            ) {
+                e.printOnDebug()
+            }
+            chain.proceed(original)
+        }
+
+    }
+
+
+    private suspend fun proceedWithCronet(
+        request: Request,
+        call: Call,
+        readTimeoutMillis: Int
+    ): Response =
+        suspendCancellableCoroutine<Response> { coroutine ->
+
+            val callBack = object : AbsCallBack(request, call, readTimeoutMillis) {
+                override fun waitForDone(urlRequest: UrlRequest): Response {
+                    TODO("Not yet implemented")
+                }
+
+                override fun onError(error: IOException) {
+                    coroutine.resumeWithException(error)
+                }
+
+                override fun onSuccess(response: Response) {
+                    coroutine.resume(response)
+                }
+
+                override fun onCanceled(request: UrlRequest?, info: UrlResponseInfo?) {
+                    super.onCanceled(request, info)
+                    coroutine.cancel()
+                }
+
+
+            }
+
+            val req = buildRequest(request, callBack)?.also { it.start() }
+            coroutine.invokeOnCancellation {
+                req?.cancel()
+            }
+
+
+        }
+
+
+    /** Returns a 'Cookie' HTTP request header with all cookies, like `a=b; c=d`. */
+    private fun getCookie(url: HttpUrl): String = buildString {
+        val cookies = cookieJar.loadForRequest(url)
+        cookies.forEachIndexed { index, cookie ->
+            if (index > 0) append("; ")
+            append(cookie.name).append('=').append(cookie.value)
+        }
+    }
+}

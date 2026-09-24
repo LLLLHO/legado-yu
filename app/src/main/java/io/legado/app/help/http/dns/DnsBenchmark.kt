@@ -1,1 +1,81 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMKCmltcG9ydCBva2h0dHAzLkRucwppbXBvcnQgamF2YS5uZXQuSW5ldEFkZHJlc3MKaW1wb3J0IGphdmEubmV0LlNvY2tldFRpbWVvdXRFeGNlcHRpb24KaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkFycmF5QmxvY2tpbmdRdWV1ZQppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuRXhlY3V0aW9uRXhjZXB0aW9uCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5SZWplY3RlZEV4ZWN1dGlvbkV4Y2VwdGlvbgppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGhyZWFkUG9vbEV4ZWN1dG9yCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5UaW1lVW5pdAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGltZW91dEV4Y2VwdGlvbgppbXBvcnQgamF2YXgubmV0LnNzbC5TU0xFeGNlcHRpb24KCmRhdGEgY2xhc3MgRG5zUHJvYmVTYW1wbGUodmFsIG1pbGxpc2Vjb25kczogRG91YmxlPywgdmFsIGFkZHJlc3NDb3VudDogSW50LCB2YWwgZXJyb3I6IFN0cmluZz8pCgpkYXRhIGNsYXNzIERuc1Byb2JlUmVzdWx0KHZhbCBuYW1lOiBTdHJpbmcsIHZhbCBwcm92aWRlcjogRG9oUHJvdmlkZXI/LCB2YWwgaG9zdG5hbWU6IFN0cmluZywgdmFsIHNhbXBsZXM6IExpc3Q8RG5zUHJvYmVTYW1wbGU+KSB7CiAgICB2YWwgc3VjY2Vzc0NvdW50OiBJbnQgZ2V0KCkgPSBzYW1wbGVzLmNvdW50IHsgaXQubWlsbGlzZWNvbmRzICE9IG51bGwgfQogICAgdmFsIGZpcnN0TWlsbGlzZWNvbmRzOiBEb3VibGU/IGdldCgpID0gc2FtcGxlcy5maXJzdE9yTnVsbCgpPy5taWxsaXNlY29uZHMKICAgIHZhbCBtZWRpYW5NaWxsaXNlY29uZHM6IERvdWJsZT8gZ2V0KCkgewogICAgICAgIHZhbCB2YWx1ZXMgPSBzYW1wbGVzLm1hcE5vdE51bGwgeyBpdC5taWxsaXNlY29uZHMgfS5zb3J0ZWQoKQogICAgICAgIGlmICh2YWx1ZXMuaXNFbXB0eSgpKSByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBpZiAodmFsdWVzLnNpemUgJSAyID09IDApICh2YWx1ZXNbdmFsdWVzLnNpemUgLyAyIC0gMV0gKyB2YWx1ZXNbdmFsdWVzLnNpemUgLyAyXSkgLyAyIGVsc2UgdmFsdWVzW3ZhbHVlcy5zaXplIC8gMl0KICAgIH0KfQoKLyoqIEEgcmVhbCByZXNvbHZlciBwcm9iZSwgbm90IEhUVFAgcGluZy4gSG9zdHMsIHJvdXRpbmcgcnVsZXMgYW5kIGZhbGxiYWNrIGFyZQogKiBkZWxpYmVyYXRlbHkgYWJzZW50LiBEb0ggY2FjaGUgaXMgZGlzYWJsZWQsIGJ1dCB0aGUgVExTIGNvbm5lY3Rpb24gaXMgcmV1c2VkLiAqLwpvYmplY3QgRG5zQmVuY2htYXJrIHsKICAgIHByaXZhdGUgdmFsIGV4ZWN1dG9yID0gVGhyZWFkUG9vbEV4ZWN1dG9yKDIsIDIsIDMwLCBUaW1lVW5pdC5TRUNPTkRTLCBBcnJheUJsb2NraW5nUXVldWUoNCksIHsgcnVubmFibGUgLT4KICAgICAgICBUaHJlYWQocnVubmFibGUsICJETlMgcHJvYmUiKS5hcHBseSB7IGlzRGFlbW9uID0gdHJ1ZSB9CiAgICB9LCBUaHJlYWRQb29sRXhlY3V0b3IuQWJvcnRQb2xpY3koKSkKCiAgICBmdW4gcHJvdmlkZXJzKGNvbmZpZzogTmV0d29ya0Ruc0NvbmZpZyk6IExpc3Q8RG9oUHJvdmlkZXI/PiA9IGxpc3RPZihudWxsKSArCiAgICAgICAgKERvaFByb3ZpZGVyLnByZXNldHMgKyBEb2hQcm92aWRlcigiY3VzdG9tIiwgIuW9k+WJjeiHquWumuS5ieacjeWKoSIsIGNvbmZpZy5lbmRwb2ludCwgY29uZmlnLmJvb3RzdHJhcCkpCiAgICAgICAgICAgIC5kaXN0aW5jdEJ5IHsgaXQudXJsIHRvIGl0LmJvb3RzdHJhcCB9CgogICAgQFRocm93cyhJbnRlcnJ1cHRlZEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBmdW4gbWVhc3VyZShjb25maWc6IE5ldHdvcmtEbnNDb25maWcsIHByb3ZpZGVyOiBEb2hQcm92aWRlcj8sIGhvc3RuYW1lOiBTdHJpbmcsIGNvdW50OiBJbnQgPSAzKTogRG5zUHJvYmVSZXN1bHQgewogICAgICAgIHJlcXVpcmUoY291bnQgaW4gMS4uNSkKICAgICAgICB2YWwgaG9zdCA9IHJlcXVpcmVOb3ROdWxsKERuc05hbWVzLmhvc3QoaG9zdG5hbWUpKSB7ICLor7fovpPlhaXmnInmlYjln5/lkI0iIH0KICAgICAgICByZXF1aXJlKERuc05hbWVzLmxpdGVyYWwoaG9zdCkgPT0gbnVsbCkgeyAi5rWL6YCf6ZyA6KaB5Z+f5ZCN77yM5LiN6IO95aGr5YaZIElQIOWcsOWdgCIgfQogICAgICAgIHZhbCB0cmFuc3BvcnQgPSBwcm92aWRlcj8ubGV0IHsgRG9oVHJhbnNwb3J0KGNvbmZpZy5jb3B5KGVuZHBvaW50ID0gaXQudXJsLCBib290c3RyYXAgPSBpdC5ib290c3RyYXApLnZhbGlkYXRlZCgpKSB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIHJlc29sdmVyID0gdHJhbnNwb3J0Py5kbnMgPzogRG5zLlNZU1RFTQogICAgICAgICAgICB2YWwgc2FtcGxlcyA9ICgwIHVudGlsIGNvdW50KS5tYXAgewogICAgICAgICAgICAgICAgaWYgKFRocmVhZC5jdXJyZW50VGhyZWFkKCkuaXNJbnRlcnJ1cHRlZCkgdGhyb3cgSW50ZXJydXB0ZWRFeGNlcHRpb24oKQogICAgICAgICAgICAgICAgc2FtcGxlKHJlc29sdmVyLCBob3N0KQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBEbnNQcm9iZVJlc3VsdChwcm92aWRlcj8ubmFtZSA/OiAi57O757ufIEROUyIsIHByb3ZpZGVyLCBob3N0LCBzYW1wbGVzKQogICAgICAgIH0gZmluYWxseSB7IHRyYW5zcG9ydD8uY2xvc2UoKSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2FtcGxlKGRuczogRG5zLCBob3N0OiBTdHJpbmcpOiBEbnNQcm9iZVNhbXBsZSB7CiAgICAgICAgdmFsIHN0YXJ0ZWQgPSBTeXN0ZW0ubmFub1RpbWUoKQogICAgICAgIHZhbCBmdXR1cmUgPSB0cnkgewogICAgICAgICAgICBleGVjdXRvci5zdWJtaXQ8TGlzdDxJbmV0QWRkcmVzcz4+IHsgZG5zLmxvb2t1cChob3N0KSB9CiAgICAgICAgfSBjYXRjaCAoXzogUmVqZWN0ZWRFeGVjdXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgcmV0dXJuIERuc1Byb2JlU2FtcGxlKG51bGwsIDAsICLmtYvpgJ/pmJ/liJfnuYHlv5nvvIzor7fnqI3lkI7ph43or5UiKQogICAgICAgIH0KICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgcmVzdWx0ID0gZnV0dXJlLmdldCg5LCBUaW1lVW5pdC5TRUNPTkRTKQogICAgICAgICAgICBpZiAocmVzdWx0LmlzRW1wdHkoKSkgcmV0dXJuIERuc1Byb2JlU2FtcGxlKG51bGwsIDAsICLmsqHmnInop6PmnpDnu5PmnpwiKQogICAgICAgICAgICByZXR1cm4gRG5zUHJvYmVTYW1wbGUoKFN5c3RlbS5uYW5vVGltZSgpIC0gc3RhcnRlZCkgLyAxXzAwMF8wMDAuMCwgcmVzdWx0LnNpemUsIG51bGwpCiAgICAgICAgfSBjYXRjaCAoZXJyb3I6IEludGVycnVwdGVkRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIFRocmVhZC5jdXJyZW50VGhyZWFkKCkuaW50ZXJydXB0KCkKICAgICAgICAgICAgdGhyb3cgZXJyb3IKICAgICAgICB9IGNhdGNoIChlcnJvcjogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIHZhbCBjYXVzZSA9IGlmIChlcnJvciBpcyBFeGVjdXRpb25FeGNlcHRpb24pIGVycm9yLmNhdXNlID86IGVycm9yIGVsc2UgZXJyb3IKICAgICAgICAgICAgdmFsIGNoYWluID0gZ2VuZXJhdGVTZXF1ZW5jZShjYXVzZSkgeyBpdC5jYXVzZSB9LnRha2UoMTIpLnRvTGlzdCgpCiAgICAgICAgICAgIHZhbCBtZXNzYWdlID0gd2hlbiB7CiAgICAgICAgICAgICAgICBjaGFpbi5hbnkgeyBpdCBpcyBUaW1lb3V0RXhjZXB0aW9uIHx8IGl0IGlzIFNvY2tldFRpbWVvdXRFeGNlcHRpb24gfSAtPiAi5p+l6K+i6LaF5pe2IgogICAgICAgICAgICAgICAgY2hhaW4uYW55IHsgaXQgaXMgU1NMRXhjZXB0aW9uIH0gLT4gIlRMUyDov57mjqXmiJbor4HkuabmoKHpqozlpLHotKUiCiAgICAgICAgICAgICAgICBlbHNlIC0+ICLop6PmnpDlpLHotKXmiJbmnI3liqHkuI3lj6/ovr4iCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIERuc1Byb2JlU2FtcGxlKG51bGwsIDAsIG1lc3NhZ2UpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgZnV0dXJlLmNhbmNlbCh0cnVlKQogICAgICAgICAgICBleGVjdXRvci5wdXJnZSgpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.help.http.dns
+
+import okhttp3.Dns
+import java.net.InetAddress
+import java.net.SocketTimeoutException
+import java.util.concurrent.ArrayBlockingQueue
+import java.util.concurrent.ExecutionException
+import java.util.concurrent.RejectedExecutionException
+import java.util.concurrent.ThreadPoolExecutor
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.TimeoutException
+import javax.net.ssl.SSLException
+
+data class DnsProbeSample(val milliseconds: Double?, val addressCount: Int, val error: String?)
+
+data class DnsProbeResult(val name: String, val provider: DohProvider?, val hostname: String, val samples: List<DnsProbeSample>) {
+    val successCount: Int get() = samples.count { it.milliseconds != null }
+    val firstMilliseconds: Double? get() = samples.firstOrNull()?.milliseconds
+    val medianMilliseconds: Double? get() {
+        val values = samples.mapNotNull { it.milliseconds }.sorted()
+        if (values.isEmpty()) return null
+        return if (values.size % 2 == 0) (values[values.size / 2 - 1] + values[values.size / 2]) / 2 else values[values.size / 2]
+    }
+}
+
+/** A real resolver probe, not HTTP ping. Hosts, routing rules and fallback are
+ * deliberately absent. DoH cache is disabled, but the TLS connection is reused. */
+object DnsBenchmark {
+    private val executor = ThreadPoolExecutor(2, 2, 30, TimeUnit.SECONDS, ArrayBlockingQueue(4), { runnable ->
+        Thread(runnable, "DNS probe").apply { isDaemon = true }
+    }, ThreadPoolExecutor.AbortPolicy())
+
+    fun providers(config: NetworkDnsConfig): List<DohProvider?> = listOf(null) +
+        (DohProvider.presets + DohProvider("custom", "当前自定义服务", config.endpoint, config.bootstrap))
+            .distinctBy { it.url to it.bootstrap }
+
+    @Throws(InterruptedException::class)
+    fun measure(config: NetworkDnsConfig, provider: DohProvider?, hostname: String, count: Int = 3): DnsProbeResult {
+        require(count in 1..5)
+        val host = requireNotNull(DnsNames.host(hostname)) { "请输入有效域名" }
+        require(DnsNames.literal(host) == null) { "测速需要域名，不能填写 IP 地址" }
+        val transport = provider?.let { DohTransport(config.copy(endpoint = it.url, bootstrap = it.bootstrap).validated()) }
+        try {
+            val resolver = transport?.dns ?: Dns.SYSTEM
+            val samples = (0 until count).map {
+                if (Thread.currentThread().isInterrupted) throw InterruptedException()
+                sample(resolver, host)
+            }
+            return DnsProbeResult(provider?.name ?: "系统 DNS", provider, host, samples)
+        } finally { transport?.close() }
+    }
+
+    private fun sample(dns: Dns, host: String): DnsProbeSample {
+        val started = System.nanoTime()
+        val future = try {
+            executor.submit<List<InetAddress>> { dns.lookup(host) }
+        } catch (_: RejectedExecutionException) {
+            return DnsProbeSample(null, 0, "测速队列繁忙，请稍后重试")
+        }
+        try {
+            val result = future.get(9, TimeUnit.SECONDS)
+            if (result.isEmpty()) return DnsProbeSample(null, 0, "没有解析结果")
+            return DnsProbeSample((System.nanoTime() - started) / 1_000_000.0, result.size, null)
+        } catch (error: InterruptedException) {
+            Thread.currentThread().interrupt()
+            throw error
+        } catch (error: Exception) {
+            val cause = if (error is ExecutionException) error.cause ?: error else error
+            val chain = generateSequence(cause) { it.cause }.take(12).toList()
+            val message = when {
+                chain.any { it is TimeoutException || it is SocketTimeoutException } -> "查询超时"
+                chain.any { it is SSLException } -> "TLS 连接或证书校验失败"
+                else -> "解析失败或服务不可达"
+            }
+            return DnsProbeSample(null, 0, message)
+        } finally {
+            future.cancel(true)
+            executor.purge()
+        }
+    }
+}

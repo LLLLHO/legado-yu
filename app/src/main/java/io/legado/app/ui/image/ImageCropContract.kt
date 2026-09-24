@@ -1,1 +1,58 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmltYWdlCgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHkKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3VsdC5jb250cmFjdC5BY3Rpdml0eVJlc3VsdENvbnRyYWN0CgpjbGFzcyBJbWFnZUNyb3BDb250cmFjdCA6IEFjdGl2aXR5UmVzdWx0Q29udHJhY3Q8SW1hZ2VDcm9wQ29udHJhY3QuUGFyYW1zLCBJbWFnZUNyb3BDb250cmFjdC5SZXN1bHQ/PigpIHsKCiAgICBvdmVycmlkZSBmdW4gY3JlYXRlSW50ZW50KGNvbnRleHQ6IENvbnRleHQsIGlucHV0OiBQYXJhbXMpOiBJbnRlbnQgewogICAgICAgIHJldHVybiBJbnRlbnQoY29udGV4dCwgSW1hZ2VDcm9wQWN0aXZpdHk6OmNsYXNzLmphdmEpLmFwcGx5IHsKICAgICAgICAgICAgcHV0RXh0cmEoSW1hZ2VDcm9wQWN0aXZpdHkuRVhUUkFfVVJJLCBpbnB1dC51cmkudG9TdHJpbmcoKSkKICAgICAgICAgICAgcHV0RXh0cmEoSW1hZ2VDcm9wQWN0aXZpdHkuRVhUUkFfQVNQRUNUX1dJRFRILCBpbnB1dC5hc3BlY3RXaWR0aCkKICAgICAgICAgICAgcHV0RXh0cmEoSW1hZ2VDcm9wQWN0aXZpdHkuRVhUUkFfQVNQRUNUX0hFSUdIVCwgaW5wdXQuYXNwZWN0SGVpZ2h0KQogICAgICAgICAgICBwdXRFeHRyYShJbWFnZUNyb3BBY3Rpdml0eS5FWFRSQV9ESVJfTkFNRSwgaW5wdXQuZGlyTmFtZSkKICAgICAgICAgICAgcHV0RXh0cmEoSW1hZ2VDcm9wQWN0aXZpdHkuRVhUUkFfUFJFRklYLCBpbnB1dC5wcmVmaXgpCiAgICAgICAgICAgIHB1dEV4dHJhKEltYWdlQ3JvcEFjdGl2aXR5LkVYVFJBX1RBUkdFVF9XSURUSCwgaW5wdXQudGFyZ2V0V2lkdGgpCiAgICAgICAgICAgIHB1dEV4dHJhKEltYWdlQ3JvcEFjdGl2aXR5LkVYVFJBX09VVFBVVF9QQVRILCBpbnB1dC5vdXRwdXRQYXRoKQogICAgICAgICAgICBwdXRFeHRyYShJbWFnZUNyb3BBY3Rpdml0eS5FWFRSQV9WSUVXUE9SVF9PTkxZLCBpbnB1dC52aWV3cG9ydE9ubHkpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBwYXJzZVJlc3VsdChyZXN1bHRDb2RlOiBJbnQsIGludGVudDogSW50ZW50Pyk6IFJlc3VsdD8gewogICAgICAgIGlmIChyZXN1bHRDb2RlICE9IEFjdGl2aXR5LlJFU1VMVF9PSykgcmV0dXJuIG51bGwKICAgICAgICB2YWwgcGF0aCA9IGludGVudD8uZ2V0U3RyaW5nRXh0cmEoSW1hZ2VDcm9wQWN0aXZpdHkuRVhUUkFfUkVTVUxUX1BBVEgpID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIFJlc3VsdCgKICAgICAgICAgICAgcGF0aCA9IHBhdGgsCiAgICAgICAgICAgIGNyb3BMZWZ0ID0gaW50ZW50LmdldEZsb2F0RXh0cmEoSW1hZ2VDcm9wQWN0aXZpdHkuRVhUUkFfUkVTVUxUX0NST1BfTEVGVCwgRmxvYXQuTmFOKQogICAgICAgICAgICAgICAgLnRha2VJZiB7ICFpdC5pc05hTigpIH0sCiAgICAgICAgICAgIGNyb3BUb3AgPSBpbnRlbnQuZ2V0RmxvYXRFeHRyYShJbWFnZUNyb3BBY3Rpdml0eS5FWFRSQV9SRVNVTFRfQ1JPUF9UT1AsIEZsb2F0Lk5hTikKICAgICAgICAgICAgICAgIC50YWtlSWYgeyAhaXQuaXNOYU4oKSB9LAogICAgICAgICAgICBjcm9wUmlnaHQgPSBpbnRlbnQuZ2V0RmxvYXRFeHRyYShJbWFnZUNyb3BBY3Rpdml0eS5FWFRSQV9SRVNVTFRfQ1JPUF9SSUdIVCwgRmxvYXQuTmFOKQogICAgICAgICAgICAgICAgLnRha2VJZiB7ICFpdC5pc05hTigpIH0sCiAgICAgICAgICAgIGNyb3BCb3R0b20gPSBpbnRlbnQuZ2V0RmxvYXRFeHRyYShJbWFnZUNyb3BBY3Rpdml0eS5FWFRSQV9SRVNVTFRfQ1JPUF9CT1RUT00sIEZsb2F0Lk5hTikKICAgICAgICAgICAgICAgIC50YWtlSWYgeyAhaXQuaXNOYU4oKSB9CiAgICAgICAgKQogICAgfQoKICAgIGRhdGEgY2xhc3MgUGFyYW1zKAogICAgICAgIHZhbCB1cmk6IFVyaSwKICAgICAgICB2YWwgYXNwZWN0V2lkdGg6IEludCwKICAgICAgICB2YWwgYXNwZWN0SGVpZ2h0OiBJbnQsCiAgICAgICAgdmFsIGRpck5hbWU6IFN0cmluZywKICAgICAgICB2YWwgcHJlZml4OiBTdHJpbmcsCiAgICAgICAgdmFsIHRhcmdldFdpZHRoOiBJbnQgPSAxNjAwLAogICAgICAgIHZhbCBvdXRwdXRQYXRoOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICB2YWwgdmlld3BvcnRPbmx5OiBCb29sZWFuID0gZmFsc2UKICAgICkKCiAgICBkYXRhIGNsYXNzIFJlc3VsdCgKICAgICAgICB2YWwgcGF0aDogU3RyaW5nLAogICAgICAgIHZhbCBjcm9wTGVmdDogRmxvYXQ/ID0gbnVsbCwKICAgICAgICB2YWwgY3JvcFRvcDogRmxvYXQ/ID0gbnVsbCwKICAgICAgICB2YWwgY3JvcFJpZ2h0OiBGbG9hdD8gPSBudWxsLAogICAgICAgIHZhbCBjcm9wQm90dG9tOiBGbG9hdD8gPSBudWxsCiAgICApCn0K
+package io.legado.app.ui.image
+
+import android.app.Activity
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import androidx.activity.result.contract.ActivityResultContract
+
+class ImageCropContract : ActivityResultContract<ImageCropContract.Params, ImageCropContract.Result?>() {
+
+    override fun createIntent(context: Context, input: Params): Intent {
+        return Intent(context, ImageCropActivity::class.java).apply {
+            putExtra(ImageCropActivity.EXTRA_URI, input.uri.toString())
+            putExtra(ImageCropActivity.EXTRA_ASPECT_WIDTH, input.aspectWidth)
+            putExtra(ImageCropActivity.EXTRA_ASPECT_HEIGHT, input.aspectHeight)
+            putExtra(ImageCropActivity.EXTRA_DIR_NAME, input.dirName)
+            putExtra(ImageCropActivity.EXTRA_PREFIX, input.prefix)
+            putExtra(ImageCropActivity.EXTRA_TARGET_WIDTH, input.targetWidth)
+            putExtra(ImageCropActivity.EXTRA_OUTPUT_PATH, input.outputPath)
+            putExtra(ImageCropActivity.EXTRA_VIEWPORT_ONLY, input.viewportOnly)
+        }
+    }
+
+    override fun parseResult(resultCode: Int, intent: Intent?): Result? {
+        if (resultCode != Activity.RESULT_OK) return null
+        val path = intent?.getStringExtra(ImageCropActivity.EXTRA_RESULT_PATH) ?: return null
+        return Result(
+            path = path,
+            cropLeft = intent.getFloatExtra(ImageCropActivity.EXTRA_RESULT_CROP_LEFT, Float.NaN)
+                .takeIf { !it.isNaN() },
+            cropTop = intent.getFloatExtra(ImageCropActivity.EXTRA_RESULT_CROP_TOP, Float.NaN)
+                .takeIf { !it.isNaN() },
+            cropRight = intent.getFloatExtra(ImageCropActivity.EXTRA_RESULT_CROP_RIGHT, Float.NaN)
+                .takeIf { !it.isNaN() },
+            cropBottom = intent.getFloatExtra(ImageCropActivity.EXTRA_RESULT_CROP_BOTTOM, Float.NaN)
+                .takeIf { !it.isNaN() }
+        )
+    }
+
+    data class Params(
+        val uri: Uri,
+        val aspectWidth: Int,
+        val aspectHeight: Int,
+        val dirName: String,
+        val prefix: String,
+        val targetWidth: Int = 1600,
+        val outputPath: String? = null,
+        val viewportOnly: Boolean = false
+    )
+
+    data class Result(
+        val path: String,
+        val cropLeft: Float? = null,
+        val cropTop: Float? = null,
+        val cropRight: Float? = null,
+        val cropBottom: Float? = null
+    )
+}

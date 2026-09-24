@@ -1,1 +1,36 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5zZXJ0CmltcG9ydCBhbmRyb2lkeC5yb29tLlF1ZXJ5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQWlSZWFkQWxvdWRVc2FnZVJlY29yZAoKQERhbwppbnRlcmZhY2UgQWlSZWFkQWxvdWRVc2FnZVJlY29yZERhbyB7CgogICAgQFF1ZXJ5KAogICAgICAgICIiIgogICAgICAgIFNFTEVDVCAqIEZST00gYWlfcmVhZF9hbG91ZF91c2FnZV9yZWNvcmRzCiAgICAgICAgV0hFUkUgKDp0eXBlID0gJycgT1IgdHlwZSA9IDp0eXBlKQogICAgICAgICAgQU5EICg6Ym9va1VybCA9ICcnIE9SIGJvb2tVcmwgPSA6Ym9va1VybCkKICAgICAgICBPUkRFUiBCWSBjcmVhdGVkQXQgREVTQywgaWQgREVTQwogICAgICAgIExJTUlUIDpsaW1pdAogICAgICAgICIiIgogICAgKQogICAgZnVuIGxpc3QodHlwZTogU3RyaW5nID0gIiIsIGJvb2tVcmw6IFN0cmluZyA9ICIiLCBsaW1pdDogSW50ID0gMTAwMCk6IExpc3Q8QWlSZWFkQWxvdWRVc2FnZVJlY29yZD4KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gYWlfcmVhZF9hbG91ZF91c2FnZV9yZWNvcmRzIFdIRVJFIGlkIElOICg6aWRzKSIpCiAgICBmdW4gcmVjb3JkcyhpZHM6IExpc3Q8TG9uZz4pOiBMaXN0PEFpUmVhZEFsb3VkVXNhZ2VSZWNvcmQ+CgogICAgQEluc2VydAogICAgZnVuIGluc2VydChyZWNvcmQ6IEFpUmVhZEFsb3VkVXNhZ2VSZWNvcmQpOiBMb25nCgogICAgQFF1ZXJ5KCJERUxFVEUgRlJPTSBhaV9yZWFkX2Fsb3VkX3VzYWdlX3JlY29yZHMgV0hFUkUgaWQgPSA6aWQiKQogICAgZnVuIGRlbGV0ZShpZDogTG9uZykKCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIGFpX3JlYWRfYWxvdWRfdXNhZ2VfcmVjb3JkcyBXSEVSRSBpZCBJTiAoOmlkcykiKQogICAgZnVuIGRlbGV0ZUJ5SWRzKGlkczogTGlzdDxMb25nPikKCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIGFpX3JlYWRfYWxvdWRfdXNhZ2VfcmVjb3JkcyIpCiAgICBmdW4gY2xlYXIoKQp9Cg==
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.Query
+import io.legado.app.data.entities.AiReadAloudUsageRecord
+
+@Dao
+interface AiReadAloudUsageRecordDao {
+
+    @Query(
+        """
+        SELECT * FROM ai_read_aloud_usage_records
+        WHERE (:type = '' OR type = :type)
+          AND (:bookUrl = '' OR bookUrl = :bookUrl)
+        ORDER BY createdAt DESC, id DESC
+        LIMIT :limit
+        """
+    )
+    fun list(type: String = "", bookUrl: String = "", limit: Int = 1000): List<AiReadAloudUsageRecord>
+
+    @Query("SELECT * FROM ai_read_aloud_usage_records WHERE id IN (:ids)")
+    fun records(ids: List<Long>): List<AiReadAloudUsageRecord>
+
+    @Insert
+    fun insert(record: AiReadAloudUsageRecord): Long
+
+    @Query("DELETE FROM ai_read_aloud_usage_records WHERE id = :id")
+    fun delete(id: Long)
+
+    @Query("DELETE FROM ai_read_aloud_usage_records WHERE id IN (:ids)")
+    fun deleteByIds(ids: List<Long>)
+
+    @Query("DELETE FROM ai_read_aloud_usage_records")
+    fun clear()
+}

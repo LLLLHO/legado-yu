@@ -1,1 +1,500 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdAoKZGF0YSBjbGFzcyBBaVJlc29sdmVkVG9vbCgKICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICB2YWwgZGVmaW5pdGlvbjogSlNPTk9iamVjdCwKICAgIHZhbCBleGVjdXRlOiBzdXNwZW5kIChKU09OT2JqZWN0PykgLT4gU3RyaW5nCikKCm9iamVjdCBBaVRvb2xSZWdpc3RyeSB7CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgVE9PTF9TRVRUSU5HU19WRVJTSU9OID0gMTYKICAgIHByaXZhdGUgdmFsIHZlcnNpb24yQWRkZWREZWZhdWx0VG9vbHMgPSBzZXRPZigKICAgICAgICAibGlzdF9zcGVlY2hfY2F0YWxvZ3MiLAogICAgICAgICJhc3NpZ25fY2hhcmFjdGVyX3NwZWVjaF9yb3V0ZSIsCiAgICAgICAgImJhdGNoX2Fzc2lnbl9jaGFyYWN0ZXJfc3BlZWNoX3JvdXRlcyIsCiAgICAgICAgImNsZWFyX2NoYXJhY3Rlcl9zcGVlY2hfcm91dGVzIgogICAgKQogICAgcHJpdmF0ZSB2YWwgdmVyc2lvbjNBZGRlZERlZmF1bHRUb29scyA9IHNldE9mKAogICAgICAgICJsaXN0X3JlYWRfYWxvdWRfYmdtX2NhdGFsb2ciLAogICAgICAgICJhc3NpZ25fcmVhZF9hbG91ZF9iZ21fcmFuZ2VzIgogICAgKQogICAgcHJpdmF0ZSB2YWwgdmVyc2lvbjRBZGRlZERlZmF1bHRUb29scyA9IHNldE9mKAogICAgICAgICJsaXN0X3NwZWVjaF92b2ljZV9ncm91cHMiLAogICAgICAgICJ1cHNlcnRfc3BlZWNoX3ZvaWNlX2dyb3VwIiwKICAgICAgICAiZGVsZXRlX3NwZWVjaF92b2ljZV9ncm91cCIKICAgICkKICAgIHByaXZhdGUgdmFsIHZlcnNpb241QWRkZWREZWZhdWx0VG9vbHMgPSBzZXRPZigKICAgICAgICAibGlzdF93b3JsZF9ib29rcyIsCiAgICAgICAgInVwc2VydF93b3JsZF9ib29rIiwKICAgICAgICAiZGVsZXRlX3dvcmxkX2Jvb2siLAogICAgICAgICJ1cHNlcnRfd29ybGRfYm9va19lbnRyeSIsCiAgICAgICAgImRlbGV0ZV93b3JsZF9ib29rX2VudHJ5IgogICAgKQogICAgcHJpdmF0ZSB2YWwgdmVyc2lvbjZBZGRlZERlZmF1bHRUb29scyA9IHNldE9mKAogICAgICAgICJsaXN0X3dvcmxkX2Jvb2tfYmluZGluZ3MiLAogICAgICAgICJ1cHNlcnRfd29ybGRfYm9va19iaW5kaW5nIiwKICAgICAgICAiZGVsZXRlX3dvcmxkX2Jvb2tfYmluZGluZyIKICAgICkKICAgIHByaXZhdGUgdmFsIHZlcnNpb243QWRkZWREZWZhdWx0VG9vbHMgPSBzZXRPZigKICAgICAgICAiaW1wb3J0X3dvcmxkX2Jvb2tfanNvbiIsCiAgICAgICAgImV4cG9ydF93b3JsZF9ib29rX2pzb24iCiAgICApCiAgICBwcml2YXRlIHZhbCB2ZXJzaW9uOEFkZGVkRGVmYXVsdFRvb2xzID0gc2V0T2YoCiAgICAgICAgInNlYXJjaF9ib29rX2NoYXB0ZXJfY29udGVudCIKICAgICkKICAgIHByaXZhdGUgdmFsIHZlcnNpb245QWRkZWREZWZhdWx0VG9vbHMgPSBzZXRPZigKICAgICAgICAiYmF0Y2hfbWFuYWdlX3NwZWVjaF92b2ljZV9ncm91cHMiCiAgICApCiAgICBwcml2YXRlIHZhbCB2ZXJzaW9uMTBBZGRlZERlZmF1bHRUb29scyA9IHNldE9mKAogICAgICAgICJ3b3Jrc3BhY2VfbGlzdF9maWxlcyIsCiAgICAgICAgIndvcmtzcGFjZV9yZWFkX2ZpbGUiLAogICAgICAgICJ3b3Jrc3BhY2Vfd3JpdGVfZmlsZSIsCiAgICAgICAgIndvcmtzcGFjZV9lZGl0X2ZpbGUiLAogICAgICAgICJ3b3Jrc3BhY2VfZGVsZXRlX2ZpbGUiLAogICAgICAgICJ3b3Jrc3BhY2VfbGlzdF9iYWNrdXBzIiwKICAgICAgICAid29ya3NwYWNlX3Jlc3RvcmVfYmFja3VwIiwKICAgICAgICAid29ya3NwYWNlX2ltcG9ydF9ib29rX3NvdXJjZSIsCiAgICAgICAgIndvcmtzcGFjZV9jcmVhdGVfYm9va19zb3VyY2VfZmlsZSIsCiAgICAgICAgIndvcmtzcGFjZV9kZWJ1Z19ib29rX3NvdXJjZSIsCiAgICAgICAgIndvcmtzcGFjZV9hcHBseV9ib29rX3NvdXJjZSIKICAgICkKICAgIHByaXZhdGUgdmFsIHZlcnNpb24xMUFkZGVkRGVmYXVsdFRvb2xzID0gc2V0T2YoCiAgICAgICAgIndvcmtzcGFjZV9yZWFkX21hdGNoZXMiLAogICAgICAgICJ3b3Jrc3BhY2Vfc2VhcmNoX2ZpbGVzIiwKICAgICAgICAid29ya3NwYWNlX3NhdmVfaW5wdXRfZmlsZSIKICAgICkKICAgIHByaXZhdGUgdmFsIHZlcnNpb24xMlJlbW92ZWREZWZhdWx0VG9vbHMgPSBzZXRPZigKICAgICAgICAiY3JlYXRlX2Jvb2tfc291cmNlIiwKICAgICAgICAidXBkYXRlX2Jvb2tfc291cmNlIgogICAgKQogICAgcHJpdmF0ZSB2YWwgdmVyc2lvbjEzQWRkZWREZWZhdWx0VG9vbHMgPSBzZXRPZigKICAgICAgICAid29ya3NwYWNlX2NyZWF0ZV9iYWNrdXAiCiAgICApCiAgICBwcml2YXRlIHZhbCB2ZXJzaW9uMTRBZGRlZERlZmF1bHRUb29scyA9IHNldE9mKAogICAgICAgICJ3b3Jrc3BhY2VfcmVwbGFjZV90ZXh0IiwKICAgICAgICAid29ya3NwYWNlX3JlcGxhY2VfcmVnZXgiLAogICAgICAgICJ3b3Jrc3BhY2VfZWRpdF9saW5lcyIsCiAgICAgICAgIndvcmtzcGFjZV9pbnNlcnRfdGV4dCIKICAgICkKICAgIHByaXZhdGUgdmFsIHZlcnNpb24xNUFkZGVkRGVmYXVsdFRvb2xzID0gc2V0T2YoCiAgICAgICAgIndvcmtzcGFjZV9yZWFkX2xpbmVzIiwKICAgICAgICAid29ya3NwYWNlX2RpZmZfZmlsZSIKICAgICkKCiAgICB2YWwgY2hhcmFjdGVyQ29tcGFuaW9uVG9vbE5hbWVzID0gc2V0T2YoCiAgICAgICAgInF1ZXJ5X2Jvb2tzaGVsZiIsCiAgICAgICAgImdldF9ib29rc2hlbGZfYm9va19pbmZvIiwKICAgICAgICAibGlzdF9ib29rX2NoYXB0ZXJzIiwKICAgICAgICAic2VhcmNoX2Jvb2tfY2hhcHRlcl9jb250ZW50IiwKICAgICAgICAicmVhZF9ib29rX2NoYXB0ZXJfY29udGVudCIsCiAgICAgICAgImdlbmVyYXRlX2ltYWdlIgogICAgKQoKICAgIHZhbCByZWFkU2FmZVRvb2xOYW1lcyA9IHNldE9mKAogICAgICAgICJxdWVyeV9ib29rc2hlbGYiLAogICAgICAgICJnZXRfYm9va3NoZWxmX2Jvb2tfaW5mbyIsCiAgICAgICAgImxpc3RfYm9va19jaGFwdGVycyIsCiAgICAgICAgInNlYXJjaF9ib29rX2NoYXB0ZXJfY29udGVudCIsCiAgICAgICAgInJlYWRfYm9va19jaGFwdGVyX2NvbnRlbnQiLAogICAgICAgICJxdWVyeV9yZWFkX3JlY29yZHMiLAogICAgICAgICJnZW5lcmF0ZV9pbWFnZSIsCiAgICAgICAgImxpc3RfYm9va19jaGFyYWN0ZXJzIiwKICAgICAgICAidXBzZXJ0X2Jvb2tfY2hhcmFjdGVyIiwKICAgICAgICAibGlzdF9ib29rX2NoYXJhY3Rlcl9yZWxhdGlvbnMiLAogICAgICAgICJ1cHNlcnRfYm9va19jaGFyYWN0ZXJfcmVsYXRpb24iLAogICAgICAgICJsaXN0X2FpX2dhbGxlcnlfaW1hZ2VzIiwKICAgICAgICAic2V0X2Jvb2tfY2hhcmFjdGVyX2F2YXRhcl9mcm9tX2dhbGxlcnkiLAogICAgICAgICJnZW5lcmF0ZV9ib29rX2NoYXJhY3Rlcl9hdmF0YXIiLAogICAgICAgICJsaXN0X3NwZWVjaF9jYXRhbG9ncyIsCiAgICAgICAgImFzc2lnbl9jaGFyYWN0ZXJfc3BlZWNoX3JvdXRlIiwKICAgICAgICAiYmF0Y2hfYXNzaWduX2NoYXJhY3Rlcl9zcGVlY2hfcm91dGVzIiwKICAgICAgICAibGlzdF9zcGVlY2hfdm9pY2VfZ3JvdXBzIiwKICAgICAgICAibGlzdF9yZWFkX2Fsb3VkX2JnbV9jYXRhbG9nIiwKICAgICAgICAiYXNzaWduX3JlYWRfYWxvdWRfYmdtX3JhbmdlcyIsCiAgICAgICAgImxpc3Rfd29ybGRfYm9va3MiLAogICAgICAgICJsaXN0X3dvcmxkX2Jvb2tfYmluZGluZ3MiLAogICAgICAgICJnZXRfYXBwX3NldHRpbmdzIiwKICAgICAgICAid29ya3NwYWNlX2xpc3RfZmlsZXMiLAogICAgICAgICJ3b3Jrc3BhY2VfcmVhZF9maWxlIiwKICAgICAgICAid29ya3NwYWNlX3JlYWRfbGluZXMiLAogICAgICAgICJ3b3Jrc3BhY2VfcmVhZF9tYXRjaGVzIiwKICAgICAgICAid29ya3NwYWNlX3NlYXJjaF9maWxlcyIsCiAgICAgICAgIndvcmtzcGFjZV9saXN0X2JhY2t1cHMiLAogICAgICAgICJ3b3Jrc3BhY2VfZGlmZl9maWxlIiwKICAgICAgICAid29ya3NwYWNlX2ltcG9ydF9ib29rX3NvdXJjZSIsCiAgICAgICAgIndvcmtzcGFjZV9kZWJ1Z19ib29rX3NvdXJjZSIKICAgICkKCiAgICBkYXRhIGNsYXNzIFRvb2xNZXRhKAogICAgICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICAgICAgdmFsIGxhYmVsOiBTdHJpbmcsCiAgICAgICAgdmFsIGdyb3VwOiBTdHJpbmcKICAgICkKCiAgICB2YWwgZGVmYXVsdEVuYWJsZWRUb29scyA9IHNldE9mKAogICAgICAgICJxdWVyeV9ib29rc2hlbGYiLAogICAgICAgICJnZXRfYm9va3NoZWxmX2Jvb2tfaW5mbyIsCiAgICAgICAgIm1hbmFnZV9ib29rc2hlbGZfZ3JvdXAiLAogICAgICAgICJtYW5hZ2VfYm9va3NoZWxmX3RhZyIsCiAgICAgICAgInNldF9ib29rc2hlbGZfYm9va19ncm91cCIsCiAgICAgICAgInNldF9ib29rc2hlbGZfYm9va190YWdzIiwKICAgICAgICAibGlzdF9ib29rX2NoYXB0ZXJzIiwKICAgICAgICAic2VhcmNoX2Jvb2tfY2hhcHRlcl9jb250ZW50IiwKICAgICAgICAicmVhZF9ib29rX2NoYXB0ZXJfY29udGVudCIsCiAgICAgICAgInF1ZXJ5X3JlYWRfcmVjb3JkcyIsCiAgICAgICAgImxpc3RfYm9va19zb3VyY2VzIiwKICAgICAgICAic2VhcmNoX2Jvb2tfc291cmNlIiwKICAgICAgICAic2VhcmNoX3dlYl90YXZpbHkiLAogICAgICAgICJnZXRfYm9va19zb3VyY2UiLAogICAgICAgICJmZXRjaF9zb3VyY2VfaHRtbCIsCiAgICAgICAgImRlYnVnX2Jvb2tfc291cmNlIiwKICAgICAgICAicmVhZGluZ19hamF4IiwKICAgICAgICAicmVhZGluZ193ZWJ2aWV3IiwKICAgICAgICAiY2FwdHVyZV93ZWJfcmVxdWVzdHMiLAogICAgICAgICJnZW5lcmF0ZV9pbWFnZSIsCiAgICAgICAgImxpc3RfYm9va19jaGFyYWN0ZXJzIiwKICAgICAgICAidXBzZXJ0X2Jvb2tfY2hhcmFjdGVyIiwKICAgICAgICAiZGVsZXRlX2Jvb2tfY2hhcmFjdGVyIiwKICAgICAgICAibGlzdF9ib29rX2NoYXJhY3Rlcl9yZWxhdGlvbnMiLAogICAgICAgICJ1cHNlcnRfYm9va19jaGFyYWN0ZXJfcmVsYXRpb24iLAogICAgICAgICJkZWxldGVfYm9va19jaGFyYWN0ZXJfcmVsYXRpb24iLAogICAgICAgICJsaXN0X2FpX2dhbGxlcnlfaW1hZ2VzIiwKICAgICAgICAic2V0X2Jvb2tfY2hhcmFjdGVyX2F2YXRhcl9mcm9tX2dhbGxlcnkiLAogICAgICAgICJnZW5lcmF0ZV9ib29rX2NoYXJhY3Rlcl9hdmF0YXIiLAogICAgICAgICJsaXN0X3NwZWVjaF9jYXRhbG9ncyIsCiAgICAgICAgImFzc2lnbl9jaGFyYWN0ZXJfc3BlZWNoX3JvdXRlIiwKICAgICAgICAiYmF0Y2hfYXNzaWduX2NoYXJhY3Rlcl9zcGVlY2hfcm91dGVzIiwKICAgICAgICAiY2xlYXJfY2hhcmFjdGVyX3NwZWVjaF9yb3V0ZXMiLAogICAgICAgICJsaXN0X3NwZWVjaF92b2ljZV9ncm91cHMiLAogICAgICAgICJ1cHNlcnRfc3BlZWNoX3ZvaWNlX2dyb3VwIiwKICAgICAgICAiZGVsZXRlX3NwZWVjaF92b2ljZV9ncm91cCIsCiAgICAgICAgImJhdGNoX21hbmFnZV9zcGVlY2hfdm9pY2VfZ3JvdXBzIiwKICAgICAgICAibGlzdF9yZWFkX2Fsb3VkX2JnbV9jYXRhbG9nIiwKICAgICAgICAiYXNzaWduX3JlYWRfYWxvdWRfYmdtX3JhbmdlcyIsCiAgICAgICAgImxpc3Rfd29ybGRfYm9va3MiLAogICAgICAgICJ1cHNlcnRfd29ybGRfYm9vayIsCiAgICAgICAgImRlbGV0ZV93b3JsZF9ib29rIiwKICAgICAgICAidXBzZXJ0X3dvcmxkX2Jvb2tfZW50cnkiLAogICAgICAgICJkZWxldGVfd29ybGRfYm9va19lbnRyeSIsCiAgICAgICAgImxpc3Rfd29ybGRfYm9va19iaW5kaW5ncyIsCiAgICAgICAgInVwc2VydF93b3JsZF9ib29rX2JpbmRpbmciLAogICAgICAgICJkZWxldGVfd29ybGRfYm9va19iaW5kaW5nIiwKICAgICAgICAiaW1wb3J0X3dvcmxkX2Jvb2tfanNvbiIsCiAgICAgICAgImV4cG9ydF93b3JsZF9ib29rX2pzb24iLAogICAgICAgICJnZXRfYXBwX3NldHRpbmdzIiwKICAgICAgICAic2V0X2FwcF9zZXR0aW5nIiwKICAgICAgICAic2V0X2FwcF9zZXR0aW5nc19iYXRjaCIsCiAgICAgICAgIndvcmtzcGFjZV9saXN0X2ZpbGVzIiwKICAgICAgICAid29ya3NwYWNlX3JlYWRfZmlsZSIsCiAgICAgICAgIndvcmtzcGFjZV9yZWFkX2xpbmVzIiwKICAgICAgICAid29ya3NwYWNlX3JlYWRfbWF0Y2hlcyIsCiAgICAgICAgIndvcmtzcGFjZV9zZWFyY2hfZmlsZXMiLAogICAgICAgICJ3b3Jrc3BhY2Vfc2F2ZV9pbnB1dF9maWxlIiwKICAgICAgICAid29ya3NwYWNlX3dyaXRlX2ZpbGUiLAogICAgICAgICJ3b3Jrc3BhY2VfZWRpdF9maWxlIiwKICAgICAgICAid29ya3NwYWNlX3JlcGxhY2VfdGV4dCIsCiAgICAgICAgIndvcmtzcGFjZV9yZXBsYWNlX3JlZ2V4IiwKICAgICAgICAid29ya3NwYWNlX2VkaXRfbGluZXMiLAogICAgICAgICJ3b3Jrc3BhY2VfaW5zZXJ0X3RleHQiLAogICAgICAgICJ3b3Jrc3BhY2VfZGlmZl9maWxlIiwKICAgICAgICAid29ya3NwYWNlX2RlbGV0ZV9maWxlIiwKICAgICAgICAid29ya3NwYWNlX2xpc3RfYmFja3VwcyIsCiAgICAgICAgIndvcmtzcGFjZV9jcmVhdGVfYmFja3VwIiwKICAgICAgICAid29ya3NwYWNlX3Jlc3RvcmVfYmFja3VwIiwKICAgICAgICAid29ya3NwYWNlX2ltcG9ydF9ib29rX3NvdXJjZSIsCiAgICAgICAgIndvcmtzcGFjZV9jcmVhdGVfYm9va19zb3VyY2VfZmlsZSIsCiAgICAgICAgIndvcmtzcGFjZV9kZWJ1Z19ib29rX3NvdXJjZSIsCiAgICAgICAgIndvcmtzcGFjZV9hcHBseV9ib29rX3NvdXJjZSIKICAgICkKCiAgICBwcml2YXRlIHZhbCBuYXRpdmVUb29sTGFiZWxzID0gbWFwT2YoCiAgICAgICAgInF1ZXJ5X2Jvb2tzaGVsZiIgdG8gIuafpeivouS5puaetuS5puexjSIsCiAgICAgICAgImdldF9ib29rc2hlbGZfYm9va19pbmZvIiB0byAi6K+75Y+W5Lmm57GN6K+m5oOFIiwKICAgICAgICAibWFuYWdlX2Jvb2tzaGVsZl9ncm91cCIgdG8gIueuoeeQhuS5puaetuWIhue7hCIsCiAgICAgICAgIm1hbmFnZV9ib29rc2hlbGZfdGFnIiB0byAi566h55CG5Lmm5p625qCH562+IiwKICAgICAgICAic2V0X2Jvb2tzaGVsZl9ib29rX2dyb3VwIiB0byAi6K6+572u5Lmm57GN5YiG57uEIiwKICAgICAgICAic2V0X2Jvb2tzaGVsZl9ib29rX3RhZ3MiIHRvICLorr7nva7kuabnsY3moIfnrb4iLAogICAgICAgICJxdWVyeV9yZWFkX3JlY29yZHMiIHRvICLmn6Xor6LpmIXor7vorrDlvZUiLAogICAgICAgICJsaXN0X2Jvb2tfY2hhcHRlcnMiIHRvICLor7vlj5bnq6DoioLnm67lvZUiLAogICAgICAgICJzZWFyY2hfYm9va19jaGFwdGVyX2NvbnRlbnQiIHRvICLmkJzntKLnq6DoioLmraPmlociLAogICAgICAgICJyZWFkX2Jvb2tfY2hhcHRlcl9jb250ZW50IiB0byAi6K+75Y+W56ug6IqC5q2j5paHIiwKICAgICAgICAibGlzdF9ib29rX3NvdXJjZXMiIHRvICLliJflh7rkuabmupAiLAogICAgICAgICJzZWFyY2hfYm9va19zb3VyY2UiIHRvICLmkJzntKLkuabmupDlhoXlrrkiLAogICAgICAgICJjcmVhdGVfYm9va19zb3VyY2UiIHRvICLliJvlu7rkuabmupAiLAogICAgICAgICJnZXRfYm9va19zb3VyY2UiIHRvICLor7vlj5bkuabmupDor6bmg4UiLAogICAgICAgICJ1cGRhdGVfYm9va19zb3VyY2UiIHRvICLmm7TmlrDkuabmupAiLAogICAgICAgICJmZXRjaF9zb3VyY2VfaHRtbCIgdG8gIuaKk+WPlue9kemhtea6kOeggSIsCiAgICAgICAgImRlYnVnX2Jvb2tfc291cmNlIiB0byAi6LCD6K+V5Lmm5rqQ6KeE5YiZIiwKICAgICAgICAicmVhZGluZ19hamF4IiB0byAi6ZiF6K+7572R57uc6K+35rGCIiwKICAgICAgICAicmVhZGluZ193ZWJ2aWV3IiB0byAi6ZiF6K+7IFdlYlZpZXciLAogICAgICAgICJjYXB0dXJlX3dlYl9yZXF1ZXN0cyIgdG8gIuaKk+WMhee9kee7nOivt+axgiIsCiAgICAgICAgInNlYXJjaF93ZWJfdGF2aWx5IiB0byAi6IGU572R5pCc57SiIiwKICAgICAgICAiZ2VuZXJhdGVfaW1hZ2UiIHRvICLnlJ/miJDlm77niYciLAogICAgICAgICJsaXN0X2Jvb2tfY2hhcmFjdGVycyIgdG8gIuivu+WPluinkuiJsui1hOaWmSIsCiAgICAgICAgInVwc2VydF9ib29rX2NoYXJhY3RlciIgdG8gIuaWsOWinuaIluabtOaWsOinkuiJsiIsCiAgICAgICAgImRlbGV0ZV9ib29rX2NoYXJhY3RlciIgdG8gIuWIoOmZpOinkuiJsiIsCiAgICAgICAgImxpc3RfYm9va19jaGFyYWN0ZXJfcmVsYXRpb25zIiB0byAi6K+75Y+W6KeS6Imy5YWz57O7572RIiwKICAgICAgICAidXBzZXJ0X2Jvb2tfY2hhcmFjdGVyX3JlbGF0aW9uIiB0byAi5paw5aKe5oiW5pu05paw6KeS6Imy5YWz57O7IiwKICAgICAgICAiZGVsZXRlX2Jvb2tfY2hhcmFjdGVyX3JlbGF0aW9uIiB0byAi5Yig6Zmk6KeS6Imy5YWz57O7IiwKICAgICAgICAibGlzdF9haV9nYWxsZXJ5X2ltYWdlcyIgdG8gIuivu+WPliBBSSDlm77niYflupMiLAogICAgICAgICJzZXRfYm9va19jaGFyYWN0ZXJfYXZhdGFyX2Zyb21fZ2FsbGVyeSIgdG8gIuiuvue9ruinkuiJsuWbvuW6k+WktOWDjyIsCiAgICAgICAgImdlbmVyYXRlX2Jvb2tfY2hhcmFjdGVyX2F2YXRhciIgdG8gIueUn+aIkOinkuiJsuWktOWDjyIsCiAgICAgICAgImxpc3Rfc3BlZWNoX2NhdGFsb2dzIiB0byAi6K+75Y+W6YWN6Z+z55uu5b2VIiwKICAgICAgICAiYXNzaWduX2NoYXJhY3Rlcl9zcGVlY2hfcm91dGUiIHRvICLorr7nva7op5LoibLphY3pn7MiLAogICAgICAgICJiYXRjaF9hc3NpZ25fY2hhcmFjdGVyX3NwZWVjaF9yb3V0ZXMiIHRvICLmibnph4/liIbphY3op5LoibLphY3pn7MiLAogICAgICAgICJjbGVhcl9jaGFyYWN0ZXJfc3BlZWNoX3JvdXRlcyIgdG8gIua4heepuuinkuiJsumFjemfsyIsCiAgICAgICAgImxpc3Rfc3BlZWNoX3ZvaWNlX2dyb3VwcyIgdG8gIuivu+WPluWPkeiogOS6uuWIhue7hCIsCiAgICAgICAgInVwc2VydF9zcGVlY2hfdm9pY2VfZ3JvdXAiIHRvICLmlrDlop7miJbmm7TmlrDlj5HoqIDkurrliIbnu4QiLAogICAgICAgICJkZWxldGVfc3BlZWNoX3ZvaWNlX2dyb3VwIiB0byAi5Yig6Zmk5Y+R6KiA5Lq65YiG57uEIiwKICAgICAgICAibGlzdF9yZWFkX2Fsb3VkX2JnbV9jYXRhbG9nIiB0byAi6K+75Y+W5pyX6K+76YWN5LmQ5puy5bqTIiwKICAgICAgICAiYXNzaWduX3JlYWRfYWxvdWRfYmdtX3JhbmdlcyIgdG8gIuWIhumFjeacl+ivu+mFjeS5kOiMg+WbtCIsCiAgICAgICAgImxpc3Rfd29ybGRfYm9va3MiIHRvICLor7vlj5bkuJbnlYzkuaYiLAogICAgICAgICJ1cHNlcnRfd29ybGRfYm9vayIgdG8gIuaWsOWinuaIluabtOaWsOS4lueVjOS5piIsCiAgICAgICAgImRlbGV0ZV93b3JsZF9ib29rIiB0byAi5Yig6Zmk5LiW55WM5LmmIiwKICAgICAgICAidXBzZXJ0X3dvcmxkX2Jvb2tfZW50cnkiIHRvICLmlrDlop7miJbmm7TmlrDkuJbnlYzkuabmnaHnm64iLAogICAgICAgICJkZWxldGVfd29ybGRfYm9va19lbnRyeSIgdG8gIuWIoOmZpOS4lueVjOS5puadoeebriIsCiAgICAgICAgImxpc3Rfd29ybGRfYm9va19iaW5kaW5ncyIgdG8gIuivu+WPluS4lueVjOS5puWQr+eUqCIsCiAgICAgICAgInVwc2VydF93b3JsZF9ib29rX2JpbmRpbmciIHRvICLlkK/nlKjkuJbnlYzkuaYiLAogICAgICAgICJkZWxldGVfd29ybGRfYm9va19iaW5kaW5nIiB0byAi56e76Zmk5LiW55WM5Lmm5ZCv55SoIiwKICAgICAgICAiaW1wb3J0X3dvcmxkX2Jvb2tfanNvbiIgdG8gIuWvvOWFpeS4lueVjOS5piBKU09OIiwKICAgICAgICAiZXhwb3J0X3dvcmxkX2Jvb2tfanNvbiIgdG8gIuWvvOWHuuS4lueVjOS5piBKU09OIiwKICAgICAgICAiZ2V0X2FwcF9zZXR0aW5ncyIgdG8gIuivu+WPluW6lOeUqOiuvue9riIsCiAgICAgICAgInNldF9hcHBfc2V0dGluZyIgdG8gIuS/ruaUueW6lOeUqOiuvue9riIsCiAgICAgICAgInNldF9hcHBfc2V0dGluZ3NfYmF0Y2giIHRvICLmibnph4/kv67mlLnorr7nva4iLAogICAgICAgICJ3b3Jrc3BhY2VfbGlzdF9maWxlcyIgdG8gIuW3peS9nOWMuu+8muWIl+WHuuaWh+S7tiIsCiAgICAgICAgIndvcmtzcGFjZV9yZWFkX2ZpbGUiIHRvICLlt6XkvZzljLrvvJror7vlj5bmlofku7YiLAogICAgICAgICJ3b3Jrc3BhY2VfcmVhZF9saW5lcyIgdG8gIuW3peS9nOWMuu+8muaMieihjOivu+WPliIsCiAgICAgICAgIndvcmtzcGFjZV9yZWFkX21hdGNoZXMiIHRvICLlt6XkvZzljLrvvJrmraPliJnor7vlj5YiLAogICAgICAgICJ3b3Jrc3BhY2Vfc2VhcmNoX2ZpbGVzIiB0byAi5bel5L2c5Yy677ya5q2j5YiZ5pCc57SiIiwKICAgICAgICAid29ya3NwYWNlX3NhdmVfaW5wdXRfZmlsZSIgdG8gIuW3peS9nOWMuu+8muS/neWtmOi+k+WFpeS4uuaWh+S7tiIsCiAgICAgICAgIndvcmtzcGFjZV93cml0ZV9maWxlIiB0byAi5bel5L2c5Yy677ya5YaZ5YWl5paH5Lu2IiwKICAgICAgICAid29ya3NwYWNlX2VkaXRfZmlsZSIgdG8gIuW3peS9nOWMuu+8mue8lui+keaWh+S7tiIsCiAgICAgICAgIndvcmtzcGFjZV9yZXBsYWNlX3RleHQiIHRvICLlt6XkvZzljLrvvJrnsr7noa7mm7/mjaIiLAogICAgICAgICJ3b3Jrc3BhY2VfcmVwbGFjZV9yZWdleCIgdG8gIuW3peS9nOWMuu+8muato+WImeabv+aNoiIsCiAgICAgICAgIndvcmtzcGFjZV9lZGl0X2xpbmVzIiB0byAi5bel5L2c5Yy677ya6KGM5Y+357yW6L6RIiwKICAgICAgICAid29ya3NwYWNlX2luc2VydF90ZXh0IiB0byAi5bel5L2c5Yy677ya5o+S5YWl5paH5pysIiwKICAgICAgICAid29ya3NwYWNlX2RpZmZfZmlsZSIgdG8gIuW3peS9nOWMuu+8muafpeeci+W3ruW8giIsCiAgICAgICAgIndvcmtzcGFjZV9kZWxldGVfZmlsZSIgdG8gIuW3peS9nOWMuu+8muWIoOmZpOaWh+S7tiIsCiAgICAgICAgIndvcmtzcGFjZV9saXN0X2JhY2t1cHMiIHRvICLlt6XkvZzljLrvvJrliJflh7rlpIfku70iLAogICAgICAgICJ3b3Jrc3BhY2VfY3JlYXRlX2JhY2t1cCIgdG8gIuW3peS9nOWMuu+8muWIm+W7uuWkh+S7vSIsCiAgICAgICAgIndvcmtzcGFjZV9yZXN0b3JlX2JhY2t1cCIgdG8gIuW3peS9nOWMuu+8muaBouWkjeWkh+S7vSIsCiAgICAgICAgIndvcmtzcGFjZV9pbXBvcnRfYm9va19zb3VyY2UiIHRvICLlt6XkvZzljLrvvJrlr7zlhaXkuabmupAiLAogICAgICAgICJ3b3Jrc3BhY2VfY3JlYXRlX2Jvb2tfc291cmNlX2ZpbGUiIHRvICLlt6XkvZzljLrvvJrliJvlu7rkuabmupDmlofku7YiLAogICAgICAgICJ3b3Jrc3BhY2VfZGVidWdfYm9va19zb3VyY2UiIHRvICLlt6XkvZzljLrvvJrosIPor5XkuabmupAiLAogICAgICAgICJ3b3Jrc3BhY2VfYXBwbHlfYm9va19zb3VyY2UiIHRvICLlt6XkvZzljLrvvJrlupTnlKjkuabmupAiCiAgICApCgogICAgcHJpdmF0ZSB2YWwgbmF0aXZlVG9vbEdyb3VwcyA9IG1hcE9mKAogICAgICAgICJxdWVyeV9ib29rc2hlbGYiIHRvICLkuabmnrYiLAogICAgICAgICJnZXRfYm9va3NoZWxmX2Jvb2tfaW5mbyIgdG8gIuS5puaetiIsCiAgICAgICAgIm1hbmFnZV9ib29rc2hlbGZfZ3JvdXAiIHRvICLkuabmnrYiLAogICAgICAgICJtYW5hZ2VfYm9va3NoZWxmX3RhZyIgdG8gIuS5puaetiIsCiAgICAgICAgInNldF9ib29rc2hlbGZfYm9va19ncm91cCIgdG8gIuS5puaetiIsCiAgICAgICAgInNldF9ib29rc2hlbGZfYm9va190YWdzIiB0byAi5Lmm5p62IiwKICAgICAgICAicXVlcnlfcmVhZF9yZWNvcmRzIiB0byAi5Lmm5p62IiwKICAgICAgICAibGlzdF9ib29rX2NoYXB0ZXJzIiB0byAi6ZiF6K+7IiwKICAgICAgICAic2VhcmNoX2Jvb2tfY2hhcHRlcl9jb250ZW50IiB0byAi6ZiF6K+7IiwKICAgICAgICAicmVhZF9ib29rX2NoYXB0ZXJfY29udGVudCIgdG8gIumYheivuyIsCiAgICAgICAgImxpc3RfYm9va19zb3VyY2VzIiB0byAi5Lmm5rqQIiwKICAgICAgICAic2VhcmNoX2Jvb2tfc291cmNlIiB0byAi5Lmm5rqQIiwKICAgICAgICAiY3JlYXRlX2Jvb2tfc291cmNlIiB0byAi5Lmm5rqQIiwKICAgICAgICAiZ2V0X2Jvb2tfc291cmNlIiB0byAi5Lmm5rqQIiwKICAgICAgICAidXBkYXRlX2Jvb2tfc291cmNlIiB0byAi5Lmm5rqQIiwKICAgICAgICAiZmV0Y2hfc291cmNlX2h0bWwiIHRvICLkuabmupAiLAogICAgICAgICJkZWJ1Z19ib29rX3NvdXJjZSIgdG8gIuS5pua6kCIsCiAgICAgICAgInJlYWRpbmdfYWpheCIgdG8gIumYheivu+e9kee7nCIsCiAgICAgICAgInJlYWRpbmdfd2VidmlldyIgdG8gIumYheivu+e9kee7nCIsCiAgICAgICAgImNhcHR1cmVfd2ViX3JlcXVlc3RzIiB0byAi6ZiF6K+7572R57ucIiwKICAgICAgICAic2VhcmNoX3dlYl90YXZpbHkiIHRvICLogZTnvZHmkJzntKIiLAogICAgICAgICJnZW5lcmF0ZV9pbWFnZSIgdG8gIkFJIOeUn+WbviIsCiAgICAgICAgImxpc3RfYm9va19jaGFyYWN0ZXJzIiB0byAi6KeS6Imy6LWE5paZIiwKICAgICAgICAidXBzZXJ0X2Jvb2tfY2hhcmFjdGVyIiB0byAi6KeS6Imy6LWE5paZIiwKICAgICAgICAiZGVsZXRlX2Jvb2tfY2hhcmFjdGVyIiB0byAi6KeS6Imy6LWE5paZIiwKICAgICAgICAibGlzdF9ib29rX2NoYXJhY3Rlcl9yZWxhdGlvbnMiIHRvICLop5LoibLotYTmlpkiLAogICAgICAgICJ1cHNlcnRfYm9va19jaGFyYWN0ZXJfcmVsYXRpb24iIHRvICLop5LoibLotYTmlpkiLAogICAgICAgICJkZWxldGVfYm9va19jaGFyYWN0ZXJfcmVsYXRpb24iIHRvICLop5LoibLotYTmlpkiLAogICAgICAgICJsaXN0X2FpX2dhbGxlcnlfaW1hZ2VzIiB0byAiQUkg5Zu+54mH5bqTIiwKICAgICAgICAic2V0X2Jvb2tfY2hhcmFjdGVyX2F2YXRhcl9mcm9tX2dhbGxlcnkiIHRvICLop5LoibLotYTmlpkiLAogICAgICAgICJnZW5lcmF0ZV9ib29rX2NoYXJhY3Rlcl9hdmF0YXIiIHRvICLop5LoibLotYTmlpkiLAogICAgICAgICJsaXN0X3NwZWVjaF9jYXRhbG9ncyIgdG8gIuinkuiJsumFjemfsyIsCiAgICAgICAgImFzc2lnbl9jaGFyYWN0ZXJfc3BlZWNoX3JvdXRlIiB0byAi6KeS6Imy6YWN6Z+zIiwKICAgICAgICAiYmF0Y2hfYXNzaWduX2NoYXJhY3Rlcl9zcGVlY2hfcm91dGVzIiB0byAi6KeS6Imy6YWN6Z+zIiwKICAgICAgICAiY2xlYXJfY2hhcmFjdGVyX3NwZWVjaF9yb3V0ZXMiIHRvICLop5LoibLphY3pn7MiLAogICAgICAgICJsaXN0X3NwZWVjaF92b2ljZV9ncm91cHMiIHRvICLop5LoibLphY3pn7MiLAogICAgICAgICJ1cHNlcnRfc3BlZWNoX3ZvaWNlX2dyb3VwIiB0byAi6KeS6Imy6YWN6Z+zIiwKICAgICAgICAiZGVsZXRlX3NwZWVjaF92b2ljZV9ncm91cCIgdG8gIuinkuiJsumFjemfsyIsCiAgICAgICAgImxpc3RfcmVhZF9hbG91ZF9iZ21fY2F0YWxvZyIgdG8gIuaZuuiDvemFjeS5kCIsCiAgICAgICAgImFzc2lnbl9yZWFkX2Fsb3VkX2JnbV9yYW5nZXMiIHRvICLmmbrog73phY3kuZAiLAogICAgICAgICJsaXN0X3dvcmxkX2Jvb2tzIiB0byAi5LiW55WM5LmmIiwKICAgICAgICAidXBzZXJ0X3dvcmxkX2Jvb2siIHRvICLkuJbnlYzkuaYiLAogICAgICAgICJkZWxldGVfd29ybGRfYm9vayIgdG8gIuS4lueVjOS5piIsCiAgICAgICAgInVwc2VydF93b3JsZF9ib29rX2VudHJ5IiB0byAi5LiW55WM5LmmIiwKICAgICAgICAiZGVsZXRlX3dvcmxkX2Jvb2tfZW50cnkiIHRvICLkuJbnlYzkuaYiLAogICAgICAgICJsaXN0X3dvcmxkX2Jvb2tfYmluZGluZ3MiIHRvICLkuJbnlYzkuaYiLAogICAgICAgICJ1cHNlcnRfd29ybGRfYm9va19iaW5kaW5nIiB0byAi5LiW55WM5LmmIiwKICAgICAgICAiZGVsZXRlX3dvcmxkX2Jvb2tfYmluZGluZyIgdG8gIuS4lueVjOS5piIsCiAgICAgICAgImltcG9ydF93b3JsZF9ib29rX2pzb24iIHRvICLkuJbnlYzkuaYiLAogICAgICAgICJleHBvcnRfd29ybGRfYm9va19qc29uIiB0byAi5LiW55WM5LmmIiwKICAgICAgICAiZ2V0X2FwcF9zZXR0aW5ncyIgdG8gIuiuvue9riIsCiAgICAgICAgInNldF9hcHBfc2V0dGluZyIgdG8gIuiuvue9riIsCiAgICAgICAgInNldF9hcHBfc2V0dGluZ3NfYmF0Y2giIHRvICLorr7nva4iLAogICAgICAgICJ3b3Jrc3BhY2VfbGlzdF9maWxlcyIgdG8gIkFJIHdvcmtzcGFjZSIsCiAgICAgICAgIndvcmtzcGFjZV9yZWFkX2ZpbGUiIHRvICJBSSB3b3Jrc3BhY2UiLAogICAgICAgICJ3b3Jrc3BhY2VfcmVhZF9saW5lcyIgdG8gIkFJIHdvcmtzcGFjZSIsCiAgICAgICAgIndvcmtzcGFjZV9yZWFkX21hdGNoZXMiIHRvICJBSSB3b3Jrc3BhY2UiLAogICAgICAgICJ3b3Jrc3BhY2Vfc2VhcmNoX2ZpbGVzIiB0byAiQUkgd29ya3NwYWNlIiwKICAgICAgICAid29ya3NwYWNlX3NhdmVfaW5wdXRfZmlsZSIgdG8gIkFJIHdvcmtzcGFjZSIsCiAgICAgICAgIndvcmtzcGFjZV93cml0ZV9maWxlIiB0byAiQUkgd29ya3NwYWNlIiwKICAgICAgICAid29ya3NwYWNlX2VkaXRfZmlsZSIgdG8gIkFJIHdvcmtzcGFjZSIsCiAgICAgICAgIndvcmtzcGFjZV9yZXBsYWNlX3RleHQiIHRvICJBSSB3b3Jrc3BhY2UiLAogICAgICAgICJ3b3Jrc3BhY2VfcmVwbGFjZV9yZWdleCIgdG8gIkFJIHdvcmtzcGFjZSIsCiAgICAgICAgIndvcmtzcGFjZV9lZGl0X2xpbmVzIiB0byAiQUkgd29ya3NwYWNlIiwKICAgICAgICAid29ya3NwYWNlX2luc2VydF90ZXh0IiB0byAiQUkgd29ya3NwYWNlIiwKICAgICAgICAid29ya3NwYWNlX2RpZmZfZmlsZSIgdG8gIkFJIHdvcmtzcGFjZSIsCiAgICAgICAgIndvcmtzcGFjZV9kZWxldGVfZmlsZSIgdG8gIkFJIHdvcmtzcGFjZSIsCiAgICAgICAgIndvcmtzcGFjZV9saXN0X2JhY2t1cHMiIHRvICJBSSB3b3Jrc3BhY2UiLAogICAgICAgICJ3b3Jrc3BhY2VfY3JlYXRlX2JhY2t1cCIgdG8gIkFJIHdvcmtzcGFjZSIsCiAgICAgICAgIndvcmtzcGFjZV9yZXN0b3JlX2JhY2t1cCIgdG8gIkFJIHdvcmtzcGFjZSIsCiAgICAgICAgIndvcmtzcGFjZV9pbXBvcnRfYm9va19zb3VyY2UiIHRvICJBSSB3b3Jrc3BhY2UiLAogICAgICAgICJ3b3Jrc3BhY2VfY3JlYXRlX2Jvb2tfc291cmNlX2ZpbGUiIHRvICJBSSB3b3Jrc3BhY2UiLAogICAgICAgICJ3b3Jrc3BhY2VfZGVidWdfYm9va19zb3VyY2UiIHRvICJBSSB3b3Jrc3BhY2UiLAogICAgICAgICJ3b3Jrc3BhY2VfYXBwbHlfYm9va19zb3VyY2UiIHRvICJBSSB3b3Jrc3BhY2UiCiAgICApCgogICAgZnVuIGdyb3VwTGFiZWxPZlRvb2wobmFtZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIG5hbWUuc3RhcnRzV2l0aCgibWNwXyIpIC0+ICJNQ1Ag5bel5YW3IgogICAgICAgICAgICBlbHNlIC0+IG5hdGl2ZVRvb2xHcm91cHNbbmFtZV0gPzogIuWFtuS7liIKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRpc3BsYXlOYW1lT2ZUb29sKG5hbWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICBuYW1lLnN0YXJ0c1dpdGgoIm1jcF8iKSAtPiBuYW1lLnJlbW92ZVByZWZpeCgibWNwXyIpLmlmQmxhbmsgeyBuYW1lIH0KICAgICAgICAgICAgZWxzZSAtPiBuYXRpdmVUb29sTGFiZWxzW25hbWVdID86IG5hbWUKICAgICAgICB9CiAgICB9CgogICAgZnVuIG1ldGFPZlRvb2wobmFtZTogU3RyaW5nKTogVG9vbE1ldGEgewogICAgICAgIHJldHVybiBUb29sTWV0YSgKICAgICAgICAgICAgbmFtZSA9IG5hbWUsCiAgICAgICAgICAgIGxhYmVsID0gZGlzcGxheU5hbWVPZlRvb2wobmFtZSksCiAgICAgICAgICAgIGdyb3VwID0gZ3JvdXBMYWJlbE9mVG9vbChuYW1lKQogICAgICAgICkKICAgIH0KCiAgICBmdW4gaXNSZWFkT25seVRvb2wobmFtZTogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIG5hbWUgaW4gcmVhZFNhZmVUb29sTmFtZXMgfHwKICAgICAgICAgICAgICAgIG5hbWUgPT0gImxvYWRfYWlfc2tpbGwiIHx8CiAgICAgICAgICAgICAgICBuYW1lLnN0YXJ0c1dpdGgoInNlYXJjaF8iKSB8fAogICAgICAgICAgICAgICAgbmFtZS5zdGFydHNXaXRoKCJsaXN0XyIpIHx8CiAgICAgICAgICAgICAgICBuYW1lLnN0YXJ0c1dpdGgoImdldF8iKSB8fAogICAgICAgICAgICAgICAgbmFtZS5zdGFydHNXaXRoKCJxdWVyeV8iKSB8fAogICAgICAgICAgICAgICAgbmFtZS5zdGFydHNXaXRoKCJyZWFkXyIpIHx8CiAgICAgICAgICAgICAgICBuYW1lLnN0YXJ0c1dpdGgoImZldGNoXyIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbmF0aXZlUmVzb2x2ZWRUb29scygpOiBMaXN0PEFpUmVzb2x2ZWRUb29sPiB7CiAgICAgICAgdmFsIHRvb2xzID0gQWlCb29rc2hlbGZUb29sLnJlc29sdmVkVG9vbHMoKS50b011dGFibGVMaXN0KCkKICAgICAgICB0b29scyArPSBBaUxpYnJhcnlUb29sLnJlc29sdmVkVG9vbHMoKQogICAgICAgIHRvb2xzICs9IEFpVGF2aWx5VG9vbC5yZXNvbHZlZFRvb2xzKCkKICAgICAgICB0b29scyArPSBBaUJvb2tTb3VyY2VUb29sLnJlc29sdmVkVG9vbHMoKQogICAgICAgIHRvb2xzICs9IEFpUmVhZGluZ05ldHdvcmtUb29sLnJlc29sdmVkVG9vbHMoKQogICAgICAgIHRvb2xzICs9IEFpU2V0dGluZ3NUb29sLnJlc29sdmVkVG9vbHMoKQogICAgICAgIHRvb2xzICs9IEFpV29ya3NwYWNlVG9vbC5yZXNvbHZlZFRvb2xzKCkKICAgICAgICB0b29scyArPSBBaUltYWdlVG9vbC5yZXNvbHZlZFRvb2xzKCkKICAgICAgICB0b29scyArPSBBaUJvb2tDaGFyYWN0ZXJUb29sLnJlc29sdmVkVG9vbHMoKQogICAgICAgIHRvb2xzICs9IEFpUmVhZEFsb3VkQmdtVG9vbC5yZXNvbHZlZFRvb2xzKCkKICAgICAgICB0b29scyArPSBBaVdvcmxkQm9va1Rvb2wucmVzb2x2ZWRUb29scygpCiAgICAgICAgcmV0dXJuIHRvb2xzLmRpc3RpbmN0QnkgeyBpdC5uYW1lIH0KICAgIH0KCiAgICBzdXNwZW5kIGZ1biByZXNvbHZlQWxsVG9vbE5hbWVzRm9yTWFuYWdlKCk6IExpc3Q8U3RyaW5nPiB7CiAgICAgICAgdmFsIGR5bmFtaWMgPSBtdXRhYmxlU2V0T2Y8U3RyaW5nPigpCiAgICAgICAgZHluYW1pYyArPSBuYXRpdmVSZXNvbHZlZFRvb2xzKCkubWFwIHsgaXQubmFtZSB9CiAgICAgICAgZHluYW1pYyArPSBBaU1jcENsaWVudC5yZXNvbHZlVG9vbHMoQXBwQ29uZmlnLmFpRW5hYmxlZE1jcFNlcnZlcnMpLm1hcCB7IGl0Lm5hbWUgfQogICAgICAgIGR5bmFtaWMgKz0gQXBwQ29uZmlnLmFpRW5hYmxlZFRvb2xOYW1lcwogICAgICAgIGR5bmFtaWMgKz0gZGVmYXVsdEVuYWJsZWRUb29scwogICAgICAgIHJldHVybiBkeW5hbWljLnRvTGlzdCgpLnNvcnRlZCgpCiAgICB9CgogICAgc3VzcGVuZCBmdW4gcmVzb2x2ZUF2YWlsYWJsZVRvb2xzKGluY2x1ZGVNY3A6IEJvb2xlYW4gPSBmYWxzZSk6IExpc3Q8QWlSZXNvbHZlZFRvb2w+IHsKICAgICAgICB2YWwgdG9vbHMgPSBuYXRpdmVSZXNvbHZlZFRvb2xzKCkudG9NdXRhYmxlTGlzdCgpCiAgICAgICAgaWYgKGluY2x1ZGVNY3ApIHsKICAgICAgICAgICAgdG9vbHMgKz0gQWlNY3BDbGllbnQucmVzb2x2ZVRvb2xzKEFwcENvbmZpZy5haUVuYWJsZWRNY3BTZXJ2ZXJzKQogICAgICAgIH0KICAgICAgICB2YWwgZW5hYmxlZCA9IGVmZmVjdGl2ZUVuYWJsZWRUb29sTmFtZXMoKQogICAgICAgIHJldHVybiB0b29scwogICAgICAgICAgICAuZGlzdGluY3RCeSB7IGl0Lm5hbWUgfQogICAgICAgICAgICAuZmlsdGVyIHsgaXQubmFtZSBpbiBlbmFibGVkIH0KICAgIH0KCiAgICBmdW4gZWZmZWN0aXZlRW5hYmxlZFRvb2xOYW1lcygpOiBTZXQ8U3RyaW5nPiB7CiAgICAgICAgdmFsIHN0b3JlZCA9IEFwcENvbmZpZy5haUVuYWJsZWRUb29sTmFtZXMKICAgICAgICBpZiAoQXBwQ29uZmlnLmFpRW5hYmxlZFRvb2xOYW1lc1ZlcnNpb24gPCBUT09MX1NFVFRJTkdTX1ZFUlNJT04pIHsKICAgICAgICAgICAgdmFsIGFkZGl0aW9ucyA9IGJ1aWxkU2V0IHsKICAgICAgICAgICAgICAgIGlmIChBcHBDb25maWcuYWlFbmFibGVkVG9vbE5hbWVzVmVyc2lvbiA8IDIpIGFkZEFsbCh2ZXJzaW9uMkFkZGVkRGVmYXVsdFRvb2xzKQogICAgICAgICAgICAgICAgaWYgKEFwcENvbmZpZy5haUVuYWJsZWRUb29sTmFtZXNWZXJzaW9uIDwgMykgYWRkQWxsKHZlcnNpb24zQWRkZWREZWZhdWx0VG9vbHMpCiAgICAgICAgICAgICAgICBpZiAoQXBwQ29uZmlnLmFpRW5hYmxlZFRvb2xOYW1lc1ZlcnNpb24gPCA0KSBhZGRBbGwodmVyc2lvbjRBZGRlZERlZmF1bHRUb29scykKICAgICAgICAgICAgICAgIGlmIChBcHBDb25maWcuYWlFbmFibGVkVG9vbE5hbWVzVmVyc2lvbiA8IDUpIGFkZEFsbCh2ZXJzaW9uNUFkZGVkRGVmYXVsdFRvb2xzKQogICAgICAgICAgICAgICAgaWYgKEFwcENvbmZpZy5haUVuYWJsZWRUb29sTmFtZXNWZXJzaW9uIDwgNikgYWRkQWxsKHZlcnNpb242QWRkZWREZWZhdWx0VG9vbHMpCiAgICAgICAgICAgICAgICBpZiAoQXBwQ29uZmlnLmFpRW5hYmxlZFRvb2xOYW1lc1ZlcnNpb24gPCA3KSBhZGRBbGwodmVyc2lvbjdBZGRlZERlZmF1bHRUb29scykKICAgICAgICAgICAgICAgIGlmIChBcHBDb25maWcuYWlFbmFibGVkVG9vbE5hbWVzVmVyc2lvbiA8IDgpIGFkZEFsbCh2ZXJzaW9uOEFkZGVkRGVmYXVsdFRvb2xzKQogICAgICAgICAgICAgICAgaWYgKEFwcENvbmZpZy5haUVuYWJsZWRUb29sTmFtZXNWZXJzaW9uIDwgOSkgYWRkQWxsKHZlcnNpb245QWRkZWREZWZhdWx0VG9vbHMpCiAgICAgICAgICAgICAgICBpZiAoQXBwQ29uZmlnLmFpRW5hYmxlZFRvb2xOYW1lc1ZlcnNpb24gPCAxMCkgYWRkQWxsKHZlcnNpb24xMEFkZGVkRGVmYXVsdFRvb2xzKQogICAgICAgICAgICAgICAgaWYgKEFwcENvbmZpZy5haUVuYWJsZWRUb29sTmFtZXNWZXJzaW9uIDwgMTEpIGFkZEFsbCh2ZXJzaW9uMTFBZGRlZERlZmF1bHRUb29scykKICAgICAgICAgICAgICAgIGlmIChBcHBDb25maWcuYWlFbmFibGVkVG9vbE5hbWVzVmVyc2lvbiA8IDEzKSBhZGRBbGwodmVyc2lvbjEzQWRkZWREZWZhdWx0VG9vbHMpCiAgICAgICAgICAgICAgICBpZiAoQXBwQ29uZmlnLmFpRW5hYmxlZFRvb2xOYW1lc1ZlcnNpb24gPCAxNCkgYWRkQWxsKHZlcnNpb24xNEFkZGVkRGVmYXVsdFRvb2xzKQogICAgICAgICAgICAgICAgaWYgKEFwcENvbmZpZy5haUVuYWJsZWRUb29sTmFtZXNWZXJzaW9uIDwgMTUpIGFkZEFsbCh2ZXJzaW9uMTVBZGRlZERlZmF1bHRUb29scykKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgbWlncmF0ZWQgPSAoc3RvcmVkLmlmRW1wdHkgeyBkZWZhdWx0RW5hYmxlZFRvb2xzIH0gKyBhZGRpdGlvbnMpCiAgICAgICAgICAgICAgICAubWludXMoaWYgKEFwcENvbmZpZy5haUVuYWJsZWRUb29sTmFtZXNWZXJzaW9uIDwgMTIpIHZlcnNpb24xMlJlbW92ZWREZWZhdWx0VG9vbHMgZWxzZSBlbXB0eVNldCgpKQogICAgICAgICAgICAgICAgLmZpbHRlciB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgICAgICAudG9TZXQoKQogICAgICAgICAgICBBcHBDb25maWcuYWlFbmFibGVkVG9vbE5hbWVzID0gbWlncmF0ZWQKICAgICAgICAgICAgQXBwQ29uZmlnLmFpRW5hYmxlZFRvb2xOYW1lc1ZlcnNpb24gPSBUT09MX1NFVFRJTkdTX1ZFUlNJT04KICAgICAgICAgICAgcmV0dXJuIG1pZ3JhdGVkCiAgICAgICAgfQogICAgICAgIHJldHVybiBzdG9yZWQuaWZFbXB0eSB7IGRlZmF1bHRFbmFibGVkVG9vbHMgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIHJlc29sdmVSZWFkVG9vbHMoaW5jbHVkZU1jcDogQm9vbGVhbiA9IGZhbHNlKTogTGlzdDxBaVJlc29sdmVkVG9vbD4gewogICAgICAgIHJldHVybiB3aGVuIChBcHBDb25maWcuYWlSZWFkVG9vbE1vZGUpIHsKICAgICAgICAgICAgQXBwQ29uZmlnLkFJX1JFQURfVE9PTF9NT0RFX0FMTCAtPiByZXNvbHZlQWxsVG9vbHMoaW5jbHVkZU1jcCkKICAgICAgICAgICAgQXBwQ29uZmlnLkFJX1JFQURfVE9PTF9NT0RFX1NBRkUgLT4gewogICAgICAgICAgICAgICAgdmFsIHRvb2xzID0gbmF0aXZlUmVzb2x2ZWRUb29scygpLnRvTXV0YWJsZUxpc3QoKQogICAgICAgICAgICAgICAgaWYgKGluY2x1ZGVNY3ApIHsKICAgICAgICAgICAgICAgICAgICB0b29scyArPSBBaU1jcENsaWVudC5yZXNvbHZlVG9vbHMoQXBwQ29uZmlnLmFpRW5hYmxlZE1jcFNlcnZlcnMpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB0b29scy5kaXN0aW5jdEJ5IHsgaXQubmFtZSB9LmZpbHRlciB7IGl0Lm5hbWUgaW4gcmVhZFNhZmVUb29sTmFtZXMgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGVsc2UgLT4gcmVzb2x2ZUF2YWlsYWJsZVRvb2xzKGluY2x1ZGVNY3ApCiAgICAgICAgfQogICAgfQoKICAgIGZ1biByZXNvbHZlTmF0aXZlVG9vbHMobmFtZXM6IFNldDxTdHJpbmc+KTogTGlzdDxBaVJlc29sdmVkVG9vbD4gewogICAgICAgIHJldHVybiBuYXRpdmVSZXNvbHZlZFRvb2xzKCkKICAgICAgICAgICAgLmZpbHRlciB7IGl0Lm5hbWUgaW4gbmFtZXMgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIHJlc29sdmVNY3BUb29scyhzZXJ2ZXJJZHM6IFNldDxTdHJpbmc+KTogTGlzdDxBaVJlc29sdmVkVG9vbD4gewogICAgICAgIGlmIChzZXJ2ZXJJZHMuaXNFbXB0eSgpKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICB2YWwgc2VydmVycyA9IEFwcENvbmZpZy5haU1jcFNlcnZlckxpc3QuZmlsdGVyIHsgc2VydmVyIC0+CiAgICAgICAgICAgIHNlcnZlci5lbmFibGVkICYmIHNlcnZlci5pZCBpbiBzZXJ2ZXJJZHMKICAgICAgICB9CiAgICAgICAgaWYgKHNlcnZlcnMuaXNFbXB0eSgpKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICByZXR1cm4gQWlNY3BDbGllbnQucmVzb2x2ZVRvb2xzKHNlcnZlcnMpCiAgICB9CgogICAgc3VzcGVuZCBmdW4gcmVzb2x2ZUFsbFRvb2xzKGluY2x1ZGVNY3A6IEJvb2xlYW4gPSBmYWxzZSk6IExpc3Q8QWlSZXNvbHZlZFRvb2w+IHsKICAgICAgICB2YWwgdG9vbHMgPSBuYXRpdmVSZXNvbHZlZFRvb2xzKCkudG9NdXRhYmxlTGlzdCgpCiAgICAgICAgaWYgKGluY2x1ZGVNY3ApIHsKICAgICAgICAgICAgdG9vbHMgKz0gQWlNY3BDbGllbnQucmVzb2x2ZVRvb2xzKEFwcENvbmZpZy5haUVuYWJsZWRNY3BTZXJ2ZXJzKQogICAgICAgIH0KICAgICAgICByZXR1cm4gdG9vbHMuZGlzdGluY3RCeSB7IGl0Lm5hbWUgfQogICAgfQp9Cg==
+package io.legado.app.help.ai
+
+import io.legado.app.help.config.AppConfig
+import org.json.JSONObject
+
+data class AiResolvedTool(
+    val name: String,
+    val definition: JSONObject,
+    val execute: suspend (JSONObject?) -> String
+)
+
+object AiToolRegistry {
+
+    private const val TOOL_SETTINGS_VERSION = 16
+    private val version2AddedDefaultTools = setOf(
+        "list_speech_catalogs",
+        "assign_character_speech_route",
+        "batch_assign_character_speech_routes",
+        "clear_character_speech_routes"
+    )
+    private val version3AddedDefaultTools = setOf(
+        "list_read_aloud_bgm_catalog",
+        "assign_read_aloud_bgm_ranges"
+    )
+    private val version4AddedDefaultTools = setOf(
+        "list_speech_voice_groups",
+        "upsert_speech_voice_group",
+        "delete_speech_voice_group"
+    )
+    private val version5AddedDefaultTools = setOf(
+        "list_world_books",
+        "upsert_world_book",
+        "delete_world_book",
+        "upsert_world_book_entry",
+        "delete_world_book_entry"
+    )
+    private val version6AddedDefaultTools = setOf(
+        "list_world_book_bindings",
+        "upsert_world_book_binding",
+        "delete_world_book_binding"
+    )
+    private val version7AddedDefaultTools = setOf(
+        "import_world_book_json",
+        "export_world_book_json"
+    )
+    private val version8AddedDefaultTools = setOf(
+        "search_book_chapter_content"
+    )
+    private val version9AddedDefaultTools = setOf(
+        "batch_manage_speech_voice_groups"
+    )
+    private val version10AddedDefaultTools = setOf(
+        "workspace_list_files",
+        "workspace_read_file",
+        "workspace_write_file",
+        "workspace_edit_file",
+        "workspace_delete_file",
+        "workspace_list_backups",
+        "workspace_restore_backup",
+        "workspace_import_book_source",
+        "workspace_create_book_source_file",
+        "workspace_debug_book_source",
+        "workspace_apply_book_source"
+    )
+    private val version11AddedDefaultTools = setOf(
+        "workspace_read_matches",
+        "workspace_search_files",
+        "workspace_save_input_file"
+    )
+    private val version12RemovedDefaultTools = setOf(
+        "create_book_source",
+        "update_book_source"
+    )
+    private val version13AddedDefaultTools = setOf(
+        "workspace_create_backup"
+    )
+    private val version14AddedDefaultTools = setOf(
+        "workspace_replace_text",
+        "workspace_replace_regex",
+        "workspace_edit_lines",
+        "workspace_insert_text"
+    )
+    private val version15AddedDefaultTools = setOf(
+        "workspace_read_lines",
+        "workspace_diff_file"
+    )
+
+    val characterCompanionToolNames = setOf(
+        "query_bookshelf",
+        "get_bookshelf_book_info",
+        "list_book_chapters",
+        "search_book_chapter_content",
+        "read_book_chapter_content",
+        "generate_image"
+    )
+
+    val readSafeToolNames = setOf(
+        "query_bookshelf",
+        "get_bookshelf_book_info",
+        "list_book_chapters",
+        "search_book_chapter_content",
+        "read_book_chapter_content",
+        "query_read_records",
+        "generate_image",
+        "list_book_characters",
+        "upsert_book_character",
+        "list_book_character_relations",
+        "upsert_book_character_relation",
+        "list_ai_gallery_images",
+        "set_book_character_avatar_from_gallery",
+        "generate_book_character_avatar",
+        "list_speech_catalogs",
+        "assign_character_speech_route",
+        "batch_assign_character_speech_routes",
+        "list_speech_voice_groups",
+        "list_read_aloud_bgm_catalog",
+        "assign_read_aloud_bgm_ranges",
+        "list_world_books",
+        "list_world_book_bindings",
+        "get_app_settings",
+        "workspace_list_files",
+        "workspace_read_file",
+        "workspace_read_lines",
+        "workspace_read_matches",
+        "workspace_search_files",
+        "workspace_list_backups",
+        "workspace_diff_file",
+        "workspace_import_book_source",
+        "workspace_debug_book_source"
+    )
+
+    data class ToolMeta(
+        val name: String,
+        val label: String,
+        val group: String
+    )
+
+    val defaultEnabledTools = setOf(
+        "query_bookshelf",
+        "get_bookshelf_book_info",
+        "manage_bookshelf_group",
+        "manage_bookshelf_tag",
+        "set_bookshelf_book_group",
+        "set_bookshelf_book_tags",
+        "list_book_chapters",
+        "search_book_chapter_content",
+        "read_book_chapter_content",
+        "query_read_records",
+        "list_book_sources",
+        "search_book_source",
+        "search_web_tavily",
+        "get_book_source",
+        "fetch_source_html",
+        "debug_book_source",
+        "reading_ajax",
+        "reading_webview",
+        "capture_web_requests",
+        "generate_image",
+        "list_book_characters",
+        "upsert_book_character",
+        "delete_book_character",
+        "list_book_character_relations",
+        "upsert_book_character_relation",
+        "delete_book_character_relation",
+        "list_ai_gallery_images",
+        "set_book_character_avatar_from_gallery",
+        "generate_book_character_avatar",
+        "list_speech_catalogs",
+        "assign_character_speech_route",
+        "batch_assign_character_speech_routes",
+        "clear_character_speech_routes",
+        "list_speech_voice_groups",
+        "upsert_speech_voice_group",
+        "delete_speech_voice_group",
+        "batch_manage_speech_voice_groups",
+        "list_read_aloud_bgm_catalog",
+        "assign_read_aloud_bgm_ranges",
+        "list_world_books",
+        "upsert_world_book",
+        "delete_world_book",
+        "upsert_world_book_entry",
+        "delete_world_book_entry",
+        "list_world_book_bindings",
+        "upsert_world_book_binding",
+        "delete_world_book_binding",
+        "import_world_book_json",
+        "export_world_book_json",
+        "get_app_settings",
+        "set_app_setting",
+        "set_app_settings_batch",
+        "workspace_list_files",
+        "workspace_read_file",
+        "workspace_read_lines",
+        "workspace_read_matches",
+        "workspace_search_files",
+        "workspace_save_input_file",
+        "workspace_write_file",
+        "workspace_edit_file",
+        "workspace_replace_text",
+        "workspace_replace_regex",
+        "workspace_edit_lines",
+        "workspace_insert_text",
+        "workspace_diff_file",
+        "workspace_delete_file",
+        "workspace_list_backups",
+        "workspace_create_backup",
+        "workspace_restore_backup",
+        "workspace_import_book_source",
+        "workspace_create_book_source_file",
+        "workspace_debug_book_source",
+        "workspace_apply_book_source"
+    )
+
+    private val nativeToolLabels = mapOf(
+        "query_bookshelf" to "查询书架书籍",
+        "get_bookshelf_book_info" to "读取书籍详情",
+        "manage_bookshelf_group" to "管理书架分组",
+        "manage_bookshelf_tag" to "管理书架标签",
+        "set_bookshelf_book_group" to "设置书籍分组",
+        "set_bookshelf_book_tags" to "设置书籍标签",
+        "query_read_records" to "查询阅读记录",
+        "list_book_chapters" to "读取章节目录",
+        "search_book_chapter_content" to "搜索章节正文",
+        "read_book_chapter_content" to "读取章节正文",
+        "list_book_sources" to "列出书源",
+        "search_book_source" to "搜索书源内容",
+        "create_book_source" to "创建书源",
+        "get_book_source" to "读取书源详情",
+        "update_book_source" to "更新书源",
+        "fetch_source_html" to "抓取网页源码",
+        "debug_book_source" to "调试书源规则",
+        "reading_ajax" to "阅读网络请求",
+        "reading_webview" to "阅读 WebView",
+        "capture_web_requests" to "抓包网络请求",
+        "search_web_tavily" to "联网搜索",
+        "generate_image" to "生成图片",
+        "list_book_characters" to "读取角色资料",
+        "upsert_book_character" to "新增或更新角色",
+        "delete_book_character" to "删除角色",
+        "list_book_character_relations" to "读取角色关系网",
+        "upsert_book_character_relation" to "新增或更新角色关系",
+        "delete_book_character_relation" to "删除角色关系",
+        "list_ai_gallery_images" to "读取 AI 图片库",
+        "set_book_character_avatar_from_gallery" to "设置角色图库头像",
+        "generate_book_character_avatar" to "生成角色头像",
+        "list_speech_catalogs" to "读取配音目录",
+        "assign_character_speech_route" to "设置角色配音",
+        "batch_assign_character_speech_routes" to "批量分配角色配音",
+        "clear_character_speech_routes" to "清空角色配音",
+        "list_speech_voice_groups" to "读取发言人分组",
+        "upsert_speech_voice_group" to "新增或更新发言人分组",
+        "delete_speech_voice_group" to "删除发言人分组",
+        "list_read_aloud_bgm_catalog" to "读取朗读配乐曲库",
+        "assign_read_aloud_bgm_ranges" to "分配朗读配乐范围",
+        "list_world_books" to "读取世界书",
+        "upsert_world_book" to "新增或更新世界书",
+        "delete_world_book" to "删除世界书",
+        "upsert_world_book_entry" to "新增或更新世界书条目",
+        "delete_world_book_entry" to "删除世界书条目",
+        "list_world_book_bindings" to "读取世界书启用",
+        "upsert_world_book_binding" to "启用世界书",
+        "delete_world_book_binding" to "移除世界书启用",
+        "import_world_book_json" to "导入世界书 JSON",
+        "export_world_book_json" to "导出世界书 JSON",
+        "get_app_settings" to "读取应用设置",
+        "set_app_setting" to "修改应用设置",
+        "set_app_settings_batch" to "批量修改设置",
+        "workspace_list_files" to "工作区：列出文件",
+        "workspace_read_file" to "工作区：读取文件",
+        "workspace_read_lines" to "工作区：按行读取",
+        "workspace_read_matches" to "工作区：正则读取",
+        "workspace_search_files" to "工作区：正则搜索",
+        "workspace_save_input_file" to "工作区：保存输入为文件",
+        "workspace_write_file" to "工作区：写入文件",
+        "workspace_edit_file" to "工作区：编辑文件",
+        "workspace_replace_text" to "工作区：精确替换",
+        "workspace_replace_regex" to "工作区：正则替换",
+        "workspace_edit_lines" to "工作区：行号编辑",
+        "workspace_insert_text" to "工作区：插入文本",
+        "workspace_diff_file" to "工作区：查看差异",
+        "workspace_delete_file" to "工作区：删除文件",
+        "workspace_list_backups" to "工作区：列出备份",
+        "workspace_create_backup" to "工作区：创建备份",
+        "workspace_restore_backup" to "工作区：恢复备份",
+        "workspace_import_book_source" to "工作区：导入书源",
+        "workspace_create_book_source_file" to "工作区：创建书源文件",
+        "workspace_debug_book_source" to "工作区：调试书源",
+        "workspace_apply_book_source" to "工作区：应用书源"
+    )
+
+    private val nativeToolGroups = mapOf(
+        "query_bookshelf" to "书架",
+        "get_bookshelf_book_info" to "书架",
+        "manage_bookshelf_group" to "书架",
+        "manage_bookshelf_tag" to "书架",
+        "set_bookshelf_book_group" to "书架",
+        "set_bookshelf_book_tags" to "书架",
+        "query_read_records" to "书架",
+        "list_book_chapters" to "阅读",
+        "search_book_chapter_content" to "阅读",
+        "read_book_chapter_content" to "阅读",
+        "list_book_sources" to "书源",
+        "search_book_source" to "书源",
+        "create_book_source" to "书源",
+        "get_book_source" to "书源",
+        "update_book_source" to "书源",
+        "fetch_source_html" to "书源",
+        "debug_book_source" to "书源",
+        "reading_ajax" to "阅读网络",
+        "reading_webview" to "阅读网络",
+        "capture_web_requests" to "阅读网络",
+        "search_web_tavily" to "联网搜索",
+        "generate_image" to "AI 生图",
+        "list_book_characters" to "角色资料",
+        "upsert_book_character" to "角色资料",
+        "delete_book_character" to "角色资料",
+        "list_book_character_relations" to "角色资料",
+        "upsert_book_character_relation" to "角色资料",
+        "delete_book_character_relation" to "角色资料",
+        "list_ai_gallery_images" to "AI 图片库",
+        "set_book_character_avatar_from_gallery" to "角色资料",
+        "generate_book_character_avatar" to "角色资料",
+        "list_speech_catalogs" to "角色配音",
+        "assign_character_speech_route" to "角色配音",
+        "batch_assign_character_speech_routes" to "角色配音",
+        "clear_character_speech_routes" to "角色配音",
+        "list_speech_voice_groups" to "角色配音",
+        "upsert_speech_voice_group" to "角色配音",
+        "delete_speech_voice_group" to "角色配音",
+        "list_read_aloud_bgm_catalog" to "智能配乐",
+        "assign_read_aloud_bgm_ranges" to "智能配乐",
+        "list_world_books" to "世界书",
+        "upsert_world_book" to "世界书",
+        "delete_world_book" to "世界书",
+        "upsert_world_book_entry" to "世界书",
+        "delete_world_book_entry" to "世界书",
+        "list_world_book_bindings" to "世界书",
+        "upsert_world_book_binding" to "世界书",
+        "delete_world_book_binding" to "世界书",
+        "import_world_book_json" to "世界书",
+        "export_world_book_json" to "世界书",
+        "get_app_settings" to "设置",
+        "set_app_setting" to "设置",
+        "set_app_settings_batch" to "设置",
+        "workspace_list_files" to "AI workspace",
+        "workspace_read_file" to "AI workspace",
+        "workspace_read_lines" to "AI workspace",
+        "workspace_read_matches" to "AI workspace",
+        "workspace_search_files" to "AI workspace",
+        "workspace_save_input_file" to "AI workspace",
+        "workspace_write_file" to "AI workspace",
+        "workspace_edit_file" to "AI workspace",
+        "workspace_replace_text" to "AI workspace",
+        "workspace_replace_regex" to "AI workspace",
+        "workspace_edit_lines" to "AI workspace",
+        "workspace_insert_text" to "AI workspace",
+        "workspace_diff_file" to "AI workspace",
+        "workspace_delete_file" to "AI workspace",
+        "workspace_list_backups" to "AI workspace",
+        "workspace_create_backup" to "AI workspace",
+        "workspace_restore_backup" to "AI workspace",
+        "workspace_import_book_source" to "AI workspace",
+        "workspace_create_book_source_file" to "AI workspace",
+        "workspace_debug_book_source" to "AI workspace",
+        "workspace_apply_book_source" to "AI workspace"
+    )
+
+    fun groupLabelOfTool(name: String): String {
+        return when {
+            name.startsWith("mcp_") -> "MCP 工具"
+            else -> nativeToolGroups[name] ?: "其他"
+        }
+    }
+
+    fun displayNameOfTool(name: String): String {
+        return when {
+            name.startsWith("mcp_") -> name.removePrefix("mcp_").ifBlank { name }
+            else -> nativeToolLabels[name] ?: name
+        }
+    }
+
+    fun metaOfTool(name: String): ToolMeta {
+        return ToolMeta(
+            name = name,
+            label = displayNameOfTool(name),
+            group = groupLabelOfTool(name)
+        )
+    }
+
+    fun isReadOnlyTool(name: String): Boolean {
+        return name in readSafeToolNames ||
+                name == "load_ai_skill" ||
+                name.startsWith("search_") ||
+                name.startsWith("list_") ||
+                name.startsWith("get_") ||
+                name.startsWith("query_") ||
+                name.startsWith("read_") ||
+                name.startsWith("fetch_")
+    }
+
+    private fun nativeResolvedTools(): List<AiResolvedTool> {
+        val tools = AiBookshelfTool.resolvedTools().toMutableList()
+        tools += AiLibraryTool.resolvedTools()
+        tools += AiTavilyTool.resolvedTools()
+        tools += AiBookSourceTool.resolvedTools()
+        tools += AiReadingNetworkTool.resolvedTools()
+        tools += AiSettingsTool.resolvedTools()
+        tools += AiWorkspaceTool.resolvedTools()
+        tools += AiImageTool.resolvedTools()
+        tools += AiBookCharacterTool.resolvedTools()
+        tools += AiReadAloudBgmTool.resolvedTools()
+        tools += AiWorldBookTool.resolvedTools()
+        return tools.distinctBy { it.name }
+    }
+
+    suspend fun resolveAllToolNamesForManage(): List<String> {
+        val dynamic = mutableSetOf<String>()
+        dynamic += nativeResolvedTools().map { it.name }
+        dynamic += AiMcpClient.resolveTools(AppConfig.aiEnabledMcpServers).map { it.name }
+        dynamic += AppConfig.aiEnabledToolNames
+        dynamic += defaultEnabledTools
+        return dynamic.toList().sorted()
+    }
+
+    suspend fun resolveAvailableTools(includeMcp: Boolean = false): List<AiResolvedTool> {
+        val tools = nativeResolvedTools().toMutableList()
+        if (includeMcp) {
+            tools += AiMcpClient.resolveTools(AppConfig.aiEnabledMcpServers)
+        }
+        val enabled = effectiveEnabledToolNames()
+        return tools
+            .distinctBy { it.name }
+            .filter { it.name in enabled }
+    }
+
+    fun effectiveEnabledToolNames(): Set<String> {
+        val stored = AppConfig.aiEnabledToolNames
+        if (AppConfig.aiEnabledToolNamesVersion < TOOL_SETTINGS_VERSION) {
+            val additions = buildSet {
+                if (AppConfig.aiEnabledToolNamesVersion < 2) addAll(version2AddedDefaultTools)
+                if (AppConfig.aiEnabledToolNamesVersion < 3) addAll(version3AddedDefaultTools)
+                if (AppConfig.aiEnabledToolNamesVersion < 4) addAll(version4AddedDefaultTools)
+                if (AppConfig.aiEnabledToolNamesVersion < 5) addAll(version5AddedDefaultTools)
+                if (AppConfig.aiEnabledToolNamesVersion < 6) addAll(version6AddedDefaultTools)
+                if (AppConfig.aiEnabledToolNamesVersion < 7) addAll(version7AddedDefaultTools)
+                if (AppConfig.aiEnabledToolNamesVersion < 8) addAll(version8AddedDefaultTools)
+                if (AppConfig.aiEnabledToolNamesVersion < 9) addAll(version9AddedDefaultTools)
+                if (AppConfig.aiEnabledToolNamesVersion < 10) addAll(version10AddedDefaultTools)
+                if (AppConfig.aiEnabledToolNamesVersion < 11) addAll(version11AddedDefaultTools)
+                if (AppConfig.aiEnabledToolNamesVersion < 13) addAll(version13AddedDefaultTools)
+                if (AppConfig.aiEnabledToolNamesVersion < 14) addAll(version14AddedDefaultTools)
+                if (AppConfig.aiEnabledToolNamesVersion < 15) addAll(version15AddedDefaultTools)
+            }
+            val migrated = (stored.ifEmpty { defaultEnabledTools } + additions)
+                .minus(if (AppConfig.aiEnabledToolNamesVersion < 12) version12RemovedDefaultTools else emptySet())
+                .filter { it.isNotBlank() }
+                .toSet()
+            AppConfig.aiEnabledToolNames = migrated
+            AppConfig.aiEnabledToolNamesVersion = TOOL_SETTINGS_VERSION
+            return migrated
+        }
+        return stored.ifEmpty { defaultEnabledTools }
+    }
+
+    suspend fun resolveReadTools(includeMcp: Boolean = false): List<AiResolvedTool> {
+        return when (AppConfig.aiReadToolMode) {
+            AppConfig.AI_READ_TOOL_MODE_ALL -> resolveAllTools(includeMcp)
+            AppConfig.AI_READ_TOOL_MODE_SAFE -> {
+                val tools = nativeResolvedTools().toMutableList()
+                if (includeMcp) {
+                    tools += AiMcpClient.resolveTools(AppConfig.aiEnabledMcpServers)
+                }
+                tools.distinctBy { it.name }.filter { it.name in readSafeToolNames }
+            }
+            else -> resolveAvailableTools(includeMcp)
+        }
+    }
+
+    fun resolveNativeTools(names: Set<String>): List<AiResolvedTool> {
+        return nativeResolvedTools()
+            .filter { it.name in names }
+    }
+
+    suspend fun resolveMcpTools(serverIds: Set<String>): List<AiResolvedTool> {
+        if (serverIds.isEmpty()) return emptyList()
+        val servers = AppConfig.aiMcpServerList.filter { server ->
+            server.enabled && server.id in serverIds
+        }
+        if (servers.isEmpty()) return emptyList()
+        return AiMcpClient.resolveTools(servers)
+    }
+
+    suspend fun resolveAllTools(includeMcp: Boolean = false): List<AiResolvedTool> {
+        val tools = nativeResolvedTools().toMutableList()
+        if (includeMcp) {
+            tools += AiMcpClient.resolveTools(AppConfig.aiEnabledMcpServers)
+        }
+        return tools.distinctBy { it.name }
+    }
+}

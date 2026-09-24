@@ -1,1 +1,64 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwU2hhZGVyCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNhbnZhcwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvckZpbHRlcgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5NYXRyaXgKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGFpbnQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGl4ZWxGb3JtYXQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuU2hhZGVyCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkRyYXdhYmxlCgpjbGFzcyBTY3JvbGxGb2xsb3dCYWNrZ3JvdW5kRHJhd2FibGUoCiAgICBwcml2YXRlIHZhbCBiaXRtYXA6IEJpdG1hcCwKICAgIHByaXZhdGUgdmFsIG9mZnNldFByb3ZpZGVyOiAoKSAtPiBJbnQsCiAgICBwcml2YXRlIHZhbCB5Qmlhc1Byb3ZpZGVyOiAoKSAtPiBGbG9hdCA9IHsgMGYgfQopIDogRHJhd2FibGUoKSB7CgogICAgcHJpdmF0ZSB2YWwgbWF0cml4ID0gTWF0cml4KCkKICAgIHByaXZhdGUgdmFsIHNoYWRlciA9IEJpdG1hcFNoYWRlcihiaXRtYXAsIFNoYWRlci5UaWxlTW9kZS5DTEFNUCwgU2hhZGVyLlRpbGVNb2RlLlJFUEVBVCkKICAgIHByaXZhdGUgdmFsIHBhaW50ID0gUGFpbnQoUGFpbnQuQU5USV9BTElBU19GTEFHIG9yIFBhaW50LkZJTFRFUl9CSVRNQVBfRkxBRykuYXBwbHkgewogICAgICAgIHRoaXMuc2hhZGVyID0gdGhpc0BTY3JvbGxGb2xsb3dCYWNrZ3JvdW5kRHJhd2FibGUuc2hhZGVyCiAgICB9CiAgICBwcml2YXRlIHZhbCBiaXRtYXBXaWR0aCA9IGJpdG1hcC53aWR0aC5jb2VyY2VBdExlYXN0KDEpCiAgICBwcml2YXRlIHZhbCBiaXRtYXBIZWlnaHQgPSBiaXRtYXAuaGVpZ2h0LmNvZXJjZUF0TGVhc3QoMSkKICAgIHByaXZhdGUgdmFyIGRyYXdhYmxlQWxwaGEgPSAyNTUKCiAgICBvdmVycmlkZSBmdW4gZHJhdyhjYW52YXM6IENhbnZhcykgewogICAgICAgIHZhbCBib3VuZHMgPSBib3VuZHMKICAgICAgICBpZiAoYm91bmRzLmlzRW1wdHkgfHwgYml0bWFwLmlzUmVjeWNsZWQpIHJldHVybgogICAgICAgIHZhbCBzY2FsZSA9IGJvdW5kcy53aWR0aCgpLnRvRmxvYXQoKSAvIGJpdG1hcFdpZHRoLnRvRmxvYXQoKQogICAgICAgIHZhbCB0aWxlSGVpZ2h0ID0gYml0bWFwSGVpZ2h0ICogc2NhbGUKICAgICAgICB2YWwgcmF3T2Zmc2V0ID0gb2Zmc2V0UHJvdmlkZXIoKS50b0Zsb2F0KCkKICAgICAgICB2YWwgdHJhbnNsYXRlWSA9IGlmICh0aWxlSGVpZ2h0ID4gMGYpIHsKICAgICAgICAgICAgdmFsIG9mZnNldCA9IHJhd09mZnNldCAlIHRpbGVIZWlnaHQKICAgICAgICAgICAgaWYgKG9mZnNldCA+IDBmKSBvZmZzZXQgLSB0aWxlSGVpZ2h0IGVsc2Ugb2Zmc2V0CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgMGYKICAgICAgICB9CiAgICAgICAgbWF0cml4LnJlc2V0KCkKICAgICAgICBtYXRyaXguc2V0U2NhbGUoc2NhbGUsIHNjYWxlKQogICAgICAgIG1hdHJpeC5wb3N0VHJhbnNsYXRlKAogICAgICAgICAgICBib3VuZHMubGVmdC50b0Zsb2F0KCksCiAgICAgICAgICAgIGJvdW5kcy50b3AudG9GbG9hdCgpICsgdHJhbnNsYXRlWSArIHlCaWFzUHJvdmlkZXIoKQogICAgICAgICkKICAgICAgICBzaGFkZXIuc2V0TG9jYWxNYXRyaXgobWF0cml4KQogICAgICAgIHBhaW50LmFscGhhID0gZHJhd2FibGVBbHBoYQogICAgICAgIGNhbnZhcy5kcmF3UmVjdChib3VuZHMsIHBhaW50KQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRBbHBoYShhbHBoYTogSW50KSB7CiAgICAgICAgZHJhd2FibGVBbHBoYSA9IGFscGhhCiAgICAgICAgaW52YWxpZGF0ZVNlbGYoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRBbHBoYSgpOiBJbnQgPSBkcmF3YWJsZUFscGhhCgogICAgb3ZlcnJpZGUgZnVuIHNldENvbG9yRmlsdGVyKGNvbG9yRmlsdGVyOiBDb2xvckZpbHRlcj8pIHsKICAgICAgICBwYWludC5jb2xvckZpbHRlciA9IGNvbG9yRmlsdGVyCiAgICAgICAgaW52YWxpZGF0ZVNlbGYoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRPcGFjaXR5KCk6IEludCA9IFBpeGVsRm9ybWF0LlRSQU5TTFVDRU5UCn0=
+package io.legado.app.ui.book.read.page
+
+import android.graphics.Bitmap
+import android.graphics.BitmapShader
+import android.graphics.Canvas
+import android.graphics.ColorFilter
+import android.graphics.Matrix
+import android.graphics.Paint
+import android.graphics.PixelFormat
+import android.graphics.Shader
+import android.graphics.drawable.Drawable
+
+class ScrollFollowBackgroundDrawable(
+    private val bitmap: Bitmap,
+    private val offsetProvider: () -> Int,
+    private val yBiasProvider: () -> Float = { 0f }
+) : Drawable() {
+
+    private val matrix = Matrix()
+    private val shader = BitmapShader(bitmap, Shader.TileMode.CLAMP, Shader.TileMode.REPEAT)
+    private val paint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG).apply {
+        this.shader = this@ScrollFollowBackgroundDrawable.shader
+    }
+    private val bitmapWidth = bitmap.width.coerceAtLeast(1)
+    private val bitmapHeight = bitmap.height.coerceAtLeast(1)
+    private var drawableAlpha = 255
+
+    override fun draw(canvas: Canvas) {
+        val bounds = bounds
+        if (bounds.isEmpty || bitmap.isRecycled) return
+        val scale = bounds.width().toFloat() / bitmapWidth.toFloat()
+        val tileHeight = bitmapHeight * scale
+        val rawOffset = offsetProvider().toFloat()
+        val translateY = if (tileHeight > 0f) {
+            val offset = rawOffset % tileHeight
+            if (offset > 0f) offset - tileHeight else offset
+        } else {
+            0f
+        }
+        matrix.reset()
+        matrix.setScale(scale, scale)
+        matrix.postTranslate(
+            bounds.left.toFloat(),
+            bounds.top.toFloat() + translateY + yBiasProvider()
+        )
+        shader.setLocalMatrix(matrix)
+        paint.alpha = drawableAlpha
+        canvas.drawRect(bounds, paint)
+    }
+
+    override fun setAlpha(alpha: Int) {
+        drawableAlpha = alpha
+        invalidateSelf()
+    }
+
+    override fun getAlpha(): Int = drawableAlpha
+
+    override fun setColorFilter(colorFilter: ColorFilter?) {
+        paint.colorFilter = colorFilter
+        invalidateSelf()
+    }
+
+    override fun getOpacity(): Int = PixelFormat.TRANSLUCENT
+}

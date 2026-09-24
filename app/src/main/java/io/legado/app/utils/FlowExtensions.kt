@@ -1,1 +1,274 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLnJlcGVhdE9uTGlmZWN5Y2xlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5FeHBlcmltZW50YWxDb3JvdXRpbmVzQXBpCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuYXN5bmMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jdXJyZW50Q29yb3V0aW5lQ29udGV4dAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmVuc3VyZUFjdGl2ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvd0NvbGxlY3RvcgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuYnVmZmVyCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5jYWxsYmFja0Zsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmNoYW5uZWxGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5jb25mbGF0ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmlsdGVyTm90TnVsbAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmlyc3RPck51bGwKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZsYXRNYXBNZXJnZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cubWFwCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5vbkVhY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LnByb2R1Y2VJbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMuU2VtYXBob3JlCgpAT3B0SW4oRXhwZXJpbWVudGFsQ29yb3V0aW5lc0FwaTo6Y2xhc3MpCmlubGluZSBmdW4gPFQ+IEZsb3c8VD4ub25FYWNoUGFyYWxsZWwoCiAgICBjb25jdXJyZW5jeTogSW50LAogICAgY3Jvc3NpbmxpbmUgYWN0aW9uOiBzdXNwZW5kIChUKSAtPiBVbml0Cik6IEZsb3c8VD4gPSBmbGF0TWFwTWVyZ2UoY29uY3VycmVuY3kpIHsgdmFsdWUgLT4KICAgIGZsb3cgewogICAgICAgIGFjdGlvbih2YWx1ZSkKICAgICAgICBlbWl0KHZhbHVlKQogICAgfQp9LmJ1ZmZlcigwKQoKQE9wdEluKEV4cGVyaW1lbnRhbENvcm91dGluZXNBcGk6OmNsYXNzKQppbmxpbmUgZnVuIDxUPiBGbG93PFQ+Lm9uRWFjaFBhcmFsbGVsU2FmZSgKICAgIGNvbmN1cnJlbmN5OiBJbnQsCiAgICBjcm9zc2lubGluZSBhY3Rpb246IHN1c3BlbmQgKFQpIC0+IFVuaXQKKTogRmxvdzxUPiA9IGZsYXRNYXBNZXJnZShjb25jdXJyZW5jeSkgeyB2YWx1ZSAtPgogICAgZmxvdyB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYWN0aW9uKHZhbHVlKQogICAgICAgIH0gY2F0Y2ggKGU6IFRocm93YWJsZSkgewogICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgfQogICAgICAgIGVtaXQodmFsdWUpCiAgICB9Cn0uYnVmZmVyKDApCgpAT3B0SW4oRXhwZXJpbWVudGFsQ29yb3V0aW5lc0FwaTo6Y2xhc3MpCmlubGluZSBmdW4gPFQsIFI+IEZsb3c8VD4ubWFwUGFyYWxsZWwoCiAgICBjb25jdXJyZW5jeTogSW50LAogICAgY3Jvc3NpbmxpbmUgdHJhbnNmb3JtOiBzdXNwZW5kIChUKSAtPiBSLAopOiBGbG93PFI+ID0gZmxhdE1hcE1lcmdlKGNvbmN1cnJlbmN5KSB7IHZhbHVlIC0+IGZsb3cgeyBlbWl0KHRyYW5zZm9ybSh2YWx1ZSkpIH0gfS5idWZmZXIoMCkKCgpAT3B0SW4oRXhwZXJpbWVudGFsQ29yb3V0aW5lc0FwaTo6Y2xhc3MpCmlubGluZSBmdW4gPFQsIFI+IEZsb3c8VD4ubWFwUGFyYWxsZWxTYWZlKAogICAgY29uY3VycmVuY3k6IEludCwKICAgIGNyb3NzaW5saW5lIHRyYW5zZm9ybTogc3VzcGVuZCAoVCkgLT4gUiwKKTogRmxvdzxSPiA9IGZsYXRNYXBNZXJnZShjb25jdXJyZW5jeSkgeyB2YWx1ZSAtPgogICAgZmxvdyB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgZW1pdCh0cmFuc2Zvcm0odmFsdWUpKQogICAgICAgIH0gY2F0Y2ggKF86IFRocm93YWJsZSkgewogICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgfQogICAgfQp9LmJ1ZmZlcigwKQoKQE9wdEluKEV4cGVyaW1lbnRhbENvcm91dGluZXNBcGk6OmNsYXNzKQppbmxpbmUgZnVuIDxULCBSPiBGbG93PFQ+LnRyYW5zZm9ybVBhcmFsbGVsU2FmZSgKICAgIGNvbmN1cnJlbmN5OiBJbnQsCiAgICBjcm9zc2lubGluZSB0cmFuc2Zvcm06IHN1c3BlbmQgRmxvd0NvbGxlY3RvcjxSPi4oVCkgLT4gUiwKKTogRmxvdzxSPiA9IGZsYXRNYXBNZXJnZShjb25jdXJyZW5jeSkgeyB2YWx1ZSAtPgogICAgZmxvdyB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdHJhbnNmb3JtKHZhbHVlKQogICAgICAgIH0gY2F0Y2ggKGU6IFRocm93YWJsZSkgewogICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgfQogICAgfQp9LmJ1ZmZlcigwKQoKaW5saW5lIGZ1biA8VCwgUj4gRmxvdzxUPi5tYXBOb3ROdWxsUGFyYWxsZWwoCiAgICBjb25jdXJyZW5jeTogSW50LAogICAgY3Jvc3NpbmxpbmUgdHJhbnNmb3JtOiBzdXNwZW5kIChUKSAtPiBSPywKKTogRmxvdzxSPiA9IG1hcFBhcmFsbGVsKGNvbmN1cnJlbmN5LCB0cmFuc2Zvcm0pLmZpbHRlck5vdE51bGwoKQoKaW5saW5lIGZ1biA8VD4gRmxvdzxUPi5vbkVhY2hJbmRleGVkKAogICAgY3Jvc3NpbmxpbmUgYWN0aW9uOiBzdXNwZW5kIChpbmRleDogSW50LCBUKSAtPiBVbml0LAopOiBGbG93PFQ+ID0gZmxvdyB7CiAgICB2YXIgaW5kZXggPSAwCiAgICBjb2xsZWN0IHsgdmFsdWUgLT4KICAgICAgICBhY3Rpb24oaW5kZXgrKywgdmFsdWUpCiAgICAgICAgZW1pdCh2YWx1ZSkKICAgIH0KfQoKaW5saW5lIGZ1biA8VCwgUj4gRmxvdzxUPi5tYXBJbmRleGVkKAogICAgY3Jvc3NpbmxpbmUgYWN0aW9uOiBzdXNwZW5kIChpbmRleDogSW50LCBUKSAtPiBSLAopOiBGbG93PFI+ID0gZmxvdyB7CiAgICB2YXIgaW5kZXggPSAwCiAgICBjb2xsZWN0IHsgdmFsdWUgLT4KICAgICAgICBlbWl0KGFjdGlvbihpbmRleCsrLCB2YWx1ZSkpCiAgICB9Cn0KCmlubGluZSBmdW4gPFQsIFI+IEZsb3c8VD4ubWFwQXN5bmMoCiAgICBjb25jdXJyZW5jeTogSW50LAogICAgY3Jvc3NpbmxpbmUgdHJhbnNmb3JtOiBzdXNwZW5kIChUKSAtPiBSCik6IEZsb3c8Uj4gPSBpZiAoY29uY3VycmVuY3kgPT0gMSkgewogICAgbWFwIHsgdHJhbnNmb3JtKGl0KSB9Cn0gZWxzZSB7CiAgICBTZW1hcGhvcmUoY29uY3VycmVuY3kpLmxldCB7IHNlbWFwaG9yZSAtPgogICAgICAgIGNoYW5uZWxGbG93IHsKICAgICAgICAgICAgY29sbGVjdCB7CiAgICAgICAgICAgICAgICBzZW1hcGhvcmUuYWNxdWlyZSgpCiAgICAgICAgICAgICAgICBzZW5kKGFzeW5jIHsgdHJhbnNmb3JtKGl0KSB9KQogICAgICAgICAgICB9CiAgICAgICAgfS5tYXAgewogICAgICAgICAgICBpdC5hd2FpdCgpCiAgICAgICAgfS5vbkVhY2ggeyBzZW1hcGhvcmUucmVsZWFzZSgpIH0KICAgIH0uYnVmZmVyKDApCn0KCmlubGluZSBmdW4gPFQsIFI+IEZsb3c8VD4ubWFwQXN5bmNJbmRleGVkKAogICAgY29uY3VycmVuY3k6IEludCwKICAgIGNyb3NzaW5saW5lIHRyYW5zZm9ybTogc3VzcGVuZCAoaW5kZXg6IEludCwgVCkgLT4gUgopOiBGbG93PFI+ID0gaWYgKGNvbmN1cnJlbmN5ID09IDEpIHsKICAgIG1hcEluZGV4ZWQgeyBpbmRleCwgdmFsdWUgLT4KICAgICAgICB0cmFuc2Zvcm0oaW5kZXgsIHZhbHVlKQogICAgfQp9IGVsc2UgewogICAgU2VtYXBob3JlKGNvbmN1cnJlbmN5KS5sZXQgeyBzZW1hcGhvcmUgLT4KICAgICAgICBjaGFubmVsRmxvdyB7CiAgICAgICAgICAgIHZhciBpbmRleCA9IDAKICAgICAgICAgICAgY29sbGVjdCB7CiAgICAgICAgICAgICAgICBzZW1hcGhvcmUuYWNxdWlyZSgpCiAgICAgICAgICAgICAgICB2YWwgaSA9IGluZGV4KysKICAgICAgICAgICAgICAgIHNlbmQoYXN5bmMgeyB0cmFuc2Zvcm0oaSwgaXQpIH0pCiAgICAgICAgICAgIH0KICAgICAgICB9Lm1hcCB7CiAgICAgICAgICAgIGl0LmF3YWl0KCkKICAgICAgICB9Lm9uRWFjaCB7IHNlbWFwaG9yZS5yZWxlYXNlKCkgfQogICAgfS5idWZmZXIoMCkKfQoKaW5saW5lIGZ1biA8VD4gRmxvdzxUPi5vbkVhY2hBc3luYygKICAgIGNvbmN1cnJlbmN5OiBJbnQsCiAgICBjcm9zc2lubGluZSBhY3Rpb246IHN1c3BlbmQgKFQpIC0+IFVuaXQKKTogRmxvdzxUPiA9IGlmIChjb25jdXJyZW5jeSA9PSAxKSB7CiAgICBvbkVhY2ggeyBhY3Rpb24oaXQpIH0KfSBlbHNlIHsKICAgIFNlbWFwaG9yZShjb25jdXJyZW5jeSkubGV0IHsgc2VtYXBob3JlIC0+CiAgICAgICAgY2hhbm5lbEZsb3cgewogICAgICAgICAgICBjb2xsZWN0IHsKICAgICAgICAgICAgICAgIHNlbWFwaG9yZS5hY3F1aXJlKCkKICAgICAgICAgICAgICAgIHNlbmQoYXN5bmMgewogICAgICAgICAgICAgICAgICAgIGFjdGlvbihpdCkKICAgICAgICAgICAgICAgICAgICBpdAogICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgfQogICAgICAgIH0ubWFwIHsKICAgICAgICAgICAgaXQuYXdhaXQoKQogICAgICAgIH0ub25FYWNoIHsgc2VtYXBob3JlLnJlbGVhc2UoKSB9CiAgICB9LmJ1ZmZlcigwKQp9CgppbmxpbmUgZnVuIDxUPiBGbG93PFQ+Lm9uRWFjaEFzeW5jSW5kZXhlZCgKICAgIGNvbmN1cnJlbmN5OiBJbnQsCiAgICBjcm9zc2lubGluZSBhY3Rpb246IHN1c3BlbmQgKGluZGV4OiBJbnQsIFQpIC0+IFVuaXQKKTogRmxvdzxUPiA9IGlmIChjb25jdXJyZW5jeSA9PSAxKSB7CiAgICBvbkVhY2hJbmRleGVkIHsgaW5kZXgsIHZhbHVlIC0+CiAgICAgICAgYWN0aW9uKGluZGV4LCB2YWx1ZSkKICAgIH0KfSBlbHNlIHsKICAgIFNlbWFwaG9yZShjb25jdXJyZW5jeSkubGV0IHsgc2VtYXBob3JlIC0+CiAgICAgICAgY2hhbm5lbEZsb3cgewogICAgICAgICAgICB2YXIgaW5kZXggPSAwCiAgICAgICAgICAgIGNvbGxlY3QgewogICAgICAgICAgICAgICAgc2VtYXBob3JlLmFjcXVpcmUoKQogICAgICAgICAgICAgICAgdmFsIGkgPSBpbmRleCsrCiAgICAgICAgICAgICAgICBzZW5kKGFzeW5jIHsKICAgICAgICAgICAgICAgICAgICBhY3Rpb24oaSwgaXQpCiAgICAgICAgICAgICAgICAgICAgaXQKICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgIH0KICAgICAgICB9Lm1hcCB7CiAgICAgICAgICAgIGl0LmF3YWl0KCkKICAgICAgICB9Lm9uRWFjaCB7IHNlbWFwaG9yZS5yZWxlYXNlKCkgfQogICAgfS5idWZmZXIoMCkKfQoKZnVuIDxUPiBGbG93PFQ+LmZsb3dXaXRoTGlmZWN5Y2xlRmlyc3QoCiAgICBsaWZlY3ljbGU6IExpZmVjeWNsZSwKICAgIG1pbkFjdGl2ZVN0YXRlOiBMaWZlY3ljbGUuU3RhdGUgPSBMaWZlY3ljbGUuU3RhdGUuU1RBUlRFRAopOiBGbG93PFQ+ID0gY2FsbGJhY2tGbG93IHsKICAgIHRyeSB7CiAgICAgICAgaWYgKCFsaWZlY3ljbGUuY3VycmVudFN0YXRlLmlzQXRMZWFzdChtaW5BY3RpdmVTdGF0ZSkpIHsKICAgICAgICAgICAgZmlyc3RPck51bGwoKT8ubGV0IHsKICAgICAgICAgICAgICAgIHRyeVNlbmQoaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgbGlmZWN5Y2xlLnJlcGVhdE9uTGlmZWN5Y2xlKG1pbkFjdGl2ZVN0YXRlKSB7CiAgICAgICAgICAgIHRoaXNAZmxvd1dpdGhMaWZlY3ljbGVGaXJzdC5jb2xsZWN0IHsKICAgICAgICAgICAgICAgIHRyeVNlbmQoaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9IGZpbmFsbHkgewogICAgICAgIGNsb3NlKCkKICAgIH0KfQoKZnVuIDxUPiBGbG93PFQ+LmZsb3dXaXRoTGlmZWN5Y2xlQW5kRGF0YWJhc2VDaGFuZ2UoCiAgICBsaWZlY3ljbGU6IExpZmVjeWNsZSwKICAgIG1pbkFjdGl2ZVN0YXRlOiBMaWZlY3ljbGUuU3RhdGUgPSBMaWZlY3ljbGUuU3RhdGUuU1RBUlRFRCwKICAgIHRhYmxlOiBTdHJpbmcKKTogRmxvdzxUPiA9IGNhbGxiYWNrRmxvdyB7CiAgICB2YXIgdXBkYXRlID0gMAogICAgdmFsIGNoYW5uZWwgPSBhcHBEYi5pbnZhbGlkYXRpb25UcmFja2VyCiAgICAgICAgLmNyZWF0ZUZsb3codGFibGUpCiAgICAgICAgLmNvbmZsYXRlKCkKICAgICAgICAub25FYWNoIHsgdXBkYXRlKysgfQogICAgICAgIC5wcm9kdWNlSW4odGhpcykKICAgIHRyeSB7CiAgICAgICAgbGlmZWN5Y2xlLnJlcGVhdE9uTGlmZWN5Y2xlKG1pbkFjdGl2ZVN0YXRlKSB7CiAgICAgICAgICAgIGlmICh1cGRhdGUgPT0gMCkgewogICAgICAgICAgICAgICAgY2hhbm5lbC5yZWNlaXZlQ2F0Y2hpbmcoKS5nZXRPck51bGwoKSA/OiByZXR1cm5AcmVwZWF0T25MaWZlY3ljbGUKICAgICAgICAgICAgfQogICAgICAgICAgICB0aGlzQGZsb3dXaXRoTGlmZWN5Y2xlQW5kRGF0YWJhc2VDaGFuZ2UuY29sbGVjdCB7CiAgICAgICAgICAgICAgICB1cGRhdGUgPSAwCiAgICAgICAgICAgICAgICB0cnlTZW5kKGl0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfSBmaW5hbGx5IHsKICAgICAgICBjaGFubmVsLmNhbmNlbCgpCiAgICAgICAgY2xvc2UoKQogICAgfQp9CgpmdW4gPFQ+IEZsb3c8VD4uZmxvd1dpdGhMaWZlY3ljbGVBbmREYXRhYmFzZUNoYW5nZUZpcnN0KAogICAgbGlmZWN5Y2xlOiBMaWZlY3ljbGUsCiAgICBtaW5BY3RpdmVTdGF0ZTogTGlmZWN5Y2xlLlN0YXRlID0gTGlmZWN5Y2xlLlN0YXRlLlNUQVJURUQsCiAgICB0YWJsZTogU3RyaW5nCik6IEZsb3c8VD4gPSBjYWxsYmFja0Zsb3cgewogICAgdmFyIHVwZGF0ZSA9IDAKICAgIHZhbCBpc0FjdGl2ZSA9IGxpZmVjeWNsZS5jdXJyZW50U3RhdGUuaXNBdExlYXN0KG1pbkFjdGl2ZVN0YXRlKQogICAgdmFsIGNoYW5uZWwgPSBhcHBEYi5pbnZhbGlkYXRpb25UcmFja2VyCiAgICAgICAgLmNyZWF0ZUZsb3codGFibGUsIGVtaXRJbml0aWFsU3RhdGUgPSBpc0FjdGl2ZSkKICAgICAgICAuY29uZmxhdGUoKQogICAgICAgIC5vbkVhY2ggeyB1cGRhdGUrKyB9CiAgICAgICAgLnByb2R1Y2VJbih0aGlzKQogICAgdHJ5IHsKICAgICAgICBpZiAoIWlzQWN0aXZlKSB7CiAgICAgICAgICAgIGZpcnN0T3JOdWxsKCk/LmxldCB7CiAgICAgICAgICAgICAgICB0cnlTZW5kKGl0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGxpZmVjeWNsZS5yZXBlYXRPbkxpZmVjeWNsZShtaW5BY3RpdmVTdGF0ZSkgewogICAgICAgICAgICBpZiAodXBkYXRlID09IDApIHsKICAgICAgICAgICAgICAgIGNoYW5uZWwucmVjZWl2ZUNhdGNoaW5nKCkuZ2V0T3JOdWxsKCkgPzogcmV0dXJuQHJlcGVhdE9uTGlmZWN5Y2xlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdGhpc0BmbG93V2l0aExpZmVjeWNsZUFuZERhdGFiYXNlQ2hhbmdlRmlyc3QuY29sbGVjdCB7CiAgICAgICAgICAgICAgICB1cGRhdGUgPSAwCiAgICAgICAgICAgICAgICB0cnlTZW5kKGl0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfSBmaW5hbGx5IHsKICAgICAgICBjaGFubmVsLmNhbmNlbCgpCiAgICAgICAgY2xvc2UoKQogICAgfQp9Cg==
+package io.legado.app.utils
+
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.repeatOnLifecycle
+import io.legado.app.data.appDb
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.async
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.FlowCollector
+import kotlinx.coroutines.flow.buffer
+import kotlinx.coroutines.flow.callbackFlow
+import kotlinx.coroutines.flow.channelFlow
+import kotlinx.coroutines.flow.conflate
+import kotlinx.coroutines.flow.filterNotNull
+import kotlinx.coroutines.flow.firstOrNull
+import kotlinx.coroutines.flow.flatMapMerge
+import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.onEach
+import kotlinx.coroutines.flow.produceIn
+import kotlinx.coroutines.sync.Semaphore
+
+@OptIn(ExperimentalCoroutinesApi::class)
+inline fun <T> Flow<T>.onEachParallel(
+    concurrency: Int,
+    crossinline action: suspend (T) -> Unit
+): Flow<T> = flatMapMerge(concurrency) { value ->
+    flow {
+        action(value)
+        emit(value)
+    }
+}.buffer(0)
+
+@OptIn(ExperimentalCoroutinesApi::class)
+inline fun <T> Flow<T>.onEachParallelSafe(
+    concurrency: Int,
+    crossinline action: suspend (T) -> Unit
+): Flow<T> = flatMapMerge(concurrency) { value ->
+    flow {
+        try {
+            action(value)
+        } catch (e: Throwable) {
+            currentCoroutineContext().ensureActive()
+        }
+        emit(value)
+    }
+}.buffer(0)
+
+@OptIn(ExperimentalCoroutinesApi::class)
+inline fun <T, R> Flow<T>.mapParallel(
+    concurrency: Int,
+    crossinline transform: suspend (T) -> R,
+): Flow<R> = flatMapMerge(concurrency) { value -> flow { emit(transform(value)) } }.buffer(0)
+
+
+@OptIn(ExperimentalCoroutinesApi::class)
+inline fun <T, R> Flow<T>.mapParallelSafe(
+    concurrency: Int,
+    crossinline transform: suspend (T) -> R,
+): Flow<R> = flatMapMerge(concurrency) { value ->
+    flow {
+        try {
+            emit(transform(value))
+        } catch (_: Throwable) {
+            currentCoroutineContext().ensureActive()
+        }
+    }
+}.buffer(0)
+
+@OptIn(ExperimentalCoroutinesApi::class)
+inline fun <T, R> Flow<T>.transformParallelSafe(
+    concurrency: Int,
+    crossinline transform: suspend FlowCollector<R>.(T) -> R,
+): Flow<R> = flatMapMerge(concurrency) { value ->
+    flow {
+        try {
+            transform(value)
+        } catch (e: Throwable) {
+            currentCoroutineContext().ensureActive()
+        }
+    }
+}.buffer(0)
+
+inline fun <T, R> Flow<T>.mapNotNullParallel(
+    concurrency: Int,
+    crossinline transform: suspend (T) -> R?,
+): Flow<R> = mapParallel(concurrency, transform).filterNotNull()
+
+inline fun <T> Flow<T>.onEachIndexed(
+    crossinline action: suspend (index: Int, T) -> Unit,
+): Flow<T> = flow {
+    var index = 0
+    collect { value ->
+        action(index++, value)
+        emit(value)
+    }
+}
+
+inline fun <T, R> Flow<T>.mapIndexed(
+    crossinline action: suspend (index: Int, T) -> R,
+): Flow<R> = flow {
+    var index = 0
+    collect { value ->
+        emit(action(index++, value))
+    }
+}
+
+inline fun <T, R> Flow<T>.mapAsync(
+    concurrency: Int,
+    crossinline transform: suspend (T) -> R
+): Flow<R> = if (concurrency == 1) {
+    map { transform(it) }
+} else {
+    Semaphore(concurrency).let { semaphore ->
+        channelFlow {
+            collect {
+                semaphore.acquire()
+                send(async { transform(it) })
+            }
+        }.map {
+            it.await()
+        }.onEach { semaphore.release() }
+    }.buffer(0)
+}
+
+inline fun <T, R> Flow<T>.mapAsyncIndexed(
+    concurrency: Int,
+    crossinline transform: suspend (index: Int, T) -> R
+): Flow<R> = if (concurrency == 1) {
+    mapIndexed { index, value ->
+        transform(index, value)
+    }
+} else {
+    Semaphore(concurrency).let { semaphore ->
+        channelFlow {
+            var index = 0
+            collect {
+                semaphore.acquire()
+                val i = index++
+                send(async { transform(i, it) })
+            }
+        }.map {
+            it.await()
+        }.onEach { semaphore.release() }
+    }.buffer(0)
+}
+
+inline fun <T> Flow<T>.onEachAsync(
+    concurrency: Int,
+    crossinline action: suspend (T) -> Unit
+): Flow<T> = if (concurrency == 1) {
+    onEach { action(it) }
+} else {
+    Semaphore(concurrency).let { semaphore ->
+        channelFlow {
+            collect {
+                semaphore.acquire()
+                send(async {
+                    action(it)
+                    it
+                })
+            }
+        }.map {
+            it.await()
+        }.onEach { semaphore.release() }
+    }.buffer(0)
+}
+
+inline fun <T> Flow<T>.onEachAsyncIndexed(
+    concurrency: Int,
+    crossinline action: suspend (index: Int, T) -> Unit
+): Flow<T> = if (concurrency == 1) {
+    onEachIndexed { index, value ->
+        action(index, value)
+    }
+} else {
+    Semaphore(concurrency).let { semaphore ->
+        channelFlow {
+            var index = 0
+            collect {
+                semaphore.acquire()
+                val i = index++
+                send(async {
+                    action(i, it)
+                    it
+                })
+            }
+        }.map {
+            it.await()
+        }.onEach { semaphore.release() }
+    }.buffer(0)
+}
+
+fun <T> Flow<T>.flowWithLifecycleFirst(
+    lifecycle: Lifecycle,
+    minActiveState: Lifecycle.State = Lifecycle.State.STARTED
+): Flow<T> = callbackFlow {
+    try {
+        if (!lifecycle.currentState.isAtLeast(minActiveState)) {
+            firstOrNull()?.let {
+                trySend(it)
+            }
+        }
+        lifecycle.repeatOnLifecycle(minActiveState) {
+            this@flowWithLifecycleFirst.collect {
+                trySend(it)
+            }
+        }
+    } finally {
+        close()
+    }
+}
+
+fun <T> Flow<T>.flowWithLifecycleAndDatabaseChange(
+    lifecycle: Lifecycle,
+    minActiveState: Lifecycle.State = Lifecycle.State.STARTED,
+    table: String
+): Flow<T> = callbackFlow {
+    var update = 0
+    val channel = appDb.invalidationTracker
+        .createFlow(table)
+        .conflate()
+        .onEach { update++ }
+        .produceIn(this)
+    try {
+        lifecycle.repeatOnLifecycle(minActiveState) {
+            if (update == 0) {
+                channel.receiveCatching().getOrNull() ?: return@repeatOnLifecycle
+            }
+            this@flowWithLifecycleAndDatabaseChange.collect {
+                update = 0
+                trySend(it)
+            }
+        }
+    } finally {
+        channel.cancel()
+        close()
+    }
+}
+
+fun <T> Flow<T>.flowWithLifecycleAndDatabaseChangeFirst(
+    lifecycle: Lifecycle,
+    minActiveState: Lifecycle.State = Lifecycle.State.STARTED,
+    table: String
+): Flow<T> = callbackFlow {
+    var update = 0
+    val isActive = lifecycle.currentState.isAtLeast(minActiveState)
+    val channel = appDb.invalidationTracker
+        .createFlow(table, emitInitialState = isActive)
+        .conflate()
+        .onEach { update++ }
+        .produceIn(this)
+    try {
+        if (!isActive) {
+            firstOrNull()?.let {
+                trySend(it)
+            }
+        }
+        lifecycle.repeatOnLifecycle(minActiveState) {
+            if (update == 0) {
+                channel.receiveCatching().getOrNull() ?: return@repeatOnLifecycle
+            }
+            this@flowWithLifecycleAndDatabaseChangeFirst.collect {
+                update = 0
+                trySend(it)
+            }
+        }
+    } finally {
+        channel.cancel()
+        close()
+    }
+}

@@ -1,1 +1,59 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBCdWJibGVQYWNrYWdlRW50cnlNZXJnZVRlc3QgewoKICAgIC8vIExlZ2FjeSBjb25zdHJ1Y3RvcnMgaW50ZW50aW9uYWxseSBvbWl0IHRoZSBvcHRpb25hbCB2ZXJzaW9uZWQgcmVzb3VyY2UgZmllbGRzLgoKICAgIEBUZXN0CiAgICBmdW4gbWVyZ2VzTG9jYWxBbmRSZW1vdGVDb3BpZXNXaXRob3V0TG9zaW5nTG9jYWxDb25maWcoKSB7CiAgICAgICAgdmFsIGxvY2FsID0gZW50cnkoInNoYXJlZCIsICJMb2NhbCBuYW1lIiwgMjAwTCwgQnViYmxlUGFja2FnZU1hbmFnZXIuU291cmNlLkxPQ0FMKQogICAgICAgIHZhbCByZW1vdGUgPSBlbnRyeSgKICAgICAgICAgICAgInNoYXJlZCIsCiAgICAgICAgICAgICJSZW1vdGUgbmFtZSIsCiAgICAgICAgICAgIDMwMEwsCiAgICAgICAgICAgIEJ1YmJsZVBhY2thZ2VNYW5hZ2VyLlNvdXJjZS5SRU1PVEUsCiAgICAgICAgICAgIHJlbW90ZVVwZGF0ZWRBdCA9IDMwMEwKICAgICAgICApCgogICAgICAgIHZhbCBtZXJnZWQgPSBCdWJibGVQYWNrYWdlTWFuYWdlci5tZXJnZUVudHJpZXMobGlzdE9mKGxvY2FsKSwgbGlzdE9mKHJlbW90ZSkpCiAgICAgICAgdmFsIHNoYXJlZCA9IG1lcmdlZC5zaW5nbGUgeyBpdC5kaXJOYW1lID09ICJzaGFyZWQiIH0KCiAgICAgICAgYXNzZXJ0RXF1YWxzKEJ1YmJsZVBhY2thZ2VNYW5hZ2VyLlNvdXJjZS5CT1RILCBzaGFyZWQuc291cmNlKQogICAgICAgIGFzc2VydEVxdWFscygiTG9jYWwgbmFtZSIsIHNoYXJlZC5jb25maWcubmFtZSkKICAgICAgICBhc3NlcnRFcXVhbHMoMzAwTCwgc2hhcmVkLnJlbW90ZVVwZGF0ZWRBdCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHNvcnRzTWVyZ2VkRW50cmllc0J5TmV3ZXN0VGltZXN0YW1wQWZ0ZXJCdWlsdGluKCkgewogICAgICAgIHZhbCBvbGRlciA9IGVudHJ5KCJvbGRlciIsICJPbGRlciIsIDEwMEwsIEJ1YmJsZVBhY2thZ2VNYW5hZ2VyLlNvdXJjZS5MT0NBTCkKICAgICAgICB2YWwgbmV3ZXIgPSBlbnRyeSgibmV3ZXIiLCAiTmV3ZXIiLCAzMDBMLCBCdWJibGVQYWNrYWdlTWFuYWdlci5Tb3VyY2UuTE9DQUwpCgogICAgICAgIHZhbCBtZXJnZWQgPSBCdWJibGVQYWNrYWdlTWFuYWdlci5tZXJnZUVudHJpZXMobGlzdE9mKG9sZGVyLCBuZXdlciksIGVtcHR5TGlzdCgpKQoKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgIGxpc3RPZihCdWJibGVQYWNrYWdlTWFuYWdlci5CVUlMVElOX0RJUl9OQU1FLCAibmV3ZXIiLCAib2xkZXIiKSwKICAgICAgICAgICAgbWVyZ2VkLm1hcCB7IGl0LmRpck5hbWUgfQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBlbnRyeSgKICAgICAgICBkaXJOYW1lOiBTdHJpbmcsCiAgICAgICAgbmFtZTogU3RyaW5nLAogICAgICAgIHVwZGF0ZWRBdDogTG9uZywKICAgICAgICBzb3VyY2U6IEJ1YmJsZVBhY2thZ2VNYW5hZ2VyLlNvdXJjZSwKICAgICAgICByZW1vdGVVcGRhdGVkQXQ6IExvbmcgPSAwTAogICAgKSA9IEJ1YmJsZVBhY2thZ2VNYW5hZ2VyLkVudHJ5KAogICAgICAgIGNvbmZpZyA9IEJ1YmJsZVBhY2thZ2VNYW5hZ2VyLkNvbmZpZygKICAgICAgICAgICAgbmFtZSA9IG5hbWUsCiAgICAgICAgICAgIGRpck5hbWUgPSBkaXJOYW1lLAogICAgICAgICAgICBzdmdUZW1wbGF0ZSA9ICI8c3ZnLz4iLAogICAgICAgICAgICB1cGRhdGVkQXQgPSB1cGRhdGVkQXQKICAgICAgICApLAogICAgICAgIHNvdXJjZSA9IHNvdXJjZSwKICAgICAgICBkaXJOYW1lID0gZGlyTmFtZSwKICAgICAgICByZW1vdGVVcGRhdGVkQXQgPSByZW1vdGVVcGRhdGVkQXQKICAgICkKfQo=
+package io.legado.app.help.config
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class BubblePackageEntryMergeTest {
+
+    // Legacy constructors intentionally omit the optional versioned resource fields.
+
+    @Test
+    fun mergesLocalAndRemoteCopiesWithoutLosingLocalConfig() {
+        val local = entry("shared", "Local name", 200L, BubblePackageManager.Source.LOCAL)
+        val remote = entry(
+            "shared",
+            "Remote name",
+            300L,
+            BubblePackageManager.Source.REMOTE,
+            remoteUpdatedAt = 300L
+        )
+
+        val merged = BubblePackageManager.mergeEntries(listOf(local), listOf(remote))
+        val shared = merged.single { it.dirName == "shared" }
+
+        assertEquals(BubblePackageManager.Source.BOTH, shared.source)
+        assertEquals("Local name", shared.config.name)
+        assertEquals(300L, shared.remoteUpdatedAt)
+    }
+
+    @Test
+    fun sortsMergedEntriesByNewestTimestampAfterBuiltin() {
+        val older = entry("older", "Older", 100L, BubblePackageManager.Source.LOCAL)
+        val newer = entry("newer", "Newer", 300L, BubblePackageManager.Source.LOCAL)
+
+        val merged = BubblePackageManager.mergeEntries(listOf(older, newer), emptyList())
+
+        assertEquals(
+            listOf(BubblePackageManager.BUILTIN_DIR_NAME, "newer", "older"),
+            merged.map { it.dirName }
+        )
+    }
+
+    private fun entry(
+        dirName: String,
+        name: String,
+        updatedAt: Long,
+        source: BubblePackageManager.Source,
+        remoteUpdatedAt: Long = 0L
+    ) = BubblePackageManager.Entry(
+        config = BubblePackageManager.Config(
+            name = name,
+            dirName = dirName,
+            svgTemplate = "<svg/>",
+            updatedAt = updatedAt
+        ),
+        source = source,
+        dirName = dirName,
+        remoteUpdatedAt = remoteUpdatedAt
+    )
+}

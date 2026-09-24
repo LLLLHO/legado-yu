@@ -1,1 +1,763 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5vcy5FbnZpcm9ubWVudAppbXBvcnQgYW5kcm9pZC53ZWJraXQuTWltZVR5cGVNYXAKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uSW50RGVmCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEuaW8uKgppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5DaGFyc2V0CmltcG9ydCBqYXZhLnRleHQuU2ltcGxlRGF0ZUZvcm1hdAppbXBvcnQgamF2YS51dGlsLioKaW1wb3J0IGphdmEudXRpbC5yZWdleC5QYXR0ZXJuCgpAU3VwcHJlc3MoInVudXNlZCIsICJNZW1iZXJWaXNpYmlsaXR5Q2FuQmVQcml2YXRlIikKb2JqZWN0IEZpbGVVdGlscyB7CgogICAgZnVuIGNyZWF0ZUZpbGVJZk5vdEV4aXN0KHJvb3Q6IEZpbGUsIHZhcmFyZyBzdWJEaXJGaWxlczogU3RyaW5nKTogRmlsZSB7CiAgICAgICAgdmFsIGZpbGVQYXRoID0gZ2V0UGF0aChyb290LCAqc3ViRGlyRmlsZXMpCiAgICAgICAgcmV0dXJuIGNyZWF0ZUZpbGVJZk5vdEV4aXN0KGZpbGVQYXRoKQogICAgfQoKICAgIGZ1biBjcmVhdGVGb2xkZXJJZk5vdEV4aXN0KHJvb3Q6IEZpbGUsIHZhcmFyZyBzdWJEaXJzOiBTdHJpbmcpOiBGaWxlIHsKICAgICAgICB2YWwgZmlsZVBhdGggPSBnZXRQYXRoKHJvb3QsICpzdWJEaXJzKQogICAgICAgIHJldHVybiBjcmVhdGVGb2xkZXJJZk5vdEV4aXN0KGZpbGVQYXRoKQogICAgfQoKICAgIGZ1biBjcmVhdGVGb2xkZXJJZk5vdEV4aXN0KGZpbGVQYXRoOiBTdHJpbmcpOiBGaWxlIHsKICAgICAgICB2YWwgZmlsZSA9IEZpbGUoZmlsZVBhdGgpCiAgICAgICAgLy/lpoLmnpzmlofku7blpLnkuI3lrZjlnKjvvIzlsLHliJvlu7rlroMKICAgICAgICBpZiAoIWZpbGUuZXhpc3RzKCkpIHsKICAgICAgICAgICAgZmlsZS5ta2RpcnMoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gZmlsZQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBjcmVhdGVGaWxlSWZOb3RFeGlzdChmaWxlUGF0aDogU3RyaW5nKTogRmlsZSB7CiAgICAgICAgdmFsIGZpbGUgPSBGaWxlKGZpbGVQYXRoKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGlmICghZmlsZS5leGlzdHMoKSkgewogICAgICAgICAgICAgICAgLy/liJvlu7rniLbnsbvmlofku7blpLkKICAgICAgICAgICAgICAgIGZpbGUucGFyZW50Py5sZXQgewogICAgICAgICAgICAgICAgICAgIGNyZWF0ZUZvbGRlcklmTm90RXhpc3QoaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAvL+WIm+W7uuaWh+S7tgogICAgICAgICAgICAgICAgZmlsZS5jcmVhdGVOZXdGaWxlKCkKICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZpbGUKICAgIH0KCiAgICBmdW4gY3JlYXRlRmlsZVdpdGhSZXBsYWNlKGZpbGVQYXRoOiBTdHJpbmcpOiBGaWxlIHsKICAgICAgICB2YWwgZmlsZSA9IEZpbGUoZmlsZVBhdGgpCiAgICAgICAgaWYgKCFmaWxlLmV4aXN0cygpKSB7CiAgICAgICAgICAgIC8v5Yib5bu654i257G75paH5Lu25aS5CiAgICAgICAgICAgIGZpbGUucGFyZW50Py5sZXQgewogICAgICAgICAgICAgICAgY3JlYXRlRm9sZGVySWZOb3RFeGlzdChpdCkKICAgICAgICAgICAgfQogICAgICAgICAgICAvL+WIm+W7uuaWh+S7tgogICAgICAgICAgICBmaWxlLmNyZWF0ZU5ld0ZpbGUoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGZpbGUuZGVsZXRlKCkKICAgICAgICAgICAgZmlsZS5jcmVhdGVOZXdGaWxlKCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZpbGUKICAgIH0KCiAgICBmdW4gZ2V0UGF0aChyb290UGF0aDogU3RyaW5nLCB2YXJhcmcgc3ViRGlyRmlsZXM6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIHBhdGggPSBTdHJpbmdCdWlsZGVyKHJvb3RQYXRoKQogICAgICAgIHN1YkRpckZpbGVzLmZvckVhY2ggewogICAgICAgICAgICBpZiAoaXQuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBpZiAoIXBhdGguZW5kc1dpdGgoRmlsZS5zZXBhcmF0b3IpKSB7CiAgICAgICAgICAgICAgICAgICAgcGF0aC5hcHBlbmQoRmlsZS5zZXBhcmF0b3IpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBwYXRoLmFwcGVuZChpdCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gcGF0aC50b1N0cmluZygpCiAgICB9CgogICAgZnVuIGdldFBhdGgocm9vdDogRmlsZSwgdmFyYXJnIHN1YkRpckZpbGVzOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBwYXRoID0gU3RyaW5nQnVpbGRlcihyb290LmFic29sdXRlUGF0aCkKICAgICAgICBzdWJEaXJGaWxlcy5mb3JFYWNoIHsKICAgICAgICAgICAgaWYgKGl0LmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgcGF0aC5hcHBlbmQoRmlsZS5zZXBhcmF0b3IpLmFwcGVuZChpdCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gcGF0aC50b1N0cmluZygpCiAgICB9CgogICAgZnVuIGdldENhY2hlUGF0aCgpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBhcHBDdHguZXh0ZXJuYWxDYWNoZS5hYnNvbHV0ZVBhdGgKICAgIH0KCiAgICBmdW4gZ2V0U2RDYXJkUGF0aCgpOiBTdHJpbmcgewogICAgICAgIHZhciBzZENhcmREaXJlY3RvcnkgPSBFbnZpcm9ubWVudC5nZXRFeHRlcm5hbFN0b3JhZ2VEaXJlY3RvcnkoKS5hYnNvbHV0ZVBhdGgKICAgICAgICB0cnkgewogICAgICAgICAgICBzZENhcmREaXJlY3RvcnkgPSBGaWxlKHNkQ2FyZERpcmVjdG9yeSkuY2Fub25pY2FsUGF0aAogICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHNkQ2FyZERpcmVjdG9yeQogICAgfQoKICAgIGNvbnN0IHZhbCBCWV9OQU1FX0FTQyA9IDAKICAgIGNvbnN0IHZhbCBCWV9OQU1FX0RFU0MgPSAxCiAgICBjb25zdCB2YWwgQllfVElNRV9BU0MgPSAyCiAgICBjb25zdCB2YWwgQllfVElNRV9ERVNDID0gMwogICAgY29uc3QgdmFsIEJZX1NJWkVfQVNDID0gNAogICAgY29uc3QgdmFsIEJZX1NJWkVfREVTQyA9IDUKICAgIGNvbnN0IHZhbCBCWV9FWFRFTlNJT05fQVNDID0gNgogICAgY29uc3QgdmFsIEJZX0VYVEVOU0lPTl9ERVNDID0gNwoKICAgIEBJbnREZWYodmFsdWUgPSBbQllfTkFNRV9BU0MsIEJZX05BTUVfREVTQywgQllfVElNRV9BU0MsIEJZX1RJTUVfREVTQywgQllfU0laRV9BU0MsIEJZX1NJWkVfREVTQywgQllfRVhURU5TSU9OX0FTQywgQllfRVhURU5TSU9OX0RFU0NdKQogICAgQFJldGVudGlvbihBbm5vdGF0aW9uUmV0ZW50aW9uLlNPVVJDRSkKICAgIGFubm90YXRpb24gY2xhc3MgU29ydFR5cGUKCiAgICAvKioKICAgICAqIOWwhuebruW9leWIhumalOespue7n+S4gOS4uuW5s+WPsOm7mOiupOeahOWIhumalOespu+8jOW5tuS4uuebruW9lee7k+Wwvua3u+WKoOWIhumalOespgogICAgICovCiAgICBmdW4gc2VwYXJhdG9yKHBhdGg6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFyIHBhdGgxID0gcGF0aAogICAgICAgIHZhbCBzZXBhcmF0b3IgPSBGaWxlLnNlcGFyYXRvcgogICAgICAgIHBhdGgxID0gcGF0aDEucmVwbGFjZSgiXFwiLCBzZXBhcmF0b3IpCiAgICAgICAgaWYgKCFwYXRoMS5lbmRzV2l0aChzZXBhcmF0b3IpKSB7CiAgICAgICAgICAgIHBhdGgxICs9IHNlcGFyYXRvcgogICAgICAgIH0KICAgICAgICByZXR1cm4gcGF0aDEKICAgIH0KCiAgICBmdW4gY2xvc2VTaWxlbnRseShjOiBDbG9zZWFibGU/KSB7CiAgICAgICAgaWYgKGMgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYy5jbG9zZSgpCiAgICAgICAgfSBjYXRjaCAoaWdub3JlZDogSU9FeGNlcHRpb24pIHsKICAgICAgICB9CgogICAgfQoKICAgIC8qKgogICAgICog5YiX5Ye65oyH5a6a55uu5b2V5LiL55qE5omA5pyJ5a2Q55uu5b2VCiAgICAgKi8KICAgIEBKdm1PdmVybG9hZHMKICAgIGZ1biBsaXN0RGlycygKICAgICAgICBzdGFydERpclBhdGg6IFN0cmluZywKICAgICAgICBleGNsdWRlRGlyczogQXJyYXk8U3RyaW5nPj8gPSBudWxsLCBAU29ydFR5cGUgc29ydFR5cGU6IEludCA9IEJZX05BTUVfQVNDCiAgICApOiBBcnJheTxGaWxlPiB7CiAgICAgICAgdmFyIGV4Y2x1ZGVEaXJzMSA9IGV4Y2x1ZGVEaXJzCiAgICAgICAgdmFsIGRpckxpc3QgPSBBcnJheUxpc3Q8RmlsZT4oKQogICAgICAgIHZhbCBzdGFydERpciA9IEZpbGUoc3RhcnREaXJQYXRoKQogICAgICAgIGlmICghc3RhcnREaXIuaXNEaXJlY3RvcnkpIHsKICAgICAgICAgICAgcmV0dXJuIGFycmF5T2YoKQogICAgICAgIH0KICAgICAgICB2YWwgZGlycyA9IHN0YXJ0RGlyLmxpc3RGaWxlcyhGaWxlRmlsdGVyIHsgZiAtPgogICAgICAgICAgICBpZiAoZiA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICByZXR1cm5ARmlsZUZpbHRlciBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgICAgIGYuaXNEaXJlY3RvcnkKICAgICAgICB9KSA/OiByZXR1cm4gYXJyYXlPZigpCiAgICAgICAgaWYgKGV4Y2x1ZGVEaXJzMSA9PSBudWxsKSB7CiAgICAgICAgICAgIGV4Y2x1ZGVEaXJzMSA9IGFycmF5T2YoKQogICAgICAgIH0KICAgICAgICBmb3IgKGRpciBpbiBkaXJzKSB7CiAgICAgICAgICAgIHZhbCBmaWxlID0gZGlyLmFic29sdXRlRmlsZQogICAgICAgICAgICBpZiAoIWV4Y2x1ZGVEaXJzMS5jb250ZW50RGVlcFRvU3RyaW5nKCkuY29udGFpbnMoZmlsZS5uYW1lKSkgewogICAgICAgICAgICAgICAgZGlyTGlzdC5hZGQoZmlsZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB3aGVuIChzb3J0VHlwZSkgewogICAgICAgICAgICBCWV9OQU1FX0FTQyAtPiBDb2xsZWN0aW9ucy5zb3J0KGRpckxpc3QsIFNvcnRCeU5hbWUoKSkKICAgICAgICAgICAgQllfTkFNRV9ERVNDIC0+IHsKICAgICAgICAgICAgICAgIENvbGxlY3Rpb25zLnNvcnQoZGlyTGlzdCwgU29ydEJ5TmFtZSgpKQogICAgICAgICAgICAgICAgZGlyTGlzdC5yZXZlcnNlKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBCWV9USU1FX0FTQyAtPiBDb2xsZWN0aW9ucy5zb3J0KGRpckxpc3QsIFNvcnRCeVRpbWUoKSkKICAgICAgICAgICAgQllfVElNRV9ERVNDIC0+IHsKICAgICAgICAgICAgICAgIENvbGxlY3Rpb25zLnNvcnQoZGlyTGlzdCwgU29ydEJ5VGltZSgpKQogICAgICAgICAgICAgICAgZGlyTGlzdC5yZXZlcnNlKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBCWV9TSVpFX0FTQyAtPiBDb2xsZWN0aW9ucy5zb3J0KGRpckxpc3QsIFNvcnRCeVNpemUoKSkKICAgICAgICAgICAgQllfU0laRV9ERVNDIC0+IHsKICAgICAgICAgICAgICAgIENvbGxlY3Rpb25zLnNvcnQoZGlyTGlzdCwgU29ydEJ5U2l6ZSgpKQogICAgICAgICAgICAgICAgZGlyTGlzdC5yZXZlcnNlKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBCWV9FWFRFTlNJT05fQVNDIC0+IENvbGxlY3Rpb25zLnNvcnQoZGlyTGlzdCwgU29ydEJ5RXh0ZW5zaW9uKCkpCiAgICAgICAgICAgIEJZX0VYVEVOU0lPTl9ERVNDIC0+IHsKICAgICAgICAgICAgICAgIENvbGxlY3Rpb25zLnNvcnQoZGlyTGlzdCwgU29ydEJ5RXh0ZW5zaW9uKCkpCiAgICAgICAgICAgICAgICBkaXJMaXN0LnJldmVyc2UoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBkaXJMaXN0LnRvVHlwZWRBcnJheSgpCiAgICB9CgogICAgLyoqCiAgICAgKiDliJflh7rmjIflrprnm67lvZXkuIvnmoTmiYDmnInlrZDnm67lvZXlj4rmiYDmnInmlofku7YKICAgICAqLwogICAgQEp2bU92ZXJsb2FkcwogICAgZnVuIGxpc3REaXJzQW5kRmlsZXMoCiAgICAgICAgc3RhcnREaXJQYXRoOiBTdHJpbmcsCiAgICAgICAgYWxsb3dFeHRlbnNpb25zOiBBcnJheTxTdHJpbmc+PyA9IG51bGwKICAgICk6IEFycmF5PEZpbGU+PyB7CiAgICAgICAgdmFsIGRpcnM6IEFycmF5PEZpbGU+PwogICAgICAgIHZhbCBmaWxlczogQXJyYXk8RmlsZT4/ID0gaWYgKGFsbG93RXh0ZW5zaW9ucyA9PSBudWxsKSB7CiAgICAgICAgICAgIGxpc3RGaWxlcyhzdGFydERpclBhdGgpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbGlzdEZpbGVzKHN0YXJ0RGlyUGF0aCwgYWxsb3dFeHRlbnNpb25zKQogICAgICAgIH0KICAgICAgICBkaXJzID0gbGlzdERpcnMoc3RhcnREaXJQYXRoKQogICAgICAgIGlmIChmaWxlcyA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQogICAgICAgIHJldHVybiBkaXJzICsgZmlsZXMKICAgIH0KCiAgICAvKioKICAgICAqIOWIl+WHuuaMh+WumuebruW9leS4i+eahOaJgOacieaWh+S7tgogICAgICovCiAgICBASnZtT3ZlcmxvYWRzCiAgICBmdW4gbGlzdEZpbGVzKAogICAgICAgIHN0YXJ0RGlyUGF0aDogU3RyaW5nLAogICAgICAgIGZpbHRlclBhdHRlcm46IFBhdHRlcm4/ID0gbnVsbCwgQFNvcnRUeXBlIHNvcnRUeXBlOiBJbnQgPSBCWV9OQU1FX0FTQwogICAgKTogQXJyYXk8RmlsZT4gewogICAgICAgIHZhbCBmaWxlTGlzdCA9IEFycmF5TGlzdDxGaWxlPigpCiAgICAgICAgdmFsIGYgPSBGaWxlKHN0YXJ0RGlyUGF0aCkKICAgICAgICBpZiAoIWYuaXNEaXJlY3RvcnkpIHsKICAgICAgICAgICAgcmV0dXJuIGFycmF5T2YoKQogICAgICAgIH0KICAgICAgICB2YWwgZmlsZXMgPSBmLmxpc3RGaWxlcyhGaWxlRmlsdGVyIHsgZmlsZSAtPgogICAgICAgICAgICBpZiAoZmlsZSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICByZXR1cm5ARmlsZUZpbHRlciBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChmaWxlLmlzRGlyZWN0b3J5KSB7CiAgICAgICAgICAgICAgICByZXR1cm5ARmlsZUZpbHRlciBmYWxzZQogICAgICAgICAgICB9CgogICAgICAgICAgICBmaWx0ZXJQYXR0ZXJuPy5tYXRjaGVyKGZpbGUubmFtZSk/LmZpbmQoKSA/OiB0cnVlCiAgICAgICAgfSkKICAgICAgICAgICAgPzogcmV0dXJuIGFycmF5T2YoKQogICAgICAgIGZvciAoZmlsZSBpbiBmaWxlcykgewogICAgICAgICAgICBmaWxlTGlzdC5hZGQoZmlsZS5hYnNvbHV0ZUZpbGUpCiAgICAgICAgfQogICAgICAgIHdoZW4gKHNvcnRUeXBlKSB7CiAgICAgICAgICAgIEJZX05BTUVfQVNDIC0+IENvbGxlY3Rpb25zLnNvcnQoZmlsZUxpc3QsIFNvcnRCeU5hbWUoKSkKICAgICAgICAgICAgQllfTkFNRV9ERVNDIC0+IHsKICAgICAgICAgICAgICAgIENvbGxlY3Rpb25zLnNvcnQoZmlsZUxpc3QsIFNvcnRCeU5hbWUoKSkKICAgICAgICAgICAgICAgIGZpbGVMaXN0LnJldmVyc2UoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIEJZX1RJTUVfQVNDIC0+IENvbGxlY3Rpb25zLnNvcnQoZmlsZUxpc3QsIFNvcnRCeVRpbWUoKSkKICAgICAgICAgICAgQllfVElNRV9ERVNDIC0+IHsKICAgICAgICAgICAgICAgIENvbGxlY3Rpb25zLnNvcnQoZmlsZUxpc3QsIFNvcnRCeVRpbWUoKSkKICAgICAgICAgICAgICAgIGZpbGVMaXN0LnJldmVyc2UoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIEJZX1NJWkVfQVNDIC0+IENvbGxlY3Rpb25zLnNvcnQoZmlsZUxpc3QsIFNvcnRCeVNpemUoKSkKICAgICAgICAgICAgQllfU0laRV9ERVNDIC0+IHsKICAgICAgICAgICAgICAgIENvbGxlY3Rpb25zLnNvcnQoZmlsZUxpc3QsIFNvcnRCeVNpemUoKSkKICAgICAgICAgICAgICAgIGZpbGVMaXN0LnJldmVyc2UoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIEJZX0VYVEVOU0lPTl9BU0MgLT4gQ29sbGVjdGlvbnMuc29ydChmaWxlTGlzdCwgU29ydEJ5RXh0ZW5zaW9uKCkpCiAgICAgICAgICAgIEJZX0VYVEVOU0lPTl9ERVNDIC0+IHsKICAgICAgICAgICAgICAgIENvbGxlY3Rpb25zLnNvcnQoZmlsZUxpc3QsIFNvcnRCeUV4dGVuc2lvbigpKQogICAgICAgICAgICAgICAgZmlsZUxpc3QucmV2ZXJzZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZpbGVMaXN0LnRvVHlwZWRBcnJheSgpCiAgICB9CgogICAgLyoqCiAgICAgKiDliJflh7rmjIflrprnm67lvZXkuIvnmoTmiYDmnInmlofku7YKICAgICAqLwogICAgZnVuIGxpc3RGaWxlcyhzdGFydERpclBhdGg6IFN0cmluZywgYWxsb3dFeHRlbnNpb25zOiBBcnJheTxTdHJpbmc+Pyk6IEFycmF5PEZpbGU+PyB7CiAgICAgICAgdmFsIGZpbGUgPSBGaWxlKHN0YXJ0RGlyUGF0aCkKICAgICAgICByZXR1cm4gZmlsZS5saXN0RmlsZXMgeyBfLCBuYW1lIC0+CiAgICAgICAgICAgIC8v6L+U5Zue5b2T5YmN55uu5b2V5omA5pyJ5Lul5p+Q5Lqb5omp5bGV5ZCN57uT5bC+55qE5paH5Lu2CiAgICAgICAgICAgIHZhbCBleHRlbnNpb24gPSBnZXRFeHRlbnNpb24obmFtZSkKICAgICAgICAgICAgYWxsb3dFeHRlbnNpb25zPy5jb250ZW50RGVlcFRvU3RyaW5nKCk/LmNvbnRhaW5zKGV4dGVuc2lvbikgPT0gdHJ1ZQogICAgICAgICAgICAgICAgICAgIHx8IGFsbG93RXh0ZW5zaW9ucyA9PSBudWxsCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog5YiX5Ye65oyH5a6a55uu5b2V5LiL55qE5omA5pyJ5paH5Lu2CiAgICAgKi8KICAgIGZ1biBsaXN0RmlsZXMoc3RhcnREaXJQYXRoOiBTdHJpbmcsIGFsbG93RXh0ZW5zaW9uOiBTdHJpbmc/KTogQXJyYXk8RmlsZT4/IHsKICAgICAgICByZXR1cm4gaWYgKGFsbG93RXh0ZW5zaW9uID09IG51bGwpCiAgICAgICAgICAgIGxpc3RGaWxlcyhzdGFydERpclBhdGgsIGFsbG93RXh0ZW5zaW9uID0gbnVsbCkKICAgICAgICBlbHNlCiAgICAgICAgICAgIGxpc3RGaWxlcyhzdGFydERpclBhdGgsIGFycmF5T2YoYWxsb3dFeHRlbnNpb24pKQogICAgfQoKICAgIC8qKgogICAgICog5Yik5pat5paH5Lu25oiW55uu5b2V5piv5ZCm5a2Y5ZyoCiAgICAgKi8KICAgIGZ1biBleGlzdChwYXRoOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgZmlsZSA9IEZpbGUocGF0aCkKICAgICAgICByZXR1cm4gZmlsZS5leGlzdHMoKQogICAgfQoKICAgIC8qKgogICAgICog5Yig6Zmk5paH5Lu25oiW55uu5b2VCiAgICAgKi8KICAgIEBKdm1PdmVybG9hZHMKICAgIGZ1biBkZWxldGUoZmlsZTogRmlsZSwgZGVsZXRlUm9vdERpcjogQm9vbGVhbiA9IGZhbHNlKTogQm9vbGVhbiB7CiAgICAgICAgdmFyIHJlc3VsdCA9IGZhbHNlCiAgICAgICAgaWYgKGZpbGUuaXNGaWxlKSB7CiAgICAgICAgICAgIC8v5piv5paH5Lu2CiAgICAgICAgICAgIHJlc3VsdCA9IGRlbGV0ZVJlc29sdmVFQlVTWShmaWxlKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIC8v5piv55uu5b2VCiAgICAgICAgICAgIHZhbCBmaWxlcyA9IGZpbGUubGlzdEZpbGVzKCkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgICAgIGlmIChmaWxlcy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgIHJlc3VsdCA9IGRlbGV0ZVJvb3REaXIgJiYgZGVsZXRlUmVzb2x2ZUVCVVNZKGZpbGUpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBmb3IgKGYgaW4gZmlsZXMpIHsKICAgICAgICAgICAgICAgICAgICBkZWxldGUoZiwgZGVsZXRlUm9vdERpcikKICAgICAgICAgICAgICAgICAgICByZXN1bHQgPSBkZWxldGVSZXNvbHZlRUJVU1koZikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoZGVsZXRlUm9vdERpcikgewogICAgICAgICAgICAgICAgcmVzdWx0ID0gZGVsZXRlUmVzb2x2ZUVCVVNZKGZpbGUpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgfQoKICAgIC8qKgogICAgICogYnVnOiBvcGVuIGZhaWxlZDogRUJVU1kgKERldmljZSBvciByZXNvdXJjZSBidXN5KQogICAgICogZml4OiBodHRwOi8vc3RhY2tvdmVyZmxvdy5jb20vcXVlc3Rpb25zLzExNTM5NjU3L29wZW4tZmFpbGVkLWVidXN5LWRldmljZS1vci1yZXNvdXJjZS1idXN5CiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGRlbGV0ZVJlc29sdmVFQlVTWShmaWxlOiBGaWxlKTogQm9vbGVhbiB7CiAgICAgICAgLy8gQmVmb3JlIHlvdSBkZWxldGUgYSBEaXJlY3Rvcnkgb3IgRmlsZTogcmVuYW1lIGl0IQogICAgICAgIHZhbCB0byA9IEZpbGUoZmlsZS5hYnNvbHV0ZVBhdGggKyBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSkKCiAgICAgICAgZmlsZS5yZW5hbWVUbyh0bykKICAgICAgICByZXR1cm4gdG8uZGVsZXRlKCkKICAgIH0KCiAgICAvKioKICAgICAqIOWIoOmZpOaWh+S7tuaIluebruW9lQogICAgICovCiAgICBASnZtT3ZlcmxvYWRzCiAgICBmdW4gZGVsZXRlKHBhdGg6IFN0cmluZywgZGVsZXRlUm9vdERpcjogQm9vbGVhbiA9IHRydWUpOiBCb29sZWFuIHsKICAgICAgICB2YWwgZmlsZSA9IEZpbGUocGF0aCkKCiAgICAgICAgcmV0dXJuIGlmIChmaWxlLmV4aXN0cygpKSB7CiAgICAgICAgICAgIGRlbGV0ZShmaWxlLCBkZWxldGVSb290RGlyKQogICAgICAgIH0gZWxzZSBmYWxzZQogICAgfQoKICAgIC8qKgogICAgICog5aSN5Yi25paH5Lu25Li65Y+m5LiA5Liq5paH5Lu277yM5oiW5aSN5Yi25p+Q55uu5b2V5LiL55qE5omA5pyJ5paH5Lu25Y+K55uu5b2V5Yiw5Y+m5LiA5Liq55uu5b2V5LiLCiAgICAgKi8KICAgIGZ1biBjb3B5KHNyYzogU3RyaW5nLCB0YXI6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHZhbCBzcmNGaWxlID0gRmlsZShzcmMpCiAgICAgICAgcmV0dXJuIHNyY0ZpbGUuZXhpc3RzKCkgJiYgY29weShzcmNGaWxlLCBGaWxlKHRhcikpCiAgICB9CgogICAgLyoqCiAgICAgKiDlpI3liLbmlofku7bmiJbnm67lvZUKICAgICAqLwogICAgZnVuIGNvcHkoc3JjOiBGaWxlLCB0YXI6IEZpbGUpOiBCb29sZWFuIHsKICAgICAgICB0cnkgewogICAgICAgICAgICBpZiAoc3JjLmlzRmlsZSkgewogICAgICAgICAgICAgICAgdmFsIGlucHV0U3RyZWFtID0gRmlsZUlucHV0U3RyZWFtKHNyYykKICAgICAgICAgICAgICAgIHZhbCBvdXRwdXRTdHJlYW0gPSBGaWxlT3V0cHV0U3RyZWFtKHRhcikKICAgICAgICAgICAgICAgIGlucHV0U3RyZWFtLnVzZSB7CiAgICAgICAgICAgICAgICAgICAgb3V0cHV0U3RyZWFtLnVzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlucHV0U3RyZWFtLmNvcHlUbyhvdXRwdXRTdHJlYW0pCiAgICAgICAgICAgICAgICAgICAgICAgIG91dHB1dFN0cmVhbS5mbHVzaCgpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgaWYgKHNyYy5pc0RpcmVjdG9yeSkgewogICAgICAgICAgICAgICAgdGFyLm1rZGlycygpCiAgICAgICAgICAgICAgICBzcmMubGlzdEZpbGVzKCk/LmZvckVhY2ggeyBmaWxlIC0+CiAgICAgICAgICAgICAgICAgICAgY29weShmaWxlLmFic29sdXRlRmlsZSwgRmlsZSh0YXIuYWJzb2x1dGVGaWxlLCBmaWxlLm5hbWUpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KCiAgICB9CgogICAgLyoqCiAgICAgKiDnp7vliqjmlofku7bmiJbnm67lvZUKICAgICAqLwogICAgZnVuIG1vdmUoc3JjOiBTdHJpbmcsIHRhcjogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIG1vdmUoRmlsZShzcmMpLCBGaWxlKHRhcikpCiAgICB9CgogICAgLyoqCiAgICAgKiDnp7vliqjmlofku7bmiJbnm67lvZUKICAgICAqLwogICAgZnVuIG1vdmUoc3JjOiBGaWxlLCB0YXI6IEZpbGUpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gcmVuYW1lKHNyYywgdGFyKQogICAgfQoKICAgIC8qKgogICAgICog5paH5Lu26YeN5ZG95ZCNCiAgICAgKi8KICAgIGZ1biByZW5hbWUob2xkUGF0aDogU3RyaW5nLCBuZXdQYXRoOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gcmVuYW1lKEZpbGUob2xkUGF0aCksIEZpbGUobmV3UGF0aCkpCiAgICB9CgogICAgLyoqCiAgICAgKiDmlofku7bph43lkb3lkI0KICAgICAqLwogICAgZnVuIHJlbmFtZShzcmM6IEZpbGUsIHRhcjogRmlsZSk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBzcmMucmVuYW1lVG8odGFyKQogICAgfQoKICAgIC8qKgogICAgICog6K+75Y+W5paH5pys5paH5Lu2LCDlpLHotKXlsIbov5Tlm57nqbrkuLIKICAgICAqLwogICAgQEp2bU92ZXJsb2FkcwogICAgZnVuIHJlYWRUZXh0KGZpbGVwYXRoOiBTdHJpbmcsIGNoYXJzZXQ6IFN0cmluZyA9ICJ1dGYtOCIpOiBTdHJpbmcgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBkYXRhID0gcmVhZEJ5dGVzKGZpbGVwYXRoKQogICAgICAgICAgICBpZiAoZGF0YSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gU3RyaW5nKGRhdGEsIENoYXJzZXQuZm9yTmFtZShjaGFyc2V0KSkudHJpbSB7IGl0IDw9ICcgJyB9CiAgICAgICAgICAgIH0KICAgICAgICB9IGNhdGNoIChpZ25vcmVkOiBVbnN1cHBvcnRlZEVuY29kaW5nRXhjZXB0aW9uKSB7CiAgICAgICAgfQoKICAgICAgICByZXR1cm4gIiIKICAgIH0KCiAgICAvKioKICAgICAqIOivu+WPluaWh+S7tuWGheWuuSwg5aSx6LSl5bCG6L+U5Zue56m65LiyCiAgICAgKi8KICAgIGZ1biByZWFkQnl0ZXMoZmlsZXBhdGg6IFN0cmluZyk6IEJ5dGVBcnJheT8gewogICAgICAgIHZhciBmaXM6IEZpbGVJbnB1dFN0cmVhbT8gPSBudWxsCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgZmlzID0gRmlsZUlucHV0U3RyZWFtKGZpbGVwYXRoKQogICAgICAgICAgICB2YWwgb3V0cHV0U3RyZWFtID0gQnl0ZUFycmF5T3V0cHV0U3RyZWFtKCkKICAgICAgICAgICAgdmFsIGJ1ZmZlciA9IEJ5dGVBcnJheSgxMDI0KQogICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgdmFsIGxlbiA9IGZpcy5yZWFkKGJ1ZmZlciwgMCwgYnVmZmVyLnNpemUpCiAgICAgICAgICAgICAgICBpZiAobGVuID09IC0xKSB7CiAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgb3V0cHV0U3RyZWFtLndyaXRlKGJ1ZmZlciwgMCwgbGVuKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBkYXRhID0gb3V0cHV0U3RyZWFtLnRvQnl0ZUFycmF5KCkKICAgICAgICAgICAgb3V0cHV0U3RyZWFtLmNsb3NlKCkKICAgICAgICAgICAgcmV0dXJuIGRhdGEKICAgICAgICB9IGNhdGNoIChlOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIGNsb3NlU2lsZW50bHkoZmlzKQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOS/neWtmOaWh+acrOWGheWuuQogICAgICovCiAgICBASnZtT3ZlcmxvYWRzCiAgICBmdW4gd3JpdGVUZXh0KGZpbGVwYXRoOiBTdHJpbmcsIGNvbnRlbnQ6IFN0cmluZywgY2hhcnNldDogU3RyaW5nID0gInV0Zi04Iik6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICB3cml0ZUJ5dGVzKGZpbGVwYXRoLCBjb250ZW50LnRvQnl0ZUFycmF5KGNoYXJzZXQoY2hhcnNldCkpKQogICAgICAgIH0gY2F0Y2ggKGU6IFVuc3VwcG9ydGVkRW5jb2RpbmdFeGNlcHRpb24pIHsKICAgICAgICAgICAgZmFsc2UKICAgICAgICB9CgogICAgfQoKICAgIC8qKgogICAgICog5L+d5a2Y5paH5Lu25YaF5a65CiAgICAgKi8KICAgIGZ1biB3cml0ZUJ5dGVzKGZpbGVwYXRoOiBTdHJpbmcsIGRhdGE6IEJ5dGVBcnJheSk6IEJvb2xlYW4gewogICAgICAgIHZhbCBmaWxlID0gRmlsZShmaWxlcGF0aCkKICAgICAgICB2YXIgZm9zOiBGaWxlT3V0cHV0U3RyZWFtPyA9IG51bGwKICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgaWYgKCFmaWxlLmV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICBmaWxlLnBhcmVudEZpbGU/Lm1rZGlycygpCiAgICAgICAgICAgICAgICBmaWxlLmNyZWF0ZU5ld0ZpbGUoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGZvcyA9IEZpbGVPdXRwdXRTdHJlYW0oZmlsZXBhdGgpCiAgICAgICAgICAgIGZvcy53cml0ZShkYXRhKQogICAgICAgICAgICB0cnVlCiAgICAgICAgfSBjYXRjaCAoZTogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgZmFsc2UKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBjbG9zZVNpbGVudGx5KGZvcykKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDkv53lrZjmlofku7blhoXlrrkKICAgICAqLwogICAgZnVuIHdyaXRlSW5wdXRTdHJlYW0oZmlsZXBhdGg6IFN0cmluZywgZGF0YTogSW5wdXRTdHJlYW0pOiBCb29sZWFuIHsKICAgICAgICB2YWwgZmlsZSA9IEZpbGUoZmlsZXBhdGgpCiAgICAgICAgcmV0dXJuIHdyaXRlSW5wdXRTdHJlYW0oZmlsZSwgZGF0YSkKICAgIH0KCiAgICAvKioKICAgICAqIOS/neWtmOaWh+S7tuWGheWuuQogICAgICovCiAgICBmdW4gd3JpdGVJbnB1dFN0cmVhbShmaWxlOiBGaWxlLCBkYXRhOiBJbnB1dFN0cmVhbSk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICBpZiAoIWZpbGUuZXhpc3RzKCkpIHsKICAgICAgICAgICAgICAgIGZpbGUucGFyZW50RmlsZT8ubWtkaXJzKCkKICAgICAgICAgICAgICAgIGZpbGUuY3JlYXRlTmV3RmlsZSgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZGF0YS51c2UgewogICAgICAgICAgICAgICAgRmlsZU91dHB1dFN0cmVhbShmaWxlKS51c2UgeyBmb3MgLT4KICAgICAgICAgICAgICAgICAgICBkYXRhLmNvcHlUbyhmb3MpCiAgICAgICAgICAgICAgICAgICAgZm9zLmZsdXNoKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB0cnVlCiAgICAgICAgfSBjYXRjaCAoZTogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgZmFsc2UKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDov73liqDmlofmnKzlhoXlrrkKICAgICAqLwogICAgZnVuIGFwcGVuZFRleHQocGF0aDogU3RyaW5nLCBjb250ZW50OiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgZmlsZSA9IEZpbGUocGF0aCkKICAgICAgICB2YXIgd3JpdGVyOiBGaWxlV3JpdGVyPyA9IG51bGwKICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgaWYgKCFmaWxlLmV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICBmaWxlLmNyZWF0ZU5ld0ZpbGUoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHdyaXRlciA9IEZpbGVXcml0ZXIoZmlsZSwgdHJ1ZSkKICAgICAgICAgICAgd3JpdGVyLndyaXRlKGNvbnRlbnQpCiAgICAgICAgICAgIHRydWUKICAgICAgICB9IGNhdGNoIChlOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICBmYWxzZQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIGNsb3NlU2lsZW50bHkod3JpdGVyKQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOiOt+WPluaWh+S7tuWkp+WwjwogICAgICovCiAgICBmdW4gZ2V0TGVuZ3RoKHBhdGg6IFN0cmluZyk6IExvbmcgewogICAgICAgIHZhbCBmaWxlID0gRmlsZShwYXRoKQogICAgICAgIHJldHVybiBpZiAoIWZpbGUuaXNGaWxlIHx8ICFmaWxlLmV4aXN0cygpKSB7CiAgICAgICAgICAgIDAKICAgICAgICB9IGVsc2UgZmlsZS5sZW5ndGgoKQogICAgfQoKICAgIC8qKgogICAgICog6I635Y+W5paH5Lu25oiW572R5Z2A55qE5ZCN56ew77yI5YyF5ous5ZCO57yA77yJCiAgICAgKi8KICAgIGZ1biBnZXROYW1lKHBhdGg6IFN0cmluZz8pOiBTdHJpbmcgewogICAgICAgIGlmIChwYXRoID09IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuICIiCiAgICAgICAgfQogICAgICAgIHZhbCBwb3MgPSBwYXRoLmxhc3RJbmRleE9mKEZpbGUuc2VwYXJhdG9yKQogICAgICAgIHJldHVybiBpZiAoMCA8PSBwb3MpIHsKICAgICAgICAgICAgcGF0aC5zdWJzdHJpbmcocG9zICsgMSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBwYXRoCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog6I635Y+W5paH5Lu25ZCN77yI5LiN5YyF5ous5omp5bGV5ZCN77yJCiAgICAgKi8KICAgIGZ1biBnZXROYW1lRXhjbHVkZUV4dGVuc2lvbihwYXRoOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICB2YXIgZmlsZU5hbWUgPSBGaWxlKHBhdGgpLm5hbWUKICAgICAgICAgICAgdmFsIGxhc3RJbmRleE9mID0gZmlsZU5hbWUubGFzdEluZGV4T2YoIi4iKQogICAgICAgICAgICBpZiAobGFzdEluZGV4T2YgIT0gLTEpIHsKICAgICAgICAgICAgICAgIGZpbGVOYW1lID0gZmlsZU5hbWUuc3Vic3RyaW5nKDAsIGxhc3RJbmRleE9mKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGZpbGVOYW1lCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICIiCiAgICAgICAgfQoKICAgIH0KCiAgICAvKioKICAgICAqIOiOt+WPluagvOW8j+WMluWQjueahOaWh+S7tuWkp+WwjwogICAgICovCiAgICBmdW4gZ2V0U2l6ZShwYXRoOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBmaWxlU2l6ZSA9IGdldExlbmd0aChwYXRoKQogICAgICAgIHJldHVybiBDb252ZXJ0VXRpbHMuZm9ybWF0RmlsZVNpemUoZmlsZVNpemUpCiAgICB9CgogICAgLyoqCiAgICAgKiDojrflj5bmlofku7blkI7nvIAs5LiN5YyF5ous4oCcLuKAnQogICAgICovCiAgICBmdW4gZ2V0RXh0ZW5zaW9uKHBhdGhPclVybDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgZG90UG9zID0gcGF0aE9yVXJsLmxhc3RJbmRleE9mKCcuJykKICAgICAgICByZXR1cm4gaWYgKDAgPD0gZG90UG9zKSB7CiAgICAgICAgICAgIHBhdGhPclVybC5zdWJzdHJpbmcoZG90UG9zICsgMSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAiZXh0IgogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOiOt+WPluaWh+S7tueahE1JTUXnsbvlnosKICAgICAqLwogICAgZnVuIGdldE1pbWVUeXBlKHBhdGhPclVybDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgZXh0ID0gZ2V0RXh0ZW5zaW9uKHBhdGhPclVybCkKICAgICAgICB2YWwgbWFwID0gTWltZVR5cGVNYXAuZ2V0U2luZ2xldG9uKCkKICAgICAgICByZXR1cm4gbWFwLmdldE1pbWVUeXBlRnJvbUV4dGVuc2lvbihleHQpID86ICIqLyoiCiAgICB9CgogICAgLyoqCiAgICAgKiDojrflj5bmoLzlvI/ljJblkI7nmoTmlofku7Yv55uu5b2V5Yib5bu65oiW5pyA5ZCO5L+u5pS55pe26Ze0CiAgICAgKi8KICAgIEBKdm1PdmVybG9hZHMKICAgIGZ1biBnZXREYXRlVGltZShwYXRoOiBTdHJpbmcsIGZvcm1hdDogU3RyaW5nID0gInl5eXnlubRNTeaciGRk5pelSEg6bW0iKTogU3RyaW5nIHsKICAgICAgICB2YWwgZmlsZSA9IEZpbGUocGF0aCkKICAgICAgICByZXR1cm4gZ2V0RGF0ZVRpbWUoZmlsZSwgZm9ybWF0KQogICAgfQoKICAgIC8qKgogICAgICog6I635Y+W5qC85byP5YyW5ZCO55qE5paH5Lu2L+ebruW9leWIm+W7uuaIluacgOWQjuS/ruaUueaXtumXtAogICAgICovCiAgICBmdW4gZ2V0RGF0ZVRpbWUoZmlsZTogRmlsZSwgZm9ybWF0OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBjYWwgPSBDYWxlbmRhci5nZXRJbnN0YW5jZSgpCiAgICAgICAgY2FsLnRpbWVJbk1pbGxpcyA9IGZpbGUubGFzdE1vZGlmaWVkKCkKICAgICAgICByZXR1cm4gU2ltcGxlRGF0ZUZvcm1hdChmb3JtYXQsIExvY2FsZS5QUkMpLmZvcm1hdChjYWwudGltZSkKICAgIH0KCiAgICAvKioKICAgICAqIOavlOi+g+S4pOS4quaWh+S7tueahOacgOWQjuS/ruaUueaXtumXtAogICAgICovCiAgICBmdW4gY29tcGFyZUxhc3RNb2RpZmllZChwYXRoMTogU3RyaW5nLCBwYXRoMjogU3RyaW5nKTogSW50IHsKICAgICAgICB2YWwgc3RhbXAxID0gRmlsZShwYXRoMSkubGFzdE1vZGlmaWVkKCkKICAgICAgICB2YWwgc3RhbXAyID0gRmlsZShwYXRoMikubGFzdE1vZGlmaWVkKCkKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIHN0YW1wMSA+IHN0YW1wMiAtPiAxCiAgICAgICAgICAgIHN0YW1wMSA8IHN0YW1wMiAtPiAtMQogICAgICAgICAgICBlbHNlIC0+IDAKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDliJvlu7rlpJrnuqfliKvnmoTnm67lvZUKICAgICAqLwogICAgZnVuIG1ha2VEaXJzKHBhdGg6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBtYWtlRGlycyhGaWxlKHBhdGgpKQogICAgfQoKICAgIC8qKgogICAgICog5Yib5bu65aSa57qn5Yir55qE55uu5b2VCiAgICAgKi8KICAgIGZ1biBtYWtlRGlycyhmaWxlOiBGaWxlKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGZpbGUubWtkaXJzKCkKICAgIH0KCiAgICBjbGFzcyBTb3J0QnlFeHRlbnNpb24gOiBDb21wYXJhdG9yPEZpbGU+IHsKCiAgICAgICAgb3ZlcnJpZGUgZnVuIGNvbXBhcmUoZjE6IEZpbGU/LCBmMjogRmlsZT8pOiBJbnQgewogICAgICAgICAgICByZXR1cm4gaWYgKGYxID09IG51bGwgfHwgZjIgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgaWYgKGYxID09IG51bGwpIC0xIGVsc2UgMQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaWYgKGYxLmlzRGlyZWN0b3J5ICYmIGYyLmlzRmlsZSkgewogICAgICAgICAgICAgICAgICAgIC0xCiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKGYxLmlzRmlsZSAmJiBmMi5pc0RpcmVjdG9yeSkgewogICAgICAgICAgICAgICAgICAgIDEKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgZjEubmFtZS5jb21wYXJlVG8oZjIubmFtZSwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgfQoKICAgIGNsYXNzIFNvcnRCeU5hbWUgOiBDb21wYXJhdG9yPEZpbGU+IHsKICAgICAgICBwcml2YXRlIHZhciBjYXNlU2Vuc2l0aXZlOiBCb29sZWFuID0gZmFsc2UKCiAgICAgICAgY29uc3RydWN0b3IoY2FzZVNlbnNpdGl2ZTogQm9vbGVhbikgewogICAgICAgICAgICB0aGlzLmNhc2VTZW5zaXRpdmUgPSBjYXNlU2Vuc2l0aXZlCiAgICAgICAgfQoKICAgICAgICBjb25zdHJ1Y3RvcigpIHsKICAgICAgICAgICAgdGhpcy5jYXNlU2Vuc2l0aXZlID0gZmFsc2UKICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBjb21wYXJlKGYxOiBGaWxlPywgZjI6IEZpbGU/KTogSW50IHsKICAgICAgICAgICAgaWYgKGYxID09IG51bGwgfHwgZjIgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgcmV0dXJuIGlmIChmMSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgLTEKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgMQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgcmV0dXJuIGlmIChmMS5pc0RpcmVjdG9yeSAmJiBmMi5pc0ZpbGUpIHsKICAgICAgICAgICAgICAgICAgICAtMQogICAgICAgICAgICAgICAgfSBlbHNlIGlmIChmMS5pc0ZpbGUgJiYgZjIuaXNEaXJlY3RvcnkpIHsKICAgICAgICAgICAgICAgICAgICAxCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHZhbCBzMSA9IGYxLm5hbWUKICAgICAgICAgICAgICAgICAgICB2YWwgczIgPSBmMi5uYW1lCiAgICAgICAgICAgICAgICAgICAgaWYgKGNhc2VTZW5zaXRpdmUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgczEuY25Db21wYXJlKHMyKQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHMxLmNvbXBhcmVUbyhzMiwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIH0KCiAgICBjbGFzcyBTb3J0QnlTaXplIDogQ29tcGFyYXRvcjxGaWxlPiB7CgogICAgICAgIG92ZXJyaWRlIGZ1biBjb21wYXJlKGYxOiBGaWxlPywgZjI6IEZpbGU/KTogSW50IHsKICAgICAgICAgICAgcmV0dXJuIGlmIChmMSA9PSBudWxsIHx8IGYyID09IG51bGwpIHsKICAgICAgICAgICAgICAgIGlmIChmMSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgLTEKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgMQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaWYgKGYxLmlzRGlyZWN0b3J5ICYmIGYyLmlzRmlsZSkgewogICAgICAgICAgICAgICAgICAgIC0xCiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKGYxLmlzRmlsZSAmJiBmMi5pc0RpcmVjdG9yeSkgewogICAgICAgICAgICAgICAgICAgIDEKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGYxLmxlbmd0aCgpIDwgZjIubGVuZ3RoKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgLTEKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAxCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIH0KCiAgICBjbGFzcyBTb3J0QnlUaW1lIDogQ29tcGFyYXRvcjxGaWxlPiB7CgogICAgICAgIG92ZXJyaWRlIGZ1biBjb21wYXJlKGYxOiBGaWxlPywgZjI6IEZpbGU/KTogSW50IHsKICAgICAgICAgICAgcmV0dXJuIGlmIChmMSA9PSBudWxsIHx8IGYyID09IG51bGwpIHsKICAgICAgICAgICAgICAgIGlmIChmMSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgLTEKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgMQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaWYgKGYxLmlzRGlyZWN0b3J5ICYmIGYyLmlzRmlsZSkgewogICAgICAgICAgICAgICAgICAgIC0xCiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKGYxLmlzRmlsZSAmJiBmMi5pc0RpcmVjdG9yeSkgewogICAgICAgICAgICAgICAgICAgIDEKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGYxLmxhc3RNb2RpZmllZCgpID4gZjIubGFzdE1vZGlmaWVkKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgLTEKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAxCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIH0KfQo=
+package io.legado.app.utils
+
+import android.os.Environment
+import android.webkit.MimeTypeMap
+import androidx.annotation.IntDef
+import splitties.init.appCtx
+import java.io.*
+import java.nio.charset.Charset
+import java.text.SimpleDateFormat
+import java.util.*
+import java.util.regex.Pattern
+
+@Suppress("unused", "MemberVisibilityCanBePrivate")
+object FileUtils {
+
+    fun createFileIfNotExist(root: File, vararg subDirFiles: String): File {
+        val filePath = getPath(root, *subDirFiles)
+        return createFileIfNotExist(filePath)
+    }
+
+    fun createFolderIfNotExist(root: File, vararg subDirs: String): File {
+        val filePath = getPath(root, *subDirs)
+        return createFolderIfNotExist(filePath)
+    }
+
+    fun createFolderIfNotExist(filePath: String): File {
+        val file = File(filePath)
+        //如果文件夹不存在，就创建它
+        if (!file.exists()) {
+            file.mkdirs()
+        }
+        return file
+    }
+
+    @Synchronized
+    fun createFileIfNotExist(filePath: String): File {
+        val file = File(filePath)
+        try {
+            if (!file.exists()) {
+                //创建父类文件夹
+                file.parent?.let {
+                    createFolderIfNotExist(it)
+                }
+                //创建文件
+                file.createNewFile()
+            }
+        } catch (e: IOException) {
+            e.printOnDebug()
+        }
+        return file
+    }
+
+    fun createFileWithReplace(filePath: String): File {
+        val file = File(filePath)
+        if (!file.exists()) {
+            //创建父类文件夹
+            file.parent?.let {
+                createFolderIfNotExist(it)
+            }
+            //创建文件
+            file.createNewFile()
+        } else {
+            file.delete()
+            file.createNewFile()
+        }
+        return file
+    }
+
+    fun getPath(rootPath: String, vararg subDirFiles: String): String {
+        val path = StringBuilder(rootPath)
+        subDirFiles.forEach {
+            if (it.isNotEmpty()) {
+                if (!path.endsWith(File.separator)) {
+                    path.append(File.separator)
+                }
+                path.append(it)
+            }
+        }
+        return path.toString()
+    }
+
+    fun getPath(root: File, vararg subDirFiles: String): String {
+        val path = StringBuilder(root.absolutePath)
+        subDirFiles.forEach {
+            if (it.isNotEmpty()) {
+                path.append(File.separator).append(it)
+            }
+        }
+        return path.toString()
+    }
+
+    fun getCachePath(): String {
+        return appCtx.externalCache.absolutePath
+    }
+
+    fun getSdCardPath(): String {
+        var sdCardDirectory = Environment.getExternalStorageDirectory().absolutePath
+        try {
+            sdCardDirectory = File(sdCardDirectory).canonicalPath
+        } catch (e: IOException) {
+            e.printOnDebug()
+        }
+        return sdCardDirectory
+    }
+
+    const val BY_NAME_ASC = 0
+    const val BY_NAME_DESC = 1
+    const val BY_TIME_ASC = 2
+    const val BY_TIME_DESC = 3
+    const val BY_SIZE_ASC = 4
+    const val BY_SIZE_DESC = 5
+    const val BY_EXTENSION_ASC = 6
+    const val BY_EXTENSION_DESC = 7
+
+    @IntDef(value = [BY_NAME_ASC, BY_NAME_DESC, BY_TIME_ASC, BY_TIME_DESC, BY_SIZE_ASC, BY_SIZE_DESC, BY_EXTENSION_ASC, BY_EXTENSION_DESC])
+    @Retention(AnnotationRetention.SOURCE)
+    annotation class SortType
+
+    /**
+     * 将目录分隔符统一为平台默认的分隔符，并为目录结尾添加分隔符
+     */
+    fun separator(path: String): String {
+        var path1 = path
+        val separator = File.separator
+        path1 = path1.replace("\\", separator)
+        if (!path1.endsWith(separator)) {
+            path1 += separator
+        }
+        return path1
+    }
+
+    fun closeSilently(c: Closeable?) {
+        if (c == null) {
+            return
+        }
+        try {
+            c.close()
+        } catch (ignored: IOException) {
+        }
+
+    }
+
+    /**
+     * 列出指定目录下的所有子目录
+     */
+    @JvmOverloads
+    fun listDirs(
+        startDirPath: String,
+        excludeDirs: Array<String>? = null, @SortType sortType: Int = BY_NAME_ASC
+    ): Array<File> {
+        var excludeDirs1 = excludeDirs
+        val dirList = ArrayList<File>()
+        val startDir = File(startDirPath)
+        if (!startDir.isDirectory) {
+            return arrayOf()
+        }
+        val dirs = startDir.listFiles(FileFilter { f ->
+            if (f == null) {
+                return@FileFilter false
+            }
+            f.isDirectory
+        }) ?: return arrayOf()
+        if (excludeDirs1 == null) {
+            excludeDirs1 = arrayOf()
+        }
+        for (dir in dirs) {
+            val file = dir.absoluteFile
+            if (!excludeDirs1.contentDeepToString().contains(file.name)) {
+                dirList.add(file)
+            }
+        }
+        when (sortType) {
+            BY_NAME_ASC -> Collections.sort(dirList, SortByName())
+            BY_NAME_DESC -> {
+                Collections.sort(dirList, SortByName())
+                dirList.reverse()
+            }
+            BY_TIME_ASC -> Collections.sort(dirList, SortByTime())
+            BY_TIME_DESC -> {
+                Collections.sort(dirList, SortByTime())
+                dirList.reverse()
+            }
+            BY_SIZE_ASC -> Collections.sort(dirList, SortBySize())
+            BY_SIZE_DESC -> {
+                Collections.sort(dirList, SortBySize())
+                dirList.reverse()
+            }
+            BY_EXTENSION_ASC -> Collections.sort(dirList, SortByExtension())
+            BY_EXTENSION_DESC -> {
+                Collections.sort(dirList, SortByExtension())
+                dirList.reverse()
+            }
+        }
+        return dirList.toTypedArray()
+    }
+
+    /**
+     * 列出指定目录下的所有子目录及所有文件
+     */
+    @JvmOverloads
+    fun listDirsAndFiles(
+        startDirPath: String,
+        allowExtensions: Array<String>? = null
+    ): Array<File>? {
+        val dirs: Array<File>?
+        val files: Array<File>? = if (allowExtensions == null) {
+            listFiles(startDirPath)
+        } else {
+            listFiles(startDirPath, allowExtensions)
+        }
+        dirs = listDirs(startDirPath)
+        if (files == null) {
+            return null
+        }
+        return dirs + files
+    }
+
+    /**
+     * 列出指定目录下的所有文件
+     */
+    @JvmOverloads
+    fun listFiles(
+        startDirPath: String,
+        filterPattern: Pattern? = null, @SortType sortType: Int = BY_NAME_ASC
+    ): Array<File> {
+        val fileList = ArrayList<File>()
+        val f = File(startDirPath)
+        if (!f.isDirectory) {
+            return arrayOf()
+        }
+        val files = f.listFiles(FileFilter { file ->
+            if (file == null) {
+                return@FileFilter false
+            }
+            if (file.isDirectory) {
+                return@FileFilter false
+            }
+
+            filterPattern?.matcher(file.name)?.find() ?: true
+        })
+            ?: return arrayOf()
+        for (file in files) {
+            fileList.add(file.absoluteFile)
+        }
+        when (sortType) {
+            BY_NAME_ASC -> Collections.sort(fileList, SortByName())
+            BY_NAME_DESC -> {
+                Collections.sort(fileList, SortByName())
+                fileList.reverse()
+            }
+            BY_TIME_ASC -> Collections.sort(fileList, SortByTime())
+            BY_TIME_DESC -> {
+                Collections.sort(fileList, SortByTime())
+                fileList.reverse()
+            }
+            BY_SIZE_ASC -> Collections.sort(fileList, SortBySize())
+            BY_SIZE_DESC -> {
+                Collections.sort(fileList, SortBySize())
+                fileList.reverse()
+            }
+            BY_EXTENSION_ASC -> Collections.sort(fileList, SortByExtension())
+            BY_EXTENSION_DESC -> {
+                Collections.sort(fileList, SortByExtension())
+                fileList.reverse()
+            }
+        }
+        return fileList.toTypedArray()
+    }
+
+    /**
+     * 列出指定目录下的所有文件
+     */
+    fun listFiles(startDirPath: String, allowExtensions: Array<String>?): Array<File>? {
+        val file = File(startDirPath)
+        return file.listFiles { _, name ->
+            //返回当前目录所有以某些扩展名结尾的文件
+            val extension = getExtension(name)
+            allowExtensions?.contentDeepToString()?.contains(extension) == true
+                    || allowExtensions == null
+        }
+    }
+
+    /**
+     * 列出指定目录下的所有文件
+     */
+    fun listFiles(startDirPath: String, allowExtension: String?): Array<File>? {
+        return if (allowExtension == null)
+            listFiles(startDirPath, allowExtension = null)
+        else
+            listFiles(startDirPath, arrayOf(allowExtension))
+    }
+
+    /**
+     * 判断文件或目录是否存在
+     */
+    fun exist(path: String): Boolean {
+        val file = File(path)
+        return file.exists()
+    }
+
+    /**
+     * 删除文件或目录
+     */
+    @JvmOverloads
+    fun delete(file: File, deleteRootDir: Boolean = false): Boolean {
+        var result = false
+        if (file.isFile) {
+            //是文件
+            result = deleteResolveEBUSY(file)
+        } else {
+            //是目录
+            val files = file.listFiles() ?: return false
+            if (files.isEmpty()) {
+                result = deleteRootDir && deleteResolveEBUSY(file)
+            } else {
+                for (f in files) {
+                    delete(f, deleteRootDir)
+                    result = deleteResolveEBUSY(f)
+                }
+            }
+            if (deleteRootDir) {
+                result = deleteResolveEBUSY(file)
+            }
+        }
+        return result
+    }
+
+    /**
+     * bug: open failed: EBUSY (Device or resource busy)
+     * fix: http://stackoverflow.com/questions/11539657/open-failed-ebusy-device-or-resource-busy
+     */
+    private fun deleteResolveEBUSY(file: File): Boolean {
+        // Before you delete a Directory or File: rename it!
+        val to = File(file.absolutePath + System.currentTimeMillis())
+
+        file.renameTo(to)
+        return to.delete()
+    }
+
+    /**
+     * 删除文件或目录
+     */
+    @JvmOverloads
+    fun delete(path: String, deleteRootDir: Boolean = true): Boolean {
+        val file = File(path)
+
+        return if (file.exists()) {
+            delete(file, deleteRootDir)
+        } else false
+    }
+
+    /**
+     * 复制文件为另一个文件，或复制某目录下的所有文件及目录到另一个目录下
+     */
+    fun copy(src: String, tar: String): Boolean {
+        val srcFile = File(src)
+        return srcFile.exists() && copy(srcFile, File(tar))
+    }
+
+    /**
+     * 复制文件或目录
+     */
+    fun copy(src: File, tar: File): Boolean {
+        try {
+            if (src.isFile) {
+                val inputStream = FileInputStream(src)
+                val outputStream = FileOutputStream(tar)
+                inputStream.use {
+                    outputStream.use {
+                        inputStream.copyTo(outputStream)
+                        outputStream.flush()
+                    }
+                }
+            } else if (src.isDirectory) {
+                tar.mkdirs()
+                src.listFiles()?.forEach { file ->
+                    copy(file.absoluteFile, File(tar.absoluteFile, file.name))
+                }
+            }
+            return true
+        } catch (e: Exception) {
+            return false
+        }
+
+    }
+
+    /**
+     * 移动文件或目录
+     */
+    fun move(src: String, tar: String): Boolean {
+        return move(File(src), File(tar))
+    }
+
+    /**
+     * 移动文件或目录
+     */
+    fun move(src: File, tar: File): Boolean {
+        return rename(src, tar)
+    }
+
+    /**
+     * 文件重命名
+     */
+    fun rename(oldPath: String, newPath: String): Boolean {
+        return rename(File(oldPath), File(newPath))
+    }
+
+    /**
+     * 文件重命名
+     */
+    fun rename(src: File, tar: File): Boolean {
+        return src.renameTo(tar)
+    }
+
+    /**
+     * 读取文本文件, 失败将返回空串
+     */
+    @JvmOverloads
+    fun readText(filepath: String, charset: String = "utf-8"): String {
+        try {
+            val data = readBytes(filepath)
+            if (data != null) {
+                return String(data, Charset.forName(charset)).trim { it <= ' ' }
+            }
+        } catch (ignored: UnsupportedEncodingException) {
+        }
+
+        return ""
+    }
+
+    /**
+     * 读取文件内容, 失败将返回空串
+     */
+    fun readBytes(filepath: String): ByteArray? {
+        var fis: FileInputStream? = null
+        try {
+            fis = FileInputStream(filepath)
+            val outputStream = ByteArrayOutputStream()
+            val buffer = ByteArray(1024)
+            while (true) {
+                val len = fis.read(buffer, 0, buffer.size)
+                if (len == -1) {
+                    break
+                } else {
+                    outputStream.write(buffer, 0, len)
+                }
+            }
+            val data = outputStream.toByteArray()
+            outputStream.close()
+            return data
+        } catch (e: IOException) {
+            return null
+        } finally {
+            closeSilently(fis)
+        }
+    }
+
+    /**
+     * 保存文本内容
+     */
+    @JvmOverloads
+    fun writeText(filepath: String, content: String, charset: String = "utf-8"): Boolean {
+        return try {
+            writeBytes(filepath, content.toByteArray(charset(charset)))
+        } catch (e: UnsupportedEncodingException) {
+            false
+        }
+
+    }
+
+    /**
+     * 保存文件内容
+     */
+    fun writeBytes(filepath: String, data: ByteArray): Boolean {
+        val file = File(filepath)
+        var fos: FileOutputStream? = null
+        return try {
+            if (!file.exists()) {
+                file.parentFile?.mkdirs()
+                file.createNewFile()
+            }
+            fos = FileOutputStream(filepath)
+            fos.write(data)
+            true
+        } catch (e: IOException) {
+            false
+        } finally {
+            closeSilently(fos)
+        }
+    }
+
+    /**
+     * 保存文件内容
+     */
+    fun writeInputStream(filepath: String, data: InputStream): Boolean {
+        val file = File(filepath)
+        return writeInputStream(file, data)
+    }
+
+    /**
+     * 保存文件内容
+     */
+    fun writeInputStream(file: File, data: InputStream): Boolean {
+        return try {
+            if (!file.exists()) {
+                file.parentFile?.mkdirs()
+                file.createNewFile()
+            }
+            data.use {
+                FileOutputStream(file).use { fos ->
+                    data.copyTo(fos)
+                    fos.flush()
+                }
+            }
+            true
+        } catch (e: IOException) {
+            false
+        }
+    }
+
+    /**
+     * 追加文本内容
+     */
+    fun appendText(path: String, content: String): Boolean {
+        val file = File(path)
+        var writer: FileWriter? = null
+        return try {
+            if (!file.exists()) {
+                file.createNewFile()
+            }
+            writer = FileWriter(file, true)
+            writer.write(content)
+            true
+        } catch (e: IOException) {
+            false
+        } finally {
+            closeSilently(writer)
+        }
+    }
+
+    /**
+     * 获取文件大小
+     */
+    fun getLength(path: String): Long {
+        val file = File(path)
+        return if (!file.isFile || !file.exists()) {
+            0
+        } else file.length()
+    }
+
+    /**
+     * 获取文件或网址的名称（包括后缀）
+     */
+    fun getName(path: String?): String {
+        if (path == null) {
+            return ""
+        }
+        val pos = path.lastIndexOf(File.separator)
+        return if (0 <= pos) {
+            path.substring(pos + 1)
+        } else {
+            path
+        }
+    }
+
+    /**
+     * 获取文件名（不包括扩展名）
+     */
+    fun getNameExcludeExtension(path: String): String {
+        return try {
+            var fileName = File(path).name
+            val lastIndexOf = fileName.lastIndexOf(".")
+            if (lastIndexOf != -1) {
+                fileName = fileName.substring(0, lastIndexOf)
+            }
+            fileName
+        } catch (e: Exception) {
+            ""
+        }
+
+    }
+
+    /**
+     * 获取格式化后的文件大小
+     */
+    fun getSize(path: String): String {
+        val fileSize = getLength(path)
+        return ConvertUtils.formatFileSize(fileSize)
+    }
+
+    /**
+     * 获取文件后缀,不包括“.”
+     */
+    fun getExtension(pathOrUrl: String): String {
+        val dotPos = pathOrUrl.lastIndexOf('.')
+        return if (0 <= dotPos) {
+            pathOrUrl.substring(dotPos + 1)
+        } else {
+            "ext"
+        }
+    }
+
+    /**
+     * 获取文件的MIME类型
+     */
+    fun getMimeType(pathOrUrl: String): String {
+        val ext = getExtension(pathOrUrl)
+        val map = MimeTypeMap.getSingleton()
+        return map.getMimeTypeFromExtension(ext) ?: "*/*"
+    }
+
+    /**
+     * 获取格式化后的文件/目录创建或最后修改时间
+     */
+    @JvmOverloads
+    fun getDateTime(path: String, format: String = "yyyy年MM月dd日HH:mm"): String {
+        val file = File(path)
+        return getDateTime(file, format)
+    }
+
+    /**
+     * 获取格式化后的文件/目录创建或最后修改时间
+     */
+    fun getDateTime(file: File, format: String): String {
+        val cal = Calendar.getInstance()
+        cal.timeInMillis = file.lastModified()
+        return SimpleDateFormat(format, Locale.PRC).format(cal.time)
+    }
+
+    /**
+     * 比较两个文件的最后修改时间
+     */
+    fun compareLastModified(path1: String, path2: String): Int {
+        val stamp1 = File(path1).lastModified()
+        val stamp2 = File(path2).lastModified()
+        return when {
+            stamp1 > stamp2 -> 1
+            stamp1 < stamp2 -> -1
+            else -> 0
+        }
+    }
+
+    /**
+     * 创建多级别的目录
+     */
+    fun makeDirs(path: String): Boolean {
+        return makeDirs(File(path))
+    }
+
+    /**
+     * 创建多级别的目录
+     */
+    fun makeDirs(file: File): Boolean {
+        return file.mkdirs()
+    }
+
+    class SortByExtension : Comparator<File> {
+
+        override fun compare(f1: File?, f2: File?): Int {
+            return if (f1 == null || f2 == null) {
+                if (f1 == null) -1 else 1
+            } else {
+                if (f1.isDirectory && f2.isFile) {
+                    -1
+                } else if (f1.isFile && f2.isDirectory) {
+                    1
+                } else {
+                    f1.name.compareTo(f2.name, ignoreCase = true)
+                }
+            }
+        }
+
+    }
+
+    class SortByName : Comparator<File> {
+        private var caseSensitive: Boolean = false
+
+        constructor(caseSensitive: Boolean) {
+            this.caseSensitive = caseSensitive
+        }
+
+        constructor() {
+            this.caseSensitive = false
+        }
+
+        override fun compare(f1: File?, f2: File?): Int {
+            if (f1 == null || f2 == null) {
+                return if (f1 == null) {
+                    -1
+                } else {
+                    1
+                }
+            } else {
+                return if (f1.isDirectory && f2.isFile) {
+                    -1
+                } else if (f1.isFile && f2.isDirectory) {
+                    1
+                } else {
+                    val s1 = f1.name
+                    val s2 = f2.name
+                    if (caseSensitive) {
+                        s1.cnCompare(s2)
+                    } else {
+                        s1.compareTo(s2, ignoreCase = true)
+                    }
+                }
+            }
+        }
+
+    }
+
+    class SortBySize : Comparator<File> {
+
+        override fun compare(f1: File?, f2: File?): Int {
+            return if (f1 == null || f2 == null) {
+                if (f1 == null) {
+                    -1
+                } else {
+                    1
+                }
+            } else {
+                if (f1.isDirectory && f2.isFile) {
+                    -1
+                } else if (f1.isFile && f2.isDirectory) {
+                    1
+                } else {
+                    if (f1.length() < f2.length()) {
+                        -1
+                    } else {
+                        1
+                    }
+                }
+            }
+        }
+
+    }
+
+    class SortByTime : Comparator<File> {
+
+        override fun compare(f1: File?, f2: File?): Int {
+            return if (f1 == null || f2 == null) {
+                if (f1 == null) {
+                    -1
+                } else {
+                    1
+                }
+            } else {
+                if (f1.isDirectory && f2.isFile) {
+                    -1
+                } else if (f1.isFile && f2.isDirectory) {
+                    1
+                } else {
+                    if (f1.lastModified() > f2.lastModified()) {
+                        -1
+                    } else {
+                        1
+                    }
+                }
+            }
+        }
+
+    }
+}

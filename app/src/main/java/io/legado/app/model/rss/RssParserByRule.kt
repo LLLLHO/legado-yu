@@ -1,1 +1,141 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLnJzcwoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uS2VlcAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUnNzQXJ0aWNsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJzc1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5leGNlcHRpb24uTm9TdGFja1RyYWNlRXhjZXB0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLkRlYnVnCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVSdWxlLkNvbXBhbmlvbi5zZXRDb3JvdXRpbmVDb250ZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVSdWxlLkNvbXBhbmlvbi5zZXRSdWxlRGF0YQppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5hbmFseXplUnVsZS5SdWxlRGF0YQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5OZXR3b3JrVXRpbHMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jdXJyZW50Q29yb3V0aW5lQ29udGV4dAppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCgpAS2VlcApvYmplY3QgUnNzUGFyc2VyQnlSdWxlIHsKCiAgICBAVGhyb3dzKEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBzdXNwZW5kIGZ1biBwYXJzZVhNTCgKICAgICAgICBzb3J0TmFtZTogU3RyaW5nLAogICAgICAgIHNvcnRVcmw6IFN0cmluZywKICAgICAgICByZWRpcmVjdFVybDogU3RyaW5nLAogICAgICAgIGJvZHk6IFN0cmluZz8sCiAgICAgICAgcnNzU291cmNlOiBSc3NTb3VyY2UsCiAgICAgICAgcnVsZURhdGE6IFJ1bGVEYXRhCiAgICApOiBQYWlyPE11dGFibGVMaXN0PFJzc0FydGljbGU+LCBTdHJpbmc/PiB7CiAgICAgICAgdmFsIHNvdXJjZVVybCA9IHJzc1NvdXJjZS5zb3VyY2VVcmwKICAgICAgICB2YXIgbmV4dFVybDogU3RyaW5nPyA9IG51bGwKICAgICAgICBpZiAoYm9keS5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKAogICAgICAgICAgICAgICAgYXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5lcnJvcl9nZXRfd2ViX2NvbnRlbnQsIHJzc1NvdXJjZS5zb3VyY2VVcmwpCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgRGVidWcubG9nKHNvdXJjZVVybCwgYm9keSwgc3RhdGUgPSAxMCkKICAgICAgICB2YXIgcnVsZUFydGljbGVzID0gcnNzU291cmNlLnJ1bGVBcnRpY2xlcwogICAgICAgIGlmIChydWxlQXJ0aWNsZXMuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgIERlYnVnLmxvZyhzb3VyY2VVcmwsICLih5LliJfooajop4TliJnkuLrnqbosIOS9v+eUqOm7mOiupOinhOWImeino+aekCIpCiAgICAgICAgICAgIHJldHVybiBSc3NQYXJzZXJEZWZhdWx0LnBhcnNlWE1MKHNvcnROYW1lLCBib2R5LCBzb3VyY2VVcmwpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIGFydGljbGVMaXN0ID0gbXV0YWJsZUxpc3RPZjxSc3NBcnRpY2xlPigpCiAgICAgICAgICAgIHZhbCBhbmFseXplUnVsZSA9IEFuYWx5emVSdWxlKHJ1bGVEYXRhLCByc3NTb3VyY2UpCiAgICAgICAgICAgIGFuYWx5emVSdWxlLnNldENvcm91dGluZUNvbnRleHQoY3VycmVudENvcm91dGluZUNvbnRleHQoKSkKICAgICAgICAgICAgYW5hbHl6ZVJ1bGUuc2V0Q29udGVudChib2R5KS5zZXRCYXNlVXJsKHNvcnRVcmwpCiAgICAgICAgICAgIGFuYWx5emVSdWxlLnNldFJlZGlyZWN0VXJsKHJlZGlyZWN0VXJsKQogICAgICAgICAgICB2YXIgcmV2ZXJzZSA9IGZhbHNlCiAgICAgICAgICAgIGlmIChydWxlQXJ0aWNsZXMuc3RhcnRzV2l0aCgiLSIpKSB7CiAgICAgICAgICAgICAgICByZXZlcnNlID0gdHJ1ZQogICAgICAgICAgICAgICAgcnVsZUFydGljbGVzID0gcnVsZUFydGljbGVzLnN1YnN0cmluZygxKQogICAgICAgICAgICB9CiAgICAgICAgICAgIERlYnVnLmxvZyhzb3VyY2VVcmwsICLilIzojrflj5bliJfooagiKQogICAgICAgICAgICB2YWwgY29sbGVjdGlvbnMgPSBhbmFseXplUnVsZS5nZXRFbGVtZW50cyhydWxlQXJ0aWNsZXMpCiAgICAgICAgICAgIERlYnVnLmxvZyhzb3VyY2VVcmwsICLilJTliJfooajlpKflsI86JHtjb2xsZWN0aW9ucy5zaXplfSIpCiAgICAgICAgICAgIGlmICghcnNzU291cmNlLnJ1bGVOZXh0UGFnZS5pc051bGxPckVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIERlYnVnLmxvZyhzb3VyY2VVcmwsICLilIzojrflj5bkuIvkuIDpobXpk77mjqUiKQogICAgICAgICAgICAgICAgaWYgKHJzc1NvdXJjZS5ydWxlTmV4dFBhZ2UhIS51cHBlcmNhc2UoTG9jYWxlLmdldERlZmF1bHQoKSkgPT0gIlBBR0UiKSB7CiAgICAgICAgICAgICAgICAgICAgbmV4dFVybCA9IHNvcnRVcmwKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgbmV4dFVybCA9IGFuYWx5emVSdWxlLmdldFN0cmluZyhyc3NTb3VyY2UucnVsZU5leHRQYWdlKQogICAgICAgICAgICAgICAgICAgIGlmIChuZXh0VXJsLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBuZXh0VXJsID0gTmV0d29ya1V0aWxzLmdldEFic29sdXRlVVJMKHNvcnRVcmwsIG5leHRVcmwpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgRGVidWcubG9nKHNvdXJjZVVybCwgIuKUlCRuZXh0VXJsIikKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgcnVsZVRpdGxlID0gYW5hbHl6ZVJ1bGUuc3BsaXRTb3VyY2VSdWxlKHJzc1NvdXJjZS5ydWxlVGl0bGUpCiAgICAgICAgICAgIHZhbCBydWxlUHViRGF0ZSA9IGFuYWx5emVSdWxlLnNwbGl0U291cmNlUnVsZShyc3NTb3VyY2UucnVsZVB1YkRhdGUpCiAgICAgICAgICAgIHZhbCBydWxlRGVzY3JpcHRpb24gPSBhbmFseXplUnVsZS5zcGxpdFNvdXJjZVJ1bGUocnNzU291cmNlLnJ1bGVEZXNjcmlwdGlvbikKICAgICAgICAgICAgdmFsIHJ1bGVJbWFnZSA9IGFuYWx5emVSdWxlLnNwbGl0U291cmNlUnVsZShyc3NTb3VyY2UucnVsZUltYWdlKQogICAgICAgICAgICB2YWwgcnVsZUxpbmsgPSBhbmFseXplUnVsZS5zcGxpdFNvdXJjZVJ1bGUocnNzU291cmNlLnJ1bGVMaW5rKQogICAgICAgICAgICB2YWwgdmFyaWFibGUgPSBydWxlRGF0YS5nZXRWYXJpYWJsZSgpCiAgICAgICAgICAgIGZvciAoKGluZGV4LCBpdGVtKSBpbiBjb2xsZWN0aW9ucy53aXRoSW5kZXgoKSkgewogICAgICAgICAgICAgICAgZ2V0SXRlbSgKICAgICAgICAgICAgICAgICAgICBzb3VyY2VVcmwsIGl0ZW0sIGFuYWx5emVSdWxlLCB2YXJpYWJsZSxyc3NTb3VyY2UudHlwZSwgaW5kZXggPT0gMCwKICAgICAgICAgICAgICAgICAgICBydWxlVGl0bGUsIHJ1bGVQdWJEYXRlLCBydWxlRGVzY3JpcHRpb24sIHJ1bGVJbWFnZSwgcnVsZUxpbmsKICAgICAgICAgICAgICAgICk/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgaXQuc29ydCA9IHNvcnROYW1lCiAgICAgICAgICAgICAgICAgICAgaXQub3JpZ2luID0gc291cmNlVXJsCiAgICAgICAgICAgICAgICAgICAgYXJ0aWNsZUxpc3QuYWRkKGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChyZXZlcnNlKSB7CiAgICAgICAgICAgICAgICBhcnRpY2xlTGlzdC5yZXZlcnNlKCkKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gUGFpcihhcnRpY2xlTGlzdCwgbmV4dFVybCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0SXRlbSgKICAgICAgICBzb3VyY2VVcmw6IFN0cmluZywKICAgICAgICBpdGVtOiBBbnksCiAgICAgICAgYW5hbHl6ZVJ1bGU6IEFuYWx5emVSdWxlLAogICAgICAgIHZhcmlhYmxlOiBTdHJpbmc/LAogICAgICAgIHR5cGU6IEludCwKICAgICAgICBsb2c6IEJvb2xlYW4sCiAgICAgICAgcnVsZVRpdGxlOiBMaXN0PEFuYWx5emVSdWxlLlNvdXJjZVJ1bGU+LAogICAgICAgIHJ1bGVQdWJEYXRlOiBMaXN0PEFuYWx5emVSdWxlLlNvdXJjZVJ1bGU+LAogICAgICAgIHJ1bGVEZXNjcmlwdGlvbjogTGlzdDxBbmFseXplUnVsZS5Tb3VyY2VSdWxlPiwKICAgICAgICBydWxlSW1hZ2U6IExpc3Q8QW5hbHl6ZVJ1bGUuU291cmNlUnVsZT4sCiAgICAgICAgcnVsZUxpbms6IExpc3Q8QW5hbHl6ZVJ1bGUuU291cmNlUnVsZT4KICAgICk6IFJzc0FydGljbGU/IHsKICAgICAgICB2YWwgcnNzQXJ0aWNsZSA9IFJzc0FydGljbGUodmFyaWFibGUgPSB2YXJpYWJsZSkKICAgICAgICBhbmFseXplUnVsZS5zZXRSdWxlRGF0YShyc3NBcnRpY2xlKQogICAgICAgIGFuYWx5emVSdWxlLnNldENvbnRlbnQoaXRlbSkKICAgICAgICBEZWJ1Zy5sb2coc291cmNlVXJsLCAi4pSM6I635Y+W5qCH6aKYIiwgbG9nKQogICAgICAgIHJzc0FydGljbGUudGl0bGUgPSBhbmFseXplUnVsZS5nZXRTdHJpbmcocnVsZVRpdGxlKQogICAgICAgIERlYnVnLmxvZyhzb3VyY2VVcmwsICLilJQke3Jzc0FydGljbGUudGl0bGV9IiwgbG9nKQogICAgICAgIERlYnVnLmxvZyhzb3VyY2VVcmwsICLilIzojrflj5bml7bpl7QiLCBsb2cpCiAgICAgICAgcnNzQXJ0aWNsZS5wdWJEYXRlID0gYW5hbHl6ZVJ1bGUuZ2V0U3RyaW5nKHJ1bGVQdWJEYXRlKQogICAgICAgIERlYnVnLmxvZyhzb3VyY2VVcmwsICLilJQke3Jzc0FydGljbGUucHViRGF0ZX0iLCBsb2cpCiAgICAgICAgRGVidWcubG9nKHNvdXJjZVVybCwgIuKUjOiOt+WPluaPj+i/sCIsIGxvZykKICAgICAgICBpZiAocnVsZURlc2NyaXB0aW9uLmlzRW1wdHkoKSkgewogICAgICAgICAgICByc3NBcnRpY2xlLmRlc2NyaXB0aW9uID0gbnVsbAogICAgICAgICAgICBEZWJ1Zy5sb2coc291cmNlVXJsLCAi4pSU5o+P6L+w6KeE5YiZ5Li656m677yM5bCG5Lya6Kej5p6Q5YaF5a656aG1IiwgbG9nKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHJzc0FydGljbGUuZGVzY3JpcHRpb24gPSBhbmFseXplUnVsZS5nZXRTdHJpbmcocnVsZURlc2NyaXB0aW9uKQogICAgICAgICAgICBEZWJ1Zy5sb2coc291cmNlVXJsLCAi4pSUJHtyc3NBcnRpY2xlLmRlc2NyaXB0aW9ufSIsIGxvZykKICAgICAgICB9CiAgICAgICAgRGVidWcubG9nKHNvdXJjZVVybCwgIuKUjOiOt+WPluWbvueJh3VybCIsIGxvZykKICAgICAgICB0cnkgewogICAgICAgICAgICBhbmFseXplUnVsZS5nZXRTdHJpbmcocnVsZUltYWdlKS5sZXQgewogICAgICAgICAgICAgICAgaWYgKGl0LmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgIHJzc0FydGljbGUuaW1hZ2UgPSBOZXR3b3JrVXRpbHMuZ2V0QWJzb2x1dGVVUkwoc291cmNlVXJsLCBpdCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBEZWJ1Zy5sb2coc291cmNlVXJsLCAi4pSUJHtyc3NBcnRpY2xlLmltYWdlID86ICIifSIsIGxvZykKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgRGVidWcubG9nKHNvdXJjZVVybCwgIuKUlCR7ZS5sb2NhbGl6ZWRNZXNzYWdlfSIsIGxvZykKICAgICAgICB9CiAgICAgICAgRGVidWcubG9nKHNvdXJjZVVybCwgIuKUjOiOt+WPluaWh+eroOmTvuaOpSIsIGxvZykKICAgICAgICByc3NBcnRpY2xlLmxpbmsgPSBhbmFseXplUnVsZS5nZXRTdHJpbmcocnVsZUxpbmssIGlzVXJsID0gdHJ1ZSkKICAgICAgICBEZWJ1Zy5sb2coc291cmNlVXJsLCAi4pSUJHtyc3NBcnRpY2xlLmxpbmt9IiwgbG9nKQogICAgICAgIHJzc0FydGljbGUudHlwZSA9IHR5cGUKICAgICAgICBpZiAocnNzQXJ0aWNsZS50aXRsZS5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJzc0FydGljbGUKICAgIH0KfQ==
+package io.legado.app.model.rss
+
+import androidx.annotation.Keep
+import io.legado.app.R
+import io.legado.app.data.entities.RssArticle
+import io.legado.app.data.entities.RssSource
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.model.Debug
+import io.legado.app.model.analyzeRule.AnalyzeRule
+import io.legado.app.model.analyzeRule.AnalyzeRule.Companion.setCoroutineContext
+import io.legado.app.model.analyzeRule.AnalyzeRule.Companion.setRuleData
+import io.legado.app.model.analyzeRule.RuleData
+import io.legado.app.utils.NetworkUtils
+import kotlinx.coroutines.currentCoroutineContext
+import splitties.init.appCtx
+import java.util.Locale
+
+@Keep
+object RssParserByRule {
+
+    @Throws(Exception::class)
+    suspend fun parseXML(
+        sortName: String,
+        sortUrl: String,
+        redirectUrl: String,
+        body: String?,
+        rssSource: RssSource,
+        ruleData: RuleData
+    ): Pair<MutableList<RssArticle>, String?> {
+        val sourceUrl = rssSource.sourceUrl
+        var nextUrl: String? = null
+        if (body.isNullOrBlank()) {
+            throw NoStackTraceException(
+                appCtx.getString(R.string.error_get_web_content, rssSource.sourceUrl)
+            )
+        }
+        Debug.log(sourceUrl, body, state = 10)
+        var ruleArticles = rssSource.ruleArticles
+        if (ruleArticles.isNullOrBlank()) {
+            Debug.log(sourceUrl, "⇒列表规则为空, 使用默认规则解析")
+            return RssParserDefault.parseXML(sortName, body, sourceUrl)
+        } else {
+            val articleList = mutableListOf<RssArticle>()
+            val analyzeRule = AnalyzeRule(ruleData, rssSource)
+            analyzeRule.setCoroutineContext(currentCoroutineContext())
+            analyzeRule.setContent(body).setBaseUrl(sortUrl)
+            analyzeRule.setRedirectUrl(redirectUrl)
+            var reverse = false
+            if (ruleArticles.startsWith("-")) {
+                reverse = true
+                ruleArticles = ruleArticles.substring(1)
+            }
+            Debug.log(sourceUrl, "┌获取列表")
+            val collections = analyzeRule.getElements(ruleArticles)
+            Debug.log(sourceUrl, "└列表大小:${collections.size}")
+            if (!rssSource.ruleNextPage.isNullOrEmpty()) {
+                Debug.log(sourceUrl, "┌获取下一页链接")
+                if (rssSource.ruleNextPage!!.uppercase(Locale.getDefault()) == "PAGE") {
+                    nextUrl = sortUrl
+                } else {
+                    nextUrl = analyzeRule.getString(rssSource.ruleNextPage)
+                    if (nextUrl.isNotEmpty()) {
+                        nextUrl = NetworkUtils.getAbsoluteURL(sortUrl, nextUrl)
+                    }
+                }
+                Debug.log(sourceUrl, "└$nextUrl")
+            }
+            val ruleTitle = analyzeRule.splitSourceRule(rssSource.ruleTitle)
+            val rulePubDate = analyzeRule.splitSourceRule(rssSource.rulePubDate)
+            val ruleDescription = analyzeRule.splitSourceRule(rssSource.ruleDescription)
+            val ruleImage = analyzeRule.splitSourceRule(rssSource.ruleImage)
+            val ruleLink = analyzeRule.splitSourceRule(rssSource.ruleLink)
+            val variable = ruleData.getVariable()
+            for ((index, item) in collections.withIndex()) {
+                getItem(
+                    sourceUrl, item, analyzeRule, variable,rssSource.type, index == 0,
+                    ruleTitle, rulePubDate, ruleDescription, ruleImage, ruleLink
+                )?.let {
+                    it.sort = sortName
+                    it.origin = sourceUrl
+                    articleList.add(it)
+                }
+            }
+            if (reverse) {
+                articleList.reverse()
+            }
+            return Pair(articleList, nextUrl)
+        }
+    }
+
+    private fun getItem(
+        sourceUrl: String,
+        item: Any,
+        analyzeRule: AnalyzeRule,
+        variable: String?,
+        type: Int,
+        log: Boolean,
+        ruleTitle: List<AnalyzeRule.SourceRule>,
+        rulePubDate: List<AnalyzeRule.SourceRule>,
+        ruleDescription: List<AnalyzeRule.SourceRule>,
+        ruleImage: List<AnalyzeRule.SourceRule>,
+        ruleLink: List<AnalyzeRule.SourceRule>
+    ): RssArticle? {
+        val rssArticle = RssArticle(variable = variable)
+        analyzeRule.setRuleData(rssArticle)
+        analyzeRule.setContent(item)
+        Debug.log(sourceUrl, "┌获取标题", log)
+        rssArticle.title = analyzeRule.getString(ruleTitle)
+        Debug.log(sourceUrl, "└${rssArticle.title}", log)
+        Debug.log(sourceUrl, "┌获取时间", log)
+        rssArticle.pubDate = analyzeRule.getString(rulePubDate)
+        Debug.log(sourceUrl, "└${rssArticle.pubDate}", log)
+        Debug.log(sourceUrl, "┌获取描述", log)
+        if (ruleDescription.isEmpty()) {
+            rssArticle.description = null
+            Debug.log(sourceUrl, "└描述规则为空，将会解析内容页", log)
+        } else {
+            rssArticle.description = analyzeRule.getString(ruleDescription)
+            Debug.log(sourceUrl, "└${rssArticle.description}", log)
+        }
+        Debug.log(sourceUrl, "┌获取图片url", log)
+        try {
+            analyzeRule.getString(ruleImage).let {
+                if (it.isNotEmpty()) {
+                    rssArticle.image = NetworkUtils.getAbsoluteURL(sourceUrl, it)
+                }
+            }
+            Debug.log(sourceUrl, "└${rssArticle.image ?: ""}", log)
+        } catch (e: Exception) {
+            Debug.log(sourceUrl, "└${e.localizedMessage}", log)
+        }
+        Debug.log(sourceUrl, "┌获取文章链接", log)
+        rssArticle.link = analyzeRule.getString(ruleLink, isUrl = true)
+        Debug.log(sourceUrl, "└${rssArticle.link}", log)
+        rssArticle.type = type
+        if (rssArticle.title.isBlank()) {
+            return null
+        }
+        return rssArticle
+    }
+}

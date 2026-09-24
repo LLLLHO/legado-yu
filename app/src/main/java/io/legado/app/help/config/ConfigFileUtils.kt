@@ -1,1 +1,9 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgamF2YS5pby5GaWxlCgppbnRlcm5hbCBmdW4gRmlsZS53cml0ZVRleHRJZkNoYW5nZWQodGV4dDogU3RyaW5nKSB7CiAgICBwYXJlbnRGaWxlPy5ta2RpcnMoKQogICAgaWYgKGV4aXN0cygpICYmIHJlYWRUZXh0KCkgPT0gdGV4dCkgcmV0dXJuCiAgICB3cml0ZVRleHQodGV4dCkKfQo=
+package io.legado.app.help.config
+
+import java.io.File
+
+internal fun File.writeTextIfChanged(text: String) {
+    parentFile?.mkdirs()
+    if (exists() && readText() == text) return
+    writeText(text)
+}

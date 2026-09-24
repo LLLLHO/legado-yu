@@ -1,1 +1,196 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suY2hhcmFjdGVyCgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uQ29tcG9zZVZpZXcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5saWZlY3ljbGVTY29wZQppbXBvcnQgYW5kcm9pZHgudmlld2JpbmRpbmcuVmlld0JpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFyYWN0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rQ2hhcmFjdGVyUmVsYXRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jaGFyYWN0ZXIuQm9va0NoYXJhY3RlcklkZW50aXR5TWlncmF0b3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLmRpYWxvZ3MuYWxlcnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5jaGFyYWN0ZXIuY29tcG9zZS5DaGFyYWN0ZXJSZWxhdGlvblNjcmVlbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLmNoYXJhY3Rlci5jb21wb3NlLlJlbGF0aW9uRWRpdERyYWZ0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnN0YXJ0QWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMuSU8KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAoKY2xhc3MgQm9va0NoYXJhY3RlclJlbGF0aW9uQWN0aXZpdHkgOiBCYXNlQWN0aXZpdHk8Vmlld0JpbmRpbmc+KAogICAgZnVsbFNjcmVlbiA9IGZhbHNlLAogICAgaW1hZ2VCZyA9IGZhbHNlCikgewoKICAgIHByaXZhdGUgbGF0ZWluaXQgdmFyIGNvbXBvc2VWaWV3OiBDb21wb3NlVmlldwogICAgb3ZlcnJpZGUgdmFsIGJpbmRpbmc6IFZpZXdCaW5kaW5nIGJ5IGxhenkgewogICAgICAgIGNvbXBvc2VWaWV3ID0gQ29tcG9zZVZpZXcodGhpcykKICAgICAgICBTaW1wbGVWaWV3QmluZGluZyhjb21wb3NlVmlldykKICAgIH0KCiAgICBwcml2YXRlIHZhciBib29rVXJsOiBTdHJpbmcgPSAiIgogICAgcHJpdmF0ZSB2YXIgY2hhcmFjdGVyQm9va0tleTogU3RyaW5nID0gIiIKICAgIHByaXZhdGUgdmFyIGNoYXJhY3RlcnMgYnkgbXV0YWJsZVN0YXRlT2Y8TGlzdDxCb29rQ2hhcmFjdGVyPj4oZW1wdHlMaXN0KCkpCiAgICBwcml2YXRlIHZhciByZWxhdGlvbnMgYnkgbXV0YWJsZVN0YXRlT2Y8TGlzdDxCb29rQ2hhcmFjdGVyUmVsYXRpb24+PihlbXB0eUxpc3QoKSkKICAgIHByaXZhdGUgdmFyIHNlbGVjdGVkQ2VudGVySWQgYnkgbXV0YWJsZVN0YXRlT2YoMEwpCiAgICBwcml2YXRlIHZhciBzZWxlY3RlZFJlbGF0aW9uIGJ5IG11dGFibGVTdGF0ZU9mPEJvb2tDaGFyYWN0ZXJSZWxhdGlvbj8+KG51bGwpCiAgICBwcml2YXRlIHZhciBlZGl0aW5nUmVsYXRpb24gYnkgbXV0YWJsZVN0YXRlT2Y8UmVsYXRpb25FZGl0RHJhZnQ/PihudWxsKQoKICAgIG92ZXJyaWRlIGZ1biBvbkFjdGl2aXR5Q3JlYXRlZChzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBib29rVXJsID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKEJvb2tDaGFyYWN0ZXJNYW5hZ2VBY3Rpdml0eS5FWFRSQV9CT09LX1VSTCkub3JFbXB0eSgpCiAgICAgICAgY2hhcmFjdGVyQm9va0tleSA9IGludGVudC5nZXRTdHJpbmdFeHRyYShCb29rQ2hhcmFjdGVyTWFuYWdlQWN0aXZpdHkuRVhUUkFfQ0hBUkFDVEVSX0JPT0tfS0VZKS5vckVtcHR5KCkKICAgICAgICBjb21wb3NlVmlldy5zZXRWaWV3Q29tcG9zaXRpb25TdHJhdGVneShWaWV3Q29tcG9zaXRpb25TdHJhdGVneS5EaXNwb3NlT25WaWV3VHJlZUxpZmVjeWNsZURlc3Ryb3llZCkKICAgICAgICBjb21wb3NlVmlldy5zZXRDb250ZW50IHsKICAgICAgICAgICAgQ2hhcmFjdGVyUmVsYXRpb25TY3JlZW4oCiAgICAgICAgICAgICAgICBjaGFyYWN0ZXJzID0gY2hhcmFjdGVycywKICAgICAgICAgICAgICAgIHJlbGF0aW9ucyA9IHJlbGF0aW9ucywKICAgICAgICAgICAgICAgIHNlbGVjdGVkQ2VudGVySWQgPSBzZWxlY3RlZENlbnRlcklkLAogICAgICAgICAgICAgICAgc2VsZWN0ZWRSZWxhdGlvbiA9IHNlbGVjdGVkUmVsYXRpb24sCiAgICAgICAgICAgICAgICBlZGl0aW5nUmVsYXRpb24gPSBlZGl0aW5nUmVsYXRpb24sCiAgICAgICAgICAgICAgICBvbkJhY2sgPSA6OmZpbmlzaCwKICAgICAgICAgICAgICAgIG9uQWRkUmVsYXRpb24gPSA6OmFkZFJlbGF0aW9uLAogICAgICAgICAgICAgICAgb25FZGl0UmVsYXRpb24gPSA6OmVkaXRSZWxhdGlvbiwKICAgICAgICAgICAgICAgIG9uRGVsZXRlUmVsYXRpb24gPSA6OmNvbmZpcm1EZWxldGVSZWxhdGlvbiwKICAgICAgICAgICAgICAgIG9uU2F2ZVJlbGF0aW9uID0gOjpzYXZlUmVsYXRpb24sCiAgICAgICAgICAgICAgICBvbkRpc21pc3NFZGl0ID0geyBlZGl0aW5nUmVsYXRpb24gPSBudWxsIH0sCiAgICAgICAgICAgICAgICBvblNlbGVjdENlbnRlciA9IHsgc2VsZWN0ZWRDZW50ZXJJZCA9IGl0IH0sCiAgICAgICAgICAgICAgICBvbk9wZW5DYXJkID0gOjpvcGVuQ2hhcmFjdGVyQ2FyZCwKICAgICAgICAgICAgICAgIG9uU2VsZWN0UmVsYXRpb24gPSB7IHNlbGVjdGVkUmVsYXRpb24gPSBpdCB9CiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgbG9hZCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uUmVzdW1lKCkgewogICAgICAgIHN1cGVyLm9uUmVzdW1lKCkKICAgICAgICBsb2FkKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBsb2FkKCkgewogICAgICAgIGlmIChib29rVXJsLmlzQmxhbmsoKSAmJiBjaGFyYWN0ZXJCb29rS2V5LmlzQmxhbmsoKSkgewogICAgICAgICAgICBjaGFyYWN0ZXJzID0gZW1wdHlMaXN0KCkKICAgICAgICAgICAgcmVsYXRpb25zID0gZW1wdHlMaXN0KCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHZhbCBkYXRhID0gd2l0aENvbnRleHQoSU8pIHsKICAgICAgICAgICAgICAgIHZhbCBrZXkgPSBjaGFyYWN0ZXJCb29rS2V5LmlmQmxhbmsgewogICAgICAgICAgICAgICAgICAgIEJvb2tDaGFyYWN0ZXJJZGVudGl0eU1pZ3JhdG9yLm1pZ3JhdGUoYXBwRGIuYm9va0Rhby5nZXRCb29rKGJvb2tVcmwpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgY2hhcmFjdGVyQm9va0tleSA9IGtleQogICAgICAgICAgICAgICAgYXBwRGIuYm9va0NoYXJhY3RlckRhby5jaGFyYWN0ZXJzKGtleSkgdG8gYXBwRGIuYm9va0NoYXJhY3RlckRhby5yZWxhdGlvbnMoa2V5KQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCB2YWxpZENoYXJhY3RlcnMgPSBkYXRhLmZpcnN0CiAgICAgICAgICAgIHZhbCB2YWxpZElkcyA9IHZhbGlkQ2hhcmFjdGVycy5tYXAgeyBpdC5pZCB9LnRvU2V0KCkKICAgICAgICAgICAgdmFsIHZhbGlkUmVsYXRpb25zID0gZGF0YS5zZWNvbmQuZmlsdGVyIHsKICAgICAgICAgICAgICAgIGl0LmZyb21DaGFyYWN0ZXJJZCBpbiB2YWxpZElkcyAmJiBpdC50b0NoYXJhY3RlcklkIGluIHZhbGlkSWRzCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHJlbGF0ZWRJZHMgPSB2YWxpZFJlbGF0aW9ucwogICAgICAgICAgICAgICAgLmZsYXRNYXAgeyBsaXN0T2YoaXQuZnJvbUNoYXJhY3RlcklkLCBpdC50b0NoYXJhY3RlcklkKSB9CiAgICAgICAgICAgICAgICAudG9TZXQoKQogICAgICAgICAgICBjaGFyYWN0ZXJzID0gdmFsaWRDaGFyYWN0ZXJzCiAgICAgICAgICAgIHJlbGF0aW9ucyA9IHZhbGlkUmVsYXRpb25zCiAgICAgICAgICAgIHZhbCBjZW50ZXJDYW5kaWRhdGVzID0gaWYgKHJlbGF0ZWRJZHMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICB2YWxpZENoYXJhY3RlcnMuZmlsdGVyIHsgaXQuaWQgaW4gcmVsYXRlZElkcyB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBlbXB0eUxpc3QoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChzZWxlY3RlZENlbnRlcklkICFpbiByZWxhdGVkSWRzKSB7CiAgICAgICAgICAgICAgICBzZWxlY3RlZENlbnRlcklkID0gY2VudGVyQ2FuZGlkYXRlcy5maXJzdE9yTnVsbCB7IGl0LnJvbGVMZXZlbCA9PSBCb29rQ2hhcmFjdGVyLlJPTEVfTUFJTiB9Py5pZAogICAgICAgICAgICAgICAgICAgID86IGNlbnRlckNhbmRpZGF0ZXMuZmlyc3RPck51bGwgeyBpdC5yb2xlTGV2ZWwgPT0gQm9va0NoYXJhY3Rlci5ST0xFX0lNUE9SVEFOVCB9Py5pZAogICAgICAgICAgICAgICAgICAgID86IGNlbnRlckNhbmRpZGF0ZXMuZmlyc3RPck51bGwoKT8uaWQKICAgICAgICAgICAgICAgICAgICA/OiAwTAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFkZFJlbGF0aW9uKCkgewogICAgICAgIGlmIChjaGFyYWN0ZXJzLnNpemUgPCAyKSB7CiAgICAgICAgICAgIHRvYXN0T25VaSgi6Iez5bCR6ZyA6KaB5Lik5Liq6KeS6ImyIikKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGVkaXRpbmdSZWxhdGlvbiA9IFJlbGF0aW9uRWRpdERyYWZ0KAogICAgICAgICAgICBmcm9tQ2hhcmFjdGVySWQgPSBzZWxlY3RlZENlbnRlcklkLnRha2VJZiB7IGl0ID4gMEwgfSA/OiBjaGFyYWN0ZXJzLmZpcnN0KCkuaWQsCiAgICAgICAgICAgIHRvQ2hhcmFjdGVySWQgPSBjaGFyYWN0ZXJzLmZpcnN0T3JOdWxsIHsgaXQuaWQgIT0gc2VsZWN0ZWRDZW50ZXJJZCB9Py5pZCA/OiBjaGFyYWN0ZXJzLmxhc3QoKS5pZAogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBlZGl0UmVsYXRpb24ocmVsYXRpb246IEJvb2tDaGFyYWN0ZXJSZWxhdGlvbikgewogICAgICAgIGVkaXRpbmdSZWxhdGlvbiA9IHJlbGF0aW9uLnRvRHJhZnQoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNhdmVSZWxhdGlvbihkcmFmdDogUmVsYXRpb25FZGl0RHJhZnQpIHsKICAgICAgICB2YWwgZnJvbSA9IGRyYWZ0LmZyb21DaGFyYWN0ZXJJZAogICAgICAgIHZhbCB0byA9IGRyYWZ0LnRvQ2hhcmFjdGVySWQKICAgICAgICBpZiAoZnJvbSA8PSAwTCB8fCB0byA8PSAwTCB8fCBmcm9tID09IHRvKSB7CiAgICAgICAgICAgIHRvYXN0T25VaSgi6K+36YCJ5oup5Lik5Liq5LiN5ZCM6KeS6ImyIikKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHdpdGhDb250ZXh0KElPKSB7CiAgICAgICAgICAgICAgICB2YWwgb2xkID0gZHJhZnQuaWQudGFrZUlmIHsgaXQgPiAwTCB9Py5sZXQgeyBhcHBEYi5ib29rQ2hhcmFjdGVyRGFvLmdldFJlbGF0aW9uKGl0KSB9CiAgICAgICAgICAgICAgICB2YWwgbm93ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICAgICAgICAgIHZhbCBzYXZpbmcgPSAob2xkID86IEJvb2tDaGFyYWN0ZXJSZWxhdGlvbihib29rVXJsID0gY2hhcmFjdGVyQm9va0tleSkpLmNvcHkoCiAgICAgICAgICAgICAgICAgICAgYm9va1VybCA9IGNoYXJhY3RlckJvb2tLZXksCiAgICAgICAgICAgICAgICAgICAgZnJvbUNoYXJhY3RlcklkID0gZnJvbSwKICAgICAgICAgICAgICAgICAgICB0b0NoYXJhY3RlcklkID0gdG8sCiAgICAgICAgICAgICAgICAgICAgcmVsYXRpb25OYW1lID0gZHJhZnQucmVsYXRpb25OYW1lLnRyaW0oKS5pZkJsYW5rIHsgIuWFs+ezuyIgfSwKICAgICAgICAgICAgICAgICAgICByZWxhdGlvblR5cGUgPSBkcmFmdC5yZWxhdGlvblR5cGUudHJpbSgpLAogICAgICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9uID0gZHJhZnQuZGVzY3JpcHRpb24udHJpbSgpLAogICAgICAgICAgICAgICAgICAgIHN0cmVuZ3RoID0gZHJhZnQuc3RyZW5ndGguY29lcmNlSW4oMCwgMTAwKSwKICAgICAgICAgICAgICAgICAgICBzb3J0T3JkZXIgPSBkcmFmdC5zb3J0T3JkZXIudGFrZUlmIHsgaXQgPiAwIH0KICAgICAgICAgICAgICAgICAgICAgICAgPzogb2xkPy5zb3J0T3JkZXI/LnRha2VJZiB7IGl0ID4gMCB9CiAgICAgICAgICAgICAgICAgICAgICAgID86ICgoYXBwRGIuYm9va0NoYXJhY3RlckRhby5tYXhSZWxhdGlvbk9yZGVyKGNoYXJhY3RlckJvb2tLZXkpID86IC0xKSArIDEpLAogICAgICAgICAgICAgICAgICAgIHVwZGF0ZWRBdCA9IG5vdwogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgaWYgKHNhdmluZy5pZCA+IDApIHsKICAgICAgICAgICAgICAgICAgICBhcHBEYi5ib29rQ2hhcmFjdGVyRGFvLnVwZGF0ZVJlbGF0aW9uKHNhdmluZykKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgYXBwRGIuYm9va0NoYXJhY3RlckRhby5pbnNlcnRSZWxhdGlvbihzYXZpbmcpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWRpdGluZ1JlbGF0aW9uID0gbnVsbAogICAgICAgICAgICBsb2FkKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29uZmlybURlbGV0ZVJlbGF0aW9uKHJlbGF0aW9uOiBCb29rQ2hhcmFjdGVyUmVsYXRpb24pIHsKICAgICAgICBhbGVydCgi5Yig6Zmk5YWz57O7IikgewogICAgICAgICAgICBzZXRNZXNzYWdlKCLnoa7lrprliKDpmaTjgIwke3JlbGF0aW9uLmRpc3BsYXlOYW1lKCl944CN77yfIikKICAgICAgICAgICAgeWVzQnV0dG9uIHsKICAgICAgICAgICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICAgICAgd2l0aENvbnRleHQoSU8pIHsKICAgICAgICAgICAgICAgICAgICAgICAgYXBwRGIuYm9va0NoYXJhY3RlckRhby5kZWxldGVSZWxhdGlvbihyZWxhdGlvbikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWRSZWxhdGlvbiA9IG51bGwKICAgICAgICAgICAgICAgICAgICBsb2FkKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBub0J1dHRvbigpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIG9wZW5DaGFyYWN0ZXJDYXJkKGNoYXJhY3RlcjogQm9va0NoYXJhY3RlcikgewogICAgICAgIHN0YXJ0QWN0aXZpdHk8Qm9va0NoYXJhY3RlckNhcmRBY3Rpdml0eT4gewogICAgICAgICAgICBwdXRFeHRyYShCb29rQ2hhcmFjdGVyTWFuYWdlQWN0aXZpdHkuRVhUUkFfQk9PS19VUkwsIGJvb2tVcmwpCiAgICAgICAgICAgIHB1dEV4dHJhKEJvb2tDaGFyYWN0ZXJNYW5hZ2VBY3Rpdml0eS5FWFRSQV9DSEFSQUNURVJfQk9PS19LRVksIGNoYXJhY3RlckJvb2tLZXkpCiAgICAgICAgICAgIHB1dEV4dHJhKEJvb2tDaGFyYWN0ZXJNYW5hZ2VBY3Rpdml0eS5FWFRSQV9DSEFSQUNURVJfSUQsIGNoYXJhY3Rlci5pZCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gQm9va0NoYXJhY3RlclJlbGF0aW9uLnRvRHJhZnQoKTogUmVsYXRpb25FZGl0RHJhZnQgPSBSZWxhdGlvbkVkaXREcmFmdCgKICAgICAgICBpZCA9IGlkLAogICAgICAgIGZyb21DaGFyYWN0ZXJJZCA9IGZyb21DaGFyYWN0ZXJJZCwKICAgICAgICB0b0NoYXJhY3RlcklkID0gdG9DaGFyYWN0ZXJJZCwKICAgICAgICByZWxhdGlvbk5hbWUgPSByZWxhdGlvbk5hbWUsCiAgICAgICAgcmVsYXRpb25UeXBlID0gcmVsYXRpb25UeXBlLAogICAgICAgIGRlc2NyaXB0aW9uID0gZGVzY3JpcHRpb24sCiAgICAgICAgc3RyZW5ndGggPSBzdHJlbmd0aCwKICAgICAgICBzb3J0T3JkZXIgPSBzb3J0T3JkZXIKICAgICkKfQo=
+package io.legado.app.ui.book.character
+
+import android.os.Bundle
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.lifecycle.lifecycleScope
+import androidx.viewbinding.ViewBinding
+import io.legado.app.base.BaseActivity
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BookCharacter
+import io.legado.app.data.entities.BookCharacterRelation
+import io.legado.app.help.character.BookCharacterIdentityMigrator
+import io.legado.app.lib.dialogs.alert
+import io.legado.app.ui.book.character.compose.CharacterRelationScreen
+import io.legado.app.ui.book.character.compose.RelationEditDraft
+import io.legado.app.utils.startActivity
+import io.legado.app.utils.toastOnUi
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+class BookCharacterRelationActivity : BaseActivity<ViewBinding>(
+    fullScreen = false,
+    imageBg = false
+) {
+
+    private lateinit var composeView: ComposeView
+    override val binding: ViewBinding by lazy {
+        composeView = ComposeView(this)
+        SimpleViewBinding(composeView)
+    }
+
+    private var bookUrl: String = ""
+    private var characterBookKey: String = ""
+    private var characters by mutableStateOf<List<BookCharacter>>(emptyList())
+    private var relations by mutableStateOf<List<BookCharacterRelation>>(emptyList())
+    private var selectedCenterId by mutableStateOf(0L)
+    private var selectedRelation by mutableStateOf<BookCharacterRelation?>(null)
+    private var editingRelation by mutableStateOf<RelationEditDraft?>(null)
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        bookUrl = intent.getStringExtra(BookCharacterManageActivity.EXTRA_BOOK_URL).orEmpty()
+        characterBookKey = intent.getStringExtra(BookCharacterManageActivity.EXTRA_CHARACTER_BOOK_KEY).orEmpty()
+        composeView.setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+        composeView.setContent {
+            CharacterRelationScreen(
+                characters = characters,
+                relations = relations,
+                selectedCenterId = selectedCenterId,
+                selectedRelation = selectedRelation,
+                editingRelation = editingRelation,
+                onBack = ::finish,
+                onAddRelation = ::addRelation,
+                onEditRelation = ::editRelation,
+                onDeleteRelation = ::confirmDeleteRelation,
+                onSaveRelation = ::saveRelation,
+                onDismissEdit = { editingRelation = null },
+                onSelectCenter = { selectedCenterId = it },
+                onOpenCard = ::openCharacterCard,
+                onSelectRelation = { selectedRelation = it }
+            )
+        }
+        load()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        load()
+    }
+
+    private fun load() {
+        if (bookUrl.isBlank() && characterBookKey.isBlank()) {
+            characters = emptyList()
+            relations = emptyList()
+            return
+        }
+        lifecycleScope.launch {
+            val data = withContext(IO) {
+                val key = characterBookKey.ifBlank {
+                    BookCharacterIdentityMigrator.migrate(appDb.bookDao.getBook(bookUrl))
+                }
+                characterBookKey = key
+                appDb.bookCharacterDao.characters(key) to appDb.bookCharacterDao.relations(key)
+            }
+            val validCharacters = data.first
+            val validIds = validCharacters.map { it.id }.toSet()
+            val validRelations = data.second.filter {
+                it.fromCharacterId in validIds && it.toCharacterId in validIds
+            }
+            val relatedIds = validRelations
+                .flatMap { listOf(it.fromCharacterId, it.toCharacterId) }
+                .toSet()
+            characters = validCharacters
+            relations = validRelations
+            val centerCandidates = if (relatedIds.isNotEmpty()) {
+                validCharacters.filter { it.id in relatedIds }
+            } else {
+                emptyList()
+            }
+            if (selectedCenterId !in relatedIds) {
+                selectedCenterId = centerCandidates.firstOrNull { it.roleLevel == BookCharacter.ROLE_MAIN }?.id
+                    ?: centerCandidates.firstOrNull { it.roleLevel == BookCharacter.ROLE_IMPORTANT }?.id
+                    ?: centerCandidates.firstOrNull()?.id
+                    ?: 0L
+            }
+        }
+    }
+
+    private fun addRelation() {
+        if (characters.size < 2) {
+            toastOnUi("至少需要两个角色")
+            return
+        }
+        editingRelation = RelationEditDraft(
+            fromCharacterId = selectedCenterId.takeIf { it > 0L } ?: characters.first().id,
+            toCharacterId = characters.firstOrNull { it.id != selectedCenterId }?.id ?: characters.last().id
+        )
+    }
+
+    private fun editRelation(relation: BookCharacterRelation) {
+        editingRelation = relation.toDraft()
+    }
+
+    private fun saveRelation(draft: RelationEditDraft) {
+        val from = draft.fromCharacterId
+        val to = draft.toCharacterId
+        if (from <= 0L || to <= 0L || from == to) {
+            toastOnUi("请选择两个不同角色")
+            return
+        }
+        lifecycleScope.launch {
+            withContext(IO) {
+                val old = draft.id.takeIf { it > 0L }?.let { appDb.bookCharacterDao.getRelation(it) }
+                val now = System.currentTimeMillis()
+                val saving = (old ?: BookCharacterRelation(bookUrl = characterBookKey)).copy(
+                    bookUrl = characterBookKey,
+                    fromCharacterId = from,
+                    toCharacterId = to,
+                    relationName = draft.relationName.trim().ifBlank { "关系" },
+                    relationType = draft.relationType.trim(),
+                    description = draft.description.trim(),
+                    strength = draft.strength.coerceIn(0, 100),
+                    sortOrder = draft.sortOrder.takeIf { it > 0 }
+                        ?: old?.sortOrder?.takeIf { it > 0 }
+                        ?: ((appDb.bookCharacterDao.maxRelationOrder(characterBookKey) ?: -1) + 1),
+                    updatedAt = now
+                )
+                if (saving.id > 0) {
+                    appDb.bookCharacterDao.updateRelation(saving)
+                } else {
+                    appDb.bookCharacterDao.insertRelation(saving)
+                }
+            }
+            editingRelation = null
+            load()
+        }
+    }
+
+    private fun confirmDeleteRelation(relation: BookCharacterRelation) {
+        alert("删除关系") {
+            setMessage("确定删除「${relation.displayName()}」？")
+            yesButton {
+                lifecycleScope.launch {
+                    withContext(IO) {
+                        appDb.bookCharacterDao.deleteRelation(relation)
+                    }
+                    selectedRelation = null
+                    load()
+                }
+            }
+            noButton()
+        }
+    }
+
+    private fun openCharacterCard(character: BookCharacter) {
+        startActivity<BookCharacterCardActivity> {
+            putExtra(BookCharacterManageActivity.EXTRA_BOOK_URL, bookUrl)
+            putExtra(BookCharacterManageActivity.EXTRA_CHARACTER_BOOK_KEY, characterBookKey)
+            putExtra(BookCharacterManageActivity.EXTRA_CHARACTER_ID, character.id)
+        }
+    }
+
+    private fun BookCharacterRelation.toDraft(): RelationEditDraft = RelationEditDraft(
+        id = id,
+        fromCharacterId = fromCharacterId,
+        toCharacterId = toCharacterId,
+        relationName = relationName,
+        relationType = relationType,
+        description = description,
+        strength = strength,
+        sortOrder = sortOrder
+    )
+}

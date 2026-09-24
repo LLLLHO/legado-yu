@@ -1,1 +1,74 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YkRpcmVjdENoYXB0ZXJUdXJuUG9saWN5VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBmb3J3YXJkQm91bmRhcnlCaW5kc1RoZVJlc29sdmVkUmVhZGFibGVDaGFwdGVyU3RhcnQoKSB7CiAgICAgICAgYXNzZXJ0VHJ1ZShjYW5CaW5kKHNvdXJjZSA9IDcsIHRhcmdldCA9IDgsIGRpcmVjdGlvbiA9IDEpKQogICAgICAgIGFzc2VydFRydWUoY2FuQmluZChzb3VyY2UgPSA3LCBleHBlY3RlZFRhcmdldCA9IDksIHRhcmdldCA9IDksIGRpcmVjdGlvbiA9IDEpKQogICAgICAgIGFzc2VydEZhbHNlKGNhbkJpbmQoc291cmNlID0gNywgZXhwZWN0ZWRUYXJnZXQgPSA5LCB0YXJnZXQgPSA4LCBkaXJlY3Rpb24gPSAxKSkKICAgICAgICBhc3NlcnRGYWxzZShjYW5CaW5kKHNvdXJjZSA9IDcsIHRhcmdldCA9IDgsIGRpcmVjdGlvbiA9IDEsIGluaXRpYWxQYWdlID0gMikpCiAgICAgICAgYXNzZXJ0RmFsc2UoY2FuQmluZChzb3VyY2UgPSA3LCB0YXJnZXQgPSA4LCBkaXJlY3Rpb24gPSAxLCBvcGVuQXRFbmQgPSB0cnVlKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGJhY2t3YXJkQm91bmRhcnlCaW5kc1RoZVJlc29sdmVkUmVhZGFibGVDaGFwdGVyRW5kKCkgewogICAgICAgIGFzc2VydFRydWUoY2FuQmluZChzb3VyY2UgPSA3LCB0YXJnZXQgPSA2LCBkaXJlY3Rpb24gPSAtMSwgb3BlbkF0RW5kID0gdHJ1ZSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShjYW5CaW5kKHNvdXJjZSA9IDcsIGV4cGVjdGVkVGFyZ2V0ID0gNSwgdGFyZ2V0ID0gNSwgZGlyZWN0aW9uID0gLTEsIG9wZW5BdEVuZCA9IHRydWUpKQogICAgICAgIGFzc2VydEZhbHNlKGNhbkJpbmQoc291cmNlID0gNywgZXhwZWN0ZWRUYXJnZXQgPSA1LCB0YXJnZXQgPSA2LCBkaXJlY3Rpb24gPSAtMSwgb3BlbkF0RW5kID0gdHJ1ZSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoY2FuQmluZChzb3VyY2UgPSA3LCB0YXJnZXQgPSA2LCBkaXJlY3Rpb24gPSAtMSwgb3BlbkF0RW5kID0gZmFsc2UpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gZXhwbGljaXRBbmRQb3NpdGlvbmVkTmF2aWdhdGlvbk5ldmVyQ29uc3VtZXNBQm91bmRhcnlUdXJuKCkgewogICAgICAgIGFzc2VydEZhbHNlKGNhbkJpbmQoYm91bmRhcnlUcmFuc2l0aW9uID0gZmFsc2UpKQogICAgICAgIGFzc2VydEZhbHNlKGNhbkJpbmQoaGFzUHJvZ3Jlc3MgPSB0cnVlKSkKICAgICAgICBhc3NlcnRGYWxzZShjYW5CaW5kKHRhcmdldEZyYWdtZW50ID0gIm5vdGUtNCIsIGNoYXB0ZXJTdGFydEZyYWdtZW50ID0gImNoYXB0ZXItMiIpKQogICAgICAgIGFzc2VydFRydWUoY2FuQmluZCh0YXJnZXRGcmFnbWVudCA9ICJjaGFwdGVyLTIiLCBjaGFwdGVyU3RhcnRGcmFnbWVudCA9ICJjaGFwdGVyLTIiKSkKICAgICAgICBhc3NlcnRGYWxzZShjYW5CaW5kKHNvdXJjZVJ0bCA9IGZhbHNlLCB0YXJnZXRSdGwgPSB0cnVlKSkKICAgICAgICBhc3NlcnRGYWxzZShjYW5CaW5kKGRpcmVjdGlvbiA9IDApKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYWN0aXZhdGlvblJlcXVpcmVzVGhlUmVxdWVzdGVkQ2hhcHRlckVkZ2UoKSB7CiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViRGlyZWN0Q2hhcHRlclR1cm5Qb2xpY3kuaXNFeHBlY3RlZFRhcmdldFBhZ2UoMSwgMCwgNSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YkRpcmVjdENoYXB0ZXJUdXJuUG9saWN5LmlzRXhwZWN0ZWRUYXJnZXRQYWdlKDEsIDEsIDUpKQogICAgICAgIGFzc2VydFRydWUoRXB1YkRpcmVjdENoYXB0ZXJUdXJuUG9saWN5LmlzRXhwZWN0ZWRUYXJnZXRQYWdlKC0xLCA0LCA1KSkKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0Q2hhcHRlclR1cm5Qb2xpY3kuaXNFeHBlY3RlZFRhcmdldFBhZ2UoLTEsIDMsIDUpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJEaXJlY3RDaGFwdGVyVHVyblBvbGljeS5pc0V4cGVjdGVkVGFyZ2V0UGFnZSgtMSwgMCwgMCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2FuQmluZCgKICAgICAgICBib3VuZGFyeVRyYW5zaXRpb246IEJvb2xlYW4gPSB0cnVlLAogICAgICAgIHNvdXJjZTogSW50ID0gNywKICAgICAgICB0YXJnZXQ6IEludCA9IDgsCiAgICAgICAgZXhwZWN0ZWRUYXJnZXQ6IEludCA9IHRhcmdldCwKICAgICAgICBkaXJlY3Rpb246IEludCA9IDEsCiAgICAgICAgaW5pdGlhbFBhZ2U6IEludCA9IDAsCiAgICAgICAgb3BlbkF0RW5kOiBCb29sZWFuID0gZmFsc2UsCiAgICAgICAgaGFzUHJvZ3Jlc3M6IEJvb2xlYW4gPSBmYWxzZSwKICAgICAgICB0YXJnZXRGcmFnbWVudDogU3RyaW5nPyA9IG51bGwsCiAgICAgICAgY2hhcHRlclN0YXJ0RnJhZ21lbnQ6IFN0cmluZz8gPSBudWxsLAogICAgICAgIHNvdXJjZVJ0bDogQm9vbGVhbiA9IGZhbHNlLAogICAgICAgIHRhcmdldFJ0bDogQm9vbGVhbiA9IHNvdXJjZVJ0bAogICAgKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIEVwdWJEaXJlY3RDaGFwdGVyVHVyblBvbGljeS5jYW5CaW5kKAogICAgICAgICAgICBib3VuZGFyeVRyYW5zaXRpb24gPSBib3VuZGFyeVRyYW5zaXRpb24sCiAgICAgICAgICAgIHNvdXJjZUNoYXB0ZXJJbmRleCA9IHNvdXJjZSwKICAgICAgICAgICAgZXhwZWN0ZWRUYXJnZXRDaGFwdGVySW5kZXggPSBleHBlY3RlZFRhcmdldCwKICAgICAgICAgICAgdGFyZ2V0Q2hhcHRlckluZGV4ID0gdGFyZ2V0LAogICAgICAgICAgICBsb2dpY2FsRGlyZWN0aW9uID0gZGlyZWN0aW9uLAogICAgICAgICAgICBpbml0aWFsUGFnZUluZGV4ID0gaW5pdGlhbFBhZ2UsCiAgICAgICAgICAgIG9wZW5BdEVuZCA9IG9wZW5BdEVuZCwKICAgICAgICAgICAgaGFzUHJvZ3Jlc3MgPSBoYXNQcm9ncmVzcywKICAgICAgICAgICAgdGFyZ2V0RnJhZ21lbnRJZCA9IHRhcmdldEZyYWdtZW50LAogICAgICAgICAgICBjaGFwdGVyU3RhcnRGcmFnbWVudElkID0gY2hhcHRlclN0YXJ0RnJhZ21lbnQsCiAgICAgICAgICAgIHNvdXJjZVJ0bCA9IHNvdXJjZVJ0bCwKICAgICAgICAgICAgdGFyZ2V0UnRsID0gdGFyZ2V0UnRsCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectChapterTurnPolicyTest {
+
+    @Test
+    fun forwardBoundaryBindsTheResolvedReadableChapterStart() {
+        assertTrue(canBind(source = 7, target = 8, direction = 1))
+        assertTrue(canBind(source = 7, expectedTarget = 9, target = 9, direction = 1))
+        assertFalse(canBind(source = 7, expectedTarget = 9, target = 8, direction = 1))
+        assertFalse(canBind(source = 7, target = 8, direction = 1, initialPage = 2))
+        assertFalse(canBind(source = 7, target = 8, direction = 1, openAtEnd = true))
+    }
+
+    @Test
+    fun backwardBoundaryBindsTheResolvedReadableChapterEnd() {
+        assertTrue(canBind(source = 7, target = 6, direction = -1, openAtEnd = true))
+        assertTrue(canBind(source = 7, expectedTarget = 5, target = 5, direction = -1, openAtEnd = true))
+        assertFalse(canBind(source = 7, expectedTarget = 5, target = 6, direction = -1, openAtEnd = true))
+        assertFalse(canBind(source = 7, target = 6, direction = -1, openAtEnd = false))
+    }
+
+    @Test
+    fun explicitAndPositionedNavigationNeverConsumesABoundaryTurn() {
+        assertFalse(canBind(boundaryTransition = false))
+        assertFalse(canBind(hasProgress = true))
+        assertFalse(canBind(targetFragment = "note-4", chapterStartFragment = "chapter-2"))
+        assertTrue(canBind(targetFragment = "chapter-2", chapterStartFragment = "chapter-2"))
+        assertFalse(canBind(sourceRtl = false, targetRtl = true))
+        assertFalse(canBind(direction = 0))
+    }
+
+    @Test
+    fun activationRequiresTheRequestedChapterEdge() {
+        assertTrue(EpubDirectChapterTurnPolicy.isExpectedTargetPage(1, 0, 5))
+        assertFalse(EpubDirectChapterTurnPolicy.isExpectedTargetPage(1, 1, 5))
+        assertTrue(EpubDirectChapterTurnPolicy.isExpectedTargetPage(-1, 4, 5))
+        assertFalse(EpubDirectChapterTurnPolicy.isExpectedTargetPage(-1, 3, 5))
+        assertFalse(EpubDirectChapterTurnPolicy.isExpectedTargetPage(-1, 0, 0))
+    }
+
+    private fun canBind(
+        boundaryTransition: Boolean = true,
+        source: Int = 7,
+        target: Int = 8,
+        expectedTarget: Int = target,
+        direction: Int = 1,
+        initialPage: Int = 0,
+        openAtEnd: Boolean = false,
+        hasProgress: Boolean = false,
+        targetFragment: String? = null,
+        chapterStartFragment: String? = null,
+        sourceRtl: Boolean = false,
+        targetRtl: Boolean = sourceRtl
+    ): Boolean {
+        return EpubDirectChapterTurnPolicy.canBind(
+            boundaryTransition = boundaryTransition,
+            sourceChapterIndex = source,
+            expectedTargetChapterIndex = expectedTarget,
+            targetChapterIndex = target,
+            logicalDirection = direction,
+            initialPageIndex = initialPage,
+            openAtEnd = openAtEnd,
+            hasProgress = hasProgress,
+            targetFragmentId = targetFragment,
+            chapterStartFragmentId = chapterStartFragment,
+            sourceRtl = sourceRtl,
+            targetRtl = targetRtl
+        )
+    }
+}

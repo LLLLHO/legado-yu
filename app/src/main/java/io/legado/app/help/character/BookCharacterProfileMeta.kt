@@ -1,1 +1,46 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY2hhcmFjdGVyCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFyYWN0ZXIKCm9iamVjdCBCb29rQ2hhcmFjdGVyUHJvZmlsZU1ldGEgewoKICAgIHByaXZhdGUgdmFsIGFnZUxpbmVSZWdleCA9IFJlZ2V4KCIiIl5ccyooPzrlubTnuqp85bm06b6EKVxzKls677yaXVxzKiguKj8pXHMqJCIiIikKCiAgICBmdW4gYWdlT2YoY2hhcmFjdGVyOiBCb29rQ2hhcmFjdGVyKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gYWdlRnJvbUF0dHJpYnV0ZXMoY2hhcmFjdGVyLmF0dHJpYnV0ZXMpCiAgICB9CgogICAgZnVuIGFnZUZyb21BdHRyaWJ1dGVzKGF0dHJpYnV0ZXM6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGF0dHJpYnV0ZXMubGluZVNlcXVlbmNlKCkKICAgICAgICAgICAgLm1hcE5vdE51bGwgeyBsaW5lIC0+CiAgICAgICAgICAgICAgICBhZ2VMaW5lUmVnZXgubWF0Y2hFbnRpcmUobGluZSk/Lmdyb3VwVmFsdWVzPy5nZXRPck51bGwoMSk/LnRyaW0oKQogICAgICAgICAgICB9CiAgICAgICAgICAgIC5maXJzdE9yTnVsbCB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgIC5vckVtcHR5KCkKICAgICAgICAgICAgLnRha2UoNDApCiAgICB9CgogICAgZnVuIGF0dHJpYnV0ZXNXaXRob3V0QWdlKGF0dHJpYnV0ZXM6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGF0dHJpYnV0ZXMubGluZVNlcXVlbmNlKCkKICAgICAgICAgICAgLmZpbHRlck5vdCB7IGFnZUxpbmVSZWdleC5tYXRjaGVzKGl0KSB9CiAgICAgICAgICAgIC5qb2luVG9TdHJpbmcoIlxuIikKICAgICAgICAgICAgLnRyaW0oKQogICAgfQoKICAgIGZ1biBtZXJnZUFnZUludG9BdHRyaWJ1dGVzKGFnZTogU3RyaW5nLCBhdHRyaWJ1dGVzOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBjbGVhbkFnZSA9IHNhbml0aXplQWdlKGFnZSkKICAgICAgICB2YWwgYm9keSA9IGF0dHJpYnV0ZXNXaXRob3V0QWdlKGF0dHJpYnV0ZXMpCiAgICAgICAgcmV0dXJuIHdoZW4gewogICAgICAgICAgICBjbGVhbkFnZS5pc0JsYW5rKCkgLT4gYm9keQogICAgICAgICAgICBib2R5LmlzQmxhbmsoKSAtPiAi5bm057qq77yaJGNsZWFuQWdlIgogICAgICAgICAgICBlbHNlIC0+ICLlubTnuqrvvJokY2xlYW5BZ2VcbiRib2R5IgogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2FuaXRpemVBZ2UodmFsdWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHZhbHVlCiAgICAgICAgICAgIC5yZXBsYWNlKFJlZ2V4KCIiIlxzKyIiIiksICIgIikKICAgICAgICAgICAgLnRyaW0oKQogICAgICAgICAgICAudGFrZSg0MCkKICAgIH0KfQo=
+package io.legado.app.help.character
+
+import io.legado.app.data.entities.BookCharacter
+
+object BookCharacterProfileMeta {
+
+    private val ageLineRegex = Regex("""^\s*(?:年纪|年龄)\s*[:：]\s*(.*?)\s*$""")
+
+    fun ageOf(character: BookCharacter): String {
+        return ageFromAttributes(character.attributes)
+    }
+
+    fun ageFromAttributes(attributes: String): String {
+        return attributes.lineSequence()
+            .mapNotNull { line ->
+                ageLineRegex.matchEntire(line)?.groupValues?.getOrNull(1)?.trim()
+            }
+            .firstOrNull { it.isNotBlank() }
+            .orEmpty()
+            .take(40)
+    }
+
+    fun attributesWithoutAge(attributes: String): String {
+        return attributes.lineSequence()
+            .filterNot { ageLineRegex.matches(it) }
+            .joinToString("\n")
+            .trim()
+    }
+
+    fun mergeAgeIntoAttributes(age: String, attributes: String): String {
+        val cleanAge = sanitizeAge(age)
+        val body = attributesWithoutAge(attributes)
+        return when {
+            cleanAge.isBlank() -> body
+            body.isBlank() -> "年纪：$cleanAge"
+            else -> "年纪：$cleanAge\n$body"
+        }
+    }
+
+    fun sanitizeAge(value: String): String {
+        return value
+            .replace(Regex("""\s+"""), " ")
+            .trim()
+            .take(40)
+    }
+}

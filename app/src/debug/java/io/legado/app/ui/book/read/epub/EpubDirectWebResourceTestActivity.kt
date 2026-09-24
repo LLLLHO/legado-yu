@@ -1,1 +1,5 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHkKCmNsYXNzIEVwdWJEaXJlY3RXZWJSZXNvdXJjZVRlc3RBY3Rpdml0eSA6IEFjdGl2aXR5KCkK
+package io.legado.app.ui.book.read.epub
+
+import android.app.Activity
+
+class EpubDirectWebResourceTestActivity : Activity()

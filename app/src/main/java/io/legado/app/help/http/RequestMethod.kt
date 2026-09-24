@@ -1,1 +1,5 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cAoKZW51bSBjbGFzcyBSZXF1ZXN0TWV0aG9kIHsKICAgIEdFVCwgUE9TVCwgSEVBRAp9
+package io.legado.app.help.http
+
+enum class RequestMethod {
+    GET, POST, HEAD
+}

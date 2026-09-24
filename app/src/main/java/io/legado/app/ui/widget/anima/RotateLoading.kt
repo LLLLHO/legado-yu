@@ -1,1 +1,228 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5hbmltYQoKaW1wb3J0IGFuZHJvaWQuYW5pbWF0aW9uLkFuaW1hdG9yCmltcG9ydCBhbmRyb2lkLmFuaW1hdGlvbi5BbmltYXRvckxpc3RlbmVyQWRhcHRlcgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3RGCmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hY2NlbnRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5kcFRvUHgKCi8qKgogKiBSb3RhdGVMb2FkaW5nCiAqIENyZWF0ZWQgYnkgVmljdG9yIG9uIDIwMTUvNC8yOC4KICovCkBTdXBwcmVzcygiTWVtYmVyVmlzaWJpbGl0eUNhbkJlUHJpdmF0ZSIpCmNsYXNzIFJvdGF0ZUxvYWRpbmcgQEp2bU92ZXJsb2FkcyBjb25zdHJ1Y3RvcigKICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICBhdHRyczogQXR0cmlidXRlU2V0PyA9IG51bGwKKSA6IFZpZXcoY29udGV4dCwgYXR0cnMpIHsKCiAgICBwcml2YXRlIHZhciBtUGFpbnQ6IFBhaW50CgogICAgcHJpdmF0ZSB2YXIgbG9hZGluZ1JlY3RGOiBSZWN0Rj8gPSBudWxsCiAgICBwcml2YXRlIHZhciBzaGFkb3dSZWN0RjogUmVjdEY/ID0gbnVsbAoKICAgIHByaXZhdGUgdmFyIHRvcERlZ3JlZSA9IDEwCiAgICBwcml2YXRlIHZhciBib3R0b21EZWdyZWUgPSAxOTAKCiAgICBwcml2YXRlIHZhciBhcmM6IEZsb2F0ID0gMC50b0Zsb2F0KCkKCiAgICBwcml2YXRlIHZhciB0aGlzV2lkdGg6IEludCA9IDAKCiAgICBwcml2YXRlIHZhciBjaGFuZ2VCaWdnZXIgPSB0cnVlCgogICAgcHJpdmF0ZSB2YXIgc2hhZG93UG9zaXRpb246IEludCA9IDAKCiAgICBwcml2YXRlIHZhciBoaWRlTW9kZSA9IEdPTkUKCiAgICB2YXIgaXNTdGFydGVkID0gZmFsc2UKICAgICAgICBwcml2YXRlIHNldAoKICAgIHZhciBsb2FkaW5nQ29sb3I6IEludCA9IDAKICAgICAgICBzZXQodmFsdWUpIHsKICAgICAgICAgICAgZmllbGQgPSB2YWx1ZQogICAgICAgICAgICBpbnZhbGlkYXRlKCkKICAgICAgICB9CgogICAgcHJpdmF0ZSB2YXIgc3BlZWRPZkRlZ3JlZTogSW50ID0gMAoKICAgIHByaXZhdGUgdmFyIHNwZWVkT2ZBcmM6IEZsb2F0ID0gMC50b0Zsb2F0KCkKCiAgICBwcml2YXRlIHZhbCBzaG93biA9IFJ1bm5hYmxlIHsgdGhpcy5zdGFydEludGVybmFsKCkgfQoKICAgIHByaXZhdGUgdmFsIGhpZGRlbiA9IFJ1bm5hYmxlIHsgdGhpcy5zdG9wSW50ZXJuYWwoKSB9CgogICAgaW5pdCB7CiAgICAgICAgbG9hZGluZ0NvbG9yID0gY29udGV4dC5hY2NlbnRDb2xvcgogICAgICAgIHRoaXNXaWR0aCA9IERFRkFVTFRfV0lEVEguZHBUb1B4KCkKICAgICAgICBzaGFkb3dQb3NpdGlvbiA9IERFRkFVTFRfU0hBRE9XX1BPU0lUSU9OLmRwVG9QeCgpCiAgICAgICAgc3BlZWRPZkRlZ3JlZSA9IERFRkFVTFRfU1BFRURfT0ZfREVHUkVFCgogICAgICAgIGlmIChudWxsICE9IGF0dHJzKSB7CiAgICAgICAgICAgIHZhbCB0eXBlZEFycmF5ID0gY29udGV4dC5vYnRhaW5TdHlsZWRBdHRyaWJ1dGVzKGF0dHJzLCBSLnN0eWxlYWJsZS5Sb3RhdGVMb2FkaW5nKQogICAgICAgICAgICBsb2FkaW5nQ29sb3IgPQogICAgICAgICAgICAgICAgdHlwZWRBcnJheS5nZXRDb2xvcihSLnN0eWxlYWJsZS5Sb3RhdGVMb2FkaW5nX2xvYWRpbmdfY29sb3IsIGxvYWRpbmdDb2xvcikKICAgICAgICAgICAgdGhpc1dpZHRoID0gdHlwZWRBcnJheS5nZXREaW1lbnNpb25QaXhlbFNpemUoCiAgICAgICAgICAgICAgICBSLnN0eWxlYWJsZS5Sb3RhdGVMb2FkaW5nX2xvYWRpbmdfd2lkdGgsCiAgICAgICAgICAgICAgICBERUZBVUxUX1dJRFRILmRwVG9QeCgpCiAgICAgICAgICAgICkKICAgICAgICAgICAgc2hhZG93UG9zaXRpb24gPSB0eXBlZEFycmF5LmdldEludCgKICAgICAgICAgICAgICAgIFIuc3R5bGVhYmxlLlJvdGF0ZUxvYWRpbmdfc2hhZG93X3Bvc2l0aW9uLAogICAgICAgICAgICAgICAgREVGQVVMVF9TSEFET1dfUE9TSVRJT04KICAgICAgICAgICAgKQogICAgICAgICAgICBzcGVlZE9mRGVncmVlID0KICAgICAgICAgICAgICAgIHR5cGVkQXJyYXkuZ2V0SW50KFIuc3R5bGVhYmxlLlJvdGF0ZUxvYWRpbmdfbG9hZGluZ19zcGVlZCwgREVGQVVMVF9TUEVFRF9PRl9ERUdSRUUpCiAgICAgICAgICAgIHR5cGVkQXJyYXkucmVjeWNsZSgpCiAgICAgICAgfQogICAgICAgIHNwZWVkT2ZBcmMgPSAoc3BlZWRPZkRlZ3JlZSAvIDQpLnRvRmxvYXQoKQogICAgICAgIG1QYWludCA9IFBhaW50KCkKICAgICAgICBtUGFpbnQuY29sb3IgPSBsb2FkaW5nQ29sb3IKICAgICAgICBtUGFpbnQuaXNBbnRpQWxpYXMgPSB0cnVlCiAgICAgICAgbVBhaW50LnN0eWxlID0gUGFpbnQuU3R5bGUuU1RST0tFCiAgICAgICAgbVBhaW50LnN0cm9rZVdpZHRoID0gdGhpc1dpZHRoLnRvRmxvYXQoKQogICAgICAgIG1QYWludC5zdHJva2VDYXAgPSBQYWludC5DYXAuUk9VTkQKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TaXplQ2hhbmdlZCh3OiBJbnQsIGg6IEludCwgb2xkdzogSW50LCBvbGRoOiBJbnQpIHsKICAgICAgICBzdXBlci5vblNpemVDaGFuZ2VkKHcsIGgsIG9sZHcsIG9sZGgpCgogICAgICAgIGFyYyA9IDEwZgoKICAgICAgICBsb2FkaW5nUmVjdEYgPQogICAgICAgICAgICBSZWN0RigKICAgICAgICAgICAgICAgICgyICogdGhpc1dpZHRoKS50b0Zsb2F0KCksCiAgICAgICAgICAgICAgICAoMiAqIHRoaXNXaWR0aCkudG9GbG9hdCgpLAogICAgICAgICAgICAgICAgKHcgLSAyICogdGhpc1dpZHRoKS50b0Zsb2F0KCksCiAgICAgICAgICAgICAgICAoaCAtIDIgKiB0aGlzV2lkdGgpLnRvRmxvYXQoKQogICAgICAgICAgICApCiAgICAgICAgc2hhZG93UmVjdEYgPSBSZWN0RigKICAgICAgICAgICAgKDIgKiB0aGlzV2lkdGggKyBzaGFkb3dQb3NpdGlvbikudG9GbG9hdCgpLAogICAgICAgICAgICAoMiAqIHRoaXNXaWR0aCArIHNoYWRvd1Bvc2l0aW9uKS50b0Zsb2F0KCksCiAgICAgICAgICAgICh3IC0gMiAqIHRoaXNXaWR0aCArIHNoYWRvd1Bvc2l0aW9uKS50b0Zsb2F0KCksCiAgICAgICAgICAgIChoIC0gMiAqIHRoaXNXaWR0aCArIHNoYWRvd1Bvc2l0aW9uKS50b0Zsb2F0KCkKICAgICAgICApCiAgICB9CgoKICAgIG92ZXJyaWRlIGZ1biBvbkRyYXcoY2FudmFzOiBDYW52YXMpIHsKICAgICAgICBzdXBlci5vbkRyYXcoY2FudmFzKQoKICAgICAgICBpZiAoIWlzU3RhcnRlZCkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CgogICAgICAgIG1QYWludC5jb2xvciA9IENvbG9yLnBhcnNlQ29sb3IoIiMxYTAwMDAwMCIpCiAgICAgICAgc2hhZG93UmVjdEY/LmxldCB7CiAgICAgICAgICAgIGNhbnZhcy5kcmF3QXJjKGl0LCB0b3BEZWdyZWUudG9GbG9hdCgpLCBhcmMsIGZhbHNlLCBtUGFpbnQpCiAgICAgICAgICAgIGNhbnZhcy5kcmF3QXJjKGl0LCBib3R0b21EZWdyZWUudG9GbG9hdCgpLCBhcmMsIGZhbHNlLCBtUGFpbnQpCiAgICAgICAgfQoKICAgICAgICBtUGFpbnQuY29sb3IgPSBsb2FkaW5nQ29sb3IKICAgICAgICBsb2FkaW5nUmVjdEY/LmxldCB7CiAgICAgICAgICAgIGNhbnZhcy5kcmF3QXJjKGl0LCB0b3BEZWdyZWUudG9GbG9hdCgpLCBhcmMsIGZhbHNlLCBtUGFpbnQpCiAgICAgICAgICAgIGNhbnZhcy5kcmF3QXJjKGl0LCBib3R0b21EZWdyZWUudG9GbG9hdCgpLCBhcmMsIGZhbHNlLCBtUGFpbnQpCiAgICAgICAgfQoKICAgICAgICB0b3BEZWdyZWUgKz0gc3BlZWRPZkRlZ3JlZQogICAgICAgIGJvdHRvbURlZ3JlZSArPSBzcGVlZE9mRGVncmVlCiAgICAgICAgaWYgKHRvcERlZ3JlZSA+IDM2MCkgewogICAgICAgICAgICB0b3BEZWdyZWUgLT0gMzYwCiAgICAgICAgfQogICAgICAgIGlmIChib3R0b21EZWdyZWUgPiAzNjApIHsKICAgICAgICAgICAgYm90dG9tRGVncmVlIC09IDM2MAogICAgICAgIH0KCiAgICAgICAgaWYgKGNoYW5nZUJpZ2dlcikgewogICAgICAgICAgICBpZiAoYXJjIDwgMTYwKSB7CiAgICAgICAgICAgICAgICBhcmMgKz0gc3BlZWRPZkFyYwogICAgICAgICAgICAgICAgaW52YWxpZGF0ZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBpZiAoYXJjID4gc3BlZWRPZkRlZ3JlZSkgewogICAgICAgICAgICAgICAgYXJjIC09IDIgKiBzcGVlZE9mQXJjCiAgICAgICAgICAgICAgICBpbnZhbGlkYXRlKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoYXJjID49IDE2MCB8fCBhcmMgPD0gMTApIHsKICAgICAgICAgICAgY2hhbmdlQmlnZ2VyID0gIWNoYW5nZUJpZ2dlcgogICAgICAgICAgICBpbnZhbGlkYXRlKCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQXR0YWNoZWRUb1dpbmRvdygpIHsKICAgICAgICBzdXBlci5vbkF0dGFjaGVkVG9XaW5kb3coKQogICAgICAgIGlmICh2aXNpYmlsaXR5ID09IFZJU0lCTEUpIHsKICAgICAgICAgICAgc3RhcnRJbnRlcm5hbCgpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRldGFjaGVkRnJvbVdpbmRvdygpIHsKICAgICAgICBzdXBlci5vbkRldGFjaGVkRnJvbVdpbmRvdygpCiAgICAgICAgaXNTdGFydGVkID0gZmFsc2UKICAgICAgICBhbmltYXRlKCkuY2FuY2VsKCkKICAgICAgICByZW1vdmVDYWxsYmFja3Moc2hvd24pCiAgICAgICAgcmVtb3ZlQ2FsbGJhY2tzKGhpZGRlbikKICAgIH0KCiAgICBmdW4gdmlzaWJsZSgpIHsKICAgICAgICByZW1vdmVDYWxsYmFja3Moc2hvd24pCiAgICAgICAgcmVtb3ZlQ2FsbGJhY2tzKGhpZGRlbikKICAgICAgICBwb3N0KHNob3duKQogICAgfQoKICAgIGZ1biBpblZpc2libGUoKSB7CiAgICAgICAgaGlkZU1vZGUgPSBJTlZJU0lCTEUKICAgICAgICByZW1vdmVDYWxsYmFja3Moc2hvd24pCiAgICAgICAgcmVtb3ZlQ2FsbGJhY2tzKGhpZGRlbikKICAgICAgICBzdG9wSW50ZXJuYWwoKQogICAgfQoKICAgIGZ1biBnb25lKCkgewogICAgICAgIGhpZGVNb2RlID0gR09ORQogICAgICAgIHJlbW92ZUNhbGxiYWNrcyhzaG93bikKICAgICAgICByZW1vdmVDYWxsYmFja3MoaGlkZGVuKQogICAgICAgIHN0b3BJbnRlcm5hbCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RhcnRJbnRlcm5hbCgpIHsKICAgICAgICBzdGFydEFuaW1hdG9yKCkKICAgICAgICBpc1N0YXJ0ZWQgPSB0cnVlCiAgICAgICAgaW52YWxpZGF0ZSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RvcEludGVybmFsKCkgewogICAgICAgIHN0b3BBbmltYXRvcigpCiAgICAgICAgaW52YWxpZGF0ZSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RhcnRBbmltYXRvcigpIHsKICAgICAgICBhbmltYXRlKCkuY2FuY2VsKCkKICAgICAgICBhbmltYXRlKCkuc2NhbGVYKDEuMGYpCiAgICAgICAgICAgIC5zY2FsZVkoMS4wZikKICAgICAgICAgICAgLnNldExpc3RlbmVyKG9iamVjdCA6IEFuaW1hdG9yTGlzdGVuZXJBZGFwdGVyKCkgewogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQW5pbWF0aW9uU3RhcnQoYW5pbWF0aW9uOiBBbmltYXRvcikgewogICAgICAgICAgICAgICAgICAgIHZpc2liaWxpdHkgPSBWSVNJQkxFCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0pCiAgICAgICAgICAgIC5zdGFydCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RvcEFuaW1hdG9yKCkgewogICAgICAgIGFuaW1hdGUoKS5jYW5jZWwoKQogICAgICAgIGlzU3RhcnRlZCA9IGZhbHNlCiAgICAgICAgdGhpcy52aXNpYmlsaXR5ID0gaGlkZU1vZGUKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERUZBVUxUX1dJRFRIID0gNgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIERFRkFVTFRfU0hBRE9XX1BPU0lUSU9OID0gMgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIERFRkFVTFRfU1BFRURfT0ZfREVHUkVFID0gMTAKICAgIH0KCn0=
+package io.legado.app.ui.widget.anima
+
+import android.animation.Animator
+import android.animation.AnimatorListenerAdapter
+import android.content.Context
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Paint
+import android.graphics.RectF
+import android.util.AttributeSet
+import android.view.View
+import io.legado.app.R
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.utils.dpToPx
+
+/**
+ * RotateLoading
+ * Created by Victor on 2015/4/28.
+ */
+@Suppress("MemberVisibilityCanBePrivate")
+class RotateLoading @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : View(context, attrs) {
+
+    private var mPaint: Paint
+
+    private var loadingRectF: RectF? = null
+    private var shadowRectF: RectF? = null
+
+    private var topDegree = 10
+    private var bottomDegree = 190
+
+    private var arc: Float = 0.toFloat()
+
+    private var thisWidth: Int = 0
+
+    private var changeBigger = true
+
+    private var shadowPosition: Int = 0
+
+    private var hideMode = GONE
+
+    var isStarted = false
+        private set
+
+    var loadingColor: Int = 0
+        set(value) {
+            field = value
+            invalidate()
+        }
+
+    private var speedOfDegree: Int = 0
+
+    private var speedOfArc: Float = 0.toFloat()
+
+    private val shown = Runnable { this.startInternal() }
+
+    private val hidden = Runnable { this.stopInternal() }
+
+    init {
+        loadingColor = context.accentColor
+        thisWidth = DEFAULT_WIDTH.dpToPx()
+        shadowPosition = DEFAULT_SHADOW_POSITION.dpToPx()
+        speedOfDegree = DEFAULT_SPEED_OF_DEGREE
+
+        if (null != attrs) {
+            val typedArray = context.obtainStyledAttributes(attrs, R.styleable.RotateLoading)
+            loadingColor =
+                typedArray.getColor(R.styleable.RotateLoading_loading_color, loadingColor)
+            thisWidth = typedArray.getDimensionPixelSize(
+                R.styleable.RotateLoading_loading_width,
+                DEFAULT_WIDTH.dpToPx()
+            )
+            shadowPosition = typedArray.getInt(
+                R.styleable.RotateLoading_shadow_position,
+                DEFAULT_SHADOW_POSITION
+            )
+            speedOfDegree =
+                typedArray.getInt(R.styleable.RotateLoading_loading_speed, DEFAULT_SPEED_OF_DEGREE)
+            typedArray.recycle()
+        }
+        speedOfArc = (speedOfDegree / 4).toFloat()
+        mPaint = Paint()
+        mPaint.color = loadingColor
+        mPaint.isAntiAlias = true
+        mPaint.style = Paint.Style.STROKE
+        mPaint.strokeWidth = thisWidth.toFloat()
+        mPaint.strokeCap = Paint.Cap.ROUND
+    }
+
+    override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
+        super.onSizeChanged(w, h, oldw, oldh)
+
+        arc = 10f
+
+        loadingRectF =
+            RectF(
+                (2 * thisWidth).toFloat(),
+                (2 * thisWidth).toFloat(),
+                (w - 2 * thisWidth).toFloat(),
+                (h - 2 * thisWidth).toFloat()
+            )
+        shadowRectF = RectF(
+            (2 * thisWidth + shadowPosition).toFloat(),
+            (2 * thisWidth + shadowPosition).toFloat(),
+            (w - 2 * thisWidth + shadowPosition).toFloat(),
+            (h - 2 * thisWidth + shadowPosition).toFloat()
+        )
+    }
+
+
+    override fun onDraw(canvas: Canvas) {
+        super.onDraw(canvas)
+
+        if (!isStarted) {
+            return
+        }
+
+        mPaint.color = Color.parseColor("#1a000000")
+        shadowRectF?.let {
+            canvas.drawArc(it, topDegree.toFloat(), arc, false, mPaint)
+            canvas.drawArc(it, bottomDegree.toFloat(), arc, false, mPaint)
+        }
+
+        mPaint.color = loadingColor
+        loadingRectF?.let {
+            canvas.drawArc(it, topDegree.toFloat(), arc, false, mPaint)
+            canvas.drawArc(it, bottomDegree.toFloat(), arc, false, mPaint)
+        }
+
+        topDegree += speedOfDegree
+        bottomDegree += speedOfDegree
+        if (topDegree > 360) {
+            topDegree -= 360
+        }
+        if (bottomDegree > 360) {
+            bottomDegree -= 360
+        }
+
+        if (changeBigger) {
+            if (arc < 160) {
+                arc += speedOfArc
+                invalidate()
+            }
+        } else {
+            if (arc > speedOfDegree) {
+                arc -= 2 * speedOfArc
+                invalidate()
+            }
+        }
+        if (arc >= 160 || arc <= 10) {
+            changeBigger = !changeBigger
+            invalidate()
+        }
+    }
+
+    override fun onAttachedToWindow() {
+        super.onAttachedToWindow()
+        if (visibility == VISIBLE) {
+            startInternal()
+        }
+    }
+
+    override fun onDetachedFromWindow() {
+        super.onDetachedFromWindow()
+        isStarted = false
+        animate().cancel()
+        removeCallbacks(shown)
+        removeCallbacks(hidden)
+    }
+
+    fun visible() {
+        removeCallbacks(shown)
+        removeCallbacks(hidden)
+        post(shown)
+    }
+
+    fun inVisible() {
+        hideMode = INVISIBLE
+        removeCallbacks(shown)
+        removeCallbacks(hidden)
+        stopInternal()
+    }
+
+    fun gone() {
+        hideMode = GONE
+        removeCallbacks(shown)
+        removeCallbacks(hidden)
+        stopInternal()
+    }
+
+    private fun startInternal() {
+        startAnimator()
+        isStarted = true
+        invalidate()
+    }
+
+    private fun stopInternal() {
+        stopAnimator()
+        invalidate()
+    }
+
+    private fun startAnimator() {
+        animate().cancel()
+        animate().scaleX(1.0f)
+            .scaleY(1.0f)
+            .setListener(object : AnimatorListenerAdapter() {
+                override fun onAnimationStart(animation: Animator) {
+                    visibility = VISIBLE
+                }
+            })
+            .start()
+    }
+
+    private fun stopAnimator() {
+        animate().cancel()
+        isStarted = false
+        this.visibility = hideMode
+    }
+
+    companion object {
+        private const val DEFAULT_WIDTH = 6
+        private const val DEFAULT_SHADOW_POSITION = 2
+        private const val DEFAULT_SPEED_OF_DEGREE = 10
+    }
+
+}

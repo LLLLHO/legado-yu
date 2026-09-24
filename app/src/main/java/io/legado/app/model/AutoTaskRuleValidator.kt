@@ -1,1 +1,82 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5Dcm9uU2NoZWR1bGUKCi8qKiBTdGFibGUgZmllbGQgaWRlbnRpZmllcnMgdXNlZCBieSBib3RoIENvbXBvc2UgYW5kIG5vbi1VSSBjYWxsZXJzLiAqLwplbnVtIGNsYXNzIEF1dG9UYXNrUnVsZUZpZWxkIHsKICAgIElELAogICAgTkFNRSwKICAgIENST04sCiAgICBTQ1JJUFQsCiAgICBDT05DVVJSRU5UX1JBVEUKfQoKZW51bSBjbGFzcyBBdXRvVGFza1J1bGVFcnJvckNvZGUgewogICAgUkVRVUlSRUQsCiAgICBUT09fTE9ORywKICAgIElOVkFMSURfQ1JPTiwKICAgIElOVkFMSURfQ09OQ1VSUkVOVF9SQVRFCn0KCmRhdGEgY2xhc3MgQXV0b1Rhc2tSdWxlVmFsaWRhdGlvbkVycm9yKAogICAgdmFsIGZpZWxkOiBBdXRvVGFza1J1bGVGaWVsZCwKICAgIHZhbCBjb2RlOiBBdXRvVGFza1J1bGVFcnJvckNvZGUKKQoKLyoqIFB1cmUgdmFsaWRhdGlvbiBydWxlcy4gTWVzc2FnZXMgYXJlIGRlbGliZXJhdGVseSBsZWZ0IHRvIHRoZSBjYWxsZXIvVUkuICovCm9iamVjdCBBdXRvVGFza1J1bGVWYWxpZGF0b3IgewogICAgY29uc3QgdmFsIE1BWF9JRF9MRU5HVEggPSAxMjgKICAgIGNvbnN0IHZhbCBNQVhfTkFNRV9MRU5HVEggPSAyMDAKICAgIGNvbnN0IHZhbCBNQVhfU0NSSVBUX0xFTkdUSCA9IDFfMDQ4XzU3NgogICAgY29uc3QgdmFsIE1BWF9DT05DVVJSRU5UX1JBVEVfTEVOR1RIID0gMzIKCiAgICBmdW4gdmFsaWRhdGUocnVsZTogQXV0b1Rhc2tSdWxlKTogTGlzdDxBdXRvVGFza1J1bGVWYWxpZGF0aW9uRXJyb3I+ID0gYnVpbGRMaXN0IHsKICAgICAgICB2YWwgaWQgPSBydWxlLmlkLnRyaW0oKQogICAgICAgIGlmIChpZC5pc0VtcHR5KCkpIGFkZChlcnJvcihBdXRvVGFza1J1bGVGaWVsZC5JRCwgQXV0b1Rhc2tSdWxlRXJyb3JDb2RlLlJFUVVJUkVEKSkKICAgICAgICBlbHNlIGlmIChpZC5sZW5ndGggPiBNQVhfSURfTEVOR1RIKSBhZGQoZXJyb3IoQXV0b1Rhc2tSdWxlRmllbGQuSUQsIEF1dG9UYXNrUnVsZUVycm9yQ29kZS5UT09fTE9ORykpCgogICAgICAgIHZhbCBuYW1lID0gcnVsZS5uYW1lLnRyaW0oKQogICAgICAgIGlmIChuYW1lLmlzRW1wdHkoKSkgYWRkKGVycm9yKEF1dG9UYXNrUnVsZUZpZWxkLk5BTUUsIEF1dG9UYXNrUnVsZUVycm9yQ29kZS5SRVFVSVJFRCkpCiAgICAgICAgZWxzZSBpZiAobmFtZS5sZW5ndGggPiBNQVhfTkFNRV9MRU5HVEgpIGFkZChlcnJvcihBdXRvVGFza1J1bGVGaWVsZC5OQU1FLCBBdXRvVGFza1J1bGVFcnJvckNvZGUuVE9PX0xPTkcpKQoKICAgICAgICB2YWwgY3JvbiA9IHJ1bGUuY3Jvbj8udHJpbSgpLm9yRW1wdHkoKQogICAgICAgIGlmIChjcm9uLmlzRW1wdHkoKSkgewogICAgICAgICAgICBhZGQoZXJyb3IoQXV0b1Rhc2tSdWxlRmllbGQuQ1JPTiwgQXV0b1Rhc2tSdWxlRXJyb3JDb2RlLlJFUVVJUkVEKSkKICAgICAgICB9IGVsc2UgaWYgKENyb25TY2hlZHVsZS5wYXJzZShjcm9uKSA9PSBudWxsKSB7CiAgICAgICAgICAgIGFkZChlcnJvcihBdXRvVGFza1J1bGVGaWVsZC5DUk9OLCBBdXRvVGFza1J1bGVFcnJvckNvZGUuSU5WQUxJRF9DUk9OKSkKICAgICAgICB9CgogICAgICAgIHZhbCBzY3JpcHQgPSBydWxlLm5vcm1hbGl6ZWRTY3JpcHQoKQogICAgICAgIGlmIChzY3JpcHQuaXNFbXB0eSgpKSBhZGQoZXJyb3IoQXV0b1Rhc2tSdWxlRmllbGQuU0NSSVBULCBBdXRvVGFza1J1bGVFcnJvckNvZGUuUkVRVUlSRUQpKQogICAgICAgIGVsc2UgaWYgKHNjcmlwdC5sZW5ndGggPiBNQVhfU0NSSVBUX0xFTkdUSCkgYWRkKGVycm9yKEF1dG9UYXNrUnVsZUZpZWxkLlNDUklQVCwgQXV0b1Rhc2tSdWxlRXJyb3JDb2RlLlRPT19MT05HKSkKCiAgICAgICAgdmFsIHJhdGUgPSBydWxlLmNvbmN1cnJlbnRSYXRlPy50cmltKCkub3JFbXB0eSgpCiAgICAgICAgaWYgKHJhdGUubGVuZ3RoID4gTUFYX0NPTkNVUlJFTlRfUkFURV9MRU5HVEgpIHsKICAgICAgICAgICAgYWRkKGVycm9yKEF1dG9UYXNrUnVsZUZpZWxkLkNPTkNVUlJFTlRfUkFURSwgQXV0b1Rhc2tSdWxlRXJyb3JDb2RlLlRPT19MT05HKSkKICAgICAgICB9IGVsc2UgaWYgKCFpc1ZhbGlkQ29uY3VycmVudFJhdGUocmF0ZSkpIHsKICAgICAgICAgICAgYWRkKGVycm9yKEF1dG9UYXNrUnVsZUZpZWxkLkNPTkNVUlJFTlRfUkFURSwgQXV0b1Rhc2tSdWxlRXJyb3JDb2RlLklOVkFMSURfQ09OQ1VSUkVOVF9SQVRFKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGlzVmFsaWQocnVsZTogQXV0b1Rhc2tSdWxlKTogQm9vbGVhbiA9IHZhbGlkYXRlKHJ1bGUpLmlzRW1wdHkoKQoKICAgIC8qKgogICAgICogTWF0Y2hlcyB0aGUgZXhpc3Rpbmcgc291cmNlIGxpbWl0ZXIgc3ludGF4OiAwIGRpc2FibGVzIHRoZSBsaW1pdCwKICAgICAqIGEgcG9zaXRpdmUgaW50ZWdlciBpcyBhIGNvdW50LCBhbmQgY291bnQvaW50ZXJ2YWwgaXMgYSB3aW5kb3cuCiAgICAgKi8KICAgIGZ1biBpc1ZhbGlkQ29uY3VycmVudFJhdGUodmFsdWU6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHZhbCB0ZXh0ID0gdmFsdWUudHJpbSgpCiAgICAgICAgaWYgKHRleHQuaXNFbXB0eSgpIHx8IHRleHQgPT0gIjAiKSByZXR1cm4gdHJ1ZQogICAgICAgIHZhbCBzbGFzaCA9IHRleHQuaW5kZXhPZignLycpCiAgICAgICAgaWYgKHNsYXNoIDwgMCkgcmV0dXJuIHRleHQudG9JbnRPck51bGwoKT8ubGV0IHsgaXQgPiAwIH0gPT0gdHJ1ZQogICAgICAgIGlmIChzbGFzaCA9PSAwIHx8IHNsYXNoID09IHRleHQubGFzdEluZGV4IHx8IHRleHQuaW5kZXhPZignLycsIHNsYXNoICsgMSkgPj0gMCkgcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIGNvdW50ID0gdGV4dC5zdWJzdHJpbmcoMCwgc2xhc2gpLnRvSW50T3JOdWxsKCkKICAgICAgICB2YWwgaW50ZXJ2YWwgPSB0ZXh0LnN1YnN0cmluZyhzbGFzaCArIDEpLnRvSW50T3JOdWxsKCkKICAgICAgICByZXR1cm4gY291bnQgIT0gbnVsbCAmJiBpbnRlcnZhbCAhPSBudWxsICYmIGNvdW50ID4gMCAmJiBpbnRlcnZhbCA+IDAKICAgIH0KCiAgICBwcml2YXRlIGZ1biBlcnJvcigKICAgICAgICBmaWVsZDogQXV0b1Rhc2tSdWxlRmllbGQsCiAgICAgICAgY29kZTogQXV0b1Rhc2tSdWxlRXJyb3JDb2RlCiAgICApID0gQXV0b1Rhc2tSdWxlVmFsaWRhdGlvbkVycm9yKGZpZWxkLCBjb2RlKQp9Cg==
+package io.legado.app.model
+
+import io.legado.app.utils.CronSchedule
+
+/** Stable field identifiers used by both Compose and non-UI callers. */
+enum class AutoTaskRuleField {
+    ID,
+    NAME,
+    CRON,
+    SCRIPT,
+    CONCURRENT_RATE
+}
+
+enum class AutoTaskRuleErrorCode {
+    REQUIRED,
+    TOO_LONG,
+    INVALID_CRON,
+    INVALID_CONCURRENT_RATE
+}
+
+data class AutoTaskRuleValidationError(
+    val field: AutoTaskRuleField,
+    val code: AutoTaskRuleErrorCode
+)
+
+/** Pure validation rules. Messages are deliberately left to the caller/UI. */
+object AutoTaskRuleValidator {
+    const val MAX_ID_LENGTH = 128
+    const val MAX_NAME_LENGTH = 200
+    const val MAX_SCRIPT_LENGTH = 1_048_576
+    const val MAX_CONCURRENT_RATE_LENGTH = 32
+
+    fun validate(rule: AutoTaskRule): List<AutoTaskRuleValidationError> = buildList {
+        val id = rule.id.trim()
+        if (id.isEmpty()) add(error(AutoTaskRuleField.ID, AutoTaskRuleErrorCode.REQUIRED))
+        else if (id.length > MAX_ID_LENGTH) add(error(AutoTaskRuleField.ID, AutoTaskRuleErrorCode.TOO_LONG))
+
+        val name = rule.name.trim()
+        if (name.isEmpty()) add(error(AutoTaskRuleField.NAME, AutoTaskRuleErrorCode.REQUIRED))
+        else if (name.length > MAX_NAME_LENGTH) add(error(AutoTaskRuleField.NAME, AutoTaskRuleErrorCode.TOO_LONG))
+
+        val cron = rule.cron?.trim().orEmpty()
+        if (cron.isEmpty()) {
+            add(error(AutoTaskRuleField.CRON, AutoTaskRuleErrorCode.REQUIRED))
+        } else if (CronSchedule.parse(cron) == null) {
+            add(error(AutoTaskRuleField.CRON, AutoTaskRuleErrorCode.INVALID_CRON))
+        }
+
+        val script = rule.normalizedScript()
+        if (script.isEmpty()) add(error(AutoTaskRuleField.SCRIPT, AutoTaskRuleErrorCode.REQUIRED))
+        else if (script.length > MAX_SCRIPT_LENGTH) add(error(AutoTaskRuleField.SCRIPT, AutoTaskRuleErrorCode.TOO_LONG))
+
+        val rate = rule.concurrentRate?.trim().orEmpty()
+        if (rate.length > MAX_CONCURRENT_RATE_LENGTH) {
+            add(error(AutoTaskRuleField.CONCURRENT_RATE, AutoTaskRuleErrorCode.TOO_LONG))
+        } else if (!isValidConcurrentRate(rate)) {
+            add(error(AutoTaskRuleField.CONCURRENT_RATE, AutoTaskRuleErrorCode.INVALID_CONCURRENT_RATE))
+        }
+    }
+
+    fun isValid(rule: AutoTaskRule): Boolean = validate(rule).isEmpty()
+
+    /**
+     * Matches the existing source limiter syntax: 0 disables the limit,
+     * a positive integer is a count, and count/interval is a window.
+     */
+    fun isValidConcurrentRate(value: String): Boolean {
+        val text = value.trim()
+        if (text.isEmpty() || text == "0") return true
+        val slash = text.indexOf('/')
+        if (slash < 0) return text.toIntOrNull()?.let { it > 0 } == true
+        if (slash == 0 || slash == text.lastIndex || text.indexOf('/', slash + 1) >= 0) return false
+        val count = text.substring(0, slash).toIntOrNull()
+        val interval = text.substring(slash + 1).toIntOrNull()
+        return count != null && interval != null && count > 0 && interval > 0
+    }
+
+    private fun error(
+        field: AutoTaskRuleField,
+        code: AutoTaskRuleErrorCode
+    ) = AutoTaskRuleValidationError(field, code)
+}

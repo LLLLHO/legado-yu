@@ -1,1 +1,70 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnFyY29kZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuTWVudQppbXBvcnQgYW5kcm9pZC52aWV3Lk1lbnVJdGVtCmltcG9ydCBjb20uZ29vZ2xlLnp4aW5nLlJlc3VsdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZUFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkFjdGl2aXR5UXJjb2RlQ2FwdHVyZUJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuZmlsZS5IYW5kbGVGaWxlQ29udHJhY3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuQml0bWFwVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuUVJDb2RlVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlld2JpbmRpbmdkZWxlZ2F0ZS52aWV3QmluZGluZwoKY2xhc3MgUXJDb2RlQWN0aXZpdHkgOiBCYXNlQWN0aXZpdHk8QWN0aXZpdHlRcmNvZGVDYXB0dXJlQmluZGluZz4oKSwgU2NhblJlc3VsdENhbGxiYWNrIHsKCiAgICBvdmVycmlkZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhBY3Rpdml0eVFyY29kZUNhcHR1cmVCaW5kaW5nOjppbmZsYXRlKQoKICAgIHByaXZhdGUgdmFsIHNlbGVjdFFySW1hZ2UgPSByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0KEhhbmRsZUZpbGVDb250cmFjdCgpKSB7CiAgICAgICAgaXQudXJpPy5sZXQgeyB1cmkgLT4KICAgICAgICAgICAgdmFsIGJpdG1hcCA9IGRlY29kZVFyQml0bWFwKHVyaSkKICAgICAgICAgICAgb25TY2FuUmVzdWx0Q2FsbGJhY2soYml0bWFwPy5sZXQgeyBRUkNvZGVVdGlscy5wYXJzZUNvZGVSZXN1bHQoaXQpIH0pCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkFjdGl2aXR5Q3JlYXRlZChzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICB2YWwgZlRhZyA9ICJxckNvZGVGcmFnbWVudCIKICAgICAgICB2YWwgcXJDb2RlRnJhZ21lbnQgPSBRckNvZGVGcmFnbWVudCgpCiAgICAgICAgc3VwcG9ydEZyYWdtZW50TWFuYWdlci5iZWdpblRyYW5zYWN0aW9uKCkKICAgICAgICAgICAgLnJlcGxhY2UoUi5pZC5mbF9jb250ZW50LCBxckNvZGVGcmFnbWVudCwgZlRhZykKICAgICAgICAgICAgLmNvbW1pdCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ29tcGF0Q3JlYXRlT3B0aW9uc01lbnUobWVudTogTWVudSk6IEJvb2xlYW4gewogICAgICAgIG1lbnVJbmZsYXRlci5pbmZsYXRlKFIubWVudS5xcl9jb2RlX3NjYW4sIG1lbnUpCiAgICAgICAgcmV0dXJuIHN1cGVyLm9uQ29tcGF0Q3JlYXRlT3B0aW9uc01lbnUobWVudSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25Db21wYXRPcHRpb25zSXRlbVNlbGVjdGVkKGl0ZW06IE1lbnVJdGVtKTogQm9vbGVhbiB7CiAgICAgICAgd2hlbiAoaXRlbS5pdGVtSWQpIHsKICAgICAgICAgICAgUi5pZC5hY3Rpb25fY2hvb3NlX2Zyb21fZ2FsbGVyeSAtPiBzZWxlY3RRckltYWdlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICBtb2RlID0gSGFuZGxlRmlsZUNvbnRyYWN0LklNQUdFCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHN1cGVyLm9uQ29tcGF0T3B0aW9uc0l0ZW1TZWxlY3RlZChpdGVtKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblNjYW5SZXN1bHRDYWxsYmFjayhyZXN1bHQ6IFJlc3VsdD8pIHsKICAgICAgICB2YWwgaW50ZW50ID0gSW50ZW50KCkKICAgICAgICBpbnRlbnQucHV0RXh0cmEoInJlc3VsdCIsIHJlc3VsdD8udGV4dCkKICAgICAgICBzZXRSZXN1bHQoUkVTVUxUX09LLCBpbnRlbnQpCiAgICAgICAgZmluaXNoKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWNvZGVRckJpdG1hcCh1cmk6IFVyaSk6IEJpdG1hcD8gewogICAgICAgIHJldHVybiBCaXRtYXBVdGlscy5kZWNvZGVCaXRtYXAoCiAgICAgICAgICAgIGlucHV0RmFjdG9yeSA9IHsgY29udGVudFJlc29sdmVyLm9wZW5JbnB1dFN0cmVhbSh1cmkpIH0sCiAgICAgICAgICAgIHdpZHRoID0gTUFYX1FSX0lNQUdFX1NJWkUsCiAgICAgICAgICAgIGhlaWdodCA9IE1BWF9RUl9JTUFHRV9TSVpFCiAgICAgICAgKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9RUl9JTUFHRV9TSVpFID0gMjA0OAogICAgfQoKfQo=
+package io.legado.app.ui.qrcode
+
+import android.content.Intent
+import android.graphics.Bitmap
+import android.net.Uri
+import android.os.Bundle
+import android.view.Menu
+import android.view.MenuItem
+import com.google.zxing.Result
+import io.legado.app.R
+import io.legado.app.base.BaseActivity
+import io.legado.app.databinding.ActivityQrcodeCaptureBinding
+import io.legado.app.ui.file.HandleFileContract
+import io.legado.app.utils.BitmapUtils
+import io.legado.app.utils.QRCodeUtils
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+class QrCodeActivity : BaseActivity<ActivityQrcodeCaptureBinding>(), ScanResultCallback {
+
+    override val binding by viewBinding(ActivityQrcodeCaptureBinding::inflate)
+
+    private val selectQrImage = registerForActivityResult(HandleFileContract()) {
+        it.uri?.let { uri ->
+            val bitmap = decodeQrBitmap(uri)
+            onScanResultCallback(bitmap?.let { QRCodeUtils.parseCodeResult(it) })
+        }
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        val fTag = "qrCodeFragment"
+        val qrCodeFragment = QrCodeFragment()
+        supportFragmentManager.beginTransaction()
+            .replace(R.id.fl_content, qrCodeFragment, fTag)
+            .commit()
+    }
+
+    override fun onCompatCreateOptionsMenu(menu: Menu): Boolean {
+        menuInflater.inflate(R.menu.qr_code_scan, menu)
+        return super.onCompatCreateOptionsMenu(menu)
+    }
+
+    override fun onCompatOptionsItemSelected(item: MenuItem): Boolean {
+        when (item.itemId) {
+            R.id.action_choose_from_gallery -> selectQrImage.launch {
+                mode = HandleFileContract.IMAGE
+            }
+        }
+        return super.onCompatOptionsItemSelected(item)
+    }
+
+    override fun onScanResultCallback(result: Result?) {
+        val intent = Intent()
+        intent.putExtra("result", result?.text)
+        setResult(RESULT_OK, intent)
+        finish()
+    }
+
+    private fun decodeQrBitmap(uri: Uri): Bitmap? {
+        return BitmapUtils.decodeBitmap(
+            inputFactory = { contentResolver.openInputStream(uri) },
+            width = MAX_QR_IMAGE_SIZE,
+            height = MAX_QR_IMAGE_SIZE
+        )
+    }
+
+    companion object {
+        private const val MAX_QR_IMAGE_SIZE = 2048
+    }
+
+}

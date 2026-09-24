@@ -1,1 +1,69 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJlcGxhY2UuZWRpdAoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVZpZXdNb2RlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUmVwbGFjZVJ1bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLk5vU3RhY2tUcmFjZUV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy4qCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKCmNsYXNzIFJlcGxhY2VFZGl0Vmlld01vZGVsKGFwcGxpY2F0aW9uOiBBcHBsaWNhdGlvbikgOiBCYXNlVmlld01vZGVsKGFwcGxpY2F0aW9uKSB7CgogICAgdmFyIHJlcGxhY2VSdWxlOiBSZXBsYWNlUnVsZT8gPSBudWxsCgogICAgZnVuIGluaXREYXRhKGludGVudDogSW50ZW50LCBmaW5hbGx5OiAocmVwbGFjZVJ1bGU6IFJlcGxhY2VSdWxlKSAtPiBVbml0KSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBpZCA9IGludGVudC5nZXRMb25nRXh0cmEoImlkIiwgLTEpCiAgICAgICAgICAgIHJlcGxhY2VSdWxlID0gaWYgKGlkID4gMCkgewogICAgICAgICAgICAgICAgYXBwRGIucmVwbGFjZVJ1bGVEYW8uZmluZEJ5SWQoaWQpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB2YWwgcGF0dGVybiA9IGludGVudC5nZXRTdHJpbmdFeHRyYSgicGF0dGVybiIpID86ICIiCiAgICAgICAgICAgICAgICB2YWwgaXNSZWdleCA9IGludGVudC5nZXRCb29sZWFuRXh0cmEoImlzUmVnZXgiLCBmYWxzZSkKICAgICAgICAgICAgICAgIHZhbCBzY29wZSA9IGludGVudC5nZXRTdHJpbmdFeHRyYSgic2NvcGUiKQogICAgICAgICAgICAgICAgUmVwbGFjZVJ1bGUoCiAgICAgICAgICAgICAgICAgICAgbmFtZSA9IHBhdHRlcm4sCiAgICAgICAgICAgICAgICAgICAgcGF0dGVybiA9IHBhdHRlcm4sCiAgICAgICAgICAgICAgICAgICAgaXNSZWdleCA9IGlzUmVnZXgsCiAgICAgICAgICAgICAgICAgICAgc2NvcGUgPSBzY29wZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfS5vbkZpbmFsbHkgewogICAgICAgICAgICByZXBsYWNlUnVsZT8ubGV0IHsKICAgICAgICAgICAgICAgIGZpbmFsbHkoaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHBhc3RlUnVsZShzdWNjZXNzOiAoUmVwbGFjZVJ1bGUpIC0+IFVuaXQpIHsKICAgICAgICBleGVjdXRlKGNvbnRleHQgPSBEaXNwYXRjaGVycy5NYWluKSB7CiAgICAgICAgICAgIHZhbCB0ZXh0ID0gY29udGV4dC5nZXRDbGlwVGV4dCgpCiAgICAgICAgICAgIGlmICh0ZXh0LmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICAgICAgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLliarotLTmnb/kuLrnqboiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIEdTT04uZnJvbUpzb25PYmplY3Q8UmVwbGFjZVJ1bGU+KHRleHQpLmdldE9yTnVsbCgpCiAgICAgICAgICAgICAgICA/OiB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuagvOW8j+S4jeWvuSIpCiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICBzdWNjZXNzLmludm9rZShpdCkKICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICBjb250ZXh0LnRvYXN0T25VaShpdC5sb2NhbGl6ZWRNZXNzYWdlID86ICJFcnJvciIpCiAgICAgICAgICAgIGl0LnByaW50T25EZWJ1ZygpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzYXZlKHJlcGxhY2VSdWxlOiBSZXBsYWNlUnVsZSwgc3VjY2VzczogKCkgLT4gVW5pdCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICByZXBsYWNlUnVsZS5jaGVja1ZhbGlkKCkKICAgICAgICAgICAgaWYgKHJlcGxhY2VSdWxlLm9yZGVyID09IEludC5NSU5fVkFMVUUpIHsKICAgICAgICAgICAgICAgIHJlcGxhY2VSdWxlLm9yZGVyID0gYXBwRGIucmVwbGFjZVJ1bGVEYW8ubWF4T3JkZXIgKyAxCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXBwRGIucmVwbGFjZVJ1bGVEYW8uaW5zZXJ0KHJlcGxhY2VSdWxlKQogICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgc3VjY2VzcygpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkoInNhdmUgZXJyb3IsICR7aXQubG9jYWxpemVkTWVzc2FnZX0iKQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.ui.replace.edit
+
+import android.app.Application
+import android.content.Intent
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.ReplaceRule
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.utils.*
+import kotlinx.coroutines.Dispatchers
+
+class ReplaceEditViewModel(application: Application) : BaseViewModel(application) {
+
+    var replaceRule: ReplaceRule? = null
+
+    fun initData(intent: Intent, finally: (replaceRule: ReplaceRule) -> Unit) {
+        execute {
+            val id = intent.getLongExtra("id", -1)
+            replaceRule = if (id > 0) {
+                appDb.replaceRuleDao.findById(id)
+            } else {
+                val pattern = intent.getStringExtra("pattern") ?: ""
+                val isRegex = intent.getBooleanExtra("isRegex", false)
+                val scope = intent.getStringExtra("scope")
+                ReplaceRule(
+                    name = pattern,
+                    pattern = pattern,
+                    isRegex = isRegex,
+                    scope = scope
+                )
+            }
+        }.onFinally {
+            replaceRule?.let {
+                finally(it)
+            }
+        }
+    }
+
+    fun pasteRule(success: (ReplaceRule) -> Unit) {
+        execute(context = Dispatchers.Main) {
+            val text = context.getClipText()
+            if (text.isNullOrBlank()) {
+                throw NoStackTraceException("剪贴板为空")
+            }
+            GSON.fromJsonObject<ReplaceRule>(text).getOrNull()
+                ?: throw NoStackTraceException("格式不对")
+        }.onSuccess {
+            success.invoke(it)
+        }.onError {
+            context.toastOnUi(it.localizedMessage ?: "Error")
+            it.printOnDebug()
+        }
+    }
+
+    fun save(replaceRule: ReplaceRule, success: () -> Unit) {
+        execute {
+            replaceRule.checkValid()
+            if (replaceRule.order == Int.MIN_VALUE) {
+                replaceRule.order = appDb.replaceRuleDao.maxOrder + 1
+            }
+            appDb.replaceRuleDao.insert(replaceRule)
+        }.onSuccess {
+            success()
+        }.onError {
+            context.toastOnUi("save error, ${it.localizedMessage}")
+        }
+    }
+
+}

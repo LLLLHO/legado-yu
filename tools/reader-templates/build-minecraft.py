@@ -1,1 +1,98 @@
-IiIiUGFja2FnZSB0aGUgb2ZmbGluZSBNaW5lY3JhZnQgcmVhZGVyIHRoZW1lIGZyb20gcmV2aWV3YWJsZSBzb3VyY2UgZmlsZXMuIiIiCmltcG9ydCBiYXNlNjQKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCByZQoKSEVSRSA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQKUk9PVCA9IEhFUkUucGFyZW50c1sxXQpTT1VSQ0UgPSBIRVJFIC8gJ21pbmVjcmFmdCcKCgpkZWYgYXNzZXQobmFtZSk6CiAgICBzdWZmaXggPSAnLndvZmYyJyBpZiBuYW1lID09ICdyZWFkZXItcGl4ZWwnIGVsc2UgJy5wbmcnCiAgICBtaW1lID0gJ2ZvbnQvd29mZjInIGlmIHN1ZmZpeCA9PSAnLndvZmYyJyBlbHNlICdpbWFnZS9wbmcnCiAgICByZXR1cm4gJ2RhdGE6JyArIG1pbWUgKyAnO2Jhc2U2NCwnICsgYmFzZTY0LmI2NGVuY29kZSgoU09VUkNFIC8gJ2Fzc2V0cycgLyAobmFtZSArIHN1ZmZpeCkpLnJlYWRfYnl0ZXMoKSkuZGVjb2RlKCdhc2NpaScpCgoKZGVmIGxhbmRzY2FwZSgpOgogICAgIiIiSXNvbWV0cmljIGdlb21ldHJ5IHdpdGggdGhlIGFjdHVhbCBibG9jayB0ZXh0dXJlcywgcHJlc2VydmVkIGFzIHBpeGVscy4iIiIKICAgIG5hbWVzID0gWydncmFzcy10b3AtdGludGVkJywgJ2dyYXNzLXNpZGUnLCAnZGlydCcsICdzdG9uZScsICdvYWstbG9nJywKICAgICAgICAgICAgICdvYWstbGVhdmVzLXRpbnRlZCcsICd3YXRlci1mcmFtZScsICdjcmVlcGVyLWZhY2UnLCAnY3JlZXBlci1ib2R5JywgJ2NyZWVwZXItZm9vdCddCiAgICBzdmcgPSBbJzxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIC0yNyAyNTIgMTc4IiBmaWxsPSJub25lIiBhcmlhLWhpZGRlbj0idHJ1ZSI+PGRlZnM+J10KICAgIGZvciBuYW1lIGluIG5hbWVzOgogICAgICAgIHN2Zy5hcHBlbmQoJzxpbWFnZSBpZD0ibWMtdGV4LScgKyBuYW1lICsgJyIgaHJlZj0iJyArIGFzc2V0KG5hbWUpICsgJyIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIi8+JykKICAgIHN2Zy5hcHBlbmQoJzwvZGVmcz4nKQogICAgYmxvY2tzID0gW10KICAgIGhlaWdodHMgPSB7fQogICAgZm9yIHggaW4gcmFuZ2UoNyk6CiAgICAgICAgZm9yIHogaW4gcmFuZ2UoNSk6CiAgICAgICAgICAgIGlmICh4LCB6KSBpbiB7KDAsIDApLCAoNiwgMCksICg2LCA0KSwgKDAsIDQpfToKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIGhlaWdodHNbeCwgel0gPSAxICsgaW50KHggPCAyIGFuZCB6IDwgMykKICAgIGZvciAoeCwgeiksIGhlaWdodCBpbiBoZWlnaHRzLml0ZW1zKCk6CiAgICAgICAgZm9yIHkgaW4gcmFuZ2UoaGVpZ2h0ICsgMSk6CiAgICAgICAgICAgIHdhdGVyID0geSA9PSBoZWlnaHQgYW5kICh4LCB6KSBpbiB7KDMsIDEpLCAoNCwgMSksICg0LCAyKSwgKDUsIDIpfQogICAgICAgICAgICB0b3AgPSAnd2F0ZXItZnJhbWUnIGlmIHdhdGVyIGVsc2UgJ2dyYXNzLXRvcC10aW50ZWQnIGlmIHkgPT0gaGVpZ2h0IGVsc2UgJ3N0b25lJwogICAgICAgICAgICBzaWRlID0gJ3N0b25lJyBpZiB3YXRlciBlbHNlICdncmFzcy1zaWRlJyBpZiB5ID09IGhlaWdodCBlbHNlICdkaXJ0JwogICAgICAgICAgICBibG9ja3MuYXBwZW5kKCh4LCB6LCB5LCB0b3AsIHNpZGUpKQogICAgZm9yIHgsIHogaW4gWygxLCAxKSwgKDUsIDApXToKICAgICAgICBncm91bmQgPSBoZWlnaHRzLmdldCgoeCwgeiksIDEpCiAgICAgICAgZm9yIHkgaW4gcmFuZ2UoZ3JvdW5kICsgMSwgZ3JvdW5kICsgNCk6CiAgICAgICAgICAgIGJsb2Nrcy5hcHBlbmQoKHgsIHosIHksICdvYWstbG9nJywgJ29hay1sb2cnKSkKICAgICAgICBmb3IgZHgsIGR6LCBkeSBpbiBbKDAsIDAsIDUpLCAoLTEsIDAsIDQpLCAoMCwgLTEsIDQpLCAoMCwgMCwgNCksICgxLCAwLCA0KSwgKDAsIDEsIDQpLCAoLTEsIDEsIDMpLCAoMCwgMSwgMyksICgxLCAxLCAzKV06CiAgICAgICAgICAgIGJsb2Nrcy5hcHBlbmQoKHggKyBkeCwgeiArIGR6LCBncm91bmQgKyBkeSwgJ29hay1sZWF2ZXMtdGludGVkJywgJ29hay1sZWF2ZXMtdGludGVkJykpCiAgICBmb3IgeCwgeiwgeSwgdG9wLCBzaWRlIGluIHNvcnRlZChibG9ja3MsIGtleT1sYW1iZGEgYjogKGJbMF0gKyBiWzFdLCBiWzJdLCBiWzBdKSk6CiAgICAgICAgcHgsIHB5ID0gMTEzICsgKHggLSB6KSAqIDE2LCA3MCArICh4ICsgeikgKiA4IC0geSAqIDE1CiAgICAgICAgc3ZnLmFwcGVuZChmJzx1c2UgaHJlZj0iI21jLXRleC17c2lkZX0iIHRyYW5zZm9ybT0ibWF0cml4KDEgLjUgMCAuOTM3NSB7cHgtMTZ9IHtweSs4fSkiLz4nKQogICAgICAgIHN2Zy5hcHBlbmQoZic8cGF0aCBkPSJNe3B4LTE2fSB7cHkrOH1sMTYgOHYxNWwtMTYtOHoiIGZpbGw9IiMxOTJiMjAiIG9wYWNpdHk9Ii4xNyIvPicpCiAgICAgICAgc3ZnLmFwcGVuZChmJzx1c2UgaHJlZj0iI21jLXRleC17c2lkZX0iIHRyYW5zZm9ybT0ibWF0cml4KDEgLS41IDAgLjkzNzUge3B4fSB7cHkrMTZ9KSIvPicpCiAgICAgICAgc3ZnLmFwcGVuZChmJzxwYXRoIGQ9Ik17cHh9IHtweSsxNn1sMTYtOHYxNWwtMTYgOHoiIGZpbGw9IiMxNjI5MjMiIG9wYWNpdHk9Ii4zOCIvPicpCiAgICAgICAgc3ZnLmFwcGVuZChmJzx1c2UgaHJlZj0iI21jLXRleC17dG9wfSIgdHJhbnNmb3JtPSJtYXRyaXgoMSAuNSAtMSAuNSB7cHh9IHtweX0pIi8+JykKICAgICAgICBpZiB0b3AgPT0gJ3dhdGVyLWZyYW1lJzoKICAgICAgICAgICAgc3ZnLmFwcGVuZChmJzxwYXRoIGQ9Ik17cHh9IHtweX1sMTYgOC0xNiA4LTE2LTh6IiBmaWxsPSIjMjQ4YmM1IiBvcGFjaXR5PSIuNzUiLz4nKQogICAgc3ZnLmFwcGVuZCgnPC9zdmc+JykKICAgIHJldHVybiAnJy5qb2luKHN2ZykKCgpkZWYgbW9iKGtpbmQpOgogICAgYm93ID0gKCc8c3BhbiBjbGFzcz0ibWMtYm93Ij48aSBjbGFzcz0ibWMtYm93LXJlc3QiPjwvaT48aSBjbGFzcz0ibWMtYm93LWRyYXctMCI+PC9pPicKICAgICAgICAgICAnPGkgY2xhc3M9Im1jLWJvdy1kcmF3LTEiPjwvaT48aSBjbGFzcz0ibWMtYm93LWRyYXctMiI+PC9pPjwvc3Bhbj4nKSBpZiBraW5kID09ICdza2VsZXRvbicgZWxzZSAnJwogICAgcmV0dXJuICgnPGRpdiBjbGFzcz0ibWMtbW9iIG1jLW1vYi0nICsga2luZCArICciPjxpIGNsYXNzPSJtYy1tb2Itc2hhZG93Ij48L2k+JwogICAgICAgICAgICAnPGRpdiBjbGFzcz0ibWMtbW9iLXJpZyI+PGkgY2xhc3M9Im1jLW1vYi1sZWcgbWMtbGltYi1iYWNrIj48L2k+JwogICAgICAgICAgICAnPGkgY2xhc3M9Im1jLW1vYi1hcm0gbWMtbGltYi1iYWNrIj48L2k+PGkgY2xhc3M9Im1jLW1vYi10b3JzbyI+PC9pPicKICAgICAgICAgICAgJzxpIGNsYXNzPSJtYy1tb2ItbGVnIG1jLWxpbWItZnJvbnQiPjwvaT48aSBjbGFzcz0ibWMtbW9iLWFybSBtYy1saW1iLWZyb250Ij48L2k+JwogICAgICAgICAgICAnPGkgY2xhc3M9Im1jLW1vYi1oZWFkIj48L2k+JyArIGJvdyArICc8L2Rpdj48L2Rpdj4nKQoKCmRlZiBleHBhbmQodGV4dCk6CiAgICByZXR1cm4gcmUuc3ViKHInXHtce2Fzc2V0OihbYS16MC05LV0rKVx9XH0nLCBsYW1iZGEgbWF0Y2g6IGFzc2V0KG1hdGNoWzFdKSwgdGV4dCkKCgpkZWYgbWFpbigpOgogICAgZm9vdGVyID0gKFNPVVJDRSAvICdmb290ZXIuaHRtbCcpLnJlYWRfdGV4dChlbmNvZGluZz0ndXRmLTgnKQogICAgIyBLZWVwIGF0dHJpYnV0aW9uIGFuZCB0aGUgZnVsbCBmb250IGxpY2Vuc2Ugd2l0aCBleHBvcnRlZCB0ZW1wbGF0ZSBmaWxlcywKICAgICMgaW5jbHVkaW5nIGNvcGllcyBtYWRlIHdpdGhvdXQgdGhpcyBzb3VyY2UgY2hlY2tvdXQgb3IgdGhlIGFwcGxpY2F0aW9uLgogICAgbm90aWNlID0gKCcvKlxuTWluZWNyYWZ0IHRleHR1cmVzIMKpIE1vamFuZyBBQiAvIE1pY3Jvc29mdC4gTm9uLW9mZmljaWFsIHJlYWRlciB0aGVtZS5cbicKICAgICAgICAgICAgICAnVGV4dHVyZXM6IGh0dHBzOi8vYXNzZXRzLm1jYXNzZXQuY2xvdWQvMS4yMS41L2Fzc2V0cy9taW5lY3JhZnQvdGV4dHVyZXMvXG4nCiAgICAgICAgICAgICAgJ1JlYWRlciBQaXhlbCBpcyBhbiBBU0NJSSBzdWJzZXQgb2YgUHJlc3MgU3RhcnQgMlAsIHJlbmFtZWQgdW5kZXIgdGhlIE9GTC5cblxuJwogICAgICAgICAgICAgICsgKFNPVVJDRSAvICdQcmVzc1N0YXJ0MlAtT0ZMLnR4dCcpLnJlYWRfdGV4dChlbmNvZGluZz0ndXRmLTgnKS5yZXBsYWNlKCcqLycsICcqIC8nKQogICAgICAgICAgICAgICsgJ1xuKi9cbicpCiAgICBwYWdlcyA9IHt9CiAgICBmb3IgbmFtZSBpbiAoJ2ZpcnN0JywgJ290aGVyJyk6CiAgICAgICAgcGFnZXNbbmFtZV0gPSBleHBhbmQoKFNPVVJDRSAvIChuYW1lICsgJy5odG1sJykpLnJlYWRfdGV4dChlbmNvZGluZz0ndXRmLTgnKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5yZXBsYWNlKCd7e2Zvb3Rlcn19JywgZm9vdGVyKS5yZXBsYWNlKCd7e2xhbmRzY2FwZX19JywgbGFuZHNjYXBlKCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLnJlcGxhY2UoJ3t7Y3JlZXBlcn19JywgbW9iKCdjcmVlcGVyJykpLnJlcGxhY2UoJ3t7c2tlbGV0b259fScsIG1vYignc2tlbGV0b24nKSkpCiAgICB0ZW1wbGF0ZSA9IGRpY3Qoc2NoZW1hVmVyc2lvbj0xLCBpZD0nYnVpbHRpbi5taW5lY3JhZnRfbGl2ZScsIG5hbWU9J01pbmVjcmFmdCDCtyDlpKnlhYnmvKvmuLgnLAogICAgICAgIGRlc2NyaXB0aW9uPSfpmo/mnKzlnLDml7bpl7Tlj5jljJbnmoTkuLvkuJbnlYzlpKnnqbrkuI7ml6XmnIjovajov7nvvIzljp/lnLDouI/mraXnmoToi6blipvmgJXkuI7lrprngrnlsITnrq3nmoTnn7/mtJ7lsI/nmb3vvIzpmo/mnLrlvKfnur/nrq3nn6Llkoznv7vpobXogZTliqjnmoTkuZ3moLznianlk4HmoI/jgIHmiYvmjIHnianlk4HjgILpppbnr4fmta7lspvjgIHnu63pobXnn7/mtJ7vvIzljp/niYjotLTlm77kuI7lg4/ntKDlrZfkvZPlhajpg6jnprvnur/lhoXnva7jgIJKUyDliqjmlYjpmo/pmIXor7vnirbmgIHmmoLlgZzvvIzmraPmlofkv53mjIHnqLPlrprjgILpnZ7lrpjmlrkgTWluZWNyYWZ0IOS4u+mimOOAgicsCiAgICAgICAgZmlyc3RQYWdlSHRtbD1wYWdlc1snZmlyc3QnXSwgb3RoZXJQYWdlSHRtbD1wYWdlc1snb3RoZXInXSwKICAgICAgICBjc3M9bm90aWNlICsgZXhwYW5kKChTT1VSQ0UgLyAnc3R5bGUuY3NzJykucmVhZF90ZXh0KGVuY29kaW5nPSd1dGYtOCcpICsgJ1xuJyArIChTT1VSQ0UgLyAnbGl2ZS5jc3MnKS5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0Zi04JykpLAogICAgICAgIGphdmFzY3JpcHQ9KFNPVVJDRSAvICdzY3JpcHQuanMnKS5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0Zi04JykpCiAgICBhc3NlcnQgbm90IHJlLnNlYXJjaChyJ1x7XHsoPzphc3NldDp8Zm9vdGVyfGxhbmRzY2FwZSknLCBqc29uLmR1bXBzKHRlbXBsYXRlKSkKICAgIGRlc3RpbmF0aW9uID0gUk9PVCAvICdhcHAvc3JjL21haW4vYXNzZXRzL2VwdWIvdGVtcGxhdGVzL2J1aWx0aW4ubWluZWNyYWZ0X2xpdmUuanNvbicKICAgIGRlc3RpbmF0aW9uLndyaXRlX3RleHQoanNvbi5kdW1wcyh0ZW1wbGF0ZSwgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikgKyAnXG4nLCBlbmNvZGluZz0ndXRmLTgnKQogICAgcHJpbnQoanNvbi5kdW1wcyh7J3RlbXBsYXRlJzogc3RyKGRlc3RpbmF0aW9uKSwgJ2J5dGVzJzogZGVzdGluYXRpb24uc3RhdCgpLnN0X3NpemV9KSkKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+"""Package the offline Minecraft reader theme from reviewable source files."""
+import base64
+import json
+from pathlib import Path
+import re
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+SOURCE = HERE / 'minecraft'
+
+
+def asset(name):
+    suffix = '.woff2' if name == 'reader-pixel' else '.png'
+    mime = 'font/woff2' if suffix == '.woff2' else 'image/png'
+    return 'data:' + mime + ';base64,' + base64.b64encode((SOURCE / 'assets' / (name + suffix)).read_bytes()).decode('ascii')
+
+
+def landscape():
+    """Isometric geometry with the actual block textures, preserved as pixels."""
+    names = ['grass-top-tinted', 'grass-side', 'dirt', 'stone', 'oak-log',
+             'oak-leaves-tinted', 'water-frame', 'creeper-face', 'creeper-body', 'creeper-foot']
+    svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -27 252 178" fill="none" aria-hidden="true"><defs>']
+    for name in names:
+        svg.append('<image id="mc-tex-' + name + '" href="' + asset(name) + '" width="16" height="16" preserveAspectRatio="none"/>')
+    svg.append('</defs>')
+    blocks = []
+    heights = {}
+    for x in range(7):
+        for z in range(5):
+            if (x, z) in {(0, 0), (6, 0), (6, 4), (0, 4)}:
+                continue
+            heights[x, z] = 1 + int(x < 2 and z < 3)
+    for (x, z), height in heights.items():
+        for y in range(height + 1):
+            water = y == height and (x, z) in {(3, 1), (4, 1), (4, 2), (5, 2)}
+            top = 'water-frame' if water else 'grass-top-tinted' if y == height else 'stone'
+            side = 'stone' if water else 'grass-side' if y == height else 'dirt'
+            blocks.append((x, z, y, top, side))
+    for x, z in [(1, 1), (5, 0)]:
+        ground = heights.get((x, z), 1)
+        for y in range(ground + 1, ground + 4):
+            blocks.append((x, z, y, 'oak-log', 'oak-log'))
+        for dx, dz, dy in [(0, 0, 5), (-1, 0, 4), (0, -1, 4), (0, 0, 4), (1, 0, 4), (0, 1, 4), (-1, 1, 3), (0, 1, 3), (1, 1, 3)]:
+            blocks.append((x + dx, z + dz, ground + dy, 'oak-leaves-tinted', 'oak-leaves-tinted'))
+    for x, z, y, top, side in sorted(blocks, key=lambda b: (b[0] + b[1], b[2], b[0])):
+        px, py = 113 + (x - z) * 16, 70 + (x + z) * 8 - y * 15
+        svg.append(f'<use href="#mc-tex-{side}" transform="matrix(1 .5 0 .9375 {px-16} {py+8})"/>')
+        svg.append(f'<path d="M{px-16} {py+8}l16 8v15l-16-8z" fill="#192b20" opacity=".17"/>')
+        svg.append(f'<use href="#mc-tex-{side}" transform="matrix(1 -.5 0 .9375 {px} {py+16})"/>')
+        svg.append(f'<path d="M{px} {py+16}l16-8v15l-16 8z" fill="#162923" opacity=".38"/>')
+        svg.append(f'<use href="#mc-tex-{top}" transform="matrix(1 .5 -1 .5 {px} {py})"/>')
+        if top == 'water-frame':
+            svg.append(f'<path d="M{px} {py}l16 8-16 8-16-8z" fill="#248bc5" opacity=".75"/>')
+    svg.append('</svg>')
+    return ''.join(svg)
+
+
+def mob(kind):
+    bow = ('<span class="mc-bow"><i class="mc-bow-rest"></i><i class="mc-bow-draw-0"></i>'
+           '<i class="mc-bow-draw-1"></i><i class="mc-bow-draw-2"></i></span>') if kind == 'skeleton' else ''
+    return ('<div class="mc-mob mc-mob-' + kind + '"><i class="mc-mob-shadow"></i>'
+            '<div class="mc-mob-rig"><i class="mc-mob-leg mc-limb-back"></i>'
+            '<i class="mc-mob-arm mc-limb-back"></i><i class="mc-mob-torso"></i>'
+            '<i class="mc-mob-leg mc-limb-front"></i><i class="mc-mob-arm mc-limb-front"></i>'
+            '<i class="mc-mob-head"></i>' + bow + '</div></div>')
+
+
+def expand(text):
+    return re.sub(r'\{\{asset:([a-z0-9-]+)\}\}', lambda match: asset(match[1]), text)
+
+
+def main():
+    footer = (SOURCE / 'footer.html').read_text(encoding='utf-8')
+    # Keep attribution and the full font license with exported template files,
+    # including copies made without this source checkout or the application.
+    notice = ('/*\nMinecraft textures © Mojang AB / Microsoft. Non-official reader theme.\n'
+              'Textures: https://assets.mcasset.cloud/1.21.5/assets/minecraft/textures/\n'
+              'Reader Pixel is an ASCII subset of Press Start 2P, renamed under the OFL.\n\n'
+              + (SOURCE / 'PressStart2P-OFL.txt').read_text(encoding='utf-8').replace('*/', '* /')
+              + '\n*/\n')
+    pages = {}
+    for name in ('first', 'other'):
+        pages[name] = expand((SOURCE / (name + '.html')).read_text(encoding='utf-8')
+                             .replace('{{footer}}', footer).replace('{{landscape}}', landscape())
+                             .replace('{{creeper}}', mob('creeper')).replace('{{skeleton}}', mob('skeleton')))
+    template = dict(schemaVersion=1, id='builtin.minecraft_live', name='Minecraft · 天光漫游',
+        description='随本地时间变化的主世界天空与日月轨迹，原地踏步的苦力怕与定点射箭的矿洞小白，随机弧线箭矢和翻页联动的九格物品栏、手持物品。首篇浮岛、续页矿洞，原版贴图与像素字体全部离线内置。JS 动效随阅读状态暂停，正文保持稳定。非官方 Minecraft 主题。',
+        firstPageHtml=pages['first'], otherPageHtml=pages['other'],
+        css=notice + expand((SOURCE / 'style.css').read_text(encoding='utf-8') + '\n' + (SOURCE / 'live.css').read_text(encoding='utf-8')),
+        javascript=(SOURCE / 'script.js').read_text(encoding='utf-8'))
+    assert not re.search(r'\{\{(?:asset:|footer|landscape)', json.dumps(template))
+    destination = ROOT / 'app/src/main/assets/epub/templates/builtin.minecraft_live.json'
+    destination.write_text(json.dumps(template, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(json.dumps({'template': str(destination), 'bytes': destination.stat().st_size}))
+
+
+if __name__ == '__main__':
+    main()

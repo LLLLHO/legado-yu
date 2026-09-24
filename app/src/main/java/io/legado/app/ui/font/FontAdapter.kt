@@ -1,1 +1,72 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmZvbnQKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5UeXBlZmFjZQppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLmFkYXB0ZXIuSXRlbVZpZXdIb2xkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5hZGFwdGVyLlJlY3ljbGVyQWRhcHRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuSXRlbUZvbnRCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLioKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5uZXQuVVJMRGVjb2RlcgoKY2xhc3MgRm9udEFkYXB0ZXIoY29udGV4dDogQ29udGV4dCwgY3VyRmlsZVBhdGg6IFN0cmluZywgdmFsIGNhbGxCYWNrOiBDYWxsQmFjaykgOgogICAgUmVjeWNsZXJBZGFwdGVyPEZpbGVEb2MsIEl0ZW1Gb250QmluZGluZz4oY29udGV4dCkgewoKICAgIHByaXZhdGUgdmFsIGN1ck5hbWUgPSBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgIFVSTERlY29kZXIuZGVjb2RlKGN1ckZpbGVQYXRoLCAidXRmLTgiKQogICAgfS5nZXRPck51bGwoKT8uc3Vic3RyaW5nQWZ0ZXJMYXN0KEZpbGUuc2VwYXJhdG9yKQoKICAgIG92ZXJyaWRlIGZ1biBnZXRWaWV3QmluZGluZyhwYXJlbnQ6IFZpZXdHcm91cCk6IEl0ZW1Gb250QmluZGluZyB7CiAgICAgICAgcmV0dXJuIEl0ZW1Gb250QmluZGluZy5pbmZsYXRlKGluZmxhdGVyLCBwYXJlbnQsIGZhbHNlKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBjb252ZXJ0KAogICAgICAgIGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsCiAgICAgICAgYmluZGluZzogSXRlbUZvbnRCaW5kaW5nLAogICAgICAgIGl0ZW06IEZpbGVEb2MsCiAgICAgICAgcGF5bG9hZHM6IE11dGFibGVMaXN0PEFueT4KICAgICkgewogICAgICAgIGJpbmRpbmcucnVuIHsKICAgICAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHZhbCB0eXBlZmFjZTogVHlwZWZhY2U/ID0gaWYgKGl0ZW0uaXNDb250ZW50U2NoZW1lKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk8pIHsKICAgICAgICAgICAgICAgICAgICAgICAgY29udGV4dC5jb250ZW50UmVzb2x2ZXIKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5vcGVuRmlsZURlc2NyaXB0b3IoaXRlbS51cmksICJyIik/LnVzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgVHlwZWZhY2UuQnVpbGRlcihpdC5maWxlRGVzY3JpcHRvcikuYnVpbGQoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFR5cGVmYWNlLmNyZWF0ZUZyb21GaWxlKFJlYWxQYXRoVXRpbC5nZXRQYXRoKGNvbnRleHQsIGl0ZW0udXJpKSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIFR5cGVmYWNlLmNyZWF0ZUZyb21GaWxlKGl0ZW0udXJpLnBhdGghISkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHR2Rm9udC50eXBlZmFjZSA9IHR5cGVmYWNlCiAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgIGl0LnByaW50T25EZWJ1ZygpCiAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCLor7vlj5blrZfkvZMgJHtpdGVtLm5hbWV9IOWHuumUmVxuJHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIsIGl0LCB0cnVlKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHR2Rm9udC50ZXh0ID0gaXRlbS5uYW1lCiAgICAgICAgICAgIHJvb3Quc2V0T25DbGlja0xpc3RlbmVyIHsgY2FsbEJhY2sub25Gb250U2VsZWN0KGl0ZW0pIH0KICAgICAgICAgICAgaWYgKGl0ZW0ubmFtZSA9PSBjdXJOYW1lKSB7CiAgICAgICAgICAgICAgICBpdkNoZWNrZWQudmlzaWJsZSgpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBpdkNoZWNrZWQuaW52aXNpYmxlKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcmVnaXN0ZXJMaXN0ZW5lcihob2xkZXI6IEl0ZW1WaWV3SG9sZGVyLCBiaW5kaW5nOiBJdGVtRm9udEJpbmRpbmcpIHsKICAgICAgICBob2xkZXIuaXRlbVZpZXcuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgZ2V0SXRlbShob2xkZXIubGF5b3V0UG9zaXRpb24pPy5sZXQgewogICAgICAgICAgICAgICAgY2FsbEJhY2sub25Gb250U2VsZWN0KGl0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGludGVyZmFjZSBDYWxsQmFjayB7CiAgICAgICAgZnVuIG9uRm9udFNlbGVjdChkb2NJdGVtOiBGaWxlRG9jKQogICAgfQp9
+package io.legado.app.ui.font
+
+import android.content.Context
+import android.graphics.Typeface
+import android.os.Build
+import android.view.ViewGroup
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.constant.AppLog
+import io.legado.app.databinding.ItemFontBinding
+import io.legado.app.utils.*
+import java.io.File
+import java.net.URLDecoder
+
+class FontAdapter(context: Context, curFilePath: String, val callBack: CallBack) :
+    RecyclerAdapter<FileDoc, ItemFontBinding>(context) {
+
+    private val curName = kotlin.runCatching {
+        URLDecoder.decode(curFilePath, "utf-8")
+    }.getOrNull()?.substringAfterLast(File.separator)
+
+    override fun getViewBinding(parent: ViewGroup): ItemFontBinding {
+        return ItemFontBinding.inflate(inflater, parent, false)
+    }
+
+    override fun convert(
+        holder: ItemViewHolder,
+        binding: ItemFontBinding,
+        item: FileDoc,
+        payloads: MutableList<Any>
+    ) {
+        binding.run {
+            kotlin.runCatching {
+                val typeface: Typeface? = if (item.isContentScheme) {
+                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                        context.contentResolver
+                            .openFileDescriptor(item.uri, "r")?.use {
+                                Typeface.Builder(it.fileDescriptor).build()
+                            }
+                    } else {
+                        Typeface.createFromFile(RealPathUtil.getPath(context, item.uri))
+                    }
+                } else {
+                    Typeface.createFromFile(item.uri.path!!)
+                }
+                tvFont.typeface = typeface
+            }.onFailure {
+                it.printOnDebug()
+                AppLog.put("读取字体 ${item.name} 出错\n${it.localizedMessage}", it, true)
+            }
+            tvFont.text = item.name
+            root.setOnClickListener { callBack.onFontSelect(item) }
+            if (item.name == curName) {
+                ivChecked.visible()
+            } else {
+                ivChecked.invisible()
+            }
+        }
+    }
+
+    override fun registerListener(holder: ItemViewHolder, binding: ItemFontBinding) {
+        holder.itemView.setOnClickListener {
+            getItem(holder.layoutPosition)?.let {
+                callBack.onFontSelect(it)
+            }
+        }
+    }
+
+    interface CallBack {
+        fun onFontSelect(docItem: FileDoc)
+    }
+}

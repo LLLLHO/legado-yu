@@ -1,1 +1,32 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi53ZWJkYXYKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5TZXJ2ZXIuV2ViRGF2Q29uZmlnCmltcG9ydCBva2h0dHAzLkNyZWRlbnRpYWxzCmltcG9ydCBqYXZhLm5pby5jaGFyc2V0LkNoYXJzZXQKaW1wb3J0IGphdmEubmlvLmNoYXJzZXQuU3RhbmRhcmRDaGFyc2V0cwoKZGF0YSBjbGFzcyBBdXRob3JpemF0aW9uKAogICAgdmFsIHVzZXJuYW1lOiBTdHJpbmcsCiAgICB2YWwgcGFzc3dvcmQ6IFN0cmluZywKICAgIHZhbCBjaGFyc2V0OiBDaGFyc2V0ID0gU3RhbmRhcmRDaGFyc2V0cy5JU09fODg1OV8xCikgewoKICAgIHZhciBuYW1lID0gIkF1dGhvcml6YXRpb24iCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICB2YXIgZGF0YTogU3RyaW5nID0gQ3JlZGVudGlhbHMuYmFzaWModXNlcm5hbWUsIHBhc3N3b3JkLCBjaGFyc2V0KQogICAgICAgIHByaXZhdGUgc2V0CgogICAgb3ZlcnJpZGUgZnVuIHRvU3RyaW5nKCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuICIkdXNlcm5hbWU6JHBhc3N3b3JkIgogICAgfQoKICAgIGNvbnN0cnVjdG9yKHNlcnZlcklEOiBMb25nKSA6IHRoaXMoCiAgICAgICAgYXBwRGIuc2VydmVyRGFvLmdldChzZXJ2ZXJJRCk/LmdldFdlYkRhdkNvbmZpZygpCiAgICAgICAgICAgID86IHRocm93IFdlYkRhdkV4Y2VwdGlvbigiVW5leHBlY3RlZCBXZWJEYXYgQXV0aG9yaXphdGlvbiIpCiAgICApCgogICAgY29uc3RydWN0b3Iod2ViRGF2Q29uZmlnOiBXZWJEYXZDb25maWcpIDogdGhpcyh3ZWJEYXZDb25maWcudXNlcm5hbWUsIHdlYkRhdkNvbmZpZy5wYXNzd29yZCkKCn0=
+package io.legado.app.lib.webdav
+
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Server.WebDavConfig
+import okhttp3.Credentials
+import java.nio.charset.Charset
+import java.nio.charset.StandardCharsets
+
+data class Authorization(
+    val username: String,
+    val password: String,
+    val charset: Charset = StandardCharsets.ISO_8859_1
+) {
+
+    var name = "Authorization"
+        private set
+
+    var data: String = Credentials.basic(username, password, charset)
+        private set
+
+    override fun toString(): String {
+        return "$username:$password"
+    }
+
+    constructor(serverID: Long) : this(
+        appDb.serverDao.get(serverID)?.getWebDavConfig()
+            ?: throw WebDavException("Unexpected WebDav Authorization")
+    )
+
+    constructor(webDavConfig: WebDavConfig) : this(webDavConfig.username, webDavConfig.password)
+
+}

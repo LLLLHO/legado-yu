@@ -1,1 +1,133 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldAoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNhbnZhcwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYWludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlR5cGVmYWNlCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLnRleHQuU3RhdGljTGF5b3V0CmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLkNvbG9ySW50CmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQud2lkZ2V0LkFwcENvbXBhdFRleHRWaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuUGFwZXJJbmtIZWxwZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmNhbnZhc3JlY29yZGVyLkNhbnZhc1JlY29yZGVyRmFjdG9yeQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5jYW52YXNyZWNvcmRlci5yZWNvcmRJZk5lZWRlZFRoZW5EcmF3CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRwVG9QeAoKY2xhc3MgQmF0dGVyeVZpZXcgQEp2bU92ZXJsb2FkcyBjb25zdHJ1Y3RvcigKICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICBhdHRyczogQXR0cmlidXRlU2V0PyA9IG51bGwKKSA6IEFwcENvbXBhdFRleHRWaWV3KGNvbnRleHQsIGF0dHJzKSB7CiAgICBwcml2YXRlIHZhbCBiYXR0ZXJ5VHlwZWZhY2UgYnkgbGF6eSB7CiAgICAgICAgVHlwZWZhY2UuY3JlYXRlRnJvbUFzc2V0KGNvbnRleHQuYXNzZXRzLCAiZm9udC9udW1iZXIudHRmIikKICAgIH0KICAgIHByaXZhdGUgdmFsIGJhdHRlcnlQYWludCA9IFBhaW50KCkKICAgIHByaXZhdGUgdmFsIG91dEZyYW1lID0gUmVjdCgpCiAgICBwcml2YXRlIHZhbCBwb2xhciA9IFJlY3QoKQogICAgcHJpdmF0ZSB2YWwgY2FudmFzUmVjb3JkZXIgPSBDYW52YXNSZWNvcmRlckZhY3RvcnkuY3JlYXRlKCkKICAgIHZhciBpc0JhdHRlcnkgPSBmYWxzZQogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICBmaWVsZCA9IHZhbHVlCiAgICAgICAgICAgIGlmICh2YWx1ZSAmJiAhaXNJbkVkaXRNb2RlKSB7CiAgICAgICAgICAgICAgICBzdXBlci5zZXRUeXBlZmFjZShiYXR0ZXJ5VHlwZWZhY2UpCiAgICAgICAgICAgICAgICBwb3N0SW52YWxpZGF0ZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICBwcml2YXRlIHZhciBiYXR0ZXJ5OiBJbnQgPSAwCgogICAgaW5pdCB7CiAgICAgICAgc2V0UGFkZGluZyg0LmRwVG9QeCgpLCAzLmRwVG9QeCgpLCA2LmRwVG9QeCgpLCAzLmRwVG9QeCgpKQogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5USVJBTUlTVSkgewogICAgICAgICAgICBpc0ZhbGxiYWNrTGluZVNwYWNpbmcgPSBmYWxzZQogICAgICAgIH0KICAgICAgICBiYXR0ZXJ5UGFpbnQuc3Ryb2tlV2lkdGggPSAxZi5kcFRvUHgoKQogICAgICAgIGJhdHRlcnlQYWludC5pc0FudGlBbGlhcyA9IHRydWUKICAgICAgICBiYXR0ZXJ5UGFpbnQuY29sb3IgPSBwYWludC5jb2xvcgogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRUeXBlZmFjZSh0ZjogVHlwZWZhY2U/KSB7CiAgICAgICAgaWYgKCFpc0JhdHRlcnkpIHsKICAgICAgICAgICAgc3VwZXIuc2V0VHlwZWZhY2UodGYpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzZXRDb2xvcihAQ29sb3JJbnQgY29sb3I6IEludCkgewogICAgICAgIHNldFRleHRDb2xvcihjb2xvcikKICAgICAgICBiYXR0ZXJ5UGFpbnQuY29sb3IgPSBjb2xvcgogICAgICAgIGludmFsaWRhdGUoKQogICAgfQoKICAgIEBTdXBwcmVzc0xpbnQoIlNldFRleHRJMThuIikKICAgIGZ1biBzZXRCYXR0ZXJ5KGJhdHRlcnk6IEludCwgdGV4dDogU3RyaW5nPyA9IG51bGwpIHsKICAgICAgICB0aGlzLmJhdHRlcnkgPSBiYXR0ZXJ5CiAgICAgICAgaWYgKHRleHQuaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgIHNldFRleHQoYmF0dGVyeS50b1N0cmluZygpKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHNldFRleHQoIiR0ZXh0ICAkYmF0dGVyeSIpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkxheW91dChjaGFuZ2VkOiBCb29sZWFuLCBsZWZ0OiBJbnQsIHRvcDogSW50LCByaWdodDogSW50LCBib3R0b206IEludCkgewogICAgICAgIHN1cGVyLm9uTGF5b3V0KGNoYW5nZWQsIGxlZnQsIHRvcCwgcmlnaHQsIGJvdHRvbSkKICAgICAgICBjYW52YXNSZWNvcmRlci5pbnZhbGlkYXRlKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EcmF3KGNhbnZhczogQ2FudmFzKSB7CiAgICAgICAgaWYgKEFwcENvbmZpZy5vcHRpbWl6ZVJlbmRlcikgewogICAgICAgICAgICBjYW52YXNSZWNvcmRlci5yZWNvcmRJZk5lZWRlZFRoZW5EcmF3KGNhbnZhcywgd2lkdGgsIGhlaWdodCkgewogICAgICAgICAgICAgICAgZHJhd1RleHQodGhpcykKICAgICAgICAgICAgICAgIGRyYXdCYXR0ZXJ5KHRoaXMpCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBkcmF3VGV4dChjYW52YXMpCiAgICAgICAgICAgIGRyYXdCYXR0ZXJ5KGNhbnZhcykKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZHJhd1RleHQoY2FudmFzOiBDYW52YXMpIHsKICAgICAgICBpZiAoUGFwZXJJbmtIZWxwZXIuc3RyZW5ndGggPD0gMCkgewogICAgICAgICAgICBzdXBlci5vbkRyYXcoY2FudmFzKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgUGFwZXJJbmtIZWxwZXIuZHJhd1RleHRCbG9jayhjYW52YXMsIHBhaW50KSB7CiAgICAgICAgICAgIHN1cGVyLm9uRHJhdyhjYW52YXMpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRyYXdCYXR0ZXJ5KGNhbnZhczogQ2FudmFzKSB7CiAgICAgICAgaWYgKCFpc0JhdHRlcnkpIHJldHVybgogICAgICAgIGxheW91dC5nZXRMaW5lQm91bmRzKDAsIG91dEZyYW1lKQogICAgICAgIHZhbCBiYXR0ZXJ5U3RhcnQgPSBsYXlvdXQKICAgICAgICAgICAgLmdldFByaW1hcnlIb3Jpem9udGFsKHRleHQubGVuZ3RoIC0gYmF0dGVyeS50b1N0cmluZygpLmxlbmd0aCkKICAgICAgICAgICAgLnRvSW50KCkgKyAyLmRwVG9QeCgpCiAgICAgICAgdmFsIGJhdHRlcnlFbmQgPSBiYXR0ZXJ5U3RhcnQgKwogICAgICAgICAgICAgICAgU3RhdGljTGF5b3V0LmdldERlc2lyZWRXaWR0aChiYXR0ZXJ5LnRvU3RyaW5nKCksIHBhaW50KS50b0ludCgpICsgNC5kcFRvUHgoKQogICAgICAgIG91dEZyYW1lLnNldCgKICAgICAgICAgICAgYmF0dGVyeVN0YXJ0LAogICAgICAgICAgICAyLmRwVG9QeCgpLAogICAgICAgICAgICBiYXR0ZXJ5RW5kLAogICAgICAgICAgICBoZWlnaHQgLSAyLmRwVG9QeCgpCiAgICAgICAgKQogICAgICAgIHZhbCBkaiA9IChvdXRGcmFtZS5ib3R0b20gLSBvdXRGcmFtZS50b3ApIC8gMwogICAgICAgIHBvbGFyLnNldCgKICAgICAgICAgICAgYmF0dGVyeUVuZCwKICAgICAgICAgICAgb3V0RnJhbWUudG9wICsgZGosCiAgICAgICAgICAgIGJhdHRlcnlFbmQgKyAyLmRwVG9QeCgpLAogICAgICAgICAgICBvdXRGcmFtZS5ib3R0b20gLSBkagogICAgICAgICkKICAgICAgICBiYXR0ZXJ5UGFpbnQuc3R5bGUgPSBQYWludC5TdHlsZS5TVFJPS0UKICAgICAgICBjYW52YXMuZHJhd1JlY3Qob3V0RnJhbWUsIGJhdHRlcnlQYWludCkKICAgICAgICBiYXR0ZXJ5UGFpbnQuc3R5bGUgPSBQYWludC5TdHlsZS5GSUxMCiAgICAgICAgY2FudmFzLmRyYXdSZWN0KHBvbGFyLCBiYXR0ZXJ5UGFpbnQpCiAgICB9CgogICAgQFN1cHByZXNzKCJVTk5FQ0VTU0FSWV9TQUZFX0NBTEwiKQogICAgb3ZlcnJpZGUgZnVuIGludmFsaWRhdGUoKSB7CiAgICAgICAgc3VwZXIuaW52YWxpZGF0ZSgpCiAgICAgICAgY2FudmFzUmVjb3JkZXI/LmludmFsaWRhdGUoKQogICAgfQoKfQo=
+package io.legado.app.ui.widget
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.graphics.Rect
+import android.graphics.Typeface
+import android.os.Build
+import android.text.StaticLayout
+import android.util.AttributeSet
+import androidx.annotation.ColorInt
+import androidx.appcompat.widget.AppCompatTextView
+import io.legado.app.help.PaperInkHelper
+import io.legado.app.help.config.AppConfig
+import io.legado.app.utils.canvasrecorder.CanvasRecorderFactory
+import io.legado.app.utils.canvasrecorder.recordIfNeededThenDraw
+import io.legado.app.utils.dpToPx
+
+class BatteryView @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : AppCompatTextView(context, attrs) {
+    private val batteryTypeface by lazy {
+        Typeface.createFromAsset(context.assets, "font/number.ttf")
+    }
+    private val batteryPaint = Paint()
+    private val outFrame = Rect()
+    private val polar = Rect()
+    private val canvasRecorder = CanvasRecorderFactory.create()
+    var isBattery = false
+        set(value) {
+            field = value
+            if (value && !isInEditMode) {
+                super.setTypeface(batteryTypeface)
+                postInvalidate()
+            }
+        }
+    private var battery: Int = 0
+
+    init {
+        setPadding(4.dpToPx(), 3.dpToPx(), 6.dpToPx(), 3.dpToPx())
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            isFallbackLineSpacing = false
+        }
+        batteryPaint.strokeWidth = 1f.dpToPx()
+        batteryPaint.isAntiAlias = true
+        batteryPaint.color = paint.color
+    }
+
+    override fun setTypeface(tf: Typeface?) {
+        if (!isBattery) {
+            super.setTypeface(tf)
+        }
+    }
+
+    fun setColor(@ColorInt color: Int) {
+        setTextColor(color)
+        batteryPaint.color = color
+        invalidate()
+    }
+
+    @SuppressLint("SetTextI18n")
+    fun setBattery(battery: Int, text: String? = null) {
+        this.battery = battery
+        if (text.isNullOrEmpty()) {
+            setText(battery.toString())
+        } else {
+            setText("$text  $battery")
+        }
+    }
+
+    override fun onLayout(changed: Boolean, left: Int, top: Int, right: Int, bottom: Int) {
+        super.onLayout(changed, left, top, right, bottom)
+        canvasRecorder.invalidate()
+    }
+
+    override fun onDraw(canvas: Canvas) {
+        if (AppConfig.optimizeRender) {
+            canvasRecorder.recordIfNeededThenDraw(canvas, width, height) {
+                drawText(this)
+                drawBattery(this)
+            }
+        } else {
+            drawText(canvas)
+            drawBattery(canvas)
+        }
+    }
+
+    private fun drawText(canvas: Canvas) {
+        if (PaperInkHelper.strength <= 0) {
+            super.onDraw(canvas)
+            return
+        }
+        PaperInkHelper.drawTextBlock(canvas, paint) {
+            super.onDraw(canvas)
+        }
+    }
+
+    private fun drawBattery(canvas: Canvas) {
+        if (!isBattery) return
+        layout.getLineBounds(0, outFrame)
+        val batteryStart = layout
+            .getPrimaryHorizontal(text.length - battery.toString().length)
+            .toInt() + 2.dpToPx()
+        val batteryEnd = batteryStart +
+                StaticLayout.getDesiredWidth(battery.toString(), paint).toInt() + 4.dpToPx()
+        outFrame.set(
+            batteryStart,
+            2.dpToPx(),
+            batteryEnd,
+            height - 2.dpToPx()
+        )
+        val dj = (outFrame.bottom - outFrame.top) / 3
+        polar.set(
+            batteryEnd,
+            outFrame.top + dj,
+            batteryEnd + 2.dpToPx(),
+            outFrame.bottom - dj
+        )
+        batteryPaint.style = Paint.Style.STROKE
+        canvas.drawRect(outFrame, batteryPaint)
+        batteryPaint.style = Paint.Style.FILL
+        canvas.drawRect(polar, batteryPaint)
+    }
+
+    @Suppress("UNNECESSARY_SAFE_CALL")
+    override fun invalidate() {
+        super.invalidate()
+        canvasRecorder?.invalidate()
+    }
+
+}

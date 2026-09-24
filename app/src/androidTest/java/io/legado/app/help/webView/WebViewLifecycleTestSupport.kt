@@ -1,1 +1,108 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAud2ViVmlldwoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQub3MuU3lzdGVtQ2xvY2sKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkLndlYmtpdC5KYXZhc2NyaXB0SW50ZXJmYWNlCmltcG9ydCBhbmRyb2lkLndlYmtpdC5XZWJWaWV3CmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IGFuZHJvaWR4LnRlc3QuY29yZS5hcHAuQXBwbGljYXRpb25Qcm92aWRlcgppbXBvcnQgYW5kcm9pZHgudGVzdC5wbGF0Zm9ybS5hcHAuSW5zdHJ1bWVudGF0aW9uUmVnaXN0cnkKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuYXRvbWljLkF0b21pY0ludGVnZXIKCmludGVybmFsIG9iamVjdCBXZWJWaWV3TGlmZWN5Y2xlVGVzdFN1cHBvcnQgewogICAgY29uc3QgdmFsIEJSSURHRSA9ICJfX3Rlc3RXZWJWaWV3SGVhcnRiZWF0IgogICAgY29uc3QgdmFsIFVSTCA9ICJodHRwczovL3dlYnZpZXctbGlmZWN5Y2xlLmludmFsaWQvZG9jdW1lbnQiCiAgICB2YWwgaHRtbCA9ICIiIgogICAgICAgIDwhZG9jdHlwZSBodG1sPjxodG1sPjxoZWFkPjxtZXRhIG5hbWU9InZpZXdwb3J0IiBjb250ZW50PSJ3aWR0aD1kZXZpY2Utd2lkdGgsaW5pdGlhbC1zY2FsZT0xIj48L2hlYWQ+CiAgICAgICAgPGJvZHk+PHA+VmlzaWJsZSBXZWJWaWV3IGxpZmVjeWNsZSBmaXh0dXJlPC9wPjxzY3JpcHQ+CiAgICAgICAgKGZ1bmN0aW9uKCl7CiAgICAgICAgICB2YXIgdGlja3M9MCxmcmFtZXM9MDsKICAgICAgICAgIGZ1bmN0aW9uIGZyYW1lKCl7ZnJhbWVzKys7cmVxdWVzdEFuaW1hdGlvbkZyYW1lKGZyYW1lKTt9CiAgICAgICAgICByZXF1ZXN0QW5pbWF0aW9uRnJhbWUoZnJhbWUpOwogICAgICAgICAgc2V0SW50ZXJ2YWwoZnVuY3Rpb24oKXsKICAgICAgICAgICAgdGlja3MrKzsKICAgICAgICAgICAgaWYod2luZG93LiRCUklER0Upd2luZG93LiRCUklER0UuYmVhdCh0aWNrcyxmcmFtZXMpOwogICAgICAgICAgfSw0MCk7CiAgICAgICAgfSkoKTsKICAgICAgICA8L3NjcmlwdD48L2JvZHk+PC9odG1sPgogICAgIiIiLnRyaW1JbmRlbnQoKQoKICAgIGZ1biBtYWluKGFjdGlvbjogKCkgLT4gVW5pdCkgPSBJbnN0cnVtZW50YXRpb25SZWdpc3RyeS5nZXRJbnN0cnVtZW50YXRpb24oKS5ydW5Pbk1haW5TeW5jKGFjdGlvbikKCiAgICBmdW4gc3RhcnRIb3N0KCk6IFdlYlZpZXdEaWFsb2dMaWZlY3ljbGVUZXN0QWN0aXZpdHkgewogICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoQXBwbGljYXRpb25Qcm92aWRlci5nZXRBcHBsaWNhdGlvbkNvbnRleHQoKSwgV2ViVmlld0RpYWxvZ0xpZmVjeWNsZVRlc3RBY3Rpdml0eTo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgLmFkZEZsYWdzKEludGVudC5GTEFHX0FDVElWSVRZX05FV19UQVNLKQogICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgIHJldHVybiBJbnN0cnVtZW50YXRpb25SZWdpc3RyeS5nZXRJbnN0cnVtZW50YXRpb24oKS5zdGFydEFjdGl2aXR5U3luYyhpbnRlbnQpIGFzIFdlYlZpZXdEaWFsb2dMaWZlY3ljbGVUZXN0QWN0aXZpdHkKICAgIH0KCiAgICBAU3VwcHJlc3NMaW50KCJTZXRKYXZhU2NyaXB0RW5hYmxlZCIpCiAgICBmdW4gcmVhZGVyKGhvc3Q6IFdlYlZpZXdEaWFsb2dMaWZlY3ljbGVUZXN0QWN0aXZpdHksIHByb2JlOiBIZWFydGJlYXQpOiBXZWJWaWV3ID0gV2ViVmlldyhob3N0KS5hcHBseSB7CiAgICAgICAgc2V0dGluZ3MuamF2YVNjcmlwdEVuYWJsZWQgPSB0cnVlCiAgICAgICAgaG9zdC50ZXN0Um9vdC5hZGRWaWV3KHRoaXMsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMoVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5UKSkKICAgICAgICBvblJlc3VtZSgpCiAgICAgICAgbG9hZCh0aGlzLCBwcm9iZSkKICAgIH0KCiAgICBmdW4gbG9hZCh3ZWJWaWV3OiBXZWJWaWV3LCBwcm9iZTogSGVhcnRiZWF0KSB7CiAgICAgICAgd2ViVmlldy5hZGRKYXZhc2NyaXB0SW50ZXJmYWNlKHByb2JlLCBCUklER0UpCiAgICAgICAgd2ViVmlldy5sb2FkRGF0YVdpdGhCYXNlVVJMKFVSTCwgaHRtbCwgInRleHQvaHRtbCIsICJ1dGYtOCIsIFVSTCkKICAgIH0KCiAgICBmdW4gYXdhaXQobWVzc2FnZTogU3RyaW5nLCB0aW1lb3V0TWlsbGlzOiBMb25nID0gMTBfMDAwLCBjb25kaXRpb246ICgpIC0+IEJvb2xlYW4pIHsKICAgICAgICB2YWwgZGVhZGxpbmUgPSBTeXN0ZW1DbG9jay51cHRpbWVNaWxsaXMoKSArIHRpbWVvdXRNaWxsaXMKICAgICAgICB3aGlsZSAoU3lzdGVtQ2xvY2sudXB0aW1lTWlsbGlzKCkgPCBkZWFkbGluZSkgewogICAgICAgICAgICBpZiAoY29uZGl0aW9uKCkpIHJldHVybgogICAgICAgICAgICBTeXN0ZW1DbG9jay5zbGVlcCgyNSkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0VHJ1ZShtZXNzYWdlLCBjb25kaXRpb24oKSkKICAgIH0KCiAgICBmdW4gYXdhaXRNYWluKG1lc3NhZ2U6IFN0cmluZywgY29uZGl0aW9uOiAoKSAtPiBCb29sZWFuKSA9IGF3YWl0KG1lc3NhZ2UpIHsKICAgICAgICB2YXIgcmVhZHkgPSBmYWxzZQogICAgICAgIG1haW4geyByZWFkeSA9IGNvbmRpdGlvbigpIH0KICAgICAgICByZWFkeQogICAgfQoKICAgIGZ1biBhZHZhbmNpbmcocHJvYmU6IEhlYXJ0YmVhdCwgbGFiZWw6IFN0cmluZykgewogICAgICAgIHZhbCB0aWNrcyA9IHByb2JlLnRpY2tzLmdldCgpCiAgICAgICAgdmFsIGZyYW1lcyA9IHByb2JlLmZyYW1lcy5nZXQoKQogICAgICAgIGF3YWl0KCIkbGFiZWw6IEpTIHRpbWVycyBvciBhbmltYXRpb24gZnJhbWVzIHN0b3BwZWQgKHRpY2tzPSR0aWNrcywgZnJhbWVzPSRmcmFtZXMpIikgewogICAgICAgICAgICBwcm9iZS50aWNrcy5nZXQoKSA+PSB0aWNrcyArIDUgJiYgcHJvYmUuZnJhbWVzLmdldCgpID49IGZyYW1lcyArIDUKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRlc3Ryb3kod2ViVmlldzogV2ViVmlldykgewogICAgICAgICh3ZWJWaWV3LnBhcmVudCBhcz8gVmlld0dyb3VwKT8ucmVtb3ZlVmlldyh3ZWJWaWV3KQogICAgICAgIHdlYlZpZXcucmVtb3ZlSmF2YXNjcmlwdEludGVyZmFjZShCUklER0UpCiAgICAgICAgd2ViVmlldy5zdG9wTG9hZGluZygpCiAgICAgICAgd2ViVmlldy5vblBhdXNlKCkKICAgICAgICB3ZWJWaWV3LmRlc3Ryb3koKQogICAgfQoKICAgIGZ1biBmaW5kV2ViVmlldyh2aWV3OiBWaWV3Pyk6IFdlYlZpZXc/IHsKICAgICAgICBpZiAodmlldyBpcyBXZWJWaWV3KSByZXR1cm4gdmlldwogICAgICAgIGlmICh2aWV3IGlzIFZpZXdHcm91cCkgewogICAgICAgICAgICBmb3IgKGluZGV4IGluIDAgdW50aWwgdmlldy5jaGlsZENvdW50KSB7CiAgICAgICAgICAgICAgICBmaW5kV2ViVmlldyh2aWV3LmdldENoaWxkQXQoaW5kZXgpKT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKICAgIEBLZWVwCiAgICBjbGFzcyBIZWFydGJlYXQgewogICAgICAgIHZhbCB0aWNrcyA9IEF0b21pY0ludGVnZXIoKQogICAgICAgIHZhbCBmcmFtZXMgPSBBdG9taWNJbnRlZ2VyKCkKCiAgICAgICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgICAgICBmdW4gYmVhdCh0aWNrczogSW50LCBmcmFtZXM6IEludCkgewogICAgICAgICAgICB0aGlzLnRpY2tzLnNldCh0aWNrcykKICAgICAgICAgICAgdGhpcy5mcmFtZXMuc2V0KGZyYW1lcykKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.help.webView
+
+import android.annotation.SuppressLint
+import android.content.Intent
+import android.os.SystemClock
+import android.view.View
+import android.view.ViewGroup
+import android.webkit.JavascriptInterface
+import android.webkit.WebView
+import androidx.annotation.Keep
+import androidx.test.core.app.ApplicationProvider
+import androidx.test.platform.app.InstrumentationRegistry
+import org.junit.Assert.assertTrue
+import java.util.concurrent.atomic.AtomicInteger
+
+internal object WebViewLifecycleTestSupport {
+    const val BRIDGE = "__testWebViewHeartbeat"
+    const val URL = "https://webview-lifecycle.invalid/document"
+    val html = """
+        <!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+        <body><p>Visible WebView lifecycle fixture</p><script>
+        (function(){
+          var ticks=0,frames=0;
+          function frame(){frames++;requestAnimationFrame(frame);}
+          requestAnimationFrame(frame);
+          setInterval(function(){
+            ticks++;
+            if(window.$BRIDGE)window.$BRIDGE.beat(ticks,frames);
+          },40);
+        })();
+        </script></body></html>
+    """.trimIndent()
+
+    fun main(action: () -> Unit) = InstrumentationRegistry.getInstrumentation().runOnMainSync(action)
+
+    fun startHost(): WebViewDialogLifecycleTestActivity {
+        val intent = Intent(ApplicationProvider.getApplicationContext(), WebViewDialogLifecycleTestActivity::class.java)
+            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        @Suppress("DEPRECATION")
+        return InstrumentationRegistry.getInstrumentation().startActivitySync(intent) as WebViewDialogLifecycleTestActivity
+    }
+
+    @SuppressLint("SetJavaScriptEnabled")
+    fun reader(host: WebViewDialogLifecycleTestActivity, probe: Heartbeat): WebView = WebView(host).apply {
+        settings.javaScriptEnabled = true
+        host.testRoot.addView(this, ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT))
+        onResume()
+        load(this, probe)
+    }
+
+    fun load(webView: WebView, probe: Heartbeat) {
+        webView.addJavascriptInterface(probe, BRIDGE)
+        webView.loadDataWithBaseURL(URL, html, "text/html", "utf-8", URL)
+    }
+
+    fun await(message: String, timeoutMillis: Long = 10_000, condition: () -> Boolean) {
+        val deadline = SystemClock.uptimeMillis() + timeoutMillis
+        while (SystemClock.uptimeMillis() < deadline) {
+            if (condition()) return
+            SystemClock.sleep(25)
+        }
+        assertTrue(message, condition())
+    }
+
+    fun awaitMain(message: String, condition: () -> Boolean) = await(message) {
+        var ready = false
+        main { ready = condition() }
+        ready
+    }
+
+    fun advancing(probe: Heartbeat, label: String) {
+        val ticks = probe.ticks.get()
+        val frames = probe.frames.get()
+        await("$label: JS timers or animation frames stopped (ticks=$ticks, frames=$frames)") {
+            probe.ticks.get() >= ticks + 5 && probe.frames.get() >= frames + 5
+        }
+    }
+
+    fun destroy(webView: WebView) {
+        (webView.parent as? ViewGroup)?.removeView(webView)
+        webView.removeJavascriptInterface(BRIDGE)
+        webView.stopLoading()
+        webView.onPause()
+        webView.destroy()
+    }
+
+    fun findWebView(view: View?): WebView? {
+        if (view is WebView) return view
+        if (view is ViewGroup) {
+            for (index in 0 until view.childCount) {
+                findWebView(view.getChildAt(index))?.let { return it }
+            }
+        }
+        return null
+    }
+
+    @Keep
+    class Heartbeat {
+        val ticks = AtomicInteger()
+        val frames = AtomicInteger()
+
+        @JavascriptInterface
+        fun beat(ticks: Int, frames: Int) {
+            this.ticks.set(ticks)
+            this.frames.set(frames)
+        }
+    }
+}

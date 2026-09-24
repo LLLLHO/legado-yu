@@ -1,1 +1,46 @@
-cGFja2FnZSBjb20uc2NyaXB0CgppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5Db250ZXh0CmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0Lk5hdGl2ZU9iamVjdAppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5TY3JpcHRhYmxlT2JqZWN0CgpjbGFzcyBTY3JpcHRCaW5kaW5ncyA6IE5hdGl2ZU9iamVjdCgpIHsKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIHZhbCB0b3BMZXZlbFNjb3BlOiBTY3JpcHRhYmxlT2JqZWN0IGJ5IGxhenkgewogICAgICAgICAgICB2YWwgY3ggPSBDb250ZXh0LmVudGVyKCkKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIGN4LmluaXRTdGFuZGFyZE9iamVjdHMoKQogICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgQ29udGV4dC5leGl0KCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBpbml0IHsKICAgICAgICBwcm90b3R5cGUgPSB0b3BMZXZlbFNjb3BlCiAgICB9CgogICAgb3BlcmF0b3IgZnVuIHNldChrZXk6IFN0cmluZywgdmFsdWU6IEFueT8pIHsKICAgICAgICBDb250ZXh0LmVudGVyKCkKICAgICAgICB0cnkgewogICAgICAgICAgICBwdXQoa2V5LCB0aGlzLCBDb250ZXh0LmphdmFUb0pTKHZhbHVlLCB0aGlzKSkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBDb250ZXh0LmV4aXQoKQogICAgICAgIH0KICAgIH0KCiAgICBvcGVyYXRvciBmdW4gc2V0KGluZGV4OiBJbnQsIHZhbHVlOiBBbnk/KSB7CiAgICAgICAgQ29udGV4dC5lbnRlcigpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgcHV0KGluZGV4LCB0aGlzLCBDb250ZXh0LmphdmFUb0pTKHZhbHVlLCB0aGlzKSkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBDb250ZXh0LmV4aXQoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcHV0KGtleTogU3RyaW5nLCB2YWx1ZTogQW55PykgewogICAgICAgIHNldChrZXksIHZhbHVlKQogICAgfQoKfQo=
+package com.script
+
+import org.mozilla.javascript.Context
+import org.mozilla.javascript.NativeObject
+import org.mozilla.javascript.ScriptableObject
+
+class ScriptBindings : NativeObject() {
+
+    companion object {
+        private val topLevelScope: ScriptableObject by lazy {
+            val cx = Context.enter()
+            try {
+                cx.initStandardObjects()
+            } finally {
+                Context.exit()
+            }
+        }
+    }
+
+    init {
+        prototype = topLevelScope
+    }
+
+    operator fun set(key: String, value: Any?) {
+        Context.enter()
+        try {
+            put(key, this, Context.javaToJS(value, this))
+        } finally {
+            Context.exit()
+        }
+    }
+
+    operator fun set(index: Int, value: Any?) {
+        Context.enter()
+        try {
+            put(index, this, Context.javaToJS(value, this))
+        } finally {
+            Context.exit()
+        }
+    }
+
+    fun put(key: String, value: Any?) {
+        set(key, value)
+    }
+
+}

@@ -1,1 +1,9 @@
-Y29kZSB7CiAgYm9yZGVyLXJhZGl1czogNHB4OwogIHBhZGRpbmc6IDAuMTVyZW0gMC41cmVtOwogIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWVsLWZpbGwtY29sb3ItbGlnaHQpOwogIHRyYW5zaXRpb246CiAgICBjb2xvciAwLjI1cywKICAgIGJhY2tncm91bmQtY29sb3IgMC41czsKICBmb250LXNpemU6IDE0cHg7Cn0K
+code {
+  border-radius: 4px;
+  padding: 0.15rem 0.5rem;
+  background-color: var(--el-fill-color-light);
+  transition:
+    color 0.25s,
+    background-color 0.5s;
+  font-size: 14px;
+}

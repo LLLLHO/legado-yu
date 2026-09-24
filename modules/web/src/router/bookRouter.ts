@@ -1,1 +1,22 @@
-aW1wb3J0IHsgY3JlYXRlV2ViSGFzaEhpc3RvcnksIGNyZWF0ZVJvdXRlciB9IGZyb20gJ3Z1ZS1yb3V0ZXInCgpleHBvcnQgY29uc3QgYm9va1JvdXRlcyA9IFsKICB7CiAgICBwYXRoOiAnLycsCiAgICBuYW1lOiAnc2hlbGYnLAogICAgY29tcG9uZW50OiAoKSA9PiBpbXBvcnQoJy4uL3ZpZXdzL0Jvb2tTaGVsZi52dWUnKSwKICB9LAogIHsKICAgIHBhdGg6ICcvY2hhcHRlcicsCiAgICBuYW1lOiAnY2hhcHRlcicsCiAgICBjb21wb25lbnQ6ICgpID0+IGltcG9ydCgnLi4vdmlld3MvQm9va0NoYXB0ZXIudnVlJyksCiAgfSwKXQoKY29uc3Qgcm91dGVyID0gY3JlYXRlUm91dGVyKHsKICAvLyBtb2RlOiAiaGlzdG9yeSIsCiAgaGlzdG9yeTogY3JlYXRlV2ViSGFzaEhpc3RvcnkoKSwKICByb3V0ZXM6IGJvb2tSb3V0ZXMsCn0pCgpleHBvcnQgZGVmYXVsdCByb3V0ZXIK
+import { createWebHashHistory, createRouter } from 'vue-router'
+
+export const bookRoutes = [
+  {
+    path: '/',
+    name: 'shelf',
+    component: () => import('../views/BookShelf.vue'),
+  },
+  {
+    path: '/chapter',
+    name: 'chapter',
+    component: () => import('../views/BookChapter.vue'),
+  },
+]
+
+const router = createRouter({
+  // mode: "history",
+  history: createWebHashHistory(),
+  routes: bookRoutes,
+})
+
+export default router

@@ -1,1 +1,79 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFNlbGVjdGlvbkVkZ2VUdXJuU3RhdGVUZXN0IHsKICAgIEBUZXN0IGZ1biBicmllZkNvbnRhY3RBbmRNb3Rpb25Bd2F5RG9Ob3RUdXJuUGFnZXMoKSB7CiAgICAgICAgdmFsIHN0YXRlID0gU2VsZWN0aW9uRWRnZVR1cm5TdGF0ZSgpCiAgICAgICAgc3RhdGUuYmVnaW4oKQogICAgICAgIHN0YXRlLnVwZGF0ZSgxLCAxMDApCiAgICAgICAgYXNzZXJ0TnVsbChzdGF0ZS5yZXF1ZXN0KDU5OSkpCiAgICAgICAgc3RhdGUudXBkYXRlKDAsIDU5OSkKICAgICAgICBhc3NlcnROdWxsKHN0YXRlLnJlcXVlc3QoMTAwMCkpCiAgICAgICAgc3RhdGUudXBkYXRlKDEsIDEwMDApCiAgICAgICAgYXNzZXJ0TnVsbChzdGF0ZS5yZXF1ZXN0KDE0OTkpKQogICAgICAgIGFzc2VydEVxdWFscygxLCBzdGF0ZS5yZXF1ZXN0KDE1MDApPy5kaXJlY3Rpb24pCiAgICB9CgogICAgQFRlc3QgZnVuIGhlbGRFZGdlV2FpdHNGb3JDb21taXRUaGVuRm9yUmVwZWF0RGVsYXkoKSB7CiAgICAgICAgdmFsIHN0YXRlID0gU2VsZWN0aW9uRWRnZVR1cm5TdGF0ZSgpCiAgICAgICAgc3RhdGUuYmVnaW4oKQogICAgICAgIHN0YXRlLnVwZGF0ZSgxLCAwKQogICAgICAgIHZhbCBmaXJzdCA9IHJlcXVpcmVOb3ROdWxsKHN0YXRlLnJlcXVlc3QoNTAwKSkKICAgICAgICByZXBlYXQoMjApIHsgYXNzZXJ0TnVsbChzdGF0ZS5yZXF1ZXN0KDUwMDApKSB9CiAgICAgICAgYXNzZXJ0VHJ1ZShzdGF0ZS5jb21wbGV0ZShmaXJzdCwgdHJ1ZSwgNTEwMCkpCiAgICAgICAgYXNzZXJ0TnVsbChzdGF0ZS5yZXF1ZXN0KDU3NDkpKQogICAgICAgIGFzc2VydEVxdWFscygxLCBzdGF0ZS5yZXF1ZXN0KDU3NTApPy5kaXJlY3Rpb24pCiAgICB9CgogICAgQFRlc3QgZnVuIGNoYXB0ZXJCb3VuZGFyeURvZXNOb3RSZXRyeVVudGlsUG9pbnRlckxlYXZlc0VkZ2UoKSB7CiAgICAgICAgdmFsIHN0YXRlID0gU2VsZWN0aW9uRWRnZVR1cm5TdGF0ZSgpCiAgICAgICAgc3RhdGUuYmVnaW4oKQogICAgICAgIHN0YXRlLnVwZGF0ZSgxLCAwKQogICAgICAgIHZhbCBmaXJzdCA9IHJlcXVpcmVOb3ROdWxsKHN0YXRlLnJlcXVlc3QoNTAwKSkKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLmNvbXBsZXRlKGZpcnN0LCBmYWxzZSwgNjAwKSkKICAgICAgICBzdGF0ZS51cGRhdGUoMSwgMTAwMDApCiAgICAgICAgYXNzZXJ0TnVsbChzdGF0ZS5yZXF1ZXN0KDIwMDAwKSkKICAgICAgICBzdGF0ZS51cGRhdGUoMCwgMjAwMDApCiAgICAgICAgc3RhdGUudXBkYXRlKDEsIDIwMTAwKQogICAgICAgIGFzc2VydE5vdE51bGwoc3RhdGUucmVxdWVzdCgyMDYwMCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGNhbmNlbGxhdGlvbkFuZExhdGVBY2tub3dsZWRnZW1lbnRDYW5ub3RSZXZpdmVHZXN0dXJlKCkgewogICAgICAgIHZhbCBzdGF0ZSA9IFNlbGVjdGlvbkVkZ2VUdXJuU3RhdGUoKQogICAgICAgIHN0YXRlLmJlZ2luKCkKICAgICAgICBzdGF0ZS51cGRhdGUoLTEsIDApCiAgICAgICAgdmFsIG9sZCA9IHJlcXVpcmVOb3ROdWxsKHN0YXRlLnJlcXVlc3QoNTAwKSkKICAgICAgICBzdGF0ZS5jYW5jZWwoKQogICAgICAgIGFzc2VydEZhbHNlKHN0YXRlLmNvbXBsZXRlKG9sZCwgdHJ1ZSwgNTUwKSkKICAgICAgICBzdGF0ZS51cGRhdGUoLTEsIDYwMCkKICAgICAgICBhc3NlcnROdWxsKHN0YXRlLnJlcXVlc3QoMjAwMCkpCiAgICAgICAgc3RhdGUuYmVnaW4oKQogICAgICAgIHN0YXRlLnVwZGF0ZSgxLCAyMTAwKQogICAgICAgIHZhbCBmcmVzaCA9IHJlcXVpcmVOb3ROdWxsKHN0YXRlLnJlcXVlc3QoMjYwMCkpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhdGUuY29tcGxldGUob2xkLCB0cnVlLCAyNzAwKSkKICAgICAgICBhc3NlcnROdWxsKHN0YXRlLnJlcXVlc3QoNTAwMCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShzdGF0ZS5jb21wbGV0ZShmcmVzaCwgdHJ1ZSwgNTAwMCkpCiAgICB9CgogICAgQFRlc3QgZnVuIHJldmVyc2luZ0RpcmVjdGlvbkR1cmluZ0NvbW1pdFJlcXVpcmVzSXRzT3duRHdlbGwoKSB7CiAgICAgICAgdmFsIHN0YXRlID0gU2VsZWN0aW9uRWRnZVR1cm5TdGF0ZSgpCiAgICAgICAgc3RhdGUuYmVnaW4oKQogICAgICAgIHN0YXRlLnVwZGF0ZSgxLCAwKQogICAgICAgIHZhbCBmaXJzdCA9IHJlcXVpcmVOb3ROdWxsKHN0YXRlLnJlcXVlc3QoNTAwKSkKICAgICAgICBzdGF0ZS51cGRhdGUoLTEsIDU1MCkKICAgICAgICBhc3NlcnROdWxsKHN0YXRlLnJlcXVlc3QoMTA1MCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShzdGF0ZS5jb21wbGV0ZShmaXJzdCwgdHJ1ZSwgNzAwKSkKICAgICAgICBhc3NlcnROdWxsKHN0YXRlLnJlcXVlc3QoMTA0OSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKC0xLCBzdGF0ZS5yZXF1ZXN0KDEwNTApPy5kaXJlY3Rpb24pCiAgICB9CgogICAgQFRlc3QgZnVuIHNtYWxsQW5kSW52YWxpZFZpZXdwb3J0c0Nhbm5vdE92ZXJsYXBFZGdlRGlyZWN0aW9ucygpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoLTEsIFNlbGVjdGlvbkVkZ2VUdXJuU3RhdGUuZGlyZWN0aW9uQXQoMTVmLCAxMGYsIDQwZiwgMjRmKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgU2VsZWN0aW9uRWRnZVR1cm5TdGF0ZS5kaXJlY3Rpb25BdCgyNWYsIDEwZiwgNDBmLCAyNGYpKQogICAgICAgIGFzc2VydEVxdWFscygxLCBTZWxlY3Rpb25FZGdlVHVyblN0YXRlLmRpcmVjdGlvbkF0KDM1ZiwgMTBmLCA0MGYsIDI0ZikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIFNlbGVjdGlvbkVkZ2VUdXJuU3RhdGUuZGlyZWN0aW9uQXQoRmxvYXQuTmFOLCAwZiwgMTAwZiwgMjRmKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgU2VsZWN0aW9uRWRnZVR1cm5TdGF0ZS5kaXJlY3Rpb25BdCgxMGYsIDIwZiwgMjBmLCAyNGYpKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read
+
+import org.junit.Assert.*
+import org.junit.Test
+
+class SelectionEdgeTurnStateTest {
+    @Test fun briefContactAndMotionAwayDoNotTurnPages() {
+        val state = SelectionEdgeTurnState()
+        state.begin()
+        state.update(1, 100)
+        assertNull(state.request(599))
+        state.update(0, 599)
+        assertNull(state.request(1000))
+        state.update(1, 1000)
+        assertNull(state.request(1499))
+        assertEquals(1, state.request(1500)?.direction)
+    }
+
+    @Test fun heldEdgeWaitsForCommitThenForRepeatDelay() {
+        val state = SelectionEdgeTurnState()
+        state.begin()
+        state.update(1, 0)
+        val first = requireNotNull(state.request(500))
+        repeat(20) { assertNull(state.request(5000)) }
+        assertTrue(state.complete(first, true, 5100))
+        assertNull(state.request(5749))
+        assertEquals(1, state.request(5750)?.direction)
+    }
+
+    @Test fun chapterBoundaryDoesNotRetryUntilPointerLeavesEdge() {
+        val state = SelectionEdgeTurnState()
+        state.begin()
+        state.update(1, 0)
+        val first = requireNotNull(state.request(500))
+        assertTrue(state.complete(first, false, 600))
+        state.update(1, 10000)
+        assertNull(state.request(20000))
+        state.update(0, 20000)
+        state.update(1, 20100)
+        assertNotNull(state.request(20600))
+    }
+
+    @Test fun cancellationAndLateAcknowledgementCannotReviveGesture() {
+        val state = SelectionEdgeTurnState()
+        state.begin()
+        state.update(-1, 0)
+        val old = requireNotNull(state.request(500))
+        state.cancel()
+        assertFalse(state.complete(old, true, 550))
+        state.update(-1, 600)
+        assertNull(state.request(2000))
+        state.begin()
+        state.update(1, 2100)
+        val fresh = requireNotNull(state.request(2600))
+        assertFalse(state.complete(old, true, 2700))
+        assertNull(state.request(5000))
+        assertTrue(state.complete(fresh, true, 5000))
+    }
+
+    @Test fun reversingDirectionDuringCommitRequiresItsOwnDwell() {
+        val state = SelectionEdgeTurnState()
+        state.begin()
+        state.update(1, 0)
+        val first = requireNotNull(state.request(500))
+        state.update(-1, 550)
+        assertNull(state.request(1050))
+        assertTrue(state.complete(first, true, 700))
+        assertNull(state.request(1049))
+        assertEquals(-1, state.request(1050)?.direction)
+    }
+
+    @Test fun smallAndInvalidViewportsCannotOverlapEdgeDirections() {
+        assertEquals(-1, SelectionEdgeTurnState.directionAt(15f, 10f, 40f, 24f))
+        assertEquals(0, SelectionEdgeTurnState.directionAt(25f, 10f, 40f, 24f))
+        assertEquals(1, SelectionEdgeTurnState.directionAt(35f, 10f, 40f, 24f))
+        assertEquals(0, SelectionEdgeTurnState.directionAt(Float.NaN, 0f, 100f, 24f))
+        assertEquals(0, SelectionEdgeTurnState.directionAt(10f, 20f, 20f, 24f))
+    }
+}

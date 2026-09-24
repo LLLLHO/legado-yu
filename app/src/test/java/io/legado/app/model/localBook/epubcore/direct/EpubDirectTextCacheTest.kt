@@ -1,1 +1,33 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViRGlyZWN0VGV4dENhY2hlVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgZXZpY3RzIGxlYXN0IHJlY2VudGx5IHVzZWQgdGV4dCB3aXRoaW4gdG90YWwgYnVkZ2V0YCgpIHsKICAgICAgICB2YWwgY2FjaGUgPSBFcHViRGlyZWN0VGV4dENhY2hlKG1heEVudHJpZXMgPSAzLCBtYXhFbnRyeUNoYXJzID0gNiwgbWF4VG90YWxDaGFycyA9IDgpCiAgICAgICAgY2FjaGUucHV0KCJmaXJzdCIsICIxMTExIikKICAgICAgICBjYWNoZS5wdXQoInNlY29uZCIsICIyMjIyIikKICAgICAgICBhc3NlcnRFcXVhbHMoIjExMTEiLCBjYWNoZVsiZmlyc3QiXSkKCiAgICAgICAgY2FjaGUucHV0KCJ0aGlyZCIsICIzMzMzIikKCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIxMTExIiwgY2FjaGVbImZpcnN0Il0pCiAgICAgICAgYXNzZXJ0TnVsbChjYWNoZVsic2Vjb25kIl0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIzMzMzIiwgY2FjaGVbInRoaXJkIl0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZG9lcyBub3QgY2FjaGUgYW4gb3ZlcnNpemVkIGNoYXB0ZXJgKCkgewogICAgICAgIHZhbCBjYWNoZSA9IEVwdWJEaXJlY3RUZXh0Q2FjaGUobWF4RW50cmllcyA9IDIsIG1heEVudHJ5Q2hhcnMgPSA0LCBtYXhUb3RhbENoYXJzID0gOCkKCiAgICAgICAgYXNzZXJ0RmFsc2UoY2FjaGUucHV0KCJsYXJnZSIsICIxMjM0NSIpKQogICAgICAgIGFzc2VydE51bGwoY2FjaGVbImxhcmdlIl0pCiAgICAgICAgYXNzZXJ0VHJ1ZShjYWNoZS5wdXQoInNtYWxsIiwgIjEyMzQiKSkKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.direct
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectTextCacheTest {
+
+    @Test
+    fun `evicts least recently used text within total budget`() {
+        val cache = EpubDirectTextCache(maxEntries = 3, maxEntryChars = 6, maxTotalChars = 8)
+        cache.put("first", "1111")
+        cache.put("second", "2222")
+        assertEquals("1111", cache["first"])
+
+        cache.put("third", "3333")
+
+        assertEquals("1111", cache["first"])
+        assertNull(cache["second"])
+        assertEquals("3333", cache["third"])
+    }
+
+    @Test
+    fun `does not cache an oversized chapter`() {
+        val cache = EpubDirectTextCache(maxEntries = 2, maxEntryChars = 4, maxTotalChars = 8)
+
+        assertFalse(cache.put("large", "12345"))
+        assertNull(cache["large"])
+        assertTrue(cache.put("small", "1234"))
+    }
+}

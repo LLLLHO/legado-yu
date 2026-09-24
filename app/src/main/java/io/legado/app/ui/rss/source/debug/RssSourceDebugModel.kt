@@ -1,1 +1,54 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5zb3VyY2UuZGVidWcKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJzc1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5EZWJ1ZwoKY2xhc3MgUnNzU291cmNlRGVidWdNb2RlbChhcHBsaWNhdGlvbjogQXBwbGljYXRpb24pIDogQmFzZVZpZXdNb2RlbChhcHBsaWNhdGlvbiksCiAgICBEZWJ1Zy5DYWxsYmFjayB7CiAgICB2YXIgcnNzU291cmNlOiBSc3NTb3VyY2U/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgY2FsbGJhY2s6ICgoSW50LCBTdHJpbmcpIC0+IFVuaXQpPyA9IG51bGwKICAgIHZhciBsaXN0U3JjOiBTdHJpbmc/ID0gbnVsbAogICAgdmFyIGNvbnRlbnRTcmM6IFN0cmluZz8gPSBudWxsCgogICAgZnVuIGluaXREYXRhKHNvdXJjZVVybDogU3RyaW5nPywgZmluYWxseTogKCkgLT4gVW5pdCkgewogICAgICAgIHNvdXJjZVVybD8ubGV0IHsKICAgICAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgICAgICByc3NTb3VyY2UgPSBhcHBEYi5yc3NTb3VyY2VEYW8uZ2V0QnlLZXkoc291cmNlVXJsKQogICAgICAgICAgICB9Lm9uRmluYWxseSB7CiAgICAgICAgICAgICAgICBmaW5hbGx5KCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gb2JzZXJ2ZShjYWxsYmFjazogKEludCwgU3RyaW5nKSAtPiBVbml0KSB7CiAgICAgICAgdGhpcy5jYWxsYmFjayA9IGNhbGxiYWNrCiAgICB9CgogICAgZnVuIHN0YXJ0RGVidWcoa2V5OiBTdHJpbmcsIHN0YXJ0OiAoKCkgLT4gVW5pdCk/ID0gbnVsbCwgZXJyb3I6ICgoKSAtPiBVbml0KT8gPSBudWxsKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIERlYnVnLmNhbGxiYWNrID0gdGhpc0BSc3NTb3VyY2VEZWJ1Z01vZGVsCiAgICAgICAgICAgIERlYnVnLnN0YXJ0RGVidWcodGhpcywgcnNzU291cmNlISEsIGtleSkKICAgICAgICB9Lm9uU3RhcnQgewogICAgICAgICAgICBzdGFydD8uaW52b2tlKCkKICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICBlcnJvcj8uaW52b2tlKCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHByaW50TG9nKHN0YXRlOiBJbnQsIG1zZzogU3RyaW5nKSB7CiAgICAgICAgd2hlbiAoc3RhdGUpIHsKICAgICAgICAgICAgMTAgLT4gbGlzdFNyYyA9IG1zZwogICAgICAgICAgICAyMCAtPiBjb250ZW50U3JjID0gbXNnCiAgICAgICAgICAgIGVsc2UgLT4gY2FsbGJhY2s/Lmludm9rZShzdGF0ZSwgbXNnKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25DbGVhcmVkKCkgewogICAgICAgIHN1cGVyLm9uQ2xlYXJlZCgpCiAgICAgICAgRGVidWcuY2FuY2VsRGVidWcodHJ1ZSkKICAgIH0KCn0K
+package io.legado.app.ui.rss.source.debug
+
+import android.app.Application
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.RssSource
+import io.legado.app.model.Debug
+
+class RssSourceDebugModel(application: Application) : BaseViewModel(application),
+    Debug.Callback {
+    var rssSource: RssSource? = null
+    private var callback: ((Int, String) -> Unit)? = null
+    var listSrc: String? = null
+    var contentSrc: String? = null
+
+    fun initData(sourceUrl: String?, finally: () -> Unit) {
+        sourceUrl?.let {
+            execute {
+                rssSource = appDb.rssSourceDao.getByKey(sourceUrl)
+            }.onFinally {
+                finally()
+            }
+        }
+    }
+
+    fun observe(callback: (Int, String) -> Unit) {
+        this.callback = callback
+    }
+
+    fun startDebug(key: String, start: (() -> Unit)? = null, error: (() -> Unit)? = null) {
+        execute {
+            Debug.callback = this@RssSourceDebugModel
+            Debug.startDebug(this, rssSource!!, key)
+        }.onStart {
+            start?.invoke()
+        }.onError {
+            error?.invoke()
+        }
+    }
+
+    override fun printLog(state: Int, msg: String) {
+        when (state) {
+            10 -> listSrc = msg
+            20 -> contentSrc = msg
+            else -> callback?.invoke(state, msg)
+        }
+    }
+
+    override fun onCleared() {
+        super.onCleared()
+        Debug.cancelDebug(true)
+    }
+
+}

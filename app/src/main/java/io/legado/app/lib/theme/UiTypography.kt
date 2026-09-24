@@ -1,1 +1,179 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlR5cGVmYWNlCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLndpZGdldC5FZGl0VGV4dAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRleHRWaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5UaXRsZUJhcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5SZWFsUGF0aFV0aWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZHBUb1B4CmltcG9ydCBqYXZhLmlvLkZpbGUKCnByaXZhdGUgZnVuIENvbnRleHQuYmFzZVN5c3RlbVR5cGVmYWNlKCk6IFR5cGVmYWNlIHsKICAgIHJldHVybiB3aGVuIChBcHBDb25maWcuc3lzdGVtVHlwZWZhY2VzKSB7CiAgICAgICAgMSAtPiBUeXBlZmFjZS5TRVJJRgogICAgICAgIDIgLT4gVHlwZWZhY2UuTU9OT1NQQUNFCiAgICAgICAgZWxzZSAtPiBUeXBlZmFjZS5TQU5TX1NFUklGCiAgICB9Cn0KCmZ1biBDb250ZXh0LnVpVHlwZWZhY2UoKTogVHlwZWZhY2UgewogICAgdmFsIGZvbnRQYXRoID0gQXBwQ29uZmlnLnVpRm9udFBhdGgKICAgIGlmIChmb250UGF0aC5pc05vdEJsYW5rKCkpIHsKICAgICAgICBsb2FkVWlUeXBlZmFjZShmb250UGF0aCk/LmxldCB7CiAgICAgICAgICAgIHJldHVybiBpdAogICAgICAgIH0KICAgIH0KICAgIHJldHVybiBiYXNlU3lzdGVtVHlwZWZhY2UoKQp9CgpmdW4gQ29udGV4dC50aXRsZVR5cGVmYWNlKCk6IFR5cGVmYWNlIHsKICAgIHZhbCBmb250UGF0aCA9IEFwcENvbmZpZy50aXRsZUZvbnRQYXRoCiAgICBpZiAoZm9udFBhdGguaXNOb3RCbGFuaygpKSB7CiAgICAgICAgbG9hZFVpVHlwZWZhY2UoZm9udFBhdGgpPy5sZXQgewogICAgICAgICAgICByZXR1cm4gaXQKICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gYmFzZVN5c3RlbVR5cGVmYWNlKCkKfQoKZnVuIENvbnRleHQubG9hZFVpVHlwZWZhY2UoZm9udFBhdGg6IFN0cmluZyk6IFR5cGVmYWNlPyB7CiAgICBpZiAoZm9udFBhdGguaXNCbGFuaygpKSB7CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KICAgIHJldHVybiBVaVR5cGVmYWNlQ2FjaGUuZ2V0KHRoaXMsIGZvbnRQYXRoKQp9Cgpwcml2YXRlIG9iamVjdCBVaVR5cGVmYWNlQ2FjaGUgewoKICAgIHByaXZhdGUgdmFsIGNhY2hlID0gbGlua2VkTWFwT2Y8U3RyaW5nLCBUeXBlZmFjZT4oKQoKICAgIGZ1biBnZXQoY29udGV4dDogQ29udGV4dCwgZm9udFBhdGg6IFN0cmluZyk6IFR5cGVmYWNlPyB7CiAgICAgICAgY2FjaGVbZm9udFBhdGhdPy5sZXQgeyByZXR1cm4gaXQgfQogICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHdoZW4gewogICAgICAgICAgICAgICAgZm9udFBhdGguc3RhcnRzV2l0aCgiY29udGVudDovLyIsIGlnbm9yZUNhc2UgPSB0cnVlKSAmJiBCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5PIC0+IHsKICAgICAgICAgICAgICAgICAgICBjb250ZXh0LmNvbnRlbnRSZXNvbHZlci5vcGVuRmlsZURlc2NyaXB0b3IoYW5kcm9pZC5uZXQuVXJpLnBhcnNlKGZvbnRQYXRoKSwgInIiKT8udXNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgVHlwZWZhY2UuQnVpbGRlcihpdC5maWxlRGVzY3JpcHRvcikuYnVpbGQoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGZvbnRQYXRoLnN0YXJ0c1dpdGgoImNvbnRlbnQ6Ly8iLCBpZ25vcmVDYXNlID0gdHJ1ZSkgLT4gewogICAgICAgICAgICAgICAgICAgIFJlYWxQYXRoVXRpbC5nZXRQYXRoKGNvbnRleHQsIGFuZHJvaWQubmV0LlVyaS5wYXJzZShmb250UGF0aCkpPy5sZXQgewogICAgICAgICAgICAgICAgICAgICAgICBUeXBlZmFjZS5jcmVhdGVGcm9tRmlsZShpdCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBGaWxlKGZvbnRQYXRoKS5leGlzdHMoKSAtPiBUeXBlZmFjZS5jcmVhdGVGcm9tRmlsZShmb250UGF0aCkKICAgICAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgfS5nZXRPck51bGwoKS5hbHNvIHsKICAgICAgICAgICAgaWYgKGl0ICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIGNhY2hlW2ZvbnRQYXRoXSA9IGl0CiAgICAgICAgICAgICAgICBpZiAoY2FjaGUuc2l6ZSA+IDgpIHsKICAgICAgICAgICAgICAgICAgICBjYWNoZS5yZW1vdmUoY2FjaGUua2V5cy5maXJzdCgpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgpmdW4gVmlldy5hcHBseVVpVHlwZWZhY2VEZWVwKHR5cGVmYWNlOiBUeXBlZmFjZSkgewogICAgd2hlbiAodGhpcykgewogICAgICAgIGlzIFRleHRWaWV3IC0+IHsKICAgICAgICAgICAgaWYgKHRoaXMudHlwZWZhY2UgIT0gdHlwZWZhY2UpIHsKICAgICAgICAgICAgICAgIHRoaXMudHlwZWZhY2UgPSB0eXBlZmFjZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlzIFZpZXdHcm91cCAtPiB7CiAgICAgICAgICAgIGZvciAoaW5kZXggaW4gMCB1bnRpbCBjaGlsZENvdW50KSB7CiAgICAgICAgICAgICAgICBnZXRDaGlsZEF0KGluZGV4KS5hcHBseVVpVHlwZWZhY2VEZWVwKHR5cGVmYWNlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgpmdW4gVmlldy5hcHBseVVpQm9keVR5cGVmYWNlRGVlcCh0eXBlZmFjZTogVHlwZWZhY2UpIHsKICAgIHdoZW4gKHRoaXMpIHsKICAgICAgICBpcyBUaXRsZUJhciAtPiByZXR1cm4KICAgICAgICBpcyBUZXh0VmlldyAtPiB7CiAgICAgICAgICAgIGlmIChnZXRUYWcoUi5pZC51aV90aXRsZV90eXBlZmFjZV9yb2xlKSA9PSB0cnVlKSByZXR1cm4KICAgICAgICAgICAgaWYgKHRoaXMudHlwZWZhY2UgIT0gdHlwZWZhY2UpIHsKICAgICAgICAgICAgICAgIHRoaXMudHlwZWZhY2UgPSB0eXBlZmFjZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlzIFZpZXdHcm91cCAtPiB7CiAgICAgICAgICAgIGZvciAoaW5kZXggaW4gMCB1bnRpbCBjaGlsZENvdW50KSB7CiAgICAgICAgICAgICAgICBnZXRDaGlsZEF0KGluZGV4KS5hcHBseVVpQm9keVR5cGVmYWNlRGVlcCh0eXBlZmFjZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKZnVuIFRleHRWaWV3LmFwcGx5VWlUaXRsZVR5cGVmYWNlKGNvbnRleHQ6IENvbnRleHQpIHsKICAgIHNldFRhZyhSLmlkLnVpX3RpdGxlX3R5cGVmYWNlX3JvbGUsIHRydWUpCiAgICB2YWwgY29sb3JCZWZvcmVUeXBlZmFjZSA9IGN1cnJlbnRUZXh0Q29sb3IKICAgIHR5cGVmYWNlID0gY29udGV4dC50aXRsZVR5cGVmYWNlKCkKICAgIHZhbCB0aXRsZUNvbG9yID0gY29udGV4dC50aXRsZVRleHRDb2xvcgogICAgdmFsIGRlZmF1bHRUaXRsZUNvbG9ycyA9IHNldE9mKAogICAgICAgIGNvbnRleHQucHJpbWFyeVRleHRDb2xvciwKICAgICAgICBjb250ZXh0LmdldFByaW1hcnlUZXh0Q29sb3IoIUFwcENvbmZpZy5pc05pZ2h0VGhlbWUpLAogICAgICAgIFRoZW1lU3RvcmUudGV4dENvbG9yUHJpbWFyeShjb250ZXh0KQogICAgKQogICAgaWYgKGNvbG9yQmVmb3JlVHlwZWZhY2UgaW4gZGVmYXVsdFRpdGxlQ29sb3JzKSB7CiAgICAgICAgc2V0VGV4dENvbG9yKHRpdGxlQ29sb3IpCiAgICB9Cn0KCmZ1biBUZXh0Vmlldy5hcHBseVVpTWVudUl0ZW1UeXBlZmFjZShjb250ZXh0OiBDb250ZXh0KSB7CiAgICBzZXRUYWcoUi5pZC51aV90aXRsZV90eXBlZmFjZV9yb2xlLCBmYWxzZSkKICAgIHR5cGVmYWNlID0gY29udGV4dC51aVR5cGVmYWNlKCkKfQoKZnVuIFZpZXcuYXBwbHlVaU1lbnVUeXBlZmFjZURlZXAoY29udGV4dDogQ29udGV4dCkgewogICAgd2hlbiAodGhpcykgewogICAgICAgIGlzIFRleHRWaWV3IC0+IGFwcGx5VWlNZW51SXRlbVR5cGVmYWNlKGNvbnRleHQpCiAgICAgICAgaXMgVmlld0dyb3VwIC0+IHsKICAgICAgICAgICAgZm9yIChpbmRleCBpbiAwIHVudGlsIGNoaWxkQ291bnQpIHsKICAgICAgICAgICAgICAgIGdldENoaWxkQXQoaW5kZXgpLmFwcGx5VWlNZW51VHlwZWZhY2VEZWVwKGNvbnRleHQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCmZ1biBUZXh0Vmlldy5hcHBseVVpTGFiZWxTdHlsZShjb250ZXh0OiBDb250ZXh0KSB7CiAgICBzZXRUYWcoUi5pZC51aV90aXRsZV90eXBlZmFjZV9yb2xlLCBmYWxzZSkKICAgIHR5cGVmYWNlID0gY29udGV4dC51aVR5cGVmYWNlKCkKICAgIHRleHRTaXplID0gMTRmCiAgICBzZXRUZXh0Q29sb3IoY29udGV4dC5wcmltYXJ5VGV4dENvbG9yKQp9CgpmdW4gVGV4dFZpZXcuYXBwbHlVaVNlY3Rpb25UaXRsZVN0eWxlKGNvbnRleHQ6IENvbnRleHQpIHsKICAgIGFwcGx5VWlUaXRsZVR5cGVmYWNlKGNvbnRleHQpCiAgICB0ZXh0U2l6ZSA9IDE1ZgogICAgc2V0VGV4dENvbG9yKGNvbnRleHQudGl0bGVUZXh0Q29sb3IpCn0KCmZ1biBUZXh0Vmlldy5hcHBseVVpU3VidGxlQnV0dG9uU3R5bGUoY29udGV4dDogQ29udGV4dCkgewogICAgc2V0VGFnKFIuaWQudWlfdGl0bGVfdHlwZWZhY2Vfcm9sZSwgZmFsc2UpCiAgICB0eXBlZmFjZSA9IGNvbnRleHQudWlUeXBlZmFjZSgpCiAgICB0ZXh0U2l6ZSA9IDE0ZgogICAgbWluSGVpZ2h0ID0gNDAuZHBUb1B4KCkKICAgIHNldFRleHRDb2xvcihjb250ZXh0LnByaW1hcnlUZXh0Q29sb3IpCn0KCmZ1biBFZGl0VGV4dC5hcHBseVVpSW5wdXRTdHlsZShjb250ZXh0OiBDb250ZXh0LCBtaW5MaW5lczogSW50ID0gMSkgewogICAgc2V0VGFnKFIuaWQudWlfdGl0bGVfdHlwZWZhY2Vfcm9sZSwgZmFsc2UpCiAgICB0eXBlZmFjZSA9IGNvbnRleHQudWlUeXBlZmFjZSgpCiAgICB0ZXh0U2l6ZSA9IDE1ZgogICAgdGhpcy5taW5MaW5lcyA9IG1pbkxpbmVzCiAgICBtYXhMaW5lcyA9IGlmIChtaW5MaW5lcyA+IDEpIDggZWxzZSAyCiAgICBzZXRTaW5nbGVMaW5lKG1pbkxpbmVzID09IDEpCiAgICBtaW5IZWlnaHQgPSBpZiAobWluTGluZXMgPiAxKSA5Mi5kcFRvUHgoKSBlbHNlIDQ0LmRwVG9QeCgpCiAgICB2YWwgaG9yaXpvbnRhbCA9IDEyLmRwVG9QeCgpCiAgICB2YWwgdmVydGljYWwgPSBpZiAobWluTGluZXMgPiAxKSAxMC5kcFRvUHgoKSBlbHNlIDguZHBUb1B4KCkKICAgIHNldFBhZGRpbmcoaG9yaXpvbnRhbCwgdmVydGljYWwsIGhvcml6b250YWwsIHZlcnRpY2FsKQp9Cg==
+package io.legado.app.lib.theme
+
+import android.content.Context
+import android.graphics.Typeface
+import android.os.Build
+import android.widget.EditText
+import android.view.View
+import android.view.ViewGroup
+import android.widget.TextView
+import io.legado.app.R
+import io.legado.app.help.config.AppConfig
+import io.legado.app.ui.widget.TitleBar
+import io.legado.app.utils.RealPathUtil
+import io.legado.app.utils.dpToPx
+import java.io.File
+
+private fun Context.baseSystemTypeface(): Typeface {
+    return when (AppConfig.systemTypefaces) {
+        1 -> Typeface.SERIF
+        2 -> Typeface.MONOSPACE
+        else -> Typeface.SANS_SERIF
+    }
+}
+
+fun Context.uiTypeface(): Typeface {
+    val fontPath = AppConfig.uiFontPath
+    if (fontPath.isNotBlank()) {
+        loadUiTypeface(fontPath)?.let {
+            return it
+        }
+    }
+    return baseSystemTypeface()
+}
+
+fun Context.titleTypeface(): Typeface {
+    val fontPath = AppConfig.titleFontPath
+    if (fontPath.isNotBlank()) {
+        loadUiTypeface(fontPath)?.let {
+            return it
+        }
+    }
+    return baseSystemTypeface()
+}
+
+fun Context.loadUiTypeface(fontPath: String): Typeface? {
+    if (fontPath.isBlank()) {
+        return null
+    }
+    return UiTypefaceCache.get(this, fontPath)
+}
+
+private object UiTypefaceCache {
+
+    private val cache = linkedMapOf<String, Typeface>()
+
+    fun get(context: Context, fontPath: String): Typeface? {
+        cache[fontPath]?.let { return it }
+        return runCatching {
+            when {
+                fontPath.startsWith("content://", ignoreCase = true) && Build.VERSION.SDK_INT >= Build.VERSION_CODES.O -> {
+                    context.contentResolver.openFileDescriptor(android.net.Uri.parse(fontPath), "r")?.use {
+                        Typeface.Builder(it.fileDescriptor).build()
+                    }
+                }
+                fontPath.startsWith("content://", ignoreCase = true) -> {
+                    RealPathUtil.getPath(context, android.net.Uri.parse(fontPath))?.let {
+                        Typeface.createFromFile(it)
+                    }
+                }
+                File(fontPath).exists() -> Typeface.createFromFile(fontPath)
+                else -> null
+            }
+        }.getOrNull().also {
+            if (it != null) {
+                cache[fontPath] = it
+                if (cache.size > 8) {
+                    cache.remove(cache.keys.first())
+                }
+            }
+        }
+    }
+}
+
+fun View.applyUiTypefaceDeep(typeface: Typeface) {
+    when (this) {
+        is TextView -> {
+            if (this.typeface != typeface) {
+                this.typeface = typeface
+            }
+        }
+        is ViewGroup -> {
+            for (index in 0 until childCount) {
+                getChildAt(index).applyUiTypefaceDeep(typeface)
+            }
+        }
+    }
+}
+
+fun View.applyUiBodyTypefaceDeep(typeface: Typeface) {
+    when (this) {
+        is TitleBar -> return
+        is TextView -> {
+            if (getTag(R.id.ui_title_typeface_role) == true) return
+            if (this.typeface != typeface) {
+                this.typeface = typeface
+            }
+        }
+        is ViewGroup -> {
+            for (index in 0 until childCount) {
+                getChildAt(index).applyUiBodyTypefaceDeep(typeface)
+            }
+        }
+    }
+}
+
+fun TextView.applyUiTitleTypeface(context: Context) {
+    setTag(R.id.ui_title_typeface_role, true)
+    val colorBeforeTypeface = currentTextColor
+    typeface = context.titleTypeface()
+    val titleColor = context.titleTextColor
+    val defaultTitleColors = setOf(
+        context.primaryTextColor,
+        context.getPrimaryTextColor(!AppConfig.isNightTheme),
+        ThemeStore.textColorPrimary(context)
+    )
+    if (colorBeforeTypeface in defaultTitleColors) {
+        setTextColor(titleColor)
+    }
+}
+
+fun TextView.applyUiMenuItemTypeface(context: Context) {
+    setTag(R.id.ui_title_typeface_role, false)
+    typeface = context.uiTypeface()
+}
+
+fun View.applyUiMenuTypefaceDeep(context: Context) {
+    when (this) {
+        is TextView -> applyUiMenuItemTypeface(context)
+        is ViewGroup -> {
+            for (index in 0 until childCount) {
+                getChildAt(index).applyUiMenuTypefaceDeep(context)
+            }
+        }
+    }
+}
+
+fun TextView.applyUiLabelStyle(context: Context) {
+    setTag(R.id.ui_title_typeface_role, false)
+    typeface = context.uiTypeface()
+    textSize = 14f
+    setTextColor(context.primaryTextColor)
+}
+
+fun TextView.applyUiSectionTitleStyle(context: Context) {
+    applyUiTitleTypeface(context)
+    textSize = 15f
+    setTextColor(context.titleTextColor)
+}
+
+fun TextView.applyUiSubtleButtonStyle(context: Context) {
+    setTag(R.id.ui_title_typeface_role, false)
+    typeface = context.uiTypeface()
+    textSize = 14f
+    minHeight = 40.dpToPx()
+    setTextColor(context.primaryTextColor)
+}
+
+fun EditText.applyUiInputStyle(context: Context, minLines: Int = 1) {
+    setTag(R.id.ui_title_typeface_role, false)
+    typeface = context.uiTypeface()
+    textSize = 15f
+    this.minLines = minLines
+    maxLines = if (minLines > 1) 8 else 2
+    setSingleLine(minLines == 1)
+    minHeight = if (minLines > 1) 92.dpToPx() else 44.dpToPx()
+    val horizontal = 12.dpToPx()
+    val vertical = if (minLines > 1) 10.dpToPx() else 8.dpToPx()
+    setPadding(horizontal, vertical, horizontal, vertical)
+}

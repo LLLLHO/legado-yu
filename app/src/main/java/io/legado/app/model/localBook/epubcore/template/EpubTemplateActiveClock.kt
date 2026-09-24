@@ -1,1 +1,19 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKLyoqIE1haW4tdGhyZWFkIGNsb2NrIGZvciB3b3JrIHdoaWNoIFdlYlZpZXcgc3VzcGVuZHMgd2hpbGUgaXRzIGhvc3QgaXMgcGF1c2VkLiAqLwppbnRlcm5hbCBjbGFzcyBFcHViVGVtcGxhdGVBY3RpdmVDbG9jayhwcml2YXRlIHZhbCB1cHRpbWVNaWxsaXM6ICgpIC0+IExvbmcpIHsKICAgIHByaXZhdGUgdmFyIHBhdXNlZEF0OiBMb25nPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHBhdXNlZER1cmF0aW9uID0gMEwKCiAgICBmdW4gbm93KCk6IExvbmcgPSAocGF1c2VkQXQgPzogdXB0aW1lTWlsbGlzKCkpIC0gcGF1c2VkRHVyYXRpb24KCiAgICBmdW4gcGF1c2UoKSB7CiAgICAgICAgaWYgKHBhdXNlZEF0ID09IG51bGwpIHBhdXNlZEF0ID0gdXB0aW1lTWlsbGlzKCkKICAgIH0KCiAgICBmdW4gcmVzdW1lKCkgewogICAgICAgIHZhbCBzdGFydGVkID0gcGF1c2VkQXQgPzogcmV0dXJuCiAgICAgICAgcGF1c2VkRHVyYXRpb24gKz0gKHVwdGltZU1pbGxpcygpIC0gc3RhcnRlZCkuY29lcmNlQXRMZWFzdCgwTCkKICAgICAgICBwYXVzZWRBdCA9IG51bGwKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.template
+
+/** Main-thread clock for work which WebView suspends while its host is paused. */
+internal class EpubTemplateActiveClock(private val uptimeMillis: () -> Long) {
+    private var pausedAt: Long? = null
+    private var pausedDuration = 0L
+
+    fun now(): Long = (pausedAt ?: uptimeMillis()) - pausedDuration
+
+    fun pause() {
+        if (pausedAt == null) pausedAt = uptimeMillis()
+    }
+
+    fun resume() {
+        val started = pausedAt ?: return
+        pausedDuration += (uptimeMillis() - started).coerceAtLeast(0L)
+        pausedAt = null
+    }
+}

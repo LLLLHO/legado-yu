@@ -1,1 +1,570 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0V3JhcHBlcgppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LmFwcC5BcHBDb21wYXRBY3Rpdml0eQppbXBvcnQgYW5kcm9pZHguZnJhZ21lbnQuYXBwLkZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2hvd0RpYWxvZ0ZyYWdtZW50CgpmdW4gRnJhZ21lbnQuc2hvd0NvbXBvc2VDb25maXJtRGlhbG9nKAogICAgdGl0bGU6IENoYXJTZXF1ZW5jZSwKICAgIG1lc3NhZ2U6IENoYXJTZXF1ZW5jZT8gPSBudWxsLAogICAgcG9zaXRpdmVUZXh0OiBDaGFyU2VxdWVuY2UgPSBnZXRTdHJpbmcoYW5kcm9pZC5SLnN0cmluZy5vayksCiAgICBuZWdhdGl2ZVRleHQ6IENoYXJTZXF1ZW5jZSA9IGdldFN0cmluZyhhbmRyb2lkLlIuc3RyaW5nLmNhbmNlbCksCiAgICBuZXV0cmFsVGV4dDogQ2hhclNlcXVlbmNlPyA9IG51bGwsCiAgICBkYW5nZXJQb3NpdGl2ZTogQm9vbGVhbiA9IGZhbHNlLAogICAgc2hvd05lZ2F0aXZlOiBCb29sZWFuID0gdHJ1ZSwKICAgIG1lc3NhZ2VJbkNvbnRlbnQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIG9uUG9zaXRpdmU6ICgpIC0+IFVuaXQsCiAgICBvbk5lZ2F0aXZlOiAoKCkgLT4gVW5pdCk/ID0gbnVsbCwKICAgIG9uTmV1dHJhbDogKCgpIC0+IFVuaXQpPyA9IG51bGwsCiAgICBvbkRpc21pc3NBY3Rpb246ICgoKSAtPiBVbml0KT8gPSBudWxsCikgewogICAgc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgIENvbXBvc2VDb25maXJtRGlhbG9nLmNyZWF0ZSgKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZS50b1N0cmluZygpLAogICAgICAgICAgICBtZXNzYWdlID0gbWVzc2FnZT8udG9TdHJpbmcoKSwKICAgICAgICAgICAgcG9zaXRpdmVUZXh0ID0gcG9zaXRpdmVUZXh0LnRvU3RyaW5nKCksCiAgICAgICAgICAgIG5lZ2F0aXZlVGV4dCA9IG5lZ2F0aXZlVGV4dC50b1N0cmluZygpLAogICAgICAgICAgICBuZXV0cmFsVGV4dCA9IG5ldXRyYWxUZXh0Py50b1N0cmluZygpLAogICAgICAgICAgICBkYW5nZXJQb3NpdGl2ZSA9IGRhbmdlclBvc2l0aXZlLAogICAgICAgICAgICBwb3NpdGl2ZVJlcXVpcmVzQ2FsbGJhY2sgPSB0cnVlLAogICAgICAgICAgICBuZWdhdGl2ZVJlcXVpcmVzQ2FsbGJhY2sgPSBmYWxzZSwKICAgICAgICAgICAgbWVzc2FnZUluQ29udGVudCA9IG1lc3NhZ2VJbkNvbnRlbnQsCiAgICAgICAgICAgIHNob3dOZWdhdGl2ZSA9IHNob3dOZWdhdGl2ZSwKICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IG9uUG9zaXRpdmUsCiAgICAgICAgICAgIG9uTmVnYXRpdmUgPSBvbk5lZ2F0aXZlLAogICAgICAgICAgICBvbk5ldXRyYWwgPSBvbk5ldXRyYWwsCiAgICAgICAgICAgIG9uRGlzbWlzc0FjdGlvbiA9IG9uRGlzbWlzc0FjdGlvbgogICAgICAgICkKICAgICkKfQoKZnVuIEZyYWdtZW50LnNob3dDb21wb3NlQWN0aW9uTGlzdERpYWxvZygKICAgIHRpdGxlOiBDaGFyU2VxdWVuY2UsCiAgICBsYWJlbHM6IExpc3Q8Q2hhclNlcXVlbmNlPiwKICAgIG1lc3NhZ2U6IENoYXJTZXF1ZW5jZT8gPSBudWxsLAogICAgZGVzY3JpcHRpb25zOiBMaXN0PENoYXJTZXF1ZW5jZT4gPSBlbXB0eUxpc3QoKSwKICAgIGRhbmdlckluZGljZXM6IFNldDxJbnQ+ID0gZW1wdHlTZXQoKSwKICAgIG5lZ2F0aXZlVGV4dDogQ2hhclNlcXVlbmNlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNhbmNlbCksCiAgICBvblNlbGVjdGVkOiAoSW50KSAtPiBVbml0CikgewogICAgc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgIENvbXBvc2VBY3Rpb25MaXN0RGlhbG9nLmNyZWF0ZSgKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZS50b1N0cmluZygpLAogICAgICAgICAgICBsYWJlbHMgPSBsYWJlbHMubWFwIHsgaXQudG9TdHJpbmcoKSB9LAogICAgICAgICAgICBtZXNzYWdlID0gbWVzc2FnZT8udG9TdHJpbmcoKSwKICAgICAgICAgICAgZGVzY3JpcHRpb25zID0gZGVzY3JpcHRpb25zLm1hcCB7IGl0LnRvU3RyaW5nKCkgfSwKICAgICAgICAgICAgZGFuZ2VySW5kaWNlcyA9IGRhbmdlckluZGljZXMsCiAgICAgICAgICAgIG5lZ2F0aXZlVGV4dCA9IG5lZ2F0aXZlVGV4dC50b1N0cmluZygpLAogICAgICAgICAgICBvblNlbGVjdGVkID0gb25TZWxlY3RlZAogICAgICAgICkKICAgICkKfQoKZnVuIEZyYWdtZW50LnNob3dDb21wb3NlU2luZ2xlQ2hvaWNlRGlhbG9nKAogICAgdGl0bGU6IENoYXJTZXF1ZW5jZSwKICAgIGxhYmVsczogTGlzdDxDaGFyU2VxdWVuY2U+LAogICAgc2VsZWN0ZWRJbmRleDogSW50LAogICAgbWVzc2FnZTogQ2hhclNlcXVlbmNlPyA9IG51bGwsCiAgICBwb3NpdGl2ZVRleHQ6IENoYXJTZXF1ZW5jZSA9IGdldFN0cmluZyhhbmRyb2lkLlIuc3RyaW5nLm9rKSwKICAgIG5lZ2F0aXZlVGV4dDogQ2hhclNlcXVlbmNlID0gZ2V0U3RyaW5nKGFuZHJvaWQuUi5zdHJpbmcuY2FuY2VsKSwKICAgIGFsbG93Tm9TZWxlY3Rpb246IEJvb2xlYW4gPSBmYWxzZSwKICAgIG9uUG9zaXRpdmU6IChJbnQpIC0+IFVuaXQKKSB7CiAgICBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgQ29tcG9zZVNpbmdsZUNob2ljZURpYWxvZy5jcmVhdGUoCiAgICAgICAgICAgIHRpdGxlID0gdGl0bGUudG9TdHJpbmcoKSwKICAgICAgICAgICAgbGFiZWxzID0gbGFiZWxzLm1hcCB7IGl0LnRvU3RyaW5nKCkgfSwKICAgICAgICAgICAgc2VsZWN0ZWRJbmRleCA9IHNlbGVjdGVkSW5kZXgsCiAgICAgICAgICAgIG1lc3NhZ2UgPSBtZXNzYWdlPy50b1N0cmluZygpLAogICAgICAgICAgICBwb3NpdGl2ZVRleHQgPSBwb3NpdGl2ZVRleHQudG9TdHJpbmcoKSwKICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gbmVnYXRpdmVUZXh0LnRvU3RyaW5nKCksCiAgICAgICAgICAgIGFsbG93Tm9TZWxlY3Rpb24gPSBhbGxvd05vU2VsZWN0aW9uLAogICAgICAgICAgICBvblBvc2l0aXZlID0gb25Qb3NpdGl2ZQogICAgICAgICkKICAgICkKfQoKZnVuIEZyYWdtZW50LnNob3dDb21wb3NlQ2hvaWNlTGlzdERpYWxvZygKICAgIHRpdGxlOiBDaGFyU2VxdWVuY2UsCiAgICBsYWJlbHM6IExpc3Q8Q2hhclNlcXVlbmNlPiwKICAgIHNlbGVjdGVkSW5kZXg6IEludCA9IC0xLAogICAgbWVzc2FnZTogQ2hhclNlcXVlbmNlPyA9IG51bGwsCiAgICBkZXNjcmlwdGlvbnM6IExpc3Q8Q2hhclNlcXVlbmNlPiA9IGVtcHR5TGlzdCgpLAogICAgaWNvbk5hbWVzOiBMaXN0PFN0cmluZz4gPSBlbXB0eUxpc3QoKSwKICAgIG5lZ2F0aXZlVGV4dDogQ2hhclNlcXVlbmNlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNhbmNlbCksCiAgICBvblNlbGVjdGVkOiAoSW50KSAtPiBVbml0CikgewogICAgc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgIENvbXBvc2VDaG9pY2VMaXN0RGlhbG9nLmNyZWF0ZSgKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZS50b1N0cmluZygpLAogICAgICAgICAgICBsYWJlbHMgPSBsYWJlbHMubWFwIHsgaXQudG9TdHJpbmcoKSB9LAogICAgICAgICAgICBzZWxlY3RlZEluZGV4ID0gc2VsZWN0ZWRJbmRleCwKICAgICAgICAgICAgbWVzc2FnZSA9IG1lc3NhZ2U/LnRvU3RyaW5nKCksCiAgICAgICAgICAgIGRlc2NyaXB0aW9ucyA9IGRlc2NyaXB0aW9ucy5tYXAgeyBpdC50b1N0cmluZygpIH0sCiAgICAgICAgICAgIGljb25OYW1lcyA9IGljb25OYW1lcywKICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gbmVnYXRpdmVUZXh0LnRvU3RyaW5nKCksCiAgICAgICAgICAgIG9uU2VsZWN0ZWQgPSBvblNlbGVjdGVkCiAgICAgICAgKQogICAgKQp9CgpmdW4gQ29udGV4dC5zaG93Q29tcG9zZUNob2ljZUxpc3REaWFsb2coCiAgICB0aXRsZTogQ2hhclNlcXVlbmNlLAogICAgbGFiZWxzOiBMaXN0PENoYXJTZXF1ZW5jZT4sCiAgICBzZWxlY3RlZEluZGV4OiBJbnQgPSAtMSwKICAgIG1lc3NhZ2U6IENoYXJTZXF1ZW5jZT8gPSBudWxsLAogICAgZGVzY3JpcHRpb25zOiBMaXN0PENoYXJTZXF1ZW5jZT4gPSBlbXB0eUxpc3QoKSwKICAgIGljb25OYW1lczogTGlzdDxTdHJpbmc+ID0gZW1wdHlMaXN0KCksCiAgICBuZWdhdGl2ZVRleHQ6IENoYXJTZXF1ZW5jZSA9IGdldFN0cmluZyhSLnN0cmluZy5jYW5jZWwpLAogICAgb25TZWxlY3RlZDogKEludCkgLT4gVW5pdAopIHsKICAgIGZpbmRBcHBDb21wYXRBY3Rpdml0eSgpPy5zaG93Q29tcG9zZUNob2ljZUxpc3REaWFsb2coCiAgICAgICAgdGl0bGUgPSB0aXRsZSwKICAgICAgICBsYWJlbHMgPSBsYWJlbHMsCiAgICAgICAgc2VsZWN0ZWRJbmRleCA9IHNlbGVjdGVkSW5kZXgsCiAgICAgICAgbWVzc2FnZSA9IG1lc3NhZ2UsCiAgICAgICAgZGVzY3JpcHRpb25zID0gZGVzY3JpcHRpb25zLAogICAgICAgIGljb25OYW1lcyA9IGljb25OYW1lcywKICAgICAgICBuZWdhdGl2ZVRleHQgPSBuZWdhdGl2ZVRleHQsCiAgICAgICAgb25TZWxlY3RlZCA9IG9uU2VsZWN0ZWQKICAgICkKfQoKZnVuIEZyYWdtZW50LnNob3dDb21wb3NlTXVsdGlDaG9pY2VEaWFsb2coCiAgICB0aXRsZTogQ2hhclNlcXVlbmNlLAogICAgbGFiZWxzOiBMaXN0PENoYXJTZXF1ZW5jZT4sCiAgICBjaGVja2VkSW5kaWNlczogU2V0PEludD4sCiAgICBtZXNzYWdlOiBDaGFyU2VxdWVuY2U/ID0gbnVsbCwKICAgIHBvc2l0aXZlVGV4dDogQ2hhclNlcXVlbmNlID0gZ2V0U3RyaW5nKGFuZHJvaWQuUi5zdHJpbmcub2spLAogICAgbmVnYXRpdmVUZXh0OiBDaGFyU2VxdWVuY2UgPSBnZXRTdHJpbmcoYW5kcm9pZC5SLnN0cmluZy5jYW5jZWwpLAogICAgb25JdGVtQ2hlY2tlZENoYW5nZTogKChJbnQsIEJvb2xlYW4pIC0+IFVuaXQpPyA9IG51bGwsCiAgICBvbkRpc21pc3NBY3Rpb246ICgoKSAtPiBVbml0KT8gPSBudWxsLAogICAgb25Qb3NpdGl2ZTogKChCb29sZWFuQXJyYXkpIC0+IFVuaXQpPyA9IG51bGwKKSB7CiAgICBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgQ29tcG9zZU11bHRpQ2hvaWNlRGlhbG9nLmNyZWF0ZSgKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZS50b1N0cmluZygpLAogICAgICAgICAgICBsYWJlbHMgPSBsYWJlbHMubWFwIHsgaXQudG9TdHJpbmcoKSB9LAogICAgICAgICAgICBjaGVja2VkID0gQm9vbGVhbkFycmF5KGxhYmVscy5zaXplKSB7IGluZGV4IC0+IGluZGV4IGluIGNoZWNrZWRJbmRpY2VzIH0sCiAgICAgICAgICAgIG1lc3NhZ2UgPSBtZXNzYWdlPy50b1N0cmluZygpLAogICAgICAgICAgICBwb3NpdGl2ZVRleHQgPSBwb3NpdGl2ZVRleHQudG9TdHJpbmcoKSwKICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gbmVnYXRpdmVUZXh0LnRvU3RyaW5nKCksCiAgICAgICAgICAgIG9uSXRlbUNoZWNrZWRDaGFuZ2UgPSBvbkl0ZW1DaGVja2VkQ2hhbmdlLAogICAgICAgICAgICBvbkRpc21pc3NBY3Rpb24gPSBvbkRpc21pc3NBY3Rpb24sCiAgICAgICAgICAgIG9uUG9zaXRpdmUgPSBvblBvc2l0aXZlCiAgICAgICAgKQogICAgKQp9CgpmdW4gRnJhZ21lbnQuc2hvd0NvbXBvc2VUZXh0SW5wdXREaWFsb2coCiAgICB0aXRsZTogQ2hhclNlcXVlbmNlLAogICAgaGludDogQ2hhclNlcXVlbmNlID0gIiIsCiAgICBpbml0aWFsVmFsdWU6IENoYXJTZXF1ZW5jZSA9ICIiLAogICAgbWVzc2FnZTogQ2hhclNlcXVlbmNlPyA9IG51bGwsCiAgICByZWFkT25seTogQm9vbGVhbiA9IGZhbHNlLAogICAgcG9zaXRpdmVUZXh0OiBDaGFyU2VxdWVuY2UgPSBnZXRTdHJpbmcoYW5kcm9pZC5SLnN0cmluZy5vayksCiAgICBuZWdhdGl2ZVRleHQ6IENoYXJTZXF1ZW5jZSA9IGdldFN0cmluZyhhbmRyb2lkLlIuc3RyaW5nLmNhbmNlbCksCiAgICBuZXV0cmFsVGV4dDogQ2hhclNlcXVlbmNlPyA9IG51bGwsCiAgICBtaW5MaW5lczogSW50ID0gaWYgKHJlYWRPbmx5KSAyIGVsc2UgMSwKICAgIG1heExpbmVzOiBJbnQgPSBpZiAocmVhZE9ubHkpIDYgZWxzZSA0LAogICAgdmFsaWRhdGVJbnB1dDogKChTdHJpbmcpIC0+IEJvb2xlYW4pPyA9IG51bGwsCiAgICBvblBvc2l0aXZlOiAoU3RyaW5nKSAtPiBVbml0LAogICAgb25OZXV0cmFsOiAoKCkgLT4gVW5pdCk/ID0gbnVsbAopIHsKICAgIHNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICBDb21wb3NlVGV4dElucHV0RGlhbG9nLmNyZWF0ZSgKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZS50b1N0cmluZygpLAogICAgICAgICAgICBoaW50ID0gaGludC50b1N0cmluZygpLAogICAgICAgICAgICBpbml0aWFsVmFsdWUgPSBpbml0aWFsVmFsdWUudG9TdHJpbmcoKSwKICAgICAgICAgICAgbWVzc2FnZSA9IG1lc3NhZ2U/LnRvU3RyaW5nKCksCiAgICAgICAgICAgIHJlYWRPbmx5ID0gcmVhZE9ubHksCiAgICAgICAgICAgIHBvc2l0aXZlVGV4dCA9IHBvc2l0aXZlVGV4dC50b1N0cmluZygpLAogICAgICAgICAgICBuZWdhdGl2ZVRleHQgPSBuZWdhdGl2ZVRleHQudG9TdHJpbmcoKSwKICAgICAgICAgICAgbmV1dHJhbFRleHQgPSBuZXV0cmFsVGV4dD8udG9TdHJpbmcoKSwKICAgICAgICAgICAgbWluTGluZXMgPSBtaW5MaW5lcywKICAgICAgICAgICAgbWF4TGluZXMgPSBtYXhMaW5lcywKICAgICAgICAgICAgdmFsaWRhdGVJbnB1dCA9IHZhbGlkYXRlSW5wdXQsCiAgICAgICAgICAgIG9uUG9zaXRpdmUgPSBvblBvc2l0aXZlLAogICAgICAgICAgICBvbk5ldXRyYWwgPSBvbk5ldXRyYWwKICAgICAgICApCiAgICApCn0KCmZ1biBGcmFnbWVudC5zaG93Q29tcG9zZVRleHRGb3JtRGlhbG9nKAogICAgdGl0bGU6IENoYXJTZXF1ZW5jZSwKICAgIGxhYmVsczogTGlzdDxDaGFyU2VxdWVuY2U+LAogICAgaW5pdGlhbFZhbHVlczogTGlzdDxDaGFyU2VxdWVuY2U+LAogICAgcGFzc3dvcmRGaWVsZHM6IFNldDxJbnQ+ID0gZW1wdHlTZXQoKSwKICAgIG1lc3NhZ2U6IENoYXJTZXF1ZW5jZT8gPSBudWxsLAogICAgcG9zaXRpdmVUZXh0OiBDaGFyU2VxdWVuY2UgPSBnZXRTdHJpbmcoYW5kcm9pZC5SLnN0cmluZy5vayksCiAgICBuZWdhdGl2ZVRleHQ6IENoYXJTZXF1ZW5jZSA9IGdldFN0cmluZyhhbmRyb2lkLlIuc3RyaW5nLmNhbmNlbCksCiAgICB2YWxpZGF0ZUlucHV0OiAoKExpc3Q8U3RyaW5nPikgLT4gQm9vbGVhbik/ID0gbnVsbCwKICAgIG9uUG9zaXRpdmU6IChMaXN0PFN0cmluZz4pIC0+IFVuaXQKKSB7CiAgICBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgQ29tcG9zZVRleHRGb3JtRGlhbG9nLmNyZWF0ZSgKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZS50b1N0cmluZygpLAogICAgICAgICAgICBsYWJlbHMgPSBsYWJlbHMubWFwIHsgaXQudG9TdHJpbmcoKSB9LAogICAgICAgICAgICBpbml0aWFsVmFsdWVzID0gaW5pdGlhbFZhbHVlcy5tYXAgeyBpdC50b1N0cmluZygpIH0sCiAgICAgICAgICAgIHBhc3N3b3JkRmllbGRzID0gcGFzc3dvcmRGaWVsZHMsCiAgICAgICAgICAgIG1lc3NhZ2UgPSBtZXNzYWdlPy50b1N0cmluZygpLAogICAgICAgICAgICBwb3NpdGl2ZVRleHQgPSBwb3NpdGl2ZVRleHQudG9TdHJpbmcoKSwKICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gbmVnYXRpdmVUZXh0LnRvU3RyaW5nKCksCiAgICAgICAgICAgIHZhbGlkYXRlSW5wdXQgPSB2YWxpZGF0ZUlucHV0LAogICAgICAgICAgICBvblBvc2l0aXZlID0gb25Qb3NpdGl2ZQogICAgICAgICkKICAgICkKfQoKZnVuIEZyYWdtZW50LnNob3dDb21wb3NlVGV4dEZvcm1EaWFsb2dXaXRoQ2hlY2tzKAogICAgdGl0bGU6IENoYXJTZXF1ZW5jZSwKICAgIGxhYmVsczogTGlzdDxDaGFyU2VxdWVuY2U+LAogICAgaW5pdGlhbFZhbHVlczogTGlzdDxDaGFyU2VxdWVuY2U+LAogICAgcGFzc3dvcmRGaWVsZHM6IFNldDxJbnQ+ID0gZW1wdHlTZXQoKSwKICAgIGNoZWNrYm94TGFiZWxzOiBMaXN0PENoYXJTZXF1ZW5jZT4sCiAgICBjaGVja2VkSW5kaWNlczogU2V0PEludD4sCiAgICBtZXNzYWdlOiBDaGFyU2VxdWVuY2U/ID0gbnVsbCwKICAgIHBvc2l0aXZlVGV4dDogQ2hhclNlcXVlbmNlID0gZ2V0U3RyaW5nKGFuZHJvaWQuUi5zdHJpbmcub2spLAogICAgbmVnYXRpdmVUZXh0OiBDaGFyU2VxdWVuY2UgPSBnZXRTdHJpbmcoYW5kcm9pZC5SLnN0cmluZy5jYW5jZWwpLAogICAgdmFsaWRhdGVJbnB1dDogKChMaXN0PFN0cmluZz4pIC0+IEJvb2xlYW4pPyA9IG51bGwsCiAgICBvblBvc2l0aXZlOiAoTGlzdDxTdHJpbmc+LCBCb29sZWFuQXJyYXkpIC0+IFVuaXQKKSB7CiAgICBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgQ29tcG9zZVRleHRGb3JtRGlhbG9nLmNyZWF0ZVdpdGhDaGVja3MoCiAgICAgICAgICAgIHRpdGxlID0gdGl0bGUudG9TdHJpbmcoKSwKICAgICAgICAgICAgbGFiZWxzID0gbGFiZWxzLm1hcCB7IGl0LnRvU3RyaW5nKCkgfSwKICAgICAgICAgICAgaW5pdGlhbFZhbHVlcyA9IGluaXRpYWxWYWx1ZXMubWFwIHsgaXQudG9TdHJpbmcoKSB9LAogICAgICAgICAgICBwYXNzd29yZEZpZWxkcyA9IHBhc3N3b3JkRmllbGRzLAogICAgICAgICAgICBjaGVja2JveExhYmVscyA9IGNoZWNrYm94TGFiZWxzLm1hcCB7IGl0LnRvU3RyaW5nKCkgfSwKICAgICAgICAgICAgY2hlY2tlZEluZGljZXMgPSBjaGVja2VkSW5kaWNlcywKICAgICAgICAgICAgbWVzc2FnZSA9IG1lc3NhZ2U/LnRvU3RyaW5nKCksCiAgICAgICAgICAgIHBvc2l0aXZlVGV4dCA9IHBvc2l0aXZlVGV4dC50b1N0cmluZygpLAogICAgICAgICAgICBuZWdhdGl2ZVRleHQgPSBuZWdhdGl2ZVRleHQudG9TdHJpbmcoKSwKICAgICAgICAgICAgdmFsaWRhdGVJbnB1dCA9IHZhbGlkYXRlSW5wdXQsCiAgICAgICAgICAgIG9uUG9zaXRpdmUgPSBvblBvc2l0aXZlCiAgICAgICAgKQogICAgKQp9CgpmdW4gRnJhZ21lbnQuc2hvd0NvbXBvc2VOdW1iZXJQaWNrZXJEaWFsb2coCiAgICB0aXRsZTogQ2hhclNlcXVlbmNlLAogICAgdmFsdWU6IEludCwKICAgIG1pblZhbHVlOiBJbnQsCiAgICBtYXhWYWx1ZTogSW50LAogICAgaXNEZWNpbWFsTW9kZTogQm9vbGVhbiA9IGZhbHNlLAogICAgcG9zaXRpdmVUZXh0OiBDaGFyU2VxdWVuY2UgPSBnZXRTdHJpbmcoYW5kcm9pZC5SLnN0cmluZy5vayksCiAgICBuZWdhdGl2ZVRleHQ6IENoYXJTZXF1ZW5jZSA9IGdldFN0cmluZyhhbmRyb2lkLlIuc3RyaW5nLmNhbmNlbCksCiAgICBjdXN0b21UZXh0OiBDaGFyU2VxdWVuY2U/ID0gbnVsbCwKICAgIG9uVmFsdWU6IChJbnQpIC0+IFVuaXQsCiAgICBvbkN1c3RvbTogKCgpIC0+IFVuaXQpPyA9IG51bGwKKSB7CiAgICBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgQ29tcG9zZU51bWJlclBpY2tlckRpYWxvZy5jcmVhdGUoCiAgICAgICAgICAgIHRpdGxlID0gdGl0bGUudG9TdHJpbmcoKSwKICAgICAgICAgICAgdmFsdWUgPSB2YWx1ZSwKICAgICAgICAgICAgbWluVmFsdWUgPSBtaW5WYWx1ZSwKICAgICAgICAgICAgbWF4VmFsdWUgPSBtYXhWYWx1ZSwKICAgICAgICAgICAgaXNEZWNpbWFsTW9kZSA9IGlzRGVjaW1hbE1vZGUsCiAgICAgICAgICAgIHBvc2l0aXZlVGV4dCA9IHBvc2l0aXZlVGV4dC50b1N0cmluZygpLAogICAgICAgICAgICBuZWdhdGl2ZVRleHQgPSBuZWdhdGl2ZVRleHQudG9TdHJpbmcoKSwKICAgICAgICAgICAgY3VzdG9tVGV4dCA9IGN1c3RvbVRleHQ/LnRvU3RyaW5nKCksCiAgICAgICAgICAgIG9uUG9zaXRpdmUgPSBvblZhbHVlLAogICAgICAgICAgICBvbkN1c3RvbSA9IG9uQ3VzdG9tCiAgICAgICAgKQogICAgKQp9CgpmdW4gQXBwQ29tcGF0QWN0aXZpdHkuc2hvd0NvbXBvc2VDb25maXJtRGlhbG9nKAogICAgdGl0bGU6IENoYXJTZXF1ZW5jZSwKICAgIG1lc3NhZ2U6IENoYXJTZXF1ZW5jZT8gPSBudWxsLAogICAgcG9zaXRpdmVUZXh0OiBDaGFyU2VxdWVuY2UgPSBnZXRTdHJpbmcoYW5kcm9pZC5SLnN0cmluZy5vayksCiAgICBuZWdhdGl2ZVRleHQ6IENoYXJTZXF1ZW5jZSA9IGdldFN0cmluZyhhbmRyb2lkLlIuc3RyaW5nLmNhbmNlbCksCiAgICBuZXV0cmFsVGV4dDogQ2hhclNlcXVlbmNlPyA9IG51bGwsCiAgICBkYW5nZXJQb3NpdGl2ZTogQm9vbGVhbiA9IGZhbHNlLAogICAgc2hvd05lZ2F0aXZlOiBCb29sZWFuID0gdHJ1ZSwKICAgIG1lc3NhZ2VJbkNvbnRlbnQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIG9uUG9zaXRpdmU6ICgpIC0+IFVuaXQsCiAgICBvbk5lZ2F0aXZlOiAoKCkgLT4gVW5pdCk/ID0gbnVsbCwKICAgIG9uTmV1dHJhbDogKCgpIC0+IFVuaXQpPyA9IG51bGwsCiAgICBvbkRpc21pc3NBY3Rpb246ICgoKSAtPiBVbml0KT8gPSBudWxsCikgewogICAgc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgIENvbXBvc2VDb25maXJtRGlhbG9nLmNyZWF0ZSgKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZS50b1N0cmluZygpLAogICAgICAgICAgICBtZXNzYWdlID0gbWVzc2FnZT8udG9TdHJpbmcoKSwKICAgICAgICAgICAgcG9zaXRpdmVUZXh0ID0gcG9zaXRpdmVUZXh0LnRvU3RyaW5nKCksCiAgICAgICAgICAgIG5lZ2F0aXZlVGV4dCA9IG5lZ2F0aXZlVGV4dC50b1N0cmluZygpLAogICAgICAgICAgICBuZXV0cmFsVGV4dCA9IG5ldXRyYWxUZXh0Py50b1N0cmluZygpLAogICAgICAgICAgICBkYW5nZXJQb3NpdGl2ZSA9IGRhbmdlclBvc2l0aXZlLAogICAgICAgICAgICBwb3NpdGl2ZVJlcXVpcmVzQ2FsbGJhY2sgPSB0cnVlLAogICAgICAgICAgICBuZWdhdGl2ZVJlcXVpcmVzQ2FsbGJhY2sgPSBmYWxzZSwKICAgICAgICAgICAgbWVzc2FnZUluQ29udGVudCA9IG1lc3NhZ2VJbkNvbnRlbnQsCiAgICAgICAgICAgIHNob3dOZWdhdGl2ZSA9IHNob3dOZWdhdGl2ZSwKICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IG9uUG9zaXRpdmUsCiAgICAgICAgICAgIG9uTmVnYXRpdmUgPSBvbk5lZ2F0aXZlLAogICAgICAgICAgICBvbk5ldXRyYWwgPSBvbk5ldXRyYWwsCiAgICAgICAgICAgIG9uRGlzbWlzc0FjdGlvbiA9IG9uRGlzbWlzc0FjdGlvbgogICAgICAgICkKICAgICkKfQoKZnVuIEFwcENvbXBhdEFjdGl2aXR5LnNob3dDb21wb3NlQWN0aW9uTGlzdERpYWxvZygKICAgIHRpdGxlOiBDaGFyU2VxdWVuY2UsCiAgICBsYWJlbHM6IExpc3Q8Q2hhclNlcXVlbmNlPiwKICAgIG1lc3NhZ2U6IENoYXJTZXF1ZW5jZT8gPSBudWxsLAogICAgZGVzY3JpcHRpb25zOiBMaXN0PENoYXJTZXF1ZW5jZT4gPSBlbXB0eUxpc3QoKSwKICAgIGRhbmdlckluZGljZXM6IFNldDxJbnQ+ID0gZW1wdHlTZXQoKSwKICAgIG5lZ2F0aXZlVGV4dDogQ2hhclNlcXVlbmNlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNhbmNlbCksCiAgICBvblNlbGVjdGVkOiAoSW50KSAtPiBVbml0CikgewogICAgc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgIENvbXBvc2VBY3Rpb25MaXN0RGlhbG9nLmNyZWF0ZSgKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZS50b1N0cmluZygpLAogICAgICAgICAgICBsYWJlbHMgPSBsYWJlbHMubWFwIHsgaXQudG9TdHJpbmcoKSB9LAogICAgICAgICAgICBtZXNzYWdlID0gbWVzc2FnZT8udG9TdHJpbmcoKSwKICAgICAgICAgICAgZGVzY3JpcHRpb25zID0gZGVzY3JpcHRpb25zLm1hcCB7IGl0LnRvU3RyaW5nKCkgfSwKICAgICAgICAgICAgZGFuZ2VySW5kaWNlcyA9IGRhbmdlckluZGljZXMsCiAgICAgICAgICAgIG5lZ2F0aXZlVGV4dCA9IG5lZ2F0aXZlVGV4dC50b1N0cmluZygpLAogICAgICAgICAgICBvblNlbGVjdGVkID0gb25TZWxlY3RlZAogICAgICAgICkKICAgICkKfQoKZnVuIEFwcENvbXBhdEFjdGl2aXR5LnNob3dDb21wb3NlU2luZ2xlQ2hvaWNlRGlhbG9nKAogICAgdGl0bGU6IENoYXJTZXF1ZW5jZSwKICAgIGxhYmVsczogTGlzdDxDaGFyU2VxdWVuY2U+LAogICAgc2VsZWN0ZWRJbmRleDogSW50LAogICAgbWVzc2FnZTogQ2hhclNlcXVlbmNlPyA9IG51bGwsCiAgICBwb3NpdGl2ZVRleHQ6IENoYXJTZXF1ZW5jZSA9IGdldFN0cmluZyhhbmRyb2lkLlIuc3RyaW5nLm9rKSwKICAgIG5lZ2F0aXZlVGV4dDogQ2hhclNlcXVlbmNlID0gZ2V0U3RyaW5nKGFuZHJvaWQuUi5zdHJpbmcuY2FuY2VsKSwKICAgIGFsbG93Tm9TZWxlY3Rpb246IEJvb2xlYW4gPSBmYWxzZSwKICAgIG9uUG9zaXRpdmU6IChJbnQpIC0+IFVuaXQKKSB7CiAgICBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgQ29tcG9zZVNpbmdsZUNob2ljZURpYWxvZy5jcmVhdGUoCiAgICAgICAgICAgIHRpdGxlID0gdGl0bGUudG9TdHJpbmcoKSwKICAgICAgICAgICAgbGFiZWxzID0gbGFiZWxzLm1hcCB7IGl0LnRvU3RyaW5nKCkgfSwKICAgICAgICAgICAgc2VsZWN0ZWRJbmRleCA9IHNlbGVjdGVkSW5kZXgsCiAgICAgICAgICAgIG1lc3NhZ2UgPSBtZXNzYWdlPy50b1N0cmluZygpLAogICAgICAgICAgICBwb3NpdGl2ZVRleHQgPSBwb3NpdGl2ZVRleHQudG9TdHJpbmcoKSwKICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gbmVnYXRpdmVUZXh0LnRvU3RyaW5nKCksCiAgICAgICAgICAgIGFsbG93Tm9TZWxlY3Rpb24gPSBhbGxvd05vU2VsZWN0aW9uLAogICAgICAgICAgICBvblBvc2l0aXZlID0gb25Qb3NpdGl2ZQogICAgICAgICkKICAgICkKfQoKZnVuIEFwcENvbXBhdEFjdGl2aXR5LnNob3dDb21wb3NlQ2hvaWNlTGlzdERpYWxvZygKICAgIHRpdGxlOiBDaGFyU2VxdWVuY2UsCiAgICBsYWJlbHM6IExpc3Q8Q2hhclNlcXVlbmNlPiwKICAgIHNlbGVjdGVkSW5kZXg6IEludCA9IC0xLAogICAgbWVzc2FnZTogQ2hhclNlcXVlbmNlPyA9IG51bGwsCiAgICBkZXNjcmlwdGlvbnM6IExpc3Q8Q2hhclNlcXVlbmNlPiA9IGVtcHR5TGlzdCgpLAogICAgaWNvbk5hbWVzOiBMaXN0PFN0cmluZz4gPSBlbXB0eUxpc3QoKSwKICAgIG5lZ2F0aXZlVGV4dDogQ2hhclNlcXVlbmNlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNhbmNlbCksCiAgICBvblNlbGVjdGVkOiAoSW50KSAtPiBVbml0CikgewogICAgc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgIENvbXBvc2VDaG9pY2VMaXN0RGlhbG9nLmNyZWF0ZSgKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZS50b1N0cmluZygpLAogICAgICAgICAgICBsYWJlbHMgPSBsYWJlbHMubWFwIHsgaXQudG9TdHJpbmcoKSB9LAogICAgICAgICAgICBzZWxlY3RlZEluZGV4ID0gc2VsZWN0ZWRJbmRleCwKICAgICAgICAgICAgbWVzc2FnZSA9IG1lc3NhZ2U/LnRvU3RyaW5nKCksCiAgICAgICAgICAgIGRlc2NyaXB0aW9ucyA9IGRlc2NyaXB0aW9ucy5tYXAgeyBpdC50b1N0cmluZygpIH0sCiAgICAgICAgICAgIGljb25OYW1lcyA9IGljb25OYW1lcywKICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gbmVnYXRpdmVUZXh0LnRvU3RyaW5nKCksCiAgICAgICAgICAgIG9uU2VsZWN0ZWQgPSBvblNlbGVjdGVkCiAgICAgICAgKQogICAgKQp9CgpmdW4gQXBwQ29tcGF0QWN0aXZpdHkuc2hvd0NvbXBvc2VNdWx0aUNob2ljZURpYWxvZygKICAgIHRpdGxlOiBDaGFyU2VxdWVuY2UsCiAgICBsYWJlbHM6IExpc3Q8Q2hhclNlcXVlbmNlPiwKICAgIGNoZWNrZWRJbmRpY2VzOiBTZXQ8SW50PiwKICAgIG1lc3NhZ2U6IENoYXJTZXF1ZW5jZT8gPSBudWxsLAogICAgcG9zaXRpdmVUZXh0OiBDaGFyU2VxdWVuY2UgPSBnZXRTdHJpbmcoYW5kcm9pZC5SLnN0cmluZy5vayksCiAgICBuZWdhdGl2ZVRleHQ6IENoYXJTZXF1ZW5jZSA9IGdldFN0cmluZyhhbmRyb2lkLlIuc3RyaW5nLmNhbmNlbCksCiAgICBvbkl0ZW1DaGVja2VkQ2hhbmdlOiAoKEludCwgQm9vbGVhbikgLT4gVW5pdCk/ID0gbnVsbCwKICAgIG9uRGlzbWlzc0FjdGlvbjogKCgpIC0+IFVuaXQpPyA9IG51bGwsCiAgICBvblBvc2l0aXZlOiAoKEJvb2xlYW5BcnJheSkgLT4gVW5pdCk/ID0gbnVsbAopIHsKICAgIHNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICBDb21wb3NlTXVsdGlDaG9pY2VEaWFsb2cuY3JlYXRlKAogICAgICAgICAgICB0aXRsZSA9IHRpdGxlLnRvU3RyaW5nKCksCiAgICAgICAgICAgIGxhYmVscyA9IGxhYmVscy5tYXAgeyBpdC50b1N0cmluZygpIH0sCiAgICAgICAgICAgIGNoZWNrZWQgPSBCb29sZWFuQXJyYXkobGFiZWxzLnNpemUpIHsgaW5kZXggLT4gaW5kZXggaW4gY2hlY2tlZEluZGljZXMgfSwKICAgICAgICAgICAgbWVzc2FnZSA9IG1lc3NhZ2U/LnRvU3RyaW5nKCksCiAgICAgICAgICAgIHBvc2l0aXZlVGV4dCA9IHBvc2l0aXZlVGV4dC50b1N0cmluZygpLAogICAgICAgICAgICBuZWdhdGl2ZVRleHQgPSBuZWdhdGl2ZVRleHQudG9TdHJpbmcoKSwKICAgICAgICAgICAgb25JdGVtQ2hlY2tlZENoYW5nZSA9IG9uSXRlbUNoZWNrZWRDaGFuZ2UsCiAgICAgICAgICAgIG9uRGlzbWlzc0FjdGlvbiA9IG9uRGlzbWlzc0FjdGlvbiwKICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IG9uUG9zaXRpdmUKICAgICAgICApCiAgICApCn0KCmZ1biBBcHBDb21wYXRBY3Rpdml0eS5zaG93Q29tcG9zZVRleHRJbnB1dERpYWxvZygKICAgIHRpdGxlOiBDaGFyU2VxdWVuY2UsCiAgICBoaW50OiBDaGFyU2VxdWVuY2UgPSAiIiwKICAgIGluaXRpYWxWYWx1ZTogQ2hhclNlcXVlbmNlID0gIiIsCiAgICBtZXNzYWdlOiBDaGFyU2VxdWVuY2U/ID0gbnVsbCwKICAgIHJlYWRPbmx5OiBCb29sZWFuID0gZmFsc2UsCiAgICBwb3NpdGl2ZVRleHQ6IENoYXJTZXF1ZW5jZSA9IGdldFN0cmluZyhhbmRyb2lkLlIuc3RyaW5nLm9rKSwKICAgIG5lZ2F0aXZlVGV4dDogQ2hhclNlcXVlbmNlID0gZ2V0U3RyaW5nKGFuZHJvaWQuUi5zdHJpbmcuY2FuY2VsKSwKICAgIG5ldXRyYWxUZXh0OiBDaGFyU2VxdWVuY2U/ID0gbnVsbCwKICAgIG1pbkxpbmVzOiBJbnQgPSBpZiAocmVhZE9ubHkpIDIgZWxzZSAxLAogICAgbWF4TGluZXM6IEludCA9IGlmIChyZWFkT25seSkgNiBlbHNlIDQsCiAgICB2YWxpZGF0ZUlucHV0OiAoKFN0cmluZykgLT4gQm9vbGVhbik/ID0gbnVsbCwKICAgIG9uUG9zaXRpdmU6IChTdHJpbmcpIC0+IFVuaXQsCiAgICBvbk5ldXRyYWw6ICgoKSAtPiBVbml0KT8gPSBudWxsCikgewogICAgc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgIENvbXBvc2VUZXh0SW5wdXREaWFsb2cuY3JlYXRlKAogICAgICAgICAgICB0aXRsZSA9IHRpdGxlLnRvU3RyaW5nKCksCiAgICAgICAgICAgIGhpbnQgPSBoaW50LnRvU3RyaW5nKCksCiAgICAgICAgICAgIGluaXRpYWxWYWx1ZSA9IGluaXRpYWxWYWx1ZS50b1N0cmluZygpLAogICAgICAgICAgICBtZXNzYWdlID0gbWVzc2FnZT8udG9TdHJpbmcoKSwKICAgICAgICAgICAgcmVhZE9ubHkgPSByZWFkT25seSwKICAgICAgICAgICAgcG9zaXRpdmVUZXh0ID0gcG9zaXRpdmVUZXh0LnRvU3RyaW5nKCksCiAgICAgICAgICAgIG5lZ2F0aXZlVGV4dCA9IG5lZ2F0aXZlVGV4dC50b1N0cmluZygpLAogICAgICAgICAgICBuZXV0cmFsVGV4dCA9IG5ldXRyYWxUZXh0Py50b1N0cmluZygpLAogICAgICAgICAgICBtaW5MaW5lcyA9IG1pbkxpbmVzLAogICAgICAgICAgICBtYXhMaW5lcyA9IG1heExpbmVzLAogICAgICAgICAgICB2YWxpZGF0ZUlucHV0ID0gdmFsaWRhdGVJbnB1dCwKICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IG9uUG9zaXRpdmUsCiAgICAgICAgICAgIG9uTmV1dHJhbCA9IG9uTmV1dHJhbAogICAgICAgICkKICAgICkKfQoKZnVuIEFwcENvbXBhdEFjdGl2aXR5LnNob3dDb21wb3NlU3VnZ2VzdGlvblRleHRJbnB1dERpYWxvZygKICAgIHRpdGxlOiBDaGFyU2VxdWVuY2UsCiAgICBoaW50OiBDaGFyU2VxdWVuY2UgPSAiIiwKICAgIGluaXRpYWxWYWx1ZTogQ2hhclNlcXVlbmNlID0gIiIsCiAgICBzdWdnZXN0aW9uczogTGlzdDxDaGFyU2VxdWVuY2U+ID0gZW1wdHlMaXN0KCksCiAgICBtZXNzYWdlOiBDaGFyU2VxdWVuY2U/ID0gbnVsbCwKICAgIGRlbGV0YWJsZTogQm9vbGVhbiA9IGZhbHNlLAogICAgcG9zaXRpdmVUZXh0OiBDaGFyU2VxdWVuY2UgPSBnZXRTdHJpbmcoYW5kcm9pZC5SLnN0cmluZy5vayksCiAgICBuZWdhdGl2ZVRleHQ6IENoYXJTZXF1ZW5jZSA9IGdldFN0cmluZyhhbmRyb2lkLlIuc3RyaW5nLmNhbmNlbCksCiAgICBuZXV0cmFsVGV4dDogQ2hhclNlcXVlbmNlPyA9IG51bGwsCiAgICB2YWxpZGF0ZUlucHV0OiAoKFN0cmluZykgLT4gQm9vbGVhbik/ID0gbnVsbCwKICAgIG9uUG9zaXRpdmU6IChTdHJpbmcpIC0+IFVuaXQsCiAgICBvbk5ldXRyYWw6ICgoKSAtPiBVbml0KT8gPSBudWxsLAogICAgb25TdWdnZXN0aW9uRGVsZXRlZDogKChTdHJpbmcpIC0+IFVuaXQpPyA9IG51bGwKKSB7CiAgICBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgQ29tcG9zZVN1Z2dlc3Rpb25UZXh0SW5wdXREaWFsb2cuY3JlYXRlKAogICAgICAgICAgICB0aXRsZSA9IHRpdGxlLnRvU3RyaW5nKCksCiAgICAgICAgICAgIGhpbnQgPSBoaW50LnRvU3RyaW5nKCksCiAgICAgICAgICAgIGluaXRpYWxWYWx1ZSA9IGluaXRpYWxWYWx1ZS50b1N0cmluZygpLAogICAgICAgICAgICBzdWdnZXN0aW9ucyA9IHN1Z2dlc3Rpb25zLm1hcCB7IGl0LnRvU3RyaW5nKCkgfSwKICAgICAgICAgICAgbWVzc2FnZSA9IG1lc3NhZ2U/LnRvU3RyaW5nKCksCiAgICAgICAgICAgIGRlbGV0YWJsZSA9IGRlbGV0YWJsZSwKICAgICAgICAgICAgcG9zaXRpdmVUZXh0ID0gcG9zaXRpdmVUZXh0LnRvU3RyaW5nKCksCiAgICAgICAgICAgIG5lZ2F0aXZlVGV4dCA9IG5lZ2F0aXZlVGV4dC50b1N0cmluZygpLAogICAgICAgICAgICBuZXV0cmFsVGV4dCA9IG5ldXRyYWxUZXh0Py50b1N0cmluZygpLAogICAgICAgICAgICB2YWxpZGF0ZUlucHV0ID0gdmFsaWRhdGVJbnB1dCwKICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IG9uUG9zaXRpdmUsCiAgICAgICAgICAgIG9uTmV1dHJhbCA9IG9uTmV1dHJhbCwKICAgICAgICAgICAgb25TdWdnZXN0aW9uRGVsZXRlZCA9IG9uU3VnZ2VzdGlvbkRlbGV0ZWQKICAgICAgICApCiAgICApCn0KCmZ1biBBcHBDb21wYXRBY3Rpdml0eS5zaG93Q29tcG9zZVRleHRGb3JtRGlhbG9nKAogICAgdGl0bGU6IENoYXJTZXF1ZW5jZSwKICAgIGxhYmVsczogTGlzdDxDaGFyU2VxdWVuY2U+LAogICAgaW5pdGlhbFZhbHVlczogTGlzdDxDaGFyU2VxdWVuY2U+LAogICAgcGFzc3dvcmRGaWVsZHM6IFNldDxJbnQ+ID0gZW1wdHlTZXQoKSwKICAgIG1lc3NhZ2U6IENoYXJTZXF1ZW5jZT8gPSBudWxsLAogICAgcG9zaXRpdmVUZXh0OiBDaGFyU2VxdWVuY2UgPSBnZXRTdHJpbmcoYW5kcm9pZC5SLnN0cmluZy5vayksCiAgICBuZWdhdGl2ZVRleHQ6IENoYXJTZXF1ZW5jZSA9IGdldFN0cmluZyhhbmRyb2lkLlIuc3RyaW5nLmNhbmNlbCksCiAgICB2YWxpZGF0ZUlucHV0OiAoKExpc3Q8U3RyaW5nPikgLT4gQm9vbGVhbik/ID0gbnVsbCwKICAgIG9uUG9zaXRpdmU6IChMaXN0PFN0cmluZz4pIC0+IFVuaXQKKSB7CiAgICBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgQ29tcG9zZVRleHRGb3JtRGlhbG9nLmNyZWF0ZSgKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZS50b1N0cmluZygpLAogICAgICAgICAgICBsYWJlbHMgPSBsYWJlbHMubWFwIHsgaXQudG9TdHJpbmcoKSB9LAogICAgICAgICAgICBpbml0aWFsVmFsdWVzID0gaW5pdGlhbFZhbHVlcy5tYXAgeyBpdC50b1N0cmluZygpIH0sCiAgICAgICAgICAgIHBhc3N3b3JkRmllbGRzID0gcGFzc3dvcmRGaWVsZHMsCiAgICAgICAgICAgIG1lc3NhZ2UgPSBtZXNzYWdlPy50b1N0cmluZygpLAogICAgICAgICAgICBwb3NpdGl2ZVRleHQgPSBwb3NpdGl2ZVRleHQudG9TdHJpbmcoKSwKICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gbmVnYXRpdmVUZXh0LnRvU3RyaW5nKCksCiAgICAgICAgICAgIHZhbGlkYXRlSW5wdXQgPSB2YWxpZGF0ZUlucHV0LAogICAgICAgICAgICBvblBvc2l0aXZlID0gb25Qb3NpdGl2ZQogICAgICAgICkKICAgICkKfQoKZnVuIEFwcENvbXBhdEFjdGl2aXR5LnNob3dDb21wb3NlVGV4dEZvcm1EaWFsb2dXaXRoQ2hlY2tzKAogICAgdGl0bGU6IENoYXJTZXF1ZW5jZSwKICAgIGxhYmVsczogTGlzdDxDaGFyU2VxdWVuY2U+LAogICAgaW5pdGlhbFZhbHVlczogTGlzdDxDaGFyU2VxdWVuY2U+LAogICAgcGFzc3dvcmRGaWVsZHM6IFNldDxJbnQ+ID0gZW1wdHlTZXQoKSwKICAgIGNoZWNrYm94TGFiZWxzOiBMaXN0PENoYXJTZXF1ZW5jZT4sCiAgICBjaGVja2VkSW5kaWNlczogU2V0PEludD4sCiAgICBtZXNzYWdlOiBDaGFyU2VxdWVuY2U/ID0gbnVsbCwKICAgIHBvc2l0aXZlVGV4dDogQ2hhclNlcXVlbmNlID0gZ2V0U3RyaW5nKGFuZHJvaWQuUi5zdHJpbmcub2spLAogICAgbmVnYXRpdmVUZXh0OiBDaGFyU2VxdWVuY2UgPSBnZXRTdHJpbmcoYW5kcm9pZC5SLnN0cmluZy5jYW5jZWwpLAogICAgdmFsaWRhdGVJbnB1dDogKChMaXN0PFN0cmluZz4pIC0+IEJvb2xlYW4pPyA9IG51bGwsCiAgICBvblBvc2l0aXZlOiAoTGlzdDxTdHJpbmc+LCBCb29sZWFuQXJyYXkpIC0+IFVuaXQKKSB7CiAgICBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgQ29tcG9zZVRleHRGb3JtRGlhbG9nLmNyZWF0ZVdpdGhDaGVja3MoCiAgICAgICAgICAgIHRpdGxlID0gdGl0bGUudG9TdHJpbmcoKSwKICAgICAgICAgICAgbGFiZWxzID0gbGFiZWxzLm1hcCB7IGl0LnRvU3RyaW5nKCkgfSwKICAgICAgICAgICAgaW5pdGlhbFZhbHVlcyA9IGluaXRpYWxWYWx1ZXMubWFwIHsgaXQudG9TdHJpbmcoKSB9LAogICAgICAgICAgICBwYXNzd29yZEZpZWxkcyA9IHBhc3N3b3JkRmllbGRzLAogICAgICAgICAgICBjaGVja2JveExhYmVscyA9IGNoZWNrYm94TGFiZWxzLm1hcCB7IGl0LnRvU3RyaW5nKCkgfSwKICAgICAgICAgICAgY2hlY2tlZEluZGljZXMgPSBjaGVja2VkSW5kaWNlcywKICAgICAgICAgICAgbWVzc2FnZSA9IG1lc3NhZ2U/LnRvU3RyaW5nKCksCiAgICAgICAgICAgIHBvc2l0aXZlVGV4dCA9IHBvc2l0aXZlVGV4dC50b1N0cmluZygpLAogICAgICAgICAgICBuZWdhdGl2ZVRleHQgPSBuZWdhdGl2ZVRleHQudG9TdHJpbmcoKSwKICAgICAgICAgICAgdmFsaWRhdGVJbnB1dCA9IHZhbGlkYXRlSW5wdXQsCiAgICAgICAgICAgIG9uUG9zaXRpdmUgPSBvblBvc2l0aXZlCiAgICAgICAgKQogICAgKQp9CgpmdW4gQXBwQ29tcGF0QWN0aXZpdHkuc2hvd0NvbXBvc2VOdW1iZXJQaWNrZXJEaWFsb2coCiAgICB0aXRsZTogQ2hhclNlcXVlbmNlLAogICAgdmFsdWU6IEludCwKICAgIG1pblZhbHVlOiBJbnQsCiAgICBtYXhWYWx1ZTogSW50LAogICAgaXNEZWNpbWFsTW9kZTogQm9vbGVhbiA9IGZhbHNlLAogICAgcG9zaXRpdmVUZXh0OiBDaGFyU2VxdWVuY2UgPSBnZXRTdHJpbmcoYW5kcm9pZC5SLnN0cmluZy5vayksCiAgICBuZWdhdGl2ZVRleHQ6IENoYXJTZXF1ZW5jZSA9IGdldFN0cmluZyhhbmRyb2lkLlIuc3RyaW5nLmNhbmNlbCksCiAgICBjdXN0b21UZXh0OiBDaGFyU2VxdWVuY2U/ID0gbnVsbCwKICAgIG9uVmFsdWU6IChJbnQpIC0+IFVuaXQsCiAgICBvbkN1c3RvbTogKCgpIC0+IFVuaXQpPyA9IG51bGwKKSB7CiAgICBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgQ29tcG9zZU51bWJlclBpY2tlckRpYWxvZy5jcmVhdGUoCiAgICAgICAgICAgIHRpdGxlID0gdGl0bGUudG9TdHJpbmcoKSwKICAgICAgICAgICAgdmFsdWUgPSB2YWx1ZSwKICAgICAgICAgICAgbWluVmFsdWUgPSBtaW5WYWx1ZSwKICAgICAgICAgICAgbWF4VmFsdWUgPSBtYXhWYWx1ZSwKICAgICAgICAgICAgaXNEZWNpbWFsTW9kZSA9IGlzRGVjaW1hbE1vZGUsCiAgICAgICAgICAgIHBvc2l0aXZlVGV4dCA9IHBvc2l0aXZlVGV4dC50b1N0cmluZygpLAogICAgICAgICAgICBuZWdhdGl2ZVRleHQgPSBuZWdhdGl2ZVRleHQudG9TdHJpbmcoKSwKICAgICAgICAgICAgY3VzdG9tVGV4dCA9IGN1c3RvbVRleHQ/LnRvU3RyaW5nKCksCiAgICAgICAgICAgIG9uUG9zaXRpdmUgPSBvblZhbHVlLAogICAgICAgICAgICBvbkN1c3RvbSA9IG9uQ3VzdG9tCiAgICAgICAgKQogICAgKQp9Cgpwcml2YXRlIHRhaWxyZWMgZnVuIENvbnRleHQuZmluZEFwcENvbXBhdEFjdGl2aXR5KCk6IEFwcENvbXBhdEFjdGl2aXR5PyB7CiAgICByZXR1cm4gd2hlbiAodGhpcykgewogICAgICAgIGlzIEFwcENvbXBhdEFjdGl2aXR5IC0+IHRoaXMKICAgICAgICBpcyBhbmRyb2lkeC5hcHBjb21wYXQudmlldy5Db250ZXh0VGhlbWVXcmFwcGVyIC0+IGJhc2VDb250ZXh0LmZpbmRBcHBDb21wYXRBY3Rpdml0eSgpCiAgICAgICAgaXMgYW5kcm9pZC52aWV3LkNvbnRleHRUaGVtZVdyYXBwZXIgLT4gYmFzZUNvbnRleHQuZmluZEFwcENvbXBhdEFjdGl2aXR5KCkKICAgICAgICBpcyBDb250ZXh0V3JhcHBlciAtPiBiYXNlQ29udGV4dC5maW5kQXBwQ29tcGF0QWN0aXZpdHkoKQogICAgICAgIGVsc2UgLT4gbnVsbAogICAgfQp9Cg==
+package io.legado.app.ui.widget.compose
+
+import android.content.Context
+import android.content.ContextWrapper
+import androidx.appcompat.app.AppCompatActivity
+import androidx.fragment.app.Fragment
+import io.legado.app.R
+import io.legado.app.utils.showDialogFragment
+
+fun Fragment.showComposeConfirmDialog(
+    title: CharSequence,
+    message: CharSequence? = null,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    neutralText: CharSequence? = null,
+    dangerPositive: Boolean = false,
+    showNegative: Boolean = true,
+    messageInContent: Boolean = false,
+    onPositive: () -> Unit,
+    onNegative: (() -> Unit)? = null,
+    onNeutral: (() -> Unit)? = null,
+    onDismissAction: (() -> Unit)? = null
+) {
+    showDialogFragment(
+        ComposeConfirmDialog.create(
+            title = title.toString(),
+            message = message?.toString(),
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            neutralText = neutralText?.toString(),
+            dangerPositive = dangerPositive,
+            positiveRequiresCallback = true,
+            negativeRequiresCallback = false,
+            messageInContent = messageInContent,
+            showNegative = showNegative,
+            onPositive = onPositive,
+            onNegative = onNegative,
+            onNeutral = onNeutral,
+            onDismissAction = onDismissAction
+        )
+    )
+}
+
+fun Fragment.showComposeActionListDialog(
+    title: CharSequence,
+    labels: List<CharSequence>,
+    message: CharSequence? = null,
+    descriptions: List<CharSequence> = emptyList(),
+    dangerIndices: Set<Int> = emptySet(),
+    negativeText: CharSequence = getString(R.string.cancel),
+    onSelected: (Int) -> Unit
+) {
+    showDialogFragment(
+        ComposeActionListDialog.create(
+            title = title.toString(),
+            labels = labels.map { it.toString() },
+            message = message?.toString(),
+            descriptions = descriptions.map { it.toString() },
+            dangerIndices = dangerIndices,
+            negativeText = negativeText.toString(),
+            onSelected = onSelected
+        )
+    )
+}
+
+fun Fragment.showComposeSingleChoiceDialog(
+    title: CharSequence,
+    labels: List<CharSequence>,
+    selectedIndex: Int,
+    message: CharSequence? = null,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    allowNoSelection: Boolean = false,
+    onPositive: (Int) -> Unit
+) {
+    showDialogFragment(
+        ComposeSingleChoiceDialog.create(
+            title = title.toString(),
+            labels = labels.map { it.toString() },
+            selectedIndex = selectedIndex,
+            message = message?.toString(),
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            allowNoSelection = allowNoSelection,
+            onPositive = onPositive
+        )
+    )
+}
+
+fun Fragment.showComposeChoiceListDialog(
+    title: CharSequence,
+    labels: List<CharSequence>,
+    selectedIndex: Int = -1,
+    message: CharSequence? = null,
+    descriptions: List<CharSequence> = emptyList(),
+    iconNames: List<String> = emptyList(),
+    negativeText: CharSequence = getString(R.string.cancel),
+    onSelected: (Int) -> Unit
+) {
+    showDialogFragment(
+        ComposeChoiceListDialog.create(
+            title = title.toString(),
+            labels = labels.map { it.toString() },
+            selectedIndex = selectedIndex,
+            message = message?.toString(),
+            descriptions = descriptions.map { it.toString() },
+            iconNames = iconNames,
+            negativeText = negativeText.toString(),
+            onSelected = onSelected
+        )
+    )
+}
+
+fun Context.showComposeChoiceListDialog(
+    title: CharSequence,
+    labels: List<CharSequence>,
+    selectedIndex: Int = -1,
+    message: CharSequence? = null,
+    descriptions: List<CharSequence> = emptyList(),
+    iconNames: List<String> = emptyList(),
+    negativeText: CharSequence = getString(R.string.cancel),
+    onSelected: (Int) -> Unit
+) {
+    findAppCompatActivity()?.showComposeChoiceListDialog(
+        title = title,
+        labels = labels,
+        selectedIndex = selectedIndex,
+        message = message,
+        descriptions = descriptions,
+        iconNames = iconNames,
+        negativeText = negativeText,
+        onSelected = onSelected
+    )
+}
+
+fun Fragment.showComposeMultiChoiceDialog(
+    title: CharSequence,
+    labels: List<CharSequence>,
+    checkedIndices: Set<Int>,
+    message: CharSequence? = null,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    onItemCheckedChange: ((Int, Boolean) -> Unit)? = null,
+    onDismissAction: (() -> Unit)? = null,
+    onPositive: ((BooleanArray) -> Unit)? = null
+) {
+    showDialogFragment(
+        ComposeMultiChoiceDialog.create(
+            title = title.toString(),
+            labels = labels.map { it.toString() },
+            checked = BooleanArray(labels.size) { index -> index in checkedIndices },
+            message = message?.toString(),
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            onItemCheckedChange = onItemCheckedChange,
+            onDismissAction = onDismissAction,
+            onPositive = onPositive
+        )
+    )
+}
+
+fun Fragment.showComposeTextInputDialog(
+    title: CharSequence,
+    hint: CharSequence = "",
+    initialValue: CharSequence = "",
+    message: CharSequence? = null,
+    readOnly: Boolean = false,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    neutralText: CharSequence? = null,
+    minLines: Int = if (readOnly) 2 else 1,
+    maxLines: Int = if (readOnly) 6 else 4,
+    validateInput: ((String) -> Boolean)? = null,
+    onPositive: (String) -> Unit,
+    onNeutral: (() -> Unit)? = null
+) {
+    showDialogFragment(
+        ComposeTextInputDialog.create(
+            title = title.toString(),
+            hint = hint.toString(),
+            initialValue = initialValue.toString(),
+            message = message?.toString(),
+            readOnly = readOnly,
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            neutralText = neutralText?.toString(),
+            minLines = minLines,
+            maxLines = maxLines,
+            validateInput = validateInput,
+            onPositive = onPositive,
+            onNeutral = onNeutral
+        )
+    )
+}
+
+fun Fragment.showComposeTextFormDialog(
+    title: CharSequence,
+    labels: List<CharSequence>,
+    initialValues: List<CharSequence>,
+    passwordFields: Set<Int> = emptySet(),
+    message: CharSequence? = null,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    validateInput: ((List<String>) -> Boolean)? = null,
+    onPositive: (List<String>) -> Unit
+) {
+    showDialogFragment(
+        ComposeTextFormDialog.create(
+            title = title.toString(),
+            labels = labels.map { it.toString() },
+            initialValues = initialValues.map { it.toString() },
+            passwordFields = passwordFields,
+            message = message?.toString(),
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            validateInput = validateInput,
+            onPositive = onPositive
+        )
+    )
+}
+
+fun Fragment.showComposeTextFormDialogWithChecks(
+    title: CharSequence,
+    labels: List<CharSequence>,
+    initialValues: List<CharSequence>,
+    passwordFields: Set<Int> = emptySet(),
+    checkboxLabels: List<CharSequence>,
+    checkedIndices: Set<Int>,
+    message: CharSequence? = null,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    validateInput: ((List<String>) -> Boolean)? = null,
+    onPositive: (List<String>, BooleanArray) -> Unit
+) {
+    showDialogFragment(
+        ComposeTextFormDialog.createWithChecks(
+            title = title.toString(),
+            labels = labels.map { it.toString() },
+            initialValues = initialValues.map { it.toString() },
+            passwordFields = passwordFields,
+            checkboxLabels = checkboxLabels.map { it.toString() },
+            checkedIndices = checkedIndices,
+            message = message?.toString(),
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            validateInput = validateInput,
+            onPositive = onPositive
+        )
+    )
+}
+
+fun Fragment.showComposeNumberPickerDialog(
+    title: CharSequence,
+    value: Int,
+    minValue: Int,
+    maxValue: Int,
+    isDecimalMode: Boolean = false,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    customText: CharSequence? = null,
+    onValue: (Int) -> Unit,
+    onCustom: (() -> Unit)? = null
+) {
+    showDialogFragment(
+        ComposeNumberPickerDialog.create(
+            title = title.toString(),
+            value = value,
+            minValue = minValue,
+            maxValue = maxValue,
+            isDecimalMode = isDecimalMode,
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            customText = customText?.toString(),
+            onPositive = onValue,
+            onCustom = onCustom
+        )
+    )
+}
+
+fun AppCompatActivity.showComposeConfirmDialog(
+    title: CharSequence,
+    message: CharSequence? = null,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    neutralText: CharSequence? = null,
+    dangerPositive: Boolean = false,
+    showNegative: Boolean = true,
+    messageInContent: Boolean = false,
+    onPositive: () -> Unit,
+    onNegative: (() -> Unit)? = null,
+    onNeutral: (() -> Unit)? = null,
+    onDismissAction: (() -> Unit)? = null
+) {
+    showDialogFragment(
+        ComposeConfirmDialog.create(
+            title = title.toString(),
+            message = message?.toString(),
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            neutralText = neutralText?.toString(),
+            dangerPositive = dangerPositive,
+            positiveRequiresCallback = true,
+            negativeRequiresCallback = false,
+            messageInContent = messageInContent,
+            showNegative = showNegative,
+            onPositive = onPositive,
+            onNegative = onNegative,
+            onNeutral = onNeutral,
+            onDismissAction = onDismissAction
+        )
+    )
+}
+
+fun AppCompatActivity.showComposeActionListDialog(
+    title: CharSequence,
+    labels: List<CharSequence>,
+    message: CharSequence? = null,
+    descriptions: List<CharSequence> = emptyList(),
+    dangerIndices: Set<Int> = emptySet(),
+    negativeText: CharSequence = getString(R.string.cancel),
+    onSelected: (Int) -> Unit
+) {
+    showDialogFragment(
+        ComposeActionListDialog.create(
+            title = title.toString(),
+            labels = labels.map { it.toString() },
+            message = message?.toString(),
+            descriptions = descriptions.map { it.toString() },
+            dangerIndices = dangerIndices,
+            negativeText = negativeText.toString(),
+            onSelected = onSelected
+        )
+    )
+}
+
+fun AppCompatActivity.showComposeSingleChoiceDialog(
+    title: CharSequence,
+    labels: List<CharSequence>,
+    selectedIndex: Int,
+    message: CharSequence? = null,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    allowNoSelection: Boolean = false,
+    onPositive: (Int) -> Unit
+) {
+    showDialogFragment(
+        ComposeSingleChoiceDialog.create(
+            title = title.toString(),
+            labels = labels.map { it.toString() },
+            selectedIndex = selectedIndex,
+            message = message?.toString(),
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            allowNoSelection = allowNoSelection,
+            onPositive = onPositive
+        )
+    )
+}
+
+fun AppCompatActivity.showComposeChoiceListDialog(
+    title: CharSequence,
+    labels: List<CharSequence>,
+    selectedIndex: Int = -1,
+    message: CharSequence? = null,
+    descriptions: List<CharSequence> = emptyList(),
+    iconNames: List<String> = emptyList(),
+    negativeText: CharSequence = getString(R.string.cancel),
+    onSelected: (Int) -> Unit
+) {
+    showDialogFragment(
+        ComposeChoiceListDialog.create(
+            title = title.toString(),
+            labels = labels.map { it.toString() },
+            selectedIndex = selectedIndex,
+            message = message?.toString(),
+            descriptions = descriptions.map { it.toString() },
+            iconNames = iconNames,
+            negativeText = negativeText.toString(),
+            onSelected = onSelected
+        )
+    )
+}
+
+fun AppCompatActivity.showComposeMultiChoiceDialog(
+    title: CharSequence,
+    labels: List<CharSequence>,
+    checkedIndices: Set<Int>,
+    message: CharSequence? = null,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    onItemCheckedChange: ((Int, Boolean) -> Unit)? = null,
+    onDismissAction: (() -> Unit)? = null,
+    onPositive: ((BooleanArray) -> Unit)? = null
+) {
+    showDialogFragment(
+        ComposeMultiChoiceDialog.create(
+            title = title.toString(),
+            labels = labels.map { it.toString() },
+            checked = BooleanArray(labels.size) { index -> index in checkedIndices },
+            message = message?.toString(),
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            onItemCheckedChange = onItemCheckedChange,
+            onDismissAction = onDismissAction,
+            onPositive = onPositive
+        )
+    )
+}
+
+fun AppCompatActivity.showComposeTextInputDialog(
+    title: CharSequence,
+    hint: CharSequence = "",
+    initialValue: CharSequence = "",
+    message: CharSequence? = null,
+    readOnly: Boolean = false,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    neutralText: CharSequence? = null,
+    minLines: Int = if (readOnly) 2 else 1,
+    maxLines: Int = if (readOnly) 6 else 4,
+    validateInput: ((String) -> Boolean)? = null,
+    onPositive: (String) -> Unit,
+    onNeutral: (() -> Unit)? = null
+) {
+    showDialogFragment(
+        ComposeTextInputDialog.create(
+            title = title.toString(),
+            hint = hint.toString(),
+            initialValue = initialValue.toString(),
+            message = message?.toString(),
+            readOnly = readOnly,
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            neutralText = neutralText?.toString(),
+            minLines = minLines,
+            maxLines = maxLines,
+            validateInput = validateInput,
+            onPositive = onPositive,
+            onNeutral = onNeutral
+        )
+    )
+}
+
+fun AppCompatActivity.showComposeSuggestionTextInputDialog(
+    title: CharSequence,
+    hint: CharSequence = "",
+    initialValue: CharSequence = "",
+    suggestions: List<CharSequence> = emptyList(),
+    message: CharSequence? = null,
+    deletable: Boolean = false,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    neutralText: CharSequence? = null,
+    validateInput: ((String) -> Boolean)? = null,
+    onPositive: (String) -> Unit,
+    onNeutral: (() -> Unit)? = null,
+    onSuggestionDeleted: ((String) -> Unit)? = null
+) {
+    showDialogFragment(
+        ComposeSuggestionTextInputDialog.create(
+            title = title.toString(),
+            hint = hint.toString(),
+            initialValue = initialValue.toString(),
+            suggestions = suggestions.map { it.toString() },
+            message = message?.toString(),
+            deletable = deletable,
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            neutralText = neutralText?.toString(),
+            validateInput = validateInput,
+            onPositive = onPositive,
+            onNeutral = onNeutral,
+            onSuggestionDeleted = onSuggestionDeleted
+        )
+    )
+}
+
+fun AppCompatActivity.showComposeTextFormDialog(
+    title: CharSequence,
+    labels: List<CharSequence>,
+    initialValues: List<CharSequence>,
+    passwordFields: Set<Int> = emptySet(),
+    message: CharSequence? = null,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    validateInput: ((List<String>) -> Boolean)? = null,
+    onPositive: (List<String>) -> Unit
+) {
+    showDialogFragment(
+        ComposeTextFormDialog.create(
+            title = title.toString(),
+            labels = labels.map { it.toString() },
+            initialValues = initialValues.map { it.toString() },
+            passwordFields = passwordFields,
+            message = message?.toString(),
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            validateInput = validateInput,
+            onPositive = onPositive
+        )
+    )
+}
+
+fun AppCompatActivity.showComposeTextFormDialogWithChecks(
+    title: CharSequence,
+    labels: List<CharSequence>,
+    initialValues: List<CharSequence>,
+    passwordFields: Set<Int> = emptySet(),
+    checkboxLabels: List<CharSequence>,
+    checkedIndices: Set<Int>,
+    message: CharSequence? = null,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    validateInput: ((List<String>) -> Boolean)? = null,
+    onPositive: (List<String>, BooleanArray) -> Unit
+) {
+    showDialogFragment(
+        ComposeTextFormDialog.createWithChecks(
+            title = title.toString(),
+            labels = labels.map { it.toString() },
+            initialValues = initialValues.map { it.toString() },
+            passwordFields = passwordFields,
+            checkboxLabels = checkboxLabels.map { it.toString() },
+            checkedIndices = checkedIndices,
+            message = message?.toString(),
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            validateInput = validateInput,
+            onPositive = onPositive
+        )
+    )
+}
+
+fun AppCompatActivity.showComposeNumberPickerDialog(
+    title: CharSequence,
+    value: Int,
+    minValue: Int,
+    maxValue: Int,
+    isDecimalMode: Boolean = false,
+    positiveText: CharSequence = getString(android.R.string.ok),
+    negativeText: CharSequence = getString(android.R.string.cancel),
+    customText: CharSequence? = null,
+    onValue: (Int) -> Unit,
+    onCustom: (() -> Unit)? = null
+) {
+    showDialogFragment(
+        ComposeNumberPickerDialog.create(
+            title = title.toString(),
+            value = value,
+            minValue = minValue,
+            maxValue = maxValue,
+            isDecimalMode = isDecimalMode,
+            positiveText = positiveText.toString(),
+            negativeText = negativeText.toString(),
+            customText = customText?.toString(),
+            onPositive = onValue,
+            onCustom = onCustom
+        )
+    )
+}
+
+private tailrec fun Context.findAppCompatActivity(): AppCompatActivity? {
+    return when (this) {
+        is AppCompatActivity -> this
+        is androidx.appcompat.view.ContextThemeWrapper -> baseContext.findAppCompatActivity()
+        is android.view.ContextThemeWrapper -> baseContext.findAppCompatActivity()
+        is ContextWrapper -> baseContext.findAppCompatActivity()
+        else -> null
+    }
+}

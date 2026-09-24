@@ -1,1 +1,100 @@
-IiIiQnVpbGQgdGhlIHBvcnRhYmxlIExvcmQgb2YgdGhlIE15c3RlcmllcyByZWFkZXIgdGhlbWUgZnJvbSBpdHMgZWRpdGFibGUgc291cmNlcy4iIiIKaW1wb3J0IGJhc2U2NAppbXBvcnQganNvbgppbXBvcnQgaGFzaGxpYgppbXBvcnQgbWF0aApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKaW1wb3J0IHJhbmRvbQppbXBvcnQgcmUKCkhFUkUgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50ClJPT1QgPSBIRVJFLnBhcmVudHNbMV0KU09VUkNFID0gSEVSRSAvICdsb3JkLW9mLW15c3RlcmllcycKCgpkZWYgZGlhbCgpOgogICAgdGlja3MgPSBbXQogICAgZm9yIGluZGV4IGluIHJhbmdlKDYwKToKICAgICAgICBhbmdsZSA9IGluZGV4ICogbWF0aC50YXUgLyA2MAogICAgICAgIGlubmVyID0gOTUgaWYgaW5kZXggJSA1ID09IDAgZWxzZSAxMDEKICAgICAgICB0aWNrcy5hcHBlbmQoZidNezEyMCttYXRoLnNpbihhbmdsZSkqaW5uZXI6LjJmfSB7MTIwLW1hdGguY29zKGFuZ2xlKSppbm5lcjouMmZ9THsxMjArbWF0aC5zaW4oYW5nbGUpKjEwNzouMmZ9IHsxMjAtbWF0aC5jb3MoYW5nbGUpKjEwNzouMmZ9JykKICAgIG51bWVyYWxzID0gJycuam9pbihmJzx0ZXh0IHg9InsxMjArbWF0aC5zaW4oaSptYXRoLnRhdS8xMikqODA6LjJmfSIgeT0iezEyMy1tYXRoLmNvcyhpKm1hdGgudGF1LzEyKSo4MDouMmZ9IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSJjdXJyZW50Q29sb3IiIHN0cm9rZT0ibm9uZSIgZm9udC1mYW1pbHk9Ik15c3RlcmllcyBEaXNwbGF5LHNlcmlmIiBmb250LXNpemU9IjgiPntufTwvdGV4dD4nIGZvciBpLG4gaW4gZW51bWVyYXRlKCgnWElJJywnSScsJ0lJJywnSUlJJywnSVYnLCdWJywnVkknLCdWSUknLCdWSUlJJywnSVgnLCdYJywnWEknKSkpCiAgICByZXR1cm4gJzxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMjQwIDI0MCIgZmlsbD0ibm9uZSI+JyArICcnJwogICAgICA8Y2lyY2xlIGN4PSIxMjAiIGN5PSIxMjAiIHI9IjExMSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iLjYiLz4KICAgICAgPGNpcmNsZSBjeD0iMTIwIiBjeT0iMTIwIiByPSI5MSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iLjciLz4KICAgICAgPGNpcmNsZSBjeD0iMTIwIiBjeT0iMTIwIiByPSI2NSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iLjUiLz4KICAgICAgPHBhdGggZD0iJycnICsgJycuam9pbih0aWNrcykgKyAnJyciIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9Ii45Ii8+CiAgICAgICcnJyArIG51bWVyYWxzICsgJycnPGcgY2xhc3M9ImxtLWRpYWwtcm90b3IiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9Ii43Ij4KICAgICAgICA8cGF0aCBkPSJNMTIwIDU3IDE3NSAxNTFINjVaTTEyMCAxODMgNjUgODloMTEwWiIvPjxjaXJjbGUgY3g9IjEyMCIgY3k9IjEyMCIgcj0iNDgiLz4KICAgICAgICA8cGF0aCBkPSJNMTIwIDcydjEybTAgNzJ2MTJNNzIgMTIwaDEybTcyIDBoMTIiLz4KICAgICAgPC9nPjxwYXRoIGQ9Ik0xMjAgOTF2MjlsMTcgMTIiIHN0cm9rZT0iY3VycmVudENvbG9yIiBzdHJva2Utd2lkdGg9IjIiLz4KICAgICAgPGNpcmNsZSBjeD0iMTIwIiBjeT0iMTIwIiByPSI0IiBmaWxsPSJjdXJyZW50Q29sb3IiLz4KICAgICAgPHBhdGggZD0iTTEyMCA1djEybTAgMjA2djEyTTUgMTIwaDEybTIwNiAwaDEyIiBzdHJva2U9ImN1cnJlbnRDb2xvciIvPgogICAgPC9zdmc+JycnCgoKZGVmIHNreWxpbmUoKToKICAgIHJuZyA9IHJhbmRvbS5SYW5kb20oMTg4NykKICAgIGJ1aWxkaW5ncyA9IFtdCiAgICBmb3IgeCBpbiByYW5nZSgwLCA0MzAsIDIyKToKICAgICAgICB0b3AgPSBybmcucmFuZHJhbmdlKDc5LCAxMjYpCiAgICAgICAgYnVpbGRpbmdzLmFwcGVuZChmJzxwYXRoIGQ9Ik17eH0gMTYwVnt0b3B9bDEwLTkgMTEgOXZ7MTYwLXRvcH1aIiBmaWxsPSJjdXJyZW50Q29sb3IiLz4nKQogICAgICAgIGZvciB5IGluIHJhbmdlKHRvcCArIDEyLCAxNTEsIDE1KToKICAgICAgICAgICAgZm9yIGR4IGluICg1LCAxMyk6CiAgICAgICAgICAgICAgICBpZiBybmcucmFuZG9tKCkgPCAuNjU6CiAgICAgICAgICAgICAgICAgICAgYnVpbGRpbmdzLmFwcGVuZChmJzxyZWN0IHg9Int4K2R4fSIgeT0ie3l9IiB3aWR0aD0iMyIgaGVpZ2h0PSI1IiBmaWxsPSIjYTU4NTY1NTUiLz4nKQogICAgcmV0dXJuICcnJzxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgNDMwIDE2MCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNYXggc2xpY2UiPgogICAgICA8cGF0aCBkPSJNMCAxNTZWMTE5aDI0VjkzaDR2LTloNHY5aDR2MjZoMzRWOTZoMzFWNzhoNXYtOWg0djloNXYxOGgzMnYzNmgyMFY4OWgzNXY0M2gxNVYxMDFoMjF2LTMxaDIwdjYyaDIwdi0yNmgyMXYyN2gzNFY5MWgyMnY0MmgzN3YtMTdoMjZ2NDBaIiBmaWxsPSIjM2MzZDQ1Ii8+CiAgICAgICcnJyArICcnLmpvaW4oYnVpbGRpbmdzKSArICcnJwogICAgICA8cGF0aCBkPSJNMjY1IDE2MFY1OGg0VjQ2aDRWMzVoNFYyMmg0VjExaDN2MTFoNHYxM2g0djExaDR2MTJoNHYxMDJaIiBmaWxsPSJjdXJyZW50Q29sb3IiLz4KICAgICAgPHBhdGggZD0iTTI1NyA2NWg1MXY1aC01MVptNS04aDQxdjVoLTQxWm03IDM1aDI3djNoLTI3WiIgZmlsbD0iIzQ1NTA1YSIvPgogICAgICA8Y2lyY2xlIGN4PSIyODIuNSIgY3k9Ijc3IiByPSI5IiBmaWxsPSIjYzVhNjg0IiBvcGFjaXR5PSIuNSIvPgogICAgICA8Y2lyY2xlIGN4PSIyODIuNSIgY3k9Ijc3IiByPSI3LjQiIGZpbGw9IiMxYzI2MzEiLz48cGF0aCBkPSJNMjgyLjUgNzF2Nmw0IDIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2M1YTY4NCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgICAgIDxwYXRoIGQ9Ik0yNzMgOTloNHY0MWgtNFptMTUgMGg0djQxaC00WiIgZmlsbD0iIzU5NjA2YTY2Ii8+CiAgICAgIDxwYXRoIGQ9Ik02NiAxNjB2LTQxaDN2LTIxaDJ2MjFoM3Y0MW0tOS00MGgxME0xODIgMTYwdi0zNWgzdi0yMGgydjIwaDN2MzUiIGZpbGw9IiMxNjFjMjYiLz4KICAgICAgPHBhdGggZD0iTTY4IDk3Yy04IDAtOCA5IDAgOXM4LTkgMC05bTExOCA3Yy03IDAtNyA4IDAgOHM3LTggMC04IiBmaWxsPSIjYzdhMzc1ODgiLz4KICAgIDwvc3ZnPicnJwoKCmRlZiBtYWluKCk6CiAgICBjb3JuZXIgPSAnPHN2ZyBjbGFzcz0ibG0tY29ybmVyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSI+PHBhdGggZD0iTTEgMjNWMWgyMk01IDE5VjVoMTRNMiAxMmM4IDAgMTAtMiAxMC0xME01IDE1YzcgMCAxMC0zIDEwLTEwIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIuNjUiLz48cGF0aCBkPSJtNiA2IDMgMS0yIDJaIiBmaWxsPSJjdXJyZW50Q29sb3IiLz48Y2lyY2xlIGN4PSIxNyIgY3k9IjE3IiByPSIxIiBmaWxsPSJjdXJyZW50Q29sb3IiLz48L3N2Zz4nCiAgICBkZWNrID0gJzxzcGFuIGNsYXNzPSJsbS1kZWNrLWNhcmQiPjxzcGFuIGNsYXNzPSJsbS10YXJvdC1hcnQiPjwvc3Bhbj48aSBjbGFzcz0ibG0tY2FyZC1tYXJrIj4wPC9pPjwvc3Bhbj4nICogNwogICAgcmVwbGFjZW1lbnRzID0geydmb290ZXInOiAoU09VUkNFIC8gJ2Zvb3Rlci5odG1sJykucmVhZF90ZXh0KGVuY29kaW5nPSd1dGYtOCcpLAogICAgICAgICAgICAgICAgICAgICdkaWFsJzogZGlhbCgpLCAnc2t5bGluZSc6IHNreWxpbmUoKSwgJ2Nvcm5lcnMnOiBjb3JuZXIgKiA0LCAnZGVjayc6IGRlY2t9CiAgICBwYWdlcyA9IHt9CiAgICBmb3IgbmFtZSBpbiAoJ2ZpcnN0JywgJ290aGVyJyk6CiAgICAgICAgdGV4dCA9IChTT1VSQ0UgLyAobmFtZSArICcuaHRtbCcpKS5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0Zi04JykKICAgICAgICBmb3Iga2V5LCB2YWx1ZSBpbiByZXBsYWNlbWVudHMuaXRlbXMoKToKICAgICAgICAgICAgdGV4dCA9IHRleHQucmVwbGFjZSgne3snICsga2V5ICsgJ319JywgdmFsdWUpCiAgICAgICAgcGFnZXNbbmFtZV0gPSB0ZXh0CiAgICB0YXJvdCA9IGpzb24ubG9hZHMoKFNPVVJDRSAvICd0YXJvdC1zb3VyY2VzLmpzb24nKS5yZWFkX3RleHQoZW5jb2Rpbmc9J3V0Zi04JykpCiAgICBhc3NlcnQgbGVuKHRhcm90WydjYXJkcyddKSA9PSAyMgogICAgZGVjbGFyYXRpb25zID0gW10KICAgIGZvciBjYXJkIGluIHRhcm90WydjYXJkcyddOgogICAgICAgIGFzc2VydCBjYXJkWydsaWNlbnNlJ10gPT0gJ1B1YmxpYyBkb21haW4nCiAgICAgICAgZm9yIGVudHJ5IGluIGNhcmRbJ2Fzc2V0cyddOgogICAgICAgICAgICBwYXlsb2FkID0gKFNPVVJDRSAvICdhc3NldHMnIC8gZW50cnlbJ2ZpbGUnXSkucmVhZF9ieXRlcygpCiAgICAgICAgICAgIGFzc2VydCBoYXNobGliLnNoYTI1NihwYXlsb2FkKS5oZXhkaWdlc3QoKSA9PSBlbnRyeVsnc2hhMjU2J10KICAgICAgICAgICAga2luZCA9ICd0aHVtYicgaWYgJy10aHVtYi4nIGluIGVudHJ5WydmaWxlJ10gZWxzZSAnYXJ0JwogICAgICAgICAgICAjIExhcmdlIGRhdGEgVVJMcyBiZWxvbmcgdG8gdGhlIGFydHdvcmsgYWxvbmUuIEluaGVyaXRpbmcgdGhlIHdob2xlCiAgICAgICAgICAgICMgZGVjayB0aHJvdWdoIDpyb290IG1ha2VzIHJldmVhbGluZyBldmVuIHBsYWluIHRleHQgcmVjYWxjdWxhdGUgaXQuCiAgICAgICAgICAgIGRlY2xhcmF0aW9ucy5hcHBlbmQoZicubG0tdGFyb3QtYXJ0W2RhdGEtbG0tYXJ0LXNpemU9IntraW5kfSJdW2RhdGEtbG0tYXJ0PSJ7Y2FyZFsiaW5kZXgiXX0iXSAnCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZid7eyBiYWNrZ3JvdW5kLWltYWdlOiB1cmwoInt7e3thc3NldDp7ZW50cnlbImZpbGUiXX19fX19Iik7IH19JykKICAgIGRlZiBhc3NldChtYXRjaCk6CiAgICAgICAgbWltZSA9ICdpbWFnZS93ZWJwJyBpZiBtYXRjaFsxXS5lbmRzd2l0aCgnLndlYnAnKSBlbHNlICdmb250L3R0ZicKICAgICAgICByZXR1cm4gJ2RhdGE6JyArIG1pbWUgKyAnO2Jhc2U2NCwnICsgYmFzZTY0LmI2NGVuY29kZSgoU09VUkNFIC8gJ2Fzc2V0cycgLyBtYXRjaFsxXSkucmVhZF9ieXRlcygpKS5kZWNvZGUoJ2FzY2lpJykKICAgIGNzc19zb3VyY2UgPSAoU09VUkNFIC8gJ3N0eWxlLmNzcycpLnJlYWRfdGV4dChlbmNvZGluZz0ndXRmLTgnKS5yZXBsYWNlKCd7e3Rhcm90QXNzZXRzfX0nLCAnXG4nLmpvaW4oZGVjbGFyYXRpb25zKSkKICAgIGNzcyA9IHJlLnN1YihyJ1x7XHthc3NldDooW2EtekEtWjAtOV8uLV0rKVx9XH0nLCBhc3NldCwgY3NzX3NvdXJjZSkKICAgIG5vdGljZSA9ICcvKiBOb24tb2ZmaWNpYWwgTG9yZCBvZiB0aGUgTXlzdGVyaWVzIHJlYWRlciB0aGVtZS4gVGFyb3QgcGxhdGVzOiBQYW1lbGEgQ29sbWFuIFNtaXRoLCBSaWRlci1XYWl0ZS1TbWl0aCwgMTkwOSwgcHVibGljIGRvbWFpbiwgdmlhIFdpa2ltZWRpYSBDb21tb25zLlxuU291cmNlIHBhZ2VzIGFuZCBoYXNoZXM6IHRvb2xzL3JlYWRlci10ZW1wbGF0ZXMvbG9yZC1vZi1teXN0ZXJpZXMvdGFyb3Qtc291cmNlcy5qc29uLlxuQ2luemVsIGJ5IE5hdGFuYWVsIEdhbWEsIFNJTCBPRkwgMS4xLlxuJyArIChTT1VSQ0UgLyAnYXNzZXRzL0NpbnplbC1PRkwudHh0JykucmVhZF90ZXh0KGVuY29kaW5nPSd1dGYtOCcpLnJlcGxhY2UoJyovJywnKiAvJykgKyAnXG4qL1xuJwogICAgdGVtcGxhdGUgPSBkaWN0KHNjaGVtYVZlcnNpb249MSwgaWQ9J2J1aWx0aW4ubG9yZF9vZl9teXN0ZXJpZXMnLCBuYW1lPSfor6Hnp5jkuYvkuLsgwrcg54Gw6Zu+5LmL5LiKJywKICAgICAgICBkZXNjcmlwdGlvbj0n5YaF572u5LqM5Y2B5LqM5byg6I6x5b634oCU6Z+m54m55aGU572X54mM5Y6f5Zu+77yM5oyJ56ug6IqC5oq95Y+W5LiJ54mM57uE5ZCI77yM6aaW6aG15Lul54mM5ZCN44CB54mM6Z2i5LiO6aKY6K+N5bGV5byA77yM57ut6aG15YyW5Li656We56eY5a2m5omL5pyt44CC6KOF6aWw5L+d5oyB6Z2Z5oCB77yM5pmo6Zu+44CB5pel5YWJ44CB5pqu6Imy5LiO57uv57qi6ZW/5aSc6ZqP5pys5Zyw5pe26Ze05pu05paw77yM57+76aG15aGU572X5LiO5b2T5YmN6aG15ZCM5q2l44CC6Z2e5a6Y5pa56K+76ICF5Li76aKY77yM5Zu+54mH5LiO5a2X5L2T5YWo6YOo56a757q/5YaF572u44CCJywKICAgICAgICBmaXJzdFBhZ2VIdG1sPXBhZ2VzWydmaXJzdCddLCBvdGhlclBhZ2VIdG1sPXBhZ2VzWydvdGhlciddLCBjc3M9bm90aWNlK2NzcywKICAgICAgICBqYXZhc2NyaXB0PShTT1VSQ0UgLyAnc2NyaXB0LmpzJykucmVhZF90ZXh0KGVuY29kaW5nPSd1dGYtOCcpKQogICAgYXNzZXJ0ICd7eycgbm90IGluIGpzb24uZHVtcHModGVtcGxhdGUsIGVuc3VyZV9hc2NpaT1GYWxzZSkKICAgIHRhcmdldCA9IFJPT1QgLyAnYXBwL3NyYy9tYWluL2Fzc2V0cy9lcHViL3RlbXBsYXRlcy9idWlsdGluLmxvcmRfb2ZfbXlzdGVyaWVzLmpzb24nCiAgICB0YXJnZXQud3JpdGVfdGV4dChqc29uLmR1bXBzKHRlbXBsYXRlLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKSsnXG4nLGVuY29kaW5nPSd1dGYtOCcpCiAgICBwcmludChqc29uLmR1bXBzKHsndGVtcGxhdGUnOiBzdHIodGFyZ2V0KSwgJ2J5dGVzJzogdGFyZ2V0LnN0YXQoKS5zdF9zaXplfSkpCgoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIG1haW4oKQo=
+"""Build the portable Lord of the Mysteries reader theme from its editable sources."""
+import base64
+import json
+import hashlib
+import math
+from pathlib import Path
+import random
+import re
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+SOURCE = HERE / 'lord-of-mysteries'
+
+
+def dial():
+    ticks = []
+    for index in range(60):
+        angle = index * math.tau / 60
+        inner = 95 if index % 5 == 0 else 101
+        ticks.append(f'M{120+math.sin(angle)*inner:.2f} {120-math.cos(angle)*inner:.2f}L{120+math.sin(angle)*107:.2f} {120-math.cos(angle)*107:.2f}')
+    numerals = ''.join(f'<text x="{120+math.sin(i*math.tau/12)*80:.2f}" y="{123-math.cos(i*math.tau/12)*80:.2f}" text-anchor="middle" fill="currentColor" stroke="none" font-family="Mysteries Display,serif" font-size="8">{n}</text>' for i,n in enumerate(('XII','I','II','III','IV','V','VI','VII','VIII','IX','X','XI')))
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">' + '''
+      <circle cx="120" cy="120" r="111" stroke="currentColor" stroke-width=".6"/>
+      <circle cx="120" cy="120" r="91" stroke="currentColor" stroke-width=".7"/>
+      <circle cx="120" cy="120" r="65" stroke="currentColor" stroke-width=".5"/>
+      <path d="''' + ''.join(ticks) + '''" stroke="currentColor" stroke-width=".9"/>
+      ''' + numerals + '''<g class="lm-dial-rotor" stroke="currentColor" stroke-width=".7">
+        <path d="M120 57 175 151H65ZM120 183 65 89h110Z"/><circle cx="120" cy="120" r="48"/>
+        <path d="M120 72v12m0 72v12M72 120h12m72 0h12"/>
+      </g><path d="M120 91v29l17 12" stroke="currentColor" stroke-width="2"/>
+      <circle cx="120" cy="120" r="4" fill="currentColor"/>
+      <path d="M120 5v12m0 206v12M5 120h12m206 0h12" stroke="currentColor"/>
+    </svg>'''
+
+
+def skyline():
+    rng = random.Random(1887)
+    buildings = []
+    for x in range(0, 430, 22):
+        top = rng.randrange(79, 126)
+        buildings.append(f'<path d="M{x} 160V{top}l10-9 11 9v{160-top}Z" fill="currentColor"/>')
+        for y in range(top + 12, 151, 15):
+            for dx in (5, 13):
+                if rng.random() < .65:
+                    buildings.append(f'<rect x="{x+dx}" y="{y}" width="3" height="5" fill="#a5856555"/>')
+    return '''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 160" preserveAspectRatio="xMidYMax slice">
+      <path d="M0 156V119h24V93h4v-9h4v9h4v26h34V96h31V78h5v-9h4v9h5v18h32v36h20V89h35v43h15V101h21v-31h20v62h20v-26h21v27h34V91h22v42h37v-17h26v40Z" fill="#3c3d45"/>
+      ''' + ''.join(buildings) + '''
+      <path d="M265 160V58h4V46h4V35h4V22h4V11h3v11h4v13h4v11h4v12h4v102Z" fill="currentColor"/>
+      <path d="M257 65h51v5h-51Zm5-8h41v5h-41Zm7 35h27v3h-27Z" fill="#45505a"/>
+      <circle cx="282.5" cy="77" r="9" fill="#c5a684" opacity=".5"/>
+      <circle cx="282.5" cy="77" r="7.4" fill="#1c2631"/><path d="M282.5 71v6l4 2" fill="none" stroke="#c5a684" stroke-width="1"/>
+      <path d="M273 99h4v41h-4Zm15 0h4v41h-4Z" fill="#59606a66"/>
+      <path d="M66 160v-41h3v-21h2v21h3v41m-9-40h10M182 160v-35h3v-20h2v20h3v35" fill="#161c26"/>
+      <path d="M68 97c-8 0-8 9 0 9s8-9 0-9m118 7c-7 0-7 8 0 8s7-8 0-8" fill="#c7a37588"/>
+    </svg>'''
+
+
+def main():
+    corner = '<svg class="lm-corner" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"><path d="M1 23V1h22M5 19V5h14M2 12c8 0 10-2 10-10M5 15c7 0 10-3 10-10" stroke="currentColor" stroke-width=".65"/><path d="m6 6 3 1-2 2Z" fill="currentColor"/><circle cx="17" cy="17" r="1" fill="currentColor"/></svg>'
+    deck = '<span class="lm-deck-card"><span class="lm-tarot-art"></span><i class="lm-card-mark">0</i></span>' * 7
+    replacements = {'footer': (SOURCE / 'footer.html').read_text(encoding='utf-8'),
+                    'dial': dial(), 'skyline': skyline(), 'corners': corner * 4, 'deck': deck}
+    pages = {}
+    for name in ('first', 'other'):
+        text = (SOURCE / (name + '.html')).read_text(encoding='utf-8')
+        for key, value in replacements.items():
+            text = text.replace('{{' + key + '}}', value)
+        pages[name] = text
+    tarot = json.loads((SOURCE / 'tarot-sources.json').read_text(encoding='utf-8'))
+    assert len(tarot['cards']) == 22
+    declarations = []
+    for card in tarot['cards']:
+        assert card['license'] == 'Public domain'
+        for entry in card['assets']:
+            payload = (SOURCE / 'assets' / entry['file']).read_bytes()
+            assert hashlib.sha256(payload).hexdigest() == entry['sha256']
+            kind = 'thumb' if '-thumb.' in entry['file'] else 'art'
+            # Large data URLs belong to the artwork alone. Inheriting the whole
+            # deck through :root makes revealing even plain text recalculate it.
+            declarations.append(f'.lm-tarot-art[data-lm-art-size="{kind}"][data-lm-art="{card["index"]}"] '
+                                f'{{ background-image: url("{{{{asset:{entry["file"]}}}}}"); }}')
+    def asset(match):
+        mime = 'image/webp' if match[1].endswith('.webp') else 'font/ttf'
+        return 'data:' + mime + ';base64,' + base64.b64encode((SOURCE / 'assets' / match[1]).read_bytes()).decode('ascii')
+    css_source = (SOURCE / 'style.css').read_text(encoding='utf-8').replace('{{tarotAssets}}', '\n'.join(declarations))
+    css = re.sub(r'\{\{asset:([a-zA-Z0-9_.-]+)\}\}', asset, css_source)
+    notice = '/* Non-official Lord of the Mysteries reader theme. Tarot plates: Pamela Colman Smith, Rider-Waite-Smith, 1909, public domain, via Wikimedia Commons.\nSource pages and hashes: tools/reader-templates/lord-of-mysteries/tarot-sources.json.\nCinzel by Natanael Gama, SIL OFL 1.1.\n' + (SOURCE / 'assets/Cinzel-OFL.txt').read_text(encoding='utf-8').replace('*/','* /') + '\n*/\n'
+    template = dict(schemaVersion=1, id='builtin.lord_of_mysteries', name='诡秘之主 · 灰雾之上',
+        description='内置二十二张莱德—韦特塔罗牌原图，按章节抽取三牌组合，首页以牌名、牌面与题词展开，续页化为神秘学手札。装饰保持静态，晨雾、日光、暮色与绯红长夜随本地时间更新，翻页塔罗与当前页同步。非官方读者主题，图片与字体全部离线内置。',
+        firstPageHtml=pages['first'], otherPageHtml=pages['other'], css=notice+css,
+        javascript=(SOURCE / 'script.js').read_text(encoding='utf-8'))
+    assert '{{' not in json.dumps(template, ensure_ascii=False)
+    target = ROOT / 'app/src/main/assets/epub/templates/builtin.lord_of_mysteries.json'
+    target.write_text(json.dumps(template, ensure_ascii=False, indent=2)+'\n',encoding='utf-8')
+    print(json.dumps({'template': str(target), 'bytes': target.stat().st_size}))
+
+
+if __name__ == '__main__':
+    main()

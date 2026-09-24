@@ -1,1 +1,78 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS52aWV3CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5yZXMuQ29sb3JTdGF0ZUxpc3QKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWQudmlldy5MYXlvdXRJbmZsYXRlcgppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZC53aWRnZXQuRnJhbWVMYXlvdXQKaW1wb3J0IGFuZHJvaWR4LmNvcmUudmlldy5WaWV3Q29tcGF0CmltcG9ydCBjb20uZ29vZ2xlLmFuZHJvaWQubWF0ZXJpYWwuYm90dG9tbmF2aWdhdGlvbi5Cb3R0b21OYXZpZ2F0aW9uVmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5WaWV3TmF2aWdhdGlvbkJhZGdlQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuU2VsZWN0b3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmFjY2VudENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5zZWNvbmRhcnlUZXh0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnRyYW5zcGFyZW50TmF2QmFyCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0LkJhZGdlVmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuZWxldmF0aW9uCmltcG9ydCBhbmRyb2lkeC5jb3JlLmdyYXBoaWNzLmRyYXdhYmxlLnRvRHJhd2FibGUKCmNsYXNzIFRoZW1lQm90dG9tTmF2aWdhdGlvblZJZXcoY29udGV4dDogQ29udGV4dCwgYXR0cnM6IEF0dHJpYnV0ZVNldCkgOgogICAgQm90dG9tTmF2aWdhdGlvblZpZXcoY29udGV4dCwgYXR0cnMpIHsKCiAgICBpbml0IHsKICAgICAgICB2YWwgdHJhbnNwYXJlbnROYXZCYXIgPSBjb250ZXh0LnRyYW5zcGFyZW50TmF2QmFyCiAgICAgICAgaWYgKHRyYW5zcGFyZW50TmF2QmFyKSB7CiAgICAgICAgICAgIHNldEJhY2tncm91bmRDb2xvcihDb2xvci5UUkFOU1BBUkVOVCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzZXRCYWNrZ3JvdW5kQ29sb3IoQ29sb3IuVFJBTlNQQVJFTlQpCiAgICAgICAgICAgIGVsZXZhdGlvbiA9IGNvbnRleHQuZWxldmF0aW9uCiAgICAgICAgfQogICAgICAgIHZhbCBjb2xvclN0YXRlTGlzdCA9IGNyZWF0ZVRoZW1lQ29sb3JTdGF0ZUxpc3QoKQogICAgICAgIGl0ZW1JY29uVGludExpc3QgPSBjb2xvclN0YXRlTGlzdAogICAgICAgIGl0ZW1UZXh0Q29sb3IgPSBjb2xvclN0YXRlTGlzdAogICAgICAgIGl0ZW1SaXBwbGVDb2xvciA9IG51bGwKICAgICAgICBpc0l0ZW1Ib3Jpem9udGFsVHJhbnNsYXRpb25FbmFibGVkID0gZmFsc2UKICAgICAgICBzZXRJdGVtQWN0aXZlSW5kaWNhdG9yRW5hYmxlZChmYWxzZSkKICAgICAgICBzZXRJdGVtQWN0aXZlSW5kaWNhdG9yQ29sb3IoQ29sb3JTdGF0ZUxpc3QudmFsdWVPZihDb2xvci5UUkFOU1BBUkVOVCkpCiAgICAgICAgc2V0SXRlbUFjdGl2ZUluZGljYXRvcldpZHRoKDApCiAgICAgICAgc2V0SXRlbUFjdGl2ZUluZGljYXRvckhlaWdodCgwKQogICAgICAgIHNldEl0ZW1BY3RpdmVJbmRpY2F0b3JNYXJnaW5Ib3Jpem9udGFsKDApCiAgICAgICAgaXRlbUJhY2tncm91bmQgPSBDb2xvci5UUkFOU1BBUkVOVC50b0RyYXdhYmxlKCkKCiAgICAgICAgVmlld0NvbXBhdC5zZXRPbkFwcGx5V2luZG93SW5zZXRzTGlzdGVuZXIodGhpcywgbnVsbCkKICAgIH0KCiAgICBmdW4gY3JlYXRlVGhlbWVDb2xvclN0YXRlTGlzdCgpOiBDb2xvclN0YXRlTGlzdCB7CiAgICAgICAgdmFsIHNlbGVjdGVkQ29sb3IgPSBjb250ZXh0LmFjY2VudENvbG9yCiAgICAgICAgdmFsIHRleHRDb2xvciA9IGNvbnRleHQuc2Vjb25kYXJ5VGV4dENvbG9yCiAgICAgICAgcmV0dXJuIFNlbGVjdG9yLmNvbG9yQnVpbGQoKQogICAgICAgICAgICAuc2V0RGVmYXVsdENvbG9yKHRleHRDb2xvcikKICAgICAgICAgICAgLnNldFNlbGVjdGVkQ29sb3Ioc2VsZWN0ZWRDb2xvcikKICAgICAgICAgICAgLmNyZWF0ZSgpCiAgICB9CgogICAgZnVuIHJlc3RvcmVUaGVtZUljb25UaW50KCkgewogICAgICAgIHZhbCBjb2xvclN0YXRlTGlzdCA9IGNyZWF0ZVRoZW1lQ29sb3JTdGF0ZUxpc3QoKQogICAgICAgIGl0ZW1JY29uVGludExpc3QgPSBjb2xvclN0YXRlTGlzdAogICAgICAgIGl0ZW1UZXh0Q29sb3IgPSBjb2xvclN0YXRlTGlzdAogICAgfQoKICAgIGZ1biBhZGRCYWRnZVZpZXcoaW5kZXg6IEludCk6IEJhZGdlVmlldyB7CiAgICAgICAgLy/ojrflj5blupXpg6joj5zljZV2aWV3CiAgICAgICAgdmFsIG1lbnVWaWV3ID0gZ2V0Q2hpbGRBdCgwKSBhcyBWaWV3R3JvdXAKICAgICAgICAvL+iOt+WPluesrGluZGV45LiqaXRlbVZpZXcKICAgICAgICB2YWwgaXRlbVZpZXcgPSBtZW51Vmlldy5nZXRDaGlsZEF0KGluZGV4KSBhcyBWaWV3R3JvdXAKICAgICAgICBpZiAoaXRlbVZpZXcubGF5b3V0UGFyYW1zIGlzIEZyYW1lTGF5b3V0LkxheW91dFBhcmFtcykgewogICAgICAgICAgICAoaXRlbVZpZXcubGF5b3V0UGFyYW1zIGFzIEZyYW1lTGF5b3V0LkxheW91dFBhcmFtcykuYXBwbHkgewogICAgICAgICAgICAgICAgbWFyZ2luU3RhcnQgPSAyCiAgICAgICAgICAgICAgICBtYXJnaW5FbmQgPSAyCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIGJhZGdlQmluZGluZyA9IFZpZXdOYXZpZ2F0aW9uQmFkZ2VCaW5kaW5nLmluZmxhdGUoTGF5b3V0SW5mbGF0ZXIuZnJvbShjb250ZXh0KSkKICAgICAgICBpdGVtVmlldy5hZGRWaWV3KGJhZGdlQmluZGluZy5yb290KQogICAgICAgIHJldHVybiBiYWRnZUJpbmRpbmcudmlld0JhZGdlCiAgICB9Cgp9Cg==
+package io.legado.app.lib.theme.view
+
+import android.content.Context
+import android.content.res.ColorStateList
+import android.graphics.Color
+import android.util.AttributeSet
+import android.view.LayoutInflater
+import android.view.ViewGroup
+import android.widget.FrameLayout
+import androidx.core.view.ViewCompat
+import com.google.android.material.bottomnavigation.BottomNavigationView
+import io.legado.app.databinding.ViewNavigationBadgeBinding
+import io.legado.app.lib.theme.Selector
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.secondaryTextColor
+import io.legado.app.lib.theme.transparentNavBar
+import io.legado.app.ui.widget.text.BadgeView
+import io.legado.app.lib.theme.elevation
+import androidx.core.graphics.drawable.toDrawable
+
+class ThemeBottomNavigationVIew(context: Context, attrs: AttributeSet) :
+    BottomNavigationView(context, attrs) {
+
+    init {
+        val transparentNavBar = context.transparentNavBar
+        if (transparentNavBar) {
+            setBackgroundColor(Color.TRANSPARENT)
+        } else {
+            setBackgroundColor(Color.TRANSPARENT)
+            elevation = context.elevation
+        }
+        val colorStateList = createThemeColorStateList()
+        itemIconTintList = colorStateList
+        itemTextColor = colorStateList
+        itemRippleColor = null
+        isItemHorizontalTranslationEnabled = false
+        setItemActiveIndicatorEnabled(false)
+        setItemActiveIndicatorColor(ColorStateList.valueOf(Color.TRANSPARENT))
+        setItemActiveIndicatorWidth(0)
+        setItemActiveIndicatorHeight(0)
+        setItemActiveIndicatorMarginHorizontal(0)
+        itemBackground = Color.TRANSPARENT.toDrawable()
+
+        ViewCompat.setOnApplyWindowInsetsListener(this, null)
+    }
+
+    fun createThemeColorStateList(): ColorStateList {
+        val selectedColor = context.accentColor
+        val textColor = context.secondaryTextColor
+        return Selector.colorBuild()
+            .setDefaultColor(textColor)
+            .setSelectedColor(selectedColor)
+            .create()
+    }
+
+    fun restoreThemeIconTint() {
+        val colorStateList = createThemeColorStateList()
+        itemIconTintList = colorStateList
+        itemTextColor = colorStateList
+    }
+
+    fun addBadgeView(index: Int): BadgeView {
+        //获取底部菜单view
+        val menuView = getChildAt(0) as ViewGroup
+        //获取第index个itemView
+        val itemView = menuView.getChildAt(index) as ViewGroup
+        if (itemView.layoutParams is FrameLayout.LayoutParams) {
+            (itemView.layoutParams as FrameLayout.LayoutParams).apply {
+                marginStart = 2
+                marginEnd = 2
+            }
+        }
+        val badgeBinding = ViewNavigationBadgeBinding.inflate(LayoutInflater.from(context))
+        itemView.addView(badgeBinding.root)
+        return badgeBinding.viewBadge
+    }
+
+}

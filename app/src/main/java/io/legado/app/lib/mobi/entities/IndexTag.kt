@@ -1,1 +1,6 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIEluZGV4VGFnKAogICAgdmFsIHRhZ0lkOiBJbnQsCiAgICB2YWwgdGFnVmFsdWVzOiBMaXN0PEludD4KKQo=
+package io.legado.app.lib.mobi.entities
+
+data class IndexTag(
+    val tagId: Int,
+    val tagValues: List<Int>
+)

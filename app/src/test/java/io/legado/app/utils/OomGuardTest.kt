@@ -1,1 +1,62 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRBcnJheUVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlJbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLm5pby5maWxlLkZpbGVzCgpjbGFzcyBPb21HdWFyZFRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gcmVhZEJ5dGVzTGltaXRlZFJlYWRzV2l0aGluTGltaXQoKSB7CiAgICAgICAgdmFsIGJ5dGVzID0gYnl0ZUFycmF5T2YoMSwgMiwgMykKICAgICAgICB2YWwgcmVzdWx0ID0gQnl0ZUFycmF5SW5wdXRTdHJlYW0oYnl0ZXMpLnJlYWRCeXRlc0xpbWl0ZWQobWF4Qnl0ZXMgPSAzKQoKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhieXRlcywgcmVzdWx0KQogICAgfQoKICAgIEBUZXN0KGV4cGVjdGVkID0gSU9FeGNlcHRpb246OmNsYXNzKQogICAgZnVuIHJlYWRCeXRlc0xpbWl0ZWRSZWplY3RzT3ZlckxpbWl0KCkgewogICAgICAgIEJ5dGVBcnJheUlucHV0U3RyZWFtKEJ5dGVBcnJheSg1KSkucmVhZEJ5dGVzTGltaXRlZChtYXhCeXRlcyA9IDQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBlc3RpbWF0ZUJhc2U2NERhdGFVcmxCeXRlc1JldHVybnNEZWNvZGVkU2l6ZSgpIHsKICAgICAgICB2YWwgZGF0YVVybCA9ICJkYXRhOmltYWdlL3BuZztiYXNlNjQsQUFBQSIKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDNMLCBkYXRhVXJsLmVzdGltYXRlQmFzZTY0RGF0YVVybEJ5dGVzKCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBkZWNvZGVCYXNlNjREYXRhVXJsQnl0ZXNSZWplY3RzQmVmb3JlRGVjb2RlV2hlbkVzdGltYXRlZFNpemVFeGNlZWRzTGltaXQoKSB7CiAgICAgICAgdmFsIGRhdGFVcmwgPSAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LEFBQUEiCgogICAgICAgIGFzc2VydE51bGwoZGF0YVVybC5kZWNvZGVCYXNlNjREYXRhVXJsQnl0ZXMobWF4Qnl0ZXMgPSAyKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGlzU2FtZU9yU3ViRmlsZU9mUmVqZWN0c1NpYmxpbmdXaXRoU2FtZVByZWZpeCgpIHsKICAgICAgICB2YWwgcm9vdCA9IEZpbGVzLmNyZWF0ZVRlbXBEaXJlY3RvcnkoImxlZ2Fkby1yb290IikudG9GaWxlKCkKICAgICAgICB2YWwgY2hpbGQgPSBGaWxlKHJvb3QsICJjaGlsZC50eHQiKQogICAgICAgIHZhbCBzaWJsaW5nID0gRmlsZShyb290LnBhcmVudEZpbGUsICIke3Jvb3QubmFtZX0tZXZpbC9jaGlsZC50eHQiKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGNoaWxkLnBhcmVudEZpbGU/Lm1rZGlycygpCiAgICAgICAgICAgIGNoaWxkLndyaXRlVGV4dCgib2siKQogICAgICAgICAgICBzaWJsaW5nLnBhcmVudEZpbGU/Lm1rZGlycygpCiAgICAgICAgICAgIHNpYmxpbmcud3JpdGVUZXh0KCJiYWQiKQoKICAgICAgICAgICAgYXNzZXJ0VHJ1ZShyb290LmlzU2FtZU9yU3ViRmlsZU9mKHJvb3QpKQogICAgICAgICAgICBhc3NlcnRUcnVlKGNoaWxkLmlzU2FtZU9yU3ViRmlsZU9mKHJvb3QpKQogICAgICAgICAgICBhc3NlcnRGYWxzZShzaWJsaW5nLmlzU2FtZU9yU3ViRmlsZU9mKHJvb3QpKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJvb3QuZGVsZXRlUmVjdXJzaXZlbHkoKQogICAgICAgICAgICBzaWJsaW5nLnBhcmVudEZpbGU/LmRlbGV0ZVJlY3Vyc2l2ZWx5KCkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.utils
+
+import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.io.ByteArrayInputStream
+import java.io.File
+import java.io.IOException
+import java.nio.file.Files
+
+class OomGuardTest {
+
+    @Test
+    fun readBytesLimitedReadsWithinLimit() {
+        val bytes = byteArrayOf(1, 2, 3)
+        val result = ByteArrayInputStream(bytes).readBytesLimited(maxBytes = 3)
+
+        assertArrayEquals(bytes, result)
+    }
+
+    @Test(expected = IOException::class)
+    fun readBytesLimitedRejectsOverLimit() {
+        ByteArrayInputStream(ByteArray(5)).readBytesLimited(maxBytes = 4)
+    }
+
+    @Test
+    fun estimateBase64DataUrlBytesReturnsDecodedSize() {
+        val dataUrl = "data:image/png;base64,AAAA"
+
+        assertEquals(3L, dataUrl.estimateBase64DataUrlBytes())
+    }
+
+    @Test
+    fun decodeBase64DataUrlBytesRejectsBeforeDecodeWhenEstimatedSizeExceedsLimit() {
+        val dataUrl = "data:image/png;base64,AAAA"
+
+        assertNull(dataUrl.decodeBase64DataUrlBytes(maxBytes = 2))
+    }
+
+    @Test
+    fun isSameOrSubFileOfRejectsSiblingWithSamePrefix() {
+        val root = Files.createTempDirectory("legado-root").toFile()
+        val child = File(root, "child.txt")
+        val sibling = File(root.parentFile, "${root.name}-evil/child.txt")
+        try {
+            child.parentFile?.mkdirs()
+            child.writeText("ok")
+            sibling.parentFile?.mkdirs()
+            sibling.writeText("bad")
+
+            assertTrue(root.isSameOrSubFileOf(root))
+            assertTrue(child.isSameOrSubFileOf(root))
+            assertFalse(sibling.isSameOrSubFileOf(root))
+        } finally {
+            root.deleteRecursively()
+            sibling.parentFile?.deleteRecursively()
+        }
+    }
+}

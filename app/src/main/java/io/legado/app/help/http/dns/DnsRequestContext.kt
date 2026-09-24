@@ -1,1 +1,16 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMKCi8qKiBPbmx5IGZvciBzeW5jaHJvbm91cyBVUkxDb25uZWN0aW9uL0pzb3VwIGNhbGxzIG9uIHRoZSBjdXJyZW50IHRocmVhZC4KICogTmV2ZXIga2VlcCB0aGlzIGNvbnRleHQgYWNyb3NzIGEgc3VzcGVuc2lvbiBvciBoYW5kIGl0IHRvIGEgd29ya2VyIHRocmVhZC4gKi8Kb2JqZWN0IERuc1JlcXVlc3RDb250ZXh0IHsKICAgIHByaXZhdGUgdmFsIGN1cnJlbnQgPSBUaHJlYWRMb2NhbDxEbnNTY29wZT4oKQogICAgdmFsIHNjb3BlOiBEbnNTY29wZT8gZ2V0KCkgPSBjdXJyZW50LmdldCgpCgogICAgZnVuIDxUPiB3aXRoU2NvcGUoc2NvcGU6IERuc1Njb3BlLCBibG9jazogKCkgLT4gVCk6IFQgewogICAgICAgIHZhbCBwcmV2aW91cyA9IGN1cnJlbnQuZ2V0KCkKICAgICAgICBjdXJyZW50LnNldChzY29wZSkKICAgICAgICByZXR1cm4gdHJ5IHsgYmxvY2soKSB9IGZpbmFsbHkgewogICAgICAgICAgICBpZiAocHJldmlvdXMgPT0gbnVsbCkgY3VycmVudC5yZW1vdmUoKSBlbHNlIGN1cnJlbnQuc2V0KHByZXZpb3VzKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.help.http.dns
+
+/** Only for synchronous URLConnection/Jsoup calls on the current thread.
+ * Never keep this context across a suspension or hand it to a worker thread. */
+object DnsRequestContext {
+    private val current = ThreadLocal<DnsScope>()
+    val scope: DnsScope? get() = current.get()
+
+    fun <T> withScope(scope: DnsScope, block: () -> T): T {
+        val previous = current.get()
+        current.set(scope)
+        return try { block() } finally {
+            if (previous == null) current.remove() else current.set(previous)
+        }
+    }
+}

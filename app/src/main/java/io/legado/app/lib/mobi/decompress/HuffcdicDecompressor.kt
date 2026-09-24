@@ -1,1 +1,133 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmRlY29tcHJlc3MKCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLk1vYmlCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzLk1vYmlIZWFkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkudXRpbHMucmVhZEludEFycmF5CmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLnV0aWxzLnJlYWRTdHJpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkudXRpbHMucmVhZFVJbnQxNgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS51dGlscy5yZWFkVUludDMyCmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheU91dHB1dFN0cmVhbQppbXBvcnQgamF2YS5uaW8uQnl0ZUJ1ZmZlcgppbXBvcnQga290bGluLm1hdGgubWluCgpAU3VwcHJlc3MoIlNwZWxsQ2hlY2tpbmdJbnNwZWN0aW9uIikKY2xhc3MgSHVmZmNkaWNEZWNvbXByZXNzb3IoCiAgICBtb2JpQm9vazogTW9iaUJvb2ssCiAgICBtb2JpSGVhZGVyOiBNb2JpSGVhZGVyLAopIDogRGVjb21wcmVzc29yIHsKCiAgICBwcml2YXRlIHZhbCBtYWdpYzogU3RyaW5nCiAgICBwcml2YXRlIHZhbCBvZmZzZXQxOiBJbnQKICAgIHByaXZhdGUgdmFsIG9mZnNldDI6IEludAogICAgcHJpdmF0ZSB2YWwgdGFibGUxOiBJbnRBcnJheQogICAgcHJpdmF0ZSB2YWwgbWluY29kZVRhYmxlID0gTG9uZ0FycmF5KDMzKQogICAgcHJpdmF0ZSB2YWwgbWF4Y29kZVRhYmxlID0gTG9uZ0FycmF5KDMzKQogICAgcHJpdmF0ZSB2YWwgZGljdGlvbmFyeSA9IGFycmF5TGlzdE9mPENESUNFbnRyeT4oKQoKICAgIGluaXQgewogICAgICAgIHZhbCBodWZmID0gbW9iaUJvb2suZ2V0UmVjb3JkKG1vYmlIZWFkZXIuaHVmZmNkaWMpCiAgICAgICAgbWFnaWMgPSBodWZmLnJlYWRTdHJpbmcoMCwgNCkKICAgICAgICBpZiAobWFnaWMgIT0gIkhVRkYiKSBlcnJvcigiSW52YWxpZCBIVUZGIHJlY29yZCIpCiAgICAgICAgb2Zmc2V0MSA9IGh1ZmYucmVhZFVJbnQzMig4KQogICAgICAgIG9mZnNldDIgPSBodWZmLnJlYWRVSW50MzIoMTIpCgogICAgICAgIHRhYmxlMSA9IGh1ZmYucmVhZEludEFycmF5KG9mZnNldDEsIDI1NikKCiAgICAgICAgaHVmZi5wb3NpdGlvbihvZmZzZXQyKQoKICAgICAgICBmb3IgKGkgaW4gMS4uMzIpIHsKICAgICAgICAgICAgdmFsIG1pbmNvZGUgPSBodWZmLnJlYWRVSW50MzIoKS50b0xvbmcoKQogICAgICAgICAgICB2YWwgbWF4Y29kZSA9IGh1ZmYucmVhZFVJbnQzMigpLnRvTG9uZygpCiAgICAgICAgICAgIG1pbmNvZGVUYWJsZVtpXSA9IG1pbmNvZGUgc2hsICgzMiAtIGkpCiAgICAgICAgICAgIG1heGNvZGVUYWJsZVtpXSA9ICgobWF4Y29kZSArIDEpIHNobCAoMzIgLSBpKSkgLSAxCiAgICAgICAgfQoKICAgICAgICBmb3IgKGkgaW4gMS4uPG1vYmlIZWFkZXIubnVtSHVmZmNkaWMpIHsKICAgICAgICAgICAgdmFsIHJlY29yZCA9IG1vYmlCb29rLmdldFJlY29yZChtb2JpSGVhZGVyLmh1ZmZjZGljICsgaSkKICAgICAgICAgICAgdmFsIG1hZ2ljID0gcmVjb3JkLnJlYWRTdHJpbmcoMCwgNCkKICAgICAgICAgICAgaWYgKG1hZ2ljICE9ICJDRElDIikgZXJyb3IoIkludmFsaWQgQ0RJQyByZWNvcmQiKQogICAgICAgICAgICB2YWwgbGVuZ3RoID0gcmVjb3JkLnJlYWRVSW50MzIoNCkKICAgICAgICAgICAgdmFsIG51bUVudHJpZXMgPSByZWNvcmQucmVhZFVJbnQzMig4KQogICAgICAgICAgICB2YWwgY29kZUxlbmd0aCA9IHJlY29yZC5yZWFkVUludDMyKDEyKQoKICAgICAgICAgICAgdmFsIG4gPSBtaW4oMSBzaGwgY29kZUxlbmd0aCwgbnVtRW50cmllcyAtIGRpY3Rpb25hcnkuc2l6ZSkKCiAgICAgICAgICAgIHJlY29yZC5wb3NpdGlvbihsZW5ndGgpCiAgICAgICAgICAgIHZhbCBidWZmZXIgPSByZWNvcmQuc2xpY2UoKQogICAgICAgICAgICBmb3IgKGogaW4gMC4uPG4pIHsKICAgICAgICAgICAgICAgIHZhbCBvZmZzZXQgPSBidWZmZXIucmVhZFVJbnQxNihqICogMikKICAgICAgICAgICAgICAgIHZhbCB4ID0gYnVmZmVyLnJlYWRVSW50MTYob2Zmc2V0KQogICAgICAgICAgICAgICAgdmFsIGxlbiA9IHggYW5kIDB4N2ZmZgogICAgICAgICAgICAgICAgdmFsIGRlY29tcHJlc3NlZCA9IHggYW5kIDB4ODAwMCAhPSAwCiAgICAgICAgICAgICAgICB2YWwgZGF0YSA9IEJ5dGVBcnJheShsZW4pCiAgICAgICAgICAgICAgICBidWZmZXIucG9zaXRpb24ob2Zmc2V0ICsgMikKICAgICAgICAgICAgICAgIGJ1ZmZlci5nZXQoZGF0YSkKICAgICAgICAgICAgICAgIGRpY3Rpb25hcnkuYWRkKENESUNFbnRyeShkYXRhLCBkZWNvbXByZXNzZWQpKQogICAgICAgICAgICB9CgogICAgICAgIH0KCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGRlY29tcHJlc3MoZGF0YTogQnl0ZUFycmF5KTogQnl0ZUFycmF5IHsKICAgICAgICB2YWwgYm9zID0gQnl0ZUFycmF5T3V0cHV0U3RyZWFtKCkKCiAgICAgICAgdmFsIGJ1ZmZlciA9IEJ5dGVCdWZmZXIud3JhcChkYXRhKQoKICAgICAgICB2YXIgYml0c2xlZnQgPSBkYXRhLnNpemUgKiA4CiAgICAgICAgdmFyIHBvcyA9IDAKICAgICAgICB2YXIgeCA9IGJ1ZmZlci5yZWFkVUludFgocG9zLCA4KQogICAgICAgIHZhciBiaXRjb3VudCA9IDMyCgogICAgICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgICAgIGlmIChiaXRjb3VudCA8PSAwKSB7CiAgICAgICAgICAgICAgICBwb3MgKz0gNAogICAgICAgICAgICAgICAgeCA9IGJ1ZmZlci5yZWFkVUludFgocG9zLCA4KQogICAgICAgICAgICAgICAgYml0Y291bnQgKz0gMzIKICAgICAgICAgICAgfQoKICAgICAgICAgICAgdmFsIGNvZGUgPSAoeCBzaHIgYml0Y291bnQpIGFuZCAoKDFMIHNobCAzMikgLSAxKQogICAgICAgICAgICB2YWwgdDEgPSB0YWJsZTFbKGNvZGUgc2hyIDI0KS50b0ludCgpXQogICAgICAgICAgICB2YXIgY29kZWxlbiA9IHQxIGFuZCAweDFmCiAgICAgICAgICAgIHZhciBtYXhjb2RlID0gKCgodDEudG9Mb25nKCkgc2hyIDgpICsgMSkgc2hsICgoMzJMIC0gY29kZWxlbikudG9JbnQoKSkpIC0gMQoKICAgICAgICAgICAgaWYgKHQxIGFuZCAweDgwID09IDApIHsKICAgICAgICAgICAgICAgIHdoaWxlIChjb2RlIDwgbWluY29kZVRhYmxlW2NvZGVsZW5dKSB7CiAgICAgICAgICAgICAgICAgICAgY29kZWxlbisrCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBtYXhjb2RlID0gbWF4Y29kZVRhYmxlW2NvZGVsZW5dCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGJpdGNvdW50IC09IGNvZGVsZW4KICAgICAgICAgICAgYml0c2xlZnQgLT0gY29kZWxlbgoKICAgICAgICAgICAgaWYgKGJpdHNsZWZ0IDwgMCkgewogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgdmFsIGluZGV4ID0gKG1heGNvZGUgLSBjb2RlKSBzaHIgKCgzMiAtIGNvZGVsZW4pKQogICAgICAgICAgICB2YWwgZW50cnkgPSBkaWN0aW9uYXJ5W2luZGV4LnRvSW50KCldCiAgICAgICAgICAgIGlmICghZW50cnkuZGVjb21wcmVzc2VkKSB7CiAgICAgICAgICAgICAgICBlbnRyeS5kYXRhID0gZGVjb21wcmVzcyhlbnRyeS5kYXRhKQogICAgICAgICAgICAgICAgZW50cnkuZGVjb21wcmVzc2VkID0gdHJ1ZQogICAgICAgICAgICB9CgogICAgICAgICAgICBib3Mud3JpdGUoZW50cnkuZGF0YSkKCiAgICAgICAgfQoKICAgICAgICByZXR1cm4gYm9zLnRvQnl0ZUFycmF5KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBCeXRlQnVmZmVyLnJlYWRVSW50WChvZmZzZXQ6IEludCwgbWF4bGVuOiBJbnQpOiBMb25nIHsKICAgICAgICBwb3NpdGlvbihvZmZzZXQpCiAgICAgICAgdmFyIHZhbHVlID0gMEwKICAgICAgICB2YXIgaSA9IG1heGxlbgogICAgICAgIHZhciBieXRlc0xlZnQgPSBsaW1pdCgpIC0gcG9zaXRpb24oKQogICAgICAgIHdoaWxlIChpLS0gPiAwICYmIGJ5dGVzTGVmdC0tID4gMCkgewogICAgICAgICAgICB2YWx1ZSA9IHZhbHVlIG9yICgoZ2V0KCkudG9Mb25nKCkgYW5kIDB4RkYpIHNobCAoaSAqIDgpKQogICAgICAgIH0KICAgICAgICByZXR1cm4gdmFsdWUKICAgIH0KCn0K
+package io.legado.app.lib.mobi.decompress
+
+import io.legado.app.lib.mobi.MobiBook
+import io.legado.app.lib.mobi.entities.MobiHeader
+import io.legado.app.lib.mobi.utils.readIntArray
+import io.legado.app.lib.mobi.utils.readString
+import io.legado.app.lib.mobi.utils.readUInt16
+import io.legado.app.lib.mobi.utils.readUInt32
+import java.io.ByteArrayOutputStream
+import java.nio.ByteBuffer
+import kotlin.math.min
+
+@Suppress("SpellCheckingInspection")
+class HuffcdicDecompressor(
+    mobiBook: MobiBook,
+    mobiHeader: MobiHeader,
+) : Decompressor {
+
+    private val magic: String
+    private val offset1: Int
+    private val offset2: Int
+    private val table1: IntArray
+    private val mincodeTable = LongArray(33)
+    private val maxcodeTable = LongArray(33)
+    private val dictionary = arrayListOf<CDICEntry>()
+
+    init {
+        val huff = mobiBook.getRecord(mobiHeader.huffcdic)
+        magic = huff.readString(0, 4)
+        if (magic != "HUFF") error("Invalid HUFF record")
+        offset1 = huff.readUInt32(8)
+        offset2 = huff.readUInt32(12)
+
+        table1 = huff.readIntArray(offset1, 256)
+
+        huff.position(offset2)
+
+        for (i in 1..32) {
+            val mincode = huff.readUInt32().toLong()
+            val maxcode = huff.readUInt32().toLong()
+            mincodeTable[i] = mincode shl (32 - i)
+            maxcodeTable[i] = ((maxcode + 1) shl (32 - i)) - 1
+        }
+
+        for (i in 1..<mobiHeader.numHuffcdic) {
+            val record = mobiBook.getRecord(mobiHeader.huffcdic + i)
+            val magic = record.readString(0, 4)
+            if (magic != "CDIC") error("Invalid CDIC record")
+            val length = record.readUInt32(4)
+            val numEntries = record.readUInt32(8)
+            val codeLength = record.readUInt32(12)
+
+            val n = min(1 shl codeLength, numEntries - dictionary.size)
+
+            record.position(length)
+            val buffer = record.slice()
+            for (j in 0..<n) {
+                val offset = buffer.readUInt16(j * 2)
+                val x = buffer.readUInt16(offset)
+                val len = x and 0x7fff
+                val decompressed = x and 0x8000 != 0
+                val data = ByteArray(len)
+                buffer.position(offset + 2)
+                buffer.get(data)
+                dictionary.add(CDICEntry(data, decompressed))
+            }
+
+        }
+
+    }
+
+    override fun decompress(data: ByteArray): ByteArray {
+        val bos = ByteArrayOutputStream()
+
+        val buffer = ByteBuffer.wrap(data)
+
+        var bitsleft = data.size * 8
+        var pos = 0
+        var x = buffer.readUIntX(pos, 8)
+        var bitcount = 32
+
+        while (true) {
+            if (bitcount <= 0) {
+                pos += 4
+                x = buffer.readUIntX(pos, 8)
+                bitcount += 32
+            }
+
+            val code = (x shr bitcount) and ((1L shl 32) - 1)
+            val t1 = table1[(code shr 24).toInt()]
+            var codelen = t1 and 0x1f
+            var maxcode = (((t1.toLong() shr 8) + 1) shl ((32L - codelen).toInt())) - 1
+
+            if (t1 and 0x80 == 0) {
+                while (code < mincodeTable[codelen]) {
+                    codelen++
+                }
+                maxcode = maxcodeTable[codelen]
+            }
+
+            bitcount -= codelen
+            bitsleft -= codelen
+
+            if (bitsleft < 0) {
+                break
+            }
+
+            val index = (maxcode - code) shr ((32 - codelen))
+            val entry = dictionary[index.toInt()]
+            if (!entry.decompressed) {
+                entry.data = decompress(entry.data)
+                entry.decompressed = true
+            }
+
+            bos.write(entry.data)
+
+        }
+
+        return bos.toByteArray()
+    }
+
+    private fun ByteBuffer.readUIntX(offset: Int, maxlen: Int): Long {
+        position(offset)
+        var value = 0L
+        var i = maxlen
+        var bytesLeft = limit() - position()
+        while (i-- > 0 && bytesLeft-- > 0) {
+            value = value or ((get().toLong() and 0xFF) shl (i * 8))
+        }
+        return value
+    }
+
+}

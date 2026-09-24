@@ -1,1 +1,111 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBDb25zdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJlcGxhY2VSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUnNzU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUnVsZVN1YgppbXBvcnQgaW8ubGVnYWRvLmFwcC5leGNlcHRpb24uTm9TdGFja1RyYWNlRXhjZXB0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5Db250ZW50UHJvY2Vzc29yCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kZWNvbXByZXNzZWQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLm5ld0NhbGxSZXNwb25zZUJvZHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmltcG9ydEh0dHBDbGllbnQgYXMgb2tIdHRwQ2xpZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuc291cmNlLlNvdXJjZUhlbHAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbkFycmF5CmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5Db25jdXJyZW50SGFzaE1hcAoKb2JqZWN0IFJ1bGVVcGRhdGUgewogICAgdmFsIGNhY2hlQm9va1NvdXJjZU1hcCA9IENvbmN1cnJlbnRIYXNoTWFwPFN0cmluZywgTGlzdDxCb29rU291cmNlPj4oKQogICAgdmFsIGNhY2hlUnNzU291cmNlTWFwID0gQ29uY3VycmVudEhhc2hNYXA8U3RyaW5nLCBMaXN0PFJzc1NvdXJjZT4+KCkKICAgIHZhbCBjYWNoZVJlcGxhY2VSdWxlTWFwID0gQ29uY3VycmVudEhhc2hNYXA8U3RyaW5nLCBMaXN0PFJlcGxhY2VSdWxlPj4oKQoKICAgIHN1c3BlbmQgZnVuIGNhY2hlU291cmNlKHJ1bGVTdWI6IFJ1bGVTdWIpOiBCb29sZWFuIHsKICAgICAgICB2YWwgdXJsID0gcnVsZVN1Yi51cmwKICAgICAgICB2YWwgdHlwZSA9IHJ1bGVTdWIudHlwZQogICAgICAgIHZhbCBzaWxlbnRVcGRhdGUgPSBydWxlU3ViLnNpbGVudFVwZGF0ZQogICAgICAgIHZhbCB1cGRhdGUgPSBydWxlU3ViLnVwZGF0ZQogICAgICAgIHZhbCB1cGRhdGVJbnRlcnZhbCA9IHJ1bGVTdWIudXBkYXRlSW50ZXJ2YWwKICAgICAgICBpZiAodXBkYXRlICsgdXBkYXRlSW50ZXJ2YWwgKiAzNjAwICogMTAwMEwgPiBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSkgewogICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBydWxlU3ViLnVwZGF0ZSA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgICAgIGFwcERiLnJ1bGVTdWJEYW8udXBkYXRlKHJ1bGVTdWIpCiAgICAgICAgfQogICAgICAgIHZhciB1cFJ1bGVzID0gZmFsc2UKICAgICAgICBva0h0dHBDbGllbnQubmV3Q2FsbFJlc3BvbnNlQm9keSB7CiAgICAgICAgICAgIGlmICh1cmwuZW5kc1dpdGgoIiNyZXF1ZXN0V2l0aG91dFVBIikpIHsKICAgICAgICAgICAgICAgIHVybCh1cmwuc3Vic3RyaW5nQmVmb3JlTGFzdCgiI3JlcXVlc3RXaXRob3V0VUEiKSkKICAgICAgICAgICAgICAgIGhlYWRlcihBcHBDb25zdC5VQV9OQU1FLCAibnVsbCIpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB1cmwodXJsKQogICAgICAgICAgICB9CiAgICAgICAgfS5kZWNvbXByZXNzZWQoKS5ieXRlU3RyZWFtKCkudXNlIHsKICAgICAgICAgICAgd2hlbiAodHlwZSkgewogICAgICAgICAgICAgICAgMCAtPiBHU09OLmZyb21Kc29uQXJyYXk8Qm9va1NvdXJjZT4oaXQpLmdldE9yVGhyb3coKS5sZXQgeyBsaXN0cyAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBzb3VyY2UgPSBsaXN0cy5maXJzdE9yTnVsbCgpID86IHJldHVybkBsZXQKICAgICAgICAgICAgICAgICAgICBpZiAoc291cmNlLmJvb2tTb3VyY2VVcmwuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi5LiN5piv5Lmm5rqQIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgbGlzdHMuZm9yRWFjaCB7IGxpc3QgLT4KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGxvY2FsU291cmNlID0gYXBwRGIuYm9va1NvdXJjZURhby5nZXRCb29rU291cmNlUGFydChsaXN0LmJvb2tTb3VyY2VVcmwpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChsb2NhbFNvdXJjZSA9PSBudWxsIHx8IGxvY2FsU291cmNlLmxhc3RVcGRhdGVUaW1lIDwgbGlzdC5sYXN0VXBkYXRlVGltZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHNpbGVudFVwZGF0ZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChsb2NhbFNvdXJjZSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxpc3QuYm9va1NvdXJjZUdyb3VwID0gbG9jYWxTb3VyY2UuYm9va1NvdXJjZUdyb3VwCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFNvdXJjZUhlbHAuaW5zZXJ0Qm9va1NvdXJjZShsaXN0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVwUnVsZXMgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjYWNoZUJvb2tTb3VyY2VNYXBbdXJsXSA9IGxpc3RzCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIDEgLT4gR1NPTi5mcm9tSnNvbkFycmF5PFJzc1NvdXJjZT4oaXQpLmdldE9yVGhyb3coKS5sZXQgeyBsaXN0cyAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBzb3VyY2UgPSBsaXN0cy5maXJzdE9yTnVsbCgpID86IHJldHVybkBsZXQKICAgICAgICAgICAgICAgICAgICBpZiAoc291cmNlLnNvdXJjZVVybC5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLkuI3mmK/orqLpmIXmupAiKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBsaXN0cy5mb3JFYWNoIHsgbGlzdCAtPgogICAgICAgICAgICAgICAgICAgICAgICB2YWwgbG9jYWxTb3VyY2UgPSBhcHBEYi5yc3NTb3VyY2VEYW8uZ2V0QnlLZXkobGlzdC5zb3VyY2VVcmwpCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChsb2NhbFNvdXJjZSA9PSBudWxsIHx8IGxvY2FsU291cmNlLmxhc3RVcGRhdGVUaW1lIDwgbGlzdC5sYXN0VXBkYXRlVGltZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHNpbGVudFVwZGF0ZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChsb2NhbFNvdXJjZSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxpc3Quc291cmNlR3JvdXAgPSBsb2NhbFNvdXJjZS5zb3VyY2VHcm91cAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTb3VyY2VIZWxwLmluc2VydFJzc1NvdXJjZShsaXN0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY2FjaGVSc3NTb3VyY2VNYXBbdXJsXSA9IGxpc3RzCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIDIgLT4gR1NPTi5mcm9tSnNvbkFycmF5PFJlcGxhY2VSdWxlPihpdCkuZ2V0T3JUaHJvdygpLmxldCB7IGxpc3RzIC0+CiAgICAgICAgICAgICAgICAgICAgbGlzdHMuZm9yRWFjaCB7IGxpc3QgLT4KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG9sZFJ1bGUgPSBhcHBEYi5yZXBsYWNlUnVsZURhby5maW5kQnlJZChsaXN0LmlkKQogICAgICAgICAgICAgICAgICAgICAgICBpZiAob2xkUnVsZSA9PSBudWxsIHx8IGxpc3QucGF0dGVybiAhPSBvbGRSdWxlLnBhdHRlcm4gfHwgbGlzdC5yZXBsYWNlbWVudCAhPSBvbGRSdWxlLnJlcGxhY2VtZW50KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoc2lsZW50VXBkYXRlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYXBwRGIucmVwbGFjZVJ1bGVEYW8uaW5zZXJ0KGxpc3QpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdXBSdWxlcyA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNhY2hlUmVwbGFjZVJ1bGVNYXBbdXJsXSA9IGxpc3RzCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAodXBSdWxlcykgewogICAgICAgICAgICAgICAgQ29udGVudFByb2Nlc3Nvci51cFJlcGxhY2VSdWxlcygpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICB9Cn0=
+package io.legado.app.model
+
+import io.legado.app.constant.AppConst
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BookSource
+import io.legado.app.data.entities.ReplaceRule
+import io.legado.app.data.entities.RssSource
+import io.legado.app.data.entities.RuleSub
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.book.ContentProcessor
+import io.legado.app.help.http.decompressed
+import io.legado.app.help.http.newCallResponseBody
+import io.legado.app.help.http.importHttpClient as okHttpClient
+import io.legado.app.help.source.SourceHelp
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonArray
+import java.util.concurrent.ConcurrentHashMap
+
+object RuleUpdate {
+    val cacheBookSourceMap = ConcurrentHashMap<String, List<BookSource>>()
+    val cacheRssSourceMap = ConcurrentHashMap<String, List<RssSource>>()
+    val cacheReplaceRuleMap = ConcurrentHashMap<String, List<ReplaceRule>>()
+
+    suspend fun cacheSource(ruleSub: RuleSub): Boolean {
+        val url = ruleSub.url
+        val type = ruleSub.type
+        val silentUpdate = ruleSub.silentUpdate
+        val update = ruleSub.update
+        val updateInterval = ruleSub.updateInterval
+        if (update + updateInterval * 3600 * 1000L > System.currentTimeMillis()) {
+            return false
+        } else {
+            ruleSub.update = System.currentTimeMillis()
+            appDb.ruleSubDao.update(ruleSub)
+        }
+        var upRules = false
+        okHttpClient.newCallResponseBody {
+            if (url.endsWith("#requestWithoutUA")) {
+                url(url.substringBeforeLast("#requestWithoutUA"))
+                header(AppConst.UA_NAME, "null")
+            } else {
+                url(url)
+            }
+        }.decompressed().byteStream().use {
+            when (type) {
+                0 -> GSON.fromJsonArray<BookSource>(it).getOrThrow().let { lists ->
+                    val source = lists.firstOrNull() ?: return@let
+                    if (source.bookSourceUrl.isEmpty()) {
+                        throw NoStackTraceException("不是书源")
+                    }
+                    lists.forEach { list ->
+                        val localSource = appDb.bookSourceDao.getBookSourcePart(list.bookSourceUrl)
+                        if (localSource == null || localSource.lastUpdateTime < list.lastUpdateTime) {
+                            if (silentUpdate) {
+                                if (localSource != null) {
+                                    list.bookSourceGroup = localSource.bookSourceGroup
+                                }
+                                SourceHelp.insertBookSource(list)
+                                upRules = true
+                            }
+                            else {
+                                cacheBookSourceMap[url] = lists
+                                return true
+                            }
+                        }
+                    }
+                }
+                1 -> GSON.fromJsonArray<RssSource>(it).getOrThrow().let { lists ->
+                    val source = lists.firstOrNull() ?: return@let
+                    if (source.sourceUrl.isEmpty()) {
+                        throw NoStackTraceException("不是订阅源")
+                    }
+                    lists.forEach { list ->
+                        val localSource = appDb.rssSourceDao.getByKey(list.sourceUrl)
+                        if (localSource == null || localSource.lastUpdateTime < list.lastUpdateTime) {
+                            if (silentUpdate) {
+                                if (localSource != null) {
+                                    list.sourceGroup = localSource.sourceGroup
+                                }
+                                SourceHelp.insertRssSource(list)
+                            }
+                            else {
+                                cacheRssSourceMap[url] = lists
+                                return true
+                            }
+                        }
+                    }
+                }
+                2 -> GSON.fromJsonArray<ReplaceRule>(it).getOrThrow().let { lists ->
+                    lists.forEach { list ->
+                        val oldRule = appDb.replaceRuleDao.findById(list.id)
+                        if (oldRule == null || list.pattern != oldRule.pattern || list.replacement != oldRule.replacement) {
+                            if (silentUpdate) {
+                                appDb.replaceRuleDao.insert(list)
+                                upRules = true
+                            }
+                            else {
+                                cacheReplaceRuleMap[url] = lists
+                                return true
+                            }
+                        }
+                    }
+                }
+            }
+            if (upRules) {
+                ContentProcessor.upReplaceRules()
+            }
+        }
+        return false
+    }
+}

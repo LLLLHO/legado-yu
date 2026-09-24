@@ -1,1 +1,19 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQga290bGluLm1hdGguZmxvb3IKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKaW50ZXJuYWwgZGF0YSBjbGFzcyBTdmdCaXRtYXBTaXplKHZhbCB3aWR0aDogSW50LCB2YWwgaGVpZ2h0OiBJbnQpCgppbnRlcm5hbCBvYmplY3QgU3ZnQml0bWFwU2l6ZVBvbGljeSB7CiAgICBmdW4gZml0V2l0aGluKHNvdXJjZVdpZHRoOiBJbnQsIHNvdXJjZUhlaWdodDogSW50LCBtYXhXaWR0aDogSW50PywgbWF4SGVpZ2h0OiBJbnQ/KTogU3ZnQml0bWFwU2l6ZT8gewogICAgICAgIGlmIChzb3VyY2VXaWR0aCA8PSAwIHx8IHNvdXJjZUhlaWdodCA8PSAwKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCB3aWR0aFNjYWxlID0gbWF4V2lkdGg/LnRha2VJZiB7IGl0ID4gMCB9Py5sZXQgeyBpdC50b0RvdWJsZSgpIC8gc291cmNlV2lkdGggfSA/OiAxLjAKICAgICAgICB2YWwgaGVpZ2h0U2NhbGUgPSBtYXhIZWlnaHQ/LnRha2VJZiB7IGl0ID4gMCB9Py5sZXQgeyBpdC50b0RvdWJsZSgpIC8gc291cmNlSGVpZ2h0IH0gPzogMS4wCiAgICAgICAgdmFsIHNjYWxlID0gbWluKDEuMCwgbWluKHdpZHRoU2NhbGUsIGhlaWdodFNjYWxlKSkKICAgICAgICByZXR1cm4gU3ZnQml0bWFwU2l6ZSgKICAgICAgICAgICAgd2lkdGggPSBmbG9vcihzb3VyY2VXaWR0aCAqIHNjYWxlKS50b0ludCgpLmNvZXJjZUF0TGVhc3QoMSksCiAgICAgICAgICAgIGhlaWdodCA9IGZsb29yKHNvdXJjZUhlaWdodCAqIHNjYWxlKS50b0ludCgpLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.utils
+
+import kotlin.math.floor
+import kotlin.math.min
+
+internal data class SvgBitmapSize(val width: Int, val height: Int)
+
+internal object SvgBitmapSizePolicy {
+    fun fitWithin(sourceWidth: Int, sourceHeight: Int, maxWidth: Int?, maxHeight: Int?): SvgBitmapSize? {
+        if (sourceWidth <= 0 || sourceHeight <= 0) return null
+        val widthScale = maxWidth?.takeIf { it > 0 }?.let { it.toDouble() / sourceWidth } ?: 1.0
+        val heightScale = maxHeight?.takeIf { it > 0 }?.let { it.toDouble() / sourceHeight } ?: 1.0
+        val scale = min(1.0, min(widthScale, heightScale))
+        return SvgBitmapSize(
+            width = floor(sourceWidth * scale).toInt().coerceAtLeast(1),
+            height = floor(sourceHeight * scale).toInt().coerceAtLeast(1)
+        )
+    }
+}

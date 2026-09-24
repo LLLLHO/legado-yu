@@ -1,1 +1,45 @@
-aW1wb3J0IHsgVVJMIH0gZnJvbSAibm9kZTp1cmwiOwppbXBvcnQgZnMgZnJvbSAibm9kZTpmcyI7CmltcG9ydCBwcm9jZXNzIGZyb20gIm5vZGU6cHJvY2VzcyI7CgppZiAoIXByb2Nlc3MuZW52LkdJVEhVQl9FTlYpIHsKICBjb25zb2xlLmxvZygi6Z2eR2l0aHViIFdvcmtGbG93c+eOr+Wig++8jOWPlua2iOaWh+S7tuWkjeWItiIpOwogIHByb2Nlc3MuZXhpdCgpOwp9CmNvbnN0IExFR0FET19BU1NFVFNfV0VCX1ZVRV9ESVIgPSBuZXcgVVJMKAogICIuLi8uLi8uLi9hcHAvc3JjL21haW4vYXNzZXRzL3dlYi92dWUiLAogIGltcG9ydC5tZXRhLnVybCwKKTsKY29uc3QgVlVFX0RJU1RfRElSID0gbmV3IFVSTCgiLi4vZGlzdCIsIGltcG9ydC5tZXRhLnVybCk7Cgpjb25zb2xlLmxvZygiPiBkZWxldGUiLCBMRUdBRE9fQVNTRVRTX1dFQl9WVUVfRElSLnBhdGhuYW1lKTsKLy8g5Yig6ZmkCmZzLnJtKAogIExFR0FET19BU1NFVFNfV0VCX1ZVRV9ESVIsCiAgewogICAgZm9yY2U6IHRydWUsCiAgICByZWN1cnNpdmU6IHRydWUsCiAgfSwKICAoZXJyb3IpID0+IHsKICAgIGlmIChlcnJvcikgY29uc29sZS5sb2coZXJyb3IpOwogICAgY29uc29sZS5sb2coIj4gbWtkaXIiLCBMRUdBRE9fQVNTRVRTX1dFQl9WVUVfRElSLnBhdGhuYW1lKTsKICAgIGZzLm1rZGlyKExFR0FET19BU1NFVFNfV0VCX1ZVRV9ESVIsIChlcnJvcikgPT4gewogICAgICBpZiAoZXJyb3IpIHJldHVybiBjb25zb2xlLmVycm9yKGVycm9yKTsKICAgICAgY29uc29sZS5sb2coIj4gY3AgZGlzdCBmaWxlcyIpOwogICAgICBmcy5jcCgKICAgICAgICBWVUVfRElTVF9ESVIsCiAgICAgICAgTEVHQURPX0FTU0VUU19XRUJfVlVFX0RJUiwKICAgICAgICB7CiAgICAgICAgICByZWN1cnNpdmU6IHRydWUsCiAgICAgICAgfSwKICAgICAgICAoZXJyb3IpID0+IHsKICAgICAgICAgIGlmIChlcnJvcikgewogICAgICAgICAgICBjb25zb2xlLndhcm4oIj4gY3AgZXJyb3IsIHlvdSBtYXkgY29weSBmaWxlcyB5b3Vyc2hlbGYiKTsKICAgICAgICAgICAgdGhyb3cgZXJyb3I7CiAgICAgICAgICB9CiAgICAgICAgICBjb25zb2xlLmxvZygiPiBjcCBzdWNjZXNzIik7CiAgICAgICAgfSwKICAgICAgKTsKICAgIH0pOwogIH0sCik7Cg==
+import { URL } from "node:url";
+import fs from "node:fs";
+import process from "node:process";
+
+if (!process.env.GITHUB_ENV) {
+  console.log("非Github WorkFlows环境，取消文件复制");
+  process.exit();
+}
+const LEGADO_ASSETS_WEB_VUE_DIR = new URL(
+  "../../../app/src/main/assets/web/vue",
+  import.meta.url,
+);
+const VUE_DIST_DIR = new URL("../dist", import.meta.url);
+
+console.log("> delete", LEGADO_ASSETS_WEB_VUE_DIR.pathname);
+// 删除
+fs.rm(
+  LEGADO_ASSETS_WEB_VUE_DIR,
+  {
+    force: true,
+    recursive: true,
+  },
+  (error) => {
+    if (error) console.log(error);
+    console.log("> mkdir", LEGADO_ASSETS_WEB_VUE_DIR.pathname);
+    fs.mkdir(LEGADO_ASSETS_WEB_VUE_DIR, (error) => {
+      if (error) return console.error(error);
+      console.log("> cp dist files");
+      fs.cp(
+        VUE_DIST_DIR,
+        LEGADO_ASSETS_WEB_VUE_DIR,
+        {
+          recursive: true,
+        },
+        (error) => {
+          if (error) {
+            console.warn("> cp error, you may copy files yourshelf");
+            throw error;
+          }
+          console.log("> cp success");
+        },
+      );
+    });
+  },
+);

@@ -1,1 +1,51 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmFzeW5jCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5ydW5CbG9ja2luZwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IGphdmEudXRpbC5Db2xsZWN0aW9ucwppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuQ29uY3VycmVudEhhc2hNYXAKCmNsYXNzIEF1dG9UYXNrQm9va09wZXJhdGlvbkdhdGVUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIHNlcmlhbGl6ZXNPbmx5T3BlcmF0aW9uc0ZvclRoZVNhbWVCb29rKCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgdmFsIGV2ZW50cyA9IENvbGxlY3Rpb25zLnN5bmNocm9uaXplZExpc3QobXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkpCiAgICAgICAgdmFsIGFjdGl2ZUJ5Qm9vayA9IENvbmN1cnJlbnRIYXNoTWFwPFN0cmluZywgSW50PigpCiAgICAgICAgdmFsIG1heEFjdGl2ZUJ5Qm9vayA9IENvbmN1cnJlbnRIYXNoTWFwPFN0cmluZywgSW50PigpCiAgICAgICAgc3VzcGVuZCBmdW4gcnVuKGJvb2s6IFN0cmluZywgbGFiZWw6IFN0cmluZykgPQogICAgICAgICAgICBBdXRvVGFza0Jvb2tPcGVyYXRpb25HYXRlLndpdGhCb29rKGJvb2spIHsKICAgICAgICAgICAgICAgIHZhbCBhY3RpdmUgPSBhY3RpdmVCeUJvb2subWVyZ2UoYm9vaywgMSwgSW50OjpwbHVzKSA/OiAxCiAgICAgICAgICAgICAgICBtYXhBY3RpdmVCeUJvb2suY29tcHV0ZShib29rKSB7IF8sIGN1cnJlbnQgLT4gbWF4T2YoY3VycmVudCA/OiAwLCBhY3RpdmUpIH0KICAgICAgICAgICAgICAgIGV2ZW50cyArPSAiJGxhYmVsOnN0YXJ0IgogICAgICAgICAgICAgICAgZGVsYXkoMjApCiAgICAgICAgICAgICAgICBldmVudHMgKz0gIiRsYWJlbDplbmQiCiAgICAgICAgICAgICAgICBhY3RpdmVCeUJvb2suY29tcHV0ZUlmUHJlc2VudChib29rKSB7IF8sIGN1cnJlbnQgLT4gY3VycmVudCAtIDEgfQogICAgICAgICAgICB9CgogICAgICAgIHZhbCBmaXJzdCA9IGFzeW5jIHsgcnVuKCJib29rIiwgImEiKSB9CiAgICAgICAgdmFsIHNlY29uZCA9IGFzeW5jIHsgcnVuKCJib29rIiwgImIiKSB9CiAgICAgICAgdmFsIG90aGVyID0gYXN5bmMgeyBydW4oIm90aGVyIiwgImMiKSB9CiAgICAgICAgZmlyc3QuYXdhaXQoKQogICAgICAgIHNlY29uZC5hd2FpdCgpCiAgICAgICAgb3RoZXIuYXdhaXQoKQoKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgbWF4QWN0aXZlQnlCb29rWyJib29rIl0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIG1heEFjdGl2ZUJ5Qm9va1sib3RoZXIiXSkKICAgICAgICBhc3NlcnRUcnVlKGV2ZW50cy5pbmRleE9mKCJhOmVuZCIpIDwgZXZlbnRzLmluZGV4T2YoImI6c3RhcnQiKSB8fAogICAgICAgICAgICBldmVudHMuaW5kZXhPZigiYjplbmQiKSA8IGV2ZW50cy5pbmRleE9mKCJhOnN0YXJ0IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByZWplY3RzQmxhbmtCb29rVXJsKCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgQXV0b1Rhc2tCb29rT3BlcmF0aW9uR2F0ZS53aXRoQm9vaygiICAiKSB7IFVuaXQgfQogICAgICAgICAgICB0aHJvdyBBc3NlcnRpb25FcnJvcigiYmxhbmsgVVJMIHNob3VsZCBiZSByZWplY3RlZCIpCiAgICAgICAgfSBjYXRjaCAoZXhwZWN0ZWQ6IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbikgewogICAgICAgICAgICBhc3NlcnRUcnVlKGV4cGVjdGVkLm1lc3NhZ2Uub3JFbXB0eSgpLmNvbnRhaW5zKCJibGFuayIpKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.model
+
+import kotlinx.coroutines.async
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.runBlocking
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.util.Collections
+import java.util.concurrent.ConcurrentHashMap
+
+class AutoTaskBookOperationGateTest {
+
+    @Test
+    fun serializesOnlyOperationsForTheSameBook() = runBlocking {
+        val events = Collections.synchronizedList(mutableListOf<String>())
+        val activeByBook = ConcurrentHashMap<String, Int>()
+        val maxActiveByBook = ConcurrentHashMap<String, Int>()
+        suspend fun run(book: String, label: String) =
+            AutoTaskBookOperationGate.withBook(book) {
+                val active = activeByBook.merge(book, 1, Int::plus) ?: 1
+                maxActiveByBook.compute(book) { _, current -> maxOf(current ?: 0, active) }
+                events += "$label:start"
+                delay(20)
+                events += "$label:end"
+                activeByBook.computeIfPresent(book) { _, current -> current - 1 }
+            }
+
+        val first = async { run("book", "a") }
+        val second = async { run("book", "b") }
+        val other = async { run("other", "c") }
+        first.await()
+        second.await()
+        other.await()
+
+        assertEquals(1, maxActiveByBook["book"])
+        assertEquals(1, maxActiveByBook["other"])
+        assertTrue(events.indexOf("a:end") < events.indexOf("b:start") ||
+            events.indexOf("b:end") < events.indexOf("a:start"))
+    }
+
+    @Test
+    fun rejectsBlankBookUrl() = runBlocking {
+        try {
+            AutoTaskBookOperationGate.withBook("  ") { Unit }
+            throw AssertionError("blank URL should be rejected")
+        } catch (expected: IllegalArgumentException) {
+            assertTrue(expected.message.orEmpty().contains("blank"))
+        }
+    }
+}

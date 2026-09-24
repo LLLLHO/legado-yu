@@ -1,1 +1,19 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlBhZ2VUdXJuUmVzdWx0VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgaG9zdCByZXF1ZXN0cyBhIGNoYXB0ZXIgb25seSBmb3IgYW4gZXhwbGljaXQgYm91bmRhcnkgcmVzdWx0YCgpIHsKICAgICAgICBFcHViUGFnZVR1cm5SZXN1bHQuZW50cmllcy5mb3JFYWNoIHsgcmVzdWx0IC0+CiAgICAgICAgICAgIGlmIChyZXN1bHQgPT0gRXB1YlBhZ2VUdXJuUmVzdWx0LkJvdW5kYXJ5UmVxdWlyZWQpIHsKICAgICAgICAgICAgICAgIGFzc2VydFRydWUocmVzdWx0LnJlcXVpcmVzQm91bmRhcnlOYXZpZ2F0aW9uKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgYXNzZXJ0RmFsc2UocmVzdWx0LnJlcXVpcmVzQm91bmRhcnlOYXZpZ2F0aW9uKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubPageTurnResultTest {
+
+    @Test
+    fun `host requests a chapter only for an explicit boundary result`() {
+        EpubPageTurnResult.entries.forEach { result ->
+            if (result == EpubPageTurnResult.BoundaryRequired) {
+                assertTrue(result.requiresBoundaryNavigation)
+            } else {
+                assertFalse(result.requiresBoundaryNavigation)
+            }
+        }
+    }
+}

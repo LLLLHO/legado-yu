@@ -1,1 +1,40 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5NRDVVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRQcmVmU3RyaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnB1dFByZWZTdHJpbmcKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAoKLyoqIE9uZSBib3VuZGVkIGFuY2hvciBwZXIgb3JkaW5hcnkgYm9vazsgZG9lcyBub3QgbXV0YXRlIHRoZSBkaXJlY3Rvcnkgb3Igc291cmNlIHZhcmlhYmxlcy4gKi8Kb2JqZWN0IFJlYWRlclRleHRQb3NpdGlvblN0b3JlIHsKICAgIEBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKICAgIGRhdGEgY2xhc3MgUG9zaXRpb24odmFsIGNoYXB0ZXJVcmw6IFN0cmluZywgdmFsIHJlbmRlcmVyOiBTdHJpbmcsIHZhbCBvZmZzZXQ6IEludCwgdmFsIGFuY2hvcjogUmVhZGVyVGV4dEFuY2hvcikKICAgIHByaXZhdGUgZnVuIGtleShib29rVXJsOiBTdHJpbmcpID0gInJlYWRlclRleHRBbmNob3IuIiArIE1ENVV0aWxzLm1kNUVuY29kZTE2KGJvb2tVcmwpCgogICAgcHJpdmF0ZSBmdW4gcmVhZChib29rVXJsOiBTdHJpbmcpOiBQb3NpdGlvbj8gPSBydW5DYXRjaGluZyB7CiAgICAgICAgdmFsIGpzb24gPSBhcHBDdHguZ2V0UHJlZlN0cmluZyhrZXkoYm9va1VybCkpPy50YWtlSWYgeyBpdC5sZW5ndGggPD0gNDA5NiB9ID86IHJldHVybkBydW5DYXRjaGluZyBudWxsCiAgICAgICAgR1NPTi5mcm9tSnNvbihqc29uLCBQb3NpdGlvbjo6Y2xhc3MuamF2YSk/LnRha2VJZiB7CiAgICAgICAgICAgIGl0LmNoYXB0ZXJVcmwuaXNOb3RCbGFuaygpICYmIGl0Lm9mZnNldCA+PSAwICYmIGl0LnJlbmRlcmVyIGluIHNldE9mKCJuYXRpdmUiLCAiZXB1YiIpICYmCiAgICAgICAgICAgICAgICBpdC5hbmNob3IuY3VlLmxlbmd0aCBpbiAxLi4xNjAgJiYgaXQuYW5jaG9yLmN1ZU9mZnNldCBpbiAwLi5pdC5hbmNob3IuY3VlLmxlbmd0aAogICAgICAgIH0KICAgIH0uZ2V0T3JOdWxsKCkKCiAgICBmdW4gbmVlZHNOYXRpdmVSZXN0b3JlKGJvb2tVcmw6IFN0cmluZywgY2hhcHRlclVybDogU3RyaW5nLCBvZmZzZXQ6IEludCk6IEJvb2xlYW4gPSByZWFkKGJvb2tVcmwpPy5sZXQgewogICAgICAgIGl0LnJlbmRlcmVyID09ICJlcHViIiAmJiBpdC5jaGFwdGVyVXJsID09IGNoYXB0ZXJVcmwgJiYgaXQub2Zmc2V0ID09IG9mZnNldAogICAgfSA9PSB0cnVlCgogICAgZnVuIHJlc29sdmUoYm9va1VybDogU3RyaW5nLCBjaGFwdGVyVXJsOiBTdHJpbmcsIHJlbmRlcmVyOiBTdHJpbmcsIHRleHQ6IFN0cmluZywgb2Zmc2V0OiBJbnQpOiBJbnQgewogICAgICAgIHZhbCBvbGQgPSByZWFkKGJvb2tVcmwpPy50YWtlSWYgeyBpdC5jaGFwdGVyVXJsID09IGNoYXB0ZXJVcmwgJiYgaXQub2Zmc2V0ID09IG9mZnNldCB9CiAgICAgICAgICAgID86IHJldHVybiBvZmZzZXQuY29lcmNlSW4oMCwgdGV4dC5sZW5ndGgpCiAgICAgICAgcmV0dXJuIG9sZC5hbmNob3IubG9jYXRlKHRleHQsIG9mZnNldCkgPzogaWYgKG9sZC5yZW5kZXJlciAhPSByZW5kZXJlcikgMCBlbHNlIG9mZnNldC5jb2VyY2VJbigwLCB0ZXh0Lmxlbmd0aCkKICAgIH0KCiAgICBmdW4gcmVtZW1iZXIoYm9va1VybDogU3RyaW5nLCBjaGFwdGVyVXJsOiBTdHJpbmcsIHJlbmRlcmVyOiBTdHJpbmcsIHRleHQ6IFN0cmluZywgb2Zmc2V0OiBJbnQsIHRleHRTdGFydDogSW50ID0gMCkgewogICAgICAgIGlmICh0ZXh0LmlzQmxhbmsoKSkgcmV0dXJuCiAgICAgICAgdmFsIHBvc2l0aW9uID0gUG9zaXRpb24oY2hhcHRlclVybCwgcmVuZGVyZXIsIG9mZnNldCwKICAgICAgICAgICAgUmVhZGVyVGV4dEFuY2hvci5jYXB0dXJlKHRleHQsIChvZmZzZXQgLSB0ZXh0U3RhcnQpLmNvZXJjZUluKDAsIHRleHQubGVuZ3RoKSkpCiAgICAgICAgdmFsIGpzb24gPSBHU09OLnRvSnNvbihwb3NpdGlvbikKICAgICAgICBpZiAoYXBwQ3R4LmdldFByZWZTdHJpbmcoa2V5KGJvb2tVcmwpKSAhPSBqc29uKSBhcHBDdHgucHV0UHJlZlN0cmluZyhrZXkoYm9va1VybCksIGpzb24pCiAgICB9Cn0K
+package io.legado.app.help.book
+
+import io.legado.app.utils.GSON
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.putPrefString
+import splitties.init.appCtx
+
+/** One bounded anchor per ordinary book; does not mutate the directory or source variables. */
+object ReaderTextPositionStore {
+    @androidx.annotation.Keep
+    data class Position(val chapterUrl: String, val renderer: String, val offset: Int, val anchor: ReaderTextAnchor)
+    private fun key(bookUrl: String) = "readerTextAnchor." + MD5Utils.md5Encode16(bookUrl)
+
+    private fun read(bookUrl: String): Position? = runCatching {
+        val json = appCtx.getPrefString(key(bookUrl))?.takeIf { it.length <= 4096 } ?: return@runCatching null
+        GSON.fromJson(json, Position::class.java)?.takeIf {
+            it.chapterUrl.isNotBlank() && it.offset >= 0 && it.renderer in setOf("native", "epub") &&
+                it.anchor.cue.length in 1..160 && it.anchor.cueOffset in 0..it.anchor.cue.length
+        }
+    }.getOrNull()
+
+    fun needsNativeRestore(bookUrl: String, chapterUrl: String, offset: Int): Boolean = read(bookUrl)?.let {
+        it.renderer == "epub" && it.chapterUrl == chapterUrl && it.offset == offset
+    } == true
+
+    fun resolve(bookUrl: String, chapterUrl: String, renderer: String, text: String, offset: Int): Int {
+        val old = read(bookUrl)?.takeIf { it.chapterUrl == chapterUrl && it.offset == offset }
+            ?: return offset.coerceIn(0, text.length)
+        return old.anchor.locate(text, offset) ?: if (old.renderer != renderer) 0 else offset.coerceIn(0, text.length)
+    }
+
+    fun remember(bookUrl: String, chapterUrl: String, renderer: String, text: String, offset: Int, textStart: Int = 0) {
+        if (text.isBlank()) return
+        val position = Position(chapterUrl, renderer, offset,
+            ReaderTextAnchor.capture(text, (offset - textStart).coerceIn(0, text.length)))
+        val json = GSON.toJson(position)
+        if (appCtx.getPrefString(key(bookUrl)) != json) appCtx.putPrefString(key(bookUrl), json)
+    }
+}

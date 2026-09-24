@@ -1,1 +1,111 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCgovKioKICogR2VvbWV0cnkgYW5kIHZpc3VhbCBjb250cmFjdCBmb3IgdGhlIHJlYWRlci1vd25lZCBwYWdlIGNocm9tZS4KICoKICogVGhpcyBvYmplY3QgaW50ZW50aW9uYWxseSBjb250YWlucyBubyBwYWdlLXNwZWNpZmljIHRleHQuICBUZXh0IGFuZCBvdGhlcgogKiByYXBpZGx5IGNoYW5naW5nIHZhbHVlcyBiZWxvbmcgdG8gW0VwdWJSZWFkZXJDaHJvbWVEYXRhXSBhbmQgbXVzdCBub3QgYWx0ZXIKICogYSBjaGFwdGVyIGxheW91dC9jYWNoZSBpZGVudGl0eS4KICovCmRhdGEgY2xhc3MgRXB1YlJlYWRlckNocm9tZUNvbmZpZygKICAgIHZhbCBlbmFibGVkOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgaGVhZGVyRW5hYmxlZDogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGZvb3RlckVuYWJsZWQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBoaWRlSGVhZGVyT25DaGFwdGVyRmlyc3RQYWdlOiBCb29sZWFuID0gdHJ1ZSwKICAgIHZhbCBoZWFkZXJIZWlnaHRQeDogSW50ID0gMCwKICAgIHZhbCBmb290ZXJIZWlnaHRQeDogSW50ID0gMCwKICAgIHZhbCBoZWFkZXJQYWRkaW5nTGVmdFB4OiBJbnQgPSAwLAogICAgdmFsIGhlYWRlclBhZGRpbmdUb3BQeDogSW50ID0gMCwKICAgIHZhbCBoZWFkZXJQYWRkaW5nUmlnaHRQeDogSW50ID0gMCwKICAgIHZhbCBoZWFkZXJQYWRkaW5nQm90dG9tUHg6IEludCA9IDAsCiAgICB2YWwgZm9vdGVyUGFkZGluZ0xlZnRQeDogSW50ID0gMCwKICAgIHZhbCBmb290ZXJQYWRkaW5nVG9wUHg6IEludCA9IDAsCiAgICB2YWwgZm9vdGVyUGFkZGluZ1JpZ2h0UHg6IEludCA9IDAsCiAgICB2YWwgZm9vdGVyUGFkZGluZ0JvdHRvbVB4OiBJbnQgPSAwLAogICAgdmFsIHRleHRTaXplUHg6IEZsb2F0ID0gMTJmLAogICAgdmFsIHRleHRDb2xvcjogSW50ID0gQ29sb3IuVFJBTlNQQVJFTlQsCiAgICB2YWwgZGl2aWRlckNvbG9yOiBJbnQgPSBDb2xvci5UUkFOU1BBUkVOVCwKICAgIHZhbCBoZWFkZXJEaXZpZGVyRW5hYmxlZDogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGZvb3RlckRpdmlkZXJFbmFibGVkOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgYmFja2dyb3VuZENvbG9yOiBJbnQgPSBDb2xvci5UUkFOU1BBUkVOVCwKICAgIHZhbCBiYWNrZ3JvdW5kQWxwaGE6IEZsb2F0ID0gMGYsCiAgICB2YWwgaGVhZGVyTGVmdDogRXB1YlJlYWRlckNocm9tZUZpZWxkID0gRXB1YlJlYWRlckNocm9tZUZpZWxkLk5PTkUsCiAgICB2YWwgaGVhZGVyQ2VudGVyOiBFcHViUmVhZGVyQ2hyb21lRmllbGQgPSBFcHViUmVhZGVyQ2hyb21lRmllbGQuTk9ORSwKICAgIHZhbCBoZWFkZXJSaWdodDogRXB1YlJlYWRlckNocm9tZUZpZWxkID0gRXB1YlJlYWRlckNocm9tZUZpZWxkLk5PTkUsCiAgICB2YWwgZm9vdGVyTGVmdDogRXB1YlJlYWRlckNocm9tZUZpZWxkID0gRXB1YlJlYWRlckNocm9tZUZpZWxkLk5PTkUsCiAgICB2YWwgZm9vdGVyQ2VudGVyOiBFcHViUmVhZGVyQ2hyb21lRmllbGQgPSBFcHViUmVhZGVyQ2hyb21lRmllbGQuTk9ORSwKICAgIHZhbCBmb290ZXJSaWdodDogRXB1YlJlYWRlckNocm9tZUZpZWxkID0gRXB1YlJlYWRlckNocm9tZUZpZWxkLk5PTkUsCiAgICB2YWwgZ2VvbWV0cnlSZXZpc2lvbjogTG9uZyA9IDBMCikgewoKICAgIHZhbCByZXNlcnZlZEhlYWRlckhlaWdodFB4OiBJbnQKICAgICAgICBnZXQoKSA9IGlmIChlbmFibGVkICYmIGhlYWRlckVuYWJsZWQpIGhlYWRlckhlaWdodFB4LmNvZXJjZUF0TGVhc3QoMCkgZWxzZSAwCgogICAgdmFsIHJlc2VydmVkRm9vdGVySGVpZ2h0UHg6IEludAogICAgICAgIGdldCgpID0gaWYgKGVuYWJsZWQgJiYgZm9vdGVyRW5hYmxlZCkgZm9vdGVySGVpZ2h0UHguY29lcmNlQXRMZWFzdCgwKSBlbHNlIDAKCiAgICAvKioKICAgICAqIENsYW1wIGdlb21ldHJ5IHRvIHRoZSBhdmFpbGFibGUgcGFnZSBoZWlnaHQgd2l0aG91dCBhbGxvd2luZyBhIG5lZ2F0aXZlCiAgICAgKiBjb250ZW50IHJlZ2lvbi4gIFRoZSBkaXNhYmxlZC9kZWZhdWx0IGNvbmZpZ3VyYXRpb24gcmVtYWlucyBieXRlLWZvci1ieXRlCiAgICAgKiBlcXVpdmFsZW50IHRvIHRoZSBvbGQgbGF5b3V0IGNvbnRyYWN0LgogICAgICovCiAgICBmdW4gbm9ybWFsaXplZEZvclBhZ2UocGFnZUhlaWdodFB4OiBJbnQpOiBFcHViUmVhZGVyQ2hyb21lQ29uZmlnIHsKICAgICAgICBpZiAoIWVuYWJsZWQgfHwgKCFoZWFkZXJFbmFibGVkICYmICFmb290ZXJFbmFibGVkKSkgcmV0dXJuIERJU0FCTEVECiAgICAgICAgdmFsIGF2YWlsYWJsZSA9IHBhZ2VIZWlnaHRQeC5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgdmFsIGhlYWRlciA9IGlmIChoZWFkZXJFbmFibGVkKSBoZWFkZXJIZWlnaHRQeC5jb2VyY2VJbigwLCBhdmFpbGFibGUpIGVsc2UgMAogICAgICAgIHZhbCBmb290ZXJMaW1pdCA9IChhdmFpbGFibGUgLSBoZWFkZXIpLmNvZXJjZUF0TGVhc3QoMCkKICAgICAgICB2YWwgZm9vdGVyID0gaWYgKGZvb3RlckVuYWJsZWQpIGZvb3RlckhlaWdodFB4LmNvZXJjZUluKDAsIGZvb3RlckxpbWl0KSBlbHNlIDAKICAgICAgICByZXR1cm4gY29weSgKICAgICAgICAgICAgaGVhZGVySGVpZ2h0UHggPSBoZWFkZXIsCiAgICAgICAgICAgIGZvb3RlckhlaWdodFB4ID0gZm9vdGVyLAogICAgICAgICAgICBoZWFkZXJQYWRkaW5nTGVmdFB4ID0gaGVhZGVyUGFkZGluZ0xlZnRQeC5jb2VyY2VBdExlYXN0KDApLAogICAgICAgICAgICBoZWFkZXJQYWRkaW5nVG9wUHggPSBoZWFkZXJQYWRkaW5nVG9wUHguY29lcmNlQXRMZWFzdCgwKSwKICAgICAgICAgICAgaGVhZGVyUGFkZGluZ1JpZ2h0UHggPSBoZWFkZXJQYWRkaW5nUmlnaHRQeC5jb2VyY2VBdExlYXN0KDApLAogICAgICAgICAgICBoZWFkZXJQYWRkaW5nQm90dG9tUHggPSBoZWFkZXJQYWRkaW5nQm90dG9tUHguY29lcmNlQXRMZWFzdCgwKSwKICAgICAgICAgICAgZm9vdGVyUGFkZGluZ0xlZnRQeCA9IGZvb3RlclBhZGRpbmdMZWZ0UHguY29lcmNlQXRMZWFzdCgwKSwKICAgICAgICAgICAgZm9vdGVyUGFkZGluZ1RvcFB4ID0gZm9vdGVyUGFkZGluZ1RvcFB4LmNvZXJjZUF0TGVhc3QoMCksCiAgICAgICAgICAgIGZvb3RlclBhZGRpbmdSaWdodFB4ID0gZm9vdGVyUGFkZGluZ1JpZ2h0UHguY29lcmNlQXRMZWFzdCgwKSwKICAgICAgICAgICAgZm9vdGVyUGFkZGluZ0JvdHRvbVB4ID0gZm9vdGVyUGFkZGluZ0JvdHRvbVB4LmNvZXJjZUF0TGVhc3QoMCksCiAgICAgICAgICAgIHRleHRTaXplUHggPSB0ZXh0U2l6ZVB4LnRha2VJZiB7IGl0LmlzRmluaXRlKCkgJiYgaXQgPiAwZiB9ID86IDEyZiwKICAgICAgICAgICAgYmFja2dyb3VuZEFscGhhID0gYmFja2dyb3VuZEFscGhhLmNvZXJjZUluKDBmLCAxZikKICAgICAgICApCiAgICB9CgogICAgLyoqIFN0YWJsZSBrZXkgZm9yIGdlb21ldHJ5L2NhY2hlIGlkZW50aXR5OyBkeW5hbWljIGNvbnRlbnQgaXMgZGVsaWJlcmF0ZWx5IGV4Y2x1ZGVkLiAqLwogICAgZnVuIGdlb21ldHJ5S2V5KCk6IFN0cmluZyA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICBhcHBlbmQoZW5hYmxlZCkuYXBwZW5kKCd8JykKICAgICAgICBhcHBlbmQoaGVhZGVyRW5hYmxlZCkuYXBwZW5kKCd8JykuYXBwZW5kKGZvb3RlckVuYWJsZWQpLmFwcGVuZCgnfCcpCiAgICAgICAgYXBwZW5kKGhpZGVIZWFkZXJPbkNoYXB0ZXJGaXJzdFBhZ2UpLmFwcGVuZCgnfCcpCiAgICAgICAgYXBwZW5kKHJlc2VydmVkSGVhZGVySGVpZ2h0UHgpLmFwcGVuZCgnfCcpLmFwcGVuZChyZXNlcnZlZEZvb3RlckhlaWdodFB4KS5hcHBlbmQoJ3wnKQogICAgICAgIGFwcGVuZChoZWFkZXJQYWRkaW5nTGVmdFB4KS5hcHBlbmQoJywnKS5hcHBlbmQoaGVhZGVyUGFkZGluZ1RvcFB4KS5hcHBlbmQoJywnKQogICAgICAgIGFwcGVuZChoZWFkZXJQYWRkaW5nUmlnaHRQeCkuYXBwZW5kKCcsJykuYXBwZW5kKGhlYWRlclBhZGRpbmdCb3R0b21QeCkuYXBwZW5kKCd8JykKICAgICAgICBhcHBlbmQoZm9vdGVyUGFkZGluZ0xlZnRQeCkuYXBwZW5kKCcsJykuYXBwZW5kKGZvb3RlclBhZGRpbmdUb3BQeCkuYXBwZW5kKCcsJykKICAgICAgICBhcHBlbmQoZm9vdGVyUGFkZGluZ1JpZ2h0UHgpLmFwcGVuZCgnLCcpLmFwcGVuZChmb290ZXJQYWRkaW5nQm90dG9tUHgpLmFwcGVuZCgnfCcpCiAgICAgICAgYXBwZW5kKHRleHRTaXplUHgpLmFwcGVuZCgnfCcpLmFwcGVuZCh0ZXh0Q29sb3IpLmFwcGVuZCgnfCcpCiAgICAgICAgYXBwZW5kKGRpdmlkZXJDb2xvcikuYXBwZW5kKCd8JykuYXBwZW5kKGhlYWRlckRpdmlkZXJFbmFibGVkKS5hcHBlbmQoJ3wnKQogICAgICAgIGFwcGVuZChmb290ZXJEaXZpZGVyRW5hYmxlZCkuYXBwZW5kKCd8JykuYXBwZW5kKGJhY2tncm91bmRDb2xvcikuYXBwZW5kKCd8JykKICAgICAgICBhcHBlbmQoYmFja2dyb3VuZEFscGhhKS5hcHBlbmQoJ3wnKS5hcHBlbmQoZ2VvbWV0cnlSZXZpc2lvbikKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICB2YWwgRElTQUJMRUQgPSBFcHViUmVhZGVyQ2hyb21lQ29uZmlnKCkKICAgIH0KfQoKLyoqIENsYXNzaWMgcmVhZGVyIGluZm9ybWF0aW9uIGZpZWxkcyBzdXBwb3J0ZWQgYnkgdGhlIGVtYmVkZGVkIFdlYlZpZXcgY2hyb21lLiAqLwplbnVtIGNsYXNzIEVwdWJSZWFkZXJDaHJvbWVGaWVsZCB7CiAgICBOT05FLAogICAgQk9PS19OQU1FLAogICAgQ0hBUFRFUl9USVRMRSwKICAgIFRJTUUsCiAgICBCQVRURVJZLAogICAgQkFUVEVSWV9QRVJDRU5UQUdFLAogICAgUEFHRSwKICAgIFRPVEFMX1BST0dSRVNTLAogICAgQ0hBUFRFUl9QUk9HUkVTUywKICAgIFBBR0VfQU5EX1RPVEFMLAogICAgVElNRV9CQVRURVJZLAogICAgVElNRV9CQVRURVJZX1BFUkNFTlRBR0UKfQo=
+package io.legado.app.model.localBook.epubcore.layout
+
+import android.graphics.Color
+
+/**
+ * Geometry and visual contract for the reader-owned page chrome.
+ *
+ * This object intentionally contains no page-specific text.  Text and other
+ * rapidly changing values belong to [EpubReaderChromeData] and must not alter
+ * a chapter layout/cache identity.
+ */
+data class EpubReaderChromeConfig(
+    val enabled: Boolean = false,
+    val headerEnabled: Boolean = false,
+    val footerEnabled: Boolean = false,
+    val hideHeaderOnChapterFirstPage: Boolean = true,
+    val headerHeightPx: Int = 0,
+    val footerHeightPx: Int = 0,
+    val headerPaddingLeftPx: Int = 0,
+    val headerPaddingTopPx: Int = 0,
+    val headerPaddingRightPx: Int = 0,
+    val headerPaddingBottomPx: Int = 0,
+    val footerPaddingLeftPx: Int = 0,
+    val footerPaddingTopPx: Int = 0,
+    val footerPaddingRightPx: Int = 0,
+    val footerPaddingBottomPx: Int = 0,
+    val textSizePx: Float = 12f,
+    val textColor: Int = Color.TRANSPARENT,
+    val dividerColor: Int = Color.TRANSPARENT,
+    val headerDividerEnabled: Boolean = false,
+    val footerDividerEnabled: Boolean = false,
+    val backgroundColor: Int = Color.TRANSPARENT,
+    val backgroundAlpha: Float = 0f,
+    val headerLeft: EpubReaderChromeField = EpubReaderChromeField.NONE,
+    val headerCenter: EpubReaderChromeField = EpubReaderChromeField.NONE,
+    val headerRight: EpubReaderChromeField = EpubReaderChromeField.NONE,
+    val footerLeft: EpubReaderChromeField = EpubReaderChromeField.NONE,
+    val footerCenter: EpubReaderChromeField = EpubReaderChromeField.NONE,
+    val footerRight: EpubReaderChromeField = EpubReaderChromeField.NONE,
+    val geometryRevision: Long = 0L
+) {
+
+    val reservedHeaderHeightPx: Int
+        get() = if (enabled && headerEnabled) headerHeightPx.coerceAtLeast(0) else 0
+
+    val reservedFooterHeightPx: Int
+        get() = if (enabled && footerEnabled) footerHeightPx.coerceAtLeast(0) else 0
+
+    /**
+     * Clamp geometry to the available page height without allowing a negative
+     * content region.  The disabled/default configuration remains byte-for-byte
+     * equivalent to the old layout contract.
+     */
+    fun normalizedForPage(pageHeightPx: Int): EpubReaderChromeConfig {
+        if (!enabled || (!headerEnabled && !footerEnabled)) return DISABLED
+        val available = pageHeightPx.coerceAtLeast(1)
+        val header = if (headerEnabled) headerHeightPx.coerceIn(0, available) else 0
+        val footerLimit = (available - header).coerceAtLeast(0)
+        val footer = if (footerEnabled) footerHeightPx.coerceIn(0, footerLimit) else 0
+        return copy(
+            headerHeightPx = header,
+            footerHeightPx = footer,
+            headerPaddingLeftPx = headerPaddingLeftPx.coerceAtLeast(0),
+            headerPaddingTopPx = headerPaddingTopPx.coerceAtLeast(0),
+            headerPaddingRightPx = headerPaddingRightPx.coerceAtLeast(0),
+            headerPaddingBottomPx = headerPaddingBottomPx.coerceAtLeast(0),
+            footerPaddingLeftPx = footerPaddingLeftPx.coerceAtLeast(0),
+            footerPaddingTopPx = footerPaddingTopPx.coerceAtLeast(0),
+            footerPaddingRightPx = footerPaddingRightPx.coerceAtLeast(0),
+            footerPaddingBottomPx = footerPaddingBottomPx.coerceAtLeast(0),
+            textSizePx = textSizePx.takeIf { it.isFinite() && it > 0f } ?: 12f,
+            backgroundAlpha = backgroundAlpha.coerceIn(0f, 1f)
+        )
+    }
+
+    /** Stable key for geometry/cache identity; dynamic content is deliberately excluded. */
+    fun geometryKey(): String = buildString {
+        append(enabled).append('|')
+        append(headerEnabled).append('|').append(footerEnabled).append('|')
+        append(hideHeaderOnChapterFirstPage).append('|')
+        append(reservedHeaderHeightPx).append('|').append(reservedFooterHeightPx).append('|')
+        append(headerPaddingLeftPx).append(',').append(headerPaddingTopPx).append(',')
+        append(headerPaddingRightPx).append(',').append(headerPaddingBottomPx).append('|')
+        append(footerPaddingLeftPx).append(',').append(footerPaddingTopPx).append(',')
+        append(footerPaddingRightPx).append(',').append(footerPaddingBottomPx).append('|')
+        append(textSizePx).append('|').append(textColor).append('|')
+        append(dividerColor).append('|').append(headerDividerEnabled).append('|')
+        append(footerDividerEnabled).append('|').append(backgroundColor).append('|')
+        append(backgroundAlpha).append('|').append(geometryRevision)
+    }
+
+    companion object {
+        val DISABLED = EpubReaderChromeConfig()
+    }
+}
+
+/** Classic reader information fields supported by the embedded WebView chrome. */
+enum class EpubReaderChromeField {
+    NONE,
+    BOOK_NAME,
+    CHAPTER_TITLE,
+    TIME,
+    BATTERY,
+    BATTERY_PERCENTAGE,
+    PAGE,
+    TOTAL_PROGRESS,
+    CHAPTER_PROGRESS,
+    PAGE_AND_TOTAL,
+    TIME_BATTERY,
+    TIME_BATTERY_PERCENTAGE
+}

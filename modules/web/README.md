@@ -1,1 +1,19 @@
-IyDpmIXor7t3ZWLnq68KIOS9v+eUqHZ1ZTMgd2Vi5Lmm5p625ZKMd2Vi5rqQ57yW6L6RCiMjIOi3r+eUsQoqIGh0dHA6Ly9sb2NhbGhvc3Q6ODA4MC8g5Lmm5p62CiogaHR0cDovL2xvY2FsaG9zdDo4MDgwLyMvYm9va1NvdXJjZSDkuabmupDnvJbovpEKKiBodHRwOi8vbG9jYWxob3N0OjgwODAvIy9yc3NTb3VyY2Ug6K6i6ZiF5rqQ57yW6L6RCgojIyDlhbzlrrnmgKcKCnwgIVtJRV0oaHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L25wbS9AYnJvd3Nlci1sb2dvcy9lZGdlL2VkZ2VfMzJ4MzIucG5nKSB8ICFbRmlyZWZveF0oaHR0cHM6Ly9jZG4uanNkZWxpdnIubmV0L25wbS9AYnJvd3Nlci1sb2dvcy9maXJlZm94L2ZpcmVmb3hfMzJ4MzIucG5nKSB8ICFbQ2hyb21lXShodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvbnBtL0Bicm93c2VyLWxvZ29zL2Nocm9tZS9jaHJvbWVfMzJ4MzIucG5nKSB8ICFbU2FmYXJpXShodHRwczovL2Nkbi5qc2RlbGl2ci5uZXQvbnBtL0Bicm93c2VyLWxvZ29zL3NhZmFyaS9zYWZhcmlfMzJ4MzIucG5nKSB8CnwgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSB8IC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSB8IC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSB8IC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSB8CnwgRWRnZSDiiaUgODUgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHwgRmlyZWZveCDiiaUgNzkgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfCBDaHJvbWUg4omlIDg1ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB8IFNhZmFyaSDiiaUgMTQuMSAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfAoKIyMg5byA5Y+RCj4g6ZyA6KaB6ZiF6K+7YXBw5o+Q5L6b5ZCO56uv5pyN5YqhCgpgYGBiYXNoCnBucG0gZGV2CmBgYAo=
+# 阅读web端
+ 使用vue3 web书架和web源编辑
+## 路由
+* http://localhost:8080/ 书架
+* http://localhost:8080/#/bookSource 书源编辑
+* http://localhost:8080/#/rssSource 订阅源编辑
+
+## 兼容性
+
+| ![IE](https://cdn.jsdelivr.net/npm/@browser-logos/edge/edge_32x32.png) | ![Firefox](https://cdn.jsdelivr.net/npm/@browser-logos/firefox/firefox_32x32.png) | ![Chrome](https://cdn.jsdelivr.net/npm/@browser-logos/chrome/chrome_32x32.png) | ![Safari](https://cdn.jsdelivr.net/npm/@browser-logos/safari/safari_32x32.png) |
+| ---------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------ |
+| Edge ≥ 85                                                              | Firefox ≥ 79                                                                      | Chrome ≥ 85                                                                    | Safari ≥ 14.1                                                                    |
+
+## 开发
+> 需要阅读app提供后端服务
+
+```bash
+pnpm dev
+```

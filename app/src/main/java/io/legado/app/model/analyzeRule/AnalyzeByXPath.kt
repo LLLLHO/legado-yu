@@ -1,1 +1,155 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlCgppbXBvcnQgYW5kcm9pZC50ZXh0LlRleHRVdGlscwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBvcmcuanNvdXAuSnNvdXAKaW1wb3J0IG9yZy5qc291cC5ub2Rlcy5Eb2N1bWVudAppbXBvcnQgb3JnLmpzb3VwLm5vZGVzLkVsZW1lbnQKaW1wb3J0IG9yZy5qc291cC5wYXJzZXIuUGFyc2VyCmltcG9ydCBvcmcuanNvdXAuc2VsZWN0LkVsZW1lbnRzCmltcG9ydCBvcmcuc2VpbWljcmF3bGVyLnhwYXRoLkpYRG9jdW1lbnQKaW1wb3J0IG9yZy5zZWltaWNyYXdsZXIueHBhdGguSlhOb2RlCgpAS2VlcApjbGFzcyBBbmFseXplQnlYUGF0aChkb2M6IEFueSkgewogICAgcHJpdmF0ZSB2YXIganhOb2RlOiBBbnkgPSBwYXJzZShkb2MpCgogICAgcHJpdmF0ZSBmdW4gcGFyc2UoZG9jOiBBbnkpOiBBbnkgewogICAgICAgIHJldHVybiB3aGVuIChkb2MpIHsKICAgICAgICAgICAgaXMgSlhOb2RlIC0+IGlmIChkb2MuaXNFbGVtZW50KSBkb2MgZWxzZSBzdHJUb0pYRG9jdW1lbnQoZG9jLnRvU3RyaW5nKCkpCiAgICAgICAgICAgIGlzIERvY3VtZW50IC0+IEpYRG9jdW1lbnQuY3JlYXRlKGRvYykKICAgICAgICAgICAgaXMgRWxlbWVudCAtPiBKWERvY3VtZW50LmNyZWF0ZShFbGVtZW50cyhkb2MpKQogICAgICAgICAgICBpcyBFbGVtZW50cyAtPiBKWERvY3VtZW50LmNyZWF0ZShkb2MpCiAgICAgICAgICAgIGVsc2UgLT4gc3RyVG9KWERvY3VtZW50KGRvYy50b1N0cmluZygpKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzdHJUb0pYRG9jdW1lbnQoaHRtbDogU3RyaW5nKTogSlhEb2N1bWVudCB7CiAgICAgICAgdmFyIGh0bWwxID0gaHRtbAogICAgICAgIGlmIChodG1sMS5lbmRzV2l0aCgiPC90ZD4iKSkgewogICAgICAgICAgICBodG1sMSA9ICI8dHI+JHtodG1sMX08L3RyPiIKICAgICAgICB9CiAgICAgICAgaWYgKGh0bWwxLmVuZHNXaXRoKCI8L3RyPiIpIHx8IGh0bWwxLmVuZHNXaXRoKCI8L3Rib2R5PiIpKSB7CiAgICAgICAgICAgIGh0bWwxID0gIjx0YWJsZT4ke2h0bWwxfTwvdGFibGU+IgogICAgICAgIH0KICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBpZiAoaHRtbDEudHJpbSgpLnN0YXJ0c1dpdGgoIjw/eG1sIiwgdHJ1ZSkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBKWERvY3VtZW50LmNyZWF0ZShKc291cC5wYXJzZShodG1sMSwgUGFyc2VyLnhtbFBhcnNlcigpKSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gSlhEb2N1bWVudC5jcmVhdGUoaHRtbDEpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0UmVzdWx0KHhQYXRoOiBTdHJpbmcpOiBMaXN0PEpYTm9kZT4/IHsKICAgICAgICB2YWwgbm9kZSA9IGp4Tm9kZQogICAgICAgIHJldHVybiBpZiAobm9kZSBpcyBKWE5vZGUpIHsKICAgICAgICAgICAgbm9kZS5zZWwoeFBhdGgpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgKG5vZGUgYXMgSlhEb2N1bWVudCkuc2VsTih4UGF0aCkKICAgICAgICB9CiAgICB9CgogICAgaW50ZXJuYWwgZnVuIGdldEVsZW1lbnRzKHhQYXRoOiBTdHJpbmcpOiBMaXN0PEpYTm9kZT4/IHsKCiAgICAgICAgaWYgKHhQYXRoLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKCiAgICAgICAgdmFsIGp4Tm9kZXMgPSBBcnJheUxpc3Q8SlhOb2RlPigpCiAgICAgICAgdmFsIHJ1bGVBbmFseXplcyA9IFJ1bGVBbmFseXplcih4UGF0aCkKICAgICAgICB2YWwgcnVsZXMgPSBydWxlQW5hbHl6ZXMuc3BsaXRSdWxlKCImJiIsICJ8fCIsICIlJSIpCgogICAgICAgIGlmIChydWxlcy5zaXplID09IDEpIHsKICAgICAgICAgICAgcmV0dXJuIGdldFJlc3VsdChydWxlc1swXSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwgcmVzdWx0cyA9IEFycmF5TGlzdDxMaXN0PEpYTm9kZT4+KCkKICAgICAgICAgICAgZm9yIChybCBpbiBydWxlcykgewogICAgICAgICAgICAgICAgdmFsIHRlbXAgPSBnZXRFbGVtZW50cyhybCkKICAgICAgICAgICAgICAgIGlmICghdGVtcC5pc051bGxPckVtcHR5KCkpIHsKICAgICAgICAgICAgICAgICAgICByZXN1bHRzLmFkZCh0ZW1wKQogICAgICAgICAgICAgICAgICAgIGlmICh0ZW1wLmlzTm90RW1wdHkoKSAmJiBydWxlQW5hbHl6ZXMuZWxlbWVudHNUeXBlID09ICJ8fCIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHJlc3VsdHMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBpZiAoIiUlIiA9PSBydWxlQW5hbHl6ZXMuZWxlbWVudHNUeXBlKSB7CiAgICAgICAgICAgICAgICAgICAgZm9yIChpIGluIHJlc3VsdHNbMF0uaW5kaWNlcykgewogICAgICAgICAgICAgICAgICAgICAgICBmb3IgKHRlbXAgaW4gcmVzdWx0cykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGkgPCB0ZW1wLnNpemUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBqeE5vZGVzLmFkZCh0ZW1wW2ldKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBmb3IgKHRlbXAgaW4gcmVzdWx0cykgewogICAgICAgICAgICAgICAgICAgICAgICBqeE5vZGVzLmFkZEFsbCh0ZW1wKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4ganhOb2RlcwogICAgfQoKICAgIGludGVybmFsIGZ1biBnZXRTdHJpbmdMaXN0KHhQYXRoOiBTdHJpbmcpOiBMaXN0PFN0cmluZz4gewoKICAgICAgICB2YWwgcmVzdWx0ID0gQXJyYXlMaXN0PFN0cmluZz4oKQogICAgICAgIHZhbCBydWxlQW5hbHl6ZXMgPSBSdWxlQW5hbHl6ZXIoeFBhdGgpCiAgICAgICAgdmFsIHJ1bGVzID0gcnVsZUFuYWx5emVzLnNwbGl0UnVsZSgiJiYiLCAifHwiLCAiJSUiKQoKICAgICAgICBpZiAocnVsZXMuc2l6ZSA9PSAxKSB7CiAgICAgICAgICAgIGdldFJlc3VsdCh4UGF0aCk/Lm1hcCB7CiAgICAgICAgICAgICAgICByZXN1bHQuYWRkKGl0LmFzU3RyaW5nKCkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCByZXN1bHRzID0gQXJyYXlMaXN0PExpc3Q8U3RyaW5nPj4oKQogICAgICAgICAgICBmb3IgKHJsIGluIHJ1bGVzKSB7CiAgICAgICAgICAgICAgICB2YWwgdGVtcCA9IGdldFN0cmluZ0xpc3QocmwpCiAgICAgICAgICAgICAgICBpZiAodGVtcC5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgICAgICAgICByZXN1bHRzLmFkZCh0ZW1wKQogICAgICAgICAgICAgICAgICAgIGlmICh0ZW1wLmlzTm90RW1wdHkoKSAmJiBydWxlQW5hbHl6ZXMuZWxlbWVudHNUeXBlID09ICJ8fCIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHJlc3VsdHMuc2l6ZSA+IDApIHsKICAgICAgICAgICAgICAgIGlmICgiJSUiID09IHJ1bGVBbmFseXplcy5lbGVtZW50c1R5cGUpIHsKICAgICAgICAgICAgICAgICAgICBmb3IgKGkgaW4gcmVzdWx0c1swXS5pbmRpY2VzKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGZvciAodGVtcCBpbiByZXN1bHRzKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoaSA8IHRlbXAuc2l6ZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlc3VsdC5hZGQodGVtcFtpXSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgZm9yICh0ZW1wIGluIHJlc3VsdHMpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcmVzdWx0LmFkZEFsbCh0ZW1wKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0CiAgICB9CgogICAgZnVuIGdldFN0cmluZyhydWxlOiBTdHJpbmcpOiBTdHJpbmc/IHsKICAgICAgICB2YWwgcnVsZUFuYWx5emVzID0gUnVsZUFuYWx5emVyKHJ1bGUpCiAgICAgICAgdmFsIHJ1bGVzID0gcnVsZUFuYWx5emVzLnNwbGl0UnVsZSgiJiYiLCAifHwiKQogICAgICAgIGlmIChydWxlcy5zaXplID09IDEpIHsKICAgICAgICAgICAgZ2V0UmVzdWx0KHJ1bGUpPy5sZXQgewogICAgICAgICAgICAgICAgcmV0dXJuIFRleHRVdGlscy5qb2luKCJcbiIsIGl0KQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIHRleHRMaXN0ID0gYXJyYXlMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgICAgIGZvciAocmwgaW4gcnVsZXMpIHsKICAgICAgICAgICAgICAgIHZhbCB0ZW1wID0gZ2V0U3RyaW5nKHJsKQogICAgICAgICAgICAgICAgaWYgKCF0ZW1wLmlzTnVsbE9yRW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgIHRleHRMaXN0LmFkZCh0ZW1wKQogICAgICAgICAgICAgICAgICAgIGlmIChydWxlQW5hbHl6ZXMuZWxlbWVudHNUeXBlID09ICJ8fCIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHRleHRMaXN0LmpvaW5Ub1N0cmluZygiXG4iKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.model.analyzeRule
+
+import android.text.TextUtils
+import androidx.annotation.Keep
+import org.jsoup.Jsoup
+import org.jsoup.nodes.Document
+import org.jsoup.nodes.Element
+import org.jsoup.parser.Parser
+import org.jsoup.select.Elements
+import org.seimicrawler.xpath.JXDocument
+import org.seimicrawler.xpath.JXNode
+
+@Keep
+class AnalyzeByXPath(doc: Any) {
+    private var jxNode: Any = parse(doc)
+
+    private fun parse(doc: Any): Any {
+        return when (doc) {
+            is JXNode -> if (doc.isElement) doc else strToJXDocument(doc.toString())
+            is Document -> JXDocument.create(doc)
+            is Element -> JXDocument.create(Elements(doc))
+            is Elements -> JXDocument.create(doc)
+            else -> strToJXDocument(doc.toString())
+        }
+    }
+
+    private fun strToJXDocument(html: String): JXDocument {
+        var html1 = html
+        if (html1.endsWith("</td>")) {
+            html1 = "<tr>${html1}</tr>"
+        }
+        if (html1.endsWith("</tr>") || html1.endsWith("</tbody>")) {
+            html1 = "<table>${html1}</table>"
+        }
+        kotlin.runCatching {
+            if (html1.trim().startsWith("<?xml", true)) {
+                return JXDocument.create(Jsoup.parse(html1, Parser.xmlParser()))
+            }
+        }
+        return JXDocument.create(html1)
+    }
+
+    private fun getResult(xPath: String): List<JXNode>? {
+        val node = jxNode
+        return if (node is JXNode) {
+            node.sel(xPath)
+        } else {
+            (node as JXDocument).selN(xPath)
+        }
+    }
+
+    internal fun getElements(xPath: String): List<JXNode>? {
+
+        if (xPath.isEmpty()) return null
+
+        val jxNodes = ArrayList<JXNode>()
+        val ruleAnalyzes = RuleAnalyzer(xPath)
+        val rules = ruleAnalyzes.splitRule("&&", "||", "%%")
+
+        if (rules.size == 1) {
+            return getResult(rules[0])
+        } else {
+            val results = ArrayList<List<JXNode>>()
+            for (rl in rules) {
+                val temp = getElements(rl)
+                if (!temp.isNullOrEmpty()) {
+                    results.add(temp)
+                    if (temp.isNotEmpty() && ruleAnalyzes.elementsType == "||") {
+                        break
+                    }
+                }
+            }
+            if (results.isNotEmpty()) {
+                if ("%%" == ruleAnalyzes.elementsType) {
+                    for (i in results[0].indices) {
+                        for (temp in results) {
+                            if (i < temp.size) {
+                                jxNodes.add(temp[i])
+                            }
+                        }
+                    }
+                } else {
+                    for (temp in results) {
+                        jxNodes.addAll(temp)
+                    }
+                }
+            }
+        }
+        return jxNodes
+    }
+
+    internal fun getStringList(xPath: String): List<String> {
+
+        val result = ArrayList<String>()
+        val ruleAnalyzes = RuleAnalyzer(xPath)
+        val rules = ruleAnalyzes.splitRule("&&", "||", "%%")
+
+        if (rules.size == 1) {
+            getResult(xPath)?.map {
+                result.add(it.asString())
+            }
+            return result
+        } else {
+            val results = ArrayList<List<String>>()
+            for (rl in rules) {
+                val temp = getStringList(rl)
+                if (temp.isNotEmpty()) {
+                    results.add(temp)
+                    if (temp.isNotEmpty() && ruleAnalyzes.elementsType == "||") {
+                        break
+                    }
+                }
+            }
+            if (results.size > 0) {
+                if ("%%" == ruleAnalyzes.elementsType) {
+                    for (i in results[0].indices) {
+                        for (temp in results) {
+                            if (i < temp.size) {
+                                result.add(temp[i])
+                            }
+                        }
+                    }
+                } else {
+                    for (temp in results) {
+                        result.addAll(temp)
+                    }
+                }
+            }
+        }
+        return result
+    }
+
+    fun getString(rule: String): String? {
+        val ruleAnalyzes = RuleAnalyzer(rule)
+        val rules = ruleAnalyzes.splitRule("&&", "||")
+        if (rules.size == 1) {
+            getResult(rule)?.let {
+                return TextUtils.join("\n", it)
+            }
+            return null
+        } else {
+            val textList = arrayListOf<String>()
+            for (rl in rules) {
+                val temp = getString(rl)
+                if (!temp.isNullOrEmpty()) {
+                    textList.add(temp)
+                    if (ruleAnalyzes.elementsType == "||") {
+                        break
+                    }
+                }
+            }
+            return textList.joinToString("\n")
+        }
+    }
+}

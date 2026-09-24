@@ -1,1 +1,38 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YkRpcmVjdFNuYXBzaG90VmlzdWFsUG9saWN5VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgdW5pZm9ybSByZWFkZXIgYmFja2dyb3VuZCBpcyBub3QgdmlzdWFsIGNvbnRlbnRgKCkgewogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViRGlyZWN0U25hcHNob3RWaXN1YWxQb2xpY3kuaGFzVmlzdWFsQ29udGVudCgKICAgICAgICAgICAgICAgIGJhY2tncm91bmRDb2xvciA9IDB4ZmZmN2Y3ZjcudG9JbnQoKSwKICAgICAgICAgICAgICAgIHNhbXBsZWRDb2xvcnMgPSBpbnRBcnJheU9mKDB4ZmZmN2Y3ZjcudG9JbnQoKSwgMHhmZmZhZjZmOC50b0ludCgpKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRleHQgb3IgYXJ0d29yayBwaXhlbCBtYWtlcyBzbmFwc2hvdCB1c2FibGVgKCkgewogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIEVwdWJEaXJlY3RTbmFwc2hvdFZpc3VhbFBvbGljeS5oYXNWaXN1YWxDb250ZW50KAogICAgICAgICAgICAgICAgYmFja2dyb3VuZENvbG9yID0gMHhmZmY3ZjdmNy50b0ludCgpLAogICAgICAgICAgICAgICAgc2FtcGxlZENvbG9ycyA9IGludEFycmF5T2YoMHhmZmY3ZjdmNy50b0ludCgpLCAweGZmMjAyMDIwLnRvSW50KCkpCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcmdiNTY1IHF1YW50aXphdGlvbiBkb2VzIG5vdCB0dXJuIGEgYmxhbmsgc25hcHNob3QgaW50byBjb250ZW50YCgpIHsKICAgICAgICBhc3NlcnRGYWxzZSgKICAgICAgICAgICAgRXB1YkRpcmVjdFNuYXBzaG90VmlzdWFsUG9saWN5Lmhhc1Zpc3VhbENvbnRlbnQoCiAgICAgICAgICAgICAgICBiYWNrZ3JvdW5kQ29sb3IgPSAweGZmZmFmYWZhLnRvSW50KCksCiAgICAgICAgICAgICAgICBzYW1wbGVkQ29sb3JzID0gaW50QXJyYXlPZigweGZmZmZmYmZmLnRvSW50KCksIDB4ZmZmOGZiZjgudG9JbnQoKSkKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectSnapshotVisualPolicyTest {
+
+    @Test
+    fun `uniform reader background is not visual content`() {
+        assertFalse(
+            EpubDirectSnapshotVisualPolicy.hasVisualContent(
+                backgroundColor = 0xfff7f7f7.toInt(),
+                sampledColors = intArrayOf(0xfff7f7f7.toInt(), 0xfffaf6f8.toInt())
+            )
+        )
+    }
+
+    @Test
+    fun `text or artwork pixel makes snapshot usable`() {
+        assertTrue(
+            EpubDirectSnapshotVisualPolicy.hasVisualContent(
+                backgroundColor = 0xfff7f7f7.toInt(),
+                sampledColors = intArrayOf(0xfff7f7f7.toInt(), 0xff202020.toInt())
+            )
+        )
+    }
+
+    @Test
+    fun `rgb565 quantization does not turn a blank snapshot into content`() {
+        assertFalse(
+            EpubDirectSnapshotVisualPolicy.hasVisualContent(
+                backgroundColor = 0xfffafafa.toInt(),
+                sampledColors = intArrayOf(0xfffffbff.toInt(), 0xfff8fbf8.toInt())
+            )
+        )
+    }
+}

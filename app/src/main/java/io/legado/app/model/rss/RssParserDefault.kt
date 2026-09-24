@@ -1,1 +1,150 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLnJzcwoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NBcnRpY2xlCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLkRlYnVnCmltcG9ydCBvcmcueG1scHVsbC52MS5YbWxQdWxsUGFyc2VyCmltcG9ydCBvcmcueG1scHVsbC52MS5YbWxQdWxsUGFyc2VyRXhjZXB0aW9uCmltcG9ydCBvcmcueG1scHVsbC52MS5YbWxQdWxsUGFyc2VyRmFjdG9yeQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS5pby5TdHJpbmdSZWFkZXIKCkBTdXBwcmVzcygidW51c2VkIikKb2JqZWN0IFJzc1BhcnNlckRlZmF1bHQgewoKICAgIEBUaHJvd3MoWG1sUHVsbFBhcnNlckV4Y2VwdGlvbjo6Y2xhc3MsIElPRXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBwYXJzZVhNTCgKICAgICAgICBzb3J0TmFtZTogU3RyaW5nLAogICAgICAgIHhtbDogU3RyaW5nLAogICAgICAgIHNvdXJjZVVybDogU3RyaW5nCiAgICApOiBQYWlyPE11dGFibGVMaXN0PFJzc0FydGljbGU+LCBTdHJpbmc/PiB7CgogICAgICAgIHZhbCBhcnRpY2xlTGlzdCA9IG11dGFibGVMaXN0T2Y8UnNzQXJ0aWNsZT4oKQogICAgICAgIHZhciBjdXJyZW50QXJ0aWNsZSA9IFJzc0FydGljbGUoKQoKICAgICAgICB2YWwgZmFjdG9yeSA9IFhtbFB1bGxQYXJzZXJGYWN0b3J5Lm5ld0luc3RhbmNlKCkKICAgICAgICBmYWN0b3J5LmlzTmFtZXNwYWNlQXdhcmUgPSBmYWxzZQoKICAgICAgICB2YWwgeG1sUHVsbFBhcnNlciA9IGZhY3RvcnkubmV3UHVsbFBhcnNlcigpCiAgICAgICAgeG1sUHVsbFBhcnNlci5zZXRJbnB1dChTdHJpbmdSZWFkZXIoeG1sKSkKCiAgICAgICAgLy8gQSBmbGFnIGp1c3QgdG8gYmUgc3VyZSBvZiB0aGUgY29ycmVjdCBwYXJzaW5nCiAgICAgICAgdmFyIGluc2lkZUl0ZW0gPSBmYWxzZQoKICAgICAgICB2YXIgZXZlbnRUeXBlID0geG1sUHVsbFBhcnNlci5ldmVudFR5cGUKCiAgICAgICAgLy8gU3RhcnQgcGFyc2luZyB0aGUgeG1sCiAgICAgICAgbG9vcEAgd2hpbGUgKGV2ZW50VHlwZSAhPSBYbWxQdWxsUGFyc2VyLkVORF9ET0NVTUVOVCkgewoKICAgICAgICAgICAgLy8gU3RhcnQgcGFyc2luZyB0aGUgaXRlbQogICAgICAgICAgICBpZiAoZXZlbnRUeXBlID09IFhtbFB1bGxQYXJzZXIuU1RBUlRfVEFHKSB7CiAgICAgICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgICAgICB4bWxQdWxsUGFyc2VyLm5hbWUuZXF1YWxzKFJTU19JVEVNLCB0cnVlKSAtPgogICAgICAgICAgICAgICAgICAgICAgICBpbnNpZGVJdGVtID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgIHhtbFB1bGxQYXJzZXIubmFtZS5lcXVhbHMoUlNTX0lURU1fVElUTEUsIHRydWUpIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpbnNpZGVJdGVtKSBjdXJyZW50QXJ0aWNsZS50aXRsZSA9IHhtbFB1bGxQYXJzZXIubmV4dFRleHQoKS50cmltKCkKICAgICAgICAgICAgICAgICAgICB4bWxQdWxsUGFyc2VyLm5hbWUuZXF1YWxzKFJTU19JVEVNX0xJTkssIHRydWUpIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpbnNpZGVJdGVtKSBjdXJyZW50QXJ0aWNsZS5saW5rID0geG1sUHVsbFBhcnNlci5uZXh0VGV4dCgpLnRyaW0oKQogICAgICAgICAgICAgICAgICAgIHhtbFB1bGxQYXJzZXIubmFtZS5lcXVhbHMoUlNTX0lURU1fVEhVTUJOQUlMLCB0cnVlKSAtPgogICAgICAgICAgICAgICAgICAgICAgICBpZiAoaW5zaWRlSXRlbSkgY3VycmVudEFydGljbGUuaW1hZ2UgPQogICAgICAgICAgICAgICAgICAgICAgICAgICAgeG1sUHVsbFBhcnNlci5nZXRBdHRyaWJ1dGVWYWx1ZShudWxsLCBSU1NfSVRFTV9VUkwpCiAgICAgICAgICAgICAgICAgICAgeG1sUHVsbFBhcnNlci5uYW1lLmVxdWFscyhSU1NfSVRFTV9FTkNMT1NVUkUsIHRydWUpIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpbnNpZGVJdGVtKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgdHlwZSA9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgeG1sUHVsbFBhcnNlci5nZXRBdHRyaWJ1dGVWYWx1ZShudWxsLCBSU1NfSVRFTV9UWVBFKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHR5cGUgIT0gbnVsbCAmJiB0eXBlLmNvbnRhaW5zKCJpbWFnZS8iKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGN1cnJlbnRBcnRpY2xlLmltYWdlID0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgeG1sUHVsbFBhcnNlci5nZXRBdHRyaWJ1dGVWYWx1ZShudWxsLCBSU1NfSVRFTV9VUkwpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB4bWxQdWxsUGFyc2VyLm5hbWUKICAgICAgICAgICAgICAgICAgICAgICAgLmVxdWFscyhSU1NfSVRFTV9ERVNDUklQVElPTiwgdHJ1ZSkgLT4KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGluc2lkZUl0ZW0pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBkZXNjcmlwdGlvbiA9IHhtbFB1bGxQYXJzZXIubmV4dFRleHQoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3VycmVudEFydGljbGUuZGVzY3JpcHRpb24gPSBkZXNjcmlwdGlvbi50cmltKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChjdXJyZW50QXJ0aWNsZS5pbWFnZSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY3VycmVudEFydGljbGUuaW1hZ2UgPSBnZXRJbWFnZVVybChkZXNjcmlwdGlvbikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHhtbFB1bGxQYXJzZXIubmFtZS5lcXVhbHMoUlNTX0lURU1fQ09OVEVOVCwgdHJ1ZSkgLT4KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGluc2lkZUl0ZW0pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBjb250ZW50ID0geG1sUHVsbFBhcnNlci5uZXh0VGV4dCgpLnRyaW0oKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3VycmVudEFydGljbGUuY29udGVudCA9IGNvbnRlbnQKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChjdXJyZW50QXJ0aWNsZS5pbWFnZSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY3VycmVudEFydGljbGUuaW1hZ2UgPSBnZXRJbWFnZVVybChjb250ZW50KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgeG1sUHVsbFBhcnNlci5uYW1lCiAgICAgICAgICAgICAgICAgICAgICAgIC5lcXVhbHMoUlNTX0lURU1fUFVCX0RBVEUsIHRydWUpIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpbnNpZGVJdGVtKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgbmV4dFRva2VuVHlwZSA9IHhtbFB1bGxQYXJzZXIubmV4dCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAobmV4dFRva2VuVHlwZSA9PSBYbWxQdWxsUGFyc2VyLlRFWFQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjdXJyZW50QXJ0aWNsZS5wdWJEYXRlID0geG1sUHVsbFBhcnNlci50ZXh0LnRyaW0oKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gU2tpcCB0byBiZSBhYmxlIHRvIGZpbmQgZGF0ZSBpbnNpZGUgJ3RhZycgdGFnCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb250aW51ZUBsb29wCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB4bWxQdWxsUGFyc2VyLm5hbWUuZXF1YWxzKFJTU19JVEVNX1RJTUUsIHRydWUpIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpbnNpZGVJdGVtKSBjdXJyZW50QXJ0aWNsZS5wdWJEYXRlID0geG1sUHVsbFBhcnNlci5uZXh0VGV4dCgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSBpZiAoZXZlbnRUeXBlID09IFhtbFB1bGxQYXJzZXIuRU5EX1RBRwogICAgICAgICAgICAgICAgJiYgeG1sUHVsbFBhcnNlci5uYW1lLmVxdWFscygiaXRlbSIsIHRydWUpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgLy8gVGhlIGl0ZW0gaXMgY29ycmVjdGx5IHBhcnNlZAogICAgICAgICAgICAgICAgaW5zaWRlSXRlbSA9IGZhbHNlCiAgICAgICAgICAgICAgICBjdXJyZW50QXJ0aWNsZS5vcmlnaW4gPSBzb3VyY2VVcmwKICAgICAgICAgICAgICAgIGN1cnJlbnRBcnRpY2xlLnNvcnQgPSBzb3J0TmFtZQogICAgICAgICAgICAgICAgYXJ0aWNsZUxpc3QuYWRkKGN1cnJlbnRBcnRpY2xlKQogICAgICAgICAgICAgICAgY3VycmVudEFydGljbGUgPSBSc3NBcnRpY2xlKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBldmVudFR5cGUgPSB4bWxQdWxsUGFyc2VyLm5leHQoKQogICAgICAgIH0KICAgICAgICBhcnRpY2xlTGlzdC5maXJzdE9yTnVsbCgpPy5sZXQgewogICAgICAgICAgICBEZWJ1Zy5sb2coc291cmNlVXJsLCAi4pSM6I635Y+W5qCH6aKYIikKICAgICAgICAgICAgRGVidWcubG9nKHNvdXJjZVVybCwgIuKUlCR7aXQudGl0bGV9IikKICAgICAgICAgICAgRGVidWcubG9nKHNvdXJjZVVybCwgIuKUjOiOt+WPluaXtumXtCIpCiAgICAgICAgICAgIERlYnVnLmxvZyhzb3VyY2VVcmwsICLilJQke2l0LnB1YkRhdGV9IikKICAgICAgICAgICAgRGVidWcubG9nKHNvdXJjZVVybCwgIuKUjOiOt+WPluaPj+i/sCIpCiAgICAgICAgICAgIERlYnVnLmxvZyhzb3VyY2VVcmwsICLilJQke2l0LmRlc2NyaXB0aW9ufSIpCiAgICAgICAgICAgIERlYnVnLmxvZyhzb3VyY2VVcmwsICLilIzojrflj5blm77niYd1cmwiKQogICAgICAgICAgICBEZWJ1Zy5sb2coc291cmNlVXJsLCAi4pSUJHtpdC5pbWFnZX0iKQogICAgICAgICAgICBEZWJ1Zy5sb2coc291cmNlVXJsLCAi4pSM6I635Y+W5paH56ug6ZO+5o6lIikKICAgICAgICAgICAgRGVidWcubG9nKHNvdXJjZVVybCwgIuKUlCR7aXQubGlua30iKQogICAgICAgIH0KICAgICAgICByZXR1cm4gUGFpcihhcnRpY2xlTGlzdCwgbnVsbCkKICAgIH0KCiAgICAvKioKICAgICAqIEZpbmRzIHRoZSBmaXJzdCBpbWcgdGFnIGFuZCBnZXQgdGhlIHNyYyBhcyBmZWF0dXJlZCBpbWFnZQogICAgICoKICAgICAqIEBwYXJhbSBpbnB1dCBUaGUgY29udGVudCBpbiB3aGljaCB0byBzZWFyY2ggZm9yIHRoZSB0YWcKICAgICAqIEByZXR1cm4gVGhlIHVybCwgaWYgdGhlcmUgaXMgb25lCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGdldEltYWdlVXJsKGlucHV0OiBTdHJpbmcpOiBTdHJpbmc/IHsKCiAgICAgICAgdmFyIHVybDogU3RyaW5nPyA9IG51bGwKICAgICAgICB2YWwgcGF0dGVybkltZyA9ICIoPGltZyBbXj5dKj4pIi50b1BhdHRlcm4oKQogICAgICAgIHZhbCBtYXRjaGVySW1nID0gcGF0dGVybkltZy5tYXRjaGVyKGlucHV0KQogICAgICAgIGlmIChtYXRjaGVySW1nLmZpbmQoKSkgewogICAgICAgICAgICB2YWwgaW1nVGFnID0gbWF0Y2hlckltZy5ncm91cCgxKQogICAgICAgICAgICB2YWwgcGF0dGVybkxpbmsgPSAic3JjXFxzKj1cXHMqXCIoW15cIl0rKVwiIi50b1BhdHRlcm4oKQogICAgICAgICAgICB2YWwgbWF0Y2hlckxpbmsgPSBwYXR0ZXJuTGluay5tYXRjaGVyKGltZ1RhZyEhKQogICAgICAgICAgICBpZiAobWF0Y2hlckxpbmsuZmluZCgpKSB7CiAgICAgICAgICAgICAgICB1cmwgPSBtYXRjaGVyTGluay5ncm91cCgxKSEhLnRyaW0oKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiB1cmwKICAgIH0KCiAgICBwcml2YXRlIGNvbnN0IHZhbCBSU1NfSVRFTSA9ICJpdGVtIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgUlNTX0lURU1fVElUTEUgPSAidGl0bGUiCiAgICBwcml2YXRlIGNvbnN0IHZhbCBSU1NfSVRFTV9MSU5LID0gImxpbmsiCiAgICBwcml2YXRlIGNvbnN0IHZhbCBSU1NfSVRFTV9DQVRFR09SWSA9ICJjYXRlZ29yeSIKICAgIHByaXZhdGUgY29uc3QgdmFsIFJTU19JVEVNX1RIVU1CTkFJTCA9ICJtZWRpYTp0aHVtYm5haWwiCiAgICBwcml2YXRlIGNvbnN0IHZhbCBSU1NfSVRFTV9FTkNMT1NVUkUgPSAiZW5jbG9zdXJlIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgUlNTX0lURU1fREVTQ1JJUFRJT04gPSAiZGVzY3JpcHRpb24iCiAgICBwcml2YXRlIGNvbnN0IHZhbCBSU1NfSVRFTV9DT05URU5UID0gImNvbnRlbnQ6ZW5jb2RlZCIKICAgIHByaXZhdGUgY29uc3QgdmFsIFJTU19JVEVNX1BVQl9EQVRFID0gInB1YkRhdGUiCiAgICBwcml2YXRlIGNvbnN0IHZhbCBSU1NfSVRFTV9USU1FID0gInRpbWUiCiAgICBwcml2YXRlIGNvbnN0IHZhbCBSU1NfSVRFTV9VUkwgPSAidXJsIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgUlNTX0lURU1fVFlQRSA9ICJ0eXBlIgp9
+package io.legado.app.model.rss
+
+import io.legado.app.data.entities.RssArticle
+import io.legado.app.model.Debug
+import org.xmlpull.v1.XmlPullParser
+import org.xmlpull.v1.XmlPullParserException
+import org.xmlpull.v1.XmlPullParserFactory
+import java.io.IOException
+import java.io.StringReader
+
+@Suppress("unused")
+object RssParserDefault {
+
+    @Throws(XmlPullParserException::class, IOException::class)
+    fun parseXML(
+        sortName: String,
+        xml: String,
+        sourceUrl: String
+    ): Pair<MutableList<RssArticle>, String?> {
+
+        val articleList = mutableListOf<RssArticle>()
+        var currentArticle = RssArticle()
+
+        val factory = XmlPullParserFactory.newInstance()
+        factory.isNamespaceAware = false
+
+        val xmlPullParser = factory.newPullParser()
+        xmlPullParser.setInput(StringReader(xml))
+
+        // A flag just to be sure of the correct parsing
+        var insideItem = false
+
+        var eventType = xmlPullParser.eventType
+
+        // Start parsing the xml
+        loop@ while (eventType != XmlPullParser.END_DOCUMENT) {
+
+            // Start parsing the item
+            if (eventType == XmlPullParser.START_TAG) {
+                when {
+                    xmlPullParser.name.equals(RSS_ITEM, true) ->
+                        insideItem = true
+                    xmlPullParser.name.equals(RSS_ITEM_TITLE, true) ->
+                        if (insideItem) currentArticle.title = xmlPullParser.nextText().trim()
+                    xmlPullParser.name.equals(RSS_ITEM_LINK, true) ->
+                        if (insideItem) currentArticle.link = xmlPullParser.nextText().trim()
+                    xmlPullParser.name.equals(RSS_ITEM_THUMBNAIL, true) ->
+                        if (insideItem) currentArticle.image =
+                            xmlPullParser.getAttributeValue(null, RSS_ITEM_URL)
+                    xmlPullParser.name.equals(RSS_ITEM_ENCLOSURE, true) ->
+                        if (insideItem) {
+                            val type =
+                                xmlPullParser.getAttributeValue(null, RSS_ITEM_TYPE)
+                            if (type != null && type.contains("image/")) {
+                                currentArticle.image =
+                                    xmlPullParser.getAttributeValue(null, RSS_ITEM_URL)
+                            }
+                        }
+                    xmlPullParser.name
+                        .equals(RSS_ITEM_DESCRIPTION, true) ->
+                        if (insideItem) {
+                            val description = xmlPullParser.nextText()
+                            currentArticle.description = description.trim()
+                            if (currentArticle.image == null) {
+                                currentArticle.image = getImageUrl(description)
+                            }
+                        }
+                    xmlPullParser.name.equals(RSS_ITEM_CONTENT, true) ->
+                        if (insideItem) {
+                            val content = xmlPullParser.nextText().trim()
+                            currentArticle.content = content
+                            if (currentArticle.image == null) {
+                                currentArticle.image = getImageUrl(content)
+                            }
+                        }
+                    xmlPullParser.name
+                        .equals(RSS_ITEM_PUB_DATE, true) ->
+                        if (insideItem) {
+                            val nextTokenType = xmlPullParser.next()
+                            if (nextTokenType == XmlPullParser.TEXT) {
+                                currentArticle.pubDate = xmlPullParser.text.trim()
+                            }
+                            // Skip to be able to find date inside 'tag' tag
+                            continue@loop
+                        }
+                    xmlPullParser.name.equals(RSS_ITEM_TIME, true) ->
+                        if (insideItem) currentArticle.pubDate = xmlPullParser.nextText()
+                }
+            } else if (eventType == XmlPullParser.END_TAG
+                && xmlPullParser.name.equals("item", true)
+            ) {
+                // The item is correctly parsed
+                insideItem = false
+                currentArticle.origin = sourceUrl
+                currentArticle.sort = sortName
+                articleList.add(currentArticle)
+                currentArticle = RssArticle()
+            }
+            eventType = xmlPullParser.next()
+        }
+        articleList.firstOrNull()?.let {
+            Debug.log(sourceUrl, "┌获取标题")
+            Debug.log(sourceUrl, "└${it.title}")
+            Debug.log(sourceUrl, "┌获取时间")
+            Debug.log(sourceUrl, "└${it.pubDate}")
+            Debug.log(sourceUrl, "┌获取描述")
+            Debug.log(sourceUrl, "└${it.description}")
+            Debug.log(sourceUrl, "┌获取图片url")
+            Debug.log(sourceUrl, "└${it.image}")
+            Debug.log(sourceUrl, "┌获取文章链接")
+            Debug.log(sourceUrl, "└${it.link}")
+        }
+        return Pair(articleList, null)
+    }
+
+    /**
+     * Finds the first img tag and get the src as featured image
+     *
+     * @param input The content in which to search for the tag
+     * @return The url, if there is one
+     */
+    private fun getImageUrl(input: String): String? {
+
+        var url: String? = null
+        val patternImg = "(<img [^>]*>)".toPattern()
+        val matcherImg = patternImg.matcher(input)
+        if (matcherImg.find()) {
+            val imgTag = matcherImg.group(1)
+            val patternLink = "src\\s*=\\s*\"([^\"]+)\"".toPattern()
+            val matcherLink = patternLink.matcher(imgTag!!)
+            if (matcherLink.find()) {
+                url = matcherLink.group(1)!!.trim()
+            }
+        }
+        return url
+    }
+
+    private const val RSS_ITEM = "item"
+    private const val RSS_ITEM_TITLE = "title"
+    private const val RSS_ITEM_LINK = "link"
+    private const val RSS_ITEM_CATEGORY = "category"
+    private const val RSS_ITEM_THUMBNAIL = "media:thumbnail"
+    private const val RSS_ITEM_ENCLOSURE = "enclosure"
+    private const val RSS_ITEM_DESCRIPTION = "description"
+    private const val RSS_ITEM_CONTENT = "content:encoded"
+    private const val RSS_ITEM_PUB_DATE = "pubDate"
+    private const val RSS_ITEM_TIME = "time"
+    private const val RSS_ITEM_URL = "url"
+    private const val RSS_ITEM_TYPE = "type"
+}

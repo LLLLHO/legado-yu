@@ -1,1 +1,85 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLnRleHQuVGV4dFV0aWxzCmltcG9ydCBhbmRyb2lkeC5yb29tLkRhdGFiYXNlVmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBQYXR0ZXJuCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3BsaXROb3RCbGFuawoKCkBEYXRhYmFzZVZpZXcoCiAgICAiIiJzZWxlY3QgYm9va1NvdXJjZVVybCwgYm9va1NvdXJjZU5hbWUsIGJvb2tTb3VyY2VHcm91cCwgY3VzdG9tT3JkZXIsIGVuYWJsZWQsIGVuYWJsZWRFeHBsb3JlLCAKICAgIChsb2dpblVybCBpcyBub3QgbnVsbCBhbmQgdHJpbShsb2dpblVybCkgPD4gJycpIGhhc0xvZ2luVXJsLCBsYXN0VXBkYXRlVGltZSwgcmVzcG9uZFRpbWUsIHdlaWdodCwgCiAgICAoZXhwbG9yZVVybCBpcyBub3QgbnVsbCBhbmQgdHJpbShleHBsb3JlVXJsKSA8PiAnJykgaGFzRXhwbG9yZVVybCwgZXZlbnRMaXN0ZW5lciwgYm9va1NvdXJjZVR5cGUKICAgIGZyb20gYm9va19zb3VyY2VzIiIiLAogICAgdmlld05hbWUgPSAiYm9va19zb3VyY2VzX3BhcnQiCikKZGF0YSBjbGFzcyBCb29rU291cmNlUGFydCgKICAgIC8vIOWcsOWdgO+8jOWMheaLrCBodHRwL2h0dHBzCiAgICB2YXIgYm9va1NvdXJjZVVybDogU3RyaW5nID0gIiIsCiAgICAvLyDlkI3np7AKICAgIHZhciBib29rU291cmNlTmFtZTogU3RyaW5nID0gIiIsCiAgICAvLyDliIbnu4QKICAgIHZhciBib29rU291cmNlR3JvdXA6IFN0cmluZz8gPSBudWxsLAogICAgLy8g5omL5Yqo5o6S5bqP57yW5Y+3CiAgICB2YXIgY3VzdG9tT3JkZXI6IEludCA9IDAsCiAgICAvLyDmmK/lkKblkK/nlKgKICAgIHZhciBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIC8vIOWQr+eUqOWPkeeOsAogICAgdmFyIGVuYWJsZWRFeHBsb3JlOiBCb29sZWFuID0gdHJ1ZSwKICAgIC8vIOaYr+WQpuacieeZu+W9leWcsOWdgAogICAgdmFyIGhhc0xvZ2luVXJsOiBCb29sZWFuID0gZmFsc2UsCiAgICAvLyDmnIDlkI7mm7TmlrDml7bpl7TvvIznlKjkuo7mjpLluo8KICAgIHZhciBsYXN0VXBkYXRlVGltZTogTG9uZyA9IDAsCiAgICAvLyDlk43lupTml7bpl7TvvIznlKjkuo7mjpLluo8KICAgIHZhciByZXNwb25kVGltZTogTG9uZyA9IDE4MDAwMEwsCiAgICAvLyDmmbrog73mjpLluo/nmoTmnYPph40KICAgIHZhciB3ZWlnaHQ6IEludCA9IDAsCiAgICAvLyDmmK/lkKbmnInlj5HnjrB1cmwKICAgIHZhciBoYXNFeHBsb3JlVXJsOiBCb29sZWFuID0gZmFsc2UsCiAgICAvLyDmmK/lkKblkK/nlKjkuovku7bnm5HlkKwKICAgIHZhciBldmVudExpc3RlbmVyOiBCb29sZWFuID0gZmFsc2UsCiAgICAvLyDkuabmupDnsbvlnosKICAgIHZhciBib29rU291cmNlVHlwZTogSW50ID0gMAopIHsKCiAgICBvdmVycmlkZSBmdW4gaGFzaENvZGUoKTogSW50IHsKICAgICAgICByZXR1cm4gYm9va1NvdXJjZVVybC5oYXNoQ29kZSgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGVxdWFscyhvdGhlcjogQW55Pyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBpZiAob3RoZXIgaXMgQm9va1NvdXJjZVBhcnQpIG90aGVyLmJvb2tTb3VyY2VVcmwgPT0gYm9va1NvdXJjZVVybCBlbHNlIGZhbHNlCiAgICB9CgogICAgZnVuIGdldERpc1BsYXlOYW1lR3JvdXAoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gaWYgKGJvb2tTb3VyY2VHcm91cC5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgYm9va1NvdXJjZU5hbWUKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBTdHJpbmcuZm9ybWF0KCIlcyAoJXMpIiwgYm9va1NvdXJjZU5hbWUsIGJvb2tTb3VyY2VHcm91cCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGdldEJvb2tTb3VyY2UoKTogQm9va1NvdXJjZT8gewogICAgICAgIHJldHVybiBhcHBEYi5ib29rU291cmNlRGFvLmdldEJvb2tTb3VyY2UoYm9va1NvdXJjZVVybCkKICAgIH0KCiAgICBmdW4gYWRkR3JvdXAoZ3JvdXBzOiBTdHJpbmcpIHsKICAgICAgICBib29rU291cmNlR3JvdXA/LnNwbGl0Tm90QmxhbmsoQXBwUGF0dGVybi5zcGxpdEdyb3VwUmVnZXgpPy50b0hhc2hTZXQoKT8ubGV0IHsKICAgICAgICAgICAgaXQuYWRkQWxsKGdyb3Vwcy5zcGxpdE5vdEJsYW5rKEFwcFBhdHRlcm4uc3BsaXRHcm91cFJlZ2V4KSkKICAgICAgICAgICAgYm9va1NvdXJjZUdyb3VwID0gVGV4dFV0aWxzLmpvaW4oIiwiLCBpdCkKICAgICAgICB9CiAgICAgICAgaWYgKGJvb2tTb3VyY2VHcm91cC5pc051bGxPckJsYW5rKCkpIGJvb2tTb3VyY2VHcm91cCA9IGdyb3VwcwogICAgfQoKICAgIGZ1biByZW1vdmVHcm91cChncm91cHM6IFN0cmluZykgewogICAgICAgIGJvb2tTb3VyY2VHcm91cD8uc3BsaXROb3RCbGFuayhBcHBQYXR0ZXJuLnNwbGl0R3JvdXBSZWdleCk/LnRvSGFzaFNldCgpPy5sZXQgewogICAgICAgICAgICBpdC5yZW1vdmVBbGwoZ3JvdXBzLnNwbGl0Tm90QmxhbmsoQXBwUGF0dGVybi5zcGxpdEdyb3VwUmVnZXgpLnRvU2V0KCkpCiAgICAgICAgICAgIGJvb2tTb3VyY2VHcm91cCA9IFRleHRVdGlscy5qb2luKCIsIiwgaXQpCiAgICAgICAgfQogICAgfQoKfQoKZnVuIExpc3Q8Qm9va1NvdXJjZVBhcnQ+LnRvQm9va1NvdXJjZSgpOiBMaXN0PEJvb2tTb3VyY2U+IHsKICAgIHJldHVybiBtYXBOb3ROdWxsIHsgaXQuZ2V0Qm9va1NvdXJjZSgpIH0KfQo=
+package io.legado.app.data.entities
+
+import android.text.TextUtils
+import androidx.room.DatabaseView
+import io.legado.app.constant.AppPattern
+import io.legado.app.data.appDb
+import io.legado.app.utils.splitNotBlank
+
+
+@DatabaseView(
+    """select bookSourceUrl, bookSourceName, bookSourceGroup, customOrder, enabled, enabledExplore, 
+    (loginUrl is not null and trim(loginUrl) <> '') hasLoginUrl, lastUpdateTime, respondTime, weight, 
+    (exploreUrl is not null and trim(exploreUrl) <> '') hasExploreUrl, eventListener, bookSourceType
+    from book_sources""",
+    viewName = "book_sources_part"
+)
+data class BookSourcePart(
+    // 地址，包括 http/https
+    var bookSourceUrl: String = "",
+    // 名称
+    var bookSourceName: String = "",
+    // 分组
+    var bookSourceGroup: String? = null,
+    // 手动排序编号
+    var customOrder: Int = 0,
+    // 是否启用
+    var enabled: Boolean = true,
+    // 启用发现
+    var enabledExplore: Boolean = true,
+    // 是否有登录地址
+    var hasLoginUrl: Boolean = false,
+    // 最后更新时间，用于排序
+    var lastUpdateTime: Long = 0,
+    // 响应时间，用于排序
+    var respondTime: Long = 180000L,
+    // 智能排序的权重
+    var weight: Int = 0,
+    // 是否有发现url
+    var hasExploreUrl: Boolean = false,
+    // 是否启用事件监听
+    var eventListener: Boolean = false,
+    // 书源类型
+    var bookSourceType: Int = 0
+) {
+
+    override fun hashCode(): Int {
+        return bookSourceUrl.hashCode()
+    }
+
+    override fun equals(other: Any?): Boolean {
+        return if (other is BookSourcePart) other.bookSourceUrl == bookSourceUrl else false
+    }
+
+    fun getDisPlayNameGroup(): String {
+        return if (bookSourceGroup.isNullOrBlank()) {
+            bookSourceName
+        } else {
+            String.format("%s (%s)", bookSourceName, bookSourceGroup)
+        }
+    }
+
+    fun getBookSource(): BookSource? {
+        return appDb.bookSourceDao.getBookSource(bookSourceUrl)
+    }
+
+    fun addGroup(groups: String) {
+        bookSourceGroup?.splitNotBlank(AppPattern.splitGroupRegex)?.toHashSet()?.let {
+            it.addAll(groups.splitNotBlank(AppPattern.splitGroupRegex))
+            bookSourceGroup = TextUtils.join(",", it)
+        }
+        if (bookSourceGroup.isNullOrBlank()) bookSourceGroup = groups
+    }
+
+    fun removeGroup(groups: String) {
+        bookSourceGroup?.splitNotBlank(AppPattern.splitGroupRegex)?.toHashSet()?.let {
+            it.removeAll(groups.splitNotBlank(AppPattern.splitGroupRegex).toSet())
+            bookSourceGroup = TextUtils.join(",", it)
+        }
+    }
+
+}
+
+fun List<BookSourcePart>.toBookSource(): List<BookSource> {
+    return mapNotNull { it.getBookSource() }
+}

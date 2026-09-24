@@ -1,1 +1,7 @@
-IyMg5a2X5YW46KeE5YiZ6K+05piOCgoqIOWtl+WFuOinhOWImeaYr+eUqOWcqOato+aWh+aWh+Wtl+mAieaLqeiPnOWNleWtl+WFuOmHjOeahOinhOWImSzpgJrluLjnlKjmnaXlgZrnv7vor5HmiJbogIXmn6Xmib4KKiB1cmxSdWxlCiAgICAqIOWQjOS5pua6kOeahHVybOinhOWImQoqIHNob3dSdWxlCiAgICAqIOeUqOadpeaPkOWPluaYvuekuuWIsOWvueivneahhumHjOmdouWGheWuueeahOinhOWImQ==
+## 字典规则说明
+
+* 字典规则是用在正文文字选择菜单字典里的规则,通常用来做翻译或者查找
+* urlRule
+    * 同书源的url规则
+* showRule
+    * 用来提取显示到对话框里面内容的规则

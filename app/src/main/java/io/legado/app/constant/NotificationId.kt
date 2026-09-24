@@ -1,1 +1,27 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmNvbnN0YW50CgovKioKICog6YCa55+lSUTkuI3og73ph43lpI0s57uf5LiA6KeE5YiS6YCa55+lSUQKICovCkBTdXBwcmVzcygiQ29uc3RQcm9wZXJ0eU5hbWUiKQpvYmplY3QgTm90aWZpY2F0aW9uSWQgewoKICAgIGNvbnN0IHZhbCBSZWFkQWxvdWRTZXJ2aWNlID0gMTAxCiAgICBjb25zdCB2YWwgQXVkaW9QbGF5U2VydmljZSA9IDEwMgogICAgY29uc3QgdmFsIENhY2hlQm9va1NlcnZpY2UgPSAxMDMKICAgIGNvbnN0IHZhbCBFeHBvcnRCb29rU2VydmljZSA9IDEwNAogICAgY29uc3QgdmFsIFdlYlNlcnZpY2UgPSAxMDUKICAgIGNvbnN0IHZhbCBEb3dubG9hZFNlcnZpY2UgPSAxMDYKICAgIGNvbnN0IHZhbCBDaGVja1NvdXJjZVNlcnZpY2UgPSAxMDcKICAgIGNvbnN0IHZhbCBWaWRlb1BsYXlTZXJ2aWNlID0gMTA4CiAgICBjb25zdCB2YWwgV2ViRGF2VGFzayA9IDEwOQogICAgY29uc3QgdmFsIEFpVGFza1NlcnZpY2UgPSAxMTAKICAgIGNvbnN0IHZhbCBQdWJsaWNXZWJSZWxheVNlcnZpY2UgPSAxMTEKICAgIGNvbnN0IHZhbCBBdXRvVGFza1NlcnZpY2UgPSAxMTIKICAgIGNvbnN0IHZhbCBBdXRvVGFza0Jvb2tVcGRhdGVCYXNlID0gMTQwMDAKICAgIGNvbnN0IHZhbCBBdXRvVGFza05vdGlmeUJhc2UgPSAyNDAwMAogICAgY29uc3QgdmFsIERvd25sb2FkID0gMTAwMDAKICAgIGNvbnN0IHZhbCBFeHBvcnRCb29rID0gMjAxCiAgICBjb25zdCB2YWwgQXVkaW9DYWNoZSA9IDIwMgoKfQo=
+package io.legado.app.constant
+
+/**
+ * 通知ID不能重复,统一规划通知ID
+ */
+@Suppress("ConstPropertyName")
+object NotificationId {
+
+    const val ReadAloudService = 101
+    const val AudioPlayService = 102
+    const val CacheBookService = 103
+    const val ExportBookService = 104
+    const val WebService = 105
+    const val DownloadService = 106
+    const val CheckSourceService = 107
+    const val VideoPlayService = 108
+    const val WebDavTask = 109
+    const val AiTaskService = 110
+    const val PublicWebRelayService = 111
+    const val AutoTaskService = 112
+    const val AutoTaskBookUpdateBase = 14000
+    const val AutoTaskNotifyBase = 24000
+    const val Download = 10000
+    const val ExportBook = 201
+    const val AudioCache = 202
+
+}

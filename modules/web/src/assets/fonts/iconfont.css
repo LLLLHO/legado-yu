@@ -1,1 +1,5 @@
-QGNoYXJzZXQgIlVURi04IjsKQGZvbnQtZmFjZSB7CiAgZm9udC1mYW1pbHk6ICdpY29uZm9udCc7CiAgc3JjOiB1cmwoJy4vaWNvbmZvbnQud29mZicpIGZvcm1hdCgnd29mZicpOwp9Cg==
+@charset "UTF-8";
+@font-face {
+  font-family: 'iconfont';
+  src: url('./iconfont.woff') format('woff');
+}

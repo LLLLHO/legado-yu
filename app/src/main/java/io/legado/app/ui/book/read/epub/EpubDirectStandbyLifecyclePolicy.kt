@@ -1,1 +1,26 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBvYmplY3QgRXB1YkRpcmVjdFN0YW5kYnlMaWZlY3ljbGVQb2xpY3kgewoKICAgIGVudW0gY2xhc3MgQWN0aW9uIHsKICAgICAgICBEaXNjYXJkLAogICAgICAgIERpc2NhcmRBbmRBZHZhbmNlR2VuZXJhdGlvbiwKICAgICAgICBLZWVwUmVxdWlyZWRDYW5kaWRhdGUKICAgIH0KCiAgICBmdW4gZGVjaWRlKAogICAgICAgIHN0YW5kYnlUb2tlbjogTG9uZywKICAgICAgICBnZW5lcmF0aW9uOiBMb25nLAogICAgICAgIHByZWxvYWRpbmc6IEJvb2xlYW4sCiAgICAgICAgaGFzUHJlcGFyZWRDaGFwdGVyOiBCb29sZWFuLAogICAgICAgIHBlbmRpbmdBY3RpdmF0aW9uOiBCb29sZWFuLAogICAgICAgIHByZXNlcnZlRm9yZWdyb3VuZENhbmRpZGF0ZTogQm9vbGVhbgogICAgKTogQWN0aW9uIHsKICAgICAgICB2YWwgZm9yZWdyb3VuZENhbmRpZGF0ZSA9IHN0YW5kYnlUb2tlbiA9PSBnZW5lcmF0aW9uICYmCiAgICAgICAgICAgICFwcmVsb2FkaW5nICYmCiAgICAgICAgICAgIChoYXNQcmVwYXJlZENoYXB0ZXIgfHwgcGVuZGluZ0FjdGl2YXRpb24pCiAgICAgICAgaWYgKCFmb3JlZ3JvdW5kQ2FuZGlkYXRlKSByZXR1cm4gQWN0aW9uLkRpc2NhcmQKICAgICAgICBpZiAocHJlc2VydmVGb3JlZ3JvdW5kQ2FuZGlkYXRlKSByZXR1cm4gQWN0aW9uLktlZXBSZXF1aXJlZENhbmRpZGF0ZQogICAgICAgIHJldHVybiBBY3Rpb24uRGlzY2FyZEFuZEFkdmFuY2VHZW5lcmF0aW9uCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+internal object EpubDirectStandbyLifecyclePolicy {
+
+    enum class Action {
+        Discard,
+        DiscardAndAdvanceGeneration,
+        KeepRequiredCandidate
+    }
+
+    fun decide(
+        standbyToken: Long,
+        generation: Long,
+        preloading: Boolean,
+        hasPreparedChapter: Boolean,
+        pendingActivation: Boolean,
+        preserveForegroundCandidate: Boolean
+    ): Action {
+        val foregroundCandidate = standbyToken == generation &&
+            !preloading &&
+            (hasPreparedChapter || pendingActivation)
+        if (!foregroundCandidate) return Action.Discard
+        if (preserveForegroundCandidate) return Action.KeepRequiredCandidate
+        return Action.DiscardAndAdvanceGeneration
+    }
+}

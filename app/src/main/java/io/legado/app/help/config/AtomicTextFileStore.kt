@@ -1,1 +1,150 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLkZpbGVPdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KaW1wb3J0IGphdmEubmlvLmZpbGUuQXRvbWljTW92ZU5vdFN1cHBvcnRlZEV4Y2VwdGlvbgppbXBvcnQgamF2YS5uaW8uZmlsZS5GaWxlcwppbXBvcnQgamF2YS5uaW8uZmlsZS5TdGFuZGFyZENvcHlPcHRpb24KaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkNvbmN1cnJlbnRIYXNoTWFwCgppbnRlcm5hbCBjbGFzcyBBdG9taWNUZXh0RmlsZVN0b3JlKAogICAgcHJpdmF0ZSB2YWwgdGFyZ2V0OiBGaWxlLAogICAgcHJpdmF0ZSB2YWwgZXhjaGFuZ2U6IEZpbGVFeGNoYW5nZSA9IE5pb0ZpbGVFeGNoYW5nZQopIHsKCiAgICBwcml2YXRlIHZhbCBzdGFnaW5nID0gRmlsZSh0YXJnZXQucGFyZW50RmlsZSwgIi4ke3RhcmdldC5uYW1lfS5zdGFnaW5nIikKICAgIHByaXZhdGUgdmFsIGJhY2t1cCA9IEZpbGUodGFyZ2V0LnBhcmVudEZpbGUsICIuJHt0YXJnZXQubmFtZX0uYmFja3VwIikKICAgIHByaXZhdGUgdmFsIHBhdGhMb2NrID0gcGF0aExvY2tzLmNvbXB1dGVJZkFic2VudCh0YXJnZXQuY2Fub25pY2FsUGF0aCkgeyBBbnkoKSB9CgogICAgZnVuIHdyaXRlVmVyaWZpZWQodGV4dDogU3RyaW5nLCB2ZXJpZnk6IChTdHJpbmcpIC0+IEJvb2xlYW4pIHsKICAgICAgICBzeW5jaHJvbml6ZWQocGF0aExvY2spIHsKICAgICAgICAgICAgcmVjb3ZlckludGVycnVwdGVkQ29tbWl0VW5sb2NrZWQoKQogICAgICAgICAgICB0YXJnZXQucGFyZW50RmlsZT8ubGV0IHsgcGFyZW50IC0+CiAgICAgICAgICAgICAgICBjaGVjayhwYXJlbnQuZXhpc3RzKCkgfHwgcGFyZW50Lm1rZGlycygpKSB7ICJmYWlsZWQgdG8gY3JlYXRlICR7cGFyZW50LmFic29sdXRlUGF0aH0iIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBkZWxldGVSZXF1aXJlZChzdGFnaW5nKQogICAgICAgICAgICB2YXIgYmFja3VwQ3JlYXRlZCA9IGZhbHNlCiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB3cml0ZVN5bmNlZChzdGFnaW5nLCB0ZXh0KQogICAgICAgICAgICAgICAgY2hlY2sodmVyaWZ5KHN0YWdpbmcucmVhZFRleHQoKSkpIHsgImZhaWxlZCB0byB2ZXJpZnkgJHtzdGFnaW5nLmFic29sdXRlUGF0aH0iIH0KICAgICAgICAgICAgICAgIGlmICh0YXJnZXQuZXhpc3RzKCkpIHsKICAgICAgICAgICAgICAgICAgICBkZWxldGVSZXF1aXJlZChiYWNrdXApCiAgICAgICAgICAgICAgICAgICAgZXhjaGFuZ2UubW92ZSh0YXJnZXQsIGJhY2t1cCkKICAgICAgICAgICAgICAgICAgICBiYWNrdXBDcmVhdGVkID0gdHJ1ZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICBleGNoYW5nZS5tb3ZlKHN0YWdpbmcsIHRhcmdldCkKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGluc3RhbGxFcnJvcjogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGJhY2t1cENyZWF0ZWQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGV4Y2hhbmdlLm1vdmUoYmFja3VwLCB0YXJnZXQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBiYWNrdXBDcmVhdGVkID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAocmVzdG9yZUVycm9yOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGluc3RhbGxFcnJvci5hZGRTdXBwcmVzc2VkKHJlc3RvcmVFcnJvcikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IEF0b21pY0ZpbGVSZXN0b3JlRXhjZXB0aW9uKGJhY2t1cCwgaW5zdGFsbEVycm9yKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHRocm93IGluc3RhbGxFcnJvcgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGJhY2t1cENyZWF0ZWQpIHsKICAgICAgICAgICAgICAgICAgICBkZWxldGVCZXN0RWZmb3J0KGJhY2t1cCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgIGRlbGV0ZUJlc3RFZmZvcnQoc3RhZ2luZykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVjb3ZlckludGVycnVwdGVkQ29tbWl0KCkgewogICAgICAgIHN5bmNocm9uaXplZChwYXRoTG9jaykgewogICAgICAgICAgICByZWNvdmVySW50ZXJydXB0ZWRDb21taXRVbmxvY2tlZCgpCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogUmVtb3ZlcyBldmVyeSBmaWxlIHRoYXQgY2FuIHBhcnRpY2lwYXRlIGluIHRoaXMgc3RvcmUncyBhdG9taWMgc3RhdGUuCiAgICAgKgogICAgICogVGhlIGJhY2t1cCBpcyBkZWxldGVkIGJlZm9yZSB0aGUgdGFyZ2V0IHNvIGEgcGFydGlhbCBmYWlsdXJlIGNhbm5vdCBsZWF2ZSBhIGJhY2t1cCB0aGF0IGEKICAgICAqIGxhdGVyIHJlY292ZXJ5IHdvdWxkIHJlc3VycmVjdCBhZnRlciB0aGUgdXNlciBleHBsaWNpdGx5IGRlbGV0ZWQgdGhlIGNvbmZpZ3VyYXRpb24uCiAgICAgKgogICAgICogQHJldHVybiB0aGUgYmVzdCBhdmFpbGFibGUgc2l6ZSBvZiB0aGUgcHJldmlvdXNseSBjb21taXR0ZWQgdmFsdWUsIGZvciBleHRlcm5hbCBhY2NvdW50aW5nLgogICAgICovCiAgICBmdW4gZGVsZXRlKCk6IExvbmcgewogICAgICAgIHJldHVybiBzeW5jaHJvbml6ZWQocGF0aExvY2spIHsKICAgICAgICAgICAgdmFsIGNvbW1pdHRlZFNpemUgPSB3aGVuIHsKICAgICAgICAgICAgICAgIHRhcmdldC5pc0ZpbGUgLT4gdGFyZ2V0Lmxlbmd0aCgpCiAgICAgICAgICAgICAgICBiYWNrdXAuaXNGaWxlIC0+IGJhY2t1cC5sZW5ndGgoKQogICAgICAgICAgICAgICAgZWxzZSAtPiAwTAogICAgICAgICAgICB9CiAgICAgICAgICAgIGRlbGV0ZVJlcXVpcmVkKGJhY2t1cCkKICAgICAgICAgICAgZGVsZXRlUmVxdWlyZWQoc3RhZ2luZykKICAgICAgICAgICAgZGVsZXRlUmVxdWlyZWQodGFyZ2V0KQogICAgICAgICAgICBjb21taXR0ZWRTaXplCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlY292ZXJJbnRlcnJ1cHRlZENvbW1pdFVubG9ja2VkKCkgewogICAgICAgIGlmICh0YXJnZXQuZXhpc3RzKCkpIHsKICAgICAgICAgICAgZGVsZXRlQmVzdEVmZm9ydChiYWNrdXApCiAgICAgICAgfSBlbHNlIGlmIChiYWNrdXAuZXhpc3RzKCkpIHsKICAgICAgICAgICAgZXhjaGFuZ2UubW92ZShiYWNrdXAsIHRhcmdldCkKICAgICAgICB9CiAgICAgICAgZGVsZXRlQmVzdEVmZm9ydChzdGFnaW5nKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHdyaXRlU3luY2VkKGZpbGU6IEZpbGUsIHRleHQ6IFN0cmluZykgewogICAgICAgIEZpbGVPdXRwdXRTdHJlYW0oZmlsZSkudXNlIHsgb3V0cHV0IC0+CiAgICAgICAgICAgIG91dHB1dC53cml0ZSh0ZXh0LnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KSkKICAgICAgICAgICAgb3V0cHV0LmZsdXNoKCkKICAgICAgICAgICAgb3V0cHV0LmZkLnN5bmMoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWxldGVSZXF1aXJlZChmaWxlOiBGaWxlKSB7CiAgICAgICAgaWYgKGZpbGUuZXhpc3RzKCkpIHsKICAgICAgICAgICAgZXhjaGFuZ2UuZGVsZXRlKGZpbGUpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlbGV0ZUJlc3RFZmZvcnQoZmlsZTogRmlsZSkgewogICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgaWYgKGZpbGUuZXhpc3RzKCkpIGV4Y2hhbmdlLmRlbGV0ZShmaWxlKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBwYXRoTG9ja3MgPSBDb25jdXJyZW50SGFzaE1hcDxTdHJpbmcsIEFueT4oKQogICAgfQp9CgppbnRlcm5hbCBpbnRlcmZhY2UgRmlsZUV4Y2hhbmdlIHsKICAgIGZ1biBtb3ZlKHNvdXJjZTogRmlsZSwgdGFyZ2V0OiBGaWxlKQogICAgZnVuIGRlbGV0ZShmaWxlOiBGaWxlKQp9CgppbnRlcm5hbCBvYmplY3QgTmlvRmlsZUV4Y2hhbmdlIDogRmlsZUV4Y2hhbmdlIHsKICAgIG92ZXJyaWRlIGZ1biBtb3ZlKHNvdXJjZTogRmlsZSwgdGFyZ2V0OiBGaWxlKSB7CiAgICAgICAgaWYgKHRhcmdldC5leGlzdHMoKSkgewogICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigidGFyZ2V0IGFscmVhZHkgZXhpc3RzOiAke3RhcmdldC5hYnNvbHV0ZVBhdGh9IikKICAgICAgICB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgRmlsZXMubW92ZShzb3VyY2UudG9QYXRoKCksIHRhcmdldC50b1BhdGgoKSwgU3RhbmRhcmRDb3B5T3B0aW9uLkFUT01JQ19NT1ZFKQogICAgICAgIH0gY2F0Y2ggKF86IEF0b21pY01vdmVOb3RTdXBwb3J0ZWRFeGNlcHRpb24pIHsKICAgICAgICAgICAgRmlsZXMubW92ZShzb3VyY2UudG9QYXRoKCksIHRhcmdldC50b1BhdGgoKSkKICAgICAgICB9IGNhdGNoIChfOiBVbnN1cHBvcnRlZE9wZXJhdGlvbkV4Y2VwdGlvbikgewogICAgICAgICAgICBGaWxlcy5tb3ZlKHNvdXJjZS50b1BhdGgoKSwgdGFyZ2V0LnRvUGF0aCgpKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZGVsZXRlKGZpbGU6IEZpbGUpIHsKICAgICAgICBpZiAoZmlsZS5leGlzdHMoKSkgewogICAgICAgICAgICBGaWxlcy5kZWxldGUoZmlsZS50b1BhdGgoKSkKICAgICAgICB9CiAgICB9Cn0KCmludGVybmFsIGNsYXNzIEF0b21pY0ZpbGVSZXN0b3JlRXhjZXB0aW9uKAogICAgdmFsIGJhY2t1cEZpbGU6IEZpbGUsCiAgICBjYXVzZTogVGhyb3dhYmxlCikgOiBJT0V4Y2VwdGlvbigiZmFpbGVkIHRvIHJlc3RvcmUgYXRvbWljIGZpbGU7IGJhY2t1cCBrZXB0IGF0ICR7YmFja3VwRmlsZS5hYnNvbHV0ZVBhdGh9IiwgY2F1c2UpCg==
+package io.legado.app.help.config
+
+import java.io.File
+import java.io.FileOutputStream
+import java.io.IOException
+import java.nio.file.AtomicMoveNotSupportedException
+import java.nio.file.Files
+import java.nio.file.StandardCopyOption
+import java.util.concurrent.ConcurrentHashMap
+
+internal class AtomicTextFileStore(
+    private val target: File,
+    private val exchange: FileExchange = NioFileExchange
+) {
+
+    private val staging = File(target.parentFile, ".${target.name}.staging")
+    private val backup = File(target.parentFile, ".${target.name}.backup")
+    private val pathLock = pathLocks.computeIfAbsent(target.canonicalPath) { Any() }
+
+    fun writeVerified(text: String, verify: (String) -> Boolean) {
+        synchronized(pathLock) {
+            recoverInterruptedCommitUnlocked()
+            target.parentFile?.let { parent ->
+                check(parent.exists() || parent.mkdirs()) { "failed to create ${parent.absolutePath}" }
+            }
+            deleteRequired(staging)
+            var backupCreated = false
+            try {
+                writeSynced(staging, text)
+                check(verify(staging.readText())) { "failed to verify ${staging.absolutePath}" }
+                if (target.exists()) {
+                    deleteRequired(backup)
+                    exchange.move(target, backup)
+                    backupCreated = true
+                }
+                try {
+                    exchange.move(staging, target)
+                } catch (installError: Exception) {
+                    if (backupCreated) {
+                        try {
+                            exchange.move(backup, target)
+                            backupCreated = false
+                        } catch (restoreError: Exception) {
+                            installError.addSuppressed(restoreError)
+                            throw AtomicFileRestoreException(backup, installError)
+                        }
+                    }
+                    throw installError
+                }
+                if (backupCreated) {
+                    deleteBestEffort(backup)
+                }
+            } finally {
+                deleteBestEffort(staging)
+            }
+        }
+    }
+
+    fun recoverInterruptedCommit() {
+        synchronized(pathLock) {
+            recoverInterruptedCommitUnlocked()
+        }
+    }
+
+    /**
+     * Removes every file that can participate in this store's atomic state.
+     *
+     * The backup is deleted before the target so a partial failure cannot leave a backup that a
+     * later recovery would resurrect after the user explicitly deleted the configuration.
+     *
+     * @return the best available size of the previously committed value, for external accounting.
+     */
+    fun delete(): Long {
+        return synchronized(pathLock) {
+            val committedSize = when {
+                target.isFile -> target.length()
+                backup.isFile -> backup.length()
+                else -> 0L
+            }
+            deleteRequired(backup)
+            deleteRequired(staging)
+            deleteRequired(target)
+            committedSize
+        }
+    }
+
+    private fun recoverInterruptedCommitUnlocked() {
+        if (target.exists()) {
+            deleteBestEffort(backup)
+        } else if (backup.exists()) {
+            exchange.move(backup, target)
+        }
+        deleteBestEffort(staging)
+    }
+
+    private fun writeSynced(file: File, text: String) {
+        FileOutputStream(file).use { output ->
+            output.write(text.toByteArray(Charsets.UTF_8))
+            output.flush()
+            output.fd.sync()
+        }
+    }
+
+    private fun deleteRequired(file: File) {
+        if (file.exists()) {
+            exchange.delete(file)
+        }
+    }
+
+    private fun deleteBestEffort(file: File) {
+        runCatching {
+            if (file.exists()) exchange.delete(file)
+        }
+    }
+
+    private companion object {
+        val pathLocks = ConcurrentHashMap<String, Any>()
+    }
+}
+
+internal interface FileExchange {
+    fun move(source: File, target: File)
+    fun delete(file: File)
+}
+
+internal object NioFileExchange : FileExchange {
+    override fun move(source: File, target: File) {
+        if (target.exists()) {
+            throw IOException("target already exists: ${target.absolutePath}")
+        }
+        try {
+            Files.move(source.toPath(), target.toPath(), StandardCopyOption.ATOMIC_MOVE)
+        } catch (_: AtomicMoveNotSupportedException) {
+            Files.move(source.toPath(), target.toPath())
+        } catch (_: UnsupportedOperationException) {
+            Files.move(source.toPath(), target.toPath())
+        }
+    }
+
+    override fun delete(file: File) {
+        if (file.exists()) {
+            Files.delete(file.toPath())
+        }
+    }
+}
+
+internal class AtomicFileRestoreException(
+    val backupFile: File,
+    cause: Throwable
+) : IOException("failed to restore atomic file; backup kept at ${backupFile.absolutePath}", cause)

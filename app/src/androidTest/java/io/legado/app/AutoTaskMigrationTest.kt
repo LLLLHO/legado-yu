@@ -1,1 +1,53 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwCgppbXBvcnQgYW5kcm9pZHgucm9vbS50ZXN0aW5nLk1pZ3JhdGlvblRlc3RIZWxwZXIKaW1wb3J0IGFuZHJvaWR4LnNxbGl0ZS5kYi5mcmFtZXdvcmsuRnJhbWV3b3JrU1FMaXRlT3BlbkhlbHBlckZhY3RvcnkKaW1wb3J0IGFuZHJvaWR4LnRlc3QuZXh0Lmp1bml0LnJ1bm5lcnMuQW5kcm9pZEpVbml0NAppbXBvcnQgYW5kcm9pZHgudGVzdC5wbGF0Zm9ybS5hcHAuSW5zdHJ1bWVudGF0aW9uUmVnaXN0cnkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5BcHBEYXRhYmFzZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLkRhdGFiYXNlTWlncmF0aW9ucwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5SdWxlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgb3JnLmp1bml0LnJ1bm5lci5SdW5XaXRoCgpAUnVuV2l0aChBbmRyb2lkSlVuaXQ0OjpjbGFzcykKY2xhc3MgQXV0b1Rhc2tNaWdyYXRpb25UZXN0IHsKCiAgICBAZ2V0OlJ1bGUKICAgIHZhbCBoZWxwZXIgPSBNaWdyYXRpb25UZXN0SGVscGVyKAogICAgICAgIEluc3RydW1lbnRhdGlvblJlZ2lzdHJ5LmdldEluc3RydW1lbnRhdGlvbigpLAogICAgICAgIEFwcERhdGFiYXNlOjpjbGFzcy5qYXZhLmNhbm9uaWNhbE5hbWUsCiAgICAgICAgRnJhbWV3b3JrU1FMaXRlT3BlbkhlbHBlckZhY3RvcnkoKQogICAgKQoKICAgIEBUZXN0CiAgICBmdW4gbWlncmF0aW9uMTEyVG8xMTNDcmVhdGVzVXNhYmxlUnVsZVRhYmxlKCkgewogICAgICAgIGhlbHBlci5jcmVhdGVEYXRhYmFzZShURVNUX0RCLCAxMTIpLmNsb3NlKCkKICAgICAgICB2YWwgZGIgPSBoZWxwZXIucnVuTWlncmF0aW9uc0FuZFZhbGlkYXRlKAogICAgICAgICAgICBURVNUX0RCLAogICAgICAgICAgICAxMTMsCiAgICAgICAgICAgIHRydWUsCiAgICAgICAgICAgIERhdGFiYXNlTWlncmF0aW9ucy5NSUdSQVRJT05fMTEyXzExMwogICAgICAgICkKICAgICAgICBkYi5leGVjU1FMKAogICAgICAgICAgICAiIiIKICAgICAgICAgICAgSU5TRVJUIElOVE8gYXV0b190YXNrX3J1bGVzIChpZCwgbmFtZSwgY3Jvbiwgc2NyaXB0KQogICAgICAgICAgICBWQUxVRVMgKCd0ZXN0JywgJ1Rlc3QnLCAnKi8zMCAqICogKiAqJywgJzEnKQogICAgICAgICAgICAiIiIudHJpbUluZGVudCgpCiAgICAgICAgKQogICAgICAgIGRiLnF1ZXJ5KCJTRUxFQ1QgZW5hYmxlLCBlbmFibGVkQ29va2llSmFyLCBsYXN0UnVuQXQsIHNvcnRPcmRlciBGUk9NIGF1dG9fdGFza19ydWxlcyIpCiAgICAgICAgICAgIC51c2UgeyBjdXJzb3IgLT4KICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscyh0cnVlLCBjdXJzb3IubW92ZVRvRmlyc3QoKSkKICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscygxLCBjdXJzb3IuZ2V0SW50KDApKQogICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIGN1cnNvci5nZXRJbnQoMSkpCiAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoMEwsIGN1cnNvci5nZXRMb25nKDIpKQogICAgICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIGN1cnNvci5nZXRJbnQoMykpCiAgICAgICAgICAgIH0KICAgICAgICBkYi5jbG9zZSgpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgVEVTVF9EQiA9ICJhdXRvdGFzay1taWdyYXRpb24tdGVzdCIKICAgIH0KfQo=
+package io.legado.app
+
+import androidx.room.testing.MigrationTestHelper
+import androidx.sqlite.db.framework.FrameworkSQLiteOpenHelperFactory
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import io.legado.app.data.AppDatabase
+import io.legado.app.data.DatabaseMigrations
+import org.junit.Assert.assertEquals
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+
+@RunWith(AndroidJUnit4::class)
+class AutoTaskMigrationTest {
+
+    @get:Rule
+    val helper = MigrationTestHelper(
+        InstrumentationRegistry.getInstrumentation(),
+        AppDatabase::class.java.canonicalName,
+        FrameworkSQLiteOpenHelperFactory()
+    )
+
+    @Test
+    fun migration112To113CreatesUsableRuleTable() {
+        helper.createDatabase(TEST_DB, 112).close()
+        val db = helper.runMigrationsAndValidate(
+            TEST_DB,
+            113,
+            true,
+            DatabaseMigrations.MIGRATION_112_113
+        )
+        db.execSQL(
+            """
+            INSERT INTO auto_task_rules (id, name, cron, script)
+            VALUES ('test', 'Test', '*/30 * * * *', '1')
+            """.trimIndent()
+        )
+        db.query("SELECT enable, enabledCookieJar, lastRunAt, sortOrder FROM auto_task_rules")
+            .use { cursor ->
+                assertEquals(true, cursor.moveToFirst())
+                assertEquals(1, cursor.getInt(0))
+                assertEquals(1, cursor.getInt(1))
+                assertEquals(0L, cursor.getLong(2))
+                assertEquals(0, cursor.getInt(3))
+            }
+        db.close()
+    }
+
+    companion object {
+        private const val TEST_DB = "autotask-migration-test"
+    }
+}

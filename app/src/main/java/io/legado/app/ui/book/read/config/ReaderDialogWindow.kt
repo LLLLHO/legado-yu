@@ -1,1 +1,22 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5jb25maWcKCmltcG9ydCBhbmRyb2lkLnZpZXcuR3Jhdml0eQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZC52aWV3LldpbmRvdwppbXBvcnQgYW5kcm9pZC52aWV3LldpbmRvd01hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKCmZ1biBXaW5kb3cuYXBwbHlSZWFkZXJCb3R0b21TaGVldFdpbmRvdygKICAgIGhlaWdodDogSW50ID0gVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQKKSB7CiAgICBjbGVhckZsYWdzKFdpbmRvd01hbmFnZXIuTGF5b3V0UGFyYW1zLkZMQUdfRElNX0JFSElORCkKICAgIHNldEJhY2tncm91bmREcmF3YWJsZVJlc291cmNlKGFuZHJvaWQuUi5jb2xvci50cmFuc3BhcmVudCkKICAgIGRlY29yVmlldy5zZXRQYWRkaW5nKDAsIDAsIDAsIDApCiAgICB2YWwgYXR0ciA9IGF0dHJpYnV0ZXMKICAgIGF0dHIuZGltQW1vdW50ID0gMGYKICAgIGF0dHIuZ3Jhdml0eSA9IEdyYXZpdHkuQk9UVE9NCiAgICBhdHRyLndpbmRvd0FuaW1hdGlvbnMgPSBpZiAoQXBwQ29uZmlnLmlzRUlua01vZGUpIDAgZWxzZSBSLnN0eWxlLkFuaW1EaWFsb2dCb3R0b20KICAgIGF0dHJpYnV0ZXMgPSBhdHRyCiAgICBzZXRMYXlvdXQoVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQsIGhlaWdodCkKfQo=
+package io.legado.app.ui.book.read.config
+
+import android.view.Gravity
+import android.view.ViewGroup
+import android.view.Window
+import android.view.WindowManager
+import io.legado.app.R
+import io.legado.app.help.config.AppConfig
+
+fun Window.applyReaderBottomSheetWindow(
+    height: Int = ViewGroup.LayoutParams.WRAP_CONTENT
+) {
+    clearFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND)
+    setBackgroundDrawableResource(android.R.color.transparent)
+    decorView.setPadding(0, 0, 0, 0)
+    val attr = attributes
+    attr.dimAmount = 0f
+    attr.gravity = Gravity.BOTTOM
+    attr.windowAnimations = if (AppConfig.isEInkMode) 0 else R.style.AnimDialogBottom
+    attributes = attr
+    setLayout(ViewGroup.LayoutParams.MATCH_PARENT, height)
+}

@@ -1,1 +1,96 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBDb21tb24gQXR0cmlidXRlcyBNb2R1bGUgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1hdHRyaWJzLTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDA1IFczQyAoTUlULCBFUkNJTSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLWF0dHJpYnMtMS5tb2QsdiAxLjEgMjAxMC8wNy8yOSAxMzo0Mjo0NiBiZXJ0YWlscyBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VOVElUSUVTIFhIVE1MIENvbW1vbiBBdHRyaWJ1dGVzIDEuMC8vRU4iCiAgICAgICAgICAgU1lTVEVNICJodHRwOi8vd3d3LnczLm9yZy9NYXJrVXAvRFREL3hodG1sLWF0dHJpYnMtMS5tb2QiCgogICAgICAgICBSZXZpc2lvbnM6CiAgICAgICAgIChub25lKQogICAgICAgICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tIENvbW1vbiBBdHRyaWJ1dGVzCgogICAgICAgICBUaGlzIG1vZHVsZSBkZWNsYXJlcyBtYW55IG9mIHRoZSBjb21tb24gYXR0cmlidXRlcyBmb3IgdGhlIFhIVE1MIERURC4KICAgICAgICAgJU5TLmRlY2wuYXR0cmliOyBpcyBkZWNsYXJlZCBpbiB0aGUgWEhUTUwgUW5hbWUgbW9kdWxlLgoKICAgICAgICAgTm90ZSB0aGF0IHRoaXMgZmlsZSB3YXMgZXh0ZW5kZWQgaW4gWEhUTUwgTW9kdWxhcml6YXRpb24gMS4xIHRvCiAgICAgICAgIGluY2x1ZGUgZGVjbGFyYXRpb25zIG9mICJnbG9iYWwiIHZlcnNpb25zIG9mIHRoZSBhdHRyaWJ1dGUgY29sbGVjdGlvbnMuCiAgICAgICAgIFRoZSBnbG9iYWwgdmVyc2lvbnMgb2YgdGhlIGF0dHJpYnV0ZXMgYXJlIGZvciB1c2Ugb24gZWxlbWVudHMgaW4gb3RoZXIKICAgICAgICAgbmFtZXNwYWNlcy4gIFRoZSBnbG9iYWwgdmVyc2lvbiBvZiAiY29tbW9uIiBpbmNsdWRlcyB0aGUgeG1sbnMgZGVjbGFyYXRpb24KICAgICAgICAgZm9yIHRoZSBwcmVmaXhlZCB2ZXJzaW9uIG9mIHRoZSB4aHRtbCBuYW1lc3BhY2UuICBJZiB5b3UgYXJlIG9ubHkgdXNpbmcgYQogICAgICAgICBzcGVjaWZpYyBhdHRyaWJ1dGUgb3IgYW4gaW5kaXZpZHVhbCBhdHRyaWJ1dGUgY29sbGVjdGlvbiwgeW91IG11c3QgYWxzbwogICAgICAgICBpbmNsdWRlIHRoZSBYSFRNTC54bWxucy5hdHRyaWIucHJlZml4ZWQgUEUgb24geW91ciBlbGVtZW50cy4KICAgIC0tPgoKICAgIDwhRU5USVRZICUgaWQuYXR0cmliImlkICAgICAgICAgICBJRCAgICAgICAgICAgICAgICAgICAgICAgI0lNUExJRUQiPgoKICAgIDwhWyVYSFRNTC5nbG9iYWwuYXR0cnMucHJlZml4ZWQ7WzwhRU5USVRZICUgWEhUTUwuZ2xvYmFsLmlkLmF0dHJpYiIlWEhUTUwucHJlZml4OzppZCAgICAgICAgICAgSUQgICAgICAgICNJTVBMSUVEIj5dXT4KCiAgICA8IUVOVElUWSAlIGNsYXNzLmF0dHJpYiJjbGFzcyAgICAgICAgQ0RBVEEgICAgICAgICAgICAgICAgICNJTVBMSUVEIj4KCiAgICA8IVslWEhUTUwuZ2xvYmFsLmF0dHJzLnByZWZpeGVkO1s8IUVOVElUWSAlIFhIVE1MLmdsb2JhbC5jbGFzcy5hdHRyaWIiJVhIVE1MLnByZWZpeDs6Y2xhc3MgICAgICAgIENEQVRBICAgICAgICAgICAgICAgICAjSU1QTElFRCI+XV0+CgogICAgPCFFTlRJVFkgJSB0aXRsZS5hdHRyaWIidGl0bGUgICAgICAgICVUZXh0LmRhdGF0eXBlOyAgICAgICAgICAjSU1QTElFRCI+CgogICAgPCFbJVhIVE1MLmdsb2JhbC5hdHRycy5wcmVmaXhlZDtbPCFFTlRJVFkgJSBYSFRNTC5nbG9iYWwudGl0bGUuYXR0cmliIiVYSFRNTC5wcmVmaXg7OnRpdGxlICAgICAgICAlVGV4dC5kYXRhdHlwZTsgICAgICAgICAgI0lNUExJRUQiPl1dPgoKICAgIDwhRU5USVRZICUgQ29yZS5leHRyYS5hdHRyaWIgIiIgPgoKICAgIDwhRU5USVRZICUgQ29yZS5hdHRyaWIiJVhIVE1MLnhtbG5zLmF0dHJpYjsKICAgICAgJWlkLmF0dHJpYjsKICAgICAgJWNsYXNzLmF0dHJpYjsKICAgICAgJXRpdGxlLmF0dHJpYjsKICAgICAgeG1sOnNwYWNlICAgICggcHJlc2VydmUgKSAgICAgICAgICAgICAjRklYRUQgJ3ByZXNlcnZlJwogICAgICAlQ29yZS5leHRyYS5hdHRyaWI7Ij4KCiAgICA8IUVOVElUWSAlIFhIVE1MLmdsb2JhbC5jb3JlLmV4dHJhLmF0dHJpYiAiIiA+CgogICAgPCFbJVhIVE1MLmdsb2JhbC5hdHRycy5wcmVmaXhlZDtbCgogICAgICAgIDwhRU5USVRZICUgWEhUTUwuZ2xvYmFsLmNvcmUuYXR0cmliIiVYSFRNTC5nbG9iYWwuaWQuYXR0cmliOwogICAgICAlWEhUTUwuZ2xvYmFsLmNsYXNzLmF0dHJpYjsKICAgICAgJVhIVE1MLmdsb2JhbC50aXRsZS5hdHRyaWI7CiAgICAgICVYSFRNTC5nbG9iYWwuY29yZS5leHRyYS5hdHRyaWI7Ij5dXT4KCiAgICA8IUVOVElUWSAlIFhIVE1MLmdsb2JhbC5jb3JlLmF0dHJpYiAiIiA+CgoKICAgIDwhRU5USVRZICUgbGFuZy5hdHRyaWIieG1sOmxhbmcgICAgICVMYW5ndWFnZUNvZGUuZGF0YXR5cGU7ICAjSU1QTElFRCI+CgogICAgPCFbJVhIVE1MLmJpZGk7WzwhRU5USVRZICUgZGlyLmF0dHJpYiJkaXIgICAgICAgICAgKCBsdHIgfCBydGwgKSAgICAgICAgICAgICNJTVBMSUVEIj4KCiAgICAgICAgPCFFTlRJVFkgJSBJMThuLmF0dHJpYiIlZGlyLmF0dHJpYjsKICAgICAgJWxhbmcuYXR0cmliOyI+CgogICAgICAgIDwhWyVYSFRNTC5nbG9iYWwuYXR0cnMucHJlZml4ZWQ7WzwhRU5USVRZIFhIVE1MLmdsb2JhbC5pMThuLmF0dHJpYiIlWEhUTUwucHJlZml4OzpkaXIgICAgICAgICAgKCBsdHIgfCBydGwgKSAgICAgICAgICAgICNJTVBMSUVECiAgICAgICVsYW5nLmF0dHJpYjsiPl1dPjwhRU5USVRZIFhIVE1MLmdsb2JhbC5pMThuLmF0dHJpYiAiIiA+CgogICAgICAgIF1dPjwhRU5USVRZICUgSTE4bi5hdHRyaWIiJWxhbmcuYXR0cmliOyI+PCFFTlRJVFkgJSBYSFRNTC5nbG9iYWwuaTE4bi5hdHRyaWIiJWxhbmcuYXR0cmliOyI+CgogICAgPCFFTlRJVFkgJSBDb21tb24uZXh0cmEuYXR0cmliICIiID48IUVOVElUWSAlIFhIVE1MLmdsb2JhbC5jb21tb24uZXh0cmEuYXR0cmliICIiID4KCiAgICA8IS0tIGludHJpbnNpYyBldmVudCBhdHRyaWJ1dGVzIGRlY2xhcmVkIHByZXZpb3VzbHkKICAgIC0tPgogICAgPCFFTlRJVFkgJSBFdmVudHMuYXR0cmliICIiID4KCiAgICA8IUVOVElUWSAlIFhIVE1MLmdsb2JhbC5ldmVudHMuYXR0cmliICIiID4KCiAgICA8IUVOVElUWSAlIENvbW1vbi5hdHRyaWIiJUNvcmUuYXR0cmliOwogICAgICAlSTE4bi5hdHRyaWI7CiAgICAgICVFdmVudHMuYXR0cmliOwogICAgICAlQ29tbW9uLmV4dHJhLmF0dHJpYjsiPgoKICAgIDwhRU5USVRZICUgWEhUTUwuZ2xvYmFsLmNvbW1vbi5hdHRyaWIiJVhIVE1MLnhtbG5zLmF0dHJpYi5wcmVmaXhlZDsKICAgICAgJVhIVE1MLmdsb2JhbC5jb3JlLmF0dHJpYjsKCSAgJVhIVE1MLmdsb2JhbC5pMThuLmF0dHJpYjsKCSAgJVhIVE1MLmdsb2JhbC5ldmVudHMuYXR0cmliOwoJICAlWEhUTUwuZ2xvYmFsLmNvbW1vbi5leHRyYS5hdHRyaWI7Ij4KCiAgICA8IS0tIGVuZCBvZiB4aHRtbC1hdHRyaWJzLTEubW9kIC0tPgo=
+<!-- ...................................................................... -->
+    <!-- XHTML Common Attributes Module  ...................................... -->
+    <!-- file: xhtml-attribs-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-attribs-1.mod,v 1.1 2010/07/29 13:42:46 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ENTITIES XHTML Common Attributes 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-attribs-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Common Attributes
+
+         This module declares many of the common attributes for the XHTML DTD.
+         %NS.decl.attrib; is declared in the XHTML Qname module.
+
+         Note that this file was extended in XHTML Modularization 1.1 to
+         include declarations of "global" versions of the attribute collections.
+         The global versions of the attributes are for use on elements in other
+         namespaces.  The global version of "common" includes the xmlns declaration
+         for the prefixed version of the xhtml namespace.  If you are only using a
+         specific attribute or an individual attribute collection, you must also
+         include the XHTML.xmlns.attrib.prefixed PE on your elements.
+    -->
+
+    <!ENTITY % id.attrib"id           ID                       #IMPLIED">
+
+    <![%XHTML.global.attrs.prefixed;[<!ENTITY % XHTML.global.id.attrib"%XHTML.prefix;:id           ID        #IMPLIED">]]>
+
+    <!ENTITY % class.attrib"class        CDATA                 #IMPLIED">
+
+    <![%XHTML.global.attrs.prefixed;[<!ENTITY % XHTML.global.class.attrib"%XHTML.prefix;:class        CDATA                 #IMPLIED">]]>
+
+    <!ENTITY % title.attrib"title        %Text.datatype;          #IMPLIED">
+
+    <![%XHTML.global.attrs.prefixed;[<!ENTITY % XHTML.global.title.attrib"%XHTML.prefix;:title        %Text.datatype;          #IMPLIED">]]>
+
+    <!ENTITY % Core.extra.attrib "" >
+
+    <!ENTITY % Core.attrib"%XHTML.xmlns.attrib;
+      %id.attrib;
+      %class.attrib;
+      %title.attrib;
+      xml:space    ( preserve )             #FIXED 'preserve'
+      %Core.extra.attrib;">
+
+    <!ENTITY % XHTML.global.core.extra.attrib "" >
+
+    <![%XHTML.global.attrs.prefixed;[
+
+        <!ENTITY % XHTML.global.core.attrib"%XHTML.global.id.attrib;
+      %XHTML.global.class.attrib;
+      %XHTML.global.title.attrib;
+      %XHTML.global.core.extra.attrib;">]]>
+
+    <!ENTITY % XHTML.global.core.attrib "" >
+
+
+    <!ENTITY % lang.attrib"xml:lang     %LanguageCode.datatype;  #IMPLIED">
+
+    <![%XHTML.bidi;[<!ENTITY % dir.attrib"dir          ( ltr | rtl )            #IMPLIED">
+
+        <!ENTITY % I18n.attrib"%dir.attrib;
+      %lang.attrib;">
+
+        <![%XHTML.global.attrs.prefixed;[<!ENTITY XHTML.global.i18n.attrib"%XHTML.prefix;:dir          ( ltr | rtl )            #IMPLIED
+      %lang.attrib;">]]><!ENTITY XHTML.global.i18n.attrib "" >
+
+        ]]><!ENTITY % I18n.attrib"%lang.attrib;"><!ENTITY % XHTML.global.i18n.attrib"%lang.attrib;">
+
+    <!ENTITY % Common.extra.attrib "" ><!ENTITY % XHTML.global.common.extra.attrib "" >
+
+    <!-- intrinsic event attributes declared previously
+    -->
+    <!ENTITY % Events.attrib "" >
+
+    <!ENTITY % XHTML.global.events.attrib "" >
+
+    <!ENTITY % Common.attrib"%Core.attrib;
+      %I18n.attrib;
+      %Events.attrib;
+      %Common.extra.attrib;">
+
+    <!ENTITY % XHTML.global.common.attrib"%XHTML.xmlns.attrib.prefixed;
+      %XHTML.global.core.attrib;
+	  %XHTML.global.i18n.attrib;
+	  %XHTML.global.events.attrib;
+	  %XHTML.global.common.extra.attrib;">
+
+    <!-- end of xhtml-attribs-1.mod -->

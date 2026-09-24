@@ -1,1 +1,21 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5hbmltYS5leHBsb3Npb25fZmllbGQKCmltcG9ydCBhbmRyb2lkLmFwcC5BY3Rpdml0eQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWQudmlldy5XaW5kb3cKCm9iamVjdCBFeHBsb3Npb25GaWVsZCB7CgogICAgZnVuIGF0dGFjaDJXaW5kb3coYWN0aXZpdHk6IEFjdGl2aXR5KTogRXhwbG9zaW9uVmlldyB7CiAgICAgICAgdmFsIHJvb3RWaWV3ID0gYWN0aXZpdHkuZmluZFZpZXdCeUlkPFZpZXc+KFdpbmRvdy5JRF9BTkRST0lEX0NPTlRFTlQpIGFzIFZpZXdHcm91cAogICAgICAgIHZhbCBleHBsb3Npb25GaWVsZCA9IEV4cGxvc2lvblZpZXcoYWN0aXZpdHkpCiAgICAgICAgcm9vdFZpZXcuYWRkVmlldygKICAgICAgICAgICAgZXhwbG9zaW9uRmllbGQsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMoCiAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwgVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICByZXR1cm4gZXhwbG9zaW9uRmllbGQKICAgIH0KCn0=
+package io.legado.app.ui.widget.anima.explosion_field
+
+import android.app.Activity
+import android.view.View
+import android.view.ViewGroup
+import android.view.Window
+
+object ExplosionField {
+
+    fun attach2Window(activity: Activity): ExplosionView {
+        val rootView = activity.findViewById<View>(Window.ID_ANDROID_CONTENT) as ViewGroup
+        val explosionField = ExplosionView(activity)
+        rootView.addView(
+            explosionField, ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT
+            )
+        )
+        return explosionField
+    }
+
+}

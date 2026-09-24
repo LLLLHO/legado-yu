@@ -1,1 +1,74 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmltcG9ydCBvcmcuanNvdXAuSnNvdXAKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViRGlyZWN0RnJhZ21lbnRXaW5kb3dQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGBrZWVwcyBoZWFkIGFuZCBvbmx5IHRoZSByZXF1ZXN0ZWQgYm9keSB3aW5kb3dgKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSAiIiIKICAgICAgICAgICAgPD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KICAgICAgICAgICAgPGh0bWwgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGh0bWwiPgogICAgICAgICAgICAgIDxoZWFkPjxsaW5rIHJlbD0ic3R5bGVzaGVldCIgaHJlZj0iLi4vY3NzL2Jvb2suY3NzIi8+PHN0eWxlPi5jaGFwdGVye2NvbG9yOnJlZH08L3N0eWxlPjwvaGVhZD4KICAgICAgICAgICAgICA8Ym9keT48ZGl2IGlkPSJiZWZvcmUiPmJlZm9yZTwvZGl2PjxzZWN0aW9uIGlkPSJzdGFydCI+PHA+a2VwdDwvcD48L3NlY3Rpb24+PGRpdiBpZD0iZW5kIj5yZW1vdmVkPC9kaXY+PHA+YWZ0ZXI8L3A+PC9ib2R5PgogICAgICAgICAgICA8L2h0bWw+CiAgICAgICAgIiIiLnRyaW1JbmRlbnQoKQoKICAgICAgICB2YWwgcmVzdWx0ID0gRXB1YkRpcmVjdEZyYWdtZW50V2luZG93UG9saWN5LmFwcGx5KHNvdXJjZSwgInN0YXJ0IiwgImVuZCIpCiAgICAgICAgYXNzZXJ0VHJ1ZShyZXN1bHQuYXBwbGllZCkKICAgICAgICB2YWwgZG9jdW1lbnQgPSBKc291cC5wYXJzZShyZXN1bHQuaHRtbCkKICAgICAgICBhc3NlcnRFcXVhbHMoIi4uL2Nzcy9ib29rLmNzcyIsIGRvY3VtZW50LnNlbGVjdEZpcnN0KCJsaW5rIik/LmF0dHIoImhyZWYiKSkKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5odG1sLmNvbnRhaW5zKCJjb2xvcjpyZWQiKSkKICAgICAgICBhc3NlcnRUcnVlKGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJzdGFydCIpICE9IG51bGwpCiAgICAgICAgYXNzZXJ0VHJ1ZShkb2N1bWVudC50ZXh0KCkuY29udGFpbnMoImtlcHQiKSkKICAgICAgICBhc3NlcnRGYWxzZShkb2N1bWVudC50ZXh0KCkuY29udGFpbnMoImJlZm9yZSIpKQogICAgICAgIGFzc2VydEZhbHNlKGRvY3VtZW50LnRleHQoKS5jb250YWlucygicmVtb3ZlZCIpKQogICAgICAgIGFzc2VydEZhbHNlKGRvY3VtZW50LnRleHQoKS5jb250YWlucygiYWZ0ZXIiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB0cmltcyBpbnNpZGUgbmVzdGVkIHBhcmVudCB3aXRob3V0IGRyb3BwaW5nIHRoZSByZW1haW5pbmcgc2libGluZ3NgKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSAiIiI8aHRtbD48aGVhZD48dGl0bGU+VDwvdGl0bGU+PC9oZWFkPjxib2R5PjxwPm9sZCA8YSBuYW1lPSJzIj48L2E+bmV3IDxiPnRleHQ8L2I+PGEgaWQ9ImUiPjwvYT4gdGFpbDwvcD48cD5hZnRlcjwvcD48L2JvZHk+PC9odG1sPiIiIgogICAgICAgIHZhbCByZXN1bHQgPSBFcHViRGlyZWN0RnJhZ21lbnRXaW5kb3dQb2xpY3kuYXBwbHkoc291cmNlLCAicyIsICJlIikKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5hcHBsaWVkKQogICAgICAgIHZhbCBkb2N1bWVudCA9IEpzb3VwLnBhcnNlKHJlc3VsdC5odG1sKQogICAgICAgIGFzc2VydEVxdWFscygibmV3IHRleHQiLCBkb2N1bWVudC5ib2R5KCkudGV4dCgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHN1cHBvcnRzIHhtbCBpZCBhbmQgZW5jb2RlZCBmcmFnbWVudHNgKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSAiIiI8aHRtbCB4bWxuczp4bWw9Imh0dHA6Ly93d3cudzMub3JnL1hNTC8xOTk4L25hbWVzcGFjZSI+PGJvZHk+PHAgeG1sOmlkPSJzZWN0aW9uIG9uZSI+a2VwdDwvcD48cCBpZD0ibmV4dCI+ZHJvcDwvcD48L2JvZHk+PC9odG1sPiIiIgogICAgICAgIHZhbCByZXN1bHQgPSBFcHViRGlyZWN0RnJhZ21lbnRXaW5kb3dQb2xpY3kuYXBwbHkoc291cmNlLCAic2VjdGlvbiUyMG9uZSIsICJuZXh0IikKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5hcHBsaWVkKQogICAgICAgIGFzc2VydFRydWUoSnNvdXAucGFyc2UocmVzdWx0Lmh0bWwpLnRleHQoKS5jb250YWlucygia2VwdCIpKQogICAgICAgIGFzc2VydEZhbHNlKEpzb3VwLnBhcnNlKHJlc3VsdC5odG1sKS50ZXh0KCkuY29udGFpbnMoImRyb3AiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBtaXNzaW5nIG9yIHJldmVyc2VkIGJvdW5kYXJpZXMgbGVhdmUgdGhlIHNvdXJjZSB1bnRvdWNoZWRgKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSAiIiI8aHRtbD48Ym9keT48cCBpZD0iYSI+YTwvcD48cCBpZD0iYiI+YjwvcD48L2JvZHk+PC9odG1sPiIiIgogICAgICAgIHZhbCBtaXNzaW5nID0gRXB1YkRpcmVjdEZyYWdtZW50V2luZG93UG9saWN5LmFwcGx5KHNvdXJjZSwgIm1pc3NpbmciLCAiYiIpCiAgICAgICAgYXNzZXJ0RmFsc2UobWlzc2luZy5hcHBsaWVkKQogICAgICAgIGFzc2VydEVxdWFscyhzb3VyY2UsIG1pc3NpbmcuaHRtbCkKCiAgICAgICAgdmFsIHJldmVyc2VkID0gRXB1YkRpcmVjdEZyYWdtZW50V2luZG93UG9saWN5LmFwcGx5KHNvdXJjZSwgImIiLCAiYSIpCiAgICAgICAgYXNzZXJ0RmFsc2UocmV2ZXJzZWQuYXBwbGllZCkKICAgICAgICBhc3NlcnRFcXVhbHMoc291cmNlLCByZXZlcnNlZC5odG1sKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG9uZS1zaWRlZCB3aW5kb3dzIGFyZSBzdXBwb3J0ZWRgKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSAiIiI8aHRtbD48Ym9keT48cCBpZD0iYSI+YTwvcD48cCBpZD0iYiI+YjwvcD48cCBpZD0iYyI+YzwvcD48L2JvZHk+PC9odG1sPiIiIgogICAgICAgIHZhbCBmcm9tU3RhcnQgPSBFcHViRGlyZWN0RnJhZ21lbnRXaW5kb3dQb2xpY3kuYXBwbHkoc291cmNlLCAiYiIsIG51bGwpCiAgICAgICAgYXNzZXJ0VHJ1ZShmcm9tU3RhcnQuYXBwbGllZCkKICAgICAgICBhc3NlcnRFcXVhbHMoImIgYyIsIEpzb3VwLnBhcnNlKGZyb21TdGFydC5odG1sKS5ib2R5KCkudGV4dCgpKQoKICAgICAgICB2YWwgdGhyb3VnaEVuZCA9IEVwdWJEaXJlY3RGcmFnbWVudFdpbmRvd1BvbGljeS5hcHBseShzb3VyY2UsIG51bGwsICJjIikKICAgICAgICBhc3NlcnRUcnVlKHRocm91Z2hFbmQuYXBwbGllZCkKICAgICAgICBhc3NlcnRFcXVhbHMoImEgYiIsIEpzb3VwLnBhcnNlKHRocm91Z2hFbmQuaHRtbCkuYm9keSgpLnRleHQoKSkKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.facade
+
+import org.jsoup.Jsoup
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectFragmentWindowPolicyTest {
+
+    @Test
+    fun `keeps head and only the requested body window`() {
+        val source = """
+            <?xml version="1.0" encoding="UTF-8"?>
+            <html xmlns="http://www.w3.org/1999/xhtml">
+              <head><link rel="stylesheet" href="../css/book.css"/><style>.chapter{color:red}</style></head>
+              <body><div id="before">before</div><section id="start"><p>kept</p></section><div id="end">removed</div><p>after</p></body>
+            </html>
+        """.trimIndent()
+
+        val result = EpubDirectFragmentWindowPolicy.apply(source, "start", "end")
+        assertTrue(result.applied)
+        val document = Jsoup.parse(result.html)
+        assertEquals("../css/book.css", document.selectFirst("link")?.attr("href"))
+        assertTrue(result.html.contains("color:red"))
+        assertTrue(document.getElementById("start") != null)
+        assertTrue(document.text().contains("kept"))
+        assertFalse(document.text().contains("before"))
+        assertFalse(document.text().contains("removed"))
+        assertFalse(document.text().contains("after"))
+    }
+
+    @Test
+    fun `trims inside nested parent without dropping the remaining siblings`() {
+        val source = """<html><head><title>T</title></head><body><p>old <a name="s"></a>new <b>text</b><a id="e"></a> tail</p><p>after</p></body></html>"""
+        val result = EpubDirectFragmentWindowPolicy.apply(source, "s", "e")
+        assertTrue(result.applied)
+        val document = Jsoup.parse(result.html)
+        assertEquals("new text", document.body().text())
+    }
+
+    @Test
+    fun `supports xml id and encoded fragments`() {
+        val source = """<html xmlns:xml="http://www.w3.org/XML/1998/namespace"><body><p xml:id="section one">kept</p><p id="next">drop</p></body></html>"""
+        val result = EpubDirectFragmentWindowPolicy.apply(source, "section%20one", "next")
+        assertTrue(result.applied)
+        assertTrue(Jsoup.parse(result.html).text().contains("kept"))
+        assertFalse(Jsoup.parse(result.html).text().contains("drop"))
+    }
+
+    @Test
+    fun `missing or reversed boundaries leave the source untouched`() {
+        val source = """<html><body><p id="a">a</p><p id="b">b</p></body></html>"""
+        val missing = EpubDirectFragmentWindowPolicy.apply(source, "missing", "b")
+        assertFalse(missing.applied)
+        assertEquals(source, missing.html)
+
+        val reversed = EpubDirectFragmentWindowPolicy.apply(source, "b", "a")
+        assertFalse(reversed.applied)
+        assertEquals(source, reversed.html)
+    }
+
+    @Test
+    fun `one-sided windows are supported`() {
+        val source = """<html><body><p id="a">a</p><p id="b">b</p><p id="c">c</p></body></html>"""
+        val fromStart = EpubDirectFragmentWindowPolicy.apply(source, "b", null)
+        assertTrue(fromStart.applied)
+        assertEquals("b c", Jsoup.parse(fromStart.html).body().text())
+
+        val throughEnd = EpubDirectFragmentWindowPolicy.apply(source, null, "c")
+        assertTrue(throughEnd.applied)
+        assertEquals("a b", Jsoup.parse(throughEnd.html).body().text())
+    }
+}

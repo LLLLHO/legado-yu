@@ -1,1 +1,91 @@
-IiIiSW1wb3J0IHRoZSBwdWJsaWMtZG9tYWluIDE5MDkgUmlkZXItV2FpdGUtU21pdGggbWFqb3IgYXJjYW5hIGZyb20gV2lraW1lZGlhIENvbW1vbnMuIiIiCmZyb20gY29uY3VycmVudC5mdXR1cmVzIGltcG9ydCBUaHJlYWRQb29sRXhlY3V0b3IKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUsIHRpbWV6b25lCmZyb20gaW8gaW1wb3J0IEJ5dGVzSU8KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCBzeXMKaW1wb3J0IHRpbWUKaW1wb3J0IHVybGxpYi5wYXJzZQppbXBvcnQgdXJsbGliLnJlcXVlc3QKaW1wb3J0IHVybGxpYi5lcnJvcgoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzJdClNPVVJDRSA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQgLyAnbG9yZC1vZi1teXN0ZXJpZXMnCnN5cy5wYXRoLmluc2VydCgwLCBzdHIoUk9PVCAvICdvdXRwdXQvbXlzdGVyaWVzLXByZXZpZXctZGVwcycpKQpmcm9tIFBJTCBpbXBvcnQgSW1hZ2UKCk5BTUVTID0gKCdGb29sJywgJ01hZ2ljaWFuJywgJ0hpZ2ggUHJpZXN0ZXNzJywgJ0VtcHJlc3MnLCAnRW1wZXJvcicsICdIaWVyb3BoYW50JywgJ0xvdmVycycsCiAgICAgICAgICdDaGFyaW90JywgJ1N0cmVuZ3RoJywgJ0hlcm1pdCcsICdXaGVlbCBvZiBGb3J0dW5lJywgJ0p1c3RpY2UnLCAnSGFuZ2VkIE1hbicsICdEZWF0aCcsCiAgICAgICAgICdUZW1wZXJhbmNlJywgJ0RldmlsJywgJ1Rvd2VyJywgJ1N0YXInLCAnTW9vbicsICdTdW4nLCAnSnVkZ2VtZW50JywgJ1dvcmxkJykKSEVBREVSUyA9IHsnVXNlci1BZ2VudCc6ICdMZWdhZG9SZWFkZXJUaGVtZS8xLjAgKHB1YmxpYy1kb21haW4gdGFyb3QgYXNzZXQgaW1wb3J0KSd9CgoKZGVmIGZldGNoKHVybCk6CiAgICBmb3IgYXR0ZW1wdCBpbiByYW5nZSg0KToKICAgICAgICB0cnk6CiAgICAgICAgICAgIHdpdGggdXJsbGliLnJlcXVlc3QudXJsb3Blbih1cmxsaWIucmVxdWVzdC5SZXF1ZXN0KHVybCwgaGVhZGVycz1IRUFERVJTKSwgdGltZW91dD0yMCkgYXMgcmVzcG9uc2U6CiAgICAgICAgICAgICAgICByZXR1cm4gcmVzcG9uc2UucmVhZCgpCiAgICAgICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlcnJvcjoKICAgICAgICAgICAgaWYgYXR0ZW1wdCA9PSAzOgogICAgICAgICAgICAgICAgcmFpc2UKICAgICAgICAgICAgZGVsYXkgPSAxNSBpZiBpc2luc3RhbmNlKGVycm9yLCB1cmxsaWIuZXJyb3IuSFRUUEVycm9yKSBhbmQgZXJyb3IuY29kZSA9PSA0MjkgZWxzZSBhdHRlbXB0ICsgMQogICAgICAgICAgICB0aW1lLnNsZWVwKGRlbGF5KQoKCmRlZiBkaWdlc3QoZGF0YSk6CiAgICByZXR1cm4gaGFzaGxpYi5zaGEyNTYoZGF0YSkuaGV4ZGlnZXN0KCkKCgpkZWYgbWFpbigpOgogICAgdGl0bGVzID0gW2YnRmlsZTpSV1MgVGFyb3Qge2luZGV4OjAyZH0ge25hbWV9LmpwZycgZm9yIGluZGV4LCBuYW1lIGluIGVudW1lcmF0ZShOQU1FUyldCiAgICBwYXJhbXMgPSBkaWN0KGFjdGlvbj0ncXVlcnknLCBmb3JtYXQ9J2pzb24nLCBwcm9wPSdpbWFnZWluZm8nLCBpaXByb3A9J3VybHxleHRtZXRhZGF0YScsIHRpdGxlcz0nfCcuam9pbih0aXRsZXMpKQogICAgcmVzcG9uc2UgPSBqc29uLmxvYWRzKGZldGNoKCdodHRwczovL2NvbW1vbnMud2lraW1lZGlhLm9yZy93L2FwaS5waHA/JyArIHVybGxpYi5wYXJzZS51cmxlbmNvZGUocGFyYW1zKSkpCiAgICBwYWdlcyA9IHtwYWdlWyd0aXRsZSddOiBwYWdlIGZvciBwYWdlIGluIHJlc3BvbnNlWydxdWVyeSddWydwYWdlcyddLnZhbHVlcygpfQogICAgb3JpZ2luYWxzID0gUk9PVCAvICdvdXRwdXQvcmVhZGVyLW15c3Rlcmllcy10YXJvdC1vcmlnaW5hbHMnCiAgICBvcmlnaW5hbHMubWtkaXIoZXhpc3Rfb2s9VHJ1ZSkKCiAgICBkZWYgaW1wb3J0X2NhcmQoaXRlbSk6CiAgICAgICAgaW5kZXgsIHRpdGxlID0gaXRlbQogICAgICAgIGluZm8gPSBwYWdlc1t0aXRsZV1bJ2ltYWdlaW5mbyddWzBdCiAgICAgICAgbWV0YWRhdGEgPSBpbmZvWydleHRtZXRhZGF0YSddCiAgICAgICAgYXNzZXJ0IG1ldGFkYXRhWydDb3B5cmlnaHRlZCddWyd2YWx1ZSddID09ICdGYWxzZScKICAgICAgICBhc3NlcnQgbWV0YWRhdGFbJ0xpY2Vuc2VTaG9ydE5hbWUnXVsndmFsdWUnXSA9PSAnUHVibGljIGRvbWFpbicKICAgICAgICBzb3VyY2VfdXJsID0gdXJsbGliLnBhcnNlLnVybHNwbGl0KGluZm9bJ3VybCddKS5fcmVwbGFjZShxdWVyeT0nJykuZ2V0dXJsKCkKICAgICAgICBhc3NlcnQgdXJsbGliLnBhcnNlLnVybHNwbGl0KHNvdXJjZV91cmwpLmhvc3RuYW1lID09ICd1cGxvYWQud2lraW1lZGlhLm9yZycKICAgICAgICBvcmlnaW5hbCA9IG9yaWdpbmFscyAvIGYndGFyb3Qte2luZGV4OjAyZH0uanBnJwogICAgICAgIGRhdGEgPSBvcmlnaW5hbC5yZWFkX2J5dGVzKCkgaWYgb3JpZ2luYWwuZXhpc3RzKCkgZWxzZSBmZXRjaChzb3VyY2VfdXJsKQogICAgICAgIHdpdGggSW1hZ2Uub3BlbihCeXRlc0lPKGRhdGEpKSBhcyBpbWFnZToKICAgICAgICAgICAgaW1hZ2UubG9hZCgpCiAgICAgICAgICAgIGFzc2VydCBpbWFnZS53aWR0aCA+PSAzMDAgYW5kIGltYWdlLmhlaWdodCA+PSA1MDAKICAgICAgICAgICAgcmdiID0gaW1hZ2UuY29udmVydCgnUkdCJykKICAgICAgICAgICAgYXNzZXRzID0gW10KICAgICAgICAgICAgZm9yIHN1ZmZpeCwgd2lkdGgsIHF1YWxpdHkgaW4gKCgnJywgMzYwLCA4NSksICgnLXRodW1iJywgNjQsIDc4KSk6CiAgICAgICAgICAgICAgICBjYXJkID0gcmdiLmNvcHkoKQogICAgICAgICAgICAgICAgY2FyZC50aHVtYm5haWwoKHdpZHRoLCB3aWR0aCAqIDIpLCBJbWFnZS5SZXNhbXBsaW5nLkxBTkNaT1MpCiAgICAgICAgICAgICAgICB0YXJnZXQgPSBTT1VSQ0UgLyAnYXNzZXRzJyAvIGYndGFyb3Qte2luZGV4OjAyZH17c3VmZml4fS53ZWJwJwogICAgICAgICAgICAgICAgY2FyZC5zYXZlKHRhcmdldCwgJ1dFQlAnLCBxdWFsaXR5PXF1YWxpdHksIG1ldGhvZD02KQogICAgICAgICAgICAgICAgZW5jb2RlZCA9IHRhcmdldC5yZWFkX2J5dGVzKCkKICAgICAgICAgICAgICAgIGFzc2V0cy5hcHBlbmQoZGljdChmaWxlPXRhcmdldC5uYW1lLCBieXRlcz1sZW4oZW5jb2RlZCksIHNoYTI1Nj1kaWdlc3QoZW5jb2RlZCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgd2lkdGg9Y2FyZC53aWR0aCwgaGVpZ2h0PWNhcmQuaGVpZ2h0KSkKICAgICAgICBpZiBub3Qgb3JpZ2luYWwuZXhpc3RzKCk6CiAgICAgICAgICAgIG9yaWdpbmFsLndyaXRlX2J5dGVzKGRhdGEpCiAgICAgICAgcHJpbnQoZidJbXBvcnRlZCB0YXJvdCB7aW5kZXg6MDJkfToge05BTUVTW2luZGV4XX0nLCBmbHVzaD1UcnVlKQogICAgICAgIHJldHVybiBkaWN0KGluZGV4PWluZGV4LCB0aXRsZT10aXRsZSwgdXJsPXNvdXJjZV91cmwsCiAgICAgICAgICAgICAgICAgICAgcGFnZVVybD0naHR0cHM6Ly9jb21tb25zLndpa2ltZWRpYS5vcmcvd2lraS8nICsgdXJsbGliLnBhcnNlLnF1b3RlKHRpdGxlLnJlcGxhY2UoJyAnLCAnXycpLCBzYWZlPSc6XycpLAogICAgICAgICAgICAgICAgICAgIGFydGlzdD0nUGFtZWxhIENvbG1hbiBTbWl0aCcsIHB1YmxpY2F0aW9uWWVhcj0xOTA5LCBsaWNlbnNlPSdQdWJsaWMgZG9tYWluJywKICAgICAgICAgICAgICAgICAgICBvcmlnaW5hbFNoYTI1Nj1kaWdlc3QoZGF0YSksIG9yaWdpbmFsQnl0ZXM9bGVuKGRhdGEpLCBhc3NldHM9YXNzZXRzKQoKICAgIHdpdGggVGhyZWFkUG9vbEV4ZWN1dG9yKG1heF93b3JrZXJzPTIpIGFzIGV4ZWN1dG9yOgogICAgICAgIGNhcmRzID0gbGlzdChleGVjdXRvci5tYXAoaW1wb3J0X2NhcmQsIGVudW1lcmF0ZSh0aXRsZXMpKSkKICAgIHJlY29yZCA9IGRpY3QoY29sbGVjdGlvbj0nUmlkZXItV2FpdGUtU21pdGggbWFqb3IgYXJjYW5hJywgYXJ0aXN0PSdQYW1lbGEgQ29sbWFuIFNtaXRoJywKICAgICAgICAgICAgICAgICAgc291cmNlPSdXaWtpbWVkaWEgQ29tbW9ucycsIGxpY2Vuc2U9J1B1YmxpYyBkb21haW4nLAogICAgICAgICAgICAgICAgICBkb3dubG9hZGVkQXRVdGM9ZGF0ZXRpbWUubm93KHRpbWV6b25lLnV0YykuaXNvZm9ybWF0KCksIGNhcmRzPWNhcmRzKQogICAgKFNPVVJDRSAvICd0YXJvdC1zb3VyY2VzLmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMocmVjb3JkLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKSArICdcbicsIGVuY29kaW5nPSd1dGYtOCcpCiAgICBwcmludChqc29uLmR1bXBzKGRpY3QoY2FyZHM9bGVuKGNhcmRzKSwgb2ZmbGluZUFzc2V0cz1zdW0obGVuKGNhcmRbJ2Fzc2V0cyddKSBmb3IgY2FyZCBpbiBjYXJkcyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgYXNzZXRCeXRlcz1zdW0oYXNzZXRbJ2J5dGVzJ10gZm9yIGNhcmQgaW4gY2FyZHMgZm9yIGFzc2V0IGluIGNhcmRbJ2Fzc2V0cyddKSksIGVuc3VyZV9hc2NpaT1UcnVlKSkKCgppZiBfX25hbWVfXyA9PSAnX19tYWluX18nOgogICAgbWFpbigpCg==
+"""Import the public-domain 1909 Rider-Waite-Smith major arcana from Wikimedia Commons."""
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from io import BytesIO
+from pathlib import Path
+import hashlib
+import json
+import sys
+import time
+import urllib.parse
+import urllib.request
+import urllib.error
+
+ROOT = Path(__file__).resolve().parents[2]
+SOURCE = Path(__file__).resolve().parent / 'lord-of-mysteries'
+sys.path.insert(0, str(ROOT / 'output/mysteries-preview-deps'))
+from PIL import Image
+
+NAMES = ('Fool', 'Magician', 'High Priestess', 'Empress', 'Emperor', 'Hierophant', 'Lovers',
+         'Chariot', 'Strength', 'Hermit', 'Wheel of Fortune', 'Justice', 'Hanged Man', 'Death',
+         'Temperance', 'Devil', 'Tower', 'Star', 'Moon', 'Sun', 'Judgement', 'World')
+HEADERS = {'User-Agent': 'LegadoReaderTheme/1.0 (public-domain tarot asset import)'}
+
+
+def fetch(url):
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=20) as response:
+                return response.read()
+        except Exception as error:
+            if attempt == 3:
+                raise
+            delay = 15 if isinstance(error, urllib.error.HTTPError) and error.code == 429 else attempt + 1
+            time.sleep(delay)
+
+
+def digest(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def main():
+    titles = [f'File:RWS Tarot {index:02d} {name}.jpg' for index, name in enumerate(NAMES)]
+    params = dict(action='query', format='json', prop='imageinfo', iiprop='url|extmetadata', titles='|'.join(titles))
+    response = json.loads(fetch('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode(params)))
+    pages = {page['title']: page for page in response['query']['pages'].values()}
+    originals = ROOT / 'output/reader-mysteries-tarot-originals'
+    originals.mkdir(exist_ok=True)
+
+    def import_card(item):
+        index, title = item
+        info = pages[title]['imageinfo'][0]
+        metadata = info['extmetadata']
+        assert metadata['Copyrighted']['value'] == 'False'
+        assert metadata['LicenseShortName']['value'] == 'Public domain'
+        source_url = urllib.parse.urlsplit(info['url'])._replace(query='').geturl()
+        assert urllib.parse.urlsplit(source_url).hostname == 'upload.wikimedia.org'
+        original = originals / f'tarot-{index:02d}.jpg'
+        data = original.read_bytes() if original.exists() else fetch(source_url)
+        with Image.open(BytesIO(data)) as image:
+            image.load()
+            assert image.width >= 300 and image.height >= 500
+            rgb = image.convert('RGB')
+            assets = []
+            for suffix, width, quality in (('', 360, 85), ('-thumb', 64, 78)):
+                card = rgb.copy()
+                card.thumbnail((width, width * 2), Image.Resampling.LANCZOS)
+                target = SOURCE / 'assets' / f'tarot-{index:02d}{suffix}.webp'
+                card.save(target, 'WEBP', quality=quality, method=6)
+                encoded = target.read_bytes()
+                assets.append(dict(file=target.name, bytes=len(encoded), sha256=digest(encoded),
+                                   width=card.width, height=card.height))
+        if not original.exists():
+            original.write_bytes(data)
+        print(f'Imported tarot {index:02d}: {NAMES[index]}', flush=True)
+        return dict(index=index, title=title, url=source_url,
+                    pageUrl='https://commons.wikimedia.org/wiki/' + urllib.parse.quote(title.replace(' ', '_'), safe=':_'),
+                    artist='Pamela Colman Smith', publicationYear=1909, license='Public domain',
+                    originalSha256=digest(data), originalBytes=len(data), assets=assets)
+
+    with ThreadPoolExecutor(max_workers=2) as executor:
+        cards = list(executor.map(import_card, enumerate(titles)))
+    record = dict(collection='Rider-Waite-Smith major arcana', artist='Pamela Colman Smith',
+                  source='Wikimedia Commons', license='Public domain',
+                  downloadedAtUtc=datetime.now(timezone.utc).isoformat(), cards=cards)
+    (SOURCE / 'tarot-sources.json').write_text(json.dumps(record, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(json.dumps(dict(cards=len(cards), offlineAssets=sum(len(card['assets']) for card in cards),
+                          assetBytes=sum(asset['bytes'] for card in cards for asset in card['assets'])), ensure_ascii=True))
+
+
+if __name__ == '__main__':
+    main()

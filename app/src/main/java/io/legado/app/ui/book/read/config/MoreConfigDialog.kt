@@ -1,1 +1,469 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5jb25maWcKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuRGlhbG9nSW50ZXJmYWNlCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LkxheW91dEluZmxhdGVyCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdDb25maWd1cmF0aW9uCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkLndpZGdldC5GcmFtZUxheW91dAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVByZWZEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5FdmVudEJ1cwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLlJlYWRCb29rQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlJlYWRCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLkNvbXBvc2VTZXR0aW5nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ0FjdGlvblNwZWMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ0Nob2ljZU9wdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuY29tcG9zZS5TZXR0aW5nQ2hvaWNlU3BlYwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5jb25maWcuY29tcG9zZS5TZXR0aW5nUGFnZVNwZWMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29uZmlnLmNvbXBvc2UuU2V0dGluZ1NlY3Rpb25TcGVjCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZy5jb21wb3NlLlNldHRpbmdTd2l0Y2hTcGVjCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5SZWFkQm9va0FjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLnByb3ZpZGVyLkNoYXB0ZXJQcm92aWRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5zaG93Q29tcG9zZU51bWJlclBpY2tlckRpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuZGlhbG9nU3VyZmFjZUJhY2tncm91bmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuY2FudmFzcmVjb3JkZXIuQ2FudmFzUmVjb3JkZXJGYWN0b3J5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRwVG9QeAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wb3N0RXZlbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucmVtb3ZlUHJlZgoKY2xhc3MgTW9yZUNvbmZpZ0RpYWxvZyA6IEJhc2VQcmVmRGlhbG9nRnJhZ21lbnQoKSB7CiAgICBwcml2YXRlIHZhbCByZWFkUHJlZmVyVGFnID0gInJlYWRQcmVmZXJlbmNlRnJhZ21lbnQiCgogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnQoKSB7CiAgICAgICAgc3VwZXIub25TdGFydCgpCiAgICAgICAgZGlhbG9nPy53aW5kb3c/LmFwcGx5UmVhZGVyQm90dG9tU2hlZXRXaW5kb3coCiAgICAgICAgICAgIGhlaWdodCA9IG1pbk9mKAogICAgICAgICAgICAgICAgKHJlc291cmNlcy5kaXNwbGF5TWV0cmljcy5oZWlnaHRQaXhlbHMgKiAwLjY4ZikudG9JbnQoKSwKICAgICAgICAgICAgICAgIDUyMC5kcFRvUHgoKQogICAgICAgICAgICApLmNvZXJjZUF0TGVhc3QoMzYwLmRwVG9QeCgpKQogICAgICAgICkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25DcmVhdGVWaWV3KAogICAgICAgIGluZmxhdGVyOiBMYXlvdXRJbmZsYXRlciwKICAgICAgICBjb250YWluZXI6IFZpZXdHcm91cD8sCiAgICAgICAgc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/CiAgICApOiBWaWV3IHsKICAgICAgICAoYWN0aXZpdHkgYXMgUmVhZEJvb2tBY3Rpdml0eSkuYm90dG9tRGlhbG9nKysKICAgICAgICByZXR1cm4gRnJhbWVMYXlvdXQocmVxdWlyZUNvbnRleHQoKSkuYXBwbHkgewogICAgICAgICAgICBiYWNrZ3JvdW5kID0gcmVxdWlyZUNvbnRleHQoKS5kaWFsb2dTdXJmYWNlQmFja2dyb3VuZAogICAgICAgICAgICBjbGlwQ2hpbGRyZW4gPSB0cnVlCiAgICAgICAgICAgIGNsaXBUb1BhZGRpbmcgPSB0cnVlCiAgICAgICAgICAgIGNsaXBUb091dGxpbmUgPSB0cnVlCiAgICAgICAgICAgIGlkID0gUi5pZC50YWcxCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblZpZXdDcmVhdGVkKHZpZXc6IFZpZXcsIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIHN1cGVyLm9uVmlld0NyZWF0ZWQodmlldywgc2F2ZWRJbnN0YW5jZVN0YXRlKQogICAgICAgIHZhciBwcmVmZXJlbmNlRnJhZ21lbnQgPSBjaGlsZEZyYWdtZW50TWFuYWdlci5maW5kRnJhZ21lbnRCeVRhZyhyZWFkUHJlZmVyVGFnKQogICAgICAgIGlmIChwcmVmZXJlbmNlRnJhZ21lbnQgPT0gbnVsbCkgcHJlZmVyZW5jZUZyYWdtZW50ID0gUmVhZFByZWZlcmVuY2VGcmFnbWVudCgpCiAgICAgICAgY2hpbGRGcmFnbWVudE1hbmFnZXIuYmVnaW5UcmFuc2FjdGlvbigpCiAgICAgICAgICAgIC5yZXBsYWNlKHZpZXcuaWQsIHByZWZlcmVuY2VGcmFnbWVudCwgcmVhZFByZWZlclRhZykKICAgICAgICAgICAgLmNvbW1pdCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRGlzbWlzcyhkaWFsb2c6IERpYWxvZ0ludGVyZmFjZSkgewogICAgICAgIHN1cGVyLm9uRGlzbWlzcyhkaWFsb2cpCiAgICAgICAgKGFjdGl2aXR5IGFzIFJlYWRCb29rQWN0aXZpdHkpLmJvdHRvbURpYWxvZy0tCiAgICB9CgogICAgY2xhc3MgUmVhZFByZWZlcmVuY2VGcmFnbWVudCA6IENvbXBvc2VTZXR0aW5nRnJhZ21lbnQoKSB7CgogICAgICAgIHByaXZhdGUgdmFsIHNsb3BTcXVhcmUgYnkgbGF6eSB7IFZpZXdDb25maWd1cmF0aW9uLmdldChyZXF1aXJlQ29udGV4dCgpKS5zY2FsZWRUb3VjaFNsb3AgfQoKICAgICAgICBvdmVycmlkZSB2YWwgdGl0bGVSZXM6IEludCA9IFIuc3RyaW5nLnNldHRpbmcKCiAgICAgICAgb3ZlcnJpZGUgdmFsIGFwcGx5QWN0aXZpdHlUaXRsZTogQm9vbGVhbiA9IGZhbHNlCgogICAgICAgIG92ZXJyaWRlIHZhbCBhdXRvT3BlblRhcmdldEl0ZW06IEJvb2xlYW4gPSBmYWxzZQoKICAgICAgICBvdmVycmlkZSB2YWwgZHJhd1BhbmVsSW1hZ2U6IEJvb2xlYW4gPSBmYWxzZQoKICAgICAgICBvdmVycmlkZSBmdW4gb25DcmVhdGUoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgICAgIHN1cGVyLm9uQ3JlYXRlKHNhdmVkSW5zdGFuY2VTdGF0ZSkKICAgICAgICAgICAgaWYgKCFDYW52YXNSZWNvcmRlckZhY3RvcnkuaXNTdXBwb3J0KSB7CiAgICAgICAgICAgICAgICByZW1vdmVQcmVmKFByZWZlcktleS5vcHRpbWl6ZVJlbmRlcikKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIGJ1aWxkUGFnZVNwZWMoKTogU2V0dGluZ1BhZ2VTcGVjIHsKICAgICAgICAgICAgcmV0dXJuIFNldHRpbmdQYWdlU3BlYygKICAgICAgICAgICAgICAgIHRpdGxlUmVzID0gdGl0bGVSZXMsCiAgICAgICAgICAgICAgICBzZWN0aW9ucyA9IGxpc3RPZigKICAgICAgICAgICAgICAgICAgICBTZXR0aW5nU2VjdGlvblNwZWMoCiAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW1zID0gbGlzdE9mKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY2hvaWNlKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS5zY3JlZW5PcmllbnRhdGlvbiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5zY3JlZW5fZGlyZWN0aW9uKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbnRyaWVzUmVzID0gUi5hcnJheS5zY3JlZW5fZGlyZWN0aW9uX3RpdGxlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlc1JlcyA9IFIuYXJyYXkuc2NyZWVuX2RpcmVjdGlvbl92YWx1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkZWZhdWx0VmFsdWUgPSAiMCIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjaG9pY2UoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LmtlZXBMaWdodCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5rZWVwX2xpZ2h0KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbnRyaWVzUmVzID0gUi5hcnJheS5zY3JlZW5fdGltZV9vdXQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsdWVzUmVzID0gUi5hcnJheS5zY3JlZW5fdGltZV9vdXRfdmFsdWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZGVmYXVsdFZhbHVlID0gIjAiCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3dpdGNoKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS5oaWRlU3RhdHVzQmFyLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLnB0X2hpZGVfc3RhdHVzX2JhciksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZGVmYXVsdFZhbHVlID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzd2l0Y2goCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LmhpZGVOYXZpZ2F0aW9uQmFyLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLnB0X2hpZGVfbmF2aWdhdGlvbl9iYXIpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHRWYWx1ZSA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3dpdGNoKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS5yZWFkQm9keVRvTGgsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcucmVhZF9ib2R5X3RvX2xoKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkZWZhdWx0VmFsdWUgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3dpdGNoKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS5wYWRkaW5nRGlzcGxheUN1dG91dHMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcucGFkZGluZ19kaXNwbGF5X2N1dG91dHMpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHRWYWx1ZSA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY2hvaWNlKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS5kb3VibGVQYWdlSG9yaXpvbnRhbCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5kb3VibGVfcGFnZV9ob3Jpem9udGFsKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbnRyaWVzUmVzID0gUi5hcnJheS5kb3VibGVfcGFnZV90aXRsZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZXNSZXMgPSBSLmFycmF5LmRvdWJsZV9wYWdlX3ZhbHVlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHRWYWx1ZSA9ICIwIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNob2ljZSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBQcmVmZXJLZXkucHJvZ3Jlc3NCYXJCZWhhdmlvciwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5wcm9ncmVzc19iYXJfYmVoYXZpb3IpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVudHJpZXNSZXMgPSBSLmFycmF5LnByb2dyZXNzX2Jhcl9iZWhhdmlvcl90aXRsZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWx1ZXNSZXMgPSBSLmFycmF5LnByb2dyZXNzX2Jhcl9iZWhhdmlvcl92YWx1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkZWZhdWx0VmFsdWUgPSAicGFnZSIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzd2l0Y2goCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LnVzZVpoTGF5b3V0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLnVzZV96aF9sYXlvdXQpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHRWYWx1ZSA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3dpdGNoKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFJlYWRCb29rQ29uZmlnLmxheW91dFByZWZlcmVuY2VLZXkoUHJlZmVyS2V5LnRleHRGdWxsSnVzdGlmeSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcudGV4dF9mdWxsX2p1c3RpZnkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHRWYWx1ZSA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzd2l0Y2goCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LnRleHRCb3R0b21KdXN0aWZ5LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLnRleHRfYm90dG9tX2p1c3RpZnkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHRWYWx1ZSA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzd2l0Y2goCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LmFkYXB0U3BlY2lhbFN0eWxlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmFkYXB0X3NwZWNpYWxfc3R5bGUpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHRWYWx1ZSA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzd2l0Y2goCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5Lm1vdXNlV2hlZWxQYWdlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLm1vdXNlX3doZWVsX3BhZ2UpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHRWYWx1ZSA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzd2l0Y2goCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LnZvbHVtZUtleVBhZ2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcudm9sdW1lX2tleV9wYWdlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkZWZhdWx0VmFsdWUgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3dpdGNoKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS52b2x1bWVLZXlQYWdlT25QbGF5LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLnZvbHVtZV9rZXlfcGFnZV9vbl9wbGF5KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkZWZhdWx0VmFsdWUgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN3aXRjaCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBQcmVmZXJLZXkua2V5UGFnZU9uTG9uZ1ByZXNzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmtleV9wYWdlX29uX2xvbmdfcHJlc3MpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHRWYWx1ZSA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ0FjdGlvblNwZWMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LnBhZ2VUb3VjaFNsb3AsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcucGFnZV90b3VjaF9zbG9wX3RpdGxlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLnBhZ2VfdG91Y2hfc2xvcF9zdW1tYXJ5LCBzbG9wU3F1YXJlLnRvU3RyaW5nKCkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSA6OnNob3dQYWdlVG91Y2hTbG9wRGlhbG9nCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ0FjdGlvblNwZWMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LnBhZ2VUb3VjaENsaWNrLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLnBhZ2VfdG91Y2hfY2xpY2tfdGl0bGUpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1bW1hcnkgPSBnZXRTdHJpbmcoUi5zdHJpbmcucGFnZV90b3VjaF9jbGlja19zdW1tYXJ5KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gOjpzaG93UGFnZVRvdWNoQ2xpY2tEaWFsb2cKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBTZXR0aW5nQWN0aW9uU3BlYygKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBQcmVmZXJLZXkucmVhZE1lbnVBbHBoYSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5yZWFkX21lbnVfYWxwaGEpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1bW1hcnkgPSBnZXRTdHJpbmcoUi5zdHJpbmcudWlfbGF5b3V0X2FscGhhX3ZhbHVlLCBBcHBDb25maWcucmVhZE1lbnVBbHBoYSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IDo6c2hvd1JlYWRNZW51QWxwaGFEaWFsb2cKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzd2l0Y2goCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LmF1dG9DaGFuZ2VTb3VyY2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuYXV0b19jaGFuZ2Vfc291cmNlKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkZWZhdWx0VmFsdWUgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3dpdGNoKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS50ZXh0U2VsZWN0QWJsZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5zZWxlY3RUZXh0KSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkZWZhdWx0VmFsdWUgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3dpdGNoKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IFByZWZlcktleS5zaG93QnJpZ2h0bmVzc1ZpZXcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuc2hvd19icmlnaHRuZXNzX3ZpZXcpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHRWYWx1ZSA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzd2l0Y2goCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5Lm5vQW5pbVNjcm9sbFBhZ2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcubm9fYW5pbV9zY3JvbGxfcGFnZSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZGVmYXVsdFZhbHVlID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjaG9pY2UoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LmNsaWNrSW1nV2F5LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNsaWNrX2ltYWdlX3dheSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZW50cmllc1JlcyA9IFIuYXJyYXkuY2xpY2tfaW1hZ2Vfd2F5X3RpdGxlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlc1JlcyA9IFIuYXJyYXkuY2xpY2tfaW1hZ2Vfd2F5X3ZhbHVlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHRWYWx1ZSA9ICIwIgogICAgICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN3aXRjaCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBQcmVmZXJLZXkub3B0aW1pemVSZW5kZXIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZW5hYmxlX29wdGltaXplX3JlbmRlciksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZGVmYXVsdFZhbHVlID0gZmFsc2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmlzaWJsZSA9IENhbnZhc1JlY29yZGVyRmFjdG9yeS5pc1N1cHBvcnQKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBTZXR0aW5nQWN0aW9uU3BlYygKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBLRVlfQ0xJQ0tfUkVHSU9OQUxfQ09ORklHLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNsaWNrX3JlZ2lvbmFsX2NvbmZpZyksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgKGFjdGl2aXR5IGFzPyBSZWFkQm9va0FjdGl2aXR5KT8uc2hvd0NsaWNrUmVnaW9uYWxDb25maWcoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzd2l0Y2goCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gS0VZX0RJU0FCTEVfUkVUVVJOX0tFWSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5kaXNhYmxlX3JldHVybl9rZXkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHRWYWx1ZSA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ0FjdGlvblNwZWMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gS0VZX0NVU1RPTV9QQUdFX0tFWSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5jdXN0b21fcGFnZV9rZXkpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFBhZ2VLZXlEaWFsb2cocmVxdWlyZUNvbnRleHQoKSkuc2hvdygpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN3aXRjaCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBQcmVmZXJLZXkuZXhwYW5kVGV4dE1lbnUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuZXhwYW5kX3RleHRfbWVudSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZGVmYXVsdFZhbHVlID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBTZXR0aW5nQWN0aW9uU3BlYygKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBrZXkgPSBQcmVmZXJLZXkuY29udGVudFNlbGVjdE1lbnVDb25maWcsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuY29udGVudF9zZWxlY3RfbWVudV9jb25maWcpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1bW1hcnkgPSBnZXRTdHJpbmcoUi5zdHJpbmcuY29udGVudF9zZWxlY3RfbWVudV9jb25maWdfc3VtbWFyeSksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgQ29udGVudFNlbGVjdE1lbnVDb25maWdEaWFsb2coKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLnNob3cocGFyZW50RnJhZ21lbnRNYW5hZ2VyLCAiY29udGVudFNlbGVjdE1lbnVDb25maWciKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzd2l0Y2goCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAga2V5ID0gUHJlZmVyS2V5LnNob3dSZWFkVGl0bGVBZGRpdGlvbiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5zaG93X3JlYWRfdGl0bGVfYWRkaXRpb24pLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRlZmF1bHRWYWx1ZSA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgKS5maWx0ZXJOb3QgeyBSZWFkQm9va0NvbmZpZy51c2luZ0VwdWJMYXlvdXQgJiYgaXQua2V5IGluIHNldE9mKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgUHJlZmVyS2V5LmRvdWJsZVBhZ2VIb3Jpem9udGFsLCBQcmVmZXJLZXkudXNlWmhMYXlvdXQsIFByZWZlcktleS50ZXh0Qm90dG9tSnVzdGlmeSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFByZWZlcktleS5hZGFwdFNwZWNpYWxTdHlsZSwgUHJlZmVyS2V5Lm9wdGltaXplUmVuZGVyCiAgICAgICAgICAgICAgICAgICAgICAgICkgfS5maWx0ZXJOb3QgeyBSZWFkQm9vay51c2VzUGFnZVRlbXBsYXRlKCkgJiYgaXQua2V5IGluIHNldE9mKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgUHJlZmVyS2V5LnRleHRGdWxsSnVzdGlmeSwgImVwdWJMYXlvdXQuIiArIFByZWZlcktleS50ZXh0RnVsbEp1c3RpZnksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBQcmVmZXJLZXkuc2hvd1JlYWRUaXRsZUFkZGl0aW9uLCBQcmVmZXJLZXkucGFkZGluZ0Rpc3BsYXlDdXRvdXRzCiAgICAgICAgICAgICAgICAgICAgICAgICkgfQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uU2V0dGluZ1ByZWZlcmVuY2VDaGFuZ2VkKGtleTogU3RyaW5nKSB7CiAgICAgICAgICAgIHdoZW4gKGtleSkgewogICAgICAgICAgICAgICAgUHJlZmVyS2V5LnJlYWRCb2R5VG9MaCAtPiBhY3Rpdml0eT8ucmVjcmVhdGUoKQogICAgICAgICAgICAgICAgUHJlZmVyS2V5LmhpZGVTdGF0dXNCYXIgLT4gewogICAgICAgICAgICAgICAgICAgIFJlYWRCb29rQ29uZmlnLmhpZGVTdGF0dXNCYXIgPSBib29sZWFuU2V0dGluZyhQcmVmZXJLZXkuaGlkZVN0YXR1c0JhciwgZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLlVQX0NPTkZJRywgYXJyYXlMaXN0T2YoMCwgMikpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgUHJlZmVyS2V5LmhpZGVOYXZpZ2F0aW9uQmFyIC0+IHsKICAgICAgICAgICAgICAgICAgICBSZWFkQm9va0NvbmZpZy5oaWRlTmF2aWdhdGlvbkJhciA9IGJvb2xlYW5TZXR0aW5nKFByZWZlcktleS5oaWRlTmF2aWdhdGlvbkJhciwgZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLlVQX0NPTkZJRywgYXJyYXlMaXN0T2YoMCwgMikpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgUHJlZmVyS2V5LmtlZXBMaWdodCAtPiBwb3N0RXZlbnQoa2V5LCB0cnVlKQogICAgICAgICAgICAgICAgUHJlZmVyS2V5LnRleHRTZWxlY3RBYmxlIC0+IHBvc3RFdmVudChrZXksIGJvb2xlYW5TZXR0aW5nKGtleSwgdHJ1ZSkpCiAgICAgICAgICAgICAgICBQcmVmZXJLZXkuc2NyZWVuT3JpZW50YXRpb24gLT4gewogICAgICAgICAgICAgICAgICAgIChhY3Rpdml0eSBhcz8gUmVhZEJvb2tBY3Rpdml0eSk/LnNldE9yaWVudGF0aW9uKCkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBQcmVmZXJLZXkudGV4dEZ1bGxKdXN0aWZ5LAogICAgICAgICAgICAgICAgImVwdWJMYXlvdXQudGV4dEZ1bGxKdXN0aWZ5IiwKICAgICAgICAgICAgICAgIFByZWZlcktleS50ZXh0Qm90dG9tSnVzdGlmeSwKICAgICAgICAgICAgICAgIFByZWZlcktleS51c2VaaExheW91dCwKICAgICAgICAgICAgICAgIFByZWZlcktleS5hZGFwdFNwZWNpYWxTdHlsZS0+IHsKICAgICAgICAgICAgICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuVVBfQ09ORklHLCBhcnJheUxpc3RPZig1KSkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBQcmVmZXJLZXkuc2hvd0JyaWdodG5lc3NWaWV3IC0+IHsKICAgICAgICAgICAgICAgICAgICBwb3N0RXZlbnQoUHJlZmVyS2V5LnNob3dCcmlnaHRuZXNzVmlldywgIiIpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgUHJlZmVyS2V5LmV4cGFuZFRleHRNZW51IC0+IHsKICAgICAgICAgICAgICAgICAgICAoYWN0aXZpdHkgYXM/IFJlYWRCb29rQWN0aXZpdHkpPy50ZXh0QWN0aW9uTWVudT8udXBNZW51KCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIFByZWZlcktleS5jb250ZW50U2VsZWN0QWN0aW9ucywKICAgICAgICAgICAgICAgIFByZWZlcktleS5jb250ZW50U2VsZWN0RGVmYXVsdE9wZW4gLT4gewogICAgICAgICAgICAgICAgICAgIChhY3Rpdml0eSBhcz8gUmVhZEJvb2tBY3Rpdml0eSk/LnRleHRBY3Rpb25NZW51Py51cE1lbnUoKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIFByZWZlcktleS5kb3VibGVQYWdlSG9yaXpvbnRhbCAtPiB7CiAgICAgICAgICAgICAgICAgICAgQ2hhcHRlclByb3ZpZGVyLnVwTGF5b3V0KCkKICAgICAgICAgICAgICAgICAgICBSZWFkQm9vay5sb2FkQ29udGVudChmYWxzZSkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBQcmVmZXJLZXkuc2hvd1JlYWRUaXRsZUFkZGl0aW9uLAogICAgICAgICAgICAgICAgUHJlZmVyS2V5LnJlYWRNZW51QWxwaGEgLT4gewogICAgICAgICAgICAgICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5VUERBVEVfUkVBRF9BQ1RJT05fQkFSLCB0cnVlKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIFByZWZlcktleS5wcm9ncmVzc0JhckJlaGF2aW9yIC0+IHsKICAgICAgICAgICAgICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuVVBfU0VFS19CQVIsIHRydWUpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgUHJlZmVyS2V5Lm5vQW5pbVNjcm9sbFBhZ2UgLT4gewogICAgICAgICAgICAgICAgICAgIFJlYWRCb29rLmNhbGxCYWNrPy51cFBhZ2VBbmltKCkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBQcmVmZXJLZXkub3B0aW1pemVSZW5kZXIgLT4gewogICAgICAgICAgICAgICAgICAgIENoYXB0ZXJQcm92aWRlci51cFN0eWxlKCkKICAgICAgICAgICAgICAgICAgICBSZWFkQm9vay5jYWxsQmFjaz8udXBQYWdlQW5pbSh0cnVlKQogICAgICAgICAgICAgICAgICAgIFJlYWRCb29rLmxvYWRDb250ZW50KGZhbHNlKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIFByZWZlcktleS5wYWRkaW5nRGlzcGxheUN1dG91dHMgLT4gewogICAgICAgICAgICAgICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5VUF9DT05GSUcsIGFycmF5TGlzdE9mKDIpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBzd2l0Y2goCiAgICAgICAgICAgIGtleTogU3RyaW5nLAogICAgICAgICAgICB0aXRsZTogU3RyaW5nLAogICAgICAgICAgICBkZWZhdWx0VmFsdWU6IEJvb2xlYW4sCiAgICAgICAgICAgIHZpc2libGU6IEJvb2xlYW4gPSB0cnVlCiAgICAgICAgKTogU2V0dGluZ1N3aXRjaFNwZWMgewogICAgICAgICAgICByZXR1cm4gU2V0dGluZ1N3aXRjaFNwZWMoCiAgICAgICAgICAgICAgICBrZXkgPSBrZXksCiAgICAgICAgICAgICAgICB0aXRsZSA9IHRpdGxlLAogICAgICAgICAgICAgICAgY2hlY2tlZCA9IGJvb2xlYW5TZXR0aW5nKGtleSwgZGVmYXVsdFZhbHVlKSwKICAgICAgICAgICAgICAgIHZpc2libGUgPSB2aXNpYmxlLAogICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0geyB1cGRhdGVCb29sZWFuU2V0dGluZyhrZXksIGl0KSB9CiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGNob2ljZSgKICAgICAgICAgICAga2V5OiBTdHJpbmcsCiAgICAgICAgICAgIHRpdGxlOiBTdHJpbmcsCiAgICAgICAgICAgIGVudHJpZXNSZXM6IEludCwKICAgICAgICAgICAgdmFsdWVzUmVzOiBJbnQsCiAgICAgICAgICAgIGRlZmF1bHRWYWx1ZTogU3RyaW5nCiAgICAgICAgKTogU2V0dGluZ0Nob2ljZVNwZWMgewogICAgICAgICAgICB2YWwgb3B0aW9ucyA9IGNob2ljZU9wdGlvbnMoZW50cmllc1JlcywgdmFsdWVzUmVzKQogICAgICAgICAgICB2YWwgc2VsZWN0ZWRWYWx1ZSA9IHN0cmluZ1NldHRpbmcoa2V5LCBkZWZhdWx0VmFsdWUpCiAgICAgICAgICAgIHJldHVybiBTZXR0aW5nQ2hvaWNlU3BlYygKICAgICAgICAgICAgICAgIGtleSA9IGtleSwKICAgICAgICAgICAgICAgIHRpdGxlID0gdGl0bGUsCiAgICAgICAgICAgICAgICBzdW1tYXJ5ID0gY2hvaWNlTGFiZWwob3B0aW9ucywgc2VsZWN0ZWRWYWx1ZSksCiAgICAgICAgICAgICAgICBvcHRpb25zID0gb3B0aW9ucywKICAgICAgICAgICAgICAgIHNlbGVjdGVkVmFsdWUgPSBzZWxlY3RlZFZhbHVlLAogICAgICAgICAgICAgICAgb25TZWxlY3RlZCA9IHsgdXBkYXRlU3RyaW5nU2V0dGluZyhrZXksIGl0KSB9CiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGNob2ljZU9wdGlvbnMoCiAgICAgICAgICAgIGVudHJpZXNSZXM6IEludCwKICAgICAgICAgICAgdmFsdWVzUmVzOiBJbnQKICAgICAgICApOiBMaXN0PFNldHRpbmdDaG9pY2VPcHRpb24+IHsKICAgICAgICAgICAgdmFsIGVudHJpZXMgPSByZXNvdXJjZXMuZ2V0U3RyaW5nQXJyYXkoZW50cmllc1JlcykKICAgICAgICAgICAgdmFsIHZhbHVlcyA9IHJlc291cmNlcy5nZXRTdHJpbmdBcnJheSh2YWx1ZXNSZXMpCiAgICAgICAgICAgIHJldHVybiB2YWx1ZXMubWFwSW5kZXhlZCB7IGluZGV4LCB2YWx1ZSAtPgogICAgICAgICAgICAgICAgU2V0dGluZ0Nob2ljZU9wdGlvbigKICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IHZhbHVlLAogICAgICAgICAgICAgICAgICAgIGxhYmVsID0gZW50cmllcy5nZXRPckVsc2UoaW5kZXgpIHsgdmFsdWUgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBjaG9pY2VMYWJlbCgKICAgICAgICAgICAgb3B0aW9uczogTGlzdDxTZXR0aW5nQ2hvaWNlT3B0aW9uPiwKICAgICAgICAgICAgc2VsZWN0ZWRWYWx1ZTogU3RyaW5nCiAgICAgICAgKTogU3RyaW5nIHsKICAgICAgICAgICAgcmV0dXJuIG9wdGlvbnMuZmlyc3RPck51bGwgeyBpdC52YWx1ZSA9PSBzZWxlY3RlZFZhbHVlIH0KICAgICAgICAgICAgICAgID8ubGFiZWwKICAgICAgICAgICAgICAgID8udG9TdHJpbmcoKQogICAgICAgICAgICAgICAgPzogc2VsZWN0ZWRWYWx1ZQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gc2hvd1BhZ2VUb3VjaFNsb3BEaWFsb2coKSB7CiAgICAgICAgICAgIHNob3dDb21wb3NlTnVtYmVyUGlja2VyRGlhbG9nKAogICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcucGFnZV90b3VjaF9zbG9wX2RpYWxvZ190aXRsZSksCiAgICAgICAgICAgICAgICB2YWx1ZSA9IEFwcENvbmZpZy5wYWdlVG91Y2hTbG9wLAogICAgICAgICAgICAgICAgbWluVmFsdWUgPSAwLAogICAgICAgICAgICAgICAgbWF4VmFsdWUgPSA5OTk5LAogICAgICAgICAgICAgICAgb25WYWx1ZSA9IHsKICAgICAgICAgICAgICAgICAgICBBcHBDb25maWcucGFnZVRvdWNoU2xvcCA9IGl0CiAgICAgICAgICAgICAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLlVQX0NPTkZJRywgYXJyYXlMaXN0T2YoNCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIHNob3dQYWdlVG91Y2hDbGlja0RpYWxvZygpIHsKICAgICAgICAgICAgc2hvd0NvbXBvc2VOdW1iZXJQaWNrZXJEaWFsb2coCiAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5wYWdlX3RvdWNoX2NsaWNrX2RpYWxvZ190aXRsZSksCiAgICAgICAgICAgICAgICB2YWx1ZSA9IEFwcENvbmZpZy5wYWdlVG91Y2hDbGljaywKICAgICAgICAgICAgICAgIG1pblZhbHVlID0gMCwKICAgICAgICAgICAgICAgIG1heFZhbHVlID0gMzk5LAogICAgICAgICAgICAgICAgb25WYWx1ZSA9IHsKICAgICAgICAgICAgICAgICAgICBBcHBDb25maWcucGFnZVRvdWNoQ2xpY2sgPSBpdAogICAgICAgICAgICAgICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5VUF9DT05GSUcsIGFycmF5TGlzdE9mKDEyKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gc2hvd1JlYWRNZW51QWxwaGFEaWFsb2coKSB7CiAgICAgICAgICAgIHNob3dDb21wb3NlTnVtYmVyUGlja2VyRGlhbG9nKAogICAgICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcucmVhZF9tZW51X2FscGhhKSwKICAgICAgICAgICAgICAgIHZhbHVlID0gQXBwQ29uZmlnLnJlYWRNZW51QWxwaGEsCiAgICAgICAgICAgICAgICBtaW5WYWx1ZSA9IDM1LAogICAgICAgICAgICAgICAgbWF4VmFsdWUgPSAxMDAsCiAgICAgICAgICAgICAgICBjdXN0b21UZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmJ0bl9kZWZhdWx0X3MpLAogICAgICAgICAgICAgICAgb25DdXN0b20gPSB7CiAgICAgICAgICAgICAgICAgICAgQXBwQ29uZmlnLnJlYWRNZW51QWxwaGEgPSAxMDAKICAgICAgICAgICAgICAgICAgICByZWZyZXNoU2V0dGluZ3MoKQogICAgICAgICAgICAgICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5VUERBVEVfUkVBRF9BQ1RJT05fQkFSLCB0cnVlKQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIG9uVmFsdWUgPSB7CiAgICAgICAgICAgICAgICAgICAgQXBwQ29uZmlnLnJlYWRNZW51QWxwaGEgPSBpdC5jb2VyY2VJbigzNSwgMTAwKQogICAgICAgICAgICAgICAgICAgIHJlZnJlc2hTZXR0aW5ncygpCiAgICAgICAgICAgICAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLlVQREFURV9SRUFEX0FDVElPTl9CQVIsIHRydWUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBLRVlfQ0xJQ0tfUkVHSU9OQUxfQ09ORklHID0gImNsaWNrUmVnaW9uYWxDb25maWciCiAgICAgICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEtFWV9DVVNUT01fUEFHRV9LRVkgPSAiY3VzdG9tUGFnZUtleSIKICAgICAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgS0VZX0RJU0FCTEVfUkVUVVJOX0tFWSA9ICJkaXNhYmxlUmV0dXJuS2V5IgogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.ui.book.read.config
+
+import android.annotation.SuppressLint
+import android.content.DialogInterface
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewConfiguration
+import android.view.ViewGroup
+import android.widget.FrameLayout
+import io.legado.app.R
+import io.legado.app.base.BasePrefDialogFragment
+import io.legado.app.constant.EventBus
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.ReadBookConfig
+import io.legado.app.model.ReadBook
+import io.legado.app.ui.config.compose.ComposeSettingFragment
+import io.legado.app.ui.config.compose.SettingActionSpec
+import io.legado.app.ui.config.compose.SettingChoiceOption
+import io.legado.app.ui.config.compose.SettingChoiceSpec
+import io.legado.app.ui.config.compose.SettingPageSpec
+import io.legado.app.ui.config.compose.SettingSectionSpec
+import io.legado.app.ui.config.compose.SettingSwitchSpec
+import io.legado.app.ui.book.read.ReadBookActivity
+import io.legado.app.ui.book.read.page.provider.ChapterProvider
+import io.legado.app.ui.widget.compose.showComposeNumberPickerDialog
+import io.legado.app.lib.theme.dialogSurfaceBackground
+import io.legado.app.utils.canvasrecorder.CanvasRecorderFactory
+import io.legado.app.utils.dpToPx
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.removePref
+
+class MoreConfigDialog : BasePrefDialogFragment() {
+    private val readPreferTag = "readPreferenceFragment"
+
+    override fun onStart() {
+        super.onStart()
+        dialog?.window?.applyReaderBottomSheetWindow(
+            height = minOf(
+                (resources.displayMetrics.heightPixels * 0.68f).toInt(),
+                520.dpToPx()
+            ).coerceAtLeast(360.dpToPx())
+        )
+    }
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View {
+        (activity as ReadBookActivity).bottomDialog++
+        return FrameLayout(requireContext()).apply {
+            background = requireContext().dialogSurfaceBackground
+            clipChildren = true
+            clipToPadding = true
+            clipToOutline = true
+            id = R.id.tag1
+        }
+    }
+
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        var preferenceFragment = childFragmentManager.findFragmentByTag(readPreferTag)
+        if (preferenceFragment == null) preferenceFragment = ReadPreferenceFragment()
+        childFragmentManager.beginTransaction()
+            .replace(view.id, preferenceFragment, readPreferTag)
+            .commit()
+    }
+
+    override fun onDismiss(dialog: DialogInterface) {
+        super.onDismiss(dialog)
+        (activity as ReadBookActivity).bottomDialog--
+    }
+
+    class ReadPreferenceFragment : ComposeSettingFragment() {
+
+        private val slopSquare by lazy { ViewConfiguration.get(requireContext()).scaledTouchSlop }
+
+        override val titleRes: Int = R.string.setting
+
+        override val applyActivityTitle: Boolean = false
+
+        override val autoOpenTargetItem: Boolean = false
+
+        override val drawPanelImage: Boolean = false
+
+        override fun onCreate(savedInstanceState: Bundle?) {
+            super.onCreate(savedInstanceState)
+            if (!CanvasRecorderFactory.isSupport) {
+                removePref(PreferKey.optimizeRender)
+            }
+        }
+
+        override fun buildPageSpec(): SettingPageSpec {
+            return SettingPageSpec(
+                titleRes = titleRes,
+                sections = listOf(
+                    SettingSectionSpec(
+                        items = listOf(
+                            choice(
+                                key = PreferKey.screenOrientation,
+                                title = getString(R.string.screen_direction),
+                                entriesRes = R.array.screen_direction_title,
+                                valuesRes = R.array.screen_direction_value,
+                                defaultValue = "0"
+                            ),
+                            choice(
+                                key = PreferKey.keepLight,
+                                title = getString(R.string.keep_light),
+                                entriesRes = R.array.screen_time_out,
+                                valuesRes = R.array.screen_time_out_value,
+                                defaultValue = "0"
+                            ),
+                            switch(
+                                key = PreferKey.hideStatusBar,
+                                title = getString(R.string.pt_hide_status_bar),
+                                defaultValue = false
+                            ),
+                            switch(
+                                key = PreferKey.hideNavigationBar,
+                                title = getString(R.string.pt_hide_navigation_bar),
+                                defaultValue = false
+                            ),
+                            switch(
+                                key = PreferKey.readBodyToLh,
+                                title = getString(R.string.read_body_to_lh),
+                                defaultValue = true
+                            ),
+                            switch(
+                                key = PreferKey.paddingDisplayCutouts,
+                                title = getString(R.string.padding_display_cutouts),
+                                defaultValue = false
+                            ),
+                            choice(
+                                key = PreferKey.doublePageHorizontal,
+                                title = getString(R.string.double_page_horizontal),
+                                entriesRes = R.array.double_page_title,
+                                valuesRes = R.array.double_page_value,
+                                defaultValue = "0"
+                            ),
+                            choice(
+                                key = PreferKey.progressBarBehavior,
+                                title = getString(R.string.progress_bar_behavior),
+                                entriesRes = R.array.progress_bar_behavior_title,
+                                valuesRes = R.array.progress_bar_behavior_value,
+                                defaultValue = "page"
+                            ),
+                            switch(
+                                key = PreferKey.useZhLayout,
+                                title = getString(R.string.use_zh_layout),
+                                defaultValue = false
+                            ),
+                            switch(
+                                key = ReadBookConfig.layoutPreferenceKey(PreferKey.textFullJustify),
+                                title = getString(R.string.text_full_justify),
+                                defaultValue = true
+                            ),
+                            switch(
+                                key = PreferKey.textBottomJustify,
+                                title = getString(R.string.text_bottom_justify),
+                                defaultValue = true
+                            ),
+                            switch(
+                                key = PreferKey.adaptSpecialStyle,
+                                title = getString(R.string.adapt_special_style),
+                                defaultValue = true
+                            ),
+                            switch(
+                                key = PreferKey.mouseWheelPage,
+                                title = getString(R.string.mouse_wheel_page),
+                                defaultValue = true
+                            ),
+                            switch(
+                                key = PreferKey.volumeKeyPage,
+                                title = getString(R.string.volume_key_page),
+                                defaultValue = true
+                            ),
+                            switch(
+                                key = PreferKey.volumeKeyPageOnPlay,
+                                title = getString(R.string.volume_key_page_on_play),
+                                defaultValue = false
+                            ),
+                            switch(
+                                key = PreferKey.keyPageOnLongPress,
+                                title = getString(R.string.key_page_on_long_press),
+                                defaultValue = false
+                            ),
+                            SettingActionSpec(
+                                key = PreferKey.pageTouchSlop,
+                                title = getString(R.string.page_touch_slop_title),
+                                summary = getString(R.string.page_touch_slop_summary, slopSquare.toString()),
+                                onClick = ::showPageTouchSlopDialog
+                            ),
+                            SettingActionSpec(
+                                key = PreferKey.pageTouchClick,
+                                title = getString(R.string.page_touch_click_title),
+                                summary = getString(R.string.page_touch_click_summary),
+                                onClick = ::showPageTouchClickDialog
+                            ),
+                            SettingActionSpec(
+                                key = PreferKey.readMenuAlpha,
+                                title = getString(R.string.read_menu_alpha),
+                                summary = getString(R.string.ui_layout_alpha_value, AppConfig.readMenuAlpha),
+                                onClick = ::showReadMenuAlphaDialog
+                            ),
+                            switch(
+                                key = PreferKey.autoChangeSource,
+                                title = getString(R.string.auto_change_source),
+                                defaultValue = true
+                            ),
+                            switch(
+                                key = PreferKey.textSelectAble,
+                                title = getString(R.string.selectText),
+                                defaultValue = true
+                            ),
+                            switch(
+                                key = PreferKey.showBrightnessView,
+                                title = getString(R.string.show_brightness_view),
+                                defaultValue = true
+                            ),
+                            switch(
+                                key = PreferKey.noAnimScrollPage,
+                                title = getString(R.string.no_anim_scroll_page),
+                                defaultValue = false
+                            ),
+                            choice(
+                                key = PreferKey.clickImgWay,
+                                title = getString(R.string.click_image_way),
+                                entriesRes = R.array.click_image_way_title,
+                                valuesRes = R.array.click_image_way_value,
+                                defaultValue = "0"
+                            ),
+                            switch(
+                                key = PreferKey.optimizeRender,
+                                title = getString(R.string.enable_optimize_render),
+                                defaultValue = false,
+                                visible = CanvasRecorderFactory.isSupport
+                            ),
+                            SettingActionSpec(
+                                key = KEY_CLICK_REGIONAL_CONFIG,
+                                title = getString(R.string.click_regional_config),
+                                onClick = {
+                                    (activity as? ReadBookActivity)?.showClickRegionalConfig()
+                                }
+                            ),
+                            switch(
+                                key = KEY_DISABLE_RETURN_KEY,
+                                title = getString(R.string.disable_return_key),
+                                defaultValue = false
+                            ),
+                            SettingActionSpec(
+                                key = KEY_CUSTOM_PAGE_KEY,
+                                title = getString(R.string.custom_page_key),
+                                onClick = {
+                                    PageKeyDialog(requireContext()).show()
+                                }
+                            ),
+                            switch(
+                                key = PreferKey.expandTextMenu,
+                                title = getString(R.string.expand_text_menu),
+                                defaultValue = false
+                            ),
+                            SettingActionSpec(
+                                key = PreferKey.contentSelectMenuConfig,
+                                title = getString(R.string.content_select_menu_config),
+                                summary = getString(R.string.content_select_menu_config_summary),
+                                onClick = {
+                                    ContentSelectMenuConfigDialog()
+                                        .show(parentFragmentManager, "contentSelectMenuConfig")
+                                }
+                            ),
+                            switch(
+                                key = PreferKey.showReadTitleAddition,
+                                title = getString(R.string.show_read_title_addition),
+                                defaultValue = true
+                            )
+                        ).filterNot { ReadBookConfig.usingEpubLayout && it.key in setOf(
+                            PreferKey.doublePageHorizontal, PreferKey.useZhLayout, PreferKey.textBottomJustify,
+                            PreferKey.adaptSpecialStyle, PreferKey.optimizeRender
+                        ) }.filterNot { ReadBook.usesPageTemplate() && it.key in setOf(
+                            PreferKey.textFullJustify, "epubLayout." + PreferKey.textFullJustify,
+                            PreferKey.showReadTitleAddition, PreferKey.paddingDisplayCutouts
+                        ) }
+                    )
+                )
+            )
+        }
+
+        override fun onSettingPreferenceChanged(key: String) {
+            when (key) {
+                PreferKey.readBodyToLh -> activity?.recreate()
+                PreferKey.hideStatusBar -> {
+                    ReadBookConfig.hideStatusBar = booleanSetting(PreferKey.hideStatusBar, false)
+                    postEvent(EventBus.UP_CONFIG, arrayListOf(0, 2))
+                }
+
+                PreferKey.hideNavigationBar -> {
+                    ReadBookConfig.hideNavigationBar = booleanSetting(PreferKey.hideNavigationBar, false)
+                    postEvent(EventBus.UP_CONFIG, arrayListOf(0, 2))
+                }
+
+                PreferKey.keepLight -> postEvent(key, true)
+                PreferKey.textSelectAble -> postEvent(key, booleanSetting(key, true))
+                PreferKey.screenOrientation -> {
+                    (activity as? ReadBookActivity)?.setOrientation()
+                }
+
+                PreferKey.textFullJustify,
+                "epubLayout.textFullJustify",
+                PreferKey.textBottomJustify,
+                PreferKey.useZhLayout,
+                PreferKey.adaptSpecialStyle-> {
+                    postEvent(EventBus.UP_CONFIG, arrayListOf(5))
+                }
+
+                PreferKey.showBrightnessView -> {
+                    postEvent(PreferKey.showBrightnessView, "")
+                }
+
+                PreferKey.expandTextMenu -> {
+                    (activity as? ReadBookActivity)?.textActionMenu?.upMenu()
+                }
+                PreferKey.contentSelectActions,
+                PreferKey.contentSelectDefaultOpen -> {
+                    (activity as? ReadBookActivity)?.textActionMenu?.upMenu()
+                }
+
+                PreferKey.doublePageHorizontal -> {
+                    ChapterProvider.upLayout()
+                    ReadBook.loadContent(false)
+                }
+
+                PreferKey.showReadTitleAddition,
+                PreferKey.readMenuAlpha -> {
+                    postEvent(EventBus.UPDATE_READ_ACTION_BAR, true)
+                }
+
+                PreferKey.progressBarBehavior -> {
+                    postEvent(EventBus.UP_SEEK_BAR, true)
+                }
+
+                PreferKey.noAnimScrollPage -> {
+                    ReadBook.callBack?.upPageAnim()
+                }
+
+                PreferKey.optimizeRender -> {
+                    ChapterProvider.upStyle()
+                    ReadBook.callBack?.upPageAnim(true)
+                    ReadBook.loadContent(false)
+                }
+
+                PreferKey.paddingDisplayCutouts -> {
+                    postEvent(EventBus.UP_CONFIG, arrayListOf(2))
+                }
+            }
+        }
+
+        private fun switch(
+            key: String,
+            title: String,
+            defaultValue: Boolean,
+            visible: Boolean = true
+        ): SettingSwitchSpec {
+            return SettingSwitchSpec(
+                key = key,
+                title = title,
+                checked = booleanSetting(key, defaultValue),
+                visible = visible,
+                onCheckedChange = { updateBooleanSetting(key, it) }
+            )
+        }
+
+        private fun choice(
+            key: String,
+            title: String,
+            entriesRes: Int,
+            valuesRes: Int,
+            defaultValue: String
+        ): SettingChoiceSpec {
+            val options = choiceOptions(entriesRes, valuesRes)
+            val selectedValue = stringSetting(key, defaultValue)
+            return SettingChoiceSpec(
+                key = key,
+                title = title,
+                summary = choiceLabel(options, selectedValue),
+                options = options,
+                selectedValue = selectedValue,
+                onSelected = { updateStringSetting(key, it) }
+            )
+        }
+
+        private fun choiceOptions(
+            entriesRes: Int,
+            valuesRes: Int
+        ): List<SettingChoiceOption> {
+            val entries = resources.getStringArray(entriesRes)
+            val values = resources.getStringArray(valuesRes)
+            return values.mapIndexed { index, value ->
+                SettingChoiceOption(
+                    value = value,
+                    label = entries.getOrElse(index) { value }
+                )
+            }
+        }
+
+        private fun choiceLabel(
+            options: List<SettingChoiceOption>,
+            selectedValue: String
+        ): String {
+            return options.firstOrNull { it.value == selectedValue }
+                ?.label
+                ?.toString()
+                ?: selectedValue
+        }
+
+        private fun showPageTouchSlopDialog() {
+            showComposeNumberPickerDialog(
+                title = getString(R.string.page_touch_slop_dialog_title),
+                value = AppConfig.pageTouchSlop,
+                minValue = 0,
+                maxValue = 9999,
+                onValue = {
+                    AppConfig.pageTouchSlop = it
+                    postEvent(EventBus.UP_CONFIG, arrayListOf(4))
+                }
+            )
+        }
+
+        private fun showPageTouchClickDialog() {
+            showComposeNumberPickerDialog(
+                title = getString(R.string.page_touch_click_dialog_title),
+                value = AppConfig.pageTouchClick,
+                minValue = 0,
+                maxValue = 399,
+                onValue = {
+                    AppConfig.pageTouchClick = it
+                    postEvent(EventBus.UP_CONFIG, arrayListOf(12))
+                }
+            )
+        }
+
+        private fun showReadMenuAlphaDialog() {
+            showComposeNumberPickerDialog(
+                title = getString(R.string.read_menu_alpha),
+                value = AppConfig.readMenuAlpha,
+                minValue = 35,
+                maxValue = 100,
+                customText = getString(R.string.btn_default_s),
+                onCustom = {
+                    AppConfig.readMenuAlpha = 100
+                    refreshSettings()
+                    postEvent(EventBus.UPDATE_READ_ACTION_BAR, true)
+                },
+                onValue = {
+                    AppConfig.readMenuAlpha = it.coerceIn(35, 100)
+                    refreshSettings()
+                    postEvent(EventBus.UPDATE_READ_ACTION_BAR, true)
+                }
+            )
+        }
+
+        companion object {
+            private const val KEY_CLICK_REGIONAL_CONFIG = "clickRegionalConfig"
+            private const val KEY_CUSTOM_PAGE_KEY = "customPageKey"
+            private const val KEY_DISABLE_RETURN_KEY = "disableReturnKey"
+        }
+    }
+}

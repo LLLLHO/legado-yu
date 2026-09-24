@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKCm9iamVjdCBCb29rVGFnSGVscGVyIHsKCiAgICBwcml2YXRlIHZhbCBzcGxpdHRlciA9IFJlZ2V4KCJbLO+8jDvvvJvjgIF8L1xcc10rIikKCiAgICBmdW4gcGFyc2UocmF3OiBTdHJpbmc/KTogTGlzdDxTdHJpbmc+IHsKICAgICAgICByZXR1cm4gcmF3Lm9yRW1wdHkoKQogICAgICAgICAgICAuc3BsaXQoc3BsaXR0ZXIpCiAgICAgICAgICAgIC5tYXAgeyBpdC50cmltKCkgfQogICAgICAgICAgICAuZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgLmRpc3RpbmN0QnkgeyBpdC5sb3dlcmNhc2UoTG9jYWxlLmdldERlZmF1bHQoKSkgfQogICAgfQoKICAgIGZ1biBqb2luKHRhZ3M6IENvbGxlY3Rpb248U3RyaW5nPik6IFN0cmluZz8gewogICAgICAgIHJldHVybiB0YWdzCiAgICAgICAgICAgIC5tYXAgeyBpdC50cmltKCkgfQogICAgICAgICAgICAuZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgLmRpc3RpbmN0QnkgeyBpdC5sb3dlcmNhc2UoTG9jYWxlLmdldERlZmF1bHQoKSkgfQogICAgICAgICAgICAuam9pblRvU3RyaW5nKCIsIikKICAgICAgICAgICAgLmlmQmxhbmsgeyBudWxsIH0KICAgIH0KCiAgICBmdW4gaGFzKHJhdzogU3RyaW5nPywgdGFnOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gcGFyc2UocmF3KS5hbnkgeyBpdC5lcXVhbHModGFnLnRyaW0oKSwgaWdub3JlQ2FzZSA9IHRydWUpIH0KICAgIH0KfQo=
+package io.legado.app.help.book
+
+import java.util.Locale
+
+object BookTagHelper {
+
+    private val splitter = Regex("[,，;；、|/\\s]+")
+
+    fun parse(raw: String?): List<String> {
+        return raw.orEmpty()
+            .split(splitter)
+            .map { it.trim() }
+            .filter { it.isNotBlank() }
+            .distinctBy { it.lowercase(Locale.getDefault()) }
+    }
+
+    fun join(tags: Collection<String>): String? {
+        return tags
+            .map { it.trim() }
+            .filter { it.isNotBlank() }
+            .distinctBy { it.lowercase(Locale.getDefault()) }
+            .joinToString(",")
+            .ifBlank { null }
+    }
+
+    fun has(raw: String?, tag: String): Boolean {
+        return parse(raw).any { it.equals(tag.trim(), ignoreCase = true) }
+    }
+}

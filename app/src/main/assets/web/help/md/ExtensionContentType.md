@@ -1,1 +1,156 @@
-YGBgamF2YQpwdWJsaWMgZW51bSBNaW1lVHlwZUVudW0gewoKICAgIEFBQygiYWNjIiwgIkFBQ+mfs+mikSIsICJhdWRpby9hYWMiKSwKCiAgICBBQlcoImFidyIsICJBYmlXb3Jk5paH5Lu2IiwgImFwcGxpY2F0aW9uL3gtYWJpd29yZCIpLAoKICAgIEFSQygiYXJjIiwgIuWtmOaho+aWh+S7tiIsICJhcHBsaWNhdGlvbi94LWZyZWVhcmMiKSwKCiAgICBBVkkoImF2aSIsICLpn7PpopHop4bpopHkuqTplJnmoLzlvI8iLCAidmlkZW8veC1tc3ZpZGVvIiksCgogICAgQVpXKCJhenciLCAi5Lqa6ams6YCKS2luZGxl55S15a2Q5Lmm5qC85byPIiwgImFwcGxpY2F0aW9uL3ZuZC5hbWF6b24uZWJvb2siKSwKCiAgICBCSU4oImJpbiIsICLku7vkvZXnsbvlnovnmoTkuozov5vliLbmlbDmja4iLCAiYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtIiksCgogICAgQk1QKCJibXAiLCAiV2luZG93cyBPUyAvIDLkvY3lm77lm77lvaIiLCAiaW1hZ2UvYm1wIiksCgogICAgQlooImJ6IiwgIkJaaXDlrZjmoaMiLCAiYXBwbGljYXRpb24veC1iemlwIiksCgogICAgQloyKCJiejIiLCAiQlppcDLlrZjmoaMiLCAiYXBwbGljYXRpb24veC1iemlwMiIpLAoKICAgIENTSCgiY3NoIiwgIkMtU2hlbGzohJrmnKwiLCAiYXBwbGljYXRpb24veC1jc2giKSwKCiAgICBDU1MoImNzcyIsICLnuqfogZTmoLflvI/ooajvvIhDU1PvvIkiLCAidGV4dC9jc3MiKSwKCiAgICBDU1YoImNzdiIsICLpgJflj7fliIbpmpTlgLzvvIhDU1bvvIkiLCAidGV4dC9jc3YiKSwKCiAgICBET0MoImRvYyIsICLlvq7ova9Xb3Jk5paH5Lu2IiwgImFwcGxpY2F0aW9uL21zd29yZCIpLAoKICAgIERPQ1goImRvY3giLCAiTWljcm9zb2Z0IFdvcmTvvIhPcGVuWE1M77yJIiwgImFwcGxpY2F0aW9uL3ZuZC5vcGVueG1sZm9ybWF0cy1vZmZpY2Vkb2N1bWVudC53b3JkcHJvY2Vzc2luZ21sLmRvY3VtZW50IiksCgogICAgRU9UKCJlb3QiLCAiTVMgRW1iZWRkZWQgT3BlblR5cGXlrZfkvZMiLCAiYXBwbGljYXRpb24vdm5kLm1zLWZvbnRvYmplY3QiKSwKCiAgICBFUFVCKCJlcHViIiwgIueUteWtkOWHuueJiOeJqe+8iEVQVULvvIkiLCAiYXBwbGljYXRpb24vZXB1Yit6aXAiKSwKCiAgICBHWigiZ3oiLCAiR1ppcOWOi+e8qeaho+ahiCIsICJhcHBsaWNhdGlvbi9nemlwIiksCgogICAgR0lGKCJnaWYiLCAi5Zu+5b2i5Lqk5o2i5qC85byP77yIR0lG77yJIiwgImltYWdlL2dpZiIpLAoKICAgIEhUTSgiaHRtIiwgIui2heaWh+acrOagh+iusOivreiogO+8iEhUTUzvvIkiLCAidGV4dC9odG1sIiksCgogICAgSFRNTCgiaHRtbCIsICLotoXmlofmnKzmoIforrDor63oqIDvvIhIVE1M77yJIiwgInRleHQvaHRtbCIpLAoKICAgIElDTygiaWNvIiwgIuWbvuagh+agvOW8jyIsICJpbWFnZS92bmQubWljcm9zb2Z0Lmljb24iKSwKCiAgICBJQ1MoImljcyIsICJpQ2FsZW5kYXLmoLzlvI8iLCAidGV4dC9jYWxlbmRhciIpLAoKICAgIEpBUigiamFyIiwgIkphdmHlrZjmoaMiLCAiYXBwbGljYXRpb24vamF2YS1hcmNoaXZlIiksCgogICAgSlBFRygianBlZyIsICJKUEVH5Zu+5YOPIiwgImltYWdlL2pwZWciKSwKCiAgICBKUEcoImpwZyIsICJKUEVH5Zu+5YOPIiwgImltYWdlL2pwZWciKSwKCiAgICBKUygianMiLCAiSmF2YVNjcmlwdCIsICJ0ZXh0L2phdmFzY3JpcHQiKSwKCiAgICBKU09OKCJqc29uIiwgIkpTT07moLzlvI8iLCAiYXBwbGljYXRpb24vanNvbiIpLAoKICAgIEpTT05MRCgianNvbmxkIiwgIkpTT04tTETmoLzlvI8iLCAiYXBwbGljYXRpb24vbGQranNvbiIpLAoKICAgIE1JRCgibWlkIiwgIuS5kOWZqOaVsOWtl+aOpeWPo++8iE1JREnvvIkiLCAiYXVkaW8vbWlkaSIpLAoKICAgIE1JREkoIm1pZGkiLCAi5LmQ5Zmo5pWw5a2X5o6l5Y+j77yITUlESe+8iSIsICJhdWRpby9taWRpIiksCgogICAgTUpTKCJtanMiLCAiSmF2YVNjcmlwdOaooeWdlyIsICJ0ZXh0L2phdmFzY3JpcHQiKSwKCiAgICBNUDMoIm1wMyIsICJNUDPpn7PpopEiLCAiYXVkaW8vbXBlZyIpLAoKICAgIE1QRUcoIm1wZWciLCAiTVBFR+inhumikSIsICJ2aWRlby9tcGVnIiksCgogICAgTVBLRygibXBrZyIsICLoi7nmnpzlronoo4XnqIvluo/ljIUiLCAiYXBwbGljYXRpb24vdm5kLmFwcGxlLmluc3RhbGxlcit4bWwiKSwKCiAgICBPRFAoIm9kcCIsICJPcGVuRG9jdW1lbnTmvJTnpLrmlofnqL/mlofmoaMiLCAiYXBwbGljYXRpb24vdm5kLm9hc2lzLm9wZW5kb2N1bWVudC5wcmVzZW50YXRpb24iKSwKCiAgICBPRFMoIm9kcyIsICJPcGVuRG9jdW1lbnTnlLXlrZDooajmoLzmlofmoaMiLCAiYXBwbGljYXRpb24vdm5kLm9hc2lzLm9wZW5kb2N1bWVudC5zcHJlYWRzaGVldCIpLAoKICAgIE9EVCgib2R0IiwgIk9wZW5Eb2N1bWVudOaWh+Wtl+aWh+S7tiIsICJhcHBsaWNhdGlvbi92bmQub2FzaXMub3BlbmRvY3VtZW50LnRleHQiKSwKCiAgICBPR0EoIm9nYSIsICJPR0fpn7Porq8iLCAiYXVkaW8vb2dnIiksCgogICAgT0dWKCJvZ3YiLCAiT0dH6KeG6aKRIiwgInZpZGVvL29nZyIpLAoKICAgIE9HWCgib2d4IiwgIk9HRyIsICJhcHBsaWNhdGlvbi9vZ2ciKSwKCiAgICBPUFVTKCJvcHVzIiwgIk9QVVPpn7PpopEiLCAiYXVkaW8vb3B1cyIpLAoKICAgIE9URigib3RmIiwgIm90ZuWtl+S9kyIsICJmb250L290ZiIpLAoKICAgIFBORygicG5nIiwgIuS+v+aQuuW8j+e9kee7nOWbvuW9oiIsICJpbWFnZS9wbmciKSwKCiAgICBQREYoInBkZiIsICJBZG9iZSDlj6/np7vmpI3mlofmoaPmoLzlvI/vvIhQREbvvIkiLCAiYXBwbGljYXRpb24vcGRmIiksCgogICAgUEhQKCJwaHAiLCAicGhwIiwgImFwcGxpY2F0aW9uL3gtaHR0cGQtcGhwIiksCgogICAgUFBUKCJwcHQiLCAiTWljcm9zb2Z0IFBvd2VyUG9pbnQiLCAiYXBwbGljYXRpb24vdm5kLm1zLXBvd2VycG9pbnQiKSwKCiAgICBQUFRYKCJwcHR4IiwgIk1pY3Jvc29mdCBQb3dlclBvaW5077yIT3BlblhNTO+8iSIsICJhcHBsaWNhdGlvbi92bmQub3BlbnhtbGZvcm1hdHMtb2ZmaWNlZG9jdW1lbnQucHJlc2VudGF0aW9ubWwucHJlc2VudGF0aW9uIiksCgogICAgUkFSKCJyYXIiLCAiUkFS5qGj5qGIIiwgImFwcGxpY2F0aW9uL3ZuZC5yYXIiKSwKCiAgICBSVEYoInJ0ZiIsICLlr4zmlofmnKzmoLzlvI8iLCAiYXBwbGljYXRpb24vcnRmIiksCgogICAgU0goInNoIiwgIkJvdXJuZSBTaGVsbOiEmuacrCIsICJhcHBsaWNhdGlvbi94LXNoIiksCgogICAgU1ZHKCJzdmciLCAi5Y+v57yp5pS+55+i6YeP5Zu+5b2i77yIU1ZH77yJIiwgImltYWdlL3N2Zyt4bWwiKSwKCiAgICBTV0YoInN3ZiIsICLlsI/lnotXZWLmoLzlvI/vvIhTV0bvvInmiJZBZG9iZSBGbGFzaOaWh+ahoyIsICJhcHBsaWNhdGlvbi94LXNob2Nrd2F2ZS1mbGFzaCIpLAoKICAgIFRBUigidGFyIiwgIuejgeW4puWtmOaho++8iFRBUu+8iSIsICJhcHBsaWNhdGlvbi94LXRhciIpLAoKICAgIFRJRigidGlmIiwgIuagh+iusOWbvuWDj+aWh+S7tuagvOW8j++8iFRJRkbvvIkiLCAiaW1hZ2UvdGlmZiIpLAoKICAgIFRJRkYoInRpZmYiLCAi5qCH6K6w5Zu+5YOP5paH5Lu25qC85byP77yIVElGRu+8iSIsICJpbWFnZS90aWZmIiksCgogICAgVFMoInRzIiwgIk1QRUfkvKDovpPmtYEiLCAidmlkZW8vbXAydCIpLAoKICAgIFRURigidHRmIiwgInR0ZuWtl+S9kyIsICJmb250L3R0ZiIpLAoKICAgIFRYVCgidHh0IiwgIuaWh+acrO+8iOmAmuW4uOS4ukFTQ0lJ5oiWSVNPIDg4NTktIG4iLCAidGV4dC9wbGFpbiIpLAoKICAgIFZTRCgidnNkIiwgIuW+rui9r1Zpc2lvIiwgImFwcGxpY2F0aW9uL3ZuZC52aXNpbyIpLAoKICAgIFdBVigid2F2IiwgIuazouW9oumfs+mikeagvOW8jyIsICJhdWRpby93YXYiKSwKCiAgICBXRUJBKCJ3ZWJhIiwgIldFQk3pn7PpopEiLCAiYXVkaW8vd2VibSIpLAoKICAgIFdFQk0oIndlYm0iLCAiV0VCTeinhumikSIsICJ2aWRlby93ZWJtIiksCgogICAgV0VCUCgid2VicCIsICJXRUJQ5Zu+5YOPIiwgImltYWdlL3dlYnAiKSwKCiAgICBXT0ZGKCJ3b2ZmIiwgIldlYuW8gOaUvuWtl+S9k+agvOW8j++8iFdPRkbvvIkiLCAiZm9udC93b2ZmIiksCgogICAgV09GRjIoIndvZmYyIiwgIldlYuW8gOaUvuWtl+S9k+agvOW8j++8iFdPRkbvvIkiLCAiZm9udC93b2ZmMiIpLAoKICAgIFhIVE1MKCJ4aHRtbCIsICJYSFRNTCIsICJhcHBsaWNhdGlvbi94aHRtbCt4bWwiKSwKCiAgICBYTFMoInhscyIsICLlvq7ova9FeGNlbCIsICJhcHBsaWNhdGlvbi92bmQubXMtZXhjZWwiKSwKCiAgICBYTFNYKCJ4bHN4IiwgIuW+rui9r0V4Y2Vs77yIT3BlblhNTO+8iSIsICJhcHBsaWNhdGlvbi92bmQub3BlbnhtbGZvcm1hdHMtb2ZmaWNlZG9jdW1lbnQuc3ByZWFkc2hlZXRtbC5zaGVldCIpLAoKICAgIFhNTCgieG1sIiwgIlhNTCIsICJhcHBsaWNhdGlvbi94bWwiKSwKCiAgICBYVUwoInh1bCIsICJYVUwiLCAiYXBwbGljYXRpb24vdm5kLm1vemlsbGEueHVsK3htbCIpLAoKICAgIFpJUCgiemlwIiwgIlpJUCIsICJhcHBsaWNhdGlvbi96aXAiKSwKCiAgICBNSU1FXzNHUCgiM2dwIiwgIjNHUFAgYXVkaW8vdmlkZW8gY29udGFpbmVyIiwgInZpZGVvLzNncHAiKSwKCiAgICBNSU1FXzNHUF9XSVRIT1VUX1ZJREVPKCIzZ3AiLCAiM0dQUCBhdWRpby92aWRlbyBjb250YWluZXIgZG9lc24ndCBjb250YWluIHZpZGVvIiwgImF1ZGlvLzNncHAyIiksCgogICAgTUlNRV8zRzIoIjNnMiIsICIzR1BQMiBhdWRpby92aWRlbyBjb250YWluZXIiLCAidmlkZW8vM2dwcDIiKSwKCiAgICBNSU1FXzNHMl9XSVRIT1VUX1ZJREVPKCIzZzIiLCAiM0dQUDIgYXVkaW8vdmlkZW8gY29udGFpbmVyICBkb2Vzbid0IGNvbnRhaW4gdmlkZW8iLCAiYXVkaW8vM2dwcDIiKSwKCiAgICBNSU1FXzdaKCI3eiIsICI3LXppcOWtmOahoyIsICJhcHBsaWNhdGlvbi94LTd6LWNvbXByZXNzZWQiKQp9CmBgYA==
+```java
+public enum MimeTypeEnum {
+
+    AAC("acc", "AAC音频", "audio/aac"),
+
+    ABW("abw", "AbiWord文件", "application/x-abiword"),
+
+    ARC("arc", "存档文件", "application/x-freearc"),
+
+    AVI("avi", "音频视频交错格式", "video/x-msvideo"),
+
+    AZW("azw", "亚马逊Kindle电子书格式", "application/vnd.amazon.ebook"),
+
+    BIN("bin", "任何类型的二进制数据", "application/octet-stream"),
+
+    BMP("bmp", "Windows OS / 2位图图形", "image/bmp"),
+
+    BZ("bz", "BZip存档", "application/x-bzip"),
+
+    BZ2("bz2", "BZip2存档", "application/x-bzip2"),
+
+    CSH("csh", "C-Shell脚本", "application/x-csh"),
+
+    CSS("css", "级联样式表（CSS）", "text/css"),
+
+    CSV("csv", "逗号分隔值（CSV）", "text/csv"),
+
+    DOC("doc", "微软Word文件", "application/msword"),
+
+    DOCX("docx", "Microsoft Word（OpenXML）", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
+
+    EOT("eot", "MS Embedded OpenType字体", "application/vnd.ms-fontobject"),
+
+    EPUB("epub", "电子出版物（EPUB）", "application/epub+zip"),
+
+    GZ("gz", "GZip压缩档案", "application/gzip"),
+
+    GIF("gif", "图形交换格式（GIF）", "image/gif"),
+
+    HTM("htm", "超文本标记语言（HTML）", "text/html"),
+
+    HTML("html", "超文本标记语言（HTML）", "text/html"),
+
+    ICO("ico", "图标格式", "image/vnd.microsoft.icon"),
+
+    ICS("ics", "iCalendar格式", "text/calendar"),
+
+    JAR("jar", "Java存档", "application/java-archive"),
+
+    JPEG("jpeg", "JPEG图像", "image/jpeg"),
+
+    JPG("jpg", "JPEG图像", "image/jpeg"),
+
+    JS("js", "JavaScript", "text/javascript"),
+
+    JSON("json", "JSON格式", "application/json"),
+
+    JSONLD("jsonld", "JSON-LD格式", "application/ld+json"),
+
+    MID("mid", "乐器数字接口（MIDI）", "audio/midi"),
+
+    MIDI("midi", "乐器数字接口（MIDI）", "audio/midi"),
+
+    MJS("mjs", "JavaScript模块", "text/javascript"),
+
+    MP3("mp3", "MP3音频", "audio/mpeg"),
+
+    MPEG("mpeg", "MPEG视频", "video/mpeg"),
+
+    MPKG("mpkg", "苹果安装程序包", "application/vnd.apple.installer+xml"),
+
+    ODP("odp", "OpenDocument演示文稿文档", "application/vnd.oasis.opendocument.presentation"),
+
+    ODS("ods", "OpenDocument电子表格文档", "application/vnd.oasis.opendocument.spreadsheet"),
+
+    ODT("odt", "OpenDocument文字文件", "application/vnd.oasis.opendocument.text"),
+
+    OGA("oga", "OGG音讯", "audio/ogg"),
+
+    OGV("ogv", "OGG视频", "video/ogg"),
+
+    OGX("ogx", "OGG", "application/ogg"),
+
+    OPUS("opus", "OPUS音频", "audio/opus"),
+
+    OTF("otf", "otf字体", "font/otf"),
+
+    PNG("png", "便携式网络图形", "image/png"),
+
+    PDF("pdf", "Adobe 可移植文档格式（PDF）", "application/pdf"),
+
+    PHP("php", "php", "application/x-httpd-php"),
+
+    PPT("ppt", "Microsoft PowerPoint", "application/vnd.ms-powerpoint"),
+
+    PPTX("pptx", "Microsoft PowerPoint（OpenXML）", "application/vnd.openxmlformats-officedocument.presentationml.presentation"),
+
+    RAR("rar", "RAR档案", "application/vnd.rar"),
+
+    RTF("rtf", "富文本格式", "application/rtf"),
+
+    SH("sh", "Bourne Shell脚本", "application/x-sh"),
+
+    SVG("svg", "可缩放矢量图形（SVG）", "image/svg+xml"),
+
+    SWF("swf", "小型Web格式（SWF）或Adobe Flash文档", "application/x-shockwave-flash"),
+
+    TAR("tar", "磁带存档（TAR）", "application/x-tar"),
+
+    TIF("tif", "标记图像文件格式（TIFF）", "image/tiff"),
+
+    TIFF("tiff", "标记图像文件格式（TIFF）", "image/tiff"),
+
+    TS("ts", "MPEG传输流", "video/mp2t"),
+
+    TTF("ttf", "ttf字体", "font/ttf"),
+
+    TXT("txt", "文本（通常为ASCII或ISO 8859- n", "text/plain"),
+
+    VSD("vsd", "微软Visio", "application/vnd.visio"),
+
+    WAV("wav", "波形音频格式", "audio/wav"),
+
+    WEBA("weba", "WEBM音频", "audio/webm"),
+
+    WEBM("webm", "WEBM视频", "video/webm"),
+
+    WEBP("webp", "WEBP图像", "image/webp"),
+
+    WOFF("woff", "Web开放字体格式（WOFF）", "font/woff"),
+
+    WOFF2("woff2", "Web开放字体格式（WOFF）", "font/woff2"),
+
+    XHTML("xhtml", "XHTML", "application/xhtml+xml"),
+
+    XLS("xls", "微软Excel", "application/vnd.ms-excel"),
+
+    XLSX("xlsx", "微软Excel（OpenXML）", "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"),
+
+    XML("xml", "XML", "application/xml"),
+
+    XUL("xul", "XUL", "application/vnd.mozilla.xul+xml"),
+
+    ZIP("zip", "ZIP", "application/zip"),
+
+    MIME_3GP("3gp", "3GPP audio/video container", "video/3gpp"),
+
+    MIME_3GP_WITHOUT_VIDEO("3gp", "3GPP audio/video container doesn't contain video", "audio/3gpp2"),
+
+    MIME_3G2("3g2", "3GPP2 audio/video container", "video/3gpp2"),
+
+    MIME_3G2_WITHOUT_VIDEO("3g2", "3GPP2 audio/video container  doesn't contain video", "audio/3gpp2"),
+
+    MIME_7Z("7z", "7-zip存档", "application/x-7z-compressed")
+}
+```

@@ -1,1 +1,92 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UucmVsYXkKCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5TdGF0ZUZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmFzU3RhdGVGbG93CmltcG9ydCBrb3RsaW4ubWF0aC5taW4KaW1wb3J0IGtvdGxpbi5yYW5kb20uUmFuZG9tCgppbnRlcm5hbCBzZWFsZWQgaW50ZXJmYWNlIFJlbGF5Q29ubmVjdGlvblN0YXRlIHsKICAgIGRhdGEgb2JqZWN0IERpc2FibGVkIDogUmVsYXlDb25uZWN0aW9uU3RhdGUKICAgIGRhdGEgb2JqZWN0IFVuc3VwcG9ydGVkUGxhdGZvcm0gOiBSZWxheUNvbm5lY3Rpb25TdGF0ZQogICAgZGF0YSBvYmplY3QgV2FpdGluZ0Zvck5ldHdvcmsgOiBSZWxheUNvbm5lY3Rpb25TdGF0ZQogICAgZGF0YSBjbGFzcyBDb25uZWN0aW5nKHZhbCBhdHRlbXB0OiBJbnQpIDogUmVsYXlDb25uZWN0aW9uU3RhdGUKICAgIGRhdGEgb2JqZWN0IEF1dGhlbnRpY2F0aW5nIDogUmVsYXlDb25uZWN0aW9uU3RhdGUKICAgIGRhdGEgY2xhc3MgQ29ubmVjdGVkKHZhbCBjb25uZWN0ZWRBdDogTG9uZywgdmFsIGxhdGVuY3lNaWxsaXM6IExvbmcpIDogUmVsYXlDb25uZWN0aW9uU3RhdGUKICAgIGRhdGEgY2xhc3MgVGVzdFN1Y2NlZWRlZCh2YWwgbGF0ZW5jeU1pbGxpczogTG9uZykgOiBSZWxheUNvbm5lY3Rpb25TdGF0ZQogICAgZGF0YSBjbGFzcyBSZWNvbm5lY3RpbmcodmFsIGRlbGF5TWlsbGlzOiBMb25nLCB2YWwgcmVhc29uOiBTdHJpbmc/KSA6IFJlbGF5Q29ubmVjdGlvblN0YXRlCiAgICBkYXRhIGNsYXNzIENvbmZpZ3VyYXRpb25FcnJvcih2YWwgcmVhc29uOiBTdHJpbmcpIDogUmVsYXlDb25uZWN0aW9uU3RhdGUKICAgIGRhdGEgY2xhc3MgRmFpbGVkKHZhbCByZWFzb246IFN0cmluZykgOiBSZWxheUNvbm5lY3Rpb25TdGF0ZQp9CgppbnRlcm5hbCBvYmplY3QgUmVsYXlTdGF0ZVJlcG9zaXRvcnkgewogICAgcHJpdmF0ZSB2YWwgbXV0YWJsZVN0YXRlID0gTXV0YWJsZVN0YXRlRmxvdzxSZWxheUNvbm5lY3Rpb25TdGF0ZT4oUmVsYXlDb25uZWN0aW9uU3RhdGUuRGlzYWJsZWQpCiAgICB2YWwgc3RhdGU6IFN0YXRlRmxvdzxSZWxheUNvbm5lY3Rpb25TdGF0ZT4gPSBtdXRhYmxlU3RhdGUuYXNTdGF0ZUZsb3coKQoKICAgIGZ1biB1cGRhdGUodmFsdWU6IFJlbGF5Q29ubmVjdGlvblN0YXRlKSB7CiAgICAgICAgbXV0YWJsZVN0YXRlLnZhbHVlID0gdmFsdWUKICAgIH0KfQoKaW50ZXJuYWwgY2xhc3MgUmVsYXlCYWNrb2ZmKAogICAgcHJpdmF0ZSB2YWwgcmFuZG9tOiBSYW5kb20gPSBSYW5kb20uRGVmYXVsdCwKICAgIHByaXZhdGUgdmFsIGluaXRpYWxNaWxsaXM6IExvbmcgPSAxXzAwMEwsCiAgICBwcml2YXRlIHZhbCBtYXhpbXVtTWlsbGlzOiBMb25nID0gNjBfMDAwTAopIHsKICAgIHByaXZhdGUgdmFyIGZhaWx1cmVzID0gMAoKICAgIGZ1biByZXNldCgpIHsKICAgICAgICBmYWlsdXJlcyA9IDAKICAgIH0KCiAgICBmdW4gbmV4dERlbGF5TWlsbGlzKCk6IExvbmcgewogICAgICAgIHZhbCBleHBvbmVudCA9IG1pbihmYWlsdXJlcysrLCA2KQogICAgICAgIHZhbCBjZWlsaW5nID0gbWluKG1heGltdW1NaWxsaXMsIGluaXRpYWxNaWxsaXMgc2hsIGV4cG9uZW50KQogICAgICAgIHZhbCBmbG9vciA9IChjZWlsaW5nIC8gMikuY29lcmNlQXRMZWFzdCgxTCkKICAgICAgICByZXR1cm4gcmFuZG9tLm5leHRMb25nKGZsb29yLCBjZWlsaW5nICsgMSkKICAgIH0KfQoKaW50ZXJuYWwgY2xhc3MgUmVsYXlSZXF1ZXN0QnVkZ2V0IHsKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBCdWRnZXQodmFyIHJlY2VpdmVkOiBMb25nID0gMCwgdmFyIHVuY29uc3VtZWQ6IEludCA9IDApCiAgICBwcml2YXRlIHZhbCByZXF1ZXN0cyA9IExpbmtlZEhhc2hNYXA8TG9uZywgQnVkZ2V0PigpCgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGJlZ2luKHJlcXVlc3RJZDogTG9uZywgZGVjbGFyZWRMZW5ndGg6IExvbmcpOiBTdHJpbmc/IHsKICAgICAgICBpZiAocmVxdWVzdElkIDw9IDAgfHwgcmVxdWVzdElkIGluIHJlcXVlc3RzKSByZXR1cm4gImludmFsaWRfcmVxdWVzdF9pZCIKICAgICAgICBpZiAoZGVjbGFyZWRMZW5ndGggIWluIDAuLlJlbGF5UHJvdG9jb2wuTUFYX0JPRFlfQllURVMpIHJldHVybiAiYm9keV90b29fbGFyZ2UiCiAgICAgICAgaWYgKHJlcXVlc3RzLnNpemUgPj0gUmVsYXlQcm90b2NvbC5NQVhfQ09OQ1VSUkVOVF9SRVFVRVNUUykgcmV0dXJuICJ0b29fbWFueV9yZXF1ZXN0cyIKICAgICAgICByZXF1ZXN0c1tyZXF1ZXN0SWRdID0gQnVkZ2V0KCkKICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBhY2NlcHRDaHVuayhyZXF1ZXN0SWQ6IExvbmcsIGJ5dGVDb3VudDogSW50KTogU3RyaW5nPyB7CiAgICAgICAgaWYgKGJ5dGVDb3VudCAhaW4gMC4uUmVsYXlQcm90b2NvbC5NQVhfQ0hVTktfQllURVMpIHJldHVybiAiY2h1bmtfdG9vX2xhcmdlIgogICAgICAgIHZhbCBidWRnZXQgPSByZXF1ZXN0c1tyZXF1ZXN0SWRdID86IHJldHVybiAidW5rbm93bl9yZXF1ZXN0IgogICAgICAgIHZhbCByZWNlaXZlZCA9IGJ1ZGdldC5yZWNlaXZlZCArIGJ5dGVDb3VudAogICAgICAgIHZhbCB1bmNvbnN1bWVkID0gYnVkZ2V0LnVuY29uc3VtZWQgKyBieXRlQ291bnQKICAgICAgICBpZiAocmVjZWl2ZWQgPiBSZWxheVByb3RvY29sLk1BWF9CT0RZX0JZVEVTKSByZXR1cm4gImJvZHlfdG9vX2xhcmdlIgogICAgICAgIGlmICh1bmNvbnN1bWVkID4gUmVsYXlQcm90b2NvbC5NQVhfVU5DT05TVU1FRF9CWVRFUykgcmV0dXJuICJmbG93X2NvbnRyb2xfdmlvbGF0aW9uIgogICAgICAgIGJ1ZGdldC5yZWNlaXZlZCA9IHJlY2VpdmVkCiAgICAgICAgYnVkZ2V0LnVuY29uc3VtZWQgPSB1bmNvbnN1bWVkCiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gYWNrbm93bGVkZ2UocmVxdWVzdElkOiBMb25nLCBieXRlQ291bnQ6IEludCk6IEJvb2xlYW4gewogICAgICAgIGlmIChieXRlQ291bnQgPCAwKSByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgYnVkZ2V0ID0gcmVxdWVzdHNbcmVxdWVzdElkXSA/OiByZXR1cm4gZmFsc2UKICAgICAgICBidWRnZXQudW5jb25zdW1lZCA9IChidWRnZXQudW5jb25zdW1lZCAtIGJ5dGVDb3VudCkuY29lcmNlQXRMZWFzdCgwKQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGZpbmlzaChyZXF1ZXN0SWQ6IExvbmcpOiBCb29sZWFuID0gcmVxdWVzdHMucmVtb3ZlKHJlcXVlc3RJZCkgIT0gbnVsbAoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBjb250YWlucyhyZXF1ZXN0SWQ6IExvbmcpOiBCb29sZWFuID0gcmVxdWVzdElkIGluIHJlcXVlc3RzCgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGNsZWFyKCkgPSByZXF1ZXN0cy5jbGVhcigpCn0K
+package io.legado.app.service.relay
+
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlin.math.min
+import kotlin.random.Random
+
+internal sealed interface RelayConnectionState {
+    data object Disabled : RelayConnectionState
+    data object UnsupportedPlatform : RelayConnectionState
+    data object WaitingForNetwork : RelayConnectionState
+    data class Connecting(val attempt: Int) : RelayConnectionState
+    data object Authenticating : RelayConnectionState
+    data class Connected(val connectedAt: Long, val latencyMillis: Long) : RelayConnectionState
+    data class TestSucceeded(val latencyMillis: Long) : RelayConnectionState
+    data class Reconnecting(val delayMillis: Long, val reason: String?) : RelayConnectionState
+    data class ConfigurationError(val reason: String) : RelayConnectionState
+    data class Failed(val reason: String) : RelayConnectionState
+}
+
+internal object RelayStateRepository {
+    private val mutableState = MutableStateFlow<RelayConnectionState>(RelayConnectionState.Disabled)
+    val state: StateFlow<RelayConnectionState> = mutableState.asStateFlow()
+
+    fun update(value: RelayConnectionState) {
+        mutableState.value = value
+    }
+}
+
+internal class RelayBackoff(
+    private val random: Random = Random.Default,
+    private val initialMillis: Long = 1_000L,
+    private val maximumMillis: Long = 60_000L
+) {
+    private var failures = 0
+
+    fun reset() {
+        failures = 0
+    }
+
+    fun nextDelayMillis(): Long {
+        val exponent = min(failures++, 6)
+        val ceiling = min(maximumMillis, initialMillis shl exponent)
+        val floor = (ceiling / 2).coerceAtLeast(1L)
+        return random.nextLong(floor, ceiling + 1)
+    }
+}
+
+internal class RelayRequestBudget {
+    private data class Budget(var received: Long = 0, var unconsumed: Int = 0)
+    private val requests = LinkedHashMap<Long, Budget>()
+
+    @Synchronized
+    fun begin(requestId: Long, declaredLength: Long): String? {
+        if (requestId <= 0 || requestId in requests) return "invalid_request_id"
+        if (declaredLength !in 0..RelayProtocol.MAX_BODY_BYTES) return "body_too_large"
+        if (requests.size >= RelayProtocol.MAX_CONCURRENT_REQUESTS) return "too_many_requests"
+        requests[requestId] = Budget()
+        return null
+    }
+
+    @Synchronized
+    fun acceptChunk(requestId: Long, byteCount: Int): String? {
+        if (byteCount !in 0..RelayProtocol.MAX_CHUNK_BYTES) return "chunk_too_large"
+        val budget = requests[requestId] ?: return "unknown_request"
+        val received = budget.received + byteCount
+        val unconsumed = budget.unconsumed + byteCount
+        if (received > RelayProtocol.MAX_BODY_BYTES) return "body_too_large"
+        if (unconsumed > RelayProtocol.MAX_UNCONSUMED_BYTES) return "flow_control_violation"
+        budget.received = received
+        budget.unconsumed = unconsumed
+        return null
+    }
+
+    @Synchronized
+    fun acknowledge(requestId: Long, byteCount: Int): Boolean {
+        if (byteCount < 0) return false
+        val budget = requests[requestId] ?: return false
+        budget.unconsumed = (budget.unconsumed - byteCount).coerceAtLeast(0)
+        return true
+    }
+
+    @Synchronized
+    fun finish(requestId: Long): Boolean = requests.remove(requestId) != null
+
+    @Synchronized
+    fun contains(requestId: Long): Boolean = requestId in requests
+
+    @Synchronized
+    fun clear() = requests.clear()
+}

@@ -1,1 +1,190 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlOwppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5Db2xsZWN0aW9uOwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CgppbXBvcnQgbWUuYWcycy5lcHVibGliLnV0aWwuU3RyaW5nVXRpbDsKCi8qKgogKiBUaGUgc3BpbmUgc2VjdGlvbnMgYXJlIHRoZSBzZWN0aW9ucyBvZiB0aGUgYm9vayBpbiB0aGUgb3JkZXIgaW4gd2hpY2ggdGhlIGJvb2sgc2hvdWxkIGJlIHJlYWQuCiAqIDxwPgogKiBUaGlzIGNvbnRyYXN0cyB3aXRoIHRoZSBUYWJsZSBvZiBDb250ZW50cyBzZWN0aW9ucyB3aGljaCBpcyBhbiBpbmRleCBpbnRvIHRoZSBCb29rJ3Mgc2VjdGlvbnMuCiAqCiAqIEBhdXRob3IgcGF1bAogKiBAc2VlIFRhYmxlT2ZDb250ZW50cwogKi8KcHVibGljIGNsYXNzIFNwaW5lIGltcGxlbWVudHMgU2VyaWFsaXphYmxlIHsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBsb25nIHNlcmlhbFZlcnNpb25VSUQgPSAzODc4NDgzOTU4OTQ3MzU3MjQ2TDsKICAgIHByaXZhdGUgUmVzb3VyY2UgdG9jUmVzb3VyY2U7CiAgICBwcml2YXRlIExpc3Q8U3BpbmVSZWZlcmVuY2U+IHNwaW5lUmVmZXJlbmNlczsKCiAgICBwdWJsaWMgU3BpbmUoKSB7CiAgICAgICAgdGhpcyhuZXcgQXJyYXlMaXN0PD4oKSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBDcmVhdGVzIGEgc3BpbmUgb3V0IG9mIGFsbCB0aGUgcmVzb3VyY2VzIGluIHRoZSB0YWJsZSBvZiBjb250ZW50cy4KICAgICAqCiAgICAgKiBAcGFyYW0gdGFibGVPZkNvbnRlbnRzIHRhYmxlT2ZDb250ZW50cwogICAgICovCiAgICBwdWJsaWMgU3BpbmUoVGFibGVPZkNvbnRlbnRzIHRhYmxlT2ZDb250ZW50cykgewogICAgICAgIHRoaXMuc3BpbmVSZWZlcmVuY2VzID0gY3JlYXRlU3BpbmVSZWZlcmVuY2VzKAogICAgICAgICAgICAgICAgdGFibGVPZkNvbnRlbnRzLmdldEFsbFVuaXF1ZVJlc291cmNlcygpKTsKICAgIH0KCiAgICBwdWJsaWMgU3BpbmUoTGlzdDxTcGluZVJlZmVyZW5jZT4gc3BpbmVSZWZlcmVuY2VzKSB7CiAgICAgICAgdGhpcy5zcGluZVJlZmVyZW5jZXMgPSBzcGluZVJlZmVyZW5jZXM7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBMaXN0PFNwaW5lUmVmZXJlbmNlPiBjcmVhdGVTcGluZVJlZmVyZW5jZXMoCiAgICAgICAgICAgIENvbGxlY3Rpb248UmVzb3VyY2U+IHJlc291cmNlcykgewogICAgICAgIExpc3Q8U3BpbmVSZWZlcmVuY2U+IHJlc3VsdCA9IG5ldyBBcnJheUxpc3Q8PigKICAgICAgICAgICAgICAgIHJlc291cmNlcy5zaXplKCkpOwogICAgICAgIGZvciAoUmVzb3VyY2UgcmVzb3VyY2UgOiByZXNvdXJjZXMpIHsKICAgICAgICAgICAgcmVzdWx0LmFkZChuZXcgU3BpbmVSZWZlcmVuY2UocmVzb3VyY2UpKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlc3VsdDsKICAgIH0KCiAgICBwdWJsaWMgTGlzdDxTcGluZVJlZmVyZW5jZT4gZ2V0U3BpbmVSZWZlcmVuY2VzKCkgewogICAgICAgIHJldHVybiBzcGluZVJlZmVyZW5jZXM7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0U3BpbmVSZWZlcmVuY2VzKExpc3Q8U3BpbmVSZWZlcmVuY2U+IHNwaW5lUmVmZXJlbmNlcykgewogICAgICAgIHRoaXMuc3BpbmVSZWZlcmVuY2VzID0gc3BpbmVSZWZlcmVuY2VzOwogICAgfQoKICAgIC8qKgogICAgICogR2V0cyB0aGUgcmVzb3VyY2UgYXQgdGhlIGdpdmVuIGluZGV4LgogICAgICogTnVsbCBpZiBub3QgZm91bmQuCiAgICAgKgogICAgICogQHBhcmFtIGluZGV4IGluZGV4CiAgICAgKiBAcmV0dXJuIHRoZSByZXNvdXJjZSBhdCB0aGUgZ2l2ZW4gaW5kZXguCiAgICAgKi8KICAgIHB1YmxpYyBSZXNvdXJjZSBnZXRSZXNvdXJjZShpbnQgaW5kZXgpIHsKICAgICAgICBpZiAoaW5kZXggPCAwIHx8IGluZGV4ID49IHNwaW5lUmVmZXJlbmNlcy5zaXplKCkpIHsKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQogICAgICAgIHJldHVybiBzcGluZVJlZmVyZW5jZXMuZ2V0KGluZGV4KS5nZXRSZXNvdXJjZSgpOwogICAgfQoKICAgIC8qKgogICAgICogRmluZHMgdGhlIGZpcnN0IHJlc291cmNlIHRoYXQgaGFzIHRoZSBnaXZlbiByZXNvdXJjZUlkLgogICAgICogPHA+CiAgICAgKiBOdWxsIGlmIG5vdCBmb3VuZC4KICAgICAqCiAgICAgKiBAcGFyYW0gcmVzb3VyY2VJZCByZXNvdXJjZUlkCiAgICAgKiBAcmV0dXJuIHRoZSBmaXJzdCByZXNvdXJjZSB0aGF0IGhhcyB0aGUgZ2l2ZW4gcmVzb3VyY2VJZC4KICAgICAqLwogICAgcHVibGljIGludCBmaW5kRmlyc3RSZXNvdXJjZUJ5SWQoU3RyaW5nIHJlc291cmNlSWQpIHsKICAgICAgICBpZiAoU3RyaW5nVXRpbC5pc0JsYW5rKHJlc291cmNlSWQpKSB7CiAgICAgICAgICAgIHJldHVybiAtMTsKICAgICAgICB9CgogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgc3BpbmVSZWZlcmVuY2VzLnNpemUoKTsgaSsrKSB7CiAgICAgICAgICAgIFNwaW5lUmVmZXJlbmNlIHNwaW5lUmVmZXJlbmNlID0gc3BpbmVSZWZlcmVuY2VzLmdldChpKTsKICAgICAgICAgICAgaWYgKHJlc291cmNlSWQuZXF1YWxzKHNwaW5lUmVmZXJlbmNlLmdldFJlc291cmNlSWQoKSkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiAtMTsKICAgIH0KCiAgICAvKioKICAgICAqIEFkZHMgdGhlIGdpdmVuIHNwaW5lUmVmZXJlbmNlIHRvIHRoZSBzcGluZSByZWZlcmVuY2VzIGFuZCByZXR1cm5zIGl0LgogICAgICoKICAgICAqIEBwYXJhbSBzcGluZVJlZmVyZW5jZSBzcGluZVJlZmVyZW5jZQogICAgICogQHJldHVybiB0aGUgZ2l2ZW4gc3BpbmVSZWZlcmVuY2UKICAgICAqLwogICAgcHVibGljIFNwaW5lUmVmZXJlbmNlIGFkZFNwaW5lUmVmZXJlbmNlKFNwaW5lUmVmZXJlbmNlIHNwaW5lUmVmZXJlbmNlKSB7CiAgICAgICAgaWYgKHNwaW5lUmVmZXJlbmNlcyA9PSBudWxsKSB7CiAgICAgICAgICAgIHRoaXMuc3BpbmVSZWZlcmVuY2VzID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgfQogICAgICAgIHNwaW5lUmVmZXJlbmNlcy5hZGQoc3BpbmVSZWZlcmVuY2UpOwogICAgICAgIHJldHVybiBzcGluZVJlZmVyZW5jZTsKICAgIH0KCiAgICAvKioKICAgICAqIEFkZHMgdGhlIGdpdmVuIHJlc291cmNlIHRvIHRoZSBzcGluZSByZWZlcmVuY2VzIGFuZCByZXR1cm5zIGl0LgogICAgICoKICAgICAqIEByZXR1cm4gdGhlIGdpdmVuIHNwaW5lUmVmZXJlbmNlCiAgICAgKi8KICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJ1bnVzZWQiKQogICAgcHVibGljIFNwaW5lUmVmZXJlbmNlIGFkZFJlc291cmNlKFJlc291cmNlIHJlc291cmNlKSB7CiAgICAgICAgcmV0dXJuIGFkZFNwaW5lUmVmZXJlbmNlKG5ldyBTcGluZVJlZmVyZW5jZShyZXNvdXJjZSkpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIG51bWJlciBvZiBlbGVtZW50cyBpbiB0aGUgc3BpbmUuCiAgICAgKgogICAgICogQHJldHVybiBUaGUgbnVtYmVyIG9mIGVsZW1lbnRzIGluIHRoZSBzcGluZS4KICAgICAqLwogICAgcHVibGljIGludCBzaXplKCkgewogICAgICAgIHJldHVybiBzcGluZVJlZmVyZW5jZXMuc2l6ZSgpOwogICAgfQoKICAgIC8qKgogICAgICogQXMgcGVyIHRoZSBlcHViIGZpbGUgZm9ybWF0IHRoZSBzcGluZSBvZmZpY2lhbGx5IG1haW50YWlucyBhIHJlZmVyZW5jZSB0byB0aGUgVGFibGUgb2YgQ29udGVudHMuCiAgICAgKiBUaGUgZXB1YndyaXRlciB3aWxsIGxvb2sgZm9yIGl0IGhlcmUgZmlyc3QsIGZvbGxvd2VkIGJ5IHNvbWUgY2xldmVyIHRyaWNrcyB0byBmaW5kIGl0IGVsc2V3aGVyZSBpZiBub3QgZm91bmQuCiAgICAgKiBQdXQgaXQgaGVyZSB0byBiZSBzdXJlIG9mIHRoZSBleHBlY3RlZCBiZWhhdmlvdXJzLgogICAgICoKICAgICAqIEBwYXJhbSB0b2NSZXNvdXJjZSB0b2NSZXNvdXJjZQogICAgICovCiAgICBwdWJsaWMgdm9pZCBzZXRUb2NSZXNvdXJjZShSZXNvdXJjZSB0b2NSZXNvdXJjZSkgewogICAgICAgIHRoaXMudG9jUmVzb3VyY2UgPSB0b2NSZXNvdXJjZTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSByZXNvdXJjZSBjb250YWluaW5nIHRoZSBYTUwgZm9yIHRoZSB0YWJsZU9mQ29udGVudHMuCiAgICAgKiBXaGVuIHNhdmluZyBhbiBlcHViIGZpbGUgdGhpcyByZXNvdXJjZSBuZWVkcyB0byBiZSBpbiB0aGlzIHBsYWNlLgogICAgICoKICAgICAqIEByZXR1cm4gVGhlIHJlc291cmNlIGNvbnRhaW5pbmcgdGhlIFhNTCBmb3IgdGhlIHRhYmxlT2ZDb250ZW50cy4KICAgICAqLwogICAgcHVibGljIFJlc291cmNlIGdldFRvY1Jlc291cmNlKCkgewogICAgICAgIHJldHVybiB0b2NSZXNvdXJjZTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBwb3NpdGlvbiB3aXRoaW4gdGhlIHNwaW5lIG9mIHRoZSBnaXZlbiByZXNvdXJjZS4KICAgICAqCiAgICAgKiBAcGFyYW0gY3VycmVudFJlc291cmNlIGN1cnJlbnRSZXNvdXJjZQogICAgICogQHJldHVybiBzb21ldGhpbmcgJmx0OyAwIGlmIG5vdCBmb3VuZC4KICAgICAqLwogICAgcHVibGljIGludCBnZXRSZXNvdXJjZUluZGV4KFJlc291cmNlIGN1cnJlbnRSZXNvdXJjZSkgewogICAgICAgIGlmIChjdXJyZW50UmVzb3VyY2UgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gLTE7CiAgICAgICAgfQogICAgICAgIHJldHVybiBnZXRSZXNvdXJjZUluZGV4KGN1cnJlbnRSZXNvdXJjZS5nZXRIcmVmKCkpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIGZpcnN0IHBvc2l0aW9uIHdpdGhpbiB0aGUgc3BpbmUgb2YgYSByZXNvdXJjZSB3aXRoIHRoZSBnaXZlbiBocmVmLgogICAgICoKICAgICAqIEByZXR1cm4gc29tZXRoaW5nICZsdDsgMCBpZiBub3QgZm91bmQuCiAgICAgKi8KICAgIHB1YmxpYyBpbnQgZ2V0UmVzb3VyY2VJbmRleChTdHJpbmcgcmVzb3VyY2VIcmVmKSB7CiAgICAgICAgaW50IHJlc3VsdCA9IC0xOwogICAgICAgIGlmIChTdHJpbmdVdGlsLmlzQmxhbmsocmVzb3VyY2VIcmVmKSkgewogICAgICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgICAgIH0KICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHNwaW5lUmVmZXJlbmNlcy5zaXplKCk7IGkrKykgewogICAgICAgICAgICBpZiAocmVzb3VyY2VIcmVmLmVxdWFscyhzcGluZVJlZmVyZW5jZXMuZ2V0KGkpLmdldFJlc291cmNlKCkuZ2V0SHJlZigpKSkgewogICAgICAgICAgICAgICAgcmVzdWx0ID0gaTsKICAgICAgICAgICAgICAgIGJyZWFrOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQ7CiAgICB9CgogICAgLyoqCiAgICAgKiBXaGV0aGVyIHRoZSBzcGluZSBoYXMgYW55IHJlZmVyZW5jZXMKICAgICAqCiAgICAgKiBAcmV0dXJuIFdoZXRoZXIgdGhlIHNwaW5lIGhhcyBhbnkgcmVmZXJlbmNlcwogICAgICovCiAgICBwdWJsaWMgYm9vbGVhbiBpc0VtcHR5KCkgewogICAgICAgIHJldHVybiBzcGluZVJlZmVyZW5jZXMuaXNFbXB0eSgpOwogICAgfQp9Cg==
+package me.ag2s.epublib.domain;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.List;
+
+import me.ag2s.epublib.util.StringUtil;
+
+/**
+ * The spine sections are the sections of the book in the order in which the book should be read.
+ * <p>
+ * This contrasts with the Table of Contents sections which is an index into the Book's sections.
+ *
+ * @author paul
+ * @see TableOfContents
+ */
+public class Spine implements Serializable {
+
+    private static final long serialVersionUID = 3878483958947357246L;
+    private Resource tocResource;
+    private List<SpineReference> spineReferences;
+
+    public Spine() {
+        this(new ArrayList<>());
+    }
+
+    /**
+     * Creates a spine out of all the resources in the table of contents.
+     *
+     * @param tableOfContents tableOfContents
+     */
+    public Spine(TableOfContents tableOfContents) {
+        this.spineReferences = createSpineReferences(
+                tableOfContents.getAllUniqueResources());
+    }
+
+    public Spine(List<SpineReference> spineReferences) {
+        this.spineReferences = spineReferences;
+    }
+
+    public static List<SpineReference> createSpineReferences(
+            Collection<Resource> resources) {
+        List<SpineReference> result = new ArrayList<>(
+                resources.size());
+        for (Resource resource : resources) {
+            result.add(new SpineReference(resource));
+        }
+        return result;
+    }
+
+    public List<SpineReference> getSpineReferences() {
+        return spineReferences;
+    }
+
+    public void setSpineReferences(List<SpineReference> spineReferences) {
+        this.spineReferences = spineReferences;
+    }
+
+    /**
+     * Gets the resource at the given index.
+     * Null if not found.
+     *
+     * @param index index
+     * @return the resource at the given index.
+     */
+    public Resource getResource(int index) {
+        if (index < 0 || index >= spineReferences.size()) {
+            return null;
+        }
+        return spineReferences.get(index).getResource();
+    }
+
+    /**
+     * Finds the first resource that has the given resourceId.
+     * <p>
+     * Null if not found.
+     *
+     * @param resourceId resourceId
+     * @return the first resource that has the given resourceId.
+     */
+    public int findFirstResourceById(String resourceId) {
+        if (StringUtil.isBlank(resourceId)) {
+            return -1;
+        }
+
+        for (int i = 0; i < spineReferences.size(); i++) {
+            SpineReference spineReference = spineReferences.get(i);
+            if (resourceId.equals(spineReference.getResourceId())) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    /**
+     * Adds the given spineReference to the spine references and returns it.
+     *
+     * @param spineReference spineReference
+     * @return the given spineReference
+     */
+    public SpineReference addSpineReference(SpineReference spineReference) {
+        if (spineReferences == null) {
+            this.spineReferences = new ArrayList<>();
+        }
+        spineReferences.add(spineReference);
+        return spineReference;
+    }
+
+    /**
+     * Adds the given resource to the spine references and returns it.
+     *
+     * @return the given spineReference
+     */
+    @SuppressWarnings("unused")
+    public SpineReference addResource(Resource resource) {
+        return addSpineReference(new SpineReference(resource));
+    }
+
+    /**
+     * The number of elements in the spine.
+     *
+     * @return The number of elements in the spine.
+     */
+    public int size() {
+        return spineReferences.size();
+    }
+
+    /**
+     * As per the epub file format the spine officially maintains a reference to the Table of Contents.
+     * The epubwriter will look for it here first, followed by some clever tricks to find it elsewhere if not found.
+     * Put it here to be sure of the expected behaviours.
+     *
+     * @param tocResource tocResource
+     */
+    public void setTocResource(Resource tocResource) {
+        this.tocResource = tocResource;
+    }
+
+    /**
+     * The resource containing the XML for the tableOfContents.
+     * When saving an epub file this resource needs to be in this place.
+     *
+     * @return The resource containing the XML for the tableOfContents.
+     */
+    public Resource getTocResource() {
+        return tocResource;
+    }
+
+    /**
+     * The position within the spine of the given resource.
+     *
+     * @param currentResource currentResource
+     * @return something &lt; 0 if not found.
+     */
+    public int getResourceIndex(Resource currentResource) {
+        if (currentResource == null) {
+            return -1;
+        }
+        return getResourceIndex(currentResource.getHref());
+    }
+
+    /**
+     * The first position within the spine of a resource with the given href.
+     *
+     * @return something &lt; 0 if not found.
+     */
+    public int getResourceIndex(String resourceHref) {
+        int result = -1;
+        if (StringUtil.isBlank(resourceHref)) {
+            return result;
+        }
+        for (int i = 0; i < spineReferences.size(); i++) {
+            if (resourceHref.equals(spineReferences.get(i).getResource().getHref())) {
+                result = i;
+                break;
+            }
+        }
+        return result;
+    }
+
+    /**
+     * Whether the spine has any references
+     *
+     * @return Whether the spine has any references
+     */
+    public boolean isEmpty() {
+        return spineReferences.isEmpty();
+    }
+}

@@ -1,1 +1,25 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ3N5VmlkZW8KCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC52aWV3LkxheW91dEluZmxhdGVyCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZC53aWRnZXQuQXJyYXlBZGFwdGVyCmltcG9ydCBhbmRyb2lkLndpZGdldC5UZXh0VmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCgpjbGFzcyBTd2l0Y2hWaWRlb0FkYXB0ZXI8VD4oCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgcHJpdmF0ZSB2YWwgZGF0YUxpc3Q6IExpc3Q8VD4sCiAgICBwcml2YXRlIHZhbCB0aXRsZVByb3ZpZGVyOiAoVCkgLT4gU3RyaW5nID0geyBpdC50b1N0cmluZygpIH0KKSA6IEFycmF5QWRhcHRlcjxUPihjb250ZXh0LCAwLCBkYXRhTGlzdCkgewoKICAgIG92ZXJyaWRlIGZ1biBnZXRWaWV3KHBvc2l0aW9uOiBJbnQsIGNvbnZlcnRWaWV3OiBWaWV3PywgcGFyZW50OiBWaWV3R3JvdXApOiBWaWV3IHsKICAgICAgICB2YWwgdmlldyA9IGNvbnZlcnRWaWV3ID86IExheW91dEluZmxhdGVyLmZyb20oY29udGV4dCkKICAgICAgICAgICAgLmluZmxhdGUoUi5sYXlvdXQuc3dpdGNoX3ZpZGVvX2RpYWxvZ19pdGVtLCBwYXJlbnQsIGZhbHNlKQogICAgICAgIHZhbCB0ZXh0VmlldyA9IHZpZXcuZmluZFZpZXdCeUlkPFRleHRWaWV3PihSLmlkLnRleHQxKQogICAgICAgIHZhbCBpdGVtID0gZGF0YUxpc3RbcG9zaXRpb25dCiAgICAgICAgdGV4dFZpZXcudGV4dCA9IHRpdGxlUHJvdmlkZXIoaXRlbSkKICAgICAgICByZXR1cm4gdmlldwogICAgfQp9
+package io.legado.app.help.gsyVideo
+
+import android.content.Context
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import android.widget.ArrayAdapter
+import android.widget.TextView
+import io.legado.app.R
+
+class SwitchVideoAdapter<T>(
+    context: Context,
+    private val dataList: List<T>,
+    private val titleProvider: (T) -> String = { it.toString() }
+) : ArrayAdapter<T>(context, 0, dataList) {
+
+    override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
+        val view = convertView ?: LayoutInflater.from(context)
+            .inflate(R.layout.switch_video_dialog_item, parent, false)
+        val textView = view.findViewById<TextView>(R.id.text1)
+        val item = dataList[position]
+        textView.text = titleProvider(item)
+        return view
+    }
+}

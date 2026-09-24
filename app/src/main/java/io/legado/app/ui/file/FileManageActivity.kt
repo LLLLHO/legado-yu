@@ -1,1 +1,148 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmZpbGUKCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkuYWRkQ2FsbGJhY2sKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnZpZXdNb2RlbHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Db21wb3NlVmlldwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5WaWV3Q29tcG9zaXRpb25TdHJhdGVneQppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LkZpbGVQcm92aWRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBDb25zdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5BY3Rpdml0eUZpbGVNYW5hZ2VCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLm9wZW5GaWxlVXJpCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNob3dEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkNvbXBvc2VDb25maXJtRGlhbG9nCmltcG9ydCBqYXZhLmlvLkZpbGUKCmNsYXNzIEZpbGVNYW5hZ2VBY3Rpdml0eSA6IGlvLmxlZ2Fkby5hcHAuYmFzZS5WTUJhc2VBY3Rpdml0eTxBY3Rpdml0eUZpbGVNYW5hZ2VCaW5kaW5nLCBGaWxlTWFuYWdlVmlld01vZGVsPigpIHsKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgRVhUUkFfUk9PVF9QQVRIID0gInJvb3RQYXRoIgogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9USVRMRSA9ICJ0aXRsZSIKICAgIH0KCiAgICBvdmVycmlkZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhBY3Rpdml0eUZpbGVNYW5hZ2VCaW5kaW5nOjppbmZsYXRlKQogICAgb3ZlcnJpZGUgdmFsIHZpZXdNb2RlbCBieSB2aWV3TW9kZWxzPEZpbGVNYW5hZ2VWaWV3TW9kZWw+KCkKICAgIHByaXZhdGUgdmFsIGRpclBhcmVudCA9ICIuLiIKICAgIHByaXZhdGUgdmFsIHBhZ2VUaXRsZSBieSBsYXp5IHsKICAgICAgICBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoRVhUUkFfVElUTEUpLm9yRW1wdHkoKS5pZkJsYW5rIHsgZ2V0U3RyaW5nKGlvLmxlZ2Fkby5hcHAuUi5zdHJpbmcuZmlsZV9tYW5hZ2UpIH0KICAgIH0KCiAgICBwcml2YXRlIHZhbCBmaWxlc1N0YXRlID0gbXV0YWJsZVN0YXRlT2Y8TGlzdDxGaWxlPj4oZW1wdHlMaXN0KCkpCiAgICBwcml2YXRlIHZhbCBzdWJEb2NzU3RhdGUgPSBtdXRhYmxlU3RhdGVPZjxMaXN0PEZpbGU+PihlbXB0eUxpc3QoKSkKICAgIHByaXZhdGUgdmFsIHNlYXJjaFF1ZXJ5U3RhdGUgPSBtdXRhYmxlU3RhdGVPZigiIikKCiAgICBvdmVycmlkZSBmdW4gb25BY3Rpdml0eUNyZWF0ZWQoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgaW50ZW50LmdldFN0cmluZ0V4dHJhKEVYVFJBX1JPT1RfUEFUSCkKICAgICAgICAgICAgPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICA/LmxldCB7IEZpbGUoaXQpIH0KICAgICAgICAgICAgPy5hcHBseSB7IG1rZGlycygpIH0KICAgICAgICAgICAgPy5sZXQodmlld01vZGVsOjpzZXRSb290KQogICAgICAgIGluaXRDb21wb3NlQ29udGVudCgpCiAgICAgICAgb25CYWNrUHJlc3NlZERpc3BhdGNoZXIuYWRkQ2FsbGJhY2sodGhpcykgewogICAgICAgICAgICBoYW5kbGVCYWNrKCkKICAgICAgICB9CiAgICAgICAgdmlld01vZGVsLnVwRmlsZXModmlld01vZGVsLnJvb3REb2MpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdENvbXBvc2VDb250ZW50KCkgewogICAgICAgIHZhbCBjb250YWluZXIgPSBiaW5kaW5nLmNvbnRhaW5lcgogICAgICAgIGNvbnRhaW5lci5yZW1vdmVBbGxWaWV3cygpCiAgICAgICAgdmFsIGN2ID0gQ29tcG9zZVZpZXcodGhpcykuYXBwbHkgewogICAgICAgICAgICBzZXRWaWV3Q29tcG9zaXRpb25TdHJhdGVneShWaWV3Q29tcG9zaXRpb25TdHJhdGVneS5EaXNwb3NlT25WaWV3VHJlZUxpZmVjeWNsZURlc3Ryb3llZCkKICAgICAgICAgICAgbGF5b3V0UGFyYW1zID0gVmlld0dyb3VwLkxheW91dFBhcmFtcygKICAgICAgICAgICAgICAgIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5ULAogICAgICAgICAgICAgICAgVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQKICAgICAgICAgICAgKQogICAgICAgICAgICBzZXRDb250ZW50IHsKICAgICAgICAgICAgICAgIEZpbGVNYW5hZ2VTY3JlZW4oCiAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBwYWdlVGl0bGUsCiAgICAgICAgICAgICAgICAgICAgY3VycmVudEZpbGVzID0gZmlsZXNTdGF0ZS52YWx1ZSwKICAgICAgICAgICAgICAgICAgICBzdWJEb2NzID0gc3ViRG9jc1N0YXRlLnZhbHVlLAogICAgICAgICAgICAgICAgICAgIHNlYXJjaFF1ZXJ5ID0gc2VhcmNoUXVlcnlTdGF0ZS52YWx1ZSwKICAgICAgICAgICAgICAgICAgICBvblNlYXJjaFF1ZXJ5Q2hhbmdlID0geyBzZWFyY2hRdWVyeVN0YXRlLnZhbHVlID0gaXQgfSwKICAgICAgICAgICAgICAgICAgICBvbkZpbGVDbGljayA9IDo6b25GaWxlQ2xpY2ssCiAgICAgICAgICAgICAgICAgICAgb25GaWxlTG9uZ0NsaWNrID0gOjpvbkZpbGVMb25nQ2xpY2ssCiAgICAgICAgICAgICAgICAgICAgb25CcmVhZGNydW1iQ2xpY2sgPSA6Om9uQnJlYWRjcnVtYkNsaWNrLAogICAgICAgICAgICAgICAgICAgIG9uUm9vdEJyZWFkY3J1bWJDbGljayA9IDo6b25Sb290QnJlYWRjcnVtYkNsaWNrLAogICAgICAgICAgICAgICAgICAgIG9uQmFja0NsaWNrID0geyBmaW5pc2goKSB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgY29udGFpbmVyLmFkZFZpZXcoY3YpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaGFuZGxlQmFjaygpIHsKICAgICAgICBpZiAodmlld01vZGVsLmxhc3REaXIgIT0gdmlld01vZGVsLnJvb3REb2MpIHsKICAgICAgICAgICAgZ290b0xhc3REaXIoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGZpbmlzaCgpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIG9uRmlsZUNsaWNrKGZpbGU6IEZpbGUpIHsKICAgICAgICBpZiAoZmlsZS5uYW1lID09IGRpclBhcmVudCkgewogICAgICAgICAgICBnb3RvTGFzdERpcigpCiAgICAgICAgfSBlbHNlIGlmIChmaWxlLmlzRGlyZWN0b3J5ICYmICFmaWxlLmlzSGlkZGVuV29ya3NwYWNlQmFja3VwRGlyKCkpIHsKICAgICAgICAgICAgdmlld01vZGVsLnN1YkRvY3MuYWRkKGZpbGUpCiAgICAgICAgICAgIHN1YkRvY3NTdGF0ZS52YWx1ZSA9IHZpZXdNb2RlbC5zdWJEb2NzLnRvTGlzdCgpCiAgICAgICAgICAgIHZpZXdNb2RlbC51cEZpbGVzKGZpbGUpCiAgICAgICAgfSBlbHNlIGlmIChmaWxlLmlzRGlyZWN0b3J5KSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIG9wZW5GaWxlVXJpKAogICAgICAgICAgICAgICAgRmlsZVByb3ZpZGVyLmdldFVyaUZvckZpbGUoCiAgICAgICAgICAgICAgICAgICAgdGhpcywKICAgICAgICAgICAgICAgICAgICBBcHBDb25zdC5hdXRob3JpdHksCiAgICAgICAgICAgICAgICAgICAgZmlsZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIG9uRmlsZUxvbmdDbGljayhmaWxlOiBGaWxlKSB7CiAgICAgICAgaWYgKGZpbGUubmFtZSA9PSBkaXJQYXJlbnQpIHJldHVybgogICAgICAgIHNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICAgICAgQ29tcG9zZUNvbmZpcm1EaWFsb2cuY3JlYXRlKAogICAgICAgICAgICAgICAgdGl0bGUgPSBmaWxlLm5hbWUsCiAgICAgICAgICAgICAgICBtZXNzYWdlID0gZmlsZS5hYnNvbHV0ZVBhdGgsCiAgICAgICAgICAgICAgICBwb3NpdGl2ZVRleHQgPSBnZXRTdHJpbmcoaW8ubGVnYWRvLmFwcC5SLnN0cmluZy5kZWxldGUpLAogICAgICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gZ2V0U3RyaW5nKGlvLmxlZ2Fkby5hcHAuUi5zdHJpbmcuY2FuY2VsKSwKICAgICAgICAgICAgICAgIGRhbmdlclBvc2l0aXZlID0gdHJ1ZSwKICAgICAgICAgICAgICAgIG9uUG9zaXRpdmUgPSB7IHZpZXdNb2RlbC5kZWxGaWxlKGZpbGUpIH0KICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBvbkJyZWFkY3J1bWJDbGljayhpbmRleDogSW50KSB7CiAgICAgICAgdmlld01vZGVsLnN1YkRvY3MgPSB2aWV3TW9kZWwuc3ViRG9jcy5zdWJMaXN0KDAsIGluZGV4ICsgMSkudG9NdXRhYmxlTGlzdCgpCiAgICAgICAgc3ViRG9jc1N0YXRlLnZhbHVlID0gdmlld01vZGVsLnN1YkRvY3MudG9MaXN0KCkKICAgICAgICB2aWV3TW9kZWwudXBGaWxlcyh2aWV3TW9kZWwuc3ViRG9jcy5sYXN0T3JOdWxsKCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb25Sb290QnJlYWRjcnVtYkNsaWNrKCkgewogICAgICAgIHZpZXdNb2RlbC5zdWJEb2NzLmNsZWFyKCkKICAgICAgICBzdWJEb2NzU3RhdGUudmFsdWUgPSBlbXB0eUxpc3QoKQogICAgICAgIHZpZXdNb2RlbC51cEZpbGVzKHZpZXdNb2RlbC5yb290RG9jKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdvdG9MYXN0RGlyKCkgewogICAgICAgIHZpZXdNb2RlbC5zdWJEb2NzLnJlbW92ZUxhc3RPck51bGwoKQogICAgICAgIHN1YkRvY3NTdGF0ZS52YWx1ZSA9IHZpZXdNb2RlbC5zdWJEb2NzLnRvTGlzdCgpCiAgICAgICAgdmlld01vZGVsLnVwRmlsZXModmlld01vZGVsLmxhc3REaXIpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9ic2VydmVMaXZlQnVzKCkgewogICAgICAgIHZpZXdNb2RlbC5maWxlc0xpdmVEYXRhLm9ic2VydmUodGhpcykgewogICAgICAgICAgICBmaWxlc1N0YXRlLnZhbHVlID0gaXQKICAgICAgICAgICAgc3ViRG9jc1N0YXRlLnZhbHVlID0gdmlld01vZGVsLnN1YkRvY3MudG9MaXN0KCkKICAgICAgICB9CiAgICB9Cgp9Cgpwcml2YXRlIGZ1biBGaWxlLmlzSGlkZGVuV29ya3NwYWNlQmFja3VwRGlyKCk6IEJvb2xlYW4gewogICAgcmV0dXJuIG5hbWUubG93ZXJjYXNlKCkgaW4gc2V0T2YoIi5iYWNrdXAiLCAiLmJhY2t1cHMiKQp9Cg==
+package io.legado.app.ui.file
+
+import android.os.Bundle
+import android.view.ViewGroup
+import androidx.activity.addCallback
+import androidx.activity.viewModels
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.core.content.FileProvider
+import io.legado.app.constant.AppConst
+import io.legado.app.databinding.ActivityFileManageBinding
+import io.legado.app.utils.openFileUri
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import io.legado.app.ui.widget.compose.ComposeConfirmDialog
+import java.io.File
+
+class FileManageActivity : io.legado.app.base.VMBaseActivity<ActivityFileManageBinding, FileManageViewModel>() {
+
+    companion object {
+        const val EXTRA_ROOT_PATH = "rootPath"
+        const val EXTRA_TITLE = "title"
+    }
+
+    override val binding by viewBinding(ActivityFileManageBinding::inflate)
+    override val viewModel by viewModels<FileManageViewModel>()
+    private val dirParent = ".."
+    private val pageTitle by lazy {
+        intent.getStringExtra(EXTRA_TITLE).orEmpty().ifBlank { getString(io.legado.app.R.string.file_manage) }
+    }
+
+    private val filesState = mutableStateOf<List<File>>(emptyList())
+    private val subDocsState = mutableStateOf<List<File>>(emptyList())
+    private val searchQueryState = mutableStateOf("")
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        intent.getStringExtra(EXTRA_ROOT_PATH)
+            ?.takeIf { it.isNotBlank() }
+            ?.let { File(it) }
+            ?.apply { mkdirs() }
+            ?.let(viewModel::setRoot)
+        initComposeContent()
+        onBackPressedDispatcher.addCallback(this) {
+            handleBack()
+        }
+        viewModel.upFiles(viewModel.rootDoc)
+    }
+
+    private fun initComposeContent() {
+        val container = binding.container
+        container.removeAllViews()
+        val cv = ComposeView(this).apply {
+            setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+            layoutParams = ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.MATCH_PARENT
+            )
+            setContent {
+                FileManageScreen(
+                    title = pageTitle,
+                    currentFiles = filesState.value,
+                    subDocs = subDocsState.value,
+                    searchQuery = searchQueryState.value,
+                    onSearchQueryChange = { searchQueryState.value = it },
+                    onFileClick = ::onFileClick,
+                    onFileLongClick = ::onFileLongClick,
+                    onBreadcrumbClick = ::onBreadcrumbClick,
+                    onRootBreadcrumbClick = ::onRootBreadcrumbClick,
+                    onBackClick = { finish() }
+                )
+            }
+        }
+        container.addView(cv)
+    }
+
+    private fun handleBack() {
+        if (viewModel.lastDir != viewModel.rootDoc) {
+            gotoLastDir()
+        } else {
+            finish()
+        }
+    }
+
+    private fun onFileClick(file: File) {
+        if (file.name == dirParent) {
+            gotoLastDir()
+        } else if (file.isDirectory && !file.isHiddenWorkspaceBackupDir()) {
+            viewModel.subDocs.add(file)
+            subDocsState.value = viewModel.subDocs.toList()
+            viewModel.upFiles(file)
+        } else if (file.isDirectory) {
+            return
+        } else {
+            openFileUri(
+                FileProvider.getUriForFile(
+                    this,
+                    AppConst.authority,
+                    file
+                )
+            )
+        }
+    }
+
+    private fun onFileLongClick(file: File) {
+        if (file.name == dirParent) return
+        showDialogFragment(
+            ComposeConfirmDialog.create(
+                title = file.name,
+                message = file.absolutePath,
+                positiveText = getString(io.legado.app.R.string.delete),
+                negativeText = getString(io.legado.app.R.string.cancel),
+                dangerPositive = true,
+                onPositive = { viewModel.delFile(file) }
+            )
+        )
+    }
+
+    private fun onBreadcrumbClick(index: Int) {
+        viewModel.subDocs = viewModel.subDocs.subList(0, index + 1).toMutableList()
+        subDocsState.value = viewModel.subDocs.toList()
+        viewModel.upFiles(viewModel.subDocs.lastOrNull())
+    }
+
+    private fun onRootBreadcrumbClick() {
+        viewModel.subDocs.clear()
+        subDocsState.value = emptyList()
+        viewModel.upFiles(viewModel.rootDoc)
+    }
+
+    private fun gotoLastDir() {
+        viewModel.subDocs.removeLastOrNull()
+        subDocsState.value = viewModel.subDocs.toList()
+        viewModel.upFiles(viewModel.lastDir)
+    }
+
+    override fun observeLiveBus() {
+        viewModel.filesLiveData.observe(this) {
+            filesState.value = it
+            subDocsState.value = viewModel.subDocs.toList()
+        }
+    }
+
+}
+
+private fun File.isHiddenWorkspaceBackupDir(): Boolean {
+    return name.lowercase() in setOf(".backup", ".backups")
+}

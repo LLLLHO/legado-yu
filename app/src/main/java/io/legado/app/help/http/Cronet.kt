@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cAoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLmNyb25ldC5Dcm9uZXRJbnRlcmNlcHRvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuY3JvbmV0LkNyb25ldExvYWRlcgppbXBvcnQgb2todHRwMy5JbnRlcmNlcHRvcgoKb2JqZWN0IENyb25ldCB7CgogICAgdmFsIGxvYWRlcjogTG9hZGVySW50ZXJmYWNlPyBieSBsYXp5IHsKICAgICAgICBDcm9uZXRMb2FkZXIKICAgIH0KCiAgICBmdW4gcHJlRG93bmxvYWQoKSB7CiAgICAgICAgbG9hZGVyPy5wcmVEb3dubG9hZCgpCiAgICB9CgogICAgdmFsIGludGVyY2VwdG9yOiBJbnRlcmNlcHRvcj8gYnkgbGF6eSB7CiAgICAgICAgQ3JvbmV0SW50ZXJjZXB0b3IoY29va2llSmFyKQogICAgfQoKICAgIGludGVyZmFjZSBMb2FkZXJJbnRlcmZhY2UgewoKICAgICAgICBmdW4gaW5zdGFsbCgpOiBCb29sZWFuCgogICAgICAgIGZ1biBwcmVEb3dubG9hZCgpCgogICAgfQoKfQ==
+package io.legado.app.help.http
+
+import io.legado.app.lib.cronet.CronetInterceptor
+import io.legado.app.lib.cronet.CronetLoader
+import okhttp3.Interceptor
+
+object Cronet {
+
+    val loader: LoaderInterface? by lazy {
+        CronetLoader
+    }
+
+    fun preDownload() {
+        loader?.preDownload()
+    }
+
+    val interceptor: Interceptor? by lazy {
+        CronetInterceptor(cookieJar)
+    }
+
+    interface LoaderInterface {
+
+        fun install(): Boolean
+
+        fun preDownload()
+
+    }
+
+}

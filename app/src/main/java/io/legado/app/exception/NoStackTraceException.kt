@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbgoKLyoqCiAqIOS4jeiusOW9lemUmeivr+WghuagiOeahOaKpemUmQogKi8Kb3BlbiBjbGFzcyBOb1N0YWNrVHJhY2VFeGNlcHRpb24obXNnOiBTdHJpbmcpIDogRXhjZXB0aW9uKG1zZykgewoKICAgIG92ZXJyaWRlIGZ1biBmaWxsSW5TdGFja1RyYWNlKCk6IFRocm93YWJsZSB7CiAgICAgICAgc3RhY2tUcmFjZSA9IGVtcHR5U3RhY2tUcmFjZQogICAgICAgIHJldHVybiB0aGlzCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSB2YWwgZW1wdHlTdGFja1RyYWNlID0gZW1wdHlBcnJheTxTdGFja1RyYWNlRWxlbWVudD4oKQogICAgfQoKfQ==
+package io.legado.app.exception
+
+/**
+ * 不记录错误堆栈的报错
+ */
+open class NoStackTraceException(msg: String) : Exception(msg) {
+
+    override fun fillInStackTrace(): Throwable {
+        stackTrace = emptyStackTrace
+        return this
+    }
+
+    companion object {
+        private val emptyStackTrace = emptyArray<StackTraceElement>()
+    }
+
+}

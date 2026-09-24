@@ -1,1 +1,44 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBqYXZhLm5ldC5VUkwKaW1wb3J0IGphdmEubmV0LlVSTERlY29kZXIKCkBLZWVwCkBTdXBwcmVzcygiTWVtYmVyVmlzaWJpbGl0eUNhbkJlUHJpdmF0ZSIpCmNsYXNzIEpzVVJMKHVybDogU3RyaW5nLCBiYXNlVXJsOiBTdHJpbmc/ID0gbnVsbCkgewoKICAgIHZhbCBzZWFyY2hQYXJhbXM6IE1hcDxTdHJpbmcsIFN0cmluZz4/CiAgICB2YWwgaG9zdDogU3RyaW5nCiAgICB2YWwgb3JpZ2luOiBTdHJpbmcKICAgIHZhbCBwYXRobmFtZTogU3RyaW5nCgogICAgaW5pdCB7CiAgICAgICAgdmFsIG1VcmwgPSBpZiAoIWJhc2VVcmwuaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgIHZhbCBiYXNlID0gVVJMKGJhc2VVcmwpCiAgICAgICAgICAgIFVSTChiYXNlLCB1cmwpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgVVJMKHVybCkKICAgICAgICB9CiAgICAgICAgaG9zdCA9IG1VcmwuaG9zdAogICAgICAgIG9yaWdpbiA9IGlmIChtVXJsLnBvcnQgPiAwKSB7CiAgICAgICAgICAgICIke21VcmwucHJvdG9jb2x9Oi8vJGhvc3Q6JHttVXJsLnBvcnR9IgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICIke21VcmwucHJvdG9jb2x9Oi8vJGhvc3QiCiAgICAgICAgfQogICAgICAgIHBhdGhuYW1lID0gbVVybC5wYXRoCiAgICAgICAgdmFsIHF1ZXJ5ID0gbVVybC5xdWVyeQogICAgICAgIHNlYXJjaFBhcmFtcyA9IHF1ZXJ5Py5sZXQgeyBfIC0+CiAgICAgICAgICAgIHZhbCBtYXAgPSBoYXNoTWFwT2Y8U3RyaW5nLCBTdHJpbmc+KCkKICAgICAgICAgICAgcXVlcnkuc3BsaXQoIiYiKS5mb3JFYWNoIHsKICAgICAgICAgICAgICAgIHZhbCB4ID0gaXQuc3BsaXQoIj0iLCBsaW1pdCA9IDIpCiAgICAgICAgICAgICAgICBpZiAoeC5zaXplID09IDIpIHsKICAgICAgICAgICAgICAgICAgICBtYXBbeFswXV0gPSBVUkxEZWNvZGVyLmRlY29kZSh4WzFdLCAidXRmLTgiKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIG1hcAogICAgICAgIH0KICAgIH0KCgp9
+package io.legado.app.utils
+
+import androidx.annotation.Keep
+import java.net.URL
+import java.net.URLDecoder
+
+@Keep
+@Suppress("MemberVisibilityCanBePrivate")
+class JsURL(url: String, baseUrl: String? = null) {
+
+    val searchParams: Map<String, String>?
+    val host: String
+    val origin: String
+    val pathname: String
+
+    init {
+        val mUrl = if (!baseUrl.isNullOrEmpty()) {
+            val base = URL(baseUrl)
+            URL(base, url)
+        } else {
+            URL(url)
+        }
+        host = mUrl.host
+        origin = if (mUrl.port > 0) {
+            "${mUrl.protocol}://$host:${mUrl.port}"
+        } else {
+            "${mUrl.protocol}://$host"
+        }
+        pathname = mUrl.path
+        val query = mUrl.query
+        searchParams = query?.let { _ ->
+            val map = hashMapOf<String, String>()
+            query.split("&").forEach {
+                val x = it.split("=", limit = 2)
+                if (x.size == 2) {
+                    map[x[0]] = URLDecoder.decode(x[1], "utf-8")
+                }
+            }
+            map
+        }
+    }
+
+
+}

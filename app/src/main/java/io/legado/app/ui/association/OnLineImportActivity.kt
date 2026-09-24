@@ -1,1 +1,394 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudGV4dC5mb3JtYXQuRm9ybWF0dGVyCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS52aWV3TW9kZWxzCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUubGlmZWN5Y2xlU2NvcGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLlZNQmFzZUFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuQWN0aXZpdHlUcmFuc2x1Y2VuY2VCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkJ1YmJsZVBhY2thZ2VNYW5hZ2VyCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlJlYWRCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmF1dG9UYXNrLkltcG9ydEF1dG9UYXNrRGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnNob3dDb21wb3NlQ29uZmlybURpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zaG93RGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlld2JpbmRpbmdkZWxlZ2F0ZS52aWV3QmluZGluZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVN0YXJ0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMuSU8KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAoKLyoqCiAqIOe9kee7nOS4gOmUruWvvOWFpQogKiDmoLzlvI86IGxlZ2FkbzovL2ltcG9ydC97cGF0aH0/c3JjPXt1cmx9CiAqLwpjbGFzcyBPbkxpbmVJbXBvcnRBY3Rpdml0eSA6CiAgICBWTUJhc2VBY3Rpdml0eTxBY3Rpdml0eVRyYW5zbHVjZW5jZUJpbmRpbmcsIE9uTGluZUltcG9ydFZpZXdNb2RlbD4oKSwKICAgIFBhcmFncmFwaFJ1bGVPbmxpbmVJbXBvcnREaWFsb2cuQ2FsbGJhY2sgewoKICAgIG92ZXJyaWRlIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKEFjdGl2aXR5VHJhbnNsdWNlbmNlQmluZGluZzo6aW5mbGF0ZSkKICAgIG92ZXJyaWRlIHZhbCB2aWV3TW9kZWwgYnkgdmlld01vZGVsczxPbkxpbmVJbXBvcnRWaWV3TW9kZWw+KCkKICAgIHByaXZhdGUgdmFsIG9ubGluZUltcG9ydERvd25sb2FkZXIgYnkgbGF6eSB7IE9ubGluZUltcG9ydERvd25sb2FkZXIoYXBwbGljYXRpb25Db250ZXh0KSB9CiAgICBwcml2YXRlIHZhciBwZW5kaW5nRG93bmxvYWQ6IE9ubGluZUltcG9ydERvd25sb2FkPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHBlbmRpbmdQYXJhZ3JhcGhJbnNwZWN0aW9uOiBQYXJhZ3JhcGhSdWxlSW1wb3J0SW5zcGVjdGlvbj8gPSBudWxsCgogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlDcmVhdGVkKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIHZpZXdNb2RlbC5zdWNjZXNzTGl2ZS5vYnNlcnZlKHRoaXMpIHsKICAgICAgICAgICAgd2hlbiAoaXQuZmlyc3QpIHsKICAgICAgICAgICAgICAgICJib29rU291cmNlIiAtPiBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgICAgICAgICAgICAgSW1wb3J0Qm9va1NvdXJjZURpYWxvZyhpdC5zZWNvbmQsIHRydWUpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAicnNzU291cmNlIiAtPiBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgICAgICAgICAgICAgSW1wb3J0UnNzU291cmNlRGlhbG9nKGl0LnNlY29uZCwgdHJ1ZSkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICJyZXBsYWNlUnVsZSIgLT4gc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgICAgICAgICAgICAgIEltcG9ydFJlcGxhY2VSdWxlRGlhbG9nKGl0LnNlY29uZCwgdHJ1ZSkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICJodHRwVHRzIiAtPiBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgICAgICAgICAgICAgSW1wb3J0SHR0cFR0c0RpYWxvZyhpdC5zZWNvbmQsIHRydWUpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAidGhlbWUiIC0+IHNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICAgICAgICAgICAgICBJbXBvcnRUaGVtZURpYWxvZyhpdC5zZWNvbmQsIHRydWUpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAidHh0UnVsZSIgLT4gc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgICAgICAgICAgICAgIEltcG9ydFR4dFRvY1J1bGVEaWFsb2coaXQuc2Vjb25kLCB0cnVlKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgImRpY3RSdWxlIiAtPiBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgICAgICAgICAgICAgSW1wb3J0RGljdFJ1bGVEaWFsb2coaXQuc2Vjb25kLCB0cnVlKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHZpZXdNb2RlbC5lcnJvckxpdmUub2JzZXJ2ZSh0aGlzKSB7CiAgICAgICAgICAgIGZpbmFsbHlEaWFsb2coZ2V0U3RyaW5nKFIuc3RyaW5nLmVycm9yKSwgaXQpCiAgICAgICAgfQogICAgICAgIGludGVudC5kYXRhPy5sZXQgewogICAgICAgICAgICB2YWwgdXJsID0gaXQuZ2V0UXVlcnlQYXJhbWV0ZXIoInNyYyIpCiAgICAgICAgICAgIHdoZW4gKHZhbCByb3V0ZSA9IE9ubGluZVBhY2thZ2VJbXBvcnRSb3V0ZS5wYXJzZShpdC5zY2hlbWUsIGl0Lmhvc3QsIGl0LnBhdGgsIHVybCkpIHsKICAgICAgICAgICAgICAgIGlzIE9ubGluZVBhY2thZ2VJbXBvcnRSb3V0ZS5QYXJhZ3JhcGhSdWxlIC0+IHsKICAgICAgICAgICAgICAgICAgICBkb3dubG9hZE9ubGluZVBhY2thZ2Uocm91dGUsIE9ubGluZUltcG9ydFBheWxvYWRUeXBlLlBBUkFHUkFQSF9SVUxFUykKICAgICAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBpcyBPbmxpbmVQYWNrYWdlSW1wb3J0Um91dGUuQnViYmxlIC0+IHsKICAgICAgICAgICAgICAgICAgICBkb3dubG9hZE9ubGluZVBhY2thZ2Uocm91dGUsIE9ubGluZUltcG9ydFBheWxvYWRUeXBlLkJVQkJMRV9QQUNLQUdFKQogICAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGlzIE9ubGluZVBhY2thZ2VJbXBvcnRSb3V0ZS5BdXRvVGFzayAtPiB7CiAgICAgICAgICAgICAgICAgICAgc2hvd0RpYWxvZ0ZyYWdtZW50KEltcG9ydEF1dG9UYXNrRGlhbG9nKHJvdXRlLnNvdXJjZVVybCkpCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgaXMgT25saW5lUGFja2FnZUltcG9ydFJvdXRlLkludmFsaWQgLT4gewogICAgICAgICAgICAgICAgICAgIGZpbmFsbHlEaWFsb2coZ2V0U3RyaW5nKFIuc3RyaW5nLmVycm9yKSwgcm91dGUucmVhc29uKQogICAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIE9ubGluZVBhY2thZ2VJbXBvcnRSb3V0ZS5PdGhlciAtPiBVbml0CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHVybC5pc051bGxPckVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIGZpbmlzaCgpCiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQogICAgICAgICAgICB3aGVuIChpdC5wYXRoKSB7CiAgICAgICAgICAgICAgICAiL2Jvb2tTb3VyY2UiIC0+IHNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICAgICAgICAgICAgICBJbXBvcnRCb29rU291cmNlRGlhbG9nKHVybCwgdHJ1ZSkKICAgICAgICAgICAgICAgICkKCiAgICAgICAgICAgICAgICAiL3Jzc1NvdXJjZSIgLT4gc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgICAgICAgICAgICAgIEltcG9ydFJzc1NvdXJjZURpYWxvZyh1cmwsIHRydWUpCiAgICAgICAgICAgICAgICApCgogICAgICAgICAgICAgICAgIi9yZXBsYWNlUnVsZSIgLT4gc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgICAgICAgICAgICAgIEltcG9ydFJlcGxhY2VSdWxlRGlhbG9nKHVybCwgdHJ1ZSkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICIvdGV4dFRvY1J1bGUiIC0+IHNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICAgICAgICAgICAgICBJbXBvcnRUeHRUb2NSdWxlRGlhbG9nKHVybCwgdHJ1ZSkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICIvaHR0cFRUUyIgLT4gc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgICAgICAgICAgICAgIEltcG9ydEh0dHBUdHNEaWFsb2codXJsLCB0cnVlKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgIi9kaWN0UnVsZSIgLT4gc2hvd0RpYWxvZ0ZyYWdtZW50KAogICAgICAgICAgICAgICAgICAgIEltcG9ydERpY3RSdWxlRGlhbG9nKHVybCwgdHJ1ZSkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICIvdGhlbWUiIC0+IHNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICAgICAgICAgICAgICBJbXBvcnRUaGVtZURpYWxvZyh1cmwsIHRydWUpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAiL3JlYWRDb25maWciIC0+IHZpZXdNb2RlbC5nZXRCeXRlcyh1cmwpIHsgYnl0ZXMgLT4KICAgICAgICAgICAgICAgICAgICB2aWV3TW9kZWwuaW1wb3J0UmVhZENvbmZpZyhieXRlcywgdGhpczo6ZmluYWxseURpYWxvZykKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICIvYWRkVG9Cb29rc2hlbGYiIC0+IHNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICAgICAgICAgICAgICBBZGRUb0Jvb2tzaGVsZkRpYWxvZyh1cmwsIHRydWUpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAiL2ltcG9ydG9ubGluZSIgLT4gd2hlbiAoaXQuaG9zdCkgewogICAgICAgICAgICAgICAgICAgICJib29rc291cmNlIiAtPiBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgICAgICAgICAgICAgICAgIEltcG9ydEJvb2tTb3VyY2VEaWFsb2codXJsLCB0cnVlKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAicnNzc291cmNlIiAtPiBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgICAgICAgICAgICAgICAgIEltcG9ydFJzc1NvdXJjZURpYWxvZyh1cmwsIHRydWUpCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICJyZXBsYWNlIiAtPiBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgICAgICAgICAgICAgICAgIEltcG9ydFJlcGxhY2VSdWxlRGlhbG9nKHVybCwgdHJ1ZSkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZpZXdNb2RlbC5kZXRlcm1pbmVUeXBlKHVybCwgdGhpczo6ZmluYWxseURpYWxvZykKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBlbHNlIC0+IHZpZXdNb2RlbC5kZXRlcm1pbmVUeXBlKHVybCwgdGhpczo6ZmluYWxseURpYWxvZykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkb3dubG9hZE9ubGluZVBhY2thZ2UoCiAgICAgICAgcm91dGU6IE9ubGluZVBhY2thZ2VJbXBvcnRSb3V0ZSwKICAgICAgICBwYXlsb2FkVHlwZTogT25saW5lSW1wb3J0UGF5bG9hZFR5cGUsCiAgICAgICAgYWxsb3dQcml2YXRlTmV0d29yazogQm9vbGVhbiA9IGZhbHNlCiAgICApIHsKICAgICAgICB2YWwgc291cmNlVXJsID0gd2hlbiAocm91dGUpIHsKICAgICAgICAgICAgaXMgT25saW5lUGFja2FnZUltcG9ydFJvdXRlLlBhcmFncmFwaFJ1bGUgLT4gcm91dGUuc291cmNlVXJsCiAgICAgICAgICAgIGlzIE9ubGluZVBhY2thZ2VJbXBvcnRSb3V0ZS5CdWJibGUgLT4gcm91dGUuc291cmNlVXJsCiAgICAgICAgICAgIGVsc2UgLT4gcmV0dXJuCiAgICAgICAgfQogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIG9ubGluZUltcG9ydERvd25sb2FkZXIuZG93bmxvYWQoc291cmNlVXJsLCBwYXlsb2FkVHlwZSwgYWxsb3dQcml2YXRlTmV0d29yaykKICAgICAgICAgICAgfS5vblN1Y2Nlc3MgeyBkb3dubG9hZCAtPgogICAgICAgICAgICAgICAgaWYgKGlzRmluaXNoaW5nIHx8IGlzRGVzdHJveWVkKSB7CiAgICAgICAgICAgICAgICAgICAgZG93bmxvYWQuY2xvc2UoKQogICAgICAgICAgICAgICAgICAgIHJldHVybkBvblN1Y2Nlc3MKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHBlbmRpbmdEb3dubG9hZD8uY2xvc2UoKQogICAgICAgICAgICAgICAgcGVuZGluZ1BhcmFncmFwaEluc3BlY3Rpb24gPSBudWxsCiAgICAgICAgICAgICAgICBwZW5kaW5nRG93bmxvYWQgPSBkb3dubG9hZAogICAgICAgICAgICAgICAgd2hlbiAocm91dGUpIHsKICAgICAgICAgICAgICAgICAgICBpcyBPbmxpbmVQYWNrYWdlSW1wb3J0Um91dGUuUGFyYWdyYXBoUnVsZSAtPiBwcmVwYXJlUGFyYWdyYXBoUnVsZUltcG9ydChkb3dubG9hZCkKICAgICAgICAgICAgICAgICAgICBpcyBPbmxpbmVQYWNrYWdlSW1wb3J0Um91dGUuQnViYmxlIC0+IHNob3dCdWJibGVJbXBvcnRQcmV2aWV3KHJvdXRlLCBkb3dubG9hZCkKICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IGRpc2NhcmRQZW5kaW5nRG93bmxvYWQoZG93bmxvYWQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0ub25GYWlsdXJlIHsgZXJyb3IgLT4KICAgICAgICAgICAgICAgIGlmIChlcnJvciBpcyBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHRocm93IGVycm9yCiAgICAgICAgICAgICAgICBpZiAoZXJyb3IgaXMgUHJpdmF0ZU5ldHdvcmtDb25maXJtYXRpb25SZXF1aXJlZEV4Y2VwdGlvbiAmJiAhYWxsb3dQcml2YXRlTmV0d29yaykgewogICAgICAgICAgICAgICAgICAgIHNob3dQcml2YXRlTmV0d29ya0NvbmZpcm1hdGlvbihyb3V0ZSwgcGF5bG9hZFR5cGUpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGZpbmFsbHlEaWFsb2coCiAgICAgICAgICAgICAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5lcnJvciksCiAgICAgICAgICAgICAgICAgICAgICAgIGVycm9yLmxvY2FsaXplZE1lc3NhZ2UgPzogZ2V0U3RyaW5nKFIuc3RyaW5nLnVua25vd25fZXJyb3IpCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNob3dQcml2YXRlTmV0d29ya0NvbmZpcm1hdGlvbigKICAgICAgICByb3V0ZTogT25saW5lUGFja2FnZUltcG9ydFJvdXRlLAogICAgICAgIHBheWxvYWRUeXBlOiBPbmxpbmVJbXBvcnRQYXlsb2FkVHlwZQogICAgKSB7CiAgICAgICAgc2hvd0NvbXBvc2VDb25maXJtRGlhbG9nKAogICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5vbmxpbmVfaW1wb3J0X3ByaXZhdGVfbmV0d29ya190aXRsZSksCiAgICAgICAgICAgIG1lc3NhZ2UgPSBnZXRTdHJpbmcoUi5zdHJpbmcub25saW5lX2ltcG9ydF9wcml2YXRlX25ldHdvcmtfbWVzc2FnZSksCiAgICAgICAgICAgIHBvc2l0aXZlVGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5jb250aW51ZV8pLAogICAgICAgICAgICBtZXNzYWdlSW5Db250ZW50ID0gdHJ1ZSwKICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IHsKICAgICAgICAgICAgICAgIGRvd25sb2FkT25saW5lUGFja2FnZShyb3V0ZSwgcGF5bG9hZFR5cGUsIGFsbG93UHJpdmF0ZU5ldHdvcmsgPSB0cnVlKQogICAgICAgICAgICB9LAogICAgICAgICAgICBvbkRpc21pc3NBY3Rpb24gPSA6OmZpbmlzaAogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG93QnViYmxlSW1wb3J0UHJldmlldygKICAgICAgICByb3V0ZTogT25saW5lUGFja2FnZUltcG9ydFJvdXRlLkJ1YmJsZSwKICAgICAgICBkb3dubG9hZDogT25saW5lSW1wb3J0RG93bmxvYWQKICAgICkgewogICAgICAgIHNob3dDb21wb3NlQ29uZmlybURpYWxvZygKICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcub25saW5lX2ltcG9ydF9jb25maXJtX3RpdGxlKSwKICAgICAgICAgICAgbWVzc2FnZSA9IGJ1aWxkT25saW5lSW1wb3J0UHJldmlld01lc3NhZ2Uocm91dGUsIGRvd25sb2FkKSwKICAgICAgICAgICAgcG9zaXRpdmVUZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmltcG9ydF8pLAogICAgICAgICAgICBtZXNzYWdlSW5Db250ZW50ID0gdHJ1ZSwKICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IHsKICAgICAgICAgICAgICAgIGlmIChwZW5kaW5nRG93bmxvYWQgPT09IGRvd25sb2FkKSBwZW5kaW5nRG93bmxvYWQgPSBudWxsCiAgICAgICAgICAgICAgICBwZW5kaW5nUGFyYWdyYXBoSW5zcGVjdGlvbiA9IG51bGwKICAgICAgICAgICAgICAgIGltcG9ydE9ubGluZVBhY2thZ2Uocm91dGUsIGRvd25sb2FkKQogICAgICAgICAgICB9LAogICAgICAgICAgICBvbkRpc21pc3NBY3Rpb24gPSB7CiAgICAgICAgICAgICAgICBkaXNjYXJkUGVuZGluZ0Rvd25sb2FkKGRvd25sb2FkKQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHByZXBhcmVQYXJhZ3JhcGhSdWxlSW1wb3J0KGRvd25sb2FkOiBPbmxpbmVJbXBvcnREb3dubG9hZCkgewogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB2YWwgaW5zcGVjdGlvbiA9IHdpdGhDb250ZXh0KElPKSB7CiAgICAgICAgICAgICAgICAgICAgUGFyYWdyYXBoUnVsZVBhY2thZ2VJbXBvcnRlcihhcHBEYikuaW5zcGVjdChkb3dubG9hZC5maWxlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGlzRmluaXNoaW5nIHx8IGlzRGVzdHJveWVkKSB7CiAgICAgICAgICAgICAgICAgICAgZGlzY2FyZFBlbmRpbmdEb3dubG9hZChkb3dubG9hZCwgZmluaXNoQWN0aXZpdHkgPSBmYWxzZSkKICAgICAgICAgICAgICAgICAgICByZXR1cm5AbGF1bmNoCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBwZW5kaW5nUGFyYWdyYXBoSW5zcGVjdGlvbiA9IGluc3BlY3Rpb24KICAgICAgICAgICAgICAgIHNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICAgICAgICAgICAgICBQYXJhZ3JhcGhSdWxlT25saW5lSW1wb3J0RGlhbG9nLmNyZWF0ZSgKICAgICAgICAgICAgICAgICAgICAgICAgbWVzc2FnZSA9IGJ1aWxkT25saW5lSW1wb3J0UHJldmlld01lc3NhZ2UoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBPbmxpbmVQYWNrYWdlSW1wb3J0Um91dGUuUGFyYWdyYXBoUnVsZShkb3dubG9hZC5zb3VyY2VVcmwpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgZG93bmxvYWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnNwZWN0aW9uCiAgICAgICAgICAgICAgICAgICAgICAgICksCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbmZsaWN0Q291bnQgPSBpbnNwZWN0aW9uLmNvbmZsaWN0Q291bnQKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yOiBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIHRocm93IGVycm9yCiAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgICAgIGRpc2NhcmRQZW5kaW5nRG93bmxvYWQoZG93bmxvYWQsIGZpbmlzaEFjdGl2aXR5ID0gZmFsc2UpCiAgICAgICAgICAgICAgICBmaW5hbGx5RGlhbG9nKAogICAgICAgICAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5lcnJvciksCiAgICAgICAgICAgICAgICAgICAgZXJyb3IubG9jYWxpemVkTWVzc2FnZSA/OiBnZXRTdHJpbmcoUi5zdHJpbmcudW5rbm93bl9lcnJvcikKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25QYXJhZ3JhcGhSdWxlSW1wb3J0Q29uZmlybWVkKHN0cmF0ZWd5OiBQYXJhZ3JhcGhSdWxlQ29uZmxpY3RTdHJhdGVneSkgewogICAgICAgIHZhbCBkb3dubG9hZCA9IHBlbmRpbmdEb3dubG9hZAogICAgICAgIHZhbCBpbnNwZWN0aW9uID0gcGVuZGluZ1BhcmFncmFwaEluc3BlY3Rpb24KICAgICAgICBpZiAoZG93bmxvYWQgPT0gbnVsbCB8fCBpbnNwZWN0aW9uID09IG51bGwpIHsKICAgICAgICAgICAgcGVuZGluZ1BhcmFncmFwaEluc3BlY3Rpb24gPSBudWxsCiAgICAgICAgICAgIGRpc2NhcmRQZW5kaW5nRG93bmxvYWQoZG93bmxvYWQpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBwZW5kaW5nRG93bmxvYWQgPSBudWxsCiAgICAgICAgcGVuZGluZ1BhcmFncmFwaEluc3BlY3Rpb24gPSBudWxsCiAgICAgICAgaW1wb3J0T25saW5lUGFja2FnZSgKICAgICAgICAgICAgT25saW5lUGFja2FnZUltcG9ydFJvdXRlLlBhcmFncmFwaFJ1bGUoZG93bmxvYWQuc291cmNlVXJsKSwKICAgICAgICAgICAgZG93bmxvYWQsCiAgICAgICAgICAgIGluc3BlY3Rpb24sCiAgICAgICAgICAgIHN0cmF0ZWd5CiAgICAgICAgKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblBhcmFncmFwaFJ1bGVJbXBvcnRDYW5jZWxsZWQoKSB7CiAgICAgICAgZGlzY2FyZFBlbmRpbmdEb3dubG9hZChwZW5kaW5nRG93bmxvYWQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYnVpbGRPbmxpbmVJbXBvcnRQcmV2aWV3TWVzc2FnZSgKICAgICAgICByb3V0ZTogT25saW5lUGFja2FnZUltcG9ydFJvdXRlLAogICAgICAgIGRvd25sb2FkOiBPbmxpbmVJbXBvcnREb3dubG9hZCwKICAgICAgICBpbnNwZWN0aW9uOiBQYXJhZ3JhcGhSdWxlSW1wb3J0SW5zcGVjdGlvbj8gPSBudWxsCiAgICApOiBTdHJpbmcgewogICAgICAgIHZhbCB0eXBlTmFtZSA9IHdoZW4gKHJvdXRlKSB7CiAgICAgICAgICAgIGlzIE9ubGluZVBhY2thZ2VJbXBvcnRSb3V0ZS5QYXJhZ3JhcGhSdWxlIC0+IGdldFN0cmluZyhSLnN0cmluZy5wYXJhZ3JhcGhfcnVsZSkKICAgICAgICAgICAgaXMgT25saW5lUGFja2FnZUltcG9ydFJvdXRlLkJ1YmJsZSAtPiBnZXRTdHJpbmcoUi5zdHJpbmcuYnViYmxlX3BhY2thZ2UpCiAgICAgICAgICAgIGVsc2UgLT4gcmV0dXJuICIiCiAgICAgICAgfQogICAgICAgIHZhbCBiYXNlID0gZ2V0U3RyaW5nKAogICAgICAgICAgICBSLnN0cmluZy5vbmxpbmVfaW1wb3J0X3ByZXZpZXdfbWVzc2FnZSwKICAgICAgICAgICAgdHlwZU5hbWUsCiAgICAgICAgICAgIGRvd25sb2FkLnNvdXJjZVVybCwKICAgICAgICAgICAgZG93bmxvYWQuZmluYWxVcmwsCiAgICAgICAgICAgIEZvcm1hdHRlci5mb3JtYXRGaWxlU2l6ZSh0aGlzLCBkb3dubG9hZC5zaXplKSwKICAgICAgICAgICAgaWYgKGRvd25sb2FkLnByaXZhdGVOZXR3b3JrKSBnZXRTdHJpbmcoUi5zdHJpbmcueWVzKSBlbHNlIGdldFN0cmluZyhSLnN0cmluZy5ubykKICAgICAgICApCiAgICAgICAgdmFsIHNvZnRMaW1pdCA9IHdoZW4gKHJvdXRlKSB7CiAgICAgICAgICAgIGlzIE9ubGluZVBhY2thZ2VJbXBvcnRSb3V0ZS5QYXJhZ3JhcGhSdWxlIC0+IE9ubGluZUltcG9ydFBheWxvYWRUeXBlLlBBUkFHUkFQSF9SVUxFUy5zb2Z0TGltaXRCeXRlcwogICAgICAgICAgICBpcyBPbmxpbmVQYWNrYWdlSW1wb3J0Um91dGUuQnViYmxlIC0+IE9ubGluZUltcG9ydFBheWxvYWRUeXBlLkJVQkJMRV9QQUNLQUdFLnNvZnRMaW1pdEJ5dGVzCiAgICAgICAgICAgIGVsc2UgLT4gTG9uZy5NQVhfVkFMVUUKICAgICAgICB9CiAgICAgICAgdmFsIGxhcmdlTm90aWNlID0gaWYgKGRvd25sb2FkLnNpemUgPiBzb2Z0TGltaXQpIHsKICAgICAgICAgICAgIlxuXG4ke2dldFN0cmluZyhSLnN0cmluZy5sYXJnZV9wYWNrYWdlX3JlYWRfb25seV9ub3RpY2UpfSIKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAiIgogICAgICAgIH0KICAgICAgICBpZiAoaW5zcGVjdGlvbiA9PSBudWxsKSByZXR1cm4gYmFzZSArIGxhcmdlTm90aWNlCiAgICAgICAgdmFsIHRvdGFsQ291bnQgPSBpbnNwZWN0aW9uLnBhY2thZ2VEYXRhLmVudHJpZXMuc2l6ZQogICAgICAgIHZhbCBzdW1tYXJ5ID0gZ2V0U3RyaW5nKAogICAgICAgICAgICBSLnN0cmluZy5wYXJhZ3JhcGhfaW1wb3J0X3N1bW1hcnksCiAgICAgICAgICAgIHRvdGFsQ291bnQsCiAgICAgICAgICAgIHRvdGFsQ291bnQgLSBpbnNwZWN0aW9uLmNvbmZsaWN0Q291bnQsCiAgICAgICAgICAgIGluc3BlY3Rpb24uY29uZmxpY3RDb3VudAogICAgICAgICkKICAgICAgICByZXR1cm4gIiRiYXNlJGxhcmdlTm90aWNlXG5cbiRzdW1tYXJ5XG5cbiR7Z2V0U3RyaW5nKFIuc3RyaW5nLm9ubGluZV9pbXBvcnRfcGFyYWdyYXBoX3NjcmlwdF93YXJuaW5nKX0iCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGlzY2FyZFBlbmRpbmdEb3dubG9hZCgKICAgICAgICBkb3dubG9hZDogT25saW5lSW1wb3J0RG93bmxvYWQ/LAogICAgICAgIGZpbmlzaEFjdGl2aXR5OiBCb29sZWFuID0gdHJ1ZQogICAgKSB7CiAgICAgICAgaWYgKGRvd25sb2FkICE9IG51bGwgJiYgcGVuZGluZ0Rvd25sb2FkID09PSBkb3dubG9hZCkgewogICAgICAgICAgICBwZW5kaW5nRG93bmxvYWQgPSBudWxsCiAgICAgICAgICAgIHBlbmRpbmdQYXJhZ3JhcGhJbnNwZWN0aW9uID0gbnVsbAogICAgICAgIH0KICAgICAgICBkb3dubG9hZD8uY2xvc2UoKQogICAgICAgIGlmIChmaW5pc2hBY3Rpdml0eSAmJiAhaXNGaW5pc2hpbmcpIGZpbmlzaCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW1wb3J0T25saW5lUGFja2FnZSgKICAgICAgICByb3V0ZTogT25saW5lUGFja2FnZUltcG9ydFJvdXRlLAogICAgICAgIGRvd25sb2FkOiBPbmxpbmVJbXBvcnREb3dubG9hZCwKICAgICAgICBwYXJhZ3JhcGhJbnNwZWN0aW9uOiBQYXJhZ3JhcGhSdWxlSW1wb3J0SW5zcGVjdGlvbj8gPSBudWxsLAogICAgICAgIHBhcmFncmFwaFN0cmF0ZWd5OiBQYXJhZ3JhcGhSdWxlQ29uZmxpY3RTdHJhdGVneSA9IFBhcmFncmFwaFJ1bGVDb25mbGljdFN0cmF0ZWd5LlJFTkFNRQogICAgKSB7CiAgICAgICAgbGlmZWN5Y2xlU2NvcGUubGF1bmNoKHN0YXJ0ID0gQ29yb3V0aW5lU3RhcnQuVU5ESVNQQVRDSEVEKSB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB2YWwgcmVzdWx0TWVzc2FnZSA9IHdoZW4gKHJvdXRlKSB7CiAgICAgICAgICAgICAgICAgICAgaXMgT25saW5lUGFja2FnZUltcG9ydFJvdXRlLkJ1YmJsZSAtPiB3aXRoQ29udGV4dChJTykgewogICAgICAgICAgICAgICAgICAgICAgICBCdWJibGVQYWNrYWdlTWFuYWdlci5pbXBvcnRaaXAoZG93bmxvYWQuZmlsZSkKICAgICAgICAgICAgICAgICAgICAgICAgZ2V0U3RyaW5nKFIuc3RyaW5nLnN1Y2Nlc3MpCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICBpcyBPbmxpbmVQYWNrYWdlSW1wb3J0Um91dGUuUGFyYWdyYXBoUnVsZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBpbnNwZWN0aW9uID0gcGFyYWdyYXBoSW5zcGVjdGlvbgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPzogdGhyb3cgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJQYXJhZ3JhcGggcnVsZSBwYWNrYWdlIHdhcyBub3QgcHJlcGFyZWQiKQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgcmVzdWx0ID0gd2l0aENvbnRleHQoSU8pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFBhcmFncmFwaFJ1bGVQYWNrYWdlSW1wb3J0ZXIoYXBwRGIpLmltcG9ydChpbnNwZWN0aW9uLCBwYXJhZ3JhcGhTdHJhdGVneSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBSZWFkQm9vay5pbnZhbGlkYXRlUGFyYWdyYXBoUnVsZUxheW91dCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBSZWFkQm9vay5jYWxsQmFjaz8udXBDb250ZW50KHJlc2V0UGFnZU9mZnNldCA9IGZhbHNlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgUmVhZEJvb2subG9hZENvbnRlbnQocmVzZXRQYWdlT2Zmc2V0ID0gZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgZ2V0U3RyaW5nKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgUi5zdHJpbmcucGFyYWdyYXBoX2ltcG9ydF9yZXN1bHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXN1bHQuaW5zZXJ0ZWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXN1bHQub3ZlcndyaXR0ZW4sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXN1bHQuc2tpcHBlZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlc3VsdC5yZW5hbWVkCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gcmV0dXJuQGxhdW5jaAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZmluYWxseURpYWxvZyhnZXRTdHJpbmcoUi5zdHJpbmcuc3VjY2VzcyksIHJlc3VsdE1lc3NhZ2UpCiAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yOiBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIHRocm93IGVycm9yCiAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgICAgIGZpbmFsbHlEaWFsb2coCiAgICAgICAgICAgICAgICAgICAgZ2V0U3RyaW5nKFIuc3RyaW5nLmVycm9yKSwKICAgICAgICAgICAgICAgICAgICBlcnJvci5sb2NhbGl6ZWRNZXNzYWdlID86IGdldFN0cmluZyhSLnN0cmluZy51bmtub3duX2Vycm9yKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgZG93bmxvYWQuY2xvc2UoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3koKSB7CiAgICAgICAgcGVuZGluZ0Rvd25sb2FkPy5jbG9zZSgpCiAgICAgICAgcGVuZGluZ0Rvd25sb2FkID0gbnVsbAogICAgICAgIHBlbmRpbmdQYXJhZ3JhcGhJbnNwZWN0aW9uID0gbnVsbAogICAgICAgIHN1cGVyLm9uRGVzdHJveSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmluYWxseURpYWxvZyh0aXRsZTogU3RyaW5nLCBtc2c6IFN0cmluZykgewogICAgICAgIHNob3dDb21wb3NlQ29uZmlybURpYWxvZygKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZSwKICAgICAgICAgICAgbWVzc2FnZSA9IG1zZywKICAgICAgICAgICAgc2hvd05lZ2F0aXZlID0gZmFsc2UsCiAgICAgICAgICAgIG1lc3NhZ2VJbkNvbnRlbnQgPSB0cnVlLAogICAgICAgICAgICBvblBvc2l0aXZlID0gOjpmaW5pc2gsCiAgICAgICAgICAgIG9uRGlzbWlzc0FjdGlvbiA9IDo6ZmluaXNoCiAgICAgICAgKQogICAgfQoKfQo=
+package io.legado.app.ui.association
+
+import android.os.Bundle
+import android.text.format.Formatter
+import androidx.activity.viewModels
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.VMBaseActivity
+import io.legado.app.data.appDb
+import io.legado.app.databinding.ActivityTranslucenceBinding
+import io.legado.app.help.config.BubblePackageManager
+import io.legado.app.model.ReadBook
+import io.legado.app.ui.autoTask.ImportAutoTaskDialog
+import io.legado.app.ui.widget.compose.showComposeConfirmDialog
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineStart
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+/**
+ * 网络一键导入
+ * 格式: legado://import/{path}?src={url}
+ */
+class OnLineImportActivity :
+    VMBaseActivity<ActivityTranslucenceBinding, OnLineImportViewModel>(),
+    ParagraphRuleOnlineImportDialog.Callback {
+
+    override val binding by viewBinding(ActivityTranslucenceBinding::inflate)
+    override val viewModel by viewModels<OnLineImportViewModel>()
+    private val onlineImportDownloader by lazy { OnlineImportDownloader(applicationContext) }
+    private var pendingDownload: OnlineImportDownload? = null
+    private var pendingParagraphInspection: ParagraphRuleImportInspection? = null
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        viewModel.successLive.observe(this) {
+            when (it.first) {
+                "bookSource" -> showDialogFragment(
+                    ImportBookSourceDialog(it.second, true)
+                )
+                "rssSource" -> showDialogFragment(
+                    ImportRssSourceDialog(it.second, true)
+                )
+                "replaceRule" -> showDialogFragment(
+                    ImportReplaceRuleDialog(it.second, true)
+                )
+                "httpTts" -> showDialogFragment(
+                    ImportHttpTtsDialog(it.second, true)
+                )
+                "theme" -> showDialogFragment(
+                    ImportThemeDialog(it.second, true)
+                )
+                "txtRule" -> showDialogFragment(
+                    ImportTxtTocRuleDialog(it.second, true)
+                )
+                "dictRule" -> showDialogFragment(
+                    ImportDictRuleDialog(it.second, true)
+                )
+            }
+        }
+        viewModel.errorLive.observe(this) {
+            finallyDialog(getString(R.string.error), it)
+        }
+        intent.data?.let {
+            val url = it.getQueryParameter("src")
+            when (val route = OnlinePackageImportRoute.parse(it.scheme, it.host, it.path, url)) {
+                is OnlinePackageImportRoute.ParagraphRule -> {
+                    downloadOnlinePackage(route, OnlineImportPayloadType.PARAGRAPH_RULES)
+                    return
+                }
+
+                is OnlinePackageImportRoute.Bubble -> {
+                    downloadOnlinePackage(route, OnlineImportPayloadType.BUBBLE_PACKAGE)
+                    return
+                }
+
+                is OnlinePackageImportRoute.AutoTask -> {
+                    showDialogFragment(ImportAutoTaskDialog(route.sourceUrl))
+                    return
+                }
+
+                is OnlinePackageImportRoute.Invalid -> {
+                    finallyDialog(getString(R.string.error), route.reason)
+                    return
+                }
+
+                OnlinePackageImportRoute.Other -> Unit
+            }
+            if (url.isNullOrEmpty()) {
+                finish()
+                return
+            }
+            when (it.path) {
+                "/bookSource" -> showDialogFragment(
+                    ImportBookSourceDialog(url, true)
+                )
+
+                "/rssSource" -> showDialogFragment(
+                    ImportRssSourceDialog(url, true)
+                )
+
+                "/replaceRule" -> showDialogFragment(
+                    ImportReplaceRuleDialog(url, true)
+                )
+                "/textTocRule" -> showDialogFragment(
+                    ImportTxtTocRuleDialog(url, true)
+                )
+                "/httpTTS" -> showDialogFragment(
+                    ImportHttpTtsDialog(url, true)
+                )
+                "/dictRule" -> showDialogFragment(
+                    ImportDictRuleDialog(url, true)
+                )
+                "/theme" -> showDialogFragment(
+                    ImportThemeDialog(url, true)
+                )
+                "/readConfig" -> viewModel.getBytes(url) { bytes ->
+                    viewModel.importReadConfig(bytes, this::finallyDialog)
+                }
+                "/addToBookshelf" -> showDialogFragment(
+                    AddToBookshelfDialog(url, true)
+                )
+                "/importonline" -> when (it.host) {
+                    "booksource" -> showDialogFragment(
+                        ImportBookSourceDialog(url, true)
+                    )
+                    "rsssource" -> showDialogFragment(
+                        ImportRssSourceDialog(url, true)
+                    )
+                    "replace" -> showDialogFragment(
+                        ImportReplaceRuleDialog(url, true)
+                    )
+                    else -> {
+                        viewModel.determineType(url, this::finallyDialog)
+                    }
+                }
+                else -> viewModel.determineType(url, this::finallyDialog)
+            }
+        }
+    }
+
+    private fun downloadOnlinePackage(
+        route: OnlinePackageImportRoute,
+        payloadType: OnlineImportPayloadType,
+        allowPrivateNetwork: Boolean = false
+    ) {
+        val sourceUrl = when (route) {
+            is OnlinePackageImportRoute.ParagraphRule -> route.sourceUrl
+            is OnlinePackageImportRoute.Bubble -> route.sourceUrl
+            else -> return
+        }
+        lifecycleScope.launch {
+            runCatching {
+                onlineImportDownloader.download(sourceUrl, payloadType, allowPrivateNetwork)
+            }.onSuccess { download ->
+                if (isFinishing || isDestroyed) {
+                    download.close()
+                    return@onSuccess
+                }
+                pendingDownload?.close()
+                pendingParagraphInspection = null
+                pendingDownload = download
+                when (route) {
+                    is OnlinePackageImportRoute.ParagraphRule -> prepareParagraphRuleImport(download)
+                    is OnlinePackageImportRoute.Bubble -> showBubbleImportPreview(route, download)
+                    else -> discardPendingDownload(download)
+                }
+            }.onFailure { error ->
+                if (error is CancellationException) throw error
+                if (error is PrivateNetworkConfirmationRequiredException && !allowPrivateNetwork) {
+                    showPrivateNetworkConfirmation(route, payloadType)
+                } else {
+                    finallyDialog(
+                        getString(R.string.error),
+                        error.localizedMessage ?: getString(R.string.unknown_error)
+                    )
+                }
+            }
+        }
+    }
+
+    private fun showPrivateNetworkConfirmation(
+        route: OnlinePackageImportRoute,
+        payloadType: OnlineImportPayloadType
+    ) {
+        showComposeConfirmDialog(
+            title = getString(R.string.online_import_private_network_title),
+            message = getString(R.string.online_import_private_network_message),
+            positiveText = getString(R.string.continue_),
+            messageInContent = true,
+            onPositive = {
+                downloadOnlinePackage(route, payloadType, allowPrivateNetwork = true)
+            },
+            onDismissAction = ::finish
+        )
+    }
+
+    private fun showBubbleImportPreview(
+        route: OnlinePackageImportRoute.Bubble,
+        download: OnlineImportDownload
+    ) {
+        showComposeConfirmDialog(
+            title = getString(R.string.online_import_confirm_title),
+            message = buildOnlineImportPreviewMessage(route, download),
+            positiveText = getString(R.string.import_),
+            messageInContent = true,
+            onPositive = {
+                if (pendingDownload === download) pendingDownload = null
+                pendingParagraphInspection = null
+                importOnlinePackage(route, download)
+            },
+            onDismissAction = {
+                discardPendingDownload(download)
+            }
+        )
+    }
+
+    private fun prepareParagraphRuleImport(download: OnlineImportDownload) {
+        lifecycleScope.launch {
+            try {
+                val inspection = withContext(IO) {
+                    ParagraphRulePackageImporter(appDb).inspect(download.file)
+                }
+                if (isFinishing || isDestroyed) {
+                    discardPendingDownload(download, finishActivity = false)
+                    return@launch
+                }
+                pendingParagraphInspection = inspection
+                showDialogFragment(
+                    ParagraphRuleOnlineImportDialog.create(
+                        message = buildOnlineImportPreviewMessage(
+                            OnlinePackageImportRoute.ParagraphRule(download.sourceUrl),
+                            download,
+                            inspection
+                        ),
+                        conflictCount = inspection.conflictCount
+                    )
+                )
+            } catch (error: CancellationException) {
+                throw error
+            } catch (error: Throwable) {
+                discardPendingDownload(download, finishActivity = false)
+                finallyDialog(
+                    getString(R.string.error),
+                    error.localizedMessage ?: getString(R.string.unknown_error)
+                )
+            }
+        }
+    }
+
+    override fun onParagraphRuleImportConfirmed(strategy: ParagraphRuleConflictStrategy) {
+        val download = pendingDownload
+        val inspection = pendingParagraphInspection
+        if (download == null || inspection == null) {
+            pendingParagraphInspection = null
+            discardPendingDownload(download)
+            return
+        }
+        pendingDownload = null
+        pendingParagraphInspection = null
+        importOnlinePackage(
+            OnlinePackageImportRoute.ParagraphRule(download.sourceUrl),
+            download,
+            inspection,
+            strategy
+        )
+    }
+
+    override fun onParagraphRuleImportCancelled() {
+        discardPendingDownload(pendingDownload)
+    }
+
+    private fun buildOnlineImportPreviewMessage(
+        route: OnlinePackageImportRoute,
+        download: OnlineImportDownload,
+        inspection: ParagraphRuleImportInspection? = null
+    ): String {
+        val typeName = when (route) {
+            is OnlinePackageImportRoute.ParagraphRule -> getString(R.string.paragraph_rule)
+            is OnlinePackageImportRoute.Bubble -> getString(R.string.bubble_package)
+            else -> return ""
+        }
+        val base = getString(
+            R.string.online_import_preview_message,
+            typeName,
+            download.sourceUrl,
+            download.finalUrl,
+            Formatter.formatFileSize(this, download.size),
+            if (download.privateNetwork) getString(R.string.yes) else getString(R.string.no)
+        )
+        val softLimit = when (route) {
+            is OnlinePackageImportRoute.ParagraphRule -> OnlineImportPayloadType.PARAGRAPH_RULES.softLimitBytes
+            is OnlinePackageImportRoute.Bubble -> OnlineImportPayloadType.BUBBLE_PACKAGE.softLimitBytes
+            else -> Long.MAX_VALUE
+        }
+        val largeNotice = if (download.size > softLimit) {
+            "\n\n${getString(R.string.large_package_read_only_notice)}"
+        } else {
+            ""
+        }
+        if (inspection == null) return base + largeNotice
+        val totalCount = inspection.packageData.entries.size
+        val summary = getString(
+            R.string.paragraph_import_summary,
+            totalCount,
+            totalCount - inspection.conflictCount,
+            inspection.conflictCount
+        )
+        return "$base$largeNotice\n\n$summary\n\n${getString(R.string.online_import_paragraph_script_warning)}"
+    }
+
+    private fun discardPendingDownload(
+        download: OnlineImportDownload?,
+        finishActivity: Boolean = true
+    ) {
+        if (download != null && pendingDownload === download) {
+            pendingDownload = null
+            pendingParagraphInspection = null
+        }
+        download?.close()
+        if (finishActivity && !isFinishing) finish()
+    }
+
+    private fun importOnlinePackage(
+        route: OnlinePackageImportRoute,
+        download: OnlineImportDownload,
+        paragraphInspection: ParagraphRuleImportInspection? = null,
+        paragraphStrategy: ParagraphRuleConflictStrategy = ParagraphRuleConflictStrategy.RENAME
+    ) {
+        lifecycleScope.launch(start = CoroutineStart.UNDISPATCHED) {
+            try {
+                val resultMessage = when (route) {
+                    is OnlinePackageImportRoute.Bubble -> withContext(IO) {
+                        BubblePackageManager.importZip(download.file)
+                        getString(R.string.success)
+                    }
+
+                    is OnlinePackageImportRoute.ParagraphRule -> {
+                        val inspection = paragraphInspection
+                            ?: throw IllegalStateException("Paragraph rule package was not prepared")
+                        val result = withContext(IO) {
+                            ParagraphRulePackageImporter(appDb).import(inspection, paragraphStrategy)
+                        }
+                        runCatching {
+                            ReadBook.invalidateParagraphRuleLayout()
+                            ReadBook.callBack?.upContent(resetPageOffset = false)
+                            ReadBook.loadContent(resetPageOffset = false)
+                        }
+                        getString(
+                            R.string.paragraph_import_result,
+                            result.inserted,
+                            result.overwritten,
+                            result.skipped,
+                            result.renamed
+                        )
+                    }
+
+                    else -> return@launch
+                }
+                finallyDialog(getString(R.string.success), resultMessage)
+            } catch (error: CancellationException) {
+                throw error
+            } catch (error: Throwable) {
+                finallyDialog(
+                    getString(R.string.error),
+                    error.localizedMessage ?: getString(R.string.unknown_error)
+                )
+            } finally {
+                download.close()
+            }
+        }
+    }
+
+    override fun onDestroy() {
+        pendingDownload?.close()
+        pendingDownload = null
+        pendingParagraphInspection = null
+        super.onDestroy()
+    }
+
+    private fun finallyDialog(title: String, msg: String) {
+        showComposeConfirmDialog(
+            title = title,
+            message = msg,
+            showNegative = false,
+            messageInContent = true,
+            onPositive = ::finish,
+            onDismissAction = ::finish
+        )
+    }
+
+}

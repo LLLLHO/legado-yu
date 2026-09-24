@@ -1,1 +1,70 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViUGF0aFRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gcmVzb2x2ZU5vcm1hbGl6ZXNSZWxhdGl2ZVNlZ21lbnRzQW5kUHJlc2VydmVzRnJhZ21lbnQoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAiT0VCUFMvaW1hZ2VzL2NvdmVyIGltYWdlLmpwZyNwcmV2aWV3IiwKICAgICAgICAgICAgRXB1YlBhdGgucmVzb2x2ZSgiT0VCUFMvdGV4dC9jaGFwdGVyLnhodG1sIiwgIi4uL2ltYWdlcy9jb3ZlciUyMGltYWdlLmpwZz9zaXplPWxhcmdlI3ByZXZpZXciKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlc29sdmVUcmVhdHNMZWFkaW5nU2xhc2hBc0FyY2hpdmVSb290KCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgImltYWdlcy9jb3Zlci5qcGciLAogICAgICAgICAgICBFcHViUGF0aC5yZXNvbHZlKCJPRUJQUy90ZXh0L2NoYXB0ZXIueGh0bWwiLCAiL2ltYWdlcy9jb3Zlci5qcGciKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlc29sdmVUcmVhdHNUcmFpbGluZ1NsYXNoQmFzZUFzRGlyZWN0b3J5KCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgIk9FQlBTL2Fzc2V0cy9pbWFnZXMvY292ZXIucG5nIiwKICAgICAgICAgICAgRXB1YlBhdGgucmVzb2x2ZSgiT0VCUFMvYXNzZXRzLyIsICJpbWFnZXMvY292ZXIucG5nIikKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByZXNvbHZlRG9lc05vdFJld3JpdGVFeHRlcm5hbFVybHMoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAiaHR0cHM6Ly9leGFtcGxlLmNvbS9ib29rLmNzcyN0aGVtZSIsCiAgICAgICAgICAgIEVwdWJQYXRoLnJlc29sdmUoIk9FQlBTL3RleHQvY2hhcHRlci54aHRtbCIsICJodHRwczovL2V4YW1wbGUuY29tL2Jvb2suY3NzI3RoZW1lIikKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAiLy9jZG4uZXhhbXBsZS5jb20vY292ZXIuanBnIiwKICAgICAgICAgICAgRXB1YlBhdGgucmVzb2x2ZSgiT0VCUFMvdGV4dC9jaGFwdGVyLnhodG1sIiwgIi8vY2RuLmV4YW1wbGUuY29tL2NvdmVyLmpwZyIpCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gbm9ybWFsaXplQ2Fubm90RXNjYXBlQXJjaGl2ZVJvb3QoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJNRVRBLUlORi9jb250YWluZXIueG1sIiwgRXB1YlBhdGgubm9ybWFsaXplKCIuLi8uLi9NRVRBLUlORi9jb250YWluZXIueG1sIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBlbmNvZGVGcmFnbWVudE5vcm1hbGl6ZXNFeGlzdGluZ0VzY2FwZXNXaXRob3V0RG91YmxlRW5jb2RpbmcoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJzZWN0aW9uJTIwMSIsIEVwdWJQYXRoLmVuY29kZUZyYWdtZW50KCJzZWN0aW9uJTIwMSIpKQogICAgICAgIGFzc2VydEVxdWFscygic2VjdGlvbiUyMDEiLCBFcHViUGF0aC5lbmNvZGVGcmFnbWVudCgic2VjdGlvbiAxIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJhJTJCYiIsIEVwdWJQYXRoLmVuY29kZUZyYWdtZW50KCJhK2IiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoIiVFNyVBQiVBMCVFOCU4QSU4MiIsIEVwdWJQYXRoLmVuY29kZUZyYWdtZW50KCLnq6DoioIiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGVuY29kZVBhdGhTZWdtZW50UHJlc2VydmVzRXNjYXBlc0FuZExpdGVyYWxQbHVzKCkgewogICAgICAgIGFzc2VydEVxdWFscygiY2hhcHRlciUyMDEueGh0bWwiLCBFcHViUGF0aC5lbmNvZGVQYXRoU2VnbWVudCgiY2hhcHRlciAxLnhodG1sIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJjaGFwdGVyJTIwMS54aHRtbCIsIEVwdWJQYXRoLmVuY29kZVBhdGhTZWdtZW50KCJjaGFwdGVyJTIwMS54aHRtbCIpKQogICAgICAgIGFzc2VydEVxdWFscygiYSUyQmIueGh0bWwiLCBFcHViUGF0aC5lbmNvZGVQYXRoU2VnbWVudCgiYStiLnhodG1sIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIlRTclQUIlQTAlRTglOEElODIueGh0bWwiLCBFcHViUGF0aC5lbmNvZGVQYXRoU2VnbWVudCgiXHU3YWUwXHU4MjgyLnhodG1sIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBkZWNvZGVkRnJhZ21lbnRSZXR1cm5zRG9tSWRlbnRpZmllcldpdGhvdXRUcmVhdGluZ1BsdXNBc1NwYWNlKCkgewogICAgICAgIGFzc2VydEVxdWFscygic2VjdGlvbiAxIiwgRXB1YlBhdGguZGVjb2RlZEZyYWdtZW50KCJjaGFwdGVyLnhodG1sI3NlY3Rpb24lMjAxIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJhK2IiLCBFcHViUGF0aC5kZWNvZGVkRnJhZ21lbnQoImNoYXB0ZXIueGh0bWwjYStiIikpCiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.archive
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class EpubPathTest {
+
+    @Test
+    fun resolveNormalizesRelativeSegmentsAndPreservesFragment() {
+        assertEquals(
+            "OEBPS/images/cover image.jpg#preview",
+            EpubPath.resolve("OEBPS/text/chapter.xhtml", "../images/cover%20image.jpg?size=large#preview")
+        )
+    }
+
+    @Test
+    fun resolveTreatsLeadingSlashAsArchiveRoot() {
+        assertEquals(
+            "images/cover.jpg",
+            EpubPath.resolve("OEBPS/text/chapter.xhtml", "/images/cover.jpg")
+        )
+    }
+
+    @Test
+    fun resolveTreatsTrailingSlashBaseAsDirectory() {
+        assertEquals(
+            "OEBPS/assets/images/cover.png",
+            EpubPath.resolve("OEBPS/assets/", "images/cover.png")
+        )
+    }
+
+    @Test
+    fun resolveDoesNotRewriteExternalUrls() {
+        assertEquals(
+            "https://example.com/book.css#theme",
+            EpubPath.resolve("OEBPS/text/chapter.xhtml", "https://example.com/book.css#theme")
+        )
+        assertEquals(
+            "//cdn.example.com/cover.jpg",
+            EpubPath.resolve("OEBPS/text/chapter.xhtml", "//cdn.example.com/cover.jpg")
+        )
+    }
+
+    @Test
+    fun normalizeCannotEscapeArchiveRoot() {
+        assertEquals("META-INF/container.xml", EpubPath.normalize("../../META-INF/container.xml"))
+    }
+
+    @Test
+    fun encodeFragmentNormalizesExistingEscapesWithoutDoubleEncoding() {
+        assertEquals("section%201", EpubPath.encodeFragment("section%201"))
+        assertEquals("section%201", EpubPath.encodeFragment("section 1"))
+        assertEquals("a%2Bb", EpubPath.encodeFragment("a+b"))
+        assertEquals("%E7%AB%A0%E8%8A%82", EpubPath.encodeFragment("章节"))
+    }
+
+    @Test
+    fun encodePathSegmentPreservesEscapesAndLiteralPlus() {
+        assertEquals("chapter%201.xhtml", EpubPath.encodePathSegment("chapter 1.xhtml"))
+        assertEquals("chapter%201.xhtml", EpubPath.encodePathSegment("chapter%201.xhtml"))
+        assertEquals("a%2Bb.xhtml", EpubPath.encodePathSegment("a+b.xhtml"))
+        assertEquals("%E7%AB%A0%E8%8A%82.xhtml", EpubPath.encodePathSegment("\u7ae0\u8282.xhtml"))
+    }
+
+    @Test
+    fun decodedFragmentReturnsDomIdentifierWithoutTreatingPlusAsSpace() {
+        assertEquals("section 1", EpubPath.decodedFragment("chapter.xhtml#section%201"))
+        assertEquals("a+b", EpubPath.decodedFragment("chapter.xhtml#a+b"))
+    }
+}

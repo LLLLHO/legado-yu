@@ -1,1 +1,6 @@
-IyDmm7/mjaLnrqHnkIbnlYzpnaLluK7liqkKCiog5pu/5o2i6KeE5YiZ5piv55So5p2l5pu/5o2i5q2j5paH5YaF5a6555qE5LiA56eN6KeE5YiZCiAgKiDoj5zljZXlj6/ku6XmlrDlu7rlkozlr7zlhaXop4TliJkKICAqIOWPr+S7peaLluWKqOaOkuW6jwogICog5Y+v5Lul6YCJ5oup5pON5L2c
+# 替换管理界面帮助
+
+* 替换规则是用来替换正文内容的一种规则
+  * 菜单可以新建和导入规则
+  * 可以拖动排序
+  * 可以选择操作

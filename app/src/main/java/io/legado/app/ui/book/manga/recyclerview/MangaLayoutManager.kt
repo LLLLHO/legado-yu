@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EucmVjeWNsZXJ2aWV3CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuTGluZWFyTGF5b3V0TWFuYWdlcgppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5SZWN5Y2xlclZpZXcKCmNsYXNzIE1hbmdhTGF5b3V0TWFuYWdlcihjb250ZXh0OiBDb250ZXh0KSA6CiAgICBMaW5lYXJMYXlvdXRNYW5hZ2VyKGNvbnRleHQpIHsKCiAgICBwcml2YXRlIHZhbCBleHRyYUxheW91dFNwYWNlID0gY29udGV4dC5yZXNvdXJjZXMuZGlzcGxheU1ldHJpY3MuaGVpZ2h0UGl4ZWxzICogMyAvIDQKCiAgICBARGVwcmVjYXRlZCgiRGVwcmVjYXRlZCBpbiBKYXZhIikKICAgIG92ZXJyaWRlIGZ1biBnZXRFeHRyYUxheW91dFNwYWNlKHN0YXRlOiBSZWN5Y2xlclZpZXcuU3RhdGU/KTogSW50IHsKICAgICAgICByZXR1cm4gZXh0cmFMYXlvdXRTcGFjZQogICAgfQoKfQo=
+package io.legado.app.ui.book.manga.recyclerview
+
+import android.content.Context
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+
+class MangaLayoutManager(context: Context) :
+    LinearLayoutManager(context) {
+
+    private val extraLayoutSpace = context.resources.displayMetrics.heightPixels * 3 / 4
+
+    @Deprecated("Deprecated in Java")
+    override fun getExtraLayoutSpace(state: RecyclerView.State?): Int {
+        return extraLayoutSpace
+    }
+
+}

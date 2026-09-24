@@ -1,1 +1,6 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIEtGOFBvcygKICAgIHZhbCBmaWQ6IEludCwKICAgIHZhbCBvZmZzZXQ6IEludAopCg==
+package io.legado.app.lib.mobi.entities
+
+data class KF8Pos(
+    val fid: Int,
+    val offset: Int
+)

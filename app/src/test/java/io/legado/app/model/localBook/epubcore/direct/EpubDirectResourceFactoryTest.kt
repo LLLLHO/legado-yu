@@ -1,1 +1,204 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlLkVwdWJBcmNoaXZlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEFycmF5RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5SW5wdXRTdHJlYW0KaW1wb3J0IGphdmEubmlvLmZpbGUuRmlsZXMKCmNsYXNzIEVwdWJEaXJlY3RSZXNvdXJjZUZhY3RvcnlUZXN0IHsKCiAgICBwcml2YXRlIHZhbCBieXRlcyA9IEJ5dGVBcnJheSgxMCkgeyBpdC50b0J5dGUoKSB9CiAgICBwcml2YXRlIHZhbCBhcmNoaXZlID0gTWVtb3J5QXJjaGl2ZShtYXBPZigibWVkaWEvc2FtcGxlLm1wNCIgdG8gYnl0ZXMpKQoKICAgIEBUZXN0CiAgICBmdW4gYG9wZW5zIGJvdW5kZWQgYnl0ZSByYW5nZWAoKSB7CiAgICAgICAgdmFsIHJlc291cmNlID0gRXB1YkRpcmVjdFJlc291cmNlRmFjdG9yeS5vcGVuKAogICAgICAgICAgICBhcmNoaXZlLAogICAgICAgICAgICAibWVkaWEvc2FtcGxlLm1wNCIsCiAgICAgICAgICAgICJ2aWRlby9tcDQiLAogICAgICAgICAgICAiYnl0ZXM9Mi01IgogICAgICAgICkhIQoKICAgICAgICBhc3NlcnRFcXVhbHMoMjA2LCByZXNvdXJjZS5zdGF0dXNDb2RlKQogICAgICAgIGFzc2VydEVxdWFscygiYnl0ZXMgMi01LzEwIiwgcmVzb3VyY2UuaGVhZGVyc1siQ29udGVudC1SYW5nZSJdKQogICAgICAgIGFzc2VydEVxdWFscygiNCIsIHJlc291cmNlLmhlYWRlcnNbIkNvbnRlbnQtTGVuZ3RoIl0pCiAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMoYnl0ZUFycmF5T2YoMiwgMywgNCwgNSksIHJlc291cmNlLnN0cmVhbS51c2UgeyBpdC5yZWFkQnl0ZXMoKSB9KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHN1cHBvcnRzIHN1ZmZpeCByYW5nZWAoKSB7CiAgICAgICAgdmFsIHJlc291cmNlID0gRXB1YkRpcmVjdFJlc291cmNlRmFjdG9yeS5vcGVuKAogICAgICAgICAgICBhcmNoaXZlLAogICAgICAgICAgICAibWVkaWEvc2FtcGxlLm1wNCIsCiAgICAgICAgICAgIG51bGwsCiAgICAgICAgICAgICJieXRlcz0tMyIKICAgICAgICApISEKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIwNiwgcmVzb3VyY2Uuc3RhdHVzQ29kZSkKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhieXRlQXJyYXlPZig3LCA4LCA5KSwgcmVzb3VyY2Uuc3RyZWFtLnVzZSB7IGl0LnJlYWRCeXRlcygpIH0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcmVqZWN0cyB1bnNhdGlzZmlhYmxlIHJhbmdlYCgpIHsKICAgICAgICB2YWwgcmVzb3VyY2UgPSBFcHViRGlyZWN0UmVzb3VyY2VGYWN0b3J5Lm9wZW4oCiAgICAgICAgICAgIGFyY2hpdmUsCiAgICAgICAgICAgICJtZWRpYS9zYW1wbGUubXA0IiwKICAgICAgICAgICAgbnVsbCwKICAgICAgICAgICAgImJ5dGVzPTIwLTMwIgogICAgICAgICkhIQoKICAgICAgICBhc3NlcnRFcXVhbHMoNDE2LCByZXNvdXJjZS5zdGF0dXNDb2RlKQogICAgICAgIGFzc2VydEVxdWFscygiYnl0ZXMgKi8xMCIsIHJlc291cmNlLmhlYWRlcnNbIkNvbnRlbnQtUmFuZ2UiXSkKICAgICAgICBhc3NlcnRFcXVhbHMoIm5vLXN0b3JlLCBtYXgtYWdlPTAiLCByZXNvdXJjZS5oZWFkZXJzWyJDYWNoZS1Db250cm9sIl0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIqIiwgcmVzb3VyY2UuaGVhZGVyc1siQWNjZXNzLUNvbnRyb2wtQWxsb3ctT3JpZ2luIl0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcmFuZ2UgdW5pdCBpcyBjYXNlIGluc2Vuc2l0aXZlIGFuZCBvcGVuIGVuZCBpcyBzdXBwb3J0ZWRgKCkgewogICAgICAgIHZhbCByZXNvdXJjZSA9IEVwdWJEaXJlY3RSZXNvdXJjZUZhY3Rvcnkub3BlbigKICAgICAgICAgICAgYXJjaGl2ZSwKICAgICAgICAgICAgIm1lZGlhL3NhbXBsZS5tcDQiLAogICAgICAgICAgICBudWxsLAogICAgICAgICAgICAiQllURVMgPSA2LSIKICAgICAgICApISEKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIwNiwgcmVzb3VyY2Uuc3RhdHVzQ29kZSkKICAgICAgICBhc3NlcnRFcXVhbHMoImJ5dGVzIDYtOS8xMCIsIHJlc291cmNlLmhlYWRlcnNbIkNvbnRlbnQtUmFuZ2UiXSkKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhieXRlQXJyYXlPZig2LCA3LCA4LCA5KSwgcmVzb3VyY2Uuc3RyZWFtLnVzZSB7IGl0LnJlYWRCeXRlcygpIH0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbXVsdGlwbGUgcmFuZ2VzIGFyZSByZWplY3RlZCBpbnN0ZWFkIG9mIHJldHVybmluZyBtaXNsZWFkaW5nIGZpcnN0IHJhbmdlYCgpIHsKICAgICAgICB2YWwgcmVzb3VyY2UgPSBFcHViRGlyZWN0UmVzb3VyY2VGYWN0b3J5Lm9wZW4oCiAgICAgICAgICAgIGFyY2hpdmUsCiAgICAgICAgICAgICJtZWRpYS9zYW1wbGUubXA0IiwKICAgICAgICAgICAgbnVsbCwKICAgICAgICAgICAgImJ5dGVzPTAtMSw0LTUiCiAgICAgICAgKSEhCgogICAgICAgIGFzc2VydEVxdWFscyg0MTYsIHJlc291cmNlLnN0YXR1c0NvZGUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJieXRlcyAqLzEwIiwgcmVzb3VyY2UuaGVhZGVyc1siQ29udGVudC1SYW5nZSJdKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGNhY2hlZCByZXNvdXJjZSBrZWVwcyByYW5nZSBhbmQgY2FjaGUgc2VtYW50aWNzYCgpIHsKICAgICAgICB2YWwgcmVzb3VyY2UgPSBFcHViRGlyZWN0UmVzb3VyY2VGYWN0b3J5Lm9wZW4oCiAgICAgICAgICAgIGFyY2hpdmUgPSBhcmNoaXZlLAogICAgICAgICAgICBwYXRoID0gIm1lZGlhL3NhbXBsZS5tcDQiLAogICAgICAgICAgICBkZWNsYXJlZE1pbWVUeXBlID0gInZpZGVvL21wNCIsCiAgICAgICAgICAgIHJhbmdlSGVhZGVyID0gImJ5dGVzPTEtMiIsCiAgICAgICAgICAgIGNhY2hlZEJ5dGVzID0gYnl0ZXMKICAgICAgICApISEKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIwNiwgcmVzb3VyY2Uuc3RhdHVzQ29kZSkKICAgICAgICBhc3NlcnRFcXVhbHMoIioiLCByZXNvdXJjZS5oZWFkZXJzWyJBY2Nlc3MtQ29udHJvbC1BbGxvdy1PcmlnaW4iXSkKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgICJwdWJsaWMsIG1heC1hZ2U9MzE1MzYwMDAsIGltbXV0YWJsZSIsCiAgICAgICAgICAgIHJlc291cmNlLmhlYWRlcnNbIkNhY2hlLUNvbnRyb2wiXQogICAgICAgICkKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhieXRlQXJyYXlPZigxLCAyKSwgcmVzb3VyY2Uuc3RyZWFtLnVzZSB7IGl0LnJlYWRCeXRlcygpIH0pCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZGlzayBjYWNoZWQgcmFuZ2Ugc2Vla3Mgd2l0aG91dCBvcGVuaW5nIHRoZSBhcmNoaXZlIHN0cmVhbWAoKSB7CiAgICAgICAgdmFsIGZpbGUgPSBGaWxlcy5jcmVhdGVUZW1wRmlsZSgiZXB1Yi1kaXJlY3QtcmFuZ2UiLCAiLmJpbiIpLnRvRmlsZSgpCiAgICAgICAgZmlsZS53cml0ZUJ5dGVzKGJ5dGVzKQogICAgICAgIHZhbCBhcmNoaXZlID0gb2JqZWN0IDogRXB1YkFyY2hpdmUgewogICAgICAgICAgICBvdmVycmlkZSBmdW4gZXhpc3RzKHBhdGg6IFN0cmluZyk6IEJvb2xlYW4gPSB0cnVlCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBsaXN0KCk6IExpc3Q8U3RyaW5nPiA9IGxpc3RPZigibWVkaWEvc2FtcGxlLm1wNCIpCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biByZWFkQnl0ZXMocGF0aDogU3RyaW5nLCBtYXhCeXRlczogTG9uZyk6IEJ5dGVBcnJheSA9IGVycm9yKCJ1bnVzZWQiKQogICAgICAgICAgICBvdmVycmlkZSBmdW4gZW50cnlTaXplKHBhdGg6IFN0cmluZyk6IExvbmcgPSBieXRlcy5zaXplLnRvTG9uZygpCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvcGVuU3RyZWFtKHBhdGg6IFN0cmluZykgPSBlcnJvcigiYXJjaGl2ZSBzdHJlYW0gbXVzdCBub3QgYmUgb3BlbmVkIikKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGNsb3NlKCkgPSBVbml0CiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCByZXNvdXJjZSA9IEVwdWJEaXJlY3RSZXNvdXJjZUZhY3Rvcnkub3BlbigKICAgICAgICAgICAgICAgIGFyY2hpdmUgPSBhcmNoaXZlLAogICAgICAgICAgICAgICAgcGF0aCA9ICJtZWRpYS9zYW1wbGUubXA0IiwKICAgICAgICAgICAgICAgIGRlY2xhcmVkTWltZVR5cGUgPSAidmlkZW8vbXA0IiwKICAgICAgICAgICAgICAgIHJhbmdlSGVhZGVyID0gImJ5dGVzPTctOSIsCiAgICAgICAgICAgICAgICBjYWNoZWRGaWxlID0gZmlsZQogICAgICAgICAgICApISEKCiAgICAgICAgICAgIGFzc2VydEVxdWFscygyMDYsIHJlc291cmNlLnN0YXR1c0NvZGUpCiAgICAgICAgICAgIGFzc2VydEFycmF5RXF1YWxzKGJ5dGVBcnJheU9mKDcsIDgsIDkpLCByZXNvdXJjZS5zdHJlYW0udXNlIHsgaXQucmVhZEJ5dGVzKCkgfSkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBmaWxlLmRlbGV0ZSgpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG1ldGFkYXRhIG9ubHkgcmVzcG9uc2UgZG9lcyBub3Qgb3BlbiB0aGUgYXJjaGl2ZSBzdHJlYW1gKCkgewogICAgICAgIHZhbCBhcmNoaXZlID0gb2JqZWN0IDogRXB1YkFyY2hpdmUgewogICAgICAgICAgICBvdmVycmlkZSBmdW4gZXhpc3RzKHBhdGg6IFN0cmluZyk6IEJvb2xlYW4gPSB0cnVlCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBsaXN0KCk6IExpc3Q8U3RyaW5nPiA9IGxpc3RPZigibWVkaWEvc2FtcGxlLm1wNCIpCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biByZWFkQnl0ZXMocGF0aDogU3RyaW5nLCBtYXhCeXRlczogTG9uZyk6IEJ5dGVBcnJheSA9IGVycm9yKCJ1bnVzZWQiKQogICAgICAgICAgICBvdmVycmlkZSBmdW4gZW50cnlTaXplKHBhdGg6IFN0cmluZyk6IExvbmcgPSBieXRlcy5zaXplLnRvTG9uZygpCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvcGVuU3RyZWFtKHBhdGg6IFN0cmluZykgPSBlcnJvcigiSEVBRCBtdXN0IG5vdCBvcGVuIHRoZSBhcmNoaXZlIHN0cmVhbSIpCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpID0gVW5pdAogICAgICAgIH0KCiAgICAgICAgdmFsIHJlc291cmNlID0gRXB1YkRpcmVjdFJlc291cmNlRmFjdG9yeS5vcGVuKAogICAgICAgICAgICBhcmNoaXZlID0gYXJjaGl2ZSwKICAgICAgICAgICAgcGF0aCA9ICJtZWRpYS9zYW1wbGUubXA0IiwKICAgICAgICAgICAgZGVjbGFyZWRNaW1lVHlwZSA9ICJ2aWRlby9tcDQiLAogICAgICAgICAgICByYW5nZUhlYWRlciA9ICJieXRlcz0yLTUiLAogICAgICAgICAgICBvcGVuQm9keSA9IGZhbHNlCiAgICAgICAgKSEhCgogICAgICAgIGFzc2VydEVxdWFscygyMDYsIHJlc291cmNlLnN0YXR1c0NvZGUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJieXRlcyAyLTUvMTAiLCByZXNvdXJjZS5oZWFkZXJzWyJDb250ZW50LVJhbmdlIl0pCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIHJlc291cmNlLnN0cmVhbS51c2UgeyBpdC5yZWFkQnl0ZXMoKSB9LnNpemUpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBga25vd24gRVBVQiBleHRlbnNpb24gb3ZlcnJpZGVzIGdlbmVyaWMgb3IgaW5jb3JyZWN0IG1hbmlmZXN0IG1pbWVgKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgImltYWdlL3BuZyIsCiAgICAgICAgICAgIEVwdWJEaXJlY3RSZXNvdXJjZUZhY3RvcnkucmVzb2x2ZWRNaW1lVHlwZSgiT1BTL0ltYWdlcy9Db3Zlci5QTkciLCAiYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtIikKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAiZm9udC93b2ZmMiIsCiAgICAgICAgICAgIEVwdWJEaXJlY3RSZXNvdXJjZUZhY3RvcnkucmVzb2x2ZWRNaW1lVHlwZSgiT1BTL0ZvbnRzL1JlYWRlci5XT0ZGMiIsICJhcHBsaWNhdGlvbi94LWZvbnQtdHRmIikKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAidGV4dC9jc3MiLAogICAgICAgICAgICBFcHViRGlyZWN0UmVzb3VyY2VGYWN0b3J5LnJlc29sdmVkTWltZVR5cGUoIk9QUy9TdHlsZXMvQm9vay5DU1MiLCAidGV4dC9wbGFpbiIpCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHVua25vd24gZXh0ZW5zaW9uIHJldGFpbnMgYSB1c2VmdWwgbWFuaWZlc3QgbWltZWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAiZm9udC9vdGYiLAogICAgICAgICAgICBFcHViRGlyZWN0UmVzb3VyY2VGYWN0b3J5LnJlc29sdmVkTWltZVR5cGUoIk9QUy9Gb250cy9vYmZ1c2NhdGVkLmRhdCIsICJmb250L290ZiIpCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHN0eWxlc2hlZXQgcmVzcG9uc2UgbGV0cyBXZWJWaWV3IGhvbm9yIGl0cyBvd24gY2hhcnNldGAoKSB7CiAgICAgICAgdmFsIGNzc0FyY2hpdmUgPSBNZW1vcnlBcmNoaXZlKG1hcE9mKCJzdHlsZXMvYm9vay5jc3MiIHRvICJAY2hhcnNldCBcIndpbmRvd3MtMTI1MlwiOyIudG9CeXRlQXJyYXkoKSkpCiAgICAgICAgdmFsIHJlc291cmNlID0gRXB1YkRpcmVjdFJlc291cmNlRmFjdG9yeS5vcGVuKAogICAgICAgICAgICBhcmNoaXZlID0gY3NzQXJjaGl2ZSwKICAgICAgICAgICAgcGF0aCA9ICJzdHlsZXMvYm9vay5jc3MiLAogICAgICAgICAgICBkZWNsYXJlZE1pbWVUeXBlID0gInRleHQvY3NzIiwKICAgICAgICAgICAgcmFuZ2VIZWFkZXIgPSBudWxsCiAgICAgICAgKSEhCgogICAgICAgIGFzc2VydEVxdWFscygidGV4dC9jc3MiLCByZXNvdXJjZS5taW1lVHlwZSkKICAgICAgICBhc3NlcnRFcXVhbHMobnVsbCwgcmVzb3VyY2UuZW5jb2RpbmcpCiAgICAgICAgYXNzZXJ0RXF1YWxzKG51bGwsIHJlc291cmNlLmhlYWRlcnNbIlgtQ29udGVudC1UeXBlLU9wdGlvbnMiXSkKICAgICAgICByZXNvdXJjZS5zdHJlYW0uY2xvc2UoKQogICAgfQoKICAgIHByaXZhdGUgY2xhc3MgTWVtb3J5QXJjaGl2ZShwcml2YXRlIHZhbCBlbnRyaWVzOiBNYXA8U3RyaW5nLCBCeXRlQXJyYXk+KSA6IEVwdWJBcmNoaXZlIHsKICAgICAgICBvdmVycmlkZSBmdW4gZXhpc3RzKHBhdGg6IFN0cmluZyk6IEJvb2xlYW4gPSBlbnRyaWVzLmNvbnRhaW5zS2V5KHBhdGgpCiAgICAgICAgb3ZlcnJpZGUgZnVuIGxpc3QoKTogTGlzdDxTdHJpbmc+ID0gZW50cmllcy5rZXlzLnRvTGlzdCgpCiAgICAgICAgb3ZlcnJpZGUgZnVuIHJlYWRCeXRlcyhwYXRoOiBTdHJpbmcsIG1heEJ5dGVzOiBMb25nKTogQnl0ZUFycmF5ID0gZW50cmllcy5nZXRWYWx1ZShwYXRoKQogICAgICAgIG92ZXJyaWRlIGZ1biBlbnRyeVNpemUocGF0aDogU3RyaW5nKTogTG9uZz8gPSBlbnRyaWVzW3BhdGhdPy5zaXplPy50b0xvbmcoKQogICAgICAgIG92ZXJyaWRlIGZ1biBvcGVuU3RyZWFtKHBhdGg6IFN0cmluZykgPSBCeXRlQXJyYXlJbnB1dFN0cmVhbShlbnRyaWVzLmdldFZhbHVlKHBhdGgpKQogICAgICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpID0gVW5pdAogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.direct
+
+import io.legado.app.model.localBook.epubcore.archive.EpubArchive
+import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertEquals
+import org.junit.Test
+import java.io.ByteArrayInputStream
+import java.nio.file.Files
+
+class EpubDirectResourceFactoryTest {
+
+    private val bytes = ByteArray(10) { it.toByte() }
+    private val archive = MemoryArchive(mapOf("media/sample.mp4" to bytes))
+
+    @Test
+    fun `opens bounded byte range`() {
+        val resource = EpubDirectResourceFactory.open(
+            archive,
+            "media/sample.mp4",
+            "video/mp4",
+            "bytes=2-5"
+        )!!
+
+        assertEquals(206, resource.statusCode)
+        assertEquals("bytes 2-5/10", resource.headers["Content-Range"])
+        assertEquals("4", resource.headers["Content-Length"])
+        assertArrayEquals(byteArrayOf(2, 3, 4, 5), resource.stream.use { it.readBytes() })
+    }
+
+    @Test
+    fun `supports suffix range`() {
+        val resource = EpubDirectResourceFactory.open(
+            archive,
+            "media/sample.mp4",
+            null,
+            "bytes=-3"
+        )!!
+
+        assertEquals(206, resource.statusCode)
+        assertArrayEquals(byteArrayOf(7, 8, 9), resource.stream.use { it.readBytes() })
+    }
+
+    @Test
+    fun `rejects unsatisfiable range`() {
+        val resource = EpubDirectResourceFactory.open(
+            archive,
+            "media/sample.mp4",
+            null,
+            "bytes=20-30"
+        )!!
+
+        assertEquals(416, resource.statusCode)
+        assertEquals("bytes */10", resource.headers["Content-Range"])
+        assertEquals("no-store, max-age=0", resource.headers["Cache-Control"])
+        assertEquals("*", resource.headers["Access-Control-Allow-Origin"])
+    }
+
+    @Test
+    fun `range unit is case insensitive and open end is supported`() {
+        val resource = EpubDirectResourceFactory.open(
+            archive,
+            "media/sample.mp4",
+            null,
+            "BYTES = 6-"
+        )!!
+
+        assertEquals(206, resource.statusCode)
+        assertEquals("bytes 6-9/10", resource.headers["Content-Range"])
+        assertArrayEquals(byteArrayOf(6, 7, 8, 9), resource.stream.use { it.readBytes() })
+    }
+
+    @Test
+    fun `multiple ranges are rejected instead of returning misleading first range`() {
+        val resource = EpubDirectResourceFactory.open(
+            archive,
+            "media/sample.mp4",
+            null,
+            "bytes=0-1,4-5"
+        )!!
+
+        assertEquals(416, resource.statusCode)
+        assertEquals("bytes */10", resource.headers["Content-Range"])
+    }
+
+    @Test
+    fun `cached resource keeps range and cache semantics`() {
+        val resource = EpubDirectResourceFactory.open(
+            archive = archive,
+            path = "media/sample.mp4",
+            declaredMimeType = "video/mp4",
+            rangeHeader = "bytes=1-2",
+            cachedBytes = bytes
+        )!!
+
+        assertEquals(206, resource.statusCode)
+        assertEquals("*", resource.headers["Access-Control-Allow-Origin"])
+        assertEquals(
+            "public, max-age=31536000, immutable",
+            resource.headers["Cache-Control"]
+        )
+        assertArrayEquals(byteArrayOf(1, 2), resource.stream.use { it.readBytes() })
+    }
+
+    @Test
+    fun `disk cached range seeks without opening the archive stream`() {
+        val file = Files.createTempFile("epub-direct-range", ".bin").toFile()
+        file.writeBytes(bytes)
+        val archive = object : EpubArchive {
+            override fun exists(path: String): Boolean = true
+            override fun list(): List<String> = listOf("media/sample.mp4")
+            override fun readBytes(path: String, maxBytes: Long): ByteArray = error("unused")
+            override fun entrySize(path: String): Long = bytes.size.toLong()
+            override fun openStream(path: String) = error("archive stream must not be opened")
+            override fun close() = Unit
+        }
+        try {
+            val resource = EpubDirectResourceFactory.open(
+                archive = archive,
+                path = "media/sample.mp4",
+                declaredMimeType = "video/mp4",
+                rangeHeader = "bytes=7-9",
+                cachedFile = file
+            )!!
+
+            assertEquals(206, resource.statusCode)
+            assertArrayEquals(byteArrayOf(7, 8, 9), resource.stream.use { it.readBytes() })
+        } finally {
+            file.delete()
+        }
+    }
+
+    @Test
+    fun `metadata only response does not open the archive stream`() {
+        val archive = object : EpubArchive {
+            override fun exists(path: String): Boolean = true
+            override fun list(): List<String> = listOf("media/sample.mp4")
+            override fun readBytes(path: String, maxBytes: Long): ByteArray = error("unused")
+            override fun entrySize(path: String): Long = bytes.size.toLong()
+            override fun openStream(path: String) = error("HEAD must not open the archive stream")
+            override fun close() = Unit
+        }
+
+        val resource = EpubDirectResourceFactory.open(
+            archive = archive,
+            path = "media/sample.mp4",
+            declaredMimeType = "video/mp4",
+            rangeHeader = "bytes=2-5",
+            openBody = false
+        )!!
+
+        assertEquals(206, resource.statusCode)
+        assertEquals("bytes 2-5/10", resource.headers["Content-Range"])
+        assertEquals(0, resource.stream.use { it.readBytes() }.size)
+    }
+
+    @Test
+    fun `known EPUB extension overrides generic or incorrect manifest mime`() {
+        assertEquals(
+            "image/png",
+            EpubDirectResourceFactory.resolvedMimeType("OPS/Images/Cover.PNG", "application/octet-stream")
+        )
+        assertEquals(
+            "font/woff2",
+            EpubDirectResourceFactory.resolvedMimeType("OPS/Fonts/Reader.WOFF2", "application/x-font-ttf")
+        )
+        assertEquals(
+            "text/css",
+            EpubDirectResourceFactory.resolvedMimeType("OPS/Styles/Book.CSS", "text/plain")
+        )
+    }
+
+    @Test
+    fun `unknown extension retains a useful manifest mime`() {
+        assertEquals(
+            "font/otf",
+            EpubDirectResourceFactory.resolvedMimeType("OPS/Fonts/obfuscated.dat", "font/otf")
+        )
+    }
+
+    @Test
+    fun `stylesheet response lets WebView honor its own charset`() {
+        val cssArchive = MemoryArchive(mapOf("styles/book.css" to "@charset \"windows-1252\";".toByteArray()))
+        val resource = EpubDirectResourceFactory.open(
+            archive = cssArchive,
+            path = "styles/book.css",
+            declaredMimeType = "text/css",
+            rangeHeader = null
+        )!!
+
+        assertEquals("text/css", resource.mimeType)
+        assertEquals(null, resource.encoding)
+        assertEquals(null, resource.headers["X-Content-Type-Options"])
+        resource.stream.close()
+    }
+
+    private class MemoryArchive(private val entries: Map<String, ByteArray>) : EpubArchive {
+        override fun exists(path: String): Boolean = entries.containsKey(path)
+        override fun list(): List<String> = entries.keys.toList()
+        override fun readBytes(path: String, maxBytes: Long): ByteArray = entries.getValue(path)
+        override fun entrySize(path: String): Long? = entries[path]?.size?.toLong()
+        override fun openStream(path: String) = ByteArrayInputStream(entries.getValue(path))
+        override fun close() = Unit
+    }
+}

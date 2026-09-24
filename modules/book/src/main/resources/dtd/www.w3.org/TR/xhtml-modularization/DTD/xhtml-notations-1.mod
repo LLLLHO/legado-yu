@@ -1,1 +1,94 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBOb3RhdGlvbnMgTW9kdWxlICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1ub3RhdGlvbnMtMS5tb2QKCiAgICAgICAgIFRoaXMgaXMgWEhUTUwsIGEgcmVmb3JtdWxhdGlvbiBvZiBIVE1MIGFzIGEgbW9kdWxhciBYTUwgYXBwbGljYXRpb24uCiAgICAgICAgIENvcHlyaWdodCAxOTk4LTIwMDUgVzNDIChNSVQsIEVSQ0lNLCBLZWlvKSwgQWxsIFJpZ2h0cyBSZXNlcnZlZC4KICAgICAgICAgUmV2aXNpb246ICRJZDogeGh0bWwtbm90YXRpb25zLTEubW9kLHYgMS4xIDIwMTAvMDcvMjkgMTM6NDI6NDggYmVydGFpbHMgRXhwICQKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL05PVEFUSU9OUyBYSFRNTCBOb3RhdGlvbnMgMS4wLy9FTiIKICAgICAgICAgICBTWVNURU0gImh0dHA6Ly93d3cudzMub3JnL01hcmtVcC9EVEQveGh0bWwtbm90YXRpb25zLTEubW9kIgoKICAgICAgICAgUmV2aXNpb25zOgogICAgICAgICAobm9uZSkKICAgICAgICAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBOb3RhdGlvbnMKCiAgICAgICAgIGRlZmluZXMgdGhlIGZvbGxvd2luZyBub3RhdGlvbnMsIG1hbnkgb2YgdGhlc2UgaW1wb3J0ZWQgZnJvbQogICAgICAgICBvdGhlciBzcGVjaWZpY2F0aW9ucyBhbmQgc3RhbmRhcmRzLiBXaGVuIGFuIGV4aXN0aW5nIEZQSSBpcwogICAgICAgICBrbm93biwgaXQgaXMgaW5jb3Jwb3JhdGVkIGhlcmUuCiAgICAtLT4KCiAgICA8IS0tIFhNTCBOb3RhdGlvbnMgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KICAgIDwhLS0gU0dNTCBhbmQgWE1MIE5vdGF0aW9ucyAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gVzNDIFhNTCAxLjAgUmVjb21tZW5kYXRpb24gLS0+CiAgICA8IU5PVEFUSU9OIHczYy14bWxQVUJMSUMgIklTTyA4ODc5Ly9OT1RBVElPTiBFeHRlbnNpYmxlIE1hcmt1cCBMYW5ndWFnZSAoWE1MKSAxLjAvL0VOIiA+CgogICAgPCEtLSBYTUwgMS4wIENEQVRBIC0tPgogICAgPCFOT1RBVElPTiBjZGF0YVBVQkxJQyAiLS8vVzNDLy9OT1RBVElPTiBYTUwgMS4wOiBDREFUQS8vRU4iID4KCiAgICA8IS0tIFNHTUwgRm9ybWFsIFB1YmxpYyBJZGVudGlmaWVycyAtLT4KICAgIDwhTk9UQVRJT04gZnBpUFVCTElDICJJU08gODg3OToxOTg2Ly9OT1RBVElPTiBGb3JtYWwgUHVibGljIElkZW50aWZpZXIvL0VOIiA+CgogICAgPCEtLSBYSFRNTCBOb3RhdGlvbnMgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBMZW5ndGggZGVmaW5lZCBmb3IgY2VsbHBhZGRpbmcvY2VsbHNwYWNpbmcgLS0+CgogICAgPCEtLSBubiBmb3IgcGl4ZWxzIG9yIG5uJSBmb3IgcGVyY2VudGFnZSBsZW5ndGggLS0+CiAgICA8IU5PVEFUSU9OIGxlbmd0aFBVQkxJQyAiLS8vVzNDLy9OT1RBVElPTiBYSFRNTCBEYXRhdHlwZTogTGVuZ3RoLy9FTiIgPgoKICAgIDwhLS0gc3BhY2Utc2VwYXJhdGVkIGxpc3Qgb2YgbGluayB0eXBlcyAtLT4KICAgIDwhTk9UQVRJT04gbGlua1R5cGVzUFVCTElDICItLy9XM0MvL05PVEFUSU9OIFhIVE1MIERhdGF0eXBlOiBMaW5rVHlwZXMvL0VOIiA+CgogICAgPCEtLSBzaW5nbGUgb3IgY29tbWEtc2VwYXJhdGVkIGxpc3Qgb2YgbWVkaWEgZGVzY3JpcHRvcnMgLS0+CiAgICA8IU5PVEFUSU9OIG1lZGlhRGVzY1BVQkxJQyAiLS8vVzNDLy9OT1RBVElPTiBYSFRNTCBEYXRhdHlwZTogTWVkaWFEZXNjLy9FTiIgPgoKICAgIDwhLS0gcGl4ZWwsIHBlcmNlbnRhZ2UsIG9yIHJlbGF0aXZlIC0tPgogICAgPCFOT1RBVElPTiBtdWx0aUxlbmd0aFBVQkxJQyAiLS8vVzNDLy9OT1RBVElPTiBYSFRNTCBEYXRhdHlwZTogTXVsdGlMZW5ndGgvL0VOIiA+CgogICAgPCEtLSBvbmUgb3IgbW9yZSBkaWdpdHMgKE5VTUJFUikgLS0+CiAgICA8IU5PVEFUSU9OIG51bWJlclBVQkxJQyAiLS8vVzNDLy9OT1RBVElPTiBYSFRNTCBEYXRhdHlwZTogTnVtYmVyLy9FTiIgPgoKICAgIDwhLS0gaW50ZWdlciByZXByZXNlbnRpbmcgbGVuZ3RoIGluIHBpeGVscyAtLT4KICAgIDwhTk9UQVRJT04gcGl4ZWxzUFVCTElDICItLy9XM0MvL05PVEFUSU9OIFhIVE1MIERhdGF0eXBlOiBQaXhlbHMvL0VOIiA+CgogICAgPCEtLSBzY3JpcHQgZXhwcmVzc2lvbiAtLT4KICAgIDwhTk9UQVRJT04gc2NyaXB0UFVCTElDICItLy9XM0MvL05PVEFUSU9OIFhIVE1MIERhdGF0eXBlOiBTY3JpcHQvL0VOIiA+CgogICAgPCEtLSB0ZXh0dWFsIGNvbnRlbnQgLS0+CiAgICA8IU5PVEFUSU9OIHRleHRQVUJMSUMgIi0vL1czQy8vTk9UQVRJT04gWEhUTUwgRGF0YXR5cGU6IFRleHQvL0VOIiA+CgogICAgPCEtLSBJbXBvcnRlZCBOb3RhdGlvbnMgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBhIHNpbmdsZSBjaGFyYWN0ZXIgZnJvbSBbSVNPMTA2NDZdIC0tPgogICAgPCFOT1RBVElPTiBjaGFyYWN0ZXJQVUJMSUMgIi0vL1czQy8vTk9UQVRJT04gWEhUTUwgRGF0YXR5cGU6IENoYXJhY3Rlci8vRU4iID4KCiAgICA8IS0tIGEgY2hhcmFjdGVyIGVuY29kaW5nLCBhcyBwZXIgW1JGQzIwNDVdIC0tPgogICAgPCFOT1RBVElPTiBjaGFyc2V0UFVCTElDICItLy9XM0MvL05PVEFUSU9OIFhIVE1MIERhdGF0eXBlOiBDaGFyc2V0Ly9FTiIgPgoKICAgIDwhLS0gYSBzcGFjZSBzZXBhcmF0ZWQgbGlzdCBvZiBjaGFyYWN0ZXIgZW5jb2RpbmdzLCBhcyBwZXIgW1JGQzIwNDVdIC0tPgogICAgPCFOT1RBVElPTiBjaGFyc2V0c1BVQkxJQyAiLS8vVzNDLy9OT1RBVElPTiBYSFRNTCBEYXRhdHlwZTogQ2hhcnNldHMvL0VOIiA+CgogICAgPCEtLSBtZWRpYSB0eXBlLCBhcyBwZXIgW1JGQzIwNDVdIC0tPgogICAgPCFOT1RBVElPTiBjb250ZW50VHlwZVBVQkxJQyAiLS8vVzNDLy9OT1RBVElPTiBYSFRNTCBEYXRhdHlwZTogQ29udGVudFR5cGUvL0VOIiA+CgogICAgPCEtLSBjb21tYS1zZXBhcmF0ZWQgbGlzdCBvZiBtZWRpYSB0eXBlcywgYXMgcGVyIFtSRkMyMDQ1XSAtLT4KICAgIDwhTk9UQVRJT04gY29udGVudFR5cGVzUFVCTElDICItLy9XM0MvL05PVEFUSU9OIFhIVE1MIERhdGF0eXBlOiBDb250ZW50VHlwZXMvL0VOIiA+CgogICAgPCEtLSBkYXRlIGFuZCB0aW1lIGluZm9ybWF0aW9uLiBJU08gZGF0ZSBmb3JtYXQgLS0+CiAgICA8IU5PVEFUSU9OIGRhdGV0aW1lUFVCTElDICItLy9XM0MvL05PVEFUSU9OIFhIVE1MIERhdGF0eXBlOiBEYXRldGltZS8vRU4iID4KCiAgICA8IS0tIGEgbGFuZ3VhZ2UgY29kZSwgYXMgcGVyIFtSRkMzMDY2XSAtLT4KICAgIDwhTk9UQVRJT04gbGFuZ3VhZ2VDb2RlUFVCTElDICItLy9XM0MvL05PVEFUSU9OIFhIVE1MIERhdGF0eXBlOiBMYW5ndWFnZUNvZGUvL0VOIiA+CgogICAgPCEtLSBhIFVuaWZvcm0gUmVzb3VyY2UgSWRlbnRpZmllciwgc2VlIFtVUkldIC0tPgogICAgPCFOT1RBVElPTiB1cmlQVUJMSUMgIi0vL1czQy8vTk9UQVRJT04gWEhUTUwgRGF0YXR5cGU6IFVSSS8vRU4iID4KCiAgICA8IS0tIGEgc3BhY2Utc2VwYXJhdGVkIGxpc3Qgb2YgVW5pZm9ybSBSZXNvdXJjZSBJZGVudGlmaWVycywgc2VlIFtVUkldIC0tPgogICAgPCFOT1RBVElPTiB1cmlzUFVCTElDICItLy9XM0MvL05PVEFUSU9OIFhIVE1MIERhdGF0eXBlOiBVUklzLy9FTiIgPgoKICAgIDwhLS0gZW5kIG9mIHhodG1sLW5vdGF0aW9ucy0xLm1vZCAtLT4K
+<!-- ...................................................................... -->
+    <!-- XHTML Notations Module  .............................................. -->
+    <!-- file: xhtml-notations-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-notations-1.mod,v 1.1 2010/07/29 13:42:48 bertails Exp $
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//NOTATIONS XHTML Notations 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-notations-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Notations
+
+         defines the following notations, many of these imported from
+         other specifications and standards. When an existing FPI is
+         known, it is incorporated here.
+    -->
+
+    <!-- XML Notations ..................................... -->
+    <!-- SGML and XML Notations ............................ -->
+
+    <!-- W3C XML 1.0 Recommendation -->
+    <!NOTATION w3c-xmlPUBLIC "ISO 8879//NOTATION Extensible Markup Language (XML) 1.0//EN" >
+
+    <!-- XML 1.0 CDATA -->
+    <!NOTATION cdataPUBLIC "-//W3C//NOTATION XML 1.0: CDATA//EN" >
+
+    <!-- SGML Formal Public Identifiers -->
+    <!NOTATION fpiPUBLIC "ISO 8879:1986//NOTATION Formal Public Identifier//EN" >
+
+    <!-- XHTML Notations ................................... -->
+
+    <!-- Length defined for cellpadding/cellspacing -->
+
+    <!-- nn for pixels or nn% for percentage length -->
+    <!NOTATION lengthPUBLIC "-//W3C//NOTATION XHTML Datatype: Length//EN" >
+
+    <!-- space-separated list of link types -->
+    <!NOTATION linkTypesPUBLIC "-//W3C//NOTATION XHTML Datatype: LinkTypes//EN" >
+
+    <!-- single or comma-separated list of media descriptors -->
+    <!NOTATION mediaDescPUBLIC "-//W3C//NOTATION XHTML Datatype: MediaDesc//EN" >
+
+    <!-- pixel, percentage, or relative -->
+    <!NOTATION multiLengthPUBLIC "-//W3C//NOTATION XHTML Datatype: MultiLength//EN" >
+
+    <!-- one or more digits (NUMBER) -->
+    <!NOTATION numberPUBLIC "-//W3C//NOTATION XHTML Datatype: Number//EN" >
+
+    <!-- integer representing length in pixels -->
+    <!NOTATION pixelsPUBLIC "-//W3C//NOTATION XHTML Datatype: Pixels//EN" >
+
+    <!-- script expression -->
+    <!NOTATION scriptPUBLIC "-//W3C//NOTATION XHTML Datatype: Script//EN" >
+
+    <!-- textual content -->
+    <!NOTATION textPUBLIC "-//W3C//NOTATION XHTML Datatype: Text//EN" >
+
+    <!-- Imported Notations ................................ -->
+
+    <!-- a single character from [ISO10646] -->
+    <!NOTATION characterPUBLIC "-//W3C//NOTATION XHTML Datatype: Character//EN" >
+
+    <!-- a character encoding, as per [RFC2045] -->
+    <!NOTATION charsetPUBLIC "-//W3C//NOTATION XHTML Datatype: Charset//EN" >
+
+    <!-- a space separated list of character encodings, as per [RFC2045] -->
+    <!NOTATION charsetsPUBLIC "-//W3C//NOTATION XHTML Datatype: Charsets//EN" >
+
+    <!-- media type, as per [RFC2045] -->
+    <!NOTATION contentTypePUBLIC "-//W3C//NOTATION XHTML Datatype: ContentType//EN" >
+
+    <!-- comma-separated list of media types, as per [RFC2045] -->
+    <!NOTATION contentTypesPUBLIC "-//W3C//NOTATION XHTML Datatype: ContentTypes//EN" >
+
+    <!-- date and time information. ISO date format -->
+    <!NOTATION datetimePUBLIC "-//W3C//NOTATION XHTML Datatype: Datetime//EN" >
+
+    <!-- a language code, as per [RFC3066] -->
+    <!NOTATION languageCodePUBLIC "-//W3C//NOTATION XHTML Datatype: LanguageCode//EN" >
+
+    <!-- a Uniform Resource Identifier, see [URI] -->
+    <!NOTATION uriPUBLIC "-//W3C//NOTATION XHTML Datatype: URI//EN" >
+
+    <!-- a space-separated list of Uniform Resource Identifiers, see [URI] -->
+    <!NOTATION urisPUBLIC "-//W3C//NOTATION XHTML Datatype: URIs//EN" >
+
+    <!-- end of xhtml-notations-1.mod -->

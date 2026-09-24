@@ -1,1 +1,170 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuU2VhcmNoQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlNlYXJjaEJvb2tTdG9yYWdlUG9saWN5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuc2FuaXRpemVkRm9yU3RvcmFnZQoKcHJpdmF0ZSBjb25zdCB2YWwgU0FGRV9TRUFSQ0hfQk9PS19ST1cgPQogICAgImxlbmd0aChjYXN0KGNvYWxlc2NlKGJvb2tVcmwsICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfQk9PS19VUkxfQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2Uob3JpZ2luLCAnJykgYXMgYmxvYikpIDw9ICR7U2VhcmNoQm9va1N0b3JhZ2VQb2xpY3kuTUFYX09SSUdJTl9CWVRFU30gYW5kICIgKwogICAgICAgICJsZW5ndGgoY2FzdChjb2FsZXNjZShvcmlnaW5OYW1lLCAnJykgYXMgYmxvYikpIDw9ICR7U2VhcmNoQm9va1N0b3JhZ2VQb2xpY3kuTUFYX09SSUdJTl9OQU1FX0JZVEVTfSBhbmQgIiArCiAgICAgICAgImxlbmd0aChjYXN0KGNvYWxlc2NlKG5hbWUsICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfTkFNRV9CWVRFU30gYW5kICIgKwogICAgICAgICJsZW5ndGgoY2FzdChjb2FsZXNjZShhdXRob3IsICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfQVVUSE9SX0JZVEVTfSBhbmQgIiArCiAgICAgICAgImxlbmd0aChjYXN0KGNvYWxlc2NlKGtpbmQsICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfS0lORF9CWVRFU30gYW5kICIgKwogICAgICAgICJsZW5ndGgoY2FzdChjb2FsZXNjZShjb3ZlclVybCwgJycpIGFzIGJsb2IpKSA8PSAke1NlYXJjaEJvb2tTdG9yYWdlUG9saWN5Lk1BWF9DT1ZFUl9VUkxfQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2UoaW50cm8sICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfSU5UUk9fQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2Uod29yZENvdW50LCAnJykgYXMgYmxvYikpIDw9ICR7U2VhcmNoQm9va1N0b3JhZ2VQb2xpY3kuTUFYX1dPUkRfQ09VTlRfQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2UobGF0ZXN0Q2hhcHRlclRpdGxlLCAnJykgYXMgYmxvYikpIDw9ICR7U2VhcmNoQm9va1N0b3JhZ2VQb2xpY3kuTUFYX0NIQVBURVJfVElUTEVfQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2UodG9jVXJsLCAnJykgYXMgYmxvYikpIDw9ICR7U2VhcmNoQm9va1N0b3JhZ2VQb2xpY3kuTUFYX1RPQ19VUkxfQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2UodmFyaWFibGUsICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfVkFSSUFCTEVfQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2UoY2hhcHRlcldvcmRDb3VudFRleHQsICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfQ0hBUFRFUl9XT1JEX0NPVU5UX1RFWFRfQllURVN9IgoKcHJpdmF0ZSBjb25zdCB2YWwgU0FGRV9TRUFSQ0hfQk9PS19ST1dfVDEgPQogICAgImxlbmd0aChjYXN0KGNvYWxlc2NlKHQxLmJvb2tVcmwsICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfQk9PS19VUkxfQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2UodDEub3JpZ2luLCAnJykgYXMgYmxvYikpIDw9ICR7U2VhcmNoQm9va1N0b3JhZ2VQb2xpY3kuTUFYX09SSUdJTl9CWVRFU30gYW5kICIgKwogICAgICAgICJsZW5ndGgoY2FzdChjb2FsZXNjZSh0MS5vcmlnaW5OYW1lLCAnJykgYXMgYmxvYikpIDw9ICR7U2VhcmNoQm9va1N0b3JhZ2VQb2xpY3kuTUFYX09SSUdJTl9OQU1FX0JZVEVTfSBhbmQgIiArCiAgICAgICAgImxlbmd0aChjYXN0KGNvYWxlc2NlKHQxLm5hbWUsICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfTkFNRV9CWVRFU30gYW5kICIgKwogICAgICAgICJsZW5ndGgoY2FzdChjb2FsZXNjZSh0MS5hdXRob3IsICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfQVVUSE9SX0JZVEVTfSBhbmQgIiArCiAgICAgICAgImxlbmd0aChjYXN0KGNvYWxlc2NlKHQxLmtpbmQsICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfS0lORF9CWVRFU30gYW5kICIgKwogICAgICAgICJsZW5ndGgoY2FzdChjb2FsZXNjZSh0MS5jb3ZlclVybCwgJycpIGFzIGJsb2IpKSA8PSAke1NlYXJjaEJvb2tTdG9yYWdlUG9saWN5Lk1BWF9DT1ZFUl9VUkxfQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2UodDEuaW50cm8sICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfSU5UUk9fQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2UodDEud29yZENvdW50LCAnJykgYXMgYmxvYikpIDw9ICR7U2VhcmNoQm9va1N0b3JhZ2VQb2xpY3kuTUFYX1dPUkRfQ09VTlRfQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2UodDEubGF0ZXN0Q2hhcHRlclRpdGxlLCAnJykgYXMgYmxvYikpIDw9ICR7U2VhcmNoQm9va1N0b3JhZ2VQb2xpY3kuTUFYX0NIQVBURVJfVElUTEVfQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2UodDEudG9jVXJsLCAnJykgYXMgYmxvYikpIDw9ICR7U2VhcmNoQm9va1N0b3JhZ2VQb2xpY3kuTUFYX1RPQ19VUkxfQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2UodDEudmFyaWFibGUsICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfVkFSSUFCTEVfQllURVN9IGFuZCAiICsKICAgICAgICAibGVuZ3RoKGNhc3QoY29hbGVzY2UodDEuY2hhcHRlcldvcmRDb3VudFRleHQsICcnKSBhcyBibG9iKSkgPD0gJHtTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5NQVhfQ0hBUFRFUl9XT1JEX0NPVU5UX1RFWFRfQllURVN9IgoKcHJpdmF0ZSBjb25zdCB2YWwgU0VBUkNIX0JPT0tfU1RPUkFHRV9CQVRDSF9TSVpFID0gMTYKCkBEYW8KaW50ZXJmYWNlIFNlYXJjaEJvb2tEYW8gewoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSBzZWFyY2hCb29rcyB3aGVyZSBib29rVXJsID0gOmJvb2tVcmwgYW5kICRTQUZFX1NFQVJDSF9CT09LX1JPVyIpCiAgICBmdW4gZ2V0U2VhcmNoQm9vayhib29rVXJsOiBTdHJpbmcpOiBTZWFyY2hCb29rPwoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSBzZWFyY2hCb29rcyB3aGVyZSBuYW1lID0gOm5hbWUgYW5kIGF1dGhvciA9IDphdXRob3IgYW5kIG9yaWdpbiBpbiAoc2VsZWN0IGJvb2tTb3VyY2VVcmwgZnJvbSBib29rX3NvdXJjZXMpIGFuZCAkU0FGRV9TRUFSQ0hfQk9PS19ST1cgb3JkZXIgYnkgb3JpZ2luT3JkZXIgbGltaXQgMSIpCiAgICBmdW4gZ2V0Rmlyc3RCeU5hbWVBdXRob3IobmFtZTogU3RyaW5nLCBhdXRob3I6IFN0cmluZyk6IFNlYXJjaEJvb2s/CgogICAgQFF1ZXJ5KAogICAgICAgICIiInNlbGVjdCB0MS5uYW1lLCB0MS5hdXRob3IsIHQxLm9yaWdpbiwgdDEub3JpZ2luTmFtZSwgdDEuY292ZXJVcmwsIHQxLmJvb2tVcmwsIAogICAgICAgIHQxLnR5cGUsIHQxLnRpbWUsIHQxLmludHJvLCB0MS5raW5kLCB0MS5sYXRlc3RDaGFwdGVyVGl0bGUsIHQxLnRvY1VybCwgdDEudmFyaWFibGUsIAogICAgICAgIHQxLndvcmRDb3VudCwgdDIuY3VzdG9tT3JkZXIgYXMgb3JpZ2luT3JkZXIsIHQxLmNoYXB0ZXJXb3JkQ291bnRUZXh0LCB0MS5yZXNwb25kVGltZSwgdDEuY2hhcHRlcldvcmRDb3VudAogICAgICAgIGZyb20gc2VhcmNoQm9va3MgYXMgdDEgaW5uZXIgam9pbiBib29rX3NvdXJjZXMgYXMgdDIKICAgICAgICBvbiB0MS5vcmlnaW4gPSB0Mi5ib29rU291cmNlVXJsIAogICAgICAgIHdoZXJlIHQxLm5hbWUgPSA6bmFtZSBhbmQgdDEuYXV0aG9yIGxpa2UgJyUnfHw6YXV0aG9yfHwnJScgCiAgICAgICAgYW5kIHQyLmVuYWJsZWQgPSAxIGFuZCB0Mi5ib29rU291cmNlR3JvdXAgbGlrZSAnJSd8fDpzb3VyY2VHcm91cHx8JyUnCiAgICAgICAgYW5kICRTQUZFX1NFQVJDSF9CT09LX1JPV19UMQogICAgICAgIG9yZGVyIGJ5IHQyLmN1c3RvbU9yZGVyIiIiCiAgICApCiAgICBmdW4gY2hhbmdlU291cmNlQnlHcm91cChuYW1lOiBTdHJpbmcsIGF1dGhvcjogU3RyaW5nLCBzb3VyY2VHcm91cDogU3RyaW5nKTogTGlzdDxTZWFyY2hCb29rPgoKICAgIEBRdWVyeSgKICAgICAgICAiIiJzZWxlY3QgdDEubmFtZSwgdDEuYXV0aG9yLCB0MS5vcmlnaW4sIHQxLm9yaWdpbk5hbWUsIHQxLmNvdmVyVXJsLCB0MS5ib29rVXJsLCAKICAgICAgICB0MS50eXBlLCB0MS50aW1lLCB0MS5pbnRybywgdDEua2luZCwgdDEubGF0ZXN0Q2hhcHRlclRpdGxlLCB0MS50b2NVcmwsIHQxLnZhcmlhYmxlLCAKICAgICAgICB0MS53b3JkQ291bnQsIHQyLmN1c3RvbU9yZGVyIGFzIG9yaWdpbk9yZGVyLCB0MS5jaGFwdGVyV29yZENvdW50VGV4dCwgdDEucmVzcG9uZFRpbWUsIHQxLmNoYXB0ZXJXb3JkQ291bnQKICAgICAgICBmcm9tIHNlYXJjaEJvb2tzIGFzIHQxIGlubmVyIGpvaW4gYm9va19zb3VyY2VzIGFzIHQyCiAgICAgICAgb24gdDEub3JpZ2luID0gdDIuYm9va1NvdXJjZVVybCAKICAgICAgICB3aGVyZSB0MS5uYW1lID0gOm5hbWUgYW5kIHQxLmF1dGhvciBsaWtlICclJ3x8OmF1dGhvcnx8JyUnCiAgICAgICAgYW5kIHQyLmJvb2tTb3VyY2VHcm91cCBsaWtlICclJ3x8OnNvdXJjZUdyb3VwfHwnJScKICAgICAgICBhbmQgKG9yaWdpbk5hbWUgbGlrZSAnJSd8fDprZXl8fCclJyBvciB0MS5sYXRlc3RDaGFwdGVyVGl0bGUgbGlrZSAnJSd8fDprZXl8fCclJykKICAgICAgICBhbmQgdDIuZW5hYmxlZCA9IDEKICAgICAgICBhbmQgJFNBRkVfU0VBUkNIX0JPT0tfUk9XX1QxCiAgICAgICAgb3JkZXIgYnkgdDIuY3VzdG9tT3JkZXIiIiIKICAgICkKICAgIGZ1biBjaGFuZ2VTb3VyY2VTZWFyY2goCiAgICAgICAgbmFtZTogU3RyaW5nLAogICAgICAgIGF1dGhvcjogU3RyaW5nLAogICAgICAgIGtleTogU3RyaW5nLAogICAgICAgIHNvdXJjZUdyb3VwOiBTdHJpbmcKICAgICk6IExpc3Q8U2VhcmNoQm9vaz4KCiAgICBAUXVlcnkoCiAgICAgICAgIiIiCiAgICAgICAgc2VsZWN0IHQxLm5hbWUsIHQxLmF1dGhvciwgdDEub3JpZ2luLCB0MS5vcmlnaW5OYW1lLCB0MS5jb3ZlclVybCwgdDEuYm9va1VybCwgCiAgICAgICAgdDEudHlwZSwgdDEudGltZSwgdDEuaW50cm8sIHQxLmtpbmQsIHQxLmxhdGVzdENoYXB0ZXJUaXRsZSwgdDEudG9jVXJsLCB0MS52YXJpYWJsZSwgCiAgICAgICAgdDEud29yZENvdW50LCB0Mi5jdXN0b21PcmRlciBhcyBvcmlnaW5PcmRlciwgdDEuY2hhcHRlcldvcmRDb3VudFRleHQsIHQxLnJlc3BvbmRUaW1lLCB0MS5jaGFwdGVyV29yZENvdW50CiAgICAgICAgZnJvbSBzZWFyY2hCb29rcyBhcyB0MSBpbm5lciBqb2luIGJvb2tfc291cmNlcyBhcyB0MgogICAgICAgIG9uIHQxLm9yaWdpbiA9IHQyLmJvb2tTb3VyY2VVcmwgCiAgICAgICAgd2hlcmUgdDEubmFtZSA9IDpuYW1lIGFuZCB0MS5hdXRob3IgPSA6YXV0aG9yIGFuZCB0MS5jb3ZlclVybCBpcyBub3QgbnVsbCBhbmQgdDEuY292ZXJVcmwgPD4gJycgYW5kIHQyLmVuYWJsZWQgPSAxCiAgICAgICAgYW5kICRTQUZFX1NFQVJDSF9CT09LX1JPV19UMQogICAgICAgIG9yZGVyIGJ5IHQyLmN1c3RvbU9yZGVyCiAgICAgICAgIiIiCiAgICApCiAgICBmdW4gZ2V0RW5hYmxlSGFzQ292ZXIobmFtZTogU3RyaW5nLCBhdXRob3I6IFN0cmluZyk6IExpc3Q8U2VhcmNoQm9vaz4KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biBpbnNlcnRSYXcodmFyYXJnIHNlYXJjaEJvb2s6IFNlYXJjaEJvb2spOiBMaXN0PExvbmc+CgogICAgQFRyYW5zYWN0aW9uCiAgICBmdW4gaW5zZXJ0KHZhcmFyZyBzZWFyY2hCb29rOiBTZWFyY2hCb29rKTogTGlzdDxMb25nPiB7CiAgICAgICAgdmFsIHNhZmVCb29rcyA9IEFycmF5TGlzdDxTZWFyY2hCb29rPihTRUFSQ0hfQk9PS19TVE9SQUdFX0JBVENIX1NJWkUpCiAgICAgICAgdmFsIHNhZmVJbmRpY2VzID0gQXJyYXlMaXN0PEludD4oU0VBUkNIX0JPT0tfU1RPUkFHRV9CQVRDSF9TSVpFKQogICAgICAgIHZhbCByZXN1bHQgPSBNdXRhYmxlTGlzdChzZWFyY2hCb29rLnNpemUpIHsgLTFMIH0KICAgICAgICBmdW4gZmx1c2hCYXRjaCgpIHsKICAgICAgICAgICAgaWYgKHNhZmVCb29rcy5pc0VtcHR5KCkpIHJldHVybgogICAgICAgICAgICB2YWwgaW5zZXJ0ZWRJZHMgPSBpbnNlcnRSYXcoKnNhZmVCb29rcy50b1R5cGVkQXJyYXkoKSkKICAgICAgICAgICAgc2FmZUluZGljZXMuZm9yRWFjaEluZGV4ZWQgeyBzYWZlSW5kZXgsIG9yaWdpbmFsSW5kZXggLT4KICAgICAgICAgICAgICAgIHJlc3VsdFtvcmlnaW5hbEluZGV4XSA9IGluc2VydGVkSWRzW3NhZmVJbmRleF0KICAgICAgICAgICAgfQogICAgICAgICAgICBzYWZlQm9va3MuY2xlYXIoKQogICAgICAgICAgICBzYWZlSW5kaWNlcy5jbGVhcigpCiAgICAgICAgfQogICAgICAgIHNlYXJjaEJvb2suZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgYm9vayAtPgogICAgICAgICAgICB2YWwgc2FmZUJvb2sgPSBib29rLnNhbml0aXplZEZvclN0b3JhZ2UoKQogICAgICAgICAgICBpZiAoc2FmZUJvb2sgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgc2FmZUJvb2tzLmFkZChzYWZlQm9vaykKICAgICAgICAgICAgICAgIHNhZmVJbmRpY2VzLmFkZChpbmRleCkKICAgICAgICAgICAgICAgIGlmIChzYWZlQm9va3Muc2l6ZSA9PSBTRUFSQ0hfQk9PS19TVE9SQUdFX0JBVENIX1NJWkUpIHsKICAgICAgICAgICAgICAgICAgICBmbHVzaEJhdGNoKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBmbHVzaEJhdGNoKCkKICAgICAgICByZXR1cm4gcmVzdWx0CiAgICB9CgogICAgQFF1ZXJ5KCJkZWxldGUgZnJvbSBzZWFyY2hCb29rcyB3aGVyZSBuYW1lID0gOm5hbWUgYW5kIGF1dGhvciA9IDphdXRob3IiKQogICAgZnVuIGNsZWFyKG5hbWU6IFN0cmluZywgYXV0aG9yOiBTdHJpbmcpCgogICAgQFF1ZXJ5KCJkZWxldGUgZnJvbSBzZWFyY2hCb29rcyB3aGVyZSB0aW1lIDwgOnRpbWUiKQogICAgZnVuIGNsZWFyRXhwaXJlZCh0aW1lOiBMb25nKQoKICAgIEBRdWVyeSgiZGVsZXRlIGZyb20gc2VhcmNoQm9va3Mgd2hlcmUgbm90ICgkU0FGRV9TRUFSQ0hfQk9PS19ST1cpIikKICAgIGZ1biBjbGVhclVuc2FmZVJvd3MoKTogSW50CgogICAgQFVwZGF0ZQogICAgZnVuIHVwZGF0ZVJhdyh2YXJhcmcgc2VhcmNoQm9vazogU2VhcmNoQm9vaykKCiAgICBAVHJhbnNhY3Rpb24KICAgIGZ1biB1cGRhdGUodmFyYXJnIHNlYXJjaEJvb2s6IFNlYXJjaEJvb2spIHsKICAgICAgICB2YWwgc2FmZUJvb2tzID0gQXJyYXlMaXN0PFNlYXJjaEJvb2s+KFNFQVJDSF9CT09LX1NUT1JBR0VfQkFUQ0hfU0laRSkKICAgICAgICBmdW4gZmx1c2hCYXRjaCgpIHsKICAgICAgICAgICAgaWYgKHNhZmVCb29rcy5pc0VtcHR5KCkpIHJldHVybgogICAgICAgICAgICB1cGRhdGVSYXcoKnNhZmVCb29rcy50b1R5cGVkQXJyYXkoKSkKICAgICAgICAgICAgc2FmZUJvb2tzLmNsZWFyKCkKICAgICAgICB9CiAgICAgICAgc2VhcmNoQm9vay5mb3JFYWNoIHsgYm9vayAtPgogICAgICAgICAgICBib29rLnNhbml0aXplZEZvclN0b3JhZ2UoKT8ubGV0IHsKICAgICAgICAgICAgICAgIHNhZmVCb29rcy5hZGQoaXQpCiAgICAgICAgICAgICAgICBpZiAoc2FmZUJvb2tzLnNpemUgPT0gU0VBUkNIX0JPT0tfU1RPUkFHRV9CQVRDSF9TSVpFKSB7CiAgICAgICAgICAgICAgICAgICAgZmx1c2hCYXRjaCgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgZmx1c2hCYXRjaCgpCiAgICB9CgogICAgQERlbGV0ZQogICAgZnVuIGRlbGV0ZVJhdyh2YXJhcmcgc2VhcmNoQm9vazogU2VhcmNoQm9vaykKCiAgICBAVHJhbnNhY3Rpb24KICAgIGZ1biBkZWxldGUodmFyYXJnIHNlYXJjaEJvb2s6IFNlYXJjaEJvb2spIHsKICAgICAgICB2YWwgc2FmZUJvb2tzID0gc2VhcmNoQm9vay5maWx0ZXIgewogICAgICAgICAgICBTZWFyY2hCb29rU3RvcmFnZVBvbGljeS5jbGVhbnVwQm9va1VybChpdC5ib29rVXJsKSAhPSBudWxsCiAgICAgICAgfQogICAgICAgIGlmIChzYWZlQm9va3MuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIGRlbGV0ZVJhdygqc2FmZUJvb2tzLnRvVHlwZWRBcnJheSgpKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.data.dao
+
+import androidx.room.*
+import io.legado.app.data.entities.SearchBook
+import io.legado.app.data.entities.SearchBookStoragePolicy
+import io.legado.app.data.entities.sanitizedForStorage
+
+private const val SAFE_SEARCH_BOOK_ROW =
+    "length(cast(coalesce(bookUrl, '') as blob)) <= ${SearchBookStoragePolicy.MAX_BOOK_URL_BYTES} and " +
+        "length(cast(coalesce(origin, '') as blob)) <= ${SearchBookStoragePolicy.MAX_ORIGIN_BYTES} and " +
+        "length(cast(coalesce(originName, '') as blob)) <= ${SearchBookStoragePolicy.MAX_ORIGIN_NAME_BYTES} and " +
+        "length(cast(coalesce(name, '') as blob)) <= ${SearchBookStoragePolicy.MAX_NAME_BYTES} and " +
+        "length(cast(coalesce(author, '') as blob)) <= ${SearchBookStoragePolicy.MAX_AUTHOR_BYTES} and " +
+        "length(cast(coalesce(kind, '') as blob)) <= ${SearchBookStoragePolicy.MAX_KIND_BYTES} and " +
+        "length(cast(coalesce(coverUrl, '') as blob)) <= ${SearchBookStoragePolicy.MAX_COVER_URL_BYTES} and " +
+        "length(cast(coalesce(intro, '') as blob)) <= ${SearchBookStoragePolicy.MAX_INTRO_BYTES} and " +
+        "length(cast(coalesce(wordCount, '') as blob)) <= ${SearchBookStoragePolicy.MAX_WORD_COUNT_BYTES} and " +
+        "length(cast(coalesce(latestChapterTitle, '') as blob)) <= ${SearchBookStoragePolicy.MAX_CHAPTER_TITLE_BYTES} and " +
+        "length(cast(coalesce(tocUrl, '') as blob)) <= ${SearchBookStoragePolicy.MAX_TOC_URL_BYTES} and " +
+        "length(cast(coalesce(variable, '') as blob)) <= ${SearchBookStoragePolicy.MAX_VARIABLE_BYTES} and " +
+        "length(cast(coalesce(chapterWordCountText, '') as blob)) <= ${SearchBookStoragePolicy.MAX_CHAPTER_WORD_COUNT_TEXT_BYTES}"
+
+private const val SAFE_SEARCH_BOOK_ROW_T1 =
+    "length(cast(coalesce(t1.bookUrl, '') as blob)) <= ${SearchBookStoragePolicy.MAX_BOOK_URL_BYTES} and " +
+        "length(cast(coalesce(t1.origin, '') as blob)) <= ${SearchBookStoragePolicy.MAX_ORIGIN_BYTES} and " +
+        "length(cast(coalesce(t1.originName, '') as blob)) <= ${SearchBookStoragePolicy.MAX_ORIGIN_NAME_BYTES} and " +
+        "length(cast(coalesce(t1.name, '') as blob)) <= ${SearchBookStoragePolicy.MAX_NAME_BYTES} and " +
+        "length(cast(coalesce(t1.author, '') as blob)) <= ${SearchBookStoragePolicy.MAX_AUTHOR_BYTES} and " +
+        "length(cast(coalesce(t1.kind, '') as blob)) <= ${SearchBookStoragePolicy.MAX_KIND_BYTES} and " +
+        "length(cast(coalesce(t1.coverUrl, '') as blob)) <= ${SearchBookStoragePolicy.MAX_COVER_URL_BYTES} and " +
+        "length(cast(coalesce(t1.intro, '') as blob)) <= ${SearchBookStoragePolicy.MAX_INTRO_BYTES} and " +
+        "length(cast(coalesce(t1.wordCount, '') as blob)) <= ${SearchBookStoragePolicy.MAX_WORD_COUNT_BYTES} and " +
+        "length(cast(coalesce(t1.latestChapterTitle, '') as blob)) <= ${SearchBookStoragePolicy.MAX_CHAPTER_TITLE_BYTES} and " +
+        "length(cast(coalesce(t1.tocUrl, '') as blob)) <= ${SearchBookStoragePolicy.MAX_TOC_URL_BYTES} and " +
+        "length(cast(coalesce(t1.variable, '') as blob)) <= ${SearchBookStoragePolicy.MAX_VARIABLE_BYTES} and " +
+        "length(cast(coalesce(t1.chapterWordCountText, '') as blob)) <= ${SearchBookStoragePolicy.MAX_CHAPTER_WORD_COUNT_TEXT_BYTES}"
+
+private const val SEARCH_BOOK_STORAGE_BATCH_SIZE = 16
+
+@Dao
+interface SearchBookDao {
+
+    @Query("select * from searchBooks where bookUrl = :bookUrl and $SAFE_SEARCH_BOOK_ROW")
+    fun getSearchBook(bookUrl: String): SearchBook?
+
+    @Query("select * from searchBooks where name = :name and author = :author and origin in (select bookSourceUrl from book_sources) and $SAFE_SEARCH_BOOK_ROW order by originOrder limit 1")
+    fun getFirstByNameAuthor(name: String, author: String): SearchBook?
+
+    @Query(
+        """select t1.name, t1.author, t1.origin, t1.originName, t1.coverUrl, t1.bookUrl, 
+        t1.type, t1.time, t1.intro, t1.kind, t1.latestChapterTitle, t1.tocUrl, t1.variable, 
+        t1.wordCount, t2.customOrder as originOrder, t1.chapterWordCountText, t1.respondTime, t1.chapterWordCount
+        from searchBooks as t1 inner join book_sources as t2
+        on t1.origin = t2.bookSourceUrl 
+        where t1.name = :name and t1.author like '%'||:author||'%' 
+        and t2.enabled = 1 and t2.bookSourceGroup like '%'||:sourceGroup||'%'
+        and $SAFE_SEARCH_BOOK_ROW_T1
+        order by t2.customOrder"""
+    )
+    fun changeSourceByGroup(name: String, author: String, sourceGroup: String): List<SearchBook>
+
+    @Query(
+        """select t1.name, t1.author, t1.origin, t1.originName, t1.coverUrl, t1.bookUrl, 
+        t1.type, t1.time, t1.intro, t1.kind, t1.latestChapterTitle, t1.tocUrl, t1.variable, 
+        t1.wordCount, t2.customOrder as originOrder, t1.chapterWordCountText, t1.respondTime, t1.chapterWordCount
+        from searchBooks as t1 inner join book_sources as t2
+        on t1.origin = t2.bookSourceUrl 
+        where t1.name = :name and t1.author like '%'||:author||'%'
+        and t2.bookSourceGroup like '%'||:sourceGroup||'%'
+        and (originName like '%'||:key||'%' or t1.latestChapterTitle like '%'||:key||'%')
+        and t2.enabled = 1
+        and $SAFE_SEARCH_BOOK_ROW_T1
+        order by t2.customOrder"""
+    )
+    fun changeSourceSearch(
+        name: String,
+        author: String,
+        key: String,
+        sourceGroup: String
+    ): List<SearchBook>
+
+    @Query(
+        """
+        select t1.name, t1.author, t1.origin, t1.originName, t1.coverUrl, t1.bookUrl, 
+        t1.type, t1.time, t1.intro, t1.kind, t1.latestChapterTitle, t1.tocUrl, t1.variable, 
+        t1.wordCount, t2.customOrder as originOrder, t1.chapterWordCountText, t1.respondTime, t1.chapterWordCount
+        from searchBooks as t1 inner join book_sources as t2
+        on t1.origin = t2.bookSourceUrl 
+        where t1.name = :name and t1.author = :author and t1.coverUrl is not null and t1.coverUrl <> '' and t2.enabled = 1
+        and $SAFE_SEARCH_BOOK_ROW_T1
+        order by t2.customOrder
+        """
+    )
+    fun getEnableHasCover(name: String, author: String): List<SearchBook>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insertRaw(vararg searchBook: SearchBook): List<Long>
+
+    @Transaction
+    fun insert(vararg searchBook: SearchBook): List<Long> {
+        val safeBooks = ArrayList<SearchBook>(SEARCH_BOOK_STORAGE_BATCH_SIZE)
+        val safeIndices = ArrayList<Int>(SEARCH_BOOK_STORAGE_BATCH_SIZE)
+        val result = MutableList(searchBook.size) { -1L }
+        fun flushBatch() {
+            if (safeBooks.isEmpty()) return
+            val insertedIds = insertRaw(*safeBooks.toTypedArray())
+            safeIndices.forEachIndexed { safeIndex, originalIndex ->
+                result[originalIndex] = insertedIds[safeIndex]
+            }
+            safeBooks.clear()
+            safeIndices.clear()
+        }
+        searchBook.forEachIndexed { index, book ->
+            val safeBook = book.sanitizedForStorage()
+            if (safeBook != null) {
+                safeBooks.add(safeBook)
+                safeIndices.add(index)
+                if (safeBooks.size == SEARCH_BOOK_STORAGE_BATCH_SIZE) {
+                    flushBatch()
+                }
+            }
+        }
+        flushBatch()
+        return result
+    }
+
+    @Query("delete from searchBooks where name = :name and author = :author")
+    fun clear(name: String, author: String)
+
+    @Query("delete from searchBooks where time < :time")
+    fun clearExpired(time: Long)
+
+    @Query("delete from searchBooks where not ($SAFE_SEARCH_BOOK_ROW)")
+    fun clearUnsafeRows(): Int
+
+    @Update
+    fun updateRaw(vararg searchBook: SearchBook)
+
+    @Transaction
+    fun update(vararg searchBook: SearchBook) {
+        val safeBooks = ArrayList<SearchBook>(SEARCH_BOOK_STORAGE_BATCH_SIZE)
+        fun flushBatch() {
+            if (safeBooks.isEmpty()) return
+            updateRaw(*safeBooks.toTypedArray())
+            safeBooks.clear()
+        }
+        searchBook.forEach { book ->
+            book.sanitizedForStorage()?.let {
+                safeBooks.add(it)
+                if (safeBooks.size == SEARCH_BOOK_STORAGE_BATCH_SIZE) {
+                    flushBatch()
+                }
+            }
+        }
+        flushBatch()
+    }
+
+    @Delete
+    fun deleteRaw(vararg searchBook: SearchBook)
+
+    @Transaction
+    fun delete(vararg searchBook: SearchBook) {
+        val safeBooks = searchBook.filter {
+            SearchBookStoragePolicy.cleanupBookUrl(it.bookUrl) != null
+        }
+        if (safeBooks.isNotEmpty()) {
+            deleteRaw(*safeBooks.toTypedArray())
+        }
+    }
+}

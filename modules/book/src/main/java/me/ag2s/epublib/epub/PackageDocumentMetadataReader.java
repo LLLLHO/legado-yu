@@ -1,1 +1,225 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZXB1YjsKCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nOwoKaW1wb3J0IG9yZy53M2MuZG9tLkRvY3VtZW50OwppbXBvcnQgb3JnLnczYy5kb20uRWxlbWVudDsKaW1wb3J0IG9yZy53M2MuZG9tLk5vZGU7CmltcG9ydCBvcmcudzNjLmRvbS5Ob2RlTGlzdDsKCmltcG9ydCBqYXZhLnV0aWwuQXJyYXlMaXN0OwppbXBvcnQgamF2YS51dGlsLkhhc2hNYXA7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKaW1wb3J0IGphdmEudXRpbC5NYXA7CgppbXBvcnQgamF2YXgueG1sLm5hbWVzcGFjZS5RTmFtZTsKCmltcG9ydCBtZS5hZzJzLmVwdWJsaWIuZG9tYWluLkF1dGhvcjsKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5kb21haW4uRGF0ZTsKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5kb21haW4uSWRlbnRpZmllcjsKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5kb21haW4uTWV0YWRhdGE7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC5TdHJpbmdVdGlsOwoKLyoqCiAqIFJlYWRzIHRoZSBwYWNrYWdlIGRvY3VtZW50IG1ldGFkYXRhLgogKiA8cD4KICogSW4gaXRzIG93biBzZXBhcmF0ZSBjbGFzcyBiZWNhdXNlIHRoZSBQYWNrYWdlRG9jdW1lbnRSZWFkZXIgYmVjYW1lIGEgYml0IGxhcmdlIGFuZCB1bndpZWxkeS4KICoKICogQGF1dGhvciBwYXVsCiAqLwovLyBwYWNrYWdlCmNsYXNzIFBhY2thZ2VEb2N1bWVudE1ldGFkYXRhUmVhZGVyIGV4dGVuZHMgUGFja2FnZURvY3VtZW50QmFzZSB7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIFRBRyA9IFBhY2thZ2VEb2N1bWVudE1ldGFkYXRhUmVhZGVyLmNsYXNzLmdldE5hbWUoKTsKCiAgICBwdWJsaWMgc3RhdGljIE1ldGFkYXRhIHJlYWRNZXRhZGF0YShEb2N1bWVudCBwYWNrYWdlRG9jdW1lbnQpIHsKICAgICAgICBNZXRhZGF0YSByZXN1bHQgPSBuZXcgTWV0YWRhdGEoKTsKICAgICAgICBFbGVtZW50IG1ldGFkYXRhRWxlbWVudCA9IERPTVV0aWwKICAgICAgICAgICAgICAgIC5nZXRGaXJzdEVsZW1lbnRCeVRhZ05hbWVOUyhwYWNrYWdlRG9jdW1lbnQuZ2V0RG9jdW1lbnRFbGVtZW50KCksCiAgICAgICAgICAgICAgICAgICAgICAgIE5BTUVTUEFDRV9PUEYsIE9QRlRhZ3MubWV0YWRhdGEpOwogICAgICAgIGlmIChtZXRhZGF0YUVsZW1lbnQgPT0gbnVsbCkgewogICAgICAgICAgICBMb2cuZShUQUcsICJQYWNrYWdlIGRvZXMgbm90IGNvbnRhaW4gZWxlbWVudCAiICsgT1BGVGFncy5tZXRhZGF0YSk7CiAgICAgICAgICAgIHJldHVybiByZXN1bHQ7CiAgICAgICAgfQogICAgICAgIHJlc3VsdC5zZXRUaXRsZXMoRE9NVXRpbAogICAgICAgICAgICAgICAgLmdldEVsZW1lbnRzVGV4dENoaWxkKG1ldGFkYXRhRWxlbWVudCwgTkFNRVNQQUNFX0RVQkxJTl9DT1JFLAogICAgICAgICAgICAgICAgICAgICAgICBEQ1RhZ3MudGl0bGUpKTsKICAgICAgICByZXN1bHQuc2V0UHVibGlzaGVycyhET01VdGlsCiAgICAgICAgICAgICAgICAuZ2V0RWxlbWVudHNUZXh0Q2hpbGQobWV0YWRhdGFFbGVtZW50LCBOQU1FU1BBQ0VfRFVCTElOX0NPUkUsCiAgICAgICAgICAgICAgICAgICAgICAgIERDVGFncy5wdWJsaXNoZXIpKTsKICAgICAgICByZXN1bHQuc2V0RGVzY3JpcHRpb25zKERPTVV0aWwKICAgICAgICAgICAgICAgIC5nZXRFbGVtZW50c1RleHRDaGlsZChtZXRhZGF0YUVsZW1lbnQsIE5BTUVTUEFDRV9EVUJMSU5fQ09SRSwKICAgICAgICAgICAgICAgICAgICAgICAgRENUYWdzLmRlc2NyaXB0aW9uKSk7CiAgICAgICAgcmVzdWx0LnNldFJpZ2h0cyhET01VdGlsCiAgICAgICAgICAgICAgICAuZ2V0RWxlbWVudHNUZXh0Q2hpbGQobWV0YWRhdGFFbGVtZW50LCBOQU1FU1BBQ0VfRFVCTElOX0NPUkUsCiAgICAgICAgICAgICAgICAgICAgICAgIERDVGFncy5yaWdodHMpKTsKICAgICAgICByZXN1bHQuc2V0VHlwZXMoRE9NVXRpbAogICAgICAgICAgICAgICAgLmdldEVsZW1lbnRzVGV4dENoaWxkKG1ldGFkYXRhRWxlbWVudCwgTkFNRVNQQUNFX0RVQkxJTl9DT1JFLAogICAgICAgICAgICAgICAgICAgICAgICBEQ1RhZ3MudHlwZSkpOwogICAgICAgIHJlc3VsdC5zZXRTdWJqZWN0cyhET01VdGlsCiAgICAgICAgICAgICAgICAuZ2V0RWxlbWVudHNUZXh0Q2hpbGQobWV0YWRhdGFFbGVtZW50LCBOQU1FU1BBQ0VfRFVCTElOX0NPUkUsCiAgICAgICAgICAgICAgICAgICAgICAgIERDVGFncy5zdWJqZWN0KSk7CiAgICAgICAgcmVzdWx0LnNldElkZW50aWZpZXJzKHJlYWRJZGVudGlmaWVycyhtZXRhZGF0YUVsZW1lbnQpKTsKICAgICAgICByZXN1bHQuc2V0QXV0aG9ycyhyZWFkQ3JlYXRvcnMobWV0YWRhdGFFbGVtZW50KSk7CiAgICAgICAgcmVzdWx0LnNldENvbnRyaWJ1dG9ycyhyZWFkQ29udHJpYnV0b3JzKG1ldGFkYXRhRWxlbWVudCkpOwogICAgICAgIHJlc3VsdC5zZXREYXRlcyhyZWFkRGF0ZXMobWV0YWRhdGFFbGVtZW50KSk7CiAgICAgICAgcmVzdWx0LnNldE90aGVyUHJvcGVydGllcyhyZWFkT3RoZXJQcm9wZXJ0aWVzKG1ldGFkYXRhRWxlbWVudCkpOwogICAgICAgIHJlc3VsdC5zZXRNZXRhQXR0cmlidXRlcyhyZWFkTWV0YVByb3BlcnRpZXMobWV0YWRhdGFFbGVtZW50KSk7CiAgICAgICAgRWxlbWVudCBsYW5ndWFnZVRhZyA9IERPTVV0aWwKICAgICAgICAgICAgICAgIC5nZXRGaXJzdEVsZW1lbnRCeVRhZ05hbWVOUyhtZXRhZGF0YUVsZW1lbnQsIE5BTUVTUEFDRV9EVUJMSU5fQ09SRSwKICAgICAgICAgICAgICAgICAgICAgICAgRENUYWdzLmxhbmd1YWdlKTsKICAgICAgICBpZiAobGFuZ3VhZ2VUYWcgIT0gbnVsbCkgewogICAgICAgICAgICByZXN1bHQuc2V0TGFuZ3VhZ2UoRE9NVXRpbC5nZXRUZXh0Q2hpbGRyZW5Db250ZW50KGxhbmd1YWdlVGFnKSk7CiAgICAgICAgfQoKICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgfQoKICAgIC8qKgogICAgICogY29uc3VtZXMgbWV0YSB0YWdzIHRoYXQgaGF2ZSBhIHByb3BlcnR5IGF0dHJpYnV0ZSBhcyBkZWZpbmVkIGluIHRoZSBzdGFuZGFyZC4gRm9yIGV4YW1wbGU6CiAgICAgKiAmbHQ7bWV0YSBwcm9wZXJ0eT0icmVuZGl0aW9uOmxheW91dCImZ3Q7cHJlLXBhZ2luYXRlZCZsdDsvbWV0YSZndDsKICAgICAqCiAgICAgKiBAcGFyYW0gbWV0YWRhdGFFbGVtZW50IG1ldGFkYXRhRWxlbWVudAogICAgICogQHJldHVybiBNYXA8UU5hbWUsIFN0cmluZz4KICAgICAqLwogICAgcHJpdmF0ZSBzdGF0aWMgTWFwPFFOYW1lLCBTdHJpbmc+IHJlYWRPdGhlclByb3BlcnRpZXMoCiAgICAgICAgICAgIEVsZW1lbnQgbWV0YWRhdGFFbGVtZW50KSB7CiAgICAgICAgTWFwPFFOYW1lLCBTdHJpbmc+IHJlc3VsdCA9IG5ldyBIYXNoTWFwPD4oKTsKCiAgICAgICAgTm9kZUxpc3QgbWV0YVRhZ3MgPSBtZXRhZGF0YUVsZW1lbnQuZ2V0RWxlbWVudHNCeVRhZ05hbWUoT1BGVGFncy5tZXRhKTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IG1ldGFUYWdzLmdldExlbmd0aCgpOyBpKyspIHsKICAgICAgICAgICAgTm9kZSBtZXRhTm9kZSA9IG1ldGFUYWdzLml0ZW0oaSk7CiAgICAgICAgICAgIE5vZGUgcHJvcGVydHkgPSBtZXRhTm9kZS5nZXRBdHRyaWJ1dGVzKCkKICAgICAgICAgICAgICAgICAgICAuZ2V0TmFtZWRJdGVtKE9QRkF0dHJpYnV0ZXMucHJvcGVydHkpOwogICAgICAgICAgICBpZiAocHJvcGVydHkgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgU3RyaW5nIG5hbWUgPSBwcm9wZXJ0eS5nZXROb2RlVmFsdWUoKTsKICAgICAgICAgICAgICAgIFN0cmluZyB2YWx1ZSA9IG1ldGFOb2RlLmdldFRleHRDb250ZW50KCk7CiAgICAgICAgICAgICAgICByZXN1bHQucHV0KG5ldyBRTmFtZShuYW1lKSwgdmFsdWUpOwogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgfQoKICAgIC8qKgogICAgICogY29uc3VtZXMgbWV0YSB0YWdzIHRoYXQgaGF2ZSBhIHByb3BlcnR5IGF0dHJpYnV0ZSBhcyBkZWZpbmVkIGluIHRoZSBzdGFuZGFyZC4gRm9yIGV4YW1wbGU6CiAgICAgKiAmbHQ7bWV0YSBwcm9wZXJ0eT0icmVuZGl0aW9uOmxheW91dCImZ3Q7cHJlLXBhZ2luYXRlZCZsdDsvbWV0YSZndDsKICAgICAqCiAgICAgKiBAcGFyYW0gbWV0YWRhdGFFbGVtZW50IG1ldGFkYXRhRWxlbWVudAogICAgICogQHJldHVybiBNYXA8U3RyaW5nLCBTdHJpbmc+CiAgICAgKi8KICAgIHByaXZhdGUgc3RhdGljIE1hcDxTdHJpbmcsIFN0cmluZz4gcmVhZE1ldGFQcm9wZXJ0aWVzKAogICAgICAgICAgICBFbGVtZW50IG1ldGFkYXRhRWxlbWVudCkgewogICAgICAgIE1hcDxTdHJpbmcsIFN0cmluZz4gcmVzdWx0ID0gbmV3IEhhc2hNYXA8PigpOwoKICAgICAgICBOb2RlTGlzdCBtZXRhVGFncyA9IG1ldGFkYXRhRWxlbWVudC5nZXRFbGVtZW50c0J5VGFnTmFtZShPUEZUYWdzLm1ldGEpOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgbWV0YVRhZ3MuZ2V0TGVuZ3RoKCk7IGkrKykgewogICAgICAgICAgICBFbGVtZW50IG1ldGFFbGVtZW50ID0gKEVsZW1lbnQpIG1ldGFUYWdzLml0ZW0oaSk7CiAgICAgICAgICAgIFN0cmluZyBuYW1lID0gbWV0YUVsZW1lbnQuZ2V0QXR0cmlidXRlKE9QRkF0dHJpYnV0ZXMubmFtZSk7CiAgICAgICAgICAgIFN0cmluZyB2YWx1ZSA9IG1ldGFFbGVtZW50LmdldEF0dHJpYnV0ZShPUEZBdHRyaWJ1dGVzLmNvbnRlbnQpOwogICAgICAgICAgICByZXN1bHQucHV0KG5hbWUsIHZhbHVlKTsKICAgICAgICB9CgogICAgICAgIHJldHVybiByZXN1bHQ7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgU3RyaW5nIGdldEJvb2tJZElkKERvY3VtZW50IGRvY3VtZW50KSB7CiAgICAgICAgRWxlbWVudCBwYWNrYWdlRWxlbWVudCA9IERPTVV0aWwKICAgICAgICAgICAgICAgIC5nZXRGaXJzdEVsZW1lbnRCeVRhZ05hbWVOUyhkb2N1bWVudC5nZXREb2N1bWVudEVsZW1lbnQoKSwKICAgICAgICAgICAgICAgICAgICAgICAgTkFNRVNQQUNFX09QRiwgT1BGVGFncy5wYWNrYWdlVGFnKTsKICAgICAgICBpZiAocGFja2FnZUVsZW1lbnQgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIERPTVV0aWwuZ2V0QXR0cmlidXRlKHBhY2thZ2VFbGVtZW50LCBOQU1FU1BBQ0VfT1BGLCBPUEZBdHRyaWJ1dGVzLnVuaXF1ZUlkZW50aWZpZXIpOwoKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBMaXN0PEF1dGhvcj4gcmVhZENyZWF0b3JzKEVsZW1lbnQgbWV0YWRhdGFFbGVtZW50KSB7CiAgICAgICAgcmV0dXJuIHJlYWRBdXRob3JzKERDVGFncy5jcmVhdG9yLCBtZXRhZGF0YUVsZW1lbnQpOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIExpc3Q8QXV0aG9yPiByZWFkQ29udHJpYnV0b3JzKEVsZW1lbnQgbWV0YWRhdGFFbGVtZW50KSB7CiAgICAgICAgcmV0dXJuIHJlYWRBdXRob3JzKERDVGFncy5jb250cmlidXRvciwgbWV0YWRhdGFFbGVtZW50KTsKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBMaXN0PEF1dGhvcj4gcmVhZEF1dGhvcnMoU3RyaW5nIGF1dGhvclRhZywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBFbGVtZW50IG1ldGFkYXRhRWxlbWVudCkgewogICAgICAgIE5vZGVMaXN0IGVsZW1lbnRzID0gbWV0YWRhdGFFbGVtZW50CiAgICAgICAgICAgICAgICAuZ2V0RWxlbWVudHNCeVRhZ05hbWVOUyhOQU1FU1BBQ0VfRFVCTElOX0NPUkUsIGF1dGhvclRhZyk7CiAgICAgICAgTGlzdDxBdXRob3I+IHJlc3VsdCA9IG5ldyBBcnJheUxpc3Q8PihlbGVtZW50cy5nZXRMZW5ndGgoKSk7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBlbGVtZW50cy5nZXRMZW5ndGgoKTsgaSsrKSB7CiAgICAgICAgICAgIEVsZW1lbnQgYXV0aG9yRWxlbWVudCA9IChFbGVtZW50KSBlbGVtZW50cy5pdGVtKGkpOwogICAgICAgICAgICBBdXRob3IgYXV0aG9yID0gY3JlYXRlQXV0aG9yKGF1dGhvckVsZW1lbnQpOwogICAgICAgICAgICBpZiAoYXV0aG9yICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIHJlc3VsdC5hZGQoYXV0aG9yKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0OwoKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyBMaXN0PERhdGU+IHJlYWREYXRlcyhFbGVtZW50IG1ldGFkYXRhRWxlbWVudCkgewogICAgICAgIE5vZGVMaXN0IGVsZW1lbnRzID0gbWV0YWRhdGFFbGVtZW50CiAgICAgICAgICAgICAgICAuZ2V0RWxlbWVudHNCeVRhZ05hbWVOUyhOQU1FU1BBQ0VfRFVCTElOX0NPUkUsIERDVGFncy5kYXRlKTsKICAgICAgICBMaXN0PERhdGU+IHJlc3VsdCA9IG5ldyBBcnJheUxpc3Q8PihlbGVtZW50cy5nZXRMZW5ndGgoKSk7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBlbGVtZW50cy5nZXRMZW5ndGgoKTsgaSsrKSB7CiAgICAgICAgICAgIEVsZW1lbnQgZGF0ZUVsZW1lbnQgPSAoRWxlbWVudCkgZWxlbWVudHMuaXRlbShpKTsKICAgICAgICAgICAgRGF0ZSBkYXRlOwogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgZGF0ZSA9IG5ldyBEYXRlKERPTVV0aWwuZ2V0VGV4dENoaWxkcmVuQ29udGVudChkYXRlRWxlbWVudCksCiAgICAgICAgICAgICAgICAgICAgICAgIERPTVV0aWwuZ2V0QXR0cmlidXRlKGRhdGVFbGVtZW50LCBOQU1FU1BBQ0VfT1BGLCBPUEZBdHRyaWJ1dGVzLmV2ZW50KSk7CiAgICAgICAgICAgICAgICByZXN1bHQuYWRkKGRhdGUpOwogICAgICAgICAgICB9IGNhdGNoIChJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24gZSkgewogICAgICAgICAgICAgICAgTG9nLmUoVEFHLCBlLmdldE1lc3NhZ2UoKSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlc3VsdDsKCiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgQXV0aG9yIGNyZWF0ZUF1dGhvcihFbGVtZW50IGF1dGhvckVsZW1lbnQpIHsKICAgICAgICBTdHJpbmcgYXV0aG9yU3RyaW5nID0gRE9NVXRpbC5nZXRUZXh0Q2hpbGRyZW5Db250ZW50KGF1dGhvckVsZW1lbnQpOwogICAgICAgIGlmIChTdHJpbmdVdGlsLmlzQmxhbmsoYXV0aG9yU3RyaW5nKSkgewogICAgICAgICAgICByZXR1cm4gbnVsbDsKICAgICAgICB9CiAgICAgICAgaW50IHNwYWNlUG9zID0gYXV0aG9yU3RyaW5nLmxhc3RJbmRleE9mKCcgJyk7CiAgICAgICAgQXV0aG9yIHJlc3VsdDsKICAgICAgICBpZiAoc3BhY2VQb3MgPCAwKSB7CiAgICAgICAgICAgIHJlc3VsdCA9IG5ldyBBdXRob3IoYXV0aG9yU3RyaW5nKTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZXN1bHQgPSBuZXcgQXV0aG9yKGF1dGhvclN0cmluZy5zdWJzdHJpbmcoMCwgc3BhY2VQb3MpLAogICAgICAgICAgICAgICAgICAgIGF1dGhvclN0cmluZy5zdWJzdHJpbmcoc3BhY2VQb3MgKyAxKSk7CiAgICAgICAgfQogICAgICAgIHJlc3VsdC5zZXRSb2xlKAogICAgICAgICAgICAgICAgRE9NVXRpbC5nZXRBdHRyaWJ1dGUoYXV0aG9yRWxlbWVudCwgTkFNRVNQQUNFX09QRiwgT1BGQXR0cmlidXRlcy5yb2xlKSk7CiAgICAgICAgcmV0dXJuIHJlc3VsdDsKICAgIH0KCgogICAgcHJpdmF0ZSBzdGF0aWMgTGlzdDxJZGVudGlmaWVyPiByZWFkSWRlbnRpZmllcnMoRWxlbWVudCBtZXRhZGF0YUVsZW1lbnQpIHsKICAgICAgICBOb2RlTGlzdCBpZGVudGlmaWVyRWxlbWVudHMgPSBtZXRhZGF0YUVsZW1lbnQKICAgICAgICAgICAgICAgIC5nZXRFbGVtZW50c0J5VGFnTmFtZU5TKE5BTUVTUEFDRV9EVUJMSU5fQ09SRSwgRENUYWdzLmlkZW50aWZpZXIpOwogICAgICAgIGlmIChpZGVudGlmaWVyRWxlbWVudHMuZ2V0TGVuZ3RoKCkgPT0gMCkgewogICAgICAgICAgICBMb2cuZShUQUcsICJQYWNrYWdlIGRvZXMgbm90IGNvbnRhaW4gZWxlbWVudCAiICsgRENUYWdzLmlkZW50aWZpZXIpOwogICAgICAgICAgICByZXR1cm4gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgfQogICAgICAgIFN0cmluZyBib29rSWRJZCA9IGdldEJvb2tJZElkKG1ldGFkYXRhRWxlbWVudC5nZXRPd25lckRvY3VtZW50KCkpOwogICAgICAgIExpc3Q8SWRlbnRpZmllcj4gcmVzdWx0ID0gbmV3IEFycmF5TGlzdDw+KAogICAgICAgICAgICAgICAgaWRlbnRpZmllckVsZW1lbnRzLmdldExlbmd0aCgpKTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IGlkZW50aWZpZXJFbGVtZW50cy5nZXRMZW5ndGgoKTsgaSsrKSB7CiAgICAgICAgICAgIEVsZW1lbnQgaWRlbnRpZmllckVsZW1lbnQgPSAoRWxlbWVudCkgaWRlbnRpZmllckVsZW1lbnRzLml0ZW0oaSk7CiAgICAgICAgICAgIFN0cmluZyBzY2hlbWVOYW1lID0gRE9NVXRpbC5nZXRBdHRyaWJ1dGUoaWRlbnRpZmllckVsZW1lbnQsIE5BTUVTUEFDRV9PUEYsIERDQXR0cmlidXRlcy5zY2hlbWUpOwogICAgICAgICAgICBTdHJpbmcgaWRlbnRpZmllclZhbHVlID0gRE9NVXRpbAogICAgICAgICAgICAgICAgICAgIC5nZXRUZXh0Q2hpbGRyZW5Db250ZW50KGlkZW50aWZpZXJFbGVtZW50KTsKICAgICAgICAgICAgaWYgKFN0cmluZ1V0aWwuaXNCbGFuayhpZGVudGlmaWVyVmFsdWUpKSB7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBJZGVudGlmaWVyIGlkZW50aWZpZXIgPSBuZXcgSWRlbnRpZmllcihzY2hlbWVOYW1lLCBpZGVudGlmaWVyVmFsdWUpOwogICAgICAgICAgICBpZiAoaWRlbnRpZmllckVsZW1lbnQuZ2V0QXR0cmlidXRlKCJpZCIpLmVxdWFscyhib29rSWRJZCkpIHsKICAgICAgICAgICAgICAgIGlkZW50aWZpZXIuc2V0Qm9va0lkKHRydWUpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJlc3VsdC5hZGQoaWRlbnRpZmllcik7CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQ7CiAgICB9Cn0K
+package me.ag2s.epublib.epub;
+
+import android.util.Log;
+
+import org.w3c.dom.Document;
+import org.w3c.dom.Element;
+import org.w3c.dom.Node;
+import org.w3c.dom.NodeList;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+import javax.xml.namespace.QName;
+
+import me.ag2s.epublib.domain.Author;
+import me.ag2s.epublib.domain.Date;
+import me.ag2s.epublib.domain.Identifier;
+import me.ag2s.epublib.domain.Metadata;
+import me.ag2s.epublib.util.StringUtil;
+
+/**
+ * Reads the package document metadata.
+ * <p>
+ * In its own separate class because the PackageDocumentReader became a bit large and unwieldy.
+ *
+ * @author paul
+ */
+// package
+class PackageDocumentMetadataReader extends PackageDocumentBase {
+
+    private static final String TAG = PackageDocumentMetadataReader.class.getName();
+
+    public static Metadata readMetadata(Document packageDocument) {
+        Metadata result = new Metadata();
+        Element metadataElement = DOMUtil
+                .getFirstElementByTagNameNS(packageDocument.getDocumentElement(),
+                        NAMESPACE_OPF, OPFTags.metadata);
+        if (metadataElement == null) {
+            Log.e(TAG, "Package does not contain element " + OPFTags.metadata);
+            return result;
+        }
+        result.setTitles(DOMUtil
+                .getElementsTextChild(metadataElement, NAMESPACE_DUBLIN_CORE,
+                        DCTags.title));
+        result.setPublishers(DOMUtil
+                .getElementsTextChild(metadataElement, NAMESPACE_DUBLIN_CORE,
+                        DCTags.publisher));
+        result.setDescriptions(DOMUtil
+                .getElementsTextChild(metadataElement, NAMESPACE_DUBLIN_CORE,
+                        DCTags.description));
+        result.setRights(DOMUtil
+                .getElementsTextChild(metadataElement, NAMESPACE_DUBLIN_CORE,
+                        DCTags.rights));
+        result.setTypes(DOMUtil
+                .getElementsTextChild(metadataElement, NAMESPACE_DUBLIN_CORE,
+                        DCTags.type));
+        result.setSubjects(DOMUtil
+                .getElementsTextChild(metadataElement, NAMESPACE_DUBLIN_CORE,
+                        DCTags.subject));
+        result.setIdentifiers(readIdentifiers(metadataElement));
+        result.setAuthors(readCreators(metadataElement));
+        result.setContributors(readContributors(metadataElement));
+        result.setDates(readDates(metadataElement));
+        result.setOtherProperties(readOtherProperties(metadataElement));
+        result.setMetaAttributes(readMetaProperties(metadataElement));
+        Element languageTag = DOMUtil
+                .getFirstElementByTagNameNS(metadataElement, NAMESPACE_DUBLIN_CORE,
+                        DCTags.language);
+        if (languageTag != null) {
+            result.setLanguage(DOMUtil.getTextChildrenContent(languageTag));
+        }
+
+        return result;
+    }
+
+    /**
+     * consumes meta tags that have a property attribute as defined in the standard. For example:
+     * &lt;meta property="rendition:layout"&gt;pre-paginated&lt;/meta&gt;
+     *
+     * @param metadataElement metadataElement
+     * @return Map<QName, String>
+     */
+    private static Map<QName, String> readOtherProperties(
+            Element metadataElement) {
+        Map<QName, String> result = new HashMap<>();
+
+        NodeList metaTags = metadataElement.getElementsByTagName(OPFTags.meta);
+        for (int i = 0; i < metaTags.getLength(); i++) {
+            Node metaNode = metaTags.item(i);
+            Node property = metaNode.getAttributes()
+                    .getNamedItem(OPFAttributes.property);
+            if (property != null) {
+                String name = property.getNodeValue();
+                String value = metaNode.getTextContent();
+                result.put(new QName(name), value);
+            }
+        }
+
+        return result;
+    }
+
+    /**
+     * consumes meta tags that have a property attribute as defined in the standard. For example:
+     * &lt;meta property="rendition:layout"&gt;pre-paginated&lt;/meta&gt;
+     *
+     * @param metadataElement metadataElement
+     * @return Map<String, String>
+     */
+    private static Map<String, String> readMetaProperties(
+            Element metadataElement) {
+        Map<String, String> result = new HashMap<>();
+
+        NodeList metaTags = metadataElement.getElementsByTagName(OPFTags.meta);
+        for (int i = 0; i < metaTags.getLength(); i++) {
+            Element metaElement = (Element) metaTags.item(i);
+            String name = metaElement.getAttribute(OPFAttributes.name);
+            String value = metaElement.getAttribute(OPFAttributes.content);
+            result.put(name, value);
+        }
+
+        return result;
+    }
+
+    private static String getBookIdId(Document document) {
+        Element packageElement = DOMUtil
+                .getFirstElementByTagNameNS(document.getDocumentElement(),
+                        NAMESPACE_OPF, OPFTags.packageTag);
+        if (packageElement == null) {
+            return null;
+        }
+        return DOMUtil.getAttribute(packageElement, NAMESPACE_OPF, OPFAttributes.uniqueIdentifier);
+
+    }
+
+    private static List<Author> readCreators(Element metadataElement) {
+        return readAuthors(DCTags.creator, metadataElement);
+    }
+
+    private static List<Author> readContributors(Element metadataElement) {
+        return readAuthors(DCTags.contributor, metadataElement);
+    }
+
+    private static List<Author> readAuthors(String authorTag,
+                                            Element metadataElement) {
+        NodeList elements = metadataElement
+                .getElementsByTagNameNS(NAMESPACE_DUBLIN_CORE, authorTag);
+        List<Author> result = new ArrayList<>(elements.getLength());
+        for (int i = 0; i < elements.getLength(); i++) {
+            Element authorElement = (Element) elements.item(i);
+            Author author = createAuthor(authorElement);
+            if (author != null) {
+                result.add(author);
+            }
+        }
+        return result;
+
+    }
+
+    private static List<Date> readDates(Element metadataElement) {
+        NodeList elements = metadataElement
+                .getElementsByTagNameNS(NAMESPACE_DUBLIN_CORE, DCTags.date);
+        List<Date> result = new ArrayList<>(elements.getLength());
+        for (int i = 0; i < elements.getLength(); i++) {
+            Element dateElement = (Element) elements.item(i);
+            Date date;
+            try {
+                date = new Date(DOMUtil.getTextChildrenContent(dateElement),
+                        DOMUtil.getAttribute(dateElement, NAMESPACE_OPF, OPFAttributes.event));
+                result.add(date);
+            } catch (IllegalArgumentException e) {
+                Log.e(TAG, e.getMessage());
+            }
+        }
+        return result;
+
+    }
+
+    private static Author createAuthor(Element authorElement) {
+        String authorString = DOMUtil.getTextChildrenContent(authorElement);
+        if (StringUtil.isBlank(authorString)) {
+            return null;
+        }
+        int spacePos = authorString.lastIndexOf(' ');
+        Author result;
+        if (spacePos < 0) {
+            result = new Author(authorString);
+        } else {
+            result = new Author(authorString.substring(0, spacePos),
+                    authorString.substring(spacePos + 1));
+        }
+        result.setRole(
+                DOMUtil.getAttribute(authorElement, NAMESPACE_OPF, OPFAttributes.role));
+        return result;
+    }
+
+
+    private static List<Identifier> readIdentifiers(Element metadataElement) {
+        NodeList identifierElements = metadataElement
+                .getElementsByTagNameNS(NAMESPACE_DUBLIN_CORE, DCTags.identifier);
+        if (identifierElements.getLength() == 0) {
+            Log.e(TAG, "Package does not contain element " + DCTags.identifier);
+            return new ArrayList<>();
+        }
+        String bookIdId = getBookIdId(metadataElement.getOwnerDocument());
+        List<Identifier> result = new ArrayList<>(
+                identifierElements.getLength());
+        for (int i = 0; i < identifierElements.getLength(); i++) {
+            Element identifierElement = (Element) identifierElements.item(i);
+            String schemeName = DOMUtil.getAttribute(identifierElement, NAMESPACE_OPF, DCAttributes.scheme);
+            String identifierValue = DOMUtil
+                    .getTextChildrenContent(identifierElement);
+            if (StringUtil.isBlank(identifierValue)) {
+                continue;
+            }
+            Identifier identifier = new Identifier(schemeName, identifierValue);
+            if (identifierElement.getAttribute("id").equals(bookIdId)) {
+                identifier.setBookId(true);
+            }
+            result.add(identifier);
+        }
+        return result;
+    }
+}

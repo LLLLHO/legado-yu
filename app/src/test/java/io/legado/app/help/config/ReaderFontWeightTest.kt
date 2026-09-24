@@ -1,1 +1,28 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBSZWFkZXJGb250V2VpZ2h0VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBub3JtYWxpemVNYXBzTGVnYWN5VmFsdWVzKCkgewogICAgICAgIGFzc2VydEVxdWFscyg0MDAsIFJlYWRlckZvbnRXZWlnaHQubm9ybWFsaXplKDApKQogICAgICAgIGFzc2VydEVxdWFscyg3MDAsIFJlYWRlckZvbnRXZWlnaHQubm9ybWFsaXplKDEpKQogICAgICAgIGFzc2VydEVxdWFscygzMDAsIFJlYWRlckZvbnRXZWlnaHQubm9ybWFsaXplKDIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gbm9ybWFsaXplQ2xhbXBzQ29udGludW91c1ZhbHVlcygpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoMTAwLCBSZWFkZXJGb250V2VpZ2h0Lm5vcm1hbGl6ZSg1MCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQ1MCwgUmVhZGVyRm9udFdlaWdodC5ub3JtYWxpemUoNDUwKSkKICAgICAgICBhc3NlcnRFcXVhbHMoOTAwLCBSZWFkZXJGb250V2VpZ2h0Lm5vcm1hbGl6ZSg5NTApKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gdGl0bGVXZWlnaHRTdGF5c0hlYXZpZXJXaXRoaW5TdXBwb3J0ZWRSYW5nZSgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoNDAwLCBSZWFkZXJGb250V2VpZ2h0LnRpdGxlV2VpZ2h0KDEwMCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDcwMCwgUmVhZGVyRm9udFdlaWdodC50aXRsZVdlaWdodCg0MDApKQogICAgICAgIGFzc2VydEVxdWFscyg5MDAsIFJlYWRlckZvbnRXZWlnaHQudGl0bGVXZWlnaHQoNzAwKSkKICAgIH0KfQo=
+package io.legado.app.help.config
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class ReaderFontWeightTest {
+
+    @Test
+    fun normalizeMapsLegacyValues() {
+        assertEquals(400, ReaderFontWeight.normalize(0))
+        assertEquals(700, ReaderFontWeight.normalize(1))
+        assertEquals(300, ReaderFontWeight.normalize(2))
+    }
+
+    @Test
+    fun normalizeClampsContinuousValues() {
+        assertEquals(100, ReaderFontWeight.normalize(50))
+        assertEquals(450, ReaderFontWeight.normalize(450))
+        assertEquals(900, ReaderFontWeight.normalize(950))
+    }
+
+    @Test
+    fun titleWeightStaysHeavierWithinSupportedRange() {
+        assertEquals(400, ReaderFontWeight.titleWeight(100))
+        assertEquals(700, ReaderFontWeight.titleWeight(400))
+        assertEquals(900, ReaderFontWeight.titleWeight(700))
+    }
+}

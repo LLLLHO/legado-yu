@@ -1,1 +1,18 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzCgpAU3VwcHJlc3MoInVudXNlZCIsICJNZW1iZXJWaXNpYmlsaXR5Q2FuQmVQcml2YXRlIikKZGF0YSBjbGFzcyBUZXh0UGFyYWdyYXBoKAogICAgdmFyIG51bTogSW50LAogICAgdmFsIHRleHRMaW5lczogQXJyYXlMaXN0PFRleHRMaW5lPiA9IGFycmF5TGlzdE9mKCksCikgewogICAgdmFsIHRleHQ6IFN0cmluZyBnZXQoKSA9IHRleHRMaW5lcy5qb2luVG9TdHJpbmcoIiIpIHsgaXQudGV4dCB9CiAgICB2YWwgbGVuZ3RoOiBJbnQgZ2V0KCkgPSB0ZXh0Lmxlbmd0aAogICAgdmFsIGZpcnN0TGluZTogVGV4dExpbmUgZ2V0KCkgPSB0ZXh0TGluZXMuZmlyc3QoKQogICAgdmFsIGxhc3RMaW5lOiBUZXh0TGluZSBnZXQoKSA9IHRleHRMaW5lcy5sYXN0KCkKICAgIHZhbCBjaGFwdGVySW5kaWNlczogSW50UmFuZ2UgZ2V0KCkgPSBmaXJzdExpbmUuY2hhcHRlclBvc2l0aW9uLi5sYXN0TGluZS5jaGFwdGVyUG9zaXRpb24gKyBsYXN0TGluZS5jaGFyU2l6ZQogICAgdmFsIGNoYXB0ZXJQb3NpdGlvbjogSW50IGdldCgpID0gZmlyc3RMaW5lLmNoYXB0ZXJQb3NpdGlvbgogICAgdmFsIHJlYWxOdW06IEludCBnZXQoKSA9IGZpcnN0TGluZS5wYXJhZ3JhcGhOdW0KICAgIHZhbCBzb3VyY2VJbmRleDogSW50IGdldCgpID0gZmlyc3RMaW5lLnNvdXJjZUluZGV4CiAgICB2YWwgaXNQYXJhZ3JhcGhFbmQ6IEJvb2xlYW4gZ2V0KCkgPSBsYXN0TGluZS5pc1BhcmFncmFwaEVuZAoKfQo=
+package io.legado.app.ui.book.read.page.entities
+
+@Suppress("unused", "MemberVisibilityCanBePrivate")
+data class TextParagraph(
+    var num: Int,
+    val textLines: ArrayList<TextLine> = arrayListOf(),
+) {
+    val text: String get() = textLines.joinToString("") { it.text }
+    val length: Int get() = text.length
+    val firstLine: TextLine get() = textLines.first()
+    val lastLine: TextLine get() = textLines.last()
+    val chapterIndices: IntRange get() = firstLine.chapterPosition..lastLine.chapterPosition + lastLine.charSize
+    val chapterPosition: Int get() = firstLine.chapterPosition
+    val realNum: Int get() = firstLine.paragraphNum
+    val sourceIndex: Int get() = firstLine.sourceIndex
+    val isParagraphEnd: Boolean get() = lastLine.isParagraphEnd
+
+}

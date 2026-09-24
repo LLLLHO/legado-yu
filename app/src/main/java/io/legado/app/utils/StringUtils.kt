@@ -1,1 +1,370 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC50ZXh0LlRleHRVdGlscy5pc0VtcHR5CmltcG9ydCBhbmRyb2lkLnV0aWwuQmFzZTY0CmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheUlucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheU91dHB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS50ZXh0LkRlY2ltYWxGb3JtYXQKaW1wb3J0IGphdmEudGV4dC5TaW1wbGVEYXRlRm9ybWF0CmltcG9ydCBqYXZhLnV0aWwuQ2FsZW5kYXIKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKaW1wb3J0IGphdmEudXRpbC5yZWdleC5NYXRjaGVyCmltcG9ydCBqYXZhLnV0aWwucmVnZXguUGF0dGVybgppbXBvcnQgamF2YS51dGlsLnppcC5HWklQSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEudXRpbC56aXAuR1pJUE91dHB1dFN0cmVhbQppbXBvcnQga290bGluLm1hdGguYWJzCgoKQFN1cHByZXNzKCJ1bnVzZWQiLCAiTWVtYmVyVmlzaWJpbGl0eUNhbkJlUHJpdmF0ZSIpCm9iamVjdCBTdHJpbmdVdGlscyB7CiAgICBwcml2YXRlIGNvbnN0IHZhbCBIT1VSX09GX0RBWSA9IDI0CiAgICBwcml2YXRlIGNvbnN0IHZhbCBEQVlfT0ZfWUVTVEVSREFZID0gMgogICAgcHJpdmF0ZSBjb25zdCB2YWwgVElNRV9VTklUID0gNjAKICAgIHByaXZhdGUgdmFsIENobk1hcCA9IGNobk1hcAogICAgcHJpdmF0ZSB2YWwgd29yZENvdW50Rm9ybWF0dGVyIGJ5IGxhenkgewogICAgICAgIERlY2ltYWxGb3JtYXQoIiMuIyIpCiAgICB9CgogICAgcHJpdmF0ZSB2YWwgY2huTWFwOiBIYXNoTWFwPENoYXIsIEludD4KICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIHZhbCBtYXAgPSBIYXNoTWFwPENoYXIsIEludD4oKQogICAgICAgICAgICB2YXIgY25TdHIgPSAi6Zu25LiA5LqM5LiJ5Zub5LqU5YWt5LiD5YWr5Lmd5Y2BIgogICAgICAgICAgICB2YXIgYyA9IGNuU3RyLnRvQ2hhckFycmF5KCkKICAgICAgICAgICAgZm9yIChpIGluIDAuLjEwKSB7CiAgICAgICAgICAgICAgICBtYXBbY1tpXV0gPSBpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgY25TdHIgPSAi44CH5aO56LSw5Y+B6IKG5LyN6ZmG5p+S5o2M546W5ou+IgogICAgICAgICAgICBjID0gY25TdHIudG9DaGFyQXJyYXkoKQogICAgICAgICAgICBmb3IgKGkgaW4gMC4uMTApIHsKICAgICAgICAgICAgICAgIG1hcFtjW2ldXSA9IGkKICAgICAgICAgICAgfQogICAgICAgICAgICBtYXBbJ+S4pCddID0gMgogICAgICAgICAgICBtYXBbJ+eZviddID0gMTAwCiAgICAgICAgICAgIG1hcFsn5L2wJ10gPSAxMDAKICAgICAgICAgICAgbWFwWyfljYMnXSA9IDEwMDAKICAgICAgICAgICAgbWFwWyfku58nXSA9IDEwMDAKICAgICAgICAgICAgbWFwWyfkuIcnXSA9IDEwMDAwCiAgICAgICAgICAgIG1hcFsn5Lq/J10gPSAxMDAwMDAwMDAKICAgICAgICAgICAgcmV0dXJuIG1hcAogICAgICAgIH0KCiAgICAvKioKICAgICAqIOWwhuaXpeacn+i9rOaNouaIkOaYqOWkqeOAgeS7iuWkqeOAgeaYjuWkqQogICAgICovCiAgICBmdW4gZGF0ZUNvbnZlcnQoc291cmNlOiBTdHJpbmcsIHBhdHRlcm46IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGZvcm1hdCA9IFNpbXBsZURhdGVGb3JtYXQocGF0dGVybiwgTG9jYWxlLmdldERlZmF1bHQoKSkKICAgICAgICB2YWwgY2FsZW5kYXIgPSBDYWxlbmRhci5nZXRJbnN0YW5jZSgpCiAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIGRhdGUgPSBmb3JtYXQucGFyc2Uoc291cmNlKSA/OiByZXR1cm4gIiIKICAgICAgICAgICAgdmFsIGN1clRpbWUgPSBjYWxlbmRhci50aW1lSW5NaWxsaXMKICAgICAgICAgICAgY2FsZW5kYXIudGltZSA9IGRhdGUKICAgICAgICAgICAgLy/lsIZNSVNDIOi9rOaNouaIkCBzZWMKICAgICAgICAgICAgdmFsIGRpZlNlYyA9IGFicygoY3VyVGltZSAtIGRhdGUudGltZSkgLyAxMDAwKQogICAgICAgICAgICB2YWwgZGlmTWluID0gZGlmU2VjIC8gNjAKICAgICAgICAgICAgdmFsIGRpZkhvdXIgPSBkaWZNaW4gLyA2MAogICAgICAgICAgICB2YWwgZGlmRGF0ZSA9IGRpZkhvdXIgLyA2MAogICAgICAgICAgICB2YWwgb2xkSG91ciA9IGNhbGVuZGFyLmdldChDYWxlbmRhci5IT1VSKQogICAgICAgICAgICAvL+WmguaenOayoeacieaXtumXtAogICAgICAgICAgICBpZiAob2xkSG91ciA9PSAwKSB7CiAgICAgICAgICAgICAgICAvL+avlOaXpeacnzrmmKjlpKnku4rlpKnlkozmmI7lpKkKICAgICAgICAgICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAgICAgICAgICBkaWZEYXRlID09IDBMIC0+ICLku4rlpKkiCiAgICAgICAgICAgICAgICAgICAgZGlmRGF0ZSA8IERBWV9PRl9ZRVNURVJEQVkgLT4gIuaYqOWkqSIKICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgQFN1cHByZXNzTGludCgiU2ltcGxlRGF0ZUZvcm1hdCIpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBjb252ZXJ0Rm9ybWF0ID0gU2ltcGxlRGF0ZUZvcm1hdCgieXl5eS1NTS1kZCIpCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbnZlcnRGb3JtYXQuZm9ybWF0KGRhdGUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgICAgICBkaWZTZWMgPCBUSU1FX1VOSVQgLT4gZGlmU2VjLnRvU3RyaW5nKCkgKyAi56eS5YmNIgogICAgICAgICAgICAgICAgZGlmTWluIDwgVElNRV9VTklUIC0+IGRpZk1pbi50b1N0cmluZygpICsgIuWIhumSn+WJjSIKICAgICAgICAgICAgICAgIGRpZkhvdXIgPCBIT1VSX09GX0RBWSAtPiBkaWZIb3VyLnRvU3RyaW5nKCkgKyAi5bCP5pe25YmNIgogICAgICAgICAgICAgICAgZGlmRGF0ZSA8IERBWV9PRl9ZRVNURVJEQVkgLT4gIuaYqOWkqSIKICAgICAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgICAgIEBTdXBwcmVzc0xpbnQoIlNpbXBsZURhdGVGb3JtYXQiKQogICAgICAgICAgICAgICAgICAgIHZhbCBjb252ZXJ0Rm9ybWF0ID0gU2ltcGxlRGF0ZUZvcm1hdCgieXl5eS1NTS1kZCIpCiAgICAgICAgICAgICAgICAgICAgY29udmVydEZvcm1hdC5mb3JtYXQoZGF0ZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgaXQucHJpbnRPbkRlYnVnKCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuICIiCiAgICB9CgogICAgLyoqCiAgICAgKiDpppblrZfmr43lpKflhpkKICAgICAqLwogICAgQFN1cHByZXNzTGludCgiRGVmYXVsdExvY2FsZSIpCiAgICBmdW4gdG9GaXJzdENhcGl0YWwoc3RyOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBzdHIuc3Vic3RyaW5nKDAsIDEpLnVwcGVyY2FzZShMb2NhbGUuZ2V0RGVmYXVsdCgpKSArIHN0ci5zdWJzdHJpbmcoMSkKICAgIH0KCiAgICAvKioKICAgICAqIOWwhuaWh+acrOS4reeahOWNiuinkuWtl+espu+8jOi9rOaNouaIkOWFqOinkuWtl+espgogICAgICovCiAgICBmdW4gaGFsZlRvRnVsbChpbnB1dDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgYyA9IGlucHV0LnRvQ2hhckFycmF5KCkKICAgICAgICBmb3IgKGkgaW4gYy5pbmRpY2VzKSB7CiAgICAgICAgICAgIGlmIChjW2ldLmNvZGUgPT0gMzIpCiAgICAgICAgICAgIC8v5Y2K6KeS56m65qC8CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGNbaV0gPSAxMjI4OC50b0NoYXIoKQogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQogICAgICAgICAgICAvL+agueaNruWunumZheaDheWGte+8jOi/h+a7pOS4jemcgOimgei9rOaNoueahOespuWPtwogICAgICAgICAgICAvL2lmIChjW2ldID09IDQ2KSAvL+WNiuinkueCueWPt++8jOS4jei9rOaNogogICAgICAgICAgICAvLyBjb250aW51ZTsKCiAgICAgICAgICAgIGlmIChjW2ldLmNvZGUgaW4gMzMuLjEyNikKICAgICAgICAgICAgLy/lhbbku5bnrKblj7fpg73ovazmjaLkuLrlhajop5IKICAgICAgICAgICAgICAgIGNbaV0gPSAoY1tpXS5jb2RlICsgNjUyNDgpLnRvQ2hhcigpCiAgICAgICAgfQogICAgICAgIHJldHVybiBTdHJpbmcoYykKICAgIH0KCiAgICAvKioKICAgICAqIOWtl+espuS4suWFqOinkui9rOaNouS4uuWNiuinkgogICAgICovCiAgICBmdW4gZnVsbFRvSGFsZihpbnB1dDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgYyA9IGlucHV0LnRvQ2hhckFycmF5KCkKICAgICAgICBmb3IgKGkgaW4gYy5pbmRpY2VzKSB7CiAgICAgICAgICAgIGlmIChjW2ldLmNvZGUgPT0gMTIyODgpCiAgICAgICAgICAgIC8v5YWo6KeS56m65qC8CiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIGNbaV0gPSAzMi50b0NoYXIoKQogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKGNbaV0uY29kZSBpbiA2NTI4MS4uNjUzNzQpCiAgICAgICAgICAgICAgICBjW2ldID0gKGNbaV0uY29kZSAtIDY1MjQ4KS50b0NoYXIoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gU3RyaW5nKGMpCiAgICB9CgogICAgLyoqCiAgICAgKiDkuK3mloflpKflhpnmlbDlrZfovazmlbDlrZcKICAgICAqLwogICAgZnVuIGNoaW5lc2VOdW1Ub0ludChjaE51bTogU3RyaW5nKTogSW50IHsKICAgICAgICB2YXIgcmVzdWx0ID0gMAogICAgICAgIHZhciB0bXAgPSAwCiAgICAgICAgdmFyIGJpbGxpb24gPSAwCiAgICAgICAgdmFsIGNuID0gY2hOdW0udG9DaGFyQXJyYXkoKQoKICAgICAgICAvLyAi5LiA6Zu25LqM5LqUIiDlvaLlvI8KICAgICAgICBpZiAoY24uc2l6ZSA+IDEgJiYgY2hOdW0ubWF0Y2hlcygiXlvjgIfpm7bkuIDkuozkuInlm5vkupTlha3kuIPlhavkuZ3lo7notLDlj4HogobkvI3pmYbmn5LmjYznjpZdJCIudG9SZWdleCgpKSkgewogICAgICAgICAgICBmb3IgKGkgaW4gY24uaW5kaWNlcykgewogICAgICAgICAgICAgICAgY25baV0gPSAoNDggKyBDaG5NYXBbY25baV1dISEpLnRvQ2hhcigpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIEludGVnZXIucGFyc2VJbnQoU3RyaW5nKGNuKSkKICAgICAgICB9CgogICAgICAgIC8vICLkuIDljYPpm7bkuozljYHkupQiLCAi5LiA5Y2D5LqMIiDlvaLlvI8KICAgICAgICByZXR1cm4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgZm9yIChpIGluIGNuLmluZGljZXMpIHsKICAgICAgICAgICAgICAgIHZhbCB0bXBOdW0gPSBDaG5NYXBbY25baV1dISEKICAgICAgICAgICAgICAgIHdoZW4gewogICAgICAgICAgICAgICAgICAgIHRtcE51bSA9PSAxMDAwMDAwMDAgLT4gewogICAgICAgICAgICAgICAgICAgICAgICByZXN1bHQgKz0gdG1wCiAgICAgICAgICAgICAgICAgICAgICAgIHJlc3VsdCAqPSB0bXBOdW0KICAgICAgICAgICAgICAgICAgICAgICAgYmlsbGlvbiA9IGJpbGxpb24gKiAxMDAwMDAwMDAgKyByZXN1bHQKICAgICAgICAgICAgICAgICAgICAgICAgcmVzdWx0ID0gMAogICAgICAgICAgICAgICAgICAgICAgICB0bXAgPSAwCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICB0bXBOdW0gPT0gMTAwMDAgLT4gewogICAgICAgICAgICAgICAgICAgICAgICByZXN1bHQgKz0gdG1wCiAgICAgICAgICAgICAgICAgICAgICAgIHJlc3VsdCAqPSB0bXBOdW0KICAgICAgICAgICAgICAgICAgICAgICAgdG1wID0gMAogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgdG1wTnVtID49IDEwIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHRtcCA9PSAwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdG1wID0gMQogICAgICAgICAgICAgICAgICAgICAgICByZXN1bHQgKz0gdG1wTnVtICogdG1wCiAgICAgICAgICAgICAgICAgICAgICAgIHRtcCA9IDAKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgICAgICAgICB0bXAgPSBpZiAoaSA+PSAyICYmIGkgPT0gY24uc2l6ZSAtIDEgJiYgQ2huTWFwW2NuW2kgLSAxXV0hISA+IDEwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdG1wTnVtICogQ2huTWFwW2NuW2kgLSAxXV0hISAvIDEwCiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRtcCAqIDEwICsgdG1wTnVtCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJlc3VsdCArPSB0bXAgKyBiaWxsaW9uCiAgICAgICAgICAgIHJlc3VsdAogICAgICAgIH0uZ2V0T3JEZWZhdWx0KC0xKQogICAgfQoKICAgIC8qKgogICAgICog5a2X56ym5Liy6L2s5pWw5a2XCiAgICAgKi8KICAgIGZ1biBzdHJpbmdUb0ludChzdHI6IFN0cmluZz8pOiBJbnQgewogICAgICAgIGlmIChzdHIgIT0gbnVsbCkgewogICAgICAgICAgICB2YWwgbnVtID0gZnVsbFRvSGFsZihzdHIpLnJlcGxhY2UoIlxccysiLnRvUmVnZXgoKSwgIiIpCiAgICAgICAgICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgSW50ZWdlci5wYXJzZUludChudW0pCiAgICAgICAgICAgIH0uZ2V0T3JFbHNlIHsKICAgICAgICAgICAgICAgIGNoaW5lc2VOdW1Ub0ludChudW0pCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIC0xCiAgICB9CgogICAgLyoqCiAgICAgKiDmmK/lkKbljIXlkKvmlbDlrZcKICAgICAqLwogICAgZnVuIGlzQ29udGFpbk51bWJlcihjb21wYW55OiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgcCA9IFBhdHRlcm4uY29tcGlsZSgiWzAtOV0rIikKICAgICAgICB2YWwgbSA9IHAubWF0Y2hlcihjb21wYW55KQogICAgICAgIHJldHVybiBtLmZpbmQoKQogICAgfQoKICAgIC8qKgogICAgICog5piv5ZCm5pWw5a2XCiAgICAgKi8KICAgIGZ1biBpc051bWVyaWMoc3RyOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICB2YWwgcGF0dGVybiA9IFBhdHRlcm4uY29tcGlsZSgiLT9bMC05XSsiKQogICAgICAgIHZhbCBpc051bSA9IHBhdHRlcm4ubWF0Y2hlcihzdHIpCiAgICAgICAgcmV0dXJuIGlzTnVtLm1hdGNoZXMoKQogICAgfQoKICAgIGZ1biB3b3JkQ291bnRGb3JtYXQod29yZHM6IEludCk6IFN0cmluZyB7CiAgICAgICAgdmFyIHdvcmRzUyA9ICIiCiAgICAgICAgaWYgKHdvcmRzID4gMCkgewogICAgICAgICAgICBpZiAod29yZHMgPiAxMDAwMCkgewogICAgICAgICAgICAgICAgdmFsIGRmID0gd29yZENvdW50Rm9ybWF0dGVyCiAgICAgICAgICAgICAgICB3b3Jkc1MgPSBkZi5mb3JtYXQod29yZHMgKiAxLjBmIC8gMTAwMDBmLnRvRG91YmxlKCkpICsgIuS4h+WtlyIKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHdvcmRzUyA9IHdvcmRzLnRvU3RyaW5nKCkgKyAi5a2XIgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiB3b3Jkc1MKICAgIH0KCiAgICBmdW4gd29yZENvdW50Rm9ybWF0KHdjOiBTdHJpbmc/KTogU3RyaW5nIHsKICAgICAgICBpZiAod2MgPT0gbnVsbCkgcmV0dXJuICIiCiAgICAgICAgdmFyIHdvcmRzUyA9ICIiCiAgICAgICAgaWYgKGlzTnVtZXJpYyh3YykpIHsKICAgICAgICAgICAgdmFsIHdvcmRzOiBJbnQgPSB3Yy50b0ludCgpCiAgICAgICAgICAgIGlmICh3b3JkcyA+IDApIHsKICAgICAgICAgICAgICAgIGlmICh3b3JkcyA+IDEwMDAwKSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGRmID0gd29yZENvdW50Rm9ybWF0dGVyCiAgICAgICAgICAgICAgICAgICAgd29yZHNTID0gZGYuZm9ybWF0KHdvcmRzICogMS4wZiAvIDEwMDAwZi50b0RvdWJsZSgpKSArICLkuIflrZciCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHdvcmRzUyA9IHdvcmRzLnRvU3RyaW5nKCkgKyAi5a2XIgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgd29yZHNTID0gd2MKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHdvcmRzUwogICAgfQoKICAgIC8qKgogICAgICog56e76Zmk5a2X56ym5Liy6aaW5bC+56m65a2X56ym55qE6auY5pWI5pa55rOVKOWIqeeUqEFTQ0lJ5YC85Yik5patLOWMheaLrOWFqOinkuepuuagvCkKICAgICAqLwogICAgZnVuIHRyaW0oczogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICBpZiAoaXNFbXB0eShzKSkgcmV0dXJuICIiCiAgICAgICAgdmFyIHN0YXJ0ID0gMAogICAgICAgIHZhbCBsZW4gPSBzLmxlbmd0aAogICAgICAgIHZhciBlbmQgPSBsZW4gLSAxCiAgICAgICAgd2hpbGUgKHN0YXJ0IDwgZW5kICYmIChzW3N0YXJ0XS5jb2RlIDw9IDB4MjAgfHwgc1tzdGFydF0gPT0gJ+OAgCcpKSB7CiAgICAgICAgICAgICsrc3RhcnQKICAgICAgICB9CiAgICAgICAgd2hpbGUgKHN0YXJ0IDwgZW5kICYmIChzW2VuZF0uY29kZSA8PSAweDIwIHx8IHNbZW5kXSA9PSAn44CAJykpIHsKICAgICAgICAgICAgLS1lbmQKICAgICAgICB9CiAgICAgICAgKytlbmQKICAgICAgICByZXR1cm4gaWYgKHN0YXJ0ID4gMCB8fCBlbmQgPCBsZW4pIHMuc3Vic3RyaW5nKHN0YXJ0LCBlbmQpIGVsc2UgcwogICAgfQoKICAgIC8qKgogICAgICog6YeN5aSN5a2X56ym5LiyCiAgICAgKi8KICAgIGZ1biByZXBlYXQoc3RyOiBTdHJpbmcsIG46IEludCk6IFN0cmluZyB7CiAgICAgICAgdmFsIHN0cmluZ0J1aWxkZXIgPSBTdHJpbmdCdWlsZGVyKCkKICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCBuKSB7CiAgICAgICAgICAgIHN0cmluZ0J1aWxkZXIuYXBwZW5kKHN0cikKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHN0cmluZ0J1aWxkZXIudG9TdHJpbmcoKQogICAgfQoKICAgIC8qKgogICAgICog56e76ZmkVVRG5aS0CiAgICAgKi8KICAgIGZ1biByZW1vdmVVVEZDaGFyYWN0ZXJzKGRhdGE6IFN0cmluZz8pOiBTdHJpbmc/IHsKICAgICAgICBpZiAoZGF0YSA9PSBudWxsKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBwID0gUGF0dGVybi5jb21waWxlKCJcXFxcdShcXHB7WERpZ2l0fXs0fSkiKQogICAgICAgIHZhbCBtID0gcC5tYXRjaGVyKGRhdGEpCiAgICAgICAgdmFsIGJ1ZiA9IFN0cmluZ0J1ZmZlcihkYXRhLmxlbmd0aCkKICAgICAgICB3aGlsZSAobS5maW5kKCkpIHsKICAgICAgICAgICAgdmFsIGNoID0gSW50ZWdlci5wYXJzZUludChtLmdyb3VwKDEpISEsIDE2KS50b0NoYXIoKS50b1N0cmluZygpCiAgICAgICAgICAgIG0uYXBwZW5kUmVwbGFjZW1lbnQoYnVmLCBNYXRjaGVyLnF1b3RlUmVwbGFjZW1lbnQoY2gpKQogICAgICAgIH0KICAgICAgICBtLmFwcGVuZFRhaWwoYnVmKQogICAgICAgIHJldHVybiBidWYudG9TdHJpbmcoKQogICAgfQoKICAgIC8qKgogICAgICog5Y6L57yp5a2X56ym5LiyCiAgICAgKi8KICAgIGZ1biBjb21wcmVzcyhzdHI6IFN0cmluZyk6IFJlc3VsdDxTdHJpbmc+IHsKICAgICAgICByZXR1cm4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgaWYgKHN0ci5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgIHJldHVybkBydW5DYXRjaGluZyBzdHIKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgb3V0ID0gQnl0ZUFycmF5T3V0cHV0U3RyZWFtKCkKICAgICAgICAgICAgdmFyIGd6aXA6IEdaSVBPdXRwdXRTdHJlYW0/ID0gbnVsbAogICAgICAgICAgICByZXR1cm5AcnVuQ2F0Y2hpbmcgdHJ5IHsKICAgICAgICAgICAgICAgIGd6aXAgPSBHWklQT3V0cHV0U3RyZWFtKG91dCkKICAgICAgICAgICAgICAgIGd6aXAud3JpdGUoc3RyLnRvQnl0ZUFycmF5KCkpCiAgICAgICAgICAgICAgICBCYXNlNjQuZW5jb2RlVG9TdHJpbmcob3V0LnRvQnl0ZUFycmF5KCksIEJhc2U2NC5OT19XUkFQKQogICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgZ3ppcD8ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgICAgIGNsb3NlKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIG91dC5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICAgICAgY2xvc2UoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog6Kej5Y6L5a2X56ym5LiyCiAgICAgKi8KICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgZnVuIHVuQ29tcHJlc3Moc3RyOiBTdHJpbmcpOiBSZXN1bHQ8U3RyaW5nPiB7CiAgICAgICAgcmV0dXJuIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBvdXRwdXRTdHJlYW0gPSBCeXRlQXJyYXlPdXRwdXRTdHJlYW0oKQogICAgICAgICAgICB2YXIgaW5wdXRTdHJlYW06IEJ5dGVBcnJheUlucHV0U3RyZWFtPyA9IG51bGwKICAgICAgICAgICAgdmFyIGdpblppcDogR1pJUElucHV0U3RyZWFtPyA9IG51bGwKICAgICAgICAgICAgcmV0dXJuQHJ1bkNhdGNoaW5nIHRyeSB7CiAgICAgICAgICAgICAgICB2YWwgY29tcHJlc3NlZCA9IEJhc2U2NC5kZWNvZGUoc3RyLCBCYXNlNjQuTk9fV1JBUCkKICAgICAgICAgICAgICAgIGlucHV0U3RyZWFtID0gQnl0ZUFycmF5SW5wdXRTdHJlYW0oY29tcHJlc3NlZCkKICAgICAgICAgICAgICAgIGdpblppcCA9IEdaSVBJbnB1dFN0cmVhbShpbnB1dFN0cmVhbSkKICAgICAgICAgICAgICAgIGdpblppcC5jb3B5VG8ob3V0cHV0U3RyZWFtKQogICAgICAgICAgICAgICAgb3V0cHV0U3RyZWFtLnRvU3RyaW5nKCkKICAgICAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgICAgIGdpblppcD8ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgICAgIGNsb3NlKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlucHV0U3RyZWFtPy5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICAgICAgY2xvc2UoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgb3V0cHV0U3RyZWFtLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICBjbG9zZSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.utils
+
+import android.annotation.SuppressLint
+import android.text.TextUtils.isEmpty
+import android.util.Base64
+import java.io.ByteArrayInputStream
+import java.io.ByteArrayOutputStream
+import java.io.IOException
+import java.text.DecimalFormat
+import java.text.SimpleDateFormat
+import java.util.Calendar
+import java.util.Locale
+import java.util.regex.Matcher
+import java.util.regex.Pattern
+import java.util.zip.GZIPInputStream
+import java.util.zip.GZIPOutputStream
+import kotlin.math.abs
+
+
+@Suppress("unused", "MemberVisibilityCanBePrivate")
+object StringUtils {
+    private const val HOUR_OF_DAY = 24
+    private const val DAY_OF_YESTERDAY = 2
+    private const val TIME_UNIT = 60
+    private val ChnMap = chnMap
+    private val wordCountFormatter by lazy {
+        DecimalFormat("#.#")
+    }
+
+    private val chnMap: HashMap<Char, Int>
+        get() {
+            val map = HashMap<Char, Int>()
+            var cnStr = "零一二三四五六七八九十"
+            var c = cnStr.toCharArray()
+            for (i in 0..10) {
+                map[c[i]] = i
+            }
+            cnStr = "〇壹贰叁肆伍陆柒捌玖拾"
+            c = cnStr.toCharArray()
+            for (i in 0..10) {
+                map[c[i]] = i
+            }
+            map['两'] = 2
+            map['百'] = 100
+            map['佰'] = 100
+            map['千'] = 1000
+            map['仟'] = 1000
+            map['万'] = 10000
+            map['亿'] = 100000000
+            return map
+        }
+
+    /**
+     * 将日期转换成昨天、今天、明天
+     */
+    fun dateConvert(source: String, pattern: String): String {
+        val format = SimpleDateFormat(pattern, Locale.getDefault())
+        val calendar = Calendar.getInstance()
+        kotlin.runCatching {
+            val date = format.parse(source) ?: return ""
+            val curTime = calendar.timeInMillis
+            calendar.time = date
+            //将MISC 转换成 sec
+            val difSec = abs((curTime - date.time) / 1000)
+            val difMin = difSec / 60
+            val difHour = difMin / 60
+            val difDate = difHour / 60
+            val oldHour = calendar.get(Calendar.HOUR)
+            //如果没有时间
+            if (oldHour == 0) {
+                //比日期:昨天今天和明天
+                return when {
+                    difDate == 0L -> "今天"
+                    difDate < DAY_OF_YESTERDAY -> "昨天"
+                    else -> {
+                        @SuppressLint("SimpleDateFormat")
+                        val convertFormat = SimpleDateFormat("yyyy-MM-dd")
+                        convertFormat.format(date)
+                    }
+                }
+            }
+
+            return when {
+                difSec < TIME_UNIT -> difSec.toString() + "秒前"
+                difMin < TIME_UNIT -> difMin.toString() + "分钟前"
+                difHour < HOUR_OF_DAY -> difHour.toString() + "小时前"
+                difDate < DAY_OF_YESTERDAY -> "昨天"
+                else -> {
+                    @SuppressLint("SimpleDateFormat")
+                    val convertFormat = SimpleDateFormat("yyyy-MM-dd")
+                    convertFormat.format(date)
+                }
+            }
+        }.onFailure {
+            it.printOnDebug()
+        }
+        return ""
+    }
+
+    /**
+     * 首字母大写
+     */
+    @SuppressLint("DefaultLocale")
+    fun toFirstCapital(str: String): String {
+        return str.substring(0, 1).uppercase(Locale.getDefault()) + str.substring(1)
+    }
+
+    /**
+     * 将文本中的半角字符，转换成全角字符
+     */
+    fun halfToFull(input: String): String {
+        val c = input.toCharArray()
+        for (i in c.indices) {
+            if (c[i].code == 32)
+            //半角空格
+            {
+                c[i] = 12288.toChar()
+                continue
+            }
+            //根据实际情况，过滤不需要转换的符号
+            //if (c[i] == 46) //半角点号，不转换
+            // continue;
+
+            if (c[i].code in 33..126)
+            //其他符号都转换为全角
+                c[i] = (c[i].code + 65248).toChar()
+        }
+        return String(c)
+    }
+
+    /**
+     * 字符串全角转换为半角
+     */
+    fun fullToHalf(input: String): String {
+        val c = input.toCharArray()
+        for (i in c.indices) {
+            if (c[i].code == 12288)
+            //全角空格
+            {
+                c[i] = 32.toChar()
+                continue
+            }
+
+            if (c[i].code in 65281..65374)
+                c[i] = (c[i].code - 65248).toChar()
+        }
+        return String(c)
+    }
+
+    /**
+     * 中文大写数字转数字
+     */
+    fun chineseNumToInt(chNum: String): Int {
+        var result = 0
+        var tmp = 0
+        var billion = 0
+        val cn = chNum.toCharArray()
+
+        // "一零二五" 形式
+        if (cn.size > 1 && chNum.matches("^[〇零一二三四五六七八九壹贰叁肆伍陆柒捌玖]$".toRegex())) {
+            for (i in cn.indices) {
+                cn[i] = (48 + ChnMap[cn[i]]!!).toChar()
+            }
+            return Integer.parseInt(String(cn))
+        }
+
+        // "一千零二十五", "一千二" 形式
+        return kotlin.runCatching {
+            for (i in cn.indices) {
+                val tmpNum = ChnMap[cn[i]]!!
+                when {
+                    tmpNum == 100000000 -> {
+                        result += tmp
+                        result *= tmpNum
+                        billion = billion * 100000000 + result
+                        result = 0
+                        tmp = 0
+                    }
+
+                    tmpNum == 10000 -> {
+                        result += tmp
+                        result *= tmpNum
+                        tmp = 0
+                    }
+
+                    tmpNum >= 10 -> {
+                        if (tmp == 0)
+                            tmp = 1
+                        result += tmpNum * tmp
+                        tmp = 0
+                    }
+
+                    else -> {
+                        tmp = if (i >= 2 && i == cn.size - 1 && ChnMap[cn[i - 1]]!! > 10)
+                            tmpNum * ChnMap[cn[i - 1]]!! / 10
+                        else
+                            tmp * 10 + tmpNum
+                    }
+                }
+            }
+            result += tmp + billion
+            result
+        }.getOrDefault(-1)
+    }
+
+    /**
+     * 字符串转数字
+     */
+    fun stringToInt(str: String?): Int {
+        if (str != null) {
+            val num = fullToHalf(str).replace("\\s+".toRegex(), "")
+            return kotlin.runCatching {
+                Integer.parseInt(num)
+            }.getOrElse {
+                chineseNumToInt(num)
+            }
+        }
+        return -1
+    }
+
+    /**
+     * 是否包含数字
+     */
+    fun isContainNumber(company: String): Boolean {
+        val p = Pattern.compile("[0-9]+")
+        val m = p.matcher(company)
+        return m.find()
+    }
+
+    /**
+     * 是否数字
+     */
+    fun isNumeric(str: String): Boolean {
+        val pattern = Pattern.compile("-?[0-9]+")
+        val isNum = pattern.matcher(str)
+        return isNum.matches()
+    }
+
+    fun wordCountFormat(words: Int): String {
+        var wordsS = ""
+        if (words > 0) {
+            if (words > 10000) {
+                val df = wordCountFormatter
+                wordsS = df.format(words * 1.0f / 10000f.toDouble()) + "万字"
+            } else {
+                wordsS = words.toString() + "字"
+            }
+        }
+        return wordsS
+    }
+
+    fun wordCountFormat(wc: String?): String {
+        if (wc == null) return ""
+        var wordsS = ""
+        if (isNumeric(wc)) {
+            val words: Int = wc.toInt()
+            if (words > 0) {
+                if (words > 10000) {
+                    val df = wordCountFormatter
+                    wordsS = df.format(words * 1.0f / 10000f.toDouble()) + "万字"
+                } else {
+                    wordsS = words.toString() + "字"
+                }
+            }
+        } else {
+            wordsS = wc
+        }
+        return wordsS
+    }
+
+    /**
+     * 移除字符串首尾空字符的高效方法(利用ASCII值判断,包括全角空格)
+     */
+    fun trim(s: String): String {
+        if (isEmpty(s)) return ""
+        var start = 0
+        val len = s.length
+        var end = len - 1
+        while (start < end && (s[start].code <= 0x20 || s[start] == '　')) {
+            ++start
+        }
+        while (start < end && (s[end].code <= 0x20 || s[end] == '　')) {
+            --end
+        }
+        ++end
+        return if (start > 0 || end < len) s.substring(start, end) else s
+    }
+
+    /**
+     * 重复字符串
+     */
+    fun repeat(str: String, n: Int): String {
+        val stringBuilder = StringBuilder()
+        for (i in 0 until n) {
+            stringBuilder.append(str)
+        }
+        return stringBuilder.toString()
+    }
+
+    /**
+     * 移除UTF头
+     */
+    fun removeUTFCharacters(data: String?): String? {
+        if (data == null) return null
+        val p = Pattern.compile("\\\\u(\\p{XDigit}{4})")
+        val m = p.matcher(data)
+        val buf = StringBuffer(data.length)
+        while (m.find()) {
+            val ch = Integer.parseInt(m.group(1)!!, 16).toChar().toString()
+            m.appendReplacement(buf, Matcher.quoteReplacement(ch))
+        }
+        m.appendTail(buf)
+        return buf.toString()
+    }
+
+    /**
+     * 压缩字符串
+     */
+    fun compress(str: String): Result<String> {
+        return kotlin.runCatching {
+            if (str.isEmpty()) {
+                return@runCatching str
+            }
+            val out = ByteArrayOutputStream()
+            var gzip: GZIPOutputStream? = null
+            return@runCatching try {
+                gzip = GZIPOutputStream(out)
+                gzip.write(str.toByteArray())
+                Base64.encodeToString(out.toByteArray(), Base64.NO_WRAP)
+            } finally {
+                gzip?.runCatching {
+                    close()
+                }
+                out.runCatching {
+                    close()
+                }
+            }
+        }
+    }
+
+    /**
+     * 解压字符串
+     */
+    @Throws(IOException::class)
+    fun unCompress(str: String): Result<String> {
+        return kotlin.runCatching {
+            val outputStream = ByteArrayOutputStream()
+            var inputStream: ByteArrayInputStream? = null
+            var ginZip: GZIPInputStream? = null
+            return@runCatching try {
+                val compressed = Base64.decode(str, Base64.NO_WRAP)
+                inputStream = ByteArrayInputStream(compressed)
+                ginZip = GZIPInputStream(inputStream)
+                ginZip.copyTo(outputStream)
+                outputStream.toString()
+            } finally {
+                ginZip?.runCatching {
+                    close()
+                }
+                inputStream?.runCatching {
+                    close()
+                }
+                outputStream.runCatching {
+                    close()
+                }
+            }
+        }
+    }
+
+}

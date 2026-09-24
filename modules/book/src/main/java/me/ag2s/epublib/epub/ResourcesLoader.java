@@ -1,1 +1,177 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZXB1YjsKCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nOwoKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb247CmltcG9ydCBqYXZhLnV0aWwuQXJyYXlMaXN0OwppbXBvcnQgamF2YS51dGlsLkNvbGxlY3Rpb247CmltcG9ydCBqYXZhLnV0aWwuRW51bWVyYXRpb247CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKaW1wb3J0IGphdmEudXRpbC56aXAuWmlwRW50cnk7CmltcG9ydCBqYXZhLnV0aWwuemlwLlppcEV4Y2VwdGlvbjsKaW1wb3J0IGphdmEudXRpbC56aXAuWmlwSW5wdXRTdHJlYW07CgppbXBvcnQgbWUuYWcycy5lcHVibGliLmRvbWFpbi5FcHViUmVzb3VyY2VQcm92aWRlcjsKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5kb21haW4uTGF6eVJlc291cmNlOwppbXBvcnQgbWUuYWcycy5lcHVibGliLmRvbWFpbi5MYXp5UmVzb3VyY2VQcm92aWRlcjsKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5kb21haW4uTWVkaWFUeXBlOwppbXBvcnQgbWUuYWcycy5lcHVibGliLmRvbWFpbi5NZWRpYVR5cGVzOwppbXBvcnQgbWUuYWcycy5lcHVibGliLmRvbWFpbi5SZXNvdXJjZTsKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5kb21haW4uUmVzb3VyY2VzOwppbXBvcnQgbWUuYWcycy5lcHVibGliLnV0aWwuQ29sbGVjdGlvblV0aWw7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC5SZXNvdXJjZVV0aWw7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC56aXAuWmlwRW50cnlXcmFwcGVyOwppbXBvcnQgbWUuYWcycy5lcHVibGliLnV0aWwuemlwLlppcEZpbGVXcmFwcGVyOwoKCi8qKgogKiBMb2FkcyBSZXNvdXJjZXMgZnJvbSBpbnB1dFN0cmVhbXMsIFppcEZpbGVzLCBldGMKICoKICogQGF1dGhvciBwYXVsCiAqLwpwdWJsaWMgY2xhc3MgUmVzb3VyY2VzTG9hZGVyIHsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBTdHJpbmcgVEFHID0gUmVzb3VyY2VzTG9hZGVyLmNsYXNzLmdldE5hbWUoKTsKCgogICAgLyoqCiAgICAgKiBMb2FkcyB0aGUgZW50cmllcyBvZiB0aGUgemlwRmlsZVdyYXBwZXIgYXMgcmVzb3VyY2VzLgogICAgICogPHA+CiAgICAgKiBUaGUgTWVkaWFUeXBlcyB0aGF0IGFyZSBpbiB0aGUgbGF6eUxvYWRlZFR5cGVzIHdpbGwgbm90IGdldCB0aGVpcgogICAgICogY29udGVudHMgbG9hZGVkLCBidXQgYXJlIHN0b3JlZCBhcyByZWZlcmVuY2VzIHRvIGVudHJpZXMgaW50byB0aGUKICAgICAqIEFuZHJvaWRaaXBGaWxlIGFuZCBhcmUgbG9hZGVkIG9uIGRlbWFuZCBieSB0aGUgUmVzb3VyY2Ugc3lzdGVtLgogICAgICoKICAgICAqIEBwYXJhbSB6aXBGaWxlV3JhcHBlciAgICAgIGltcG9ydCBlcHViIHppcGZpbGUKICAgICAqIEBwYXJhbSBkZWZhdWx0SHRtbEVuY29kaW5nIGVwdWIgeGh0bWwgZGVmYXVsdCBlbmNvZGluZwogICAgICogQHBhcmFtIGxhenlMb2FkZWRUeXBlcyAgICAgbGF6eUxvYWRlZFR5cGVzCiAgICAgKiBAcmV0dXJuIFJlc291cmNlcwogICAgICogQHRocm93cyBJT0V4Y2VwdGlvbiBJT0V4Y2VwdGlvbgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFJlc291cmNlcyBsb2FkUmVzb3VyY2VzKAogICAgICAgICAgICBaaXBGaWxlV3JhcHBlciB6aXBGaWxlV3JhcHBlciwKICAgICAgICAgICAgU3RyaW5nIGRlZmF1bHRIdG1sRW5jb2RpbmcsCiAgICAgICAgICAgIExpc3Q8TWVkaWFUeXBlPiBsYXp5TG9hZGVkVHlwZXMKICAgICkgdGhyb3dzIElPRXhjZXB0aW9uIHsKCiAgICAgICAgTGF6eVJlc291cmNlUHJvdmlkZXIgcmVzb3VyY2VQcm92aWRlciA9CiAgICAgICAgICAgICAgICBuZXcgRXB1YlJlc291cmNlUHJvdmlkZXIoemlwRmlsZVdyYXBwZXIpOwoKICAgICAgICBSZXNvdXJjZXMgcmVzdWx0ID0gbmV3IFJlc291cmNlcygpOwogICAgICAgIEVudW1lcmF0aW9uIGVudHJpZXMgPSB6aXBGaWxlV3JhcHBlci5lbnRyaWVzKCk7CgogICAgICAgIHdoaWxlIChlbnRyaWVzLmhhc01vcmVFbGVtZW50cygpKSB7CiAgICAgICAgICAgIFppcEVudHJ5V3JhcHBlciB6aXBFbnRyeSA9IG5ldyBaaXBFbnRyeVdyYXBwZXIoZW50cmllcy5uZXh0RWxlbWVudCgpKTsKCiAgICAgICAgICAgIGlmICh6aXBFbnRyeSA9PSBudWxsIHx8IHppcEVudHJ5LmlzRGlyZWN0b3J5KCkpIHsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CgogICAgICAgICAgICBTdHJpbmcgaHJlZiA9IHppcEVudHJ5LmdldE5hbWUoKTsKCiAgICAgICAgICAgIFJlc291cmNlIHJlc291cmNlOwoKICAgICAgICAgICAgaWYgKHNob3VsZExvYWRMYXp5KGhyZWYsIGxhenlMb2FkZWRUeXBlcykpIHsKICAgICAgICAgICAgICAgIHJlc291cmNlID0gbmV3IExhenlSZXNvdXJjZShyZXNvdXJjZVByb3ZpZGVyLCB6aXBFbnRyeS5nZXRTaXplKCksIGhyZWYpOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgcmVzb3VyY2UgPSBSZXNvdXJjZVV0aWwKICAgICAgICAgICAgICAgICAgICAgICAgLmNyZWF0ZVJlc291cmNlKHppcEVudHJ5LmdldE5hbWUoKSwgemlwRmlsZVdyYXBwZXIuZ2V0SW5wdXRTdHJlYW0oemlwRW50cnkpKTsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKHJlc291cmNlLmdldE1lZGlhVHlwZSgpID09IE1lZGlhVHlwZXMuWEhUTUwpIHsKICAgICAgICAgICAgICAgIHJlc291cmNlLnNldElucHV0RW5jb2RpbmcoZGVmYXVsdEh0bWxFbmNvZGluZyk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmVzdWx0LmFkZChyZXNvdXJjZSk7CiAgICAgICAgfQoKICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgfQoKICAgIC8qKgogICAgICogV2hldGhlciB0aGUgZ2l2ZW4gaHJlZiB3aWxsIGxvYWQgYSBtZWRpYVR5cGUgdGhhdCBpcyBpbiB0aGUKICAgICAqIGNvbGxlY3Rpb24gb2YgbGF6aWx5TG9hZGVkTWVkaWFUeXBlcy4KICAgICAqCiAgICAgKiBAcGFyYW0gaHJlZiAgICAgICAgICAgICAgICAgICBocmVmCiAgICAgKiBAcGFyYW0gbGF6aWx5TG9hZGVkTWVkaWFUeXBlcyBsYXppbHlMb2FkZWRNZWRpYVR5cGVzCiAgICAgKiBAcmV0dXJuIFdoZXRoZXIgdGhlIGdpdmVuIGhyZWYgd2lsbCBsb2FkIGEgbWVkaWFUeXBlIHRoYXQgaXMKICAgICAqIGluIHRoZSBjb2xsZWN0aW9uIG9mIGxhemlseUxvYWRlZE1lZGlhVHlwZXMuCiAgICAgKi8KICAgIHByaXZhdGUgc3RhdGljIGJvb2xlYW4gc2hvdWxkTG9hZExhenkoU3RyaW5nIGhyZWYsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIENvbGxlY3Rpb248TWVkaWFUeXBlPiBsYXppbHlMb2FkZWRNZWRpYVR5cGVzKSB7CiAgICAgICAgaWYgKENvbGxlY3Rpb25VdGlsLmlzRW1wdHkobGF6aWx5TG9hZGVkTWVkaWFUeXBlcykpIHsKICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgIH0KICAgICAgICBNZWRpYVR5cGUgbWVkaWFUeXBlID0gTWVkaWFUeXBlcy5kZXRlcm1pbmVNZWRpYVR5cGUoaHJlZik7CiAgICAgICAgcmV0dXJuIGxhemlseUxvYWRlZE1lZGlhVHlwZXMuY29udGFpbnMobWVkaWFUeXBlKTsKICAgIH0KCiAgICAvKioKICAgICAqIExvYWRzIGFsbCBlbnRyaWVzIGZyb20gdGhlIFppcElucHV0U3RyZWFtIGFzIFJlc291cmNlcy4KICAgICAqIDxwPgogICAgICogTG9hZHMgdGhlIGNvbnRlbnRzIG9mIGFsbCBaaXBFbnRyaWVzIGludG8gbWVtb3J5LgogICAgICogSXMgZmFzdCwgYnV0IG1heSBsZWFkIHRvIG1lbW9yeSBwcm9ibGVtcyB3aGVuIHJlYWRpbmcgbGFyZ2UgYm9va3MKICAgICAqIG9uIGRldmljZXMgd2l0aCBzbWFsbCBhbW91bnRzIG9mIG1lbW9yeS4KICAgICAqCiAgICAgKiBAcGFyYW0gemlwSW5wdXRTdHJlYW0gICAgICB6aXBJbnB1dFN0cmVhbQogICAgICogQHBhcmFtIGRlZmF1bHRIdG1sRW5jb2RpbmcgZGVmYXVsdEh0bWxFbmNvZGluZwogICAgICogQHJldHVybiBSZXNvdXJjZXMKICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gSU9FeGNlcHRpb24KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBSZXNvdXJjZXMgbG9hZFJlc291cmNlcyhaaXBJbnB1dFN0cmVhbSB6aXBJbnB1dFN0cmVhbSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU3RyaW5nIGRlZmF1bHRIdG1sRW5jb2RpbmcpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgUmVzb3VyY2VzIHJlc3VsdCA9IG5ldyBSZXNvdXJjZXMoKTsKICAgICAgICBaaXBFbnRyeSB6aXBFbnRyeTsKICAgICAgICBkbyB7CiAgICAgICAgICAgIC8vIGdldCBuZXh0IHZhbGlkIHppcEVudHJ5CiAgICAgICAgICAgIHppcEVudHJ5ID0gZ2V0TmV4dFppcEVudHJ5KHppcElucHV0U3RyZWFtKTsKICAgICAgICAgICAgaWYgKCh6aXBFbnRyeSA9PSBudWxsKSB8fCB6aXBFbnRyeS5pc0RpcmVjdG9yeSgpKSB7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICAvL1N0cmluZyBocmVmID0gemlwRW50cnkuZ2V0TmFtZSgpOwoKICAgICAgICAgICAgLy8gc3RvcmUgcmVzb3VyY2UKICAgICAgICAgICAgUmVzb3VyY2UgcmVzb3VyY2UgPSBSZXNvdXJjZVV0aWwuY3JlYXRlUmVzb3VyY2UoemlwRW50cnkuZ2V0TmFtZSgpLCB6aXBJbnB1dFN0cmVhbSk7CiAgICAgICAgICAgIGlmIChyZXNvdXJjZS5nZXRNZWRpYVR5cGUoKSA9PSBNZWRpYVR5cGVzLlhIVE1MKSB7CiAgICAgICAgICAgICAgICByZXNvdXJjZS5zZXRJbnB1dEVuY29kaW5nKGRlZmF1bHRIdG1sRW5jb2RpbmcpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJlc3VsdC5hZGQocmVzb3VyY2UpOwogICAgICAgIH0gd2hpbGUgKHppcEVudHJ5ICE9IG51bGwpOwoKICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgfQoKCiAgICBwcml2YXRlIHN0YXRpYyBaaXBFbnRyeSBnZXROZXh0WmlwRW50cnkoWmlwSW5wdXRTdHJlYW0gemlwSW5wdXRTdHJlYW0pCiAgICAgICAgICAgIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgcmV0dXJuIHppcElucHV0U3RyZWFtLmdldE5leHRFbnRyeSgpOwogICAgICAgIH0gY2F0Y2ggKFppcEV4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIC8vc2VlIDxhIGhyZWY9Imh0dHBzOi8vZ2l0aHViLmNvbS9wc2llZ21hbi9lcHVibGliL2lzc3Vlcy8xMjIiPklzc3VlICMxMjIgSW5maW5pdGUgbG9vcDwvYT4uCiAgICAgICAgICAgIC8vd2hlbiByZWFkaW5nIGEgZmlsZSB0aGF0IGlzIG5vdCBhIHJlYWwgemlwIGFyY2hpdmUgb3IgYSB6ZXJvIGxlbmd0aCBmaWxlLCB6aXBJbnB1dFN0cmVhbS5nZXROZXh0RW50cnkoKQogICAgICAgICAgICAvL3Rocm93cyBhbiBleGNlcHRpb24gYW5kIGRvZXMgbm90IGFkdmFuY2UsIHNvIGxvYWRSZXNvdXJjZXMgZW50ZXJzIGFuIGluZmluaXRlIGxvb3AKICAgICAgICAgICAgLy9sb2cuZXJyb3IoIkludmFsaWQgb3IgZGFtYWdlZCB6aXAgZmlsZS4iLCBlKTsKICAgICAgICAgICAgTG9nLmUoVEFHLCBlLmdldExvY2FsaXplZE1lc3NhZ2UoKSk7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB6aXBJbnB1dFN0cmVhbS5jbG9zZUVudHJ5KCk7CiAgICAgICAgICAgIH0gY2F0Y2ggKEV4Y2VwdGlvbiBpZ25vcmVkKSB7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdGhyb3cgZTsKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBMb2FkcyBhbGwgZW50cmllcyBmcm9tIHRoZSBaaXBJbnB1dFN0cmVhbSBhcyBSZXNvdXJjZXMuCiAgICAgKiA8cD4KICAgICAqIExvYWRzIHRoZSBjb250ZW50cyBvZiBhbGwgWmlwRW50cmllcyBpbnRvIG1lbW9yeS4KICAgICAqIElzIGZhc3QsIGJ1dCBtYXkgbGVhZCB0byBtZW1vcnkgcHJvYmxlbXMgd2hlbiByZWFkaW5nIGxhcmdlIGJvb2tzCiAgICAgKiBvbiBkZXZpY2VzIHdpdGggc21hbGwgYW1vdW50cyBvZiBtZW1vcnkuCiAgICAgKgogICAgICogQHBhcmFtIHppcEZpbGUgICAgICAgICAgICAgemlwRmlsZQogICAgICogQHBhcmFtIGRlZmF1bHRIdG1sRW5jb2RpbmcgZGVmYXVsdEh0bWxFbmNvZGluZwogICAgICogQHJldHVybiBSZXNvdXJjZXMKICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gSU9FeGNlcHRpb24KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBSZXNvdXJjZXMgbG9hZFJlc291cmNlcyhaaXBGaWxlV3JhcHBlciB6aXBGaWxlLCBTdHJpbmcgZGVmYXVsdEh0bWxFbmNvZGluZykgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBMaXN0PE1lZGlhVHlwZT4gbHMgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICByZXR1cm4gbG9hZFJlc291cmNlcyh6aXBGaWxlLCBkZWZhdWx0SHRtbEVuY29kaW5nLCBscyk7CiAgICB9Cn0K
+package me.ag2s.epublib.epub;
+
+import android.util.Log;
+
+import java.io.IOException;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Enumeration;
+import java.util.List;
+import java.util.zip.ZipEntry;
+import java.util.zip.ZipException;
+import java.util.zip.ZipInputStream;
+
+import me.ag2s.epublib.domain.EpubResourceProvider;
+import me.ag2s.epublib.domain.LazyResource;
+import me.ag2s.epublib.domain.LazyResourceProvider;
+import me.ag2s.epublib.domain.MediaType;
+import me.ag2s.epublib.domain.MediaTypes;
+import me.ag2s.epublib.domain.Resource;
+import me.ag2s.epublib.domain.Resources;
+import me.ag2s.epublib.util.CollectionUtil;
+import me.ag2s.epublib.util.ResourceUtil;
+import me.ag2s.epublib.util.zip.ZipEntryWrapper;
+import me.ag2s.epublib.util.zip.ZipFileWrapper;
+
+
+/**
+ * Loads Resources from inputStreams, ZipFiles, etc
+ *
+ * @author paul
+ */
+public class ResourcesLoader {
+
+    private static final String TAG = ResourcesLoader.class.getName();
+
+
+    /**
+     * Loads the entries of the zipFileWrapper as resources.
+     * <p>
+     * The MediaTypes that are in the lazyLoadedTypes will not get their
+     * contents loaded, but are stored as references to entries into the
+     * AndroidZipFile and are loaded on demand by the Resource system.
+     *
+     * @param zipFileWrapper      import epub zipfile
+     * @param defaultHtmlEncoding epub xhtml default encoding
+     * @param lazyLoadedTypes     lazyLoadedTypes
+     * @return Resources
+     * @throws IOException IOException
+     */
+    public static Resources loadResources(
+            ZipFileWrapper zipFileWrapper,
+            String defaultHtmlEncoding,
+            List<MediaType> lazyLoadedTypes
+    ) throws IOException {
+
+        LazyResourceProvider resourceProvider =
+                new EpubResourceProvider(zipFileWrapper);
+
+        Resources result = new Resources();
+        Enumeration entries = zipFileWrapper.entries();
+
+        while (entries.hasMoreElements()) {
+            ZipEntryWrapper zipEntry = new ZipEntryWrapper(entries.nextElement());
+
+            if (zipEntry == null || zipEntry.isDirectory()) {
+                continue;
+            }
+
+            String href = zipEntry.getName();
+
+            Resource resource;
+
+            if (shouldLoadLazy(href, lazyLoadedTypes)) {
+                resource = new LazyResource(resourceProvider, zipEntry.getSize(), href);
+            } else {
+                resource = ResourceUtil
+                        .createResource(zipEntry.getName(), zipFileWrapper.getInputStream(zipEntry));
+            }
+
+            if (resource.getMediaType() == MediaTypes.XHTML) {
+                resource.setInputEncoding(defaultHtmlEncoding);
+            }
+            result.add(resource);
+        }
+
+        return result;
+    }
+
+    /**
+     * Whether the given href will load a mediaType that is in the
+     * collection of lazilyLoadedMediaTypes.
+     *
+     * @param href                   href
+     * @param lazilyLoadedMediaTypes lazilyLoadedMediaTypes
+     * @return Whether the given href will load a mediaType that is
+     * in the collection of lazilyLoadedMediaTypes.
+     */
+    private static boolean shouldLoadLazy(String href,
+                                          Collection<MediaType> lazilyLoadedMediaTypes) {
+        if (CollectionUtil.isEmpty(lazilyLoadedMediaTypes)) {
+            return false;
+        }
+        MediaType mediaType = MediaTypes.determineMediaType(href);
+        return lazilyLoadedMediaTypes.contains(mediaType);
+    }
+
+    /**
+     * Loads all entries from the ZipInputStream as Resources.
+     * <p>
+     * Loads the contents of all ZipEntries into memory.
+     * Is fast, but may lead to memory problems when reading large books
+     * on devices with small amounts of memory.
+     *
+     * @param zipInputStream      zipInputStream
+     * @param defaultHtmlEncoding defaultHtmlEncoding
+     * @return Resources
+     * @throws IOException IOException
+     */
+    public static Resources loadResources(ZipInputStream zipInputStream,
+                                          String defaultHtmlEncoding) throws IOException {
+        Resources result = new Resources();
+        ZipEntry zipEntry;
+        do {
+            // get next valid zipEntry
+            zipEntry = getNextZipEntry(zipInputStream);
+            if ((zipEntry == null) || zipEntry.isDirectory()) {
+                continue;
+            }
+            //String href = zipEntry.getName();
+
+            // store resource
+            Resource resource = ResourceUtil.createResource(zipEntry.getName(), zipInputStream);
+            if (resource.getMediaType() == MediaTypes.XHTML) {
+                resource.setInputEncoding(defaultHtmlEncoding);
+            }
+            result.add(resource);
+        } while (zipEntry != null);
+
+        return result;
+    }
+
+
+    private static ZipEntry getNextZipEntry(ZipInputStream zipInputStream)
+            throws IOException {
+        try {
+            return zipInputStream.getNextEntry();
+        } catch (ZipException e) {
+            //see <a href="https://github.com/psiegman/epublib/issues/122">Issue #122 Infinite loop</a>.
+            //when reading a file that is not a real zip archive or a zero length file, zipInputStream.getNextEntry()
+            //throws an exception and does not advance, so loadResources enters an infinite loop
+            //log.error("Invalid or damaged zip file.", e);
+            Log.e(TAG, e.getLocalizedMessage());
+            try {
+                zipInputStream.closeEntry();
+            } catch (Exception ignored) {
+            }
+            throw e;
+        }
+    }
+
+    /**
+     * Loads all entries from the ZipInputStream as Resources.
+     * <p>
+     * Loads the contents of all ZipEntries into memory.
+     * Is fast, but may lead to memory problems when reading large books
+     * on devices with small amounts of memory.
+     *
+     * @param zipFile             zipFile
+     * @param defaultHtmlEncoding defaultHtmlEncoding
+     * @return Resources
+     * @throws IOException IOException
+     */
+    public static Resources loadResources(ZipFileWrapper zipFile, String defaultHtmlEncoding) throws IOException {
+        List<MediaType> ls = new ArrayList<>();
+        return loadResources(zipFile, defaultHtmlEncoding, ls);
+    }
+}

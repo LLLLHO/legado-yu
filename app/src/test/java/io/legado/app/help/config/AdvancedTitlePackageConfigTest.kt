@@ -1,1 +1,81 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uT2JqZWN0CmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFNhbWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBBZHZhbmNlZFRpdGxlUGFja2FnZUNvbmZpZ1Rlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gbGVnYWN5TWFuaWZlc3RXaXRob3V0UnVsZUZpZWxkc1JlbWFpbnNSZWFkYWJsZSgpIHsKICAgICAgICB2YWwgY29uZmlnID0gR1NPTi5mcm9tSnNvbk9iamVjdDxBZHZhbmNlZFRpdGxlUGFja2FnZU1hbmFnZXIuQ29uZmlnPigKICAgICAgICAgICAgIiIieyJpZCI6ImxlZ2FjeSIsIm5hbWUiOiJMZWdhY3kiLCJ1cGRhdGVkQXQiOjF9IiIiCiAgICAgICAgKS5nZXRPclRocm93KCkKCiAgICAgICAgYXNzZXJ0TnVsbChjb25maWcuc3BsaXRSdWxlT3JOdWxsKCkpCiAgICAgICAgYXNzZXJ0TnVsbChjb25maWcubm9ybWFsaXplZEhlaWdodEZhY3Rvck9yTnVsbCgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcGFja2FnZVJ1bGVSb3VuZFRyaXBzVGhyb3VnaE1hbmlmZXN0KCkgewogICAgICAgIHZhbCBvcmlnaW5hbCA9IEFkdmFuY2VkVGl0bGVQYWNrYWdlTWFuYWdlci5Db25maWcoCiAgICAgICAgICAgIGlkID0gImN1c3RvbSIsCiAgICAgICAgICAgIG5hbWUgPSAiQ3VzdG9tIiwKICAgICAgICAgICAgc3BsaXRNb2RlID0gQWR2YW5jZWRUaXRsZUNvbmZpZy5TUExJVF9SRUdFWCwKICAgICAgICAgICAgZGVsaW1pdGVyID0gIiAiLAogICAgICAgICAgICByZWdleCA9ICJeKFxcUyspXFxzKyguKykkIiwKICAgICAgICAgICAgaGVpZ2h0RmFjdG9yID0gNzMKICAgICAgICApCgogICAgICAgIHZhbCByZXN0b3JlZCA9IEdTT04uZnJvbUpzb25PYmplY3Q8QWR2YW5jZWRUaXRsZVBhY2thZ2VNYW5hZ2VyLkNvbmZpZz4oCiAgICAgICAgICAgIEdTT04udG9Kc29uKG9yaWdpbmFsKQogICAgICAgICkuZ2V0T3JUaHJvdygpCgogICAgICAgIGFzc2VydEVxdWFscyhvcmlnaW5hbC5zcGxpdFJ1bGVPck51bGwoKSwgcmVzdG9yZWQuc3BsaXRSdWxlT3JOdWxsKCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDczLCByZXN0b3JlZC5ub3JtYWxpemVkSGVpZ2h0RmFjdG9yT3JOdWxsKCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBtYWxmb3JtZWRTdG9yZWRWYWx1ZXNBcmVOb3JtYWxpemVkKCkgewogICAgICAgIHZhbCBjb25maWcgPSBBZHZhbmNlZFRpdGxlUGFja2FnZU1hbmFnZXIuQ29uZmlnKAogICAgICAgICAgICBpZCA9ICJjdXN0b20iLAogICAgICAgICAgICBuYW1lID0gIkN1c3RvbSIsCiAgICAgICAgICAgIHNwbGl0TW9kZSA9IDk5LAogICAgICAgICAgICBkZWxpbWl0ZXIgPSBudWxsLAogICAgICAgICAgICByZWdleCA9IG51bGwsCiAgICAgICAgICAgIGhlaWdodEZhY3RvciA9IDUwMAogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKEFkdmFuY2VkVGl0bGVDb25maWcuU1BMSVRfREVMSU1JVEVSLCBjb25maWcuc3BsaXRSdWxlT3JOdWxsKCk/Lm1vZGUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIgIiwgY29uZmlnLnNwbGl0UnVsZU9yTnVsbCgpPy5kZWxpbWl0ZXIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEyMCwgY29uZmlnLm5vcm1hbGl6ZWRIZWlnaHRGYWN0b3JPck51bGwoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGxhcmdlVGVtcGxhdGVzSGF2ZVNlcGFyYXRlRWRpdGFibGVBbmRTYWZldHlMaW1pdHMoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKDJMICogMTAyNEwgKiAxMDI0TCwgQWR2YW5jZWRUaXRsZVBhY2thZ2VNYW5hZ2VyLk1BWF9FRElUQUJMRV9KU09OX0JZVEVTKQogICAgICAgIGFzc2VydEVxdWFscyg4TCAqIDEwMjRMICogMTAyNEwsIEFkdmFuY2VkVGl0bGVQYWNrYWdlTWFuYWdlci5NQVhfSlNPTl9CWVRFUykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHV0ZjhTaXplQ291bnRpbmdTdG9wc0F0TGltaXRXaXRob3V0QWxsb2NhdGluZ0VuY29kZWRDb3B5KCkgewogICAgICAgIGFzc2VydEVxdWFscyg4TCwgQWR2YW5jZWRUaXRsZVBhY2thZ2VNYW5hZ2VyLnV0ZjhTaXplVXBUbygiYeS4rfCfmIAiLCAxMEwpKQogICAgICAgIGFzc2VydEVxdWFscyg1TCwgQWR2YW5jZWRUaXRsZVBhY2thZ2VNYW5hZ2VyLnV0ZjhTaXplVXBUbygi5Lit5paHIiwgNEwpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gbGVnYWN5T3BlbkNhbmRpZGF0ZUlzQm91bmRlZEFuZFJlcXVpcmVzUmVuZGVyYWJsZUxheWVycygpIHsKICAgICAgICB2YWwgdmFsaWQgPSAiIiJ7InYiOiI1LjkuMCIsImxheWVycyI6W3t9XX0iIiIKCiAgICAgICAgYXNzZXJ0U2FtZSh2YWxpZCwgQWR2YW5jZWRUaXRsZVBhY2thZ2VNYW5hZ2VyLnNhZmVMZWdhY3lUZW1wbGF0ZUNhbmRpZGF0ZSh2YWxpZCkpCiAgICAgICAgYXNzZXJ0TnVsbChBZHZhbmNlZFRpdGxlUGFja2FnZU1hbmFnZXIuc2FmZUxlZ2FjeVRlbXBsYXRlQ2FuZGlkYXRlKCIiInsibGF5ZXJzIjpbXX0iIiIpKQogICAgICAgIGFzc2VydE51bGwoCiAgICAgICAgICAgIEFkdmFuY2VkVGl0bGVQYWNrYWdlTWFuYWdlci5zYWZlTGVnYWN5VGVtcGxhdGVDYW5kaWRhdGUoCiAgICAgICAgICAgICAgICAieCIucmVwZWF0KDggKiAxMDI0ICogMTAyNCArIDEpCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.help.config
+
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertSame
+import org.junit.Test
+
+class AdvancedTitlePackageConfigTest {
+
+    @Test
+    fun legacyManifestWithoutRuleFieldsRemainsReadable() {
+        val config = GSON.fromJsonObject<AdvancedTitlePackageManager.Config>(
+            """{"id":"legacy","name":"Legacy","updatedAt":1}"""
+        ).getOrThrow()
+
+        assertNull(config.splitRuleOrNull())
+        assertNull(config.normalizedHeightFactorOrNull())
+    }
+
+    @Test
+    fun packageRuleRoundTripsThroughManifest() {
+        val original = AdvancedTitlePackageManager.Config(
+            id = "custom",
+            name = "Custom",
+            splitMode = AdvancedTitleConfig.SPLIT_REGEX,
+            delimiter = " ",
+            regex = "^(\\S+)\\s+(.+)$",
+            heightFactor = 73
+        )
+
+        val restored = GSON.fromJsonObject<AdvancedTitlePackageManager.Config>(
+            GSON.toJson(original)
+        ).getOrThrow()
+
+        assertEquals(original.splitRuleOrNull(), restored.splitRuleOrNull())
+        assertEquals(73, restored.normalizedHeightFactorOrNull())
+    }
+
+    @Test
+    fun malformedStoredValuesAreNormalized() {
+        val config = AdvancedTitlePackageManager.Config(
+            id = "custom",
+            name = "Custom",
+            splitMode = 99,
+            delimiter = null,
+            regex = null,
+            heightFactor = 500
+        )
+
+        assertEquals(AdvancedTitleConfig.SPLIT_DELIMITER, config.splitRuleOrNull()?.mode)
+        assertEquals(" ", config.splitRuleOrNull()?.delimiter)
+        assertEquals(120, config.normalizedHeightFactorOrNull())
+    }
+
+    @Test
+    fun largeTemplatesHaveSeparateEditableAndSafetyLimits() {
+        assertEquals(2L * 1024L * 1024L, AdvancedTitlePackageManager.MAX_EDITABLE_JSON_BYTES)
+        assertEquals(8L * 1024L * 1024L, AdvancedTitlePackageManager.MAX_JSON_BYTES)
+    }
+
+    @Test
+    fun utf8SizeCountingStopsAtLimitWithoutAllocatingEncodedCopy() {
+        assertEquals(8L, AdvancedTitlePackageManager.utf8SizeUpTo("a中😀", 10L))
+        assertEquals(5L, AdvancedTitlePackageManager.utf8SizeUpTo("中文", 4L))
+    }
+
+    @Test
+    fun legacyOpenCandidateIsBoundedAndRequiresRenderableLayers() {
+        val valid = """{"v":"5.9.0","layers":[{}]}"""
+
+        assertSame(valid, AdvancedTitlePackageManager.safeLegacyTemplateCandidate(valid))
+        assertNull(AdvancedTitlePackageManager.safeLegacyTemplateCandidate("""{"layers":[]}"""))
+        assertNull(
+            AdvancedTitlePackageManager.safeLegacyTemplateCandidate(
+                "x".repeat(8 * 1024 * 1024 + 1)
+            )
+        )
+    }
+}

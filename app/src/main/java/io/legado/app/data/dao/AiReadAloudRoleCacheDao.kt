@@ -1,1 +1,99 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5zZXJ0CmltcG9ydCBhbmRyb2lkeC5yb29tLk9uQ29uZmxpY3RTdHJhdGVneQppbXBvcnQgYW5kcm9pZHgucm9vbS5RdWVyeQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkFpUmVhZEFsb3VkUm9sZUNhY2hlCgpARGFvCmludGVyZmFjZSBBaVJlYWRBbG91ZFJvbGVDYWNoZURhbyB7CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGFpX3JlYWRfYWxvdWRfcm9sZV9jYWNoZXMgV0hFUkUgY2FjaGVLZXkgPSA6Y2FjaGVLZXkgTElNSVQgMSIpCiAgICBmdW4gZ2V0KGNhY2hlS2V5OiBTdHJpbmcpOiBBaVJlYWRBbG91ZFJvbGVDYWNoZT8KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gYWlfcmVhZF9hbG91ZF9yb2xlX2NhY2hlcyBXSEVSRSBib29rVXJsID0gOmJvb2tVcmwiKQogICAgZnVuIGxpc3RCeUJvb2soYm9va1VybDogU3RyaW5nKTogTGlzdDxBaVJlYWRBbG91ZFJvbGVDYWNoZT4KCiAgICBAUXVlcnkoCiAgICAgICAgIiIiCiAgICAgICAgU0VMRUNUICogRlJPTSBhaV9yZWFkX2Fsb3VkX3JvbGVfY2FjaGVzCiAgICAgICAgV0hFUkUgYm9va1VybCA9IDpib29rVXJsCiAgICAgICAgICBBTkQgY2hhcHRlckluZGV4ID0gOmNoYXB0ZXJJbmRleAogICAgICAgICAgQU5EIHN0YXR1cyA9IDpzdGF0dXMKICAgICAgICBPUkRFUiBCWSB1cGRhdGVkQXQgREVTQwogICAgICAgIExJTUlUIDEKICAgICAgICAiIiIKICAgICkKICAgIGZ1biBsYXRlc3RCeUNoYXB0ZXIoCiAgICAgICAgYm9va1VybDogU3RyaW5nLAogICAgICAgIGNoYXB0ZXJJbmRleDogSW50LAogICAgICAgIHN0YXR1czogU3RyaW5nID0gQWlSZWFkQWxvdWRSb2xlQ2FjaGUuU1RBVFVTX1NVQ0NFU1MKICAgICk6IEFpUmVhZEFsb3VkUm9sZUNhY2hlPwoKICAgIEBRdWVyeSgKICAgICAgICAiIiIKICAgICAgICBTRUxFQ1QgKiBGUk9NIGFpX3JlYWRfYWxvdWRfcm9sZV9jYWNoZXMKICAgICAgICBXSEVSRSBib29rVXJsID0gOmJvb2tVcmwKICAgICAgICAgIEFORCBjaGFwdGVySW5kZXggPSA6Y2hhcHRlckluZGV4CiAgICAgICAgICBBTkQgc2VnbWVudHNKc29uICE9ICcnCiAgICAgICAgT1JERVIgQlkKICAgICAgICAgIENBU0UgV0hFTiBzdGF0dXMgPSAnc3VjY2VzcycgVEhFTiAwIEVMU0UgMSBFTkQsCiAgICAgICAgICB1cGRhdGVkQXQgREVTQwogICAgICAgIExJTUlUIDEKICAgICAgICAiIiIKICAgICkKICAgIGZ1biBsYXRlc3RVc2FibGVCeUNoYXB0ZXIoCiAgICAgICAgYm9va1VybDogU3RyaW5nLAogICAgICAgIGNoYXB0ZXJJbmRleDogSW50CiAgICApOiBBaVJlYWRBbG91ZFJvbGVDYWNoZT8KCiAgICBAUXVlcnkoCiAgICAgICAgIiIiCiAgICAgICAgU0VMRUNUICogRlJPTSBhaV9yZWFkX2Fsb3VkX3JvbGVfY2FjaGVzCiAgICAgICAgV0hFUkUgYm9va1VybCA9IDpib29rVXJsCiAgICAgICAgICBBTkQgY2hhcHRlckluZGV4ID0gOmNoYXB0ZXJJbmRleAogICAgICAgICAgQU5EIGNvbnRlbnRIYXNoID0gOmNvbnRlbnRIYXNoCiAgICAgICAgICBBTkQgc3RhdHVzID0gJ3N1Y2Nlc3MnCiAgICAgICAgICBBTkQgc2VnbWVudHNKc29uICE9ICcnCiAgICAgICAgICBBTkQgbW9kZSBMSUtFICclJyB8fCA6cHJlcHJvY2Vzc1ZlcnNpb24gfHwgJyUnCiAgICAgICAgT1JERVIgQlkgdXBkYXRlZEF0IERFU0MKICAgICAgICBMSU1JVCAxCiAgICAgICAgIiIiCiAgICApCiAgICBmdW4gbGF0ZXN0U3VjY2Vzc0J5Q2hhcHRlckNvbnRlbnQoCiAgICAgICAgYm9va1VybDogU3RyaW5nLAogICAgICAgIGNoYXB0ZXJJbmRleDogSW50LAogICAgICAgIGNvbnRlbnRIYXNoOiBTdHJpbmcsCiAgICAgICAgcHJlcHJvY2Vzc1ZlcnNpb246IFN0cmluZwogICAgKTogQWlSZWFkQWxvdWRSb2xlQ2FjaGU/CgogICAgQFF1ZXJ5KAogICAgICAgICIiIgogICAgICAgIFNFTEVDVCAqIEZST00gYWlfcmVhZF9hbG91ZF9yb2xlX2NhY2hlcwogICAgICAgIFdIRVJFIGJvb2tVcmwgPSA6Ym9va1VybAogICAgICAgICAgQU5EIGNoYXB0ZXJJbmRleCA9IDpjaGFwdGVySW5kZXgKICAgICAgICAgIEFORCBjb250ZW50SGFzaCA9IDpjb250ZW50SGFzaAogICAgICAgICAgQU5EIHN0YXR1cyA9ICdzdWNjZXNzJwogICAgICAgICAgQU5EIHNlZ21lbnRzSnNvbiAhPSAnJwogICAgICAgICAgQU5EIG1vZGUgTElLRSAnJScgfHwgOnByZXByb2Nlc3NWZXJzaW9uIHx8ICclJwogICAgICAgIE9SREVSIEJZIHVwZGF0ZWRBdCBERVNDCiAgICAgICAgTElNSVQgMjAKICAgICAgICAiIiIKICAgICkKICAgIGZ1biBzdWNjZXNzQ2FuZGlkYXRlc0J5Q2hhcHRlckNvbnRlbnQoCiAgICAgICAgYm9va1VybDogU3RyaW5nLAogICAgICAgIGNoYXB0ZXJJbmRleDogSW50LAogICAgICAgIGNvbnRlbnRIYXNoOiBTdHJpbmcsCiAgICAgICAgcHJlcHJvY2Vzc1ZlcnNpb246IFN0cmluZwogICAgKTogTGlzdDxBaVJlYWRBbG91ZFJvbGVDYWNoZT4KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biB1cHNlcnQoY2FjaGU6IEFpUmVhZEFsb3VkUm9sZUNhY2hlKQoKICAgIEBRdWVyeSgiREVMRVRFIEZST00gYWlfcmVhZF9hbG91ZF9yb2xlX2NhY2hlcyBXSEVSRSBib29rVXJsID0gOmJvb2tVcmwgQU5EIGNoYXB0ZXJJbmRleCA9IDpjaGFwdGVySW5kZXgiKQogICAgZnVuIGRlbGV0ZUJ5Q2hhcHRlcihib29rVXJsOiBTdHJpbmcsIGNoYXB0ZXJJbmRleDogSW50KQoKICAgIEBRdWVyeSgiREVMRVRFIEZST00gYWlfcmVhZF9hbG91ZF9yb2xlX2NhY2hlcyBXSEVSRSBib29rVXJsID0gOmJvb2tVcmwiKQogICAgZnVuIGRlbGV0ZUJ5Qm9vayhib29rVXJsOiBTdHJpbmcpCn0K
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import io.legado.app.data.entities.AiReadAloudRoleCache
+
+@Dao
+interface AiReadAloudRoleCacheDao {
+
+    @Query("SELECT * FROM ai_read_aloud_role_caches WHERE cacheKey = :cacheKey LIMIT 1")
+    fun get(cacheKey: String): AiReadAloudRoleCache?
+
+    @Query("SELECT * FROM ai_read_aloud_role_caches WHERE bookUrl = :bookUrl")
+    fun listByBook(bookUrl: String): List<AiReadAloudRoleCache>
+
+    @Query(
+        """
+        SELECT * FROM ai_read_aloud_role_caches
+        WHERE bookUrl = :bookUrl
+          AND chapterIndex = :chapterIndex
+          AND status = :status
+        ORDER BY updatedAt DESC
+        LIMIT 1
+        """
+    )
+    fun latestByChapter(
+        bookUrl: String,
+        chapterIndex: Int,
+        status: String = AiReadAloudRoleCache.STATUS_SUCCESS
+    ): AiReadAloudRoleCache?
+
+    @Query(
+        """
+        SELECT * FROM ai_read_aloud_role_caches
+        WHERE bookUrl = :bookUrl
+          AND chapterIndex = :chapterIndex
+          AND segmentsJson != ''
+        ORDER BY
+          CASE WHEN status = 'success' THEN 0 ELSE 1 END,
+          updatedAt DESC
+        LIMIT 1
+        """
+    )
+    fun latestUsableByChapter(
+        bookUrl: String,
+        chapterIndex: Int
+    ): AiReadAloudRoleCache?
+
+    @Query(
+        """
+        SELECT * FROM ai_read_aloud_role_caches
+        WHERE bookUrl = :bookUrl
+          AND chapterIndex = :chapterIndex
+          AND contentHash = :contentHash
+          AND status = 'success'
+          AND segmentsJson != ''
+          AND mode LIKE '%' || :preprocessVersion || '%'
+        ORDER BY updatedAt DESC
+        LIMIT 1
+        """
+    )
+    fun latestSuccessByChapterContent(
+        bookUrl: String,
+        chapterIndex: Int,
+        contentHash: String,
+        preprocessVersion: String
+    ): AiReadAloudRoleCache?
+
+    @Query(
+        """
+        SELECT * FROM ai_read_aloud_role_caches
+        WHERE bookUrl = :bookUrl
+          AND chapterIndex = :chapterIndex
+          AND contentHash = :contentHash
+          AND status = 'success'
+          AND segmentsJson != ''
+          AND mode LIKE '%' || :preprocessVersion || '%'
+        ORDER BY updatedAt DESC
+        LIMIT 20
+        """
+    )
+    fun successCandidatesByChapterContent(
+        bookUrl: String,
+        chapterIndex: Int,
+        contentHash: String,
+        preprocessVersion: String
+    ): List<AiReadAloudRoleCache>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun upsert(cache: AiReadAloudRoleCache)
+
+    @Query("DELETE FROM ai_read_aloud_role_caches WHERE bookUrl = :bookUrl AND chapterIndex = :chapterIndex")
+    fun deleteByChapter(bookUrl: String, chapterIndex: Int)
+
+    @Query("DELETE FROM ai_read_aloud_role_caches WHERE bookUrl = :bookUrl")
+    fun deleteByBook(bookUrl: String)
+}

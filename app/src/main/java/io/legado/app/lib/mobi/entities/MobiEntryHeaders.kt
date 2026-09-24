@@ -1,1 +1,8 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIE1vYmlFbnRyeUhlYWRlcnMoCiAgICB2YWwgcGFsbWRvYzogUGFsbURvY0hlYWRlciwKICAgIHZhbCBtb2JpOiBNb2JpSGVhZGVyLAogICAgdmFsIGV4dGg6IE1hcDxTdHJpbmcsIEFueT4sCiAgICB2YWwga2Y4OiBLRjhIZWFkZXI/CikK
+package io.legado.app.lib.mobi.entities
+
+data class MobiEntryHeaders(
+    val palmdoc: PalmDocHeader,
+    val mobi: MobiHeader,
+    val exth: Map<String, Any>,
+    val kf8: KF8Header?
+)

@@ -1,1 +1,19 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5zZWVrYmFyCgppbXBvcnQgYW5kcm9pZC53aWRnZXQuU2Vla0JhcgoKaW50ZXJmYWNlIFNlZWtCYXJDaGFuZ2VMaXN0ZW5lciA6IFNlZWtCYXIuT25TZWVrQmFyQ2hhbmdlTGlzdGVuZXIgewoKICAgIG92ZXJyaWRlIGZ1biBvblByb2dyZXNzQ2hhbmdlZChzZWVrQmFyOiBTZWVrQmFyLCBwcm9ncmVzczogSW50LCBmcm9tVXNlcjogQm9vbGVhbikgewoKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TdGFydFRyYWNraW5nVG91Y2goc2Vla0JhcjogU2Vla0JhcikgewoKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TdG9wVHJhY2tpbmdUb3VjaChzZWVrQmFyOiBTZWVrQmFyKSB7CgogICAgfQoKfQ==
+package io.legado.app.ui.widget.seekbar
+
+import android.widget.SeekBar
+
+interface SeekBarChangeListener : SeekBar.OnSeekBarChangeListener {
+
+    override fun onProgressChanged(seekBar: SeekBar, progress: Int, fromUser: Boolean) {
+
+    }
+
+    override fun onStartTrackingTouch(seekBar: SeekBar) {
+
+    }
+
+    override fun onStopTrackingTouch(seekBar: SeekBar) {
+
+    }
+
+}

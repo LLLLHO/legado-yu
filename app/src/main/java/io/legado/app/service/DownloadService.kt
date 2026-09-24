@@ -1,1 +1,298 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmFwcC5Eb3dubG9hZE1hbmFnZXIKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Ccm9hZGNhc3RSZWNlaXZlcgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnRGaWx0ZXIKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZC5vcy5FbnZpcm9ubWVudAppbXBvcnQgYW5kcm9pZHguY29yZS5hcHAuTm90aWZpY2F0aW9uQ29tcGF0CmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuQ29udGV4dENvbXBhdAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlU2VydmljZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBDb25zdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuSW50ZW50QWN0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50Lk5vdGlmaWNhdGlvbklkCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkludGVudFR5cGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMub3BlbkZpbGVVcmkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2VydmljZVBlbmRpbmdJbnRlbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuSm9iCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5pc0FjdGl2ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBzcGxpdHRpZXMuc3lzdGVtc2VydmljZXMuZG93bmxvYWRNYW5hZ2VyCmltcG9ydCBzcGxpdHRpZXMuc3lzdGVtc2VydmljZXMubm90aWZpY2F0aW9uTWFuYWdlcgoKLyoqCiAqIOS4i+i9veaWh+S7tgogKi8KY2xhc3MgRG93bmxvYWRTZXJ2aWNlIDogQmFzZVNlcnZpY2UoKSB7CiAgICBwcml2YXRlIHZhbCBncm91cEtleSA9ICIke2FwcEN0eC5wYWNrYWdlTmFtZX0uZG93bmxvYWQiCiAgICBwcml2YXRlIHZhbCBkb3dubG9hZHMgPSBoYXNoTWFwT2Y8TG9uZywgRG93bmxvYWRJbmZvPigpCiAgICBwcml2YXRlIHZhbCBjb21wbGV0ZURvd25sb2FkcyA9IGhhc2hTZXRPZjxMb25nPigpCiAgICBwcml2YXRlIHZhciB1cFN0YXRlSm9iOiBKb2I/ID0gbnVsbAogICAgcHJpdmF0ZSB2YWwgZG93bmxvYWRSZWNlaXZlciA9IG9iamVjdCA6IEJyb2FkY2FzdFJlY2VpdmVyKCkgewogICAgICAgIG92ZXJyaWRlIGZ1biBvblJlY2VpdmUoY29udGV4dDogQ29udGV4dCwgaW50ZW50OiBJbnRlbnQpIHsKICAgICAgICAgICAgcXVlcnlTdGF0ZSgpCiAgICAgICAgfQogICAgfQoKICAgIEBTdXBwcmVzc0xpbnQoIlVuc3BlY2lmaWVkUmVnaXN0ZXJSZWNlaXZlckZsYWciKQogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlKCkgewogICAgICAgIHN1cGVyLm9uQ3JlYXRlKCkKICAgICAgICBDb250ZXh0Q29tcGF0LnJlZ2lzdGVyUmVjZWl2ZXIoCiAgICAgICAgICAgIHRoaXMsCiAgICAgICAgICAgIGRvd25sb2FkUmVjZWl2ZXIsCiAgICAgICAgICAgIEludGVudEZpbHRlcihEb3dubG9hZE1hbmFnZXIuQUNUSU9OX0RPV05MT0FEX0NPTVBMRVRFKSwKICAgICAgICAgICAgQ29udGV4dENvbXBhdC5SRUNFSVZFUl9FWFBPUlRFRAogICAgICAgICkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EZXN0cm95KCkgewogICAgICAgIHN1cGVyLm9uRGVzdHJveSgpCiAgICAgICAgdW5yZWdpc3RlclJlY2VpdmVyKGRvd25sb2FkUmVjZWl2ZXIpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnRDb21tYW5kKGludGVudDogSW50ZW50PywgZmxhZ3M6IEludCwgc3RhcnRJZDogSW50KTogSW50IHsKICAgICAgICB3aGVuIChpbnRlbnQ/LmFjdGlvbikgewogICAgICAgICAgICBJbnRlbnRBY3Rpb24uc3RhcnQgLT4gc3RhcnREb3dubG9hZCgKICAgICAgICAgICAgICAgIGludGVudC5nZXRTdHJpbmdFeHRyYSgidXJsIiksCiAgICAgICAgICAgICAgICBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoImZpbGVOYW1lIiksCiAgICAgICAgICAgICAgICByZWFkSGVhZGVycyhpbnRlbnQpCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIEludGVudEFjdGlvbi5wbGF5IC0+IHsKICAgICAgICAgICAgICAgIHZhbCBpZCA9IGludGVudC5nZXRMb25nRXh0cmEoImRvd25sb2FkSWQiLCAwKQogICAgICAgICAgICAgICAgaWYgKGNvbXBsZXRlRG93bmxvYWRzLmNvbnRhaW5zKGlkKSkgewogICAgICAgICAgICAgICAgICAgIG9wZW5Eb3dubG9hZChpZCwgZG93bmxvYWRzW2lkXT8uZmlsZU5hbWUpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHRvYXN0T25VaSgi5pyq5a6M5oiQLOS4i+i9veeahOaWh+S7tuWkuURvd25sb2FkIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgSW50ZW50QWN0aW9uLnN0b3AgLT4gewogICAgICAgICAgICAgICAgdmFsIGRvd25sb2FkSWQgPSBpbnRlbnQuZ2V0TG9uZ0V4dHJhKCJkb3dubG9hZElkIiwgMCkKICAgICAgICAgICAgICAgIHJlbW92ZURvd25sb2FkKGRvd25sb2FkSWQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHN1cGVyLm9uU3RhcnRDb21tYW5kKGludGVudCwgZmxhZ3MsIHN0YXJ0SWQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZEhlYWRlcnMoaW50ZW50OiBJbnRlbnQpOiBNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgICAgICB2YWwgbmFtZXMgPSBpbnRlbnQuZ2V0U3RyaW5nQXJyYXlFeHRyYSgiaGVhZGVyTmFtZXMiKS5vckVtcHR5KCkKICAgICAgICB2YWwgdmFsdWVzID0gaW50ZW50LmdldFN0cmluZ0FycmF5RXh0cmEoImhlYWRlclZhbHVlcyIpLm9yRW1wdHkoKQogICAgICAgIHJldHVybiBuYW1lcy5tYXBJbmRleGVkTm90TnVsbCB7IGluZGV4LCBuYW1lIC0+CiAgICAgICAgICAgIHZhbCB2YWx1ZSA9IHZhbHVlcy5nZXRPck51bGwoaW5kZXgpPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICBpZiAobmFtZS5pc0JsYW5rKCkgfHwgdmFsdWUgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgbnVsbAogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgbmFtZSB0byB2YWx1ZQogICAgICAgICAgICB9CiAgICAgICAgfS50b01hcCgpCiAgICB9CgogICAgLyoqCiAgICAgKiDlvIDlp4vkuIvovb0KICAgICAqLwogICAgQFN5bmNocm9uaXplZAogICAgcHJpdmF0ZSBmdW4gc3RhcnREb3dubG9hZCh1cmw6IFN0cmluZz8sIGZpbGVOYW1lOiBTdHJpbmc/LCBoZWFkZXJzOiBNYXA8U3RyaW5nLCBTdHJpbmc+ID0gZW1wdHlNYXAoKSkgewogICAgICAgIGlmICh1cmwgPT0gbnVsbCB8fCBmaWxlTmFtZSA9PSBudWxsKSB7CiAgICAgICAgICAgIGlmIChkb3dubG9hZHMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBzdG9wU2VsZigpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlmIChkb3dubG9hZHMudmFsdWVzLmFueSB7IGl0LnVybCA9PSB1cmwgfSkgewogICAgICAgICAgICB0b2FzdE9uVWkoIuW3suWcqOS4i+i9veWIl+ihqCIpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAvLyDmjIflrprkuIvovb3lnLDlnYAKICAgICAgICAgICAgdmFsIHJlcXVlc3QgPSBEb3dubG9hZE1hbmFnZXIuUmVxdWVzdChVcmkucGFyc2UodXJsKSkKICAgICAgICAgICAgaGVhZGVycy5mb3JFYWNoIHsgKG5hbWUsIHZhbHVlKSAtPgogICAgICAgICAgICAgICAgaWYgKG5hbWUuaXNOb3RCbGFuaygpICYmIHZhbHVlLmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICAgICAgICAgIHJlcXVlc3QuYWRkUmVxdWVzdEhlYWRlcihuYW1lLCB2YWx1ZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAvLyDorr7nva7pgJrnn6UKICAgICAgICAgICAgcmVxdWVzdC5zZXROb3RpZmljYXRpb25WaXNpYmlsaXR5KERvd25sb2FkTWFuYWdlci5SZXF1ZXN0LlZJU0lCSUxJVFlfSElEREVOKQogICAgICAgICAgICAvLyDorr7nva7kuIvovb3mlofku7bkv53lrZjnmoTot6/lvoTlkozmlofku7blkI0KICAgICAgICAgICAgcmVxdWVzdC5zZXREZXN0aW5hdGlvbkluRXh0ZXJuYWxQdWJsaWNEaXIoRW52aXJvbm1lbnQuRElSRUNUT1JZX0RPV05MT0FEUywgZmlsZU5hbWUpCiAgICAgICAgICAgIC8vIOa3u+WKoOS4gOS4quS4i+i9veS7u+WKoQogICAgICAgICAgICB2YWwgZG93bmxvYWRJZCA9IGRvd25sb2FkTWFuYWdlci5lbnF1ZXVlKHJlcXVlc3QpCiAgICAgICAgICAgIGRvd25sb2Fkc1tkb3dubG9hZElkXSA9CiAgICAgICAgICAgICAgICBEb3dubG9hZEluZm8odXJsLCBmaWxlTmFtZSwgTm90aWZpY2F0aW9uSWQuRG93bmxvYWQgKyBkb3dubG9hZHMuc2l6ZSkKICAgICAgICAgICAgcXVlcnlTdGF0ZSgpCiAgICAgICAgICAgIGlmICh1cFN0YXRlSm9iID09IG51bGwpIHsKICAgICAgICAgICAgICAgIGNoZWNrRG93bmxvYWRTdGF0ZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgIGl0LnByaW50U3RhY2tUcmFjZSgpCiAgICAgICAgICAgIHZhbCBtc2cgPSB3aGVuIChpdCkgewogICAgICAgICAgICAgICAgaXMgU2VjdXJpdHlFeGNlcHRpb24gLT4gIuS4i+i9veWHuumUmSzmsqHmnInlrZjlgqjmnYPpmZAiCiAgICAgICAgICAgICAgICBlbHNlIC0+ICLkuIvovb3lh7rplJksJHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIKICAgICAgICAgICAgfQogICAgICAgICAgICB0b2FzdE9uVWkobXNnKQogICAgICAgICAgICBBcHBMb2cucHV0KG1zZywgaXQpCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog5Y+W5raI5LiL6L29CiAgICAgKi8KICAgIEBTeW5jaHJvbml6ZWQKICAgIHByaXZhdGUgZnVuIHJlbW92ZURvd25sb2FkKGRvd25sb2FkSWQ6IExvbmcpIHsKICAgICAgICBpZiAoIWNvbXBsZXRlRG93bmxvYWRzLmNvbnRhaW5zKGRvd25sb2FkSWQpKSB7CiAgICAgICAgICAgIGRvd25sb2FkTWFuYWdlci5yZW1vdmUoZG93bmxvYWRJZCkKICAgICAgICB9CiAgICAgICAgZG93bmxvYWRzLnJlbW92ZShkb3dubG9hZElkKQogICAgICAgIGNvbXBsZXRlRG93bmxvYWRzLnJlbW92ZShkb3dubG9hZElkKQogICAgICAgIG5vdGlmaWNhdGlvbk1hbmFnZXIuY2FuY2VsKGRvd25sb2FkSWQudG9JbnQoKSkKICAgIH0KCiAgICAvKioKICAgICAqIOS4i+i9veaIkOWKnwogICAgICovCiAgICBAU3luY2hyb25pemVkCiAgICBwcml2YXRlIGZ1biBzdWNjZXNzRG93bmxvYWQoZG93bmxvYWRJZDogTG9uZykgewogICAgICAgIGlmICghY29tcGxldGVEb3dubG9hZHMuY29udGFpbnMoZG93bmxvYWRJZCkpIHsKICAgICAgICAgICAgY29tcGxldGVEb3dubG9hZHMuYWRkKGRvd25sb2FkSWQpCiAgICAgICAgICAgIHZhbCBmaWxlTmFtZSA9IGRvd25sb2Fkc1tkb3dubG9hZElkXT8uZmlsZU5hbWUKICAgICAgICAgICAgb3BlbkRvd25sb2FkKGRvd25sb2FkSWQsIGZpbGVOYW1lKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjaGVja0Rvd25sb2FkU3RhdGUoKSB7CiAgICAgICAgdXBTdGF0ZUpvYj8uY2FuY2VsKCkKICAgICAgICB1cFN0YXRlSm9iID0gbGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgd2hpbGUgKGlzQWN0aXZlKSB7CiAgICAgICAgICAgICAgICBxdWVyeVN0YXRlKCkKICAgICAgICAgICAgICAgIGRlbGF5KDEwMDApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDmn6Xor6LkuIvovb3ov5vluqYKICAgICAqLwogICAgQFN5bmNocm9uaXplZAogICAgcHJpdmF0ZSBmdW4gcXVlcnlTdGF0ZSgpIHsKICAgICAgICBpZiAoZG93bmxvYWRzLmlzRW1wdHkoKSkgewogICAgICAgICAgICBzdG9wU2VsZigpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgaWRzID0gZG93bmxvYWRzLmtleXMKICAgICAgICB2YWwgcXVlcnkgPSBEb3dubG9hZE1hbmFnZXIuUXVlcnkoKQogICAgICAgIHF1ZXJ5LnNldEZpbHRlckJ5SWQoKmlkcy50b0xvbmdBcnJheSgpKQogICAgICAgIGRvd25sb2FkTWFuYWdlci5xdWVyeShxdWVyeSkudXNlIHsgY3Vyc29yIC0+CiAgICAgICAgICAgIGlmIChjdXJzb3IubW92ZVRvRmlyc3QoKSkgewogICAgICAgICAgICAgICAgdmFsIGlkSW5kZXggPSBjdXJzb3IuZ2V0Q29sdW1uSW5kZXgoRG93bmxvYWRNYW5hZ2VyLkNPTFVNTl9JRCkKICAgICAgICAgICAgICAgIHZhbCBwcm9ncmVzc0luZGV4ID0KICAgICAgICAgICAgICAgICAgICBjdXJzb3IuZ2V0Q29sdW1uSW5kZXgoRG93bmxvYWRNYW5hZ2VyLkNPTFVNTl9CWVRFU19ET1dOTE9BREVEX1NPX0ZBUikKICAgICAgICAgICAgICAgIHZhbCBmaWxlU2l6ZUluZGV4ID0gY3Vyc29yLmdldENvbHVtbkluZGV4KERvd25sb2FkTWFuYWdlci5DT0xVTU5fVE9UQUxfU0laRV9CWVRFUykKICAgICAgICAgICAgICAgIHZhbCBzdGF0dXNJbmRleCA9IGN1cnNvci5nZXRDb2x1bW5JbmRleChEb3dubG9hZE1hbmFnZXIuQ09MVU1OX1NUQVRVUykKICAgICAgICAgICAgICAgIGRvIHsKICAgICAgICAgICAgICAgICAgICB2YWwgaWQgPSBjdXJzb3IuZ2V0TG9uZyhpZEluZGV4KQogICAgICAgICAgICAgICAgICAgIHZhbCBwcm9ncmVzcyA9IGN1cnNvci5nZXRJbnQocHJvZ3Jlc3NJbmRleCkKICAgICAgICAgICAgICAgICAgICB2YWwgbWF4ID0gY3Vyc29yLmdldEludChmaWxlU2l6ZUluZGV4KQogICAgICAgICAgICAgICAgICAgIHZhbCBzdGF0dXMgPSB3aGVuIChjdXJzb3IuZ2V0SW50KHN0YXR1c0luZGV4KSkgewogICAgICAgICAgICAgICAgICAgICAgICBEb3dubG9hZE1hbmFnZXIuU1RBVFVTX1BBVVNFRCAtPiBnZXRTdHJpbmcoUi5zdHJpbmcucGF1c2UpCiAgICAgICAgICAgICAgICAgICAgICAgIERvd25sb2FkTWFuYWdlci5TVEFUVVNfUEVORElORyAtPiBnZXRTdHJpbmcoUi5zdHJpbmcud2FpdF9kb3dubG9hZCkKICAgICAgICAgICAgICAgICAgICAgICAgRG93bmxvYWRNYW5hZ2VyLlNUQVRVU19SVU5OSU5HIC0+IGdldFN0cmluZyhSLnN0cmluZy5kb3dubG9hZGluZykKICAgICAgICAgICAgICAgICAgICAgICAgRG93bmxvYWRNYW5hZ2VyLlNUQVRVU19TVUNDRVNTRlVMIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHN1Y2Nlc3NEb3dubG9hZChpZCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5kb3dubG9hZF9zdWNjZXNzKQogICAgICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgICAgICBEb3dubG9hZE1hbmFnZXIuU1RBVFVTX0ZBSUxFRCAtPiBnZXRTdHJpbmcoUi5zdHJpbmcuZG93bmxvYWRfZXJyb3IpCiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gZ2V0U3RyaW5nKFIuc3RyaW5nLnVua25vd25fc3RhdGUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGRvd25sb2Fkc1tpZF0/LmxldCB7IGRvd25sb2FkSW5mbyAtPgogICAgICAgICAgICAgICAgICAgICAgICB1cERvd25sb2FkTm90aWZpY2F0aW9uKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkb3dubG9hZEluZm8ubm90aWZpY2F0aW9uSWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAiJHtkb3dubG9hZEluZm8uZmlsZU5hbWV9ICRzdGF0dXMiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbWF4LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJvZ3Jlc3MsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBkb3dubG9hZEluZm8uc3RhcnRUaW1lCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9IHdoaWxlIChjdXJzb3IubW92ZVRvTmV4dCgpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog5omT5byA5LiL6L295paH5Lu2CiAgICAgKi8KICAgIHByaXZhdGUgZnVuIG9wZW5Eb3dubG9hZChkb3dubG9hZElkOiBMb25nLCBmaWxlTmFtZTogU3RyaW5nPykgewogICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGRvd25sb2FkTWFuYWdlci5nZXRVcmlGb3JEb3dubG9hZGVkRmlsZShkb3dubG9hZElkKT8ubGV0IHsgdXJpIC0+CiAgICAgICAgICAgICAgICB2YWwgdHlwZSA9IEludGVudFR5cGUuZnJvbShmaWxlTmFtZSkKICAgICAgICAgICAgICAgIG9wZW5GaWxlVXJpKHVyaSwgdHlwZSkKICAgICAgICAgICAgfQogICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgQXBwTG9nLnB1dCgi5omT5byA5LiL6L295paH5Lu2JHtmaWxlTmFtZX3lh7rplJkiLCBpdCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHN0YXJ0Rm9yZWdyb3VuZE5vdGlmaWNhdGlvbigpIHsKICAgICAgICB2YWwgbm90aWZpY2F0aW9uID0gTm90aWZpY2F0aW9uQ29tcGF0LkJ1aWxkZXIodGhpcywgQXBwQ29uc3QuY2hhbm5lbElkRG93bmxvYWQpCiAgICAgICAgICAgIC5zZXRTbWFsbEljb24oUi5kcmF3YWJsZS5pY19kb3dubG9hZCkKICAgICAgICAgICAgLnNldFN1YlRleHQoZ2V0U3RyaW5nKFIuc3RyaW5nLmFjdGlvbl9kb3dubG9hZCkpCiAgICAgICAgICAgIC5zZXRHcm91cChncm91cEtleSkKICAgICAgICAgICAgLnNldEdyb3VwU3VtbWFyeSh0cnVlKQogICAgICAgICAgICAuc2V0T25nb2luZyh0cnVlKQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgIHN0YXJ0Rm9yZWdyb3VuZChOb3RpZmljYXRpb25JZC5Eb3dubG9hZFNlcnZpY2UsIG5vdGlmaWNhdGlvbikKICAgIH0KCiAgICAvKioKICAgICAqIOabtOaWsOmAmuefpQogICAgICovCiAgICBwcml2YXRlIGZ1biB1cERvd25sb2FkTm90aWZpY2F0aW9uKAogICAgICAgIGRvd25sb2FkSWQ6IExvbmcsCiAgICAgICAgbm90aWZpY2F0aW9uSWQ6IEludCwKICAgICAgICBjb250ZW50OiBTdHJpbmcsCiAgICAgICAgbWF4OiBJbnQsCiAgICAgICAgcHJvZ3Jlc3M6IEludCwKICAgICAgICBzdGFydFRpbWU6IExvbmcKICAgICkgewogICAgICAgIHZhbCBub3RpZmljYXRpb25CdWlsZGVyID0gTm90aWZpY2F0aW9uQ29tcGF0LkJ1aWxkZXIodGhpcywgQXBwQ29uc3QuY2hhbm5lbElkRG93bmxvYWQpCiAgICAgICAgICAgIC5zZXRTbWFsbEljb24oUi5kcmF3YWJsZS5pY19kb3dubG9hZCkKICAgICAgICAgICAgLnNldFN1YlRleHQoZ2V0U3RyaW5nKFIuc3RyaW5nLmFjdGlvbl9kb3dubG9hZCkpCiAgICAgICAgICAgIC5zZXRDb250ZW50VGl0bGUoY29udGVudCkKICAgICAgICAgICAgLnNldE9ubHlBbGVydE9uY2UodHJ1ZSkKICAgICAgICAgICAgLnNldENvbnRlbnRJbnRlbnQoCiAgICAgICAgICAgICAgICBzZXJ2aWNlUGVuZGluZ0ludGVudDxEb3dubG9hZFNlcnZpY2U+KEludGVudEFjdGlvbi5wbGF5LCBkb3dubG9hZElkLnRvSW50KCkpIHsKICAgICAgICAgICAgICAgICAgICBwdXRFeHRyYSgiZG93bmxvYWRJZCIsIGRvd25sb2FkSWQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICAgICAgLnNldERlbGV0ZUludGVudCgKICAgICAgICAgICAgICAgIHNlcnZpY2VQZW5kaW5nSW50ZW50PERvd25sb2FkU2VydmljZT4oSW50ZW50QWN0aW9uLnN0b3AsIGRvd25sb2FkSWQudG9JbnQoKSkgewogICAgICAgICAgICAgICAgICAgIHB1dEV4dHJhKCJkb3dubG9hZElkIiwgZG93bmxvYWRJZCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgKQogICAgICAgICAgICAuc2V0VmlzaWJpbGl0eShOb3RpZmljYXRpb25Db21wYXQuVklTSUJJTElUWV9QVUJMSUMpCiAgICAgICAgICAgIC5zZXRHcm91cChncm91cEtleSkKICAgICAgICAgICAgLnNldFdoZW4oc3RhcnRUaW1lKQogICAgICAgIGlmIChwcm9ncmVzcyA8IG1heCkgewogICAgICAgICAgICBub3RpZmljYXRpb25CdWlsZGVyLnNldFByb2dyZXNzKG1heCwgcHJvZ3Jlc3MsIGZhbHNlKQogICAgICAgIH0KICAgICAgICBub3RpZmljYXRpb25NYW5hZ2VyLm5vdGlmeShub3RpZmljYXRpb25JZCwgbm90aWZpY2F0aW9uQnVpbGRlci5idWlsZCgpKQogICAgfQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBEb3dubG9hZEluZm8oCiAgICAgICAgdmFsIHVybDogU3RyaW5nLAogICAgICAgIHZhbCBmaWxlTmFtZTogU3RyaW5nLAogICAgICAgIHZhbCBub3RpZmljYXRpb25JZDogSW50LAogICAgICAgIHZhbCBzdGFydFRpbWU6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgKQoKfQo=
+package io.legado.app.service
+
+import android.annotation.SuppressLint
+import android.app.DownloadManager
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.content.IntentFilter
+import android.net.Uri
+import android.os.Environment
+import androidx.core.app.NotificationCompat
+import androidx.core.content.ContextCompat
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.BaseService
+import io.legado.app.constant.AppConst
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.IntentAction
+import io.legado.app.constant.NotificationId
+import io.legado.app.utils.IntentType
+import io.legado.app.utils.openFileUri
+import io.legado.app.utils.servicePendingIntent
+import io.legado.app.utils.toastOnUi
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.launch
+import splitties.init.appCtx
+import splitties.systemservices.downloadManager
+import splitties.systemservices.notificationManager
+
+/**
+ * 下载文件
+ */
+class DownloadService : BaseService() {
+    private val groupKey = "${appCtx.packageName}.download"
+    private val downloads = hashMapOf<Long, DownloadInfo>()
+    private val completeDownloads = hashSetOf<Long>()
+    private var upStateJob: Job? = null
+    private val downloadReceiver = object : BroadcastReceiver() {
+        override fun onReceive(context: Context, intent: Intent) {
+            queryState()
+        }
+    }
+
+    @SuppressLint("UnspecifiedRegisterReceiverFlag")
+    override fun onCreate() {
+        super.onCreate()
+        ContextCompat.registerReceiver(
+            this,
+            downloadReceiver,
+            IntentFilter(DownloadManager.ACTION_DOWNLOAD_COMPLETE),
+            ContextCompat.RECEIVER_EXPORTED
+        )
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        unregisterReceiver(downloadReceiver)
+    }
+
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        when (intent?.action) {
+            IntentAction.start -> startDownload(
+                intent.getStringExtra("url"),
+                intent.getStringExtra("fileName"),
+                readHeaders(intent)
+            )
+
+            IntentAction.play -> {
+                val id = intent.getLongExtra("downloadId", 0)
+                if (completeDownloads.contains(id)) {
+                    openDownload(id, downloads[id]?.fileName)
+                } else {
+                    toastOnUi("未完成,下载的文件夹Download")
+                }
+            }
+
+            IntentAction.stop -> {
+                val downloadId = intent.getLongExtra("downloadId", 0)
+                removeDownload(downloadId)
+            }
+        }
+        return super.onStartCommand(intent, flags, startId)
+    }
+
+    private fun readHeaders(intent: Intent): Map<String, String> {
+        val names = intent.getStringArrayExtra("headerNames").orEmpty()
+        val values = intent.getStringArrayExtra("headerValues").orEmpty()
+        return names.mapIndexedNotNull { index, name ->
+            val value = values.getOrNull(index)?.takeIf { it.isNotBlank() }
+            if (name.isBlank() || value == null) {
+                null
+            } else {
+                name to value
+            }
+        }.toMap()
+    }
+
+    /**
+     * 开始下载
+     */
+    @Synchronized
+    private fun startDownload(url: String?, fileName: String?, headers: Map<String, String> = emptyMap()) {
+        if (url == null || fileName == null) {
+            if (downloads.isEmpty()) {
+                stopSelf()
+            }
+            return
+        }
+        if (downloads.values.any { it.url == url }) {
+            toastOnUi("已在下载列表")
+            return
+        }
+        kotlin.runCatching {
+            // 指定下载地址
+            val request = DownloadManager.Request(Uri.parse(url))
+            headers.forEach { (name, value) ->
+                if (name.isNotBlank() && value.isNotBlank()) {
+                    request.addRequestHeader(name, value)
+                }
+            }
+            // 设置通知
+            request.setNotificationVisibility(DownloadManager.Request.VISIBILITY_HIDDEN)
+            // 设置下载文件保存的路径和文件名
+            request.setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, fileName)
+            // 添加一个下载任务
+            val downloadId = downloadManager.enqueue(request)
+            downloads[downloadId] =
+                DownloadInfo(url, fileName, NotificationId.Download + downloads.size)
+            queryState()
+            if (upStateJob == null) {
+                checkDownloadState()
+            }
+        }.onFailure {
+            it.printStackTrace()
+            val msg = when (it) {
+                is SecurityException -> "下载出错,没有存储权限"
+                else -> "下载出错,${it.localizedMessage}"
+            }
+            toastOnUi(msg)
+            AppLog.put(msg, it)
+        }
+    }
+
+    /**
+     * 取消下载
+     */
+    @Synchronized
+    private fun removeDownload(downloadId: Long) {
+        if (!completeDownloads.contains(downloadId)) {
+            downloadManager.remove(downloadId)
+        }
+        downloads.remove(downloadId)
+        completeDownloads.remove(downloadId)
+        notificationManager.cancel(downloadId.toInt())
+    }
+
+    /**
+     * 下载成功
+     */
+    @Synchronized
+    private fun successDownload(downloadId: Long) {
+        if (!completeDownloads.contains(downloadId)) {
+            completeDownloads.add(downloadId)
+            val fileName = downloads[downloadId]?.fileName
+            openDownload(downloadId, fileName)
+        }
+    }
+
+    private fun checkDownloadState() {
+        upStateJob?.cancel()
+        upStateJob = lifecycleScope.launch {
+            while (isActive) {
+                queryState()
+                delay(1000)
+            }
+        }
+    }
+
+    /**
+     * 查询下载进度
+     */
+    @Synchronized
+    private fun queryState() {
+        if (downloads.isEmpty()) {
+            stopSelf()
+            return
+        }
+        val ids = downloads.keys
+        val query = DownloadManager.Query()
+        query.setFilterById(*ids.toLongArray())
+        downloadManager.query(query).use { cursor ->
+            if (cursor.moveToFirst()) {
+                val idIndex = cursor.getColumnIndex(DownloadManager.COLUMN_ID)
+                val progressIndex =
+                    cursor.getColumnIndex(DownloadManager.COLUMN_BYTES_DOWNLOADED_SO_FAR)
+                val fileSizeIndex = cursor.getColumnIndex(DownloadManager.COLUMN_TOTAL_SIZE_BYTES)
+                val statusIndex = cursor.getColumnIndex(DownloadManager.COLUMN_STATUS)
+                do {
+                    val id = cursor.getLong(idIndex)
+                    val progress = cursor.getInt(progressIndex)
+                    val max = cursor.getInt(fileSizeIndex)
+                    val status = when (cursor.getInt(statusIndex)) {
+                        DownloadManager.STATUS_PAUSED -> getString(R.string.pause)
+                        DownloadManager.STATUS_PENDING -> getString(R.string.wait_download)
+                        DownloadManager.STATUS_RUNNING -> getString(R.string.downloading)
+                        DownloadManager.STATUS_SUCCESSFUL -> {
+                            successDownload(id)
+                            getString(R.string.download_success)
+                        }
+
+                        DownloadManager.STATUS_FAILED -> getString(R.string.download_error)
+                        else -> getString(R.string.unknown_state)
+                    }
+                    downloads[id]?.let { downloadInfo ->
+                        upDownloadNotification(
+                            id,
+                            downloadInfo.notificationId,
+                            "${downloadInfo.fileName} $status",
+                            max,
+                            progress,
+                            downloadInfo.startTime
+                        )
+                    }
+                } while (cursor.moveToNext())
+            }
+        }
+    }
+
+    /**
+     * 打开下载文件
+     */
+    private fun openDownload(downloadId: Long, fileName: String?) {
+        kotlin.runCatching {
+            downloadManager.getUriForDownloadedFile(downloadId)?.let { uri ->
+                val type = IntentType.from(fileName)
+                openFileUri(uri, type)
+            }
+        }.onFailure {
+            AppLog.put("打开下载文件${fileName}出错", it)
+        }
+    }
+
+    override fun startForegroundNotification() {
+        val notification = NotificationCompat.Builder(this, AppConst.channelIdDownload)
+            .setSmallIcon(R.drawable.ic_download)
+            .setSubText(getString(R.string.action_download))
+            .setGroup(groupKey)
+            .setGroupSummary(true)
+            .setOngoing(true)
+            .build()
+        startForeground(NotificationId.DownloadService, notification)
+    }
+
+    /**
+     * 更新通知
+     */
+    private fun upDownloadNotification(
+        downloadId: Long,
+        notificationId: Int,
+        content: String,
+        max: Int,
+        progress: Int,
+        startTime: Long
+    ) {
+        val notificationBuilder = NotificationCompat.Builder(this, AppConst.channelIdDownload)
+            .setSmallIcon(R.drawable.ic_download)
+            .setSubText(getString(R.string.action_download))
+            .setContentTitle(content)
+            .setOnlyAlertOnce(true)
+            .setContentIntent(
+                servicePendingIntent<DownloadService>(IntentAction.play, downloadId.toInt()) {
+                    putExtra("downloadId", downloadId)
+                }
+            )
+            .setDeleteIntent(
+                servicePendingIntent<DownloadService>(IntentAction.stop, downloadId.toInt()) {
+                    putExtra("downloadId", downloadId)
+                }
+            )
+            .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
+            .setGroup(groupKey)
+            .setWhen(startTime)
+        if (progress < max) {
+            notificationBuilder.setProgress(max, progress, false)
+        }
+        notificationManager.notify(notificationId, notificationBuilder.build())
+    }
+
+    private data class DownloadInfo(
+        val url: String,
+        val fileName: String,
+        val notificationId: Int,
+        val startTime: Long = System.currentTimeMillis()
+    )
+
+}

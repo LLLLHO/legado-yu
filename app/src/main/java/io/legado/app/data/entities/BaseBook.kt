@@ -1,1 +1,53 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuUnVsZUJpZ0RhdGFIZWxwCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLlJ1bGVEYXRhSW50ZXJmYWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3BsaXROb3RCbGFuawoKaW50ZXJmYWNlIEJhc2VCb29rIDogUnVsZURhdGFJbnRlcmZhY2UgewogICAgdmFyIG5hbWU6IFN0cmluZwogICAgdmFyIGF1dGhvcjogU3RyaW5nCiAgICB2YXIgYm9va1VybDogU3RyaW5nCiAgICB2YXIga2luZDogU3RyaW5nPwogICAgdmFyIHdvcmRDb3VudDogU3RyaW5nPwogICAgdmFyIHZhcmlhYmxlOiBTdHJpbmc/CgogICAgdmFyIGluZm9IdG1sOiBTdHJpbmc/CiAgICB2YXIgdG9jSHRtbDogU3RyaW5nPwoKICAgIG92ZXJyaWRlIGZ1biBwdXRWYXJpYWJsZShrZXk6IFN0cmluZywgdmFsdWU6IFN0cmluZz8pOiBCb29sZWFuIHsKICAgICAgICBpZiAoc3VwZXIucHV0VmFyaWFibGUoa2V5LCB2YWx1ZSkpIHsKICAgICAgICAgICAgdmFyaWFibGUgPSBHU09OLnRvSnNvbih2YXJpYWJsZU1hcCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBmdW4gcHV0Q3VzdG9tVmFyaWFibGUodmFsdWU6IFN0cmluZz8pIHsKICAgICAgICBwdXRWYXJpYWJsZSgiY3VzdG9tIiwgdmFsdWUpCiAgICB9CgogICAgZnVuIGdldEN1c3RvbVZhcmlhYmxlKCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGdldFZhcmlhYmxlKCJjdXN0b20iKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBwdXRCaWdWYXJpYWJsZShrZXk6IFN0cmluZywgdmFsdWU6IFN0cmluZz8pIHsKICAgICAgICBSdWxlQmlnRGF0YUhlbHAucHV0Qm9va1ZhcmlhYmxlKGJvb2tVcmwsIGtleSwgdmFsdWUpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldEJpZ1ZhcmlhYmxlKGtleTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIFJ1bGVCaWdEYXRhSGVscC5nZXRCb29rVmFyaWFibGUoYm9va1VybCwga2V5KQogICAgfQoKICAgIGZ1biBnZXRLaW5kTGlzdCgpOiBMaXN0PFN0cmluZz4gewogICAgICAgIHZhbCBraW5kTGlzdCA9IGFycmF5TGlzdE9mPFN0cmluZz4oKQogICAgICAgIHdvcmRDb3VudD8ubGV0IHsKICAgICAgICAgICAgaWYgKGl0LmlzTm90QmxhbmsoKSkga2luZExpc3QuYWRkKGl0KQogICAgICAgIH0KICAgICAgICBraW5kPy5sZXQgewogICAgICAgICAgICB2YWwga2luZHMgPSBpdC5zcGxpdE5vdEJsYW5rKCIsIiwgIlxuIikKICAgICAgICAgICAga2luZExpc3QuYWRkQWxsKGtpbmRzKQogICAgICAgIH0KICAgICAgICByZXR1cm4ga2luZExpc3QKICAgIH0KfQ==
+package io.legado.app.data.entities
+
+import io.legado.app.help.RuleBigDataHelp
+import io.legado.app.model.analyzeRule.RuleDataInterface
+import io.legado.app.utils.GSON
+import io.legado.app.utils.splitNotBlank
+
+interface BaseBook : RuleDataInterface {
+    var name: String
+    var author: String
+    var bookUrl: String
+    var kind: String?
+    var wordCount: String?
+    var variable: String?
+
+    var infoHtml: String?
+    var tocHtml: String?
+
+    override fun putVariable(key: String, value: String?): Boolean {
+        if (super.putVariable(key, value)) {
+            variable = GSON.toJson(variableMap)
+        }
+        return true
+    }
+
+    fun putCustomVariable(value: String?) {
+        putVariable("custom", value)
+    }
+
+    fun getCustomVariable(): String {
+        return getVariable("custom")
+    }
+
+    override fun putBigVariable(key: String, value: String?) {
+        RuleBigDataHelp.putBookVariable(bookUrl, key, value)
+    }
+
+    override fun getBigVariable(key: String): String? {
+        return RuleBigDataHelp.getBookVariable(bookUrl, key)
+    }
+
+    fun getKindList(): List<String> {
+        val kindList = arrayListOf<String>()
+        wordCount?.let {
+            if (it.isNotBlank()) kindList.add(it)
+        }
+        kind?.let {
+            val kinds = it.splitNotBlank(",", "\n")
+            kindList.addAll(kinds)
+        }
+        return kindList
+    }
+}

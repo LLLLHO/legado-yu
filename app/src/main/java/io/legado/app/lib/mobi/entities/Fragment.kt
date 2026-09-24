@@ -1,1 +1,9 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIEZyYWdtZW50KAogICAgdmFsIGluc2VydE9mZnNldDogSW50LAogICAgdmFsIHNlbGVjdG9yOiBTdHJpbmcsCiAgICB2YWwgaW5kZXg6IEludCwKICAgIHZhbCBvZmZzZXQ6IEludCwKICAgIHZhbCBsZW5ndGg6IEludAopCg==
+package io.legado.app.lib.mobi.entities
+
+data class Fragment(
+    val insertOffset: Int,
+    val selector: String,
+    val index: Int,
+    val offset: Int,
+    val length: Int
+)

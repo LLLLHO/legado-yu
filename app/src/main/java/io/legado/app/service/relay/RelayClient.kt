@@ -1,1 +1,357 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UucmVsYXkKCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmRucy5EbnNTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuZG5zLndpdGhEbnNTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvbXBsZXRhYmxlRGVmZXJyZWQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTdGFydAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Kb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5TdXBlcnZpc29ySm9iCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuY2FuY2VsCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZpbHRlcgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuZmlyc3QKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5pc0FjdGl2ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQgb2todHRwMy5Pa0h0dHBDbGllbnQKaW1wb3J0IG9raHR0cDMuUmVxdWVzdAppbXBvcnQgb2todHRwMy5SZXNwb25zZQppbXBvcnQgb2todHRwMy5XZWJTb2NrZXQKaW1wb3J0IG9raHR0cDMuV2ViU29ja2V0TGlzdGVuZXIKaW1wb3J0IG9raW8uQnl0ZVN0cmluZwppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGltZVVuaXQKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LmF0b21pYy5BdG9taWNCb29sZWFuCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5hdG9taWMuQXRvbWljUmVmZXJlbmNlCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5hdG9taWMuQXRvbWljTG9uZwppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuQ29uY3VycmVudEhhc2hNYXAKaW1wb3J0IG9raW8uQnl0ZVN0cmluZy5Db21wYW5pb24udG9CeXRlU3RyaW5nCgppbnRlcm5hbCBjbGFzcyBSZWxheUNsaWVudCgKICAgIHByaXZhdGUgdmFsIGNvbmZpZzogUmVsYXlDb25maWcsCiAgICBwcml2YXRlIHZhbCBzdGF0ZVJlcG9zaXRvcnk6IFJlbGF5U3RhdGVSZXBvc2l0b3J5ID0gUmVsYXlTdGF0ZVJlcG9zaXRvcnksCiAgICBwcml2YXRlIHZhbCBjbGllbnQ6IE9rSHR0cENsaWVudCA9IE9rSHR0cENsaWVudC5CdWlsZGVyKCkKICAgICAgICAud2l0aERuc1Njb3BlKERuc1Njb3BlLlJFTEFZKQogICAgICAgIC5jb25uZWN0VGltZW91dCgxNSwgVGltZVVuaXQuU0VDT05EUykKICAgICAgICAucmVhZFRpbWVvdXQoMCwgVGltZVVuaXQuTUlMTElTRUNPTkRTKQogICAgICAgIC53cml0ZVRpbWVvdXQoMTUsIFRpbWVVbml0LlNFQ09ORFMpCiAgICAgICAgLnBpbmdJbnRlcnZhbCgzMCwgVGltZVVuaXQuU0VDT05EUykKICAgICAgICAucmV0cnlPbkNvbm5lY3Rpb25GYWlsdXJlKGZhbHNlKQogICAgICAgIC5idWlsZCgpCikgewogICAgcHJpdmF0ZSB2YWwgc2NvcGUgPSBDb3JvdXRpbmVTY29wZShTdXBlcnZpc29ySm9iKCkgKyBEaXNwYXRjaGVycy5JTykKICAgIHByaXZhdGUgdmFsIG5ldHdvcmtBdmFpbGFibGUgPSBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5NdXRhYmxlU3RhdGVGbG93KGZhbHNlKQogICAgcHJpdmF0ZSB2YWwgY3VycmVudFNvY2tldCA9IEF0b21pY1JlZmVyZW5jZTxXZWJTb2NrZXQ/PigpCiAgICBwcml2YXRlIHZhbCByZXF1ZXN0QnVkZ2V0ID0gUmVsYXlSZXF1ZXN0QnVkZ2V0KCkKICAgIHByaXZhdGUgdmFsIHJlcXVlc3RKb2JzID0gQ29uY3VycmVudEhhc2hNYXA8TG9uZywgSm9iPigpCiAgICBwcml2YXRlIHZhbCBjcmVkaXRXaW5kb3dzID0gQ29uY3VycmVudEhhc2hNYXA8TG9uZywgUmVsYXlDcmVkaXRXaW5kb3c+KCkKICAgIHByaXZhdGUgdmFyIGxvb3BKb2I6IEpvYj8gPSBudWxsCgogICAgZnVuIHN0YXJ0KGluaXRpYWxOZXR3b3JrQXZhaWxhYmxlOiBCb29sZWFuKSB7CiAgICAgICAgaWYgKGxvb3BKb2IgIT0gbnVsbCkgcmV0dXJuCiAgICAgICAgbmV0d29ya0F2YWlsYWJsZS52YWx1ZSA9IGluaXRpYWxOZXR3b3JrQXZhaWxhYmxlCiAgICAgICAgbG9vcEpvYiA9IHNjb3BlLmxhdW5jaCB7IGNvbm5lY3Rpb25Mb29wKCkgfQogICAgfQoKICAgIGZ1biB1cGRhdGVOZXR3b3JrQXZhaWxhYmxlKGF2YWlsYWJsZTogQm9vbGVhbikgewogICAgICAgIG5ldHdvcmtBdmFpbGFibGUudmFsdWUgPSBhdmFpbGFibGUKICAgICAgICBpZiAoIWF2YWlsYWJsZSkgewogICAgICAgICAgICBjbGVhbnVwQWN0aXZlUmVxdWVzdHMoKQogICAgICAgICAgICBjdXJyZW50U29ja2V0LmdldEFuZFNldChudWxsKT8uY2FuY2VsKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHN0b3AoKSB7CiAgICAgICAgY3VycmVudFNvY2tldC5nZXRBbmRTZXQobnVsbCk/LmNsb3NlKDEwMDAsICJjbGllbnQgc3RvcHBlZCIpCiAgICAgICAgY2xlYW51cEFjdGl2ZVJlcXVlc3RzKCkKICAgICAgICBjb25maWcuaWRlbnRpdHkuc2VjcmV0LmZpbGwoMCkKICAgICAgICBzY29wZS5jYW5jZWwoKQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gY29ubmVjdGlvbkxvb3AoKSB7CiAgICAgICAgdmFsIGJhY2tvZmYgPSBSZWxheUJhY2tvZmYoKQogICAgICAgIHZhciBhdHRlbXB0ID0gMAogICAgICAgIHdoaWxlIChzY29wZS5pc0FjdGl2ZSkgewogICAgICAgICAgICBpZiAoIW5ldHdvcmtBdmFpbGFibGUudmFsdWUpIHsKICAgICAgICAgICAgICAgIHN0YXRlUmVwb3NpdG9yeS51cGRhdGUoUmVsYXlDb25uZWN0aW9uU3RhdGUuV2FpdGluZ0Zvck5ldHdvcmspCiAgICAgICAgICAgICAgICBuZXR3b3JrQXZhaWxhYmxlLmZpbHRlciB7IGl0IH0uZmlyc3QoKQogICAgICAgICAgICAgICAgYXR0ZW1wdCA9IDAKICAgICAgICAgICAgfQogICAgICAgICAgICBhdHRlbXB0KysKICAgICAgICAgICAgc3RhdGVSZXBvc2l0b3J5LnVwZGF0ZShSZWxheUNvbm5lY3Rpb25TdGF0ZS5Db25uZWN0aW5nKGF0dGVtcHQpKQogICAgICAgICAgICB2YWwgZGlzY29ubmVjdGVkID0gQ29tcGxldGFibGVEZWZlcnJlZDxTdHJpbmc/PigpCiAgICAgICAgICAgIHZhbCBvcGVuZWRBdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgICAgIHZhbCBsaXN0ZW5lciA9IGNyZWF0ZUxpc3RlbmVyKGRpc2Nvbm5lY3RlZCwgb3BlbmVkQXQpIHsgYmFja29mZi5yZXNldCgpIH0KICAgICAgICAgICAgdmFsIGNvbm5lY3RQcm9vZiA9IFJlbGF5QXV0aGVudGljYXRvci5jcmVhdGVDb25uZWN0UHJvb2YoY29uZmlnLmlkZW50aXR5KQogICAgICAgICAgICB2YWwgcmVxdWVzdCA9IFJlcXVlc3QuQnVpbGRlcigpCiAgICAgICAgICAgICAgICAudXJsKGNvbmZpZy5zb2NrZXRVcmwpCiAgICAgICAgICAgICAgICAuaGVhZGVyKCJVc2VyLUFnZW50IiwgIkxlZ2Fkby1SZWxheS8ke1JlbGF5UHJvdG9jb2wuVkVSU0lPTn0iKQogICAgICAgICAgICAgICAgLmhlYWRlcigieC1sZWdhZG8tZGV2aWNlLWlkIiwgY29uZmlnLmlkZW50aXR5LmRldmljZUlkKQogICAgICAgICAgICAgICAgLmhlYWRlcigieC1sZWdhZG8tZGV2aWNlLWhhbmRsZSIsIGNvbmZpZy5yZXF1aXJlRGV2aWNlSGFuZGxlKCkpCiAgICAgICAgICAgICAgICAuaGVhZGVyKCJ4LWxlZ2Fkby10aW1lc3RhbXAiLCBjb25uZWN0UHJvb2YudGltZXN0YW1wKQogICAgICAgICAgICAgICAgLmhlYWRlcigieC1sZWdhZG8tbm9uY2UiLCBjb25uZWN0UHJvb2Yubm9uY2UpCiAgICAgICAgICAgICAgICAuaGVhZGVyKCJ4LWxlZ2Fkby1zaWduYXR1cmUiLCBjb25uZWN0UHJvb2Yuc2lnbmF0dXJlKQogICAgICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICAgICAgdmFsIHNvY2tldCA9IGNsaWVudC5uZXdXZWJTb2NrZXQocmVxdWVzdCwgbGlzdGVuZXIpCiAgICAgICAgICAgIGN1cnJlbnRTb2NrZXQuZ2V0QW5kU2V0KHNvY2tldCk/LmNhbmNlbCgpCiAgICAgICAgICAgIGlmICghbmV0d29ya0F2YWlsYWJsZS52YWx1ZSAmJiBjdXJyZW50U29ja2V0LmNvbXBhcmVBbmRTZXQoc29ja2V0LCBudWxsKSkgewogICAgICAgICAgICAgICAgc29ja2V0LmNhbmNlbCgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHJlYXNvbiA9IGRpc2Nvbm5lY3RlZC5hd2FpdCgpCiAgICAgICAgICAgIGN1cnJlbnRTb2NrZXQuY29tcGFyZUFuZFNldChzb2NrZXQsIG51bGwpCiAgICAgICAgICAgIGNsZWFudXBBY3RpdmVSZXF1ZXN0cygpCiAgICAgICAgICAgIGlmICghc2NvcGUuaXNBY3RpdmUpIGJyZWFrCiAgICAgICAgICAgIGlmICghbmV0d29ya0F2YWlsYWJsZS52YWx1ZSkgY29udGludWUKICAgICAgICAgICAgdmFsIHJldHJ5RGVsYXkgPSBiYWNrb2ZmLm5leHREZWxheU1pbGxpcygpCiAgICAgICAgICAgIHN0YXRlUmVwb3NpdG9yeS51cGRhdGUoUmVsYXlDb25uZWN0aW9uU3RhdGUuUmVjb25uZWN0aW5nKHJldHJ5RGVsYXksIHJlYXNvbikpCiAgICAgICAgICAgIGRlbGF5KHJldHJ5RGVsYXkpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNyZWF0ZUxpc3RlbmVyKAogICAgICAgIGRpc2Nvbm5lY3RlZDogQ29tcGxldGFibGVEZWZlcnJlZDxTdHJpbmc/PiwKICAgICAgICBvcGVuZWRBdDogTG9uZywKICAgICAgICBvblJlYWR5OiAoKSAtPiBVbml0CiAgICApOiBXZWJTb2NrZXRMaXN0ZW5lciB7CiAgICAgICAgdmFsIGNoYWxsZW5nZWQgPSBBdG9taWNCb29sZWFuKGZhbHNlKQogICAgICAgIHZhbCByZWFkeSA9IEF0b21pY0Jvb2xlYW4oZmFsc2UpCiAgICAgICAgdmFsIGNoYWxsZW5nZUVwb2NoID0gQXRvbWljTG9uZygwTCkKICAgICAgICB2YWwgcmVhZHlFcG9jaCA9IEF0b21pY0xvbmcoMEwpCiAgICAgICAgcmV0dXJuIG9iamVjdCA6IFdlYlNvY2tldExpc3RlbmVyKCkgewogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25PcGVuKHdlYlNvY2tldDogV2ViU29ja2V0LCByZXNwb25zZTogUmVzcG9uc2UpIHsKICAgICAgICAgICAgICAgIHN0YXRlUmVwb3NpdG9yeS51cGRhdGUoUmVsYXlDb25uZWN0aW9uU3RhdGUuQXV0aGVudGljYXRpbmcpCiAgICAgICAgICAgICAgICBzZW5kQ29udHJvbCgKICAgICAgICAgICAgICAgICAgICB3ZWJTb2NrZXQsCiAgICAgICAgICAgICAgICAgICAgUmVsYXlDb250cm9sTWVzc2FnZSgKICAgICAgICAgICAgICAgICAgICAgICAgdHlwZSA9ICJoZWxsbyIsCiAgICAgICAgICAgICAgICAgICAgICAgIHByb3RvY29sVmVyc2lvbiA9IFJlbGF5UHJvdG9jb2wuVkVSU0lPTiwKICAgICAgICAgICAgICAgICAgICAgICAgbWluaW11bVByb3RvY29sVmVyc2lvbiA9IFJlbGF5UHJvdG9jb2wuTUlOSU1VTV9WRVJTSU9OLAogICAgICAgICAgICAgICAgICAgICAgICBkZXZpY2VJZCA9IGNvbmZpZy5pZGVudGl0eS5kZXZpY2VJZCwKICAgICAgICAgICAgICAgICAgICAgICAgZGV2aWNlTmFtZSA9IGNvbmZpZy5kZXZpY2VOYW1lCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25NZXNzYWdlKHdlYlNvY2tldDogV2ViU29ja2V0LCB0ZXh0OiBTdHJpbmcpIHsKICAgICAgICAgICAgICAgIGlmICh0ZXh0Lmxlbmd0aCA+IFJlbGF5UHJvdG9jb2wuTUFYX0NPTlRST0xfQllURVMgfHwKICAgICAgICAgICAgICAgICAgICB0ZXh0LnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KS5zaXplID4gUmVsYXlQcm90b2NvbC5NQVhfQ09OVFJPTF9CWVRFUwogICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgcHJvdG9jb2xGYWlsdXJlKHdlYlNvY2tldCwgZGlzY29ubmVjdGVkLCAiY29udHJvbF9mcmFtZV90b29fbGFyZ2UiKQogICAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIG1lc3NhZ2UgPSBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICAgICAgR1NPTi5mcm9tSnNvbih0ZXh0LCBSZWxheUNvbnRyb2xNZXNzYWdlOjpjbGFzcy5qYXZhKQogICAgICAgICAgICAgICAgfS5nZXRPck51bGwoKQogICAgICAgICAgICAgICAgaWYgKG1lc3NhZ2UgPT0gbnVsbCB8fCBtZXNzYWdlLnYgIT0gUmVsYXlQcm90b2NvbC5WRVJTSU9OIHx8IG1lc3NhZ2UudHlwZS5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICBwcm90b2NvbEZhaWx1cmUod2ViU29ja2V0LCBkaXNjb25uZWN0ZWQsICJpbnZhbGlkX2NvbnRyb2xfZnJhbWUiKQogICAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgd2hlbiAobWVzc2FnZS50eXBlKSB7CiAgICAgICAgICAgICAgICAgICAgImNoYWxsZW5nZSIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICBpZiAocmVhZHkuZ2V0KCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByb3RvY29sRmFpbHVyZSh3ZWJTb2NrZXQsIGRpc2Nvbm5lY3RlZCwgImNoYWxsZW5nZV9hZnRlcl9yZWFkeSIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWNoYWxsZW5nZWQuY29tcGFyZUFuZFNldChmYWxzZSwgdHJ1ZSkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByb3RvY29sRmFpbHVyZSh3ZWJTb2NrZXQsIGRpc2Nvbm5lY3RlZCwgImR1cGxpY2F0ZV9jaGFsbGVuZ2UiKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG5vbmNlID0gbWVzc2FnZS5ub25jZQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgZXhwaXJlc0F0ID0gbWVzc2FnZS5leHBpcmVzQXQKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGVwb2NoID0gbWVzc2FnZS5lcG9jaAogICAgICAgICAgICAgICAgICAgICAgICB2YWwgcHJvb2YgPSBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXF1aXJlKG1lc3NhZ2UucHJvdG9jb2xWZXJzaW9uID09IFJlbGF5UHJvdG9jb2wuVkVSU0lPTikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBtaW5pbXVtUHJvdG9jb2xWZXJzaW9uID0gcmVxdWlyZU5vdE51bGwobWVzc2FnZS5taW5pbXVtUHJvdG9jb2xWZXJzaW9uKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVxdWlyZShtaW5pbXVtUHJvdG9jb2xWZXJzaW9uIGluIFJlbGF5UHJvdG9jb2wuTUlOSU1VTV9WRVJTSU9OLi5SZWxheVByb3RvY29sLlZFUlNJT04pCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXF1aXJlTm90TnVsbChub25jZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlcXVpcmVOb3ROdWxsKGV4cGlyZXNBdCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlcXVpcmVOb3ROdWxsKGVwb2NoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVxdWlyZShlcG9jaCA+IDApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXF1aXJlKGNoYWxsZW5nZUVwb2NoLmNvbXBhcmVBbmRTZXQoMEwsIGVwb2NoKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFJlbGF5QXV0aGVudGljYXRvci5jcmVhdGVQcm9vZihjb25maWcuaWRlbnRpdHksIG5vbmNlLCBleHBpcmVzQXQsIGVwb2NoKQogICAgICAgICAgICAgICAgICAgICAgICB9LmdldE9yRWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwcm90b2NvbEZhaWx1cmUod2ViU29ja2V0LCBkaXNjb25uZWN0ZWQsICJpbnZhbGlkX2NoYWxsZW5nZSIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBzZW5kQ29udHJvbCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHdlYlNvY2tldCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFJlbGF5Q29udHJvbE1lc3NhZ2UoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdHlwZSA9ICJhdXRoZW50aWNhdGUiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRldmljZUlkID0gY29uZmlnLmlkZW50aXR5LmRldmljZUlkLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG5vbmNlID0gbm9uY2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZXhwaXJlc0F0ID0gZXhwaXJlc0F0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVwb2NoID0gZXBvY2gsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJvb2YgPSBwcm9vZgogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAicmVhZHkiIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFjaGFsbGVuZ2VkLmdldCgpIHx8ICFyZWFkeS5jb21wYXJlQW5kU2V0KGZhbHNlLCB0cnVlKSB8fAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbWVzc2FnZS5wcm90b2NvbFZlcnNpb24gIT0gUmVsYXlQcm90b2NvbC5WRVJTSU9OCiAgICAgICAgICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJvdG9jb2xGYWlsdXJlKHdlYlNvY2tldCwgZGlzY29ubmVjdGVkLCAicHJvdG9jb2xfbWlzbWF0Y2giKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGVwb2NoID0gbWVzc2FnZS5lcG9jaAogICAgICAgICAgICAgICAgICAgICAgICBpZiAoZXBvY2ggPT0gbnVsbCB8fCBlcG9jaCA8PSAwIHx8IGVwb2NoICE9IGNoYWxsZW5nZUVwb2NoLmdldCgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwcm90b2NvbEZhaWx1cmUod2ViU29ja2V0LCBkaXNjb25uZWN0ZWQsICJpbnZhbGlkX2Vwb2NoIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIHJlYWR5RXBvY2guc2V0KGVwb2NoKQogICAgICAgICAgICAgICAgICAgICAgICBvblJlYWR5KCkKICAgICAgICAgICAgICAgICAgICAgICAgc3RhdGVSZXBvc2l0b3J5LnVwZGF0ZSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFJlbGF5Q29ubmVjdGlvblN0YXRlLkNvbm5lY3RlZCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb25uZWN0ZWRBdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxhdGVuY3lNaWxsaXMgPSAoU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkgLSBvcGVuZWRBdCkuY29lcmNlQXRMZWFzdCgwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAiaHR0cF9yZXF1ZXN0IiAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghcmVhZHkuZ2V0KCkpIHByb3RvY29sRmFpbHVyZSh3ZWJTb2NrZXQsIGRpc2Nvbm5lY3RlZCwgInJlcXVlc3RfYmVmb3JlX3JlYWR5IikKICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSBpZiAobWVzc2FnZS5lcG9jaCAhPSByZWFkeUVwb2NoLmdldCgpIHx8IHJlYWR5RXBvY2guZ2V0KCkgPD0gMCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJvdG9jb2xGYWlsdXJlKHdlYlNvY2tldCwgZGlzY29ubmVjdGVkLCAic3RhbGVfcmVxdWVzdF9lcG9jaCIpCiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSBoYW5kbGVIdHRwUmVxdWVzdCh3ZWJTb2NrZXQsIG1lc3NhZ2UsIHJlYWR5RXBvY2guZ2V0KCkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICJodHRwX3JlcXVlc3RfZW5kIiAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghcmVhZHkuZ2V0KCkpIHByb3RvY29sRmFpbHVyZSh3ZWJTb2NrZXQsIGRpc2Nvbm5lY3RlZCwgInJlcXVlc3RfYmVmb3JlX3JlYWR5IikKICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSBpZiAobWVzc2FnZS5lcG9jaCAhPSByZWFkeUVwb2NoLmdldCgpIHx8CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtZXNzYWdlLnJlcXVlc3RJZD8ubGV0KHJlcXVlc3RCdWRnZXQ6OmNvbnRhaW5zKSAhPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgICkgcHJvdG9jb2xGYWlsdXJlKHdlYlNvY2tldCwgZGlzY29ubmVjdGVkLCAiaW52YWxpZF9yZXF1ZXN0X2VuZCIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICJjcmVkaXQiIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCFyZWFkeS5nZXQoKSkgcHJvdG9jb2xGYWlsdXJlKHdlYlNvY2tldCwgZGlzY29ubmVjdGVkLCAiY3JlZGl0X2JlZm9yZV9yZWFkeSIpCiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGlkID0gbWVzc2FnZS5yZXF1ZXN0SWQKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBieXRlcyA9IG1lc3NhZ2UuYnl0ZXMKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChtZXNzYWdlLmVwb2NoICE9IHJlYWR5RXBvY2guZ2V0KCkgfHwgaWQgPT0gbnVsbCB8fCBieXRlcyA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJvdG9jb2xGYWlsdXJlKHdlYlNvY2tldCwgZGlzY29ubmVjdGVkLCAiaW52YWxpZF9jcmVkaXQiKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBBIGZpbmFsIHB1bGwgY2FuIHJhY2Ugd2l0aCBodHRwX3Jlc3BvbnNlX2VuZCBhY3Jvc3MgdGhlIHNvY2tldC4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBJZ25vcmUgY3JlZGl0IGZvciBhbiBhbHJlYWR5IGNvbXBsZXRlZCByZXF1ZXN0LCBidXQga2VlcCBzdHJpY3QKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyB2YWxpZGF0aW9uIGZvciBldmVyeSByZXF1ZXN0IHRoYXQgc3RpbGwgb3ducyBhbiBhY3RpdmUgd2luZG93LgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNyZWRpdFdpbmRvd3NbaWRdPy5sZXQgeyB3aW5kb3cgLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKCF3aW5kb3cuZ3JhbnQoYnl0ZXMpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwcm90b2NvbEZhaWx1cmUod2ViU29ja2V0LCBkaXNjb25uZWN0ZWQsICJpbnZhbGlkX2NyZWRpdCIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgImNhbmNlbCIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoIXJlYWR5LmdldCgpKSBwcm90b2NvbEZhaWx1cmUod2ViU29ja2V0LCBkaXNjb25uZWN0ZWQsICJjYW5jZWxfYmVmb3JlX3JlYWR5IikKICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSBpZiAobWVzc2FnZS5lcG9jaCAhPSByZWFkeUVwb2NoLmdldCgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwcm90b2NvbEZhaWx1cmUod2ViU29ja2V0LCBkaXNjb25uZWN0ZWQsICJzdGFsZV9jYW5jZWxfZXBvY2giKQogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgbWVzc2FnZS5yZXF1ZXN0SWQ/LmxldCB7IGlkIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXF1ZXN0Sm9icy5yZW1vdmUoaWQpPy5jYW5jZWwoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgY3JlZGl0V2luZG93cy5yZW1vdmUoaWQpPy5jbG9zZSgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXF1ZXN0QnVkZ2V0LmZpbmlzaChpZCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAicGluZyIgLT4gc2VuZENvbnRyb2wod2ViU29ja2V0LCBSZWxheUNvbnRyb2xNZXNzYWdlKHR5cGUgPSAicG9uZyIpKQogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gcHJvdG9jb2xGYWlsdXJlKHdlYlNvY2tldCwgZGlzY29ubmVjdGVkLCAidW5zdXBwb3J0ZWRfY29udHJvbF90eXBlIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uTWVzc2FnZSh3ZWJTb2NrZXQ6IFdlYlNvY2tldCwgYnl0ZXM6IEJ5dGVTdHJpbmcpIHsKICAgICAgICAgICAgICAgIC8vIFByb3RvY29sIHYxIGV4cG9zZXMgcmVhZC1vbmx5IEdFVCByb3V0ZXMgYW5kIG5ldmVyIGFjY2VwdHMgcmVxdWVzdCBib2R5IGZyYW1lcy4KICAgICAgICAgICAgICAgIHByb3RvY29sRmFpbHVyZSh3ZWJTb2NrZXQsIGRpc2Nvbm5lY3RlZCwgImJpbmFyeV9yZXF1ZXN0X25vdF9zdXBwb3J0ZWQiKQogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25DbG9zaW5nKHdlYlNvY2tldDogV2ViU29ja2V0LCBjb2RlOiBJbnQsIHJlYXNvbjogU3RyaW5nKSB7CiAgICAgICAgICAgICAgICB3ZWJTb2NrZXQuY2xvc2UoY29kZSwgbnVsbCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQ2xvc2VkKHdlYlNvY2tldDogV2ViU29ja2V0LCBjb2RlOiBJbnQsIHJlYXNvbjogU3RyaW5nKSB7CiAgICAgICAgICAgICAgICBkaXNjb25uZWN0ZWQuY29tcGxldGUoImNsb3NlZF8kY29kZSIpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkZhaWx1cmUod2ViU29ja2V0OiBXZWJTb2NrZXQsIHQ6IFRocm93YWJsZSwgcmVzcG9uc2U6IFJlc3BvbnNlPykgewogICAgICAgICAgICAgICAgZGlzY29ubmVjdGVkLmNvbXBsZXRlKHQuamF2YUNsYXNzLnNpbXBsZU5hbWUpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaGFuZGxlSHR0cFJlcXVlc3Qod2ViU29ja2V0OiBXZWJTb2NrZXQsIG1lc3NhZ2U6IFJlbGF5Q29udHJvbE1lc3NhZ2UsIGVwb2NoOiBMb25nKSB7CiAgICAgICAgdmFsIHJlcXVlc3RJZCA9IG1lc3NhZ2UucmVxdWVzdElkCiAgICAgICAgaWYgKHJlcXVlc3RJZCA9PSBudWxsIHx8IHJlcXVlc3RJZCA8PSAwKSB7CiAgICAgICAgICAgIHdlYlNvY2tldC5jbG9zZSgxMDAyLCAiaW52YWxpZCByZXF1ZXN0IGlkIikKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHZhbCBhdXRob3JpemF0aW9uRXJyb3IgPSBSZWxheVJlYWRBbGxvd2xpc3QudmFsaWRhdGUobWVzc2FnZSkKICAgICAgICBpZiAoYXV0aG9yaXphdGlvbkVycm9yICE9IG51bGwpIHsKICAgICAgICAgICAgc2VuZFJlcXVlc3RFcnJvcih3ZWJTb2NrZXQsIHJlcXVlc3RJZCwgYXV0aG9yaXphdGlvbkVycm9yLCA0MDMsIGVwb2NoKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFsIGJ1ZGdldEVycm9yID0gcmVxdWVzdEJ1ZGdldC5iZWdpbihyZXF1ZXN0SWQsIG1lc3NhZ2UuY29udGVudExlbmd0aCA/OiAwTCkKICAgICAgICBpZiAoYnVkZ2V0RXJyb3IgIT0gbnVsbCkgewogICAgICAgICAgICBzZW5kUmVxdWVzdEVycm9yKHdlYlNvY2tldCwgcmVxdWVzdElkLCBidWRnZXRFcnJvciwgNDI5LCBlcG9jaCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHZhbCBjcmVkaXQgPSBSZWxheUNyZWRpdFdpbmRvdygpCiAgICAgICAgY3JlZGl0V2luZG93c1tyZXF1ZXN0SWRdID0gY3JlZGl0CiAgICAgICAgdmFsIGRpc3BhdGNoZXIgPSBSZWxheVJlYWREaXNwYXRjaGVyKAogICAgICAgICAgICBzZW5kQ29udHJvbCA9IHsgc2VuZENvbnRyb2wod2ViU29ja2V0LCBpdCkgfSwKICAgICAgICAgICAgc2VuZEJpbmFyeSA9IHsgd2ViU29ja2V0LnNlbmQoUmVsYXlQcm90b2NvbC5lbmNvZGUoaXQpLnRvQnl0ZVN0cmluZygpKSB9CiAgICAgICAgKQogICAgICAgIHZhbCBqb2IgPSBzY29wZS5sYXVuY2goc3RhcnQgPSBDb3JvdXRpbmVTdGFydC5MQVpZKSB7CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIGtvdGxpbnguY29yb3V0aW5lcy53aXRoVGltZW91dChSZWxheVByb3RvY29sLlJFUVVFU1RfVElNRU9VVF9NSUxMSVMpIHsKICAgICAgICAgICAgICAgICAgICBkaXNwYXRjaGVyLmRpc3BhdGNoKG1lc3NhZ2UsIGVwb2NoLCBjcmVkaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC5vbkZhaWx1cmUgeyBzZW5kUmVxdWVzdEVycm9yKHdlYlNvY2tldCwgcmVxdWVzdElkLCAiZGlzcGF0Y2hfZmFpbGVkIiwgNTAyLCBlcG9jaCkgfQogICAgICAgICAgICBjcmVkaXRXaW5kb3dzLnJlbW92ZShyZXF1ZXN0SWQpPy5jbG9zZSgpCiAgICAgICAgICAgIHJlcXVlc3RCdWRnZXQuZmluaXNoKHJlcXVlc3RJZCkKICAgICAgICAgICAgcmVxdWVzdEpvYnMucmVtb3ZlKHJlcXVlc3RJZCkKICAgICAgICB9CiAgICAgICAgcmVxdWVzdEpvYnNbcmVxdWVzdElkXSA9IGpvYgogICAgICAgIGpvYi5zdGFydCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2VuZFJlcXVlc3RFcnJvcigKICAgICAgICB3ZWJTb2NrZXQ6IFdlYlNvY2tldCwKICAgICAgICByZXF1ZXN0SWQ6IExvbmcsCiAgICAgICAgY29kZTogU3RyaW5nLAogICAgICAgIHN0YXR1czogSW50LAogICAgICAgIGVwb2NoOiBMb25nPyA9IG51bGwKICAgICkgewogICAgICAgIHNlbmRDb250cm9sKAogICAgICAgICAgICB3ZWJTb2NrZXQsCiAgICAgICAgICAgIFJlbGF5Q29udHJvbE1lc3NhZ2UoCiAgICAgICAgICAgICAgICB0eXBlID0gImh0dHBfZXJyb3IiLAogICAgICAgICAgICAgICAgcmVxdWVzdElkID0gcmVxdWVzdElkLAogICAgICAgICAgICAgICAgZXBvY2ggPSBlcG9jaCwKICAgICAgICAgICAgICAgIHN0YXR1cyA9IHN0YXR1cywKICAgICAgICAgICAgICAgIGNvZGUgPSBjb2RlLAogICAgICAgICAgICAgICAgbWVzc2FnZSA9ICJSZXF1ZXN0IHJlamVjdGVkIGJ5IEFuZHJvaWQgcmVsYXkiCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2VuZENvbnRyb2wod2ViU29ja2V0OiBXZWJTb2NrZXQsIG1lc3NhZ2U6IFJlbGF5Q29udHJvbE1lc3NhZ2UpOiBCb29sZWFuIHsKICAgICAgICB2YWwganNvbiA9IEdTT04udG9Kc29uKG1lc3NhZ2UpCiAgICAgICAgaWYgKGpzb24udG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpLnNpemUgPiBSZWxheVByb3RvY29sLk1BWF9DT05UUk9MX0JZVEVTKSByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gd2ViU29ja2V0LnNlbmQoanNvbikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwcm90b2NvbEZhaWx1cmUoCiAgICAgICAgd2ViU29ja2V0OiBXZWJTb2NrZXQsCiAgICAgICAgZGlzY29ubmVjdGVkOiBDb21wbGV0YWJsZURlZmVycmVkPFN0cmluZz8+LAogICAgICAgIHJlYXNvbjogU3RyaW5nCiAgICApIHsKICAgICAgICBjbGVhbnVwQWN0aXZlUmVxdWVzdHMoKQogICAgICAgIHdlYlNvY2tldC5jbG9zZSgxMDAyLCByZWFzb24udGFrZSgxMjMpKQogICAgICAgIGRpc2Nvbm5lY3RlZC5jb21wbGV0ZShyZWFzb24pCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2xlYW51cEFjdGl2ZVJlcXVlc3RzKCkgewogICAgICAgIHJlcXVlc3RKb2JzLnZhbHVlcy5mb3JFYWNoKEpvYjo6Y2FuY2VsKQogICAgICAgIHJlcXVlc3RKb2JzLmNsZWFyKCkKICAgICAgICBjcmVkaXRXaW5kb3dzLnZhbHVlcy5mb3JFYWNoKFJlbGF5Q3JlZGl0V2luZG93OjpjbG9zZSkKICAgICAgICBjcmVkaXRXaW5kb3dzLmNsZWFyKCkKICAgICAgICByZXF1ZXN0QnVkZ2V0LmNsZWFyKCkKICAgIH0KfQo=
+package io.legado.app.service.relay
+
+import io.legado.app.utils.GSON
+import io.legado.app.help.http.dns.DnsScope
+import io.legado.app.help.http.dns.withDnsScope
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.CoroutineStart
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.filter
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.launch
+import okhttp3.OkHttpClient
+import okhttp3.Request
+import okhttp3.Response
+import okhttp3.WebSocket
+import okhttp3.WebSocketListener
+import okio.ByteString
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.atomic.AtomicBoolean
+import java.util.concurrent.atomic.AtomicReference
+import java.util.concurrent.atomic.AtomicLong
+import java.util.concurrent.ConcurrentHashMap
+import okio.ByteString.Companion.toByteString
+
+internal class RelayClient(
+    private val config: RelayConfig,
+    private val stateRepository: RelayStateRepository = RelayStateRepository,
+    private val client: OkHttpClient = OkHttpClient.Builder()
+        .withDnsScope(DnsScope.RELAY)
+        .connectTimeout(15, TimeUnit.SECONDS)
+        .readTimeout(0, TimeUnit.MILLISECONDS)
+        .writeTimeout(15, TimeUnit.SECONDS)
+        .pingInterval(30, TimeUnit.SECONDS)
+        .retryOnConnectionFailure(false)
+        .build()
+) {
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+    private val networkAvailable = kotlinx.coroutines.flow.MutableStateFlow(false)
+    private val currentSocket = AtomicReference<WebSocket?>()
+    private val requestBudget = RelayRequestBudget()
+    private val requestJobs = ConcurrentHashMap<Long, Job>()
+    private val creditWindows = ConcurrentHashMap<Long, RelayCreditWindow>()
+    private var loopJob: Job? = null
+
+    fun start(initialNetworkAvailable: Boolean) {
+        if (loopJob != null) return
+        networkAvailable.value = initialNetworkAvailable
+        loopJob = scope.launch { connectionLoop() }
+    }
+
+    fun updateNetworkAvailable(available: Boolean) {
+        networkAvailable.value = available
+        if (!available) {
+            cleanupActiveRequests()
+            currentSocket.getAndSet(null)?.cancel()
+        }
+    }
+
+    fun stop() {
+        currentSocket.getAndSet(null)?.close(1000, "client stopped")
+        cleanupActiveRequests()
+        config.identity.secret.fill(0)
+        scope.cancel()
+    }
+
+    private suspend fun connectionLoop() {
+        val backoff = RelayBackoff()
+        var attempt = 0
+        while (scope.isActive) {
+            if (!networkAvailable.value) {
+                stateRepository.update(RelayConnectionState.WaitingForNetwork)
+                networkAvailable.filter { it }.first()
+                attempt = 0
+            }
+            attempt++
+            stateRepository.update(RelayConnectionState.Connecting(attempt))
+            val disconnected = CompletableDeferred<String?>()
+            val openedAt = System.currentTimeMillis()
+            val listener = createListener(disconnected, openedAt) { backoff.reset() }
+            val connectProof = RelayAuthenticator.createConnectProof(config.identity)
+            val request = Request.Builder()
+                .url(config.socketUrl)
+                .header("User-Agent", "Legado-Relay/${RelayProtocol.VERSION}")
+                .header("x-legado-device-id", config.identity.deviceId)
+                .header("x-legado-device-handle", config.requireDeviceHandle())
+                .header("x-legado-timestamp", connectProof.timestamp)
+                .header("x-legado-nonce", connectProof.nonce)
+                .header("x-legado-signature", connectProof.signature)
+                .build()
+            val socket = client.newWebSocket(request, listener)
+            currentSocket.getAndSet(socket)?.cancel()
+            if (!networkAvailable.value && currentSocket.compareAndSet(socket, null)) {
+                socket.cancel()
+            }
+            val reason = disconnected.await()
+            currentSocket.compareAndSet(socket, null)
+            cleanupActiveRequests()
+            if (!scope.isActive) break
+            if (!networkAvailable.value) continue
+            val retryDelay = backoff.nextDelayMillis()
+            stateRepository.update(RelayConnectionState.Reconnecting(retryDelay, reason))
+            delay(retryDelay)
+        }
+    }
+
+    private fun createListener(
+        disconnected: CompletableDeferred<String?>,
+        openedAt: Long,
+        onReady: () -> Unit
+    ): WebSocketListener {
+        val challenged = AtomicBoolean(false)
+        val ready = AtomicBoolean(false)
+        val challengeEpoch = AtomicLong(0L)
+        val readyEpoch = AtomicLong(0L)
+        return object : WebSocketListener() {
+            override fun onOpen(webSocket: WebSocket, response: Response) {
+                stateRepository.update(RelayConnectionState.Authenticating)
+                sendControl(
+                    webSocket,
+                    RelayControlMessage(
+                        type = "hello",
+                        protocolVersion = RelayProtocol.VERSION,
+                        minimumProtocolVersion = RelayProtocol.MINIMUM_VERSION,
+                        deviceId = config.identity.deviceId,
+                        deviceName = config.deviceName
+                    )
+                )
+            }
+
+            override fun onMessage(webSocket: WebSocket, text: String) {
+                if (text.length > RelayProtocol.MAX_CONTROL_BYTES ||
+                    text.toByteArray(Charsets.UTF_8).size > RelayProtocol.MAX_CONTROL_BYTES
+                ) {
+                    protocolFailure(webSocket, disconnected, "control_frame_too_large")
+                    return
+                }
+                val message = runCatching {
+                    GSON.fromJson(text, RelayControlMessage::class.java)
+                }.getOrNull()
+                if (message == null || message.v != RelayProtocol.VERSION || message.type.isBlank()) {
+                    protocolFailure(webSocket, disconnected, "invalid_control_frame")
+                    return
+                }
+                when (message.type) {
+                    "challenge" -> {
+                        if (ready.get()) {
+                            protocolFailure(webSocket, disconnected, "challenge_after_ready")
+                            return
+                        }
+                        if (!challenged.compareAndSet(false, true)) {
+                            protocolFailure(webSocket, disconnected, "duplicate_challenge")
+                            return
+                        }
+                        val nonce = message.nonce
+                        val expiresAt = message.expiresAt
+                        val epoch = message.epoch
+                        val proof = runCatching {
+                            require(message.protocolVersion == RelayProtocol.VERSION)
+                            val minimumProtocolVersion = requireNotNull(message.minimumProtocolVersion)
+                            require(minimumProtocolVersion in RelayProtocol.MINIMUM_VERSION..RelayProtocol.VERSION)
+                            requireNotNull(nonce)
+                            requireNotNull(expiresAt)
+                            requireNotNull(epoch)
+                            require(epoch > 0)
+                            require(challengeEpoch.compareAndSet(0L, epoch))
+                            RelayAuthenticator.createProof(config.identity, nonce, expiresAt, epoch)
+                        }.getOrElse {
+                            protocolFailure(webSocket, disconnected, "invalid_challenge")
+                            return
+                        }
+                        sendControl(
+                            webSocket,
+                            RelayControlMessage(
+                                type = "authenticate",
+                                deviceId = config.identity.deviceId,
+                                nonce = nonce,
+                                expiresAt = expiresAt,
+                                epoch = epoch,
+                                proof = proof
+                            )
+                        )
+                    }
+
+                    "ready" -> {
+                        if (!challenged.get() || !ready.compareAndSet(false, true) ||
+                            message.protocolVersion != RelayProtocol.VERSION
+                        ) {
+                            protocolFailure(webSocket, disconnected, "protocol_mismatch")
+                            return
+                        }
+                        val epoch = message.epoch
+                        if (epoch == null || epoch <= 0 || epoch != challengeEpoch.get()) {
+                            protocolFailure(webSocket, disconnected, "invalid_epoch")
+                            return
+                        }
+                        readyEpoch.set(epoch)
+                        onReady()
+                        stateRepository.update(
+                            RelayConnectionState.Connected(
+                                connectedAt = System.currentTimeMillis(),
+                                latencyMillis = (System.currentTimeMillis() - openedAt).coerceAtLeast(0)
+                            )
+                        )
+                    }
+
+                    "http_request" -> {
+                        if (!ready.get()) protocolFailure(webSocket, disconnected, "request_before_ready")
+                        else if (message.epoch != readyEpoch.get() || readyEpoch.get() <= 0) {
+                            protocolFailure(webSocket, disconnected, "stale_request_epoch")
+                        } else handleHttpRequest(webSocket, message, readyEpoch.get())
+                    }
+                    "http_request_end" -> {
+                        if (!ready.get()) protocolFailure(webSocket, disconnected, "request_before_ready")
+                        else if (message.epoch != readyEpoch.get() ||
+                            message.requestId?.let(requestBudget::contains) != true
+                        ) protocolFailure(webSocket, disconnected, "invalid_request_end")
+                    }
+                    "credit" -> {
+                        if (!ready.get()) protocolFailure(webSocket, disconnected, "credit_before_ready")
+                        else {
+                            val id = message.requestId
+                            val bytes = message.bytes
+                            if (message.epoch != readyEpoch.get() || id == null || bytes == null) {
+                                protocolFailure(webSocket, disconnected, "invalid_credit")
+                            } else {
+                                // A final pull can race with http_response_end across the socket.
+                                // Ignore credit for an already completed request, but keep strict
+                                // validation for every request that still owns an active window.
+                                creditWindows[id]?.let { window ->
+                                    if (!window.grant(bytes)) {
+                                        protocolFailure(webSocket, disconnected, "invalid_credit")
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    "cancel" -> {
+                        if (!ready.get()) protocolFailure(webSocket, disconnected, "cancel_before_ready")
+                        else if (message.epoch != readyEpoch.get()) {
+                            protocolFailure(webSocket, disconnected, "stale_cancel_epoch")
+                        } else message.requestId?.let { id ->
+                            requestJobs.remove(id)?.cancel()
+                            creditWindows.remove(id)?.close()
+                            requestBudget.finish(id)
+                        }
+                    }
+                    "ping" -> sendControl(webSocket, RelayControlMessage(type = "pong"))
+                    else -> protocolFailure(webSocket, disconnected, "unsupported_control_type")
+                }
+            }
+
+            override fun onMessage(webSocket: WebSocket, bytes: ByteString) {
+                // Protocol v1 exposes read-only GET routes and never accepts request body frames.
+                protocolFailure(webSocket, disconnected, "binary_request_not_supported")
+            }
+
+            override fun onClosing(webSocket: WebSocket, code: Int, reason: String) {
+                webSocket.close(code, null)
+            }
+
+            override fun onClosed(webSocket: WebSocket, code: Int, reason: String) {
+                disconnected.complete("closed_$code")
+            }
+
+            override fun onFailure(webSocket: WebSocket, t: Throwable, response: Response?) {
+                disconnected.complete(t.javaClass.simpleName)
+            }
+        }
+    }
+
+    private fun handleHttpRequest(webSocket: WebSocket, message: RelayControlMessage, epoch: Long) {
+        val requestId = message.requestId
+        if (requestId == null || requestId <= 0) {
+            webSocket.close(1002, "invalid request id")
+            return
+        }
+        val authorizationError = RelayReadAllowlist.validate(message)
+        if (authorizationError != null) {
+            sendRequestError(webSocket, requestId, authorizationError, 403, epoch)
+            return
+        }
+        val budgetError = requestBudget.begin(requestId, message.contentLength ?: 0L)
+        if (budgetError != null) {
+            sendRequestError(webSocket, requestId, budgetError, 429, epoch)
+            return
+        }
+        val credit = RelayCreditWindow()
+        creditWindows[requestId] = credit
+        val dispatcher = RelayReadDispatcher(
+            sendControl = { sendControl(webSocket, it) },
+            sendBinary = { webSocket.send(RelayProtocol.encode(it).toByteString()) }
+        )
+        val job = scope.launch(start = CoroutineStart.LAZY) {
+            runCatching {
+                kotlinx.coroutines.withTimeout(RelayProtocol.REQUEST_TIMEOUT_MILLIS) {
+                    dispatcher.dispatch(message, epoch, credit)
+                }
+            }
+                .onFailure { sendRequestError(webSocket, requestId, "dispatch_failed", 502, epoch) }
+            creditWindows.remove(requestId)?.close()
+            requestBudget.finish(requestId)
+            requestJobs.remove(requestId)
+        }
+        requestJobs[requestId] = job
+        job.start()
+    }
+
+    private fun sendRequestError(
+        webSocket: WebSocket,
+        requestId: Long,
+        code: String,
+        status: Int,
+        epoch: Long? = null
+    ) {
+        sendControl(
+            webSocket,
+            RelayControlMessage(
+                type = "http_error",
+                requestId = requestId,
+                epoch = epoch,
+                status = status,
+                code = code,
+                message = "Request rejected by Android relay"
+            )
+        )
+    }
+
+    private fun sendControl(webSocket: WebSocket, message: RelayControlMessage): Boolean {
+        val json = GSON.toJson(message)
+        if (json.toByteArray(Charsets.UTF_8).size > RelayProtocol.MAX_CONTROL_BYTES) return false
+        return webSocket.send(json)
+    }
+
+    private fun protocolFailure(
+        webSocket: WebSocket,
+        disconnected: CompletableDeferred<String?>,
+        reason: String
+    ) {
+        cleanupActiveRequests()
+        webSocket.close(1002, reason.take(123))
+        disconnected.complete(reason)
+    }
+
+    private fun cleanupActiveRequests() {
+        requestJobs.values.forEach(Job::cancel)
+        requestJobs.clear()
+        creditWindows.values.forEach(RelayCreditWindow::close)
+        creditWindows.clear()
+        requestBudget.clear()
+    }
+}

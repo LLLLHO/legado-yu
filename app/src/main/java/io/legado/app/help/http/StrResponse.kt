@@ -1,1 +1,89 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cAoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uS2VlcAppbXBvcnQgb2todHRwMy5IZWFkZXJzCmltcG9ydCBva2h0dHAzLlByb3RvY29sCmltcG9ydCBva2h0dHAzLlJlcXVlc3QKaW1wb3J0IG9raHR0cDMuUmVzcG9uc2UKaW1wb3J0IG9raHR0cDMuUmVzcG9uc2UuQnVpbGRlcgppbXBvcnQgb2todHRwMy5SZXNwb25zZUJvZHkKCi8qKgogKiBBbiBIVFRQIHJlc3BvbnNlLgogKi8KQEtlZXAKQFN1cHByZXNzKCJ1bnVzZWQiLCAiTWVtYmVyVmlzaWJpbGl0eUNhbkJlUHJpdmF0ZSIpCmNsYXNzIFN0clJlc3BvbnNlIHsKICAgIHZhciByYXc6IFJlc3BvbnNlCiAgICAgICAgcHJpdmF0ZSBzZXQKICAgIHZhciBib2R5OiBTdHJpbmc/ID0gbnVsbAogICAgICAgIHByaXZhdGUgc2V0CiAgICB2YXIgZXJyb3JCb2R5OiBSZXNwb25zZUJvZHk/ID0gbnVsbAogICAgICAgIHByaXZhdGUgc2V0CiAgICB2YXIgY2FsbFRpbWUgPSAwCgogICAgY29uc3RydWN0b3IocmF3UmVzcG9uc2U6IFJlc3BvbnNlLCBib2R5OiBTdHJpbmc/KSB7CiAgICAgICAgdGhpcy5yYXcgPSByYXdSZXNwb25zZQogICAgICAgIHRoaXMuYm9keSA9IGJvZHkKICAgIH0KCiAgICBjb25zdHJ1Y3Rvcih1cmw6IFN0cmluZywgYm9keTogU3RyaW5nPykgewogICAgICAgIHZhbCByZXF1ZXN0ID0gdHJ5IHsKICAgICAgICAgICAgUmVxdWVzdC5CdWlsZGVyKCkudXJsKHVybCkuYnVpbGQoKQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBSZXF1ZXN0LkJ1aWxkZXIoKS51cmwoImh0dHA6Ly9sb2NhbGhvc3QvIikuYnVpbGQoKQogICAgICAgIH0KICAgICAgICByYXcgPSBCdWlsZGVyKCkKICAgICAgICAgICAgLmNvZGUoMjAwKQogICAgICAgICAgICAubWVzc2FnZSgiT0siKQogICAgICAgICAgICAucHJvdG9jb2woUHJvdG9jb2wuSFRUUF8xXzEpCiAgICAgICAgICAgIC5yZXF1ZXN0KHJlcXVlc3QpCiAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgdGhpcy5ib2R5ID0gYm9keQogICAgfQoKICAgIGNvbnN0cnVjdG9yKHJhd1Jlc3BvbnNlOiBSZXNwb25zZSwgZXJyb3JCb2R5OiBSZXNwb25zZUJvZHk/KSB7CiAgICAgICAgdGhpcy5yYXcgPSByYXdSZXNwb25zZQogICAgICAgIHRoaXMuZXJyb3JCb2R5ID0gZXJyb3JCb2R5CiAgICB9CgogICAgZnVuIHB1dENhbGxUaW1lKGNhbGxUaW1lOiBJbnQpIHsKICAgICAgICB0aGlzLmNhbGxUaW1lID0gY2FsbFRpbWUKICAgIH0KICAgIGZ1biByYXcoKSA9IHJhdwogICAgZnVuIGNhbGxUaW1lKCkgPSBjYWxsVGltZQoKICAgIGZ1biB1cmwoKTogU3RyaW5nIHsKICAgICAgICByYXcubmV0d29ya1Jlc3BvbnNlPy5sZXQgewogICAgICAgICAgICByZXR1cm4gaXQucmVxdWVzdC51cmwudG9TdHJpbmcoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmF3LnJlcXVlc3QudXJsLnRvU3RyaW5nKCkKICAgIH0KCiAgICB2YWwgdXJsOiBTdHJpbmcgZ2V0KCkgPSB1cmwoKQoKICAgIGZ1biBib2R5KCkgPSBib2R5CgogICAgZnVuIGNvZGUoKTogSW50IHsKICAgICAgICByZXR1cm4gcmF3LmNvZGUKICAgIH0KCiAgICBmdW4gbWVzc2FnZSgpOiBTdHJpbmcgewogICAgICAgIHJldHVybiByYXcubWVzc2FnZQogICAgfQoKICAgIGZ1biBoZWFkZXJzKCk6IEhlYWRlcnMgewogICAgICAgIHJldHVybiByYXcuaGVhZGVycwogICAgfQoKICAgIGZ1biBpc1N1Y2Nlc3NmdWwoKTogQm9vbGVhbiA9IHJhdy5pc1N1Y2Nlc3NmdWwKCiAgICBmdW4gZXJyb3JCb2R5KCk6IFJlc3BvbnNlQm9keT8gewogICAgICAgIHJldHVybiBlcnJvckJvZHkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gdG9TdHJpbmcoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gcmF3LnRvU3RyaW5nKCkKICAgIH0KCn0=
+package io.legado.app.help.http
+
+import androidx.annotation.Keep
+import okhttp3.Headers
+import okhttp3.Protocol
+import okhttp3.Request
+import okhttp3.Response
+import okhttp3.Response.Builder
+import okhttp3.ResponseBody
+
+/**
+ * An HTTP response.
+ */
+@Keep
+@Suppress("unused", "MemberVisibilityCanBePrivate")
+class StrResponse {
+    var raw: Response
+        private set
+    var body: String? = null
+        private set
+    var errorBody: ResponseBody? = null
+        private set
+    var callTime = 0
+
+    constructor(rawResponse: Response, body: String?) {
+        this.raw = rawResponse
+        this.body = body
+    }
+
+    constructor(url: String, body: String?) {
+        val request = try {
+            Request.Builder().url(url).build()
+        } catch (e: Exception) {
+            Request.Builder().url("http://localhost/").build()
+        }
+        raw = Builder()
+            .code(200)
+            .message("OK")
+            .protocol(Protocol.HTTP_1_1)
+            .request(request)
+            .build()
+        this.body = body
+    }
+
+    constructor(rawResponse: Response, errorBody: ResponseBody?) {
+        this.raw = rawResponse
+        this.errorBody = errorBody
+    }
+
+    fun putCallTime(callTime: Int) {
+        this.callTime = callTime
+    }
+    fun raw() = raw
+    fun callTime() = callTime
+
+    fun url(): String {
+        raw.networkResponse?.let {
+            return it.request.url.toString()
+        }
+        return raw.request.url.toString()
+    }
+
+    val url: String get() = url()
+
+    fun body() = body
+
+    fun code(): Int {
+        return raw.code
+    }
+
+    fun message(): String {
+        return raw.message
+    }
+
+    fun headers(): Headers {
+        return raw.headers
+    }
+
+    fun isSuccessful(): Boolean = raw.isSuccessful
+
+    fun errorBody(): ResponseBody? {
+        return errorBody
+    }
+
+    override fun toString(): String {
+        return raw.toString()
+    }
+
+}

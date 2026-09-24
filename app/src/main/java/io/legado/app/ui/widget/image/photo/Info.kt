@@ -1,1 +1,49 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5pbWFnZS5waG90bwoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUG9pbnRGCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0RgppbXBvcnQgYW5kcm9pZC53aWRnZXQuSW1hZ2VWaWV3CgoKQFN1cHByZXNzKCJNZW1iZXJWaXNpYmlsaXR5Q2FuQmVQcml2YXRlIikKY2xhc3MgSW5mbygKICAgIHJlY3Q6IFJlY3RGLAogICAgaW1nOiBSZWN0RiwKICAgIHdpZGdldDogUmVjdEYsCiAgICBiYXNlOiBSZWN0RiwKICAgIHNjcmVlbkNlbnRlcjogUG9pbnRGLAogICAgc2NhbGU6IEZsb2F0LAogICAgZGVncmVlczogRmxvYXQsCiAgICBzY2FsZVR5cGU6IEltYWdlVmlldy5TY2FsZVR5cGU/CikgewogICAgLy8g5YaF6YOo5Zu+54mH5Zyo5pW05Liq5omL5py655WM6Z2i55qE5L2N572uCiAgICB2YXIgbVJlY3QgPSBSZWN0RigpCgogICAgLy8g5o6n5Lu25Zyo56qX5Y+j55qE5L2N572uCiAgICB2YXIgbUltZ1JlY3QgPSBSZWN0RigpCgogICAgdmFyIG1XaWRnZXRSZWN0ID0gUmVjdEYoKQoKICAgIHZhciBtQmFzZVJlY3QgPSBSZWN0RigpCgogICAgdmFyIG1TY3JlZW5DZW50ZXIgPSBQb2ludEYoKQoKICAgIHZhciBtU2NhbGUgPSAwZgoKICAgIHZhciBtRGVncmVlcyA9IDBmCgogICAgdmFyIG1TY2FsZVR5cGU6IEltYWdlVmlldy5TY2FsZVR5cGU/ID0gbnVsbAoKICAgIGluaXQgewogICAgICAgIG1SZWN0LnNldChyZWN0KQogICAgICAgIG1JbWdSZWN0LnNldChpbWcpCiAgICAgICAgbVdpZGdldFJlY3Quc2V0KHdpZGdldCkKICAgICAgICBtU2NhbGUgPSBzY2FsZQogICAgICAgIG1TY2FsZVR5cGUgPSBzY2FsZVR5cGUKICAgICAgICBtRGVncmVlcyA9IGRlZ3JlZXMKICAgICAgICBtQmFzZVJlY3Quc2V0KGJhc2UpCiAgICAgICAgbVNjcmVlbkNlbnRlci5zZXQoc2NyZWVuQ2VudGVyKQogICAgfQoKfQ==
+package io.legado.app.ui.widget.image.photo
+
+import android.graphics.PointF
+
+import android.graphics.RectF
+import android.widget.ImageView
+
+
+@Suppress("MemberVisibilityCanBePrivate")
+class Info(
+    rect: RectF,
+    img: RectF,
+    widget: RectF,
+    base: RectF,
+    screenCenter: PointF,
+    scale: Float,
+    degrees: Float,
+    scaleType: ImageView.ScaleType?
+) {
+    // 内部图片在整个手机界面的位置
+    var mRect = RectF()
+
+    // 控件在窗口的位置
+    var mImgRect = RectF()
+
+    var mWidgetRect = RectF()
+
+    var mBaseRect = RectF()
+
+    var mScreenCenter = PointF()
+
+    var mScale = 0f
+
+    var mDegrees = 0f
+
+    var mScaleType: ImageView.ScaleType? = null
+
+    init {
+        mRect.set(rect)
+        mImgRect.set(img)
+        mWidgetRect.set(widget)
+        mScale = scale
+        mScaleType = scaleType
+        mDegrees = degrees
+        mBaseRect.set(base)
+        mScreenCenter.set(screenCenter)
+    }
+
+}

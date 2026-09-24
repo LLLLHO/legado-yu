@@ -1,1 +1,173 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5jb25maWcKCmltcG9ydCBhbmRyb2lkLmFwcC5BY3Rpdml0eQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudmlldy5NZW51CmltcG9ydCBhbmRyb2lkLnZpZXcuTWVudUl0ZW0KaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5FZGl0VGV4dAppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkucmVzdWx0LmNvbnRyYWN0LkFjdGl2aXR5UmVzdWx0Q29udHJhY3RzCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUubGlmZWN5Y2xlU2NvcGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VBY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5FdmVudEJ1cwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUmVhZE1lbnVDdXN0b21CdXR0b24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuQWN0aXZpdHlQYXJhZ3JhcGhSdWxlRWRpdEJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuY29kZS5Db2RlRWRpdEFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb2RlLmFkZEpzUGF0dGVybgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uT2JqZWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldENsaXBUZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnBvc3RFdmVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zZW5kVG9DbGlwCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNob3dIZWxwCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAoKY2xhc3MgUmVhZE1lbnVDdXN0b21CdXR0b25FZGl0QWN0aXZpdHkgOiBCYXNlQWN0aXZpdHk8QWN0aXZpdHlQYXJhZ3JhcGhSdWxlRWRpdEJpbmRpbmc+KCkgewoKICAgIG92ZXJyaWRlIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKEFjdGl2aXR5UGFyYWdyYXBoUnVsZUVkaXRCaW5kaW5nOjppbmZsYXRlKQogICAgcHJpdmF0ZSB2YXIgYnV0dG9uID0gUmVhZE1lbnVDdXN0b21CdXR0b24oKQogICAgcHJpdmF0ZSB2YXIgZm9jdXNlZEVkaXRUZXh0OiBFZGl0VGV4dD8gPSBudWxsCgogICAgcHJpdmF0ZSB2YWwgdGV4dEVkaXRMYXVuY2hlciA9IHJlZ2lzdGVyRm9yQWN0aXZpdHlSZXN1bHQoQWN0aXZpdHlSZXN1bHRDb250cmFjdHMuU3RhcnRBY3Rpdml0eUZvclJlc3VsdCgpKSB7IHJlc3VsdCAtPgogICAgICAgIGlmIChyZXN1bHQucmVzdWx0Q29kZSA9PSBBY3Rpdml0eS5SRVNVTFRfT0spIHsKICAgICAgICAgICAgdmFsIHZpZXcgPSBmb2N1c2VkRWRpdFRleHQgPzogcmV0dXJuQHJlZ2lzdGVyRm9yQWN0aXZpdHlSZXN1bHQKICAgICAgICAgICAgcmVzdWx0LmRhdGE/LmdldFN0cmluZ0V4dHJhKCJ0ZXh0Iik/LmxldCB7IHZpZXcuc2V0VGV4dChpdCkgfQogICAgICAgICAgICByZXN1bHQuZGF0YT8uZ2V0SW50RXh0cmEoImN1cnNvclBvc2l0aW9uIiwgLTEpCiAgICAgICAgICAgICAgICA/LnRha2VJZiB7IGl0IGluIDAuLnZpZXcudGV4dC5sZW5ndGggfQogICAgICAgICAgICAgICAgPy5sZXQgeyB2aWV3LnNldFNlbGVjdGlvbihpdCkgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25BY3Rpdml0eUNyZWF0ZWQoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgaW5pdFZpZXcoKQogICAgICAgIHZhbCBpZCA9IGludGVudC5nZXRMb25nRXh0cmEoImlkIiwgMEwpCiAgICAgICAgbGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgYnV0dG9uID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgICAgIGFwcERiLnJlYWRNZW51Q3VzdG9tQnV0dG9uRGFvLmdldChpZCkKICAgICAgICAgICAgfSA/OiBSZWFkTWVudUN1c3RvbUJ1dHRvbigpCiAgICAgICAgICAgIGJpbmRCdXR0b24oKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25Db21wYXRDcmVhdGVPcHRpb25zTWVudShtZW51OiBNZW51KTogQm9vbGVhbiB7CiAgICAgICAgbWVudUluZmxhdGVyLmluZmxhdGUoUi5tZW51LnBhcmFncmFwaF9ydWxlX2VkaXQsIG1lbnUpCiAgICAgICAgbWVudS5maW5kSXRlbShSLmlkLm1lbnVfZGVidWdfcnVsZSk/LmlzVmlzaWJsZSA9IGZhbHNlCiAgICAgICAgcmV0dXJuIHN1cGVyLm9uQ29tcGF0Q3JlYXRlT3B0aW9uc01lbnUobWVudSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25Db21wYXRPcHRpb25zSXRlbVNlbGVjdGVkKGl0ZW06IE1lbnVJdGVtKTogQm9vbGVhbiB7CiAgICAgICAgd2hlbiAoaXRlbS5pdGVtSWQpIHsKICAgICAgICAgICAgUi5pZC5tZW51X2Z1bGxzY3JlZW5fZWRpdCAtPiBvbkZ1bGxFZGl0Q2xpY2tlZCgpCiAgICAgICAgICAgIFIuaWQubWVudV9zYXZlIC0+IHNhdmUoKQogICAgICAgICAgICBSLmlkLm1lbnVfY29weV9ydWxlIC0+IHNlbmRUb0NsaXAoR1NPTi50b0pzb24oZ2V0QnV0dG9uKCkpKQogICAgICAgICAgICBSLmlkLm1lbnVfcGFzdGVfcnVsZSAtPiBwYXN0ZUJ1dHRvbigpCiAgICAgICAgICAgIFIuaWQubWVudV9oZWxwIC0+IHNob3dIZWxwKCJyZWFkTWVudUN1c3RvbUJ1dHRvbkhlbHAiKQogICAgICAgIH0KICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIHByaXZhdGUgZnVuIGluaXRWaWV3KCkgPSBiaW5kaW5nLnJ1biB7CiAgICAgICAgdGl0bGVCYXIudGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcucmVhZF9tZW51X2N1c3RvbV9idXR0b25fZWRpdCkKICAgICAgICB0aWxTY3JpcHQuaGludCA9IGdldFN0cmluZyhSLnN0cmluZy5yZWFkX21lbnVfYnV0dG9uX3NjcmlwdCkKICAgICAgICBsaXN0T2YoZXRMb2dpblVybCwgZXRMb2dpblVpLCBldFNjcmlwdCwgZXRKc0xpYikuZm9yRWFjaCB7IGNvZGVWaWV3IC0+CiAgICAgICAgICAgIGNvZGVWaWV3LmFkZEpzUGF0dGVybigpCiAgICAgICAgICAgIGNvZGVWaWV3LnNldE9uRm9jdXNDaGFuZ2VMaXN0ZW5lciB7IHYsIGhhc0ZvY3VzIC0+CiAgICAgICAgICAgICAgICBpZiAoaGFzRm9jdXMgJiYgdiBpcyBFZGl0VGV4dCkgZm9jdXNlZEVkaXRUZXh0ID0gdgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGV0TmFtZS5zZXRPbkZvY3VzQ2hhbmdlTGlzdGVuZXIgeyB2LCBoYXNGb2N1cyAtPgogICAgICAgICAgICBpZiAoaGFzRm9jdXMgJiYgdiBpcyBFZGl0VGV4dCkgZm9jdXNlZEVkaXRUZXh0ID0gdgogICAgICAgIH0KICAgICAgICBldFRpbWVvdXQuc2V0T25Gb2N1c0NoYW5nZUxpc3RlbmVyIHsgdiwgaGFzRm9jdXMgLT4KICAgICAgICAgICAgaWYgKGhhc0ZvY3VzICYmIHYgaXMgRWRpdFRleHQpIGZvY3VzZWRFZGl0VGV4dCA9IHYKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYmluZEJ1dHRvbigpID0gYmluZGluZy5ydW4gewogICAgICAgIGV0TmFtZS5zZXRUZXh0KGJ1dHRvbi5uYW1lKQogICAgICAgIGV0TG9naW5Vcmwuc2V0VGV4dChidXR0b24ubG9naW5VcmwpCiAgICAgICAgZXRMb2dpblVpLnNldFRleHQoYnV0dG9uLmxvZ2luVWkpCiAgICAgICAgY2JJc0VuYWJsZUNvb2tpZS5pc0NoZWNrZWQgPSBidXR0b24uZW5hYmxlZENvb2tpZUphcgogICAgICAgIGV0VGltZW91dC5zZXRUZXh0KGJ1dHRvbi52YWxpZFRpbWVvdXQoKS50b1N0cmluZygpKQogICAgICAgIGV0U2NyaXB0LnNldFRleHQoYnV0dG9uLnNjcmlwdCkKICAgICAgICBldEpzTGliLnNldFRleHQoYnV0dG9uLmpzTGliKQogICAgfQoKICAgIHByaXZhdGUgZnVuIG9uRnVsbEVkaXRDbGlja2VkKCkgewogICAgICAgIHZhbCB2aWV3ID0gKHdpbmRvdy5kZWNvclZpZXcuZmluZEZvY3VzKCkgYXM/IEVkaXRUZXh0KSA/OiBmb2N1c2VkRWRpdFRleHQKICAgICAgICBpZiAodmlldyA9PSBudWxsKSB7CiAgICAgICAgICAgIHRvYXN0T25VaShSLnN0cmluZy5wbGVhc2VfZm9jdXNfY3Vyc29yX29uX3RleHRib3gpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBmb2N1c2VkRWRpdFRleHQgPSB2aWV3CiAgICAgICAgdGV4dEVkaXRMYXVuY2hlci5sYXVuY2goSW50ZW50KHRoaXMsIENvZGVFZGl0QWN0aXZpdHk6OmNsYXNzLmphdmEpLmFwcGx5IHsKICAgICAgICAgICAgcHV0RXh0cmEoInRleHQiLCB2aWV3LnRleHQudG9TdHJpbmcoKSkKICAgICAgICAgICAgcHV0RXh0cmEoInRpdGxlIiwgaGludEZvcih2aWV3KSkKICAgICAgICAgICAgcHV0RXh0cmEoImN1cnNvclBvc2l0aW9uIiwgdmlldy5zZWxlY3Rpb25TdGFydCkKICAgICAgICB9KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGhpbnRGb3IodmlldzogVmlldyk6IFN0cmluZz8gPSB3aGVuICh2aWV3LmlkKSB7CiAgICAgICAgUi5pZC5ldF9uYW1lIC0+IGdldFN0cmluZyhSLnN0cmluZy5uYW1lKQogICAgICAgIFIuaWQuZXRfbG9naW5fdXJsIC0+IGdldFN0cmluZyhSLnN0cmluZy5sb2dpbl91cmwpCiAgICAgICAgUi5pZC5ldF9sb2dpbl91aSAtPiBnZXRTdHJpbmcoUi5zdHJpbmcubG9naW5fdWkpCiAgICAgICAgUi5pZC5ldF90aW1lb3V0IC0+IGdldFN0cmluZyhSLnN0cmluZy50aW1lb3V0X21pbGxpc2Vjb25kKQogICAgICAgIFIuaWQuZXRfc2NyaXB0IC0+IGdldFN0cmluZyhSLnN0cmluZy5yZWFkX21lbnVfYnV0dG9uX3NjcmlwdCkKICAgICAgICBSLmlkLmV0X2pzX2xpYiAtPiAianNMaWIiCiAgICAgICAgZWxzZSAtPiBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGFzdGVCdXR0b24oKSB7CiAgICAgICAgdmFsIHJhdyA9IGdldENsaXBUZXh0KCkKICAgICAgICB2YWwgaW1wb3J0ZWQgPSBHU09OLmZyb21Kc29uT2JqZWN0PFJlYWRNZW51Q3VzdG9tQnV0dG9uPihyYXcpLmdldE9yTnVsbCgpCiAgICAgICAgaWYgKGltcG9ydGVkID09IG51bGwpIHsKICAgICAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLndyb25nX2Zvcm1hdCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGJ1dHRvbiA9IGltcG9ydGVkLmNvcHkoaWQgPSBidXR0b24uaWQsIG9yZGVyID0gYnV0dG9uLm9yZGVyLCB1cGRhdGVUaW1lID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkpCiAgICAgICAgYmluZEJ1dHRvbigpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0QnV0dG9uKCk6IFJlYWRNZW51Q3VzdG9tQnV0dG9uID0gYmluZGluZy5ydW4gewogICAgICAgIGJ1dHRvbi5jb3B5KAogICAgICAgICAgICBuYW1lID0gZXROYW1lLnRleHQ/LnRvU3RyaW5nKCkub3JFbXB0eSgpLnRyaW0oKSwKICAgICAgICAgICAgbG9naW5VcmwgPSBldExvZ2luVXJsLnRleHQ/LnRvU3RyaW5nKCkub3JFbXB0eSgpLAogICAgICAgICAgICBsb2dpblVpID0gZXRMb2dpblVpLnRleHQ/LnRvU3RyaW5nKCkub3JFbXB0eSgpLAogICAgICAgICAgICBlbmFibGVkQ29va2llSmFyID0gY2JJc0VuYWJsZUNvb2tpZS5pc0NoZWNrZWQsCiAgICAgICAgICAgIHRpbWVvdXRNaWxsaXNlY29uZCA9IGV0VGltZW91dC50ZXh0Py50b1N0cmluZygpPy50b0xvbmdPck51bGwoKSA/OiAzMDAwTCwKICAgICAgICAgICAgc2NyaXB0ID0gZXRTY3JpcHQudGV4dD8udG9TdHJpbmcoKS5vckVtcHR5KCksCiAgICAgICAgICAgIGpzTGliID0gZXRKc0xpYi50ZXh0Py50b1N0cmluZygpLm9yRW1wdHkoKSwKICAgICAgICAgICAgdXBkYXRlVGltZSA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNhdmUoKSB7CiAgICAgICAgdmFsIGVkaXRlZCA9IGdldEJ1dHRvbigpCiAgICAgICAgaWYgKGVkaXRlZC5uYW1lLmlzQmxhbmsoKSB8fCBlZGl0ZWQuc2NyaXB0LmlzQmxhbmsoKSkgewogICAgICAgICAgICB0b2FzdE9uVWkoUi5zdHJpbmcucmVhZF9tZW51X2N1c3RvbV9idXR0b25fc2F2ZV9pbnZhbGlkKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgbGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgdmFsIGlkID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgICAgIGlmIChlZGl0ZWQuaWQgPT0gMEwpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgb3JkZXIgPSAoYXBwRGIucmVhZE1lbnVDdXN0b21CdXR0b25EYW8ubWF4T3JkZXIoKSA/OiAwKSArIDEKICAgICAgICAgICAgICAgICAgICBhcHBEYi5yZWFkTWVudUN1c3RvbUJ1dHRvbkRhby5pbnNlcnQoZWRpdGVkLmNvcHkob3JkZXIgPSBvcmRlcikpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGFwcERiLnJlYWRNZW51Q3VzdG9tQnV0dG9uRGFvLnVwZGF0ZShlZGl0ZWQpCiAgICAgICAgICAgICAgICAgICAgZWRpdGVkLmlkCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLlJFQURfTUVOVV9CVVRUT05fQ0hBTkdFRCwgdHJ1ZSkKICAgICAgICAgICAgc2V0UmVzdWx0KEFjdGl2aXR5LlJFU1VMVF9PSywgSW50ZW50KCkucHV0RXh0cmEoImlkIiwgaWQpKQogICAgICAgICAgICBmaW5pc2goKQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.ui.book.read.config
+
+import android.app.Activity
+import android.content.Intent
+import android.os.Bundle
+import android.view.Menu
+import android.view.MenuItem
+import android.view.View
+import android.widget.EditText
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.BaseActivity
+import io.legado.app.constant.EventBus
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.ReadMenuCustomButton
+import io.legado.app.databinding.ActivityParagraphRuleEditBinding
+import io.legado.app.ui.code.CodeEditActivity
+import io.legado.app.ui.widget.code.addJsPattern
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.getClipText
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.sendToClip
+import io.legado.app.utils.showHelp
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+class ReadMenuCustomButtonEditActivity : BaseActivity<ActivityParagraphRuleEditBinding>() {
+
+    override val binding by viewBinding(ActivityParagraphRuleEditBinding::inflate)
+    private var button = ReadMenuCustomButton()
+    private var focusedEditText: EditText? = null
+
+    private val textEditLauncher = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+        if (result.resultCode == Activity.RESULT_OK) {
+            val view = focusedEditText ?: return@registerForActivityResult
+            result.data?.getStringExtra("text")?.let { view.setText(it) }
+            result.data?.getIntExtra("cursorPosition", -1)
+                ?.takeIf { it in 0..view.text.length }
+                ?.let { view.setSelection(it) }
+        }
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        initView()
+        val id = intent.getLongExtra("id", 0L)
+        lifecycleScope.launch {
+            button = withContext(Dispatchers.IO) {
+                appDb.readMenuCustomButtonDao.get(id)
+            } ?: ReadMenuCustomButton()
+            bindButton()
+        }
+    }
+
+    override fun onCompatCreateOptionsMenu(menu: Menu): Boolean {
+        menuInflater.inflate(R.menu.paragraph_rule_edit, menu)
+        menu.findItem(R.id.menu_debug_rule)?.isVisible = false
+        return super.onCompatCreateOptionsMenu(menu)
+    }
+
+    override fun onCompatOptionsItemSelected(item: MenuItem): Boolean {
+        when (item.itemId) {
+            R.id.menu_fullscreen_edit -> onFullEditClicked()
+            R.id.menu_save -> save()
+            R.id.menu_copy_rule -> sendToClip(GSON.toJson(getButton()))
+            R.id.menu_paste_rule -> pasteButton()
+            R.id.menu_help -> showHelp("readMenuCustomButtonHelp")
+        }
+        return true
+    }
+
+    private fun initView() = binding.run {
+        titleBar.title = getString(R.string.read_menu_custom_button_edit)
+        tilScript.hint = getString(R.string.read_menu_button_script)
+        listOf(etLoginUrl, etLoginUi, etScript, etJsLib).forEach { codeView ->
+            codeView.addJsPattern()
+            codeView.setOnFocusChangeListener { v, hasFocus ->
+                if (hasFocus && v is EditText) focusedEditText = v
+            }
+        }
+        etName.setOnFocusChangeListener { v, hasFocus ->
+            if (hasFocus && v is EditText) focusedEditText = v
+        }
+        etTimeout.setOnFocusChangeListener { v, hasFocus ->
+            if (hasFocus && v is EditText) focusedEditText = v
+        }
+    }
+
+    private fun bindButton() = binding.run {
+        etName.setText(button.name)
+        etLoginUrl.setText(button.loginUrl)
+        etLoginUi.setText(button.loginUi)
+        cbIsEnableCookie.isChecked = button.enabledCookieJar
+        etTimeout.setText(button.validTimeout().toString())
+        etScript.setText(button.script)
+        etJsLib.setText(button.jsLib)
+    }
+
+    private fun onFullEditClicked() {
+        val view = (window.decorView.findFocus() as? EditText) ?: focusedEditText
+        if (view == null) {
+            toastOnUi(R.string.please_focus_cursor_on_textbox)
+            return
+        }
+        focusedEditText = view
+        textEditLauncher.launch(Intent(this, CodeEditActivity::class.java).apply {
+            putExtra("text", view.text.toString())
+            putExtra("title", hintFor(view))
+            putExtra("cursorPosition", view.selectionStart)
+        })
+    }
+
+    private fun hintFor(view: View): String? = when (view.id) {
+        R.id.et_name -> getString(R.string.name)
+        R.id.et_login_url -> getString(R.string.login_url)
+        R.id.et_login_ui -> getString(R.string.login_ui)
+        R.id.et_timeout -> getString(R.string.timeout_millisecond)
+        R.id.et_script -> getString(R.string.read_menu_button_script)
+        R.id.et_js_lib -> "jsLib"
+        else -> null
+    }
+
+    private fun pasteButton() {
+        val raw = getClipText()
+        val imported = GSON.fromJsonObject<ReadMenuCustomButton>(raw).getOrNull()
+        if (imported == null) {
+            toastOnUi(R.string.wrong_format)
+            return
+        }
+        button = imported.copy(id = button.id, order = button.order, updateTime = System.currentTimeMillis())
+        bindButton()
+    }
+
+    private fun getButton(): ReadMenuCustomButton = binding.run {
+        button.copy(
+            name = etName.text?.toString().orEmpty().trim(),
+            loginUrl = etLoginUrl.text?.toString().orEmpty(),
+            loginUi = etLoginUi.text?.toString().orEmpty(),
+            enabledCookieJar = cbIsEnableCookie.isChecked,
+            timeoutMillisecond = etTimeout.text?.toString()?.toLongOrNull() ?: 3000L,
+            script = etScript.text?.toString().orEmpty(),
+            jsLib = etJsLib.text?.toString().orEmpty(),
+            updateTime = System.currentTimeMillis()
+        )
+    }
+
+    private fun save() {
+        val edited = getButton()
+        if (edited.name.isBlank() || edited.script.isBlank()) {
+            toastOnUi(R.string.read_menu_custom_button_save_invalid)
+            return
+        }
+        lifecycleScope.launch {
+            val id = withContext(Dispatchers.IO) {
+                if (edited.id == 0L) {
+                    val order = (appDb.readMenuCustomButtonDao.maxOrder() ?: 0) + 1
+                    appDb.readMenuCustomButtonDao.insert(edited.copy(order = order))
+                } else {
+                    appDb.readMenuCustomButtonDao.update(edited)
+                    edited.id
+                }
+            }
+            postEvent(EventBus.READ_MENU_BUTTON_CHANGED, true)
+            setResult(Activity.RESULT_OK, Intent().putExtra("id", id))
+            finish()
+        }
+    }
+
+}

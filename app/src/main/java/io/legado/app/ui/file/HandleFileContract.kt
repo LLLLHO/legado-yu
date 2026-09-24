@@ -1,1 +1,91 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmZpbGUKCmltcG9ydCBhbmRyb2lkLmFwcC5BY3Rpdml0eS5SRVNVTFRfT0sKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3VsdC5jb250cmFjdC5BY3Rpdml0eVJlc3VsdENvbnRyYWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuSW50ZW50RGF0YQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuZGlhbG9ncy5TZWxlY3RJdGVtCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLlJlYWxQYXRoVXRpbAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5leHRlcm5hbEZpbGVzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnB1dEpzb24KaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAoKQFN1cHByZXNzKCJ1bnVzZWQiKQpjbGFzcyBIYW5kbGVGaWxlQ29udHJhY3QgOgogICAgQWN0aXZpdHlSZXN1bHRDb250cmFjdDwoSGFuZGxlRmlsZUNvbnRyYWN0LkhhbmRsZUZpbGVQYXJhbS4oKSAtPiBVbml0KT8sIEhhbmRsZUZpbGVDb250cmFjdC5SZXN1bHQ+KCkgewoKICAgIHByaXZhdGUgdmFyIHJlcXVlc3RDb2RlOiBJbnQgPSAwCgogICAgb3ZlcnJpZGUgZnVuIGNyZWF0ZUludGVudChjb250ZXh0OiBDb250ZXh0LCBpbnB1dDogKEhhbmRsZUZpbGVQYXJhbS4oKSAtPiBVbml0KT8pOiBJbnRlbnQgewogICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoY29udGV4dCwgSGFuZGxlRmlsZUFjdGl2aXR5OjpjbGFzcy5qYXZhKQogICAgICAgIHZhbCBoYW5kbGVGaWxlUGFyYW0gPSBIYW5kbGVGaWxlUGFyYW0oKQogICAgICAgIGlucHV0Py5sZXQgewogICAgICAgICAgICBoYW5kbGVGaWxlUGFyYW0uYXBwbHkoaW5wdXQpCiAgICAgICAgfQogICAgICAgIGlmIChoYW5kbGVGaWxlUGFyYW0ubW9kZSA9PSBJTUFHRSkgewogICAgICAgICAgICBoYW5kbGVGaWxlUGFyYW0uYWxsb3dFeHRlbnNpb25zID0gYXJyYXlPZigianBnIiwgInBuZyIsICJibXAiLCAid2VicCIpCiAgICAgICAgfQogICAgICAgIGhhbmRsZUZpbGVQYXJhbS5sZXQgewogICAgICAgICAgICByZXF1ZXN0Q29kZSA9IGl0LnJlcXVlc3RDb2RlCiAgICAgICAgICAgIGludGVudC5wdXRFeHRyYSgibW9kZSIsIGl0Lm1vZGUpCiAgICAgICAgICAgIGludGVudC5wdXRFeHRyYSgidGl0bGUiLCBpdC50aXRsZSkKICAgICAgICAgICAgaW50ZW50LnB1dEV4dHJhKCJhbGxvd0V4dGVuc2lvbnMiLCBpdC5hbGxvd0V4dGVuc2lvbnMpCiAgICAgICAgICAgIGludGVudC5wdXRKc29uKCJvdGhlckFjdGlvbnMiLCBpdC5vdGhlckFjdGlvbnMpCiAgICAgICAgICAgIGl0LmZpbGVEYXRhPy5sZXQgeyBmaWxlRGF0YSAtPgogICAgICAgICAgICAgICAgaW50ZW50LnB1dEV4dHJhKCJmaWxlTmFtZSIsIGZpbGVEYXRhLm5hbWUpCiAgICAgICAgICAgICAgICBpbnRlbnQucHV0RXh0cmEoImZpbGVLZXkiLCBJbnRlbnREYXRhLnB1dChmaWxlRGF0YS5kYXRhKSkKICAgICAgICAgICAgICAgIGludGVudC5wdXRFeHRyYSgiY29udGVudFR5cGUiLCBmaWxlRGF0YS50eXBlKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGludGVudC5wdXRFeHRyYSgidmFsdWUiLCBpdC52YWx1ZSkKICAgICAgICAgICAgaW50ZW50LnB1dEV4dHJhKCJzaG93VXBsb2FkVXJsIiwgaXQuc2hvd1VwbG9hZFVybCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGludGVudAogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBwYXJzZVJlc3VsdChyZXN1bHRDb2RlOiBJbnQsIGludGVudDogSW50ZW50Pyk6IFJlc3VsdCB7CiAgICAgICAgdmFsIHVyaSA9IGlmIChyZXN1bHRDb2RlICE9IFJFU1VMVF9PSyB8fCBpbnRlbnQ/LmRhdGEgPT0gbnVsbCB8fAogICAgICAgICAgICBSZWFsUGF0aFV0aWwuZ2V0VHJlZVBhdGgoaW50ZW50LmRhdGEhISkKICAgICAgICAgICAgICAgID8uc3RhcnRzV2l0aChhcHBDdHguZXh0ZXJuYWxGaWxlcy5wYXJlbnQhISkgPT0gdHJ1ZQogICAgICAgICkgewogICAgICAgICAgICBudWxsCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgaW50ZW50LmRhdGEKICAgICAgICB9CiAgICAgICAgcmV0dXJuIFJlc3VsdCh1cmksIHJlcXVlc3RDb2RlLCBpbnRlbnQ/LmdldFN0cmluZ0V4dHJhKCJ2YWx1ZSIpKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBESVIgPSAwCiAgICAgICAgY29uc3QgdmFsIEZJTEUgPSAxCiAgICAgICAgY29uc3QgdmFsIERJUl9TWVMgPSAyCiAgICAgICAgY29uc3QgdmFsIEVYUE9SVCA9IDMKICAgICAgICBjb25zdCB2YWwgSU1BR0UgPSA0CiAgICB9CgogICAgQFN1cHByZXNzKCJBcnJheUluRGF0YUNsYXNzIikKICAgIGRhdGEgY2xhc3MgSGFuZGxlRmlsZVBhcmFtKAogICAgICAgIHZhciBtb2RlOiBJbnQgPSBESVIsCiAgICAgICAgdmFyIHRpdGxlOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICB2YXIgYWxsb3dFeHRlbnNpb25zOiBBcnJheTxTdHJpbmc+ID0gYXJyYXlPZigpLAogICAgICAgIHZhciBvdGhlckFjdGlvbnM6IEFycmF5TGlzdDxTZWxlY3RJdGVtPEludD4+PyA9IG51bGwsCiAgICAgICAgdmFyIGZpbGVEYXRhOiBGaWxlRGF0YT8gPSBudWxsLAogICAgICAgIHZhciByZXF1ZXN0Q29kZTogSW50ID0gMCwKICAgICAgICB2YXIgdmFsdWU6IFN0cmluZz8gPSBudWxsLAogICAgICAgIHZhciBzaG93VXBsb2FkVXJsOiBCb29sZWFuID0gdHJ1ZQogICAgKQoKICAgIGRhdGEgY2xhc3MgUmVzdWx0KAogICAgICAgIHZhbCB1cmk6IFVyaT8sCiAgICAgICAgdmFsIHJlcXVlc3RDb2RlOiBJbnQsCiAgICAgICAgdmFsIHZhbHVlOiBTdHJpbmc/CiAgICApCgogICAgZGF0YSBjbGFzcyBGaWxlRGF0YSgKICAgICAgICB2YWwgbmFtZTogU3RyaW5nLAogICAgICAgIHZhbCBkYXRhOiBBbnksCiAgICAgICAgdmFsIHR5cGU6IFN0cmluZwogICAgKQoKfQo=
+package io.legado.app.ui.file
+
+import android.app.Activity.RESULT_OK
+import android.content.Context
+import android.content.Intent
+import android.net.Uri
+import androidx.activity.result.contract.ActivityResultContract
+import io.legado.app.help.IntentData
+import io.legado.app.lib.dialogs.SelectItem
+import io.legado.app.utils.RealPathUtil
+import io.legado.app.utils.externalFiles
+import io.legado.app.utils.putJson
+import splitties.init.appCtx
+
+@Suppress("unused")
+class HandleFileContract :
+    ActivityResultContract<(HandleFileContract.HandleFileParam.() -> Unit)?, HandleFileContract.Result>() {
+
+    private var requestCode: Int = 0
+
+    override fun createIntent(context: Context, input: (HandleFileParam.() -> Unit)?): Intent {
+        val intent = Intent(context, HandleFileActivity::class.java)
+        val handleFileParam = HandleFileParam()
+        input?.let {
+            handleFileParam.apply(input)
+        }
+        if (handleFileParam.mode == IMAGE) {
+            handleFileParam.allowExtensions = arrayOf("jpg", "png", "bmp", "webp")
+        }
+        handleFileParam.let {
+            requestCode = it.requestCode
+            intent.putExtra("mode", it.mode)
+            intent.putExtra("title", it.title)
+            intent.putExtra("allowExtensions", it.allowExtensions)
+            intent.putJson("otherActions", it.otherActions)
+            it.fileData?.let { fileData ->
+                intent.putExtra("fileName", fileData.name)
+                intent.putExtra("fileKey", IntentData.put(fileData.data))
+                intent.putExtra("contentType", fileData.type)
+            }
+            intent.putExtra("value", it.value)
+            intent.putExtra("showUploadUrl", it.showUploadUrl)
+        }
+        return intent
+    }
+
+    override fun parseResult(resultCode: Int, intent: Intent?): Result {
+        val uri = if (resultCode != RESULT_OK || intent?.data == null ||
+            RealPathUtil.getTreePath(intent.data!!)
+                ?.startsWith(appCtx.externalFiles.parent!!) == true
+        ) {
+            null
+        } else {
+            intent.data
+        }
+        return Result(uri, requestCode, intent?.getStringExtra("value"))
+    }
+
+    companion object {
+        const val DIR = 0
+        const val FILE = 1
+        const val DIR_SYS = 2
+        const val EXPORT = 3
+        const val IMAGE = 4
+    }
+
+    @Suppress("ArrayInDataClass")
+    data class HandleFileParam(
+        var mode: Int = DIR,
+        var title: String? = null,
+        var allowExtensions: Array<String> = arrayOf(),
+        var otherActions: ArrayList<SelectItem<Int>>? = null,
+        var fileData: FileData? = null,
+        var requestCode: Int = 0,
+        var value: String? = null,
+        var showUploadUrl: Boolean = true
+    )
+
+    data class Result(
+        val uri: Uri?,
+        val requestCode: Int,
+        val value: String?
+    )
+
+    data class FileData(
+        val name: String,
+        val data: Any,
+        val type: String
+    )
+
+}

@@ -1,1 +1,66 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFib3V0CgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudGV4dC5TcGFubmFibGUKaW1wb3J0IGFuZHJvaWQudGV4dC5TcGFubmFibGVTdHJpbmcKaW1wb3J0IGFuZHJvaWQudGV4dC5zdHlsZS5Gb3JlZ3JvdW5kQ29sb3JTcGFuCmltcG9ydCBhbmRyb2lkLnZpZXcuTWVudQppbXBvcnQgYW5kcm9pZC52aWV3Lk1lbnVJdGVtCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuQWN0aXZpdHlBYm91dEJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLlVpQ29ybmVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hY2NlbnRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudGhlbWVDYXJkQ29sb3JPckRlZmF1bHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMub3BlblVybAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zaGFyZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCgoKY2xhc3MgQWJvdXRBY3Rpdml0eSA6IEJhc2VBY3Rpdml0eTxBY3Rpdml0eUFib3V0QmluZGluZz4oKSB7CgogICAgb3ZlcnJpZGUgdmFsIGJpbmRpbmcgYnkgdmlld0JpbmRpbmcoQWN0aXZpdHlBYm91dEJpbmRpbmc6OmluZmxhdGUpCgogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlDcmVhdGVkKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIGJpbmRpbmcubGxBYm91dC5iYWNrZ3JvdW5kID0gVWlDb3JuZXIub3BhcXVlUm91bmRlZCgKICAgICAgICAgICAgdGhlbWVDYXJkQ29sb3JPckRlZmF1bHQoKSwKICAgICAgICAgICAgVWlDb3JuZXIucGFuZWxSYWRpdXModGhpcykKICAgICAgICApCiAgICAgICAgdmFsIGZUYWcgPSAiYWJvdXRGcmFnbWVudCIKICAgICAgICB2YXIgYWJvdXRGcmFnbWVudCA9IHN1cHBvcnRGcmFnbWVudE1hbmFnZXIuZmluZEZyYWdtZW50QnlUYWcoZlRhZykKICAgICAgICBpZiAoYWJvdXRGcmFnbWVudCA9PSBudWxsKSBhYm91dEZyYWdtZW50ID0gQWJvdXRGcmFnbWVudCgpCiAgICAgICAgc3VwcG9ydEZyYWdtZW50TWFuYWdlci5iZWdpblRyYW5zYWN0aW9uKCkKICAgICAgICAgICAgLnJlcGxhY2UoUi5pZC5mbF9mcmFnbWVudCwgYWJvdXRGcmFnbWVudCwgZlRhZykKICAgICAgICAgICAgLmNvbW1pdCgpCiAgICAgICAgYmluZGluZy50dkFwcFN1bW1hcnkucG9zdCB7CiAgICAgICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICB2YWwgc3BhbiA9IEZvcmVncm91bmRDb2xvclNwYW4oYWNjZW50Q29sb3IpCiAgICAgICAgICAgICAgICB2YWwgc3Bhbm5hYmxlU3RyaW5nID0gU3Bhbm5hYmxlU3RyaW5nKGJpbmRpbmcudHZBcHBTdW1tYXJ5LnRleHQpCiAgICAgICAgICAgICAgICB2YWwgZ3poID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmxlZ2Fkb19nemgpCiAgICAgICAgICAgICAgICB2YWwgc3RhcnQgPSBzcGFubmFibGVTdHJpbmcuaW5kZXhPZihnemgpCiAgICAgICAgICAgICAgICBzcGFubmFibGVTdHJpbmcuc2V0U3BhbigKICAgICAgICAgICAgICAgICAgICBzcGFuLCBzdGFydCwgc3RhcnQgKyBnemgubGVuZ3RoLAogICAgICAgICAgICAgICAgICAgIFNwYW5uYWJsZS5TUEFOX0VYQ0xVU0lWRV9FWENMVVNJVkUKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGJpbmRpbmcudHZBcHBTdW1tYXJ5LnRleHQgPSBzcGFubmFibGVTdHJpbmcKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25Db21wYXRDcmVhdGVPcHRpb25zTWVudShtZW51OiBNZW51KTogQm9vbGVhbiB7CiAgICAgICAgbWVudUluZmxhdGVyLmluZmxhdGUoUi5tZW51LmFib3V0LCBtZW51KQogICAgICAgIHJldHVybiBzdXBlci5vbkNvbXBhdENyZWF0ZU9wdGlvbnNNZW51KG1lbnUpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ29tcGF0T3B0aW9uc0l0ZW1TZWxlY3RlZChpdGVtOiBNZW51SXRlbSk6IEJvb2xlYW4gewogICAgICAgIHdoZW4gKGl0ZW0uaXRlbUlkKSB7CiAgICAgICAgICAgIFIuaWQubWVudV9zY29yaW5nIC0+IG9wZW5VcmwoIm1hcmtldDovL2RldGFpbHM/aWQ9JHBhY2thZ2VOYW1lIikKICAgICAgICAgICAgUi5pZC5tZW51X3NoYXJlX2l0IC0+IHNoYXJlKAogICAgICAgICAgICAgICAgZ2V0U3RyaW5nKFIuc3RyaW5nLmFwcF9zaGFyZV9kZXNjcmlwdGlvbl9zaWdtYSksCiAgICAgICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuYXBwX25hbWUpCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHN1cGVyLm9uQ29tcGF0T3B0aW9uc0l0ZW1TZWxlY3RlZChpdGVtKQogICAgfQoKfQo=
+package io.legado.app.ui.about
+
+import android.os.Bundle
+import android.text.Spannable
+import android.text.SpannableString
+import android.text.style.ForegroundColorSpan
+import android.view.Menu
+import android.view.MenuItem
+import io.legado.app.R
+import io.legado.app.base.BaseActivity
+import io.legado.app.databinding.ActivityAboutBinding
+import io.legado.app.lib.theme.UiCorner
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.themeCardColorOrDefault
+import io.legado.app.utils.openUrl
+import io.legado.app.utils.share
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+
+class AboutActivity : BaseActivity<ActivityAboutBinding>() {
+
+    override val binding by viewBinding(ActivityAboutBinding::inflate)
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        binding.llAbout.background = UiCorner.opaqueRounded(
+            themeCardColorOrDefault(),
+            UiCorner.panelRadius(this)
+        )
+        val fTag = "aboutFragment"
+        var aboutFragment = supportFragmentManager.findFragmentByTag(fTag)
+        if (aboutFragment == null) aboutFragment = AboutFragment()
+        supportFragmentManager.beginTransaction()
+            .replace(R.id.fl_fragment, aboutFragment, fTag)
+            .commit()
+        binding.tvAppSummary.post {
+            kotlin.runCatching {
+                val span = ForegroundColorSpan(accentColor)
+                val spannableString = SpannableString(binding.tvAppSummary.text)
+                val gzh = getString(R.string.legado_gzh)
+                val start = spannableString.indexOf(gzh)
+                spannableString.setSpan(
+                    span, start, start + gzh.length,
+                    Spannable.SPAN_EXCLUSIVE_EXCLUSIVE
+                )
+                binding.tvAppSummary.text = spannableString
+            }
+        }
+    }
+
+    override fun onCompatCreateOptionsMenu(menu: Menu): Boolean {
+        menuInflater.inflate(R.menu.about, menu)
+        return super.onCompatCreateOptionsMenu(menu)
+    }
+
+    override fun onCompatOptionsItemSelected(item: MenuItem): Boolean {
+        when (item.itemId) {
+            R.id.menu_scoring -> openUrl("market://details?id=$packageName")
+            R.id.menu_share_it -> share(
+                getString(R.string.app_share_description_sigma),
+                getString(R.string.app_name)
+            )
+        }
+        return super.onCompatOptionsItemSelected(item)
+    }
+
+}

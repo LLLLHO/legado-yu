@@ -1,1 +1,235 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5BaU1lbW9yeUZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQWlNZW1vcnlJdGVtCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLm1haW4uYWkuQWlDaGF0TWVzc2FnZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5NRDVVdGlscwppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdAoKZGF0YSBjbGFzcyBBaU1lbW9yeUNvbnRleHQoCiAgICB2YWwgc2NvcGU6IFN0cmluZyA9IEFpTWVtb3J5SXRlbS5TQ09QRV9HTE9CQUwsCiAgICB2YWwgYm9va0tleTogU3RyaW5nID0gIiIsCiAgICB2YWwgc2Vzc2lvbklkOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjb21wYW5pb25JZDogU3RyaW5nID0gIiIsCiAgICB2YWwgdGl0bGU6IFN0cmluZyA9ICIiCikKCmRhdGEgY2xhc3MgQWlSZXRyaWV2ZWRNZW1vcnkoCiAgICB2YWwgaXRlbXM6IExpc3Q8QWlNZW1vcnlJdGVtPiA9IGVtcHR5TGlzdCgpLAogICAgdmFsIGZyYWdtZW50czogTGlzdDxBaU1lbW9yeUZyYWdtZW50PiA9IGVtcHR5TGlzdCgpCikgewogICAgdmFsIGlzTm90RW1wdHk6IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IGl0ZW1zLmlzTm90RW1wdHkoKSB8fCBmcmFnbWVudHMuaXNOb3RFbXB0eSgpCgogICAgZnVuIHRvU3lzdGVtUHJvbXB0KG1heENoYXJzOiBJbnQgPSAyXzgwMCk6IFN0cmluZyB7CiAgICAgICAgaWYgKCFpc05vdEVtcHR5KSByZXR1cm4gIiIKICAgICAgICB2YWwgYnVpbGRlciA9IFN0cmluZ0J1aWxkZXIoIlJlbGV2YW50IGxvbmctdGVybSBtZW1vcmllczpcbiIpCiAgICAgICAgaXRlbXMuZm9yRWFjaCB7IGl0ZW0gLT4KICAgICAgICAgICAgdmFsIGxpbmUgPSBidWlsZFN0cmluZyB7CiAgICAgICAgICAgICAgICBhcHBlbmQoIi0gIikKICAgICAgICAgICAgICAgIGlmIChpdGVtLnN1YmplY3QuaXNOb3RCbGFuaygpKSBhcHBlbmQoaXRlbS5zdWJqZWN0KS5hcHBlbmQoIjogIikKICAgICAgICAgICAgICAgIGFwcGVuZChpdGVtLmNvbnRlbnQuaWZCbGFuayB7CiAgICAgICAgICAgICAgICAgICAgbGlzdE9mKGl0ZW0uc3ViamVjdCwgaXRlbS5wcmVkaWNhdGUsIGl0ZW0ub2JqZWN0VmFsdWUpCiAgICAgICAgICAgICAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICAgICAgICAgICAgICAuam9pblRvU3RyaW5nKCIgIikKICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgIH0udHJpbSgpCiAgICAgICAgICAgIGlmIChsaW5lLmxlbmd0aCA+IDIgJiYgYnVpbGRlci5sZW5ndGggKyBsaW5lLmxlbmd0aCA8IG1heENoYXJzKSB7CiAgICAgICAgICAgICAgICBidWlsZGVyLmFwcGVuZChsaW5lLnRha2UoMzYwKSkuYXBwZW5kKCdcbicpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgZnJhZ21lbnRzLmZvckVhY2ggeyBmcmFnbWVudCAtPgogICAgICAgICAgICB2YWwgbGluZSA9ICItICR7ZnJhZ21lbnQudGl0bGUuaWZCbGFuayB7IGZyYWdtZW50LnNvdXJjZVR5cGUgfX06ICR7ZnJhZ21lbnQuY29udGVudC5yZXBsYWNlKFJlZ2V4KCJcXHMrIiksICIgIikudHJpbSgpfSIKICAgICAgICAgICAgaWYgKGJ1aWxkZXIubGVuZ3RoICsgbGluZS5sZW5ndGggPCBtYXhDaGFycykgewogICAgICAgICAgICAgICAgYnVpbGRlci5hcHBlbmQobGluZS50YWtlKDUyMCkpLmFwcGVuZCgnXG4nKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBidWlsZGVyLnRvU3RyaW5nKCkudHJpbSgpCiAgICB9Cn0KCm9iamVjdCBBaU1lbW9yeVN0b3JlIHsKCiAgICBmdW4gYm9va0tleShib29rTmFtZTogU3RyaW5nLCBhdXRob3I6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGxpc3RPZihib29rTmFtZS50cmltKCksIGF1dGhvci50cmltKCkpCiAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICAuam9pblRvU3RyaW5nKCI6OiIpCiAgICB9CgogICAgZnVuIHVwc2VydEl0ZW0oaXRlbTogQWlNZW1vcnlJdGVtKSB7CiAgICAgICAgdmFsIHNhdmluZyA9IGl0ZW0ud2l0aEZpbmdlcnByaW50KCkKICAgICAgICBhcHBEYi5haU1lbW9yeURhby51cHNlcnRJdGVtKHNhdmluZykKICAgICAgICBhcHBEYi5haU1lbW9yeURhby5kZWxldGVJdGVtRnRzKHNhdmluZy5tZW1vcnlJZCkKICAgICAgICBhcHBEYi5haU1lbW9yeURhby51cHNlcnRJdGVtRnRzKAogICAgICAgICAgICBtZW1vcnlJZCA9IHNhdmluZy5tZW1vcnlJZCwKICAgICAgICAgICAgc3ViamVjdCA9IHNhdmluZy5zdWJqZWN0LAogICAgICAgICAgICBwcmVkaWNhdGUgPSBzYXZpbmcucHJlZGljYXRlLAogICAgICAgICAgICBvYmplY3RWYWx1ZSA9IHNhdmluZy5vYmplY3RWYWx1ZSwKICAgICAgICAgICAgY29udGVudCA9IHNhdmluZy5jb250ZW50CiAgICAgICAgKQogICAgfQoKICAgIGZ1biB1cHNlcnRGcmFnbWVudChmcmFnbWVudDogQWlNZW1vcnlGcmFnbWVudCkgewogICAgICAgIHZhbCBzYXZpbmcgPSBmcmFnbWVudC53aXRoQ29udGVudEhhc2goKQogICAgICAgIGFwcERiLmFpTWVtb3J5RGFvLnVwc2VydEZyYWdtZW50KHNhdmluZykKICAgICAgICBhcHBEYi5haU1lbW9yeURhby5kZWxldGVGcmFnbWVudEZ0cyhzYXZpbmcuZnJhZ21lbnRJZCkKICAgICAgICBhcHBEYi5haU1lbW9yeURhby51cHNlcnRGcmFnbWVudEZ0cygKICAgICAgICAgICAgZnJhZ21lbnRJZCA9IHNhdmluZy5mcmFnbWVudElkLAogICAgICAgICAgICB0aXRsZSA9IHNhdmluZy50aXRsZSwKICAgICAgICAgICAgY29udGVudCA9IHNhdmluZy5jb250ZW50LAogICAgICAgICAgICBjaGFwdGVyVGl0bGUgPSBzYXZpbmcuY2hhcHRlclRpdGxlCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIEFpTWVtb3J5SXRlbS53aXRoRmluZ2VycHJpbnQoKTogQWlNZW1vcnlJdGVtIHsKICAgICAgICBpZiAoZmluZ2VycHJpbnQuaXNOb3RCbGFuaygpKSByZXR1cm4gdGhpcwogICAgICAgIHZhbCByYXcgPSBsaXN0T2Yoc2NvcGUsIGJvb2tLZXksIHNlc3Npb25JZCwgdHlwZSwgc3ViamVjdCwgcHJlZGljYXRlLCBvYmplY3RWYWx1ZSwgY29udGVudCkKICAgICAgICAgICAgLmpvaW5Ub1N0cmluZygifCIpCiAgICAgICAgcmV0dXJuIGNvcHkoZmluZ2VycHJpbnQgPSBNRDVVdGlscy5tZDVFbmNvZGUocmF3KSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBBaU1lbW9yeUZyYWdtZW50LndpdGhDb250ZW50SGFzaCgpOiBBaU1lbW9yeUZyYWdtZW50IHsKICAgICAgICBpZiAoY29udGVudEhhc2guaXNOb3RCbGFuaygpKSByZXR1cm4gdGhpcwogICAgICAgIHZhbCByYXcgPSBsaXN0T2Yoc2NvcGUsIGJvb2tLZXksIHNlc3Npb25JZCwgc291cmNlVHlwZSwgdGl0bGUsIGNvbnRlbnQsIGNoYXB0ZXJJbmRleC50b1N0cmluZygpKQogICAgICAgICAgICAuam9pblRvU3RyaW5nKCJ8IikKICAgICAgICByZXR1cm4gY29weShjb250ZW50SGFzaCA9IE1ENVV0aWxzLm1kNUVuY29kZShyYXcpKQogICAgfQp9CgpvYmplY3QgQWlNZW1vcnlSZXRyaWV2ZXIgewoKICAgIGZ1biByZXRyaWV2ZSgKICAgICAgICBjb250ZXh0OiBBaU1lbW9yeUNvbnRleHQ/LAogICAgICAgIG1lc3NhZ2VzOiBMaXN0PEFpQ2hhdE1lc3NhZ2U+LAogICAgICAgIGxpbWl0OiBJbnQgPSA4CiAgICApOiBBaVJldHJpZXZlZE1lbW9yeSB7CiAgICAgICAgaWYgKGNvbnRleHQgPT0gbnVsbCkgcmV0dXJuIEFpUmV0cmlldmVkTWVtb3J5KCkKICAgICAgICB2YWwgcXVlcnlUZXh0ID0gbWVzc2FnZXMKICAgICAgICAgICAgLnRha2VMYXN0KDYpCiAgICAgICAgICAgIC5qb2luVG9TdHJpbmcoIlxuIikgeyBpdC5jb250ZW50IH0KICAgICAgICAgICAgLnRha2UoNF8wMDApCiAgICAgICAgaWYgKHF1ZXJ5VGV4dC5pc0JsYW5rKCkpIHJldHVybiBBaVJldHJpZXZlZE1lbW9yeSgpCiAgICAgICAgdmFsIGZ0c1F1ZXJ5ID0gYnVpbGRGdHNRdWVyeShxdWVyeVRleHQpCiAgICAgICAgdmFsIGZ0c0l0ZW1zID0gaWYgKGZ0c1F1ZXJ5LmlzQmxhbmsoKSkgewogICAgICAgICAgICBlbXB0eUxpc3QoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIGFwcERiLmFpTWVtb3J5RGFvLnNlYXJjaEl0ZW1zKGZ0c1F1ZXJ5LCBjb250ZXh0LnNjb3BlLCBjb250ZXh0LmJvb2tLZXksIGNvbnRleHQuc2Vzc2lvbklkLCBsaW1pdCkKICAgICAgICAgICAgfS5nZXRPckRlZmF1bHQoZW1wdHlMaXN0KCkpCiAgICAgICAgfQogICAgICAgIHZhbCBmdHNGcmFnbWVudHMgPSBpZiAoZnRzUXVlcnkuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIGVtcHR5TGlzdCgpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgYXBwRGIuYWlNZW1vcnlEYW8uc2VhcmNoRnJhZ21lbnRzKGZ0c1F1ZXJ5LCBjb250ZXh0LnNjb3BlLCBjb250ZXh0LmJvb2tLZXksIGNvbnRleHQuc2Vzc2lvbklkLCBsaW1pdCkKICAgICAgICAgICAgfS5nZXRPckRlZmF1bHQoZW1wdHlMaXN0KCkpCiAgICAgICAgfQogICAgICAgIHZhbCBrZXl3b3JkcyA9IGtleXdvcmRzKHF1ZXJ5VGV4dCkKICAgICAgICB2YWwgcmFua2VkSXRlbXMgPSAoZnRzSXRlbXMgKyBhcHBEYi5haU1lbW9yeURhby5jYW5kaWRhdGVJdGVtcyhjb250ZXh0LnNjb3BlLCBjb250ZXh0LmJvb2tLZXksIGNvbnRleHQuc2Vzc2lvbklkKSkKICAgICAgICAgICAgLmRpc3RpbmN0QnkgeyBpdC5tZW1vcnlJZCB9CiAgICAgICAgICAgIC5zb3J0ZWRCeURlc2NlbmRpbmcgeyBzY29yZSgiJHtpdC5zdWJqZWN0fSAke2l0LnByZWRpY2F0ZX0gJHtpdC5vYmplY3RWYWx1ZX0gJHtpdC5jb250ZW50fSIsIGtleXdvcmRzKSArIGl0LmltcG9ydGFuY2UgfQogICAgICAgICAgICAudGFrZShsaW1pdCkKICAgICAgICB2YWwgcmFua2VkRnJhZ21lbnRzID0gKGZ0c0ZyYWdtZW50cyArIGFwcERiLmFpTWVtb3J5RGFvLmNhbmRpZGF0ZUZyYWdtZW50cyhjb250ZXh0LnNjb3BlLCBjb250ZXh0LmJvb2tLZXksIGNvbnRleHQuc2Vzc2lvbklkKSkKICAgICAgICAgICAgLmRpc3RpbmN0QnkgeyBpdC5mcmFnbWVudElkIH0KICAgICAgICAgICAgLnNvcnRlZEJ5RGVzY2VuZGluZyB7IHNjb3JlKCIke2l0LnRpdGxlfSAke2l0LmNoYXB0ZXJUaXRsZX0gJHtpdC5jb250ZW50fSIsIGtleXdvcmRzKSArIGl0LmltcG9ydGFuY2UgfQogICAgICAgICAgICAudGFrZShsaW1pdCkKICAgICAgICBpZiAocmFua2VkSXRlbXMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIGFwcERiLmFpTWVtb3J5RGFvLm1hcmtJdGVtc1VzZWQocmFua2VkSXRlbXMubWFwIHsgaXQubWVtb3J5SWQgfSkKICAgICAgICB9CiAgICAgICAgaWYgKHJhbmtlZEZyYWdtZW50cy5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgYXBwRGIuYWlNZW1vcnlEYW8ubWFya0ZyYWdtZW50c1VzZWQocmFua2VkRnJhZ21lbnRzLm1hcCB7IGl0LmZyYWdtZW50SWQgfSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIEFpUmV0cmlldmVkTWVtb3J5KHJhbmtlZEl0ZW1zLCByYW5rZWRGcmFnbWVudHMpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYnVpbGRGdHNRdWVyeSh0ZXh0OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBSZWdleCgiW0EtWmEtejAtOV9dezIsfSIpCiAgICAgICAgICAgIC5maW5kQWxsKHRleHQpCiAgICAgICAgICAgIC5tYXAgeyBpdC52YWx1ZS5sb3dlcmNhc2UoKSB9CiAgICAgICAgICAgIC5kaXN0aW5jdCgpCiAgICAgICAgICAgIC50YWtlKDgpCiAgICAgICAgICAgIC5qb2luVG9TdHJpbmcoIiBPUiAiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGtleXdvcmRzKHRleHQ6IFN0cmluZyk6IExpc3Q8U3RyaW5nPiB7CiAgICAgICAgdmFsIGNvbXBhY3QgPSB0ZXh0LnJlcGxhY2UoUmVnZXgoIlxccysiKSwgIiIpCiAgICAgICAgdmFsIHdvcmRzID0gUmVnZXgoIltcXHB7TH1cXHB7Tn1fXXsyLH0iKQogICAgICAgICAgICAuZmluZEFsbCh0ZXh0KQogICAgICAgICAgICAubWFwIHsgaXQudmFsdWUgfQogICAgICAgICAgICAudG9NdXRhYmxlTGlzdCgpCiAgICAgICAgaWYgKGNvbXBhY3QubGVuZ3RoID49IDIpIHsKICAgICAgICAgICAgY29tcGFjdC53aW5kb3dlZCgyLCAyLCBwYXJ0aWFsV2luZG93cyA9IGZhbHNlKQogICAgICAgICAgICAgICAgLnRha2UoMjQpCiAgICAgICAgICAgICAgICAuZm9yRWFjaCh3b3Jkczo6YWRkKQogICAgICAgIH0KICAgICAgICByZXR1cm4gd29yZHMuZGlzdGluY3QoKS50YWtlKDQ4KQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNjb3JlKHRleHQ6IFN0cmluZywga2V5d29yZHM6IExpc3Q8U3RyaW5nPik6IEludCB7CiAgICAgICAgaWYgKGtleXdvcmRzLmlzRW1wdHkoKSkgcmV0dXJuIDAKICAgICAgICByZXR1cm4ga2V5d29yZHMuY291bnQgeyBrZXl3b3JkIC0+IHRleHQuY29udGFpbnMoa2V5d29yZCwgaWdub3JlQ2FzZSA9IHRydWUpIH0gKiAxMAogICAgfQp9CgpvYmplY3QgQWlNZW1vcnlFeHRyYWN0b3IgewoKICAgIGZ1biByZWNvcmRDb252ZXJzYXRpb24oCiAgICAgICAgY29udGV4dDogQWlNZW1vcnlDb250ZXh0PywKICAgICAgICByZXF1ZXN0TWVzc2FnZXM6IExpc3Q8QWlDaGF0TWVzc2FnZT4sCiAgICAgICAgYXNzaXN0YW50Q29udGVudDogU3RyaW5nCiAgICApIHsKICAgICAgICBpZiAoY29udGV4dCA9PSBudWxsIHx8IGFzc2lzdGFudENvbnRlbnQuaXNCbGFuaygpKSByZXR1cm4KICAgICAgICB2YWwgdXNlckNvbnRlbnQgPSByZXF1ZXN0TWVzc2FnZXMubGFzdE9yTnVsbCB7IGl0LnJvbGUgPT0gQWlDaGF0TWVzc2FnZS5Sb2xlLlVTRVIgfQogICAgICAgICAgICA/LmNvbnRlbnQKICAgICAgICAgICAgPy50cmltKCkKICAgICAgICAgICAgLm9yRW1wdHkoKQogICAgICAgIGlmICh1c2VyQ29udGVudC5pc0JsYW5rKCkpIHJldHVybgogICAgICAgIHZhbCBub3cgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgICAgIHZhbCBmcmFnbWVudENvbnRlbnQgPSBidWlsZFN0cmluZyB7CiAgICAgICAgICAgIGFwcGVuZCgiVXNlcjogIikuYXBwZW5kKHVzZXJDb250ZW50LnRha2UoMl8wMDApKQogICAgICAgICAgICBhcHBlbmQoIlxuQXNzaXN0YW50OiAiKS5hcHBlbmQoYXNzaXN0YW50Q29udGVudC50cmltKCkudGFrZSgyXzAwMCkpCiAgICAgICAgfQogICAgICAgIGlmIChmcmFnbWVudENvbnRlbnQubGVuZ3RoID49IDQwKSB7CiAgICAgICAgICAgIEFpTWVtb3J5U3RvcmUudXBzZXJ0RnJhZ21lbnQoCiAgICAgICAgICAgICAgICBBaU1lbW9yeUZyYWdtZW50KAogICAgICAgICAgICAgICAgICAgIHNjb3BlID0gY29udGV4dC5zY29wZSwKICAgICAgICAgICAgICAgICAgICBib29rS2V5ID0gY29udGV4dC5ib29rS2V5LAogICAgICAgICAgICAgICAgICAgIHNlc3Npb25JZCA9IGNvbnRleHQuc2Vzc2lvbklkLAogICAgICAgICAgICAgICAgICAgIHNvdXJjZVR5cGUgPSBpZiAoY29udGV4dC5zY29wZSA9PSBBaU1lbW9yeUl0ZW0uU0NPUEVfQk9PSykgewogICAgICAgICAgICAgICAgICAgICAgICBBaU1lbW9yeUZyYWdtZW50LlNPVVJDRV9SRUFEX0FJCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgQWlNZW1vcnlGcmFnbWVudC5TT1VSQ0VfQ0hBVAogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSBjb250ZXh0LnRpdGxlLmlmQmxhbmsgeyAiQUkg5a+56K+dIiB9LAogICAgICAgICAgICAgICAgICAgIGNvbnRlbnQgPSBmcmFnbWVudENvbnRlbnQsCiAgICAgICAgICAgICAgICAgICAgaW1wb3J0YW5jZSA9IDQwLAogICAgICAgICAgICAgICAgICAgIGNyZWF0ZWRBdCA9IG5vdywKICAgICAgICAgICAgICAgICAgICB1cGRhdGVkQXQgPSBub3cKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICBleHRyYWN0UHJlZmVyZW5jZSh1c2VyQ29udGVudCwgY29udGV4dCwgbm93KT8ubGV0KEFpTWVtb3J5U3RvcmU6OnVwc2VydEl0ZW0pCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZXh0cmFjdFByZWZlcmVuY2UoY29udGVudDogU3RyaW5nLCBjb250ZXh0OiBBaU1lbW9yeUNvbnRleHQsIG5vdzogTG9uZyk6IEFpTWVtb3J5SXRlbT8gewogICAgICAgIHZhbCBub3JtYWxpemVkID0gY29udGVudC5yZXBsYWNlKFJlZ2V4KCJcXHMrIiksICIgIikudHJpbSgpCiAgICAgICAgdmFsIGhpdCA9IGxpc3RPZigi5oiR5biM5pybIiwgIuaIkeWWnOasoiIsICLmiJHkuI3luIzmnJsiLCAi5oiR5LiN5Zac5qyiIiwgIuS7peWQjiIsICLorrDkvY8iKQogICAgICAgICAgICAuZmlyc3RPck51bGwgeyBub3JtYWxpemVkLmNvbnRhaW5zKGl0KSB9CiAgICAgICAgICAgID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIEFpTWVtb3J5SXRlbSgKICAgICAgICAgICAgc2NvcGUgPSBBaU1lbW9yeUl0ZW0uU0NPUEVfR0xPQkFMLAogICAgICAgICAgICBzZXNzaW9uSWQgPSBjb250ZXh0LnNlc3Npb25JZCwKICAgICAgICAgICAgdHlwZSA9IEFpTWVtb3J5SXRlbS5UWVBFX1VTRVJfUFJFRkVSRU5DRSwKICAgICAgICAgICAgc3ViamVjdCA9ICLnlKjmiLflgY/lpb0iLAogICAgICAgICAgICBwcmVkaWNhdGUgPSBoaXQsCiAgICAgICAgICAgIG9iamVjdFZhbHVlID0gbm9ybWFsaXplZC50YWtlKDI0MCksCiAgICAgICAgICAgIGNvbnRlbnQgPSBub3JtYWxpemVkLnRha2UoNTAwKSwKICAgICAgICAgICAgY29uZmlkZW5jZSA9IDcwLAogICAgICAgICAgICBpbXBvcnRhbmNlID0gNzUsCiAgICAgICAgICAgIHNvdXJjZUlkcyA9IEpTT05PYmplY3QoKS5wdXQoInNlc3Npb25JZCIsIGNvbnRleHQuc2Vzc2lvbklkKS50b1N0cmluZygpLAogICAgICAgICAgICBjcmVhdGVkQXQgPSBub3csCiAgICAgICAgICAgIHVwZGF0ZWRBdCA9IG5vdwogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.help.ai
+
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.AiMemoryFragment
+import io.legado.app.data.entities.AiMemoryItem
+import io.legado.app.ui.main.ai.AiChatMessage
+import io.legado.app.utils.MD5Utils
+import org.json.JSONObject
+
+data class AiMemoryContext(
+    val scope: String = AiMemoryItem.SCOPE_GLOBAL,
+    val bookKey: String = "",
+    val sessionId: String = "",
+    val companionId: String = "",
+    val title: String = ""
+)
+
+data class AiRetrievedMemory(
+    val items: List<AiMemoryItem> = emptyList(),
+    val fragments: List<AiMemoryFragment> = emptyList()
+) {
+    val isNotEmpty: Boolean
+        get() = items.isNotEmpty() || fragments.isNotEmpty()
+
+    fun toSystemPrompt(maxChars: Int = 2_800): String {
+        if (!isNotEmpty) return ""
+        val builder = StringBuilder("Relevant long-term memories:\n")
+        items.forEach { item ->
+            val line = buildString {
+                append("- ")
+                if (item.subject.isNotBlank()) append(item.subject).append(": ")
+                append(item.content.ifBlank {
+                    listOf(item.subject, item.predicate, item.objectValue)
+                        .filter { it.isNotBlank() }
+                        .joinToString(" ")
+                })
+            }.trim()
+            if (line.length > 2 && builder.length + line.length < maxChars) {
+                builder.append(line.take(360)).append('\n')
+            }
+        }
+        fragments.forEach { fragment ->
+            val line = "- ${fragment.title.ifBlank { fragment.sourceType }}: ${fragment.content.replace(Regex("\\s+"), " ").trim()}"
+            if (builder.length + line.length < maxChars) {
+                builder.append(line.take(520)).append('\n')
+            }
+        }
+        return builder.toString().trim()
+    }
+}
+
+object AiMemoryStore {
+
+    fun bookKey(bookName: String, author: String): String {
+        return listOf(bookName.trim(), author.trim())
+            .filter { it.isNotBlank() }
+            .joinToString("::")
+    }
+
+    fun upsertItem(item: AiMemoryItem) {
+        val saving = item.withFingerprint()
+        appDb.aiMemoryDao.upsertItem(saving)
+        appDb.aiMemoryDao.deleteItemFts(saving.memoryId)
+        appDb.aiMemoryDao.upsertItemFts(
+            memoryId = saving.memoryId,
+            subject = saving.subject,
+            predicate = saving.predicate,
+            objectValue = saving.objectValue,
+            content = saving.content
+        )
+    }
+
+    fun upsertFragment(fragment: AiMemoryFragment) {
+        val saving = fragment.withContentHash()
+        appDb.aiMemoryDao.upsertFragment(saving)
+        appDb.aiMemoryDao.deleteFragmentFts(saving.fragmentId)
+        appDb.aiMemoryDao.upsertFragmentFts(
+            fragmentId = saving.fragmentId,
+            title = saving.title,
+            content = saving.content,
+            chapterTitle = saving.chapterTitle
+        )
+    }
+
+    private fun AiMemoryItem.withFingerprint(): AiMemoryItem {
+        if (fingerprint.isNotBlank()) return this
+        val raw = listOf(scope, bookKey, sessionId, type, subject, predicate, objectValue, content)
+            .joinToString("|")
+        return copy(fingerprint = MD5Utils.md5Encode(raw))
+    }
+
+    private fun AiMemoryFragment.withContentHash(): AiMemoryFragment {
+        if (contentHash.isNotBlank()) return this
+        val raw = listOf(scope, bookKey, sessionId, sourceType, title, content, chapterIndex.toString())
+            .joinToString("|")
+        return copy(contentHash = MD5Utils.md5Encode(raw))
+    }
+}
+
+object AiMemoryRetriever {
+
+    fun retrieve(
+        context: AiMemoryContext?,
+        messages: List<AiChatMessage>,
+        limit: Int = 8
+    ): AiRetrievedMemory {
+        if (context == null) return AiRetrievedMemory()
+        val queryText = messages
+            .takeLast(6)
+            .joinToString("\n") { it.content }
+            .take(4_000)
+        if (queryText.isBlank()) return AiRetrievedMemory()
+        val ftsQuery = buildFtsQuery(queryText)
+        val ftsItems = if (ftsQuery.isBlank()) {
+            emptyList()
+        } else {
+            runCatching {
+                appDb.aiMemoryDao.searchItems(ftsQuery, context.scope, context.bookKey, context.sessionId, limit)
+            }.getOrDefault(emptyList())
+        }
+        val ftsFragments = if (ftsQuery.isBlank()) {
+            emptyList()
+        } else {
+            runCatching {
+                appDb.aiMemoryDao.searchFragments(ftsQuery, context.scope, context.bookKey, context.sessionId, limit)
+            }.getOrDefault(emptyList())
+        }
+        val keywords = keywords(queryText)
+        val rankedItems = (ftsItems + appDb.aiMemoryDao.candidateItems(context.scope, context.bookKey, context.sessionId))
+            .distinctBy { it.memoryId }
+            .sortedByDescending { score("${it.subject} ${it.predicate} ${it.objectValue} ${it.content}", keywords) + it.importance }
+            .take(limit)
+        val rankedFragments = (ftsFragments + appDb.aiMemoryDao.candidateFragments(context.scope, context.bookKey, context.sessionId))
+            .distinctBy { it.fragmentId }
+            .sortedByDescending { score("${it.title} ${it.chapterTitle} ${it.content}", keywords) + it.importance }
+            .take(limit)
+        if (rankedItems.isNotEmpty()) {
+            appDb.aiMemoryDao.markItemsUsed(rankedItems.map { it.memoryId })
+        }
+        if (rankedFragments.isNotEmpty()) {
+            appDb.aiMemoryDao.markFragmentsUsed(rankedFragments.map { it.fragmentId })
+        }
+        return AiRetrievedMemory(rankedItems, rankedFragments)
+    }
+
+    private fun buildFtsQuery(text: String): String {
+        return Regex("[A-Za-z0-9_]{2,}")
+            .findAll(text)
+            .map { it.value.lowercase() }
+            .distinct()
+            .take(8)
+            .joinToString(" OR ")
+    }
+
+    private fun keywords(text: String): List<String> {
+        val compact = text.replace(Regex("\\s+"), "")
+        val words = Regex("[\\p{L}\\p{N}_]{2,}")
+            .findAll(text)
+            .map { it.value }
+            .toMutableList()
+        if (compact.length >= 2) {
+            compact.windowed(2, 2, partialWindows = false)
+                .take(24)
+                .forEach(words::add)
+        }
+        return words.distinct().take(48)
+    }
+
+    private fun score(text: String, keywords: List<String>): Int {
+        if (keywords.isEmpty()) return 0
+        return keywords.count { keyword -> text.contains(keyword, ignoreCase = true) } * 10
+    }
+}
+
+object AiMemoryExtractor {
+
+    fun recordConversation(
+        context: AiMemoryContext?,
+        requestMessages: List<AiChatMessage>,
+        assistantContent: String
+    ) {
+        if (context == null || assistantContent.isBlank()) return
+        val userContent = requestMessages.lastOrNull { it.role == AiChatMessage.Role.USER }
+            ?.content
+            ?.trim()
+            .orEmpty()
+        if (userContent.isBlank()) return
+        val now = System.currentTimeMillis()
+        val fragmentContent = buildString {
+            append("User: ").append(userContent.take(2_000))
+            append("\nAssistant: ").append(assistantContent.trim().take(2_000))
+        }
+        if (fragmentContent.length >= 40) {
+            AiMemoryStore.upsertFragment(
+                AiMemoryFragment(
+                    scope = context.scope,
+                    bookKey = context.bookKey,
+                    sessionId = context.sessionId,
+                    sourceType = if (context.scope == AiMemoryItem.SCOPE_BOOK) {
+                        AiMemoryFragment.SOURCE_READ_AI
+                    } else {
+                        AiMemoryFragment.SOURCE_CHAT
+                    },
+                    title = context.title.ifBlank { "AI 对话" },
+                    content = fragmentContent,
+                    importance = 40,
+                    createdAt = now,
+                    updatedAt = now
+                )
+            )
+        }
+        extractPreference(userContent, context, now)?.let(AiMemoryStore::upsertItem)
+    }
+
+    private fun extractPreference(content: String, context: AiMemoryContext, now: Long): AiMemoryItem? {
+        val normalized = content.replace(Regex("\\s+"), " ").trim()
+        val hit = listOf("我希望", "我喜欢", "我不希望", "我不喜欢", "以后", "记住")
+            .firstOrNull { normalized.contains(it) }
+            ?: return null
+        return AiMemoryItem(
+            scope = AiMemoryItem.SCOPE_GLOBAL,
+            sessionId = context.sessionId,
+            type = AiMemoryItem.TYPE_USER_PREFERENCE,
+            subject = "用户偏好",
+            predicate = hit,
+            objectValue = normalized.take(240),
+            content = normalized.take(500),
+            confidence = 70,
+            importance = 75,
+            sourceIds = JSONObject().put("sessionId", context.sessionId).toString(),
+            createdAt = now,
+            updatedAt = now
+        )
+    }
+}

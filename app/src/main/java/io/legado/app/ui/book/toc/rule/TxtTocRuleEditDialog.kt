@@ -1,1 +1,183 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sudG9jLnJ1bGUKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudmlldy5NZW51SXRlbQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuVG9vbGJhcgppbXBvcnQgYW5kcm9pZHguZnJhZ21lbnQuYXBwLnZpZXdNb2RlbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5UeHRUb2NSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkRpYWxvZ1RvY1JlZ2V4RWRpdEJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLk5vU3RhY2tUcmFjZUV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuZGlhbG9ncy5hbGVydAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuZGlhbG9nU3VyZmFjZUJhY2tncm91bmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnByaW1hcnlDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29kZS5hZGRKc1BhdHRlcm4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvZGUuYWRkSnNvblBhdHRlcm4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuKgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGphdmEudXRpbC5yZWdleC5QYXR0ZXJuCmltcG9ydCBqYXZhLnV0aWwucmVnZXguUGF0dGVyblN5bnRheEV4Y2VwdGlvbgppbXBvcnQga290bGluLnRvU3RyaW5nCgpjbGFzcyBUeHRUb2NSdWxlRWRpdERpYWxvZygpIDogQmFzZURpYWxvZ0ZyYWdtZW50KFIubGF5b3V0LmRpYWxvZ190b2NfcmVnZXhfZWRpdCwgdHJ1ZSksCiAgICBUb29sYmFyLk9uTWVudUl0ZW1DbGlja0xpc3RlbmVyIHsKCiAgICBjb25zdHJ1Y3RvcihpZDogTG9uZz8pIDogdGhpcygpIHsKICAgICAgICBpZCA/OiByZXR1cm4KICAgICAgICBhcmd1bWVudHMgPSBCdW5kbGUoKS5hcHBseSB7CiAgICAgICAgICAgIHB1dExvbmcoImlkIiwgaWQpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgdmFsIGJpbmRpbmcgYnkgdmlld0JpbmRpbmcoRGlhbG9nVG9jUmVnZXhFZGl0QmluZGluZzo6YmluZCkKICAgIHByaXZhdGUgdmFsIHZpZXdNb2RlbCBieSB2aWV3TW9kZWxzPFZpZXdNb2RlbD4oKQogICAgcHJpdmF0ZSB2YWwgY2FsbGJhY2sgZ2V0KCkgPSAocGFyZW50RnJhZ21lbnQgYXM/IENhbGxiYWNrKSA/OiBhY3Rpdml0eSBhcz8gQ2FsbGJhY2sKCiAgICBvdmVycmlkZSBmdW4gb25TdGFydCgpIHsKICAgICAgICBzdXBlci5vblN0YXJ0KCkKICAgICAgICBzZXRMYXlvdXQoVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5UKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkZyYWdtZW50Q3JlYXRlZCh2aWV3OiBWaWV3LCBzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBiaW5kaW5nLnRvb2xCYXIuc2V0QmFja2dyb3VuZENvbG9yKHByaW1hcnlDb2xvcikKICAgICAgICBiaW5kaW5nLnJvb3QuZ2V0Q2hpbGRBdCgwKT8uYmFja2dyb3VuZCA9IHJlcXVpcmVDb250ZXh0KCkuZGlhbG9nU3VyZmFjZUJhY2tncm91bmQKICAgICAgICBpbml0TWVudSgpCiAgICAgICAgdmlld01vZGVsLmluaXREYXRhKGFyZ3VtZW50cz8uZ2V0TG9uZygiaWQiKSkgewogICAgICAgICAgICB1cFJ1bGVWaWV3KGl0KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbml0TWVudSgpIHsKICAgICAgICBiaW5kaW5nLnRvb2xCYXIuaW5mbGF0ZU1lbnUoUi5tZW51LnR4dF90b2NfcnVsZV9lZGl0KQogICAgICAgIGJpbmRpbmcudG9vbEJhci5tZW51LmFwcGx5VGludChyZXF1aXJlQ29udGV4dCgpKQogICAgICAgIGJpbmRpbmcudG9vbEJhci5zZXRPbk1lbnVJdGVtQ2xpY2tMaXN0ZW5lcih0aGlzKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbk1lbnVJdGVtQ2xpY2soaXRlbTogTWVudUl0ZW0/KTogQm9vbGVhbiB7CiAgICAgICAgd2hlbiAoaXRlbT8uaXRlbUlkKSB7CiAgICAgICAgICAgIFIuaWQubWVudV9zYXZlIC0+IHsKICAgICAgICAgICAgICAgIHZhbCB0b2NSdWxlID0gZ2V0UnVsZUZyb21WaWV3KCkKICAgICAgICAgICAgICAgIGlmIChjaGVja1ZhbGlkKHRvY1J1bGUpKSB7CiAgICAgICAgICAgICAgICAgICAgY2FsbGJhY2s/LnNhdmVUeHRUb2NSdWxlKHRvY1J1bGUpCiAgICAgICAgICAgICAgICAgICAgZGlzbWlzc0FsbG93aW5nU3RhdGVMb3NzKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBSLmlkLm1lbnVfY29weV9ydWxlIC0+IGNvbnRleHQ/LnNlbmRUb0NsaXAoR1NPTi50b0pzb24oZ2V0UnVsZUZyb21WaWV3KCkpKQogICAgICAgICAgICBSLmlkLm1lbnVfcGFzdGVfcnVsZSAtPiB2aWV3TW9kZWwucGFzdGVSdWxlIHsKICAgICAgICAgICAgICAgIHVwUnVsZVZpZXcoaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjaGVja1ZhbGlkKHRvY1J1bGU6IFR4dFRvY1J1bGUpOiBCb29sZWFuIHsKICAgICAgICBpZiAodG9jUnVsZS5uYW1lLmlzRW1wdHkoKSkgewogICAgICAgICAgICB0b2FzdE9uVWkoIuWQjeensOS4jeiDveS4uuepuiIpCiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgUGF0dGVybi5jb21waWxlKHRvY1J1bGUucnVsZSwgUGF0dGVybi5NVUxUSUxJTkUpCiAgICAgICAgfSBjYXRjaCAoZXg6IFBhdHRlcm5TeW50YXhFeGNlcHRpb24pIHsKICAgICAgICAgICAgQXBwTG9nLnB1dCgi5q2j5YiZ6K+t5rOV6ZSZ6K+v5oiW5LiN5pSv5oyBKHR4dCnvvJoke2V4LmxvY2FsaXplZE1lc3NhZ2V9IiwgZXgsIHRydWUpCiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cFJ1bGVWaWV3KHRvY1J1bGU6IFR4dFRvY1J1bGU/KSB7CiAgICAgICAgYmluZGluZy50dlJ1bGVOYW1lLnNldFRleHQodG9jUnVsZT8ubmFtZSkKICAgICAgICBiaW5kaW5nLnR2UnVsZVJlZ2V4LnNldFRleHQodG9jUnVsZT8ucnVsZSkKICAgICAgICBiaW5kaW5nLnR2UnVsZVJlcGxhY2VtZW50LmFwcGx5ewogICAgICAgICAgICBhZGRKc29uUGF0dGVybigpCiAgICAgICAgICAgIGFkZEpzUGF0dGVybigpCiAgICAgICAgICAgIHNldFRleHQodG9jUnVsZT8ucmVwbGFjZW1lbnQpCiAgICAgICAgfQogICAgICAgIGJpbmRpbmcudHZSdWxlRXhhbXBsZS5zZXRUZXh0KHRvY1J1bGU/LmV4YW1wbGUpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0UnVsZUZyb21WaWV3KCk6IFR4dFRvY1J1bGUgewogICAgICAgIHZhbCB0b2NSdWxlID0gdmlld01vZGVsLnRvY1J1bGUgPzogVHh0VG9jUnVsZSgpLmFwcGx5IHsKICAgICAgICAgICAgdmlld01vZGVsLnRvY1J1bGUgPSB0aGlzCiAgICAgICAgfQogICAgICAgIGJpbmRpbmcucnVuIHsKICAgICAgICAgICAgdG9jUnVsZS5uYW1lID0gdHZSdWxlTmFtZS50ZXh0LnRvU3RyaW5nKCkKICAgICAgICAgICAgdG9jUnVsZS5ydWxlID0gdHZSdWxlUmVnZXgudGV4dC50b1N0cmluZygpCiAgICAgICAgICAgIHRvY1J1bGUucmVwbGFjZW1lbnQgPSB0dlJ1bGVSZXBsYWNlbWVudC50ZXh0LnRvU3RyaW5nKCkKICAgICAgICAgICAgdG9jUnVsZS5leGFtcGxlID0gdHZSdWxlRXhhbXBsZS50ZXh0LnRvU3RyaW5nKCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRvY1J1bGUKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpc1NhbWUoKTogQm9vbGVhbnsKICAgICAgICB2YWwgdG9jUnVsZSA9IHZpZXdNb2RlbC50b2NSdWxlID86IHJldHVybiBiaW5kaW5nLnR2UnVsZU5hbWUudGV4dC50b1N0cmluZygpLmlzRW1wdHkoKQogICAgICAgIHJldHVybiBiaW5kaW5nLnJ1biB7CiAgICAgICAgICAgIHRvY1J1bGUubmFtZSA9PSB0dlJ1bGVOYW1lLnRleHQudG9TdHJpbmcoKSAmJgogICAgICAgICAgICB0b2NSdWxlLnJ1bGUgPT0gdHZSdWxlUmVnZXgudGV4dC50b1N0cmluZygpICYmCiAgICAgICAgICAgIHRvY1J1bGUucmVwbGFjZW1lbnQgPT0gdHZSdWxlUmVwbGFjZW1lbnQudGV4dC50b1N0cmluZygpICYmCiAgICAgICAgICAgIHRvY1J1bGUuZXhhbXBsZSA9PSB0dlJ1bGVFeGFtcGxlLnRleHQudG9TdHJpbmcoKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZGlzbWlzcygpIHsKICAgICAgICBpZiAoIWlzU2FtZSgpKSB7CiAgICAgICAgICAgIGFsZXJ0KFIuc3RyaW5nLmV4aXQpIHsKICAgICAgICAgICAgICAgIHNldE1lc3NhZ2UoUi5zdHJpbmcuZXhpdF9ub19zYXZlKQogICAgICAgICAgICAgICAgcG9zaXRpdmVCdXR0b24oUi5zdHJpbmcueWVzKQogICAgICAgICAgICAgICAgbmVnYXRpdmVCdXR0b24oUi5zdHJpbmcubm8pIHsKICAgICAgICAgICAgICAgICAgICBzdXBlci5kaXNtaXNzKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHN1cGVyLmRpc21pc3MoKQogICAgICAgIH0KICAgIH0KCiAgICBjbGFzcyBWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKCiAgICAgICAgdmFyIHRvY1J1bGU6IFR4dFRvY1J1bGU/ID0gbnVsbAoKICAgICAgICBmdW4gaW5pdERhdGEoaWQ6IExvbmc/LCBmaW5hbGx5OiAodG9jUnVsZTogVHh0VG9jUnVsZT8pIC0+IFVuaXQpIHsKICAgICAgICAgICAgaWYgKHRvY1J1bGUgIT0gbnVsbCkgcmV0dXJuCiAgICAgICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICAgICAgaWYgKGlkID09IG51bGwpIHJldHVybkBleGVjdXRlCiAgICAgICAgICAgICAgICB0b2NSdWxlID0gYXBwRGIudHh0VG9jUnVsZURhby5nZXQoaWQpCiAgICAgICAgICAgIH0ub25GaW5hbGx5IHsKICAgICAgICAgICAgICAgIGZpbmFsbHkuaW52b2tlKHRvY1J1bGUpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGZ1biBwYXN0ZVJ1bGUoc3VjY2VzczogKFR4dFRvY1J1bGUpIC0+IFVuaXQpIHsKICAgICAgICAgICAgZXhlY3V0ZShjb250ZXh0ID0gRGlzcGF0Y2hlcnMuTWFpbikgewogICAgICAgICAgICAgICAgdmFsIHRleHQgPSBjb250ZXh0LmdldENsaXBUZXh0KCkKICAgICAgICAgICAgICAgIGlmICh0ZXh0LmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICAgICAgICAgIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi5Ymq6LS05p2/5Li656m6IikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIEdTT04uZnJvbUpzb25PYmplY3Q8VHh0VG9jUnVsZT4odGV4dCkuZ2V0T3JOdWxsKCkKICAgICAgICAgICAgICAgICAgICA/OiB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuagvOW8j+S4jeWvuSIpCiAgICAgICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgICAgIHN1Y2Nlc3MuaW52b2tlKGl0KQogICAgICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkoaXQubG9jYWxpemVkTWVzc2FnZSA/OiAiRXJyb3IiKQogICAgICAgICAgICAgICAgaXQucHJpbnRPbkRlYnVnKCkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICB9CgogICAgaW50ZXJmYWNlIENhbGxiYWNrIHsKCiAgICAgICAgZnVuIHNhdmVUeHRUb2NSdWxlKHR4dFRvY1J1bGU6IFR4dFRvY1J1bGUpCgogICAgfQoKfQo=
+package io.legado.app.ui.book.toc.rule
+
+import android.app.Application
+import android.os.Bundle
+import android.view.MenuItem
+import android.view.View
+import android.view.ViewGroup
+import androidx.appcompat.widget.Toolbar
+import androidx.fragment.app.viewModels
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.TxtTocRule
+import io.legado.app.databinding.DialogTocRegexEditBinding
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.lib.dialogs.alert
+import io.legado.app.lib.theme.dialogSurfaceBackground
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.ui.widget.code.addJsPattern
+import io.legado.app.ui.widget.code.addJsonPattern
+import io.legado.app.utils.*
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.Dispatchers
+import java.util.regex.Pattern
+import java.util.regex.PatternSyntaxException
+import kotlin.toString
+
+class TxtTocRuleEditDialog() : BaseDialogFragment(R.layout.dialog_toc_regex_edit, true),
+    Toolbar.OnMenuItemClickListener {
+
+    constructor(id: Long?) : this() {
+        id ?: return
+        arguments = Bundle().apply {
+            putLong("id", id)
+        }
+    }
+
+    private val binding by viewBinding(DialogTocRegexEditBinding::bind)
+    private val viewModel by viewModels<ViewModel>()
+    private val callback get() = (parentFragment as? Callback) ?: activity as? Callback
+
+    override fun onStart() {
+        super.onStart()
+        setLayout(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
+    }
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        binding.toolBar.setBackgroundColor(primaryColor)
+        binding.root.getChildAt(0)?.background = requireContext().dialogSurfaceBackground
+        initMenu()
+        viewModel.initData(arguments?.getLong("id")) {
+            upRuleView(it)
+        }
+    }
+
+    private fun initMenu() {
+        binding.toolBar.inflateMenu(R.menu.txt_toc_rule_edit)
+        binding.toolBar.menu.applyTint(requireContext())
+        binding.toolBar.setOnMenuItemClickListener(this)
+    }
+
+    override fun onMenuItemClick(item: MenuItem?): Boolean {
+        when (item?.itemId) {
+            R.id.menu_save -> {
+                val tocRule = getRuleFromView()
+                if (checkValid(tocRule)) {
+                    callback?.saveTxtTocRule(tocRule)
+                    dismissAllowingStateLoss()
+                }
+            }
+            R.id.menu_copy_rule -> context?.sendToClip(GSON.toJson(getRuleFromView()))
+            R.id.menu_paste_rule -> viewModel.pasteRule {
+                upRuleView(it)
+            }
+        }
+        return true
+    }
+
+    private fun checkValid(tocRule: TxtTocRule): Boolean {
+        if (tocRule.name.isEmpty()) {
+            toastOnUi("名称不能为空")
+            return false
+        }
+
+        try {
+            Pattern.compile(tocRule.rule, Pattern.MULTILINE)
+        } catch (ex: PatternSyntaxException) {
+            AppLog.put("正则语法错误或不支持(txt)：${ex.localizedMessage}", ex, true)
+            return false
+        }
+
+        return true
+    }
+
+    private fun upRuleView(tocRule: TxtTocRule?) {
+        binding.tvRuleName.setText(tocRule?.name)
+        binding.tvRuleRegex.setText(tocRule?.rule)
+        binding.tvRuleReplacement.apply{
+            addJsonPattern()
+            addJsPattern()
+            setText(tocRule?.replacement)
+        }
+        binding.tvRuleExample.setText(tocRule?.example)
+    }
+
+    private fun getRuleFromView(): TxtTocRule {
+        val tocRule = viewModel.tocRule ?: TxtTocRule().apply {
+            viewModel.tocRule = this
+        }
+        binding.run {
+            tocRule.name = tvRuleName.text.toString()
+            tocRule.rule = tvRuleRegex.text.toString()
+            tocRule.replacement = tvRuleReplacement.text.toString()
+            tocRule.example = tvRuleExample.text.toString()
+        }
+        return tocRule
+    }
+
+    private fun isSame(): Boolean{
+        val tocRule = viewModel.tocRule ?: return binding.tvRuleName.text.toString().isEmpty()
+        return binding.run {
+            tocRule.name == tvRuleName.text.toString() &&
+            tocRule.rule == tvRuleRegex.text.toString() &&
+            tocRule.replacement == tvRuleReplacement.text.toString() &&
+            tocRule.example == tvRuleExample.text.toString()
+        }
+    }
+
+    override fun dismiss() {
+        if (!isSame()) {
+            alert(R.string.exit) {
+                setMessage(R.string.exit_no_save)
+                positiveButton(R.string.yes)
+                negativeButton(R.string.no) {
+                    super.dismiss()
+                }
+            }
+        } else {
+            super.dismiss()
+        }
+    }
+
+    class ViewModel(application: Application) : BaseViewModel(application) {
+
+        var tocRule: TxtTocRule? = null
+
+        fun initData(id: Long?, finally: (tocRule: TxtTocRule?) -> Unit) {
+            if (tocRule != null) return
+            execute {
+                if (id == null) return@execute
+                tocRule = appDb.txtTocRuleDao.get(id)
+            }.onFinally {
+                finally.invoke(tocRule)
+            }
+        }
+
+        fun pasteRule(success: (TxtTocRule) -> Unit) {
+            execute(context = Dispatchers.Main) {
+                val text = context.getClipText()
+                if (text.isNullOrBlank()) {
+                    throw NoStackTraceException("剪贴板为空")
+                }
+                GSON.fromJsonObject<TxtTocRule>(text).getOrNull()
+                    ?: throw NoStackTraceException("格式不对")
+            }.onSuccess {
+                success.invoke(it)
+            }.onError {
+                context.toastOnUi(it.localizedMessage ?: "Error")
+                it.printOnDebug()
+            }
+        }
+
+    }
+
+    interface Callback {
+
+        fun saveTxtTocRule(txtTocRule: TxtTocRule)
+
+    }
+
+}

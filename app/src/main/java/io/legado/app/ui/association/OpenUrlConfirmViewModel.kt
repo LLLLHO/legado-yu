@@ -1,1 +1,42 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVZpZXdNb2RlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5Tb3VyY2VUeXBlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5zb3VyY2UuU291cmNlSGVscAoKY2xhc3MgT3BlblVybENvbmZpcm1WaWV3TW9kZWwoYXBwOiBBcHBsaWNhdGlvbik6IEJhc2VWaWV3TW9kZWwoYXBwKSB7CgogICAgdmFyIHVyaSA9ICIiCiAgICB2YXIgbWltZVR5cGU6IFN0cmluZz8gPSBudWxsCiAgICB2YXIgc291cmNlT3JpZ2luID0gIiIKICAgIHZhciBzb3VyY2VOYW1lID0gIiIKICAgIHZhciBzb3VyY2VUeXBlID0gU291cmNlVHlwZS5ib29rCgogICAgZnVuIGluaXREYXRhKGFyZ3VtZW50czogQnVuZGxlKSB7CiAgICAgICAgdXJpID0gYXJndW1lbnRzLmdldFN0cmluZygidXJpIikgPzogIiIKICAgICAgICBtaW1lVHlwZSA9IGFyZ3VtZW50cy5nZXRTdHJpbmcoIm1pbWVUeXBlIikKICAgICAgICBzb3VyY2VOYW1lID0gYXJndW1lbnRzLmdldFN0cmluZygic291cmNlTmFtZSIpID86ICIiCiAgICAgICAgc291cmNlT3JpZ2luID0gYXJndW1lbnRzLmdldFN0cmluZygic291cmNlT3JpZ2luIikgPzogIiIKICAgICAgICBzb3VyY2VUeXBlID0gYXJndW1lbnRzLmdldEludCgic291cmNlVHlwZSIsIFNvdXJjZVR5cGUuYm9vaykKICAgIH0KCiAgICBmdW4gZGlzYWJsZVNvdXJjZShibG9jazogKCkgLT4gVW5pdCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBTb3VyY2VIZWxwLmVuYWJsZVNvdXJjZShzb3VyY2VPcmlnaW4sIHNvdXJjZVR5cGUsIGZhbHNlKQogICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgYmxvY2suaW52b2tlKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRlbGV0ZVNvdXJjZShibG9jazogKCkgLT4gVW5pdCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBTb3VyY2VIZWxwLmRlbGV0ZVNvdXJjZShzb3VyY2VPcmlnaW4sIHNvdXJjZVR5cGUpCiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICBibG9jay5pbnZva2UoKQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.ui.association
+
+import android.app.Application
+import android.os.Bundle
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.SourceType
+import io.legado.app.data.appDb
+import io.legado.app.help.source.SourceHelp
+
+class OpenUrlConfirmViewModel(app: Application): BaseViewModel(app) {
+
+    var uri = ""
+    var mimeType: String? = null
+    var sourceOrigin = ""
+    var sourceName = ""
+    var sourceType = SourceType.book
+
+    fun initData(arguments: Bundle) {
+        uri = arguments.getString("uri") ?: ""
+        mimeType = arguments.getString("mimeType")
+        sourceName = arguments.getString("sourceName") ?: ""
+        sourceOrigin = arguments.getString("sourceOrigin") ?: ""
+        sourceType = arguments.getInt("sourceType", SourceType.book)
+    }
+
+    fun disableSource(block: () -> Unit) {
+        execute {
+            SourceHelp.enableSource(sourceOrigin, sourceType, false)
+        }.onSuccess {
+            block.invoke()
+        }
+    }
+
+    fun deleteSource(block: () -> Unit) {
+        execute {
+            SourceHelp.deleteSource(sourceOrigin, sourceType)
+        }.onSuccess {
+            block.invoke()
+        }
+    }
+
+}

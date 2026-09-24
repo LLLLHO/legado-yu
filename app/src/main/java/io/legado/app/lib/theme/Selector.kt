@@ -1,1 +1,450 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucmVzLkNvbG9yU3RhdGVMaXN0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkNvbG9yRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuR3JhZGllbnREcmF3YWJsZQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5TdGF0ZUxpc3REcmF3YWJsZQppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Db2xvckludAppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5EaW1lbnNpb24KaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uRHJhd2FibGVSZXMKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uSW50RGVmCmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuQ29udGV4dENvbXBhdAoKQFN1cHByZXNzKCJ1bnVzZWQiKQpvYmplY3QgU2VsZWN0b3IgewogICAgZnVuIHNoYXBlQnVpbGQoKTogU2hhcGVTZWxlY3RvciB7CiAgICAgICAgcmV0dXJuIFNoYXBlU2VsZWN0b3IoKQogICAgfQoKICAgIGZ1biBjb2xvckJ1aWxkKCk6IENvbG9yU2VsZWN0b3IgewogICAgICAgIHJldHVybiBDb2xvclNlbGVjdG9yKCkKICAgIH0KCiAgICBmdW4gZHJhd2FibGVCdWlsZCgpOiBEcmF3YWJsZVNlbGVjdG9yIHsKICAgICAgICByZXR1cm4gRHJhd2FibGVTZWxlY3RvcigpCiAgICB9CgogICAgLyoqCiAgICAgKiDlvaLnirZTaGFwZVNlbGVjdG9yCiAgICAgKgogICAgICogQGF1dGhvciBoankKICAgICAqIGNyZWF0ZWQgYXQgMjAxNy8xMi8xMSAyMjoyNgogICAgICovCiAgICBjbGFzcyBTaGFwZVNlbGVjdG9yIHsKCiAgICAgICAgcHJpdmF0ZSB2YXIgbVNoYXBlOiBJbnQgPSAwICAgICAgICAgICAgICAgLy90aGUgc2hhcGUgb2YgYmFja2dyb3VuZAogICAgICAgIHByaXZhdGUgdmFyIG1EZWZhdWx0QmdDb2xvcjogSW50ID0gMCAgICAgIC8vZGVmYXVsdCBiYWNrZ3JvdW5kIGNvbG9yCiAgICAgICAgcHJpdmF0ZSB2YXIgbURpc2FibGVkQmdDb2xvcjogSW50ID0gMCAgICAgLy9zdGF0ZV9lbmFibGVkID0gZmFsc2UKICAgICAgICBwcml2YXRlIHZhciBtUHJlc3NlZEJnQ29sb3I6IEludCA9IDAgICAgICAvL3N0YXRlX3ByZXNzZWQgPSB0cnVlCiAgICAgICAgcHJpdmF0ZSB2YXIgbVNlbGVjdGVkQmdDb2xvcjogSW50ID0gMCAgICAgLy9zdGF0ZV9zZWxlY3RlZCA9IHRydWUKICAgICAgICBwcml2YXRlIHZhciBtRm9jdXNlZEJnQ29sb3I6IEludCA9IDAgICAgICAvL3N0YXRlX2ZvY3VzZWQgPSB0cnVlCiAgICAgICAgcHJpdmF0ZSB2YXIgbUNoZWNrZWRCZ0NvbG9yOiBJbnQgPSAwICAgICAgLy9zdGF0ZV9jaGVja2VkID0gdHJ1ZQogICAgICAgIHByaXZhdGUgdmFyIG1TdHJva2VXaWR0aDogSW50ID0gMCAgICAgICAgIC8vc3Ryb2tlIHdpZHRoIGluIHBpeGVsCiAgICAgICAgcHJpdmF0ZSB2YXIgbURlZmF1bHRTdHJva2VDb2xvcjogSW50ID0gMCAgLy9kZWZhdWx0IHN0cm9rZSBjb2xvcgogICAgICAgIHByaXZhdGUgdmFyIG1EaXNhYmxlZFN0cm9rZUNvbG9yOiBJbnQgPSAwIC8vc3RhdGVfZW5hYmxlZCA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSB2YXIgbVByZXNzZWRTdHJva2VDb2xvcjogSW50ID0gMCAgLy9zdGF0ZV9wcmVzc2VkID0gdHJ1ZQogICAgICAgIHByaXZhdGUgdmFyIG1TZWxlY3RlZFN0cm9rZUNvbG9yOiBJbnQgPSAwIC8vc3RhdGVfc2VsZWN0ZWQgPSB0cnVlCiAgICAgICAgcHJpdmF0ZSB2YXIgbUZvY3VzZWRTdHJva2VDb2xvcjogSW50ID0gMCAgLy9zdGF0ZV9mb2N1c2VkID0gdHJ1ZQogICAgICAgIHByaXZhdGUgdmFyIG1DaGVja2VkU3Ryb2tlQ29sb3I6IEludCA9IDAgIC8vc3RhdGVfY2hlY2tlZCA9IHRydWUKICAgICAgICBwcml2YXRlIHZhciBtQ29ybmVyUmFkaXVzOiBJbnQgPSAwICAgICAgICAvL2Nvcm5lciByYWRpdXMKCiAgICAgICAgcHJpdmF0ZSB2YXIgaGFzU2V0RGlzYWJsZWRCZ0NvbG9yID0gZmFsc2UKICAgICAgICBwcml2YXRlIHZhciBoYXNTZXRQcmVzc2VkQmdDb2xvciA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSB2YXIgaGFzU2V0U2VsZWN0ZWRCZ0NvbG9yID0gZmFsc2UKICAgICAgICBwcml2YXRlIHZhbCBoYXNTZXRGb2N1c2VkQmdDb2xvciA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSB2YXIgaGFzU2V0Q2hlY2tlZEJnQ29sb3IgPSBmYWxzZQoKICAgICAgICBwcml2YXRlIHZhciBoYXNTZXREaXNhYmxlZFN0cm9rZUNvbG9yID0gZmFsc2UKICAgICAgICBwcml2YXRlIHZhciBoYXNTZXRQcmVzc2VkU3Ryb2tlQ29sb3IgPSBmYWxzZQogICAgICAgIHByaXZhdGUgdmFyIGhhc1NldFNlbGVjdGVkU3Ryb2tlQ29sb3IgPSBmYWxzZQogICAgICAgIHByaXZhdGUgdmFyIGhhc1NldEZvY3VzZWRTdHJva2VDb2xvciA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSB2YXIgaGFzU2V0Q2hlY2tlZFN0cm9rZUNvbG9yID0gZmFsc2UKCiAgICAgICAgQEludERlZigKICAgICAgICAgICAgR3JhZGllbnREcmF3YWJsZS5SRUNUQU5HTEUsCiAgICAgICAgICAgIEdyYWRpZW50RHJhd2FibGUuT1ZBTCwKICAgICAgICAgICAgR3JhZGllbnREcmF3YWJsZS5MSU5FLAogICAgICAgICAgICBHcmFkaWVudERyYXdhYmxlLlJJTkcKICAgICAgICApCiAgICAgICAgcHJpdmF0ZSBhbm5vdGF0aW9uIGNsYXNzIFNoYXBlCgogICAgICAgIGluaXQgewogICAgICAgICAgICAvL2luaXRpYWxpemUgZGVmYXVsdCB2YWx1ZXMKICAgICAgICAgICAgbVNoYXBlID0gR3JhZGllbnREcmF3YWJsZS5SRUNUQU5HTEUKICAgICAgICAgICAgbURlZmF1bHRCZ0NvbG9yID0gQ29sb3IuVFJBTlNQQVJFTlQKICAgICAgICAgICAgbURpc2FibGVkQmdDb2xvciA9IENvbG9yLlRSQU5TUEFSRU5UCiAgICAgICAgICAgIG1QcmVzc2VkQmdDb2xvciA9IENvbG9yLlRSQU5TUEFSRU5UCiAgICAgICAgICAgIG1TZWxlY3RlZEJnQ29sb3IgPSBDb2xvci5UUkFOU1BBUkVOVAogICAgICAgICAgICBtRm9jdXNlZEJnQ29sb3IgPSBDb2xvci5UUkFOU1BBUkVOVAogICAgICAgICAgICBtU3Ryb2tlV2lkdGggPSAwCiAgICAgICAgICAgIG1EZWZhdWx0U3Ryb2tlQ29sb3IgPSBDb2xvci5UUkFOU1BBUkVOVAogICAgICAgICAgICBtRGlzYWJsZWRTdHJva2VDb2xvciA9IENvbG9yLlRSQU5TUEFSRU5UCiAgICAgICAgICAgIG1QcmVzc2VkU3Ryb2tlQ29sb3IgPSBDb2xvci5UUkFOU1BBUkVOVAogICAgICAgICAgICBtU2VsZWN0ZWRTdHJva2VDb2xvciA9IENvbG9yLlRSQU5TUEFSRU5UCiAgICAgICAgICAgIG1Gb2N1c2VkU3Ryb2tlQ29sb3IgPSBDb2xvci5UUkFOU1BBUkVOVAogICAgICAgICAgICBtQ29ybmVyUmFkaXVzID0gMAogICAgICAgIH0KCiAgICAgICAgZnVuIHNldFNoYXBlKEBTaGFwZSBzaGFwZTogSW50KTogU2hhcGVTZWxlY3RvciB7CiAgICAgICAgICAgIG1TaGFwZSA9IHNoYXBlCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICBmdW4gc2V0RGVmYXVsdEJnQ29sb3IoQENvbG9ySW50IGNvbG9yOiBJbnQpOiBTaGFwZVNlbGVjdG9yIHsKICAgICAgICAgICAgbURlZmF1bHRCZ0NvbG9yID0gY29sb3IKICAgICAgICAgICAgaWYgKCFoYXNTZXREaXNhYmxlZEJnQ29sb3IpCiAgICAgICAgICAgICAgICBtRGlzYWJsZWRCZ0NvbG9yID0gY29sb3IKICAgICAgICAgICAgaWYgKCFoYXNTZXRQcmVzc2VkQmdDb2xvcikKICAgICAgICAgICAgICAgIG1QcmVzc2VkQmdDb2xvciA9IGNvbG9yCiAgICAgICAgICAgIGlmICghaGFzU2V0U2VsZWN0ZWRCZ0NvbG9yKQogICAgICAgICAgICAgICAgbVNlbGVjdGVkQmdDb2xvciA9IGNvbG9yCiAgICAgICAgICAgIGlmICghaGFzU2V0Rm9jdXNlZEJnQ29sb3IpCiAgICAgICAgICAgICAgICBtRm9jdXNlZEJnQ29sb3IgPSBjb2xvcgogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldERpc2FibGVkQmdDb2xvcihAQ29sb3JJbnQgY29sb3I6IEludCk6IFNoYXBlU2VsZWN0b3IgewogICAgICAgICAgICBtRGlzYWJsZWRCZ0NvbG9yID0gY29sb3IKICAgICAgICAgICAgaGFzU2V0RGlzYWJsZWRCZ0NvbG9yID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldFByZXNzZWRCZ0NvbG9yKEBDb2xvckludCBjb2xvcjogSW50KTogU2hhcGVTZWxlY3RvciB7CiAgICAgICAgICAgIG1QcmVzc2VkQmdDb2xvciA9IGNvbG9yCiAgICAgICAgICAgIGhhc1NldFByZXNzZWRCZ0NvbG9yID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldFNlbGVjdGVkQmdDb2xvcihAQ29sb3JJbnQgY29sb3I6IEludCk6IFNoYXBlU2VsZWN0b3IgewogICAgICAgICAgICBtU2VsZWN0ZWRCZ0NvbG9yID0gY29sb3IKICAgICAgICAgICAgaGFzU2V0U2VsZWN0ZWRCZ0NvbG9yID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldEZvY3VzZWRCZ0NvbG9yKEBDb2xvckludCBjb2xvcjogSW50KTogU2hhcGVTZWxlY3RvciB7CiAgICAgICAgICAgIG1Gb2N1c2VkQmdDb2xvciA9IGNvbG9yCiAgICAgICAgICAgIGhhc1NldFByZXNzZWRCZ0NvbG9yID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldENoZWNrZWRCZ0NvbG9yKEBDb2xvckludCBjb2xvcjogSW50KTogU2hhcGVTZWxlY3RvciB7CiAgICAgICAgICAgIG1DaGVja2VkQmdDb2xvciA9IGNvbG9yCiAgICAgICAgICAgIGhhc1NldENoZWNrZWRCZ0NvbG9yID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldFN0cm9rZVdpZHRoKEBEaW1lbnNpb24gd2lkdGg6IEludCk6IFNoYXBlU2VsZWN0b3IgewogICAgICAgICAgICBtU3Ryb2tlV2lkdGggPSB3aWR0aAogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldERlZmF1bHRTdHJva2VDb2xvcihAQ29sb3JJbnQgY29sb3I6IEludCk6IFNoYXBlU2VsZWN0b3IgewogICAgICAgICAgICBtRGVmYXVsdFN0cm9rZUNvbG9yID0gY29sb3IKICAgICAgICAgICAgaWYgKCFoYXNTZXREaXNhYmxlZFN0cm9rZUNvbG9yKQogICAgICAgICAgICAgICAgbURpc2FibGVkU3Ryb2tlQ29sb3IgPSBjb2xvcgogICAgICAgICAgICBpZiAoIWhhc1NldFByZXNzZWRTdHJva2VDb2xvcikKICAgICAgICAgICAgICAgIG1QcmVzc2VkU3Ryb2tlQ29sb3IgPSBjb2xvcgogICAgICAgICAgICBpZiAoIWhhc1NldFNlbGVjdGVkU3Ryb2tlQ29sb3IpCiAgICAgICAgICAgICAgICBtU2VsZWN0ZWRTdHJva2VDb2xvciA9IGNvbG9yCiAgICAgICAgICAgIGlmICghaGFzU2V0Rm9jdXNlZFN0cm9rZUNvbG9yKQogICAgICAgICAgICAgICAgbUZvY3VzZWRTdHJva2VDb2xvciA9IGNvbG9yCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICBmdW4gc2V0RGlzYWJsZWRTdHJva2VDb2xvcihAQ29sb3JJbnQgY29sb3I6IEludCk6IFNoYXBlU2VsZWN0b3IgewogICAgICAgICAgICBtRGlzYWJsZWRTdHJva2VDb2xvciA9IGNvbG9yCiAgICAgICAgICAgIGhhc1NldERpc2FibGVkU3Ryb2tlQ29sb3IgPSB0cnVlCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICBmdW4gc2V0UHJlc3NlZFN0cm9rZUNvbG9yKEBDb2xvckludCBjb2xvcjogSW50KTogU2hhcGVTZWxlY3RvciB7CiAgICAgICAgICAgIG1QcmVzc2VkU3Ryb2tlQ29sb3IgPSBjb2xvcgogICAgICAgICAgICBoYXNTZXRQcmVzc2VkU3Ryb2tlQ29sb3IgPSB0cnVlCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICBmdW4gc2V0U2VsZWN0ZWRTdHJva2VDb2xvcihAQ29sb3JJbnQgY29sb3I6IEludCk6IFNoYXBlU2VsZWN0b3IgewogICAgICAgICAgICBtU2VsZWN0ZWRTdHJva2VDb2xvciA9IGNvbG9yCiAgICAgICAgICAgIGhhc1NldFNlbGVjdGVkU3Ryb2tlQ29sb3IgPSB0cnVlCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICBmdW4gc2V0Q2hlY2tlZFN0cm9rZUNvbG9yKEBDb2xvckludCBjb2xvcjogSW50KTogU2hhcGVTZWxlY3RvciB7CiAgICAgICAgICAgIG1DaGVja2VkU3Ryb2tlQ29sb3IgPSBjb2xvcgogICAgICAgICAgICBoYXNTZXRDaGVja2VkU3Ryb2tlQ29sb3IgPSB0cnVlCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICBmdW4gc2V0Rm9jdXNlZFN0cm9rZUNvbG9yKEBDb2xvckludCBjb2xvcjogSW50KTogU2hhcGVTZWxlY3RvciB7CiAgICAgICAgICAgIG1Gb2N1c2VkU3Ryb2tlQ29sb3IgPSBjb2xvcgogICAgICAgICAgICBoYXNTZXRGb2N1c2VkU3Ryb2tlQ29sb3IgPSB0cnVlCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICBmdW4gc2V0Q29ybmVyUmFkaXVzKEBEaW1lbnNpb24gcmFkaXVzOiBJbnQpOiBTaGFwZVNlbGVjdG9yIHsKICAgICAgICAgICAgbUNvcm5lclJhZGl1cyA9IHJhZGl1cwogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIGNyZWF0ZSgpOiBTdGF0ZUxpc3REcmF3YWJsZSB7CiAgICAgICAgICAgIHZhbCBzZWxlY3RvciA9IFN0YXRlTGlzdERyYXdhYmxlKCkKCiAgICAgICAgICAgIC8vZW5hYmxlZCA9IGZhbHNlCiAgICAgICAgICAgIGlmIChoYXNTZXREaXNhYmxlZEJnQ29sb3IgfHwgaGFzU2V0RGlzYWJsZWRTdHJva2VDb2xvcikgewogICAgICAgICAgICAgICAgdmFsIGRpc2FibGVkU2hhcGUgPSBnZXRJdGVtU2hhcGUoCiAgICAgICAgICAgICAgICAgICAgbVNoYXBlLCBtQ29ybmVyUmFkaXVzLAogICAgICAgICAgICAgICAgICAgIG1EaXNhYmxlZEJnQ29sb3IsIG1TdHJva2VXaWR0aCwgbURpc2FibGVkU3Ryb2tlQ29sb3IKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIHNlbGVjdG9yLmFkZFN0YXRlKGludEFycmF5T2YoLWFuZHJvaWQuUi5hdHRyLnN0YXRlX2VuYWJsZWQpLCBkaXNhYmxlZFNoYXBlKQogICAgICAgICAgICB9CgogICAgICAgICAgICAvL3ByZXNzZWQgPSB0cnVlCiAgICAgICAgICAgIGlmIChoYXNTZXRQcmVzc2VkQmdDb2xvciB8fCBoYXNTZXRQcmVzc2VkU3Ryb2tlQ29sb3IpIHsKICAgICAgICAgICAgICAgIHZhbCBwcmVzc2VkU2hhcGUgPSBnZXRJdGVtU2hhcGUoCiAgICAgICAgICAgICAgICAgICAgbVNoYXBlLCBtQ29ybmVyUmFkaXVzLAogICAgICAgICAgICAgICAgICAgIG1QcmVzc2VkQmdDb2xvciwgbVN0cm9rZVdpZHRoLCBtUHJlc3NlZFN0cm9rZUNvbG9yCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBzZWxlY3Rvci5hZGRTdGF0ZShpbnRBcnJheU9mKGFuZHJvaWQuUi5hdHRyLnN0YXRlX3ByZXNzZWQpLCBwcmVzc2VkU2hhcGUpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIC8vc2VsZWN0ZWQgPSB0cnVlCiAgICAgICAgICAgIGlmIChoYXNTZXRTZWxlY3RlZEJnQ29sb3IgfHwgaGFzU2V0U2VsZWN0ZWRTdHJva2VDb2xvcikgewogICAgICAgICAgICAgICAgdmFsIHNlbGVjdGVkU2hhcGUgPSBnZXRJdGVtU2hhcGUoCiAgICAgICAgICAgICAgICAgICAgbVNoYXBlLCBtQ29ybmVyUmFkaXVzLAogICAgICAgICAgICAgICAgICAgIG1TZWxlY3RlZEJnQ29sb3IsIG1TdHJva2VXaWR0aCwgbVNlbGVjdGVkU3Ryb2tlQ29sb3IKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIHNlbGVjdG9yLmFkZFN0YXRlKGludEFycmF5T2YoYW5kcm9pZC5SLmF0dHIuc3RhdGVfc2VsZWN0ZWQpLCBzZWxlY3RlZFNoYXBlKQogICAgICAgICAgICB9CgogICAgICAgICAgICAvL2ZvY3VzZWQgPSB0cnVlCiAgICAgICAgICAgIGlmIChoYXNTZXRGb2N1c2VkQmdDb2xvciB8fCBoYXNTZXRGb2N1c2VkU3Ryb2tlQ29sb3IpIHsKICAgICAgICAgICAgICAgIHZhbCBmb2N1c2VkU2hhcGUgPSBnZXRJdGVtU2hhcGUoCiAgICAgICAgICAgICAgICAgICAgbVNoYXBlLCBtQ29ybmVyUmFkaXVzLAogICAgICAgICAgICAgICAgICAgIG1Gb2N1c2VkQmdDb2xvciwgbVN0cm9rZVdpZHRoLCBtRm9jdXNlZFN0cm9rZUNvbG9yCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBzZWxlY3Rvci5hZGRTdGF0ZShpbnRBcnJheU9mKGFuZHJvaWQuUi5hdHRyLnN0YXRlX2ZvY3VzZWQpLCBmb2N1c2VkU2hhcGUpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIC8vY2hlY2tlZCA9IHRydWUKICAgICAgICAgICAgaWYgKGhhc1NldENoZWNrZWRCZ0NvbG9yIHx8IGhhc1NldENoZWNrZWRTdHJva2VDb2xvcikgewogICAgICAgICAgICAgICAgdmFsIGNoZWNrZWRTaGFwZSA9IGdldEl0ZW1TaGFwZSgKICAgICAgICAgICAgICAgICAgICBtU2hhcGUsIG1Db3JuZXJSYWRpdXMsCiAgICAgICAgICAgICAgICAgICAgbUNoZWNrZWRCZ0NvbG9yLCBtU3Ryb2tlV2lkdGgsIG1DaGVja2VkU3Ryb2tlQ29sb3IKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIHNlbGVjdG9yLmFkZFN0YXRlKGludEFycmF5T2YoYW5kcm9pZC5SLmF0dHIuc3RhdGVfY2hlY2tlZCksIGNoZWNrZWRTaGFwZSkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgLy9kZWZhdWx0CiAgICAgICAgICAgIHZhbCBkZWZhdWx0U2hhcGUgPSBnZXRJdGVtU2hhcGUoCiAgICAgICAgICAgICAgICBtU2hhcGUsIG1Db3JuZXJSYWRpdXMsCiAgICAgICAgICAgICAgICBtRGVmYXVsdEJnQ29sb3IsIG1TdHJva2VXaWR0aCwgbURlZmF1bHRTdHJva2VDb2xvcgogICAgICAgICAgICApCiAgICAgICAgICAgIHNlbGVjdG9yLmFkZFN0YXRlKGludEFycmF5T2YoKSwgZGVmYXVsdFNoYXBlKQoKICAgICAgICAgICAgcmV0dXJuIHNlbGVjdG9yCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBnZXRJdGVtU2hhcGUoCiAgICAgICAgICAgIHNoYXBlOiBJbnQsIGNvcm5lclJhZGl1czogSW50LAogICAgICAgICAgICBzb2xpZENvbG9yOiBJbnQsIHN0cm9rZVdpZHRoOiBJbnQsIHN0cm9rZUNvbG9yOiBJbnQKICAgICAgICApOiBHcmFkaWVudERyYXdhYmxlIHsKICAgICAgICAgICAgdmFsIGRyYXdhYmxlID0gR3JhZGllbnREcmF3YWJsZSgpCiAgICAgICAgICAgIGRyYXdhYmxlLnNoYXBlID0gc2hhcGUKICAgICAgICAgICAgZHJhd2FibGUuc2V0U3Ryb2tlKHN0cm9rZVdpZHRoLCBzdHJva2VDb2xvcikKICAgICAgICAgICAgZHJhd2FibGUuY29ybmVyUmFkaXVzID0gY29ybmVyUmFkaXVzLnRvRmxvYXQoKQogICAgICAgICAgICBkcmF3YWJsZS5zZXRDb2xvcihzb2xpZENvbG9yKQogICAgICAgICAgICByZXR1cm4gZHJhd2FibGUKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDotYTmupBEcmF3YWJsZVNlbGVjdG9yCiAgICAgKgogICAgICogQGF1dGhvciBoankKICAgICAqIGNyZWF0ZWQgYXQgMjAxNy8xMi8xMSAyMjozNAogICAgICovCiAgICBAU3VwcHJlc3MoIk1lbWJlclZpc2liaWxpdHlDYW5CZVByaXZhdGUiKQogICAgY2xhc3MgRHJhd2FibGVTZWxlY3RvciB7CgogICAgICAgIHByaXZhdGUgdmFyIG1EZWZhdWx0RHJhd2FibGU6IERyYXdhYmxlPyA9IG51bGwKICAgICAgICBwcml2YXRlIHZhciBtRGlzYWJsZWREcmF3YWJsZTogRHJhd2FibGU/ID0gbnVsbAogICAgICAgIHByaXZhdGUgdmFyIG1QcmVzc2VkRHJhd2FibGU6IERyYXdhYmxlPyA9IG51bGwKICAgICAgICBwcml2YXRlIHZhciBtU2VsZWN0ZWREcmF3YWJsZTogRHJhd2FibGU/ID0gbnVsbAogICAgICAgIHByaXZhdGUgdmFyIG1Gb2N1c2VkRHJhd2FibGU6IERyYXdhYmxlPyA9IG51bGwKCiAgICAgICAgcHJpdmF0ZSB2YXIgaGFzU2V0RGlzYWJsZWREcmF3YWJsZSA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSB2YXIgaGFzU2V0UHJlc3NlZERyYXdhYmxlID0gZmFsc2UKICAgICAgICBwcml2YXRlIHZhciBoYXNTZXRTZWxlY3RlZERyYXdhYmxlID0gZmFsc2UKICAgICAgICBwcml2YXRlIHZhciBoYXNTZXRGb2N1c2VkRHJhd2FibGUgPSBmYWxzZQoKICAgICAgICBpbml0IHsKICAgICAgICAgICAgbURlZmF1bHREcmF3YWJsZSA9IENvbG9yRHJhd2FibGUoQ29sb3IuVFJBTlNQQVJFTlQpCiAgICAgICAgfQoKICAgICAgICBmdW4gc2V0RGVmYXVsdERyYXdhYmxlKGRyYXdhYmxlOiBEcmF3YWJsZT8pOiBEcmF3YWJsZVNlbGVjdG9yIHsKICAgICAgICAgICAgbURlZmF1bHREcmF3YWJsZSA9IGRyYXdhYmxlCiAgICAgICAgICAgIGlmICghaGFzU2V0RGlzYWJsZWREcmF3YWJsZSkKICAgICAgICAgICAgICAgIG1EaXNhYmxlZERyYXdhYmxlID0gZHJhd2FibGUKICAgICAgICAgICAgaWYgKCFoYXNTZXRQcmVzc2VkRHJhd2FibGUpCiAgICAgICAgICAgICAgICBtUHJlc3NlZERyYXdhYmxlID0gZHJhd2FibGUKICAgICAgICAgICAgaWYgKCFoYXNTZXRTZWxlY3RlZERyYXdhYmxlKQogICAgICAgICAgICAgICAgbVNlbGVjdGVkRHJhd2FibGUgPSBkcmF3YWJsZQogICAgICAgICAgICBpZiAoIWhhc1NldEZvY3VzZWREcmF3YWJsZSkKICAgICAgICAgICAgICAgIG1Gb2N1c2VkRHJhd2FibGUgPSBkcmF3YWJsZQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldERpc2FibGVkRHJhd2FibGUoZHJhd2FibGU6IERyYXdhYmxlPyk6IERyYXdhYmxlU2VsZWN0b3IgewogICAgICAgICAgICBtRGlzYWJsZWREcmF3YWJsZSA9IGRyYXdhYmxlCiAgICAgICAgICAgIGhhc1NldERpc2FibGVkRHJhd2FibGUgPSB0cnVlCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICBmdW4gc2V0UHJlc3NlZERyYXdhYmxlKGRyYXdhYmxlOiBEcmF3YWJsZT8pOiBEcmF3YWJsZVNlbGVjdG9yIHsKICAgICAgICAgICAgbVByZXNzZWREcmF3YWJsZSA9IGRyYXdhYmxlCiAgICAgICAgICAgIGhhc1NldFByZXNzZWREcmF3YWJsZSA9IHRydWUKICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICB9CgogICAgICAgIGZ1biBzZXRTZWxlY3RlZERyYXdhYmxlKGRyYXdhYmxlOiBEcmF3YWJsZT8pOiBEcmF3YWJsZVNlbGVjdG9yIHsKICAgICAgICAgICAgbVNlbGVjdGVkRHJhd2FibGUgPSBkcmF3YWJsZQogICAgICAgICAgICBoYXNTZXRTZWxlY3RlZERyYXdhYmxlID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldEZvY3VzZWREcmF3YWJsZShkcmF3YWJsZTogRHJhd2FibGU/KTogRHJhd2FibGVTZWxlY3RvciB7CiAgICAgICAgICAgIG1Gb2N1c2VkRHJhd2FibGUgPSBkcmF3YWJsZQogICAgICAgICAgICBoYXNTZXRGb2N1c2VkRHJhd2FibGUgPSB0cnVlCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICBmdW4gY3JlYXRlKCk6IFN0YXRlTGlzdERyYXdhYmxlIHsKICAgICAgICAgICAgdmFsIHNlbGVjdG9yID0gU3RhdGVMaXN0RHJhd2FibGUoKQogICAgICAgICAgICBpZiAoaGFzU2V0RGlzYWJsZWREcmF3YWJsZSkKICAgICAgICAgICAgICAgIHNlbGVjdG9yLmFkZFN0YXRlKGludEFycmF5T2YoLWFuZHJvaWQuUi5hdHRyLnN0YXRlX2VuYWJsZWQpLCBtRGlzYWJsZWREcmF3YWJsZSkKICAgICAgICAgICAgaWYgKGhhc1NldFByZXNzZWREcmF3YWJsZSkKICAgICAgICAgICAgICAgIHNlbGVjdG9yLmFkZFN0YXRlKGludEFycmF5T2YoYW5kcm9pZC5SLmF0dHIuc3RhdGVfcHJlc3NlZCksIG1QcmVzc2VkRHJhd2FibGUpCiAgICAgICAgICAgIGlmIChoYXNTZXRTZWxlY3RlZERyYXdhYmxlKQogICAgICAgICAgICAgICAgc2VsZWN0b3IuYWRkU3RhdGUoaW50QXJyYXlPZihhbmRyb2lkLlIuYXR0ci5zdGF0ZV9zZWxlY3RlZCksIG1TZWxlY3RlZERyYXdhYmxlKQogICAgICAgICAgICBpZiAoaGFzU2V0Rm9jdXNlZERyYXdhYmxlKQogICAgICAgICAgICAgICAgc2VsZWN0b3IuYWRkU3RhdGUoaW50QXJyYXlPZihhbmRyb2lkLlIuYXR0ci5zdGF0ZV9mb2N1c2VkKSwgbUZvY3VzZWREcmF3YWJsZSkKICAgICAgICAgICAgc2VsZWN0b3IuYWRkU3RhdGUoaW50QXJyYXlPZigpLCBtRGVmYXVsdERyYXdhYmxlKQogICAgICAgICAgICByZXR1cm4gc2VsZWN0b3IKICAgICAgICB9CgogICAgICAgIGZ1biBzZXREZWZhdWx0RHJhd2FibGUoY29udGV4dDogQ29udGV4dCwgQERyYXdhYmxlUmVzIGRyYXdhYmxlUmVzOiBJbnQpOiBEcmF3YWJsZVNlbGVjdG9yIHsKICAgICAgICAgICAgcmV0dXJuIHNldERlZmF1bHREcmF3YWJsZShDb250ZXh0Q29tcGF0LmdldERyYXdhYmxlKGNvbnRleHQsIGRyYXdhYmxlUmVzKSkKICAgICAgICB9CgogICAgICAgIGZ1biBzZXREaXNhYmxlZERyYXdhYmxlKGNvbnRleHQ6IENvbnRleHQsIEBEcmF3YWJsZVJlcyBkcmF3YWJsZVJlczogSW50KTogRHJhd2FibGVTZWxlY3RvciB7CiAgICAgICAgICAgIHJldHVybiBzZXREaXNhYmxlZERyYXdhYmxlKENvbnRleHRDb21wYXQuZ2V0RHJhd2FibGUoY29udGV4dCwgZHJhd2FibGVSZXMpKQogICAgICAgIH0KCiAgICAgICAgZnVuIHNldFByZXNzZWREcmF3YWJsZShjb250ZXh0OiBDb250ZXh0LCBARHJhd2FibGVSZXMgZHJhd2FibGVSZXM6IEludCk6IERyYXdhYmxlU2VsZWN0b3IgewogICAgICAgICAgICByZXR1cm4gc2V0UHJlc3NlZERyYXdhYmxlKENvbnRleHRDb21wYXQuZ2V0RHJhd2FibGUoY29udGV4dCwgZHJhd2FibGVSZXMpKQogICAgICAgIH0KCiAgICAgICAgZnVuIHNldFNlbGVjdGVkRHJhd2FibGUoY29udGV4dDogQ29udGV4dCwgQERyYXdhYmxlUmVzIGRyYXdhYmxlUmVzOiBJbnQpOiBEcmF3YWJsZVNlbGVjdG9yIHsKICAgICAgICAgICAgcmV0dXJuIHNldFNlbGVjdGVkRHJhd2FibGUoQ29udGV4dENvbXBhdC5nZXREcmF3YWJsZShjb250ZXh0LCBkcmF3YWJsZVJlcykpCiAgICAgICAgfQoKICAgICAgICBmdW4gc2V0Rm9jdXNlZERyYXdhYmxlKGNvbnRleHQ6IENvbnRleHQsIEBEcmF3YWJsZVJlcyBkcmF3YWJsZVJlczogSW50KTogRHJhd2FibGVTZWxlY3RvciB7CiAgICAgICAgICAgIHJldHVybiBzZXRGb2N1c2VkRHJhd2FibGUoQ29udGV4dENvbXBhdC5nZXREcmF3YWJsZShjb250ZXh0LCBkcmF3YWJsZVJlcykpCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog6aKc6ImyQ29sb3JTZWxlY3RvcgogICAgICoKICAgICAqIEBhdXRob3IgaGp5CiAgICAgKiBjcmVhdGVkIGF0IDIwMTcvMTIvMTEgMjI6MjYKICAgICAqLwogICAgY2xhc3MgQ29sb3JTZWxlY3RvciB7CgogICAgICAgIHByaXZhdGUgdmFyIG1EZWZhdWx0Q29sb3I6IEludCA9IDAKICAgICAgICBwcml2YXRlIHZhciBtRGlzYWJsZWRDb2xvcjogSW50ID0gMAogICAgICAgIHByaXZhdGUgdmFyIG1QcmVzc2VkQ29sb3I6IEludCA9IDAKICAgICAgICBwcml2YXRlIHZhciBtU2VsZWN0ZWRDb2xvcjogSW50ID0gMAogICAgICAgIHByaXZhdGUgdmFyIG1Gb2N1c2VkQ29sb3I6IEludCA9IDAKICAgICAgICBwcml2YXRlIHZhciBtQ2hlY2tlZENvbG9yOiBJbnQgPSAwCgogICAgICAgIHByaXZhdGUgdmFyIGhhc1NldERpc2FibGVkQ29sb3IgPSBmYWxzZQogICAgICAgIHByaXZhdGUgdmFyIGhhc1NldFByZXNzZWRDb2xvciA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSB2YXIgaGFzU2V0U2VsZWN0ZWRDb2xvciA9IGZhbHNlCiAgICAgICAgcHJpdmF0ZSB2YXIgaGFzU2V0Rm9jdXNlZENvbG9yID0gZmFsc2UKICAgICAgICBwcml2YXRlIHZhciBoYXNTZXRDaGVja2VkQ29sb3IgPSBmYWxzZQoKICAgICAgICBpbml0IHsKICAgICAgICAgICAgbURlZmF1bHRDb2xvciA9IENvbG9yLkJMQUNLCiAgICAgICAgICAgIG1EaXNhYmxlZENvbG9yID0gQ29sb3IuR1JBWQogICAgICAgICAgICBtUHJlc3NlZENvbG9yID0gQ29sb3IuQkxBQ0sKICAgICAgICAgICAgbVNlbGVjdGVkQ29sb3IgPSBDb2xvci5CTEFDSwogICAgICAgICAgICBtRm9jdXNlZENvbG9yID0gQ29sb3IuQkxBQ0sKICAgICAgICB9CgogICAgICAgIGZ1biBzZXREZWZhdWx0Q29sb3IoQENvbG9ySW50IGNvbG9yOiBJbnQpOiBDb2xvclNlbGVjdG9yIHsKICAgICAgICAgICAgbURlZmF1bHRDb2xvciA9IGNvbG9yCiAgICAgICAgICAgIGlmICghaGFzU2V0RGlzYWJsZWRDb2xvcikKICAgICAgICAgICAgICAgIG1EaXNhYmxlZENvbG9yID0gY29sb3IKICAgICAgICAgICAgaWYgKCFoYXNTZXRQcmVzc2VkQ29sb3IpCiAgICAgICAgICAgICAgICBtUHJlc3NlZENvbG9yID0gY29sb3IKICAgICAgICAgICAgaWYgKCFoYXNTZXRTZWxlY3RlZENvbG9yKQogICAgICAgICAgICAgICAgbVNlbGVjdGVkQ29sb3IgPSBjb2xvcgogICAgICAgICAgICBpZiAoIWhhc1NldEZvY3VzZWRDb2xvcikKICAgICAgICAgICAgICAgIG1Gb2N1c2VkQ29sb3IgPSBjb2xvcgogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldERpc2FibGVkQ29sb3IoQENvbG9ySW50IGNvbG9yOiBJbnQpOiBDb2xvclNlbGVjdG9yIHsKICAgICAgICAgICAgbURpc2FibGVkQ29sb3IgPSBjb2xvcgogICAgICAgICAgICBoYXNTZXREaXNhYmxlZENvbG9yID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldFByZXNzZWRDb2xvcihAQ29sb3JJbnQgY29sb3I6IEludCk6IENvbG9yU2VsZWN0b3IgewogICAgICAgICAgICBtUHJlc3NlZENvbG9yID0gY29sb3IKICAgICAgICAgICAgaGFzU2V0UHJlc3NlZENvbG9yID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldFNlbGVjdGVkQ29sb3IoQENvbG9ySW50IGNvbG9yOiBJbnQpOiBDb2xvclNlbGVjdG9yIHsKICAgICAgICAgICAgbVNlbGVjdGVkQ29sb3IgPSBjb2xvcgogICAgICAgICAgICBoYXNTZXRTZWxlY3RlZENvbG9yID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldEZvY3VzZWRDb2xvcihAQ29sb3JJbnQgY29sb3I6IEludCk6IENvbG9yU2VsZWN0b3IgewogICAgICAgICAgICBtRm9jdXNlZENvbG9yID0gY29sb3IKICAgICAgICAgICAgaGFzU2V0Rm9jdXNlZENvbG9yID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIHNldENoZWNrZWRDb2xvcihAQ29sb3JJbnQgY29sb3I6IEludCk6IENvbG9yU2VsZWN0b3IgewogICAgICAgICAgICBtQ2hlY2tlZENvbG9yID0gY29sb3IKICAgICAgICAgICAgaGFzU2V0Q2hlY2tlZENvbG9yID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIGNyZWF0ZSgpOiBDb2xvclN0YXRlTGlzdCB7CiAgICAgICAgICAgIHZhbCBjb2xvcnMgPSBpbnRBcnJheU9mKAogICAgICAgICAgICAgICAgaWYgKGhhc1NldERpc2FibGVkQ29sb3IpIG1EaXNhYmxlZENvbG9yIGVsc2UgbURlZmF1bHRDb2xvciwKICAgICAgICAgICAgICAgIGlmIChoYXNTZXRQcmVzc2VkQ29sb3IpIG1QcmVzc2VkQ29sb3IgZWxzZSBtRGVmYXVsdENvbG9yLAogICAgICAgICAgICAgICAgaWYgKGhhc1NldFNlbGVjdGVkQ29sb3IpIG1TZWxlY3RlZENvbG9yIGVsc2UgbURlZmF1bHRDb2xvciwKICAgICAgICAgICAgICAgIGlmIChoYXNTZXRGb2N1c2VkQ29sb3IpIG1Gb2N1c2VkQ29sb3IgZWxzZSBtRGVmYXVsdENvbG9yLAogICAgICAgICAgICAgICAgaWYgKGhhc1NldENoZWNrZWRDb2xvcikgbUNoZWNrZWRDb2xvciBlbHNlIG1EZWZhdWx0Q29sb3IsCiAgICAgICAgICAgICAgICBtRGVmYXVsdENvbG9yCiAgICAgICAgICAgICkKICAgICAgICAgICAgdmFsIHN0YXRlcyA9IGFycmF5T2ZOdWxsczxJbnRBcnJheT4oNikKICAgICAgICAgICAgc3RhdGVzWzBdID0gaW50QXJyYXlPZigtYW5kcm9pZC5SLmF0dHIuc3RhdGVfZW5hYmxlZCkKICAgICAgICAgICAgc3RhdGVzWzFdID0gaW50QXJyYXlPZihhbmRyb2lkLlIuYXR0ci5zdGF0ZV9wcmVzc2VkKQogICAgICAgICAgICBzdGF0ZXNbMl0gPSBpbnRBcnJheU9mKGFuZHJvaWQuUi5hdHRyLnN0YXRlX3NlbGVjdGVkKQogICAgICAgICAgICBzdGF0ZXNbM10gPSBpbnRBcnJheU9mKGFuZHJvaWQuUi5hdHRyLnN0YXRlX2ZvY3VzZWQpCiAgICAgICAgICAgIHN0YXRlc1s0XSA9IGludEFycmF5T2YoYW5kcm9pZC5SLmF0dHIuc3RhdGVfY2hlY2tlZCkKICAgICAgICAgICAgc3RhdGVzWzVdID0gaW50QXJyYXlPZigpCiAgICAgICAgICAgIHJldHVybiBDb2xvclN0YXRlTGlzdChzdGF0ZXMsIGNvbG9ycykKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.lib.theme
+
+import android.content.Context
+import android.content.res.ColorStateList
+import android.graphics.Color
+import android.graphics.drawable.ColorDrawable
+import android.graphics.drawable.Drawable
+import android.graphics.drawable.GradientDrawable
+import android.graphics.drawable.StateListDrawable
+import androidx.annotation.ColorInt
+import androidx.annotation.Dimension
+import androidx.annotation.DrawableRes
+import androidx.annotation.IntDef
+import androidx.core.content.ContextCompat
+
+@Suppress("unused")
+object Selector {
+    fun shapeBuild(): ShapeSelector {
+        return ShapeSelector()
+    }
+
+    fun colorBuild(): ColorSelector {
+        return ColorSelector()
+    }
+
+    fun drawableBuild(): DrawableSelector {
+        return DrawableSelector()
+    }
+
+    /**
+     * 形状ShapeSelector
+     *
+     * @author hjy
+     * created at 2017/12/11 22:26
+     */
+    class ShapeSelector {
+
+        private var mShape: Int = 0               //the shape of background
+        private var mDefaultBgColor: Int = 0      //default background color
+        private var mDisabledBgColor: Int = 0     //state_enabled = false
+        private var mPressedBgColor: Int = 0      //state_pressed = true
+        private var mSelectedBgColor: Int = 0     //state_selected = true
+        private var mFocusedBgColor: Int = 0      //state_focused = true
+        private var mCheckedBgColor: Int = 0      //state_checked = true
+        private var mStrokeWidth: Int = 0         //stroke width in pixel
+        private var mDefaultStrokeColor: Int = 0  //default stroke color
+        private var mDisabledStrokeColor: Int = 0 //state_enabled = false
+        private var mPressedStrokeColor: Int = 0  //state_pressed = true
+        private var mSelectedStrokeColor: Int = 0 //state_selected = true
+        private var mFocusedStrokeColor: Int = 0  //state_focused = true
+        private var mCheckedStrokeColor: Int = 0  //state_checked = true
+        private var mCornerRadius: Int = 0        //corner radius
+
+        private var hasSetDisabledBgColor = false
+        private var hasSetPressedBgColor = false
+        private var hasSetSelectedBgColor = false
+        private val hasSetFocusedBgColor = false
+        private var hasSetCheckedBgColor = false
+
+        private var hasSetDisabledStrokeColor = false
+        private var hasSetPressedStrokeColor = false
+        private var hasSetSelectedStrokeColor = false
+        private var hasSetFocusedStrokeColor = false
+        private var hasSetCheckedStrokeColor = false
+
+        @IntDef(
+            GradientDrawable.RECTANGLE,
+            GradientDrawable.OVAL,
+            GradientDrawable.LINE,
+            GradientDrawable.RING
+        )
+        private annotation class Shape
+
+        init {
+            //initialize default values
+            mShape = GradientDrawable.RECTANGLE
+            mDefaultBgColor = Color.TRANSPARENT
+            mDisabledBgColor = Color.TRANSPARENT
+            mPressedBgColor = Color.TRANSPARENT
+            mSelectedBgColor = Color.TRANSPARENT
+            mFocusedBgColor = Color.TRANSPARENT
+            mStrokeWidth = 0
+            mDefaultStrokeColor = Color.TRANSPARENT
+            mDisabledStrokeColor = Color.TRANSPARENT
+            mPressedStrokeColor = Color.TRANSPARENT
+            mSelectedStrokeColor = Color.TRANSPARENT
+            mFocusedStrokeColor = Color.TRANSPARENT
+            mCornerRadius = 0
+        }
+
+        fun setShape(@Shape shape: Int): ShapeSelector {
+            mShape = shape
+            return this
+        }
+
+        fun setDefaultBgColor(@ColorInt color: Int): ShapeSelector {
+            mDefaultBgColor = color
+            if (!hasSetDisabledBgColor)
+                mDisabledBgColor = color
+            if (!hasSetPressedBgColor)
+                mPressedBgColor = color
+            if (!hasSetSelectedBgColor)
+                mSelectedBgColor = color
+            if (!hasSetFocusedBgColor)
+                mFocusedBgColor = color
+            return this
+        }
+
+        fun setDisabledBgColor(@ColorInt color: Int): ShapeSelector {
+            mDisabledBgColor = color
+            hasSetDisabledBgColor = true
+            return this
+        }
+
+        fun setPressedBgColor(@ColorInt color: Int): ShapeSelector {
+            mPressedBgColor = color
+            hasSetPressedBgColor = true
+            return this
+        }
+
+        fun setSelectedBgColor(@ColorInt color: Int): ShapeSelector {
+            mSelectedBgColor = color
+            hasSetSelectedBgColor = true
+            return this
+        }
+
+        fun setFocusedBgColor(@ColorInt color: Int): ShapeSelector {
+            mFocusedBgColor = color
+            hasSetPressedBgColor = true
+            return this
+        }
+
+        fun setCheckedBgColor(@ColorInt color: Int): ShapeSelector {
+            mCheckedBgColor = color
+            hasSetCheckedBgColor = true
+            return this
+        }
+
+        fun setStrokeWidth(@Dimension width: Int): ShapeSelector {
+            mStrokeWidth = width
+            return this
+        }
+
+        fun setDefaultStrokeColor(@ColorInt color: Int): ShapeSelector {
+            mDefaultStrokeColor = color
+            if (!hasSetDisabledStrokeColor)
+                mDisabledStrokeColor = color
+            if (!hasSetPressedStrokeColor)
+                mPressedStrokeColor = color
+            if (!hasSetSelectedStrokeColor)
+                mSelectedStrokeColor = color
+            if (!hasSetFocusedStrokeColor)
+                mFocusedStrokeColor = color
+            return this
+        }
+
+        fun setDisabledStrokeColor(@ColorInt color: Int): ShapeSelector {
+            mDisabledStrokeColor = color
+            hasSetDisabledStrokeColor = true
+            return this
+        }
+
+        fun setPressedStrokeColor(@ColorInt color: Int): ShapeSelector {
+            mPressedStrokeColor = color
+            hasSetPressedStrokeColor = true
+            return this
+        }
+
+        fun setSelectedStrokeColor(@ColorInt color: Int): ShapeSelector {
+            mSelectedStrokeColor = color
+            hasSetSelectedStrokeColor = true
+            return this
+        }
+
+        fun setCheckedStrokeColor(@ColorInt color: Int): ShapeSelector {
+            mCheckedStrokeColor = color
+            hasSetCheckedStrokeColor = true
+            return this
+        }
+
+        fun setFocusedStrokeColor(@ColorInt color: Int): ShapeSelector {
+            mFocusedStrokeColor = color
+            hasSetFocusedStrokeColor = true
+            return this
+        }
+
+        fun setCornerRadius(@Dimension radius: Int): ShapeSelector {
+            mCornerRadius = radius
+            return this
+        }
+
+        fun create(): StateListDrawable {
+            val selector = StateListDrawable()
+
+            //enabled = false
+            if (hasSetDisabledBgColor || hasSetDisabledStrokeColor) {
+                val disabledShape = getItemShape(
+                    mShape, mCornerRadius,
+                    mDisabledBgColor, mStrokeWidth, mDisabledStrokeColor
+                )
+                selector.addState(intArrayOf(-android.R.attr.state_enabled), disabledShape)
+            }
+
+            //pressed = true
+            if (hasSetPressedBgColor || hasSetPressedStrokeColor) {
+                val pressedShape = getItemShape(
+                    mShape, mCornerRadius,
+                    mPressedBgColor, mStrokeWidth, mPressedStrokeColor
+                )
+                selector.addState(intArrayOf(android.R.attr.state_pressed), pressedShape)
+            }
+
+            //selected = true
+            if (hasSetSelectedBgColor || hasSetSelectedStrokeColor) {
+                val selectedShape = getItemShape(
+                    mShape, mCornerRadius,
+                    mSelectedBgColor, mStrokeWidth, mSelectedStrokeColor
+                )
+                selector.addState(intArrayOf(android.R.attr.state_selected), selectedShape)
+            }
+
+            //focused = true
+            if (hasSetFocusedBgColor || hasSetFocusedStrokeColor) {
+                val focusedShape = getItemShape(
+                    mShape, mCornerRadius,
+                    mFocusedBgColor, mStrokeWidth, mFocusedStrokeColor
+                )
+                selector.addState(intArrayOf(android.R.attr.state_focused), focusedShape)
+            }
+
+            //checked = true
+            if (hasSetCheckedBgColor || hasSetCheckedStrokeColor) {
+                val checkedShape = getItemShape(
+                    mShape, mCornerRadius,
+                    mCheckedBgColor, mStrokeWidth, mCheckedStrokeColor
+                )
+                selector.addState(intArrayOf(android.R.attr.state_checked), checkedShape)
+            }
+
+            //default
+            val defaultShape = getItemShape(
+                mShape, mCornerRadius,
+                mDefaultBgColor, mStrokeWidth, mDefaultStrokeColor
+            )
+            selector.addState(intArrayOf(), defaultShape)
+
+            return selector
+        }
+
+        private fun getItemShape(
+            shape: Int, cornerRadius: Int,
+            solidColor: Int, strokeWidth: Int, strokeColor: Int
+        ): GradientDrawable {
+            val drawable = GradientDrawable()
+            drawable.shape = shape
+            drawable.setStroke(strokeWidth, strokeColor)
+            drawable.cornerRadius = cornerRadius.toFloat()
+            drawable.setColor(solidColor)
+            return drawable
+        }
+    }
+
+    /**
+     * 资源DrawableSelector
+     *
+     * @author hjy
+     * created at 2017/12/11 22:34
+     */
+    @Suppress("MemberVisibilityCanBePrivate")
+    class DrawableSelector {
+
+        private var mDefaultDrawable: Drawable? = null
+        private var mDisabledDrawable: Drawable? = null
+        private var mPressedDrawable: Drawable? = null
+        private var mSelectedDrawable: Drawable? = null
+        private var mFocusedDrawable: Drawable? = null
+
+        private var hasSetDisabledDrawable = false
+        private var hasSetPressedDrawable = false
+        private var hasSetSelectedDrawable = false
+        private var hasSetFocusedDrawable = false
+
+        init {
+            mDefaultDrawable = ColorDrawable(Color.TRANSPARENT)
+        }
+
+        fun setDefaultDrawable(drawable: Drawable?): DrawableSelector {
+            mDefaultDrawable = drawable
+            if (!hasSetDisabledDrawable)
+                mDisabledDrawable = drawable
+            if (!hasSetPressedDrawable)
+                mPressedDrawable = drawable
+            if (!hasSetSelectedDrawable)
+                mSelectedDrawable = drawable
+            if (!hasSetFocusedDrawable)
+                mFocusedDrawable = drawable
+            return this
+        }
+
+        fun setDisabledDrawable(drawable: Drawable?): DrawableSelector {
+            mDisabledDrawable = drawable
+            hasSetDisabledDrawable = true
+            return this
+        }
+
+        fun setPressedDrawable(drawable: Drawable?): DrawableSelector {
+            mPressedDrawable = drawable
+            hasSetPressedDrawable = true
+            return this
+        }
+
+        fun setSelectedDrawable(drawable: Drawable?): DrawableSelector {
+            mSelectedDrawable = drawable
+            hasSetSelectedDrawable = true
+            return this
+        }
+
+        fun setFocusedDrawable(drawable: Drawable?): DrawableSelector {
+            mFocusedDrawable = drawable
+            hasSetFocusedDrawable = true
+            return this
+        }
+
+        fun create(): StateListDrawable {
+            val selector = StateListDrawable()
+            if (hasSetDisabledDrawable)
+                selector.addState(intArrayOf(-android.R.attr.state_enabled), mDisabledDrawable)
+            if (hasSetPressedDrawable)
+                selector.addState(intArrayOf(android.R.attr.state_pressed), mPressedDrawable)
+            if (hasSetSelectedDrawable)
+                selector.addState(intArrayOf(android.R.attr.state_selected), mSelectedDrawable)
+            if (hasSetFocusedDrawable)
+                selector.addState(intArrayOf(android.R.attr.state_focused), mFocusedDrawable)
+            selector.addState(intArrayOf(), mDefaultDrawable)
+            return selector
+        }
+
+        fun setDefaultDrawable(context: Context, @DrawableRes drawableRes: Int): DrawableSelector {
+            return setDefaultDrawable(ContextCompat.getDrawable(context, drawableRes))
+        }
+
+        fun setDisabledDrawable(context: Context, @DrawableRes drawableRes: Int): DrawableSelector {
+            return setDisabledDrawable(ContextCompat.getDrawable(context, drawableRes))
+        }
+
+        fun setPressedDrawable(context: Context, @DrawableRes drawableRes: Int): DrawableSelector {
+            return setPressedDrawable(ContextCompat.getDrawable(context, drawableRes))
+        }
+
+        fun setSelectedDrawable(context: Context, @DrawableRes drawableRes: Int): DrawableSelector {
+            return setSelectedDrawable(ContextCompat.getDrawable(context, drawableRes))
+        }
+
+        fun setFocusedDrawable(context: Context, @DrawableRes drawableRes: Int): DrawableSelector {
+            return setFocusedDrawable(ContextCompat.getDrawable(context, drawableRes))
+        }
+    }
+
+    /**
+     * 颜色ColorSelector
+     *
+     * @author hjy
+     * created at 2017/12/11 22:26
+     */
+    class ColorSelector {
+
+        private var mDefaultColor: Int = 0
+        private var mDisabledColor: Int = 0
+        private var mPressedColor: Int = 0
+        private var mSelectedColor: Int = 0
+        private var mFocusedColor: Int = 0
+        private var mCheckedColor: Int = 0
+
+        private var hasSetDisabledColor = false
+        private var hasSetPressedColor = false
+        private var hasSetSelectedColor = false
+        private var hasSetFocusedColor = false
+        private var hasSetCheckedColor = false
+
+        init {
+            mDefaultColor = Color.BLACK
+            mDisabledColor = Color.GRAY
+            mPressedColor = Color.BLACK
+            mSelectedColor = Color.BLACK
+            mFocusedColor = Color.BLACK
+        }
+
+        fun setDefaultColor(@ColorInt color: Int): ColorSelector {
+            mDefaultColor = color
+            if (!hasSetDisabledColor)
+                mDisabledColor = color
+            if (!hasSetPressedColor)
+                mPressedColor = color
+            if (!hasSetSelectedColor)
+                mSelectedColor = color
+            if (!hasSetFocusedColor)
+                mFocusedColor = color
+            return this
+        }
+
+        fun setDisabledColor(@ColorInt color: Int): ColorSelector {
+            mDisabledColor = color
+            hasSetDisabledColor = true
+            return this
+        }
+
+        fun setPressedColor(@ColorInt color: Int): ColorSelector {
+            mPressedColor = color
+            hasSetPressedColor = true
+            return this
+        }
+
+        fun setSelectedColor(@ColorInt color: Int): ColorSelector {
+            mSelectedColor = color
+            hasSetSelectedColor = true
+            return this
+        }
+
+        fun setFocusedColor(@ColorInt color: Int): ColorSelector {
+            mFocusedColor = color
+            hasSetFocusedColor = true
+            return this
+        }
+
+        fun setCheckedColor(@ColorInt color: Int): ColorSelector {
+            mCheckedColor = color
+            hasSetCheckedColor = true
+            return this
+        }
+
+        fun create(): ColorStateList {
+            val colors = intArrayOf(
+                if (hasSetDisabledColor) mDisabledColor else mDefaultColor,
+                if (hasSetPressedColor) mPressedColor else mDefaultColor,
+                if (hasSetSelectedColor) mSelectedColor else mDefaultColor,
+                if (hasSetFocusedColor) mFocusedColor else mDefaultColor,
+                if (hasSetCheckedColor) mCheckedColor else mDefaultColor,
+                mDefaultColor
+            )
+            val states = arrayOfNulls<IntArray>(6)
+            states[0] = intArrayOf(-android.R.attr.state_enabled)
+            states[1] = intArrayOf(android.R.attr.state_pressed)
+            states[2] = intArrayOf(android.R.attr.state_selected)
+            states[3] = intArrayOf(android.R.attr.state_focused)
+            states[4] = intArrayOf(android.R.attr.state_checked)
+            states[5] = intArrayOf()
+            return ColorStateList(states, colors)
+        }
+    }
+}

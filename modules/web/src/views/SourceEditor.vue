@@ -1,1 +1,43 @@
-PHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9ImVkaXRvciI+CiAgICA8c291cmNlLXRhYi1mb3JtIGNsYXNzPSJsZWZ0IiA6Y29uZmlnPSJjb25maWciIC8+CiAgICA8dG9vbC1iYXIgLz4KICAgIDxzb3VyY2UtdGFiLXRvb2xzIGNsYXNzPSJyaWdodCIgLz4KICA8L2Rpdj4KPC90ZW1wbGF0ZT4KPHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCBib29rU291cmNlQ29uZmlnIGZyb20gJ0AvY29uZmlnL2Jvb2tTb3VyY2VFZGl0Q29uZmlnJwppbXBvcnQgcnNzU291cmNlQ29uZmlnIGZyb20gJ0AvY29uZmlnL3Jzc1NvdXJjZUVkaXRDb25maWcnCmltcG9ydCAnQC9hc3NldHMvc291cmNlZWRpdG9yLmNzcycKaW1wb3J0IHsgdXNlRGFyayB9IGZyb20gJ0B2dWV1c2UvY29yZScKaW1wb3J0IHR5cGUgeyBTb3VyY2VDb25maWcgfSBmcm9tICdAL2NvbmZpZy9zb3VyY2VDb25maWcnCgp1c2VEYXJrKCkKCmxldCBjb25maWc6IFNvdXJjZUNvbmZpZwpjb25zdCBpc0Jvb2tTb3VyY2UgPSByZWY8Ym9vbGVhbj4oL2Jvb2tTb3VyY2UvaS50ZXN0KGxvY2F0aW9uLmhyZWYpKQpwcm92aWRlKCdpc0Jvb2tTb3VyY2UnLCBpc0Jvb2tTb3VyY2UpCmlmIChpc0Jvb2tTb3VyY2UudmFsdWUpIHsKICBjb25maWcgPSBib29rU291cmNlQ29uZmlnIGFzIFNvdXJjZUNvbmZpZwogIGRvY3VtZW50LnRpdGxlID0gJ+S5pua6kOeuoeeQhicKfSBlbHNlIHsKICBjb25maWcgPSByc3NTb3VyY2VDb25maWcgYXMgU291cmNlQ29uZmlnCiAgZG9jdW1lbnQudGl0bGUgPSAn6K6i6ZiF5rqQ566h55CGJwp9Cjwvc2NyaXB0Pgo8c3R5bGUgbGFuZz0ic2NzcyIgc2NvcGVkPgouZWRpdG9yIHsKICBkaXNwbGF5OiBmbGV4OwogIGhlaWdodDogMTAwdmg7CiAgb3ZlcmZsb3c6IGhpZGRlbjsKICAubGVmdCB7CiAgICBmbGV4OiAxOwogICAgbWFyZ2luLWxlZnQ6IDIwcHg7CiAgfQogIC5yaWdodCB7CiAgICBmbGV4OiAxOwogICAgd2lkdGg6IDM2MHB4OwogICAgbWFyZ2luLXJpZ2h0OiAyMHB4OwogIH0KfQo8L3N0eWxlPgo=
+<template>
+  <div class="editor">
+    <source-tab-form class="left" :config="config" />
+    <tool-bar />
+    <source-tab-tools class="right" />
+  </div>
+</template>
+<script setup lang="ts">
+import bookSourceConfig from '@/config/bookSourceEditConfig'
+import rssSourceConfig from '@/config/rssSourceEditConfig'
+import '@/assets/sourceeditor.css'
+import { useDark } from '@vueuse/core'
+import type { SourceConfig } from '@/config/sourceConfig'
+
+useDark()
+
+let config: SourceConfig
+const isBookSource = ref<boolean>(/bookSource/i.test(location.href))
+provide('isBookSource', isBookSource)
+if (isBookSource.value) {
+  config = bookSourceConfig as SourceConfig
+  document.title = '书源管理'
+} else {
+  config = rssSourceConfig as SourceConfig
+  document.title = '订阅源管理'
+}
+</script>
+<style lang="scss" scoped>
+.editor {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+  .left {
+    flex: 1;
+    margin-left: 20px;
+  }
+  .right {
+    flex: 1;
+    width: 360px;
+    margin-right: 20px;
+  }
+}
+</style>

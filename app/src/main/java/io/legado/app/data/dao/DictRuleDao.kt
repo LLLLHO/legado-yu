@@ -1,1 +1,32 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuRGljdFJ1bGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cKCgpARGFvCmludGVyZmFjZSBEaWN0UnVsZURhbyB7CgogICAgQGdldDpRdWVyeSgic2VsZWN0ICogZnJvbSBkaWN0UnVsZXMgb3JkZXIgYnkgc29ydE51bWJlciIpCiAgICB2YWwgYWxsOiBMaXN0PERpY3RSdWxlPgoKICAgIEBnZXQ6UXVlcnkoInNlbGVjdCAqIGZyb20gZGljdFJ1bGVzIHdoZXJlIGVuYWJsZWQgPSAxIG9yZGVyIGJ5IHNvcnROdW1iZXIiKQogICAgdmFsIGVuYWJsZWQ6IExpc3Q8RGljdFJ1bGU+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGRpY3RSdWxlcyBvcmRlciBieSBzb3J0TnVtYmVyIikKICAgIGZ1biBmbG93QWxsKCk6IEZsb3c8TGlzdDxEaWN0UnVsZT4+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGRpY3RSdWxlcyB3aGVyZSBuYW1lID0gOm5hbWUiKQogICAgZnVuIGdldEJ5TmFtZShuYW1lOiBTdHJpbmcpOiBEaWN0UnVsZT8KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biBpbnNlcnQodmFyYXJnIGRpY3RSdWxlOiBEaWN0UnVsZSkKCiAgICBAVXBkYXRlCiAgICBmdW4gdXBkYXRlKHZhcmFyZyBkaWN0UnVsZTogRGljdFJ1bGUpCgogICAgQERlbGV0ZQogICAgZnVuIGRlbGV0ZSh2YXJhcmcgZGljdFJ1bGU6IERpY3RSdWxlKQoKfQ==
+package io.legado.app.data.dao
+
+import androidx.room.*
+import io.legado.app.data.entities.DictRule
+import kotlinx.coroutines.flow.Flow
+
+
+@Dao
+interface DictRuleDao {
+
+    @get:Query("select * from dictRules order by sortNumber")
+    val all: List<DictRule>
+
+    @get:Query("select * from dictRules where enabled = 1 order by sortNumber")
+    val enabled: List<DictRule>
+
+    @Query("select * from dictRules order by sortNumber")
+    fun flowAll(): Flow<List<DictRule>>
+
+    @Query("select * from dictRules where name = :name")
+    fun getByName(name: String): DictRule?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg dictRule: DictRule)
+
+    @Update
+    fun update(vararg dictRule: DictRule)
+
+    @Delete
+    fun delete(vararg dictRule: DictRule)
+
+}

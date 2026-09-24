@@ -1,1 +1,176 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGFsb3VkLnNwZWVjaAoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkh0dHBUVFMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlJlYWRCb29rCgpvYmplY3QgU3BlZWNoUm91dGVTYW5pdGl6ZXIgewoKICAgIGRhdGEgY2xhc3MgQ2xlYW51cFJlc3VsdCgKICAgICAgICB2YWwgY2hhcmFjdGVyQ291bnQ6IEludCA9IDAsCiAgICAgICAgdmFsIGJvb2tDb3VudDogSW50ID0gMCwKICAgICAgICB2YWwgc3BlYWtlckdyb3VwSXRlbUNvdW50OiBJbnQgPSAwLAogICAgICAgIHZhbCBnbG9iYWxDbGVhcmVkOiBCb29sZWFuID0gZmFsc2UKICAgICkgewogICAgICAgIHZhbCBjaGFuZ2VkOiBCb29sZWFuCiAgICAgICAgICAgIGdldCgpID0gY2hhcmFjdGVyQ291bnQgPiAwIHx8IGJvb2tDb3VudCA+IDAgfHwgc3BlYWtlckdyb3VwSXRlbUNvdW50ID4gMCB8fCBnbG9iYWxDbGVhcmVkCiAgICB9CgogICAgZnVuIHZhbGlkT3JOdWxsKAogICAgICAgIHJvdXRlOiBTcGVlY2hSb3V0ZT8sCiAgICAgICAgaHR0cFR0c0xpc3Q6IExpc3Q8SHR0cFRUUz4gPSBhcHBEYi5odHRwVFRTRGFvLmFsbAogICAgKTogU3BlZWNoUm91dGU/IHsKICAgICAgICBpZiAocm91dGUgPT0gbnVsbCB8fCAhcm91dGUuaXNDb25maWd1cmVkKSByZXR1cm4gcm91dGUKICAgICAgICByZXR1cm4gaWYgKGlzVmFsaWQocm91dGUsIGh0dHBUdHNMaXN0KSkgcm91dGUgZWxzZSBudWxsCiAgICB9CgogICAgZnVuIHZhbGlkT3JEZWZhdWx0KAogICAgICAgIHJvdXRlOiBTcGVlY2hSb3V0ZT8sCiAgICAgICAgaHR0cFR0c0xpc3Q6IExpc3Q8SHR0cFRUUz4gPSBhcHBEYi5odHRwVFRTRGFvLmFsbAogICAgKTogU3BlZWNoUm91dGUgewogICAgICAgIHJldHVybiB2YWxpZE9yTnVsbChyb3V0ZSwgaHR0cFR0c0xpc3QpID86IFNwZWVjaFJvdXRlKCkKICAgIH0KCiAgICBmdW4gY2xlYW5EZWxldGVkSHR0cFR0cyhodHRwVFRTOiBIdHRwVFRTKTogQ2xlYW51cFJlc3VsdCB7CiAgICAgICAgdmFsIGRlbGV0ZWRJZCA9IGh0dHBUVFMuaWQudG9TdHJpbmcoKQogICAgICAgIHZhciBjaGFyYWN0ZXJDb3VudCA9IDAKICAgICAgICB2YXIgYm9va0NvdW50ID0gMAoKICAgICAgICBhcHBEYi5ib29rQ2hhcmFjdGVyRGFvLmFsbENoYXJhY3RlcnMoKQogICAgICAgICAgICAuZmlsdGVyIHsgcm91dGVSZWZlcmVuY2VzSHR0cFR0cyhpdC5zcGVlY2hSb3V0ZUpzb24sIGRlbGV0ZWRJZCkgfQogICAgICAgICAgICAuZm9yRWFjaCB7IGNoYXJhY3RlciAtPgogICAgICAgICAgICAgICAgU3BlZWNoVm9pY2VHcm91cFJlcG9zaXRvcnkubWFya0ludmFsaWRSb3V0ZSgKICAgICAgICAgICAgICAgICAgICBTcGVlY2hSb3V0ZS5mcm9tSnNvbihjaGFyYWN0ZXIuc3BlZWNoUm91dGVKc29uKSwKICAgICAgICAgICAgICAgICAgICByZWFzb24gPSAiSFRUUCBUVFMg5bey5Yig6ZmkIgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgYXBwRGIuYm9va0NoYXJhY3RlckRhby51cGRhdGVDaGFyYWN0ZXIoCiAgICAgICAgICAgICAgICAgICAgY2hhcmFjdGVyLmNvcHkoCiAgICAgICAgICAgICAgICAgICAgICAgIHNwZWVjaFJvdXRlSnNvbiA9ICIiLAogICAgICAgICAgICAgICAgICAgICAgICB1cGRhdGVkQXQgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGNoYXJhY3RlckNvdW50KysKICAgICAgICAgICAgfQoKICAgICAgICBhcHBEYi5ib29rRGFvLmFsbAogICAgICAgICAgICAuZmlsdGVyIHsgcm91dGVSZWZlcmVuY2VzSHR0cFR0cyhpdC5nZXRUdHNFbmdpbmUoKSwgZGVsZXRlZElkKSB9CiAgICAgICAgICAgIC5mb3JFYWNoIHsgYm9vayAtPgogICAgICAgICAgICAgICAgU3BlZWNoVm9pY2VHcm91cFJlcG9zaXRvcnkubWFya0ludmFsaWRSb3V0ZSgKICAgICAgICAgICAgICAgICAgICBTcGVlY2hSb3V0ZS5mcm9tVHRzRW5naW5lVmFsdWUoYm9vay5nZXRUdHNFbmdpbmUoKSksCiAgICAgICAgICAgICAgICAgICAgcmVhc29uID0gIkhUVFAgVFRTIOW3suWIoOmZpCIKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGJvb2suc2V0VHRzRW5naW5lKG51bGwpCiAgICAgICAgICAgICAgICBhcHBEYi5ib29rRGFvLnVwZGF0ZShib29rKQogICAgICAgICAgICAgICAgYm9va0NvdW50KysKICAgICAgICAgICAgfQoKICAgICAgICB2YWwgZ2xvYmFsQ2xlYXJlZCA9IHJvdXRlUmVmZXJlbmNlc0h0dHBUdHMoQXBwQ29uZmlnLnR0c0VuZ2luZSwgZGVsZXRlZElkKQogICAgICAgIGlmIChnbG9iYWxDbGVhcmVkKSB7CiAgICAgICAgICAgIFNwZWVjaFZvaWNlR3JvdXBSZXBvc2l0b3J5Lm1hcmtJbnZhbGlkUm91dGUoCiAgICAgICAgICAgICAgICBTcGVlY2hSb3V0ZS5mcm9tVHRzRW5naW5lVmFsdWUoQXBwQ29uZmlnLnR0c0VuZ2luZSksCiAgICAgICAgICAgICAgICByZWFzb24gPSAiSFRUUCBUVFMg5bey5Yig6ZmkIgogICAgICAgICAgICApCiAgICAgICAgICAgIEFwcENvbmZpZy50dHNFbmdpbmUgPSBudWxsCiAgICAgICAgfQogICAgICAgIFJlYWRCb29rLmJvb2s/LnRha2VJZiB7IHJvdXRlUmVmZXJlbmNlc0h0dHBUdHMoaXQuZ2V0VHRzRW5naW5lKCksIGRlbGV0ZWRJZCkgfT8uc2V0VHRzRW5naW5lKG51bGwpCiAgICAgICAgdmFsIGdyb3Vwc0J5SWQgPSBhcHBEYi5yZWFkQWxvdWRTcGVha2VyR3JvdXBEYW8uZ3JvdXBzKCkuYXNzb2NpYXRlQnkgeyBpdC5pZCB9CiAgICAgICAgdmFsIHNwZWFrZXJJdGVtcyA9IGFwcERiLnJlYWRBbG91ZFNwZWFrZXJHcm91cERhby5pdGVtcygpCiAgICAgICAgICAgIC5maWx0ZXIgewogICAgICAgICAgICAgICAgaXQuZW5naW5lVHlwZSA9PSBTcGVlY2hSb3V0ZS5FTkdJTkVfSFRUUCAmJgogICAgICAgICAgICAgICAgICAgIGl0LmVuZ2luZVZhbHVlID09IGRlbGV0ZWRJZCAmJgogICAgICAgICAgICAgICAgICAgIGdyb3Vwc0J5SWRbaXQuZ3JvdXBJZF0/LmxldChTcGVlY2hWb2ljZUdyb3VwUmVwb3NpdG9yeTo6aXNJbnZhbGlkR3JvdXApICE9IHRydWUKICAgICAgICAgICAgfQogICAgICAgIFNwZWVjaFZvaWNlR3JvdXBSZXBvc2l0b3J5Lm1hcmtJbnZhbGlkSXRlbXMoc3BlYWtlckl0ZW1zLCByZWFzb24gPSAiSFRUUCBUVFMg5bey5Yig6ZmkIikKCiAgICAgICAgcmV0dXJuIENsZWFudXBSZXN1bHQoCiAgICAgICAgICAgIGNoYXJhY3RlckNvdW50ID0gY2hhcmFjdGVyQ291bnQsCiAgICAgICAgICAgIGJvb2tDb3VudCA9IGJvb2tDb3VudCwKICAgICAgICAgICAgc3BlYWtlckdyb3VwSXRlbUNvdW50ID0gc3BlYWtlckl0ZW1zLnNpemUsCiAgICAgICAgICAgIGdsb2JhbENsZWFyZWQgPSBnbG9iYWxDbGVhcmVkCiAgICAgICAgKQogICAgfQoKICAgIGZ1biBjbGVhbkludmFsaWRSb3V0ZXMoKTogQ2xlYW51cFJlc3VsdCB7CiAgICAgICAgdmFsIGh0dHBUdHNMaXN0ID0gYXBwRGIuaHR0cFRUU0Rhby5hbGwKICAgICAgICB2YXIgY2hhcmFjdGVyQ291bnQgPSAwCiAgICAgICAgdmFyIGJvb2tDb3VudCA9IDAKCiAgICAgICAgYXBwRGIuYm9va0NoYXJhY3RlckRhby5hbGxDaGFyYWN0ZXJzKCkKICAgICAgICAgICAgLmZpbHRlciB7IGl0LnNwZWVjaFJvdXRlSnNvbi5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICAuZmlsdGVyIHsgdmFsaWRPck51bGwoU3BlZWNoUm91dGUuZnJvbUpzb24oaXQuc3BlZWNoUm91dGVKc29uKSwgaHR0cFR0c0xpc3QpID09IG51bGwgfQogICAgICAgICAgICAuZm9yRWFjaCB7IGNoYXJhY3RlciAtPgogICAgICAgICAgICAgICAgU3BlZWNoVm9pY2VHcm91cFJlcG9zaXRvcnkubWFya0ludmFsaWRSb3V0ZSgKICAgICAgICAgICAgICAgICAgICBTcGVlY2hSb3V0ZS5mcm9tSnNvbihjaGFyYWN0ZXIuc3BlZWNoUm91dGVKc29uKSwKICAgICAgICAgICAgICAgICAgICByZWFzb24gPSAi5Y+R6KiA5Lq65bey5aSx5pWIIgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgYXBwRGIuYm9va0NoYXJhY3RlckRhby51cGRhdGVDaGFyYWN0ZXIoCiAgICAgICAgICAgICAgICAgICAgY2hhcmFjdGVyLmNvcHkoCiAgICAgICAgICAgICAgICAgICAgICAgIHNwZWVjaFJvdXRlSnNvbiA9ICIiLAogICAgICAgICAgICAgICAgICAgICAgICB1cGRhdGVkQXQgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGNoYXJhY3RlckNvdW50KysKICAgICAgICAgICAgfQoKICAgICAgICBhcHBEYi5ib29rRGFvLmFsbAogICAgICAgICAgICAuZmlsdGVyIHsgaXQuZ2V0VHRzRW5naW5lKCkuaXNOdWxsT3JCbGFuaygpLm5vdCgpIH0KICAgICAgICAgICAgLmZpbHRlciB7IHZhbGlkT3JOdWxsKFNwZWVjaFJvdXRlLmZyb21UdHNFbmdpbmVWYWx1ZShpdC5nZXRUdHNFbmdpbmUoKSksIGh0dHBUdHNMaXN0KSA9PSBudWxsIH0KICAgICAgICAgICAgLmZvckVhY2ggeyBib29rIC0+CiAgICAgICAgICAgICAgICBTcGVlY2hWb2ljZUdyb3VwUmVwb3NpdG9yeS5tYXJrSW52YWxpZFJvdXRlKAogICAgICAgICAgICAgICAgICAgIFNwZWVjaFJvdXRlLmZyb21UdHNFbmdpbmVWYWx1ZShib29rLmdldFR0c0VuZ2luZSgpKSwKICAgICAgICAgICAgICAgICAgICByZWFzb24gPSAi5Y+R6KiA5Lq65bey5aSx5pWIIgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgYm9vay5zZXRUdHNFbmdpbmUobnVsbCkKICAgICAgICAgICAgICAgIGFwcERiLmJvb2tEYW8udXBkYXRlKGJvb2spCiAgICAgICAgICAgICAgICBib29rQ291bnQrKwogICAgICAgICAgICB9CgogICAgICAgIHZhbCBnbG9iYWxDbGVhcmVkID0gQXBwQ29uZmlnLnR0c0VuZ2luZT8ubGV0IHsKICAgICAgICAgICAgdmFsaWRPck51bGwoU3BlZWNoUm91dGUuZnJvbVR0c0VuZ2luZVZhbHVlKGl0KSwgaHR0cFR0c0xpc3QpID09IG51bGwKICAgICAgICB9ID86IGZhbHNlCiAgICAgICAgaWYgKGdsb2JhbENsZWFyZWQpIHsKICAgICAgICAgICAgU3BlZWNoVm9pY2VHcm91cFJlcG9zaXRvcnkubWFya0ludmFsaWRSb3V0ZSgKICAgICAgICAgICAgICAgIFNwZWVjaFJvdXRlLmZyb21UdHNFbmdpbmVWYWx1ZShBcHBDb25maWcudHRzRW5naW5lKSwKICAgICAgICAgICAgICAgIHJlYXNvbiA9ICLlj5HoqIDkurrlt7LlpLHmlYgiCiAgICAgICAgICAgICkKICAgICAgICAgICAgQXBwQ29uZmlnLnR0c0VuZ2luZSA9IG51bGwKICAgICAgICB9CiAgICAgICAgUmVhZEJvb2suYm9vaz8udGFrZUlmIHsKICAgICAgICAgICAgdmFsaWRPck51bGwoU3BlZWNoUm91dGUuZnJvbVR0c0VuZ2luZVZhbHVlKGl0LmdldFR0c0VuZ2luZSgpKSwgaHR0cFR0c0xpc3QpID09IG51bGwKICAgICAgICB9Py5zZXRUdHNFbmdpbmUobnVsbCkKICAgICAgICB2YWwgZ3JvdXBzQnlJZCA9IGFwcERiLnJlYWRBbG91ZFNwZWFrZXJHcm91cERhby5ncm91cHMoKS5hc3NvY2lhdGVCeSB7IGl0LmlkIH0KICAgICAgICB2YWwgaW52YWxpZFNwZWFrZXJJdGVtcyA9IGFwcERiLnJlYWRBbG91ZFNwZWFrZXJHcm91cERhby5pdGVtcygpCiAgICAgICAgICAgIC5maWx0ZXIgeyBpdGVtIC0+CiAgICAgICAgICAgICAgICBncm91cHNCeUlkW2l0ZW0uZ3JvdXBJZF0/LmxldChTcGVlY2hWb2ljZUdyb3VwUmVwb3NpdG9yeTo6aXNJbnZhbGlkR3JvdXApICE9IHRydWUgJiYKICAgICAgICAgICAgICAgICAgICAhU3BlZWNoVm9pY2VHcm91cFJlcG9zaXRvcnkuaXNWYWxpZEl0ZW0oaXRlbSwgaHR0cFR0c0xpc3QpCiAgICAgICAgICAgIH0KICAgICAgICBTcGVlY2hWb2ljZUdyb3VwUmVwb3NpdG9yeS5tYXJrSW52YWxpZEl0ZW1zKGludmFsaWRTcGVha2VySXRlbXMsIHJlYXNvbiA9ICLlj5HoqIDkurrlt7LlpLHmlYgiKQoKICAgICAgICByZXR1cm4gQ2xlYW51cFJlc3VsdCgKICAgICAgICAgICAgY2hhcmFjdGVyQ291bnQgPSBjaGFyYWN0ZXJDb3VudCwKICAgICAgICAgICAgYm9va0NvdW50ID0gYm9va0NvdW50LAogICAgICAgICAgICBzcGVha2VyR3JvdXBJdGVtQ291bnQgPSBpbnZhbGlkU3BlYWtlckl0ZW1zLnNpemUsCiAgICAgICAgICAgIGdsb2JhbENsZWFyZWQgPSBnbG9iYWxDbGVhcmVkCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJvdXRlUmVmZXJlbmNlc0h0dHBUdHModmFsdWU6IFN0cmluZz8sIGh0dHBUdHNJZDogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIHJhdyA9IHZhbHVlPy50cmltKCkub3JFbXB0eSgpCiAgICAgICAgaWYgKHJhdy5pc0JsYW5rKCkpIHJldHVybiBmYWxzZQogICAgICAgIHZhbCByb3V0ZSA9IFNwZWVjaFJvdXRlLmZyb21UdHNFbmdpbmVWYWx1ZShyYXcpCiAgICAgICAgcmV0dXJuIHJvdXRlLmVuZ2luZVR5cGUgPT0gU3BlZWNoUm91dGUuRU5HSU5FX0hUVFAgJiYgcm91dGUuZW5naW5lVmFsdWUgPT0gaHR0cFR0c0lkCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNWYWxpZChyb3V0ZTogU3BlZWNoUm91dGUsIGh0dHBUdHNMaXN0OiBMaXN0PEh0dHBUVFM+KTogQm9vbGVhbiB7CiAgICAgICAgaWYgKCFyb3V0ZS5pc0NvbmZpZ3VyZWQpIHJldHVybiB0cnVlCiAgICAgICAgaWYgKHJvdXRlLmVuZ2luZVR5cGUgIT0gU3BlZWNoUm91dGUuRU5HSU5FX0hUVFApIHJldHVybiB0cnVlCiAgICAgICAgdmFsIGlkID0gcm91dGUuZW5naW5lVmFsdWUudG9Mb25nT3JOdWxsKCkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIGh0dHBUVFMgPSBodHRwVHRzTGlzdC5maXJzdE9yTnVsbCB7IGl0LmlkID09IGlkIH0gPzogcmV0dXJuIGZhbHNlCiAgICAgICAgaWYgKHJvdXRlLnRvbmVJRC5pc0JsYW5rKCkpIHJldHVybiB0cnVlCiAgICAgICAgdmFsIHNwZWFrZXJzID0gU3BlZWNoVm9pY2VDYXRhbG9nUGFyc2VyCiAgICAgICAgICAgIC5wYXJzZVNwZWFrZXJHcm91cHMoaHR0cFRUUy5zcGVha2Vyc0pzb24pCiAgICAgICAgICAgIC5mbGF0TWFwIHsgaXQuaXRlbXMgfQogICAgICAgIHJldHVybiBzcGVha2Vycy5hbnkgeyBpdC50b25lSUQgPT0gcm91dGUudG9uZUlEIH0KICAgIH0KfQo=
+package io.legado.app.help.readaloud.speech
+
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.HttpTTS
+import io.legado.app.help.config.AppConfig
+import io.legado.app.model.ReadBook
+
+object SpeechRouteSanitizer {
+
+    data class CleanupResult(
+        val characterCount: Int = 0,
+        val bookCount: Int = 0,
+        val speakerGroupItemCount: Int = 0,
+        val globalCleared: Boolean = false
+    ) {
+        val changed: Boolean
+            get() = characterCount > 0 || bookCount > 0 || speakerGroupItemCount > 0 || globalCleared
+    }
+
+    fun validOrNull(
+        route: SpeechRoute?,
+        httpTtsList: List<HttpTTS> = appDb.httpTTSDao.all
+    ): SpeechRoute? {
+        if (route == null || !route.isConfigured) return route
+        return if (isValid(route, httpTtsList)) route else null
+    }
+
+    fun validOrDefault(
+        route: SpeechRoute?,
+        httpTtsList: List<HttpTTS> = appDb.httpTTSDao.all
+    ): SpeechRoute {
+        return validOrNull(route, httpTtsList) ?: SpeechRoute()
+    }
+
+    fun cleanDeletedHttpTts(httpTTS: HttpTTS): CleanupResult {
+        val deletedId = httpTTS.id.toString()
+        var characterCount = 0
+        var bookCount = 0
+
+        appDb.bookCharacterDao.allCharacters()
+            .filter { routeReferencesHttpTts(it.speechRouteJson, deletedId) }
+            .forEach { character ->
+                SpeechVoiceGroupRepository.markInvalidRoute(
+                    SpeechRoute.fromJson(character.speechRouteJson),
+                    reason = "HTTP TTS 已删除"
+                )
+                appDb.bookCharacterDao.updateCharacter(
+                    character.copy(
+                        speechRouteJson = "",
+                        updatedAt = System.currentTimeMillis()
+                    )
+                )
+                characterCount++
+            }
+
+        appDb.bookDao.all
+            .filter { routeReferencesHttpTts(it.getTtsEngine(), deletedId) }
+            .forEach { book ->
+                SpeechVoiceGroupRepository.markInvalidRoute(
+                    SpeechRoute.fromTtsEngineValue(book.getTtsEngine()),
+                    reason = "HTTP TTS 已删除"
+                )
+                book.setTtsEngine(null)
+                appDb.bookDao.update(book)
+                bookCount++
+            }
+
+        val globalCleared = routeReferencesHttpTts(AppConfig.ttsEngine, deletedId)
+        if (globalCleared) {
+            SpeechVoiceGroupRepository.markInvalidRoute(
+                SpeechRoute.fromTtsEngineValue(AppConfig.ttsEngine),
+                reason = "HTTP TTS 已删除"
+            )
+            AppConfig.ttsEngine = null
+        }
+        ReadBook.book?.takeIf { routeReferencesHttpTts(it.getTtsEngine(), deletedId) }?.setTtsEngine(null)
+        val groupsById = appDb.readAloudSpeakerGroupDao.groups().associateBy { it.id }
+        val speakerItems = appDb.readAloudSpeakerGroupDao.items()
+            .filter {
+                it.engineType == SpeechRoute.ENGINE_HTTP &&
+                    it.engineValue == deletedId &&
+                    groupsById[it.groupId]?.let(SpeechVoiceGroupRepository::isInvalidGroup) != true
+            }
+        SpeechVoiceGroupRepository.markInvalidItems(speakerItems, reason = "HTTP TTS 已删除")
+
+        return CleanupResult(
+            characterCount = characterCount,
+            bookCount = bookCount,
+            speakerGroupItemCount = speakerItems.size,
+            globalCleared = globalCleared
+        )
+    }
+
+    fun cleanInvalidRoutes(): CleanupResult {
+        val httpTtsList = appDb.httpTTSDao.all
+        var characterCount = 0
+        var bookCount = 0
+
+        appDb.bookCharacterDao.allCharacters()
+            .filter { it.speechRouteJson.isNotBlank() }
+            .filter { validOrNull(SpeechRoute.fromJson(it.speechRouteJson), httpTtsList) == null }
+            .forEach { character ->
+                SpeechVoiceGroupRepository.markInvalidRoute(
+                    SpeechRoute.fromJson(character.speechRouteJson),
+                    reason = "发言人已失效"
+                )
+                appDb.bookCharacterDao.updateCharacter(
+                    character.copy(
+                        speechRouteJson = "",
+                        updatedAt = System.currentTimeMillis()
+                    )
+                )
+                characterCount++
+            }
+
+        appDb.bookDao.all
+            .filter { it.getTtsEngine().isNullOrBlank().not() }
+            .filter { validOrNull(SpeechRoute.fromTtsEngineValue(it.getTtsEngine()), httpTtsList) == null }
+            .forEach { book ->
+                SpeechVoiceGroupRepository.markInvalidRoute(
+                    SpeechRoute.fromTtsEngineValue(book.getTtsEngine()),
+                    reason = "发言人已失效"
+                )
+                book.setTtsEngine(null)
+                appDb.bookDao.update(book)
+                bookCount++
+            }
+
+        val globalCleared = AppConfig.ttsEngine?.let {
+            validOrNull(SpeechRoute.fromTtsEngineValue(it), httpTtsList) == null
+        } ?: false
+        if (globalCleared) {
+            SpeechVoiceGroupRepository.markInvalidRoute(
+                SpeechRoute.fromTtsEngineValue(AppConfig.ttsEngine),
+                reason = "发言人已失效"
+            )
+            AppConfig.ttsEngine = null
+        }
+        ReadBook.book?.takeIf {
+            validOrNull(SpeechRoute.fromTtsEngineValue(it.getTtsEngine()), httpTtsList) == null
+        }?.setTtsEngine(null)
+        val groupsById = appDb.readAloudSpeakerGroupDao.groups().associateBy { it.id }
+        val invalidSpeakerItems = appDb.readAloudSpeakerGroupDao.items()
+            .filter { item ->
+                groupsById[item.groupId]?.let(SpeechVoiceGroupRepository::isInvalidGroup) != true &&
+                    !SpeechVoiceGroupRepository.isValidItem(item, httpTtsList)
+            }
+        SpeechVoiceGroupRepository.markInvalidItems(invalidSpeakerItems, reason = "发言人已失效")
+
+        return CleanupResult(
+            characterCount = characterCount,
+            bookCount = bookCount,
+            speakerGroupItemCount = invalidSpeakerItems.size,
+            globalCleared = globalCleared
+        )
+    }
+
+    private fun routeReferencesHttpTts(value: String?, httpTtsId: String): Boolean {
+        val raw = value?.trim().orEmpty()
+        if (raw.isBlank()) return false
+        val route = SpeechRoute.fromTtsEngineValue(raw)
+        return route.engineType == SpeechRoute.ENGINE_HTTP && route.engineValue == httpTtsId
+    }
+
+    private fun isValid(route: SpeechRoute, httpTtsList: List<HttpTTS>): Boolean {
+        if (!route.isConfigured) return true
+        if (route.engineType != SpeechRoute.ENGINE_HTTP) return true
+        val id = route.engineValue.toLongOrNull() ?: return false
+        val httpTTS = httpTtsList.firstOrNull { it.id == id } ?: return false
+        if (route.toneID.isBlank()) return true
+        val speakers = SpeechVoiceCatalogParser
+            .parseSpeakerGroups(httpTTS.speakersJson)
+            .flatMap { it.items }
+        return speakers.any { it.toneID == route.toneID }
+    }
+}

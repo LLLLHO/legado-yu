@@ -1,1 +1,397 @@
-PHRlbXBsYXRlPgogIDxkaXYgOmNsYXNzPSJ7ICdpbmRleC13cmFwcGVyJzogdHJ1ZSwgbmlnaHQ6IGlzTmlnaHQsIGRheTogIWlzTmlnaHQgfSI+CiAgICA8ZGl2IGNsYXNzPSJuYXZpZ2F0aW9uLXdyYXBwZXIiPgogICAgICA8ZGl2IGNsYXNzPSJuYXZpZ2F0aW9uLXRpdGxlLXdyYXBwZXIiPgogICAgICAgIDxkaXYgY2xhc3M9Im5hdmlnYXRpb24tdGl0bGUiPumYheivuzwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9Im5hdmlnYXRpb24tc3ViLXRpdGxlIj7muIXpo47kuI3or4blrZfvvIzkvZXmlYXkubHnv7vkuaY8L2Rpdj4KICAgICAgPC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImJvdHRvbS13cmFwcGVyIj4KICAgICAgICA8ZGl2IGNsYXNzPSJyZWNlbnQtd3JhcHBlciI+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJyZWNlbnQtdGl0bGUiPuacgOi/kemYheivuzwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0icmVhZGluZy1yZWNlbnQiPgogICAgICAgICAgICA8ZWwtdGFnCiAgICAgICAgICAgICAgOnR5cGU9IgogICAgICAgICAgICAgICAgcmVhZGluZ1JlY2VudC5uYW1lID09ICflsJrml6DpmIXor7vorrDlvZUnID8gJ3dhcm5pbmcnIDogJ3ByaW1hcnknCiAgICAgICAgICAgICAgIgogICAgICAgICAgICAgIGNsYXNzPSJyZWNlbnQtYm9vayIKICAgICAgICAgICAgICBzaXplPSJsYXJnZSIKICAgICAgICAgICAgICBAY2xpY2s9IgogICAgICAgICAgICAgICAgdG9EZXRhaWwoCiAgICAgICAgICAgICAgICAgIHJlYWRpbmdSZWNlbnQuYm9va1VybCwKICAgICAgICAgICAgICAgICAgcmVhZGluZ1JlY2VudC5uYW1lLAogICAgICAgICAgICAgICAgICByZWFkaW5nUmVjZW50LmF1dGhvciwKICAgICAgICAgICAgICAgICAgcmVhZGluZ1JlY2VudC5jaGFwdGVySW5kZXgsCiAgICAgICAgICAgICAgICAgIHJlYWRpbmdSZWNlbnQuY2hhcHRlclBvcywKICAgICAgICAgICAgICAgICAgcmVhZGluZ1JlY2VudC5pc1NlYWNoQm9vaywKICAgICAgICAgICAgICAgICAgdHJ1ZSwKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAiCiAgICAgICAgICAgICAgOmNsYXNzPSJ7ICduby1wb2ludCc6IHJlYWRpbmdSZWNlbnQuYm9va1VybCA9PSAnJyB9IgogICAgICAgICAgICA+CiAgICAgICAgICAgICAge3sgcmVhZGluZ1JlY2VudC5uYW1lIH19CiAgICAgICAgICAgIDwvZWwtdGFnPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0ic2V0dGluZy13cmFwcGVyIj4KICAgICAgICAgIDxkaXYgY2xhc3M9InNldHRpbmctdGl0bGUiPuWfuuacrOiuvuWumjwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0ic2V0dGluZy1pdGVtIj4KICAgICAgICAgICAgPGVsLXRhZwogICAgICAgICAgICAgIDp0eXBlPSJjb25uZWN0VHlwZSIKICAgICAgICAgICAgICBzaXplPSJsYXJnZSIKICAgICAgICAgICAgICBjbGFzcz0ic2V0dGluZy1jb25uZWN0IgogICAgICAgICAgICAgIDpjbGFzcz0ieyAnbm8tcG9pbnQnOiBuZXdDb25uZWN0IH0iCiAgICAgICAgICAgICAgQGNsaWNrPSJzZXRMZWdhZG9SZXRtb3RlVXJsIgogICAgICAgICAgICA+CiAgICAgICAgICAgICAge3sgY29ubmVjdFN0YXR1cyB9fQogICAgICAgICAgICA8L2VsLXRhZz4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0iYm90dG9tLWljb25zIj4KICAgICAgICA8YQogICAgICAgICAgaHJlZj0iaHR0cHM6Ly9naXRodWIuY29tL2dlZG9vci9sZWdhZG9fd2ViX2Jvb2tzaGVsZiIKICAgICAgICAgIHRhcmdldD0iX2JsYW5rIgogICAgICAgID4KICAgICAgICAgIDxkaXYgY2xhc3M9ImJvdHRvbS1pY29uIj4KICAgICAgICAgICAgPGltZyA6c3JjPSJnaXRodWJVcmwiIGFsdD0iIiAvPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9hPgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogICAgPGRpdiBjbGFzcz0ic2hlbGYtd3JhcHBlciIgcmVmPSJzaGVsZldyYXBwZXIiPgogICAgICA8Ym9vay1pdGVtcwogICAgICAgIDpib29rcz0iYm9va3MiCiAgICAgICAgQGJvb2tDbGljaz0iaGFuZGxlQm9va0NsaWNrIgogICAgICA+PC9ib29rLWl0ZW1zPgogICAgPC9kaXY+CiAgPC9kaXY+CjwvdGVtcGxhdGU+Cgo8c2NyaXB0IHNldHVwIGxhbmc9InRzIj4KaW1wb3J0ICdAL2Fzc2V0cy9ib29rc2hlbGYuY3NzJwppbXBvcnQgJ0AvYXNzZXRzL2ZvbnRzL3NoZWxmZm9udC5jc3MnCmltcG9ydCB7IHVzZUJvb2tTdG9yZSB9IGZyb20gJ0Avc3RvcmUnCmltcG9ydCBnaXRodWJVcmwgZnJvbSAnQC9hc3NldHMvaW1ncy9naXRodWIucG5nJwppbXBvcnQgeyB1c2VMb2FkaW5nIH0gZnJvbSAnQC9ob29rcy9sb2FkaW5nJwppbXBvcnQgeyBiYXNlVVJMX2xvY2FsU3RvcmFnZV9rZXkgfSBmcm9tICdAL2FwaS9heGlvcycKaW1wb3J0IEFQSSwgewogIGxlZ2Fkb19odHRwX2VudHJ5X3BvaW50LAogIHBhcnNlTGVhZ2RvSHR0cFVybFdpdGhEZWZhdWx0LAogIHNldEFwaUVudHJ5UG9pbnQsCn0gZnJvbSAnQGFwaScKaW1wb3J0IHsgdmFsaWRhdG9ySHR0cFVybCB9IGZyb20gJ0AvdXRpbHMvdXRpbHMnCmltcG9ydCB0eXBlIHsgQm9vayB9IGZyb20gJ0AvYm9vaycKaW1wb3J0IHR5cGUgeyB3ZWJSZWFkQ29uZmlnIH0gZnJvbSAnQC93ZWInCgpjb25zdCBzdG9yZSA9IHVzZUJvb2tTdG9yZSgpCmNvbnN0IGlzTmlnaHQgPSBjb21wdXRlZCgoKSA9PiBzdG9yZS5pc05pZ2h0KQoKLyoqIHNob3J0Y3V0cyBvZiBgc3RvcmUuc2V0Q29uZmlnYCAqLwpjb25zdCBhcHBseVJlYWRDb25maWcgPSAoY29uZmlnPzogd2ViUmVhZENvbmZpZykgPT4gewogIHRyeSB7CiAgICBpZiAoY29uZmlnICE9PSB1bmRlZmluZWQpIHN0b3JlLnNldENvbmZpZyhjb25maWcpCiAgfSBjYXRjaCB7CiAgICBFbE1lc3NhZ2UuaW5mbygn6ZiF6K+755WM6Z2i6YWN572u6Kej5p6Q6ZSZ6K+vJykKICB9Cn0KCmNvbnN0IHJlYWRpbmdSZWNlbnQgPSByZWY8dHlwZW9mIHN0b3JlLnJlYWRpbmdCb29rPih7CiAgbmFtZTogJ+WwmuaXoOmYheivu+iusOW9lScsCiAgYXV0aG9yOiAnJywKICBib29rVXJsOiAnJywKICBjaGFwdGVySW5kZXg6IDAsCiAgY2hhcHRlclBvczogMCwKICBpc1NlYWNoQm9vazogZmFsc2UsCn0pCgpjb25zdCBzaGVsZldyYXBwZXIgPSByZWY8SFRNTEVsZW1lbnQ+KCkKLy9jb25zdCBzaGVsZldyYXBwZXIgPSB1c2VUZW1wbGF0ZVJlZjxIVE1MRWxlbWVudD4oInNoZWxmV3JhcHBlciIpCmNvbnN0IHsgbG9hZGluZ1dyYXBwZXIgfSA9IHVzZUxvYWRpbmcoCiAgc2hlbGZXcmFwcGVyLAogICfmraPlnKjojrflj5bkuabnsY3kv6Hmga8nLAopCgovLyDkuabmnrbkuabnsY0KY29uc3Qgc2hlbGYgPSBjb21wdXRlZCgoKSA9PiBzdG9yZS5zaGVsZikKY29uc3QgYm9va3MgPSBzaGVsZgoKLy/ov57mjqXnirbmgIEKY29uc3QgY29ubmVjdGlvblN0b3JlID0gdXNlQ29ubmVjdGlvblN0b3JlKCkKY29uc3QgeyBjb25uZWN0U3RhdHVzLCBjb25uZWN0VHlwZSwgbmV3Q29ubmVjdCB9ID0gc3RvcmVUb1JlZnMoY29ubmVjdGlvblN0b3JlKQoKY29uc3Qgc2V0TGVnYWRvUmV0bW90ZVVybCA9ICgpID0+IHsKICBFbE1lc3NhZ2VCb3gucHJvbXB0KAogICAgJ+ivt+i+k+WFpSDlkI7nq6/lnLDlnYAgKCDlpoLvvJpodHRwOi8vMTI3LjAuMC4xOjk1Mjcg5oiW6ICF6YCa6L+H5YaF572R56m/6YCP55qE5Zyw5Z2AKScsCiAgICAn5o+Q56S6JywKICAgIHsKICAgICAgY29uZmlybUJ1dHRvblRleHQ6ICfnoa7lrponLAogICAgICBjYW5jZWxCdXR0b25UZXh0OiAn5Y+W5raIJywKICAgICAgaW5wdXRQbGFjZWhvbGRlcjogbGVnYWRvX2h0dHBfZW50cnlfcG9pbnQsCiAgICAgIGlucHV0VmFsaWRhdG9yOiB2YWx1ZSA9PiB2YWxpZGF0b3JIdHRwVXJsKHZhbHVlKSwKICAgICAgaW5wdXRFcnJvck1lc3NhZ2U6ICfovpPlhaXnmoTmoLzlvI/kuI3lr7knLAogICAgICBiZWZvcmVDbG9zZTogKGFjdGlvbiwgaW5zdGFuY2UsIGRvbmUpID0+IHsKICAgICAgICBpZiAoYWN0aW9uID09PSAnY29uZmlybScpIHsKICAgICAgICAgIGNvbm5lY3Rpb25TdG9yZS5zZXROZXdDb25uZWN0KHRydWUpCiAgICAgICAgICBpbnN0YW5jZS5jb25maXJtQnV0dG9uTG9hZGluZyA9IHRydWUKICAgICAgICAgIGluc3RhbmNlLmNvbmZpcm1CdXR0b25UZXh0ID0gJ+agoemqjOS4reKApuKApicKICAgICAgICAgIC8vIGluc3RhbmNlLmlucHV0VmFsdWUKICAgICAgICAgIGNvbnN0IHVybCA9IG5ldyBVUkwoaW5zdGFuY2UuaW5wdXRWYWx1ZSkudG9TdHJpbmcoKQogICAgICAgICAgQVBJLmdldFJlYWRDb25maWcodXJsKQogICAgICAgICAgICAudGhlbihmdW5jdGlvbiAoY29uZmlnKSB7CiAgICAgICAgICAgICAgY29ubmVjdGlvblN0b3JlLnNldE5ld0Nvbm5lY3QoZmFsc2UpCiAgICAgICAgICAgICAgYXBwbHlSZWFkQ29uZmlnKGNvbmZpZykKICAgICAgICAgICAgICBpbnN0YW5jZS5jb25maXJtQnV0dG9uTG9hZGluZyA9IGZhbHNlCiAgICAgICAgICAgICAgc2V0QXBpRW50cnlQb2ludCguLi5wYXJzZUxlYWdkb0h0dHBVcmxXaXRoRGVmYXVsdCh1cmwpKQogICAgICAgICAgICAgIGlmICh1cmwgPT09IGxvY2F0aW9uLm9yaWdpbikgewogICAgICAgICAgICAgICAgbG9jYWxTdG9yYWdlLnJlbW92ZUl0ZW0oYmFzZVVSTF9sb2NhbFN0b3JhZ2Vfa2V5KQogICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbShiYXNlVVJMX2xvY2FsU3RvcmFnZV9rZXksIHVybCkKICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgc3RvcmUubG9hZEJvb2tTaGVsZigpCiAgICAgICAgICAgICAgZG9uZSgpCiAgICAgICAgICAgIH0pCiAgICAgICAgICAgIC5jYXRjaChmdW5jdGlvbiAoZXJyb3IpIHsKICAgICAgICAgICAgICBjb25uZWN0aW9uU3RvcmUuc2V0TmV3Q29ubmVjdChmYWxzZSkKICAgICAgICAgICAgICBpbnN0YW5jZS5jb25maXJtQnV0dG9uTG9hZGluZyA9IGZhbHNlCiAgICAgICAgICAgICAgaW5zdGFuY2UuY29uZmlybUJ1dHRvblRleHQgPSAn56Gu5a6aJwogICAgICAgICAgICAgIHRocm93IGVycm9yCiAgICAgICAgICAgIH0pCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgIGRvbmUoKQogICAgICAgIH0KICAgICAgfSwKICAgIH0sCiAgKQp9Cgpjb25zdCByb3V0ZXIgPSB1c2VSb3V0ZXIoKQpjb25zdCBoYW5kbGVCb29rQ2xpY2sgPSAoYm9vazogQm9vaykgPT4gewogIGNvbnN0IHsKICAgIGJvb2tVcmwsCiAgICBuYW1lLAogICAgYXV0aG9yLAogICAgZHVyQ2hhcHRlckluZGV4ID0gMCwKICAgIGR1ckNoYXB0ZXJQb3MgPSAwLAogIH0gPSBib29rCgogIHRvRGV0YWlsKGJvb2tVcmwsIG5hbWUsIGF1dGhvciwgZHVyQ2hhcHRlckluZGV4LCBkdXJDaGFwdGVyUG9zLCBmYWxzZSkKfQpjb25zdCB0b0RldGFpbCA9ICgKICBib29rVXJsOiBzdHJpbmcsCiAgYm9va05hbWU6IHN0cmluZywKICBib29rQXV0aG9yOiBzdHJpbmcsCiAgY2hhcHRlckluZGV4OiBudW1iZXIsCiAgY2hhcHRlclBvczogbnVtYmVyLAogIGlzU2VhY2hCb29rOiBib29sZWFuIHwgdW5kZWZpbmVkID0gZmFsc2UsCiAgZnJvbVJlYWRSZWNlbnRDbGljayA9IGZhbHNlLAopID0+IHsKICBpZiAoYm9va05hbWUgPT09ICflsJrml6DpmIXor7vorrDlvZUnKSByZXR1cm4KICAvLyDmnIDov5HkuabnsY3kuI3lho3kuabmnrbkuIog6Ieq5Yqo5pCc57SiCiAgaWYgKAogICAgZnJvbVJlYWRSZWNlbnRDbGljayAmJgogICAgc2hlbGYudmFsdWUuZXZlcnkoYm9vayA9PiBib29rLmJvb2tVcmwgIT09IGJvb2tVcmwpCiAgKSB7CiAgICBFbE1lc3NhZ2UuaW5mbygnXHU4YmU1XHU0ZTY2XHU1ZGYyXHU0ZTBkXHU1NzI4XHU0ZTY2XHU2N2I2XHU0ZTJkJykKICAgIHJldHVybgogIH0KICBzZXNzaW9uU3RvcmFnZS5zZXRJdGVtKCdib29rVXJsJywgYm9va1VybCkKICBzZXNzaW9uU3RvcmFnZS5zZXRJdGVtKCdib29rTmFtZScsIGJvb2tOYW1lKQogIHNlc3Npb25TdG9yYWdlLnNldEl0ZW0oJ2Jvb2tBdXRob3InLCBib29rQXV0aG9yKQogIHNlc3Npb25TdG9yYWdlLnNldEl0ZW0oJ2NoYXB0ZXJJbmRleCcsIFN0cmluZyhjaGFwdGVySW5kZXgpKQogIHNlc3Npb25TdG9yYWdlLnNldEl0ZW0oJ2NoYXB0ZXJQb3MnLCBTdHJpbmcoY2hhcHRlclBvcykpCiAgc2Vzc2lvblN0b3JhZ2Uuc2V0SXRlbSgnaXNTZWFjaEJvb2snLCBTdHJpbmcoaXNTZWFjaEJvb2spKQogIHJlYWRpbmdSZWNlbnQudmFsdWUgPSB7CiAgICBuYW1lOiBib29rTmFtZSwKICAgIGF1dGhvcjogYm9va0F1dGhvciwKICAgIGJvb2tVcmwsCiAgICBjaGFwdGVySW5kZXgsCiAgICBjaGFwdGVyUG9zLAogICAgaXNTZWFjaEJvb2ssCiAgfQogIGxvY2FsU3RvcmFnZS5zZXRJdGVtKCdyZWFkaW5nUmVjZW50JywgSlNPTi5zdHJpbmdpZnkocmVhZGluZ1JlY2VudC52YWx1ZSkpCiAgcm91dGVyLnB1c2goewogICAgcGF0aDogJy9jaGFwdGVyJywKICB9KQp9Cgpjb25zdCBsb2FkU2hlbGYgPSBhc3luYyAoKSA9PiB7CiAgYXdhaXQgc3RvcmUubG9hZFdlYkNvbmZpZygpCiAgYXdhaXQgc3RvcmUuc2F2ZUJvb2tQcm9ncmVzcygpCiAgLy/noa7kv53lkITnp43nvZHnu5zmg4XlhrXkuIvlkIzmraXor7fmsYLlhYjlrozmiJAKICBhd2FpdCBzdG9yZS5sb2FkQm9va1NoZWxmKCkKfQoKb25Nb3VudGVkKCgpID0+IHsKICAvL+iOt+WPluacgOi/kemYheivu+S5puexjQogIGNvbnN0IHJlYWRpbmdSZWNlbnRTdHIgPSBsb2NhbFN0b3JhZ2UuZ2V0SXRlbSgncmVhZGluZ1JlY2VudCcpCiAgaWYgKHJlYWRpbmdSZWNlbnRTdHIgIT0gbnVsbCkgewogICAgcmVhZGluZ1JlY2VudC52YWx1ZSA9IEpTT04ucGFyc2UocmVhZGluZ1JlY2VudFN0cikKICAgIGlmICh0eXBlb2YgcmVhZGluZ1JlY2VudC52YWx1ZS5jaGFwdGVySW5kZXggPT0gJ3VuZGVmaW5lZCcpIHsKICAgICAgcmVhZGluZ1JlY2VudC52YWx1ZS5jaGFwdGVySW5kZXggPSAwCiAgICB9CiAgfQogIGNvbnNvbGUubG9nKCdib29rc2hlbGYgbW91bnRlZCcpCiAgbG9hZGluZ1dyYXBwZXIobG9hZFNoZWxmKCkpCn0pCjwvc2NyaXB0PgoKPHN0eWxlIGxhbmc9InNjc3MiIHNjb3BlZD4KLmluZGV4LXdyYXBwZXIgewogIGhlaWdodDogMTAwJTsKICB3aWR0aDogMTAwJTsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiByb3c7CgogIC5uYXZpZ2F0aW9uLXdyYXBwZXIgewogICAgd2lkdGg6IDI2MHB4OwogICAgbWluLXdpZHRoOiAyNjBweDsKICAgIHBhZGRpbmc6IDQ4cHggMzZweDsKICAgIGJhY2tncm91bmQtY29sb3I6ICNmN2Y3Zjc7CgogICAgLm5hdmlnYXRpb24tdGl0bGUgewogICAgICBmb250LXNpemU6IDI0cHg7CiAgICAgIGZvbnQtd2VpZ2h0OiA1MDA7CiAgICAgIGZvbnQtZmFtaWx5OiBGWlpDWVNLOwogICAgfQoKICAgIC5uYXZpZ2F0aW9uLXN1Yi10aXRsZSB7CiAgICAgIGZvbnQtc2l6ZTogMTZweDsKICAgICAgZm9udC13ZWlnaHQ6IDMwMDsKICAgICAgZm9udC1mYW1pbHk6IEZaWkNZU0s7CiAgICAgIG1hcmdpbi10b3A6IDE2cHg7CiAgICAgIGNvbG9yOiAjYjFiMWIxOwogICAgfQoKICAgIC5ib3R0b20td3JhcHBlciB7CiAgICAgIGRpc3BsYXk6IGZsZXg7CiAgICAgIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgICB9CgogICAgLnJlY2VudC13cmFwcGVyIHsKICAgICAgbWFyZ2luLXRvcDogMzZweDsKCiAgICAgIC5yZWNlbnQtdGl0bGUgewogICAgICAgIGZvbnQtc2l6ZTogMTRweDsKICAgICAgICBjb2xvcjogI2IxYjFiMTsKICAgICAgICBmb250LWZhbWlseTogRlpaQ1lTSzsKICAgICAgfQoKICAgICAgLnJlYWRpbmctcmVjZW50IHsKICAgICAgICBtYXJnaW46IDE4cHggMDsKCiAgICAgICAgLnJlY2VudC1ib29rIHsKICAgICAgICAgIGZvbnQtc2l6ZTogMTBweDsKICAgICAgICAgIC8qICAgICAgICAgICAvLyBmb250LXdlaWdodDogNDAwOwogICAgICAgICAgLy8gbWFyZ2luOiAxMnB4IDA7CiAgICAgICAgICAvLyBmb250LXdlaWdodDogNTAwOwogICAgICAgICAgLy8gY29sb3I6ICM2QjdDODc7ICovCiAgICAgICAgICBjdXJzb3I6IHBvaW50ZXI7CiAgICAgICAgICAvKiAgICAgICAgICAgLy8gcGFkZGluZzogNnB4IDE4cHg7ICovCiAgICAgICAgfQogICAgICB9CiAgICB9CgogICAgLnNldHRpbmctd3JhcHBlciB7CiAgICAgIG1hcmdpbi10b3A6IDM2cHg7CgogICAgICAuc2V0dGluZy10aXRsZSB7CiAgICAgICAgZm9udC1zaXplOiAxNHB4OwogICAgICAgIGNvbG9yOiAjYjFiMWIxOwogICAgICAgIGZvbnQtZmFtaWx5OiBGWlpDWVNLOwogICAgICB9CgogICAgICAubm8tcG9pbnQgewogICAgICAgIHBvaW50ZXItZXZlbnRzOiBub25lOwogICAgICB9CgogICAgICAuc2V0dGluZy1jb25uZWN0IHsKICAgICAgICBmb250LXNpemU6IDhweDsKICAgICAgICBtYXJnaW4tdG9wOiAxNnB4OwogICAgICAgIC8qICAgICAgICAgLy8gY29sb3I6ICM2QjdDODc7ICovCiAgICAgICAgY3Vyc29yOiBwb2ludGVyOwogICAgICB9CiAgICB9CgogICAgLmJvdHRvbS1pY29ucyB7CiAgICAgIHBvc2l0aW9uOiBmaXhlZDsKICAgICAgYm90dG9tOiAwOwogICAgICBoZWlnaHQ6IDEyMHB4OwogICAgICB3aWR0aDogMjYwcHg7CiAgICAgIGFsaWduLWl0ZW1zOiBjZW50ZXI7CiAgICAgIGRpc3BsYXk6IGZsZXg7CiAgICAgIGZsZXgtZGlyZWN0aW9uOiByb3c7CiAgICB9CiAgfQoKICAuc2hlbGYtd3JhcHBlciB7CiAgICBwYWRkaW5nOiA0OHB4IDQ4cHg7CiAgICB3aWR0aDogMTAwJTsKICAgIGRpc3BsYXk6IGZsZXg7CiAgICBmbGV4LWRpcmVjdGlvbjogY29sdW1uOwogICAgYm94LXNpemluZzogYm9yZGVyLWJveDsKICAgIG92ZXJmbG93OiBoaWRkZW47CiAgfQp9CgpAbWVkaWEgc2NyZWVuIGFuZCAobWF4LXdpZHRoOiA3NTBweCkgewogIC5pbmRleC13cmFwcGVyIHsKICAgIG92ZXJmbG93LXg6IGhpZGRlbjsKICAgIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CgogICAgLm5hdmlnYXRpb24td3JhcHBlciB7CiAgICAgIHBhZGRpbmc6IDIwcHggMjRweDsKICAgICAgYm94LXNpemluZzogYm9yZGVyLWJveDsKICAgICAgd2lkdGg6IDEwMCU7CgogICAgICAubmF2aWdhdGlvbi10aXRsZS13cmFwcGVyIHsKICAgICAgICB3aGl0ZS1zcGFjZTogbm93cmFwOwogICAgICAgIGRpc3BsYXk6IGZsZXg7CiAgICAgICAganVzdGlmeS1jb250ZW50OiBzcGFjZS1iZXR3ZWVuOwogICAgICAgIGFsaWduLWl0ZW1zOiBmbGV4LWVuZDsKICAgICAgfQoKICAgICAgLmJvdHRvbS13cmFwcGVyIHsKICAgICAgICBmbGV4LWRpcmVjdGlvbjogcm93OwoKICAgICAgICA+ICogewogICAgICAgICAgZmxleC1ncm93OiAxOwogICAgICAgICAgbWFyZ2luLXRvcDogMThweDsKCiAgICAgICAgICAucmVhZGluZy1yZWNlbnQsCiAgICAgICAgICAuc2V0dGluZy1pdGVtIHsKICAgICAgICAgICAgbWFyZ2luLWJvdHRvbTogMHB4OwogICAgICAgICAgfQogICAgICAgIH0KICAgICAgfQoKICAgICAgLmJvdHRvbS1pY29ucyB7CiAgICAgICAgZGlzcGxheTogbm9uZTsKICAgICAgfQogICAgfQoKICAgIC5zaGVsZi13cmFwcGVyIHsKICAgICAgcGFkZGluZzogMDsKICAgICAgZmxleC1ncm93OiAxOwoKICAgICAgOmRlZXAoLmVsLWxvYWRpbmctc3Bpbm5lcikgewogICAgICAgIGRpc3BsYXk6IG5vbmU7CiAgICAgIH0KICAgIH0KICB9Cn0KCi5uaWdodCB7CiAgLm5hdmlnYXRpb24td3JhcHBlciB7CiAgICBiYWNrZ3JvdW5kLWNvbG9yOiAjNDU0NTQ1OwoKICAgIC5uYXZpZ2F0aW9uLXRpdGxlIHsKICAgICAgY29sb3I6ICNhZWFlYWU7CiAgICB9CgogIH0KCiAgOmRlZXAoLnNoZWxmLXdyYXBwZXIpIHsKICAgIGJhY2tncm91bmQtY29sb3I6ICMxNjE4MTk7CiAgfQp9Cjwvc3R5bGU+Cg==
+<template>
+  <div :class="{ 'index-wrapper': true, night: isNight, day: !isNight }">
+    <div class="navigation-wrapper">
+      <div class="navigation-title-wrapper">
+        <div class="navigation-title">阅读</div>
+        <div class="navigation-sub-title">清风不识字，何故乱翻书</div>
+      </div>
+      <div class="bottom-wrapper">
+        <div class="recent-wrapper">
+          <div class="recent-title">最近阅读</div>
+          <div class="reading-recent">
+            <el-tag
+              :type="
+                readingRecent.name == '尚无阅读记录' ? 'warning' : 'primary'
+              "
+              class="recent-book"
+              size="large"
+              @click="
+                toDetail(
+                  readingRecent.bookUrl,
+                  readingRecent.name,
+                  readingRecent.author,
+                  readingRecent.chapterIndex,
+                  readingRecent.chapterPos,
+                  readingRecent.isSeachBook,
+                  true,
+                )
+              "
+              :class="{ 'no-point': readingRecent.bookUrl == '' }"
+            >
+              {{ readingRecent.name }}
+            </el-tag>
+          </div>
+        </div>
+        <div class="setting-wrapper">
+          <div class="setting-title">基本设定</div>
+          <div class="setting-item">
+            <el-tag
+              :type="connectType"
+              size="large"
+              class="setting-connect"
+              :class="{ 'no-point': newConnect }"
+              @click="setLegadoRetmoteUrl"
+            >
+              {{ connectStatus }}
+            </el-tag>
+          </div>
+        </div>
+      </div>
+      <div class="bottom-icons">
+        <a
+          href="https://github.com/gedoor/legado_web_bookshelf"
+          target="_blank"
+        >
+          <div class="bottom-icon">
+            <img :src="githubUrl" alt="" />
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="shelf-wrapper" ref="shelfWrapper">
+      <book-items
+        :books="books"
+        @bookClick="handleBookClick"
+      ></book-items>
+    </div>
+  </div>
+</template>
+
+<script setup lang="ts">
+import '@/assets/bookshelf.css'
+import '@/assets/fonts/shelffont.css'
+import { useBookStore } from '@/store'
+import githubUrl from '@/assets/imgs/github.png'
+import { useLoading } from '@/hooks/loading'
+import { baseURL_localStorage_key } from '@/api/axios'
+import API, {
+  legado_http_entry_point,
+  parseLeagdoHttpUrlWithDefault,
+  setApiEntryPoint,
+} from '@api'
+import { validatorHttpUrl } from '@/utils/utils'
+import type { Book } from '@/book'
+import type { webReadConfig } from '@/web'
+
+const store = useBookStore()
+const isNight = computed(() => store.isNight)
+
+/** shortcuts of `store.setConfig` */
+const applyReadConfig = (config?: webReadConfig) => {
+  try {
+    if (config !== undefined) store.setConfig(config)
+  } catch {
+    ElMessage.info('阅读界面配置解析错误')
+  }
+}
+
+const readingRecent = ref<typeof store.readingBook>({
+  name: '尚无阅读记录',
+  author: '',
+  bookUrl: '',
+  chapterIndex: 0,
+  chapterPos: 0,
+  isSeachBook: false,
+})
+
+const shelfWrapper = ref<HTMLElement>()
+//const shelfWrapper = useTemplateRef<HTMLElement>("shelfWrapper")
+const { loadingWrapper } = useLoading(
+  shelfWrapper,
+  '正在获取书籍信息',
+)
+
+// 书架书籍
+const shelf = computed(() => store.shelf)
+const books = shelf
+
+//连接状态
+const connectionStore = useConnectionStore()
+const { connectStatus, connectType, newConnect } = storeToRefs(connectionStore)
+
+const setLegadoRetmoteUrl = () => {
+  ElMessageBox.prompt(
+    '请输入 后端地址 ( 如：http://127.0.0.1:9527 或者通过内网穿透的地址)',
+    '提示',
+    {
+      confirmButtonText: '确定',
+      cancelButtonText: '取消',
+      inputPlaceholder: legado_http_entry_point,
+      inputValidator: value => validatorHttpUrl(value),
+      inputErrorMessage: '输入的格式不对',
+      beforeClose: (action, instance, done) => {
+        if (action === 'confirm') {
+          connectionStore.setNewConnect(true)
+          instance.confirmButtonLoading = true
+          instance.confirmButtonText = '校验中……'
+          // instance.inputValue
+          const url = new URL(instance.inputValue).toString()
+          API.getReadConfig(url)
+            .then(function (config) {
+              connectionStore.setNewConnect(false)
+              applyReadConfig(config)
+              instance.confirmButtonLoading = false
+              setApiEntryPoint(...parseLeagdoHttpUrlWithDefault(url))
+              if (url === location.origin) {
+                localStorage.removeItem(baseURL_localStorage_key)
+              } else {
+                localStorage.setItem(baseURL_localStorage_key, url)
+              }
+              store.loadBookShelf()
+              done()
+            })
+            .catch(function (error) {
+              connectionStore.setNewConnect(false)
+              instance.confirmButtonLoading = false
+              instance.confirmButtonText = '确定'
+              throw error
+            })
+        } else {
+          done()
+        }
+      },
+    },
+  )
+}
+
+const router = useRouter()
+const handleBookClick = (book: Book) => {
+  const {
+    bookUrl,
+    name,
+    author,
+    durChapterIndex = 0,
+    durChapterPos = 0,
+  } = book
+
+  toDetail(bookUrl, name, author, durChapterIndex, durChapterPos, false)
+}
+const toDetail = (
+  bookUrl: string,
+  bookName: string,
+  bookAuthor: string,
+  chapterIndex: number,
+  chapterPos: number,
+  isSeachBook: boolean | undefined = false,
+  fromReadRecentClick = false,
+) => {
+  if (bookName === '尚无阅读记录') return
+  // 最近书籍不再书架上 自动搜索
+  if (
+    fromReadRecentClick &&
+    shelf.value.every(book => book.bookUrl !== bookUrl)
+  ) {
+    ElMessage.info('\u8be5\u4e66\u5df2\u4e0d\u5728\u4e66\u67b6\u4e2d')
+    return
+  }
+  sessionStorage.setItem('bookUrl', bookUrl)
+  sessionStorage.setItem('bookName', bookName)
+  sessionStorage.setItem('bookAuthor', bookAuthor)
+  sessionStorage.setItem('chapterIndex', String(chapterIndex))
+  sessionStorage.setItem('chapterPos', String(chapterPos))
+  sessionStorage.setItem('isSeachBook', String(isSeachBook))
+  readingRecent.value = {
+    name: bookName,
+    author: bookAuthor,
+    bookUrl,
+    chapterIndex,
+    chapterPos,
+    isSeachBook,
+  }
+  localStorage.setItem('readingRecent', JSON.stringify(readingRecent.value))
+  router.push({
+    path: '/chapter',
+  })
+}
+
+const loadShelf = async () => {
+  await store.loadWebConfig()
+  await store.saveBookProgress()
+  //确保各种网络情况下同步请求先完成
+  await store.loadBookShelf()
+}
+
+onMounted(() => {
+  //获取最近阅读书籍
+  const readingRecentStr = localStorage.getItem('readingRecent')
+  if (readingRecentStr != null) {
+    readingRecent.value = JSON.parse(readingRecentStr)
+    if (typeof readingRecent.value.chapterIndex == 'undefined') {
+      readingRecent.value.chapterIndex = 0
+    }
+  }
+  console.log('bookshelf mounted')
+  loadingWrapper(loadShelf())
+})
+</script>
+
+<style lang="scss" scoped>
+.index-wrapper {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+
+  .navigation-wrapper {
+    width: 260px;
+    min-width: 260px;
+    padding: 48px 36px;
+    background-color: #f7f7f7;
+
+    .navigation-title {
+      font-size: 24px;
+      font-weight: 500;
+      font-family: FZZCYSK;
+    }
+
+    .navigation-sub-title {
+      font-size: 16px;
+      font-weight: 300;
+      font-family: FZZCYSK;
+      margin-top: 16px;
+      color: #b1b1b1;
+    }
+
+    .bottom-wrapper {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .recent-wrapper {
+      margin-top: 36px;
+
+      .recent-title {
+        font-size: 14px;
+        color: #b1b1b1;
+        font-family: FZZCYSK;
+      }
+
+      .reading-recent {
+        margin: 18px 0;
+
+        .recent-book {
+          font-size: 10px;
+          /*           // font-weight: 400;
+          // margin: 12px 0;
+          // font-weight: 500;
+          // color: #6B7C87; */
+          cursor: pointer;
+          /*           // padding: 6px 18px; */
+        }
+      }
+    }
+
+    .setting-wrapper {
+      margin-top: 36px;
+
+      .setting-title {
+        font-size: 14px;
+        color: #b1b1b1;
+        font-family: FZZCYSK;
+      }
+
+      .no-point {
+        pointer-events: none;
+      }
+
+      .setting-connect {
+        font-size: 8px;
+        margin-top: 16px;
+        /*         // color: #6B7C87; */
+        cursor: pointer;
+      }
+    }
+
+    .bottom-icons {
+      position: fixed;
+      bottom: 0;
+      height: 120px;
+      width: 260px;
+      align-items: center;
+      display: flex;
+      flex-direction: row;
+    }
+  }
+
+  .shelf-wrapper {
+    padding: 48px 48px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .index-wrapper {
+    overflow-x: hidden;
+    flex-direction: column;
+
+    .navigation-wrapper {
+      padding: 20px 24px;
+      box-sizing: border-box;
+      width: 100%;
+
+      .navigation-title-wrapper {
+        white-space: nowrap;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+      }
+
+      .bottom-wrapper {
+        flex-direction: row;
+
+        > * {
+          flex-grow: 1;
+          margin-top: 18px;
+
+          .reading-recent,
+          .setting-item {
+            margin-bottom: 0px;
+          }
+        }
+      }
+
+      .bottom-icons {
+        display: none;
+      }
+    }
+
+    .shelf-wrapper {
+      padding: 0;
+      flex-grow: 1;
+
+      :deep(.el-loading-spinner) {
+        display: none;
+      }
+    }
+  }
+}
+
+.night {
+  .navigation-wrapper {
+    background-color: #454545;
+
+    .navigation-title {
+      color: #aeaeae;
+    }
+
+  }
+
+  :deep(.shelf-wrapper) {
+    background-color: #161819;
+  }
+}
+</style>

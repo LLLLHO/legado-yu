@@ -1,1 +1,353 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFib3V0CgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudmlldy5MYXlvdXRJbmZsYXRlcgppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmhlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5oZWlnaHRJbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC53aWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuTGF6eUNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuaXRlbXNJbmRleGVkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZUludFN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNhdmVhYmxlLnJlbWVtYmVyU2F2ZWFibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uQ29tcG9zZVZpZXcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LnNwCmltcG9ydCBhbmRyb2lkeC5mcmFnbWVudC5hcHAuRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC51cGRhdGUuQXBwVXBkYXRlQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkFwcERpYWxvZ0ZyYW1lCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkFwcERpYWxvZ09wdGlvbkdyb3VwCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkNvbXBvc2VEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBEaWFsb2dTaXplCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkxlZ2Fkb01pdWl4QWN0aW9uQnV0dG9uCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkxlZ2Fkb01pdWl4Q2hvaWNlUm93CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnJlbWVtYmVyQXBwRGlhbG9nU3R5bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2Uuc2hvd0NvbXBvc2VUZXh0SW5wdXREaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UudG9NaXVpeFBhbGV0dGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2hvd0RpYWxvZ0ZyYWdtZW50CgpvYmplY3QgVXBkYXRlQWNjZWxlcmF0b3JEaWFsb2cgewoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBTdHJhdGVneU9wdGlvbigKICAgICAgICB2YWwgbGFiZWw6IFN0cmluZywKICAgICAgICB2YWwgdmFsdWU6IFN0cmluZwogICAgKQoKICAgIGZ1biBzaG93KGZyYWdtZW50OiBGcmFnbWVudCwgb25DaGFuZ2VkOiAoKSAtPiBVbml0KSB7CiAgICAgICAgdmFsIHN0cmF0ZWdpZXMgPSBsaXN0T2YoCiAgICAgICAgICAgIFN0cmF0ZWd5T3B0aW9uKCJHaXRlZSDkvJjlhYjvvIzlpLHotKXlkI4gR2l0SHViIiwgQXBwVXBkYXRlQ29uZmlnLlNUUkFURUdZX0dJVEVFX1RIRU5fR0lUSFVCKSwKICAgICAgICAgICAgU3RyYXRlZ3lPcHRpb24oIuWPquS9v+eUqCBHaXRlZSIsIEFwcFVwZGF0ZUNvbmZpZy5TVFJBVEVHWV9HSVRFRV9PTkxZKSwKICAgICAgICAgICAgU3RyYXRlZ3lPcHRpb24oIuWPquS9v+eUqCBHaXRIdWIiLCBBcHBVcGRhdGVDb25maWcuU1RSQVRFR1lfR0lUSFVCX09OTFkpCiAgICAgICAgKQogICAgICAgIHZhbCBpbml0aWFsU3RyYXRlZ3lJbmRleCA9IHN0cmF0ZWdpZXMuaW5kZXhPZkZpcnN0IHsKICAgICAgICAgICAgaXQudmFsdWUgPT0gQXBwVXBkYXRlQ29uZmlnLnN0cmF0ZWd5CiAgICAgICAgfS5jb2VyY2VBdExlYXN0KDApCiAgICAgICAgdmFsIGluaXRpYWxQcm94eUluZGV4ID0gQXBwVXBkYXRlQ29uZmlnLmdpdGh1YlByb3h5SW5kZXgKICAgICAgICB2YWwgaW5pdGlhbFByb3h5VGVtcGxhdGVzID0gQXBwVXBkYXRlQ29uZmlnLmdpdGh1YlByb3h5VGVtcGxhdGVzLnRvTGlzdCgpCgogICAgICAgIGZyYWdtZW50LnNob3dEaWFsb2dGcmFnbWVudCgKICAgICAgICAgICAgVXBkYXRlQWNjZWxlcmF0b3JDb21wb3NlRGlhbG9nLmNyZWF0ZSgKICAgICAgICAgICAgICAgIHN0cmF0ZWd5TGFiZWxzID0gc3RyYXRlZ2llcy5tYXAgeyBpdC5sYWJlbCB9LAogICAgICAgICAgICAgICAgaW5pdGlhbFN0cmF0ZWd5SW5kZXggPSBpbml0aWFsU3RyYXRlZ3lJbmRleCwKICAgICAgICAgICAgICAgIGluaXRpYWxQcm94eVRlbXBsYXRlcyA9IGluaXRpYWxQcm94eVRlbXBsYXRlcywKICAgICAgICAgICAgICAgIGluaXRpYWxQcm94eUluZGV4ID0gaW5pdGlhbFByb3h5SW5kZXgsCiAgICAgICAgICAgICAgICBvblN0cmF0ZWd5Q2hhbmdlZCA9IHsgaW5kZXggLT4KICAgICAgICAgICAgICAgICAgICBBcHBVcGRhdGVDb25maWcuc3RyYXRlZ3kgPSBzdHJhdGVnaWVzW2luZGV4XS52YWx1ZQogICAgICAgICAgICAgICAgICAgIG9uQ2hhbmdlZCgpCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgb25Qcm94eVNlbGVjdGVkID0geyBpbmRleCAtPgogICAgICAgICAgICAgICAgICAgIEFwcFVwZGF0ZUNvbmZpZy5naXRodWJQcm94eUluZGV4ID0gaW5kZXgKICAgICAgICAgICAgICAgICAgICBvbkNoYW5nZWQoKQogICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgIG9uUHJveHlBZGRlZCA9IHsgdmFsdWUgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgcHJveGllcyA9IEFwcFVwZGF0ZUNvbmZpZy5naXRodWJQcm94eVRlbXBsYXRlcy50b011dGFibGVMaXN0KCkKICAgICAgICAgICAgICAgICAgICBwcm94aWVzICs9IHZhbHVlCiAgICAgICAgICAgICAgICAgICAgQXBwVXBkYXRlQ29uZmlnLmdpdGh1YlByb3h5VGVtcGxhdGVzID0gcHJveGllcwogICAgICAgICAgICAgICAgICAgIEFwcFVwZGF0ZUNvbmZpZy5naXRodWJQcm94eUluZGV4ID0gQXBwVXBkYXRlQ29uZmlnLmdpdGh1YlByb3h5VGVtcGxhdGVzLmluZGV4T2YodmFsdWUpCiAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2VkKCkKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBvblByb3h5RWRpdGVkID0geyBpbmRleCwgdmFsdWUgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgcHJveGllcyA9IEFwcFVwZGF0ZUNvbmZpZy5naXRodWJQcm94eVRlbXBsYXRlcy50b011dGFibGVMaXN0KCkKICAgICAgICAgICAgICAgICAgICBwcm94aWVzW2luZGV4XSA9IHZhbHVlCiAgICAgICAgICAgICAgICAgICAgQXBwVXBkYXRlQ29uZmlnLmdpdGh1YlByb3h5VGVtcGxhdGVzID0gcHJveGllcwogICAgICAgICAgICAgICAgICAgIEFwcFVwZGF0ZUNvbmZpZy5naXRodWJQcm94eUluZGV4ID0gQXBwVXBkYXRlQ29uZmlnLmdpdGh1YlByb3h5VGVtcGxhdGVzLmluZGV4T2YodmFsdWUpCiAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2VkKCkKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBvblByb3h5RGVsZXRlZCA9IHsgaW5kZXggLT4KICAgICAgICAgICAgICAgICAgICB2YWwgcHJveGllcyA9IEFwcFVwZGF0ZUNvbmZpZy5naXRodWJQcm94eVRlbXBsYXRlcy50b011dGFibGVMaXN0KCkKICAgICAgICAgICAgICAgICAgICBpZiAoaW5kZXggaW4gcHJveGllcy5pbmRpY2VzKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHByb3hpZXMucmVtb3ZlQXQoaW5kZXgpCiAgICAgICAgICAgICAgICAgICAgICAgIEFwcFVwZGF0ZUNvbmZpZy5naXRodWJQcm94eVRlbXBsYXRlcyA9IHByb3hpZXMKICAgICAgICAgICAgICAgICAgICAgICAgQXBwVXBkYXRlQ29uZmlnLmdpdGh1YlByb3h5SW5kZXggPSAtMQogICAgICAgICAgICAgICAgICAgICAgICBvbkNoYW5nZWQoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBvbkRpc21pc3NlZCA9IHsKICAgICAgICAgICAgICAgICAgICBvbkNoYW5nZWQoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQp9CgpjbGFzcyBVcGRhdGVBY2NlbGVyYXRvckNvbXBvc2VEaWFsb2cgOiBDb21wb3NlRGlhbG9nRnJhZ21lbnQoKSB7CgogICAgb3ZlcnJpZGUgdmFsIGRpYWxvZ1NpemU6IEFwcERpYWxvZ1NpemUgPSBBcHBEaWFsb2dTaXplLkZvcm0KCiAgICBwcml2YXRlIHZhciBvblN0cmF0ZWd5Q2hhbmdlZDogKChJbnQpIC0+IFVuaXQpPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIG9uUHJveHlTZWxlY3RlZDogKChJbnQpIC0+IFVuaXQpPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIG9uUHJveHlBZGRlZDogKChTdHJpbmcpIC0+IFVuaXQpPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIG9uUHJveHlFZGl0ZWQ6ICgoSW50LCBTdHJpbmcpIC0+IFVuaXQpPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIG9uUHJveHlEZWxldGVkOiAoKEludCkgLT4gVW5pdCk/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgb25EaXNtaXNzZWQ6ICgoKSAtPiBVbml0KT8gPSBudWxsCgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlVmlldygKICAgICAgICBpbmZsYXRlcjogTGF5b3V0SW5mbGF0ZXIsCiAgICAgICAgY29udGFpbmVyOiBWaWV3R3JvdXA/LAogICAgICAgIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPwogICAgKTogVmlldyB7CiAgICAgICAgdmFsIGFyZ3MgPSBhcmd1bWVudHMgPzogQnVuZGxlKCkKICAgICAgICByZXR1cm4gQ29tcG9zZVZpZXcocmVxdWlyZUNvbnRleHQoKSkuYXBwbHkgewogICAgICAgICAgICBzZXRWaWV3Q29tcG9zaXRpb25TdHJhdGVneShWaWV3Q29tcG9zaXRpb25TdHJhdGVneS5EaXNwb3NlT25WaWV3VHJlZUxpZmVjeWNsZURlc3Ryb3llZCkKICAgICAgICAgICAgc2V0Q29udGVudCB7CiAgICAgICAgICAgICAgICB2YWwgc3R5bGUgPSByZW1lbWJlckFwcERpYWxvZ1N0eWxlKCkKICAgICAgICAgICAgICAgIHZhbCBwYWxldHRlID0gc3R5bGUudG9NaXVpeFBhbGV0dGUoKQoKICAgICAgICAgICAgICAgIHZhbCBzdHJhdGVnaWVzID0gcmVtZW1iZXJTYXZlYWJsZSB7CiAgICAgICAgICAgICAgICAgICAgYXJncy5nZXRTdHJpbmdBcnJheUxpc3QoQVJHX1NUUkFURUdZX0xBQkVMUyk/LnRvTGlzdCgpLm9yRW1wdHkoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFyIHNlbGVjdGVkU3RyYXRlZ3lJbmRleCBieSByZW1lbWJlclNhdmVhYmxlIHsKICAgICAgICAgICAgICAgICAgICBtdXRhYmxlSW50U3RhdGVPZihhcmdzLmdldEludChBUkdfU1RSQVRFR1lfSU5ERVgpKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIHZhciBwcm94eVRlbXBsYXRlcyBieSByZW1lbWJlclNhdmVhYmxlIHsKICAgICAgICAgICAgICAgICAgICBtdXRhYmxlU3RhdGVPZigKICAgICAgICAgICAgICAgICAgICAgICAgYXJncy5nZXRTdHJpbmdBcnJheUxpc3QoQVJHX1BST1hZX1RFTVBMQVRFUyk/LnRvTGlzdCgpLm9yRW1wdHkoKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhciBzZWxlY3RlZFByb3h5SW5kZXggYnkgcmVtZW1iZXJTYXZlYWJsZSB7CiAgICAgICAgICAgICAgICAgICAgbXV0YWJsZUludFN0YXRlT2YoYXJncy5nZXRJbnQoQVJHX1BST1hZX0lOREVYKSkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBBcHBEaWFsb2dGcmFtZSgKICAgICAgICAgICAgICAgICAgICB0aXRsZSA9ICLliqDpgJ/nrqHnkIYiLAogICAgICAgICAgICAgICAgICAgIHNjcm9sbENvbnRlbnQgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgIGNvbnRlbnQgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIENvbHVtbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCkKICAgICAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyAtLSBTdHJhdGVneSBzZWN0aW9uIC0tCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBBcHBEaWFsb2dPcHRpb25Hcm91cCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9ICLmm7TmlrDpgJrpgZMiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9wdGlvbnMgPSBzdHJhdGVnaWVzLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkSW5kZXggPSBzZWxlY3RlZFN0cmF0ZWd5SW5kZXgsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25TZWxlY3RlZCA9IHsgaW5kZXggLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWRTdHJhdGVneUluZGV4ID0gaW5kZXgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25TdHJhdGVneUNoYW5nZWQ/Lmludm9rZShpbmRleCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICApCgogICAgICAgICAgICAgICAgICAgICAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIuaGVpZ2h0KDguZHApKQoKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIC0tIFByb3h5IHNlY3Rpb24gLS0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9ICJHaXRIdWIg5Yqg6YCf5Luj55CGIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb2xvciA9IHN0eWxlLmFjY2VudCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDE1LnNwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LlNlbWlCb2xkLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9ICLku6PnkIbmqKHmnb/mlK/mjIEgXCR7dXJsfSDljaDkvY3nrKbjgILmnKrloavlhpnljaDkvY3nrKbml7bvvIzkvJroh6rliqjmiorljp/lp4sgR2l0SHViIOWcsOWdgOaLvOWIsOS7o+eQhuWcsOWdgOWQjumdouOAgiIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5zZWNvbmRhcnlUZXh0LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTMuc3AsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbGluZUhlaWdodCA9IDE4LnNwLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBQcm94eSByYWRpbyBsaXN0CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBMYXp5Q29sdW1uKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5oZWlnaHRJbihtYXggPSAyNjAuZHApLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg2LmRwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaXRlbShrZXkgPSAicHJveHlfbm9uZSIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgTGVnYWRvTWl1aXhDaG9pY2VSb3coCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gIuS4jeS9v+eUqOS7o+eQhiIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZCA9IHNlbGVjdGVkUHJveHlJbmRleCA8IDAsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwYWxldHRlID0gcGFsZXR0ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWRQcm94eUluZGV4ID0gLTEKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvblByb3h5U2VsZWN0ZWQ/Lmludm9rZSgtMSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtaW5IZWlnaHQgPSA0MC5kcAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGl0ZW1zSW5kZXhlZCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJveHlUZW1wbGF0ZXMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGtleSA9IHsgaW5kZXgsIF8gLT4gInByb3h5XyRpbmRleCIgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkgeyBpbmRleCwgdGVtcGxhdGUgLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgTGVnYWRvTWl1aXhDaG9pY2VSb3coCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gdGVtcGxhdGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZCA9IHNlbGVjdGVkUHJveHlJbmRleCA9PSBpbmRleCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHBhbGV0dGUgPSBwYWxldHRlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZFByb3h5SW5kZXggPSBpbmRleAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uUHJveHlTZWxlY3RlZD8uaW52b2tlKGluZGV4KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1pbkhlaWdodCA9IDQwLmRwCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8gQWN0aW9uIGJ1dHRvbnMgcm93CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBSb3coCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5FbmQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseQogICAgICAgICAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgTGVnYWRvTWl1aXhBY3Rpb25CdXR0b24oCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSAi5re75Yqg5Luj55CGIiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcGFsZXR0ZSA9IHBhbGV0dGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzaG93UHJveHlFZGl0RGlhbG9nKG9sZFZhbHVlID0gbnVsbCkgeyB2YWx1ZSAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByb3h5VGVtcGxhdGVzID0gcHJveHlUZW1wbGF0ZXMgKyB2YWx1ZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkUHJveHlJbmRleCA9IHByb3h5VGVtcGxhdGVzLmluZGV4T2YodmFsdWUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25Qcm94eUFkZGVkPy5pbnZva2UodmFsdWUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IHN0eWxlLmFjdGlvblJhZGl1cwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci53aWR0aCg0LmRwKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBMZWdhZG9NaXVpeEFjdGlvbkJ1dHRvbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9ICLnvJbovpEiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwYWxldHRlID0gcGFsZXR0ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBpbmRleCA9IHNlbGVjdGVkUHJveHlJbmRleAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG9sZFZhbHVlID0gcHJveHlUZW1wbGF0ZXMuZ2V0T3JOdWxsKGluZGV4KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgID86IHJldHVybkBMZWdhZG9NaXVpeEFjdGlvbkJ1dHRvbgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgc2hvd1Byb3h5RWRpdERpYWxvZyhvbGRWYWx1ZSA9IG9sZFZhbHVlKSB7IHZhbHVlIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJveHlUZW1wbGF0ZXMgPSBwcm94eVRlbXBsYXRlcy50b011dGFibGVMaXN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZXQoaW5kZXgsIHZhbHVlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZFByb3h5SW5kZXggPSBwcm94eVRlbXBsYXRlcy5pbmRleE9mKHZhbHVlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9uUHJveHlFZGl0ZWQ/Lmludm9rZShpbmRleCwgdmFsdWUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IHN0eWxlLmFjdGlvblJhZGl1cwogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTcGFjZXIobW9kaWZpZXIgPSBNb2RpZmllci53aWR0aCg0LmRwKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBMZWdhZG9NaXVpeEFjdGlvbkJ1dHRvbigKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9ICLliKDpmaQiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwYWxldHRlID0gcGFsZXR0ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBpbmRleCA9IHNlbGVjdGVkUHJveHlJbmRleAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGluZGV4ICFpbiBwcm94eVRlbXBsYXRlcy5pbmRpY2VzKSByZXR1cm5ATGVnYWRvTWl1aXhBY3Rpb25CdXR0b24KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByb3h5VGVtcGxhdGVzID0gcHJveHlUZW1wbGF0ZXMudG9NdXRhYmxlTGlzdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZW1vdmVBdChpbmRleCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkUHJveHlJbmRleCA9IC0xCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBvblByb3h5RGVsZXRlZD8uaW52b2tlKGluZGV4KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBkYW5nZXIgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb3JuZXJSYWRpdXMgPSBzdHlsZS5hY3Rpb25SYWRpdXMKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIGFjdGlvbnMgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIExlZ2Fkb01pdWl4QWN0aW9uQnV0dG9uKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGV4dCA9ICLnoa7lrpoiLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcGFsZXR0ZSA9IHBhbGV0dGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRpc21pc3NBbGxvd2luZ1N0YXRlTG9zcygpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJpbWFyeSA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjb3JuZXJSYWRpdXMgPSBzdHlsZS5hY3Rpb25SYWRpdXMKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EaXNtaXNzKGRpYWxvZzogYW5kcm9pZC5jb250ZW50LkRpYWxvZ0ludGVyZmFjZSkgewogICAgICAgIHN1cGVyLm9uRGlzbWlzcyhkaWFsb2cpCiAgICAgICAgb25EaXNtaXNzZWQ/Lmludm9rZSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2hvd1Byb3h5RWRpdERpYWxvZygKICAgICAgICBvbGRWYWx1ZTogU3RyaW5nPywKICAgICAgICBvblNhdmVkOiAoU3RyaW5nKSAtPiBVbml0CiAgICApIHsKICAgICAgICBzaG93Q29tcG9zZVRleHRJbnB1dERpYWxvZygKICAgICAgICAgICAgdGl0bGUgPSBpZiAob2xkVmFsdWUgPT0gbnVsbCkgIua3u+WKoOS7o+eQhiIgZWxzZSAi57yW6L6R5Luj55CGIiwKICAgICAgICAgICAgaGludCA9ICJodHRwczovL3Byb3h5LmV4YW1wbGUvXCR7dXJsfSIsCiAgICAgICAgICAgIGluaXRpYWxWYWx1ZSA9IG9sZFZhbHVlLm9yRW1wdHkoKSwKICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IHsgdmFsdWUgLT4KICAgICAgICAgICAgICAgIHZhbCB0cmltbWVkID0gdmFsdWUudHJpbSgpCiAgICAgICAgICAgICAgICBpZiAodHJpbW1lZC5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICBvblNhdmVkKHRyaW1tZWQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgZnVuIGNyZWF0ZSgKICAgICAgICAgICAgc3RyYXRlZ3lMYWJlbHM6IExpc3Q8U3RyaW5nPiwKICAgICAgICAgICAgaW5pdGlhbFN0cmF0ZWd5SW5kZXg6IEludCwKICAgICAgICAgICAgaW5pdGlhbFByb3h5VGVtcGxhdGVzOiBMaXN0PFN0cmluZz4sCiAgICAgICAgICAgIGluaXRpYWxQcm94eUluZGV4OiBJbnQsCiAgICAgICAgICAgIG9uU3RyYXRlZ3lDaGFuZ2VkOiAoSW50KSAtPiBVbml0LAogICAgICAgICAgICBvblByb3h5U2VsZWN0ZWQ6IChJbnQpIC0+IFVuaXQsCiAgICAgICAgICAgIG9uUHJveHlBZGRlZDogKFN0cmluZykgLT4gVW5pdCwKICAgICAgICAgICAgb25Qcm94eUVkaXRlZDogKEludCwgU3RyaW5nKSAtPiBVbml0LAogICAgICAgICAgICBvblByb3h5RGVsZXRlZDogKEludCkgLT4gVW5pdCwKICAgICAgICAgICAgb25EaXNtaXNzZWQ6ICgpIC0+IFVuaXQKICAgICAgICApOiBVcGRhdGVBY2NlbGVyYXRvckNvbXBvc2VEaWFsb2cgewogICAgICAgICAgICByZXR1cm4gVXBkYXRlQWNjZWxlcmF0b3JDb21wb3NlRGlhbG9nKCkuYXBwbHkgewogICAgICAgICAgICAgICAgYXJndW1lbnRzID0gQnVuZGxlKCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIHB1dFN0cmluZ0FycmF5TGlzdCgKICAgICAgICAgICAgICAgICAgICAgICAgQVJHX1NUUkFURUdZX0xBQkVMUywKICAgICAgICAgICAgICAgICAgICAgICAgQXJyYXlMaXN0KHN0cmF0ZWd5TGFiZWxzKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICBwdXRJbnQoQVJHX1NUUkFURUdZX0lOREVYLCBpbml0aWFsU3RyYXRlZ3lJbmRleCkKICAgICAgICAgICAgICAgICAgICBwdXRTdHJpbmdBcnJheUxpc3QoCiAgICAgICAgICAgICAgICAgICAgICAgIEFSR19QUk9YWV9URU1QTEFURVMsCiAgICAgICAgICAgICAgICAgICAgICAgIEFycmF5TGlzdChpbml0aWFsUHJveHlUZW1wbGF0ZXMpCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIHB1dEludChBUkdfUFJPWFlfSU5ERVgsIGluaXRpYWxQcm94eUluZGV4KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdGhpcy5vblN0cmF0ZWd5Q2hhbmdlZCA9IG9uU3RyYXRlZ3lDaGFuZ2VkCiAgICAgICAgICAgICAgICB0aGlzLm9uUHJveHlTZWxlY3RlZCA9IG9uUHJveHlTZWxlY3RlZAogICAgICAgICAgICAgICAgdGhpcy5vblByb3h5QWRkZWQgPSBvblByb3h5QWRkZWQKICAgICAgICAgICAgICAgIHRoaXMub25Qcm94eUVkaXRlZCA9IG9uUHJveHlFZGl0ZWQKICAgICAgICAgICAgICAgIHRoaXMub25Qcm94eURlbGV0ZWQgPSBvblByb3h5RGVsZXRlZAogICAgICAgICAgICAgICAgdGhpcy5vbkRpc21pc3NlZCA9IG9uRGlzbWlzc2VkCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFSR19TVFJBVEVHWV9MQUJFTFMgPSAic3RyYXRlZ3lMYWJlbHMiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQVJHX1NUUkFURUdZX0lOREVYID0gInN0cmF0ZWd5SW5kZXgiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQVJHX1BST1hZX1RFTVBMQVRFUyA9ICJwcm94eVRlbXBsYXRlcyIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBUkdfUFJPWFlfSU5ERVggPSAicHJveHlJbmRleCIKICAgIH0KfQo=
+package io.legado.app.ui.about
+
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.fragment.app.Fragment
+import io.legado.app.help.update.AppUpdateConfig
+import io.legado.app.ui.widget.compose.AppDialogFrame
+import io.legado.app.ui.widget.compose.AppDialogOptionGroup
+import io.legado.app.ui.widget.compose.ComposeDialogFragment
+import io.legado.app.ui.widget.compose.AppDialogSize
+import io.legado.app.ui.widget.compose.LegadoMiuixActionButton
+import io.legado.app.ui.widget.compose.LegadoMiuixChoiceRow
+import io.legado.app.ui.widget.compose.rememberAppDialogStyle
+import io.legado.app.ui.widget.compose.showComposeTextInputDialog
+import io.legado.app.ui.widget.compose.toMiuixPalette
+import io.legado.app.utils.showDialogFragment
+
+object UpdateAcceleratorDialog {
+
+    private data class StrategyOption(
+        val label: String,
+        val value: String
+    )
+
+    fun show(fragment: Fragment, onChanged: () -> Unit) {
+        val strategies = listOf(
+            StrategyOption("Gitee 优先，失败后 GitHub", AppUpdateConfig.STRATEGY_GITEE_THEN_GITHUB),
+            StrategyOption("只使用 Gitee", AppUpdateConfig.STRATEGY_GITEE_ONLY),
+            StrategyOption("只使用 GitHub", AppUpdateConfig.STRATEGY_GITHUB_ONLY)
+        )
+        val initialStrategyIndex = strategies.indexOfFirst {
+            it.value == AppUpdateConfig.strategy
+        }.coerceAtLeast(0)
+        val initialProxyIndex = AppUpdateConfig.githubProxyIndex
+        val initialProxyTemplates = AppUpdateConfig.githubProxyTemplates.toList()
+
+        fragment.showDialogFragment(
+            UpdateAcceleratorComposeDialog.create(
+                strategyLabels = strategies.map { it.label },
+                initialStrategyIndex = initialStrategyIndex,
+                initialProxyTemplates = initialProxyTemplates,
+                initialProxyIndex = initialProxyIndex,
+                onStrategyChanged = { index ->
+                    AppUpdateConfig.strategy = strategies[index].value
+                    onChanged()
+                },
+                onProxySelected = { index ->
+                    AppUpdateConfig.githubProxyIndex = index
+                    onChanged()
+                },
+                onProxyAdded = { value ->
+                    val proxies = AppUpdateConfig.githubProxyTemplates.toMutableList()
+                    proxies += value
+                    AppUpdateConfig.githubProxyTemplates = proxies
+                    AppUpdateConfig.githubProxyIndex = AppUpdateConfig.githubProxyTemplates.indexOf(value)
+                    onChanged()
+                },
+                onProxyEdited = { index, value ->
+                    val proxies = AppUpdateConfig.githubProxyTemplates.toMutableList()
+                    proxies[index] = value
+                    AppUpdateConfig.githubProxyTemplates = proxies
+                    AppUpdateConfig.githubProxyIndex = AppUpdateConfig.githubProxyTemplates.indexOf(value)
+                    onChanged()
+                },
+                onProxyDeleted = { index ->
+                    val proxies = AppUpdateConfig.githubProxyTemplates.toMutableList()
+                    if (index in proxies.indices) {
+                        proxies.removeAt(index)
+                        AppUpdateConfig.githubProxyTemplates = proxies
+                        AppUpdateConfig.githubProxyIndex = -1
+                        onChanged()
+                    }
+                },
+                onDismissed = {
+                    onChanged()
+                }
+            )
+        )
+    }
+}
+
+class UpdateAcceleratorComposeDialog : ComposeDialogFragment() {
+
+    override val dialogSize: AppDialogSize = AppDialogSize.Form
+
+    private var onStrategyChanged: ((Int) -> Unit)? = null
+    private var onProxySelected: ((Int) -> Unit)? = null
+    private var onProxyAdded: ((String) -> Unit)? = null
+    private var onProxyEdited: ((Int, String) -> Unit)? = null
+    private var onProxyDeleted: ((Int) -> Unit)? = null
+    private var onDismissed: (() -> Unit)? = null
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View {
+        val args = arguments ?: Bundle()
+        return ComposeView(requireContext()).apply {
+            setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+            setContent {
+                val style = rememberAppDialogStyle()
+                val palette = style.toMiuixPalette()
+
+                val strategies = rememberSaveable {
+                    args.getStringArrayList(ARG_STRATEGY_LABELS)?.toList().orEmpty()
+                }
+                var selectedStrategyIndex by rememberSaveable {
+                    mutableIntStateOf(args.getInt(ARG_STRATEGY_INDEX))
+                }
+
+                var proxyTemplates by rememberSaveable {
+                    mutableStateOf(
+                        args.getStringArrayList(ARG_PROXY_TEMPLATES)?.toList().orEmpty()
+                    )
+                }
+                var selectedProxyIndex by rememberSaveable {
+                    mutableIntStateOf(args.getInt(ARG_PROXY_INDEX))
+                }
+
+                AppDialogFrame(
+                    title = "加速管理",
+                    scrollContent = true,
+                    content = {
+                        Column(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            // -- Strategy section --
+                            AppDialogOptionGroup(
+                                title = "更新通道",
+                                options = strategies,
+                                selectedIndex = selectedStrategyIndex,
+                                onSelected = { index ->
+                                    selectedStrategyIndex = index
+                                    onStrategyChanged?.invoke(index)
+                                }
+                            )
+
+                            Spacer(modifier = Modifier.height(8.dp))
+
+                            // -- Proxy section --
+                            Text(
+                                text = "GitHub 加速代理",
+                                color = style.accent,
+                                fontSize = 15.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                            Text(
+                                text = "代理模板支持 \${url} 占位符。未填写占位符时，会自动把原始 GitHub 地址拼到代理地址后面。",
+                                color = style.secondaryText,
+                                fontSize = 13.sp,
+                                lineHeight = 18.sp,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+
+                            // Proxy radio list
+                            LazyColumn(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .heightIn(max = 260.dp),
+                                verticalArrangement = Arrangement.spacedBy(6.dp)
+                            ) {
+                                item(key = "proxy_none") {
+                                    LegadoMiuixChoiceRow(
+                                        text = "不使用代理",
+                                        selected = selectedProxyIndex < 0,
+                                        palette = palette,
+                                        onClick = {
+                                            selectedProxyIndex = -1
+                                            onProxySelected?.invoke(-1)
+                                        },
+                                        minHeight = 40.dp
+                                    )
+                                }
+                                itemsIndexed(
+                                    proxyTemplates,
+                                    key = { index, _ -> "proxy_$index" }
+                                ) { index, template ->
+                                    LegadoMiuixChoiceRow(
+                                        text = template,
+                                        selected = selectedProxyIndex == index,
+                                        palette = palette,
+                                        onClick = {
+                                            selectedProxyIndex = index
+                                            onProxySelected?.invoke(index)
+                                        },
+                                        minHeight = 40.dp
+                                    )
+                                }
+                            }
+
+                            // Action buttons row
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.End,
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                LegadoMiuixActionButton(
+                                    text = "添加代理",
+                                    palette = palette,
+                                    onClick = {
+                                        showProxyEditDialog(oldValue = null) { value ->
+                                            proxyTemplates = proxyTemplates + value
+                                            selectedProxyIndex = proxyTemplates.indexOf(value)
+                                            onProxyAdded?.invoke(value)
+                                        }
+                                    },
+                                    cornerRadius = style.actionRadius
+                                )
+                                Spacer(modifier = Modifier.width(4.dp))
+                                LegadoMiuixActionButton(
+                                    text = "编辑",
+                                    palette = palette,
+                                    onClick = {
+                                        val index = selectedProxyIndex
+                                        val oldValue = proxyTemplates.getOrNull(index)
+                                            ?: return@LegadoMiuixActionButton
+                                        showProxyEditDialog(oldValue = oldValue) { value ->
+                                            proxyTemplates = proxyTemplates.toMutableList().apply {
+                                                set(index, value)
+                                            }
+                                            selectedProxyIndex = proxyTemplates.indexOf(value)
+                                            onProxyEdited?.invoke(index, value)
+                                        }
+                                    },
+                                    cornerRadius = style.actionRadius
+                                )
+                                Spacer(modifier = Modifier.width(4.dp))
+                                LegadoMiuixActionButton(
+                                    text = "删除",
+                                    palette = palette,
+                                    onClick = {
+                                        val index = selectedProxyIndex
+                                        if (index !in proxyTemplates.indices) return@LegadoMiuixActionButton
+                                        proxyTemplates = proxyTemplates.toMutableList().apply {
+                                            removeAt(index)
+                                        }
+                                        selectedProxyIndex = -1
+                                        onProxyDeleted?.invoke(index)
+                                    },
+                                    danger = true,
+                                    cornerRadius = style.actionRadius
+                                )
+                            }
+                        }
+                    },
+                    actions = {
+                        LegadoMiuixActionButton(
+                            text = "确定",
+                            palette = palette,
+                            onClick = {
+                                dismissAllowingStateLoss()
+                            },
+                            primary = true,
+                            cornerRadius = style.actionRadius
+                        )
+                    }
+                )
+            }
+        }
+    }
+
+    override fun onDismiss(dialog: android.content.DialogInterface) {
+        super.onDismiss(dialog)
+        onDismissed?.invoke()
+    }
+
+    private fun showProxyEditDialog(
+        oldValue: String?,
+        onSaved: (String) -> Unit
+    ) {
+        showComposeTextInputDialog(
+            title = if (oldValue == null) "添加代理" else "编辑代理",
+            hint = "https://proxy.example/\${url}",
+            initialValue = oldValue.orEmpty(),
+            onPositive = { value ->
+                val trimmed = value.trim()
+                if (trimmed.isNotBlank()) {
+                    onSaved(trimmed)
+                }
+            }
+        )
+    }
+
+    companion object {
+        fun create(
+            strategyLabels: List<String>,
+            initialStrategyIndex: Int,
+            initialProxyTemplates: List<String>,
+            initialProxyIndex: Int,
+            onStrategyChanged: (Int) -> Unit,
+            onProxySelected: (Int) -> Unit,
+            onProxyAdded: (String) -> Unit,
+            onProxyEdited: (Int, String) -> Unit,
+            onProxyDeleted: (Int) -> Unit,
+            onDismissed: () -> Unit
+        ): UpdateAcceleratorComposeDialog {
+            return UpdateAcceleratorComposeDialog().apply {
+                arguments = Bundle().apply {
+                    putStringArrayList(
+                        ARG_STRATEGY_LABELS,
+                        ArrayList(strategyLabels)
+                    )
+                    putInt(ARG_STRATEGY_INDEX, initialStrategyIndex)
+                    putStringArrayList(
+                        ARG_PROXY_TEMPLATES,
+                        ArrayList(initialProxyTemplates)
+                    )
+                    putInt(ARG_PROXY_INDEX, initialProxyIndex)
+                }
+                this.onStrategyChanged = onStrategyChanged
+                this.onProxySelected = onProxySelected
+                this.onProxyAdded = onProxyAdded
+                this.onProxyEdited = onProxyEdited
+                this.onProxyDeleted = onProxyDeleted
+                this.onDismissed = onDismissed
+            }
+        }
+
+        private const val ARG_STRATEGY_LABELS = "strategyLabels"
+        private const val ARG_STRATEGY_INDEX = "strategyIndex"
+        private const val ARG_PROXY_TEMPLATES = "proxyTemplates"
+        private const val ARG_PROXY_INDEX = "proxyIndex"
+    }
+}

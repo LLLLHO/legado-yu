@@ -1,1 +1,15 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suaGlnaGxpZ2h0LkhpZ2hsaWdodFJ1bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLnRlbXBsYXRlLkVwdWJSZWFkZXJUZW1wbGF0ZQoKb2JqZWN0IFJlYWRlckFzc2V0VXNhZ2UgewogICAgZnVuIHJlZmVyZW5jZXMoaWQ6IFN0cmluZywgcnVsZXM6IExpc3Q8SGlnaGxpZ2h0UnVsZT4sIHRlbXBsYXRlczogTGlzdDxFcHViUmVhZGVyVGVtcGxhdGU+KTogTGlzdDxTdHJpbmc+ID0gYnVpbGRMaXN0IHsKICAgICAgICByZXF1aXJlKFJlYWRlckFzc2V0UmVmZXJlbmNlcy52YWxpZElkKGlkKSkKICAgICAgICBydWxlcy5maWx0ZXIgeyBpdC5hc3NldCA9PSBpZCB8fCBpZCBpbiBSZWFkZXJBc3NldFJlZmVyZW5jZXMuaWRzKGl0LnN0eWxlQ3NzVGV4dCkgfQogICAgICAgICAgICAuZm9yRWFjaCB7IGFkZCgi6auY5Lqu6KeE5YiZIMK3ICR7aXQuZGlzcGxheU5hbWUoKX0iKSB9CiAgICAgICAgdGVtcGxhdGVzLmZpbHRlciB7CiAgICAgICAgICAgIGlkIGluIFJlYWRlckFzc2V0UmVmZXJlbmNlcy5pZHMoaXQucmVzb3VyY2VTb3VyY2UoKSkKICAgICAgICB9LmZvckVhY2ggeyBhZGQoIkVQVUIg6aG16Z2iIMK3ICR7aXQubmFtZX0iKSB9CiAgICB9Cn0K
+package io.legado.app.help.reader
+
+import io.legado.app.help.book.highlight.HighlightRule
+import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplate
+
+object ReaderAssetUsage {
+    fun references(id: String, rules: List<HighlightRule>, templates: List<EpubReaderTemplate>): List<String> = buildList {
+        require(ReaderAssetReferences.validId(id))
+        rules.filter { it.asset == id || id in ReaderAssetReferences.ids(it.styleCssText) }
+            .forEach { add("高亮规则 · ${it.displayName()}") }
+        templates.filter {
+            id in ReaderAssetReferences.ids(it.resourceSource())
+        }.forEach { add("EPUB 页面 · ${it.name}") }
+    }
+}

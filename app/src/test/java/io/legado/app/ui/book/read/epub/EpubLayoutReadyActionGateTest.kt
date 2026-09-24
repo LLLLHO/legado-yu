@@ -1,1 +1,55 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROb3ROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJMYXlvdXRSZWFkeUFjdGlvbkdhdGVUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGxhdGVzdE5hdmlnYXRpb25SZXBsYWNlc09sZGVyQWN0aW9uV2l0aG91dFJlZ2lzdGVyaW5nQW5vdGhlckNhbGxiYWNrKCkgewogICAgICAgIHZhbCBnYXRlID0gRXB1YkxheW91dFJlYWR5QWN0aW9uR2F0ZSgpCiAgICAgICAgdmFsIGNhbGxzID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKCiAgICAgICAgdmFsIHJlZ2lzdHJhdGlvbiA9IGdhdGUuc3VibWl0IHsgY2FsbHMgKz0gIm9sZCIgfQogICAgICAgIGFzc2VydE5vdE51bGwocmVnaXN0cmF0aW9uKQogICAgICAgIGFzc2VydE51bGwoZ2F0ZS5zdWJtaXQgeyBjYWxscyArPSAiZXhwbGljaXQtdG9jIiB9KQoKICAgICAgICBnYXRlLmNvbnN1bWUocmVnaXN0cmF0aW9uISEpPy5pbnZva2UoKQoKICAgICAgICBhc3NlcnRUcnVlKGNhbGxzID09IGxpc3RPZigiZXhwbGljaXQtdG9jIikpCiAgICAgICAgYXNzZXJ0TnVsbChnYXRlLmNvbnN1bWUocmVnaXN0cmF0aW9uKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGNhbmNlbGxhdGlvbkludmFsaWRhdGVzT2xkQ2FsbGJhY2tBbmRBbGxvd3NOZXdSZWdpc3RyYXRpb24oKSB7CiAgICAgICAgdmFsIGdhdGUgPSBFcHViTGF5b3V0UmVhZHlBY3Rpb25HYXRlKCkKICAgICAgICB2YWwgY2FsbHMgPSBtdXRhYmxlTGlzdE9mPFN0cmluZz4oKQoKICAgICAgICB2YWwgY2FuY2VsbGVkUmVnaXN0cmF0aW9uID0gZ2F0ZS5zdWJtaXQgeyBjYWxscyArPSAiY2FuY2VsbGVkIiB9CiAgICAgICAgYXNzZXJ0Tm90TnVsbChjYW5jZWxsZWRSZWdpc3RyYXRpb24pCiAgICAgICAgZ2F0ZS5jYW5jZWwoKQogICAgICAgIHZhbCBuZXdSZWdpc3RyYXRpb24gPSBnYXRlLnN1Ym1pdCB7IGNhbGxzICs9ICJuZXciIH0KICAgICAgICBhc3NlcnROb3ROdWxsKG5ld1JlZ2lzdHJhdGlvbikKCiAgICAgICAgYXNzZXJ0TnVsbChnYXRlLmNvbnN1bWUoY2FuY2VsbGVkUmVnaXN0cmF0aW9uISEpKQogICAgICAgIGdhdGUuY29uc3VtZShuZXdSZWdpc3RyYXRpb24hISk/Lmludm9rZSgpCgogICAgICAgIGFzc2VydFRydWUoY2FsbHMgPT0gbGlzdE9mKCJuZXciKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGR1cGxpY2F0ZUxheW91dENhbGxiYWNrQ2Fubm90RXhlY3V0ZUFjdGlvblR3aWNlKCkgewogICAgICAgIHZhbCBnYXRlID0gRXB1YkxheW91dFJlYWR5QWN0aW9uR2F0ZSgpCiAgICAgICAgdmFyIGNhbGxzID0gMAoKICAgICAgICB2YWwgcmVnaXN0cmF0aW9uID0gZ2F0ZS5zdWJtaXQgeyBjYWxscysrIH0KICAgICAgICBhc3NlcnROb3ROdWxsKHJlZ2lzdHJhdGlvbikKCiAgICAgICAgZ2F0ZS5jb25zdW1lKHJlZ2lzdHJhdGlvbiEhKT8uaW52b2tlKCkKICAgICAgICBhc3NlcnROdWxsKGdhdGUuY29uc3VtZShyZWdpc3RyYXRpb24pKQoKICAgICAgICBhc3NlcnRUcnVlKGNhbGxzID09IDEpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubLayoutReadyActionGateTest {
+
+    @Test
+    fun latestNavigationReplacesOlderActionWithoutRegisteringAnotherCallback() {
+        val gate = EpubLayoutReadyActionGate()
+        val calls = mutableListOf<String>()
+
+        val registration = gate.submit { calls += "old" }
+        assertNotNull(registration)
+        assertNull(gate.submit { calls += "explicit-toc" })
+
+        gate.consume(registration!!)?.invoke()
+
+        assertTrue(calls == listOf("explicit-toc"))
+        assertNull(gate.consume(registration))
+    }
+
+    @Test
+    fun cancellationInvalidatesOldCallbackAndAllowsNewRegistration() {
+        val gate = EpubLayoutReadyActionGate()
+        val calls = mutableListOf<String>()
+
+        val cancelledRegistration = gate.submit { calls += "cancelled" }
+        assertNotNull(cancelledRegistration)
+        gate.cancel()
+        val newRegistration = gate.submit { calls += "new" }
+        assertNotNull(newRegistration)
+
+        assertNull(gate.consume(cancelledRegistration!!))
+        gate.consume(newRegistration!!)?.invoke()
+
+        assertTrue(calls == listOf("new"))
+    }
+
+    @Test
+    fun duplicateLayoutCallbackCannotExecuteActionTwice() {
+        val gate = EpubLayoutReadyActionGate()
+        var calls = 0
+
+        val registration = gate.submit { calls++ }
+        assertNotNull(registration)
+
+        gate.consume(registration!!)?.invoke()
+        assertNull(gate.consume(registration))
+
+        assertTrue(calls == 1)
+    }
+}

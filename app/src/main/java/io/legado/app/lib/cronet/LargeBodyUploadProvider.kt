@@ -1,1 +1,75 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jcm9uZXQKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IG9raHR0cDMuUmVxdWVzdEJvZHkKaW1wb3J0IG9raW8uQnVmZmVyZWRTb3VyY2UKaW1wb3J0IG9raW8uUGlwZQppbXBvcnQgb2tpby5idWZmZXIKaW1wb3J0IG9yZy5jaHJvbWl1bS5uZXQuVXBsb2FkRGF0YVByb3ZpZGVyCmltcG9ydCBvcmcuY2hyb21pdW0ubmV0LlVwbG9hZERhdGFTaW5rCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCmltcG9ydCBqYXZhLm5pby5CeXRlQnVmZmVyCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5FeGVjdXRvclNlcnZpY2UKCi8qKgogKiDnlKjkuo7kuIrkvKDlpKflnovmlofku7YKICoKICogQHByb3BlcnR5IGJvZHkKICogQHByb3BlcnR5IGV4ZWN1dG9yU2VydmljZQogKi8KQEtlZXAKY2xhc3MgTGFyZ2VCb2R5VXBsb2FkUHJvdmlkZXIoCiAgICBwcml2YXRlIHZhbCBib2R5OiBSZXF1ZXN0Qm9keSwKICAgIHByaXZhdGUgdmFsIGV4ZWN1dG9yU2VydmljZTogRXhlY3V0b3JTZXJ2aWNlCikgOiBVcGxvYWREYXRhUHJvdmlkZXIoKSwgQXV0b0Nsb3NlYWJsZSB7CiAgICBwcml2YXRlIHZhbCBwaXBlID0gUGlwZShCVUZGRVJfU0laRS50b0xvbmcoKSkKICAgIHByaXZhdGUgdmFyIHNvdXJjZTogQnVmZmVyZWRTb3VyY2UgPSBwaXBlLnNvdXJjZS5idWZmZXIoKQoKICAgIEBWb2xhdGlsZQogICAgcHJpdmF0ZSB2YXIgZmlsbGVkOiBCb29sZWFuID0gZmFsc2UKICAgIG92ZXJyaWRlIGZ1biBnZXRMZW5ndGgoKTogTG9uZyB7CiAgICAgICAgcmV0dXJuIGJvZHkuY29udGVudExlbmd0aCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHJlYWQodXBsb2FkRGF0YVNpbms6IFVwbG9hZERhdGFTaW5rLCBieXRlQnVmZmVyOiBCeXRlQnVmZmVyKSB7CiAgICAgICAgaWYgKCFmaWxsZWQpIHsKICAgICAgICAgICAgZmlsbEJ1ZmZlcigpCiAgICAgICAgfQogICAgICAgIGNoZWNrKGJ5dGVCdWZmZXIuaGFzUmVtYWluaW5nKCkpIHsgIkNyb25ldCBwYXNzZWQgYSBidWZmZXIgd2l0aCBubyBieXRlcyByZW1haW5pbmciIH0KICAgICAgICB2YXIgcmVhZDogSW50CiAgICAgICAgdmFyIGJ5dGVzUmVhZCA9IDAKICAgICAgICB3aGlsZSAoYnl0ZXNSZWFkIDw9IDApIHsKICAgICAgICAgICAgcmVhZCA9IHNvdXJjZS5yZWFkKGJ5dGVCdWZmZXIpCiAgICAgICAgICAgIGJ5dGVzUmVhZCArPSByZWFkCiAgICAgICAgfQogICAgICAgIHVwbG9hZERhdGFTaW5rLm9uUmVhZFN1Y2NlZWRlZChmYWxzZSkKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBwcml2YXRlIGZ1biBmaWxsQnVmZmVyKCkgewogICAgICAgIGV4ZWN1dG9yU2VydmljZS5zdWJtaXQgewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgdmFsIHdyaXRlU2luayA9IHBpcGUuc2luay5idWZmZXIoKQogICAgICAgICAgICAgICAgZmlsbGVkID0gdHJ1ZQogICAgICAgICAgICAgICAgYm9keS53cml0ZVRvKHdyaXRlU2luaykKICAgICAgICAgICAgICAgIHdyaXRlU2luay5mbHVzaCgpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpCiAgICAgICAgICAgIH0KCiAgICAgICAgfQoKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcmV3aW5kKHAwOiBVcGxvYWREYXRhU2luaz8pIHsKICAgICAgICBjaGVjayhib2R5LmlzT25lU2hvdCgpKSB7ICJPa2h0dHAgUmVxdWVzdEJvZHkgaXMgT25lU2hvdCIgfQogICAgICAgIGZpbGxlZCA9IGZhbHNlCiAgICAgICAgZmlsbEJ1ZmZlcigpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGNsb3NlKCkgewovLyAgICAgICAgcGlwZS5jYW5jZWwoKQovLyAgICAgICAgc291cmNlLmNsb3NlKCkKICAgICAgICBzdXBlci5jbG9zZSgpCiAgICB9Cn0=
+package io.legado.app.lib.cronet
+
+import androidx.annotation.Keep
+import okhttp3.RequestBody
+import okio.BufferedSource
+import okio.Pipe
+import okio.buffer
+import org.chromium.net.UploadDataProvider
+import org.chromium.net.UploadDataSink
+import java.io.IOException
+import java.nio.ByteBuffer
+import java.util.concurrent.ExecutorService
+
+/**
+ * 用于上传大型文件
+ *
+ * @property body
+ * @property executorService
+ */
+@Keep
+class LargeBodyUploadProvider(
+    private val body: RequestBody,
+    private val executorService: ExecutorService
+) : UploadDataProvider(), AutoCloseable {
+    private val pipe = Pipe(BUFFER_SIZE.toLong())
+    private var source: BufferedSource = pipe.source.buffer()
+
+    @Volatile
+    private var filled: Boolean = false
+    override fun getLength(): Long {
+        return body.contentLength()
+    }
+
+    override fun read(uploadDataSink: UploadDataSink, byteBuffer: ByteBuffer) {
+        if (!filled) {
+            fillBuffer()
+        }
+        check(byteBuffer.hasRemaining()) { "Cronet passed a buffer with no bytes remaining" }
+        var read: Int
+        var bytesRead = 0
+        while (bytesRead <= 0) {
+            read = source.read(byteBuffer)
+            bytesRead += read
+        }
+        uploadDataSink.onReadSucceeded(false)
+    }
+
+    @Synchronized
+    private fun fillBuffer() {
+        executorService.submit {
+            try {
+                val writeSink = pipe.sink.buffer()
+                filled = true
+                body.writeTo(writeSink)
+                writeSink.flush()
+            } catch (e: IOException) {
+                e.printStackTrace()
+            }
+
+        }
+
+    }
+
+    override fun rewind(p0: UploadDataSink?) {
+        check(body.isOneShot()) { "Okhttp RequestBody is OneShot" }
+        filled = false
+        fillBuffer()
+    }
+
+    override fun close() {
+//        pipe.cancel()
+//        source.close()
+        super.close()
+    }
+}

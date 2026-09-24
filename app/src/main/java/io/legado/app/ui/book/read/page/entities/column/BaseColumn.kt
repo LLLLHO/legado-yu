@@ -1,1 +1,21 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLmNvbHVtbgoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLkNvbnRlbnRUZXh0VmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5lbnRpdGllcy5UZXh0TGluZQoKLyoqCiAqIOWIl+WfuuexuwogKi8KaW50ZXJmYWNlIEJhc2VDb2x1bW4gewogICAgdmFyIHN0YXJ0OiBGbG9hdAogICAgdmFyIGVuZDogRmxvYXQKICAgIHZhciB0ZXh0TGluZTogVGV4dExpbmUKCiAgICBmdW4gZHJhdyh2aWV3OiBDb250ZW50VGV4dFZpZXcsIGNhbnZhczogQ2FudmFzKQoKICAgIGZ1biBpc1RvdWNoKHg6IEZsb2F0KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHggPiBzdGFydCAmJiB4IDwgZW5kCiAgICB9Cgp9
+package io.legado.app.ui.book.read.page.entities.column
+
+import android.graphics.Canvas
+import io.legado.app.ui.book.read.page.ContentTextView
+import io.legado.app.ui.book.read.page.entities.TextLine
+
+/**
+ * 列基类
+ */
+interface BaseColumn {
+    var start: Float
+    var end: Float
+    var textLine: TextLine
+
+    fun draw(view: ContentTextView, canvas: Canvas)
+
+    fun isTouch(x: Float): Boolean {
+        return x > start && x < end
+    }
+
+}

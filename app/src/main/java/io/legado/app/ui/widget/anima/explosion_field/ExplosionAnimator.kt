@@ -1,1 +1,152 @@
-LyoKICogQ29weXJpZ2h0IChDKSAyMDE1IHR5cmFudGdpdAogKgogKiBMaWNlbnNlZCB1bmRlciB0aGUgQXBhY2hlIExpY2Vuc2UsIFZlcnNpb24gMi4wICh0aGUgIkxpY2Vuc2UiKTsKICogeW91IG1heSBub3QgdXNlIHRoaXMgZmlsZSBleGNlcHQgaW4gY29tcGxpYW5jZSB3aXRoIHRoZSBMaWNlbnNlLgogKiBZb3UgbWF5IG9idGFpbiBhIGNvcHkgb2YgdGhlIExpY2Vuc2UgYXQKICoKICogICAgICBodHRwOi8vd3d3LmFwYWNoZS5vcmcvbGljZW5zZXMvTElDRU5TRS0yLjAKICoKICogVW5sZXNzIHJlcXVpcmVkIGJ5IGFwcGxpY2FibGUgbGF3IG9yIGFncmVlZCB0byBpbiB3cml0aW5nLCBzb2Z0d2FyZQogKiBkaXN0cmlidXRlZCB1bmRlciB0aGUgTGljZW5zZSBpcyBkaXN0cmlidXRlZCBvbiBhbiAiQVMgSVMiIEJBU0lTLAogKiBXSVRIT1VUIFdBUlJBTlRJRVMgT1IgQ09ORElUSU9OUyBPRiBBTlkgS0lORCwgZWl0aGVyIGV4cHJlc3Mgb3IgaW1wbGllZC4KICogU2VlIHRoZSBMaWNlbnNlIGZvciB0aGUgc3BlY2lmaWMgbGFuZ3VhZ2UgZ292ZXJuaW5nIHBlcm1pc3Npb25zIGFuZAogKiBsaW1pdGF0aW9ucyB1bmRlciB0aGUgTGljZW5zZS4KICovCnBhY2thZ2UgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuYW5pbWEuZXhwbG9zaW9uX2ZpZWxkCgppbXBvcnQgYW5kcm9pZC5hbmltYXRpb24uVmFsdWVBbmltYXRvcgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy4qCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LmFuaW1hdGlvbi5BY2NlbGVyYXRlSW50ZXJwb2xhdG9yCmltcG9ydCBqYXZhLnV0aWwuKgppbXBvcnQga290bGluLm1hdGgucG93CgpAU3VwcHJlc3NMaW50KCJSZWN5Y2xlIikKY2xhc3MgRXhwbG9zaW9uQW5pbWF0b3IocHJpdmF0ZSB2YWwgbUNvbnRhaW5lcjogVmlldywgYml0bWFwOiBCaXRtYXAsIGJvdW5kOiBSZWN0KSA6CiAgICBWYWx1ZUFuaW1hdG9yKCkgewoKICAgIHByaXZhdGUgdmFsIG1QYWludDogUGFpbnQgPSBQYWludCgpCiAgICBwcml2YXRlIHZhbCBtUGFydGljbGVzOiBBcnJheTxQYXJ0aWNsZT8+CiAgICBwcml2YXRlIHZhbCBtQm91bmQ6IFJlY3QgPSBSZWN0KGJvdW5kKQoKICAgIGluaXQgewogICAgICAgIHZhbCBwYXJ0TGVuID0gMTUKICAgICAgICBtUGFydGljbGVzID0gYXJyYXlPZk51bGxzKHBhcnRMZW4gKiBwYXJ0TGVuKQogICAgICAgIHZhbCByYW5kb20gPSBSYW5kb20oU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkpCiAgICAgICAgdmFsIHcgPSBiaXRtYXAud2lkdGggLyAocGFydExlbiArIDIpCiAgICAgICAgdmFsIGggPSBiaXRtYXAuaGVpZ2h0IC8gKHBhcnRMZW4gKyAyKQogICAgICAgIGZvciAoaSBpbiAwIHVudGlsIHBhcnRMZW4pIHsKICAgICAgICAgICAgZm9yIChqIGluIDAgdW50aWwgcGFydExlbikgewogICAgICAgICAgICAgICAgbVBhcnRpY2xlc1tpICogcGFydExlbiArIGpdID0KICAgICAgICAgICAgICAgICAgICBnZW5lcmF0ZVBhcnRpY2xlKGJpdG1hcC5nZXRQaXhlbCgoaiArIDEpICogdywgKGkgKyAxKSAqIGgpLCByYW5kb20pCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgc2V0RmxvYXRWYWx1ZXMoMGYsIEVORF9WQUxVRSkKICAgICAgICBpbnRlcnBvbGF0b3IgPSBERUZBVUxUX0lOVEVSUE9MQVRPUgogICAgICAgIGR1cmF0aW9uID0gREVGQVVMVF9EVVJBVElPTgogICAgfQoKICAgIHByaXZhdGUgZnVuIGdlbmVyYXRlUGFydGljbGUoY29sb3I6IEludCwgcmFuZG9tOiBSYW5kb20pOiBQYXJ0aWNsZSB7CiAgICAgICAgdmFsIHBhcnRpY2xlID0gUGFydGljbGUoKQogICAgICAgIHBhcnRpY2xlLmNvbG9yID0gY29sb3IKICAgICAgICBwYXJ0aWNsZS5yYWRpdXMgPSBWCiAgICAgICAgaWYgKHJhbmRvbS5uZXh0RmxvYXQoKSA8IDAuMmYpIHsKICAgICAgICAgICAgcGFydGljbGUuYmFzZVJhZGl1cyA9IFYgKyAoWCAtIFYpICogcmFuZG9tLm5leHRGbG9hdCgpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcGFydGljbGUuYmFzZVJhZGl1cyA9IFcgKyAoViAtIFcpICogcmFuZG9tLm5leHRGbG9hdCgpCiAgICAgICAgfQogICAgICAgIHZhbCBuZXh0RmxvYXQgPSByYW5kb20ubmV4dEZsb2F0KCkKICAgICAgICBwYXJ0aWNsZS50b3AgPSBtQm91bmQuaGVpZ2h0KCkgKiAoMC4xOGYgKiByYW5kb20ubmV4dEZsb2F0KCkgKyAwLjJmKQogICAgICAgIHBhcnRpY2xlLnRvcCA9CiAgICAgICAgICAgIGlmIChuZXh0RmxvYXQgPCAwLjJmKSBwYXJ0aWNsZS50b3AgZWxzZSBwYXJ0aWNsZS50b3AgKyBwYXJ0aWNsZS50b3AgKiAwLjJmICogcmFuZG9tLm5leHRGbG9hdCgpCiAgICAgICAgcGFydGljbGUuYm90dG9tID0gbUJvdW5kLmhlaWdodCgpICogKHJhbmRvbS5uZXh0RmxvYXQoKSAtIDAuNWYpICogMS44ZgogICAgICAgIHZhciBmID0KICAgICAgICAgICAgaWYgKG5leHRGbG9hdCA8IDAuMmYpIHBhcnRpY2xlLmJvdHRvbSBlbHNlIGlmIChuZXh0RmxvYXQgPCAwLjhmKSBwYXJ0aWNsZS5ib3R0b20gKiAwLjZmIGVsc2UgcGFydGljbGUuYm90dG9tICogMC4zZgogICAgICAgIHBhcnRpY2xlLmJvdHRvbSA9IGYKICAgICAgICBwYXJ0aWNsZS5tYWcgPSA0LjBmICogcGFydGljbGUudG9wIC8gcGFydGljbGUuYm90dG9tCiAgICAgICAgcGFydGljbGUubmVnID0gLXBhcnRpY2xlLm1hZyAvIHBhcnRpY2xlLmJvdHRvbQogICAgICAgIGYgPSBtQm91bmQuY2VudGVyWCgpICsgWSAqIChyYW5kb20ubmV4dEZsb2F0KCkgLSAwLjVmKQogICAgICAgIHBhcnRpY2xlLmJhc2VDeCA9IGYKICAgICAgICBwYXJ0aWNsZS5jeCA9IGYKICAgICAgICBmID0gbUJvdW5kLmNlbnRlclkoKSArIFkgKiAocmFuZG9tLm5leHRGbG9hdCgpIC0gMC41ZikKICAgICAgICBwYXJ0aWNsZS5iYXNlQ3kgPSBmCiAgICAgICAgcGFydGljbGUuY3kgPSBmCiAgICAgICAgcGFydGljbGUubGlmZSA9IEVORF9WQUxVRSAvIDEwICogcmFuZG9tLm5leHRGbG9hdCgpCiAgICAgICAgcGFydGljbGUub3ZlcmZsb3cgPSAwLjRmICogcmFuZG9tLm5leHRGbG9hdCgpCiAgICAgICAgcGFydGljbGUuYWxwaGEgPSAxZgogICAgICAgIHJldHVybiBwYXJ0aWNsZQogICAgfQoKICAgIGZ1biBkcmF3KGNhbnZhczogQ2FudmFzKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKCFpc1N0YXJ0ZWQpIHsKICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgfQogICAgICAgIGZvciAocGFydGljbGUgaW4gbVBhcnRpY2xlcykgewogICAgICAgICAgICBwYXJ0aWNsZT8ubGV0IHsKICAgICAgICAgICAgICAgIHBhcnRpY2xlLmFkdmFuY2UoYW5pbWF0ZWRWYWx1ZSBhcyBGbG9hdCkKICAgICAgICAgICAgICAgIGlmIChwYXJ0aWNsZS5hbHBoYSA+IDBmKSB7CiAgICAgICAgICAgICAgICAgICAgbVBhaW50LmNvbG9yID0gcGFydGljbGUuY29sb3IKICAgICAgICAgICAgICAgICAgICBtUGFpbnQuYWxwaGEgPSAoQ29sb3IuYWxwaGEocGFydGljbGUuY29sb3IpICogcGFydGljbGUuYWxwaGEpLnRvSW50KCkKICAgICAgICAgICAgICAgICAgICBjYW52YXMuZHJhd0NpcmNsZShwYXJ0aWNsZS5jeCwgcGFydGljbGUuY3ksIHBhcnRpY2xlLnJhZGl1cywgbVBhaW50KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIG1Db250YWluZXIuaW52YWxpZGF0ZSgpCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc3RhcnQoKSB7CiAgICAgICAgc3VwZXIuc3RhcnQoKQogICAgICAgIG1Db250YWluZXIuaW52YWxpZGF0ZSgpCiAgICB9CgogICAgcHJpdmF0ZSBpbm5lciBjbGFzcyBQYXJ0aWNsZSB7CiAgICAgICAgdmFyIGFscGhhOiBGbG9hdCA9IDAudG9GbG9hdCgpCiAgICAgICAgdmFyIGNvbG9yOiBJbnQgPSAwCiAgICAgICAgdmFyIGN4OiBGbG9hdCA9IDAudG9GbG9hdCgpCiAgICAgICAgdmFyIGN5OiBGbG9hdCA9IDAudG9GbG9hdCgpCiAgICAgICAgdmFyIHJhZGl1czogRmxvYXQgPSAwLnRvRmxvYXQoKQogICAgICAgIHZhciBiYXNlQ3g6IEZsb2F0ID0gMC50b0Zsb2F0KCkKICAgICAgICB2YXIgYmFzZUN5OiBGbG9hdCA9IDAudG9GbG9hdCgpCiAgICAgICAgdmFyIGJhc2VSYWRpdXM6IEZsb2F0ID0gMC50b0Zsb2F0KCkKICAgICAgICB2YXIgdG9wOiBGbG9hdCA9IDAudG9GbG9hdCgpCiAgICAgICAgdmFyIGJvdHRvbTogRmxvYXQgPSAwLnRvRmxvYXQoKQogICAgICAgIHZhciBtYWc6IEZsb2F0ID0gMC50b0Zsb2F0KCkKICAgICAgICB2YXIgbmVnOiBGbG9hdCA9IDAudG9GbG9hdCgpCiAgICAgICAgdmFyIGxpZmU6IEZsb2F0ID0gMC50b0Zsb2F0KCkKICAgICAgICB2YXIgb3ZlcmZsb3c6IEZsb2F0ID0gMC50b0Zsb2F0KCkKCgogICAgICAgIGZ1biBhZHZhbmNlKGZhY3RvcjogRmxvYXQpIHsKICAgICAgICAgICAgdmFyIGYgPSAwZgogICAgICAgICAgICB2YXIgbm9ybWFsaXphdGlvbiA9IGZhY3RvciAvIEVORF9WQUxVRQogICAgICAgICAgICBpZiAobm9ybWFsaXphdGlvbiA8IGxpZmUgfHwgbm9ybWFsaXphdGlvbiA+IDFmIC0gb3ZlcmZsb3cpIHsKICAgICAgICAgICAgICAgIGFscGhhID0gMGYKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIG5vcm1hbGl6YXRpb24gPSAobm9ybWFsaXphdGlvbiAtIGxpZmUpIC8gKDFmIC0gbGlmZSAtIG92ZXJmbG93KQogICAgICAgICAgICB2YWwgZjIgPSBub3JtYWxpemF0aW9uICogRU5EX1ZBTFVFCiAgICAgICAgICAgIGlmIChub3JtYWxpemF0aW9uID49IDAuN2YpIHsKICAgICAgICAgICAgICAgIGYgPSAobm9ybWFsaXphdGlvbiAtIDAuN2YpIC8gMC4zZgogICAgICAgICAgICB9CiAgICAgICAgICAgIGFscGhhID0gMWYgLSBmCiAgICAgICAgICAgIGYgPSBib3R0b20gKiBmMgogICAgICAgICAgICBjeCA9IGJhc2VDeCArIGYKICAgICAgICAgICAgY3kgPSAoYmFzZUN5IC0gdGhpcy5uZWcgKiBmLnRvRG91YmxlKCkucG93KDIuMCkpLnRvRmxvYXQoKSAtIGYgKiBtYWcKICAgICAgICAgICAgcmFkaXVzID0gViArIChiYXNlUmFkaXVzIC0gVikgKiBmMgogICAgICAgIH0KICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKCiAgICAgICAgaW50ZXJuYWwgdmFyIERFRkFVTFRfRFVSQVRJT046IExvbmcgPSAweDQwMAogICAgICAgIHByaXZhdGUgdmFsIERFRkFVTFRfSU5URVJQT0xBVE9SID0gQWNjZWxlcmF0ZUludGVycG9sYXRvcigwLjZmKQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEVORF9WQUxVRSA9IDEuNGYKICAgICAgICBwcml2YXRlIHZhbCBYID0gVXRpbHMuZHAyUHgoNSkudG9GbG9hdCgpCiAgICAgICAgcHJpdmF0ZSB2YWwgWSA9IFV0aWxzLmRwMlB4KDIwKS50b0Zsb2F0KCkKICAgICAgICBwcml2YXRlIHZhbCBWID0gVXRpbHMuZHAyUHgoMikudG9GbG9hdCgpCiAgICAgICAgcHJpdmF0ZSB2YWwgVyA9IFV0aWxzLmRwMlB4KDEpLnRvRmxvYXQoKQogICAgfQp9Cg==
+/*
+ * Copyright (C) 2015 tyrantgit
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+package io.legado.app.ui.widget.anima.explosion_field
+
+import android.animation.ValueAnimator
+import android.annotation.SuppressLint
+import android.graphics.*
+import android.view.View
+import android.view.animation.AccelerateInterpolator
+import java.util.*
+import kotlin.math.pow
+
+@SuppressLint("Recycle")
+class ExplosionAnimator(private val mContainer: View, bitmap: Bitmap, bound: Rect) :
+    ValueAnimator() {
+
+    private val mPaint: Paint = Paint()
+    private val mParticles: Array<Particle?>
+    private val mBound: Rect = Rect(bound)
+
+    init {
+        val partLen = 15
+        mParticles = arrayOfNulls(partLen * partLen)
+        val random = Random(System.currentTimeMillis())
+        val w = bitmap.width / (partLen + 2)
+        val h = bitmap.height / (partLen + 2)
+        for (i in 0 until partLen) {
+            for (j in 0 until partLen) {
+                mParticles[i * partLen + j] =
+                    generateParticle(bitmap.getPixel((j + 1) * w, (i + 1) * h), random)
+            }
+        }
+        setFloatValues(0f, END_VALUE)
+        interpolator = DEFAULT_INTERPOLATOR
+        duration = DEFAULT_DURATION
+    }
+
+    private fun generateParticle(color: Int, random: Random): Particle {
+        val particle = Particle()
+        particle.color = color
+        particle.radius = V
+        if (random.nextFloat() < 0.2f) {
+            particle.baseRadius = V + (X - V) * random.nextFloat()
+        } else {
+            particle.baseRadius = W + (V - W) * random.nextFloat()
+        }
+        val nextFloat = random.nextFloat()
+        particle.top = mBound.height() * (0.18f * random.nextFloat() + 0.2f)
+        particle.top =
+            if (nextFloat < 0.2f) particle.top else particle.top + particle.top * 0.2f * random.nextFloat()
+        particle.bottom = mBound.height() * (random.nextFloat() - 0.5f) * 1.8f
+        var f =
+            if (nextFloat < 0.2f) particle.bottom else if (nextFloat < 0.8f) particle.bottom * 0.6f else particle.bottom * 0.3f
+        particle.bottom = f
+        particle.mag = 4.0f * particle.top / particle.bottom
+        particle.neg = -particle.mag / particle.bottom
+        f = mBound.centerX() + Y * (random.nextFloat() - 0.5f)
+        particle.baseCx = f
+        particle.cx = f
+        f = mBound.centerY() + Y * (random.nextFloat() - 0.5f)
+        particle.baseCy = f
+        particle.cy = f
+        particle.life = END_VALUE / 10 * random.nextFloat()
+        particle.overflow = 0.4f * random.nextFloat()
+        particle.alpha = 1f
+        return particle
+    }
+
+    fun draw(canvas: Canvas): Boolean {
+        if (!isStarted) {
+            return false
+        }
+        for (particle in mParticles) {
+            particle?.let {
+                particle.advance(animatedValue as Float)
+                if (particle.alpha > 0f) {
+                    mPaint.color = particle.color
+                    mPaint.alpha = (Color.alpha(particle.color) * particle.alpha).toInt()
+                    canvas.drawCircle(particle.cx, particle.cy, particle.radius, mPaint)
+                }
+            }
+        }
+        mContainer.invalidate()
+        return true
+    }
+
+    override fun start() {
+        super.start()
+        mContainer.invalidate()
+    }
+
+    private inner class Particle {
+        var alpha: Float = 0.toFloat()
+        var color: Int = 0
+        var cx: Float = 0.toFloat()
+        var cy: Float = 0.toFloat()
+        var radius: Float = 0.toFloat()
+        var baseCx: Float = 0.toFloat()
+        var baseCy: Float = 0.toFloat()
+        var baseRadius: Float = 0.toFloat()
+        var top: Float = 0.toFloat()
+        var bottom: Float = 0.toFloat()
+        var mag: Float = 0.toFloat()
+        var neg: Float = 0.toFloat()
+        var life: Float = 0.toFloat()
+        var overflow: Float = 0.toFloat()
+
+
+        fun advance(factor: Float) {
+            var f = 0f
+            var normalization = factor / END_VALUE
+            if (normalization < life || normalization > 1f - overflow) {
+                alpha = 0f
+                return
+            }
+            normalization = (normalization - life) / (1f - life - overflow)
+            val f2 = normalization * END_VALUE
+            if (normalization >= 0.7f) {
+                f = (normalization - 0.7f) / 0.3f
+            }
+            alpha = 1f - f
+            f = bottom * f2
+            cx = baseCx + f
+            cy = (baseCy - this.neg * f.toDouble().pow(2.0)).toFloat() - f * mag
+            radius = V + (baseRadius - V) * f2
+        }
+    }
+
+    companion object {
+
+        internal var DEFAULT_DURATION: Long = 0x400
+        private val DEFAULT_INTERPOLATOR = AccelerateInterpolator(0.6f)
+        private const val END_VALUE = 1.4f
+        private val X = Utils.dp2Px(5).toFloat()
+        private val Y = Utils.dp2Px(20).toFloat()
+        private val V = Utils.dp2Px(2).toFloat()
+        private val W = Utils.dp2Px(1).toFloat()
+    }
+}

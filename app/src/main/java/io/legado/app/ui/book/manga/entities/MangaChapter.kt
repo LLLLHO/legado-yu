@@ -1,1 +1,9 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EuZW50aXRpZXMKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKCmRhdGEgY2xhc3MgTWFuZ2FDaGFwdGVyKAogICAgdmFsIGNoYXB0ZXI6IEJvb2tDaGFwdGVyLAogICAgdmFsIHBhZ2VzOiBMaXN0PEJhc2VNYW5nYVBhZ2U+LAogICAgdmFsIGltYWdlQ291bnQ6IEludAopCg==
+package io.legado.app.ui.book.manga.entities
+
+import io.legado.app.data.entities.BookChapter
+
+data class MangaChapter(
+    val chapter: BookChapter,
+    val pages: List<BaseMangaPage>,
+    val imageCount: Int
+)

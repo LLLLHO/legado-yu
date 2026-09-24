@@ -1,1 +1,46 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5zZXJ0CmltcG9ydCBhbmRyb2lkeC5yb29tLk9uQ29uZmxpY3RTdHJhdGVneQppbXBvcnQgYW5kcm9pZHgucm9vbS5RdWVyeQppbXBvcnQgYW5kcm9pZHgucm9vbS5VcGRhdGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQXV0b1Rhc2tSdWxlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5GbG93CgpARGFvCmludGVyZmFjZSBBdXRvVGFza1J1bGVEYW8gewoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBhdXRvX3Rhc2tfcnVsZXMgT1JERVIgQlkgc29ydE9yZGVyIEFTQywgaWQgQVNDIikKICAgIGZ1biBmbG93QWxsKCk6IEZsb3c8TGlzdDxBdXRvVGFza1J1bGU+PgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBhdXRvX3Rhc2tfcnVsZXMgT1JERVIgQlkgc29ydE9yZGVyIEFTQywgaWQgQVNDIikKICAgIGZ1biBhbGwoKTogTGlzdDxBdXRvVGFza1J1bGU+CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGF1dG9fdGFza19ydWxlcyBXSEVSRSBpZCA9IDppZCBMSU1JVCAxIikKICAgIGZ1biBnZXQoaWQ6IFN0cmluZyk6IEF1dG9UYXNrUnVsZT8KCiAgICBAUXVlcnkoIlNFTEVDVCBDT1VOVCgqKSBGUk9NIGF1dG9fdGFza19ydWxlcyIpCiAgICBmdW4gY291bnQoKTogSW50CgogICAgQFF1ZXJ5KCJTRUxFQ1QgTUFYKHNvcnRPcmRlcikgRlJPTSBhdXRvX3Rhc2tfcnVsZXMiKQogICAgZnVuIG1heE9yZGVyKCk6IEludD8KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biBpbnNlcnQodmFyYXJnIHJ1bGVzOiBBdXRvVGFza1J1bGUpCgogICAgQFVwZGF0ZQogICAgZnVuIHVwZGF0ZShydWxlOiBBdXRvVGFza1J1bGUpOiBJbnQKCiAgICBAUXVlcnkoIlVQREFURSBhdXRvX3Rhc2tfcnVsZXMgU0VUIHNvcnRPcmRlciA9IDpzb3J0T3JkZXIgV0hFUkUgaWQgPSA6aWQiKQogICAgZnVuIHVwZGF0ZU9yZGVyKGlkOiBTdHJpbmcsIHNvcnRPcmRlcjogSW50KTogSW50CgogICAgQFF1ZXJ5KCJVUERBVEUgYXV0b190YXNrX3J1bGVzIFNFVCBlbmFibGUgPSA6ZW5hYmxlZCBXSEVSRSBpZCA9IDppZCIpCiAgICBmdW4gdXBkYXRlRW5hYmxlZChpZDogU3RyaW5nLCBlbmFibGVkOiBCb29sZWFuKTogSW50CgogICAgQFF1ZXJ5KCJERUxFVEUgRlJPTSBhdXRvX3Rhc2tfcnVsZXMgV0hFUkUgaWQgPSA6aWQiKQogICAgZnVuIGRlbGV0ZShpZDogU3RyaW5nKTogSW50CgogICAgQFF1ZXJ5KCJERUxFVEUgRlJPTSBhdXRvX3Rhc2tfcnVsZXMiKQogICAgZnVuIGRlbGV0ZUFsbCgpOiBJbnQKfQo=
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import androidx.room.Update
+import io.legado.app.model.AutoTaskRule
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface AutoTaskRuleDao {
+
+    @Query("SELECT * FROM auto_task_rules ORDER BY sortOrder ASC, id ASC")
+    fun flowAll(): Flow<List<AutoTaskRule>>
+
+    @Query("SELECT * FROM auto_task_rules ORDER BY sortOrder ASC, id ASC")
+    fun all(): List<AutoTaskRule>
+
+    @Query("SELECT * FROM auto_task_rules WHERE id = :id LIMIT 1")
+    fun get(id: String): AutoTaskRule?
+
+    @Query("SELECT COUNT(*) FROM auto_task_rules")
+    fun count(): Int
+
+    @Query("SELECT MAX(sortOrder) FROM auto_task_rules")
+    fun maxOrder(): Int?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg rules: AutoTaskRule)
+
+    @Update
+    fun update(rule: AutoTaskRule): Int
+
+    @Query("UPDATE auto_task_rules SET sortOrder = :sortOrder WHERE id = :id")
+    fun updateOrder(id: String, sortOrder: Int): Int
+
+    @Query("UPDATE auto_task_rules SET enable = :enabled WHERE id = :id")
+    fun updateEnabled(id: String, enabled: Boolean): Int
+
+    @Query("DELETE FROM auto_task_rules WHERE id = :id")
+    fun delete(id: String): Int
+
+    @Query("DELETE FROM auto_task_rules")
+    fun deleteAll(): Int
+}

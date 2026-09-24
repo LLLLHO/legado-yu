@@ -1,1 +1,65 @@
-cGFja2FnZSBjb20uc2NyaXB0LnJoaW5vCgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuY3VycmVudENvcm91dGluZUNvbnRleHQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5ydW5CbG9ja2luZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN1cGVydmlzb3JTY29wZQppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5Db250ZXh0CmltcG9ydCBrb3RsaW4uY29udHJhY3RzLkV4cGVyaW1lbnRhbENvbnRyYWN0cwppbXBvcnQga290bGluLmNvbnRyYWN0cy5JbnZvY2F0aW9uS2luZAppbXBvcnQga290bGluLmNvbnRyYWN0cy5jb250cmFjdAppbXBvcnQga290bGluLmNvcm91dGluZXMuQ29udGludWF0aW9uSW50ZXJjZXB0b3IKaW1wb3J0IGtvdGxpbi5jb3JvdXRpbmVzLkNvcm91dGluZUNvbnRleHQKCnZhbCByaGlub0NvbnRleHQ6IFJoaW5vQ29udGV4dAogICAgZ2V0KCkgPSBDb250ZXh0LmdldEN1cnJlbnRDb250ZXh0KCkgYXMgUmhpbm9Db250ZXh0Cgp2YWwgcmhpbm9Db250ZXh0T3JOdWxsOiBSaGlub0NvbnRleHQ/CiAgICBnZXQoKSA9IENvbnRleHQuZ2V0Q3VycmVudENvbnRleHQoKSBhcz8gUmhpbm9Db250ZXh0CgpAU3VwcHJlc3MoIkxFQUtFRF9JTl9QTEFDRV9MQU1CREEiLCAiV1JPTkdfSU5WT0NBVElPTl9LSU5EIikKQE9wdEluKEV4cGVyaW1lbnRhbENvbnRyYWN0czo6Y2xhc3MpCmlubGluZSBmdW4gPFQ+IHN1c3BlbmRDb250aW51YXRpb24oY3Jvc3NpbmxpbmUgYmxvY2s6IHN1c3BlbmQgQ29yb3V0aW5lU2NvcGUuKCkgLT4gVCk6IFQgewogICAgY29udHJhY3QgewogICAgICAgIGNhbGxzSW5QbGFjZShibG9jaywgSW52b2NhdGlvbktpbmQuRVhBQ1RMWV9PTkNFKQogICAgfQogICAgdmFsIGN4ID0gQ29udGV4dC5lbnRlcigpCiAgICB0cnkgewogICAgICAgIHZhbCBwZW5kaW5nID0gY3guY2FwdHVyZUNvbnRpbnVhdGlvbigpCiAgICAgICAgcGVuZGluZy5hcHBsaWNhdGlvblN0YXRlID0gc3VzcGVuZCB7CiAgICAgICAgICAgIHN1cGVydmlzb3JTY29wZSB7CiAgICAgICAgICAgICAgICBibG9jaygpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdGhyb3cgcGVuZGluZwogICAgfSBjYXRjaCAoZTogSWxsZWdhbFN0YXRlRXhjZXB0aW9uKSB7CiAgICAgICAgcmV0dXJuIHJ1bkJsb2NraW5nIHsgYmxvY2soKSB9CiAgICB9IGZpbmFsbHkgewogICAgICAgIENvbnRleHQuZXhpdCgpCiAgICB9Cn0KCmlubGluZSBmdW4gPFQ+IHJ1blNjcmlwdFdpdGhDb250ZXh0KGNvbnRleHQ6IENvcm91dGluZUNvbnRleHQsIGJsb2NrOiAoKSAtPiBUKTogVCB7CiAgICBSaGlub1NjcmlwdEVuZ2luZQogICAgdmFsIHJoaW5vQ29udGV4dCA9IENvbnRleHQuZW50ZXIoKSBhcyBSaGlub0NvbnRleHQKICAgIHZhbCBwcmV2aW91c0Nvcm91dGluZUNvbnRleHQgPSByaGlub0NvbnRleHQuY29yb3V0aW5lQ29udGV4dAogICAgcmhpbm9Db250ZXh0LmNvcm91dGluZUNvbnRleHQgPSBjb250ZXh0Lm1pbnVzS2V5KENvbnRpbnVhdGlvbkludGVyY2VwdG9yKQogICAgdHJ5IHsKICAgICAgICByZXR1cm4gYmxvY2soKQogICAgfSBmaW5hbGx5IHsKICAgICAgICByaGlub0NvbnRleHQuY29yb3V0aW5lQ29udGV4dCA9IHByZXZpb3VzQ29yb3V0aW5lQ29udGV4dAogICAgICAgIENvbnRleHQuZXhpdCgpCiAgICB9Cn0KCnN1c3BlbmQgaW5saW5lIGZ1biA8VD4gcnVuU2NyaXB0V2l0aENvbnRleHQoYmxvY2s6ICgpIC0+IFQpOiBUIHsKICAgIHZhbCByaGlub0NvbnRleHQgPSBDb250ZXh0LmVudGVyKCkgYXMgUmhpbm9Db250ZXh0CiAgICB2YWwgcHJldmlvdXNDb3JvdXRpbmVDb250ZXh0ID0gcmhpbm9Db250ZXh0LmNvcm91dGluZUNvbnRleHQKICAgIHJoaW5vQ29udGV4dC5jb3JvdXRpbmVDb250ZXh0ID0gY3VycmVudENvcm91dGluZUNvbnRleHQoKS5taW51c0tleShDb250aW51YXRpb25JbnRlcmNlcHRvcikKICAgIHRyeSB7CiAgICAgICAgcmV0dXJuIGJsb2NrKCkKICAgIH0gZmluYWxseSB7CiAgICAgICAgcmhpbm9Db250ZXh0LmNvcm91dGluZUNvbnRleHQgPSBwcmV2aW91c0Nvcm91dGluZUNvbnRleHQKICAgICAgICBDb250ZXh0LmV4aXQoKQogICAgfQp9Cg==
+package com.script.rhino
+
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.supervisorScope
+import org.mozilla.javascript.Context
+import kotlin.contracts.ExperimentalContracts
+import kotlin.contracts.InvocationKind
+import kotlin.contracts.contract
+import kotlin.coroutines.ContinuationInterceptor
+import kotlin.coroutines.CoroutineContext
+
+val rhinoContext: RhinoContext
+    get() = Context.getCurrentContext() as RhinoContext
+
+val rhinoContextOrNull: RhinoContext?
+    get() = Context.getCurrentContext() as? RhinoContext
+
+@Suppress("LEAKED_IN_PLACE_LAMBDA", "WRONG_INVOCATION_KIND")
+@OptIn(ExperimentalContracts::class)
+inline fun <T> suspendContinuation(crossinline block: suspend CoroutineScope.() -> T): T {
+    contract {
+        callsInPlace(block, InvocationKind.EXACTLY_ONCE)
+    }
+    val cx = Context.enter()
+    try {
+        val pending = cx.captureContinuation()
+        pending.applicationState = suspend {
+            supervisorScope {
+                block()
+            }
+        }
+        throw pending
+    } catch (e: IllegalStateException) {
+        return runBlocking { block() }
+    } finally {
+        Context.exit()
+    }
+}
+
+inline fun <T> runScriptWithContext(context: CoroutineContext, block: () -> T): T {
+    RhinoScriptEngine
+    val rhinoContext = Context.enter() as RhinoContext
+    val previousCoroutineContext = rhinoContext.coroutineContext
+    rhinoContext.coroutineContext = context.minusKey(ContinuationInterceptor)
+    try {
+        return block()
+    } finally {
+        rhinoContext.coroutineContext = previousCoroutineContext
+        Context.exit()
+    }
+}
+
+suspend inline fun <T> runScriptWithContext(block: () -> T): T {
+    val rhinoContext = Context.enter() as RhinoContext
+    val previousCoroutineContext = rhinoContext.coroutineContext
+    rhinoContext.coroutineContext = currentCoroutineContext().minusKey(ContinuationInterceptor)
+    try {
+        return block()
+    } finally {
+        rhinoContext.coroutineContext = previousCoroutineContext
+        Context.exit()
+    }
+}

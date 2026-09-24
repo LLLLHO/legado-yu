@@ -1,1 +1,47 @@
-aW1wb3J0IG9zLCBzeXMsIHRlbGVib3QKCiMg5LiK5Lyg5paH5Lu2CmRlZiB1cGxvYWRfZmlsZSh0YiwgY2hhdF9pZCwgZmlsZV9kaXIpOgogICAgZG9jID0gb3BlbihmaWxlX2RpciwgJ3JiJykKICAgIHRiLnNlbmRfZG9jdW1lbnQoY2hhdF9pZCwgZG9jKQoKIyDkuIrkvKDmlofku7blpLnlhoXnmoTmlofku7YKZGVmIHVwbG9hZF9mb2xkZXIodGIsIGNoYXRfaWQsIGZvbGRlcl9kaXIpOgogICAgZmlsZV9saXN0ID0gc29ydGVkKG9zLmxpc3RkaXIoZm9sZGVyX2RpcikpCiAgICBmb3IgZmlsZSBpbiBmaWxlX2xpc3Q6CiAgICAgICAgcGF0aCA9IG9zLnBhdGguam9pbihmb2xkZXJfZGlyLCBmaWxlKQogICAgICAgIGlmIG9zLnBhdGguaXNmaWxlKHBhdGgpOgogICAgICAgICAgICB1cGxvYWRfZmlsZSh0YiwgY2hhdF9pZCwgcGF0aCkKICAgICAgICBlbHNlOgogICAgICAgICAgICB1cGxvYWRfZm9sZGVyKHRiLCBjaGF0X2lkLCBwYXRoKQoKIyDkuIrkvKAKZGVmIHVwbG9hZCh0YiwgY2hhdF9pZCwgZGlyKToKICAgIGlmIHRiIGlzIE5vbmU6CiAgICAgICAgbG9nKCdFUlJPUjog6L6T5YWl5q2j56Gu55qEdG9rZW4nKQogICAgICAgIHJldHVybgogICAgaWYgY2hhdF9pZCBpcyBOb25lOgogICAgICAgIGxvZygnRVJST1I6IOi+k+WFpeato+ehrueahGNoYXRfaWQnKQogICAgICAgIHJldHVybgogICAgaWYgZGlyIGlzIE5vbmU6CiAgICAgICAgbG9nKCdFUlJPUjog6K+35oyH5a6a5LiK5Lyg55qE5paH5Lu26Lev5b6EJykKICAgICAgICByZXR1cm4KICAgIGlmIG9zLnBhdGguaXNmaWxlKGRpcik6CiAgICAgICAgdXBsb2FkX2ZpbGUodGIsIGNoYXRfaWQsIGRpcikKICAgIGVsc2U6CiAgICAgICAgdXBsb2FkX2ZvbGRlcih0YiwgY2hhdF9pZCwgZGlyKQoKaWYgX19uYW1lX18gPT0gJ19fbWFpbl9fJzoKICAgIGFyZ3YgPSBzeXMuYXJndlsxOl0KICAgIGlmIGxlbihhcmd2KSAhPSAzOgogICAgICAgIGxvZygnRVJST1I6IOWPguaVsOmUmeivryzor7fku6Xov5nnp43moLzlvI/ph43mlrDlsJ3or5VcbnB5dGhvbiB0Z19ib3QucHkgJHRva2VuICRjaGF0X2lkIOW+heS4iuS8oOeahOi3r+W+hCcpCiAgICAjIFRva2VuCiAgICBUT0tFTiA9IGFyZ3ZbMF0KICAgICMgY2hhdF9pZAogICAgY2hhdF9pZCA9IGFyZ3ZbMV0KICAgICMg5b6F5LiK5Lyg5paH5Lu255qE6Lev5b6ECiAgICB1cGxvYWRfcGF0aCA9IGFyZ3ZbMl0KICAgICPliJvlu7rov57mjqUKICAgIHRiID0gdGVsZWJvdC5UZWxlQm90KFRPS0VOKQogICAgI+W8gOWni+S4iuS8oAogICAgdXBsb2FkKHRiLCBjaGF0X2lkLCB1cGxvYWRfcGF0aCkK
+import os, sys, telebot
+
+# 上传文件
+def upload_file(tb, chat_id, file_dir):
+    doc = open(file_dir, 'rb')
+    tb.send_document(chat_id, doc)
+
+# 上传文件夹内的文件
+def upload_folder(tb, chat_id, folder_dir):
+    file_list = sorted(os.listdir(folder_dir))
+    for file in file_list:
+        path = os.path.join(folder_dir, file)
+        if os.path.isfile(path):
+            upload_file(tb, chat_id, path)
+        else:
+            upload_folder(tb, chat_id, path)
+
+# 上传
+def upload(tb, chat_id, dir):
+    if tb is None:
+        log('ERROR: 输入正确的token')
+        return
+    if chat_id is None:
+        log('ERROR: 输入正确的chat_id')
+        return
+    if dir is None:
+        log('ERROR: 请指定上传的文件路径')
+        return
+    if os.path.isfile(dir):
+        upload_file(tb, chat_id, dir)
+    else:
+        upload_folder(tb, chat_id, dir)
+
+if __name__ == '__main__':
+    argv = sys.argv[1:]
+    if len(argv) != 3:
+        log('ERROR: 参数错误,请以这种格式重新尝试\npython tg_bot.py $token $chat_id 待上传的路径')
+    # Token
+    TOKEN = argv[0]
+    # chat_id
+    chat_id = argv[1]
+    # 待上传文件的路径
+    upload_path = argv[2]
+    #创建连接
+    tb = telebot.TeleBot(TOKEN)
+    #开始上传
+    upload(tb, chat_id, upload_path)

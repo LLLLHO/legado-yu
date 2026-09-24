@@ -1,1 +1,98 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQuYXBwLkFwcENvbXBhdEFjdGl2aXR5CmltcG9ydCBhbmRyb2lkeC5mcmFnbWVudC5hcHAuRnJhZ21lbnQKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5MaWZlY3ljbGVTZXJ2aWNlCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuT2JzZXJ2ZXIKaW1wb3J0IGNvbS5qZXJlbXlsaWFvLmxpdmVldmVudGJ1cy5MaXZlRXZlbnRCdXMKaW1wb3J0IGNvbS5qZXJlbXlsaWFvLmxpdmVldmVudGJ1cy5jb3JlLk9ic2VydmFibGUKCmlubGluZSBmdW4gPHJlaWZpZWQgRVZFTlQ+IGV2ZW50T2JzZXJ2YWJsZSh0YWc6IFN0cmluZyk6IE9ic2VydmFibGU8RVZFTlQ+IHsKICAgIHJldHVybiBMaXZlRXZlbnRCdXMuZ2V0KHRhZywgRVZFTlQ6OmNsYXNzLmphdmEpCn0KCmlubGluZSBmdW4gPHJlaWZpZWQgRVZFTlQ+IHBvc3RFdmVudCh0YWc6IFN0cmluZywgZXZlbnQ6IEVWRU5UKSB7CiAgICBMaXZlRXZlbnRCdXMuZ2V0PEVWRU5UPih0YWcpLnBvc3QoZXZlbnQpCn0KCmlubGluZSBmdW4gPHJlaWZpZWQgRVZFTlQ+IHBvc3RFdmVudERlbGF5KHRhZzogU3RyaW5nLCBldmVudDogRVZFTlQsIGRlbGF5OiBMb25nKSB7CiAgICBMaXZlRXZlbnRCdXMuZ2V0PEVWRU5UPih0YWcpLnBvc3REZWxheShldmVudCwgZGVsYXkpCn0KCmlubGluZSBmdW4gPHJlaWZpZWQgRVZFTlQ+IHBvc3RFdmVudE9yZGVybHkodGFnOiBTdHJpbmcsIGV2ZW50OiBFVkVOVCkgewogICAgTGl2ZUV2ZW50QnVzLmdldDxFVkVOVD4odGFnKS5wb3N0T3JkZXJseShldmVudCkKfQoKaW5saW5lIGZ1biA8cmVpZmllZCBFVkVOVD4gQXBwQ29tcGF0QWN0aXZpdHkub2JzZXJ2ZUV2ZW50KAogICAgdmFyYXJnIHRhZ3M6IFN0cmluZywKICAgIG5vaW5saW5lIG9ic2VydmVyOiAoRVZFTlQpIC0+IFVuaXQKKSB7CiAgICB2YWwgbyA9IE9ic2VydmVyPEVWRU5UPiB7CiAgICAgICAgb2JzZXJ2ZXIoaXQpCiAgICB9CiAgICB0YWdzLmZvckVhY2ggewogICAgICAgIGV2ZW50T2JzZXJ2YWJsZTxFVkVOVD4oaXQpLm9ic2VydmUodGhpcywgbykKICAgIH0KfQoKaW5saW5lIGZ1biA8cmVpZmllZCBFVkVOVD4gQXBwQ29tcGF0QWN0aXZpdHkub2JzZXJ2ZUV2ZW50U3RpY2t5KAogICAgdmFyYXJnIHRhZ3M6IFN0cmluZywKICAgIG5vaW5saW5lIG9ic2VydmVyOiAoRVZFTlQpIC0+IFVuaXQKKSB7CiAgICB2YWwgbyA9IE9ic2VydmVyPEVWRU5UPiB7CiAgICAgICAgb2JzZXJ2ZXIoaXQpCiAgICB9CiAgICB0YWdzLmZvckVhY2ggewogICAgICAgIGV2ZW50T2JzZXJ2YWJsZTxFVkVOVD4oaXQpLm9ic2VydmVTdGlja3kodGhpcywgbykKICAgIH0KfQoKaW5saW5lIGZ1biA8cmVpZmllZCBFVkVOVD4gRnJhZ21lbnQub2JzZXJ2ZUV2ZW50KAogICAgdmFyYXJnIHRhZ3M6IFN0cmluZywKICAgIG5vaW5saW5lIG9ic2VydmVyOiAoRVZFTlQpIC0+IFVuaXQKKSB7CiAgICB2YWwgbyA9IE9ic2VydmVyPEVWRU5UPiB7CiAgICAgICAgb2JzZXJ2ZXIoaXQpCiAgICB9CiAgICB0YWdzLmZvckVhY2ggewogICAgICAgIGV2ZW50T2JzZXJ2YWJsZTxFVkVOVD4oaXQpLm9ic2VydmUodGhpcywgbykKICAgIH0KfQoKaW5saW5lIGZ1biA8cmVpZmllZCBFVkVOVD4gRnJhZ21lbnQub2JzZXJ2ZUV2ZW50U3RpY2t5KAogICAgdmFyYXJnIHRhZ3M6IFN0cmluZywKICAgIG5vaW5saW5lIG9ic2VydmVyOiAoRVZFTlQpIC0+IFVuaXQKKSB7CiAgICB2YWwgbyA9IE9ic2VydmVyPEVWRU5UPiB7CiAgICAgICAgb2JzZXJ2ZXIoaXQpCiAgICB9CiAgICB0YWdzLmZvckVhY2ggewogICAgICAgIGV2ZW50T2JzZXJ2YWJsZTxFVkVOVD4oaXQpLm9ic2VydmVTdGlja3kodGhpcywgbykKICAgIH0KfQoKaW5saW5lIGZ1biA8cmVpZmllZCBFVkVOVD4gTGlmZWN5Y2xlU2VydmljZS5vYnNlcnZlRXZlbnQoCiAgICB2YXJhcmcgdGFnczogU3RyaW5nLAogICAgbm9pbmxpbmUgb2JzZXJ2ZXI6IChFVkVOVCkgLT4gVW5pdAopIHsKICAgIHZhbCBvID0gT2JzZXJ2ZXI8RVZFTlQ+IHsKICAgICAgICBvYnNlcnZlcihpdCkKICAgIH0KICAgIHRhZ3MuZm9yRWFjaCB7CiAgICAgICAgZXZlbnRPYnNlcnZhYmxlPEVWRU5UPihpdCkub2JzZXJ2ZSh0aGlzLCBvKQogICAgfQp9CgppbmxpbmUgZnVuIDxyZWlmaWVkIEVWRU5UPiBMaWZlY3ljbGVTZXJ2aWNlLm9ic2VydmVFdmVudFN0aWNreSgKICAgIHZhcmFyZyB0YWdzOiBTdHJpbmcsCiAgICBub2lubGluZSBvYnNlcnZlcjogKEVWRU5UKSAtPiBVbml0CikgewogICAgdmFsIG8gPSBPYnNlcnZlcjxFVkVOVD4gewogICAgICAgIG9ic2VydmVyKGl0KQogICAgfQogICAgdGFncy5mb3JFYWNoIHsKICAgICAgICBldmVudE9ic2VydmFibGU8RVZFTlQ+KGl0KS5vYnNlcnZlU3RpY2t5KHRoaXMsIG8pCiAgICB9Cn0=
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import androidx.appcompat.app.AppCompatActivity
+import androidx.fragment.app.Fragment
+import androidx.lifecycle.LifecycleService
+import androidx.lifecycle.Observer
+import com.jeremyliao.liveeventbus.LiveEventBus
+import com.jeremyliao.liveeventbus.core.Observable
+
+inline fun <reified EVENT> eventObservable(tag: String): Observable<EVENT> {
+    return LiveEventBus.get(tag, EVENT::class.java)
+}
+
+inline fun <reified EVENT> postEvent(tag: String, event: EVENT) {
+    LiveEventBus.get<EVENT>(tag).post(event)
+}
+
+inline fun <reified EVENT> postEventDelay(tag: String, event: EVENT, delay: Long) {
+    LiveEventBus.get<EVENT>(tag).postDelay(event, delay)
+}
+
+inline fun <reified EVENT> postEventOrderly(tag: String, event: EVENT) {
+    LiveEventBus.get<EVENT>(tag).postOrderly(event)
+}
+
+inline fun <reified EVENT> AppCompatActivity.observeEvent(
+    vararg tags: String,
+    noinline observer: (EVENT) -> Unit
+) {
+    val o = Observer<EVENT> {
+        observer(it)
+    }
+    tags.forEach {
+        eventObservable<EVENT>(it).observe(this, o)
+    }
+}
+
+inline fun <reified EVENT> AppCompatActivity.observeEventSticky(
+    vararg tags: String,
+    noinline observer: (EVENT) -> Unit
+) {
+    val o = Observer<EVENT> {
+        observer(it)
+    }
+    tags.forEach {
+        eventObservable<EVENT>(it).observeSticky(this, o)
+    }
+}
+
+inline fun <reified EVENT> Fragment.observeEvent(
+    vararg tags: String,
+    noinline observer: (EVENT) -> Unit
+) {
+    val o = Observer<EVENT> {
+        observer(it)
+    }
+    tags.forEach {
+        eventObservable<EVENT>(it).observe(this, o)
+    }
+}
+
+inline fun <reified EVENT> Fragment.observeEventSticky(
+    vararg tags: String,
+    noinline observer: (EVENT) -> Unit
+) {
+    val o = Observer<EVENT> {
+        observer(it)
+    }
+    tags.forEach {
+        eventObservable<EVENT>(it).observeSticky(this, o)
+    }
+}
+
+inline fun <reified EVENT> LifecycleService.observeEvent(
+    vararg tags: String,
+    noinline observer: (EVENT) -> Unit
+) {
+    val o = Observer<EVENT> {
+        observer(it)
+    }
+    tags.forEach {
+        eventObservable<EVENT>(it).observe(this, o)
+    }
+}
+
+inline fun <reified EVENT> LifecycleService.observeEventSticky(
+    vararg tags: String,
+    noinline observer: (EVENT) -> Unit
+) {
+    val o = Observer<EVENT> {
+        observer(it)
+    }
+    tags.forEach {
+        eventObservable<EVENT>(it).observeSticky(this, o)
+    }
+}

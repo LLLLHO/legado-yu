@@ -1,1 +1,5 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPEltYWdlVmlldyBhbmRyb2lkOmlkPSJAK2lkL3ByZXZpZXciCiAgICB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICBhbmRyb2lkOmxheW91dF93aWR0aD0iNDhkcCIKICAgIGFuZHJvaWQ6bGF5b3V0X2hlaWdodD0iNDhkcCIgLz4=
+<?xml version="1.0" encoding="utf-8"?>
+<ImageView android:id="@+id/preview"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="48dp"
+    android:layout_height="48dp" />

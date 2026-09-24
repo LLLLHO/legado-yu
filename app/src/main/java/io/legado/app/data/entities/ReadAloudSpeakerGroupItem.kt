@@ -1,1 +1,42 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKCkBFbnRpdHkoCiAgICB0YWJsZU5hbWUgPSAicmVhZF9hbG91ZF9zcGVha2VyX2dyb3VwX2l0ZW1zIiwKICAgIGluZGljZXMgPSBbCiAgICAgICAgSW5kZXgodmFsdWUgPSBbImdyb3VwSWQiLCAic29ydE9yZGVyIiwgImlkIl0pLAogICAgICAgIEluZGV4KHZhbHVlID0gWyJlbmdpbmVUeXBlIiwgImVuZ2luZVZhbHVlIiwgInRvbmVJRCJdKQogICAgXQopCmRhdGEgY2xhc3MgUmVhZEFsb3VkU3BlYWtlckdyb3VwSXRlbSgKICAgIEBQcmltYXJ5S2V5KGF1dG9HZW5lcmF0ZSA9IHRydWUpCiAgICB2YWwgaWQ6IExvbmcgPSAwTCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhbCBncm91cElkOiBMb25nID0gMEwsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBlbmdpbmVUeXBlOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIGVuZ2luZVZhbHVlOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIGVuZ2luZU5hbWU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgc3BlYWtlck5hbWU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgdG9uZUlEOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIHNvdXJjZUdyb3VwSWQ6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgc291cmNlR3JvdXBOYW1lOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhbCBzb3J0T3JkZXI6IEludCA9IDAsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgY3JlYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCksCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgdXBkYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKKSB7CiAgICBmdW4gZGlzcGxheU5hbWUoKTogU3RyaW5nID0gc3BlYWtlck5hbWUuaWZCbGFuayB7IGVuZ2luZU5hbWUuaWZCbGFuayB7ICLpu5jorqTlj5HoqIDkuroiIH0gfQp9Cg==
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(
+    tableName = "read_aloud_speaker_group_items",
+    indices = [
+        Index(value = ["groupId", "sortOrder", "id"]),
+        Index(value = ["engineType", "engineValue", "toneID"])
+    ]
+)
+data class ReadAloudSpeakerGroupItem(
+    @PrimaryKey(autoGenerate = true)
+    val id: Long = 0L,
+    @ColumnInfo(defaultValue = "0")
+    val groupId: Long = 0L,
+    @ColumnInfo(defaultValue = "")
+    val engineType: String = "",
+    @ColumnInfo(defaultValue = "")
+    val engineValue: String = "",
+    @ColumnInfo(defaultValue = "")
+    val engineName: String = "",
+    @ColumnInfo(defaultValue = "")
+    val speakerName: String = "",
+    @ColumnInfo(defaultValue = "")
+    val toneID: String = "",
+    @ColumnInfo(defaultValue = "")
+    val sourceGroupId: String = "",
+    @ColumnInfo(defaultValue = "")
+    val sourceGroupName: String = "",
+    @ColumnInfo(defaultValue = "0")
+    val sortOrder: Int = 0,
+    @ColumnInfo(defaultValue = "0")
+    val createdAt: Long = System.currentTimeMillis(),
+    @ColumnInfo(defaultValue = "0")
+    val updatedAt: Long = System.currentTimeMillis()
+) {
+    fun displayName(): String = speakerName.ifBlank { engineName.ifBlank { "默认发言人" } }
+}

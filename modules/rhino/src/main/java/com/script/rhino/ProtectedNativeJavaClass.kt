@@ -1,1 +1,44 @@
-cGFja2FnZSBjb20uc2NyaXB0LnJoaW5vCgppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5OYXRpdmVKYXZhQ2xhc3MKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuU2NyaXB0YWJsZQoKY2xhc3MgUHJvdGVjdGVkTmF0aXZlSmF2YUNsYXNzKAogICAgc2NvcGU6IFNjcmlwdGFibGUsCiAgICBqYXZhQ2xhc3M6IENsYXNzPCo+LAogICAgcHJpdmF0ZSB2YWwgcHJvdGVjdGVkTmFtZTogU2V0PFN0cmluZz4gPSBlbXB0eVNldCgpCikgOiBOYXRpdmVKYXZhQ2xhc3Moc2NvcGUsIGphdmFDbGFzcykgewoKICAgIG92ZXJyaWRlIGZ1biBoYXMoCiAgICAgICAgbmFtZTogU3RyaW5nLAogICAgICAgIHN0YXJ0OiBTY3JpcHRhYmxlPwogICAgKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKHByb3RlY3RlZE5hbWUuY29udGFpbnMobmFtZSkpIHsKICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgfQogICAgICAgIHJldHVybiBzdXBlci5oYXMobmFtZSwgc3RhcnQpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldChuYW1lOiBTdHJpbmcsIHN0YXJ0OiBTY3JpcHRhYmxlPyk6IEFueT8gewogICAgICAgIGlmIChwcm90ZWN0ZWROYW1lLmNvbnRhaW5zKG5hbWUpKSB7CiAgICAgICAgICAgIHJldHVybiBOT1RfRk9VTkQKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHN1cGVyLmdldChuYW1lLCBzdGFydCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcHV0KAogICAgICAgIG5hbWU6IFN0cmluZywKICAgICAgICBzdGFydDogU2NyaXB0YWJsZT8sCiAgICAgICAgdmFsdWU6IEFueT8KICAgICkgewogICAgICAgIGlmIChwcm90ZWN0ZWROYW1lLmNvbnRhaW5zKG5hbWUpKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBzdXBlci5wdXQobmFtZSwgc3RhcnQsIHZhbHVlKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biB1bndyYXAoKTogQW55PyB7CiAgICAgICAgcmV0dXJuIGphdmFPYmplY3QudG9TdHJpbmcoKQogICAgfQoKfQo=
+package com.script.rhino
+
+import org.mozilla.javascript.NativeJavaClass
+import org.mozilla.javascript.Scriptable
+
+class ProtectedNativeJavaClass(
+    scope: Scriptable,
+    javaClass: Class<*>,
+    private val protectedName: Set<String> = emptySet()
+) : NativeJavaClass(scope, javaClass) {
+
+    override fun has(
+        name: String,
+        start: Scriptable?
+    ): Boolean {
+        if (protectedName.contains(name)) {
+            return false
+        }
+        return super.has(name, start)
+    }
+
+    override fun get(name: String, start: Scriptable?): Any? {
+        if (protectedName.contains(name)) {
+            return NOT_FOUND
+        }
+        return super.get(name, start)
+    }
+
+    override fun put(
+        name: String,
+        start: Scriptable?,
+        value: Any?
+    ) {
+        if (protectedName.contains(name)) {
+            return
+        }
+        super.put(name, start, value)
+    }
+
+    override fun unwrap(): Any? {
+        return javaObject.toString()
+    }
+
+}

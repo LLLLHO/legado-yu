@@ -1,1 +1,41 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMucnVsZQoKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBjb20uZ29vZ2xlLmFuZHJvaWQuZmxleGJveC5GbGV4Ym94TGF5b3V0CgpkYXRhIGNsYXNzIEZsZXhDaGlsZFN0eWxlKAogICAgdmFsIGxheW91dF9mbGV4R3JvdzogRmxvYXQgPSAwRiwKICAgIHZhbCBsYXlvdXRfZmxleFNocmluazogRmxvYXQgPSAxRiwKICAgIHZhbCBsYXlvdXRfYWxpZ25TZWxmOiBTdHJpbmcgPSAiYXV0byIsCiAgICB2YWwgbGF5b3V0X2ZsZXhCYXNpc1BlcmNlbnQ6IEZsb2F0ID0gLTFGLAogICAgdmFsIGxheW91dF93cmFwQmVmb3JlOiBCb29sZWFuID0gZmFsc2UsCiAgICAvKiog6Ieq5a6a5LmJ55qE5YaF6YOo5rC05bmz5a+56b2Q5bGe5oCnICoqLwogICAgdmFsIGxheW91dF9qdXN0aWZ5U2VsZjogU3RyaW5nID0gImF1dG8iCikgewoKICAgIGZ1biBhbGlnblNlbGYoKTogSW50IHsKICAgICAgICByZXR1cm4gd2hlbiAobGF5b3V0X2FsaWduU2VsZikgewogICAgICAgICAgICAiYXV0byIgLT4gLTEKICAgICAgICAgICAgImZsZXhfc3RhcnQiIC0+IDAKICAgICAgICAgICAgImZsZXhfZW5kIiAtPiAxCiAgICAgICAgICAgICJjZW50ZXIiIC0+IDIKICAgICAgICAgICAgImJhc2VsaW5lIiAtPiAzCiAgICAgICAgICAgICJzdHJldGNoIiAtPiA0CiAgICAgICAgICAgIGVsc2UgLT4gLTEKICAgICAgICB9CiAgICB9CgogICAgZnVuIGFwcGx5KHZpZXc6IFZpZXcpIHsKICAgICAgICB2YWwgbHAgPSB2aWV3LmxheW91dFBhcmFtcyBhcyBGbGV4Ym94TGF5b3V0LkxheW91dFBhcmFtcwogICAgICAgIGxwLmZsZXhHcm93ID0gbGF5b3V0X2ZsZXhHcm93CiAgICAgICAgbHAuZmxleFNocmluayA9IGxheW91dF9mbGV4U2hyaW5rCiAgICAgICAgbHAuYWxpZ25TZWxmID0gYWxpZ25TZWxmKCkKICAgICAgICBscC5mbGV4QmFzaXNQZXJjZW50ID0gbGF5b3V0X2ZsZXhCYXNpc1BlcmNlbnQKICAgICAgICBscC5pc1dyYXBCZWZvcmUgPSBsYXlvdXRfd3JhcEJlZm9yZQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBkZWZhdWx0U3R5bGUgPSBGbGV4Q2hpbGRTdHlsZSgpCiAgICB9Cgp9Cg==
+package io.legado.app.data.entities.rule
+
+import android.view.View
+import com.google.android.flexbox.FlexboxLayout
+
+data class FlexChildStyle(
+    val layout_flexGrow: Float = 0F,
+    val layout_flexShrink: Float = 1F,
+    val layout_alignSelf: String = "auto",
+    val layout_flexBasisPercent: Float = -1F,
+    val layout_wrapBefore: Boolean = false,
+    /** 自定义的内部水平对齐属性 **/
+    val layout_justifySelf: String = "auto"
+) {
+
+    fun alignSelf(): Int {
+        return when (layout_alignSelf) {
+            "auto" -> -1
+            "flex_start" -> 0
+            "flex_end" -> 1
+            "center" -> 2
+            "baseline" -> 3
+            "stretch" -> 4
+            else -> -1
+        }
+    }
+
+    fun apply(view: View) {
+        val lp = view.layoutParams as FlexboxLayout.LayoutParams
+        lp.flexGrow = layout_flexGrow
+        lp.flexShrink = layout_flexShrink
+        lp.alignSelf = alignSelf()
+        lp.flexBasisPercent = layout_flexBasisPercent
+        lp.isWrapBefore = layout_wrapBefore
+    }
+
+    companion object {
+        val defaultStyle = FlexChildStyle()
+    }
+
+}

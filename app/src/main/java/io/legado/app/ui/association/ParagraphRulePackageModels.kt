@@ -1,1 +1,34 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlBhcmFncmFwaFJ1bGUKCmludGVybmFsIGNvbnN0IHZhbCBNQVhfUEFSQUdSQVBIX1JVTEVfTkFNRV9DSEFSUyA9IDIwMAoKZW51bSBjbGFzcyBQYXJhZ3JhcGhSdWxlQ29uZmxpY3RTdHJhdGVneSB7CiAgICBSRU5BTUUsCiAgICBTS0lQLAogICAgT1ZFUldSSVRFCn0KCmRhdGEgY2xhc3MgUGFyYWdyYXBoUnVsZUltcG9ydEVudHJ5KAogICAgdmFsIHJ1bGU6IFBhcmFncmFwaFJ1bGUsCiAgICB2YWwgdmFyczogTWFwPFN0cmluZywgU3RyaW5nPiA9IGVtcHR5TWFwKCksCiAgICB2YWwgdmFyc0luY2x1ZGVkOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgZXhwb3J0SWQ6IFN0cmluZz8gPSBudWxsCikKCmRhdGEgY2xhc3MgUGFyYWdyYXBoUnVsZUltcG9ydFBhY2thZ2UoCiAgICB2YWwgZW50cmllczogTGlzdDxQYXJhZ3JhcGhSdWxlSW1wb3J0RW50cnk+CikKCmRhdGEgY2xhc3MgUGFyYWdyYXBoUnVsZUltcG9ydFJlc3VsdCgKICAgIHZhbCBpbnNlcnRlZDogSW50LAogICAgdmFsIG92ZXJ3cml0dGVuOiBJbnQsCiAgICB2YWwgc2tpcHBlZDogSW50LAogICAgdmFsIHJlbmFtZWQ6IEludAopCgpkYXRhIGNsYXNzIFBhcmFncmFwaFJ1bGVJbXBvcnRJbnNwZWN0aW9uKAogICAgdmFsIHBhY2thZ2VEYXRhOiBQYXJhZ3JhcGhSdWxlSW1wb3J0UGFja2FnZSwKICAgIHZhbCBjb25mbGljdENvdW50OiBJbnQKKQo=
+package io.legado.app.ui.association
+
+import io.legado.app.data.entities.ParagraphRule
+
+internal const val MAX_PARAGRAPH_RULE_NAME_CHARS = 200
+
+enum class ParagraphRuleConflictStrategy {
+    RENAME,
+    SKIP,
+    OVERWRITE
+}
+
+data class ParagraphRuleImportEntry(
+    val rule: ParagraphRule,
+    val vars: Map<String, String> = emptyMap(),
+    val varsIncluded: Boolean = false,
+    val exportId: String? = null
+)
+
+data class ParagraphRuleImportPackage(
+    val entries: List<ParagraphRuleImportEntry>
+)
+
+data class ParagraphRuleImportResult(
+    val inserted: Int,
+    val overwritten: Int,
+    val skipped: Int,
+    val renamed: Int
+)
+
+data class ParagraphRuleImportInspection(
+    val packageData: ParagraphRuleImportPackage,
+    val conflictCount: Int
+)

@@ -1,1 +1,344 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLndlYmtpdC5KYXZhc2NyaXB0SW50ZXJmYWNlCmltcG9ydCBjbi5odXRvb2wuY3J5cHRvLnN5bW1ldHJpYy5BRVMKaW1wb3J0IGNvbS5zY3JpcHQuU2NyaXB0QmluZGluZ3MKaW1wb3J0IGNvbS5zY3JpcHQuYnVpbGRTY3JpcHRCaW5kaW5ncwppbXBvcnQgY29tLnNjcmlwdC5yaGluby5SaGlub1NjcmlwdEVuZ2luZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBDb25zdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5ydWxlLlJvd1VpCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuQ2FjaGVNYW5hZ2VyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuQ29uY3VycmVudFJhdGVMaW1pdGVyLkNvbXBhbmlvbi51cGRhdGVDb25jdXJyZW50UmF0ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLkpzRXh0ZW5zaW9ucwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jcnlwdG8uU3ltbWV0cmljQ3J5cHRvQW5kcm9pZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuQ29va2llU3RvcmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5zb3VyY2UuY2xlYXJFeHBsb3JlS2luZHNDYWNoZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLnNvdXJjZS5nZXRTaGFyZVNjb3BlCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlNoYXJlZEpzU2NvcGUucmVtb3ZlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTlN0cmljdAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbkFycmF5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uT2JqZWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmhhcwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc01haW5UaHJlYWQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5ydW5CbG9ja2luZwppbXBvcnQgb3JnLmludGVsbGlqLmxhbmcuYW5ub3RhdGlvbnMuTGFuZ3VhZ2UKCi8qKgogKiDlj6/lnKhqc+mHjOiwg+eUqCxzb3VyY2UueHh4KCkKICovCkBTdXBwcmVzcygidW51c2VkIikKaW50ZXJmYWNlIEJhc2VTb3VyY2UgOiBKc0V4dGVuc2lvbnMgewogICAgLyoqCiAgICAgKiDlubblj5HnjocKICAgICAqLwogICAgdmFyIGNvbmN1cnJlbnRSYXRlOiBTdHJpbmc/CgogICAgLyoqCiAgICAgKiDnmbvlvZXlnLDlnYAKICAgICAqLwogICAgdmFyIGxvZ2luVXJsOiBTdHJpbmc/CgogICAgLyoqCiAgICAgKiDnmbvlvZVVSQogICAgICovCiAgICB2YXIgbG9naW5VaTogU3RyaW5nPwoKICAgIC8qKgogICAgICog6K+35rGC5aS0CiAgICAgKi8KICAgIHZhciBoZWFkZXI6IFN0cmluZz8KCiAgICAvKioKICAgICAqIOWQr+eUqGNvb2tpZUphcgogICAgICovCiAgICB2YXIgZW5hYmxlZENvb2tpZUphcjogQm9vbGVhbj8KCiAgICAvKioKICAgICAqIGpz5bqTCiAgICAgKi8KICAgIHZhciBqc0xpYjogU3RyaW5nPwoKICAgIG92ZXJyaWRlIGZ1biBnZXRUYWcoKTogU3RyaW5nCgogICAgZnVuIGdldEtleSgpOiBTdHJpbmcKCiAgICBvdmVycmlkZSBmdW4gZ2V0U291cmNlKCk6IEJhc2VTb3VyY2U/IHsKICAgICAgICByZXR1cm4gdGhpcwogICAgfQoKICAgIGZ1biBnZXRMb2dpbkpzKCk6IFN0cmluZz8gewogICAgICAgIHZhbCBsb2dpbkpzID0gbG9naW5VcmwKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIGxvZ2luSnMgPT0gbnVsbCAtPiBudWxsCiAgICAgICAgICAgIGxvZ2luSnMuc3RhcnRzV2l0aCgiQGpzOiIpIC0+IGxvZ2luSnMuc3Vic3RyaW5nKDQpCiAgICAgICAgICAgIGxvZ2luSnMuc3RhcnRzV2l0aCgiPGpzPiIpIC0+IGxvZ2luSnMuc3Vic3RyaW5nKDQsIGxvZ2luSnMubGFzdEluZGV4T2YoIjwiKSkKICAgICAgICAgICAgZWxzZSAtPiBsb2dpbkpzCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog6LCD55SobG9naW7lh73mlbAg5a6e546w55m75b2V6K+35rGCCiAgICAgKi8KICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gbG9naW4oKSB7CiAgICAgICAgdmFsIGxvZ2luSnMgPSBnZXRMb2dpbkpzKCkKICAgICAgICBpZiAoIWxvZ2luSnMuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgIEBMYW5ndWFnZSgianMiKQogICAgICAgICAgICB2YWwganMgPSAiIiIkbG9naW5KcwogICAgICAgICAgICAgICAgaWYodHlwZW9mIGxvZ2luPT0nZnVuY3Rpb24nKXsKICAgICAgICAgICAgICAgICAgICBsb2dpbi5hcHBseSh0aGlzKTsKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3coJ0Z1bmN0aW9uIGxvZ2luIG5vdCBpbXBsZW1lbnRzISEhJykKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgIiIiLnRyaW1JbmRlbnQoKQogICAgICAgICAgICBldmFsSlMoanMpCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog6Kej5p6QaGVhZGVy6KeE5YiZCiAgICAgKi8KICAgIGZ1biBnZXRIZWFkZXJNYXAoaGFzTG9naW5IZWFkZXI6IEJvb2xlYW4gPSBmYWxzZSkgPSBIYXNoTWFwPFN0cmluZywgU3RyaW5nPigpLmFwcGx5IHsKICAgICAgICBoZWFkZXI/LmxldCB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICB2YWwganNvbiA9IHdoZW4gewogICAgICAgICAgICAgICAgICAgIGl0LnN0YXJ0c1dpdGgoIkBqczoiLCB0cnVlKSAtPiBldmFsSlMoaXQuc3Vic3RyaW5nKDQpKS50b1N0cmluZygpCiAgICAgICAgICAgICAgICAgICAgaXQuc3RhcnRzV2l0aCgiPGpzPiIsIHRydWUpIC0+IGV2YWxKUygKICAgICAgICAgICAgICAgICAgICAgICAgaXQuc3Vic3RyaW5nKDQsIGl0Lmxhc3RJbmRleE9mKCI8IikpCiAgICAgICAgICAgICAgICAgICAgKS50b1N0cmluZygpCgogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gaXQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIEdTT05TdHJpY3QuZnJvbUpzb25PYmplY3Q8TWFwPFN0cmluZywgU3RyaW5nPj4oanNvbikuZ2V0T3JOdWxsKCk/LmxldCB7IG1hcCAtPgogICAgICAgICAgICAgICAgICAgIHB1dEFsbChtYXApCiAgICAgICAgICAgICAgICB9ID86IEdTT04uZnJvbUpzb25PYmplY3Q8TWFwPFN0cmluZywgU3RyaW5nPj4oanNvbikuZ2V0T3JOdWxsKCk/LmxldCB7IG1hcCAtPgogICAgICAgICAgICAgICAgICAgIGxvZygi6K+35rGC5aS06KeE5YiZIEpTT04g5qC85byP5LiN6KeE6IyD77yM6K+35pS55Li66KeE6IyD5qC85byPIikKICAgICAgICAgICAgICAgICAgICBwdXRBbGwobWFwKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoIuaJp+ihjOivt+axguWktOinhOWImeWHuumUmVxuJGUiLCBlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlmICghaGFzKEFwcENvbnN0LlVBX05BTUUsIHRydWUpKSB7CiAgICAgICAgICAgIHB1dChBcHBDb25zdC5VQV9OQU1FLCBBcHBDb25maWcudXNlckFnZW50KQogICAgICAgIH0KICAgICAgICBpZiAoaGFzTG9naW5IZWFkZXIpIHsKICAgICAgICAgICAgZ2V0TG9naW5IZWFkZXJNYXAoKT8ubGV0IHsKICAgICAgICAgICAgICAgIHB1dEFsbChpdCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOiOt+WPlueUqOS6jueZu+W9leeahOWktOmDqOS/oeaBrwogICAgICovCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIGdldExvZ2luSGVhZGVyKCk6IFN0cmluZz8gewogICAgICAgIHJldHVybiBDYWNoZU1hbmFnZXIuZ2V0KCJsb2dpbkhlYWRlcl8ke2dldEtleSgpfSIpCiAgICB9CgogICAgZnVuIGdldExvZ2luSGVhZGVyTWFwKCk6IE1hcDxTdHJpbmcsIFN0cmluZz4/IHsKICAgICAgICB2YWwgY2FjaGUgPSBnZXRMb2dpbkhlYWRlcigpID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIEdTT04uZnJvbUpzb25PYmplY3Q8TWFwPFN0cmluZywgU3RyaW5nPj4oY2FjaGUpLmdldE9yTnVsbCgpCiAgICB9CgogICAgLyoqCiAgICAgKiDkv53lrZjnmbvlvZXlpLTpg6jkv6Hmga8sbWFw5qC85byPLOiuv+mXruaXtuiHquWKqOa3u+WKoAogICAgICovCiAgICBmdW4gcHV0TG9naW5IZWFkZXIoaGVhZGVyOiBTdHJpbmcpIHsKICAgICAgICB2YWwgaGVhZGVyTWFwID0gR1NPTi5mcm9tSnNvbk9iamVjdDxNYXA8U3RyaW5nLCBTdHJpbmc+PihoZWFkZXIpLmdldE9yTnVsbCgpCiAgICAgICAgdmFsIGNvb2tpZSA9IGhlYWRlck1hcD8uZ2V0KCJDb29raWUiKSA/OiBoZWFkZXJNYXA/LmdldCgiY29va2llIikKICAgICAgICBjb29raWU/LmxldCB7CiAgICAgICAgICAgIENvb2tpZVN0b3JlLnJlcGxhY2VDb29raWUoZ2V0S2V5KCksIGl0KQogICAgICAgIH0KICAgICAgICBDYWNoZU1hbmFnZXIucHV0KCJsb2dpbkhlYWRlcl8ke2dldEtleSgpfSIsIGhlYWRlcikKICAgIH0KCiAgICBmdW4gcmVtb3ZlTG9naW5IZWFkZXIoKSB7CiAgICAgICAgQ2FjaGVNYW5hZ2VyLmRlbGV0ZSgibG9naW5IZWFkZXJfJHtnZXRLZXkoKX0iKQogICAgICAgIENvb2tpZVN0b3JlLnJlbW92ZUNvb2tpZShnZXRLZXkoKSkKICAgIH0KCiAgICAvKioKICAgICAqIOiOt+WPlueUqOaIt+S/oeaBryzlj6/ku6XnlKjmnaXnmbvlvZUKICAgICAqIOeUqOaIt+S/oeaBr+mHh+eUqGFlc+WKoOWvhuWtmOWCqAogICAgICovCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIGdldExvZ2luSW5mbygpOiBTdHJpbmc/IHsKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwga2V5ID0gQXBwQ29uc3QuYW5kcm9pZElkLmVuY29kZVRvQnl0ZUFycmF5KDAsIDE2KQogICAgICAgICAgICB2YWwgY2FjaGUgPSBDYWNoZU1hbmFnZXIuZ2V0KCJ1c2VySW5mb18ke2dldEtleSgpfSIpID86IHJldHVybiBudWxsCiAgICAgICAgICAgIHJldHVybiBBRVMoa2V5KS5kZWNyeXB0U3RyKGNhY2hlKQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBBcHBMb2cucHV0KCLojrflj5bnmbvpmYbkv6Hmga/lh7rplJkiLCBlKQogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjb25maWd1cmVTY3JpcHRCaW5kaW5ncygpOiBTY3JpcHRCaW5kaW5ncy4oKSAtPiBVbml0ID0gewogICAgICAgIHB1dCgicmVzdWx0IiwgbXV0YWJsZU1hcE9mPFN0cmluZywgU3RyaW5nPigpKQogICAgICAgIHB1dCgiYm9vayIsIG51bGwpCiAgICAgICAgcHV0KCJjaGFwdGVyIiwgbnVsbCkKICAgIH0KCiAgICBmdW4gZ2V0TG9naW5JbmZvTWFwKCk6IE11dGFibGVNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgICAgICB2YWwganNvbiA9IGdldExvZ2luSW5mbygpID86IGlmIChsb2dpblVpLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICByZXR1cm4gbXV0YWJsZU1hcE9mKCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwgbG9naW5VaUpzb24gPSBsb2dpblVpPy5sZXQgewogICAgICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICAgICAgaXQuc3RhcnRzV2l0aCgiQGpzOiIpIC0+IGV2YWxKUygKICAgICAgICAgICAgICAgICAgICAgICAgIiR7Z2V0TG9naW5KcygpID86ICIifVxuJHtpdC5zdWJzdHJpbmcoNCl9IiwKICAgICAgICAgICAgICAgICAgICAgICAgY29uZmlndXJlU2NyaXB0QmluZGluZ3MoKQogICAgICAgICAgICAgICAgICAgICkudG9TdHJpbmcoKQoKICAgICAgICAgICAgICAgICAgICBpdC5zdGFydHNXaXRoKCI8anM+IikgLT4gZXZhbEpTKAogICAgICAgICAgICAgICAgICAgICAgICAiJHtnZXRMb2dpbkpzKCkgPzogIiJ9XG4ke2l0LnN1YnN0cmluZyg0LCBpdC5sYXN0SW5kZXhPZigiPCIpKX0iLAogICAgICAgICAgICAgICAgICAgICAgICBjb25maWd1cmVTY3JpcHRCaW5kaW5ncygpCiAgICAgICAgICAgICAgICAgICAgKS50b1N0cmluZygpCgogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gaXQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgbG9uZ2luSW5mbyA9IEdTT04uZnJvbUpzb25BcnJheTxSb3dVaT4obG9naW5VaUpzb24pLmdldE9yTnVsbCgpCiAgICAgICAgICAgICAgICA/LmZpbHRlciB7IGl0LnR5cGUgIT0gImJ1dHRvbiIgfQogICAgICAgICAgICAgICAgPy5hc3NvY2lhdGUgeyBpdC5uYW1lIHRvIChpdC5kZWZhdWx0ID86ICIiKSB9CiAgICAgICAgICAgICAgICA/LnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9Py5hbHNvIHsKICAgICAgICAgICAgICAgICAgICBwdXRMb2dpbkluZm8oR1NPTi50b0pzb24oaXQpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gbG9uZ2luSW5mbz8udG9NdXRhYmxlTWFwKCkgPzogbXV0YWJsZU1hcE9mKCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIEdTT04uZnJvbUpzb25PYmplY3Q8TXV0YWJsZU1hcDxTdHJpbmcsIFN0cmluZz4+KGpzb24pLmdldE9yTnVsbCgpID86IG11dGFibGVNYXBPZigpCiAgICB9CgogICAgLyoqCiAgICAgKiDkv53lrZjnlKjmiLfkv6Hmga8sYWVz5Yqg5a+GCiAgICAgKi8KICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gcHV0TG9naW5JbmZvKGluZm86IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICB2YWwga2V5ID0gKEFwcENvbnN0LmFuZHJvaWRJZCkuZW5jb2RlVG9CeXRlQXJyYXkoMCwgMTYpCiAgICAgICAgICAgIHZhbCBlbmNvZGVTdHIgPSBTeW1tZXRyaWNDcnlwdG9BbmRyb2lkKCJBRVMiLCBrZXkpLmVuY3J5cHRCYXNlNjQoaW5mbykKICAgICAgICAgICAgQ2FjaGVNYW5hZ2VyLnB1dCgidXNlckluZm9fJHtnZXRLZXkoKX0iLCBlbmNvZGVTdHIpCiAgICAgICAgICAgIHRydWUKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgQXBwTG9nLnB1dCgi5L+d5a2Y55m76ZmG5L+h5oGv5Ye66ZSZIiwgZSkKICAgICAgICAgICAgZmFsc2UKICAgICAgICB9CiAgICB9CgogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biByZW1vdmVMb2dpbkluZm8oKSB7CiAgICAgICAgQ2FjaGVNYW5hZ2VyLmRlbGV0ZSgidXNlckluZm9fJHtnZXRLZXkoKX0iKQogICAgfQoKICAgIC8qKgogICAgICog6K6+572u6Ieq5a6a5LmJ5Y+Y6YePCiAgICAgKiBAcGFyYW0gdmFyaWFibGUg5Y+Y6YeP5YaF5a65CiAgICAgKi8KICAgIGZ1biBzZXRWYXJpYWJsZSh2YXJpYWJsZTogU3RyaW5nPykgewogICAgICAgIGlmICh2YXJpYWJsZSAhPSBudWxsKSB7CiAgICAgICAgICAgIENhY2hlTWFuYWdlci5wdXQoInNvdXJjZVZhcmlhYmxlXyR7Z2V0S2V5KCl9IiwgdmFyaWFibGUpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQ2FjaGVNYW5hZ2VyLmRlbGV0ZSgic291cmNlVmFyaWFibGVfJHtnZXRLZXkoKX0iKQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOiuvue9ruiHquWumuS5ieWPmOmHjwogICAgICog5pawLOe7n+S4gOS4unB1dOWQjeensOWtmOWPmOmHjwogICAgICovCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIHB1dFZhcmlhYmxlKHZhcmlhYmxlOiBTdHJpbmc/KSB7CiAgICAgICAgaWYgKHZhcmlhYmxlICE9IG51bGwpIHsKICAgICAgICAgICAgQ2FjaGVNYW5hZ2VyLnB1dCgic291cmNlVmFyaWFibGVfJHtnZXRLZXkoKX0iLCB2YXJpYWJsZSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBDYWNoZU1hbmFnZXIuZGVsZXRlKCJzb3VyY2VWYXJpYWJsZV8ke2dldEtleSgpfSIpCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog6I635Y+W6Ieq5a6a5LmJ5Y+Y6YePCiAgICAgKi8KICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gZ2V0VmFyaWFibGUoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gQ2FjaGVNYW5hZ2VyLmdldCgic291cmNlVmFyaWFibGVfJHtnZXRLZXkoKX0iKSA/OiAiIgogICAgfQoKICAgIC8qKgogICAgICog5L+d5a2Y5pWw5o2uCiAgICAgKi8KICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gcHV0KGtleTogU3RyaW5nLCB2YWx1ZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICBDYWNoZU1hbmFnZXIucHV0KCJ2XyR7Z2V0S2V5KCl9XyR7a2V5fSIsIHZhbHVlKQogICAgICAgIHJldHVybiB2YWx1ZQogICAgfQoKICAgIC8qKgogICAgICog6I635Y+W5L+d5a2Y55qE5pWw5o2uCiAgICAgKi8KICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gZ2V0KGtleTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gQ2FjaGVNYW5hZ2VyLmdldCgidl8ke2dldEtleSgpfV8ke2tleX0iKSA/OiAiIgogICAgfQoKICAgIC8qKgogICAgICog5Yi35paw5Y+R546wCiAgICAgKi8KICAgIGZ1biByZWZyZXNoRXhwbG9yZSgpIHsKICAgICAgICBpZiAoaXNNYWluVGhyZWFkKSB7CiAgICAgICAgICAgIGVycm9yKCJyZWZyZXNoRXhwbG9yZSBtdXN0IGJlIGNhbGxlZCBvbiBhIGJhY2tncm91bmQgdGhyZWFkIikKICAgICAgICB9CiAgICAgICAgcnVuQmxvY2tpbmcgewogICAgICAgICAgICBpZiAodGhpc0BCYXNlU291cmNlIGlzIEJvb2tTb3VyY2UpIHsKICAgICAgICAgICAgICAgIHRoaXNAQmFzZVNvdXJjZS5jbGVhckV4cGxvcmVLaW5kc0NhY2hlKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOWIt+aWsEpTTGliCiAgICAgKi8KICAgIGZ1biByZWZyZXNoSlNMaWIoKSB7CiAgICAgICAgaWYgKGlzTWFpblRocmVhZCkgewogICAgICAgICAgICBlcnJvcigicmVmcmVzaEpTTGliIG11c3QgYmUgY2FsbGVkIG9uIGEgYmFja2dyb3VuZCB0aHJlYWQiKQogICAgICAgIH0KICAgICAgICBydW5CbG9ja2luZyB7CiAgICAgICAgICAgIHJlbW92ZShqc0xpYikKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDorr7nva7lubblj5HnjocKICAgICAqLwogICAgZnVuIHB1dENvbmN1cnJlbnQodmFsdWU6IFN0cmluZykgewogICAgICAgIHVwZGF0ZUNvbmN1cnJlbnRSYXRlKGdldEtleSgpLHZhbHVlKQogICAgfQoKICAgIC8qKgogICAgICog5omn6KGMSlMKICAgICAqLwogICAgQFRocm93cyhFeGNlcHRpb246OmNsYXNzKQogICAgZnVuIGV2YWxKUyhqc1N0cjogU3RyaW5nLCBiaW5kaW5nc0NvbmZpZzogU2NyaXB0QmluZGluZ3MuKCkgLT4gVW5pdCA9IHt9KTogQW55PyB7CiAgICAgICAgdmFsIGJpbmRpbmdzID0gYnVpbGRTY3JpcHRCaW5kaW5ncyB7IGJpbmRpbmdzIC0+CiAgICAgICAgICAgIGJpbmRpbmdzWyJqYXZhIl0gPSB0aGlzCiAgICAgICAgICAgIGJpbmRpbmdzWyJzb3VyY2UiXSA9IHRoaXMKICAgICAgICAgICAgYmluZGluZ3NbImJhc2VVcmwiXSA9IGdldEtleSgpCiAgICAgICAgICAgIGJpbmRpbmdzWyJjb29raWUiXSA9IENvb2tpZVN0b3JlCiAgICAgICAgICAgIGJpbmRpbmdzWyJjYWNoZSJdID0gQ2FjaGVNYW5hZ2VyCiAgICAgICAgICAgIGJpbmRpbmdzLmFwcGx5KGJpbmRpbmdzQ29uZmlnKQogICAgICAgIH0KICAgICAgICB2YWwgc2hhcmVkU2NvcGUgPSBnZXRTaGFyZVNjb3BlKCkKICAgICAgICB2YWwgc2NvcGUgPSBpZiAoc2hhcmVkU2NvcGUgPT0gbnVsbCkgewogICAgICAgICAgICBSaGlub1NjcmlwdEVuZ2luZS5nZXRSdW50aW1lU2NvcGUoYmluZGluZ3MpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgYmluZGluZ3MuYXBwbHkgewogICAgICAgICAgICAgICAgcHJvdG90eXBlID0gc2hhcmVkU2NvcGUKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gUmhpbm9TY3JpcHRFbmdpbmUuZXZhbChqc1N0ciwgc2NvcGUpCiAgICB9Cn0=
+package io.legado.app.data.entities
+
+import android.webkit.JavascriptInterface
+import cn.hutool.crypto.symmetric.AES
+import com.script.ScriptBindings
+import com.script.buildScriptBindings
+import com.script.rhino.RhinoScriptEngine
+import io.legado.app.constant.AppConst
+import io.legado.app.constant.AppLog
+import io.legado.app.data.entities.rule.RowUi
+import io.legado.app.help.CacheManager
+import io.legado.app.help.ConcurrentRateLimiter.Companion.updateConcurrentRate
+import io.legado.app.help.JsExtensions
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.crypto.SymmetricCryptoAndroid
+import io.legado.app.help.http.CookieStore
+import io.legado.app.help.source.clearExploreKindsCache
+import io.legado.app.help.source.getShareScope
+import io.legado.app.model.SharedJsScope.remove
+import io.legado.app.utils.GSON
+import io.legado.app.utils.GSONStrict
+import io.legado.app.utils.fromJsonArray
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.has
+import io.legado.app.utils.isMainThread
+import kotlinx.coroutines.runBlocking
+import org.intellij.lang.annotations.Language
+
+/**
+ * 可在js里调用,source.xxx()
+ */
+@Suppress("unused")
+interface BaseSource : JsExtensions {
+    /**
+     * 并发率
+     */
+    var concurrentRate: String?
+
+    /**
+     * 登录地址
+     */
+    var loginUrl: String?
+
+    /**
+     * 登录UI
+     */
+    var loginUi: String?
+
+    /**
+     * 请求头
+     */
+    var header: String?
+
+    /**
+     * 启用cookieJar
+     */
+    var enabledCookieJar: Boolean?
+
+    /**
+     * js库
+     */
+    var jsLib: String?
+
+    override fun getTag(): String
+
+    fun getKey(): String
+
+    override fun getSource(): BaseSource? {
+        return this
+    }
+
+    fun getLoginJs(): String? {
+        val loginJs = loginUrl
+        return when {
+            loginJs == null -> null
+            loginJs.startsWith("@js:") -> loginJs.substring(4)
+            loginJs.startsWith("<js>") -> loginJs.substring(4, loginJs.lastIndexOf("<"))
+            else -> loginJs
+        }
+    }
+
+    /**
+     * 调用login函数 实现登录请求
+     */
+    @JavascriptInterface
+    fun login() {
+        val loginJs = getLoginJs()
+        if (!loginJs.isNullOrBlank()) {
+            @Language("js")
+            val js = """$loginJs
+                if(typeof login=='function'){
+                    login.apply(this);
+                } else {
+                    throw('Function login not implements!!!')
+                }
+            """.trimIndent()
+            evalJS(js)
+        }
+    }
+
+    /**
+     * 解析header规则
+     */
+    fun getHeaderMap(hasLoginHeader: Boolean = false) = HashMap<String, String>().apply {
+        header?.let {
+            try {
+                val json = when {
+                    it.startsWith("@js:", true) -> evalJS(it.substring(4)).toString()
+                    it.startsWith("<js>", true) -> evalJS(
+                        it.substring(4, it.lastIndexOf("<"))
+                    ).toString()
+
+                    else -> it
+                }
+                GSONStrict.fromJsonObject<Map<String, String>>(json).getOrNull()?.let { map ->
+                    putAll(map)
+                } ?: GSON.fromJsonObject<Map<String, String>>(json).getOrNull()?.let { map ->
+                    log("请求头规则 JSON 格式不规范，请改为规范格式")
+                    putAll(map)
+                }
+            } catch (e: Exception) {
+                AppLog.put("执行请求头规则出错\n$e", e)
+            }
+        }
+        if (!has(AppConst.UA_NAME, true)) {
+            put(AppConst.UA_NAME, AppConfig.userAgent)
+        }
+        if (hasLoginHeader) {
+            getLoginHeaderMap()?.let {
+                putAll(it)
+            }
+        }
+    }
+
+    /**
+     * 获取用于登录的头部信息
+     */
+    @JavascriptInterface
+    fun getLoginHeader(): String? {
+        return CacheManager.get("loginHeader_${getKey()}")
+    }
+
+    fun getLoginHeaderMap(): Map<String, String>? {
+        val cache = getLoginHeader() ?: return null
+        return GSON.fromJsonObject<Map<String, String>>(cache).getOrNull()
+    }
+
+    /**
+     * 保存登录头部信息,map格式,访问时自动添加
+     */
+    fun putLoginHeader(header: String) {
+        val headerMap = GSON.fromJsonObject<Map<String, String>>(header).getOrNull()
+        val cookie = headerMap?.get("Cookie") ?: headerMap?.get("cookie")
+        cookie?.let {
+            CookieStore.replaceCookie(getKey(), it)
+        }
+        CacheManager.put("loginHeader_${getKey()}", header)
+    }
+
+    fun removeLoginHeader() {
+        CacheManager.delete("loginHeader_${getKey()}")
+        CookieStore.removeCookie(getKey())
+    }
+
+    /**
+     * 获取用户信息,可以用来登录
+     * 用户信息采用aes加密存储
+     */
+    @JavascriptInterface
+    fun getLoginInfo(): String? {
+        try {
+            val key = AppConst.androidId.encodeToByteArray(0, 16)
+            val cache = CacheManager.get("userInfo_${getKey()}") ?: return null
+            return AES(key).decryptStr(cache)
+        } catch (e: Exception) {
+            AppLog.put("获取登陆信息出错", e)
+            return null
+        }
+    }
+
+    private fun configureScriptBindings(): ScriptBindings.() -> Unit = {
+        put("result", mutableMapOf<String, String>())
+        put("book", null)
+        put("chapter", null)
+    }
+
+    fun getLoginInfoMap(): MutableMap<String, String> {
+        val json = getLoginInfo() ?: if (loginUi.isNullOrBlank()) {
+            return mutableMapOf()
+        } else {
+            val loginUiJson = loginUi?.let {
+                when {
+                    it.startsWith("@js:") -> evalJS(
+                        "${getLoginJs() ?: ""}\n${it.substring(4)}",
+                        configureScriptBindings()
+                    ).toString()
+
+                    it.startsWith("<js>") -> evalJS(
+                        "${getLoginJs() ?: ""}\n${it.substring(4, it.lastIndexOf("<"))}",
+                        configureScriptBindings()
+                    ).toString()
+
+                    else -> it
+                }
+            }
+            val longinInfo = GSON.fromJsonArray<RowUi>(loginUiJson).getOrNull()
+                ?.filter { it.type != "button" }
+                ?.associate { it.name to (it.default ?: "") }
+                ?.takeIf { it.isNotEmpty() }?.also {
+                    putLoginInfo(GSON.toJson(it))
+                }
+            return longinInfo?.toMutableMap() ?: mutableMapOf()
+        }
+        return GSON.fromJsonObject<MutableMap<String, String>>(json).getOrNull() ?: mutableMapOf()
+    }
+
+    /**
+     * 保存用户信息,aes加密
+     */
+    @JavascriptInterface
+    fun putLoginInfo(info: String): Boolean {
+        return try {
+            val key = (AppConst.androidId).encodeToByteArray(0, 16)
+            val encodeStr = SymmetricCryptoAndroid("AES", key).encryptBase64(info)
+            CacheManager.put("userInfo_${getKey()}", encodeStr)
+            true
+        } catch (e: Exception) {
+            AppLog.put("保存登陆信息出错", e)
+            false
+        }
+    }
+
+    @JavascriptInterface
+    fun removeLoginInfo() {
+        CacheManager.delete("userInfo_${getKey()}")
+    }
+
+    /**
+     * 设置自定义变量
+     * @param variable 变量内容
+     */
+    fun setVariable(variable: String?) {
+        if (variable != null) {
+            CacheManager.put("sourceVariable_${getKey()}", variable)
+        } else {
+            CacheManager.delete("sourceVariable_${getKey()}")
+        }
+    }
+
+    /**
+     * 设置自定义变量
+     * 新,统一为put名称存变量
+     */
+    @JavascriptInterface
+    fun putVariable(variable: String?) {
+        if (variable != null) {
+            CacheManager.put("sourceVariable_${getKey()}", variable)
+        } else {
+            CacheManager.delete("sourceVariable_${getKey()}")
+        }
+    }
+
+    /**
+     * 获取自定义变量
+     */
+    @JavascriptInterface
+    fun getVariable(): String {
+        return CacheManager.get("sourceVariable_${getKey()}") ?: ""
+    }
+
+    /**
+     * 保存数据
+     */
+    @JavascriptInterface
+    fun put(key: String, value: String): String {
+        CacheManager.put("v_${getKey()}_${key}", value)
+        return value
+    }
+
+    /**
+     * 获取保存的数据
+     */
+    @JavascriptInterface
+    fun get(key: String): String {
+        return CacheManager.get("v_${getKey()}_${key}") ?: ""
+    }
+
+    /**
+     * 刷新发现
+     */
+    fun refreshExplore() {
+        if (isMainThread) {
+            error("refreshExplore must be called on a background thread")
+        }
+        runBlocking {
+            if (this@BaseSource is BookSource) {
+                this@BaseSource.clearExploreKindsCache()
+            }
+        }
+    }
+
+    /**
+     * 刷新JSLib
+     */
+    fun refreshJSLib() {
+        if (isMainThread) {
+            error("refreshJSLib must be called on a background thread")
+        }
+        runBlocking {
+            remove(jsLib)
+        }
+    }
+
+    /**
+     * 设置并发率
+     */
+    fun putConcurrent(value: String) {
+        updateConcurrentRate(getKey(),value)
+    }
+
+    /**
+     * 执行JS
+     */
+    @Throws(Exception::class)
+    fun evalJS(jsStr: String, bindingsConfig: ScriptBindings.() -> Unit = {}): Any? {
+        val bindings = buildScriptBindings { bindings ->
+            bindings["java"] = this
+            bindings["source"] = this
+            bindings["baseUrl"] = getKey()
+            bindings["cookie"] = CookieStore
+            bindings["cache"] = CacheManager
+            bindings.apply(bindingsConfig)
+        }
+        val sharedScope = getShareScope()
+        val scope = if (sharedScope == null) {
+            RhinoScriptEngine.getRuntimeScope(bindings)
+        } else {
+            bindings.apply {
+                prototype = sharedScope
+            }
+        }
+        return RhinoScriptEngine.eval(jsStr, scope)
+    }
+}

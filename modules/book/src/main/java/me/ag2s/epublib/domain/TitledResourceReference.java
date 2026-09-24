@@ -1,1 +1,91 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlOwoKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5Db25zdGFudHM7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC5TdHJpbmdVdGlsOwoKcHVibGljIGNsYXNzIFRpdGxlZFJlc291cmNlUmVmZXJlbmNlIGV4dGVuZHMgUmVzb3VyY2VSZWZlcmVuY2UKICAgICAgICBpbXBsZW1lbnRzIFNlcmlhbGl6YWJsZSB7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBzZXJpYWxWZXJzaW9uVUlEID0gMzkxODE1NTAyMDA5NTE5MDA4MEw7CiAgICBwcml2YXRlIFN0cmluZyBmcmFnbWVudElkOwogICAgcHJpdmF0ZSBTdHJpbmcgdGl0bGU7CgogICAgLyoqCiAgICAgKiDov5nkvJrkvb90aXRsZeS4um51bGwKICAgICAqCiAgICAgKiBAcGFyYW0gcmVzb3VyY2UgcmVzb3VyY2UKICAgICAqLwogICAgQERlcHJlY2F0ZWQKICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJ1bnVzZWQiKQogICAgcHVibGljIFRpdGxlZFJlc291cmNlUmVmZXJlbmNlKFJlc291cmNlIHJlc291cmNlKSB7CiAgICAgICAgdGhpcyhyZXNvdXJjZSwgbnVsbCk7CiAgICB9CgogICAgcHVibGljIFRpdGxlZFJlc291cmNlUmVmZXJlbmNlKFJlc291cmNlIHJlc291cmNlLCBTdHJpbmcgdGl0bGUpIHsKICAgICAgICB0aGlzKHJlc291cmNlLCB0aXRsZSwgbnVsbCk7CiAgICB9CgogICAgcHVibGljIFRpdGxlZFJlc291cmNlUmVmZXJlbmNlKFJlc291cmNlIHJlc291cmNlLCBTdHJpbmcgdGl0bGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU3RyaW5nIGZyYWdtZW50SWQpIHsKICAgICAgICBzdXBlcihyZXNvdXJjZSk7CiAgICAgICAgdGhpcy50aXRsZSA9IHRpdGxlOwogICAgICAgIHRoaXMuZnJhZ21lbnRJZCA9IGZyYWdtZW50SWQ7CiAgICB9CgogICAgcHVibGljIFN0cmluZyBnZXRGcmFnbWVudElkKCkgewogICAgICAgIHJldHVybiBmcmFnbWVudElkOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldEZyYWdtZW50SWQoU3RyaW5nIGZyYWdtZW50SWQpIHsKICAgICAgICB0aGlzLmZyYWdtZW50SWQgPSBmcmFnbWVudElkOwogICAgfQoKICAgIHB1YmxpYyBTdHJpbmcgZ2V0VGl0bGUoKSB7CiAgICAgICAgcmV0dXJuIHRpdGxlOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldFRpdGxlKFN0cmluZyB0aXRsZSkgewogICAgICAgIHRoaXMudGl0bGUgPSB0aXRsZTsKICAgIH0KCgogICAgLyoqCiAgICAgKiBJZiB0aGUgZnJhZ21lbnRJZCBpcyBibGFuayBpdCByZXR1cm5zIHRoZSByZXNvdXJjZSBocmVmLCBvdGhlcndpc2UKICAgICAqIGl0IHJldHVybnMgdGhlIHJlc291cmNlIGhyZWYgKyAnIycgKyB0aGUgZnJhZ21lbnRJZC4KICAgICAqCiAgICAgKiBAcmV0dXJuIElmIHRoZSBmcmFnbWVudElkIGlzIGJsYW5rIGl0IHJldHVybnMgdGhlIHJlc291cmNlIGhyZWYsCiAgICAgKiBvdGhlcndpc2UgaXQgcmV0dXJucyB0aGUgcmVzb3VyY2UgaHJlZiArICcjJyArIHRoZSBmcmFnbWVudElkLgogICAgICovCiAgICBwdWJsaWMgU3RyaW5nIGdldENvbXBsZXRlSHJlZigpIHsKICAgICAgICBpZiAoU3RyaW5nVXRpbC5pc0JsYW5rKGZyYWdtZW50SWQpKSB7CiAgICAgICAgICAgIHJldHVybiByZXNvdXJjZS5nZXRIcmVmKCk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuIHJlc291cmNlLmdldEhyZWYoKSArIENvbnN0YW50cy5GUkFHTUVOVF9TRVBBUkFUT1JfQ0hBUgogICAgICAgICAgICAgICAgICAgICsgZnJhZ21lbnRJZDsKICAgICAgICB9CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgUmVzb3VyY2UgZ2V0UmVzb3VyY2UoKSB7CiAgICAgICAgLy9yZXNvdXJjZeS4um51bGzml7bkuI3orr7nva7moIfpopgKICAgICAgICBpZiAodGhpcy5yZXNvdXJjZSAhPSBudWxsICYmIHRoaXMudGl0bGUgIT0gbnVsbCkgewogICAgICAgICAgICByZXNvdXJjZS5zZXRUaXRsZSh0aXRsZSk7CiAgICAgICAgfQoKICAgICAgICByZXR1cm4gcmVzb3VyY2U7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0UmVzb3VyY2UoUmVzb3VyY2UgcmVzb3VyY2UsIFN0cmluZyBmcmFnbWVudElkKSB7CiAgICAgICAgc3VwZXIuc2V0UmVzb3VyY2UocmVzb3VyY2UpOwogICAgICAgIHRoaXMuZnJhZ21lbnRJZCA9IGZyYWdtZW50SWQ7CiAgICB9CgogICAgLyoqCiAgICAgKiBTZXRzIHRoZSByZXNvdXJjZSB0byB0aGUgZ2l2ZW4gcmVzb3VyY2UgYW5kIHNldHMgdGhlIGZyYWdtZW50SWQgdG8gbnVsbC4KICAgICAqLwogICAgcHVibGljIHZvaWQgc2V0UmVzb3VyY2UoUmVzb3VyY2UgcmVzb3VyY2UpIHsKICAgICAgICBzZXRSZXNvdXJjZShyZXNvdXJjZSwgbnVsbCk7CiAgICB9Cn0K
+package me.ag2s.epublib.domain;
+
+import java.io.Serializable;
+
+import me.ag2s.epublib.Constants;
+import me.ag2s.epublib.util.StringUtil;
+
+public class TitledResourceReference extends ResourceReference
+        implements Serializable {
+
+    private static final long serialVersionUID = 3918155020095190080L;
+    private String fragmentId;
+    private String title;
+
+    /**
+     * 这会使title为null
+     *
+     * @param resource resource
+     */
+    @Deprecated
+    @SuppressWarnings("unused")
+    public TitledResourceReference(Resource resource) {
+        this(resource, null);
+    }
+
+    public TitledResourceReference(Resource resource, String title) {
+        this(resource, title, null);
+    }
+
+    public TitledResourceReference(Resource resource, String title,
+                                   String fragmentId) {
+        super(resource);
+        this.title = title;
+        this.fragmentId = fragmentId;
+    }
+
+    public String getFragmentId() {
+        return fragmentId;
+    }
+
+    public void setFragmentId(String fragmentId) {
+        this.fragmentId = fragmentId;
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
+    }
+
+
+    /**
+     * If the fragmentId is blank it returns the resource href, otherwise
+     * it returns the resource href + '#' + the fragmentId.
+     *
+     * @return If the fragmentId is blank it returns the resource href,
+     * otherwise it returns the resource href + '#' + the fragmentId.
+     */
+    public String getCompleteHref() {
+        if (StringUtil.isBlank(fragmentId)) {
+            return resource.getHref();
+        } else {
+            return resource.getHref() + Constants.FRAGMENT_SEPARATOR_CHAR
+                    + fragmentId;
+        }
+    }
+
+    @Override
+    public Resource getResource() {
+        //resource为null时不设置标题
+        if (this.resource != null && this.title != null) {
+            resource.setTitle(title);
+        }
+
+        return resource;
+    }
+
+    public void setResource(Resource resource, String fragmentId) {
+        super.setResource(resource);
+        this.fragmentId = fragmentId;
+    }
+
+    /**
+     * Sets the resource to the given resource and sets the fragmentId to null.
+     */
+    public void setResource(Resource resource) {
+        setResource(resource, null);
+    }
+}

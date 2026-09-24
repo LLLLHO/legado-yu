@@ -1,1 +1,7 @@
-QGNoYXJzZXQgIlVURi04IjsKQGZvbnQtZmFjZSB7CiAgZm9udC1mYW1pbHk6ICdGWlpDWVNLJzsKICBzcmM6IGxvY2FsKCfimLonKSwgdXJsKCcuL3BvcGZvbnQudHRmJyk7CiAgZm9udC1zdHlsZTogbm9ybWFsOwogIGZvbnQtd2VpZ2h0OiBub3JtYWw7Cn0K
+@charset "UTF-8";
+@font-face {
+  font-family: 'FZZCYSK';
+  src: local('☺'), url('./popfont.ttf');
+  font-style: normal;
+  font-weight: normal;
+}

@@ -1,1 +1,64 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRocm93cwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuUnVsZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IG9yZy5qdW5pdC5ydWxlcy5UZW1wb3JhcnlGb2xkZXIKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgoKY2xhc3MgUmVhZGVyVGVtcGxhdGVSZWZlcmVuY2VGaWxlc1Rlc3QgewogICAgQGdldDpSdWxlIHZhbCB0ZW1wb3JhcnlGb2xkZXIgPSBUZW1wb3JhcnlGb2xkZXIoKQoKICAgIEBUZXN0CiAgICBmdW4gYWxsUHJvZmlsZUZpbGVzQXJlQ29tbWl0dGVkQmVmb3JlVGhlVGVtcGxhdGVDYW5CZURlbGV0ZWQoKSB7CiAgICAgICAgdmFsIG9uZSA9IEZpbGUodGVtcG9yYXJ5Rm9sZGVyLnJvb3QsICJvbmUuanNvbiIpLmFwcGx5IHsgd3JpdGVUZXh0KCJvbGQgb25lIikgfQogICAgICAgIHZhbCB0d28gPSBGaWxlKHRlbXBvcmFyeUZvbGRlci5yb290LCAidHdvLmpzb24iKS5hcHBseSB7IHdyaXRlVGV4dCgib2xkIHR3byIpIH0KICAgICAgICB2YWwgcmVzdWx0ID0gUmVhZGVyVGVtcGxhdGVSZWZlcmVuY2VGaWxlcy53aXRob3V0UmVmZXJlbmNlcyhsaW5rZWRNYXBPZihvbmUgdG8gIm5ldyBvbmUiLCB0d28gdG8gIm5ldyB0d28iKSkgewogICAgICAgICAgICBhc3NlcnRFcXVhbHMoIm5ldyBvbmUiLCBvbmUucmVhZFRleHQoKSkKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKCJuZXcgdHdvIiwgdHdvLnJlYWRUZXh0KCkpCiAgICAgICAgICAgICJkZWxldGVkIgogICAgICAgIH0KICAgICAgICBhc3NlcnRFcXVhbHMoImRlbGV0ZWQiLCByZXN1bHQpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBmYWlsaW5nVGVtcGxhdGVDb21taXRSZXN0b3Jlc09yaWdpbmFsUHJvZmlsZUJ5dGVzQW5kQWJzZW50RmlsZXMoKSB7CiAgICAgICAgdmFsIG9uZSA9IEZpbGUodGVtcG9yYXJ5Rm9sZGVyLnJvb3QsICJvbmUuanNvbiIpLmFwcGx5IHsgd3JpdGVUZXh0KCJvcmlnaW5hbFxyXG4gICIpIH0KICAgICAgICB2YWwgdHdvID0gRmlsZSh0ZW1wb3JhcnlGb2xkZXIucm9vdCwgInR3by5qc29uIikKICAgICAgICBhc3NlcnRUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgUmVhZGVyVGVtcGxhdGVSZWZlcmVuY2VGaWxlcy53aXRob3V0UmVmZXJlbmNlcyhsaW5rZWRNYXBPZihvbmUgdG8gIm5ldyBvbmUiLCB0d28gdG8gIm5ldyB0d28iKSkgewogICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oImxpYnJhcnkgY29tbWl0IGZhaWxlZCIpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJvcmlnaW5hbFxyXG4gICIsIG9uZS5yZWFkVGV4dCgpKQogICAgICAgIGFzc2VydEZhbHNlKHR3by5leGlzdHMoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGZhaWxpbmdTZWNvbmRQcm9maWxlV3JpdGVSb2xsc0JhY2tUaGVGaXJzdEFuZE5ldmVyRGVsZXRlc1RoZVRlbXBsYXRlKCkgewogICAgICAgIHZhbCBvbmUgPSBGaWxlKHRlbXBvcmFyeUZvbGRlci5yb290LCAib25lLmpzb24iKS5hcHBseSB7IHdyaXRlVGV4dCgib2xkIG9uZSIpIH0KICAgICAgICB2YWwgdHdvID0gRmlsZSh0ZW1wb3JhcnlGb2xkZXIucm9vdCwgInR3by5qc29uIikuYXBwbHkgeyB3cml0ZVRleHQoIm9sZCB0d28iKSB9CiAgICAgICAgdmFsIGJsb2NrZWRTdGFnaW5nID0gRmlsZSh0ZW1wb3JhcnlGb2xkZXIucm9vdCwgIi50d28uanNvbi5zdGFnaW5nIikuYXBwbHkgeyBta2RpcigpIH0KICAgICAgICBGaWxlKGJsb2NrZWRTdGFnaW5nLCAiYmxvY2tlciIpLndyaXRlVGV4dCgiY2Fubm90IHJlbW92ZSB0aGlzIGRpcmVjdG9yeSBhcyBhIGZpbGUiKQogICAgICAgIHZhciBkZWxldGVkID0gZmFsc2UKICAgICAgICBhc3NlcnRUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgUmVhZGVyVGVtcGxhdGVSZWZlcmVuY2VGaWxlcy53aXRob3V0UmVmZXJlbmNlcyhsaW5rZWRNYXBPZihvbmUgdG8gIm5ldyBvbmUiLCB0d28gdG8gIm5ldyB0d28iKSkgewogICAgICAgICAgICAgICAgZGVsZXRlZCA9IHRydWUKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBhc3NlcnRGYWxzZShkZWxldGVkKQogICAgICAgIGFzc2VydEVxdWFscygib2xkIG9uZSIsIG9uZS5yZWFkVGV4dCgpKQogICAgICAgIGFzc2VydEVxdWFscygib2xkIHR3byIsIHR3by5yZWFkVGV4dCgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gbm9NYXRjaGluZ1Byb2ZpbGVzU3RpbGxDb21taXRzVGhlTGlicmFyeSgpIHsKICAgICAgICB2YXIgY29tbWl0dGVkID0gZmFsc2UKICAgICAgICBSZWFkZXJUZW1wbGF0ZVJlZmVyZW5jZUZpbGVzLndpdGhvdXRSZWZlcmVuY2VzKGVtcHR5TWFwKCkpIHsgY29tbWl0dGVkID0gdHJ1ZSB9CiAgICAgICAgYXNzZXJ0VHJ1ZShjb21taXR0ZWQpCiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.template
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertThrows
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.io.File
+import java.io.IOException
+
+class ReaderTemplateReferenceFilesTest {
+    @get:Rule val temporaryFolder = TemporaryFolder()
+
+    @Test
+    fun allProfileFilesAreCommittedBeforeTheTemplateCanBeDeleted() {
+        val one = File(temporaryFolder.root, "one.json").apply { writeText("old one") }
+        val two = File(temporaryFolder.root, "two.json").apply { writeText("old two") }
+        val result = ReaderTemplateReferenceFiles.withoutReferences(linkedMapOf(one to "new one", two to "new two")) {
+            assertEquals("new one", one.readText())
+            assertEquals("new two", two.readText())
+            "deleted"
+        }
+        assertEquals("deleted", result)
+    }
+
+    @Test
+    fun failingTemplateCommitRestoresOriginalProfileBytesAndAbsentFiles() {
+        val one = File(temporaryFolder.root, "one.json").apply { writeText("original\r\n  ") }
+        val two = File(temporaryFolder.root, "two.json")
+        assertThrows(IOException::class.java) {
+            ReaderTemplateReferenceFiles.withoutReferences(linkedMapOf(one to "new one", two to "new two")) {
+                throw IOException("library commit failed")
+            }
+        }
+        assertEquals("original\r\n  ", one.readText())
+        assertFalse(two.exists())
+    }
+
+    @Test
+    fun failingSecondProfileWriteRollsBackTheFirstAndNeverDeletesTheTemplate() {
+        val one = File(temporaryFolder.root, "one.json").apply { writeText("old one") }
+        val two = File(temporaryFolder.root, "two.json").apply { writeText("old two") }
+        val blockedStaging = File(temporaryFolder.root, ".two.json.staging").apply { mkdir() }
+        File(blockedStaging, "blocker").writeText("cannot remove this directory as a file")
+        var deleted = false
+        assertThrows(IOException::class.java) {
+            ReaderTemplateReferenceFiles.withoutReferences(linkedMapOf(one to "new one", two to "new two")) {
+                deleted = true
+            }
+        }
+        assertFalse(deleted)
+        assertEquals("old one", one.readText())
+        assertEquals("old two", two.readText())
+    }
+
+    @Test
+    fun noMatchingProfilesStillCommitsTheLibrary() {
+        var committed = false
+        ReaderTemplateReferenceFiles.withoutReferences(emptyMap()) { committed = true }
+        assertTrue(committed)
+    }
+}

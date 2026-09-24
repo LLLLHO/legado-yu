@@ -1,1 +1,352 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmltYWdlCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuZG5zLkRuc1Njb3BlCmltcG9ydCBhbmRyb2lkLmFwcC5BY3Rpdml0eQppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwRmFjdG9yeQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuSW1hZ2VEZWNvZGVyCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLk1hdHJpeAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0RgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5CaXRtYXBEcmF3YWJsZQppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC53aWRnZXQuSW1hZ2VWaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5GcmFtZUxheW91dAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkFjdGl2aXR5SW1hZ2VDcm9wQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuYWRkSGVhZGVycwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAubmV3Q2FsbFJlc3BvbnNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5pbWFnZUh0dHBDbGllbnQgYXMgb2tIdHRwQ2xpZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVVcmwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuSW1hZ2VQcm9jZXNzVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHJpbnRPbkRlYnVnCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNldExpZ2h0U3RhdHVzQmFyCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNldE5hdmlnYXRpb25CYXJDb2xvckF1dG8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9JbnQKCmNsYXNzIEltYWdlQ3JvcEFjdGl2aXR5IDogQmFzZUFjdGl2aXR5PEFjdGl2aXR5SW1hZ2VDcm9wQmluZGluZz4oCiAgICB0cmFuc3BhcmVudCA9IHRydWUsCiAgICBpbWFnZUJnID0gZmFsc2UKKSB7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIEVYVFJBX1VSSSA9ICJ1cmkiCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX0FTUEVDVF9XSURUSCA9ICJhc3BlY3RXaWR0aCIKICAgICAgICBjb25zdCB2YWwgRVhUUkFfQVNQRUNUX0hFSUdIVCA9ICJhc3BlY3RIZWlnaHQiCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX0RJUl9OQU1FID0gImRpck5hbWUiCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX1BSRUZJWCA9ICJwcmVmaXgiCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX1RBUkdFVF9XSURUSCA9ICJ0YXJnZXRXaWR0aCIKICAgICAgICBjb25zdCB2YWwgRVhUUkFfT1VUUFVUX1BBVEggPSAib3V0cHV0UGF0aCIKICAgICAgICBjb25zdCB2YWwgRVhUUkFfVklFV1BPUlRfT05MWSA9ICJ2aWV3cG9ydE9ubHkiCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX1JFU1VMVF9QQVRIID0gInJlc3VsdFBhdGgiCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX1JFU1VMVF9DUk9QX0xFRlQgPSAicmVzdWx0Q3JvcExlZnQiCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX1JFU1VMVF9DUk9QX1RPUCA9ICJyZXN1bHRDcm9wVG9wIgogICAgICAgIGNvbnN0IHZhbCBFWFRSQV9SRVNVTFRfQ1JPUF9SSUdIVCA9ICJyZXN1bHRDcm9wUmlnaHQiCiAgICAgICAgY29uc3QgdmFsIEVYVFJBX1JFU1VMVF9DUk9QX0JPVFRPTSA9ICJyZXN1bHRDcm9wQm90dG9tIgogICAgfQoKICAgIG92ZXJyaWRlIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKEFjdGl2aXR5SW1hZ2VDcm9wQmluZGluZzo6aW5mbGF0ZSkKCiAgICBwcml2YXRlIHZhciBzb3VyY2VCaXRtYXA6IEJpdG1hcD8gPSBudWxsCiAgICBwcml2YXRlIHZhciBhc3BlY3RXaWR0aCA9IDEKICAgIHByaXZhdGUgdmFyIGFzcGVjdEhlaWdodCA9IDEKICAgIHByaXZhdGUgdmFyIGRpck5hbWUgPSAiaW1hZ2VzIgogICAgcHJpdmF0ZSB2YXIgcHJlZml4ID0gImNyb3AiCiAgICBwcml2YXRlIHZhciB0YXJnZXRXaWR0aCA9IDE2MDAKICAgIHByaXZhdGUgdmFyIG91dHB1dFBhdGg6IFN0cmluZz8gPSBudWxsCiAgICBwcml2YXRlIHZhciB2aWV3cG9ydE9ubHkgPSBmYWxzZQoKICAgIG92ZXJyaWRlIGZ1biBzZXR1cFN5c3RlbUJhcigpIHsKICAgICAgICBzdXBlci5zZXR1cFN5c3RlbUJhcigpCiAgICAgICAgc2V0TGlnaHRTdGF0dXNCYXIoZmFsc2UpCiAgICAgICAgc2V0TmF2aWdhdGlvbkJhckNvbG9yQXV0byhDb2xvci5CTEFDSykKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25BY3Rpdml0eUNyZWF0ZWQoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgYXNwZWN0V2lkdGggPSBpbnRlbnQuZ2V0SW50RXh0cmEoRVhUUkFfQVNQRUNUX1dJRFRILCAxKS5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgYXNwZWN0SGVpZ2h0ID0gaW50ZW50LmdldEludEV4dHJhKEVYVFJBX0FTUEVDVF9IRUlHSFQsIDEpLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICBkaXJOYW1lID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKEVYVFJBX0RJUl9OQU1FKS5vckVtcHR5KCkuaWZCbGFuayB7ICJpbWFnZXMiIH0KICAgICAgICBwcmVmaXggPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoRVhUUkFfUFJFRklYKS5vckVtcHR5KCkuaWZCbGFuayB7ICJjcm9wIiB9CiAgICAgICAgdGFyZ2V0V2lkdGggPSBpbnRlbnQuZ2V0SW50RXh0cmEoRVhUUkFfVEFSR0VUX1dJRFRILCAxNjAwKS5jb2VyY2VBdExlYXN0KDEyOCkKICAgICAgICBvdXRwdXRQYXRoID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKEVYVFJBX09VVFBVVF9QQVRIKQogICAgICAgIHZpZXdwb3J0T25seSA9IGludGVudC5nZXRCb29sZWFuRXh0cmEoRVhUUkFfVklFV1BPUlRfT05MWSwgZmFsc2UpCiAgICAgICAgYmluZGluZy5jcm9wT3ZlcmxheS5zZXRBc3BlY3QoYXNwZWN0V2lkdGgsIGFzcGVjdEhlaWdodCkKICAgICAgICBiaW5kaW5nLnBob3RvVmlldy5zZXRTY2FsZVR5cGUoSW1hZ2VWaWV3LlNjYWxlVHlwZS5DRU5URVJfSU5TSURFKQogICAgICAgIGJpbmRpbmcucGhvdG9WaWV3LnNldE1heFNjYWxlKDZmKQogICAgICAgIGJpbmRpbmcuYnRuQ2FuY2VsLnNldE9uQ2xpY2tMaXN0ZW5lciB7IGZpbmlzaCgpIH0KICAgICAgICBiaW5kaW5nLmJ0bkNvbmZpcm0uc2V0T25DbGlja0xpc3RlbmVyIHsgc2F2ZUNyb3AoKSB9CiAgICAgICAgYmluZGluZy5jcm9wT3ZlcmxheS5wb3N0IHsKICAgICAgICAgICAgdXBkYXRlUGhvdG9WaWV3cG9ydCgpCiAgICAgICAgfQogICAgICAgIGxvYWRJbWFnZSgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRGVzdHJveSgpIHsKICAgICAgICBzb3VyY2VCaXRtYXA/LnJlY3ljbGUoKQogICAgICAgIHNvdXJjZUJpdG1hcCA9IG51bGwKICAgICAgICBzdXBlci5vbkRlc3Ryb3koKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxvYWRJbWFnZSgpIHsKICAgICAgICB2YWwgdXJpID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKEVYVFJBX1VSSSk/LmxldCB7IFVyaS5wYXJzZShpdCkgfQogICAgICAgIGlmICh1cmkgPT0gbnVsbCkgewogICAgICAgICAgICB0b2FzdE9uVWkoZ2V0U3RyaW5nKFIuc3RyaW5nLmltYWdlX2Nyb3BfZmFpbGVkLCBnZXRTdHJpbmcoUi5zdHJpbmcuZXJyb3JfaW1hZ2VfdXJsX2VtcHR5KSkpCiAgICAgICAgICAgIGZpbmlzaCgpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICB2YWwgYml0bWFwID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICAgICAgZGVjb2RlQml0bWFwRnJvbVN0YWJsZUZpbGUodXJpKQogICAgICAgICAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICAgICAgICAgIGl0LnByaW50T25EZWJ1ZygpCiAgICAgICAgICAgICAgICB9LmdldE9yTnVsbCgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGJpdG1hcCA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICB0b2FzdE9uVWkoZ2V0U3RyaW5nKFIuc3RyaW5nLmltYWdlX2Nyb3BfZmFpbGVkLCBnZXRTdHJpbmcoUi5zdHJpbmcuZXJyb3JfZGVjb2RlX2JpdG1hcCkpKQogICAgICAgICAgICAgICAgZmluaXNoKCkKICAgICAgICAgICAgICAgIHJldHVybkBsYXVuY2gKICAgICAgICAgICAgfQogICAgICAgICAgICBzb3VyY2VCaXRtYXAgPSBiaXRtYXAKICAgICAgICAgICAgYmluZGluZy5waG90b1ZpZXcuc2V0SW1hZ2VCaXRtYXAoYml0bWFwKQogICAgICAgICAgICBiaW5kaW5nLnBob3RvVmlldy5wb3N0IHsKICAgICAgICAgICAgICAgIHVwZGF0ZVBob3RvVmlld3BvcnQoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gZGVjb2RlQml0bWFwRnJvbVN0YWJsZUZpbGUodXJpOiBVcmkpOiBCaXRtYXA/IHsKICAgICAgICB2YWwgdGVtcERpciA9IEZpbGUoY2FjaGVEaXIsICJpbWFnZV9jcm9wX3NvdXJjZSIpLmFwcGx5IHsgbWtkaXJzKCkgfQogICAgICAgIHZhbCB0ZW1wRmlsZSA9IEZpbGUuY3JlYXRlVGVtcEZpbGUoInNvdXJjZV8iLCAiLmltZyIsIHRlbXBEaXIpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgY29weUltYWdlU291cmNlVG9GaWxlKHVyaSwgdGVtcEZpbGUpCiAgICAgICAgICAgIGlmICghdGVtcEZpbGUuZXhpc3RzKCkgfHwgdGVtcEZpbGUubGVuZ3RoKCkgPD0gMEwpIHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCBtZXRyaWNzID0gcmVzb3VyY2VzLmRpc3BsYXlNZXRyaWNzCiAgICAgICAgICAgIHZhbCBleHBlY3RIZWlnaHQgPSAodGFyZ2V0V2lkdGggKiBhc3BlY3RIZWlnaHQudG9GbG9hdCgpIC8gYXNwZWN0V2lkdGgpCiAgICAgICAgICAgICAgICAucm91bmRUb0ludCgpCiAgICAgICAgICAgICAgICAuY29lcmNlQXRMZWFzdCgxMjgpCiAgICAgICAgICAgIHZhbCBkZWNvZGVXaWR0aCA9IG1heE9mKG1ldHJpY3Mud2lkdGhQaXhlbHMsIHRhcmdldFdpZHRoKS5jb2VyY2VBdExlYXN0KDEyOCkKICAgICAgICAgICAgdmFsIGRlY29kZUhlaWdodCA9IG1heE9mKG1ldHJpY3MuaGVpZ2h0UGl4ZWxzLCBleHBlY3RIZWlnaHQpLmNvZXJjZUF0TGVhc3QoMTI4KQogICAgICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuUCkgewogICAgICAgICAgICAgICAgZGVjb2RlQml0bWFwV2l0aEltYWdlRGVjb2Rlcih0ZW1wRmlsZSwgZGVjb2RlV2lkdGgsIGRlY29kZUhlaWdodCwgdXJpKT8ubGV0IHsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gaXQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgb3B0aW9ucyA9IGRlY29kZUJvdW5kcyh0ZW1wRmlsZSkKICAgICAgICAgICAgaWYgKG9wdGlvbnMub3V0V2lkdGggPD0gMCB8fCBvcHRpb25zLm91dEhlaWdodCA8PSAwKSByZXR1cm4gbnVsbAogICAgICAgICAgICB2YWwgc2FtcGxlU2l6ZSA9IEltYWdlUHJvY2Vzc1V0aWxzLmNhbGN1bGF0ZVNhbXBsZVNpemUoCiAgICAgICAgICAgICAgICBvcHRpb25zLm91dFdpZHRoLAogICAgICAgICAgICAgICAgb3B0aW9ucy5vdXRIZWlnaHQsCiAgICAgICAgICAgICAgICBkZWNvZGVXaWR0aCwKICAgICAgICAgICAgICAgIGRlY29kZUhlaWdodAogICAgICAgICAgICApCiAgICAgICAgICAgIHJldHVybiBkZWNvZGVCaXRtYXBXaXRoQml0bWFwRmFjdG9yeSh0ZW1wRmlsZSwgc2FtcGxlU2l6ZSkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICB0ZW1wRmlsZS5kZWxldGUoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGNvcHlJbWFnZVNvdXJjZVRvRmlsZSh1cmk6IFVyaSwgdGFyZ2V0OiBGaWxlKSB7CiAgICAgICAgaWYgKHVyaS5zY2hlbWUuZXF1YWxzKCJodHRwIiwgdHJ1ZSkgfHwgdXJpLnNjaGVtZS5lcXVhbHMoImh0dHBzIiwgdHJ1ZSkpIHsKICAgICAgICAgICAgdmFsIGFuYWx5emVVcmwgPSBBbmFseXplVXJsKHVyaS50b1N0cmluZygpLCBkbnNTY29wZSA9IERuc1Njb3BlLklNQUdFKQogICAgICAgICAgICBva0h0dHBDbGllbnQubmV3Q2FsbFJlc3BvbnNlKDApIHsKICAgICAgICAgICAgICAgIGFkZEhlYWRlcnMoYW5hbHl6ZVVybC5oZWFkZXJNYXApCiAgICAgICAgICAgICAgICB1cmwoYW5hbHl6ZVVybC51cmxOb1F1ZXJ5KQogICAgICAgICAgICB9LnVzZSB7IHJlc3BvbnNlIC0+CiAgICAgICAgICAgICAgICBpZiAoIXJlc3BvbnNlLmlzU3VjY2Vzc2Z1bCkgewogICAgICAgICAgICAgICAgICAgIGVycm9yKCJIVFRQICR7cmVzcG9uc2UuY29kZX0iKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmVzcG9uc2UuYm9keS5ieXRlU3RyZWFtKCkudXNlIHsgaW5wdXQgLT4KICAgICAgICAgICAgICAgICAgICB0YXJnZXQub3V0cHV0U3RyZWFtKCkudXNlIHsgb3V0cHV0IC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGlucHV0LmNvcHlUbyhvdXRwdXQpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBjb250ZW50UmVzb2x2ZXIub3BlbklucHV0U3RyZWFtKHVyaSk/LnVzZSB7IGlucHV0IC0+CiAgICAgICAgICAgIHRhcmdldC5vdXRwdXRTdHJlYW0oKS51c2UgeyBvdXRwdXQgLT4KICAgICAgICAgICAgICAgIGlucHV0LmNvcHlUbyhvdXRwdXQpCiAgICAgICAgICAgIH0KICAgICAgICB9ID86IGVycm9yKCJPcGVuIGlucHV0IHN0cmVhbSBmYWlsZWQiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlY29kZUJvdW5kcyhmaWxlOiBGaWxlKTogQml0bWFwRmFjdG9yeS5PcHRpb25zIHsKICAgICAgICByZXR1cm4gQml0bWFwRmFjdG9yeS5PcHRpb25zKCkuYXBwbHkgewogICAgICAgICAgICBpbkp1c3REZWNvZGVCb3VuZHMgPSB0cnVlCiAgICAgICAgICAgIGZpbGUuaW5wdXRTdHJlYW0oKS51c2UgewogICAgICAgICAgICAgICAgQml0bWFwRmFjdG9yeS5kZWNvZGVTdHJlYW0oaXQsIG51bGwsIHRoaXMpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVjb2RlQml0bWFwV2l0aEltYWdlRGVjb2RlcigKICAgICAgICBmaWxlOiBGaWxlLAogICAgICAgIHRhcmdldERlY29kZVdpZHRoOiBJbnQsCiAgICAgICAgdGFyZ2V0RGVjb2RlSGVpZ2h0OiBJbnQsCiAgICAgICAgc291cmNlVXJpOiBVcmkKICAgICk6IEJpdG1hcD8gewogICAgICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB2YWwgc291cmNlID0gSW1hZ2VEZWNvZGVyLmNyZWF0ZVNvdXJjZShmaWxlKQogICAgICAgICAgICBJbWFnZURlY29kZXIuZGVjb2RlQml0bWFwKHNvdXJjZSkgeyBkZWNvZGVyLCBpbmZvLCBfIC0+CiAgICAgICAgICAgICAgICBkZWNvZGVyLmFsbG9jYXRvciA9IEltYWdlRGVjb2Rlci5BTExPQ0FUT1JfU09GVFdBUkUKICAgICAgICAgICAgICAgIGRlY29kZXIuaXNNdXRhYmxlUmVxdWlyZWQgPSBmYWxzZQogICAgICAgICAgICAgICAgdmFsIHNhbXBsZVNpemUgPSBJbWFnZVByb2Nlc3NVdGlscy5jYWxjdWxhdGVTYW1wbGVTaXplKAogICAgICAgICAgICAgICAgICAgIGluZm8uc2l6ZS53aWR0aCwKICAgICAgICAgICAgICAgICAgICBpbmZvLnNpemUuaGVpZ2h0LAogICAgICAgICAgICAgICAgICAgIHRhcmdldERlY29kZVdpZHRoLAogICAgICAgICAgICAgICAgICAgIHRhcmdldERlY29kZUhlaWdodAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgdmFsIHdpZHRoID0gKGluZm8uc2l6ZS53aWR0aCAvIHNhbXBsZVNpemUpLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICAgICAgICAgIHZhbCBoZWlnaHQgPSAoaW5mby5zaXplLmhlaWdodCAvIHNhbXBsZVNpemUpLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICAgICAgICAgIGRlY29kZXIuc2V0VGFyZ2V0U2l6ZSh3aWR0aCwgaGVpZ2h0KQogICAgICAgICAgICB9LmNvcHkoQml0bWFwLkNvbmZpZy5BUkdCXzg4ODgsIGZhbHNlKQogICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgQXBwTG9nLnB1dERlYnVnKAogICAgICAgICAgICAgICAgIkltYWdlRGVjb2RlciBmYWlsZWQgZm9yIGNyb3Agc291cmNlOiB1cmk9JHNvdXJjZVVyaSwgc2l6ZT0ke2ZpbGUubGVuZ3RoKCl9IiwKICAgICAgICAgICAgICAgIGl0CiAgICAgICAgICAgICkKICAgICAgICB9LmdldE9yTnVsbCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVjb2RlQml0bWFwV2l0aEJpdG1hcEZhY3RvcnkoZmlsZTogRmlsZSwgc2FtcGxlU2l6ZTogSW50KTogQml0bWFwPyB7CiAgICAgICAgcmV0dXJuIGZpbGUuaW5wdXRTdHJlYW0oKS51c2UgewogICAgICAgICAgICBCaXRtYXBGYWN0b3J5LmRlY29kZVN0cmVhbSgKICAgICAgICAgICAgICAgIGl0LAogICAgICAgICAgICAgICAgbnVsbCwKICAgICAgICAgICAgICAgIEJpdG1hcEZhY3RvcnkuT3B0aW9ucygpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICBpblNhbXBsZVNpemUgPSBzYW1wbGVTaXplCiAgICAgICAgICAgICAgICAgICAgaW5QcmVmZXJyZWRDb25maWcgPSBCaXRtYXAuQ29uZmlnLkFSR0JfODg4OAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwZGF0ZVBob3RvVmlld3BvcnQoKSB7CiAgICAgICAgdmFsIGNyb3BSZWN0ID0gYmluZGluZy5jcm9wT3ZlcmxheS5nZXRDcm9wUmVjdCgpCiAgICAgICAgaWYgKGNyb3BSZWN0LmlzRW1wdHkpIHJldHVybgogICAgICAgIHZhbCBsYXlvdXRQYXJhbXMgPSAoYmluZGluZy5waG90b1ZpZXcubGF5b3V0UGFyYW1zIGFzPyBGcmFtZUxheW91dC5MYXlvdXRQYXJhbXMpCiAgICAgICAgICAgID86IEZyYW1lTGF5b3V0LkxheW91dFBhcmFtcygKICAgICAgICAgICAgICAgIGNyb3BSZWN0LndpZHRoKCkucm91bmRUb0ludCgpLAogICAgICAgICAgICAgICAgY3JvcFJlY3QuaGVpZ2h0KCkucm91bmRUb0ludCgpCiAgICAgICAgICAgICkKICAgICAgICBsYXlvdXRQYXJhbXMud2lkdGggPSBjcm9wUmVjdC53aWR0aCgpLnJvdW5kVG9JbnQoKQogICAgICAgIGxheW91dFBhcmFtcy5oZWlnaHQgPSBjcm9wUmVjdC5oZWlnaHQoKS5yb3VuZFRvSW50KCkKICAgICAgICBsYXlvdXRQYXJhbXMubGVmdE1hcmdpbiA9IGNyb3BSZWN0LmxlZnQucm91bmRUb0ludCgpCiAgICAgICAgbGF5b3V0UGFyYW1zLnRvcE1hcmdpbiA9IGNyb3BSZWN0LnRvcC5yb3VuZFRvSW50KCkKICAgICAgICBiaW5kaW5nLnBob3RvVmlldy5sYXlvdXRQYXJhbXMgPSBsYXlvdXRQYXJhbXMKICAgICAgICBiaW5kaW5nLnBob3RvVmlldy5zY2FsZVR5cGUgPSBJbWFnZVZpZXcuU2NhbGVUeXBlLkNFTlRFUl9JTlNJREUKICAgICAgICBiaW5kaW5nLnBob3RvVmlldy5wb3N0IHsKICAgICAgICAgICAgYmluZGluZy5waG90b1ZpZXcuZmlsbFJlY3QoCiAgICAgICAgICAgICAgICBSZWN0RigKICAgICAgICAgICAgICAgICAgICAwZiwKICAgICAgICAgICAgICAgICAgICAwZiwKICAgICAgICAgICAgICAgICAgICBiaW5kaW5nLnBob3RvVmlldy53aWR0aC50b0Zsb2F0KCksCiAgICAgICAgICAgICAgICAgICAgYmluZGluZy5waG90b1ZpZXcuaGVpZ2h0LnRvRmxvYXQoKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNhdmVDcm9wKCkgewogICAgICAgIHZhbCBiaXRtYXAgPSBzb3VyY2VCaXRtYXAgPzogcmV0dXJuCiAgICAgICAgdmFsIGNyb3BSZWN0ID0gUmVjdEYoMGYsIDBmLCBiaW5kaW5nLnBob3RvVmlldy53aWR0aC50b0Zsb2F0KCksIGJpbmRpbmcucGhvdG9WaWV3LmhlaWdodC50b0Zsb2F0KCkpCiAgICAgICAgdmFsIG1hdHJpeCA9IGJpbmRpbmcucGhvdG9WaWV3LmdldERpc3BsYXlNYXRyaXhDb3B5KCkKICAgICAgICBiaW5kaW5nLmJ0bkNvbmZpcm0uaXNFbmFibGVkID0gZmFsc2UKICAgICAgICBpZiAodmlld3BvcnRPbmx5KSB7CiAgICAgICAgICAgIHZhbCB2aWV3cG9ydCA9IGNhbGN1bGF0ZU5vcm1hbGl6ZWRDcm9wUmVjdChiaXRtYXAsIGNyb3BSZWN0LCBtYXRyaXgpCiAgICAgICAgICAgIGlmICh2aWV3cG9ydCA9PSBudWxsIHx8IG91dHB1dFBhdGguaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgICAgICBiaW5kaW5nLmJ0bkNvbmZpcm0uaXNFbmFibGVkID0gdHJ1ZQogICAgICAgICAgICAgICAgdG9hc3RPblVpKGdldFN0cmluZyhSLnN0cmluZy5pbWFnZV9jcm9wX2ZhaWxlZCwgZ2V0U3RyaW5nKFIuc3RyaW5nLnVua25vd24pKSkKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIHNldFJlc3VsdCgKICAgICAgICAgICAgICAgIEFjdGl2aXR5LlJFU1VMVF9PSywKICAgICAgICAgICAgICAgIEludGVudCgpCiAgICAgICAgICAgICAgICAgICAgLnB1dEV4dHJhKEVYVFJBX1JFU1VMVF9QQVRILCBvdXRwdXRQYXRoKQogICAgICAgICAgICAgICAgICAgIC5wdXRFeHRyYShFWFRSQV9SRVNVTFRfQ1JPUF9MRUZULCB2aWV3cG9ydC5sZWZ0KQogICAgICAgICAgICAgICAgICAgIC5wdXRFeHRyYShFWFRSQV9SRVNVTFRfQ1JPUF9UT1AsIHZpZXdwb3J0LnRvcCkKICAgICAgICAgICAgICAgICAgICAucHV0RXh0cmEoRVhUUkFfUkVTVUxUX0NST1BfUklHSFQsIHZpZXdwb3J0LnJpZ2h0KQogICAgICAgICAgICAgICAgICAgIC5wdXRFeHRyYShFWFRSQV9SRVNVTFRfQ1JPUF9CT1RUT00sIHZpZXdwb3J0LmJvdHRvbSkKICAgICAgICAgICAgKQogICAgICAgICAgICBmaW5pc2goKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgbGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgdmFsIHJlc3VsdFBhdGggPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewogICAgICAgICAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICB2YWwgY3JvcHBlZCA9IGNyb3BWaXNpYmxlQml0bWFwKGJpdG1hcCwgY3JvcFJlY3QsIG1hdHJpeCkgPzogcmV0dXJuQHJ1bkNhdGNoaW5nIG51bGwKICAgICAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgICAgICBJbWFnZVByb2Nlc3NVdGlscy5zYXZlQml0bWFwVG9GaWxlKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29udGV4dCA9IHRoaXNASW1hZ2VDcm9wQWN0aXZpdHksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBiaXRtYXAgPSBjcm9wcGVkLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgYXNwZWN0V2lkdGggPSBhc3BlY3RXaWR0aCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFzcGVjdEhlaWdodCA9IGFzcGVjdEhlaWdodCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRpck5hbWUgPSBkaXJOYW1lLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJlZml4ID0gcHJlZml4LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdGFyZ2V0V2lkdGggPSB0YXJnZXRXaWR0aCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG91dHB1dFBhdGggPSBvdXRwdXRQYXRoCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgICAgICAgICBjcm9wcGVkLnJlY3ljbGUoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgICAgICBpdC5wcmludE9uRGVidWcoKQogICAgICAgICAgICAgICAgfS5nZXRPck51bGwoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChyZXN1bHRQYXRoLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICAgICAgYmluZGluZy5idG5Db25maXJtLmlzRW5hYmxlZCA9IHRydWUKICAgICAgICAgICAgICAgIHRvYXN0T25VaShnZXRTdHJpbmcoUi5zdHJpbmcuaW1hZ2VfY3JvcF9mYWlsZWQsIGdldFN0cmluZyhSLnN0cmluZy51bmtub3duKSkpCiAgICAgICAgICAgICAgICByZXR1cm5AbGF1bmNoCiAgICAgICAgICAgIH0KICAgICAgICAgICAgc2V0UmVzdWx0KEFjdGl2aXR5LlJFU1VMVF9PSywgSW50ZW50KCkucHV0RXh0cmEoRVhUUkFfUkVTVUxUX1BBVEgsIHJlc3VsdFBhdGgpKQogICAgICAgICAgICBmaW5pc2goKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjcm9wVmlzaWJsZUJpdG1hcChzb3VyY2U6IEJpdG1hcCwgY3JvcFJlY3Q6IFJlY3RGLCBtYXRyaXg6IE1hdHJpeCk6IEJpdG1hcD8gewogICAgICAgIGlmIChjcm9wUmVjdC5pc0VtcHR5KSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBjcm9wV2lkdGggPSBjcm9wUmVjdC53aWR0aCgpLnJvdW5kVG9JbnQoKS5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgdmFsIGNyb3BIZWlnaHQgPSBjcm9wUmVjdC5oZWlnaHQoKS5yb3VuZFRvSW50KCkuY29lcmNlQXRMZWFzdCgxKQogICAgICAgIHZhbCBvdXRwdXQgPSBCaXRtYXAuY3JlYXRlQml0bWFwKGNyb3BXaWR0aCwgY3JvcEhlaWdodCwgQml0bWFwLkNvbmZpZy5BUkdCXzg4ODgpCiAgICAgICAgdmFsIGNhbnZhcyA9IENhbnZhcyhvdXRwdXQpCiAgICAgICAgY2FudmFzLmRyYXdDb2xvcihDb2xvci5UUkFOU1BBUkVOVCkKICAgICAgICB2YWwgZHJhd01hdHJpeCA9IE1hdHJpeChtYXRyaXgpLmFwcGx5IHsKICAgICAgICAgICAgcG9zdFRyYW5zbGF0ZSgtY3JvcFJlY3QubGVmdCwgLWNyb3BSZWN0LnRvcCkKICAgICAgICB9CiAgICAgICAgdmFsIGRyYXdhYmxlID0gQml0bWFwRHJhd2FibGUocmVzb3VyY2VzLCBzb3VyY2UpCiAgICAgICAgZHJhd2FibGUuc2V0Qm91bmRzKDAsIDAsIHNvdXJjZS53aWR0aCwgc291cmNlLmhlaWdodCkKICAgICAgICBjYW52YXMuY29uY2F0KGRyYXdNYXRyaXgpCiAgICAgICAgZHJhd2FibGUuZHJhdyhjYW52YXMpCiAgICAgICAgcmV0dXJuIG91dHB1dAogICAgfQoKICAgIHByaXZhdGUgZnVuIGNhbGN1bGF0ZU5vcm1hbGl6ZWRDcm9wUmVjdChzb3VyY2U6IEJpdG1hcCwgY3JvcFJlY3Q6IFJlY3RGLCBtYXRyaXg6IE1hdHJpeCk6IFJlY3RGPyB7CiAgICAgICAgaWYgKGNyb3BSZWN0LmlzRW1wdHkgfHwgc291cmNlLndpZHRoIDw9IDAgfHwgc291cmNlLmhlaWdodCA8PSAwKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBpbnZlcnNlID0gTWF0cml4KCkKICAgICAgICBpZiAoIW1hdHJpeC5pbnZlcnQoaW52ZXJzZSkpIHJldHVybiBudWxsCiAgICAgICAgdmFsIHNvdXJjZVJlY3QgPSBSZWN0Rihjcm9wUmVjdCkKICAgICAgICBpbnZlcnNlLm1hcFJlY3Qoc291cmNlUmVjdCkKICAgICAgICBzb3VyY2VSZWN0LmludGVyc2VjdCgwZiwgMGYsIHNvdXJjZS53aWR0aC50b0Zsb2F0KCksIHNvdXJjZS5oZWlnaHQudG9GbG9hdCgpKQogICAgICAgIGlmIChzb3VyY2VSZWN0LmlzRW1wdHkpIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIFJlY3RGKAogICAgICAgICAgICAoc291cmNlUmVjdC5sZWZ0IC8gc291cmNlLndpZHRoKS5jb2VyY2VJbigwZiwgMWYpLAogICAgICAgICAgICAoc291cmNlUmVjdC50b3AgLyBzb3VyY2UuaGVpZ2h0KS5jb2VyY2VJbigwZiwgMWYpLAogICAgICAgICAgICAoc291cmNlUmVjdC5yaWdodCAvIHNvdXJjZS53aWR0aCkuY29lcmNlSW4oMGYsIDFmKSwKICAgICAgICAgICAgKHNvdXJjZVJlY3QuYm90dG9tIC8gc291cmNlLmhlaWdodCkuY29lcmNlSW4oMGYsIDFmKQogICAgICAgICkudGFrZUlmIHsgaXQucmlnaHQgPiBpdC5sZWZ0ICYmIGl0LmJvdHRvbSA+IGl0LnRvcCB9CiAgICB9Cn0K
+package io.legado.app.ui.image
+
+import io.legado.app.help.http.dns.DnsScope
+import android.app.Activity
+import android.content.Intent
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.ImageDecoder
+import android.graphics.Matrix
+import android.graphics.RectF
+import android.graphics.drawable.BitmapDrawable
+import android.net.Uri
+import android.os.Build
+import android.os.Bundle
+import android.widget.ImageView
+import android.widget.FrameLayout
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.BaseActivity
+import io.legado.app.constant.AppLog
+import io.legado.app.databinding.ActivityImageCropBinding
+import io.legado.app.help.http.addHeaders
+import io.legado.app.help.http.newCallResponse
+import io.legado.app.help.http.imageHttpClient as okHttpClient
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import io.legado.app.utils.ImageProcessUtils
+import io.legado.app.utils.printOnDebug
+import io.legado.app.utils.setLightStatusBar
+import io.legado.app.utils.setNavigationBarColorAuto
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.io.File
+import kotlin.math.roundToInt
+
+class ImageCropActivity : BaseActivity<ActivityImageCropBinding>(
+    transparent = true,
+    imageBg = false
+) {
+
+    companion object {
+        const val EXTRA_URI = "uri"
+        const val EXTRA_ASPECT_WIDTH = "aspectWidth"
+        const val EXTRA_ASPECT_HEIGHT = "aspectHeight"
+        const val EXTRA_DIR_NAME = "dirName"
+        const val EXTRA_PREFIX = "prefix"
+        const val EXTRA_TARGET_WIDTH = "targetWidth"
+        const val EXTRA_OUTPUT_PATH = "outputPath"
+        const val EXTRA_VIEWPORT_ONLY = "viewportOnly"
+        const val EXTRA_RESULT_PATH = "resultPath"
+        const val EXTRA_RESULT_CROP_LEFT = "resultCropLeft"
+        const val EXTRA_RESULT_CROP_TOP = "resultCropTop"
+        const val EXTRA_RESULT_CROP_RIGHT = "resultCropRight"
+        const val EXTRA_RESULT_CROP_BOTTOM = "resultCropBottom"
+    }
+
+    override val binding by viewBinding(ActivityImageCropBinding::inflate)
+
+    private var sourceBitmap: Bitmap? = null
+    private var aspectWidth = 1
+    private var aspectHeight = 1
+    private var dirName = "images"
+    private var prefix = "crop"
+    private var targetWidth = 1600
+    private var outputPath: String? = null
+    private var viewportOnly = false
+
+    override fun setupSystemBar() {
+        super.setupSystemBar()
+        setLightStatusBar(false)
+        setNavigationBarColorAuto(Color.BLACK)
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        aspectWidth = intent.getIntExtra(EXTRA_ASPECT_WIDTH, 1).coerceAtLeast(1)
+        aspectHeight = intent.getIntExtra(EXTRA_ASPECT_HEIGHT, 1).coerceAtLeast(1)
+        dirName = intent.getStringExtra(EXTRA_DIR_NAME).orEmpty().ifBlank { "images" }
+        prefix = intent.getStringExtra(EXTRA_PREFIX).orEmpty().ifBlank { "crop" }
+        targetWidth = intent.getIntExtra(EXTRA_TARGET_WIDTH, 1600).coerceAtLeast(128)
+        outputPath = intent.getStringExtra(EXTRA_OUTPUT_PATH)
+        viewportOnly = intent.getBooleanExtra(EXTRA_VIEWPORT_ONLY, false)
+        binding.cropOverlay.setAspect(aspectWidth, aspectHeight)
+        binding.photoView.setScaleType(ImageView.ScaleType.CENTER_INSIDE)
+        binding.photoView.setMaxScale(6f)
+        binding.btnCancel.setOnClickListener { finish() }
+        binding.btnConfirm.setOnClickListener { saveCrop() }
+        binding.cropOverlay.post {
+            updatePhotoViewport()
+        }
+        loadImage()
+    }
+
+    override fun onDestroy() {
+        sourceBitmap?.recycle()
+        sourceBitmap = null
+        super.onDestroy()
+    }
+
+    private fun loadImage() {
+        val uri = intent.getStringExtra(EXTRA_URI)?.let { Uri.parse(it) }
+        if (uri == null) {
+            toastOnUi(getString(R.string.image_crop_failed, getString(R.string.error_image_url_empty)))
+            finish()
+            return
+        }
+        lifecycleScope.launch {
+            val bitmap = withContext(Dispatchers.IO) {
+                kotlin.runCatching {
+                    decodeBitmapFromStableFile(uri)
+                }.onFailure {
+                    it.printOnDebug()
+                }.getOrNull()
+            }
+            if (bitmap == null) {
+                toastOnUi(getString(R.string.image_crop_failed, getString(R.string.error_decode_bitmap)))
+                finish()
+                return@launch
+            }
+            sourceBitmap = bitmap
+            binding.photoView.setImageBitmap(bitmap)
+            binding.photoView.post {
+                updatePhotoViewport()
+            }
+        }
+    }
+
+    private suspend fun decodeBitmapFromStableFile(uri: Uri): Bitmap? {
+        val tempDir = File(cacheDir, "image_crop_source").apply { mkdirs() }
+        val tempFile = File.createTempFile("source_", ".img", tempDir)
+        try {
+            copyImageSourceToFile(uri, tempFile)
+            if (!tempFile.exists() || tempFile.length() <= 0L) return null
+            val metrics = resources.displayMetrics
+            val expectHeight = (targetWidth * aspectHeight.toFloat() / aspectWidth)
+                .roundToInt()
+                .coerceAtLeast(128)
+            val decodeWidth = maxOf(metrics.widthPixels, targetWidth).coerceAtLeast(128)
+            val decodeHeight = maxOf(metrics.heightPixels, expectHeight).coerceAtLeast(128)
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+                decodeBitmapWithImageDecoder(tempFile, decodeWidth, decodeHeight, uri)?.let {
+                    return it
+                }
+            }
+            val options = decodeBounds(tempFile)
+            if (options.outWidth <= 0 || options.outHeight <= 0) return null
+            val sampleSize = ImageProcessUtils.calculateSampleSize(
+                options.outWidth,
+                options.outHeight,
+                decodeWidth,
+                decodeHeight
+            )
+            return decodeBitmapWithBitmapFactory(tempFile, sampleSize)
+        } finally {
+            tempFile.delete()
+        }
+    }
+
+    private suspend fun copyImageSourceToFile(uri: Uri, target: File) {
+        if (uri.scheme.equals("http", true) || uri.scheme.equals("https", true)) {
+            val analyzeUrl = AnalyzeUrl(uri.toString(), dnsScope = DnsScope.IMAGE)
+            okHttpClient.newCallResponse(0) {
+                addHeaders(analyzeUrl.headerMap)
+                url(analyzeUrl.urlNoQuery)
+            }.use { response ->
+                if (!response.isSuccessful) {
+                    error("HTTP ${response.code}")
+                }
+                response.body.byteStream().use { input ->
+                    target.outputStream().use { output ->
+                        input.copyTo(output)
+                    }
+                }
+            }
+            return
+        }
+        contentResolver.openInputStream(uri)?.use { input ->
+            target.outputStream().use { output ->
+                input.copyTo(output)
+            }
+        } ?: error("Open input stream failed")
+    }
+
+    private fun decodeBounds(file: File): BitmapFactory.Options {
+        return BitmapFactory.Options().apply {
+            inJustDecodeBounds = true
+            file.inputStream().use {
+                BitmapFactory.decodeStream(it, null, this)
+            }
+        }
+    }
+
+    private fun decodeBitmapWithImageDecoder(
+        file: File,
+        targetDecodeWidth: Int,
+        targetDecodeHeight: Int,
+        sourceUri: Uri
+    ): Bitmap? {
+        return kotlin.runCatching {
+            val source = ImageDecoder.createSource(file)
+            ImageDecoder.decodeBitmap(source) { decoder, info, _ ->
+                decoder.allocator = ImageDecoder.ALLOCATOR_SOFTWARE
+                decoder.isMutableRequired = false
+                val sampleSize = ImageProcessUtils.calculateSampleSize(
+                    info.size.width,
+                    info.size.height,
+                    targetDecodeWidth,
+                    targetDecodeHeight
+                )
+                val width = (info.size.width / sampleSize).coerceAtLeast(1)
+                val height = (info.size.height / sampleSize).coerceAtLeast(1)
+                decoder.setTargetSize(width, height)
+            }.copy(Bitmap.Config.ARGB_8888, false)
+        }.onFailure {
+            AppLog.putDebug(
+                "ImageDecoder failed for crop source: uri=$sourceUri, size=${file.length()}",
+                it
+            )
+        }.getOrNull()
+    }
+
+    private fun decodeBitmapWithBitmapFactory(file: File, sampleSize: Int): Bitmap? {
+        return file.inputStream().use {
+            BitmapFactory.decodeStream(
+                it,
+                null,
+                BitmapFactory.Options().apply {
+                    inSampleSize = sampleSize
+                    inPreferredConfig = Bitmap.Config.ARGB_8888
+                }
+            )
+        }
+    }
+
+    private fun updatePhotoViewport() {
+        val cropRect = binding.cropOverlay.getCropRect()
+        if (cropRect.isEmpty) return
+        val layoutParams = (binding.photoView.layoutParams as? FrameLayout.LayoutParams)
+            ?: FrameLayout.LayoutParams(
+                cropRect.width().roundToInt(),
+                cropRect.height().roundToInt()
+            )
+        layoutParams.width = cropRect.width().roundToInt()
+        layoutParams.height = cropRect.height().roundToInt()
+        layoutParams.leftMargin = cropRect.left.roundToInt()
+        layoutParams.topMargin = cropRect.top.roundToInt()
+        binding.photoView.layoutParams = layoutParams
+        binding.photoView.scaleType = ImageView.ScaleType.CENTER_INSIDE
+        binding.photoView.post {
+            binding.photoView.fillRect(
+                RectF(
+                    0f,
+                    0f,
+                    binding.photoView.width.toFloat(),
+                    binding.photoView.height.toFloat()
+                )
+            )
+        }
+    }
+
+    private fun saveCrop() {
+        val bitmap = sourceBitmap ?: return
+        val cropRect = RectF(0f, 0f, binding.photoView.width.toFloat(), binding.photoView.height.toFloat())
+        val matrix = binding.photoView.getDisplayMatrixCopy()
+        binding.btnConfirm.isEnabled = false
+        if (viewportOnly) {
+            val viewport = calculateNormalizedCropRect(bitmap, cropRect, matrix)
+            if (viewport == null || outputPath.isNullOrBlank()) {
+                binding.btnConfirm.isEnabled = true
+                toastOnUi(getString(R.string.image_crop_failed, getString(R.string.unknown)))
+                return
+            }
+            setResult(
+                Activity.RESULT_OK,
+                Intent()
+                    .putExtra(EXTRA_RESULT_PATH, outputPath)
+                    .putExtra(EXTRA_RESULT_CROP_LEFT, viewport.left)
+                    .putExtra(EXTRA_RESULT_CROP_TOP, viewport.top)
+                    .putExtra(EXTRA_RESULT_CROP_RIGHT, viewport.right)
+                    .putExtra(EXTRA_RESULT_CROP_BOTTOM, viewport.bottom)
+            )
+            finish()
+            return
+        }
+        lifecycleScope.launch {
+            val resultPath = withContext(Dispatchers.IO) {
+                kotlin.runCatching {
+                    val cropped = cropVisibleBitmap(bitmap, cropRect, matrix) ?: return@runCatching null
+                    try {
+                        ImageProcessUtils.saveBitmapToFile(
+                            context = this@ImageCropActivity,
+                            bitmap = cropped,
+                            aspectWidth = aspectWidth,
+                            aspectHeight = aspectHeight,
+                            dirName = dirName,
+                            prefix = prefix,
+                            targetWidth = targetWidth,
+                            outputPath = outputPath
+                        )
+                    } finally {
+                        cropped.recycle()
+                    }
+                }.onFailure {
+                    it.printOnDebug()
+                }.getOrNull()
+            }
+            if (resultPath.isNullOrBlank()) {
+                binding.btnConfirm.isEnabled = true
+                toastOnUi(getString(R.string.image_crop_failed, getString(R.string.unknown)))
+                return@launch
+            }
+            setResult(Activity.RESULT_OK, Intent().putExtra(EXTRA_RESULT_PATH, resultPath))
+            finish()
+        }
+    }
+
+    private fun cropVisibleBitmap(source: Bitmap, cropRect: RectF, matrix: Matrix): Bitmap? {
+        if (cropRect.isEmpty) return null
+        val cropWidth = cropRect.width().roundToInt().coerceAtLeast(1)
+        val cropHeight = cropRect.height().roundToInt().coerceAtLeast(1)
+        val output = Bitmap.createBitmap(cropWidth, cropHeight, Bitmap.Config.ARGB_8888)
+        val canvas = Canvas(output)
+        canvas.drawColor(Color.TRANSPARENT)
+        val drawMatrix = Matrix(matrix).apply {
+            postTranslate(-cropRect.left, -cropRect.top)
+        }
+        val drawable = BitmapDrawable(resources, source)
+        drawable.setBounds(0, 0, source.width, source.height)
+        canvas.concat(drawMatrix)
+        drawable.draw(canvas)
+        return output
+    }
+
+    private fun calculateNormalizedCropRect(source: Bitmap, cropRect: RectF, matrix: Matrix): RectF? {
+        if (cropRect.isEmpty || source.width <= 0 || source.height <= 0) return null
+        val inverse = Matrix()
+        if (!matrix.invert(inverse)) return null
+        val sourceRect = RectF(cropRect)
+        inverse.mapRect(sourceRect)
+        sourceRect.intersect(0f, 0f, source.width.toFloat(), source.height.toFloat())
+        if (sourceRect.isEmpty) return null
+        return RectF(
+            (sourceRect.left / source.width).coerceIn(0f, 1f),
+            (sourceRect.top / source.height).coerceIn(0f, 1f),
+            (sourceRect.right / source.width).coerceIn(0f, 1f),
+            (sourceRect.bottom / source.height).coerceIn(0f, 1f)
+        ).takeIf { it.right > it.left && it.bottom > it.top }
+    }
+}

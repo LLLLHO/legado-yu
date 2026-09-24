@@ -1,1 +1,156 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViU2V0dGluZ3MKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwQ29uc3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmdsb2JhbEV4ZWN1dG9yCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEudGV4dC5TaW1wbGVEYXRlRm9ybWF0CmltcG9ydCBqYXZhLnV0aWwuRGF0ZQppbXBvcnQgamF2YS51dGlsLmxvZ2dpbmcuRmlsZUhhbmRsZXIKaW1wb3J0IGphdmEudXRpbC5sb2dnaW5nLkxldmVsCmltcG9ydCBqYXZhLnV0aWwubG9nZ2luZy5Mb2dSZWNvcmQKaW1wb3J0IGphdmEudXRpbC5sb2dnaW5nLkxvZ2dlcgppbXBvcnQga290bGluLnRpbWUuRHVyYXRpb24uQ29tcGFuaW9uLmRheXMKCkBTdXBwcmVzc0xpbnQoIlNpbXBsZURhdGVGb3JtYXQiKQpAU3VwcHJlc3MoInVudXNlZCIpCm9iamVjdCBMb2dVdGlscyB7CiAgICBjb25zdCB2YWwgVElNRV9QQVRURVJOID0gInl5LU1NLWRkIEhIOm1tOnNzLlNTUyIKICAgIHZhbCBsb2dUaW1lRm9ybWF0IGJ5IGxhenkgeyBTaW1wbGVEYXRlRm9ybWF0KFRJTUVfUEFUVEVSTikgfQoKICAgIGZ1biBpbml0KGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICBpZiAoQXBwQ29uZmlnLnJlY29yZExvZykgewogICAgICAgICAgICBlbnN1cmVGaWxlSGFuZGxlcihjb250ZXh0KQogICAgICAgIH0KICAgIH0KCiAgICBASnZtU3RhdGljCiAgICBmdW4gZCh0YWc6IFN0cmluZywgbXNnOiBTdHJpbmcpIHsKICAgICAgICBpZiAoIUFwcENvbmZpZy5yZWNvcmRMb2cpIHJldHVybgogICAgICAgIGxvZ2dlci5sb2coTGV2ZWwuSU5GTywgIiR0YWcgJG1zZyIpCiAgICB9CgogICAgaW5saW5lIGZ1biBkKHRhZzogU3RyaW5nLCBsYXp5TXNnOiAoKSAtPiBTdHJpbmcpIHsKICAgICAgICBpZiAoQXBwQ29uZmlnLnJlY29yZExvZyAmJiBsb2dnZXIuaXNMb2dnYWJsZShMZXZlbC5JTkZPKSkgewogICAgICAgICAgICBsb2dnZXIubG9nKExldmVsLklORk8sICIkdGFnICR7bGF6eU1zZygpfSIpCiAgICAgICAgfQogICAgfQoKICAgIEBKdm1TdGF0aWMKICAgIGZ1biBlKHRhZzogU3RyaW5nLCBtc2c6IFN0cmluZykgewogICAgICAgIGlmICghQXBwQ29uZmlnLnJlY29yZExvZykgcmV0dXJuCiAgICAgICAgbG9nZ2VyLmxvZyhMZXZlbC5XQVJOSU5HLCAiJHRhZyAkbXNnIikKICAgIH0KCiAgICB2YWwgbG9nZ2VyOiBMb2dnZXIgYnkgbGF6eSB7CiAgICAgICAgTG9nZ2VyLmdldExvZ2dlcigiTGVnYWRvIikKICAgIH0KCiAgICBwcml2YXRlIHZhciBmaWxlSGFuZGxlcjogRmlsZUhhbmRsZXI/ID0gbnVsbAoKICAgIHByaXZhdGUgZnVuIGVuc3VyZUZpbGVIYW5kbGVyKGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICBpZiAoZmlsZUhhbmRsZXIgIT0gbnVsbCkgcmV0dXJuCiAgICAgICAgZmlsZUhhbmRsZXIgPSBjcmVhdGVGaWxlSGFuZGxlcihjb250ZXh0KT8uYWxzbyB7CiAgICAgICAgICAgIGxvZ2dlci5hZGRIYW5kbGVyKGl0KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjcmVhdGVGaWxlSGFuZGxlcihjb250ZXh0OiBDb250ZXh0KTogRmlsZUhhbmRsZXI/IHsKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgcm9vdCA9IGNvbnRleHQuZXh0ZXJuYWxDYWNoZURpciA/OiByZXR1cm4gbnVsbAogICAgICAgICAgICB2YWwgbG9nRm9sZGVyID0gRmlsZVV0aWxzLmNyZWF0ZUZvbGRlcklmTm90RXhpc3Qocm9vdCwgImxvZ3MiKQogICAgICAgICAgICBnbG9iYWxFeGVjdXRvci5leGVjdXRlIHsKICAgICAgICAgICAgICAgIHZhbCBleHBpcmVkVGltZSA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpIC0gNy5kYXlzLmluV2hvbGVNaWxsaXNlY29uZHMKICAgICAgICAgICAgICAgIGxvZ0ZvbGRlci5saXN0RmlsZXMoKT8uZm9yRWFjaCB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGl0Lmxhc3RNb2RpZmllZCgpIDwgZXhwaXJlZFRpbWUgfHwgaXQubmFtZS5lbmRzV2l0aCgiLmxjayIpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGl0LmRlbGV0ZSgpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBkYXRlID0gZ2V0Q3VycmVudERhdGVTdHIoVElNRV9QQVRURVJOKS5yZXBsYWNlKCIgIiwgIl8iKS5yZXBsYWNlKCI6IiwgIi0iKQogICAgICAgICAgICB2YWwgbG9nUGF0aCA9IEZpbGVVdGlscy5nZXRQYXRoKHJvb3QgPSBsb2dGb2xkZXIsICJhcHBMb2ctJGRhdGUudHh0IikKICAgICAgICAgICAgcmV0dXJuIEFzeW5jRmlsZUhhbmRsZXIobG9nUGF0aCkuYXBwbHkgewogICAgICAgICAgICAgICAgZm9ybWF0dGVyID0gb2JqZWN0IDogamF2YS51dGlsLmxvZ2dpbmcuRm9ybWF0dGVyKCkgewogICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBmb3JtYXQocmVjb3JkOiBMb2dSZWNvcmQpOiBTdHJpbmcgewogICAgICAgICAgICAgICAgICAgICAgICAvLyDorr7nva7mlofku7bovpPlh7rmoLzlvI8KICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGdldEN1cnJlbnREYXRlU3RyKFRJTUVfUEFUVEVSTikgKyAiOiAiICsgcmVjb3JkLm1lc3NhZ2UgKyAiXG4iCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgbGV2ZWwgPSBpZiAoQXBwQ29uZmlnLnJlY29yZExvZykgewogICAgICAgICAgICAgICAgICAgIExldmVsLklORk8KICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgTGV2ZWwuT0ZGCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgZS5wcmludFN0YWNrVHJhY2UoKQogICAgICAgICAgICBBcHBMb2cucHV0Tm90U2F2ZSgi5Yib5bu6ZmlsZUhhbmRsZXLlh7rplJlcbiRlIiwgZSkKICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwTGV2ZWwoKSB7CiAgICAgICAgaWYgKEFwcENvbmZpZy5yZWNvcmRMb2cpIHsKICAgICAgICAgICAgZW5zdXJlRmlsZUhhbmRsZXIoYXBwQ3R4KQogICAgICAgIH0KICAgICAgICB2YWwgbGV2ZWwgPSBpZiAoQXBwQ29uZmlnLnJlY29yZExvZykgewogICAgICAgICAgICBMZXZlbC5JTkZPCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgTGV2ZWwuT0ZGCiAgICAgICAgfQogICAgICAgIGZpbGVIYW5kbGVyPy5sZXZlbCA9IGxldmVsCiAgICB9CgogICAgLyoqCiAgICAgKiDojrflj5blvZPliY3ml7bpl7QKICAgICAqLwogICAgQFN1cHByZXNzTGludCgiU2ltcGxlRGF0ZUZvcm1hdCIpCiAgICBmdW4gZ2V0Q3VycmVudERhdGVTdHIocGF0dGVybjogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgZGF0ZSA9IERhdGUoKQogICAgICAgIHZhbCBzZGYgPSBTaW1wbGVEYXRlRm9ybWF0KHBhdHRlcm4pCiAgICAgICAgcmV0dXJuIHNkZi5mb3JtYXQoZGF0ZSkKICAgIH0KCiAgICBmdW4gbG9nRGV2aWNlSW5mbygpIHsKICAgICAgICBpZiAoIUFwcENvbmZpZy5yZWNvcmRMb2cpIHJldHVybgogICAgICAgIGQoIkRldmljZUluZm8iKSB7CiAgICAgICAgICAgIGJ1aWxkU3RyaW5nIHsKICAgICAgICAgICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICAgICAgLy/ojrflj5bns7vnu5/kv6Hmga8KICAgICAgICAgICAgICAgICAgICBhcHBlbmQoIk1BTlVGQUNUVVJFUj0iKS5hcHBlbmQoQnVpbGQuTUFOVUZBQ1RVUkVSKS5hcHBlbmQoIlxuIikKICAgICAgICAgICAgICAgICAgICBhcHBlbmQoIkJSQU5EPSIpLmFwcGVuZChCdWlsZC5CUkFORCkuYXBwZW5kKCJcbiIpCiAgICAgICAgICAgICAgICAgICAgYXBwZW5kKCJNT0RFTD0iKS5hcHBlbmQoQnVpbGQuTU9ERUwpLmFwcGVuZCgiXG4iKQogICAgICAgICAgICAgICAgICAgIGFwcGVuZCgiU0RLX0lOVD0iKS5hcHBlbmQoQnVpbGQuVkVSU0lPTi5TREtfSU5UKS5hcHBlbmQoIlxuIikKICAgICAgICAgICAgICAgICAgICBhcHBlbmQoIlJFTEVBU0U9IikuYXBwZW5kKEJ1aWxkLlZFUlNJT04uUkVMRUFTRSkuYXBwZW5kKCJcbiIpCiAgICAgICAgICAgICAgICAgICAgdmFsIHVzZXJBZ2VudCA9IHRyeSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFdlYlNldHRpbmdzLmdldERlZmF1bHRVc2VyQWdlbnQoYXBwQ3R4KQogICAgICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IFRocm93YWJsZSkgewogICAgICAgICAgICAgICAgICAgICAgICBlLnRvU3RyaW5nKCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgYXBwZW5kKCJXZWJWaWV3VXNlckFnZW50PSIpLmFwcGVuZCh1c2VyQWdlbnQpLmFwcGVuZCgiXG4iKQogICAgICAgICAgICAgICAgICAgIGFwcGVuZCgicGFja2FnZU5hbWU9IikuYXBwZW5kKGFwcEN0eC5wYWNrYWdlTmFtZSkuYXBwZW5kKCJcbiIpCiAgICAgICAgICAgICAgICAgICAgYXBwZW5kKCJoZWFwU2l6ZT0iKS5hcHBlbmQoUnVudGltZS5nZXRSdW50aW1lKCkubWF4TWVtb3J5KCkpLmFwcGVuZCgiXG4iKQogICAgICAgICAgICAgICAgICAgIC8v6I635Y+WYXBw54mI5pys5L+h5oGvCiAgICAgICAgICAgICAgICAgICAgQXBwQ29uc3QuYXBwSW5mby5sZXQgewogICAgICAgICAgICAgICAgICAgICAgICBhcHBlbmQoInZlcnNpb25OYW1lPSIpLmFwcGVuZChpdC52ZXJzaW9uTmFtZSkuYXBwZW5kKCJcbiIpCiAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZCgidmVyc2lvbkNvZGU9IikuYXBwZW5kKGl0LnZlcnNpb25Db2RlKS5hcHBlbmQoIlxuIikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cgp9CgpmdW4gVGhyb3dhYmxlLnByaW50T25EZWJ1ZygpIHsKICAgIGlmIChBcHBDb25maWcucmVjb3JkTG9nKSB7CiAgICAgICAgcHJpbnRTdGFja1RyYWNlKCkKICAgIH0KfQo=
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.os.Build
+import android.webkit.WebSettings
+import io.legado.app.constant.AppConst
+import io.legado.app.constant.AppLog
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.globalExecutor
+import splitties.init.appCtx
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.logging.FileHandler
+import java.util.logging.Level
+import java.util.logging.LogRecord
+import java.util.logging.Logger
+import kotlin.time.Duration.Companion.days
+
+@SuppressLint("SimpleDateFormat")
+@Suppress("unused")
+object LogUtils {
+    const val TIME_PATTERN = "yy-MM-dd HH:mm:ss.SSS"
+    val logTimeFormat by lazy { SimpleDateFormat(TIME_PATTERN) }
+
+    fun init(context: Context) {
+        if (AppConfig.recordLog) {
+            ensureFileHandler(context)
+        }
+    }
+
+    @JvmStatic
+    fun d(tag: String, msg: String) {
+        if (!AppConfig.recordLog) return
+        logger.log(Level.INFO, "$tag $msg")
+    }
+
+    inline fun d(tag: String, lazyMsg: () -> String) {
+        if (AppConfig.recordLog && logger.isLoggable(Level.INFO)) {
+            logger.log(Level.INFO, "$tag ${lazyMsg()}")
+        }
+    }
+
+    @JvmStatic
+    fun e(tag: String, msg: String) {
+        if (!AppConfig.recordLog) return
+        logger.log(Level.WARNING, "$tag $msg")
+    }
+
+    val logger: Logger by lazy {
+        Logger.getLogger("Legado")
+    }
+
+    private var fileHandler: FileHandler? = null
+
+    private fun ensureFileHandler(context: Context) {
+        if (fileHandler != null) return
+        fileHandler = createFileHandler(context)?.also {
+            logger.addHandler(it)
+        }
+    }
+
+    private fun createFileHandler(context: Context): FileHandler? {
+        try {
+            val root = context.externalCacheDir ?: return null
+            val logFolder = FileUtils.createFolderIfNotExist(root, "logs")
+            globalExecutor.execute {
+                val expiredTime = System.currentTimeMillis() - 7.days.inWholeMilliseconds
+                logFolder.listFiles()?.forEach {
+                    if (it.lastModified() < expiredTime || it.name.endsWith(".lck")) {
+                        it.delete()
+                    }
+                }
+            }
+            val date = getCurrentDateStr(TIME_PATTERN).replace(" ", "_").replace(":", "-")
+            val logPath = FileUtils.getPath(root = logFolder, "appLog-$date.txt")
+            return AsyncFileHandler(logPath).apply {
+                formatter = object : java.util.logging.Formatter() {
+                    override fun format(record: LogRecord): String {
+                        // 设置文件输出格式
+                        return getCurrentDateStr(TIME_PATTERN) + ": " + record.message + "\n"
+                    }
+                }
+                level = if (AppConfig.recordLog) {
+                    Level.INFO
+                } else {
+                    Level.OFF
+                }
+            }
+        } catch (e: Exception) {
+            e.printStackTrace()
+            AppLog.putNotSave("创建fileHandler出错\n$e", e)
+            return null
+        }
+    }
+
+    fun upLevel() {
+        if (AppConfig.recordLog) {
+            ensureFileHandler(appCtx)
+        }
+        val level = if (AppConfig.recordLog) {
+            Level.INFO
+        } else {
+            Level.OFF
+        }
+        fileHandler?.level = level
+    }
+
+    /**
+     * 获取当前时间
+     */
+    @SuppressLint("SimpleDateFormat")
+    fun getCurrentDateStr(pattern: String): String {
+        val date = Date()
+        val sdf = SimpleDateFormat(pattern)
+        return sdf.format(date)
+    }
+
+    fun logDeviceInfo() {
+        if (!AppConfig.recordLog) return
+        d("DeviceInfo") {
+            buildString {
+                kotlin.runCatching {
+                    //获取系统信息
+                    append("MANUFACTURER=").append(Build.MANUFACTURER).append("\n")
+                    append("BRAND=").append(Build.BRAND).append("\n")
+                    append("MODEL=").append(Build.MODEL).append("\n")
+                    append("SDK_INT=").append(Build.VERSION.SDK_INT).append("\n")
+                    append("RELEASE=").append(Build.VERSION.RELEASE).append("\n")
+                    val userAgent = try {
+                        WebSettings.getDefaultUserAgent(appCtx)
+                    } catch (e: Throwable) {
+                        e.toString()
+                    }
+                    append("WebViewUserAgent=").append(userAgent).append("\n")
+                    append("packageName=").append(appCtx.packageName).append("\n")
+                    append("heapSize=").append(Runtime.getRuntime().maxMemory()).append("\n")
+                    //获取app版本信息
+                    AppConst.appInfo.let {
+                        append("versionName=").append(it.versionName).append("\n")
+                        append("versionCode=").append(it.versionCode).append("\n")
+                    }
+                }
+            }
+        }
+    }
+
+}
+
+fun Throwable.printOnDebug() {
+    if (AppConfig.recordLog) {
+        printStackTrace()
+    }
+}

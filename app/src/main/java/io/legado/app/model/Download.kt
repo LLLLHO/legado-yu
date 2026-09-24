@@ -1,1 +1,21 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuSW50ZW50QWN0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLnNlcnZpY2UuRG93bmxvYWRTZXJ2aWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnN0YXJ0U2VydmljZQoKb2JqZWN0IERvd25sb2FkIHsKCgogICAgZnVuIHN0YXJ0KGNvbnRleHQ6IENvbnRleHQsIHVybDogU3RyaW5nLCBmaWxlTmFtZTogU3RyaW5nLCBoZWFkZXJzOiBNYXA8U3RyaW5nLCBTdHJpbmc+ID0gZW1wdHlNYXAoKSkgewogICAgICAgIGNvbnRleHQuc3RhcnRTZXJ2aWNlPERvd25sb2FkU2VydmljZT4gewogICAgICAgICAgICBhY3Rpb24gPSBJbnRlbnRBY3Rpb24uc3RhcnQKICAgICAgICAgICAgcHV0RXh0cmEoInVybCIsIHVybCkKICAgICAgICAgICAgcHV0RXh0cmEoImZpbGVOYW1lIiwgZmlsZU5hbWUpCiAgICAgICAgICAgIHB1dEV4dHJhKCJoZWFkZXJOYW1lcyIsIGhlYWRlcnMua2V5cy50b1R5cGVkQXJyYXkoKSkKICAgICAgICAgICAgcHV0RXh0cmEoImhlYWRlclZhbHVlcyIsIGhlYWRlcnMudmFsdWVzLnRvVHlwZWRBcnJheSgpKQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.model
+
+import android.content.Context
+import io.legado.app.constant.IntentAction
+import io.legado.app.service.DownloadService
+import io.legado.app.utils.startService
+
+object Download {
+
+
+    fun start(context: Context, url: String, fileName: String, headers: Map<String, String> = emptyMap()) {
+        context.startService<DownloadService> {
+            action = IntentAction.start
+            putExtra("url", url)
+            putExtra("fileName", fileName)
+            putExtra("headerNames", headers.keys.toTypedArray())
+            putExtra("headerValues", headers.values.toTypedArray())
+        }
+    }
+
+}

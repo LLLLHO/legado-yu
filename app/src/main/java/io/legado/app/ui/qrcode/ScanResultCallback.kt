@@ -1,1 +1,9 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnFyY29kZQoKaW1wb3J0IGNvbS5nb29nbGUuenhpbmcuUmVzdWx0CgppbnRlcmZhY2UgU2NhblJlc3VsdENhbGxiYWNrIHsKCiAgICBmdW4gb25TY2FuUmVzdWx0Q2FsbGJhY2socmVzdWx0OiBSZXN1bHQ/KQoKfQ==
+package io.legado.app.ui.qrcode
+
+import com.google.zxing.Result
+
+interface ScanResultCallback {
+
+    fun onScanResultCallback(result: Result?)
+
+}

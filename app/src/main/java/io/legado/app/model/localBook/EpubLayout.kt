@@ -1,1 +1,145 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vawoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuVHlwZWZhY2UKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJMYXlvdXREb2N1bWVudCgKICAgIHZhbCBocmVmOiBTdHJpbmcsCiAgICB2YWwgcGFnZXM6IExpc3Q8RXB1YkxheW91dFBhZ2U+LAogICAgdmFsIHNuYXBzaG90SWQ6IEludAopIDogU2VyaWFsaXphYmxlCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJMYXlvdXRQYWdlKAogICAgdmFsIGluZGV4OiBJbnQsCiAgICB2YWwgY29tbWFuZHM6IExpc3Q8RXB1YkRyYXdDb21tYW5kPiwKICAgIHZhbCBoZWlnaHQ6IEZsb2F0LAogICAgdmFsIHNuYXBzaG90SWQ6IEludAopIDogU2VyaWFsaXphYmxlCgppbnRlcm5hbCBzZWFsZWQgY2xhc3MgRXB1YkRyYXdDb21tYW5kIDogU2VyaWFsaXphYmxlIHsKICAgIGFic3RyYWN0IHZhbCBzb3VyY2VQYXRoOiBTdHJpbmcKfQoKaW50ZXJuYWwgZGF0YSBjbGFzcyBFcHViUGFnZUNvbG9yKAogICAgdmFsIGNvbG9yOiBJbnQsCiAgICBvdmVycmlkZSB2YWwgc291cmNlUGF0aDogU3RyaW5nCikgOiBFcHViRHJhd0NvbW1hbmQoKQoKaW50ZXJuYWwgZGF0YSBjbGFzcyBFcHViVGV4dFJ1bigKICAgIHZhbCB0ZXh0OiBTdHJpbmcsCiAgICB2YWwgeDogRmxvYXQsCiAgICB2YWwgeTogRmxvYXQsCiAgICB2YWwgYmFzZWxpbmU6IEZsb2F0LAogICAgdmFsIHdpZHRoOiBGbG9hdCwKICAgIHZhbCBoZWlnaHQ6IEZsb2F0LAogICAgdmFsIHNpemU6IEZsb2F0LAogICAgdmFsIGNvbG9yOiBJbnQ/LAogICAgdmFsIGJhY2tncm91bmRDb2xvcjogSW50PywKICAgIHZhbCBib2xkOiBCb29sZWFuLAogICAgdmFsIGl0YWxpYzogQm9vbGVhbiwKICAgIEBUcmFuc2llbnQKICAgIHZhbCB0eXBlZmFjZTogVHlwZWZhY2U/LAogICAgdmFsIHVuZGVybGluZTogQm9vbGVhbiwKICAgIHZhbCBvdmVybGluZTogQm9vbGVhbiwKICAgIHZhbCBzdHJpa2VUaHJvdWdoOiBCb29sZWFuLAogICAgdmFsIGRlY29yYXRpb25Db2xvcjogSW50PywKICAgIHZhbCBkZWNvcmF0aW9uU3R5bGU6IFN0cmluZz8sCiAgICB2YWwgYmFzZWxpbmVTaGlmdDogRmxvYXQsCiAgICB2YWwgYmFja2dyb3VuZFJhZGl1czogRmxvYXQsCiAgICB2YWwgYmFja2dyb3VuZFBhZGRpbmdMZWZ0OiBGbG9hdCwKICAgIHZhbCBiYWNrZ3JvdW5kUGFkZGluZ1RvcDogRmxvYXQsCiAgICB2YWwgYmFja2dyb3VuZFBhZGRpbmdSaWdodDogRmxvYXQsCiAgICB2YWwgYmFja2dyb3VuZFBhZGRpbmdCb3R0b206IEZsb2F0LAogICAgdmFsIHNoYWRvdzogRXB1YlNoYWRvdz8sCiAgICB2YWwgbGlua0hyZWY6IFN0cmluZz8sCiAgICBvdmVycmlkZSB2YWwgc291cmNlUGF0aDogU3RyaW5nCikgOiBFcHViRHJhd0NvbW1hbmQoKQoKaW50ZXJuYWwgZGF0YSBjbGFzcyBFcHViSW1hZ2VCb3goCiAgICB2YWwgc3JjOiBTdHJpbmcsCiAgICB2YWwgeDogRmxvYXQsCiAgICB2YWwgeTogRmxvYXQsCiAgICB2YWwgd2lkdGg6IEZsb2F0LAogICAgdmFsIGhlaWdodDogRmxvYXQsCiAgICB2YWwgaXNCYWNrZ3JvdW5kOiBCb29sZWFuLAogICAgb3ZlcnJpZGUgdmFsIHNvdXJjZVBhdGg6IFN0cmluZywKICAgIHZhbCBiYWNrZ3JvdW5kU2l6ZTogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgYmFja2dyb3VuZFBvc2l0aW9uOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBiYWNrZ3JvdW5kUmVwZWF0OiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBmaWx0ZXJCcmlnaHRuZXNzOiBGbG9hdD8gPSBudWxsLAogICAgdmFsIG9iamVjdEZpdDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgb2JqZWN0UG9zaXRpb246IFN0cmluZz8gPSBudWxsLAogICAgdmFsIGxpbmtIcmVmOiBTdHJpbmc/ID0gbnVsbAopIDogRXB1YkRyYXdDb21tYW5kKCkKCmludGVybmFsIGRhdGEgY2xhc3MgRXB1YkxpbmtBcmVhKAogICAgdmFsIGhyZWY6IFN0cmluZywKICAgIHZhbCB4OiBGbG9hdCwKICAgIHZhbCB5OiBGbG9hdCwKICAgIHZhbCB3aWR0aDogRmxvYXQsCiAgICB2YWwgaGVpZ2h0OiBGbG9hdCwKICAgIG92ZXJyaWRlIHZhbCBzb3VyY2VQYXRoOiBTdHJpbmcKKSA6IEVwdWJEcmF3Q29tbWFuZCgpCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJCbG9ja0JveCgKICAgIHZhbCB4OiBGbG9hdCwKICAgIHZhbCB5OiBGbG9hdCwKICAgIHZhbCB3aWR0aDogRmxvYXQsCiAgICB2YWwgaGVpZ2h0OiBGbG9hdCwKICAgIHZhbCBjbGlwVG9wOiBCb29sZWFuLAogICAgdmFsIGNsaXBCb3R0b206IEJvb2xlYW4sCiAgICB2YWwgYmFja2dyb3VuZENvbG9yOiBJbnQ/LAogICAgdmFsIGJvcmRlckNvbG9yOiBJbnQ/LAogICAgdmFsIGJvcmRlcldpZHRoOiBGbG9hdCwKICAgIHZhbCBib3JkZXJTdHlsZTogU3RyaW5nPywKICAgIHZhbCBib3JkZXI6IEVwdWJCb3JkZXI/LAogICAgdmFsIHJhZGl1czogRmxvYXQsCiAgICB2YWwgc2hhZG93OiBFcHViU2hhZG93PywKICAgIG92ZXJyaWRlIHZhbCBzb3VyY2VQYXRoOiBTdHJpbmcKKSA6IEVwdWJEcmF3Q29tbWFuZCgpCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJTaGFkb3coCiAgICB2YWwgZHg6IEZsb2F0LAogICAgdmFsIGR5OiBGbG9hdCwKICAgIHZhbCBibHVyOiBGbG9hdCwKICAgIHZhbCBjb2xvcjogSW50CikgOiBTZXJpYWxpemFibGUKCmludGVybmFsIGRhdGEgY2xhc3MgRXB1YkJvcmRlcigKICAgIHZhbCB0b3A6IEVwdWJCb3JkZXJTaWRlLAogICAgdmFsIHJpZ2h0OiBFcHViQm9yZGVyU2lkZSwKICAgIHZhbCBib3R0b206IEVwdWJCb3JkZXJTaWRlLAogICAgdmFsIGxlZnQ6IEVwdWJCb3JkZXJTaWRlLAogICAgdmFsIHJhZGl1czogRXB1YkJvcmRlclJhZGl1cwopIDogU2VyaWFsaXphYmxlCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJCb3JkZXJTaWRlKAogICAgdmFsIHdpZHRoOiBGbG9hdCwKICAgIHZhbCBjb2xvcjogSW50PywKICAgIHZhbCBzdHlsZTogU3RyaW5nPwopIDogU2VyaWFsaXphYmxlCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJCb3JkZXJSYWRpdXMoCiAgICB2YWwgdG9wTGVmdDogRmxvYXQsCiAgICB2YWwgdG9wUmlnaHQ6IEZsb2F0LAogICAgdmFsIGJvdHRvbVJpZ2h0OiBGbG9hdCwKICAgIHZhbCBib3R0b21MZWZ0OiBGbG9hdAopIDogU2VyaWFsaXphYmxlCgppbnRlcm5hbCBkYXRhIGNsYXNzIEVwdWJSdWxlTGluZSgKICAgIHZhbCB4OiBGbG9hdCwKICAgIHZhbCB5OiBGbG9hdCwKICAgIHZhbCB3aWR0aDogRmxvYXQsCiAgICB2YWwgc3Ryb2tlV2lkdGg6IEZsb2F0LAogICAgdmFsIGNvbG9yOiBJbnQ/LAogICAgb3ZlcnJpZGUgdmFsIHNvdXJjZVBhdGg6IFN0cmluZwopIDogRXB1YkRyYXdDb21tYW5kKCkKCmludGVybmFsIGRhdGEgY2xhc3MgRXB1YkJ1bGxldCgKICAgIHZhbCB0ZXh0OiBTdHJpbmcsCiAgICB2YWwgeDogRmxvYXQsCiAgICB2YWwgYmFzZWxpbmU6IEZsb2F0LAogICAgdmFsIHNpemU6IEZsb2F0LAogICAgdmFsIGNvbG9yOiBJbnQ/LAogICAgb3ZlcnJpZGUgdmFsIHNvdXJjZVBhdGg6IFN0cmluZwopIDogRXB1YkRyYXdDb21tYW5kKCkK
+package io.legado.app.model.localBook
+
+import android.graphics.Typeface
+import java.io.Serializable
+
+internal data class EpubLayoutDocument(
+    val href: String,
+    val pages: List<EpubLayoutPage>,
+    val snapshotId: Int
+) : Serializable
+
+internal data class EpubLayoutPage(
+    val index: Int,
+    val commands: List<EpubDrawCommand>,
+    val height: Float,
+    val snapshotId: Int
+) : Serializable
+
+internal sealed class EpubDrawCommand : Serializable {
+    abstract val sourcePath: String
+}
+
+internal data class EpubPageColor(
+    val color: Int,
+    override val sourcePath: String
+) : EpubDrawCommand()
+
+internal data class EpubTextRun(
+    val text: String,
+    val x: Float,
+    val y: Float,
+    val baseline: Float,
+    val width: Float,
+    val height: Float,
+    val size: Float,
+    val color: Int?,
+    val backgroundColor: Int?,
+    val bold: Boolean,
+    val italic: Boolean,
+    @Transient
+    val typeface: Typeface?,
+    val underline: Boolean,
+    val overline: Boolean,
+    val strikeThrough: Boolean,
+    val decorationColor: Int?,
+    val decorationStyle: String?,
+    val baselineShift: Float,
+    val backgroundRadius: Float,
+    val backgroundPaddingLeft: Float,
+    val backgroundPaddingTop: Float,
+    val backgroundPaddingRight: Float,
+    val backgroundPaddingBottom: Float,
+    val shadow: EpubShadow?,
+    val linkHref: String?,
+    override val sourcePath: String
+) : EpubDrawCommand()
+
+internal data class EpubImageBox(
+    val src: String,
+    val x: Float,
+    val y: Float,
+    val width: Float,
+    val height: Float,
+    val isBackground: Boolean,
+    override val sourcePath: String,
+    val backgroundSize: String? = null,
+    val backgroundPosition: String? = null,
+    val backgroundRepeat: String? = null,
+    val filterBrightness: Float? = null,
+    val objectFit: String? = null,
+    val objectPosition: String? = null,
+    val linkHref: String? = null
+) : EpubDrawCommand()
+
+internal data class EpubLinkArea(
+    val href: String,
+    val x: Float,
+    val y: Float,
+    val width: Float,
+    val height: Float,
+    override val sourcePath: String
+) : EpubDrawCommand()
+
+internal data class EpubBlockBox(
+    val x: Float,
+    val y: Float,
+    val width: Float,
+    val height: Float,
+    val clipTop: Boolean,
+    val clipBottom: Boolean,
+    val backgroundColor: Int?,
+    val borderColor: Int?,
+    val borderWidth: Float,
+    val borderStyle: String?,
+    val border: EpubBorder?,
+    val radius: Float,
+    val shadow: EpubShadow?,
+    override val sourcePath: String
+) : EpubDrawCommand()
+
+internal data class EpubShadow(
+    val dx: Float,
+    val dy: Float,
+    val blur: Float,
+    val color: Int
+) : Serializable
+
+internal data class EpubBorder(
+    val top: EpubBorderSide,
+    val right: EpubBorderSide,
+    val bottom: EpubBorderSide,
+    val left: EpubBorderSide,
+    val radius: EpubBorderRadius
+) : Serializable
+
+internal data class EpubBorderSide(
+    val width: Float,
+    val color: Int?,
+    val style: String?
+) : Serializable
+
+internal data class EpubBorderRadius(
+    val topLeft: Float,
+    val topRight: Float,
+    val bottomRight: Float,
+    val bottomLeft: Float
+) : Serializable
+
+internal data class EpubRuleLine(
+    val x: Float,
+    val y: Float,
+    val width: Float,
+    val strokeWidth: Float,
+    val color: Int?,
+    override val sourcePath: String
+) : EpubDrawCommand()
+
+internal data class EpubBullet(
+    val text: String,
+    val x: Float,
+    val baseline: Float,
+    val size: Float,
+    val color: Int?,
+    override val sourcePath: String
+) : EpubDrawCommand()

@@ -1,1 +1,96 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vawoKaW1wb3J0IG9yZy5qc291cC5Kc291cAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJUZXh0Q29udGVudEZvcm1hdHRlclRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYGZvcm1hdHMgdmlzaWJsZSB0ZXh0IHdpdGhvdXQgdGhlIGxlZ2FjeSB1c2VodG1sIHdyYXBwZXJgKCkgewogICAgICAgIHZhbCBvdXRwdXQgPSBmb3JtYXQoCiAgICAgICAgICAgICIiIgogICAgICAgICAgICA8ZGl2PjxzcGFuPuesrOS4gOautTwvc3Bhbj48L2Rpdj4KICAgICAgICAgICAgPHNjcmlwdD5kYW5nZXJvdXMoKTwvc2NyaXB0PgogICAgICAgICAgICA8c3R5bGU+LmhpZGRlbiB7IGRpc3BsYXk6IG5vbmU7IH08L3N0eWxlPgogICAgICAgICAgICA8bGluayByZWw9InN0eWxlc2hlZXQiIGhyZWY9ImJvb2suY3NzIj4KICAgICAgICAgICAgPG1ldGEgbmFtZT0ieCIgY29udGVudD0ieSI+CiAgICAgICAgICAgICIiIi50cmltSW5kZW50KCkKICAgICAgICApCgogICAgICAgIGFzc2VydFRydWUob3V0cHV0LmNvbnRhaW5zKCLnrKzkuIDmrrUiKSkKICAgICAgICBhc3NlcnRGYWxzZShvdXRwdXQuY29udGFpbnMoIjx1c2VodG1sIiwgaWdub3JlQ2FzZSA9IHRydWUpKQogICAgICAgIGFzc2VydEZhbHNlKG91dHB1dC5jb250YWlucygiZGFuZ2Vyb3VzIikpCiAgICAgICAgYXNzZXJ0RmFsc2Uob3V0cHV0LmNvbnRhaW5zKCJkaXNwbGF5OiBub25lIikpCiAgICAgICAgYXNzZXJ0RmFsc2Uob3V0cHV0LmNvbnRhaW5zKCI8ZGl2IiwgaWdub3JlQ2FzZSA9IHRydWUpKQogICAgICAgIGFzc2VydEZhbHNlKG91dHB1dC5jb250YWlucygiPHNwYW4iLCBpZ25vcmVDYXNlID0gdHJ1ZSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBga2VlcHMgb25seSB2YWxpZCBpbWFnZSBzb3VyY2VzYCgpIHsKICAgICAgICB2YWwgb3V0cHV0ID0gZm9ybWF0KAogICAgICAgICAgICAiIiIKICAgICAgICAgICAgPHA+5Zu+54mHPC9wPgogICAgICAgICAgICA8aW1nIHNyYz0iaW1hZ2VzL2EucG5nIiBhbHQ9IuivtOaYjiIgd2lkdGg9IjY0MCIgZGF0YS1leHRyYT0iZGlzY2FyZCI+CiAgICAgICAgICAgIDxpbWcgYWx0PSJtaXNzaW5nIHNvdXJjZSI+CiAgICAgICAgICAgICIiIi50cmltSW5kZW50KCkKICAgICAgICApCgogICAgICAgIGFzc2VydFRydWUob3V0cHV0LmNvbnRhaW5zKCI8aW1nIHNyYz1cImltYWdlcy9hLnBuZ1wiPiIpKQogICAgICAgIGFzc2VydEZhbHNlKG91dHB1dC5jb250YWlucygiYWx0PSIpKQogICAgICAgIGFzc2VydEZhbHNlKG91dHB1dC5jb250YWlucygid2lkdGg9IikpCiAgICAgICAgYXNzZXJ0RmFsc2Uob3V0cHV0LmNvbnRhaW5zKCJkYXRhLWV4dHJhPSIpKQogICAgICAgIGFzc2VydEZhbHNlKG91dHB1dC5jb250YWlucygibWlzc2luZyBzb3VyY2UiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGByZW1vdmVzIGhpZGRlbiBjb250ZW50IGFuZCBkdXBsaWNhdGUgc3ludGhldGljIGNvdmVyc2AoKSB7CiAgICAgICAgdmFsIG91dHB1dCA9IGZvcm1hdCgKICAgICAgICAgICAgIiIiCiAgICAgICAgICAgIDxwIGhpZGRlbj5oaWRkZW4gYnkgYXR0cmlidXRlPC9wPgogICAgICAgICAgICA8cCBzdHlsZT0iZGlzcGxheTpub25lIj5oaWRkZW4gY29tcGFjdDwvcD4KICAgICAgICAgICAgPHAgc3R5bGU9ImRpc3BsYXk6IG5vbmUiPmhpZGRlbiBzcGFjZWQ8L3A+CiAgICAgICAgICAgIDxpbWcgc3JjPSJjb3Zlci5qcGVnIj4KICAgICAgICAgICAgPHA+5Y+v6KeB5q2j5paHPC9wPgogICAgICAgICAgICA8aW1nIHNyYz0iY292ZXIuanBlZyI+CiAgICAgICAgICAgICIiIi50cmltSW5kZW50KCkKICAgICAgICApCgogICAgICAgIGFzc2VydFRydWUob3V0cHV0LmNvbnRhaW5zKCLlj6/op4HmraPmlociKSkKICAgICAgICBhc3NlcnRGYWxzZShvdXRwdXQuY29udGFpbnMoImhpZGRlbiBieSBhdHRyaWJ1dGUiKSkKICAgICAgICBhc3NlcnRGYWxzZShvdXRwdXQuY29udGFpbnMoImhpZGRlbiBjb21wYWN0IikpCiAgICAgICAgYXNzZXJ0RmFsc2Uob3V0cHV0LmNvbnRhaW5zKCJoaWRkZW4gc3BhY2VkIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIFJlZ2V4KCI8aW1nIHNyYz1cXFwiY292ZXJcXC5qcGVnXFxcIj4iKS5maW5kQWxsKG91dHB1dCkuY291bnQoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGByZW1vdmluZyBydWJ5IGFubm90YXRpb25zIGtlZXBzIGFkamFjZW50IGJhc2UgdGV4dCBjb250aW51b3VzYCgpIHsKICAgICAgICB2YWwgb3V0cHV0ID0gZm9ybWF0KAogICAgICAgICAgICAi5YmNPHJ1Ynk+5ryiPHJwPu+8iDwvcnA+PHJ0PuOBi+OCkzwvcnQ+PHJwPu+8iTwvcnA+PC9ydWJ5PuW+jCIsCiAgICAgICAgICAgIHJlbW92ZVJ1YnlBbm5vdGF0aW9ucyA9IHRydWUKICAgICAgICApCgogICAgICAgIGFzc2VydFRydWUob3V0cHV0LmNvbnRhaW5zKCLliY3mvKLlvowiKSkKICAgICAgICBhc3NlcnRGYWxzZShvdXRwdXQuY29udGFpbnMoIuOBi+OCkyIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGtlZXBpbmcgcnVieSBhbm5vdGF0aW9ucyBwcmVzZXJ2ZXMgYmFzZSBhbmQgcHJvbnVuY2lhdGlvbiB0ZXh0YCgpIHsKICAgICAgICB2YWwgb3V0cHV0ID0gZm9ybWF0KAogICAgICAgICAgICAi5YmNPHJ1Ynk+5ryiPHJwPu+8iDwvcnA+PHJ0PuOBi+OCkzwvcnQ+PHJwPu+8iTwvcnA+PC9ydWJ5PuW+jCIsCiAgICAgICAgICAgIHJlbW92ZVJ1YnlBbm5vdGF0aW9ucyA9IGZhbHNlCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRUcnVlKG91dHB1dC5jb250YWlucygi5YmNIikpCiAgICAgICAgYXNzZXJ0VHJ1ZShvdXRwdXQuY29udGFpbnMoIua8oiIpKQogICAgICAgIGFzc2VydFRydWUob3V0cHV0LmNvbnRhaW5zKCLjgYvjgpMiKSkKICAgICAgICBhc3NlcnRUcnVlKG91dHB1dC5jb250YWlucygi5b6MIikpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZm9ybWF0KGh0bWw6IFN0cmluZywgcmVtb3ZlUnVieUFubm90YXRpb25zOiBCb29sZWFuID0gZmFsc2UpOiBTdHJpbmcgewogICAgICAgIHZhbCBlbGVtZW50cyA9IEpzb3VwLnBhcnNlQm9keUZyYWdtZW50KGh0bWwpLnNlbGVjdCgiYm9keSIpCiAgICAgICAgcmV0dXJuIEVwdWJUZXh0Q29udGVudEZvcm1hdHRlci5mb3JtYXQoZWxlbWVudHMsIHJlbW92ZVJ1YnlBbm5vdGF0aW9ucykKICAgIH0KfQo=
+package io.legado.app.model.localBook
+
+import org.jsoup.Jsoup
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubTextContentFormatterTest {
+
+    @Test
+    fun `formats visible text without the legacy usehtml wrapper`() {
+        val output = format(
+            """
+            <div><span>第一段</span></div>
+            <script>dangerous()</script>
+            <style>.hidden { display: none; }</style>
+            <link rel="stylesheet" href="book.css">
+            <meta name="x" content="y">
+            """.trimIndent()
+        )
+
+        assertTrue(output.contains("第一段"))
+        assertFalse(output.contains("<usehtml", ignoreCase = true))
+        assertFalse(output.contains("dangerous"))
+        assertFalse(output.contains("display: none"))
+        assertFalse(output.contains("<div", ignoreCase = true))
+        assertFalse(output.contains("<span", ignoreCase = true))
+    }
+
+    @Test
+    fun `keeps only valid image sources`() {
+        val output = format(
+            """
+            <p>图片</p>
+            <img src="images/a.png" alt="说明" width="640" data-extra="discard">
+            <img alt="missing source">
+            """.trimIndent()
+        )
+
+        assertTrue(output.contains("<img src=\"images/a.png\">"))
+        assertFalse(output.contains("alt="))
+        assertFalse(output.contains("width="))
+        assertFalse(output.contains("data-extra="))
+        assertFalse(output.contains("missing source"))
+    }
+
+    @Test
+    fun `removes hidden content and duplicate synthetic covers`() {
+        val output = format(
+            """
+            <p hidden>hidden by attribute</p>
+            <p style="display:none">hidden compact</p>
+            <p style="display: none">hidden spaced</p>
+            <img src="cover.jpeg">
+            <p>可见正文</p>
+            <img src="cover.jpeg">
+            """.trimIndent()
+        )
+
+        assertTrue(output.contains("可见正文"))
+        assertFalse(output.contains("hidden by attribute"))
+        assertFalse(output.contains("hidden compact"))
+        assertFalse(output.contains("hidden spaced"))
+        assertEquals(1, Regex("<img src=\\\"cover\\.jpeg\\\">").findAll(output).count())
+    }
+
+    @Test
+    fun `removing ruby annotations keeps adjacent base text continuous`() {
+        val output = format(
+            "前<ruby>漢<rp>（</rp><rt>かん</rt><rp>）</rp></ruby>後",
+            removeRubyAnnotations = true
+        )
+
+        assertTrue(output.contains("前漢後"))
+        assertFalse(output.contains("かん"))
+    }
+
+    @Test
+    fun `keeping ruby annotations preserves base and pronunciation text`() {
+        val output = format(
+            "前<ruby>漢<rp>（</rp><rt>かん</rt><rp>）</rp></ruby>後",
+            removeRubyAnnotations = false
+        )
+
+        assertTrue(output.contains("前"))
+        assertTrue(output.contains("漢"))
+        assertTrue(output.contains("かん"))
+        assertTrue(output.contains("後"))
+    }
+
+    private fun format(html: String, removeRubyAnnotations: Boolean = false): String {
+        val elements = Jsoup.parseBodyFragment(html).select("body")
+        return EpubTextContentFormatter.format(elements, removeRubyAnnotations)
+    }
+}

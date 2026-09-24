@@ -1,1 +1,21 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5hbmltYXRpb25zCgppbXBvcnQgYW5kcm9pZC5hbmltYXRpb24uQW5pbWF0b3IKaW1wb3J0IGFuZHJvaWQuYW5pbWF0aW9uLk9iamVjdEFuaW1hdG9yCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwoKCmNsYXNzIFNjYWxlSW5BbmltYXRpb24gQEp2bU92ZXJsb2FkcyBjb25zdHJ1Y3Rvcihwcml2YXRlIHZhbCBtRnJvbTogRmxvYXQgPSBERUZBVUxUX1NDQUxFX0ZST00pIDoKICAgIEJhc2VBbmltYXRpb24gewoKICAgIG92ZXJyaWRlIGZ1biBnZXRBbmltYXRvcnModmlldzogVmlldyk6IEFycmF5PEFuaW1hdG9yPiB7CiAgICAgICAgdmFsIHNjYWxlWCA9IE9iamVjdEFuaW1hdG9yLm9mRmxvYXQodmlldywgInNjYWxlWCIsIG1Gcm9tLCAxZikKICAgICAgICB2YWwgc2NhbGVZID0gT2JqZWN0QW5pbWF0b3Iub2ZGbG9hdCh2aWV3LCAic2NhbGVZIiwgbUZyb20sIDFmKQogICAgICAgIHJldHVybiBhcnJheU9mKHNjYWxlWCwgc2NhbGVZKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewoKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBERUZBVUxUX1NDQUxFX0ZST00gPSAuNWYKICAgIH0KfQo=
+package io.legado.app.base.adapter.animations
+
+import android.animation.Animator
+import android.animation.ObjectAnimator
+import android.view.View
+
+
+class ScaleInAnimation @JvmOverloads constructor(private val mFrom: Float = DEFAULT_SCALE_FROM) :
+    BaseAnimation {
+
+    override fun getAnimators(view: View): Array<Animator> {
+        val scaleX = ObjectAnimator.ofFloat(view, "scaleX", mFrom, 1f)
+        val scaleY = ObjectAnimator.ofFloat(view, "scaleY", mFrom, 1f)
+        return arrayOf(scaleX, scaleY)
+    }
+
+    companion object {
+
+        private const val DEFAULT_SCALE_FROM = .5f
+    }
+}

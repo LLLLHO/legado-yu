@@ -1,1 +1,73 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wZXJtaXNzaW9uCgppbXBvcnQgYW5kcm9pZC5vcy5IYW5kbGVyCmltcG9ydCBhbmRyb2lkLm9zLkxvb3BlcgppbXBvcnQgamF2YS51dGlsLioKCmludGVybmFsIG9iamVjdCBSZXF1ZXN0TWFuYWdlciA6IE9uUGVybWlzc2lvbnNSZXN1bHRDYWxsYmFjayB7CgogICAgcHJpdmF0ZSB2YXIgcmVxdWVzdHM6IFN0YWNrPFJlcXVlc3Q+PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHJlcXVlc3Q6IFJlcXVlc3Q/ID0gbnVsbAoKICAgIHByaXZhdGUgdmFsIGhhbmRsZXIgPSBIYW5kbGVyKExvb3Blci5nZXRNYWluTG9vcGVyKCkpCgogICAgcHJpdmF0ZSB2YWwgcmVxdWVzdFJ1bm5hYmxlID0gUnVubmFibGUgewogICAgICAgIHJlcXVlc3Q/LnN0YXJ0KCkKICAgIH0KCiAgICBwcml2YXRlIHZhbCBpc0N1cnJlbnRSZXF1ZXN0SW52YWxpZDogQm9vbGVhbgogICAgICAgIGdldCgpID0gcmVxdWVzdD8ubGV0IHsgU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkgLSBpdC5yZXF1ZXN0VGltZSA+IDUgKiAxMDAwTCB9ID86IHRydWUKCiAgICBpbml0IHsKICAgICAgICBSZXF1ZXN0UGx1Z2lucy5zZXRPblBlcm1pc3Npb25zUmVzdWx0Q2FsbGJhY2sodGhpcykKICAgIH0KCiAgICBmdW4gcHVzaFJlcXVlc3QocmVxdWVzdDogUmVxdWVzdD8pIHsKICAgICAgICBpZiAocmVxdWVzdCA9PSBudWxsKSByZXR1cm4KCiAgICAgICAgaWYgKHJlcXVlc3RzID09IG51bGwpIHsKICAgICAgICAgICAgcmVxdWVzdHMgPSBTdGFjaygpCiAgICAgICAgfQoKICAgICAgICByZXF1ZXN0cz8ubGV0IHsKICAgICAgICAgICAgdmFsIGluZGV4ID0gaXQuaW5kZXhPZihyZXF1ZXN0KQogICAgICAgICAgICBpZiAoaW5kZXggPj0gMCkgewogICAgICAgICAgICAgICAgdmFsIHRvID0gaXQuc2l6ZSAtIDEKICAgICAgICAgICAgICAgIGlmIChpbmRleCAhPSB0bykgewogICAgICAgICAgICAgICAgICAgIEBTdXBwcmVzcygiTlVMTEFCSUxJVFlfTUlTTUFUQ0hfQkFTRURfT05fSkFWQV9BTk5PVEFUSU9OUyIpCiAgICAgICAgICAgICAgICAgICAgQ29sbGVjdGlvbnMuc3dhcChyZXF1ZXN0cywgaW5kZXgsIHRvKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaXQucHVzaChyZXF1ZXN0KQogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoIWl0LmVtcHR5KCkgJiYgaXNDdXJyZW50UmVxdWVzdEludmFsaWQpIHsKICAgICAgICAgICAgICAgIHRoaXMucmVxdWVzdCA9IGl0LnBvcCgpCiAgICAgICAgICAgICAgICBoYW5kbGVyLnBvc3QocmVxdWVzdFJ1bm5hYmxlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHN0YXJ0TmV4dFJlcXVlc3QoKSB7CiAgICAgICAgcmVxdWVzdD8uY2xlYXIoKQogICAgICAgIHJlcXVlc3QgPSBudWxsCgogICAgICAgIHJlcXVlc3RzPy5sZXQgewogICAgICAgICAgICByZXF1ZXN0ID0gaWYgKGl0LmVtcHR5KCkpIG51bGwgZWxzZSBpdC5wb3AoKQogICAgICAgICAgICByZXF1ZXN0Py5sZXQgeyBoYW5kbGVyLnBvc3QocmVxdWVzdFJ1bm5hYmxlKSB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblBlcm1pc3Npb25zR3JhbnRlZCgpIHsKICAgICAgICBzdGFydE5leHRSZXF1ZXN0KCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25QZXJtaXNzaW9uc0RlbmllZChkZW5pZWRQZXJtaXNzaW9uczogQXJyYXk8U3RyaW5nPj8pIHsKICAgICAgICBzdGFydE5leHRSZXF1ZXN0KCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25FcnJvcihlOiBFeGNlcHRpb24pIHsKICAgICAgICBzdGFydE5leHRSZXF1ZXN0KCkKICAgIH0KCn0K
+package io.legado.app.lib.permission
+
+import android.os.Handler
+import android.os.Looper
+import java.util.*
+
+internal object RequestManager : OnPermissionsResultCallback {
+
+    private var requests: Stack<Request>? = null
+    private var request: Request? = null
+
+    private val handler = Handler(Looper.getMainLooper())
+
+    private val requestRunnable = Runnable {
+        request?.start()
+    }
+
+    private val isCurrentRequestInvalid: Boolean
+        get() = request?.let { System.currentTimeMillis() - it.requestTime > 5 * 1000L } ?: true
+
+    init {
+        RequestPlugins.setOnPermissionsResultCallback(this)
+    }
+
+    fun pushRequest(request: Request?) {
+        if (request == null) return
+
+        if (requests == null) {
+            requests = Stack()
+        }
+
+        requests?.let {
+            val index = it.indexOf(request)
+            if (index >= 0) {
+                val to = it.size - 1
+                if (index != to) {
+                    @Suppress("NULLABILITY_MISMATCH_BASED_ON_JAVA_ANNOTATIONS")
+                    Collections.swap(requests, index, to)
+                }
+            } else {
+                it.push(request)
+            }
+
+            if (!it.empty() && isCurrentRequestInvalid) {
+                this.request = it.pop()
+                handler.post(requestRunnable)
+            }
+        }
+    }
+
+    private fun startNextRequest() {
+        request?.clear()
+        request = null
+
+        requests?.let {
+            request = if (it.empty()) null else it.pop()
+            request?.let { handler.post(requestRunnable) }
+        }
+    }
+
+    override fun onPermissionsGranted() {
+        startNextRequest()
+    }
+
+    override fun onPermissionsDenied(deniedPermissions: Array<String>?) {
+        startNextRequest()
+    }
+
+    override fun onError(e: Exception) {
+        startNextRequest()
+    }
+
+}

@@ -1,1 +1,8 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EuZW50aXRpZXMKCmRhdGEgY2xhc3MgTWFuZ2FDb250ZW50KAogICAgdmFsIHBvczogSW50LAogICAgdmFsIGl0ZW1zOiBMaXN0PEFueT4sCiAgICB2YWwgY3VyRmluaXNoOiBCb29sZWFuLAogICAgdmFsIG5leHRGaW5pc2g6IEJvb2xlYW4KKQo=
+package io.legado.app.ui.book.manga.entities
+
+data class MangaContent(
+    val pos: Int,
+    val items: List<Any>,
+    val curFinish: Boolean,
+    val nextFinish: Boolean
+)

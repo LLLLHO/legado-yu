@@ -1,1 +1,272 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS5lbnRpdGllcy5GZHN0SGVhZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzLkZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzLktGOFBvcwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS5lbnRpdGllcy5LRjhSZXNvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS5lbnRpdGllcy5LRjhTZWN0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzLk1vYmlFbnRyeUhlYWRlcnMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkuZW50aXRpZXMuTkNYCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzLlNrZWxldG9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzLlRPQwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS51dGlscy5yZWFkU3RyaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLnV0aWxzLnJlYWRVSW50MzIKaW1wb3J0IGphdmEubmlvLkJ5dGVCdWZmZXIKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKCi8qKgogKiBLaW5kbGUgRm9ybWF0IDggQm9vawogKi8KQFN1cHByZXNzKCJTcGVsbENoZWNraW5nSW5zcGVjdGlvbiIpCmNsYXNzIEtGOEJvb2soCiAgICBwZGJGaWxlOiBQREJGaWxlLAogICAgaGVhZGVyczogTW9iaUVudHJ5SGVhZGVycywKICAgIGtmOEJvdW5kYXJ5T2Zmc2V0OiBJbnQsCiAgICByZXNvdXJjZVN0YXJ0OiBJbnQKKSA6IE1vYmlCb29rKHBkYkZpbGUsIGhlYWRlcnMsIGtmOEJvdW5kYXJ5T2Zmc2V0LCByZXNvdXJjZVN0YXJ0KSB7CgogICAgcHJpdmF0ZSB2YXIgZmRzdFRhYmxlU3RhcnRzOiBJbnRBcnJheT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBmZHN0VGFibGVFbmRzOiBJbnRBcnJheT8gPSBudWxsCiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBza2VsVGFibGU6IExpc3Q8U2tlbGV0b24+CiAgICBwcml2YXRlIGxhdGVpbml0IHZhciBmcmFnVGFibGU6IExpc3Q8RnJhZ21lbnQ+CiAgICBwcml2YXRlIHZhciBrZjggPSBoZWFkZXJzLmtmOCEhCiAgICBsYXRlaW5pdCB2YXIgc2VjdGlvbnM6IExpc3Q8S0Y4U2VjdGlvbj4KICAgIGxhdGVpbml0IHZhciBzZWN0aW9uSWRNYXA6IExpbmtlZEhhc2hNYXA8SW50LCBBcnJheUxpc3Q8VE9DPj4KCiAgICBpbml0IHsKICAgICAgICByZWFkRmRzdFRhYmxlKCkKICAgICAgICByZWFkU2tlbFRhYmxlKCkKICAgICAgICByZWFkRnJhZ1RhYmxlKCkKICAgICAgICBwcm9jZXNzU2VjdGlvbnMoKQogICAgICAgIHByb2Nlc3NOQ1goKQogICAgICAgIHByb2Nlc3NTZWN0aW9uc01hcCgpCiAgICB9CgogICAgLyoqCiAgICAgKiDlu7rnq4sgc2VjdGlvbiBpZCAtPiB0b2Mg55qEIG1hcAogICAgICovCiAgICBwcml2YXRlIGZ1biBwcm9jZXNzU2VjdGlvbnNNYXAoKSB7CiAgICAgICAgc2VjdGlvbklkTWFwID0gbGlua2VkTWFwT2YoKQogICAgICAgIGlmICh0b2MgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgZnVuIGZtYXAoaXRlbTogVE9DKSB7CiAgICAgICAgICAgIHZhbCBpbmRleCA9IGdldEluZGV4QnlIcmVmKGl0ZW0uaHJlZikKICAgICAgICAgICAgaWYgKGluZGV4ID09IC0xKSByZXR1cm4KICAgICAgICAgICAgdmFsIGFycmF5ID0gc2VjdGlvbklkTWFwLmdldE9yUHV0KGluZGV4KSB7IGFycmF5TGlzdE9mKCkgfQogICAgICAgICAgICBhcnJheS5hZGQoaXRlbSkKICAgICAgICAgICAgaXRlbS5zdWJpdGVtcz8uZm9yRWFjaCg6OmZtYXApCiAgICAgICAgfQogICAgICAgIHRvYyEhLmZvckVhY2goOjpmbWFwKQogICAgfQoKICAgIGZ1biBwYXJzZVBvc1VSSShocmVmOiBTdHJpbmcpOiBLRjhQb3M/IHsKICAgICAgICB2YWwgbWF0Y2ggPSBraW5kbGVQb3NSZWdleC5maW5kKGhyZWYpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIGZpZCA9IG1hdGNoLmdyb3VwVmFsdWVzWzFdLnRvSW50KDMyKQogICAgICAgIHZhbCBvZmYgPSBtYXRjaC5ncm91cFZhbHVlc1syXS50b0ludCgzMikKICAgICAgICByZXR1cm4gS0Y4UG9zKGZpZCwgb2ZmKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlUmVzb3VyY2VVUkkoaHJlZjogU3RyaW5nKTogS0Y4UmVzb3VyY2U/IHsKICAgICAgICB2YWwgbWF0Y2ggPSBraW5kbGVSZXNvdXJjZVJlZ2V4LmZpbmQoaHJlZikgPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgcmVzb3VyY2VUeXBlID0gbWF0Y2guZ3JvdXBWYWx1ZXNbMV0KICAgICAgICB2YWwgaWQgPSBtYXRjaC5ncm91cFZhbHVlc1syXS50b0ludCgzMikKICAgICAgICB2YWwgdHlwZSA9IG1hdGNoLmdyb3VwVmFsdWVzWzNdCiAgICAgICAgcmV0dXJuIEtGOFJlc291cmNlKHJlc291cmNlVHlwZSwgaWQsIHR5cGUpCiAgICB9CgogICAgZnVuIGdldFJlc291cmNlQnlIcmVmKGhyZWY6IFN0cmluZyk6IEJ5dGVBcnJheT8gewogICAgICAgIHZhbCByZXNvdXJjZSA9IHBhcnNlUmVzb3VyY2VVUkkoaHJlZikgPzogcmV0dXJuIG51bGwKICAgICAgICBpZiAocmVzb3VyY2UucmVzb3VyY2VUeXBlID09ICJmbG93IikgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gZ2V0UmVzb3VyY2UocmVzb3VyY2UuaWQgLSAxKS5hcnJheSgpCiAgICB9CgogICAgZnVuIGdldFNlY3Rpb25CeUhyZWYoaHJlZjogU3RyaW5nKTogS0Y4U2VjdGlvbj8gewogICAgICAgIHZhbCBpbmRleCA9IGdldEluZGV4QnlIcmVmKGhyZWYpCiAgICAgICAgcmV0dXJuIHNlY3Rpb25zLmdldE9yTnVsbChpbmRleCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXRJbmRleEJ5SHJlZihocmVmOiBTdHJpbmcpOiBJbnQgewogICAgICAgIHZhbCBwb3MgPSBwYXJzZVBvc1VSSShocmVmKSA/OiByZXR1cm4gLTEKICAgICAgICByZXR1cm4gZ2V0SW5kZXhCeUZJRChwb3MuZmlkKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldEluZGV4QnlGSUQoZmlkOiBJbnQpOiBJbnQgewogICAgICAgIHJldHVybiBzZWN0aW9ucy5pbmRleE9mRmlyc3QgewogICAgICAgICAgICBpdC5mcmFncy5hbnkgeyBmcmFnIC0+CiAgICAgICAgICAgICAgICBmcmFnLmluZGV4ID09IGZpZAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBnZXRUZXh0QnlIcmVmKGhyZWY6IFN0cmluZywgbmV4dEhyZWY6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIHBvcyA9IHBhcnNlUG9zVVJJKGhyZWYpID86IHJldHVybiAiIgogICAgICAgIHZhbCBuZXh0UG9zID0gcGFyc2VQb3NVUkkobmV4dEhyZWYpID86IHJldHVybiAiIgogICAgICAgIHZhbCBpbmRleCA9IGdldEluZGV4QnlGSUQocG9zLmZpZCkKICAgICAgICB2YWwgbmV4dEluZGV4ID0gZ2V0SW5kZXhCeUZJRChuZXh0UG9zLmZpZCkKICAgICAgICB2YWwgc3RhcnRGaWQgPSBwb3MuZmlkCiAgICAgICAgdmFsIGVuZEZpZCA9IGlmIChpbmRleCA9PSBuZXh0SW5kZXgpIG5leHRQb3MuZmlkIGVsc2UgSW50Lk1BWF9WQUxVRQogICAgICAgIHZhbCBzZWN0aW9uID0gc2VjdGlvbnNbaW5kZXhdCiAgICAgICAgdmFsIHNrZWwgPSBzZWN0aW9uLnNrZWxldG9uCiAgICAgICAgdmFsIGRyb3BwZWRGcmFncyA9IHNlY3Rpb24uZnJhZ3MuZmlsdGVyIHsgaXQuaW5kZXggPCBzdGFydEZpZCB9CiAgICAgICAgdmFyIGRyb3BwZWRGcmFnc0xlbmd0aCA9IGRyb3BwZWRGcmFncy5zdW1PZiB7IGl0Lmxlbmd0aCB9CiAgICAgICAgdmFsIGZyYWdzID0gc2VjdGlvbi5mcmFncy5maWx0ZXIgeyBpdC5pbmRleCBpbiBzdGFydEZpZC4uZW5kRmlkIH0KICAgICAgICB2YWwgbGVuZ3RoID0gc2tlbC5sZW5ndGggKyBmcmFncy5zdW1PZiB7IGl0Lmxlbmd0aCB9CiAgICAgICAgdmFsIHJhdyA9IGdldFJhdyhza2VsLm9mZnNldCwgc2VjdGlvbi5sZW5ndGgpCiAgICAgICAgdmFsIGxhc3RGcmFnRHJvcHBlZExlbmd0aCA9CiAgICAgICAgICAgIGlmIChpbmRleCA9PSBuZXh0SW5kZXgpIGZyYWdzLmxhc3QoKS5sZW5ndGggLSBuZXh0UG9zLm9mZnNldCBlbHNlIDAKICAgICAgICB2YWwgc2tlbGV0b24gPSBCeXRlQXJyYXkobGVuZ3RoIC0gcG9zLm9mZnNldCAtIGxhc3RGcmFnRHJvcHBlZExlbmd0aCkKICAgICAgICB2YXIgbGVmdEJ5dGVzID0gc2tlbGV0b24uc2l6ZQogICAgICAgIHJhdy5jb3B5SW50byhza2VsZXRvbiwgMCwgMCwgc2tlbC5sZW5ndGgpCiAgICAgICAgbGVmdEJ5dGVzIC09IHNrZWwubGVuZ3RoCiAgICAgICAgZm9yICgoaSwgZnJhZykgaW4gZnJhZ3Mud2l0aEluZGV4KCkpIHsKICAgICAgICAgICAgdmFsIGlzRmlyc3RGcmFnID0gaSA9PSAwCiAgICAgICAgICAgIHZhbCBpc0xhc3RGcmFnID0gaSA9PSBmcmFncy5sYXN0SW5kZXgKICAgICAgICAgICAgdmFsIGluc2VydE9mZnNldCA9IGZyYWcuaW5zZXJ0T2Zmc2V0IC0gc2tlbC5vZmZzZXQgLSBkcm9wcGVkRnJhZ3NMZW5ndGgKICAgICAgICAgICAgdmFsIG9mZnNldCA9IHNrZWwubGVuZ3RoICsgZnJhZy5vZmZzZXQKICAgICAgICAgICAgc2tlbGV0b24uY29weUludG8oCiAgICAgICAgICAgICAgICBza2VsZXRvbiwKICAgICAgICAgICAgICAgIGluc2VydE9mZnNldCArIGZyYWcubGVuZ3RoIC0KICAgICAgICAgICAgICAgICAgICAgICAgKGlmIChpc0ZpcnN0RnJhZykgcG9zLm9mZnNldCBlbHNlIDApIC0KICAgICAgICAgICAgICAgICAgICAgICAgKGlmIChpc0xhc3RGcmFnKSBsYXN0RnJhZ0Ryb3BwZWRMZW5ndGggZWxzZSAwKSwKICAgICAgICAgICAgICAgIGluc2VydE9mZnNldCwKICAgICAgICAgICAgICAgIHNrZWxldG9uLnNpemUgLSBsZWZ0Qnl0ZXMKICAgICAgICAgICAgKQogICAgICAgICAgICByYXcuY29weUludG8oCiAgICAgICAgICAgICAgICBza2VsZXRvbiwKICAgICAgICAgICAgICAgIGluc2VydE9mZnNldCwKICAgICAgICAgICAgICAgIG9mZnNldCArIGlmIChpc0ZpcnN0RnJhZykgcG9zLm9mZnNldCBlbHNlIDAsCiAgICAgICAgICAgICAgICBvZmZzZXQgKyBmcmFnLmxlbmd0aCAtIGlmIChpc0xhc3RGcmFnKSBsYXN0RnJhZ0Ryb3BwZWRMZW5ndGggZWxzZSAwCiAgICAgICAgICAgICkKICAgICAgICAgICAgbGVmdEJ5dGVzIC09IGZyYWcubGVuZ3RoIC0KICAgICAgICAgICAgICAgICAgICAoaWYgKGlzRmlyc3RGcmFnKSBwb3Mub2Zmc2V0IGVsc2UgMCkgLQogICAgICAgICAgICAgICAgICAgIChpZiAoaXNMYXN0RnJhZyAmJiBpbmRleCA9PSBuZXh0SW5kZXgpIG5leHRQb3Mub2Zmc2V0IGVsc2UgMCkKICAgICAgICAgICAgaWYgKGlzRmlyc3RGcmFnKSB7CiAgICAgICAgICAgICAgICBkcm9wcGVkRnJhZ3NMZW5ndGggKz0gcG9zLm9mZnNldAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBTdHJpbmcoc2tlbGV0b24sIGNoYXJzZXQpCiAgICB9CgogICAgZnVuIGdldFNlY3Rpb25UZXh0KHNlY3Rpb246IEtGOFNlY3Rpb24pOiBTdHJpbmcgewogICAgICAgIHZhbCBza2VsID0gc2VjdGlvbi5za2VsZXRvbgogICAgICAgIHZhbCBmcmFncyA9IHNlY3Rpb24uZnJhZ3MKICAgICAgICB2YWwgbGVuZ3RoID0gc2VjdGlvbi5sZW5ndGgKICAgICAgICB2YWwgcmF3ID0gZ2V0UmF3KHNrZWwub2Zmc2V0LCBsZW5ndGgpCiAgICAgICAgdmFsIHNrZWxldG9uID0gQnl0ZUFycmF5KHJhdy5zaXplKQogICAgICAgIHZhciBsZWZ0Qnl0ZXMgPSByYXcuc2l6ZQogICAgICAgIHJhdy5jb3B5SW50byhza2VsZXRvbiwgMCwgMCwgc2tlbC5sZW5ndGgpCiAgICAgICAgbGVmdEJ5dGVzIC09IHNrZWwubGVuZ3RoCiAgICAgICAgZm9yIChmcmFnIGluIGZyYWdzKSB7CiAgICAgICAgICAgIHZhbCBpbnNlcnRPZmZzZXQgPSBmcmFnLmluc2VydE9mZnNldCAtIHNrZWwub2Zmc2V0CiAgICAgICAgICAgIHZhbCBvZmZzZXQgPSBza2VsLmxlbmd0aCArIGZyYWcub2Zmc2V0CiAgICAgICAgICAgIHNrZWxldG9uLmNvcHlJbnRvKAogICAgICAgICAgICAgICAgc2tlbGV0b24sCiAgICAgICAgICAgICAgICBpbnNlcnRPZmZzZXQgKyBmcmFnLmxlbmd0aCwKICAgICAgICAgICAgICAgIGluc2VydE9mZnNldCwKICAgICAgICAgICAgICAgIHNrZWxldG9uLnNpemUgLSBsZWZ0Qnl0ZXMKICAgICAgICAgICAgKQogICAgICAgICAgICByYXcuY29weUludG8oc2tlbGV0b24sIGluc2VydE9mZnNldCwgb2Zmc2V0LCBvZmZzZXQgKyBmcmFnLmxlbmd0aCkKICAgICAgICAgICAgbGVmdEJ5dGVzIC09IGZyYWcubGVuZ3RoCiAgICAgICAgfQogICAgICAgIHJldHVybiBTdHJpbmcoc2tlbGV0b24sIGNoYXJzZXQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0UmF3KG9mZnNldDogSW50LCBsZW46IEludCk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIGlucHV0U3RyZWFtID0gZ2V0VGV4dFJlY29yZElucHV0U3RyZWFtKCkKICAgICAgICB2YWwgYnl0ZUFycmF5ID0gQnl0ZUFycmF5KGxlbikKICAgICAgICBpbnB1dFN0cmVhbS5za2lwKG9mZnNldC50b0xvbmcoKSkKICAgICAgICBpbnB1dFN0cmVhbS5yZWFkKGJ5dGVBcnJheSkKICAgICAgICByZXR1cm4gYnl0ZUFycmF5CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcHJvY2Vzc05DWCgpIHsKICAgICAgICB2YWwgbmN4ID0gZ2V0TkNYKCkgPzogcmV0dXJuCiAgICAgICAgZnVuIGZtYXAoaXRlbTogTkNYKTogVE9DIHsKICAgICAgICAgICAgdmFsIChmaWQsIG9mZikgPSBpdGVtLnBvcyEhCiAgICAgICAgICAgIHZhbCBocmVmID0gbWFrZVBvc1VSSShmaWQsIG9mZikKICAgICAgICAgICAgcmV0dXJuIFRPQyhpdGVtLmxhYmVsLCBocmVmLCBpdGVtLmNoaWxkcmVuPy5tYXAoOjpmbWFwKSkKICAgICAgICB9CiAgICAgICAgdG9jID0gbmN4Lm1hcCg6OmZtYXApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbWFrZVBvc1VSSShmaWQ6IEludCwgb2ZmOiBJbnQpOiBTdHJpbmcgewogICAgICAgIHZhbCBlbmNvZGVkRmlkID0gZmlkLnRvU3RyaW5nKDMyKS51cHBlcmNhc2UoTG9jYWxlLlJPT1QpLnBhZFN0YXJ0KDQsICcwJykKICAgICAgICB2YWwgZW5jb2RlZE9mZiA9IG9mZi50b1N0cmluZygzMikudXBwZXJjYXNlKExvY2FsZS5ST09UKS5wYWRTdGFydCgxMCwgJzAnKQogICAgICAgIHJldHVybiAia2luZGxlOnBvczpmaWQ6JGVuY29kZWRGaWQ6b2ZmOiRlbmNvZGVkT2ZmIgogICAgfQoKICAgIHByaXZhdGUgZnVuIHByb2Nlc3NTZWN0aW9ucygpIHsKICAgICAgICBzZWN0aW9ucyA9IHNrZWxUYWJsZS5mb2xkKGFycmF5TGlzdE9mKCkpIHsgYXJyLCBza2VsIC0+CiAgICAgICAgICAgIHZhbCBsYXN0ID0gYXJyLmxhc3RPck51bGwoKQogICAgICAgICAgICB2YWwgaW5kZXggPSBhcnIuc2l6ZQogICAgICAgICAgICB2YWwgZnJhZ1N0YXJ0ID0gbGFzdD8uZnJhZ0VuZCA/OiAwCiAgICAgICAgICAgIHZhbCBmcmFnRW5kID0gZnJhZ1N0YXJ0ICsgc2tlbC5udW1GcmFnCiAgICAgICAgICAgIHZhbCBmcmFncyA9IGZyYWdUYWJsZS5zbGljZShmcmFnU3RhcnQuLjxmcmFnRW5kKQogICAgICAgICAgICB2YWwgbGVuZ3RoID0gc2tlbC5sZW5ndGggKyBmcmFncy5zdW1PZiB7IGl0Lmxlbmd0aCB9CiAgICAgICAgICAgIHZhbCB0b3RhbExlbmd0aCA9IChsYXN0Py50b3RhbExlbmd0aCA/OiAwKSArIGxlbmd0aAogICAgICAgICAgICB2YWwgaHJlZiA9IGZyYWdzLmZpcnN0T3JOdWxsKCk/LmxldCB7IG1ha2VQb3NVUkkoaXQuaW5kZXgsIDApIH0gPzogIiIKICAgICAgICAgICAgdmFsIHNlY3Rpb24gPSBLRjhTZWN0aW9uKGluZGV4LCBza2VsLCBmcmFncywgZnJhZ0VuZCwgbGVuZ3RoLCB0b3RhbExlbmd0aCwgaHJlZikKICAgICAgICAgICAgbGFzdD8ubmV4dCA9IHNlY3Rpb24KICAgICAgICAgICAgYXJyLmFkZChzZWN0aW9uKQogICAgICAgICAgICBhcnIKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZEZyYWdUYWJsZSgpIHsKICAgICAgICB2YWwgZnJhZ0RhdGEgPSBnZXRJbmRleERhdGEoa2Y4LmZyYWcpCiAgICAgICAgZnJhZ1RhYmxlID0gZnJhZ0RhdGEudGFibGUubWFwIHsgaW5kZXhFbnRyeSAtPgogICAgICAgICAgICB2YWwgdGFnTWFwID0gaW5kZXhFbnRyeS50YWdNYXAKICAgICAgICAgICAgRnJhZ21lbnQoCiAgICAgICAgICAgICAgICBpbmRleEVudHJ5LmxhYmVsLnRvSW50KCksCiAgICAgICAgICAgICAgICBmcmFnRGF0YS5jbmN4W3RhZ01hcFsyXS50YWdWYWx1ZXNbMF1dLAogICAgICAgICAgICAgICAgdGFnTWFwWzRdLnRhZ1ZhbHVlc1swXSwKICAgICAgICAgICAgICAgIHRhZ01hcFs2XS50YWdWYWx1ZXNbMF0sCiAgICAgICAgICAgICAgICB0YWdNYXBbNl0udGFnVmFsdWVzWzFdCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZFNrZWxUYWJsZSgpIHsKICAgICAgICBza2VsVGFibGUgPSBnZXRJbmRleERhdGEoa2Y4LnNrZWwpLnRhYmxlLm1hcEluZGV4ZWQgeyBpbmRleCwgaW5kZXhFbnRyeSAtPgogICAgICAgICAgICB2YWwgdGFnTWFwID0gaW5kZXhFbnRyeS50YWdNYXAKICAgICAgICAgICAgU2tlbGV0b24oCiAgICAgICAgICAgICAgICBpbmRleCwKICAgICAgICAgICAgICAgIGluZGV4RW50cnkubGFiZWwsCiAgICAgICAgICAgICAgICB0YWdNYXBbMV0udGFnVmFsdWVzWzBdLAogICAgICAgICAgICAgICAgdGFnTWFwWzZdLnRhZ1ZhbHVlc1swXSwKICAgICAgICAgICAgICAgIHRhZ01hcFs2XS50YWdWYWx1ZXNbMV0sCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZEZkc3RUYWJsZSgpIHsKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgZmRzdEJ1ZmZlciA9IGdldFJlY29yZChrZjguZmRzdCkKICAgICAgICAgICAgdmFsIGZkc3RIZWFkZXIgPSByZWFkRmRzdEhlYWRlcihmZHN0QnVmZmVyKQogICAgICAgICAgICBmZHN0VGFibGVTdGFydHMgPSBJbnRBcnJheShmZHN0SGVhZGVyLm51bUVudHJpZXMpCiAgICAgICAgICAgIGZkc3RUYWJsZUVuZHMgPSBJbnRBcnJheShmZHN0SGVhZGVyLm51bUVudHJpZXMpCiAgICAgICAgICAgIGZkc3RCdWZmZXIucG9zaXRpb24oMTIpCiAgICAgICAgICAgIGZvciAoaSBpbiAwLi48ZmRzdEhlYWRlci5udW1FbnRyaWVzKSB7CiAgICAgICAgICAgICAgICBmZHN0VGFibGVTdGFydHMhIVtpXSA9IGZkc3RCdWZmZXIucmVhZFVJbnQzMigpCiAgICAgICAgICAgICAgICBmZHN0VGFibGVFbmRzISFbaV0gPSBmZHN0QnVmZmVyLnJlYWRVSW50MzIoKQogICAgICAgICAgICB9CiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGUucHJpbnRTdGFja1RyYWNlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZEZkc3RIZWFkZXIoYnVmZmVyOiBCeXRlQnVmZmVyKTogRmRzdEhlYWRlciB7CiAgICAgICAgdmFsIG1hZ2ljID0gYnVmZmVyLnJlYWRTdHJpbmcoMCwgNCkKICAgICAgICBpZiAobWFnaWMgIT0gIkZEU1QiKSBlcnJvcigiTWlzc2luZyBGRFNUIHJlY29yZCIpCiAgICAgICAgdmFsIG51bUVudHJpZXMgPSBidWZmZXIucmVhZFVJbnQzMig4KQogICAgICAgIHJldHVybiBGZHN0SGVhZGVyKG1hZ2ljLCBudW1FbnRyaWVzKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBraW5kbGVQb3NSZWdleCA9ICJraW5kbGU6cG9zOmZpZDooXFx3Kyk6b2ZmOihcXHcrKSIudG9SZWdleCgpCiAgICAgICAgdmFsIGtpbmRsZVJlc291cmNlUmVnZXggPQogICAgICAgICAgICAia2luZGxlOihmbG93fGVtYmVkKTooXFx3KykoPzpcXD9taW1lPShcXHcrL1stKy5cXHddKykpPyIudG9SZWdleCgpCiAgICB9Cgp9Cg==
+package io.legado.app.lib.mobi
+
+import io.legado.app.lib.mobi.entities.FdstHeader
+import io.legado.app.lib.mobi.entities.Fragment
+import io.legado.app.lib.mobi.entities.KF8Pos
+import io.legado.app.lib.mobi.entities.KF8Resource
+import io.legado.app.lib.mobi.entities.KF8Section
+import io.legado.app.lib.mobi.entities.MobiEntryHeaders
+import io.legado.app.lib.mobi.entities.NCX
+import io.legado.app.lib.mobi.entities.Skeleton
+import io.legado.app.lib.mobi.entities.TOC
+import io.legado.app.lib.mobi.utils.readString
+import io.legado.app.lib.mobi.utils.readUInt32
+import java.nio.ByteBuffer
+import java.util.Locale
+
+/**
+ * Kindle Format 8 Book
+ */
+@Suppress("SpellCheckingInspection")
+class KF8Book(
+    pdbFile: PDBFile,
+    headers: MobiEntryHeaders,
+    kf8BoundaryOffset: Int,
+    resourceStart: Int
+) : MobiBook(pdbFile, headers, kf8BoundaryOffset, resourceStart) {
+
+    private var fdstTableStarts: IntArray? = null
+    private var fdstTableEnds: IntArray? = null
+    private lateinit var skelTable: List<Skeleton>
+    private lateinit var fragTable: List<Fragment>
+    private var kf8 = headers.kf8!!
+    lateinit var sections: List<KF8Section>
+    lateinit var sectionIdMap: LinkedHashMap<Int, ArrayList<TOC>>
+
+    init {
+        readFdstTable()
+        readSkelTable()
+        readFragTable()
+        processSections()
+        processNCX()
+        processSectionsMap()
+    }
+
+    /**
+     * 建立 section id -> toc 的 map
+     */
+    private fun processSectionsMap() {
+        sectionIdMap = linkedMapOf()
+        if (toc == null) {
+            return
+        }
+        fun fmap(item: TOC) {
+            val index = getIndexByHref(item.href)
+            if (index == -1) return
+            val array = sectionIdMap.getOrPut(index) { arrayListOf() }
+            array.add(item)
+            item.subitems?.forEach(::fmap)
+        }
+        toc!!.forEach(::fmap)
+    }
+
+    fun parsePosURI(href: String): KF8Pos? {
+        val match = kindlePosRegex.find(href) ?: return null
+        val fid = match.groupValues[1].toInt(32)
+        val off = match.groupValues[2].toInt(32)
+        return KF8Pos(fid, off)
+    }
+
+    private fun parseResourceURI(href: String): KF8Resource? {
+        val match = kindleResourceRegex.find(href) ?: return null
+        val resourceType = match.groupValues[1]
+        val id = match.groupValues[2].toInt(32)
+        val type = match.groupValues[3]
+        return KF8Resource(resourceType, id, type)
+    }
+
+    fun getResourceByHref(href: String): ByteArray? {
+        val resource = parseResourceURI(href) ?: return null
+        if (resource.resourceType == "flow") return null
+        return getResource(resource.id - 1).array()
+    }
+
+    fun getSectionByHref(href: String): KF8Section? {
+        val index = getIndexByHref(href)
+        return sections.getOrNull(index)
+    }
+
+    private fun getIndexByHref(href: String): Int {
+        val pos = parsePosURI(href) ?: return -1
+        return getIndexByFID(pos.fid)
+    }
+
+    private fun getIndexByFID(fid: Int): Int {
+        return sections.indexOfFirst {
+            it.frags.any { frag ->
+                frag.index == fid
+            }
+        }
+    }
+
+    fun getTextByHref(href: String, nextHref: String): String {
+        val pos = parsePosURI(href) ?: return ""
+        val nextPos = parsePosURI(nextHref) ?: return ""
+        val index = getIndexByFID(pos.fid)
+        val nextIndex = getIndexByFID(nextPos.fid)
+        val startFid = pos.fid
+        val endFid = if (index == nextIndex) nextPos.fid else Int.MAX_VALUE
+        val section = sections[index]
+        val skel = section.skeleton
+        val droppedFrags = section.frags.filter { it.index < startFid }
+        var droppedFragsLength = droppedFrags.sumOf { it.length }
+        val frags = section.frags.filter { it.index in startFid..endFid }
+        val length = skel.length + frags.sumOf { it.length }
+        val raw = getRaw(skel.offset, section.length)
+        val lastFragDroppedLength =
+            if (index == nextIndex) frags.last().length - nextPos.offset else 0
+        val skeleton = ByteArray(length - pos.offset - lastFragDroppedLength)
+        var leftBytes = skeleton.size
+        raw.copyInto(skeleton, 0, 0, skel.length)
+        leftBytes -= skel.length
+        for ((i, frag) in frags.withIndex()) {
+            val isFirstFrag = i == 0
+            val isLastFrag = i == frags.lastIndex
+            val insertOffset = frag.insertOffset - skel.offset - droppedFragsLength
+            val offset = skel.length + frag.offset
+            skeleton.copyInto(
+                skeleton,
+                insertOffset + frag.length -
+                        (if (isFirstFrag) pos.offset else 0) -
+                        (if (isLastFrag) lastFragDroppedLength else 0),
+                insertOffset,
+                skeleton.size - leftBytes
+            )
+            raw.copyInto(
+                skeleton,
+                insertOffset,
+                offset + if (isFirstFrag) pos.offset else 0,
+                offset + frag.length - if (isLastFrag) lastFragDroppedLength else 0
+            )
+            leftBytes -= frag.length -
+                    (if (isFirstFrag) pos.offset else 0) -
+                    (if (isLastFrag && index == nextIndex) nextPos.offset else 0)
+            if (isFirstFrag) {
+                droppedFragsLength += pos.offset
+            }
+        }
+        return String(skeleton, charset)
+    }
+
+    fun getSectionText(section: KF8Section): String {
+        val skel = section.skeleton
+        val frags = section.frags
+        val length = section.length
+        val raw = getRaw(skel.offset, length)
+        val skeleton = ByteArray(raw.size)
+        var leftBytes = raw.size
+        raw.copyInto(skeleton, 0, 0, skel.length)
+        leftBytes -= skel.length
+        for (frag in frags) {
+            val insertOffset = frag.insertOffset - skel.offset
+            val offset = skel.length + frag.offset
+            skeleton.copyInto(
+                skeleton,
+                insertOffset + frag.length,
+                insertOffset,
+                skeleton.size - leftBytes
+            )
+            raw.copyInto(skeleton, insertOffset, offset, offset + frag.length)
+            leftBytes -= frag.length
+        }
+        return String(skeleton, charset)
+    }
+
+    private fun getRaw(offset: Int, len: Int): ByteArray {
+        val inputStream = getTextRecordInputStream()
+        val byteArray = ByteArray(len)
+        inputStream.skip(offset.toLong())
+        inputStream.read(byteArray)
+        return byteArray
+    }
+
+    private fun processNCX() {
+        val ncx = getNCX() ?: return
+        fun fmap(item: NCX): TOC {
+            val (fid, off) = item.pos!!
+            val href = makePosURI(fid, off)
+            return TOC(item.label, href, item.children?.map(::fmap))
+        }
+        toc = ncx.map(::fmap)
+    }
+
+    private fun makePosURI(fid: Int, off: Int): String {
+        val encodedFid = fid.toString(32).uppercase(Locale.ROOT).padStart(4, '0')
+        val encodedOff = off.toString(32).uppercase(Locale.ROOT).padStart(10, '0')
+        return "kindle:pos:fid:$encodedFid:off:$encodedOff"
+    }
+
+    private fun processSections() {
+        sections = skelTable.fold(arrayListOf()) { arr, skel ->
+            val last = arr.lastOrNull()
+            val index = arr.size
+            val fragStart = last?.fragEnd ?: 0
+            val fragEnd = fragStart + skel.numFrag
+            val frags = fragTable.slice(fragStart..<fragEnd)
+            val length = skel.length + frags.sumOf { it.length }
+            val totalLength = (last?.totalLength ?: 0) + length
+            val href = frags.firstOrNull()?.let { makePosURI(it.index, 0) } ?: ""
+            val section = KF8Section(index, skel, frags, fragEnd, length, totalLength, href)
+            last?.next = section
+            arr.add(section)
+            arr
+        }
+    }
+
+    private fun readFragTable() {
+        val fragData = getIndexData(kf8.frag)
+        fragTable = fragData.table.map { indexEntry ->
+            val tagMap = indexEntry.tagMap
+            Fragment(
+                indexEntry.label.toInt(),
+                fragData.cncx[tagMap[2].tagValues[0]],
+                tagMap[4].tagValues[0],
+                tagMap[6].tagValues[0],
+                tagMap[6].tagValues[1]
+            )
+        }
+    }
+
+    private fun readSkelTable() {
+        skelTable = getIndexData(kf8.skel).table.mapIndexed { index, indexEntry ->
+            val tagMap = indexEntry.tagMap
+            Skeleton(
+                index,
+                indexEntry.label,
+                tagMap[1].tagValues[0],
+                tagMap[6].tagValues[0],
+                tagMap[6].tagValues[1],
+            )
+        }
+    }
+
+    private fun readFdstTable() {
+        try {
+            val fdstBuffer = getRecord(kf8.fdst)
+            val fdstHeader = readFdstHeader(fdstBuffer)
+            fdstTableStarts = IntArray(fdstHeader.numEntries)
+            fdstTableEnds = IntArray(fdstHeader.numEntries)
+            fdstBuffer.position(12)
+            for (i in 0..<fdstHeader.numEntries) {
+                fdstTableStarts!![i] = fdstBuffer.readUInt32()
+                fdstTableEnds!![i] = fdstBuffer.readUInt32()
+            }
+        } catch (e: Exception) {
+            e.printStackTrace()
+        }
+    }
+
+    private fun readFdstHeader(buffer: ByteBuffer): FdstHeader {
+        val magic = buffer.readString(0, 4)
+        if (magic != "FDST") error("Missing FDST record")
+        val numEntries = buffer.readUInt32(8)
+        return FdstHeader(magic, numEntries)
+    }
+
+    companion object {
+        val kindlePosRegex = "kindle:pos:fid:(\\w+):off:(\\w+)".toRegex()
+        val kindleResourceRegex =
+            "kindle:(flow|embed):(\\w+)(?:\\?mime=(\\w+/[-+.\\w]+))?".toRegex()
+    }
+
+}

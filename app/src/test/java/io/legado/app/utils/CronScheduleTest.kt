@@ -1,1 +1,74 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgamF2YS50aW1lLkluc3RhbnQKaW1wb3J0IGphdmEudGltZS5ab25lSWQKaW1wb3J0IGphdmEudGltZS5ab25lT2Zmc2V0CgpjbGFzcyBDcm9uU2NoZWR1bGVUZXN0IHsKCiAgICBwcml2YXRlIHZhbCB1dGMgPSBab25lT2Zmc2V0LlVUQwoKICAgIEBUZXN0CiAgICBmdW4gY29tcHV0ZXNTdHJpY3RseUFmdGVyVGhlSW5wdXRNaW51dGUoKSB7CiAgICAgICAgdmFsIHNjaGVkdWxlID0gQ3JvblNjaGVkdWxlLnBhcnNlKCIqLzE1ICogKiAqICoiKSEhCiAgICAgICAgdmFsIGZyb20gPSBJbnN0YW50LnBhcnNlKCIyMDI2LTA4LTI5VDEwOjE1OjAwWiIpLnRvRXBvY2hNaWxsaSgpCiAgICAgICAgdmFsIG5leHQgPSBzY2hlZHVsZS5uZXh0VGltZUFmdGVyKGZyb20sIHV0YykhIQogICAgICAgIGFzc2VydEVxdWFscygiMjAyNi0wOC0yOVQxMDozMDowMFoiLCBJbnN0YW50Lm9mRXBvY2hNaWxsaShuZXh0KS50b1N0cmluZygpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gc3VwcG9ydHNMaXN0c1Jhbmdlc1N0ZXBzQW5kU3VuZGF5U2V2ZW4oKSB7CiAgICAgICAgdmFsIHNjaGVkdWxlID0gQ3JvblNjaGVkdWxlLnBhcnNlKCI1IDgtMTAvMiAqICogNyIpISEKICAgICAgICB2YWwgZnJvbSA9IEluc3RhbnQucGFyc2UoIjIwMjYtMDgtMDFUMDA6MDA6MDBaIikudG9FcG9jaE1pbGxpKCkKICAgICAgICB2YWwgbmV4dCA9IHNjaGVkdWxlLm5leHRUaW1lQWZ0ZXIoZnJvbSwgdXRjKSEhCiAgICAgICAgdmFsIGxvY2FsID0gSW5zdGFudC5vZkVwb2NoTWlsbGkobmV4dCkuYXRab25lKHV0YykKICAgICAgICBhc3NlcnRFcXVhbHMoNSwgbG9jYWwubWludXRlKQogICAgICAgIGFzc2VydEVxdWFscyg4LCBsb2NhbC5ob3VyKQogICAgICAgIGFzc2VydEVxdWFscygwLCBsb2NhbC5kYXlPZldlZWsudmFsdWUgJSA3KQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gdXNlc0Nyb25PclNlbWFudGljc1doZW5Cb3RoRGF5RmllbGRzQXJlUmVzdHJpY3RlZCgpIHsKICAgICAgICB2YWwgc2NoZWR1bGUgPSBDcm9uU2NoZWR1bGUucGFyc2UoIjAgMCAxICogMCIpISEKICAgICAgICB2YWwgZnJvbSA9IEluc3RhbnQucGFyc2UoIjIwMjYtMDgtMDFUMDA6MDE6MDBaIikudG9FcG9jaE1pbGxpKCkKICAgICAgICB2YWwgbmV4dCA9IHNjaGVkdWxlLm5leHRUaW1lQWZ0ZXIoZnJvbSwgdXRjKSEhCiAgICAgICAgdmFsIGxvY2FsID0gSW5zdGFudC5vZkVwb2NoTWlsbGkobmV4dCkuYXRab25lKHV0YykKICAgICAgICBhc3NlcnRUcnVlKGxvY2FsLmRheU9mTW9udGggPT0gMSB8fCBsb2NhbC5kYXlPZldlZWsgPT0gamF2YS50aW1lLkRheU9mV2Vlay5TVU5EQVkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByZWplY3RzTWFsZm9ybWVkRXhwcmVzc2lvbnNBbmRJbXBvc3NpYmxlRmllbGRzKCkgewogICAgICAgIGxpc3RPZigKICAgICAgICAgICAgIiIsCiAgICAgICAgICAgICIqICogKiAqIiwKICAgICAgICAgICAgIiovMCAqICogKiAqIiwKICAgICAgICAgICAgIjEtMCAqICogKiAqIiwKICAgICAgICAgICAgIjEvLzIgKiAqICogKiIsCiAgICAgICAgICAgICI2MCAqICogKiAqIiwKICAgICAgICAgICAgIiogKiAqIDEzICoiLAogICAgICAgICAgICAiKiAqICogKiA4LTkiCiAgICAgICAgKS5mb3JFYWNoIHsgYXNzZXJ0TnVsbChpdCwgQ3JvblNjaGVkdWxlLnBhcnNlKGl0KSkgfQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gZmluZHNUaGVOZXh0T2NjdXJyZW5jZUFjcm9zc01vbnRoQm91bmRhcnkoKSB7CiAgICAgICAgdmFsIHNjaGVkdWxlID0gQ3JvblNjaGVkdWxlLnBhcnNlKCIwIDAgMzEgKiAqIikhIQogICAgICAgIHZhbCBmcm9tID0gSW5zdGFudC5wYXJzZSgiMjAyNi0wMi0wMVQwMDowMDowMFoiKS50b0Vwb2NoTWlsbGkoKQogICAgICAgIHZhbCBuZXh0ID0gc2NoZWR1bGUubmV4dFRpbWVBZnRlcihmcm9tLCB1dGMpISEKICAgICAgICBhc3NlcnRFcXVhbHMoIjIwMjYtMDMtMzFUMDA6MDA6MDBaIiwgSW5zdGFudC5vZkVwb2NoTWlsbGkobmV4dCkudG9TdHJpbmcoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGhhbmRsZXNab25lT2Zmc2V0c0FuZERzdFdpdGhvdXRSZXR1cm5pbmdBbkVhcmxpZXJJbnN0YW50KCkgewogICAgICAgIHZhbCBzY2hlZHVsZSA9IENyb25TY2hlZHVsZS5wYXJzZSgiMzAgMiAqICogKiIpISEKICAgICAgICB2YWwgem9uZSA9IFpvbmVJZC5vZigiQW1lcmljYS9OZXdfWW9yayIpCiAgICAgICAgdmFsIGZyb20gPSBJbnN0YW50LnBhcnNlKCIyMDI2LTAzLTA4VDA2OjAwOjAwWiIpLnRvRXBvY2hNaWxsaSgpCiAgICAgICAgdmFsIG5leHQgPSBzY2hlZHVsZS5uZXh0VGltZUFmdGVyKGZyb20sIHpvbmUpISEKICAgICAgICBhc3NlcnRUcnVlKG5leHQgPiBmcm9tKQogICAgICAgIGFzc2VydEVxdWFscygyLCBJbnN0YW50Lm9mRXBvY2hNaWxsaShuZXh0KS5hdFpvbmUoem9uZSkuaG91cikKICAgIH0KfQo=
+package io.legado.app.utils
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import java.time.Instant
+import java.time.ZoneId
+import java.time.ZoneOffset
+
+class CronScheduleTest {
+
+    private val utc = ZoneOffset.UTC
+
+    @Test
+    fun computesStrictlyAfterTheInputMinute() {
+        val schedule = CronSchedule.parse("*/15 * * * *")!!
+        val from = Instant.parse("2026-08-29T10:15:00Z").toEpochMilli()
+        val next = schedule.nextTimeAfter(from, utc)!!
+        assertEquals("2026-08-29T10:30:00Z", Instant.ofEpochMilli(next).toString())
+    }
+
+    @Test
+    fun supportsListsRangesStepsAndSundaySeven() {
+        val schedule = CronSchedule.parse("5 8-10/2 * * 7")!!
+        val from = Instant.parse("2026-08-01T00:00:00Z").toEpochMilli()
+        val next = schedule.nextTimeAfter(from, utc)!!
+        val local = Instant.ofEpochMilli(next).atZone(utc)
+        assertEquals(5, local.minute)
+        assertEquals(8, local.hour)
+        assertEquals(0, local.dayOfWeek.value % 7)
+    }
+
+    @Test
+    fun usesCronOrSemanticsWhenBothDayFieldsAreRestricted() {
+        val schedule = CronSchedule.parse("0 0 1 * 0")!!
+        val from = Instant.parse("2026-08-01T00:01:00Z").toEpochMilli()
+        val next = schedule.nextTimeAfter(from, utc)!!
+        val local = Instant.ofEpochMilli(next).atZone(utc)
+        assertTrue(local.dayOfMonth == 1 || local.dayOfWeek == java.time.DayOfWeek.SUNDAY)
+    }
+
+    @Test
+    fun rejectsMalformedExpressionsAndImpossibleFields() {
+        listOf(
+            "",
+            "* * * *",
+            "*/0 * * * *",
+            "1-0 * * * *",
+            "1//2 * * * *",
+            "60 * * * *",
+            "* * * 13 *",
+            "* * * * 8-9"
+        ).forEach { assertNull(it, CronSchedule.parse(it)) }
+    }
+
+    @Test
+    fun findsTheNextOccurrenceAcrossMonthBoundary() {
+        val schedule = CronSchedule.parse("0 0 31 * *")!!
+        val from = Instant.parse("2026-02-01T00:00:00Z").toEpochMilli()
+        val next = schedule.nextTimeAfter(from, utc)!!
+        assertEquals("2026-03-31T00:00:00Z", Instant.ofEpochMilli(next).toString())
+    }
+
+    @Test
+    fun handlesZoneOffsetsAndDstWithoutReturningAnEarlierInstant() {
+        val schedule = CronSchedule.parse("30 2 * * *")!!
+        val zone = ZoneId.of("America/New_York")
+        val from = Instant.parse("2026-03-08T06:00:00Z").toEpochMilli()
+        val next = schedule.nextTimeAfter(from, zone)!!
+        assertTrue(next > from)
+        assertEquals(2, Instant.ofEpochMilli(next).atZone(zone).hour)
+    }
+}

@@ -1,1 +1,425 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkZpbGVVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5jb21wcmVzcy5aaXBVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5leHRlcm5hbEZpbGVzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldEZpbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZlN0cmluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5ub3JtYWxpemVGaWxlTmFtZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wdXRQcmVmU3RyaW5nCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMuSU8KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQgb3JnLmpzb3VwLkpzb3VwCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEuaW8uRmlsZQoKb2JqZWN0IFNoYXJlTm90ZVRlbXBsYXRlTWFuYWdlciB7CgogICAgY29uc3QgdmFsIEJVSUxUSU5fRElSX05BTUUgPSAiYnVpbHRpbl9kZWZhdWx0IgogICAgcHJpdmF0ZSBjb25zdCB2YWwgVEVNUExBVEVfRklMRV9OQU1FID0gInRlbXBsYXRlLmh0bWwiCiAgICBwcml2YXRlIGNvbnN0IHZhbCBQUkVGX0FDVElWRV9URU1QTEFURSA9ICJzaGFyZU5vdGVUZW1wbGF0ZUFjdGl2ZSIKICAgIHByaXZhdGUgY29uc3QgdmFsIFBSRUZfTEFTVF9URU1QTEFURSA9ICJzaGFyZU5vdGVUZW1wbGF0ZUxhc3QiCiAgICBwcml2YXRlIGNvbnN0IHZhbCBQUkVGX1NUWUxFX1BBTEVUVEUgPSAic2hhcmVOb3RlU3R5bGVQYWxldHRlIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgUFJFRl9TVFlMRV9GT05UID0gInNoYXJlTm90ZVN0eWxlRm9udCIKICAgIHByaXZhdGUgY29uc3QgdmFsIEFTU0VUX1JPT1QgPSAic2hhcmVfbm90ZV90ZW1wbGF0ZXMvZGVmYXVsdCIKICAgIGNvbnN0IHZhbCBGT05UX1NZU1RFTSA9ICJzeXN0ZW0iCiAgICBjb25zdCB2YWwgRk9OVF9TRVJJRiA9ICJzZXJpZiIKICAgIGNvbnN0IHZhbCBGT05UX1JPVU5EID0gInJvdW5kIgogICAgY29uc3QgdmFsIEZPTlRfTU9OTyA9ICJtb25vIgogICAgdmFsIGZvbnRGYW1pbGllcyA9IGxpc3RPZihGT05UX1NZU1RFTSwgRk9OVF9TRVJJRiwgRk9OVF9ST1VORCwgRk9OVF9NT05PKQoKICAgIGRhdGEgY2xhc3MgU3R5bGVQYWxldHRlKAogICAgICAgIHZhbCBpZDogU3RyaW5nLAogICAgICAgIHZhbCBuYW1lOiBTdHJpbmcsCiAgICAgICAgdmFsIGJhY2tncm91bmQ6IFN0cmluZywKICAgICAgICB2YWwgc3VyZmFjZTogU3RyaW5nLAogICAgICAgIHZhbCB0ZXh0OiBTdHJpbmcsCiAgICAgICAgdmFsIHNlY29uZGFyeVRleHQ6IFN0cmluZywKICAgICAgICB2YWwgYWNjZW50OiBTdHJpbmcsCiAgICAgICAgdmFsIGRpdmlkZXI6IFN0cmluZwogICAgKQoKICAgIGRhdGEgY2xhc3MgU2hhcmVTdHlsZSgKICAgICAgICB2YWwgcGFsZXR0ZUlkOiBTdHJpbmcgPSAiY2xhc3NpYyIsCiAgICAgICAgdmFsIGZvbnRGYW1pbHk6IFN0cmluZyA9IEZPTlRfU1lTVEVNCiAgICApCgogICAgdmFsIHN0eWxlUGFsZXR0ZXM6IExpc3Q8U3R5bGVQYWxldHRlPiA9IGxpc3RPZigKICAgICAgICBTdHlsZVBhbGV0dGUoCiAgICAgICAgICAgIGlkID0gImNsYXNzaWMiLAogICAgICAgICAgICBuYW1lID0gIue7j+WFuCIsCiAgICAgICAgICAgIGJhY2tncm91bmQgPSAiI0ZGRjdEOCIsCiAgICAgICAgICAgIHN1cmZhY2UgPSAiI0ZGRjdEOCIsCiAgICAgICAgICAgIHRleHQgPSAiIzNFMzQyNyIsCiAgICAgICAgICAgIHNlY29uZGFyeVRleHQgPSAiIzhBN0I2OCIsCiAgICAgICAgICAgIGFjY2VudCA9ICIjOEM2QjJGIiwKICAgICAgICAgICAgZGl2aWRlciA9ICIjRDhDOUEyIgogICAgICAgICksCiAgICAgICAgU3R5bGVQYWxldHRlKAogICAgICAgICAgICBpZCA9ICJtaW50IiwKICAgICAgICAgICAgbmFtZSA9ICLpnZLnu78iLAogICAgICAgICAgICBiYWNrZ3JvdW5kID0gIiNERkY0RTgiLAogICAgICAgICAgICBzdXJmYWNlID0gIiNGNUZGRjkiLAogICAgICAgICAgICB0ZXh0ID0gIiMyMjNCMzEiLAogICAgICAgICAgICBzZWNvbmRhcnlUZXh0ID0gIiM2NDgxNzQiLAogICAgICAgICAgICBhY2NlbnQgPSAiIzJFOEI3MCIsCiAgICAgICAgICAgIGRpdmlkZXIgPSAiI0I3RDlDOCIKICAgICAgICApLAogICAgICAgIFN0eWxlUGFsZXR0ZSgKICAgICAgICAgICAgaWQgPSAicm9zZSIsCiAgICAgICAgICAgIG5hbWUgPSAi5reh57KJIiwKICAgICAgICAgICAgYmFja2dyb3VuZCA9ICIjRjhERERGIiwKICAgICAgICAgICAgc3VyZmFjZSA9ICIjRkZGM0Y0IiwKICAgICAgICAgICAgdGV4dCA9ICIjNDUzMDMzIiwKICAgICAgICAgICAgc2Vjb25kYXJ5VGV4dCA9ICIjOEE2QTZFIiwKICAgICAgICAgICAgYWNjZW50ID0gIiNCNjZENzgiLAogICAgICAgICAgICBkaXZpZGVyID0gIiNFMkJGQzQiCiAgICAgICAgKSwKICAgICAgICBTdHlsZVBhbGV0dGUoCiAgICAgICAgICAgIGlkID0gImNvZmZlZSIsCiAgICAgICAgICAgIG5hbWUgPSAi5ZKW5ZWhIiwKICAgICAgICAgICAgYmFja2dyb3VuZCA9ICIjM0EyNjE3IiwKICAgICAgICAgICAgc3VyZmFjZSA9ICIjNDQyQzE5IiwKICAgICAgICAgICAgdGV4dCA9ICIjRjNFMkM4IiwKICAgICAgICAgICAgc2Vjb25kYXJ5VGV4dCA9ICIjQzFBOThFIiwKICAgICAgICAgICAgYWNjZW50ID0gIiNENkExNUQiLAogICAgICAgICAgICBkaXZpZGVyID0gIiM2QjRBMkYiCiAgICAgICAgKSwKICAgICAgICBTdHlsZVBhbGV0dGUoCiAgICAgICAgICAgIGlkID0gIm5hdnkiLAogICAgICAgICAgICBuYW1lID0gIua3seiTnSIsCiAgICAgICAgICAgIGJhY2tncm91bmQgPSAiIzE3MjIzNCIsCiAgICAgICAgICAgIHN1cmZhY2UgPSAiIzFEMkE0MCIsCiAgICAgICAgICAgIHRleHQgPSAiI0VBRjBGNyIsCiAgICAgICAgICAgIHNlY29uZGFyeVRleHQgPSAiI0E3QjVDOCIsCiAgICAgICAgICAgIGFjY2VudCA9ICIjODBCN0U4IiwKICAgICAgICAgICAgZGl2aWRlciA9ICIjMzg1MDZGIgogICAgICAgICksCiAgICAgICAgU3R5bGVQYWxldHRlKAogICAgICAgICAgICBpZCA9ICJwYXBlciIsCiAgICAgICAgICAgIG5hbWUgPSAi57q455m9IiwKICAgICAgICAgICAgYmFja2dyb3VuZCA9ICIjRjhGNkVGIiwKICAgICAgICAgICAgc3VyZmFjZSA9ICIjRkZGREY3IiwKICAgICAgICAgICAgdGV4dCA9ICIjMkYyRjJCIiwKICAgICAgICAgICAgc2Vjb25kYXJ5VGV4dCA9ICIjNzc3MzZBIiwKICAgICAgICAgICAgYWNjZW50ID0gIiM3QjZGNEEiLAogICAgICAgICAgICBkaXZpZGVyID0gIiNEREQ4QzkiCiAgICAgICAgKQogICAgKQoKICAgIHZhbCByb290RGlyOiBGaWxlCiAgICAgICAgZ2V0KCkgPSBhcHBDdHguZXh0ZXJuYWxGaWxlcy5nZXRGaWxlKCJzaGFyZU5vdGVUZW1wbGF0ZXMiKS5hcHBseSB7IG1rZGlycygpIH0KCiAgICB2YWwgcHJldmlld0RpcjogRmlsZQogICAgICAgIGdldCgpID0gcm9vdERpci5nZXRGaWxlKCIucHJldmlldyIpLmFwcGx5IHsgbWtkaXJzKCkgfQoKICAgIHByaXZhdGUgdmFsIHRlbXBEaXI6IEZpbGUKICAgICAgICBnZXQoKSA9IHJvb3REaXIuZ2V0RmlsZSgidGVtcCIpLmFwcGx5IHsgbWtkaXJzKCkgfQoKICAgIEBLZWVwCiAgICBkYXRhIGNsYXNzIE1ldGEoCiAgICAgICAgdmFsIG5hbWU6IFN0cmluZyA9ICLmkZjlvZXliIbkuqvmqKHmnb8iLAogICAgICAgIHZhbCB0eXBlOiBTdHJpbmcgPSAibm90ZSIsCiAgICAgICAgdmFsIGNhbnZhczogU3RyaW5nID0gQ0FOVkFTX0xPTkcsCiAgICAgICAgdmFsIHdpZHRoOiBJbnQgPSAzNzUsCiAgICAgICAgdmFsIGhlaWdodDogSW50ID0gNzIwLAogICAgICAgIHZhbCByYWRpdXM6IEludCA9IDAsCiAgICAgICAgdmFsIG91dHB1dDogU3RyaW5nID0gT1VUUFVUX0lNQUdFLAogICAgICAgIHZhbCB2ZXJzaW9uOiBJbnQgPSAxLAogICAgICAgIHZhbCB1cGRhdGVkQXQ6IExvbmcgPSAwTAogICAgKSB7CiAgICAgICAgZnVuIGNhbnZhc0xhYmVsKCk6IFN0cmluZyB7CiAgICAgICAgICAgIHJldHVybiBpZiAoY2FudmFzID09IENBTlZBU19XSURFKSAi5a695Zu+IiBlbHNlICLplb/lm74iCiAgICAgICAgfQoKICAgICAgICBmdW4gc2l6ZUxhYmVsKCk6IFN0cmluZyB7CiAgICAgICAgICAgIHJldHVybiBpZiAoY2FudmFzID09IENBTlZBU19XSURFKSB7CiAgICAgICAgICAgICAgICAiJHtoZWlnaHR9cHgiCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAiJHt3aWR0aH1weCIKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBkYXRhIGNsYXNzIEVudHJ5KAogICAgICAgIHZhbCBtZXRhOiBNZXRhLAogICAgICAgIHZhbCBzb3VyY2U6IFNvdXJjZSwKICAgICAgICB2YWwgZGlyTmFtZTogU3RyaW5nLAogICAgICAgIHZhbCBsb2NhbERpcjogRmlsZT8gPSBudWxsCiAgICApCgogICAgZW51bSBjbGFzcyBTb3VyY2UgeyBCVUlMVElOLCBMT0NBTCB9CgogICAgZnVuIGFjdGl2ZURpck5hbWUoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gYXBwQ3R4LmdldFByZWZTdHJpbmcoUFJFRl9BQ1RJVkVfVEVNUExBVEUsIEJVSUxUSU5fRElSX05BTUUpCiAgICAgICAgICAgID8uaWZCbGFuayB7IEJVSUxUSU5fRElSX05BTUUgfQogICAgICAgICAgICA/OiBCVUlMVElOX0RJUl9OQU1FCiAgICB9CgogICAgZnVuIGxhc3REaXJOYW1lKCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGFwcEN0eC5nZXRQcmVmU3RyaW5nKFBSRUZfTEFTVF9URU1QTEFURSwgYWN0aXZlRGlyTmFtZSgpKQogICAgICAgICAgICA/LmlmQmxhbmsgeyBhY3RpdmVEaXJOYW1lKCkgfQogICAgICAgICAgICA/OiBhY3RpdmVEaXJOYW1lKCkKICAgIH0KCiAgICBmdW4gYXBwbHkoZW50cnk6IEVudHJ5KSB7CiAgICAgICAgYXBwQ3R4LnB1dFByZWZTdHJpbmcoUFJFRl9BQ1RJVkVfVEVNUExBVEUsIGVudHJ5LmRpck5hbWUpCiAgICAgICAgYXBwQ3R4LnB1dFByZWZTdHJpbmcoUFJFRl9MQVNUX1RFTVBMQVRFLCBlbnRyeS5kaXJOYW1lKQogICAgfQoKICAgIGZ1biByZW1lbWJlckxhc3QoZW50cnk6IEVudHJ5KSB7CiAgICAgICAgYXBwQ3R4LnB1dFByZWZTdHJpbmcoUFJFRl9MQVNUX1RFTVBMQVRFLCBlbnRyeS5kaXJOYW1lKQogICAgfQoKICAgIGZ1biBjdXJyZW50U3R5bGUoKTogU2hhcmVTdHlsZSB7CiAgICAgICAgdmFsIHBhbGV0dGVJZCA9IGFwcEN0eC5nZXRQcmVmU3RyaW5nKFBSRUZfU1RZTEVfUEFMRVRURSwgImNsYXNzaWMiKQogICAgICAgICAgICA/LnRha2VJZiB7IGlkIC0+IHN0eWxlUGFsZXR0ZXMuYW55IHsgaXQuaWQgPT0gaWQgfSB9CiAgICAgICAgICAgID86ICJjbGFzc2ljIgogICAgICAgIHZhbCBmb250RmFtaWx5ID0gYXBwQ3R4LmdldFByZWZTdHJpbmcoUFJFRl9TVFlMRV9GT05ULCBGT05UX1NZU1RFTSkKICAgICAgICAgICAgPy50YWtlSWYgeyBpdCBpbiBmb250RmFtaWxpZXMgfQogICAgICAgICAgICA/OiBGT05UX1NZU1RFTQogICAgICAgIHJldHVybiBTaGFyZVN0eWxlKHBhbGV0dGVJZCA9IHBhbGV0dGVJZCwgZm9udEZhbWlseSA9IGZvbnRGYW1pbHkpCiAgICB9CgogICAgZnVuIHNhdmVTdHlsZShzdHlsZTogU2hhcmVTdHlsZSkgewogICAgICAgIHZhbCBwYWxldHRlSWQgPSBzdHlsZS5wYWxldHRlSWQudGFrZUlmIHsgaWQgLT4gc3R5bGVQYWxldHRlcy5hbnkgeyBpdC5pZCA9PSBpZCB9IH0gPzogImNsYXNzaWMiCiAgICAgICAgdmFsIGZvbnRGYW1pbHkgPSBzdHlsZS5mb250RmFtaWx5LnRha2VJZiB7IGl0IGluIGZvbnRGYW1pbGllcyB9ID86IEZPTlRfU1lTVEVNCiAgICAgICAgYXBwQ3R4LnB1dFByZWZTdHJpbmcoUFJFRl9TVFlMRV9QQUxFVFRFLCBwYWxldHRlSWQpCiAgICAgICAgYXBwQ3R4LnB1dFByZWZTdHJpbmcoUFJFRl9TVFlMRV9GT05ULCBmb250RmFtaWx5KQogICAgfQoKICAgIGZ1biBwYWxldHRlKGlkOiBTdHJpbmcpOiBTdHlsZVBhbGV0dGUgewogICAgICAgIHJldHVybiBzdHlsZVBhbGV0dGVzLmZpcnN0T3JOdWxsIHsgaXQuaWQgPT0gaWQgfSA/OiBzdHlsZVBhbGV0dGVzLmZpcnN0KCkKICAgIH0KCiAgICBmdW4gZm9udExhYmVsKGZvbnRGYW1pbHk6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHdoZW4gKGZvbnRGYW1pbHkpIHsKICAgICAgICAgICAgRk9OVF9TRVJJRiAtPiAi6KGs57q/5a2X5L2TIgogICAgICAgICAgICBGT05UX1JPVU5EIC0+ICLlnIbkvZMiCiAgICAgICAgICAgIEZPTlRfTU9OTyAtPiAi562J5a695a2X5L2TIgogICAgICAgICAgICBlbHNlIC0+ICLns7vnu5/lrZfkvZMiCiAgICAgICAgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGxvYWRFbnRyaWVzKCk6IExpc3Q8RW50cnk+ID0gd2l0aENvbnRleHQoSU8pIHsKICAgICAgICB2YWwgbG9jYWwgPSBsb2FkTG9jYWwoKQogICAgICAgIGxpc3RPZihidWlsdGluRW50cnkoKSkgKyBsb2NhbC5zb3J0ZWRXaXRoKAogICAgICAgICAgICBjb21wYXJlQnlEZXNjZW5kaW5nPEVudHJ5PiB7IGl0Lm1ldGEudXBkYXRlZEF0IH0KICAgICAgICAgICAgICAgIC50aGVuQnkgeyBpdC5tZXRhLm5hbWUgfQogICAgICAgICAgICAgICAgLnRoZW5CeSB7IGl0LmRpck5hbWUgfQogICAgICAgICkKICAgIH0KCiAgICBmdW4gYnVpbHRpbkVudHJ5KCk6IEVudHJ5IHsKICAgICAgICB2YWwgaHRtbCA9IHJlYWRCdWlsdGluSHRtbCgpCiAgICAgICAgcmV0dXJuIEVudHJ5KAogICAgICAgICAgICBtZXRhID0gcGFyc2VNZXRhKGh0bWwpLmNvcHkodXBkYXRlZEF0ID0gMEwpLAogICAgICAgICAgICBzb3VyY2UgPSBTb3VyY2UuQlVJTFRJTiwKICAgICAgICAgICAgZGlyTmFtZSA9IEJVSUxUSU5fRElSX05BTUUsCiAgICAgICAgICAgIGxvY2FsRGlyID0gbnVsbAogICAgICAgICkKICAgIH0KCiAgICBmdW4gcmVhZFRlbXBsYXRlSHRtbChlbnRyeTogRW50cnkpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBpZiAoZW50cnkuc291cmNlID09IFNvdXJjZS5CVUlMVElOIHx8IGVudHJ5LmRpck5hbWUgPT0gQlVJTFRJTl9ESVJfTkFNRSkgewogICAgICAgICAgICByZWFkQnVpbHRpbkh0bWwoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIEZpbGUoZW50cnkubG9jYWxEaXIgPzogbG9jYWxEaXIoZW50cnkuZGlyTmFtZSksIFRFTVBMQVRFX0ZJTEVfTkFNRSkucmVhZFRleHQoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYmFzZVVybChlbnRyeTogRW50cnkpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBpZiAoZW50cnkuc291cmNlID09IFNvdXJjZS5CVUlMVElOIHx8IGVudHJ5LmRpck5hbWUgPT0gQlVJTFRJTl9ESVJfTkFNRSkgewogICAgICAgICAgICAiZmlsZTovLy9hbmRyb2lkX2Fzc2V0LyRBU1NFVF9ST09ULyIKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAoZW50cnkubG9jYWxEaXIgPzogbG9jYWxEaXIoZW50cnkuZGlyTmFtZSkpLnRvVVJJKCkudG9TdHJpbmcoKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYWRkT3JVcGRhdGUoaHRtbDogU3RyaW5nLCBvbGRFbnRyeTogRW50cnk/ID0gbnVsbCk6IEVudHJ5IHsKICAgICAgICB2YWwgbWV0YSA9IHBhcnNlTWV0YShodG1sKQogICAgICAgIHJlcXVpcmUobWV0YS50eXBlLmVxdWFscygibm90ZSIsIGlnbm9yZUNhc2UgPSB0cnVlKSkgeyAi5Y+q5pSv5oyB5pGY5b2V5YiG5Lqr5qih5p2/IiB9CiAgICAgICAgdmFsIGVkaXRhYmxlT2xkID0gb2xkRW50cnk/LnRha2VJZiB7CiAgICAgICAgICAgIGl0LnNvdXJjZSA9PSBTb3VyY2UuTE9DQUwgJiYgaXQuZGlyTmFtZS5pc05vdEJsYW5rKCkgJiYgaXQuZGlyTmFtZSAhPSBCVUlMVElOX0RJUl9OQU1FCiAgICAgICAgfQogICAgICAgIHZhbCBkaXJOYW1lID0gZWRpdGFibGVPbGQ/LmRpck5hbWUgPzogdW5pcXVlRGlyTmFtZSgKICAgICAgICAgICAgbWV0YS5uYW1lLm5vcm1hbGl6ZUZpbGVOYW1lKCkuaWZCbGFuayB7ICJzaGFyZV9ub3RlXyR7U3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCl9IiB9CiAgICAgICAgKQogICAgICAgIHZhbCBkaXIgPSBsb2NhbERpcihkaXJOYW1lKS5hcHBseSB7IG1rZGlycygpIH0KICAgICAgICBGaWxlKGRpciwgVEVNUExBVEVfRklMRV9OQU1FKS53cml0ZVRleHQoaHRtbCkKICAgICAgICBjbGVhclByZXZpZXcoZGlyTmFtZSkKICAgICAgICByZXR1cm4gRW50cnkoCiAgICAgICAgICAgIG1ldGEgPSBtZXRhLmNvcHkodXBkYXRlZEF0ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkpLAogICAgICAgICAgICBzb3VyY2UgPSBTb3VyY2UuTE9DQUwsCiAgICAgICAgICAgIGRpck5hbWUgPSBkaXJOYW1lLAogICAgICAgICAgICBsb2NhbERpciA9IGRpcgogICAgICAgICkKICAgIH0KCiAgICBmdW4gY29weVRvTG9jYWwoZW50cnk6IEVudHJ5KTogRW50cnkgewogICAgICAgIHZhbCBodG1sID0gcmVhZFRlbXBsYXRlSHRtbChlbnRyeSkKICAgICAgICB2YWwgbWV0YSA9IHBhcnNlTWV0YShodG1sKQogICAgICAgIHZhbCBuYW1lTWV0YVJlZ2V4ID0gUmVnZXgoCiAgICAgICAgICAgICIiIig8bWV0YVxzK25hbWU9WyInXXJlZWRlbi10ZW1wbGF0ZS1uYW1lWyInXVxzK2NvbnRlbnQ9WyInXSkoW14iJ10qKShbIiddW14+XSo+KSIiIiwKICAgICAgICAgICAgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UKICAgICAgICApCiAgICAgICAgdmFsIGNvcGllZCA9IG5hbWVNZXRhUmVnZXguZmluZChodG1sKT8ubGV0IHsgbWF0Y2hSZXN1bHQgLT4KICAgICAgICAgICAgaHRtbC5yZXBsYWNlUmFuZ2UoCiAgICAgICAgICAgICAgICBtYXRjaFJlc3VsdC5yYW5nZSwKICAgICAgICAgICAgICAgICIke21hdGNoUmVzdWx0Lmdyb3VwVmFsdWVzWzFdfSR7bWV0YS5uYW1lfSDlia/mnKwke21hdGNoUmVzdWx0Lmdyb3VwVmFsdWVzWzNdfSIKICAgICAgICAgICAgKQogICAgICAgIH0gPzogaHRtbAogICAgICAgIHJldHVybiBhZGRPclVwZGF0ZShjb3BpZWQpCiAgICB9CgogICAgZnVuIGRlbGV0ZUxvY2FsKGVudHJ5OiBFbnRyeSkgewogICAgICAgIGlmIChlbnRyeS5zb3VyY2UgIT0gU291cmNlLkxPQ0FMIHx8IGVudHJ5LmRpck5hbWUgPT0gQlVJTFRJTl9ESVJfTkFNRSkgcmV0dXJuCiAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZShlbnRyeS5sb2NhbERpciA/OiBsb2NhbERpcihlbnRyeS5kaXJOYW1lKSwgZGVsZXRlUm9vdERpciA9IHRydWUpCiAgICAgICAgY2xlYXJQcmV2aWV3KGVudHJ5LmRpck5hbWUpCiAgICAgICAgaWYgKGFjdGl2ZURpck5hbWUoKSA9PSBlbnRyeS5kaXJOYW1lKSB7CiAgICAgICAgICAgIGFwcEN0eC5wdXRQcmVmU3RyaW5nKFBSRUZfQUNUSVZFX1RFTVBMQVRFLCBCVUlMVElOX0RJUl9OQU1FKQogICAgICAgIH0KICAgICAgICBpZiAobGFzdERpck5hbWUoKSA9PSBlbnRyeS5kaXJOYW1lKSB7CiAgICAgICAgICAgIGFwcEN0eC5wdXRQcmVmU3RyaW5nKFBSRUZfTEFTVF9URU1QTEFURSwgQlVJTFRJTl9ESVJfTkFNRSkKICAgICAgICB9CiAgICB9CgogICAgc3VzcGVuZCBmdW4gaW1wb3J0SHRtbChodG1sOiBTdHJpbmcpOiBFbnRyeSA9IHdpdGhDb250ZXh0KElPKSB7CiAgICAgICAgYWRkT3JVcGRhdGUoaHRtbCkKICAgIH0KCiAgICBzdXNwZW5kIGZ1biBpbXBvcnRaaXAoemlwRmlsZTogRmlsZSk6IEVudHJ5ID0gd2l0aENvbnRleHQoSU8pIHsKICAgICAgICB2YWwgdW56aXBEaXIgPSB0ZW1wRGlyLmdldEZpbGUoImltcG9ydF8ke1N5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpfSIpLmFwcGx5IHsKICAgICAgICAgICAgaWYgKGV4aXN0cygpKSBGaWxlVXRpbHMuZGVsZXRlKHRoaXMsIGRlbGV0ZVJvb3REaXIgPSB0cnVlKQogICAgICAgICAgICBta2RpcnMoKQogICAgICAgIH0KICAgICAgICB0cnkgewogICAgICAgICAgICBaaXBVdGlscy51blppcFRvUGF0aCh6aXBGaWxlLCB1bnppcERpcikKICAgICAgICAgICAgdmFsIHRlbXBsYXRlRmlsZSA9IHVuemlwRGlyLndhbGtUb3BEb3duKCkuZmlyc3RPck51bGwgewogICAgICAgICAgICAgICAgaXQuaXNGaWxlICYmIGl0Lm5hbWUuZXF1YWxzKFRFTVBMQVRFX0ZJTEVfTkFNRSwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgICAgIH0gPzogdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCLmqKHmnb/ljIXlhoXmsqHmnIkgdGVtcGxhdGUuaHRtbCIpCiAgICAgICAgICAgIHZhbCBodG1sID0gdGVtcGxhdGVGaWxlLnJlYWRUZXh0KCkKICAgICAgICAgICAgdmFsIG1ldGEgPSBwYXJzZU1ldGEoaHRtbCkKICAgICAgICAgICAgcmVxdWlyZShtZXRhLnR5cGUuZXF1YWxzKCJub3RlIiwgaWdub3JlQ2FzZSA9IHRydWUpKSB7ICLlj6rmlK/mjIHmkZjlvZXliIbkuqvmqKHmnb8iIH0KICAgICAgICAgICAgdmFsIGRpck5hbWUgPSB1bmlxdWVEaXJOYW1lKAogICAgICAgICAgICAgICAgbWV0YS5uYW1lLm5vcm1hbGl6ZUZpbGVOYW1lKCkuaWZCbGFuayB7ICJzaGFyZV9ub3RlXyR7U3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCl9IiB9CiAgICAgICAgICAgICkKICAgICAgICAgICAgdmFsIHRhcmdldCA9IGxvY2FsRGlyKGRpck5hbWUpCiAgICAgICAgICAgIGlmICh0YXJnZXQuZXhpc3RzKCkpIEZpbGVVdGlscy5kZWxldGUodGFyZ2V0LCBkZWxldGVSb290RGlyID0gdHJ1ZSkKICAgICAgICAgICAgdGFyZ2V0Lm1rZGlycygpCiAgICAgICAgICAgIHRlbXBsYXRlRmlsZS5wYXJlbnRGaWxlPy5jb3B5UmVjdXJzaXZlbHkodGFyZ2V0LCBvdmVyd3JpdGUgPSB0cnVlKQogICAgICAgICAgICBGaWxlKHRhcmdldCwgVEVNUExBVEVfRklMRV9OQU1FKS53cml0ZVRleHQoaHRtbCkKICAgICAgICAgICAgRW50cnkobWV0YS5jb3B5KHVwZGF0ZWRBdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpKSwgU291cmNlLkxPQ0FMLCBkaXJOYW1lLCB0YXJnZXQpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZSh1bnppcERpciwgZGVsZXRlUm9vdERpciA9IHRydWUpCiAgICAgICAgfQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGV4cG9ydFppcChlbnRyeTogRW50cnkpOiBGaWxlID0gd2l0aENvbnRleHQoSU8pIHsKICAgICAgICBpZiAoZW50cnkuc291cmNlID09IFNvdXJjZS5CVUlMVElOKSB7CiAgICAgICAgICAgIHZhbCBkaXIgPSB0ZW1wRGlyLmdldEZpbGUoQlVJTFRJTl9ESVJfTkFNRSkuYXBwbHkgewogICAgICAgICAgICAgICAgaWYgKGV4aXN0cygpKSBGaWxlVXRpbHMuZGVsZXRlKHRoaXMsIGRlbGV0ZVJvb3REaXIgPSB0cnVlKQogICAgICAgICAgICAgICAgbWtkaXJzKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBGaWxlKGRpciwgVEVNUExBVEVfRklMRV9OQU1FKS53cml0ZVRleHQocmVhZEJ1aWx0aW5IdG1sKCkpCiAgICAgICAgICAgIHppcERpcihkaXIsICIke2VudHJ5LmRpck5hbWV9LnppcCIpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgemlwRGlyKGVudHJ5LmxvY2FsRGlyID86IGxvY2FsRGlyKGVudHJ5LmRpck5hbWUpLCAiJHtlbnRyeS5kaXJOYW1lfS56aXAiKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZXhwb3J0SHRtbEJ5dGVzKGVudHJ5OiBFbnRyeSk6IEJ5dGVBcnJheSB7CiAgICAgICAgcmV0dXJuIHJlYWRUZW1wbGF0ZUh0bWwoZW50cnkpLnRvQnl0ZUFycmF5KCkKICAgIH0KCiAgICBmdW4gcHJldmlld0ZpbGUoCiAgICAgICAgZW50cnk6IEVudHJ5LAogICAgICAgIHN0eWxlOiBTaGFyZVN0eWxlID0gY3VycmVudFN0eWxlKCkKICAgICk6IEZpbGUgewogICAgICAgIHJldHVybiBwcmV2aWV3RGlyLmdldEZpbGUoIiR7ZW50cnkuZGlyTmFtZX1fJHtwcmV2aWV3U3R5bGVLZXkoc3R5bGUpfS5wbmciKQogICAgfQoKICAgIGZ1biBjbGVhclByZXZpZXcoZGlyTmFtZTogU3RyaW5nKSB7CiAgICAgICAgcHJldmlld0Rpci5nZXRGaWxlKCIkZGlyTmFtZS5wbmciKS5kZWxldGUoKQogICAgICAgIHByZXZpZXdEaXIubGlzdEZpbGVzKCkKICAgICAgICAgICAgPy5maWx0ZXIgeyBpdC5uYW1lLnN0YXJ0c1dpdGgoIiR7ZGlyTmFtZX1fIikgJiYgaXQubmFtZS5lbmRzV2l0aCgiLnBuZyIpIH0KICAgICAgICAgICAgPy5mb3JFYWNoIHsgaXQuZGVsZXRlKCkgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHByZXZpZXdTdHlsZUtleShzdHlsZTogU2hhcmVTdHlsZSk6IFN0cmluZyB7CiAgICAgICAgdmFsIHBhbGV0dGVJZCA9IHN0eWxlLnBhbGV0dGVJZC50YWtlSWYgeyBpZCAtPiBzdHlsZVBhbGV0dGVzLmFueSB7IGl0LmlkID09IGlkIH0gfSA/OiAiY2xhc3NpYyIKICAgICAgICB2YWwgZm9udEZhbWlseSA9IHN0eWxlLmZvbnRGYW1pbHkudGFrZUlmIHsgaXQgaW4gZm9udEZhbWlsaWVzIH0gPzogRk9OVF9TWVNURU0KICAgICAgICByZXR1cm4gIiR7cGFsZXR0ZUlkfV8ke2ZvbnRGYW1pbHl9IgogICAgfQoKICAgIGZ1biBwYXJzZU1ldGEoaHRtbDogU3RyaW5nKTogTWV0YSB7CiAgICAgICAgdmFsIGRvYyA9IEpzb3VwLnBhcnNlKGh0bWwpCiAgICAgICAgZnVuIG1ldGEobmFtZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICAgICAgcmV0dXJuIGRvYy5zZWxlY3RGaXJzdCgiIiJtZXRhW25hbWU9JG5hbWVdIiIiKT8uYXR0cigiY29udGVudCIpLm9yRW1wdHkoKS50cmltKCkKICAgICAgICB9CiAgICAgICAgdmFsIGNhbnZhcyA9IG1ldGEoInJlZWRlbi10ZW1wbGF0ZS1jYW52YXMiKS5sb3dlcmNhc2UoKS5pZkJsYW5rIHsgQ0FOVkFTX0xPTkcgfQogICAgICAgICAgICAubGV0IHsgaWYgKGl0ID09IENBTlZBU19XSURFKSBDQU5WQVNfV0lERSBlbHNlIENBTlZBU19MT05HIH0KICAgICAgICByZXR1cm4gTWV0YSgKICAgICAgICAgICAgbmFtZSA9IG1ldGEoInJlZWRlbi10ZW1wbGF0ZS1uYW1lIikuaWZCbGFuayB7ICLmkZjlvZXliIbkuqvmqKHmnb8iIH0sCiAgICAgICAgICAgIHR5cGUgPSBtZXRhKCJyZWVkZW4tdGVtcGxhdGUtdHlwZSIpLmlmQmxhbmsgeyAibm90ZSIgfSwKICAgICAgICAgICAgY2FudmFzID0gY2FudmFzLAogICAgICAgICAgICB3aWR0aCA9IG1ldGEoInJlZWRlbi10ZW1wbGF0ZS13aWR0aCIpLnRvSW50T3JOdWxsKCk/LmNvZXJjZUluKDI0MCwgMTQ0MCkgPzogMzc1LAogICAgICAgICAgICBoZWlnaHQgPSBtZXRhKCJyZWVkZW4tdGVtcGxhdGUtaGVpZ2h0IikudG9JbnRPck51bGwoKT8uY29lcmNlSW4oMjQwLCAyNDAwKSA/OiA3MjAsCiAgICAgICAgICAgIHJhZGl1cyA9IG1ldGEoInJlZWRlbi10ZW1wbGF0ZS1yYWRpdXMiKS50b0ludE9yTnVsbCgpPy5jb2VyY2VJbigwLCAxMjApID86IDAsCiAgICAgICAgICAgIG91dHB1dCA9IG1ldGEoInJlZWRlbi10ZW1wbGF0ZS1vdXRwdXQiKS5sb3dlcmNhc2UoKS5pZkJsYW5rIHsgT1VUUFVUX0lNQUdFIH0sCiAgICAgICAgICAgIHZlcnNpb24gPSBtZXRhKCJyZWVkZW4tdGVtcGxhdGUtdmVyc2lvbiIpLnRvSW50T3JOdWxsKCk/LmNvZXJjZUF0TGVhc3QoMSkgPzogMQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB6aXBEaXIoZGlyOiBGaWxlLCBmaWxlTmFtZTogU3RyaW5nKTogRmlsZSB7CiAgICAgICAgdmFsIHppcEZpbGUgPSB0ZW1wRGlyLmdldEZpbGUoZmlsZU5hbWUpCiAgICAgICAgaWYgKHppcEZpbGUuZXhpc3RzKCkpIHppcEZpbGUuZGVsZXRlKCkKICAgICAgICBpZiAoIVppcFV0aWxzLnppcEZpbGUoZGlyLCB6aXBGaWxlKSB8fCAhemlwRmlsZS5leGlzdHMoKSB8fCB6aXBGaWxlLmxlbmd0aCgpIDw9IDBMKSB7CiAgICAgICAgICAgIHRocm93IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbigi5qih5p2/5a+85Ye65aSx6LSlIikKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHppcEZpbGUKICAgIH0KCiAgICBwcml2YXRlIGZ1biBsb2FkTG9jYWwoKTogTGlzdDxFbnRyeT4gewogICAgICAgIGlmICghcm9vdERpci5leGlzdHMoKSkgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICAgICAgcmV0dXJuIHJvb3REaXIubGlzdEZpbGVzKCkKICAgICAgICAgICAgPy5maWx0ZXIgeyBpdC5pc0RpcmVjdG9yeSAmJiBpdC5uYW1lICFpbiBzZXRPZigidGVtcCIsICIucHJldmlldyIsIEJVSUxUSU5fRElSX05BTUUpIH0KICAgICAgICAgICAgPy5tYXBOb3ROdWxsKDo6cmVhZExvY2FsRW50cnkpCiAgICAgICAgICAgIC5vckVtcHR5KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkTG9jYWxFbnRyeShkaXI6IEZpbGUpOiBFbnRyeT8gewogICAgICAgIHZhbCB0ZW1wbGF0ZSA9IEZpbGUoZGlyLCBURU1QTEFURV9GSUxFX05BTUUpCiAgICAgICAgaWYgKCF0ZW1wbGF0ZS5leGlzdHMoKSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgbWV0YSA9IHJ1bkNhdGNoaW5nIHsgcGFyc2VNZXRhKHRlbXBsYXRlLnJlYWRUZXh0KCkpIH0uZ2V0T3JOdWxsKCkgPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gRW50cnkoCiAgICAgICAgICAgIG1ldGEgPSBtZXRhLmNvcHkodXBkYXRlZEF0ID0gdGVtcGxhdGUubGFzdE1vZGlmaWVkKCkpLAogICAgICAgICAgICBzb3VyY2UgPSBTb3VyY2UuTE9DQUwsCiAgICAgICAgICAgIGRpck5hbWUgPSBkaXIubmFtZSwKICAgICAgICAgICAgbG9jYWxEaXIgPSBkaXIKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbG9jYWxEaXIoZGlyTmFtZTogU3RyaW5nKTogRmlsZSB7CiAgICAgICAgcmV0dXJuIHJvb3REaXIuZ2V0RmlsZShkaXJOYW1lKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVuaXF1ZURpck5hbWUoYmFzZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgbm9ybWFsaXplZCA9IGJhc2Uubm9ybWFsaXplRmlsZU5hbWUoKS5pZkJsYW5rIHsgInNoYXJlX25vdGUiIH0KICAgICAgICB2YXIgY2FuZGlkYXRlID0gbm9ybWFsaXplZAogICAgICAgIHZhciBpbmRleCA9IDEKICAgICAgICB3aGlsZSAobG9jYWxEaXIoY2FuZGlkYXRlKS5leGlzdHMoKSB8fCBjYW5kaWRhdGUgPT0gQlVJTFRJTl9ESVJfTkFNRSkgewogICAgICAgICAgICBjYW5kaWRhdGUgPSAiJHtub3JtYWxpemVkfV8ke2luZGV4Kyt9IgogICAgICAgIH0KICAgICAgICByZXR1cm4gY2FuZGlkYXRlCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZEJ1aWx0aW5IdG1sKCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGFwcEN0eC5hc3NldHMub3BlbigiJEFTU0VUX1JPT1QvJFRFTVBMQVRFX0ZJTEVfTkFNRSIpLmJ1ZmZlcmVkUmVhZGVyKCkudXNlIHsgaXQucmVhZFRleHQoKSB9CiAgICB9CgogICAgY29uc3QgdmFsIENBTlZBU19MT05HID0gImxvbmciCiAgICBjb25zdCB2YWwgQ0FOVkFTX1dJREUgPSAid2lkZSIKICAgIGNvbnN0IHZhbCBPVVRQVVRfSU1BR0UgPSAiaW1hZ2UiCn0K
+package io.legado.app.help.config
+
+import androidx.annotation.Keep
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.compress.ZipUtils
+import io.legado.app.utils.externalFiles
+import io.legado.app.utils.getFile
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.normalizeFileName
+import io.legado.app.utils.putPrefString
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.withContext
+import org.jsoup.Jsoup
+import splitties.init.appCtx
+import java.io.File
+
+object ShareNoteTemplateManager {
+
+    const val BUILTIN_DIR_NAME = "builtin_default"
+    private const val TEMPLATE_FILE_NAME = "template.html"
+    private const val PREF_ACTIVE_TEMPLATE = "shareNoteTemplateActive"
+    private const val PREF_LAST_TEMPLATE = "shareNoteTemplateLast"
+    private const val PREF_STYLE_PALETTE = "shareNoteStylePalette"
+    private const val PREF_STYLE_FONT = "shareNoteStyleFont"
+    private const val ASSET_ROOT = "share_note_templates/default"
+    const val FONT_SYSTEM = "system"
+    const val FONT_SERIF = "serif"
+    const val FONT_ROUND = "round"
+    const val FONT_MONO = "mono"
+    val fontFamilies = listOf(FONT_SYSTEM, FONT_SERIF, FONT_ROUND, FONT_MONO)
+
+    data class StylePalette(
+        val id: String,
+        val name: String,
+        val background: String,
+        val surface: String,
+        val text: String,
+        val secondaryText: String,
+        val accent: String,
+        val divider: String
+    )
+
+    data class ShareStyle(
+        val paletteId: String = "classic",
+        val fontFamily: String = FONT_SYSTEM
+    )
+
+    val stylePalettes: List<StylePalette> = listOf(
+        StylePalette(
+            id = "classic",
+            name = "经典",
+            background = "#FFF7D8",
+            surface = "#FFF7D8",
+            text = "#3E3427",
+            secondaryText = "#8A7B68",
+            accent = "#8C6B2F",
+            divider = "#D8C9A2"
+        ),
+        StylePalette(
+            id = "mint",
+            name = "青绿",
+            background = "#DFF4E8",
+            surface = "#F5FFF9",
+            text = "#223B31",
+            secondaryText = "#648174",
+            accent = "#2E8B70",
+            divider = "#B7D9C8"
+        ),
+        StylePalette(
+            id = "rose",
+            name = "淡粉",
+            background = "#F8DDDF",
+            surface = "#FFF3F4",
+            text = "#453033",
+            secondaryText = "#8A6A6E",
+            accent = "#B66D78",
+            divider = "#E2BFC4"
+        ),
+        StylePalette(
+            id = "coffee",
+            name = "咖啡",
+            background = "#3A2617",
+            surface = "#442C19",
+            text = "#F3E2C8",
+            secondaryText = "#C1A98E",
+            accent = "#D6A15D",
+            divider = "#6B4A2F"
+        ),
+        StylePalette(
+            id = "navy",
+            name = "深蓝",
+            background = "#172234",
+            surface = "#1D2A40",
+            text = "#EAF0F7",
+            secondaryText = "#A7B5C8",
+            accent = "#80B7E8",
+            divider = "#38506F"
+        ),
+        StylePalette(
+            id = "paper",
+            name = "纸白",
+            background = "#F8F6EF",
+            surface = "#FFFDF7",
+            text = "#2F2F2B",
+            secondaryText = "#77736A",
+            accent = "#7B6F4A",
+            divider = "#DDD8C9"
+        )
+    )
+
+    val rootDir: File
+        get() = appCtx.externalFiles.getFile("shareNoteTemplates").apply { mkdirs() }
+
+    val previewDir: File
+        get() = rootDir.getFile(".preview").apply { mkdirs() }
+
+    private val tempDir: File
+        get() = rootDir.getFile("temp").apply { mkdirs() }
+
+    @Keep
+    data class Meta(
+        val name: String = "摘录分享模板",
+        val type: String = "note",
+        val canvas: String = CANVAS_LONG,
+        val width: Int = 375,
+        val height: Int = 720,
+        val radius: Int = 0,
+        val output: String = OUTPUT_IMAGE,
+        val version: Int = 1,
+        val updatedAt: Long = 0L
+    ) {
+        fun canvasLabel(): String {
+            return if (canvas == CANVAS_WIDE) "宽图" else "长图"
+        }
+
+        fun sizeLabel(): String {
+            return if (canvas == CANVAS_WIDE) {
+                "${height}px"
+            } else {
+                "${width}px"
+            }
+        }
+    }
+
+    data class Entry(
+        val meta: Meta,
+        val source: Source,
+        val dirName: String,
+        val localDir: File? = null
+    )
+
+    enum class Source { BUILTIN, LOCAL }
+
+    fun activeDirName(): String {
+        return appCtx.getPrefString(PREF_ACTIVE_TEMPLATE, BUILTIN_DIR_NAME)
+            ?.ifBlank { BUILTIN_DIR_NAME }
+            ?: BUILTIN_DIR_NAME
+    }
+
+    fun lastDirName(): String {
+        return appCtx.getPrefString(PREF_LAST_TEMPLATE, activeDirName())
+            ?.ifBlank { activeDirName() }
+            ?: activeDirName()
+    }
+
+    fun apply(entry: Entry) {
+        appCtx.putPrefString(PREF_ACTIVE_TEMPLATE, entry.dirName)
+        appCtx.putPrefString(PREF_LAST_TEMPLATE, entry.dirName)
+    }
+
+    fun rememberLast(entry: Entry) {
+        appCtx.putPrefString(PREF_LAST_TEMPLATE, entry.dirName)
+    }
+
+    fun currentStyle(): ShareStyle {
+        val paletteId = appCtx.getPrefString(PREF_STYLE_PALETTE, "classic")
+            ?.takeIf { id -> stylePalettes.any { it.id == id } }
+            ?: "classic"
+        val fontFamily = appCtx.getPrefString(PREF_STYLE_FONT, FONT_SYSTEM)
+            ?.takeIf { it in fontFamilies }
+            ?: FONT_SYSTEM
+        return ShareStyle(paletteId = paletteId, fontFamily = fontFamily)
+    }
+
+    fun saveStyle(style: ShareStyle) {
+        val paletteId = style.paletteId.takeIf { id -> stylePalettes.any { it.id == id } } ?: "classic"
+        val fontFamily = style.fontFamily.takeIf { it in fontFamilies } ?: FONT_SYSTEM
+        appCtx.putPrefString(PREF_STYLE_PALETTE, paletteId)
+        appCtx.putPrefString(PREF_STYLE_FONT, fontFamily)
+    }
+
+    fun palette(id: String): StylePalette {
+        return stylePalettes.firstOrNull { it.id == id } ?: stylePalettes.first()
+    }
+
+    fun fontLabel(fontFamily: String): String {
+        return when (fontFamily) {
+            FONT_SERIF -> "衬线字体"
+            FONT_ROUND -> "圆体"
+            FONT_MONO -> "等宽字体"
+            else -> "系统字体"
+        }
+    }
+
+    suspend fun loadEntries(): List<Entry> = withContext(IO) {
+        val local = loadLocal()
+        listOf(builtinEntry()) + local.sortedWith(
+            compareByDescending<Entry> { it.meta.updatedAt }
+                .thenBy { it.meta.name }
+                .thenBy { it.dirName }
+        )
+    }
+
+    fun builtinEntry(): Entry {
+        val html = readBuiltinHtml()
+        return Entry(
+            meta = parseMeta(html).copy(updatedAt = 0L),
+            source = Source.BUILTIN,
+            dirName = BUILTIN_DIR_NAME,
+            localDir = null
+        )
+    }
+
+    fun readTemplateHtml(entry: Entry): String {
+        return if (entry.source == Source.BUILTIN || entry.dirName == BUILTIN_DIR_NAME) {
+            readBuiltinHtml()
+        } else {
+            File(entry.localDir ?: localDir(entry.dirName), TEMPLATE_FILE_NAME).readText()
+        }
+    }
+
+    fun baseUrl(entry: Entry): String {
+        return if (entry.source == Source.BUILTIN || entry.dirName == BUILTIN_DIR_NAME) {
+            "file:///android_asset/$ASSET_ROOT/"
+        } else {
+            (entry.localDir ?: localDir(entry.dirName)).toURI().toString()
+        }
+    }
+
+    fun addOrUpdate(html: String, oldEntry: Entry? = null): Entry {
+        val meta = parseMeta(html)
+        require(meta.type.equals("note", ignoreCase = true)) { "只支持摘录分享模板" }
+        val editableOld = oldEntry?.takeIf {
+            it.source == Source.LOCAL && it.dirName.isNotBlank() && it.dirName != BUILTIN_DIR_NAME
+        }
+        val dirName = editableOld?.dirName ?: uniqueDirName(
+            meta.name.normalizeFileName().ifBlank { "share_note_${System.currentTimeMillis()}" }
+        )
+        val dir = localDir(dirName).apply { mkdirs() }
+        File(dir, TEMPLATE_FILE_NAME).writeText(html)
+        clearPreview(dirName)
+        return Entry(
+            meta = meta.copy(updatedAt = System.currentTimeMillis()),
+            source = Source.LOCAL,
+            dirName = dirName,
+            localDir = dir
+        )
+    }
+
+    fun copyToLocal(entry: Entry): Entry {
+        val html = readTemplateHtml(entry)
+        val meta = parseMeta(html)
+        val nameMetaRegex = Regex(
+            """(<meta\s+name=["']reeden-template-name["']\s+content=["'])([^"']*)(["'][^>]*>)""",
+            RegexOption.IGNORE_CASE
+        )
+        val copied = nameMetaRegex.find(html)?.let { matchResult ->
+            html.replaceRange(
+                matchResult.range,
+                "${matchResult.groupValues[1]}${meta.name} 副本${matchResult.groupValues[3]}"
+            )
+        } ?: html
+        return addOrUpdate(copied)
+    }
+
+    fun deleteLocal(entry: Entry) {
+        if (entry.source != Source.LOCAL || entry.dirName == BUILTIN_DIR_NAME) return
+        FileUtils.delete(entry.localDir ?: localDir(entry.dirName), deleteRootDir = true)
+        clearPreview(entry.dirName)
+        if (activeDirName() == entry.dirName) {
+            appCtx.putPrefString(PREF_ACTIVE_TEMPLATE, BUILTIN_DIR_NAME)
+        }
+        if (lastDirName() == entry.dirName) {
+            appCtx.putPrefString(PREF_LAST_TEMPLATE, BUILTIN_DIR_NAME)
+        }
+    }
+
+    suspend fun importHtml(html: String): Entry = withContext(IO) {
+        addOrUpdate(html)
+    }
+
+    suspend fun importZip(zipFile: File): Entry = withContext(IO) {
+        val unzipDir = tempDir.getFile("import_${System.currentTimeMillis()}").apply {
+            if (exists()) FileUtils.delete(this, deleteRootDir = true)
+            mkdirs()
+        }
+        try {
+            ZipUtils.unZipToPath(zipFile, unzipDir)
+            val templateFile = unzipDir.walkTopDown().firstOrNull {
+                it.isFile && it.name.equals(TEMPLATE_FILE_NAME, ignoreCase = true)
+            } ?: throw IllegalArgumentException("模板包内没有 template.html")
+            val html = templateFile.readText()
+            val meta = parseMeta(html)
+            require(meta.type.equals("note", ignoreCase = true)) { "只支持摘录分享模板" }
+            val dirName = uniqueDirName(
+                meta.name.normalizeFileName().ifBlank { "share_note_${System.currentTimeMillis()}" }
+            )
+            val target = localDir(dirName)
+            if (target.exists()) FileUtils.delete(target, deleteRootDir = true)
+            target.mkdirs()
+            templateFile.parentFile?.copyRecursively(target, overwrite = true)
+            File(target, TEMPLATE_FILE_NAME).writeText(html)
+            Entry(meta.copy(updatedAt = System.currentTimeMillis()), Source.LOCAL, dirName, target)
+        } finally {
+            FileUtils.delete(unzipDir, deleteRootDir = true)
+        }
+    }
+
+    suspend fun exportZip(entry: Entry): File = withContext(IO) {
+        if (entry.source == Source.BUILTIN) {
+            val dir = tempDir.getFile(BUILTIN_DIR_NAME).apply {
+                if (exists()) FileUtils.delete(this, deleteRootDir = true)
+                mkdirs()
+            }
+            File(dir, TEMPLATE_FILE_NAME).writeText(readBuiltinHtml())
+            zipDir(dir, "${entry.dirName}.zip")
+        } else {
+            zipDir(entry.localDir ?: localDir(entry.dirName), "${entry.dirName}.zip")
+        }
+    }
+
+    fun exportHtmlBytes(entry: Entry): ByteArray {
+        return readTemplateHtml(entry).toByteArray()
+    }
+
+    fun previewFile(
+        entry: Entry,
+        style: ShareStyle = currentStyle()
+    ): File {
+        return previewDir.getFile("${entry.dirName}_${previewStyleKey(style)}.png")
+    }
+
+    fun clearPreview(dirName: String) {
+        previewDir.getFile("$dirName.png").delete()
+        previewDir.listFiles()
+            ?.filter { it.name.startsWith("${dirName}_") && it.name.endsWith(".png") }
+            ?.forEach { it.delete() }
+    }
+
+    private fun previewStyleKey(style: ShareStyle): String {
+        val paletteId = style.paletteId.takeIf { id -> stylePalettes.any { it.id == id } } ?: "classic"
+        val fontFamily = style.fontFamily.takeIf { it in fontFamilies } ?: FONT_SYSTEM
+        return "${paletteId}_${fontFamily}"
+    }
+
+    fun parseMeta(html: String): Meta {
+        val doc = Jsoup.parse(html)
+        fun meta(name: String): String {
+            return doc.selectFirst("""meta[name=$name]""")?.attr("content").orEmpty().trim()
+        }
+        val canvas = meta("reeden-template-canvas").lowercase().ifBlank { CANVAS_LONG }
+            .let { if (it == CANVAS_WIDE) CANVAS_WIDE else CANVAS_LONG }
+        return Meta(
+            name = meta("reeden-template-name").ifBlank { "摘录分享模板" },
+            type = meta("reeden-template-type").ifBlank { "note" },
+            canvas = canvas,
+            width = meta("reeden-template-width").toIntOrNull()?.coerceIn(240, 1440) ?: 375,
+            height = meta("reeden-template-height").toIntOrNull()?.coerceIn(240, 2400) ?: 720,
+            radius = meta("reeden-template-radius").toIntOrNull()?.coerceIn(0, 120) ?: 0,
+            output = meta("reeden-template-output").lowercase().ifBlank { OUTPUT_IMAGE },
+            version = meta("reeden-template-version").toIntOrNull()?.coerceAtLeast(1) ?: 1
+        )
+    }
+
+    private fun zipDir(dir: File, fileName: String): File {
+        val zipFile = tempDir.getFile(fileName)
+        if (zipFile.exists()) zipFile.delete()
+        if (!ZipUtils.zipFile(dir, zipFile) || !zipFile.exists() || zipFile.length() <= 0L) {
+            throw IllegalStateException("模板导出失败")
+        }
+        return zipFile
+    }
+
+    private fun loadLocal(): List<Entry> {
+        if (!rootDir.exists()) return emptyList()
+        return rootDir.listFiles()
+            ?.filter { it.isDirectory && it.name !in setOf("temp", ".preview", BUILTIN_DIR_NAME) }
+            ?.mapNotNull(::readLocalEntry)
+            .orEmpty()
+    }
+
+    private fun readLocalEntry(dir: File): Entry? {
+        val template = File(dir, TEMPLATE_FILE_NAME)
+        if (!template.exists()) return null
+        val meta = runCatching { parseMeta(template.readText()) }.getOrNull() ?: return null
+        return Entry(
+            meta = meta.copy(updatedAt = template.lastModified()),
+            source = Source.LOCAL,
+            dirName = dir.name,
+            localDir = dir
+        )
+    }
+
+    private fun localDir(dirName: String): File {
+        return rootDir.getFile(dirName)
+    }
+
+    private fun uniqueDirName(base: String): String {
+        val normalized = base.normalizeFileName().ifBlank { "share_note" }
+        var candidate = normalized
+        var index = 1
+        while (localDir(candidate).exists() || candidate == BUILTIN_DIR_NAME) {
+            candidate = "${normalized}_${index++}"
+        }
+        return candidate
+    }
+
+    private fun readBuiltinHtml(): String {
+        return appCtx.assets.open("$ASSET_ROOT/$TEMPLATE_FILE_NAME").bufferedReader().use { it.readText() }
+    }
+
+    const val CANVAS_LONG = "long"
+    const val CANVAS_WIDE = "wide"
+    const val OUTPUT_IMAGE = "image"
+}

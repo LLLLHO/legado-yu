@@ -1,1 +1,80 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUubGF5b3V0LkVwdWJSZWFkZXJDaHJvbWVEYXRhCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZS5FcHViUmVhZGVyVGVtcGxhdGUKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IGphdmEuaW8uRmlsZQoKY2xhc3MgRXB1YlNuYXBzaG90UGVyc2lzdGVuY2VQb2xpY3lUZXN0IHsKICAgIHByaXZhdGUgZnVuIHRoZW1lKGlkOiBTdHJpbmcpID0gRXB1YlJlYWRlclRlbXBsYXRlLmZyb21Kc29uKEZpbGUoInNyYy9tYWluL2Fzc2V0cy9lcHViL3RlbXBsYXRlcy8kaWQuanNvbiIpLnJlYWRUZXh0KCkpCiAgICBwcml2YXRlIHZhbCBhc3VrYSA9IHRoZW1lKCJidWlsdGluLmFzdWthX3N5bmMiKQogICAgcHJpdmF0ZSB2YWwgZmllbGRzID0gRXB1YlJlYWRlckNocm9tZURhdGEoYm9va05hbWUgPSAiYm9vayIsIHRpbWVMYWJlbCA9ICIxMjozMCIsIGJhdHRlcnlMYWJlbCA9ICI4MCUiKQogICAgcHJpdmF0ZSB2YWwgcG5nID0gImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBQUVBQUFBQkNBUUFBQUMxSEF3Q0FBQUFDMGxFUVZSNDJtUDgveDhBQXdNQ0FPK2pWWmtBQUFBQVNVVk9SSzVDWUlJPSIKCiAgICBAVGVzdCBmdW4gYHBhY2thZ2VkIHRoZW1lcyByZXF1aXJlIGV4YWN0IHJldmlld2VkIHJlbmRlcmluZyBzb3VyY2VgKCkgewogICAgICAgIGFzc2VydFRydWUoRXB1YlNuYXBzaG90UGVyc2lzdGVuY2VQb2xpY3kuc3VwcG9ydHMoYXN1a2EsIGFzdWthLCAiPHA+5Y6f5paHPC9wPiIsIGZhbHNlLCBmaWVsZHMpKQogICAgICAgIGFzc2VydFRydWUoRXB1YlNuYXBzaG90UGVyc2lzdGVuY2VQb2xpY3kuc3VwcG9ydHMoYXN1a2EuY29weShpZCA9ICJteS1jb3B5IiksIGFzdWthLCAiPHA+5Y6f5paHPC9wPiIsIGZhbHNlLCBmaWVsZHMpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJTbmFwc2hvdFBlcnNpc3RlbmNlUG9saWN5LnN1cHBvcnRzKGFzdWthLmNvcHkoamF2YXNjcmlwdCA9ICJNYXRoLnJhbmRvbSgpIiksIGFzdWthLCAiPHA+5Y6f5paHPC9wPiIsIGZhbHNlLCBmaWVsZHMpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJTbmFwc2hvdFBlcnNpc3RlbmNlUG9saWN5LnN1cHBvcnRzKGFzdWthLCBudWxsLCAiPHA+5Y6f5paHPC9wPiIsIGZhbHNlLCBmaWVsZHMpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJTbmFwc2hvdFBlcnNpc3RlbmNlUG9saWN5LnN1cHBvcnRzKGFzdWthLCBhc3VrYSwgIjxwPuWOn+aWhzwvcD4iLCB0cnVlLCBmaWVsZHMpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgc3RhdGljIGhpZ2hsaWdodHMgYW5kIHByZXBhcmVkIGNvbW1lbnQgYnViYmxlcyByZW1haW4gZWxpZ2libGVgKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSAiPHN0eWxlPi5obHtjb2xvcjpyZWQ7Zm9udC13ZWlnaHQ6Ym9sZH08L3N0eWxlPjxwPjxzcGFuIGNsYXNzPSdobCc+6auY5LquPC9zcGFuPuWOn+aWhyIgKwogICAgICAgICAgICAiPGltZyBzcmM9JyRwbmcnIGRhdGEtbGVnYWRvLWltYWdlLWlkPSdjb21tZW50LTEnPjwvcD4iCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViU25hcHNob3RQZXJzaXN0ZW5jZVBvbGljeS5zdXBwb3J0cyhhc3VrYSwgYXN1a2EsIHNvdXJjZSwgZmFsc2UsIGZpZWxkcykpCiAgICB9CgogICAgQFRlc3QgZnVuIGB1bnZlcnNpb25lZCBhc3NldHMgYW5kIGFuaW1hdGlvbiBjYW5ub3QgbGVhayBzdGFsZSBwaXhlbHMgaW50byB0aGUgY2FjaGVgKCkgewogICAgICAgIGZvciAoc291cmNlIGluIGxpc3RPZigiPGltZyBzcmM9J2h0dHBzOi8vYm9vay9pbWFnZS5wbmcnPiIsICI8aW1nIHNyY3NldD0naW1hZ2UucG5nIDJ4Jz4iLAogICAgICAgICAgICAiPHN0eWxlPi5obHtiYWNrZ3JvdW5kOnVybChodHRwczovL2Jvb2svYXNzZXQpfTwvc3R5bGU+PHA+dGVzdDwvcD4iLAogICAgICAgICAgICAiPHN0eWxlPi5obHthbmltYXRpb246cHVsc2UgMXMgaW5maW5pdGV9PC9zdHlsZT48cD50ZXN0PC9wPiIsCiAgICAgICAgICAgICI8aW1nIHNyYz0nZGF0YTppbWFnZS9naWY7YmFzZTY0LFIwbEdPRGxoJz4iLCAiPHZpZGVvPjwvdmlkZW8+IiwgIjxzY3JpcHQ+Y2hhbmdlKCk8L3NjcmlwdD4iKSkgewogICAgICAgICAgICBhc3NlcnRGYWxzZShzb3VyY2UsIEVwdWJTbmFwc2hvdFBlcnNpc3RlbmNlUG9saWN5LnN1cHBvcnRzKGFzdWthLCBhc3VrYSwgc291cmNlLCBmYWxzZSwgZmllbGRzKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGBtaW5lY3JhZnQgbmVlZHMgYW4gZXhwbGljaXQgbWF0Y2hpbmcgY2xvY2sgYW5kIGFzdWthIGlnbm9yZXMgb25seSB1bnVzZWQgZmllbGRzYCgpIHsKICAgICAgICB2YWwgbWluZWNyYWZ0ID0gdGhlbWUoImJ1aWx0aW4ubWluZWNyYWZ0X2xpdmUiKQogICAgICAgIGFzc2VydFRydWUoRXB1YlNuYXBzaG90UGVyc2lzdGVuY2VQb2xpY3kuc3VwcG9ydHMobWluZWNyYWZ0LCBtaW5lY3JhZnQsICI8cD50ZXh0PC9wPiIsIGZhbHNlLCBmaWVsZHMpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJTbmFwc2hvdFBlcnNpc3RlbmNlUG9saWN5LnN1cHBvcnRzKG1pbmVjcmFmdCwgbWluZWNyYWZ0LCAiPHA+dGV4dDwvcD4iLCBmYWxzZSwKICAgICAgICAgICAgZmllbGRzLmNvcHkodGltZUxhYmVsID0gIiIpKSkKICAgICAgICBhc3NlcnRFcXVhbHMoZmllbGRzLmNvcHkodGltZUxhYmVsID0gIiIsIGJhdHRlcnlMYWJlbCA9ICIiLCBiYXR0ZXJ5UGVyY2VudGFnZUxhYmVsID0gIiIpLAogICAgICAgICAgICBFcHViVGVtcGxhdGVGaWVsZFBvbGljeS5yZW5kZXJlZEZpZWxkcyhhc3VrYSwgYXN1a2EsIGZpZWxkcykpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGZpZWxkcywgRXB1YlRlbXBsYXRlRmllbGRQb2xpY3kucmVuZGVyZWRGaWVsZHMobWluZWNyYWZ0LCBtaW5lY3JhZnQsIGZpZWxkcykpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGZpZWxkcywgRXB1YlRlbXBsYXRlRmllbGRQb2xpY3kucmVuZGVyZWRGaWVsZHMoYXN1a2EuY29weShjc3MgPSAiYm9keXtjb2xvcjpyZWR9IiksIGFzdWthLCBmaWVsZHMpKQogICAgICAgIGFzc2VydEVxdWFscyhmaWVsZHMsIEVwdWJUZW1wbGF0ZUZpZWxkUG9saWN5LnJlbmRlcmVkRmllbGRzKGFzdWthLCBudWxsLCBmaWVsZHMpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgcmVzdG9yZSBwcmlvcml0aXplcyB0aGUgY3VycmVudCBhbmQgZmlyc3QgdHdvIGZvcndhcmQgcGFnZXMgd2l0aGluIGNoYXB0ZXIgYm91bmRzYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDAsIDEsIDIpLCBFcHViU25hcHNob3RQZXJzaXN0ZW5jZVBvbGljeS5yZXN0b3JlT3JkZXIoMCwgOCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigzLCA0LCA1LCAyLCAxKSwgRXB1YlNuYXBzaG90UGVyc2lzdGVuY2VQb2xpY3kucmVzdG9yZU9yZGVyKDMsIDgpKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoNywgNiwgNSksIEVwdWJTbmFwc2hvdFBlcnNpc3RlbmNlUG9saWN5LnJlc3RvcmVPcmRlcig3LCA4KSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDApLCBFcHViU25hcHNob3RQZXJzaXN0ZW5jZVBvbGljeS5yZXN0b3JlT3JkZXIoMCwgMSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBteXN0ZXJpZXMgc3VwcG9ydHMgZGV0ZXJtaW5pc3RpYyBzbmFwc2hvdHMgYW5kIGtlZXBzIG1vZGlmaWVkIGNvcGllcyBjb25zZXJ2YXRpdmVgKCkgewogICAgICAgIHZhbCBteXN0ZXJpZXMgPSB0aGVtZSgiYnVpbHRpbi5sb3JkX29mX215c3RlcmllcyIpCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViU25hcHNob3RQZXJzaXN0ZW5jZVBvbGljeS5zdXBwb3J0cyhteXN0ZXJpZXMsIG15c3RlcmllcywgIjxwPueBsOmbvuS5i+S4ijwvcD4iLCBmYWxzZSwgZmllbGRzKSkKICAgICAgICBhc3NlcnRFcXVhbHMoZmllbGRzLmNvcHkoYmF0dGVyeUxhYmVsID0gIiIsIGJhdHRlcnlQZXJjZW50YWdlTGFiZWwgPSAiIiksCiAgICAgICAgICAgIEVwdWJUZW1wbGF0ZUZpZWxkUG9saWN5LnJlbmRlcmVkRmllbGRzKG15c3RlcmllcywgbXlzdGVyaWVzLCBmaWVsZHMpKQogICAgICAgIGFzc2VydEZhbHNlKEVwdWJTbmFwc2hvdFBlcnNpc3RlbmNlUG9saWN5LnN1cHBvcnRzKG15c3RlcmllcywgbXlzdGVyaWVzLCAiPHA+5q2j5paHPC9wPiIsIGZhbHNlLAogICAgICAgICAgICBmaWVsZHMuY29weSh0aW1lTGFiZWwgPSAiIikpKQogICAgICAgIHZhbCBlZGl0ZWQgPSBteXN0ZXJpZXMuY29weShqYXZhc2NyaXB0ID0gbXlzdGVyaWVzLmphdmFzY3JpcHQgKyAiXG5EYXRlLm5vdygpOyIpCiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YlNuYXBzaG90UGVyc2lzdGVuY2VQb2xpY3kuc3VwcG9ydHMoZWRpdGVkLCBteXN0ZXJpZXMsICI8cD7mraPmloc8L3A+IiwgZmFsc2UsIGZpZWxkcykpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGZpZWxkcywgRXB1YlRlbXBsYXRlRmllbGRQb2xpY3kucmVuZGVyZWRGaWVsZHMoZWRpdGVkLCBteXN0ZXJpZXMsIGZpZWxkcykpCiAgICB9CgogICAgQFRlc3QgZnVuIGBteXN0ZXJpZXMga2VlcHMgc25hcHNob3RzIGJldHdlZW4gbWludXRlIHRpY2tzIGJ1dCB1cGRhdGVzIHRoZSBuZXh0IGNsb2NrIGJ1Y2tldGAoKSB7CiAgICAgICAgdmFsIG15c3RlcmllcyA9IHRoZW1lKCJidWlsdGluLmxvcmRfb2ZfbXlzdGVyaWVzIikKICAgICAgICB2YWwgaW5pdGlhbCA9IEVwdWJUZW1wbGF0ZUZpZWxkUG9saWN5LnJlbmRlcmVkRmllbGRzKG15c3RlcmllcywgbXlzdGVyaWVzLCBmaWVsZHMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGluaXRpYWwsIEVwdWJUZW1wbGF0ZUZpZWxkUG9saWN5LnJlbmRlcmVkRmllbGRzKG15c3RlcmllcywgbXlzdGVyaWVzLAogICAgICAgICAgICBmaWVsZHMuY29weSh0aW1lTGFiZWwgPSAiMTI6NDQiLCBiYXR0ZXJ5TGFiZWwgPSAiNzklIikpKQogICAgICAgIHZhbCBuZXh0ID0gRXB1YlRlbXBsYXRlRmllbGRQb2xpY3kucmVuZGVyZWRGaWVsZHMobXlzdGVyaWVzLCBteXN0ZXJpZXMsIGZpZWxkcy5jb3B5KHRpbWVMYWJlbCA9ICIxMjo0NSIpKQogICAgICAgIGFzc2VydEVxdWFscygiMTI6NDUiLCBuZXh0LnRpbWVMYWJlbCkKICAgICAgICBhc3NlcnRGYWxzZShpbml0aWFsID09IG5leHQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIwNzowMCIsIEVwdWJUZW1wbGF0ZUZpZWxkUG9saWN5LnJlbmRlcmVkRmllbGRzKG15c3RlcmllcywgbXlzdGVyaWVzLAogICAgICAgICAgICBmaWVsZHMuY29weSh0aW1lTGFiZWwgPSAiN++8mjA5IikpLnRpbWVMYWJlbCkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import io.legado.app.model.localBook.epubcore.layout.EpubReaderChromeData
+import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplate
+import org.junit.Assert.*
+import org.junit.Test
+import java.io.File
+
+class EpubSnapshotPersistencePolicyTest {
+    private fun theme(id: String) = EpubReaderTemplate.fromJson(File("src/main/assets/epub/templates/$id.json").readText())
+    private val asuka = theme("builtin.asuka_sync")
+    private val fields = EpubReaderChromeData(bookName = "book", timeLabel = "12:30", batteryLabel = "80%")
+    private val png = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jVZkAAAAASUVORK5CYII="
+
+    @Test fun `packaged themes require exact reviewed rendering source`() {
+        assertTrue(EpubSnapshotPersistencePolicy.supports(asuka, asuka, "<p>原文</p>", false, fields))
+        assertTrue(EpubSnapshotPersistencePolicy.supports(asuka.copy(id = "my-copy"), asuka, "<p>原文</p>", false, fields))
+        assertFalse(EpubSnapshotPersistencePolicy.supports(asuka.copy(javascript = "Math.random()"), asuka, "<p>原文</p>", false, fields))
+        assertFalse(EpubSnapshotPersistencePolicy.supports(asuka, null, "<p>原文</p>", false, fields))
+        assertFalse(EpubSnapshotPersistencePolicy.supports(asuka, asuka, "<p>原文</p>", true, fields))
+    }
+
+    @Test fun `static highlights and prepared comment bubbles remain eligible`() {
+        val source = "<style>.hl{color:red;font-weight:bold}</style><p><span class='hl'>高亮</span>原文" +
+            "<img src='$png' data-legado-image-id='comment-1'></p>"
+        assertTrue(EpubSnapshotPersistencePolicy.supports(asuka, asuka, source, false, fields))
+    }
+
+    @Test fun `unversioned assets and animation cannot leak stale pixels into the cache`() {
+        for (source in listOf("<img src='https://book/image.png'>", "<img srcset='image.png 2x'>",
+            "<style>.hl{background:url(https://book/asset)}</style><p>test</p>",
+            "<style>.hl{animation:pulse 1s infinite}</style><p>test</p>",
+            "<img src='data:image/gif;base64,R0lGODlh'>", "<video></video>", "<script>change()</script>")) {
+            assertFalse(source, EpubSnapshotPersistencePolicy.supports(asuka, asuka, source, false, fields))
+        }
+    }
+
+    @Test fun `minecraft needs an explicit matching clock and asuka ignores only unused fields`() {
+        val minecraft = theme("builtin.minecraft_live")
+        assertTrue(EpubSnapshotPersistencePolicy.supports(minecraft, minecraft, "<p>text</p>", false, fields))
+        assertFalse(EpubSnapshotPersistencePolicy.supports(minecraft, minecraft, "<p>text</p>", false,
+            fields.copy(timeLabel = "")))
+        assertEquals(fields.copy(timeLabel = "", batteryLabel = "", batteryPercentageLabel = ""),
+            EpubTemplateFieldPolicy.renderedFields(asuka, asuka, fields))
+        assertEquals(fields, EpubTemplateFieldPolicy.renderedFields(minecraft, minecraft, fields))
+        assertEquals(fields, EpubTemplateFieldPolicy.renderedFields(asuka.copy(css = "body{color:red}"), asuka, fields))
+        assertEquals(fields, EpubTemplateFieldPolicy.renderedFields(asuka, null, fields))
+    }
+
+    @Test fun `restore prioritizes the current and first two forward pages within chapter bounds`() {
+        assertEquals(listOf(0, 1, 2), EpubSnapshotPersistencePolicy.restoreOrder(0, 8))
+        assertEquals(listOf(3, 4, 5, 2, 1), EpubSnapshotPersistencePolicy.restoreOrder(3, 8))
+        assertEquals(listOf(7, 6, 5), EpubSnapshotPersistencePolicy.restoreOrder(7, 8))
+        assertEquals(listOf(0), EpubSnapshotPersistencePolicy.restoreOrder(0, 1))
+    }
+
+    @Test fun `mysteries supports deterministic snapshots and keeps modified copies conservative`() {
+        val mysteries = theme("builtin.lord_of_mysteries")
+        assertTrue(EpubSnapshotPersistencePolicy.supports(mysteries, mysteries, "<p>灰雾之上</p>", false, fields))
+        assertEquals(fields.copy(batteryLabel = "", batteryPercentageLabel = ""),
+            EpubTemplateFieldPolicy.renderedFields(mysteries, mysteries, fields))
+        assertFalse(EpubSnapshotPersistencePolicy.supports(mysteries, mysteries, "<p>正文</p>", false,
+            fields.copy(timeLabel = "")))
+        val edited = mysteries.copy(javascript = mysteries.javascript + "\nDate.now();")
+        assertFalse(EpubSnapshotPersistencePolicy.supports(edited, mysteries, "<p>正文</p>", false, fields))
+        assertEquals(fields, EpubTemplateFieldPolicy.renderedFields(edited, mysteries, fields))
+    }
+
+    @Test fun `mysteries keeps snapshots between minute ticks but updates the next clock bucket`() {
+        val mysteries = theme("builtin.lord_of_mysteries")
+        val initial = EpubTemplateFieldPolicy.renderedFields(mysteries, mysteries, fields)
+        assertEquals(initial, EpubTemplateFieldPolicy.renderedFields(mysteries, mysteries,
+            fields.copy(timeLabel = "12:44", batteryLabel = "79%")))
+        val next = EpubTemplateFieldPolicy.renderedFields(mysteries, mysteries, fields.copy(timeLabel = "12:45"))
+        assertEquals("12:45", next.timeLabel)
+        assertFalse(initial == next)
+        assertEquals("07:00", EpubTemplateFieldPolicy.renderedFields(mysteries, mysteries,
+            fields.copy(timeLabel = "7：09")).timeLabel)
+    }
+}

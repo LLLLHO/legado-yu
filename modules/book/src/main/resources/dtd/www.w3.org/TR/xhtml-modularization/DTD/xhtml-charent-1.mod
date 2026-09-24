@@ -1,1 +1,30 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBDaGFyYWN0ZXIgRW50aXRpZXMgTW9kdWxlICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KICAgIDwhLS0gZmlsZTogeGh0bWwtY2hhcmVudC0xLm1vZAoKICAgICAgICAgVGhpcyBpcyBYSFRNTCwgYSByZWZvcm11bGF0aW9uIG9mIEhUTUwgYXMgYSBtb2R1bGFyIFhNTCBhcHBsaWNhdGlvbi4KICAgICAgICAgQ29weXJpZ2h0IDE5OTgtMjAwNSBXM0MgKE1JVCwgRVJDSU0sIEtlaW8pLCBBbGwgUmlnaHRzIFJlc2VydmVkLgogICAgICAgICBSZXZpc2lvbjogJElkOiB4aHRtbC1jaGFyZW50LTEubW9kLHYgMS4xIDIwMTAvMDcvMjkgMTM6NDI6NDYgYmVydGFpbHMgRXhwICQgU01JCgogICAgICAgICBUaGlzIERURCBtb2R1bGUgaXMgaWRlbnRpZmllZCBieSB0aGUgUFVCTElDIGFuZCBTWVNURU0gaWRlbnRpZmllcnM6CgogICAgICAgICAgIFBVQkxJQyAiLS8vVzNDLy9FTlRJVElFUyBYSFRNTCBDaGFyYWN0ZXIgRW50aXRpZXMgMS4wLy9FTiIKICAgICAgICAgICBTWVNURU0gImh0dHA6Ly93d3cudzMub3JnL01hcmtVcC9EVEQveGh0bWwtY2hhcmVudC0xLm1vZCIKCiAgICAgICAgIFJldmlzaW9uczoKICAgICAgICAgKG5vbmUpCiAgICAgICAgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gQ2hhcmFjdGVyIEVudGl0aWVzIGZvciBYSFRNTAoKICAgICAgICAgVGhpcyBtb2R1bGUgZGVjbGFyZXMgdGhlIHNldCBvZiBjaGFyYWN0ZXIgZW50aXRpZXMgZm9yIFhIVE1MLAogICAgICAgICBpbmNsdWRpbmcgdGhlIExhdGluIDEsIFN5bWJvbCBhbmQgU3BlY2lhbCBjaGFyYWN0ZXIgY29sbGVjdGlvbnMuCiAgICAtLT4KCiAgICA8IUVOVElUWSAlIHhodG1sLWxhdDFQVUJMSUMgIi0vL1czQy8vRU5USVRJRVMgTGF0aW4gMSBmb3IgWEhUTUwvL0VOIiJ4aHRtbC1sYXQxLmVudCIgPiV4aHRtbC1sYXQxOwoKICAgIDwhRU5USVRZICUgeGh0bWwtc3ltYm9sUFVCTElDICItLy9XM0MvL0VOVElUSUVTIFN5bWJvbHMgZm9yIFhIVE1MLy9FTiIieGh0bWwtc3ltYm9sLmVudCIgPiV4aHRtbC1zeW1ib2w7CgogICAgPCFFTlRJVFkgJSB4aHRtbC1zcGVjaWFsUFVCTElDICItLy9XM0MvL0VOVElUSUVTIFNwZWNpYWwgZm9yIFhIVE1MLy9FTiIieGh0bWwtc3BlY2lhbC5lbnQiID4leGh0bWwtc3BlY2lhbDsKCiAgICA8IS0tIGVuZCBvZiB4aHRtbC1jaGFyZW50LTEubW9kIC0tPgo=
+<!-- ...................................................................... -->
+    <!-- XHTML Character Entities Module  ......................................... -->
+    <!-- file: xhtml-charent-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-charent-1.mod,v 1.1 2010/07/29 13:42:46 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ENTITIES XHTML Character Entities 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-charent-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Character Entities for XHTML
+
+         This module declares the set of character entities for XHTML,
+         including the Latin 1, Symbol and Special character collections.
+    -->
+
+    <!ENTITY % xhtml-lat1PUBLIC "-//W3C//ENTITIES Latin 1 for XHTML//EN""xhtml-lat1.ent" >%xhtml-lat1;
+
+    <!ENTITY % xhtml-symbolPUBLIC "-//W3C//ENTITIES Symbols for XHTML//EN""xhtml-symbol.ent" >%xhtml-symbol;
+
+    <!ENTITY % xhtml-specialPUBLIC "-//W3C//ENTITIES Special for XHTML//EN""xhtml-special.ent" >%xhtml-special;
+
+    <!-- end of xhtml-charent-1.mod -->

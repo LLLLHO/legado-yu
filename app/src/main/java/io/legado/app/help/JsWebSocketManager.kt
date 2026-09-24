@@ -1,1 +1,288 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBhbmRyb2lkLnV0aWwuQmFzZTY0CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5TU0xIZWxwZXIKaW1wb3J0IG9raHR0cDMuQ29ubmVjdGlvblNwZWMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmRucy5EbnNTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuZG5zLndpdGhEbnNTY29wZQppbXBvcnQgb2todHRwMy5IZWFkZXJzCmltcG9ydCBva2h0dHAzLk9rSHR0cENsaWVudAppbXBvcnQgb2todHRwMy5SZXF1ZXN0CmltcG9ydCBva2h0dHAzLlJlc3BvbnNlCmltcG9ydCBva2h0dHAzLldlYlNvY2tldAppbXBvcnQgb2todHRwMy5XZWJTb2NrZXRMaXN0ZW5lcgppbXBvcnQgb2tpby5CeXRlU3RyaW5nCmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0CmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5Db25jdXJyZW50SGFzaE1hcAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuQ291bnREb3duTGF0Y2gKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkxpbmtlZEJsb2NraW5nUXVldWUKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LlRpbWVVbml0CmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5sb2Nrcy5SZWVudHJhbnRMb2NrCgpvYmplY3QgSnNXZWJTb2NrZXRNYW5hZ2VyIHsKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfQ09OTkVDVElPTlMgPSAxNgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0VWRU5UU19QRVJfQ09OTkVDVElPTiA9IDEyOAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX01FU1NBR0VfQllURVMgPSAxXzA0OF81NzYKICAgIHByaXZhdGUgY29uc3QgdmFsIERFRkFVTFRfT1BFTl9USU1FT1VUX01TID0gMTVfMDAwTAogICAgcHJpdmF0ZSBjb25zdCB2YWwgREVGQVVMVF9SRUFEX1RJTUVPVVRfTVMgPSAzMF8wMDBMCiAgICBwcml2YXRlIGNvbnN0IHZhbCBJRExFX1RJTUVPVVRfTVMgPSA1ICogNjAgKiAxMDAwTAoKICAgIHByaXZhdGUgdmFsIGNsaWVudDogT2tIdHRwQ2xpZW50IGJ5IGxhenkgewogICAgICAgIHZhbCBzcGVjcyA9IGFycmF5TGlzdE9mKAogICAgICAgICAgICBDb25uZWN0aW9uU3BlYy5NT0RFUk5fVExTLAogICAgICAgICAgICBDb25uZWN0aW9uU3BlYy5DT01QQVRJQkxFX1RMUywKICAgICAgICAgICAgQ29ubmVjdGlvblNwZWMuQ0xFQVJURVhUCiAgICAgICAgKQogICAgICAgIE9rSHR0cENsaWVudC5CdWlsZGVyKCkKICAgICAgICAgICAgLmNvbm5lY3RUaW1lb3V0KDE1LCBUaW1lVW5pdC5TRUNPTkRTKQogICAgICAgICAgICAud3JpdGVUaW1lb3V0KDE1LCBUaW1lVW5pdC5TRUNPTkRTKQogICAgICAgICAgICAucmVhZFRpbWVvdXQoMCwgVGltZVVuaXQuTUlMTElTRUNPTkRTKQogICAgICAgICAgICAuY2FsbFRpbWVvdXQoMCwgVGltZVVuaXQuTUlMTElTRUNPTkRTKQogICAgICAgICAgICAuc3NsU29ja2V0RmFjdG9yeShTU0xIZWxwZXIudW5zYWZlU1NMU29ja2V0RmFjdG9yeSwgU1NMSGVscGVyLnVuc2FmZVRydXN0TWFuYWdlcikKICAgICAgICAgICAgLmhvc3RuYW1lVmVyaWZpZXIoU1NMSGVscGVyLnVuc2FmZUhvc3RuYW1lVmVyaWZpZXIpCiAgICAgICAgICAgIC5jb25uZWN0aW9uU3BlY3Moc3BlY3MpCiAgICAgICAgICAgIC5yZXRyeU9uQ29ubmVjdGlvbkZhaWx1cmUodHJ1ZSkKICAgICAgICAgICAgLmZvbGxvd1JlZGlyZWN0cyh0cnVlKQogICAgICAgICAgICAuZm9sbG93U3NsUmVkaXJlY3RzKHRydWUpCiAgICAgICAgICAgIC53aXRoRG5zU2NvcGUoRG5zU2NvcGUuV0VCU09DS0VUKQogICAgICAgICAgICAuYnVpbGQoKQogICAgfQogICAgcHJpdmF0ZSB2YWwgY29ubmVjdGlvbnMgPSBDb25jdXJyZW50SGFzaE1hcDxTdHJpbmcsIENvbm5lY3Rpb24+KCkKCiAgICBmdW4gb3BlbihzY29wZUtleTogU3RyaW5nLCBpZDogU3RyaW5nLCB1cmw6IFN0cmluZywgaGVhZGVySnNvbjogU3RyaW5nPywgdGltZW91dE1zOiBMb25nKTogU3RyaW5nIHsKICAgICAgICBjbGVhbnVwSWRsZSgpCiAgICAgICAgdmFsIGtleSA9IGtleShzY29wZUtleSwgaWQpCiAgICAgICAgY29ubmVjdGlvbnNba2V5XT8ubGV0IHsgb2xkIC0+CiAgICAgICAgICAgIGlmIChvbGQudXJsID09IHVybCAmJiBvbGQuaXNPcGVuKSB7CiAgICAgICAgICAgICAgICBvbGQudG91Y2goKQogICAgICAgICAgICAgICAgcmV0dXJuIG9rKEpTT05PYmplY3QoKS5wdXQoInJldXNlZCIsIHRydWUpKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNsb3NlKHNjb3BlS2V5LCBpZCkKICAgICAgICB9CiAgICAgICAgaWYgKGNvbm5lY3Rpb25zLnNpemUgPj0gTUFYX0NPTk5FQ1RJT05TKSB7CiAgICAgICAgICAgIGNsb3NlT2xkZXN0KCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIHJlcXVlc3QgPSBSZXF1ZXN0LkJ1aWxkZXIoKQogICAgICAgICAgICAgICAgLnVybCh1cmwpCiAgICAgICAgICAgICAgICAuaGVhZGVycyhwYXJzZUhlYWRlcnMoaGVhZGVySnNvbikpCiAgICAgICAgICAgICAgICAuYnVpbGQoKQogICAgICAgICAgICB2YWwgY29ubmVjdGlvbiA9IENvbm5lY3Rpb24odXJsKQogICAgICAgICAgICBjb25uZWN0aW9uLndlYlNvY2tldCA9IGNsaWVudC5uZXdXZWJTb2NrZXQocmVxdWVzdCwgY29ubmVjdGlvbikKICAgICAgICAgICAgY29ubmVjdGlvbnNba2V5XSA9IGNvbm5lY3Rpb24KICAgICAgICAgICAgaWYgKCFjb25uZWN0aW9uLm9wZW5MYXRjaC5hd2FpdCh0aW1lb3V0TXMuY29lcmNlUG9zaXRpdmUoREVGQVVMVF9PUEVOX1RJTUVPVVRfTVMpLCBUaW1lVW5pdC5NSUxMSVNFQ09ORFMpKSB7CiAgICAgICAgICAgICAgICBjb25uZWN0aW9ucy5yZW1vdmUoa2V5KQogICAgICAgICAgICAgICAgY29ubmVjdGlvbi5jbG9zZSgpCiAgICAgICAgICAgICAgICByZXR1cm4gZXJyb3IoIldlYlNvY2tldCBvcGVuIHRpbWVvdXQiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNvbm5lY3Rpb24uZXJyb3I/LmxldCB7IHRocm93IGl0IH0KICAgICAgICAgICAgb2soSlNPTk9iamVjdCgpLnB1dCgicmV1c2VkIiwgZmFsc2UpKQogICAgICAgIH0uZ2V0T3JFbHNlIHsKICAgICAgICAgICAgY29ubmVjdGlvbnMucmVtb3ZlKGtleSk/LmNsb3NlKCkKICAgICAgICAgICAgZXJyb3IoaXQubWVzc2FnZSA/OiBpdC5qYXZhQ2xhc3Muc2ltcGxlTmFtZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNlbmRUZXh0KHNjb3BlS2V5OiBTdHJpbmcsIGlkOiBTdHJpbmcsIHRleHQ6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGNvbm5lY3Rpb24gPSBjb25uZWN0aW9uc1trZXkoc2NvcGVLZXksIGlkKV0gPzogcmV0dXJuIGVycm9yKCJXZWJTb2NrZXQgbm90IG9wZW5lZCIpCiAgICAgICAgY29ubmVjdGlvbi50b3VjaCgpCiAgICAgICAgcmV0dXJuIGlmIChjb25uZWN0aW9uLndlYlNvY2tldD8uc2VuZCh0ZXh0KSA9PSB0cnVlKSB7CiAgICAgICAgICAgIG9rKCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBlcnJvcigiV2ViU29ja2V0IHNlbmQgZmFpbGVkIikKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNlbmRCYXNlNjQoc2NvcGVLZXk6IFN0cmluZywgaWQ6IFN0cmluZywgYmFzZTY0OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBjb25uZWN0aW9uID0gY29ubmVjdGlvbnNba2V5KHNjb3BlS2V5LCBpZCldID86IHJldHVybiBlcnJvcigiV2ViU29ja2V0IG5vdCBvcGVuZWQiKQogICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBieXRlcyA9IEJhc2U2NC5kZWNvZGUoYmFzZTY0LCBCYXNlNjQuREVGQVVMVCkKICAgICAgICAgICAgY29ubmVjdGlvbi50b3VjaCgpCiAgICAgICAgICAgIGlmIChjb25uZWN0aW9uLndlYlNvY2tldD8uc2VuZChCeXRlU3RyaW5nLm9mKCpieXRlcykpID09IHRydWUpIHsKICAgICAgICAgICAgICAgIG9rKCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGVycm9yKCJXZWJTb2NrZXQgc2VuZCBmYWlsZWQiKQogICAgICAgICAgICB9CiAgICAgICAgfS5nZXRPckVsc2UgewogICAgICAgICAgICBlcnJvcihpdC5tZXNzYWdlID86IGl0LmphdmFDbGFzcy5zaW1wbGVOYW1lKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gbG9jayhzY29wZUtleTogU3RyaW5nLCBpZDogU3RyaW5nLCB0aW1lb3V0TXM6IExvbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBjb25uZWN0aW9uID0gY29ubmVjdGlvbnNba2V5KHNjb3BlS2V5LCBpZCldID86IHJldHVybiBlcnJvcigiV2ViU29ja2V0IG5vdCBvcGVuZWQiKQogICAgICAgIGNvbm5lY3Rpb24udG91Y2goKQogICAgICAgIHZhbCBsb2NrZWQgPSBjb25uZWN0aW9uLmxvY2sudHJ5TG9jayh0aW1lb3V0TXMuY29lcmNlQXRMZWFzdCgwTCksIFRpbWVVbml0Lk1JTExJU0VDT05EUykKICAgICAgICByZXR1cm4gaWYgKGxvY2tlZCkgb2soKSBlbHNlIGVycm9yKCJXZWJTb2NrZXQgbG9jayB0aW1lb3V0IikKICAgIH0KCiAgICBmdW4gdW5sb2NrKHNjb3BlS2V5OiBTdHJpbmcsIGlkOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBjb25uZWN0aW9uID0gY29ubmVjdGlvbnNba2V5KHNjb3BlS2V5LCBpZCldID86IHJldHVybiBvaygpCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgaWYgKGNvbm5lY3Rpb24ubG9jay5pc0hlbGRCeUN1cnJlbnRUaHJlYWQpIHsKICAgICAgICAgICAgICAgIGNvbm5lY3Rpb24ubG9jay51bmxvY2soKQogICAgICAgICAgICB9CiAgICAgICAgICAgIG9rKCkKICAgICAgICB9LmdldE9yRWxzZSB7CiAgICAgICAgICAgIGVycm9yKGl0Lm1lc3NhZ2UgPzogaXQuamF2YUNsYXNzLnNpbXBsZU5hbWUpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biByZWFkKHNjb3BlS2V5OiBTdHJpbmcsIGlkOiBTdHJpbmcsIHRpbWVvdXRNczogTG9uZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGNvbm5lY3Rpb24gPSBjb25uZWN0aW9uc1trZXkoc2NvcGVLZXksIGlkKV0gPzogcmV0dXJuIGVycm9yKCJXZWJTb2NrZXQgbm90IG9wZW5lZCIpCiAgICAgICAgY29ubmVjdGlvbi50b3VjaCgpCiAgICAgICAgdmFsIGV2ZW50ID0gY29ubmVjdGlvbi5ldmVudHMucG9sbCgKICAgICAgICAgICAgdGltZW91dE1zLmNvZXJjZUF0TGVhc3QoMEwpLAogICAgICAgICAgICBUaW1lVW5pdC5NSUxMSVNFQ09ORFMKICAgICAgICApCiAgICAgICAgcmV0dXJuIHdoZW4gKGV2ZW50KSB7CiAgICAgICAgICAgIG51bGwgLT4gZXJyb3IoIldlYlNvY2tldCByZWFkIHRpbWVvdXQiKQogICAgICAgICAgICBpcyBFdmVudC5UZXh0IC0+IG9rKAogICAgICAgICAgICAgICAgSlNPTk9iamVjdCgpCiAgICAgICAgICAgICAgICAgICAgLnB1dCgidHlwZSIsICJ0ZXh0IikKICAgICAgICAgICAgICAgICAgICAucHV0KCJ0ZXh0IiwgZXZlbnQudGV4dCkKICAgICAgICAgICAgKQogICAgICAgICAgICBpcyBFdmVudC5CaW5hcnkgLT4gb2soCiAgICAgICAgICAgICAgICBKU09OT2JqZWN0KCkKICAgICAgICAgICAgICAgICAgICAucHV0KCJ0eXBlIiwgImJpbmFyeSIpCiAgICAgICAgICAgICAgICAgICAgLnB1dCgiYmFzZTY0IiwgQmFzZTY0LmVuY29kZVRvU3RyaW5nKGV2ZW50LmJ5dGVzLCBCYXNlNjQuTk9fV1JBUCkpCiAgICAgICAgICAgICkKICAgICAgICAgICAgaXMgRXZlbnQuQ2xvc2VkIC0+IG9rKAogICAgICAgICAgICAgICAgSlNPTk9iamVjdCgpCiAgICAgICAgICAgICAgICAgICAgLnB1dCgidHlwZSIsICJjbG9zZWQiKQogICAgICAgICAgICAgICAgICAgIC5wdXQoImNvZGUiLCBldmVudC5jb2RlKQogICAgICAgICAgICAgICAgICAgIC5wdXQoInJlYXNvbiIsIGV2ZW50LnJlYXNvbikKICAgICAgICAgICAgKQogICAgICAgICAgICBpcyBFdmVudC5GYWlsdXJlIC0+IGVycm9yKGV2ZW50Lm1lc3NhZ2UpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBjbG9zZShzY29wZUtleTogU3RyaW5nLCBpZDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICBjb25uZWN0aW9ucy5yZW1vdmUoa2V5KHNjb3BlS2V5LCBpZCkpPy5jbG9zZSgpCiAgICAgICAgcmV0dXJuIG9rKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwYXJzZUhlYWRlcnMoaGVhZGVySnNvbjogU3RyaW5nPyk6IEhlYWRlcnMgewogICAgICAgIHZhbCBidWlsZGVyID0gSGVhZGVycy5CdWlsZGVyKCkKICAgICAgICBpZiAoaGVhZGVySnNvbi5pc051bGxPckJsYW5rKCkpIHJldHVybiBidWlsZGVyLmJ1aWxkKCkKICAgICAgICB2YWwgb2JqID0gSlNPTk9iamVjdChoZWFkZXJKc29uKQogICAgICAgIG9iai5rZXlzKCkuZm9yRWFjaCB7IG5hbWUgLT4KICAgICAgICAgICAgdmFsIHZhbHVlID0gb2JqLm9wdFN0cmluZyhuYW1lKQogICAgICAgICAgICBpZiAobmFtZS5pc05vdEJsYW5rKCkgJiYgdmFsdWUuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgICAgICBidWlsZGVyLnNldChuYW1lLCB2YWx1ZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gYnVpbGRlci5idWlsZCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2xlYW51cElkbGUoKSB7CiAgICAgICAgdmFsIG5vdyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgY29ubmVjdGlvbnMuZW50cmllcy5yZW1vdmVJZiB7IGVudHJ5IC0+CiAgICAgICAgICAgIHZhbCBpZGxlID0gbm93IC0gZW50cnkudmFsdWUubGFzdFRvdWNoQXQgPiBJRExFX1RJTUVPVVRfTVMKICAgICAgICAgICAgaWYgKGlkbGUpIGVudHJ5LnZhbHVlLmNsb3NlKCkKICAgICAgICAgICAgaWRsZQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjbG9zZU9sZGVzdCgpIHsKICAgICAgICB2YWwgb2xkZXN0ID0gY29ubmVjdGlvbnMuZW50cmllcy5taW5CeU9yTnVsbCB7IGl0LnZhbHVlLmxhc3RUb3VjaEF0IH0gPzogcmV0dXJuCiAgICAgICAgY29ubmVjdGlvbnMucmVtb3ZlKG9sZGVzdC5rZXkpPy5jbG9zZSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4ga2V5KHNjb3BlS2V5OiBTdHJpbmcsIGlkOiBTdHJpbmcpOiBTdHJpbmcgPSAiJHNjb3BlS2V5OiRpZCIKCiAgICBwcml2YXRlIGZ1biBMb25nLmNvZXJjZVBvc2l0aXZlKGRlZmF1bHRWYWx1ZTogTG9uZyk6IExvbmcgewogICAgICAgIHJldHVybiBpZiAodGhpcyA+IDBMKSB0aGlzIGVsc2UgZGVmYXVsdFZhbHVlCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb2soZXh0cmE6IEpTT05PYmplY3QgPSBKU09OT2JqZWN0KCkpOiBTdHJpbmcgewogICAgICAgIGV4dHJhLnB1dCgib2siLCB0cnVlKQogICAgICAgIHJldHVybiBleHRyYS50b1N0cmluZygpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZXJyb3IobWVzc2FnZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gSlNPTk9iamVjdCgpCiAgICAgICAgICAgIC5wdXQoIm9rIiwgZmFsc2UpCiAgICAgICAgICAgIC5wdXQoImVycm9yIiwgbWVzc2FnZSkKICAgICAgICAgICAgLnRvU3RyaW5nKCkKICAgIH0KCiAgICBwcml2YXRlIGNsYXNzIENvbm5lY3Rpb24oCiAgICAgICAgdmFsIHVybDogU3RyaW5nCiAgICApIDogV2ViU29ja2V0TGlzdGVuZXIoKSB7CgogICAgICAgIHZhbCBvcGVuTGF0Y2ggPSBDb3VudERvd25MYXRjaCgxKQogICAgICAgIHZhbCBldmVudHMgPSBMaW5rZWRCbG9ja2luZ1F1ZXVlPEV2ZW50PihNQVhfRVZFTlRTX1BFUl9DT05ORUNUSU9OKQogICAgICAgIHZhbCBsb2NrID0gUmVlbnRyYW50TG9jaygpCiAgICAgICAgQFZvbGF0aWxlCiAgICAgICAgdmFyIHdlYlNvY2tldDogV2ViU29ja2V0PyA9IG51bGwKICAgICAgICBAVm9sYXRpbGUKICAgICAgICB2YXIgZXJyb3I6IFRocm93YWJsZT8gPSBudWxsCiAgICAgICAgQFZvbGF0aWxlCiAgICAgICAgdmFyIGlzT3BlbjogQm9vbGVhbiA9IGZhbHNlCiAgICAgICAgQFZvbGF0aWxlCiAgICAgICAgdmFyIGxhc3RUb3VjaEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKCiAgICAgICAgZnVuIHRvdWNoKCkgewogICAgICAgICAgICBsYXN0VG91Y2hBdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgfQoKICAgICAgICBmdW4gY2xvc2UoKSB7CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgd2ViU29ja2V0Py5jbG9zZSgxMDAwLCAiY2xvc2VkIikgfQogICAgICAgICAgICB3ZWJTb2NrZXQgPSBudWxsCiAgICAgICAgICAgIGlzT3BlbiA9IGZhbHNlCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gb25PcGVuKHdlYlNvY2tldDogV2ViU29ja2V0LCByZXNwb25zZTogUmVzcG9uc2UpIHsKICAgICAgICAgICAgdGhpcy53ZWJTb2NrZXQgPSB3ZWJTb2NrZXQKICAgICAgICAgICAgaXNPcGVuID0gdHJ1ZQogICAgICAgICAgICB0b3VjaCgpCiAgICAgICAgICAgIG9wZW5MYXRjaC5jb3VudERvd24oKQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uTWVzc2FnZSh3ZWJTb2NrZXQ6IFdlYlNvY2tldCwgdGV4dDogU3RyaW5nKSB7CiAgICAgICAgICAgIHRvdWNoKCkKICAgICAgICAgICAgaWYgKHRleHQudG9CeXRlQXJyYXkoKS5zaXplID4gTUFYX01FU1NBR0VfQllURVMpIHsKICAgICAgICAgICAgICAgIG9mZmVyRXZlbnQoRXZlbnQuRmFpbHVyZSgiV2ViU29ja2V0IG1lc3NhZ2UgaXMgdG9vIGxhcmdlIikpCiAgICAgICAgICAgICAgICB3ZWJTb2NrZXQuY2xvc2UoMTAwOSwgIm1lc3NhZ2UgdG9vIGxhcmdlIikKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIG9mZmVyRXZlbnQoRXZlbnQuVGV4dCh0ZXh0KSkKICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBvbk1lc3NhZ2Uod2ViU29ja2V0OiBXZWJTb2NrZXQsIGJ5dGVzOiBCeXRlU3RyaW5nKSB7CiAgICAgICAgICAgIHRvdWNoKCkKICAgICAgICAgICAgaWYgKGJ5dGVzLnNpemUgPiBNQVhfTUVTU0FHRV9CWVRFUykgewogICAgICAgICAgICAgICAgb2ZmZXJFdmVudChFdmVudC5GYWlsdXJlKCJXZWJTb2NrZXQgbWVzc2FnZSBpcyB0b28gbGFyZ2UiKSkKICAgICAgICAgICAgICAgIHdlYlNvY2tldC5jbG9zZSgxMDA5LCAibWVzc2FnZSB0b28gbGFyZ2UiKQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgb2ZmZXJFdmVudChFdmVudC5CaW5hcnkoYnl0ZXMudG9CeXRlQXJyYXkoKSkpCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gb25DbG9zZWQod2ViU29ja2V0OiBXZWJTb2NrZXQsIGNvZGU6IEludCwgcmVhc29uOiBTdHJpbmcpIHsKICAgICAgICAgICAgaXNPcGVuID0gZmFsc2UKICAgICAgICAgICAgb2ZmZXJFdmVudChFdmVudC5DbG9zZWQoY29kZSwgcmVhc29uKSkKICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBvbkZhaWx1cmUod2ViU29ja2V0OiBXZWJTb2NrZXQsIHQ6IFRocm93YWJsZSwgcmVzcG9uc2U6IFJlc3BvbnNlPykgewogICAgICAgICAgICBlcnJvciA9IHQKICAgICAgICAgICAgaXNPcGVuID0gZmFsc2UKICAgICAgICAgICAgb3BlbkxhdGNoLmNvdW50RG93bigpCiAgICAgICAgICAgIG9mZmVyRXZlbnQoRXZlbnQuRmFpbHVyZSh0Lm1lc3NhZ2UgPzogdC5qYXZhQ2xhc3Muc2ltcGxlTmFtZSkpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBvZmZlckV2ZW50KGV2ZW50OiBFdmVudCkgewogICAgICAgICAgICB3aGlsZSAoIWV2ZW50cy5vZmZlcihldmVudCkpIHsKICAgICAgICAgICAgICAgIGV2ZW50cy5wb2xsKCkgPzogYnJlYWsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHNlYWxlZCBjbGFzcyBFdmVudCB7CiAgICAgICAgZGF0YSBjbGFzcyBUZXh0KHZhbCB0ZXh0OiBTdHJpbmcpIDogRXZlbnQoKQogICAgICAgIGRhdGEgY2xhc3MgQmluYXJ5KHZhbCBieXRlczogQnl0ZUFycmF5KSA6IEV2ZW50KCkKICAgICAgICBkYXRhIGNsYXNzIENsb3NlZCh2YWwgY29kZTogSW50LCB2YWwgcmVhc29uOiBTdHJpbmcpIDogRXZlbnQoKQogICAgICAgIGRhdGEgY2xhc3MgRmFpbHVyZSh2YWwgbWVzc2FnZTogU3RyaW5nKSA6IEV2ZW50KCkKICAgIH0KfQo=
+package io.legado.app.help
+
+import android.util.Base64
+import io.legado.app.help.http.SSLHelper
+import okhttp3.ConnectionSpec
+import io.legado.app.help.http.dns.DnsScope
+import io.legado.app.help.http.dns.withDnsScope
+import okhttp3.Headers
+import okhttp3.OkHttpClient
+import okhttp3.Request
+import okhttp3.Response
+import okhttp3.WebSocket
+import okhttp3.WebSocketListener
+import okio.ByteString
+import org.json.JSONObject
+import java.util.concurrent.ConcurrentHashMap
+import java.util.concurrent.CountDownLatch
+import java.util.concurrent.LinkedBlockingQueue
+import java.util.concurrent.TimeUnit
+import java.util.concurrent.locks.ReentrantLock
+
+object JsWebSocketManager {
+
+    private const val MAX_CONNECTIONS = 16
+    private const val MAX_EVENTS_PER_CONNECTION = 128
+    private const val MAX_MESSAGE_BYTES = 1_048_576
+    private const val DEFAULT_OPEN_TIMEOUT_MS = 15_000L
+    private const val DEFAULT_READ_TIMEOUT_MS = 30_000L
+    private const val IDLE_TIMEOUT_MS = 5 * 60 * 1000L
+
+    private val client: OkHttpClient by lazy {
+        val specs = arrayListOf(
+            ConnectionSpec.MODERN_TLS,
+            ConnectionSpec.COMPATIBLE_TLS,
+            ConnectionSpec.CLEARTEXT
+        )
+        OkHttpClient.Builder()
+            .connectTimeout(15, TimeUnit.SECONDS)
+            .writeTimeout(15, TimeUnit.SECONDS)
+            .readTimeout(0, TimeUnit.MILLISECONDS)
+            .callTimeout(0, TimeUnit.MILLISECONDS)
+            .sslSocketFactory(SSLHelper.unsafeSSLSocketFactory, SSLHelper.unsafeTrustManager)
+            .hostnameVerifier(SSLHelper.unsafeHostnameVerifier)
+            .connectionSpecs(specs)
+            .retryOnConnectionFailure(true)
+            .followRedirects(true)
+            .followSslRedirects(true)
+            .withDnsScope(DnsScope.WEBSOCKET)
+            .build()
+    }
+    private val connections = ConcurrentHashMap<String, Connection>()
+
+    fun open(scopeKey: String, id: String, url: String, headerJson: String?, timeoutMs: Long): String {
+        cleanupIdle()
+        val key = key(scopeKey, id)
+        connections[key]?.let { old ->
+            if (old.url == url && old.isOpen) {
+                old.touch()
+                return ok(JSONObject().put("reused", true))
+            }
+            close(scopeKey, id)
+        }
+        if (connections.size >= MAX_CONNECTIONS) {
+            closeOldest()
+        }
+        return runCatching {
+            val request = Request.Builder()
+                .url(url)
+                .headers(parseHeaders(headerJson))
+                .build()
+            val connection = Connection(url)
+            connection.webSocket = client.newWebSocket(request, connection)
+            connections[key] = connection
+            if (!connection.openLatch.await(timeoutMs.coercePositive(DEFAULT_OPEN_TIMEOUT_MS), TimeUnit.MILLISECONDS)) {
+                connections.remove(key)
+                connection.close()
+                return error("WebSocket open timeout")
+            }
+            connection.error?.let { throw it }
+            ok(JSONObject().put("reused", false))
+        }.getOrElse {
+            connections.remove(key)?.close()
+            error(it.message ?: it.javaClass.simpleName)
+        }
+    }
+
+    fun sendText(scopeKey: String, id: String, text: String): String {
+        val connection = connections[key(scopeKey, id)] ?: return error("WebSocket not opened")
+        connection.touch()
+        return if (connection.webSocket?.send(text) == true) {
+            ok()
+        } else {
+            error("WebSocket send failed")
+        }
+    }
+
+    fun sendBase64(scopeKey: String, id: String, base64: String): String {
+        val connection = connections[key(scopeKey, id)] ?: return error("WebSocket not opened")
+        return runCatching {
+            val bytes = Base64.decode(base64, Base64.DEFAULT)
+            connection.touch()
+            if (connection.webSocket?.send(ByteString.of(*bytes)) == true) {
+                ok()
+            } else {
+                error("WebSocket send failed")
+            }
+        }.getOrElse {
+            error(it.message ?: it.javaClass.simpleName)
+        }
+    }
+
+    fun lock(scopeKey: String, id: String, timeoutMs: Long): String {
+        val connection = connections[key(scopeKey, id)] ?: return error("WebSocket not opened")
+        connection.touch()
+        val locked = connection.lock.tryLock(timeoutMs.coerceAtLeast(0L), TimeUnit.MILLISECONDS)
+        return if (locked) ok() else error("WebSocket lock timeout")
+    }
+
+    fun unlock(scopeKey: String, id: String): String {
+        val connection = connections[key(scopeKey, id)] ?: return ok()
+        return runCatching {
+            if (connection.lock.isHeldByCurrentThread) {
+                connection.lock.unlock()
+            }
+            ok()
+        }.getOrElse {
+            error(it.message ?: it.javaClass.simpleName)
+        }
+    }
+
+    fun read(scopeKey: String, id: String, timeoutMs: Long): String {
+        val connection = connections[key(scopeKey, id)] ?: return error("WebSocket not opened")
+        connection.touch()
+        val event = connection.events.poll(
+            timeoutMs.coerceAtLeast(0L),
+            TimeUnit.MILLISECONDS
+        )
+        return when (event) {
+            null -> error("WebSocket read timeout")
+            is Event.Text -> ok(
+                JSONObject()
+                    .put("type", "text")
+                    .put("text", event.text)
+            )
+            is Event.Binary -> ok(
+                JSONObject()
+                    .put("type", "binary")
+                    .put("base64", Base64.encodeToString(event.bytes, Base64.NO_WRAP))
+            )
+            is Event.Closed -> ok(
+                JSONObject()
+                    .put("type", "closed")
+                    .put("code", event.code)
+                    .put("reason", event.reason)
+            )
+            is Event.Failure -> error(event.message)
+        }
+    }
+
+    fun close(scopeKey: String, id: String): String {
+        connections.remove(key(scopeKey, id))?.close()
+        return ok()
+    }
+
+    private fun parseHeaders(headerJson: String?): Headers {
+        val builder = Headers.Builder()
+        if (headerJson.isNullOrBlank()) return builder.build()
+        val obj = JSONObject(headerJson)
+        obj.keys().forEach { name ->
+            val value = obj.optString(name)
+            if (name.isNotBlank() && value.isNotBlank()) {
+                builder.set(name, value)
+            }
+        }
+        return builder.build()
+    }
+
+    private fun cleanupIdle() {
+        val now = System.currentTimeMillis()
+        connections.entries.removeIf { entry ->
+            val idle = now - entry.value.lastTouchAt > IDLE_TIMEOUT_MS
+            if (idle) entry.value.close()
+            idle
+        }
+    }
+
+    private fun closeOldest() {
+        val oldest = connections.entries.minByOrNull { it.value.lastTouchAt } ?: return
+        connections.remove(oldest.key)?.close()
+    }
+
+    private fun key(scopeKey: String, id: String): String = "$scopeKey:$id"
+
+    private fun Long.coercePositive(defaultValue: Long): Long {
+        return if (this > 0L) this else defaultValue
+    }
+
+    private fun ok(extra: JSONObject = JSONObject()): String {
+        extra.put("ok", true)
+        return extra.toString()
+    }
+
+    private fun error(message: String): String {
+        return JSONObject()
+            .put("ok", false)
+            .put("error", message)
+            .toString()
+    }
+
+    private class Connection(
+        val url: String
+    ) : WebSocketListener() {
+
+        val openLatch = CountDownLatch(1)
+        val events = LinkedBlockingQueue<Event>(MAX_EVENTS_PER_CONNECTION)
+        val lock = ReentrantLock()
+        @Volatile
+        var webSocket: WebSocket? = null
+        @Volatile
+        var error: Throwable? = null
+        @Volatile
+        var isOpen: Boolean = false
+        @Volatile
+        var lastTouchAt: Long = System.currentTimeMillis()
+
+        fun touch() {
+            lastTouchAt = System.currentTimeMillis()
+        }
+
+        fun close() {
+            runCatching { webSocket?.close(1000, "closed") }
+            webSocket = null
+            isOpen = false
+        }
+
+        override fun onOpen(webSocket: WebSocket, response: Response) {
+            this.webSocket = webSocket
+            isOpen = true
+            touch()
+            openLatch.countDown()
+        }
+
+        override fun onMessage(webSocket: WebSocket, text: String) {
+            touch()
+            if (text.toByteArray().size > MAX_MESSAGE_BYTES) {
+                offerEvent(Event.Failure("WebSocket message is too large"))
+                webSocket.close(1009, "message too large")
+                return
+            }
+            offerEvent(Event.Text(text))
+        }
+
+        override fun onMessage(webSocket: WebSocket, bytes: ByteString) {
+            touch()
+            if (bytes.size > MAX_MESSAGE_BYTES) {
+                offerEvent(Event.Failure("WebSocket message is too large"))
+                webSocket.close(1009, "message too large")
+                return
+            }
+            offerEvent(Event.Binary(bytes.toByteArray()))
+        }
+
+        override fun onClosed(webSocket: WebSocket, code: Int, reason: String) {
+            isOpen = false
+            offerEvent(Event.Closed(code, reason))
+        }
+
+        override fun onFailure(webSocket: WebSocket, t: Throwable, response: Response?) {
+            error = t
+            isOpen = false
+            openLatch.countDown()
+            offerEvent(Event.Failure(t.message ?: t.javaClass.simpleName))
+        }
+
+        private fun offerEvent(event: Event) {
+            while (!events.offer(event)) {
+                events.poll() ?: break
+            }
+        }
+    }
+
+    private sealed class Event {
+        data class Text(val text: String) : Event()
+        data class Binary(val bytes: ByteArray) : Event()
+        data class Closed(val code: Int, val reason: String) : Event()
+        data class Failure(val message: String) : Event()
+    }
+}

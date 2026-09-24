@@ -1,1 +1,22 @@
-cGFja2FnZSBjb20uc2NyaXB0LnJoaW5vCgppbmxpbmUgZnVuIDxUPiBMaXN0PFQ+LmZhc3RCaW5hcnlTZWFyY2goCiAgICBjb21wYXJpc29uOiAoVCkgLT4gSW50Cik6IEludCB7CiAgICB2YXIgbG93ID0gMAogICAgdmFyIGhpZ2ggPSBsYXN0SW5kZXgKCiAgICB3aGlsZSAobG93IDw9IGhpZ2gpIHsKICAgICAgICB2YWwgbWlkID0gKGxvdyArIGhpZ2gpLnVzaHIoMSkgLy8gc2FmZSBmcm9tIG92ZXJmbG93cwogICAgICAgIHZhbCBtaWRWYWwgPSBnZXQobWlkKQogICAgICAgIHZhbCBjbXAgPSBjb21wYXJpc29uKG1pZFZhbCkKCiAgICAgICAgaWYgKGNtcCA8IDApCiAgICAgICAgICAgIGxvdyA9IG1pZCArIDEKICAgICAgICBlbHNlIGlmIChjbXAgPiAwKQogICAgICAgICAgICBoaWdoID0gbWlkIC0gMQogICAgICAgIGVsc2UKICAgICAgICAgICAgcmV0dXJuIG1pZCAvLyBrZXkgZm91bmQKICAgIH0KICAgIHJldHVybiAtKGxvdyArIDEpICAvLyBrZXkgbm90IGZvdW5kCn0K
+package com.script.rhino
+
+inline fun <T> List<T>.fastBinarySearch(
+    comparison: (T) -> Int
+): Int {
+    var low = 0
+    var high = lastIndex
+
+    while (low <= high) {
+        val mid = (low + high).ushr(1) // safe from overflows
+        val midVal = get(mid)
+        val cmp = comparison(midVal)
+
+        if (cmp < 0)
+            low = mid + 1
+        else if (cmp > 0)
+            high = mid - 1
+        else
+            return mid // key found
+    }
+    return -(low + 1)  // key not found
+}

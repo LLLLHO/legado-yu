@@ -1,1 +1,37 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIFN2Z0JpdG1hcFNpemVQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIG5ldmVyRXhjZWVkc0VpdGhlckJvdW5kKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgU3ZnQml0bWFwU2l6ZSg1NjMsIDE4NyksCiAgICAgICAgICAgIFN2Z0JpdG1hcFNpemVQb2xpY3kuZml0V2l0aGluKDYwMCwgMjAwLCA1NjMsIDE4OCkKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBTdmdCaXRtYXBTaXplKDQ3MCwgMTg4KSwKICAgICAgICAgICAgU3ZnQml0bWFwU2l6ZVBvbGljeS5maXRXaXRoaW4oMTAwMCwgNDAwLCA1NjMsIDE4OCkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBkb2VzTm90VXBzY2FsZVNtYWxsU3ZnKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgU3ZnQml0bWFwU2l6ZSgxMjAsIDQwKSwKICAgICAgICAgICAgU3ZnQml0bWFwU2l6ZVBvbGljeS5maXRXaXRoaW4oMTIwLCA0MCwgMTIwMCwgMTIwMCkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBzdXBwb3J0c1NpbmdsZUJvdW5kQW5kUmVqZWN0c0ludmFsaWRTb3VyY2UoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBTdmdCaXRtYXBTaXplKDMwMCwgMTUwKSwKICAgICAgICAgICAgU3ZnQml0bWFwU2l6ZVBvbGljeS5maXRXaXRoaW4oNjAwLCAzMDAsIDMwMCwgbnVsbCkKICAgICAgICApCiAgICAgICAgYXNzZXJ0TnVsbChTdmdCaXRtYXBTaXplUG9saWN5LmZpdFdpdGhpbigwLCAzMDAsIDMwMCwgMzAwKSkKICAgIH0KfQo=
+package io.legado.app.utils
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class SvgBitmapSizePolicyTest {
+
+    @Test
+    fun neverExceedsEitherBound() {
+        assertEquals(
+            SvgBitmapSize(563, 187),
+            SvgBitmapSizePolicy.fitWithin(600, 200, 563, 188)
+        )
+        assertEquals(
+            SvgBitmapSize(470, 188),
+            SvgBitmapSizePolicy.fitWithin(1000, 400, 563, 188)
+        )
+    }
+
+    @Test
+    fun doesNotUpscaleSmallSvg() {
+        assertEquals(
+            SvgBitmapSize(120, 40),
+            SvgBitmapSizePolicy.fitWithin(120, 40, 1200, 1200)
+        )
+    }
+
+    @Test
+    fun supportsSingleBoundAndRejectsInvalidSource() {
+        assertEquals(
+            SvgBitmapSize(300, 150),
+            SvgBitmapSizePolicy.fitWithin(600, 300, 300, null)
+        )
+        assertNull(SvgBitmapSizePolicy.fitWithin(0, 300, 300, 300))
+    }
+}

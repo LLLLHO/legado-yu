@@ -1,1 +1,3 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbgoKY2xhc3MgSW52YWxpZEJvb2tzRGlyRXhjZXB0aW9uKG1zZzogU3RyaW5nKSA6IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbihtc2cpCg==
+package io.legado.app.exception
+
+class InvalidBooksDirException(msg: String) : NoStackTraceException(msg)

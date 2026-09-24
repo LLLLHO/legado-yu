@@ -1,1 +1,116 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlJlYWRlckNocm9tZURhdGFQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGBjbGFzc2ljIGZpZWxkcyByZXNvbHZlIHdpdGhvdXQgY2hhbmdpbmcgZ2VvbWV0cnlgKCkgewogICAgICAgIHZhbCBjb25maWcgPSBFcHViUmVhZGVyQ2hyb21lQ29uZmlnKAogICAgICAgICAgICBlbmFibGVkID0gdHJ1ZSwKICAgICAgICAgICAgaGVhZGVyRW5hYmxlZCA9IHRydWUsCiAgICAgICAgICAgIGZvb3RlckVuYWJsZWQgPSB0cnVlLAogICAgICAgICAgICBoZWFkZXJIZWlnaHRQeCA9IDQwLAogICAgICAgICAgICBmb290ZXJIZWlnaHRQeCA9IDQ0LAogICAgICAgICAgICBoZWFkZXJMZWZ0ID0gRXB1YlJlYWRlckNocm9tZUZpZWxkLlRJTUUsCiAgICAgICAgICAgIGhlYWRlclJpZ2h0ID0gRXB1YlJlYWRlckNocm9tZUZpZWxkLkJBVFRFUllfUEVSQ0VOVEFHRSwKICAgICAgICAgICAgZm9vdGVyTGVmdCA9IEVwdWJSZWFkZXJDaHJvbWVGaWVsZC5DSEFQVEVSX1RJVExFLAogICAgICAgICAgICBmb290ZXJSaWdodCA9IEVwdWJSZWFkZXJDaHJvbWVGaWVsZC5QQUdFX0FORF9UT1RBTCwKICAgICAgICAgICAgZ2VvbWV0cnlSZXZpc2lvbiA9IDEyTAogICAgICAgICkKICAgICAgICB2YWwgdGVtcGxhdGUgPSBFcHViUmVhZGVyQ2hyb21lRGF0YSgKICAgICAgICAgICAgYm9va05hbWUgPSAiQm9vayIsCiAgICAgICAgICAgIHRpbWVMYWJlbCA9ICIwOTozMCIsCiAgICAgICAgICAgIGJhdHRlcnlMYWJlbCA9ICI4OCUiLAogICAgICAgICAgICBiYXR0ZXJ5UGVyY2VudGFnZUxhYmVsID0gIjg4JSIsCiAgICAgICAgICAgIGNoYXB0ZXJDb3VudCA9IDEwLAogICAgICAgICAgICBjb250ZW50UmV2aXNpb24gPSA1TAogICAgICAgICkKCiAgICAgICAgdmFsIHJlc3VsdCA9IEVwdWJSZWFkZXJDaHJvbWVEYXRhUG9saWN5LnJlc29sdmUoCiAgICAgICAgICAgIGNvbmZpZywKICAgICAgICAgICAgdGVtcGxhdGUsCiAgICAgICAgICAgIEVwdWJSZWFkZXJDaHJvbWVEYXRhUG9saWN5LlBhZ2UoCiAgICAgICAgICAgICAgICBjaGFwdGVySW5kZXggPSAyLAogICAgICAgICAgICAgICAgY2hhcHRlclRpdGxlID0gIkNoYXB0ZXIgMyIsCiAgICAgICAgICAgICAgICBwYWdlSW5kZXggPSAxLAogICAgICAgICAgICAgICAgcGFnZUNvdW50ID0gNAogICAgICAgICAgICApCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRFcXVhbHMoIjA5OjMwIiwgcmVzdWx0LmhlYWRlckxlZnQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCI4OCUiLCByZXN1bHQuaGVhZGVyUmlnaHQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJDaGFwdGVyIDMiLCByZXN1bHQuZm9vdGVyTGVmdCkKICAgICAgICBhc3NlcnRFcXVhbHMoIjIvNCAyNS4wJSIsIHJlc3VsdC5mb290ZXJSaWdodCkKICAgICAgICBhc3NlcnRFcXVhbHMoIjMvMTAiLCByZXN1bHQuY2hhcHRlclByb2dyZXNzTGFiZWwpCiAgICAgICAgYXNzZXJ0RmFsc2UocmVzdWx0LmNoYXB0ZXJGaXJzdFBhZ2UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDVMLCByZXN1bHQuY29udGVudFJldmlzaW9uKQogICAgICAgIGFzc2VydEVxdWFscyhjb25maWcuZ2VvbWV0cnlLZXkoKSwgY29uZmlnLmNvcHkoKS5nZW9tZXRyeUtleSgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGZpcnN0IHBhZ2Ugc3RhdGUgYW5kIGxlZ2FjeSBzbG90IG1hcHBpbmcgYXJlIGV4cGxpY2l0YCgpIHsKICAgICAgICB2YWwgcmVzdWx0ID0gRXB1YlJlYWRlckNocm9tZURhdGFQb2xpY3kucmVzb2x2ZSgKICAgICAgICAgICAgRXB1YlJlYWRlckNocm9tZUNvbmZpZygpLAogICAgICAgICAgICBFcHViUmVhZGVyQ2hyb21lRGF0YShjaGFwdGVyQ291bnQgPSAxKSwKICAgICAgICAgICAgRXB1YlJlYWRlckNocm9tZURhdGFQb2xpY3kuUGFnZSgwLCAiT25seSIsIDAsIDEpCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRUcnVlKHJlc3VsdC5jaGFwdGVyRmlyc3RQYWdlKQogICAgICAgIGFzc2VydEVxdWFscygiMS8xIiwgcmVzdWx0LnBhZ2VMYWJlbCkKICAgICAgICBhc3NlcnRFcXVhbHMoIjEwMC4wJSIsIHJlc3VsdC5wcm9ncmVzc0xhYmVsKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgRXB1YlJlYWRlckNocm9tZUZpZWxkLkNIQVBURVJfUFJPR1JFU1MsCiAgICAgICAgICAgIEVwdWJSZWFkZXJDaHJvbWVMZWdhY3lGaWVsZFBvbGljeS5yZXNvbHZlKDExKQogICAgICAgICkKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YlJlYWRlckNocm9tZUZpZWxkLk5PTkUsIEVwdWJSZWFkZXJDaHJvbWVMZWdhY3lGaWVsZFBvbGljeS5yZXNvbHZlKC0xKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBkeW5hbWljIGxhYmVscyBjaGFuZ2UgY29udGVudCB3aXRob3V0IGNoYW5naW5nIGdlb21ldHJ5IGlkZW50aXR5YCgpIHsKICAgICAgICB2YWwgY29uZmlnID0gRXB1YlJlYWRlckNocm9tZUNvbmZpZygKICAgICAgICAgICAgZW5hYmxlZCA9IHRydWUsCiAgICAgICAgICAgIGhlYWRlckVuYWJsZWQgPSB0cnVlLAogICAgICAgICAgICBmb290ZXJFbmFibGVkID0gdHJ1ZSwKICAgICAgICAgICAgaGVhZGVySGVpZ2h0UHggPSA0MCwKICAgICAgICAgICAgZm9vdGVySGVpZ2h0UHggPSA0NCwKICAgICAgICAgICAgaGVhZGVyTGVmdCA9IEVwdWJSZWFkZXJDaHJvbWVGaWVsZC5USU1FLAogICAgICAgICAgICBoZWFkZXJSaWdodCA9IEVwdWJSZWFkZXJDaHJvbWVGaWVsZC5CQVRURVJZX1BFUkNFTlRBR0UsCiAgICAgICAgICAgIGZvb3RlclJpZ2h0ID0gRXB1YlJlYWRlckNocm9tZUZpZWxkLlBBR0VfQU5EX1RPVEFMLAogICAgICAgICAgICBnZW9tZXRyeVJldmlzaW9uID0gMTJMCiAgICAgICAgKQogICAgICAgIHZhbCBmaXJzdCA9IEVwdWJSZWFkZXJDaHJvbWVEYXRhUG9saWN5LnJlc29sdmUoCiAgICAgICAgICAgIGNvbmZpZyA9IGNvbmZpZywKICAgICAgICAgICAgdGVtcGxhdGUgPSBFcHViUmVhZGVyQ2hyb21lRGF0YSgKICAgICAgICAgICAgICAgIHRpbWVMYWJlbCA9ICIwOTozMCIsCiAgICAgICAgICAgICAgICBiYXR0ZXJ5UGVyY2VudGFnZUxhYmVsID0gIjg4JSIsCiAgICAgICAgICAgICAgICBjaGFwdGVyQ291bnQgPSAxMCwKICAgICAgICAgICAgICAgIGNvbnRlbnRSZXZpc2lvbiA9IDVMCiAgICAgICAgICAgICksCiAgICAgICAgICAgIHBhZ2UgPSBFcHViUmVhZGVyQ2hyb21lRGF0YVBvbGljeS5QYWdlKDIsICJDaGFwdGVyIDMiLCAxLCA0KQogICAgICAgICkKICAgICAgICB2YWwgdXBkYXRlZCA9IEVwdWJSZWFkZXJDaHJvbWVEYXRhUG9saWN5LnJlc29sdmUoCiAgICAgICAgICAgIGNvbmZpZyA9IGNvbmZpZywKICAgICAgICAgICAgdGVtcGxhdGUgPSBFcHViUmVhZGVyQ2hyb21lRGF0YSgKICAgICAgICAgICAgICAgIHRpbWVMYWJlbCA9ICIwOTozMSIsCiAgICAgICAgICAgICAgICBiYXR0ZXJ5UGVyY2VudGFnZUxhYmVsID0gIjg3JSIsCiAgICAgICAgICAgICAgICBjaGFwdGVyQ291bnQgPSAxMCwKICAgICAgICAgICAgICAgIGNvbnRlbnRSZXZpc2lvbiA9IDZMCiAgICAgICAgICAgICksCiAgICAgICAgICAgIHBhZ2UgPSBFcHViUmVhZGVyQ2hyb21lRGF0YVBvbGljeS5QYWdlKDIsICJDaGFwdGVyIDMiLCAyLCA0KQogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIwOTozMCIsIGZpcnN0LmhlYWRlckxlZnQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIwOTozMSIsIHVwZGF0ZWQuaGVhZGVyTGVmdCkKICAgICAgICBhc3NlcnRFcXVhbHMoIjg4JSIsIGZpcnN0LmhlYWRlclJpZ2h0KQogICAgICAgIGFzc2VydEVxdWFscygiODclIiwgdXBkYXRlZC5oZWFkZXJSaWdodCkKICAgICAgICBhc3NlcnRFcXVhbHMoIjIvNCAyNS4wJSIsIGZpcnN0LmZvb3RlclJpZ2h0KQogICAgICAgIGFzc2VydEVxdWFscygiMy80IDI3LjUlIiwgdXBkYXRlZC5mb290ZXJSaWdodCkKICAgICAgICBhc3NlcnRFcXVhbHMoNUwsIGZpcnN0LmNvbnRlbnRSZXZpc2lvbikKICAgICAgICBhc3NlcnRFcXVhbHMoNkwsIHVwZGF0ZWQuY29udGVudFJldmlzaW9uKQogICAgICAgIGFzc2VydEVxdWFscyhjb25maWcuZ2VvbWV0cnlLZXkoKSwgY29uZmlnLmNvcHkoKS5nZW9tZXRyeUtleSgpKQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.layout
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubReaderChromeDataPolicyTest {
+
+    @Test
+    fun `classic fields resolve without changing geometry`() {
+        val config = EpubReaderChromeConfig(
+            enabled = true,
+            headerEnabled = true,
+            footerEnabled = true,
+            headerHeightPx = 40,
+            footerHeightPx = 44,
+            headerLeft = EpubReaderChromeField.TIME,
+            headerRight = EpubReaderChromeField.BATTERY_PERCENTAGE,
+            footerLeft = EpubReaderChromeField.CHAPTER_TITLE,
+            footerRight = EpubReaderChromeField.PAGE_AND_TOTAL,
+            geometryRevision = 12L
+        )
+        val template = EpubReaderChromeData(
+            bookName = "Book",
+            timeLabel = "09:30",
+            batteryLabel = "88%",
+            batteryPercentageLabel = "88%",
+            chapterCount = 10,
+            contentRevision = 5L
+        )
+
+        val result = EpubReaderChromeDataPolicy.resolve(
+            config,
+            template,
+            EpubReaderChromeDataPolicy.Page(
+                chapterIndex = 2,
+                chapterTitle = "Chapter 3",
+                pageIndex = 1,
+                pageCount = 4
+            )
+        )
+
+        assertEquals("09:30", result.headerLeft)
+        assertEquals("88%", result.headerRight)
+        assertEquals("Chapter 3", result.footerLeft)
+        assertEquals("2/4 25.0%", result.footerRight)
+        assertEquals("3/10", result.chapterProgressLabel)
+        assertFalse(result.chapterFirstPage)
+        assertEquals(5L, result.contentRevision)
+        assertEquals(config.geometryKey(), config.copy().geometryKey())
+    }
+
+    @Test
+    fun `first page state and legacy slot mapping are explicit`() {
+        val result = EpubReaderChromeDataPolicy.resolve(
+            EpubReaderChromeConfig(),
+            EpubReaderChromeData(chapterCount = 1),
+            EpubReaderChromeDataPolicy.Page(0, "Only", 0, 1)
+        )
+
+        assertTrue(result.chapterFirstPage)
+        assertEquals("1/1", result.pageLabel)
+        assertEquals("100.0%", result.progressLabel)
+        assertEquals(
+            EpubReaderChromeField.CHAPTER_PROGRESS,
+            EpubReaderChromeLegacyFieldPolicy.resolve(11)
+        )
+        assertEquals(EpubReaderChromeField.NONE, EpubReaderChromeLegacyFieldPolicy.resolve(-1))
+    }
+
+    @Test
+    fun `dynamic labels change content without changing geometry identity`() {
+        val config = EpubReaderChromeConfig(
+            enabled = true,
+            headerEnabled = true,
+            footerEnabled = true,
+            headerHeightPx = 40,
+            footerHeightPx = 44,
+            headerLeft = EpubReaderChromeField.TIME,
+            headerRight = EpubReaderChromeField.BATTERY_PERCENTAGE,
+            footerRight = EpubReaderChromeField.PAGE_AND_TOTAL,
+            geometryRevision = 12L
+        )
+        val first = EpubReaderChromeDataPolicy.resolve(
+            config = config,
+            template = EpubReaderChromeData(
+                timeLabel = "09:30",
+                batteryPercentageLabel = "88%",
+                chapterCount = 10,
+                contentRevision = 5L
+            ),
+            page = EpubReaderChromeDataPolicy.Page(2, "Chapter 3", 1, 4)
+        )
+        val updated = EpubReaderChromeDataPolicy.resolve(
+            config = config,
+            template = EpubReaderChromeData(
+                timeLabel = "09:31",
+                batteryPercentageLabel = "87%",
+                chapterCount = 10,
+                contentRevision = 6L
+            ),
+            page = EpubReaderChromeDataPolicy.Page(2, "Chapter 3", 2, 4)
+        )
+
+        assertEquals("09:30", first.headerLeft)
+        assertEquals("09:31", updated.headerLeft)
+        assertEquals("88%", first.headerRight)
+        assertEquals("87%", updated.headerRight)
+        assertEquals("2/4 25.0%", first.footerRight)
+        assertEquals("3/4 27.5%", updated.footerRight)
+        assertEquals(5L, first.contentRevision)
+        assertEquals(6L, updated.contentRevision)
+        assertEquals(config.geometryKey(), config.copy().geometryKey())
+    }
+}

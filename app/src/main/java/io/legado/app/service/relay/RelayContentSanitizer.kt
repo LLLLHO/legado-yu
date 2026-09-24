@@ -1,1 +1,10 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UucmVsYXkKCmludGVybmFsIG9iamVjdCBSZWxheUNvbnRlbnRTYW5pdGl6ZXIgewogICAgcHJpdmF0ZSB2YWwgaW1hZ2VUYWcgPSBSZWdleCgKICAgICAgICBwYXR0ZXJuID0gIjxpbWdcXGJbXj5dKj4iLAogICAgICAgIG9wdGlvbnMgPSBzZXRPZihSZWdleE9wdGlvbi5JR05PUkVfQ0FTRSwgUmVnZXhPcHRpb24uRE9UX01BVENIRVNfQUxMKQogICAgKQoKICAgIGZ1biByZW1vdmVJbWFnZXMoY29udGVudDogU3RyaW5nKTogU3RyaW5nID0gY29udGVudC5yZXBsYWNlKGltYWdlVGFnLCAiIikKfQo=
+package io.legado.app.service.relay
+
+internal object RelayContentSanitizer {
+    private val imageTag = Regex(
+        pattern = "<img\\b[^>]*>",
+        options = setOf(RegexOption.IGNORE_CASE, RegexOption.DOT_MATCHES_ALL)
+    )
+
+    fun removeImages(content: String): String = content.replace(imageTag, "")
+}

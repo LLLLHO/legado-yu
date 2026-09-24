@@ -1,1 +1,13 @@
-IyDkuIrmuLjljoblj7Lmm7TmlrDorrDlvZUKCioqMjAyMi8xMC8wMioqCgoqIOabtOaWsGNyb25ldDogMTA2LjAuNTI0OS43OQoqIOato+aWh+mAieaLqeiPnOWNleacl+ivu+aMiemSrumVv+aMieWPr+WIh+aNouacl+ivu+mAieaLqeWGheWuueWSjOS7jumAieaLqeW8gOWni+WkhOS4gOebtOacl+ivuwoqIOa6kOe8lui+kei+k+WFpeahhuiuvue9ruacgOWkp+ihjOaVsDEyLOWcqOihjOaVsOeJueWIq+WkmueahOaXtuWAmeabtOWuueaYk+a7muWKqOWIsOWFtuWug+i+k+WFpQoqIOS/ruWkjeafkOS6m+aDheWGteS4i+aXoOazleaQnOe0ouWIsOagh+mimOeahGJ1Z++8jOWHgOWMluinhOWImei+g+WkmueahOWPr+iDveS8mumZjeS9juaQnOe0oumAn+W6piBieSBYd2l0ZQoqIOS/ruWkjeaWh+S7tuexu+S5pua6kOaNoua6kOWQjumYheivu2J1ZyBieSBYd2l0ZQoqIENyb25ldCDmlK/mjIFEbnNIdHRwc1N2Y2IgYnkgZzJzMjAxNTA5MDkKKiDkv67lpI13ZWLov5vluqblkIzmraXpl67popggYnkgODIxOTM4MDg5Ciog5ZCv55So5re35reG5Lul5YeP5bCPYXBw5aSn5bCPIOaciWJ1Z+ivt+W4puaXpeW/l+WPjemmiAoqIOWFtuWug+S4gOS6m+S8mOWMlgo=
+# 上游历史更新记录
+
+**2022/10/02**
+
+* 更新cronet: 106.0.5249.79
+* 正文选择菜单朗读按钮长按可切换朗读选择内容和从选择开始处一直朗读
+* 源编辑输入框设置最大行数12,在行数特别多的时候更容易滚动到其它输入
+* 修复某些情况下无法搜索到标题的bug，净化规则较多的可能会降低搜索速度 by Xwite
+* 修复文件类书源换源后阅读bug by Xwite
+* Cronet 支持DnsHttpsSvcb by g2s20150909
+* 修复web进度同步问题 by 821938089
+* 启用混淆以减小app大小 有bug请带日志反馈
+* 其它一些优化

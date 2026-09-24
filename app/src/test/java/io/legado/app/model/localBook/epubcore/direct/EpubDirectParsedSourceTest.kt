@@ -1,1 +1,25 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBvcmcuanNvdXAuSnNvdXAKaW1wb3J0IG9yZy5qc291cC5ub2Rlcy5Eb2N1bWVudAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0U2FtZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJEaXJlY3RQYXJzZWRTb3VyY2VUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIHBhcnNlSXNBdHRlbXB0ZWRPbmNlQW5kRG9jdW1lbnRJZGVudGl0eUlzU3RhYmxlKCkgewogICAgICAgIHZhciBhdHRlbXB0cyA9IDAKICAgICAgICB2YWwgc291cmNlID0gRXB1YkRpcmVjdFBhcnNlZFNvdXJjZSgiPGh0bWw+PGJvZHk+PHAgaWQ9J29uZSc+VGV4dDwvcD48L2JvZHk+PC9odG1sPiIpIHsKICAgICAgICAgICAgYXR0ZW1wdHMrKwogICAgICAgICAgICBKc291cC5wYXJzZShpdCkgYXMgRG9jdW1lbnQKICAgICAgICB9CgogICAgICAgIHZhbCBmaXJzdCA9IHNvdXJjZS5kb2N1bWVudCgpCiAgICAgICAgdmFsIHNlY29uZCA9IHNvdXJjZS5kb2N1bWVudCgpCgogICAgICAgIGFzc2VydEVxdWFscygxLCBhdHRlbXB0cykKICAgICAgICBhc3NlcnRTYW1lKGZpcnN0LCBzZWNvbmQpCiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.direct
+
+import org.jsoup.Jsoup
+import org.jsoup.nodes.Document
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertSame
+import org.junit.Test
+
+class EpubDirectParsedSourceTest {
+
+    @Test
+    fun parseIsAttemptedOnceAndDocumentIdentityIsStable() {
+        var attempts = 0
+        val source = EpubDirectParsedSource("<html><body><p id='one'>Text</p></body></html>") {
+            attempts++
+            Jsoup.parse(it) as Document
+        }
+
+        val first = source.document()
+        val second = source.document()
+
+        assertEquals(1, attempts)
+        assertSame(first, second)
+    }
+}

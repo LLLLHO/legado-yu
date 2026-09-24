@@ -1,1 +1,24 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuTW90aW9uRXZlbnQKaW1wb3J0IGFuZHJvaWR4LnZpZXdwYWdlci53aWRnZXQuVmlld1BhZ2VyCgpjbGFzcyBMb2NrYWJsZVZpZXdQYWdlciBASnZtT3ZlcmxvYWRzIGNvbnN0cnVjdG9yKAogICAgY29udGV4dDogQ29udGV4dCwKICAgIGF0dHJzOiBBdHRyaWJ1dGVTZXQ/ID0gbnVsbAopIDogVmlld1BhZ2VyKGNvbnRleHQsIGF0dHJzKSB7CgogICAgdmFyIHN3aXBlRW5hYmxlZDogQm9vbGVhbiA9IHRydWUKCiAgICBvdmVycmlkZSBmdW4gb25JbnRlcmNlcHRUb3VjaEV2ZW50KGV2OiBNb3Rpb25FdmVudCk6IEJvb2xlYW4gewogICAgICAgIGlmICghc3dpcGVFbmFibGVkKSByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gc3VwZXIub25JbnRlcmNlcHRUb3VjaEV2ZW50KGV2KQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblRvdWNoRXZlbnQoZXY6IE1vdGlvbkV2ZW50KTogQm9vbGVhbiB7CiAgICAgICAgaWYgKCFzd2lwZUVuYWJsZWQpIHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiBzdXBlci5vblRvdWNoRXZlbnQoZXYpCiAgICB9Cn0K
+package io.legado.app.ui.widget
+
+import android.content.Context
+import android.util.AttributeSet
+import android.view.MotionEvent
+import androidx.viewpager.widget.ViewPager
+
+class LockableViewPager @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : ViewPager(context, attrs) {
+
+    var swipeEnabled: Boolean = true
+
+    override fun onInterceptTouchEvent(ev: MotionEvent): Boolean {
+        if (!swipeEnabled) return false
+        return super.onInterceptTouchEvent(ev)
+    }
+
+    override fun onTouchEvent(ev: MotionEvent): Boolean {
+        if (!swipeEnabled) return false
+        return super.onTouchEvent(ev)
+    }
+}

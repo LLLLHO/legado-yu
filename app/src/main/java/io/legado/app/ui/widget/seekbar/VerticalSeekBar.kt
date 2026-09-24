@@ -1,1 +1,346 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5zZWVrYmFyCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkRyYXdhYmxlCmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuS2V5RXZlbnQKaW1wb3J0IGFuZHJvaWQudmlldy5Nb3Rpb25FdmVudAppbXBvcnQgYW5kcm9pZC53aWRnZXQuUHJvZ3Jlc3NCYXIKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuQXBwQ29tcGF0U2Vla0JhcgppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3LlZpZXdDb21wYXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYWNjZW50Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuYXBwbHlUaW50CmltcG9ydCBqYXZhLmxhbmcucmVmbGVjdC5JbnZvY2F0aW9uVGFyZ2V0RXhjZXB0aW9uCmltcG9ydCBqYXZhLmxhbmcucmVmbGVjdC5NZXRob2QKCkBTdXBwcmVzcygiU2FtZVBhcmFtZXRlclZhbHVlIikKY2xhc3MgVmVydGljYWxTZWVrQmFyIEBKdm1PdmVybG9hZHMgY29uc3RydWN0b3IoY29udGV4dDogQ29udGV4dCwgYXR0cnM6IEF0dHJpYnV0ZVNldD8gPSBudWxsKSA6CiAgICBBcHBDb21wYXRTZWVrQmFyKGNvbnRleHQsIGF0dHJzKSB7CgogICAgcHJpdmF0ZSB2YXIgbUlzRHJhZ2dpbmc6IEJvb2xlYW4gPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgbVRodW1iOiBEcmF3YWJsZT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBtTWV0aG9kU2V0UHJvZ3Jlc3NGcm9tVXNlcjogTWV0aG9kPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIG1Sb3RhdGlvbkFuZ2xlID0gUk9UQVRJT05fQU5HTEVfQ1dfOTAKCiAgICB2YXIgcm90YXRpb25BbmdsZTogSW50CiAgICAgICAgZ2V0KCkgPSBtUm90YXRpb25BbmdsZQogICAgICAgIHNldChhbmdsZSkgewogICAgICAgICAgICByZXF1aXJlKGlzVmFsaWRSb3RhdGlvbkFuZ2xlKGFuZ2xlKSkgeyAiSW52YWxpZCBhbmdsZSBzcGVjaWZpZWQgOiRhbmdsZSIgfQoKICAgICAgICAgICAgaWYgKG1Sb3RhdGlvbkFuZ2xlID09IGFuZ2xlKSB7CiAgICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQoKICAgICAgICAgICAgbVJvdGF0aW9uQW5nbGUgPSBhbmdsZQoKICAgICAgICAgICAgaWYgKHVzZVZpZXdSb3RhdGlvbigpKSB7CiAgICAgICAgICAgICAgICB2YWwgd3JhcHBlciA9IHdyYXBwZXIKICAgICAgICAgICAgICAgIHdyYXBwZXI/LmFwcGx5Vmlld1JvdGF0aW9uKCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHJlcXVlc3RMYXlvdXQoKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIHByaXZhdGUgdmFsIHdyYXBwZXI6IFZlcnRpY2FsU2Vla0JhcldyYXBwZXI/CiAgICAgICAgZ2V0KCkgewogICAgICAgICAgICB2YWwgcGFyZW50ID0gcGFyZW50CgogICAgICAgICAgICByZXR1cm4gaWYgKHBhcmVudCBpcyBWZXJ0aWNhbFNlZWtCYXJXcmFwcGVyKSB7CiAgICAgICAgICAgICAgICBwYXJlbnQKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICBpbml0IHsKICAgICAgICBpZiAoIWlzSW5FZGl0TW9kZSkgewogICAgICAgICAgICBhcHBseVRpbnQoY29udGV4dC5hY2NlbnRDb2xvcikKICAgICAgICB9CiAgICAgICAgQFN1cHByZXNzKCJERVBSRUNBVElPTiIpCiAgICAgICAgVmlld0NvbXBhdC5zZXRMYXlvdXREaXJlY3Rpb24odGhpcywgVmlld0NvbXBhdC5MQVlPVVRfRElSRUNUSU9OX0xUUikKCiAgICAgICAgaWYgKGF0dHJzICE9IG51bGwpIHsKICAgICAgICAgICAgdmFsIGEgPSBjb250ZXh0Lm9idGFpblN0eWxlZEF0dHJpYnV0ZXMoYXR0cnMsIFIuc3R5bGVhYmxlLlZlcnRpY2FsU2Vla0JhcikKICAgICAgICAgICAgdmFsIHJvdGF0aW9uQW5nbGUgPSBhLmdldEludGVnZXIoUi5zdHlsZWFibGUuVmVydGljYWxTZWVrQmFyX3NlZWtCYXJSb3RhdGlvbiwgMCkKICAgICAgICAgICAgaWYgKGlzVmFsaWRSb3RhdGlvbkFuZ2xlKHJvdGF0aW9uQW5nbGUpKSB7CiAgICAgICAgICAgICAgICBtUm90YXRpb25BbmdsZSA9IHJvdGF0aW9uQW5nbGUKICAgICAgICAgICAgfQogICAgICAgICAgICBhLnJlY3ljbGUoKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2V0VGh1bWIodGh1bWI6IERyYXdhYmxlPykgewogICAgICAgIG1UaHVtYiA9IHRodW1iCiAgICAgICAgc3VwZXIuc2V0VGh1bWIodGh1bWIpCiAgICB9CgogICAgQFN1cHByZXNzTGludCgiQ2xpY2thYmxlVmlld0FjY2Vzc2liaWxpdHkiKQogICAgb3ZlcnJpZGUgZnVuIG9uVG91Y2hFdmVudChldmVudDogTW90aW9uRXZlbnQpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gaWYgKHVzZVZpZXdSb3RhdGlvbigpKSB7CiAgICAgICAgICAgIG9uVG91Y2hFdmVudFVzZVZpZXdSb3RhdGlvbihldmVudCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBvblRvdWNoRXZlbnRUcmFkaXRpb25hbFJvdGF0aW9uKGV2ZW50KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBvblRvdWNoRXZlbnRUcmFkaXRpb25hbFJvdGF0aW9uKGV2ZW50OiBNb3Rpb25FdmVudCk6IEJvb2xlYW4gewogICAgICAgIGlmICghaXNFbmFibGVkKSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KCiAgICAgICAgd2hlbiAoZXZlbnQuYWN0aW9uKSB7CiAgICAgICAgICAgIE1vdGlvbkV2ZW50LkFDVElPTl9ET1dOIC0+IHsKICAgICAgICAgICAgICAgIGlzUHJlc3NlZCA9IHRydWUKICAgICAgICAgICAgICAgIG9uU3RhcnRUcmFja2luZ1RvdWNoKCkKICAgICAgICAgICAgICAgIHRyYWNrVG91Y2hFdmVudChldmVudCkKICAgICAgICAgICAgICAgIGF0dGVtcHRDbGFpbURyYWcodHJ1ZSkKICAgICAgICAgICAgICAgIGludmFsaWRhdGUoKQogICAgICAgICAgICB9CgogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fTU9WRSAtPiBpZiAobUlzRHJhZ2dpbmcpIHsKICAgICAgICAgICAgICAgIHRyYWNrVG91Y2hFdmVudChldmVudCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgTW90aW9uRXZlbnQuQUNUSU9OX1VQIC0+IHsKICAgICAgICAgICAgICAgIGlmIChtSXNEcmFnZ2luZykgewogICAgICAgICAgICAgICAgICAgIHRyYWNrVG91Y2hFdmVudChldmVudCkKICAgICAgICAgICAgICAgICAgICBvblN0b3BUcmFja2luZ1RvdWNoKCkKICAgICAgICAgICAgICAgICAgICBpc1ByZXNzZWQgPSBmYWxzZQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAvLyBUb3VjaCB1cCB3aGVuIHdlIG5ldmVyIGNyb3NzZWQgdGhlIHRvdWNoIHNsb3AgdGhyZXNob2xkCiAgICAgICAgICAgICAgICAgICAgLy8gc2hvdWxkCiAgICAgICAgICAgICAgICAgICAgLy8gYmUgaW50ZXJwcmV0ZWQgYXMgYSB0YXAtc2VlayB0byB0aGF0IGxvY2F0aW9uLgogICAgICAgICAgICAgICAgICAgIG9uU3RhcnRUcmFja2luZ1RvdWNoKCkKICAgICAgICAgICAgICAgICAgICB0cmFja1RvdWNoRXZlbnQoZXZlbnQpCiAgICAgICAgICAgICAgICAgICAgb25TdG9wVHJhY2tpbmdUb3VjaCgpCiAgICAgICAgICAgICAgICAgICAgYXR0ZW1wdENsYWltRHJhZyhmYWxzZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC8vIFByb2dyZXNzQmFyIGRvZXNuJ3Qga25vdyB0byByZXBhaW50IHRoZSB0aHVtYiBkcmF3YWJsZQogICAgICAgICAgICAgICAgLy8gaW4gaXRzIGluYWN0aXZlIHN0YXRlIHdoZW4gdGhlIHRvdWNoIHN0b3BzIChiZWNhdXNlIHRoZQogICAgICAgICAgICAgICAgLy8gdmFsdWUgaGFzIG5vdCBhcHBhcmVudGx5IGNoYW5nZWQpCiAgICAgICAgICAgICAgICBpbnZhbGlkYXRlKCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgTW90aW9uRXZlbnQuQUNUSU9OX0NBTkNFTCAtPiB7CiAgICAgICAgICAgICAgICBpZiAobUlzRHJhZ2dpbmcpIHsKICAgICAgICAgICAgICAgICAgICBvblN0b3BUcmFja2luZ1RvdWNoKCkKICAgICAgICAgICAgICAgICAgICBpc1ByZXNzZWQgPSBmYWxzZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaW52YWxpZGF0ZSgpIC8vIHNlZSBhYm92ZSBleHBsYW5hdGlvbgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb25Ub3VjaEV2ZW50VXNlVmlld1JvdGF0aW9uKGV2ZW50OiBNb3Rpb25FdmVudCk6IEJvb2xlYW4gewogICAgICAgIHZhbCBoYW5kbGVkID0gc3VwZXIub25Ub3VjaEV2ZW50KGV2ZW50KQoKICAgICAgICBpZiAoaGFuZGxlZCkgewogICAgICAgICAgICB3aGVuIChldmVudC5hY3Rpb24pIHsKICAgICAgICAgICAgICAgIE1vdGlvbkV2ZW50LkFDVElPTl9ET1dOIC0+IGF0dGVtcHRDbGFpbURyYWcodHJ1ZSkKCiAgICAgICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fVVAsIE1vdGlvbkV2ZW50LkFDVElPTl9DQU5DRUwgLT4gYXR0ZW1wdENsYWltRHJhZyhmYWxzZSkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIGhhbmRsZWQKICAgIH0KCiAgICBwcml2YXRlIGZ1biB0cmFja1RvdWNoRXZlbnQoZXZlbnQ6IE1vdGlvbkV2ZW50KSB7CiAgICAgICAgdmFsIHBhZGRpbmdMZWZ0ID0gc3VwZXIuZ2V0UGFkZGluZ0xlZnQoKQogICAgICAgIHZhbCBwYWRkaW5nUmlnaHQgPSBzdXBlci5nZXRQYWRkaW5nUmlnaHQoKQogICAgICAgIHZhbCBoZWlnaHQgPSBoZWlnaHQKCiAgICAgICAgdmFsIGF2YWlsYWJsZSA9IGhlaWdodCAtIHBhZGRpbmdMZWZ0IC0gcGFkZGluZ1JpZ2h0CiAgICAgICAgdmFsIHkgPSBldmVudC55LnRvSW50KCkKCiAgICAgICAgdmFsIHNjYWxlOiBGbG9hdAogICAgICAgIHZhciB2YWx1ZSA9IDBmCgogICAgICAgIHdoZW4gKG1Sb3RhdGlvbkFuZ2xlKSB7CiAgICAgICAgICAgIFJPVEFUSU9OX0FOR0xFX0NXXzkwIC0+IHZhbHVlID0gKHkgLSBwYWRkaW5nTGVmdCkudG9GbG9hdCgpCiAgICAgICAgICAgIFJPVEFUSU9OX0FOR0xFX0NXXzI3MCAtPiB2YWx1ZSA9IChoZWlnaHQgLSBwYWRkaW5nTGVmdCAtIHkpLnRvRmxvYXQoKQogICAgICAgIH0KCiAgICAgICAgc2NhbGUgPSBpZiAodmFsdWUgPCAwIHx8IGF2YWlsYWJsZSA9PSAwKSB7CiAgICAgICAgICAgIDAuMGYKICAgICAgICB9IGVsc2UgaWYgKHZhbHVlID4gYXZhaWxhYmxlKSB7CiAgICAgICAgICAgIDEuMGYKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWx1ZSAvIGF2YWlsYWJsZS50b0Zsb2F0KCkKICAgICAgICB9CgogICAgICAgIHZhbCBtYXggPSBtYXgKICAgICAgICB2YWwgcHJvZ3Jlc3MgPSBzY2FsZSAqIG1heAoKICAgICAgICBzZXRQcm9ncmVzc0Zyb21Vc2VyKHByb2dyZXNzLnRvSW50KCksIHRydWUpCiAgICB9CgogICAgLyoqCiAgICAgKiBUcmllcyB0byBjbGFpbSB0aGUgdXNlcidzIGRyYWcgbW90aW9uLCBhbmQgcmVxdWVzdHMgZGlzYWxsb3dpbmcgYW55CiAgICAgKiBhbmNlc3RvcnMgZnJvbSBzdGVhbGluZyBldmVudHMgaW4gdGhlIGRyYWcuCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGF0dGVtcHRDbGFpbURyYWcoYWN0aXZlOiBCb29sZWFuKSB7CiAgICAgICAgdmFsIHBhcmVudCA9IHBhcmVudAogICAgICAgIHBhcmVudD8ucmVxdWVzdERpc2FsbG93SW50ZXJjZXB0VG91Y2hFdmVudChhY3RpdmUpCiAgICB9CgogICAgLyoqCiAgICAgKiBUaGlzIGlzIGNhbGxlZCB3aGVuIHRoZSB1c2VyIGhhcyBzdGFydGVkIHRvdWNoaW5nIHRoaXMgd2lkZ2V0LgogICAgICovCiAgICBwcml2YXRlIGZ1biBvblN0YXJ0VHJhY2tpbmdUb3VjaCgpIHsKICAgICAgICBtSXNEcmFnZ2luZyA9IHRydWUKICAgIH0KCiAgICAvKioKICAgICAqIFRoaXMgaXMgY2FsbGVkIHdoZW4gdGhlIHVzZXIgZWl0aGVyIHJlbGVhc2VzIGhpcyB0b3VjaCBvciB0aGUgdG91Y2ggaXMKICAgICAqIGNhbmNlbGVkLgogICAgICovCiAgICBwcml2YXRlIGZ1biBvblN0b3BUcmFja2luZ1RvdWNoKCkgewogICAgICAgIG1Jc0RyYWdnaW5nID0gZmFsc2UKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25LZXlEb3duKGtleUNvZGU6IEludCwgZXZlbnQ6IEtleUV2ZW50KTogQm9vbGVhbiB7CiAgICAgICAgaWYgKGlzRW5hYmxlZCkgewogICAgICAgICAgICB2YWwgaGFuZGxlZDogQm9vbGVhbgogICAgICAgICAgICB2YXIgZGlyZWN0aW9uID0gMAoKICAgICAgICAgICAgd2hlbiAoa2V5Q29kZSkgewogICAgICAgICAgICAgICAgS2V5RXZlbnQuS0VZQ09ERV9EUEFEX0RPV04gLT4gewogICAgICAgICAgICAgICAgICAgIGRpcmVjdGlvbiA9IGlmIChtUm90YXRpb25BbmdsZSA9PSBST1RBVElPTl9BTkdMRV9DV185MCkgMSBlbHNlIC0xCiAgICAgICAgICAgICAgICAgICAgaGFuZGxlZCA9IHRydWUKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBLZXlFdmVudC5LRVlDT0RFX0RQQURfVVAgLT4gewogICAgICAgICAgICAgICAgICAgIGRpcmVjdGlvbiA9IGlmIChtUm90YXRpb25BbmdsZSA9PSBST1RBVElPTl9BTkdMRV9DV18yNzApIDEgZWxzZSAtMQogICAgICAgICAgICAgICAgICAgIGhhbmRsZWQgPSB0cnVlCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgS2V5RXZlbnQuS0VZQ09ERV9EUEFEX0xFRlQsIEtleUV2ZW50LktFWUNPREVfRFBBRF9SSUdIVCAtPgogICAgICAgICAgICAgICAgICAgIC8vIG1vdmUgdmlldyBmb2N1cyB0byBwcmV2aW91cy9uZXh0IHZpZXcKICAgICAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2UKCiAgICAgICAgICAgICAgICBlbHNlIC0+IGhhbmRsZWQgPSBmYWxzZQogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoaGFuZGxlZCkgewogICAgICAgICAgICAgICAgdmFsIGtleVByb2dyZXNzSW5jcmVtZW50ID0ga2V5UHJvZ3Jlc3NJbmNyZW1lbnQKICAgICAgICAgICAgICAgIHZhciBwcm9ncmVzcyA9IHByb2dyZXNzCgogICAgICAgICAgICAgICAgcHJvZ3Jlc3MgKz0gZGlyZWN0aW9uICoga2V5UHJvZ3Jlc3NJbmNyZW1lbnQKCiAgICAgICAgICAgICAgICBpZiAocHJvZ3Jlc3MgaW4gMC4ubWF4KSB7CiAgICAgICAgICAgICAgICAgICAgc2V0UHJvZ3Jlc3NGcm9tVXNlcihwcm9ncmVzcywgdHJ1ZSkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICByZXR1cm4gc3VwZXIub25LZXlEb3duKGtleUNvZGUsIGV2ZW50KQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIG92ZXJyaWRlIGZ1biBzZXRQcm9ncmVzcyhwcm9ncmVzczogSW50KSB7CiAgICAgICAgc3VwZXIuc2V0UHJvZ3Jlc3MocHJvZ3Jlc3MpCiAgICAgICAgaWYgKCF1c2VWaWV3Um90YXRpb24oKSkgewogICAgICAgICAgICByZWZyZXNoVGh1bWIoKQogICAgICAgIH0KICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBwcml2YXRlIGZ1biBzZXRQcm9ncmVzc0Zyb21Vc2VyKHByb2dyZXNzOiBJbnQsIGZyb21Vc2VyOiBCb29sZWFuKSB7CiAgICAgICAgaWYgKG1NZXRob2RTZXRQcm9ncmVzc0Zyb21Vc2VyID09IG51bGwpIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHZhbCBtOiBNZXRob2QgPSBQcm9ncmVzc0Jhcjo6Y2xhc3MuamF2YS5nZXREZWNsYXJlZE1ldGhvZCgKICAgICAgICAgICAgICAgICAgICAic2V0UHJvZ3Jlc3MiLAogICAgICAgICAgICAgICAgICAgIEludDo6Y2xhc3MuamF2YVByaW1pdGl2ZVR5cGUsCiAgICAgICAgICAgICAgICAgICAgQm9vbGVhbjo6Y2xhc3MuamF2YVByaW1pdGl2ZVR5cGUKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIG0uaXNBY2Nlc3NpYmxlID0gdHJ1ZQogICAgICAgICAgICAgICAgbU1ldGhvZFNldFByb2dyZXNzRnJvbVVzZXIgPSBtCiAgICAgICAgICAgIH0gY2F0Y2ggKF86IE5vU3VjaE1ldGhvZEV4Y2VwdGlvbikgewogICAgICAgICAgICB9CgogICAgICAgIH0KCiAgICAgICAgaWYgKG1NZXRob2RTZXRQcm9ncmVzc0Zyb21Vc2VyICE9IG51bGwpIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIG1NZXRob2RTZXRQcm9ncmVzc0Zyb21Vc2VyISEuaW52b2tlKHRoaXMsIHByb2dyZXNzLCBmcm9tVXNlcikKICAgICAgICAgICAgfSBjYXRjaCAoXzogSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKSB7CiAgICAgICAgICAgIH0gY2F0Y2ggKF86IElsbGVnYWxBY2Nlc3NFeGNlcHRpb24pIHsKICAgICAgICAgICAgfSBjYXRjaCAoXzogSW52b2NhdGlvblRhcmdldEV4Y2VwdGlvbikgewogICAgICAgICAgICB9CgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHN1cGVyLnNldFByb2dyZXNzKHByb2dyZXNzKQogICAgICAgIH0KICAgICAgICByZWZyZXNoVGh1bWIoKQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIG92ZXJyaWRlIGZ1biBvbk1lYXN1cmUod2lkdGhNZWFzdXJlU3BlYzogSW50LCBoZWlnaHRNZWFzdXJlU3BlYzogSW50KSB7CiAgICAgICAgaWYgKHVzZVZpZXdSb3RhdGlvbigpKSB7CiAgICAgICAgICAgIHN1cGVyLm9uTWVhc3VyZSh3aWR0aE1lYXN1cmVTcGVjLCBoZWlnaHRNZWFzdXJlU3BlYykKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzdXBlci5vbk1lYXN1cmUoaGVpZ2h0TWVhc3VyZVNwZWMsIHdpZHRoTWVhc3VyZVNwZWMpCgogICAgICAgICAgICB2YWwgbHAgPSBsYXlvdXRQYXJhbXMKCiAgICAgICAgICAgIGlmIChpc0luRWRpdE1vZGUgJiYgbHAgIT0gbnVsbCAmJiBscC5oZWlnaHQgPj0gMCkgewogICAgICAgICAgICAgICAgc2V0TWVhc3VyZWREaW1lbnNpb24oc3VwZXIuZ2V0TWVhc3VyZWRIZWlnaHQoKSwgbHAuaGVpZ2h0KQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgc2V0TWVhc3VyZWREaW1lbnNpb24oc3VwZXIuZ2V0TWVhc3VyZWRIZWlnaHQoKSwgc3VwZXIuZ2V0TWVhc3VyZWRXaWR0aCgpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblNpemVDaGFuZ2VkKHc6IEludCwgaDogSW50LCBvbGR3OiBJbnQsIG9sZGg6IEludCkgewogICAgICAgIGlmICh1c2VWaWV3Um90YXRpb24oKSkgewogICAgICAgICAgICBzdXBlci5vblNpemVDaGFuZ2VkKHcsIGgsIG9sZHcsIG9sZGgpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgc3VwZXIub25TaXplQ2hhbmdlZChoLCB3LCBvbGRoLCBvbGR3KQogICAgICAgIH0KICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBvdmVycmlkZSBmdW4gb25EcmF3KGNhbnZhczogQ2FudmFzKSB7CiAgICAgICAgaWYgKCF1c2VWaWV3Um90YXRpb24oKSkgewogICAgICAgICAgICB3aGVuIChtUm90YXRpb25BbmdsZSkgewogICAgICAgICAgICAgICAgUk9UQVRJT05fQU5HTEVfQ1dfOTAgLT4gewogICAgICAgICAgICAgICAgICAgIGNhbnZhcy5yb3RhdGUoOTBmKQogICAgICAgICAgICAgICAgICAgIGNhbnZhcy50cmFuc2xhdGUoMGYsICgtc3VwZXIuZ2V0V2lkdGgoKSkudG9GbG9hdCgpKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIFJPVEFUSU9OX0FOR0xFX0NXXzI3MCAtPiB7CiAgICAgICAgICAgICAgICAgICAgY2FudmFzLnJvdGF0ZSgtOTBmKQogICAgICAgICAgICAgICAgICAgIGNhbnZhcy50cmFuc2xhdGUoKC1zdXBlci5nZXRIZWlnaHQoKSkudG9GbG9hdCgpLCAwZikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgc3VwZXIub25EcmF3KGNhbnZhcykKICAgIH0KCiAgICAvLyByZWZyZXNoIHRodW1iIHBvc2l0aW9uCiAgICBwcml2YXRlIGZ1biByZWZyZXNoVGh1bWIoKSB7CiAgICAgICAgb25TaXplQ2hhbmdlZChzdXBlci5nZXRXaWR0aCgpLCBzdXBlci5nZXRIZWlnaHQoKSwgMCwgMCkKICAgIH0KCiAgICAvKnBhY2thZ2UqLwogICAgaW50ZXJuYWwgZnVuIHVzZVZpZXdSb3RhdGlvbigpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gIWlzSW5FZGl0TW9kZQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBST1RBVElPTl9BTkdMRV9DV185MCA9IDkwCiAgICAgICAgY29uc3QgdmFsIFJPVEFUSU9OX0FOR0xFX0NXXzI3MCA9IDI3MAoKICAgICAgICBwcml2YXRlIGZ1biBpc1ZhbGlkUm90YXRpb25BbmdsZShhbmdsZTogSW50KTogQm9vbGVhbiB7CiAgICAgICAgICAgIHJldHVybiBhbmdsZSA9PSBST1RBVElPTl9BTkdMRV9DV185MCB8fCBhbmdsZSA9PSBST1RBVElPTl9BTkdMRV9DV18yNzAKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.widget.seekbar
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.graphics.Canvas
+import android.graphics.drawable.Drawable
+import android.util.AttributeSet
+import android.view.KeyEvent
+import android.view.MotionEvent
+import android.widget.ProgressBar
+import androidx.appcompat.widget.AppCompatSeekBar
+import androidx.core.view.ViewCompat
+import io.legado.app.R
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.utils.applyTint
+import java.lang.reflect.InvocationTargetException
+import java.lang.reflect.Method
+
+@Suppress("SameParameterValue")
+class VerticalSeekBar @JvmOverloads constructor(context: Context, attrs: AttributeSet? = null) :
+    AppCompatSeekBar(context, attrs) {
+
+    private var mIsDragging: Boolean = false
+    private var mThumb: Drawable? = null
+    private var mMethodSetProgressFromUser: Method? = null
+    private var mRotationAngle = ROTATION_ANGLE_CW_90
+
+    var rotationAngle: Int
+        get() = mRotationAngle
+        set(angle) {
+            require(isValidRotationAngle(angle)) { "Invalid angle specified :$angle" }
+
+            if (mRotationAngle == angle) {
+                return
+            }
+
+            mRotationAngle = angle
+
+            if (useViewRotation()) {
+                val wrapper = wrapper
+                wrapper?.applyViewRotation()
+            } else {
+                requestLayout()
+            }
+        }
+
+    private val wrapper: VerticalSeekBarWrapper?
+        get() {
+            val parent = parent
+
+            return if (parent is VerticalSeekBarWrapper) {
+                parent
+            } else {
+                null
+            }
+        }
+
+    init {
+        if (!isInEditMode) {
+            applyTint(context.accentColor)
+        }
+        @Suppress("DEPRECATION")
+        ViewCompat.setLayoutDirection(this, ViewCompat.LAYOUT_DIRECTION_LTR)
+
+        if (attrs != null) {
+            val a = context.obtainStyledAttributes(attrs, R.styleable.VerticalSeekBar)
+            val rotationAngle = a.getInteger(R.styleable.VerticalSeekBar_seekBarRotation, 0)
+            if (isValidRotationAngle(rotationAngle)) {
+                mRotationAngle = rotationAngle
+            }
+            a.recycle()
+        }
+    }
+
+    override fun setThumb(thumb: Drawable?) {
+        mThumb = thumb
+        super.setThumb(thumb)
+    }
+
+    @SuppressLint("ClickableViewAccessibility")
+    override fun onTouchEvent(event: MotionEvent): Boolean {
+        return if (useViewRotation()) {
+            onTouchEventUseViewRotation(event)
+        } else {
+            onTouchEventTraditionalRotation(event)
+        }
+    }
+
+    private fun onTouchEventTraditionalRotation(event: MotionEvent): Boolean {
+        if (!isEnabled) {
+            return false
+        }
+
+        when (event.action) {
+            MotionEvent.ACTION_DOWN -> {
+                isPressed = true
+                onStartTrackingTouch()
+                trackTouchEvent(event)
+                attemptClaimDrag(true)
+                invalidate()
+            }
+
+            MotionEvent.ACTION_MOVE -> if (mIsDragging) {
+                trackTouchEvent(event)
+            }
+
+            MotionEvent.ACTION_UP -> {
+                if (mIsDragging) {
+                    trackTouchEvent(event)
+                    onStopTrackingTouch()
+                    isPressed = false
+                } else {
+                    // Touch up when we never crossed the touch slop threshold
+                    // should
+                    // be interpreted as a tap-seek to that location.
+                    onStartTrackingTouch()
+                    trackTouchEvent(event)
+                    onStopTrackingTouch()
+                    attemptClaimDrag(false)
+                }
+                // ProgressBar doesn't know to repaint the thumb drawable
+                // in its inactive state when the touch stops (because the
+                // value has not apparently changed)
+                invalidate()
+            }
+
+            MotionEvent.ACTION_CANCEL -> {
+                if (mIsDragging) {
+                    onStopTrackingTouch()
+                    isPressed = false
+                }
+                invalidate() // see above explanation
+            }
+        }
+        return true
+    }
+
+    private fun onTouchEventUseViewRotation(event: MotionEvent): Boolean {
+        val handled = super.onTouchEvent(event)
+
+        if (handled) {
+            when (event.action) {
+                MotionEvent.ACTION_DOWN -> attemptClaimDrag(true)
+
+                MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> attemptClaimDrag(false)
+            }
+        }
+
+        return handled
+    }
+
+    private fun trackTouchEvent(event: MotionEvent) {
+        val paddingLeft = super.getPaddingLeft()
+        val paddingRight = super.getPaddingRight()
+        val height = height
+
+        val available = height - paddingLeft - paddingRight
+        val y = event.y.toInt()
+
+        val scale: Float
+        var value = 0f
+
+        when (mRotationAngle) {
+            ROTATION_ANGLE_CW_90 -> value = (y - paddingLeft).toFloat()
+            ROTATION_ANGLE_CW_270 -> value = (height - paddingLeft - y).toFloat()
+        }
+
+        scale = if (value < 0 || available == 0) {
+            0.0f
+        } else if (value > available) {
+            1.0f
+        } else {
+            value / available.toFloat()
+        }
+
+        val max = max
+        val progress = scale * max
+
+        setProgressFromUser(progress.toInt(), true)
+    }
+
+    /**
+     * Tries to claim the user's drag motion, and requests disallowing any
+     * ancestors from stealing events in the drag.
+     */
+    private fun attemptClaimDrag(active: Boolean) {
+        val parent = parent
+        parent?.requestDisallowInterceptTouchEvent(active)
+    }
+
+    /**
+     * This is called when the user has started touching this widget.
+     */
+    private fun onStartTrackingTouch() {
+        mIsDragging = true
+    }
+
+    /**
+     * This is called when the user either releases his touch or the touch is
+     * canceled.
+     */
+    private fun onStopTrackingTouch() {
+        mIsDragging = false
+    }
+
+    override fun onKeyDown(keyCode: Int, event: KeyEvent): Boolean {
+        if (isEnabled) {
+            val handled: Boolean
+            var direction = 0
+
+            when (keyCode) {
+                KeyEvent.KEYCODE_DPAD_DOWN -> {
+                    direction = if (mRotationAngle == ROTATION_ANGLE_CW_90) 1 else -1
+                    handled = true
+                }
+
+                KeyEvent.KEYCODE_DPAD_UP -> {
+                    direction = if (mRotationAngle == ROTATION_ANGLE_CW_270) 1 else -1
+                    handled = true
+                }
+
+                KeyEvent.KEYCODE_DPAD_LEFT, KeyEvent.KEYCODE_DPAD_RIGHT ->
+                    // move view focus to previous/next view
+                    return false
+
+                else -> handled = false
+            }
+
+            if (handled) {
+                val keyProgressIncrement = keyProgressIncrement
+                var progress = progress
+
+                progress += direction * keyProgressIncrement
+
+                if (progress in 0..max) {
+                    setProgressFromUser(progress, true)
+                }
+
+                return true
+            }
+        }
+
+        return super.onKeyDown(keyCode, event)
+    }
+
+    @Synchronized
+    override fun setProgress(progress: Int) {
+        super.setProgress(progress)
+        if (!useViewRotation()) {
+            refreshThumb()
+        }
+    }
+
+    @Synchronized
+    private fun setProgressFromUser(progress: Int, fromUser: Boolean) {
+        if (mMethodSetProgressFromUser == null) {
+            try {
+                val m: Method = ProgressBar::class.java.getDeclaredMethod(
+                    "setProgress",
+                    Int::class.javaPrimitiveType,
+                    Boolean::class.javaPrimitiveType
+                )
+                m.isAccessible = true
+                mMethodSetProgressFromUser = m
+            } catch (_: NoSuchMethodException) {
+            }
+
+        }
+
+        if (mMethodSetProgressFromUser != null) {
+            try {
+                mMethodSetProgressFromUser!!.invoke(this, progress, fromUser)
+            } catch (_: IllegalArgumentException) {
+            } catch (_: IllegalAccessException) {
+            } catch (_: InvocationTargetException) {
+            }
+
+        } else {
+            super.setProgress(progress)
+        }
+        refreshThumb()
+    }
+
+    @Synchronized
+    override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+        if (useViewRotation()) {
+            super.onMeasure(widthMeasureSpec, heightMeasureSpec)
+        } else {
+            super.onMeasure(heightMeasureSpec, widthMeasureSpec)
+
+            val lp = layoutParams
+
+            if (isInEditMode && lp != null && lp.height >= 0) {
+                setMeasuredDimension(super.getMeasuredHeight(), lp.height)
+            } else {
+                setMeasuredDimension(super.getMeasuredHeight(), super.getMeasuredWidth())
+            }
+        }
+    }
+
+    override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
+        if (useViewRotation()) {
+            super.onSizeChanged(w, h, oldw, oldh)
+        } else {
+            super.onSizeChanged(h, w, oldh, oldw)
+        }
+    }
+
+    @Synchronized
+    override fun onDraw(canvas: Canvas) {
+        if (!useViewRotation()) {
+            when (mRotationAngle) {
+                ROTATION_ANGLE_CW_90 -> {
+                    canvas.rotate(90f)
+                    canvas.translate(0f, (-super.getWidth()).toFloat())
+                }
+
+                ROTATION_ANGLE_CW_270 -> {
+                    canvas.rotate(-90f)
+                    canvas.translate((-super.getHeight()).toFloat(), 0f)
+                }
+            }
+        }
+
+        super.onDraw(canvas)
+    }
+
+    // refresh thumb position
+    private fun refreshThumb() {
+        onSizeChanged(super.getWidth(), super.getHeight(), 0, 0)
+    }
+
+    /*package*/
+    internal fun useViewRotation(): Boolean {
+        return !isInEditMode
+    }
+
+    companion object {
+        const val ROTATION_ANGLE_CW_90 = 90
+        const val ROTATION_ANGLE_CW_270 = 270
+
+        private fun isValidRotationAngle(angle: Int): Boolean {
+            return angle == ROTATION_ANGLE_CW_90 || angle == ROTATION_ANGLE_CW_270
+        }
+    }
+}

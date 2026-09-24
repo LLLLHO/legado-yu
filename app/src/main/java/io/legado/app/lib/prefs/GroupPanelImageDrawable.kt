@@ -1,1 +1,81 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wcmVmcwoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcFNoYWRlcgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3JGaWx0ZXIKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuTWF0cml4CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhdGgKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGl4ZWxGb3JtYXQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUmVjdEYKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuU2hhZGVyCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkRyYXdhYmxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLlRoZW1lQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5VaUNvcm5lcgoKY2xhc3MgR3JvdXBQYW5lbEltYWdlRHJhd2FibGUoCiAgICBwcml2YXRlIHZhbCBiaXRtYXA6IEJpdG1hcCwKICAgIHByaXZhdGUgdmFsIG1vZGU6IFN0cmluZywKICAgIHByaXZhdGUgdmFsIGdyb3VwSGVpZ2h0OiBJbnQsCiAgICBwcml2YXRlIHZhbCBvZmZzZXRZOiBJbnQsCiAgICBwcml2YXRlIHZhbCB0b3BSYWRpdXM6IEZsb2F0LAogICAgcHJpdmF0ZSB2YWwgYm90dG9tUmFkaXVzOiBGbG9hdAopIDogRHJhd2FibGUoKSB7CgogICAgcHJpdmF0ZSB2YWwgcGFpbnQgPSBQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpLmFwcGx5IHsKICAgICAgICBhbHBoYSA9IChVaUNvcm5lci5sYXlvdXRBbHBoYSgpICogMjU1KS50b0ludCgpLmNvZXJjZUluKDAsIDI1NSkKICAgIH0KICAgIHByaXZhdGUgdmFsIGNsYW1wU2hhZGVyID0gQml0bWFwU2hhZGVyKGJpdG1hcCwgU2hhZGVyLlRpbGVNb2RlLkNMQU1QLCBTaGFkZXIuVGlsZU1vZGUuQ0xBTVApCiAgICBwcml2YXRlIHZhbCBtYXRyaXggPSBNYXRyaXgoKQogICAgcHJpdmF0ZSB2YWwgcmVjdCA9IFJlY3RGKCkKICAgIHByaXZhdGUgdmFsIHBhdGggPSBQYXRoKCkKCiAgICBvdmVycmlkZSBmdW4gZHJhdyhjYW52YXM6IENhbnZhcykgewogICAgICAgIHZhbCBib3VuZHMgPSBib3VuZHMKICAgICAgICBpZiAoYm91bmRzLmlzRW1wdHkgfHwgZ3JvdXBIZWlnaHQgPD0gMCkgcmV0dXJuCiAgICAgICAgcmVjdC5zZXQoYm91bmRzKQogICAgICAgIHBhdGgucmVzZXQoKQogICAgICAgIHBhdGguYWRkUm91bmRSZWN0KAogICAgICAgICAgICByZWN0LAogICAgICAgICAgICBmbG9hdEFycmF5T2YoCiAgICAgICAgICAgICAgICB0b3BSYWRpdXMsIHRvcFJhZGl1cywKICAgICAgICAgICAgICAgIHRvcFJhZGl1cywgdG9wUmFkaXVzLAogICAgICAgICAgICAgICAgYm90dG9tUmFkaXVzLCBib3R0b21SYWRpdXMsCiAgICAgICAgICAgICAgICBib3R0b21SYWRpdXMsIGJvdHRvbVJhZGl1cwogICAgICAgICAgICApLAogICAgICAgICAgICBQYXRoLkRpcmVjdGlvbi5DVwogICAgICAgICkKICAgICAgICB2YWwgZ3JvdXBXaWR0aCA9IGJvdW5kcy53aWR0aCgpLnRvRmxvYXQoKS5jb2VyY2VBdExlYXN0KDFmKQogICAgICAgIHZhbCBncm91cEhlaWdodEYgPSBncm91cEhlaWdodC50b0Zsb2F0KCkuY29lcmNlQXRMZWFzdCgxZikKICAgICAgICB2YWwgc2NhbGUgPSBpZiAobW9kZSA9PSBUaGVtZUNvbmZpZy5QQU5FTF9CR19GSVQpIHsKICAgICAgICAgICAgbWluT2YoZ3JvdXBXaWR0aCAvIGJpdG1hcC53aWR0aCwgZ3JvdXBIZWlnaHRGIC8gYml0bWFwLmhlaWdodCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBtYXhPZihncm91cFdpZHRoIC8gYml0bWFwLndpZHRoLCBncm91cEhlaWdodEYgLyBiaXRtYXAuaGVpZ2h0KQogICAgICAgIH0KICAgICAgICB2YWwgZHggPSBib3VuZHMubGVmdCArIChncm91cFdpZHRoIC0gYml0bWFwLndpZHRoICogc2NhbGUpIC8gMmYKICAgICAgICB2YWwgZHkgPSBib3VuZHMudG9wIC0gb2Zmc2V0WSArIChncm91cEhlaWdodEYgLSBiaXRtYXAuaGVpZ2h0ICogc2NhbGUpIC8gMmYKICAgICAgICBtYXRyaXgucmVzZXQoKQogICAgICAgIG1hdHJpeC5zZXRTY2FsZShzY2FsZSwgc2NhbGUpCiAgICAgICAgbWF0cml4LnBvc3RUcmFuc2xhdGUoZHgsIGR5KQogICAgICAgIHBhaW50LnNoYWRlciA9IGNsYW1wU2hhZGVyCiAgICAgICAgcGFpbnQuc2hhZGVyPy5zZXRMb2NhbE1hdHJpeChtYXRyaXgpCiAgICAgICAgdmFsIHNhdmVDb3VudCA9IGNhbnZhcy5zYXZlKCkKICAgICAgICBjYW52YXMuY2xpcFBhdGgocGF0aCkKICAgICAgICBjYW52YXMuZHJhd1JlY3QocmVjdCwgcGFpbnQpCiAgICAgICAgY2FudmFzLnJlc3RvcmVUb0NvdW50KHNhdmVDb3VudCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2V0QWxwaGEoYWxwaGE6IEludCkgewogICAgICAgIHBhaW50LmFscGhhID0gYWxwaGEKICAgICAgICBpbnZhbGlkYXRlU2VsZigpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldENvbG9yRmlsdGVyKGNvbG9yRmlsdGVyOiBDb2xvckZpbHRlcj8pIHsKICAgICAgICBwYWludC5jb2xvckZpbHRlciA9IGNvbG9yRmlsdGVyCiAgICAgICAgaW52YWxpZGF0ZVNlbGYoKQogICAgfQoKICAgIEBEZXByZWNhdGVkKCJEZXByZWNhdGVkIGluIEphdmEiKQogICAgb3ZlcnJpZGUgZnVuIGdldE9wYWNpdHkoKTogSW50ID0gUGl4ZWxGb3JtYXQuVFJBTlNMVUNFTlQKfQo=
+package io.legado.app.lib.prefs
+
+import android.graphics.Bitmap
+import android.graphics.BitmapShader
+import android.graphics.Canvas
+import android.graphics.ColorFilter
+import android.graphics.Matrix
+import android.graphics.Paint
+import android.graphics.Path
+import android.graphics.PixelFormat
+import android.graphics.RectF
+import android.graphics.Shader
+import android.graphics.drawable.Drawable
+import io.legado.app.help.config.ThemeConfig
+import io.legado.app.lib.theme.UiCorner
+
+class GroupPanelImageDrawable(
+    private val bitmap: Bitmap,
+    private val mode: String,
+    private val groupHeight: Int,
+    private val offsetY: Int,
+    private val topRadius: Float,
+    private val bottomRadius: Float
+) : Drawable() {
+
+    private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        alpha = (UiCorner.layoutAlpha() * 255).toInt().coerceIn(0, 255)
+    }
+    private val clampShader = BitmapShader(bitmap, Shader.TileMode.CLAMP, Shader.TileMode.CLAMP)
+    private val matrix = Matrix()
+    private val rect = RectF()
+    private val path = Path()
+
+    override fun draw(canvas: Canvas) {
+        val bounds = bounds
+        if (bounds.isEmpty || groupHeight <= 0) return
+        rect.set(bounds)
+        path.reset()
+        path.addRoundRect(
+            rect,
+            floatArrayOf(
+                topRadius, topRadius,
+                topRadius, topRadius,
+                bottomRadius, bottomRadius,
+                bottomRadius, bottomRadius
+            ),
+            Path.Direction.CW
+        )
+        val groupWidth = bounds.width().toFloat().coerceAtLeast(1f)
+        val groupHeightF = groupHeight.toFloat().coerceAtLeast(1f)
+        val scale = if (mode == ThemeConfig.PANEL_BG_FIT) {
+            minOf(groupWidth / bitmap.width, groupHeightF / bitmap.height)
+        } else {
+            maxOf(groupWidth / bitmap.width, groupHeightF / bitmap.height)
+        }
+        val dx = bounds.left + (groupWidth - bitmap.width * scale) / 2f
+        val dy = bounds.top - offsetY + (groupHeightF - bitmap.height * scale) / 2f
+        matrix.reset()
+        matrix.setScale(scale, scale)
+        matrix.postTranslate(dx, dy)
+        paint.shader = clampShader
+        paint.shader?.setLocalMatrix(matrix)
+        val saveCount = canvas.save()
+        canvas.clipPath(path)
+        canvas.drawRect(rect, paint)
+        canvas.restoreToCount(saveCount)
+    }
+
+    override fun setAlpha(alpha: Int) {
+        paint.alpha = alpha
+        invalidateSelf()
+    }
+
+    override fun setColorFilter(colorFilter: ColorFilter?) {
+        paint.colorFilter = colorFilter
+        invalidateSelf()
+    }
+
+    @Deprecated("Deprecated in Java")
+    override fun getOpacity(): Int = PixelFormat.TRANSLUCENT
+}

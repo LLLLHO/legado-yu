@@ -1,1 +1,172 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBjb20uamF5d2F5Lmpzb25wYXRoLkpzb25QYXRoCmltcG9ydCBjb20uamF5d2F5Lmpzb25wYXRoLlJlYWRDb250ZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnByaW50T25EZWJ1ZwoKCkBTdXBwcmVzcygiUmVnRXhwUmVkdW5kYW50RXNjYXBlIikKQEtlZXAKY2xhc3MgQW5hbHl6ZUJ5SlNvblBhdGgoanNvbjogQW55KSB7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CgogICAgICAgIGZ1biBwYXJzZShqc29uOiBBbnkpOiBSZWFkQ29udGV4dCB7CiAgICAgICAgICAgIHJldHVybiB3aGVuIChqc29uKSB7CiAgICAgICAgICAgICAgICBpcyBSZWFkQ29udGV4dCAtPiBqc29uCiAgICAgICAgICAgICAgICBpcyBTdHJpbmcgLT4gSnNvblBhdGgucGFyc2UoanNvbikgLy9Kc29uUGF0aC5wYXJzZTxTdHJpbmc+KGpzb24pCiAgICAgICAgICAgICAgICBlbHNlIC0+IEpzb25QYXRoLnBhcnNlKGpzb24pIC8vSnNvblBhdGgucGFyc2U8QW55Pihqc29uKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgdmFyIGN0eDogUmVhZENvbnRleHQgPSBwYXJzZShqc29uKQoKICAgIC8qKgogICAgICog5pS56L+b6Kej5p6Q5pa55rOVCiAgICAgKiDop6PlhrPpmIXor7vigJ0mJuKAnOOAgeKAnXx84oCc5LiOanNvblBhdGjmlK/mjIHnmoTigJ0mJuKAnOOAgeKAnXx84oCc5LmL6Ze055qE5Yay56qBCiAgICAgKiDop6PlhrN7JC5ydWxlfeW9ouW8j+inhOWImeWPr+iDveWMuemFjemUmeivr+eahOmXrumimO+8jOaXp+inhOWImeeUqOato+WImeino+aekOWGheWuueWQq+KAmH3igJnnmoRqc29u5paH5pys5pe277yM55So6KeE5YiZ5Lit55qE5a2X5q615Y675Yy56YWN6L+Z56eN5YaF5a655Lya5Yy56YWN6ZSZ6K+vLueOsOaUueeUqOW5s+ihoeW1jOWll+aWueazleino+WGs+i/meS4qumXrumimAogICAgICogKi8KICAgIGZ1biBnZXRTdHJpbmcocnVsZTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgaWYgKHJ1bGUuaXNFbXB0eSgpKSByZXR1cm4gbnVsbAogICAgICAgIHZhciByZXN1bHQ6IFN0cmluZwogICAgICAgIHZhbCBydWxlQW5hbHl6ZXMgPSBSdWxlQW5hbHl6ZXIocnVsZSwgdHJ1ZSkgLy/orr7nva7lubPooaHnu4TkuLrku6PnoIHlubPooaEKICAgICAgICB2YWwgcnVsZXMgPSBydWxlQW5hbHl6ZXMuc3BsaXRSdWxlKCImJiIsICJ8fCIpCgogICAgICAgIGlmIChydWxlcy5zaXplID09IDEpIHsKCiAgICAgICAgICAgIHJ1bGVBbmFseXplcy5yZVNldFBvcygpIC8v5bCGcG9z6YeN572u5Li6MO+8jOWkjeeUqOino+aekOWZqAoKICAgICAgICAgICAgcmVzdWx0ID0gcnVsZUFuYWx5emVzLmlubmVyUnVsZSgieyQuIikgeyBnZXRTdHJpbmcoaXQpIH0gLy/mm7/mjaLmiYDmnIl7JC5ydWxlLi4ufQoKICAgICAgICAgICAgaWYgKHJlc3VsdC5pc0VtcHR5KCkpIHsgLy9zdOS4uuepuu+8jOihqOaYjuaXoOaIkOWKn+abv+aNoueahOWGheW1jOinhOWImQogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICB2YWwgb2IgPSBjdHgucmVhZDxBbnk+KHJ1bGUpCiAgICAgICAgICAgICAgICAgICAgcmVzdWx0ID0gaWYgKG9iIGlzIExpc3Q8Kj4pIHsKICAgICAgICAgICAgICAgICAgICAgICAgb2Iuam9pblRvU3RyaW5nKCJcbiIpCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgb2IudG9TdHJpbmcoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gcmVzdWx0CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIHRleHRMaXN0ID0gYXJyYXlMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgICAgIGZvciAocmwgaW4gcnVsZXMpIHsKICAgICAgICAgICAgICAgIHZhbCB0ZW1wID0gZ2V0U3RyaW5nKHJsKQogICAgICAgICAgICAgICAgaWYgKCF0ZW1wLmlzTnVsbE9yRW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgIHRleHRMaXN0LmFkZCh0ZW1wKQogICAgICAgICAgICAgICAgICAgIGlmIChydWxlQW5hbHl6ZXMuZWxlbWVudHNUeXBlID09ICJ8fCIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHRleHRMaXN0LmpvaW5Ub1N0cmluZygiXG4iKQogICAgICAgIH0KICAgIH0KCiAgICBpbnRlcm5hbCBmdW4gZ2V0U3RyaW5nTGlzdChydWxlOiBTdHJpbmcpOiBMaXN0PFN0cmluZz4gewogICAgICAgIHZhbCByZXN1bHQgPSBBcnJheUxpc3Q8U3RyaW5nPigpCiAgICAgICAgaWYgKHJ1bGUuaXNFbXB0eSgpKSByZXR1cm4gcmVzdWx0CiAgICAgICAgdmFsIHJ1bGVBbmFseXplcyA9IFJ1bGVBbmFseXplcihydWxlLCB0cnVlKSAvL+iuvue9ruW5s+ihoee7hOS4uuS7o+eggeW5s+ihoQogICAgICAgIHZhbCBydWxlcyA9IHJ1bGVBbmFseXplcy5zcGxpdFJ1bGUoIiYmIiwgInx8IiwgIiUlIikKCiAgICAgICAgaWYgKHJ1bGVzLnNpemUgPT0gMSkgewogICAgICAgICAgICBydWxlQW5hbHl6ZXMucmVTZXRQb3MoKSAvL+WwhnBvc+mHjee9ruS4ujDvvIzlpI3nlKjop6PmnpDlmagKICAgICAgICAgICAgdmFsIHN0ID0gcnVsZUFuYWx5emVzLmlubmVyUnVsZSgieyQuIikgeyBnZXRTdHJpbmcoaXQpIH0gLy/mm7/mjaLmiYDmnIl7JC5ydWxlLi4ufQogICAgICAgICAgICBpZiAoc3QuaXNFbXB0eSgpKSB7IC8vc3TkuLrnqbrvvIzooajmmI7ml6DmiJDlip/mm7/mjaLnmoTlhoXltYzop4TliJkKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgdmFsIG9iaiA9IGN0eC5yZWFkPEFueT4ocnVsZSkKICAgICAgICAgICAgICAgICAgICBpZiAob2JqIGlzIExpc3Q8Kj4pIHsKICAgICAgICAgICAgICAgICAgICAgICAgZm9yIChvIGluIG9iaikgcmVzdWx0LmFkZChvLnRvU3RyaW5nKCkpCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgcmVzdWx0LmFkZChvYmoudG9TdHJpbmcoKSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICByZXN1bHQuYWRkKHN0KQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiByZXN1bHQKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwgcmVzdWx0cyA9IEFycmF5TGlzdDxMaXN0PFN0cmluZz4+KCkKICAgICAgICAgICAgZm9yIChybCBpbiBydWxlcykgewogICAgICAgICAgICAgICAgdmFsIHRlbXAgPSBnZXRTdHJpbmdMaXN0KHJsKQogICAgICAgICAgICAgICAgaWYgKHRlbXAuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgcmVzdWx0cy5hZGQodGVtcCkKICAgICAgICAgICAgICAgICAgICBpZiAodGVtcC5pc05vdEVtcHR5KCkgJiYgcnVsZUFuYWx5emVzLmVsZW1lbnRzVHlwZSA9PSAifHwiKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChyZXN1bHRzLnNpemUgPiAwKSB7CiAgICAgICAgICAgICAgICBpZiAoIiUlIiA9PSBydWxlQW5hbHl6ZXMuZWxlbWVudHNUeXBlKSB7CiAgICAgICAgICAgICAgICAgICAgZm9yIChpIGluIHJlc3VsdHNbMF0uaW5kaWNlcykgewogICAgICAgICAgICAgICAgICAgICAgICBmb3IgKHRlbXAgaW4gcmVzdWx0cykgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGkgPCB0ZW1wLnNpemUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXN1bHQuYWRkKHRlbXBbaV0pCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGZvciAodGVtcCBpbiByZXN1bHRzKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHJlc3VsdC5hZGRBbGwodGVtcCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgICAgIH0KICAgIH0KCiAgICBpbnRlcm5hbCBmdW4gZ2V0T2JqZWN0KHJ1bGU6IFN0cmluZyk6IEFueSB7CiAgICAgICAgcmV0dXJuIGN0eC5yZWFkKHJ1bGUpCiAgICB9CgogICAgaW50ZXJuYWwgZnVuIGdldExpc3QocnVsZTogU3RyaW5nKTogQXJyYXlMaXN0PEFueT4/IHsKICAgICAgICB2YWwgcmVzdWx0ID0gQXJyYXlMaXN0PEFueT4oKQogICAgICAgIGlmIChydWxlLmlzRW1wdHkoKSkgcmV0dXJuIHJlc3VsdAogICAgICAgIHZhbCBydWxlQW5hbHl6ZXMgPSBSdWxlQW5hbHl6ZXIocnVsZSwgdHJ1ZSkgLy/orr7nva7lubPooaHnu4TkuLrku6PnoIHlubPooaEKICAgICAgICB2YWwgcnVsZXMgPSBydWxlQW5hbHl6ZXMuc3BsaXRSdWxlKCImJiIsICJ8fCIsICIlJSIpCiAgICAgICAgaWYgKHJ1bGVzLnNpemUgPT0gMSkgewogICAgICAgICAgICBjdHgubGV0IHsKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGl0LnJlYWQ8QXJyYXlMaXN0PEFueT4+KHJ1bGVzWzBdKQogICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgZS5wcmludE9uRGVidWcoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIHJlc3VsdHMgPSBBcnJheUxpc3Q8QXJyYXlMaXN0PCo+PigpCiAgICAgICAgICAgIGZvciAocmwgaW4gcnVsZXMpIHsKICAgICAgICAgICAgICAgIHZhbCB0ZW1wID0gZ2V0TGlzdChybCkKICAgICAgICAgICAgICAgIGlmICghdGVtcC5pc051bGxPckVtcHR5KCkpIHsKICAgICAgICAgICAgICAgICAgICByZXN1bHRzLmFkZCh0ZW1wKQogICAgICAgICAgICAgICAgICAgIGlmICh0ZW1wLmlzTm90RW1wdHkoKSAmJiBydWxlQW5hbHl6ZXMuZWxlbWVudHNUeXBlID09ICJ8fCIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHJlc3VsdHMuc2l6ZSA+IDApIHsKICAgICAgICAgICAgICAgIGlmICgiJSUiID09IHJ1bGVBbmFseXplcy5lbGVtZW50c1R5cGUpIHsKICAgICAgICAgICAgICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCByZXN1bHRzWzBdLnNpemUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgZm9yICh0ZW1wIGluIHJlc3VsdHMpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpIDwgdGVtcC5zaXplKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdGVtcFtpXT8ubGV0IHsgcmVzdWx0LmFkZChpdCkgfQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBmb3IgKHRlbXAgaW4gcmVzdWx0cykgewogICAgICAgICAgICAgICAgICAgICAgICByZXN1bHQuYWRkQWxsKHRlbXApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQKICAgIH0KCn0K
+package io.legado.app.model.analyzeRule
+
+import androidx.annotation.Keep
+import com.jayway.jsonpath.JsonPath
+import com.jayway.jsonpath.ReadContext
+import io.legado.app.utils.printOnDebug
+
+
+@Suppress("RegExpRedundantEscape")
+@Keep
+class AnalyzeByJSonPath(json: Any) {
+
+    companion object {
+
+        fun parse(json: Any): ReadContext {
+            return when (json) {
+                is ReadContext -> json
+                is String -> JsonPath.parse(json) //JsonPath.parse<String>(json)
+                else -> JsonPath.parse(json) //JsonPath.parse<Any>(json)
+            }
+        }
+    }
+
+    private var ctx: ReadContext = parse(json)
+
+    /**
+     * 改进解析方法
+     * 解决阅读”&&“、”||“与jsonPath支持的”&&“、”||“之间的冲突
+     * 解决{$.rule}形式规则可能匹配错误的问题，旧规则用正则解析内容含‘}’的json文本时，用规则中的字段去匹配这种内容会匹配错误.现改用平衡嵌套方法解决这个问题
+     * */
+    fun getString(rule: String): String? {
+        if (rule.isEmpty()) return null
+        var result: String
+        val ruleAnalyzes = RuleAnalyzer(rule, true) //设置平衡组为代码平衡
+        val rules = ruleAnalyzes.splitRule("&&", "||")
+
+        if (rules.size == 1) {
+
+            ruleAnalyzes.reSetPos() //将pos重置为0，复用解析器
+
+            result = ruleAnalyzes.innerRule("{$.") { getString(it) } //替换所有{$.rule...}
+
+            if (result.isEmpty()) { //st为空，表明无成功替换的内嵌规则
+                try {
+                    val ob = ctx.read<Any>(rule)
+                    result = if (ob is List<*>) {
+                        ob.joinToString("\n")
+                    } else {
+                        ob.toString()
+                    }
+                } catch (e: Exception) {
+                    e.printOnDebug()
+                }
+            }
+            return result
+        } else {
+            val textList = arrayListOf<String>()
+            for (rl in rules) {
+                val temp = getString(rl)
+                if (!temp.isNullOrEmpty()) {
+                    textList.add(temp)
+                    if (ruleAnalyzes.elementsType == "||") {
+                        break
+                    }
+                }
+            }
+            return textList.joinToString("\n")
+        }
+    }
+
+    internal fun getStringList(rule: String): List<String> {
+        val result = ArrayList<String>()
+        if (rule.isEmpty()) return result
+        val ruleAnalyzes = RuleAnalyzer(rule, true) //设置平衡组为代码平衡
+        val rules = ruleAnalyzes.splitRule("&&", "||", "%%")
+
+        if (rules.size == 1) {
+            ruleAnalyzes.reSetPos() //将pos重置为0，复用解析器
+            val st = ruleAnalyzes.innerRule("{$.") { getString(it) } //替换所有{$.rule...}
+            if (st.isEmpty()) { //st为空，表明无成功替换的内嵌规则
+                try {
+                    val obj = ctx.read<Any>(rule)
+                    if (obj is List<*>) {
+                        for (o in obj) result.add(o.toString())
+                    } else {
+                        result.add(obj.toString())
+                    }
+                } catch (e: Exception) {
+                    e.printOnDebug()
+                }
+            } else {
+                result.add(st)
+            }
+            return result
+        } else {
+            val results = ArrayList<List<String>>()
+            for (rl in rules) {
+                val temp = getStringList(rl)
+                if (temp.isNotEmpty()) {
+                    results.add(temp)
+                    if (temp.isNotEmpty() && ruleAnalyzes.elementsType == "||") {
+                        break
+                    }
+                }
+            }
+            if (results.size > 0) {
+                if ("%%" == ruleAnalyzes.elementsType) {
+                    for (i in results[0].indices) {
+                        for (temp in results) {
+                            if (i < temp.size) {
+                                result.add(temp[i])
+                            }
+                        }
+                    }
+                } else {
+                    for (temp in results) {
+                        result.addAll(temp)
+                    }
+                }
+            }
+            return result
+        }
+    }
+
+    internal fun getObject(rule: String): Any {
+        return ctx.read(rule)
+    }
+
+    internal fun getList(rule: String): ArrayList<Any>? {
+        val result = ArrayList<Any>()
+        if (rule.isEmpty()) return result
+        val ruleAnalyzes = RuleAnalyzer(rule, true) //设置平衡组为代码平衡
+        val rules = ruleAnalyzes.splitRule("&&", "||", "%%")
+        if (rules.size == 1) {
+            ctx.let {
+                try {
+                    return it.read<ArrayList<Any>>(rules[0])
+                } catch (e: Exception) {
+                    e.printOnDebug()
+                }
+            }
+        } else {
+            val results = ArrayList<ArrayList<*>>()
+            for (rl in rules) {
+                val temp = getList(rl)
+                if (!temp.isNullOrEmpty()) {
+                    results.add(temp)
+                    if (temp.isNotEmpty() && ruleAnalyzes.elementsType == "||") {
+                        break
+                    }
+                }
+            }
+            if (results.size > 0) {
+                if ("%%" == ruleAnalyzes.elementsType) {
+                    for (i in 0 until results[0].size) {
+                        for (temp in results) {
+                            if (i < temp.size) {
+                                temp[i]?.let { result.add(it) }
+                            }
+                        }
+                    }
+                } else {
+                    for (temp in results) {
+                        result.addAll(temp)
+                    }
+                }
+            }
+        }
+        return result
+    }
+
+}

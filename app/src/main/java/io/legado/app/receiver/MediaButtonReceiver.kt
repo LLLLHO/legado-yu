@@ -1,1 +1,121 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnJlY2VpdmVyCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkJyb2FkY2FzdFJlY2VpdmVyCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC52aWV3LktleUV2ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkV2ZW50QnVzCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5MaWZlY3ljbGVIZWxwCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5BdWRpb1BsYXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUmVhZEFsb3VkCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlJlYWRCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLnNlcnZpY2UuQXVkaW9QbGF5U2VydmljZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5zZXJ2aWNlLkJhc2VSZWFkQWxvdWRTZXJ2aWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2suYXVkaW8uQXVkaW9QbGF5QWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLlJlYWRCb29rQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTG9nVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZkJvb2xlYW4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucG9zdEV2ZW50CgoKLyoqCiAqIENyZWF0ZWQgYnkgR0tGIG9uIDIwMTgvMS82LgogKiDnm5HlkKzogLPmnLrplK4KICovCmNsYXNzIE1lZGlhQnV0dG9uUmVjZWl2ZXIgOiBCcm9hZGNhc3RSZWNlaXZlcigpIHsKCiAgICBvdmVycmlkZSBmdW4gb25SZWNlaXZlKGNvbnRleHQ6IENvbnRleHQsIGludGVudDogSW50ZW50KSB7CiAgICAgICAgaWYgKGhhbmRsZUludGVudChjb250ZXh0LCBpbnRlbnQpICYmIGlzT3JkZXJlZEJyb2FkY2FzdCkgewogICAgICAgICAgICBhYm9ydEJyb2FkY2FzdCgpCiAgICAgICAgfQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewoKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBUQUcgPSAiTWVkaWFCdXR0b25SZWNlaXZlciIKCiAgICAgICAgZnVuIGhhbmRsZUludGVudChjb250ZXh0OiBDb250ZXh0LCBpbnRlbnQ6IEludGVudCk6IEJvb2xlYW4gewogICAgICAgICAgICB2YWwgaW50ZW50QWN0aW9uID0gaW50ZW50LmFjdGlvbgogICAgICAgICAgICBpZiAoSW50ZW50LkFDVElPTl9NRURJQV9CVVRUT04gPT0gaW50ZW50QWN0aW9uKSB7CiAgICAgICAgICAgICAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgICAgICAgICAgICAgIHZhbCBrZXlFdmVudCA9IGludGVudC5nZXRQYXJjZWxhYmxlRXh0cmE8S2V5RXZlbnQ+KEludGVudC5FWFRSQV9LRVlfRVZFTlQpCiAgICAgICAgICAgICAgICAgICAgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICB2YWwga2V5Y29kZTogSW50ID0ga2V5RXZlbnQua2V5Q29kZQogICAgICAgICAgICAgICAgdmFsIGFjdGlvbjogSW50ID0ga2V5RXZlbnQuYWN0aW9uCiAgICAgICAgICAgICAgICBpZiAoYWN0aW9uID09IEtleUV2ZW50LkFDVElPTl9ET1dOKSB7CiAgICAgICAgICAgICAgICAgICAgTG9nVXRpbHMuZChUQUcsICJSZWNlaXZlIG1lZGlhQnV0dG9uIGV2ZW50LCBrZXljb2RlOiRrZXljb2RlIikKICAgICAgICAgICAgICAgICAgICB3aGVuIChrZXljb2RlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEtleUV2ZW50LktFWUNPREVfTUVESUFfUFJFVklPVVMgLT4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGNvbnRleHQuZ2V0UHJlZkJvb2xlYW4oIm1lZGlhQnV0dG9uUGVyTmV4dCIsIGZhbHNlKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFJlYWRCb29rLm1vdmVUb1ByZXZDaGFwdGVyKHRydWUpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFJlYWRBbG91ZC5wcmV2UGFyYWdyYXBoKGNvbnRleHQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgICAgIEtleUV2ZW50LktFWUNPREVfTUVESUFfTkVYVCAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoY29udGV4dC5nZXRQcmVmQm9vbGVhbigibWVkaWFCdXR0b25QZXJOZXh0IiwgZmFsc2UpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUmVhZEJvb2subW92ZVRvTmV4dENoYXB0ZXIodHJ1ZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgUmVhZEFsb3VkLm5leHRQYXJhZ3JhcGgoY29udGV4dCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiByZWFkQWxvdWQoY29udGV4dCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CgogICAgICAgIGZ1biByZWFkQWxvdWQoY29udGV4dDogQ29udGV4dCwgaXNNZWRpYUtleTogQm9vbGVhbiA9IHRydWUpIHsKICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICBCYXNlUmVhZEFsb3VkU2VydmljZS5pc1J1biAtPiB7CiAgICAgICAgICAgICAgICAgICAgaWYgKEJhc2VSZWFkQWxvdWRTZXJ2aWNlLmlzUGxheSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFJlYWRBbG91ZC5wYXVzZShjb250ZXh0KQogICAgICAgICAgICAgICAgICAgICAgICBBdWRpb1BsYXkucGF1c2UoY29udGV4dCkKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICBSZWFkQWxvdWQucmVzdW1lKGNvbnRleHQpCiAgICAgICAgICAgICAgICAgICAgICAgIEF1ZGlvUGxheS5yZXN1bWUoY29udGV4dCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgQXVkaW9QbGF5U2VydmljZS5pc1J1biAtPiB7CiAgICAgICAgICAgICAgICAgICAgaWYgKEF1ZGlvUGxheVNlcnZpY2UucGF1c2UpIHsKICAgICAgICAgICAgICAgICAgICAgICAgQXVkaW9QbGF5LnJlc3VtZShjb250ZXh0KQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEF1ZGlvUGxheS5wYXVzZShjb250ZXh0KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBpc01lZGlhS2V5ICYmICFBcHBDb25maWcucmVhZEFsb3VkQnlNZWRpYUJ1dHRvbiAtPiB7CiAgICAgICAgICAgICAgICAgICAgLy8gYnJlYWsKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBMaWZlY3ljbGVIZWxwLmlzRXhpc3RBY3Rpdml0eShSZWFkQm9va0FjdGl2aXR5OjpjbGFzcy5qYXZhKSAtPgogICAgICAgICAgICAgICAgICAgIHBvc3RFdmVudChFdmVudEJ1cy5NRURJQV9CVVRUT04sIHRydWUpCgogICAgICAgICAgICAgICAgTGlmZWN5Y2xlSGVscC5pc0V4aXN0QWN0aXZpdHkoQXVkaW9QbGF5QWN0aXZpdHk6OmNsYXNzLmphdmEpIC0+CiAgICAgICAgICAgICAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLk1FRElBX0JVVFRPTiwgdHJ1ZSkKCiAgICAgICAgICAgICAgICBlbHNlIC0+IGlmIChBcHBDb25maWcubWVkaWFCdXR0b25PbkV4aXQgfHwgTGlmZWN5Y2xlSGVscC5hY3Rpdml0eVNpemUoKSA+IDAgfHwgIWlzTWVkaWFLZXkpIHsKICAgICAgICAgICAgICAgICAgICBSZWFkQWxvdWQudXBSZWFkQWxvdWRDbGFzcygpCiAgICAgICAgICAgICAgICAgICAgaWYgKFJlYWRCb29rLmJvb2sgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgICAgICBSZWFkQm9vay5yZWFkQWxvdWQoKQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGFwcERiLmJvb2tEYW8ubGFzdFJlYWRCb29rPy5sZXQgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgUmVhZEJvb2sucmVzZXREYXRhKGl0KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgUmVhZEJvb2suY2xlYXJUZXh0Q2hhcHRlcigpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBSZWFkQm9vay5sb2FkQ29udGVudChmYWxzZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFJlYWRCb29rLnJlYWRBbG91ZCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.receiver
+
+import android.content.BroadcastReceiver
+import android.content.Context
+import android.content.Intent
+import android.view.KeyEvent
+import io.legado.app.constant.EventBus
+import io.legado.app.data.appDb
+import io.legado.app.help.LifecycleHelp
+import io.legado.app.help.config.AppConfig
+import io.legado.app.model.AudioPlay
+import io.legado.app.model.ReadAloud
+import io.legado.app.model.ReadBook
+import io.legado.app.service.AudioPlayService
+import io.legado.app.service.BaseReadAloudService
+import io.legado.app.ui.book.audio.AudioPlayActivity
+import io.legado.app.ui.book.read.ReadBookActivity
+import io.legado.app.utils.LogUtils
+import io.legado.app.utils.getPrefBoolean
+import io.legado.app.utils.postEvent
+
+
+/**
+ * Created by GKF on 2018/1/6.
+ * 监听耳机键
+ */
+class MediaButtonReceiver : BroadcastReceiver() {
+
+    override fun onReceive(context: Context, intent: Intent) {
+        if (handleIntent(context, intent) && isOrderedBroadcast) {
+            abortBroadcast()
+        }
+    }
+
+    companion object {
+
+        private const val TAG = "MediaButtonReceiver"
+
+        fun handleIntent(context: Context, intent: Intent): Boolean {
+            val intentAction = intent.action
+            if (Intent.ACTION_MEDIA_BUTTON == intentAction) {
+                @Suppress("DEPRECATION")
+                val keyEvent = intent.getParcelableExtra<KeyEvent>(Intent.EXTRA_KEY_EVENT)
+                    ?: return false
+                val keycode: Int = keyEvent.keyCode
+                val action: Int = keyEvent.action
+                if (action == KeyEvent.ACTION_DOWN) {
+                    LogUtils.d(TAG, "Receive mediaButton event, keycode:$keycode")
+                    when (keycode) {
+                        KeyEvent.KEYCODE_MEDIA_PREVIOUS -> {
+                            if (context.getPrefBoolean("mediaButtonPerNext", false)) {
+                                ReadBook.moveToPrevChapter(true)
+                            } else {
+                                ReadAloud.prevParagraph(context)
+                            }
+                        }
+
+                        KeyEvent.KEYCODE_MEDIA_NEXT -> {
+                            if (context.getPrefBoolean("mediaButtonPerNext", false)) {
+                                ReadBook.moveToNextChapter(true)
+                            } else {
+                                ReadAloud.nextParagraph(context)
+                            }
+                        }
+
+                        else -> readAloud(context)
+                    }
+                }
+            }
+            return true
+        }
+
+        fun readAloud(context: Context, isMediaKey: Boolean = true) {
+            when {
+                BaseReadAloudService.isRun -> {
+                    if (BaseReadAloudService.isPlay()) {
+                        ReadAloud.pause(context)
+                        AudioPlay.pause(context)
+                    } else {
+                        ReadAloud.resume(context)
+                        AudioPlay.resume(context)
+                    }
+                }
+
+                AudioPlayService.isRun -> {
+                    if (AudioPlayService.pause) {
+                        AudioPlay.resume(context)
+                    } else {
+                        AudioPlay.pause(context)
+                    }
+                }
+
+                isMediaKey && !AppConfig.readAloudByMediaButton -> {
+                    // break
+                }
+
+                LifecycleHelp.isExistActivity(ReadBookActivity::class.java) ->
+                    postEvent(EventBus.MEDIA_BUTTON, true)
+
+                LifecycleHelp.isExistActivity(AudioPlayActivity::class.java) ->
+                    postEvent(EventBus.MEDIA_BUTTON, true)
+
+                else -> if (AppConfig.mediaButtonOnExit || LifecycleHelp.activitySize() > 0 || !isMediaKey) {
+                    ReadAloud.upReadAloudClass()
+                    if (ReadBook.book != null) {
+                        ReadBook.readAloud()
+                    } else {
+                        appDb.bookDao.lastReadBook?.let {
+                            ReadBook.resetData(it)
+                            ReadBook.clearTextChapter()
+                            ReadBook.loadContent(false) {
+                                ReadBook.readAloud()
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+}

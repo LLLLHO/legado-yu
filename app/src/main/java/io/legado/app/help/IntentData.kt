@@ -1,1 +1,32 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCm9iamVjdCBJbnRlbnREYXRhIHsKCiAgICBwcml2YXRlIHZhbCBiaWdEYXRhOiBNdXRhYmxlTWFwPFN0cmluZywgQW55PiA9IG11dGFibGVNYXBPZigpCgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIHB1dChrZXk6IFN0cmluZywgZGF0YTogQW55Pyk6IFN0cmluZyB7CiAgICAgICAgZGF0YT8ubGV0IHsKICAgICAgICAgICAgYmlnRGF0YVtrZXldID0gZGF0YQogICAgICAgIH0KICAgICAgICByZXR1cm4ga2V5CiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIHB1dChkYXRhOiBBbnk/KTogU3RyaW5nIHsKICAgICAgICB2YWwga2V5ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkudG9TdHJpbmcoKQogICAgICAgIGRhdGE/LmxldCB7CiAgICAgICAgICAgIGJpZ0RhdGFba2V5XSA9IGRhdGEKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGtleQogICAgfQoKICAgIEBTdXBwcmVzcygiVU5DSEVDS0VEX0NBU1QiKQogICAgQFN5bmNocm9uaXplZAogICAgZnVuIDxUPiBnZXQoa2V5OiBTdHJpbmc/KTogVD8gewogICAgICAgIGlmIChrZXkgPT0gbnVsbCkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgZGF0YSA9IGJpZ0RhdGFba2V5XQogICAgICAgIGJpZ0RhdGEucmVtb3ZlKGtleSkKICAgICAgICByZXR1cm4gZGF0YSBhcz8gVAogICAgfQp9
+package io.legado.app.help
+
+object IntentData {
+
+    private val bigData: MutableMap<String, Any> = mutableMapOf()
+
+    @Synchronized
+    fun put(key: String, data: Any?): String {
+        data?.let {
+            bigData[key] = data
+        }
+        return key
+    }
+
+    @Synchronized
+    fun put(data: Any?): String {
+        val key = System.currentTimeMillis().toString()
+        data?.let {
+            bigData[key] = data
+        }
+        return key
+    }
+
+    @Suppress("UNCHECKED_CAST")
+    @Synchronized
+    fun <T> get(key: String?): T? {
+        if (key == null) return null
+        val data = bigData[key]
+        bigData.remove(key)
+        return data as? T
+    }
+}

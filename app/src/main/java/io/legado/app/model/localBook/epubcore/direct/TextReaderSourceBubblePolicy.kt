@@ -1,1 +1,142 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuSW1hZ2VTb3VyY2VPcHRpb25zCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuUGFyc2VkSW1hZ2VTb3VyY2UKaW1wb3J0IG9raW8uQnl0ZVN0cmluZy5Db21wYW5pb24uZGVjb2RlQmFzZTY0CmltcG9ydCBvcmcuanNvdXAuSnNvdXAKaW1wb3J0IG9yZy5qc291cC5wYXJzZXIuUGFyc2VyCmltcG9ydCBqYXZhLm5ldC5VUkxEZWNvZGVyCmltcG9ydCBqYXZhLm5ldC5VUkxFbmNvZGVyCmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCgovKioKICogQXBwbGllcyBvbmx5IHRoZSBleHBsaWNpdGx5IGVuYWJsZWQgaW1hZ2UtZGlzcGxheSBwcmVmZXJlbmNlLiBUaGlzIHBvbGljeSBuZXZlcgogKiBldmFsdWF0ZXMgc291cmNlIHNjcmlwdHMsIGNoYW5nZXMgY2hhcHRlciB0ZXh0LCBvciBzdXBwbGllcyBhIGNsaWNrIGFjdGlvbi4KICogQSBudWxsIHJlc3VsdCBsZWF2ZXMgdGhlIHNvdXJjZSBpbWFnZSBvbiBpdHMgbm9ybWFsIGxvYWRpbmcgcGF0aC4KICovCmludGVybmFsIG9iamVjdCBUZXh0UmVhZGVyU291cmNlQnViYmxlUG9saWN5IHsKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9TT1VSQ0VfQ0hBUlMgPSAyICogMTAyNCAqIDEwMjQKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9MQUJFTF9DSEFSUyA9IDI0CiAgICBwcml2YXRlIHZhbCBkaXNwbGF5S2V5cyA9IGxpc3RPZigiZGlzcGxheVRleHQiLCAibnVtIiwgIlwkbnVtIiwgIlwke251bX0iLCAie3tudW19fSIsICJjb3VudCIsICJ0ZXh0IiwgImxhYmVsIikKICAgIHByaXZhdGUgdmFsIGNvbG9yS2V5cyA9IGxpc3RPZigiZGlzcGxheUNvbG9yIiwgImNvbG9yIiwgIlwkY29sb3IiLCAiXCR7Y29sb3J9IiwgInt7Y29sb3J9fSIpCiAgICBwcml2YXRlIHZhbCB0eXBlcyA9IHNldE9mKCJxZCIsICJmcXBsIiwgImZhbnFpZSIsICJjbXQiLCAiY29tbWVudCIsICJjb21tZW50cyIsICJyZXZpZXciLCAicGFyYWdyYXBoIiwgInBhcmFncmFwaGNvbW1lbnQiKQogICAgcHJpdmF0ZSB2YWwgZGlzcGxheVBhcmFtZXRlciA9IHBhcmFtZXRlclBhdHRlcm4oZGlzcGxheUtleXMsIDQ4KQogICAgcHJpdmF0ZSB2YWwgY29sb3JQYXJhbWV0ZXIgPSBwYXJhbWV0ZXJQYXR0ZXJuKGNvbG9yS2V5cywgMzIpCiAgICBwcml2YXRlIHZhbCBzdGF0dXNQYXJhbWV0ZXIgPSBwYXJhbWV0ZXJQYXR0ZXJuKGxpc3RPZigic3RhdHVzIiksIDMyKQogICAgcHJpdmF0ZSB2YWwgY3JlYXRlU3ZnQ291bnQgPSBSZWdleCgKICAgICAgICAiIiJjcmVhdGVTdmcyP1xzKlwoKD86W14sKV0qLCl7M31ccyooWzAtOV17MSw4fSkiIiIsCiAgICAgICAgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UKICAgICkKCiAgICBmdW4gcmVzb2x2ZSgKICAgICAgICBvcmlnaW5hbDogU3RyaW5nLAogICAgICAgIHJlc29sdmVkOiBTdHJpbmcsCiAgICAgICAgc3R5bGU6IFN0cmluZz8gPSBudWxsLAogICAgICAgIGNsaWNrOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBlbmFibGVkOiBCb29sZWFuCiAgICApOiBTdHJpbmc/IHsKICAgICAgICBpZiAoIWVuYWJsZWQgfHwgb3JpZ2luYWwubGVuZ3RoID4gTUFYX1NPVVJDRV9DSEFSUyB8fCByZXNvbHZlZC5sZW5ndGggPiBNQVhfU09VUkNFX0NIQVJTKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBzb3VyY2UgPSBJbWFnZVNvdXJjZU9wdGlvbnMucGFyc2Uob3JpZ2luYWwpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIHJlc3VsdCA9IEltYWdlU291cmNlT3B0aW9ucy5wYXJzZShyZXNvbHZlZCk/LnNvdXJjZS5vckVtcHR5KCkKICAgICAgICAvLyBFeHBsaWNpdCB2aXJ0dWFsIGltYWdlcyBhbHJlYWR5IGhhdmUgYSBkZWRpY2F0ZWQgcmVuZGVyZXIgYW5kIG1ldGFkYXRhLgogICAgICAgIGlmIChUZXh0UmVhZGVySW1hZ2VTb3VyY2UuaXNCdWJibGUoc291cmNlLnNvdXJjZSkgfHwgVGV4dFJlYWRlckltYWdlU291cmNlLmlzQnViYmxlKHJlc3VsdCkpIHJldHVybiBudWxsCiAgICAgICAgaWYgKCFpc0NhbmRpZGF0ZShzb3VyY2UsIHJlc3VsdCwgc3R5bGUsIGNsaWNrKSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgc291cmNlcyA9IGxpc3RPZihzb3VyY2Uuc291cmNlLCByZXN1bHQpLmZpbHRlcihTdHJpbmc6OmlzTm90QmxhbmspLmRpc3RpbmN0KCkKICAgICAgICB2YWwgZGlzcGxheVRleHQgPSBkaXNwbGF5S2V5cy5maXJzdE5vdE51bGxPZk9yTnVsbCB7IG5vcm1hbGl6ZU1hcmt1cChzb3VyY2Uub3B0aW9uKGl0KSkgfQogICAgICAgICAgICA/OiBsaXN0T2ZOb3ROdWxsKHNvdXJjZS5jbGljaywgc291cmNlLm9wdGlvbigicGNsaWNrIiksIHNvdXJjZS5vcHRpb24oImpzIiksIGNsaWNrKQogICAgICAgICAgICAgICAgLmZpcnN0Tm90TnVsbE9mT3JOdWxsIHsgc2NyaXB0IC0+CiAgICAgICAgICAgICAgICAgICAgY3JlYXRlU3ZnQ291bnQuZmluZChzY3JpcHQpPy5ncm91cFZhbHVlcz8uZ2V0T3JOdWxsKDEpPy5sZXQoOjpub3JtYWxpemVMaXRlcmFsKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICA/OiBzb3VyY2VzLmZpcnN0Tm90TnVsbE9mT3JOdWxsIHsgdmFsdWUgLT4KICAgICAgICAgICAgICAgIHBhcmFtZXRlcih2YWx1ZSwgZGlzcGxheVBhcmFtZXRlcikgPzogc3ZnVGV4dCh2YWx1ZSkKICAgICAgICAgICAgfQogICAgICAgICAgICA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBjb2xvciA9IGNvbG9yS2V5cy5maXJzdE5vdE51bGxPZk9yTnVsbCB7IG5vcm1hbGl6ZU1hcmt1cChzb3VyY2Uub3B0aW9uKGl0KSkgfQogICAgICAgICAgICA/OiBzb3VyY2VzLmZpcnN0Tm90TnVsbE9mT3JOdWxsIHsgcGFyYW1ldGVyKGl0LCBjb2xvclBhcmFtZXRlcikgfQogICAgICAgIHZhbCBzdGF0dXMgPSBub3JtYWxpemVNYXJrdXAoc291cmNlLm9wdGlvbigic3RhdHVzIikpCiAgICAgICAgICAgID86IHNvdXJjZXMuZmlyc3ROb3ROdWxsT2ZPck51bGwgeyBwYXJhbWV0ZXIoaXQsIHN0YXR1c1BhcmFtZXRlcikgfQogICAgICAgICAgICA/OiAibm9ybWFsIgogICAgICAgIHJldHVybiAiYnViYmxlOi8vcGFyYWdyYXBoP2Rpc3BsYXlUZXh0PSR7ZW5jb2RlZChkaXNwbGF5VGV4dCl9Jm51bT0ke2VuY29kZWQoZGlzcGxheVRleHQpfSZzdGF0dXM9JHtlbmNvZGVkKHN0YXR1cyl9IiArCiAgICAgICAgICAgIChjb2xvcj8ubGV0IHsgIiZkaXNwbGF5Q29sb3I9JHtlbmNvZGVkKGl0KX0iIH0gPzogIiIpCiAgICB9CgogICAgLy8gUmVjb2duaXplIHBhcmFncmFwaC1jb21tZW50IGltYWdlcyBiZWZvcmUgVGV4dFJlYWRlckRvY3VtZW50IHNwbGl0cyBibG9ja3MuCiAgICAvLyBQaXhlbCByZXBsYWNlbWVudCBpcyBvcHRpb25hbDsgdGhlaXIgaW5saW5lIHBvc2l0aW9uIGlzIG5vdC4gTm8gaW1hZ2UKICAgIC8vIGRlY29kaW5nIG9yIHNvdXJjZSBzY3JpcHQgZXhlY3V0aW9uIGlzIG5lZWRlZCB0byByZWFkIHRoaXMgbWV0YWRhdGEuCiAgICBmdW4gaXNJbXBsaWNpdElubGluZUNvbW1lbnQoc291cmNlOiBQYXJzZWRJbWFnZVNvdXJjZSwgc3R5bGU6IFN0cmluZz8sIGNsaWNrOiBTdHJpbmc/KTogQm9vbGVhbiA9CiAgICAgICAgKHNvdXJjZS5zdHlsZSA/OiBzdHlsZSkuaXNOdWxsT3JCbGFuaygpICYmIGhhc0NvbW1lbnRTZW1hbnRpY3Moc291cmNlLCBjbGljaykKCiAgICBwcml2YXRlIGZ1biBoYXNDb21tZW50U2VtYW50aWNzKHNvdXJjZTogUGFyc2VkSW1hZ2VTb3VyY2UsIGNsaWNrOiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGtub3duVHlwZSA9IHNvdXJjZS5vcHRpb24oInR5cGUiKT8ubG93ZXJjYXNlKExvY2FsZS5ST09UKSBpbiB0eXBlcwogICAgICAgIHZhbCBhY3Rpb25zID0gbGlzdE9mTm90TnVsbChzb3VyY2UuY2xpY2ssIHNvdXJjZS5vcHRpb24oInBjbGljayIpLCBjbGljaykKICAgICAgICAgICAgLmpvaW5Ub1N0cmluZygiXG4iKS5sb3dlcmNhc2UoTG9jYWxlLlJPT1QpCiAgICAgICAgcmV0dXJuIGtub3duVHlwZSB8fCBhY3Rpb25zLmNvbnRhaW5zKCJzaG93Y210KCIpIHx8CiAgICAgICAgICAgIGFjdGlvbnMuY29udGFpbnMoInNob3djb21tZW50KCIpIHx8IGFjdGlvbnMuY29udGFpbnMoInBhcmFncmFwaCIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNDYW5kaWRhdGUoCiAgICAgICAgc291cmNlOiBQYXJzZWRJbWFnZVNvdXJjZSwKICAgICAgICByZXNvbHZlZDogU3RyaW5nLAogICAgICAgIHN0eWxlOiBTdHJpbmc/LAogICAgICAgIGNsaWNrOiBTdHJpbmc/CiAgICApOiBCb29sZWFuIHsKICAgICAgICB2YWwgZWZmZWN0aXZlU3R5bGUgPSAoc291cmNlLnN0eWxlID86IHN0eWxlKS5vckVtcHR5KCkudHJpbSgpCiAgICAgICAgdmFsIGlubGluZSA9IGVmZmVjdGl2ZVN0eWxlLmVxdWFscygiVEVYVCIsIHRydWUpCiAgICAgICAgLy8gQSBzb3VyY2UncyBleHBsaWNpdCBzdGFuZGFsb25lIGxheW91dCBhbHdheXMgd2lucyBvdmVyIGhldXJpc3RpY3MuCiAgICAgICAgaWYgKGVmZmVjdGl2ZVN0eWxlLmlzTm90RW1wdHkoKSAmJiAhaW5saW5lKSByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgaW5saW5lU3ZnID0gaW5saW5lICYmIChpc0RhdGFTdmcoc291cmNlLnNvdXJjZSkgfHwgaXNEYXRhU3ZnKHJlc29sdmVkKSkKICAgICAgICByZXR1cm4gaGFzQ29tbWVudFNlbWFudGljcyhzb3VyY2UsIGNsaWNrKSB8fCBpbmxpbmVTdmcKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzdmdUZXh0KHNvdXJjZTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIHN2ZyA9IGRlY29kZVN2Zyhzb3VyY2UpID86IHJldHVybiBudWxsCiAgICAgICAgLy8gWE1MIHBhcnNpbmcgaXMgaW5lcnQgYW5kIGF2b2lkcyByZXBlYXRlZGx5IHNjYW5uaW5nIG1hbGZvcm1lZCA8dGV4dD4KICAgICAgICAvLyB0YWdzIHdpdGggYW4gdW5ib3VuZGVkIHJlZ3VsYXIgZXhwcmVzc2lvbi4KICAgICAgICB2YWwgZG9jdW1lbnQgPSBydW5DYXRjaGluZyB7IEpzb3VwLnBhcnNlKHN2ZywgIiIsIFBhcnNlci54bWxQYXJzZXIoKSkgfS5nZXRPck51bGwoKSA/OiByZXR1cm4gbnVsbAogICAgICAgIGlmIChkb2N1bWVudC5hbGxFbGVtZW50cy5ub25lIHsgaXQubm9ybWFsTmFtZSgpLnN1YnN0cmluZ0FmdGVyKCc6JykgPT0gInN2ZyIgfSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgdGV4dHMgPSBkb2N1bWVudC5hbGxFbGVtZW50cy5hc1NlcXVlbmNlKCkKICAgICAgICAgICAgLmZpbHRlciB7IGl0Lm5vcm1hbE5hbWUoKS5zdWJzdHJpbmdBZnRlcignOicpID09ICJ0ZXh0IiB9CiAgICAgICAgICAgIC5tYXBOb3ROdWxsIHsgbm9ybWFsaXplTGl0ZXJhbChpdC50ZXh0KCkpIH0KICAgICAgICAgICAgLnRvTGlzdCgpCiAgICAgICAgcmV0dXJuIHRleHRzLmZpcnN0T3JOdWxsIHsgdmFsdWUgLT4gdmFsdWUuYW55KENoYXI6OmlzRGlnaXQpIH0gPzogdGV4dHMuZmlyc3RPck51bGwoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlY29kZVN2Zyhzb3VyY2U6IFN0cmluZyk6IFN0cmluZz8gewogICAgICAgIGlmICghaXNEYXRhU3ZnKHNvdXJjZSkpIHJldHVybiBudWxsCiAgICAgICAgdmFsIGNvbW1hID0gc291cmNlLmluZGV4T2YoJywnKQogICAgICAgIGlmIChjb21tYSA8IDApIHJldHVybiBudWxsCiAgICAgICAgdmFsIG1ldGFkYXRhID0gc291cmNlLnN1YnN0cmluZygwLCBjb21tYSkKICAgICAgICB2YWwgcGF5bG9hZCA9IGRlY29kZVBlcmNlbnQoc291cmNlLnN1YnN0cmluZyhjb21tYSArIDEpKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBzdmcgPSBpZiAobWV0YWRhdGEuY29udGFpbnMoIjtiYXNlNjQiLCB0cnVlKSkgewogICAgICAgICAgICBwYXlsb2FkLmRlY29kZUJhc2U2NCgpPy50b0J5dGVBcnJheSgpPy50b1N0cmluZyhDaGFyc2V0cy5VVEZfOCkKICAgICAgICB9IGVsc2UgcGF5bG9hZAogICAgICAgIHJldHVybiBzdmc/LnRha2VJZiB7IGl0Lmxlbmd0aCA8PSBNQVhfU09VUkNFX0NIQVJTIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBpc0RhdGFTdmcoc291cmNlOiBTdHJpbmcpID0gc291cmNlLnN0YXJ0c1dpdGgoImRhdGE6aW1hZ2Uvc3ZnK3htbCIsIHRydWUpCgogICAgcHJpdmF0ZSBmdW4gcGFyYW1ldGVyKHNvdXJjZTogU3RyaW5nLCBwYXR0ZXJuOiBSZWdleCk6IFN0cmluZz8gPQogICAgICAgIHBhdHRlcm4uZmluZChzb3VyY2UpPy5ncm91cFZhbHVlcz8uZ2V0T3JOdWxsKDEpPy5sZXQoOjpkZWNvZGVQZXJjZW50KT8ubGV0KDo6bm9ybWFsaXplTWFya3VwKQoKICAgIHByaXZhdGUgZnVuIHBhcmFtZXRlclBhdHRlcm4obmFtZXM6IExpc3Q8U3RyaW5nPiwgbWF4aW11bTogSW50KTogUmVnZXggewogICAgICAgIHZhbCBrZXlzID0gbmFtZXMuam9pblRvU3RyaW5nKCJ8IiwgdHJhbnNmb3JtID0gUmVnZXg6OmVzY2FwZSkKICAgICAgICByZXR1cm4gUmVnZXgoIiIiKD86XnxbPyYsXSkoPzoka2V5cyk9KFteJixcc117MSwkbWF4aW11bX0pIiIiLCBSZWdleE9wdGlvbi5JR05PUkVfQ0FTRSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBub3JtYWxpemVNYXJrdXAodmFsdWU6IFN0cmluZz8pOiBTdHJpbmc/ID0gdmFsdWU/LmxldCB7CiAgICAgICAgbm9ybWFsaXplTGl0ZXJhbChKc291cC5wYXJzZUJvZHlGcmFnbWVudChpdCkudGV4dCgpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIG5vcm1hbGl6ZUxpdGVyYWwodmFsdWU6IFN0cmluZz8pOiBTdHJpbmc/ID0gdmFsdWU/LnRyaW0oKQogICAgICAgID8udGFrZUlmKFN0cmluZzo6aXNOb3RFbXB0eSk/LmxldCB7CiAgICAgICAgICAgIHZhbCBsZW5ndGggPSBpdC5jb2RlUG9pbnRDb3VudCgwLCBpdC5sZW5ndGgpLmNvZXJjZUF0TW9zdChNQVhfTEFCRUxfQ0hBUlMpCiAgICAgICAgICAgIGl0LnN1YnN0cmluZygwLCBpdC5vZmZzZXRCeUNvZGVQb2ludHMoMCwgbGVuZ3RoKSkKICAgICAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVjb2RlUGVyY2VudCh2YWx1ZTogU3RyaW5nKTogU3RyaW5nPyA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICAvLyBBbmRyb2lkIFVyaS5kZWNvZGUsIHVzZWQgYnkgdGhlIG5hdGl2ZSByZWFkZXIsIHByZXNlcnZlcyBsaXRlcmFsICcrJy4KICAgICAgICBVUkxEZWNvZGVyLmRlY29kZSh2YWx1ZS5yZXBsYWNlKCIrIiwgIiUyQiIpLCAiVVRGLTgiKQogICAgfS5nZXRPck51bGwoKQoKICAgIHByaXZhdGUgZnVuIGVuY29kZWQodmFsdWU6IFN0cmluZykgPSBVUkxFbmNvZGVyLmVuY29kZSh2YWx1ZSwgIlVURi04IikucmVwbGFjZSgiKyIsICIlMjAiKQp9Cg==
+package io.legado.app.model.localBook.epubcore.direct
+
+import io.legado.app.help.ImageSourceOptions
+import io.legado.app.help.ParsedImageSource
+import okio.ByteString.Companion.decodeBase64
+import org.jsoup.Jsoup
+import org.jsoup.parser.Parser
+import java.net.URLDecoder
+import java.net.URLEncoder
+import java.util.Locale
+
+/**
+ * Applies only the explicitly enabled image-display preference. This policy never
+ * evaluates source scripts, changes chapter text, or supplies a click action.
+ * A null result leaves the source image on its normal loading path.
+ */
+internal object TextReaderSourceBubblePolicy {
+    private const val MAX_SOURCE_CHARS = 2 * 1024 * 1024
+    private const val MAX_LABEL_CHARS = 24
+    private val displayKeys = listOf("displayText", "num", "\$num", "\${num}", "{{num}}", "count", "text", "label")
+    private val colorKeys = listOf("displayColor", "color", "\$color", "\${color}", "{{color}}")
+    private val types = setOf("qd", "fqpl", "fanqie", "cmt", "comment", "comments", "review", "paragraph", "paragraphcomment")
+    private val displayParameter = parameterPattern(displayKeys, 48)
+    private val colorParameter = parameterPattern(colorKeys, 32)
+    private val statusParameter = parameterPattern(listOf("status"), 32)
+    private val createSvgCount = Regex(
+        """createSvg2?\s*\((?:[^,)]*,){3}\s*([0-9]{1,8})""",
+        RegexOption.IGNORE_CASE
+    )
+
+    fun resolve(
+        original: String,
+        resolved: String,
+        style: String? = null,
+        click: String? = null,
+        enabled: Boolean
+    ): String? {
+        if (!enabled || original.length > MAX_SOURCE_CHARS || resolved.length > MAX_SOURCE_CHARS) return null
+        val source = ImageSourceOptions.parse(original) ?: return null
+        val result = ImageSourceOptions.parse(resolved)?.source.orEmpty()
+        // Explicit virtual images already have a dedicated renderer and metadata.
+        if (TextReaderImageSource.isBubble(source.source) || TextReaderImageSource.isBubble(result)) return null
+        if (!isCandidate(source, result, style, click)) return null
+        val sources = listOf(source.source, result).filter(String::isNotBlank).distinct()
+        val displayText = displayKeys.firstNotNullOfOrNull { normalizeMarkup(source.option(it)) }
+            ?: listOfNotNull(source.click, source.option("pclick"), source.option("js"), click)
+                .firstNotNullOfOrNull { script ->
+                    createSvgCount.find(script)?.groupValues?.getOrNull(1)?.let(::normalizeLiteral)
+                }
+            ?: sources.firstNotNullOfOrNull { value ->
+                parameter(value, displayParameter) ?: svgText(value)
+            }
+            ?: return null
+        val color = colorKeys.firstNotNullOfOrNull { normalizeMarkup(source.option(it)) }
+            ?: sources.firstNotNullOfOrNull { parameter(it, colorParameter) }
+        val status = normalizeMarkup(source.option("status"))
+            ?: sources.firstNotNullOfOrNull { parameter(it, statusParameter) }
+            ?: "normal"
+        return "bubble://paragraph?displayText=${encoded(displayText)}&num=${encoded(displayText)}&status=${encoded(status)}" +
+            (color?.let { "&displayColor=${encoded(it)}" } ?: "")
+    }
+
+    // Recognize paragraph-comment images before TextReaderDocument splits blocks.
+    // Pixel replacement is optional; their inline position is not. No image
+    // decoding or source script execution is needed to read this metadata.
+    fun isImplicitInlineComment(source: ParsedImageSource, style: String?, click: String?): Boolean =
+        (source.style ?: style).isNullOrBlank() && hasCommentSemantics(source, click)
+
+    private fun hasCommentSemantics(source: ParsedImageSource, click: String?): Boolean {
+        val knownType = source.option("type")?.lowercase(Locale.ROOT) in types
+        val actions = listOfNotNull(source.click, source.option("pclick"), click)
+            .joinToString("\n").lowercase(Locale.ROOT)
+        return knownType || actions.contains("showcmt(") ||
+            actions.contains("showcomment(") || actions.contains("paragraph")
+    }
+
+    private fun isCandidate(
+        source: ParsedImageSource,
+        resolved: String,
+        style: String?,
+        click: String?
+    ): Boolean {
+        val effectiveStyle = (source.style ?: style).orEmpty().trim()
+        val inline = effectiveStyle.equals("TEXT", true)
+        // A source's explicit standalone layout always wins over heuristics.
+        if (effectiveStyle.isNotEmpty() && !inline) return false
+        val inlineSvg = inline && (isDataSvg(source.source) || isDataSvg(resolved))
+        return hasCommentSemantics(source, click) || inlineSvg
+    }
+
+    private fun svgText(source: String): String? {
+        val svg = decodeSvg(source) ?: return null
+        // XML parsing is inert and avoids repeatedly scanning malformed <text>
+        // tags with an unbounded regular expression.
+        val document = runCatching { Jsoup.parse(svg, "", Parser.xmlParser()) }.getOrNull() ?: return null
+        if (document.allElements.none { it.normalName().substringAfter(':') == "svg" }) return null
+        val texts = document.allElements.asSequence()
+            .filter { it.normalName().substringAfter(':') == "text" }
+            .mapNotNull { normalizeLiteral(it.text()) }
+            .toList()
+        return texts.firstOrNull { value -> value.any(Char::isDigit) } ?: texts.firstOrNull()
+    }
+
+    private fun decodeSvg(source: String): String? {
+        if (!isDataSvg(source)) return null
+        val comma = source.indexOf(',')
+        if (comma < 0) return null
+        val metadata = source.substring(0, comma)
+        val payload = decodePercent(source.substring(comma + 1)) ?: return null
+        val svg = if (metadata.contains(";base64", true)) {
+            payload.decodeBase64()?.toByteArray()?.toString(Charsets.UTF_8)
+        } else payload
+        return svg?.takeIf { it.length <= MAX_SOURCE_CHARS }
+    }
+
+    private fun isDataSvg(source: String) = source.startsWith("data:image/svg+xml", true)
+
+    private fun parameter(source: String, pattern: Regex): String? =
+        pattern.find(source)?.groupValues?.getOrNull(1)?.let(::decodePercent)?.let(::normalizeMarkup)
+
+    private fun parameterPattern(names: List<String>, maximum: Int): Regex {
+        val keys = names.joinToString("|", transform = Regex::escape)
+        return Regex("""(?:^|[?&,])(?:$keys)=([^&,\s]{1,$maximum})""", RegexOption.IGNORE_CASE)
+    }
+
+    private fun normalizeMarkup(value: String?): String? = value?.let {
+        normalizeLiteral(Jsoup.parseBodyFragment(it).text())
+    }
+
+    private fun normalizeLiteral(value: String?): String? = value?.trim()
+        ?.takeIf(String::isNotEmpty)?.let {
+            val length = it.codePointCount(0, it.length).coerceAtMost(MAX_LABEL_CHARS)
+            it.substring(0, it.offsetByCodePoints(0, length))
+        }
+
+    private fun decodePercent(value: String): String? = runCatching {
+        // Android Uri.decode, used by the native reader, preserves literal '+'.
+        URLDecoder.decode(value.replace("+", "%2B"), "UTF-8")
+    }.getOrNull()
+
+    private fun encoded(value: String) = URLEncoder.encode(value, "UTF-8").replace("+", "%20")
+}

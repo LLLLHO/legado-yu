@@ -1,1 +1,133 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlOwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuVVVJRDsKCmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC5TdHJpbmdVdGlsOwoKLyoqCiAqIEEgQm9vaydzIGlkZW50aWZpZXIuCiAqIDxwPgogKiBEZWZhdWx0cyB0byBhIHJhbmRvbSBVVUlEIGFuZCBzY2hlbWUgIlVVSUQiCiAqCiAqIEBhdXRob3IgcGF1bAogKi8KcHVibGljIGNsYXNzIElkZW50aWZpZXIgaW1wbGVtZW50cyBTZXJpYWxpemFibGUgewoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGxvbmcgc2VyaWFsVmVyc2lvblVJRCA9IDk1NTk0OTk1MTQxNjM5MTgxMEw7CgogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCiAgICBwdWJsaWMgaW50ZXJmYWNlIFNjaGVtZSB7CgogICAgICAgIFN0cmluZyBVVUlEID0gIlVVSUQiOwogICAgICAgIFN0cmluZyBJU0JOID0gIklTQk4iOwogICAgICAgIFN0cmluZyBVUkwgPSAiVVJMIjsKICAgICAgICBTdHJpbmcgVVJJID0gIlVSSSI7CiAgICB9CgogICAgcHJpdmF0ZSBib29sZWFuIGJvb2tJZCA9IGZhbHNlOwogICAgcHJpdmF0ZSBTdHJpbmcgc2NoZW1lOwogICAgcHJpdmF0ZSBTdHJpbmcgdmFsdWU7CgogICAgLyoqCiAgICAgKiBDcmVhdGVzIGFuIElkZW50aWZpZXIgd2l0aCBhcyB2YWx1ZSBhIHJhbmRvbSBVVUlEIGFuZCBzY2hlbWUgIlVVSUQiCiAgICAgKi8KICAgIHB1YmxpYyBJZGVudGlmaWVyKCkgewogICAgICAgIHRoaXMoU2NoZW1lLlVVSUQsIFVVSUQucmFuZG9tVVVJRCgpLnRvU3RyaW5nKCkpOwogICAgfQoKCiAgICBwdWJsaWMgSWRlbnRpZmllcihTdHJpbmcgc2NoZW1lLCBTdHJpbmcgdmFsdWUpIHsKICAgICAgICB0aGlzLnNjaGVtZSA9IHNjaGVtZTsKICAgICAgICB0aGlzLnZhbHVlID0gdmFsdWU7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgZmlyc3QgaWRlbnRpZmllciBmb3Igd2hpY2ggdGhlIGJvb2tJZCBpcyB0cnVlIGlzIG1hZGUgdGhlCiAgICAgKiBib29rSWQgaWRlbnRpZmllci4KICAgICAqIDxwPgogICAgICogSWYgbm8gaWRlbnRpZmllciBoYXMgYm9va0lkID09IHRydWUgdGhlbiB0aGUgZmlyc3QgYm9va0lkIGlkZW50aWZpZXIKICAgICAqIGlzIHdyaXR0ZW4gYXMgdGhlIHByaW1hcnkuCiAgICAgKgogICAgICogQHBhcmFtIGlkZW50aWZpZXJzIGkKICAgICAqIEByZXR1cm4gVGhlIGZpcnN0IGlkZW50aWZpZXIgZm9yIHdoaWNoIHRoZSBib29rSWQgaXMgdHJ1ZSBpcyBtYWRlCiAgICAgKiB0aGUgYm9va0lkIGlkZW50aWZpZXIuCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgSWRlbnRpZmllciBnZXRCb29rSWRJZGVudGlmaWVyKExpc3Q8SWRlbnRpZmllcj4gaWRlbnRpZmllcnMpIHsKICAgICAgICBpZiAoaWRlbnRpZmllcnMgPT0gbnVsbCB8fCBpZGVudGlmaWVycy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQoKICAgICAgICBJZGVudGlmaWVyIHJlc3VsdCA9IG51bGw7CiAgICAgICAgZm9yIChJZGVudGlmaWVyIGlkZW50aWZpZXIgOiBpZGVudGlmaWVycykgewogICAgICAgICAgICBpZiAoaWRlbnRpZmllci5pc0Jvb2tJZCgpKSB7CiAgICAgICAgICAgICAgICByZXN1bHQgPSBpZGVudGlmaWVyOwogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGlmIChyZXN1bHQgPT0gbnVsbCkgewogICAgICAgICAgICByZXN1bHQgPSBpZGVudGlmaWVycy5nZXQoMCk7CiAgICAgICAgfQoKICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgfQoKICAgIHB1YmxpYyBTdHJpbmcgZ2V0U2NoZW1lKCkgewogICAgICAgIHJldHVybiBzY2hlbWU7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0U2NoZW1lKFN0cmluZyBzY2hlbWUpIHsKICAgICAgICB0aGlzLnNjaGVtZSA9IHNjaGVtZTsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldFZhbHVlKCkgewogICAgICAgIHJldHVybiB2YWx1ZTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRWYWx1ZShTdHJpbmcgdmFsdWUpIHsKICAgICAgICB0aGlzLnZhbHVlID0gdmFsdWU7CiAgICB9CgoKICAgIHB1YmxpYyB2b2lkIHNldEJvb2tJZChib29sZWFuIGJvb2tJZCkgewogICAgICAgIHRoaXMuYm9va0lkID0gYm9va0lkOwogICAgfQoKCiAgICAvKioKICAgICAqIFRoaXMgYm9va0lkIHByb3BlcnR5IGFsbG93cyB0aGUgYm9vayBjcmVhdG9yIHRvIGFkZCBtdWx0aXBsZSBpZHMgYW5kCiAgICAgKiB0ZWxsIHRoZSBlcHVid3JpdGVyIHdoaWNoIG9uZSB0byB3cml0ZSBvdXQgYXMgdGhlIGJvb2tJZC4KICAgICAqIDxwPgogICAgICogVGhlIER1YmxpbiBDb3JlIG1ldGFkYXRhIHNwZWMgYWxsb3dzIG11bHRpcGxlIGlkZW50aWZpZXJzIGZvciBhIEJvb2suCiAgICAgKiBUaGUgZXB1YiBzcGVjIHJlcXVpcmVzIGV4YWN0bHkgb25lIGlkZW50aWZpZXIgdG8gYmUgbWFya2VkIGFzIHRoZSBib29rIGlkLgogICAgICoKICAgICAqIEByZXR1cm4gd2hldGhlciB0aGlzIGlzIHRoZSB1bmlxdWUgYm9vayBpZC4KICAgICAqLwogICAgcHVibGljIGJvb2xlYW4gaXNCb29rSWQoKSB7CiAgICAgICAgcmV0dXJuIGJvb2tJZDsKICAgIH0KCiAgICBwdWJsaWMgaW50IGhhc2hDb2RlKCkgewogICAgICAgIHJldHVybiBTdHJpbmdVdGlsLmRlZmF1bHRJZk51bGwoc2NoZW1lKS5oYXNoQ29kZSgpIF4gU3RyaW5nVXRpbAogICAgICAgICAgICAgICAgLmRlZmF1bHRJZk51bGwodmFsdWUpLmhhc2hDb2RlKCk7CiAgICB9CgogICAgcHVibGljIGJvb2xlYW4gZXF1YWxzKE9iamVjdCBvdGhlcklkZW50aWZpZXIpIHsKICAgICAgICBpZiAoIShvdGhlcklkZW50aWZpZXIgaW5zdGFuY2VvZiBJZGVudGlmaWVyKSkgewogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQogICAgICAgIHJldHVybiBTdHJpbmdVdGlsLmVxdWFscyhzY2hlbWUsICgoSWRlbnRpZmllcikgb3RoZXJJZGVudGlmaWVyKS5zY2hlbWUpCiAgICAgICAgICAgICAgICAmJiBTdHJpbmdVdGlsLmVxdWFscyh2YWx1ZSwgKChJZGVudGlmaWVyKSBvdGhlcklkZW50aWZpZXIpLnZhbHVlKTsKICAgIH0KCiAgICBAU3VwcHJlc3NXYXJuaW5ncygiTnVsbGFibGVQcm9ibGVtcyIpCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBTdHJpbmcgdG9TdHJpbmcoKSB7CiAgICAgICAgaWYgKFN0cmluZ1V0aWwuaXNCbGFuayhzY2hlbWUpKSB7CiAgICAgICAgICAgIHJldHVybiAiIiArIHZhbHVlOwogICAgICAgIH0KICAgICAgICByZXR1cm4gIiIgKyBzY2hlbWUgKyAiOiIgKyB2YWx1ZTsKICAgIH0KfQo=
+package me.ag2s.epublib.domain;
+
+import java.io.Serializable;
+import java.util.List;
+import java.util.UUID;
+
+import me.ag2s.epublib.util.StringUtil;
+
+/**
+ * A Book's identifier.
+ * <p>
+ * Defaults to a random UUID and scheme "UUID"
+ *
+ * @author paul
+ */
+public class Identifier implements Serializable {
+
+    private static final long serialVersionUID = 955949951416391810L;
+
+    @SuppressWarnings("unused")
+    public interface Scheme {
+
+        String UUID = "UUID";
+        String ISBN = "ISBN";
+        String URL = "URL";
+        String URI = "URI";
+    }
+
+    private boolean bookId = false;
+    private String scheme;
+    private String value;
+
+    /**
+     * Creates an Identifier with as value a random UUID and scheme "UUID"
+     */
+    public Identifier() {
+        this(Scheme.UUID, UUID.randomUUID().toString());
+    }
+
+
+    public Identifier(String scheme, String value) {
+        this.scheme = scheme;
+        this.value = value;
+    }
+
+    /**
+     * The first identifier for which the bookId is true is made the
+     * bookId identifier.
+     * <p>
+     * If no identifier has bookId == true then the first bookId identifier
+     * is written as the primary.
+     *
+     * @param identifiers i
+     * @return The first identifier for which the bookId is true is made
+     * the bookId identifier.
+     */
+    public static Identifier getBookIdIdentifier(List<Identifier> identifiers) {
+        if (identifiers == null || identifiers.isEmpty()) {
+            return null;
+        }
+
+        Identifier result = null;
+        for (Identifier identifier : identifiers) {
+            if (identifier.isBookId()) {
+                result = identifier;
+                break;
+            }
+        }
+
+        if (result == null) {
+            result = identifiers.get(0);
+        }
+
+        return result;
+    }
+
+    public String getScheme() {
+        return scheme;
+    }
+
+    public void setScheme(String scheme) {
+        this.scheme = scheme;
+    }
+
+    public String getValue() {
+        return value;
+    }
+
+    public void setValue(String value) {
+        this.value = value;
+    }
+
+
+    public void setBookId(boolean bookId) {
+        this.bookId = bookId;
+    }
+
+
+    /**
+     * This bookId property allows the book creator to add multiple ids and
+     * tell the epubwriter which one to write out as the bookId.
+     * <p>
+     * The Dublin Core metadata spec allows multiple identifiers for a Book.
+     * The epub spec requires exactly one identifier to be marked as the book id.
+     *
+     * @return whether this is the unique book id.
+     */
+    public boolean isBookId() {
+        return bookId;
+    }
+
+    public int hashCode() {
+        return StringUtil.defaultIfNull(scheme).hashCode() ^ StringUtil
+                .defaultIfNull(value).hashCode();
+    }
+
+    public boolean equals(Object otherIdentifier) {
+        if (!(otherIdentifier instanceof Identifier)) {
+            return false;
+        }
+        return StringUtil.equals(scheme, ((Identifier) otherIdentifier).scheme)
+                && StringUtil.equals(value, ((Identifier) otherIdentifier).value);
+    }
+
+    @SuppressWarnings("NullableProblems")
+    @Override
+    public String toString() {
+        if (StringUtil.isBlank(scheme)) {
+            return "" + value;
+        }
+        return "" + scheme + ":" + value;
+    }
+}

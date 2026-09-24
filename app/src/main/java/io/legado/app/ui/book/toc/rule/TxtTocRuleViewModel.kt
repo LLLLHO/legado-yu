@@ -1,1 +1,79 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sudG9jLnJ1bGUKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlR4dFRvY1J1bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5EZWZhdWx0RGF0YQoKY2xhc3MgVHh0VG9jUnVsZVZpZXdNb2RlbChhcHA6IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwKSB7CgogICAgZnVuIHNhdmUodHh0VG9jUnVsZTogVHh0VG9jUnVsZSkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBhcHBEYi50eHRUb2NSdWxlRGFvLmluc2VydCh0eHRUb2NSdWxlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGVsKHZhcmFyZyB0eHRUb2NSdWxlOiBUeHRUb2NSdWxlKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGFwcERiLnR4dFRvY1J1bGVEYW8uZGVsZXRlKCp0eHRUb2NSdWxlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gdXBkYXRlKHZhcmFyZyB0eHRUb2NSdWxlOiBUeHRUb2NSdWxlKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGFwcERiLnR4dFRvY1J1bGVEYW8udXBkYXRlKCp0eHRUb2NSdWxlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gaW1wb3J0RGVmYXVsdCgpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgRGVmYXVsdERhdGEuaW1wb3J0RGVmYXVsdFRvY1J1bGVzKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHRvVG9wKHZhcmFyZyBydWxlczogVHh0VG9jUnVsZSkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICB2YWwgbWluT3JkZXIgPSBhcHBEYi50eHRUb2NSdWxlRGFvLm1pbk9yZGVyIC0gMQogICAgICAgICAgICBydWxlcy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBzb3VyY2UgLT4KICAgICAgICAgICAgICAgIHNvdXJjZS5zZXJpYWxOdW1iZXIgPSBtaW5PcmRlciAtIGluZGV4CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXBwRGIudHh0VG9jUnVsZURhby51cGRhdGUoKnJ1bGVzKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gdG9Cb3R0b20odmFyYXJnIHNvdXJjZXM6IFR4dFRvY1J1bGUpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIG1heE9yZGVyID0gYXBwRGIudHh0VG9jUnVsZURhby5tYXhPcmRlciArIDEKICAgICAgICAgICAgc291cmNlcy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBzb3VyY2UgLT4KICAgICAgICAgICAgICAgIHNvdXJjZS5zZXJpYWxOdW1iZXIgPSBtYXhPcmRlciArIGluZGV4CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXBwRGIudHh0VG9jUnVsZURhby51cGRhdGUoKnNvdXJjZXMpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biB1cE9yZGVyKHJ1bGVzOiBMaXN0PFR4dFRvY1J1bGU+KSB7CiAgICAgICAgaWYgKHJ1bGVzLmlzRW1wdHkoKSkgcmV0dXJuCiAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBydWxlcy5tYXBJbmRleGVkIHsgaW5kZXgsIHJ1bGUgLT4KICAgICAgICAgICAgcnVsZS5jb3B5KHNlcmlhbE51bWJlciA9IGluZGV4ICsgMSkKICAgICAgICB9CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGFwcERiLnR4dFRvY1J1bGVEYW8udXBkYXRlKCpub3JtYWxpemVkLnRvVHlwZWRBcnJheSgpKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZW5hYmxlU2VsZWN0aW9uKHZhcmFyZyB0eHRUb2NSdWxlOiBUeHRUb2NSdWxlKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBhcnJheSA9IHR4dFRvY1J1bGUubWFwIHsgaXQuY29weShlbmFibGUgPSB0cnVlKSB9LnRvVHlwZWRBcnJheSgpCiAgICAgICAgICAgIGFwcERiLnR4dFRvY1J1bGVEYW8uaW5zZXJ0KCphcnJheSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRpc2FibGVTZWxlY3Rpb24odmFyYXJnIHR4dFRvY1J1bGU6IFR4dFRvY1J1bGUpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIGFycmF5ID0gdHh0VG9jUnVsZS5tYXAgeyBpdC5jb3B5KGVuYWJsZSA9IGZhbHNlKSB9LnRvVHlwZWRBcnJheSgpCiAgICAgICAgICAgIGFwcERiLnR4dFRvY1J1bGVEYW8uaW5zZXJ0KCphcnJheSkKICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.ui.book.toc.rule
+
+import android.app.Application
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.TxtTocRule
+import io.legado.app.help.DefaultData
+
+class TxtTocRuleViewModel(app: Application) : BaseViewModel(app) {
+
+    fun save(txtTocRule: TxtTocRule) {
+        execute {
+            appDb.txtTocRuleDao.insert(txtTocRule)
+        }
+    }
+
+    fun del(vararg txtTocRule: TxtTocRule) {
+        execute {
+            appDb.txtTocRuleDao.delete(*txtTocRule)
+        }
+    }
+
+    fun update(vararg txtTocRule: TxtTocRule) {
+        execute {
+            appDb.txtTocRuleDao.update(*txtTocRule)
+        }
+    }
+
+    fun importDefault() {
+        execute {
+            DefaultData.importDefaultTocRules()
+        }
+    }
+
+    fun toTop(vararg rules: TxtTocRule) {
+        execute {
+            val minOrder = appDb.txtTocRuleDao.minOrder - 1
+            rules.forEachIndexed { index, source ->
+                source.serialNumber = minOrder - index
+            }
+            appDb.txtTocRuleDao.update(*rules)
+        }
+    }
+
+    fun toBottom(vararg sources: TxtTocRule) {
+        execute {
+            val maxOrder = appDb.txtTocRuleDao.maxOrder + 1
+            sources.forEachIndexed { index, source ->
+                source.serialNumber = maxOrder + index
+            }
+            appDb.txtTocRuleDao.update(*sources)
+        }
+    }
+
+    fun upOrder(rules: List<TxtTocRule>) {
+        if (rules.isEmpty()) return
+        val normalized = rules.mapIndexed { index, rule ->
+            rule.copy(serialNumber = index + 1)
+        }
+        execute {
+            appDb.txtTocRuleDao.update(*normalized.toTypedArray())
+        }
+    }
+
+    fun enableSelection(vararg txtTocRule: TxtTocRule) {
+        execute {
+            val array = txtTocRule.map { it.copy(enable = true) }.toTypedArray()
+            appDb.txtTocRuleDao.insert(*array)
+        }
+    }
+
+    fun disableSelection(vararg txtTocRule: TxtTocRule) {
+        execute {
+            val array = txtTocRule.map { it.copy(enable = false) }.toTypedArray()
+            appDb.txtTocRuleDao.insert(*array)
+        }
+    }
+
+}

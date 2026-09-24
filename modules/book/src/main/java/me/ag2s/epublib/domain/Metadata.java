@@ -1,1 +1,241 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlOwppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5IYXNoTWFwOwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuTWFwOwoKaW1wb3J0IGphdmF4LnhtbC5uYW1lc3BhY2UuUU5hbWU7CgppbXBvcnQgbWUuYWcycy5lcHVibGliLnV0aWwuU3RyaW5nVXRpbDsKCi8qKgogKiBBIEJvb2sncyBjb2xsZWN0aW9uIG9mIE1ldGFkYXRhLgogKiBJbiB0aGUgZnV0dXJlIGl0IHNob3VsZCBjb250YWluIGFsbCBEdWJsaW4gQ29yZSBhdHRyaWJ1dGVzLCBmb3Igbm93CiAqIGl0IGNvbnRhaW5zIGEgc2V0IG9mIG9mdGVuLXVzZWQgb25lcy4KICoKICogQGF1dGhvciBwYXVsCiAqLwpwdWJsaWMgY2xhc3MgTWV0YWRhdGEgaW1wbGVtZW50cyBTZXJpYWxpemFibGUgewoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGxvbmcgc2VyaWFsVmVyc2lvblVJRCA9IC0yNDM3MjYyODg4OTYyMTQ5NDQ0TDsKCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIFN0cmluZyBERUZBVUxUX0xBTkdVQUdFID0gImVuIjsKCiAgICBwcml2YXRlIGJvb2xlYW4gYXV0b0dlbmVyYXRlZElkOy8vdHJ1ZTsKICAgIHByaXZhdGUgTGlzdDxBdXRob3I+IGF1dGhvcnMgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgIHByaXZhdGUgTGlzdDxBdXRob3I+IGNvbnRyaWJ1dG9ycyA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgcHJpdmF0ZSBMaXN0PERhdGU+IGRhdGVzID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICBwcml2YXRlIFN0cmluZyBsYW5ndWFnZSA9IERFRkFVTFRfTEFOR1VBR0U7CiAgICBwcml2YXRlIE1hcDxRTmFtZSwgU3RyaW5nPiBvdGhlclByb3BlcnRpZXMgPSBuZXcgSGFzaE1hcDw+KCk7CiAgICBwcml2YXRlIExpc3Q8U3RyaW5nPiByaWdodHMgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgIHByaXZhdGUgTGlzdDxTdHJpbmc+IHRpdGxlcyA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgcHJpdmF0ZSBMaXN0PElkZW50aWZpZXI+IGlkZW50aWZpZXJzID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICBwcml2YXRlIExpc3Q8U3RyaW5nPiBzdWJqZWN0cyA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgcHJpdmF0ZSBTdHJpbmcgZm9ybWF0ID0gTWVkaWFUeXBlcy5FUFVCLmdldE5hbWUoKTsKICAgIHByaXZhdGUgTGlzdDxTdHJpbmc+IHR5cGVzID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICBwcml2YXRlIExpc3Q8U3RyaW5nPiBkZXNjcmlwdGlvbnMgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgIHByaXZhdGUgTGlzdDxTdHJpbmc+IHB1Ymxpc2hlcnMgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgIHByaXZhdGUgTWFwPFN0cmluZywgU3RyaW5nPiBtZXRhQXR0cmlidXRlcyA9IG5ldyBIYXNoTWFwPD4oKTsKCiAgICBwdWJsaWMgTWV0YWRhdGEoKSB7CiAgICAgICAgaWRlbnRpZmllcnMuYWRkKG5ldyBJZGVudGlmaWVyKCkpOwogICAgICAgIGF1dG9HZW5lcmF0ZWRJZCA9IHRydWU7CiAgICB9CgogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCiAgICBwdWJsaWMgYm9vbGVhbiBpc0F1dG9HZW5lcmF0ZWRJZCgpIHsKICAgICAgICByZXR1cm4gYXV0b0dlbmVyYXRlZElkOwogICAgfQoKICAgIC8qKgogICAgICogTWV0YWRhdGEgcHJvcGVydGllcyBub3QgaGFyZC1jb2RlZCBsaWtlIHRoZSBhdXRob3IsIHRpdGxlLCBldGMuCiAgICAgKgogICAgICogQHJldHVybiBNZXRhZGF0YSBwcm9wZXJ0aWVzIG5vdCBoYXJkLWNvZGVkIGxpa2UgdGhlIGF1dGhvciwgdGl0bGUsIGV0Yy4KICAgICAqLwogICAgcHVibGljIE1hcDxRTmFtZSwgU3RyaW5nPiBnZXRPdGhlclByb3BlcnRpZXMoKSB7CiAgICAgICAgcmV0dXJuIG90aGVyUHJvcGVydGllczsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRPdGhlclByb3BlcnRpZXMoTWFwPFFOYW1lLCBTdHJpbmc+IG90aGVyUHJvcGVydGllcykgewogICAgICAgIHRoaXMub3RoZXJQcm9wZXJ0aWVzID0gb3RoZXJQcm9wZXJ0aWVzOwogICAgfQoKICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJ1bnVzZWQiKQogICAgcHVibGljIERhdGUgYWRkRGF0ZShEYXRlIGRhdGUpIHsKICAgICAgICB0aGlzLmRhdGVzLmFkZChkYXRlKTsKICAgICAgICByZXR1cm4gZGF0ZTsKICAgIH0KCiAgICBwdWJsaWMgTGlzdDxEYXRlPiBnZXREYXRlcygpIHsKICAgICAgICByZXR1cm4gZGF0ZXM7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0RGF0ZXMoTGlzdDxEYXRlPiBkYXRlcykgewogICAgICAgIHRoaXMuZGF0ZXMgPSBkYXRlczsKICAgIH0KCiAgICBAU3VwcHJlc3NXYXJuaW5ncygiVW51c2VkUmV0dXJuVmFsdWUiKQogICAgcHVibGljIEF1dGhvciBhZGRBdXRob3IoQXV0aG9yIGF1dGhvcikgewogICAgICAgIGF1dGhvcnMuYWRkKGF1dGhvcik7CiAgICAgICAgcmV0dXJuIGF1dGhvcjsKICAgIH0KCiAgICBwdWJsaWMgTGlzdDxBdXRob3I+IGdldEF1dGhvcnMoKSB7CiAgICAgICAgcmV0dXJuIGF1dGhvcnM7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0QXV0aG9ycyhMaXN0PEF1dGhvcj4gYXV0aG9ycykgewogICAgICAgIHRoaXMuYXV0aG9ycyA9IGF1dGhvcnM7CiAgICB9CgogICAgQFN1cHByZXNzV2FybmluZ3MoIlVudXNlZFJldHVyblZhbHVlIikKICAgIHB1YmxpYyBBdXRob3IgYWRkQ29udHJpYnV0b3IoQXV0aG9yIGNvbnRyaWJ1dG9yKSB7CiAgICAgICAgY29udHJpYnV0b3JzLmFkZChjb250cmlidXRvcik7CiAgICAgICAgcmV0dXJuIGNvbnRyaWJ1dG9yOwogICAgfQoKICAgIHB1YmxpYyBMaXN0PEF1dGhvcj4gZ2V0Q29udHJpYnV0b3JzKCkgewogICAgICAgIHJldHVybiBjb250cmlidXRvcnM7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0Q29udHJpYnV0b3JzKExpc3Q8QXV0aG9yPiBjb250cmlidXRvcnMpIHsKICAgICAgICB0aGlzLmNvbnRyaWJ1dG9ycyA9IGNvbnRyaWJ1dG9yczsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldExhbmd1YWdlKCkgewogICAgICAgIHJldHVybiBsYW5ndWFnZTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRMYW5ndWFnZShTdHJpbmcgbGFuZ3VhZ2UpIHsKICAgICAgICB0aGlzLmxhbmd1YWdlID0gbGFuZ3VhZ2U7CiAgICB9CgogICAgcHVibGljIExpc3Q8U3RyaW5nPiBnZXRTdWJqZWN0cygpIHsKICAgICAgICByZXR1cm4gc3ViamVjdHM7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0U3ViamVjdHMoTGlzdDxTdHJpbmc+IHN1YmplY3RzKSB7CiAgICAgICAgdGhpcy5zdWJqZWN0cyA9IHN1YmplY3RzOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldFJpZ2h0cyhMaXN0PFN0cmluZz4gcmlnaHRzKSB7CiAgICAgICAgdGhpcy5yaWdodHMgPSByaWdodHM7CiAgICB9CgogICAgcHVibGljIExpc3Q8U3RyaW5nPiBnZXRSaWdodHMoKSB7CiAgICAgICAgcmV0dXJuIHJpZ2h0czsKICAgIH0KCgogICAgLyoqCiAgICAgKiBHZXRzIHRoZSBmaXJzdCBub24tYmxhbmsgdGl0bGUgb2YgdGhlIGJvb2suCiAgICAgKiBXaWxsIHJldHVybiAiIiBpZiBubyB0aXRsZSBmb3VuZC4KICAgICAqCiAgICAgKiBAcmV0dXJuIHRoZSBmaXJzdCBub24tYmxhbmsgdGl0bGUgb2YgdGhlIGJvb2suCiAgICAgKi8KICAgIHB1YmxpYyBTdHJpbmcgZ2V0Rmlyc3RUaXRsZSgpIHsKICAgICAgICBpZiAodGl0bGVzID09IG51bGwgfHwgdGl0bGVzLmlzRW1wdHkoKSkgewogICAgICAgICAgICByZXR1cm4gIiI7CiAgICAgICAgfQogICAgICAgIGZvciAoU3RyaW5nIHRpdGxlIDogdGl0bGVzKSB7CiAgICAgICAgICAgIGlmIChTdHJpbmdVdGlsLmlzTm90QmxhbmsodGl0bGUpKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gdGl0bGU7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuICIiOwogICAgfQoKICAgIHB1YmxpYyBTdHJpbmcgYWRkVGl0bGUoU3RyaW5nIHRpdGxlKSB7CiAgICAgICAgdGhpcy50aXRsZXMuYWRkKHRpdGxlKTsKICAgICAgICByZXR1cm4gdGl0bGU7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0VGl0bGVzKExpc3Q8U3RyaW5nPiB0aXRsZXMpIHsKICAgICAgICB0aGlzLnRpdGxlcyA9IHRpdGxlczsKICAgIH0KCiAgICBwdWJsaWMgTGlzdDxTdHJpbmc+IGdldFRpdGxlcygpIHsKICAgICAgICByZXR1cm4gdGl0bGVzOwogICAgfQoKICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJVbnVzZWRSZXR1cm5WYWx1ZSIpCiAgICBwdWJsaWMgU3RyaW5nIGFkZFB1Ymxpc2hlcihTdHJpbmcgcHVibGlzaGVyKSB7CiAgICAgICAgdGhpcy5wdWJsaXNoZXJzLmFkZChwdWJsaXNoZXIpOwogICAgICAgIHJldHVybiBwdWJsaXNoZXI7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0UHVibGlzaGVycyhMaXN0PFN0cmluZz4gcHVibGlzaGVycykgewogICAgICAgIHRoaXMucHVibGlzaGVycyA9IHB1Ymxpc2hlcnM7CiAgICB9CgogICAgcHVibGljIExpc3Q8U3RyaW5nPiBnZXRQdWJsaXNoZXJzKCkgewogICAgICAgIHJldHVybiBwdWJsaXNoZXJzOwogICAgfQoKICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJVbnVzZWRSZXR1cm5WYWx1ZSIpCiAgICBwdWJsaWMgU3RyaW5nIGFkZERlc2NyaXB0aW9uKFN0cmluZyBkZXNjcmlwdGlvbikgewogICAgICAgIHRoaXMuZGVzY3JpcHRpb25zLmFkZChkZXNjcmlwdGlvbik7CiAgICAgICAgcmV0dXJuIGRlc2NyaXB0aW9uOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldERlc2NyaXB0aW9ucyhMaXN0PFN0cmluZz4gZGVzY3JpcHRpb25zKSB7CiAgICAgICAgdGhpcy5kZXNjcmlwdGlvbnMgPSBkZXNjcmlwdGlvbnM7CiAgICB9CgogICAgcHVibGljIExpc3Q8U3RyaW5nPiBnZXREZXNjcmlwdGlvbnMoKSB7CiAgICAgICAgcmV0dXJuIGRlc2NyaXB0aW9uczsKICAgIH0KCiAgICBAU3VwcHJlc3NXYXJuaW5ncygidW51c2VkIikKICAgIHB1YmxpYyBJZGVudGlmaWVyIGFkZElkZW50aWZpZXIoSWRlbnRpZmllciBpZGVudGlmaWVyKSB7CiAgICAgICAgaWYgKGF1dG9HZW5lcmF0ZWRJZCAmJiAoIShpZGVudGlmaWVycy5pc0VtcHR5KCkpKSkgewogICAgICAgICAgICBpZGVudGlmaWVycy5zZXQoMCwgaWRlbnRpZmllcik7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgaWRlbnRpZmllcnMuYWRkKGlkZW50aWZpZXIpOwogICAgICAgIH0KICAgICAgICBhdXRvR2VuZXJhdGVkSWQgPSBmYWxzZTsKICAgICAgICByZXR1cm4gaWRlbnRpZmllcjsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRJZGVudGlmaWVycyhMaXN0PElkZW50aWZpZXI+IGlkZW50aWZpZXJzKSB7CiAgICAgICAgdGhpcy5pZGVudGlmaWVycyA9IGlkZW50aWZpZXJzOwogICAgICAgIGF1dG9HZW5lcmF0ZWRJZCA9IGZhbHNlOwogICAgfQoKICAgIHB1YmxpYyBMaXN0PElkZW50aWZpZXI+IGdldElkZW50aWZpZXJzKCkgewogICAgICAgIHJldHVybiBpZGVudGlmaWVyczsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRGb3JtYXQoU3RyaW5nIGZvcm1hdCkgewogICAgICAgIHRoaXMuZm9ybWF0ID0gZm9ybWF0OwogICAgfQoKICAgIHB1YmxpYyBTdHJpbmcgZ2V0Rm9ybWF0KCkgewogICAgICAgIHJldHVybiBmb3JtYXQ7CiAgICB9CgogICAgQFN1cHByZXNzV2FybmluZ3MoIlVudXNlZFJldHVyblZhbHVlIikKICAgIHB1YmxpYyBTdHJpbmcgYWRkVHlwZShTdHJpbmcgdHlwZSkgewogICAgICAgIHRoaXMudHlwZXMuYWRkKHR5cGUpOwogICAgICAgIHJldHVybiB0eXBlOwogICAgfQoKICAgIHB1YmxpYyBMaXN0PFN0cmluZz4gZ2V0VHlwZXMoKSB7CiAgICAgICAgcmV0dXJuIHR5cGVzOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldFR5cGVzKExpc3Q8U3RyaW5nPiB0eXBlcykgewogICAgICAgIHRoaXMudHlwZXMgPSB0eXBlczsKICAgIH0KCiAgICBAU3VwcHJlc3NXYXJuaW5ncygidW51c2VkIikKICAgIHB1YmxpYyBTdHJpbmcgZ2V0TWV0YUF0dHJpYnV0ZShTdHJpbmcgbmFtZSkgewogICAgICAgIHJldHVybiBtZXRhQXR0cmlidXRlcy5nZXQobmFtZSk7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0TWV0YUF0dHJpYnV0ZXMoTWFwPFN0cmluZywgU3RyaW5nPiBtZXRhQXR0cmlidXRlcykgewogICAgICAgIHRoaXMubWV0YUF0dHJpYnV0ZXMgPSBtZXRhQXR0cmlidXRlczsKICAgIH0KfQo=
+package me.ag2s.epublib.domain;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+import javax.xml.namespace.QName;
+
+import me.ag2s.epublib.util.StringUtil;
+
+/**
+ * A Book's collection of Metadata.
+ * In the future it should contain all Dublin Core attributes, for now
+ * it contains a set of often-used ones.
+ *
+ * @author paul
+ */
+public class Metadata implements Serializable {
+
+    private static final long serialVersionUID = -2437262888962149444L;
+
+    public static final String DEFAULT_LANGUAGE = "en";
+
+    private boolean autoGeneratedId;//true;
+    private List<Author> authors = new ArrayList<>();
+    private List<Author> contributors = new ArrayList<>();
+    private List<Date> dates = new ArrayList<>();
+    private String language = DEFAULT_LANGUAGE;
+    private Map<QName, String> otherProperties = new HashMap<>();
+    private List<String> rights = new ArrayList<>();
+    private List<String> titles = new ArrayList<>();
+    private List<Identifier> identifiers = new ArrayList<>();
+    private List<String> subjects = new ArrayList<>();
+    private String format = MediaTypes.EPUB.getName();
+    private List<String> types = new ArrayList<>();
+    private List<String> descriptions = new ArrayList<>();
+    private List<String> publishers = new ArrayList<>();
+    private Map<String, String> metaAttributes = new HashMap<>();
+
+    public Metadata() {
+        identifiers.add(new Identifier());
+        autoGeneratedId = true;
+    }
+
+    @SuppressWarnings("unused")
+    public boolean isAutoGeneratedId() {
+        return autoGeneratedId;
+    }
+
+    /**
+     * Metadata properties not hard-coded like the author, title, etc.
+     *
+     * @return Metadata properties not hard-coded like the author, title, etc.
+     */
+    public Map<QName, String> getOtherProperties() {
+        return otherProperties;
+    }
+
+    public void setOtherProperties(Map<QName, String> otherProperties) {
+        this.otherProperties = otherProperties;
+    }
+
+    @SuppressWarnings("unused")
+    public Date addDate(Date date) {
+        this.dates.add(date);
+        return date;
+    }
+
+    public List<Date> getDates() {
+        return dates;
+    }
+
+    public void setDates(List<Date> dates) {
+        this.dates = dates;
+    }
+
+    @SuppressWarnings("UnusedReturnValue")
+    public Author addAuthor(Author author) {
+        authors.add(author);
+        return author;
+    }
+
+    public List<Author> getAuthors() {
+        return authors;
+    }
+
+    public void setAuthors(List<Author> authors) {
+        this.authors = authors;
+    }
+
+    @SuppressWarnings("UnusedReturnValue")
+    public Author addContributor(Author contributor) {
+        contributors.add(contributor);
+        return contributor;
+    }
+
+    public List<Author> getContributors() {
+        return contributors;
+    }
+
+    public void setContributors(List<Author> contributors) {
+        this.contributors = contributors;
+    }
+
+    public String getLanguage() {
+        return language;
+    }
+
+    public void setLanguage(String language) {
+        this.language = language;
+    }
+
+    public List<String> getSubjects() {
+        return subjects;
+    }
+
+    public void setSubjects(List<String> subjects) {
+        this.subjects = subjects;
+    }
+
+    public void setRights(List<String> rights) {
+        this.rights = rights;
+    }
+
+    public List<String> getRights() {
+        return rights;
+    }
+
+
+    /**
+     * Gets the first non-blank title of the book.
+     * Will return "" if no title found.
+     *
+     * @return the first non-blank title of the book.
+     */
+    public String getFirstTitle() {
+        if (titles == null || titles.isEmpty()) {
+            return "";
+        }
+        for (String title : titles) {
+            if (StringUtil.isNotBlank(title)) {
+                return title;
+            }
+        }
+        return "";
+    }
+
+    public String addTitle(String title) {
+        this.titles.add(title);
+        return title;
+    }
+
+    public void setTitles(List<String> titles) {
+        this.titles = titles;
+    }
+
+    public List<String> getTitles() {
+        return titles;
+    }
+
+    @SuppressWarnings("UnusedReturnValue")
+    public String addPublisher(String publisher) {
+        this.publishers.add(publisher);
+        return publisher;
+    }
+
+    public void setPublishers(List<String> publishers) {
+        this.publishers = publishers;
+    }
+
+    public List<String> getPublishers() {
+        return publishers;
+    }
+
+    @SuppressWarnings("UnusedReturnValue")
+    public String addDescription(String description) {
+        this.descriptions.add(description);
+        return description;
+    }
+
+    public void setDescriptions(List<String> descriptions) {
+        this.descriptions = descriptions;
+    }
+
+    public List<String> getDescriptions() {
+        return descriptions;
+    }
+
+    @SuppressWarnings("unused")
+    public Identifier addIdentifier(Identifier identifier) {
+        if (autoGeneratedId && (!(identifiers.isEmpty()))) {
+            identifiers.set(0, identifier);
+        } else {
+            identifiers.add(identifier);
+        }
+        autoGeneratedId = false;
+        return identifier;
+    }
+
+    public void setIdentifiers(List<Identifier> identifiers) {
+        this.identifiers = identifiers;
+        autoGeneratedId = false;
+    }
+
+    public List<Identifier> getIdentifiers() {
+        return identifiers;
+    }
+
+    public void setFormat(String format) {
+        this.format = format;
+    }
+
+    public String getFormat() {
+        return format;
+    }
+
+    @SuppressWarnings("UnusedReturnValue")
+    public String addType(String type) {
+        this.types.add(type);
+        return type;
+    }
+
+    public List<String> getTypes() {
+        return types;
+    }
+
+    public void setTypes(List<String> types) {
+        this.types = types;
+    }
+
+    @SuppressWarnings("unused")
+    public String getMetaAttribute(String name) {
+        return metaAttributes.get(name);
+    }
+
+    public void setMetaAttributes(Map<String, String> metaAttributes) {
+        this.metaAttributes = metaAttributes;
+    }
+}

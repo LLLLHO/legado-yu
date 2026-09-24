@@ -1,1 +1,131 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucmVzLlJlc291cmNlcwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwRmFjdG9yeQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5CaXRtYXBEcmF3YWJsZQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5EcmF3YWJsZQppbXBvcnQgamF2YS5pby5CdWZmZXJlZFJlYWRlcgppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbVJlYWRlcgppbXBvcnQgamF2YS50ZXh0LkRlY2ltYWxGb3JtYXQKaW1wb3J0IGtvdGxpbi5tYXRoLmxvZzEwCmltcG9ydCBrb3RsaW4ubWF0aC5wb3cKCi8qKgogKiDmlbDmja7nsbvlnovovazmjaLjgIHljZXkvY3ovazmjaIKICoKICogQGF1dGhvciDmnY7njonmsZ9bUVE6MTAyMzY5NDc2MF0KICogQHNpbmNlIDIwMTQtNC0xOAogKi8KQFN1cHByZXNzKCJNZW1iZXJWaXNpYmlsaXR5Q2FuQmVQcml2YXRlIikKb2JqZWN0IENvbnZlcnRVdGlscyB7CiAgICBjb25zdCB2YWwgR0I6IExvbmcgPSAxMDczNzQxODI0CiAgICBjb25zdCB2YWwgTUI6IExvbmcgPSAxMDQ4NTc2CiAgICBjb25zdCB2YWwgS0I6IExvbmcgPSAxMDI0CgogICAgZnVuIHRvSW50KG9iajogQW55KTogSW50IHsKICAgICAgICByZXR1cm4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgSW50ZWdlci5wYXJzZUludChvYmoudG9TdHJpbmcoKSkKICAgICAgICB9LmdldE9yRGVmYXVsdCgtMSkKICAgIH0KCiAgICBmdW4gdG9JbnQoYnl0ZXM6IEJ5dGVBcnJheSk6IEludCB7CiAgICAgICAgdmFyIHJlc3VsdCA9IDAKICAgICAgICB2YXIgYnl0ZTogQnl0ZQogICAgICAgIGZvciAoaSBpbiBieXRlcy5pbmRpY2VzKSB7CiAgICAgICAgICAgIGJ5dGUgPSBieXRlc1tpXQogICAgICAgICAgICByZXN1bHQgKz0gKGJ5dGUudG9JbnQoKSBhbmQgMHhGRikuc2hsKDggKiBpKQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0CiAgICB9CgogICAgZnVuIHRvRmxvYXQob2JqOiBBbnkpOiBGbG9hdCB7CiAgICAgICAgcmV0dXJuIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGphdmEubGFuZy5GbG9hdC5wYXJzZUZsb2F0KG9iai50b1N0cmluZygpKQogICAgICAgIH0uZ2V0T3JEZWZhdWx0KC0xZikKICAgIH0KCiAgICBmdW4gdG9TdHJpbmcob2JqZWN0czogQXJyYXk8QW55PiwgdGFnOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBzYiA9IFN0cmluZ0J1aWxkZXIoKQogICAgICAgIGZvciAoYG9iamVjdGAgaW4gb2JqZWN0cykgewogICAgICAgICAgICBzYi5hcHBlbmQoYG9iamVjdGApCiAgICAgICAgICAgIHNiLmFwcGVuZCh0YWcpCiAgICAgICAgfQogICAgICAgIHJldHVybiBzYi50b1N0cmluZygpCiAgICB9CgogICAgQEp2bU92ZXJsb2FkcwogICAgZnVuIHRvQml0bWFwKGJ5dGVzOiBCeXRlQXJyYXksIHdpZHRoOiBJbnQgPSAtMSwgaGVpZ2h0OiBJbnQgPSAtMSk6IEJpdG1hcD8gewogICAgICAgIHZhciBiaXRtYXA6IEJpdG1hcD8gPSBudWxsCiAgICAgICAgaWYgKGJ5dGVzLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgdmFsIG9wdGlvbnMgPSBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMoKQogICAgICAgICAgICAgICAgLy8g6K6+572u6K6p6Kej56CB5Zmo5Lul5pyA5L2z5pa55byP6Kej56CBCiAgICAgICAgICAgICAgICBvcHRpb25zLmluUHJlZmVycmVkQ29uZmlnID0gbnVsbAogICAgICAgICAgICAgICAgaWYgKHdpZHRoID4gMCAmJiBoZWlnaHQgPiAwKSB7CiAgICAgICAgICAgICAgICAgICAgb3B0aW9ucy5vdXRXaWR0aCA9IHdpZHRoCiAgICAgICAgICAgICAgICAgICAgb3B0aW9ucy5vdXRIZWlnaHQgPSBoZWlnaHQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGJpdG1hcCA9IEJpdG1hcEZhY3RvcnkuZGVjb2RlQnl0ZUFycmF5KGJ5dGVzLCAwLCBieXRlcy5zaXplLCBvcHRpb25zKQogICAgICAgICAgICAgICAgYml0bWFwISEuZGVuc2l0eSA9IDk2Ly8gOTYgZHBpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGJpdG1hcAogICAgfQoKICAgIHByaXZhdGUgZnVuIHRvRHJhd2FibGUoYml0bWFwOiBCaXRtYXA/KTogRHJhd2FibGU/IHsKICAgICAgICByZXR1cm4gaWYgKGJpdG1hcCA9PSBudWxsKSBudWxsIGVsc2UgQml0bWFwRHJhd2FibGUoUmVzb3VyY2VzLmdldFN5c3RlbSgpLCBiaXRtYXApCiAgICB9CgogICAgZnVuIHRvRHJhd2FibGUoYnl0ZXM6IEJ5dGVBcnJheSk6IERyYXdhYmxlPyB7CiAgICAgICAgcmV0dXJuIHRvRHJhd2FibGUodG9CaXRtYXAoYnl0ZXMpKQogICAgfQoKICAgIGZ1biBmb3JtYXRGaWxlU2l6ZShsZW5ndGg6IExvbmcpOiBTdHJpbmcgewogICAgICAgIGlmIChsZW5ndGggPD0gMCkgcmV0dXJuICIwIgogICAgICAgIHZhbCB1bml0cyA9IGFycmF5T2YoImIiLCAia2IiLCAiTSIsICJHIiwgIlQiKQogICAgICAgIC8v6K6h566X5Y2V5L2N55qE77yM5Y6f55CG5piv5Yip55SobGcs5YWs5byP5pivIGxnKDEwMjRebikgPSBubGcoMTAyNCnvvIzmnIDlkI4gbmxnKDEwMjQpL2xnKDEwMjQpID0gbuOAggogICAgICAgIHZhbCBkaWdpdEdyb3VwcyA9IChsb2cxMChsZW5ndGgudG9Eb3VibGUoKSkgLyBsb2cxMCgxMDI0LjApKS50b0ludCgpCiAgICAgICAgLy/orqHnrpfljp/nkIbmmK/vvIxzaXplL+WNleS9jeWAvOOAguWNleS9jeWAvOaMh+eahOaYrzrmr5TlpoLor7RiID0gMTAyNCxLQiA9IDEwMjReMgogICAgICAgIHJldHVybiBEZWNpbWFsRm9ybWF0KCIjLCMjMC4jIyIpLmZvcm1hdChsZW5ndGggLyAxMDI0LjAucG93KGRpZ2l0R3JvdXBzLnRvRG91YmxlKCkpKSArICIgIiArIHVuaXRzW2RpZ2l0R3JvdXBzXQogICAgfQoKICAgIEBKdm1PdmVybG9hZHMKICAgIGZ1biB0b1N0cmluZyhgaXNgOiBJbnB1dFN0cmVhbSwgY2hhcnNldDogU3RyaW5nID0gInV0Zi04Iik6IFN0cmluZyB7CiAgICAgICAgdmFsIHNiID0gU3RyaW5nQnVpbGRlcigpCiAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIHJlYWRlciA9IEJ1ZmZlcmVkUmVhZGVyKElucHV0U3RyZWFtUmVhZGVyKGBpc2AsIGNoYXJzZXQpKQogICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgdmFsIGxpbmUgPSByZWFkZXIucmVhZExpbmUoKQogICAgICAgICAgICAgICAgaWYgKGxpbmUgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHNiLmFwcGVuZChsaW5lKS5hcHBlbmQoIlxuIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICByZWFkZXIuY2xvc2UoKQogICAgICAgICAgICBgaXNgLmNsb3NlKCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHNiLnRvU3RyaW5nKCkKICAgIH0KCgp9Cgp2YWwgSW50LmhleFN0cmluZzogU3RyaW5nCiAgICBnZXQoKSA9IEludGVnZXIudG9IZXhTdHJpbmcodGhpcykKCmZ1biBJbnQuZHBUb1B4KCk6IEludCA9IHRoaXMudG9GbG9hdCgpLmRwVG9QeCgpLnRvSW50KCkKCmZ1biBJbnQuc3BUb1B4KCk6IEludCA9IHRoaXMudG9GbG9hdCgpLnNwVG9QeCgpLnRvSW50KCkKCmZ1biBGbG9hdC5kcFRvUHgoKTogRmxvYXQgPSBhbmRyb2lkLnV0aWwuVHlwZWRWYWx1ZS5hcHBseURpbWVuc2lvbigKICAgIGFuZHJvaWQudXRpbC5UeXBlZFZhbHVlLkNPTVBMRVhfVU5JVF9ESVAsIHRoaXMsIFJlc291cmNlcy5nZXRTeXN0ZW0oKS5kaXNwbGF5TWV0cmljcwopCgpmdW4gRmxvYXQuc3BUb1B4KCk6IEZsb2F0ID0gYW5kcm9pZC51dGlsLlR5cGVkVmFsdWUuYXBwbHlEaW1lbnNpb24oCiAgICBhbmRyb2lkLnV0aWwuVHlwZWRWYWx1ZS5DT01QTEVYX1VOSVRfU1AsIHRoaXMsIFJlc291cmNlcy5nZXRTeXN0ZW0oKS5kaXNwbGF5TWV0cmljcwop
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import android.content.res.Resources
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.drawable.BitmapDrawable
+import android.graphics.drawable.Drawable
+import java.io.BufferedReader
+import java.io.InputStream
+import java.io.InputStreamReader
+import java.text.DecimalFormat
+import kotlin.math.log10
+import kotlin.math.pow
+
+/**
+ * 数据类型转换、单位转换
+ *
+ * @author 李玉江[QQ:1023694760]
+ * @since 2014-4-18
+ */
+@Suppress("MemberVisibilityCanBePrivate")
+object ConvertUtils {
+    const val GB: Long = 1073741824
+    const val MB: Long = 1048576
+    const val KB: Long = 1024
+
+    fun toInt(obj: Any): Int {
+        return kotlin.runCatching {
+            Integer.parseInt(obj.toString())
+        }.getOrDefault(-1)
+    }
+
+    fun toInt(bytes: ByteArray): Int {
+        var result = 0
+        var byte: Byte
+        for (i in bytes.indices) {
+            byte = bytes[i]
+            result += (byte.toInt() and 0xFF).shl(8 * i)
+        }
+        return result
+    }
+
+    fun toFloat(obj: Any): Float {
+        return kotlin.runCatching {
+            java.lang.Float.parseFloat(obj.toString())
+        }.getOrDefault(-1f)
+    }
+
+    fun toString(objects: Array<Any>, tag: String): String {
+        val sb = StringBuilder()
+        for (`object` in objects) {
+            sb.append(`object`)
+            sb.append(tag)
+        }
+        return sb.toString()
+    }
+
+    @JvmOverloads
+    fun toBitmap(bytes: ByteArray, width: Int = -1, height: Int = -1): Bitmap? {
+        var bitmap: Bitmap? = null
+        if (bytes.isNotEmpty()) {
+            kotlin.runCatching {
+                val options = BitmapFactory.Options()
+                // 设置让解码器以最佳方式解码
+                options.inPreferredConfig = null
+                if (width > 0 && height > 0) {
+                    options.outWidth = width
+                    options.outHeight = height
+                }
+                bitmap = BitmapFactory.decodeByteArray(bytes, 0, bytes.size, options)
+                bitmap!!.density = 96// 96 dpi
+            }
+        }
+        return bitmap
+    }
+
+    private fun toDrawable(bitmap: Bitmap?): Drawable? {
+        return if (bitmap == null) null else BitmapDrawable(Resources.getSystem(), bitmap)
+    }
+
+    fun toDrawable(bytes: ByteArray): Drawable? {
+        return toDrawable(toBitmap(bytes))
+    }
+
+    fun formatFileSize(length: Long): String {
+        if (length <= 0) return "0"
+        val units = arrayOf("b", "kb", "M", "G", "T")
+        //计算单位的，原理是利用lg,公式是 lg(1024^n) = nlg(1024)，最后 nlg(1024)/lg(1024) = n。
+        val digitGroups = (log10(length.toDouble()) / log10(1024.0)).toInt()
+        //计算原理是，size/单位值。单位值指的是:比如说b = 1024,KB = 1024^2
+        return DecimalFormat("#,##0.##").format(length / 1024.0.pow(digitGroups.toDouble())) + " " + units[digitGroups]
+    }
+
+    @JvmOverloads
+    fun toString(`is`: InputStream, charset: String = "utf-8"): String {
+        val sb = StringBuilder()
+        kotlin.runCatching {
+            val reader = BufferedReader(InputStreamReader(`is`, charset))
+            while (true) {
+                val line = reader.readLine()
+                if (line == null) {
+                    break
+                } else {
+                    sb.append(line).append("\n")
+                }
+            }
+            reader.close()
+            `is`.close()
+        }
+        return sb.toString()
+    }
+
+
+}
+
+val Int.hexString: String
+    get() = Integer.toHexString(this)
+
+fun Int.dpToPx(): Int = this.toFloat().dpToPx().toInt()
+
+fun Int.spToPx(): Int = this.toFloat().spToPx().toInt()
+
+fun Float.dpToPx(): Float = android.util.TypedValue.applyDimension(
+    android.util.TypedValue.COMPLEX_UNIT_DIP, this, Resources.getSystem().displayMetrics
+)
+
+fun Float.spToPx(): Float = android.util.TypedValue.applyDimension(
+    android.util.TypedValue.COMPLEX_UNIT_SP, this, Resources.getSystem().displayMetrics
+)

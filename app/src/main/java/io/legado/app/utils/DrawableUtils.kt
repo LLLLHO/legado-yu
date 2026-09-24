@@ -1,1 +1,55 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucmVzLkNvbG9yU3RhdGVMaXN0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBvcnRlckR1ZmYKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuQ29sb3JEcmF3YWJsZQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5EcmF3YWJsZQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5UcmFuc2l0aW9uRHJhd2FibGUKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uQ29sb3JJbnQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGVDb21wYXQKCi8qKgogKiBAYXV0aG9yIEthcmltIEFib3UgWmVpZCAoa2Fib3V6ZWlkKQogKi8KQFN1cHByZXNzKCJ1bnVzZWQiKQpvYmplY3QgRHJhd2FibGVVdGlscyB7CgogICAgZnVuIGNyZWF0ZVRyYW5zaXRpb25EcmF3YWJsZSgKICAgICAgICBAQ29sb3JJbnQgc3RhcnRDb2xvcjogSW50LAogICAgICAgIEBDb2xvckludCBlbmRDb2xvcjogSW50CiAgICApOiBUcmFuc2l0aW9uRHJhd2FibGUgewogICAgICAgIHJldHVybiBjcmVhdGVUcmFuc2l0aW9uRHJhd2FibGUoQ29sb3JEcmF3YWJsZShzdGFydENvbG9yKSwgQ29sb3JEcmF3YWJsZShlbmRDb2xvcikpCiAgICB9CgogICAgZnVuIGNyZWF0ZVRyYW5zaXRpb25EcmF3YWJsZShzdGFydDogRHJhd2FibGUsIGVuZDogRHJhd2FibGUpOiBUcmFuc2l0aW9uRHJhd2FibGUgewogICAgICAgIHZhbCBkcmF3YWJsZXMgPSBhcnJheU9mTnVsbHM8RHJhd2FibGU+KDIpCgogICAgICAgIGRyYXdhYmxlc1swXSA9IHN0YXJ0CiAgICAgICAgZHJhd2FibGVzWzFdID0gZW5kCgogICAgICAgIHJldHVybiBUcmFuc2l0aW9uRHJhd2FibGUoZHJhd2FibGVzKQogICAgfQoKfQoKZnVuIERyYXdhYmxlLnNldFRpbnRMaXN0TXV0YXRlKAogICAgdGludDogQ29sb3JTdGF0ZUxpc3QsCiAgICB0aW50TW9kZTogUG9ydGVyRHVmZi5Nb2RlID0gUG9ydGVyRHVmZi5Nb2RlLlNSQ19BVE9QCikgewogICAgdmFsIHdyYXBwZWREcmF3YWJsZSA9IERyYXdhYmxlQ29tcGF0LndyYXAodGhpcykKICAgIHdyYXBwZWREcmF3YWJsZS5tdXRhdGUoKQogICAgRHJhd2FibGVDb21wYXQuc2V0VGludE1vZGUod3JhcHBlZERyYXdhYmxlLCB0aW50TW9kZSkKICAgIERyYXdhYmxlQ29tcGF0LnNldFRpbnRMaXN0KHdyYXBwZWREcmF3YWJsZSwgdGludCkKfQoKZnVuIERyYXdhYmxlLnNldFRpbnRNdXRhdGUoCiAgICBAQ29sb3JJbnQgdGludDogSW50LAogICAgdGludE1vZGU6IFBvcnRlckR1ZmYuTW9kZSA9IFBvcnRlckR1ZmYuTW9kZS5TUkNfQVRPUAopIHsKICAgIHZhbCB3cmFwcGVkRHJhd2FibGUgPSBEcmF3YWJsZUNvbXBhdC53cmFwKHRoaXMpCiAgICB3cmFwcGVkRHJhd2FibGUubXV0YXRlKCkKICAgIERyYXdhYmxlQ29tcGF0LnNldFRpbnRNb2RlKHdyYXBwZWREcmF3YWJsZSwgdGludE1vZGUpCiAgICBEcmF3YWJsZUNvbXBhdC5zZXRUaW50KHdyYXBwZWREcmF3YWJsZSwgdGludCkKfQ==
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import android.content.res.ColorStateList
+import android.graphics.PorterDuff
+import android.graphics.drawable.ColorDrawable
+import android.graphics.drawable.Drawable
+import android.graphics.drawable.TransitionDrawable
+import androidx.annotation.ColorInt
+import androidx.core.graphics.drawable.DrawableCompat
+
+/**
+ * @author Karim Abou Zeid (kabouzeid)
+ */
+@Suppress("unused")
+object DrawableUtils {
+
+    fun createTransitionDrawable(
+        @ColorInt startColor: Int,
+        @ColorInt endColor: Int
+    ): TransitionDrawable {
+        return createTransitionDrawable(ColorDrawable(startColor), ColorDrawable(endColor))
+    }
+
+    fun createTransitionDrawable(start: Drawable, end: Drawable): TransitionDrawable {
+        val drawables = arrayOfNulls<Drawable>(2)
+
+        drawables[0] = start
+        drawables[1] = end
+
+        return TransitionDrawable(drawables)
+    }
+
+}
+
+fun Drawable.setTintListMutate(
+    tint: ColorStateList,
+    tintMode: PorterDuff.Mode = PorterDuff.Mode.SRC_ATOP
+) {
+    val wrappedDrawable = DrawableCompat.wrap(this)
+    wrappedDrawable.mutate()
+    DrawableCompat.setTintMode(wrappedDrawable, tintMode)
+    DrawableCompat.setTintList(wrappedDrawable, tint)
+}
+
+fun Drawable.setTintMutate(
+    @ColorInt tint: Int,
+    tintMode: PorterDuff.Mode = PorterDuff.Mode.SRC_ATOP
+) {
+    val wrappedDrawable = DrawableCompat.wrap(this)
+    wrappedDrawable.mutate()
+    DrawableCompat.setTintMode(wrappedDrawable, tintMode)
+    DrawableCompat.setTint(wrappedDrawable, tint)
+}

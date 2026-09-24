@@ -1,1 +1,13 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZAoKZW51bSBjbGFzcyBDbG91ZFN0b3JhZ2VUeXBlIHsKICAgIFdFQkRBViwKICAgIFMzOwoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGZ1biBmcm9tKHZhbHVlOiBTdHJpbmc/KTogQ2xvdWRTdG9yYWdlVHlwZSB7CiAgICAgICAgICAgIHJldHVybiBlbnRyaWVzLmZpcnN0T3JOdWxsIHsgaXQubmFtZS5lcXVhbHModmFsdWUsIGlnbm9yZUNhc2UgPSB0cnVlKSB9ID86IFdFQkRBVgogICAgICAgIH0KICAgIH0KfQoK
+package io.legado.app.lib.cloud
+
+enum class CloudStorageType {
+    WEBDAV,
+    S3;
+
+    companion object {
+        fun from(value: String?): CloudStorageType {
+            return entries.firstOrNull { it.name.equals(value, ignoreCase = true) } ?: WEBDAV
+        }
+    }
+}
+

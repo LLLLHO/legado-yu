@@ -1,1 +1,33 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uRmlsdGVySW5wdXRTdHJlYW07CmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbTsKCi8qKgogKiBBIHdyYXBwZXIgY2xhc3MgZm9yIGNsb3NpbmcgYSBBbmRyb2lkWmlwRmlsZSBvYmplY3Qgd2hlbiB0aGUgSW5wdXRTdHJlYW0gZGVyaXZlZAogKiBmcm9tIGl0IGlzIGNsb3NlZC4KICoKICogQGF1dGhvciB0dG9wYWxvdgogKi8KcHVibGljIGNsYXNzIFJlc291cmNlSW5wdXRTdHJlYW0gZXh0ZW5kcyBGaWx0ZXJJbnB1dFN0cmVhbSB7CgogICAgLy9wcml2YXRlIGZpbmFsIFppcEZpbGUgemlwRmlsZTsKCiAgICAvKioKICAgICAqIENvbnN0cnVjdG9yLgogICAgICoKICAgICAqIEBwYXJhbSBpbiBUaGUgSW5wdXRTdHJlYW0gb2JqZWN0LgogICAgICovCiAgICBwdWJsaWMgUmVzb3VyY2VJbnB1dFN0cmVhbShJbnB1dFN0cmVhbSBpbikgewogICAgICAgIHN1cGVyKGluKTsKICAgICAgICAvL3RoaXMuemlwRmlsZSA9IHppcEZpbGU7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgdm9pZCBjbG9zZSgpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgc3VwZXIuY2xvc2UoKTsKCiAgICAgICAgLy96aXBGaWxlLmNsb3NlKCk7CiAgICB9Cn0K
+package me.ag2s.epublib.domain;
+
+import java.io.FilterInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+
+/**
+ * A wrapper class for closing a AndroidZipFile object when the InputStream derived
+ * from it is closed.
+ *
+ * @author ttopalov
+ */
+public class ResourceInputStream extends FilterInputStream {
+
+    //private final ZipFile zipFile;
+
+    /**
+     * Constructor.
+     *
+     * @param in The InputStream object.
+     */
+    public ResourceInputStream(InputStream in) {
+        super(in);
+        //this.zipFile = zipFile;
+    }
+
+    @Override
+    public void close() throws IOException {
+        super.close();
+
+        //zipFile.close();
+    }
+}

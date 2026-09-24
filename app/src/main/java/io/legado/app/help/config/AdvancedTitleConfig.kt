@@ -1,1 +1,262 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBjb20uYWlyYm5iLmxvdHRpZS5Mb3R0aWVDb21wb3NpdGlvbkZhY3RvcnkKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5zdHJlYW0uSnNvblJlYWRlcgppbXBvcnQgY29tLmdvb2dsZS5nc29uLnN0cmVhbS5Kc29uVG9rZW4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuUHJlZmVyS2V5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uT2JqZWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZJbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZlN0cmluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wdXRQcmVmSW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnB1dFByZWZTdHJpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucmVtb3ZlUHJlZgppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdAppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uU3RyaW5nUmVhZGVyCgpvYmplY3QgQWR2YW5jZWRUaXRsZUNvbmZpZyB7CgogICAgY29uc3QgdmFsIFRJVExFX01PREVfQURWQU5DRUQgPSAzCiAgICBjb25zdCB2YWwgU1BMSVRfREVMSU1JVEVSID0gMAogICAgY29uc3QgdmFsIFNQTElUX1JFR0VYID0gMQogICAgY29uc3QgdmFsIExPVFRJRV9CTE9DS19ST0xFID0gImFkdmFuY2VkX3RpdGxlX2xvdHRpZSIKICAgIGNvbnN0IHZhbCBERUZBVUxUX0hFSUdIVF9GQUNUT1IgPSA1NQogICAgcHJpdmF0ZSBjb25zdCB2YWwgQk9PS19SVUxFX0tFWSA9ICJhZHZhbmNlZFRpdGxlUnVsZSIKCiAgICBkYXRhIGNsYXNzIFNwbGl0UnVsZSgKICAgICAgICB2YWwgbW9kZTogSW50ID0gU1BMSVRfREVMSU1JVEVSLAogICAgICAgIHZhbCBkZWxpbWl0ZXI6IFN0cmluZyA9ICIgIiwKICAgICAgICB2YWwgcmVnZXg6IFN0cmluZyA9IERFRkFVTFRfUkVHRVgKICAgICkKCiAgICBkYXRhIGNsYXNzIFBhcnRzKAogICAgICAgIHZhbCB0aXRsZTogU3RyaW5nLAogICAgICAgIHZhbCBzMTogU3RyaW5nLAogICAgICAgIHZhbCBzMjogU3RyaW5nCiAgICApCgogICAgdmFyIGdsb2JhbFJ1bGU6IFNwbGl0UnVsZQogICAgICAgIGdldCgpID0gYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LmFkdmFuY2VkVGl0bGVDb25maWcpCiAgICAgICAgICAgID8ubGV0IHsgR1NPTi5mcm9tSnNvbk9iamVjdDxTcGxpdFJ1bGU+KGl0KS5nZXRPck51bGwoKSB9CiAgICAgICAgICAgID86IFNwbGl0UnVsZSgpCiAgICAgICAgc2V0KHZhbHVlKSB7CiAgICAgICAgICAgIGFwcEN0eC5wdXRQcmVmU3RyaW5nKFByZWZlcktleS5hZHZhbmNlZFRpdGxlQ29uZmlnLCBHU09OLnRvSnNvbih2YWx1ZSkpCiAgICAgICAgfQoKICAgIHZhciBsb3R0aWVKc29uOiBTdHJpbmc/CiAgICAgICAgZ2V0KCkgewogICAgICAgICAgICAvLyBOZXZlciBzZXJ2ZSBtdWx0aS1LQiBMb3R0aWUgZnJvbSBwcmVmcyAob3Blbi1ib29rIE9PTSBwb2lzb24pLgogICAgICAgICAgICBpZiAoYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LmFkdmFuY2VkVGl0bGVMb3R0aWVKc29uKSAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBhcHBDdHgucmVtb3ZlUHJlZihQcmVmZXJLZXkuYWR2YW5jZWRUaXRsZUxvdHRpZUpzb24pCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICB9CiAgICAgICAgc2V0KEBTdXBwcmVzcygiVU5VU0VEX1BBUkFNRVRFUiIpIHZhbHVlKSB7CiAgICAgICAgICAgIGFwcEN0eC5yZW1vdmVQcmVmKFByZWZlcktleS5hZHZhbmNlZFRpdGxlTG90dGllSnNvbikKICAgICAgICB9CgogICAgdmFyIGxvdHRpZVBhdGg6IFN0cmluZz8KICAgICAgICBnZXQoKSA9IGFwcEN0eC5nZXRQcmVmU3RyaW5nKFByZWZlcktleS5hZHZhbmNlZFRpdGxlTG90dGllUGF0aCkKICAgICAgICBzZXQodmFsdWUpIHsKICAgICAgICAgICAgYXBwQ3R4LnB1dFByZWZTdHJpbmcoUHJlZmVyS2V5LmFkdmFuY2VkVGl0bGVMb3R0aWVQYXRoLCB2YWx1ZT8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0pCiAgICAgICAgfQoKICAgIHZhciBoZWlnaHRGYWN0b3I6IEludAogICAgICAgIGdldCgpID0gYXBwQ3R4LmdldFByZWZJbnQoUHJlZmVyS2V5LmFkdmFuY2VkVGl0bGVIZWlnaHRGYWN0b3IsIERFRkFVTFRfSEVJR0hUX0ZBQ1RPUikKICAgICAgICAgICAgLmNvZXJjZUluKDMwLCAxMjApCiAgICAgICAgc2V0KHZhbHVlKSB7CiAgICAgICAgICAgIGFwcEN0eC5wdXRQcmVmSW50KFByZWZlcktleS5hZHZhbmNlZFRpdGxlSGVpZ2h0RmFjdG9yLCB2YWx1ZS5jb2VyY2VJbigzMCwgMTIwKSkKICAgICAgICB9CgogICAgZnVuIGJvb2tSdWxlKGJvb2s6IEJvb2s/KTogU3BsaXRSdWxlPyB7CiAgICAgICAgdmFsIHZhbHVlID0gYm9vaz8uZ2V0VmFyaWFibGUoQk9PS19SVUxFX0tFWSk/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9ID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIEdTT04uZnJvbUpzb25PYmplY3Q8U3BsaXRSdWxlPih2YWx1ZSkuZ2V0T3JOdWxsKCkKICAgIH0KCiAgICBmdW4gc2V0Qm9va1J1bGUoYm9vazogQm9vaywgcnVsZTogU3BsaXRSdWxlPykgewogICAgICAgIGJvb2sucHV0VmFyaWFibGUoQk9PS19SVUxFX0tFWSwgcnVsZT8ubGV0IHsgR1NPTi50b0pzb24oaXQpIH0pCiAgICB9CgogICAgZnVuIGVmZmVjdGl2ZVJ1bGUoYm9vazogQm9vaz8pOiBTcGxpdFJ1bGUgPSBib29rUnVsZShib29rKSA/OiBnbG9iYWxSdWxlCgogICAgZnVuIHNwbGl0KHRpdGxlOiBTdHJpbmcsIGJvb2s6IEJvb2s/ID0gbnVsbCk6IFBhcnRzIHsKICAgICAgICB2YWwgY2xlYW5UaXRsZSA9IHRpdGxlLnRyaW0oKQogICAgICAgIHZhbCBydWxlID0gZWZmZWN0aXZlUnVsZShib29rKQogICAgICAgIHJldHVybiBzcGxpdChjbGVhblRpdGxlLCBydWxlKQogICAgfQoKICAgIGZ1biBzcGxpdCh0aXRsZTogU3RyaW5nLCBydWxlOiBTcGxpdFJ1bGUpOiBQYXJ0cyB7CiAgICAgICAgdmFsIGNsZWFuVGl0bGUgPSB0aXRsZS50cmltKCkKICAgICAgICByZXR1cm4gd2hlbiAocnVsZS5tb2RlKSB7CiAgICAgICAgICAgIFNQTElUX1JFR0VYIC0+IHNwbGl0QnlSZWdleChjbGVhblRpdGxlLCBydWxlLnJlZ2V4KQogICAgICAgICAgICBlbHNlIC0+IHNwbGl0QnlEZWxpbWl0ZXIoY2xlYW5UaXRsZSwgcnVsZS5kZWxpbWl0ZXIpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biByZW5kZXJMb3R0aWVKc29uKGJvb2s6IEJvb2ssIHRpdGxlOiBTdHJpbmcpOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gcmVuZGVyTG90dGllRG9jdW1lbnQoYm9vaywgdGl0bGUpPy5qc29uCiAgICB9CgogICAgZnVuIHJlbmRlclZhbGlkTG90dGllSnNvbihib29rOiBCb29rLCB0aXRsZTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIHJlbmRlclZhbGlkTG90dGllRG9jdW1lbnQoYm9vaywgdGl0bGUpPy5qc29uCiAgICB9CgogICAgaW50ZXJuYWwgZnVuIHJlbmRlckxvdHRpZURvY3VtZW50KGJvb2s6IEJvb2ssIHRpdGxlOiBTdHJpbmcpOiBQcmVwYXJlZExvdHRpZVRlbXBsYXRlPyB7CiAgICAgICAgdmFsIHJhdyA9IHJhd1RlbXBsYXRlKCkgPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgcHJlcGFyZWQgPSBMb3R0aWVEZXJpdmVkUmVzb3VyY2VDYWNoZS5wcmVwYXJlKHJhdykKICAgICAgICByZXR1cm4gcHJlcGFyZWQuY29weShqc29uID0gcmVwbGFjZVZhcmlhYmxlcyhwcmVwYXJlZC5qc29uLCBib29rLCB0aXRsZSkpCiAgICB9CgogICAgaW50ZXJuYWwgZnVuIHJlbmRlclZhbGlkTG90dGllRG9jdW1lbnQoYm9vazogQm9vaywgdGl0bGU6IFN0cmluZyk6IFByZXBhcmVkTG90dGllVGVtcGxhdGU/IHsKICAgICAgICB2YWwgcmF3ID0gcmF3VGVtcGxhdGUoKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBwcmVwYXJlZCA9IExvdHRpZURlcml2ZWRSZXNvdXJjZUNhY2hlLnByZXBhcmUocmF3KQogICAgICAgIHZhbCByZW5kZXJlZCA9IHByZXBhcmVkLmNvcHkoanNvbiA9IHJlcGxhY2VWYXJpYWJsZXMocHJlcGFyZWQuanNvbiwgYm9vaywgdGl0bGUpKQogICAgICAgIGlmIChyZW5kZXJlZC5qc29uLmlzTm90QmxhbmsoKSAmJiBoYXNSZW5kZXJhYmxlTGF5ZXJzKHJlbmRlcmVkLmpzb24pKSByZXR1cm4gcmVuZGVyZWQKICAgICAgICBpZiAoIXByZXBhcmVkLmRlcml2ZWQpIHJldHVybiBudWxsCiAgICAgICAgdmFsIG9yaWdpbmFsID0gcmVwbGFjZVZhcmlhYmxlcyhyYXcsIGJvb2ssIHRpdGxlKQogICAgICAgIHJldHVybiBvcmlnaW5hbC50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgJiYgaGFzUmVuZGVyYWJsZUxheWVycyhpdCkgfQogICAgICAgICAgICA/LmxldCg6OlByZXBhcmVkTG90dGllVGVtcGxhdGUpCiAgICB9CgogICAgZnVuIGlzVmFsaWRMb3R0aWVKc29uKGpzb246IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBvYmogPSBKU09OT2JqZWN0KGpzb24pCiAgICAgICAgICAgIG9iai5oYXMoImxheWVycyIpICYmCiAgICAgICAgICAgICAgICBvYmoub3B0SlNPTkFycmF5KCJsYXllcnMiKSAhPSBudWxsICYmCiAgICAgICAgICAgICAgICBMb3R0aWVDb21wb3NpdGlvbkZhY3RvcnkuZnJvbUpzb25TdHJpbmdTeW5jKAogICAgICAgICAgICAgICAgICAgIGpzb24sCiAgICAgICAgICAgICAgICAgICAgbnVsbAogICAgICAgICAgICAgICAgKS52YWx1ZSAhPSBudWxsCiAgICAgICAgfS5nZXRPckRlZmF1bHQoZmFsc2UpCiAgICB9CgogICAgZnVuIGhhc1JlbmRlcmFibGVMYXllcnMoanNvbjogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgSnNvblJlYWRlcihTdHJpbmdSZWFkZXIoanNvbikpLnVzZSB7IHJlYWRlciAtPgogICAgICAgICAgICAgICAgdmFyIGhhc0xheWVyID0gZmFsc2UKICAgICAgICAgICAgICAgIHZhciBhbGxMYXllcnNBcmVPYmplY3RzID0gdHJ1ZQogICAgICAgICAgICAgICAgcmVhZGVyLmJlZ2luT2JqZWN0KCkKICAgICAgICAgICAgICAgIHdoaWxlIChyZWFkZXIuaGFzTmV4dCgpKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKHJlYWRlci5uZXh0TmFtZSgpID09ICJsYXllcnMiKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHJlYWRlci5iZWdpbkFycmF5KCkKICAgICAgICAgICAgICAgICAgICAgICAgd2hpbGUgKHJlYWRlci5oYXNOZXh0KCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChyZWFkZXIucGVlaygpICE9IEpzb25Ub2tlbi5CRUdJTl9PQkpFQ1QpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbGxMYXllcnNBcmVPYmplY3RzID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlYWRlci5za2lwVmFsdWUoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaGFzTGF5ZXIgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgcmVhZGVyLmVuZEFycmF5KCkKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICByZWFkZXIuc2tpcFZhbHVlKCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZWFkZXIuZW5kT2JqZWN0KCkKICAgICAgICAgICAgICAgIGhhc0xheWVyICYmIGFsbExheWVyc0FyZU9iamVjdHMgJiYgcmVhZGVyLnBlZWsoKSA9PSBKc29uVG9rZW4uRU5EX0RPQ1VNRU5UCiAgICAgICAgICAgIH0KICAgICAgICB9LmdldE9yRGVmYXVsdChmYWxzZSkKICAgIH0KCiAgICBmdW4gcHJldmlldyh0aXRsZTogU3RyaW5nLCBib29rOiBCb29rPyA9IG51bGwpOiBTdHJpbmcgewogICAgICAgIHZhbCBwYXJ0cyA9IHNwbGl0KHRpdGxlLCBib29rKQogICAgICAgIHJldHVybiBhcHBDdHguZ2V0U3RyaW5nKAogICAgICAgICAgICBSLnN0cmluZy5hZHZhbmNlZF90aXRsZV9wcmV2aWV3X3RlbXBsYXRlLAogICAgICAgICAgICBwYXJ0cy5zMS5pZkJsYW5rIHsgYXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5lbXB0eSkgfSwKICAgICAgICAgICAgcGFydHMuczIuaWZCbGFuayB7IGFwcEN0eC5nZXRTdHJpbmcoUi5zdHJpbmcuZW1wdHkpIH0KICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3BsaXRCeURlbGltaXRlcih0aXRsZTogU3RyaW5nLCBkZWxpbWl0ZXI6IFN0cmluZyk6IFBhcnRzIHsKICAgICAgICB2YWwgbWFyayA9IGRlbGltaXRlci5pZkVtcHR5IHsgIiAiIH0KICAgICAgICB2YWwgaW5kZXggPSBpZiAobWFyay5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgdGl0bGUuaW5kZXhPZkZpcnN0IHsgaXQuaXNXaGl0ZXNwYWNlKCkgfHwgaXQgPT0gJ+OAgCcgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRpdGxlLmluZGV4T2YobWFyaykKICAgICAgICB9CiAgICAgICAgaWYgKGluZGV4IDwgMCkgcmV0dXJuIHNwbGl0QnlSZWdleCh0aXRsZSwgREVGQVVMVF9SRUdFWCkKICAgICAgICB2YWwgZW5kID0gaWYgKG1hcmsuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHZhciBuZXh0ID0gaW5kZXgKICAgICAgICAgICAgd2hpbGUgKG5leHQgPCB0aXRsZS5sZW5ndGggJiYgKHRpdGxlW25leHRdLmlzV2hpdGVzcGFjZSgpIHx8IHRpdGxlW25leHRdID09ICfjgIAnKSkgbmV4dCsrCiAgICAgICAgICAgIG5leHQKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBpbmRleCArIG1hcmsubGVuZ3RoCiAgICAgICAgfQogICAgICAgIHZhbCBzMSA9IHRpdGxlLnN1YnN0cmluZygwLCBpbmRleCkudHJpbSgpCiAgICAgICAgdmFsIHMyID0gdGl0bGUuc3Vic3RyaW5nKGVuZC5jb2VyY2VBdE1vc3QodGl0bGUubGVuZ3RoKSkudHJpbSgpCiAgICAgICAgcmV0dXJuIGlmIChzMS5pc0JsYW5rKCkgfHwgczIuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIFBhcnRzKHRpdGxlLCAiIiwgdGl0bGUpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgUGFydHModGl0bGUsIHMxLCBzMikKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3BsaXRCeVJlZ2V4KHRpdGxlOiBTdHJpbmcsIHJlZ2V4OiBTdHJpbmcpOiBQYXJ0cyB7CiAgICAgICAgdmFsIHBhdHRlcm4gPSByZWdleC5pZkJsYW5rIHsgREVGQVVMVF9SRUdFWCB9CiAgICAgICAgdmFsIG1hdGNoID0gcnVuQ2F0Y2hpbmcgeyBSZWdleChwYXR0ZXJuKS5maW5kKHRpdGxlKSB9LmdldE9yTnVsbCgpCiAgICAgICAgaWYgKG1hdGNoICE9IG51bGwpIHsKICAgICAgICAgICAgdmFsIGdyb3VwcyA9IG1hdGNoLmdyb3VwcwogICAgICAgICAgICB2YWwgbmFtZWRHcm91cHMgPSBncm91cHMgYXM/IE1hdGNoTmFtZWRHcm91cENvbGxlY3Rpb24KICAgICAgICAgICAgdmFsIG5hbWVkUzEgPSBydW5DYXRjaGluZyB7IG5hbWVkR3JvdXBzPy5nZXQoInMxIik/LnZhbHVlIH0uZ2V0T3JOdWxsKCkKICAgICAgICAgICAgdmFsIG5hbWVkUzIgPSBydW5DYXRjaGluZyB7IG5hbWVkR3JvdXBzPy5nZXQoInMyIik/LnZhbHVlIH0uZ2V0T3JOdWxsKCkKICAgICAgICAgICAgdmFsIHMxID0gKG5hbWVkUzEgPzogZ3JvdXBzLmdldE9yTnVsbCgxKT8udmFsdWUpLm9yRW1wdHkoKS50cmltKCkKICAgICAgICAgICAgdmFsIHMyID0gKG5hbWVkUzIgPzogZ3JvdXBzLmdldE9yTnVsbCgyKT8udmFsdWUpLm9yRW1wdHkoKS50cmltKCkKICAgICAgICAgICAgaWYgKHMxLmlzTm90QmxhbmsoKSAmJiBzMi5pc05vdEJsYW5rKCkpIHJldHVybiBQYXJ0cyh0aXRsZSwgczEsIHMyKQogICAgICAgIH0KICAgICAgICByZXR1cm4gUGFydHModGl0bGUsICIiLCB0aXRsZSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBNYXRjaEdyb3VwQ29sbGVjdGlvbi5nZXRPck51bGwoaW5kZXg6IEludCk6IE1hdGNoR3JvdXA/IHsKICAgICAgICByZXR1cm4gaWYgKGluZGV4IGluIDAgdW50aWwgc2l6ZSkgZ2V0KGluZGV4KSBlbHNlIG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXBsYWNlVmFyaWFibGVzKAogICAgICAgIHNvdXJjZTogU3RyaW5nLAogICAgICAgIGJvb2s6IEJvb2ssCiAgICAgICAgdGl0bGU6IFN0cmluZwogICAgKTogU3RyaW5nIHsKICAgICAgICB2YWwgcGFydHMgPSBzcGxpdCh0aXRsZSwgYm9vaykKICAgICAgICByZXR1cm4gcmVwbGFjZVRlbXBsYXRlVmFyaWFibGVzKHNvdXJjZSwgdmFyaWFibGVzKGJvb2ssIHBhcnRzKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByYXdUZW1wbGF0ZSgpOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gQWR2YW5jZWRUaXRsZVBhY2thZ2VNYW5hZ2VyLmN1cnJlbnRUZW1wbGF0ZSgpCiAgICAgICAgICAgID86IGxvdHRpZVBhdGg/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9Py5sZXQgeyBwYXRoIC0+CiAgICAgICAgICAgICAgICBydW5DYXRjaGluZyB7IEZpbGUocGF0aCkudGFrZUlmIHsgaXQuaXNGaWxlIH0/LnJlYWRUZXh0KCkgfS5nZXRPck51bGwoKQogICAgICAgICAgICB9CiAgICB9CgogICAgaW50ZXJuYWwgZnVuIHJlcGxhY2VUZW1wbGF0ZVZhcmlhYmxlcygKICAgICAgICBzb3VyY2U6IFN0cmluZywKICAgICAgICB2YXJpYWJsZXM6IE1hcDxTdHJpbmcsIFN0cmluZz4KICAgICk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHZhcmlhYmxlcy5lbnRyaWVzLmZvbGQoc291cmNlKSB7IHZhbHVlLCBlbnRyeSAtPgogICAgICAgICAgICB2YWwgcmVwbGFjZW1lbnQgPSBHU09OLnRvSnNvbihlbnRyeS52YWx1ZSkubGV0IHsgZW5jb2RlZCAtPgogICAgICAgICAgICAgICAgaWYgKGVuY29kZWQubGVuZ3RoID49IDIgJiYgZW5jb2RlZC5maXJzdCgpID09ICciJyAmJiBlbmNvZGVkLmxhc3QoKSA9PSAnIicpIHsKICAgICAgICAgICAgICAgICAgICBlbmNvZGVkLnN1YnN0cmluZygxLCBlbmNvZGVkLmxhc3RJbmRleCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgZW50cnkudmFsdWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWx1ZQogICAgICAgICAgICAgICAgLnJlcGxhY2UoIlwkeyR7ZW50cnkua2V5fX0iLCByZXBsYWNlbWVudCkKICAgICAgICAgICAgICAgIC5yZXBsYWNlKCJ7eyR7ZW50cnkua2V5fX19IiwgcmVwbGFjZW1lbnQpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHZhcmlhYmxlcyhib29rOiBCb29rLCBwYXJ0czogUGFydHMpOiBNYXA8U3RyaW5nLCBTdHJpbmc+IHsKICAgICAgICByZXR1cm4gbWFwT2YoCiAgICAgICAgICAgICJ0aXRsZSIgdG8gcGFydHMudGl0bGUsCiAgICAgICAgICAgICJzMSIgdG8gcGFydHMuczEsCiAgICAgICAgICAgICJzMiIgdG8gcGFydHMuczIsCiAgICAgICAgICAgICJib29rTmFtZSIgdG8gYm9vay5uYW1lLAogICAgICAgICAgICAiYXV0aG9yIiB0byBib29rLmF1dGhvcgogICAgICAgICkKICAgIH0KCiAgICBjb25zdCB2YWwgREVGQVVMVF9SRUdFWCA9ICJeXFxzKijnrKxcXFMrW+eroOiKguWbnuWNt+mDqOevh+mbhl0pXFxzKyguKz8pXFxzKiQiCgp9Cg==
+package io.legado.app.help.config
+
+import io.legado.app.R
+import com.airbnb.lottie.LottieCompositionFactory
+import com.google.gson.stream.JsonReader
+import com.google.gson.stream.JsonToken
+import io.legado.app.constant.PreferKey
+import io.legado.app.data.entities.Book
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.getPrefInt
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.putPrefInt
+import io.legado.app.utils.putPrefString
+import io.legado.app.utils.removePref
+import org.json.JSONObject
+import splitties.init.appCtx
+import java.io.File
+import java.io.StringReader
+
+object AdvancedTitleConfig {
+
+    const val TITLE_MODE_ADVANCED = 3
+    const val SPLIT_DELIMITER = 0
+    const val SPLIT_REGEX = 1
+    const val LOTTIE_BLOCK_ROLE = "advanced_title_lottie"
+    const val DEFAULT_HEIGHT_FACTOR = 55
+    private const val BOOK_RULE_KEY = "advancedTitleRule"
+
+    data class SplitRule(
+        val mode: Int = SPLIT_DELIMITER,
+        val delimiter: String = " ",
+        val regex: String = DEFAULT_REGEX
+    )
+
+    data class Parts(
+        val title: String,
+        val s1: String,
+        val s2: String
+    )
+
+    var globalRule: SplitRule
+        get() = appCtx.getPrefString(PreferKey.advancedTitleConfig)
+            ?.let { GSON.fromJsonObject<SplitRule>(it).getOrNull() }
+            ?: SplitRule()
+        set(value) {
+            appCtx.putPrefString(PreferKey.advancedTitleConfig, GSON.toJson(value))
+        }
+
+    var lottieJson: String?
+        get() {
+            // Never serve multi-KB Lottie from prefs (open-book OOM poison).
+            if (appCtx.getPrefString(PreferKey.advancedTitleLottieJson) != null) {
+                appCtx.removePref(PreferKey.advancedTitleLottieJson)
+            }
+            return null
+        }
+        set(@Suppress("UNUSED_PARAMETER") value) {
+            appCtx.removePref(PreferKey.advancedTitleLottieJson)
+        }
+
+    var lottiePath: String?
+        get() = appCtx.getPrefString(PreferKey.advancedTitleLottiePath)
+        set(value) {
+            appCtx.putPrefString(PreferKey.advancedTitleLottiePath, value?.takeIf { it.isNotBlank() })
+        }
+
+    var heightFactor: Int
+        get() = appCtx.getPrefInt(PreferKey.advancedTitleHeightFactor, DEFAULT_HEIGHT_FACTOR)
+            .coerceIn(30, 120)
+        set(value) {
+            appCtx.putPrefInt(PreferKey.advancedTitleHeightFactor, value.coerceIn(30, 120))
+        }
+
+    fun bookRule(book: Book?): SplitRule? {
+        val value = book?.getVariable(BOOK_RULE_KEY)?.takeIf { it.isNotBlank() } ?: return null
+        return GSON.fromJsonObject<SplitRule>(value).getOrNull()
+    }
+
+    fun setBookRule(book: Book, rule: SplitRule?) {
+        book.putVariable(BOOK_RULE_KEY, rule?.let { GSON.toJson(it) })
+    }
+
+    fun effectiveRule(book: Book?): SplitRule = bookRule(book) ?: globalRule
+
+    fun split(title: String, book: Book? = null): Parts {
+        val cleanTitle = title.trim()
+        val rule = effectiveRule(book)
+        return split(cleanTitle, rule)
+    }
+
+    fun split(title: String, rule: SplitRule): Parts {
+        val cleanTitle = title.trim()
+        return when (rule.mode) {
+            SPLIT_REGEX -> splitByRegex(cleanTitle, rule.regex)
+            else -> splitByDelimiter(cleanTitle, rule.delimiter)
+        }
+    }
+
+    fun renderLottieJson(book: Book, title: String): String? {
+        return renderLottieDocument(book, title)?.json
+    }
+
+    fun renderValidLottieJson(book: Book, title: String): String? {
+        return renderValidLottieDocument(book, title)?.json
+    }
+
+    internal fun renderLottieDocument(book: Book, title: String): PreparedLottieTemplate? {
+        val raw = rawTemplate() ?: return null
+        val prepared = LottieDerivedResourceCache.prepare(raw)
+        return prepared.copy(json = replaceVariables(prepared.json, book, title))
+    }
+
+    internal fun renderValidLottieDocument(book: Book, title: String): PreparedLottieTemplate? {
+        val raw = rawTemplate() ?: return null
+        val prepared = LottieDerivedResourceCache.prepare(raw)
+        val rendered = prepared.copy(json = replaceVariables(prepared.json, book, title))
+        if (rendered.json.isNotBlank() && hasRenderableLayers(rendered.json)) return rendered
+        if (!prepared.derived) return null
+        val original = replaceVariables(raw, book, title)
+        return original.takeIf { it.isNotBlank() && hasRenderableLayers(it) }
+            ?.let(::PreparedLottieTemplate)
+    }
+
+    fun isValidLottieJson(json: String): Boolean {
+        return runCatching {
+            val obj = JSONObject(json)
+            obj.has("layers") &&
+                obj.optJSONArray("layers") != null &&
+                LottieCompositionFactory.fromJsonStringSync(
+                    json,
+                    null
+                ).value != null
+        }.getOrDefault(false)
+    }
+
+    fun hasRenderableLayers(json: String): Boolean {
+        return runCatching {
+            JsonReader(StringReader(json)).use { reader ->
+                var hasLayer = false
+                var allLayersAreObjects = true
+                reader.beginObject()
+                while (reader.hasNext()) {
+                    if (reader.nextName() == "layers") {
+                        reader.beginArray()
+                        while (reader.hasNext()) {
+                            if (reader.peek() != JsonToken.BEGIN_OBJECT) {
+                                allLayersAreObjects = false
+                            }
+                            reader.skipValue()
+                            hasLayer = true
+                        }
+                        reader.endArray()
+                    } else {
+                        reader.skipValue()
+                    }
+                }
+                reader.endObject()
+                hasLayer && allLayersAreObjects && reader.peek() == JsonToken.END_DOCUMENT
+            }
+        }.getOrDefault(false)
+    }
+
+    fun preview(title: String, book: Book? = null): String {
+        val parts = split(title, book)
+        return appCtx.getString(
+            R.string.advanced_title_preview_template,
+            parts.s1.ifBlank { appCtx.getString(R.string.empty) },
+            parts.s2.ifBlank { appCtx.getString(R.string.empty) }
+        )
+    }
+
+    private fun splitByDelimiter(title: String, delimiter: String): Parts {
+        val mark = delimiter.ifEmpty { " " }
+        val index = if (mark.isBlank()) {
+            title.indexOfFirst { it.isWhitespace() || it == '　' }
+        } else {
+            title.indexOf(mark)
+        }
+        if (index < 0) return splitByRegex(title, DEFAULT_REGEX)
+        val end = if (mark.isBlank()) {
+            var next = index
+            while (next < title.length && (title[next].isWhitespace() || title[next] == '　')) next++
+            next
+        } else {
+            index + mark.length
+        }
+        val s1 = title.substring(0, index).trim()
+        val s2 = title.substring(end.coerceAtMost(title.length)).trim()
+        return if (s1.isBlank() || s2.isBlank()) {
+            Parts(title, "", title)
+        } else {
+            Parts(title, s1, s2)
+        }
+    }
+
+    private fun splitByRegex(title: String, regex: String): Parts {
+        val pattern = regex.ifBlank { DEFAULT_REGEX }
+        val match = runCatching { Regex(pattern).find(title) }.getOrNull()
+        if (match != null) {
+            val groups = match.groups
+            val namedGroups = groups as? MatchNamedGroupCollection
+            val namedS1 = runCatching { namedGroups?.get("s1")?.value }.getOrNull()
+            val namedS2 = runCatching { namedGroups?.get("s2")?.value }.getOrNull()
+            val s1 = (namedS1 ?: groups.getOrNull(1)?.value).orEmpty().trim()
+            val s2 = (namedS2 ?: groups.getOrNull(2)?.value).orEmpty().trim()
+            if (s1.isNotBlank() && s2.isNotBlank()) return Parts(title, s1, s2)
+        }
+        return Parts(title, "", title)
+    }
+
+    private fun MatchGroupCollection.getOrNull(index: Int): MatchGroup? {
+        return if (index in 0 until size) get(index) else null
+    }
+
+    private fun replaceVariables(
+        source: String,
+        book: Book,
+        title: String
+    ): String {
+        val parts = split(title, book)
+        return replaceTemplateVariables(source, variables(book, parts))
+    }
+
+    private fun rawTemplate(): String? {
+        return AdvancedTitlePackageManager.currentTemplate()
+            ?: lottiePath?.takeIf { it.isNotBlank() }?.let { path ->
+                runCatching { File(path).takeIf { it.isFile }?.readText() }.getOrNull()
+            }
+    }
+
+    internal fun replaceTemplateVariables(
+        source: String,
+        variables: Map<String, String>
+    ): String {
+        return variables.entries.fold(source) { value, entry ->
+            val replacement = GSON.toJson(entry.value).let { encoded ->
+                if (encoded.length >= 2 && encoded.first() == '"' && encoded.last() == '"') {
+                    encoded.substring(1, encoded.lastIndex)
+                } else {
+                    entry.value
+                }
+            }
+            value
+                .replace("\${${entry.key}}", replacement)
+                .replace("{{${entry.key}}}", replacement)
+        }
+    }
+
+    private fun variables(book: Book, parts: Parts): Map<String, String> {
+        return mapOf(
+            "title" to parts.title,
+            "s1" to parts.s1,
+            "s2" to parts.s2,
+            "bookName" to book.name,
+            "author" to book.author
+        )
+    }
+
+    const val DEFAULT_REGEX = "^\\s*(第\\S+[章节回卷部篇集])\\s+(.+?)\\s*$"
+
+}

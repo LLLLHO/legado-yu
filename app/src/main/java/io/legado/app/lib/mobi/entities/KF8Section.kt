@@ -1,1 +1,14 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIEtGOFNlY3Rpb24oCiAgICB2YWwgaW5kZXg6IEludCwKICAgIHZhbCBza2VsZXRvbjogU2tlbGV0b24sCiAgICB2YWwgZnJhZ3M6IExpc3Q8RnJhZ21lbnQ+LAogICAgdmFsIGZyYWdFbmQ6IEludCwKICAgIHZhbCBsZW5ndGg6IEludCwKICAgIHZhbCB0b3RhbExlbmd0aDogSW50LAogICAgdmFsIGhyZWY6IFN0cmluZywKICAgIHZhciBuZXh0OiBLRjhTZWN0aW9uPyA9IG51bGwKKSB7CiAgICB2YWwgbGluZWFyIGdldCgpID0gZnJhZ3MuaXNOb3RFbXB0eSgpCn0K
+package io.legado.app.lib.mobi.entities
+
+data class KF8Section(
+    val index: Int,
+    val skeleton: Skeleton,
+    val frags: List<Fragment>,
+    val fragEnd: Int,
+    val length: Int,
+    val totalLength: Int,
+    val href: String,
+    var next: KF8Section? = null
+) {
+    val linear get() = frags.isNotEmpty()
+}

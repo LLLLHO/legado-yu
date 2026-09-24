@@ -1,1 +1,137 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5EcmF3YWJsZVJlcwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5JZFJlcwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLlN0cmluZ1JlcwppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbkFycmF5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZCb29sZWFuCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZTdHJpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHV0UHJlZlN0cmluZwppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgpvYmplY3QgTWFpbkJvdHRvbU5hdkNvbmZpZyB7CgogICAgY29uc3QgdmFsIEtFWV9CT09LU0hFTEYgPSAiYm9va3NoZWxmIgogICAgY29uc3QgdmFsIEtFWV9ESVNDT1ZFUlkgPSAiZGlzY292ZXJ5IgogICAgY29uc3QgdmFsIEtFWV9SU1MgPSAicnNzIgogICAgY29uc3QgdmFsIEtFWV9SRUFEX1JFQ09SRCA9ICJyZWFkUmVjb3JkIgogICAgY29uc3QgdmFsIEtFWV9NWSA9ICJteSIKCiAgICBAS2VlcAogICAgZGF0YSBjbGFzcyBJdGVtU3RhdGUoCiAgICAgICAgdmFsIGtleTogU3RyaW5nLAogICAgICAgIHZhbCB2aXNpYmxlOiBCb29sZWFuID0gdHJ1ZQogICAgKQoKICAgIGRhdGEgY2xhc3MgSXRlbVNwZWMoCiAgICAgICAgdmFsIGtleTogU3RyaW5nLAogICAgICAgIEBTdHJpbmdSZXMgdmFsIHRpdGxlUmVzOiBJbnQsCiAgICAgICAgQElkUmVzIHZhbCBtZW51SWQ6IEludCwKICAgICAgICBARHJhd2FibGVSZXMgdmFsIGljb25SZXM6IEludCwKICAgICAgICB2YWwgZnJhZ21lbnRJZDogSW50LAogICAgICAgIHZhbCBsb2NrZWRWaXNpYmxlOiBCb29sZWFuID0gZmFsc2UKICAgICkKCiAgICB2YWwgc3BlY3MgPSBsaXN0T2YoCiAgICAgICAgSXRlbVNwZWMoS0VZX0JPT0tTSEVMRiwgUi5zdHJpbmcuYm9va3NoZWxmLCBSLmlkLm1lbnVfYm9va3NoZWxmLCBSLmRyYXdhYmxlLmljX2JvdHRvbV9ib29rcywgMCwgdHJ1ZSksCiAgICAgICAgSXRlbVNwZWMoS0VZX0RJU0NPVkVSWSwgUi5zdHJpbmcuZGlzY292ZXJ5LCBSLmlkLm1lbnVfZGlzY292ZXJ5LCBSLmRyYXdhYmxlLmljX2JvdHRvbV9leHBsb3JlLCAxKSwKICAgICAgICBJdGVtU3BlYyhLRVlfUlNTLCBSLnN0cmluZy5yc3MsIFIuaWQubWVudV9yc3MsIFIuZHJhd2FibGUuaWNfYm90dG9tX3Jzc19mZWVkLCAyKSwKICAgICAgICBJdGVtU3BlYyhLRVlfUkVBRF9SRUNPUkQsIFIuc3RyaW5nLnNpZGVfbmF2X3N0YXRzLCBSLmlkLm1lbnVfcmVhZF9yZWNvcmQsIFIuZHJhd2FibGUuaWNfYm90dG9tX3JlYWRfcmVjb3JkLCAzKSwKICAgICAgICBJdGVtU3BlYyhLRVlfTVksIFIuc3RyaW5nLm15LCBSLmlkLm1lbnVfbXlfY29uZmlnLCBSLmRyYXdhYmxlLmljX2JvdHRvbV9wZXJzb24sIDQsIHRydWUpCiAgICApCgogICAgdmFsIGRlZmF1bHRJdGVtczogTGlzdDxJdGVtU3RhdGU+CiAgICAgICAgZ2V0KCkgPSBzcGVjcy5tYXAgeyBJdGVtU3RhdGUoaXQua2V5LCB0cnVlKSB9CgogICAgZnVuIGl0ZW1zKCk6IExpc3Q8SXRlbVN0YXRlPiB7CiAgICAgICAgdmFsIHByZWZzID0gYXBwQ3R4LmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcwogICAgICAgIHZhbCBzdG9yZWQgPSBhcHBDdHguZ2V0UHJlZlN0cmluZyhQcmVmZXJLZXkubWFpbkJvdHRvbU5hdkl0ZW1zKQogICAgICAgIHZhbCByYXcgPSBpZiAoc3RvcmVkLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICBsZWdhY3lJbml0aWFsSXRlbXMoKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIEdTT04uZnJvbUpzb25BcnJheTxJdGVtU3RhdGU+KHN0b3JlZCkuZ2V0T3JEZWZhdWx0KGRlZmF1bHRJdGVtcykKICAgICAgICB9CiAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBub3JtYWxpemUocmF3KQogICAgICAgIGlmIChzdG9yZWQuaXNOdWxsT3JCbGFuaygpIHx8IG5vcm1hbGl6ZWQgIT0gcmF3KSB7CiAgICAgICAgICAgIHNhdmUobm9ybWFsaXplZCkKICAgICAgICB9IGVsc2UgaWYgKCFwcmVmcy5jb250YWlucyhQcmVmZXJLZXkubWFpbkJvdHRvbU5hdkl0ZW1zKSkgewogICAgICAgICAgICBzYXZlKG5vcm1hbGl6ZWQpCiAgICAgICAgfQogICAgICAgIHJldHVybiBub3JtYWxpemVkCiAgICB9CgogICAgZnVuIHZpc2libGVJdGVtcygpOiBMaXN0PEl0ZW1TdGF0ZT4gewogICAgICAgIHJldHVybiBpdGVtcygpLmZpbHRlciB7IGl0ZW0gLT4KICAgICAgICAgICAgaXRlbS52aXNpYmxlIHx8IHNwZWMoaXRlbS5rZXkpPy5sb2NrZWRWaXNpYmxlID09IHRydWUKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNhdmUoaXRlbXM6IExpc3Q8SXRlbVN0YXRlPikgewogICAgICAgIGFwcEN0eC5wdXRQcmVmU3RyaW5nKFByZWZlcktleS5tYWluQm90dG9tTmF2SXRlbXMsIEdTT04udG9Kc29uKG5vcm1hbGl6ZShpdGVtcykpKQogICAgfQoKICAgIGZ1biBzcGVjKGtleTogU3RyaW5nKTogSXRlbVNwZWM/IHsKICAgICAgICByZXR1cm4gc3BlY3MuZmlyc3RPck51bGwgeyBpdC5rZXkgPT0ga2V5IH0KICAgIH0KCiAgICBmdW4gc3BlY0Zvck1lbnVJZChASWRSZXMgbWVudUlkOiBJbnQpOiBJdGVtU3BlYz8gewogICAgICAgIHJldHVybiBzcGVjcy5maXJzdE9yTnVsbCB7IGl0Lm1lbnVJZCA9PSBtZW51SWQgfQogICAgfQoKICAgIGZ1biBzcGVjRm9yRnJhZ21lbnRJZChmcmFnbWVudElkOiBJbnQpOiBJdGVtU3BlYz8gewogICAgICAgIHJldHVybiBzcGVjcy5maXJzdE9yTnVsbCB7IGl0LmZyYWdtZW50SWQgPT0gZnJhZ21lbnRJZCB9CiAgICB9CgogICAgZnVuIGlzVmlzaWJsZShrZXk6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB2aXNpYmxlSXRlbXMoKS5hbnkgeyBpdC5rZXkgPT0ga2V5IH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBub3JtYWxpemUoaXRlbXM6IExpc3Q8SXRlbVN0YXRlPik6IExpc3Q8SXRlbVN0YXRlPiB7CiAgICAgICAgdmFsIGJ5S2V5ID0gaXRlbXMKICAgICAgICAgICAgLmZpbHRlciB7IHN0YXRlIC0+IHNwZWNzLmFueSB7IGl0LmtleSA9PSBzdGF0ZS5rZXkgfSB9CiAgICAgICAgICAgIC5kaXN0aW5jdEJ5IHsgaXQua2V5IH0KICAgICAgICAgICAgLmFzc29jaWF0ZUJ5IHsgaXQua2V5IH0KICAgICAgICB2YWwgb3JkZXJlZEtleXMgPSBidWlsZExpc3QgewogICAgICAgICAgICBpdGVtcy5mb3JFYWNoIHsgc3RhdGUgLT4KICAgICAgICAgICAgICAgIGlmIChzdGF0ZS5rZXkgIWluIHRoaXMgJiYgc3BlY3MuYW55IHsgaXQua2V5ID09IHN0YXRlLmtleSB9KSB7CiAgICAgICAgICAgICAgICAgICAgYWRkKHN0YXRlLmtleSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBzcGVjcy5mb3JFYWNoIHsgc3BlYyAtPgogICAgICAgICAgICAgICAgaWYgKHNwZWMua2V5ICFpbiB0aGlzKSBhZGQoc3BlYy5rZXkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG9yZGVyZWRLZXlzLm1hcE5vdE51bGwgeyBrZXkgLT4KICAgICAgICAgICAgdmFsIHNwZWMgPSBzcGVjKGtleSkgPzogcmV0dXJuQG1hcE5vdE51bGwgbnVsbAogICAgICAgICAgICB2YWwgdmlzaWJsZSA9IGlmIChzcGVjLmxvY2tlZFZpc2libGUpIHsKICAgICAgICAgICAgICAgIHRydWUKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGJ5S2V5W2tleV0/LnZpc2libGUgPzogdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIEl0ZW1TdGF0ZShrZXksIHZpc2libGUpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxlZ2FjeUluaXRpYWxJdGVtcygpOiBMaXN0PEl0ZW1TdGF0ZT4gewogICAgICAgIHZhbCBwcmVmcyA9IGFwcEN0eC5kZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMKICAgICAgICBmdW4gbGVnYWN5VmlzaWJsZShwcmVmS2V5OiBTdHJpbmcsIGRlZmF1bHRWYWx1ZTogQm9vbGVhbik6IEJvb2xlYW4gewogICAgICAgICAgICByZXR1cm4gaWYgKHByZWZzLmNvbnRhaW5zKHByZWZLZXkpKSB7CiAgICAgICAgICAgICAgICBhcHBDdHguZ2V0UHJlZkJvb2xlYW4ocHJlZktleSwgZGVmYXVsdFZhbHVlKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBsaXN0T2YoCiAgICAgICAgICAgIEl0ZW1TdGF0ZShLRVlfQk9PS1NIRUxGLCB0cnVlKSwKICAgICAgICAgICAgSXRlbVN0YXRlKEtFWV9ESVNDT1ZFUlksIGxlZ2FjeVZpc2libGUoUHJlZmVyS2V5LnNob3dEaXNjb3ZlcnksIHRydWUpKSwKICAgICAgICAgICAgSXRlbVN0YXRlKEtFWV9SU1MsIGxlZ2FjeVZpc2libGUoUHJlZmVyS2V5LnNob3dSc3MsIHRydWUpKSwKICAgICAgICAgICAgSXRlbVN0YXRlKEtFWV9SRUFEX1JFQ09SRCwgbGVnYWN5VmlzaWJsZShQcmVmZXJLZXkuc2hvd1JlYWRSZWNvcmQsIHRydWUpKSwKICAgICAgICAgICAgSXRlbVN0YXRlKEtFWV9NWSwgdHJ1ZSkKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.help.config
+
+import androidx.annotation.DrawableRes
+import androidx.annotation.IdRes
+import androidx.annotation.Keep
+import androidx.annotation.StringRes
+import io.legado.app.R
+import io.legado.app.constant.PreferKey
+import io.legado.app.utils.GSON
+import io.legado.app.utils.defaultSharedPreferences
+import io.legado.app.utils.fromJsonArray
+import io.legado.app.utils.getPrefBoolean
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.putPrefString
+import splitties.init.appCtx
+
+object MainBottomNavConfig {
+
+    const val KEY_BOOKSHELF = "bookshelf"
+    const val KEY_DISCOVERY = "discovery"
+    const val KEY_RSS = "rss"
+    const val KEY_READ_RECORD = "readRecord"
+    const val KEY_MY = "my"
+
+    @Keep
+    data class ItemState(
+        val key: String,
+        val visible: Boolean = true
+    )
+
+    data class ItemSpec(
+        val key: String,
+        @StringRes val titleRes: Int,
+        @IdRes val menuId: Int,
+        @DrawableRes val iconRes: Int,
+        val fragmentId: Int,
+        val lockedVisible: Boolean = false
+    )
+
+    val specs = listOf(
+        ItemSpec(KEY_BOOKSHELF, R.string.bookshelf, R.id.menu_bookshelf, R.drawable.ic_bottom_books, 0, true),
+        ItemSpec(KEY_DISCOVERY, R.string.discovery, R.id.menu_discovery, R.drawable.ic_bottom_explore, 1),
+        ItemSpec(KEY_RSS, R.string.rss, R.id.menu_rss, R.drawable.ic_bottom_rss_feed, 2),
+        ItemSpec(KEY_READ_RECORD, R.string.side_nav_stats, R.id.menu_read_record, R.drawable.ic_bottom_read_record, 3),
+        ItemSpec(KEY_MY, R.string.my, R.id.menu_my_config, R.drawable.ic_bottom_person, 4, true)
+    )
+
+    val defaultItems: List<ItemState>
+        get() = specs.map { ItemState(it.key, true) }
+
+    fun items(): List<ItemState> {
+        val prefs = appCtx.defaultSharedPreferences
+        val stored = appCtx.getPrefString(PreferKey.mainBottomNavItems)
+        val raw = if (stored.isNullOrBlank()) {
+            legacyInitialItems()
+        } else {
+            GSON.fromJsonArray<ItemState>(stored).getOrDefault(defaultItems)
+        }
+        val normalized = normalize(raw)
+        if (stored.isNullOrBlank() || normalized != raw) {
+            save(normalized)
+        } else if (!prefs.contains(PreferKey.mainBottomNavItems)) {
+            save(normalized)
+        }
+        return normalized
+    }
+
+    fun visibleItems(): List<ItemState> {
+        return items().filter { item ->
+            item.visible || spec(item.key)?.lockedVisible == true
+        }
+    }
+
+    fun save(items: List<ItemState>) {
+        appCtx.putPrefString(PreferKey.mainBottomNavItems, GSON.toJson(normalize(items)))
+    }
+
+    fun spec(key: String): ItemSpec? {
+        return specs.firstOrNull { it.key == key }
+    }
+
+    fun specForMenuId(@IdRes menuId: Int): ItemSpec? {
+        return specs.firstOrNull { it.menuId == menuId }
+    }
+
+    fun specForFragmentId(fragmentId: Int): ItemSpec? {
+        return specs.firstOrNull { it.fragmentId == fragmentId }
+    }
+
+    fun isVisible(key: String): Boolean {
+        return visibleItems().any { it.key == key }
+    }
+
+    private fun normalize(items: List<ItemState>): List<ItemState> {
+        val byKey = items
+            .filter { state -> specs.any { it.key == state.key } }
+            .distinctBy { it.key }
+            .associateBy { it.key }
+        val orderedKeys = buildList {
+            items.forEach { state ->
+                if (state.key !in this && specs.any { it.key == state.key }) {
+                    add(state.key)
+                }
+            }
+            specs.forEach { spec ->
+                if (spec.key !in this) add(spec.key)
+            }
+        }
+        return orderedKeys.mapNotNull { key ->
+            val spec = spec(key) ?: return@mapNotNull null
+            val visible = if (spec.lockedVisible) {
+                true
+            } else {
+                byKey[key]?.visible ?: true
+            }
+            ItemState(key, visible)
+        }
+    }
+
+    private fun legacyInitialItems(): List<ItemState> {
+        val prefs = appCtx.defaultSharedPreferences
+        fun legacyVisible(prefKey: String, defaultValue: Boolean): Boolean {
+            return if (prefs.contains(prefKey)) {
+                appCtx.getPrefBoolean(prefKey, defaultValue)
+            } else {
+                true
+            }
+        }
+        return listOf(
+            ItemState(KEY_BOOKSHELF, true),
+            ItemState(KEY_DISCOVERY, legacyVisible(PreferKey.showDiscovery, true)),
+            ItemState(KEY_RSS, legacyVisible(PreferKey.showRss, true)),
+            ItemState(KEY_READ_RECORD, legacyVisible(PreferKey.showReadRecord, true)),
+            ItemState(KEY_MY, true)
+        )
+    }
+}

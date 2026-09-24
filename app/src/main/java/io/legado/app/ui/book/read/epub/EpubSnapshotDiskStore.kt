@@ -1,1 +1,155 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgamF2YS5pby5EYXRhSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uRGF0YU91dHB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLnNlY3VyaXR5Lk1lc3NhZ2VEaWdlc3QKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LmF0b21pYy5BdG9taWNCb29sZWFuCmltcG9ydCBqYXZhLnV0aWwuemlwLkdaSVBJbnB1dFN0cmVhbQppbXBvcnQgamF2YS51dGlsLnppcC5HWklQT3V0cHV0U3RyZWFtCgovKiogVGhlc2UgaWRlbnRpdGllcyBkZWxpYmVyYXRlbHkgY29udGFpbiBubyBXZWJWaWV3IHRva2VuIG9yIHNlc3Npb24tbG9jYWwgY291bnRlci4gKi8KaW50ZXJuYWwgZGF0YSBjbGFzcyBFcHViU25hcHNob3REb2N1bWVudEtleSh2YWwgYm9vazogU3RyaW5nLCB2YWwgZG9jdW1lbnQ6IFN0cmluZykgewogICAgaW5pdCB7CiAgICAgICAgcmVxdWlyZShib29rLm1hdGNoZXMoUmVnZXgoIlthLWYwLTldezY0fSIpKSAmJiBkb2N1bWVudC5tYXRjaGVzKFJlZ2V4KCJbYS1mMC05XXs2NH0iKSkpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgZnVuIGNyZWF0ZShib29rVXJsOiBTdHJpbmcsIHZhcmFyZyByZW5kZXJlZElucHV0czogU3RyaW5nKTogRXB1YlNuYXBzaG90RG9jdW1lbnRLZXkgPQogICAgICAgICAgICBFcHViU25hcHNob3REb2N1bWVudEtleShoYXNoKGJvb2tVcmwpLCBoYXNoKCpyZW5kZXJlZElucHV0cykpCgogICAgICAgIHByaXZhdGUgZnVuIGhhc2godmFyYXJnIHZhbHVlczogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICAgICAgdmFsIGRpZ2VzdCA9IE1lc3NhZ2VEaWdlc3QuZ2V0SW5zdGFuY2UoIlNIQS0yNTYiKQogICAgICAgICAgICB2YWx1ZXMuZm9yRWFjaCB7IHZhbHVlIC0+CiAgICAgICAgICAgICAgICB2YWwgYnl0ZXMgPSB2YWx1ZS50b0J5dGVBcnJheShDaGFyc2V0cy5VVEZfOCkKICAgICAgICAgICAgICAgIGRpZ2VzdC51cGRhdGUoKGJ5dGVzLnNpemUudG9TdHJpbmcoKSArICI6IikudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpKQogICAgICAgICAgICAgICAgZGlnZXN0LnVwZGF0ZShieXRlcykKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gZGlnZXN0LmRpZ2VzdCgpLmpvaW5Ub1N0cmluZygiIikgeyAoaXQudG9JbnQoKSBhbmQgMjU1KS50b1N0cmluZygxNikucGFkU3RhcnQoMiwgJzAnKSB9CiAgICAgICAgfQogICAgfQp9CgovKiogT25lIGV4dHJhIHJhdyB3cml0ZSBidWZmZXIgYWNyb3NzIGFsbCByZWFkZXJzOyBpdHMgbGVhc2UgZm9sbG93cyBvd25lcnNoaXAuICovCmludGVybmFsIGNsYXNzIEVwdWJTbmFwc2hvdEJ1ZmZlckJ1ZGdldChwcml2YXRlIHZhbCBtYXhpbXVtQnl0ZXM6IEludCA9IE1BWF9SQVdfQllURVMpIHsKICAgIHByaXZhdGUgdmFsIG9jY3VwaWVkID0gQXRvbWljQm9vbGVhbigpCgogICAgZnVuIGFjcXVpcmUoYnl0ZXM6IEludCk6IEF1dG9DbG9zZWFibGU/IHsKICAgICAgICBpZiAoYnl0ZXMgPD0gMCB8fCBieXRlcyA+IG1heGltdW1CeXRlcyB8fCAhb2NjdXBpZWQuY29tcGFyZUFuZFNldChmYWxzZSwgdHJ1ZSkpIHJldHVybiBudWxsCiAgICAgICAgdmFsIHJlbGVhc2VkID0gQXRvbWljQm9vbGVhbigpCiAgICAgICAgcmV0dXJuIEF1dG9DbG9zZWFibGUgeyBpZiAocmVsZWFzZWQuY29tcGFyZUFuZFNldChmYWxzZSwgdHJ1ZSkpIG9jY3VwaWVkLnNldChmYWxzZSkgfQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBNQVhfUkFXX0JZVEVTID0gMTYgKiAxMDI0ICogMTAyNAogICAgfQp9CgovKiogV29ya2VyLXRocmVhZCBvbmx5LCBib3VuZGVkLCBkaXNwb3NhYmxlIGNhY2hlLiBBIGZhaWxlZCB3cml0ZSBuZXZlciByZXBsYWNlcyBhIHZhbGlkIGVudHJ5LiAqLwppbnRlcm5hbCBjbGFzcyBFcHViU25hcHNob3REaXNrU3RvcmUoCiAgICBwcml2YXRlIHZhbCBkaXJlY3Rvcnk6IEZpbGUsCiAgICBwcml2YXRlIHZhbCBwZXJCb29rTGltaXQ6IEludCA9IDUsCiAgICBwcml2YXRlIHZhbCBieXRlTGltaXQ6IExvbmcgPSAzMkwgKiAxMDI0ICogMTAyNCwKICAgIHByaXZhdGUgdmFsIG5vdzogKCkgLT4gTG9uZyA9IFN5c3RlbTo6Y3VycmVudFRpbWVNaWxsaXMKKSB7CiAgICBkYXRhIGNsYXNzIFBpeGVscyh2YWwgd2lkdGg6IEludCwgdmFsIGhlaWdodDogSW50LCB2YWwgYnl0ZXM6IEJ5dGVBcnJheSkKCiAgICBpbml0IHsKICAgICAgICByZXF1aXJlKHBlckJvb2tMaW1pdCA+IDAgJiYgYnl0ZUxpbWl0ID4gMCkKICAgIH0KCiAgICBmdW4gd3JpdGUoa2V5OiBFcHViU25hcHNob3REb2N1bWVudEtleSwgcGFnZTogSW50LCBjb3VudDogSW50LCBwaXhlbHM6IFBpeGVscyk6IEJvb2xlYW4gPSBydW5DYXRjaGluZyB7CiAgICAgICAgcmVxdWlyZShwYWdlIGluIDAgdW50aWwgY291bnQgJiYgdmFsaWRTaXplKHBpeGVscy53aWR0aCwgcGl4ZWxzLmhlaWdodCkgPT0gcGl4ZWxzLmJ5dGVzLnNpemUpCiAgICAgICAgaWYgKCFkaXJlY3RvcnkuaXNEaXJlY3RvcnkgJiYgIWRpcmVjdG9yeS5ta2RpcnMoKSkgcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIHRhcmdldCA9IGZpbGUoa2V5LCBwYWdlKQogICAgICAgIGlmICh0YXJnZXQuZXhpc3RzKCkpIHsKICAgICAgICAgICAgLy8gSWRlbnRpY2FsIGRvY3VtZW50cy9wYWdlcyBoYXZlIHJlcHJvZHVjaWJsZSBzZXR0bGVkIHBpeGVscy4gRG8gbm90IHJld3JpdGUgdGhlbS4KICAgICAgICAgICAgdGFyZ2V0LnNldExhc3RNb2RpZmllZChub3coKSkKICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CiAgICAgICAgdmFsIHRlbXBvcmFyeSA9IEZpbGUuY3JlYXRlVGVtcEZpbGUoImVwdWItZnJhbWUtIiwgIi50bXAiLCBkaXJlY3RvcnkpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdGVtcG9yYXJ5Lm91dHB1dFN0cmVhbSgpLmJ1ZmZlcmVkKCkudXNlIHsgb3V0cHV0IC0+CiAgICAgICAgICAgICAgICB2YWwgaGVhZGVyID0gRGF0YU91dHB1dFN0cmVhbShvdXRwdXQpCiAgICAgICAgICAgICAgICBoZWFkZXIud3JpdGVJbnQoTUFHSUMpCiAgICAgICAgICAgICAgICBoZWFkZXIud3JpdGVJbnQoVkVSU0lPTikKICAgICAgICAgICAgICAgIGhlYWRlci53cml0ZVVURihrZXkuYm9vaykKICAgICAgICAgICAgICAgIGhlYWRlci53cml0ZVVURihrZXkuZG9jdW1lbnQpCiAgICAgICAgICAgICAgICBoZWFkZXIud3JpdGVJbnQocGFnZSkKICAgICAgICAgICAgICAgIGhlYWRlci53cml0ZUludChjb3VudCkKICAgICAgICAgICAgICAgIGhlYWRlci53cml0ZUludChwaXhlbHMud2lkdGgpCiAgICAgICAgICAgICAgICBoZWFkZXIud3JpdGVJbnQocGl4ZWxzLmhlaWdodCkKICAgICAgICAgICAgICAgIGhlYWRlci53cml0ZUludChwaXhlbHMuYnl0ZXMuc2l6ZSkKICAgICAgICAgICAgICAgIGhlYWRlci5mbHVzaCgpCiAgICAgICAgICAgICAgICBHWklQT3V0cHV0U3RyZWFtKG91dHB1dCkudXNlIHsgaXQud3JpdGUocGl4ZWxzLmJ5dGVzKSB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHRlbXBvcmFyeS5sZW5ndGgoKSA+IGJ5dGVMaW1pdCB8fCAhdGVtcG9yYXJ5LnJlbmFtZVRvKHRhcmdldCkpIHJldHVybiBmYWxzZQogICAgICAgICAgICB0YXJnZXQuc2V0TGFzdE1vZGlmaWVkKG5vdygpKQogICAgICAgICAgICB0cmltKGtleS5ib29rKQogICAgICAgICAgICB0YXJnZXQuZXhpc3RzKCkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICB0ZW1wb3JhcnkuZGVsZXRlKCkKICAgICAgICB9CiAgICB9LmdldE9yRGVmYXVsdChmYWxzZSkKCiAgICBmdW4gcmVhZChrZXk6IEVwdWJTbmFwc2hvdERvY3VtZW50S2V5LCBwYWdlOiBJbnQsIGNvdW50OiBJbnQsIHdpZHRoOiBJbnQsIGhlaWdodDogSW50KTogUGl4ZWxzPyB7CiAgICAgICAgdmFsIHRhcmdldCA9IGZpbGUoa2V5LCBwYWdlKQogICAgICAgIGlmICghdGFyZ2V0LmlzRmlsZSkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB2YWwgZXhwZWN0ZWQgPSB2YWxpZFNpemUod2lkdGgsIGhlaWdodCkgPzogZXJyb3IoIlVuc3VwcG9ydGVkIHNuYXBzaG90IGRpbWVuc2lvbnMiKQogICAgICAgICAgICByZXF1aXJlKHBhZ2UgaW4gMCB1bnRpbCBjb3VudCkKICAgICAgICAgICAgcmVxdWlyZSh0YXJnZXQubGVuZ3RoKCkgaW4gMS4uKEVwdWJTbmFwc2hvdEJ1ZmZlckJ1ZGdldC5NQVhfUkFXX0JZVEVTLnRvTG9uZygpICsgNjU1MzYpKQogICAgICAgICAgICB2YWwgcGl4ZWxzID0gdGFyZ2V0LmlucHV0U3RyZWFtKCkuYnVmZmVyZWQoKS51c2UgeyBpbnB1dCAtPgogICAgICAgICAgICAgICAgdmFsIGhlYWRlciA9IERhdGFJbnB1dFN0cmVhbShpbnB1dCkKICAgICAgICAgICAgICAgIHJlcXVpcmUoaGVhZGVyLnJlYWRJbnQoKSA9PSBNQUdJQyAmJiBoZWFkZXIucmVhZEludCgpID09IFZFUlNJT04pCiAgICAgICAgICAgICAgICByZXF1aXJlKGhlYWRlci5yZWFkVVRGKCkgPT0ga2V5LmJvb2sgJiYgaGVhZGVyLnJlYWRVVEYoKSA9PSBrZXkuZG9jdW1lbnQpCiAgICAgICAgICAgICAgICByZXF1aXJlKGhlYWRlci5yZWFkSW50KCkgPT0gcGFnZSAmJiBoZWFkZXIucmVhZEludCgpID09IGNvdW50KQogICAgICAgICAgICAgICAgcmVxdWlyZShoZWFkZXIucmVhZEludCgpID09IHdpZHRoICYmIGhlYWRlci5yZWFkSW50KCkgPT0gaGVpZ2h0KQogICAgICAgICAgICAgICAgcmVxdWlyZShoZWFkZXIucmVhZEludCgpID09IGV4cGVjdGVkKQogICAgICAgICAgICAgICAgdmFsIGJ5dGVzID0gQnl0ZUFycmF5KGV4cGVjdGVkKQogICAgICAgICAgICAgICAgR1pJUElucHV0U3RyZWFtKGlucHV0KS51c2UgeyBjb21wcmVzc2VkIC0+CiAgICAgICAgICAgICAgICAgICAgRGF0YUlucHV0U3RyZWFtKGNvbXByZXNzZWQpLnJlYWRGdWxseShieXRlcykKICAgICAgICAgICAgICAgICAgICAvLyBSZWFkIHRvIHRoZSB0cmFpbGVyIHRvIHZlcmlmeSBDUkMsIGFuZCByZWplY3QgZGVjb21wcmVzc2lvbiBiZXlvbmQgdGhlIGJ1ZGdldC4KICAgICAgICAgICAgICAgICAgICByZXF1aXJlKGNvbXByZXNzZWQucmVhZCgpID09IC0xKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgUGl4ZWxzKHdpZHRoLCBoZWlnaHQsIGJ5dGVzKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHRhcmdldC5zZXRMYXN0TW9kaWZpZWQobm93KCkpCiAgICAgICAgICAgIHBpeGVscwogICAgICAgIH0uZ2V0T3JFbHNlIHsKICAgICAgICAgICAgdGFyZ2V0LmRlbGV0ZSgpCiAgICAgICAgICAgIG51bGwKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmlsZShrZXk6IEVwdWJTbmFwc2hvdERvY3VtZW50S2V5LCBwYWdlOiBJbnQpOiBGaWxlIHsKICAgICAgICByZXF1aXJlKHBhZ2UgPj0gMCkKICAgICAgICByZXR1cm4gRmlsZShkaXJlY3RvcnksICIke2tleS5ib29rfV8ke2tleS5kb2N1bWVudH1fJHBhZ2UuZnJhbWUiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHRyaW0oYm9vazogU3RyaW5nKSB7CiAgICAgICAgdmFsIGVudHJpZXMgPSBkaXJlY3RvcnkubGlzdEZpbGVzKCk/LmZpbHRlciB7IGl0LmlzRmlsZSAmJiBpdC5uYW1lLmVuZHNXaXRoKCIuZnJhbWUiKSB9CiAgICAgICAgICAgID8uc29ydGVkQnlEZXNjZW5kaW5nKEZpbGU6Omxhc3RNb2RpZmllZCkgPzogcmV0dXJuCiAgICAgICAgZW50cmllcy5maWx0ZXIgeyBpdC5uYW1lLnN0YXJ0c1dpdGgoYm9vayArICJfIikgfS5kcm9wKHBlckJvb2tMaW1pdCkuZm9yRWFjaChGaWxlOjpkZWxldGUpCiAgICAgICAgdmFyIGJ5dGVzID0gMEwKICAgICAgICBlbnRyaWVzLmZpbHRlcihGaWxlOjpleGlzdHMpLmZvckVhY2ggewogICAgICAgICAgICBieXRlcyArPSBpdC5sZW5ndGgoKQogICAgICAgICAgICBpZiAoYnl0ZXMgPiBieXRlTGltaXQpIGl0LmRlbGV0ZSgpCiAgICAgICAgfQogICAgICAgIGRpcmVjdG9yeS5saXN0RmlsZXMoKT8uZmlsdGVyIHsKICAgICAgICAgICAgaXQubmFtZS5zdGFydHNXaXRoKCJlcHViLWZyYW1lLSIpICYmIGl0Lm5hbWUuZW5kc1dpdGgoIi50bXAiKSAmJgogICAgICAgICAgICAgICAgbm93KCkgLSBpdC5sYXN0TW9kaWZpZWQoKSA+IDYwXzAwMEwKICAgICAgICB9Py5mb3JFYWNoKEZpbGU6OmRlbGV0ZSkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQUdJQyA9IDB4NDU1MDQ2NTMKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBWRVJTSU9OID0gMQoKICAgICAgICBmdW4gdmFsaWRTaXplKHdpZHRoOiBJbnQsIGhlaWdodDogSW50KTogSW50PyB7CiAgICAgICAgICAgIGlmICh3aWR0aCA8PSAwIHx8IGhlaWdodCA8PSAwKSByZXR1cm4gbnVsbAogICAgICAgICAgICB2YWwgYnl0ZXMgPSB3aWR0aC50b0xvbmcoKSAqIGhlaWdodCAqIDQKICAgICAgICAgICAgcmV0dXJuIGJ5dGVzLnRha2VJZiB7IGl0IGluIDEuLkVwdWJTbmFwc2hvdEJ1ZmZlckJ1ZGdldC5NQVhfUkFXX0JZVEVTLnRvTG9uZygpIH0/LnRvSW50KCkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import java.io.DataInputStream
+import java.io.DataOutputStream
+import java.io.File
+import java.security.MessageDigest
+import java.util.concurrent.atomic.AtomicBoolean
+import java.util.zip.GZIPInputStream
+import java.util.zip.GZIPOutputStream
+
+/** These identities deliberately contain no WebView token or session-local counter. */
+internal data class EpubSnapshotDocumentKey(val book: String, val document: String) {
+    init {
+        require(book.matches(Regex("[a-f0-9]{64}")) && document.matches(Regex("[a-f0-9]{64}")))
+    }
+
+    companion object {
+        fun create(bookUrl: String, vararg renderedInputs: String): EpubSnapshotDocumentKey =
+            EpubSnapshotDocumentKey(hash(bookUrl), hash(*renderedInputs))
+
+        private fun hash(vararg values: String): String {
+            val digest = MessageDigest.getInstance("SHA-256")
+            values.forEach { value ->
+                val bytes = value.toByteArray(Charsets.UTF_8)
+                digest.update((bytes.size.toString() + ":").toByteArray(Charsets.UTF_8))
+                digest.update(bytes)
+            }
+            return digest.digest().joinToString("") { (it.toInt() and 255).toString(16).padStart(2, '0') }
+        }
+    }
+}
+
+/** One extra raw write buffer across all readers; its lease follows ownership. */
+internal class EpubSnapshotBufferBudget(private val maximumBytes: Int = MAX_RAW_BYTES) {
+    private val occupied = AtomicBoolean()
+
+    fun acquire(bytes: Int): AutoCloseable? {
+        if (bytes <= 0 || bytes > maximumBytes || !occupied.compareAndSet(false, true)) return null
+        val released = AtomicBoolean()
+        return AutoCloseable { if (released.compareAndSet(false, true)) occupied.set(false) }
+    }
+
+    companion object {
+        const val MAX_RAW_BYTES = 16 * 1024 * 1024
+    }
+}
+
+/** Worker-thread only, bounded, disposable cache. A failed write never replaces a valid entry. */
+internal class EpubSnapshotDiskStore(
+    private val directory: File,
+    private val perBookLimit: Int = 5,
+    private val byteLimit: Long = 32L * 1024 * 1024,
+    private val now: () -> Long = System::currentTimeMillis
+) {
+    data class Pixels(val width: Int, val height: Int, val bytes: ByteArray)
+
+    init {
+        require(perBookLimit > 0 && byteLimit > 0)
+    }
+
+    fun write(key: EpubSnapshotDocumentKey, page: Int, count: Int, pixels: Pixels): Boolean = runCatching {
+        require(page in 0 until count && validSize(pixels.width, pixels.height) == pixels.bytes.size)
+        if (!directory.isDirectory && !directory.mkdirs()) return false
+        val target = file(key, page)
+        if (target.exists()) {
+            // Identical documents/pages have reproducible settled pixels. Do not rewrite them.
+            target.setLastModified(now())
+            return true
+        }
+        val temporary = File.createTempFile("epub-frame-", ".tmp", directory)
+        try {
+            temporary.outputStream().buffered().use { output ->
+                val header = DataOutputStream(output)
+                header.writeInt(MAGIC)
+                header.writeInt(VERSION)
+                header.writeUTF(key.book)
+                header.writeUTF(key.document)
+                header.writeInt(page)
+                header.writeInt(count)
+                header.writeInt(pixels.width)
+                header.writeInt(pixels.height)
+                header.writeInt(pixels.bytes.size)
+                header.flush()
+                GZIPOutputStream(output).use { it.write(pixels.bytes) }
+            }
+            if (temporary.length() > byteLimit || !temporary.renameTo(target)) return false
+            target.setLastModified(now())
+            trim(key.book)
+            target.exists()
+        } finally {
+            temporary.delete()
+        }
+    }.getOrDefault(false)
+
+    fun read(key: EpubSnapshotDocumentKey, page: Int, count: Int, width: Int, height: Int): Pixels? {
+        val target = file(key, page)
+        if (!target.isFile) return null
+        return runCatching {
+            val expected = validSize(width, height) ?: error("Unsupported snapshot dimensions")
+            require(page in 0 until count)
+            require(target.length() in 1..(EpubSnapshotBufferBudget.MAX_RAW_BYTES.toLong() + 65536))
+            val pixels = target.inputStream().buffered().use { input ->
+                val header = DataInputStream(input)
+                require(header.readInt() == MAGIC && header.readInt() == VERSION)
+                require(header.readUTF() == key.book && header.readUTF() == key.document)
+                require(header.readInt() == page && header.readInt() == count)
+                require(header.readInt() == width && header.readInt() == height)
+                require(header.readInt() == expected)
+                val bytes = ByteArray(expected)
+                GZIPInputStream(input).use { compressed ->
+                    DataInputStream(compressed).readFully(bytes)
+                    // Read to the trailer to verify CRC, and reject decompression beyond the budget.
+                    require(compressed.read() == -1)
+                }
+                Pixels(width, height, bytes)
+            }
+            target.setLastModified(now())
+            pixels
+        }.getOrElse {
+            target.delete()
+            null
+        }
+    }
+
+    private fun file(key: EpubSnapshotDocumentKey, page: Int): File {
+        require(page >= 0)
+        return File(directory, "${key.book}_${key.document}_$page.frame")
+    }
+
+    private fun trim(book: String) {
+        val entries = directory.listFiles()?.filter { it.isFile && it.name.endsWith(".frame") }
+            ?.sortedByDescending(File::lastModified) ?: return
+        entries.filter { it.name.startsWith(book + "_") }.drop(perBookLimit).forEach(File::delete)
+        var bytes = 0L
+        entries.filter(File::exists).forEach {
+            bytes += it.length()
+            if (bytes > byteLimit) it.delete()
+        }
+        directory.listFiles()?.filter {
+            it.name.startsWith("epub-frame-") && it.name.endsWith(".tmp") &&
+                now() - it.lastModified() > 60_000L
+        }?.forEach(File::delete)
+    }
+
+    companion object {
+        private const val MAGIC = 0x45504653
+        private const val VERSION = 1
+
+        fun validSize(width: Int, height: Int): Int? {
+            if (width <= 0 || height <= 0) return null
+            val bytes = width.toLong() * height * 4
+            return bytes.takeIf { it in 1..EpubSnapshotBufferBudget.MAX_RAW_BYTES.toLong() }?.toInt()
+        }
+    }
+}

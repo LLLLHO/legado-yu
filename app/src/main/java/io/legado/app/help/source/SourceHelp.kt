@@ -1,1 +1,224 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuc291cmNlCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5wcm92aWRlci5TZXR0aW5ncwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5SZXF1aXJlc0FwaQppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LkNvbnRleHRDb21wYXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5Tb3VyY2VUeXBlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5CYXNlU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tTb3VyY2VQYXJ0CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUnNzU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuQXBwQ2FjaGVNYW5hZ2VyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLlNvdXJjZUNvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvcm91dGluZS5Db3JvdXRpbmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnBlcm1pc3Npb24uUGVybWlzc2lvbnMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnBlcm1pc3Npb24uUGVybWlzc2lvbnNDb21wYXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQXVkaW9QbGF5CmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlJlYWRCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlJlYWRNYW5nYQppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5WaWRlb1BsYXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuc2VydmljZS5WaWRlb1BsYXlTZXJ2aWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLnZpZGVvLlZpZGVvUGxheWVyQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuRW5jb2RlclV0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLk5ldHdvcmtVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zcGxpdE5vdEJsYW5rCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnN0YXJ0QWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKCm9iamVjdCBTb3VyY2VIZWxwIHsKCiAgICBwcml2YXRlIHZhbCBsaXN0MThQbHVzIGJ5IGxhenkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJldHVybkBsYXp5IFN0cmluZyhhcHBDdHguYXNzZXRzLm9wZW4oIjE4UGx1c0xpc3QudHh0IikucmVhZEJ5dGVzKCkpCiAgICAgICAgICAgICAgICAuc3BsaXROb3RCbGFuaygiXG4iKS5tYXAgewogICAgICAgICAgICAgICAgICAgIEVuY29kZXJVdGlscy5iYXNlNjREZWNvZGUoaXQpCiAgICAgICAgICAgICAgICB9LnRvSGFzaFNldCgpCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIHJldHVybkBsYXp5IGVtcHR5U2V0KCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGdldFNvdXJjZShrZXk6IFN0cmluZz8pOiBCYXNlU291cmNlPyB7CiAgICAgICAga2V5ID86IHJldHVybiBudWxsCiAgICAgICAgaWYgKFJlYWRCb29rLmJvb2tTb3VyY2U/LmJvb2tTb3VyY2VVcmwgPT0ga2V5KSB7CiAgICAgICAgICAgIHJldHVybiBSZWFkQm9vay5ib29rU291cmNlCiAgICAgICAgfSBlbHNlIGlmIChBdWRpb1BsYXkuYm9va1NvdXJjZT8uYm9va1NvdXJjZVVybCA9PSBrZXkpIHsKICAgICAgICAgICAgcmV0dXJuIEF1ZGlvUGxheS5ib29rU291cmNlCiAgICAgICAgfSBlbHNlIGlmIChSZWFkTWFuZ2EuYm9va1NvdXJjZT8uYm9va1NvdXJjZVVybCA9PSBrZXkpIHsKICAgICAgICAgICAgcmV0dXJuIFJlYWRNYW5nYS5ib29rU291cmNlCiAgICAgICAgfSBlbHNlIGlmIChWaWRlb1BsYXkuc291cmNlPy5nZXRLZXkoKSA9PSBrZXkpIHsKICAgICAgICAgICAgcmV0dXJuIFZpZGVvUGxheS5zb3VyY2UKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGFwcERiLmJvb2tTb3VyY2VEYW8uZ2V0Qm9va1NvdXJjZShrZXkpCiAgICAgICAgICAgID86IGFwcERiLnJzc1NvdXJjZURhby5nZXRCeUtleShrZXkpCiAgICB9CgogICAgZnVuIGdldFNvdXJjZShrZXk6IFN0cmluZz8sIEBTb3VyY2VUeXBlLlR5cGUgdHlwZTogSW50KTogQmFzZVNvdXJjZT8gewogICAgICAgIGtleSA/OiByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiB3aGVuICh0eXBlKSB7CiAgICAgICAgICAgIFNvdXJjZVR5cGUuYm9vayAtPiBhcHBEYi5ib29rU291cmNlRGFvLmdldEJvb2tTb3VyY2Uoa2V5KQogICAgICAgICAgICBTb3VyY2VUeXBlLnJzcyAtPiBhcHBEYi5yc3NTb3VyY2VEYW8uZ2V0QnlLZXkoa2V5KQogICAgICAgICAgICBlbHNlIC0+IG51bGwKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRlbGV0ZVNvdXJjZShrZXk6IFN0cmluZywgQFNvdXJjZVR5cGUuVHlwZSB0eXBlOiBJbnQpIHsKICAgICAgICB3aGVuICh0eXBlKSB7CiAgICAgICAgICAgIFNvdXJjZVR5cGUuYm9vayAtPiBkZWxldGVCb29rU291cmNlKGtleSkKICAgICAgICAgICAgU291cmNlVHlwZS5yc3MgLT4gZGVsZXRlUnNzU291cmNlKGtleSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGRlbGV0ZUJvb2tTb3VyY2VQYXJ0cyhzb3VyY2VzOiBMaXN0PEJvb2tTb3VyY2VQYXJ0PikgewogICAgICAgIGFwcERiLnJ1bkluVHJhbnNhY3Rpb24gewogICAgICAgICAgICBzb3VyY2VzLmZvckVhY2ggewogICAgICAgICAgICAgICAgZGVsZXRlQm9va1NvdXJjZUludGVybmFsKGl0LmJvb2tTb3VyY2VVcmwpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgQXBwQ2FjaGVNYW5hZ2VyLmNsZWFyU291cmNlVmFyaWFibGVzKCkKICAgIH0KCiAgICBmdW4gZGVsZXRlQm9va1NvdXJjZXMoc291cmNlczogTGlzdDxCb29rU291cmNlPikgewogICAgICAgIGFwcERiLnJ1bkluVHJhbnNhY3Rpb24gewogICAgICAgICAgICBzb3VyY2VzLmZvckVhY2ggewogICAgICAgICAgICAgICAgZGVsZXRlQm9va1NvdXJjZUludGVybmFsKGl0LmJvb2tTb3VyY2VVcmwpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgQXBwQ2FjaGVNYW5hZ2VyLmNsZWFyU291cmNlVmFyaWFibGVzKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWxldGVCb29rU291cmNlSW50ZXJuYWwoa2V5OiBTdHJpbmcpIHsKICAgICAgICBhcHBEYi5ib29rU291cmNlRGFvLmRlbGV0ZShrZXkpCiAgICAgICAgYXBwRGIuY2FjaGVEYW8uZGVsZXRlU291cmNlVmFyaWFibGVzKGtleSkKICAgICAgICBTb3VyY2VDb25maWcucmVtb3ZlU291cmNlKGtleSkKICAgIH0KCiAgICBmdW4gZGVsZXRlQm9va1NvdXJjZShrZXk6IFN0cmluZykgewogICAgICAgIGRlbGV0ZUJvb2tTb3VyY2VJbnRlcm5hbChrZXkpCiAgICAgICAgQXBwQ2FjaGVNYW5hZ2VyLmNsZWFyU291cmNlVmFyaWFibGVzKCkKICAgIH0KCiAgICBmdW4gZGVsZXRlUnNzU291cmNlcyhzb3VyY2VzOiBMaXN0PFJzc1NvdXJjZT4pIHsKICAgICAgICBhcHBEYi5ydW5JblRyYW5zYWN0aW9uIHsKICAgICAgICAgICAgc291cmNlcy5mb3JFYWNoIHsKICAgICAgICAgICAgICAgIGRlbGV0ZVJzc1NvdXJjZUludGVybmFsKGl0LnNvdXJjZVVybCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBBcHBDYWNoZU1hbmFnZXIuY2xlYXJTb3VyY2VWYXJpYWJsZXMoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlbGV0ZVJzc1NvdXJjZUludGVybmFsKGtleTogU3RyaW5nKSB7CiAgICAgICAgYXBwRGIucnNzU291cmNlRGFvLmRlbGV0ZShrZXkpCiAgICAgICAgYXBwRGIucnNzQXJ0aWNsZURhby5kZWxldGUoa2V5KQogICAgICAgIGFwcERiLmNhY2hlRGFvLmRlbGV0ZVNvdXJjZVZhcmlhYmxlcyhrZXkpCiAgICB9CgogICAgZnVuIGRlbGV0ZVJzc1NvdXJjZShrZXk6IFN0cmluZykgewogICAgICAgIGRlbGV0ZVJzc1NvdXJjZUludGVybmFsKGtleSkKICAgICAgICBBcHBDYWNoZU1hbmFnZXIuY2xlYXJTb3VyY2VWYXJpYWJsZXMoKQogICAgfQoKICAgIGZ1biBlbmFibGVTb3VyY2Uoa2V5OiBTdHJpbmcsIEBTb3VyY2VUeXBlLlR5cGUgdHlwZTogSW50LCBlbmFibGU6IEJvb2xlYW4pIHsKICAgICAgICB3aGVuICh0eXBlKSB7CiAgICAgICAgICAgIFNvdXJjZVR5cGUuYm9vayAtPiBhcHBEYi5ib29rU291cmNlRGFvLmVuYWJsZShrZXksIGVuYWJsZSkKICAgICAgICAgICAgU291cmNlVHlwZS5yc3MgLT4gYXBwRGIucnNzU291cmNlRGFvLmVuYWJsZShrZXksIGVuYWJsZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGluc2VydFJzc1NvdXJjZSh2YXJhcmcgcnNzU291cmNlczogUnNzU291cmNlKSB7CiAgICAgICAgdmFsIHJzc1NvdXJjZXNHcm91cCA9IHJzc1NvdXJjZXMuZ3JvdXBCeSB7CiAgICAgICAgICAgIGlzMThQbHVzKGl0LnNvdXJjZVVybCkKICAgICAgICB9CiAgICAgICAgcnNzU291cmNlc0dyb3VwW3RydWVdPy5mb3JFYWNoIHsKICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaSgiJHtpdC5zb3VyY2VOYW1lfeaYrzE4K+e9keWdgCznpoHmraLlr7zlhaUuIikKICAgICAgICB9CiAgICAgICAgcnNzU291cmNlc0dyb3VwW2ZhbHNlXT8ubGV0IHsKICAgICAgICAgICAgYXBwRGIucnNzU291cmNlRGFvLmluc2VydCgqaXQudG9UeXBlZEFycmF5KCkpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBpbnNlcnRCb29rU291cmNlKHZhcmFyZyBib29rU291cmNlczogQm9va1NvdXJjZSkgewogICAgICAgIHZhbCBib29rU291cmNlc0dyb3VwID0gYm9va1NvdXJjZXMuZ3JvdXBCeSB7CiAgICAgICAgICAgIGlzMThQbHVzKGl0LmJvb2tTb3VyY2VVcmwpCiAgICAgICAgfQogICAgICAgIGJvb2tTb3VyY2VzR3JvdXBbdHJ1ZV0/LmZvckVhY2ggewogICAgICAgICAgICBhcHBDdHgudG9hc3RPblVpKCIke2l0LmJvb2tTb3VyY2VOYW1lfeaYrzE4K+e9keWdgCznpoHmraLlr7zlhaUuIikKICAgICAgICB9CiAgICAgICAgYm9va1NvdXJjZXNHcm91cFtmYWxzZV0/LmxldCB7CiAgICAgICAgICAgIGFwcERiLmJvb2tTb3VyY2VEYW8uaW5zZXJ0KCppdC50b1R5cGVkQXJyYXkoKSkKICAgICAgICB9CiAgICAgICAgQ29yb3V0aW5lLmFzeW5jIHsKICAgICAgICAgICAgYWRqdXN0U29ydE51bWJlcigpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGlzMThQbHVzKHVybDogU3RyaW5nPyk6IEJvb2xlYW4gewogICAgICAgIGlmIChsaXN0MThQbHVzLmlzRW1wdHkoKSkgewogICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICB9CiAgICAgICAgdXJsID86IHJldHVybiBmYWxzZQogICAgICAgIHZhbCBiYXNlVXJsID0gTmV0d29ya1V0aWxzLmdldEJhc2VVcmwodXJsKSA/OiByZXR1cm4gZmFsc2UKICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB2YWwgaG9zdCA9IGJhc2VVcmwuc3BsaXQoIi8vIiwgIi4iKS5sZXQgewogICAgICAgICAgICAgICAgaWYgKGl0LnNpemUgPiAyKSAiJHtpdFtpdC5sYXN0SW5kZXggLSAxXX0uJHtpdC5sYXN0KCl9IiBlbHNlIHJldHVybiBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBsaXN0MThQbHVzLmNvbnRhaW5zKGhvc3QpCiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZQogICAgfQoKICAgIC8qKgogICAgICog6LCD5pW05o6S5bqP5bqP5Y+3CiAgICAgKi8KICAgIGZ1biBhZGp1c3RTb3J0TnVtYmVyKCkgewogICAgICAgIGlmICgKICAgICAgICAgICAgYXBwRGIuYm9va1NvdXJjZURhby5tYXhPcmRlciA+IDk5OTk5CiAgICAgICAgICAgIHx8IGFwcERiLmJvb2tTb3VyY2VEYW8ubWluT3JkZXIgPCAtOTk5OTkKICAgICAgICAgICAgfHwgYXBwRGIuYm9va1NvdXJjZURhby5oYXNEdXBsaWNhdGVPcmRlcgogICAgICAgICkgewogICAgICAgICAgICB2YWwgc291cmNlcyA9IGFwcERiLmJvb2tTb3VyY2VEYW8uYWxsUGFydAogICAgICAgICAgICBzb3VyY2VzLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGJvb2tTb3VyY2UgLT4KICAgICAgICAgICAgICAgIGJvb2tTb3VyY2UuY3VzdG9tT3JkZXIgPSBpbmRleAogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLmJvb2tTb3VyY2VEYW8udXBPcmRlcihzb3VyY2VzKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gb3BlblZpZGVvUGxheWVyKHNvdXJjZTogQmFzZVNvdXJjZT8sIHVybDogU3RyaW5nLCB0aXRsZTogU3RyaW5nLCBpc0Zsb2F0OiBCb29sZWFuKSB7CiAgICAgICAgaWYgKGlzRmxvYXQpIHsKICAgICAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLk0gJiYgIVNldHRpbmdzLmNhbkRyYXdPdmVybGF5cyhhcHBDdHgpKSB7CiAgICAgICAgICAgICAgICBQZXJtaXNzaW9uc0NvbXBhdC5CdWlsZGVyKCkKICAgICAgICAgICAgICAgICAgICAuYWRkUGVybWlzc2lvbnMoUGVybWlzc2lvbnMuU1lTVEVNX0FMRVJUX1dJTkRPVykKICAgICAgICAgICAgICAgICAgICAucmF0aW9uYWxlKFIuc3RyaW5nLmZsb2F0X3Blcm1pc3Npb25fcmF0aW9uYWxlKQogICAgICAgICAgICAgICAgICAgIC5vbkdyYW50ZWQgewogICAgICAgICAgICAgICAgICAgICAgICBvcGVuVmlkZW9QbGF5ZXIoc291cmNlLCB1cmwsIHRpdGxlLCBpc0Zsb2F0ID0gdHJ1ZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLm9uRGVuaWVkIHsKICAgICAgICAgICAgICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaSgi5o6I5p2D5ZCO6YeN5paw5omT5byA5oKs5rWu5pKt5pS+IikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgLnJlcXVlc3QoKQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGludGVudCA9IEludGVudChhcHBDdHgsIFZpZGVvUGxheVNlcnZpY2U6OmNsYXNzLmphdmEpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHB1dEV4dHJhKCJ2aWRlb1VybCIsIHVybCkKICAgICAgICAgICAgICAgIHB1dEV4dHJhKCJ2aWRlb1RpdGxlIiwgdGl0bGUpCiAgICAgICAgICAgICAgICBwdXRFeHRyYSgic291cmNlS2V5Iiwgc291cmNlPy5nZXRLZXkoKSkKICAgICAgICAgICAgICAgIHB1dEV4dHJhKCJzb3VyY2VUeXBlIiwgc291cmNlPy5nZXRTb3VyY2VUeXBlKCkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgQ29udGV4dENvbXBhdC5zdGFydEZvcmVncm91bmRTZXJ2aWNlKGFwcEN0eCwgaW50ZW50KQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGFwcEN0eC5zdGFydEFjdGl2aXR5PFZpZGVvUGxheWVyQWN0aXZpdHk+IHsKICAgICAgICAgICAgICAgIHB1dEV4dHJhKCJ2aWRlb1VybCIsIHVybCkKICAgICAgICAgICAgICAgIHB1dEV4dHJhKCJ2aWRlb1RpdGxlIiwgdGl0bGUpCiAgICAgICAgICAgICAgICBwdXRFeHRyYSgic291cmNlS2V5Iiwgc291cmNlPy5nZXRLZXkoKSkKICAgICAgICAgICAgICAgIHB1dEV4dHJhKCJzb3VyY2VUeXBlIiwgc291cmNlPy5nZXRTb3VyY2VUeXBlKCkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.help.source
+
+import android.content.Intent
+import android.os.Build
+import android.provider.Settings
+import androidx.annotation.RequiresApi
+import androidx.core.content.ContextCompat
+import io.legado.app.R
+import io.legado.app.constant.SourceType
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BaseSource
+import io.legado.app.data.entities.BookSource
+import io.legado.app.data.entities.BookSourcePart
+import io.legado.app.data.entities.RssSource
+import io.legado.app.help.AppCacheManager
+import io.legado.app.help.config.SourceConfig
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.lib.permission.Permissions
+import io.legado.app.lib.permission.PermissionsCompat
+import io.legado.app.model.AudioPlay
+import io.legado.app.model.ReadBook
+import io.legado.app.model.ReadManga
+import io.legado.app.model.VideoPlay
+import io.legado.app.service.VideoPlayService
+import io.legado.app.ui.video.VideoPlayerActivity
+import io.legado.app.utils.EncoderUtils
+import io.legado.app.utils.NetworkUtils
+import io.legado.app.utils.splitNotBlank
+import io.legado.app.utils.startActivity
+import io.legado.app.utils.toastOnUi
+import splitties.init.appCtx
+
+object SourceHelp {
+
+    private val list18Plus by lazy {
+        try {
+            return@lazy String(appCtx.assets.open("18PlusList.txt").readBytes())
+                .splitNotBlank("\n").map {
+                    EncoderUtils.base64Decode(it)
+                }.toHashSet()
+        } catch (_: Exception) {
+            return@lazy emptySet()
+        }
+    }
+
+    fun getSource(key: String?): BaseSource? {
+        key ?: return null
+        if (ReadBook.bookSource?.bookSourceUrl == key) {
+            return ReadBook.bookSource
+        } else if (AudioPlay.bookSource?.bookSourceUrl == key) {
+            return AudioPlay.bookSource
+        } else if (ReadManga.bookSource?.bookSourceUrl == key) {
+            return ReadManga.bookSource
+        } else if (VideoPlay.source?.getKey() == key) {
+            return VideoPlay.source
+        }
+        return appDb.bookSourceDao.getBookSource(key)
+            ?: appDb.rssSourceDao.getByKey(key)
+    }
+
+    fun getSource(key: String?, @SourceType.Type type: Int): BaseSource? {
+        key ?: return null
+        return when (type) {
+            SourceType.book -> appDb.bookSourceDao.getBookSource(key)
+            SourceType.rss -> appDb.rssSourceDao.getByKey(key)
+            else -> null
+        }
+    }
+
+    fun deleteSource(key: String, @SourceType.Type type: Int) {
+        when (type) {
+            SourceType.book -> deleteBookSource(key)
+            SourceType.rss -> deleteRssSource(key)
+        }
+    }
+
+    fun deleteBookSourceParts(sources: List<BookSourcePart>) {
+        appDb.runInTransaction {
+            sources.forEach {
+                deleteBookSourceInternal(it.bookSourceUrl)
+            }
+        }
+        AppCacheManager.clearSourceVariables()
+    }
+
+    fun deleteBookSources(sources: List<BookSource>) {
+        appDb.runInTransaction {
+            sources.forEach {
+                deleteBookSourceInternal(it.bookSourceUrl)
+            }
+        }
+        AppCacheManager.clearSourceVariables()
+    }
+
+    private fun deleteBookSourceInternal(key: String) {
+        appDb.bookSourceDao.delete(key)
+        appDb.cacheDao.deleteSourceVariables(key)
+        SourceConfig.removeSource(key)
+    }
+
+    fun deleteBookSource(key: String) {
+        deleteBookSourceInternal(key)
+        AppCacheManager.clearSourceVariables()
+    }
+
+    fun deleteRssSources(sources: List<RssSource>) {
+        appDb.runInTransaction {
+            sources.forEach {
+                deleteRssSourceInternal(it.sourceUrl)
+            }
+        }
+        AppCacheManager.clearSourceVariables()
+    }
+
+    private fun deleteRssSourceInternal(key: String) {
+        appDb.rssSourceDao.delete(key)
+        appDb.rssArticleDao.delete(key)
+        appDb.cacheDao.deleteSourceVariables(key)
+    }
+
+    fun deleteRssSource(key: String) {
+        deleteRssSourceInternal(key)
+        AppCacheManager.clearSourceVariables()
+    }
+
+    fun enableSource(key: String, @SourceType.Type type: Int, enable: Boolean) {
+        when (type) {
+            SourceType.book -> appDb.bookSourceDao.enable(key, enable)
+            SourceType.rss -> appDb.rssSourceDao.enable(key, enable)
+        }
+    }
+
+    fun insertRssSource(vararg rssSources: RssSource) {
+        val rssSourcesGroup = rssSources.groupBy {
+            is18Plus(it.sourceUrl)
+        }
+        rssSourcesGroup[true]?.forEach {
+            appCtx.toastOnUi("${it.sourceName}是18+网址,禁止导入.")
+        }
+        rssSourcesGroup[false]?.let {
+            appDb.rssSourceDao.insert(*it.toTypedArray())
+        }
+    }
+
+    fun insertBookSource(vararg bookSources: BookSource) {
+        val bookSourcesGroup = bookSources.groupBy {
+            is18Plus(it.bookSourceUrl)
+        }
+        bookSourcesGroup[true]?.forEach {
+            appCtx.toastOnUi("${it.bookSourceName}是18+网址,禁止导入.")
+        }
+        bookSourcesGroup[false]?.let {
+            appDb.bookSourceDao.insert(*it.toTypedArray())
+        }
+        Coroutine.async {
+            adjustSortNumber()
+        }
+    }
+
+    private fun is18Plus(url: String?): Boolean {
+        if (list18Plus.isEmpty()) {
+            return false
+        }
+        url ?: return false
+        val baseUrl = NetworkUtils.getBaseUrl(url) ?: return false
+        kotlin.runCatching {
+            val host = baseUrl.split("//", ".").let {
+                if (it.size > 2) "${it[it.lastIndex - 1]}.${it.last()}" else return false
+            }
+            return list18Plus.contains(host)
+        }
+        return false
+    }
+
+    /**
+     * 调整排序序号
+     */
+    fun adjustSortNumber() {
+        if (
+            appDb.bookSourceDao.maxOrder > 99999
+            || appDb.bookSourceDao.minOrder < -99999
+            || appDb.bookSourceDao.hasDuplicateOrder
+        ) {
+            val sources = appDb.bookSourceDao.allPart
+            sources.forEachIndexed { index, bookSource ->
+                bookSource.customOrder = index
+            }
+            appDb.bookSourceDao.upOrder(sources)
+        }
+    }
+
+    fun openVideoPlayer(source: BaseSource?, url: String, title: String, isFloat: Boolean) {
+        if (isFloat) {
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M && !Settings.canDrawOverlays(appCtx)) {
+                PermissionsCompat.Builder()
+                    .addPermissions(Permissions.SYSTEM_ALERT_WINDOW)
+                    .rationale(R.string.float_permission_rationale)
+                    .onGranted {
+                        openVideoPlayer(source, url, title, isFloat = true)
+                    }
+                    .onDenied {
+                        appCtx.toastOnUi("授权后重新打开悬浮播放")
+                    }
+                    .request()
+                return
+            }
+            val intent = Intent(appCtx, VideoPlayService::class.java).apply {
+                putExtra("videoUrl", url)
+                putExtra("videoTitle", title)
+                putExtra("sourceKey", source?.getKey())
+                putExtra("sourceType", source?.getSourceType())
+            }
+            ContextCompat.startForegroundService(appCtx, intent)
+        } else {
+            appCtx.startActivity<VideoPlayerActivity> {
+                putExtra("videoUrl", url)
+                putExtra("videoTitle", title)
+                putExtra("sourceKey", source?.getKey())
+                putExtra("sourceType", source?.getSourceType())
+            }
+        }
+    }
+
+}

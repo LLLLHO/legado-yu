@@ -1,1 +1,35 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBJbWFnZXMgTW9kdWxlICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1pbWFnZS0xLm1vZAoKICAgICAgICAgVGhpcyBpcyBYSFRNTCwgYSByZWZvcm11bGF0aW9uIG9mIEhUTUwgYXMgYSBtb2R1bGFyIFhNTCBhcHBsaWNhdGlvbi4KICAgICAgICAgQ29weXJpZ2h0IDE5OTgtMjAwNSBXM0MgKE1JVCwgRVJDSU0sIEtlaW8pLCBBbGwgUmlnaHRzIFJlc2VydmVkLgogICAgICAgICBSb3Zpc2lvbjogJElkOiB4aHRtbC1pbWFnZS0xLm1vZCx2IDEuMSAyMDEwLzA3LzI5IDEzOjQyOjQ3IGJlcnRhaWxzIEV4cCAkIFNNSQoKICAgICAgICAgVGhpcyBEVEQgbW9kdWxlIGlzIGlkZW50aWZpZWQgYnkgdGhlIFBVQkxJQyBhbmQgU1lTVEVNIGlkZW50aWZpZXJzOgoKICAgICAgICAgICBQVUJMSUMgIi0vL1czQy8vRUxFTUVOVFMgWEhUTUwgSW1hZ2VzIDEuMC8vRU4iCiAgICAgICAgICAgU1lTVEVNICJodHRwOi8vd3d3LnczLm9yZy9NYXJrVXAvRFREL3hodG1sLWltYWdlLTEubW9kIgoKICAgICAgICAgUmV2aXNpb25zOgogICAgICAgICAobm9uZSkKICAgICAgICAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBJbWFnZXMKCiAgICAgICAgICAgIGltZwoKICAgICAgICAgVGhpcyBtb2R1bGUgcHJvdmlkZXMgbWFya3VwIHRvIHN1cHBvcnQgYmFzaWMgaW1hZ2UgZW1iZWRkaW5nLgogICAgLS0+CgogICAgPCEtLSBUbyBhdm9pZCBwcm9ibGVtcyB3aXRoIHRleHQtb25seSBVQXMgYXMgd2VsbCBhcyB0byBtYWtlCiAgICAgICAgIGltYWdlIGNvbnRlbnQgdW5kZXJzdGFuZGFibGUgYW5kIG5hdmlnYWJsZSB0byB1c2VycyBvZgogICAgICAgICBub24tdmlzdWFsIFVBcywgeW91IG5lZWQgdG8gcHJvdmlkZSBhIGRlc2NyaXB0aW9uIHdpdGgKICAgICAgICAgdGhlICdhbHQnIGF0dHJpYnV0ZSwgYW5kIGF2b2lkIHNlcnZlci1zaWRlIGltYWdlIG1hcHMuCiAgICAtLT4KCiAgICA8IUVOVElUWSAlIGltZy5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVpbWcuZWxlbWVudDtbPCFFTlRJVFkgJSBpbWcuY29udGVudCAgIkVNUFRZIiA+PCFFTlRJVFkgJSBpbWcucW5hbWUgICJpbWciID48IUVMRU1FTlQgJWltZy5xbmFtZTsgICVpbWcuY29udGVudDsgPjwhLS0gZW5kIG9mIGltZy5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgaW1nLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJWltZy5hdHRsaXN0O1s8IUFUVExJU1QgJWltZy5xbmFtZTslQ29tbW9uLmF0dHJpYjtzcmMgICAgICAgICAgJVVSSS5kYXRhdHlwZTsgICAgICAgICAgICNSRVFVSVJFRGFsdCAgICAgICAgICAlVGV4dC5kYXRhdHlwZTsgICAgICAgICAgI1JFUVVJUkVEbG9uZ2Rlc2MgICAgICVVUkkuZGF0YXR5cGU7ICAgICAgICAgICAjSU1QTElFRG5hbWUgICAgICAgICBDREFUQSAgICAgICAgICAgICAgICAgICAgI0lNUExJRURoZWlnaHQgICAgICAgJUxlbmd0aC5kYXRhdHlwZTsgICAgICAgICNJTVBMSUVEd2lkdGggICAgICAgICVMZW5ndGguZGF0YXR5cGU7ICAgICAgICAjSU1QTElFRD48IS0tIGVuZCBvZiBpbWcuYXR0bGlzdCAtLT5dXT4KCiAgICA8IS0tIGVuZCBvZiB4aHRtbC1pbWFnZS0xLm1vZCAtLT4K
+<!-- ...................................................................... -->
+    <!-- XHTML Images Module  ................................................. -->
+    <!-- file: xhtml-image-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Rovision: $Id: xhtml-image-1.mod,v 1.1 2010/07/29 13:42:47 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Images 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-image-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Images
+
+            img
+
+         This module provides markup to support basic image embedding.
+    -->
+
+    <!-- To avoid problems with text-only UAs as well as to make
+         image content understandable and navigable to users of
+         non-visual UAs, you need to provide a description with
+         the 'alt' attribute, and avoid server-side image maps.
+    -->
+
+    <!ENTITY % img.element  "INCLUDE" ><![%img.element;[<!ENTITY % img.content  "EMPTY" ><!ENTITY % img.qname  "img" ><!ELEMENT %img.qname;  %img.content; ><!-- end of img.element -->]]>
+
+    <!ENTITY % img.attlist  "INCLUDE" ><![%img.attlist;[<!ATTLIST %img.qname;%Common.attrib;src          %URI.datatype;           #REQUIREDalt          %Text.datatype;          #REQUIREDlongdesc     %URI.datatype;           #IMPLIEDname         CDATA                    #IMPLIEDheight       %Length.datatype;        #IMPLIEDwidth        %Length.datatype;        #IMPLIED><!-- end of img.attlist -->]]>
+
+    <!-- end of xhtml-image-1.mod -->

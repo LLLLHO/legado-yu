@@ -1,1 +1,34 @@
-CgpwYWNrYWdlIG1lLmFnMnMuZXB1YmxpYi51dGlsLnppcDsKCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwoKLyoqCiAqIFRocm93biBkdXJpbmcgdGhlIGNyZWF0aW9uIG9yIGlucHV0IG9mIGEgemlwIGZpbGUuCiAqCiAqIEBhdXRob3IgSm9jaGVuIEhvZW5pY2tlCiAqIEBhdXRob3IgUGVyIEJvdGhuZXIKICogQHN0YXR1cyB1cGRhdGVkIHRvIDEuNAogKi8KcHVibGljIGNsYXNzIFppcEV4Y2VwdGlvbiBleHRlbmRzIElPRXhjZXB0aW9uIHsKICAgIC8qKgogICAgICogQ29tcGF0aWJsZSB3aXRoIEpESyAxLjArLgogICAgICovCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBsb25nIHNlcmlhbFZlcnNpb25VSUQgPSA4MDAwMTk2ODM0MDY2NzQ4NjIzTDsKCiAgICAvKioKICAgICAqIENyZWF0ZSBhbiBleGNlcHRpb24gd2l0aG91dCBhIG1lc3NhZ2UuCiAgICAgKi8KICAgIHB1YmxpYyBaaXBFeGNlcHRpb24oKSB7CiAgICB9CgogICAgLyoqCiAgICAgKiBDcmVhdGUgYW4gZXhjZXB0aW9uIHdpdGggYSBtZXNzYWdlLgogICAgICoKICAgICAqIEBwYXJhbSBtc2cgdGhlIG1lc3NhZ2UKICAgICAqLwogICAgcHVibGljIFppcEV4Y2VwdGlvbihTdHJpbmcgbXNnKSB7CiAgICAgICAgc3VwZXIobXNnKTsKICAgIH0KfQo=
+
+
+package me.ag2s.epublib.util.zip;
+
+import java.io.IOException;
+
+/**
+ * Thrown during the creation or input of a zip file.
+ *
+ * @author Jochen Hoenicke
+ * @author Per Bothner
+ * @status updated to 1.4
+ */
+public class ZipException extends IOException {
+    /**
+     * Compatible with JDK 1.0+.
+     */
+    private static final long serialVersionUID = 8000196834066748623L;
+
+    /**
+     * Create an exception without a message.
+     */
+    public ZipException() {
+    }
+
+    /**
+     * Create an exception with a message.
+     *
+     * @param msg the message
+     */
+    public ZipException(String msg) {
+        super(msg);
+    }
+}

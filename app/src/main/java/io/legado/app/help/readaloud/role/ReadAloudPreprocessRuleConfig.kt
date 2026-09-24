@@ -1,1 +1,118 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGFsb3VkLnJvbGUKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgb3JnLmpzb24uSlNPTkFycmF5CmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0CgpkYXRhIGNsYXNzIFJlYWRBbG91ZFF1b3RlUGFpcigKICAgIHZhbCBvcGVuOiBTdHJpbmcsCiAgICB2YWwgY2xvc2U6IFN0cmluZwopCgpkYXRhIGNsYXNzIFJlYWRBbG91ZFByZXByb2Nlc3NSdWxlQ29uZmlnKAogICAgdmFsIHF1b3RlUGFpcnM6IExpc3Q8UmVhZEFsb3VkUXVvdGVQYWlyPiA9IGRlZmF1bHRRdW90ZVBhaXJzLAogICAgdmFsIHNlbnRlbmNlUHVuY3R1YXRpb246IFN0cmluZyA9ICLjgILvvIHvvJ/igKYhPyIsCiAgICB2YWwgdGhvdWdodEN1ZVBhdHRlcm5zOiBMaXN0PFN0cmluZz4gPSBsaXN0T2YoIuW/g+mBkyIsICLmmpfpgZMiLCAi5oOz6YGTIiwgIuW/g+aDsyIpLAogICAgdmFsIGRpYWxvZ3VlTWluTGVuZ3RoOiBJbnQgPSA2LAogICAgdmFsIGVtcGhhc2lzTWF4TGVuZ3RoOiBJbnQgPSA4LAogICAgdmFsIGNvbG9uQ3VlTWF4TGVuZ3RoOiBJbnQgPSAyNCwKICAgIHZhbCBtZXJnZUNyb3NzUGFyYWdyYXBoUXVvdGU6IEJvb2xlYW4gPSB0cnVlLAogICAgdmFsIHNvdW5kRWZmZWN0Q3VlUGF0dGVybnM6IExpc3Q8U3RyaW5nPiA9IGRlZmF1bHRTb3VuZEVmZmVjdEN1ZVBhdHRlcm5zLAogICAgdmFsIHNvdW5kRWZmZWN0RXhjbHVkZVBhdHRlcm5zOiBMaXN0PFN0cmluZz4gPSBkZWZhdWx0U291bmRFZmZlY3RFeGNsdWRlUGF0dGVybnMsCiAgICB2YWwgc291bmRFZmZlY3RDb250ZXh0Q2hhcnM6IEludCA9IDI4CikgewoKICAgIGZ1biB0b0pzb25TdHJpbmcoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgcHV0KCJxdW90ZVBhaXJzIiwgSlNPTkFycmF5KCkuYXBwbHkgewogICAgICAgICAgICAgICAgcXVvdGVQYWlycy5mb3JFYWNoIHsgcGFpciAtPgogICAgICAgICAgICAgICAgICAgIHB1dChKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICBwdXQoIm9wZW4iLCBwYWlyLm9wZW4pCiAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgiY2xvc2UiLCBwYWlyLmNsb3NlKQogICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0pCiAgICAgICAgICAgIHB1dCgic2VudGVuY2VQdW5jdHVhdGlvbiIsIHNlbnRlbmNlUHVuY3R1YXRpb24pCiAgICAgICAgICAgIHB1dCgidGhvdWdodEN1ZVBhdHRlcm5zIiwgSlNPTkFycmF5KCkuYXBwbHkgewogICAgICAgICAgICAgICAgdGhvdWdodEN1ZVBhdHRlcm5zLmZvckVhY2goOjpwdXQpCiAgICAgICAgICAgIH0pCiAgICAgICAgICAgIHB1dCgiZGlhbG9ndWVNaW5MZW5ndGgiLCBkaWFsb2d1ZU1pbkxlbmd0aC5jb2VyY2VJbigxLCA4MCkpCiAgICAgICAgICAgIHB1dCgiZW1waGFzaXNNYXhMZW5ndGgiLCBlbXBoYXNpc01heExlbmd0aC5jb2VyY2VJbigxLCA4MCkpCiAgICAgICAgICAgIHB1dCgiY29sb25DdWVNYXhMZW5ndGgiLCBjb2xvbkN1ZU1heExlbmd0aC5jb2VyY2VJbigxLCA4MCkpCiAgICAgICAgICAgIHB1dCgibWVyZ2VDcm9zc1BhcmFncmFwaFF1b3RlIiwgbWVyZ2VDcm9zc1BhcmFncmFwaFF1b3RlKQogICAgICAgICAgICBwdXQoInNvdW5kRWZmZWN0Q3VlUGF0dGVybnMiLCBKU09OQXJyYXkoKS5hcHBseSB7CiAgICAgICAgICAgICAgICBzb3VuZEVmZmVjdEN1ZVBhdHRlcm5zLmZvckVhY2goOjpwdXQpCiAgICAgICAgICAgIH0pCiAgICAgICAgICAgIHB1dCgic291bmRFZmZlY3RFeGNsdWRlUGF0dGVybnMiLCBKU09OQXJyYXkoKS5hcHBseSB7CiAgICAgICAgICAgICAgICBzb3VuZEVmZmVjdEV4Y2x1ZGVQYXR0ZXJucy5mb3JFYWNoKDo6cHV0KQogICAgICAgICAgICB9KQogICAgICAgICAgICBwdXQoInNvdW5kRWZmZWN0Q29udGV4dENoYXJzIiwgc291bmRFZmZlY3RDb250ZXh0Q2hhcnMuY29lcmNlSW4oOCwgMTIwKSkKICAgICAgICB9LnRvU3RyaW5nKDIpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgdmFsIGRlZmF1bHRRdW90ZVBhaXJzID0gbGlzdE9mKAogICAgICAgICAgICBSZWFkQWxvdWRRdW90ZVBhaXIoIuKAnCIsICLigJ0iKSwKICAgICAgICAgICAgUmVhZEFsb3VkUXVvdGVQYWlyKCLigJgiLCAi4oCZIiksCiAgICAgICAgICAgIFJlYWRBbG91ZFF1b3RlUGFpcigiXCIiLCAiXCIiKSwKICAgICAgICAgICAgUmVhZEFsb3VkUXVvdGVQYWlyKCInIiwgIiciKSwKICAgICAgICAgICAgUmVhZEFsb3VkUXVvdGVQYWlyKCLjgIwiLCAi44CNIiksCiAgICAgICAgICAgIFJlYWRBbG91ZFF1b3RlUGFpcigi44COIiwgIuOAjyIpCiAgICAgICAgKQoKICAgICAgICB2YWwgZGVmYXVsdFNvdW5kRWZmZWN0Q3VlUGF0dGVybnMgPSBsaXN0T2YoCiAgICAgICAgICAgICLlkLHlkYAiLCAi56CwIiwgIuWSmiIsICLlk5AiLCAi5ZWqIiwgIui9sCIsICLlkpTlmpMiLCAi5ZKv5ZCxIiwgIuWTl+WVpiIsICLll6EiLAogICAgICAgICAgICAi6ZOD5aOwIiwgIuiEmuatpeWjsCIsICLmlbLpl6jlo7AiLCAi5byA6Zeo5aOwIiwgIuWFs+mXqOWjsCIsICLmnqrlo7AiLCAi6Zu35aOwIiwgIumjjuWjsCIsICLpm6jlo7AiCiAgICAgICAgKQoKICAgICAgICB2YWwgZGVmYXVsdFNvdW5kRWZmZWN0RXhjbHVkZVBhdHRlcm5zID0gbGlzdE9mKAogICAgICAgICAgICAi5b+D5aOwIiwgIuWQjeWjsCIsICLlo7Dpn7PlvogiLCAi5aOw6Z+z5L2OIiwgIuWjsOmfs+WGtyIsICLlo7Dpn7Pmspnlk5EiCiAgICAgICAgKQoKICAgICAgICBmdW4gY3VycmVudCgpOiBSZWFkQWxvdWRQcmVwcm9jZXNzUnVsZUNvbmZpZyB7CiAgICAgICAgICAgIHJldHVybiBwYXJzZShBcHBDb25maWcuYWlSZWFkQWxvdWRSb2xlUHJlcHJvY2Vzc1J1bGVzKQogICAgICAgIH0KCiAgICAgICAgZnVuIHBhcnNlKGpzb246IFN0cmluZyk6IFJlYWRBbG91ZFByZXByb2Nlc3NSdWxlQ29uZmlnIHsKICAgICAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHZhbCByb290ID0gSlNPTk9iamVjdChqc29uKQogICAgICAgICAgICAgICAgUmVhZEFsb3VkUHJlcHJvY2Vzc1J1bGVDb25maWcoCiAgICAgICAgICAgICAgICAgICAgcXVvdGVQYWlycyA9IHJvb3Qub3B0SlNPTkFycmF5KCJxdW90ZVBhaXJzIikudG9RdW90ZVBhaXJzKCkuaWZFbXB0eSB7IGRlZmF1bHRRdW90ZVBhaXJzIH0sCiAgICAgICAgICAgICAgICAgICAgc2VudGVuY2VQdW5jdHVhdGlvbiA9IHJvb3Qub3B0U3RyaW5nKCJzZW50ZW5jZVB1bmN0dWF0aW9uIikuaWZCbGFuayB7ICLjgILvvIHvvJ/igKYhPyIgfSwKICAgICAgICAgICAgICAgICAgICB0aG91Z2h0Q3VlUGF0dGVybnMgPSByb290Lm9wdEpTT05BcnJheSgidGhvdWdodEN1ZVBhdHRlcm5zIikudG9TdHJpbmdMaXN0KCkKICAgICAgICAgICAgICAgICAgICAgICAgLmlmRW1wdHkgeyBsaXN0T2YoIuW/g+mBkyIsICLmmpfpgZMiLCAi5oOz6YGTIiwgIuW/g+aDsyIpIH0sCiAgICAgICAgICAgICAgICAgICAgZGlhbG9ndWVNaW5MZW5ndGggPSByb290Lm9wdEludCgiZGlhbG9ndWVNaW5MZW5ndGgiLCA2KS5jb2VyY2VJbigxLCA4MCksCiAgICAgICAgICAgICAgICAgICAgZW1waGFzaXNNYXhMZW5ndGggPSByb290Lm9wdEludCgiZW1waGFzaXNNYXhMZW5ndGgiLCA4KS5jb2VyY2VJbigxLCA4MCksCiAgICAgICAgICAgICAgICAgICAgY29sb25DdWVNYXhMZW5ndGggPSByb290Lm9wdEludCgiY29sb25DdWVNYXhMZW5ndGgiLCAyNCkuY29lcmNlSW4oMSwgODApLAogICAgICAgICAgICAgICAgICAgIG1lcmdlQ3Jvc3NQYXJhZ3JhcGhRdW90ZSA9IHJvb3Qub3B0Qm9vbGVhbigibWVyZ2VDcm9zc1BhcmFncmFwaFF1b3RlIiwgdHJ1ZSksCiAgICAgICAgICAgICAgICAgICAgc291bmRFZmZlY3RDdWVQYXR0ZXJucyA9IHJvb3Qub3B0SlNPTkFycmF5KCJzb3VuZEVmZmVjdEN1ZVBhdHRlcm5zIikudG9TdHJpbmdMaXN0KCkKICAgICAgICAgICAgICAgICAgICAgICAgLmlmRW1wdHkgeyBkZWZhdWx0U291bmRFZmZlY3RDdWVQYXR0ZXJucyB9LAogICAgICAgICAgICAgICAgICAgIHNvdW5kRWZmZWN0RXhjbHVkZVBhdHRlcm5zID0gcm9vdC5vcHRKU09OQXJyYXkoInNvdW5kRWZmZWN0RXhjbHVkZVBhdHRlcm5zIikudG9TdHJpbmdMaXN0KCkKICAgICAgICAgICAgICAgICAgICAgICAgLmlmRW1wdHkgeyBkZWZhdWx0U291bmRFZmZlY3RFeGNsdWRlUGF0dGVybnMgfSwKICAgICAgICAgICAgICAgICAgICBzb3VuZEVmZmVjdENvbnRleHRDaGFycyA9IHJvb3Qub3B0SW50KCJzb3VuZEVmZmVjdENvbnRleHRDaGFycyIsIDI4KS5jb2VyY2VJbig4LCAxMjApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0uZ2V0T3JEZWZhdWx0KFJlYWRBbG91ZFByZXByb2Nlc3NSdWxlQ29uZmlnKCkpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBKU09OQXJyYXk/LnRvUXVvdGVQYWlycygpOiBMaXN0PFJlYWRBbG91ZFF1b3RlUGFpcj4gewogICAgICAgICAgICBpZiAodGhpcyA9PSBudWxsKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICAgICAgdmFsIHJlc3VsdCA9IG11dGFibGVMaXN0T2Y8UmVhZEFsb3VkUXVvdGVQYWlyPigpCiAgICAgICAgICAgIGZvciAoaW5kZXggaW4gMCB1bnRpbCBsZW5ndGgoKSkgewogICAgICAgICAgICAgICAgdmFsIGl0ZW0gPSBvcHRKU09OT2JqZWN0KGluZGV4KSA/OiBjb250aW51ZQogICAgICAgICAgICAgICAgdmFsIG9wZW4gPSBpdGVtLm9wdFN0cmluZygib3BlbiIpLnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9ID86IGNvbnRpbnVlCiAgICAgICAgICAgICAgICB2YWwgY2xvc2UgPSBpdGVtLm9wdFN0cmluZygiY2xvc2UiKS50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfSA/OiBjb250aW51ZQogICAgICAgICAgICAgICAgcmVzdWx0ICs9IFJlYWRBbG91ZFF1b3RlUGFpcihvcGVuLnRha2UoMSksIGNsb3NlLnRha2UoMSkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gSlNPTkFycmF5Py50b1N0cmluZ0xpc3QoKTogTGlzdDxTdHJpbmc+IHsKICAgICAgICAgICAgaWYgKHRoaXMgPT0gbnVsbCkgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICAgICAgICAgIHZhbCByZXN1bHQgPSBtdXRhYmxlTGlzdE9mPFN0cmluZz4oKQogICAgICAgICAgICBmb3IgKGluZGV4IGluIDAgdW50aWwgbGVuZ3RoKCkpIHsKICAgICAgICAgICAgICAgIG9wdFN0cmluZyhpbmRleCkudHJpbSgpLnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9Py5sZXQocmVzdWx0OjphZGQpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHJlc3VsdC5kaXN0aW5jdCgpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.help.readaloud.role
+
+import io.legado.app.help.config.AppConfig
+import org.json.JSONArray
+import org.json.JSONObject
+
+data class ReadAloudQuotePair(
+    val open: String,
+    val close: String
+)
+
+data class ReadAloudPreprocessRuleConfig(
+    val quotePairs: List<ReadAloudQuotePair> = defaultQuotePairs,
+    val sentencePunctuation: String = "。！？…!?",
+    val thoughtCuePatterns: List<String> = listOf("心道", "暗道", "想道", "心想"),
+    val dialogueMinLength: Int = 6,
+    val emphasisMaxLength: Int = 8,
+    val colonCueMaxLength: Int = 24,
+    val mergeCrossParagraphQuote: Boolean = true,
+    val soundEffectCuePatterns: List<String> = defaultSoundEffectCuePatterns,
+    val soundEffectExcludePatterns: List<String> = defaultSoundEffectExcludePatterns,
+    val soundEffectContextChars: Int = 28
+) {
+
+    fun toJsonString(): String {
+        return JSONObject().apply {
+            put("quotePairs", JSONArray().apply {
+                quotePairs.forEach { pair ->
+                    put(JSONObject().apply {
+                        put("open", pair.open)
+                        put("close", pair.close)
+                    })
+                }
+            })
+            put("sentencePunctuation", sentencePunctuation)
+            put("thoughtCuePatterns", JSONArray().apply {
+                thoughtCuePatterns.forEach(::put)
+            })
+            put("dialogueMinLength", dialogueMinLength.coerceIn(1, 80))
+            put("emphasisMaxLength", emphasisMaxLength.coerceIn(1, 80))
+            put("colonCueMaxLength", colonCueMaxLength.coerceIn(1, 80))
+            put("mergeCrossParagraphQuote", mergeCrossParagraphQuote)
+            put("soundEffectCuePatterns", JSONArray().apply {
+                soundEffectCuePatterns.forEach(::put)
+            })
+            put("soundEffectExcludePatterns", JSONArray().apply {
+                soundEffectExcludePatterns.forEach(::put)
+            })
+            put("soundEffectContextChars", soundEffectContextChars.coerceIn(8, 120))
+        }.toString(2)
+    }
+
+    companion object {
+        val defaultQuotePairs = listOf(
+            ReadAloudQuotePair("“", "”"),
+            ReadAloudQuotePair("‘", "’"),
+            ReadAloudQuotePair("\"", "\""),
+            ReadAloudQuotePair("'", "'"),
+            ReadAloudQuotePair("「", "」"),
+            ReadAloudQuotePair("『", "』")
+        )
+
+        val defaultSoundEffectCuePatterns = listOf(
+            "吱呀", "砰", "咚", "哐", "啪", "轰", "咔嚓", "咯吱", "哗啦", "嗡",
+            "铃声", "脚步声", "敲门声", "开门声", "关门声", "枪声", "雷声", "风声", "雨声"
+        )
+
+        val defaultSoundEffectExcludePatterns = listOf(
+            "心声", "名声", "声音很", "声音低", "声音冷", "声音沙哑"
+        )
+
+        fun current(): ReadAloudPreprocessRuleConfig {
+            return parse(AppConfig.aiReadAloudRolePreprocessRules)
+        }
+
+        fun parse(json: String): ReadAloudPreprocessRuleConfig {
+            return runCatching {
+                val root = JSONObject(json)
+                ReadAloudPreprocessRuleConfig(
+                    quotePairs = root.optJSONArray("quotePairs").toQuotePairs().ifEmpty { defaultQuotePairs },
+                    sentencePunctuation = root.optString("sentencePunctuation").ifBlank { "。！？…!?" },
+                    thoughtCuePatterns = root.optJSONArray("thoughtCuePatterns").toStringList()
+                        .ifEmpty { listOf("心道", "暗道", "想道", "心想") },
+                    dialogueMinLength = root.optInt("dialogueMinLength", 6).coerceIn(1, 80),
+                    emphasisMaxLength = root.optInt("emphasisMaxLength", 8).coerceIn(1, 80),
+                    colonCueMaxLength = root.optInt("colonCueMaxLength", 24).coerceIn(1, 80),
+                    mergeCrossParagraphQuote = root.optBoolean("mergeCrossParagraphQuote", true),
+                    soundEffectCuePatterns = root.optJSONArray("soundEffectCuePatterns").toStringList()
+                        .ifEmpty { defaultSoundEffectCuePatterns },
+                    soundEffectExcludePatterns = root.optJSONArray("soundEffectExcludePatterns").toStringList()
+                        .ifEmpty { defaultSoundEffectExcludePatterns },
+                    soundEffectContextChars = root.optInt("soundEffectContextChars", 28).coerceIn(8, 120)
+                )
+            }.getOrDefault(ReadAloudPreprocessRuleConfig())
+        }
+
+        private fun JSONArray?.toQuotePairs(): List<ReadAloudQuotePair> {
+            if (this == null) return emptyList()
+            val result = mutableListOf<ReadAloudQuotePair>()
+            for (index in 0 until length()) {
+                val item = optJSONObject(index) ?: continue
+                val open = item.optString("open").takeIf { it.isNotBlank() } ?: continue
+                val close = item.optString("close").takeIf { it.isNotBlank() } ?: continue
+                result += ReadAloudQuotePair(open.take(1), close.take(1))
+            }
+            return result
+        }
+
+        private fun JSONArray?.toStringList(): List<String> {
+            if (this == null) return emptyList()
+            val result = mutableListOf<String>()
+            for (index in 0 until length()) {
+                optString(index).trim().takeIf { it.isNotBlank() }?.let(result::add)
+            }
+            return result.distinct()
+        }
+    }
+}

@@ -1,1 +1,47 @@
-cGx1Z2lucyB7CiAgICAvL2QgJ2NvbS5hbmRyb2lkLmxpYnJhcnknCiAgICAvL2lkICdvcmcuamV0YnJhaW5zLmtvdGxpbi5hbmRyb2lkJwogICAgYWxpYXMgbGlicy5wbHVnaW5zLmFuZHJvaWQubGlicmFyeQogICAgYWxpYXMgbGlicy5wbHVnaW5zLmtvdGxpbi5hbmRyb2lkCn0KCmFuZHJvaWQgewogICAgY29tcGlsZVNkayA9IGNvbXBpbGVfc2RrX3ZlcnNpb24KICAgIG5hbWVzcGFjZSA9ICdjb20uc2NyaXB0JwogICAga290bGluIHsKICAgICAgICBqdm1Ub29sY2hhaW4gewogICAgICAgICAgICBsYW5ndWFnZVZlcnNpb24uc2V0KEphdmFMYW5ndWFnZVZlcnNpb24ub2YoMTcpKQogICAgICAgIH0KICAgIH0KICAgIGRlZmF1bHRDb25maWcgewogICAgICAgIG1pblNkayAyMQogICAgICAgIHRhcmdldFNkayAzNgoKICAgICAgICBjb25zdW1lclByb2d1YXJkRmlsZXMgImNvbnN1bWVyLXJ1bGVzLnBybyIKICAgIH0KCiAgICBjb21waWxlT3B0aW9ucyB7CiAgICAgICAgc291cmNlQ29tcGF0aWJpbGl0eSBKYXZhVmVyc2lvbi5WRVJTSU9OXzE3CiAgICAgICAgdGFyZ2V0Q29tcGF0aWJpbGl0eSBKYXZhVmVyc2lvbi5WRVJTSU9OXzE3CiAgICB9CiAgICBsaW50IHsKICAgICAgICBjaGVja0RlcGVuZGVuY2llcyA9IHRydWUKICAgIH0KICAgIHRhc2tzLndpdGhUeXBlKEphdmFDb21waWxlKS50YXAgewogICAgICAgIGNvbmZpZ3VyZUVhY2ggewogICAgICAgICAgICBvcHRpb25zLmNvbXBpbGVyQXJncyA8PCAiLVhsaW50OmRlcHJlY2F0aW9uIgogICAgICAgIH0KICAgIH0KfQoKZGVwZW5kZW5jaWVzIHsKLy8gICAgYXBpKGZpbGVUcmVlKGRpcjogJ2xpYicsIGluY2x1ZGU6IFsncmhpbm8tMS43LjE0LmphciddKSkKICAgIGFwaSBsaWJzLm1vemlsbGEucmhpbm8KCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmtvdGxpbnguY29yb3V0aW5lcy5jb3JlKQogICAgaW1wbGVtZW50YXRpb24obGlicy5va2h0dHApCiAgICBpbXBsZW1lbnRhdGlvbihsaWJzLmFuZHJvaWR4LmNvbGxlY3Rpb24pCgovLyAgICBkZWYgY29yb3V0aW5lc192ZXJzaW9uID0gJzEuNy4zJwovLyAgICBpbXBsZW1lbnRhdGlvbigib3JnLmpldGJyYWlucy5rb3RsaW54OmtvdGxpbngtY29yb3V0aW5lcy1jb3JlOiRjb3JvdXRpbmVzX3ZlcnNpb24iKQp9
+plugins {
+    //d 'com.android.library'
+    //id 'org.jetbrains.kotlin.android'
+    alias libs.plugins.android.library
+    alias libs.plugins.kotlin.android
+}
+
+android {
+    compileSdk = compile_sdk_version
+    namespace = 'com.script'
+    kotlin {
+        jvmToolchain {
+            languageVersion.set(JavaLanguageVersion.of(17))
+        }
+    }
+    defaultConfig {
+        minSdk 21
+        targetSdk 36
+
+        consumerProguardFiles "consumer-rules.pro"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint {
+        checkDependencies = true
+    }
+    tasks.withType(JavaCompile).tap {
+        configureEach {
+            options.compilerArgs << "-Xlint:deprecation"
+        }
+    }
+}
+
+dependencies {
+//    api(fileTree(dir: 'lib', include: ['rhino-1.7.14.jar']))
+    api libs.mozilla.rhino
+
+    implementation(libs.kotlinx.coroutines.core)
+    implementation(libs.okhttp)
+    implementation(libs.androidx.collection)
+
+//    def coroutines_version = '1.7.3'
+//    implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:$coroutines_version")
+}

@@ -1,1 +1,24 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLndlYgoKaW1wb3J0IGZpLmlraS5lbG9uZW4uTmFub1dTRAppbXBvcnQgaW8ubGVnYWRvLmFwcC5zZXJ2aWNlLldlYlNlcnZpY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAud2ViLnNvY2tldC4qCgpjbGFzcyBXZWJTb2NrZXRTZXJ2ZXIocG9ydDogSW50KSA6IE5hbm9XU0QocG9ydCkgewoKICAgIG92ZXJyaWRlIGZ1biBvcGVuV2ViU29ja2V0KGhhbmRzaGFrZTogSUhUVFBTZXNzaW9uKTogV2ViU29ja2V0PyB7CiAgICAgICAgV2ViU2VydmljZS5zZXJ2ZSgpCiAgICAgICAgcmV0dXJuIHdoZW4gKGhhbmRzaGFrZS51cmkpIHsKICAgICAgICAgICAgIi9ib29rU291cmNlRGVidWciIC0+IHsKICAgICAgICAgICAgICAgIEJvb2tTb3VyY2VEZWJ1Z1dlYlNvY2tldChoYW5kc2hha2UpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgIi9yc3NTb3VyY2VEZWJ1ZyIgLT4gewogICAgICAgICAgICAgICAgUnNzU291cmNlRGVidWdXZWJTb2NrZXQoaGFuZHNoYWtlKQogICAgICAgICAgICB9CiAgICAgICAgICAgICIvc2VhcmNoQm9vayIgLT4gewogICAgICAgICAgICAgICAgQm9va1NlYXJjaFdlYlNvY2tldChoYW5kc2hha2UpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxzZSAtPiBudWxsCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.web
+
+import fi.iki.elonen.NanoWSD
+import io.legado.app.service.WebService
+import io.legado.app.web.socket.*
+
+class WebSocketServer(port: Int) : NanoWSD(port) {
+
+    override fun openWebSocket(handshake: IHTTPSession): WebSocket? {
+        WebService.serve()
+        return when (handshake.uri) {
+            "/bookSourceDebug" -> {
+                BookSourceDebugWebSocket(handshake)
+            }
+            "/rssSourceDebug" -> {
+                RssSourceDebugWebSocket(handshake)
+            }
+            "/searchBook" -> {
+                BookSearchWebSocket(handshake)
+            }
+            else -> null
+        }
+    }
+}

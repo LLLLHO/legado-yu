@@ -1,1 +1,11 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzCgovKioKICogSW1tdXRhYmxlIHJlYWQtYWxvdWQgdGFyZ2V0IGNhcHR1cmVkIGJlZm9yZSB0aGUgdGV4dCBzZWxlY3Rpb24gVUkgaXMgY2xlYXJlZC4KICovCmRhdGEgY2xhc3MgUmVhZFNlbGVjdGlvblBvc2l0aW9uKAogICAgdmFsIGJvb2tVcmw6IFN0cmluZywKICAgIHZhbCBjaGFwdGVySW5kZXg6IEludCwKICAgIHZhbCBjaGFwdGVyVXJsOiBTdHJpbmcsCiAgICB2YWwgY2hhcHRlclBvc2l0aW9uOiBJbnQKKQo=
+package io.legado.app.ui.book.read.page.entities
+
+/**
+ * Immutable read-aloud target captured before the text selection UI is cleared.
+ */
+data class ReadSelectionPosition(
+    val bookUrl: String,
+    val chapterIndex: Int,
+    val chapterUrl: String,
+    val chapterPosition: Int
+)

@@ -1,1 +1,30 @@
-IyBMb2dzCmxvZ3MKKi5sb2cKbnBtLWRlYnVnLmxvZyoKeWFybi1kZWJ1Zy5sb2cqCnlhcm4tZXJyb3IubG9nKgpwbnBtLWRlYnVnLmxvZyoKbGVybmEtZGVidWcubG9nKgoKbm9kZV9tb2R1bGVzCi5EU19TdG9yZQpkaXN0CmRpc3Qtc3NyCmNvdmVyYWdlCioubG9jYWwKCi9jeXByZXNzL3ZpZGVvcy8KL2N5cHJlc3Mvc2NyZWVuc2hvdHMvCgojIEVkaXRvciBkaXJlY3RvcmllcyBhbmQgZmlsZXMKLnZzY29kZS8qCiEudnNjb2RlL2V4dGVuc2lvbnMuanNvbgouaWRlYQoqLnN1bwoqLm50dnMqCioubmpzcHJvagoqLnNsbgoqLnN3PwoKKi50c2J1aWxkaW5mbwo=
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.DS_Store
+dist
+dist-ssr
+coverage
+*.local
+
+/cypress/videos/
+/cypress/screenshots/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+*.tsbuildinfo

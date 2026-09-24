@@ -1,1 +1,302 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suc291cmNlLm1hbmFnZQoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBhbmRyb2lkLnRleHQuVGV4dFV0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlVmlld01vZGVsCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va1NvdXJjZVBhcnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy50b0Jvb2tTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5zb3VyY2UuU291cmNlSGVscAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5GaWxlVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5jbkNvbXBhcmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMubm9ybWFsaXplRmlsZU5hbWUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMub3V0cHV0U3RyZWFtCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNwbGl0Tm90QmxhbmsKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhY2tUcmFjZVN0cgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMud3JpdGVUb091dHB1dFN0cmVhbQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEudXRpbC5EYXRlCmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCgovKioKICog5Lmm5rqQ566h55CG5pWw5o2u5L+u5pS5CiAqIOS/ruaUueaVsOaNruimgWNvcHks55u05o6l5L+u5pS55Lya5a+86Ie055WM6Z2i5LiN5Yi35pawCiAqLwpjbGFzcyBCb29rU291cmNlVmlld01vZGVsKGFwcGxpY2F0aW9uOiBBcHBsaWNhdGlvbikgOiBCYXNlVmlld01vZGVsKGFwcGxpY2F0aW9uKSB7CgogICAgZnVuIHRvcFNvdXJjZSh2YXJhcmcgc291cmNlczogQm9va1NvdXJjZVBhcnQpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgc291cmNlcy5zb3J0QnkgeyBpdC5jdXN0b21PcmRlciB9CiAgICAgICAgICAgIHZhbCBtaW5PcmRlciA9IGFwcERiLmJvb2tTb3VyY2VEYW8ubWluT3JkZXIgLSAxCiAgICAgICAgICAgIHZhbCBhcnJheSA9IHNvdXJjZXMubWFwSW5kZXhlZCB7IGluZGV4LCBpdCAtPgogICAgICAgICAgICAgICAgaXQuY29weShjdXN0b21PcmRlciA9IG1pbk9yZGVyIC0gaW5kZXgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXBwRGIuYm9va1NvdXJjZURhby51cE9yZGVyKGFycmF5KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYm90dG9tU291cmNlKHZhcmFyZyBzb3VyY2VzOiBCb29rU291cmNlUGFydCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBzb3VyY2VzLnNvcnRCeSB7IGl0LmN1c3RvbU9yZGVyIH0KICAgICAgICAgICAgdmFsIG1heE9yZGVyID0gYXBwRGIuYm9va1NvdXJjZURhby5tYXhPcmRlciArIDEKICAgICAgICAgICAgdmFsIGFycmF5ID0gc291cmNlcy5tYXBJbmRleGVkIHsgaW5kZXgsIGl0IC0+CiAgICAgICAgICAgICAgICBpdC5jb3B5KGN1c3RvbU9yZGVyID0gbWF4T3JkZXIgKyBpbmRleCkKICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBEYi5ib29rU291cmNlRGFvLnVwT3JkZXIoYXJyYXkpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkZWwoc291cmNlczogTGlzdDxCb29rU291cmNlUGFydD4pIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgU291cmNlSGVscC5kZWxldGVCb29rU291cmNlUGFydHMoc291cmNlcykKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwZGF0ZSh2YXJhcmcgYm9va1NvdXJjZTogQm9va1NvdXJjZSkgewogICAgICAgIGV4ZWN1dGUgeyBhcHBEYi5ib29rU291cmNlRGFvLnVwZGF0ZSgqYm9va1NvdXJjZSkgfQogICAgfQoKICAgIGZ1biB1cE9yZGVyKGl0ZW1zOiBMaXN0PEJvb2tTb3VyY2VQYXJ0PikgewogICAgICAgIGlmIChpdGVtcy5pc0VtcHR5KCkpIHJldHVybgogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBhcHBEYi5ib29rU291cmNlRGFvLnVwT3JkZXIoaXRlbXMpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBlbmFibGUoZW5hYmxlOiBCb29sZWFuLCBpdGVtczogTGlzdDxCb29rU291cmNlUGFydD4pIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgYXBwRGIuYm9va1NvdXJjZURhby5lbmFibGUoZW5hYmxlLCBpdGVtcykKICAgICAgICB9CiAgICB9CgogICAgZnVuIGVuYWJsZVNlbGVjdGlvbihzb3VyY2VzOiBMaXN0PEJvb2tTb3VyY2VQYXJ0PikgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBhcHBEYi5ib29rU291cmNlRGFvLmVuYWJsZSh0cnVlLCBzb3VyY2VzKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGlzYWJsZVNlbGVjdGlvbihzb3VyY2VzOiBMaXN0PEJvb2tTb3VyY2VQYXJ0PikgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBhcHBEYi5ib29rU291cmNlRGFvLmVuYWJsZShmYWxzZSwgc291cmNlcykKICAgICAgICB9CiAgICB9CgogICAgZnVuIGVuYWJsZUV4cGxvcmUoZW5hYmxlOiBCb29sZWFuLCBpdGVtczogTGlzdDxCb29rU291cmNlUGFydD4pIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgYXBwRGIuYm9va1NvdXJjZURhby5lbmFibGVFeHBsb3JlKGVuYWJsZSwgaXRlbXMpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBlbmFibGVTZWxlY3RFeHBsb3JlKHNvdXJjZXM6IExpc3Q8Qm9va1NvdXJjZVBhcnQ+KSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGFwcERiLmJvb2tTb3VyY2VEYW8uZW5hYmxlRXhwbG9yZSh0cnVlLCBzb3VyY2VzKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGlzYWJsZVNlbGVjdEV4cGxvcmUoc291cmNlczogTGlzdDxCb29rU291cmNlUGFydD4pIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgYXBwRGIuYm9va1NvdXJjZURhby5lbmFibGVFeHBsb3JlKGZhbHNlLCBzb3VyY2VzKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2VsZWN0aW9uQWRkVG9Hcm91cHMoc291cmNlczogTGlzdDxCb29rU291cmNlUGFydD4sIGdyb3VwczogU3RyaW5nKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBhcnJheSA9IHNvdXJjZXMubWFwIHsKICAgICAgICAgICAgICAgIGl0LmNvcHkoKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgYWRkR3JvdXAoZ3JvdXBzKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLmJvb2tTb3VyY2VEYW8udXBHcm91cChhcnJheSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNlbGVjdGlvblJlbW92ZUZyb21Hcm91cHMoc291cmNlczogTGlzdDxCb29rU291cmNlUGFydD4sIGdyb3VwczogU3RyaW5nKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBhcnJheSA9IHNvdXJjZXMubWFwIHsKICAgICAgICAgICAgICAgIGl0LmNvcHkoKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgcmVtb3ZlR3JvdXAoZ3JvdXBzKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLmJvb2tTb3VyY2VEYW8udXBHcm91cChhcnJheSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2F2ZVRvRmlsZShzb3VyY2VzOiBMaXN0PEJvb2tTb3VyY2U+LCBuYW1lOiBTdHJpbmcsIHN1Y2Nlc3M6IChmaWxlOiBGaWxlLCBuYW1lOiBTdHJpbmcpIC0+IFVuaXQpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIHBhdGggPSAiJHtjb250ZXh0LmZpbGVzRGlyfS9zaGFyZUJvb2tTb3VyY2UuanNvbiIKICAgICAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZShwYXRoKQogICAgICAgICAgICB2YWwgZmlsZSA9IEZpbGVVdGlscy5jcmVhdGVGaWxlV2l0aFJlcGxhY2UocGF0aCkKICAgICAgICAgICAgZmlsZS5vdXRwdXRTdHJlYW0oKS5idWZmZXJlZCgpLnVzZSB7CiAgICAgICAgICAgICAgICBHU09OLndyaXRlVG9PdXRwdXRTdHJlYW0oaXQsIHNvdXJjZXMpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZmlsZQogICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgc3VjY2Vzcy5pbnZva2UoaXQsIG5hbWUpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkoaXQuc3RhY2tUcmFjZVN0cikKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNhdmVUb0ZpbGUoCiAgICAgICAgc2VsZWN0aW9uOiBMaXN0PEJvb2tTb3VyY2VQYXJ0PiwKICAgICAgICB0b3RhbENvdW50OiBJbnQsCiAgICAgICAgc2VhcmNoS2V5OiBTdHJpbmc/LAogICAgICAgIHNvcnRBc2NlbmRpbmc6IEJvb2xlYW4sCiAgICAgICAgc29ydDogQm9va1NvdXJjZVNvcnQsCiAgICAgICAgc3VjY2VzczogKGZpbGU6IEZpbGUsIG5hbWU6IFN0cmluZykgLT4gVW5pdAogICAgKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBzZWxlY3Rpb25TaXplID0gc2VsZWN0aW9uLnNpemUKICAgICAgICAgICAgdmFsIHNlbGVjdGVkUmF0ZSA9IGlmICh0b3RhbENvdW50ID4gMCkgewogICAgICAgICAgICAgICAgc2VsZWN0aW9uU2l6ZS50b0Zsb2F0KCkgLyB0b3RhbENvdW50LnRvRmxvYXQoKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgMGYKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgc291cmNlcyA9IGlmIChzZWxlY3RlZFJhdGUgPT0gMWYpIHsKICAgICAgICAgICAgICAgIGdldEJvb2tTb3VyY2VzKHNlYXJjaEtleSwgc29ydEFzY2VuZGluZywgc29ydCkKICAgICAgICAgICAgfSBlbHNlIGlmIChzZWxlY3RlZFJhdGUgPCAwLjMpIHsKICAgICAgICAgICAgICAgIHNlbGVjdGlvbi50b0Jvb2tTb3VyY2UoKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdmFsIGtleXMgPSBzZWxlY3Rpb24ubWFwIHsgaXQuYm9va1NvdXJjZVVybCB9LnRvSGFzaFNldCgpCiAgICAgICAgICAgICAgICB2YWwgYm9va1NvdXJjZXMgPSBnZXRCb29rU291cmNlcyhzZWFyY2hLZXksIHNvcnRBc2NlbmRpbmcsIHNvcnQpCiAgICAgICAgICAgICAgICBib29rU291cmNlcy5maWx0ZXIgewogICAgICAgICAgICAgICAgICAgIGtleXMuY29udGFpbnMoaXQuYm9va1NvdXJjZVVybCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgbmFtZSA9IGlmIChzZWxlY3Rpb25TaXplID09IDEpIHsKICAgICAgICAgICAgICAgICJib29rU291cmNlXyR7c2VsZWN0aW9uLmZpcnN0KCkuYm9va1NvdXJjZU5hbWUubm9ybWFsaXplRmlsZU5hbWUoKX0uanNvbiIKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHZhbCB0aW1lc3RhbXAgPSBqYXZhLnRleHQuU2ltcGxlRGF0ZUZvcm1hdCgieXl5eU1NZGRISG1tIiwgTG9jYWxlLmdldERlZmF1bHQoKSkuZm9ybWF0KERhdGUoKSkKICAgICAgICAgICAgICAgICJib29rU291cmNlXyR0aW1lc3RhbXAuanNvbiIKICAgICAgICAgICAgfQogICAgICAgICAgICBzYXZlVG9GaWxlKHNvdXJjZXMsIG5hbWUsIHN1Y2Nlc3MpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldEJvb2tTb3VyY2VzKAogICAgICAgIHNlYXJjaEtleTogU3RyaW5nPywKICAgICAgICBzb3J0QXNjZW5kaW5nOiBCb29sZWFuLAogICAgICAgIHNvcnQ6IEJvb2tTb3VyY2VTb3J0CiAgICApOiBMaXN0PEJvb2tTb3VyY2U+IHsKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIHNlYXJjaEtleS5pc051bGxPckVtcHR5KCkgLT4gewogICAgICAgICAgICAgICAgYXBwRGIuYm9va1NvdXJjZURhby5hbGwKICAgICAgICAgICAgfQoKICAgICAgICAgICAgc2VhcmNoS2V5ID09IGFwcEN0eC5nZXRTdHJpbmcoUi5zdHJpbmcuZW5hYmxlZCkgLT4gewogICAgICAgICAgICAgICAgYXBwRGIuYm9va1NvdXJjZURhby5hbGxFbmFibGVkCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHNlYXJjaEtleSA9PSBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmRpc2FibGVkKSAtPiB7CiAgICAgICAgICAgICAgICBhcHBEYi5ib29rU291cmNlRGFvLmFsbERpc2FibGVkCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHNlYXJjaEtleSA9PSBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLm5lZWRfbG9naW4pIC0+IHsKICAgICAgICAgICAgICAgIGFwcERiLmJvb2tTb3VyY2VEYW8uYWxsTG9naW4KICAgICAgICAgICAgfQoKICAgICAgICAgICAgc2VhcmNoS2V5ID09IGFwcEN0eC5nZXRTdHJpbmcoUi5zdHJpbmcubm9fZ3JvdXApIC0+IHsKICAgICAgICAgICAgICAgIGFwcERiLmJvb2tTb3VyY2VEYW8uYWxsTm9Hcm91cAogICAgICAgICAgICB9CgogICAgICAgICAgICBzZWFyY2hLZXkgPT0gYXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5lbmFibGVkX2V4cGxvcmUpIC0+IHsKICAgICAgICAgICAgICAgIGFwcERiLmJvb2tTb3VyY2VEYW8uYWxsRW5hYmxlZEV4cGxvcmUKICAgICAgICAgICAgfQoKICAgICAgICAgICAgc2VhcmNoS2V5ID09IGFwcEN0eC5nZXRTdHJpbmcoUi5zdHJpbmcuZGlzYWJsZWRfZXhwbG9yZSkgLT4gewogICAgICAgICAgICAgICAgYXBwRGIuYm9va1NvdXJjZURhby5hbGxEaXNhYmxlZEV4cGxvcmUKICAgICAgICAgICAgfQoKICAgICAgICAgICAgc2VhcmNoS2V5LnN0YXJ0c1dpdGgoImdyb3VwOiIpIC0+IHsKICAgICAgICAgICAgICAgIHZhbCBrZXkgPSBzZWFyY2hLZXkuc3Vic3RyaW5nQWZ0ZXIoImdyb3VwOiIpCiAgICAgICAgICAgICAgICBhcHBEYi5ib29rU291cmNlRGFvLmdyb3VwU2VhcmNoKGtleSkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgZWxzZSAtPiB7CiAgICAgICAgICAgICAgICBhcHBEYi5ib29rU291cmNlRGFvLnNlYXJjaChzZWFyY2hLZXkpCiAgICAgICAgICAgIH0KICAgICAgICB9LmxldCB7IGRhdGEgLT4KICAgICAgICAgICAgaWYgKHNvcnRBc2NlbmRpbmcpIHdoZW4gKHNvcnQpIHsKICAgICAgICAgICAgICAgIEJvb2tTb3VyY2VTb3J0LldlaWdodCAtPiBkYXRhLnNvcnRlZEJ5IHsgaXQud2VpZ2h0IH0KICAgICAgICAgICAgICAgIEJvb2tTb3VyY2VTb3J0Lk5hbWUgLT4gZGF0YS5zb3J0ZWRXaXRoIHsgbzEsIG8yIC0+CiAgICAgICAgICAgICAgICAgICAgbzEuYm9va1NvdXJjZU5hbWUuY25Db21wYXJlKG8yLmJvb2tTb3VyY2VOYW1lKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIEJvb2tTb3VyY2VTb3J0LlVybCAtPiBkYXRhLnNvcnRlZEJ5IHsgaXQuYm9va1NvdXJjZVVybCB9CiAgICAgICAgICAgICAgICBCb29rU291cmNlU29ydC5VcGRhdGUgLT4gZGF0YS5zb3J0ZWRCeURlc2NlbmRpbmcgeyBpdC5sYXN0VXBkYXRlVGltZSB9CiAgICAgICAgICAgICAgICBCb29rU291cmNlU29ydC5SZXNwb25kIC0+IGRhdGEuc29ydGVkQnkgeyBpdC5yZXNwb25kVGltZSB9CiAgICAgICAgICAgICAgICBCb29rU291cmNlU29ydC5FbmFibGUgLT4gZGF0YS5zb3J0ZWRXaXRoIHsgbzEsIG8yIC0+CiAgICAgICAgICAgICAgICAgICAgdmFyIHNvcnROdW0gPSAtbzEuZW5hYmxlZC5jb21wYXJlVG8obzIuZW5hYmxlZCkKICAgICAgICAgICAgICAgICAgICBpZiAoc29ydE51bSA9PSAwKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNvcnROdW0gPSBvMS5ib29rU291cmNlTmFtZS5jbkNvbXBhcmUobzIuYm9va1NvdXJjZU5hbWUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHNvcnROdW0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBlbHNlIC0+IGRhdGEKICAgICAgICAgICAgfQogICAgICAgICAgICBlbHNlIHdoZW4gKHNvcnQpIHsKICAgICAgICAgICAgICAgIEJvb2tTb3VyY2VTb3J0LldlaWdodCAtPiBkYXRhLnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0LndlaWdodCB9CiAgICAgICAgICAgICAgICBCb29rU291cmNlU29ydC5OYW1lIC0+IGRhdGEuc29ydGVkV2l0aCB7IG8xLCBvMiAtPgogICAgICAgICAgICAgICAgICAgIG8yLmJvb2tTb3VyY2VOYW1lLmNuQ29tcGFyZShvMS5ib29rU291cmNlTmFtZSkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBCb29rU291cmNlU29ydC5VcmwgLT4gZGF0YS5zb3J0ZWRCeURlc2NlbmRpbmcgeyBpdC5ib29rU291cmNlVXJsIH0KICAgICAgICAgICAgICAgIEJvb2tTb3VyY2VTb3J0LlVwZGF0ZSAtPiBkYXRhLnNvcnRlZEJ5IHsgaXQubGFzdFVwZGF0ZVRpbWUgfQogICAgICAgICAgICAgICAgQm9va1NvdXJjZVNvcnQuUmVzcG9uZCAtPiBkYXRhLnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0LnJlc3BvbmRUaW1lIH0KICAgICAgICAgICAgICAgIEJvb2tTb3VyY2VTb3J0LkVuYWJsZSAtPiBkYXRhLnNvcnRlZFdpdGggeyBvMSwgbzIgLT4KICAgICAgICAgICAgICAgICAgICB2YXIgc29ydE51bSA9IG8xLmVuYWJsZWQuY29tcGFyZVRvKG8yLmVuYWJsZWQpCiAgICAgICAgICAgICAgICAgICAgaWYgKHNvcnROdW0gPT0gMCkgewogICAgICAgICAgICAgICAgICAgICAgICBzb3J0TnVtID0gbzEuYm9va1NvdXJjZU5hbWUuY25Db21wYXJlKG8yLmJvb2tTb3VyY2VOYW1lKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBzb3J0TnVtCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgZWxzZSAtPiBkYXRhLnJldmVyc2VkKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYWRkR3JvdXAoZ3JvdXA6IFN0cmluZykgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICB2YWwgc291cmNlcyA9IGFwcERiLmJvb2tTb3VyY2VEYW8ubm9Hcm91cAogICAgICAgICAgICBzb3VyY2VzLmZvckVhY2ggeyBzb3VyY2UgLT4KICAgICAgICAgICAgICAgIHNvdXJjZS5ib29rU291cmNlR3JvdXAgPSBncm91cAogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLmJvb2tTb3VyY2VEYW8udXBkYXRlKCpzb3VyY2VzLnRvVHlwZWRBcnJheSgpKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gdXBHcm91cChvbGRHcm91cDogU3RyaW5nLCBuZXdHcm91cDogU3RyaW5nPykgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICB2YWwgc291cmNlcyA9IGFwcERiLmJvb2tTb3VyY2VEYW8uZ2V0QnlHcm91cChvbGRHcm91cCkKICAgICAgICAgICAgc291cmNlcy5mb3JFYWNoIHsgc291cmNlIC0+CiAgICAgICAgICAgICAgICBzb3VyY2UuYm9va1NvdXJjZUdyb3VwPy5zcGxpdE5vdEJsYW5rKCIsIik/LnRvSGFzaFNldCgpPy5sZXQgewogICAgICAgICAgICAgICAgICAgIGl0LnJlbW92ZShvbGRHcm91cCkKICAgICAgICAgICAgICAgICAgICBpZiAoIW5ld0dyb3VwLmlzTnVsbE9yRW1wdHkoKSkKICAgICAgICAgICAgICAgICAgICAgICAgaXQuYWRkKG5ld0dyb3VwKQogICAgICAgICAgICAgICAgICAgIHNvdXJjZS5ib29rU291cmNlR3JvdXAgPSBUZXh0VXRpbHMuam9pbigiLCIsIGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLmJvb2tTb3VyY2VEYW8udXBkYXRlKCpzb3VyY2VzLnRvVHlwZWRBcnJheSgpKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGVsR3JvdXAoZ3JvdXA6IFN0cmluZykgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgICAgIHZhbCBzb3VyY2VzID0gYXBwRGIuYm9va1NvdXJjZURhby5nZXRCeUdyb3VwKGdyb3VwKQogICAgICAgICAgICAgICAgc291cmNlcy5mb3JFYWNoIHsgc291cmNlIC0+CiAgICAgICAgICAgICAgICAgICAgc291cmNlLnJlbW92ZUdyb3VwKGdyb3VwKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYXBwRGIuYm9va1NvdXJjZURhby51cGRhdGUoKnNvdXJjZXMudG9UeXBlZEFycmF5KCkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.ui.book.source.manage
+
+import android.app.Application
+import android.text.TextUtils
+import io.legado.app.R
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BookSource
+import io.legado.app.data.entities.BookSourcePart
+import io.legado.app.data.entities.toBookSource
+import io.legado.app.help.source.SourceHelp
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.GSON
+import io.legado.app.utils.cnCompare
+import io.legado.app.utils.normalizeFileName
+import io.legado.app.utils.outputStream
+import io.legado.app.utils.splitNotBlank
+import io.legado.app.utils.stackTraceStr
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.writeToOutputStream
+import splitties.init.appCtx
+import java.io.File
+import java.util.Date
+import java.util.Locale
+
+/**
+ * 书源管理数据修改
+ * 修改数据要copy,直接修改会导致界面不刷新
+ */
+class BookSourceViewModel(application: Application) : BaseViewModel(application) {
+
+    fun topSource(vararg sources: BookSourcePart) {
+        execute {
+            sources.sortBy { it.customOrder }
+            val minOrder = appDb.bookSourceDao.minOrder - 1
+            val array = sources.mapIndexed { index, it ->
+                it.copy(customOrder = minOrder - index)
+            }
+            appDb.bookSourceDao.upOrder(array)
+        }
+    }
+
+    fun bottomSource(vararg sources: BookSourcePart) {
+        execute {
+            sources.sortBy { it.customOrder }
+            val maxOrder = appDb.bookSourceDao.maxOrder + 1
+            val array = sources.mapIndexed { index, it ->
+                it.copy(customOrder = maxOrder + index)
+            }
+            appDb.bookSourceDao.upOrder(array)
+        }
+    }
+
+    fun del(sources: List<BookSourcePart>) {
+        execute {
+            SourceHelp.deleteBookSourceParts(sources)
+        }
+    }
+
+    fun update(vararg bookSource: BookSource) {
+        execute { appDb.bookSourceDao.update(*bookSource) }
+    }
+
+    fun upOrder(items: List<BookSourcePart>) {
+        if (items.isEmpty()) return
+        execute {
+            appDb.bookSourceDao.upOrder(items)
+        }
+    }
+
+    fun enable(enable: Boolean, items: List<BookSourcePart>) {
+        execute {
+            appDb.bookSourceDao.enable(enable, items)
+        }
+    }
+
+    fun enableSelection(sources: List<BookSourcePart>) {
+        execute {
+            appDb.bookSourceDao.enable(true, sources)
+        }
+    }
+
+    fun disableSelection(sources: List<BookSourcePart>) {
+        execute {
+            appDb.bookSourceDao.enable(false, sources)
+        }
+    }
+
+    fun enableExplore(enable: Boolean, items: List<BookSourcePart>) {
+        execute {
+            appDb.bookSourceDao.enableExplore(enable, items)
+        }
+    }
+
+    fun enableSelectExplore(sources: List<BookSourcePart>) {
+        execute {
+            appDb.bookSourceDao.enableExplore(true, sources)
+        }
+    }
+
+    fun disableSelectExplore(sources: List<BookSourcePart>) {
+        execute {
+            appDb.bookSourceDao.enableExplore(false, sources)
+        }
+    }
+
+    fun selectionAddToGroups(sources: List<BookSourcePart>, groups: String) {
+        execute {
+            val array = sources.map {
+                it.copy().apply {
+                    addGroup(groups)
+                }
+            }
+            appDb.bookSourceDao.upGroup(array)
+        }
+    }
+
+    fun selectionRemoveFromGroups(sources: List<BookSourcePart>, groups: String) {
+        execute {
+            val array = sources.map {
+                it.copy().apply {
+                    removeGroup(groups)
+                }
+            }
+            appDb.bookSourceDao.upGroup(array)
+        }
+    }
+
+    private fun saveToFile(sources: List<BookSource>, name: String, success: (file: File, name: String) -> Unit) {
+        execute {
+            val path = "${context.filesDir}/shareBookSource.json"
+            FileUtils.delete(path)
+            val file = FileUtils.createFileWithReplace(path)
+            file.outputStream().buffered().use {
+                GSON.writeToOutputStream(it, sources)
+            }
+            file
+        }.onSuccess {
+            success.invoke(it, name)
+        }.onError {
+            context.toastOnUi(it.stackTraceStr)
+        }
+    }
+
+    fun saveToFile(
+        selection: List<BookSourcePart>,
+        totalCount: Int,
+        searchKey: String?,
+        sortAscending: Boolean,
+        sort: BookSourceSort,
+        success: (file: File, name: String) -> Unit
+    ) {
+        execute {
+            val selectionSize = selection.size
+            val selectedRate = if (totalCount > 0) {
+                selectionSize.toFloat() / totalCount.toFloat()
+            } else {
+                0f
+            }
+            val sources = if (selectedRate == 1f) {
+                getBookSources(searchKey, sortAscending, sort)
+            } else if (selectedRate < 0.3) {
+                selection.toBookSource()
+            } else {
+                val keys = selection.map { it.bookSourceUrl }.toHashSet()
+                val bookSources = getBookSources(searchKey, sortAscending, sort)
+                bookSources.filter {
+                    keys.contains(it.bookSourceUrl)
+                }
+            }
+            val name = if (selectionSize == 1) {
+                "bookSource_${selection.first().bookSourceName.normalizeFileName()}.json"
+            } else {
+                val timestamp = java.text.SimpleDateFormat("yyyyMMddHHmm", Locale.getDefault()).format(Date())
+                "bookSource_$timestamp.json"
+            }
+            saveToFile(sources, name, success)
+        }
+    }
+
+    private fun getBookSources(
+        searchKey: String?,
+        sortAscending: Boolean,
+        sort: BookSourceSort
+    ): List<BookSource> {
+        return when {
+            searchKey.isNullOrEmpty() -> {
+                appDb.bookSourceDao.all
+            }
+
+            searchKey == appCtx.getString(R.string.enabled) -> {
+                appDb.bookSourceDao.allEnabled
+            }
+
+            searchKey == appCtx.getString(R.string.disabled) -> {
+                appDb.bookSourceDao.allDisabled
+            }
+
+            searchKey == appCtx.getString(R.string.need_login) -> {
+                appDb.bookSourceDao.allLogin
+            }
+
+            searchKey == appCtx.getString(R.string.no_group) -> {
+                appDb.bookSourceDao.allNoGroup
+            }
+
+            searchKey == appCtx.getString(R.string.enabled_explore) -> {
+                appDb.bookSourceDao.allEnabledExplore
+            }
+
+            searchKey == appCtx.getString(R.string.disabled_explore) -> {
+                appDb.bookSourceDao.allDisabledExplore
+            }
+
+            searchKey.startsWith("group:") -> {
+                val key = searchKey.substringAfter("group:")
+                appDb.bookSourceDao.groupSearch(key)
+            }
+
+            else -> {
+                appDb.bookSourceDao.search(searchKey)
+            }
+        }.let { data ->
+            if (sortAscending) when (sort) {
+                BookSourceSort.Weight -> data.sortedBy { it.weight }
+                BookSourceSort.Name -> data.sortedWith { o1, o2 ->
+                    o1.bookSourceName.cnCompare(o2.bookSourceName)
+                }
+
+                BookSourceSort.Url -> data.sortedBy { it.bookSourceUrl }
+                BookSourceSort.Update -> data.sortedByDescending { it.lastUpdateTime }
+                BookSourceSort.Respond -> data.sortedBy { it.respondTime }
+                BookSourceSort.Enable -> data.sortedWith { o1, o2 ->
+                    var sortNum = -o1.enabled.compareTo(o2.enabled)
+                    if (sortNum == 0) {
+                        sortNum = o1.bookSourceName.cnCompare(o2.bookSourceName)
+                    }
+                    sortNum
+                }
+
+                else -> data
+            }
+            else when (sort) {
+                BookSourceSort.Weight -> data.sortedByDescending { it.weight }
+                BookSourceSort.Name -> data.sortedWith { o1, o2 ->
+                    o2.bookSourceName.cnCompare(o1.bookSourceName)
+                }
+
+                BookSourceSort.Url -> data.sortedByDescending { it.bookSourceUrl }
+                BookSourceSort.Update -> data.sortedBy { it.lastUpdateTime }
+                BookSourceSort.Respond -> data.sortedByDescending { it.respondTime }
+                BookSourceSort.Enable -> data.sortedWith { o1, o2 ->
+                    var sortNum = o1.enabled.compareTo(o2.enabled)
+                    if (sortNum == 0) {
+                        sortNum = o1.bookSourceName.cnCompare(o2.bookSourceName)
+                    }
+                    sortNum
+                }
+
+                else -> data.reversed()
+            }
+        }
+    }
+
+    fun addGroup(group: String) {
+        execute {
+            val sources = appDb.bookSourceDao.noGroup
+            sources.forEach { source ->
+                source.bookSourceGroup = group
+            }
+            appDb.bookSourceDao.update(*sources.toTypedArray())
+        }
+    }
+
+    fun upGroup(oldGroup: String, newGroup: String?) {
+        execute {
+            val sources = appDb.bookSourceDao.getByGroup(oldGroup)
+            sources.forEach { source ->
+                source.bookSourceGroup?.splitNotBlank(",")?.toHashSet()?.let {
+                    it.remove(oldGroup)
+                    if (!newGroup.isNullOrEmpty())
+                        it.add(newGroup)
+                    source.bookSourceGroup = TextUtils.join(",", it)
+                }
+            }
+            appDb.bookSourceDao.update(*sources.toTypedArray())
+        }
+    }
+
+    fun delGroup(group: String) {
+        execute {
+            execute {
+                val sources = appDb.bookSourceDao.getByGroup(group)
+                sources.forEach { source ->
+                    source.removeGroup(group)
+                }
+                appDb.bookSourceDao.update(*sources.toTypedArray())
+            }
+        }
+    }
+
+}

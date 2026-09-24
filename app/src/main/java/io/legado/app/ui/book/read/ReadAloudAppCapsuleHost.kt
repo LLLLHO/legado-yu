@@ -1,1 +1,43 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuRXZlbnRCdXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucG9zdEV2ZW50CgovKioKICogQnJpZGdlcyBhIHN5c3RlbSBmbG9hdGluZy13aW5kb3cgY2xpY2sgdG8gdGhlIHNpbmdsZVRhc2sgcmVhZGVyIGFjdGl2aXR5LgogKiBUaGUgdmlzdWFsIGZsb2F0aW5nIHdpbmRvdyBpdHNlbGYgaXMgb3duZWQgYnkgQmFzZVJlYWRBbG91ZFNlcnZpY2UuCiAqLwpvYmplY3QgUmVhZEFsb3VkQXBwQ2Fwc3VsZUhvc3QgewoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBQZW5kaW5nUGFuZWxPcGVuUmVxdWVzdCgKICAgICAgICB2YWwgYm9va1VybDogU3RyaW5nLAogICAgICAgIHZhbCByZXF1ZXN0ZWRBdDogTG9uZwogICAgKQoKICAgIHByaXZhdGUgdmFyIHBlbmRpbmdQYW5lbE9wZW5SZXF1ZXN0OiBQZW5kaW5nUGFuZWxPcGVuUmVxdWVzdD8gPSBudWxsCiAgICBwcml2YXRlIHZhciByZWFkQm9va1BhbmVsVmlzaWJsZSA9IGZhbHNlCgogICAgZnVuIHVwZGF0ZVJlYWRCb29rUGFuZWxBY3RpdmUoYWN0aXZlOiBCb29sZWFuKSB7CiAgICAgICAgcmVhZEJvb2tQYW5lbFZpc2libGUgPSBhY3RpdmUKICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuUkVBRF9BTE9VRF9QQU5FTF9BQ1RJVkUsIGFjdGl2ZSkKICAgIH0KCiAgICBmdW4gaXNSZWFkQm9va1BhbmVsVmlzaWJsZSgpOiBCb29sZWFuID0gcmVhZEJvb2tQYW5lbFZpc2libGUKCiAgICBmdW4gcmVxdWVzdFJlYWRBbG91ZFBhbmVsT3Blbihib29rVXJsOiBTdHJpbmcpIHsKICAgICAgICBpZiAoYm9va1VybC5pc0JsYW5rKCkpIHJldHVybgogICAgICAgIHBlbmRpbmdQYW5lbE9wZW5SZXF1ZXN0ID0gUGVuZGluZ1BhbmVsT3BlblJlcXVlc3QoCiAgICAgICAgICAgIGJvb2tVcmwgPSBib29rVXJsLAogICAgICAgICAgICByZXF1ZXN0ZWRBdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgKQogICAgfQoKICAgIGZ1biBjb25zdW1lUmVhZEFsb3VkUGFuZWxPcGVuKGJvb2tVcmw6IFN0cmluZz8pOiBCb29sZWFuIHsKICAgICAgICB2YWwgcmVxdWVzdCA9IHBlbmRpbmdQYW5lbE9wZW5SZXF1ZXN0ID86IHJldHVybiBmYWxzZQogICAgICAgIHBlbmRpbmdQYW5lbE9wZW5SZXF1ZXN0ID0gbnVsbAogICAgICAgIGlmIChib29rVXJsLmlzTnVsbE9yQmxhbmsoKSB8fCByZXF1ZXN0LmJvb2tVcmwgIT0gYm9va1VybCkgcmV0dXJuIGZhbHNlCiAgICAgICAgcmV0dXJuIFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpIC0gcmVxdWVzdC5yZXF1ZXN0ZWRBdCA8PSBSRVFVRVNUX1RJTUVPVVRfTUlMTElTCiAgICB9CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgUkVRVUVTVF9USU1FT1VUX01JTExJUyA9IDMwXzAwMEwKfQo=
+package io.legado.app.ui.book.read
+
+import io.legado.app.constant.EventBus
+import io.legado.app.utils.postEvent
+
+/**
+ * Bridges a system floating-window click to the singleTask reader activity.
+ * The visual floating window itself is owned by BaseReadAloudService.
+ */
+object ReadAloudAppCapsuleHost {
+
+    private data class PendingPanelOpenRequest(
+        val bookUrl: String,
+        val requestedAt: Long
+    )
+
+    private var pendingPanelOpenRequest: PendingPanelOpenRequest? = null
+    private var readBookPanelVisible = false
+
+    fun updateReadBookPanelActive(active: Boolean) {
+        readBookPanelVisible = active
+        postEvent(EventBus.READ_ALOUD_PANEL_ACTIVE, active)
+    }
+
+    fun isReadBookPanelVisible(): Boolean = readBookPanelVisible
+
+    fun requestReadAloudPanelOpen(bookUrl: String) {
+        if (bookUrl.isBlank()) return
+        pendingPanelOpenRequest = PendingPanelOpenRequest(
+            bookUrl = bookUrl,
+            requestedAt = System.currentTimeMillis()
+        )
+    }
+
+    fun consumeReadAloudPanelOpen(bookUrl: String?): Boolean {
+        val request = pendingPanelOpenRequest ?: return false
+        pendingPanelOpenRequest = null
+        if (bookUrl.isNullOrBlank() || request.bookUrl != bookUrl) return false
+        return System.currentTimeMillis() - request.requestedAt <= REQUEST_TIMEOUT_MILLIS
+    }
+
+    private const val REQUEST_TIMEOUT_MILLIS = 30_000L
+}

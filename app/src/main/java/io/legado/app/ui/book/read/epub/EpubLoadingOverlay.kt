@@ -1,1 +1,191 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LnJlcy5SZXNvdXJjZXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNhbnZhcwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5MaW5lYXJHcmFkaWVudAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYWludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QaWN0dXJlCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJhZGlhbEdyYWRpZW50CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3RGCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlNoYWRlcgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5UeXBlZmFjZQppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC50ZXh0LkxheW91dAppbXBvcnQgYW5kcm9pZC50ZXh0LlN0YXRpY0xheW91dAppbXBvcnQgYW5kcm9pZC50ZXh0LlRleHRQYWludAppbXBvcnQgYW5kcm9pZC50ZXh0LlRleHRVdGlscwppbXBvcnQgYW5kcm9pZHguY29yZS5ncmFwaGljcy5Db2xvclV0aWxzCmltcG9ydCBhbmRyb2lkeC5jb3JlLmdyYXBoaWNzLkluc2V0cwppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkVwdWJMb2FkaW5nVGVtcGxhdGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuU3ZnVXRpbHMKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKLyoqIE9uZSBjYWNoZWQgbmF0aXZlIGNvbXBvc2l0aW9uLCBzaGFyZWQgYnkgdGhlIHdpbmRvdyBvdmVybGF5IGFuZCB0ZW1wbGF0ZSBwcmV2aWV3cy4gKi8KaW50ZXJuYWwgY2xhc3MgRXB1YkxvYWRpbmdPdmVybGF5KHByaXZhdGUgdmFsIHJlc291cmNlczogUmVzb3VyY2VzKSB7CiAgICBwcml2YXRlIHZhbCBwYWludCA9IFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykKICAgIHByaXZhdGUgdmFyIGNhY2hlZDogRnJhbWU/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgYXJ0S2V5OiBQYWlyPEVwdWJMb2FkaW5nVGVtcGxhdGUuU2NlbmUsIEVwdWJMb2FkaW5nVGVtcGxhdGUuUGFsZXR0ZT4/ID0gbnVsbAogICAgcHJpdmF0ZSB2YXIgYXJ0d29yazogUGljdHVyZT8gPSBudWxsCiAgICBwcml2YXRlIHZhciBsZWdhY3lBcnR3b3JrOiBCaXRtYXA/ID0gbnVsbAoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBLZXkoCiAgICAgICAgdmFsIHdpZHRoOiBJbnQsIHZhbCBoZWlnaHQ6IEludCwgdmFsIGRlbnNpdHk6IEZsb2F0LCB2YWwgc2NhbGVkRGVuc2l0eTogRmxvYXQsCiAgICAgICAgdmFsIHRlbXBsYXRlOiBFcHViTG9hZGluZ1RlbXBsYXRlLCB2YWwgbmlnaHQ6IEJvb2xlYW4sIHZhbCBib29rOiBTdHJpbmcsIHZhbCBtZXNzYWdlOiBTdHJpbmcsCiAgICAgICAgdmFsIGZhaWxlZDogQm9vbGVhbiwgdmFsIGluc2V0czogSW5zZXRzLCB2YWwgaGludDogU3RyaW5nCiAgICApCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgUGxhY2VkVGV4dCh2YWwgbGF5b3V0OiBTdGF0aWNMYXlvdXQsIHZhbCB4OiBGbG9hdCwgdmFsIHk6IEZsb2F0KQogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIEZyYW1lKAogICAgICAgIHZhbCBrZXk6IEtleSwgdmFsIHBhbGV0dGU6IEVwdWJMb2FkaW5nVGVtcGxhdGUuUGFsZXR0ZSwKICAgICAgICB2YWwgYmFja2dyb3VuZDogTGluZWFyR3JhZGllbnQsIHZhbCBnbG93OiBSYWRpYWxHcmFkaWVudCwKICAgICAgICB2YWwgb3JpZ2luWDogRmxvYXQsIHZhbCBvcmlnaW5ZOiBGbG9hdCwgdmFsIHNjYWxlOiBGbG9hdCwKICAgICAgICB2YWwgYXJ0Qm91bmRzOiBSZWN0RiwgdmFsIHJ1bGVCb3VuZHM6IFJlY3RGLCB2YWwgdGV4dDogTGlzdDxQbGFjZWRUZXh0PgogICAgKQoKICAgIGZ1biBkcmF3KAogICAgICAgIGNhbnZhczogQ2FudmFzLCB3aWR0aDogSW50LCBoZWlnaHQ6IEludCwgdGVtcGxhdGU6IEVwdWJMb2FkaW5nVGVtcGxhdGUsCiAgICAgICAgYm9va05hbWU6IFN0cmluZywgbWVzc2FnZTogU3RyaW5nLCBmYWlsZWQ6IEJvb2xlYW4sIG5pZ2h0OiBCb29sZWFuLAogICAgICAgIGluc2V0czogSW5zZXRzID0gSW5zZXRzLk5PTkUsIG1lbnVIaW50OiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBkZW5zaXR5OiBGbG9hdCA9IHJlc291cmNlcy5kaXNwbGF5TWV0cmljcy5kZW5zaXR5LAogICAgICAgIHNjYWxlZERlbnNpdHk6IEZsb2F0ID0gcmVzb3VyY2VzLmRpc3BsYXlNZXRyaWNzLnNjYWxlZERlbnNpdHkKICAgICkgewogICAgICAgIGlmICh3aWR0aCA8PSAwIHx8IGhlaWdodCA8PSAwKSByZXR1cm4KICAgICAgICB2YWwga2V5ID0gS2V5KHdpZHRoLCBoZWlnaHQsIGRlbnNpdHksIHNjYWxlZERlbnNpdHksIHRlbXBsYXRlLCBuaWdodCwgYm9va05hbWUudGFrZSgyNDApLAogICAgICAgICAgICBtZXNzYWdlLnRha2UoMTYwMCksIGZhaWxlZCwgaW5zZXRzLAogICAgICAgICAgICBtZW51SGludCA/OiByZXNvdXJjZXMuZ2V0U3RyaW5nKGlmIChmYWlsZWQpIFIuc3RyaW5nLnJlYWRlcl90ZW1wbGF0ZV9lcnJvcl9tZW51X2hpbnQgZWxzZSBSLnN0cmluZy5lcHViX2xvYWRpbmdfbWVudV9oaW50KSkKICAgICAgICB2YWwgZnJhbWUgPSBjYWNoZWQ/LnRha2VJZiB7IGl0LmtleSA9PSBrZXkgfSA/OiBidWlsZEZyYW1lKGtleSkuYWxzbyB7IGNhY2hlZCA9IGl0IH0KICAgICAgICBwYWludC5zdHlsZSA9IFBhaW50LlN0eWxlLkZJTEwKICAgICAgICBwYWludC5zaGFkZXIgPSBmcmFtZS5iYWNrZ3JvdW5kCiAgICAgICAgY2FudmFzLmRyYXdSZWN0KDBmLCAwZiwgd2lkdGgudG9GbG9hdCgpLCBoZWlnaHQudG9GbG9hdCgpLCBwYWludCkKICAgICAgICBwYWludC5zaGFkZXIgPSBmcmFtZS5nbG93CiAgICAgICAgY2FudmFzLmRyYXdSZWN0KDBmLCAwZiwgd2lkdGgudG9GbG9hdCgpLCBoZWlnaHQudG9GbG9hdCgpLCBwYWludCkKICAgICAgICBwYWludC5zaGFkZXIgPSBudWxsCiAgICAgICAgLy8gU3BhcnNlLCBkZXRlcm1pbmlzdGljIGRldGFpbHMgY29udGludWUgYmVoaW5kIHRoZSBzdGF0dXMgYmFyOyBubyB0aW1lZCByZWRyYXdzLgogICAgICAgIGZvciAoaSBpbiAwIHVudGlsIDI1KSB7CiAgICAgICAgICAgIHZhbCB4ID0gKChpICogMTM3ICsgMjMpICUgMzU5KSAvIDM1OWYgKiB3aWR0aAogICAgICAgICAgICB2YWwgeSA9ICgoaSAqIDczICsgMTcpICUgMjcxKSAvIDI3MWYgKiBoZWlnaHQKICAgICAgICAgICAgZmlsbChhbHBoYShmcmFtZS5wYWxldHRlLmFjY2VudCwgaWYgKGkgJSAzID09IDApIDU1IGVsc2UgMjQpKQogICAgICAgICAgICBjYW52YXMuZHJhd0NpcmNsZSh4LCB5LCBkZW5zaXR5ICogaWYgKGkgJSAzID09IDApIC45ZiBlbHNlIC41NWYsIHBhaW50KQogICAgICAgIH0KCiAgICAgICAgdmFsIHNhdmUgPSBjYW52YXMuc2F2ZSgpCiAgICAgICAgY2FudmFzLnRyYW5zbGF0ZShmcmFtZS5vcmlnaW5YLCBmcmFtZS5vcmlnaW5ZKQogICAgICAgIGNhbnZhcy5zY2FsZShmcmFtZS5zY2FsZSwgZnJhbWUuc2NhbGUpCiAgICAgICAgbG9hZEFydHdvcmsodGVtcGxhdGUuc2NlbmUsIGZyYW1lLnBhbGV0dGUpPy5sZXQgeyBwaWN0dXJlIC0+CiAgICAgICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPCAyMyAmJiBjYW52YXMuaXNIYXJkd2FyZUFjY2VsZXJhdGVkKSB7CiAgICAgICAgICAgICAgICB2YWwgYml0bWFwID0gbGVnYWN5QXJ0d29yayA/OiBCaXRtYXAuY3JlYXRlQml0bWFwKDM2MCwgMzM2LCBCaXRtYXAuQ29uZmlnLkFSR0JfODg4OCkuYWxzbyB7CiAgICAgICAgICAgICAgICAgICAgQ2FudmFzKGl0KS5kcmF3UGljdHVyZShwaWN0dXJlKQogICAgICAgICAgICAgICAgICAgIGxlZ2FjeUFydHdvcmsgPSBpdAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgY2FudmFzLmRyYXdCaXRtYXAoYml0bWFwLCBudWxsLCBmcmFtZS5hcnRCb3VuZHMsIHBhaW50KQogICAgICAgICAgICB9IGVsc2UgY2FudmFzLmRyYXdQaWN0dXJlKHBpY3R1cmUsIGZyYW1lLmFydEJvdW5kcykKICAgICAgICB9CiAgICAgICAgdmFsIHJ1bGUgPSBmcmFtZS5ydWxlQm91bmRzCiAgICAgICAgcGFpbnQuc3Ryb2tlV2lkdGggPSBkZW5zaXR5ICogLjdmCiAgICAgICAgZmlsbChhbHBoYShmcmFtZS5wYWxldHRlLmFjY2VudCwgNjUpKQogICAgICAgIGNhbnZhcy5kcmF3TGluZShydWxlLmxlZnQsIHJ1bGUudG9wLCBydWxlLnJpZ2h0LCBydWxlLnRvcCwgcGFpbnQpCiAgICAgICAgZmlsbChmcmFtZS5wYWxldHRlLmFjY2VudCkKICAgICAgICB2YWwgY2VudGVyID0gcnVsZS5jZW50ZXJYKCkKICAgICAgICBpZiAoZmFpbGVkKSB7CiAgICAgICAgICAgIGNhbnZhcy5kcmF3Q2lyY2xlKGNlbnRlciwgcnVsZS50b3AsIDIuMmYgKiBkZW5zaXR5LCBwYWludCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBmb3IgKGkgaW4gLTEuLjEpIGNhbnZhcy5kcmF3Q2lyY2xlKGNlbnRlciArIGkgKiA3ICogZGVuc2l0eSwgcnVsZS50b3AsIDEuNGYgKiBkZW5zaXR5LCBwYWludCkKICAgICAgICB9CiAgICAgICAgZm9yIChwbGFjZWQgaW4gZnJhbWUudGV4dCkgewogICAgICAgICAgICB2YWwgdGV4dFNhdmUgPSBjYW52YXMuc2F2ZSgpCiAgICAgICAgICAgIGNhbnZhcy50cmFuc2xhdGUocGxhY2VkLngsIHBsYWNlZC55KQogICAgICAgICAgICBwbGFjZWQubGF5b3V0LmRyYXcoY2FudmFzKQogICAgICAgICAgICBjYW52YXMucmVzdG9yZVRvQ291bnQodGV4dFNhdmUpCiAgICAgICAgfQogICAgICAgIGNhbnZhcy5yZXN0b3JlVG9Db3VudChzYXZlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGJ1aWxkRnJhbWUoazogS2V5KTogRnJhbWUgewogICAgICAgIHZhbCBkID0gay5kZW5zaXR5CiAgICAgICAgdmFsIHAgPSBrLnRlbXBsYXRlLnBhbGV0dGUoay5uaWdodCkKICAgICAgICB2YWwgbGVmdCA9IChrLmluc2V0cy5sZWZ0LmNvZXJjZUF0TGVhc3QoMCkgKyAzMCAqIGQpLmNvZXJjZUF0TW9zdChrLndpZHRoICogLjRmKQogICAgICAgIHZhbCByaWdodCA9IChrLmluc2V0cy5yaWdodC5jb2VyY2VBdExlYXN0KDApICsgMzAgKiBkKS5jb2VyY2VBdE1vc3Qoay53aWR0aCAqIC40ZikKICAgICAgICB2YWwgdG9wID0gKGsuaW5zZXRzLnRvcC5jb2VyY2VBdExlYXN0KDApICsgMTggKiBkKS5jb2VyY2VBdE1vc3Qoay5oZWlnaHQgKiAuMzVmKQogICAgICAgIHZhbCBib3R0b20gPSAoay5pbnNldHMuYm90dG9tLmNvZXJjZUF0TGVhc3QoMCkgKyAyNCAqIGQpLmNvZXJjZUF0TW9zdChrLmhlaWdodCAqIC4zNWYpCiAgICAgICAgdmFsIHdpZHRoID0gKGsud2lkdGggLSBsZWZ0IC0gcmlnaHQpLmNvZXJjZUF0TGVhc3QoMWYpCiAgICAgICAgdmFsIGhlaWdodCA9IChrLmhlaWdodCAtIHRvcCAtIGJvdHRvbSkuY29lcmNlQXRMZWFzdCgxZikKICAgICAgICB2YWwgd2lkZSA9IHdpZHRoID49IDQyMCAqIGQgJiYgd2lkdGggPiBoZWlnaHQgKiAxLjI1ZgogICAgICAgIHZhbCBhcnRXaWR0aCA9IG1pbihpZiAod2lkZSkgMjkwICogZCBlbHNlIDM0MiAqIGQsIGlmICh3aWRlKSB3aWR0aCAqIC40M2YgZWxzZSB3aWR0aCkgKiBrLnRlbXBsYXRlLmFydFNjYWxlCiAgICAgICAgdmFsIGFydEhlaWdodCA9IGFydFdpZHRoICogMzM2ZiAvIDM2MGYKICAgICAgICB2YWwgdGV4dFggPSBpZiAod2lkZSkgYXJ0V2lkdGggKyAyOCAqIGQgZWxzZSAwZgogICAgICAgIHZhbCB0ZXh0V2lkdGggPSBtaW4oNDEwICogZCwgd2lkdGggLSB0ZXh0WCkuY29lcmNlQXRMZWFzdCgxZikKICAgICAgICB2YWwgY2VudGVyZWQgPSBrLnRlbXBsYXRlLnNjZW5lICE9IEVwdWJMb2FkaW5nVGVtcGxhdGUuU2NlbmUuQVVST1JBCiAgICAgICAgdmFsIHRleHQgPSBBcnJheUxpc3Q8UGxhY2VkVGV4dD4oNikKICAgICAgICB2YXIgeSA9IGlmICh3aWRlKSAwZiBlbHNlIGFydEhlaWdodCArIDE0ICogZAogICAgICAgIGZ1biBhZGQodmFsdWU6IFN0cmluZywgc2l6ZTogRmxvYXQsIGNvbG9yOiBJbnQsIGxpbmVzOiBJbnQsIGdhcDogRmxvYXQsCiAgICAgICAgICAgICAgICBmb250OiBTdHJpbmcgPSAic2Fucy1zZXJpZiIsIHRyYWNraW5nOiBGbG9hdCA9IDBmKSB7CiAgICAgICAgICAgIGlmICh2YWx1ZS5pc0JsYW5rKCkpIHJldHVybgogICAgICAgICAgICB2YWwgbGF5b3V0ID0gdGV4dExheW91dCh2YWx1ZSwgdGV4dFdpZHRoLCBzaXplICogay5zY2FsZWREZW5zaXR5LCBjb2xvciwgbGluZXMsIGZvbnQsIGNlbnRlcmVkLCB0cmFja2luZykKICAgICAgICAgICAgdGV4dCArPSBQbGFjZWRUZXh0KGxheW91dCwgdGV4dFgsIHkpCiAgICAgICAgICAgIHkgKz0gbGF5b3V0LmhlaWdodCArIGdhcCAqIGQKICAgICAgICB9CiAgICAgICAgYWRkKGlmIChrLmZhaWxlZCkgcmVzb3VyY2VzLmdldFN0cmluZyhSLnN0cmluZy5lcHViX2xvYWRpbmdfaW50ZXJydXB0ZWQpIGVsc2Ugay50ZW1wbGF0ZS5leWVicm93LAogICAgICAgICAgICAxMC41ZiwgcC5hY2NlbnQsIDIsIDEyZiwgInNhbnMtc2VyaWYtbWVkaXVtIiwgLjEzZikKICAgICAgICBhZGQoay5ib29rLmlmQmxhbmsgeyByZXNvdXJjZXMuZ2V0U3RyaW5nKFIuc3RyaW5nLmVwdWJfbG9hZGluZ190aXRsZSkgfSwKICAgICAgICAgICAgay50ZW1wbGF0ZS50aXRsZVNpemUsIHAuaW5rLCAyLCAxM2YsIGsudGVtcGxhdGUudGl0bGVGb250KQogICAgICAgIGlmICghay5mYWlsZWQpIGFkZChrLnRlbXBsYXRlLmNhcHRpb24sIDEyLjVmLCBwLm11dGVkLCAyLCAyNWYpCiAgICAgICAgZWxzZSB5ICs9IDEwICogZAogICAgICAgIHZhbCBydWxlID0gUmVjdEYodGV4dFgsIHksIHRleHRYICsgdGV4dFdpZHRoLCB5KQogICAgICAgIHkgKz0gMTcgKiBkCiAgICAgICAgdmFsIHN0YXR1cyA9IGsubWVzc2FnZS50YWtlVW5sZXNzIHsgIWsuZmFpbGVkICYmIGl0ID09IHJlc291cmNlcy5nZXRTdHJpbmcoUi5zdHJpbmcubG9hZGluZykgfQogICAgICAgICAgICA/OiByZXNvdXJjZXMuZ2V0U3RyaW5nKFIuc3RyaW5nLmVwdWJfbG9hZGluZ19jb250ZW50KQogICAgICAgIGFkZChzdGF0dXMsIDEzLjVmLCBwLmluaywgaWYgKGsuZmFpbGVkKSA1IGVsc2UgMiwgMjZmKQogICAgICAgIGFkZChrLmhpbnQsIDExZiwgcC5tdXRlZCwgMywgMGYpCiAgICAgICAgdmFsIGJvZHlXaWR0aCA9IHRleHRYICsgdGV4dFdpZHRoCiAgICAgICAgdmFsIGJvZHlIZWlnaHQgPSBtYXhPZih5LCBhcnRIZWlnaHQpCiAgICAgICAgdmFsIHNjYWxlID0gbWluKDFmLCBtaW4od2lkdGggLyBib2R5V2lkdGgsIGhlaWdodCAvIGJvZHlIZWlnaHQpKQogICAgICAgIHZhbCBhcnRMZWZ0ID0gaWYgKHdpZGUpIDBmIGVsc2UgKGJvZHlXaWR0aCAtIGFydFdpZHRoKSAvIDIKICAgICAgICB2YWwgYXJ0VG9wID0gaWYgKHdpZGUpIChib2R5SGVpZ2h0IC0gYXJ0SGVpZ2h0KSAvIDIgZWxzZSAwZgogICAgICAgIHJldHVybiBGcmFtZShrLCBwLAogICAgICAgICAgICBMaW5lYXJHcmFkaWVudCgwZiwgMGYsIGsud2lkdGggKiAuNGYsIGsuaGVpZ2h0LnRvRmxvYXQoKSwgcC5iYWNrZ3JvdW5kLCBwLmhvcml6b24sIFNoYWRlci5UaWxlTW9kZS5DTEFNUCksCiAgICAgICAgICAgIFJhZGlhbEdyYWRpZW50KGsud2lkdGggKiAuNTVmLCBrLmhlaWdodCAqIC4zMmYsIG1pbihrLndpZHRoLCBrLmhlaWdodCkgKiAuOGYsCiAgICAgICAgICAgICAgICBhbHBoYShwLmdsb3csIDI3KSwgYWxwaGEocC5nbG93LCAwKSwgU2hhZGVyLlRpbGVNb2RlLkNMQU1QKSwKICAgICAgICAgICAgbGVmdCArICh3aWR0aCAtIGJvZHlXaWR0aCAqIHNjYWxlKSAvIDIsIHRvcCArIChoZWlnaHQgLSBib2R5SGVpZ2h0ICogc2NhbGUpIC8gMiwgc2NhbGUsCiAgICAgICAgICAgIFJlY3RGKGFydExlZnQsIGFydFRvcCwgYXJ0TGVmdCArIGFydFdpZHRoLCBhcnRUb3AgKyBhcnRIZWlnaHQpLCBydWxlLCB0ZXh0KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxvYWRBcnR3b3JrKHNjZW5lOiBFcHViTG9hZGluZ1RlbXBsYXRlLlNjZW5lLCBwYWxldHRlOiBFcHViTG9hZGluZ1RlbXBsYXRlLlBhbGV0dGUpOiBQaWN0dXJlPyB7CiAgICAgICAgdmFsIGtleSA9IHNjZW5lIHRvIHBhbGV0dGUKICAgICAgICBpZiAoYXJ0S2V5ID09IGtleSkgcmV0dXJuIGFydHdvcmsKICAgICAgICBhcnRLZXkgPSBrZXkKICAgICAgICBsZWdhY3lBcnR3b3JrID0gbnVsbAogICAgICAgIGFydHdvcmsgPSBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhciBzdmcgPSByZXNvdXJjZXMub3BlblJhd1Jlc291cmNlKHNjZW5lLmFydHdvcmspLmJ1ZmZlcmVkUmVhZGVyKCkudXNlIHsgaXQucmVhZFRleHQoKSB9CiAgICAgICAgICAgIGxpc3RPZigiYmFja2dyb3VuZCIgdG8gcGFsZXR0ZS5iYWNrZ3JvdW5kLCAiaG9yaXpvbiIgdG8gcGFsZXR0ZS5ob3Jpem9uLCAiaW5rIiB0byBwYWxldHRlLmluaywKICAgICAgICAgICAgICAgICJhY2NlbnQiIHRvIHBhbGV0dGUuYWNjZW50LCAiZ2xvdyIgdG8gcGFsZXR0ZS5nbG93KS5mb3JFYWNoIHsgKG5hbWUsIGNvbG9yKSAtPgogICAgICAgICAgICAgICAgc3ZnID0gc3ZnLnJlcGxhY2UoInt7JG5hbWV9fSIsIFN0cmluZy5mb3JtYXQoTG9jYWxlLlJPT1QsICIjJTA2WCIsIGNvbG9yIGFuZCAweGZmZmZmZikpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgU3ZnVXRpbHMuY3JlYXRlRHJhd2FibGUoc3ZnLmJ5dGVJbnB1dFN0cmVhbSgpKT8uZmlyc3Q/LnBpY3R1cmUKICAgICAgICB9LmdldE9yTnVsbCgpCiAgICAgICAgcmV0dXJuIGFydHdvcmsKICAgIH0KCiAgICBwcml2YXRlIGZ1biB0ZXh0TGF5b3V0KHZhbHVlOiBTdHJpbmcsIHdpZHRoOiBGbG9hdCwgc2l6ZTogRmxvYXQsIGNvbG9yOiBJbnQsIGxpbmVzOiBJbnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgIGZvbnQ6IFN0cmluZywgY2VudGVyZWQ6IEJvb2xlYW4sIHRyYWNraW5nOiBGbG9hdCk6IFN0YXRpY0xheW91dCB7CiAgICAgICAgdmFsIHRleHRQYWludCA9IFRleHRQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpLmFwcGx5IHsKICAgICAgICAgICAgdGV4dFNpemUgPSBzaXplCiAgICAgICAgICAgIHRoaXMuY29sb3IgPSBjb2xvcgogICAgICAgICAgICB0eXBlZmFjZSA9IFR5cGVmYWNlLmNyZWF0ZShmb250LCBUeXBlZmFjZS5OT1JNQUwpCiAgICAgICAgICAgIGxldHRlclNwYWNpbmcgPSB0cmFja2luZwogICAgICAgIH0KICAgICAgICByZXR1cm4gU3RhdGljTGF5b3V0LkJ1aWxkZXIub2J0YWluKHZhbHVlLCAwLCB2YWx1ZS5sZW5ndGgsIHRleHRQYWludCwgd2lkdGgudG9JbnQoKS5jb2VyY2VBdExlYXN0KDEpKQogICAgICAgICAgICAuc2V0QWxpZ25tZW50KGlmIChjZW50ZXJlZCkgTGF5b3V0LkFsaWdubWVudC5BTElHTl9DRU5URVIgZWxzZSBMYXlvdXQuQWxpZ25tZW50LkFMSUdOX05PUk1BTCkKICAgICAgICAgICAgLnNldEluY2x1ZGVQYWQoZmFsc2UpLnNldExpbmVTcGFjaW5nKDBmLCAxLjI1Zikuc2V0TWF4TGluZXMobGluZXMpCiAgICAgICAgICAgIC5zZXRFbGxpcHNpemUoVGV4dFV0aWxzLlRydW5jYXRlQXQuRU5EKS5idWlsZCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmlsbChjb2xvcjogSW50KSB7CiAgICAgICAgcGFpbnQuc2hhZGVyID0gbnVsbAogICAgICAgIHBhaW50LnN0eWxlID0gUGFpbnQuU3R5bGUuRklMTAogICAgICAgIHBhaW50LmNvbG9yID0gY29sb3IKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhbHBoYShjb2xvcjogSW50LCBvcGFjaXR5OiBJbnQpOiBJbnQgPSBDb2xvclV0aWxzLnNldEFscGhhQ29tcG9uZW50KGNvbG9yLCBvcGFjaXR5KQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import android.content.res.Resources
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.graphics.LinearGradient
+import android.graphics.Paint
+import android.graphics.Picture
+import android.graphics.RadialGradient
+import android.graphics.RectF
+import android.graphics.Shader
+import android.graphics.Typeface
+import android.os.Build
+import android.text.Layout
+import android.text.StaticLayout
+import android.text.TextPaint
+import android.text.TextUtils
+import androidx.core.graphics.ColorUtils
+import androidx.core.graphics.Insets
+import io.legado.app.R
+import io.legado.app.help.config.EpubLoadingTemplate
+import io.legado.app.utils.SvgUtils
+import java.util.Locale
+import kotlin.math.min
+
+/** One cached native composition, shared by the window overlay and template previews. */
+internal class EpubLoadingOverlay(private val resources: Resources) {
+    private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+    private var cached: Frame? = null
+    private var artKey: Pair<EpubLoadingTemplate.Scene, EpubLoadingTemplate.Palette>? = null
+    private var artwork: Picture? = null
+    private var legacyArtwork: Bitmap? = null
+
+    private data class Key(
+        val width: Int, val height: Int, val density: Float, val scaledDensity: Float,
+        val template: EpubLoadingTemplate, val night: Boolean, val book: String, val message: String,
+        val failed: Boolean, val insets: Insets, val hint: String
+    )
+    private data class PlacedText(val layout: StaticLayout, val x: Float, val y: Float)
+    private data class Frame(
+        val key: Key, val palette: EpubLoadingTemplate.Palette,
+        val background: LinearGradient, val glow: RadialGradient,
+        val originX: Float, val originY: Float, val scale: Float,
+        val artBounds: RectF, val ruleBounds: RectF, val text: List<PlacedText>
+    )
+
+    fun draw(
+        canvas: Canvas, width: Int, height: Int, template: EpubLoadingTemplate,
+        bookName: String, message: String, failed: Boolean, night: Boolean,
+        insets: Insets = Insets.NONE, menuHint: String? = null,
+        density: Float = resources.displayMetrics.density,
+        scaledDensity: Float = resources.displayMetrics.scaledDensity
+    ) {
+        if (width <= 0 || height <= 0) return
+        val key = Key(width, height, density, scaledDensity, template, night, bookName.take(240),
+            message.take(1600), failed, insets,
+            menuHint ?: resources.getString(if (failed) R.string.reader_template_error_menu_hint else R.string.epub_loading_menu_hint))
+        val frame = cached?.takeIf { it.key == key } ?: buildFrame(key).also { cached = it }
+        paint.style = Paint.Style.FILL
+        paint.shader = frame.background
+        canvas.drawRect(0f, 0f, width.toFloat(), height.toFloat(), paint)
+        paint.shader = frame.glow
+        canvas.drawRect(0f, 0f, width.toFloat(), height.toFloat(), paint)
+        paint.shader = null
+        // Sparse, deterministic details continue behind the status bar; no timed redraws.
+        for (i in 0 until 25) {
+            val x = ((i * 137 + 23) % 359) / 359f * width
+            val y = ((i * 73 + 17) % 271) / 271f * height
+            fill(alpha(frame.palette.accent, if (i % 3 == 0) 55 else 24))
+            canvas.drawCircle(x, y, density * if (i % 3 == 0) .9f else .55f, paint)
+        }
+
+        val save = canvas.save()
+        canvas.translate(frame.originX, frame.originY)
+        canvas.scale(frame.scale, frame.scale)
+        loadArtwork(template.scene, frame.palette)?.let { picture ->
+            if (Build.VERSION.SDK_INT < 23 && canvas.isHardwareAccelerated) {
+                val bitmap = legacyArtwork ?: Bitmap.createBitmap(360, 336, Bitmap.Config.ARGB_8888).also {
+                    Canvas(it).drawPicture(picture)
+                    legacyArtwork = it
+                }
+                canvas.drawBitmap(bitmap, null, frame.artBounds, paint)
+            } else canvas.drawPicture(picture, frame.artBounds)
+        }
+        val rule = frame.ruleBounds
+        paint.strokeWidth = density * .7f
+        fill(alpha(frame.palette.accent, 65))
+        canvas.drawLine(rule.left, rule.top, rule.right, rule.top, paint)
+        fill(frame.palette.accent)
+        val center = rule.centerX()
+        if (failed) {
+            canvas.drawCircle(center, rule.top, 2.2f * density, paint)
+        } else {
+            for (i in -1..1) canvas.drawCircle(center + i * 7 * density, rule.top, 1.4f * density, paint)
+        }
+        for (placed in frame.text) {
+            val textSave = canvas.save()
+            canvas.translate(placed.x, placed.y)
+            placed.layout.draw(canvas)
+            canvas.restoreToCount(textSave)
+        }
+        canvas.restoreToCount(save)
+    }
+
+    private fun buildFrame(k: Key): Frame {
+        val d = k.density
+        val p = k.template.palette(k.night)
+        val left = (k.insets.left.coerceAtLeast(0) + 30 * d).coerceAtMost(k.width * .4f)
+        val right = (k.insets.right.coerceAtLeast(0) + 30 * d).coerceAtMost(k.width * .4f)
+        val top = (k.insets.top.coerceAtLeast(0) + 18 * d).coerceAtMost(k.height * .35f)
+        val bottom = (k.insets.bottom.coerceAtLeast(0) + 24 * d).coerceAtMost(k.height * .35f)
+        val width = (k.width - left - right).coerceAtLeast(1f)
+        val height = (k.height - top - bottom).coerceAtLeast(1f)
+        val wide = width >= 420 * d && width > height * 1.25f
+        val artWidth = min(if (wide) 290 * d else 342 * d, if (wide) width * .43f else width) * k.template.artScale
+        val artHeight = artWidth * 336f / 360f
+        val textX = if (wide) artWidth + 28 * d else 0f
+        val textWidth = min(410 * d, width - textX).coerceAtLeast(1f)
+        val centered = k.template.scene != EpubLoadingTemplate.Scene.AURORA
+        val text = ArrayList<PlacedText>(6)
+        var y = if (wide) 0f else artHeight + 14 * d
+        fun add(value: String, size: Float, color: Int, lines: Int, gap: Float,
+                font: String = "sans-serif", tracking: Float = 0f) {
+            if (value.isBlank()) return
+            val layout = textLayout(value, textWidth, size * k.scaledDensity, color, lines, font, centered, tracking)
+            text += PlacedText(layout, textX, y)
+            y += layout.height + gap * d
+        }
+        add(if (k.failed) resources.getString(R.string.epub_loading_interrupted) else k.template.eyebrow,
+            10.5f, p.accent, 2, 12f, "sans-serif-medium", .13f)
+        add(k.book.ifBlank { resources.getString(R.string.epub_loading_title) },
+            k.template.titleSize, p.ink, 2, 13f, k.template.titleFont)
+        if (!k.failed) add(k.template.caption, 12.5f, p.muted, 2, 25f)
+        else y += 10 * d
+        val rule = RectF(textX, y, textX + textWidth, y)
+        y += 17 * d
+        val status = k.message.takeUnless { !k.failed && it == resources.getString(R.string.loading) }
+            ?: resources.getString(R.string.epub_loading_content)
+        add(status, 13.5f, p.ink, if (k.failed) 5 else 2, 26f)
+        add(k.hint, 11f, p.muted, 3, 0f)
+        val bodyWidth = textX + textWidth
+        val bodyHeight = maxOf(y, artHeight)
+        val scale = min(1f, min(width / bodyWidth, height / bodyHeight))
+        val artLeft = if (wide) 0f else (bodyWidth - artWidth) / 2
+        val artTop = if (wide) (bodyHeight - artHeight) / 2 else 0f
+        return Frame(k, p,
+            LinearGradient(0f, 0f, k.width * .4f, k.height.toFloat(), p.background, p.horizon, Shader.TileMode.CLAMP),
+            RadialGradient(k.width * .55f, k.height * .32f, min(k.width, k.height) * .8f,
+                alpha(p.glow, 27), alpha(p.glow, 0), Shader.TileMode.CLAMP),
+            left + (width - bodyWidth * scale) / 2, top + (height - bodyHeight * scale) / 2, scale,
+            RectF(artLeft, artTop, artLeft + artWidth, artTop + artHeight), rule, text)
+    }
+
+    private fun loadArtwork(scene: EpubLoadingTemplate.Scene, palette: EpubLoadingTemplate.Palette): Picture? {
+        val key = scene to palette
+        if (artKey == key) return artwork
+        artKey = key
+        legacyArtwork = null
+        artwork = runCatching {
+            var svg = resources.openRawResource(scene.artwork).bufferedReader().use { it.readText() }
+            listOf("background" to palette.background, "horizon" to palette.horizon, "ink" to palette.ink,
+                "accent" to palette.accent, "glow" to palette.glow).forEach { (name, color) ->
+                svg = svg.replace("{{$name}}", String.format(Locale.ROOT, "#%06X", color and 0xffffff))
+            }
+            SvgUtils.createDrawable(svg.byteInputStream())?.first?.picture
+        }.getOrNull()
+        return artwork
+    }
+
+    private fun textLayout(value: String, width: Float, size: Float, color: Int, lines: Int,
+                           font: String, centered: Boolean, tracking: Float): StaticLayout {
+        val textPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            textSize = size
+            this.color = color
+            typeface = Typeface.create(font, Typeface.NORMAL)
+            letterSpacing = tracking
+        }
+        return StaticLayout.Builder.obtain(value, 0, value.length, textPaint, width.toInt().coerceAtLeast(1))
+            .setAlignment(if (centered) Layout.Alignment.ALIGN_CENTER else Layout.Alignment.ALIGN_NORMAL)
+            .setIncludePad(false).setLineSpacing(0f, 1.25f).setMaxLines(lines)
+            .setEllipsize(TextUtils.TruncateAt.END).build()
+    }
+
+    private fun fill(color: Int) {
+        paint.shader = null
+        paint.style = Paint.Style.FILL
+        paint.color = color
+    }
+
+    private fun alpha(color: Int, opacity: Int): Int = ColorUtils.setAlphaComponent(color, opacity)
+}

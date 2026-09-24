@@ -1,1 +1,86 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5jb25maWcKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5HcmFkaWVudERyYXdhYmxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hY2NlbnRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYm90dG9tQmFja2dyb3VuZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUucHJpbWFyeUNvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5wcmltYXJ5VGV4dENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5zZWNvbmRhcnlUZXh0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnRoZW1lQ2FyZENvbG9yT3JEZWZhdWx0CmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5VaUNvcm5lcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5Db2xvclV0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRwVG9QeAoKb2JqZWN0IFJlYWRlclNoZWV0U3R5bGUgewoKICAgIGRhdGEgY2xhc3MgUGFsZXR0ZSgKICAgICAgICB2YWwgc3VyZmFjZTogSW50LAogICAgICAgIHZhbCBwYW5lbDogSW50LAogICAgICAgIHZhbCBwYW5lbFN0cm9uZzogSW50LAogICAgICAgIHZhbCBzdHJva2U6IEludCwKICAgICAgICB2YWwgdGV4dENvbG9yOiBJbnQsCiAgICAgICAgdmFsIHNlY29uZGFyeVRleHRDb2xvcjogSW50LAogICAgICAgIHZhbCBwcmltYXJ5Q29sb3I6IEludCwKICAgICAgICB2YWwgYWNjZW50Q29sb3I6IEludAogICAgKQoKICAgIGZ1biByZXNvbHZlKGNvbnRleHQ6IENvbnRleHQsIGJhc2VDb2xvcjogSW50ID0gY29udGV4dC5ib3R0b21CYWNrZ3JvdW5kKTogUGFsZXR0ZSB7CiAgICAgICAgdmFsIGJhc2UgPSBiYXNlQ29sb3IKICAgICAgICB2YWwgaXNMaWdodCA9IENvbG9yVXRpbHMuaXNDb2xvckxpZ2h0KGJhc2UpCiAgICAgICAgdmFsIHRleHRDb2xvciA9IGNvbnRleHQucHJpbWFyeVRleHRDb2xvcgogICAgICAgIHZhbCBhY2NlbnRDb2xvciA9IGNvbnRleHQuYWNjZW50Q29sb3IKICAgICAgICB2YWwgcHJpbWFyeUNvbG9yID0gY29udGV4dC5wcmltYXJ5Q29sb3IKICAgICAgICB2YWwgY2FyZENvbG9yID0gY29udGV4dC50aGVtZUNhcmRDb2xvck9yRGVmYXVsdCgpCiAgICAgICAgdmFsIHN1cmZhY2VCYXNlID0gQ29sb3JVdGlscy5ibGVuZENvbG9ycyhiYXNlLCBjYXJkQ29sb3IsIGlmIChpc0xpZ2h0KSAwLjg2ZiBlbHNlIDAuNjRmKQogICAgICAgIHZhbCBzdXJmYWNlID0gQ29sb3JVdGlscy5ibGVuZENvbG9ycygKICAgICAgICAgICAgc3VyZmFjZUJhc2UsCiAgICAgICAgICAgIHByaW1hcnlDb2xvciwKICAgICAgICAgICAgaWYgKGlzTGlnaHQpIDAuMDhmIGVsc2UgMC4xNmYKICAgICAgICApCiAgICAgICAgdmFsIHBhbmVsID0gQ29sb3JVdGlscy5ibGVuZENvbG9ycygKICAgICAgICAgICAgc3VyZmFjZSwKICAgICAgICAgICAgYWNjZW50Q29sb3IsCiAgICAgICAgICAgIGlmIChpc0xpZ2h0KSAwLjA2ZiBlbHNlIDAuMTJmCiAgICAgICAgKQogICAgICAgIHZhbCBwYW5lbFN0cm9uZyA9IENvbG9yVXRpbHMuYmxlbmRDb2xvcnMoCiAgICAgICAgICAgIHN1cmZhY2UsCiAgICAgICAgICAgIHByaW1hcnlDb2xvciwKICAgICAgICAgICAgaWYgKGlzTGlnaHQpIDAuMTRmIGVsc2UgMC4yMmYKICAgICAgICApCiAgICAgICAgdmFsIHN0cm9rZUJhc2UgPSBDb2xvclV0aWxzLmJsZW5kQ29sb3JzKHByaW1hcnlDb2xvciwgdGV4dENvbG9yLCAwLjNmKQogICAgICAgIHZhbCBzdHJva2UgPSBDb2xvclV0aWxzLmFkanVzdEFscGhhKHN0cm9rZUJhc2UsIGlmIChpc0xpZ2h0KSAwLjJmIGVsc2UgMC4yOGYpCiAgICAgICAgcmV0dXJuIFBhbGV0dGUoCiAgICAgICAgICAgIHN1cmZhY2UgPSBzdXJmYWNlLAogICAgICAgICAgICBwYW5lbCA9IHBhbmVsLAogICAgICAgICAgICBwYW5lbFN0cm9uZyA9IHBhbmVsU3Ryb25nLAogICAgICAgICAgICBzdHJva2UgPSBzdHJva2UsCiAgICAgICAgICAgIHRleHRDb2xvciA9IHRleHRDb2xvciwKICAgICAgICAgICAgc2Vjb25kYXJ5VGV4dENvbG9yID0gY29udGV4dC5zZWNvbmRhcnlUZXh0Q29sb3IsCiAgICAgICAgICAgIHByaW1hcnlDb2xvciA9IHByaW1hcnlDb2xvciwKICAgICAgICAgICAgYWNjZW50Q29sb3IgPSBhY2NlbnRDb2xvcgogICAgICAgICkKICAgIH0KCiAgICBmdW4gdG9wU2hlZXREcmF3YWJsZShwYWxldHRlOiBQYWxldHRlLCByYWRpdXNEcDogRmxvYXQgPSAxMGYpOiBHcmFkaWVudERyYXdhYmxlIHsKICAgICAgICB2YWwgcmFkaXVzID0gVWlDb3JuZXIuc2NhbGVkRHAocmFkaXVzRHApCiAgICAgICAgcmV0dXJuIEdyYWRpZW50RHJhd2FibGUoKS5hcHBseSB7CiAgICAgICAgICAgIGNvcm5lclJhZGlpID0gZmxvYXRBcnJheU9mKAogICAgICAgICAgICAgICAgcmFkaXVzLCByYWRpdXMsCiAgICAgICAgICAgICAgICByYWRpdXMsIHJhZGl1cywKICAgICAgICAgICAgICAgIDBmLCAwZiwKICAgICAgICAgICAgICAgIDBmLCAwZgogICAgICAgICAgICApCiAgICAgICAgICAgIHNldENvbG9yKHBhbGV0dGUuc3VyZmFjZSkKICAgICAgICAgICAgc2V0U3Ryb2tlKDEuZHBUb1B4KCksIHBhbGV0dGUuc3Ryb2tlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYmxvY2tEcmF3YWJsZShmaWxsQ29sb3I6IEludCwgc3Ryb2tlQ29sb3I6IEludCwgcmFkaXVzRHA6IEZsb2F0ID0gMTBmKTogR3JhZGllbnREcmF3YWJsZSB7CiAgICAgICAgcmV0dXJuIEdyYWRpZW50RHJhd2FibGUoKS5hcHBseSB7CiAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IFVpQ29ybmVyLnNjYWxlZERwKHJhZGl1c0RwKQogICAgICAgICAgICBzZXRDb2xvcihmaWxsQ29sb3IpCiAgICAgICAgICAgIHNldFN0cm9rZSgxLmRwVG9QeCgpLCBzdHJva2VDb2xvcikKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.book.read.config
+
+import android.content.Context
+import android.graphics.drawable.GradientDrawable
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.bottomBackground
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.lib.theme.secondaryTextColor
+import io.legado.app.lib.theme.themeCardColorOrDefault
+import io.legado.app.lib.theme.UiCorner
+import io.legado.app.utils.ColorUtils
+import io.legado.app.utils.dpToPx
+
+object ReaderSheetStyle {
+
+    data class Palette(
+        val surface: Int,
+        val panel: Int,
+        val panelStrong: Int,
+        val stroke: Int,
+        val textColor: Int,
+        val secondaryTextColor: Int,
+        val primaryColor: Int,
+        val accentColor: Int
+    )
+
+    fun resolve(context: Context, baseColor: Int = context.bottomBackground): Palette {
+        val base = baseColor
+        val isLight = ColorUtils.isColorLight(base)
+        val textColor = context.primaryTextColor
+        val accentColor = context.accentColor
+        val primaryColor = context.primaryColor
+        val cardColor = context.themeCardColorOrDefault()
+        val surfaceBase = ColorUtils.blendColors(base, cardColor, if (isLight) 0.86f else 0.64f)
+        val surface = ColorUtils.blendColors(
+            surfaceBase,
+            primaryColor,
+            if (isLight) 0.08f else 0.16f
+        )
+        val panel = ColorUtils.blendColors(
+            surface,
+            accentColor,
+            if (isLight) 0.06f else 0.12f
+        )
+        val panelStrong = ColorUtils.blendColors(
+            surface,
+            primaryColor,
+            if (isLight) 0.14f else 0.22f
+        )
+        val strokeBase = ColorUtils.blendColors(primaryColor, textColor, 0.3f)
+        val stroke = ColorUtils.adjustAlpha(strokeBase, if (isLight) 0.2f else 0.28f)
+        return Palette(
+            surface = surface,
+            panel = panel,
+            panelStrong = panelStrong,
+            stroke = stroke,
+            textColor = textColor,
+            secondaryTextColor = context.secondaryTextColor,
+            primaryColor = primaryColor,
+            accentColor = accentColor
+        )
+    }
+
+    fun topSheetDrawable(palette: Palette, radiusDp: Float = 10f): GradientDrawable {
+        val radius = UiCorner.scaledDp(radiusDp)
+        return GradientDrawable().apply {
+            cornerRadii = floatArrayOf(
+                radius, radius,
+                radius, radius,
+                0f, 0f,
+                0f, 0f
+            )
+            setColor(palette.surface)
+            setStroke(1.dpToPx(), palette.stroke)
+        }
+    }
+
+    fun blockDrawable(fillColor: Int, strokeColor: Int, radiusDp: Float = 10f): GradientDrawable {
+        return GradientDrawable().apply {
+            cornerRadius = UiCorner.scaledDp(radiusDp)
+            setColor(fillColor)
+            setStroke(1.dpToPx(), strokeColor)
+        }
+    }
+}

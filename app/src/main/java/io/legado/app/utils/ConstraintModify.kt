@@ -1,1 +1,298 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5JZFJlcwppbXBvcnQgYW5kcm9pZHguY29uc3RyYWludGxheW91dC53aWRnZXQuQ29uc3RyYWludExheW91dAppbXBvcnQgYW5kcm9pZHguY29uc3RyYWludGxheW91dC53aWRnZXQuQ29uc3RyYWludFNldAppbXBvcnQgYW5kcm9pZHgudHJhbnNpdGlvbi5UcmFuc2l0aW9uTWFuYWdlcgoKQFN1cHByZXNzKCJ1bnVzZWQiKQpmdW4gQ29uc3RyYWludExheW91dC5tb2RpZnlCZWdpbih3aXRoQW5pbTogQm9vbGVhbiA9IGZhbHNlKTogQ29uc3RyYWludE1vZGlmeS5Db25zdHJhaW50QmVnaW4gewogICAgdmFsIGJlZ2luID0gQ29uc3RyYWludE1vZGlmeSh0aGlzKS5iZWdpbgogICAgaWYgKHdpdGhBbmltKSB7CiAgICAgICAgVHJhbnNpdGlvbk1hbmFnZXIuYmVnaW5EZWxheWVkVHJhbnNpdGlvbih0aGlzKQogICAgfQogICAgcmV0dXJuIGJlZ2luCn0KCkBTdXBwcmVzcygiTWVtYmVyVmlzaWJpbGl0eUNhbkJlUHJpdmF0ZSIsICJ1bnVzZWQiKQpjbGFzcyBDb25zdHJhaW50TW9kaWZ5KHByaXZhdGUgdmFsIGNvbnN0cmFpbnRMYXlvdXQ6IENvbnN0cmFpbnRMYXlvdXQpIHsKCiAgICB2YWwgYmVnaW46IENvbnN0cmFpbnRCZWdpbiBieSBsYXp5IHsKICAgICAgICBhcHBseUNvbnN0cmFpbnRTZXQuY2xvbmUoY29uc3RyYWludExheW91dCkKICAgICAgICBDb25zdHJhaW50QmVnaW4oY29uc3RyYWludExheW91dCwgYXBwbHlDb25zdHJhaW50U2V0KQogICAgfQogICAgcHJpdmF0ZSB2YWwgYXBwbHlDb25zdHJhaW50U2V0ID0gQ29uc3RyYWludFNldCgpCiAgICBwcml2YXRlIHZhbCByZXNldENvbnN0cmFpbnRTZXQgPSBDb25zdHJhaW50U2V0KCkKCiAgICBpbml0IHsKICAgICAgICByZXNldENvbnN0cmFpbnRTZXQuY2xvbmUoY29uc3RyYWludExheW91dCkKICAgIH0KCiAgICAvKioKICAgICAqIOW4puWKqOeUu+eahOS/ruaUuQogICAgICogQHJldHVybgogICAgICovCiAgICBmdW4gYmVnaW5XaXRoQW5pbSgpOiBDb25zdHJhaW50QmVnaW4gewogICAgICAgIFRyYW5zaXRpb25NYW5hZ2VyLmJlZ2luRGVsYXllZFRyYW5zaXRpb24oY29uc3RyYWludExheW91dCkKICAgICAgICByZXR1cm4gYmVnaW4KICAgIH0KCiAgICAvKioKICAgICAqIOmHjee9rgogICAgICovCiAgICBmdW4gcmVTZXQoKSB7CiAgICAgICAgcmVzZXRDb25zdHJhaW50U2V0LmFwcGx5VG8oY29uc3RyYWludExheW91dCkKICAgIH0KCiAgICAvKioKICAgICAqIOW4puWKqOeUu+eahOmHjee9rgogICAgICovCiAgICBmdW4gcmVTZXRXaWR0aEFuaW0oKSB7CiAgICAgICAgVHJhbnNpdGlvbk1hbmFnZXIuYmVnaW5EZWxheWVkVHJhbnNpdGlvbihjb25zdHJhaW50TGF5b3V0KQogICAgICAgIHJlc2V0Q29uc3RyYWludFNldC5hcHBseVRvKGNvbnN0cmFpbnRMYXlvdXQpCiAgICB9CgoKICAgIEBTdXBwcmVzcygidW51c2VkIiwgIk1lbWJlclZpc2liaWxpdHlDYW5CZVByaXZhdGUiKQogICAgY2xhc3MgQ29uc3RyYWludEJlZ2luKAogICAgICAgIHByaXZhdGUgdmFsIGNvbnN0cmFpbnRMYXlvdXQ6IENvbnN0cmFpbnRMYXlvdXQsCiAgICAgICAgcHJpdmF0ZSB2YWwgYXBwbHlDb25zdHJhaW50U2V0OiBDb25zdHJhaW50U2V0CiAgICApIHsKCiAgICAgICAgLyoqCiAgICAgICAgICog5riF6Zmk5YWz57O7LOi/memHjOS4jeS7heS7heS8mua4hemZpOWFs+ezu++8jOi/mOS8mua4hemZpOWvueW6lOaOp+S7tueahOWuvemrmOS4uiB3OjAsaDowCiAgICAgICAgICogQHBhcmFtIHZpZXdJZCDop4blm75JRAogICAgICAgICAqIEByZXR1cm4KICAgICAgICAgKi8KICAgICAgICBmdW4gY2xlYXIodmlld0lkOiBJbnQpOiBDb25zdHJhaW50QmVnaW4gewogICAgICAgICAgICBhcHBseUNvbnN0cmFpbnRTZXQuY2xlYXIodmlld0lkKQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgLyoqCiAgICAgICAgICog5riF6Zmk5p+Q5Liq5o6n5Lu255qE77yM5p+Q5Liq5YWz57O7CiAgICAgICAgICogQHBhcmFtIHZpZXdJZCDmjqfku7ZJRAogICAgICAgICAqIEBwYXJhbSBhbmNob3Ig6KaB6Kej6Zmk55qE5YWz57O7CiAgICAgICAgICogQHJldHVybgogICAgICAgICAqLwogICAgICAgIGZ1biBjbGVhcih2aWV3SWQ6IEludCwgYW5jaG9yOiBBbmNob3IpOiBDb25zdHJhaW50QmVnaW4gewogICAgICAgICAgICBhcHBseUNvbnN0cmFpbnRTZXQuY2xlYXIodmlld0lkLCBhbmNob3IudG9JbnQoKSkKICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICB9CgogICAgICAgIGZ1biBzZXRIb3Jpem9udGFsV2VpZ2h0KHZpZXdJZDogSW50LCB3ZWlnaHQ6IEZsb2F0KTogQ29uc3RyYWludEJlZ2luIHsKICAgICAgICAgICAgYXBwbHlDb25zdHJhaW50U2V0LnNldEhvcml6b250YWxXZWlnaHQodmlld0lkLCB3ZWlnaHQpCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICBmdW4gc2V0VmVydGljYWxXZWlnaHQodmlld0lkOiBJbnQsIHdlaWdodDogRmxvYXQpOiBDb25zdHJhaW50QmVnaW4gewogICAgICAgICAgICBhcHBseUNvbnN0cmFpbnRTZXQuc2V0VmVydGljYWxXZWlnaHQodmlld0lkLCB3ZWlnaHQpCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICAvKioKICAgICAgICAgKiDkuLrmn5DkuKrmjqfku7borr7nva4gbWFyZ2luCiAgICAgICAgICogQHBhcmFtIHZpZXdJZCDmn5DkuKrmjqfku7ZJRAogICAgICAgICAqIEBwYXJhbSBsZWZ0IG1hcmdpbkxlZnQKICAgICAgICAgKiBAcGFyYW0gdG9wICAgbWFyZ2luVG9wCiAgICAgICAgICogQHBhcmFtIHJpZ2h0IG1hcmdpblJpZ2h0CiAgICAgICAgICogQHBhcmFtIGJvdHRvbSBtYXJnaW5Cb3R0b20KICAgICAgICAgKiBAcmV0dXJuCiAgICAgICAgICovCiAgICAgICAgZnVuIHNldE1hcmdpbigKICAgICAgICAgICAgQElkUmVzIHZpZXdJZDogSW50LAogICAgICAgICAgICBsZWZ0OiBJbnQsCiAgICAgICAgICAgIHRvcDogSW50LAogICAgICAgICAgICByaWdodDogSW50LAogICAgICAgICAgICBib3R0b206IEludAogICAgICAgICk6IENvbnN0cmFpbnRCZWdpbiB7CiAgICAgICAgICAgIHNldE1hcmdpbkxlZnQodmlld0lkLCBsZWZ0KQogICAgICAgICAgICBzZXRNYXJnaW5Ub3Aodmlld0lkLCB0b3ApCiAgICAgICAgICAgIHNldE1hcmdpblJpZ2h0KHZpZXdJZCwgcmlnaHQpCiAgICAgICAgICAgIHNldE1hcmdpbkJvdHRvbSh2aWV3SWQsIGJvdHRvbSkKICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICB9CgogICAgICAgIC8qKgogICAgICAgICAqIOS4uuafkOS4quaOp+S7tuiuvue9riBtYXJnaW5MZWZ0CiAgICAgICAgICogQHBhcmFtIHZpZXdJZCDmn5DkuKrmjqfku7ZJRAogICAgICAgICAqIEBwYXJhbSBsZWZ0IG1hcmdpbkxlZnQKICAgICAgICAgKiBAcmV0dXJuCiAgICAgICAgICovCiAgICAgICAgZnVuIHNldE1hcmdpbkxlZnQoQElkUmVzIHZpZXdJZDogSW50LCBsZWZ0OiBJbnQpOiBDb25zdHJhaW50QmVnaW4gewogICAgICAgICAgICBhcHBseUNvbnN0cmFpbnRTZXQuc2V0TWFyZ2luKHZpZXdJZCwgQ29uc3RyYWludFNldC5MRUZULCBsZWZ0KQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgLyoqCiAgICAgICAgICog5Li65p+Q5Liq5o6n5Lu26K6+572uIG1hcmdpblJpZ2h0CiAgICAgICAgICogQHBhcmFtIHZpZXdJZCDmn5DkuKrmjqfku7ZJRAogICAgICAgICAqIEBwYXJhbSByaWdodCBtYXJnaW5SaWdodAogICAgICAgICAqIEByZXR1cm4KICAgICAgICAgKi8KICAgICAgICBmdW4gc2V0TWFyZ2luUmlnaHQoQElkUmVzIHZpZXdJZDogSW50LCByaWdodDogSW50KTogQ29uc3RyYWludEJlZ2luIHsKICAgICAgICAgICAgYXBwbHlDb25zdHJhaW50U2V0LnNldE1hcmdpbih2aWV3SWQsIENvbnN0cmFpbnRTZXQuUklHSFQsIHJpZ2h0KQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgLyoqCiAgICAgICAgICog5Li65p+Q5Liq5o6n5Lu26K6+572uIG1hcmdpblRvcAogICAgICAgICAqIEBwYXJhbSB2aWV3SWQg5p+Q5Liq5o6n5Lu2SUQKICAgICAgICAgKiBAcGFyYW0gdG9wIG1hcmdpblRvcAogICAgICAgICAqIEByZXR1cm4KICAgICAgICAgKi8KICAgICAgICBmdW4gc2V0TWFyZ2luVG9wKEBJZFJlcyB2aWV3SWQ6IEludCwgdG9wOiBJbnQpOiBDb25zdHJhaW50QmVnaW4gewogICAgICAgICAgICBhcHBseUNvbnN0cmFpbnRTZXQuc2V0TWFyZ2luKHZpZXdJZCwgQ29uc3RyYWludFNldC5UT1AsIHRvcCkKICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICB9CgogICAgICAgIC8qKgogICAgICAgICAqIOS4uuafkOS4quaOp+S7tuiuvue9rm1hcmdpbkJvdHRvbQogICAgICAgICAqIEBwYXJhbSB2aWV3SWQg5p+Q5Liq5o6n5Lu2SUQKICAgICAgICAgKiBAcGFyYW0gYm90dG9tIG1hcmdpbkJvdHRvbQogICAgICAgICAqIEByZXR1cm4KICAgICAgICAgKi8KICAgICAgICBmdW4gc2V0TWFyZ2luQm90dG9tKEBJZFJlcyB2aWV3SWQ6IEludCwgYm90dG9tOiBJbnQpOiBDb25zdHJhaW50QmVnaW4gewogICAgICAgICAgICBhcHBseUNvbnN0cmFpbnRTZXQuc2V0TWFyZ2luKHZpZXdJZCwgQ29uc3RyYWludFNldC5CT1RUT00sIGJvdHRvbSkKICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICB9CgogICAgICAgIC8qKgogICAgICAgICAqIOS4uuafkOS4quaOp+S7tuiuvue9ruWFs+iBlOWFs+ezuyBsZWZ0X3RvX2xlZnRfb2YKICAgICAgICAgKiBAcGFyYW0gc3RhcnRJZAogICAgICAgICAqIEBwYXJhbSBlbmRJZAogICAgICAgICAqIEByZXR1cm4KICAgICAgICAgKi8KICAgICAgICBmdW4gbGVmdFRvTGVmdE9mKEBJZFJlcyBzdGFydElkOiBJbnQsIEBJZFJlcyBlbmRJZDogSW50KTogQ29uc3RyYWludEJlZ2luIHsKICAgICAgICAgICAgYXBwbHlDb25zdHJhaW50U2V0LmNvbm5lY3Qoc3RhcnRJZCwgQ29uc3RyYWludFNldC5MRUZULCBlbmRJZCwgQ29uc3RyYWludFNldC5MRUZUKQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgLyoqCiAgICAgICAgICog5Li65p+Q5Liq5o6n5Lu26K6+572u5YWz6IGU5YWz57O7IGxlZnRfdG9fcmlnaHRfb2YKICAgICAgICAgKiBAcGFyYW0gc3RhcnRJZAogICAgICAgICAqIEBwYXJhbSBlbmRJZAogICAgICAgICAqIEByZXR1cm4KICAgICAgICAgKi8KICAgICAgICBmdW4gbGVmdFRvUmlnaHRPZihASWRSZXMgc3RhcnRJZDogSW50LCBASWRSZXMgZW5kSWQ6IEludCk6IENvbnN0cmFpbnRCZWdpbiB7CiAgICAgICAgICAgIGFwcGx5Q29uc3RyYWludFNldC5jb25uZWN0KHN0YXJ0SWQsIENvbnN0cmFpbnRTZXQuTEVGVCwgZW5kSWQsIENvbnN0cmFpbnRTZXQuUklHSFQpCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICAvKioKICAgICAgICAgKiDkuLrmn5DkuKrmjqfku7borr7nva7lhbPogZTlhbPns7sgdG9wX3RvX3RvcF9vZgogICAgICAgICAqIEBwYXJhbSBzdGFydElkCiAgICAgICAgICogQHBhcmFtIGVuZElkCiAgICAgICAgICogQHJldHVybgogICAgICAgICAqLwogICAgICAgIGZ1biB0b3BUb1RvcE9mKEBJZFJlcyBzdGFydElkOiBJbnQsIEBJZFJlcyBlbmRJZDogSW50KTogQ29uc3RyYWludEJlZ2luIHsKICAgICAgICAgICAgYXBwbHlDb25zdHJhaW50U2V0LmNvbm5lY3Qoc3RhcnRJZCwgQ29uc3RyYWludFNldC5UT1AsIGVuZElkLCBDb25zdHJhaW50U2V0LlRPUCkKICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICB9CgogICAgICAgIC8qKgogICAgICAgICAqIOS4uuafkOS4quaOp+S7tuiuvue9ruWFs+iBlOWFs+ezuyB0b3BfdG9fYm90dG9tX29mCiAgICAgICAgICogQHBhcmFtIHN0YXJ0SWQKICAgICAgICAgKiBAcGFyYW0gZW5kSWQKICAgICAgICAgKiBAcmV0dXJuCiAgICAgICAgICovCiAgICAgICAgZnVuIHRvcFRvQm90dG9tT2YoQElkUmVzIHN0YXJ0SWQ6IEludCwgQElkUmVzIGVuZElkOiBJbnQpOiBDb25zdHJhaW50QmVnaW4gewogICAgICAgICAgICBhcHBseUNvbnN0cmFpbnRTZXQuY29ubmVjdChzdGFydElkLCBDb25zdHJhaW50U2V0LlRPUCwgZW5kSWQsIENvbnN0cmFpbnRTZXQuQk9UVE9NKQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgLyoqCiAgICAgICAgICog5Li65p+Q5Liq5o6n5Lu26K6+572u5YWz6IGU5YWz57O7IHJpZ2h0X3RvX2xlZnRfb2YKICAgICAgICAgKiBAcGFyYW0gc3RhcnRJZAogICAgICAgICAqIEBwYXJhbSBlbmRJZAogICAgICAgICAqIEByZXR1cm4KICAgICAgICAgKi8KICAgICAgICBmdW4gcmlnaHRUb0xlZnRPZihASWRSZXMgc3RhcnRJZDogSW50LCBASWRSZXMgZW5kSWQ6IEludCk6IENvbnN0cmFpbnRCZWdpbiB7CiAgICAgICAgICAgIGFwcGx5Q29uc3RyYWludFNldC5jb25uZWN0KHN0YXJ0SWQsIENvbnN0cmFpbnRTZXQuUklHSFQsIGVuZElkLCBDb25zdHJhaW50U2V0LkxFRlQpCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICAvKioKICAgICAgICAgKiDkuLrmn5DkuKrmjqfku7borr7nva7lhbPogZTlhbPns7sgcmlnaHRfdG9fcmlnaHRfb2YKICAgICAgICAgKiBAcGFyYW0gc3RhcnRJZAogICAgICAgICAqIEBwYXJhbSBlbmRJZAogICAgICAgICAqIEByZXR1cm4KICAgICAgICAgKi8KICAgICAgICBmdW4gcmlnaHRUb1JpZ2h0T2YoQElkUmVzIHN0YXJ0SWQ6IEludCwgQElkUmVzIGVuZElkOiBJbnQpOiBDb25zdHJhaW50QmVnaW4gewogICAgICAgICAgICBhcHBseUNvbnN0cmFpbnRTZXQuY29ubmVjdChzdGFydElkLCBDb25zdHJhaW50U2V0LlJJR0hULCBlbmRJZCwgQ29uc3RyYWludFNldC5SSUdIVCkKICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICB9CgogICAgICAgIC8qKgogICAgICAgICAqIOS4uuafkOS4quaOp+S7tuiuvue9ruWFs+iBlOWFs+ezuyBib3R0b21fdG9fYm90dG9tX29mCiAgICAgICAgICogQHBhcmFtIHN0YXJ0SWQKICAgICAgICAgKiBAcGFyYW0gZW5kSWQKICAgICAgICAgKiBAcmV0dXJuCiAgICAgICAgICovCiAgICAgICAgZnVuIGJvdHRvbVRvQm90dG9tT2YoQElkUmVzIHN0YXJ0SWQ6IEludCwgQElkUmVzIGVuZElkOiBJbnQpOiBDb25zdHJhaW50QmVnaW4gewogICAgICAgICAgICBhcHBseUNvbnN0cmFpbnRTZXQuY29ubmVjdChzdGFydElkLCBDb25zdHJhaW50U2V0LkJPVFRPTSwgZW5kSWQsIENvbnN0cmFpbnRTZXQuQk9UVE9NKQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgLyoqCiAgICAgICAgICog5Li65p+Q5Liq5o6n5Lu26K6+572u5YWz6IGU5YWz57O7IGJvdHRvbV90b190b3Bfb2YKICAgICAgICAgKiBAcGFyYW0gc3RhcnRJZAogICAgICAgICAqIEBwYXJhbSBlbmRJZAogICAgICAgICAqIEByZXR1cm4KICAgICAgICAgKi8KICAgICAgICBmdW4gYm90dG9tVG9Ub3BPZihASWRSZXMgc3RhcnRJZDogSW50LCBASWRSZXMgZW5kSWQ6IEludCk6IENvbnN0cmFpbnRCZWdpbiB7CiAgICAgICAgICAgIGFwcGx5Q29uc3RyYWludFNldC5jb25uZWN0KHN0YXJ0SWQsIENvbnN0cmFpbnRTZXQuQk9UVE9NLCBlbmRJZCwgQ29uc3RyYWludFNldC5UT1ApCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICAvKioKICAgICAgICAgKiDkuLrmn5DkuKrmjqfku7borr7nva7lrr3luqYKICAgICAgICAgKiBAcGFyYW0gdmlld0lkCiAgICAgICAgICogQHBhcmFtIHdpZHRoCiAgICAgICAgICogQHJldHVybgogICAgICAgICAqLwogICAgICAgIGZ1biBzZXRXaWR0aChASWRSZXMgdmlld0lkOiBJbnQsIHdpZHRoOiBJbnQpOiBDb25zdHJhaW50QmVnaW4gewogICAgICAgICAgICBhcHBseUNvbnN0cmFpbnRTZXQuY29uc3RyYWluV2lkdGgodmlld0lkLCB3aWR0aCkKICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICB9CgogICAgICAgIC8qKgogICAgICAgICAqIOafkOS4quaOp+S7tuiuvue9rumrmOW6pgogICAgICAgICAqIEBwYXJhbSB2aWV3SWQKICAgICAgICAgKiBAcGFyYW0gaGVpZ2h0CiAgICAgICAgICogQHJldHVybgogICAgICAgICAqLwogICAgICAgIGZ1biBzZXRIZWlnaHQoQElkUmVzIHZpZXdJZDogSW50LCBoZWlnaHQ6IEludCk6IENvbnN0cmFpbnRCZWdpbiB7CiAgICAgICAgICAgIGFwcGx5Q29uc3RyYWludFNldC5jb25zdHJhaW5IZWlnaHQodmlld0lkLCBoZWlnaHQpCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICAvKioKICAgICAgICAgKiDmj5DkuqTlupTnlKjnlJ/mlYgKICAgICAgICAgKi8KICAgICAgICBmdW4gY29tbWl0KCkgewogICAgICAgICAgICBjb25zdHJhaW50TGF5b3V0LnBvc3QgewogICAgICAgICAgICAgICAgYXBwbHlDb25zdHJhaW50U2V0LmFwcGx5VG8oY29uc3RyYWludExheW91dCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBlbnVtIGNsYXNzIEFuY2hvciB7CiAgICAgICAgTEVGVCwgUklHSFQsIFRPUCwgQk9UVE9NLCBCQVNFTElORSwgU1RBUlQsIEVORCwgQ0lSQ0xFX1JFRkVSRU5DRTsKCiAgICAgICAgZnVuIHRvSW50KCk6IEludCB7CiAgICAgICAgICAgIHJldHVybiB3aGVuICh0aGlzKSB7CiAgICAgICAgICAgICAgICBMRUZUIC0+IENvbnN0cmFpbnRTZXQuTEVGVAogICAgICAgICAgICAgICAgUklHSFQgLT4gQ29uc3RyYWludFNldC5SSUdIVAogICAgICAgICAgICAgICAgVE9QIC0+IENvbnN0cmFpbnRTZXQuVE9QCiAgICAgICAgICAgICAgICBCT1RUT00gLT4gQ29uc3RyYWludFNldC5CT1RUT00KICAgICAgICAgICAgICAgIEJBU0VMSU5FIC0+IENvbnN0cmFpbnRTZXQuQkFTRUxJTkUKICAgICAgICAgICAgICAgIFNUQVJUIC0+IENvbnN0cmFpbnRTZXQuU1RBUlQKICAgICAgICAgICAgICAgIEVORCAtPiBDb25zdHJhaW50U2V0LkVORAogICAgICAgICAgICAgICAgQ0lSQ0xFX1JFRkVSRU5DRSAtPiBDb25zdHJhaW50U2V0LkNJUkNMRV9SRUZFUkVOQ0UKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICB9Cgp9Cg==
+package io.legado.app.utils
+
+import androidx.annotation.IdRes
+import androidx.constraintlayout.widget.ConstraintLayout
+import androidx.constraintlayout.widget.ConstraintSet
+import androidx.transition.TransitionManager
+
+@Suppress("unused")
+fun ConstraintLayout.modifyBegin(withAnim: Boolean = false): ConstraintModify.ConstraintBegin {
+    val begin = ConstraintModify(this).begin
+    if (withAnim) {
+        TransitionManager.beginDelayedTransition(this)
+    }
+    return begin
+}
+
+@Suppress("MemberVisibilityCanBePrivate", "unused")
+class ConstraintModify(private val constraintLayout: ConstraintLayout) {
+
+    val begin: ConstraintBegin by lazy {
+        applyConstraintSet.clone(constraintLayout)
+        ConstraintBegin(constraintLayout, applyConstraintSet)
+    }
+    private val applyConstraintSet = ConstraintSet()
+    private val resetConstraintSet = ConstraintSet()
+
+    init {
+        resetConstraintSet.clone(constraintLayout)
+    }
+
+    /**
+     * 带动画的修改
+     * @return
+     */
+    fun beginWithAnim(): ConstraintBegin {
+        TransitionManager.beginDelayedTransition(constraintLayout)
+        return begin
+    }
+
+    /**
+     * 重置
+     */
+    fun reSet() {
+        resetConstraintSet.applyTo(constraintLayout)
+    }
+
+    /**
+     * 带动画的重置
+     */
+    fun reSetWidthAnim() {
+        TransitionManager.beginDelayedTransition(constraintLayout)
+        resetConstraintSet.applyTo(constraintLayout)
+    }
+
+
+    @Suppress("unused", "MemberVisibilityCanBePrivate")
+    class ConstraintBegin(
+        private val constraintLayout: ConstraintLayout,
+        private val applyConstraintSet: ConstraintSet
+    ) {
+
+        /**
+         * 清除关系,这里不仅仅会清除关系，还会清除对应控件的宽高为 w:0,h:0
+         * @param viewId 视图ID
+         * @return
+         */
+        fun clear(viewId: Int): ConstraintBegin {
+            applyConstraintSet.clear(viewId)
+            return this
+        }
+
+        /**
+         * 清除某个控件的，某个关系
+         * @param viewId 控件ID
+         * @param anchor 要解除的关系
+         * @return
+         */
+        fun clear(viewId: Int, anchor: Anchor): ConstraintBegin {
+            applyConstraintSet.clear(viewId, anchor.toInt())
+            return this
+        }
+
+        fun setHorizontalWeight(viewId: Int, weight: Float): ConstraintBegin {
+            applyConstraintSet.setHorizontalWeight(viewId, weight)
+            return this
+        }
+
+        fun setVerticalWeight(viewId: Int, weight: Float): ConstraintBegin {
+            applyConstraintSet.setVerticalWeight(viewId, weight)
+            return this
+        }
+
+        /**
+         * 为某个控件设置 margin
+         * @param viewId 某个控件ID
+         * @param left marginLeft
+         * @param top   marginTop
+         * @param right marginRight
+         * @param bottom marginBottom
+         * @return
+         */
+        fun setMargin(
+            @IdRes viewId: Int,
+            left: Int,
+            top: Int,
+            right: Int,
+            bottom: Int
+        ): ConstraintBegin {
+            setMarginLeft(viewId, left)
+            setMarginTop(viewId, top)
+            setMarginRight(viewId, right)
+            setMarginBottom(viewId, bottom)
+            return this
+        }
+
+        /**
+         * 为某个控件设置 marginLeft
+         * @param viewId 某个控件ID
+         * @param left marginLeft
+         * @return
+         */
+        fun setMarginLeft(@IdRes viewId: Int, left: Int): ConstraintBegin {
+            applyConstraintSet.setMargin(viewId, ConstraintSet.LEFT, left)
+            return this
+        }
+
+        /**
+         * 为某个控件设置 marginRight
+         * @param viewId 某个控件ID
+         * @param right marginRight
+         * @return
+         */
+        fun setMarginRight(@IdRes viewId: Int, right: Int): ConstraintBegin {
+            applyConstraintSet.setMargin(viewId, ConstraintSet.RIGHT, right)
+            return this
+        }
+
+        /**
+         * 为某个控件设置 marginTop
+         * @param viewId 某个控件ID
+         * @param top marginTop
+         * @return
+         */
+        fun setMarginTop(@IdRes viewId: Int, top: Int): ConstraintBegin {
+            applyConstraintSet.setMargin(viewId, ConstraintSet.TOP, top)
+            return this
+        }
+
+        /**
+         * 为某个控件设置marginBottom
+         * @param viewId 某个控件ID
+         * @param bottom marginBottom
+         * @return
+         */
+        fun setMarginBottom(@IdRes viewId: Int, bottom: Int): ConstraintBegin {
+            applyConstraintSet.setMargin(viewId, ConstraintSet.BOTTOM, bottom)
+            return this
+        }
+
+        /**
+         * 为某个控件设置关联关系 left_to_left_of
+         * @param startId
+         * @param endId
+         * @return
+         */
+        fun leftToLeftOf(@IdRes startId: Int, @IdRes endId: Int): ConstraintBegin {
+            applyConstraintSet.connect(startId, ConstraintSet.LEFT, endId, ConstraintSet.LEFT)
+            return this
+        }
+
+        /**
+         * 为某个控件设置关联关系 left_to_right_of
+         * @param startId
+         * @param endId
+         * @return
+         */
+        fun leftToRightOf(@IdRes startId: Int, @IdRes endId: Int): ConstraintBegin {
+            applyConstraintSet.connect(startId, ConstraintSet.LEFT, endId, ConstraintSet.RIGHT)
+            return this
+        }
+
+        /**
+         * 为某个控件设置关联关系 top_to_top_of
+         * @param startId
+         * @param endId
+         * @return
+         */
+        fun topToTopOf(@IdRes startId: Int, @IdRes endId: Int): ConstraintBegin {
+            applyConstraintSet.connect(startId, ConstraintSet.TOP, endId, ConstraintSet.TOP)
+            return this
+        }
+
+        /**
+         * 为某个控件设置关联关系 top_to_bottom_of
+         * @param startId
+         * @param endId
+         * @return
+         */
+        fun topToBottomOf(@IdRes startId: Int, @IdRes endId: Int): ConstraintBegin {
+            applyConstraintSet.connect(startId, ConstraintSet.TOP, endId, ConstraintSet.BOTTOM)
+            return this
+        }
+
+        /**
+         * 为某个控件设置关联关系 right_to_left_of
+         * @param startId
+         * @param endId
+         * @return
+         */
+        fun rightToLeftOf(@IdRes startId: Int, @IdRes endId: Int): ConstraintBegin {
+            applyConstraintSet.connect(startId, ConstraintSet.RIGHT, endId, ConstraintSet.LEFT)
+            return this
+        }
+
+        /**
+         * 为某个控件设置关联关系 right_to_right_of
+         * @param startId
+         * @param endId
+         * @return
+         */
+        fun rightToRightOf(@IdRes startId: Int, @IdRes endId: Int): ConstraintBegin {
+            applyConstraintSet.connect(startId, ConstraintSet.RIGHT, endId, ConstraintSet.RIGHT)
+            return this
+        }
+
+        /**
+         * 为某个控件设置关联关系 bottom_to_bottom_of
+         * @param startId
+         * @param endId
+         * @return
+         */
+        fun bottomToBottomOf(@IdRes startId: Int, @IdRes endId: Int): ConstraintBegin {
+            applyConstraintSet.connect(startId, ConstraintSet.BOTTOM, endId, ConstraintSet.BOTTOM)
+            return this
+        }
+
+        /**
+         * 为某个控件设置关联关系 bottom_to_top_of
+         * @param startId
+         * @param endId
+         * @return
+         */
+        fun bottomToTopOf(@IdRes startId: Int, @IdRes endId: Int): ConstraintBegin {
+            applyConstraintSet.connect(startId, ConstraintSet.BOTTOM, endId, ConstraintSet.TOP)
+            return this
+        }
+
+        /**
+         * 为某个控件设置宽度
+         * @param viewId
+         * @param width
+         * @return
+         */
+        fun setWidth(@IdRes viewId: Int, width: Int): ConstraintBegin {
+            applyConstraintSet.constrainWidth(viewId, width)
+            return this
+        }
+
+        /**
+         * 某个控件设置高度
+         * @param viewId
+         * @param height
+         * @return
+         */
+        fun setHeight(@IdRes viewId: Int, height: Int): ConstraintBegin {
+            applyConstraintSet.constrainHeight(viewId, height)
+            return this
+        }
+
+        /**
+         * 提交应用生效
+         */
+        fun commit() {
+            constraintLayout.post {
+                applyConstraintSet.applyTo(constraintLayout)
+            }
+        }
+    }
+
+    enum class Anchor {
+        LEFT, RIGHT, TOP, BOTTOM, BASELINE, START, END, CIRCLE_REFERENCE;
+
+        fun toInt(): Int {
+            return when (this) {
+                LEFT -> ConstraintSet.LEFT
+                RIGHT -> ConstraintSet.RIGHT
+                TOP -> ConstraintSet.TOP
+                BOTTOM -> ConstraintSet.BOTTOM
+                BASELINE -> ConstraintSet.BASELINE
+                START -> ConstraintSet.START
+                END -> ConstraintSet.END
+                CIRCLE_REFERENCE -> ConstraintSet.CIRCLE_REFERENCE
+            }
+        }
+
+    }
+
+}

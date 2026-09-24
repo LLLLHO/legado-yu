@@ -1,1 +1,118 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvbkVsZW1lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbk9iamVjdAppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKLyoqCiAqIFBhcnNlcyBMZWdhZG8ncyBpbWFnZSBVUkwgb3B0aW9uIHN1ZmZpeCB3aXRob3V0IGNoYW5naW5nIHRoZSBhY3R1YWwgaW1hZ2UgVVJMLgogKgogKiBUaGUgc3VmZml4IGlzIHRoZSBKU09OIG9iamVjdCBhZnRlciB0aGUgZmlyc3QgY29tbWEgaW1tZWRpYXRlbHkgZm9sbG93ZWQgYnkKICogYW4gb3BlbmluZyBicmFjZSwgZm9yIGV4YW1wbGU6IGltYWdlLnBuZyx7ImNsaWNrIjoiamF2YS50b2FzdCgnb2snKSJ9LgogKi8KZGF0YSBjbGFzcyBQYXJzZWRJbWFnZVNvdXJjZSgKICAgIHZhbCBzb3VyY2U6IFN0cmluZywKICAgIHZhbCBvcHRpb25zOiBNYXA8U3RyaW5nLCBTdHJpbmc+CikgewogICAgZnVuIG9wdGlvbihuYW1lOiBTdHJpbmcpOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gb3B0aW9ucy5lbnRyaWVzCiAgICAgICAgICAgIC5maXJzdE9yTnVsbCB7IGl0LmtleS5lcXVhbHMobmFtZSwgaWdub3JlQ2FzZSA9IHRydWUpIH0KICAgICAgICAgICAgPy52YWx1ZQogICAgICAgICAgICA/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICB9CgogICAgdmFsIGNsaWNrOiBTdHJpbmc/CiAgICAgICAgZ2V0KCkgPSBvcHRpb24oImNsaWNrIikgPzogb3B0aW9uKCJvbmNsaWNrIikKCiAgICB2YWwgc3R5bGU6IFN0cmluZz8KICAgICAgICBnZXQoKSA9IG9wdGlvbigic3R5bGUiKQoKICAgIHZhbCB3aWR0aDogU3RyaW5nPwogICAgICAgIGdldCgpID0gb3B0aW9uKCJ3aWR0aCIpCn0KCm9iamVjdCBJbWFnZVNvdXJjZU9wdGlvbnMgewogICAgcHJpdmF0ZSB2YWwgb3B0aW9uU2VwYXJhdG9yID0gUmVnZXgoCiAgICAgICAgIlxccyosXFxzKig/PVxce3wmIyg/OngwKjdifDAqMTIzKTspIiwKICAgICAgICBSZWdleE9wdGlvbi5JR05PUkVfQ0FTRQogICAgKQogICAgcHJpdmF0ZSB2YWwgaHRtbEVudGl0eSA9IFJlZ2V4KCImKCN4WzAtOWEtZkEtRl0rfCNcXGQrfHF1b3R8YXBvc3xhbXB8bHR8Z3QpOyIpCgogICAgZnVuIHBhcnNlKHJhdzogU3RyaW5nPyk6IFBhcnNlZEltYWdlU291cmNlPyB7CiAgICAgICAgdmFsIHZhbHVlID0gcmF3Py50cmltKCk/LnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9ID86IHJldHVybiBudWxsCiAgICAgICAgb3B0aW9uU2VwYXJhdG9yLmZpbmRBbGwodmFsdWUpLnRvTGlzdCgpLmFzUmV2ZXJzZWQoKS5mb3JFYWNoIHsgc2VwYXJhdG9yIC0+CiAgICAgICAgICAgIHZhbCBvcHRpb25UZXh0ID0gZGVjb2RlSHRtbEVudGl0aWVzKAogICAgICAgICAgICAgICAgdmFsdWUuc3Vic3RyaW5nKHNlcGFyYXRvci5yYW5nZS5sYXN0ICsgMSkudHJpbSgpCiAgICAgICAgICAgICkKICAgICAgICAgICAgdmFsIG9wdGlvbnMgPSBwYXJzZU9wdGlvbnMob3B0aW9uVGV4dCkKICAgICAgICAgICAgICAgID86IHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgIHJldHVybiBQYXJzZWRJbWFnZVNvdXJjZSgKICAgICAgICAgICAgICAgIHNvdXJjZSA9IHZhbHVlLnN1YnN0cmluZygwLCBzZXBhcmF0b3IucmFuZ2UuZmlyc3QpLnRyaW0oKSwKICAgICAgICAgICAgICAgIG9wdGlvbnMgPSBvcHRpb25zCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIFBhcnNlZEltYWdlU291cmNlKHZhbHVlLCBlbXB0eU1hcCgpKQogICAgfQoKICAgIGZ1biBjbGljayhyYXc6IFN0cmluZz8pOiBTdHJpbmc/ID0gcGFyc2UocmF3KT8uY2xpY2sKCiAgICBwcml2YXRlIGZ1biBwYXJzZU9wdGlvbnMob3B0aW9uVGV4dDogU3RyaW5nKTogTWFwPFN0cmluZywgU3RyaW5nPj8gewogICAgICAgIHJlYWRPcHRpb25zKG9wdGlvblRleHQpPy5sZXQgeyByZXR1cm4gaXQgfQoKICAgICAgICAvLyBTb21lIHBhcmFncmFwaC1ydWxlIHJlc3VsdHMgYXJlIHNlcmlhbGl6ZWQgb25jZSBtb3JlIGJlZm9yZSBiZWluZwogICAgICAgIC8vIHBsYWNlZCBpbiBhbiBIVE1MIGF0dHJpYnV0ZSwgbGVhdmluZyBzdHJ1Y3R1cmFsIHF1b3RlcyBlc2NhcGVkIGFzCiAgICAgICAgLy8gYFwiYC4gUmV0cnkgdGhhdCBsZWdhY3kgcmVwcmVzZW50YXRpb24gd2l0aG91dCBjaGFuZ2luZyB0aGUgbm9ybWFsCiAgICAgICAgLy8gSlNPTiBwYXRoIGFib3ZlLgogICAgICAgIGlmIChvcHRpb25UZXh0LmNvbnRhaW5zKCJcXFwiIikpIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgR1NPTi5mcm9tSnNvbigKICAgICAgICAgICAgICAgICAgICAiXCIkb3B0aW9uVGV4dFwiIiwKICAgICAgICAgICAgICAgICAgICBTdHJpbmc6OmNsYXNzLmphdmEKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfS5nZXRPck51bGwoKQogICAgICAgICAgICAgICAgPy50YWtlSWYgeyBpdCAhPSBvcHRpb25UZXh0IH0KICAgICAgICAgICAgICAgID8ubGV0IHsgZGVjb2RlZCAtPgogICAgICAgICAgICAgICAgICAgIHJlYWRPcHRpb25zKGRlY29kZWQpPy5sZXQgeyByZXR1cm4gaXQgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgdW5lc2NhcGVkID0gb3B0aW9uVGV4dC5yZXBsYWNlKCJcXFwiIiwgIlwiIikKICAgICAgICAgICAgcmVhZE9wdGlvbnModW5lc2NhcGVkKT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkT3B0aW9ucyh2YWx1ZTogU3RyaW5nKTogTWFwPFN0cmluZywgU3RyaW5nPj8gPSBydW5DYXRjaGluZyB7CiAgICAgICAgLy8gSGVhZGVycyBhbmQgcmVxdWVzdCBib2RpZXMgbWF5IGJlIEpTT04gb2JqZWN0cyBhbG9uZ3NpZGUgYSBzdHJpbmcgY2xpY2suCiAgICAgICAgLy8gUmV0YWluIHRoZW0gYXMgSlNPTiByYXRoZXIgdGhhbiByZWplY3RpbmcgdGhlIGVudGlyZSBvcHRpb25zIHN1ZmZpeC4KICAgICAgICBHU09OLmZyb21Kc29uT2JqZWN0PE1hcDxTdHJpbmcsIEpzb25FbGVtZW50Pj4odmFsdWUpLmdldE9yVGhyb3coKS5tYXBWYWx1ZXMgeyAoXywgaXRlbSkgLT4KICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICBpdGVtLmlzSnNvbk51bGwgLT4gIiIKICAgICAgICAgICAgICAgIGl0ZW0uaXNKc29uUHJpbWl0aXZlIC0+IGl0ZW0uYXNTdHJpbmcKICAgICAgICAgICAgICAgIGVsc2UgLT4gaXRlbS50b1N0cmluZygpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9LmdldE9yTnVsbCgpCgogICAgcHJpdmF0ZSBmdW4gZGVjb2RlSHRtbEVudGl0aWVzKHZhbHVlOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBodG1sRW50aXR5LnJlcGxhY2UodmFsdWUpIHsgbWF0Y2ggLT4KICAgICAgICAgICAgd2hlbiAodmFsIGVudGl0eSA9IG1hdGNoLmdyb3VwVmFsdWVzWzFdLmxvd2VyY2FzZShMb2NhbGUuUk9PVCkpIHsKICAgICAgICAgICAgICAgICJxdW90IiAtPiAiXCIiCiAgICAgICAgICAgICAgICAiYXBvcyIgLT4gIiciCiAgICAgICAgICAgICAgICAiYW1wIiAtPiAiJiIKICAgICAgICAgICAgICAgICJsdCIgLT4gIjwiCiAgICAgICAgICAgICAgICAiZ3QiIC0+ICI+IgogICAgICAgICAgICAgICAgZWxzZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgdmFsIGNvZGVQb2ludCA9IHdoZW4gewogICAgICAgICAgICAgICAgICAgICAgICBlbnRpdHkuc3RhcnRzV2l0aCgiI3giKSAtPiBlbnRpdHkuc3Vic3RyaW5nKDIpLnRvSW50T3JOdWxsKDE2KQogICAgICAgICAgICAgICAgICAgICAgICBlbnRpdHkuc3RhcnRzV2l0aCgiIyIpIC0+IGVudGl0eS5zdWJzdHJpbmcoMSkudG9JbnRPck51bGwoKQogICAgICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IG51bGwKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgY29kZVBvaW50CiAgICAgICAgICAgICAgICAgICAgICAgID8udGFrZUlmIHsgaXQgaW4gMC4uQ2hhcmFjdGVyLk1BWF9DT0RFX1BPSU5UIH0KICAgICAgICAgICAgICAgICAgICAgICAgPy5sZXQgeyBTdHJpbmcoQ2hhcmFjdGVyLnRvQ2hhcnMoaXQpKSB9CiAgICAgICAgICAgICAgICAgICAgICAgID86IG1hdGNoLnZhbHVlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.help
+
+import com.google.gson.JsonElement
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import java.util.Locale
+
+/**
+ * Parses Legado's image URL option suffix without changing the actual image URL.
+ *
+ * The suffix is the JSON object after the first comma immediately followed by
+ * an opening brace, for example: image.png,{"click":"java.toast('ok')"}.
+ */
+data class ParsedImageSource(
+    val source: String,
+    val options: Map<String, String>
+) {
+    fun option(name: String): String? {
+        return options.entries
+            .firstOrNull { it.key.equals(name, ignoreCase = true) }
+            ?.value
+            ?.takeIf { it.isNotBlank() }
+    }
+
+    val click: String?
+        get() = option("click") ?: option("onclick")
+
+    val style: String?
+        get() = option("style")
+
+    val width: String?
+        get() = option("width")
+}
+
+object ImageSourceOptions {
+    private val optionSeparator = Regex(
+        "\\s*,\\s*(?=\\{|&#(?:x0*7b|0*123);)",
+        RegexOption.IGNORE_CASE
+    )
+    private val htmlEntity = Regex("&(#x[0-9a-fA-F]+|#\\d+|quot|apos|amp|lt|gt);")
+
+    fun parse(raw: String?): ParsedImageSource? {
+        val value = raw?.trim()?.takeIf { it.isNotEmpty() } ?: return null
+        optionSeparator.findAll(value).toList().asReversed().forEach { separator ->
+            val optionText = decodeHtmlEntities(
+                value.substring(separator.range.last + 1).trim()
+            )
+            val options = parseOptions(optionText)
+                ?: return@forEach
+            return ParsedImageSource(
+                source = value.substring(0, separator.range.first).trim(),
+                options = options
+            )
+        }
+        return ParsedImageSource(value, emptyMap())
+    }
+
+    fun click(raw: String?): String? = parse(raw)?.click
+
+    private fun parseOptions(optionText: String): Map<String, String>? {
+        readOptions(optionText)?.let { return it }
+
+        // Some paragraph-rule results are serialized once more before being
+        // placed in an HTML attribute, leaving structural quotes escaped as
+        // `\"`. Retry that legacy representation without changing the normal
+        // JSON path above.
+        if (optionText.contains("\\\"")) {
+            runCatching {
+                GSON.fromJson(
+                    "\"$optionText\"",
+                    String::class.java
+                )
+            }.getOrNull()
+                ?.takeIf { it != optionText }
+                ?.let { decoded ->
+                    readOptions(decoded)?.let { return it }
+                }
+            val unescaped = optionText.replace("\\\"", "\"")
+            readOptions(unescaped)?.let { return it }
+        }
+        return null
+    }
+
+    private fun readOptions(value: String): Map<String, String>? = runCatching {
+        // Headers and request bodies may be JSON objects alongside a string click.
+        // Retain them as JSON rather than rejecting the entire options suffix.
+        GSON.fromJsonObject<Map<String, JsonElement>>(value).getOrThrow().mapValues { (_, item) ->
+            when {
+                item.isJsonNull -> ""
+                item.isJsonPrimitive -> item.asString
+                else -> item.toString()
+            }
+        }
+    }.getOrNull()
+
+    private fun decodeHtmlEntities(value: String): String {
+        return htmlEntity.replace(value) { match ->
+            when (val entity = match.groupValues[1].lowercase(Locale.ROOT)) {
+                "quot" -> "\""
+                "apos" -> "'"
+                "amp" -> "&"
+                "lt" -> "<"
+                "gt" -> ">"
+                else -> {
+                    val codePoint = when {
+                        entity.startsWith("#x") -> entity.substring(2).toIntOrNull(16)
+                        entity.startsWith("#") -> entity.substring(1).toIntOrNull()
+                        else -> null
+                    }
+                    codePoint
+                        ?.takeIf { it in 0..Character.MAX_CODE_POINT }
+                        ?.let { String(Character.toChars(it)) }
+                        ?: match.value
+                }
+            }
+        }
+    }
+}

@@ -1,1 +1,43 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBvYmplY3QgRXB1YkRpcmVjdE5hdmlnYXRpb25UYXJnZXRQb2xpY3kgewoKICAgIGRhdGEgY2xhc3MgVGFyZ2V0KAogICAgICAgIHZhbCBjaGFwdGVySW5kZXg6IEludCwKICAgICAgICB2YWwgcmVzZXRQYWdlT2Zmc2V0OiBCb29sZWFuLAogICAgICAgIHZhbCBib3VuZGFyeVRyYW5zaXRpb246IEJvb2xlYW4sCiAgICAgICAgdmFsIGZyYWdtZW50SWQ6IFN0cmluZz8KICAgICkKCiAgICBmdW4gcmVzb2x2ZSgKICAgICAgICByZXF1ZXN0ZWRDaGFwdGVySW5kZXg6IEludD8sCiAgICAgICAgcmVxdWVzdGVkUmVzZXRQYWdlT2Zmc2V0OiBCb29sZWFuLAogICAgICAgIHJlcXVlc3RlZEJvdW5kYXJ5VHJhbnNpdGlvbjogQm9vbGVhbiwKICAgICAgICByZXF1ZXN0ZWRGcmFnbWVudElkOiBTdHJpbmc/LAogICAgICAgIHBlbmRpbmdUYXJnZXQ6IFRhcmdldD8sCiAgICAgICAgY3VycmVudENoYXB0ZXJJbmRleDogSW50LAogICAgICAgIHJlbGF0aXZlUG9zaXRpb246IEludCwKICAgICAgICBjaGFwdGVyQ291bnQ6IEludCwKICAgICAgICBwcmVzZXJ2ZUNoYXB0ZXJJZGVudGl0eTogQm9vbGVhbiA9IGZhbHNlCiAgICApOiBUYXJnZXQ/IHsKICAgICAgICBpZiAoY2hhcHRlckNvdW50IDw9IDApIHJldHVybiBudWxsCiAgICAgICAgdmFsIGluaGVyaXRlZCA9IHBlbmRpbmdUYXJnZXQudGFrZUlmIHsgcmVxdWVzdGVkQ2hhcHRlckluZGV4ID09IG51bGwgfQogICAgICAgIHZhbCByYXdDaGFwdGVySW5kZXggPSByZXF1ZXN0ZWRDaGFwdGVySW5kZXgKICAgICAgICAgICAgPzogaW5oZXJpdGVkPy5jaGFwdGVySW5kZXgKICAgICAgICAgICAgPzogKGN1cnJlbnRDaGFwdGVySW5kZXggKyByZWxhdGl2ZVBvc2l0aW9uKQogICAgICAgIHZhbCBib3VuZGFyeVRyYW5zaXRpb24gPSBpbmhlcml0ZWQ/LmJvdW5kYXJ5VHJhbnNpdGlvbiA/OiByZXF1ZXN0ZWRCb3VuZGFyeVRyYW5zaXRpb24KICAgICAgICAvLyBPcmRpbmFyeS10ZXh0IFRPQyBzZWxlY3Rpb25zIGFuZCBhY2NlcHRlZCBib3VuZGFyeSB0dXJucyBvd24gdGhlaXIgZXhhY3QKICAgICAgICAvLyBzdG9yZWQgaW5kZXguIEEgc3RhbGUgdGFyZ2V0IG11c3Qgbm90IHNpbGVudGx5IGJlY29tZSBhIGRpZmZlcmVudCBjaGFwdGVyLgogICAgICAgIHZhbCBjaGFwdGVySW5kZXggPSBpZiAoYm91bmRhcnlUcmFuc2l0aW9uIHx8IHByZXNlcnZlQ2hhcHRlcklkZW50aXR5KSB7CiAgICAgICAgICAgIHJhd0NoYXB0ZXJJbmRleC50YWtlSWYgeyBpdCA+PSAwIH0gPzogcmV0dXJuIG51bGwKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByYXdDaGFwdGVySW5kZXguY29lcmNlSW4oMCwgY2hhcHRlckNvdW50IC0gMSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIFRhcmdldCgKICAgICAgICAgICAgY2hhcHRlckluZGV4ID0gY2hhcHRlckluZGV4LAogICAgICAgICAgICByZXNldFBhZ2VPZmZzZXQgPSBpbmhlcml0ZWQ/LnJlc2V0UGFnZU9mZnNldCA/OiByZXF1ZXN0ZWRSZXNldFBhZ2VPZmZzZXQsCiAgICAgICAgICAgIGJvdW5kYXJ5VHJhbnNpdGlvbiA9IGJvdW5kYXJ5VHJhbnNpdGlvbiwKICAgICAgICAgICAgZnJhZ21lbnRJZCA9IGluaGVyaXRlZD8uZnJhZ21lbnRJZCA/OiByZXF1ZXN0ZWRGcmFnbWVudElkCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+internal object EpubDirectNavigationTargetPolicy {
+
+    data class Target(
+        val chapterIndex: Int,
+        val resetPageOffset: Boolean,
+        val boundaryTransition: Boolean,
+        val fragmentId: String?
+    )
+
+    fun resolve(
+        requestedChapterIndex: Int?,
+        requestedResetPageOffset: Boolean,
+        requestedBoundaryTransition: Boolean,
+        requestedFragmentId: String?,
+        pendingTarget: Target?,
+        currentChapterIndex: Int,
+        relativePosition: Int,
+        chapterCount: Int,
+        preserveChapterIdentity: Boolean = false
+    ): Target? {
+        if (chapterCount <= 0) return null
+        val inherited = pendingTarget.takeIf { requestedChapterIndex == null }
+        val rawChapterIndex = requestedChapterIndex
+            ?: inherited?.chapterIndex
+            ?: (currentChapterIndex + relativePosition)
+        val boundaryTransition = inherited?.boundaryTransition ?: requestedBoundaryTransition
+        // Ordinary-text TOC selections and accepted boundary turns own their exact
+        // stored index. A stale target must not silently become a different chapter.
+        val chapterIndex = if (boundaryTransition || preserveChapterIdentity) {
+            rawChapterIndex.takeIf { it >= 0 } ?: return null
+        } else {
+            rawChapterIndex.coerceIn(0, chapterCount - 1)
+        }
+        return Target(
+            chapterIndex = chapterIndex,
+            resetPageOffset = inherited?.resetPageOffset ?: requestedResetPageOffset,
+            boundaryTransition = boundaryTransition,
+            fragmentId = inherited?.fragmentId ?: requestedFragmentId
+        )
+    }
+}

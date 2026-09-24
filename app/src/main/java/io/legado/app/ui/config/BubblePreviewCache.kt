@@ -1,1 +1,82 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBhbmRyb2lkLnV0aWwuTHJ1Q2FjaGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQnViYmxlUGFja2FnZU1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuUGFja2FnZVN2Z1Jlc291cmNlUmVzb2x2ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuU3ZnVXRpbHMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMuTXV0ZXgKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zeW5jLndpdGhMb2NrCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5SW5wdXRTdHJlYW0KCmludGVybmFsIGNsYXNzIEJ1YmJsZVByZXZpZXdDYWNoZSgKICAgIG1heEJ5dGVzOiBJbnQgPSBERUZBVUxUX01BWF9CWVRFUwopIHsKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBLZXkoCiAgICAgICAgdmFsIGRpck5hbWU6IFN0cmluZywKICAgICAgICB2YWwgdXBkYXRlZEF0OiBMb25nLAogICAgICAgIHZhbCBzdmdIYXNoOiBJbnQsCiAgICAgICAgdmFsIHN2Z0xlbmd0aDogSW50LAogICAgICAgIHZhbCByZXNvdXJjZXNIYXNoOiBJbnQsCiAgICAgICAgdmFsIGNvbG9yOiBTdHJpbmcsCiAgICAgICAgdmFsIHNpZGVQeDogSW50CiAgICApCgogICAgcHJpdmF0ZSB2YWwgcmVuZGVyTXV0ZXggPSBNdXRleCgpCiAgICBwcml2YXRlIHZhbCBjYWNoZSA9IG9iamVjdCA6IExydUNhY2hlPEtleSwgQml0bWFwPihtYXhCeXRlcy5jb2VyY2VBdExlYXN0KDEpKSB7CiAgICAgICAgb3ZlcnJpZGUgZnVuIHNpemVPZihrZXk6IEtleSwgdmFsdWU6IEJpdG1hcCk6IEludCA9IHZhbHVlLmFsbG9jYXRpb25CeXRlQ291bnQKICAgIH0KCiAgICBzdXNwZW5kIGZ1biBsb2FkKAogICAgICAgIGVudHJ5OiBCdWJibGVQYWNrYWdlTWFuYWdlci5FbnRyeSwKICAgICAgICBzaWRlUHg6IEludCwKICAgICAgICBpc05pZ2h0VGhlbWU6IEJvb2xlYW4KICAgICk6IEJpdG1hcD8gPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5EZWZhdWx0KSB7CiAgICAgICAgdmFsIGNvbmZpZyA9IGVudHJ5LmNvbmZpZwogICAgICAgIHZhbCBjb2xvciA9IGlmIChpc05pZ2h0VGhlbWUpIHsKICAgICAgICAgICAgY29uZmlnLm5pZ2h0Tm9ybWFsQ29sb3IKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBjb25maWcuZGF5Tm9ybWFsQ29sb3IKICAgICAgICB9Py50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfSA/OiBCdWJibGVQYWNrYWdlTWFuYWdlci5ERUZBVUxUX05PUk1BTF9DT0xPUgogICAgICAgIHZhbCBrZXkgPSBLZXkoCiAgICAgICAgICAgIGRpck5hbWUgPSBlbnRyeS5kaXJOYW1lLAogICAgICAgICAgICB1cGRhdGVkQXQgPSBtYXhPZihjb25maWcudXBkYXRlZEF0LCBlbnRyeS5yZW1vdGVVcGRhdGVkQXQpLAogICAgICAgICAgICBzdmdIYXNoID0gY29uZmlnLnN2Z1RlbXBsYXRlLmhhc2hDb2RlKCksCiAgICAgICAgICAgIHN2Z0xlbmd0aCA9IGNvbmZpZy5zdmdUZW1wbGF0ZS5sZW5ndGgsCiAgICAgICAgICAgIHJlc291cmNlc0hhc2ggPSBjb25maWcucmVzb3VyY2VzLmhhc2hDb2RlKCksCiAgICAgICAgICAgIGNvbG9yID0gY29sb3IsCiAgICAgICAgICAgIHNpZGVQeCA9IHNpZGVQeAogICAgICAgICkKICAgICAgICBjYWNoZS5nZXQoa2V5KSA/OiByZW5kZXJNdXRleC53aXRoTG9jayB7CiAgICAgICAgICAgIGNhY2hlLmdldChrZXkpID86IHJlbmRlcihlbnRyeSwgY29sb3IsIHNpZGVQeCk/LmFsc28gewogICAgICAgICAgICAgICAgY2FjaGUucHV0KGtleSwgaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVuZGVyKGVudHJ5OiBCdWJibGVQYWNrYWdlTWFuYWdlci5FbnRyeSwgY29sb3I6IFN0cmluZywgc2lkZVB4OiBJbnQpOiBCaXRtYXA/IHsKICAgICAgICBpZiAoc2lkZVB4IDw9IDApIHJldHVybiBudWxsCiAgICAgICAgdmFsIHN2ZyA9IGVudHJ5LmNvbmZpZy5zdmdUZW1wbGF0ZQogICAgICAgICAgICAucmVwbGFjZSgiXCR7Y29sb3J9IiwgY29sb3IpCiAgICAgICAgICAgIC5yZXBsYWNlKCJcJHtudW19IiwgIjEyIikKICAgICAgICByZXR1cm4gQnl0ZUFycmF5SW5wdXRTdHJlYW0oc3ZnLnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KSkudXNlIHsgaW5wdXQgLT4KICAgICAgICAgICAgdmFsIHJvb3QgPSBlbnRyeS5sb2NhbERpcgogICAgICAgICAgICBpZiAocm9vdCA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICBTdmdVdGlscy5jcmVhdGVCaXRtYXAoaW5wdXQsIHNpZGVQeCwgc2lkZVB4KQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgU3ZnVXRpbHMuY3JlYXRlQml0bWFwKAogICAgICAgICAgICAgICAgICAgIGlucHV0LAogICAgICAgICAgICAgICAgICAgIHNpZGVQeCwKICAgICAgICAgICAgICAgICAgICBzaWRlUHgsCiAgICAgICAgICAgICAgICAgICAgUGFja2FnZVN2Z1Jlc291cmNlUmVzb2x2ZXIocm9vdCwgZW50cnkuY29uZmlnLnJlc291cmNlcywgc2lkZVB4LCBzaWRlUHgpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgREVGQVVMVF9NQVhfQllURVMgPSA4ICogMTAyNCAqIDEwMjQKICAgIH0KfQo=
+package io.legado.app.ui.config
+
+import android.graphics.Bitmap
+import android.util.LruCache
+import io.legado.app.help.config.BubblePackageManager
+import io.legado.app.help.config.PackageSvgResourceResolver
+import io.legado.app.utils.SvgUtils
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
+import java.io.ByteArrayInputStream
+
+internal class BubblePreviewCache(
+    maxBytes: Int = DEFAULT_MAX_BYTES
+) {
+    private data class Key(
+        val dirName: String,
+        val updatedAt: Long,
+        val svgHash: Int,
+        val svgLength: Int,
+        val resourcesHash: Int,
+        val color: String,
+        val sidePx: Int
+    )
+
+    private val renderMutex = Mutex()
+    private val cache = object : LruCache<Key, Bitmap>(maxBytes.coerceAtLeast(1)) {
+        override fun sizeOf(key: Key, value: Bitmap): Int = value.allocationByteCount
+    }
+
+    suspend fun load(
+        entry: BubblePackageManager.Entry,
+        sidePx: Int,
+        isNightTheme: Boolean
+    ): Bitmap? = withContext(Dispatchers.Default) {
+        val config = entry.config
+        val color = if (isNightTheme) {
+            config.nightNormalColor
+        } else {
+            config.dayNormalColor
+        }?.takeIf { it.isNotBlank() } ?: BubblePackageManager.DEFAULT_NORMAL_COLOR
+        val key = Key(
+            dirName = entry.dirName,
+            updatedAt = maxOf(config.updatedAt, entry.remoteUpdatedAt),
+            svgHash = config.svgTemplate.hashCode(),
+            svgLength = config.svgTemplate.length,
+            resourcesHash = config.resources.hashCode(),
+            color = color,
+            sidePx = sidePx
+        )
+        cache.get(key) ?: renderMutex.withLock {
+            cache.get(key) ?: render(entry, color, sidePx)?.also {
+                cache.put(key, it)
+            }
+        }
+    }
+
+    private fun render(entry: BubblePackageManager.Entry, color: String, sidePx: Int): Bitmap? {
+        if (sidePx <= 0) return null
+        val svg = entry.config.svgTemplate
+            .replace("\${color}", color)
+            .replace("\${num}", "12")
+        return ByteArrayInputStream(svg.toByteArray(Charsets.UTF_8)).use { input ->
+            val root = entry.localDir
+            if (root == null) {
+                SvgUtils.createBitmap(input, sidePx, sidePx)
+            } else {
+                SvgUtils.createBitmap(
+                    input,
+                    sidePx,
+                    sidePx,
+                    PackageSvgResourceResolver(root, entry.config.resources, sidePx, sidePx)
+                )
+            }
+        }
+    }
+
+    private companion object {
+        const val DEFAULT_MAX_BYTES = 8 * 1024 * 1024
+    }
+}

@@ -1,1 +1,47 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMuSU8KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdAoKb2JqZWN0IEFpUmVhZEFsb3VkQmdtVG9vbCB7CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgVE9PTF9MSVNUX0JHTV9DQVRBTE9HID0gImxpc3RfcmVhZF9hbG91ZF9iZ21fY2F0YWxvZyIKCiAgICBmdW4gcmVzb2x2ZWRUb29scygpOiBMaXN0PEFpUmVzb2x2ZWRUb29sPiB7CiAgICAgICAgcmV0dXJuIGxpc3RPZigKICAgICAgICAgICAgQWlSZXNvbHZlZFRvb2woVE9PTF9MSVNUX0JHTV9DQVRBTE9HLCBsaXN0Q2F0YWxvZ0RlZmluaXRpb24oKSkgewogICAgICAgICAgICAgICAgbGlzdENhdGFsb2coKQogICAgICAgICAgICB9LAogICAgICAgICAgICBBaVJlc29sdmVkVG9vbCgKICAgICAgICAgICAgICAgIEFpUmVhZEFsb3VkQmdtU2VydmljZS5UT09MX0FTU0lHTl9CR01fUkFOR0VTLAogICAgICAgICAgICAgICAgQWlSZWFkQWxvdWRCZ21TZXJ2aWNlLmFzc2lnbm1lbnRUb29sRGVmaW5pdGlvbigpCiAgICAgICAgICAgICkgeyBhcmdzIC0+CiAgICAgICAgICAgICAgICBhc3NpZ25SYW5nZXMoYXJncykKICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBsaXN0Q2F0YWxvZ0RlZmluaXRpb24oKTogSlNPTk9iamVjdCB7CiAgICAgICAgcmV0dXJuIEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgIHB1dCgidHlwZSIsICJmdW5jdGlvbiIpCiAgICAgICAgICAgIHB1dCgiZnVuY3Rpb24iLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgcHV0KCJuYW1lIiwgVE9PTF9MSVNUX0JHTV9DQVRBTE9HKQogICAgICAgICAgICAgICAgcHV0KCJkZXNjcmlwdGlvbiIsICLor7vlj5bmnJfor7vmmbrog73pn7PpopHotYTmupDlupPvvIzov5Tlm57lj6/nlKjphY3kuZDlkozpn7PmlYjnmoQgdHJhY2tJZOOAgeWIhue7hOOAgeagh+etvuOAgeexu+Wei+WSjOaXtumVv++8jOS4jei/lOWbnuacrOWcsOaWh+S7tui3r+W+hOOAgiIpCiAgICAgICAgICAgICAgICBwdXQoInBhcmFtZXRlcnMiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJvYmplY3QiKQogICAgICAgICAgICAgICAgICAgIHB1dCgicHJvcGVydGllcyIsIEpTT05PYmplY3QoKSkKICAgICAgICAgICAgICAgICAgICBwdXQoImFkZGl0aW9uYWxQcm9wZXJ0aWVzIiwgZmFsc2UpCiAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICB9KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGxpc3RDYXRhbG9nKCk6IFN0cmluZyA9IHdpdGhDb250ZXh0KElPKSB7CiAgICAgICAgQWlSZWFkQWxvdWRCZ21TZXJ2aWNlLmNhdGFsb2dKc29uKCkudG9TdHJpbmcoKQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gYXNzaWduUmFuZ2VzKGFyZ3M6IEpTT05PYmplY3Q/KTogU3RyaW5nID0gd2l0aENvbnRleHQoSU8pIHsKICAgICAgICBBaVJlYWRBbG91ZEJnbVNlcnZpY2UudG9vbEFzc2lnbihhcmdzKQogICAgfQp9Cg==
+package io.legado.app.help.ai
+
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.withContext
+import org.json.JSONObject
+
+object AiReadAloudBgmTool {
+
+    private const val TOOL_LIST_BGM_CATALOG = "list_read_aloud_bgm_catalog"
+
+    fun resolvedTools(): List<AiResolvedTool> {
+        return listOf(
+            AiResolvedTool(TOOL_LIST_BGM_CATALOG, listCatalogDefinition()) {
+                listCatalog()
+            },
+            AiResolvedTool(
+                AiReadAloudBgmService.TOOL_ASSIGN_BGM_RANGES,
+                AiReadAloudBgmService.assignmentToolDefinition()
+            ) { args ->
+                assignRanges(args)
+            }
+        )
+    }
+
+    private fun listCatalogDefinition(): JSONObject {
+        return JSONObject().apply {
+            put("type", "function")
+            put("function", JSONObject().apply {
+                put("name", TOOL_LIST_BGM_CATALOG)
+                put("description", "读取朗读智能音频资源库，返回可用配乐和音效的 trackId、分组、标签、类型和时长，不返回本地文件路径。")
+                put("parameters", JSONObject().apply {
+                    put("type", "object")
+                    put("properties", JSONObject())
+                    put("additionalProperties", false)
+                })
+            })
+        }
+    }
+
+    private suspend fun listCatalog(): String = withContext(IO) {
+        AiReadAloudBgmService.catalogJson().toString()
+    }
+
+    private suspend fun assignRanges(args: JSONObject?): String = withContext(IO) {
+        AiReadAloudBgmService.toolAssign(args)
+    }
+}

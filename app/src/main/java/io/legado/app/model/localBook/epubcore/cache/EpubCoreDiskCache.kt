@@ -1,1 +1,121 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5jYWNoZQoKaW1wb3J0IGFuZHJvaWQudXRpbC5BdG9taWNGaWxlCmltcG9ydCBhbmRyb2lkeC5kb2N1bWVudGZpbGUucHJvdmlkZXIuRG9jdW1lbnRGaWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5Cb29rSGVscAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suZ2V0TG9jYWxVcmkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuRmlsZVV0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTUQ1VXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaXNDb250ZW50U2NoZW1lCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnJlYWRCeXRlc0xpbWl0ZWQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZnJvbUpzb25BcnJheQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbQppbXBvcnQgamF2YS51dGlsLnppcC5HWklQSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEudXRpbC56aXAuR1pJUE91dHB1dFN0cmVhbQoKb2JqZWN0IEVwdWJDb3JlRGlza0NhY2hlIHsKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBDb3JlU2NoZW1hVmVyc2lvbiA9IDgKICAgIHByaXZhdGUgY29uc3QgdmFsIFJvb3REaXJOYW1lID0gImVwdWJfY29yZSIKICAgIHByaXZhdGUgY29uc3QgdmFsIFN0cnVjdHVyZURpck5hbWUgPSAic3RydWN0dXJlIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTWF4SW5mbGF0ZWRDYWNoZUJ5dGVzID0gNjRMICogMTAyNEwgKiAxMDI0TAoKICAgIGZ1biBzb3VyY2VGaW5nZXJwcmludChib29rOiBCb29rKTogU3RyaW5nIHsKICAgICAgICB2YWwgdXJpID0gYm9vay5nZXRMb2NhbFVyaSgpCiAgICAgICAgcmV0dXJuIGlmICh1cmkuaXNDb250ZW50U2NoZW1lKCkpIHsKICAgICAgICAgICAgdmFsIGRvYyA9IHJ1bkNhdGNoaW5nIHsgRG9jdW1lbnRGaWxlLmZyb21TaW5nbGVVcmkoYXBwQ3R4LCB1cmkpIH0uZ2V0T3JOdWxsKCkKICAgICAgICAgICAgYnVpbGRTdHJpbmcgewogICAgICAgICAgICAgICAgYXBwZW5kKGJvb2suYm9va1VybCkKICAgICAgICAgICAgICAgIGFwcGVuZCgnfCcpLmFwcGVuZChib29rLm9yaWdpbk5hbWUpCiAgICAgICAgICAgICAgICBhcHBlbmQoJ3wnKS5hcHBlbmQodXJpKQogICAgICAgICAgICAgICAgYXBwZW5kKCd8JykuYXBwZW5kKGRvYz8ubGVuZ3RoKCkgPzogMEwpCiAgICAgICAgICAgICAgICBhcHBlbmQoJ3wnKS5hcHBlbmQoZG9jPy5sYXN0TW9kaWZpZWQoKSA/OiAwTCkKICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCBmaWxlID0gRmlsZSh1cmkucGF0aC5vckVtcHR5KCkpCiAgICAgICAgICAgIGJ1aWxkU3RyaW5nIHsKICAgICAgICAgICAgICAgIGFwcGVuZChib29rLmJvb2tVcmwpCiAgICAgICAgICAgICAgICBhcHBlbmQoJ3wnKS5hcHBlbmQoYm9vay5vcmlnaW5OYW1lKQogICAgICAgICAgICAgICAgYXBwZW5kKCd8JykuYXBwZW5kKGZpbGUuYWJzb2x1dGVQYXRoKQogICAgICAgICAgICAgICAgYXBwZW5kKCd8JykuYXBwZW5kKGZpbGUubGVuZ3RoKCkpCiAgICAgICAgICAgICAgICBhcHBlbmQoJ3wnKS5hcHBlbmQoZmlsZS5sYXN0TW9kaWZpZWQoKSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYm9va1NpZ25hdHVyZShib29rOiBCb29rKTogU3RyaW5nID0gYm9va1NpZ25hdHVyZShzb3VyY2VGaW5nZXJwcmludChib29rKSkKCiAgICBmdW4gYm9va1NpZ25hdHVyZShzb3VyY2VGaW5nZXJwcmludDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gIiRzb3VyY2VGaW5nZXJwcmludHxlcHViQ29yZVNjaGVtYT0kQ29yZVNjaGVtYVZlcnNpb24iCiAgICB9CgogICAgZnVuIHJlYWRDaGFwdGVyTGlzdChib29rQ2FjaGVEaXI6IEZpbGUsIGJvb2tTaWduYXR1cmU6IFN0cmluZyk6IExpc3Q8Qm9va0NoYXB0ZXI+PyB7CiAgICAgICAgdmFsIGZpbGUgPSBzdHJ1Y3R1cmVGaWxlKGJvb2tDYWNoZURpciwgYm9va1NpZ25hdHVyZSkKICAgICAgICBpZiAoIWhhc0F0b21pY0ZpbGUoZmlsZSkpIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIHJlYWRHemlwVGV4dChmaWxlKQogICAgICAgICAgICA/LmxldCB7IEdTT04uZnJvbUpzb25BcnJheTxCb29rQ2hhcHRlcj4oaXQpLmdldE9yTnVsbCgpIH0KICAgICAgICAgICAgPy50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfQogICAgfQoKICAgIGZ1biB3cml0ZUNoYXB0ZXJMaXN0KGJvb2tDYWNoZURpcjogRmlsZSwgYm9va1NpZ25hdHVyZTogU3RyaW5nLCBjaGFwdGVyczogTGlzdDxCb29rQ2hhcHRlcj4pIHsKICAgICAgICBpZiAoY2hhcHRlcnMuaXNFbXB0eSgpKSByZXR1cm4KICAgICAgICB3cml0ZUd6aXBUZXh0KHN0cnVjdHVyZUZpbGUoYm9va0NhY2hlRGlyLCBib29rU2lnbmF0dXJlKSwgR1NPTi50b0pzb24oY2hhcHRlcnMpKQogICAgfQoKICAgIGZ1biBjbGVhcihib29rQ2FjaGVEaXI6IEZpbGUpIHsKICAgICAgICBGaWxlVXRpbHMuZGVsZXRlKEZpbGUoYm9va0NhY2hlRGlyLCBSb290RGlyTmFtZSkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RydWN0dXJlRmlsZShib29rQ2FjaGVEaXI6IEZpbGUsIGJvb2tTaWduYXR1cmU6IFN0cmluZyk6IEZpbGUgewogICAgICAgIHJldHVybiBGaWxlKGJhc2VEaXIoYm9va0NhY2hlRGlyKSwgIiRTdHJ1Y3R1cmVEaXJOYW1lLyR7ZmlsZUhhc2goYm9va1NpZ25hdHVyZSl9Lmpzb24uZ3oiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGJhc2VEaXIoYm9va0NhY2hlRGlyOiBGaWxlKTogRmlsZSB7CiAgICAgICAgcmV0dXJuIEZpbGUoYm9va0NhY2hlRGlyLCBSb290RGlyTmFtZSkuYXBwbHkgeyBta2RpcnMoKSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmlsZUhhc2godmFsdWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIE1ENVV0aWxzLm1kNUVuY29kZTE2KHZhbHVlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlYWRHemlwVGV4dChmaWxlOiBGaWxlKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIGF0b21pY0ZpbGUgPSBBdG9taWNGaWxlKGZpbGUpCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgR1pJUElucHV0U3RyZWFtKGF0b21pY0ZpbGUub3BlblJlYWQoKSkudXNlIHsgaW5wdXQgLT4KICAgICAgICAgICAgICAgIGlucHV0LnJlYWRCeXRlc0xpbWl0ZWQoTWF4SW5mbGF0ZWRDYWNoZUJ5dGVzKS50b1N0cmluZyhDaGFyc2V0cy5VVEZfOCkKICAgICAgICAgICAgfQogICAgICAgIH0uZ2V0T3JFbHNlIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyBhdG9taWNGaWxlLmRlbGV0ZSgpIH0KICAgICAgICAgICAgbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBwcml2YXRlIGZ1biB3cml0ZUd6aXBUZXh0KGZpbGU6IEZpbGUsIGNvbnRlbnQ6IFN0cmluZykgewogICAgICAgIGZpbGUucGFyZW50RmlsZT8ubWtkaXJzKCkKICAgICAgICB2YWwgYXRvbWljRmlsZSA9IEF0b21pY0ZpbGUoZmlsZSkKICAgICAgICB2YXIgb3V0cHV0OiBGaWxlT3V0cHV0U3RyZWFtPyA9IG51bGwKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgc3RyZWFtID0gYXRvbWljRmlsZS5zdGFydFdyaXRlKCkKICAgICAgICAgICAgb3V0cHV0ID0gc3RyZWFtCiAgICAgICAgICAgIEdaSVBPdXRwdXRTdHJlYW0oc3RyZWFtKS5hcHBseSB7CiAgICAgICAgICAgICAgICB3cml0ZShjb250ZW50LnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KSkKICAgICAgICAgICAgICAgIGZpbmlzaCgpCiAgICAgICAgICAgICAgICBmbHVzaCgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXRvbWljRmlsZS5maW5pc2hXcml0ZShzdHJlYW0pCiAgICAgICAgICAgIG91dHB1dCA9IG51bGwKICAgICAgICB9IGNhdGNoIChfOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyBvdXRwdXQ/LmxldChhdG9taWNGaWxlOjpmYWlsV3JpdGUpIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaGFzQXRvbWljRmlsZShmaWxlOiBGaWxlKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGZpbGUuaXNGaWxlIHx8IEZpbGUoIiR7ZmlsZS5wYXRofS5iYWsiKS5pc0ZpbGUKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.cache
+
+import android.util.AtomicFile
+import androidx.documentfile.provider.DocumentFile
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.help.book.BookHelp
+import io.legado.app.help.book.getLocalUri
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.GSON
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.isContentScheme
+import io.legado.app.utils.readBytesLimited
+import io.legado.app.utils.fromJsonArray
+import splitties.init.appCtx
+import java.io.File
+import java.io.FileOutputStream
+import java.util.zip.GZIPInputStream
+import java.util.zip.GZIPOutputStream
+
+object EpubCoreDiskCache {
+
+    private const val CoreSchemaVersion = 8
+    private const val RootDirName = "epub_core"
+    private const val StructureDirName = "structure"
+    private const val MaxInflatedCacheBytes = 64L * 1024L * 1024L
+
+    fun sourceFingerprint(book: Book): String {
+        val uri = book.getLocalUri()
+        return if (uri.isContentScheme()) {
+            val doc = runCatching { DocumentFile.fromSingleUri(appCtx, uri) }.getOrNull()
+            buildString {
+                append(book.bookUrl)
+                append('|').append(book.originName)
+                append('|').append(uri)
+                append('|').append(doc?.length() ?: 0L)
+                append('|').append(doc?.lastModified() ?: 0L)
+            }
+        } else {
+            val file = File(uri.path.orEmpty())
+            buildString {
+                append(book.bookUrl)
+                append('|').append(book.originName)
+                append('|').append(file.absolutePath)
+                append('|').append(file.length())
+                append('|').append(file.lastModified())
+            }
+        }
+    }
+
+    fun bookSignature(book: Book): String = bookSignature(sourceFingerprint(book))
+
+    fun bookSignature(sourceFingerprint: String): String {
+        return "$sourceFingerprint|epubCoreSchema=$CoreSchemaVersion"
+    }
+
+    fun readChapterList(bookCacheDir: File, bookSignature: String): List<BookChapter>? {
+        val file = structureFile(bookCacheDir, bookSignature)
+        if (!hasAtomicFile(file)) return null
+        return readGzipText(file)
+            ?.let { GSON.fromJsonArray<BookChapter>(it).getOrNull() }
+            ?.takeIf { it.isNotEmpty() }
+    }
+
+    fun writeChapterList(bookCacheDir: File, bookSignature: String, chapters: List<BookChapter>) {
+        if (chapters.isEmpty()) return
+        writeGzipText(structureFile(bookCacheDir, bookSignature), GSON.toJson(chapters))
+    }
+
+    fun clear(bookCacheDir: File) {
+        FileUtils.delete(File(bookCacheDir, RootDirName))
+    }
+
+    private fun structureFile(bookCacheDir: File, bookSignature: String): File {
+        return File(baseDir(bookCacheDir), "$StructureDirName/${fileHash(bookSignature)}.json.gz")
+    }
+
+    private fun baseDir(bookCacheDir: File): File {
+        return File(bookCacheDir, RootDirName).apply { mkdirs() }
+    }
+
+    private fun fileHash(value: String): String {
+        return MD5Utils.md5Encode16(value)
+    }
+
+    private fun readGzipText(file: File): String? {
+        val atomicFile = AtomicFile(file)
+        return runCatching {
+            GZIPInputStream(atomicFile.openRead()).use { input ->
+                input.readBytesLimited(MaxInflatedCacheBytes).toString(Charsets.UTF_8)
+            }
+        }.getOrElse {
+            runCatching { atomicFile.delete() }
+            null
+        }
+    }
+
+    @Synchronized
+    private fun writeGzipText(file: File, content: String) {
+        file.parentFile?.mkdirs()
+        val atomicFile = AtomicFile(file)
+        var output: FileOutputStream? = null
+        try {
+            val stream = atomicFile.startWrite()
+            output = stream
+            GZIPOutputStream(stream).apply {
+                write(content.toByteArray(Charsets.UTF_8))
+                finish()
+                flush()
+            }
+            atomicFile.finishWrite(stream)
+            output = null
+        } catch (_: Throwable) {
+            runCatching { output?.let(atomicFile::failWrite) }
+        }
+    }
+
+    private fun hasAtomicFile(file: File): Boolean {
+        return file.isFile || File("${file.path}.bak").isFile
+    }
+}

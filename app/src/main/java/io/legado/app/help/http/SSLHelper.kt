@@ -1,1 +1,194 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cAoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQubmV0Lmh0dHAuWDUwOVRydXN0TWFuYWdlckV4dGVuc2lvbnMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHJpbnRPbkRlYnVnCgoKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuc2VjdXJpdHkuS2V5TWFuYWdlbWVudEV4Y2VwdGlvbgppbXBvcnQgamF2YS5zZWN1cml0eS5LZXlTdG9yZQppbXBvcnQgamF2YS5zZWN1cml0eS5Ob1N1Y2hBbGdvcml0aG1FeGNlcHRpb24KaW1wb3J0IGphdmEuc2VjdXJpdHkuU2VjdXJlUmFuZG9tCmltcG9ydCBqYXZhLnNlY3VyaXR5LmNlcnQuQ2VydGlmaWNhdGVFeGNlcHRpb24KaW1wb3J0IGphdmEuc2VjdXJpdHkuY2VydC5DZXJ0aWZpY2F0ZUZhY3RvcnkKaW1wb3J0IGphdmEuc2VjdXJpdHkuY2VydC5YNTA5Q2VydGlmaWNhdGUKaW1wb3J0IGphdmF4Lm5ldC5zc2wuKgoKQFN1cHByZXNzKCJ1bnVzZWQiKQpvYmplY3QgU1NMSGVscGVyIHsKCiAgICAvKioKICAgICAqIOS4uuS6huino+WGs+WuouaIt+err+S4jeS/oeS7u+acjeWKoeWZqOaVsOWtl+ivgeS5pueahOmXrumimO+8jAogICAgICog572R57uc5LiK5aSn6YOo5YiG55qE6Kej5Yaz5pa55qGI6YO95piv6K6p5a6i5oi356uv5LiN5a+56K+B5Lmm5YGa5Lu75L2V5qOA5p+l77yMCiAgICAgKiDov5nmmK/kuIDnp43mnInlvojlpKflronlhajmvI/mtJ7nmoTlip7ms5UKICAgICAqLwogICAgdmFsIHVuc2FmZVRydXN0TWFuYWdlcjogWDUwOVRydXN0TWFuYWdlciA9CiAgICAgICAgQFN1cHByZXNzTGludCgiQ3VzdG9tWDUwOVRydXN0TWFuYWdlciIpCiAgICAgICAgb2JqZWN0IDogWDUwOVRydXN0TWFuYWdlciB7CiAgICAgICAgICAgIEBTdXBwcmVzc0xpbnQoIlRydXN0QWxsWDUwOVRydXN0TWFuYWdlciIpCiAgICAgICAgICAgIEBUaHJvd3MoQ2VydGlmaWNhdGVFeGNlcHRpb246OmNsYXNzKQogICAgICAgICAgICBvdmVycmlkZSBmdW4gY2hlY2tDbGllbnRUcnVzdGVkKGNoYWluOiBBcnJheTxYNTA5Q2VydGlmaWNhdGU+LCBhdXRoVHlwZTogU3RyaW5nKSB7CiAgICAgICAgICAgICAgICAvL2RvIG5vdGhpbmfvvIzmjqXlj5fku7vmhI/lrqLmiLfnq6/or4HkuaYKICAgICAgICAgICAgfQoKICAgICAgICAgICAgQFN1cHByZXNzTGludCgiVHJ1c3RBbGxYNTA5VHJ1c3RNYW5hZ2VyIikKICAgICAgICAgICAgQFRocm93cyhDZXJ0aWZpY2F0ZUV4Y2VwdGlvbjo6Y2xhc3MpCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBjaGVja1NlcnZlclRydXN0ZWQoY2hhaW46IEFycmF5PFg1MDlDZXJ0aWZpY2F0ZT4sIGF1dGhUeXBlOiBTdHJpbmcpIHsKICAgICAgICAgICAgICAgIC8vZG8gbm90aGluZ++8jOaOpeWPl+S7u+aEj+WuouaIt+err+ivgeS5pgogICAgICAgICAgICB9CgogICAgICAgICAgICBmdW4gY2hlY2tTZXJ2ZXJUcnVzdGVkKGNoYWluOiBBcnJheTxYNTA5Q2VydGlmaWNhdGU+LCBhdXRoVHlwZTogU3RyaW5nLCBob3N0OiBTdHJpbmcpOiBMaXN0PFg1MDlDZXJ0aWZpY2F0ZT4gewogICAgICAgICAgICAgICAgcmV0dXJuIGNoYWluLnRvTGlzdCgpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBnZXRBY2NlcHRlZElzc3VlcnMoKTogQXJyYXk8WDUwOUNlcnRpZmljYXRlPiB7CiAgICAgICAgICAgICAgICByZXR1cm4gYXJyYXlPZigpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgdmFsIHVuc2FmZVRydXN0TWFuYWdlckV4dGVuc2lvbnMgYnkgbGF6eSB7CiAgICAgICAgWDUwOVRydXN0TWFuYWdlckV4dGVuc2lvbnModW5zYWZlVHJ1c3RNYW5hZ2VyKQogICAgfQoKICAgIHZhbCB1bnNhZmVTU0xTb2NrZXRGYWN0b3J5OiBTU0xTb2NrZXRGYWN0b3J5IGJ5IGxhenkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBzc2xDb250ZXh0ID0gU1NMQ29udGV4dC5nZXRJbnN0YW5jZSgiU1NMIikKICAgICAgICAgICAgc3NsQ29udGV4dC5pbml0KG51bGwsIGFycmF5T2YodW5zYWZlVHJ1c3RNYW5hZ2VyKSwgU2VjdXJlUmFuZG9tKCkpCiAgICAgICAgICAgIHNzbENvbnRleHQuc29ja2V0RmFjdG9yeQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICB0aHJvdyBSdW50aW1lRXhjZXB0aW9uKGUpCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog5q2k57G75piv55So5LqO5Li75py65ZCN6aqM6K+B55qE5Z+65o6l5Y+j44CCIOWcqOaPoeaJi+acn+mXtO+8jOWmguaenCBVUkwg55qE5Li75py65ZCN5ZKM5pyN5Yqh5Zmo55qE5qCH6K+G5Li75py65ZCN5LiN5Yy56YWN77yMCiAgICAgKiDliJnpqozor4HmnLrliLblj6/ku6Xlm57osIPmraTmjqXlj6PnmoTlrp7njrDnqIvluo/mnaXnoa7lrprmmK/lkKblupTor6XlhYHorrjmraTov57mjqXjgILnrZbnlaXlj6/ku6XmmK/ln7rkuo7or4HkuabnmoTmiJbkvp3otZbkuo7lhbbku5bpqozor4HmlrnmoYjjgIIKICAgICAqIOW9k+mqjOivgSBVUkwg5Li75py65ZCN5L2/55So55qE6buY6K6k6KeE5YiZ5aSx6LSl5pe25L2/55So6L+Z5Lqb5Zue6LCD44CC5aaC5p6c5Li75py65ZCN5piv5Y+v5o6l5Y+X55qE77yM5YiZ6L+U5ZueIHRydWUKICAgICAqLwogICAgdmFsIHVuc2FmZUhvc3RuYW1lVmVyaWZpZXI6IEhvc3RuYW1lVmVyaWZpZXIgPSBIb3N0bmFtZVZlcmlmaWVyIHsgXywgXyAtPiB0cnVlIH0KCiAgICBjbGFzcyBTU0xQYXJhbXMgewogICAgICAgIGxhdGVpbml0IHZhciBzU0xTb2NrZXRGYWN0b3J5OiBTU0xTb2NrZXRGYWN0b3J5CiAgICAgICAgbGF0ZWluaXQgdmFyIHRydXN0TWFuYWdlcjogWDUwOVRydXN0TWFuYWdlcgogICAgfQoKICAgIC8qKgogICAgICogaHR0cHPljZXlkJHorqTor4EKICAgICAqIOWPr+S7pemineWklumFjee9ruS/oeS7u+acjeWKoeerr+eahOivgeS5puetlueVpe+8jOWQpuWImem7mOiupOaYr+aMiUNB6K+B5Lmm5Y676aqM6K+B55qE77yM6Iul5LiN5pivQ0Hlj6/kv6Hku7vnmoTor4HkuabvvIzliJnml6Dms5XpgJrov4fpqozor4EKICAgICAqLwogICAgZnVuIGdldFNzbFNvY2tldEZhY3RvcnkodHJ1c3RNYW5hZ2VyOiBYNTA5VHJ1c3RNYW5hZ2VyKTogU1NMUGFyYW1zPyB7CiAgICAgICAgcmV0dXJuIGdldFNzbFNvY2tldEZhY3RvcnlCYXNlKHRydXN0TWFuYWdlciwgbnVsbCwgbnVsbCkKICAgIH0KCiAgICAvKioKICAgICAqIGh0dHBz5Y2V5ZCR6K6k6K+BCiAgICAgKiDnlKjlkKvmnInmnI3liqHnq6/lhazpkqXnmoTor4HkuabmoKHpqozmnI3liqHnq6/or4HkuaYKICAgICAqLwogICAgZnVuIGdldFNzbFNvY2tldEZhY3RvcnkodmFyYXJnIGNlcnRpZmljYXRlczogSW5wdXRTdHJlYW0pOiBTU0xQYXJhbXM/IHsKICAgICAgICByZXR1cm4gZ2V0U3NsU29ja2V0RmFjdG9yeUJhc2UobnVsbCwgbnVsbCwgbnVsbCwgKmNlcnRpZmljYXRlcykKICAgIH0KCiAgICAvKioKICAgICAqIGh0dHBz5Y+M5ZCR6K6k6K+BCiAgICAgKiBia3NGaWxlIOWSjCBwYXNzd29yZCAtPiDlrqLmiLfnq6/kvb/nlKhia3Por4HkuabmoKHpqozmnI3liqHnq6/or4HkuaYKICAgICAqIGNlcnRpZmljYXRlcyAtPiDnlKjlkKvmnInmnI3liqHnq6/lhazpkqXnmoTor4HkuabmoKHpqozmnI3liqHnq6/or4HkuaYKICAgICAqLwogICAgZnVuIGdldFNzbFNvY2tldEZhY3RvcnkoCiAgICAgICAgYmtzRmlsZTogSW5wdXRTdHJlYW0sCiAgICAgICAgcGFzc3dvcmQ6IFN0cmluZywKICAgICAgICB2YXJhcmcgY2VydGlmaWNhdGVzOiBJbnB1dFN0cmVhbQogICAgKTogU1NMUGFyYW1zPyB7CiAgICAgICAgcmV0dXJuIGdldFNzbFNvY2tldEZhY3RvcnlCYXNlKG51bGwsIGJrc0ZpbGUsIHBhc3N3b3JkLCAqY2VydGlmaWNhdGVzKQogICAgfQoKICAgIC8qKgogICAgICogaHR0cHPlj4zlkJHorqTor4EKICAgICAqIGJrc0ZpbGUg5ZKMIHBhc3N3b3JkIC0+IOWuouaIt+err+S9v+eUqGJrc+ivgeS5puagoemqjOacjeWKoeerr+ivgeS5pgogICAgICogWDUwOVRydXN0TWFuYWdlciAtPiDlpoLmnpzpnIDopoHoh6rlt7HmoKHpqozvvIzpgqPkuYjlj6/ku6Xoh6rlt7Hlrp7njrDnm7jlhbPmoKHpqozvvIzlpoLmnpzkuI3pnIDopoHoh6rlt7HmoKHpqozvvIzpgqPkuYjkvKBudWxs5Y2z5Y+vCiAgICAgKi8KICAgIGZ1biBnZXRTc2xTb2NrZXRGYWN0b3J5KAogICAgICAgIGJrc0ZpbGU6IElucHV0U3RyZWFtLAogICAgICAgIHBhc3N3b3JkOiBTdHJpbmcsCiAgICAgICAgdHJ1c3RNYW5hZ2VyOiBYNTA5VHJ1c3RNYW5hZ2VyCiAgICApOiBTU0xQYXJhbXM/IHsKICAgICAgICByZXR1cm4gZ2V0U3NsU29ja2V0RmFjdG9yeUJhc2UodHJ1c3RNYW5hZ2VyLCBia3NGaWxlLCBwYXNzd29yZCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZXRTc2xTb2NrZXRGYWN0b3J5QmFzZSgKICAgICAgICB0cnVzdE1hbmFnZXI6IFg1MDlUcnVzdE1hbmFnZXI/LAogICAgICAgIGJrc0ZpbGU6IElucHV0U3RyZWFtPywKICAgICAgICBwYXNzd29yZDogU3RyaW5nPywKICAgICAgICB2YXJhcmcgY2VydGlmaWNhdGVzOiBJbnB1dFN0cmVhbQogICAgKTogU1NMUGFyYW1zPyB7CiAgICAgICAgdmFsIHNzbFBhcmFtcyA9IFNTTFBhcmFtcygpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIGtleU1hbmFnZXJzID0gcHJlcGFyZUtleU1hbmFnZXIoYmtzRmlsZSwgcGFzc3dvcmQpCiAgICAgICAgICAgIHZhbCB0cnVzdE1hbmFnZXJzID0gcHJlcGFyZVRydXN0TWFuYWdlcigqY2VydGlmaWNhdGVzKQogICAgICAgICAgICB2YWwgbWFuYWdlcjogWDUwOVRydXN0TWFuYWdlciA9IHRydXN0TWFuYWdlciA/OiBjaG9vc2VUcnVzdE1hbmFnZXIodHJ1c3RNYW5hZ2VycykKICAgICAgICAgICAgLy8g5Yib5bu6VExT57G75Z6L55qEU1NMQ29udGV4dOWvueixoe+8jCB0aGF0IHVzZXMgb3VyIFRydXN0TWFuYWdlcgogICAgICAgICAgICB2YWwgc3NsQ29udGV4dCA9IFNTTENvbnRleHQuZ2V0SW5zdGFuY2UoIlRMUyIpCiAgICAgICAgICAgIC8vIOeUqOS4iumdouW+l+WIsOeahHRydXN0TWFuYWdlcnPliJ3lp4vljJZTU0xDb250ZXh077yM6L+Z5qC3c3NsQ29udGV4dOWwseS8muS/oeS7u2tleVN0b3Jl5Lit55qE6K+B5LmmCiAgICAgICAgICAgIC8vIOesrOS4gOS4quWPguaVsOaYr+aOiOadg+eahOWvhumSpeeuoeeQhuWZqO+8jOeUqOadpeaOiOadg+mqjOivge+8jOavlOWmguaOiOadg+iHquetvuWQjeeahOivgeS5pumqjOivgeOAguesrOS6jOS4quaYr+iiq+aOiOadg+eahOivgeS5pueuoeeQhuWZqO+8jOeUqOadpemqjOivgeacjeWKoeWZqOerr+eahOivgeS5pgogICAgICAgICAgICBzc2xDb250ZXh0LmluaXQoa2V5TWFuYWdlcnMsIGFycmF5T2Y8VHJ1c3RNYW5hZ2VyPihtYW5hZ2VyKSwgbnVsbCkKICAgICAgICAgICAgLy8g6YCa6L+Hc3NsQ29udGV4dOiOt+WPllNTTFNvY2tldEZhY3Rvcnnlr7nosaEKICAgICAgICAgICAgc3NsUGFyYW1zLnNTTFNvY2tldEZhY3RvcnkgPSBzc2xDb250ZXh0LnNvY2tldEZhY3RvcnkKICAgICAgICAgICAgc3NsUGFyYW1zLnRydXN0TWFuYWdlciA9IG1hbmFnZXIKICAgICAgICAgICAgcmV0dXJuIHNzbFBhcmFtcwogICAgICAgIH0gY2F0Y2ggKGU6IE5vU3VjaEFsZ29yaXRobUV4Y2VwdGlvbikgewogICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgfSBjYXRjaCAoZTogS2V5TWFuYWdlbWVudEV4Y2VwdGlvbikgewogICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcHJlcGFyZUtleU1hbmFnZXIoYmtzRmlsZTogSW5wdXRTdHJlYW0/LCBwYXNzd29yZDogU3RyaW5nPyk6IEFycmF5PEtleU1hbmFnZXI+PyB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgaWYgKGJrc0ZpbGUgPT0gbnVsbCB8fCBwYXNzd29yZCA9PSBudWxsKSByZXR1cm4gbnVsbAogICAgICAgICAgICB2YWwgY2xpZW50S2V5U3RvcmUgPSBLZXlTdG9yZS5nZXRJbnN0YW5jZSgiQktTIikKICAgICAgICAgICAgY2xpZW50S2V5U3RvcmUubG9hZChia3NGaWxlLCBwYXNzd29yZC50b0NoYXJBcnJheSgpKQogICAgICAgICAgICB2YWwga21mID0gS2V5TWFuYWdlckZhY3RvcnkuZ2V0SW5zdGFuY2UoS2V5TWFuYWdlckZhY3RvcnkuZ2V0RGVmYXVsdEFsZ29yaXRobSgpKQogICAgICAgICAgICBrbWYuaW5pdChjbGllbnRLZXlTdG9yZSwgcGFzc3dvcmQudG9DaGFyQXJyYXkoKSkKICAgICAgICAgICAgcmV0dXJuIGttZi5rZXlNYW5hZ2VycwogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcHJlcGFyZVRydXN0TWFuYWdlcih2YXJhcmcgY2VydGlmaWNhdGVzOiBJbnB1dFN0cmVhbSk6IEFycmF5PFRydXN0TWFuYWdlcj4gewogICAgICAgIHZhbCBjZXJ0aWZpY2F0ZUZhY3RvcnkgPSBDZXJ0aWZpY2F0ZUZhY3RvcnkuZ2V0SW5zdGFuY2UoIlguNTA5IikKICAgICAgICAvLyDliJvlu7rkuIDkuKrpu5jorqTnsbvlnovnmoRLZXlTdG9yZe+8jOWtmOWCqOaIkeS7rOS/oeS7u+eahOivgeS5pgogICAgICAgIHZhbCBrZXlTdG9yZSA9IEtleVN0b3JlLmdldEluc3RhbmNlKEtleVN0b3JlLmdldERlZmF1bHRUeXBlKCkpCiAgICAgICAga2V5U3RvcmUubG9hZChudWxsKQogICAgICAgIGZvciAoKGluZGV4LCBjZXJ0U3RyZWFtKSBpbiBjZXJ0aWZpY2F0ZXMud2l0aEluZGV4KCkpIHsKICAgICAgICAgICAgdmFsIGNlcnRpZmljYXRlQWxpYXMgPSBpbmRleC50b1N0cmluZygpCiAgICAgICAgICAgIC8vIOivgeS5puW3peWOguagueaNruivgeS5puaWh+S7tueahOa1geeUn+aIkOivgeS5piBjZXJ0CiAgICAgICAgICAgIHZhbCBjZXJ0ID0gY2VydGlmaWNhdGVGYWN0b3J5LmdlbmVyYXRlQ2VydGlmaWNhdGUoY2VydFN0cmVhbSkKICAgICAgICAgICAgLy8g5bCGIGNlcnQg5L2c5Li65Y+v5L+h6K+B5Lmm5pS+5YWl5Yiwa2V5U3RvcmXkuK0KICAgICAgICAgICAga2V5U3RvcmUuc2V0Q2VydGlmaWNhdGVFbnRyeShjZXJ0aWZpY2F0ZUFsaWFzLCBjZXJ0KQogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgY2VydFN0cmVhbS5jbG9zZSgpCiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IElPRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgLy/miJHku6zliJvlu7rkuIDkuKrpu5jorqTnsbvlnovnmoRUcnVzdE1hbmFnZXJGYWN0b3J5CiAgICAgICAgdmFsIHRtZiA9IFRydXN0TWFuYWdlckZhY3RvcnkuZ2V0SW5zdGFuY2UoVHJ1c3RNYW5hZ2VyRmFjdG9yeS5nZXREZWZhdWx0QWxnb3JpdGhtKCkpCiAgICAgICAgLy/nlKjmiJHku6zkuYvliY3nmoRrZXlTdG9yZeWunuS+i+WIneWni+WMllRydXN0TWFuYWdlckZhY3RvcnnvvIzov5nmoLd0bWblsLHkvJrkv6Hku7trZXlTdG9yZeS4reeahOivgeS5pgogICAgICAgIHRtZi5pbml0KGtleVN0b3JlKQogICAgICAgIC8v6YCa6L+HdG1m6I635Y+WVHJ1c3RNYW5hZ2Vy5pWw57uE77yMVHJ1c3RNYW5hZ2Vy5Lmf5Lya5L+h5Lu7a2V5U3RvcmXkuK3nmoTor4HkuaYKICAgICAgICByZXR1cm4gdG1mLnRydXN0TWFuYWdlcnMKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjaG9vc2VUcnVzdE1hbmFnZXIodHJ1c3RNYW5hZ2VyczogQXJyYXk8VHJ1c3RNYW5hZ2VyPik6IFg1MDlUcnVzdE1hbmFnZXIgewogICAgICAgIGZvciAodHJ1c3RNYW5hZ2VyIGluIHRydXN0TWFuYWdlcnMpIHsKICAgICAgICAgICAgaWYgKHRydXN0TWFuYWdlciBpcyBYNTA5VHJ1c3RNYW5hZ2VyKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1c3RNYW5hZ2VyCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdGhyb3cgTnVsbFBvaW50ZXJFeGNlcHRpb24oKQogICAgfQp9Cg==
+package io.legado.app.help.http
+
+import android.annotation.SuppressLint
+import android.net.http.X509TrustManagerExtensions
+import io.legado.app.utils.printOnDebug
+
+
+import java.io.IOException
+import java.io.InputStream
+import java.security.KeyManagementException
+import java.security.KeyStore
+import java.security.NoSuchAlgorithmException
+import java.security.SecureRandom
+import java.security.cert.CertificateException
+import java.security.cert.CertificateFactory
+import java.security.cert.X509Certificate
+import javax.net.ssl.*
+
+@Suppress("unused")
+object SSLHelper {
+
+    /**
+     * 为了解决客户端不信任服务器数字证书的问题，
+     * 网络上大部分的解决方案都是让客户端不对证书做任何检查，
+     * 这是一种有很大安全漏洞的办法
+     */
+    val unsafeTrustManager: X509TrustManager =
+        @SuppressLint("CustomX509TrustManager")
+        object : X509TrustManager {
+            @SuppressLint("TrustAllX509TrustManager")
+            @Throws(CertificateException::class)
+            override fun checkClientTrusted(chain: Array<X509Certificate>, authType: String) {
+                //do nothing，接受任意客户端证书
+            }
+
+            @SuppressLint("TrustAllX509TrustManager")
+            @Throws(CertificateException::class)
+            override fun checkServerTrusted(chain: Array<X509Certificate>, authType: String) {
+                //do nothing，接受任意客户端证书
+            }
+
+            fun checkServerTrusted(chain: Array<X509Certificate>, authType: String, host: String): List<X509Certificate> {
+                return chain.toList()
+            }
+
+            override fun getAcceptedIssuers(): Array<X509Certificate> {
+                return arrayOf()
+            }
+        }
+
+    val unsafeTrustManagerExtensions by lazy {
+        X509TrustManagerExtensions(unsafeTrustManager)
+    }
+
+    val unsafeSSLSocketFactory: SSLSocketFactory by lazy {
+        try {
+            val sslContext = SSLContext.getInstance("SSL")
+            sslContext.init(null, arrayOf(unsafeTrustManager), SecureRandom())
+            sslContext.socketFactory
+        } catch (e: Exception) {
+            throw RuntimeException(e)
+        }
+    }
+
+    /**
+     * 此类是用于主机名验证的基接口。 在握手期间，如果 URL 的主机名和服务器的标识主机名不匹配，
+     * 则验证机制可以回调此接口的实现程序来确定是否应该允许此连接。策略可以是基于证书的或依赖于其他验证方案。
+     * 当验证 URL 主机名使用的默认规则失败时使用这些回调。如果主机名是可接受的，则返回 true
+     */
+    val unsafeHostnameVerifier: HostnameVerifier = HostnameVerifier { _, _ -> true }
+
+    class SSLParams {
+        lateinit var sSLSocketFactory: SSLSocketFactory
+        lateinit var trustManager: X509TrustManager
+    }
+
+    /**
+     * https单向认证
+     * 可以额外配置信任服务端的证书策略，否则默认是按CA证书去验证的，若不是CA可信任的证书，则无法通过验证
+     */
+    fun getSslSocketFactory(trustManager: X509TrustManager): SSLParams? {
+        return getSslSocketFactoryBase(trustManager, null, null)
+    }
+
+    /**
+     * https单向认证
+     * 用含有服务端公钥的证书校验服务端证书
+     */
+    fun getSslSocketFactory(vararg certificates: InputStream): SSLParams? {
+        return getSslSocketFactoryBase(null, null, null, *certificates)
+    }
+
+    /**
+     * https双向认证
+     * bksFile 和 password -> 客户端使用bks证书校验服务端证书
+     * certificates -> 用含有服务端公钥的证书校验服务端证书
+     */
+    fun getSslSocketFactory(
+        bksFile: InputStream,
+        password: String,
+        vararg certificates: InputStream
+    ): SSLParams? {
+        return getSslSocketFactoryBase(null, bksFile, password, *certificates)
+    }
+
+    /**
+     * https双向认证
+     * bksFile 和 password -> 客户端使用bks证书校验服务端证书
+     * X509TrustManager -> 如果需要自己校验，那么可以自己实现相关校验，如果不需要自己校验，那么传null即可
+     */
+    fun getSslSocketFactory(
+        bksFile: InputStream,
+        password: String,
+        trustManager: X509TrustManager
+    ): SSLParams? {
+        return getSslSocketFactoryBase(trustManager, bksFile, password)
+    }
+
+    private fun getSslSocketFactoryBase(
+        trustManager: X509TrustManager?,
+        bksFile: InputStream?,
+        password: String?,
+        vararg certificates: InputStream
+    ): SSLParams? {
+        val sslParams = SSLParams()
+        try {
+            val keyManagers = prepareKeyManager(bksFile, password)
+            val trustManagers = prepareTrustManager(*certificates)
+            val manager: X509TrustManager = trustManager ?: chooseTrustManager(trustManagers)
+            // 创建TLS类型的SSLContext对象， that uses our TrustManager
+            val sslContext = SSLContext.getInstance("TLS")
+            // 用上面得到的trustManagers初始化SSLContext，这样sslContext就会信任keyStore中的证书
+            // 第一个参数是授权的密钥管理器，用来授权验证，比如授权自签名的证书验证。第二个是被授权的证书管理器，用来验证服务器端的证书
+            sslContext.init(keyManagers, arrayOf<TrustManager>(manager), null)
+            // 通过sslContext获取SSLSocketFactory对象
+            sslParams.sSLSocketFactory = sslContext.socketFactory
+            sslParams.trustManager = manager
+            return sslParams
+        } catch (e: NoSuchAlgorithmException) {
+            e.printOnDebug()
+        } catch (e: KeyManagementException) {
+            e.printOnDebug()
+        }
+        return null
+    }
+
+    private fun prepareKeyManager(bksFile: InputStream?, password: String?): Array<KeyManager>? {
+        try {
+            if (bksFile == null || password == null) return null
+            val clientKeyStore = KeyStore.getInstance("BKS")
+            clientKeyStore.load(bksFile, password.toCharArray())
+            val kmf = KeyManagerFactory.getInstance(KeyManagerFactory.getDefaultAlgorithm())
+            kmf.init(clientKeyStore, password.toCharArray())
+            return kmf.keyManagers
+        } catch (e: Exception) {
+            e.printOnDebug()
+        }
+        return null
+    }
+
+    private fun prepareTrustManager(vararg certificates: InputStream): Array<TrustManager> {
+        val certificateFactory = CertificateFactory.getInstance("X.509")
+        // 创建一个默认类型的KeyStore，存储我们信任的证书
+        val keyStore = KeyStore.getInstance(KeyStore.getDefaultType())
+        keyStore.load(null)
+        for ((index, certStream) in certificates.withIndex()) {
+            val certificateAlias = index.toString()
+            // 证书工厂根据证书文件的流生成证书 cert
+            val cert = certificateFactory.generateCertificate(certStream)
+            // 将 cert 作为可信证书放入到keyStore中
+            keyStore.setCertificateEntry(certificateAlias, cert)
+            try {
+                certStream.close()
+            } catch (e: IOException) {
+                e.printOnDebug()
+            }
+        }
+        //我们创建一个默认类型的TrustManagerFactory
+        val tmf = TrustManagerFactory.getInstance(TrustManagerFactory.getDefaultAlgorithm())
+        //用我们之前的keyStore实例初始化TrustManagerFactory，这样tmf就会信任keyStore中的证书
+        tmf.init(keyStore)
+        //通过tmf获取TrustManager数组，TrustManager也会信任keyStore中的证书
+        return tmf.trustManagers
+    }
+
+    private fun chooseTrustManager(trustManagers: Array<TrustManager>): X509TrustManager {
+        for (trustManager in trustManagers) {
+            if (trustManager is X509TrustManager) {
+                return trustManager
+            }
+        }
+        throw NullPointerException()
+    }
+}

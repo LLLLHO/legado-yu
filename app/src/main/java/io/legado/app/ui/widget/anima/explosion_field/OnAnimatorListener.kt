@@ -1,1 +1,8 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5hbmltYS5leHBsb3Npb25fZmllbGQKCmltcG9ydCBhbmRyb2lkLmFuaW1hdGlvbi5BbmltYXRvcgppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKCmludGVyZmFjZSBPbkFuaW1hdG9yTGlzdGVuZXIgewogICAgZnVuIG9uQW5pbWF0aW9uRW5kKGFuaW1hdG9yOiBBbmltYXRvciwgdmlldzogVmlldykKfQo=
+package io.legado.app.ui.widget.anima.explosion_field
+
+import android.animation.Animator
+import android.view.View
+
+interface OnAnimatorListener {
+    fun onAnimationEnd(animator: Animator, view: View)
+}

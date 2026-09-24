@@ -1,1 +1,68 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmRhdGEgY2xhc3MgQWlSZWFkQWxvdWRSb2xlUHJldmlld1NlZ21lbnQoCiAgICB2YWwgcGFyYWdyYXBoSW5kZXg6IEludCA9IDAsCiAgICB2YWwgc3RhcnQ6IEludCA9IDAsCiAgICB2YWwgZW5kOiBJbnQgPSAwLAogICAgdmFsIHRleHQ6IFN0cmluZyA9ICIiLAogICAgdmFsIHJvbGVUeXBlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjaGFyYWN0ZXJOYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjaGFyYWN0ZXJJZDogTG9uZyA9IDBMLAogICAgdmFsIG1hdGNoZWRDaGFyYWN0ZXI6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBlbW90aW9uTmFtZTogU3RyaW5nID0gIiIsCiAgICB2YWwgZW1vdGlvblRhZzogU3RyaW5nID0gIiIsCiAgICB2YWwgc3BlYWtlck5hbWU6IFN0cmluZyA9ICIiLAogICAgdmFsIHRvbmVJRDogU3RyaW5nID0gIiIsCiAgICB2YWwgZ3JvdXBOYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBlbmdpbmVUeXBlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjb25maWRlbmNlOiBEb3VibGUgPSAwLjAsCiAgICB2YWwgc291cmNlOiBTdHJpbmcgPSAiIgopIHsKICAgIHZhbCBrZXk6IFN0cmluZwogICAgICAgIGdldCgpID0gIiRwYXJhZ3JhcGhJbmRleDokc3RhcnQ6JGVuZCIKfQoKZGF0YSBjbGFzcyBBaVJlYWRBbG91ZFJvbGVTdGF0ZSgKICAgIHZhbCBib29rVXJsOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjaGFwdGVySW5kZXg6IEludCA9IDAsCiAgICB2YWwgY2hhcHRlclRpdGxlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBzdGFnZTogU3RyaW5nID0gU1RBR0VfQ1VSUkVOVCwKICAgIHZhbCBzdGF0dXM6IFN0cmluZyA9IFNUQVRVU19JRExFLAogICAgdmFsIG1lc3NhZ2U6IFN0cmluZyA9ICIiLAogICAgdmFsIHBhcmFncmFwaENvdW50OiBJbnQgPSAwLAogICAgdmFsIHNlZ21lbnRDb3VudDogSW50ID0gMCwKICAgIHZhbCBjcmVhdGVkQ2hhcmFjdGVyQ291bnQ6IEludCA9IDAsCiAgICB2YWwgbmV3Q2hhcmFjdGVyQ2FuZGlkYXRlQ291bnQ6IEludCA9IDAsCiAgICB2YWwgcHJldmlld1NvdXJjZTogU3RyaW5nID0gU09VUkNFX05PTkUsCiAgICB2YWwgcHJldmlld1NlZ21lbnRzOiBMaXN0PEFpUmVhZEFsb3VkUm9sZVByZXZpZXdTZWdtZW50PiA9IGVtcHR5TGlzdCgpLAogICAgdmFsIGVsYXBzZWRNaWxsaXM6IExvbmcgPSAwTCwKICAgIHZhbCByZXF1ZXN0Q291bnQ6IEludCA9IDAsCiAgICB2YWwgaW5wdXRUb2tlbnM6IEludCA9IDAsCiAgICB2YWwgb3V0cHV0VG9rZW5zOiBJbnQgPSAwLAogICAgdmFsIHRvdGFsVG9rZW5zOiBJbnQgPSAwLAogICAgdmFsIGNhY2hlZElucHV0VG9rZW5zOiBJbnQgPSAwLAogICAgdmFsIGVycm9yOiBTdHJpbmcgPSAiIgopIHsKICAgIHZhbCBydW5uaW5nOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSBzdGF0dXMgPT0gU1RBVFVTX1JVTk5JTkcKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgU1RBR0VfQ1VSUkVOVCA9ICJjdXJyZW50IgogICAgICAgIGNvbnN0IHZhbCBTVEFHRV9ORVhUID0gIm5leHQiCgogICAgICAgIGNvbnN0IHZhbCBTVEFUVVNfSURMRSA9ICJpZGxlIgogICAgICAgIGNvbnN0IHZhbCBTVEFUVVNfUlVOTklORyA9ICJydW5uaW5nIgogICAgICAgIGNvbnN0IHZhbCBTVEFUVVNfU1VDQ0VTUyA9ICJzdWNjZXNzIgogICAgICAgIGNvbnN0IHZhbCBTVEFUVVNfRkFMTEJBQ0sgPSAiZmFsbGJhY2siCiAgICAgICAgY29uc3QgdmFsIFNUQVRVU19GQUlMRUQgPSAiZmFpbGVkIgogICAgICAgIGNvbnN0IHZhbCBTVEFUVVNfU0tJUFBFRCA9ICJza2lwcGVkIgoKICAgICAgICBjb25zdCB2YWwgU09VUkNFX05PTkUgPSAibm9uZSIKICAgICAgICBjb25zdCB2YWwgU09VUkNFX0FJID0gImFpIgogICAgICAgIGNvbnN0IHZhbCBTT1VSQ0VfUlVMRSA9ICJydWxlIgogICAgICAgIGNvbnN0IHZhbCBTT1VSQ0VfQUlfQ09ORklSTSA9ICJhaV9jb25maXJtIgogICAgICAgIGNvbnN0IHZhbCBTT1VSQ0VfQ0FDSEUgPSAiY2FjaGUiCiAgICAgICAgY29uc3QgdmFsIFNPVVJDRV9GQUxMQkFDSyA9ICJmYWxsYmFjayIKICAgICAgICBjb25zdCB2YWwgU09VUkNFX1JFU09MVkVEID0gInJlc29sdmVkIgogICAgfQp9Cg==
+package io.legado.app.help.ai
+
+data class AiReadAloudRolePreviewSegment(
+    val paragraphIndex: Int = 0,
+    val start: Int = 0,
+    val end: Int = 0,
+    val text: String = "",
+    val roleType: String = "",
+    val characterName: String = "",
+    val characterId: Long = 0L,
+    val matchedCharacter: Boolean = false,
+    val emotionName: String = "",
+    val emotionTag: String = "",
+    val speakerName: String = "",
+    val toneID: String = "",
+    val groupName: String = "",
+    val engineType: String = "",
+    val confidence: Double = 0.0,
+    val source: String = ""
+) {
+    val key: String
+        get() = "$paragraphIndex:$start:$end"
+}
+
+data class AiReadAloudRoleState(
+    val bookUrl: String = "",
+    val chapterIndex: Int = 0,
+    val chapterTitle: String = "",
+    val stage: String = STAGE_CURRENT,
+    val status: String = STATUS_IDLE,
+    val message: String = "",
+    val paragraphCount: Int = 0,
+    val segmentCount: Int = 0,
+    val createdCharacterCount: Int = 0,
+    val newCharacterCandidateCount: Int = 0,
+    val previewSource: String = SOURCE_NONE,
+    val previewSegments: List<AiReadAloudRolePreviewSegment> = emptyList(),
+    val elapsedMillis: Long = 0L,
+    val requestCount: Int = 0,
+    val inputTokens: Int = 0,
+    val outputTokens: Int = 0,
+    val totalTokens: Int = 0,
+    val cachedInputTokens: Int = 0,
+    val error: String = ""
+) {
+    val running: Boolean
+        get() = status == STATUS_RUNNING
+
+    companion object {
+        const val STAGE_CURRENT = "current"
+        const val STAGE_NEXT = "next"
+
+        const val STATUS_IDLE = "idle"
+        const val STATUS_RUNNING = "running"
+        const val STATUS_SUCCESS = "success"
+        const val STATUS_FALLBACK = "fallback"
+        const val STATUS_FAILED = "failed"
+        const val STATUS_SKIPPED = "skipped"
+
+        const val SOURCE_NONE = "none"
+        const val SOURCE_AI = "ai"
+        const val SOURCE_RULE = "rule"
+        const val SOURCE_AI_CONFIRM = "ai_confirm"
+        const val SOURCE_CACHE = "cache"
+        const val SOURCE_FALLBACK = "fallback"
+        const val SOURCE_RESOLVED = "resolved"
+    }
+}

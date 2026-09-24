@@ -1,1 +1,96 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZURpc3BhdGNoZXIKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVN0YXJ0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Kb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5kZWxheQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmVuc3VyZUFjdGl2ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CgovKiogT3duZWQgYnkgdGhlIHJlYWRlcidzIG1haW4gdGhyZWFkOyBvbmx5IGNoYXB0ZXIgcHJlcGFyYXRpb24gcnVucyBvbiBJTy4gKi8KaW50ZXJuYWwgY2xhc3MgRXB1YkRpcmVjdFByZWZldGNoU2NoZWR1bGVyPFQgOiBBbnk+KAogICAgcHJpdmF0ZSB2YWwgc2NvcGU6IENvcm91dGluZVNjb3BlLAogICAgcHJpdmF0ZSB2YWwgbm93TWlsbGlzOiAoKSAtPiBMb25nLAogICAgcHJpdmF0ZSB2YWwgZGlzcGF0Y2hlcjogQ29yb3V0aW5lRGlzcGF0Y2hlciA9IERpc3BhdGNoZXJzLklPLAogICAgcHJpdmF0ZSB2YWwgcmV0cnlEZWxheU1pbGxpczogTG9uZyA9IDNfMDAwTCwKICAgIHByaXZhdGUgdmFsIHdhaXRCZWZvcmVQcmVwYXJhdGlvbjogc3VzcGVuZCAoTG9uZykgLT4gVW5pdCA9IHsgZGVsYXkoaXQpIH0KKSB7CiAgICBwcml2YXRlIGNsYXNzIFBsYW48VD4oCiAgICAgICAgdmFsIG93bmVyOiBBbnksCiAgICAgICAgdmFsIGNhbmRpZGF0ZXM6IFNldDxJbnQ+LAogICAgICAgIHZhbCBvblByZXBhcmVkOiAoSW50LCBUKSAtPiBVbml0LAogICAgICAgIHZhbCBvbkZhaWx1cmU6IChJbnQsIFRocm93YWJsZSkgLT4gVW5pdAogICAgKQoKICAgIHByaXZhdGUgY2xhc3MgVGFzayh2YWwgb3duZXI6IEFueSkgewogICAgICAgIGxhdGVpbml0IHZhciBqb2I6IEpvYgogICAgfQoKICAgIHByaXZhdGUgdmFyIHBsYW46IFBsYW48VD4/ID0gbnVsbAogICAgcHJpdmF0ZSB2YWwgdGFza3MgPSBtdXRhYmxlTWFwT2Y8SW50LCBUYXNrPigpCiAgICBwcml2YXRlIHZhbCBhdHRlbXB0ZWRBdCA9IG11dGFibGVNYXBPZjxJbnQsIExvbmc+KCkKCiAgICBmdW4gc2NoZWR1bGUoCiAgICAgICAgb3duZXI6IEFueSwKICAgICAgICBjYW5kaWRhdGVzOiBMaXN0PEludD4sCiAgICAgICAgc3RhZ2dlck1pbGxpczogTG9uZywKICAgICAgICBpc1ByZXBhcmVkOiAoSW50KSAtPiBCb29sZWFuLAogICAgICAgIHByZXBhcmU6IHN1c3BlbmQgKEludCkgLT4gVCwKICAgICAgICBvblByZXBhcmVkOiAoSW50LCBUKSAtPiBVbml0LAogICAgICAgIG9uRmFpbHVyZTogKEludCwgVGhyb3dhYmxlKSAtPiBVbml0CiAgICApIHsKICAgICAgICBpZiAocGxhbj8ub3duZXIgIT0gb3duZXIpIGNhbmNlbCgpCiAgICAgICAgdmFsIHdhbnRlZCA9IGNhbmRpZGF0ZXMudG9TZXQoKQogICAgICAgIHBsYW4gPSBQbGFuKG93bmVyLCB3YW50ZWQsIG9uUHJlcGFyZWQsIG9uRmFpbHVyZSkKICAgICAgICB0YXNrcy5rZXlzLmZpbHRlciB7IGl0ICFpbiB3YW50ZWQgfS5mb3JFYWNoIHsgdGFza3MucmVtb3ZlKGl0KT8uam9iPy5jYW5jZWwoKSB9CiAgICAgICAgYXR0ZW1wdGVkQXQua2V5cy5yZXRhaW5BbGwod2FudGVkKQogICAgICAgIGNhbmRpZGF0ZXMuZGlzdGluY3QoKS5mb3JFYWNoSW5kZXhlZCB7IG9yZGVyLCBpbmRleCAtPgogICAgICAgICAgICBpZiAoaW5kZXggaW4gdGFza3MgfHwgaXNQcmVwYXJlZChpbmRleCkpIHJldHVybkBmb3JFYWNoSW5kZXhlZAogICAgICAgICAgICB2YWwgbm93ID0gbm93TWlsbGlzKCkKICAgICAgICAgICAgaWYgKGF0dGVtcHRlZEF0W2luZGV4XT8ubGV0IHsgbm93IC0gaXQgPCByZXRyeURlbGF5TWlsbGlzIH0gPT0gdHJ1ZSkgcmV0dXJuQGZvckVhY2hJbmRleGVkCiAgICAgICAgICAgIHZhbCB0YXNrID0gVGFzayhvd25lcikKICAgICAgICAgICAgdGFza3NbaW5kZXhdID0gdGFzawogICAgICAgICAgICB0YXNrLmpvYiA9IHNjb3BlLmxhdW5jaChzdGFydCA9IENvcm91dGluZVN0YXJ0LkxBWlkpIHsKICAgICAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKG9yZGVyID4gMCAmJiBzdGFnZ2VyTWlsbGlzID4gMCkgewogICAgICAgICAgICAgICAgICAgICAgICB3YWl0QmVmb3JlUHJlcGFyYXRpb24oc3RhZ2dlck1pbGxpcy5jb2VyY2VBdE1vc3QoTG9uZy5NQVhfVkFMVUUgLyBvcmRlcikgKiBvcmRlcikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgICAgICAgICBpZiAoY3VycmVudFBsYW4oaW5kZXgsIHRhc2spICE9IG51bGwpIGF0dGVtcHRlZEF0W2luZGV4XSA9IG5vd01pbGxpcygpCiAgICAgICAgICAgICAgICAgICAgdmFsIHJlc3VsdCA9IHdpdGhDb250ZXh0KGRpc3BhdGNoZXIpIHsgcHJlcGFyZShpbmRleCkgfQogICAgICAgICAgICAgICAgICAgIGVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgICAgICAgICAgY3VycmVudFBsYW4oaW5kZXgsIHRhc2spPy5vblByZXBhcmVkPy5pbnZva2UoaW5kZXgsIHJlc3VsdCkKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGNhbmNlbGxlZDogQ2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgdGhyb3cgY2FuY2VsbGVkCiAgICAgICAgICAgICAgICB9IGNhdGNoIChlcnJvcjogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgY3VycmVudFBsYW4oaW5kZXgsIHRhc2spPy5vbkZhaWx1cmU/Lmludm9rZShpbmRleCwgZXJyb3IpCiAgICAgICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgICAgIGlmICh0YXNrc1tpbmRleF0gPT09IHRhc2spIHRhc2tzLnJlbW92ZShpbmRleCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB0YXNrLmpvYi5zdGFydCgpCiAgICAgICAgfQogICAgfQoKICAgIC8qKiBUaGUgZm9yZWdyb3VuZCBjYW4gam9pbiB0aGlzIHNlc3Npb24gbG9hZCBldmVuIHdoZW4gb3RoZXIgcHJlZmV0Y2hlcyBhcmUgY2FuY2VsbGVkLiAqLwogICAgZnVuIGhhbmRvZmYoY2hhcHRlckluZGV4OiBJbnQpIHsKICAgICAgICB0YXNrcy5yZW1vdmUoY2hhcHRlckluZGV4KQogICAgICAgIGF0dGVtcHRlZEF0LnJlbW92ZShjaGFwdGVySW5kZXgpCiAgICB9CgogICAgZnVuIGNhbmNlbCgpIHsKICAgICAgICB2YWwgY2FuY2VsbGVkID0gdGFza3MudmFsdWVzLnRvTGlzdCgpCiAgICAgICAgdGFza3MuY2xlYXIoKQogICAgICAgIGF0dGVtcHRlZEF0LmNsZWFyKCkKICAgICAgICBwbGFuID0gbnVsbAogICAgICAgIGNhbmNlbGxlZC5mb3JFYWNoIHsgaXQuam9iLmNhbmNlbCgpIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjdXJyZW50UGxhbihpbmRleDogSW50LCB0YXNrOiBUYXNrKTogUGxhbjxUPj8gPSBwbGFuPy50YWtlSWYgewogICAgICAgIHRhc2tzW2luZGV4XSA9PT0gdGFzayAmJiBpdC5vd25lciA9PSB0YXNrLm93bmVyICYmIGluZGV4IGluIGl0LmNhbmRpZGF0ZXMKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.CoroutineStart
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+/** Owned by the reader's main thread; only chapter preparation runs on IO. */
+internal class EpubDirectPrefetchScheduler<T : Any>(
+    private val scope: CoroutineScope,
+    private val nowMillis: () -> Long,
+    private val dispatcher: CoroutineDispatcher = Dispatchers.IO,
+    private val retryDelayMillis: Long = 3_000L,
+    private val waitBeforePreparation: suspend (Long) -> Unit = { delay(it) }
+) {
+    private class Plan<T>(
+        val owner: Any,
+        val candidates: Set<Int>,
+        val onPrepared: (Int, T) -> Unit,
+        val onFailure: (Int, Throwable) -> Unit
+    )
+
+    private class Task(val owner: Any) {
+        lateinit var job: Job
+    }
+
+    private var plan: Plan<T>? = null
+    private val tasks = mutableMapOf<Int, Task>()
+    private val attemptedAt = mutableMapOf<Int, Long>()
+
+    fun schedule(
+        owner: Any,
+        candidates: List<Int>,
+        staggerMillis: Long,
+        isPrepared: (Int) -> Boolean,
+        prepare: suspend (Int) -> T,
+        onPrepared: (Int, T) -> Unit,
+        onFailure: (Int, Throwable) -> Unit
+    ) {
+        if (plan?.owner != owner) cancel()
+        val wanted = candidates.toSet()
+        plan = Plan(owner, wanted, onPrepared, onFailure)
+        tasks.keys.filter { it !in wanted }.forEach { tasks.remove(it)?.job?.cancel() }
+        attemptedAt.keys.retainAll(wanted)
+        candidates.distinct().forEachIndexed { order, index ->
+            if (index in tasks || isPrepared(index)) return@forEachIndexed
+            val now = nowMillis()
+            if (attemptedAt[index]?.let { now - it < retryDelayMillis } == true) return@forEachIndexed
+            val task = Task(owner)
+            tasks[index] = task
+            task.job = scope.launch(start = CoroutineStart.LAZY) {
+                try {
+                    if (order > 0 && staggerMillis > 0) {
+                        waitBeforePreparation(staggerMillis.coerceAtMost(Long.MAX_VALUE / order) * order)
+                    }
+                    ensureActive()
+                    if (currentPlan(index, task) != null) attemptedAt[index] = nowMillis()
+                    val result = withContext(dispatcher) { prepare(index) }
+                    ensureActive()
+                    currentPlan(index, task)?.onPrepared?.invoke(index, result)
+                } catch (cancelled: CancellationException) {
+                    throw cancelled
+                } catch (error: Exception) {
+                    currentPlan(index, task)?.onFailure?.invoke(index, error)
+                } finally {
+                    if (tasks[index] === task) tasks.remove(index)
+                }
+            }
+            task.job.start()
+        }
+    }
+
+    /** The foreground can join this session load even when other prefetches are cancelled. */
+    fun handoff(chapterIndex: Int) {
+        tasks.remove(chapterIndex)
+        attemptedAt.remove(chapterIndex)
+    }
+
+    fun cancel() {
+        val cancelled = tasks.values.toList()
+        tasks.clear()
+        attemptedAt.clear()
+        plan = null
+        cancelled.forEach { it.job.cancel() }
+    }
+
+    private fun currentPlan(index: Int, task: Task): Plan<T>? = plan?.takeIf {
+        tasks[index] === task && it.owner == task.owner && index in it.candidates
+    }
+}

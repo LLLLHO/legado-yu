@@ -1,1 +1,140 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS5lbnRpdGllcy5LRjZTZWN0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzLk1vYmlFbnRyeUhlYWRlcnMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkuZW50aXRpZXMuTkNYCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzLlRPQwppbXBvcnQgamF2YS5uaW8uQ2hhckJ1ZmZlcgoKCi8qKgogKiBLaW5kbGUgRm9ybWF0IDYgQm9vawogKi8KY2xhc3MgS0Y2Qm9vaygKICAgIHBkYkZpbGU6IFBEQkZpbGUsCiAgICBoZWFkZXJzOiBNb2JpRW50cnlIZWFkZXJzLAogICAga2Y4Qm91bmRhcnlPZmZzZXQ6IEludCwKICAgIHJlc291cmNlU3RhcnQ6IEludAopIDogTW9iaUJvb2socGRiRmlsZSwgaGVhZGVycywga2Y4Qm91bmRhcnlPZmZzZXQsIHJlc291cmNlU3RhcnQpIHsKCiAgICBsYXRlaW5pdCB2YXIgc2VjdGlvbnM6IExpc3Q8S0Y2U2VjdGlvbj4KICAgIGxhdGVpbml0IHZhciBzZWN0aW9uSWRNYXA6IExpbmtlZEhhc2hNYXA8SW50LCBBcnJheUxpc3Q8VE9DPj4KCiAgICBpbml0IHsKICAgICAgICBwcm9jZXNzU2VjdGlvbnMoKQogICAgICAgIHByb2Nlc3NOQ1goKQogICAgICAgIHByb2Nlc3NTZWN0aW9uc01hcCgpCiAgICB9CgogICAgZnVuIGdldFJlc291cmNlQnlIcmVmKGhyZWY6IFN0cmluZyk6IEJ5dGVBcnJheT8gewogICAgICAgIHZhbCByZWNpbmRleCA9IGhyZWYuc3Vic3RyaW5nQWZ0ZXIoInJlY2luZGV4OiIpLnRvSW50T3JOdWxsKCkgPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gZ2V0UmVzb3VyY2UocmVjaW5kZXggLSAxKS5hcnJheSgpCiAgICB9CgogICAgZnVuIGdldFNlY3Rpb25UZXh0KHNlY3Rpb246IEtGNlNlY3Rpb24pOiBTdHJpbmcgewogICAgICAgIHZhbCBpbnB1dFN0cmVhbSA9IGdldFRleHRSZWNvcmRJbnB1dFN0cmVhbSgpCiAgICAgICAgdmFsIGJ5dGVBcnJheSA9IEJ5dGVBcnJheShzZWN0aW9uLmxlbmd0aCkKICAgICAgICBpbnB1dFN0cmVhbS5za2lwKHNlY3Rpb24uc3RhcnQudG9Mb25nKCkpCiAgICAgICAgaW5wdXRTdHJlYW0ucmVhZChieXRlQXJyYXkpCiAgICAgICAgcmV0dXJuIFN0cmluZyhieXRlQXJyYXksIGNoYXJzZXQpCiAgICB9CgogICAgZnVuIGdldFNlY3Rpb25CeUhyZWYoaHJlZjogU3RyaW5nKTogS0Y2U2VjdGlvbj8gewogICAgICAgIHZhbCBpbmRleCA9IGdldEluZGV4QnlIcmVmKGhyZWYpCiAgICAgICAgcmV0dXJuIHNlY3Rpb25zLmdldE9yTnVsbChpbmRleCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwcm9jZXNzU2VjdGlvbnNNYXAoKSB7CiAgICAgICAgc2VjdGlvbklkTWFwID0gbGlua2VkTWFwT2YoKQogICAgICAgIGlmICh0b2MgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgZnVuIGZtYXAoaXRlbTogVE9DKSB7CiAgICAgICAgICAgIHZhbCBpbmRleCA9IGdldEluZGV4QnlIcmVmKGl0ZW0uaHJlZikKICAgICAgICAgICAgaWYgKGluZGV4ID09IC0xKSByZXR1cm4KICAgICAgICAgICAgdmFsIGFycmF5ID0gc2VjdGlvbklkTWFwLmdldE9yUHV0KGluZGV4KSB7IGFycmF5TGlzdE9mKCkgfQogICAgICAgICAgICBhcnJheS5hZGQoaXRlbSkKICAgICAgICAgICAgaXRlbS5zdWJpdGVtcz8uZm9yRWFjaCg6OmZtYXApCiAgICAgICAgfQogICAgICAgIHRvYyEhLmZvckVhY2goOjpmbWFwKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldEluZGV4QnlIcmVmKGhyZWY6IFN0cmluZyk6IEludCB7CiAgICAgICAgdmFsIGZpbGVwb3MgPSBocmVmLnN1YnN0cmluZ0FmdGVyKCJmaWxlcG9zOiIpLnRvSW50T3JOdWxsKCkgPzogcmV0dXJuIC0xCiAgICAgICAgcmV0dXJuIHNlY3Rpb25zLmluZGV4T2ZGaXJzdCB7IGl0LmVuZCA+IGZpbGVwb3MgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHByb2Nlc3NOQ1goKSB7CiAgICAgICAgdmFsIG5jeCA9IGdldE5DWCgpID86IHJldHVybgogICAgICAgIGZ1biBmbWFwKGl0ZW06IE5DWCk6IFRPQyB7CiAgICAgICAgICAgIHZhbCBmaWxlcG9zID0gaXRlbS5vZmZzZXQhIQogICAgICAgICAgICB2YWwgaHJlZiA9ICJmaWxlcG9zOiR7ZmlsZXBvcy50b1N0cmluZygpLnBhZFN0YXJ0KDEwLCAnMCcpfSIKICAgICAgICAgICAgcmV0dXJuIFRPQyhpdGVtLmxhYmVsLCBocmVmLCBpdGVtLmNoaWxkcmVuPy5tYXAoOjpmbWFwKSkKICAgICAgICB9CiAgICAgICAgdG9jID0gbmN4Lm1hcCg6OmZtYXApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcHJvY2Vzc1NlY3Rpb25zKCkgewogICAgICAgIHZhbCBzZWN0aW9ucyA9IGFycmF5TGlzdE9mPEtGNlNlY3Rpb24+KCkKICAgICAgICB2YWwgcGF0dGVybiA9IG1icFBhZ2VicmVha1JlZ2V4LnRvUGF0dGVybigpCiAgICAgICAgdmFsIGlucHV0U3RyZWFtID0gZ2V0VGV4dFJlY29yZElucHV0U3RyZWFtKCkKICAgICAgICB2YWwgYXZhaWxhYmxlID0gaW5wdXRTdHJlYW0uYXZhaWxhYmxlKCkKICAgICAgICB2YWwgcmVhZGVyID0gaW5wdXRTdHJlYW0ucmVhZGVyKENoYXJzZXRzLklTT184ODU5XzEpCiAgICAgICAgdmFyIGJ1ZmZlciA9IENoYXJCdWZmZXIuYWxsb2NhdGUoNDA5NikKICAgICAgICByZWFkZXIucmVhZChidWZmZXIpCiAgICAgICAgYnVmZmVyLmZsaXAoKQogICAgICAgIHZhbCBtYXRjaGVyID0gcGF0dGVybi5tYXRjaGVyKGJ1ZmZlcikKICAgICAgICB2YXIgZHJvcHBlZE9mZnNldCA9IDAKICAgICAgICB2YXIgbmV4dFN0YXJ0ID0gMAogICAgICAgIHZhciBwb3NpdGlvbiA9IDAKICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICBpZiAoIW1hdGNoZXIuZmluZCgpKSB7CiAgICAgICAgICAgICAgICBidWZmZXIucG9zaXRpb24ocG9zaXRpb24pCiAgICAgICAgICAgICAgICBpZiAoYnVmZmVyLmxpbWl0KCkgPT0gYnVmZmVyLmNhcGFjaXR5KCkpIHsKICAgICAgICAgICAgICAgICAgICBpZiAocG9zaXRpb24gPiAwKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGJ1ZmZlci5jb21wYWN0KCkKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgbmV3QnVmID0gQ2hhckJ1ZmZlci5hbGxvY2F0ZShidWZmZXIuY2FwYWNpdHkoKSAqIDIpCiAgICAgICAgICAgICAgICAgICAgICAgIG5ld0J1Zi5wdXQoYnVmZmVyKQogICAgICAgICAgICAgICAgICAgICAgICBidWZmZXIgPSBuZXdCdWYKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgZHJvcHBlZE9mZnNldCArPSBwb3NpdGlvbgogICAgICAgICAgICAgICAgICAgIHBvc2l0aW9uID0gMAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKHJlYWRlci5yZWFkKGJ1ZmZlcikgPT0gLTEpIHsKICAgICAgICAgICAgICAgICAgICBicmVhawogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYnVmZmVyLmZsaXAoKQogICAgICAgICAgICAgICAgbWF0Y2hlci5yZXNldChidWZmZXIpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB2YWwgbGFzdCA9IHNlY3Rpb25zLmxhc3RPck51bGwoKQogICAgICAgICAgICAgICAgdmFsIGluZGV4ID0gc2VjdGlvbnMuc2l6ZQogICAgICAgICAgICAgICAgdmFsIHN0YXJ0ID0gbmV4dFN0YXJ0CiAgICAgICAgICAgICAgICB2YWwgZW5kID0gbWF0Y2hlci5zdGFydCgpICsgZHJvcHBlZE9mZnNldAogICAgICAgICAgICAgICAgbmV4dFN0YXJ0ID0gbWF0Y2hlci5lbmQoKSArIGRyb3BwZWRPZmZzZXQKICAgICAgICAgICAgICAgIHBvc2l0aW9uID0gbWF0Y2hlci5lbmQoKQogICAgICAgICAgICAgICAgdmFsIGxlbmd0aCA9IGVuZCAtIHN0YXJ0CiAgICAgICAgICAgICAgICB2YWwgaHJlZiA9ICJmaWxlcG9zOiR7c3RhcnQudG9TdHJpbmcoKS5wYWRTdGFydCgxMCwgJzAnKX0iCiAgICAgICAgICAgICAgICB2YWwgc2VjdGlvbiA9IEtGNlNlY3Rpb24oaW5kZXgsIHN0YXJ0LCBlbmQsIGxlbmd0aCwgaHJlZikKICAgICAgICAgICAgICAgIGxhc3Q/Lm5leHQgPSBzZWN0aW9uCiAgICAgICAgICAgICAgICBzZWN0aW9ucy5hZGQoc2VjdGlvbikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAobmV4dFN0YXJ0ID4gMCkgewogICAgICAgICAgICB2YWwgbGFzdCA9IHNlY3Rpb25zLmxhc3RPck51bGwoKQogICAgICAgICAgICB2YWwgaW5kZXggPSBzZWN0aW9ucy5zaXplCiAgICAgICAgICAgIHZhbCBzdGFydCA9IG5leHRTdGFydAogICAgICAgICAgICB2YWwgbGVuZ3RoID0gYXZhaWxhYmxlIC0gc3RhcnQKICAgICAgICAgICAgdmFsIGhyZWYgPSAiZmlsZXBvczoke3N0YXJ0LnRvU3RyaW5nKCkucGFkU3RhcnQoMTAsICcwJyl9IgogICAgICAgICAgICB2YWwgc2VjdGlvbiA9IEtGNlNlY3Rpb24oaW5kZXgsIHN0YXJ0LCBhdmFpbGFibGUsIGxlbmd0aCwgaHJlZikKICAgICAgICAgICAgbGFzdD8ubmV4dCA9IHNlY3Rpb24KICAgICAgICAgICAgc2VjdGlvbnMuYWRkKHNlY3Rpb24pCiAgICAgICAgfQogICAgICAgIHRoaXMuc2VjdGlvbnMgPSBzZWN0aW9ucwogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBtYnBQYWdlYnJlYWtSZWdleCA9ICIoP2kpPFxccyooPzptYnA6KT9wYWdlYnJlYWtbXj5dKj4iLnRvUmVnZXgoKQogICAgfQoKfQo=
+package io.legado.app.lib.mobi
+
+import io.legado.app.lib.mobi.entities.KF6Section
+import io.legado.app.lib.mobi.entities.MobiEntryHeaders
+import io.legado.app.lib.mobi.entities.NCX
+import io.legado.app.lib.mobi.entities.TOC
+import java.nio.CharBuffer
+
+
+/**
+ * Kindle Format 6 Book
+ */
+class KF6Book(
+    pdbFile: PDBFile,
+    headers: MobiEntryHeaders,
+    kf8BoundaryOffset: Int,
+    resourceStart: Int
+) : MobiBook(pdbFile, headers, kf8BoundaryOffset, resourceStart) {
+
+    lateinit var sections: List<KF6Section>
+    lateinit var sectionIdMap: LinkedHashMap<Int, ArrayList<TOC>>
+
+    init {
+        processSections()
+        processNCX()
+        processSectionsMap()
+    }
+
+    fun getResourceByHref(href: String): ByteArray? {
+        val recindex = href.substringAfter("recindex:").toIntOrNull() ?: return null
+        return getResource(recindex - 1).array()
+    }
+
+    fun getSectionText(section: KF6Section): String {
+        val inputStream = getTextRecordInputStream()
+        val byteArray = ByteArray(section.length)
+        inputStream.skip(section.start.toLong())
+        inputStream.read(byteArray)
+        return String(byteArray, charset)
+    }
+
+    fun getSectionByHref(href: String): KF6Section? {
+        val index = getIndexByHref(href)
+        return sections.getOrNull(index)
+    }
+
+    private fun processSectionsMap() {
+        sectionIdMap = linkedMapOf()
+        if (toc == null) {
+            return
+        }
+        fun fmap(item: TOC) {
+            val index = getIndexByHref(item.href)
+            if (index == -1) return
+            val array = sectionIdMap.getOrPut(index) { arrayListOf() }
+            array.add(item)
+            item.subitems?.forEach(::fmap)
+        }
+        toc!!.forEach(::fmap)
+    }
+
+    private fun getIndexByHref(href: String): Int {
+        val filepos = href.substringAfter("filepos:").toIntOrNull() ?: return -1
+        return sections.indexOfFirst { it.end > filepos }
+    }
+
+    private fun processNCX() {
+        val ncx = getNCX() ?: return
+        fun fmap(item: NCX): TOC {
+            val filepos = item.offset!!
+            val href = "filepos:${filepos.toString().padStart(10, '0')}"
+            return TOC(item.label, href, item.children?.map(::fmap))
+        }
+        toc = ncx.map(::fmap)
+    }
+
+    private fun processSections() {
+        val sections = arrayListOf<KF6Section>()
+        val pattern = mbpPagebreakRegex.toPattern()
+        val inputStream = getTextRecordInputStream()
+        val available = inputStream.available()
+        val reader = inputStream.reader(Charsets.ISO_8859_1)
+        var buffer = CharBuffer.allocate(4096)
+        reader.read(buffer)
+        buffer.flip()
+        val matcher = pattern.matcher(buffer)
+        var droppedOffset = 0
+        var nextStart = 0
+        var position = 0
+        while (true) {
+            if (!matcher.find()) {
+                buffer.position(position)
+                if (buffer.limit() == buffer.capacity()) {
+                    if (position > 0) {
+                        buffer.compact()
+                    } else {
+                        val newBuf = CharBuffer.allocate(buffer.capacity() * 2)
+                        newBuf.put(buffer)
+                        buffer = newBuf
+                    }
+                    droppedOffset += position
+                    position = 0
+                }
+                if (reader.read(buffer) == -1) {
+                    break
+                }
+                buffer.flip()
+                matcher.reset(buffer)
+            } else {
+                val last = sections.lastOrNull()
+                val index = sections.size
+                val start = nextStart
+                val end = matcher.start() + droppedOffset
+                nextStart = matcher.end() + droppedOffset
+                position = matcher.end()
+                val length = end - start
+                val href = "filepos:${start.toString().padStart(10, '0')}"
+                val section = KF6Section(index, start, end, length, href)
+                last?.next = section
+                sections.add(section)
+            }
+        }
+        if (nextStart > 0) {
+            val last = sections.lastOrNull()
+            val index = sections.size
+            val start = nextStart
+            val length = available - start
+            val href = "filepos:${start.toString().padStart(10, '0')}"
+            val section = KF6Section(index, start, available, length, href)
+            last?.next = section
+            sections.add(section)
+        }
+        this.sections = sections
+    }
+
+    companion object {
+        val mbpPagebreakRegex = "(?i)<\\s*(?:mbp:)?pagebreak[^>]*>".toRegex()
+    }
+
+}

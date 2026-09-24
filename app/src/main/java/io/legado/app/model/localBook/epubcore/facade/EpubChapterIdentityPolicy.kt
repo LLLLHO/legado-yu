@@ -1,1 +1,31 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmFyY2hpdmUuRXB1YlBhdGgKaW1wb3J0IGtvdGxpbi5tYXRoLmFicwoKaW50ZXJuYWwgb2JqZWN0IEVwdWJDaGFwdGVySWRlbnRpdHlQb2xpY3kgewoKICAgIGZ1biBmcmFnbWVudChjaGFwdGVyOiBCb29rQ2hhcHRlcik6IFN0cmluZz8gewogICAgICAgIHJldHVybiBjaGFwdGVyLnN0YXJ0RnJhZ21lbnRJZD8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgPzogRXB1YlBhdGguZGVjb2RlZEZyYWdtZW50KGNoYXB0ZXIudXJsKQogICAgfQoKICAgIGZ1biBzZWxlY3QoCiAgICAgICAgY2FuZGlkYXRlczogTGlzdDxCb29rQ2hhcHRlcj4sCiAgICAgICAgZnJhZ21lbnRJZDogU3RyaW5nPywKICAgICAgICByZXF1ZXN0ZWRJbmRleDogSW50LAogICAgICAgIG93bmVySW5kZXg6IEludD8gPSBudWxsCiAgICApOiBCb29rQ2hhcHRlcj8gewogICAgICAgIGlmIChjYW5kaWRhdGVzLmlzRW1wdHkoKSkgcmV0dXJuIG51bGwKICAgICAgICBjYW5kaWRhdGVzLmZpcnN0T3JOdWxsIHsKICAgICAgICAgICAgZnJhZ21lbnRJZCAhPSBudWxsICYmIGZyYWdtZW50KGl0KSA9PSBmcmFnbWVudElkCiAgICAgICAgfT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICBvd25lckluZGV4Py5sZXQgeyBvd25lciAtPgogICAgICAgICAgICBjYW5kaWRhdGVzLmZpcnN0T3JOdWxsIHsgaXQuaW5kZXggPT0gb3duZXIgfT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICB9CiAgICAgICAgaWYgKGNhbmRpZGF0ZXMuc2l6ZSA9PSAxKSByZXR1cm4gY2FuZGlkYXRlcy5zaW5nbGUoKQogICAgICAgIHJldHVybiBjYW5kaWRhdGVzLmZpcnN0T3JOdWxsIHsgaXQuaW5kZXggPT0gcmVxdWVzdGVkSW5kZXggfQogICAgICAgICAgICA/OiBjYW5kaWRhdGVzLm1pbkJ5T3JOdWxsIHsgYWJzKGl0LmluZGV4IC0gcmVxdWVzdGVkSW5kZXgpIH0KICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.facade
+
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.model.localBook.epubcore.archive.EpubPath
+import kotlin.math.abs
+
+internal object EpubChapterIdentityPolicy {
+
+    fun fragment(chapter: BookChapter): String? {
+        return chapter.startFragmentId?.takeIf { it.isNotBlank() }
+            ?: EpubPath.decodedFragment(chapter.url)
+    }
+
+    fun select(
+        candidates: List<BookChapter>,
+        fragmentId: String?,
+        requestedIndex: Int,
+        ownerIndex: Int? = null
+    ): BookChapter? {
+        if (candidates.isEmpty()) return null
+        candidates.firstOrNull {
+            fragmentId != null && fragment(it) == fragmentId
+        }?.let { return it }
+        ownerIndex?.let { owner ->
+            candidates.firstOrNull { it.index == owner }?.let { return it }
+        }
+        if (candidates.size == 1) return candidates.single()
+        return candidates.firstOrNull { it.index == requestedIndex }
+            ?: candidates.minByOrNull { abs(it.index - requestedIndex) }
+    }
+}

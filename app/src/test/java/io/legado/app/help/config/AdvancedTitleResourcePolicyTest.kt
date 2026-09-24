@@ -1,1 +1,30 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBBZHZhbmNlZFRpdGxlUmVzb3VyY2VQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGV4dHJhY3RzTGVnYWN5RGF0YUFuZFZlcnNpb25lZFJlc291cmNlUmVmZXJlbmNlc1NlcGFyYXRlbHkoKSB7CiAgICAgICAgdmFsIGpzb24gPSAiIiIKICAgICAgICAgICAgewogICAgICAgICAgICAgICJhc3NldHMiOiBbCiAgICAgICAgICAgICAgICB7InUiOiJhc3NldHMvIiwicCI6ImJhY2tncm91bmQud2VicCJ9LAogICAgICAgICAgICAgICAgeyJwIjoiYXNzZXQ6Ly9jb3ZlciJ9LAogICAgICAgICAgICAgICAgeyJwIjoiZGF0YTppbWFnZS9wbmc7YmFzZTY0LEFBQUEifQogICAgICAgICAgICAgIF0sCiAgICAgICAgICAgICAgImZvbnRzIjogeyJsaXN0IjpbCiAgICAgICAgICAgICAgICB7ImZGYW1pbHkiOiJhc3NldDovL3RpdGxlRm9udCIsImZOYW1lIjoiVGl0bGUifSwKICAgICAgICAgICAgICAgIHsiZkZhbWlseSI6InNhbnMtc2VyaWYiLCJmTmFtZSI6IlJvYm90byJ9CiAgICAgICAgICAgICAgXX0sCiAgICAgICAgICAgICAgImxheWVycyI6W3t9XQogICAgICAgICAgICB9CiAgICAgICAgIiIiLnRyaW1JbmRlbnQoKQoKICAgICAgICB2YWwgcmVmZXJlbmNlcyA9IEFkdmFuY2VkVGl0bGVSZXNvdXJjZVBvbGljeS5yZWZlcmVuY2VzKGpzb24pCgogICAgICAgIGFzc2VydEVxdWFscyhzZXRPZigiYXNzZXRzL2JhY2tncm91bmQud2VicCIsICJhc3NldDovL2NvdmVyIiksIHJlZmVyZW5jZXMuaW1hZ2VzKQogICAgICAgIGFzc2VydEVxdWFscyhzZXRPZigiYXNzZXQ6Ly90aXRsZUZvbnQiKSwgcmVmZXJlbmNlcy5mb250cykKICAgIH0KfQo=
+package io.legado.app.help.config
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class AdvancedTitleResourcePolicyTest {
+
+    @Test
+    fun extractsLegacyDataAndVersionedResourceReferencesSeparately() {
+        val json = """
+            {
+              "assets": [
+                {"u":"assets/","p":"background.webp"},
+                {"p":"asset://cover"},
+                {"p":"data:image/png;base64,AAAA"}
+              ],
+              "fonts": {"list":[
+                {"fFamily":"asset://titleFont","fName":"Title"},
+                {"fFamily":"sans-serif","fName":"Roboto"}
+              ]},
+              "layers":[{}]
+            }
+        """.trimIndent()
+
+        val references = AdvancedTitleResourcePolicy.references(json)
+
+        assertEquals(setOf("assets/background.webp", "asset://cover"), references.images)
+        assertEquals(setOf("asset://titleFont"), references.fonts)
+    }
+}

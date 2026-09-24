@@ -1,1 +1,52 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJEaXJlY3RDaGFwdGVyU3RhcnRGcmFnbWVudFBvbGljeVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYGNhbm9uaWNhbCBsZWFmIGtlZXBzIHRoZSBub3JtYWxpemVkIHN0cnVjdHVyYWwgcGFyZW50IHJhbmdlYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgICJwYXJ0IiwKICAgICAgICAgICAgRXB1YkRpcmVjdENoYXB0ZXJTdGFydEZyYWdtZW50UG9saWN5LnJlc29sdmUoCiAgICAgICAgICAgICAgICByZXF1ZXN0ZWRVcmwgPSAiT1BTL2NoYXB0ZXIueGh0bWwjc2VjdGlvbi0xIiwKICAgICAgICAgICAgICAgIHJlc29sdmVkVXJsID0gIk9QUy9jaGFwdGVyLnhodG1sI3NlY3Rpb24tMSIsCiAgICAgICAgICAgICAgICByZXF1ZXN0ZWRIcmVmID0gIk9QUy9jaGFwdGVyLnhodG1sIiwKICAgICAgICAgICAgICAgIHJlc29sdmVkSHJlZiA9ICJPUFMvY2hhcHRlci54aHRtbCIsCiAgICAgICAgICAgICAgICByZXF1ZXN0ZWRGcmFnbWVudCA9ICJzZWN0aW9uLTEiLAogICAgICAgICAgICAgICAgbm9ybWFsaXplZFN0YXJ0RnJhZ21lbnRJZCA9ICJwYXJ0IgogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGV4dGVybmFsIGZyYWdtZW50IHJlcXVlc3Qgb3ZlcnJpZGVzIHRoZSBjYW5vbmljYWwgcmFuZ2UgaW4gdGhlIHNhbWUgcmVzb3VyY2VgKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgIm5vdGUtNyIsCiAgICAgICAgICAgIEVwdWJEaXJlY3RDaGFwdGVyU3RhcnRGcmFnbWVudFBvbGljeS5yZXNvbHZlKAogICAgICAgICAgICAgICAgcmVxdWVzdGVkVXJsID0gIk9QUy9jaGFwdGVyLnhodG1sI25vdGUtNyIsCiAgICAgICAgICAgICAgICByZXNvbHZlZFVybCA9ICJPUFMvY2hhcHRlci54aHRtbCNzZWN0aW9uLTEiLAogICAgICAgICAgICAgICAgcmVxdWVzdGVkSHJlZiA9ICJPUFMvY2hhcHRlci54aHRtbCIsCiAgICAgICAgICAgICAgICByZXNvbHZlZEhyZWYgPSAiT1BTL2NoYXB0ZXIueGh0bWwiLAogICAgICAgICAgICAgICAgcmVxdWVzdGVkRnJhZ21lbnQgPSAibm90ZS03IiwKICAgICAgICAgICAgICAgIG5vcm1hbGl6ZWRTdGFydEZyYWdtZW50SWQgPSAicGFydCIKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBmcmFnbWVudCBmcm9tIGFub3RoZXIgcmVzb3VyY2UgY2Fubm90IG92ZXJyaWRlIHRoZSByZXNvbHZlZCByYW5nZWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICAicGFydCIsCiAgICAgICAgICAgIEVwdWJEaXJlY3RDaGFwdGVyU3RhcnRGcmFnbWVudFBvbGljeS5yZXNvbHZlKAogICAgICAgICAgICAgICAgcmVxdWVzdGVkVXJsID0gIk9QUy9vdGhlci54aHRtbCNub3RlLTciLAogICAgICAgICAgICAgICAgcmVzb2x2ZWRVcmwgPSAiT1BTL2NoYXB0ZXIueGh0bWwjc2VjdGlvbi0xIiwKICAgICAgICAgICAgICAgIHJlcXVlc3RlZEhyZWYgPSAiT1BTL290aGVyLnhodG1sIiwKICAgICAgICAgICAgICAgIHJlc29sdmVkSHJlZiA9ICJPUFMvY2hhcHRlci54aHRtbCIsCiAgICAgICAgICAgICAgICByZXF1ZXN0ZWRGcmFnbWVudCA9ICJub3RlLTciLAogICAgICAgICAgICAgICAgbm9ybWFsaXplZFN0YXJ0RnJhZ21lbnRJZCA9ICJwYXJ0IgogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.facade
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class EpubDirectChapterStartFragmentPolicyTest {
+
+    @Test
+    fun `canonical leaf keeps the normalized structural parent range`() {
+        assertEquals(
+            "part",
+            EpubDirectChapterStartFragmentPolicy.resolve(
+                requestedUrl = "OPS/chapter.xhtml#section-1",
+                resolvedUrl = "OPS/chapter.xhtml#section-1",
+                requestedHref = "OPS/chapter.xhtml",
+                resolvedHref = "OPS/chapter.xhtml",
+                requestedFragment = "section-1",
+                normalizedStartFragmentId = "part"
+            )
+        )
+    }
+
+    @Test
+    fun `external fragment request overrides the canonical range in the same resource`() {
+        assertEquals(
+            "note-7",
+            EpubDirectChapterStartFragmentPolicy.resolve(
+                requestedUrl = "OPS/chapter.xhtml#note-7",
+                resolvedUrl = "OPS/chapter.xhtml#section-1",
+                requestedHref = "OPS/chapter.xhtml",
+                resolvedHref = "OPS/chapter.xhtml",
+                requestedFragment = "note-7",
+                normalizedStartFragmentId = "part"
+            )
+        )
+    }
+
+    @Test
+    fun `fragment from another resource cannot override the resolved range`() {
+        assertEquals(
+            "part",
+            EpubDirectChapterStartFragmentPolicy.resolve(
+                requestedUrl = "OPS/other.xhtml#note-7",
+                resolvedUrl = "OPS/chapter.xhtml#section-1",
+                requestedHref = "OPS/other.xhtml",
+                resolvedHref = "OPS/chapter.xhtml",
+                requestedFragment = "note-7",
+                normalizedStartFragmentId = "part"
+            )
+        )
+    }
+}

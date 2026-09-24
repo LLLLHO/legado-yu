@@ -1,1 +1,27 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZAoKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgamF2YS5pby5GaWxlCgppbnRlcmZhY2UgQ2xvdWRTdG9yYWdlQmFja2VuZCB7CiAgICB2YWwgaXNPazogQm9vbGVhbgogICAgdmFsIGlzSmlhbkd1b1l1bjogQm9vbGVhbiBnZXQoKSA9IGZhbHNlCgogICAgc3VzcGVuZCBmdW4gdXBDb25maWcoKQogICAgc3VzcGVuZCBmdW4gY2hlY2soKQogICAgc3VzcGVuZCBmdW4gbWFrZURpcihwYXRoOiBTdHJpbmcpOiBCb29sZWFuCiAgICBzdXNwZW5kIGZ1biBsaXN0RmlsZXMocGF0aDogU3RyaW5nKTogTGlzdDxDbG91ZFN0b3JhZ2VGaWxlPgogICAgc3VzcGVuZCBmdW4gZXhpc3RzKHBhdGg6IFN0cmluZyk6IEJvb2xlYW4KICAgIHN1c3BlbmQgZnVuIHVwbG9hZChwYXRoOiBTdHJpbmcsIGxvY2FsUGF0aDogU3RyaW5nLCBjb250ZW50VHlwZTogU3RyaW5nID0gREVGQVVMVF9DT05URU5UX1RZUEUpCiAgICBzdXNwZW5kIGZ1biB1cGxvYWQocGF0aDogU3RyaW5nLCBmaWxlOiBGaWxlLCBjb250ZW50VHlwZTogU3RyaW5nID0gREVGQVVMVF9DT05URU5UX1RZUEUpCiAgICBzdXNwZW5kIGZ1biB1cGxvYWQocGF0aDogU3RyaW5nLCBieXRlQXJyYXk6IEJ5dGVBcnJheSwgY29udGVudFR5cGU6IFN0cmluZyA9IERFRkFVTFRfQ09OVEVOVF9UWVBFKQogICAgc3VzcGVuZCBmdW4gdXBsb2FkKHBhdGg6IFN0cmluZywgdXJpOiBVcmksIGNvbnRlbnRUeXBlOiBTdHJpbmcgPSBERUZBVUxUX0NPTlRFTlRfVFlQRSkKICAgIHN1c3BlbmQgZnVuIGRvd25sb2FkKHBhdGg6IFN0cmluZyk6IEJ5dGVBcnJheQogICAgc3VzcGVuZCBmdW4gZG93bmxvYWRUbyhwYXRoOiBTdHJpbmcsIGZpbGU6IEZpbGUsIHJlcGxhY2VFeGlzdGluZzogQm9vbGVhbiA9IHRydWUpCiAgICBzdXNwZW5kIGZ1biBkZWxldGUocGF0aDogU3RyaW5nKTogQm9vbGVhbgoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGNvbnN0IHZhbCBERUZBVUxUX0NPTlRFTlRfVFlQRSA9ICJhcHBsaWNhdGlvbi9vY3RldC1zdHJlYW0iCiAgICB9Cn0KCg==
+package io.legado.app.lib.cloud
+
+import android.net.Uri
+import java.io.File
+
+interface CloudStorageBackend {
+    val isOk: Boolean
+    val isJianGuoYun: Boolean get() = false
+
+    suspend fun upConfig()
+    suspend fun check()
+    suspend fun makeDir(path: String): Boolean
+    suspend fun listFiles(path: String): List<CloudStorageFile>
+    suspend fun exists(path: String): Boolean
+    suspend fun upload(path: String, localPath: String, contentType: String = DEFAULT_CONTENT_TYPE)
+    suspend fun upload(path: String, file: File, contentType: String = DEFAULT_CONTENT_TYPE)
+    suspend fun upload(path: String, byteArray: ByteArray, contentType: String = DEFAULT_CONTENT_TYPE)
+    suspend fun upload(path: String, uri: Uri, contentType: String = DEFAULT_CONTENT_TYPE)
+    suspend fun download(path: String): ByteArray
+    suspend fun downloadTo(path: String, file: File, replaceExisting: Boolean = true)
+    suspend fun delete(path: String): Boolean
+
+    companion object {
+        const val DEFAULT_CONTENT_TYPE = "application/octet-stream"
+    }
+}
+

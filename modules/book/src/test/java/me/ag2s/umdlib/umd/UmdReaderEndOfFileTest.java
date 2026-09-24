@@ -1,1 +1,47 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi51bWQ7CgppbXBvcnQgb3JnLmp1bml0LlRlc3Q7CgppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlJbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEuaW8uRU9GRXhjZXB0aW9uOwppbXBvcnQgamF2YS51dGlsLkFycmF5czsKCmltcG9ydCBtZS5hZzJzLnVtZGxpYi5kb21haW4uVW1kQm9vazsKCmltcG9ydCBzdGF0aWMgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROb3ROdWxsOwoKcHVibGljIGNsYXNzIFVtZFJlYWRlckVuZE9mRmlsZVRlc3QgewoKICAgIEBUZXN0CiAgICBwdWJsaWMgdm9pZCBlbmRTZWN0aW9uTWF5QmVUaGVQaHlzaWNhbEVuZE9mRmlsZSgpIHRocm93cyBFeGNlcHRpb24gewogICAgICAgIGJ5dGVbXSBtaW5pbWFsVW1kID0gbWluaW1hbFVtZCgpOwoKICAgICAgICBVbWRCb29rIGJvb2sgPSBuZXcgVW1kUmVhZGVyKCkucmVhZChuZXcgQnl0ZUFycmF5SW5wdXRTdHJlYW0obWluaW1hbFVtZCkpOwoKICAgICAgICBhc3NlcnROb3ROdWxsKGJvb2spOwogICAgfQoKICAgIEBUZXN0KGV4cGVjdGVkID0gRU9GRXhjZXB0aW9uLmNsYXNzKQogICAgcHVibGljIHZvaWQgdHJ1bmNhdGVkRW5kU2VjdGlvbklzUmVqZWN0ZWQoKSB0aHJvd3MgRXhjZXB0aW9uIHsKICAgICAgICBieXRlW10gbWluaW1hbFVtZCA9IG1pbmltYWxVbWQoKTsKICAgICAgICBieXRlW10gdHJ1bmNhdGVkID0gQXJyYXlzLmNvcHlPZihtaW5pbWFsVW1kLCBtaW5pbWFsVW1kLmxlbmd0aCAtIDEpOwoKICAgICAgICBuZXcgVW1kUmVhZGVyKCkucmVhZChuZXcgQnl0ZUFycmF5SW5wdXRTdHJlYW0odHJ1bmNhdGVkKSk7CiAgICB9CgogICAgQFRlc3QKICAgIHB1YmxpYyB2b2lkIHJlYWRlckNhbkJlUmV1c2VkQWZ0ZXJBQ29tcGxldGVCb29rKCkgdGhyb3dzIEV4Y2VwdGlvbiB7CiAgICAgICAgVW1kUmVhZGVyIHJlYWRlciA9IG5ldyBVbWRSZWFkZXIoKTsKCiAgICAgICAgYXNzZXJ0Tm90TnVsbChyZWFkZXIucmVhZChuZXcgQnl0ZUFycmF5SW5wdXRTdHJlYW0obWluaW1hbFVtZCgpKSkpOwogICAgICAgIGFzc2VydE5vdE51bGwocmVhZGVyLnJlYWQobmV3IEJ5dGVBcnJheUlucHV0U3RyZWFtKG1pbmltYWxVbWQoKSkpKTsKICAgIH0KCiAgICBwcml2YXRlIGJ5dGVbXSBtaW5pbWFsVW1kKCkgewogICAgICAgIHJldHVybiBuZXcgYnl0ZVtdewogICAgICAgICAgICAgICAgKGJ5dGUpIDB4ODksIChieXRlKSAweDlCLCAoYnl0ZSkgMHg5QSwgKGJ5dGUpIDB4REUsCiAgICAgICAgICAgICAgICAnIycsIDB4MEMsIDB4MDAsIDB4MDEsIDB4MDksCiAgICAgICAgICAgICAgICAweDBELCAweDAwLCAweDAwLCAweDAwCiAgICAgICAgfTsKICAgIH0KfQo=
+package me.ag2s.umdlib.umd;
+
+import org.junit.Test;
+
+import java.io.ByteArrayInputStream;
+import java.io.EOFException;
+import java.util.Arrays;
+
+import me.ag2s.umdlib.domain.UmdBook;
+
+import static org.junit.Assert.assertNotNull;
+
+public class UmdReaderEndOfFileTest {
+
+    @Test
+    public void endSectionMayBeThePhysicalEndOfFile() throws Exception {
+        byte[] minimalUmd = minimalUmd();
+
+        UmdBook book = new UmdReader().read(new ByteArrayInputStream(minimalUmd));
+
+        assertNotNull(book);
+    }
+
+    @Test(expected = EOFException.class)
+    public void truncatedEndSectionIsRejected() throws Exception {
+        byte[] minimalUmd = minimalUmd();
+        byte[] truncated = Arrays.copyOf(minimalUmd, minimalUmd.length - 1);
+
+        new UmdReader().read(new ByteArrayInputStream(truncated));
+    }
+
+    @Test
+    public void readerCanBeReusedAfterACompleteBook() throws Exception {
+        UmdReader reader = new UmdReader();
+
+        assertNotNull(reader.read(new ByteArrayInputStream(minimalUmd())));
+        assertNotNull(reader.read(new ByteArrayInputStream(minimalUmd())));
+    }
+
+    private byte[] minimalUmd() {
+        return new byte[]{
+                (byte) 0x89, (byte) 0x9B, (byte) 0x9A, (byte) 0xDE,
+                '#', 0x0C, 0x00, 0x01, 0x09,
+                0x0D, 0x00, 0x00, 0x00
+        };
+    }
+}

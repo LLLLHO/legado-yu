@@ -1,1 +1,138 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5zZXJ0CmltcG9ydCBhbmRyb2lkeC5yb29tLk9uQ29uZmxpY3RTdHJhdGVneQppbXBvcnQgYW5kcm9pZHgucm9vbS5RdWVyeQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkFpTWVtb3J5RnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5BaU1lbW9yeUl0ZW0KCkBEYW8KaW50ZXJmYWNlIEFpTWVtb3J5RGFvIHsKCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gYWlfbWVtb3J5X2l0ZW1zIFdIRVJFIG1lbW9yeUlkID0gOm1lbW9yeUlkIExJTUlUIDEiKQogICAgZnVuIGl0ZW0obWVtb3J5SWQ6IFN0cmluZyk6IEFpTWVtb3J5SXRlbT8KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gYWlfbWVtb3J5X2ZyYWdtZW50cyBXSEVSRSBmcmFnbWVudElkID0gOmZyYWdtZW50SWQgTElNSVQgMSIpCiAgICBmdW4gZnJhZ21lbnQoZnJhZ21lbnRJZDogU3RyaW5nKTogQWlNZW1vcnlGcmFnbWVudD8KCiAgICBAUXVlcnkoCiAgICAgICAgIiIiCiAgICAgICAgU0VMRUNUICogRlJPTSBhaV9tZW1vcnlfaXRlbXMKICAgICAgICBXSEVSRSAoOnNjb3BlID0gJycgT1Igc2NvcGUgPSA6c2NvcGUgT1Igc2NvcGUgPSAnZ2xvYmFsJykKICAgICAgICAgIEFORCAoOmJvb2tLZXkgPSAnJyBPUiBib29rS2V5ID0gJycgT1IgYm9va0tleSA9IDpib29rS2V5KQogICAgICAgICAgQU5EICg6c2Vzc2lvbklkID0gJycgT1Igc2Vzc2lvbklkID0gJycgT1Igc2Vzc2lvbklkID0gOnNlc3Npb25JZCkKICAgICAgICBPUkRFUiBCWSBpbXBvcnRhbmNlIERFU0MsIGxhc3RVc2VkQXQgREVTQywgdXBkYXRlZEF0IERFU0MKICAgICAgICBMSU1JVCA6bGltaXQKICAgICAgICAiIiIKICAgICkKICAgIGZ1biBjYW5kaWRhdGVJdGVtcygKICAgICAgICBzY29wZTogU3RyaW5nLAogICAgICAgIGJvb2tLZXk6IFN0cmluZywKICAgICAgICBzZXNzaW9uSWQ6IFN0cmluZywKICAgICAgICBsaW1pdDogSW50ID0gODAKICAgICk6IExpc3Q8QWlNZW1vcnlJdGVtPgoKICAgIEBRdWVyeSgKICAgICAgICAiIiIKICAgICAgICBTRUxFQ1QgKiBGUk9NIGFpX21lbW9yeV9mcmFnbWVudHMKICAgICAgICBXSEVSRSAoOnNjb3BlID0gJycgT1Igc2NvcGUgPSA6c2NvcGUgT1Igc2NvcGUgPSAnZ2xvYmFsJykKICAgICAgICAgIEFORCAoOmJvb2tLZXkgPSAnJyBPUiBib29rS2V5ID0gJycgT1IgYm9va0tleSA9IDpib29rS2V5KQogICAgICAgICAgQU5EICg6c2Vzc2lvbklkID0gJycgT1Igc2Vzc2lvbklkID0gJycgT1Igc2Vzc2lvbklkID0gOnNlc3Npb25JZCkKICAgICAgICBPUkRFUiBCWSBpbXBvcnRhbmNlIERFU0MsIGxhc3RVc2VkQXQgREVTQywgdXBkYXRlZEF0IERFU0MKICAgICAgICBMSU1JVCA6bGltaXQKICAgICAgICAiIiIKICAgICkKICAgIGZ1biBjYW5kaWRhdGVGcmFnbWVudHMoCiAgICAgICAgc2NvcGU6IFN0cmluZywKICAgICAgICBib29rS2V5OiBTdHJpbmcsCiAgICAgICAgc2Vzc2lvbklkOiBTdHJpbmcsCiAgICAgICAgbGltaXQ6IEludCA9IDgwCiAgICApOiBMaXN0PEFpTWVtb3J5RnJhZ21lbnQ+CgogICAgQFF1ZXJ5KAogICAgICAgICIiIgogICAgICAgIFNFTEVDVCBtLiogRlJPTSBhaV9tZW1vcnlfaXRlbXNfZnRzIGYKICAgICAgICBJTk5FUiBKT0lOIGFpX21lbW9yeV9pdGVtcyBtIE9OIG0ubWVtb3J5SWQgPSBmLm1lbW9yeUlkCiAgICAgICAgV0hFUkUgYWlfbWVtb3J5X2l0ZW1zX2Z0cyBNQVRDSCA6cXVlcnkKICAgICAgICAgIEFORCAoOnNjb3BlID0gJycgT1IgbS5zY29wZSA9IDpzY29wZSBPUiBtLnNjb3BlID0gJ2dsb2JhbCcpCiAgICAgICAgICBBTkQgKDpib29rS2V5ID0gJycgT1IgbS5ib29rS2V5ID0gJycgT1IgbS5ib29rS2V5ID0gOmJvb2tLZXkpCiAgICAgICAgICBBTkQgKDpzZXNzaW9uSWQgPSAnJyBPUiBtLnNlc3Npb25JZCA9ICcnIE9SIG0uc2Vzc2lvbklkID0gOnNlc3Npb25JZCkKICAgICAgICBPUkRFUiBCWSBibTI1KGFpX21lbW9yeV9pdGVtc19mdHMpLCBtLmltcG9ydGFuY2UgREVTQywgbS51cGRhdGVkQXQgREVTQwogICAgICAgIExJTUlUIDpsaW1pdAogICAgICAgICIiIgogICAgKQogICAgZnVuIHNlYXJjaEl0ZW1zKAogICAgICAgIHF1ZXJ5OiBTdHJpbmcsCiAgICAgICAgc2NvcGU6IFN0cmluZywKICAgICAgICBib29rS2V5OiBTdHJpbmcsCiAgICAgICAgc2Vzc2lvbklkOiBTdHJpbmcsCiAgICAgICAgbGltaXQ6IEludCA9IDgKICAgICk6IExpc3Q8QWlNZW1vcnlJdGVtPgoKICAgIEBRdWVyeSgKICAgICAgICAiIiIKICAgICAgICBTRUxFQ1QgbS4qIEZST00gYWlfbWVtb3J5X2ZyYWdtZW50c19mdHMgZgogICAgICAgIElOTkVSIEpPSU4gYWlfbWVtb3J5X2ZyYWdtZW50cyBtIE9OIG0uZnJhZ21lbnRJZCA9IGYuZnJhZ21lbnRJZAogICAgICAgIFdIRVJFIGFpX21lbW9yeV9mcmFnbWVudHNfZnRzIE1BVENIIDpxdWVyeQogICAgICAgICAgQU5EICg6c2NvcGUgPSAnJyBPUiBtLnNjb3BlID0gOnNjb3BlIE9SIG0uc2NvcGUgPSAnZ2xvYmFsJykKICAgICAgICAgIEFORCAoOmJvb2tLZXkgPSAnJyBPUiBtLmJvb2tLZXkgPSAnJyBPUiBtLmJvb2tLZXkgPSA6Ym9va0tleSkKICAgICAgICAgIEFORCAoOnNlc3Npb25JZCA9ICcnIE9SIG0uc2Vzc2lvbklkID0gJycgT1IgbS5zZXNzaW9uSWQgPSA6c2Vzc2lvbklkKQogICAgICAgIE9SREVSIEJZIGJtMjUoYWlfbWVtb3J5X2ZyYWdtZW50c19mdHMpLCBtLmltcG9ydGFuY2UgREVTQywgbS51cGRhdGVkQXQgREVTQwogICAgICAgIExJTUlUIDpsaW1pdAogICAgICAgICIiIgogICAgKQogICAgZnVuIHNlYXJjaEZyYWdtZW50cygKICAgICAgICBxdWVyeTogU3RyaW5nLAogICAgICAgIHNjb3BlOiBTdHJpbmcsCiAgICAgICAgYm9va0tleTogU3RyaW5nLAogICAgICAgIHNlc3Npb25JZDogU3RyaW5nLAogICAgICAgIGxpbWl0OiBJbnQgPSA4CiAgICApOiBMaXN0PEFpTWVtb3J5RnJhZ21lbnQ+CgogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LlJFUExBQ0UpCiAgICBmdW4gdXBzZXJ0SXRlbShpdGVtOiBBaU1lbW9yeUl0ZW0pCgogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LlJFUExBQ0UpCiAgICBmdW4gdXBzZXJ0RnJhZ21lbnQoZnJhZ21lbnQ6IEFpTWVtb3J5RnJhZ21lbnQpCgogICAgQFF1ZXJ5KAogICAgICAgICIiIgogICAgICAgIElOU0VSVCBPUiBSRVBMQUNFIElOVE8gYWlfbWVtb3J5X2l0ZW1zX2Z0cyhtZW1vcnlJZCwgc3ViamVjdCwgcHJlZGljYXRlLCBvYmplY3RWYWx1ZSwgY29udGVudCkKICAgICAgICBWQUxVRVMoOm1lbW9yeUlkLCA6c3ViamVjdCwgOnByZWRpY2F0ZSwgOm9iamVjdFZhbHVlLCA6Y29udGVudCkKICAgICAgICAiIiIKICAgICkKICAgIGZ1biB1cHNlcnRJdGVtRnRzKG1lbW9yeUlkOiBTdHJpbmcsIHN1YmplY3Q6IFN0cmluZywgcHJlZGljYXRlOiBTdHJpbmcsIG9iamVjdFZhbHVlOiBTdHJpbmcsIGNvbnRlbnQ6IFN0cmluZykKCiAgICBAUXVlcnkoCiAgICAgICAgIiIiCiAgICAgICAgSU5TRVJUIE9SIFJFUExBQ0UgSU5UTyBhaV9tZW1vcnlfZnJhZ21lbnRzX2Z0cyhmcmFnbWVudElkLCB0aXRsZSwgY29udGVudCwgY2hhcHRlclRpdGxlKQogICAgICAgIFZBTFVFUyg6ZnJhZ21lbnRJZCwgOnRpdGxlLCA6Y29udGVudCwgOmNoYXB0ZXJUaXRsZSkKICAgICAgICAiIiIKICAgICkKICAgIGZ1biB1cHNlcnRGcmFnbWVudEZ0cyhmcmFnbWVudElkOiBTdHJpbmcsIHRpdGxlOiBTdHJpbmcsIGNvbnRlbnQ6IFN0cmluZywgY2hhcHRlclRpdGxlOiBTdHJpbmcpCgogICAgQFF1ZXJ5KCJERUxFVEUgRlJPTSBhaV9tZW1vcnlfaXRlbXMgV0hFUkUgbWVtb3J5SWQgPSA6bWVtb3J5SWQiKQogICAgZnVuIGRlbGV0ZUl0ZW0obWVtb3J5SWQ6IFN0cmluZykKCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIGFpX21lbW9yeV9mcmFnbWVudHMgV0hFUkUgZnJhZ21lbnRJZCA9IDpmcmFnbWVudElkIikKICAgIGZ1biBkZWxldGVGcmFnbWVudChmcmFnbWVudElkOiBTdHJpbmcpCgogICAgQFF1ZXJ5KCJERUxFVEUgRlJPTSBhaV9tZW1vcnlfaXRlbXNfZnRzIFdIRVJFIG1lbW9yeUlkID0gOm1lbW9yeUlkIikKICAgIGZ1biBkZWxldGVJdGVtRnRzKG1lbW9yeUlkOiBTdHJpbmcpCgogICAgQFF1ZXJ5KCJERUxFVEUgRlJPTSBhaV9tZW1vcnlfZnJhZ21lbnRzX2Z0cyBXSEVSRSBmcmFnbWVudElkID0gOmZyYWdtZW50SWQiKQogICAgZnVuIGRlbGV0ZUZyYWdtZW50RnRzKGZyYWdtZW50SWQ6IFN0cmluZykKCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIGFpX21lbW9yeV9pdGVtcyBXSEVSRSBzY29wZSA9IDpzY29wZSBBTkQgKDpib29rS2V5ID0gJycgT1IgYm9va0tleSA9IDpib29rS2V5KSIpCiAgICBmdW4gZGVsZXRlSXRlbXNCeVNjb3BlKHNjb3BlOiBTdHJpbmcsIGJvb2tLZXk6IFN0cmluZyA9ICIiKQoKICAgIEBRdWVyeSgiREVMRVRFIEZST00gYWlfbWVtb3J5X2ZyYWdtZW50cyBXSEVSRSBzY29wZSA9IDpzY29wZSBBTkQgKDpib29rS2V5ID0gJycgT1IgYm9va0tleSA9IDpib29rS2V5KSIpCiAgICBmdW4gZGVsZXRlRnJhZ21lbnRzQnlTY29wZShzY29wZTogU3RyaW5nLCBib29rS2V5OiBTdHJpbmcgPSAiIikKCiAgICBAUXVlcnkoIlVQREFURSBhaV9tZW1vcnlfaXRlbXMgU0VUIGxhc3RVc2VkQXQgPSA6bm93IFdIRVJFIG1lbW9yeUlkIElOICg6aWRzKSIpCiAgICBmdW4gbWFya0l0ZW1zVXNlZChpZHM6IExpc3Q8U3RyaW5nPiwgbm93OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkpCgogICAgQFF1ZXJ5KCJVUERBVEUgYWlfbWVtb3J5X2ZyYWdtZW50cyBTRVQgbGFzdFVzZWRBdCA9IDpub3cgV0hFUkUgZnJhZ21lbnRJZCBJTiAoOmlkcykiKQogICAgZnVuIG1hcmtGcmFnbWVudHNVc2VkKGlkczogTGlzdDxTdHJpbmc+LCBub3c6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSkKfQo=
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import io.legado.app.data.entities.AiMemoryFragment
+import io.legado.app.data.entities.AiMemoryItem
+
+@Dao
+interface AiMemoryDao {
+
+    @Query("SELECT * FROM ai_memory_items WHERE memoryId = :memoryId LIMIT 1")
+    fun item(memoryId: String): AiMemoryItem?
+
+    @Query("SELECT * FROM ai_memory_fragments WHERE fragmentId = :fragmentId LIMIT 1")
+    fun fragment(fragmentId: String): AiMemoryFragment?
+
+    @Query(
+        """
+        SELECT * FROM ai_memory_items
+        WHERE (:scope = '' OR scope = :scope OR scope = 'global')
+          AND (:bookKey = '' OR bookKey = '' OR bookKey = :bookKey)
+          AND (:sessionId = '' OR sessionId = '' OR sessionId = :sessionId)
+        ORDER BY importance DESC, lastUsedAt DESC, updatedAt DESC
+        LIMIT :limit
+        """
+    )
+    fun candidateItems(
+        scope: String,
+        bookKey: String,
+        sessionId: String,
+        limit: Int = 80
+    ): List<AiMemoryItem>
+
+    @Query(
+        """
+        SELECT * FROM ai_memory_fragments
+        WHERE (:scope = '' OR scope = :scope OR scope = 'global')
+          AND (:bookKey = '' OR bookKey = '' OR bookKey = :bookKey)
+          AND (:sessionId = '' OR sessionId = '' OR sessionId = :sessionId)
+        ORDER BY importance DESC, lastUsedAt DESC, updatedAt DESC
+        LIMIT :limit
+        """
+    )
+    fun candidateFragments(
+        scope: String,
+        bookKey: String,
+        sessionId: String,
+        limit: Int = 80
+    ): List<AiMemoryFragment>
+
+    @Query(
+        """
+        SELECT m.* FROM ai_memory_items_fts f
+        INNER JOIN ai_memory_items m ON m.memoryId = f.memoryId
+        WHERE ai_memory_items_fts MATCH :query
+          AND (:scope = '' OR m.scope = :scope OR m.scope = 'global')
+          AND (:bookKey = '' OR m.bookKey = '' OR m.bookKey = :bookKey)
+          AND (:sessionId = '' OR m.sessionId = '' OR m.sessionId = :sessionId)
+        ORDER BY bm25(ai_memory_items_fts), m.importance DESC, m.updatedAt DESC
+        LIMIT :limit
+        """
+    )
+    fun searchItems(
+        query: String,
+        scope: String,
+        bookKey: String,
+        sessionId: String,
+        limit: Int = 8
+    ): List<AiMemoryItem>
+
+    @Query(
+        """
+        SELECT m.* FROM ai_memory_fragments_fts f
+        INNER JOIN ai_memory_fragments m ON m.fragmentId = f.fragmentId
+        WHERE ai_memory_fragments_fts MATCH :query
+          AND (:scope = '' OR m.scope = :scope OR m.scope = 'global')
+          AND (:bookKey = '' OR m.bookKey = '' OR m.bookKey = :bookKey)
+          AND (:sessionId = '' OR m.sessionId = '' OR m.sessionId = :sessionId)
+        ORDER BY bm25(ai_memory_fragments_fts), m.importance DESC, m.updatedAt DESC
+        LIMIT :limit
+        """
+    )
+    fun searchFragments(
+        query: String,
+        scope: String,
+        bookKey: String,
+        sessionId: String,
+        limit: Int = 8
+    ): List<AiMemoryFragment>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun upsertItem(item: AiMemoryItem)
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun upsertFragment(fragment: AiMemoryFragment)
+
+    @Query(
+        """
+        INSERT OR REPLACE INTO ai_memory_items_fts(memoryId, subject, predicate, objectValue, content)
+        VALUES(:memoryId, :subject, :predicate, :objectValue, :content)
+        """
+    )
+    fun upsertItemFts(memoryId: String, subject: String, predicate: String, objectValue: String, content: String)
+
+    @Query(
+        """
+        INSERT OR REPLACE INTO ai_memory_fragments_fts(fragmentId, title, content, chapterTitle)
+        VALUES(:fragmentId, :title, :content, :chapterTitle)
+        """
+    )
+    fun upsertFragmentFts(fragmentId: String, title: String, content: String, chapterTitle: String)
+
+    @Query("DELETE FROM ai_memory_items WHERE memoryId = :memoryId")
+    fun deleteItem(memoryId: String)
+
+    @Query("DELETE FROM ai_memory_fragments WHERE fragmentId = :fragmentId")
+    fun deleteFragment(fragmentId: String)
+
+    @Query("DELETE FROM ai_memory_items_fts WHERE memoryId = :memoryId")
+    fun deleteItemFts(memoryId: String)
+
+    @Query("DELETE FROM ai_memory_fragments_fts WHERE fragmentId = :fragmentId")
+    fun deleteFragmentFts(fragmentId: String)
+
+    @Query("DELETE FROM ai_memory_items WHERE scope = :scope AND (:bookKey = '' OR bookKey = :bookKey)")
+    fun deleteItemsByScope(scope: String, bookKey: String = "")
+
+    @Query("DELETE FROM ai_memory_fragments WHERE scope = :scope AND (:bookKey = '' OR bookKey = :bookKey)")
+    fun deleteFragmentsByScope(scope: String, bookKey: String = "")
+
+    @Query("UPDATE ai_memory_items SET lastUsedAt = :now WHERE memoryId IN (:ids)")
+    fun markItemsUsed(ids: List<String>, now: Long = System.currentTimeMillis())
+
+    @Query("UPDATE ai_memory_fragments SET lastUsedAt = :now WHERE fragmentId IN (:ids)")
+    fun markFragmentsUsed(ids: List<String>, now: Long = System.currentTimeMillis())
+}

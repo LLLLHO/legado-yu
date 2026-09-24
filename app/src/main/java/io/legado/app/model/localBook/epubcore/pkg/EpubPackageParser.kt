@@ -1,1 +1,320 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5wa2cKCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuRXB1YlJlZ2V4CmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlLkVwdWJBcmNoaXZlCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlLkVwdWJQYXRoCmltcG9ydCBvcmcudzNjLmRvbS5Eb2N1bWVudAppbXBvcnQgb3JnLnczYy5kb20uRWxlbWVudAppbXBvcnQgb3JnLnczYy5kb20uTm9kZQoKY2xhc3MgRXB1YlBhY2thZ2VQYXJzZXIgewoKICAgIGZ1biBwYXJzZShhcmNoaXZlOiBFcHViQXJjaGl2ZSk6IEVwdWJQYWNrYWdlIHsKICAgICAgICB2YWwgb3BmUGF0aCA9IGZpbmRPcGZQYXRoKGFyY2hpdmUpCiAgICAgICAgdmFsIG9wZiA9IFhtbFRvb2xzLnBhcnNlKGFyY2hpdmUucmVhZEJ5dGVzKG9wZlBhdGgsIE1BWF9QQUNLQUdFX0JZVEVTKSkKICAgICAgICB2YWwgbWV0YWRhdGFFbGVtZW50ID0gb3BmLmVsZW1lbnRzKCJtZXRhZGF0YSIpLmZpcnN0T3JOdWxsKCkKICAgICAgICB2YWwgcGFja2FnZVJlbmRpdGlvbiA9IHBhcnNlUGFja2FnZVJlbmRpdGlvbihtZXRhZGF0YUVsZW1lbnQpCgogICAgICAgIHZhbCBtYW5pZmVzdCA9IExpbmtlZEhhc2hNYXA8U3RyaW5nLCBFcHViTWFuaWZlc3RJdGVtPigpCiAgICAgICAgb3BmLmVsZW1lbnRzKCJtYW5pZmVzdCIpLmZpcnN0T3JOdWxsKCkKICAgICAgICAgICAgPy5jaGlsZHJlbigiaXRlbSIpCiAgICAgICAgICAgID8uZm9yRWFjaCB7IGl0ZW0gLT4KICAgICAgICAgICAgICAgIHZhbCBpZCA9IGl0ZW0uYXR0cigiaWQiKSA/OiByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICAgICAgdmFsIHJhd0hyZWYgPSBpdGVtLmF0dHIoImhyZWYiKSA/OiByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICAgICAgdmFsIGhyZWYgPSBjYW5vbmljYWxSZWZlcmVuY2UoCiAgICAgICAgICAgICAgICAgICAgYXJjaGl2ZSwKICAgICAgICAgICAgICAgICAgICByZXNvbHZlRWxlbWVudFJlZmVyZW5jZShvcGZQYXRoLCBpdGVtLCByYXdIcmVmKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgaWYgKG1hbmlmZXN0LmNvbnRhaW5zS2V5KGlkKSkgewogICAgICAgICAgICAgICAgICAgIEFwcExvZy5wdXREZWJ1ZygiRVBVQiBtYW5pZmVzdCBkdXBsaWNhdGUgaWQgaWdub3JlZDogaWQ9JGlkIGhyZWY9JGhyZWYgb3BmPSRvcGZQYXRoIikKICAgICAgICAgICAgICAgICAgICByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFsIHByb3BlcnRpZXMgPSBwcm9wZXJ0eVRva2VucyhpdGVtLmF0dHIoInByb3BlcnRpZXMiKSkKICAgICAgICAgICAgICAgIG1hbmlmZXN0W2lkXSA9IEVwdWJNYW5pZmVzdEl0ZW0oCiAgICAgICAgICAgICAgICAgICAgaWQgPSBpZCwKICAgICAgICAgICAgICAgICAgICBocmVmID0gaHJlZiwKICAgICAgICAgICAgICAgICAgICBtZWRpYVR5cGUgPSBpdGVtLmF0dHIoIm1lZGlhLXR5cGUiKS5vckVtcHR5KCksCiAgICAgICAgICAgICAgICAgICAgcHJvcGVydGllcyA9IHByb3BlcnRpZXMKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQoKICAgICAgICB2YWwgc3BpbmVFbGVtZW50ID0gb3BmLmVsZW1lbnRzKCJzcGluZSIpLmZpcnN0T3JOdWxsKCkKICAgICAgICB2YWwgc3BpbmUgPSBzcGluZUVsZW1lbnQKICAgICAgICAgICAgPy5jaGlsZHJlbigiaXRlbXJlZiIpCiAgICAgICAgICAgID8ubWFwSW5kZXhlZE5vdE51bGwgeyBpbmRleCwgaXRlbXJlZiAtPgogICAgICAgICAgICAgICAgdmFsIGlkUmVmID0gaXRlbXJlZi5hdHRyKCJpZHJlZiIpID86IHJldHVybkBtYXBJbmRleGVkTm90TnVsbCBudWxsCiAgICAgICAgICAgICAgICB2YWwgaXRlbSA9IG1hbmlmZXN0W2lkUmVmXSA/OiByZXR1cm5AbWFwSW5kZXhlZE5vdE51bGwgbnVsbAogICAgICAgICAgICAgICAgdmFsIHByb3BlcnRpZXMgPSBwcm9wZXJ0eVRva2VucyhpdGVtcmVmLmF0dHIoInByb3BlcnRpZXMiKSkKICAgICAgICAgICAgICAgIEVwdWJTcGluZUl0ZW0oCiAgICAgICAgICAgICAgICAgICAgaW5kZXggPSBpbmRleCwKICAgICAgICAgICAgICAgICAgICBpZFJlZiA9IGlkUmVmLAogICAgICAgICAgICAgICAgICAgIGhyZWYgPSBpdGVtLmhyZWYsCiAgICAgICAgICAgICAgICAgICAgbGluZWFyID0gIWl0ZW1yZWYuYXR0cigibGluZWFyIikuZXF1YWxzKCJubyIsIHRydWUpLAogICAgICAgICAgICAgICAgICAgIHByb3BlcnRpZXMgPSBwcm9wZXJ0aWVzLAogICAgICAgICAgICAgICAgICAgIHJlbmRpdGlvbiA9IG1lcmdlUmVuZGl0aW9uKHBhY2thZ2VSZW5kaXRpb24sIHByb3BlcnRpZXMpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLm9yRW1wdHkoKQoKICAgICAgICByZXR1cm4gRXB1YlBhY2thZ2UoCiAgICAgICAgICAgIG9wZlBhdGggPSBvcGZQYXRoLAogICAgICAgICAgICBtZXRhZGF0YSA9IEVwdWJNZXRhZGF0YSgKICAgICAgICAgICAgICAgIHRpdGxlID0gbWV0YWRhdGFFbGVtZW50Py5maXJzdFRleHQoInRpdGxlIiksCiAgICAgICAgICAgICAgICBjcmVhdG9yID0gbWV0YWRhdGFFbGVtZW50Py5maXJzdFRleHQoImNyZWF0b3IiKSwKICAgICAgICAgICAgICAgIGxhbmd1YWdlID0gbWV0YWRhdGFFbGVtZW50Py5maXJzdFRleHQoImxhbmd1YWdlIiksCiAgICAgICAgICAgICAgICBpZGVudGlmaWVyID0gcHVibGljYXRpb25JZGVudGlmaWVyKG9wZiwgbWV0YWRhdGFFbGVtZW50KQogICAgICAgICAgICApLAogICAgICAgICAgICBtYW5pZmVzdCA9IG1hbmlmZXN0LAogICAgICAgICAgICBzcGluZSA9IHNwaW5lLAogICAgICAgICAgICBuYXZIcmVmID0gbWFuaWZlc3QudmFsdWVzLmZpcnN0T3JOdWxsIHsgIm5hdiIgaW4gaXQucHJvcGVydGllcyB9Py5ocmVmLAogICAgICAgICAgICBuY3hIcmVmID0gc3BpbmVFbGVtZW50Py5hdHRyKCJ0b2MiKT8ubGV0IHsgbWFuaWZlc3RbaXRdPy5ocmVmIH0sCiAgICAgICAgICAgIGNvdmVySHJlZiA9IGZpbmRDb3ZlckhyZWYob3BmLCBtYW5pZmVzdCwgb3BmUGF0aCwgYXJjaGl2ZSksCiAgICAgICAgICAgIHJlbmRpdGlvbiA9IHBhY2thZ2VSZW5kaXRpb24sCiAgICAgICAgICAgIHBhZ2VQcm9ncmVzc2lvbkRpcmVjdGlvbiA9IHNwaW5lRWxlbWVudD8uYXR0cigicGFnZS1wcm9ncmVzc2lvbi1kaXJlY3Rpb24iKQogICAgICAgICAgICAgICAgPy50cmltKCk/Lmxvd2VyY2FzZSgpPy50YWtlSWYgeyBpdCBpbiBQQUdFX0RJUkVDVElPTlMgfQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwYXJzZVBhY2thZ2VSZW5kaXRpb24obWV0YWRhdGE6IG9yZy53M2MuZG9tLkVsZW1lbnQ/KTogRXB1YlJlbmRpdGlvbiB7CiAgICAgICAgdmFsIG1ldGEgPSBtZXRhZGF0YT8uZWxlbWVudHMoIm1ldGEiKS5vckVtcHR5KCkKICAgICAgICBmdW4gcHJvcGVydHkobmFtZTogU3RyaW5nKTogU3RyaW5nPyA9IG1ldGEKICAgICAgICAgICAgLmZpcnN0T3JOdWxsIHsgaXQuYXR0cigicHJvcGVydHkiKS5lcXVhbHMobmFtZSwgdHJ1ZSkgJiYgaXQuYXR0cigicmVmaW5lcyIpLmlzTnVsbE9yQmxhbmsoKSB9CiAgICAgICAgICAgID8udGV4dENvbnRlbnQ/LnRyaW0oKT8udGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0KICAgICAgICB2YWwgdmlld3BvcnQgPSBwcm9wZXJ0eSgicmVuZGl0aW9uOnZpZXdwb3J0Iik/LmxldCg6OnBhcnNlVmlld3BvcnQpCiAgICAgICAgICAgID86IG1ldGEuZmlyc3RPck51bGwgeyBpdC5hdHRyKCJuYW1lIikuZXF1YWxzKCJvcmlnaW5hbC1yZXNvbHV0aW9uIiwgdHJ1ZSkgfQogICAgICAgICAgICAgICAgPy5hdHRyKCJjb250ZW50Iik/LmxldCg6OnBhcnNlVmlld3BvcnQpCiAgICAgICAgcmV0dXJuIEVwdWJSZW5kaXRpb24oCiAgICAgICAgICAgIGxheW91dCA9IHByb3BlcnR5KCJyZW5kaXRpb246bGF5b3V0Iik/Lmxvd2VyY2FzZSgpPy50YWtlSWYgeyBpdCBpbiBMQVlPVVRfVkFMVUVTIH0sCiAgICAgICAgICAgIG9yaWVudGF0aW9uID0gcHJvcGVydHkoInJlbmRpdGlvbjpvcmllbnRhdGlvbiIpPy5sb3dlcmNhc2UoKQogICAgICAgICAgICAgICAgPy50YWtlSWYgeyBpdCBpbiBPUklFTlRBVElPTl9WQUxVRVMgfSA/OiAiYXV0byIsCiAgICAgICAgICAgIHNwcmVhZCA9IHByb3BlcnR5KCJyZW5kaXRpb246c3ByZWFkIik/Lmxvd2VyY2FzZSgpCiAgICAgICAgICAgICAgICA/LnRha2VJZiB7IGl0IGluIFNQUkVBRF9WQUxVRVMgfSA/OiAiYXV0byIsCiAgICAgICAgICAgIHZpZXdwb3J0V2lkdGggPSB2aWV3cG9ydD8uZmlyc3QsCiAgICAgICAgICAgIHZpZXdwb3J0SGVpZ2h0ID0gdmlld3BvcnQ/LnNlY29uZAogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBtZXJnZVJlbmRpdGlvbihwYWNrYWdlUmVuZGl0aW9uOiBFcHViUmVuZGl0aW9uLCBwcm9wZXJ0aWVzOiBTZXQ8U3RyaW5nPik6IEVwdWJSZW5kaXRpb24gewogICAgICAgIGZ1biBvdmVycmlkZShwcmVmaXg6IFN0cmluZyk6IFN0cmluZz8gPSBwcm9wZXJ0aWVzLmZpcnN0Tm90TnVsbE9mT3JOdWxsIHsgcHJvcGVydHkgLT4KICAgICAgICAgICAgcHJvcGVydHkucmVtb3ZlUHJlZml4KHByZWZpeCkudGFrZUlmIHsgcHJvcGVydHkuc3RhcnRzV2l0aChwcmVmaXgpIH0KICAgICAgICB9CiAgICAgICAgdmFsIGxheW91dCA9IG92ZXJyaWRlKCJyZW5kaXRpb246bGF5b3V0LSIpPy50YWtlSWYgeyBpdCBpbiBMQVlPVVRfVkFMVUVTIH0KICAgICAgICB2YWwgb3JpZW50YXRpb24gPSBvdmVycmlkZSgicmVuZGl0aW9uOm9yaWVudGF0aW9uLSIpPy50YWtlSWYgeyBpdCBpbiBPUklFTlRBVElPTl9WQUxVRVMgfQogICAgICAgIHZhbCBzcHJlYWQgPSBvdmVycmlkZSgicmVuZGl0aW9uOnNwcmVhZC0iKT8udGFrZUlmIHsgaXQgaW4gU1BSRUFEX1ZBTFVFUyB9CiAgICAgICAgcmV0dXJuIHBhY2thZ2VSZW5kaXRpb24uY29weSgKICAgICAgICAgICAgbGF5b3V0ID0gbGF5b3V0ID86IHBhY2thZ2VSZW5kaXRpb24ubGF5b3V0LAogICAgICAgICAgICBvcmllbnRhdGlvbiA9IG9yaWVudGF0aW9uID86IHBhY2thZ2VSZW5kaXRpb24ub3JpZW50YXRpb24sCiAgICAgICAgICAgIHNwcmVhZCA9IHNwcmVhZCA/OiBwYWNrYWdlUmVuZGl0aW9uLnNwcmVhZAogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwcm9wZXJ0eVRva2Vucyh2YWx1ZTogU3RyaW5nPyk6IFNldDxTdHJpbmc+IHsKICAgICAgICByZXR1cm4gdmFsdWUub3JFbXB0eSgpCiAgICAgICAgICAgIC5zcGxpdChXSElURVNQQUNFKQogICAgICAgICAgICAubWFwTm90TnVsbCB7IGl0LnRyaW0oKS5sb3dlcmNhc2UoKS50YWtlSWYoU3RyaW5nOjppc05vdEVtcHR5KSB9CiAgICAgICAgICAgIC50b1NldCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGFyc2VWaWV3cG9ydCh2YWx1ZTogU3RyaW5nKTogUGFpcjxGbG9hdCwgRmxvYXQ+PyB7CiAgICAgICAgdmFsIHdpZHRoID0gVklFV1BPUlRfV0lEVEguZmluZCh2YWx1ZSk/Lmdyb3VwVmFsdWVzPy5nZXRPck51bGwoMSk/LnRvRmxvYXRPck51bGwoKQogICAgICAgIHZhbCBoZWlnaHQgPSBWSUVXUE9SVF9IRUlHSFQuZmluZCh2YWx1ZSk/Lmdyb3VwVmFsdWVzPy5nZXRPck51bGwoMSk/LnRvRmxvYXRPck51bGwoKQogICAgICAgIGlmICh3aWR0aCAhPSBudWxsICYmIGhlaWdodCAhPSBudWxsICYmIHdpZHRoID4gMGYgJiYgaGVpZ2h0ID4gMGYpIHJldHVybiB3aWR0aCB0byBoZWlnaHQKICAgICAgICB2YWwgZGltZW5zaW9ucyA9IFZJRVdQT1JUX0RJTUVOU0lPTlMuZmluZCh2YWx1ZSkgPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgZGltZW5zaW9uV2lkdGggPSBkaW1lbnNpb25zLmdyb3VwVmFsdWVzWzFdLnRvRmxvYXRPck51bGwoKQogICAgICAgIHZhbCBkaW1lbnNpb25IZWlnaHQgPSBkaW1lbnNpb25zLmdyb3VwVmFsdWVzWzJdLnRvRmxvYXRPck51bGwoKQogICAgICAgIHJldHVybiBpZiAoZGltZW5zaW9uV2lkdGggIT0gbnVsbCAmJiBkaW1lbnNpb25IZWlnaHQgIT0gbnVsbCAmJiBkaW1lbnNpb25XaWR0aCA+IDBmICYmIGRpbWVuc2lvbkhlaWdodCA+IDBmKSB7CiAgICAgICAgICAgIGRpbWVuc2lvbldpZHRoIHRvIGRpbWVuc2lvbkhlaWdodAogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIG51bGwKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmluZE9wZlBhdGgoYXJjaGl2ZTogRXB1YkFyY2hpdmUpOiBTdHJpbmcgewogICAgICAgIGlmIChhcmNoaXZlLmV4aXN0cygiTUVUQS1JTkYvY29udGFpbmVyLnhtbCIpKSB7CiAgICAgICAgICAgIHZhbCBkb2MgPSBYbWxUb29scy5wYXJzZSgKICAgICAgICAgICAgICAgIGFyY2hpdmUucmVhZEJ5dGVzKCJNRVRBLUlORi9jb250YWluZXIueG1sIiwgTUFYX0NPTlRBSU5FUl9CWVRFUykKICAgICAgICAgICAgKQogICAgICAgICAgICB2YWwgZnVsbFBhdGggPSBkb2MuZWxlbWVudHMoInJvb3RmaWxlIikuZmlyc3RPck51bGwoKT8uYXR0cigiZnVsbC1wYXRoIikKICAgICAgICAgICAgaWYgKCFmdWxsUGF0aC5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgICAgIGFyY2hpdmUuY2Fub25pY2FsUGF0aChmdWxsUGF0aCk/LmxldCB7IHJldHVybiBpdCB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGFyY2hpdmUubGlzdCgpLmZpcnN0T3JOdWxsIHsgaXQuZW5kc1dpdGgoIi5vcGYiLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfQogICAgICAgICAgICA/OiBlcnJvcigiRVBVQiBwYWNrYWdlIGRvY3VtZW50IG5vdCBmb3VuZCIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmluZENvdmVySHJlZigKICAgICAgICBvcGY6IERvY3VtZW50LAogICAgICAgIG1hbmlmZXN0OiBNYXA8U3RyaW5nLCBFcHViTWFuaWZlc3RJdGVtPiwKICAgICAgICBvcGZQYXRoOiBTdHJpbmcsCiAgICAgICAgYXJjaGl2ZTogRXB1YkFyY2hpdmUKICAgICk6IFN0cmluZz8gewogICAgICAgIGZ1biBtYW5pZmVzdEl0ZW0odmFsdWU6IFN0cmluZz8pOiBFcHViTWFuaWZlc3RJdGVtPyB7CiAgICAgICAgICAgIHZhbCBpZCA9IHZhbHVlCiAgICAgICAgICAgICAgICA/LnRyaW0oKQogICAgICAgICAgICAgICAgPy5yZW1vdmVQcmVmaXgoIiMiKQogICAgICAgICAgICAgICAgPy50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfQogICAgICAgICAgICAgICAgPzogcmV0dXJuIG51bGwKICAgICAgICAgICAgcmV0dXJuIG1hbmlmZXN0LmVudHJpZXMuZmlyc3RPck51bGwgeyAoa2V5LCBfKSAtPiBrZXkuZXF1YWxzKGlkLCB0cnVlKSB9Py52YWx1ZQogICAgICAgIH0KCiAgICAgICAgZnVuIGV4aXN0aW5nQ2FuZGlkYXRlKHJhd1ZhbHVlOiBTdHJpbmc/LCBiYXNlUGF0aDogU3RyaW5nID0gb3BmUGF0aCk6IFN0cmluZz8gewogICAgICAgICAgICB2YWwgdmFsdWUgPSByYXdWYWx1ZT8udHJpbSgpPy50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfSA/OiByZXR1cm4gbnVsbAogICAgICAgICAgICBtYW5pZmVzdEl0ZW0odmFsdWUpPy5ocmVmPy5sZXQgeyBocmVmIC0+CiAgICAgICAgICAgICAgICBpZiAoYXJjaGl2ZS5leGlzdHMoRXB1YlBhdGguc3RyaXBGcmFnbWVudChocmVmKSkpIHJldHVybiBocmVmCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHZhbHVlLnN0YXJ0c1dpdGgoIiMiKSkgcmV0dXJuIG51bGwKICAgICAgICAgICAgLy8gVmFsdWVzIGNvbWluZyBmcm9tIGEgbWFuaWZlc3QgaXRlbSBhcmUgYWxyZWFkeSBjYW5vbmljYWwgYXJjaGl2ZQogICAgICAgICAgICAvLyBwYXRocy4gQ2hlY2sgdGhlbSBiZWZvcmUgcmVzb2x2aW5nIHJlbGF0aXZlIHRvIHRoZSBPUEY7IG90aGVyd2lzZQogICAgICAgICAgICAvLyBgT0VCUFMvSW1hZ2VzL2NvdmVyLmpwZ2Agd291bGQgaW5jb3JyZWN0bHkgYmVjb21lCiAgICAgICAgICAgIC8vIGBPRUJQUy9PRUJQUy9JbWFnZXMvY292ZXIuanBnYC4KICAgICAgICAgICAgYXJjaGl2ZS5jYW5vbmljYWxQYXRoKEVwdWJQYXRoLnN0cmlwRnJhZ21lbnQodmFsdWUpKT8ubGV0IHsgY2Fub25pY2FsIC0+CiAgICAgICAgICAgICAgICByZXR1cm4gRXB1YlBhdGguZnJhZ21lbnQodmFsdWUpPy5sZXQgeyAiJGNhbm9uaWNhbCMkaXQiIH0gPzogY2Fub25pY2FsCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHJlc29sdmVkID0gY2Fub25pY2FsUmVmZXJlbmNlKGFyY2hpdmUsIEVwdWJQYXRoLnJlc29sdmUoYmFzZVBhdGgsIHZhbHVlKSkKICAgICAgICAgICAgaWYgKHJlc29sdmVkLnN0YXJ0c1dpdGgoIi8vIikgfHwgU0NIRU1FLmNvbnRhaW5zTWF0Y2hJbihyZXNvbHZlZCkpIHJldHVybiBudWxsCiAgICAgICAgICAgIHJldHVybiByZXNvbHZlZC50YWtlSWYgeyBhcmNoaXZlLmV4aXN0cyhFcHViUGF0aC5zdHJpcEZyYWdtZW50KGl0KSkgfQogICAgICAgIH0KCiAgICAgICAgZnVuIGRlY2xhcmVkTWFuaWZlc3RDb3ZlcigpOiBTdHJpbmc/IHsKICAgICAgICAgICAgcmV0dXJuIG1hbmlmZXN0LnZhbHVlcwogICAgICAgICAgICAgICAgLmFzU2VxdWVuY2UoKQogICAgICAgICAgICAgICAgLmZpbHRlciB7ICJjb3Zlci1pbWFnZSIgaW4gaXQucHJvcGVydGllcyB9CiAgICAgICAgICAgICAgICAubWFwTm90TnVsbCB7IGV4aXN0aW5nQ2FuZGlkYXRlKGl0LmhyZWYpIH0KICAgICAgICAgICAgICAgIC5maXJzdE9yTnVsbCgpCiAgICAgICAgfQoKICAgICAgICAvLyBFUFVCIDMgbm9ybWFsbHkgbWFya3MgdGhlIG1hbmlmZXN0IGl0ZW0gaXRzZWxmLiBTb21lIHByb2R1Y2VycyBwdXQKICAgICAgICAvLyB0aGUgZGVjbGFyYXRpb24gaW4gbWV0YWRhdGEsIG9wdGlvbmFsbHkgcmVmaW5pbmcgYSBtYW5pZmVzdCBpZC4KICAgICAgICBkZWNsYXJlZE1hbmlmZXN0Q292ZXIoKT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICBvcGYuZWxlbWVudHMoIm1ldGEiKQogICAgICAgICAgICAuZmlsdGVyIHsgaXQuYXR0cigicHJvcGVydHkiKS5lcXVhbHMoImNvdmVyLWltYWdlIiwgdHJ1ZSkgfQogICAgICAgICAgICAuZm9yRWFjaCB7IG1ldGEgLT4KICAgICAgICAgICAgICAgIHZhbCByZWZpbmVkSXRlbSA9IG1hbmlmZXN0SXRlbShtZXRhLmF0dHIoInJlZmluZXMiKSkKICAgICAgICAgICAgICAgIHZhbCB2YWx1ZSA9IG1ldGEudGV4dENvbnRlbnQudHJpbSgpCiAgICAgICAgICAgICAgICAgICAgLnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9CiAgICAgICAgICAgICAgICAgICAgPzogbWV0YS5hdHRyKCJjb250ZW50Iik/LnRyaW0oKT8udGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0KICAgICAgICAgICAgICAgIHZhbCBjYW5kaWRhdGUgPSByZWZpbmVkSXRlbT8uaHJlZj8ubGV0IHsgZXhpc3RpbmdDYW5kaWRhdGUoaXQpIH0KICAgICAgICAgICAgICAgICAgICA/OiBleGlzdGluZ0NhbmRpZGF0ZSh2YWx1ZSkKICAgICAgICAgICAgICAgIGlmIChjYW5kaWRhdGUgIT0gbnVsbCkgcmV0dXJuIGNhbmRpZGF0ZQogICAgICAgICAgICB9CgogICAgICAgIC8vIEVQVUIgMiB1c2VzIDxtZXRhIG5hbWU9ImNvdmVyIiBjb250ZW50PSJtYW5pZmVzdC1pZCI+LiBBIG51bWJlcgogICAgICAgIC8vIG9mIGZpbGVzIGluY29ycmVjdGx5IHB1dCBhIHJlbGF0aXZlIHJlc291cmNlIHBhdGggaW4gY29udGVudCwgc28KICAgICAgICAvLyBhY2NlcHQgYm90aCBmb3JtcyBhbmQgcmVzb2x2ZSBpdCByZWxhdGl2ZSB0byB0aGUgcGFja2FnZSBkb2N1bWVudC4KICAgICAgICBvcGYuZWxlbWVudHMoIm1ldGEiKQogICAgICAgICAgICAuZmlyc3RPck51bGwgeyBpdC5hdHRyKCJuYW1lIikuZXF1YWxzKCJjb3ZlciIsIHRydWUpIH0KICAgICAgICAgICAgPy5hdHRyKCJjb250ZW50IikKICAgICAgICAgICAgPy5sZXQgeyBleGlzdGluZ0NhbmRpZGF0ZShpdCkgfQogICAgICAgICAgICA/LmxldCB7IHJldHVybiBpdCB9CgogICAgICAgIC8vIEVQVUIgMiBjb21tb25seSBwb2ludHMgdG8gYSBjb3ZlciBYSFRNTCBkb2N1bWVudCB0aHJvdWdoIGd1aWRlLgogICAgICAgIC8vIEtlZXAgdGhpcyBiZWhpbmQgZXhwbGljaXQgZGVjbGFyYXRpb25zIGJlY2F1c2UgZ3VpZGUgbWF5IGNvbnRhaW4gYQogICAgICAgIC8vIHByZXNlbnRhdGlvbi1vbmx5IHRpdGxlIHBhZ2UgdW5yZWxhdGVkIHRvIHRoZSBhY3R1YWwgYXJ0d29yay4KICAgICAgICBvcGYuZWxlbWVudHMoInJlZmVyZW5jZSIpCiAgICAgICAgICAgIC5maXJzdE9yTnVsbCB7IGl0LmF0dHIoInR5cGUiKS5lcXVhbHMoImNvdmVyIiwgdHJ1ZSkgfQogICAgICAgICAgICA/LmF0dHIoImhyZWYiKQogICAgICAgICAgICA/LmxldCB7IGV4aXN0aW5nQ2FuZGlkYXRlKGl0KSB9CiAgICAgICAgICAgID8ubGV0IHsgcmV0dXJuIGl0IH0KCiAgICAgICAgLy8gQSBudW1iZXIgb2YgRVBVQiAyIHBhY2thZ2VzIG9taXQgYm90aCB0aGUgbGVnYWN5IG1ldGEgZW50cnkgYW5kIHRoZQogICAgICAgIC8vIEVQVUIgMyBjb3Zlci1pbWFnZSBwcm9wZXJ0eS4gIExpbWl0IHRoZSBmYWxsYmFjayB0byBpbWFnZSByZXNvdXJjZXMKICAgICAgICAvLyB3aG9zZSBpZCBvciBwYXRoIGV4cGxpY2l0bHkgY2FycmllcyBhIGNvdmVyL3RpdGxlLXBhZ2UgaGludDsgbmV2ZXIKICAgICAgICAvLyBndWVzcyBmcm9tIHRoZSBmaXJzdCBpbWFnZSBpbiB0aGUgbWFuaWZlc3QuCiAgICAgICAgcmV0dXJuIG1hbmlmZXN0LnZhbHVlcy5maXJzdE9yTnVsbCB7IGl0ZW0gLT4KICAgICAgICAgICAgdmFsIGlzSW1hZ2UgPSBpdGVtLm1lZGlhVHlwZS5zdWJzdHJpbmdCZWZvcmUoJzsnKS50cmltKCkuc3RhcnRzV2l0aCgiaW1hZ2UvIiwgdHJ1ZSkKICAgICAgICAgICAgaXNJbWFnZSAmJiAoQ09WRVJfSElOVC5jb250YWluc01hdGNoSW4oaXRlbS5pZCkgfHwgQ09WRVJfSElOVC5jb250YWluc01hdGNoSW4oaXRlbS5ocmVmKSkKICAgICAgICB9Py5sZXQgeyBleGlzdGluZ0NhbmRpZGF0ZShpdC5ocmVmKSB9ID86IG1hbmlmZXN0LnZhbHVlcy5maXJzdE9yTnVsbCB7IGl0ZW0gLT4KICAgICAgICAgICAgdmFsIG1lZGlhVHlwZSA9IGl0ZW0ubWVkaWFUeXBlLnN1YnN0cmluZ0JlZm9yZSgnOycpLnRyaW0oKQogICAgICAgICAgICB2YWwgaXNDb3ZlckRvY3VtZW50ID0gbWVkaWFUeXBlLmVxdWFscygiYXBwbGljYXRpb24veGh0bWwreG1sIiwgdHJ1ZSkgfHwKICAgICAgICAgICAgICAgIG1lZGlhVHlwZS5lcXVhbHMoInRleHQvaHRtbCIsIHRydWUpIHx8CiAgICAgICAgICAgICAgICBtZWRpYVR5cGUuZXF1YWxzKCJpbWFnZS9zdmcreG1sIiwgdHJ1ZSkKICAgICAgICAgICAgaXNDb3ZlckRvY3VtZW50ICYmIChDT1ZFUl9ISU5ULmNvbnRhaW5zTWF0Y2hJbihpdGVtLmlkKSB8fCBDT1ZFUl9ISU5ULmNvbnRhaW5zTWF0Y2hJbihpdGVtLmhyZWYpKQogICAgICAgIH0/LmxldCB7IGV4aXN0aW5nQ2FuZGlkYXRlKGl0LmhyZWYpIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBwdWJsaWNhdGlvbklkZW50aWZpZXIob3BmOiBEb2N1bWVudCwgbWV0YWRhdGE6IEVsZW1lbnQ/KTogU3RyaW5nPyB7CiAgICAgICAgdmFsIGlkZW50aWZpZXJzID0gbWV0YWRhdGE/LmVsZW1lbnRzKCJpZGVudGlmaWVyIikub3JFbXB0eSgpCiAgICAgICAgdmFsIHVuaXF1ZUlkZW50aWZpZXJJZCA9IG9wZi5kb2N1bWVudEVsZW1lbnQKICAgICAgICAgICAgPy5hdHRyKCJ1bmlxdWUtaWRlbnRpZmllciIpCiAgICAgICAgICAgID8udHJpbSgpCiAgICAgICAgICAgID8udGFrZUlmIHsgaXQuaXNOb3RFbXB0eSgpIH0KICAgICAgICByZXR1cm4gdW5pcXVlSWRlbnRpZmllcklkCiAgICAgICAgICAgID8ubGV0IHsgaWQgLT4gaWRlbnRpZmllcnMuZmlyc3RPck51bGwgeyBpdC5hdHRyKCJpZCIpID09IGlkIH0gfQogICAgICAgICAgICA/LnRleHRDb250ZW50CiAgICAgICAgICAgID8udHJpbVhtbFdoaXRlc3BhY2UoKQogICAgICAgICAgICA/LnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9CiAgICAgICAgICAgID86IGlkZW50aWZpZXJzLmZpcnN0T3JOdWxsKCkKICAgICAgICAgICAgICAgID8udGV4dENvbnRlbnQKICAgICAgICAgICAgICAgID8udHJpbVhtbFdoaXRlc3BhY2UoKQogICAgICAgICAgICAgICAgPy50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIFN0cmluZy50cmltWG1sV2hpdGVzcGFjZSgpOiBTdHJpbmcgewogICAgICAgIHJldHVybiB0cmltIHsgaXQgPT0gJyAnIHx8IGl0ID09ICdcdCcgfHwgaXQgPT0gJ1xyJyB8fCBpdCA9PSAnXG4nIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXNvbHZlRWxlbWVudFJlZmVyZW5jZShkb2N1bWVudFBhdGg6IFN0cmluZywgZWxlbWVudDogRWxlbWVudCwgaHJlZjogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YXIgYmFzZSA9IGRvY3VtZW50UGF0aAogICAgICAgIHZhbCBhbmNlc3RvcnMgPSBBcnJheUxpc3Q8RWxlbWVudD4oKQogICAgICAgIHZhciBjdXJyZW50OiBOb2RlPyA9IGVsZW1lbnQKICAgICAgICB3aGlsZSAoY3VycmVudCAhPSBudWxsKSB7CiAgICAgICAgICAgIGlmIChjdXJyZW50IGlzIEVsZW1lbnQpIGFuY2VzdG9ycyArPSBjdXJyZW50CiAgICAgICAgICAgIGN1cnJlbnQgPSBjdXJyZW50LnBhcmVudE5vZGUKICAgICAgICB9CiAgICAgICAgYW5jZXN0b3JzLmFzUmV2ZXJzZWQoKS5mb3JFYWNoIHsgYW5jZXN0b3IgLT4KICAgICAgICAgICAgYW5jZXN0b3IueG1sQmFzZSgpPy5sZXQgeyBkZWNsYXJlZEJhc2UgLT4KICAgICAgICAgICAgICAgIGJhc2UgPSByZXNvbHZlRGlyZWN0b3J5QmFzZShiYXNlLCBkZWNsYXJlZEJhc2UpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIEVwdWJQYXRoLnJlc29sdmUoYmFzZSwgaHJlZikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBFbGVtZW50LnhtbEJhc2UoKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIGdldEF0dHJpYnV0ZU5TKFhNTF9OQU1FU1BBQ0UsICJiYXNlIikKICAgICAgICAgICAgLnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgID86IGF0dHIoInhtbDpiYXNlIik/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVzb2x2ZURpcmVjdG9yeUJhc2UoY3VycmVudEJhc2U6IFN0cmluZywgZGVjbGFyZWRCYXNlOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCByZXNvbHZlZCA9IEVwdWJQYXRoLnJlc29sdmUoY3VycmVudEJhc2UsIGRlY2xhcmVkQmFzZSkKICAgICAgICByZXR1cm4gaWYgKEVwdWJQYXRoLnN0cmlwRGVjb3JhdGlvbnMoZGVjbGFyZWRCYXNlKS5yZXBsYWNlKCdcXCcsICcvJykuZW5kc1dpdGgoJy8nKSkgewogICAgICAgICAgICBFcHViUGF0aC5zdHJpcEZyYWdtZW50KHJlc29sdmVkKS50cmltRW5kKCcvJykgKyAiLyIKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZXNvbHZlZAogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjYW5vbmljYWxSZWZlcmVuY2UoYXJjaGl2ZTogRXB1YkFyY2hpdmUsIGhyZWY6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgaWYgKGhyZWYuc3RhcnRzV2l0aCgiLy8iKSB8fCBTQ0hFTUUuY29udGFpbnNNYXRjaEluKGhyZWYpKSByZXR1cm4gaHJlZgogICAgICAgIHZhbCBwYXRoID0gRXB1YlBhdGguc3RyaXBGcmFnbWVudChocmVmKQogICAgICAgIHZhbCBjYW5vbmljYWwgPSBhcmNoaXZlLmNhbm9uaWNhbFBhdGgocGF0aCkgPzogcGF0aAogICAgICAgIHJldHVybiBFcHViUGF0aC5mcmFnbWVudChocmVmKT8ubGV0IHsgIiRjYW5vbmljYWwjJGl0IiB9ID86IGNhbm9uaWNhbAogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgdmFsIFdISVRFU1BBQ0UgPSBFcHViUmVnZXguY29tcGlsZSgiXFxzKyIpCiAgICAgICAgcHJpdmF0ZSB2YWwgTEFZT1VUX1ZBTFVFUyA9IHNldE9mKCJyZWZsb3dhYmxlIiwgInByZS1wYWdpbmF0ZWQiKQogICAgICAgIHByaXZhdGUgdmFsIE9SSUVOVEFUSU9OX1ZBTFVFUyA9IHNldE9mKCJhdXRvIiwgImxhbmRzY2FwZSIsICJwb3J0cmFpdCIpCiAgICAgICAgcHJpdmF0ZSB2YWwgU1BSRUFEX1ZBTFVFUyA9IHNldE9mKCJhdXRvIiwgIm5vbmUiLCAibGFuZHNjYXBlIiwgInBvcnRyYWl0IiwgImJvdGgiKQogICAgICAgIHByaXZhdGUgdmFsIFBBR0VfRElSRUNUSU9OUyA9IHNldE9mKCJsdHIiLCAicnRsIikKICAgICAgICBwcml2YXRlIHZhbCBWSUVXUE9SVF9XSURUSCA9IEVwdWJSZWdleC5jb21waWxlKAogICAgICAgICAgICAiKD86XnxbLDtcXHNdKXdpZHRoXFxzKj1cXHMqKFswLTkuXSspIiwKICAgICAgICAgICAgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UKICAgICAgICApCiAgICAgICAgcHJpdmF0ZSB2YWwgVklFV1BPUlRfSEVJR0hUID0gRXB1YlJlZ2V4LmNvbXBpbGUoCiAgICAgICAgICAgICIoPzpefFssO1xcc10paGVpZ2h0XFxzKj1cXHMqKFswLTkuXSspIiwKICAgICAgICAgICAgUmVnZXhPcHRpb24uSUdOT1JFX0NBU0UKICAgICAgICApCiAgICAgICAgcHJpdmF0ZSB2YWwgVklFV1BPUlRfRElNRU5TSU9OUyA9IEVwdWJSZWdleC5jb21waWxlKCIoWzAtOS5dKylcXHMqW3hYXVxccyooWzAtOS5dKykiKQogICAgICAgIHByaXZhdGUgdmFsIFNDSEVNRSA9IEVwdWJSZWdleC5jb21waWxlKCJeW2EtekEtWl1bYS16QS1aMC05Ky4tXSo6IikKICAgICAgICBwcml2YXRlIHZhbCBDT1ZFUl9ISU5UID0gRXB1YlJlZ2V4LmNvbXBpbGUoCiAgICAgICAgICAgICIoPzpefFsvXy5+XFwtXSkoY292ZXJ8ZnJvbnRjb3Zlcnx0aXRsZXBhZ2V8dGl0bGUtcGFnZSkoPzokfFsvXy5+XFwtXSkiLAogICAgICAgICAgICBSZWdleE9wdGlvbi5JR05PUkVfQ0FTRQogICAgICAgICkKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBYTUxfTkFNRVNQQUNFID0gImh0dHA6Ly93d3cudzMub3JnL1hNTC8xOTk4L25hbWVzcGFjZSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfQ09OVEFJTkVSX0JZVEVTID0gMUwgKiAxMDI0TCAqIDEwMjRMCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1BBQ0tBR0VfQllURVMgPSA4TCAqIDEwMjRMICogMTAyNEwKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.pkg
+
+import io.legado.app.constant.AppLog
+import io.legado.app.model.localBook.epubcore.EpubRegex
+import io.legado.app.model.localBook.epubcore.archive.EpubArchive
+import io.legado.app.model.localBook.epubcore.archive.EpubPath
+import org.w3c.dom.Document
+import org.w3c.dom.Element
+import org.w3c.dom.Node
+
+class EpubPackageParser {
+
+    fun parse(archive: EpubArchive): EpubPackage {
+        val opfPath = findOpfPath(archive)
+        val opf = XmlTools.parse(archive.readBytes(opfPath, MAX_PACKAGE_BYTES))
+        val metadataElement = opf.elements("metadata").firstOrNull()
+        val packageRendition = parsePackageRendition(metadataElement)
+
+        val manifest = LinkedHashMap<String, EpubManifestItem>()
+        opf.elements("manifest").firstOrNull()
+            ?.children("item")
+            ?.forEach { item ->
+                val id = item.attr("id") ?: return@forEach
+                val rawHref = item.attr("href") ?: return@forEach
+                val href = canonicalReference(
+                    archive,
+                    resolveElementReference(opfPath, item, rawHref)
+                )
+                if (manifest.containsKey(id)) {
+                    AppLog.putDebug("EPUB manifest duplicate id ignored: id=$id href=$href opf=$opfPath")
+                    return@forEach
+                }
+                val properties = propertyTokens(item.attr("properties"))
+                manifest[id] = EpubManifestItem(
+                    id = id,
+                    href = href,
+                    mediaType = item.attr("media-type").orEmpty(),
+                    properties = properties
+                )
+            }
+
+        val spineElement = opf.elements("spine").firstOrNull()
+        val spine = spineElement
+            ?.children("itemref")
+            ?.mapIndexedNotNull { index, itemref ->
+                val idRef = itemref.attr("idref") ?: return@mapIndexedNotNull null
+                val item = manifest[idRef] ?: return@mapIndexedNotNull null
+                val properties = propertyTokens(itemref.attr("properties"))
+                EpubSpineItem(
+                    index = index,
+                    idRef = idRef,
+                    href = item.href,
+                    linear = !itemref.attr("linear").equals("no", true),
+                    properties = properties,
+                    rendition = mergeRendition(packageRendition, properties)
+                )
+            }
+            .orEmpty()
+
+        return EpubPackage(
+            opfPath = opfPath,
+            metadata = EpubMetadata(
+                title = metadataElement?.firstText("title"),
+                creator = metadataElement?.firstText("creator"),
+                language = metadataElement?.firstText("language"),
+                identifier = publicationIdentifier(opf, metadataElement)
+            ),
+            manifest = manifest,
+            spine = spine,
+            navHref = manifest.values.firstOrNull { "nav" in it.properties }?.href,
+            ncxHref = spineElement?.attr("toc")?.let { manifest[it]?.href },
+            coverHref = findCoverHref(opf, manifest, opfPath, archive),
+            rendition = packageRendition,
+            pageProgressionDirection = spineElement?.attr("page-progression-direction")
+                ?.trim()?.lowercase()?.takeIf { it in PAGE_DIRECTIONS }
+        )
+    }
+
+    private fun parsePackageRendition(metadata: org.w3c.dom.Element?): EpubRendition {
+        val meta = metadata?.elements("meta").orEmpty()
+        fun property(name: String): String? = meta
+            .firstOrNull { it.attr("property").equals(name, true) && it.attr("refines").isNullOrBlank() }
+            ?.textContent?.trim()?.takeIf { it.isNotEmpty() }
+        val viewport = property("rendition:viewport")?.let(::parseViewport)
+            ?: meta.firstOrNull { it.attr("name").equals("original-resolution", true) }
+                ?.attr("content")?.let(::parseViewport)
+        return EpubRendition(
+            layout = property("rendition:layout")?.lowercase()?.takeIf { it in LAYOUT_VALUES },
+            orientation = property("rendition:orientation")?.lowercase()
+                ?.takeIf { it in ORIENTATION_VALUES } ?: "auto",
+            spread = property("rendition:spread")?.lowercase()
+                ?.takeIf { it in SPREAD_VALUES } ?: "auto",
+            viewportWidth = viewport?.first,
+            viewportHeight = viewport?.second
+        )
+    }
+
+    private fun mergeRendition(packageRendition: EpubRendition, properties: Set<String>): EpubRendition {
+        fun override(prefix: String): String? = properties.firstNotNullOfOrNull { property ->
+            property.removePrefix(prefix).takeIf { property.startsWith(prefix) }
+        }
+        val layout = override("rendition:layout-")?.takeIf { it in LAYOUT_VALUES }
+        val orientation = override("rendition:orientation-")?.takeIf { it in ORIENTATION_VALUES }
+        val spread = override("rendition:spread-")?.takeIf { it in SPREAD_VALUES }
+        return packageRendition.copy(
+            layout = layout ?: packageRendition.layout,
+            orientation = orientation ?: packageRendition.orientation,
+            spread = spread ?: packageRendition.spread
+        )
+    }
+
+    private fun propertyTokens(value: String?): Set<String> {
+        return value.orEmpty()
+            .split(WHITESPACE)
+            .mapNotNull { it.trim().lowercase().takeIf(String::isNotEmpty) }
+            .toSet()
+    }
+
+    private fun parseViewport(value: String): Pair<Float, Float>? {
+        val width = VIEWPORT_WIDTH.find(value)?.groupValues?.getOrNull(1)?.toFloatOrNull()
+        val height = VIEWPORT_HEIGHT.find(value)?.groupValues?.getOrNull(1)?.toFloatOrNull()
+        if (width != null && height != null && width > 0f && height > 0f) return width to height
+        val dimensions = VIEWPORT_DIMENSIONS.find(value) ?: return null
+        val dimensionWidth = dimensions.groupValues[1].toFloatOrNull()
+        val dimensionHeight = dimensions.groupValues[2].toFloatOrNull()
+        return if (dimensionWidth != null && dimensionHeight != null && dimensionWidth > 0f && dimensionHeight > 0f) {
+            dimensionWidth to dimensionHeight
+        } else {
+            null
+        }
+    }
+
+    private fun findOpfPath(archive: EpubArchive): String {
+        if (archive.exists("META-INF/container.xml")) {
+            val doc = XmlTools.parse(
+                archive.readBytes("META-INF/container.xml", MAX_CONTAINER_BYTES)
+            )
+            val fullPath = doc.elements("rootfile").firstOrNull()?.attr("full-path")
+            if (!fullPath.isNullOrBlank()) {
+                archive.canonicalPath(fullPath)?.let { return it }
+            }
+        }
+        return archive.list().firstOrNull { it.endsWith(".opf", ignoreCase = true) }
+            ?: error("EPUB package document not found")
+    }
+
+    private fun findCoverHref(
+        opf: Document,
+        manifest: Map<String, EpubManifestItem>,
+        opfPath: String,
+        archive: EpubArchive
+    ): String? {
+        fun manifestItem(value: String?): EpubManifestItem? {
+            val id = value
+                ?.trim()
+                ?.removePrefix("#")
+                ?.takeIf { it.isNotEmpty() }
+                ?: return null
+            return manifest.entries.firstOrNull { (key, _) -> key.equals(id, true) }?.value
+        }
+
+        fun existingCandidate(rawValue: String?, basePath: String = opfPath): String? {
+            val value = rawValue?.trim()?.takeIf { it.isNotEmpty() } ?: return null
+            manifestItem(value)?.href?.let { href ->
+                if (archive.exists(EpubPath.stripFragment(href))) return href
+            }
+            if (value.startsWith("#")) return null
+            // Values coming from a manifest item are already canonical archive
+            // paths. Check them before resolving relative to the OPF; otherwise
+            // `OEBPS/Images/cover.jpg` would incorrectly become
+            // `OEBPS/OEBPS/Images/cover.jpg`.
+            archive.canonicalPath(EpubPath.stripFragment(value))?.let { canonical ->
+                return EpubPath.fragment(value)?.let { "$canonical#$it" } ?: canonical
+            }
+            val resolved = canonicalReference(archive, EpubPath.resolve(basePath, value))
+            if (resolved.startsWith("//") || SCHEME.containsMatchIn(resolved)) return null
+            return resolved.takeIf { archive.exists(EpubPath.stripFragment(it)) }
+        }
+
+        fun declaredManifestCover(): String? {
+            return manifest.values
+                .asSequence()
+                .filter { "cover-image" in it.properties }
+                .mapNotNull { existingCandidate(it.href) }
+                .firstOrNull()
+        }
+
+        // EPUB 3 normally marks the manifest item itself. Some producers put
+        // the declaration in metadata, optionally refining a manifest id.
+        declaredManifestCover()?.let { return it }
+        opf.elements("meta")
+            .filter { it.attr("property").equals("cover-image", true) }
+            .forEach { meta ->
+                val refinedItem = manifestItem(meta.attr("refines"))
+                val value = meta.textContent.trim()
+                    .takeIf { it.isNotEmpty() }
+                    ?: meta.attr("content")?.trim()?.takeIf { it.isNotEmpty() }
+                val candidate = refinedItem?.href?.let { existingCandidate(it) }
+                    ?: existingCandidate(value)
+                if (candidate != null) return candidate
+            }
+
+        // EPUB 2 uses <meta name="cover" content="manifest-id">. A number
+        // of files incorrectly put a relative resource path in content, so
+        // accept both forms and resolve it relative to the package document.
+        opf.elements("meta")
+            .firstOrNull { it.attr("name").equals("cover", true) }
+            ?.attr("content")
+            ?.let { existingCandidate(it) }
+            ?.let { return it }
+
+        // EPUB 2 commonly points to a cover XHTML document through guide.
+        // Keep this behind explicit declarations because guide may contain a
+        // presentation-only title page unrelated to the actual artwork.
+        opf.elements("reference")
+            .firstOrNull { it.attr("type").equals("cover", true) }
+            ?.attr("href")
+            ?.let { existingCandidate(it) }
+            ?.let { return it }
+
+        // A number of EPUB 2 packages omit both the legacy meta entry and the
+        // EPUB 3 cover-image property.  Limit the fallback to image resources
+        // whose id or path explicitly carries a cover/title-page hint; never
+        // guess from the first image in the manifest.
+        return manifest.values.firstOrNull { item ->
+            val isImage = item.mediaType.substringBefore(';').trim().startsWith("image/", true)
+            isImage && (COVER_HINT.containsMatchIn(item.id) || COVER_HINT.containsMatchIn(item.href))
+        }?.let { existingCandidate(it.href) } ?: manifest.values.firstOrNull { item ->
+            val mediaType = item.mediaType.substringBefore(';').trim()
+            val isCoverDocument = mediaType.equals("application/xhtml+xml", true) ||
+                mediaType.equals("text/html", true) ||
+                mediaType.equals("image/svg+xml", true)
+            isCoverDocument && (COVER_HINT.containsMatchIn(item.id) || COVER_HINT.containsMatchIn(item.href))
+        }?.let { existingCandidate(it.href) }
+    }
+
+    private fun publicationIdentifier(opf: Document, metadata: Element?): String? {
+        val identifiers = metadata?.elements("identifier").orEmpty()
+        val uniqueIdentifierId = opf.documentElement
+            ?.attr("unique-identifier")
+            ?.trim()
+            ?.takeIf { it.isNotEmpty() }
+        return uniqueIdentifierId
+            ?.let { id -> identifiers.firstOrNull { it.attr("id") == id } }
+            ?.textContent
+            ?.trimXmlWhitespace()
+            ?.takeIf { it.isNotEmpty() }
+            ?: identifiers.firstOrNull()
+                ?.textContent
+                ?.trimXmlWhitespace()
+                ?.takeIf { it.isNotEmpty() }
+    }
+
+    private fun String.trimXmlWhitespace(): String {
+        return trim { it == ' ' || it == '\t' || it == '\r' || it == '\n' }
+    }
+
+    private fun resolveElementReference(documentPath: String, element: Element, href: String): String {
+        var base = documentPath
+        val ancestors = ArrayList<Element>()
+        var current: Node? = element
+        while (current != null) {
+            if (current is Element) ancestors += current
+            current = current.parentNode
+        }
+        ancestors.asReversed().forEach { ancestor ->
+            ancestor.xmlBase()?.let { declaredBase ->
+                base = resolveDirectoryBase(base, declaredBase)
+            }
+        }
+        return EpubPath.resolve(base, href)
+    }
+
+    private fun Element.xmlBase(): String? {
+        return getAttributeNS(XML_NAMESPACE, "base")
+            .takeIf { it.isNotBlank() }
+            ?: attr("xml:base")?.takeIf { it.isNotBlank() }
+    }
+
+    private fun resolveDirectoryBase(currentBase: String, declaredBase: String): String {
+        val resolved = EpubPath.resolve(currentBase, declaredBase)
+        return if (EpubPath.stripDecorations(declaredBase).replace('\\', '/').endsWith('/')) {
+            EpubPath.stripFragment(resolved).trimEnd('/') + "/"
+        } else {
+            resolved
+        }
+    }
+
+    private fun canonicalReference(archive: EpubArchive, href: String): String {
+        if (href.startsWith("//") || SCHEME.containsMatchIn(href)) return href
+        val path = EpubPath.stripFragment(href)
+        val canonical = archive.canonicalPath(path) ?: path
+        return EpubPath.fragment(href)?.let { "$canonical#$it" } ?: canonical
+    }
+
+    companion object {
+        private val WHITESPACE = EpubRegex.compile("\\s+")
+        private val LAYOUT_VALUES = setOf("reflowable", "pre-paginated")
+        private val ORIENTATION_VALUES = setOf("auto", "landscape", "portrait")
+        private val SPREAD_VALUES = setOf("auto", "none", "landscape", "portrait", "both")
+        private val PAGE_DIRECTIONS = setOf("ltr", "rtl")
+        private val VIEWPORT_WIDTH = EpubRegex.compile(
+            "(?:^|[,;\\s])width\\s*=\\s*([0-9.]+)",
+            RegexOption.IGNORE_CASE
+        )
+        private val VIEWPORT_HEIGHT = EpubRegex.compile(
+            "(?:^|[,;\\s])height\\s*=\\s*([0-9.]+)",
+            RegexOption.IGNORE_CASE
+        )
+        private val VIEWPORT_DIMENSIONS = EpubRegex.compile("([0-9.]+)\\s*[xX]\\s*([0-9.]+)")
+        private val SCHEME = EpubRegex.compile("^[a-zA-Z][a-zA-Z0-9+.-]*:")
+        private val COVER_HINT = EpubRegex.compile(
+            "(?:^|[/_.~\\-])(cover|frontcover|titlepage|title-page)(?:$|[/_.~\\-])",
+            RegexOption.IGNORE_CASE
+        )
+        private const val XML_NAMESPACE = "http://www.w3.org/XML/1998/namespace"
+        private const val MAX_CONTAINER_BYTES = 1L * 1024L * 1024L
+        private const val MAX_PACKAGE_BYTES = 8L * 1024L * 1024L
+    }
+}

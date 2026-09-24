@@ -1,1 +1,21 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CgpmdW4gSW50ZW50LnB1dEpzb24oa2V5OiBTdHJpbmcsIGFueTogQW55PykgewogICAgYW55Py5sZXQgewogICAgICAgIHB1dEV4dHJhKGtleSwgR1NPTi50b0pzb24oYW55KSkKICAgIH0KfQoKaW5saW5lIGZ1biA8cmVpZmllZCBUPiBJbnRlbnQuZ2V0SnNvbk9iamVjdChrZXk6IFN0cmluZyk6IFQ/IHsKICAgIHZhbCB2YWx1ZSA9IGdldFN0cmluZ0V4dHJhKGtleSkKICAgIHJldHVybiBHU09OLmZyb21Kc29uT2JqZWN0PFQ+KHZhbHVlKS5nZXRPck51bGwoKQp9CgppbmxpbmUgZnVuIDxyZWlmaWVkIFQ+IEludGVudC5nZXRKc29uQXJyYXkoa2V5OiBTdHJpbmcpOiBMaXN0PFQ+PyB7CiAgICB2YWwgdmFsdWUgPSBnZXRTdHJpbmdFeHRyYShrZXkpCiAgICByZXR1cm4gR1NPTi5mcm9tSnNvbkFycmF5PFQ+KHZhbHVlKS5nZXRPck51bGwoKQp9
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import android.content.Intent
+
+fun Intent.putJson(key: String, any: Any?) {
+    any?.let {
+        putExtra(key, GSON.toJson(any))
+    }
+}
+
+inline fun <reified T> Intent.getJsonObject(key: String): T? {
+    val value = getStringExtra(key)
+    return GSON.fromJsonObject<T>(value).getOrNull()
+}
+
+inline fun <reified T> Intent.getJsonArray(key: String): List<T>? {
+    val value = getStringExtra(key)
+    return GSON.fromJsonArray<T>(value).getOrNull()
+}

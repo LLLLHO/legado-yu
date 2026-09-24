@@ -1,1 +1,173 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuYWRkSGVhZGVycwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAubmV3Q2FsbFJlc3BvbnNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5haUh0dHBDbGllbnQgYXMgb2tIdHRwQ2xpZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5wb3N0SnNvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzLklPCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IG9yZy5qc29uLkpTT05BcnJheQppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdAoKb2JqZWN0IEFpVGF2aWx5VG9vbCB7CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgVE9PTF9UQVZJTFlfU0VBUkNIID0gInNlYXJjaF93ZWJfdGF2aWx5IgoKICAgIGZ1biByZXNvbHZlZFRvb2xzKCk6IExpc3Q8QWlSZXNvbHZlZFRvb2w+IHsKICAgICAgICBpZiAoIUFwcENvbmZpZy5haVRhdmlseUVuYWJsZWQgfHwgQXBwQ29uZmlnLmFpVGF2aWx5QXBpS2V5LmlzQmxhbmsoKSkgewogICAgICAgICAgICByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGxpc3RPZigKICAgICAgICAgICAgQWlSZXNvbHZlZFRvb2woCiAgICAgICAgICAgICAgICBuYW1lID0gVE9PTF9UQVZJTFlfU0VBUkNILAogICAgICAgICAgICAgICAgZGVmaW5pdGlvbiA9IHNlYXJjaERlZmluaXRpb24oKSwKICAgICAgICAgICAgICAgIGV4ZWN1dGUgPSB7IGFyZ3MgLT4gc2VhcmNoKGFyZ3MpIH0KICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzZWFyY2hEZWZpbml0aW9uKCk6IEpTT05PYmplY3QgewogICAgICAgIHJldHVybiBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICBwdXQoInR5cGUiLCAiZnVuY3Rpb24iKQogICAgICAgICAgICBwdXQoImZ1bmN0aW9uIiwgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHB1dCgibmFtZSIsIFRPT0xfVEFWSUxZX1NFQVJDSCkKICAgICAgICAgICAgICAgIHB1dCgiZGVzY3JpcHRpb24iLCAi5L2/55SoIFRhdmlseSDogZTnvZHmkJzntKLlrp7ml7bnvZHpobXkv6Hmga/vvIzov5Tlm57nrZTmoYjmkZjopoHjgIHmnaXmupDpk77mjqXlkozlhoXlrrnniYfmrrXjgILpgILlkIjmlrDpl7vjgIHlrp7ml7bkuovku7bjgIHmnIDmlrDkuqflk4Hkv6Hmga/lkoznvZHpobXmo4DntKLjgIIiKQogICAgICAgICAgICAgICAgcHV0KCJwYXJhbWV0ZXJzIiwgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICBwdXQoInR5cGUiLCAib2JqZWN0IikKICAgICAgICAgICAgICAgICAgICBwdXQoInByb3BlcnRpZXMiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICBwdXQoInF1ZXJ5IiwgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJzdHJpbmciKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJkZXNjcmlwdGlvbiIsICLopoHmkJzntKLnmoTpl67popjmiJblhbPplK7or43jgIIiKQogICAgICAgICAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoInRvcGljIiwgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJzdHJpbmciKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJlbnVtIiwgSlNPTkFycmF5KGxpc3RPZigiZ2VuZXJhbCIsICJuZXdzIiwgImZpbmFuY2UiKSkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwdXQoImRlc2NyaXB0aW9uIiwgIuaQnOe0ouS4u+mimO+8jOm7mOiupOS9v+eUqOiuvue9ruS4reeahOWAvOOAgiIpCiAgICAgICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgic2VhcmNoRGVwdGgiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJ0eXBlIiwgInN0cmluZyIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwdXQoImVudW0iLCBKU09OQXJyYXkobGlzdE9mKCJiYXNpYyIsICJhZHZhbmNlZCIsICJ1bHRyYS1mYXN0IikpKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJkZXNjcmlwdGlvbiIsICLmkJzntKLmt7HluqbvvIzpu5jorqTkvb/nlKjorr7nva7kuK3nmoTlgLzjgIIiKQogICAgICAgICAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoIm1heFJlc3VsdHMiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJ0eXBlIiwgImludGVnZXIiKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJtaW5pbXVtIiwgMSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgibWF4aW11bSIsIDEwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJkZXNjcmlwdGlvbiIsICLmnIDlpJrov5Tlm57lh6DmnaHnu5PmnpzvvIzpu5jorqTkvb/nlKjorr7nva7kuK3nmoTlgLzjgIIiKQogICAgICAgICAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoImluY2x1ZGVEb21haW5zIiwgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJhcnJheSIpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwdXQoIml0ZW1zIiwgSlNPTk9iamVjdCgpLmFwcGx5IHsgcHV0KCJ0eXBlIiwgInN0cmluZyIpIH0pCiAgICAgICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgiZXhjbHVkZURvbWFpbnMiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJ0eXBlIiwgImFycmF5IikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgiaXRlbXMiLCBKU09OT2JqZWN0KCkuYXBwbHkgeyBwdXQoInR5cGUiLCAic3RyaW5nIikgfSkKICAgICAgICAgICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJpbmNsdWRlQW5zd2VyIiwgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJib29sZWFuIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgiZGVzY3JpcHRpb24iLCAi5piv5ZCm6L+U5ZueIFRhdmlseSDnmoTnroDnn63mgLvnu5PnrZTmoYjjgILpu5jorqQgdHJ1ZeOAgiIpCiAgICAgICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgICAgICBwdXQoInJlcXVpcmVkIiwgSlNPTkFycmF5KGxpc3RPZigicXVlcnkiKSkpCiAgICAgICAgICAgICAgICAgICAgcHV0KCJhZGRpdGlvbmFsUHJvcGVydGllcyIsIGZhbHNlKQogICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgfSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBzZWFyY2goYXJndW1lbnRzOiBKU09OT2JqZWN0Pyk6IFN0cmluZyA9IHdpdGhDb250ZXh0KElPKSB7CiAgICAgICAgdmFsIHF1ZXJ5ID0gYXJndW1lbnRzPy5vcHRTdHJpbmcoInF1ZXJ5Iik/LnRyaW0oKS5vckVtcHR5KCkKICAgICAgICBpZiAocXVlcnkuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHJldHVybkB3aXRoQ29udGV4dCBlcnJvckpzb24oInF1ZXJ5IOS4jeiDveS4uuepuiIpCiAgICAgICAgfQogICAgICAgIHZhbCByZXF1ZXN0Qm9keSA9IEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgIHB1dCgicXVlcnkiLCBxdWVyeSkKICAgICAgICAgICAgcHV0KCJ0b3BpYyIsIGFyZ3VtZW50cz8ub3B0U3RyaW5nKCJ0b3BpYyIpPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfSA/OiBBcHBDb25maWcuYWlUYXZpbHlUb3BpYykKICAgICAgICAgICAgcHV0KAogICAgICAgICAgICAgICAgInNlYXJjaF9kZXB0aCIsCiAgICAgICAgICAgICAgICBhcmd1bWVudHM/Lm9wdFN0cmluZygic2VhcmNoRGVwdGgiKT8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0gPzogQXBwQ29uZmlnLmFpVGF2aWx5U2VhcmNoRGVwdGgKICAgICAgICAgICAgKQogICAgICAgICAgICBwdXQoIm1heF9yZXN1bHRzIiwgKGFyZ3VtZW50cz8ub3B0SW50KCJtYXhSZXN1bHRzIiwgQXBwQ29uZmlnLmFpVGF2aWx5TWF4UmVzdWx0cykKICAgICAgICAgICAgICAgID86IEFwcENvbmZpZy5haVRhdmlseU1heFJlc3VsdHMpLmNvZXJjZUluKDEsIDEwKSkKICAgICAgICAgICAgcHV0KCJpbmNsdWRlX2Fuc3dlciIsIGFyZ3VtZW50cz8ub3B0Qm9vbGVhbigiaW5jbHVkZUFuc3dlciIsIHRydWUpID86IHRydWUpCiAgICAgICAgICAgIHB1dCgiaW5jbHVkZV9yYXdfY29udGVudCIsIGZhbHNlKQogICAgICAgICAgICBhcHBlbmRTdHJpbmdBcnJheSh0aGlzLCAiaW5jbHVkZV9kb21haW5zIiwgYXJndW1lbnRzPy5vcHRKU09OQXJyYXkoImluY2x1ZGVEb21haW5zIikpCiAgICAgICAgICAgIGFwcGVuZFN0cmluZ0FycmF5KHRoaXMsICJleGNsdWRlX2RvbWFpbnMiLCBhcmd1bWVudHM/Lm9wdEpTT05BcnJheSgiZXhjbHVkZURvbWFpbnMiKSkKICAgICAgICB9CiAgICAgICAgdmFsIHJlc3BvbnNlID0gb2tIdHRwQ2xpZW50Lm5ld0NhbGxSZXNwb25zZSB7CiAgICAgICAgICAgIHVybChub3JtYWxpemVVcmwoQXBwQ29uZmlnLmFpVGF2aWx5QmFzZVVybCkpCiAgICAgICAgICAgIGFkZEhlYWRlcigiQWNjZXB0IiwgImFwcGxpY2F0aW9uL2pzb24iKQogICAgICAgICAgICBhZGRIZWFkZXIoIkF1dGhvcml6YXRpb24iLCAiQmVhcmVyICR7QXBwQ29uZmlnLmFpVGF2aWx5QXBpS2V5fSIpCiAgICAgICAgICAgIHBvc3RKc29uKHJlcXVlc3RCb2R5LnRvU3RyaW5nKCkpCiAgICAgICAgfQogICAgICAgIHJlc3BvbnNlLnVzZSB7IHJhdyAtPgogICAgICAgICAgICB2YWwgYm9keSA9IHJhdy5ib2R5Py5zdHJpbmcoKS5vckVtcHR5KCkKICAgICAgICAgICAgaWYgKCFyYXcuaXNTdWNjZXNzZnVsKSB7CiAgICAgICAgICAgICAgICByZXR1cm5Ad2l0aENvbnRleHQgZXJyb3JKc29uKAogICAgICAgICAgICAgICAgICAgIGV4dHJhY3RFcnJvcihib2R5KS5pZkJsYW5rIHsgIiR7cmF3LmNvZGV9ICR7cmF3Lm1lc3NhZ2V9IiB9LAogICAgICAgICAgICAgICAgICAgIGJvZHkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgcm9vdCA9IEpTT05PYmplY3QoYm9keSkKICAgICAgICAgICAgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHB1dCgib2siLCB0cnVlKQogICAgICAgICAgICAgICAgcHV0KCJxdWVyeSIsIHJvb3Qub3B0U3RyaW5nKCJxdWVyeSIpLmlmQmxhbmsgeyBxdWVyeSB9KQogICAgICAgICAgICAgICAgcHV0KCJhbnN3ZXIiLCByb290Lm9wdFN0cmluZygiYW5zd2VyIikpCiAgICAgICAgICAgICAgICBwdXQoInJlc3BvbnNlVGltZSIsIHJvb3Qub3B0KCJyZXNwb25zZV90aW1lIikpCiAgICAgICAgICAgICAgICByb290Lm9wdEpTT05PYmplY3QoInVzYWdlIik/LmxldCB7IHB1dCgidXNhZ2UiLCBpdCkgfQogICAgICAgICAgICAgICAgcHV0KCJyZXN1bHRzIiwgSlNPTkFycmF5KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIHZhbCByZXN1bHRzID0gcm9vdC5vcHRKU09OQXJyYXkoInJlc3VsdHMiKSA/OiBKU09OQXJyYXkoKQogICAgICAgICAgICAgICAgICAgIGZvciAoaW5kZXggaW4gMCB1bnRpbCByZXN1bHRzLmxlbmd0aCgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBpdGVtID0gcmVzdWx0cy5vcHRKU09OT2JqZWN0KGluZGV4KSA/OiBjb250aW51ZQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidGl0bGUiLCBpdGVtLm9wdFN0cmluZygidGl0bGUiKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidXJsIiwgaXRlbS5vcHRTdHJpbmcoInVybCIpKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJjb250ZW50IiwgaXRlbS5vcHRTdHJpbmcoImNvbnRlbnQiKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgic2NvcmUiLCBpdGVtLm9wdCgic2NvcmUiKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgiZmF2aWNvbiIsIGl0ZW0ub3B0U3RyaW5nKCJmYXZpY29uIikpCiAgICAgICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgIHZhbCBpbWFnZXMgPSByb290Lm9wdEpTT05BcnJheSgiaW1hZ2VzIikKICAgICAgICAgICAgICAgIGlmIChpbWFnZXMgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIHB1dCgiaW1hZ2VzIiwgaW1hZ2VzKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9LnRvU3RyaW5nKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gYXBwZW5kU3RyaW5nQXJyYXkodGFyZ2V0OiBKU09OT2JqZWN0LCBrZXk6IFN0cmluZywgc291cmNlOiBKU09OQXJyYXk/KSB7CiAgICAgICAgaWYgKHNvdXJjZSA9PSBudWxsIHx8IHNvdXJjZS5sZW5ndGgoKSA9PSAwKSByZXR1cm4KICAgICAgICB2YWwgYXJyYXkgPSBKU09OQXJyYXkoKQogICAgICAgIGZvciAoaW5kZXggaW4gMCB1bnRpbCBzb3VyY2UubGVuZ3RoKCkpIHsKICAgICAgICAgICAgc291cmNlLm9wdFN0cmluZyhpbmRleCk/LnRyaW0oKT8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0/LmxldChhcnJheTo6cHV0KQogICAgICAgIH0KICAgICAgICBpZiAoYXJyYXkubGVuZ3RoKCkgPiAwKSB7CiAgICAgICAgICAgIHRhcmdldC5wdXQoa2V5LCBhcnJheSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbm9ybWFsaXplVXJsKHJhdzogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgbm9ybWFsaXplZCA9IHJhdy50cmltKCkudHJpbUVuZCgnLycpCiAgICAgICAgcmV0dXJuIGlmIChub3JtYWxpemVkLmVuZHNXaXRoKCIvc2VhcmNoIikpIG5vcm1hbGl6ZWQgZWxzZSAiJG5vcm1hbGl6ZWQvc2VhcmNoIgogICAgfQoKICAgIHByaXZhdGUgZnVuIGV4dHJhY3RFcnJvcihib2R5OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIGlmIChib2R5LmlzQmxhbmsoKSkgcmV0dXJuICIiCiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIHJvb3QgPSBKU09OT2JqZWN0KGJvZHkpCiAgICAgICAgICAgIHJvb3Qub3B0SlNPTk9iamVjdCgiZXJyb3IiKT8ub3B0U3RyaW5nKCJtZXNzYWdlIikKICAgICAgICAgICAgICAgID86IHJvb3Qub3B0U3RyaW5nKCJtZXNzYWdlIikKICAgICAgICAgICAgICAgID86IHJvb3Qub3B0U3RyaW5nKCJkZXRhaWwiKQogICAgICAgIH0uZ2V0T3JEZWZhdWx0KCIiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGVycm9ySnNvbihtZXNzYWdlOiBTdHJpbmcsIHJhdzogU3RyaW5nPyA9IG51bGwpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICBwdXQoIm9rIiwgZmFsc2UpCiAgICAgICAgICAgIHB1dCgiZXJyb3IiLCBtZXNzYWdlKQogICAgICAgICAgICBpZiAoIXJhdy5pc051bGxPckJsYW5rKCkpIHB1dCgicmF3IiwgcmF3LnRha2UoMTAwMCkpCiAgICAgICAgfS50b1N0cmluZygpCiAgICB9Cn0K
+package io.legado.app.help.ai
+
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.http.addHeaders
+import io.legado.app.help.http.newCallResponse
+import io.legado.app.help.http.aiHttpClient as okHttpClient
+import io.legado.app.help.http.postJson
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.withContext
+import org.json.JSONArray
+import org.json.JSONObject
+
+object AiTavilyTool {
+
+    private const val TOOL_TAVILY_SEARCH = "search_web_tavily"
+
+    fun resolvedTools(): List<AiResolvedTool> {
+        if (!AppConfig.aiTavilyEnabled || AppConfig.aiTavilyApiKey.isBlank()) {
+            return emptyList()
+        }
+        return listOf(
+            AiResolvedTool(
+                name = TOOL_TAVILY_SEARCH,
+                definition = searchDefinition(),
+                execute = { args -> search(args) }
+            )
+        )
+    }
+
+    private fun searchDefinition(): JSONObject {
+        return JSONObject().apply {
+            put("type", "function")
+            put("function", JSONObject().apply {
+                put("name", TOOL_TAVILY_SEARCH)
+                put("description", "使用 Tavily 联网搜索实时网页信息，返回答案摘要、来源链接和内容片段。适合新闻、实时事件、最新产品信息和网页检索。")
+                put("parameters", JSONObject().apply {
+                    put("type", "object")
+                    put("properties", JSONObject().apply {
+                        put("query", JSONObject().apply {
+                            put("type", "string")
+                            put("description", "要搜索的问题或关键词。")
+                        })
+                        put("topic", JSONObject().apply {
+                            put("type", "string")
+                            put("enum", JSONArray(listOf("general", "news", "finance")))
+                            put("description", "搜索主题，默认使用设置中的值。")
+                        })
+                        put("searchDepth", JSONObject().apply {
+                            put("type", "string")
+                            put("enum", JSONArray(listOf("basic", "advanced", "ultra-fast")))
+                            put("description", "搜索深度，默认使用设置中的值。")
+                        })
+                        put("maxResults", JSONObject().apply {
+                            put("type", "integer")
+                            put("minimum", 1)
+                            put("maximum", 10)
+                            put("description", "最多返回几条结果，默认使用设置中的值。")
+                        })
+                        put("includeDomains", JSONObject().apply {
+                            put("type", "array")
+                            put("items", JSONObject().apply { put("type", "string") })
+                        })
+                        put("excludeDomains", JSONObject().apply {
+                            put("type", "array")
+                            put("items", JSONObject().apply { put("type", "string") })
+                        })
+                        put("includeAnswer", JSONObject().apply {
+                            put("type", "boolean")
+                            put("description", "是否返回 Tavily 的简短总结答案。默认 true。")
+                        })
+                    })
+                    put("required", JSONArray(listOf("query")))
+                    put("additionalProperties", false)
+                })
+            })
+        }
+    }
+
+    private suspend fun search(arguments: JSONObject?): String = withContext(IO) {
+        val query = arguments?.optString("query")?.trim().orEmpty()
+        if (query.isBlank()) {
+            return@withContext errorJson("query 不能为空")
+        }
+        val requestBody = JSONObject().apply {
+            put("query", query)
+            put("topic", arguments?.optString("topic")?.takeIf { it.isNotBlank() } ?: AppConfig.aiTavilyTopic)
+            put(
+                "search_depth",
+                arguments?.optString("searchDepth")?.takeIf { it.isNotBlank() } ?: AppConfig.aiTavilySearchDepth
+            )
+            put("max_results", (arguments?.optInt("maxResults", AppConfig.aiTavilyMaxResults)
+                ?: AppConfig.aiTavilyMaxResults).coerceIn(1, 10))
+            put("include_answer", arguments?.optBoolean("includeAnswer", true) ?: true)
+            put("include_raw_content", false)
+            appendStringArray(this, "include_domains", arguments?.optJSONArray("includeDomains"))
+            appendStringArray(this, "exclude_domains", arguments?.optJSONArray("excludeDomains"))
+        }
+        val response = okHttpClient.newCallResponse {
+            url(normalizeUrl(AppConfig.aiTavilyBaseUrl))
+            addHeader("Accept", "application/json")
+            addHeader("Authorization", "Bearer ${AppConfig.aiTavilyApiKey}")
+            postJson(requestBody.toString())
+        }
+        response.use { raw ->
+            val body = raw.body?.string().orEmpty()
+            if (!raw.isSuccessful) {
+                return@withContext errorJson(
+                    extractError(body).ifBlank { "${raw.code} ${raw.message}" },
+                    body
+                )
+            }
+            val root = JSONObject(body)
+            JSONObject().apply {
+                put("ok", true)
+                put("query", root.optString("query").ifBlank { query })
+                put("answer", root.optString("answer"))
+                put("responseTime", root.opt("response_time"))
+                root.optJSONObject("usage")?.let { put("usage", it) }
+                put("results", JSONArray().apply {
+                    val results = root.optJSONArray("results") ?: JSONArray()
+                    for (index in 0 until results.length()) {
+                        val item = results.optJSONObject(index) ?: continue
+                        put(JSONObject().apply {
+                            put("title", item.optString("title"))
+                            put("url", item.optString("url"))
+                            put("content", item.optString("content"))
+                            put("score", item.opt("score"))
+                            put("favicon", item.optString("favicon"))
+                        })
+                    }
+                })
+                val images = root.optJSONArray("images")
+                if (images != null) {
+                    put("images", images)
+                }
+            }.toString()
+        }
+    }
+
+    private fun appendStringArray(target: JSONObject, key: String, source: JSONArray?) {
+        if (source == null || source.length() == 0) return
+        val array = JSONArray()
+        for (index in 0 until source.length()) {
+            source.optString(index)?.trim()?.takeIf { it.isNotBlank() }?.let(array::put)
+        }
+        if (array.length() > 0) {
+            target.put(key, array)
+        }
+    }
+
+    private fun normalizeUrl(raw: String): String {
+        val normalized = raw.trim().trimEnd('/')
+        return if (normalized.endsWith("/search")) normalized else "$normalized/search"
+    }
+
+    private fun extractError(body: String): String {
+        if (body.isBlank()) return ""
+        return runCatching {
+            val root = JSONObject(body)
+            root.optJSONObject("error")?.optString("message")
+                ?: root.optString("message")
+                ?: root.optString("detail")
+        }.getOrDefault("")
+    }
+
+    private fun errorJson(message: String, raw: String? = null): String {
+        return JSONObject().apply {
+            put("ok", false)
+            put("error", message)
+            if (!raw.isNullOrBlank()) put("raw", raw.take(1000))
+        }.toString()
+    }
+}

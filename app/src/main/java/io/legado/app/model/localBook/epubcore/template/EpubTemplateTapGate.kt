@@ -1,1 +1,21 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKLyoqIE9uZSBzb3VyY2UgYWN0aW9uIHBlciByZWNlbnQgbmF0aXZlIHRhcDsgYXV0aG9yIHBvc3RNZXNzYWdlIGNhbGxzIGFyZSBub3QgdXNlciBnZXN0dXJlcy4gKi8KaW50ZXJuYWwgY2xhc3MgRXB1YlRlbXBsYXRlVGFwR2F0ZSB7CiAgICBwcml2YXRlIHZhciB0b2tlbiA9IC0xTAogICAgcHJpdmF0ZSB2YXIgdGFwcGVkQXQ6IExvbmc/ID0gbnVsbAoKICAgIGZ1biByZXNldCgpIHsgdG9rZW4gPSAtMUw7IHRhcHBlZEF0ID0gbnVsbCB9CgogICAgZnVuIHJlY29yZCh0b2tlbjogTG9uZywgbm93OiBMb25nKSB7CiAgICAgICAgdGhpcy50b2tlbiA9IHRva2VuCiAgICAgICAgdGFwcGVkQXQgPSBub3cKICAgIH0KCiAgICBmdW4gY29uc3VtZSh0b2tlbjogTG9uZywgbm93OiBMb25nKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIHRhcHBlZEF0ID0gdGFwcGVkQXQgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgaWYgKHRva2VuICE9IHRoaXMudG9rZW4gfHwgbm93IC0gdGFwcGVkQXQgIWluIDBMLi4xXzUwMEwpIHJldHVybiBmYWxzZQogICAgICAgIHJlc2V0KCkKICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.template
+
+/** One source action per recent native tap; author postMessage calls are not user gestures. */
+internal class EpubTemplateTapGate {
+    private var token = -1L
+    private var tappedAt: Long? = null
+
+    fun reset() { token = -1L; tappedAt = null }
+
+    fun record(token: Long, now: Long) {
+        this.token = token
+        tappedAt = now
+    }
+
+    fun consume(token: Long, now: Long): Boolean {
+        val tappedAt = tappedAt ?: return false
+        if (token != this.token || now - tappedAt !in 0L..1_500L) return false
+        reset()
+        return true
+    }
+}

@@ -1,1 +1,15 @@
-IyDmlofku7bnu5PmnoTku4vnu40KCiogYXBpIOaPkOS+m+eahOaOpeWPowoqIGJhc2Ug5Z+657G7CiogY29uc3RhbnQg5bi46YePCiogZGF0YSDmlbDmja4KKiBleGNlcHRpb24g6ZSZ6K+v57G75Z6LCiogaGVscCDluK7liqkKKiBsaWIg5bqTCiogbW9kZWwg6Kej5p6QCiogcmVjZWl2ZXIg5bm/5pKt5L6m5ZCsCiogc2VydmljZSDmnI3liqEKKiB1aSDnlYzpnaIKKiB1dGlscyDovoXliqnnsbsKKiB3ZWIgd2Vi5pyN5Yqh
+# 文件结构介绍
+
+* api 提供的接口
+* base 基类
+* constant 常量
+* data 数据
+* exception 错误类型
+* help 帮助
+* lib 库
+* model 解析
+* receiver 广播侦听
+* service 服务
+* ui 界面
+* utils 辅助类
+* web web服务

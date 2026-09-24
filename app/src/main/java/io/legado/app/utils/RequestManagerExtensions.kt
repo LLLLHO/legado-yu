@@ -1,1 +1,30 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkRlZmF1bHRMaWZlY3ljbGVPYnNlcnZlcgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLkxpZmVjeWNsZU93bmVyCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUuR2xpZGUKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5SZXF1ZXN0TWFuYWdlcgppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4Cgpwcml2YXRlIHZhbCBhcHBsaWNhdGlvblJlcXVlc3RNYW5hZ2VyIGJ5IGxhenkgewogICAgR2xpZGUud2l0aChhcHBDdHgpCn0KCmZ1biBSZXF1ZXN0TWFuYWdlci5saWZlY3ljbGUobGlmZWN5Y2xlOiBMaWZlY3ljbGUpOiBSZXF1ZXN0TWFuYWdlciB7CiAgICBpZiAodGhpcyA9PT0gYXBwbGljYXRpb25SZXF1ZXN0TWFuYWdlcikgewogICAgICAgIHJldHVybiB0aGlzCiAgICB9CgogICAgdmFsIG9ic2VydmVyID0gb2JqZWN0IDogRGVmYXVsdExpZmVjeWNsZU9ic2VydmVyIHsKICAgICAgICBvdmVycmlkZSBmdW4gb25SZXN1bWUob3duZXI6IExpZmVjeWNsZU93bmVyKSA9IG9uU3RhcnQoKQogICAgICAgIG92ZXJyaWRlIGZ1biBvblBhdXNlKG93bmVyOiBMaWZlY3ljbGVPd25lcikgPSBvblN0b3AoKQogICAgICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3kob3duZXI6IExpZmVjeWNsZU93bmVyKSB7CiAgICAgICAgICAgIG93bmVyLmxpZmVjeWNsZS5yZW1vdmVPYnNlcnZlcih0aGlzKQogICAgICAgIH0KICAgIH0KCiAgICBsaWZlY3ljbGUuYWRkT2JzZXJ2ZXIob2JzZXJ2ZXIpCgogICAgcmV0dXJuIHRoaXMKfQo=
+package io.legado.app.utils
+
+import androidx.lifecycle.DefaultLifecycleObserver
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleOwner
+import com.bumptech.glide.Glide
+import com.bumptech.glide.RequestManager
+import splitties.init.appCtx
+
+private val applicationRequestManager by lazy {
+    Glide.with(appCtx)
+}
+
+fun RequestManager.lifecycle(lifecycle: Lifecycle): RequestManager {
+    if (this === applicationRequestManager) {
+        return this
+    }
+
+    val observer = object : DefaultLifecycleObserver {
+        override fun onResume(owner: LifecycleOwner) = onStart()
+        override fun onPause(owner: LifecycleOwner) = onStop()
+        override fun onDestroy(owner: LifecycleOwner) {
+            owner.lifecycle.removeObserver(this)
+        }
+    }
+
+    lifecycle.addObserver(observer)
+
+    return this
+}

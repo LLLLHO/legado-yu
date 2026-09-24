@@ -1,1 +1,54 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC51dGlsLkxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKCm9iamVjdCBEZWJ1Z0xvZyB7CgogICAgZnVuIGUodGFnOiBTdHJpbmcsIHRocm93YWJsZTogVGhyb3dhYmxlKSB7CiAgICAgICAgaWYgKEFwcENvbmZpZy5yZWNvcmRMb2cpIHsKICAgICAgICAgICAgTG9nLmUodGFnLCB0aHJvd2FibGUuc3RhY2tUcmFjZVRvU3RyaW5nKCkpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBlKHRhZzogU3RyaW5nLCBtc2c6IFN0cmluZywgdGhyb3dhYmxlOiBUaHJvd2FibGU/ID0gbnVsbCkgewogICAgICAgIGlmIChBcHBDb25maWcucmVjb3JkTG9nKSB7CiAgICAgICAgICAgIGlmICh0aHJvd2FibGUgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgTG9nLmUodGFnLCBtc2cpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBMb2cuZSh0YWcsIG1zZywgdGhyb3dhYmxlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkKHRhZzogU3RyaW5nLCBtc2c6IFN0cmluZywgdGhyb3dhYmxlOiBUaHJvd2FibGU/ID0gbnVsbCkgewogICAgICAgIGlmIChBcHBDb25maWcucmVjb3JkTG9nKSB7CiAgICAgICAgICAgIGlmICh0aHJvd2FibGUgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgTG9nLmQodGFnLCBtc2cpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBMb2cuZCh0YWcsIG1zZywgdGhyb3dhYmxlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBpKHRhZzogU3RyaW5nLCBtc2c6IFN0cmluZywgdGhyb3dhYmxlOiBUaHJvd2FibGU/ID0gbnVsbCkgewogICAgICAgIGlmIChBcHBDb25maWcucmVjb3JkTG9nKSB7CiAgICAgICAgICAgIGlmICh0aHJvd2FibGUgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgTG9nLmkodGFnLCBtc2cpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBMb2cuaSh0YWcsIG1zZywgdGhyb3dhYmxlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biB3KHRhZzogU3RyaW5nLCBtc2c6IFN0cmluZywgdGhyb3dhYmxlOiBUaHJvd2FibGU/ID0gbnVsbCkgewogICAgICAgIGlmIChBcHBDb25maWcucmVjb3JkTG9nKSB7CiAgICAgICAgICAgIGlmICh0aHJvd2FibGUgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgTG9nLncodGFnLCBtc2cpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBMb2cudyh0YWcsIG1zZywgdGhyb3dhYmxlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.utils
+
+import android.util.Log
+import io.legado.app.help.config.AppConfig
+
+object DebugLog {
+
+    fun e(tag: String, throwable: Throwable) {
+        if (AppConfig.recordLog) {
+            Log.e(tag, throwable.stackTraceToString())
+        }
+    }
+
+    fun e(tag: String, msg: String, throwable: Throwable? = null) {
+        if (AppConfig.recordLog) {
+            if (throwable == null) {
+                Log.e(tag, msg)
+            } else {
+                Log.e(tag, msg, throwable)
+            }
+        }
+    }
+
+    fun d(tag: String, msg: String, throwable: Throwable? = null) {
+        if (AppConfig.recordLog) {
+            if (throwable == null) {
+                Log.d(tag, msg)
+            } else {
+                Log.d(tag, msg, throwable)
+            }
+        }
+    }
+
+    fun i(tag: String, msg: String, throwable: Throwable? = null) {
+        if (AppConfig.recordLog) {
+            if (throwable == null) {
+                Log.i(tag, msg)
+            } else {
+                Log.i(tag, msg, throwable)
+            }
+        }
+    }
+
+    fun w(tag: String, msg: String, throwable: Throwable? = null) {
+        if (AppConfig.recordLog) {
+            if (throwable == null) {
+                Log.w(tag, msg)
+            } else {
+                Log.w(tag, msg, throwable)
+            }
+        }
+    }
+
+}

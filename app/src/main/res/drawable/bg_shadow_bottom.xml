@@ -1,1 +1,8 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNoYXBlIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+CiAgICA8IS0t5a6e546w5bqU55So6IOM5pmv6aKc6Imy5riQ5Y+YLS0+CiAgICA8Z3JhZGllbnQKICAgICAgICBhbmRyb2lkOnN0YXJ0Q29sb3I9IiMxNzAwMDAwMCIKICAgICAgICBhbmRyb2lkOmVuZENvbG9yPSIjMDAwMDAwMDAiCiAgICAgICAgYW5kcm9pZDphbmdsZT0iOTAiIC8+Cjwvc2hhcGU+
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--实现应用背景颜色渐变-->
+    <gradient
+        android:startColor="#17000000"
+        android:endColor="#00000000"
+        android:angle="90" />
+</shape>

@@ -1,1 +1,48 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKLyoqIE9uZSBib3VuZGVkIHNldCBvZiBtZWFzdXJlbWVudHMgZm9yIHRoZSBsYXRlc3QgbG9hZCBvciBpbnRlcmFjdGlvbi4gKi8KaW50ZXJuYWwgY2xhc3MgQm9va0luZm9XZWJJbnRyb0hlaWdodFNjaGVkdWxlcigKICAgIHByaXZhdGUgdmFsIHBvc3REZWxheWVkOiAoUnVubmFibGUsIExvbmcpIC0+IFVuaXQsCiAgICBwcml2YXRlIHZhbCByZW1vdmVDYWxsYmFja3M6IChSdW5uYWJsZSkgLT4gVW5pdCwKICAgIHByaXZhdGUgdmFsIGlzVG9rZW5BY3RpdmU6IChMb25nKSAtPiBCb29sZWFuLAogICAgcHJpdmF0ZSB2YWwgbWVhc3VyZTogKExvbmcpIC0+IFVuaXQsCiAgICBwcml2YXRlIHZhbCBub3dNaWxsaXM6ICgpIC0+IExvbmcgPSB7IFN5c3RlbS5uYW5vVGltZSgpIC8gMV8wMDBfMDAwTCB9CikgewogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIFBlbmRpbmcodmFsIHRva2VuOiBMb25nLCB2YWwgZGVhZGxpbmU6IExvbmcsIHZhbCB0YXNrOiBSdW5uYWJsZSkKICAgIHByaXZhdGUgdmFsIHBlbmRpbmcgPSBtdXRhYmxlTGlzdE9mPFBlbmRpbmc+KCkKICAgIHByaXZhdGUgdmFyIGdlbmVyYXRpb24gPSAwTAogICAgcHJpdmF0ZSB2YXIgZW5hYmxlZCA9IHRydWUKCiAgICBmdW4gc2V0RW5hYmxlZCh2YWx1ZTogQm9vbGVhbikgewogICAgICAgIGVuYWJsZWQgPSB2YWx1ZQogICAgICAgIGlmICghdmFsdWUpIGNhbmNlbCgpCiAgICB9CgogICAgZnVuIHJlcXVlc3QodG9rZW46IExvbmcsIGRlbGF5czogTG9uZ0FycmF5KSB7CiAgICAgICAgaWYgKCFlbmFibGVkIHx8ICFpc1Rva2VuQWN0aXZlKHRva2VuKSkgcmV0dXJuCiAgICAgICAgdmFsIG5vdyA9IG5vd01pbGxpcygpCiAgICAgICAgdmFsIHNldHRsZURlYWRsaW5lID0gcGVuZGluZy5maWx0ZXIgeyBpdC50b2tlbiA9PSB0b2tlbiB9Lm1heE9mT3JOdWxsIHsgaXQuZGVhZGxpbmUgfQogICAgICAgIGNhbmNlbCgpCiAgICAgICAgdmFsIHJlcXVlc3RHZW5lcmF0aW9uID0gZ2VuZXJhdGlvbgogICAgICAgIHZhbCBuZXh0RGVsYXlzID0gZGVsYXlzLmRpc3RpbmN0KCkuc29ydGVkKCkudG9NdXRhYmxlTGlzdCgpCiAgICAgICAgLy8gQSBxdWljayBzd2lwZSBtdXN0IG5vdCBkaXNjYXJkIHRoZSBmaW5hbCBjaGVjayBmb3IgYSBsYXRlIGltYWdlIG9yIGV4cGFuc2lvbi4KICAgICAgICBpZiAobmV4dERlbGF5cy5pc05vdEVtcHR5KCkgJiYgc2V0dGxlRGVhZGxpbmUgIT0gbnVsbCkgewogICAgICAgICAgICBuZXh0RGVsYXlzW25leHREZWxheXMubGFzdEluZGV4XSA9IG1heE9mKG5leHREZWxheXMubGFzdCgpLCBzZXR0bGVEZWFkbGluZSAtIG5vdykKICAgICAgICB9CiAgICAgICAgbmV4dERlbGF5cy5mb3JFYWNoIHsgZGVsYXkgLT4KICAgICAgICAgICAgbGF0ZWluaXQgdmFyIHRhc2s6IFJ1bm5hYmxlCiAgICAgICAgICAgIHRhc2sgPSBSdW5uYWJsZSB7CiAgICAgICAgICAgICAgICBwZW5kaW5nLnJlbW92ZUFsbCB7IGl0LnRhc2sgPT09IHRhc2sgfQogICAgICAgICAgICAgICAgaWYgKGVuYWJsZWQgJiYgZ2VuZXJhdGlvbiA9PSByZXF1ZXN0R2VuZXJhdGlvbiAmJiBpc1Rva2VuQWN0aXZlKHRva2VuKSkgbWVhc3VyZSh0b2tlbikKICAgICAgICAgICAgfQogICAgICAgICAgICBwZW5kaW5nICs9IFBlbmRpbmcodG9rZW4sIG5vdyArIGRlbGF5LCB0YXNrKQogICAgICAgICAgICBwb3N0RGVsYXllZCh0YXNrLCBkZWxheSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGNhbmNlbCgpIHsKICAgICAgICBnZW5lcmF0aW9uKysKICAgICAgICBwZW5kaW5nLmZvckVhY2ggeyByZW1vdmVDYWxsYmFja3MoaXQudGFzaykgfQogICAgICAgIHBlbmRpbmcuY2xlYXIoKQogICAgfQp9Cg==
+package io.legado.app.ui.book.info
+
+/** One bounded set of measurements for the latest load or interaction. */
+internal class BookInfoWebIntroHeightScheduler(
+    private val postDelayed: (Runnable, Long) -> Unit,
+    private val removeCallbacks: (Runnable) -> Unit,
+    private val isTokenActive: (Long) -> Boolean,
+    private val measure: (Long) -> Unit,
+    private val nowMillis: () -> Long = { System.nanoTime() / 1_000_000L }
+) {
+    private data class Pending(val token: Long, val deadline: Long, val task: Runnable)
+    private val pending = mutableListOf<Pending>()
+    private var generation = 0L
+    private var enabled = true
+
+    fun setEnabled(value: Boolean) {
+        enabled = value
+        if (!value) cancel()
+    }
+
+    fun request(token: Long, delays: LongArray) {
+        if (!enabled || !isTokenActive(token)) return
+        val now = nowMillis()
+        val settleDeadline = pending.filter { it.token == token }.maxOfOrNull { it.deadline }
+        cancel()
+        val requestGeneration = generation
+        val nextDelays = delays.distinct().sorted().toMutableList()
+        // A quick swipe must not discard the final check for a late image or expansion.
+        if (nextDelays.isNotEmpty() && settleDeadline != null) {
+            nextDelays[nextDelays.lastIndex] = maxOf(nextDelays.last(), settleDeadline - now)
+        }
+        nextDelays.forEach { delay ->
+            lateinit var task: Runnable
+            task = Runnable {
+                pending.removeAll { it.task === task }
+                if (enabled && generation == requestGeneration && isTokenActive(token)) measure(token)
+            }
+            pending += Pending(token, now + delay, task)
+            postDelayed(task, delay)
+        }
+    }
+
+    fun cancel() {
+        generation++
+        pending.forEach { removeCallbacks(it.task) }
+        pending.clear()
+    }
+}

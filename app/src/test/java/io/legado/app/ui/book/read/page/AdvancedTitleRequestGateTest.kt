@@ -1,1 +1,137 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFNhbWUKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEFkdmFuY2VkVGl0bGVSZXF1ZXN0R2F0ZVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gY29udGVudENoYW5nZVJlamVjdHNFdmVyeU9sZGVyUmVxdWVzdCgpIHsKICAgICAgICB2YWwgZ2F0ZSA9IEFkdmFuY2VkVGl0bGVSZXF1ZXN0R2F0ZSgpCiAgICAgICAgZ2F0ZS5uZXh0Q29udGVudCgpCiAgICAgICAgdmFsIHByaW1hcnkgPSBnYXRlLmJlZ2luKEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlksICJhIiwgInNvdXJjZS1hIikKICAgICAgICB2YWwgcGFpciA9IGdhdGUuYmVnaW4oQWR2YW5jZWRUaXRsZVNsb3QuUEFJUiwgImEtcGFpciIsICJzb3VyY2UtcGFpciIpCiAgICAgICAgYXNzZXJ0VHJ1ZShnYXRlLm1hcmtSZWFkeShwcmltYXJ5KSkKICAgICAgICBhc3NlcnRUcnVlKGdhdGUubWFya1JlYWR5KHBhaXIpKQoKICAgICAgICBnYXRlLm5leHRDb250ZW50KCkKCiAgICAgICAgYXNzZXJ0RmFsc2UoZ2F0ZS5hY2NlcHRzKHByaW1hcnkpKQogICAgICAgIGFzc2VydEZhbHNlKGdhdGUuYWNjZXB0cyhwYWlyKSkKICAgICAgICBhc3NlcnRGYWxzZShnYXRlLmhhc0N1cnJlbnQoQWR2YW5jZWRUaXRsZVNsb3QuUFJJTUFSWSwgImEiLCAic291cmNlLWEiKSkKICAgICAgICBhc3NlcnRGYWxzZShnYXRlLmhhc0N1cnJlbnQoQWR2YW5jZWRUaXRsZVNsb3QuUEFJUiwgImEtcGFpciIsICJzb3VyY2UtcGFpciIpKQogICAgICAgIGFzc2VydE51bGwoZ2F0ZS5yZWFkeVRva2VuKEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlkpKQogICAgICAgIGFzc2VydE51bGwoZ2F0ZS5yZWFkeVRva2VuKEFkdmFuY2VkVGl0bGVTbG90LlBBSVIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gbGF0ZXN0UmVxdWVzdFdpbnNXaGVuS2V5c1JlcGVhdCgpIHsKICAgICAgICB2YWwgZ2F0ZSA9IEFkdmFuY2VkVGl0bGVSZXF1ZXN0R2F0ZSgpCiAgICAgICAgZ2F0ZS5uZXh0Q29udGVudCgpCiAgICAgICAgdmFsIGZpcnN0QSA9IGdhdGUuYmVnaW4oQWR2YW5jZWRUaXRsZVNsb3QuUFJJTUFSWSwgImEiLCAic291cmNlIikKICAgICAgICBnYXRlLmJlZ2luKEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlksICJiIiwgInNvdXJjZSIpCiAgICAgICAgdmFsIHNlY29uZEEgPSBnYXRlLmJlZ2luKEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlksICJhIiwgInNvdXJjZSIpCgogICAgICAgIGFzc2VydEZhbHNlKGdhdGUuYWNjZXB0cyhmaXJzdEEpKQogICAgICAgIGFzc2VydFRydWUoZ2F0ZS5hY2NlcHRzKHNlY29uZEEpKQogICAgICAgIGFzc2VydFRydWUoZ2F0ZS5oYXNDdXJyZW50KEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlksICJhIiwgInNvdXJjZSIpKQogICAgICAgIGFzc2VydEZhbHNlKGdhdGUuaGFzQ3VycmVudChBZHZhbmNlZFRpdGxlU2xvdC5QUklNQVJZLCAiYiIsICJzb3VyY2UiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHNhbWVDb21wb3NpdGlvbktleUZyb21EaWZmZXJlbnRTb3VyY2VTdGFydHNBTmV3UmVxdWVzdCgpIHsKICAgICAgICB2YWwgZ2F0ZSA9IEFkdmFuY2VkVGl0bGVSZXF1ZXN0R2F0ZSgpCiAgICAgICAgZ2F0ZS5uZXh0Q29udGVudCgpCiAgICAgICAgdmFsIGZpcnN0U291cmNlID0gZ2F0ZS5iZWdpbihBZHZhbmNlZFRpdGxlU2xvdC5QUklNQVJZLCAic2hhcmVkIiwgInNvdXJjZS1hIikKICAgICAgICBhc3NlcnRUcnVlKGdhdGUubWFya1JlYWR5KGZpcnN0U291cmNlKSkKICAgICAgICBhc3NlcnRTYW1lKGZpcnN0U291cmNlLCBnYXRlLnJlYWR5VG9rZW4oQWR2YW5jZWRUaXRsZVNsb3QuUFJJTUFSWSkpCgogICAgICAgIHZhbCBzZWNvbmRTb3VyY2UgPSBnYXRlLmJlZ2luKEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlksICJzaGFyZWQiLCAic291cmNlLWIiKQoKICAgICAgICBhc3NlcnRGYWxzZShnYXRlLmFjY2VwdHMoZmlyc3RTb3VyY2UpKQogICAgICAgIGFzc2VydFRydWUoZ2F0ZS5hY2NlcHRzKHNlY29uZFNvdXJjZSkpCiAgICAgICAgYXNzZXJ0TnVsbChnYXRlLnJlYWR5VG9rZW4oQWR2YW5jZWRUaXRsZVNsb3QuUFJJTUFSWSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoZ2F0ZS5tYXJrUmVhZHkoZmlyc3RTb3VyY2UpKQogICAgICAgIGFzc2VydEZhbHNlKGdhdGUuaGFzQ3VycmVudChBZHZhbmNlZFRpdGxlU2xvdC5QUklNQVJZLCAic2hhcmVkIiwgInNvdXJjZS1hIikpCiAgICAgICAgYXNzZXJ0VHJ1ZShnYXRlLmhhc0N1cnJlbnQoQWR2YW5jZWRUaXRsZVNsb3QuUFJJTUFSWSwgInNoYXJlZCIsICJzb3VyY2UtYiIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gY2xlYXJpbmdPbmVTbG90RG9lc05vdEludmFsaWRhdGVUaGVPdGhlcigpIHsKICAgICAgICB2YWwgZ2F0ZSA9IEFkdmFuY2VkVGl0bGVSZXF1ZXN0R2F0ZSgpCiAgICAgICAgZ2F0ZS5uZXh0Q29udGVudCgpCiAgICAgICAgdmFsIHByaW1hcnkgPSBnYXRlLmJlZ2luKEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlksICJhIiwgInNvdXJjZS1hIikKICAgICAgICB2YWwgcGFpciA9IGdhdGUuYmVnaW4oQWR2YW5jZWRUaXRsZVNsb3QuUEFJUiwgImIiLCAic291cmNlLWIiKQogICAgICAgIGFzc2VydFRydWUoZ2F0ZS5tYXJrUmVhZHkocHJpbWFyeSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShnYXRlLm1hcmtSZWFkeShwYWlyKSkKCiAgICAgICAgZ2F0ZS5jbGVhcihBZHZhbmNlZFRpdGxlU2xvdC5QUklNQVJZKQoKICAgICAgICBhc3NlcnRGYWxzZShnYXRlLmFjY2VwdHMocHJpbWFyeSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShnYXRlLmFjY2VwdHMocGFpcikpCiAgICAgICAgYXNzZXJ0RmFsc2UoZ2F0ZS5oYXNDdXJyZW50KEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlksICJhIiwgInNvdXJjZS1hIikpCiAgICAgICAgYXNzZXJ0VHJ1ZShnYXRlLmhhc0N1cnJlbnQoQWR2YW5jZWRUaXRsZVNsb3QuUEFJUiwgImIiLCAic291cmNlLWIiKSkKICAgICAgICBhc3NlcnROdWxsKGdhdGUucmVhZHlUb2tlbihBZHZhbmNlZFRpdGxlU2xvdC5QUklNQVJZKSkKICAgICAgICBhc3NlcnRTYW1lKHBhaXIsIGdhdGUucmVhZHlUb2tlbihBZHZhbmNlZFRpdGxlU2xvdC5QQUlSKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGZhaWx1cmVDbGVhcnNSZWFkeUJ1dEtlZXBzQ3VycmVudFJlcXVlc3QoKSB7CiAgICAgICAgdmFsIGdhdGUgPSBBZHZhbmNlZFRpdGxlUmVxdWVzdEdhdGUoKQogICAgICAgIGdhdGUubmV4dENvbnRlbnQoKQogICAgICAgIHZhbCB0b2tlbiA9IGdhdGUuYmVnaW4oQWR2YW5jZWRUaXRsZVNsb3QuUFJJTUFSWSwgImEiLCAic291cmNlLWEiKQogICAgICAgIGFzc2VydFRydWUoZ2F0ZS5tYXJrUmVhZHkodG9rZW4pKQoKICAgICAgICBhc3NlcnRUcnVlKGdhdGUuZmFpbCh0b2tlbikpCgogICAgICAgIGFzc2VydE51bGwoZ2F0ZS5yZWFkeVRva2VuKEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlkpKQogICAgICAgIGFzc2VydFRydWUoZ2F0ZS5hY2NlcHRzKHRva2VuKSkKICAgICAgICBhc3NlcnRUcnVlKGdhdGUuaGFzQ3VycmVudChBZHZhbmNlZFRpdGxlU2xvdC5QUklNQVJZLCAiYSIsICJzb3VyY2UtYSIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gc3RhbGVGYWlsdXJlQ2Fubm90Q2xlYXJUaGVDdXJyZW50UmVhZHlSZXF1ZXN0KCkgewogICAgICAgIHZhbCBnYXRlID0gQWR2YW5jZWRUaXRsZVJlcXVlc3RHYXRlKCkKICAgICAgICBnYXRlLm5leHRDb250ZW50KCkKICAgICAgICB2YWwgc3RhbGUgPSBnYXRlLmJlZ2luKEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlksICJhIiwgInNvdXJjZS1hIikKICAgICAgICB2YWwgY3VycmVudCA9IGdhdGUuYmVnaW4oQWR2YW5jZWRUaXRsZVNsb3QuUFJJTUFSWSwgImEiLCAic291cmNlLWIiKQogICAgICAgIGFzc2VydFRydWUoZ2F0ZS5tYXJrUmVhZHkoY3VycmVudCkpCgogICAgICAgIGFzc2VydEZhbHNlKGdhdGUuZmFpbChzdGFsZSkpCgogICAgICAgIGFzc2VydFNhbWUoY3VycmVudCwgZ2F0ZS5yZWFkeVRva2VuKEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlkpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcmVxdWVzdElzTm90UHJlc2VudGVkVW50aWxJdHNSZWFkeUZyYW1lSXNQdWJsaXNoZWQoKSB7CiAgICAgICAgdmFsIGdhdGUgPSBBZHZhbmNlZFRpdGxlUmVxdWVzdEdhdGUoKQogICAgICAgIGdhdGUubmV4dENvbnRlbnQoKQogICAgICAgIHZhbCB0b2tlbiA9IGdhdGUuYmVnaW4oQWR2YW5jZWRUaXRsZVNsb3QuUFJJTUFSWSwgImEiLCAic291cmNlLWEiKQoKICAgICAgICBhc3NlcnROdWxsKGdhdGUucHJlc2VudGVkVG9rZW4oQWR2YW5jZWRUaXRsZVNsb3QuUFJJTUFSWSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoZ2F0ZS5tYXJrUHJlc2VudGVkKHRva2VuKSkKICAgICAgICBhc3NlcnRUcnVlKGdhdGUubWFya1JlYWR5KHRva2VuKSkKICAgICAgICBhc3NlcnROdWxsKGdhdGUucHJlc2VudGVkVG9rZW4oQWR2YW5jZWRUaXRsZVNsb3QuUFJJTUFSWSkpCgogICAgICAgIGFzc2VydFRydWUoZ2F0ZS5tYXJrUHJlc2VudGVkKHRva2VuKSkKICAgICAgICBhc3NlcnRTYW1lKHRva2VuLCBnYXRlLnByZXNlbnRlZFRva2VuKEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlkpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gc3RhbGVGcmFtZUNhbm5vdFByZXNlbnRBUmVwbGFjZW1lbnRSZXF1ZXN0KCkgewogICAgICAgIHZhbCBnYXRlID0gQWR2YW5jZWRUaXRsZVJlcXVlc3RHYXRlKCkKICAgICAgICBnYXRlLm5leHRDb250ZW50KCkKICAgICAgICB2YWwgc3RhbGUgPSBnYXRlLmJlZ2luKEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlksICJhIiwgInNvdXJjZS1hIikKICAgICAgICBhc3NlcnRUcnVlKGdhdGUubWFya1JlYWR5KHN0YWxlKSkKICAgICAgICB2YWwgY3VycmVudCA9IGdhdGUuYmVnaW4oQWR2YW5jZWRUaXRsZVNsb3QuUFJJTUFSWSwgImIiLCAic291cmNlLWIiKQogICAgICAgIGFzc2VydFRydWUoZ2F0ZS5tYXJrUmVhZHkoY3VycmVudCkpCgogICAgICAgIGFzc2VydEZhbHNlKGdhdGUubWFya1ByZXNlbnRlZChzdGFsZSkpCiAgICAgICAgYXNzZXJ0TnVsbChnYXRlLnByZXNlbnRlZFRva2VuKEFkdmFuY2VkVGl0bGVTbG90LlBSSU1BUlkpKQogICAgICAgIGFzc2VydFRydWUoZ2F0ZS5tYXJrUHJlc2VudGVkKGN1cnJlbnQpKQogICAgICAgIGFzc2VydFNhbWUoY3VycmVudCwgZ2F0ZS5wcmVzZW50ZWRUb2tlbihBZHZhbmNlZFRpdGxlU2xvdC5QUklNQVJZKSkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.page
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertSame
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class AdvancedTitleRequestGateTest {
+
+    @Test
+    fun contentChangeRejectsEveryOlderRequest() {
+        val gate = AdvancedTitleRequestGate()
+        gate.nextContent()
+        val primary = gate.begin(AdvancedTitleSlot.PRIMARY, "a", "source-a")
+        val pair = gate.begin(AdvancedTitleSlot.PAIR, "a-pair", "source-pair")
+        assertTrue(gate.markReady(primary))
+        assertTrue(gate.markReady(pair))
+
+        gate.nextContent()
+
+        assertFalse(gate.accepts(primary))
+        assertFalse(gate.accepts(pair))
+        assertFalse(gate.hasCurrent(AdvancedTitleSlot.PRIMARY, "a", "source-a"))
+        assertFalse(gate.hasCurrent(AdvancedTitleSlot.PAIR, "a-pair", "source-pair"))
+        assertNull(gate.readyToken(AdvancedTitleSlot.PRIMARY))
+        assertNull(gate.readyToken(AdvancedTitleSlot.PAIR))
+    }
+
+    @Test
+    fun latestRequestWinsWhenKeysRepeat() {
+        val gate = AdvancedTitleRequestGate()
+        gate.nextContent()
+        val firstA = gate.begin(AdvancedTitleSlot.PRIMARY, "a", "source")
+        gate.begin(AdvancedTitleSlot.PRIMARY, "b", "source")
+        val secondA = gate.begin(AdvancedTitleSlot.PRIMARY, "a", "source")
+
+        assertFalse(gate.accepts(firstA))
+        assertTrue(gate.accepts(secondA))
+        assertTrue(gate.hasCurrent(AdvancedTitleSlot.PRIMARY, "a", "source"))
+        assertFalse(gate.hasCurrent(AdvancedTitleSlot.PRIMARY, "b", "source"))
+    }
+
+    @Test
+    fun sameCompositionKeyFromDifferentSourceStartsANewRequest() {
+        val gate = AdvancedTitleRequestGate()
+        gate.nextContent()
+        val firstSource = gate.begin(AdvancedTitleSlot.PRIMARY, "shared", "source-a")
+        assertTrue(gate.markReady(firstSource))
+        assertSame(firstSource, gate.readyToken(AdvancedTitleSlot.PRIMARY))
+
+        val secondSource = gate.begin(AdvancedTitleSlot.PRIMARY, "shared", "source-b")
+
+        assertFalse(gate.accepts(firstSource))
+        assertTrue(gate.accepts(secondSource))
+        assertNull(gate.readyToken(AdvancedTitleSlot.PRIMARY))
+        assertFalse(gate.markReady(firstSource))
+        assertFalse(gate.hasCurrent(AdvancedTitleSlot.PRIMARY, "shared", "source-a"))
+        assertTrue(gate.hasCurrent(AdvancedTitleSlot.PRIMARY, "shared", "source-b"))
+    }
+
+    @Test
+    fun clearingOneSlotDoesNotInvalidateTheOther() {
+        val gate = AdvancedTitleRequestGate()
+        gate.nextContent()
+        val primary = gate.begin(AdvancedTitleSlot.PRIMARY, "a", "source-a")
+        val pair = gate.begin(AdvancedTitleSlot.PAIR, "b", "source-b")
+        assertTrue(gate.markReady(primary))
+        assertTrue(gate.markReady(pair))
+
+        gate.clear(AdvancedTitleSlot.PRIMARY)
+
+        assertFalse(gate.accepts(primary))
+        assertTrue(gate.accepts(pair))
+        assertFalse(gate.hasCurrent(AdvancedTitleSlot.PRIMARY, "a", "source-a"))
+        assertTrue(gate.hasCurrent(AdvancedTitleSlot.PAIR, "b", "source-b"))
+        assertNull(gate.readyToken(AdvancedTitleSlot.PRIMARY))
+        assertSame(pair, gate.readyToken(AdvancedTitleSlot.PAIR))
+    }
+
+    @Test
+    fun failureClearsReadyButKeepsCurrentRequest() {
+        val gate = AdvancedTitleRequestGate()
+        gate.nextContent()
+        val token = gate.begin(AdvancedTitleSlot.PRIMARY, "a", "source-a")
+        assertTrue(gate.markReady(token))
+
+        assertTrue(gate.fail(token))
+
+        assertNull(gate.readyToken(AdvancedTitleSlot.PRIMARY))
+        assertTrue(gate.accepts(token))
+        assertTrue(gate.hasCurrent(AdvancedTitleSlot.PRIMARY, "a", "source-a"))
+    }
+
+    @Test
+    fun staleFailureCannotClearTheCurrentReadyRequest() {
+        val gate = AdvancedTitleRequestGate()
+        gate.nextContent()
+        val stale = gate.begin(AdvancedTitleSlot.PRIMARY, "a", "source-a")
+        val current = gate.begin(AdvancedTitleSlot.PRIMARY, "a", "source-b")
+        assertTrue(gate.markReady(current))
+
+        assertFalse(gate.fail(stale))
+
+        assertSame(current, gate.readyToken(AdvancedTitleSlot.PRIMARY))
+    }
+
+    @Test
+    fun requestIsNotPresentedUntilItsReadyFrameIsPublished() {
+        val gate = AdvancedTitleRequestGate()
+        gate.nextContent()
+        val token = gate.begin(AdvancedTitleSlot.PRIMARY, "a", "source-a")
+
+        assertNull(gate.presentedToken(AdvancedTitleSlot.PRIMARY))
+        assertFalse(gate.markPresented(token))
+        assertTrue(gate.markReady(token))
+        assertNull(gate.presentedToken(AdvancedTitleSlot.PRIMARY))
+
+        assertTrue(gate.markPresented(token))
+        assertSame(token, gate.presentedToken(AdvancedTitleSlot.PRIMARY))
+    }
+
+    @Test
+    fun staleFrameCannotPresentAReplacementRequest() {
+        val gate = AdvancedTitleRequestGate()
+        gate.nextContent()
+        val stale = gate.begin(AdvancedTitleSlot.PRIMARY, "a", "source-a")
+        assertTrue(gate.markReady(stale))
+        val current = gate.begin(AdvancedTitleSlot.PRIMARY, "b", "source-b")
+        assertTrue(gate.markReady(current))
+
+        assertFalse(gate.markPresented(stale))
+        assertNull(gate.presentedToken(AdvancedTitleSlot.PRIMARY))
+        assertTrue(gate.markPresented(current))
+        assertSame(current, gate.presentedToken(AdvancedTitleSlot.PRIMARY))
+    }
+}

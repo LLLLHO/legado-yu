@@ -1,1 +1,264 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlOwppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5Db2xsZWN0aW9uOwppbXBvcnQgamF2YS51dGlsLkhhc2hTZXQ7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKaW1wb3J0IGphdmEudXRpbC5TZXQ7CgovKioKICogVGhlIHRhYmxlIG9mIGNvbnRlbnRzIG9mIHRoZSBib29rLgogKiBUaGUgVGFibGVPZkNvbnRlbnRzIGlzIGEgdHJlZSBzdHJ1Y3R1cmUgYXQgdGhlIHJvb3QgaXQgaXMgYSBsaXN0IG9mIFRPQ1JlZmVyZW5jZXMsIGVhY2ggaWYgd2hpY2ggbWF5IGhhdmUgYXMgY2hpbGRyZW4gYW5vdGhlciBsaXN0IG9mIFRPQ1JlZmVyZW5jZXMuCiAqIDxwPgogKiBUaGUgdGFibGUgb2YgY29udGVudHMgaXMgdXNlZCBieSBlcHViIGFzIGEgcXVpY2sgaW5kZXggdG8gY2hhcHRlcnMgYW5kIHNlY3Rpb25zIHdpdGhpbiBjaGFwdGVycy4KICogSXQgbWF5IGNvbnRhaW4gZHVwbGljYXRlIGVudHJpZXMsIG1heSBkZWNpZGUgdG8gcG9pbnQgbm90IHRvIGNlcnRhaW4gY2hhcHRlcnMsIGV0Yy4KICogPHA+CiAqIFNlZSB0aGUgc3BpbmUgZm9yIHRoZSBjb21wbGV0ZSBsaXN0IG9mIHNlY3Rpb25zIGluIHRoZSBvcmRlciBpbiB3aGljaCB0aGV5IHNob3VsZCBiZSByZWFkLgogKgogKiBAYXV0aG9yIHBhdWwKICogQHNlZSBTcGluZQogKi8KcHVibGljIGNsYXNzIFRhYmxlT2ZDb250ZW50cyBpbXBsZW1lbnRzIFNlcmlhbGl6YWJsZSB7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBzZXJpYWxWZXJzaW9uVUlEID0gLTMxNDczOTEyMzk5NjYyNzUxNTJMOwoKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgU3RyaW5nIERFRkFVTFRfUEFUSF9TRVBBUkFUT1IgPSAiLyI7CgogICAgcHJpdmF0ZSBMaXN0PFRPQ1JlZmVyZW5jZT4gdG9jUmVmZXJlbmNlczsKCiAgICBwdWJsaWMgVGFibGVPZkNvbnRlbnRzKCkgewogICAgICAgIHRoaXMobmV3IEFycmF5TGlzdDw+KCkpOwogICAgfQoKICAgIHB1YmxpYyBUYWJsZU9mQ29udGVudHMoTGlzdDxUT0NSZWZlcmVuY2U+IHRvY1JlZmVyZW5jZXMpIHsKICAgICAgICB0aGlzLnRvY1JlZmVyZW5jZXMgPSB0b2NSZWZlcmVuY2VzOwogICAgfQoKICAgIHB1YmxpYyBMaXN0PFRPQ1JlZmVyZW5jZT4gZ2V0VG9jUmVmZXJlbmNlcygpIHsKICAgICAgICByZXR1cm4gdG9jUmVmZXJlbmNlczsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRUb2NSZWZlcmVuY2VzKExpc3Q8VE9DUmVmZXJlbmNlPiB0b2NSZWZlcmVuY2VzKSB7CiAgICAgICAgdGhpcy50b2NSZWZlcmVuY2VzID0gdG9jUmVmZXJlbmNlczsKICAgIH0KCiAgICAvKioKICAgICAqIENhbGxzIGFkZFRPQ1JlZmVyZW5jZUF0TG9jYXRpb24gYWZ0ZXIgc3BsaXR0aW5nIHRoZSBwYXRoIHVzaW5nIHRoZSBERUZBVUxUX1BBVEhfU0VQQVJBVE9SLgogICAgICoKICAgICAqIEByZXR1cm4gdGhlIG5ldyBUT0NSZWZlcmVuY2UKICAgICAqLwogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCiAgICBwdWJsaWMgVE9DUmVmZXJlbmNlIGFkZFNlY3Rpb24oUmVzb3VyY2UgcmVzb3VyY2UsIFN0cmluZyBwYXRoKSB7CiAgICAgICAgcmV0dXJuIGFkZFNlY3Rpb24ocmVzb3VyY2UsIHBhdGgsIERFRkFVTFRfUEFUSF9TRVBBUkFUT1IpOwogICAgfQoKICAgIC8qKgogICAgICogQ2FsbHMgYWRkVE9DUmVmZXJlbmNlQXRMb2NhdGlvbiBhZnRlciBzcGxpdHRpbmcgdGhlIHBhdGggdXNpbmcgdGhlIGdpdmVuIHBhdGhTZXBhcmF0b3IuCiAgICAgKgogICAgICogQHBhcmFtIHJlc291cmNlICAgICAgcmVzb3VyY2UKICAgICAqIEBwYXJhbSBwYXRoICAgICAgICAgIHBhdGgKICAgICAqIEBwYXJhbSBwYXRoU2VwYXJhdG9yIHBhdGhTZXBhcmF0b3IKICAgICAqIEByZXR1cm4gdGhlIG5ldyBUT0NSZWZlcmVuY2UKICAgICAqLwogICAgcHVibGljIFRPQ1JlZmVyZW5jZSBhZGRTZWN0aW9uKFJlc291cmNlIHJlc291cmNlLCBTdHJpbmcgcGF0aCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTdHJpbmcgcGF0aFNlcGFyYXRvcikgewogICAgICAgIFN0cmluZ1tdIHBhdGhFbGVtZW50cyA9IHBhdGguc3BsaXQocGF0aFNlcGFyYXRvcik7CiAgICAgICAgcmV0dXJuIGFkZFNlY3Rpb24ocmVzb3VyY2UsIHBhdGhFbGVtZW50cyk7CiAgICB9CgogICAgLyoqCiAgICAgKiBGaW5kcyB0aGUgZmlyc3QgVE9DUmVmZXJlbmNlIGluIHRoZSBnaXZlbiBsaXN0IHRoYXQgaGFzIHRoZSBzYW1lIHRpdGxlIGFzIHRoZSBnaXZlbiBUaXRsZS4KICAgICAqCiAgICAgKiBAcGFyYW0gdGl0bGUgICAgICAgICB0aXRsZQogICAgICogQHBhcmFtIHRvY1JlZmVyZW5jZXMgdG9jUmVmZXJlbmNlcwogICAgICogQHJldHVybiBudWxsIGlmIG5vdCBmb3VuZC4KICAgICAqLwogICAgcHJpdmF0ZSBzdGF0aWMgVE9DUmVmZXJlbmNlIGZpbmRUb2NSZWZlcmVuY2VCeVRpdGxlKFN0cmluZyB0aXRsZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBMaXN0PFRPQ1JlZmVyZW5jZT4gdG9jUmVmZXJlbmNlcykgewogICAgICAgIGZvciAoVE9DUmVmZXJlbmNlIHRvY1JlZmVyZW5jZSA6IHRvY1JlZmVyZW5jZXMpIHsKICAgICAgICAgICAgaWYgKHRpdGxlLmVxdWFscyh0b2NSZWZlcmVuY2UuZ2V0VGl0bGUoKSkpIHsKICAgICAgICAgICAgICAgIHJldHVybiB0b2NSZWZlcmVuY2U7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGw7CiAgICB9CgogICAgLyoqCiAgICAgKiBBZGRzIHRoZSBnaXZlbiBSZXNvdXJjZXMgdG8gdGhlIFRhYmxlT2ZDb250ZW50cyBhdCB0aGUgbG9jYXRpb24gc3BlY2lmaWVkIGJ5IHRoZSBwYXRoRWxlbWVudHMuCiAgICAgKiA8cD4KICAgICAqIEV4YW1wbGU6CiAgICAgKiBDYWxsaW5nIHRoaXMgbWV0aG9kIHdpdGggYSBSZXNvdXJjZSBhbmQgbmV3IFN0cmluZ1tdIHsiY2hhcHRlcjEiLCAicGFyYWdyYXBoMSJ9IHdpbGwgcmVzdWx0IGluIHRoZSBmb2xsb3dpbmc6CiAgICAgKiA8dWw+CiAgICAgKiA8bGk+YSBUT0NSZWZlcmVuY2Ugd2l0aCB0aGUgdGl0bGUgImNoYXB0ZXIxIiBhdCB0aGUgcm9vdCBsZXZlbC48YnIvPgogICAgICogSWYgdGhpcyBUT0NSZWZlcmVuY2UgZGlkIG5vdCB5ZXQgZXhpc3QgaXQgd2lsbCBoYXZlIGJlZW4gY3JlYXRlZCBhbmQgZG9lcyBub3QgcG9pbnQgdG8gYW55IHJlc291cmNlPC9saT4KICAgICAqIDxsaT5BIFRPQ1JlZmVyZW5jZSB0aGF0IGhhcyB0aGUgdGl0bGUgInBhcmFncmFwaDEiLiBUaGlzIFRPQ1JlZmVyZW5jZSB3aWxsIGJlIHRoZSBjaGlsZCBvZiBUT0NSZWZlcmVuY2UgImNoYXB0ZXIxIiBhbmQKICAgICAqIHdpbGwgcG9pbnQgdG8gdGhlIGdpdmVuIFJlc291cmNlPC9saT4KICAgICAqIDwvdWw+CiAgICAgKgogICAgICogQHBhcmFtIHJlc291cmNlICAgICByZXNvdXJjZQogICAgICogQHBhcmFtIHBhdGhFbGVtZW50cyBwYXRoRWxlbWVudHMKICAgICAqIEByZXR1cm4gdGhlIG5ldyBUT0NSZWZlcmVuY2UKICAgICAqLwogICAgcHVibGljIFRPQ1JlZmVyZW5jZSBhZGRTZWN0aW9uKFJlc291cmNlIHJlc291cmNlLCBTdHJpbmdbXSBwYXRoRWxlbWVudHMpIHsKICAgICAgICBpZiAocGF0aEVsZW1lbnRzID09IG51bGwgfHwgcGF0aEVsZW1lbnRzLmxlbmd0aCA9PSAwKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgICAgICBUT0NSZWZlcmVuY2UgcmVzdWx0ID0gbnVsbDsKICAgICAgICBMaXN0PFRPQ1JlZmVyZW5jZT4gY3VycmVudFRvY1JlZmVyZW5jZXMgPSB0aGlzLnRvY1JlZmVyZW5jZXM7CiAgICAgICAgZm9yIChTdHJpbmcgY3VycmVudFRpdGxlIDogcGF0aEVsZW1lbnRzKSB7CiAgICAgICAgICAgIHJlc3VsdCA9IGZpbmRUb2NSZWZlcmVuY2VCeVRpdGxlKGN1cnJlbnRUaXRsZSwgY3VycmVudFRvY1JlZmVyZW5jZXMpOwogICAgICAgICAgICBpZiAocmVzdWx0ID09IG51bGwpIHsKICAgICAgICAgICAgICAgIHJlc3VsdCA9IG5ldyBUT0NSZWZlcmVuY2UoY3VycmVudFRpdGxlLCBudWxsKTsKICAgICAgICAgICAgICAgIGN1cnJlbnRUb2NSZWZlcmVuY2VzLmFkZChyZXN1bHQpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGN1cnJlbnRUb2NSZWZlcmVuY2VzID0gcmVzdWx0LmdldENoaWxkcmVuKCk7CiAgICAgICAgfQogICAgICAgIHJlc3VsdC5zZXRSZXNvdXJjZShyZXNvdXJjZSk7CiAgICAgICAgcmV0dXJuIHJlc3VsdDsKICAgIH0KCiAgICAvKioKICAgICAqIEFkZHMgdGhlIGdpdmVuIFJlc291cmNlcyB0byB0aGUgVGFibGVPZkNvbnRlbnRzIGF0IHRoZSBsb2NhdGlvbiBzcGVjaWZpZWQgYnkgdGhlIHBhdGhFbGVtZW50cy4KICAgICAqIDxwPgogICAgICogRXhhbXBsZToKICAgICAqIENhbGxpbmcgdGhpcyBtZXRob2Qgd2l0aCBhIFJlc291cmNlIGFuZCBuZXcgaW50W10gezAsIDB9IHdpbGwgcmVzdWx0IGluIHRoZSBmb2xsb3dpbmc6CiAgICAgKiA8dWw+CiAgICAgKiA8bGk+YSBUT0NSZWZlcmVuY2UgYXQgdGhlIHJvb3QgbGV2ZWwuPGJyLz4KICAgICAqIElmIHRoaXMgVE9DUmVmZXJlbmNlIGRpZCBub3QgeWV0IGV4aXN0IGl0IHdpbGwgaGF2ZSBiZWVuIGNyZWF0ZWQgd2l0aCBhIHRpdGxlIG9mICIiIGFuZCBkb2VzIG5vdCBwb2ludCB0byBhbnkgcmVzb3VyY2U8L2xpPgogICAgICogPGxpPkEgVE9DUmVmZXJlbmNlIHRoYXQgcG9pbnRzIHRvIHRoZSBnaXZlbiByZXNvdXJjZSBhbmQgaXMgYSBjaGlsZCBvZiB0aGUgcHJldmlvdXNseSBjcmVhdGVkIFRPQ1JlZmVyZW5jZS48YnIvPgogICAgICogSWYgdGhpcyBUT0NSZWZlcmVuY2UgZGlkbid0IGV4aXN0IHlldCBpdCB3aWxsIGJlIGNyZWF0ZWQgYW5kIGhhdmUgYSB0aXRsZSBvZiAiIjwvbGk+CiAgICAgKiA8L3VsPgogICAgICoKICAgICAqIEBwYXJhbSByZXNvdXJjZSAgICAgcmVzb3VyY2UKICAgICAqIEBwYXJhbSBwYXRoRWxlbWVudHMgcGF0aEVsZW1lbnRzCiAgICAgKiBAcmV0dXJuIHRoZSBuZXcgVE9DUmVmZXJlbmNlCiAgICAgKi8KICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJ1bnVzZWQiKQogICAgcHVibGljIFRPQ1JlZmVyZW5jZSBhZGRTZWN0aW9uKFJlc291cmNlIHJlc291cmNlLCBpbnRbXSBwYXRoRWxlbWVudHMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU3RyaW5nIHNlY3Rpb25UaXRsZVByZWZpeCwgU3RyaW5nIHNlY3Rpb25OdW1iZXJTZXBhcmF0b3IpIHsKICAgICAgICBpZiAocGF0aEVsZW1lbnRzID09IG51bGwgfHwgcGF0aEVsZW1lbnRzLmxlbmd0aCA9PSAwKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgICAgICBUT0NSZWZlcmVuY2UgcmVzdWx0ID0gbnVsbDsKICAgICAgICBMaXN0PFRPQ1JlZmVyZW5jZT4gY3VycmVudFRvY1JlZmVyZW5jZXMgPSB0aGlzLnRvY1JlZmVyZW5jZXM7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBwYXRoRWxlbWVudHMubGVuZ3RoOyBpKyspIHsKICAgICAgICAgICAgaW50IGN1cnJlbnRJbmRleCA9IHBhdGhFbGVtZW50c1tpXTsKICAgICAgICAgICAgaWYgKGN1cnJlbnRJbmRleCA+IDAgJiYgY3VycmVudEluZGV4IDwgKGN1cnJlbnRUb2NSZWZlcmVuY2VzLnNpemUoKQogICAgICAgICAgICAgICAgICAgIC0gMSkpIHsKICAgICAgICAgICAgICAgIHJlc3VsdCA9IGN1cnJlbnRUb2NSZWZlcmVuY2VzLmdldChjdXJyZW50SW5kZXgpOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgcmVzdWx0ID0gbnVsbDsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAocmVzdWx0ID09IG51bGwpIHsKICAgICAgICAgICAgICAgIHBhZGRUT0NSZWZlcmVuY2VzKGN1cnJlbnRUb2NSZWZlcmVuY2VzLCBwYXRoRWxlbWVudHMsIGksCiAgICAgICAgICAgICAgICAgICAgICAgIHNlY3Rpb25UaXRsZVByZWZpeCwgc2VjdGlvbk51bWJlclNlcGFyYXRvcik7CiAgICAgICAgICAgICAgICByZXN1bHQgPSBjdXJyZW50VG9jUmVmZXJlbmNlcy5nZXQoY3VycmVudEluZGV4KTsKICAgICAgICAgICAgfQogICAgICAgICAgICBjdXJyZW50VG9jUmVmZXJlbmNlcyA9IHJlc3VsdC5nZXRDaGlsZHJlbigpOwogICAgICAgIH0KICAgICAgICByZXN1bHQuc2V0UmVzb3VyY2UocmVzb3VyY2UpOwogICAgICAgIHJldHVybiByZXN1bHQ7CiAgICB9CgogICAgcHJpdmF0ZSB2b2lkIHBhZGRUT0NSZWZlcmVuY2VzKExpc3Q8VE9DUmVmZXJlbmNlPiBjdXJyZW50VG9jUmVmZXJlbmNlcywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnRbXSBwYXRoRWxlbWVudHMsIGludCBwYXRoUG9zLCBTdHJpbmcgc2VjdGlvblByZWZpeCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTdHJpbmcgc2VjdGlvbk51bWJlclNlcGFyYXRvcikgewogICAgICAgIGZvciAoaW50IGkgPSBjdXJyZW50VG9jUmVmZXJlbmNlcy5zaXplKCk7IGkgPD0gcGF0aEVsZW1lbnRzW3BhdGhQb3NdOyBpKyspIHsKICAgICAgICAgICAgU3RyaW5nIHNlY3Rpb25UaXRsZSA9IGNyZWF0ZVNlY3Rpb25UaXRsZShwYXRoRWxlbWVudHMsIHBhdGhQb3MsIGksCiAgICAgICAgICAgICAgICAgICAgc2VjdGlvblByZWZpeCwKICAgICAgICAgICAgICAgICAgICBzZWN0aW9uTnVtYmVyU2VwYXJhdG9yKTsKICAgICAgICAgICAgY3VycmVudFRvY1JlZmVyZW5jZXMuYWRkKG5ldyBUT0NSZWZlcmVuY2Uoc2VjdGlvblRpdGxlLCBudWxsKSk7CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgU3RyaW5nIGNyZWF0ZVNlY3Rpb25UaXRsZShpbnRbXSBwYXRoRWxlbWVudHMsIGludCBwYXRoUG9zLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGludCBsYXN0UG9zLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFN0cmluZyBzZWN0aW9uUHJlZml4LCBTdHJpbmcgc2VjdGlvbk51bWJlclNlcGFyYXRvcikgewogICAgICAgIFN0cmluZ0J1aWxkZXIgdGl0bGUgPSBuZXcgU3RyaW5nQnVpbGRlcihzZWN0aW9uUHJlZml4KTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IHBhdGhQb3M7IGkrKykgewogICAgICAgICAgICBpZiAoaSA+IDApIHsKICAgICAgICAgICAgICAgIHRpdGxlLmFwcGVuZChzZWN0aW9uTnVtYmVyU2VwYXJhdG9yKTsKICAgICAgICAgICAgfQogICAgICAgICAgICB0aXRsZS5hcHBlbmQocGF0aEVsZW1lbnRzW2ldICsgMSk7CiAgICAgICAgfQogICAgICAgIGlmIChwYXRoUG9zID4gMCkgewogICAgICAgICAgICB0aXRsZS5hcHBlbmQoc2VjdGlvbk51bWJlclNlcGFyYXRvcik7CiAgICAgICAgfQogICAgICAgIHRpdGxlLmFwcGVuZChsYXN0UG9zICsgMSk7CiAgICAgICAgcmV0dXJuIHRpdGxlLnRvU3RyaW5nKCk7CiAgICB9CgogICAgcHVibGljIFRPQ1JlZmVyZW5jZSBhZGRUT0NSZWZlcmVuY2UoVE9DUmVmZXJlbmNlIHRvY1JlZmVyZW5jZSkgewogICAgICAgIGlmICh0b2NSZWZlcmVuY2VzID09IG51bGwpIHsKICAgICAgICAgICAgdG9jUmVmZXJlbmNlcyA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIH0KICAgICAgICB0b2NSZWZlcmVuY2VzLmFkZCh0b2NSZWZlcmVuY2UpOwogICAgICAgIHJldHVybiB0b2NSZWZlcmVuY2U7CiAgICB9CgogICAgLyoqCiAgICAgKiBBbGwgdW5pcXVlIHJlZmVyZW5jZXMgKHVuaXF1ZSBieSBocmVmKSBpbiB0aGUgb3JkZXIgaW4gd2hpY2ggdGhleSBhcmUgcmVmZXJlbmNlZCB0byBpbiB0aGUgdGFibGUgb2YgY29udGVudHMuCiAgICAgKgogICAgICogQHJldHVybiBBbGwgdW5pcXVlIHJlZmVyZW5jZXMgKHVuaXF1ZSBieSBocmVmKSBpbiB0aGUgb3JkZXIgaW4gd2hpY2ggdGhleSBhcmUgcmVmZXJlbmNlZCB0byBpbiB0aGUgdGFibGUgb2YgY29udGVudHMuCiAgICAgKi8KICAgIHB1YmxpYyBMaXN0PFJlc291cmNlPiBnZXRBbGxVbmlxdWVSZXNvdXJjZXMoKSB7CiAgICAgICAgU2V0PFN0cmluZz4gdW5pcXVlSHJlZnMgPSBuZXcgSGFzaFNldDw+KCk7CiAgICAgICAgTGlzdDxSZXNvdXJjZT4gcmVzdWx0ID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgZ2V0QWxsVW5pcXVlUmVzb3VyY2VzKHVuaXF1ZUhyZWZzLCByZXN1bHQsIHRvY1JlZmVyZW5jZXMpOwogICAgICAgIHJldHVybiByZXN1bHQ7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgdm9pZCBnZXRBbGxVbmlxdWVSZXNvdXJjZXMoCiAgICAgICAgICAgIFNldDxTdHJpbmc+IHVuaXF1ZUhyZWZzLAogICAgICAgICAgICBMaXN0PFJlc291cmNlPiByZXN1bHQsCiAgICAgICAgICAgIExpc3Q8VE9DUmVmZXJlbmNlPiB0b2NSZWZlcmVuY2VzCiAgICApIHsKICAgICAgICBmb3IgKFRPQ1JlZmVyZW5jZSB0b2NSZWZlcmVuY2UgOiB0b2NSZWZlcmVuY2VzKSB7CiAgICAgICAgICAgIFJlc291cmNlIHJlc291cmNlID0gdG9jUmVmZXJlbmNlLmdldFJlc291cmNlKCk7CiAgICAgICAgICAgIGlmIChyZXNvdXJjZSAhPSBudWxsICYmICF1bmlxdWVIcmVmcy5jb250YWlucyhyZXNvdXJjZS5nZXRIcmVmKCkpKSB7CiAgICAgICAgICAgICAgICB1bmlxdWVIcmVmcy5hZGQocmVzb3VyY2UuZ2V0SHJlZigpKTsKICAgICAgICAgICAgICAgIHJlc3VsdC5hZGQocmVzb3VyY2UpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGdldEFsbFVuaXF1ZVJlc291cmNlcyh1bmlxdWVIcmVmcywgcmVzdWx0LCB0b2NSZWZlcmVuY2UuZ2V0Q2hpbGRyZW4oKSk7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogVGhlIHRvdGFsIG51bWJlciBvZiByZWZlcmVuY2VzIGluIHRoaXMgdGFibGUgb2YgY29udGVudHMuCiAgICAgKgogICAgICogQHJldHVybiBUaGUgdG90YWwgbnVtYmVyIG9mIHJlZmVyZW5jZXMgaW4gdGhpcyB0YWJsZSBvZiBjb250ZW50cy4KICAgICAqLwogICAgcHVibGljIGludCBzaXplKCkgewogICAgICAgIHJldHVybiBnZXRUb3RhbFNpemUodG9jUmVmZXJlbmNlcyk7CiAgICB9CgogICAgcHJpdmF0ZSBzdGF0aWMgaW50IGdldFRvdGFsU2l6ZShDb2xsZWN0aW9uPFRPQ1JlZmVyZW5jZT4gdG9jUmVmZXJlbmNlcykgewogICAgICAgIGludCByZXN1bHQgPSB0b2NSZWZlcmVuY2VzLnNpemUoKTsKICAgICAgICBmb3IgKFRPQ1JlZmVyZW5jZSB0b2NSZWZlcmVuY2UgOiB0b2NSZWZlcmVuY2VzKSB7CiAgICAgICAgICAgIHJlc3VsdCArPSBnZXRUb3RhbFNpemUodG9jUmVmZXJlbmNlLmdldENoaWxkcmVuKCkpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgfQoKICAgIC8qKgogICAgICogVGhlIG1heGltdW0gZGVwdGggb2YgdGhlIHJlZmVyZW5jZSB0cmVlCiAgICAgKgogICAgICogQHJldHVybiBUaGUgbWF4aW11bSBkZXB0aCBvZiB0aGUgcmVmZXJlbmNlIHRyZWUKICAgICAqLwogICAgcHVibGljIGludCBjYWxjdWxhdGVEZXB0aCgpIHsKICAgICAgICByZXR1cm4gY2FsY3VsYXRlRGVwdGgodG9jUmVmZXJlbmNlcywgMCk7CiAgICB9CgogICAgcHJpdmF0ZSBpbnQgY2FsY3VsYXRlRGVwdGgoTGlzdDxUT0NSZWZlcmVuY2U+IHRvY1JlZmVyZW5jZXMsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpbnQgY3VycmVudERlcHRoKSB7CiAgICAgICAgaW50IG1heENoaWxkRGVwdGggPSAwOwogICAgICAgIGZvciAoVE9DUmVmZXJlbmNlIHRvY1JlZmVyZW5jZSA6IHRvY1JlZmVyZW5jZXMpIHsKICAgICAgICAgICAgaW50IGNoaWxkRGVwdGggPSBjYWxjdWxhdGVEZXB0aCh0b2NSZWZlcmVuY2UuZ2V0Q2hpbGRyZW4oKSwgMSk7CiAgICAgICAgICAgIGlmIChjaGlsZERlcHRoID4gbWF4Q2hpbGREZXB0aCkgewogICAgICAgICAgICAgICAgbWF4Q2hpbGREZXB0aCA9IGNoaWxkRGVwdGg7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGN1cnJlbnREZXB0aCArIG1heENoaWxkRGVwdGg7CiAgICB9Cn0K
+package me.ag2s.epublib.domain;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.HashSet;
+import java.util.List;
+import java.util.Set;
+
+/**
+ * The table of contents of the book.
+ * The TableOfContents is a tree structure at the root it is a list of TOCReferences, each if which may have as children another list of TOCReferences.
+ * <p>
+ * The table of contents is used by epub as a quick index to chapters and sections within chapters.
+ * It may contain duplicate entries, may decide to point not to certain chapters, etc.
+ * <p>
+ * See the spine for the complete list of sections in the order in which they should be read.
+ *
+ * @author paul
+ * @see Spine
+ */
+public class TableOfContents implements Serializable {
+
+    private static final long serialVersionUID = -3147391239966275152L;
+
+    public static final String DEFAULT_PATH_SEPARATOR = "/";
+
+    private List<TOCReference> tocReferences;
+
+    public TableOfContents() {
+        this(new ArrayList<>());
+    }
+
+    public TableOfContents(List<TOCReference> tocReferences) {
+        this.tocReferences = tocReferences;
+    }
+
+    public List<TOCReference> getTocReferences() {
+        return tocReferences;
+    }
+
+    public void setTocReferences(List<TOCReference> tocReferences) {
+        this.tocReferences = tocReferences;
+    }
+
+    /**
+     * Calls addTOCReferenceAtLocation after splitting the path using the DEFAULT_PATH_SEPARATOR.
+     *
+     * @return the new TOCReference
+     */
+    @SuppressWarnings("unused")
+    public TOCReference addSection(Resource resource, String path) {
+        return addSection(resource, path, DEFAULT_PATH_SEPARATOR);
+    }
+
+    /**
+     * Calls addTOCReferenceAtLocation after splitting the path using the given pathSeparator.
+     *
+     * @param resource      resource
+     * @param path          path
+     * @param pathSeparator pathSeparator
+     * @return the new TOCReference
+     */
+    public TOCReference addSection(Resource resource, String path,
+                                   String pathSeparator) {
+        String[] pathElements = path.split(pathSeparator);
+        return addSection(resource, pathElements);
+    }
+
+    /**
+     * Finds the first TOCReference in the given list that has the same title as the given Title.
+     *
+     * @param title         title
+     * @param tocReferences tocReferences
+     * @return null if not found.
+     */
+    private static TOCReference findTocReferenceByTitle(String title,
+                                                        List<TOCReference> tocReferences) {
+        for (TOCReference tocReference : tocReferences) {
+            if (title.equals(tocReference.getTitle())) {
+                return tocReference;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Adds the given Resources to the TableOfContents at the location specified by the pathElements.
+     * <p>
+     * Example:
+     * Calling this method with a Resource and new String[] {"chapter1", "paragraph1"} will result in the following:
+     * <ul>
+     * <li>a TOCReference with the title "chapter1" at the root level.<br/>
+     * If this TOCReference did not yet exist it will have been created and does not point to any resource</li>
+     * <li>A TOCReference that has the title "paragraph1". This TOCReference will be the child of TOCReference "chapter1" and
+     * will point to the given Resource</li>
+     * </ul>
+     *
+     * @param resource     resource
+     * @param pathElements pathElements
+     * @return the new TOCReference
+     */
+    public TOCReference addSection(Resource resource, String[] pathElements) {
+        if (pathElements == null || pathElements.length == 0) {
+            return null;
+        }
+        TOCReference result = null;
+        List<TOCReference> currentTocReferences = this.tocReferences;
+        for (String currentTitle : pathElements) {
+            result = findTocReferenceByTitle(currentTitle, currentTocReferences);
+            if (result == null) {
+                result = new TOCReference(currentTitle, null);
+                currentTocReferences.add(result);
+            }
+            currentTocReferences = result.getChildren();
+        }
+        result.setResource(resource);
+        return result;
+    }
+
+    /**
+     * Adds the given Resources to the TableOfContents at the location specified by the pathElements.
+     * <p>
+     * Example:
+     * Calling this method with a Resource and new int[] {0, 0} will result in the following:
+     * <ul>
+     * <li>a TOCReference at the root level.<br/>
+     * If this TOCReference did not yet exist it will have been created with a title of "" and does not point to any resource</li>
+     * <li>A TOCReference that points to the given resource and is a child of the previously created TOCReference.<br/>
+     * If this TOCReference didn't exist yet it will be created and have a title of ""</li>
+     * </ul>
+     *
+     * @param resource     resource
+     * @param pathElements pathElements
+     * @return the new TOCReference
+     */
+    @SuppressWarnings("unused")
+    public TOCReference addSection(Resource resource, int[] pathElements,
+                                   String sectionTitlePrefix, String sectionNumberSeparator) {
+        if (pathElements == null || pathElements.length == 0) {
+            return null;
+        }
+        TOCReference result = null;
+        List<TOCReference> currentTocReferences = this.tocReferences;
+        for (int i = 0; i < pathElements.length; i++) {
+            int currentIndex = pathElements[i];
+            if (currentIndex > 0 && currentIndex < (currentTocReferences.size()
+                    - 1)) {
+                result = currentTocReferences.get(currentIndex);
+            } else {
+                result = null;
+            }
+            if (result == null) {
+                paddTOCReferences(currentTocReferences, pathElements, i,
+                        sectionTitlePrefix, sectionNumberSeparator);
+                result = currentTocReferences.get(currentIndex);
+            }
+            currentTocReferences = result.getChildren();
+        }
+        result.setResource(resource);
+        return result;
+    }
+
+    private void paddTOCReferences(List<TOCReference> currentTocReferences,
+                                   int[] pathElements, int pathPos, String sectionPrefix,
+                                   String sectionNumberSeparator) {
+        for (int i = currentTocReferences.size(); i <= pathElements[pathPos]; i++) {
+            String sectionTitle = createSectionTitle(pathElements, pathPos, i,
+                    sectionPrefix,
+                    sectionNumberSeparator);
+            currentTocReferences.add(new TOCReference(sectionTitle, null));
+        }
+    }
+
+    private String createSectionTitle(int[] pathElements, int pathPos,
+                                      int lastPos,
+                                      String sectionPrefix, String sectionNumberSeparator) {
+        StringBuilder title = new StringBuilder(sectionPrefix);
+        for (int i = 0; i < pathPos; i++) {
+            if (i > 0) {
+                title.append(sectionNumberSeparator);
+            }
+            title.append(pathElements[i] + 1);
+        }
+        if (pathPos > 0) {
+            title.append(sectionNumberSeparator);
+        }
+        title.append(lastPos + 1);
+        return title.toString();
+    }
+
+    public TOCReference addTOCReference(TOCReference tocReference) {
+        if (tocReferences == null) {
+            tocReferences = new ArrayList<>();
+        }
+        tocReferences.add(tocReference);
+        return tocReference;
+    }
+
+    /**
+     * All unique references (unique by href) in the order in which they are referenced to in the table of contents.
+     *
+     * @return All unique references (unique by href) in the order in which they are referenced to in the table of contents.
+     */
+    public List<Resource> getAllUniqueResources() {
+        Set<String> uniqueHrefs = new HashSet<>();
+        List<Resource> result = new ArrayList<>();
+        getAllUniqueResources(uniqueHrefs, result, tocReferences);
+        return result;
+    }
+
+    private static void getAllUniqueResources(
+            Set<String> uniqueHrefs,
+            List<Resource> result,
+            List<TOCReference> tocReferences
+    ) {
+        for (TOCReference tocReference : tocReferences) {
+            Resource resource = tocReference.getResource();
+            if (resource != null && !uniqueHrefs.contains(resource.getHref())) {
+                uniqueHrefs.add(resource.getHref());
+                result.add(resource);
+            }
+            getAllUniqueResources(uniqueHrefs, result, tocReference.getChildren());
+        }
+    }
+
+    /**
+     * The total number of references in this table of contents.
+     *
+     * @return The total number of references in this table of contents.
+     */
+    public int size() {
+        return getTotalSize(tocReferences);
+    }
+
+    private static int getTotalSize(Collection<TOCReference> tocReferences) {
+        int result = tocReferences.size();
+        for (TOCReference tocReference : tocReferences) {
+            result += getTotalSize(tocReference.getChildren());
+        }
+        return result;
+    }
+
+    /**
+     * The maximum depth of the reference tree
+     *
+     * @return The maximum depth of the reference tree
+     */
+    public int calculateDepth() {
+        return calculateDepth(tocReferences, 0);
+    }
+
+    private int calculateDepth(List<TOCReference> tocReferences,
+                               int currentDepth) {
+        int maxChildDepth = 0;
+        for (TOCReference tocReference : tocReferences) {
+            int childDepth = calculateDepth(tocReference.getChildren(), 1);
+            if (childDepth > maxChildDepth) {
+                maxChildDepth = childDepth;
+            }
+        }
+        return currentDepth + maxChildDepth;
+    }
+}

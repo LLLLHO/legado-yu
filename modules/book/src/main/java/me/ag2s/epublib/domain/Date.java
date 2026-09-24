@@ -1,1 +1,112 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlOwppbXBvcnQgamF2YS50ZXh0LlNpbXBsZURhdGVGb3JtYXQ7CmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlOwoKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5lcHViLlBhY2thZ2VEb2N1bWVudEJhc2U7CgovKioKICogQSBEYXRlIHVzZWQgYnkgdGhlIGJvb2sncyBtZXRhZGF0YS4KICogPHA+CiAqIEV4YW1wbGVzOiBjcmVhdGlvbi1kYXRlLCBtb2RpZmljYXRpb24tZGF0ZSwgZXRjCiAqCiAqIEBhdXRob3IgcGF1bAogKi8KcHVibGljIGNsYXNzIERhdGUgaW1wbGVtZW50cyBTZXJpYWxpemFibGUgewoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGxvbmcgc2VyaWFsVmVyc2lvblVJRCA9IDc1MzM4NjY4MzAzOTUxMjAxMzZMOwoKICAgIHB1YmxpYyBlbnVtIEV2ZW50IHsKICAgICAgICBQVUJMSUNBVElPTigicHVibGljYXRpb24iKSwKICAgICAgICBNT0RJRklDQVRJT04oIm1vZGlmaWNhdGlvbiIpLAogICAgICAgIENSRUFUSU9OKCJjcmVhdGlvbiIpOwoKICAgICAgICBwcml2YXRlIGZpbmFsIFN0cmluZyB2YWx1ZTsKCiAgICAgICAgRXZlbnQoU3RyaW5nIHYpIHsKICAgICAgICAgICAgdmFsdWUgPSB2OwogICAgICAgIH0KCiAgICAgICAgcHVibGljIHN0YXRpYyBFdmVudCBmcm9tVmFsdWUoU3RyaW5nIHYpIHsKICAgICAgICAgICAgZm9yIChFdmVudCBjIDogRXZlbnQudmFsdWVzKCkpIHsKICAgICAgICAgICAgICAgIGlmIChjLnZhbHVlLmVxdWFscyh2KSkgewogICAgICAgICAgICAgICAgICAgIHJldHVybiBjOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KCiAgICAgICAgQE92ZXJyaWRlCiAgICAgICAgQFN1cHByZXNzV2FybmluZ3MoIk51bGxhYmxlUHJvYmxlbXMiKQogICAgICAgIHB1YmxpYyBTdHJpbmcgdG9TdHJpbmcoKSB7CiAgICAgICAgICAgIHJldHVybiB2YWx1ZTsKICAgICAgICB9CiAgICB9CgoKICAgIHByaXZhdGUgRXZlbnQgZXZlbnQ7CiAgICBwcml2YXRlIFN0cmluZyBkYXRlU3RyaW5nOwoKICAgIHB1YmxpYyBEYXRlKCkgewogICAgICAgIHRoaXMobmV3IGphdmEudXRpbC5EYXRlKCksIEV2ZW50LkNSRUFUSU9OKTsKICAgIH0KCiAgICBwdWJsaWMgRGF0ZShqYXZhLnV0aWwuRGF0ZSBkYXRlKSB7CiAgICAgICAgdGhpcyhkYXRlLCAoRXZlbnQpIG51bGwpOwogICAgfQoKICAgIHB1YmxpYyBEYXRlKFN0cmluZyBkYXRlU3RyaW5nKSB7CiAgICAgICAgdGhpcyhkYXRlU3RyaW5nLCAoRXZlbnQpIG51bGwpOwogICAgfQoKICAgIHB1YmxpYyBEYXRlKGphdmEudXRpbC5EYXRlIGRhdGUsIEV2ZW50IGV2ZW50KSB7CiAgICAgICAgdGhpcygobmV3IFNpbXBsZURhdGVGb3JtYXQoUGFja2FnZURvY3VtZW50QmFzZS5kYXRlRm9ybWF0LCBMb2NhbGUuVVMpKS5mb3JtYXQoZGF0ZSksCiAgICAgICAgICAgICAgICBldmVudCk7CiAgICB9CgogICAgcHVibGljIERhdGUoU3RyaW5nIGRhdGVTdHJpbmcsIEV2ZW50IGV2ZW50KSB7CiAgICAgICAgdGhpcy5kYXRlU3RyaW5nID0gZGF0ZVN0cmluZzsKICAgICAgICB0aGlzLmV2ZW50ID0gZXZlbnQ7CiAgICB9CgogICAgcHVibGljIERhdGUoamF2YS51dGlsLkRhdGUgZGF0ZSwgU3RyaW5nIGV2ZW50KSB7CiAgICAgICAgdGhpcygobmV3IFNpbXBsZURhdGVGb3JtYXQoUGFja2FnZURvY3VtZW50QmFzZS5kYXRlRm9ybWF0LCBMb2NhbGUuVVMpKS5mb3JtYXQoZGF0ZSksCiAgICAgICAgICAgICAgICBldmVudCk7CiAgICB9CgogICAgcHVibGljIERhdGUoU3RyaW5nIGRhdGVTdHJpbmcsIFN0cmluZyBldmVudCkgewogICAgICAgIHRoaXMoY2hlY2tEYXRlKGRhdGVTdHJpbmcpLCBFdmVudC5mcm9tVmFsdWUoZXZlbnQpKTsKICAgICAgICB0aGlzLmRhdGVTdHJpbmcgPSBkYXRlU3RyaW5nOwogICAgfQoKICAgIHByaXZhdGUgc3RhdGljIFN0cmluZyBjaGVja0RhdGUoU3RyaW5nIGRhdGVTdHJpbmcpIHsKICAgICAgICBpZiAoZGF0ZVN0cmluZyA9PSBudWxsKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oCiAgICAgICAgICAgICAgICAgICAgIkNhbm5vdCBjcmVhdGUgYSBkYXRlIGZyb20gYSBibGFuayBzdHJpbmciKTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGRhdGVTdHJpbmc7CiAgICB9CgogICAgcHVibGljIFN0cmluZyBnZXRWYWx1ZSgpIHsKICAgICAgICByZXR1cm4gZGF0ZVN0cmluZzsKICAgIH0KCiAgICBwdWJsaWMgRXZlbnQgZ2V0RXZlbnQoKSB7CiAgICAgICAgcmV0dXJuIGV2ZW50OwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldEV2ZW50KEV2ZW50IGV2ZW50KSB7CiAgICAgICAgdGhpcy5ldmVudCA9IGV2ZW50OwogICAgfQoKICAgIEBPdmVycmlkZQogICAgQFN1cHByZXNzV2FybmluZ3MoIk51bGxhYmxlUHJvYmxlbXMiKQogICAgcHVibGljIFN0cmluZyB0b1N0cmluZygpIHsKICAgICAgICBpZiAoZXZlbnQgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gZGF0ZVN0cmluZzsKICAgICAgICB9CiAgICAgICAgcmV0dXJuICIiICsgZXZlbnQgKyAiOiIgKyBkYXRlU3RyaW5nOwogICAgfQp9Cgo=
+package me.ag2s.epublib.domain;
+
+import java.io.Serializable;
+import java.text.SimpleDateFormat;
+import java.util.Locale;
+
+import me.ag2s.epublib.epub.PackageDocumentBase;
+
+/**
+ * A Date used by the book's metadata.
+ * <p>
+ * Examples: creation-date, modification-date, etc
+ *
+ * @author paul
+ */
+public class Date implements Serializable {
+
+    private static final long serialVersionUID = 7533866830395120136L;
+
+    public enum Event {
+        PUBLICATION("publication"),
+        MODIFICATION("modification"),
+        CREATION("creation");
+
+        private final String value;
+
+        Event(String v) {
+            value = v;
+        }
+
+        public static Event fromValue(String v) {
+            for (Event c : Event.values()) {
+                if (c.value.equals(v)) {
+                    return c;
+                }
+            }
+            return null;
+        }
+
+        @Override
+        @SuppressWarnings("NullableProblems")
+        public String toString() {
+            return value;
+        }
+    }
+
+
+    private Event event;
+    private String dateString;
+
+    public Date() {
+        this(new java.util.Date(), Event.CREATION);
+    }
+
+    public Date(java.util.Date date) {
+        this(date, (Event) null);
+    }
+
+    public Date(String dateString) {
+        this(dateString, (Event) null);
+    }
+
+    public Date(java.util.Date date, Event event) {
+        this((new SimpleDateFormat(PackageDocumentBase.dateFormat, Locale.US)).format(date),
+                event);
+    }
+
+    public Date(String dateString, Event event) {
+        this.dateString = dateString;
+        this.event = event;
+    }
+
+    public Date(java.util.Date date, String event) {
+        this((new SimpleDateFormat(PackageDocumentBase.dateFormat, Locale.US)).format(date),
+                event);
+    }
+
+    public Date(String dateString, String event) {
+        this(checkDate(dateString), Event.fromValue(event));
+        this.dateString = dateString;
+    }
+
+    private static String checkDate(String dateString) {
+        if (dateString == null) {
+            throw new IllegalArgumentException(
+                    "Cannot create a date from a blank string");
+        }
+        return dateString;
+    }
+
+    public String getValue() {
+        return dateString;
+    }
+
+    public Event getEvent() {
+        return event;
+    }
+
+    public void setEvent(Event event) {
+        this.event = event;
+    }
+
+    @Override
+    @SuppressWarnings("NullableProblems")
+    public String toString() {
+        if (event == null) {
+            return dateString;
+        }
+        return "" + event + ":" + dateString;
+    }
+}
+

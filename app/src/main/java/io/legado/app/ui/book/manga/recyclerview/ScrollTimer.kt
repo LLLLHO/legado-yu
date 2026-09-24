@@ -1,1 +1,75 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2subWFuZ2EucmVjeWNsZXJ2aWV3CgppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5SZWN5Y2xlclZpZXcKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuUmVjeWNsZXJWaWV3LlNDUk9MTF9TVEFURV9JRExFCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Kb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5kZWxheQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmlzQWN0aXZlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCgpjbGFzcyBTY3JvbGxUaW1lcigKICAgIHByaXZhdGUgdmFsIGNhbGxiYWNrOiBTY3JvbGxDYWxsYmFjaywKICAgIHByaXZhdGUgdmFsIHJlY3ljbGVyVmlldzogUmVjeWNsZXJWaWV3LAogICAgcHJpdmF0ZSB2YWwgY29yb3V0aW5lU2NvcGU6IENvcm91dGluZVNjb3BlLAopIDogUmVjeWNsZXJWaWV3Lk9uU2Nyb2xsTGlzdGVuZXIoKSB7CiAgICBwcml2YXRlIHZhciBkaXN0YW5jZSA9IDEKICAgIHByaXZhdGUgdmFyIG1TY3JvbGxQYWdlSm9iOiBKb2I/ID0gbnVsbAogICAgdmFyIGlzRW5hYmxlZDogQm9vbGVhbiA9IGZhbHNlCiAgICAgICAgc2V0KHZhbHVlKSB7CiAgICAgICAgICAgIGlmIChmaWVsZCAhPSB2YWx1ZSkgewogICAgICAgICAgICAgICAgZmllbGQgPSB2YWx1ZQogICAgICAgICAgICAgICAgaWYgKHZhbHVlKSB7CiAgICAgICAgICAgICAgICAgICAgcmVjeWNsZXJWaWV3LmFkZE9uU2Nyb2xsTGlzdGVuZXIodGhpcykKICAgICAgICAgICAgICAgICAgICBzdGFydFNjcm9sbCgpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHJlY3ljbGVyVmlldy5yZW1vdmVPblNjcm9sbExpc3RlbmVyKHRoaXMpCiAgICAgICAgICAgICAgICAgICAgcmVjeWNsZXJWaWV3LnN0b3BTY3JvbGwoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIHZhciBpc0VuYWJsZWRQYWdlOiBCb29sZWFuID0gZmFsc2UKICAgICAgICBzZXQodmFsdWUpIHsKICAgICAgICAgICAgaWYgKGZpZWxkICE9IHZhbHVlKSB7CiAgICAgICAgICAgICAgICBmaWVsZCA9IHZhbHVlCiAgICAgICAgICAgICAgICBpZiAodmFsdWUpIHsKICAgICAgICAgICAgICAgICAgICBtU2Nyb2xsUGFnZUpvYj8uY2FuY2VsKCkKICAgICAgICAgICAgICAgICAgICBzdGFydFNjcm9sbFBhZ2UoKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBtU2Nyb2xsUGFnZUpvYj8uY2FuY2VsKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TY3JvbGxTdGF0ZUNoYW5nZWQoCiAgICAgICAgcmVjeWNsZXJWaWV3OiBSZWN5Y2xlclZpZXcsCiAgICAgICAgbmV3U3RhdGU6IEludCwKICAgICkgewogICAgICAgIGlmIChuZXdTdGF0ZSA9PSBTQ1JPTExfU1RBVEVfSURMRSkgewogICAgICAgICAgICBzdGFydFNjcm9sbCgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzZXRTcGVlZChkaXN0YW5jZTogSW50KSB7CiAgICAgICAgdGhpcy5kaXN0YW5jZSA9IGRpc3RhbmNlCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RhcnRTY3JvbGwoKSB7CiAgICAgICAgY2FsbGJhY2suc2Nyb2xsQnkoZGlzdGFuY2UpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc3RhcnRTY3JvbGxQYWdlKCkgewogICAgICAgIG1TY3JvbGxQYWdlSm9iID0gY29yb3V0aW5lU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgd2hpbGUgKGlzQWN0aXZlKSB7CiAgICAgICAgICAgICAgICBkZWxheShkaXN0YW5jZS50aW1lcygxMDAwTCkpCiAgICAgICAgICAgICAgICBjYWxsYmFjay5zY3JvbGxQYWdlKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBpbnRlcmZhY2UgU2Nyb2xsQ2FsbGJhY2sgewogICAgICAgIGZ1biBzY3JvbGxCeShkaXN0YW5jZTogSW50KQogICAgICAgIGZ1biBzY3JvbGxQYWdlKCkKICAgIH0KfQ==
+package io.legado.app.ui.book.manga.recyclerview
+
+import androidx.recyclerview.widget.RecyclerView
+import androidx.recyclerview.widget.RecyclerView.SCROLL_STATE_IDLE
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.launch
+
+class ScrollTimer(
+    private val callback: ScrollCallback,
+    private val recyclerView: RecyclerView,
+    private val coroutineScope: CoroutineScope,
+) : RecyclerView.OnScrollListener() {
+    private var distance = 1
+    private var mScrollPageJob: Job? = null
+    var isEnabled: Boolean = false
+        set(value) {
+            if (field != value) {
+                field = value
+                if (value) {
+                    recyclerView.addOnScrollListener(this)
+                    startScroll()
+                } else {
+                    recyclerView.removeOnScrollListener(this)
+                    recyclerView.stopScroll()
+                }
+            }
+        }
+
+    var isEnabledPage: Boolean = false
+        set(value) {
+            if (field != value) {
+                field = value
+                if (value) {
+                    mScrollPageJob?.cancel()
+                    startScrollPage()
+                } else {
+                    mScrollPageJob?.cancel()
+                }
+            }
+        }
+
+    override fun onScrollStateChanged(
+        recyclerView: RecyclerView,
+        newState: Int,
+    ) {
+        if (newState == SCROLL_STATE_IDLE) {
+            startScroll()
+        }
+    }
+
+    fun setSpeed(distance: Int) {
+        this.distance = distance
+    }
+
+    private fun startScroll() {
+        callback.scrollBy(distance)
+    }
+
+    private fun startScrollPage() {
+        mScrollPageJob = coroutineScope.launch {
+            while (isActive) {
+                delay(distance.times(1000L))
+                callback.scrollPage()
+            }
+        }
+    }
+
+    interface ScrollCallback {
+        fun scrollBy(distance: Int)
+        fun scrollPage()
+    }
+}

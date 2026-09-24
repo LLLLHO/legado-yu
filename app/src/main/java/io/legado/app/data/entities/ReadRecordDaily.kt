@@ -1,1 +1,15 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKCkBFbnRpdHkodGFibGVOYW1lID0gInJlYWRSZWNvcmREYWlseSIpCmRhdGEgY2xhc3MgUmVhZFJlY29yZERhaWx5KAogICAgQFByaW1hcnlLZXkKICAgIHZhciBkYXRlOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhciByZWFkVGltZTogTG9uZyA9IDBMLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFyIHVwZGF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCikK
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "readRecordDaily")
+data class ReadRecordDaily(
+    @PrimaryKey
+    var date: String = "",
+    @ColumnInfo(defaultValue = "0")
+    var readTime: Long = 0L,
+    @ColumnInfo(defaultValue = "0")
+    var updatedAt: Long = System.currentTimeMillis()
+)

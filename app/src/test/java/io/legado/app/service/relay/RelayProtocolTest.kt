@@ -1,1 +1,70 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UucmVsYXkKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEFycmF5RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUaHJvd3MKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBva2h0dHAzLkh0dHBVcmwuQ29tcGFuaW9uLnRvSHR0cFVybAoKY2xhc3MgUmVsYXlQcm90b2NvbFRlc3QgewogICAgQFRlc3QKICAgIGZ1biBzZWN1cmVXZWJTb2NrZXRVc2VzSHR0cHNVcGdyYWRlVXJsKCkgewogICAgICAgIHZhbCBjb25maWcgPSBSZWxheUNvbmZpZygKICAgICAgICAgICAgd29ya2VyVXJsID0gImh0dHBzOi8vcmVsYXkuZXhhbXBsZS8iLnRvSHR0cFVybCgpLAogICAgICAgICAgICBkZXZpY2VOYW1lID0gInRlc3QiLAogICAgICAgICAgICBpZGVudGl0eSA9IFJlbGF5SWRlbnRpdHkoIkFCRWlNMFJWWm5lSW1hcTd6TjN1X3ciLCBCeXRlQXJyYXkoMzIpKSwKICAgICAgICAgICAgZGV2aWNlSGFuZGxlID0gIkFCRWlNMFJWWm5lSW1hcTd6TjN1X3cuQUFBQUFBQUFBQUFBQUFBQUFBQUFBQSIKICAgICAgICApCgogICAgICAgIGFzc2VydEVxdWFscygiaHR0cHMiLCBjb25maWcuc29ja2V0VXJsLnNjaGVtZSkKICAgICAgICBhc3NlcnRFcXVhbHMoIi92MS9kZXZpY2UvY29ubmVjdCIsIGNvbmZpZy5zb2NrZXRVcmwuZW5jb2RlZFBhdGgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGNvbmZpZy5kZXZpY2VIYW5kbGUsIGNvbmZpZy5zb2NrZXRVcmwucXVlcnlQYXJhbWV0ZXIoImRldmljZUhhbmRsZSIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYmluYXJ5RnJhbWVSb3VuZFRyaXBzKCkgewogICAgICAgIHZhbCBmcmFtZSA9IFJlbGF5UHJvdG9jb2wuQmluYXJ5RnJhbWUoCiAgICAgICAgICAgIHR5cGUgPSBSZWxheVByb3RvY29sLkJpbmFyeVR5cGUuSHR0cFJlc3BvbnNlQ2h1bmssCiAgICAgICAgICAgIGZsYWdzID0gMSwKICAgICAgICAgICAgcmVxdWVzdElkID0gOTE4MjczNjQ1TCwKICAgICAgICAgICAgc2VxdWVuY2UgPSA3LAogICAgICAgICAgICBwYXlsb2FkID0gYnl0ZUFycmF5T2YoMSwgMiwgMywgNCkKICAgICAgICApCiAgICAgICAgdmFsIGRlY29kZWQgPSBSZWxheVByb3RvY29sLmRlY29kZShSZWxheVByb3RvY29sLmVuY29kZShmcmFtZSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGZyYW1lLnR5cGUsIGRlY29kZWQudHlwZSkKICAgICAgICBhc3NlcnRFcXVhbHMoZnJhbWUuZmxhZ3MsIGRlY29kZWQuZmxhZ3MpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGZyYW1lLnJlcXVlc3RJZCwgZGVjb2RlZC5yZXF1ZXN0SWQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGZyYW1lLnNlcXVlbmNlLCBkZWNvZGVkLnNlcXVlbmNlKQogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKGZyYW1lLnBheWxvYWQsIGRlY29kZWQucGF5bG9hZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlamVjdHNEZWNsYXJlZExlbmd0aE1pc21hdGNoKCkgewogICAgICAgIHZhbCBieXRlcyA9IFJlbGF5UHJvdG9jb2wuZW5jb2RlKAogICAgICAgICAgICBSZWxheVByb3RvY29sLkJpbmFyeUZyYW1lKAogICAgICAgICAgICAgICAgUmVsYXlQcm90b2NvbC5CaW5hcnlUeXBlLkh0dHBSZXF1ZXN0Q2h1bmssCiAgICAgICAgICAgICAgICAwLAogICAgICAgICAgICAgICAgMSwKICAgICAgICAgICAgICAgIDAsCiAgICAgICAgICAgICAgICBieXRlQXJyYXlPZig5KQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGJ5dGVzWzIzXSA9IDIKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IFJlbGF5UHJvdG9jb2wuZGVjb2RlKGJ5dGVzKSB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByZWplY3RzT3ZlcnNpemVkQ2h1bmtCZWZvcmVBbGxvY2F0aW9uKCkgewogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsKICAgICAgICAgICAgUmVsYXlQcm90b2NvbC5lbmNvZGUoCiAgICAgICAgICAgICAgICBSZWxheVByb3RvY29sLkJpbmFyeUZyYW1lKAogICAgICAgICAgICAgICAgICAgIFJlbGF5UHJvdG9jb2wuQmluYXJ5VHlwZS5IdHRwUmVxdWVzdENodW5rLAogICAgICAgICAgICAgICAgICAgIDAsCiAgICAgICAgICAgICAgICAgICAgMSwKICAgICAgICAgICAgICAgICAgICAwLAogICAgICAgICAgICAgICAgICAgIEJ5dGVBcnJheShSZWxheVByb3RvY29sLk1BWF9DSFVOS19CWVRFUyArIDEpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.service.relay
+
+import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertThrows
+import org.junit.Test
+import okhttp3.HttpUrl.Companion.toHttpUrl
+
+class RelayProtocolTest {
+    @Test
+    fun secureWebSocketUsesHttpsUpgradeUrl() {
+        val config = RelayConfig(
+            workerUrl = "https://relay.example/".toHttpUrl(),
+            deviceName = "test",
+            identity = RelayIdentity("ABEiM0RVZneImaq7zN3u_w", ByteArray(32)),
+            deviceHandle = "ABEiM0RVZneImaq7zN3u_w.AAAAAAAAAAAAAAAAAAAAAA"
+        )
+
+        assertEquals("https", config.socketUrl.scheme)
+        assertEquals("/v1/device/connect", config.socketUrl.encodedPath)
+        assertEquals(config.deviceHandle, config.socketUrl.queryParameter("deviceHandle"))
+    }
+
+    @Test
+    fun binaryFrameRoundTrips() {
+        val frame = RelayProtocol.BinaryFrame(
+            type = RelayProtocol.BinaryType.HttpResponseChunk,
+            flags = 1,
+            requestId = 918273645L,
+            sequence = 7,
+            payload = byteArrayOf(1, 2, 3, 4)
+        )
+        val decoded = RelayProtocol.decode(RelayProtocol.encode(frame))
+        assertEquals(frame.type, decoded.type)
+        assertEquals(frame.flags, decoded.flags)
+        assertEquals(frame.requestId, decoded.requestId)
+        assertEquals(frame.sequence, decoded.sequence)
+        assertArrayEquals(frame.payload, decoded.payload)
+    }
+
+    @Test
+    fun rejectsDeclaredLengthMismatch() {
+        val bytes = RelayProtocol.encode(
+            RelayProtocol.BinaryFrame(
+                RelayProtocol.BinaryType.HttpRequestChunk,
+                0,
+                1,
+                0,
+                byteArrayOf(9)
+            )
+        )
+        bytes[23] = 2
+        assertThrows(IllegalArgumentException::class.java) { RelayProtocol.decode(bytes) }
+    }
+
+    @Test
+    fun rejectsOversizedChunkBeforeAllocation() {
+        assertThrows(IllegalArgumentException::class.java) {
+            RelayProtocol.encode(
+                RelayProtocol.BinaryFrame(
+                    RelayProtocol.BinaryType.HttpRequestChunk,
+                    0,
+                    1,
+                    0,
+                    ByteArray(RelayProtocol.MAX_CHUNK_BYTES + 1)
+                )
+            )
+        }
+    }
+}

@@ -1,1 +1,209 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cAoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwQ29uc3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5DYWNoZU1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUucHJvZ3Jlc3MuUHJvZ3Jlc3NNYW5hZ2VyLkxJU1RFTkVSCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUucHJvZ3Jlc3MuUHJvZ3Jlc3NSZXNwb25zZUJvZHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLkNvb2tpZU1hbmFnZXIuY29va2llSmFySGVhZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMuQXBwRG5zCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5kbnMuRG5zU2NvcGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmRucy53aXRoRG5zU2NvcGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmRucy53aXRob3V0Q3JvbmV0CmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlJlYWRNYW5nYQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5OZXR3b3JrVXRpbHMKaW1wb3J0IG9raHR0cDMuQ29ubmVjdGlvblNwZWMKaW1wb3J0IG9raHR0cDMuQ29va2llCmltcG9ydCBva2h0dHAzLkNvb2tpZUphcgppbXBvcnQgb2todHRwMy5DcmVkZW50aWFscwppbXBvcnQgb2todHRwMy5IdHRwVXJsCmltcG9ydCBva2h0dHAzLk9rSHR0cENsaWVudAppbXBvcnQgamF2YS5uZXQuSW5ldFNvY2tldEFkZHJlc3MKaW1wb3J0IGphdmEubmV0LlByb3h5CmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5Db25jdXJyZW50SGFzaE1hcAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGhyZWFkRmFjdG9yeQppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGhyZWFkUG9vbEV4ZWN1dG9yCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5UaW1lVW5pdAoKcHJpdmF0ZSBkYXRhIGNsYXNzIFByb3h5Q2xpZW50S2V5KHZhbCBwcm94eTogU3RyaW5nLCB2YWwgc2NvcGU6IERuc1Njb3BlKQpwcml2YXRlIHZhbCBwcm94eUNsaWVudENhY2hlID0gb2JqZWN0IDogTGlua2VkSGFzaE1hcDxQcm94eUNsaWVudEtleSwgT2tIdHRwQ2xpZW50PigxNiwgMC43NWYsIHRydWUpIHsKICAgIG92ZXJyaWRlIGZ1biByZW1vdmVFbGRlc3RFbnRyeShlbGRlc3Q6IE11dGFibGVNYXAuTXV0YWJsZUVudHJ5PFByb3h5Q2xpZW50S2V5LCBPa0h0dHBDbGllbnQ+Pyk6IEJvb2xlYW4gPSBzaXplID4gMzIKfQpwcml2YXRlIHZhbCBzY29wZWRDbGllbnRzID0gQ29uY3VycmVudEhhc2hNYXA8RG5zU2NvcGUsIE9rSHR0cENsaWVudD4oKQoKdmFsIG9rSHR0cENsaWVudDogT2tIdHRwQ2xpZW50IGdldCgpID0gZ2V0SHR0cENsaWVudChEbnNTY29wZS5PVEhFUikKdmFsIHJlYWRpbmdIdHRwQ2xpZW50OiBPa0h0dHBDbGllbnQgZ2V0KCkgPSBnZXRIdHRwQ2xpZW50KERuc1Njb3BlLlJFQURJTkcpCnZhbCBpbWFnZUh0dHBDbGllbnQ6IE9rSHR0cENsaWVudCBnZXQoKSA9IGdldEh0dHBDbGllbnQoRG5zU2NvcGUuSU1BR0UpCnZhbCBhaUh0dHBDbGllbnQ6IE9rSHR0cENsaWVudCBnZXQoKSA9IGdldEh0dHBDbGllbnQoRG5zU2NvcGUuQUkpCnZhbCBtZWRpYUh0dHBDbGllbnQ6IE9rSHR0cENsaWVudCBnZXQoKSA9IGdldEh0dHBDbGllbnQoRG5zU2NvcGUuTUVESUEpCnZhbCBzeW5jSHR0cENsaWVudDogT2tIdHRwQ2xpZW50IGdldCgpID0gZ2V0SHR0cENsaWVudChEbnNTY29wZS5TWU5DKQp2YWwgaW1wb3J0SHR0cENsaWVudDogT2tIdHRwQ2xpZW50IGdldCgpID0gZ2V0SHR0cENsaWVudChEbnNTY29wZS5JTVBPUlQpCgpmdW4gZ2V0SHR0cENsaWVudChzY29wZTogRG5zU2NvcGUpOiBPa0h0dHBDbGllbnQgPSBzY29wZWRDbGllbnRzLmdldE9yUHV0KHNjb3BlKSB7CiAgICBiYXNlSHR0cENsaWVudC5uZXdCdWlsZGVyKCkud2l0aERuc1Njb3BlKHNjb3BlKS5idWlsZCgpCn0KCnZhbCBjb29raWVKYXIgYnkgbGF6eSB7CiAgICBvYmplY3QgOiBDb29raWVKYXIgewoKICAgICAgICBvdmVycmlkZSBmdW4gbG9hZEZvclJlcXVlc3QodXJsOiBIdHRwVXJsKTogTGlzdDxDb29raWU+IHsKICAgICAgICAgICAgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gc2F2ZUZyb21SZXNwb25zZSh1cmw6IEh0dHBVcmwsIGNvb2tpZXM6IExpc3Q8Q29va2llPikgewogICAgICAgICAgICBpZiAoY29va2llcy5pc0VtcHR5KCkpIHJldHVybgogICAgICAgICAgICAvL+S4tOaXtuS/neWtmCDkuabmupDlkK/nlKhjb29raWXpgInpobnlho3mt7vliqDliLDmlbDmja7lupMKICAgICAgICAgICAgdmFsIGNvb2tpZUJ1aWxkZXIgPSBTdHJpbmdCdWlsZGVyKCkKICAgICAgICAgICAgY29va2llcy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBjb29raWUgLT4KICAgICAgICAgICAgICAgIGlmIChpbmRleCA+IDApIGNvb2tpZUJ1aWxkZXIuYXBwZW5kKCI7IikKICAgICAgICAgICAgICAgIGNvb2tpZUJ1aWxkZXIuYXBwZW5kKGNvb2tpZS5uYW1lKS5hcHBlbmQoJz0nKS5hcHBlbmQoY29va2llLnZhbHVlKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBkb21haW4gPSBOZXR3b3JrVXRpbHMuZ2V0U3ViRG9tYWluKHVybC50b1N0cmluZygpKQogICAgICAgICAgICBDYWNoZU1hbmFnZXIucHV0TWVtb3J5KCIke2RvbWFpbn1fY29va2llSmFyIiwgY29va2llQnVpbGRlci50b1N0cmluZygpKQogICAgICAgIH0KCiAgICB9Cn0KCnByaXZhdGUgdmFsIGJhc2VIdHRwQ2xpZW50OiBPa0h0dHBDbGllbnQgYnkgbGF6eSB7CiAgICB2YWwgc3BlY3MgPSBhcnJheUxpc3RPZigKICAgICAgICBDb25uZWN0aW9uU3BlYy5NT0RFUk5fVExTLAogICAgICAgIENvbm5lY3Rpb25TcGVjLkNPTVBBVElCTEVfVExTLAogICAgICAgIENvbm5lY3Rpb25TcGVjLkNMRUFSVEVYVAogICAgKQoKICAgIHZhbCBidWlsZGVyID0gT2tIdHRwQ2xpZW50LkJ1aWxkZXIoKQogICAgICAgIC5jb25uZWN0VGltZW91dCgxNSwgVGltZVVuaXQuU0VDT05EUykKICAgICAgICAud3JpdGVUaW1lb3V0KDE1LCBUaW1lVW5pdC5TRUNPTkRTKQogICAgICAgIC5yZWFkVGltZW91dCg2MCwgVGltZVVuaXQuU0VDT05EUykKICAgICAgICAuY2FsbFRpbWVvdXQoNjAsIFRpbWVVbml0LlNFQ09ORFMpCiAgICAgICAgLy8uY29va2llSmFyKGNvb2tpZUphciA9IGNvb2tpZUphcikKICAgICAgICAuc3NsU29ja2V0RmFjdG9yeShTU0xIZWxwZXIudW5zYWZlU1NMU29ja2V0RmFjdG9yeSwgU1NMSGVscGVyLnVuc2FmZVRydXN0TWFuYWdlcikKICAgICAgICAucmV0cnlPbkNvbm5lY3Rpb25GYWlsdXJlKHRydWUpCiAgICAgICAgLmhvc3RuYW1lVmVyaWZpZXIoU1NMSGVscGVyLnVuc2FmZUhvc3RuYW1lVmVyaWZpZXIpCiAgICAgICAgLmNvbm5lY3Rpb25TcGVjcyhzcGVjcykKICAgICAgICAuZm9sbG93UmVkaXJlY3RzKHRydWUpCiAgICAgICAgLmZvbGxvd1NzbFJlZGlyZWN0cyh0cnVlKQogICAgICAgIC5hZGRJbnRlcmNlcHRvcihPa0h0dHBFeGNlcHRpb25JbnRlcmNlcHRvcikKICAgICAgICAuYWRkSW50ZXJjZXB0b3IgeyBjaGFpbiAtPgogICAgICAgICAgICB2YWwgcmVxdWVzdCA9IGNoYWluLnJlcXVlc3QoKQogICAgICAgICAgICB2YWwgYnVpbGRlciA9IHJlcXVlc3QubmV3QnVpbGRlcigpCiAgICAgICAgICAgIGlmIChyZXF1ZXN0LmhlYWRlcihBcHBDb25zdC5VQV9OQU1FKSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICBidWlsZGVyLmFkZEhlYWRlcihBcHBDb25zdC5VQV9OQU1FLCBBcHBDb25maWcudXNlckFnZW50KQogICAgICAgICAgICB9IGVsc2UgaWYgKHJlcXVlc3QuaGVhZGVyKEFwcENvbnN0LlVBX05BTUUpID09ICJudWxsIikgewogICAgICAgICAgICAgICAgYnVpbGRlci5yZW1vdmVIZWFkZXIoQXBwQ29uc3QuVUFfTkFNRSkKICAgICAgICAgICAgfQogICAgICAgICAgICBidWlsZGVyLmFkZEhlYWRlcigiS2VlcC1BbGl2ZSIsICIzMDAiKQogICAgICAgICAgICBidWlsZGVyLmFkZEhlYWRlcigiQ29ubmVjdGlvbiIsICJLZWVwLUFsaXZlIikKICAgICAgICAgICAgYnVpbGRlci5hZGRIZWFkZXIoIkNhY2hlLUNvbnRyb2wiLCAibm8tY2FjaGUiKQogICAgICAgICAgICBjaGFpbi5wcm9jZWVkKGJ1aWxkZXIuYnVpbGQoKSkKICAgICAgICB9CiAgICAgICAgLmFkZE5ldHdvcmtJbnRlcmNlcHRvciB7IGNoYWluIC0+CiAgICAgICAgICAgIHZhciByZXF1ZXN0ID0gY2hhaW4ucmVxdWVzdCgpCiAgICAgICAgICAgIHZhbCBlbmFibGVDb29raWVKYXIgPSByZXF1ZXN0LmhlYWRlcihjb29raWVKYXJIZWFkZXIpICE9IG51bGwKCiAgICAgICAgICAgIGlmIChlbmFibGVDb29raWVKYXIpIHsKICAgICAgICAgICAgICAgIHZhbCByZXF1ZXN0QnVpbGRlciA9IHJlcXVlc3QubmV3QnVpbGRlcigpCiAgICAgICAgICAgICAgICByZXF1ZXN0QnVpbGRlci5yZW1vdmVIZWFkZXIoY29va2llSmFySGVhZGVyKQogICAgICAgICAgICAgICAgcmVxdWVzdCA9IENvb2tpZU1hbmFnZXIubG9hZFJlcXVlc3QocmVxdWVzdEJ1aWxkZXIuYnVpbGQoKSkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgdmFsIG5ldHdvcmtSZXNwb25zZSA9IGNoYWluLnByb2NlZWQocmVxdWVzdCkKCiAgICAgICAgICAgIGlmIChlbmFibGVDb29raWVKYXIpIHsKICAgICAgICAgICAgICAgIENvb2tpZU1hbmFnZXIuc2F2ZVJlc3BvbnNlKG5ldHdvcmtSZXNwb25zZSkKICAgICAgICAgICAgfQogICAgICAgICAgICBuZXR3b3JrUmVzcG9uc2UKICAgICAgICB9CiAgICBidWlsZGVyLmRucyhBcHBEbnMucmVzb2x2ZXIoRG5zU2NvcGUuT1RIRVIpKQogICAgaWYgKEFwcENvbmZpZy5pc0Nyb25ldCkgewogICAgICAgIGlmIChDcm9uZXQubG9hZGVyPy5pbnN0YWxsKCkgPT0gdHJ1ZSkgewogICAgICAgICAgICBDcm9uZXQuaW50ZXJjZXB0b3I/LmxldCB7CiAgICAgICAgICAgICAgICBidWlsZGVyLmFkZEludGVyY2VwdG9yKGl0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgYnVpbGRlci5hZGRJbnRlcmNlcHRvcihEZWNvbXByZXNzSW50ZXJjZXB0b3IpCiAgICBidWlsZGVyLmJ1aWxkKCkuYXBwbHkgewogICAgICAgIHZhbCBva0h0dHBOYW1lID0KICAgICAgICAgICAgT2tIdHRwQ2xpZW50OjpjbGFzcy5qYXZhLm5hbWUucmVtb3ZlUHJlZml4KCJva2h0dHAzLiIpLnJlbW92ZVN1ZmZpeCgiQ2xpZW50IikKICAgICAgICB2YWwgZXhlY3V0b3IgPSBkaXNwYXRjaGVyLmV4ZWN1dG9yU2VydmljZSBhcyBUaHJlYWRQb29sRXhlY3V0b3IKICAgICAgICB2YWwgdGhyZWFkTmFtZSA9ICIkb2tIdHRwTmFtZSBEaXNwYXRjaGVyIgogICAgICAgIGV4ZWN1dG9yLnRocmVhZEZhY3RvcnkgPSBUaHJlYWRGYWN0b3J5IHsgcnVubmFibGUgLT4KICAgICAgICAgICAgVGhyZWFkKHJ1bm5hYmxlLCB0aHJlYWROYW1lKS5hcHBseSB7CiAgICAgICAgICAgICAgICBpc0RhZW1vbiA9IGZhbHNlCiAgICAgICAgICAgICAgICB1bmNhdWdodEV4Y2VwdGlvbkhhbmRsZXIgPSBPa2h0dHBVbmNhdWdodEV4Y2VwdGlvbkhhbmRsZXIKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKdmFsIG9rSHR0cENsaWVudE1hbmdhIGJ5IGxhenkgewogICAgaW1hZ2VIdHRwQ2xpZW50Lm5ld0J1aWxkZXIoKS5ydW4gewogICAgICAgIHZhbCBpbnRlcmNlcHRvcnMgPSBpbnRlcmNlcHRvcnMoKQogICAgICAgIGludGVyY2VwdG9ycy5hZGQoMSkgeyBjaGFpbiAtPgogICAgICAgICAgICB2YWwgcmVxdWVzdCA9IGNoYWluLnJlcXVlc3QoKQogICAgICAgICAgICB2YWwgcmVzcG9uc2UgPSBjaGFpbi5wcm9jZWVkKHJlcXVlc3QpCiAgICAgICAgICAgIHZhbCB1cmwgPSByZXF1ZXN0LnVybC50b1N0cmluZygpCiAgICAgICAgICAgIHJlc3BvbnNlLm5ld0J1aWxkZXIoKQogICAgICAgICAgICAgICAgLmJvZHkoUHJvZ3Jlc3NSZXNwb25zZUJvZHkodXJsLCBMSVNURU5FUiwgcmVzcG9uc2UuYm9keSkpCiAgICAgICAgICAgICAgICAuYnVpbGQoKQogICAgICAgIH0KICAgICAgICBpbnRlcmNlcHRvcnMuYWRkKDEpIHsgY2hhaW4gLT4KICAgICAgICAgICAgUmVhZE1hbmdhLnJhdGVMaW1pdGVyLndpdGhMaW1pdEJsb2NraW5nIHsKICAgICAgICAgICAgICAgIGNoYWluLnByb2NlZWQoY2hhaW4ucmVxdWVzdCgpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGJ1aWxkKCkKICAgIH0KfQoKLyoqCiAqIOe8k+WtmOS7o+eQhm9rSHR0cAogKi8KQEp2bU92ZXJsb2FkcwpmdW4gZ2V0UHJveHlDbGllbnQocHJveHk6IFN0cmluZz8gPSBudWxsLCBzY29wZTogRG5zU2NvcGUgPSBEbnNTY29wZS5PVEhFUik6IE9rSHR0cENsaWVudCB7CiAgICBpZiAocHJveHkuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgcmV0dXJuIGdldEh0dHBDbGllbnQoc2NvcGUpCiAgICB9CiAgICB2YWwgY2FjaGVLZXkgPSBQcm94eUNsaWVudEtleShwcm94eSwgc2NvcGUpCiAgICBzeW5jaHJvbml6ZWQocHJveHlDbGllbnRDYWNoZSkgewogICAgICAgIHByb3h5Q2xpZW50Q2FjaGVbY2FjaGVLZXldPy5sZXQgeyByZXR1cm4gaXQgfQogICAgfQogICAgdmFsIHIgPSBSZWdleCgiKGh0dHB8c29ja3M0fHNvY2tzNSk6Ly8oLiopOihcXGR7Miw1fSkoQC4qQC4qKT8iKQogICAgdmFsIG1zID0gci5maW5kQWxsKHByb3h5KQogICAgdmFsIGdyb3VwID0gbXMuZmlyc3QoKQogICAgdmFyIHVzZXJuYW1lID0gIiIgICAgICAgLy/ku6PnkIbmnI3liqHlmajpqozor4HnlKjmiLflkI0KICAgIHZhciBwYXNzd29yZCA9ICIiICAgICAgIC8v5Luj55CG5pyN5Yqh5Zmo6aqM6K+B5a+G56CBCiAgICB2YWwgdHlwZSA9IGlmIChncm91cC5ncm91cFZhbHVlc1sxXSA9PSAiaHR0cCIpICJodHRwIiBlbHNlICJzb2NrcyIKICAgIHZhbCBob3N0ID0gZ3JvdXAuZ3JvdXBWYWx1ZXNbMl0KICAgIHZhbCBwb3J0ID0gZ3JvdXAuZ3JvdXBWYWx1ZXNbM10udG9JbnQoKQogICAgaWYgKGdyb3VwLmdyb3VwVmFsdWVzWzRdICE9ICIiKSB7CiAgICAgICAgdXNlcm5hbWUgPSBncm91cC5ncm91cFZhbHVlc1s0XS5zcGxpdCgiQCIpWzFdCiAgICAgICAgcGFzc3dvcmQgPSBncm91cC5ncm91cFZhbHVlc1s0XS5zcGxpdCgiQCIpWzJdCiAgICB9CiAgICBpZiAoaG9zdCAhPSAiIikgewogICAgICAgIHZhbCBidWlsZGVyID0gZ2V0SHR0cENsaWVudChzY29wZSkubmV3QnVpbGRlcigpLndpdGhvdXRDcm9uZXQoKQogICAgICAgIGlmICh0eXBlID09ICJodHRwIikgewogICAgICAgICAgICAvLyBMZXQgT2tIdHRwIHJlc29sdmUgdGhlIHByb3h5IGhvc3QgdXNpbmcgdGhpcyBjbGllbnQncyBETlMuIFRoZQogICAgICAgICAgICAvLyBkZXN0aW5hdGlvbiBob3N0bmFtZSBzdGlsbCBiZWxvbmdzIHRvIHRoZSBwcm94eS4KICAgICAgICAgICAgYnVpbGRlci5wcm94eShQcm94eShQcm94eS5UeXBlLkhUVFAsIEluZXRTb2NrZXRBZGRyZXNzLmNyZWF0ZVVucmVzb2x2ZWQoaG9zdCwgcG9ydCkpKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGJ1aWxkZXIucHJveHkoUHJveHkoUHJveHkuVHlwZS5TT0NLUywgSW5ldFNvY2tldEFkZHJlc3MoaG9zdCwgcG9ydCkpKQogICAgICAgIH0KICAgICAgICBpZiAodXNlcm5hbWUgIT0gIiIgJiYgcGFzc3dvcmQgIT0gIiIpIHsKICAgICAgICAgICAgYnVpbGRlci5wcm94eUF1dGhlbnRpY2F0b3IgeyBfLCByZXNwb25zZSAtPiAvL+iuvue9ruS7o+eQhuacjeWKoeWZqOi0puWPt+WvhueggQogICAgICAgICAgICAgICAgaWYgKHJlc3BvbnNlLnJlcXVlc3QuaGVhZGVyKCJQcm94eS1BdXRob3JpemF0aW9uIikgIT0gbnVsbCkgcmV0dXJuQHByb3h5QXV0aGVudGljYXRvciBudWxsCiAgICAgICAgICAgICAgICB2YWwgY3JlZGVudGlhbDogU3RyaW5nID0gQ3JlZGVudGlhbHMuYmFzaWModXNlcm5hbWUsIHBhc3N3b3JkKQogICAgICAgICAgICAgICAgcmVzcG9uc2UucmVxdWVzdC5uZXdCdWlsZGVyKCkKICAgICAgICAgICAgICAgICAgICAuaGVhZGVyKCJQcm94eS1BdXRob3JpemF0aW9uIiwgY3JlZGVudGlhbCkKICAgICAgICAgICAgICAgICAgICAuYnVpbGQoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHZhbCBwcm94eUNsaWVudCA9IGJ1aWxkZXIuYnVpbGQoKQogICAgICAgIHJldHVybiBzeW5jaHJvbml6ZWQocHJveHlDbGllbnRDYWNoZSkgewogICAgICAgICAgICBwcm94eUNsaWVudENhY2hlLmdldE9yUHV0KGNhY2hlS2V5KSB7IHByb3h5Q2xpZW50IH0KICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gZ2V0SHR0cENsaWVudChzY29wZSkKfQo=
+package io.legado.app.help.http
+
+import io.legado.app.constant.AppConst
+import io.legado.app.help.CacheManager
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.glide.progress.ProgressManager.LISTENER
+import io.legado.app.help.glide.progress.ProgressResponseBody
+import io.legado.app.help.http.CookieManager.cookieJarHeader
+import io.legado.app.help.http.dns.AppDns
+import io.legado.app.help.http.dns.DnsScope
+import io.legado.app.help.http.dns.withDnsScope
+import io.legado.app.help.http.dns.withoutCronet
+import io.legado.app.model.ReadManga
+import io.legado.app.utils.NetworkUtils
+import okhttp3.ConnectionSpec
+import okhttp3.Cookie
+import okhttp3.CookieJar
+import okhttp3.Credentials
+import okhttp3.HttpUrl
+import okhttp3.OkHttpClient
+import java.net.InetSocketAddress
+import java.net.Proxy
+import java.util.concurrent.ConcurrentHashMap
+import java.util.concurrent.ThreadFactory
+import java.util.concurrent.ThreadPoolExecutor
+import java.util.concurrent.TimeUnit
+
+private data class ProxyClientKey(val proxy: String, val scope: DnsScope)
+private val proxyClientCache = object : LinkedHashMap<ProxyClientKey, OkHttpClient>(16, 0.75f, true) {
+    override fun removeEldestEntry(eldest: MutableMap.MutableEntry<ProxyClientKey, OkHttpClient>?): Boolean = size > 32
+}
+private val scopedClients = ConcurrentHashMap<DnsScope, OkHttpClient>()
+
+val okHttpClient: OkHttpClient get() = getHttpClient(DnsScope.OTHER)
+val readingHttpClient: OkHttpClient get() = getHttpClient(DnsScope.READING)
+val imageHttpClient: OkHttpClient get() = getHttpClient(DnsScope.IMAGE)
+val aiHttpClient: OkHttpClient get() = getHttpClient(DnsScope.AI)
+val mediaHttpClient: OkHttpClient get() = getHttpClient(DnsScope.MEDIA)
+val syncHttpClient: OkHttpClient get() = getHttpClient(DnsScope.SYNC)
+val importHttpClient: OkHttpClient get() = getHttpClient(DnsScope.IMPORT)
+
+fun getHttpClient(scope: DnsScope): OkHttpClient = scopedClients.getOrPut(scope) {
+    baseHttpClient.newBuilder().withDnsScope(scope).build()
+}
+
+val cookieJar by lazy {
+    object : CookieJar {
+
+        override fun loadForRequest(url: HttpUrl): List<Cookie> {
+            return emptyList()
+        }
+
+        override fun saveFromResponse(url: HttpUrl, cookies: List<Cookie>) {
+            if (cookies.isEmpty()) return
+            //临时保存 书源启用cookie选项再添加到数据库
+            val cookieBuilder = StringBuilder()
+            cookies.forEachIndexed { index, cookie ->
+                if (index > 0) cookieBuilder.append(";")
+                cookieBuilder.append(cookie.name).append('=').append(cookie.value)
+            }
+            val domain = NetworkUtils.getSubDomain(url.toString())
+            CacheManager.putMemory("${domain}_cookieJar", cookieBuilder.toString())
+        }
+
+    }
+}
+
+private val baseHttpClient: OkHttpClient by lazy {
+    val specs = arrayListOf(
+        ConnectionSpec.MODERN_TLS,
+        ConnectionSpec.COMPATIBLE_TLS,
+        ConnectionSpec.CLEARTEXT
+    )
+
+    val builder = OkHttpClient.Builder()
+        .connectTimeout(15, TimeUnit.SECONDS)
+        .writeTimeout(15, TimeUnit.SECONDS)
+        .readTimeout(60, TimeUnit.SECONDS)
+        .callTimeout(60, TimeUnit.SECONDS)
+        //.cookieJar(cookieJar = cookieJar)
+        .sslSocketFactory(SSLHelper.unsafeSSLSocketFactory, SSLHelper.unsafeTrustManager)
+        .retryOnConnectionFailure(true)
+        .hostnameVerifier(SSLHelper.unsafeHostnameVerifier)
+        .connectionSpecs(specs)
+        .followRedirects(true)
+        .followSslRedirects(true)
+        .addInterceptor(OkHttpExceptionInterceptor)
+        .addInterceptor { chain ->
+            val request = chain.request()
+            val builder = request.newBuilder()
+            if (request.header(AppConst.UA_NAME) == null) {
+                builder.addHeader(AppConst.UA_NAME, AppConfig.userAgent)
+            } else if (request.header(AppConst.UA_NAME) == "null") {
+                builder.removeHeader(AppConst.UA_NAME)
+            }
+            builder.addHeader("Keep-Alive", "300")
+            builder.addHeader("Connection", "Keep-Alive")
+            builder.addHeader("Cache-Control", "no-cache")
+            chain.proceed(builder.build())
+        }
+        .addNetworkInterceptor { chain ->
+            var request = chain.request()
+            val enableCookieJar = request.header(cookieJarHeader) != null
+
+            if (enableCookieJar) {
+                val requestBuilder = request.newBuilder()
+                requestBuilder.removeHeader(cookieJarHeader)
+                request = CookieManager.loadRequest(requestBuilder.build())
+            }
+
+            val networkResponse = chain.proceed(request)
+
+            if (enableCookieJar) {
+                CookieManager.saveResponse(networkResponse)
+            }
+            networkResponse
+        }
+    builder.dns(AppDns.resolver(DnsScope.OTHER))
+    if (AppConfig.isCronet) {
+        if (Cronet.loader?.install() == true) {
+            Cronet.interceptor?.let {
+                builder.addInterceptor(it)
+            }
+        }
+    }
+    builder.addInterceptor(DecompressInterceptor)
+    builder.build().apply {
+        val okHttpName =
+            OkHttpClient::class.java.name.removePrefix("okhttp3.").removeSuffix("Client")
+        val executor = dispatcher.executorService as ThreadPoolExecutor
+        val threadName = "$okHttpName Dispatcher"
+        executor.threadFactory = ThreadFactory { runnable ->
+            Thread(runnable, threadName).apply {
+                isDaemon = false
+                uncaughtExceptionHandler = OkhttpUncaughtExceptionHandler
+            }
+        }
+    }
+}
+
+val okHttpClientManga by lazy {
+    imageHttpClient.newBuilder().run {
+        val interceptors = interceptors()
+        interceptors.add(1) { chain ->
+            val request = chain.request()
+            val response = chain.proceed(request)
+            val url = request.url.toString()
+            response.newBuilder()
+                .body(ProgressResponseBody(url, LISTENER, response.body))
+                .build()
+        }
+        interceptors.add(1) { chain ->
+            ReadManga.rateLimiter.withLimitBlocking {
+                chain.proceed(chain.request())
+            }
+        }
+        build()
+    }
+}
+
+/**
+ * 缓存代理okHttp
+ */
+@JvmOverloads
+fun getProxyClient(proxy: String? = null, scope: DnsScope = DnsScope.OTHER): OkHttpClient {
+    if (proxy.isNullOrBlank()) {
+        return getHttpClient(scope)
+    }
+    val cacheKey = ProxyClientKey(proxy, scope)
+    synchronized(proxyClientCache) {
+        proxyClientCache[cacheKey]?.let { return it }
+    }
+    val r = Regex("(http|socks4|socks5)://(.*):(\\d{2,5})(@.*@.*)?")
+    val ms = r.findAll(proxy)
+    val group = ms.first()
+    var username = ""       //代理服务器验证用户名
+    var password = ""       //代理服务器验证密码
+    val type = if (group.groupValues[1] == "http") "http" else "socks"
+    val host = group.groupValues[2]
+    val port = group.groupValues[3].toInt()
+    if (group.groupValues[4] != "") {
+        username = group.groupValues[4].split("@")[1]
+        password = group.groupValues[4].split("@")[2]
+    }
+    if (host != "") {
+        val builder = getHttpClient(scope).newBuilder().withoutCronet()
+        if (type == "http") {
+            // Let OkHttp resolve the proxy host using this client's DNS. The
+            // destination hostname still belongs to the proxy.
+            builder.proxy(Proxy(Proxy.Type.HTTP, InetSocketAddress.createUnresolved(host, port)))
+        } else {
+            builder.proxy(Proxy(Proxy.Type.SOCKS, InetSocketAddress(host, port)))
+        }
+        if (username != "" && password != "") {
+            builder.proxyAuthenticator { _, response -> //设置代理服务器账号密码
+                if (response.request.header("Proxy-Authorization") != null) return@proxyAuthenticator null
+                val credential: String = Credentials.basic(username, password)
+                response.request.newBuilder()
+                    .header("Proxy-Authorization", credential)
+                    .build()
+            }
+        }
+        val proxyClient = builder.build()
+        return synchronized(proxyClientCache) {
+            proxyClientCache.getOrPut(cacheKey) { proxyClient }
+        }
+    }
+    return getHttpClient(scope)
+}

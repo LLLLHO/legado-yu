@@ -1,1 +1,77 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5kaWFsb2cKCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5EaWFsb2dDb2RlVmlld0JpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5JbnRlbnREYXRhCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5wcmltYXJ5Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvZGUuYWRkSnNQYXR0ZXJuCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb2RlLmFkZEpzb25QYXR0ZXJuCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb2RlLmFkZExlZ2Fkb1BhdHRlcm4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuYXBwbHlUaW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmRpc2FibGVFZGl0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNldExheW91dAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCgpjbGFzcyBDb2RlRGlhbG9nKCkgOiBCYXNlRGlhbG9nRnJhZ21lbnQoUi5sYXlvdXQuZGlhbG9nX2NvZGVfdmlldykgewoKICAgIGNvbnN0cnVjdG9yKGNvZGU6IFN0cmluZywgZGlzYWJsZUVkaXQ6IEJvb2xlYW4gPSB0cnVlLCByZXF1ZXN0SWQ6IFN0cmluZz8gPSBudWxsKSA6IHRoaXMoKSB7CiAgICAgICAgYXJndW1lbnRzID0gQnVuZGxlKCkuYXBwbHkgewogICAgICAgICAgICBwdXRCb29sZWFuKCJkaXNhYmxlRWRpdCIsIGRpc2FibGVFZGl0KQogICAgICAgICAgICBwdXRTdHJpbmcoImNvZGUiLCBJbnRlbnREYXRhLnB1dChjb2RlKSkKICAgICAgICAgICAgcHV0U3RyaW5nKCJyZXF1ZXN0SWQiLCByZXF1ZXN0SWQpCiAgICAgICAgfQogICAgfQoKICAgIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKERpYWxvZ0NvZGVWaWV3QmluZGluZzo6YmluZCkKCiAgICBvdmVycmlkZSBmdW4gb25TdGFydCgpIHsKICAgICAgICBzdXBlci5vblN0YXJ0KCkKICAgICAgICBzZXRMYXlvdXQoMWYsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5UKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkZyYWdtZW50Q3JlYXRlZCh2aWV3OiBWaWV3LCBzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBiaW5kaW5nLnRvb2xCYXIuc2V0QmFja2dyb3VuZENvbG9yKHByaW1hcnlDb2xvcikKICAgICAgICBpZiAoYXJndW1lbnRzPy5nZXRCb29sZWFuKCJkaXNhYmxlRWRpdCIpID09IHRydWUpIHsKICAgICAgICAgICAgYmluZGluZy50b29sQmFyLnRpdGxlID0gImNvZGUgdmlldyIKICAgICAgICAgICAgYmluZGluZy5jb2RlVmlldy5kaXNhYmxlRWRpdCgpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgaW5pdE1lbnUoKQogICAgICAgIH0KICAgICAgICBiaW5kaW5nLmNvZGVWaWV3LmFkZExlZ2Fkb1BhdHRlcm4oKQogICAgICAgIGJpbmRpbmcuY29kZVZpZXcuYWRkSnNvblBhdHRlcm4oKQogICAgICAgIGJpbmRpbmcuY29kZVZpZXcuYWRkSnNQYXR0ZXJuKCkKICAgICAgICBhcmd1bWVudHM/LmdldFN0cmluZygiY29kZSIpPy5sZXQgewogICAgICAgICAgICBiaW5kaW5nLmNvZGVWaWV3LnRleHQgPSBJbnRlbnREYXRhLmdldChpdCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdE1lbnUoKSB7CiAgICAgICAgYmluZGluZy50b29sQmFyLmluZmxhdGVNZW51KFIubWVudS5jb2RlX2VkaXQpCiAgICAgICAgYmluZGluZy50b29sQmFyLm1lbnUuYXBwbHlUaW50KHJlcXVpcmVDb250ZXh0KCkpCiAgICAgICAgYmluZGluZy50b29sQmFyLnNldE9uTWVudUl0ZW1DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgd2hlbiAoaXQuaXRlbUlkKSB7CiAgICAgICAgICAgICAgICBSLmlkLm1lbnVfc2F2ZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgYmluZGluZy5jb2RlVmlldy50ZXh0Py50b1N0cmluZygpPy5sZXQgeyBjb2RlIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCByZXF1ZXN0SWQgPSBhcmd1bWVudHM/LmdldFN0cmluZygicmVxdWVzdElkIikKICAgICAgICAgICAgICAgICAgICAgICAgKHBhcmVudEZyYWdtZW50IGFzPyBDYWxsYmFjayk/Lm9uQ29kZVNhdmUoY29kZSwgcmVxdWVzdElkKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgPzogKGFjdGl2aXR5IGFzPyBDYWxsYmFjayk/Lm9uQ29kZVNhdmUoY29kZSwgcmVxdWVzdElkKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBkaXNtaXNzKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm5Ac2V0T25NZW51SXRlbUNsaWNrTGlzdGVuZXIgdHJ1ZQogICAgICAgIH0KICAgIH0KCgogICAgaW50ZXJmYWNlIENhbGxiYWNrIHsKCiAgICAgICAgZnVuIG9uQ29kZVNhdmUoY29kZTogU3RyaW5nLCByZXF1ZXN0SWQ6IFN0cmluZz8pCgogICAgfQoKfQ==
+package io.legado.app.ui.widget.dialog
+
+import android.os.Bundle
+import android.view.View
+import android.view.ViewGroup
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.databinding.DialogCodeViewBinding
+import io.legado.app.help.IntentData
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.ui.widget.code.addJsPattern
+import io.legado.app.ui.widget.code.addJsonPattern
+import io.legado.app.ui.widget.code.addLegadoPattern
+import io.legado.app.utils.applyTint
+import io.legado.app.utils.disableEdit
+import io.legado.app.utils.setLayout
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+class CodeDialog() : BaseDialogFragment(R.layout.dialog_code_view) {
+
+    constructor(code: String, disableEdit: Boolean = true, requestId: String? = null) : this() {
+        arguments = Bundle().apply {
+            putBoolean("disableEdit", disableEdit)
+            putString("code", IntentData.put(code))
+            putString("requestId", requestId)
+        }
+    }
+
+    val binding by viewBinding(DialogCodeViewBinding::bind)
+
+    override fun onStart() {
+        super.onStart()
+        setLayout(1f, ViewGroup.LayoutParams.MATCH_PARENT)
+    }
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        binding.toolBar.setBackgroundColor(primaryColor)
+        if (arguments?.getBoolean("disableEdit") == true) {
+            binding.toolBar.title = "code view"
+            binding.codeView.disableEdit()
+        } else {
+            initMenu()
+        }
+        binding.codeView.addLegadoPattern()
+        binding.codeView.addJsonPattern()
+        binding.codeView.addJsPattern()
+        arguments?.getString("code")?.let {
+            binding.codeView.text = IntentData.get(it)
+        }
+    }
+
+    private fun initMenu() {
+        binding.toolBar.inflateMenu(R.menu.code_edit)
+        binding.toolBar.menu.applyTint(requireContext())
+        binding.toolBar.setOnMenuItemClickListener {
+            when (it.itemId) {
+                R.id.menu_save -> {
+                    binding.codeView.text?.toString()?.let { code ->
+                        val requestId = arguments?.getString("requestId")
+                        (parentFragment as? Callback)?.onCodeSave(code, requestId)
+                            ?: (activity as? Callback)?.onCodeSave(code, requestId)
+                    }
+                    dismiss()
+                }
+            }
+            return@setOnMenuItemClickListener true
+        }
+    }
+
+
+    interface Callback {
+
+        fun onCodeSave(code: String, requestId: String?)
+
+    }
+
+}

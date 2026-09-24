@@ -1,1 +1,378 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlCgovL+mAmueUqOeahOinhOWImeWIh+WIhuWkhOeQhgpjbGFzcyBSdWxlQW5hbHl6ZXIoZGF0YTogU3RyaW5nLCBjb2RlOiBCb29sZWFuID0gZmFsc2UpIHsKCiAgICBwcml2YXRlIHZhciBxdWV1ZTogU3RyaW5nID0gZGF0YSAvL+iiq+WkhOeQhuWtl+espuS4sgogICAgcHJpdmF0ZSB2YXIgcG9zID0gMCAvL+W9k+WJjeWkhOeQhuWIsOeahOS9jee9rgogICAgcHJpdmF0ZSB2YXIgc3RhcnQgPSAwIC8v5b2T5YmN5aSE55CG5a2X5q6155qE5byA5aeLCiAgICBwcml2YXRlIHZhciBzdGFydFggPSAwIC8v5b2T5YmN6KeE5YiZ55qE5byA5aeLCgogICAgcHJpdmF0ZSB2YXIgcnVsZSA9IEFycmF5TGlzdDxTdHJpbmc+KCkgIC8v5YiG5Ymy5Ye655qE6KeE5YiZ5YiX6KGoCiAgICBwcml2YXRlIHZhciBzdGVwOiBJbnQgPSAwIC8v5YiG5Ymy5a2X56ym55qE6ZW/5bqmCiAgICB2YXIgZWxlbWVudHNUeXBlID0gIiIgLy/lvZPliY3liIblibLlrZfnrKbkuLIKCiAgICBmdW4gdHJpbSgpIHsgLy8g5L+u5Ymq5b2T5YmN6KeE5YiZ5LmL5YmN55qEIkAi5oiW6ICF56m655m956ymCiAgICAgICAgaWYgKHF1ZXVlW3Bvc10gPT0gJ0AnIHx8IHF1ZXVlW3Bvc10gPCAnIScpIHsgLy/lnKh3aGlsZemHjOmHjeWkjeiuvue9rnN0YXJ05ZKMc3RhcnRY5Lya5ouW5oWi5omn6KGM6YCf5bqm77yM5omA5Lul5YWI5p2l5Liq5Yik5pat5piv5ZCm5a2Y5Zyo6ZyA6KaB5L+u5Ymq55qE5a2X5q6177yM5pyA5ZCO5YaN5LiA5qyh5oCn6K6+572uc3RhcnTlkoxzdGFydFgKICAgICAgICAgICAgcG9zKysKICAgICAgICAgICAgd2hpbGUgKHF1ZXVlW3Bvc10gPT0gJ0AnIHx8IHF1ZXVlW3Bvc10gPCAnIScpIHBvcysrCiAgICAgICAgICAgIHN0YXJ0ID0gcG9zIC8v5byA5aeL54K55o6o56e7CiAgICAgICAgICAgIHN0YXJ0WCA9IHBvcyAvL+inhOWImei1t+Wni+eCueaOqOenuwogICAgICAgIH0KICAgIH0KCiAgICAvL+WwhnBvc+mHjee9ruS4ujDvvIzmlrnkvr/lpI3nlKgKICAgIGZ1biByZVNldFBvcygpIHsKICAgICAgICBwb3MgPSAwCiAgICAgICAgc3RhcnRYID0gMAogICAgfQoKICAgIC8qKgogICAgICog5LuO5Ymp5L2Z5a2X5Liy5Lit5ouJ5Ye65LiA5Liq5a2X56ym5Liy77yM55u05Yiw5L2G5LiN5YyF5ous5Yy56YWN5bqP5YiXCiAgICAgKiBAcGFyYW0gc2VxIOafpeaJvueahOWtl+espuS4siAqKuWMuuWIhuWkp+Wwj+WGmSoqCiAgICAgKiBAcmV0dXJuIOaYr+WQpuaJvuWIsOebuOW6lOWtl+auteOAggogICAgICovCiAgICBwcml2YXRlIGZ1biBjb25zdW1lVG8oc2VxOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICBzdGFydCA9IHBvcyAvL+WwhuWkhOeQhuWIsOeahOS9jee9ruiuvue9ruS4uuinhOWImei1t+eCuQogICAgICAgIHZhbCBvZmZzZXQgPSBxdWV1ZS5pbmRleE9mKHNlcSwgcG9zKQogICAgICAgIHJldHVybiBpZiAob2Zmc2V0ICE9IC0xKSB7CiAgICAgICAgICAgIHBvcyA9IG9mZnNldAogICAgICAgICAgICB0cnVlCiAgICAgICAgfSBlbHNlIGZhbHNlCiAgICB9CgogICAgLyoqCiAgICAgKiDku47liankvZnlrZfkuLLkuK3mi4nlh7rkuIDkuKrlrZfnrKbkuLLvvIznm7TliLDkvYbkuI3ljIXmi6zljLnphY3luo/liJfvvIjljLnphY3lj4LmlbDliJfooajkuK3kuIDpobnljbPkuLrljLnphY3vvInvvIzmiJbliankvZnlrZfkuLLnlKjlrozjgIIKICAgICAqIEBwYXJhbSBzZXEg5Yy56YWN5a2X56ym5Liy5bqP5YiXCiAgICAgKiBAcmV0dXJuIOaIkOWKn+i/lOWbnnRydWXlubborr7nva7pl7TpmpTvvIzlpLHotKXliJnnm7TmjqXov5Tlm55mYXNsZQogICAgICovCiAgICBwcml2YXRlIGZ1biBjb25zdW1lVG9BbnkodmFyYXJnIHNlcTogU3RyaW5nKTogQm9vbGVhbiB7CgogICAgICAgIHZhciBwb3MgPSBwb3MgLy/lo7DmmI7mlrDlj5jph4/orrDlvZXljLnphY3kvY3nva7vvIzkuI3mm7TmlLnnsbvmnKzouqvnmoTkvY3nva4KCiAgICAgICAgd2hpbGUgKHBvcyAhPSBxdWV1ZS5sZW5ndGgpIHsKCiAgICAgICAgICAgIGZvciAocyBpbiBzZXEpIHsKICAgICAgICAgICAgICAgIGlmIChxdWV1ZS5yZWdpb25NYXRjaGVzKHBvcywgcywgMCwgcy5sZW5ndGgpKSB7CiAgICAgICAgICAgICAgICAgICAgc3RlcCA9IHMubGVuZ3RoIC8v6Ze06ZqU5pWwCiAgICAgICAgICAgICAgICAgICAgdGhpcy5wb3MgPSBwb3MgLy/ljLnphY3miJDlip8sIOWQjOatpeWkhOeQhuS9jee9ruWIsOexuwogICAgICAgICAgICAgICAgICAgIHJldHVybiB0cnVlIC8v5Yy56YWN5bCx6L+U5ZueIHRydWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgcG9zKysgLy/pgJDkuKror5XmjqIKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICB9CgogICAgLyoqCiAgICAgKiDku47liankvZnlrZfkuLLkuK3mi4nlh7rkuIDkuKrlrZfnrKbkuLLvvIznm7TliLDkvYbkuI3ljIXmi6zljLnphY3luo/liJfvvIjljLnphY3lj4LmlbDliJfooajkuK3kuIDpobnljbPkuLrljLnphY3vvInvvIzmiJbliankvZnlrZfkuLLnlKjlrozjgIIKICAgICAqIEBwYXJhbSBzZXEg5Yy56YWN5a2X56ym5bqP5YiXCiAgICAgKiBAcmV0dXJuIOi/lOWbnuWMuemFjeS9jee9rgogICAgICovCiAgICBwcml2YXRlIGZ1biBmaW5kVG9BbnkodmFyYXJnIHNlcTogQ2hhcik6IEludCB7CgogICAgICAgIHZhciBwb3MgPSBwb3MgLy/lo7DmmI7mlrDlj5jph4/orrDlvZXljLnphY3kvY3nva7vvIzkuI3mm7TmlLnnsbvmnKzouqvnmoTkvY3nva4KCiAgICAgICAgd2hpbGUgKHBvcyAhPSBxdWV1ZS5sZW5ndGgpIHsKCiAgICAgICAgICAgIGZvciAocyBpbiBzZXEpIGlmIChxdWV1ZVtwb3NdID09IHMpIHJldHVybiBwb3MgLy/ljLnphY3liJnov5Tlm57kvY3nva4KCiAgICAgICAgICAgIHBvcysrIC8v6YCQ5Liq6K+V5o6iCgogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIC0xCiAgICB9CgogICAgLyoqCiAgICAgKiDmi4nlh7rkuIDkuKrpnZ7lhoXltYzku6PnoIHlubPooaHnu4TvvIzlrZjlnKjovazkuYnmlofmnKwKICAgICAqLwogICAgcHJpdmF0ZSBmdW4gY2hvbXBDb2RlQmFsYW5jZWQob3BlbjogQ2hhciwgY2xvc2U6IENoYXIpOiBCb29sZWFuIHsKCiAgICAgICAgdmFyIHBvcyA9IHBvcyAvL+WjsOaYjuS4tOaXtuWPmOmHj+iusOW9leWMuemFjeS9jee9ru+8jOWMuemFjeaIkOWKn+WQjuaJjeWQjOatpeWIsOexu+eahHBvcwoKICAgICAgICB2YXIgZGVwdGggPSAwIC8v5bWM5aWX5rex5bqmCiAgICAgICAgdmFyIG90aGVyRGVwdGggPSAwIC8v5YW25LuW5a+556ew56ym5ZCI5bWM5aWX5rex5bqmCgogICAgICAgIHZhciBpblNpbmdsZVF1b3RlID0gZmFsc2UgLy/ljZXlvJXlj7cKICAgICAgICB2YXIgaW5Eb3VibGVRdW90ZSA9IGZhbHNlIC8v5Y+M5byV5Y+3CgogICAgICAgIGRvIHsKICAgICAgICAgICAgaWYgKHBvcyA9PSBxdWV1ZS5sZW5ndGgpIGJyZWFrCiAgICAgICAgICAgIHZhbCBjID0gcXVldWVbcG9zKytdCiAgICAgICAgICAgIGlmIChjICE9IEVTQykgeyAvL+mdnui9rOS5ieWtl+espgogICAgICAgICAgICAgICAgaWYgKGMgPT0gJ1wnJyAmJiAhaW5Eb3VibGVRdW90ZSkgaW5TaW5nbGVRdW90ZSA9ICFpblNpbmdsZVF1b3RlIC8v5Yy56YWN5YW35pyJ6K+t5rOV5Yqf6IO955qE5Y2V5byV5Y+3CiAgICAgICAgICAgICAgICBlbHNlIGlmIChjID09ICciJyAmJiAhaW5TaW5nbGVRdW90ZSkgaW5Eb3VibGVRdW90ZSA9ICFpbkRvdWJsZVF1b3RlIC8v5Yy56YWN5YW35pyJ6K+t5rOV5Yqf6IO955qE5Y+M5byV5Y+3CgogICAgICAgICAgICAgICAgaWYgKGluU2luZ2xlUXVvdGUgfHwgaW5Eb3VibGVRdW90ZSkgY29udGludWUgLy/or63ms5XljZXlhYPmnKrljLnphY3nu5PmnZ/vvIznm7TmjqXov5vlhaXkuIvkuKrlvqrnjq8KCiAgICAgICAgICAgICAgICBpZiAoYyA9PSAnWycpIGRlcHRoKysgLy/lvIDlp4vltYzlpZfkuIDlsYIKICAgICAgICAgICAgICAgIGVsc2UgaWYgKGMgPT0gJ10nKSBkZXB0aC0tIC8v6Zet5ZCI5LiA5bGC5bWM5aWXCiAgICAgICAgICAgICAgICBlbHNlIGlmIChkZXB0aCA9PSAwKSB7CiAgICAgICAgICAgICAgICAgICAgLy/lpITkuo7pu5jorqTltYzlpZfkuK3nmoTpnZ7pu5jorqTlrZfnrKbkuI3pnIDopoHlubPooaHvvIzku4VkZXB0aOS4ujDml7bpu5jorqTltYzlpZflhajpg6jpl63lkIjvvIzmraTlrZfnrKbmiY3ov5vooYzltYzlpZcKICAgICAgICAgICAgICAgICAgICBpZiAoYyA9PSBvcGVuKSBvdGhlckRlcHRoKysKICAgICAgICAgICAgICAgICAgICBlbHNlIGlmIChjID09IGNsb3NlKSBvdGhlckRlcHRoLS0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgIH0gZWxzZSBwb3MrKwoKICAgICAgICB9IHdoaWxlIChkZXB0aCA+IDAgfHwgb3RoZXJEZXB0aCA+IDApIC8v5ouJ5Ye65LiA5Liq5bmz6KGh5a2X5LiyCgogICAgICAgIHJldHVybiBpZiAoZGVwdGggPiAwIHx8IG90aGVyRGVwdGggPiAwKSBmYWxzZSBlbHNlIHsKICAgICAgICAgICAgdGhpcy5wb3MgPSBwb3MgLy/lkIzmraXkvY3nva4KICAgICAgICAgICAgdHJ1ZQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOaLieWHuuS4gOS4quinhOWImeW5s+ihoee7hO+8jOe7j+i/h+S7lOe7hua1i+ivlXhwYXRo5ZKManNvdXDkuK3vvIzlvJXlj7flhoXovazkuYnlrZfnrKbml6DmlYjjgIIKICAgICAqLwogICAgcHJpdmF0ZSBmdW4gY2hvbXBSdWxlQmFsYW5jZWQob3BlbjogQ2hhciwgY2xvc2U6IENoYXIpOiBCb29sZWFuIHsKCiAgICAgICAgdmFyIHBvcyA9IHBvcyAvL+WjsOaYjuS4tOaXtuWPmOmHj+iusOW9leWMuemFjeS9jee9ru+8jOWMuemFjeaIkOWKn+WQjuaJjeWQjOatpeWIsOexu+eahHBvcwogICAgICAgIHZhciBkZXB0aCA9IDAgLy/ltYzlpZfmt7HluqYKICAgICAgICB2YXIgaW5TaW5nbGVRdW90ZSA9IGZhbHNlIC8v5Y2V5byV5Y+3CiAgICAgICAgdmFyIGluRG91YmxlUXVvdGUgPSBmYWxzZSAvL+WPjOW8leWPtwoKICAgICAgICBkbyB7CiAgICAgICAgICAgIGlmIChwb3MgPT0gcXVldWUubGVuZ3RoKSBicmVhawogICAgICAgICAgICB2YWwgYyA9IHF1ZXVlW3BvcysrXQogICAgICAgICAgICBpZiAoYyA9PSAnXCcnICYmICFpbkRvdWJsZVF1b3RlKSBpblNpbmdsZVF1b3RlID0gIWluU2luZ2xlUXVvdGUgLy/ljLnphY3lhbfmnInor63ms5Xlip/og73nmoTljZXlvJXlj7cKICAgICAgICAgICAgZWxzZSBpZiAoYyA9PSAnIicgJiYgIWluU2luZ2xlUXVvdGUpIGluRG91YmxlUXVvdGUgPSAhaW5Eb3VibGVRdW90ZSAvL+WMuemFjeWFt+acieivreazleWKn+iDveeahOWPjOW8leWPtwoKICAgICAgICAgICAgaWYgKGluU2luZ2xlUXVvdGUgfHwgaW5Eb3VibGVRdW90ZSkgY29udGludWUgLy/or63ms5XljZXlhYPmnKrljLnphY3nu5PmnZ/vvIznm7TmjqXov5vlhaXkuIvkuKrlvqrnjq8KICAgICAgICAgICAgZWxzZSBpZiAoYyA9PSAnXFwnKSB7IC8v5LiN5Zyo5byV5Y+35Lit55qE6L2s5LmJ5a2X56ym5omN5bCG5LiL5Liq5a2X56ym6L2s5LmJCiAgICAgICAgICAgICAgICBwb3MrKwogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKGMgPT0gb3BlbikgZGVwdGgrKyAvL+W8gOWni+W1jOWll+S4gOWxggogICAgICAgICAgICBlbHNlIGlmIChjID09IGNsb3NlKSBkZXB0aC0tIC8v6Zet5ZCI5LiA5bGC5bWM5aWXCgogICAgICAgIH0gd2hpbGUgKGRlcHRoID4gMCkgLy/mi4nlh7rkuIDkuKrlubPooaHlrZfkuLIKCiAgICAgICAgcmV0dXJuIGlmIChkZXB0aCA+IDApIGZhbHNlIGVsc2UgewogICAgICAgICAgICB0aGlzLnBvcyA9IHBvcyAvL+WQjOatpeS9jee9rgogICAgICAgICAgICB0cnVlCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog5LiN55So5q2j5YiZLOS4jeWIsOacgOWQjuS4jeWIh+eJh+S5n+S4jeeUqOS4remXtOWPmOmHj+WtmOWCqCzlj6rlnKjluo/liJfkuK3moIforrDlvZPliY3mn6Xmib7lrZfmrrXnmoTlvIDlpLTnu5PlsL4s5Yiw6L+U5Zue5pe25omN5YiH54mHLOmrmOaViOW/q+mAn+WHhuehruWIh+WJsuinhOWImQogICAgICog6Kej5YazanNvblBhdGjoh6rluKbnmoQiJiYi5ZKMInx8IuS4jumYheivu+eahOinhOWImeWGsueqgSzku6Xlj4rop4TliJnmraPliJnmiJblrZfnrKbkuLLkuK3ljIXlkKsiJiYi44CBInx8IuOAgSIlJSLjgIEiQCLlr7zoh7TnmoTlhrLnqoEKICAgICAqLwogICAgdGFpbHJlYyBmdW4gc3BsaXRSdWxlKHZhcmFyZyBzcGxpdDogU3RyaW5nKTogQXJyYXlMaXN0PFN0cmluZz4geyAvL+mmluauteWMuemFjSxlbGVtZW50c1R5cGXkuLrnqboKCiAgICAgICAgaWYgKHNwbGl0LnNpemUgPT0gMSkgewogICAgICAgICAgICBlbGVtZW50c1R5cGUgPSBzcGxpdFswXSAvL+iuvue9ruWIhuWJsuWtl+S4sgogICAgICAgICAgICByZXR1cm4gaWYgKCFjb25zdW1lVG8oZWxlbWVudHNUeXBlKSkgewogICAgICAgICAgICAgICAgcnVsZSArPSBxdWV1ZS5zdWJzdHJpbmcoc3RhcnRYKQogICAgICAgICAgICAgICAgcnVsZQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgc3RlcCA9IGVsZW1lbnRzVHlwZS5sZW5ndGggLy/orr7nva7liIbpmpTnrKbplb/luqYKICAgICAgICAgICAgICAgIHNwbGl0UnVsZSgpCiAgICAgICAgICAgIH0gLy/pgJLlvZLljLnphY0KICAgICAgICB9IGVsc2UgaWYgKCFjb25zdW1lVG9BbnkoKiBzcGxpdCkpIHsgLy/mnKrmib7liLDliIbpmpTnrKYKICAgICAgICAgICAgcnVsZSArPSBxdWV1ZS5zdWJzdHJpbmcoc3RhcnRYKQogICAgICAgICAgICByZXR1cm4gcnVsZQogICAgICAgIH0KCiAgICAgICAgdmFsIGVuZCA9IHBvcyAvL+iusOW9leWIhumalOS9jee9rgogICAgICAgIHBvcyA9IHN0YXJ0IC8v6YeN5Zue5byA5aeL77yM5ZCv5Yqo5Y+m5LiA56eN5p+l5om+CgogICAgICAgIGRvIHsKICAgICAgICAgICAgdmFsIHN0ID0gZmluZFRvQW55KCdbJywgJygnKSAvL+afpeaJvuetm+mAieWZqOS9jee9rgoKICAgICAgICAgICAgaWYgKHN0ID09IC0xKSB7CgogICAgICAgICAgICAgICAgcnVsZSA9IGFycmF5TGlzdE9mKHF1ZXVlLnN1YnN0cmluZyhzdGFydFgsIGVuZCkpIC8v5Y6L5YWl5YiG6ZqU55qE6aaW5q616KeE5YiZ5Yiw5pWw57uECgogICAgICAgICAgICAgICAgZWxlbWVudHNUeXBlID0gcXVldWUuc3Vic3RyaW5nKGVuZCwgZW5kICsgc3RlcCkgLy/orr7nva7nu4TlkIjnsbvlnosKICAgICAgICAgICAgICAgIHBvcyA9IGVuZCArIHN0ZXAgLy/ot7Pov4fliIbpmpTnrKYKCiAgICAgICAgICAgICAgICB3aGlsZSAoY29uc3VtZVRvKGVsZW1lbnRzVHlwZSkpIHsgLy/lvqrnjq/liIfliIbop4TliJnljovlhaXmlbDnu4QKICAgICAgICAgICAgICAgICAgICBydWxlICs9IHF1ZXVlLnN1YnN0cmluZyhzdGFydCwgcG9zKQogICAgICAgICAgICAgICAgICAgIHBvcyArPSBzdGVwIC8v6Lez6L+H5YiG6ZqU56ymCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgcnVsZSArPSBxdWV1ZS5zdWJzdHJpbmcocG9zKSAvL+WwhuWJqeS9meWtl+auteWOi+WFpeaVsOe7hOacq+WwvgoKICAgICAgICAgICAgICAgIHJldHVybiBydWxlCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmIChzdCA+IGVuZCkgeyAvL+WFiOWMuemFjeWIsHN0MXBvc++8jOihqOaYjuWIhumalOWtl+S4suS4jeWcqOmAieaLqeWZqOS4re+8jOWwhumAieaLqeWZqOWJjeWIhumalOWtl+S4suWIhumalOeahOWtl+auteS+neasoeWOi+WFpeaVsOe7hAoKICAgICAgICAgICAgICAgIHJ1bGUgPSBhcnJheUxpc3RPZihxdWV1ZS5zdWJzdHJpbmcoc3RhcnRYLCBlbmQpKSAvL+WOi+WFpeWIhumalOeahOmmluauteinhOWImeWIsOaVsOe7hAoKICAgICAgICAgICAgICAgIGVsZW1lbnRzVHlwZSA9IHF1ZXVlLnN1YnN0cmluZyhlbmQsIGVuZCArIHN0ZXApIC8v6K6+572u57uE5ZCI57G75Z6LCiAgICAgICAgICAgICAgICBwb3MgPSBlbmQgKyBzdGVwIC8v6Lez6L+H5YiG6ZqU56ymCgogICAgICAgICAgICAgICAgd2hpbGUgKGNvbnN1bWVUbyhlbGVtZW50c1R5cGUpICYmIHBvcyA8IHN0KSB7IC8v5b6q546v5YiH5YiG6KeE5YiZ5Y6L5YWl5pWw57uECiAgICAgICAgICAgICAgICAgICAgcnVsZSArPSBxdWV1ZS5zdWJzdHJpbmcoc3RhcnQsIHBvcykKICAgICAgICAgICAgICAgICAgICBwb3MgKz0gc3RlcCAvL+i3s+i/h+WIhumalOespgogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIHJldHVybiBpZiAocG9zID4gc3QpIHsKICAgICAgICAgICAgICAgICAgICBzdGFydFggPSBzdGFydAogICAgICAgICAgICAgICAgICAgIHNwbGl0UnVsZSgpIC8v6aaW5q615bey5Yy56YWNLOS9huW9k+WJjeauteWMuemFjeacquWujOaIkCzosIPnlKjkuozmrrXljLnphY0KICAgICAgICAgICAgICAgIH0gZWxzZSB7IC8v5omn6KGM5Yiw5q2k77yM6K+B5piO5ZCO6Z2i5YaN5peg5YiG6ZqU5a2X56ymCiAgICAgICAgICAgICAgICAgICAgcnVsZSArPSBxdWV1ZS5zdWJzdHJpbmcocG9zKSAvL+WwhuWJqeS9meWtl+auteWOi+WFpeaVsOe7hOacq+WwvgogICAgICAgICAgICAgICAgICAgIHJ1bGUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgcG9zID0gc3QgLy/kvY3nva7mjqjnp7vliLDnrZvpgInlmajlpIQKICAgICAgICAgICAgdmFsIG5leHQgPSBpZiAocXVldWVbcG9zXSA9PSAnWycpICddJyBlbHNlICcpJyAvL+W5s+ihoee7hOacq+WwvuWtl+espgoKICAgICAgICAgICAgaWYgKCFjaG9tcEJhbGFuY2VkKHF1ZXVlW3Bvc10sIG5leHQpKSB0aHJvdyBFcnJvcigKICAgICAgICAgICAgICAgIHF1ZXVlLnN1YnN0cmluZygwLCBzdGFydCkgKyAi5ZCO5pyq5bmz6KGhIgogICAgICAgICAgICApIC8v5ouJ5Ye65LiA5Liq562b6YCJ5ZmoLOS4jeW5s+ihoeWImeaKpemUmQoKICAgICAgICB9IHdoaWxlIChlbmQgPiBwb3MpCgogICAgICAgIHN0YXJ0ID0gcG9zIC8v6K6+572u5byA5aeL5p+l5om+562b6YCJ5Zmo5L2N572u55qE6LW35aeL5L2N572uCgogICAgICAgIHJldHVybiBzcGxpdFJ1bGUoKiBzcGxpdCkgLy/pgJLlvZLosIPnlKjpppbmrrXljLnphY0KICAgIH0KCiAgICBASnZtTmFtZSgic3BsaXRSdWxlTmV4dCIpCiAgICBwcml2YXRlIHRhaWxyZWMgZnVuIHNwbGl0UnVsZSgpOiBBcnJheUxpc3Q8U3RyaW5nPiB7IC8v5LqM5q615Yy56YWN6KKr6LCD55SoLGVsZW1lbnRzVHlwZemdnuepuijlt7LlnKjpppbmrrXotYvlgLwpLOebtOaOpeaMiWVsZW1lbnRzVHlwZeafpeaJvizmr5TpppbmrrXph4fnlKjnmoTmlrnlvI/mm7Tlv6sKCiAgICAgICAgdmFsIGVuZCA9IHBvcyAvL+iusOW9leWIhumalOS9jee9rgogICAgICAgIHBvcyA9IHN0YXJ0IC8v6YeN5Zue5byA5aeL77yM5ZCv5Yqo5Y+m5LiA56eN5p+l5om+CgogICAgICAgIGRvIHsKICAgICAgICAgICAgdmFsIHN0ID0gZmluZFRvQW55KCdbJywgJygnKSAvL+afpeaJvuetm+mAieWZqOS9jee9rgoKICAgICAgICAgICAgaWYgKHN0ID09IC0xKSB7CgogICAgICAgICAgICAgICAgcnVsZSArPSBhcnJheU9mKHF1ZXVlLnN1YnN0cmluZyhzdGFydFgsIGVuZCkpIC8v5Y6L5YWl5YiG6ZqU55qE6aaW5q616KeE5YiZ5Yiw5pWw57uECiAgICAgICAgICAgICAgICBwb3MgPSBlbmQgKyBzdGVwIC8v6Lez6L+H5YiG6ZqU56ymCgogICAgICAgICAgICAgICAgd2hpbGUgKGNvbnN1bWVUbyhlbGVtZW50c1R5cGUpKSB7IC8v5b6q546v5YiH5YiG6KeE5YiZ5Y6L5YWl5pWw57uECiAgICAgICAgICAgICAgICAgICAgcnVsZSArPSBxdWV1ZS5zdWJzdHJpbmcoc3RhcnQsIHBvcykKICAgICAgICAgICAgICAgICAgICBwb3MgKz0gc3RlcCAvL+i3s+i/h+WIhumalOespgogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIHJ1bGUgKz0gcXVldWUuc3Vic3RyaW5nKHBvcykgLy/lsIbliankvZnlrZfmrrXljovlhaXmlbDnu4TmnKvlsL4KCiAgICAgICAgICAgICAgICByZXR1cm4gcnVsZQogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoc3QgPiBlbmQpIHsgLy/lhYjljLnphY3liLBzdDFwb3PvvIzooajmmI7liIbpmpTlrZfkuLLkuI3lnKjpgInmi6nlmajkuK3vvIzlsIbpgInmi6nlmajliY3liIbpmpTlrZfkuLLliIbpmpTnmoTlrZfmrrXkvp3mrKHljovlhaXmlbDnu4QKCiAgICAgICAgICAgICAgICBydWxlICs9IGFycmF5TGlzdE9mKHF1ZXVlLnN1YnN0cmluZyhzdGFydFgsIGVuZCkpIC8v5Y6L5YWl5YiG6ZqU55qE6aaW5q616KeE5YiZ5Yiw5pWw57uECiAgICAgICAgICAgICAgICBwb3MgPSBlbmQgKyBzdGVwIC8v6Lez6L+H5YiG6ZqU56ymCgogICAgICAgICAgICAgICAgd2hpbGUgKGNvbnN1bWVUbyhlbGVtZW50c1R5cGUpICYmIHBvcyA8IHN0KSB7IC8v5b6q546v5YiH5YiG6KeE5YiZ5Y6L5YWl5pWw57uECiAgICAgICAgICAgICAgICAgICAgcnVsZSArPSBxdWV1ZS5zdWJzdHJpbmcoc3RhcnQsIHBvcykKICAgICAgICAgICAgICAgICAgICBwb3MgKz0gc3RlcCAvL+i3s+i/h+WIhumalOespgogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIHJldHVybiBpZiAocG9zID4gc3QpIHsKICAgICAgICAgICAgICAgICAgICBzdGFydFggPSBzdGFydAogICAgICAgICAgICAgICAgICAgIHNwbGl0UnVsZSgpIC8v6aaW5q615bey5Yy56YWNLOS9huW9k+WJjeauteWMuemFjeacquWujOaIkCzosIPnlKjkuozmrrXljLnphY0KICAgICAgICAgICAgICAgIH0gZWxzZSB7IC8v5omn6KGM5Yiw5q2k77yM6K+B5piO5ZCO6Z2i5YaN5peg5YiG6ZqU5a2X56ymCiAgICAgICAgICAgICAgICAgICAgcnVsZSArPSBxdWV1ZS5zdWJzdHJpbmcocG9zKSAvL+WwhuWJqeS9meWtl+auteWOi+WFpeaVsOe7hOacq+WwvgogICAgICAgICAgICAgICAgICAgIHJ1bGUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgcG9zID0gc3QgLy/kvY3nva7mjqjnp7vliLDnrZvpgInlmajlpIQKICAgICAgICAgICAgdmFsIG5leHQgPSBpZiAocXVldWVbcG9zXSA9PSAnWycpICddJyBlbHNlICcpJyAvL+W5s+ihoee7hOacq+WwvuWtl+espgoKICAgICAgICAgICAgaWYgKCFjaG9tcEJhbGFuY2VkKHF1ZXVlW3Bvc10sIG5leHQpKSB0aHJvdyBFcnJvcigKICAgICAgICAgICAgICAgIHF1ZXVlLnN1YnN0cmluZygwLCBzdGFydCkgKyAi5ZCO5pyq5bmz6KGhIgogICAgICAgICAgICApIC8v5ouJ5Ye65LiA5Liq562b6YCJ5ZmoLOS4jeW5s+ihoeWImeaKpemUmQoKICAgICAgICB9IHdoaWxlIChlbmQgPiBwb3MpCgogICAgICAgIHN0YXJ0ID0gcG9zIC8v6K6+572u5byA5aeL5p+l5om+562b6YCJ5Zmo5L2N572u55qE6LW35aeL5L2N572uCgogICAgICAgIHJldHVybiBpZiAoIWNvbnN1bWVUbyhlbGVtZW50c1R5cGUpKSB7CiAgICAgICAgICAgIHJ1bGUgKz0gcXVldWUuc3Vic3RyaW5nKHN0YXJ0WCkKICAgICAgICAgICAgcnVsZQogICAgICAgIH0gZWxzZSBzcGxpdFJ1bGUoKSAvL+mAkuW9kuWMuemFjQoKICAgIH0KCiAgICAvKioKICAgICAqIOabv+aNouWGheW1jOinhOWImQogICAgICogQHBhcmFtIGlubmVyIOi1t+Wni+agh+W/lyzlpoJ7JC4KICAgICAqIEBwYXJhbSBzdGFydFN0ZXAg5LiN5bGe5LqO6KeE5YiZ6YOo5YiG55qE5YmN572u5a2X56ym6ZW/5bqm77yM5aaCeyQu5Lite+S4jeWxnuS6juinhOWImeeahOe7hOaIkOmDqOWIhu+8jOaVhXN0YXJ0U3RlcOS4ujEKICAgICAqIEBwYXJhbSBlbmRTdGVwIOS4jeWxnuS6juinhOWImemDqOWIhueahOWQjue9ruWtl+espumVv+W6pgogICAgICogQHBhcmFtIGZyIOafpeaJvuWIsOWGheW1jOinhOWImeaXtu+8jOeUqOS6juino+aekOeahOWHveaVsAogICAgICoKICAgICAqICovCiAgICBmdW4gaW5uZXJSdWxlKAogICAgICAgIGlubmVyOiBTdHJpbmcsCiAgICAgICAgc3RhcnRTdGVwOiBJbnQgPSAxLAogICAgICAgIGVuZFN0ZXA6IEludCA9IDEsCiAgICAgICAgZnI6IChTdHJpbmcpIC0+IFN0cmluZz8KICAgICk6IFN0cmluZyB7CiAgICAgICAgdmFsIHN0ID0gU3RyaW5nQnVpbGRlcigpCgogICAgICAgIHdoaWxlIChjb25zdW1lVG8oaW5uZXIpKSB7IC8v5ouJ5Y+W5oiQ5Yqf6L+U5ZuedHJ1Ze+8jHJ1bGVBbmFseXplc+mHjOeahOWtl+espuW6j+WIl+e0ouW8leWPmOmHj3Bvc+WQjuenu+ebuOW6lOS9jee9ru+8jOWQpuWImei/lOWbnmZhbHNlLOS4lGlzRW1wdHnkuLp0cnVlCiAgICAgICAgICAgIHZhbCBwb3NQcmUgPSBwb3MgLy/orrDlvZVjb25zdW1lVG/ljLnphY3kvY3nva4KICAgICAgICAgICAgaWYgKGNob21wQ29kZUJhbGFuY2VkKCd7JywgJ30nKSkgewogICAgICAgICAgICAgICAgdmFsIGZydiA9IGZyKHF1ZXVlLnN1YnN0cmluZyhwb3NQcmUgKyBzdGFydFN0ZXAsIHBvcyAtIGVuZFN0ZXApKQogICAgICAgICAgICAgICAgaWYgKCFmcnYuaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgc3QuYXBwZW5kKHF1ZXVlLnN1YnN0cmluZyhzdGFydFgsIHBvc1ByZSkgKyBmcnYpIC8v5Y6L5YWl5YaF5bWM6KeE5YiZ5YmN55qE5YaF5a6577yM5Y+K5YaF5bWM6KeE5YiZ6Kej5p6Q5b6X5Yiw55qE5a2X56ym5LiyCiAgICAgICAgICAgICAgICAgICAgc3RhcnRYID0gcG9zIC8v6K6w5b2V5LiL5qyh6KeE5YiZ6LW354K5CiAgICAgICAgICAgICAgICAgICAgY29udGludWUgLy/ojrflj5blhoXlrrnmiJDlip/vvIznu6fnu63pgInmi6nkuIvkuKrlhoXltYzop4TliJkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBwb3MgKz0gaW5uZXIubGVuZ3RoIC8v5ouJ5Ye65a2X5q615LiN5bmz6KGh77yMaW5uZXLlj6rmmK/kuKrmma7pgJrlrZfkuLLvvIzot7PliLDmraRpbm5lcuWQjue7p+e7reWMuemFjQogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIGlmIChzdGFydFggPT0gMCkgIiIgZWxzZSBzdC5hcHBseSB7CiAgICAgICAgICAgIGFwcGVuZChxdWV1ZS5zdWJzdHJpbmcoc3RhcnRYKSkKICAgICAgICB9LnRvU3RyaW5nKCkKICAgIH0KCiAgICAvKioKICAgICAqIOabv+aNouWGheW1jOinhOWImQogICAgICogQHBhcmFtIGZyIOafpeaJvuWIsOWGheW1jOinhOWImeaXtu+8jOeUqOS6juino+aekOeahOWHveaVsAogICAgICoKICAgICAqICovCiAgICBmdW4gaW5uZXJSdWxlKAogICAgICAgIHN0YXJ0U3RyOiBTdHJpbmcsCiAgICAgICAgZW5kU3RyOiBTdHJpbmcsCiAgICAgICAgZnI6IChTdHJpbmcpIC0+IFN0cmluZz8KICAgICk6IFN0cmluZyB7CgogICAgICAgIHZhbCBzdCA9IFN0cmluZ0J1aWxkZXIoKQogICAgICAgIHdoaWxlIChjb25zdW1lVG8oc3RhcnRTdHIpKSB7IC8v5ouJ5Y+W5oiQ5Yqf6L+U5ZuedHJ1Ze+8jHJ1bGVBbmFseXplc+mHjOeahOWtl+espuW6j+WIl+e0ouW8leWPmOmHj3Bvc+WQjuenu+ebuOW6lOS9jee9ru+8jOWQpuWImei/lOWbnmZhbHNlLOS4lGlzRW1wdHnkuLp0cnVlCiAgICAgICAgICAgIHBvcyArPSBzdGFydFN0ci5sZW5ndGggLy/ot7Pov4flvIDlp4vlrZfnrKbkuLIKICAgICAgICAgICAgdmFsIHBvc1ByZSA9IHBvcyAvL+iusOW9lWNvbnN1bWVUb+WMuemFjeS9jee9rgogICAgICAgICAgICBpZiAoY29uc3VtZVRvKGVuZFN0cikpIHsKICAgICAgICAgICAgICAgIHZhbCBmcnYgPSBmcihxdWV1ZS5zdWJzdHJpbmcocG9zUHJlLCBwb3MpKQogICAgICAgICAgICAgICAgc3QuYXBwZW5kKAogICAgICAgICAgICAgICAgICAgIHF1ZXVlLnN1YnN0cmluZygKICAgICAgICAgICAgICAgICAgICAgICAgc3RhcnRYLAogICAgICAgICAgICAgICAgICAgICAgICBwb3NQcmUgLSBzdGFydFN0ci5sZW5ndGgKICAgICAgICAgICAgICAgICAgICApICsgZnJ2CiAgICAgICAgICAgICAgICApIC8v5Y6L5YWl5YaF5bWM6KeE5YiZ5YmN55qE5YaF5a6577yM5Y+K5YaF5bWM6KeE5YiZ6Kej5p6Q5b6X5Yiw55qE5a2X56ym5LiyCiAgICAgICAgICAgICAgICBwb3MgKz0gZW5kU3RyLmxlbmd0aCAvL+i3s+i/h+e7k+adn+Wtl+espuS4sgogICAgICAgICAgICAgICAgc3RhcnRYID0gcG9zIC8v6K6w5b2V5LiL5qyh6KeE5YiZ6LW354K5CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHJldHVybiBpZiAoc3RhcnRYID09IDApIHF1ZXVlIGVsc2Ugc3QuYXBwbHkgewogICAgICAgICAgICBhcHBlbmQocXVldWUuc3Vic3RyaW5nKHN0YXJ0WCkpCiAgICAgICAgfS50b1N0cmluZygpCiAgICB9CgogICAgLy/orr7nva7lubPooaHnu4Tlh73mlbDvvIxqc29u5oiWSmF2YVNjcmlwdOaXtuiuvue9ruaIkGNob21wQ29kZUJhbGFuY2Vk77yM5ZCm5YiZ5Li6Y2hvbXBSdWxlQmFsYW5jZWQKICAgIHZhbCBjaG9tcEJhbGFuY2VkID0gaWYgKGNvZGUpIDo6Y2hvbXBDb2RlQmFsYW5jZWQgZWxzZSA6OmNob21wUnVsZUJhbGFuY2VkCgogICAgY29tcGFuaW9uIG9iamVjdCB7CgogICAgICAgIC8qKgogICAgICAgICAqIOi9rOS5ieWtl+espgogICAgICAgICAqLwogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEVTQyA9ICdcXCcKCiAgICB9Cn0=
+package io.legado.app.model.analyzeRule
+
+//通用的规则切分处理
+class RuleAnalyzer(data: String, code: Boolean = false) {
+
+    private var queue: String = data //被处理字符串
+    private var pos = 0 //当前处理到的位置
+    private var start = 0 //当前处理字段的开始
+    private var startX = 0 //当前规则的开始
+
+    private var rule = ArrayList<String>()  //分割出的规则列表
+    private var step: Int = 0 //分割字符的长度
+    var elementsType = "" //当前分割字符串
+
+    fun trim() { // 修剪当前规则之前的"@"或者空白符
+        if (queue[pos] == '@' || queue[pos] < '!') { //在while里重复设置start和startX会拖慢执行速度，所以先来个判断是否存在需要修剪的字段，最后再一次性设置start和startX
+            pos++
+            while (queue[pos] == '@' || queue[pos] < '!') pos++
+            start = pos //开始点推移
+            startX = pos //规则起始点推移
+        }
+    }
+
+    //将pos重置为0，方便复用
+    fun reSetPos() {
+        pos = 0
+        startX = 0
+    }
+
+    /**
+     * 从剩余字串中拉出一个字符串，直到但不包括匹配序列
+     * @param seq 查找的字符串 **区分大小写**
+     * @return 是否找到相应字段。
+     */
+    private fun consumeTo(seq: String): Boolean {
+        start = pos //将处理到的位置设置为规则起点
+        val offset = queue.indexOf(seq, pos)
+        return if (offset != -1) {
+            pos = offset
+            true
+        } else false
+    }
+
+    /**
+     * 从剩余字串中拉出一个字符串，直到但不包括匹配序列（匹配参数列表中一项即为匹配），或剩余字串用完。
+     * @param seq 匹配字符串序列
+     * @return 成功返回true并设置间隔，失败则直接返回fasle
+     */
+    private fun consumeToAny(vararg seq: String): Boolean {
+
+        var pos = pos //声明新变量记录匹配位置，不更改类本身的位置
+
+        while (pos != queue.length) {
+
+            for (s in seq) {
+                if (queue.regionMatches(pos, s, 0, s.length)) {
+                    step = s.length //间隔数
+                    this.pos = pos //匹配成功, 同步处理位置到类
+                    return true //匹配就返回 true
+                }
+            }
+
+            pos++ //逐个试探
+        }
+        return false
+    }
+
+    /**
+     * 从剩余字串中拉出一个字符串，直到但不包括匹配序列（匹配参数列表中一项即为匹配），或剩余字串用完。
+     * @param seq 匹配字符序列
+     * @return 返回匹配位置
+     */
+    private fun findToAny(vararg seq: Char): Int {
+
+        var pos = pos //声明新变量记录匹配位置，不更改类本身的位置
+
+        while (pos != queue.length) {
+
+            for (s in seq) if (queue[pos] == s) return pos //匹配则返回位置
+
+            pos++ //逐个试探
+
+        }
+
+        return -1
+    }
+
+    /**
+     * 拉出一个非内嵌代码平衡组，存在转义文本
+     */
+    private fun chompCodeBalanced(open: Char, close: Char): Boolean {
+
+        var pos = pos //声明临时变量记录匹配位置，匹配成功后才同步到类的pos
+
+        var depth = 0 //嵌套深度
+        var otherDepth = 0 //其他对称符合嵌套深度
+
+        var inSingleQuote = false //单引号
+        var inDoubleQuote = false //双引号
+
+        do {
+            if (pos == queue.length) break
+            val c = queue[pos++]
+            if (c != ESC) { //非转义字符
+                if (c == '\'' && !inDoubleQuote) inSingleQuote = !inSingleQuote //匹配具有语法功能的单引号
+                else if (c == '"' && !inSingleQuote) inDoubleQuote = !inDoubleQuote //匹配具有语法功能的双引号
+
+                if (inSingleQuote || inDoubleQuote) continue //语法单元未匹配结束，直接进入下个循环
+
+                if (c == '[') depth++ //开始嵌套一层
+                else if (c == ']') depth-- //闭合一层嵌套
+                else if (depth == 0) {
+                    //处于默认嵌套中的非默认字符不需要平衡，仅depth为0时默认嵌套全部闭合，此字符才进行嵌套
+                    if (c == open) otherDepth++
+                    else if (c == close) otherDepth--
+                }
+
+            } else pos++
+
+        } while (depth > 0 || otherDepth > 0) //拉出一个平衡字串
+
+        return if (depth > 0 || otherDepth > 0) false else {
+            this.pos = pos //同步位置
+            true
+        }
+    }
+
+    /**
+     * 拉出一个规则平衡组，经过仔细测试xpath和jsoup中，引号内转义字符无效。
+     */
+    private fun chompRuleBalanced(open: Char, close: Char): Boolean {
+
+        var pos = pos //声明临时变量记录匹配位置，匹配成功后才同步到类的pos
+        var depth = 0 //嵌套深度
+        var inSingleQuote = false //单引号
+        var inDoubleQuote = false //双引号
+
+        do {
+            if (pos == queue.length) break
+            val c = queue[pos++]
+            if (c == '\'' && !inDoubleQuote) inSingleQuote = !inSingleQuote //匹配具有语法功能的单引号
+            else if (c == '"' && !inSingleQuote) inDoubleQuote = !inDoubleQuote //匹配具有语法功能的双引号
+
+            if (inSingleQuote || inDoubleQuote) continue //语法单元未匹配结束，直接进入下个循环
+            else if (c == '\\') { //不在引号中的转义字符才将下个字符转义
+                pos++
+                continue
+            }
+
+            if (c == open) depth++ //开始嵌套一层
+            else if (c == close) depth-- //闭合一层嵌套
+
+        } while (depth > 0) //拉出一个平衡字串
+
+        return if (depth > 0) false else {
+            this.pos = pos //同步位置
+            true
+        }
+    }
+
+    /**
+     * 不用正则,不到最后不切片也不用中间变量存储,只在序列中标记当前查找字段的开头结尾,到返回时才切片,高效快速准确切割规则
+     * 解决jsonPath自带的"&&"和"||"与阅读的规则冲突,以及规则正则或字符串中包含"&&"、"||"、"%%"、"@"导致的冲突
+     */
+    tailrec fun splitRule(vararg split: String): ArrayList<String> { //首段匹配,elementsType为空
+
+        if (split.size == 1) {
+            elementsType = split[0] //设置分割字串
+            return if (!consumeTo(elementsType)) {
+                rule += queue.substring(startX)
+                rule
+            } else {
+                step = elementsType.length //设置分隔符长度
+                splitRule()
+            } //递归匹配
+        } else if (!consumeToAny(* split)) { //未找到分隔符
+            rule += queue.substring(startX)
+            return rule
+        }
+
+        val end = pos //记录分隔位置
+        pos = start //重回开始，启动另一种查找
+
+        do {
+            val st = findToAny('[', '(') //查找筛选器位置
+
+            if (st == -1) {
+
+                rule = arrayListOf(queue.substring(startX, end)) //压入分隔的首段规则到数组
+
+                elementsType = queue.substring(end, end + step) //设置组合类型
+                pos = end + step //跳过分隔符
+
+                while (consumeTo(elementsType)) { //循环切分规则压入数组
+                    rule += queue.substring(start, pos)
+                    pos += step //跳过分隔符
+                }
+
+                rule += queue.substring(pos) //将剩余字段压入数组末尾
+
+                return rule
+            }
+
+            if (st > end) { //先匹配到st1pos，表明分隔字串不在选择器中，将选择器前分隔字串分隔的字段依次压入数组
+
+                rule = arrayListOf(queue.substring(startX, end)) //压入分隔的首段规则到数组
+
+                elementsType = queue.substring(end, end + step) //设置组合类型
+                pos = end + step //跳过分隔符
+
+                while (consumeTo(elementsType) && pos < st) { //循环切分规则压入数组
+                    rule += queue.substring(start, pos)
+                    pos += step //跳过分隔符
+                }
+
+                return if (pos > st) {
+                    startX = start
+                    splitRule() //首段已匹配,但当前段匹配未完成,调用二段匹配
+                } else { //执行到此，证明后面再无分隔字符
+                    rule += queue.substring(pos) //将剩余字段压入数组末尾
+                    rule
+                }
+            }
+
+            pos = st //位置推移到筛选器处
+            val next = if (queue[pos] == '[') ']' else ')' //平衡组末尾字符
+
+            if (!chompBalanced(queue[pos], next)) throw Error(
+                queue.substring(0, start) + "后未平衡"
+            ) //拉出一个筛选器,不平衡则报错
+
+        } while (end > pos)
+
+        start = pos //设置开始查找筛选器位置的起始位置
+
+        return splitRule(* split) //递归调用首段匹配
+    }
+
+    @JvmName("splitRuleNext")
+    private tailrec fun splitRule(): ArrayList<String> { //二段匹配被调用,elementsType非空(已在首段赋值),直接按elementsType查找,比首段采用的方式更快
+
+        val end = pos //记录分隔位置
+        pos = start //重回开始，启动另一种查找
+
+        do {
+            val st = findToAny('[', '(') //查找筛选器位置
+
+            if (st == -1) {
+
+                rule += arrayOf(queue.substring(startX, end)) //压入分隔的首段规则到数组
+                pos = end + step //跳过分隔符
+
+                while (consumeTo(elementsType)) { //循环切分规则压入数组
+                    rule += queue.substring(start, pos)
+                    pos += step //跳过分隔符
+                }
+
+                rule += queue.substring(pos) //将剩余字段压入数组末尾
+
+                return rule
+            }
+
+            if (st > end) { //先匹配到st1pos，表明分隔字串不在选择器中，将选择器前分隔字串分隔的字段依次压入数组
+
+                rule += arrayListOf(queue.substring(startX, end)) //压入分隔的首段规则到数组
+                pos = end + step //跳过分隔符
+
+                while (consumeTo(elementsType) && pos < st) { //循环切分规则压入数组
+                    rule += queue.substring(start, pos)
+                    pos += step //跳过分隔符
+                }
+
+                return if (pos > st) {
+                    startX = start
+                    splitRule() //首段已匹配,但当前段匹配未完成,调用二段匹配
+                } else { //执行到此，证明后面再无分隔字符
+                    rule += queue.substring(pos) //将剩余字段压入数组末尾
+                    rule
+                }
+            }
+
+            pos = st //位置推移到筛选器处
+            val next = if (queue[pos] == '[') ']' else ')' //平衡组末尾字符
+
+            if (!chompBalanced(queue[pos], next)) throw Error(
+                queue.substring(0, start) + "后未平衡"
+            ) //拉出一个筛选器,不平衡则报错
+
+        } while (end > pos)
+
+        start = pos //设置开始查找筛选器位置的起始位置
+
+        return if (!consumeTo(elementsType)) {
+            rule += queue.substring(startX)
+            rule
+        } else splitRule() //递归匹配
+
+    }
+
+    /**
+     * 替换内嵌规则
+     * @param inner 起始标志,如{$.
+     * @param startStep 不属于规则部分的前置字符长度，如{$.中{不属于规则的组成部分，故startStep为1
+     * @param endStep 不属于规则部分的后置字符长度
+     * @param fr 查找到内嵌规则时，用于解析的函数
+     *
+     * */
+    fun innerRule(
+        inner: String,
+        startStep: Int = 1,
+        endStep: Int = 1,
+        fr: (String) -> String?
+    ): String {
+        val st = StringBuilder()
+
+        while (consumeTo(inner)) { //拉取成功返回true，ruleAnalyzes里的字符序列索引变量pos后移相应位置，否则返回false,且isEmpty为true
+            val posPre = pos //记录consumeTo匹配位置
+            if (chompCodeBalanced('{', '}')) {
+                val frv = fr(queue.substring(posPre + startStep, pos - endStep))
+                if (!frv.isNullOrEmpty()) {
+                    st.append(queue.substring(startX, posPre) + frv) //压入内嵌规则前的内容，及内嵌规则解析得到的字符串
+                    startX = pos //记录下次规则起点
+                    continue //获取内容成功，继续选择下个内嵌规则
+                }
+            }
+            pos += inner.length //拉出字段不平衡，inner只是个普通字串，跳到此inner后继续匹配
+        }
+
+        return if (startX == 0) "" else st.apply {
+            append(queue.substring(startX))
+        }.toString()
+    }
+
+    /**
+     * 替换内嵌规则
+     * @param fr 查找到内嵌规则时，用于解析的函数
+     *
+     * */
+    fun innerRule(
+        startStr: String,
+        endStr: String,
+        fr: (String) -> String?
+    ): String {
+
+        val st = StringBuilder()
+        while (consumeTo(startStr)) { //拉取成功返回true，ruleAnalyzes里的字符序列索引变量pos后移相应位置，否则返回false,且isEmpty为true
+            pos += startStr.length //跳过开始字符串
+            val posPre = pos //记录consumeTo匹配位置
+            if (consumeTo(endStr)) {
+                val frv = fr(queue.substring(posPre, pos))
+                st.append(
+                    queue.substring(
+                        startX,
+                        posPre - startStr.length
+                    ) + frv
+                ) //压入内嵌规则前的内容，及内嵌规则解析得到的字符串
+                pos += endStr.length //跳过结束字符串
+                startX = pos //记录下次规则起点
+            }
+        }
+
+        return if (startX == 0) queue else st.apply {
+            append(queue.substring(startX))
+        }.toString()
+    }
+
+    //设置平衡组函数，json或JavaScript时设置成chompCodeBalanced，否则为chompRuleBalanced
+    val chompBalanced = if (code) ::chompCodeBalanced else ::chompRuleBalanced
+
+    companion object {
+
+        /**
+         * 转义字符
+         */
+        private const val ESC = '\\'
+
+    }
+}

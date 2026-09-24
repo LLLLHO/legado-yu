@@ -1,1 +1,68 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC4qCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgUmVhZGVyQXNzZXRKcGVnVGVzdCB7CiAgICBwcml2YXRlIGZ1biBzYW1wbGUobmFtZTogU3RyaW5nKSA9IHJlcXVpcmVOb3ROdWxsKGphdmFDbGFzcy5nZXRSZXNvdXJjZUFzU3RyZWFtKCIvcmVhZGVyLWFzc2V0cy8kbmFtZS5qcGciKSkudXNlIHsgaXQucmVhZEJ5dGVzKCkgfQogICAgcHJpdmF0ZSBmdW4gbWV0YWRhdGEocGF5bG9hZDogQnl0ZUFycmF5KSA9IGJ5dGVBcnJheU9mKDI1NS50b0J5dGUoKSwgMjI1LnRvQnl0ZSgpLAogICAgICAgICgocGF5bG9hZC5zaXplICsgMikgdXNociA4KS50b0J5dGUoKSwgKHBheWxvYWQuc2l6ZSArIDIpLnRvQnl0ZSgpKSArIHBheWxvYWQKCiAgICBAVGVzdCBmdW4gYWNjZXB0c1BhZGRpbmdBbmRFZGl0b3JEYXRhQWZ0ZXJUaGVNYWluSW1hZ2VFbmRzKCkgewogICAgICAgIHZhbCBpbWFnZSA9IFJlYWRlckFzc2V0Rml4dHVyZXMuanBlZygpCiAgICAgICAgdmFsIGV4cGVjdGVkID0gUmVhZGVyQXNzZXRGb3JtYXQuRm9ybWF0KCJpbWFnZSIsICJpbWFnZS9qcGVnIiwgImpwZyIsIDIsIDMpCiAgICAgICAgZm9yICh0cmFpbGVyIGluIGxpc3RPZihCeXRlQXJyYXkoMTI4KSwgIlxuUGhvdG8gZWRpdG9yIG1ldGFkYXRhXG4iLnRvQnl0ZUFycmF5KCksCiAgICAgICAgICAgIGJ5dGVBcnJheU9mKDAsIDAsIDAsIDI0KSArICJmdHlwbXA0MiIudG9CeXRlQXJyYXkoKSArIEJ5dGVBcnJheSg2NCksIGltYWdlKSkgewogICAgICAgICAgICBhc3NlcnRFcXVhbHMoZXhwZWN0ZWQsIFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QoaW1hZ2UgKyB0cmFpbGVyKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIHByb2dyZXNzaXZlQW5kUmVzdGFydEltYWdlc0tlZXBUaGVpckRpbWVuc2lvbnNXaXRoVHJhaWxpbmdEYXRhKCkgewogICAgICAgIGZvciAobmFtZSBpbiBsaXN0T2YoInByb2dyZXNzaXZlIiwgInJlc3RhcnQiKSkgewogICAgICAgICAgICB2YWwgaW1hZ2UgPSBzYW1wbGUobmFtZSkKICAgICAgICAgICAgYXNzZXJ0VHJ1ZSgiZml4dHVyZSBtdXN0IGNvbnRhaW4gYnl0ZS1zdHVmZmVkIGVudHJvcHkiLCAoMCB1bnRpbCBpbWFnZS5sYXN0SW5kZXgpLmFueSB7CiAgICAgICAgICAgICAgICBpbWFnZVtpdF0gPT0gMjU1LnRvQnl0ZSgpICYmIGltYWdlW2l0ICsgMV0gPT0gMC50b0J5dGUoKQogICAgICAgICAgICB9KQogICAgICAgICAgICB2YWwgZXhwZWN0ZWQgPSBSZWFkZXJBc3NldEZvcm1hdC5Gb3JtYXQoImltYWdlIiwgImltYWdlL2pwZWciLCAianBnIiwgNDAsIDI0KQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoZXhwZWN0ZWQsIFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QoaW1hZ2UpKQogICAgICAgICAgICBhc3NlcnRFcXVhbHMoZXhwZWN0ZWQsIFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QoaW1hZ2UgKyBCeXRlQXJyYXkoMzIpKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGVtYmVkZGVkVGh1bWJuYWlsRG9lc05vdFN1cHBseVRoZU1haW5JbWFnZURpbWVuc2lvbnNPckVuZE1hcmtlcigpIHsKICAgICAgICB2YWwgaW1hZ2UgPSBzYW1wbGUoInByb2dyZXNzaXZlIikKICAgICAgICB2YWwgdGh1bWJuYWlsID0gbWV0YWRhdGEoIkV4aWZcdTAwMDBcdTAwMDAiLnRvQnl0ZUFycmF5KCkgKyBSZWFkZXJBc3NldEZpeHR1cmVzLmpwZWcoKSkKICAgICAgICB2YWwgb3V0ZXIgPSBpbWFnZS5jb3B5T2ZSYW5nZSgwLCAyKSArIHRodW1ibmFpbCArIGltYWdlLmNvcHlPZlJhbmdlKDIsIGltYWdlLnNpemUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFJlYWRlckFzc2V0Rm9ybWF0LkZvcm1hdCgiaW1hZ2UiLCAiaW1hZ2UvanBlZyIsICJqcGciLCA0MCwgMjQpLAogICAgICAgICAgICBSZWFkZXJBc3NldEZvcm1hdC5pbnNwZWN0KG91dGVyICsgQnl0ZUFycmF5KDgpKSkKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3Qob3V0ZXIuY29weU9mKG91dGVyLnNpemUgLSAyKSkgfQogICAgfQoKICAgIEBUZXN0IGZ1biB0cnVuY2F0ZWRKcGVnSGVhZGVyc0FuZFNjYW5zQXJlUmVqZWN0ZWRXaXRoQUZvcm1hdEVycm9yKCkgewogICAgICAgIGZvciAoaW1hZ2UgaW4gbGlzdE9mKFJlYWRlckFzc2V0Rml4dHVyZXMuanBlZygpLCBzYW1wbGUoInByb2dyZXNzaXZlIiksIHNhbXBsZSgicmVzdGFydCIpKSkgewogICAgICAgICAgICBmb3IgKHNpemUgaW4gaW1hZ2UuaW5kaWNlcykgewogICAgICAgICAgICAgICAgYXNzZXJ0VGhyb3dzKCJsZW5ndGg9JHNpemUvJHtpbWFnZS5zaXplfSIsIElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgewogICAgICAgICAgICAgICAgICAgIFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QoaW1hZ2UuY29weU9mKHNpemUpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBhbkVuZE1hcmtlckluc2lkZU1ldGFkYXRhQ2Fubm90SGlkZUFUcnVuY2F0ZWRTY2FuKCkgewogICAgICAgIHZhbCBpbWFnZSA9IFJlYWRlckFzc2V0Rml4dHVyZXMuanBlZygpCiAgICAgICAgdmFsIGVtYmVkZGVkRW5kID0gbWV0YWRhdGEoYnl0ZUFycmF5T2YoMjU1LnRvQnl0ZSgpLCAyMTcudG9CeXRlKCkpKQogICAgICAgIHZhbCB0cnVuY2F0ZWQgPSBpbWFnZS5jb3B5T2ZSYW5nZSgwLCAyKSArIGVtYmVkZGVkRW5kICsgaW1hZ2UuY29weU9mUmFuZ2UoMiwgaW1hZ2Uuc2l6ZSAtIDIpCiAgICAgICAgYXNzZXJ0VGhyb3dzKElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyBSZWFkZXJBc3NldEZvcm1hdC5pbnNwZWN0KHRydW5jYXRlZCkgfQogICAgICAgIHZhbCBvdmVyc2l6ZWQgPSBpbWFnZS5jb3B5T2ZSYW5nZSgwLCAyKSArIGJ5dGVBcnJheU9mKDI1NS50b0J5dGUoKSwgMjI1LnRvQnl0ZSgpLCAxMjcsIDEyNykgKyBpbWFnZQogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgUmVhZGVyQXNzZXRGb3JtYXQuaW5zcGVjdChvdmVyc2l6ZWQpIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gZGltZW5zaW9uc0FuZEFuRW5kTWFya2VyV2l0aG91dEltYWdlRGF0YUFyZVJlamVjdGVkKCkgewogICAgICAgIHZhbCBpbWFnZSA9IFJlYWRlckFzc2V0Rml4dHVyZXMuanBlZygpCiAgICAgICAgdmFsIHNjYW4gPSAoMCB1bnRpbCBpbWFnZS5sYXN0SW5kZXgpLmZpcnN0IHsgaW1hZ2VbaXRdID09IDI1NS50b0J5dGUoKSAmJiBpbWFnZVtpdCArIDFdID09IDIxOC50b0J5dGUoKSB9CiAgICAgICAgdmFsIGVuZCA9IGJ5dGVBcnJheU9mKDI1NS50b0J5dGUoKSwgMjE3LnRvQnl0ZSgpKQogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgUmVhZGVyQXNzZXRGb3JtYXQuaW5zcGVjdChpbWFnZS5jb3B5T2Yoc2NhbikgKyBlbmQpIH0KICAgICAgICB2YWwgbGVuZ3RoID0gKChpbWFnZVtzY2FuICsgMl0udG9JbnQoKSBhbmQgMjU1KSBzaGwgOCkgb3IgKGltYWdlW3NjYW4gKyAzXS50b0ludCgpIGFuZCAyNTUpCiAgICAgICAgYXNzZXJ0VGhyb3dzKElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyBSZWFkZXJBc3NldEZvcm1hdC5pbnNwZWN0KGltYWdlLmNvcHlPZihzY2FuICsgMiArIGxlbmd0aCkgKyBlbmQpIH0KICAgIH0KfQo=
+package io.legado.app.help.reader
+
+import org.junit.Assert.*
+import org.junit.Test
+
+class ReaderAssetJpegTest {
+    private fun sample(name: String) = requireNotNull(javaClass.getResourceAsStream("/reader-assets/$name.jpg")).use { it.readBytes() }
+    private fun metadata(payload: ByteArray) = byteArrayOf(255.toByte(), 225.toByte(),
+        ((payload.size + 2) ushr 8).toByte(), (payload.size + 2).toByte()) + payload
+
+    @Test fun acceptsPaddingAndEditorDataAfterTheMainImageEnds() {
+        val image = ReaderAssetFixtures.jpeg()
+        val expected = ReaderAssetFormat.Format("image", "image/jpeg", "jpg", 2, 3)
+        for (trailer in listOf(ByteArray(128), "\nPhoto editor metadata\n".toByteArray(),
+            byteArrayOf(0, 0, 0, 24) + "ftypmp42".toByteArray() + ByteArray(64), image)) {
+            assertEquals(expected, ReaderAssetFormat.inspect(image + trailer))
+        }
+    }
+
+    @Test fun progressiveAndRestartImagesKeepTheirDimensionsWithTrailingData() {
+        for (name in listOf("progressive", "restart")) {
+            val image = sample(name)
+            assertTrue("fixture must contain byte-stuffed entropy", (0 until image.lastIndex).any {
+                image[it] == 255.toByte() && image[it + 1] == 0.toByte()
+            })
+            val expected = ReaderAssetFormat.Format("image", "image/jpeg", "jpg", 40, 24)
+            assertEquals(expected, ReaderAssetFormat.inspect(image))
+            assertEquals(expected, ReaderAssetFormat.inspect(image + ByteArray(32)))
+        }
+    }
+
+    @Test fun embeddedThumbnailDoesNotSupplyTheMainImageDimensionsOrEndMarker() {
+        val image = sample("progressive")
+        val thumbnail = metadata("Exif\u0000\u0000".toByteArray() + ReaderAssetFixtures.jpeg())
+        val outer = image.copyOfRange(0, 2) + thumbnail + image.copyOfRange(2, image.size)
+        assertEquals(ReaderAssetFormat.Format("image", "image/jpeg", "jpg", 40, 24),
+            ReaderAssetFormat.inspect(outer + ByteArray(8)))
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetFormat.inspect(outer.copyOf(outer.size - 2)) }
+    }
+
+    @Test fun truncatedJpegHeadersAndScansAreRejectedWithAFormatError() {
+        for (image in listOf(ReaderAssetFixtures.jpeg(), sample("progressive"), sample("restart"))) {
+            for (size in image.indices) {
+                assertThrows("length=$size/${image.size}", IllegalArgumentException::class.java) {
+                    ReaderAssetFormat.inspect(image.copyOf(size))
+                }
+            }
+        }
+    }
+
+    @Test fun anEndMarkerInsideMetadataCannotHideATruncatedScan() {
+        val image = ReaderAssetFixtures.jpeg()
+        val embeddedEnd = metadata(byteArrayOf(255.toByte(), 217.toByte()))
+        val truncated = image.copyOfRange(0, 2) + embeddedEnd + image.copyOfRange(2, image.size - 2)
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetFormat.inspect(truncated) }
+        val oversized = image.copyOfRange(0, 2) + byteArrayOf(255.toByte(), 225.toByte(), 127, 127) + image
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetFormat.inspect(oversized) }
+    }
+
+    @Test fun dimensionsAndAnEndMarkerWithoutImageDataAreRejected() {
+        val image = ReaderAssetFixtures.jpeg()
+        val scan = (0 until image.lastIndex).first { image[it] == 255.toByte() && image[it + 1] == 218.toByte() }
+        val end = byteArrayOf(255.toByte(), 217.toByte())
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetFormat.inspect(image.copyOf(scan) + end) }
+        val length = ((image[scan + 2].toInt() and 255) shl 8) or (image[scan + 3].toInt() and 255)
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetFormat.inspect(image.copyOf(scan + 2 + length) + end) }
+    }
+}

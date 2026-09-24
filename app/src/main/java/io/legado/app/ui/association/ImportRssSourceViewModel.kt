@@ -1,1 +1,198 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWR4LmNvcmUubmV0LnRvVXJpCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTXV0YWJsZUxpdmVEYXRhCmltcG9ydCBjb20uamF5d2F5Lmpzb25wYXRoLkpzb25QYXRoCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlVmlld01vZGVsCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcENvbnN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBQYXR0ZXJuCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLk5vU3RhY2tUcmFjZUV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLm5ld0NhbGxSZXNwb25zZUJvZHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmltcG9ydEh0dHBDbGllbnQgYXMgb2tIdHRwQ2xpZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuc291cmNlLlNvdXJjZUhlbHAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUnVsZVVwZGF0ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uQXJyYXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZnJvbUpzb25PYmplY3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaXNBYnNVcmwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaXNKc29uQXJyYXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaXNKc29uT2JqZWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzVXJpCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmpzb25QYXRoCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnJlYWRUZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNwbGl0Tm90QmxhbmsKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAoKY2xhc3MgSW1wb3J0UnNzU291cmNlVmlld01vZGVsKGFwcDogQXBwbGljYXRpb24pIDogQmFzZVZpZXdNb2RlbChhcHApIHsKICAgIHZhciBpc0FkZEdyb3VwID0gZmFsc2UKICAgIHZhciBncm91cE5hbWU6IFN0cmluZz8gPSBudWxsCiAgICB2YWwgZXJyb3JMaXZlRGF0YSA9IE11dGFibGVMaXZlRGF0YTxTdHJpbmc+KCkKICAgIHZhbCBzdWNjZXNzTGl2ZURhdGEgPSBNdXRhYmxlTGl2ZURhdGE8SW50PigpCgogICAgdmFsIGFsbFNvdXJjZXMgPSBhcnJheUxpc3RPZjxSc3NTb3VyY2U+KCkKICAgIHZhbCBjaGVja1NvdXJjZXMgPSBhcnJheUxpc3RPZjxSc3NTb3VyY2U/PigpCiAgICB2YWwgc2VsZWN0U3RhdHVzID0gYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZUxpc3RPZjxCb29sZWFuPigpCgogICAgdmFsIGlzU2VsZWN0QWxsOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgewogICAgICAgICAgICBzZWxlY3RTdGF0dXMuZm9yRWFjaCB7CiAgICAgICAgICAgICAgICBpZiAoIWl0KSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CgogICAgdmFsIHNlbGVjdENvdW50OiBJbnQKICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIHZhciBjb3VudCA9IDAKICAgICAgICAgICAgc2VsZWN0U3RhdHVzLmZvckVhY2ggewogICAgICAgICAgICAgICAgaWYgKGl0KSB7CiAgICAgICAgICAgICAgICAgICAgY291bnQrKwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBjb3VudAogICAgICAgIH0KCiAgICBmdW4gaW1wb3J0U2VsZWN0KGZpbmFsbHk6ICgpIC0+IFVuaXQpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIGdyb3VwID0gZ3JvdXBOYW1lPy50cmltKCkKICAgICAgICAgICAgdmFsIGtlZXBOYW1lID0gQXBwQ29uZmlnLmltcG9ydEtlZXBOYW1lCiAgICAgICAgICAgIHZhbCBrZWVwR3JvdXAgPSBBcHBDb25maWcuaW1wb3J0S2VlcEdyb3VwCiAgICAgICAgICAgIHZhbCBrZWVwRW5hYmxlID0gQXBwQ29uZmlnLmltcG9ydEtlZXBFbmFibGUKICAgICAgICAgICAgdmFsIHNlbGVjdFNvdXJjZSA9IGFycmF5TGlzdE9mPFJzc1NvdXJjZT4oKQogICAgICAgICAgICBzZWxlY3RTdGF0dXMuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgYiAtPgogICAgICAgICAgICAgICAgaWYgKGIpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgc291cmNlID0gYWxsU291cmNlc1tpbmRleF0KICAgICAgICAgICAgICAgICAgICBjaGVja1NvdXJjZXNbaW5kZXhdPy5sZXQgewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoa2VlcE5hbWUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNvdXJjZS5zb3VyY2VOYW1lID0gaXQuc291cmNlTmFtZQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChrZWVwR3JvdXApIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNvdXJjZS5zb3VyY2VHcm91cCA9IGl0LnNvdXJjZUdyb3VwCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGtlZXBFbmFibGUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNvdXJjZS5lbmFibGVkID0gaXQuZW5hYmxlZAogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIHNvdXJjZS5jdXN0b21PcmRlciA9IGl0LmN1c3RvbU9yZGVyCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmICghZ3JvdXAuaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChpc0FkZEdyb3VwKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgZ3JvdXBzID0gbGlua2VkU2V0T2Y8U3RyaW5nPigpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzb3VyY2Uuc291cmNlR3JvdXA/LnNwbGl0Tm90QmxhbmsoQXBwUGF0dGVybi5zcGxpdEdyb3VwUmVnZXgpPy5sZXQgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGdyb3Vwcy5hZGRBbGwoaXQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBncm91cHMuYWRkKGdyb3VwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc291cmNlLnNvdXJjZUdyb3VwID0gZ3JvdXBzLmpvaW5Ub1N0cmluZygiLCIpCiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzb3VyY2Uuc291cmNlR3JvdXAgPSBncm91cAogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHNlbGVjdFNvdXJjZS5hZGQoc291cmNlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIFNvdXJjZUhlbHAuaW5zZXJ0UnNzU291cmNlKCpzZWxlY3RTb3VyY2UudG9UeXBlZEFycmF5KCkpCiAgICAgICAgfS5vbkZpbmFsbHkgewogICAgICAgICAgICBmaW5hbGx5Lmludm9rZSgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBpbXBvcnRTb3VyY2UodGV4dDogU3RyaW5nKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGltcG9ydFNvdXJjZUF3YWl0KHRleHQpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgZXJyb3JMaXZlRGF0YS5wb3N0VmFsdWUoIkltcG9ydEVycm9yOiR7aXQubG9jYWxpemVkTWVzc2FnZX0iKQogICAgICAgICAgICBBcHBMb2cucHV0KCJJbXBvcnRFcnJvcjoke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICBjb21wYXJpc29uU291cmNlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBpbXBvcnRTb3VyY2VBd2FpdCh0ZXh0OiBTdHJpbmcpIHsKICAgICAgICB2YWwgbVRleHQgPSB0ZXh0LnRyaW0oKQogICAgICAgIHdoZW4gewogICAgICAgICAgICBtVGV4dC5pc0pzb25PYmplY3QoKSAtPiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgdmFsIGpzb24gPSBKc29uUGF0aC5wYXJzZShtVGV4dCkKICAgICAgICAgICAgICAgIHZhbCB1cmxzID0ganNvbi5yZWFkPExpc3Q8U3RyaW5nPj4oIiQuc291cmNlVXJscyIpCiAgICAgICAgICAgICAgICBpZiAoIXVybHMuaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgdXJscy5mb3JFYWNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgaW1wb3J0U291cmNlVXJsKGl0KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICAgICAgR1NPTi5mcm9tSnNvbkFycmF5PFJzc1NvdXJjZT4obVRleHQpLmdldE9yVGhyb3coKS5sZXQgewogICAgICAgICAgICAgICAgICAgIHZhbCBzb3VyY2UgPSBpdC5maXJzdE9yTnVsbCgpID86IHJldHVybkBsZXQKICAgICAgICAgICAgICAgICAgICBpZiAoc291cmNlLnNvdXJjZVVybC5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLkuI3mmK/orqLpmIXmupAiKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBhbGxTb3VyY2VzLmFkZEFsbChpdCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgbVRleHQuaXNKc29uQXJyYXkoKSAtPiB7CiAgICAgICAgICAgICAgICBHU09OLmZyb21Kc29uQXJyYXk8UnNzU291cmNlPihtVGV4dCkuZ2V0T3JUaHJvdygpLmxldCB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHNvdXJjZSA9IGl0LmZpcnN0T3JOdWxsKCkgPzogcmV0dXJuQGxldAogICAgICAgICAgICAgICAgICAgIGlmIChzb3VyY2Uuc291cmNlVXJsLmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuS4jeaYr+iuoumYhea6kCIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGFsbFNvdXJjZXMuYWRkQWxsKGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBtVGV4dC5pc0Fic1VybCgpIC0+IHsKICAgICAgICAgICAgICAgIGltcG9ydFNvdXJjZVVybChtVGV4dCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgbVRleHQuaXNVcmkoKSAtPiB7CiAgICAgICAgICAgICAgICBpbXBvcnRTb3VyY2VBd2FpdChtVGV4dC50b1VyaSgpLnJlYWRUZXh0KGFwcEN0eCkpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGVsc2UgLT4gdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLndyb25nX2Zvcm1hdCkpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gaW1wb3J0U291cmNlVXJsKHVybDogU3RyaW5nKSB7CiAgICAgICAgUnVsZVVwZGF0ZS5jYWNoZVJzc1NvdXJjZU1hcFt1cmxdPy5hbHNvIHsKICAgICAgICAgICAgYWxsU291cmNlcy5hZGRBbGwoaXQpCiAgICAgICAgICAgIFJ1bGVVcGRhdGUuY2FjaGVSc3NTb3VyY2VNYXAucmVtb3ZlKHVybCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIG9rSHR0cENsaWVudC5uZXdDYWxsUmVzcG9uc2VCb2R5IHsKICAgICAgICAgICAgaWYgKHVybC5lbmRzV2l0aCgiI3JlcXVlc3RXaXRob3V0VUEiKSkgewogICAgICAgICAgICAgICAgdXJsKHVybC5zdWJzdHJpbmdCZWZvcmVMYXN0KCIjcmVxdWVzdFdpdGhvdXRVQSIpKQogICAgICAgICAgICAgICAgaGVhZGVyKEFwcENvbnN0LlVBX05BTUUsICJudWxsIikKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHVybCh1cmwpCiAgICAgICAgICAgIH0KICAgICAgICB9LnVzZUxpbWl0ZWRJbXBvcnRTdHJlYW0geyBib2R5IC0+CiAgICAgICAgICAgIHZhbCBpdGVtczogTGlzdDxNYXA8U3RyaW5nLCBBbnk+PiA9IGpzb25QYXRoLnBhcnNlKGJvZHkpLnJlYWQoIiQiKQogICAgICAgICAgICBmb3IgKGl0ZW0gaW4gaXRlbXMpIHsKICAgICAgICAgICAgICAgIGlmICghaXRlbS5jb250YWluc0tleSgic291cmNlVXJsIikpIHsKICAgICAgICAgICAgICAgICAgICB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuS4jeaYr+iuoumYhea6kCIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwganNvbkl0ZW0gPSBqc29uUGF0aC5wYXJzZShpdGVtKQogICAgICAgICAgICAgICAgR1NPTi5mcm9tSnNvbk9iamVjdDxSc3NTb3VyY2U+KGpzb25JdGVtLmpzb25TdHJpbmcoKSkuZ2V0T3JUaHJvdygpLmxldCB7IHNvdXJjZSAtPgogICAgICAgICAgICAgICAgICAgIGFsbFNvdXJjZXMuYWRkKHNvdXJjZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjb21wYXJpc29uU291cmNlKCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBhbGxTb3VyY2VzLmZvckVhY2ggewogICAgICAgICAgICAgICAgdmFsIGhhcyA9IGFwcERiLnJzc1NvdXJjZURhby5nZXRCeUtleShpdC5zb3VyY2VVcmwpCiAgICAgICAgICAgICAgICBjaGVja1NvdXJjZXMuYWRkKGhhcykKICAgICAgICAgICAgICAgIHNlbGVjdFN0YXR1cy5hZGQoaGFzID09IG51bGwgfHwgaGFzLmxhc3RVcGRhdGVUaW1lIDwgaXQubGFzdFVwZGF0ZVRpbWUpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgc3VjY2Vzc0xpdmVEYXRhLnBvc3RWYWx1ZShhbGxTb3VyY2VzLnNpemUpCiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.ui.association
+
+import android.app.Application
+import androidx.core.net.toUri
+import androidx.lifecycle.MutableLiveData
+import com.jayway.jsonpath.JsonPath
+import io.legado.app.R
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.AppConst
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.AppPattern
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.RssSource
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.http.newCallResponseBody
+import io.legado.app.help.http.importHttpClient as okHttpClient
+import io.legado.app.help.source.SourceHelp
+import io.legado.app.model.RuleUpdate
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonArray
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.isAbsUrl
+import io.legado.app.utils.isJsonArray
+import io.legado.app.utils.isJsonObject
+import io.legado.app.utils.isUri
+import io.legado.app.utils.jsonPath
+import io.legado.app.utils.readText
+import io.legado.app.utils.splitNotBlank
+import splitties.init.appCtx
+
+class ImportRssSourceViewModel(app: Application) : BaseViewModel(app) {
+    var isAddGroup = false
+    var groupName: String? = null
+    val errorLiveData = MutableLiveData<String>()
+    val successLiveData = MutableLiveData<Int>()
+
+    val allSources = arrayListOf<RssSource>()
+    val checkSources = arrayListOf<RssSource?>()
+    val selectStatus = androidx.compose.runtime.mutableStateListOf<Boolean>()
+
+    val isSelectAll: Boolean
+        get() {
+            selectStatus.forEach {
+                if (!it) {
+                    return false
+                }
+            }
+            return true
+        }
+
+    val selectCount: Int
+        get() {
+            var count = 0
+            selectStatus.forEach {
+                if (it) {
+                    count++
+                }
+            }
+            return count
+        }
+
+    fun importSelect(finally: () -> Unit) {
+        execute {
+            val group = groupName?.trim()
+            val keepName = AppConfig.importKeepName
+            val keepGroup = AppConfig.importKeepGroup
+            val keepEnable = AppConfig.importKeepEnable
+            val selectSource = arrayListOf<RssSource>()
+            selectStatus.forEachIndexed { index, b ->
+                if (b) {
+                    val source = allSources[index]
+                    checkSources[index]?.let {
+                        if (keepName) {
+                            source.sourceName = it.sourceName
+                        }
+                        if (keepGroup) {
+                            source.sourceGroup = it.sourceGroup
+                        }
+                        if (keepEnable) {
+                            source.enabled = it.enabled
+                        }
+                        source.customOrder = it.customOrder
+                    }
+                    if (!group.isNullOrEmpty()) {
+                        if (isAddGroup) {
+                            val groups = linkedSetOf<String>()
+                            source.sourceGroup?.splitNotBlank(AppPattern.splitGroupRegex)?.let {
+                                groups.addAll(it)
+                            }
+                            groups.add(group)
+                            source.sourceGroup = groups.joinToString(",")
+                        } else {
+                            source.sourceGroup = group
+                        }
+                    }
+                    selectSource.add(source)
+                }
+            }
+            SourceHelp.insertRssSource(*selectSource.toTypedArray())
+        }.onFinally {
+            finally.invoke()
+        }
+    }
+
+    fun importSource(text: String) {
+        execute {
+            importSourceAwait(text)
+        }.onError {
+            errorLiveData.postValue("ImportError:${it.localizedMessage}")
+            AppLog.put("ImportError:${it.localizedMessage}", it)
+        }.onSuccess {
+            comparisonSource()
+        }
+    }
+
+    private suspend fun importSourceAwait(text: String) {
+        val mText = text.trim()
+        when {
+            mText.isJsonObject() -> kotlin.runCatching {
+                val json = JsonPath.parse(mText)
+                val urls = json.read<List<String>>("$.sourceUrls")
+                if (!urls.isNullOrEmpty()) {
+                    urls.forEach {
+                        importSourceUrl(it)
+                    }
+                }
+            }.onFailure {
+                GSON.fromJsonArray<RssSource>(mText).getOrThrow().let {
+                    val source = it.firstOrNull() ?: return@let
+                    if (source.sourceUrl.isEmpty()) {
+                        throw NoStackTraceException("不是订阅源")
+                    }
+                    allSources.addAll(it)
+                }
+            }
+
+            mText.isJsonArray() -> {
+                GSON.fromJsonArray<RssSource>(mText).getOrThrow().let {
+                    val source = it.firstOrNull() ?: return@let
+                    if (source.sourceUrl.isEmpty()) {
+                        throw NoStackTraceException("不是订阅源")
+                    }
+                    allSources.addAll(it)
+                }
+            }
+
+            mText.isAbsUrl() -> {
+                importSourceUrl(mText)
+            }
+
+            mText.isUri() -> {
+                importSourceAwait(mText.toUri().readText(appCtx))
+            }
+
+            else -> throw NoStackTraceException(context.getString(R.string.wrong_format))
+        }
+    }
+
+    private suspend fun importSourceUrl(url: String) {
+        RuleUpdate.cacheRssSourceMap[url]?.also {
+            allSources.addAll(it)
+            RuleUpdate.cacheRssSourceMap.remove(url)
+            return
+        }
+        okHttpClient.newCallResponseBody {
+            if (url.endsWith("#requestWithoutUA")) {
+                url(url.substringBeforeLast("#requestWithoutUA"))
+                header(AppConst.UA_NAME, "null")
+            } else {
+                url(url)
+            }
+        }.useLimitedImportStream { body ->
+            val items: List<Map<String, Any>> = jsonPath.parse(body).read("$")
+            for (item in items) {
+                if (!item.containsKey("sourceUrl")) {
+                    throw NoStackTraceException("不是订阅源")
+                }
+                val jsonItem = jsonPath.parse(item)
+                GSON.fromJsonObject<RssSource>(jsonItem.jsonString()).getOrThrow().let { source ->
+                    allSources.add(source)
+                }
+            }
+        }
+    }
+
+    private fun comparisonSource() {
+        execute {
+            allSources.forEach {
+                val has = appDb.rssSourceDao.getByKey(it.sourceUrl)
+                checkSources.add(has)
+                selectStatus.add(has == null || has.lastUpdateTime < it.lastUpdateTime)
+            }
+            successLiveData.postValue(allSources.size)
+        }
+    }
+
+}

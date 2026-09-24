@@ -1,1 +1,134 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudmlldy5NZW51SXRlbQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuVG9vbGJhcgppbXBvcnQgYW5kcm9pZHguY29yZS5uZXQudG9VcmkKaW1wb3J0IGFuZHJvaWR4LmZyYWdtZW50LmFwcC52aWV3TW9kZWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlRGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkRpYWxvZ09wZW5VcmxDb25maXJtQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuZGlhbG9ncy5hbGVydAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuZGlhbG9nU3VyZmFjZUJhY2tncm91bmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnByaW1hcnlDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hcHBseVRpbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2V0TGF5b3V0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKCmNsYXNzIE9wZW5VcmxDb25maXJtRGlhbG9nKCkgOiBCYXNlRGlhbG9nRnJhZ21lbnQoUi5sYXlvdXQuZGlhbG9nX29wZW5fdXJsX2NvbmZpcm0pLAogICAgVG9vbGJhci5Pbk1lbnVJdGVtQ2xpY2tMaXN0ZW5lciB7CgogICAgY29uc3RydWN0b3IoCiAgICAgICAgdXJpOiBTdHJpbmcsCiAgICAgICAgbWltZVR5cGU6IFN0cmluZz8sCiAgICAgICAgc291cmNlT3JpZ2luOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBzb3VyY2VOYW1lOiBTdHJpbmc/ID0gbnVsbCwKICAgICAgICBzb3VyY2VUeXBlOiBJbnQKICAgICkgOiB0aGlzKCkgewogICAgICAgIGFyZ3VtZW50cyA9IEJ1bmRsZSgpLmFwcGx5IHsKICAgICAgICAgICAgcHV0U3RyaW5nKCJ1cmkiLCB1cmkpCiAgICAgICAgICAgIHB1dFN0cmluZygibWltZVR5cGUiLCBtaW1lVHlwZSkKICAgICAgICAgICAgcHV0U3RyaW5nKCJzb3VyY2VPcmlnaW4iLCBzb3VyY2VPcmlnaW4pCiAgICAgICAgICAgIHB1dFN0cmluZygic291cmNlTmFtZSIsIHNvdXJjZU5hbWUpCiAgICAgICAgICAgIHB1dEludCgic291cmNlVHlwZSIsIHNvdXJjZVR5cGUpCiAgICAgICAgfQogICAgfQoKICAgIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKERpYWxvZ09wZW5VcmxDb25maXJtQmluZGluZzo6YmluZCkKICAgIHZhbCB2aWV3TW9kZWwgYnkgdmlld01vZGVsczxPcGVuVXJsQ29uZmlybVZpZXdNb2RlbD4oKQoKICAgIG92ZXJyaWRlIGZ1biBvblN0YXJ0KCkgewogICAgICAgIHN1cGVyLm9uU3RhcnQoKQogICAgICAgIHNldExheW91dCgxZiwgVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRnJhZ21lbnRDcmVhdGVkKHZpZXc6IFZpZXcsIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIGluaXRNZW51KCkKICAgICAgICB2YWwgYXJndW1lbnRzID0gYXJndW1lbnRzID86IHJldHVybgogICAgICAgIHZpZXdNb2RlbC5pbml0RGF0YShhcmd1bWVudHMpCiAgICAgICAgaWYgKHZpZXdNb2RlbC51cmkuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIGRpc21pc3MoKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgYmluZGluZy5yb290LmJhY2tncm91bmQgPSByZXF1aXJlQ29udGV4dCgpLmRpYWxvZ1N1cmZhY2VCYWNrZ3JvdW5kCiAgICAgICAgYmluZGluZy50b29sQmFyLnNldEJhY2tncm91bmRDb2xvcihwcmltYXJ5Q29sb3IpCiAgICAgICAgYmluZGluZy50b29sQmFyLnN1YnRpdGxlID0gdmlld01vZGVsLnNvdXJjZU5hbWUKICAgICAgICBpbml0VmlldygpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdE1lbnUoKSB7CiAgICAgICAgYmluZGluZy50b29sQmFyLnNldE9uTWVudUl0ZW1DbGlja0xpc3RlbmVyKHRoaXMpCiAgICAgICAgYmluZGluZy50b29sQmFyLmluZmxhdGVNZW51KFIubWVudS5vcGVuX3VybF9jb25maXJtKQogICAgICAgIGJpbmRpbmcudG9vbEJhci5tZW51LmFwcGx5VGludChyZXF1aXJlQ29udGV4dCgpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGluaXRWaWV3KCkgewogICAgICAgIGJpbmRpbmcubWVzc2FnZS50ZXh0ID0gIuato+WcqOivt+axgui3s+i9rOmTvuaOpS/lupTnlKjvvIzmmK/lkKbot7PovazvvJ8iCiAgICAgICAgYmluZGluZy5idG5OZWdhdGl2ZS5zZXRPbkNsaWNrTGlzdGVuZXIgeyBkaXNtaXNzKCkgfQogICAgICAgIGJpbmRpbmcuYnRuUG9zaXRpdmUuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgb3BlblVybCgpCiAgICAgICAgICAgIGRpc21pc3MoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBvcGVuVXJsKCkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCB1cmkgPSB2aWV3TW9kZWwudXJpLnRvVXJpKCkKICAgICAgICAgICAgdmFsIG1pbWVUeXBlID0gdmlld01vZGVsLm1pbWVUeXBlCiAgICAgICAgICAgIC8vIOWIm+W7uuebruaghyBJbnRlbnQg5bm26K6+572u57G75Z6LCiAgICAgICAgICAgIHZhbCB0YXJnZXRJbnRlbnQgPSBJbnRlbnQoSW50ZW50LkFDVElPTl9WSUVXKS5hcHBseSB7CiAgICAgICAgICAgICAgICAvLyDlkIzml7borr7nva4gRGF0YSDlkowgVHlwZQogICAgICAgICAgICAgICAgaWYgKCFtaW1lVHlwZS5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICBzZXREYXRhQW5kVHlwZSh1cmksIG1pbWVUeXBlKQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBkYXRhID0gdXJpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBhZGRGbGFncyhJbnRlbnQuRkxBR19BQ1RJVklUWV9ORVdfVEFTSykKICAgICAgICAgICAgfQoKICAgICAgICAgICAgLy8g6aqM6K+B5piv5ZCm5pyJ5bqU55So5Y+v5Lul5aSE55CGCiAgICAgICAgICAgIGlmICh0YXJnZXRJbnRlbnQucmVzb2x2ZUFjdGl2aXR5KGFwcEN0eC5wYWNrYWdlTWFuYWdlcikgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgc3RhcnRBY3Rpdml0eSh0YXJnZXRJbnRlbnQpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB0b2FzdE9uVWkoUi5zdHJpbmcuY2FuX25vdF9vcGVuKQogICAgICAgICAgICB9CiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIEFwcExvZy5wdXQoIuaJk+W8gOmTvuaOpeWksei0pSIsIGUsIHRydWUpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbk1lbnVJdGVtQ2xpY2soaXRlbTogTWVudUl0ZW0pOiBCb29sZWFuIHsKICAgICAgICB3aGVuIChpdGVtLml0ZW1JZCkgewogICAgICAgICAgICBSLmlkLm1lbnVfZGlzYWJsZV9zb3VyY2UgLT4gewogICAgICAgICAgICAgICAgdmlld01vZGVsLmRpc2FibGVTb3VyY2UgewogICAgICAgICAgICAgICAgICAgIGRpc21pc3MoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBSLmlkLm1lbnVfZGVsZXRlX3NvdXJjZSAtPiB7CiAgICAgICAgICAgICAgICBhbGVydChSLnN0cmluZy5kcmF3KSB7CiAgICAgICAgICAgICAgICAgICAgc2V0TWVzc2FnZShnZXRTdHJpbmcoUi5zdHJpbmcuc3VyZV9kZWwpICsgIlxuIiArIHZpZXdNb2RlbC5zb3VyY2VOYW1lKQogICAgICAgICAgICAgICAgICAgIG5vQnV0dG9uKCkKICAgICAgICAgICAgICAgICAgICB5ZXNCdXR0b24gewogICAgICAgICAgICAgICAgICAgICAgICB2aWV3TW9kZWwuZGVsZXRlU291cmNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRpc21pc3MoKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3koKSB7CiAgICAgICAgc3VwZXIub25EZXN0cm95KCkKICAgICAgICBhY3Rpdml0eT8uZmluaXNoKCkKICAgIH0KCn0K
+package io.legado.app.ui.association
+
+import android.content.Intent
+import android.os.Bundle
+import android.view.MenuItem
+import android.view.View
+import android.view.ViewGroup
+import androidx.appcompat.widget.Toolbar
+import androidx.core.net.toUri
+import androidx.fragment.app.viewModels
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.constant.AppLog
+import io.legado.app.databinding.DialogOpenUrlConfirmBinding
+import io.legado.app.lib.dialogs.alert
+import io.legado.app.lib.theme.dialogSurfaceBackground
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.utils.applyTint
+import io.legado.app.utils.setLayout
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import splitties.init.appCtx
+
+class OpenUrlConfirmDialog() : BaseDialogFragment(R.layout.dialog_open_url_confirm),
+    Toolbar.OnMenuItemClickListener {
+
+    constructor(
+        uri: String,
+        mimeType: String?,
+        sourceOrigin: String? = null,
+        sourceName: String? = null,
+        sourceType: Int
+    ) : this() {
+        arguments = Bundle().apply {
+            putString("uri", uri)
+            putString("mimeType", mimeType)
+            putString("sourceOrigin", sourceOrigin)
+            putString("sourceName", sourceName)
+            putInt("sourceType", sourceType)
+        }
+    }
+
+    val binding by viewBinding(DialogOpenUrlConfirmBinding::bind)
+    val viewModel by viewModels<OpenUrlConfirmViewModel>()
+
+    override fun onStart() {
+        super.onStart()
+        setLayout(1f, ViewGroup.LayoutParams.WRAP_CONTENT)
+    }
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        initMenu()
+        val arguments = arguments ?: return
+        viewModel.initData(arguments)
+        if (viewModel.uri.isBlank()) {
+            dismiss()
+            return
+        }
+        binding.root.background = requireContext().dialogSurfaceBackground
+        binding.toolBar.setBackgroundColor(primaryColor)
+        binding.toolBar.subtitle = viewModel.sourceName
+        initView()
+    }
+
+    private fun initMenu() {
+        binding.toolBar.setOnMenuItemClickListener(this)
+        binding.toolBar.inflateMenu(R.menu.open_url_confirm)
+        binding.toolBar.menu.applyTint(requireContext())
+    }
+
+    private fun initView() {
+        binding.message.text = "正在请求跳转链接/应用，是否跳转？"
+        binding.btnNegative.setOnClickListener { dismiss() }
+        binding.btnPositive.setOnClickListener {
+            openUrl()
+            dismiss()
+        }
+    }
+
+    private fun openUrl() {
+        try {
+            val uri = viewModel.uri.toUri()
+            val mimeType = viewModel.mimeType
+            // 创建目标 Intent 并设置类型
+            val targetIntent = Intent(Intent.ACTION_VIEW).apply {
+                // 同时设置 Data 和 Type
+                if (!mimeType.isNullOrBlank()) {
+                    setDataAndType(uri, mimeType)
+                } else {
+                    data = uri
+                }
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            }
+
+            // 验证是否有应用可以处理
+            if (targetIntent.resolveActivity(appCtx.packageManager) != null) {
+                startActivity(targetIntent)
+            } else {
+                toastOnUi(R.string.can_not_open)
+            }
+        } catch (e: Exception) {
+            AppLog.put("打开链接失败", e, true)
+        }
+    }
+
+    override fun onMenuItemClick(item: MenuItem): Boolean {
+        when (item.itemId) {
+            R.id.menu_disable_source -> {
+                viewModel.disableSource {
+                    dismiss()
+                }
+            }
+
+            R.id.menu_delete_source -> {
+                alert(R.string.draw) {
+                    setMessage(getString(R.string.sure_del) + "\n" + viewModel.sourceName)
+                    noButton()
+                    yesButton {
+                        viewModel.deleteSource {
+                            dismiss()
+                        }
+                    }
+                }
+            }
+        }
+        return false
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        activity?.finish()
+    }
+
+}

@@ -1,1 +1,118 @@
-QGZpbGU6S2VlcApAZmlsZTpTdXBwcmVzcygiREVQUkVDQVRJT04iKQoKcGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jcm9uZXQKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5Db29raWVNYW5hZ2VyLmNvb2tpZUphckhlYWRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuU1NMSGVscGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5va0h0dHBDbGllbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuRGVidWdMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZXh0ZXJuYWxDYWNoZQppbXBvcnQgb2todHRwMy5IZWFkZXJzCmltcG9ydCBva2h0dHAzLk1lZGlhVHlwZQppbXBvcnQgb2todHRwMy5SZXF1ZXN0CmltcG9ydCBvcmcuY2hyb21pdW0ubmV0LkNyb25ldEVuZ2luZS5CdWlsZGVyLkhUVFBfQ0FDSEVfRElTSwppbXBvcnQgb3JnLmNocm9taXVtLm5ldC5FeHBlcmltZW50YWxDcm9uZXRFbmdpbmUKaW1wb3J0IG9yZy5jaHJvbWl1bS5uZXQuVXBsb2FkRGF0YVByb3ZpZGVyCmltcG9ydCBvcmcuY2hyb21pdW0ubmV0LlVybFJlcXVlc3QKaW1wb3J0IG9yZy5jaHJvbWl1bS5uZXQuWDUwOVV0aWwKaW1wb3J0IG9yZy5qc29uLkpTT05PYmplY3QKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAoKaW50ZXJuYWwgY29uc3QgdmFsIEJVRkZFUl9TSVpFID0gMzIgKiAxMDI0Cgp2YWwgY3JvbmV0RW5naW5lOiBFeHBlcmltZW50YWxDcm9uZXRFbmdpbmU/IGJ5IGxhenkgewogICAgQ3JvbmV0TG9hZGVyLnByZURvd25sb2FkKCkKICAgIGRpc2FibGVDZXJ0aWZpY2F0ZVZlcmlmeSgpCiAgICB2YWwgYnVpbGRlciA9IEV4cGVyaW1lbnRhbENyb25ldEVuZ2luZS5CdWlsZGVyKGFwcEN0eCkuYXBwbHkgewogICAgICAgIGlmIChDcm9uZXRMb2FkZXIuaW5zdGFsbCgpKSB7CiAgICAgICAgICAgIHNldExpYnJhcnlMb2FkZXIoQ3JvbmV0TG9hZGVyKS8v6K6+572u6Ieq5a6a5LmJc2/lupPliqDovb0KICAgICAgICB9CiAgICAgICAgc2V0U3RvcmFnZVBhdGgoYXBwQ3R4LmV4dGVybmFsQ2FjaGUuYWJzb2x1dGVQYXRoKS8v6K6+572u57yT5a2Y6Lev5b6ECiAgICAgICAgZW5hYmxlSHR0cENhY2hlKEhUVFBfQ0FDSEVfRElTSywgKDEwMjQgKiAxMDI0ICogNTApLnRvTG9uZygpKS8v6K6+572uNTBN55qE56OB55uY57yT5a2YCiAgICAgICAgZW5hYmxlUXVpYyh0cnVlKS8v6K6+572u5pSv5oyBaHR0cC8zCiAgICAgICAgZW5hYmxlSHR0cDIodHJ1ZSkgIC8v6K6+572u5pSv5oyBaHR0cC8yCiAgICAgICAgZW5hYmxlUHVibGljS2V5UGlubmluZ0J5cGFzc0ZvckxvY2FsVHJ1c3RBbmNob3JzKHRydWUpCiAgICAgICAgZW5hYmxlQnJvdGxpKHRydWUpLy9Ccm90bGnljovnvKkKICAgICAgICBzZXRFeHBlcmltZW50YWxPcHRpb25zKG9wdGlvbnMpCiAgICB9CiAgICB0cnkgewogICAgICAgIHZhbCBlbmdpbmUgPSBidWlsZGVyLmJ1aWxkKCkKICAgICAgICBEZWJ1Z0xvZy5kKCJDcm9uZXQgVmVyc2lvbjoiLCBlbmdpbmUudmVyc2lvblN0cmluZykKICAgICAgICByZXR1cm5AbGF6eSBlbmdpbmUKICAgIH0gY2F0Y2ggKGU6IFRocm93YWJsZSkgewogICAgICAgIEFwcExvZy5wdXQoIuWIneWni+WMlmNyb25ldEVuZ2luZeWHuumUmSIsIGUpCiAgICAgICAgcmV0dXJuQGxhenkgbnVsbAogICAgfQp9Cgp2YWwgb3B0aW9ucyBieSBsYXp5IHsKICAgIHZhbCBvcHRpb25zID0gSlNPTk9iamVjdCgpCgogICAgLy/orr7nva7ln5/lkI3mmKDlsITop4TliJkKICAgIC8vTUFQIGhvc3RuYW1lIGlwLE1BUCBob3N0bmFtZSBpcAovLyAgICB2YWwgaG9zdCA9IEpTT05PYmplY3QoKQovLyAgICBob3N0LnB1dCgiaG9zdF9yZXNvbHZlcl9ydWxlcyIsIiIpCi8vICAgIG9wdGlvbnMucHV0KCJIb3N0UmVzb2x2ZXJSdWxlcyIsIGhvc3QpCgogICAgLy/lkK/nlKhEbnNIdHRwc1N2Y2Lmm7TlrrnmmJPov4Hnp7vliLBodHRwMwogICAgdmFsIGRuc1N2Y2IgPSBKU09OT2JqZWN0KCkKICAgIGRuc1N2Y2IucHV0KCJlbmFibGUiLCB0cnVlKQogICAgZG5zU3ZjYi5wdXQoImVuYWJsZV9pbnNlY3VyZSIsIHRydWUpCiAgICBkbnNTdmNiLnB1dCgidXNlX2FscG4iLCB0cnVlKQogICAgb3B0aW9ucy5wdXQoIlVzZURuc0h0dHBzU3ZjYiIsIGRuc1N2Y2IpCgogICAgb3B0aW9ucy5wdXQoIkFzeW5jRE5TIiwgSlNPTk9iamVjdCgieydlbmFibGUnOnRydWV9IikpCgoKICAgIG9wdGlvbnMudG9TdHJpbmcoKQp9CgpmdW4gYnVpbGRSZXF1ZXN0KHJlcXVlc3Q6IFJlcXVlc3QsIGNhbGxiYWNrOiBVcmxSZXF1ZXN0LkNhbGxiYWNrKTogVXJsUmVxdWVzdD8gewogICAgdmFsIHVybCA9IHJlcXVlc3QudXJsLnRvU3RyaW5nKCkKICAgIHZhbCBoZWFkZXJzOiBIZWFkZXJzID0gcmVxdWVzdC5oZWFkZXJzCiAgICB2YWwgcmVxdWVzdEJvZHkgPSByZXF1ZXN0LmJvZHkKICAgIHJldHVybiBjcm9uZXRFbmdpbmU/Lm5ld1VybFJlcXVlc3RCdWlsZGVyKAogICAgICAgIHVybCwKICAgICAgICBjYWxsYmFjaywKICAgICAgICBva0h0dHBDbGllbnQuZGlzcGF0Y2hlci5leGVjdXRvclNlcnZpY2UKICAgICk/LmFwcGx5IHsKICAgICAgICBzZXRIdHRwTWV0aG9kKHJlcXVlc3QubWV0aG9kKS8v6K6+572uCiAgICAgICAgYWxsb3dEaXJlY3RFeGVjdXRvcigpCiAgICAgICAgaGVhZGVycy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBfIC0+CiAgICAgICAgICAgIGlmIChoZWFkZXJzLm5hbWUoaW5kZXgpID09IGNvb2tpZUphckhlYWRlcikgcmV0dXJuQGZvckVhY2hJbmRleGVkCiAgICAgICAgICAgIGFkZEhlYWRlcihoZWFkZXJzLm5hbWUoaW5kZXgpLCBoZWFkZXJzLnZhbHVlKGluZGV4KSkKICAgICAgICB9CiAgICAgICAgaWYgKHJlcXVlc3RCb2R5ICE9IG51bGwpIHsKICAgICAgICAgICAgdmFsIGNvbnRlbnRUeXBlOiBNZWRpYVR5cGU/ID0gcmVxdWVzdEJvZHkuY29udGVudFR5cGUoKQogICAgICAgICAgICBpZiAoY29udGVudFR5cGUgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgYWRkSGVhZGVyKCJDb250ZW50LVR5cGUiLCBjb250ZW50VHlwZS50b1N0cmluZygpKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgYWRkSGVhZGVyKCJDb250ZW50LVR5cGUiLCAidGV4dC9wbGFpbiIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHByb3ZpZGVyOiBVcGxvYWREYXRhUHJvdmlkZXIgPSBpZiAocmVxdWVzdEJvZHkuY29udGVudExlbmd0aCgpID4gQlVGRkVSX1NJWkUpIHsKICAgICAgICAgICAgICAgIExhcmdlQm9keVVwbG9hZFByb3ZpZGVyKHJlcXVlc3RCb2R5LCBva0h0dHBDbGllbnQuZGlzcGF0Y2hlci5leGVjdXRvclNlcnZpY2UpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBCb2R5VXBsb2FkUHJvdmlkZXIocmVxdWVzdEJvZHkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcHJvdmlkZXIudXNlIHsKICAgICAgICAgICAgICAgIHRoaXMuc2V0VXBsb2FkRGF0YVByb3ZpZGVyKGl0LCBva0h0dHBDbGllbnQuZGlzcGF0Y2hlci5leGVjdXRvclNlcnZpY2UpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Py5idWlsZCgpCn0KCnByaXZhdGUgZnVuIGRpc2FibGVDZXJ0aWZpY2F0ZVZlcmlmeSgpIHsKICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICB2YWwgc0RlZmF1bHRUcnVzdE1hbmFnZXIgPSBYNTA5VXRpbDo6Y2xhc3MuamF2YS5nZXREZWNsYXJlZEZpZWxkKCJzRGVmYXVsdFRydXN0TWFuYWdlciIpCiAgICAgICAgc0RlZmF1bHRUcnVzdE1hbmFnZXIuaXNBY2Nlc3NpYmxlID0gdHJ1ZQogICAgICAgIHNEZWZhdWx0VHJ1c3RNYW5hZ2VyLnNldChudWxsLCBTU0xIZWxwZXIudW5zYWZlVHJ1c3RNYW5hZ2VyRXh0ZW5zaW9ucykKICAgIH0KICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICB2YWwgc1Rlc3RUcnVzdE1hbmFnZXIgPSBYNTA5VXRpbDo6Y2xhc3MuamF2YS5nZXREZWNsYXJlZEZpZWxkKCJzVGVzdFRydXN0TWFuYWdlciIpCiAgICAgICAgc1Rlc3RUcnVzdE1hbmFnZXIuaXNBY2Nlc3NpYmxlID0gdHJ1ZQogICAgICAgIHNUZXN0VHJ1c3RNYW5hZ2VyLnNldChudWxsLCBTU0xIZWxwZXIudW5zYWZlVHJ1c3RNYW5hZ2VyRXh0ZW5zaW9ucykKICAgIH0KfQo=
+@file:Keep
+@file:Suppress("DEPRECATION")
+
+package io.legado.app.lib.cronet
+
+import androidx.annotation.Keep
+import io.legado.app.constant.AppLog
+import io.legado.app.help.http.CookieManager.cookieJarHeader
+import io.legado.app.help.http.SSLHelper
+import io.legado.app.help.http.okHttpClient
+import io.legado.app.utils.DebugLog
+import io.legado.app.utils.externalCache
+import okhttp3.Headers
+import okhttp3.MediaType
+import okhttp3.Request
+import org.chromium.net.CronetEngine.Builder.HTTP_CACHE_DISK
+import org.chromium.net.ExperimentalCronetEngine
+import org.chromium.net.UploadDataProvider
+import org.chromium.net.UrlRequest
+import org.chromium.net.X509Util
+import org.json.JSONObject
+import splitties.init.appCtx
+
+internal const val BUFFER_SIZE = 32 * 1024
+
+val cronetEngine: ExperimentalCronetEngine? by lazy {
+    CronetLoader.preDownload()
+    disableCertificateVerify()
+    val builder = ExperimentalCronetEngine.Builder(appCtx).apply {
+        if (CronetLoader.install()) {
+            setLibraryLoader(CronetLoader)//设置自定义so库加载
+        }
+        setStoragePath(appCtx.externalCache.absolutePath)//设置缓存路径
+        enableHttpCache(HTTP_CACHE_DISK, (1024 * 1024 * 50).toLong())//设置50M的磁盘缓存
+        enableQuic(true)//设置支持http/3
+        enableHttp2(true)  //设置支持http/2
+        enablePublicKeyPinningBypassForLocalTrustAnchors(true)
+        enableBrotli(true)//Brotli压缩
+        setExperimentalOptions(options)
+    }
+    try {
+        val engine = builder.build()
+        DebugLog.d("Cronet Version:", engine.versionString)
+        return@lazy engine
+    } catch (e: Throwable) {
+        AppLog.put("初始化cronetEngine出错", e)
+        return@lazy null
+    }
+}
+
+val options by lazy {
+    val options = JSONObject()
+
+    //设置域名映射规则
+    //MAP hostname ip,MAP hostname ip
+//    val host = JSONObject()
+//    host.put("host_resolver_rules","")
+//    options.put("HostResolverRules", host)
+
+    //启用DnsHttpsSvcb更容易迁移到http3
+    val dnsSvcb = JSONObject()
+    dnsSvcb.put("enable", true)
+    dnsSvcb.put("enable_insecure", true)
+    dnsSvcb.put("use_alpn", true)
+    options.put("UseDnsHttpsSvcb", dnsSvcb)
+
+    options.put("AsyncDNS", JSONObject("{'enable':true}"))
+
+
+    options.toString()
+}
+
+fun buildRequest(request: Request, callback: UrlRequest.Callback): UrlRequest? {
+    val url = request.url.toString()
+    val headers: Headers = request.headers
+    val requestBody = request.body
+    return cronetEngine?.newUrlRequestBuilder(
+        url,
+        callback,
+        okHttpClient.dispatcher.executorService
+    )?.apply {
+        setHttpMethod(request.method)//设置
+        allowDirectExecutor()
+        headers.forEachIndexed { index, _ ->
+            if (headers.name(index) == cookieJarHeader) return@forEachIndexed
+            addHeader(headers.name(index), headers.value(index))
+        }
+        if (requestBody != null) {
+            val contentType: MediaType? = requestBody.contentType()
+            if (contentType != null) {
+                addHeader("Content-Type", contentType.toString())
+            } else {
+                addHeader("Content-Type", "text/plain")
+            }
+            val provider: UploadDataProvider = if (requestBody.contentLength() > BUFFER_SIZE) {
+                LargeBodyUploadProvider(requestBody, okHttpClient.dispatcher.executorService)
+            } else {
+                BodyUploadProvider(requestBody)
+            }
+            provider.use {
+                this.setUploadDataProvider(it, okHttpClient.dispatcher.executorService)
+            }
+        }
+    }?.build()
+}
+
+private fun disableCertificateVerify() {
+    runCatching {
+        val sDefaultTrustManager = X509Util::class.java.getDeclaredField("sDefaultTrustManager")
+        sDefaultTrustManager.isAccessible = true
+        sDefaultTrustManager.set(null, SSLHelper.unsafeTrustManagerExtensions)
+    }
+    runCatching {
+        val sTestTrustManager = X509Util::class.java.getDeclaredField("sTestTrustManager")
+        sTestTrustManager.isAccessible = true
+        sTestTrustManager.set(null, SSLHelper.unsafeTrustManagerExtensions)
+    }
+}

@@ -1,1 +1,126 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YkRpcmVjdEFjdGl2YXRpb25WaXN1YWxQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGBhdXRob3JlZCBibGFuayBjb2x1bW4gaXMgbmF2aWdhYmxlIHdpdGhvdXQgYmVjb21pbmcgYSByZXVzYWJsZSBzY3JlZW5zaG90YCgpIHsKICAgICAgICBhc3NlcnRUcnVlKEVwdWJEaXJlY3RBY3RpdmF0aW9uVmlzdWFsUG9saWN5LmNhbk5hdmlnYXRlKAogICAgICAgICAgICByZXF1aXJlc1ZpZXdwb3J0Q29udGVudCA9IGZhbHNlLAogICAgICAgICAgICByZXF1aXJlc1JlbmRlcmFibGVDb250ZW50ID0gdHJ1ZSwKICAgICAgICAgICAgaGFzUmVuZGVyYWJsZUNvbnRlbnQgPSB0cnVlLAogICAgICAgICAgICBoYXNWaWV3cG9ydENvbnRlbnQgPSBmYWxzZSwKICAgICAgICAgICAgZXhwZWN0ZWRQYWdlSW5kZXggPSAxLAogICAgICAgICAgICBhY3R1YWxQYWdlSW5kZXggPSAxCiAgICAgICAgKSkKICAgICAgICBhc3NlcnRGYWxzZShjYW5Db21taXQoaGFzVmlld3BvcnRDb250ZW50ID0gZmFsc2UpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGdlbmVyYXRlZCB0ZXh0IHN0aWxsIHdhaXRzIGZvciBpdHMgcmVxdWVzdGVkIHZpc2libGUgcGFnZWAoKSB7CiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YkRpcmVjdEFjdGl2YXRpb25WaXN1YWxQb2xpY3kuY2FuTmF2aWdhdGUoCiAgICAgICAgICAgIHJlcXVpcmVzVmlld3BvcnRDb250ZW50ID0gdHJ1ZSwKICAgICAgICAgICAgcmVxdWlyZXNSZW5kZXJhYmxlQ29udGVudCA9IHRydWUsCiAgICAgICAgICAgIGhhc1JlbmRlcmFibGVDb250ZW50ID0gdHJ1ZSwKICAgICAgICAgICAgaGFzVmlld3BvcnRDb250ZW50ID0gZmFsc2UsCiAgICAgICAgICAgIGV4cGVjdGVkUGFnZUluZGV4ID0gMSwKICAgICAgICAgICAgYWN0dWFsUGFnZUluZGV4ID0gMQogICAgICAgICkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgYXV0aG9yZWQgYmxhbmsgcGFnZSBjYW5ub3QgZXhjdXNlIGEgd3JvbmcgbG9naWNhbCB0YXJnZXQgb3IgbWlzc2luZyBkb2N1bWVudGAoKSB7CiAgICAgICAgZm9yICgoaGFzRG9jdW1lbnQsIGFjdHVhbFBhZ2UpIGluIGxpc3RPZih0cnVlIHRvIDAsIGZhbHNlIHRvIDEpKSB7CiAgICAgICAgICAgIGFzc2VydEZhbHNlKEVwdWJEaXJlY3RBY3RpdmF0aW9uVmlzdWFsUG9saWN5LmNhbk5hdmlnYXRlKAogICAgICAgICAgICAgICAgcmVxdWlyZXNWaWV3cG9ydENvbnRlbnQgPSBmYWxzZSwKICAgICAgICAgICAgICAgIHJlcXVpcmVzUmVuZGVyYWJsZUNvbnRlbnQgPSB0cnVlLAogICAgICAgICAgICAgICAgaGFzUmVuZGVyYWJsZUNvbnRlbnQgPSBoYXNEb2N1bWVudCwKICAgICAgICAgICAgICAgIGhhc1ZpZXdwb3J0Q29udGVudCA9IGZhbHNlLAogICAgICAgICAgICAgICAgZXhwZWN0ZWRQYWdlSW5kZXggPSAxLAogICAgICAgICAgICAgICAgYWN0dWFsUGFnZUluZGV4ID0gYWN0dWFsUGFnZQogICAgICAgICAgICApKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBjb250ZW50IGNoYXB0ZXIgcmVxdWlyZXMgdGFyZ2V0IHBhZ2UgaW5zaWRlIHZpZXdwb3J0YCgpIHsKICAgICAgICBhc3NlcnRUcnVlKGNhbkNvbW1pdCgpKQogICAgICAgIGFzc2VydEZhbHNlKGNhbkNvbW1pdChoYXNWaWV3cG9ydENvbnRlbnQgPSBmYWxzZSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoY2FuQ29tbWl0KGFjdHVhbFBhZ2VJbmRleCA9IDIpKQogICAgICAgIGFzc2VydEZhbHNlKGNhbkNvbW1pdChoYXNSZW5kZXJhYmxlQ29udGVudCA9IGZhbHNlKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGByZXF1aXJlZCBjaGFwdGVyIG5hdmlnYXRpb24gY2Fubm90IGJ5cGFzcyB2aWV3cG9ydCB2ZXJpZmljYXRpb25gKCkgewogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBjYW5Db21taXQoCiAgICAgICAgICAgICAgICBoYXNWaWV3cG9ydENvbnRlbnQgPSBmYWxzZQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBjYW5Db21taXQoCiAgICAgICAgICAgICAgICBoYXNSZW5kZXJhYmxlQ29udGVudCA9IGZhbHNlLAogICAgICAgICAgICAgICAgaGFzVmlld3BvcnRDb250ZW50ID0gZmFsc2UsCiAgICAgICAgICAgICAgICBhY3R1YWxQYWdlSW5kZXggPSAyCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgZW1wdHkgcmVmbG93YWJsZSBjaGFwdGVyIG1heSBjb21taXQgd2l0aG91dCB2aWV3cG9ydCByZWN0YW5nbGVgKCkgewogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIGNhbkNvbW1pdCgKICAgICAgICAgICAgICAgIHJlcXVpcmVzUmVuZGVyYWJsZUNvbnRlbnQgPSBmYWxzZSwKICAgICAgICAgICAgICAgIGhhc1JlbmRlcmFibGVDb250ZW50ID0gZmFsc2UsCiAgICAgICAgICAgICAgICBoYXNWaWV3cG9ydENvbnRlbnQgPSBmYWxzZQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHN0YWJsZSB0YXJnZXQgcGFnZSBkb2VzIG5vdCBkZXBlbmQgb24gdmVuZG9yIHZpZXdwb3J0IHByb2JpbmdgKCkgewogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIEVwdWJEaXJlY3RBY3RpdmF0aW9uVmlzdWFsUG9saWN5Lmhhc1N0YWJsZVRhcmdldFBhZ2UoCiAgICAgICAgICAgICAgICByZXF1aXJlc1JlbmRlcmFibGVDb250ZW50ID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGhhc1JlbmRlcmFibGVDb250ZW50ID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGV4cGVjdGVkUGFnZUluZGV4ID0gNCwKICAgICAgICAgICAgICAgIGFjdHVhbFBhZ2VJbmRleCA9IDQKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICBhc3NlcnRGYWxzZSgKICAgICAgICAgICAgRXB1YkRpcmVjdEFjdGl2YXRpb25WaXN1YWxQb2xpY3kuaGFzU3RhYmxlVGFyZ2V0UGFnZSgKICAgICAgICAgICAgICAgIHJlcXVpcmVzUmVuZGVyYWJsZUNvbnRlbnQgPSB0cnVlLAogICAgICAgICAgICAgICAgaGFzUmVuZGVyYWJsZUNvbnRlbnQgPSB0cnVlLAogICAgICAgICAgICAgICAgZXhwZWN0ZWRQYWdlSW5kZXggPSA0LAogICAgICAgICAgICAgICAgYWN0dWFsUGFnZUluZGV4ID0gMwogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViRGlyZWN0QWN0aXZhdGlvblZpc3VhbFBvbGljeS5oYXNTdGFibGVUYXJnZXRQYWdlKAogICAgICAgICAgICAgICAgcmVxdWlyZXNSZW5kZXJhYmxlQ29udGVudCA9IHRydWUsCiAgICAgICAgICAgICAgICBoYXNSZW5kZXJhYmxlQ29udGVudCA9IGZhbHNlLAogICAgICAgICAgICAgICAgZXhwZWN0ZWRQYWdlSW5kZXggPSA0LAogICAgICAgICAgICAgICAgYWN0dWFsUGFnZUluZGV4ID0gNAogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNhbkNvbW1pdCgKICAgICAgICByZXF1aXJlc1JlbmRlcmFibGVDb250ZW50OiBCb29sZWFuID0gdHJ1ZSwKICAgICAgICBoYXNSZW5kZXJhYmxlQ29udGVudDogQm9vbGVhbiA9IHRydWUsCiAgICAgICAgaGFzVmlld3BvcnRDb250ZW50OiBCb29sZWFuID0gdHJ1ZSwKICAgICAgICBleHBlY3RlZFBhZ2VJbmRleDogSW50ID0gMywKICAgICAgICBhY3R1YWxQYWdlSW5kZXg6IEludCA9IDMKICAgICk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBFcHViRGlyZWN0QWN0aXZhdGlvblZpc3VhbFBvbGljeS5jYW5Db21taXQoCiAgICAgICAgICAgIHJlcXVpcmVzUmVuZGVyYWJsZUNvbnRlbnQgPSByZXF1aXJlc1JlbmRlcmFibGVDb250ZW50LAogICAgICAgICAgICBoYXNSZW5kZXJhYmxlQ29udGVudCA9IGhhc1JlbmRlcmFibGVDb250ZW50LAogICAgICAgICAgICBoYXNWaWV3cG9ydENvbnRlbnQgPSBoYXNWaWV3cG9ydENvbnRlbnQsCiAgICAgICAgICAgIGV4cGVjdGVkUGFnZUluZGV4ID0gZXhwZWN0ZWRQYWdlSW5kZXgsCiAgICAgICAgICAgIGFjdHVhbFBhZ2VJbmRleCA9IGFjdHVhbFBhZ2VJbmRleAogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectActivationVisualPolicyTest {
+
+    @Test
+    fun `authored blank column is navigable without becoming a reusable screenshot`() {
+        assertTrue(EpubDirectActivationVisualPolicy.canNavigate(
+            requiresViewportContent = false,
+            requiresRenderableContent = true,
+            hasRenderableContent = true,
+            hasViewportContent = false,
+            expectedPageIndex = 1,
+            actualPageIndex = 1
+        ))
+        assertFalse(canCommit(hasViewportContent = false))
+    }
+
+    @Test
+    fun `generated text still waits for its requested visible page`() {
+        assertFalse(EpubDirectActivationVisualPolicy.canNavigate(
+            requiresViewportContent = true,
+            requiresRenderableContent = true,
+            hasRenderableContent = true,
+            hasViewportContent = false,
+            expectedPageIndex = 1,
+            actualPageIndex = 1
+        ))
+    }
+
+    @Test
+    fun `authored blank page cannot excuse a wrong logical target or missing document`() {
+        for ((hasDocument, actualPage) in listOf(true to 0, false to 1)) {
+            assertFalse(EpubDirectActivationVisualPolicy.canNavigate(
+                requiresViewportContent = false,
+                requiresRenderableContent = true,
+                hasRenderableContent = hasDocument,
+                hasViewportContent = false,
+                expectedPageIndex = 1,
+                actualPageIndex = actualPage
+            ))
+        }
+    }
+
+    @Test
+    fun `content chapter requires target page inside viewport`() {
+        assertTrue(canCommit())
+        assertFalse(canCommit(hasViewportContent = false))
+        assertFalse(canCommit(actualPageIndex = 2))
+        assertFalse(canCommit(hasRenderableContent = false))
+    }
+
+    @Test
+    fun `required chapter navigation cannot bypass viewport verification`() {
+        assertFalse(
+            canCommit(
+                hasViewportContent = false
+            )
+        )
+        assertFalse(
+            canCommit(
+                hasRenderableContent = false,
+                hasViewportContent = false,
+                actualPageIndex = 2
+            )
+        )
+    }
+
+    @Test
+    fun `empty reflowable chapter may commit without viewport rectangle`() {
+        assertTrue(
+            canCommit(
+                requiresRenderableContent = false,
+                hasRenderableContent = false,
+                hasViewportContent = false
+            )
+        )
+    }
+
+    @Test
+    fun `stable target page does not depend on vendor viewport probing`() {
+        assertTrue(
+            EpubDirectActivationVisualPolicy.hasStableTargetPage(
+                requiresRenderableContent = true,
+                hasRenderableContent = true,
+                expectedPageIndex = 4,
+                actualPageIndex = 4
+            )
+        )
+        assertFalse(
+            EpubDirectActivationVisualPolicy.hasStableTargetPage(
+                requiresRenderableContent = true,
+                hasRenderableContent = true,
+                expectedPageIndex = 4,
+                actualPageIndex = 3
+            )
+        )
+        assertFalse(
+            EpubDirectActivationVisualPolicy.hasStableTargetPage(
+                requiresRenderableContent = true,
+                hasRenderableContent = false,
+                expectedPageIndex = 4,
+                actualPageIndex = 4
+            )
+        )
+    }
+
+    private fun canCommit(
+        requiresRenderableContent: Boolean = true,
+        hasRenderableContent: Boolean = true,
+        hasViewportContent: Boolean = true,
+        expectedPageIndex: Int = 3,
+        actualPageIndex: Int = 3
+    ): Boolean {
+        return EpubDirectActivationVisualPolicy.canCommit(
+            requiresRenderableContent = requiresRenderableContent,
+            hasRenderableContent = hasRenderableContent,
+            hasViewportContent = hasViewportContent,
+            expectedPageIndex = expectedPageIndex,
+            actualPageIndex = actualPageIndex
+        )
+    }
+}

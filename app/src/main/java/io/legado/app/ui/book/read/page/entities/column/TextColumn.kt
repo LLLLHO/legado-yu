@@ -1,1 +1,73 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLmNvbHVtbgoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuUmVhZEJvb2tDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLlRoZW1lU3RvcmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuQ29udGVudFRleHRWaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLlRleHRMaW5lCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLlRleHRMaW5lLkNvbXBhbmlvbi5lbXB0eVRleHRMaW5lCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLnByb3ZpZGVyLkNoYXB0ZXJQcm92aWRlcgoKLyoqCiAqIOaWh+Wtl+WIlwogKi8KQEtlZXAKZGF0YSBjbGFzcyBUZXh0Q29sdW1uKAogICAgb3ZlcnJpZGUgdmFyIHN0YXJ0OiBGbG9hdCwKICAgIG92ZXJyaWRlIHZhciBlbmQ6IEZsb2F0LAogICAgb3ZlcnJpZGUgdmFsIGNoYXJEYXRhOiBTdHJpbmcsCikgOiBUZXh0QmFzZUNvbHVtbiB7CgogICAgb3ZlcnJpZGUgdmFyIHRleHRMaW5lOiBUZXh0TGluZSA9IGVtcHR5VGV4dExpbmUKCiAgICBvdmVycmlkZSB2YXIgc2VsZWN0ZWQ6IEJvb2xlYW4gPSBmYWxzZQogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICBpZiAoZmllbGQgIT0gdmFsdWUpIHsKICAgICAgICAgICAgICAgIHRleHRMaW5lLmludmFsaWRhdGUoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGZpZWxkID0gdmFsdWUKICAgICAgICB9CiAgICBvdmVycmlkZSB2YXIgaXNTZWFyY2hSZXN1bHQ6IEJvb2xlYW4gPSBmYWxzZQogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICBpZiAoZmllbGQgIT0gdmFsdWUpIHsKICAgICAgICAgICAgICAgIHRleHRMaW5lLmludmFsaWRhdGUoKQogICAgICAgICAgICAgICAgaWYgKHZhbHVlKSB7CiAgICAgICAgICAgICAgICAgICAgdGV4dExpbmUuc2VhcmNoUmVzdWx0Q29sdW1uQ291bnQrKwogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICB0ZXh0TGluZS5zZWFyY2hSZXN1bHRDb2x1bW5Db3VudC0tCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZmllbGQgPSB2YWx1ZQogICAgICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZHJhdyh2aWV3OiBDb250ZW50VGV4dFZpZXcsIGNhbnZhczogQ2FudmFzKSB7CiAgICAgICAgdmFsIHRleHRQYWludCA9IGlmICh0ZXh0TGluZS5pc1RpdGxlKSB7CiAgICAgICAgICAgIENoYXB0ZXJQcm92aWRlci50aXRsZVBhaW50CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQ2hhcHRlclByb3ZpZGVyLmNvbnRlbnRQYWludAogICAgICAgIH0KICAgICAgICB2YWwgdGV4dENvbG9yID0gaWYgKHRleHRMaW5lLmlzUmVhZEFsb3VkIHx8IGlzU2VhcmNoUmVzdWx0KSB7CiAgICAgICAgICAgIFJlYWRCb29rQ29uZmlnLnRleHRBY2NlbnRDb2xvcgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIFJlYWRCb29rQ29uZmlnLnRleHRDb2xvcgogICAgICAgIH0KICAgICAgICB2YWwgZW5hYmxlUGFwZXJJbmsgPSAhdGV4dExpbmUuaXNSZWFkQWxvdWQgJiYgIWlzU2VhcmNoUmVzdWx0CiAgICAgICAgaWYgKHRleHRQYWludC5jb2xvciAhPSB0ZXh0Q29sb3IpIHsKICAgICAgICAgICAgdGV4dFBhaW50LmNvbG9yID0gdGV4dENvbG9yCiAgICAgICAgfQogICAgICAgIHZhbCB5ID0gdGV4dExpbmUubGluZUJhc2UgLSB0ZXh0TGluZS5saW5lVG9wCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlZBTklMTEFfSUNFX0NSRUFNKSB7CiAgICAgICAgICAgIHZhbCBsZXR0ZXJTcGFjaW5nID0gdGV4dFBhaW50LmxldHRlclNwYWNpbmcgKiB0ZXh0UGFpbnQudGV4dFNpemUKICAgICAgICAgICAgdmFsIGxldHRlclNwYWNpbmdIYWxmID0gbGV0dGVyU3BhY2luZyAqIDAuNWYKICAgICAgICAgICAgdmlldy5kcmF3VGV4dFdpdGhQYXBlckluayhjYW52YXMsIGNoYXJEYXRhLCBzdGFydCArIGxldHRlclNwYWNpbmdIYWxmLCB5LCB0ZXh0UGFpbnQsIGVuYWJsZVBhcGVySW5rKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZpZXcuZHJhd1RleHRXaXRoUGFwZXJJbmsoY2FudmFzLCBjaGFyRGF0YSwgc3RhcnQsIHksIHRleHRQYWludCwgZW5hYmxlUGFwZXJJbmspCiAgICAgICAgfQogICAgICAgIGlmIChzZWxlY3RlZCkgewogICAgICAgICAgICB2aWV3LmRyYXdTZWxlY3RlZFJlY3QoY2FudmFzLCBzdGFydCwgMGYsIGVuZCwgdGV4dExpbmUuaGVpZ2h0KQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.ui.book.read.page.entities.column
+
+import android.graphics.Canvas
+import android.os.Build
+import androidx.annotation.Keep
+import io.legado.app.help.config.ReadBookConfig
+import io.legado.app.lib.theme.ThemeStore
+import io.legado.app.ui.book.read.page.ContentTextView
+import io.legado.app.ui.book.read.page.entities.TextLine
+import io.legado.app.ui.book.read.page.entities.TextLine.Companion.emptyTextLine
+import io.legado.app.ui.book.read.page.provider.ChapterProvider
+
+/**
+ * 文字列
+ */
+@Keep
+data class TextColumn(
+    override var start: Float,
+    override var end: Float,
+    override val charData: String,
+) : TextBaseColumn {
+
+    override var textLine: TextLine = emptyTextLine
+
+    override var selected: Boolean = false
+        set(value) {
+            if (field != value) {
+                textLine.invalidate()
+            }
+            field = value
+        }
+    override var isSearchResult: Boolean = false
+        set(value) {
+            if (field != value) {
+                textLine.invalidate()
+                if (value) {
+                    textLine.searchResultColumnCount++
+                } else {
+                    textLine.searchResultColumnCount--
+                }
+            }
+            field = value
+        }
+
+    override fun draw(view: ContentTextView, canvas: Canvas) {
+        val textPaint = if (textLine.isTitle) {
+            ChapterProvider.titlePaint
+        } else {
+            ChapterProvider.contentPaint
+        }
+        val textColor = if (textLine.isReadAloud || isSearchResult) {
+            ReadBookConfig.textAccentColor
+        } else {
+            ReadBookConfig.textColor
+        }
+        val enablePaperInk = !textLine.isReadAloud && !isSearchResult
+        if (textPaint.color != textColor) {
+            textPaint.color = textColor
+        }
+        val y = textLine.lineBase - textLine.lineTop
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.VANILLA_ICE_CREAM) {
+            val letterSpacing = textPaint.letterSpacing * textPaint.textSize
+            val letterSpacingHalf = letterSpacing * 0.5f
+            view.drawTextWithPaperInk(canvas, charData, start + letterSpacingHalf, y, textPaint, enablePaperInk)
+        } else {
+            view.drawTextWithPaperInk(canvas, charData, start, y, textPaint, enablePaperInk)
+        }
+        if (selected) {
+            view.drawSelectedRect(canvas, start, 0f, end, textLine.height)
+        }
+    }
+
+}

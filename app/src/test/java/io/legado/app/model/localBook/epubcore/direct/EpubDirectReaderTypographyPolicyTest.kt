@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViRGlyZWN0UmVhZGVyVHlwb2dyYXBoeVBvbGljeVRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYG9ubHkgb3JkaW5hcnkgcmVmbG93YWJsZSBkb2N1bWVudHMgYWNjZXB0IHJlYWRlciB0eXBvZ3JhcGh5YCgpIHsKICAgICAgICB2YWwgb3JkaW5hcnkgPSBFcHViRGlyZWN0UmVhZGVyVHlwb2dyYXBoeVBvbGljeS5JbnB1dChFcHViRGlyZWN0TGF5b3V0TW9kZS5SRUZMT1dBQkxFKQogICAgICAgIGFzc2VydFRydWUoRXB1YkRpcmVjdFJlYWRlclR5cG9ncmFwaHlQb2xpY3kuaXNTdXBwb3J0ZWQob3JkaW5hcnkpKQoKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0UmVhZGVyVHlwb2dyYXBoeVBvbGljeS5pc1N1cHBvcnRlZChvcmRpbmFyeS5jb3B5KGZ1bGxQYWdlQXJ0d29yayA9IHRydWUpKSkKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0UmVhZGVyVHlwb2dyYXBoeVBvbGljeS5pc1N1cHBvcnRlZChvcmRpbmFyeS5jb3B5KGltcGxpY2l0U2luZ2xlUGFnZSA9IHRydWUpKSkKICAgICAgICBhc3NlcnRGYWxzZShFcHViRGlyZWN0UmVhZGVyVHlwb2dyYXBoeVBvbGljeS5pc1N1cHBvcnRlZChvcmRpbmFyeS5jb3B5KGR1b2thbkdhbGxlcnkgPSB0cnVlKSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YkRpcmVjdFJlYWRlclR5cG9ncmFwaHlQb2xpY3kuaXNTdXBwb3J0ZWQob3JkaW5hcnkuY29weShzY3JpcHRlZCA9IHRydWUpKSkKICAgICAgICBhc3NlcnRGYWxzZSgKICAgICAgICAgICAgRXB1YkRpcmVjdFJlYWRlclR5cG9ncmFwaHlQb2xpY3kuaXNTdXBwb3J0ZWQoCiAgICAgICAgICAgICAgICBvcmRpbmFyeS5jb3B5KGxheW91dE1vZGUgPSBFcHViRGlyZWN0TGF5b3V0TW9kZS5QVUJMSVNIRVJfU1RZTEVEKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViRGlyZWN0UmVhZGVyVHlwb2dyYXBoeVBvbGljeS5pc1N1cHBvcnRlZCgKICAgICAgICAgICAgICAgIG9yZGluYXJ5LmNvcHkobGF5b3V0TW9kZSA9IEVwdWJEaXJlY3RMYXlvdXRNb2RlLkZJWEVEKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.direct
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectReaderTypographyPolicyTest {
+
+    @Test
+    fun `only ordinary reflowable documents accept reader typography`() {
+        val ordinary = EpubDirectReaderTypographyPolicy.Input(EpubDirectLayoutMode.REFLOWABLE)
+        assertTrue(EpubDirectReaderTypographyPolicy.isSupported(ordinary))
+
+        assertFalse(EpubDirectReaderTypographyPolicy.isSupported(ordinary.copy(fullPageArtwork = true)))
+        assertFalse(EpubDirectReaderTypographyPolicy.isSupported(ordinary.copy(implicitSinglePage = true)))
+        assertFalse(EpubDirectReaderTypographyPolicy.isSupported(ordinary.copy(duokanGallery = true)))
+        assertFalse(EpubDirectReaderTypographyPolicy.isSupported(ordinary.copy(scripted = true)))
+        assertFalse(
+            EpubDirectReaderTypographyPolicy.isSupported(
+                ordinary.copy(layoutMode = EpubDirectLayoutMode.PUBLISHER_STYLED)
+            )
+        )
+        assertFalse(
+            EpubDirectReaderTypographyPolicy.isSupported(
+                ordinary.copy(layoutMode = EpubDirectLayoutMode.FIXED)
+            )
+        )
+    }
+}

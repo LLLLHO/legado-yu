@@ -1,1 +1,164 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi5kb21haW47CgoKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uTm9uTnVsbDsKCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwoKaW1wb3J0IG1lLmFnMnMudW1kbGliLnRvb2wuVW1kVXRpbHM7CmltcG9ydCBtZS5hZzJzLnVtZGxpYi50b29sLldyYXBPdXRwdXRTdHJlYW07CgovKioKICogSGVhZGVyIG9mIFVNRCBmaWxlLgogKiBJdCBpbmNsdWRlcyBhIGxvdCBvZiBwcm9wZXJ0aWVzIG9mIGhlYWRlci4KICogQWxsIHRoZSBwcm9wZXJ0aWVzIGFyZSBTdHJpbmcgdHlwZS4KICoKICogQGF1dGhvciBSYXkgTGlhbmcgKGxpYW5nZ3Vhbmh1aUBxcS5jb20pCiAqIDIwMDktMTItMjAKICovCnB1YmxpYyBjbGFzcyBVbWRIZWFkZXIgewogICAgcHVibGljIGJ5dGUgZ2V0VW1kVHlwZSgpIHsKICAgICAgICByZXR1cm4gdW1kVHlwZTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRVbWRUeXBlKGJ5dGUgdW1kVHlwZSkgewogICAgICAgIHRoaXMudW1kVHlwZSA9IHVtZFR5cGU7CiAgICB9CgogICAgcHJpdmF0ZSBieXRlIHVtZFR5cGU7CiAgICBwcml2YXRlIFN0cmluZyB0aXRsZTsKCiAgICBwcml2YXRlIFN0cmluZyBhdXRob3I7CgogICAgcHJpdmF0ZSBTdHJpbmcgeWVhcjsKCiAgICBwcml2YXRlIFN0cmluZyBtb250aDsKCiAgICBwcml2YXRlIFN0cmluZyBkYXk7CgogICAgcHJpdmF0ZSBTdHJpbmcgYm9va1R5cGU7CgogICAgcHJpdmF0ZSBTdHJpbmcgYm9va01hbjsKCiAgICBwcml2YXRlIFN0cmluZyBzaG9wS2VlcGVyOwogICAgcHJpdmF0ZSBmaW5hbCBzdGF0aWMgYnl0ZSBCX3R5cGVfdW1kID0gKGJ5dGUpIDB4MDE7CiAgICBwcml2YXRlIGZpbmFsIHN0YXRpYyBieXRlIEJfdHlwZV90aXRsZSA9IChieXRlKSAweDAyOwogICAgcHJpdmF0ZSBmaW5hbCBzdGF0aWMgYnl0ZSBCX3R5cGVfYXV0aG9yID0gKGJ5dGUpIDB4MDM7CiAgICBwcml2YXRlIGZpbmFsIHN0YXRpYyBieXRlIEJfdHlwZV95ZWFyID0gKGJ5dGUpIDB4MDQ7CiAgICBwcml2YXRlIGZpbmFsIHN0YXRpYyBieXRlIEJfdHlwZV9tb250aCA9IChieXRlKSAweDA1OwogICAgcHJpdmF0ZSBmaW5hbCBzdGF0aWMgYnl0ZSBCX3R5cGVfZGF5ID0gKGJ5dGUpIDB4MDY7CiAgICBwcml2YXRlIGZpbmFsIHN0YXRpYyBieXRlIEJfdHlwZV9ib29rVHlwZSA9IChieXRlKSAweDA3OwogICAgcHJpdmF0ZSBmaW5hbCBzdGF0aWMgYnl0ZSBCX3R5cGVfYm9va01hbiA9IChieXRlKSAweDA4OwogICAgcHJpdmF0ZSBmaW5hbCBzdGF0aWMgYnl0ZSBCX3R5cGVfc2hvcEtlZXBlciA9IChieXRlKSAweDA5OwoKICAgIHB1YmxpYyB2b2lkIGJ1aWxkSGVhZGVyKFdyYXBPdXRwdXRTdHJlYW0gd29zKSB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIHdvcy53cml0ZUJ5dGVzKDB4ODksIDB4OWIsIDB4OWEsIDB4ZGUpOyAvLyBVTUQgZmlsZSB0eXBlIGZsYWdzCiAgICAgICAgd29zLndyaXRlQnl0ZSgnIycpOwogICAgICAgIHdvcy53cml0ZUJ5dGVzKDB4MDEsIDB4MDAsIDB4MDAsIDB4MDgpOyAvLyBVbmtub3duCiAgICAgICAgd29zLndyaXRlQnl0ZSgweDAxKTsgLy8weDAxIGlzIHRleHQgdHlwZTsgd2hpbGUgMHgwMiBpcyBJbWFnZSB0eXBlLgogICAgICAgIHdvcy53cml0ZUJ5dGVzKFVtZFV0aWxzLmdlblJhbmRvbUJ5dGVzKDIpKTsgLy9yYW5kb20gbnVtYmVyCgogICAgICAgIC8vIHN0YXJ0IHByb3BlcnRpZXMgb3V0cHV0CiAgICAgICAgYnVpbGRUeXBlKHdvcywgQl90eXBlX3RpdGxlLCBnZXRUaXRsZSgpKTsKICAgICAgICBidWlsZFR5cGUod29zLCBCX3R5cGVfYXV0aG9yLCBnZXRBdXRob3IoKSk7CiAgICAgICAgYnVpbGRUeXBlKHdvcywgQl90eXBlX3llYXIsIGdldFllYXIoKSk7CiAgICAgICAgYnVpbGRUeXBlKHdvcywgQl90eXBlX21vbnRoLCBnZXRNb250aCgpKTsKICAgICAgICBidWlsZFR5cGUod29zLCBCX3R5cGVfZGF5LCBnZXREYXkoKSk7CiAgICAgICAgYnVpbGRUeXBlKHdvcywgQl90eXBlX2Jvb2tUeXBlLCBnZXRCb29rVHlwZSgpKTsKICAgICAgICBidWlsZFR5cGUod29zLCBCX3R5cGVfYm9va01hbiwgZ2V0Qm9va01hbigpKTsKICAgICAgICBidWlsZFR5cGUod29zLCBCX3R5cGVfc2hvcEtlZXBlciwgZ2V0U2hvcEtlZXBlcigpKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBidWlsZFR5cGUoV3JhcE91dHB1dFN0cmVhbSB3b3MsIGJ5dGUgdHlwZSwgU3RyaW5nIGNvbnRlbnQpIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgaWYgKGNvbnRlbnQgPT0gbnVsbCB8fCBjb250ZW50Lmxlbmd0aCgpID09IDApIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KCiAgICAgICAgd29zLndyaXRlQnl0ZXMoJyMnLCB0eXBlLCAwLCAwKTsKCiAgICAgICAgYnl0ZVtdIHRlbXAgPSBVbWRVdGlscy5zdHJpbmdUb1VuaWNvZGVCeXRlcyhjb250ZW50KTsKICAgICAgICB3b3Mud3JpdGVCeXRlKHRlbXAubGVuZ3RoICsgNSk7CiAgICAgICAgd29zLndyaXRlKHRlbXApOwogICAgfQoKCiAgICBwdWJsaWMgU3RyaW5nIGdldFRpdGxlKCkgewogICAgICAgIHJldHVybiB0aXRsZTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRUaXRsZShTdHJpbmcgdGl0bGUpIHsKICAgICAgICB0aGlzLnRpdGxlID0gdGl0bGU7CiAgICB9CgogICAgcHVibGljIFN0cmluZyBnZXRBdXRob3IoKSB7CiAgICAgICAgcmV0dXJuIGF1dGhvcjsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRBdXRob3IoU3RyaW5nIGF1dGhvcikgewogICAgICAgIHRoaXMuYXV0aG9yID0gYXV0aG9yOwogICAgfQoKICAgIHB1YmxpYyBTdHJpbmcgZ2V0Qm9va01hbigpIHsKICAgICAgICByZXR1cm4gYm9va01hbjsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRCb29rTWFuKFN0cmluZyBib29rTWFuKSB7CiAgICAgICAgdGhpcy5ib29rTWFuID0gYm9va01hbjsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldFNob3BLZWVwZXIoKSB7CiAgICAgICAgcmV0dXJuIHNob3BLZWVwZXI7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0U2hvcEtlZXBlcihTdHJpbmcgc2hvcEtlZXBlcikgewogICAgICAgIHRoaXMuc2hvcEtlZXBlciA9IHNob3BLZWVwZXI7CiAgICB9CgogICAgcHVibGljIFN0cmluZyBnZXRZZWFyKCkgewogICAgICAgIHJldHVybiB5ZWFyOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldFllYXIoU3RyaW5nIHllYXIpIHsKICAgICAgICB0aGlzLnllYXIgPSB5ZWFyOwogICAgfQoKICAgIHB1YmxpYyBTdHJpbmcgZ2V0TW9udGgoKSB7CiAgICAgICAgcmV0dXJuIG1vbnRoOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldE1vbnRoKFN0cmluZyBtb250aCkgewogICAgICAgIHRoaXMubW9udGggPSBtb250aDsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldERheSgpIHsKICAgICAgICByZXR1cm4gZGF5OwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldERheShTdHJpbmcgZGF5KSB7CiAgICAgICAgdGhpcy5kYXkgPSBkYXk7CiAgICB9CgogICAgcHVibGljIFN0cmluZyBnZXRCb29rVHlwZSgpIHsKICAgICAgICByZXR1cm4gYm9va1R5cGU7CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0Qm9va1R5cGUoU3RyaW5nIGJvb2tUeXBlKSB7CiAgICAgICAgdGhpcy5ib29rVHlwZSA9IGJvb2tUeXBlOwogICAgfQoKICAgIEBPdmVycmlkZQogICAgQE5vbk51bGwKICAgIHB1YmxpYyBTdHJpbmcgdG9TdHJpbmcoKSB7CiAgICAgICAgcmV0dXJuICJVbWRIZWFkZXJ7IiArCiAgICAgICAgICAgICAgICAidW1kVHlwZT0iICsgdW1kVHlwZSArCiAgICAgICAgICAgICAgICAiLCB0aXRsZT0nIiArIHRpdGxlICsgJ1wnJyArCiAgICAgICAgICAgICAgICAiLCBhdXRob3I9JyIgKyBhdXRob3IgKyAnXCcnICsKICAgICAgICAgICAgICAgICIsIHllYXI9JyIgKyB5ZWFyICsgJ1wnJyArCiAgICAgICAgICAgICAgICAiLCBtb250aD0nIiArIG1vbnRoICsgJ1wnJyArCiAgICAgICAgICAgICAgICAiLCBkYXk9JyIgKyBkYXkgKyAnXCcnICsKICAgICAgICAgICAgICAgICIsIGJvb2tUeXBlPSciICsgYm9va1R5cGUgKyAnXCcnICsKICAgICAgICAgICAgICAgICIsIGJvb2tNYW49JyIgKyBib29rTWFuICsgJ1wnJyArCiAgICAgICAgICAgICAgICAiLCBzaG9wS2VlcGVyPSciICsgc2hvcEtlZXBlciArICdcJycgKwogICAgICAgICAgICAgICAgJ30nOwogICAgfQp9Cg==
+package me.ag2s.umdlib.domain;
+
+
+import androidx.annotation.NonNull;
+
+import java.io.IOException;
+
+import me.ag2s.umdlib.tool.UmdUtils;
+import me.ag2s.umdlib.tool.WrapOutputStream;
+
+/**
+ * Header of UMD file.
+ * It includes a lot of properties of header.
+ * All the properties are String type.
+ *
+ * @author Ray Liang (liangguanhui@qq.com)
+ * 2009-12-20
+ */
+public class UmdHeader {
+    public byte getUmdType() {
+        return umdType;
+    }
+
+    public void setUmdType(byte umdType) {
+        this.umdType = umdType;
+    }
+
+    private byte umdType;
+    private String title;
+
+    private String author;
+
+    private String year;
+
+    private String month;
+
+    private String day;
+
+    private String bookType;
+
+    private String bookMan;
+
+    private String shopKeeper;
+    private final static byte B_type_umd = (byte) 0x01;
+    private final static byte B_type_title = (byte) 0x02;
+    private final static byte B_type_author = (byte) 0x03;
+    private final static byte B_type_year = (byte) 0x04;
+    private final static byte B_type_month = (byte) 0x05;
+    private final static byte B_type_day = (byte) 0x06;
+    private final static byte B_type_bookType = (byte) 0x07;
+    private final static byte B_type_bookMan = (byte) 0x08;
+    private final static byte B_type_shopKeeper = (byte) 0x09;
+
+    public void buildHeader(WrapOutputStream wos) throws IOException {
+        wos.writeBytes(0x89, 0x9b, 0x9a, 0xde); // UMD file type flags
+        wos.writeByte('#');
+        wos.writeBytes(0x01, 0x00, 0x00, 0x08); // Unknown
+        wos.writeByte(0x01); //0x01 is text type; while 0x02 is Image type.
+        wos.writeBytes(UmdUtils.genRandomBytes(2)); //random number
+
+        // start properties output
+        buildType(wos, B_type_title, getTitle());
+        buildType(wos, B_type_author, getAuthor());
+        buildType(wos, B_type_year, getYear());
+        buildType(wos, B_type_month, getMonth());
+        buildType(wos, B_type_day, getDay());
+        buildType(wos, B_type_bookType, getBookType());
+        buildType(wos, B_type_bookMan, getBookMan());
+        buildType(wos, B_type_shopKeeper, getShopKeeper());
+    }
+
+    public void buildType(WrapOutputStream wos, byte type, String content) throws IOException {
+        if (content == null || content.length() == 0) {
+            return;
+        }
+
+        wos.writeBytes('#', type, 0, 0);
+
+        byte[] temp = UmdUtils.stringToUnicodeBytes(content);
+        wos.writeByte(temp.length + 5);
+        wos.write(temp);
+    }
+
+
+    public String getTitle() {
+        return title;
+    }
+
+    public void setTitle(String title) {
+        this.title = title;
+    }
+
+    public String getAuthor() {
+        return author;
+    }
+
+    public void setAuthor(String author) {
+        this.author = author;
+    }
+
+    public String getBookMan() {
+        return bookMan;
+    }
+
+    public void setBookMan(String bookMan) {
+        this.bookMan = bookMan;
+    }
+
+    public String getShopKeeper() {
+        return shopKeeper;
+    }
+
+    public void setShopKeeper(String shopKeeper) {
+        this.shopKeeper = shopKeeper;
+    }
+
+    public String getYear() {
+        return year;
+    }
+
+    public void setYear(String year) {
+        this.year = year;
+    }
+
+    public String getMonth() {
+        return month;
+    }
+
+    public void setMonth(String month) {
+        this.month = month;
+    }
+
+    public String getDay() {
+        return day;
+    }
+
+    public void setDay(String day) {
+        this.day = day;
+    }
+
+    public String getBookType() {
+        return bookType;
+    }
+
+    public void setBookType(String bookType) {
+        this.bookType = bookType;
+    }
+
+    @Override
+    @NonNull
+    public String toString() {
+        return "UmdHeader{" +
+                "umdType=" + umdType +
+                ", title='" + title + '\'' +
+                ", author='" + author + '\'' +
+                ", year='" + year + '\'' +
+                ", month='" + month + '\'' +
+                ", day='" + day + '\'' +
+                ", bookType='" + bookType + '\'' +
+                ", bookMan='" + bookMan + '\'' +
+                ", shopKeeper='" + shopKeeper + '\'' +
+                '}';
+    }
+}

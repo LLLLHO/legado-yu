@@ -1,1 +1,90 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnZpZGVvCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQm9va1NvdXJjZVR5cGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQm9va1R5cGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5TZWFyY2hCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5hZGRUeXBlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5pc05vdFNoZWxmCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLndlYkJvb2suV2ViQm9vawppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMuSU8KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zeW5jLlNlbWFwaG9yZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMud2l0aFBlcm1pdAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuQ29uY3VycmVudEhhc2hNYXAKCm9iamVjdCBWaWRlb0Jvb2tQcmVsb2FkZXIgewoKICAgIHByaXZhdGUgY29uc3QgdmFsIERFRkFVTFRfTUFYX1BSRUxPQUQgPSA0CiAgICBwcml2YXRlIHZhbCBydW5uaW5nS2V5cyA9IENvbmN1cnJlbnRIYXNoTWFwLm5ld0tleVNldDxTdHJpbmc+KCkKICAgIHByaXZhdGUgdmFsIHByZWxvYWRTZW1hcGhvcmUgPSBTZW1hcGhvcmUoREVGQVVMVF9NQVhfUFJFTE9BRCkKCiAgICBmdW4gcHJlbG9hZFNlYXJjaEJvb2tzKAogICAgICAgIHNjb3BlOiBDb3JvdXRpbmVTY29wZSwKICAgICAgICBib29rczogTGlzdDxTZWFyY2hCb29rPiwKICAgICAgICBtYXhDb3VudDogSW50ID0gREVGQVVMVF9NQVhfUFJFTE9BRAogICAgKSB7CiAgICAgICAgYm9va3MuYXNTZXF1ZW5jZSgpCiAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5ib29rVXJsLmlzTm90QmxhbmsoKSAmJiBpdC5vcmlnaW4uaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgLnRha2UobWF4Q291bnQuY29lcmNlQXRMZWFzdCgxKSAqIDMpCiAgICAgICAgICAgIC5mb3JFYWNoIHsgcHJlbG9hZChzY29wZSwgaXQpIH0KICAgIH0KCiAgICBmdW4gcHJlbG9hZChzY29wZTogQ29yb3V0aW5lU2NvcGUsIHNlYXJjaEJvb2s6IFNlYXJjaEJvb2spIHsKICAgICAgICB2YWwga2V5ID0gIiR7c2VhcmNoQm9vay5vcmlnaW59fCR7c2VhcmNoQm9vay5ib29rVXJsfSIKICAgICAgICBpZiAoIXJ1bm5pbmdLZXlzLmFkZChrZXkpKSByZXR1cm4KICAgICAgICBzY29wZS5sYXVuY2goSU8pIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIHByZWxvYWRTZW1hcGhvcmUud2l0aFBlcm1pdCB7CiAgICAgICAgICAgICAgICAgICAgcHJlbG9hZEF3YWl0KHNlYXJjaEJvb2spCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gY2F0Y2ggKGU6IENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgdGhyb3cgZQogICAgICAgICAgICB9IGNhdGNoIChlOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoIlZpZGVvIHRvYyBwcmVsb2FkIGZhaWxlZDogJHtzZWFyY2hCb29rLm5hbWV9XG4ke2UubG9jYWxpemVkTWVzc2FnZX0iLCBlKQogICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgcnVubmluZ0tleXMucmVtb3ZlKGtleSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHByZWxvYWRBd2FpdChzZWFyY2hCb29rOiBTZWFyY2hCb29rKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKHNlYXJjaEJvb2suYm9va1VybC5pc0JsYW5rKCkgfHwgc2VhcmNoQm9vay5vcmlnaW4uaXNCbGFuaygpKSByZXR1cm4gZmFsc2UKICAgICAgICBpZiAoYXBwRGIuYm9va0NoYXB0ZXJEYW8uZ2V0Q2hhcHRlckxpc3Qoc2VhcmNoQm9vay5ib29rVXJsKS5pc05vdEVtcHR5KCkpIHJldHVybiB0cnVlCiAgICAgICAgdmFsIHNvdXJjZSA9IGFwcERiLmJvb2tTb3VyY2VEYW8uZ2V0Qm9va1NvdXJjZShzZWFyY2hCb29rLm9yaWdpbikgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgaWYgKHNvdXJjZS5ib29rU291cmNlVHlwZSAhPSBCb29rU291cmNlVHlwZS52aWRlbyAmJiAoc2VhcmNoQm9vay50eXBlIGFuZCBCb29rVHlwZS52aWRlbykgPD0gMCkgewogICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICB9CiAgICAgICAgdmFsIHN0b3JlZCA9IGFwcERiLmJvb2tEYW8uZ2V0Qm9vayhzZWFyY2hCb29rLmJvb2tVcmwpCiAgICAgICAgdmFsIGluQm9va3NoZWxmID0gc3RvcmVkPy5pc05vdFNoZWxmID09IGZhbHNlCiAgICAgICAgdmFsIGJvb2sgPSBzdG9yZWQgPzogc2VhcmNoQm9vay50b0Jvb2soKQogICAgICAgIHZhbCByZXNvbHZlZEJvb2sgPSBsb2FkSW5mb0lmTmVlZGVkKGJvb2spCiAgICAgICAgdmFsIGNoYXB0ZXJzID0gV2ViQm9vay5nZXRDaGFwdGVyTGlzdEF3YWl0KAogICAgICAgICAgICBib29rU291cmNlID0gc291cmNlLAogICAgICAgICAgICBib29rID0gcmVzb2x2ZWRCb29rLAogICAgICAgICAgICBydW5QZXJKcyA9IGluQm9va3NoZWxmLAogICAgICAgICAgICBpc0Zyb21Cb29rSW5mbyA9IHRydWUKICAgICAgICApLmdldE9yVGhyb3coKQogICAgICAgIGlmIChjaGFwdGVycy5pc0VtcHR5KCkpIHJldHVybiBmYWxzZQogICAgICAgIGlmICghaW5Cb29rc2hlbGYpIHsKICAgICAgICAgICAgcmVzb2x2ZWRCb29rLmFkZFR5cGUoQm9va1R5cGUubm90U2hlbGYpCiAgICAgICAgfQogICAgICAgIHJlc29sdmVkQm9vay5zYXZlKCkKICAgICAgICBhcHBEYi5ib29rQ2hhcHRlckRhby5kZWxCeUJvb2socmVzb2x2ZWRCb29rLmJvb2tVcmwpCiAgICAgICAgYXBwRGIuYm9va0NoYXB0ZXJEYW8uaW5zZXJ0KCpjaGFwdGVycy50b1R5cGVkQXJyYXkoKSkKICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gbG9hZEluZm9JZk5lZWRlZChib29rOiBCb29rKTogQm9vayB7CiAgICAgICAgdmFsIHNvdXJjZSA9IGFwcERiLmJvb2tTb3VyY2VEYW8uZ2V0Qm9va1NvdXJjZShib29rLm9yaWdpbikgPzogcmV0dXJuIGJvb2sKICAgICAgICByZXR1cm4gaWYgKGJvb2sudG9jVXJsLmlzQmxhbmsoKSkgewogICAgICAgICAgICBXZWJCb29rLmdldEJvb2tJbmZvQXdhaXQoc291cmNlLCBib29rLCBjYW5SZU5hbWUgPSBmYWxzZSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBib29rCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.ui.video
+
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.BookSourceType
+import io.legado.app.constant.BookType
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.SearchBook
+import io.legado.app.help.book.addType
+import io.legado.app.help.book.isNotShelf
+import io.legado.app.model.webBook.WebBook
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Semaphore
+import kotlinx.coroutines.sync.withPermit
+import java.util.concurrent.ConcurrentHashMap
+
+object VideoBookPreloader {
+
+    private const val DEFAULT_MAX_PRELOAD = 4
+    private val runningKeys = ConcurrentHashMap.newKeySet<String>()
+    private val preloadSemaphore = Semaphore(DEFAULT_MAX_PRELOAD)
+
+    fun preloadSearchBooks(
+        scope: CoroutineScope,
+        books: List<SearchBook>,
+        maxCount: Int = DEFAULT_MAX_PRELOAD
+    ) {
+        books.asSequence()
+            .filter { it.bookUrl.isNotBlank() && it.origin.isNotBlank() }
+            .take(maxCount.coerceAtLeast(1) * 3)
+            .forEach { preload(scope, it) }
+    }
+
+    fun preload(scope: CoroutineScope, searchBook: SearchBook) {
+        val key = "${searchBook.origin}|${searchBook.bookUrl}"
+        if (!runningKeys.add(key)) return
+        scope.launch(IO) {
+            try {
+                preloadSemaphore.withPermit {
+                    preloadAwait(searchBook)
+                }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Throwable) {
+                AppLog.put("Video toc preload failed: ${searchBook.name}\n${e.localizedMessage}", e)
+            } finally {
+                runningKeys.remove(key)
+            }
+        }
+    }
+
+    private suspend fun preloadAwait(searchBook: SearchBook): Boolean {
+        if (searchBook.bookUrl.isBlank() || searchBook.origin.isBlank()) return false
+        if (appDb.bookChapterDao.getChapterList(searchBook.bookUrl).isNotEmpty()) return true
+        val source = appDb.bookSourceDao.getBookSource(searchBook.origin) ?: return false
+        if (source.bookSourceType != BookSourceType.video && (searchBook.type and BookType.video) <= 0) {
+            return false
+        }
+        val stored = appDb.bookDao.getBook(searchBook.bookUrl)
+        val inBookshelf = stored?.isNotShelf == false
+        val book = stored ?: searchBook.toBook()
+        val resolvedBook = loadInfoIfNeeded(book)
+        val chapters = WebBook.getChapterListAwait(
+            bookSource = source,
+            book = resolvedBook,
+            runPerJs = inBookshelf,
+            isFromBookInfo = true
+        ).getOrThrow()
+        if (chapters.isEmpty()) return false
+        if (!inBookshelf) {
+            resolvedBook.addType(BookType.notShelf)
+        }
+        resolvedBook.save()
+        appDb.bookChapterDao.delByBook(resolvedBook.bookUrl)
+        appDb.bookChapterDao.insert(*chapters.toTypedArray())
+        return true
+    }
+
+    private suspend fun loadInfoIfNeeded(book: Book): Book {
+        val source = appDb.bookSourceDao.getBookSource(book.origin) ?: return book
+        return if (book.tocUrl.isBlank()) {
+            WebBook.getBookInfoAwait(source, book, canReName = false)
+        } else {
+            book
+        }
+    }
+}

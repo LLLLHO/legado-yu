@@ -1,1 +1,30 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKCkBFbnRpdHkoCiAgICB0YWJsZU5hbWUgPSAicmVhZF9hbG91ZF9zcGVha2VyX2dyb3VwcyIsCiAgICBpbmRpY2VzID0gWwogICAgICAgIEluZGV4KHZhbHVlID0gWyJlbmFibGVkIiwgInNvcnRPcmRlciIsICJpZCJdKSwKICAgICAgICBJbmRleCh2YWx1ZSA9IFsic29ydE9yZGVyIiwgImlkIl0pCiAgICBdCikKZGF0YSBjbGFzcyBSZWFkQWxvdWRTcGVha2VyR3JvdXAoCiAgICBAUHJpbWFyeUtleShhdXRvR2VuZXJhdGUgPSB0cnVlKQogICAgdmFsIGlkOiBMb25nID0gMEwsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBuYW1lOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIxIikKICAgIHZhbCBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhbCBzb3J0T3JkZXI6IEludCA9IDAsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgY3JlYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCksCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgdXBkYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKKSB7CiAgICBmdW4gZGlzcGxheU5hbWUoKTogU3RyaW5nID0gbmFtZS5pZkJsYW5rIHsgIuacquWRveWQjeWIhue7hCIgfQp9Cg==
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(
+    tableName = "read_aloud_speaker_groups",
+    indices = [
+        Index(value = ["enabled", "sortOrder", "id"]),
+        Index(value = ["sortOrder", "id"])
+    ]
+)
+data class ReadAloudSpeakerGroup(
+    @PrimaryKey(autoGenerate = true)
+    val id: Long = 0L,
+    @ColumnInfo(defaultValue = "")
+    val name: String = "",
+    @ColumnInfo(defaultValue = "1")
+    val enabled: Boolean = true,
+    @ColumnInfo(defaultValue = "0")
+    val sortOrder: Int = 0,
+    @ColumnInfo(defaultValue = "0")
+    val createdAt: Long = System.currentTimeMillis(),
+    @ColumnInfo(defaultValue = "0")
+    val updatedAt: Long = System.currentTimeMillis()
+) {
+    fun displayName(): String = name.ifBlank { "未命名分组" }
+}

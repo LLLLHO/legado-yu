@@ -1,1 +1,97 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5JbnRlbnRBY3Rpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rU291cmNlUGFydAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLkNhY2hlTWFuYWdlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLkludGVudERhdGEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuc2VydmljZS5DaGVja1NvdXJjZVNlcnZpY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhcnRTZXJ2aWNlCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKCm9iamVjdCBDaGVja1NvdXJjZSB7CiAgICB2YXIga2V5d29yZCA9ICLmiJHnmoQiCgogICAgLy/moKHpqozorr7nva4KICAgIHZhciB0aW1lb3V0ID0gQ2FjaGVNYW5hZ2VyLmdldExvbmcoImNoZWNrU291cmNlVGltZW91dCIpID86IDE4MDAwMEwKICAgIHZhciB0aHJlYWRDb3VudCA9IENhY2hlTWFuYWdlci5nZXRJbnQoImNoZWNrU291cmNlVGhyZWFkQ291bnQiKSA/OiA4CiAgICB2YXIgcXVpY2tNb2RlID0gQ2FjaGVNYW5hZ2VyLmdldCgiY2hlY2tTb3VyY2VRdWlja01vZGUiKT8udG9Cb29sZWFuKCkgPzogZmFsc2UKICAgIHZhciB3U291cmNlQ29tbWVudCA9IENhY2hlTWFuYWdlci5nZXQoIndTb3VyY2VDb21tZW50Iik/LnRvQm9vbGVhbigpID86IHRydWUKICAgIHZhciBjaGVja0RvbWFpbiA9IENhY2hlTWFuYWdlci5nZXQoImNoZWNrRG9tYWluIik/LnRvQm9vbGVhbigpID86IGZhbHNlCiAgICB2YXIgY2hlY2tTZWFyY2ggPSBDYWNoZU1hbmFnZXIuZ2V0KCJjaGVja1NlYXJjaCIpPy50b0Jvb2xlYW4oKSA/OiB0cnVlCiAgICB2YXIgY2hlY2tEaXNjb3ZlcnkgPSBDYWNoZU1hbmFnZXIuZ2V0KCJjaGVja0Rpc2NvdmVyeSIpPy50b0Jvb2xlYW4oKSA/OiB0cnVlCiAgICB2YXIgY2hlY2tJbmZvID0gQ2FjaGVNYW5hZ2VyLmdldCgiY2hlY2tJbmZvIik/LnRvQm9vbGVhbigpID86IHRydWUKICAgIHZhciBjaGVja0NhdGVnb3J5ID0gQ2FjaGVNYW5hZ2VyLmdldCgiY2hlY2tDYXRlZ29yeSIpPy50b0Jvb2xlYW4oKSA/OiB0cnVlCiAgICB2YXIgY2hlY2tDb250ZW50ID0gQ2FjaGVNYW5hZ2VyLmdldCgiY2hlY2tDb250ZW50Iik/LnRvQm9vbGVhbigpID86IHRydWUKICAgIHZhbCBzdW1tYXJ5IGdldCgpID0gdXBTdW1tYXJ5KCkKCiAgICBmdW4gc3RhcnQoY29udGV4dDogQ29udGV4dCwgc291cmNlczogTGlzdDxCb29rU291cmNlUGFydD4pIHsKICAgICAgICB2YWwgc2VsZWN0ZWRJZHMgPSBzb3VyY2VzLm1hcCB7CiAgICAgICAgICAgIGl0LmJvb2tTb3VyY2VVcmwKICAgICAgICB9CiAgICAgICAgSW50ZW50RGF0YS5wdXQoImNoZWNrU291cmNlU2VsZWN0ZWRJZHMiLCBzZWxlY3RlZElkcykKICAgICAgICBjb250ZXh0LnN0YXJ0U2VydmljZTxDaGVja1NvdXJjZVNlcnZpY2U+IHsKICAgICAgICAgICAgYWN0aW9uID0gSW50ZW50QWN0aW9uLnN0YXJ0CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzdG9wKGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICBjb250ZXh0LnN0YXJ0U2VydmljZTxDaGVja1NvdXJjZVNlcnZpY2U+IHsKICAgICAgICAgICAgYWN0aW9uID0gSW50ZW50QWN0aW9uLnN0b3AKICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlc3VtZShjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgY29udGV4dC5zdGFydFNlcnZpY2U8Q2hlY2tTb3VyY2VTZXJ2aWNlPiB7CiAgICAgICAgICAgIGFjdGlvbiA9IEludGVudEFjdGlvbi5yZXN1bWUKICAgICAgICB9CiAgICB9CgogICAgZnVuIHB1dENvbmZpZygpIHsKICAgICAgICBDYWNoZU1hbmFnZXIucHV0KCJjaGVja1NvdXJjZVRpbWVvdXQiLCB0aW1lb3V0KQogICAgICAgIENhY2hlTWFuYWdlci5wdXQoImNoZWNrU291cmNlVGhyZWFkQ291bnQiLCBub3JtYWxpemVkVGhyZWFkQ291bnQoKSkKICAgICAgICBDYWNoZU1hbmFnZXIucHV0KCJjaGVja1NvdXJjZVF1aWNrTW9kZSIsIHF1aWNrTW9kZSkKICAgICAgICBDYWNoZU1hbmFnZXIucHV0KCJ3U291cmNlQ29tbWVudCIsIHdTb3VyY2VDb21tZW50KQogICAgICAgIENhY2hlTWFuYWdlci5wdXQoImNoZWNrRG9tYWluIiwgY2hlY2tEb21haW4pCiAgICAgICAgQ2FjaGVNYW5hZ2VyLnB1dCgiY2hlY2tTZWFyY2giLCBjaGVja1NlYXJjaCkKICAgICAgICBDYWNoZU1hbmFnZXIucHV0KCJjaGVja0Rpc2NvdmVyeSIsIGNoZWNrRGlzY292ZXJ5KQogICAgICAgIENhY2hlTWFuYWdlci5wdXQoImNoZWNrSW5mbyIsIGNoZWNrSW5mbykKICAgICAgICBDYWNoZU1hbmFnZXIucHV0KCJjaGVja0NhdGVnb3J5IiwgY2hlY2tDYXRlZ29yeSkKICAgICAgICBDYWNoZU1hbmFnZXIucHV0KCJjaGVja0NvbnRlbnQiLCBjaGVja0NvbnRlbnQpCiAgICB9CgogICAgZnVuIG5vcm1hbGl6ZWRUaHJlYWRDb3VudCgpOiBJbnQgewogICAgICAgIHJldHVybiB0aHJlYWRDb3VudC5jb2VyY2VJbigxLCA2NCkKICAgIH0KCiAgICBmdW4gc2hvdWxkQ2hlY2tJbmZvKCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBjaGVja0luZm8KICAgIH0KCiAgICBmdW4gc2hvdWxkQ2hlY2tDYXRlZ29yeSgpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gY2hlY2tDYXRlZ29yeQogICAgfQoKICAgIGZ1biBzaG91bGRDaGVja0NvbnRlbnQoKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGNoZWNrQ29udGVudAogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwU3VtbWFyeSgpOiBTdHJpbmcgewogICAgICAgIHZhciBjaGVja0l0ZW0gPSAiIgogICAgICAgIGlmIChjaGVja0RvbWFpbikgY2hlY2tJdGVtID0gIiRjaGVja0l0ZW0gJHthcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmRvbWFpbil9IgogICAgICAgIGlmIChjaGVja1NlYXJjaCkgY2hlY2tJdGVtID0gIiRjaGVja0l0ZW0gJHthcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLnNlYXJjaCl9IgogICAgICAgIGlmIChjaGVja0Rpc2NvdmVyeSkgY2hlY2tJdGVtID0gIiRjaGVja0l0ZW0gJHthcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmRpc2NvdmVyeSl9IgogICAgICAgIGlmIChzaG91bGRDaGVja0luZm8oKSkgY2hlY2tJdGVtID0gIiRjaGVja0l0ZW0gJHthcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLnNvdXJjZV90YWJfaW5mbyl9IgogICAgICAgIGlmIChzaG91bGRDaGVja0NhdGVnb3J5KCkpIGNoZWNrSXRlbSA9ICIkY2hlY2tJdGVtICR7YXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5jaGFwdGVyX2xpc3QpfSIKICAgICAgICBpZiAoc2hvdWxkQ2hlY2tDb250ZW50KCkpIGNoZWNrSXRlbSA9ICIkY2hlY2tJdGVtICR7YXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5tYWluX2JvZHkpfSIKICAgICAgICByZXR1cm4gYXBwQ3R4LmdldFN0cmluZygKICAgICAgICAgICAgUi5zdHJpbmcuY2hlY2tfc291cmNlX2NvbmZpZ19zdW1tYXJ5X2V4dCwKICAgICAgICAgICAgKHRpbWVvdXQgLyAxMDAwKS50b1N0cmluZygpLAogICAgICAgICAgICBub3JtYWxpemVkVGhyZWFkQ291bnQoKS50b1N0cmluZygpLAogICAgICAgICAgICBpZiAocXVpY2tNb2RlKSBhcHBDdHguZ2V0U3RyaW5nKFIuc3RyaW5nLmNoZWNrX3NvdXJjZV9tb2RlX3F1aWNrKQogICAgICAgICAgICBlbHNlIGFwcEN0eC5nZXRTdHJpbmcoUi5zdHJpbmcuY2hlY2tfc291cmNlX21vZGVfbWFudWFsKSwKICAgICAgICAgICAgY2hlY2tJdGVtCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.model
+
+import android.content.Context
+import io.legado.app.R
+import io.legado.app.constant.IntentAction
+import io.legado.app.data.entities.BookSourcePart
+import io.legado.app.help.CacheManager
+import io.legado.app.help.IntentData
+import io.legado.app.service.CheckSourceService
+import io.legado.app.utils.startService
+import splitties.init.appCtx
+
+object CheckSource {
+    var keyword = "我的"
+
+    //校验设置
+    var timeout = CacheManager.getLong("checkSourceTimeout") ?: 180000L
+    var threadCount = CacheManager.getInt("checkSourceThreadCount") ?: 8
+    var quickMode = CacheManager.get("checkSourceQuickMode")?.toBoolean() ?: false
+    var wSourceComment = CacheManager.get("wSourceComment")?.toBoolean() ?: true
+    var checkDomain = CacheManager.get("checkDomain")?.toBoolean() ?: false
+    var checkSearch = CacheManager.get("checkSearch")?.toBoolean() ?: true
+    var checkDiscovery = CacheManager.get("checkDiscovery")?.toBoolean() ?: true
+    var checkInfo = CacheManager.get("checkInfo")?.toBoolean() ?: true
+    var checkCategory = CacheManager.get("checkCategory")?.toBoolean() ?: true
+    var checkContent = CacheManager.get("checkContent")?.toBoolean() ?: true
+    val summary get() = upSummary()
+
+    fun start(context: Context, sources: List<BookSourcePart>) {
+        val selectedIds = sources.map {
+            it.bookSourceUrl
+        }
+        IntentData.put("checkSourceSelectedIds", selectedIds)
+        context.startService<CheckSourceService> {
+            action = IntentAction.start
+        }
+    }
+
+    fun stop(context: Context) {
+        context.startService<CheckSourceService> {
+            action = IntentAction.stop
+        }
+    }
+
+    fun resume(context: Context) {
+        context.startService<CheckSourceService> {
+            action = IntentAction.resume
+        }
+    }
+
+    fun putConfig() {
+        CacheManager.put("checkSourceTimeout", timeout)
+        CacheManager.put("checkSourceThreadCount", normalizedThreadCount())
+        CacheManager.put("checkSourceQuickMode", quickMode)
+        CacheManager.put("wSourceComment", wSourceComment)
+        CacheManager.put("checkDomain", checkDomain)
+        CacheManager.put("checkSearch", checkSearch)
+        CacheManager.put("checkDiscovery", checkDiscovery)
+        CacheManager.put("checkInfo", checkInfo)
+        CacheManager.put("checkCategory", checkCategory)
+        CacheManager.put("checkContent", checkContent)
+    }
+
+    fun normalizedThreadCount(): Int {
+        return threadCount.coerceIn(1, 64)
+    }
+
+    fun shouldCheckInfo(): Boolean {
+        return checkInfo
+    }
+
+    fun shouldCheckCategory(): Boolean {
+        return checkCategory
+    }
+
+    fun shouldCheckContent(): Boolean {
+        return checkContent
+    }
+
+    private fun upSummary(): String {
+        var checkItem = ""
+        if (checkDomain) checkItem = "$checkItem ${appCtx.getString(R.string.domain)}"
+        if (checkSearch) checkItem = "$checkItem ${appCtx.getString(R.string.search)}"
+        if (checkDiscovery) checkItem = "$checkItem ${appCtx.getString(R.string.discovery)}"
+        if (shouldCheckInfo()) checkItem = "$checkItem ${appCtx.getString(R.string.source_tab_info)}"
+        if (shouldCheckCategory()) checkItem = "$checkItem ${appCtx.getString(R.string.chapter_list)}"
+        if (shouldCheckContent()) checkItem = "$checkItem ${appCtx.getString(R.string.main_body)}"
+        return appCtx.getString(
+            R.string.check_source_config_summary_ext,
+            (timeout / 1000).toString(),
+            normalizedThreadCount().toString(),
+            if (quickMode) appCtx.getString(R.string.check_source_mode_quick)
+            else appCtx.getString(R.string.check_source_mode_manual),
+            checkItem
+        )
+    }
+}

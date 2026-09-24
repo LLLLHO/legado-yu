@@ -1,1 +1,127 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgamF2YS50aW1lLkluc3RhbnQKaW1wb3J0IGphdmEudGltZS5ab25lSWQKaW1wb3J0IGphdmEudGltZS5ab25lZERhdGVUaW1lCgovKioKICogU21hbGwsIGRldGVybWluaXN0aWMgZml2ZS1maWVsZCBjcm9uIGltcGxlbWVudGF0aW9uIHVzZWQgYnkgQXV0b1Rhc2suCiAqCiAqIFN1cHBvcnRlZCBzeW50YXggaXMgaW50ZW50aW9uYWxseSBsaW1pdGVkIHRvIHRoZSBzeW50YXggYWNjZXB0ZWQgYnkgdGhlCiAqIG9sZCB0YXNrIGVkaXRvcjogJyonLCAnPycsIGxpc3RzLCBpbmNsdXNpdmUgcmFuZ2VzIGFuZCBwb3NpdGl2ZSBzdGVwcy4KICogRmllbGRzIGFyZSBtaW51dGUsIGhvdXIsIGRheS1vZi1tb250aCwgbW9udGggYW5kIGRheS1vZi13ZWVrLiBXaGVuIGJvdGgKICogZGF5IGZpZWxkcyBhcmUgcmVzdHJpY3RlZCB0aGV5IHVzZSB0aGUgdHJhZGl0aW9uYWwgY3JvbiBPUiBydWxlLgogKi8KY2xhc3MgQ3JvblNjaGVkdWxlIHByaXZhdGUgY29uc3RydWN0b3IoCiAgICBwcml2YXRlIHZhbCBtaW51dGVzOiBCb29sZWFuQXJyYXksCiAgICBwcml2YXRlIHZhbCBob3VyczogQm9vbGVhbkFycmF5LAogICAgcHJpdmF0ZSB2YWwgZGF5c09mTW9udGg6IEJvb2xlYW5BcnJheSwKICAgIHByaXZhdGUgdmFsIG1vbnRoczogQm9vbGVhbkFycmF5LAogICAgcHJpdmF0ZSB2YWwgZGF5c09mV2VlazogQm9vbGVhbkFycmF5LAogICAgcHJpdmF0ZSB2YWwgZG9tQW55OiBCb29sZWFuLAogICAgcHJpdmF0ZSB2YWwgZG93QW55OiBCb29sZWFuCikgewoKICAgIC8qKiBSZXR1cm5zIHRoZSBmaXJzdCBtYXRjaGluZyBtaW51dGUgc3RyaWN0bHkgYWZ0ZXIgW2Zyb21FcG9jaE1zXS4gKi8KICAgIGZ1biBuZXh0VGltZUFmdGVyKGZyb21FcG9jaE1zOiBMb25nLCB6b25lSWQ6IFpvbmVJZCA9IFpvbmVJZC5zeXN0ZW1EZWZhdWx0KCkpOiBMb25nPyB7CiAgICAgICAgdmFyIHRpbWUgPSBJbnN0YW50Lm9mRXBvY2hNaWxsaShmcm9tRXBvY2hNcykKICAgICAgICAgICAgLmF0Wm9uZSh6b25lSWQpCiAgICAgICAgICAgIC53aXRoU2Vjb25kKDApCiAgICAgICAgICAgIC53aXRoTmFubygwKQogICAgICAgICAgICAucGx1c01pbnV0ZXMoMSkKICAgICAgICByZXBlYXQoTUFYX1NFQVJDSF9NSU5VVEVTKSB7CiAgICAgICAgICAgIGlmIChtYXRjaGVzKHRpbWUpKSByZXR1cm4gdGltZS50b0luc3RhbnQoKS50b0Vwb2NoTWlsbGkoKQogICAgICAgICAgICB0aW1lID0gdGltZS5wbHVzTWludXRlcygxKQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKICAgIHByaXZhdGUgZnVuIG1hdGNoZXModGltZTogWm9uZWREYXRlVGltZSk6IEJvb2xlYW4gewogICAgICAgIGlmICghbW9udGhzW3RpbWUubW9udGhWYWx1ZV0gfHwgIWhvdXJzW3RpbWUuaG91cl0gfHwgIW1pbnV0ZXNbdGltZS5taW51dGVdKSByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgZG9tTWF0Y2ggPSBkYXlzT2ZNb250aFt0aW1lLmRheU9mTW9udGhdCiAgICAgICAgdmFsIGRvd01hdGNoID0gZGF5c09mV2Vla1t0aW1lLmRheU9mV2Vlay52YWx1ZSAlIDddCiAgICAgICAgdmFsIGRheU1hdGNoID0gd2hlbiB7CiAgICAgICAgICAgIGRvbUFueSAmJiBkb3dBbnkgLT4gdHJ1ZQogICAgICAgICAgICBkb21BbnkgLT4gZG93TWF0Y2gKICAgICAgICAgICAgZG93QW55IC0+IGRvbU1hdGNoCiAgICAgICAgICAgIGVsc2UgLT4gZG9tTWF0Y2ggfHwgZG93TWF0Y2gKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGRheU1hdGNoCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1NFQVJDSF9NSU5VVEVTID0gMzY2ICogMjQgKiA2MAoKICAgICAgICBmdW4gcGFyc2UoZXhwcmVzc2lvbjogU3RyaW5nKTogQ3JvblNjaGVkdWxlPyB7CiAgICAgICAgICAgIHZhbCBwYXJ0cyA9IGV4cHJlc3Npb24udHJpbSgpLnNwbGl0KFJlZ2V4KCJcXHMrIikpLmZpbHRlcihTdHJpbmc6OmlzTm90QmxhbmspCiAgICAgICAgICAgIGlmIChwYXJ0cy5zaXplICE9IDUpIHJldHVybiBudWxsCgogICAgICAgICAgICB2YWwgbWludXRlID0gcGFyc2VGaWVsZChwYXJ0c1swXSwgMCwgNTkpID86IHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCBob3VyID0gcGFyc2VGaWVsZChwYXJ0c1sxXSwgMCwgMjMpID86IHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCBkb20gPSBwYXJzZUZpZWxkKHBhcnRzWzJdLCAxLCAzMSkgPzogcmV0dXJuIG51bGwKICAgICAgICAgICAgdmFsIG1vbnRoID0gcGFyc2VGaWVsZChwYXJ0c1szXSwgMSwgMTIpID86IHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCBkb3cgPSBwYXJzZUZpZWxkKHBhcnRzWzRdLCAwLCA3LCBtYXBTdW5kYXlUb1plcm8gPSB0cnVlKSA/OiByZXR1cm4gbnVsbAogICAgICAgICAgICByZXR1cm4gQ3JvblNjaGVkdWxlKAogICAgICAgICAgICAgICAgbWludXRlcyA9IG1pbnV0ZS5hbGxvd2VkLAogICAgICAgICAgICAgICAgaG91cnMgPSBob3VyLmFsbG93ZWQsCiAgICAgICAgICAgICAgICBkYXlzT2ZNb250aCA9IGRvbS5hbGxvd2VkLAogICAgICAgICAgICAgICAgbW9udGhzID0gbW9udGguYWxsb3dlZCwKICAgICAgICAgICAgICAgIGRheXNPZldlZWsgPSBkb3cuYWxsb3dlZCwKICAgICAgICAgICAgICAgIGRvbUFueSA9IGRvbS5hbnksCiAgICAgICAgICAgICAgICBkb3dBbnkgPSBkb3cuYW55CiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZGF0YSBjbGFzcyBQYXJzZWRGaWVsZCh2YWwgYWxsb3dlZDogQm9vbGVhbkFycmF5LCB2YWwgYW55OiBCb29sZWFuKQoKICAgICAgICBwcml2YXRlIGZ1biBwYXJzZUZpZWxkKAogICAgICAgICAgICBmaWVsZDogU3RyaW5nLAogICAgICAgICAgICBtaW46IEludCwKICAgICAgICAgICAgbWF4OiBJbnQsCiAgICAgICAgICAgIG1hcFN1bmRheVRvWmVybzogQm9vbGVhbiA9IGZhbHNlCiAgICAgICAgKTogUGFyc2VkRmllbGQ/IHsKICAgICAgICAgICAgdmFsIHRleHQgPSBmaWVsZC50cmltKCkKICAgICAgICAgICAgaWYgKHRleHQuaXNFbXB0eSgpKSByZXR1cm4gbnVsbAogICAgICAgICAgICB2YWwgYWxsb3dlZCA9IEJvb2xlYW5BcnJheShtYXggKyAxKQogICAgICAgICAgICB2YXIgY29udGFpbnNXaWxkY2FyZCA9IGZhbHNlCgogICAgICAgICAgICBmb3IgKHBhcnQgaW4gdGV4dC5zcGxpdCgnLCcpKSB7CiAgICAgICAgICAgICAgICBpZiAocGFydC5pc0JsYW5rKCkpIHJldHVybiBudWxsCiAgICAgICAgICAgICAgICB2YWwgc2xhc2ggPSBwYXJ0LmluZGV4T2YoJy8nKQogICAgICAgICAgICAgICAgaWYgKHNsYXNoID49IDAgJiYgcGFydC5pbmRleE9mKCcvJywgc2xhc2ggKyAxKSA+PSAwKSByZXR1cm4gbnVsbAogICAgICAgICAgICAgICAgdmFsIGJhc2UgPSBpZiAoc2xhc2ggPj0gMCkgcGFydC5zdWJzdHJpbmcoMCwgc2xhc2gpIGVsc2UgcGFydAogICAgICAgICAgICAgICAgdmFsIHN0ZXBUZXh0ID0gaWYgKHNsYXNoID49IDApIHBhcnQuc3Vic3RyaW5nKHNsYXNoICsgMSkgZWxzZSBudWxsCiAgICAgICAgICAgICAgICB2YWwgc3RlcCA9IHN0ZXBUZXh0Py50b0ludE9yTnVsbCgpID86IDEKICAgICAgICAgICAgICAgIGlmIChzdGVwIDw9IDAgfHwgKHNsYXNoID49IDAgJiYgc3RlcFRleHQuaXNOdWxsT3JCbGFuaygpKSkgcmV0dXJuIG51bGwKCiAgICAgICAgICAgICAgICB2YWwgcmFuZ2U6IEludFJhbmdlID0gd2hlbiB7CiAgICAgICAgICAgICAgICAgICAgYmFzZSA9PSAiKiIgfHwgYmFzZSA9PSAiPyIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICBjb250YWluc1dpbGRjYXJkID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgICAgICBtaW4uLm1heAogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBiYXNlLmNvbnRhaW5zKCctJykgLT4gewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgYm91bmRzID0gYmFzZS5zcGxpdCgnLScsIGxpbWl0ID0gMikKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGJvdW5kcy5zaXplICE9IDIpIHJldHVybiBudWxsCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBzdGFydCA9IGJvdW5kc1swXS50b0ludE9yTnVsbCgpID86IHJldHVybiBudWxsCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBlbmQgPSBib3VuZHNbMV0udG9JbnRPck51bGwoKSA/OiByZXR1cm4gbnVsbAogICAgICAgICAgICAgICAgICAgICAgICBpZiAoc3RhcnQgIWluIG1pbi4ubWF4IHx8IGVuZCAhaW4gbWluLi5tYXggfHwgc3RhcnQgPiBlbmQpIHJldHVybiBudWxsCiAgICAgICAgICAgICAgICAgICAgICAgIHN0YXJ0Li5lbmQKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCB2YWx1ZSA9IGJhc2UudG9JbnRPck51bGwoKSA/OiByZXR1cm4gbnVsbAogICAgICAgICAgICAgICAgICAgICAgICBpZiAodmFsdWUgIWluIG1pbi4ubWF4KSByZXR1cm4gbnVsbAogICAgICAgICAgICAgICAgICAgICAgICBpZiAoc2xhc2ggPj0gMCkgdmFsdWUuLm1heCBlbHNlIHZhbHVlLi52YWx1ZQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBmb3IgKHZhbHVlIGluIHJhbmdlIHN0ZXAgc3RlcCkgewogICAgICAgICAgICAgICAgICAgIHZhbCBub3JtYWxpemVkID0gaWYgKG1hcFN1bmRheVRvWmVybyAmJiB2YWx1ZSA9PSA3KSAwIGVsc2UgdmFsdWUKICAgICAgICAgICAgICAgICAgICBpZiAobm9ybWFsaXplZCAhaW4gbWluLi5tYXgpIHJldHVybiBudWxsCiAgICAgICAgICAgICAgICAgICAgYWxsb3dlZFtub3JtYWxpemVkXSA9IHRydWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoYWxsb3dlZC5ub25lIHsgaXQgfSkgcmV0dXJuIG51bGwKICAgICAgICAgICAgcmV0dXJuIFBhcnNlZEZpZWxkKGFsbG93ZWQsIGNvbnRhaW5zV2lsZGNhcmQpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.utils
+
+import java.time.Instant
+import java.time.ZoneId
+import java.time.ZonedDateTime
+
+/**
+ * Small, deterministic five-field cron implementation used by AutoTask.
+ *
+ * Supported syntax is intentionally limited to the syntax accepted by the
+ * old task editor: '*', '?', lists, inclusive ranges and positive steps.
+ * Fields are minute, hour, day-of-month, month and day-of-week. When both
+ * day fields are restricted they use the traditional cron OR rule.
+ */
+class CronSchedule private constructor(
+    private val minutes: BooleanArray,
+    private val hours: BooleanArray,
+    private val daysOfMonth: BooleanArray,
+    private val months: BooleanArray,
+    private val daysOfWeek: BooleanArray,
+    private val domAny: Boolean,
+    private val dowAny: Boolean
+) {
+
+    /** Returns the first matching minute strictly after [fromEpochMs]. */
+    fun nextTimeAfter(fromEpochMs: Long, zoneId: ZoneId = ZoneId.systemDefault()): Long? {
+        var time = Instant.ofEpochMilli(fromEpochMs)
+            .atZone(zoneId)
+            .withSecond(0)
+            .withNano(0)
+            .plusMinutes(1)
+        repeat(MAX_SEARCH_MINUTES) {
+            if (matches(time)) return time.toInstant().toEpochMilli()
+            time = time.plusMinutes(1)
+        }
+        return null
+    }
+
+    private fun matches(time: ZonedDateTime): Boolean {
+        if (!months[time.monthValue] || !hours[time.hour] || !minutes[time.minute]) return false
+        val domMatch = daysOfMonth[time.dayOfMonth]
+        val dowMatch = daysOfWeek[time.dayOfWeek.value % 7]
+        val dayMatch = when {
+            domAny && dowAny -> true
+            domAny -> dowMatch
+            dowAny -> domMatch
+            else -> domMatch || dowMatch
+        }
+        return dayMatch
+    }
+
+    companion object {
+        private const val MAX_SEARCH_MINUTES = 366 * 24 * 60
+
+        fun parse(expression: String): CronSchedule? {
+            val parts = expression.trim().split(Regex("\\s+")).filter(String::isNotBlank)
+            if (parts.size != 5) return null
+
+            val minute = parseField(parts[0], 0, 59) ?: return null
+            val hour = parseField(parts[1], 0, 23) ?: return null
+            val dom = parseField(parts[2], 1, 31) ?: return null
+            val month = parseField(parts[3], 1, 12) ?: return null
+            val dow = parseField(parts[4], 0, 7, mapSundayToZero = true) ?: return null
+            return CronSchedule(
+                minutes = minute.allowed,
+                hours = hour.allowed,
+                daysOfMonth = dom.allowed,
+                months = month.allowed,
+                daysOfWeek = dow.allowed,
+                domAny = dom.any,
+                dowAny = dow.any
+            )
+        }
+
+        private data class ParsedField(val allowed: BooleanArray, val any: Boolean)
+
+        private fun parseField(
+            field: String,
+            min: Int,
+            max: Int,
+            mapSundayToZero: Boolean = false
+        ): ParsedField? {
+            val text = field.trim()
+            if (text.isEmpty()) return null
+            val allowed = BooleanArray(max + 1)
+            var containsWildcard = false
+
+            for (part in text.split(',')) {
+                if (part.isBlank()) return null
+                val slash = part.indexOf('/')
+                if (slash >= 0 && part.indexOf('/', slash + 1) >= 0) return null
+                val base = if (slash >= 0) part.substring(0, slash) else part
+                val stepText = if (slash >= 0) part.substring(slash + 1) else null
+                val step = stepText?.toIntOrNull() ?: 1
+                if (step <= 0 || (slash >= 0 && stepText.isNullOrBlank())) return null
+
+                val range: IntRange = when {
+                    base == "*" || base == "?" -> {
+                        containsWildcard = true
+                        min..max
+                    }
+                    base.contains('-') -> {
+                        val bounds = base.split('-', limit = 2)
+                        if (bounds.size != 2) return null
+                        val start = bounds[0].toIntOrNull() ?: return null
+                        val end = bounds[1].toIntOrNull() ?: return null
+                        if (start !in min..max || end !in min..max || start > end) return null
+                        start..end
+                    }
+                    else -> {
+                        val value = base.toIntOrNull() ?: return null
+                        if (value !in min..max) return null
+                        if (slash >= 0) value..max else value..value
+                    }
+                }
+
+                for (value in range step step) {
+                    val normalized = if (mapSundayToZero && value == 7) 0 else value
+                    if (normalized !in min..max) return null
+                    allowed[normalized] = true
+                }
+            }
+            if (allowed.none { it }) return null
+            return ParsedField(allowed, containsWildcard)
+        }
+    }
+}

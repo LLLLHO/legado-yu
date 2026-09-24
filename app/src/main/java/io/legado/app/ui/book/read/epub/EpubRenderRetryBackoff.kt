@@ -1,1 +1,21 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgovKiogUHJldmVudCBwZXJpb2RpYyByZWFkZXIgbWV0cmljcyBmcm9tIHJlc3RhcnRpbmcgYSBmYWlsZWQgZG9jdW1lbnQgb24gZXZlcnkgdXBkYXRlLiAqLwppbnRlcm5hbCBjbGFzcyBFcHViUmVuZGVyUmV0cnlCYWNrb2ZmKHByaXZhdGUgdmFsIG5vdzogKCkgLT4gTG9uZykgewogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIEZhaWx1cmUodmFsIGF0dGVtcHRzOiBJbnQsIHZhbCByZXRyeUF0OiBMb25nKQogICAgcHJpdmF0ZSB2YWwgZmFpbHVyZXMgPSBMaW5rZWRIYXNoTWFwPFN0cmluZywgRmFpbHVyZT4oKQoKICAgIGZ1biBjYW5BdHRlbXB0KGRvY3VtZW50OiBTdHJpbmcpOiBCb29sZWFuID0KICAgICAgICBub3coKSA+PSAoZmFpbHVyZXNbZG9jdW1lbnRdPy5yZXRyeUF0ID86IExvbmcuTUlOX1ZBTFVFKQoKICAgIGZ1biBmYWlsZWQoZG9jdW1lbnQ6IFN0cmluZykgewogICAgICAgIHZhbCBhdHRlbXB0cyA9ICgoZmFpbHVyZXNbZG9jdW1lbnRdPy5hdHRlbXB0cyA/OiAwKSArIDEpLmNvZXJjZUF0TW9zdCg0KQogICAgICAgIHZhbCBkZWxheSA9ICgxXzAwMEwgc2hsIChhdHRlbXB0cyAtIDEpKS5jb2VyY2VBdE1vc3QoOF8wMDBMKQogICAgICAgIGZhaWx1cmVzW2RvY3VtZW50XSA9IEZhaWx1cmUoYXR0ZW1wdHMsIG5vdygpICsgZGVsYXkpCiAgICAgICAgd2hpbGUgKGZhaWx1cmVzLnNpemUgPiAxNikgZmFpbHVyZXMucmVtb3ZlKGZhaWx1cmVzLmtleXMuZmlyc3QoKSkKICAgIH0KCiAgICBmdW4gc3VjY2VlZGVkKGRvY3VtZW50OiBTdHJpbmcpIHsgZmFpbHVyZXMucmVtb3ZlKGRvY3VtZW50KSB9CgogICAgZnVuIGNsZWFyKCkgeyBmYWlsdXJlcy5jbGVhcigpIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+/** Prevent periodic reader metrics from restarting a failed document on every update. */
+internal class EpubRenderRetryBackoff(private val now: () -> Long) {
+    private data class Failure(val attempts: Int, val retryAt: Long)
+    private val failures = LinkedHashMap<String, Failure>()
+
+    fun canAttempt(document: String): Boolean =
+        now() >= (failures[document]?.retryAt ?: Long.MIN_VALUE)
+
+    fun failed(document: String) {
+        val attempts = ((failures[document]?.attempts ?: 0) + 1).coerceAtMost(4)
+        val delay = (1_000L shl (attempts - 1)).coerceAtMost(8_000L)
+        failures[document] = Failure(attempts, now() + delay)
+        while (failures.size > 16) failures.remove(failures.keys.first())
+    }
+
+    fun succeeded(document: String) { failures.remove(document) }
+
+    fun clear() { failures.clear() }
+}

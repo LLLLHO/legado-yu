@@ -1,1 +1,46 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViRGlyZWN0UmVjb3ZlcnlQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGN1cnJlbnRDcmFzaFJlcXVpcmVzQmxhbmtSZXBsYWNlbWVudFJlY292ZXJ5KCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgRXB1YkRpcmVjdFJlY292ZXJ5UG9saWN5LkRlY2lzaW9uKHJldHJ5ID0gdHJ1ZSwgcmVxdWlyZUJsYW5rQ3VycmVudCA9IHRydWUpLAogICAgICAgICAgICBFcHViRGlyZWN0UmVjb3ZlcnlQb2xpY3kuZGVjaWRlKAogICAgICAgICAgICAgICAgd2FzQ3VycmVudCA9IHRydWUsCiAgICAgICAgICAgICAgICB3YXNQZW5kaW5nID0gZmFsc2UsCiAgICAgICAgICAgICAgICBoYWRWaXNpYmxlRG9jdW1lbnQgPSB0cnVlLAogICAgICAgICAgICAgICAgZGVzdHJveWVkID0gZmFsc2UKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGNhbmRpZGF0ZUNyYXNoUmV0cmllc0JlaGluZFZpc2libGVDb21taXR0ZWRQYWdlKCkgewogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgRXB1YkRpcmVjdFJlY292ZXJ5UG9saWN5LkRlY2lzaW9uKHJldHJ5ID0gdHJ1ZSwgcmVxdWlyZUJsYW5rQ3VycmVudCA9IGZhbHNlKSwKICAgICAgICAgICAgRXB1YkRpcmVjdFJlY292ZXJ5UG9saWN5LmRlY2lkZSgKICAgICAgICAgICAgICAgIHdhc0N1cnJlbnQgPSBmYWxzZSwKICAgICAgICAgICAgICAgIHdhc1BlbmRpbmcgPSB0cnVlLAogICAgICAgICAgICAgICAgaGFkVmlzaWJsZURvY3VtZW50ID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGRlc3Ryb3llZCA9IGZhbHNlCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBpbml0aWFsQ2FuZGlkYXRlQ3Jhc2hSZXF1aXJlc0JsYW5rUmVjb3ZlcnkoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBFcHViRGlyZWN0UmVjb3ZlcnlQb2xpY3kuRGVjaXNpb24ocmV0cnkgPSB0cnVlLCByZXF1aXJlQmxhbmtDdXJyZW50ID0gdHJ1ZSksCiAgICAgICAgICAgIEVwdWJEaXJlY3RSZWNvdmVyeVBvbGljeS5kZWNpZGUoCiAgICAgICAgICAgICAgICB3YXNDdXJyZW50ID0gZmFsc2UsCiAgICAgICAgICAgICAgICB3YXNQZW5kaW5nID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGhhZFZpc2libGVEb2N1bWVudCA9IGZhbHNlLAogICAgICAgICAgICAgICAgZGVzdHJveWVkID0gZmFsc2UKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class EpubDirectRecoveryPolicyTest {
+
+    @Test
+    fun currentCrashRequiresBlankReplacementRecovery() {
+        assertEquals(
+            EpubDirectRecoveryPolicy.Decision(retry = true, requireBlankCurrent = true),
+            EpubDirectRecoveryPolicy.decide(
+                wasCurrent = true,
+                wasPending = false,
+                hadVisibleDocument = true,
+                destroyed = false
+            )
+        )
+    }
+
+    @Test
+    fun candidateCrashRetriesBehindVisibleCommittedPage() {
+        assertEquals(
+            EpubDirectRecoveryPolicy.Decision(retry = true, requireBlankCurrent = false),
+            EpubDirectRecoveryPolicy.decide(
+                wasCurrent = false,
+                wasPending = true,
+                hadVisibleDocument = true,
+                destroyed = false
+            )
+        )
+    }
+
+    @Test
+    fun initialCandidateCrashRequiresBlankRecovery() {
+        assertEquals(
+            EpubDirectRecoveryPolicy.Decision(retry = true, requireBlankCurrent = true),
+            EpubDirectRecoveryPolicy.decide(
+                wasCurrent = false,
+                wasPending = true,
+                hadVisibleDocument = false,
+                destroyed = false
+            )
+        )
+    }
+}

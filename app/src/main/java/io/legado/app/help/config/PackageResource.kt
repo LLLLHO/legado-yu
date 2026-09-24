@@ -1,1 +1,173 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKCkBLZWVwCmRhdGEgY2xhc3MgUGFja2FnZVJlc291cmNlKAogICAgdmFsIGFsaWFzOiBTdHJpbmcsCiAgICB2YWwgcGF0aDogU3RyaW5nLAogICAgdmFsIHR5cGU6IFN0cmluZwopCgppbnRlcm5hbCBvYmplY3QgUGFja2FnZVJlc291cmNlUG9saWN5IHsKCiAgICBjb25zdCB2YWwgQUxJQVNfUFJFRklYID0gImFzc2V0Oi8vIgogICAgY29uc3QgdmFsIFRZUEVfSU1BR0UgPSAiaW1hZ2UiCiAgICBjb25zdCB2YWwgVFlQRV9GT05UID0gImZvbnQiCiAgICBjb25zdCB2YWwgTUFYX1JFU09VUkNFUyA9IDUxMgogICAgY29uc3QgdmFsIE1BWF9JTUFHRV9CWVRFUyA9IDY0TCAqIDEwMjRMICogMTAyNEwKICAgIGNvbnN0IHZhbCBNQVhfRk9OVF9CWVRFUyA9IDMyTCAqIDEwMjRMICogMTAyNEwKICAgIGNvbnN0IHZhbCBNQVhfU1ZHX0JZVEVTID0gNEwgKiAxMDI0TCAqIDEwMjRMCiAgICBjb25zdCB2YWwgTUFYX1RPVEFMX0JZVEVTID0gMjU2TCAqIDEwMjRMICogMTAyNEwKCiAgICBwcml2YXRlIHZhbCBhbGlhc1JlZ2V4ID0gUmVnZXgoIl5bQS1aYS16XVtBLVphLXowLTlfLi1dezAsNjN9JCIpCiAgICBwcml2YXRlIHZhbCBpbWFnZUV4dGVuc2lvbnMgPSBzZXRPZigicG5nIiwgImpwZyIsICJqcGVnIiwgIndlYnAiLCAiZ2lmIiwgImJtcCIsICJzdmciKQogICAgcHJpdmF0ZSB2YWwgZm9udEV4dGVuc2lvbnMgPSBzZXRPZigidHRmIiwgIm90ZiIpCgogICAgZnVuIG5vcm1hbGl6ZShyZXNvdXJjZXM6IExpc3Q8UGFja2FnZVJlc291cmNlPik6IExpc3Q8UGFja2FnZVJlc291cmNlPiB7CiAgICAgICAgcmVxdWlyZShyZXNvdXJjZXMuc2l6ZSA8PSBNQVhfUkVTT1VSQ0VTKSB7ICJwYWNrYWdlIGNvbnRhaW5zIHRvbyBtYW55IHJlc291cmNlcyIgfQogICAgICAgIHZhbCBhbGlhc2VzID0gSGFzaFNldDxTdHJpbmc+KCkKICAgICAgICB2YWwgcGF0aHMgPSBIYXNoU2V0PFN0cmluZz4oKQogICAgICAgIHJldHVybiByZXNvdXJjZXMubWFwIHsgcmVzb3VyY2UgLT4KICAgICAgICAgICAgdmFsIGFsaWFzID0gcmVzb3VyY2UuYWxpYXMudHJpbSgpCiAgICAgICAgICAgIHJlcXVpcmUoYWxpYXNSZWdleC5tYXRjaGVzKGFsaWFzKSkgeyAiaW52YWxpZCBwYWNrYWdlIHJlc291cmNlIGFsaWFzOiAkYWxpYXMiIH0KICAgICAgICAgICAgcmVxdWlyZShhbGlhc2VzLmFkZChhbGlhcy5sb3dlcmNhc2UoTG9jYWxlLlJPT1QpKSkgewogICAgICAgICAgICAgICAgImR1cGxpY2F0ZSBwYWNrYWdlIHJlc291cmNlIGFsaWFzOiAkYWxpYXMiCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHBhdGggPSBub3JtYWxpemVQYXRoKHJlc291cmNlLnBhdGgpCiAgICAgICAgICAgIHJlcXVpcmUocGF0aHMuYWRkKHBhdGgubG93ZXJjYXNlKExvY2FsZS5ST09UKSkpIHsKICAgICAgICAgICAgICAgICJkdXBsaWNhdGUgcGFja2FnZSByZXNvdXJjZSBwYXRoOiAkcGF0aCIKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgdHlwZSA9IHJlc291cmNlLnR5cGUudHJpbSgpLmxvd2VyY2FzZShMb2NhbGUuUk9PVCkKICAgICAgICAgICAgcmVxdWlyZSh0eXBlID09IFRZUEVfSU1BR0UgfHwgdHlwZSA9PSBUWVBFX0ZPTlQpIHsKICAgICAgICAgICAgICAgICJ1bnN1cHBvcnRlZCBwYWNrYWdlIHJlc291cmNlIHR5cGU6ICR0eXBlIgogICAgICAgICAgICB9CiAgICAgICAgICAgIHJlcXVpcmVFeHRlbnNpb24ocGF0aCwgdHlwZSkKICAgICAgICAgICAgUGFja2FnZVJlc291cmNlKGFsaWFzID0gYWxpYXMsIHBhdGggPSBwYXRoLCB0eXBlID0gdHlwZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHZhbGlkYXRlRmlsZXMocm9vdDogRmlsZSwgcmVzb3VyY2VzOiBMaXN0PFBhY2thZ2VSZXNvdXJjZT4pOiBMaXN0PFBhY2thZ2VSZXNvdXJjZT4gewogICAgICAgIHZhbCBub3JtYWxpemVkID0gbm9ybWFsaXplKHJlc291cmNlcykKICAgICAgICB2YXIgdG90YWxCeXRlcyA9IDBMCiAgICAgICAgbm9ybWFsaXplZC5mb3JFYWNoIHsgcmVzb3VyY2UgLT4KICAgICAgICAgICAgdmFsIGZpbGUgPSByZXNvbHZlUmVsYXRpdmVGaWxlKHJvb3QsIHJlc291cmNlLnBhdGgpCiAgICAgICAgICAgIHJlcXVpcmUoZmlsZS5pc0ZpbGUpIHsgInBhY2thZ2UgcmVzb3VyY2UgaXMgbWlzc2luZzogJHtyZXNvdXJjZS5wYXRofSIgfQogICAgICAgICAgICB2YWxpZGF0ZVJlc29sdmVkRmlsZShmaWxlLCByZXNvdXJjZS50eXBlLCByZXNvdXJjZS5wYXRoKQogICAgICAgICAgICB0b3RhbEJ5dGVzICs9IGZpbGUubGVuZ3RoKCkKICAgICAgICAgICAgcmVxdWlyZSh0b3RhbEJ5dGVzIDw9IE1BWF9UT1RBTF9CWVRFUykgeyAicGFja2FnZSByZXNvdXJjZXMgZXhjZWVkIHRoZSBzYWZldHkgbGltaXQiIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG5vcm1hbGl6ZWQKICAgIH0KCiAgICBmdW4gdmFsaWRhdGVSZXNvbHZlZEZpbGUoZmlsZTogRmlsZSwgdHlwZTogU3RyaW5nLCBsYWJlbDogU3RyaW5nID0gZmlsZS5uYW1lKSB7CiAgICAgICAgdmFsIGV4dGVuc2lvbiA9IGZpbGUuZXh0ZW5zaW9uLmxvd2VyY2FzZShMb2NhbGUuUk9PVCkKICAgICAgICB2YWwgbWF4Qnl0ZXMgPSB3aGVuIHsKICAgICAgICAgICAgdHlwZSA9PSBUWVBFX0ZPTlQgLT4gTUFYX0ZPTlRfQllURVMKICAgICAgICAgICAgZXh0ZW5zaW9uID09ICJzdmciIC0+IE1BWF9TVkdfQllURVMKICAgICAgICAgICAgZWxzZSAtPiBNQVhfSU1BR0VfQllURVMKICAgICAgICB9CiAgICAgICAgcmVxdWlyZShmaWxlLmlzRmlsZSAmJiBmaWxlLmxlbmd0aCgpIGluIDEuLm1heEJ5dGVzKSB7CiAgICAgICAgICAgICJwYWNrYWdlIHJlc291cmNlIGlzIGVtcHR5IG9yIHRvbyBsYXJnZTogJGxhYmVsIgogICAgICAgIH0KICAgICAgICB2YWwgaGVhZGVyID0gZmlsZS5pbnB1dFN0cmVhbSgpLnVzZSB7IGlucHV0IC0+CiAgICAgICAgICAgIEJ5dGVBcnJheSgxNikuYWxzbyB7IGlucHV0LnJlYWQoaXQpIH0KICAgICAgICB9CiAgICAgICAgdmFsIHZhbGlkID0gaWYgKHR5cGUgPT0gVFlQRV9GT05UKSB7CiAgICAgICAgICAgIGhlYWRlci5zdGFydHNXaXRoKDB4MDAsIDB4MDEsIDB4MDAsIDB4MDApIHx8CiAgICAgICAgICAgICAgICBoZWFkZXIuc3RhcnRzV2l0aEFzY2lpKCJPVFRPIikgfHwKICAgICAgICAgICAgICAgIGhlYWRlci5zdGFydHNXaXRoQXNjaWkoInR0Y2YiKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHdoZW4gKGV4dGVuc2lvbikgewogICAgICAgICAgICAgICAgInBuZyIgLT4gaGVhZGVyLnN0YXJ0c1dpdGgoMHg4OSwgMHg1MCwgMHg0ZSwgMHg0NykKICAgICAgICAgICAgICAgICJqcGciLCAianBlZyIgLT4gaGVhZGVyLnN0YXJ0c1dpdGgoMHhmZiwgMHhkOCkKICAgICAgICAgICAgICAgICJ3ZWJwIiAtPiBoZWFkZXIuc3RhcnRzV2l0aEFzY2lpKCJSSUZGIikgJiYgaGVhZGVyLmNvcHlPZlJhbmdlKDgsIDEyKS5zdGFydHNXaXRoQXNjaWkoIldFQlAiKQogICAgICAgICAgICAgICAgImdpZiIgLT4gaGVhZGVyLnN0YXJ0c1dpdGhBc2NpaSgiR0lGOCIpCiAgICAgICAgICAgICAgICAiYm1wIiAtPiBoZWFkZXIuc3RhcnRzV2l0aEFzY2lpKCJCTSIpCiAgICAgICAgICAgICAgICAic3ZnIiAtPiBmaWxlLmlucHV0U3RyZWFtKCkuYnVmZmVyZWRSZWFkZXIoQ2hhcnNldHMuVVRGXzgpLnVzZSB7IHJlYWRlciAtPgogICAgICAgICAgICAgICAgICAgIGJ1aWxkU3RyaW5nIHsKICAgICAgICAgICAgICAgICAgICAgICAgcmVwZWF0KDE2KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgbGluZSA9IHJlYWRlci5yZWFkTGluZSgpID86IHJldHVybkByZXBlYXQKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZChsaW5lKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfS5jb250YWlucygiPHN2ZyIsIGlnbm9yZUNhc2UgPSB0cnVlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZWxzZSAtPiBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJlcXVpcmUodmFsaWQpIHsgInBhY2thZ2UgcmVzb3VyY2UgY29udGVudCBkb2VzIG5vdCBtYXRjaCBpdHMgdHlwZTogJGxhYmVsIiB9CiAgICB9CgogICAgZnVuIHJlc29sdmUoCiAgICAgICAgcm9vdDogRmlsZSwKICAgICAgICByZXNvdXJjZXM6IExpc3Q8UGFja2FnZVJlc291cmNlPiwKICAgICAgICByZWZlcmVuY2U6IFN0cmluZz8sCiAgICAgICAgZXhwZWN0ZWRUeXBlOiBTdHJpbmcKICAgICk6IEZpbGU/IHsKICAgICAgICB2YWwgdmFsdWUgPSByZWZlcmVuY2U/LnRyaW0oKS5vckVtcHR5KCkKICAgICAgICBpZiAodmFsdWUuaXNCbGFuaygpKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBwYXRoID0gaWYgKHZhbHVlLnN0YXJ0c1dpdGgoQUxJQVNfUFJFRklYLCBpZ25vcmVDYXNlID0gdHJ1ZSkpIHsKICAgICAgICAgICAgdmFsIGFsaWFzID0gdmFsdWUuc3Vic3RyaW5nKEFMSUFTX1BSRUZJWC5sZW5ndGgpCiAgICAgICAgICAgIHJlc291cmNlcy5maXJzdE9yTnVsbCB7CiAgICAgICAgICAgICAgICBpdC5hbGlhcy5lcXVhbHMoYWxpYXMsIGlnbm9yZUNhc2UgPSB0cnVlKSAmJgogICAgICAgICAgICAgICAgICAgIGl0LnR5cGUuZXF1YWxzKGV4cGVjdGVkVHlwZSwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgICAgIH0/LnBhdGggPzogcmV0dXJuIG51bGwKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBub3JtYWxpemVQYXRoT3JOdWxsKHZhbHVlKSA/OiByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgICByZXF1aXJlRXh0ZW5zaW9uKHBhdGgsIGV4cGVjdGVkVHlwZSkKICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgeyByZXNvbHZlUmVsYXRpdmVGaWxlKHJvb3QsIHBhdGgpIH0KICAgICAgICAgICAgLmdldE9yTnVsbCgpCiAgICAgICAgICAgID8udGFrZUlmIHsgaXQuaXNGaWxlIH0KICAgIH0KCiAgICBmdW4gbm9ybWFsaXplUGF0aCh2YWx1ZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gcmVxdWlyZU5vdE51bGwobm9ybWFsaXplUGF0aE9yTnVsbCh2YWx1ZSkpIHsgImludmFsaWQgcGFja2FnZSByZXNvdXJjZSBwYXRoIiB9CiAgICB9CgogICAgZnVuIGlzU2FmZVJlZmVyZW5jZSh2YWx1ZTogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIHJlZmVyZW5jZSA9IHZhbHVlLnRyaW0oKQogICAgICAgIGlmIChyZWZlcmVuY2Uuc3RhcnRzV2l0aChBTElBU19QUkVGSVgsIGlnbm9yZUNhc2UgPSB0cnVlKSkgewogICAgICAgICAgICByZXR1cm4gYWxpYXNSZWdleC5tYXRjaGVzKHJlZmVyZW5jZS5zdWJzdHJpbmcoQUxJQVNfUFJFRklYLmxlbmd0aCkpCiAgICAgICAgfQogICAgICAgIHJldHVybiBub3JtYWxpemVQYXRoT3JOdWxsKHJlZmVyZW5jZSkgIT0gbnVsbAogICAgfQoKICAgIHByaXZhdGUgZnVuIG5vcm1hbGl6ZVBhdGhPck51bGwodmFsdWU6IFN0cmluZyk6IFN0cmluZz8gewogICAgICAgIHZhbCBwYXRoID0gdmFsdWUudHJpbSgpLnJlcGxhY2UoJ1xcJywgJy8nKQogICAgICAgIGlmIChwYXRoLmlzQmxhbmsoKSB8fCBwYXRoLnN0YXJ0c1dpdGgoJy8nKSB8fCBEUklWRV9QUkVGSVgubWF0Y2hlcyhwYXRoKSkgcmV0dXJuIG51bGwKICAgICAgICBpZiAocGF0aC5jb250YWlucygnPycpIHx8IHBhdGguY29udGFpbnMoJyMnKSB8fCAnXHUwMDAwJyBpbiBwYXRoKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBzZWdtZW50cyA9IHBhdGguc3BsaXQoJy8nKQogICAgICAgIGlmIChzZWdtZW50cy5hbnkgeyBpdC5pc0JsYW5rKCkgfHwgaXQgPT0gIi4iIHx8IGl0ID09ICIuLiIgfSkgcmV0dXJuIG51bGwKICAgICAgICBpZiAoc2VnbWVudHMuZmlyc3QoKS5sb3dlcmNhc2UoTG9jYWxlLlJPT1QpICFpbiBzZXRPZigiYXNzZXRzIiwgImltYWdlcyIpKSByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBzZWdtZW50cy5qb2luVG9TdHJpbmcoIi8iKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlc29sdmVSZWxhdGl2ZUZpbGUocm9vdDogRmlsZSwgcGF0aDogU3RyaW5nKTogRmlsZSB7CiAgICAgICAgdmFsIGNhbm9uaWNhbFJvb3QgPSByb290LmNhbm9uaWNhbEZpbGUKICAgICAgICB2YWwgZmlsZSA9IEZpbGUoY2Fub25pY2FsUm9vdCwgcGF0aCkuY2Fub25pY2FsRmlsZQogICAgICAgIHJlcXVpcmUoZmlsZS50b1BhdGgoKS5zdGFydHNXaXRoKGNhbm9uaWNhbFJvb3QudG9QYXRoKCkpICYmIGZpbGUgIT0gY2Fub25pY2FsUm9vdCkgewogICAgICAgICAgICAicGFja2FnZSByZXNvdXJjZSBlc2NhcGVzIGl0cyByb290IgogICAgICAgIH0KICAgICAgICByZXR1cm4gZmlsZQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlcXVpcmVFeHRlbnNpb24ocGF0aDogU3RyaW5nLCB0eXBlOiBTdHJpbmcpIHsKICAgICAgICB2YWwgZXh0ZW5zaW9uID0gcGF0aC5zdWJzdHJpbmdBZnRlckxhc3QoJy4nLCAiIikubG93ZXJjYXNlKExvY2FsZS5ST09UKQogICAgICAgIHZhbCBhbGxvd2VkID0gaWYgKHR5cGUgPT0gVFlQRV9GT05UKSBmb250RXh0ZW5zaW9ucyBlbHNlIGltYWdlRXh0ZW5zaW9ucwogICAgICAgIHJlcXVpcmUoZXh0ZW5zaW9uIGluIGFsbG93ZWQpIHsgInVuc3VwcG9ydGVkIHBhY2thZ2UgcmVzb3VyY2UgZmlsZTogJHBhdGgiIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBCeXRlQXJyYXkuc3RhcnRzV2l0aCh2YXJhcmcgdmFsdWVzOiBJbnQpOiBCb29sZWFuIHsKICAgICAgICBpZiAoc2l6ZSA8IHZhbHVlcy5zaXplKSByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gdmFsdWVzLmluZGljZXMuYWxsIHsgaW5kZXggLT4gdGhpc1tpbmRleF0udG9JbnQoKSBhbmQgMHhmZiA9PSB2YWx1ZXNbaW5kZXhdIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBCeXRlQXJyYXkuc3RhcnRzV2l0aEFzY2lpKHZhbHVlOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gc3RhcnRzV2l0aCgqdmFsdWUudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVNfQVNDSUkpLm1hcCB7IGl0LnRvSW50KCkgYW5kIDB4ZmYgfS50b0ludEFycmF5KCkpCiAgICB9CgogICAgcHJpdmF0ZSB2YWwgRFJJVkVfUFJFRklYID0gUmVnZXgoIl5bQS1aYS16XTouKiIpCn0K
+package io.legado.app.help.config
+
+import androidx.annotation.Keep
+import java.io.File
+import java.util.Locale
+
+@Keep
+data class PackageResource(
+    val alias: String,
+    val path: String,
+    val type: String
+)
+
+internal object PackageResourcePolicy {
+
+    const val ALIAS_PREFIX = "asset://"
+    const val TYPE_IMAGE = "image"
+    const val TYPE_FONT = "font"
+    const val MAX_RESOURCES = 512
+    const val MAX_IMAGE_BYTES = 64L * 1024L * 1024L
+    const val MAX_FONT_BYTES = 32L * 1024L * 1024L
+    const val MAX_SVG_BYTES = 4L * 1024L * 1024L
+    const val MAX_TOTAL_BYTES = 256L * 1024L * 1024L
+
+    private val aliasRegex = Regex("^[A-Za-z][A-Za-z0-9_.-]{0,63}$")
+    private val imageExtensions = setOf("png", "jpg", "jpeg", "webp", "gif", "bmp", "svg")
+    private val fontExtensions = setOf("ttf", "otf")
+
+    fun normalize(resources: List<PackageResource>): List<PackageResource> {
+        require(resources.size <= MAX_RESOURCES) { "package contains too many resources" }
+        val aliases = HashSet<String>()
+        val paths = HashSet<String>()
+        return resources.map { resource ->
+            val alias = resource.alias.trim()
+            require(aliasRegex.matches(alias)) { "invalid package resource alias: $alias" }
+            require(aliases.add(alias.lowercase(Locale.ROOT))) {
+                "duplicate package resource alias: $alias"
+            }
+            val path = normalizePath(resource.path)
+            require(paths.add(path.lowercase(Locale.ROOT))) {
+                "duplicate package resource path: $path"
+            }
+            val type = resource.type.trim().lowercase(Locale.ROOT)
+            require(type == TYPE_IMAGE || type == TYPE_FONT) {
+                "unsupported package resource type: $type"
+            }
+            requireExtension(path, type)
+            PackageResource(alias = alias, path = path, type = type)
+        }
+    }
+
+    fun validateFiles(root: File, resources: List<PackageResource>): List<PackageResource> {
+        val normalized = normalize(resources)
+        var totalBytes = 0L
+        normalized.forEach { resource ->
+            val file = resolveRelativeFile(root, resource.path)
+            require(file.isFile) { "package resource is missing: ${resource.path}" }
+            validateResolvedFile(file, resource.type, resource.path)
+            totalBytes += file.length()
+            require(totalBytes <= MAX_TOTAL_BYTES) { "package resources exceed the safety limit" }
+        }
+        return normalized
+    }
+
+    fun validateResolvedFile(file: File, type: String, label: String = file.name) {
+        val extension = file.extension.lowercase(Locale.ROOT)
+        val maxBytes = when {
+            type == TYPE_FONT -> MAX_FONT_BYTES
+            extension == "svg" -> MAX_SVG_BYTES
+            else -> MAX_IMAGE_BYTES
+        }
+        require(file.isFile && file.length() in 1..maxBytes) {
+            "package resource is empty or too large: $label"
+        }
+        val header = file.inputStream().use { input ->
+            ByteArray(16).also { input.read(it) }
+        }
+        val valid = if (type == TYPE_FONT) {
+            header.startsWith(0x00, 0x01, 0x00, 0x00) ||
+                header.startsWithAscii("OTTO") ||
+                header.startsWithAscii("ttcf")
+        } else {
+            when (extension) {
+                "png" -> header.startsWith(0x89, 0x50, 0x4e, 0x47)
+                "jpg", "jpeg" -> header.startsWith(0xff, 0xd8)
+                "webp" -> header.startsWithAscii("RIFF") && header.copyOfRange(8, 12).startsWithAscii("WEBP")
+                "gif" -> header.startsWithAscii("GIF8")
+                "bmp" -> header.startsWithAscii("BM")
+                "svg" -> file.inputStream().bufferedReader(Charsets.UTF_8).use { reader ->
+                    buildString {
+                        repeat(16) {
+                            val line = reader.readLine() ?: return@repeat
+                            append(line)
+                        }
+                    }.contains("<svg", ignoreCase = true)
+                }
+                else -> false
+            }
+        }
+        require(valid) { "package resource content does not match its type: $label" }
+    }
+
+    fun resolve(
+        root: File,
+        resources: List<PackageResource>,
+        reference: String?,
+        expectedType: String
+    ): File? {
+        val value = reference?.trim().orEmpty()
+        if (value.isBlank()) return null
+        val path = if (value.startsWith(ALIAS_PREFIX, ignoreCase = true)) {
+            val alias = value.substring(ALIAS_PREFIX.length)
+            resources.firstOrNull {
+                it.alias.equals(alias, ignoreCase = true) &&
+                    it.type.equals(expectedType, ignoreCase = true)
+            }?.path ?: return null
+        } else {
+            normalizePathOrNull(value) ?: return null
+        }
+        requireExtension(path, expectedType)
+        return runCatching { resolveRelativeFile(root, path) }
+            .getOrNull()
+            ?.takeIf { it.isFile }
+    }
+
+    fun normalizePath(value: String): String {
+        return requireNotNull(normalizePathOrNull(value)) { "invalid package resource path" }
+    }
+
+    fun isSafeReference(value: String): Boolean {
+        val reference = value.trim()
+        if (reference.startsWith(ALIAS_PREFIX, ignoreCase = true)) {
+            return aliasRegex.matches(reference.substring(ALIAS_PREFIX.length))
+        }
+        return normalizePathOrNull(reference) != null
+    }
+
+    private fun normalizePathOrNull(value: String): String? {
+        val path = value.trim().replace('\\', '/')
+        if (path.isBlank() || path.startsWith('/') || DRIVE_PREFIX.matches(path)) return null
+        if (path.contains('?') || path.contains('#') || '\u0000' in path) return null
+        val segments = path.split('/')
+        if (segments.any { it.isBlank() || it == "." || it == ".." }) return null
+        if (segments.first().lowercase(Locale.ROOT) !in setOf("assets", "images")) return null
+        return segments.joinToString("/")
+    }
+
+    private fun resolveRelativeFile(root: File, path: String): File {
+        val canonicalRoot = root.canonicalFile
+        val file = File(canonicalRoot, path).canonicalFile
+        require(file.toPath().startsWith(canonicalRoot.toPath()) && file != canonicalRoot) {
+            "package resource escapes its root"
+        }
+        return file
+    }
+
+    private fun requireExtension(path: String, type: String) {
+        val extension = path.substringAfterLast('.', "").lowercase(Locale.ROOT)
+        val allowed = if (type == TYPE_FONT) fontExtensions else imageExtensions
+        require(extension in allowed) { "unsupported package resource file: $path" }
+    }
+
+    private fun ByteArray.startsWith(vararg values: Int): Boolean {
+        if (size < values.size) return false
+        return values.indices.all { index -> this[index].toInt() and 0xff == values[index] }
+    }
+
+    private fun ByteArray.startsWithAscii(value: String): Boolean {
+        return startsWith(*value.toByteArray(Charsets.US_ASCII).map { it.toInt() and 0xff }.toIntArray())
+    }
+
+    private val DRIVE_PREFIX = Regex("^[A-Za-z]:.*")
+}

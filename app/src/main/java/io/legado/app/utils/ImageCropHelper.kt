@@ -1,1 +1,67 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5pbWFnZS5JbWFnZUNyb3BDb250cmFjdAppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBrb3RsaW4ubWF0aC5hYnMKCm9iamVjdCBJbWFnZUNyb3BIZWxwZXIgewoKICAgIGRhdGEgY2xhc3MgUmVxdWVzdCgKICAgICAgICB2YWwgcmVxdWVzdENvZGU6IEludCwKICAgICAgICB2YWwgb3V0cHV0UGF0aDogU3RyaW5nLAogICAgICAgIHZhbCBwYXJhbXM6IEltYWdlQ3JvcENvbnRyYWN0LlBhcmFtcwogICAgKQoKICAgIGZ1biBidWlsZFJlcXVlc3QoCiAgICAgICAgY29udGV4dDogQ29udGV4dCwKICAgICAgICBzb3VyY2VVcmk6IFVyaSwKICAgICAgICByZXF1ZXN0Q29kZTogSW50LAogICAgICAgIGFzcGVjdFdpZHRoOiBJbnQsCiAgICAgICAgYXNwZWN0SGVpZ2h0OiBJbnQsCiAgICAgICAgZGlyTmFtZTogU3RyaW5nLAogICAgICAgIHByZWZpeDogU3RyaW5nLAogICAgICAgIHRhcmdldFdpZHRoOiBJbnQKICAgICk6IFJlcXVlc3QgewogICAgICAgIHZhbCBhc3BlY3QgPSBub3JtYWxpemVBc3BlY3QoYXNwZWN0V2lkdGgsIGFzcGVjdEhlaWdodCkKICAgICAgICB2YWwgb3V0cHV0UGF0aCA9IGNyZWF0ZU91dHB1dFBhdGgoY29udGV4dCwgZGlyTmFtZSwgcHJlZml4KQogICAgICAgIHJldHVybiBSZXF1ZXN0KAogICAgICAgICAgICByZXF1ZXN0Q29kZSA9IHJlcXVlc3RDb2RlLAogICAgICAgICAgICBvdXRwdXRQYXRoID0gb3V0cHV0UGF0aCwKICAgICAgICAgICAgcGFyYW1zID0gSW1hZ2VDcm9wQ29udHJhY3QuUGFyYW1zKAogICAgICAgICAgICAgICAgdXJpID0gc291cmNlVXJpLAogICAgICAgICAgICAgICAgYXNwZWN0V2lkdGggPSBhc3BlY3QuZmlyc3QsCiAgICAgICAgICAgICAgICBhc3BlY3RIZWlnaHQgPSBhc3BlY3Quc2Vjb25kLAogICAgICAgICAgICAgICAgZGlyTmFtZSA9IGRpck5hbWUsCiAgICAgICAgICAgICAgICBwcmVmaXggPSBwcmVmaXgsCiAgICAgICAgICAgICAgICB0YXJnZXRXaWR0aCA9IHRhcmdldFdpZHRoLAogICAgICAgICAgICAgICAgb3V0cHV0UGF0aCA9IG91dHB1dFBhdGgKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBmdW4gc2NyZWVuQXNwZWN0KGNvbnRleHQ6IENvbnRleHQpOiBQYWlyPEludCwgSW50PiB7CiAgICAgICAgdmFsIG1ldHJpY3MgPSBjb250ZXh0LnJlc291cmNlcy5kaXNwbGF5TWV0cmljcwogICAgICAgIHJldHVybiBub3JtYWxpemVBc3BlY3QoCiAgICAgICAgICAgIG1ldHJpY3Mud2lkdGhQaXhlbHMuY29lcmNlQXRMZWFzdCgxKSwKICAgICAgICAgICAgbWV0cmljcy5oZWlnaHRQaXhlbHMuY29lcmNlQXRMZWFzdCgxKQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjcmVhdGVPdXRwdXRQYXRoKGNvbnRleHQ6IENvbnRleHQsIGRpck5hbWU6IFN0cmluZywgcHJlZml4OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBkaXIgPSBjb250ZXh0LmV4dGVybmFsRmlsZXMuZ2V0RmlsZShkaXJOYW1lKS5hcHBseSB7IG1rZGlycygpIH0KICAgICAgICByZXR1cm4gRmlsZShkaXIsICIke3ByZWZpeH1fJHtTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKX0uanBnIikuYWJzb2x1dGVQYXRoCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbm9ybWFsaXplQXNwZWN0KHdpZHRoOiBJbnQsIGhlaWdodDogSW50KTogUGFpcjxJbnQsIEludD4gewogICAgICAgIHZhbCBzYWZlV2lkdGggPSBhYnMod2lkdGgpLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICB2YWwgc2FmZUhlaWdodCA9IGFicyhoZWlnaHQpLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICB2YWwgZGl2aXNvciA9IGdjZChzYWZlV2lkdGgsIHNhZmVIZWlnaHQpCiAgICAgICAgcmV0dXJuIHNhZmVXaWR0aCAvIGRpdmlzb3IgdG8gc2FmZUhlaWdodCAvIGRpdmlzb3IKICAgIH0KCiAgICBwcml2YXRlIHRhaWxyZWMgZnVuIGdjZChhOiBJbnQsIGI6IEludCk6IEludCB7CiAgICAgICAgcmV0dXJuIGlmIChiID09IDApIGEgZWxzZSBnY2QoYiwgYSAlIGIpCiAgICB9Cn0K
+package io.legado.app.utils
+
+import android.content.Context
+import android.net.Uri
+import io.legado.app.ui.image.ImageCropContract
+import java.io.File
+import kotlin.math.abs
+
+object ImageCropHelper {
+
+    data class Request(
+        val requestCode: Int,
+        val outputPath: String,
+        val params: ImageCropContract.Params
+    )
+
+    fun buildRequest(
+        context: Context,
+        sourceUri: Uri,
+        requestCode: Int,
+        aspectWidth: Int,
+        aspectHeight: Int,
+        dirName: String,
+        prefix: String,
+        targetWidth: Int
+    ): Request {
+        val aspect = normalizeAspect(aspectWidth, aspectHeight)
+        val outputPath = createOutputPath(context, dirName, prefix)
+        return Request(
+            requestCode = requestCode,
+            outputPath = outputPath,
+            params = ImageCropContract.Params(
+                uri = sourceUri,
+                aspectWidth = aspect.first,
+                aspectHeight = aspect.second,
+                dirName = dirName,
+                prefix = prefix,
+                targetWidth = targetWidth,
+                outputPath = outputPath
+            )
+        )
+    }
+
+    fun screenAspect(context: Context): Pair<Int, Int> {
+        val metrics = context.resources.displayMetrics
+        return normalizeAspect(
+            metrics.widthPixels.coerceAtLeast(1),
+            metrics.heightPixels.coerceAtLeast(1)
+        )
+    }
+
+    private fun createOutputPath(context: Context, dirName: String, prefix: String): String {
+        val dir = context.externalFiles.getFile(dirName).apply { mkdirs() }
+        return File(dir, "${prefix}_${System.currentTimeMillis()}.jpg").absolutePath
+    }
+
+    private fun normalizeAspect(width: Int, height: Int): Pair<Int, Int> {
+        val safeWidth = abs(width).coerceAtLeast(1)
+        val safeHeight = abs(height).coerceAtLeast(1)
+        val divisor = gcd(safeWidth, safeHeight)
+        return safeWidth / divisor to safeHeight / divisor
+    }
+
+    private tailrec fun gcd(a: Int, b: Int): Int {
+        return if (b == 0) a else gcd(b, a % b)
+    }
+}

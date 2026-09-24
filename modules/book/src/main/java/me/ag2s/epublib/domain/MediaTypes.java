@@ -1,1 +1,102 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEudXRpbC5MaW5rZWRIYXNoTWFwOwppbXBvcnQgamF2YS51dGlsLk1hcDsKCmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC5TdHJpbmdVdGlsOwoKCi8qKgogKiBNYW5hZ2VzIG1lZGlhdHlwZXMgdGhhdCBhcmUgdXNlZCBieSBlcHVicwogKgogKiBAYXV0aG9yIHBhdWwKICovCnB1YmxpYyBjbGFzcyBNZWRpYVR5cGVzIHsKCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIE1lZGlhVHlwZSBYSFRNTCA9IG5ldyBNZWRpYVR5cGUoImFwcGxpY2F0aW9uL3hodG1sK3htbCIsCiAgICAgICAgICAgICIueGh0bWwiLCBuZXcgU3RyaW5nW117Ii5odG0iLCAiLmh0bWwiLCAiLnhodG1sIn0pOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBNZWRpYVR5cGUgRVBVQiA9IG5ldyBNZWRpYVR5cGUoImFwcGxpY2F0aW9uL2VwdWIremlwIiwKICAgICAgICAgICAgIi5lcHViIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIE1lZGlhVHlwZSBOQ1ggPSBuZXcgTWVkaWFUeXBlKCJhcHBsaWNhdGlvbi94LWR0Ym5jeCt4bWwiLAogICAgICAgICAgICAiLm5jeCIpOwoKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgTWVkaWFUeXBlIEpBVkFTQ1JJUFQgPSBuZXcgTWVkaWFUeXBlKCJ0ZXh0L2phdmFzY3JpcHQiLAogICAgICAgICAgICAiLmpzIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIE1lZGlhVHlwZSBDU1MgPSBuZXcgTWVkaWFUeXBlKCJ0ZXh0L2NzcyIsICIuY3NzIik7CgogICAgLy8gaW1hZ2VzCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIE1lZGlhVHlwZSBKUEcgPSBuZXcgTWVkaWFUeXBlKCJpbWFnZS9qcGVnIiwgIi5qcGciLAogICAgICAgICAgICBuZXcgU3RyaW5nW117Ii5qcGciLCAiLmpwZWcifSk7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIE1lZGlhVHlwZSBQTkcgPSBuZXcgTWVkaWFUeXBlKCJpbWFnZS9wbmciLCAiLnBuZyIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBNZWRpYVR5cGUgR0lGID0gbmV3IE1lZGlhVHlwZSgiaW1hZ2UvZ2lmIiwgIi5naWYiKTsKCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIE1lZGlhVHlwZSBTVkcgPSBuZXcgTWVkaWFUeXBlKCJpbWFnZS9zdmcreG1sIiwgIi5zdmciKTsKCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIE1lZGlhVHlwZSBXRUJQID0gbmV3IE1lZGlhVHlwZSgiaW1hZ2Uvd2VicCIsICIud2VicCIpOwoKICAgIC8vIGZvbnRzCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIE1lZGlhVHlwZSBUVEYgPSBuZXcgTWVkaWFUeXBlKAogICAgICAgICAgICAiYXBwbGljYXRpb24veC10cnVldHlwZS1mb250IiwgIi50dGYiKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgTWVkaWFUeXBlIE9QRU5UWVBFID0gbmV3IE1lZGlhVHlwZSgKICAgICAgICAgICAgImFwcGxpY2F0aW9uL3ZuZC5tcy1vcGVudHlwZSIsICIub3RmIik7CiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIE1lZGlhVHlwZSBXT0ZGID0gbmV3IE1lZGlhVHlwZSgiYXBwbGljYXRpb24vZm9udC13b2ZmIiwKICAgICAgICAgICAgIi53b2ZmIik7CgogICAgLy8gYXVkaW8KICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgTWVkaWFUeXBlIE1QMyA9IG5ldyBNZWRpYVR5cGUoImF1ZGlvL21wZWciLCAiLm1wMyIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBNZWRpYVR5cGUgT0dHID0gbmV3IE1lZGlhVHlwZSgiYXVkaW8vb2dnIiwgIi5vZ2ciKTsKCiAgICAvLyB2aWRlbwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBNZWRpYVR5cGUgTVA0ID0gbmV3IE1lZGlhVHlwZSgidmlkZW8vbXA0IiwgIi5tcDQiKTsKCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIE1lZGlhVHlwZSBTTUlMID0gbmV3IE1lZGlhVHlwZSgiYXBwbGljYXRpb24vc21pbCt4bWwiLAogICAgICAgICAgICAiLnNtaWwiKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgTWVkaWFUeXBlIFhQR1QgPSBuZXcgTWVkaWFUeXBlKAogICAgICAgICAgICAiYXBwbGljYXRpb24vYWRvYmUtcGFnZS10ZW1wbGF0ZSt4bWwiLCAiLnhwZ3QiKTsKICAgIHB1YmxpYyBzdGF0aWMgZmluYWwgTWVkaWFUeXBlIFBMUyA9IG5ldyBNZWRpYVR5cGUoImFwcGxpY2F0aW9uL3Bscyt4bWwiLAogICAgICAgICAgICAiLnBscyIpOwogICAgcHVibGljIHN0YXRpYyBmaW5hbCBNZWRpYVR5cGUgVU5LTk9XTiA9IG5ldyBNZWRpYVR5cGUoImFwcGxpY2F0aW9uL29jdGV0LXN0cmVhbSIsICIiKTsKCiAgICBwdWJsaWMgc3RhdGljIGZpbmFsIE1lZGlhVHlwZVtdIG1lZGlhVHlwZXMgPSBuZXcgTWVkaWFUeXBlW117CiAgICAgICAgICAgIFhIVE1MLCBFUFVCLCBKUEcsIFBORywgR0lGLCBXRUJQLCBDU1MsIFNWRywgVFRGLCBOQ1gsIFhQR1QsIE9QRU5UWVBFLCBXT0ZGLAogICAgICAgICAgICBTTUlMLCBQTFMsIEpBVkFTQ1JJUFQsIE1QMywgTVA0LCBPR0csIFVOS05PV04KICAgIH07CgogICAgcHVibGljIHN0YXRpYyBmaW5hbCBNYXA8U3RyaW5nLCBNZWRpYVR5cGU+IG1lZGlhVHlwZXNCeU5hbWUgPSBuZXcgTGlua2VkSGFzaE1hcDw+KCk7CgogICAgc3RhdGljIHsKICAgICAgICBmb3IgKE1lZGlhVHlwZSBtZWRpYVR5cGUgOiBtZWRpYVR5cGVzKSB7CiAgICAgICAgICAgIG1lZGlhVHlwZXNCeU5hbWUucHV0KG1lZGlhVHlwZS5nZXROYW1lKCksIG1lZGlhVHlwZSk7CiAgICAgICAgfQogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgYm9vbGVhbiBpc0JpdG1hcEltYWdlKE1lZGlhVHlwZSBtZWRpYVR5cGUpIHsKICAgICAgICByZXR1cm4gbWVkaWFUeXBlID09IEpQRyB8fCBtZWRpYVR5cGUgPT0gUE5HIHx8IG1lZGlhVHlwZSA9PSBHSUYgfHwgbWVkaWFUeXBlID09IFdFQlA7CiAgICB9CgogICAgcHVibGljIHN0YXRpYyBib29sZWFuIGlzSW1hZ2UoTWVkaWFUeXBlIG1lZGlhVHlwZSkgewogICAgICAgIHJldHVybiBtZWRpYVR5cGUgPT0gSlBHIHx8IG1lZGlhVHlwZSA9PSBQTkcgfHwgbWVkaWFUeXBlID09IEdJRiB8fCBtZWRpYVR5cGUgPT0gU1ZHIHx8IG1lZGlhVHlwZSA9PSBXRUJQOwogICAgfQoKICAgIC8qKgogICAgICogR2V0cyB0aGUgTWVkaWFUeXBlIGJhc2VkIG9uIHRoZSBmaWxlIGV4dGVuc2lvbi4KICAgICAqIE51bGwgb2Ygbm8gbWF0Y2hpbmcgZXh0ZW5zaW9uIGZvdW5kLgogICAgICoKICAgICAqIEBwYXJhbSBmaWxlbmFtZSBmaWxlbmFtZQogICAgICogQHJldHVybiB0aGUgTWVkaWFUeXBlIGJhc2VkIG9uIHRoZSBmaWxlIGV4dGVuc2lvbi4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBNZWRpYVR5cGUgZGV0ZXJtaW5lTWVkaWFUeXBlKFN0cmluZyBmaWxlbmFtZSkgewogICAgICAgIGZvciAoTWVkaWFUeXBlIG1lZGlhVHlwZSA6IG1lZGlhVHlwZXNCeU5hbWUudmFsdWVzKCkpIHsKICAgICAgICAgICAgZm9yIChTdHJpbmcgZXh0ZW5zaW9uIDogbWVkaWFUeXBlLmdldEV4dGVuc2lvbnMoKSkgewogICAgICAgICAgICAgICAgaWYgKFN0cmluZ1V0aWwuZW5kc1dpdGhJZ25vcmVDYXNlKGZpbGVuYW1lLCBleHRlbnNpb24pKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIG1lZGlhVHlwZTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbDsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIE1lZGlhVHlwZSBnZXRNZWRpYVR5cGVCeU5hbWUoU3RyaW5nIG1lZGlhVHlwZU5hbWUpIHsKICAgICAgICByZXR1cm4gbWVkaWFUeXBlc0J5TmFtZS5nZXQobWVkaWFUeXBlTmFtZSk7CiAgICB9Cn0K
+package me.ag2s.epublib.domain;
+
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+import me.ag2s.epublib.util.StringUtil;
+
+
+/**
+ * Manages mediatypes that are used by epubs
+ *
+ * @author paul
+ */
+public class MediaTypes {
+
+    public static final MediaType XHTML = new MediaType("application/xhtml+xml",
+            ".xhtml", new String[]{".htm", ".html", ".xhtml"});
+    public static final MediaType EPUB = new MediaType("application/epub+zip",
+            ".epub");
+    public static final MediaType NCX = new MediaType("application/x-dtbncx+xml",
+            ".ncx");
+
+    public static final MediaType JAVASCRIPT = new MediaType("text/javascript",
+            ".js");
+    public static final MediaType CSS = new MediaType("text/css", ".css");
+
+    // images
+    public static final MediaType JPG = new MediaType("image/jpeg", ".jpg",
+            new String[]{".jpg", ".jpeg"});
+    public static final MediaType PNG = new MediaType("image/png", ".png");
+    public static final MediaType GIF = new MediaType("image/gif", ".gif");
+
+    public static final MediaType SVG = new MediaType("image/svg+xml", ".svg");
+
+    public static final MediaType WEBP = new MediaType("image/webp", ".webp");
+
+    // fonts
+    public static final MediaType TTF = new MediaType(
+            "application/x-truetype-font", ".ttf");
+    public static final MediaType OPENTYPE = new MediaType(
+            "application/vnd.ms-opentype", ".otf");
+    public static final MediaType WOFF = new MediaType("application/font-woff",
+            ".woff");
+
+    // audio
+    public static final MediaType MP3 = new MediaType("audio/mpeg", ".mp3");
+    public static final MediaType OGG = new MediaType("audio/ogg", ".ogg");
+
+    // video
+    public static final MediaType MP4 = new MediaType("video/mp4", ".mp4");
+
+    public static final MediaType SMIL = new MediaType("application/smil+xml",
+            ".smil");
+    public static final MediaType XPGT = new MediaType(
+            "application/adobe-page-template+xml", ".xpgt");
+    public static final MediaType PLS = new MediaType("application/pls+xml",
+            ".pls");
+    public static final MediaType UNKNOWN = new MediaType("application/octet-stream", "");
+
+    public static final MediaType[] mediaTypes = new MediaType[]{
+            XHTML, EPUB, JPG, PNG, GIF, WEBP, CSS, SVG, TTF, NCX, XPGT, OPENTYPE, WOFF,
+            SMIL, PLS, JAVASCRIPT, MP3, MP4, OGG, UNKNOWN
+    };
+
+    public static final Map<String, MediaType> mediaTypesByName = new LinkedHashMap<>();
+
+    static {
+        for (MediaType mediaType : mediaTypes) {
+            mediaTypesByName.put(mediaType.getName(), mediaType);
+        }
+    }
+
+    public static boolean isBitmapImage(MediaType mediaType) {
+        return mediaType == JPG || mediaType == PNG || mediaType == GIF || mediaType == WEBP;
+    }
+
+    public static boolean isImage(MediaType mediaType) {
+        return mediaType == JPG || mediaType == PNG || mediaType == GIF || mediaType == SVG || mediaType == WEBP;
+    }
+
+    /**
+     * Gets the MediaType based on the file extension.
+     * Null of no matching extension found.
+     *
+     * @param filename filename
+     * @return the MediaType based on the file extension.
+     */
+    public static MediaType determineMediaType(String filename) {
+        for (MediaType mediaType : mediaTypesByName.values()) {
+            for (String extension : mediaType.getExtensions()) {
+                if (StringUtil.endsWithIgnoreCase(filename, extension)) {
+                    return mediaType;
+                }
+            }
+        }
+        return null;
+    }
+
+    public static MediaType getMediaTypeByName(String mediaTypeName) {
+        return mediaTypesByName.get(mediaTypeName);
+    }
+}

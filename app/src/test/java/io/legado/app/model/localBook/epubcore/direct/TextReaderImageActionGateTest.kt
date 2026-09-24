@@ -1,1 +1,71 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LioKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBUZXh0UmVhZGVySW1hZ2VBY3Rpb25HYXRlVGVzdCB7CiAgICBwcml2YXRlIHZhbCBhY3Rpb24gPSBUZXh0UmVhZGVySW1hZ2VBY3Rpb24oImltYWdlLnBuZyx7XCJjbGlja1wiOlwic291cmNlKClcIn0iLCAic291cmNlKCkiKQogICAgcHJpdmF0ZSB2YWwgaW1hZ2VzID0gVGV4dFJlYWRlclNvdXJjZUltYWdlcygiaHR0cHM6Ly9zb3VyY2UvIiwgdHJ1ZSwgbWFwT2YoImltYWdlLTAiIHRvIGFjdGlvbikpCiAgICBwcml2YXRlIGZ1biBjaGFwdGVyKCkgPSBFcHViRGlyZWN0Q2hhcHRlcigKICAgICAgICBjaGFwdGVySW5kZXggPSAzLCBocmVmID0gInRleHQvMy9oYXNoLmh0bWwiLCB0aXRsZSA9ICJDaGFwdGVyIiwgYmFzZVVybCA9ICJodHRwczovL3RleHQuZXB1Yi5sb2NhbC90ZXh0LzMvaGFzaC5odG1sIiwKICAgICAgICBodG1sID0gIiIsIHBsYWluVGV4dCA9ICJ0ZXh0Iiwgc3RhcnRGcmFnbWVudElkID0gbnVsbCwgZW5kRnJhZ21lbnRJZCA9IG51bGwsCiAgICAgICAgbGF5b3V0TW9kZSA9IEVwdWJEaXJlY3RMYXlvdXRNb2RlLlJFRkxPV0FCTEUsIHZpZXdwb3J0V2lkdGggPSBudWxsLCB2aWV3cG9ydEhlaWdodCA9IG51bGwsCiAgICAgICAgcHVibGlzaGVyT3JpZW50YXRpb24gPSAiYXV0byIsIHB1Ymxpc2hlclNwcmVhZCA9ICJhdXRvIiwgcHVibGlzaGVyRnVsbHNjcmVlbiA9IGZhbHNlLAogICAgICAgIGZ1bGxQYWdlQXJ0d29yayA9IGZhbHNlLCBpbXBsaWNpdFNpbmdsZVBhZ2UgPSBmYWxzZSwgZHVva2FuR2FsbGVyeSA9IGZhbHNlLCBzY3JpcHRlZCA9IGZhbHNlLAogICAgICAgIHBhZ2VQcm9ncmVzc2lvbkRpcmVjdGlvbiA9IG51bGwsIHNvdXJjZUNoYXB0ZXJVcmwgPSAiY2hhcHRlci0zIiwgc291cmNlSW1hZ2VzID0gaW1hZ2VzCiAgICApCiAgICBwcml2YXRlIGZ1biBldmVudChzZXF1ZW5jZTogTG9uZyA9IDEpID0gVGV4dFJlYWRlckltYWdlQWN0aW9uR2F0ZS5FdmVudCgxMCwgMiwgOCwgImltYWdlLTAiLCBzZXF1ZW5jZSkKCiAgICBAVGVzdCBmdW4gYHN0YWxlIHBhZ2UgbGF5b3V0IHRva2VuIGFuZCBoaWRkZW4gdmlldyBldmVudHMgY2Fubm90IGNvbnN1bWUgYSB2YWxpZCBhY3Rpb25gKCkgewogICAgICAgIHZhbCBnYXRlID0gVGV4dFJlYWRlckltYWdlQWN0aW9uR2F0ZSgpCiAgICAgICAgdmFsIGNoYXB0ZXIgPSBjaGFwdGVyKCkKICAgICAgICBmb3IgKGV2ZW50IGluIGxpc3RPZihldmVudCgpLmNvcHkoZ2VuZXJhdGlvbiA9IDkpLCBldmVudCgpLmNvcHkocGFnZSA9IDEpLAogICAgICAgICAgICBldmVudCgpLmNvcHkocmV2aXNpb24gPSA3KSwgZXZlbnQoKS5jb3B5KGltYWdlSWQgPSAidW5rbm93biIpLCBldmVudCgpLmNvcHkoc2VxdWVuY2UgPSAwKSkpIHsKICAgICAgICAgICAgYXNzZXJ0TnVsbChnYXRlLmFjY2VwdChjaGFwdGVyLCAxMCwgMiwgOCwgZXZlbnQsIHRydWUsIDEwMDApKQogICAgICAgIH0KICAgICAgICBhc3NlcnROdWxsKGdhdGUuYWNjZXB0KGNoYXB0ZXIsIDEwLCAyLCA4LCBldmVudCgpLCBmYWxzZSwgMTAwMCkpCiAgICAgICAgYXNzZXJ0U2FtZShhY3Rpb24sIGdhdGUuYWNjZXB0KGNoYXB0ZXIsIDEwLCAyLCA4LCBldmVudCgpLCB0cnVlLCAxMDAwKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYHJlcGxheXMgYW5kIHJhcGlkIGR1cGxpY2F0ZXMgYXJlIHJlamVjdGVkIGV2ZW4gYWZ0ZXIgYSBkZWxheWAoKSB7CiAgICAgICAgdmFsIGdhdGUgPSBUZXh0UmVhZGVySW1hZ2VBY3Rpb25HYXRlKCkKICAgICAgICB2YWwgY2hhcHRlciA9IGNoYXB0ZXIoKQogICAgICAgIGFzc2VydFNhbWUoYWN0aW9uLCBnYXRlLmFjY2VwdChjaGFwdGVyLCAxMCwgMiwgOCwgZXZlbnQoKSwgdHJ1ZSwgMTAwMCkpCiAgICAgICAgYXNzZXJ0TnVsbChnYXRlLmFjY2VwdChjaGFwdGVyLCAxMCwgMiwgOCwgZXZlbnQoMiksIHRydWUsIDExMDApKQogICAgICAgIGFzc2VydE51bGwoZ2F0ZS5hY2NlcHQoY2hhcHRlciwgMTAsIDIsIDgsIGV2ZW50KDIpLCB0cnVlLCAyMDAwKSkKICAgICAgICBhc3NlcnRTYW1lKGFjdGlvbiwgZ2F0ZS5hY2NlcHQoY2hhcHRlciwgMTAsIDIsIDgsIGV2ZW50KDMpLCB0cnVlLCAyMDAwKSkKICAgICAgICBhc3NlcnROdWxsKGdhdGUuYWNjZXB0KGNoYXB0ZXIsIDEwLCAyLCA4LCBldmVudCgpLCB0cnVlLCAzMDAwKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYHByb21vdGVkIGRvY3VtZW50IHN0YXJ0cyBpdHMgb3duIGFjdGlvbiBzZXF1ZW5jZSB3aXRob3V0IGFjY2VwdGluZyBvbGQgdG9rZW5zYCgpIHsKICAgICAgICB2YWwgZ2F0ZSA9IFRleHRSZWFkZXJJbWFnZUFjdGlvbkdhdGUoKQogICAgICAgIHZhbCBmaXJzdCA9IGNoYXB0ZXIoKQogICAgICAgIGFzc2VydFNhbWUoYWN0aW9uLCBnYXRlLmFjY2VwdChmaXJzdCwgMTAsIDIsIDgsIGV2ZW50KDQwKSwgdHJ1ZSwgMTAwMCkpCiAgICAgICAgdmFsIHNlY29uZCA9IGZpcnN0LmNvcHkoY2hhcHRlckluZGV4ID0gNCwgc291cmNlQ2hhcHRlclVybCA9ICJjaGFwdGVyLTQiLCBocmVmID0gInRleHQvNC9oYXNoLmh0bWwiKQogICAgICAgIGFzc2VydE51bGwoZ2F0ZS5hY2NlcHQoc2Vjb25kLCAxMSwgMiwgOCwgZXZlbnQoNDEpLCB0cnVlLCAyMDAwKSkKICAgICAgICBhc3NlcnRTYW1lKGFjdGlvbiwgZ2F0ZS5hY2NlcHQoc2Vjb25kLCAxMSwgMiwgOCwgZXZlbnQoKS5jb3B5KGdlbmVyYXRpb24gPSAxMSksIHRydWUsIDIwMDApKQogICAgfQoKICAgIEBUZXN0IGZ1biBgcHVibGlzaGVyIEVQVUIgYW5kIHBhcmFncmFwaCBuYW1lc3BhY2UgY2Fubm90IGVudGVyIHNvdXJjZSBleGVjdXRvcmAoKSB7CiAgICAgICAgdmFsIGdhdGUgPSBUZXh0UmVhZGVySW1hZ2VBY3Rpb25HYXRlKCkKICAgICAgICB2YWwgY2hhcHRlciA9IGNoYXB0ZXIoKQogICAgICAgIGFzc2VydE51bGwoZ2F0ZS5hY2NlcHQoY2hhcHRlci5jb3B5KHNvdXJjZUNoYXB0ZXJVcmwgPSBudWxsKSwgMTAsIDIsIDgsIGV2ZW50KCksIHRydWUsIDEwMDApKQogICAgICAgIGFzc2VydE51bGwoZ2F0ZS5hY2NlcHQoY2hhcHRlci5jb3B5KHNvdXJjZUltYWdlcyA9IG51bGwpLCAxMCwgMiwgOCwgZXZlbnQoKSwgdHJ1ZSwgMTAwMCkpCiAgICAgICAgYXNzZXJ0TnVsbChnYXRlLmFjY2VwdChjaGFwdGVyLmNvcHkoc291cmNlSW1hZ2VzID0gaW1hZ2VzLmNvcHkoc291cmNlS2V5ID0gbnVsbCkpLCAxMCwgMiwgOCwgZXZlbnQoKSwgdHJ1ZSwgMTAwMCkpCiAgICAgICAgZm9yIChjbGljayBpbiBsaXN0T2YoInJ1bGU6MTpiYWQoKSIsICIgcGFyYWdyYXBoUnVsZTpiYWQoKSIsICIiKSkgewogICAgICAgICAgICB2YWwgcmVqZWN0ZWQgPSBjaGFwdGVyLmNvcHkoc291cmNlSW1hZ2VzID0gaW1hZ2VzLmNvcHkoYWN0aW9ucyA9IG1hcE9mKCJpbWFnZS0wIiB0byBhY3Rpb24uY29weShjbGljayA9IGNsaWNrKSkpKQogICAgICAgICAgICBhc3NlcnROdWxsKGdhdGUuYWNjZXB0KHJlamVjdGVkLCAxMCwgMiwgOCwgZXZlbnQoKSwgdHJ1ZSwgMTAwMCkpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgaW1hZ2UgcHJlZmVyZW5jZXMgcHJlc2VydmUgcHJldmlldyBkaXNhYmxlIGNvbXBhdGliaWxpdHkgYW5kIGRvdWJsZSBjbGljayBiZWhhdmlvcmAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKCJlcHViIiwgVGV4dFJlYWRlckltYWdlQ2xpY2tQb2xpY3kubW9kZSgiMSIsIG51bGwpKQogICAgICAgIGFzc2VydEZhbHNlKFRleHRSZWFkZXJJbWFnZUNsaWNrUG9saWN5LmFsbG93c0FjdGlvbihudWxsLCBudWxsKSkKICAgICAgICBmb3IgKHByZWZlcmVuY2UgaW4gbGlzdE9mKG51bGwsICIwIiwgIjIiLCAiNCIpKSBhc3NlcnRUcnVlKFRleHRSZWFkZXJJbWFnZUNsaWNrUG9saWN5LmFsbG93c0FjdGlvbihwcmVmZXJlbmNlLCBpbWFnZXMpKQogICAgICAgIGZvciAocHJlZmVyZW5jZSBpbiBsaXN0T2YoIjEiLCAiMyIpKSBhc3NlcnRGYWxzZShUZXh0UmVhZGVySW1hZ2VDbGlja1BvbGljeS5hbGxvd3NBY3Rpb24ocHJlZmVyZW5jZSwgaW1hZ2VzKSkKICAgICAgICB2YWwgbG9jYWwgPSBpbWFnZXMuY29weShvbmxpbmVUZXh0ID0gZmFsc2UsIHNvdXJjZUtleSA9IG51bGwpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCIzIiwgVGV4dFJlYWRlckltYWdlQ2xpY2tQb2xpY3kubW9kZSgiMiIsIGxvY2FsKSkKICAgICAgICBhc3NlcnRFcXVhbHMoIjEiLCBUZXh0UmVhZGVySW1hZ2VDbGlja1BvbGljeS5tb2RlKCIxIiwgbG9jYWwpKQogICAgICAgIGFzc2VydEZhbHNlKFRleHRSZWFkZXJJbWFnZUNsaWNrUG9saWN5LmFsbG93c0FjdGlvbigiNCIsIGxvY2FsKSkKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.direct
+
+import org.junit.Assert.*
+import org.junit.Test
+
+class TextReaderImageActionGateTest {
+    private val action = TextReaderImageAction("image.png,{\"click\":\"source()\"}", "source()")
+    private val images = TextReaderSourceImages("https://source/", true, mapOf("image-0" to action))
+    private fun chapter() = EpubDirectChapter(
+        chapterIndex = 3, href = "text/3/hash.html", title = "Chapter", baseUrl = "https://text.epub.local/text/3/hash.html",
+        html = "", plainText = "text", startFragmentId = null, endFragmentId = null,
+        layoutMode = EpubDirectLayoutMode.REFLOWABLE, viewportWidth = null, viewportHeight = null,
+        publisherOrientation = "auto", publisherSpread = "auto", publisherFullscreen = false,
+        fullPageArtwork = false, implicitSinglePage = false, duokanGallery = false, scripted = false,
+        pageProgressionDirection = null, sourceChapterUrl = "chapter-3", sourceImages = images
+    )
+    private fun event(sequence: Long = 1) = TextReaderImageActionGate.Event(10, 2, 8, "image-0", sequence)
+
+    @Test fun `stale page layout token and hidden view events cannot consume a valid action`() {
+        val gate = TextReaderImageActionGate()
+        val chapter = chapter()
+        for (event in listOf(event().copy(generation = 9), event().copy(page = 1),
+            event().copy(revision = 7), event().copy(imageId = "unknown"), event().copy(sequence = 0))) {
+            assertNull(gate.accept(chapter, 10, 2, 8, event, true, 1000))
+        }
+        assertNull(gate.accept(chapter, 10, 2, 8, event(), false, 1000))
+        assertSame(action, gate.accept(chapter, 10, 2, 8, event(), true, 1000))
+    }
+
+    @Test fun `replays and rapid duplicates are rejected even after a delay`() {
+        val gate = TextReaderImageActionGate()
+        val chapter = chapter()
+        assertSame(action, gate.accept(chapter, 10, 2, 8, event(), true, 1000))
+        assertNull(gate.accept(chapter, 10, 2, 8, event(2), true, 1100))
+        assertNull(gate.accept(chapter, 10, 2, 8, event(2), true, 2000))
+        assertSame(action, gate.accept(chapter, 10, 2, 8, event(3), true, 2000))
+        assertNull(gate.accept(chapter, 10, 2, 8, event(), true, 3000))
+    }
+
+    @Test fun `promoted document starts its own action sequence without accepting old tokens`() {
+        val gate = TextReaderImageActionGate()
+        val first = chapter()
+        assertSame(action, gate.accept(first, 10, 2, 8, event(40), true, 1000))
+        val second = first.copy(chapterIndex = 4, sourceChapterUrl = "chapter-4", href = "text/4/hash.html")
+        assertNull(gate.accept(second, 11, 2, 8, event(41), true, 2000))
+        assertSame(action, gate.accept(second, 11, 2, 8, event().copy(generation = 11), true, 2000))
+    }
+
+    @Test fun `publisher EPUB and paragraph namespace cannot enter source executor`() {
+        val gate = TextReaderImageActionGate()
+        val chapter = chapter()
+        assertNull(gate.accept(chapter.copy(sourceChapterUrl = null), 10, 2, 8, event(), true, 1000))
+        assertNull(gate.accept(chapter.copy(sourceImages = null), 10, 2, 8, event(), true, 1000))
+        assertNull(gate.accept(chapter.copy(sourceImages = images.copy(sourceKey = null)), 10, 2, 8, event(), true, 1000))
+        for (click in listOf("rule:1:bad()", " paragraphRule:bad()", "")) {
+            val rejected = chapter.copy(sourceImages = images.copy(actions = mapOf("image-0" to action.copy(click = click))))
+            assertNull(gate.accept(rejected, 10, 2, 8, event(), true, 1000))
+        }
+    }
+
+    @Test fun `image preferences preserve preview disable compatibility and double click behavior`() {
+        assertEquals("epub", TextReaderImageClickPolicy.mode("1", null))
+        assertFalse(TextReaderImageClickPolicy.allowsAction(null, null))
+        for (preference in listOf(null, "0", "2", "4")) assertTrue(TextReaderImageClickPolicy.allowsAction(preference, images))
+        for (preference in listOf("1", "3")) assertFalse(TextReaderImageClickPolicy.allowsAction(preference, images))
+        val local = images.copy(onlineText = false, sourceKey = null)
+        assertEquals("3", TextReaderImageClickPolicy.mode("2", local))
+        assertEquals("1", TextReaderImageClickPolicy.mode("1", local))
+        assertFalse(TextReaderImageClickPolicy.allowsAction("4", local))
+    }
+}

@@ -1,1 +1,19 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNoYXBlIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCIKICAgICAgIGFuZHJvaWQ6c2hhcGU9InJlY3RhbmdsZSI+CgogICAgPHNvbGlkIGFuZHJvaWQ6Y29sb3I9IkBjb2xvci9jYXJkX2JnX3dhdGVyIi8+CgogICAgPGNvcm5lcnMgYW5kcm9pZDpyYWRpdXM9IkBkaW1lbi91aV9wYW5lbF9yYWRpdXMiLz4KCiAgICA8c3Ryb2tlCiAgICAgICAgYW5kcm9pZDp3aWR0aD0iMWRwIgogICAgICAgIGFuZHJvaWQ6Y29sb3I9IkBjb2xvci9jYXJkX2JvcmRlcl93YXRlciIgLz4KCiAgICA8cGFkZGluZwogICAgICAgIGFuZHJvaWQ6bGVmdD0iNmRwIgogICAgICAgIGFuZHJvaWQ6dG9wPSI2ZHAiCiAgICAgICAgYW5kcm9pZDpyaWdodD0iNmRwIgogICAgICAgIGFuZHJvaWQ6Ym90dG9tPSI2ZHAiIC8+Cgo8L3NoYXBlPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+       android:shape="rectangle">
+
+    <solid android:color="@color/card_bg_water"/>
+
+    <corners android:radius="@dimen/ui_panel_radius"/>
+
+    <stroke
+        android:width="1dp"
+        android:color="@color/card_border_water" />
+
+    <padding
+        android:left="6dp"
+        android:top="6dp"
+        android:right="6dp"
+        android:bottom="6dp" />
+
+</shape>

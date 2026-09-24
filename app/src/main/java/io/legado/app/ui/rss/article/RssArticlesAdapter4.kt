@@ -1,1 +1,109 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5hcnRpY2xlCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLkRhdGFTb3VyY2UKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLmVuZ2luZS5HbGlkZUV4Y2VwdGlvbgppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLnJlcXVlc3QuUmVxdWVzdExpc3RlbmVyCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUucmVxdWVzdC5SZXF1ZXN0T3B0aW9ucwppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLnJlcXVlc3QudGFyZ2V0LlRhcmdldAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5JdGVtVmlld0hvbGRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJzc0FydGljbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuSXRlbVJzc0FydGljbGU0QmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmdsaWRlLkltYWdlTG9hZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUuT2tIdHRwTW9kZWxMb2FkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnByaW1hcnlUZXh0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnNlY29uZGFyeVRleHRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nb25lCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpc2libGUKCgpjbGFzcyBSc3NBcnRpY2xlc0FkYXB0ZXI0KGNvbnRleHQ6IENvbnRleHQsIGNhbGxCYWNrOiBDYWxsQmFjaykgOgogICAgQmFzZVJzc0FydGljbGVzQWRhcHRlcjxJdGVtUnNzQXJ0aWNsZTRCaW5kaW5nPihjb250ZXh0LCBjYWxsQmFjaykgewoKICAgIG92ZXJyaWRlIGZ1biBnZXRWaWV3QmluZGluZyhwYXJlbnQ6IFZpZXdHcm91cCk6IEl0ZW1Sc3NBcnRpY2xlNEJpbmRpbmcgewogICAgICAgIHJldHVybiBJdGVtUnNzQXJ0aWNsZTRCaW5kaW5nLmluZmxhdGUoaW5mbGF0ZXIsIHBhcmVudCwgZmFsc2UpCiAgICB9CgogICAgQFN1cHByZXNzTGludCgiQ2hlY2tSZXN1bHQiKQogICAgb3ZlcnJpZGUgZnVuIGNvbnZlcnQoCiAgICAgICAgaG9sZGVyOiBJdGVtVmlld0hvbGRlciwKICAgICAgICBiaW5kaW5nOiBJdGVtUnNzQXJ0aWNsZTRCaW5kaW5nLAogICAgICAgIGl0ZW06IFJzc0FydGljbGUsCiAgICAgICAgcGF5bG9hZHM6IE11dGFibGVMaXN0PEFueT4KICAgICkgewogICAgICAgIGlmIChwYXlsb2Fkcy5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgcGF5bG9hZHMuZm9yRWFjaCB7IHBheWxvYWQgLT4KICAgICAgICAgICAgICAgIHdoZW4gKHBheWxvYWQpIHsKICAgICAgICAgICAgICAgICAgICAicmVhZCIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoaXRlbS5yZWFkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBiaW5kaW5nLnR2VGl0bGUuc2V0VGV4dENvbG9yKGNvbnRleHQuc2Vjb25kYXJ5VGV4dENvbG9yKQogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgYmluZGluZy50dlRpdGxlLnNldFRleHRDb2xvcihjb250ZXh0LnByaW1hcnlUZXh0Q29sb3IpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgInRpdGxlIiAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIGJpbmRpbmcudHZUaXRsZS50ZXh0ID0gaXRlbS50aXRsZQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgYmluZGluZy5ydW4gewogICAgICAgICAgICB0dlRpdGxlLnRleHQgPSBpdGVtLnRpdGxlCiAgICAgICAgICAgIGlmIChpdGVtLnJlYWQpIHsKICAgICAgICAgICAgICAgIHR2VGl0bGUuc2V0VGV4dENvbG9yKGNvbnRleHQuc2Vjb25kYXJ5VGV4dENvbG9yKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdHZUaXRsZS5zZXRUZXh0Q29sb3IoY29udGV4dC5wcmltYXJ5VGV4dENvbG9yKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHR2UHViRGF0ZS50ZXh0ID0gaXRlbS5wdWJEYXRlCiAgICAgICAgICAgIGlmIChpdGVtLmltYWdlLmlzTnVsbE9yQmxhbmsoKSAmJiAhY2FsbEJhY2suaXNHcmlkTGF5b3V0KSB7CiAgICAgICAgICAgICAgICBpbWFnZVZpZXcuZ29uZSgpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB2YWwgb3B0aW9ucyA9CiAgICAgICAgICAgICAgICAgICAgUmVxdWVzdE9wdGlvbnMoKS5zZXQoT2tIdHRwTW9kZWxMb2FkZXIuc291cmNlT3JpZ2luT3B0aW9uLCBpdGVtLm9yaWdpbikKICAgICAgICAgICAgICAgIEltYWdlTG9hZGVyLmxvYWQoY29udGV4dCwgaXRlbS5pbWFnZSkuYXBwbHkob3B0aW9ucykuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIGlmIChjYWxsQmFjay5pc0dyaWRMYXlvdXQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcGxhY2Vob2xkZXIoUi5kcmF3YWJsZS50cmFuc3BhcmVudF9wbGFjZWhvbGRlcikKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICBhZGRMaXN0ZW5lcihvYmplY3QgOiBSZXF1ZXN0TGlzdGVuZXI8RHJhd2FibGU+IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkxvYWRGYWlsZWQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZTogR2xpZGVFeGNlcHRpb24/LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1vZGVsOiBBbnk/LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRhcmdldDogVGFyZ2V0PERyYXdhYmxlPiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc0ZpcnN0UmVzb3VyY2U6IEJvb2xlYW4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICk6IEJvb2xlYW4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGltYWdlVmlldy5nb25lKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25SZXNvdXJjZVJlYWR5KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlc291cmNlOiBEcmF3YWJsZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtb2RlbDogQW55LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRhcmdldDogVGFyZ2V0PERyYXdhYmxlPj8sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZGF0YVNvdXJjZTogRGF0YVNvdXJjZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpc0ZpcnN0UmVzb3VyY2U6IEJvb2xlYW4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICk6IEJvb2xlYW4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGltYWdlVmlldy52aXNpYmxlKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfS5pbnRvKGltYWdlVmlldykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcmVnaXN0ZXJMaXN0ZW5lcihob2xkZXI6IEl0ZW1WaWV3SG9sZGVyLCBiaW5kaW5nOiBJdGVtUnNzQXJ0aWNsZTRCaW5kaW5nKSB7CiAgICAgICAgaG9sZGVyLml0ZW1WaWV3LnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIGdldEl0ZW0oaG9sZGVyLmxheW91dFBvc2l0aW9uKT8ubGV0IHsKICAgICAgICAgICAgICAgIGNhbGxCYWNrLnJlYWRSc3MoaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.ui.rss.article
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.graphics.drawable.Drawable
+import android.view.ViewGroup
+import com.bumptech.glide.load.DataSource
+import com.bumptech.glide.load.engine.GlideException
+import com.bumptech.glide.request.RequestListener
+import com.bumptech.glide.request.RequestOptions
+import com.bumptech.glide.request.target.Target
+import io.legado.app.R
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.data.entities.RssArticle
+import io.legado.app.databinding.ItemRssArticle4Binding
+import io.legado.app.help.glide.ImageLoader
+import io.legado.app.help.glide.OkHttpModelLoader
+import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.lib.theme.secondaryTextColor
+import io.legado.app.utils.gone
+import io.legado.app.utils.visible
+
+
+class RssArticlesAdapter4(context: Context, callBack: CallBack) :
+    BaseRssArticlesAdapter<ItemRssArticle4Binding>(context, callBack) {
+
+    override fun getViewBinding(parent: ViewGroup): ItemRssArticle4Binding {
+        return ItemRssArticle4Binding.inflate(inflater, parent, false)
+    }
+
+    @SuppressLint("CheckResult")
+    override fun convert(
+        holder: ItemViewHolder,
+        binding: ItemRssArticle4Binding,
+        item: RssArticle,
+        payloads: MutableList<Any>
+    ) {
+        if (payloads.isNotEmpty()) {
+            payloads.forEach { payload ->
+                when (payload) {
+                    "read" -> {
+                        if (item.read) {
+                            binding.tvTitle.setTextColor(context.secondaryTextColor)
+                        } else {
+                            binding.tvTitle.setTextColor(context.primaryTextColor)
+                        }
+                    }
+                    "title" -> {
+                        binding.tvTitle.text = item.title
+                    }
+                }
+            }
+            return
+        }
+        binding.run {
+            tvTitle.text = item.title
+            if (item.read) {
+                tvTitle.setTextColor(context.secondaryTextColor)
+            } else {
+                tvTitle.setTextColor(context.primaryTextColor)
+            }
+            tvPubDate.text = item.pubDate
+            if (item.image.isNullOrBlank() && !callBack.isGridLayout) {
+                imageView.gone()
+            } else {
+                val options =
+                    RequestOptions().set(OkHttpModelLoader.sourceOriginOption, item.origin)
+                ImageLoader.load(context, item.image).apply(options).apply {
+                    if (callBack.isGridLayout) {
+                        placeholder(R.drawable.transparent_placeholder)
+                    } else {
+                        addListener(object : RequestListener<Drawable> {
+                            override fun onLoadFailed(
+                                e: GlideException?,
+                                model: Any?,
+                                target: Target<Drawable>,
+                                isFirstResource: Boolean
+                            ): Boolean {
+                                imageView.gone()
+                                return false
+                            }
+
+                            override fun onResourceReady(
+                                resource: Drawable,
+                                model: Any,
+                                target: Target<Drawable>?,
+                                dataSource: DataSource,
+                                isFirstResource: Boolean
+                            ): Boolean {
+                                imageView.visible()
+                                return false
+                            }
+
+                        })
+                    }
+                }.into(imageView)
+            }
+        }
+    }
+
+    override fun registerListener(holder: ItemViewHolder, binding: ItemRssArticle4Binding) {
+        holder.itemView.setOnClickListener {
+            getItem(holder.layoutPosition)?.let {
+                callBack.readRss(it)
+            }
+        }
+    }
+
+}

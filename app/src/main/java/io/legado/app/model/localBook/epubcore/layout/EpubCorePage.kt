@@ -1,1 +1,9 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5sYXlvdXQKCmRhdGEgY2xhc3MgRXB1YkNvcmVQYWdlKAogICAgdmFsIGNoYXB0ZXJJbmRleDogSW50LAogICAgdmFsIGNoYXB0ZXJIcmVmOiBTdHJpbmcsCiAgICB2YWwgcGFnZUluZGV4OiBJbnQsCiAgICB2YWwgdG90YWxQYWdlc0luQ2hhcHRlcjogSW50LAogICAgdmFsIHRleHQ6IENoYXJTZXF1ZW5jZSA9ICIiCikK
+package io.legado.app.model.localBook.epubcore.layout
+
+data class EpubCorePage(
+    val chapterIndex: Int,
+    val chapterHref: String,
+    val pageIndex: Int,
+    val totalPagesInChapter: Int,
+    val text: CharSequence = ""
+)

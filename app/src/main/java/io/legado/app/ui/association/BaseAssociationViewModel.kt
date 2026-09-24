@@ -1,1 +1,55 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLk11dGFibGVMaXZlRGF0YQppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaW5wdXRTdHJlYW0KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuanNvblBhdGgKCmFic3RyYWN0IGNsYXNzIEJhc2VBc3NvY2lhdGlvblZpZXdNb2RlbChhcHBsaWNhdGlvbjogQXBwbGljYXRpb24pIDogQmFzZVZpZXdNb2RlbChhcHBsaWNhdGlvbikgewoKICAgIHZhbCBzdWNjZXNzTGl2ZSA9IE11dGFibGVMaXZlRGF0YTxQYWlyPFN0cmluZywgU3RyaW5nPj4oKQogICAgdmFsIGVycm9yTGl2ZSA9IE11dGFibGVMaXZlRGF0YTxTdHJpbmc+KCkKCiAgICBmdW4gaW1wb3J0SnNvbih1cmk6IFVyaSkgewogICAgICAgIHZhbCBtYXAgPSByZWFkRmlyc3RKc29uT2JqZWN0KHVyaSkKCiAgICAgICAgd2hlbiB7CiAgICAgICAgICAgIG1hcC5jb250YWluc0tleSgiYm9va1NvdXJjZVVybCIpIC0+CiAgICAgICAgICAgICAgICBzdWNjZXNzTGl2ZS5wb3N0VmFsdWUoImJvb2tTb3VyY2UiIHRvIHVyaS50b1N0cmluZygpKQoKICAgICAgICAgICAgbWFwLmNvbnRhaW5zS2V5KCJzb3VyY2VVcmwiKSAtPgogICAgICAgICAgICAgICAgc3VjY2Vzc0xpdmUucG9zdFZhbHVlKCJyc3NTb3VyY2UiIHRvIHVyaS50b1N0cmluZygpKQoKICAgICAgICAgICAgbWFwLmNvbnRhaW5zS2V5KCJwYXR0ZXJuIikgLT4KICAgICAgICAgICAgICAgIHN1Y2Nlc3NMaXZlLnBvc3RWYWx1ZSgicmVwbGFjZVJ1bGUiIHRvIHVyaS50b1N0cmluZygpKQoKICAgICAgICAgICAgbWFwLmNvbnRhaW5zS2V5KCJ0aGVtZU5hbWUiKSAtPgogICAgICAgICAgICAgICAgc3VjY2Vzc0xpdmUucG9zdFZhbHVlKCJ0aGVtZSIgdG8gdXJpLnRvU3RyaW5nKCkpCgogICAgICAgICAgICBtYXAuY29udGFpbnNLZXkoInNob3dSdWxlIikgLT4KICAgICAgICAgICAgICAgIHN1Y2Nlc3NMaXZlLnBvc3RWYWx1ZSgiZGljdFJ1bGUiIHRvIHVyaS50b1N0cmluZygpKQoKICAgICAgICAgICAgbWFwLmNvbnRhaW5zS2V5KCJuYW1lIikgJiYgbWFwLmNvbnRhaW5zS2V5KCJydWxlIikgLT4KICAgICAgICAgICAgICAgIHN1Y2Nlc3NMaXZlLnBvc3RWYWx1ZSgidHh0UnVsZSIgdG8gdXJpLnRvU3RyaW5nKCkpCgogICAgICAgICAgICBtYXAuY29udGFpbnNLZXkoIm5hbWUiKSAmJiBtYXAuY29udGFpbnNLZXkoInVybCIpIC0+CiAgICAgICAgICAgICAgICBzdWNjZXNzTGl2ZS5wb3N0VmFsdWUoImh0dHBUdHMiIHRvIHVyaS50b1N0cmluZygpKQoKICAgICAgICAgICAgZWxzZSAtPiBlcnJvckxpdmUucG9zdFZhbHVlKCLmoLzlvI/kuI3lr7kiKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkRmlyc3RKc29uT2JqZWN0KHVyaTogVXJpKTogTWFwPFN0cmluZywgKj4gewogICAgICAgIHVyaS5pbnB1dFN0cmVhbShjb250ZXh0KS5nZXRPclRocm93KCkudXNlIHsgaW5wdXQgLT4KICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAganNvblBhdGgucGFyc2UoaW5wdXQpLnJlYWQ8TWFwPFN0cmluZywgKj4+KCIkWzBdIikKICAgICAgICAgICAgfS5nZXRPck51bGwoKT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHVyaS5pbnB1dFN0cmVhbShjb250ZXh0KS5nZXRPclRocm93KCkudXNlIHsKICAgICAgICAgICAganNvblBhdGgucGFyc2UoaXQpLnJlYWQoIiQiKQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.ui.association
+
+import android.app.Application
+import android.net.Uri
+import androidx.lifecycle.MutableLiveData
+import io.legado.app.base.BaseViewModel
+import io.legado.app.utils.inputStream
+import io.legado.app.utils.jsonPath
+
+abstract class BaseAssociationViewModel(application: Application) : BaseViewModel(application) {
+
+    val successLive = MutableLiveData<Pair<String, String>>()
+    val errorLive = MutableLiveData<String>()
+
+    fun importJson(uri: Uri) {
+        val map = readFirstJsonObject(uri)
+
+        when {
+            map.containsKey("bookSourceUrl") ->
+                successLive.postValue("bookSource" to uri.toString())
+
+            map.containsKey("sourceUrl") ->
+                successLive.postValue("rssSource" to uri.toString())
+
+            map.containsKey("pattern") ->
+                successLive.postValue("replaceRule" to uri.toString())
+
+            map.containsKey("themeName") ->
+                successLive.postValue("theme" to uri.toString())
+
+            map.containsKey("showRule") ->
+                successLive.postValue("dictRule" to uri.toString())
+
+            map.containsKey("name") && map.containsKey("rule") ->
+                successLive.postValue("txtRule" to uri.toString())
+
+            map.containsKey("name") && map.containsKey("url") ->
+                successLive.postValue("httpTts" to uri.toString())
+
+            else -> errorLive.postValue("格式不对")
+        }
+    }
+
+    private fun readFirstJsonObject(uri: Uri): Map<String, *> {
+        uri.inputStream(context).getOrThrow().use { input ->
+            runCatching {
+                jsonPath.parse(input).read<Map<String, *>>("$[0]")
+            }.getOrNull()?.let { return it }
+        }
+        return uri.inputStream(context).getOrThrow().use {
+            jsonPath.parse(it).read("$")
+        }
+    }
+
+}

@@ -1,1 +1,87 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0Tm90RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEF1dG9UYXNrQm9va0NvbmZpZ1Rlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gcGFyc2VzQ3VycmVudEFuZExlZ2FjeUNyb25Gb3JtYXRzKCkgewogICAgICAgIGFzc2VydEVxdWFscyg2LCBBdXRvVGFza0Jvb2tDb25maWcucGFyc2VDcm9uSG91cnMoIjAgKi82ICogKiAqIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIEF1dG9UYXNrQm9va0NvbmZpZy5wYXJzZUNyb25Ib3VycygiKi8zMCAqICogKiAqIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIEF1dG9UYXNrQm9va0NvbmZpZy5wYXJzZUNyb25Ib3VycygiKi8xMjAgKiAqICogKiIpKQogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgQXV0b1Rhc2tCb29rU2V0dGluZ3MuTUFYX0lOVEVSVkFMX0hPVVJTLAogICAgICAgICAgICBBdXRvVGFza0Jvb2tDb25maWcucGFyc2VDcm9uSG91cnMoIjAgKi85OTk5OTkgKiAqICoiKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlamVjdHNJbnZhbGlkQ3JvbkFuZFVzZXNCb3VuZGVkRmFsbGJhY2soKSB7CiAgICAgICAgYXNzZXJ0TnVsbChBdXRvVGFza0Jvb2tDb25maWcucGFyc2VDcm9uSG91cnMobnVsbCkpCiAgICAgICAgYXNzZXJ0TnVsbChBdXRvVGFza0Jvb2tDb25maWcucGFyc2VDcm9uSG91cnMoIiIpKQogICAgICAgIGFzc2VydE51bGwoQXV0b1Rhc2tCb29rQ29uZmlnLnBhcnNlQ3JvbkhvdXJzKCIwICovMCAqICogKiIpKQogICAgICAgIGFzc2VydE51bGwoQXV0b1Rhc2tCb29rQ29uZmlnLnBhcnNlQ3JvbkhvdXJzKCIwICovNiAqICoiKSkKCiAgICAgICAgdmFsIHNldHRpbmdzID0gQXV0b1Rhc2tCb29rQ29uZmlnLmZyb21SdWxlKAogICAgICAgICAgICBydWxlID0gbnVsbCwKICAgICAgICAgICAgYm9va1VybCA9ICJib29rIiwKICAgICAgICAgICAgZmFsbGJhY2tJbnRlcnZhbEhvdXJzID0gMAogICAgICAgICkKICAgICAgICBhc3NlcnRFcXVhbHMoQXV0b1Rhc2tCb29rU2V0dGluZ3MuTUlOX0lOVEVSVkFMX0hPVVJTLCBzZXR0aW5ncy5pbnRlcnZhbEhvdXJzKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcmVhZHNOb3RpZmljYXRpb25BbmRDYWNoZU9wdGlvbnNGcm9tV3JhcHBlZFNjcmlwdCgpIHsKICAgICAgICB2YWwgcnVsZSA9IEF1dG9UYXNrUnVsZSgKICAgICAgICAgICAgaWQgPSAiYm9vay10YXNrIiwKICAgICAgICAgICAgbmFtZSA9ICJCb29rIiwKICAgICAgICAgICAgZW5hYmxlID0gZmFsc2UsCiAgICAgICAgICAgIGNyb24gPSAiMCAqLzQgKiAqICoiLAogICAgICAgICAgICBzY3JpcHQgPSAiPGpzPntcImFjdGlvbnNcIjpbeyIgKwogICAgICAgICAgICAgICAgIlwidHlwZVwiOlwicmVmcmVzaFRvY1wiLFwiYm9va1VybFwiOlwiYm9vay11cmxcIiwiICsKICAgICAgICAgICAgICAgICJcIm5vdGlmeVwiOntcImVuYWJsZVwiOmZhbHNlfSxcImNhY2hlXCI6e1wiZW5hYmxlXCI6MX19XX08L2pzPiIKICAgICAgICApCgogICAgICAgIHZhbCBzZXR0aW5ncyA9IEF1dG9UYXNrQm9va0NvbmZpZy5mcm9tUnVsZShydWxlLCAiYm9vay11cmwiKQoKICAgICAgICBhc3NlcnRUcnVlKCFzZXR0aW5ncy5lbmFibGVkKQogICAgICAgIGFzc2VydFRydWUoIXNldHRpbmdzLm5vdGlmeUVuYWJsZWQpCiAgICAgICAgYXNzZXJ0VHJ1ZShzZXR0aW5ncy5jYWNoZUVuYWJsZWQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQsIHNldHRpbmdzLmludGVydmFsSG91cnMpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBmYWxsc0JhY2tXaGVuU2NyaXB0VGFyZ2V0c0Fub3RoZXJCb29rKCkgewogICAgICAgIHZhbCBydWxlID0gQXV0b1Rhc2tSdWxlKAogICAgICAgICAgICBpZCA9ICJib29rLXRhc2siLAogICAgICAgICAgICBuYW1lID0gIkJvb2siLAogICAgICAgICAgICBjcm9uID0gIm5vdC1hLWNyb24iLAogICAgICAgICAgICBzY3JpcHQgPSBBdXRvVGFzay5idWlsZEJvb2tVcGRhdGVTY3JpcHQoIm90aGVyLWJvb2siLCBub3RpZnlFbmFibGVkID0gZmFsc2UpCiAgICAgICAgKQoKICAgICAgICB2YWwgc2V0dGluZ3MgPSBBdXRvVGFza0Jvb2tDb25maWcuZnJvbVJ1bGUoCiAgICAgICAgICAgIHJ1bGUsCiAgICAgICAgICAgIGJvb2tVcmwgPSAiYm9vay11cmwiLAogICAgICAgICAgICBmYWxsYmFja0ludGVydmFsSG91cnMgPSA3CiAgICAgICAgKQoKICAgICAgICBhc3NlcnRUcnVlKHNldHRpbmdzLm5vdGlmeUVuYWJsZWQpCiAgICAgICAgYXNzZXJ0VHJ1ZSghc2V0dGluZ3MuY2FjaGVFbmFibGVkKQogICAgICAgIGFzc2VydEVxdWFscyg3LCBzZXR0aW5ncy5pbnRlcnZhbEhvdXJzKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYm9va1Rhc2tJZHNBcmVTdGFibGVBbmRTY29wZWQoKSB7CiAgICAgICAgdmFsIGZpcnN0ID0gQXV0b1Rhc2suYm9va1Rhc2tJZCgiYm9vay11cmwiKQogICAgICAgIHZhbCBzZWNvbmQgPSBBdXRvVGFzay5ib29rVGFza0lkKCJib29rLXVybCIpCiAgICAgICAgdmFsIG90aGVyID0gQXV0b1Rhc2suYm9va1Rhc2tJZCgib3RoZXItYm9vayIpCgogICAgICAgIGFzc2VydEVxdWFscyhmaXJzdCwgc2Vjb25kKQogICAgICAgIGFzc2VydE5vdEVxdWFscyhmaXJzdCwgb3RoZXIpCiAgICAgICAgYXNzZXJ0VHJ1ZShmaXJzdC5zdGFydHNXaXRoKCJib29rX3VwZGF0ZToiKSkKICAgIH0KfQo=
+package io.legado.app.model
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotEquals
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class AutoTaskBookConfigTest {
+
+    @Test
+    fun parsesCurrentAndLegacyCronFormats() {
+        assertEquals(6, AutoTaskBookConfig.parseCronHours("0 */6 * * *"))
+        assertEquals(1, AutoTaskBookConfig.parseCronHours("*/30 * * * *"))
+        assertEquals(2, AutoTaskBookConfig.parseCronHours("*/120 * * * *"))
+        assertEquals(
+            AutoTaskBookSettings.MAX_INTERVAL_HOURS,
+            AutoTaskBookConfig.parseCronHours("0 */999999 * * *")
+        )
+    }
+
+    @Test
+    fun rejectsInvalidCronAndUsesBoundedFallback() {
+        assertNull(AutoTaskBookConfig.parseCronHours(null))
+        assertNull(AutoTaskBookConfig.parseCronHours(""))
+        assertNull(AutoTaskBookConfig.parseCronHours("0 */0 * * *"))
+        assertNull(AutoTaskBookConfig.parseCronHours("0 */6 * *"))
+
+        val settings = AutoTaskBookConfig.fromRule(
+            rule = null,
+            bookUrl = "book",
+            fallbackIntervalHours = 0
+        )
+        assertEquals(AutoTaskBookSettings.MIN_INTERVAL_HOURS, settings.intervalHours)
+    }
+
+    @Test
+    fun readsNotificationAndCacheOptionsFromWrappedScript() {
+        val rule = AutoTaskRule(
+            id = "book-task",
+            name = "Book",
+            enable = false,
+            cron = "0 */4 * * *",
+            script = "<js>{\"actions\":[{" +
+                "\"type\":\"refreshToc\",\"bookUrl\":\"book-url\"," +
+                "\"notify\":{\"enable\":false},\"cache\":{\"enable\":1}}]}</js>"
+        )
+
+        val settings = AutoTaskBookConfig.fromRule(rule, "book-url")
+
+        assertTrue(!settings.enabled)
+        assertTrue(!settings.notifyEnabled)
+        assertTrue(settings.cacheEnabled)
+        assertEquals(4, settings.intervalHours)
+    }
+
+    @Test
+    fun fallsBackWhenScriptTargetsAnotherBook() {
+        val rule = AutoTaskRule(
+            id = "book-task",
+            name = "Book",
+            cron = "not-a-cron",
+            script = AutoTask.buildBookUpdateScript("other-book", notifyEnabled = false)
+        )
+
+        val settings = AutoTaskBookConfig.fromRule(
+            rule,
+            bookUrl = "book-url",
+            fallbackIntervalHours = 7
+        )
+
+        assertTrue(settings.notifyEnabled)
+        assertTrue(!settings.cacheEnabled)
+        assertEquals(7, settings.intervalHours)
+    }
+
+    @Test
+    fun bookTaskIdsAreStableAndScoped() {
+        val first = AutoTask.bookTaskId("book-url")
+        val second = AutoTask.bookTaskId("book-url")
+        val other = AutoTask.bookTaskId("other-book")
+
+        assertEquals(first, second)
+        assertNotEquals(first, other)
+        assertTrue(first.startsWith("book_update:"))
+    }
+}

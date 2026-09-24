@@ -1,1 +1,11 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wZXJtaXNzaW9uCgppbnRlcmZhY2UgT25QZXJtaXNzaW9uc1Jlc3VsdENhbGxiYWNrIHsKCiAgICBmdW4gb25QZXJtaXNzaW9uc0dyYW50ZWQoKQoKICAgIGZ1biBvblBlcm1pc3Npb25zRGVuaWVkKGRlbmllZFBlcm1pc3Npb25zOiBBcnJheTxTdHJpbmc+PykKCiAgICBmdW4gb25FcnJvcihlOiBFeGNlcHRpb24pCgp9
+package io.legado.app.lib.permission
+
+interface OnPermissionsResultCallback {
+
+    fun onPermissionsGranted()
+
+    fun onPermissionsDenied(deniedPermissions: Array<String>?)
+
+    fun onError(e: Exception)
+
+}

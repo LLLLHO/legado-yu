@@ -1,1 +1,612 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRGVsZXRlCmltcG9ydCBhbmRyb2lkeC5yb29tLkluc2VydAppbXBvcnQgYW5kcm9pZHgucm9vbS5PbkNvbmZsaWN0U3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LnJvb20uUXVlcnkKaW1wb3J0IGFuZHJvaWR4LnJvb20uVHJhbnNhY3Rpb24KaW1wb3J0IGFuZHJvaWR4LnJvb20uVHlwZUNvbnZlcnRlcnMKaW1wb3J0IGFuZHJvaWR4LnJvb20uVXBkYXRlCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkJvb2tUeXBlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tHcm91cAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmlzTm90U2hlbGYKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93Lm1hcAppbXBvcnQgamF2YS50aW1lLkxvY2FsRGF0ZQppbXBvcnQgamF2YS50aW1lLnRlbXBvcmFsLkNocm9ub1VuaXQKaW1wb3J0IGtvdGxpbi5tYXRoLm1heAppbXBvcnQga290bGluLm1hdGgubWluCgpARGFvCmludGVyZmFjZSBCb29rRGFvIHsKCiAgICBmdW4gZmxvd0J5R3JvdXAoZ3JvdXBJZDogTG9uZyk6IEZsb3c8TGlzdDxCb29rPj4gewogICAgICAgIHJldHVybiB3aGVuIChncm91cElkKSB7CiAgICAgICAgICAgIEJvb2tHcm91cC5JZFJvb3QgLT4gZmxvd1Jvb3QoKQogICAgICAgICAgICBCb29rR3JvdXAuSWRBbGwgLT4gZmxvd0FsbCgpCiAgICAgICAgICAgIEJvb2tHcm91cC5JZExvY2FsIC0+IGZsb3dMb2NhbCgpCiAgICAgICAgICAgIEJvb2tHcm91cC5JZEF1ZGlvIC0+IGZsb3dBdWRpbygpCiAgICAgICAgICAgIEJvb2tHcm91cC5JZE5ldE5vbmUgLT4gZmxvd05ldE5vR3JvdXAoKQogICAgICAgICAgICBCb29rR3JvdXAuSWRMb2NhbE5vbmUgLT4gZmxvd0xvY2FsTm9Hcm91cCgpCiAgICAgICAgICAgIEJvb2tHcm91cC5JZFZpZGVvIC0+IGZsb3dWaWRlbygpCiAgICAgICAgICAgIEJvb2tHcm91cC5JZEVycm9yIC0+IGZsb3dVcGRhdGVFcnJvcigpCiAgICAgICAgICAgIGVsc2UgLT4gZmxvd0J5VXNlckdyb3VwKGdyb3VwSWQpCiAgICAgICAgfS5tYXAgeyBsaXN0IC0+CiAgICAgICAgICAgIGxpc3QuZmlsdGVyTm90IHsgaXQuaXNOb3RTaGVsZiB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBmbG93U2hlbGZCeUdyb3VwKGdyb3VwSWQ6IExvbmcpOiBGbG93PExpc3Q8Qm9va1NoZWxmRGlzcGxheT4+IHsKICAgICAgICByZXR1cm4gd2hlbiAoZ3JvdXBJZCkgewogICAgICAgICAgICBCb29rR3JvdXAuSWRSb290IC0+IGZsb3dTaGVsZlJvb3QoKQogICAgICAgICAgICBCb29rR3JvdXAuSWRBbGwgLT4gZmxvd1NoZWxmQWxsKCkKICAgICAgICAgICAgQm9va0dyb3VwLklkTG9jYWwgLT4gZmxvd1NoZWxmTG9jYWwoKQogICAgICAgICAgICBCb29rR3JvdXAuSWRBdWRpbyAtPiBmbG93U2hlbGZBdWRpbygpCiAgICAgICAgICAgIEJvb2tHcm91cC5JZE5ldE5vbmUgLT4gZmxvd1NoZWxmTmV0Tm9Hcm91cCgpCiAgICAgICAgICAgIEJvb2tHcm91cC5JZExvY2FsTm9uZSAtPiBmbG93U2hlbGZMb2NhbE5vR3JvdXAoKQogICAgICAgICAgICBCb29rR3JvdXAuSWRWaWRlbyAtPiBmbG93U2hlbGZWaWRlbygpCiAgICAgICAgICAgIEJvb2tHcm91cC5JZEVycm9yIC0+IGZsb3dTaGVsZlVwZGF0ZUVycm9yKCkKICAgICAgICAgICAgZWxzZSAtPiBmbG93U2hlbGZCeVVzZXJHcm91cChncm91cElkKQogICAgICAgIH0KICAgIH0KCiAgICBAUXVlcnkoCiAgICAgICAgIiIiCiAgICAgICAgc2VsZWN0ICogZnJvbSBib29rcyB3aGVyZSB0eXBlICYgJHtCb29rVHlwZS50ZXh0fSA+IDAKICAgICAgICBhbmQgdHlwZSAmICR7Qm9va1R5cGUubG9jYWx9ID0gMAogICAgICAgIGFuZCAoKFNFTEVDVCBzdW0oZ3JvdXBJZCkgRlJPTSBib29rX2dyb3VwcyB3aGVyZSBncm91cElkID4gMCkgJiBgZ3JvdXBgKSA9IDAKICAgICAgICBhbmQgKHNlbGVjdCBzaG93IGZyb20gYm9va19ncm91cHMgd2hlcmUgZ3JvdXBJZCA9ICR7Qm9va0dyb3VwLklkTmV0Tm9uZX0pICE9IDEKICAgICAgICAiIiIKICAgICkKICAgIGZ1biBmbG93Um9vdCgpOiBGbG93PExpc3Q8Qm9vaz4+CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGJvb2tzIG9yZGVyIGJ5IGR1ckNoYXB0ZXJUaW1lIGRlc2MiKQogICAgZnVuIGZsb3dBbGwoKTogRmxvdzxMaXN0PEJvb2s+PgoKICAgIEBRdWVyeSgKICAgICAgICAiIiIKICAgICAgICBTRUxFQ1QgYm9va1VybCwgb3JpZ2luLCBvcmlnaW5OYW1lLCBuYW1lLCBhdXRob3IsIGludHJvLCBjdXN0b21JbnRybywgY3VzdG9tVGFnLCBjb3ZlclVybCwgY3VzdG9tQ292ZXJVcmwsCiAgICAgICAgdHlwZSwgYGdyb3VwYCwgbGF0ZXN0Q2hhcHRlclRpdGxlLCBsYXRlc3RDaGFwdGVyVGltZSwgbGFzdENoZWNrQ291bnQsIHRvdGFsQ2hhcHRlck51bSwKICAgICAgICBkdXJDaGFwdGVyVGl0bGUsIGR1ckNoYXB0ZXJJbmRleCwgZHVyQ2hhcHRlclRpbWUsIGNhblVwZGF0ZSwgYG9yZGVyYCwgcmVhZENvbmZpZwogICAgICAgIEZST00gYm9va3MKICAgICAgICBXSEVSRSAodHlwZSAmICR7Qm9va1R5cGUubm90U2hlbGZ9KSA9IDAKICAgICAgICBPUkRFUiBCWSBkdXJDaGFwdGVyVGltZSBERVNDCiAgICAgICAgIiIiCiAgICApCiAgICBmdW4gZmxvd1NoZWxmQWxsKCk6IEZsb3c8TGlzdDxCb29rU2hlbGZEaXNwbGF5Pj4KCiAgICBAUXVlcnkoCiAgICAgICAgIiIiCiAgICAgICAgU0VMRUNUIGJvb2tVcmwsIG9yaWdpbiwgb3JpZ2luTmFtZSwgbmFtZSwgYXV0aG9yLCBpbnRybywgY3VzdG9tSW50cm8sIGN1c3RvbVRhZywgY292ZXJVcmwsIGN1c3RvbUNvdmVyVXJsLAogICAgICAgIHR5cGUsIGBncm91cGAsIGxhdGVzdENoYXB0ZXJUaXRsZSwgbGF0ZXN0Q2hhcHRlclRpbWUsIGxhc3RDaGVja0NvdW50LCB0b3RhbENoYXB0ZXJOdW0sCiAgICAgICAgZHVyQ2hhcHRlclRpdGxlLCBkdXJDaGFwdGVySW5kZXgsIGR1ckNoYXB0ZXJUaW1lLCBjYW5VcGRhdGUsIGBvcmRlcmAsIHJlYWRDb25maWcKICAgICAgICBGUk9NIGJvb2tzCiAgICAgICAgV0hFUkUgKHR5cGUgJiAke0Jvb2tUeXBlLm5vdFNoZWxmfSkgPSAwCiAgICAgICAgQU5EICh0eXBlICYgJHtCb29rVHlwZS50ZXh0fSkgPiAwCiAgICAgICAgQU5EICh0eXBlICYgJHtCb29rVHlwZS5sb2NhbH0pID0gMAogICAgICAgIEFORCAoKFNFTEVDVCBzdW0oZ3JvdXBJZCkgRlJPTSBib29rX2dyb3VwcyB3aGVyZSBncm91cElkID4gMCkgJiBgZ3JvdXBgKSA9IDAKICAgICAgICBBTkQgKHNlbGVjdCBzaG93IGZyb20gYm9va19ncm91cHMgd2hlcmUgZ3JvdXBJZCA9ICR7Qm9va0dyb3VwLklkTmV0Tm9uZX0pICE9IDEKICAgICAgICBPUkRFUiBCWSBkdXJDaGFwdGVyVGltZSBERVNDCiAgICAgICAgIiIiCiAgICApCiAgICBmdW4gZmxvd1NoZWxmUm9vdCgpOiBGbG93PExpc3Q8Qm9va1NoZWxmRGlzcGxheT4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiIgogICAgICAgIFNFTEVDVCBib29rVXJsLCBvcmlnaW4sIG9yaWdpbk5hbWUsIG5hbWUsIGF1dGhvciwgaW50cm8sIGN1c3RvbUludHJvLCBjdXN0b21UYWcsIGNvdmVyVXJsLCBjdXN0b21Db3ZlclVybCwKICAgICAgICB0eXBlLCBgZ3JvdXBgLCBsYXRlc3RDaGFwdGVyVGl0bGUsIGxhdGVzdENoYXB0ZXJUaW1lLCBsYXN0Q2hlY2tDb3VudCwgdG90YWxDaGFwdGVyTnVtLAogICAgICAgIGR1ckNoYXB0ZXJUaXRsZSwgZHVyQ2hhcHRlckluZGV4LCBkdXJDaGFwdGVyVGltZSwgY2FuVXBkYXRlLCBgb3JkZXJgLCByZWFkQ29uZmlnCiAgICAgICAgRlJPTSBib29rcwogICAgICAgIFdIRVJFICh0eXBlICYgJHtCb29rVHlwZS5ub3RTaGVsZn0pID0gMAogICAgICAgIEFORCAodHlwZSAmICR7Qm9va1R5cGUuYXVkaW99KSA+IDAKICAgICAgICBPUkRFUiBCWSBkdXJDaGFwdGVyVGltZSBERVNDCiAgICAgICAgIiIiCiAgICApCiAgICBmdW4gZmxvd1NoZWxmQXVkaW8oKTogRmxvdzxMaXN0PEJvb2tTaGVsZkRpc3BsYXk+PgoKICAgIEBRdWVyeSgKICAgICAgICAiIiIKICAgICAgICBTRUxFQ1QgYm9va1VybCwgb3JpZ2luLCBvcmlnaW5OYW1lLCBuYW1lLCBhdXRob3IsIGludHJvLCBjdXN0b21JbnRybywgY3VzdG9tVGFnLCBjb3ZlclVybCwgY3VzdG9tQ292ZXJVcmwsCiAgICAgICAgdHlwZSwgYGdyb3VwYCwgbGF0ZXN0Q2hhcHRlclRpdGxlLCBsYXRlc3RDaGFwdGVyVGltZSwgbGFzdENoZWNrQ291bnQsIHRvdGFsQ2hhcHRlck51bSwKICAgICAgICBkdXJDaGFwdGVyVGl0bGUsIGR1ckNoYXB0ZXJJbmRleCwgZHVyQ2hhcHRlclRpbWUsIGNhblVwZGF0ZSwgYG9yZGVyYCwgcmVhZENvbmZpZwogICAgICAgIEZST00gYm9va3MKICAgICAgICBXSEVSRSAodHlwZSAmICR7Qm9va1R5cGUubm90U2hlbGZ9KSA9IDAKICAgICAgICBBTkQgKHR5cGUgJiAke0Jvb2tUeXBlLnZpZGVvfSkgPiAwCiAgICAgICAgT1JERVIgQlkgZHVyQ2hhcHRlclRpbWUgREVTQwogICAgICAgICIiIgogICAgKQogICAgZnVuIGZsb3dTaGVsZlZpZGVvKCk6IEZsb3c8TGlzdDxCb29rU2hlbGZEaXNwbGF5Pj4KCiAgICBAUXVlcnkoCiAgICAgICAgIiIiCiAgICAgICAgU0VMRUNUIGJvb2tVcmwsIG9yaWdpbiwgb3JpZ2luTmFtZSwgbmFtZSwgYXV0aG9yLCBpbnRybywgY3VzdG9tSW50cm8sIGN1c3RvbVRhZywgY292ZXJVcmwsIGN1c3RvbUNvdmVyVXJsLAogICAgICAgIHR5cGUsIGBncm91cGAsIGxhdGVzdENoYXB0ZXJUaXRsZSwgbGF0ZXN0Q2hhcHRlclRpbWUsIGxhc3RDaGVja0NvdW50LCB0b3RhbENoYXB0ZXJOdW0sCiAgICAgICAgZHVyQ2hhcHRlclRpdGxlLCBkdXJDaGFwdGVySW5kZXgsIGR1ckNoYXB0ZXJUaW1lLCBjYW5VcGRhdGUsIGBvcmRlcmAsIHJlYWRDb25maWcKICAgICAgICBGUk9NIGJvb2tzCiAgICAgICAgV0hFUkUgKHR5cGUgJiAke0Jvb2tUeXBlLm5vdFNoZWxmfSkgPSAwCiAgICAgICAgQU5EICh0eXBlICYgJHtCb29rVHlwZS5sb2NhbH0pID4gMAogICAgICAgIE9SREVSIEJZIGR1ckNoYXB0ZXJUaW1lIERFU0MKICAgICAgICAiIiIKICAgICkKICAgIGZ1biBmbG93U2hlbGZMb2NhbCgpOiBGbG93PExpc3Q8Qm9va1NoZWxmRGlzcGxheT4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiIgogICAgICAgIFNFTEVDVCBib29rVXJsLCBvcmlnaW4sIG9yaWdpbk5hbWUsIG5hbWUsIGF1dGhvciwgaW50cm8sIGN1c3RvbUludHJvLCBjdXN0b21UYWcsIGNvdmVyVXJsLCBjdXN0b21Db3ZlclVybCwKICAgICAgICB0eXBlLCBgZ3JvdXBgLCBsYXRlc3RDaGFwdGVyVGl0bGUsIGxhdGVzdENoYXB0ZXJUaW1lLCBsYXN0Q2hlY2tDb3VudCwgdG90YWxDaGFwdGVyTnVtLAogICAgICAgIGR1ckNoYXB0ZXJUaXRsZSwgZHVyQ2hhcHRlckluZGV4LCBkdXJDaGFwdGVyVGltZSwgY2FuVXBkYXRlLCBgb3JkZXJgLCByZWFkQ29uZmlnCiAgICAgICAgRlJPTSBib29rcwogICAgICAgIFdIRVJFICh0eXBlICYgJHtCb29rVHlwZS5ub3RTaGVsZn0pID0gMAogICAgICAgIEFORCAodHlwZSAmICR7Qm9va1R5cGUuYXVkaW99KSA9IDAKICAgICAgICBBTkQgKHR5cGUgJiAke0Jvb2tUeXBlLmxvY2FsfSkgPSAwCiAgICAgICAgQU5EICh0eXBlICYgJHtCb29rVHlwZS52aWRlb30pID0gMAogICAgICAgIEFORCAoKFNFTEVDVCBzdW0oZ3JvdXBJZCkgRlJPTSBib29rX2dyb3VwcyB3aGVyZSBncm91cElkID4gMCkgJiBgZ3JvdXBgKSA9IDAKICAgICAgICBPUkRFUiBCWSBkdXJDaGFwdGVyVGltZSBERVNDCiAgICAgICAgIiIiCiAgICApCiAgICBmdW4gZmxvd1NoZWxmTmV0Tm9Hcm91cCgpOiBGbG93PExpc3Q8Qm9va1NoZWxmRGlzcGxheT4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiIgogICAgICAgIFNFTEVDVCBib29rVXJsLCBvcmlnaW4sIG9yaWdpbk5hbWUsIG5hbWUsIGF1dGhvciwgaW50cm8sIGN1c3RvbUludHJvLCBjdXN0b21UYWcsIGNvdmVyVXJsLCBjdXN0b21Db3ZlclVybCwKICAgICAgICB0eXBlLCBgZ3JvdXBgLCBsYXRlc3RDaGFwdGVyVGl0bGUsIGxhdGVzdENoYXB0ZXJUaW1lLCBsYXN0Q2hlY2tDb3VudCwgdG90YWxDaGFwdGVyTnVtLAogICAgICAgIGR1ckNoYXB0ZXJUaXRsZSwgZHVyQ2hhcHRlckluZGV4LCBkdXJDaGFwdGVyVGltZSwgY2FuVXBkYXRlLCBgb3JkZXJgLCByZWFkQ29uZmlnCiAgICAgICAgRlJPTSBib29rcwogICAgICAgIFdIRVJFICh0eXBlICYgJHtCb29rVHlwZS5ub3RTaGVsZn0pID0gMAogICAgICAgIEFORCAodHlwZSAmICR7Qm9va1R5cGUubG9jYWx9KSA+IDAKICAgICAgICBBTkQgKChTRUxFQ1Qgc3VtKGdyb3VwSWQpIEZST00gYm9va19ncm91cHMgd2hlcmUgZ3JvdXBJZCA+IDApICYgYGdyb3VwYCkgPSAwCiAgICAgICAgT1JERVIgQlkgZHVyQ2hhcHRlclRpbWUgREVTQwogICAgICAgICIiIgogICAgKQogICAgZnVuIGZsb3dTaGVsZkxvY2FsTm9Hcm91cCgpOiBGbG93PExpc3Q8Qm9va1NoZWxmRGlzcGxheT4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiIgogICAgICAgIFNFTEVDVCBib29rVXJsLCBvcmlnaW4sIG9yaWdpbk5hbWUsIG5hbWUsIGF1dGhvciwgaW50cm8sIGN1c3RvbUludHJvLCBjdXN0b21UYWcsIGNvdmVyVXJsLCBjdXN0b21Db3ZlclVybCwKICAgICAgICB0eXBlLCBgZ3JvdXBgLCBsYXRlc3RDaGFwdGVyVGl0bGUsIGxhdGVzdENoYXB0ZXJUaW1lLCBsYXN0Q2hlY2tDb3VudCwgdG90YWxDaGFwdGVyTnVtLAogICAgICAgIGR1ckNoYXB0ZXJUaXRsZSwgZHVyQ2hhcHRlckluZGV4LCBkdXJDaGFwdGVyVGltZSwgY2FuVXBkYXRlLCBgb3JkZXJgLCByZWFkQ29uZmlnCiAgICAgICAgRlJPTSBib29rcwogICAgICAgIFdIRVJFICh0eXBlICYgJHtCb29rVHlwZS5ub3RTaGVsZn0pID0gMAogICAgICAgIEFORCAoYGdyb3VwYCAmIDpncm91cCkgPiAwCiAgICAgICAgT1JERVIgQlkgZHVyQ2hhcHRlclRpbWUgREVTQwogICAgICAgICIiIgogICAgKQogICAgZnVuIGZsb3dTaGVsZkJ5VXNlckdyb3VwKGdyb3VwOiBMb25nKTogRmxvdzxMaXN0PEJvb2tTaGVsZkRpc3BsYXk+PgoKICAgIEBRdWVyeSgKICAgICAgICAiIiIKICAgICAgICBTRUxFQ1QgYm9va1VybCwgb3JpZ2luLCBvcmlnaW5OYW1lLCBuYW1lLCBhdXRob3IsIGludHJvLCBjdXN0b21JbnRybywgY3VzdG9tVGFnLCBjb3ZlclVybCwgY3VzdG9tQ292ZXJVcmwsCiAgICAgICAgdHlwZSwgYGdyb3VwYCwgbGF0ZXN0Q2hhcHRlclRpdGxlLCBsYXRlc3RDaGFwdGVyVGltZSwgbGFzdENoZWNrQ291bnQsIHRvdGFsQ2hhcHRlck51bSwKICAgICAgICBkdXJDaGFwdGVyVGl0bGUsIGR1ckNoYXB0ZXJJbmRleCwgZHVyQ2hhcHRlclRpbWUsIGNhblVwZGF0ZSwgYG9yZGVyYCwgcmVhZENvbmZpZwogICAgICAgIEZST00gYm9va3MKICAgICAgICBXSEVSRSAodHlwZSAmICR7Qm9va1R5cGUubm90U2hlbGZ9KSA9IDAKICAgICAgICBBTkQgKHR5cGUgJiAke0Jvb2tUeXBlLnVwZGF0ZUVycm9yfSkgPiAwCiAgICAgICAgT1JERVIgQlkgZHVyQ2hhcHRlclRpbWUgREVTQwogICAgICAgICIiIgogICAgKQogICAgZnVuIGZsb3dTaGVsZlVwZGF0ZUVycm9yKCk6IEZsb3c8TGlzdDxCb29rU2hlbGZEaXNwbGF5Pj4KCiAgICBAUXVlcnkoIlNFTEVDVCBib29rVXJsLCBuYW1lLCBhdXRob3IsICh0eXBlICYgJHtCb29rVHlwZS5ub3RTaGVsZn0pID4gMCBBUyBpc05vdFNoZWxmIEZST00gYm9va3MiKQogICAgZnVuIGZsb3dTaGVsZklkZW50aXRpZXMoKTogRmxvdzxMaXN0PEJvb2tTaGVsZklkZW50aXR5Pj4KCiAgICBAUXVlcnkoCiAgICAgICAgIiIiCiAgICAgICAgU0VMRUNUIGJvb2tVcmwsIG5hbWUsIGF1dGhvciwgb3JpZ2luLCBvcmlnaW5OYW1lLCBjb3ZlclVybCwgY3VzdG9tQ292ZXJVcmwsCiAgICAgICAgZHVyQ2hhcHRlclRpbWUsIHR5cGUgRlJPTSBib29rcwogICAgICAgIFdIRVJFIGJvb2tVcmwgSU4gKDpib29rVXJscykKICAgICAgICAiIiIKICAgICkKICAgIGZ1biBnZXREaXNwbGF5SW5mb3NCeVVybHMoYm9va1VybHM6IExpc3Q8U3RyaW5nPik6IExpc3Q8Qm9va0Rpc3BsYXlJbmZvPgoKICAgIEBRdWVyeSgKICAgICAgICAiIiIKICAgICAgICBTRUxFQ1QgYm9va1VybCwgbmFtZSwgYXV0aG9yLCBvcmlnaW4sIG9yaWdpbk5hbWUsIGNvdmVyVXJsLCBjdXN0b21Db3ZlclVybCwKICAgICAgICBkdXJDaGFwdGVyVGltZSwgdHlwZSBGUk9NIGJvb2tzCiAgICAgICAgV0hFUkUgbmFtZSBJTiAoOm5hbWVzKQogICAgICAgIEFORCBib29rVXJsID0gKAogICAgICAgICAgICBTRUxFQ1QgYjIuYm9va1VybCBGUk9NIGJvb2tzIGIyCiAgICAgICAgICAgIFdIRVJFIGIyLm5hbWUgPSBib29rcy5uYW1lCiAgICAgICAgICAgIE9SREVSIEJZIGIyLmR1ckNoYXB0ZXJUaW1lIERFU0MsIGIyLmJvb2tVcmwgQVNDCiAgICAgICAgICAgIExJTUlUIDEKICAgICAgICApCiAgICAgICAgIiIiCiAgICApCiAgICBmdW4gZ2V0TGF0ZXN0RGlzcGxheUluZm9zQnlOYW1lcyhuYW1lczogTGlzdDxTdHJpbmc+KTogTGlzdDxCb29rRGlzcGxheUluZm8+CgogICAgQFF1ZXJ5KAogICAgICAgICIiIgogICAgICAgIFNFTEVDVCBib29rVXJsLCBuYW1lLCBhdXRob3IsIG9yaWdpbiwgb3JpZ2luTmFtZSwgY292ZXJVcmwsIGN1c3RvbUNvdmVyVXJsLAogICAgICAgIGR1ckNoYXB0ZXJUaW1lLCB0eXBlIEZST00gYm9va3MKICAgICAgICBXSEVSRSBuYW1lIGxpa2UgJyUnfHw6a2V5fHwnJScgb3IgYXV0aG9yIGxpa2UgJyUnfHw6a2V5fHwnJScKICAgICAgICBPUkRFUiBCWSBkdXJDaGFwdGVyVGltZSBERVNDCiAgICAgICAgTElNSVQgOmxpbWl0CiAgICAgICAgIiIiCiAgICApCiAgICBmdW4gZmxvd1NlYXJjaERpc3BsYXlJbmZvcyhrZXk6IFN0cmluZywgbGltaXQ6IEludCA9IDgwKTogRmxvdzxMaXN0PEJvb2tEaXNwbGF5SW5mbz4+CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGJvb2tzIFdIRVJFIHR5cGUgJiAke0Jvb2tUeXBlLmF1ZGlvfSA+IDAiKQogICAgZnVuIGZsb3dBdWRpbygpOiBGbG93PExpc3Q8Qm9vaz4+CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGJvb2tzIFdIRVJFIHR5cGUgJiAke0Jvb2tUeXBlLnZpZGVvfSA+IDAiKQogICAgZnVuIGZsb3dWaWRlbygpOiBGbG93PExpc3Q8Qm9vaz4+CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGJvb2tzIFdIRVJFIHR5cGUgJiAke0Jvb2tUeXBlLmxvY2FsfSA+IDAiKQogICAgZnVuIGZsb3dMb2NhbCgpOiBGbG93PExpc3Q8Qm9vaz4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiIgogICAgICAgIHNlbGVjdCAqIGZyb20gYm9va3Mgd2hlcmUgdHlwZSAmICR7Qm9va1R5cGUuYXVkaW99ID0gMCBhbmQgdHlwZSAmICR7Qm9va1R5cGUubG9jYWx9ID0gMCBhbmQgdHlwZSAmICR7Qm9va1R5cGUudmlkZW99ID0gMAogICAgICAgIGFuZCAoKFNFTEVDVCBzdW0oZ3JvdXBJZCkgRlJPTSBib29rX2dyb3VwcyB3aGVyZSBncm91cElkID4gMCkgJiBgZ3JvdXBgKSA9IDAKICAgICAgICAiIiIKICAgICkKICAgIGZ1biBmbG93TmV0Tm9Hcm91cCgpOiBGbG93PExpc3Q8Qm9vaz4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiIgogICAgICAgIHNlbGVjdCAqIGZyb20gYm9va3Mgd2hlcmUgdHlwZSAmICR7Qm9va1R5cGUubG9jYWx9ID4gMAogICAgICAgIGFuZCAoKFNFTEVDVCBzdW0oZ3JvdXBJZCkgRlJPTSBib29rX2dyb3VwcyB3aGVyZSBncm91cElkID4gMCkgJiBgZ3JvdXBgKSA9IDAKICAgICAgICAiIiIKICAgICkKICAgIGZ1biBmbG93TG9jYWxOb0dyb3VwKCk6IEZsb3c8TGlzdDxCb29rPj4KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gYm9va3MgV0hFUkUgKGBncm91cGAgJiA6Z3JvdXApID4gMCIpCiAgICBmdW4gZmxvd0J5VXNlckdyb3VwKGdyb3VwOiBMb25nKTogRmxvdzxMaXN0PEJvb2s+PgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBib29rcyBXSEVSRSBuYW1lIGxpa2UgJyUnfHw6a2V5fHwnJScgb3IgYXV0aG9yIGxpa2UgJyUnfHw6a2V5fHwnJSciKQogICAgZnVuIGZsb3dTZWFyY2goa2V5OiBTdHJpbmcpOiBGbG93PExpc3Q8Qm9vaz4+CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGJvb2tzIHdoZXJlIHR5cGUgJiAke0Jvb2tUeXBlLnVwZGF0ZUVycm9yfSA+IDAgb3JkZXIgYnkgZHVyQ2hhcHRlclRpbWUgZGVzYyIpCiAgICBmdW4gZmxvd1VwZGF0ZUVycm9yKCk6IEZsb3c8TGlzdDxCb29rPj4KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gYm9va3MgV0hFUkUgKGBncm91cGAgJiA6Z3JvdXApID4gMCIpCiAgICBmdW4gZ2V0Qm9va3NCeUdyb3VwKGdyb3VwOiBMb25nKTogTGlzdDxCb29rPgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBib29rcyBXSEVSRSBgbmFtZWAgaW4gKDpuYW1lcykiKQogICAgZnVuIGZpbmRCeU5hbWUodmFyYXJnIG5hbWVzOiBTdHJpbmcpOiBMaXN0PEJvb2s+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGJvb2tzIHdoZXJlIG9yaWdpbk5hbWUgPSA6ZmlsZU5hbWUiKQogICAgZnVuIGdldEJvb2tCeUZpbGVOYW1lKGZpbGVOYW1lOiBTdHJpbmcpOiBCb29rPwoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBib29rcyBXSEVSRSBib29rVXJsID0gOmJvb2tVcmwiKQogICAgZnVuIGdldEJvb2soYm9va1VybDogU3RyaW5nKTogQm9vaz8KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gYm9va3MgV0hFUkUgYm9va1VybCBJTiAoOmJvb2tVcmxzKSIpCiAgICBmdW4gZ2V0Qm9va3MoYm9va1VybHM6IExpc3Q8U3RyaW5nPik6IExpc3Q8Qm9vaz4KCiAgICBmdW4gZ2V0Qm9va3NTYWZlKGJvb2tVcmxzOiBMaXN0PFN0cmluZz4sIGNodW5rU2l6ZTogSW50ID0gMTAwKTogTGlzdDxCb29rPiB7CiAgICAgICAgaWYgKGJvb2tVcmxzLmlzRW1wdHkoKSkgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICAgICAgdmFsIGJvb2tNYXAgPSBib29rVXJscwogICAgICAgICAgICAuZmlsdGVyIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgLmRpc3RpbmN0KCkKICAgICAgICAgICAgLmNodW5rZWQoY2h1bmtTaXplKQogICAgICAgICAgICAuZmxhdE1hcCB7IGdldEJvb2tzKGl0KSB9CiAgICAgICAgICAgIC5hc3NvY2lhdGVCeSB7IGl0LmJvb2tVcmwgfQogICAgICAgIHJldHVybiBib29rVXJscy5tYXBOb3ROdWxsIHsgYm9va01hcFtpdF0gfQogICAgfQoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBib29rcyBXSEVSRSBuYW1lID0gOm5hbWUgYW5kIGF1dGhvciA9IDphdXRob3IiKQogICAgZnVuIGdldEJvb2sobmFtZTogU3RyaW5nLCBhdXRob3I6IFN0cmluZyk6IEJvb2s/CgoKICAgIEBRdWVyeSgiIiJzZWxlY3QgZGlzdGluY3QgYnMuKiBmcm9tIGJvb2tzLCBib29rX3NvdXJjZXMgYnMgCiAgICAgICAgd2hlcmUgb3JpZ2luID09IGJvb2tTb3VyY2VVcmwgYW5kIG9yaWdpbiBub3QgbGlrZSAnJHtCb29rVHlwZS5sb2NhbFRhZ30lJyAKICAgICAgICBhbmQgb3JpZ2luIG5vdCBsaWtlICcke0Jvb2tUeXBlLndlYkRhdlRhZ30lJyIiIikKICAgIGZ1biBnZXRBbGxVc2VCb29rU291cmNlKCk6IExpc3Q8Qm9va1NvdXJjZT4KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gYm9va3MgV0hFUkUgbmFtZSA9IDpuYW1lIGFuZCBvcmlnaW4gPSA6b3JpZ2luIikKICAgIGZ1biBnZXRCb29rQnlPcmlnaW4obmFtZTogU3RyaW5nLCBvcmlnaW46IFN0cmluZyk6IEJvb2s/CgogICAgQGdldDpRdWVyeSgic2VsZWN0IGNvdW50KGJvb2tVcmwpIGZyb20gYm9va3Mgd2hlcmUgKFNFTEVDVCBzdW0oZ3JvdXBJZCkgRlJPTSBib29rX2dyb3VwcykiKQogICAgdmFsIG5vR3JvdXBTaXplOiBJbnQKCiAgICBAZ2V0OlF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGJvb2tzIHdoZXJlIHR5cGUgJiAke0Jvb2tUeXBlLmxvY2FsfSA9IDAiKQogICAgdmFsIHdlYkJvb2tzOiBMaXN0PEJvb2s+CgogICAgQGdldDpRdWVyeSgiU0VMRUNUICogRlJPTSBib29rcyB3aGVyZSB0eXBlICYgJHtCb29rVHlwZS5sb2NhbH0gPSAwIGFuZCBjYW5VcGRhdGUgPSAxIikKICAgIHZhbCBoYXNVcGRhdGVCb29rczogTGlzdDxCb29rPgoKICAgIEBnZXQ6UXVlcnkoCiAgICAgICAgIiIiCiAgICAgICAgU0VMRUNUIGJvb2tVcmwsIG9yaWdpbiwgdHlwZSwgdG90YWxDaGFwdGVyTnVtLCBkdXJDaGFwdGVySW5kZXgsIHJlYWRDb25maWcKICAgICAgICBGUk9NIGJvb2tzCiAgICAgICAgV0hFUkUgdHlwZSAmICR7Qm9va1R5cGUubG9jYWx9ID0gMAogICAgICAgIEFORCBjYW5VcGRhdGUgPSAxCiAgICAgICAgIiIiCiAgICApCiAgICB2YWwgdXBkYXRlQm9va0luZm9zOiBMaXN0PEJvb2tVcGRhdGVJbmZvPgoKICAgIEBnZXQ6UXVlcnkoIlNFTEVDVCAqIEZST00gYm9va3MiKQogICAgdmFsIGFsbDogTGlzdDxCb29rPgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBib29rcyB3aGVyZSB0eXBlICYgOnR5cGUgPiAwIGFuZCB0eXBlICYgJHtCb29rVHlwZS5sb2NhbH0gPSAwIikKICAgIGZ1biBnZXRCeVR5cGVPbkxpbmUodHlwZTogSW50KTogTGlzdDxCb29rPgoKICAgIEBnZXQ6UXVlcnkoIlNFTEVDVCAqIEZST00gYm9va3Mgd2hlcmUgdHlwZSAmICR7Qm9va1R5cGUudGV4dH0gPiAwIE9SREVSIEJZIGR1ckNoYXB0ZXJUaW1lIERFU0MgbGltaXQgMSIpCiAgICB2YWwgbGFzdFJlYWRCb29rOiBCb29rPwoKICAgIEBnZXQ6UXVlcnkoIlNFTEVDVCBib29rVXJsIEZST00gYm9va3MiKQogICAgdmFsIGFsbEJvb2tVcmxzOiBMaXN0PFN0cmluZz4KCiAgICBAZ2V0OlF1ZXJ5KCJTRUxFQ1QgYm9va1VybCwgbmFtZSwgYXV0aG9yLCBjdXN0b21UYWcsIHR5cGUsIGBncm91cGAgRlJPTSBib29rcyIpCiAgICB2YWwgYWxsVGFnSW5mb3M6IExpc3Q8Qm9va1RhZ0luZm8+CgogICAgQGdldDpRdWVyeSgiU0VMRUNUIENPVU5UKCopIEZST00gYm9va3MiKQogICAgdmFsIGFsbEJvb2tDb3VudDogSW50CgogICAgQGdldDpRdWVyeSgic2VsZWN0IG1pbihgb3JkZXJgKSBmcm9tIGJvb2tzIikKICAgIHZhbCBtaW5PcmRlcjogSW50CgogICAgQGdldDpRdWVyeSgic2VsZWN0IG1heChgb3JkZXJgKSBmcm9tIGJvb2tzIikKICAgIHZhbCBtYXhPcmRlcjogSW50CgogICAgQFF1ZXJ5KCJzZWxlY3QgZXhpc3RzKHNlbGVjdCAxIGZyb20gYm9va3Mgd2hlcmUgYm9va1VybCA9IDpib29rVXJsKSIpCiAgICBmdW4gaGFzKGJvb2tVcmw6IFN0cmluZyk6IEJvb2xlYW4KCiAgICBAUXVlcnkoInNlbGVjdCBleGlzdHMoc2VsZWN0IDEgZnJvbSBib29rcyB3aGVyZSBuYW1lID0gOm5hbWUgYW5kIGF1dGhvciA9IDphdXRob3IpIikKICAgIGZ1biBoYXMobmFtZTogU3RyaW5nLCBhdXRob3I6IFN0cmluZyk6IEJvb2xlYW4KCiAgICBAUXVlcnkoCiAgICAgICAgIiIic2VsZWN0IGV4aXN0cyhzZWxlY3QgMSBmcm9tIGJvb2tzIHdoZXJlIHR5cGUgJiAke0Jvb2tUeXBlLmxvY2FsfSA+IDAgCiAgICAgICAgYW5kIChvcmlnaW5OYW1lID0gOmZpbGVOYW1lIG9yIChvcmlnaW4gIT0gJyR7Qm9va1R5cGUubG9jYWxUYWd9JyBhbmQgb3JpZ2luIGxpa2UgJyUnIHx8IDpmaWxlTmFtZSkpKSIiIgogICAgKQogICAgZnVuIGhhc0ZpbGUoZmlsZU5hbWU6IFN0cmluZyk6IEJvb2xlYW4KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biBpbnNlcnRSYXcodmFyYXJnIGJvb2s6IEJvb2spCgogICAgQFVwZGF0ZQogICAgZnVuIHVwZGF0ZVJhdyh2YXJhcmcgYm9vazogQm9vaykKCiAgICBAVHJhbnNhY3Rpb24KICAgIGZ1biBpbnNlcnQodmFyYXJnIGJvb2s6IEJvb2spIHsKICAgICAgICBib29rLmZvckVhY2ggeyBpdC5zYW5pdGl6ZUZvclN0b3JhZ2UoKSB9CiAgICAgICAgaW5zZXJ0UmF3KCpib29rKQogICAgfQoKICAgIEBUcmFuc2FjdGlvbgogICAgZnVuIHVwZGF0ZSh2YXJhcmcgYm9vazogQm9vaykgewogICAgICAgIGJvb2suZm9yRWFjaCB7IGl0LnNhbml0aXplRm9yU3RvcmFnZSgpIH0KICAgICAgICB1cGRhdGVSYXcoKmJvb2spCiAgICB9CgogICAgQERlbGV0ZQogICAgZnVuIGRlbGV0ZSh2YXJhcmcgYm9vazogQm9vaykKCiAgICBAUXVlcnkoImRlbGV0ZSBmcm9tIGJvb2tzIHdoZXJlIGJvb2tVcmwgPSA6Ym9va1VybCBhbmQgdHlwZSAmICR7Qm9va1R5cGUubm90U2hlbGZ9ID4gMCIpCiAgICBmdW4gZGVsZXRlSWZOb3RTaGVsZihib29rVXJsOiBTdHJpbmcpOiBJbnQKCiAgICAvKioKICAgICAqIERyb3AgdGhlIHRlbXBvcmFyeSByb3dzIGZvciBvbmUgYm9vayBpZGVudGl0eSB3aXRoaW4gYSBzaW5nbGUgc291cmNlLgogICAgICoKICAgICAqIEEgc291cmNlIG1heSBkZXJpdmUgYW4gdW5zdGFibGUgW0Jvb2suYm9va1VybF0sIHNvIHRoZSByb3cgd3JpdHRlbiB3aGVuIHRoZSByZWFkZXIKICAgICAqIG9wZW5lZCB0aGUgYm9vayBpcyBub3QgYWx3YXlzIHRoZSByb3cgW2RlbGV0ZUlmTm90U2hlbGZdIHRhcmdldHMgb24gZXhpdDsgdGhlCiAgICAgKiBsZWZ0b3ZlciB0aGVuIHN1cmZhY2VzIGFzIGEgYm9vayB0aGUgcmVhZGVyIG5ldmVyIGFkZGVkLiBTY29waW5nIHRvIGBvcmlnaW5gIGtlZXBzCiAgICAgKiBhIHNhbWUtdGl0bGVkIGJvb2sgZnJvbSBhbm90aGVyIHNvdXJjZSBvdXQgb2YgaXQsIGFuZCB0aGUgbm90U2hlbGYgcHJlZGljYXRlIG1lYW5zCiAgICAgKiBhIGJvb2sgdGhhdCByZWFsbHkgaXMgb24gdGhlIHNoZWxmIGNhbiBuZXZlciBiZSByZW1vdmVkIGhlcmUuCiAgICAgKi8KICAgIEBRdWVyeSgKICAgICAgICAiIiIKICAgICAgICBkZWxldGUgZnJvbSBib29rcwogICAgICAgIHdoZXJlIG5hbWUgPSA6bmFtZSBhbmQgYXV0aG9yID0gOmF1dGhvciBhbmQgb3JpZ2luID0gOm9yaWdpbgogICAgICAgICAgYW5kIHR5cGUgJiAke0Jvb2tUeXBlLm5vdFNoZWxmfSA+IDAKICAgICAgICAiIiIKICAgICkKICAgIGZ1biBkZWxldGVUZW1wQnlJZGVudGl0eShuYW1lOiBTdHJpbmcsIGF1dGhvcjogU3RyaW5nLCBvcmlnaW46IFN0cmluZyk6IEludAoKICAgIEBUcmFuc2FjdGlvbgogICAgZnVuIHJlcGxhY2Uob2xkQm9vazogQm9vaywgbmV3Qm9vazogQm9vaykgewogICAgICAgIG5ld0Jvb2suc2FuaXRpemVGb3JTdG9yYWdlKCkKICAgICAgICBkZWxldGUob2xkQm9vaykKICAgICAgICBpbnNlcnRSYXcobmV3Qm9vaykKICAgIH0KCiAgICBAUXVlcnkoInVwZGF0ZSBib29rcyBzZXQgZHVyQ2hhcHRlclBvcyA9IDpwb3Mgd2hlcmUgYm9va1VybCA9IDpib29rVXJsIikKICAgIGZ1biB1cFByb2dyZXNzKGJvb2tVcmw6IFN0cmluZywgcG9zOiBJbnQpCgogICAgLyoqCiAgICAgKiBTdGFtcCB0aGUgbGFzdC1yZWFkIHRpbWUgd2l0aG91dCByZXdyaXRpbmcgdGhlIHJvdy4gQSB3aG9sZS1yb3cgdXBkYXRlIHdvdWxkIGNhcnJ5CiAgICAgKiB3aGF0ZXZlciBgdHlwZWAgdGhlIGluLW1lbW9yeSBjb3B5IGhvbGRzLCB3aGljaCBjYW4gdW5kbyBhIGNvbmN1cnJlbnQgc2hlbGYtc3RhdGUKICAgICAqIGNoYW5nZSBtYWRlIHRocm91Z2ggYW5vdGhlciBzY3JlZW4uCiAgICAgKi8KICAgIEBRdWVyeSgidXBkYXRlIGJvb2tzIHNldCBkdXJDaGFwdGVyVGltZSA9IDp0aW1lIHdoZXJlIGJvb2tVcmwgPSA6Ym9va1VybCIpCiAgICBmdW4gdXBkYXRlUmVhZFRpbWUoYm9va1VybDogU3RyaW5nLCB0aW1lOiBMb25nKQoKICAgIEBRdWVyeSgKICAgICAgICAiIiIKICAgICAgICB1cGRhdGUgYm9va3Mgc2V0CiAgICAgICAgbGFzdENoZWNrQ291bnQgPSA6bGFzdENoZWNrQ291bnQsCiAgICAgICAgZHVyQ2hhcHRlclRpdGxlID0gOmR1ckNoYXB0ZXJUaXRsZSwKICAgICAgICBkdXJDaGFwdGVySW5kZXggPSA6ZHVyQ2hhcHRlckluZGV4LAogICAgICAgIGR1ckNoYXB0ZXJQb3MgPSA6ZHVyQ2hhcHRlclBvcywKICAgICAgICBkdXJDaGFwdGVyVGltZSA9IDpkdXJDaGFwdGVyVGltZQogICAgICAgIHdoZXJlIGJvb2tVcmwgPSA6Ym9va1VybAogICAgICAgICIiIgogICAgKQogICAgZnVuIHVwZGF0ZVJlYWRQcm9ncmVzcygKICAgICAgICBib29rVXJsOiBTdHJpbmcsCiAgICAgICAgbGFzdENoZWNrQ291bnQ6IEludCwKICAgICAgICBkdXJDaGFwdGVyVGl0bGU6IFN0cmluZz8sCiAgICAgICAgZHVyQ2hhcHRlckluZGV4OiBJbnQsCiAgICAgICAgZHVyQ2hhcHRlclBvczogSW50LAogICAgICAgIGR1ckNoYXB0ZXJUaW1lOiBMb25nCiAgICApCgogICAgQFF1ZXJ5KCJ1cGRhdGUgYm9va3Mgc2V0IGN1c3RvbVRhZyA9IDpjdXN0b21UYWcgd2hlcmUgYm9va1VybCA9IDpib29rVXJsIikKICAgIGZ1biB1cGRhdGVDdXN0b21UYWcoYm9va1VybDogU3RyaW5nLCBjdXN0b21UYWc6IFN0cmluZz8pCgogICAgQFF1ZXJ5KCJ1cGRhdGUgYm9va3Mgc2V0IGBncm91cGAgPSA6bmV3R3JvdXBJZCB3aGVyZSBgZ3JvdXBgID0gOm9sZEdyb3VwSWQiKQogICAgZnVuIHVwR3JvdXAob2xkR3JvdXBJZDogTG9uZywgbmV3R3JvdXBJZDogTG9uZykKCiAgICBAUXVlcnkoInVwZGF0ZSBib29rcyBzZXQgYGdyb3VwYCA9IGBncm91cGAgLSA6Z3JvdXAgd2hlcmUgYGdyb3VwYCAmIDpncm91cCA+IDAiKQogICAgZnVuIHJlbW92ZUdyb3VwKGdyb3VwOiBMb25nKQoKICAgIEBRdWVyeSgiZGVsZXRlIGZyb20gYm9va3Mgd2hlcmUgdHlwZSAmICR7Qm9va1R5cGUubm90U2hlbGZ9ID4gMCIpCiAgICBmdW4gZGVsZXRlTm90U2hlbGZCb29rKCkKfQoKZGF0YSBjbGFzcyBCb29rU2hlbGZJZGVudGl0eSgKICAgIHZhbCBib29rVXJsOiBTdHJpbmcsCiAgICB2YWwgbmFtZTogU3RyaW5nLAogICAgdmFsIGF1dGhvcjogU3RyaW5nLAogICAgdmFsIGlzTm90U2hlbGY6IEJvb2xlYW4KKQoKZGF0YSBjbGFzcyBCb29rVGFnSW5mbygKICAgIHZhbCBib29rVXJsOiBTdHJpbmcsCiAgICB2YWwgbmFtZTogU3RyaW5nLAogICAgdmFsIGF1dGhvcjogU3RyaW5nLAogICAgdmFsIGN1c3RvbVRhZzogU3RyaW5nPywKICAgIHZhbCB0eXBlOiBJbnQsCiAgICB2YWwgZ3JvdXA6IExvbmcKKQoKQFR5cGVDb252ZXJ0ZXJzKEJvb2suQ29udmVydGVyczo6Y2xhc3MpCmRhdGEgY2xhc3MgQm9va1VwZGF0ZUluZm8oCiAgICB2YWwgYm9va1VybDogU3RyaW5nLAogICAgdmFsIG9yaWdpbjogU3RyaW5nLAogICAgdmFsIHR5cGU6IEludCwKICAgIHZhbCB0b3RhbENoYXB0ZXJOdW06IEludCwKICAgIHZhbCBkdXJDaGFwdGVySW5kZXg6IEludCwKICAgIHZhbCByZWFkQ29uZmlnOiBCb29rLlJlYWRDb25maWc/CikgewogICAgdmFsIGlzTG9jYWw6IEJvb2xlYW4KICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIGlmICh0eXBlID09IDApIHsKICAgICAgICAgICAgICAgIHJldHVybiBvcmlnaW4gPT0gQm9va1R5cGUubG9jYWxUYWcgfHwgb3JpZ2luLnN0YXJ0c1dpdGgoQm9va1R5cGUud2ViRGF2VGFnKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiB0eXBlIGFuZCBCb29rVHlwZS5sb2NhbCA+IDAKICAgICAgICB9CgogICAgZnVuIGdldFVucmVhZENoYXB0ZXJOdW0oKTogSW50IHsKICAgICAgICB2YWwgY29uZmlnID0gcmVhZENvbmZpZyA/OiByZXR1cm4gbWF4KHRvdGFsQ2hhcHRlck51bSAtIGR1ckNoYXB0ZXJJbmRleCAtIDEsIDApCiAgICAgICAgaWYgKCFjb25maWcucmVhZFNpbXVsYXRpbmcpIHsKICAgICAgICAgICAgcmV0dXJuIG1heCh0b3RhbENoYXB0ZXJOdW0gLSBkdXJDaGFwdGVySW5kZXggLSAxLCAwKQogICAgICAgIH0KICAgICAgICB2YWwgc3RhcnREYXRlID0gY29uZmlnLnN0YXJ0RGF0ZSA/OiByZXR1cm4gbWF4KHRvdGFsQ2hhcHRlck51bSAtIGR1ckNoYXB0ZXJJbmRleCAtIDEsIDApCiAgICAgICAgdmFsIGRheXNQYXNzZWQgPSBDaHJvbm9Vbml0LkRBWVMuYmV0d2VlbihzdGFydERhdGUsIExvY2FsRGF0ZS5ub3coKSkudG9JbnQoKSArIDEKICAgICAgICB2YWwgY2hhcHRlcnNUb1VubG9jayA9CiAgICAgICAgICAgIG1heCgwLCAoY29uZmlnLnN0YXJ0Q2hhcHRlciA/OiAwKSArIChkYXlzUGFzc2VkICogY29uZmlnLmRhaWx5Q2hhcHRlcnMpKQogICAgICAgIHJldHVybiBtYXgobWluKHRvdGFsQ2hhcHRlck51bSwgY2hhcHRlcnNUb1VubG9jaykgLSBkdXJDaGFwdGVySW5kZXggLSAxLCAwKQogICAgfQp9CgpAVHlwZUNvbnZlcnRlcnMoQm9vay5Db252ZXJ0ZXJzOjpjbGFzcykKZGF0YSBjbGFzcyBCb29rU2hlbGZEaXNwbGF5KAogICAgdmFsIGJvb2tVcmw6IFN0cmluZywKICAgIHZhbCBvcmlnaW46IFN0cmluZywKICAgIHZhbCBvcmlnaW5OYW1lOiBTdHJpbmcsCiAgICB2YWwgbmFtZTogU3RyaW5nLAogICAgdmFsIGF1dGhvcjogU3RyaW5nLAogICAgdmFsIGludHJvOiBTdHJpbmc/LAogICAgdmFsIGN1c3RvbUludHJvOiBTdHJpbmc/LAogICAgdmFsIGN1c3RvbVRhZzogU3RyaW5nPywKICAgIHZhbCBjb3ZlclVybDogU3RyaW5nPywKICAgIHZhbCBjdXN0b21Db3ZlclVybDogU3RyaW5nPywKICAgIHZhbCB0eXBlOiBJbnQsCiAgICB2YWwgZ3JvdXA6IExvbmcsCiAgICB2YWwgbGF0ZXN0Q2hhcHRlclRpdGxlOiBTdHJpbmc/LAogICAgdmFsIGxhdGVzdENoYXB0ZXJUaW1lOiBMb25nLAogICAgdmFsIGxhc3RDaGVja0NvdW50OiBJbnQsCiAgICB2YWwgdG90YWxDaGFwdGVyTnVtOiBJbnQsCiAgICB2YWwgZHVyQ2hhcHRlclRpdGxlOiBTdHJpbmc/LAogICAgdmFsIGR1ckNoYXB0ZXJJbmRleDogSW50LAogICAgdmFsIGR1ckNoYXB0ZXJUaW1lOiBMb25nLAogICAgdmFsIGNhblVwZGF0ZTogQm9vbGVhbiwKICAgIHZhbCBvcmRlcjogSW50LAogICAgdmFsIHJlYWRDb25maWc6IEJvb2suUmVhZENvbmZpZz8KKSB7CiAgICB2YWwgaXNMb2NhbDogQm9vbGVhbgogICAgICAgIGdldCgpIHsKICAgICAgICAgICAgaWYgKHR5cGUgPT0gMCkgewogICAgICAgICAgICAgICAgcmV0dXJuIG9yaWdpbiA9PSBCb29rVHlwZS5sb2NhbFRhZyB8fCBvcmlnaW4uc3RhcnRzV2l0aChCb29rVHlwZS53ZWJEYXZUYWcpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHR5cGUgYW5kIEJvb2tUeXBlLmxvY2FsID4gMAogICAgICAgIH0KCiAgICB2YWwgaXNBdWRpbzogQm9vbGVhbgogICAgICAgIGdldCgpID0gdHlwZSBhbmQgQm9va1R5cGUuYXVkaW8gPiAwCgogICAgdmFsIGlzVmlkZW86IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IHR5cGUgYW5kIEJvb2tUeXBlLnZpZGVvID4gMAoKICAgIHZhbCBpc0ltYWdlOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSB0eXBlIGFuZCBCb29rVHlwZS5pbWFnZSA+IDAKCiAgICBmdW4gZ2V0RGlzcGxheUNvdmVyKCk6IFN0cmluZz8gewogICAgICAgIHJldHVybiBpZiAoY3VzdG9tQ292ZXJVcmwuaXNOdWxsT3JFbXB0eSgpKSBjb3ZlclVybCBlbHNlIGN1c3RvbUNvdmVyVXJsCiAgICB9CgogICAgZnVuIGdldERpc3BsYXlJbnRybygpOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gaWYgKGN1c3RvbUludHJvLmlzTnVsbE9yRW1wdHkoKSkgaW50cm8gZWxzZSBjdXN0b21JbnRybwogICAgfQoKICAgIGZ1biBnZXRVbnJlYWRDaGFwdGVyTnVtKCk6IEludCB7CiAgICAgICAgcmV0dXJuIG1heChzaW11bGF0ZWRUb3RhbENoYXB0ZXJOdW0oKSAtIGR1ckNoYXB0ZXJJbmRleCAtIDEsIDApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2ltdWxhdGVkVG90YWxDaGFwdGVyTnVtKCk6IEludCB7CiAgICAgICAgdmFsIGNvbmZpZyA9IHJlYWRDb25maWcgPzogcmV0dXJuIHRvdGFsQ2hhcHRlck51bQogICAgICAgIGlmICghY29uZmlnLnJlYWRTaW11bGF0aW5nKSB7CiAgICAgICAgICAgIHJldHVybiB0b3RhbENoYXB0ZXJOdW0KICAgICAgICB9CiAgICAgICAgdmFsIHN0YXJ0RGF0ZSA9IGNvbmZpZy5zdGFydERhdGUgPzogcmV0dXJuIHRvdGFsQ2hhcHRlck51bQogICAgICAgIHZhbCBkYXlzUGFzc2VkID0gQ2hyb25vVW5pdC5EQVlTLmJldHdlZW4oc3RhcnREYXRlLCBMb2NhbERhdGUubm93KCkpLnRvSW50KCkgKyAxCiAgICAgICAgdmFsIGNoYXB0ZXJzVG9VbmxvY2sgPQogICAgICAgICAgICBtYXgoMCwgKGNvbmZpZy5zdGFydENoYXB0ZXIgPzogMCkgKyAoZGF5c1Bhc3NlZCAqIGNvbmZpZy5kYWlseUNoYXB0ZXJzKSkKICAgICAgICByZXR1cm4gbWluKHRvdGFsQ2hhcHRlck51bSwgY2hhcHRlcnNUb1VubG9jaykKICAgIH0KCiAgICBmdW4gdG9NaW5pbWFsQm9vaygpOiBCb29rIHsKICAgICAgICByZXR1cm4gQm9vaygKICAgICAgICAgICAgYm9va1VybCA9IGJvb2tVcmwsCiAgICAgICAgICAgIG9yaWdpbiA9IG9yaWdpbiwKICAgICAgICAgICAgb3JpZ2luTmFtZSA9IG9yaWdpbk5hbWUsCiAgICAgICAgICAgIG5hbWUgPSBuYW1lLAogICAgICAgICAgICBhdXRob3IgPSBhdXRob3IsCiAgICAgICAgICAgIGN1c3RvbVRhZyA9IGN1c3RvbVRhZywKICAgICAgICAgICAgY292ZXJVcmwgPSBjb3ZlclVybCwKICAgICAgICAgICAgY3VzdG9tQ292ZXJVcmwgPSBjdXN0b21Db3ZlclVybCwKICAgICAgICAgICAgdHlwZSA9IHR5cGUsCiAgICAgICAgICAgIGdyb3VwID0gZ3JvdXAsCiAgICAgICAgICAgIGxhdGVzdENoYXB0ZXJUaXRsZSA9IGxhdGVzdENoYXB0ZXJUaXRsZSwKICAgICAgICAgICAgbGF0ZXN0Q2hhcHRlclRpbWUgPSBsYXRlc3RDaGFwdGVyVGltZSwKICAgICAgICAgICAgbGFzdENoZWNrQ291bnQgPSBsYXN0Q2hlY2tDb3VudCwKICAgICAgICAgICAgdG90YWxDaGFwdGVyTnVtID0gdG90YWxDaGFwdGVyTnVtLAogICAgICAgICAgICBkdXJDaGFwdGVyVGl0bGUgPSBkdXJDaGFwdGVyVGl0bGUsCiAgICAgICAgICAgIGR1ckNoYXB0ZXJJbmRleCA9IGR1ckNoYXB0ZXJJbmRleCwKICAgICAgICAgICAgZHVyQ2hhcHRlclRpbWUgPSBkdXJDaGFwdGVyVGltZSwKICAgICAgICAgICAgY2FuVXBkYXRlID0gY2FuVXBkYXRlLAogICAgICAgICAgICBvcmRlciA9IG9yZGVyLAogICAgICAgICAgICByZWFkQ29uZmlnID0gcmVhZENvbmZpZwogICAgICAgICkKICAgIH0KfQoKZGF0YSBjbGFzcyBCb29rRGlzcGxheUluZm8oCiAgICB2YWwgYm9va1VybDogU3RyaW5nLAogICAgdmFsIG5hbWU6IFN0cmluZywKICAgIHZhbCBhdXRob3I6IFN0cmluZywKICAgIHZhbCBvcmlnaW46IFN0cmluZywKICAgIHZhbCBvcmlnaW5OYW1lOiBTdHJpbmcsCiAgICB2YWwgY292ZXJVcmw6IFN0cmluZz8sCiAgICB2YWwgY3VzdG9tQ292ZXJVcmw6IFN0cmluZz8sCiAgICB2YWwgZHVyQ2hhcHRlclRpbWU6IExvbmcsCiAgICB2YWwgdHlwZTogSW50CikgewogICAgZnVuIHRvQm9vaygpOiBCb29rIHsKICAgICAgICByZXR1cm4gQm9vaygKICAgICAgICAgICAgYm9va1VybCA9IGJvb2tVcmwsCiAgICAgICAgICAgIG5hbWUgPSBuYW1lLAogICAgICAgICAgICBhdXRob3IgPSBhdXRob3IsCiAgICAgICAgICAgIG9yaWdpbiA9IG9yaWdpbiwKICAgICAgICAgICAgb3JpZ2luTmFtZSA9IG9yaWdpbk5hbWUsCiAgICAgICAgICAgIGNvdmVyVXJsID0gY292ZXJVcmwsCiAgICAgICAgICAgIGN1c3RvbUNvdmVyVXJsID0gY3VzdG9tQ292ZXJVcmwsCiAgICAgICAgICAgIGR1ckNoYXB0ZXJUaW1lID0gZHVyQ2hhcHRlclRpbWUsCiAgICAgICAgICAgIHR5cGUgPSB0eXBlCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Delete
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import androidx.room.Transaction
+import androidx.room.TypeConverters
+import androidx.room.Update
+import io.legado.app.constant.BookType
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookGroup
+import io.legado.app.data.entities.BookSource
+import io.legado.app.help.book.isNotShelf
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.map
+import java.time.LocalDate
+import java.time.temporal.ChronoUnit
+import kotlin.math.max
+import kotlin.math.min
+
+@Dao
+interface BookDao {
+
+    fun flowByGroup(groupId: Long): Flow<List<Book>> {
+        return when (groupId) {
+            BookGroup.IdRoot -> flowRoot()
+            BookGroup.IdAll -> flowAll()
+            BookGroup.IdLocal -> flowLocal()
+            BookGroup.IdAudio -> flowAudio()
+            BookGroup.IdNetNone -> flowNetNoGroup()
+            BookGroup.IdLocalNone -> flowLocalNoGroup()
+            BookGroup.IdVideo -> flowVideo()
+            BookGroup.IdError -> flowUpdateError()
+            else -> flowByUserGroup(groupId)
+        }.map { list ->
+            list.filterNot { it.isNotShelf }
+        }
+    }
+
+    fun flowShelfByGroup(groupId: Long): Flow<List<BookShelfDisplay>> {
+        return when (groupId) {
+            BookGroup.IdRoot -> flowShelfRoot()
+            BookGroup.IdAll -> flowShelfAll()
+            BookGroup.IdLocal -> flowShelfLocal()
+            BookGroup.IdAudio -> flowShelfAudio()
+            BookGroup.IdNetNone -> flowShelfNetNoGroup()
+            BookGroup.IdLocalNone -> flowShelfLocalNoGroup()
+            BookGroup.IdVideo -> flowShelfVideo()
+            BookGroup.IdError -> flowShelfUpdateError()
+            else -> flowShelfByUserGroup(groupId)
+        }
+    }
+
+    @Query(
+        """
+        select * from books where type & ${BookType.text} > 0
+        and type & ${BookType.local} = 0
+        and ((SELECT sum(groupId) FROM book_groups where groupId > 0) & `group`) = 0
+        and (select show from book_groups where groupId = ${BookGroup.IdNetNone}) != 1
+        """
+    )
+    fun flowRoot(): Flow<List<Book>>
+
+    @Query("SELECT * FROM books order by durChapterTime desc")
+    fun flowAll(): Flow<List<Book>>
+
+    @Query(
+        """
+        SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
+        type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
+        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        FROM books
+        WHERE (type & ${BookType.notShelf}) = 0
+        ORDER BY durChapterTime DESC
+        """
+    )
+    fun flowShelfAll(): Flow<List<BookShelfDisplay>>
+
+    @Query(
+        """
+        SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
+        type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
+        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        FROM books
+        WHERE (type & ${BookType.notShelf}) = 0
+        AND (type & ${BookType.text}) > 0
+        AND (type & ${BookType.local}) = 0
+        AND ((SELECT sum(groupId) FROM book_groups where groupId > 0) & `group`) = 0
+        AND (select show from book_groups where groupId = ${BookGroup.IdNetNone}) != 1
+        ORDER BY durChapterTime DESC
+        """
+    )
+    fun flowShelfRoot(): Flow<List<BookShelfDisplay>>
+
+    @Query(
+        """
+        SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
+        type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
+        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        FROM books
+        WHERE (type & ${BookType.notShelf}) = 0
+        AND (type & ${BookType.audio}) > 0
+        ORDER BY durChapterTime DESC
+        """
+    )
+    fun flowShelfAudio(): Flow<List<BookShelfDisplay>>
+
+    @Query(
+        """
+        SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
+        type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
+        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        FROM books
+        WHERE (type & ${BookType.notShelf}) = 0
+        AND (type & ${BookType.video}) > 0
+        ORDER BY durChapterTime DESC
+        """
+    )
+    fun flowShelfVideo(): Flow<List<BookShelfDisplay>>
+
+    @Query(
+        """
+        SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
+        type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
+        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        FROM books
+        WHERE (type & ${BookType.notShelf}) = 0
+        AND (type & ${BookType.local}) > 0
+        ORDER BY durChapterTime DESC
+        """
+    )
+    fun flowShelfLocal(): Flow<List<BookShelfDisplay>>
+
+    @Query(
+        """
+        SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
+        type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
+        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        FROM books
+        WHERE (type & ${BookType.notShelf}) = 0
+        AND (type & ${BookType.audio}) = 0
+        AND (type & ${BookType.local}) = 0
+        AND (type & ${BookType.video}) = 0
+        AND ((SELECT sum(groupId) FROM book_groups where groupId > 0) & `group`) = 0
+        ORDER BY durChapterTime DESC
+        """
+    )
+    fun flowShelfNetNoGroup(): Flow<List<BookShelfDisplay>>
+
+    @Query(
+        """
+        SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
+        type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
+        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        FROM books
+        WHERE (type & ${BookType.notShelf}) = 0
+        AND (type & ${BookType.local}) > 0
+        AND ((SELECT sum(groupId) FROM book_groups where groupId > 0) & `group`) = 0
+        ORDER BY durChapterTime DESC
+        """
+    )
+    fun flowShelfLocalNoGroup(): Flow<List<BookShelfDisplay>>
+
+    @Query(
+        """
+        SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
+        type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
+        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        FROM books
+        WHERE (type & ${BookType.notShelf}) = 0
+        AND (`group` & :group) > 0
+        ORDER BY durChapterTime DESC
+        """
+    )
+    fun flowShelfByUserGroup(group: Long): Flow<List<BookShelfDisplay>>
+
+    @Query(
+        """
+        SELECT bookUrl, origin, originName, name, author, intro, customIntro, customTag, coverUrl, customCoverUrl,
+        type, `group`, latestChapterTitle, latestChapterTime, lastCheckCount, totalChapterNum,
+        durChapterTitle, durChapterIndex, durChapterTime, canUpdate, `order`, readConfig
+        FROM books
+        WHERE (type & ${BookType.notShelf}) = 0
+        AND (type & ${BookType.updateError}) > 0
+        ORDER BY durChapterTime DESC
+        """
+    )
+    fun flowShelfUpdateError(): Flow<List<BookShelfDisplay>>
+
+    @Query("SELECT bookUrl, name, author, (type & ${BookType.notShelf}) > 0 AS isNotShelf FROM books")
+    fun flowShelfIdentities(): Flow<List<BookShelfIdentity>>
+
+    @Query(
+        """
+        SELECT bookUrl, name, author, origin, originName, coverUrl, customCoverUrl,
+        durChapterTime, type FROM books
+        WHERE bookUrl IN (:bookUrls)
+        """
+    )
+    fun getDisplayInfosByUrls(bookUrls: List<String>): List<BookDisplayInfo>
+
+    @Query(
+        """
+        SELECT bookUrl, name, author, origin, originName, coverUrl, customCoverUrl,
+        durChapterTime, type FROM books
+        WHERE name IN (:names)
+        AND bookUrl = (
+            SELECT b2.bookUrl FROM books b2
+            WHERE b2.name = books.name
+            ORDER BY b2.durChapterTime DESC, b2.bookUrl ASC
+            LIMIT 1
+        )
+        """
+    )
+    fun getLatestDisplayInfosByNames(names: List<String>): List<BookDisplayInfo>
+
+    @Query(
+        """
+        SELECT bookUrl, name, author, origin, originName, coverUrl, customCoverUrl,
+        durChapterTime, type FROM books
+        WHERE name like '%'||:key||'%' or author like '%'||:key||'%'
+        ORDER BY durChapterTime DESC
+        LIMIT :limit
+        """
+    )
+    fun flowSearchDisplayInfos(key: String, limit: Int = 80): Flow<List<BookDisplayInfo>>
+
+    @Query("SELECT * FROM books WHERE type & ${BookType.audio} > 0")
+    fun flowAudio(): Flow<List<Book>>
+
+    @Query("SELECT * FROM books WHERE type & ${BookType.video} > 0")
+    fun flowVideo(): Flow<List<Book>>
+
+    @Query("SELECT * FROM books WHERE type & ${BookType.local} > 0")
+    fun flowLocal(): Flow<List<Book>>
+
+    @Query(
+        """
+        select * from books where type & ${BookType.audio} = 0 and type & ${BookType.local} = 0 and type & ${BookType.video} = 0
+        and ((SELECT sum(groupId) FROM book_groups where groupId > 0) & `group`) = 0
+        """
+    )
+    fun flowNetNoGroup(): Flow<List<Book>>
+
+    @Query(
+        """
+        select * from books where type & ${BookType.local} > 0
+        and ((SELECT sum(groupId) FROM book_groups where groupId > 0) & `group`) = 0
+        """
+    )
+    fun flowLocalNoGroup(): Flow<List<Book>>
+
+    @Query("SELECT * FROM books WHERE (`group` & :group) > 0")
+    fun flowByUserGroup(group: Long): Flow<List<Book>>
+
+    @Query("SELECT * FROM books WHERE name like '%'||:key||'%' or author like '%'||:key||'%'")
+    fun flowSearch(key: String): Flow<List<Book>>
+
+    @Query("SELECT * FROM books where type & ${BookType.updateError} > 0 order by durChapterTime desc")
+    fun flowUpdateError(): Flow<List<Book>>
+
+    @Query("SELECT * FROM books WHERE (`group` & :group) > 0")
+    fun getBooksByGroup(group: Long): List<Book>
+
+    @Query("SELECT * FROM books WHERE `name` in (:names)")
+    fun findByName(vararg names: String): List<Book>
+
+    @Query("select * from books where originName = :fileName")
+    fun getBookByFileName(fileName: String): Book?
+
+    @Query("SELECT * FROM books WHERE bookUrl = :bookUrl")
+    fun getBook(bookUrl: String): Book?
+
+    @Query("SELECT * FROM books WHERE bookUrl IN (:bookUrls)")
+    fun getBooks(bookUrls: List<String>): List<Book>
+
+    fun getBooksSafe(bookUrls: List<String>, chunkSize: Int = 100): List<Book> {
+        if (bookUrls.isEmpty()) return emptyList()
+        val bookMap = bookUrls
+            .filter { it.isNotBlank() }
+            .distinct()
+            .chunked(chunkSize)
+            .flatMap { getBooks(it) }
+            .associateBy { it.bookUrl }
+        return bookUrls.mapNotNull { bookMap[it] }
+    }
+
+    @Query("SELECT * FROM books WHERE name = :name and author = :author")
+    fun getBook(name: String, author: String): Book?
+
+
+    @Query("""select distinct bs.* from books, book_sources bs 
+        where origin == bookSourceUrl and origin not like '${BookType.localTag}%' 
+        and origin not like '${BookType.webDavTag}%'""")
+    fun getAllUseBookSource(): List<BookSource>
+
+    @Query("SELECT * FROM books WHERE name = :name and origin = :origin")
+    fun getBookByOrigin(name: String, origin: String): Book?
+
+    @get:Query("select count(bookUrl) from books where (SELECT sum(groupId) FROM book_groups)")
+    val noGroupSize: Int
+
+    @get:Query("SELECT * FROM books where type & ${BookType.local} = 0")
+    val webBooks: List<Book>
+
+    @get:Query("SELECT * FROM books where type & ${BookType.local} = 0 and canUpdate = 1")
+    val hasUpdateBooks: List<Book>
+
+    @get:Query(
+        """
+        SELECT bookUrl, origin, type, totalChapterNum, durChapterIndex, readConfig
+        FROM books
+        WHERE type & ${BookType.local} = 0
+        AND canUpdate = 1
+        """
+    )
+    val updateBookInfos: List<BookUpdateInfo>
+
+    @get:Query("SELECT * FROM books")
+    val all: List<Book>
+
+    @Query("SELECT * FROM books where type & :type > 0 and type & ${BookType.local} = 0")
+    fun getByTypeOnLine(type: Int): List<Book>
+
+    @get:Query("SELECT * FROM books where type & ${BookType.text} > 0 ORDER BY durChapterTime DESC limit 1")
+    val lastReadBook: Book?
+
+    @get:Query("SELECT bookUrl FROM books")
+    val allBookUrls: List<String>
+
+    @get:Query("SELECT bookUrl, name, author, customTag, type, `group` FROM books")
+    val allTagInfos: List<BookTagInfo>
+
+    @get:Query("SELECT COUNT(*) FROM books")
+    val allBookCount: Int
+
+    @get:Query("select min(`order`) from books")
+    val minOrder: Int
+
+    @get:Query("select max(`order`) from books")
+    val maxOrder: Int
+
+    @Query("select exists(select 1 from books where bookUrl = :bookUrl)")
+    fun has(bookUrl: String): Boolean
+
+    @Query("select exists(select 1 from books where name = :name and author = :author)")
+    fun has(name: String, author: String): Boolean
+
+    @Query(
+        """select exists(select 1 from books where type & ${BookType.local} > 0 
+        and (originName = :fileName or (origin != '${BookType.localTag}' and origin like '%' || :fileName)))"""
+    )
+    fun hasFile(fileName: String): Boolean
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insertRaw(vararg book: Book)
+
+    @Update
+    fun updateRaw(vararg book: Book)
+
+    @Transaction
+    fun insert(vararg book: Book) {
+        book.forEach { it.sanitizeForStorage() }
+        insertRaw(*book)
+    }
+
+    @Transaction
+    fun update(vararg book: Book) {
+        book.forEach { it.sanitizeForStorage() }
+        updateRaw(*book)
+    }
+
+    @Delete
+    fun delete(vararg book: Book)
+
+    @Query("delete from books where bookUrl = :bookUrl and type & ${BookType.notShelf} > 0")
+    fun deleteIfNotShelf(bookUrl: String): Int
+
+    /**
+     * Drop the temporary rows for one book identity within a single source.
+     *
+     * A source may derive an unstable [Book.bookUrl], so the row written when the reader
+     * opened the book is not always the row [deleteIfNotShelf] targets on exit; the
+     * leftover then surfaces as a book the reader never added. Scoping to `origin` keeps
+     * a same-titled book from another source out of it, and the notShelf predicate means
+     * a book that really is on the shelf can never be removed here.
+     */
+    @Query(
+        """
+        delete from books
+        where name = :name and author = :author and origin = :origin
+          and type & ${BookType.notShelf} > 0
+        """
+    )
+    fun deleteTempByIdentity(name: String, author: String, origin: String): Int
+
+    @Transaction
+    fun replace(oldBook: Book, newBook: Book) {
+        newBook.sanitizeForStorage()
+        delete(oldBook)
+        insertRaw(newBook)
+    }
+
+    @Query("update books set durChapterPos = :pos where bookUrl = :bookUrl")
+    fun upProgress(bookUrl: String, pos: Int)
+
+    /**
+     * Stamp the last-read time without rewriting the row. A whole-row update would carry
+     * whatever `type` the in-memory copy holds, which can undo a concurrent shelf-state
+     * change made through another screen.
+     */
+    @Query("update books set durChapterTime = :time where bookUrl = :bookUrl")
+    fun updateReadTime(bookUrl: String, time: Long)
+
+    @Query(
+        """
+        update books set
+        lastCheckCount = :lastCheckCount,
+        durChapterTitle = :durChapterTitle,
+        durChapterIndex = :durChapterIndex,
+        durChapterPos = :durChapterPos,
+        durChapterTime = :durChapterTime
+        where bookUrl = :bookUrl
+        """
+    )
+    fun updateReadProgress(
+        bookUrl: String,
+        lastCheckCount: Int,
+        durChapterTitle: String?,
+        durChapterIndex: Int,
+        durChapterPos: Int,
+        durChapterTime: Long
+    )
+
+    @Query("update books set customTag = :customTag where bookUrl = :bookUrl")
+    fun updateCustomTag(bookUrl: String, customTag: String?)
+
+    @Query("update books set `group` = :newGroupId where `group` = :oldGroupId")
+    fun upGroup(oldGroupId: Long, newGroupId: Long)
+
+    @Query("update books set `group` = `group` - :group where `group` & :group > 0")
+    fun removeGroup(group: Long)
+
+    @Query("delete from books where type & ${BookType.notShelf} > 0")
+    fun deleteNotShelfBook()
+}
+
+data class BookShelfIdentity(
+    val bookUrl: String,
+    val name: String,
+    val author: String,
+    val isNotShelf: Boolean
+)
+
+data class BookTagInfo(
+    val bookUrl: String,
+    val name: String,
+    val author: String,
+    val customTag: String?,
+    val type: Int,
+    val group: Long
+)
+
+@TypeConverters(Book.Converters::class)
+data class BookUpdateInfo(
+    val bookUrl: String,
+    val origin: String,
+    val type: Int,
+    val totalChapterNum: Int,
+    val durChapterIndex: Int,
+    val readConfig: Book.ReadConfig?
+) {
+    val isLocal: Boolean
+        get() {
+            if (type == 0) {
+                return origin == BookType.localTag || origin.startsWith(BookType.webDavTag)
+            }
+            return type and BookType.local > 0
+        }
+
+    fun getUnreadChapterNum(): Int {
+        val config = readConfig ?: return max(totalChapterNum - durChapterIndex - 1, 0)
+        if (!config.readSimulating) {
+            return max(totalChapterNum - durChapterIndex - 1, 0)
+        }
+        val startDate = config.startDate ?: return max(totalChapterNum - durChapterIndex - 1, 0)
+        val daysPassed = ChronoUnit.DAYS.between(startDate, LocalDate.now()).toInt() + 1
+        val chaptersToUnlock =
+            max(0, (config.startChapter ?: 0) + (daysPassed * config.dailyChapters))
+        return max(min(totalChapterNum, chaptersToUnlock) - durChapterIndex - 1, 0)
+    }
+}
+
+@TypeConverters(Book.Converters::class)
+data class BookShelfDisplay(
+    val bookUrl: String,
+    val origin: String,
+    val originName: String,
+    val name: String,
+    val author: String,
+    val intro: String?,
+    val customIntro: String?,
+    val customTag: String?,
+    val coverUrl: String?,
+    val customCoverUrl: String?,
+    val type: Int,
+    val group: Long,
+    val latestChapterTitle: String?,
+    val latestChapterTime: Long,
+    val lastCheckCount: Int,
+    val totalChapterNum: Int,
+    val durChapterTitle: String?,
+    val durChapterIndex: Int,
+    val durChapterTime: Long,
+    val canUpdate: Boolean,
+    val order: Int,
+    val readConfig: Book.ReadConfig?
+) {
+    val isLocal: Boolean
+        get() {
+            if (type == 0) {
+                return origin == BookType.localTag || origin.startsWith(BookType.webDavTag)
+            }
+            return type and BookType.local > 0
+        }
+
+    val isAudio: Boolean
+        get() = type and BookType.audio > 0
+
+    val isVideo: Boolean
+        get() = type and BookType.video > 0
+
+    val isImage: Boolean
+        get() = type and BookType.image > 0
+
+    fun getDisplayCover(): String? {
+        return if (customCoverUrl.isNullOrEmpty()) coverUrl else customCoverUrl
+    }
+
+    fun getDisplayIntro(): String? {
+        return if (customIntro.isNullOrEmpty()) intro else customIntro
+    }
+
+    fun getUnreadChapterNum(): Int {
+        return max(simulatedTotalChapterNum() - durChapterIndex - 1, 0)
+    }
+
+    private fun simulatedTotalChapterNum(): Int {
+        val config = readConfig ?: return totalChapterNum
+        if (!config.readSimulating) {
+            return totalChapterNum
+        }
+        val startDate = config.startDate ?: return totalChapterNum
+        val daysPassed = ChronoUnit.DAYS.between(startDate, LocalDate.now()).toInt() + 1
+        val chaptersToUnlock =
+            max(0, (config.startChapter ?: 0) + (daysPassed * config.dailyChapters))
+        return min(totalChapterNum, chaptersToUnlock)
+    }
+
+    fun toMinimalBook(): Book {
+        return Book(
+            bookUrl = bookUrl,
+            origin = origin,
+            originName = originName,
+            name = name,
+            author = author,
+            customTag = customTag,
+            coverUrl = coverUrl,
+            customCoverUrl = customCoverUrl,
+            type = type,
+            group = group,
+            latestChapterTitle = latestChapterTitle,
+            latestChapterTime = latestChapterTime,
+            lastCheckCount = lastCheckCount,
+            totalChapterNum = totalChapterNum,
+            durChapterTitle = durChapterTitle,
+            durChapterIndex = durChapterIndex,
+            durChapterTime = durChapterTime,
+            canUpdate = canUpdate,
+            order = order,
+            readConfig = readConfig
+        )
+    }
+}
+
+data class BookDisplayInfo(
+    val bookUrl: String,
+    val name: String,
+    val author: String,
+    val origin: String,
+    val originName: String,
+    val coverUrl: String?,
+    val customCoverUrl: String?,
+    val durChapterTime: Long,
+    val type: Int
+) {
+    fun toBook(): Book {
+        return Book(
+            bookUrl = bookUrl,
+            name = name,
+            author = author,
+            origin = origin,
+            originName = originName,
+            coverUrl = coverUrl,
+            customCoverUrl = customCoverUrl,
+            durChapterTime = durChapterTime,
+            type = type
+        )
+    }
+}

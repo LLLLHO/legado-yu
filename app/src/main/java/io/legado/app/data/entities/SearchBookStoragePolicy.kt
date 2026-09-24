@@ -1,1 +1,186 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCi8qKgogKiBCb3VuZHMgc291cmNlLWNvbnRyb2xsZWQgc2VhcmNoIHJlc3VsdCBmaWVsZHMgYmVmb3JlIFJvb20gc3RvcmVzIHRoZW0uCiAqCiAqIFNlYXJjaCByZXN1bHRzIGFyZSBhIHJlYnVpbGRhYmxlIGNhY2hlLiBLZWVwaW5nIGV2ZXJ5IHN0b3JlZCByb3cgd2VsbCBiZWxvdwogKiBDdXJzb3JXaW5kb3cncyBwZXItcm93IGxpbWl0IGlzIHNhZmVyIHRoYW4gcGVyc2lzdGluZyBhbiB1bnVzYWJseSBsYXJnZSByb3cKICogdGhhdCBjYW4gY3Jhc2ggbGF0ZXIgd2hlbiBhIHF1ZXJ5IG1hdGVyaWFsaXplcyBpdC4KICovCmludGVybmFsIG9iamVjdCBTZWFyY2hCb29rU3RvcmFnZVBvbGljeSB7CgogICAgY29uc3QgdmFsIE1BWF9TVE9SRURfUk9XX0JZVEVTID0gNTEyICogMTAyNAogICAgY29uc3QgdmFsIE1BWF9CT09LX1VSTF9CWVRFUyA9IDMyICogMTAyNAogICAgY29uc3QgdmFsIE1BWF9PUklHSU5fQllURVMgPSAzMiAqIDEwMjQKICAgIGNvbnN0IHZhbCBNQVhfTkFNRV9CWVRFUyA9IDE2ICogMTAyNAogICAgY29uc3QgdmFsIE1BWF9BVVRIT1JfQllURVMgPSAxNiAqIDEwMjQKICAgIGNvbnN0IHZhbCBNQVhfT1JJR0lOX05BTUVfQllURVMgPSA4ICogMTAyNAogICAgY29uc3QgdmFsIE1BWF9LSU5EX0JZVEVTID0gMzIgKiAxMDI0CiAgICBjb25zdCB2YWwgTUFYX0NPVkVSX1VSTF9CWVRFUyA9IDMyICogMTAyNAogICAgY29uc3QgdmFsIE1BWF9JTlRST19CWVRFUyA9IDEyOCAqIDEwMjQKICAgIGNvbnN0IHZhbCBNQVhfV09SRF9DT1VOVF9CWVRFUyA9IDEwMjQKICAgIGNvbnN0IHZhbCBNQVhfQ0hBUFRFUl9USVRMRV9CWVRFUyA9IDE2ICogMTAyNAogICAgY29uc3QgdmFsIE1BWF9UT0NfVVJMX0JZVEVTID0gMzIgKiAxMDI0CiAgICBjb25zdCB2YWwgTUFYX1ZBUklBQkxFX0JZVEVTID0gNjQgKiAxMDI0CiAgICBjb25zdCB2YWwgTUFYX0NIQVBURVJfV09SRF9DT1VOVF9URVhUX0JZVEVTID0gMTAyNAogICAgY29uc3QgdmFsIE1BWF9DT05GSUdVUkVEX1RFWFRfQllURVMgPQogICAgICAgIE1BWF9CT09LX1VSTF9CWVRFUyArIE1BWF9PUklHSU5fQllURVMgKyBNQVhfTkFNRV9CWVRFUyArIE1BWF9BVVRIT1JfQllURVMgKwogICAgICAgICAgICBNQVhfT1JJR0lOX05BTUVfQllURVMgKyBNQVhfS0lORF9CWVRFUyArIE1BWF9DT1ZFUl9VUkxfQllURVMgKyBNQVhfSU5UUk9fQllURVMgKwogICAgICAgICAgICBNQVhfV09SRF9DT1VOVF9CWVRFUyArIE1BWF9DSEFQVEVSX1RJVExFX0JZVEVTICsgTUFYX1RPQ19VUkxfQllURVMgKwogICAgICAgICAgICBNQVhfVkFSSUFCTEVfQllURVMgKyBNQVhfQ0hBUFRFUl9XT1JEX0NPVU5UX1RFWFRfQllURVMKCiAgICBpbml0IHsKICAgICAgICBjaGVjayhNQVhfQ09ORklHVVJFRF9URVhUX0JZVEVTIDw9IE1BWF9TVE9SRURfUk9XX0JZVEVTKSB7CiAgICAgICAgICAgICJTZWFyY2hCb29rIHRleHQgYnVkZ2V0cyBleGNlZWQgdGhlIHNhZmUgU1FMaXRlIHJvdyBidWRnZXQiCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogUmV0dXJucyBhIHN0b3JhZ2Utb25seSBjb3B5LiBSdW50aW1lIEhUTUwgYW5kIHRoZSBjYWxsZXIncyBsaXZlIG9iamVjdCBhcmUKICAgICAqIGRlbGliZXJhdGVseSBsZWZ0IHVudG91Y2hlZC4KICAgICAqCiAgICAgKiBGaWVsZHMgdGhhdCBhcmUgaWRlbnRpZmllcnMgb3IgZXhlY3V0YWJsZSBzdGF0ZSBtdXN0IG5vdCBiZSB0cnVuY2F0ZWQuCiAgICAgKiBJZiBvbmUgb2YgdGhvc2UgaXMgdW5yZWFzb25hYmx5IGxhcmdlLCB0aGUgcmVzdWx0IHJlbWFpbnMgdXNhYmxlIGluIHRoZQogICAgICogY3VycmVudCBzY3JlZW4gYnV0IGlzIG5vdCBjYWNoZWQgaW4gU1FMaXRlLgogICAgICovCiAgICBmdW4gc2FuaXRpemUoYm9vazogU2VhcmNoQm9vayk6IFNlYXJjaEJvb2s/IHsKICAgICAgICBpZiAoIWJvb2suYm9va1VybC5maXRzVXRmOChNQVhfQk9PS19VUkxfQllURVMpIHx8CiAgICAgICAgICAgICFib29rLm9yaWdpbi5maXRzVXRmOChNQVhfT1JJR0lOX0JZVEVTKSB8fAogICAgICAgICAgICAhYm9vay5uYW1lLmZpdHNVdGY4KE1BWF9OQU1FX0JZVEVTKSB8fAogICAgICAgICAgICAhYm9vay5hdXRob3IuZml0c1V0ZjgoTUFYX0FVVEhPUl9CWVRFUykgfHwKICAgICAgICAgICAgIWJvb2sudG9jVXJsLmZpdHNVdGY4KE1BWF9UT0NfVVJMX0JZVEVTKSB8fAogICAgICAgICAgICAhYm9vay52YXJpYWJsZS5maXRzVXRmOChNQVhfVkFSSUFCTEVfQllURVMpCiAgICAgICAgKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQoKICAgICAgICByZXR1cm4gYm9vay5jb3B5KAogICAgICAgICAgICBvcmlnaW5OYW1lID0gYm9vay5vcmlnaW5OYW1lLnRha2VVdGY4Qnl0ZXMoTUFYX09SSUdJTl9OQU1FX0JZVEVTKSwKICAgICAgICAgICAga2luZCA9IGJvb2sua2luZD8udGFrZVV0ZjhCeXRlcyhNQVhfS0lORF9CWVRFUyksCiAgICAgICAgICAgIGNvdmVyVXJsID0gYm9vay5jb3ZlclVybD8udGFrZUlmIHsgaXQuZml0c1V0ZjgoTUFYX0NPVkVSX1VSTF9CWVRFUykgfSwKICAgICAgICAgICAgaW50cm8gPSBib29rLmludHJvPy5saW1pdFRhZ2dlZFRleHQoTUFYX0lOVFJPX0JZVEVTKSwKICAgICAgICAgICAgd29yZENvdW50ID0gYm9vay53b3JkQ291bnQ/LnRha2VVdGY4Qnl0ZXMoTUFYX1dPUkRfQ09VTlRfQllURVMpLAogICAgICAgICAgICBsYXRlc3RDaGFwdGVyVGl0bGUgPSBib29rLmxhdGVzdENoYXB0ZXJUaXRsZT8udGFrZVV0ZjhCeXRlcyhNQVhfQ0hBUFRFUl9USVRMRV9CWVRFUyksCiAgICAgICAgICAgIGNoYXB0ZXJXb3JkQ291bnRUZXh0ID0gYm9vay5jaGFwdGVyV29yZENvdW50VGV4dAogICAgICAgICAgICAgICAgPy50YWtlVXRmOEJ5dGVzKE1BWF9DSEFQVEVSX1dPUkRfQ09VTlRfVEVYVF9CWVRFUykKICAgICAgICApCiAgICB9CgogICAgLyoqCiAgICAgKiBSZXR1cm5zIGEga2V5IHRoYXQgaXMgc2FmZSB0byBiaW5kIGJhY2sgaW50byBTUUxpdGUgZm9yIHRhcmdldGVkIGNsZWFudXAuCiAgICAgKiBPdmVyc2l6ZWQgcHJpbWFyeSBrZXlzIGFyZSBoYW5kbGVkIGJ5IHRoZSBwcmVkaWNhdGUtb25seSBjbGVhbnVwIHF1ZXJ5IHNvCiAgICAgKiBhIHJlamVjdGVkIHZhbHVlIGlzIG5ldmVyIGNvcGllZCBpbnRvIGFub3RoZXIgbGFyZ2UgU1FMaXRlIGJpbmQgYnVmZmVyLgogICAgICogRW1wdHkgbGVnYWN5IGtleXMgcmVtYWluIGJpbmRhYmxlIHNvIGRlbGV0ZSBrZWVwcyBpdHMgcHJldmlvdXMgYmVoYXZpb3IuCiAgICAgKi8KICAgIGZ1biBjbGVhbnVwQm9va1VybChib29rVXJsOiBTdHJpbmcpOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gYm9va1VybC50YWtlSWYgeyBpdC5maXRzVXRmOChNQVhfQk9PS19VUkxfQllURVMpIH0KICAgIH0KCiAgICBpbnRlcm5hbCBmdW4gc3RvcmVkVXRmOEJ5dGVDb3VudChib29rOiBTZWFyY2hCb29rKTogTG9uZyB7CiAgICAgICAgcmV0dXJuIHNlcXVlbmNlT2YoCiAgICAgICAgICAgIGJvb2suYm9va1VybCwKICAgICAgICAgICAgYm9vay5vcmlnaW4sCiAgICAgICAgICAgIGJvb2sub3JpZ2luTmFtZSwKICAgICAgICAgICAgYm9vay5uYW1lLAogICAgICAgICAgICBib29rLmF1dGhvciwKICAgICAgICAgICAgYm9vay5raW5kLAogICAgICAgICAgICBib29rLmNvdmVyVXJsLAogICAgICAgICAgICBib29rLmludHJvLAogICAgICAgICAgICBib29rLndvcmRDb3VudCwKICAgICAgICAgICAgYm9vay5sYXRlc3RDaGFwdGVyVGl0bGUsCiAgICAgICAgICAgIGJvb2sudG9jVXJsLAogICAgICAgICAgICBib29rLnZhcmlhYmxlLAogICAgICAgICAgICBib29rLmNoYXB0ZXJXb3JkQ291bnRUZXh0CiAgICAgICAgKS5maWx0ZXJOb3ROdWxsKCkuc3VtT2YgeyB1dGY4Qnl0ZUNvdW50KGl0KSB9CiAgICB9CgogICAgaW50ZXJuYWwgZnVuIHV0ZjhCeXRlQ291bnQodmFsdWU6IFN0cmluZywgc3RvcEFmdGVyOiBJbnQgPSBJbnQuTUFYX1ZBTFVFKTogTG9uZyB7CiAgICAgICAgdmFyIGJ5dGVDb3VudCA9IDBMCiAgICAgICAgdmFyIGluZGV4ID0gMAogICAgICAgIHdoaWxlIChpbmRleCA8IHZhbHVlLmxlbmd0aCkgewogICAgICAgICAgICB2YWwgY2hhciA9IHZhbHVlW2luZGV4XQogICAgICAgICAgICBieXRlQ291bnQgKz0gd2hlbiB7CiAgICAgICAgICAgICAgICBjaGFyLmNvZGUgPCAweDgwIC0+IDEKICAgICAgICAgICAgICAgIGNoYXIuY29kZSA8IDB4ODAwIC0+IDIKICAgICAgICAgICAgICAgIGNoYXIuaXNIaWdoU3Vycm9nYXRlKCkgJiYKICAgICAgICAgICAgICAgICAgICBpbmRleCArIDEgPCB2YWx1ZS5sZW5ndGggJiYKICAgICAgICAgICAgICAgICAgICB2YWx1ZVtpbmRleCArIDFdLmlzTG93U3Vycm9nYXRlKCkgLT4gewogICAgICAgICAgICAgICAgICAgIGluZGV4KysKICAgICAgICAgICAgICAgICAgICA0CiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgZWxzZSAtPiAzCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGJ5dGVDb3VudCA+IHN0b3BBZnRlcikgcmV0dXJuIGJ5dGVDb3VudAogICAgICAgICAgICBpbmRleCsrCiAgICAgICAgfQogICAgICAgIHJldHVybiBieXRlQ291bnQKICAgIH0KCiAgICBwcml2YXRlIGZ1biBTdHJpbmc/LmZpdHNVdGY4KG1heEJ5dGVzOiBJbnQpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gdGhpcyA9PSBudWxsIHx8IHV0ZjhCeXRlQ291bnQodGhpcywgbWF4Qnl0ZXMpIDw9IG1heEJ5dGVzCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gU3RyaW5nLmxpbWl0VGFnZ2VkVGV4dChtYXhCeXRlczogSW50KTogU3RyaW5nIHsKICAgICAgICBpZiAoZml0c1V0ZjgobWF4Qnl0ZXMpKSByZXR1cm4gdGhpcwogICAgICAgIHZhbCB0YWcgPSB0YWdnZWRUZXh0TWFya2Vycy5maXJzdE9yTnVsbCB7IHN0YXJ0c1dpdGgoaXQuZmlyc3QsIGlnbm9yZUNhc2UgPSB0cnVlKSB9CiAgICAgICAgICAgID86IHJldHVybiB0YWtlVXRmOEJ5dGVzKG1heEJ5dGVzKQogICAgICAgIHZhbCAoc3RhcnRUYWcsIGVuZFRhZykgPSB0YWcKICAgICAgICB2YWwgY29udGVudEVuZCA9IGxhc3RJbmRleE9mKGVuZFRhZywgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgICAgIC50YWtlSWYgeyBpdCA+PSBzdGFydFRhZy5sZW5ndGggfQogICAgICAgICAgICA/OiBsZW5ndGgKICAgICAgICB2YWwgbWF4Q29udGVudEJ5dGVzID0gKG1heEJ5dGVzIC0gc3RhcnRUYWcubGVuZ3RoIC0gZW5kVGFnLmxlbmd0aCkuY29lcmNlQXRMZWFzdCgwKQogICAgICAgIHZhbCBjb250ZW50ID0gdGFrZVV0ZjhCeXRlcygKICAgICAgICAgICAgbWF4Qnl0ZXMgPSBtYXhDb250ZW50Qnl0ZXMsCiAgICAgICAgICAgIHN0YXJ0SW5kZXggPSBzdGFydFRhZy5sZW5ndGgsCiAgICAgICAgICAgIGVuZEluZGV4ID0gY29udGVudEVuZAogICAgICAgICkKICAgICAgICByZXR1cm4gc3RhcnRUYWcgKyBjb250ZW50ICsgZW5kVGFnCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gU3RyaW5nLnRha2VVdGY4Qnl0ZXMoCiAgICAgICAgbWF4Qnl0ZXM6IEludCwKICAgICAgICBzdGFydEluZGV4OiBJbnQgPSAwLAogICAgICAgIGVuZEluZGV4OiBJbnQgPSBsZW5ndGgKICAgICk6IFN0cmluZyB7CiAgICAgICAgdmFyIGJ5dGVDb3VudCA9IDAKICAgICAgICB2YXIgc2FmZUVuZEluZGV4ID0gc3RhcnRJbmRleAogICAgICAgIHdoaWxlIChzYWZlRW5kSW5kZXggPCBlbmRJbmRleCkgewogICAgICAgICAgICB2YWwgY2hhciA9IHRoaXNbc2FmZUVuZEluZGV4XQogICAgICAgICAgICB2YWwgY2hhckNvdW50OiBJbnQKICAgICAgICAgICAgdmFsIGNoYXJCeXRlczogSW50CiAgICAgICAgICAgIGlmIChjaGFyLmlzSGlnaFN1cnJvZ2F0ZSgpICYmCiAgICAgICAgICAgICAgICBzYWZlRW5kSW5kZXggKyAxIDwgZW5kSW5kZXggJiYKICAgICAgICAgICAgICAgIHRoaXNbc2FmZUVuZEluZGV4ICsgMV0uaXNMb3dTdXJyb2dhdGUoKQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIGNoYXJDb3VudCA9IDIKICAgICAgICAgICAgICAgIGNoYXJCeXRlcyA9IDQKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGNoYXJDb3VudCA9IDEKICAgICAgICAgICAgICAgIGNoYXJCeXRlcyA9IHdoZW4gewogICAgICAgICAgICAgICAgICAgIGNoYXIuY29kZSA8IDB4ODAgLT4gMQogICAgICAgICAgICAgICAgICAgIGNoYXIuY29kZSA8IDB4ODAwIC0+IDIKICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IDMKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoYnl0ZUNvdW50ID4gbWF4Qnl0ZXMgLSBjaGFyQnl0ZXMpIGJyZWFrCiAgICAgICAgICAgIGJ5dGVDb3VudCArPSBjaGFyQnl0ZXMKICAgICAgICAgICAgc2FmZUVuZEluZGV4ICs9IGNoYXJDb3VudAogICAgICAgIH0KICAgICAgICByZXR1cm4gaWYgKHN0YXJ0SW5kZXggPT0gMCAmJiBzYWZlRW5kSW5kZXggPT0gbGVuZ3RoKSB7CiAgICAgICAgICAgIHRoaXMKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzdWJzdHJpbmcoc3RhcnRJbmRleCwgc2FmZUVuZEluZGV4KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHZhbCB0YWdnZWRUZXh0TWFya2VycyA9IGFycmF5T2YoCiAgICAgICAgIjx1c2V3ZWI+IiB0byAiPC91c2V3ZWI+IiwKICAgICAgICAiPHVzZWh0bWw+IiB0byAiPC91c2VodG1sPiIsCiAgICAgICAgIjxtZD4iIHRvICI8L21kPiIKICAgICkKfQoKaW50ZXJuYWwgZnVuIFNlYXJjaEJvb2suc2FuaXRpemVkRm9yU3RvcmFnZSgpOiBTZWFyY2hCb29rPyB7CiAgICByZXR1cm4gU2VhcmNoQm9va1N0b3JhZ2VQb2xpY3kuc2FuaXRpemUodGhpcykKfQo=
+package io.legado.app.data.entities
+
+/**
+ * Bounds source-controlled search result fields before Room stores them.
+ *
+ * Search results are a rebuildable cache. Keeping every stored row well below
+ * CursorWindow's per-row limit is safer than persisting an unusably large row
+ * that can crash later when a query materializes it.
+ */
+internal object SearchBookStoragePolicy {
+
+    const val MAX_STORED_ROW_BYTES = 512 * 1024
+    const val MAX_BOOK_URL_BYTES = 32 * 1024
+    const val MAX_ORIGIN_BYTES = 32 * 1024
+    const val MAX_NAME_BYTES = 16 * 1024
+    const val MAX_AUTHOR_BYTES = 16 * 1024
+    const val MAX_ORIGIN_NAME_BYTES = 8 * 1024
+    const val MAX_KIND_BYTES = 32 * 1024
+    const val MAX_COVER_URL_BYTES = 32 * 1024
+    const val MAX_INTRO_BYTES = 128 * 1024
+    const val MAX_WORD_COUNT_BYTES = 1024
+    const val MAX_CHAPTER_TITLE_BYTES = 16 * 1024
+    const val MAX_TOC_URL_BYTES = 32 * 1024
+    const val MAX_VARIABLE_BYTES = 64 * 1024
+    const val MAX_CHAPTER_WORD_COUNT_TEXT_BYTES = 1024
+    const val MAX_CONFIGURED_TEXT_BYTES =
+        MAX_BOOK_URL_BYTES + MAX_ORIGIN_BYTES + MAX_NAME_BYTES + MAX_AUTHOR_BYTES +
+            MAX_ORIGIN_NAME_BYTES + MAX_KIND_BYTES + MAX_COVER_URL_BYTES + MAX_INTRO_BYTES +
+            MAX_WORD_COUNT_BYTES + MAX_CHAPTER_TITLE_BYTES + MAX_TOC_URL_BYTES +
+            MAX_VARIABLE_BYTES + MAX_CHAPTER_WORD_COUNT_TEXT_BYTES
+
+    init {
+        check(MAX_CONFIGURED_TEXT_BYTES <= MAX_STORED_ROW_BYTES) {
+            "SearchBook text budgets exceed the safe SQLite row budget"
+        }
+    }
+
+    /**
+     * Returns a storage-only copy. Runtime HTML and the caller's live object are
+     * deliberately left untouched.
+     *
+     * Fields that are identifiers or executable state must not be truncated.
+     * If one of those is unreasonably large, the result remains usable in the
+     * current screen but is not cached in SQLite.
+     */
+    fun sanitize(book: SearchBook): SearchBook? {
+        if (!book.bookUrl.fitsUtf8(MAX_BOOK_URL_BYTES) ||
+            !book.origin.fitsUtf8(MAX_ORIGIN_BYTES) ||
+            !book.name.fitsUtf8(MAX_NAME_BYTES) ||
+            !book.author.fitsUtf8(MAX_AUTHOR_BYTES) ||
+            !book.tocUrl.fitsUtf8(MAX_TOC_URL_BYTES) ||
+            !book.variable.fitsUtf8(MAX_VARIABLE_BYTES)
+        ) {
+            return null
+        }
+
+        return book.copy(
+            originName = book.originName.takeUtf8Bytes(MAX_ORIGIN_NAME_BYTES),
+            kind = book.kind?.takeUtf8Bytes(MAX_KIND_BYTES),
+            coverUrl = book.coverUrl?.takeIf { it.fitsUtf8(MAX_COVER_URL_BYTES) },
+            intro = book.intro?.limitTaggedText(MAX_INTRO_BYTES),
+            wordCount = book.wordCount?.takeUtf8Bytes(MAX_WORD_COUNT_BYTES),
+            latestChapterTitle = book.latestChapterTitle?.takeUtf8Bytes(MAX_CHAPTER_TITLE_BYTES),
+            chapterWordCountText = book.chapterWordCountText
+                ?.takeUtf8Bytes(MAX_CHAPTER_WORD_COUNT_TEXT_BYTES)
+        )
+    }
+
+    /**
+     * Returns a key that is safe to bind back into SQLite for targeted cleanup.
+     * Oversized primary keys are handled by the predicate-only cleanup query so
+     * a rejected value is never copied into another large SQLite bind buffer.
+     * Empty legacy keys remain bindable so delete keeps its previous behavior.
+     */
+    fun cleanupBookUrl(bookUrl: String): String? {
+        return bookUrl.takeIf { it.fitsUtf8(MAX_BOOK_URL_BYTES) }
+    }
+
+    internal fun storedUtf8ByteCount(book: SearchBook): Long {
+        return sequenceOf(
+            book.bookUrl,
+            book.origin,
+            book.originName,
+            book.name,
+            book.author,
+            book.kind,
+            book.coverUrl,
+            book.intro,
+            book.wordCount,
+            book.latestChapterTitle,
+            book.tocUrl,
+            book.variable,
+            book.chapterWordCountText
+        ).filterNotNull().sumOf { utf8ByteCount(it) }
+    }
+
+    internal fun utf8ByteCount(value: String, stopAfter: Int = Int.MAX_VALUE): Long {
+        var byteCount = 0L
+        var index = 0
+        while (index < value.length) {
+            val char = value[index]
+            byteCount += when {
+                char.code < 0x80 -> 1
+                char.code < 0x800 -> 2
+                char.isHighSurrogate() &&
+                    index + 1 < value.length &&
+                    value[index + 1].isLowSurrogate() -> {
+                    index++
+                    4
+                }
+
+                else -> 3
+            }
+            if (byteCount > stopAfter) return byteCount
+            index++
+        }
+        return byteCount
+    }
+
+    private fun String?.fitsUtf8(maxBytes: Int): Boolean {
+        return this == null || utf8ByteCount(this, maxBytes) <= maxBytes
+    }
+
+    private fun String.limitTaggedText(maxBytes: Int): String {
+        if (fitsUtf8(maxBytes)) return this
+        val tag = taggedTextMarkers.firstOrNull { startsWith(it.first, ignoreCase = true) }
+            ?: return takeUtf8Bytes(maxBytes)
+        val (startTag, endTag) = tag
+        val contentEnd = lastIndexOf(endTag, ignoreCase = true)
+            .takeIf { it >= startTag.length }
+            ?: length
+        val maxContentBytes = (maxBytes - startTag.length - endTag.length).coerceAtLeast(0)
+        val content = takeUtf8Bytes(
+            maxBytes = maxContentBytes,
+            startIndex = startTag.length,
+            endIndex = contentEnd
+        )
+        return startTag + content + endTag
+    }
+
+    private fun String.takeUtf8Bytes(
+        maxBytes: Int,
+        startIndex: Int = 0,
+        endIndex: Int = length
+    ): String {
+        var byteCount = 0
+        var safeEndIndex = startIndex
+        while (safeEndIndex < endIndex) {
+            val char = this[safeEndIndex]
+            val charCount: Int
+            val charBytes: Int
+            if (char.isHighSurrogate() &&
+                safeEndIndex + 1 < endIndex &&
+                this[safeEndIndex + 1].isLowSurrogate()
+            ) {
+                charCount = 2
+                charBytes = 4
+            } else {
+                charCount = 1
+                charBytes = when {
+                    char.code < 0x80 -> 1
+                    char.code < 0x800 -> 2
+                    else -> 3
+                }
+            }
+            if (byteCount > maxBytes - charBytes) break
+            byteCount += charBytes
+            safeEndIndex += charCount
+        }
+        return if (startIndex == 0 && safeEndIndex == length) {
+            this
+        } else {
+            substring(startIndex, safeEndIndex)
+        }
+    }
+
+    private val taggedTextMarkers = arrayOf(
+        "<useweb>" to "</useweb>",
+        "<usehtml>" to "</usehtml>",
+        "<md>" to "</md>"
+    )
+}
+
+internal fun SearchBook.sanitizedForStorage(): SearchBook? {
+    return SearchBookStoragePolicy.sanitize(this)
+}

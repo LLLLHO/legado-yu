@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuUnVsZUJpZ0RhdGFIZWxwCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLlJ1bGVEYXRhSW50ZXJmYWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KCmludGVyZmFjZSBCYXNlUnNzQXJ0aWNsZSA6IFJ1bGVEYXRhSW50ZXJmYWNlIHsKCiAgICB2YXIgb3JpZ2luOiBTdHJpbmcKICAgIHZhciBsaW5rOiBTdHJpbmcKCiAgICB2YXIgdmFyaWFibGU6IFN0cmluZz8KCiAgICBvdmVycmlkZSBmdW4gcHV0VmFyaWFibGUoa2V5OiBTdHJpbmcsIHZhbHVlOiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgaWYgKHN1cGVyLnB1dFZhcmlhYmxlKGtleSwgdmFsdWUpKSB7CiAgICAgICAgICAgIHZhcmlhYmxlID0gR1NPTi50b0pzb24odmFyaWFibGVNYXApCiAgICAgICAgfQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHB1dEJpZ1ZhcmlhYmxlKGtleTogU3RyaW5nLCB2YWx1ZTogU3RyaW5nPykgewogICAgICAgIFJ1bGVCaWdEYXRhSGVscC5wdXRSc3NWYXJpYWJsZShvcmlnaW4sIGxpbmssIGtleSwgdmFsdWUpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldEJpZ1ZhcmlhYmxlKGtleTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIFJ1bGVCaWdEYXRhSGVscC5nZXRSc3NWYXJpYWJsZShvcmlnaW4sIGxpbmssIGtleSkKICAgIH0KCn0=
+package io.legado.app.data.entities
+
+import io.legado.app.help.RuleBigDataHelp
+import io.legado.app.model.analyzeRule.RuleDataInterface
+import io.legado.app.utils.GSON
+
+interface BaseRssArticle : RuleDataInterface {
+
+    var origin: String
+    var link: String
+
+    var variable: String?
+
+    override fun putVariable(key: String, value: String?): Boolean {
+        if (super.putVariable(key, value)) {
+            variable = GSON.toJson(variableMap)
+        }
+        return true
+    }
+
+    override fun putBigVariable(key: String, value: String?) {
+        RuleBigDataHelp.putRssVariable(origin, link, key, value)
+    }
+
+    override fun getBigVariable(key: String): String? {
+        return RuleBigDataHelp.getRssVariable(origin, link, key)
+    }
+
+}

@@ -1,1 +1,122 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmJhc2UKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLm9zLklCaW5kZXIKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uQ2FsbFN1cGVyCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTGlmZWN5Y2xlU2VydmljZQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5MaWZlY3ljbGVIZWxwCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29yb3V0aW5lLkNvcm91dGluZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIucGVybWlzc2lvbi5QZXJtaXNzaW9ucwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIucGVybWlzc2lvbi5QZXJtaXNzaW9uc0NvbXBhdAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5Mb2dVdGlscwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU3RhcnQKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmlzQWN0aXZlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3luYy5TZW1hcGhvcmUKaW1wb3J0IGtvdGxpbi5jb3JvdXRpbmVzLkNvcm91dGluZUNvbnRleHQKaW1wb3J0IGFuZHJvaWQucHJvdmlkZXIuU2V0dGluZ3MKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uUmVxdWlyZXNBcGkKCmFic3RyYWN0IGNsYXNzIEJhc2VTZXJ2aWNlIDogTGlmZWN5Y2xlU2VydmljZSgpIHsKCiAgICBwcml2YXRlIHZhbCBzaW1wbGVOYW1lID0gdGhpczo6Y2xhc3Muc2ltcGxlTmFtZS50b1N0cmluZygpCiAgICBwcml2YXRlIHZhciBpc0ZvcmVncm91bmQgPSBmYWxzZQoKICAgIGZ1biA8VD4gZXhlY3V0ZSgKICAgICAgICBzY29wZTogQ29yb3V0aW5lU2NvcGUgPSBsaWZlY3ljbGVTY29wZSwKICAgICAgICBjb250ZXh0OiBDb3JvdXRpbmVDb250ZXh0ID0gRGlzcGF0Y2hlcnMuSU8sCiAgICAgICAgc3RhcnQ6IENvcm91dGluZVN0YXJ0ID0gQ29yb3V0aW5lU3RhcnQuREVGQVVMVCwKICAgICAgICBleGVjdXRlQ29udGV4dDogQ29yb3V0aW5lQ29udGV4dCA9IERpc3BhdGNoZXJzLk1haW4sCiAgICAgICAgc2VtYXBob3JlOiBTZW1hcGhvcmU/ID0gbnVsbCwKICAgICAgICBibG9jazogc3VzcGVuZCBDb3JvdXRpbmVTY29wZS4oKSAtPiBUCiAgICApID0gQ29yb3V0aW5lLmFzeW5jKHNjb3BlLCBjb250ZXh0LCBzdGFydCwgZXhlY3V0ZUNvbnRleHQsIHNlbWFwaG9yZSwgYmxvY2spCgogICAgQENhbGxTdXBlcgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlKCkgewogICAgICAgIHN1cGVyLm9uQ3JlYXRlKCkKICAgICAgICBMaWZlY3ljbGVIZWxwLm9uU2VydmljZUNyZWF0ZSh0aGlzKQogICAgICAgIGNoZWNrUGVybWlzc2lvbigpCiAgICB9CgogICAgQENhbGxTdXBlcgogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnRDb21tYW5kKGludGVudDogSW50ZW50PywgZmxhZ3M6IEludCwgc3RhcnRJZDogSW50KTogSW50IHsKICAgICAgICBMb2dVdGlscy5kKHNpbXBsZU5hbWUpIHsKICAgICAgICAgICAgIm9uU3RhcnRDb21tYW5kICRpbnRlbnQgJHtpbnRlbnQ/LnRvVXJpKDApfSIKICAgICAgICB9CiAgICAgICAgaWYgKCFpc0ZvcmVncm91bmQpIHsKICAgICAgICAgICAgc3RhcnRGb3JlZ3JvdW5kTm90aWZpY2F0aW9uKCkKICAgICAgICAgICAgaXNGb3JlZ3JvdW5kID0gdHJ1ZQogICAgICAgIH0KICAgICAgICByZXR1cm4gc3VwZXIub25TdGFydENvbW1hbmQoaW50ZW50LCBmbGFncywgc3RhcnRJZCkKICAgIH0KCiAgICBAQ2FsbFN1cGVyCiAgICBvdmVycmlkZSBmdW4gb25UYXNrUmVtb3ZlZChyb290SW50ZW50OiBJbnRlbnQ/KSB7CiAgICAgICAgTG9nVXRpbHMuZChzaW1wbGVOYW1lLCAib25UYXNrUmVtb3ZlZCIpCiAgICAgICAgc3VwZXIub25UYXNrUmVtb3ZlZChyb290SW50ZW50KQogICAgICAgIGlmIChzaG91bGRTdG9wT25UYXNrUmVtb3ZlZCgpKSB7CiAgICAgICAgICAgIHN0b3BTZWxmKCkKICAgICAgICB9CiAgICB9CgogICAgcHJvdGVjdGVkIG9wZW4gZnVuIHNob3VsZFN0b3BPblRhc2tSZW1vdmVkKCk6IEJvb2xlYW4gPSB0cnVlCgogICAgb3ZlcnJpZGUgZnVuIG9uQmluZChpbnRlbnQ6IEludGVudCk6IElCaW5kZXI/IHsKICAgICAgICBzdXBlci5vbkJpbmQoaW50ZW50KQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgQENhbGxTdXBlcgogICAgb3ZlcnJpZGUgZnVuIG9uRGVzdHJveSgpIHsKICAgICAgICBzdXBlci5vbkRlc3Ryb3koKQogICAgICAgIExpZmVjeWNsZUhlbHAub25TZXJ2aWNlRGVzdHJveSh0aGlzKQogICAgfQoKICAgIEBDYWxsU3VwZXIKICAgIG92ZXJyaWRlIGZ1biBvblRpbWVvdXQoc3RhcnRJZDogSW50LCBmZ3NUeXBlOiBJbnQpIHsKICAgICAgICBzdXBlci5vblRpbWVvdXQoc3RhcnRJZCwgZmdzVHlwZSkKICAgICAgICBMb2dVdGlscy5kKHNpbXBsZU5hbWUsICJvblRpbWVvdXQgc3RhcnRJZDokc3RhcnRJZCBmZ3NUeXBlOiRmZ3NUeXBlIikKICAgICAgICBzdG9wU2VsZigpCiAgICB9CgogICAgLyoqCiAgICAgKiDlvIDlkK/liY3lj7DmnI3liqHlubblj5HpgIHpgJrnn6UKICAgICAqLwogICAgb3BlbiBmdW4gc3RhcnRGb3JlZ3JvdW5kTm90aWZpY2F0aW9uKCkgewoKICAgIH0KCiAgICAvKioKICAgICAqIOajgOa1i+mAmuefpeadg+mZkOWSjOWQjuWPsOadg+mZkAogICAgICovCiAgICBwcml2YXRlIGZ1biBjaGVja1Blcm1pc3Npb24oKSB7CiAgICAgICAgUGVybWlzc2lvbnNDb21wYXQuQnVpbGRlcigpCiAgICAgICAgICAgIC5hZGRQZXJtaXNzaW9ucyhQZXJtaXNzaW9ucy5QT1NUX05PVElGSUNBVElPTlMpCiAgICAgICAgICAgIC5yYXRpb25hbGUoUi5zdHJpbmcubm90aWZpY2F0aW9uX3Blcm1pc3Npb25fcmF0aW9uYWxlKQogICAgICAgICAgICAub25HcmFudGVkIHsKICAgICAgICAgICAgICAgIGlmIChsaWZlY3ljbGVTY29wZS5pc0FjdGl2ZSkgewogICAgICAgICAgICAgICAgICAgIHN0YXJ0Rm9yZWdyb3VuZE5vdGlmaWNhdGlvbigpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgLnJlcXVlc3QoKQogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5TKSB7CiAgICAgICAgICAgIFBlcm1pc3Npb25zQ29tcGF0LkJ1aWxkZXIoKQogICAgICAgICAgICAgICAgLmFkZFBlcm1pc3Npb25zKFBlcm1pc3Npb25zLlJFUVVFU1RfSUdOT1JFX0JBVFRFUllfT1BUSU1JWkFUSU9OUykKICAgICAgICAgICAgICAgIC5yYXRpb25hbGUoUi5zdHJpbmcuaWdub3JlX2JhdHRlcnlfcGVybWlzc2lvbl9yYXRpb25hbGUpCiAgICAgICAgICAgICAgICAucmVxdWVzdCgpCiAgICAgICAgfQogICAgfQogICAgLyoqCiAgICAgKiDmo4DmtYvmgqzmta7nqpfmnYPpmZAKICAgICAqLwogICAgZnVuIGNoZWNrRmxvYXRQZXJtaXNzaW9uKCkgewogICAgICAgIFBlcm1pc3Npb25zQ29tcGF0LkJ1aWxkZXIoKQogICAgICAgICAgICAuYWRkUGVybWlzc2lvbnMoUGVybWlzc2lvbnMuU1lTVEVNX0FMRVJUX1dJTkRPVykKICAgICAgICAgICAgLnJhdGlvbmFsZShSLnN0cmluZy5mbG9hdF9wZXJtaXNzaW9uX3JhdGlvbmFsZSkKICAgICAgICAgICAgLnJlcXVlc3QoKQogICAgfQp9Cg==
+package io.legado.app.base
+
+import android.content.Intent
+import android.os.Build
+import android.os.IBinder
+import androidx.annotation.CallSuper
+import androidx.lifecycle.LifecycleService
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.help.LifecycleHelp
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.lib.permission.Permissions
+import io.legado.app.lib.permission.PermissionsCompat
+import io.legado.app.utils.LogUtils
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.CoroutineStart
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.isActive
+import kotlinx.coroutines.sync.Semaphore
+import kotlin.coroutines.CoroutineContext
+import android.provider.Settings
+import androidx.annotation.RequiresApi
+
+abstract class BaseService : LifecycleService() {
+
+    private val simpleName = this::class.simpleName.toString()
+    private var isForeground = false
+
+    fun <T> execute(
+        scope: CoroutineScope = lifecycleScope,
+        context: CoroutineContext = Dispatchers.IO,
+        start: CoroutineStart = CoroutineStart.DEFAULT,
+        executeContext: CoroutineContext = Dispatchers.Main,
+        semaphore: Semaphore? = null,
+        block: suspend CoroutineScope.() -> T
+    ) = Coroutine.async(scope, context, start, executeContext, semaphore, block)
+
+    @CallSuper
+    override fun onCreate() {
+        super.onCreate()
+        LifecycleHelp.onServiceCreate(this)
+        checkPermission()
+    }
+
+    @CallSuper
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        LogUtils.d(simpleName) {
+            "onStartCommand $intent ${intent?.toUri(0)}"
+        }
+        if (!isForeground) {
+            startForegroundNotification()
+            isForeground = true
+        }
+        return super.onStartCommand(intent, flags, startId)
+    }
+
+    @CallSuper
+    override fun onTaskRemoved(rootIntent: Intent?) {
+        LogUtils.d(simpleName, "onTaskRemoved")
+        super.onTaskRemoved(rootIntent)
+        if (shouldStopOnTaskRemoved()) {
+            stopSelf()
+        }
+    }
+
+    protected open fun shouldStopOnTaskRemoved(): Boolean = true
+
+    override fun onBind(intent: Intent): IBinder? {
+        super.onBind(intent)
+        return null
+    }
+
+    @CallSuper
+    override fun onDestroy() {
+        super.onDestroy()
+        LifecycleHelp.onServiceDestroy(this)
+    }
+
+    @CallSuper
+    override fun onTimeout(startId: Int, fgsType: Int) {
+        super.onTimeout(startId, fgsType)
+        LogUtils.d(simpleName, "onTimeout startId:$startId fgsType:$fgsType")
+        stopSelf()
+    }
+
+    /**
+     * 开启前台服务并发送通知
+     */
+    open fun startForegroundNotification() {
+
+    }
+
+    /**
+     * 检测通知权限和后台权限
+     */
+    private fun checkPermission() {
+        PermissionsCompat.Builder()
+            .addPermissions(Permissions.POST_NOTIFICATIONS)
+            .rationale(R.string.notification_permission_rationale)
+            .onGranted {
+                if (lifecycleScope.isActive) {
+                    startForegroundNotification()
+                }
+            }
+            .request()
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+            PermissionsCompat.Builder()
+                .addPermissions(Permissions.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS)
+                .rationale(R.string.ignore_battery_permission_rationale)
+                .request()
+        }
+    }
+    /**
+     * 检测悬浮窗权限
+     */
+    fun checkFloatPermission() {
+        PermissionsCompat.Builder()
+            .addPermissions(Permissions.SYSTEM_ALERT_WINDOW)
+            .rationale(R.string.float_permission_rationale)
+            .request()
+    }
+}

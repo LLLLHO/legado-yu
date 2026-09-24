@@ -1,1 +1,23 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkVudGl0eQppbXBvcnQgYW5kcm9pZHgucm9vbS5GdHM0CgpARnRzNApARW50aXR5KHRhYmxlTmFtZSA9ICJhaV9tZW1vcnlfaXRlbXNfZnRzIikKZGF0YSBjbGFzcyBBaU1lbW9yeUl0ZW1GdHMoCiAgICB2YWwgbWVtb3J5SWQ6IFN0cmluZyA9ICIiLAogICAgdmFsIHN1YmplY3Q6IFN0cmluZyA9ICIiLAogICAgdmFsIHByZWRpY2F0ZTogU3RyaW5nID0gIiIsCiAgICB2YWwgb2JqZWN0VmFsdWU6IFN0cmluZyA9ICIiLAogICAgdmFsIGNvbnRlbnQ6IFN0cmluZyA9ICIiCikKCkBGdHM0CkBFbnRpdHkodGFibGVOYW1lID0gImFpX21lbW9yeV9mcmFnbWVudHNfZnRzIikKZGF0YSBjbGFzcyBBaU1lbW9yeUZyYWdtZW50RnRzKAogICAgdmFsIGZyYWdtZW50SWQ6IFN0cmluZyA9ICIiLAogICAgdmFsIHRpdGxlOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjb250ZW50OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjaGFwdGVyVGl0bGU6IFN0cmluZyA9ICIiCikK
+package io.legado.app.data.entities
+
+import androidx.room.Entity
+import androidx.room.Fts4
+
+@Fts4
+@Entity(tableName = "ai_memory_items_fts")
+data class AiMemoryItemFts(
+    val memoryId: String = "",
+    val subject: String = "",
+    val predicate: String = "",
+    val objectValue: String = "",
+    val content: String = ""
+)
+
+@Fts4
+@Entity(tableName = "ai_memory_fragments_fts")
+data class AiMemoryFragmentFts(
+    val fragmentId: String = "",
+    val title: String = "",
+    val content: String = "",
+    val chapterTitle: String = ""
+)

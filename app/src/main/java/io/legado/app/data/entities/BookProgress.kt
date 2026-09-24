@@ -1,1 +1,21 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmRhdGEgY2xhc3MgQm9va1Byb2dyZXNzKAogICAgdmFsIG5hbWU6IFN0cmluZywKICAgIHZhbCBhdXRob3I6IFN0cmluZywKICAgIHZhbCBkdXJDaGFwdGVySW5kZXg6IEludCwKICAgIHZhbCBkdXJDaGFwdGVyUG9zOiBJbnQsCiAgICB2YWwgZHVyQ2hhcHRlclRpbWU6IExvbmcsCiAgICB2YWwgZHVyQ2hhcHRlclRpdGxlOiBTdHJpbmc/CikgewoKICAgIGNvbnN0cnVjdG9yKGJvb2s6IEJvb2spIDogdGhpcygKICAgICAgICBuYW1lID0gYm9vay5uYW1lLAogICAgICAgIGF1dGhvciA9IGJvb2suYXV0aG9yLAogICAgICAgIGR1ckNoYXB0ZXJJbmRleCA9IGJvb2suZHVyQ2hhcHRlckluZGV4LAogICAgICAgIGR1ckNoYXB0ZXJQb3MgPSBib29rLmR1ckNoYXB0ZXJQb3MsCiAgICAgICAgZHVyQ2hhcHRlclRpbWUgPSBib29rLmR1ckNoYXB0ZXJUaW1lLAogICAgICAgIGR1ckNoYXB0ZXJUaXRsZSA9IGJvb2suZHVyQ2hhcHRlclRpdGxlCiAgICApCgp9
+package io.legado.app.data.entities
+
+data class BookProgress(
+    val name: String,
+    val author: String,
+    val durChapterIndex: Int,
+    val durChapterPos: Int,
+    val durChapterTime: Long,
+    val durChapterTitle: String?
+) {
+
+    constructor(book: Book) : this(
+        name = book.name,
+        author = book.author,
+        durChapterIndex = book.durChapterIndex,
+        durChapterPos = book.durChapterPos,
+        durChapterTime = book.durChapterTime,
+        durChapterTitle = book.durChapterTitle
+    )
+
+}

@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlLkVwdWJQYXRoCgppbnRlcm5hbCBvYmplY3QgRXB1YkNoYXB0ZXJGcmFnbWVudFJhbmdlUG9saWN5IHsKCiAgICBmdW4gZW5kRnJhZ21lbnRJZCgKICAgICAgICBjaGFwdGVyVXJsOiBTdHJpbmcsCiAgICAgICAgbmV4dENoYXB0ZXJVcmw6IFN0cmluZz8sCiAgICAgICAgbmV4dFN0YXJ0RnJhZ21lbnRJZDogU3RyaW5nPwogICAgKTogU3RyaW5nPyB7CiAgICAgICAgaWYgKG5leHRTdGFydEZyYWdtZW50SWQuaXNOdWxsT3JCbGFuaygpIHx8IG5leHRDaGFwdGVyVXJsLmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gbmV4dFN0YXJ0RnJhZ21lbnRJZC50YWtlSWYgewogICAgICAgICAgICBFcHViUGF0aC5zdHJpcEZyYWdtZW50KGNoYXB0ZXJVcmwpID09IEVwdWJQYXRoLnN0cmlwRnJhZ21lbnQobmV4dENoYXB0ZXJVcmwpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.facade
+
+import io.legado.app.model.localBook.epubcore.archive.EpubPath
+
+internal object EpubChapterFragmentRangePolicy {
+
+    fun endFragmentId(
+        chapterUrl: String,
+        nextChapterUrl: String?,
+        nextStartFragmentId: String?
+    ): String? {
+        if (nextStartFragmentId.isNullOrBlank() || nextChapterUrl.isNullOrBlank()) return null
+        return nextStartFragmentId.takeIf {
+            EpubPath.stripFragment(chapterUrl) == EpubPath.stripFragment(nextChapterUrl)
+        }
+    }
+}

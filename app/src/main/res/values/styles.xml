@@ -1,1 +1,195 @@
-PHJlc291cmNlcz4KCiAgICAvLyoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqVGhlbWUqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovLwoKICAgIDwhLS0g5Lqu6Imy5Li76aKYIC0tPgogICAgPHN0eWxlIG5hbWU9IkFwcFRoZW1lLkxpZ2h0IiBwYXJlbnQ9IkJhc2UuQXBwVGhlbWUiPgogICAgICAgIDxpdGVtIG5hbWU9ImFjdGlvbkJhclN0eWxlIj5Ac3R5bGUvQXBwVGhlbWUuQXBwQmFyT3ZlcmxheS5MaWdodDwvaXRlbT4KICAgIDwvc3R5bGU+CgogICAgPCEtLSDmmpfoibLkuLvpopggLS0+CiAgICA8c3R5bGUgbmFtZT0iQXBwVGhlbWUuRGFyayIgcGFyZW50PSJCYXNlLkFwcFRoZW1lIj4KICAgICAgICA8aXRlbSBuYW1lPSJhY3Rpb25CYXJTdHlsZSI+QHN0eWxlL0FwcFRoZW1lLkFwcEJhck92ZXJsYXkuRGFyazwvaXRlbT4KICAgIDwvc3R5bGU+CgogICAgPCEtLSDpgI/mmI7kuLvpopggLS0+CiAgICA8c3R5bGUgbmFtZT0iQXBwVGhlbWUuVHJhbnNwYXJlbnQiIHBhcmVudD0iQmFzZS5BcHBUaGVtZSI+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp3aW5kb3dJc1RyYW5zbHVjZW50Ij50cnVlPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93QmFja2dyb3VuZCI+QGFuZHJvaWQ6Y29sb3IvdHJhbnNwYXJlbnQ8L2l0ZW0+CiAgICA8L3N0eWxlPgoKICAgIDwhLS0gV2VsY29tZeS4u+mimCAtLT4KICAgIDxzdHlsZSBuYW1lPSJBcHBUaGVtZS5XZWxjb21lIiBwYXJlbnQ9IkJhc2UuQXBwVGhlbWUiPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93Tm9UaXRsZSI+dHJ1ZTwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd0JhY2tncm91bmQiPkBjb2xvci9iYWNrZ3JvdW5kPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6Y29sb3JCYWNrZ3JvdW5kIj5AY29sb3IvYmFja2dyb3VuZDwvaXRlbT4KICAgIDwvc3R5bGU+CgogICAgPCEtLSBCYXNlIGFwcGxpY2F0aW9uIHRoZW1lLiAtLT4KICAgIDxzdHlsZSBuYW1lPSJCYXNlLkFwcFRoZW1lIiBwYXJlbnQ9IlRoZW1lLkFwcENvbXBhdC5EYXlOaWdodC5Ob0FjdGlvbkJhciI+CiAgICAgICAgPGl0ZW0gbmFtZT0iY29sb3JQcmltYXJ5Ij5AY29sb3IvcHJpbWFyeTwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvclByaW1hcnlEYXJrIj5AY29sb3IvcHJpbWFyeURhcms8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iY29sb3JBY2NlbnQiPkBjb2xvci9hY2NlbnQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYWN0aW9uT3ZlcmZsb3dNZW51U3R5bGUiPkBzdHlsZS9TdHlsZS5Qb3B1cE1lbnU8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDppdGVtVGV4dEFwcGVhcmFuY2UiPkBzdHlsZS9TdHlsZS5NZW51SXRlbVRleHQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpwb3B1cE1lbnVTdHlsZSI+QHN0eWxlL1N0eWxlLlBvcHVwTWVudTwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOnN0YXR1c0JhckNvbG9yIj5AY29sb3IvdHJhbnNwYXJlbnQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp3aW5kb3dEcmF3c1N5c3RlbUJhckJhY2tncm91bmRzIj50cnVlPC9pdGVtPgogICAgPC9zdHlsZT4KCiAgICA8c3R5bGUgbmFtZT0iQXBwVGhlbWUuQXBwQmFyT3ZlcmxheS5MaWdodCIgcGFyZW50PSJUaGVtZU92ZXJsYXkuQXBwQ29tcGF0LkxpZ2h0Ij4KICAgICAgICA8aXRlbSBuYW1lPSJjb2xvckFjY2VudCI+QGNvbG9yL21kX2dyZXlfOTAwPC9pdGVtPgogICAgPC9zdHlsZT4KCiAgICA8c3R5bGUgbmFtZT0iQXBwVGhlbWUuQXBwQmFyT3ZlcmxheS5EYXJrIiBwYXJlbnQ9IlRoZW1lT3ZlcmxheS5BcHBDb21wYXQuRGFyayI+CiAgICAgICAgPGl0ZW0gbmFtZT0iY29sb3JBY2NlbnQiPkBjb2xvci9tZF9ncmV5XzUwPC9pdGVtPgogICAgPC9zdHlsZT4KCiAgICA8c3R5bGUgbmFtZT0iQXBwVGhlbWUuUG9wdXBPdmVybGF5IiBwYXJlbnQ9IlRoZW1lT3ZlcmxheS5BcHBDb21wYXQuTGlnaHQiPgogICAgICAgIDxpdGVtIG5hbWU9Im92ZXJsYXBBbmNob3IiPmZhbHNlPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImNvbG9yQWNjZW50Ij5AY29sb3IvbWRfZ3JleV85MDA8L2l0ZW0+CiAgICA8L3N0eWxlPgoKICAgIDxzdHlsZSBuYW1lPSJTcGlubmVyIiBwYXJlbnQ9ImFuZHJvaWQ6VGhlbWUuSG9sby5MaWdodCIgLz4KCiAgICAvLyoqKioqKioqKipTeXN0ZW0gU3R5bGUqKioqKioqKioqKioqKioqKiovLwoKICAgIDxzdHlsZSBuYW1lPSJTdHlsZS5OYXZpZ2F0aW9uVmlldyIgcGFyZW50PSJhbmRyb2lkOldpZGdldCI+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpsaXN0UHJlZmVycmVkSXRlbUhlaWdodFNtYWxsIj40NGRwPC9pdGVtPgogICAgPC9zdHlsZT4KCiAgICA8c3R5bGUgbmFtZT0iU3R5bGUuVG9vbGJhci5Ob1BhZGRpbmciIHBhcmVudD0iQmFzZS5XaWRnZXQuQXBwQ29tcGF0LlRvb2xiYXIiPgogICAgICAgIDxpdGVtIG5hbWU9ImNvbnRlbnRJbnNldFN0YXJ0V2l0aE5hdmlnYXRpb24iPjBkcDwvaXRlbT4KICAgIDwvc3R5bGU+CgogICAgPHN0eWxlIG5hbWU9IlN0eWxlLk1lbnVJdGVtVGV4dCIgcGFyZW50PSJAYW5kcm9pZDpzdHlsZS9UZXh0QXBwZWFyYW5jZS5XaWRnZXQuSWNvbk1lbnUuSXRlbSI+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp0ZXh0Q29sb3IiPkBjb2xvci9tZW51X2NvbG9yX2RlZmF1bHQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp0ZXh0U2l6ZSI+MTZzcDwvaXRlbT4KICAgIDwvc3R5bGU+CgogICAgPHN0eWxlIG5hbWU9IlN0eWxlLlBvcHVwTWVudSIgcGFyZW50PSJXaWRnZXQuQXBwQ29tcGF0LlBvcHVwTWVudSI+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpwb3B1cEJhY2tncm91bmQiPkBkcmF3YWJsZS9iZ19wb3B1cF9hY3Rpb25fbW9kZXJuPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6cG9wdXBBbmltYXRpb25TdHlsZSI+QHN0eWxlL0FuaW1Qb3B1cE1lbnU8L2l0ZW0+CiAgICA8L3N0eWxlPgoKICAgIDxzdHlsZSBuYW1lPSJBbmltUG9wdXBNZW51Ij4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd0VudGVyQW5pbWF0aW9uIj5AYW5pbS9wb3B1cF9tZW51X2VudGVyPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93RXhpdEFuaW1hdGlvbiI+QGFuaW0vcG9wdXBfbWVudV9leGl0PC9pdGVtPgogICAgPC9zdHlsZT4KCiAgICA8c3R5bGUgbmFtZT0iQW5pbURpYWxvZ0NlbnRlciI+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp3aW5kb3dFbnRlckFuaW1hdGlvbiI+QGFuaW0vZGlhbG9nX2NlbnRlcl9lbnRlcjwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd0V4aXRBbmltYXRpb24iPkBhbmltL2RpYWxvZ19jZW50ZXJfZXhpdDwvaXRlbT4KICAgIDwvc3R5bGU+CgogICAgPHN0eWxlIG5hbWU9IkFuaW1EaWFsb2dGYWRlIj4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd0VudGVyQW5pbWF0aW9uIj5AYW5pbS9kaWFsb2dfZmFkZV9lbnRlcjwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd0V4aXRBbmltYXRpb24iPkBhbmltL2RpYWxvZ19mYWRlX2V4aXQ8L2l0ZW0+CiAgICA8L3N0eWxlPgoKICAgIDxzdHlsZSBuYW1lPSJBbmltRGlhbG9nQm90dG9tIj4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd0VudGVyQW5pbWF0aW9uIj5AYW5pbS9kaWFsb2dfYm90dG9tX2VudGVyPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93RXhpdEFuaW1hdGlvbiI+QGFuaW0vZGlhbG9nX2JvdHRvbV9leGl0PC9pdGVtPgogICAgPC9zdHlsZT4KCiAgICA8c3R5bGUgbmFtZT0iVGhlbWUuTGVnYWRvLkNvbXBvc2VEaWFsb2cuQ2VudGVyIiBwYXJlbnQ9IkBhbmRyb2lkOnN0eWxlL1RoZW1lLkRpYWxvZyI+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp3aW5kb3dCYWNrZ3JvdW5kIj5AYW5kcm9pZDpjb2xvci90cmFuc3BhcmVudDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd05vVGl0bGUiPnRydWU8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp3aW5kb3dBbmltYXRpb25TdHlsZSI+QHN0eWxlL0FuaW1EaWFsb2dDZW50ZXI8L2l0ZW0+CiAgICA8L3N0eWxlPgoKICAgIDxzdHlsZSBuYW1lPSJUaGVtZS5MZWdhZG8uQ29tcG9zZURpYWxvZy5Cb3R0b20iIHBhcmVudD0iQGFuZHJvaWQ6c3R5bGUvVGhlbWUuRGlhbG9nIj4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd0JhY2tncm91bmQiPkBhbmRyb2lkOmNvbG9yL3RyYW5zcGFyZW50PC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93Tm9UaXRsZSI+dHJ1ZTwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd0FuaW1hdGlvblN0eWxlIj5Ac3R5bGUvQW5pbURpYWxvZ0JvdHRvbTwvaXRlbT4KICAgIDwvc3R5bGU+CgoKICAgIDxzdHlsZSBuYW1lPSJBY3Rpdml0eS5QZXJtaXNzaW9uIiBwYXJlbnQ9IlRoZW1lLkFwcENvbXBhdC5EYXlOaWdodC5Ob0FjdGlvbkJhciI+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp3aW5kb3dCYWNrZ3JvdW5kIj5AYW5kcm9pZDpjb2xvci90cmFuc3BhcmVudDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd0Rpc2FibGVQcmV2aWV3Ij50cnVlPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93SXNUcmFuc2x1Y2VudCI+dHJ1ZTwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd1RyYW5zbHVjZW50U3RhdHVzIj50cnVlPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93QW5pbWF0aW9uU3R5bGUiPkBudWxsPC9pdGVtPgogICAgPC9zdHlsZT4KCiAgICA8c3R5bGUgbmFtZT0iVG9vbGJhclRpdGxlIiBwYXJlbnQ9IkBzdHlsZS9UZXh0QXBwZWFyYW5jZS5XaWRnZXQuQXBwQ29tcGF0LlRvb2xiYXIuVGl0bGUiPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6dGV4dFNpemUiPjIwc3A8L2l0ZW0+CiAgICA8L3N0eWxlPgoKICAgIDxzdHlsZSBuYW1lPSJCb29rc2hlbGZHcm91cFRhZ1RleHQiPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6dGV4dFNpemUiPjE0c3A8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp0ZXh0U3R5bGUiPmJvbGQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDppbmNsdWRlRm9udFBhZGRpbmciPmZhbHNlPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9InRleHRBbGxDYXBzIj5mYWxzZTwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOmxldHRlclNwYWNpbmciPjA8L2l0ZW0+CiAgICA8L3N0eWxlPgoKICAgIDxzdHlsZSBuYW1lPSJNYW5nYUNvbnRyb2xCdXR0b24iPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6bGF5b3V0X3dpZHRoIj53cmFwX2NvbnRlbnQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpsYXlvdXRfaGVpZ2h0Ij5tYXRjaF9wYXJlbnQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpiYWNrZ3JvdW5kIj5AZHJhd2FibGUvYmdfcmVhZF9tZW51X3F1aWNrX2FjdGlvbl9idXR0b248L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpjbGlja2FibGUiPnRydWU8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDplbGxpcHNpemUiPmVuZDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOmZvY3VzYWJsZSI+dHJ1ZTwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOmdyYXZpdHkiPmNlbnRlcjwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOmluY2x1ZGVGb250UGFkZGluZyI+ZmFsc2U8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDptYXhMaW5lcyI+MTwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOm1pbldpZHRoIj5AZGltZW4vbWFuZ2FfY29udHJvbF9idXR0b25fbWluX3dpZHRoPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6cGFkZGluZ1N0YXJ0Ij5AZGltZW4vbWFuZ2FfY29udHJvbF9idXR0b25fcGFkZGluZ19ob3Jpem9udGFsPC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6cGFkZGluZ0VuZCI+QGRpbWVuL21hbmdhX2NvbnRyb2xfYnV0dG9uX3BhZGRpbmdfaG9yaXpvbnRhbDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOnRleHRDb2xvciI+QGNvbG9yL3ByaW1hcnlUZXh0PC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6dGV4dFNpemUiPkBkaW1lbi9tYW5nYV9jb250cm9sX2J1dHRvbl90ZXh0X3NpemU8L2l0ZW0+CiAgICA8L3N0eWxlPgoKICAgIC8vKioqKioqKioqKioqKioqKioqKldpZGdldCBTdHlsZSoqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKiovLwoKICAgIDxzdHlsZSBuYW1lPSJTdHlsZS5TaGFkb3cuVG9wIiBwYXJlbnQ9ImFuZHJvaWQ6V2lkZ2V0Ij4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOmxheW91dF93aWR0aCI+bWF0Y2hfcGFyZW50PC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6bGF5b3V0X2hlaWdodCI+QGRpbWVuL3NoYWRvd19oZWlnaHQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpiYWNrZ3JvdW5kIj5AZHJhd2FibGUvYmdfc2hhZG93X3RvcDwvaXRlbT4KICAgIDwvc3R5bGU+CgogICAgPHN0eWxlIG5hbWU9IlN0eWxlLlNoYWRvdy5Cb3R0b20iIHBhcmVudD0iYW5kcm9pZDpXaWRnZXQiPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6bGF5b3V0X3dpZHRoIj5tYXRjaF9wYXJlbnQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpsYXlvdXRfaGVpZ2h0Ij5AZGltZW4vc2hhZG93X2hlaWdodDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOmJhY2tncm91bmQiPkBkcmF3YWJsZS9iZ19zaGFkb3dfYm90dG9tPC9pdGVtPgogICAgPC9zdHlsZT4KCgogICAgPHN0eWxlIG5hbWU9IlN0eWxlLkxpbmUiIHBhcmVudD0iYW5kcm9pZDpXaWRnZXQiPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6bGF5b3V0X3dpZHRoIj5tYXRjaF9wYXJlbnQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpsYXlvdXRfaGVpZ2h0Ij4wLjVkcDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOmJhY2tncm91bmQiPkBjb2xvci9kaXZpZGVyPC9pdGVtPgogICAgPC9zdHlsZT4KCiAgICA8c3R5bGUgbmFtZT0iU3R5bGUuVGV4dC5QcmltYXJ5Lk5vcm1hbCIgcGFyZW50PSJhbmRyb2lkOldpZGdldCI+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpsYXlvdXRfd2lkdGgiPm1hdGNoX3BhcmVudDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOmxheW91dF9oZWlnaHQiPndyYXBfY29udGVudDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOnRleHRTaXplIj5AZGltZW4vZm9udF9zaXplX25vcm1hbDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOnRleHRDb2xvciI+IzAwMDwvaXRlbT4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOmluY2x1ZGVGb250UGFkZGluZyI+ZmFsc2U8L2l0ZW0+CiAgICA8L3N0eWxlPgoKICAgIDxzdHlsZSBuYW1lPSJTdHlsZS5UZXh0LlByaW1hcnkuTm9ybWFsLldyYXAiPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6bGF5b3V0X3dpZHRoIj53cmFwX2NvbnRlbnQ8L2l0ZW0+CiAgICA8L3N0eWxlPgoKICAgIDxzdHlsZSBuYW1lPSJTdHlsZS5UZXh0LlNlY29uZC5Ob3JtYWwiIHBhcmVudD0iYW5kcm9pZDpXaWRnZXQiPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6bGF5b3V0X3dpZHRoIj5tYXRjaF9wYXJlbnQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDpsYXlvdXRfaGVpZ2h0Ij53cmFwX2NvbnRlbnQ8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp0ZXh0U2l6ZSI+QGRpbWVuL2ZvbnRfc2l6ZV9ub3JtYWw8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDp0ZXh0Q29sb3IiPiM2NzY3Njc8L2l0ZW0+CiAgICAgICAgPGl0ZW0gbmFtZT0iYW5kcm9pZDppbmNsdWRlRm9udFBhZGRpbmciPmZhbHNlPC9pdGVtPgogICAgPC9zdHlsZT4KCiAgICA8c3R5bGUgbmFtZT0iU3R5bGUuVGV4dC5TZWNvbmQuTm9ybWFsLldyYXAiPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6bGF5b3V0X3dpZHRoIj53cmFwX2NvbnRlbnQ8L2l0ZW0+CiAgICA8L3N0eWxlPgoKICAgIDxzdHlsZSBuYW1lPSJkaWFsb2dfc3R5bGUiIHBhcmVudD0iQGFuZHJvaWQ6c3R5bGUvVGhlbWUuRGlhbG9nIj4KICAgICAgICA8aXRlbSBuYW1lPSJhbmRyb2lkOndpbmRvd0JhY2tncm91bmQiPkBhbmRyb2lkOmNvbG9yL3RyYW5zcGFyZW50PC9pdGVtPgogICAgICAgIDxpdGVtIG5hbWU9ImFuZHJvaWQ6d2luZG93Tm9UaXRsZSI+dHJ1ZTwvaXRlbT4KICAgIDwvc3R5bGU+Cgo8L3Jlc291cmNlcz4K
+<resources>
+
+    //**************************************************************Theme******************************************************************************//
+
+    <!-- 亮色主题 -->
+    <style name="AppTheme.Light" parent="Base.AppTheme">
+        <item name="actionBarStyle">@style/AppTheme.AppBarOverlay.Light</item>
+    </style>
+
+    <!-- 暗色主题 -->
+    <style name="AppTheme.Dark" parent="Base.AppTheme">
+        <item name="actionBarStyle">@style/AppTheme.AppBarOverlay.Dark</item>
+    </style>
+
+    <!-- 透明主题 -->
+    <style name="AppTheme.Transparent" parent="Base.AppTheme">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+
+    <!-- Welcome主题 -->
+    <style name="AppTheme.Welcome" parent="Base.AppTheme">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:colorBackground">@color/background</item>
+    </style>
+
+    <!-- Base application theme. -->
+    <style name="Base.AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primaryDark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="actionOverflowMenuStyle">@style/Style.PopupMenu</item>
+        <item name="android:itemTextAppearance">@style/Style.MenuItemText</item>
+        <item name="android:popupMenuStyle">@style/Style.PopupMenu</item>
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <style name="AppTheme.AppBarOverlay.Light" parent="ThemeOverlay.AppCompat.Light">
+        <item name="colorAccent">@color/md_grey_900</item>
+    </style>
+
+    <style name="AppTheme.AppBarOverlay.Dark" parent="ThemeOverlay.AppCompat.Dark">
+        <item name="colorAccent">@color/md_grey_50</item>
+    </style>
+
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.AppCompat.Light">
+        <item name="overlapAnchor">false</item>
+        <item name="colorAccent">@color/md_grey_900</item>
+    </style>
+
+    <style name="Spinner" parent="android:Theme.Holo.Light" />
+
+    //**********System Style******************//
+
+    <style name="Style.NavigationView" parent="android:Widget">
+        <item name="android:listPreferredItemHeightSmall">44dp</item>
+    </style>
+
+    <style name="Style.Toolbar.NoPadding" parent="Base.Widget.AppCompat.Toolbar">
+        <item name="contentInsetStartWithNavigation">0dp</item>
+    </style>
+
+    <style name="Style.MenuItemText" parent="@android:style/TextAppearance.Widget.IconMenu.Item">
+        <item name="android:textColor">@color/menu_color_default</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="Style.PopupMenu" parent="Widget.AppCompat.PopupMenu">
+        <item name="android:popupBackground">@drawable/bg_popup_action_modern</item>
+        <item name="android:popupAnimationStyle">@style/AnimPopupMenu</item>
+    </style>
+
+    <style name="AnimPopupMenu">
+        <item name="android:windowEnterAnimation">@anim/popup_menu_enter</item>
+        <item name="android:windowExitAnimation">@anim/popup_menu_exit</item>
+    </style>
+
+    <style name="AnimDialogCenter">
+        <item name="android:windowEnterAnimation">@anim/dialog_center_enter</item>
+        <item name="android:windowExitAnimation">@anim/dialog_center_exit</item>
+    </style>
+
+    <style name="AnimDialogFade">
+        <item name="android:windowEnterAnimation">@anim/dialog_fade_enter</item>
+        <item name="android:windowExitAnimation">@anim/dialog_fade_exit</item>
+    </style>
+
+    <style name="AnimDialogBottom">
+        <item name="android:windowEnterAnimation">@anim/dialog_bottom_enter</item>
+        <item name="android:windowExitAnimation">@anim/dialog_bottom_exit</item>
+    </style>
+
+    <style name="Theme.Legado.ComposeDialog.Center" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@style/AnimDialogCenter</item>
+    </style>
+
+    <style name="Theme.Legado.ComposeDialog.Bottom" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@style/AnimDialogBottom</item>
+    </style>
+
+
+    <style name="Activity.Permission" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+
+    <style name="ToolbarTitle" parent="@style/TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="BookshelfGroupTagText">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="textAllCaps">false</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="MangaControlButton">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/bg_read_menu_quick_action_button</item>
+        <item name="android:clickable">true</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:focusable">true</item>
+        <item name="android:gravity">center</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:minWidth">@dimen/manga_control_button_min_width</item>
+        <item name="android:paddingStart">@dimen/manga_control_button_padding_horizontal</item>
+        <item name="android:paddingEnd">@dimen/manga_control_button_padding_horizontal</item>
+        <item name="android:textColor">@color/primaryText</item>
+        <item name="android:textSize">@dimen/manga_control_button_text_size</item>
+    </style>
+
+    //*******************Widget Style**********************************//
+
+    <style name="Style.Shadow.Top" parent="android:Widget">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/shadow_height</item>
+        <item name="android:background">@drawable/bg_shadow_top</item>
+    </style>
+
+    <style name="Style.Shadow.Bottom" parent="android:Widget">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/shadow_height</item>
+        <item name="android:background">@drawable/bg_shadow_bottom</item>
+    </style>
+
+
+    <style name="Style.Line" parent="android:Widget">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">0.5dp</item>
+        <item name="android:background">@color/divider</item>
+    </style>
+
+    <style name="Style.Text.Primary.Normal" parent="android:Widget">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/font_size_normal</item>
+        <item name="android:textColor">#000</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Style.Text.Primary.Normal.Wrap">
+        <item name="android:layout_width">wrap_content</item>
+    </style>
+
+    <style name="Style.Text.Second.Normal" parent="android:Widget">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/font_size_normal</item>
+        <item name="android:textColor">#676767</item>
+        <item name="android:includeFontPadding">false</item>
+    </style>
+
+    <style name="Style.Text.Second.Normal.Wrap">
+        <item name="android:layout_width">wrap_content</item>
+    </style>
+
+    <style name="dialog_style" parent="@android:style/Theme.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+
+</resources>

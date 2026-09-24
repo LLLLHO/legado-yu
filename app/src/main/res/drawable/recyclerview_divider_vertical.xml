@@ -1,1 +1,12 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGluc2V0IHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCIKICAgIGFuZHJvaWQ6aW5zZXRMZWZ0PSIxMGRwIj4KICAgIDwhLS1hbmRyb2lkOmluc2V0TGVmdD0iMTBkcCIg5YiG5Ymy57q/6Led56a75bem5L6nMTBkcC0tPgogICAgPHNoYXBlPgogICAgICAgIDwhLS3liIblibLnur/nmoTpq5jluqbvvIzmqKrlkJHnmoRSZWN5Y2xlclZpZXcs6L+Z6YeM6K6+572u5a695bqm5Y2z5Y+vLS0+CiAgICAgICAgPHNpemUgYW5kcm9pZDpoZWlnaHQ9IjFweCIgLz4KICAgICAgICA8IS0t5YiG5Ymy57q/55qE6aKc6ImyLS0+CiAgICAgICAgPHNvbGlkIGFuZHJvaWQ6Y29sb3I9IkBjb2xvci9iZ19kaXZpZGVyX2xpbmUiIC8+CiAgICA8L3NoYXBlPgoKPC9pbnNldD4=
+<?xml version="1.0" encoding="utf-8"?>
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="10dp">
+    <!--android:insetLeft="10dp" 分割线距离左侧10dp-->
+    <shape>
+        <!--分割线的高度，横向的RecyclerView,这里设置宽度即可-->
+        <size android:height="1px" />
+        <!--分割线的颜色-->
+        <solid android:color="@color/bg_divider_line" />
+    </shape>
+
+</inset>

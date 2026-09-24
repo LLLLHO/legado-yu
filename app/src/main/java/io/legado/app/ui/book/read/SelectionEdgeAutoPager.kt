@@ -1,1 +1,76 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKaW1wb3J0IGFuZHJvaWQub3MuU3lzdGVtQ2xvY2sKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwoKLyoqIEJvdW5kZWQsIGNhbmNlbGFibGUgc2NoZWR1bGVyIHNoYXJlZCBieSBuYXRpdmUgdGV4dCBhbmQgV2ViVmlldyBzZWxlY3Rpb24gaGFuZGxlcy4gKi8KaW50ZXJuYWwgY2xhc3MgU2VsZWN0aW9uRWRnZUF1dG9QYWdlcigKICAgIHByaXZhdGUgdmFsIGhvc3Q6IFZpZXcsCiAgICBwcml2YXRlIHZhbCBvblRpbWVvdXQ6ICgpIC0+IFVuaXQgPSB7fSwKICAgIHByaXZhdGUgdmFsIHR1cm46IChkaXJlY3Rpb246IEludCwgeDogRmxvYXQsIHk6IEZsb2F0LCBjb21wbGV0ZTogKEJvb2xlYW4pIC0+IFVuaXQpIC0+IFVuaXQKKSB7CiAgICBwcml2YXRlIHZhbCBzdGF0ZSA9IFNlbGVjdGlvbkVkZ2VUdXJuU3RhdGUoKQogICAgcHJpdmF0ZSB2YXIgcG9pbnRlclggPSAwZgogICAgcHJpdmF0ZSB2YXIgcG9pbnRlclkgPSAwZgogICAgcHJpdmF0ZSB2YXIgdGltZW91dDogUnVubmFibGU/ID0gbnVsbAogICAgcHJpdmF0ZSB2YWwgdGljayA9IFJ1bm5hYmxlKDo6cmVxdWVzdFBhZ2UpCgogICAgZnVuIGJlZ2luKCkgewogICAgICAgIGNhbmNlbCgpCiAgICAgICAgc3RhdGUuYmVnaW4oKQogICAgfQoKICAgIGZ1biB1cGRhdGUoeDogRmxvYXQsIHk6IEZsb2F0LCB0b3A6IEZsb2F0LCBib3R0b206IEZsb2F0KSB7CiAgICAgICAgaWYgKCF4LmlzRmluaXRlKCkgfHwgIXkuaXNGaW5pdGUoKSkgewogICAgICAgICAgICBjYW5jZWwoKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgcG9pbnRlclggPSB4CiAgICAgICAgcG9pbnRlclkgPSB5CiAgICAgICAgc3RhdGUudXBkYXRlKAogICAgICAgICAgICBTZWxlY3Rpb25FZGdlVHVyblN0YXRlLmRpcmVjdGlvbkF0KHksIHRvcCwgYm90dG9tLCAyNGYgKiBob3N0LnJlc291cmNlcy5kaXNwbGF5TWV0cmljcy5kZW5zaXR5KSwKICAgICAgICAgICAgU3lzdGVtQ2xvY2sudXB0aW1lTWlsbGlzKCkKICAgICAgICApCiAgICAgICAgc2NoZWR1bGUoKQogICAgfQoKICAgIGZ1biBjYW5jZWwoKSB7CiAgICAgICAgc3RhdGUuY2FuY2VsKCkKICAgICAgICBob3N0LnJlbW92ZUNhbGxiYWNrcyh0aWNrKQogICAgICAgIHRpbWVvdXQ/LmxldChob3N0OjpyZW1vdmVDYWxsYmFja3MpCiAgICAgICAgdGltZW91dCA9IG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzY2hlZHVsZSgpIHsKICAgICAgICBob3N0LnJlbW92ZUNhbGxiYWNrcyh0aWNrKQogICAgICAgIHZhbCBkZWxheSA9IHN0YXRlLmRlbGF5KFN5c3RlbUNsb2NrLnVwdGltZU1pbGxpcygpKSA/OiByZXR1cm4KICAgICAgICBpZiAoaG9zdC5pc0F0dGFjaGVkVG9XaW5kb3cgJiYgaG9zdC5oYXNXaW5kb3dGb2N1cygpKSBob3N0LnBvc3REZWxheWVkKHRpY2ssIGRlbGF5KQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlcXVlc3RQYWdlKCkgewogICAgICAgIGlmICghaG9zdC5pc0F0dGFjaGVkVG9XaW5kb3cgfHwgIWhvc3QuaGFzV2luZG93Rm9jdXMoKSkgewogICAgICAgICAgICBjYW5jZWwoKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFsIHJlcXVlc3QgPSBzdGF0ZS5yZXF1ZXN0KFN5c3RlbUNsb2NrLnVwdGltZU1pbGxpcygpKSA/OiByZXR1cm4KICAgICAgICAvLyBBIHJlbmRlcmVyIHRoYXQgbmV2ZXIgYWNrbm93bGVkZ2VzIGEgcmVxdWVzdCBjYW5ub3Qga2VlcCBhbiBpbnB1dCBsb29wIGFsaXZlLgogICAgICAgIHZhbCB3YXRjaGRvZyA9IFJ1bm5hYmxlIHsgY2FuY2VsKCk7IG9uVGltZW91dCgpIH0KICAgICAgICB0aW1lb3V0ID0gd2F0Y2hkb2cKICAgICAgICBob3N0LnBvc3REZWxheWVkKHdhdGNoZG9nLCAxNTAwTCkKICAgICAgICB2YWwgY29tcGxldGU6IChCb29sZWFuKSAtPiBVbml0ID0geyBjaGFuZ2VkIC0+CiAgICAgICAgICAgIGlmIChzdGF0ZS5jb21wbGV0ZShyZXF1ZXN0LCBjaGFuZ2VkLCBTeXN0ZW1DbG9jay51cHRpbWVNaWxsaXMoKSkpIHsKICAgICAgICAgICAgICAgIGhvc3QucmVtb3ZlQ2FsbGJhY2tzKHdhdGNoZG9nKQogICAgICAgICAgICAgICAgaWYgKHRpbWVvdXQgPT09IHdhdGNoZG9nKSB0aW1lb3V0ID0gbnVsbAogICAgICAgICAgICAgICAgc2NoZWR1bGUoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHR1cm4ocmVxdWVzdC5kaXJlY3Rpb24sIHBvaW50ZXJYLCBwb2ludGVyWSwgY29tcGxldGUpCiAgICAgICAgfSBjYXRjaCAoZXJyb3I6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBjb21wbGV0ZShmYWxzZSkKICAgICAgICAgICAgQXBwTG9nLnB1dERlYnVnKCJTZWxlY3Rpb24gZWRnZSBwYWdlIHR1cm4gZmFpbGVkIiwgZXJyb3IpCiAgICAgICAgICAgIG9uVGltZW91dCgpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.ui.book.read
+
+import android.os.SystemClock
+import android.view.View
+import io.legado.app.constant.AppLog
+
+/** Bounded, cancelable scheduler shared by native text and WebView selection handles. */
+internal class SelectionEdgeAutoPager(
+    private val host: View,
+    private val onTimeout: () -> Unit = {},
+    private val turn: (direction: Int, x: Float, y: Float, complete: (Boolean) -> Unit) -> Unit
+) {
+    private val state = SelectionEdgeTurnState()
+    private var pointerX = 0f
+    private var pointerY = 0f
+    private var timeout: Runnable? = null
+    private val tick = Runnable(::requestPage)
+
+    fun begin() {
+        cancel()
+        state.begin()
+    }
+
+    fun update(x: Float, y: Float, top: Float, bottom: Float) {
+        if (!x.isFinite() || !y.isFinite()) {
+            cancel()
+            return
+        }
+        pointerX = x
+        pointerY = y
+        state.update(
+            SelectionEdgeTurnState.directionAt(y, top, bottom, 24f * host.resources.displayMetrics.density),
+            SystemClock.uptimeMillis()
+        )
+        schedule()
+    }
+
+    fun cancel() {
+        state.cancel()
+        host.removeCallbacks(tick)
+        timeout?.let(host::removeCallbacks)
+        timeout = null
+    }
+
+    private fun schedule() {
+        host.removeCallbacks(tick)
+        val delay = state.delay(SystemClock.uptimeMillis()) ?: return
+        if (host.isAttachedToWindow && host.hasWindowFocus()) host.postDelayed(tick, delay)
+    }
+
+    private fun requestPage() {
+        if (!host.isAttachedToWindow || !host.hasWindowFocus()) {
+            cancel()
+            return
+        }
+        val request = state.request(SystemClock.uptimeMillis()) ?: return
+        // A renderer that never acknowledges a request cannot keep an input loop alive.
+        val watchdog = Runnable { cancel(); onTimeout() }
+        timeout = watchdog
+        host.postDelayed(watchdog, 1500L)
+        val complete: (Boolean) -> Unit = { changed ->
+            if (state.complete(request, changed, SystemClock.uptimeMillis())) {
+                host.removeCallbacks(watchdog)
+                if (timeout === watchdog) timeout = null
+                schedule()
+            }
+        }
+        try {
+            turn(request.direction, pointerX, pointerY, complete)
+        } catch (error: Exception) {
+            complete(false)
+            AppLog.putDebug("Selection edge page turn failed", error)
+            onTimeout()
+        }
+    }
+}

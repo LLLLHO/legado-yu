@@ -1,1 +1,210 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZTdHJpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHV0UHJlZlN0cmluZwoKb2JqZWN0IFJlYWRNZW51QnV0dG9uQ29uZmlnIHsKCiAgICBjb25zdCB2YWwgVFlQRV9CVUlMVElOID0gImJ1aWx0aW4iCiAgICBjb25zdCB2YWwgVFlQRV9DVVNUT00gPSAiY3VzdG9tIgoKICAgIG9iamVjdCBCdWlsdGluIHsKICAgICAgICBjb25zdCB2YWwgU0VBUkNIID0gInNlYXJjaCIKICAgICAgICBjb25zdCB2YWwgQVVUT19QQUdFID0gImF1dG9QYWdlIgogICAgICAgIGNvbnN0IHZhbCBSRVBMQUNFX1JVTEUgPSAicmVwbGFjZVJ1bGUiCiAgICAgICAgY29uc3QgdmFsIE5JR0hUX1RIRU1FID0gIm5pZ2h0VGhlbWUiCiAgICAgICAgY29uc3QgdmFsIENBVEFMT0cgPSAiY2F0YWxvZyIKICAgICAgICBjb25zdCB2YWwgUkVBRF9BTE9VRCA9ICJyZWFkQWxvdWQiCiAgICAgICAgY29uc3QgdmFsIFJFQURfU1RZTEUgPSAicmVhZFN0eWxlIgogICAgICAgIGNvbnN0IHZhbCBTRVRUSU5HID0gInNldHRpbmciCiAgICAgICAgY29uc3QgdmFsIFJFQURfQVNTSVNUQU5UID0gInJlYWRBc3Npc3RhbnQiCiAgICAgICAgY29uc3QgdmFsIEFJX1NVTU1BUlkgPSAiYWlTdW1tYXJ5IgogICAgICAgIGNvbnN0IHZhbCBQQVJBR1JBUEhfUlVMRVMgPSAicGFyYWdyYXBoUnVsZXMiCiAgICAgICAgY29uc3QgdmFsIENIQVJBQ1RFUlMgPSAiY2hhcmFjdGVycyIKICAgICAgICBjb25zdCB2YWwgQlVCQkxFID0gImJ1YmJsZSIKCiAgICAgICAgdmFsIGlkcyA9IHNldE9mKAogICAgICAgICAgICBTRUFSQ0gsCiAgICAgICAgICAgIEFVVE9fUEFHRSwKICAgICAgICAgICAgUkVQTEFDRV9SVUxFLAogICAgICAgICAgICBOSUdIVF9USEVNRSwKICAgICAgICAgICAgQ0FUQUxPRywKICAgICAgICAgICAgUkVBRF9BTE9VRCwKICAgICAgICAgICAgUkVBRF9TVFlMRSwKICAgICAgICAgICAgU0VUVElORywKICAgICAgICAgICAgUEFSQUdSQVBIX1JVTEVTLAogICAgICAgICAgICBDSEFSQUNURVJTLAogICAgICAgICAgICBCVUJCTEUKICAgICAgICApCiAgICB9CgogICAgZGF0YSBjbGFzcyBCdXR0b25SZWYoCiAgICAgICAgdmFsIHR5cGU6IFN0cmluZyA9IFRZUEVfQlVJTFRJTiwKICAgICAgICB2YWwgaWQ6IFN0cmluZyA9ICIiLAogICAgICAgIHZhbCB0aXRsZU92ZXJyaWRlOiBTdHJpbmcgPSAiIiwKICAgICAgICB2YWwgaWNvblBhdGg6IFN0cmluZyA9ICIiLAogICAgICAgIHZhbCBuaWdodEljb25QYXRoOiBTdHJpbmcgPSAiIgogICAgKQoKICAgIGRhdGEgY2xhc3MgQnV0dG9uTGF5b3V0KAogICAgICAgIHZhbCBmaXJzdFJvdzogTGlzdDxCdXR0b25SZWY+ID0gZW1wdHlMaXN0KCksCiAgICAgICAgdmFsIHNlY29uZFJvdzogTGlzdDxCdXR0b25SZWY+ID0gZW1wdHlMaXN0KCkKICAgICkKCiAgICBmdW4gbG9hZChjb250ZXh0OiBDb250ZXh0KTogQnV0dG9uTGF5b3V0IHsKICAgICAgICB2YWwgcmF3ID0gY29udGV4dC5nZXRQcmVmU3RyaW5nKFByZWZlcktleS5yZWFkTWVudUJ1dHRvbkxheW91dCkub3JFbXB0eSgpCiAgICAgICAgdmFsIHBhcnNlZCA9IGlmIChyYXcuaXNCbGFuaygpKSBudWxsIGVsc2UgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBHU09OLmZyb21Kc29uKHJhdywgQnV0dG9uTGF5b3V0OjpjbGFzcy5qYXZhKQogICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgICAgICB2YWwgbGF5b3V0ID0gc2FuaXRpemUocGFyc2VkID86IGRlZmF1bHRMYXlvdXQoKSkKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIGxheW91dC5pc01pc3BsYWNlZEFpRGVmYXVsdCgpIC0+IGRlZmF1bHRMYXlvdXQoKQogICAgICAgICAgICBwYXJzZWQgIT0gbnVsbCAmJiBsYXlvdXQuaXNMZWdhY3lEZWZhdWx0QmVmb3JlQnViYmxlKCkgLT4gZGVmYXVsdExheW91dCgpCiAgICAgICAgICAgIHBhcnNlZCAhPSBudWxsICYmIGxheW91dC5pc0RlZmF1bHRXaXRoQnViYmxlSW5TZWNvbmRSb3coKSAtPiBkZWZhdWx0TGF5b3V0KCkKICAgICAgICAgICAgZWxzZSAtPiBsYXlvdXQKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNhdmUoY29udGV4dDogQ29udGV4dCwgbGF5b3V0OiBCdXR0b25MYXlvdXQpIHsKICAgICAgICBjb250ZXh0LnB1dFByZWZTdHJpbmcoUHJlZmVyS2V5LnJlYWRNZW51QnV0dG9uTGF5b3V0LCBHU09OLnRvSnNvbihzYW5pdGl6ZShsYXlvdXQpKSkKICAgIH0KCiAgICBmdW4gZGVmYXVsdExheW91dCgpOiBCdXR0b25MYXlvdXQgewogICAgICAgIHJldHVybiBCdXR0b25MYXlvdXQoZGVmYXVsdEZpcnN0Um93KCksIGRlZmF1bHRTZWNvbmRSb3coKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWZhdWx0Rmlyc3RSb3coKTogTGlzdDxCdXR0b25SZWY+IHsKICAgICAgICByZXR1cm4gbGlzdE9mKAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uU0VBUkNIKSwKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLkFVVE9fUEFHRSksCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5SRVBMQUNFX1JVTEUpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uTklHSFRfVEhFTUUpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uQ0hBUkFDVEVSUyksCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5QQVJBR1JBUEhfUlVMRVMpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uQlVCQkxFKSwKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLlJFQURfQVNTSVNUQU5UKSwKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLkFJX1NVTU1BUlkpCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlZmF1bHRTZWNvbmRSb3coKTogTGlzdDxCdXR0b25SZWY+IHsKICAgICAgICByZXR1cm4gbGlzdE9mKAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uQ0FUQUxPRyksCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5SRUFEX0FMT1VEKSwKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLlJFQURfU1RZTEUpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uU0VUVElORykKICAgICAgICApCiAgICB9CgogICAgZnVuIGJ1aWx0aW4oaWQ6IFN0cmluZyk6IEJ1dHRvblJlZiB7CiAgICAgICAgcmV0dXJuIEJ1dHRvblJlZih0eXBlID0gVFlQRV9CVUlMVElOLCBpZCA9IGlkKQogICAgfQoKICAgIGZ1biBzdXBwb3J0c1JlcGxhY2VSdWxlcyhpc0VwdWI6IEJvb2xlYW4sIGRpcmVjdFJlYWRlcjogQm9vbGVhbik6IEJvb2xlYW4gPQogICAgICAgICFpc0VwdWIgfHwgIWRpcmVjdFJlYWRlcgoKICAgIGZ1biBzdXBwb3J0c0RpcmVjdFJlYWRlcigKICAgICAgICByZWY6IEJ1dHRvblJlZiwKICAgICAgICBhbGxvd1JlcGxhY2VSdWxlczogQm9vbGVhbiA9IGZhbHNlLAogICAgICAgIHRlbXBsYXRlT25seTogQm9vbGVhbiA9IGZhbHNlCiAgICApOiBCb29sZWFuID0KICAgICAgICByZWYudHlwZSAhPSBUWVBFX0JVSUxUSU4gfHwgd2hlbiAocmVmLmlkKSB7CiAgICAgICAgICAgIEJ1aWx0aW4uUkVQTEFDRV9SVUxFIC0+IGFsbG93UmVwbGFjZVJ1bGVzCiAgICAgICAgICAgIEJ1aWx0aW4uTklHSFRfVEhFTUUgLT4gIXRlbXBsYXRlT25seQogICAgICAgICAgICBCdWlsdGluLlNFQVJDSCwgQnVpbHRpbi5QQVJBR1JBUEhfUlVMRVMsIEJ1aWx0aW4uQlVCQkxFIC0+IGZhbHNlCiAgICAgICAgICAgIGVsc2UgLT4gdHJ1ZQogICAgICAgIH0KCiAgICBmdW4gZm9yRGlyZWN0UmVhZGVyKAogICAgICAgIGxheW91dDogQnV0dG9uTGF5b3V0LAogICAgICAgIGFsbG93UmVwbGFjZVJ1bGVzOiBCb29sZWFuID0gZmFsc2UsCiAgICAgICAgdGVtcGxhdGVPbmx5OiBCb29sZWFuID0gZmFsc2UKICAgICk6IEJ1dHRvbkxheW91dCA9CiAgICAgICAgQnV0dG9uTGF5b3V0KAogICAgICAgICAgICBsYXlvdXQuZmlyc3RSb3cuZmlsdGVyIHsgc3VwcG9ydHNEaXJlY3RSZWFkZXIoaXQsIGFsbG93UmVwbGFjZVJ1bGVzLCB0ZW1wbGF0ZU9ubHkpIH0sCiAgICAgICAgICAgIGxheW91dC5zZWNvbmRSb3cuZmlsdGVyIHsgc3VwcG9ydHNEaXJlY3RSZWFkZXIoaXQsIGFsbG93UmVwbGFjZVJ1bGVzLCB0ZW1wbGF0ZU9ubHkpIH0KICAgICAgICApCgogICAgcHJpdmF0ZSBmdW4gc2FuaXRpemUobGF5b3V0OiBCdXR0b25MYXlvdXQpOiBCdXR0b25MYXlvdXQgewogICAgICAgIHZhbCBmaXJzdCA9IHNhbml0aXplUm93KGxheW91dC5maXJzdFJvdykKICAgICAgICB2YWwgc2Vjb25kID0gc2FuaXRpemVSb3cobGF5b3V0LnNlY29uZFJvdykKICAgICAgICByZXR1cm4gQnV0dG9uTGF5b3V0KGZpcnN0LCBzZWNvbmQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2FuaXRpemVSb3cocm93OiBMaXN0PEJ1dHRvblJlZj4pOiBMaXN0PEJ1dHRvblJlZj4gewogICAgICAgIHJldHVybiByb3cuZmlsdGVyIHsgcmVmIC0+CiAgICAgICAgICAgIHdoZW4gKHJlZi50eXBlKSB7CiAgICAgICAgICAgICAgICBUWVBFX0JVSUxUSU4gLT4gcmVmLmlkIGluIEJ1aWx0aW4uaWRzICYmCiAgICAgICAgICAgICAgICAgICAgcmVmLmlkICE9IEJ1aWx0aW4uUkVBRF9BU1NJU1RBTlQgJiYKICAgICAgICAgICAgICAgICAgICByZWYuaWQgIT0gQnVpbHRpbi5BSV9TVU1NQVJZIC8vIOmYheivu1lV77ya6ZqQ6JePIEFJIOaMiemSrgogICAgICAgICAgICAgICAgVFlQRV9DVVNUT00gLT4gcmVmLmlkLnRvTG9uZ09yTnVsbCgpICE9IG51bGwKICAgICAgICAgICAgICAgIGVsc2UgLT4gZmFsc2UKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBCdXR0b25MYXlvdXQuaXNNaXNwbGFjZWRBaURlZmF1bHQoKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGZpcnN0Um93Lm1hcCB7IGl0LnR5cGUgdG8gaXQuaWQgfSA9PSBkZWZhdWx0TGVnYWN5Rmlyc3RSb3coKS5tYXAgeyBpdC50eXBlIHRvIGl0LmlkIH0gJiYKICAgICAgICAgICAgICAgIHNlY29uZFJvdy5tYXAgeyBpdC50eXBlIHRvIGl0LmlkIH0gPT0gZGVmYXVsdEFpU2hvcnRjdXRSb3coKS5tYXAgeyBpdC50eXBlIHRvIGl0LmlkIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWZhdWx0TGVnYWN5Rmlyc3RSb3coKTogTGlzdDxCdXR0b25SZWY+IHsKICAgICAgICByZXR1cm4gbGlzdE9mKAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uU0VBUkNIKSwKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLkFVVE9fUEFHRSksCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5SRVBMQUNFX1JVTEUpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uTklHSFRfVEhFTUUpCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlZmF1bHRBaVNob3J0Y3V0Um93KCk6IExpc3Q8QnV0dG9uUmVmPiB7CiAgICAgICAgcmV0dXJuIGxpc3RPZigKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLkNIQVJBQ1RFUlMpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uUEFSQUdSQVBIX1JVTEVTKSwKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLlJFQURfQVNTSVNUQU5UKSwKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLkFJX1NVTU1BUlkpCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIEJ1dHRvbkxheW91dC5pc0xlZ2FjeURlZmF1bHRCZWZvcmVCdWJibGUoKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGZpcnN0Um93Lm1hcCB7IGl0LnR5cGUgdG8gaXQuaWQgfSA9PSBsaXN0T2YoCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5TRUFSQ0gpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uQVVUT19QQUdFKSwKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLlJFUExBQ0VfUlVMRSksCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5OSUdIVF9USEVNRSksCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5DSEFSQUNURVJTKSwKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLlBBUkFHUkFQSF9SVUxFUyksCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5SRUFEX0FTU0lTVEFOVCksCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5BSV9TVU1NQVJZKQogICAgICAgICkubWFwIHsgaXQudHlwZSB0byBpdC5pZCB9ICYmCiAgICAgICAgICAgICAgICBzZWNvbmRSb3cubWFwIHsgaXQudHlwZSB0byBpdC5pZCB9ID09IGxpc3RPZigKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLkNBVEFMT0cpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uUkVBRF9BTE9VRCksCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5SRUFEX1NUWUxFKSwKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLlNFVFRJTkcpCiAgICAgICAgKS5tYXAgeyBpdC50eXBlIHRvIGl0LmlkIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBCdXR0b25MYXlvdXQuaXNEZWZhdWx0V2l0aEJ1YmJsZUluU2Vjb25kUm93KCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBmaXJzdFJvdy5tYXAgeyBpdC50eXBlIHRvIGl0LmlkIH0gPT0gbGlzdE9mKAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uU0VBUkNIKSwKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLkFVVE9fUEFHRSksCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5SRVBMQUNFX1JVTEUpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uTklHSFRfVEhFTUUpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uQ0hBUkFDVEVSUyksCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5QQVJBR1JBUEhfUlVMRVMpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uUkVBRF9BU1NJU1RBTlQpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uQUlfU1VNTUFSWSkKICAgICAgICApLm1hcCB7IGl0LnR5cGUgdG8gaXQuaWQgfSAmJgogICAgICAgICAgICAgICAgc2Vjb25kUm93Lm1hcCB7IGl0LnR5cGUgdG8gaXQuaWQgfSA9PSBsaXN0T2YoCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5DQVRBTE9HKSwKICAgICAgICAgICAgYnVpbHRpbihCdWlsdGluLlJFQURfQUxPVUQpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uUkVBRF9TVFlMRSksCiAgICAgICAgICAgIGJ1aWx0aW4oQnVpbHRpbi5CVUJCTEUpLAogICAgICAgICAgICBidWlsdGluKEJ1aWx0aW4uU0VUVElORykKICAgICAgICApLm1hcCB7IGl0LnR5cGUgdG8gaXQuaWQgfQogICAgfQp9Cg==
+package io.legado.app.ui.book.read
+
+import android.content.Context
+import io.legado.app.constant.PreferKey
+import io.legado.app.utils.GSON
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.putPrefString
+
+object ReadMenuButtonConfig {
+
+    const val TYPE_BUILTIN = "builtin"
+    const val TYPE_CUSTOM = "custom"
+
+    object Builtin {
+        const val SEARCH = "search"
+        const val AUTO_PAGE = "autoPage"
+        const val REPLACE_RULE = "replaceRule"
+        const val NIGHT_THEME = "nightTheme"
+        const val CATALOG = "catalog"
+        const val READ_ALOUD = "readAloud"
+        const val READ_STYLE = "readStyle"
+        const val SETTING = "setting"
+        const val READ_ASSISTANT = "readAssistant"
+        const val AI_SUMMARY = "aiSummary"
+        const val PARAGRAPH_RULES = "paragraphRules"
+        const val CHARACTERS = "characters"
+        const val BUBBLE = "bubble"
+
+        val ids = setOf(
+            SEARCH,
+            AUTO_PAGE,
+            REPLACE_RULE,
+            NIGHT_THEME,
+            CATALOG,
+            READ_ALOUD,
+            READ_STYLE,
+            SETTING,
+            READ_ASSISTANT,
+            AI_SUMMARY,
+            PARAGRAPH_RULES,
+            CHARACTERS,
+            BUBBLE
+        )
+    }
+
+    data class ButtonRef(
+        val type: String = TYPE_BUILTIN,
+        val id: String = "",
+        val titleOverride: String = "",
+        val iconPath: String = "",
+        val nightIconPath: String = ""
+    )
+
+    data class ButtonLayout(
+        val firstRow: List<ButtonRef> = emptyList(),
+        val secondRow: List<ButtonRef> = emptyList()
+    )
+
+    fun load(context: Context): ButtonLayout {
+        val raw = context.getPrefString(PreferKey.readMenuButtonLayout).orEmpty()
+        val parsed = if (raw.isBlank()) null else runCatching {
+            GSON.fromJson(raw, ButtonLayout::class.java)
+        }.getOrNull()
+        val layout = sanitize(parsed ?: defaultLayout())
+        return when {
+            layout.isMisplacedAiDefault() -> defaultLayout()
+            parsed != null && layout.isLegacyDefaultBeforeBubble() -> defaultLayout()
+            parsed != null && layout.isDefaultWithBubbleInSecondRow() -> defaultLayout()
+            else -> layout
+        }
+    }
+
+    fun save(context: Context, layout: ButtonLayout) {
+        context.putPrefString(PreferKey.readMenuButtonLayout, GSON.toJson(sanitize(layout)))
+    }
+
+    fun defaultLayout(): ButtonLayout {
+        return ButtonLayout(defaultFirstRow(), defaultSecondRow())
+    }
+
+    private fun defaultFirstRow(): List<ButtonRef> {
+        return listOf(
+            builtin(Builtin.SEARCH),
+            builtin(Builtin.AUTO_PAGE),
+            builtin(Builtin.REPLACE_RULE),
+            builtin(Builtin.NIGHT_THEME),
+            builtin(Builtin.CHARACTERS),
+            builtin(Builtin.PARAGRAPH_RULES),
+            builtin(Builtin.BUBBLE),
+            builtin(Builtin.READ_ASSISTANT),
+            builtin(Builtin.AI_SUMMARY)
+        )
+    }
+
+    private fun defaultSecondRow(): List<ButtonRef> {
+        return listOf(
+            builtin(Builtin.CATALOG),
+            builtin(Builtin.READ_ALOUD),
+            builtin(Builtin.READ_STYLE),
+            builtin(Builtin.SETTING)
+        )
+    }
+
+    fun builtin(id: String): ButtonRef {
+        return ButtonRef(type = TYPE_BUILTIN, id = id)
+    }
+
+    fun supportsReplaceRules(isEpub: Boolean, directReader: Boolean): Boolean =
+        !isEpub || !directReader
+
+    fun supportsDirectReader(
+        ref: ButtonRef,
+        allowReplaceRules: Boolean = false,
+        templateOnly: Boolean = false
+    ): Boolean =
+        ref.type != TYPE_BUILTIN || when (ref.id) {
+            Builtin.REPLACE_RULE -> allowReplaceRules
+            Builtin.NIGHT_THEME -> !templateOnly
+            Builtin.SEARCH, Builtin.PARAGRAPH_RULES, Builtin.BUBBLE -> false
+            else -> true
+        }
+
+    fun forDirectReader(
+        layout: ButtonLayout,
+        allowReplaceRules: Boolean = false,
+        templateOnly: Boolean = false
+    ): ButtonLayout =
+        ButtonLayout(
+            layout.firstRow.filter { supportsDirectReader(it, allowReplaceRules, templateOnly) },
+            layout.secondRow.filter { supportsDirectReader(it, allowReplaceRules, templateOnly) }
+        )
+
+    private fun sanitize(layout: ButtonLayout): ButtonLayout {
+        val first = sanitizeRow(layout.firstRow)
+        val second = sanitizeRow(layout.secondRow)
+        return ButtonLayout(first, second)
+    }
+
+    private fun sanitizeRow(row: List<ButtonRef>): List<ButtonRef> {
+        return row.filter { ref ->
+            when (ref.type) {
+                TYPE_BUILTIN -> ref.id in Builtin.ids
+                TYPE_CUSTOM -> ref.id.toLongOrNull() != null
+                else -> false
+            }
+        }
+    }
+
+    private fun ButtonLayout.isMisplacedAiDefault(): Boolean {
+        return firstRow.map { it.type to it.id } == defaultLegacyFirstRow().map { it.type to it.id } &&
+                secondRow.map { it.type to it.id } == defaultAiShortcutRow().map { it.type to it.id }
+    }
+
+    private fun defaultLegacyFirstRow(): List<ButtonRef> {
+        return listOf(
+            builtin(Builtin.SEARCH),
+            builtin(Builtin.AUTO_PAGE),
+            builtin(Builtin.REPLACE_RULE),
+            builtin(Builtin.NIGHT_THEME)
+        )
+    }
+
+    private fun defaultAiShortcutRow(): List<ButtonRef> {
+        return listOf(
+            builtin(Builtin.CHARACTERS),
+            builtin(Builtin.PARAGRAPH_RULES),
+            builtin(Builtin.READ_ASSISTANT),
+            builtin(Builtin.AI_SUMMARY)
+        )
+    }
+
+    private fun ButtonLayout.isLegacyDefaultBeforeBubble(): Boolean {
+        return firstRow.map { it.type to it.id } == listOf(
+            builtin(Builtin.SEARCH),
+            builtin(Builtin.AUTO_PAGE),
+            builtin(Builtin.REPLACE_RULE),
+            builtin(Builtin.NIGHT_THEME),
+            builtin(Builtin.CHARACTERS),
+            builtin(Builtin.PARAGRAPH_RULES),
+            builtin(Builtin.READ_ASSISTANT),
+            builtin(Builtin.AI_SUMMARY)
+        ).map { it.type to it.id } &&
+                secondRow.map { it.type to it.id } == listOf(
+            builtin(Builtin.CATALOG),
+            builtin(Builtin.READ_ALOUD),
+            builtin(Builtin.READ_STYLE),
+            builtin(Builtin.SETTING)
+        ).map { it.type to it.id }
+    }
+
+    private fun ButtonLayout.isDefaultWithBubbleInSecondRow(): Boolean {
+        return firstRow.map { it.type to it.id } == listOf(
+            builtin(Builtin.SEARCH),
+            builtin(Builtin.AUTO_PAGE),
+            builtin(Builtin.REPLACE_RULE),
+            builtin(Builtin.NIGHT_THEME),
+            builtin(Builtin.CHARACTERS),
+            builtin(Builtin.PARAGRAPH_RULES),
+            builtin(Builtin.READ_ASSISTANT),
+            builtin(Builtin.AI_SUMMARY)
+        ).map { it.type to it.id } &&
+                secondRow.map { it.type to it.id } == listOf(
+            builtin(Builtin.CATALOG),
+            builtin(Builtin.READ_ALOUD),
+            builtin(Builtin.READ_STYLE),
+            builtin(Builtin.BUBBLE),
+            builtin(Builtin.SETTING)
+        ).map { it.type to it.id }
+    }
+}

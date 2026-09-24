@@ -1,1 +1,12 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jcm9uZXQKCmltcG9ydCBvcmcuY2hyb21pdW0ubmV0LkNyb25ldEV4Y2VwdGlvbgoKaW1wb3J0IGphdmEubmlvLkJ5dGVCdWZmZXIKCgpkYXRhIGNsYXNzIENhbGxiYWNrUmVzdWx0KAogICAgdmFsIGNhbGxiYWNrU3RlcDogQ2FsbGJhY2tTdGVwLAogICAgdmFsIGJ1ZmZlcjogQnl0ZUJ1ZmZlcj8gPSBudWxsLAogICAgdmFsIGV4Y2VwdGlvbjogQ3JvbmV0RXhjZXB0aW9uPyA9IG51bGwKKQo=
+package io.legado.app.lib.cronet
+
+import org.chromium.net.CronetException
+
+import java.nio.ByteBuffer
+
+
+data class CallbackResult(
+    val callbackStep: CallbackStep,
+    val buffer: ByteBuffer? = null,
+    val exception: CronetException? = null
+)

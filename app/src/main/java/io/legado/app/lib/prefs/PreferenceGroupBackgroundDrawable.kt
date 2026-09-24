@@ -1,1 +1,128 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wcmVmcwoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yRmlsdGVyCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhdGgKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGl4ZWxGb3JtYXQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUmVjdEYKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uQ29sb3JJbnQKCmNsYXNzIFByZWZlcmVuY2VHcm91cEJhY2tncm91bmREcmF3YWJsZSgKICAgIEBDb2xvckludCBwcml2YXRlIHZhbCBub3JtYWxDb2xvcjogSW50LAogICAgQENvbG9ySW50IHByaXZhdGUgdmFsIHByZXNzZWRDb2xvcjogSW50LAogICAgQENvbG9ySW50IHByaXZhdGUgdmFsIGRpdmlkZXJDb2xvcjogSW50LAogICAgcHJpdmF0ZSB2YWwgcmFkaXVzOiBGbG9hdCwKICAgIHByaXZhdGUgdmFsIGhhc1ByZXY6IEJvb2xlYW4sCiAgICBwcml2YXRlIHZhbCBoYXNOZXh0OiBCb29sZWFuLAogICAgcHJpdmF0ZSB2YWwgZGl2aWRlckluc2V0OiBGbG9hdCwKICAgIHByaXZhdGUgdmFsIHBhbmVsSW1hZ2U6IERyYXdhYmxlPyA9IG51bGwsCiAgICBwcml2YXRlIHZhbCBwYW5lbEltYWdlS2V5OiBTdHJpbmc/ID0gbnVsbCwKICAgIHByaXZhdGUgdmFsIGdyb3VwSGVpZ2h0OiBJbnQgPSAwLAogICAgcHJpdmF0ZSB2YWwgb2Zmc2V0WTogSW50ID0gMCwKICAgIEBDb2xvckludCBwcml2YXRlIHZhbCBib3JkZXJDb2xvcjogSW50PyA9IG51bGwsCiAgICBwcml2YXRlIHZhbCBib3JkZXJXaWR0aDogRmxvYXQgPSAxZgopIDogRHJhd2FibGUoKSB7CgogICAgcHJpdmF0ZSB2YWwgcGFpbnQgPSBQYWludChQYWludC5BTlRJX0FMSUFTX0ZMQUcpCiAgICBwcml2YXRlIHZhbCBwYXRoID0gUGF0aCgpCiAgICBwcml2YXRlIHZhbCByZWN0ID0gUmVjdEYoKQogICAgcHJpdmF0ZSB2YXIgcHJlc3NlZCA9IGZhbHNlCgogICAgZnVuIGhhc1NhbWVDb25maWcoCiAgICAgICAgQENvbG9ySW50IG5vcm1hbENvbG9yOiBJbnQsCiAgICAgICAgQENvbG9ySW50IHByZXNzZWRDb2xvcjogSW50LAogICAgICAgIEBDb2xvckludCBkaXZpZGVyQ29sb3I6IEludCwKICAgICAgICByYWRpdXM6IEZsb2F0LAogICAgICAgIGhhc1ByZXY6IEJvb2xlYW4sCiAgICAgICAgaGFzTmV4dDogQm9vbGVhbiwKICAgICAgICBkaXZpZGVySW5zZXQ6IEZsb2F0LAogICAgICAgIHBhbmVsSW1hZ2VLZXk6IFN0cmluZz8sCiAgICAgICAgZ3JvdXBIZWlnaHQ6IEludCwKICAgICAgICBvZmZzZXRZOiBJbnQsCiAgICAgICAgQENvbG9ySW50IGJvcmRlckNvbG9yOiBJbnQ/LAogICAgICAgIGJvcmRlcldpZHRoOiBGbG9hdAogICAgKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHRoaXMubm9ybWFsQ29sb3IgPT0gbm9ybWFsQ29sb3IgJiYKICAgICAgICAgICAgICAgIHRoaXMucHJlc3NlZENvbG9yID09IHByZXNzZWRDb2xvciAmJgogICAgICAgICAgICAgICAgdGhpcy5kaXZpZGVyQ29sb3IgPT0gZGl2aWRlckNvbG9yICYmCiAgICAgICAgICAgICAgICB0aGlzLnJhZGl1cyA9PSByYWRpdXMgJiYKICAgICAgICAgICAgICAgIHRoaXMuaGFzUHJldiA9PSBoYXNQcmV2ICYmCiAgICAgICAgICAgICAgICB0aGlzLmhhc05leHQgPT0gaGFzTmV4dCAmJgogICAgICAgICAgICAgICAgdGhpcy5kaXZpZGVySW5zZXQgPT0gZGl2aWRlckluc2V0ICYmCiAgICAgICAgICAgICAgICB0aGlzLnBhbmVsSW1hZ2VLZXkgPT0gcGFuZWxJbWFnZUtleSAmJgogICAgICAgICAgICAgICAgdGhpcy5ncm91cEhlaWdodCA9PSBncm91cEhlaWdodCAmJgogICAgICAgICAgICAgICAgdGhpcy5vZmZzZXRZID09IG9mZnNldFkgJiYKICAgICAgICAgICAgICAgIHRoaXMuYm9yZGVyQ29sb3IgPT0gYm9yZGVyQ29sb3IgJiYKICAgICAgICAgICAgICAgIHRoaXMuYm9yZGVyV2lkdGggPT0gYm9yZGVyV2lkdGgKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZHJhdyhjYW52YXM6IENhbnZhcykgewogICAgICAgIHJlY3Quc2V0KGJvdW5kcykKICAgICAgICBwYXRoLnJlc2V0KCkKICAgICAgICBwYXRoLmFkZFJvdW5kUmVjdChyZWN0LCBjb3JuZXJSYWRpaSgpLCBQYXRoLkRpcmVjdGlvbi5DVykKICAgICAgICBwYWludC5zdHlsZSA9IFBhaW50LlN0eWxlLkZJTEwKICAgICAgICBwYWludC5jb2xvciA9IG5vcm1hbENvbG9yCiAgICAgICAgY2FudmFzLmRyYXdQYXRoKHBhdGgsIHBhaW50KQogICAgICAgIHBhbmVsSW1hZ2U/LmxldCB7CiAgICAgICAgICAgIGl0LmJvdW5kcyA9IGJvdW5kcwogICAgICAgICAgICBpdC5kcmF3KGNhbnZhcykKICAgICAgICB9CiAgICAgICAgaWYgKHByZXNzZWQpIHsKICAgICAgICAgICAgcGFpbnQuY29sb3IgPSBwcmVzc2VkQ29sb3IKICAgICAgICAgICAgY2FudmFzLmRyYXdQYXRoKHBhdGgsIHBhaW50KQogICAgICAgIH0KICAgICAgICBib3JkZXJDb2xvcj8ubGV0IHsgY29sb3IgLT4KICAgICAgICAgICAgcGFpbnQuc3R5bGUgPSBQYWludC5TdHlsZS5TVFJPS0UKICAgICAgICAgICAgcGFpbnQuc3Ryb2tlV2lkdGggPSBib3JkZXJXaWR0aAogICAgICAgICAgICBwYWludC5jb2xvciA9IGNvbG9yCiAgICAgICAgICAgIGNhbnZhcy5kcmF3UGF0aChwYXRoLCBwYWludCkKICAgICAgICAgICAgcGFpbnQuc3R5bGUgPSBQYWludC5TdHlsZS5GSUxMCiAgICAgICAgfQogICAgICAgIGlmIChoYXNOZXh0KSB7CiAgICAgICAgICAgIHBhaW50LmNvbG9yID0gZGl2aWRlckNvbG9yCiAgICAgICAgICAgIHZhbCB5ID0gYm91bmRzLmJvdHRvbSAtIDFmCiAgICAgICAgICAgIGNhbnZhcy5kcmF3TGluZShib3VuZHMubGVmdCArIGRpdmlkZXJJbnNldCwgeSwgYm91bmRzLnJpZ2h0IC0gZGl2aWRlckluc2V0LCB5LCBwYWludCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29ybmVyUmFkaWkoKTogRmxvYXRBcnJheSB7CiAgICAgICAgdmFsIHRvcCA9IGlmIChoYXNQcmV2KSAwZiBlbHNlIHJhZGl1cwogICAgICAgIHZhbCBib3R0b20gPSBpZiAoaGFzTmV4dCkgMGYgZWxzZSByYWRpdXMKICAgICAgICByZXR1cm4gZmxvYXRBcnJheU9mKAogICAgICAgICAgICB0b3AsIHRvcCwKICAgICAgICAgICAgdG9wLCB0b3AsCiAgICAgICAgICAgIGJvdHRvbSwgYm90dG9tLAogICAgICAgICAgICBib3R0b20sIGJvdHRvbQogICAgICAgICkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gaXNTdGF0ZWZ1bCgpOiBCb29sZWFuID0gbm9ybWFsQ29sb3IgIT0gcHJlc3NlZENvbG9yCgogICAgb3ZlcnJpZGUgZnVuIG9uU3RhdGVDaGFuZ2Uoc3RhdGU6IEludEFycmF5KTogQm9vbGVhbiB7CiAgICAgICAgaWYgKCFpc1N0YXRlZnVsKSByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgbmV3UHJlc3NlZCA9IHN0YXRlLmFueSB7CiAgICAgICAgICAgIGl0ID09IGFuZHJvaWQuUi5hdHRyLnN0YXRlX3ByZXNzZWQgfHwgaXQgPT0gYW5kcm9pZC5SLmF0dHIuc3RhdGVfZm9jdXNlZAogICAgICAgIH0KICAgICAgICBpZiAocHJlc3NlZCAhPSBuZXdQcmVzc2VkKSB7CiAgICAgICAgICAgIHByZXNzZWQgPSBuZXdQcmVzc2VkCiAgICAgICAgICAgIGludmFsaWRhdGVTZWxmKCkKICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldEFscGhhKGFscGhhOiBJbnQpIHsKICAgICAgICBwYWludC5hbHBoYSA9IGFscGhhCiAgICAgICAgaW52YWxpZGF0ZVNlbGYoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRDb2xvckZpbHRlcihjb2xvckZpbHRlcjogQ29sb3JGaWx0ZXI/KSB7CiAgICAgICAgcGFpbnQuY29sb3JGaWx0ZXIgPSBjb2xvckZpbHRlcgogICAgICAgIGludmFsaWRhdGVTZWxmKCkKICAgIH0KCiAgICBARGVwcmVjYXRlZCgiRGVwcmVjYXRlZCBpbiBKYXZhIikKICAgIG92ZXJyaWRlIGZ1biBnZXRPcGFjaXR5KCk6IEludCA9IFBpeGVsRm9ybWF0LlRSQU5TTFVDRU5UCn0K
+package io.legado.app.lib.prefs
+
+import android.graphics.Canvas
+import android.graphics.ColorFilter
+import android.graphics.Paint
+import android.graphics.Path
+import android.graphics.PixelFormat
+import android.graphics.RectF
+import android.graphics.drawable.Drawable
+import androidx.annotation.ColorInt
+
+class PreferenceGroupBackgroundDrawable(
+    @ColorInt private val normalColor: Int,
+    @ColorInt private val pressedColor: Int,
+    @ColorInt private val dividerColor: Int,
+    private val radius: Float,
+    private val hasPrev: Boolean,
+    private val hasNext: Boolean,
+    private val dividerInset: Float,
+    private val panelImage: Drawable? = null,
+    private val panelImageKey: String? = null,
+    private val groupHeight: Int = 0,
+    private val offsetY: Int = 0,
+    @ColorInt private val borderColor: Int? = null,
+    private val borderWidth: Float = 1f
+) : Drawable() {
+
+    private val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+    private val path = Path()
+    private val rect = RectF()
+    private var pressed = false
+
+    fun hasSameConfig(
+        @ColorInt normalColor: Int,
+        @ColorInt pressedColor: Int,
+        @ColorInt dividerColor: Int,
+        radius: Float,
+        hasPrev: Boolean,
+        hasNext: Boolean,
+        dividerInset: Float,
+        panelImageKey: String?,
+        groupHeight: Int,
+        offsetY: Int,
+        @ColorInt borderColor: Int?,
+        borderWidth: Float
+    ): Boolean {
+        return this.normalColor == normalColor &&
+                this.pressedColor == pressedColor &&
+                this.dividerColor == dividerColor &&
+                this.radius == radius &&
+                this.hasPrev == hasPrev &&
+                this.hasNext == hasNext &&
+                this.dividerInset == dividerInset &&
+                this.panelImageKey == panelImageKey &&
+                this.groupHeight == groupHeight &&
+                this.offsetY == offsetY &&
+                this.borderColor == borderColor &&
+                this.borderWidth == borderWidth
+    }
+
+    override fun draw(canvas: Canvas) {
+        rect.set(bounds)
+        path.reset()
+        path.addRoundRect(rect, cornerRadii(), Path.Direction.CW)
+        paint.style = Paint.Style.FILL
+        paint.color = normalColor
+        canvas.drawPath(path, paint)
+        panelImage?.let {
+            it.bounds = bounds
+            it.draw(canvas)
+        }
+        if (pressed) {
+            paint.color = pressedColor
+            canvas.drawPath(path, paint)
+        }
+        borderColor?.let { color ->
+            paint.style = Paint.Style.STROKE
+            paint.strokeWidth = borderWidth
+            paint.color = color
+            canvas.drawPath(path, paint)
+            paint.style = Paint.Style.FILL
+        }
+        if (hasNext) {
+            paint.color = dividerColor
+            val y = bounds.bottom - 1f
+            canvas.drawLine(bounds.left + dividerInset, y, bounds.right - dividerInset, y, paint)
+        }
+    }
+
+    private fun cornerRadii(): FloatArray {
+        val top = if (hasPrev) 0f else radius
+        val bottom = if (hasNext) 0f else radius
+        return floatArrayOf(
+            top, top,
+            top, top,
+            bottom, bottom,
+            bottom, bottom
+        )
+    }
+
+    override fun isStateful(): Boolean = normalColor != pressedColor
+
+    override fun onStateChange(state: IntArray): Boolean {
+        if (!isStateful) return false
+        val newPressed = state.any {
+            it == android.R.attr.state_pressed || it == android.R.attr.state_focused
+        }
+        if (pressed != newPressed) {
+            pressed = newPressed
+            invalidateSelf()
+            return true
+        }
+        return false
+    }
+
+    override fun setAlpha(alpha: Int) {
+        paint.alpha = alpha
+        invalidateSelf()
+    }
+
+    override fun setColorFilter(colorFilter: ColorFilter?) {
+        paint.colorFilter = colorFilter
+        invalidateSelf()
+    }
+
+    @Deprecated("Deprecated in Java")
+    override fun getOpacity(): Int = PixelFormat.TRANSLUCENT
+}

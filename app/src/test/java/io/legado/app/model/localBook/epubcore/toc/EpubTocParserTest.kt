@@ -1,1 +1,87 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50b2MKCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlLkVwdWJBcmNoaXZlCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5wa2cuRXB1Yk1ldGFkYXRhCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5wa2cuRXB1YlBhY2thZ2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLnBrZy5FcHViUmVuZGl0aW9uCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LlRlc3QKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5SW5wdXRTdHJlYW0KCmNsYXNzIEVwdWJUb2NQYXJzZXJUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGBuYXYgZnJhZ21lbnRzIGFyZSBkZWNvZGVkIGZvciBET00gbG9va3VwYCgpIHsKICAgICAgICB2YWwgYXJjaGl2ZSA9IE1lbW9yeUFyY2hpdmUoCiAgICAgICAgICAgIG1hcE9mKAogICAgICAgICAgICAgICAgIk9QUy9uYXYueGh0bWwiIHRvICIiIgogICAgICAgICAgICAgICAgICAgIDxodG1sPjxib2R5PjxuYXYgZXB1Yjp0eXBlPSJ0b2MiPjxvbD4KICAgICAgICAgICAgICAgICAgICAgIDxsaT48YSBocmVmPSJ0ZXh0L2NoYXB0ZXIueGh0bWwjc2VjdGlvbiUyMDEiPlNlY3Rpb248L2E+PC9saT4KICAgICAgICAgICAgICAgICAgICA8L29sPjwvbmF2PjwvYm9keT48L2h0bWw+CiAgICAgICAgICAgICAgICAiIiIudHJpbUluZGVudCgpLnRvQnl0ZUFycmF5KCkKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICB2YWwgcGtnID0gRXB1YlBhY2thZ2UoCiAgICAgICAgICAgIG9wZlBhdGggPSAiT1BTL3BhY2thZ2Uub3BmIiwKICAgICAgICAgICAgbWV0YWRhdGEgPSBFcHViTWV0YWRhdGEobnVsbCwgbnVsbCwgbnVsbCwgbnVsbCksCiAgICAgICAgICAgIG1hbmlmZXN0ID0gZW1wdHlNYXAoKSwKICAgICAgICAgICAgc3BpbmUgPSBlbXB0eUxpc3QoKSwKICAgICAgICAgICAgbmF2SHJlZiA9ICJPUFMvbmF2LnhodG1sIiwKICAgICAgICAgICAgbmN4SHJlZiA9IG51bGwsCiAgICAgICAgICAgIGNvdmVySHJlZiA9IG51bGwsCiAgICAgICAgICAgIHJlbmRpdGlvbiA9IEVwdWJSZW5kaXRpb24oKSwKICAgICAgICAgICAgcGFnZVByb2dyZXNzaW9uRGlyZWN0aW9uID0gbnVsbAogICAgICAgICkKCiAgICAgICAgdmFsIGl0ZW0gPSBFcHViVG9jUGFyc2VyKCkucGFyc2UoYXJjaGl2ZSwgcGtnKS5zaW5nbGUoKQoKICAgICAgICBhc3NlcnRFcXVhbHMoIk9QUy90ZXh0L2NoYXB0ZXIueGh0bWwjc2VjdGlvbiUyMDEiLCBpdGVtLmhyZWYpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJzZWN0aW9uIDEiLCBpdGVtLmZyYWdtZW50KQogICAgICAgIGFzc2VydEVxdWFscyg4TCAqIDEwMjRMICogMTAyNEwsIGFyY2hpdmUucmVhZExpbWl0cy5nZXRWYWx1ZSgiT1BTL25hdi54aHRtbCIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG5hdiBiYXNlIGFuZCB4bWwgYmFzZSByZXNvbHZlIHRvIGNhbm9uaWNhbCBhcmNoaXZlIHBhdGhgKCkgewogICAgICAgIHZhbCBhcmNoaXZlID0gTWVtb3J5QXJjaGl2ZSgKICAgICAgICAgICAgbWFwT2YoCiAgICAgICAgICAgICAgICAiT1BTL05hdi9uYXYueGh0bWwiIHRvICIiIgogICAgICAgICAgICAgICAgICAgIDxodG1sPjxoZWFkPjxiYXNlIGhyZWY9Ii4uL0NvbnRlbnQvIi8+PC9oZWFkPjxib2R5PgogICAgICAgICAgICAgICAgICAgIDxuYXYgZXB1Yjp0eXBlPSJ0b2MiPjxvbD48bGkgeG1sOmJhc2U9IlRleHQvIj4KICAgICAgICAgICAgICAgICAgICAgIDxhIGhyZWY9ImNoYXB0ZXIueGh0bWwjc2VjdGlvbiUyMDEiPlNlY3Rpb248L2E+CiAgICAgICAgICAgICAgICAgICAgPC9saT48L29sPjwvbmF2PjwvYm9keT48L2h0bWw+CiAgICAgICAgICAgICAgICAiIiIudHJpbUluZGVudCgpLnRvQnl0ZUFycmF5KCksCiAgICAgICAgICAgICAgICAiT1BTL0NvbnRlbnQvVGV4dC9DaGFwdGVyLlhIVE1MIiB0byAiPGh0bWwvPiIudG9CeXRlQXJyYXkoKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIHZhbCBwa2cgPSBFcHViUGFja2FnZSgKICAgICAgICAgICAgb3BmUGF0aCA9ICJPUFMvcGFja2FnZS5vcGYiLAogICAgICAgICAgICBtZXRhZGF0YSA9IEVwdWJNZXRhZGF0YShudWxsLCBudWxsLCBudWxsLCBudWxsKSwKICAgICAgICAgICAgbWFuaWZlc3QgPSBlbXB0eU1hcCgpLAogICAgICAgICAgICBzcGluZSA9IGVtcHR5TGlzdCgpLAogICAgICAgICAgICBuYXZIcmVmID0gIk9QUy9OYXYvbmF2LnhodG1sIiwKICAgICAgICAgICAgbmN4SHJlZiA9IG51bGwsCiAgICAgICAgICAgIGNvdmVySHJlZiA9IG51bGwsCiAgICAgICAgICAgIHJlbmRpdGlvbiA9IEVwdWJSZW5kaXRpb24oKSwKICAgICAgICAgICAgcGFnZVByb2dyZXNzaW9uRGlyZWN0aW9uID0gbnVsbAogICAgICAgICkKCiAgICAgICAgdmFsIGl0ZW0gPSBFcHViVG9jUGFyc2VyKCkucGFyc2UoYXJjaGl2ZSwgcGtnKS5zaW5nbGUoKQoKICAgICAgICBhc3NlcnRFcXVhbHMoIk9QUy9Db250ZW50L1RleHQvQ2hhcHRlci5YSFRNTCNzZWN0aW9uJTIwMSIsIGl0ZW0uaHJlZikKICAgICAgICBhc3NlcnRFcXVhbHMoInNlY3Rpb24gMSIsIGl0ZW0uZnJhZ21lbnQpCiAgICB9CgogICAgcHJpdmF0ZSBjbGFzcyBNZW1vcnlBcmNoaXZlKHByaXZhdGUgdmFsIGVudHJpZXM6IE1hcDxTdHJpbmcsIEJ5dGVBcnJheT4pIDogRXB1YkFyY2hpdmUgewogICAgICAgIHZhbCByZWFkTGltaXRzID0gaGFzaE1hcE9mPFN0cmluZywgTG9uZz4oKQoKICAgICAgICBvdmVycmlkZSBmdW4gZXhpc3RzKHBhdGg6IFN0cmluZyk6IEJvb2xlYW4gPSBlbnRyaWVzLmNvbnRhaW5zS2V5KHBhdGgpCiAgICAgICAgb3ZlcnJpZGUgZnVuIGxpc3QoKTogTGlzdDxTdHJpbmc+ID0gZW50cmllcy5rZXlzLnRvTGlzdCgpCiAgICAgICAgb3ZlcnJpZGUgZnVuIHJlYWRCeXRlcyhwYXRoOiBTdHJpbmcsIG1heEJ5dGVzOiBMb25nKTogQnl0ZUFycmF5IHsKICAgICAgICAgICAgcmVhZExpbWl0c1twYXRoXSA9IG1heEJ5dGVzCiAgICAgICAgICAgIHJldHVybiBlbnRyaWVzLmdldFZhbHVlKHBhdGgpCiAgICAgICAgfQogICAgICAgIG92ZXJyaWRlIGZ1biBlbnRyeVNpemUocGF0aDogU3RyaW5nKTogTG9uZz8gPSBlbnRyaWVzW3BhdGhdPy5zaXplPy50b0xvbmcoKQogICAgICAgIG92ZXJyaWRlIGZ1biBvcGVuU3RyZWFtKHBhdGg6IFN0cmluZykgPSBCeXRlQXJyYXlJbnB1dFN0cmVhbShlbnRyaWVzLmdldFZhbHVlKHBhdGgpKQogICAgICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpID0gVW5pdAogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.toc
+
+import io.legado.app.model.localBook.epubcore.archive.EpubArchive
+import io.legado.app.model.localBook.epubcore.pkg.EpubMetadata
+import io.legado.app.model.localBook.epubcore.pkg.EpubPackage
+import io.legado.app.model.localBook.epubcore.pkg.EpubRendition
+import org.junit.Assert.assertEquals
+import org.junit.Test
+import java.io.ByteArrayInputStream
+
+class EpubTocParserTest {
+
+    @Test
+    fun `nav fragments are decoded for DOM lookup`() {
+        val archive = MemoryArchive(
+            mapOf(
+                "OPS/nav.xhtml" to """
+                    <html><body><nav epub:type="toc"><ol>
+                      <li><a href="text/chapter.xhtml#section%201">Section</a></li>
+                    </ol></nav></body></html>
+                """.trimIndent().toByteArray()
+            )
+        )
+        val pkg = EpubPackage(
+            opfPath = "OPS/package.opf",
+            metadata = EpubMetadata(null, null, null, null),
+            manifest = emptyMap(),
+            spine = emptyList(),
+            navHref = "OPS/nav.xhtml",
+            ncxHref = null,
+            coverHref = null,
+            rendition = EpubRendition(),
+            pageProgressionDirection = null
+        )
+
+        val item = EpubTocParser().parse(archive, pkg).single()
+
+        assertEquals("OPS/text/chapter.xhtml#section%201", item.href)
+        assertEquals("section 1", item.fragment)
+        assertEquals(8L * 1024L * 1024L, archive.readLimits.getValue("OPS/nav.xhtml"))
+    }
+
+    @Test
+    fun `nav base and xml base resolve to canonical archive path`() {
+        val archive = MemoryArchive(
+            mapOf(
+                "OPS/Nav/nav.xhtml" to """
+                    <html><head><base href="../Content/"/></head><body>
+                    <nav epub:type="toc"><ol><li xml:base="Text/">
+                      <a href="chapter.xhtml#section%201">Section</a>
+                    </li></ol></nav></body></html>
+                """.trimIndent().toByteArray(),
+                "OPS/Content/Text/Chapter.XHTML" to "<html/>".toByteArray()
+            )
+        )
+        val pkg = EpubPackage(
+            opfPath = "OPS/package.opf",
+            metadata = EpubMetadata(null, null, null, null),
+            manifest = emptyMap(),
+            spine = emptyList(),
+            navHref = "OPS/Nav/nav.xhtml",
+            ncxHref = null,
+            coverHref = null,
+            rendition = EpubRendition(),
+            pageProgressionDirection = null
+        )
+
+        val item = EpubTocParser().parse(archive, pkg).single()
+
+        assertEquals("OPS/Content/Text/Chapter.XHTML#section%201", item.href)
+        assertEquals("section 1", item.fragment)
+    }
+
+    private class MemoryArchive(private val entries: Map<String, ByteArray>) : EpubArchive {
+        val readLimits = hashMapOf<String, Long>()
+
+        override fun exists(path: String): Boolean = entries.containsKey(path)
+        override fun list(): List<String> = entries.keys.toList()
+        override fun readBytes(path: String, maxBytes: Long): ByteArray {
+            readLimits[path] = maxBytes
+            return entries.getValue(path)
+        }
+        override fun entrySize(path: String): Long? = entries[path]?.size?.toLong()
+        override fun openStream(path: String) = ByteArrayInputStream(entries.getValue(path))
+        override fun close() = Unit
+    }
+}

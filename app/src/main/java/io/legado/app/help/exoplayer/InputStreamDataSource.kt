@@ -1,1 +1,81 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZXhvcGxheWVyCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuY29tbW9uLkMKaW1wb3J0IGFuZHJvaWR4Lm1lZGlhMy5kYXRhc291cmNlLkJhc2VEYXRhU291cmNlCmltcG9ydCBhbmRyb2lkeC5tZWRpYTMuZGF0YXNvdXJjZS5EYXRhU3BlYwppbXBvcnQgamF2YS5pby5FT0ZFeGNlcHRpb24KaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKCkBTdXBwcmVzc0xpbnQoIlVuc2FmZU9wdEluVXNhZ2VFcnJvciIpCmNsYXNzIElucHV0U3RyZWFtRGF0YVNvdXJjZShwcml2YXRlIHZhbCBzdXBwbGllcjogKCkgLT4gSW5wdXRTdHJlYW0pIDogQmFzZURhdGFTb3VyY2UoZmFsc2UpIHsKICAgIHByaXZhdGUgdmFyIGRhdGFTcGVjOiBEYXRhU3BlYz8gPSBudWxsCiAgICBwcml2YXRlIHZhciBieXRlc1JlbWFpbmluZzogTG9uZyA9IDAKICAgIHByaXZhdGUgdmFyIG9wZW5lZCA9IGZhbHNlCiAgICBwcml2YXRlIHZhbCBpbnB1dFN0cmVhbSBieSBsYXp5IHsKICAgICAgICBzdXBwbGllci5pbnZva2UoKQogICAgfQoKICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgb3ZlcnJpZGUgZnVuIG9wZW4oZGF0YVNwZWM6IERhdGFTcGVjKTogTG9uZyB7CiAgICAgICAgdGhpcy5kYXRhU3BlYyA9IGRhdGFTcGVjCiAgICAgICAgdHJhbnNmZXJJbml0aWFsaXppbmcoZGF0YVNwZWMpCgogICAgICAgIGlucHV0U3RyZWFtLnNraXAoZGF0YVNwZWMucG9zaXRpb24pCgogICAgICAgIGJ5dGVzUmVtYWluaW5nID0gZGF0YVNwZWMubGVuZ3RoCgogICAgICAgIG9wZW5lZCA9IHRydWUKICAgICAgICB0cmFuc2ZlclN0YXJ0ZWQoZGF0YVNwZWMpCiAgICAgICAgcmV0dXJuIGJ5dGVzUmVtYWluaW5nCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldFVyaSgpOiBVcmk/ID0gZGF0YVNwZWM/LnVyaQoKICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgb3ZlcnJpZGUgZnVuIHJlYWQoYnVmZmVyOiBCeXRlQXJyYXksIG9mZnNldDogSW50LCByZWFkTGVuZ3RoOiBJbnQpOiBJbnQgewogICAgICAgIGlmIChyZWFkTGVuZ3RoID09IDApIHsKICAgICAgICAgICAgcmV0dXJuIDAKICAgICAgICB9IGVsc2UgaWYgKGJ5dGVzUmVtYWluaW5nID09IDBMKSB7CiAgICAgICAgICAgIHJldHVybiBDLlJFU1VMVF9FTkRfT0ZfSU5QVVQKICAgICAgICB9CgogICAgICAgIHZhbCBieXRlc1RvUmVhZCA9CiAgICAgICAgICAgIGlmIChieXRlc1JlbWFpbmluZyA9PSBDLkxFTkdUSF9VTlNFVC50b0xvbmcoKSkgcmVhZExlbmd0aAogICAgICAgICAgICBlbHNlIG1pbihieXRlc1JlbWFpbmluZywgcmVhZExlbmd0aC50b0xvbmcoKSkudG9JbnQoKQoKICAgICAgICB2YWwgYnl0ZXNSZWFkID0gaW5wdXRTdHJlYW0ucmVhZChidWZmZXIsIG9mZnNldCwgYnl0ZXNUb1JlYWQpCgogICAgICAgIGlmIChieXRlc1JlYWQgPT0gLTEpIHsKICAgICAgICAgICAgaWYgKGJ5dGVzUmVtYWluaW5nICE9IEMuTEVOR1RIX1VOU0VULnRvTG9uZygpKSB7CiAgICAgICAgICAgICAgICAvLyBFbmQgb2Ygc3RyZWFtIHJlYWNoZWQgaGF2aW5nIG5vdCByZWFkIHN1ZmZpY2llbnQgZGF0YS4KICAgICAgICAgICAgICAgIHRocm93IEVPRkV4Y2VwdGlvbigpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIEMuUkVTVUxUX0VORF9PRl9JTlBVVAogICAgICAgIH0KCiAgICAgICAgaWYgKGJ5dGVzUmVtYWluaW5nICE9IEMuTEVOR1RIX1VOU0VULnRvTG9uZygpKSB7CiAgICAgICAgICAgIGJ5dGVzUmVtYWluaW5nIC09IGJ5dGVzUmVhZC50b0xvbmcoKQogICAgICAgICAgICBieXRlc1RyYW5zZmVycmVkKGJ5dGVzUmVhZCkKICAgICAgICB9CgogICAgICAgIHJldHVybiBieXRlc1JlYWQKICAgIH0KCiAgICBAVGhyb3dzKElPRXhjZXB0aW9uOjpjbGFzcykKICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpIHsKICAgICAgICBpZiAoIW9wZW5lZCkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgaW5wdXRTdHJlYW0uY2xvc2UoKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIG9wZW5lZCA9IGZhbHNlCiAgICAgICAgICAgIHRyYW5zZmVyRW5kZWQoKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.help.exoplayer
+
+import android.annotation.SuppressLint
+import android.net.Uri
+import androidx.media3.common.C
+import androidx.media3.datasource.BaseDataSource
+import androidx.media3.datasource.DataSpec
+import java.io.EOFException
+import java.io.IOException
+import java.io.InputStream
+import kotlin.math.min
+
+
+@SuppressLint("UnsafeOptInUsageError")
+class InputStreamDataSource(private val supplier: () -> InputStream) : BaseDataSource(false) {
+    private var dataSpec: DataSpec? = null
+    private var bytesRemaining: Long = 0
+    private var opened = false
+    private val inputStream by lazy {
+        supplier.invoke()
+    }
+
+    @Throws(IOException::class)
+    override fun open(dataSpec: DataSpec): Long {
+        this.dataSpec = dataSpec
+        transferInitializing(dataSpec)
+
+        inputStream.skip(dataSpec.position)
+
+        bytesRemaining = dataSpec.length
+
+        opened = true
+        transferStarted(dataSpec)
+        return bytesRemaining
+    }
+
+    override fun getUri(): Uri? = dataSpec?.uri
+
+    @Throws(IOException::class)
+    override fun read(buffer: ByteArray, offset: Int, readLength: Int): Int {
+        if (readLength == 0) {
+            return 0
+        } else if (bytesRemaining == 0L) {
+            return C.RESULT_END_OF_INPUT
+        }
+
+        val bytesToRead =
+            if (bytesRemaining == C.LENGTH_UNSET.toLong()) readLength
+            else min(bytesRemaining, readLength.toLong()).toInt()
+
+        val bytesRead = inputStream.read(buffer, offset, bytesToRead)
+
+        if (bytesRead == -1) {
+            if (bytesRemaining != C.LENGTH_UNSET.toLong()) {
+                // End of stream reached having not read sufficient data.
+                throw EOFException()
+            }
+            return C.RESULT_END_OF_INPUT
+        }
+
+        if (bytesRemaining != C.LENGTH_UNSET.toLong()) {
+            bytesRemaining -= bytesRead.toLong()
+            bytesTransferred(bytesRead)
+        }
+
+        return bytesRead
+    }
+
+    @Throws(IOException::class)
+    override fun close() {
+        if (!opened) {
+            return
+        }
+        try {
+            inputStream.close()
+        } finally {
+            opened = false
+            transferEnded()
+        }
+    }
+}

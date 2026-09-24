@@ -1,1 +1,98 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGFuZHJvaWR4LnByZWZlcmVuY2UuUHJlZmVyZW5jZVNjcmVlbiB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICB4bWxuczphcHA9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMtYXV0byI+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlNlZWtCYXJQcmVmZXJlbmNlCiAgICAgICAgYW5kcm9pZDpjbGlja2FibGU9ImZhbHNlIgogICAgICAgIGFuZHJvaWQ6ZGVmYXVsdFZhbHVlPSI1MDAiCiAgICAgICAgYW5kcm9pZDprZXk9IndlbGNvbWVTaG93VGltZSIKICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IkBzdHJpbmcvd2VsY29tZV9zaG93X3RpbWVfc3VtbWFyeSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3dlbGNvbWVfc2hvd190aW1lIgogICAgICAgIGFwcDpNYXhWYWx1ZT0iODAwIgogICAgICAgIGFwcDpNaW5WYWx1ZT0iMCIKICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQWJvdmU9ImZhbHNlIgogICAgICAgIGFwcDphbGxvd0RpdmlkZXJCZWxvdz0iZmFsc2UiCiAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIKICAgICAgICBhcHA6c2VsZWN0YWJsZT0iZmFsc2UiIC8+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlN3aXRjaFByZWZlcmVuY2UKICAgICAgICBhbmRyb2lkOmRlZmF1bHRWYWx1ZT0iZmFsc2UiCiAgICAgICAgYW5kcm9pZDprZXk9ImN1c3RvbVdlbGNvbWUiCiAgICAgICAgYW5kcm9pZDpzdW1tYXJ5PSJAc3RyaW5nL2N1c3RvbV93ZWxjb21lX3N1bW1hcnkiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9jdXN0b21fd2VsY29tZSIKICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQWJvdmU9ImZhbHNlIgogICAgICAgIGFwcDphbGxvd0RpdmlkZXJCZWxvdz0iZmFsc2UiCiAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZUNhdGVnb3J5CiAgICAgICAgYW5kcm9pZDprZXk9ImRheVRoZW1lQ2F0ZWdvcnkiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9kYXkiCiAgICAgICAgYXBwOmFsbG93RGl2aWRlckFib3ZlPSJ0cnVlIgogICAgICAgIGFwcDphbGxvd0RpdmlkZXJCZWxvdz0iZmFsc2UiCiAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIKICAgICAgICBhcHA6bGF5b3V0PSJAbGF5b3V0L3ZpZXdfcHJlZmVyZW5jZV9jYXRlZ29yeSI+CgogICAgICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlCiAgICAgICAgICAgIGFuZHJvaWQ6a2V5PSJ3ZWxjb21lSW1hZ2VQYXRoIgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2JhY2tncm91bmRfaW1hZ2UiCiAgICAgICAgICAgIGFwcDphbGxvd0RpdmlkZXJBYm92ZT0iZmFsc2UiCiAgICAgICAgICAgIGFwcDphbGxvd0RpdmlkZXJCZWxvdz0iZmFsc2UiCiAgICAgICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiIC8+CgogICAgICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5Td2l0Y2hQcmVmZXJlbmNlCiAgICAgICAgICAgIGFuZHJvaWQ6ZGVmYXVsdFZhbHVlPSJ0cnVlIgogICAgICAgICAgICBhbmRyb2lkOmtleT0id2VsY29tZVNob3dUZXh0IgogICAgICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IkBzdHJpbmcvd2VsY29tZV90ZXh0IgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3Nob3dfd2VsY29tZV90ZXh0IgogICAgICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQWJvdmU9ImZhbHNlIgogICAgICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQmVsb3c9ImZhbHNlIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuU3dpdGNoUHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmRlZmF1bHRWYWx1ZT0idHJ1ZSIKICAgICAgICAgICAgYW5kcm9pZDprZXk9IndlbGNvbWVTaG93SWNvbiIKICAgICAgICAgICAgYW5kcm9pZDpzdW1tYXJ5PSJAc3RyaW5nL3Nob3dfZGVmYXVsdF9ib29rX2ljb24iCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvc2hvd19pY29uIgogICAgICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQWJvdmU9ImZhbHNlIgogICAgICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQmVsb3c9ImZhbHNlIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgIDwvaW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZUNhdGVnb3J5PgoKICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlQ2F0ZWdvcnkKICAgICAgICBhbmRyb2lkOmtleT0ibmlnaHRUaGVtZUNhdGVnb3J5IgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvbmlnaHQiCiAgICAgICAgYXBwOmFsbG93RGl2aWRlckFib3ZlPSJ0cnVlIgogICAgICAgIGFwcDphbGxvd0RpdmlkZXJCZWxvdz0iZmFsc2UiCiAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIKICAgICAgICBhcHA6bGF5b3V0PSJAbGF5b3V0L3ZpZXdfcHJlZmVyZW5jZV9jYXRlZ29yeSI+CgogICAgICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlCiAgICAgICAgICAgIGFuZHJvaWQ6a2V5PSJ3ZWxjb21lSW1hZ2VQYXRoRGFyayIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9iYWNrZ3JvdW5kX2ltYWdlIgogICAgICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQWJvdmU9ImZhbHNlIgogICAgICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQmVsb3c9ImZhbHNlIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuU3dpdGNoUHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmRlZmF1bHRWYWx1ZT0idHJ1ZSIKICAgICAgICAgICAgYW5kcm9pZDprZXk9IndlbGNvbWVTaG93VGV4dERhcmsiCiAgICAgICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iQHN0cmluZy93ZWxjb21lX3RleHQiCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvc2hvd193ZWxjb21lX3RleHQiCiAgICAgICAgICAgIGFwcDphbGxvd0RpdmlkZXJBYm92ZT0iZmFsc2UiCiAgICAgICAgICAgIGFwcDphbGxvd0RpdmlkZXJCZWxvdz0iZmFsc2UiCiAgICAgICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiIC8+CgogICAgICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5Td2l0Y2hQcmVmZXJlbmNlCiAgICAgICAgICAgIGFuZHJvaWQ6ZGVmYXVsdFZhbHVlPSJ0cnVlIgogICAgICAgICAgICBhbmRyb2lkOmtleT0id2VsY29tZVNob3dJY29uRGFyayIKICAgICAgICAgICAgYW5kcm9pZDpzdW1tYXJ5PSJAc3RyaW5nL3Nob3dfZGVmYXVsdF9ib29rX2ljb24iCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvc2hvd19pY29uIgogICAgICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQWJvdmU9ImZhbHNlIgogICAgICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQmVsb3c9ImZhbHNlIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgIDwvaW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZUNhdGVnb3J5PgoKCjwvYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlU2NyZWVuPg==
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <io.legado.app.lib.prefs.SeekBarPreference
+        android:clickable="false"
+        android:defaultValue="500"
+        android:key="welcomeShowTime"
+        android:summary="@string/welcome_show_time_summary"
+        android:title="@string/welcome_show_time"
+        app:MaxValue="800"
+        app:MinValue="0"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false"
+        app:selectable="false" />
+
+    <io.legado.app.lib.prefs.SwitchPreference
+        android:defaultValue="false"
+        android:key="customWelcome"
+        android:summary="@string/custom_welcome_summary"
+        android:title="@string/custom_welcome"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.PreferenceCategory
+        android:key="dayThemeCategory"
+        android:title="@string/day"
+        app:allowDividerAbove="true"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false"
+        app:layout="@layout/view_preference_category">
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="welcomeImagePath"
+            android:title="@string/background_image"
+            app:allowDividerAbove="false"
+            app:allowDividerBelow="false"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.SwitchPreference
+            android:defaultValue="true"
+            android:key="welcomeShowText"
+            android:summary="@string/welcome_text"
+            android:title="@string/show_welcome_text"
+            app:allowDividerAbove="false"
+            app:allowDividerBelow="false"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.SwitchPreference
+            android:defaultValue="true"
+            android:key="welcomeShowIcon"
+            android:summary="@string/show_default_book_icon"
+            android:title="@string/show_icon"
+            app:allowDividerAbove="false"
+            app:allowDividerBelow="false"
+            app:iconSpaceReserved="false" />
+
+    </io.legado.app.lib.prefs.PreferenceCategory>
+
+    <io.legado.app.lib.prefs.PreferenceCategory
+        android:key="nightThemeCategory"
+        android:title="@string/night"
+        app:allowDividerAbove="true"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false"
+        app:layout="@layout/view_preference_category">
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="welcomeImagePathDark"
+            android:title="@string/background_image"
+            app:allowDividerAbove="false"
+            app:allowDividerBelow="false"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.SwitchPreference
+            android:defaultValue="true"
+            android:key="welcomeShowTextDark"
+            android:summary="@string/welcome_text"
+            android:title="@string/show_welcome_text"
+            app:allowDividerAbove="false"
+            app:allowDividerBelow="false"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.SwitchPreference
+            android:defaultValue="true"
+            android:key="welcomeShowIconDark"
+            android:summary="@string/show_default_book_icon"
+            android:title="@string/show_icon"
+            app:allowDividerAbove="false"
+            app:allowDividerBelow="false"
+            app:iconSpaceReserved="false" />
+
+    </io.legado.app.lib.prefs.PreferenceCategory>
+
+
+</androidx.preference.PreferenceScreen>

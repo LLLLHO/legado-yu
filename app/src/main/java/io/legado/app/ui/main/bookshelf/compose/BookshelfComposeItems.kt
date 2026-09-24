@@ -1,1 +1,263 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4uYm9va3NoZWxmLmNvbXBvc2UKCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uRXhwZXJpbWVudGFsRm91bmRhdGlvbkFwaQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5jb21iaW5lZENsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQud2lkdGhJbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLkNpcmNsZVNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DaXJjdWxhclByb2dyZXNzSW5kaWNhdG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmNsaXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250RmFtaWx5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9udC5Gb250V2VpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dEFsaWduCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuc3R5bGUuVGV4dE92ZXJmbG93CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAppbXBvcnQgYW5kcm9pZHguZnJhZ21lbnQuYXBwLkZyYWdtZW50CmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTGlmZWN5Y2xlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLkJvb2tTaGVsZkRpc3BsYXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rR3JvdXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLkJvb2tUYWdIZWxwZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hY2NlbnRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUucmVtZW1iZXJUaGVtZVVpUGFsZXR0ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudGl0bGVUeXBlZmFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudGl0bGVUZXh0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9UaW1lQWdvCgpzZWFsZWQgaW50ZXJmYWNlIEJvb2tzaGVsZkl0ZW1VaSB7CiAgICB2YWwga2V5OiBTdHJpbmcKICAgIHZhbCBjb250ZW50VHlwZTogU3RyaW5nCn0KCmRhdGEgY2xhc3MgQm9va3NoZWxmRm9sZGVySXRlbVVpKAogICAgdmFsIGdyb3VwOiBCb29rR3JvdXAKKSA6IEJvb2tzaGVsZkl0ZW1VaSB7CiAgICBvdmVycmlkZSB2YWwga2V5OiBTdHJpbmcgPSAiZm9sZGVyOiR7Z3JvdXAuZ3JvdXBJZH0iCiAgICBvdmVycmlkZSB2YWwgY29udGVudFR5cGU6IFN0cmluZyA9ICJmb2xkZXIiCn0KCmRhdGEgY2xhc3MgQm9va3NoZWxmQm9va0l0ZW1VaSgKICAgIHZhbCBkaXNwbGF5OiBCb29rU2hlbGZEaXNwbGF5LAogICAgdmFsIGlzVXBkYXRpbmc6IEJvb2xlYW4sCiAgICB2YWwgdW5yZWFkQ291bnQ6IEludCwKICAgIHZhbCBoYXNOZXdDaGFwdGVyOiBCb29sZWFuLAogICAgdmFsIHRhZ3M6IExpc3Q8U3RyaW5nPiwKICAgIHZhbCBsYXN0VXBkYXRlVGV4dDogU3RyaW5nPwopIDogQm9va3NoZWxmSXRlbVVpIHsKICAgIG92ZXJyaWRlIHZhbCBrZXk6IFN0cmluZyA9ICJib29rOiR7ZGlzcGxheS5ib29rVXJsfSIKICAgIG92ZXJyaWRlIHZhbCBjb250ZW50VHlwZTogU3RyaW5nID0gImJvb2siCn0KCmZ1biBidWlsZEJvb2tzaGVsZkl0ZW1zKAogICAgZ3JvdXBzOiBMaXN0PEJvb2tHcm91cD4sCiAgICBib29rczogTGlzdDxCb29rU2hlbGZEaXNwbGF5PiwKICAgIGlzUm9vdEdyb3VwOiBCb29sZWFuLAogICAgZ3JvdXBJZDogTG9uZywKICAgIGlzVXBkYXRpbmc6IChTdHJpbmcpIC0+IEJvb2xlYW4KKTogTGlzdDxCb29rc2hlbGZJdGVtVWk+IHsKICAgIHZhbCBjb25maWd1cmVkVGFncyA9IEFwcENvbmZpZy5ib29rc2hlbGZHcm91cFRhZ3NbZ3JvdXBJZF0ub3JFbXB0eSgpCiAgICB2YWwgaGlkZGVuVGFncyA9IEFwcENvbmZpZy5ib29rc2hlbGZIaWRkZW5UYWdzW2dyb3VwSWRdLm9yRW1wdHkoKQogICAgdmFsIGJvb2tJdGVtcyA9IGJvb2tzLm1hcCB7IGJvb2sgLT4KICAgICAgICBCb29rc2hlbGZCb29rSXRlbVVpKAogICAgICAgICAgICBkaXNwbGF5ID0gYm9vaywKICAgICAgICAgICAgaXNVcGRhdGluZyA9ICFib29rLmlzTG9jYWwgJiYgaXNVcGRhdGluZyhib29rLmJvb2tVcmwpLAogICAgICAgICAgICB1bnJlYWRDb3VudCA9IGJvb2suZ2V0VW5yZWFkQ2hhcHRlck51bSgpLAogICAgICAgICAgICBoYXNOZXdDaGFwdGVyID0gYm9vay5sYXN0Q2hlY2tDb3VudCA+IDAsCiAgICAgICAgICAgIHRhZ3MgPSBib29rLmRpc3BsYXlVc2VyVGFncyhjb25maWd1cmVkVGFncywgaGlkZGVuVGFncykKICAgICAgICAgICAgICAgIC50YWtlKDQpLAogICAgICAgICAgICBsYXN0VXBkYXRlVGV4dCA9IGlmIChBcHBDb25maWcuc2hvd0xhc3RVcGRhdGVUaW1lICYmICFib29rLmlzTG9jYWwpIHsKICAgICAgICAgICAgICAgIGJvb2subGF0ZXN0Q2hhcHRlclRpbWUudG9UaW1lQWdvKCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KICAgIGlmICghaXNSb290R3JvdXApIHsKICAgICAgICByZXR1cm4gYm9va0l0ZW1zCiAgICB9CiAgICByZXR1cm4gZ3JvdXBzLm1hcCg6OkJvb2tzaGVsZkZvbGRlckl0ZW1VaSkgKyBib29rSXRlbXMKfQoKcHJpdmF0ZSBmdW4gQm9va1NoZWxmRGlzcGxheS5kaXNwbGF5VXNlclRhZ3MoCiAgICBjb25maWd1cmVkVGFnczogTGlzdDxTdHJpbmc+LAogICAgaGlkZGVuVGFnczogU2V0PFN0cmluZz4KKTogTGlzdDxTdHJpbmc+IHsKICAgIHZhbCB1c2VyVGFncyA9IEJvb2tUYWdIZWxwZXIucGFyc2UoY3VzdG9tVGFnKQogICAgdmFsIHZpc2libGVDb25maWd1cmVkVGFncyA9IGNvbmZpZ3VyZWRUYWdzCiAgICAgICAgLmZpbHRlck5vdCB7IGNvbmZpZ3VyZWQgLT4gaGlkZGVuVGFncy5hbnkgeyBpdC5lcXVhbHMoY29uZmlndXJlZCwgaWdub3JlQ2FzZSA9IHRydWUpIH0gfQogICAgdmFsIGNhbmRpZGF0ZVRhZ3MgPSB2aXNpYmxlQ29uZmlndXJlZFRhZ3MuaWZFbXB0eSB7IHVzZXJUYWdzIH0KICAgIHJldHVybiBjYW5kaWRhdGVUYWdzLmZpbHRlciB7IGNhbmRpZGF0ZSAtPgogICAgICAgIHVzZXJUYWdzLmFueSB7IGl0LmVxdWFscyhjYW5kaWRhdGUsIGlnbm9yZUNhc2UgPSB0cnVlKSB9CiAgICB9LmRpc3RpbmN0QnkgeyBpdC5sb3dlcmNhc2UoKSB9Cn0KCmZ1biB1cGRhdGVCb29rc2hlbGZJdGVtVXBkYXRpbmcoCiAgICBpdGVtczogTGlzdDxCb29rc2hlbGZJdGVtVWk+LAogICAgYm9va1VybDogU3RyaW5nLAogICAgaXNVcGRhdGluZzogKFN0cmluZykgLT4gQm9vbGVhbgopOiBMaXN0PEJvb2tzaGVsZkl0ZW1VaT4gewogICAgdmFyIGNoYW5nZWQgPSBmYWxzZQogICAgdmFsIHVwZGF0ZWRJdGVtcyA9IGl0ZW1zLm1hcCB7IGl0ZW0gLT4KICAgICAgICBpZiAoaXRlbSBpcyBCb29rc2hlbGZCb29rSXRlbVVpICYmIGl0ZW0uZGlzcGxheS5ib29rVXJsID09IGJvb2tVcmwpIHsKICAgICAgICAgICAgdmFsIG5leHRVcGRhdGluZyA9ICFpdGVtLmRpc3BsYXkuaXNMb2NhbCAmJiBpc1VwZGF0aW5nKGJvb2tVcmwpCiAgICAgICAgICAgIGlmIChuZXh0VXBkYXRpbmcgIT0gaXRlbS5pc1VwZGF0aW5nKSB7CiAgICAgICAgICAgICAgICBjaGFuZ2VkID0gdHJ1ZQogICAgICAgICAgICAgICAgaXRlbS5jb3B5KGlzVXBkYXRpbmcgPSBuZXh0VXBkYXRpbmcpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBpdGVtCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBpdGVtCiAgICAgICAgfQogICAgfQogICAgcmV0dXJuIGlmIChjaGFuZ2VkKSB1cGRhdGVkSXRlbXMgZWxzZSBpdGVtcwp9CgpAT3B0SW4oRXhwZXJpbWVudGFsRm91bmRhdGlvbkFwaTo6Y2xhc3MpCkBDb21wb3NhYmxlCmZ1biBCb29rc2hlbGZHcmlkSXRlbSgKICAgIGl0ZW06IEJvb2tzaGVsZkl0ZW1VaSwKICAgIG1vZGlmaWVyOiBNb2RpZmllciA9IE1vZGlmaWVyLAogICAgZnJhZ21lbnQ6IEZyYWdtZW50PyA9IG51bGwsCiAgICBsaWZlY3ljbGU6IExpZmVjeWNsZT8gPSBudWxsLAogICAgb25DbGljazogKEJvb2tzaGVsZkl0ZW1VaSkgLT4gVW5pdCwKICAgIG9uTG9uZ0NsaWNrOiAoQm9va3NoZWxmSXRlbVVpKSAtPiBVbml0CikgewogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudAogICAgdmFsIHRoZW1lU2lnbmF0dXJlID0gcmVtZW1iZXJUaGVtZVVpUGFsZXR0ZSgpLnNpZ25hdHVyZQogICAgdmFsIHNob3dCb29rTmFtZSA9IEFwcENvbmZpZy5zaG93Qm9va25hbWUKICAgIHZhbCB0aXRsZUZvbnRGYW1pbHkgPSByZW1lbWJlcihjb250ZXh0LCB0aGVtZVNpZ25hdHVyZSkgewogICAgICAgIEZvbnRGYW1pbHkoY29udGV4dC50aXRsZVR5cGVmYWNlKCkpCiAgICB9CiAgICB2YWwgdGl0bGVDb2xvckFyZ2IgPSBjb250ZXh0LnRpdGxlVGV4dENvbG9yCiAgICB2YWwgdGl0bGVDb2xvciA9IHJlbWVtYmVyKGNvbnRleHQsIHRoZW1lU2lnbmF0dXJlLCB0aXRsZUNvbG9yQXJnYikgewogICAgICAgIENvbG9yKHRpdGxlQ29sb3JBcmdiKQogICAgfQogICAgQ29sdW1uKAogICAgICAgIG1vZGlmaWVyID0gbW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgIC5jb21iaW5lZENsaWNrYWJsZSgKICAgICAgICAgICAgICAgIG9uQ2xpY2sgPSB7IG9uQ2xpY2soaXRlbSkgfSwKICAgICAgICAgICAgICAgIG9uTG9uZ0NsaWNrID0geyBvbkxvbmdDbGljayhpdGVtKSB9CiAgICAgICAgICAgICkKICAgICAgICAgICAgLnBhZGRpbmcoNC5kcCksCiAgICAgICAgaG9yaXpvbnRhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJIb3Jpem9udGFsbHkKICAgICkgewogICAgICAgIEJveCgKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgICAgICAuY2xpcChSb3VuZGVkQ29ybmVyU2hhcGUoNC5kcCkpLAogICAgICAgICAgICBjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LlRvcEVuZAogICAgICAgICkgewogICAgICAgICAgICBCb29rc2hlbGZDb3ZlcigKICAgICAgICAgICAgICAgIGl0ZW0gPSBpdGVtLAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgICAgIGZyYWdtZW50ID0gZnJhZ21lbnQsCiAgICAgICAgICAgICAgICBsaWZlY3ljbGUgPSBsaWZlY3ljbGUKICAgICAgICAgICAgKQogICAgICAgICAgICBpZiAoaXRlbSBpcyBCb29rc2hlbGZCb29rSXRlbVVpKSB7CiAgICAgICAgICAgICAgICBCb29rc2hlbGZTdGF0dXNCYWRnZShpdGVtKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChzaG93Qm9va05hbWUgPT0gMikgewogICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gaXRlbS5kaXNwbGF5TmFtZSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgICAgIC5hbGlnbihBbGlnbm1lbnQuQm90dG9tU3RhcnQpCiAgICAgICAgICAgICAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAgICAgICAgICAgICAucGFkZGluZyhob3Jpem9udGFsID0gNi5kcCwgdmVydGljYWwgPSA2LmRwKSwKICAgICAgICAgICAgICAgICAgICBjb2xvciA9IENvbG9yLldoaXRlLAogICAgICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTIuc3AsCiAgICAgICAgICAgICAgICAgICAgZm9udEZhbWlseSA9IHRpdGxlRm9udEZhbWlseSwKICAgICAgICAgICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5NZWRpdW0sCiAgICAgICAgICAgICAgICAgICAgbWF4TGluZXMgPSAyLAogICAgICAgICAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKHNob3dCb29rTmFtZSA9PSAwKSB7CiAgICAgICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICB0ZXh0ID0gaXRlbS5kaXNwbGF5TmFtZSwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgICAgICAucGFkZGluZyh0b3AgPSA2LmRwKSwKICAgICAgICAgICAgICAgIGNvbG9yID0gdGl0bGVDb2xvciwKICAgICAgICAgICAgICAgIGZvbnRTaXplID0gMTIuc3AsCiAgICAgICAgICAgICAgICBmb250RmFtaWx5ID0gdGl0bGVGb250RmFtaWx5LAogICAgICAgICAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuTWVkaXVtLAogICAgICAgICAgICAgICAgdGV4dEFsaWduID0gVGV4dEFsaWduLkNlbnRlciwKICAgICAgICAgICAgICAgIG1heExpbmVzID0gMiwKICAgICAgICAgICAgICAgIG1pbkxpbmVzID0gMiwKICAgICAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIEJvb2tzaGVsZkNvdmVyKAogICAgaXRlbTogQm9va3NoZWxmSXRlbVVpLAogICAgbW9kaWZpZXI6IE1vZGlmaWVyLAogICAgZnJhZ21lbnQ6IEZyYWdtZW50PywKICAgIGxpZmVjeWNsZTogTGlmZWN5Y2xlPwopIHsKICAgIEJvb2tzaGVsZkNvbXBvc2VDb3ZlcigKICAgICAgICBpdGVtID0gaXRlbSwKICAgICAgICBtb2RpZmllciA9IG1vZGlmaWVyLAogICAgICAgIGZyYWdtZW50ID0gZnJhZ21lbnQsCiAgICAgICAgbGlmZWN5Y2xlID0gbGlmZWN5Y2xlCiAgICApCn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIEJvb2tzaGVsZlN0YXR1c0JhZGdlKGl0ZW06IEJvb2tzaGVsZkJvb2tJdGVtVWkpIHsKICAgIGlmIChpdGVtLmlzVXBkYXRpbmcpIHsKICAgICAgICBDaXJjdWxhclByb2dyZXNzSW5kaWNhdG9yKAogICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAucGFkZGluZyg1LmRwKQogICAgICAgICAgICAgICAgLnNpemUoMjAuZHApLAogICAgICAgICAgICBzdHJva2VXaWR0aCA9IDIuZHAsCiAgICAgICAgICAgIGNvbG9yID0gQ29sb3IoTG9jYWxDb250ZXh0LmN1cnJlbnQuYWNjZW50Q29sb3IpCiAgICAgICAgKQogICAgICAgIHJldHVybgogICAgfQogICAgaWYgKCFBcHBDb25maWcuc2hvd1VucmVhZCB8fCBpdGVtLnVucmVhZENvdW50IDw9IDApIHJldHVybgogICAgdmFsIGJhZGdlQ29sb3IgPSBpZiAoaXRlbS5oYXNOZXdDaGFwdGVyKSB7CiAgICAgICAgQ29sb3IoTG9jYWxDb250ZXh0LmN1cnJlbnQuYWNjZW50Q29sb3IpCiAgICB9IGVsc2UgewogICAgICAgIENvbG9yLkJsYWNrLmNvcHkoYWxwaGEgPSAwLjU1ZikKICAgIH0KICAgIFRleHQoCiAgICAgICAgdGV4dCA9IGl0ZW0udW5yZWFkQ291bnQuY29lcmNlQXRNb3N0KDk5OTk5KS50b1N0cmluZygpLAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgLnBhZGRpbmcoNS5kcCkKICAgICAgICAgICAgLmNsaXAoQ2lyY2xlU2hhcGUpCiAgICAgICAgICAgIC5iYWNrZ3JvdW5kKGJhZGdlQ29sb3IpCiAgICAgICAgICAgIC53aWR0aEluKG1pbiA9IDIwLmRwKQogICAgICAgICAgICAucGFkZGluZyhob3Jpem9udGFsID0gNi5kcCwgdmVydGljYWwgPSAyLmRwKSwKICAgICAgICBjb2xvciA9IENvbG9yLldoaXRlLAogICAgICAgIGZvbnRTaXplID0gMTAuc3AsCiAgICAgICAgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuU2VtaUJvbGQsCiAgICAgICAgdGV4dEFsaWduID0gVGV4dEFsaWduLkNlbnRlciwKICAgICAgICBtYXhMaW5lcyA9IDEKICAgICkKfQoKcHJpdmF0ZSB2YWwgQm9va3NoZWxmSXRlbVVpLmRpc3BsYXlOYW1lOiBTdHJpbmcKICAgIGdldCgpID0gd2hlbiAodGhpcykgewogICAgICAgIGlzIEJvb2tzaGVsZkJvb2tJdGVtVWkgLT4gZGlzcGxheS5uYW1lCiAgICAgICAgaXMgQm9va3NoZWxmRm9sZGVySXRlbVVpIC0+IGdyb3VwLmdyb3VwTmFtZQogICAgfQo=
+package io.legado.app.ui.main.bookshelf.compose
+
+import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.background
+import androidx.compose.foundation.combinedClickable
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.fragment.app.Fragment
+import androidx.lifecycle.Lifecycle
+import io.legado.app.data.dao.BookShelfDisplay
+import io.legado.app.data.entities.BookGroup
+import io.legado.app.help.book.BookTagHelper
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.rememberThemeUiPalette
+import io.legado.app.lib.theme.titleTypeface
+import io.legado.app.lib.theme.titleTextColor
+import io.legado.app.utils.toTimeAgo
+
+sealed interface BookshelfItemUi {
+    val key: String
+    val contentType: String
+}
+
+data class BookshelfFolderItemUi(
+    val group: BookGroup
+) : BookshelfItemUi {
+    override val key: String = "folder:${group.groupId}"
+    override val contentType: String = "folder"
+}
+
+data class BookshelfBookItemUi(
+    val display: BookShelfDisplay,
+    val isUpdating: Boolean,
+    val unreadCount: Int,
+    val hasNewChapter: Boolean,
+    val tags: List<String>,
+    val lastUpdateText: String?
+) : BookshelfItemUi {
+    override val key: String = "book:${display.bookUrl}"
+    override val contentType: String = "book"
+}
+
+fun buildBookshelfItems(
+    groups: List<BookGroup>,
+    books: List<BookShelfDisplay>,
+    isRootGroup: Boolean,
+    groupId: Long,
+    isUpdating: (String) -> Boolean
+): List<BookshelfItemUi> {
+    val configuredTags = AppConfig.bookshelfGroupTags[groupId].orEmpty()
+    val hiddenTags = AppConfig.bookshelfHiddenTags[groupId].orEmpty()
+    val bookItems = books.map { book ->
+        BookshelfBookItemUi(
+            display = book,
+            isUpdating = !book.isLocal && isUpdating(book.bookUrl),
+            unreadCount = book.getUnreadChapterNum(),
+            hasNewChapter = book.lastCheckCount > 0,
+            tags = book.displayUserTags(configuredTags, hiddenTags)
+                .take(4),
+            lastUpdateText = if (AppConfig.showLastUpdateTime && !book.isLocal) {
+                book.latestChapterTime.toTimeAgo()
+            } else {
+                null
+            }
+        )
+    }
+    if (!isRootGroup) {
+        return bookItems
+    }
+    return groups.map(::BookshelfFolderItemUi) + bookItems
+}
+
+private fun BookShelfDisplay.displayUserTags(
+    configuredTags: List<String>,
+    hiddenTags: Set<String>
+): List<String> {
+    val userTags = BookTagHelper.parse(customTag)
+    val visibleConfiguredTags = configuredTags
+        .filterNot { configured -> hiddenTags.any { it.equals(configured, ignoreCase = true) } }
+    val candidateTags = visibleConfiguredTags.ifEmpty { userTags }
+    return candidateTags.filter { candidate ->
+        userTags.any { it.equals(candidate, ignoreCase = true) }
+    }.distinctBy { it.lowercase() }
+}
+
+fun updateBookshelfItemUpdating(
+    items: List<BookshelfItemUi>,
+    bookUrl: String,
+    isUpdating: (String) -> Boolean
+): List<BookshelfItemUi> {
+    var changed = false
+    val updatedItems = items.map { item ->
+        if (item is BookshelfBookItemUi && item.display.bookUrl == bookUrl) {
+            val nextUpdating = !item.display.isLocal && isUpdating(bookUrl)
+            if (nextUpdating != item.isUpdating) {
+                changed = true
+                item.copy(isUpdating = nextUpdating)
+            } else {
+                item
+            }
+        } else {
+            item
+        }
+    }
+    return if (changed) updatedItems else items
+}
+
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+fun BookshelfGridItem(
+    item: BookshelfItemUi,
+    modifier: Modifier = Modifier,
+    fragment: Fragment? = null,
+    lifecycle: Lifecycle? = null,
+    onClick: (BookshelfItemUi) -> Unit,
+    onLongClick: (BookshelfItemUi) -> Unit
+) {
+    val context = LocalContext.current
+    val themeSignature = rememberThemeUiPalette().signature
+    val showBookName = AppConfig.showBookname
+    val titleFontFamily = remember(context, themeSignature) {
+        FontFamily(context.titleTypeface())
+    }
+    val titleColorArgb = context.titleTextColor
+    val titleColor = remember(context, themeSignature, titleColorArgb) {
+        Color(titleColorArgb)
+    }
+    Column(
+        modifier = modifier
+            .fillMaxWidth()
+            .combinedClickable(
+                onClick = { onClick(item) },
+                onLongClick = { onLongClick(item) }
+            )
+            .padding(4.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(4.dp)),
+            contentAlignment = Alignment.TopEnd
+        ) {
+            BookshelfCover(
+                item = item,
+                modifier = Modifier.fillMaxWidth(),
+                fragment = fragment,
+                lifecycle = lifecycle
+            )
+            if (item is BookshelfBookItemUi) {
+                BookshelfStatusBadge(item)
+            }
+            if (showBookName == 2) {
+                Text(
+                    text = item.displayName,
+                    modifier = Modifier
+                        .align(Alignment.BottomStart)
+                        .fillMaxWidth()
+                        .padding(horizontal = 6.dp, vertical = 6.dp),
+                    color = Color.White,
+                    fontSize = 12.sp,
+                    fontFamily = titleFontFamily,
+                    fontWeight = FontWeight.Medium,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+        }
+        if (showBookName == 0) {
+            Text(
+                text = item.displayName,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(top = 6.dp),
+                color = titleColor,
+                fontSize = 12.sp,
+                fontFamily = titleFontFamily,
+                fontWeight = FontWeight.Medium,
+                textAlign = TextAlign.Center,
+                maxLines = 2,
+                minLines = 2,
+                overflow = TextOverflow.Ellipsis
+            )
+        }
+    }
+}
+
+@Composable
+private fun BookshelfCover(
+    item: BookshelfItemUi,
+    modifier: Modifier,
+    fragment: Fragment?,
+    lifecycle: Lifecycle?
+) {
+    BookshelfComposeCover(
+        item = item,
+        modifier = modifier,
+        fragment = fragment,
+        lifecycle = lifecycle
+    )
+}
+
+@Composable
+private fun BookshelfStatusBadge(item: BookshelfBookItemUi) {
+    if (item.isUpdating) {
+        CircularProgressIndicator(
+            modifier = Modifier
+                .padding(5.dp)
+                .size(20.dp),
+            strokeWidth = 2.dp,
+            color = Color(LocalContext.current.accentColor)
+        )
+        return
+    }
+    if (!AppConfig.showUnread || item.unreadCount <= 0) return
+    val badgeColor = if (item.hasNewChapter) {
+        Color(LocalContext.current.accentColor)
+    } else {
+        Color.Black.copy(alpha = 0.55f)
+    }
+    Text(
+        text = item.unreadCount.coerceAtMost(99999).toString(),
+        modifier = Modifier
+            .padding(5.dp)
+            .clip(CircleShape)
+            .background(badgeColor)
+            .widthIn(min = 20.dp)
+            .padding(horizontal = 6.dp, vertical = 2.dp),
+        color = Color.White,
+        fontSize = 10.sp,
+        fontWeight = FontWeight.SemiBold,
+        textAlign = TextAlign.Center,
+        maxLines = 1
+    )
+}
+
+private val BookshelfItemUi.displayName: String
+    get() = when (this) {
+        is BookshelfBookItemUi -> display.name
+        is BookshelfFolderItemUi -> group.groupName
+    }

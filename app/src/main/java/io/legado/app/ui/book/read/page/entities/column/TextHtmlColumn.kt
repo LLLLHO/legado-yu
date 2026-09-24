@@ -1,1 +1,127 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLmVudGl0aWVzLmNvbHVtbgoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlR5cGVmYWNlCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLnRleHQuVGV4dFBhaW50CmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5UZXh0Vmlld1RhZ0hhbmRsZXIuQ29tcGFuaW9uLkhSX1BMQUNFX0NIQVIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5UZXh0Vmlld1RhZ0hhbmRsZXIuQ29tcGFuaW9uLkhSX1BMQUNFX1NUUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5SZWFkQm9va0NvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5Db250ZW50VGV4dFZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuVGV4dExpbmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuVGV4dExpbmUuQ29tcGFuaW9uLmVtcHR5VGV4dExpbmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UucHJvdmlkZXIuQ2hhcHRlclByb3ZpZGVyCgovKioKICog5bimaHRtbOagt+W8j+eahOaWh+Wtl+WIlwogKi8KQEtlZXAKZGF0YSBjbGFzcyBUZXh0SHRtbENvbHVtbigKICAgIG92ZXJyaWRlIHZhciBzdGFydDogRmxvYXQsCiAgICBvdmVycmlkZSB2YXIgZW5kOiBGbG9hdCwKICAgIG92ZXJyaWRlIHZhbCBjaGFyRGF0YTogU3RyaW5nLAogICAgdmFsIG1UZXh0U2l6ZTogRmxvYXQsCiAgICB2YWwgbVRleHRDb2xvcjogSW50PywKICAgIHZhbCBsaW5rVXJsOiBTdHJpbmc/LAogICAgdmFsIGlzQm9sZDogQm9vbGVhbiA9IGZhbHNlLAogICAgdmFsIGlzSXRhbGljOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgaXNVbmRlcmxpbmU6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBpc1N0cmlrZXRocm91Z2g6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCBiYWNrZ3JvdW5kQ29sb3I6IEludD8gPSBudWxsLAogICAgLyoqIHVzZWh0bWwgLyBAZm9udDogcmVzb2x2ZWQgdHlwZWZhY2U7IG5ldmVyIG5hbWVkIGB0eXBlZmFjZWAgKHNoYWRvd3MgVGV4dFBhaW50LnR5cGVmYWNlKS4gKi8KICAgIHZhbCBodG1sVHlwZWZhY2U6IFR5cGVmYWNlPyA9IG51bGwsCikgOiBUZXh0QmFzZUNvbHVtbiB7CgogICAgb3ZlcnJpZGUgdmFyIHRleHRMaW5lOiBUZXh0TGluZSA9IGVtcHR5VGV4dExpbmUKCiAgICBwcml2YXRlIHZhbCB0ZXh0UGFpbnQ6IFRleHRQYWludCBieSBsYXp5IHsKICAgICAgICBUZXh0UGFpbnQoQ2hhcHRlclByb3ZpZGVyLmNvbnRlbnRQYWludCkuYXBwbHkgewogICAgICAgICAgICB0ZXh0U2l6ZSA9IG1UZXh0U2l6ZQogICAgICAgICAgICBodG1sVHlwZWZhY2U/LmxldCB7IGZhY2UgLT4gdGhpcy50eXBlZmFjZSA9IGZhY2UgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSB2YXIgc2VsZWN0ZWQ6IEJvb2xlYW4gPSBmYWxzZQogICAgICAgIHNldCh2YWx1ZSkgewogICAgICAgICAgICBpZiAoZmllbGQgIT0gdmFsdWUpIHsKICAgICAgICAgICAgICAgIHRleHRMaW5lLmludmFsaWRhdGUoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGZpZWxkID0gdmFsdWUKICAgICAgICB9CgogICAgb3ZlcnJpZGUgdmFyIGlzU2VhcmNoUmVzdWx0OiBCb29sZWFuID0gZmFsc2UKICAgICAgICBzZXQodmFsdWUpIHsKICAgICAgICAgICAgaWYgKGZpZWxkICE9IHZhbHVlKSB7CiAgICAgICAgICAgICAgICB0ZXh0TGluZS5pbnZhbGlkYXRlKCkKICAgICAgICAgICAgICAgIGlmICh2YWx1ZSkgewogICAgICAgICAgICAgICAgICAgIHRleHRMaW5lLnNlYXJjaFJlc3VsdENvbHVtbkNvdW50KysKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgdGV4dExpbmUuc2VhcmNoUmVzdWx0Q29sdW1uQ291bnQtLQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGZpZWxkID0gdmFsdWUKICAgICAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGRyYXcodmlldzogQ29udGVudFRleHRWaWV3LCBjYW52YXM6IENhbnZhcykgewogICAgICAgIHZhbCB5ID0gdGV4dExpbmUubGluZUJhc2UgLSB0ZXh0TGluZS5saW5lVG9wCiAgICAgICAgaWYgKGxpbmtVcmwgIT0gbnVsbCkgewogICAgICAgICAgICB0ZXh0UGFpbnQucnVuIHsKICAgICAgICAgICAgICAgIGh0bWxUeXBlZmFjZT8ubGV0IHsgZmFjZSAtPiB0eXBlZmFjZSA9IGZhY2UgfQogICAgICAgICAgICAgICAgY29sb3IgPSBSZWFkQm9va0NvbmZpZy50ZXh0QWNjZW50Q29sb3IKICAgICAgICAgICAgICAgIGlzVW5kZXJsaW5lVGV4dCA9IHRydWUKICAgICAgICAgICAgICAgIGlzU3RyaWtlVGhydVRleHQgPSBmYWxzZQogICAgICAgICAgICAgICAgaXNGYWtlQm9sZFRleHQgPSBpc0JvbGQKICAgICAgICAgICAgICAgIHRleHRTa2V3WCA9IGlmIChpc0l0YWxpYykgLTAuMjVmIGVsc2UgMGYKICAgICAgICAgICAgfQogICAgICAgICAgICBkcmF3VGV4dCh2aWV3LCBjYW52YXMsIHksIHRleHRQYWludCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHRleHRQYWludC5ydW4gewogICAgICAgICAgICBodG1sVHlwZWZhY2U/LmxldCB7IGZhY2UgLT4gdHlwZWZhY2UgPSBmYWNlIH0KICAgICAgICAgICAgY29sb3IgPSBpZiAodGV4dExpbmUuaXNSZWFkQWxvdWQgfHwgaXNTZWFyY2hSZXN1bHQpIHsKICAgICAgICAgICAgICAgIFJlYWRCb29rQ29uZmlnLnRleHRBY2NlbnRDb2xvcgogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgbVRleHRDb2xvciA/OiBSZWFkQm9va0NvbmZpZy50ZXh0Q29sb3IKICAgICAgICAgICAgfQogICAgICAgICAgICBpc1VuZGVybGluZVRleHQgPSBpc1VuZGVybGluZQogICAgICAgICAgICBpc1N0cmlrZVRocnVUZXh0ID0gaXNTdHJpa2V0aHJvdWdoCiAgICAgICAgICAgIGlzRmFrZUJvbGRUZXh0ID0gaXNCb2xkCiAgICAgICAgICAgIHRleHRTa2V3WCA9IGlmIChpc0l0YWxpYykgLTAuMjVmIGVsc2UgMGYKICAgICAgICB9CiAgICAgICAgZHJhd1RleHQodmlldywgY2FudmFzLCB5LCB0ZXh0UGFpbnQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZHJhd1RleHQodmlldzogQ29udGVudFRleHRWaWV3LCBjYW52YXM6IENhbnZhcywgeTogRmxvYXQsIHRleHRQYWludDogVGV4dFBhaW50KSB7CiAgICAgICAgdmFsIGVuYWJsZVBhcGVySW5rID0gbGlua1VybCA9PSBudWxsICYmICF0ZXh0TGluZS5pc1JlYWRBbG91ZCAmJiAhaXNTZWFyY2hSZXN1bHQKICAgICAgICBiYWNrZ3JvdW5kQ29sb3I/LnRha2VJZiB7IGl0ICE9IENvbG9yLlRSQU5TUEFSRU5UIH0/LmxldCB7IGNvbG9yIC0+CiAgICAgICAgICAgIHZhbCBvbGRDb2xvciA9IHRleHRQYWludC5jb2xvcgogICAgICAgICAgICB0ZXh0UGFpbnQuY29sb3IgPSBjb2xvcgogICAgICAgICAgICB2YWwgZm9udE1ldHJpY3MgPSB0ZXh0UGFpbnQuZm9udE1ldHJpY3MKICAgICAgICAgICAgdmFsIHZlcnRpY2FsUGFkZGluZyA9IHRleHRQYWludC50ZXh0U2l6ZSAqIDAuMThmCiAgICAgICAgICAgIHZhbCBob3Jpem9udGFsUGFkZGluZyA9IGlmIChDb2xvci5hbHBoYShjb2xvcikgPT0gMjU1KSB7CiAgICAgICAgICAgICAgICB0ZXh0UGFpbnQudGV4dFNpemUgKiAwLjE2ZgogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgMGYKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgdG9wID0gKHkgKyBmb250TWV0cmljcy5hc2NlbnQgLSB2ZXJ0aWNhbFBhZGRpbmcpLmNvZXJjZUF0TGVhc3QoMGYpCiAgICAgICAgICAgIHZhbCBib3R0b20gPSAoeSArIGZvbnRNZXRyaWNzLmRlc2NlbnQgKyB2ZXJ0aWNhbFBhZGRpbmcpLmNvZXJjZUF0TW9zdCh0ZXh0TGluZS5oZWlnaHQpCiAgICAgICAgICAgIGNhbnZhcy5kcmF3UmVjdChzdGFydCAtIGhvcml6b250YWxQYWRkaW5nLCB0b3AsIGVuZCArIGhvcml6b250YWxQYWRkaW5nLCBib3R0b20sIHRleHRQYWludCkKICAgICAgICAgICAgdGV4dFBhaW50LmNvbG9yID0gb2xkQ29sb3IKICAgICAgICB9CiAgICAgICAgaWYgKGNoYXJEYXRhID09IEhSX1BMQUNFX1NUUikgewogICAgICAgICAgICBjYW52YXMuZHJhd1JlY3Qoc3RhcnQsIDBmLCBlbmQsIDNmLCB0ZXh0UGFpbnQpCiAgICAgICAgfSBlbHNlIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5WQU5JTExBX0lDRV9DUkVBTSkgewogICAgICAgICAgICB2YWwgbGV0dGVyU3BhY2luZyA9IHRleHRQYWludC5sZXR0ZXJTcGFjaW5nICogdGV4dFBhaW50LnRleHRTaXplCiAgICAgICAgICAgIHZhbCBsZXR0ZXJTcGFjaW5nSGFsZiA9IGxldHRlclNwYWNpbmcgKiAwLjVmCiAgICAgICAgICAgIHZpZXcuZHJhd1RleHRXaXRoUGFwZXJJbmsoY2FudmFzLCBjaGFyRGF0YSwgc3RhcnQgKyBsZXR0ZXJTcGFjaW5nSGFsZiwgeSwgdGV4dFBhaW50LCBlbmFibGVQYXBlckluaykKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2aWV3LmRyYXdUZXh0V2l0aFBhcGVySW5rKGNhbnZhcywgY2hhckRhdGEsIHN0YXJ0LCB5LCB0ZXh0UGFpbnQsIGVuYWJsZVBhcGVySW5rKQogICAgICAgIH0KICAgICAgICBpZiAoc2VsZWN0ZWQpIHsKICAgICAgICAgICAgdmlldy5kcmF3U2VsZWN0ZWRSZWN0KGNhbnZhcywgc3RhcnQsIDBmLCBlbmQsIHRleHRMaW5lLmhlaWdodCkKICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.ui.book.read.page.entities.column
+
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Typeface
+import android.os.Build
+import android.text.TextPaint
+import androidx.annotation.Keep
+import io.legado.app.help.TextViewTagHandler.Companion.HR_PLACE_CHAR
+import io.legado.app.help.TextViewTagHandler.Companion.HR_PLACE_STR
+import io.legado.app.help.config.ReadBookConfig
+import io.legado.app.ui.book.read.page.ContentTextView
+import io.legado.app.ui.book.read.page.entities.TextLine
+import io.legado.app.ui.book.read.page.entities.TextLine.Companion.emptyTextLine
+import io.legado.app.ui.book.read.page.provider.ChapterProvider
+
+/**
+ * 带html样式的文字列
+ */
+@Keep
+data class TextHtmlColumn(
+    override var start: Float,
+    override var end: Float,
+    override val charData: String,
+    val mTextSize: Float,
+    val mTextColor: Int?,
+    val linkUrl: String?,
+    val isBold: Boolean = false,
+    val isItalic: Boolean = false,
+    val isUnderline: Boolean = false,
+    val isStrikethrough: Boolean = false,
+    val backgroundColor: Int? = null,
+    /** usehtml / @font: resolved typeface; never named `typeface` (shadows TextPaint.typeface). */
+    val htmlTypeface: Typeface? = null,
+) : TextBaseColumn {
+
+    override var textLine: TextLine = emptyTextLine
+
+    private val textPaint: TextPaint by lazy {
+        TextPaint(ChapterProvider.contentPaint).apply {
+            textSize = mTextSize
+            htmlTypeface?.let { face -> this.typeface = face }
+        }
+    }
+
+    override var selected: Boolean = false
+        set(value) {
+            if (field != value) {
+                textLine.invalidate()
+            }
+            field = value
+        }
+
+    override var isSearchResult: Boolean = false
+        set(value) {
+            if (field != value) {
+                textLine.invalidate()
+                if (value) {
+                    textLine.searchResultColumnCount++
+                } else {
+                    textLine.searchResultColumnCount--
+                }
+            }
+            field = value
+        }
+
+    override fun draw(view: ContentTextView, canvas: Canvas) {
+        val y = textLine.lineBase - textLine.lineTop
+        if (linkUrl != null) {
+            textPaint.run {
+                htmlTypeface?.let { face -> typeface = face }
+                color = ReadBookConfig.textAccentColor
+                isUnderlineText = true
+                isStrikeThruText = false
+                isFakeBoldText = isBold
+                textSkewX = if (isItalic) -0.25f else 0f
+            }
+            drawText(view, canvas, y, textPaint)
+            return
+        }
+        textPaint.run {
+            htmlTypeface?.let { face -> typeface = face }
+            color = if (textLine.isReadAloud || isSearchResult) {
+                ReadBookConfig.textAccentColor
+            } else {
+                mTextColor ?: ReadBookConfig.textColor
+            }
+            isUnderlineText = isUnderline
+            isStrikeThruText = isStrikethrough
+            isFakeBoldText = isBold
+            textSkewX = if (isItalic) -0.25f else 0f
+        }
+        drawText(view, canvas, y, textPaint)
+    }
+
+    private fun drawText(view: ContentTextView, canvas: Canvas, y: Float, textPaint: TextPaint) {
+        val enablePaperInk = linkUrl == null && !textLine.isReadAloud && !isSearchResult
+        backgroundColor?.takeIf { it != Color.TRANSPARENT }?.let { color ->
+            val oldColor = textPaint.color
+            textPaint.color = color
+            val fontMetrics = textPaint.fontMetrics
+            val verticalPadding = textPaint.textSize * 0.18f
+            val horizontalPadding = if (Color.alpha(color) == 255) {
+                textPaint.textSize * 0.16f
+            } else {
+                0f
+            }
+            val top = (y + fontMetrics.ascent - verticalPadding).coerceAtLeast(0f)
+            val bottom = (y + fontMetrics.descent + verticalPadding).coerceAtMost(textLine.height)
+            canvas.drawRect(start - horizontalPadding, top, end + horizontalPadding, bottom, textPaint)
+            textPaint.color = oldColor
+        }
+        if (charData == HR_PLACE_STR) {
+            canvas.drawRect(start, 0f, end, 3f, textPaint)
+        } else if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.VANILLA_ICE_CREAM) {
+            val letterSpacing = textPaint.letterSpacing * textPaint.textSize
+            val letterSpacingHalf = letterSpacing * 0.5f
+            view.drawTextWithPaperInk(canvas, charData, start + letterSpacingHalf, y, textPaint, enablePaperInk)
+        } else {
+            view.drawTextWithPaperInk(canvas, charData, start, y, textPaint, enablePaperInk)
+        }
+        if (selected) {
+            view.drawSelectedRect(canvas, start, 0f, end, textLine.height)
+        }
+    }
+
+}

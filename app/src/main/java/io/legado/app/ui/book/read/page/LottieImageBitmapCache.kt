@@ -1,1 +1,41 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQudXRpbC5McnVDYWNoZQoKaW50ZXJuYWwgb2JqZWN0IExvdHRpZUltYWdlQml0bWFwQ2FjaGUgewogICAgcHJpdmF0ZSB2YWwgbWF4Qnl0ZXMgPSBMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5jYWNoZUJ1ZGdldEJ5dGVzKFJ1bnRpbWUuZ2V0UnVudGltZSgpLm1heE1lbW9yeSgpKQogICAgcHJpdmF0ZSB2YWwgY2FjaGUgPSBvYmplY3QgOiBMcnVDYWNoZTxMb3R0aWVJbWFnZUNhY2hlS2V5LCBCaXRtYXA+KG1heEJ5dGVzKSB7CiAgICAgICAgb3ZlcnJpZGUgZnVuIHNpemVPZihrZXk6IExvdHRpZUltYWdlQ2FjaGVLZXksIHZhbHVlOiBCaXRtYXApOiBJbnQgewogICAgICAgICAgICByZXR1cm4gTG90dGllSW1hZ2VNZW1vcnlQb2xpY3kuY2hhcmdlQnl0ZXMoCiAgICAgICAgICAgICAgICBhbGxvY2F0aW9uQnl0ZXMgPSBydW5DYXRjaGluZyB7IHZhbHVlLmFsbG9jYXRpb25CeXRlQ291bnQgfS5nZXRPckRlZmF1bHQoMCksCiAgICAgICAgICAgICAgICByb3dCeXRlcyA9IHZhbHVlLnJvd0J5dGVzLAogICAgICAgICAgICAgICAgaGVpZ2h0ID0gdmFsdWUuaGVpZ2h0CiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGdldChrZXk6IExvdHRpZUltYWdlQ2FjaGVLZXkpOiBCaXRtYXA/ID0gY2FjaGUuZ2V0KGtleSk/LnRha2VVbmxlc3MgeyBpdC5pc1JlY3ljbGVkIH0KCiAgICBmdW4gcHV0KGtleTogTG90dGllSW1hZ2VDYWNoZUtleSwgYml0bWFwOiBCaXRtYXApIHsKICAgICAgICBpZiAoIWJpdG1hcC5pc1JlY3ljbGVkICYmIGJpdG1hcEJ5dGVDb3VudChiaXRtYXApIDw9IG1heEJ5dGVzKSB7CiAgICAgICAgICAgIGNhY2hlLnB1dChrZXksIGJpdG1hcCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHRyaW1NZW1vcnkoKSB7CiAgICAgICAgY2FjaGUudHJpbVRvU2l6ZShtYXhCeXRlcyAvIDIpCiAgICB9CgogICAgZnVuIGNsZWFyKCkgewogICAgICAgIGNhY2hlLmV2aWN0QWxsKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBiaXRtYXBCeXRlQ291bnQoYml0bWFwOiBCaXRtYXApOiBJbnQgewogICAgICAgIHJldHVybiBMb3R0aWVJbWFnZU1lbW9yeVBvbGljeS5jaGFyZ2VCeXRlcygKICAgICAgICAgICAgYWxsb2NhdGlvbkJ5dGVzID0gcnVuQ2F0Y2hpbmcgeyBiaXRtYXAuYWxsb2NhdGlvbkJ5dGVDb3VudCB9LmdldE9yRGVmYXVsdCgwKSwKICAgICAgICAgICAgcm93Qnl0ZXMgPSBiaXRtYXAucm93Qnl0ZXMsCiAgICAgICAgICAgIGhlaWdodCA9IGJpdG1hcC5oZWlnaHQKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.ui.book.read.page
+
+import android.graphics.Bitmap
+import android.util.LruCache
+
+internal object LottieImageBitmapCache {
+    private val maxBytes = LottieImageMemoryPolicy.cacheBudgetBytes(Runtime.getRuntime().maxMemory())
+    private val cache = object : LruCache<LottieImageCacheKey, Bitmap>(maxBytes) {
+        override fun sizeOf(key: LottieImageCacheKey, value: Bitmap): Int {
+            return LottieImageMemoryPolicy.chargeBytes(
+                allocationBytes = runCatching { value.allocationByteCount }.getOrDefault(0),
+                rowBytes = value.rowBytes,
+                height = value.height
+            )
+        }
+    }
+
+    fun get(key: LottieImageCacheKey): Bitmap? = cache.get(key)?.takeUnless { it.isRecycled }
+
+    fun put(key: LottieImageCacheKey, bitmap: Bitmap) {
+        if (!bitmap.isRecycled && bitmapByteCount(bitmap) <= maxBytes) {
+            cache.put(key, bitmap)
+        }
+    }
+
+    fun trimMemory() {
+        cache.trimToSize(maxBytes / 2)
+    }
+
+    fun clear() {
+        cache.evictAll()
+    }
+
+    private fun bitmapByteCount(bitmap: Bitmap): Int {
+        return LottieImageMemoryPolicy.chargeBytes(
+            allocationBytes = runCatching { bitmap.allocationByteCount }.getOrDefault(0),
+            rowBytes = bitmap.rowBytes,
+            height = bitmap.height
+        )
+    }
+}

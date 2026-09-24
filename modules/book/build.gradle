@@ -1,1 +1,35 @@
-cGx1Z2lucyB7CiAgICBhbGlhcyBsaWJzLnBsdWdpbnMuYW5kcm9pZC5saWJyYXJ5CiAgICBhbGlhcyBsaWJzLnBsdWdpbnMua290bGluLmFuZHJvaWQKfQoKYW5kcm9pZCB7CiAgICBjb21waWxlU2RrID0gY29tcGlsZV9zZGtfdmVyc2lvbgogICAgbmFtZXNwYWNlID0gJ21lLmFnMnMnCiAgICBrb3RsaW4gewogICAgICAgIGp2bVRvb2xjaGFpbiB7CiAgICAgICAgICAgIGxhbmd1YWdlVmVyc2lvbi5zZXQoSmF2YUxhbmd1YWdlVmVyc2lvbi5vZigxNykpCiAgICAgICAgfQogICAgfQogICAgZGVmYXVsdENvbmZpZyB7CiAgICAgICAgbWluU2RrIDIxCiAgICAgICAgdGFyZ2V0U2RrIDM2CgogICAgICAgIHRlc3RJbnN0cnVtZW50YXRpb25SdW5uZXIgImFuZHJvaWR4LnRlc3QucnVubmVyLkFuZHJvaWRKVW5pdFJ1bm5lciIKICAgICAgICBjb25zdW1lclByb2d1YXJkRmlsZXMgImNvbnN1bWVyLXJ1bGVzLnBybyIKICAgIH0KCiAgICBjb21waWxlT3B0aW9ucyB7CiAgICAgICAgc291cmNlQ29tcGF0aWJpbGl0eSBKYXZhVmVyc2lvbi5WRVJTSU9OXzE3CiAgICAgICAgdGFyZ2V0Q29tcGF0aWJpbGl0eSBKYXZhVmVyc2lvbi5WRVJTSU9OXzE3CiAgICB9CiAgICBsaW50IHsKICAgICAgICBjaGVja0RlcGVuZGVuY2llcyA9IHRydWUKICAgIH0KfQoKZGVwZW5kZW5jaWVzIHsKICAgIGltcGxlbWVudGF0aW9uKGxpYnMuYW5kcm9pZHguYW5ub3RhdGlvbikKICAgIHRlc3RJbXBsZW1lbnRhdGlvbihsaWJzLmp1bml0KQogICAgLy9pbXBsZW1lbnRhdGlvbiAnYW5kcm9pZHguYW5ub3RhdGlvbjphbm5vdGF0aW9uOjEuNy4xJwp9Cg==
+plugins {
+    alias libs.plugins.android.library
+    alias libs.plugins.kotlin.android
+}
+
+android {
+    compileSdk = compile_sdk_version
+    namespace = 'me.ag2s'
+    kotlin {
+        jvmToolchain {
+            languageVersion.set(JavaLanguageVersion.of(17))
+        }
+    }
+    defaultConfig {
+        minSdk 21
+        targetSdk 36
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        consumerProguardFiles "consumer-rules.pro"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint {
+        checkDependencies = true
+    }
+}
+
+dependencies {
+    implementation(libs.androidx.annotation)
+    testImplementation(libs.junit)
+    //implementation 'androidx.annotation:annotation:1.7.1'
+}

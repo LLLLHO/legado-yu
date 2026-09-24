@@ -1,1 +1,171 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW1wb3J0LnJlbW90ZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuRGlhbG9nSW50ZXJmYWNlCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3Lk1lbnVJdGVtCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LndpZGdldC5Ub29sYmFyCmltcG9ydCBhbmRyb2lkeC5mcmFnbWVudC5hcHAudmlld01vZGVscwppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLmxpZmVjeWNsZVNjb3BlCmltcG9ydCBhbmRyb2lkeC5yZWN5Y2xlcnZpZXcud2lkZ2V0LkxpbmVhckxheW91dE1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLmFkYXB0ZXIuSXRlbVZpZXdIb2xkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5hZGFwdGVyLlJlY3ljbGVyQWRhcHRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBDb25zdC5ERUZBVUxUX1dFQkRBVl9JRAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlNlcnZlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5EaWFsb2dSZWN5Y2xlclZpZXdCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkl0ZW1TZXJ2ZXJTZWxlY3RCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYmFja2dyb3VuZENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5wcmltYXJ5Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuQ29tcG9zZUNvbmZpcm1EaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LnJlY3ljbGVyLlZlcnRpY2FsRGl2aWRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hcHBseVRpbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2V0TGF5b3V0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNob3dEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpc2libGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycy5JTwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuY2F0Y2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmZsb3dPbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAoKLyoqCiAqIOacjeWKoeWZqOmFjee9rgogKi8KY2xhc3MgU2VydmVyc0RpYWxvZyA6IEJhc2VEaWFsb2dGcmFnbWVudChSLmxheW91dC5kaWFsb2dfcmVjeWNsZXJfdmlldyksCiAgICBUb29sYmFyLk9uTWVudUl0ZW1DbGlja0xpc3RlbmVyIHsKCiAgICB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhEaWFsb2dSZWN5Y2xlclZpZXdCaW5kaW5nOjpiaW5kKQogICAgdmFsIHZpZXdNb2RlbCBieSB2aWV3TW9kZWxzPFNlcnZlcnNWaWV3TW9kZWw+KCkKCiAgICBwcml2YXRlIHZhbCBjYWxsYmFjayBnZXQoKSA9IChhY3Rpdml0eSBhcz8gQ2FsbGJhY2spCiAgICBwcml2YXRlIHZhbCBhZGFwdGVyIGJ5IGxhenkgeyBTZXJ2ZXJzQWRhcHRlcihyZXF1aXJlQ29udGV4dCgpKSB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnQoKSB7CiAgICAgICAgc3VwZXIub25TdGFydCgpCiAgICAgICAgc2V0TGF5b3V0KFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5ULCBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCkKICAgIH0KCgogICAgb3ZlcnJpZGUgZnVuIG9uRnJhZ21lbnRDcmVhdGVkKHZpZXc6IFZpZXcsIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIGJpbmRpbmcudG9vbEJhci5zZXRCYWNrZ3JvdW5kQ29sb3IocHJpbWFyeUNvbG9yKQogICAgICAgIGJpbmRpbmcudG9vbEJhci5zZXRUaXRsZShSLnN0cmluZy5zZXJ2ZXJfY29uZmlnKQogICAgICAgIGluaXRWaWV3KCkKICAgICAgICBpbml0RGF0YSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdFZpZXcoKSB7CiAgICAgICAgYmluZGluZy50b29sQmFyLmluZmxhdGVNZW51KFIubWVudS5zZXJ2ZXJzKQogICAgICAgIGJpbmRpbmcudG9vbEJhci5tZW51LmFwcGx5VGludChyZXF1aXJlQ29udGV4dCgpKQogICAgICAgIGJpbmRpbmcudG9vbEJhci5zZXRPbk1lbnVJdGVtQ2xpY2tMaXN0ZW5lcih0aGlzKQogICAgICAgIGJpbmRpbmcucmVjeWNsZXJWaWV3LmxheW91dE1hbmFnZXIgPSBMaW5lYXJMYXlvdXRNYW5hZ2VyKHJlcXVpcmVDb250ZXh0KCkpCiAgICAgICAgYmluZGluZy5yZWN5Y2xlclZpZXcuYWRkSXRlbURlY29yYXRpb24oVmVydGljYWxEaXZpZGVyKHJlcXVpcmVDb250ZXh0KCkpKQogICAgICAgIGJpbmRpbmcucmVjeWNsZXJWaWV3LmFkYXB0ZXIgPSBhZGFwdGVyCiAgICAgICAgYmluZGluZy50dkZvb3RlckxlZnQudGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy50ZXh0X2RlZmF1bHQpCiAgICAgICAgYmluZGluZy50dkZvb3RlckxlZnQudmlzaWJsZSgpCiAgICAgICAgYmluZGluZy50dkZvb3RlckxlZnQuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgQXBwQ29uZmlnLnJlbW90ZVNlcnZlcklkID0gREVGQVVMVF9XRUJEQVZfSUQKICAgICAgICAgICAgZGlzbWlzc0FsbG93aW5nU3RhdGVMb3NzKCkKICAgICAgICB9CiAgICAgICAgYmluZGluZy50dkNhbmNlbC52aXNpYmxlKCkKICAgICAgICBiaW5kaW5nLnR2Q2FuY2VsLnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIGRpc21pc3NBbGxvd2luZ1N0YXRlTG9zcygpCiAgICAgICAgfQogICAgICAgIGJpbmRpbmcudHZPay52aXNpYmxlKCkKICAgICAgICBiaW5kaW5nLnR2T2suc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgQXBwQ29uZmlnLnJlbW90ZVNlcnZlcklkID0gYWRhcHRlci5zZWxlY3RTZXJ2ZXJJZAogICAgICAgICAgICBkaXNtaXNzQWxsb3dpbmdTdGF0ZUxvc3MoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbml0RGF0YSgpIHsKICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICBhcHBEYi5zZXJ2ZXJEYW8ub2JzZXJ2ZUFsbCgpLmNhdGNoIHsKICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoIuacjeWKoeWZqOmFjee9rueVjOmdouiOt+WPluaVsOaNruWksei0pVxuJHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIsIGl0KQogICAgICAgICAgICB9LmZsb3dPbihJTykuY29sbGVjdCB7CiAgICAgICAgICAgICAgICBhZGFwdGVyLnNldEl0ZW1zKGl0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbk1lbnVJdGVtQ2xpY2soaXRlbTogTWVudUl0ZW0pOiBCb29sZWFuIHsKICAgICAgICB3aGVuIChpdGVtLml0ZW1JZCkgewogICAgICAgICAgICBSLmlkLm1lbnVfYWRkIC0+IHNob3dEaWFsb2dGcmFnbWVudChTZXJ2ZXJDb25maWdEaWFsb2coKSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EaXNtaXNzKGRpYWxvZzogRGlhbG9nSW50ZXJmYWNlKSB7CiAgICAgICAgc3VwZXIub25EaXNtaXNzKGRpYWxvZykKICAgICAgICBjYWxsYmFjaz8ub25EaWFsb2dEaXNtaXNzKCJzZXJ2ZXJzRGlhbG9nIikKICAgIH0KCiAgICBpbm5lciBjbGFzcyBTZXJ2ZXJzQWRhcHRlcihjb250ZXh0OiBDb250ZXh0KSA6CiAgICAgICAgUmVjeWNsZXJBZGFwdGVyPFNlcnZlciwgSXRlbVNlcnZlclNlbGVjdEJpbmRpbmc+KGNvbnRleHQpIHsKCiAgICAgICAgdmFyIHNlbGVjdFNlcnZlcklkOiBMb25nID0gQXBwQ29uZmlnLnJlbW90ZVNlcnZlcklkCgogICAgICAgIG92ZXJyaWRlIGZ1biBnZXRWaWV3QmluZGluZyhwYXJlbnQ6IFZpZXdHcm91cCk6IEl0ZW1TZXJ2ZXJTZWxlY3RCaW5kaW5nIHsKICAgICAgICAgICAgcmV0dXJuIEl0ZW1TZXJ2ZXJTZWxlY3RCaW5kaW5nLmluZmxhdGUoaW5mbGF0ZXIsIHBhcmVudCwgZmFsc2UpCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gcmVnaXN0ZXJMaXN0ZW5lcihob2xkZXI6IEl0ZW1WaWV3SG9sZGVyLCBiaW5kaW5nOiBJdGVtU2VydmVyU2VsZWN0QmluZGluZykgewogICAgICAgICAgICBiaW5kaW5nLnJiU2VydmVyLnNldE9uVXNlckNoZWNrZWRDaGFuZ2VMaXN0ZW5lciB7IGlzQ2hlY2tlZCAtPgogICAgICAgICAgICAgICAgaWYgKGlzQ2hlY2tlZCkgewogICAgICAgICAgICAgICAgICAgIHNlbGVjdFNlcnZlcklkID0gZ2V0SXRlbUJ5TGF5b3V0UG9zaXRpb24oaG9sZGVyLmxheW91dFBvc2l0aW9uKSEhLmlkCiAgICAgICAgICAgICAgICAgICAgYWRhcHRlci51cGRhdGVJdGVtcygwLCBpdGVtQ291bnQgLSAxLCAidXBTZWxlY3QiKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGJpbmRpbmcuaXZFZGl0LnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgICAgICBnZXRJdGVtQnlMYXlvdXRQb3NpdGlvbihob2xkZXIubGF5b3V0UG9zaXRpb24pPy5sZXQgeyBzZXJ2ZXIgLT4KICAgICAgICAgICAgICAgICAgICBzaG93RGlhbG9nRnJhZ21lbnQoU2VydmVyQ29uZmlnRGlhbG9nKHNlcnZlci5pZCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYmluZGluZy5pdkRlbGV0ZS5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICAgICAgdmFsIHNlcnZlciA9IGdldEl0ZW1CeUxheW91dFBvc2l0aW9uKGhvbGRlci5sYXlvdXRQb3NpdGlvbikKICAgICAgICAgICAgICAgICAgICA/OiByZXR1cm5Ac2V0T25DbGlja0xpc3RlbmVyCiAgICAgICAgICAgICAgICBzaG93RGlhbG9nRnJhZ21lbnQoCiAgICAgICAgICAgICAgICAgICAgQ29tcG9zZUNvbmZpcm1EaWFsb2cuY3JlYXRlKAogICAgICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5kcmF3KSwKICAgICAgICAgICAgICAgICAgICAgICAgbWVzc2FnZSA9IGdldFN0cmluZyhSLnN0cmluZy5zdXJlX2RlbCksCiAgICAgICAgICAgICAgICAgICAgICAgIHBvc2l0aXZlVGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy55ZXMpLAogICAgICAgICAgICAgICAgICAgICAgICBuZWdhdGl2ZVRleHQgPSBnZXRTdHJpbmcoUi5zdHJpbmcubm8pLAogICAgICAgICAgICAgICAgICAgICAgICBkYW5nZXJQb3NpdGl2ZSA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgICAgIG9uUG9zaXRpdmUgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2aWV3TW9kZWwuZGVsZXRlKHNlcnZlcikKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIGNvbnZlcnQoCiAgICAgICAgICAgIGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsCiAgICAgICAgICAgIGJpbmRpbmc6IEl0ZW1TZXJ2ZXJTZWxlY3RCaW5kaW5nLAogICAgICAgICAgICBpdGVtOiBTZXJ2ZXIsCiAgICAgICAgICAgIHBheWxvYWRzOiBNdXRhYmxlTGlzdDxBbnk+CiAgICAgICAgKSB7CiAgICAgICAgICAgIGlmIChwYXlsb2Fkcy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgIGJpbmRpbmcucm9vdC5zZXRCYWNrZ3JvdW5kQ29sb3IoY29udGV4dC5iYWNrZ3JvdW5kQ29sb3IpCiAgICAgICAgICAgICAgICBiaW5kaW5nLnJiU2VydmVyLnRleHQgPSBpdGVtLm5hbWUKICAgICAgICAgICAgICAgIGJpbmRpbmcucmJTZXJ2ZXIuaXNDaGVja2VkID0gaXRlbS5pZCA9PSBzZWxlY3RTZXJ2ZXJJZAogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgYmluZGluZy5yYlNlcnZlci5pc0NoZWNrZWQgPSBpdGVtLmlkID09IHNlbGVjdFNlcnZlcklkCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgfQoKICAgIGludGVyZmFjZSBDYWxsYmFjayB7CgogICAgICAgIGZ1biBvbkRpYWxvZ0Rpc21pc3ModGFnOiBTdHJpbmcpCgogICAgfQoKfQo=
+package io.legado.app.ui.book.import.remote
+
+import android.content.Context
+import android.content.DialogInterface
+import android.os.Bundle
+import android.view.MenuItem
+import android.view.View
+import android.view.ViewGroup
+import androidx.appcompat.widget.Toolbar
+import androidx.fragment.app.viewModels
+import androidx.lifecycle.lifecycleScope
+import androidx.recyclerview.widget.LinearLayoutManager
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.constant.AppConst.DEFAULT_WEBDAV_ID
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Server
+import io.legado.app.databinding.DialogRecyclerViewBinding
+import io.legado.app.databinding.ItemServerSelectBinding
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.theme.backgroundColor
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.ui.widget.compose.ComposeConfirmDialog
+import io.legado.app.ui.widget.recycler.VerticalDivider
+import io.legado.app.utils.applyTint
+import io.legado.app.utils.setLayout
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import io.legado.app.utils.visible
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.launch
+
+/**
+ * 服务器配置
+ */
+class ServersDialog : BaseDialogFragment(R.layout.dialog_recycler_view),
+    Toolbar.OnMenuItemClickListener {
+
+    val binding by viewBinding(DialogRecyclerViewBinding::bind)
+    val viewModel by viewModels<ServersViewModel>()
+
+    private val callback get() = (activity as? Callback)
+    private val adapter by lazy { ServersAdapter(requireContext()) }
+
+    override fun onStart() {
+        super.onStart()
+        setLayout(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
+    }
+
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        binding.toolBar.setBackgroundColor(primaryColor)
+        binding.toolBar.setTitle(R.string.server_config)
+        initView()
+        initData()
+    }
+
+    private fun initView() {
+        binding.toolBar.inflateMenu(R.menu.servers)
+        binding.toolBar.menu.applyTint(requireContext())
+        binding.toolBar.setOnMenuItemClickListener(this)
+        binding.recyclerView.layoutManager = LinearLayoutManager(requireContext())
+        binding.recyclerView.addItemDecoration(VerticalDivider(requireContext()))
+        binding.recyclerView.adapter = adapter
+        binding.tvFooterLeft.text = getString(R.string.text_default)
+        binding.tvFooterLeft.visible()
+        binding.tvFooterLeft.setOnClickListener {
+            AppConfig.remoteServerId = DEFAULT_WEBDAV_ID
+            dismissAllowingStateLoss()
+        }
+        binding.tvCancel.visible()
+        binding.tvCancel.setOnClickListener {
+            dismissAllowingStateLoss()
+        }
+        binding.tvOk.visible()
+        binding.tvOk.setOnClickListener {
+            AppConfig.remoteServerId = adapter.selectServerId
+            dismissAllowingStateLoss()
+        }
+    }
+
+    private fun initData() {
+        lifecycleScope.launch {
+            appDb.serverDao.observeAll().catch {
+                AppLog.put("服务器配置界面获取数据失败\n${it.localizedMessage}", it)
+            }.flowOn(IO).collect {
+                adapter.setItems(it)
+            }
+        }
+    }
+
+    override fun onMenuItemClick(item: MenuItem): Boolean {
+        when (item.itemId) {
+            R.id.menu_add -> showDialogFragment(ServerConfigDialog())
+        }
+        return true
+    }
+
+    override fun onDismiss(dialog: DialogInterface) {
+        super.onDismiss(dialog)
+        callback?.onDialogDismiss("serversDialog")
+    }
+
+    inner class ServersAdapter(context: Context) :
+        RecyclerAdapter<Server, ItemServerSelectBinding>(context) {
+
+        var selectServerId: Long = AppConfig.remoteServerId
+
+        override fun getViewBinding(parent: ViewGroup): ItemServerSelectBinding {
+            return ItemServerSelectBinding.inflate(inflater, parent, false)
+        }
+
+        override fun registerListener(holder: ItemViewHolder, binding: ItemServerSelectBinding) {
+            binding.rbServer.setOnUserCheckedChangeListener { isChecked ->
+                if (isChecked) {
+                    selectServerId = getItemByLayoutPosition(holder.layoutPosition)!!.id
+                    adapter.updateItems(0, itemCount - 1, "upSelect")
+                }
+            }
+            binding.ivEdit.setOnClickListener {
+                getItemByLayoutPosition(holder.layoutPosition)?.let { server ->
+                    showDialogFragment(ServerConfigDialog(server.id))
+                }
+            }
+            binding.ivDelete.setOnClickListener {
+                val server = getItemByLayoutPosition(holder.layoutPosition)
+                    ?: return@setOnClickListener
+                showDialogFragment(
+                    ComposeConfirmDialog.create(
+                        title = getString(R.string.draw),
+                        message = getString(R.string.sure_del),
+                        positiveText = getString(R.string.yes),
+                        negativeText = getString(R.string.no),
+                        dangerPositive = true,
+                        onPositive = {
+                            viewModel.delete(server)
+                        }
+                    )
+                )
+            }
+        }
+
+        override fun convert(
+            holder: ItemViewHolder,
+            binding: ItemServerSelectBinding,
+            item: Server,
+            payloads: MutableList<Any>
+        ) {
+            if (payloads.isEmpty()) {
+                binding.root.setBackgroundColor(context.backgroundColor)
+                binding.rbServer.text = item.name
+                binding.rbServer.isChecked = item.id == selectServerId
+            } else {
+                binding.rbServer.isChecked = item.id == selectServerId
+            }
+        }
+
+    }
+
+    interface Callback {
+
+        fun onDialogDismiss(tag: String)
+
+    }
+
+}

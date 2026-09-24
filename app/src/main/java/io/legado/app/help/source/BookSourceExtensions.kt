@@ -1,1 +1,168 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuc291cmNlCgppbXBvcnQgY29tLnNjcmlwdC5yaGluby5ydW5TY3JpcHRXaXRoQ29udGV4dAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5Cb29rU291cmNlVHlwZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5Cb29rVHlwZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rU291cmNlUGFydAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLnJ1bGUuRXhwbG9yZUtpbmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkubWFpbi5leHBsb3JlLkV4cGxvcmVBZGFwdGVyLkNvbXBhbmlvbi5leHBsb3JlSW5mb01hcExpc3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuQUNhY2hlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuSW5mb01hcAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5NRDVVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbkFycmF5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzSnNvbkFycmF5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnByaW50T25EZWJ1ZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3luYy5NdXRleAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMud2l0aExvY2sKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuQ29uY3VycmVudEhhc2hNYXAKCi8qKgogKiDph4fnlKhtZDXkvZzkuLprZXnlj6/ku6XlnKjliIbnsbvkv67mlLnlkI7oh6rliqjph43mlrDorqHnrpcs5LiN6ZyA6KaB5omL5Yqo5Yi35pawCiAqLwoKcHJpdmF0ZSB2YWwgbXV0ZXhNYXAgYnkgbGF6eSB7IGhhc2hNYXBPZjxTdHJpbmcsIE11dGV4PigpIH0KcHJpdmF0ZSB2YWwgZXhwbG9yZUtpbmRzTWFwIGJ5IGxhenkgeyBDb25jdXJyZW50SGFzaE1hcDxTdHJpbmcsIExpc3Q8RXhwbG9yZUtpbmQ+PigpIH0KcHJpdmF0ZSB2YWwgYUNhY2hlIGJ5IGxhenkgeyBBQ2FjaGUuZ2V0KCJleHBsb3JlIikgfQoKcHJpdmF0ZSBmdW4gQm9va1NvdXJjZS5nZXRFeHBsb3JlS2luZHNLZXkoKTogU3RyaW5nIHsKICAgIHZhbCBzb3VyY2VTdGF0ZSA9IGxpc3RPZigKICAgICAgICBNRDVVdGlscy5tZDVFbmNvZGUxNihnZXRWYXJpYWJsZSgpKSwKICAgICAgICBnZXQoInR5cGUiKSwKICAgICAgICBnZXQoIm9yZGVyIiksCiAgICAgICAgZ2V0KCJob3N0SW5kZXgiKSwKICAgICAgICBnZXQoImhvc3QiKQogICAgKS5qb2luVG9TdHJpbmcoInwiKQogICAgcmV0dXJuIE1ENVV0aWxzLm1kNUVuY29kZSgKICAgICAgICBsaXN0T2YoCiAgICAgICAgICAgIGJvb2tTb3VyY2VVcmwsCiAgICAgICAgICAgIGV4cGxvcmVVcmwub3JFbXB0eSgpLAogICAgICAgICAgICBqc0xpYi5vckVtcHR5KCksCiAgICAgICAgICAgIGxhc3RVcGRhdGVUaW1lLnRvU3RyaW5nKCksCiAgICAgICAgICAgIHNvdXJjZVN0YXRlCiAgICAgICAgKS5qb2luVG9TdHJpbmcoIlxuIikKICAgICkKfQoKcHJpdmF0ZSBmdW4gQm9va1NvdXJjZVBhcnQuZ2V0RXhwbG9yZUtpbmRzS2V5KCk6IFN0cmluZyB7CiAgICByZXR1cm4gZ2V0Qm9va1NvdXJjZSgpISEuZ2V0RXhwbG9yZUtpbmRzS2V5KCkKfQoKc3VzcGVuZCBmdW4gQm9va1NvdXJjZVBhcnQuZXhwbG9yZUtpbmRzKCk6IExpc3Q8RXhwbG9yZUtpbmQ+IHsKICAgIHJldHVybiBnZXRCb29rU291cmNlKCkhIS5leHBsb3JlS2luZHMoKQp9CgpzdXNwZW5kIGZ1biBCb29rU291cmNlLmV4cGxvcmVLaW5kcygpOiBMaXN0PEV4cGxvcmVLaW5kPiB7CiAgICB2YWwgZXhwbG9yZUtpbmRzS2V5ID0gZ2V0RXhwbG9yZUtpbmRzS2V5KCkKICAgIGV4cGxvcmVLaW5kc01hcFtleHBsb3JlS2luZHNLZXldPy5sZXQgeyByZXR1cm4gaXQgfQogICAgdmFsIGV4cGxvcmVVcmwgPSBleHBsb3JlVXJsCiAgICBpZiAoZXhwbG9yZVVybC5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICByZXR1cm4gZW1wdHlMaXN0KCkKICAgIH0KICAgIHZhbCBtdXRleCA9IG11dGV4TWFwW2Jvb2tTb3VyY2VVcmxdID86IE11dGV4KCkuYXBwbHkgeyBtdXRleE1hcFtib29rU291cmNlVXJsXSA9IHRoaXMgfQogICAgbXV0ZXgud2l0aExvY2sgewogICAgICAgIGV4cGxvcmVLaW5kc01hcFtleHBsb3JlS2luZHNLZXldPy5sZXQgeyByZXR1cm4gaXQgfQogICAgICAgIHZhbCBraW5kcyA9IGFycmF5TGlzdE9mPEV4cGxvcmVLaW5kPigpCiAgICAgICAgd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHZhbCBydWxlU3RyID0gd2hlbiB7CiAgICAgICAgICAgICAgICAgICAgZXhwbG9yZVVybC5zdGFydHNXaXRoKCJAanM6IiwgdHJ1ZSkgLT4gewogICAgICAgICAgICAgICAgICAgICAgICBhQ2FjaGUuZ2V0QXNTdHJpbmcoZXhwbG9yZUtpbmRzS2V5KT8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0gPzogcnVuIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBleHBsb3JlSW5mb01hcCA9IGV4cGxvcmVJbmZvTWFwTGlzdFtib29rU291cmNlVXJsXSA/OiBJbmZvTWFwKGJvb2tTb3VyY2VVcmwpLmFsc28gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGV4cGxvcmVJbmZvTWFwTGlzdC5wdXQoYm9va1NvdXJjZVVybCwgaXQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBydW5TY3JpcHRXaXRoQ29udGV4dCB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZXZhbEpTKGV4cGxvcmVVcmwuc3Vic3RyaW5nKDQpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgiaW5mb01hcCIsIGV4cGxvcmVJbmZvTWFwKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0/LnRvU3RyaW5nKCk/LnRyaW0oKS5vckVtcHR5KCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0uYWxzbyB7IHJ1bGUgLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAocnVsZS5pc1ZhbGlkRXhwbG9yZUtpbmRzUnVsZSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGFDYWNoZS5wdXQoZXhwbG9yZUtpbmRzS2V5LCBydWxlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBleHBsb3JlVXJsLnN0YXJ0c1dpdGgoIjxqcz4iLCB0cnVlKSAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIGFDYWNoZS5nZXRBc1N0cmluZyhleHBsb3JlS2luZHNLZXkpPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfSA/OiBydW4gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGV4cGxvcmVJbmZvTWFwID0gZXhwbG9yZUluZm9NYXBMaXN0W2Jvb2tTb3VyY2VVcmxdID86IEluZm9NYXAoYm9va1NvdXJjZVVybCkuYWxzbyB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZXhwbG9yZUluZm9NYXBMaXN0LnB1dChib29rU291cmNlVXJsLCBpdCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJ1blNjcmlwdFdpdGhDb250ZXh0IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBldmFsSlMoZXhwbG9yZVVybC5zdWJzdHJpbmcoNCwgZXhwbG9yZVVybC5sYXN0SW5kZXhPZigiPCIpKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwdXQoImluZm9NYXAiLCBleHBsb3JlSW5mb01hcCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9Py50b1N0cmluZygpPy50cmltKCkub3JFbXB0eSgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LmFsc28geyBydWxlIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHJ1bGUuaXNWYWxpZEV4cGxvcmVLaW5kc1J1bGUoKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhQ2FjaGUucHV0KGV4cGxvcmVLaW5kc0tleSwgcnVsZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiBleHBsb3JlVXJsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoIXJ1bGVTdHIuaXNWYWxpZEV4cGxvcmVLaW5kc1J1bGUoKSkgewogICAgICAgICAgICAgICAgICAgIHJldHVybkBydW5DYXRjaGluZwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKHJ1bGVTdHIuaXNKc29uQXJyYXkoKSkgewogICAgICAgICAgICAgICAgICAgIEdTT04uZnJvbUpzb25BcnJheTxFeHBsb3JlS2luZD4ocnVsZVN0cikuZ2V0T3JUaHJvdygpLmxldCB7CiAgICAgICAgICAgICAgICAgICAgICAgIGtpbmRzLmFkZEFsbChpdCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHJ1bGVTdHIuc3BsaXQoIigmJnxcbikrIi50b1JlZ2V4KCkpLmZvckVhY2ggeyBraW5kU3RyIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBraW5kQ2ZnID0ga2luZFN0ci5zcGxpdCgiOjoiKQogICAgICAgICAgICAgICAgICAgICAgICBraW5kcy5hZGQoRXhwbG9yZUtpbmQoa2luZENmZy5maXJzdCgpLCBraW5kQ2ZnLmdldE9yTnVsbCgxKSkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgICAgICBraW5kcy5hZGQoRXhwbG9yZUtpbmQoIkVSUk9SOiR7aXQubG9jYWxpemVkTWVzc2FnZX0iLCBpdC5zdGFja1RyYWNlVG9TdHJpbmcoKSkpCiAgICAgICAgICAgICAgICBpdC5wcmludE9uRGVidWcoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGV4cGxvcmVLaW5kc01hcFtleHBsb3JlS2luZHNLZXldID0ga2luZHMKICAgICAgICByZXR1cm4ga2luZHMKICAgIH0KfQoKcHJpdmF0ZSBmdW4gU3RyaW5nLmlzVmFsaWRFeHBsb3JlS2luZHNSdWxlKCk6IEJvb2xlYW4gewogICAgdmFsIHJ1bGUgPSB0cmltKCkKICAgIGlmIChydWxlLmlzQmxhbmsoKSkgcmV0dXJuIGZhbHNlCiAgICBpZiAocnVsZS5lcXVhbHMoIm51bGwiLCBpZ25vcmVDYXNlID0gdHJ1ZSkpIHJldHVybiBmYWxzZQogICAgaWYgKHJ1bGUuZXF1YWxzKCJ1bmRlZmluZWQiLCBpZ25vcmVDYXNlID0gdHJ1ZSkpIHJldHVybiBmYWxzZQogICAgcmV0dXJuIHRydWUKfQoKc3VzcGVuZCBmdW4gQm9va1NvdXJjZVBhcnQuY2xlYXJFeHBsb3JlS2luZHNDYWNoZSgpIHsKICAgIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgdmFsIGV4cGxvcmVLaW5kc0tleSA9IGdldEV4cGxvcmVLaW5kc0tleSgpCiAgICAgICAgYUNhY2hlLnJlbW92ZShleHBsb3JlS2luZHNLZXkpCiAgICAgICAgZXhwbG9yZUtpbmRzTWFwLnJlbW92ZShleHBsb3JlS2luZHNLZXkpCiAgICB9Cn0KCnN1c3BlbmQgZnVuIEJvb2tTb3VyY2UuY2xlYXJFeHBsb3JlS2luZHNDYWNoZSgpIHsKICAgIHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7CiAgICAgICAgdmFsIGV4cGxvcmVLaW5kc0tleSA9IGdldEV4cGxvcmVLaW5kc0tleSgpCiAgICAgICAgYUNhY2hlLnJlbW92ZShleHBsb3JlS2luZHNLZXkpCiAgICAgICAgZXhwbG9yZUtpbmRzTWFwLnJlbW92ZShleHBsb3JlS2luZHNLZXkpCiAgICB9Cn0KCmZ1biBCb29rU291cmNlLmV4cGxvcmVLaW5kc0pzb24oKTogU3RyaW5nIHsKICAgIHZhbCBleHBsb3JlS2luZHNLZXkgPSBnZXRFeHBsb3JlS2luZHNLZXkoKQogICAgcmV0dXJuIGFDYWNoZS5nZXRBc1N0cmluZyhleHBsb3JlS2luZHNLZXkpPy50YWtlSWYgeyBpdC5pc0pzb25BcnJheSgpIH0KICAgICAgICA/OiBleHBsb3JlVXJsLnRha2VJZiB7IGl0LmlzSnNvbkFycmF5KCkgfQogICAgICAgID86ICIiCn0KCmZ1biBCb29rU291cmNlLmdldEJvb2tUeXBlKCk6IEludCB7CiAgICByZXR1cm4gd2hlbiAoYm9va1NvdXJjZVR5cGUpIHsKICAgICAgICBCb29rU291cmNlVHlwZS5maWxlIC0+IEJvb2tUeXBlLnRleHQgb3IgQm9va1R5cGUud2ViRmlsZQogICAgICAgIEJvb2tTb3VyY2VUeXBlLmltYWdlIC0+IEJvb2tUeXBlLmltYWdlCiAgICAgICAgQm9va1NvdXJjZVR5cGUuYXVkaW8gLT4gQm9va1R5cGUuYXVkaW8KICAgICAgICBCb29rU291cmNlVHlwZS52aWRlbyAtPiBCb29rVHlwZS52aWRlbwogICAgICAgIGVsc2UgLT4gQm9va1R5cGUudGV4dAogICAgfQp9Cg==
+package io.legado.app.help.source
+
+import com.script.rhino.runScriptWithContext
+import io.legado.app.constant.BookSourceType
+import io.legado.app.constant.BookType
+import io.legado.app.data.entities.BookSource
+import io.legado.app.data.entities.BookSourcePart
+import io.legado.app.data.entities.rule.ExploreKind
+import io.legado.app.ui.main.explore.ExploreAdapter.Companion.exploreInfoMapList
+import io.legado.app.utils.ACache
+import io.legado.app.utils.GSON
+import io.legado.app.utils.InfoMap
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.fromJsonArray
+import io.legado.app.utils.isJsonArray
+import io.legado.app.utils.printOnDebug
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
+import java.util.concurrent.ConcurrentHashMap
+
+/**
+ * 采用md5作为key可以在分类修改后自动重新计算,不需要手动刷新
+ */
+
+private val mutexMap by lazy { hashMapOf<String, Mutex>() }
+private val exploreKindsMap by lazy { ConcurrentHashMap<String, List<ExploreKind>>() }
+private val aCache by lazy { ACache.get("explore") }
+
+private fun BookSource.getExploreKindsKey(): String {
+    val sourceState = listOf(
+        MD5Utils.md5Encode16(getVariable()),
+        get("type"),
+        get("order"),
+        get("hostIndex"),
+        get("host")
+    ).joinToString("|")
+    return MD5Utils.md5Encode(
+        listOf(
+            bookSourceUrl,
+            exploreUrl.orEmpty(),
+            jsLib.orEmpty(),
+            lastUpdateTime.toString(),
+            sourceState
+        ).joinToString("\n")
+    )
+}
+
+private fun BookSourcePart.getExploreKindsKey(): String {
+    return getBookSource()!!.getExploreKindsKey()
+}
+
+suspend fun BookSourcePart.exploreKinds(): List<ExploreKind> {
+    return getBookSource()!!.exploreKinds()
+}
+
+suspend fun BookSource.exploreKinds(): List<ExploreKind> {
+    val exploreKindsKey = getExploreKindsKey()
+    exploreKindsMap[exploreKindsKey]?.let { return it }
+    val exploreUrl = exploreUrl
+    if (exploreUrl.isNullOrBlank()) {
+        return emptyList()
+    }
+    val mutex = mutexMap[bookSourceUrl] ?: Mutex().apply { mutexMap[bookSourceUrl] = this }
+    mutex.withLock {
+        exploreKindsMap[exploreKindsKey]?.let { return it }
+        val kinds = arrayListOf<ExploreKind>()
+        withContext(Dispatchers.IO) {
+            kotlin.runCatching {
+                val ruleStr = when {
+                    exploreUrl.startsWith("@js:", true) -> {
+                        aCache.getAsString(exploreKindsKey)?.takeIf { it.isNotBlank() } ?: run {
+                            val exploreInfoMap = exploreInfoMapList[bookSourceUrl] ?: InfoMap(bookSourceUrl).also {
+                                exploreInfoMapList.put(bookSourceUrl, it)
+                            }
+                            runScriptWithContext {
+                                evalJS(exploreUrl.substring(4)) {
+                                    put("infoMap", exploreInfoMap)
+                                }?.toString()?.trim().orEmpty()
+                            }.also { rule ->
+                                if (rule.isValidExploreKindsRule()) {
+                                    aCache.put(exploreKindsKey, rule)
+                                }
+                            }
+                        }
+                    }
+                    exploreUrl.startsWith("<js>", true) -> {
+                        aCache.getAsString(exploreKindsKey)?.takeIf { it.isNotBlank() } ?: run {
+                            val exploreInfoMap = exploreInfoMapList[bookSourceUrl] ?: InfoMap(bookSourceUrl).also {
+                                exploreInfoMapList.put(bookSourceUrl, it)
+                            }
+                            runScriptWithContext {
+                                evalJS(exploreUrl.substring(4, exploreUrl.lastIndexOf("<"))) {
+                                    put("infoMap", exploreInfoMap)
+                                }?.toString()?.trim().orEmpty()
+                            }.also { rule ->
+                                if (rule.isValidExploreKindsRule()) {
+                                    aCache.put(exploreKindsKey, rule)
+                                }
+                            }
+                        }
+                    }
+                    else -> exploreUrl
+                }
+                if (!ruleStr.isValidExploreKindsRule()) {
+                    return@runCatching
+                }
+                if (ruleStr.isJsonArray()) {
+                    GSON.fromJsonArray<ExploreKind>(ruleStr).getOrThrow().let {
+                        kinds.addAll(it)
+                    }
+                } else {
+                    ruleStr.split("(&&|\n)+".toRegex()).forEach { kindStr ->
+                        val kindCfg = kindStr.split("::")
+                        kinds.add(ExploreKind(kindCfg.first(), kindCfg.getOrNull(1)))
+                    }
+                }
+            }.onFailure {
+                kinds.add(ExploreKind("ERROR:${it.localizedMessage}", it.stackTraceToString()))
+                it.printOnDebug()
+            }
+        }
+        exploreKindsMap[exploreKindsKey] = kinds
+        return kinds
+    }
+}
+
+private fun String.isValidExploreKindsRule(): Boolean {
+    val rule = trim()
+    if (rule.isBlank()) return false
+    if (rule.equals("null", ignoreCase = true)) return false
+    if (rule.equals("undefined", ignoreCase = true)) return false
+    return true
+}
+
+suspend fun BookSourcePart.clearExploreKindsCache() {
+    withContext(Dispatchers.IO) {
+        val exploreKindsKey = getExploreKindsKey()
+        aCache.remove(exploreKindsKey)
+        exploreKindsMap.remove(exploreKindsKey)
+    }
+}
+
+suspend fun BookSource.clearExploreKindsCache() {
+    withContext(Dispatchers.IO) {
+        val exploreKindsKey = getExploreKindsKey()
+        aCache.remove(exploreKindsKey)
+        exploreKindsMap.remove(exploreKindsKey)
+    }
+}
+
+fun BookSource.exploreKindsJson(): String {
+    val exploreKindsKey = getExploreKindsKey()
+    return aCache.getAsString(exploreKindsKey)?.takeIf { it.isJsonArray() }
+        ?: exploreUrl.takeIf { it.isJsonArray() }
+        ?: ""
+}
+
+fun BookSource.getBookType(): Int {
+    return when (bookSourceType) {
+        BookSourceType.file -> BookType.text or BookType.webFile
+        BookSourceType.image -> BookType.image
+        BookSourceType.audio -> BookType.audio
+        BookSourceType.video -> BookType.video
+        else -> BookType.text
+    }
+}

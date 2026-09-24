@@ -1,1 +1,115 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNhbnZhcwppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5QYWludAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5SZWN0RgppbXBvcnQgYW5kcm9pZC51dGlsLkF0dHJpYnV0ZVNldAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZHBUb1B4CmltcG9ydCBrb3RsaW4ubWF0aC5taW4KCmNsYXNzIEltYWdlQ3JvcE92ZXJsYXlWaWV3IEBKdm1PdmVybG9hZHMgY29uc3RydWN0b3IoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgYXR0cnM6IEF0dHJpYnV0ZVNldD8gPSBudWxsCikgOiBWaWV3KGNvbnRleHQsIGF0dHJzKSB7CgogICAgcHJpdmF0ZSB2YWwgY3JvcFJlY3QgPSBSZWN0RigpCiAgICBwcml2YXRlIHZhbCBkaW1QYWludCA9IFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykuYXBwbHkgewogICAgICAgIGNvbG9yID0gMHg5OTAwMDAwMC50b0ludCgpCiAgICB9CiAgICBwcml2YXRlIHZhbCBib3JkZXJQYWludCA9IFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykuYXBwbHkgewogICAgICAgIGNvbG9yID0gQ29sb3IuV0hJVEUKICAgICAgICBzdHlsZSA9IFBhaW50LlN0eWxlLlNUUk9LRQogICAgICAgIHN0cm9rZVdpZHRoID0gMS41Zi5kcFRvUHgoKQogICAgfQogICAgcHJpdmF0ZSB2YWwgZ3JpZFBhaW50ID0gUGFpbnQoUGFpbnQuQU5USV9BTElBU19GTEFHKS5hcHBseSB7CiAgICAgICAgY29sb3IgPSAweDY2RkZGRkZGCiAgICAgICAgc3R5bGUgPSBQYWludC5TdHlsZS5TVFJPS0UKICAgICAgICBzdHJva2VXaWR0aCA9IDAuNzVmLmRwVG9QeCgpCiAgICB9CgogICAgdmFyIGFzcGVjdFdpZHRoOiBJbnQgPSAxCiAgICAgICAgcHJpdmF0ZSBzZXQKICAgIHZhciBhc3BlY3RIZWlnaHQ6IEludCA9IDEKICAgICAgICBwcml2YXRlIHNldAoKICAgIGZ1biBzZXRBc3BlY3Qod2lkdGg6IEludCwgaGVpZ2h0OiBJbnQpIHsKICAgICAgICBhc3BlY3RXaWR0aCA9IHdpZHRoLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICBhc3BlY3RIZWlnaHQgPSBoZWlnaHQuY29lcmNlQXRMZWFzdCgxKQogICAgICAgIHVwZGF0ZUNyb3BSZWN0KCkKICAgICAgICBpbnZhbGlkYXRlKCkKICAgIH0KCiAgICBmdW4gZ2V0Q3JvcFJlY3QoKTogUmVjdEYgPSBSZWN0Rihjcm9wUmVjdCkKCiAgICBvdmVycmlkZSBmdW4gb25TaXplQ2hhbmdlZCh3OiBJbnQsIGg6IEludCwgb2xkdzogSW50LCBvbGRoOiBJbnQpIHsKICAgICAgICBzdXBlci5vblNpemVDaGFuZ2VkKHcsIGgsIG9sZHcsIG9sZGgpCiAgICAgICAgdXBkYXRlQ3JvcFJlY3QoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRyYXcoY2FudmFzOiBDYW52YXMpIHsKICAgICAgICBzdXBlci5vbkRyYXcoY2FudmFzKQogICAgICAgIGlmIChjcm9wUmVjdC5pc0VtcHR5KSByZXR1cm4KICAgICAgICBjYW52YXMuZHJhd1JlY3QoMGYsIDBmLCB3aWR0aC50b0Zsb2F0KCksIGNyb3BSZWN0LnRvcCwgZGltUGFpbnQpCiAgICAgICAgY2FudmFzLmRyYXdSZWN0KDBmLCBjcm9wUmVjdC5ib3R0b20sIHdpZHRoLnRvRmxvYXQoKSwgaGVpZ2h0LnRvRmxvYXQoKSwgZGltUGFpbnQpCiAgICAgICAgY2FudmFzLmRyYXdSZWN0KDBmLCBjcm9wUmVjdC50b3AsIGNyb3BSZWN0LmxlZnQsIGNyb3BSZWN0LmJvdHRvbSwgZGltUGFpbnQpCiAgICAgICAgY2FudmFzLmRyYXdSZWN0KGNyb3BSZWN0LnJpZ2h0LCBjcm9wUmVjdC50b3AsIHdpZHRoLnRvRmxvYXQoKSwgY3JvcFJlY3QuYm90dG9tLCBkaW1QYWludCkKICAgICAgICBjYW52YXMuZHJhd1JlY3QoY3JvcFJlY3QsIGJvcmRlclBhaW50KQogICAgICAgIHZhbCB0aGlyZFdpZHRoID0gY3JvcFJlY3Qud2lkdGgoKSAvIDNmCiAgICAgICAgdmFsIHRoaXJkSGVpZ2h0ID0gY3JvcFJlY3QuaGVpZ2h0KCkgLyAzZgogICAgICAgIGNhbnZhcy5kcmF3TGluZSgKICAgICAgICAgICAgY3JvcFJlY3QubGVmdCArIHRoaXJkV2lkdGgsCiAgICAgICAgICAgIGNyb3BSZWN0LnRvcCwKICAgICAgICAgICAgY3JvcFJlY3QubGVmdCArIHRoaXJkV2lkdGgsCiAgICAgICAgICAgIGNyb3BSZWN0LmJvdHRvbSwKICAgICAgICAgICAgZ3JpZFBhaW50CiAgICAgICAgKQogICAgICAgIGNhbnZhcy5kcmF3TGluZSgKICAgICAgICAgICAgY3JvcFJlY3QubGVmdCArIHRoaXJkV2lkdGggKiAyZiwKICAgICAgICAgICAgY3JvcFJlY3QudG9wLAogICAgICAgICAgICBjcm9wUmVjdC5sZWZ0ICsgdGhpcmRXaWR0aCAqIDJmLAogICAgICAgICAgICBjcm9wUmVjdC5ib3R0b20sCiAgICAgICAgICAgIGdyaWRQYWludAogICAgICAgICkKICAgICAgICBjYW52YXMuZHJhd0xpbmUoCiAgICAgICAgICAgIGNyb3BSZWN0LmxlZnQsCiAgICAgICAgICAgIGNyb3BSZWN0LnRvcCArIHRoaXJkSGVpZ2h0LAogICAgICAgICAgICBjcm9wUmVjdC5yaWdodCwKICAgICAgICAgICAgY3JvcFJlY3QudG9wICsgdGhpcmRIZWlnaHQsCiAgICAgICAgICAgIGdyaWRQYWludAogICAgICAgICkKICAgICAgICBjYW52YXMuZHJhd0xpbmUoCiAgICAgICAgICAgIGNyb3BSZWN0LmxlZnQsCiAgICAgICAgICAgIGNyb3BSZWN0LnRvcCArIHRoaXJkSGVpZ2h0ICogMmYsCiAgICAgICAgICAgIGNyb3BSZWN0LnJpZ2h0LAogICAgICAgICAgICBjcm9wUmVjdC50b3AgKyB0aGlyZEhlaWdodCAqIDJmLAogICAgICAgICAgICBncmlkUGFpbnQKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBkYXRlQ3JvcFJlY3QoKSB7CiAgICAgICAgaWYgKHdpZHRoIDw9IDAgfHwgaGVpZ2h0IDw9IDApIHJldHVybgogICAgICAgIHZhbCBob3Jpem9udGFsUGFkZGluZyA9IDI0LmRwVG9QeCgpLnRvRmxvYXQoKQogICAgICAgIHZhbCB0b3BQYWRkaW5nID0gMzYuZHBUb1B4KCkudG9GbG9hdCgpCiAgICAgICAgdmFsIGJvdHRvbVBhZGRpbmcgPSA4OC5kcFRvUHgoKS50b0Zsb2F0KCkKICAgICAgICB2YWwgYXZhaWxhYmxlV2lkdGggPSAod2lkdGggLSBob3Jpem9udGFsUGFkZGluZyAqIDJmKS5jb2VyY2VBdExlYXN0KDFmKQogICAgICAgIHZhbCBhdmFpbGFibGVIZWlnaHQgPSAoaGVpZ2h0IC0gdG9wUGFkZGluZyAtIGJvdHRvbVBhZGRpbmcpLmNvZXJjZUF0TGVhc3QoMWYpCiAgICAgICAgdmFsIHRhcmdldFJhdGlvID0gYXNwZWN0V2lkdGgudG9GbG9hdCgpIC8gYXNwZWN0SGVpZ2h0CiAgICAgICAgdmFyIGNyb3BXaWR0aCA9IGF2YWlsYWJsZVdpZHRoCiAgICAgICAgdmFyIGNyb3BIZWlnaHQgPSBjcm9wV2lkdGggLyB0YXJnZXRSYXRpbwogICAgICAgIGlmIChjcm9wSGVpZ2h0ID4gYXZhaWxhYmxlSGVpZ2h0KSB7CiAgICAgICAgICAgIGNyb3BIZWlnaHQgPSBhdmFpbGFibGVIZWlnaHQKICAgICAgICAgICAgY3JvcFdpZHRoID0gY3JvcEhlaWdodCAqIHRhcmdldFJhdGlvCiAgICAgICAgfQogICAgICAgIHZhbCBtYXhTaXplID0gbWluKGF2YWlsYWJsZVdpZHRoLCBhdmFpbGFibGVIZWlnaHQpCiAgICAgICAgaWYgKGFzcGVjdFdpZHRoID09IGFzcGVjdEhlaWdodCkgewogICAgICAgICAgICBjcm9wV2lkdGggPSBtYXhTaXplCiAgICAgICAgICAgIGNyb3BIZWlnaHQgPSBtYXhTaXplCiAgICAgICAgfQogICAgICAgIHZhbCBsZWZ0ID0gKHdpZHRoIC0gY3JvcFdpZHRoKSAvIDJmCiAgICAgICAgdmFsIHRvcCA9IHRvcFBhZGRpbmcgKyAoYXZhaWxhYmxlSGVpZ2h0IC0gY3JvcEhlaWdodCkgLyAyZgogICAgICAgIGNyb3BSZWN0LnNldChsZWZ0LCB0b3AsIGxlZnQgKyBjcm9wV2lkdGgsIHRvcCArIGNyb3BIZWlnaHQpCiAgICB9Cn0K
+package io.legado.app.ui.widget
+
+import android.content.Context
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Paint
+import android.graphics.RectF
+import android.util.AttributeSet
+import android.view.View
+import io.legado.app.utils.dpToPx
+import kotlin.math.min
+
+class ImageCropOverlayView @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : View(context, attrs) {
+
+    private val cropRect = RectF()
+    private val dimPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        color = 0x99000000.toInt()
+    }
+    private val borderPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        color = Color.WHITE
+        style = Paint.Style.STROKE
+        strokeWidth = 1.5f.dpToPx()
+    }
+    private val gridPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        color = 0x66FFFFFF
+        style = Paint.Style.STROKE
+        strokeWidth = 0.75f.dpToPx()
+    }
+
+    var aspectWidth: Int = 1
+        private set
+    var aspectHeight: Int = 1
+        private set
+
+    fun setAspect(width: Int, height: Int) {
+        aspectWidth = width.coerceAtLeast(1)
+        aspectHeight = height.coerceAtLeast(1)
+        updateCropRect()
+        invalidate()
+    }
+
+    fun getCropRect(): RectF = RectF(cropRect)
+
+    override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
+        super.onSizeChanged(w, h, oldw, oldh)
+        updateCropRect()
+    }
+
+    override fun onDraw(canvas: Canvas) {
+        super.onDraw(canvas)
+        if (cropRect.isEmpty) return
+        canvas.drawRect(0f, 0f, width.toFloat(), cropRect.top, dimPaint)
+        canvas.drawRect(0f, cropRect.bottom, width.toFloat(), height.toFloat(), dimPaint)
+        canvas.drawRect(0f, cropRect.top, cropRect.left, cropRect.bottom, dimPaint)
+        canvas.drawRect(cropRect.right, cropRect.top, width.toFloat(), cropRect.bottom, dimPaint)
+        canvas.drawRect(cropRect, borderPaint)
+        val thirdWidth = cropRect.width() / 3f
+        val thirdHeight = cropRect.height() / 3f
+        canvas.drawLine(
+            cropRect.left + thirdWidth,
+            cropRect.top,
+            cropRect.left + thirdWidth,
+            cropRect.bottom,
+            gridPaint
+        )
+        canvas.drawLine(
+            cropRect.left + thirdWidth * 2f,
+            cropRect.top,
+            cropRect.left + thirdWidth * 2f,
+            cropRect.bottom,
+            gridPaint
+        )
+        canvas.drawLine(
+            cropRect.left,
+            cropRect.top + thirdHeight,
+            cropRect.right,
+            cropRect.top + thirdHeight,
+            gridPaint
+        )
+        canvas.drawLine(
+            cropRect.left,
+            cropRect.top + thirdHeight * 2f,
+            cropRect.right,
+            cropRect.top + thirdHeight * 2f,
+            gridPaint
+        )
+    }
+
+    private fun updateCropRect() {
+        if (width <= 0 || height <= 0) return
+        val horizontalPadding = 24.dpToPx().toFloat()
+        val topPadding = 36.dpToPx().toFloat()
+        val bottomPadding = 88.dpToPx().toFloat()
+        val availableWidth = (width - horizontalPadding * 2f).coerceAtLeast(1f)
+        val availableHeight = (height - topPadding - bottomPadding).coerceAtLeast(1f)
+        val targetRatio = aspectWidth.toFloat() / aspectHeight
+        var cropWidth = availableWidth
+        var cropHeight = cropWidth / targetRatio
+        if (cropHeight > availableHeight) {
+            cropHeight = availableHeight
+            cropWidth = cropHeight * targetRatio
+        }
+        val maxSize = min(availableWidth, availableHeight)
+        if (aspectWidth == aspectHeight) {
+            cropWidth = maxSize
+            cropHeight = maxSize
+        }
+        val left = (width - cropWidth) / 2f
+        val top = topPadding + (availableHeight - cropHeight) / 2f
+        cropRect.set(left, top, left + cropWidth, top + cropHeight)
+    }
+}

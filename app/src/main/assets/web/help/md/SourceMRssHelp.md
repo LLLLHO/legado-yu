@@ -1,1 +1,20 @@
-IyDorqLpmIXmupDnrqHnkIbnlYzpnaLluK7liqkKCiog6K6i6ZiF5rqQ5Y+v5Lul6YCa6L+H6KeE5YiZ6K6i6ZiF5LiA5Lqb572R57uc5YaF5a65Ciog5Lmm5rqQ5Y+z5LiK6KeS5qCH5b+XCiAgKiDnu7/ngrnooajnpLrkuabmupDmnInlj5HnjrAs5LiU5ZCv55So5LqG5Y+R546wCiAgKiDnuqLngrnooajnpLrkuabmupDmnInlj5HnjrAs5L2G5piv5pyq5ZCv55SoCiAgKiDmsqHmnInmoIflv5fooajnpLrmraTkuabmupDmsqHmnInlj5HnjrAKKiDlj7PkuIrop5LmnInliIbnu4Toj5zljZUs5Y+v5Lul5oyJ5YiG57uE562b6YCJ5Lmm5rqQCiog5Y+z5LiK6KeS5pu05aSa6I+c5Y2V6YeM5YyF5ZCrCiAgKiDmlrDlu7rorqLpmIXmupAKICAqIOacrOWcsOWvvOWFpQogICog572R57uc5a+85YWlCiAgKiDkuoznu7TnoIHlr7zlhaUKICAqIOWIhuS6q+mAieS4rea6kAoqIOmAieaLqea6kOeahOabtOWkmuaTjeS9nOWcqOWPs+S4i+inkueahOiPnOWNlemHjOmdoizmk43kvZzpg73mmK/pkojlr7npgInmi6nnmoTkuabmupAKICAqIOWQr+eUqOaJgOmAiQogICog56aB55So5omA6YCJCiAgKiDnva7pobbmiYDpgIkKICAqIOe9ruW6leaJgOmAiQogICog5a+85Ye65omA6YCJ
+# 订阅源管理界面帮助
+
+* 订阅源可以通过规则订阅一些网络内容
+* 书源右上角标志
+  * 绿点表示书源有发现,且启用了发现
+  * 红点表示书源有发现,但是未启用
+  * 没有标志表示此书源没有发现
+* 右上角有分组菜单,可以按分组筛选书源
+* 右上角更多菜单里包含
+  * 新建订阅源
+  * 本地导入
+  * 网络导入
+  * 二维码导入
+  * 分享选中源
+* 选择源的更多操作在右下角的菜单里面,操作都是针对选择的书源
+  * 启用所选
+  * 禁用所选
+  * 置顶所选
+  * 置底所选
+  * 导出所选

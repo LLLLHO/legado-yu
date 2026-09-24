@@ -1,1 +1,131 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5hcnRpY2xlCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTXV0YWJsZUxpdmVEYXRhCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUudmlld01vZGVsU2NvcGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlVmlld01vZGVsCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29yb3V0aW5lLkNvcm91dGluZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJzc0FydGljbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC53ZWJWaWV3LldlYlZpZXdQb29sCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLnJzcy5Sc3MKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhY2tUcmFjZVN0cgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzLklPCgoKY2xhc3MgUnNzQXJ0aWNsZXNWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKICAgIHZhbCBsb2FkRmluYWxseUxpdmVEYXRhID0gTXV0YWJsZUxpdmVEYXRhPEJvb2xlYW4+KCkKICAgIHZhbCBsb2FkRXJyb3JMaXZlRGF0YSA9IE11dGFibGVMaXZlRGF0YTxTdHJpbmc+KCkKICAgIHZhciBpc0xvYWRpbmcgPSB0cnVlCiAgICB2YXIgb3JkZXIgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgcHJpdmF0ZSB2YXIgbmV4dFBhZ2VVcmw6IFN0cmluZz8gPSBudWxsCiAgICBwcml2YXRlIHZhciBsb2FkSm9iOiBDb3JvdXRpbmU8UGFpcjxNdXRhYmxlTGlzdDxSc3NBcnRpY2xlPiwgU3RyaW5nPz4+PyA9IG51bGwKICAgIHZhciBzb3J0TmFtZTogU3RyaW5nID0gIiIKICAgIHZhciBzb3J0VXJsOiBTdHJpbmcgPSAiIgogICAgdmFyIHNlYXJjaEtleTogU3RyaW5nPyA9IG51bGwKICAgIHZhciBwYWdlID0gMQoKICAgIGZ1biBpbml0KGJ1bmRsZTogQnVuZGxlPykgewogICAgICAgIGJ1bmRsZT8ubGV0IHsKICAgICAgICAgICAgc29ydE5hbWUgPSBpdC5nZXRTdHJpbmcoInNvcnROYW1lIikgPzogIiIKICAgICAgICAgICAgc29ydFVybCA9IGl0LmdldFN0cmluZygic29ydFVybCIpID86ICIiCiAgICAgICAgICAgIHNlYXJjaEtleSA9IGl0LmdldFN0cmluZygic2VhcmNoS2V5IikKICAgICAgICB9CiAgICB9CgogICAgZnVuIGxvYWRBcnRpY2xlcyhyc3NTb3VyY2U6IFJzc1NvdXJjZSkgewogICAgICAgIGlzTG9hZGluZyA9IHRydWUKICAgICAgICBwYWdlID0gMQogICAgICAgIG9yZGVyID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICBsb2FkSm9iPy5jYW5jZWwoKQogICAgICAgIGxvYWRKb2IgPSBSc3MuZ2V0QXJ0aWNsZXMoCiAgICAgICAgICAgIHZpZXdNb2RlbFNjb3BlLAogICAgICAgICAgICBzb3J0TmFtZSwKICAgICAgICAgICAgc29ydFVybCwKICAgICAgICAgICAgcnNzU291cmNlLAogICAgICAgICAgICBwYWdlLAogICAgICAgICAgICBzZWFyY2hLZXksCiAgICAgICAgICAgIHdlYlZpZXdQb29sU2NvcGUgPSBXZWJWaWV3UG9vbC5TY29wZS5SU1MKICAgICAgICApLm9uU3VjY2VzcyhJTykgewogICAgICAgICAgICBuZXh0UGFnZVVybCA9IGl0LnNlY29uZAogICAgICAgICAgICB2YWwgYXJ0aWNsZXMgPSBpdC5maXJzdAogICAgICAgICAgICBhcnRpY2xlcy5mb3JFYWNoIHsgcnNzQXJ0aWNsZSAtPgogICAgICAgICAgICAgICAgcnNzQXJ0aWNsZS5vcmRlciA9IG9yZGVyLS0KICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBEYi5yc3NBcnRpY2xlRGFvLmluc2VydCgqYXJ0aWNsZXMudG9UeXBlZEFycmF5KCkpCiAgICAgICAgICAgIGlmICghcnNzU291cmNlLnJ1bGVOZXh0UGFnZS5pc051bGxPckVtcHR5KCkpIHsKICAgICAgICAgICAgICAgIGFwcERiLnJzc0FydGljbGVEYW8uY2xlYXJPbGQocnNzU291cmNlLnNvdXJjZVVybCwgc29ydE5hbWUsIG9yZGVyKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBoYXNNb3JlID0gYXJ0aWNsZXMuaXNOb3RFbXB0eSgpICYmICFyc3NTb3VyY2UucnVsZU5leHRQYWdlLmlzTnVsbE9yRW1wdHkoKQogICAgICAgICAgICBsb2FkRmluYWxseUxpdmVEYXRhLnBvc3RWYWx1ZShoYXNNb3JlKQogICAgICAgICAgICBpc0xvYWRpbmcgPSBmYWxzZQogICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgIGxvYWRGaW5hbGx5TGl2ZURhdGEucG9zdFZhbHVlKGZhbHNlKQogICAgICAgICAgICBBcHBMb2cucHV0KCJyc3Pojrflj5blhoXlrrnlpLHotKUiLCBpdCkKICAgICAgICAgICAgbG9hZEVycm9yTGl2ZURhdGEucG9zdFZhbHVlKGl0LnN0YWNrVHJhY2VTdHIpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBsb2FkTW9yZShyc3NTb3VyY2U6IFJzc1NvdXJjZSkgewogICAgICAgIGlzTG9hZGluZyA9IHRydWUKICAgICAgICBwYWdlKysKICAgICAgICB2YWwgcGFnZVVybCA9IG5leHRQYWdlVXJsCiAgICAgICAgaWYgKHBhZ2VVcmwuaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgIGxvYWRGaW5hbGx5TGl2ZURhdGEucG9zdFZhbHVlKGZhbHNlKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgbG9hZEpvYj8uY2FuY2VsKCkKICAgICAgICBsb2FkSm9iID0gUnNzLmdldEFydGljbGVzKAogICAgICAgICAgICB2aWV3TW9kZWxTY29wZSwKICAgICAgICAgICAgc29ydE5hbWUsCiAgICAgICAgICAgIHBhZ2VVcmwsCiAgICAgICAgICAgIHJzc1NvdXJjZSwKICAgICAgICAgICAgcGFnZSwKICAgICAgICAgICAgc2VhcmNoS2V5LAogICAgICAgICAgICB3ZWJWaWV3UG9vbFNjb3BlID0gV2ViVmlld1Bvb2wuU2NvcGUuUlNTCiAgICAgICAgKS5vblN1Y2Nlc3MoSU8pIHsKICAgICAgICAgICAgbmV4dFBhZ2VVcmwgPSBpdC5zZWNvbmQKICAgICAgICAgICAgbG9hZE1vcmVTdWNjZXNzKGl0LmZpcnN0KQogICAgICAgICAgICBpc0xvYWRpbmcgPSBmYWxzZQogICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgIGxvYWRGaW5hbGx5TGl2ZURhdGEucG9zdFZhbHVlKGZhbHNlKQogICAgICAgICAgICBBcHBMb2cucHV0KCJyc3Pojrflj5blhoXlrrnlpLHotKUiLCBpdCkKICAgICAgICAgICAgbG9hZEVycm9yTGl2ZURhdGEucG9zdFZhbHVlKGl0LnN0YWNrVHJhY2VTdHIpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxvYWRNb3JlU3VjY2VzcyhhcnRpY2xlczogTXV0YWJsZUxpc3Q8UnNzQXJ0aWNsZT4pIHsKICAgICAgICBpZiAoYXJ0aWNsZXMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgIGxvYWRGaW5hbGx5TGl2ZURhdGEucG9zdFZhbHVlKGZhbHNlKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFsIGZpcnN0QXJ0aWNsZSA9IGFydGljbGVzLmZpcnN0KCkKICAgICAgICB2YWwgZGJGaXJzdEFydGljbGUgPSBhcHBEYi5yc3NBcnRpY2xlRGFvLmdldChmaXJzdEFydGljbGUub3JpZ2luLCBmaXJzdEFydGljbGUubGluaywgZmlyc3RBcnRpY2xlLnNvcnQpCiAgICAgICAgdmFsIGxhc3RBcnRpY2xlID0gYXJ0aWNsZXMubGFzdCgpCiAgICAgICAgdmFsIGRiTGFzdEFydGljbGUgPSBhcHBEYi5yc3NBcnRpY2xlRGFvLmdldChsYXN0QXJ0aWNsZS5vcmlnaW4sIGxhc3RBcnRpY2xlLmxpbmssIGZpcnN0QXJ0aWNsZS5zb3J0KQogICAgICAgIGlmIChkYkZpcnN0QXJ0aWNsZSAhPSBudWxsICYmIGRiTGFzdEFydGljbGUgIT0gbnVsbCkgewogICAgICAgICAgICBsb2FkRmluYWxseUxpdmVEYXRhLnBvc3RWYWx1ZShmYWxzZSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBhcnRpY2xlcy5mb3JFYWNoIHsKICAgICAgICAgICAgICAgIGl0Lm9yZGVyID0gb3JkZXItLQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFwcERiLnJzc0FydGljbGVEYW8uYXBwZW5kKCphcnRpY2xlcy50b1R5cGVkQXJyYXkoKSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGNhbmNlbExvYWRpbmcoKSB7CiAgICAgICAgbG9hZEpvYj8uY2FuY2VsKCkKICAgICAgICBsb2FkSm9iID0gbnVsbAogICAgICAgIGlzTG9hZGluZyA9IGZhbHNlCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ2xlYXJlZCgpIHsKICAgICAgICBjYW5jZWxMb2FkaW5nKCkKICAgICAgICBXZWJWaWV3UG9vbC5kZXN0cm95U2NvcGUoV2ViVmlld1Bvb2wuU2NvcGUuUlNTKQogICAgICAgIHN1cGVyLm9uQ2xlYXJlZCgpCiAgICB9Cgp9Cg==
+package io.legado.app.ui.rss.article
+
+import android.app.Application
+import android.os.Bundle
+import androidx.lifecycle.MutableLiveData
+import androidx.lifecycle.viewModelScope
+import io.legado.app.base.BaseViewModel
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.RssArticle
+import io.legado.app.data.entities.RssSource
+import io.legado.app.help.webView.WebViewPool
+import io.legado.app.model.rss.Rss
+import io.legado.app.utils.stackTraceStr
+import kotlinx.coroutines.Dispatchers.IO
+
+
+class RssArticlesViewModel(application: Application) : BaseViewModel(application) {
+    val loadFinallyLiveData = MutableLiveData<Boolean>()
+    val loadErrorLiveData = MutableLiveData<String>()
+    var isLoading = true
+    var order = System.currentTimeMillis()
+    private var nextPageUrl: String? = null
+    private var loadJob: Coroutine<Pair<MutableList<RssArticle>, String?>>? = null
+    var sortName: String = ""
+    var sortUrl: String = ""
+    var searchKey: String? = null
+    var page = 1
+
+    fun init(bundle: Bundle?) {
+        bundle?.let {
+            sortName = it.getString("sortName") ?: ""
+            sortUrl = it.getString("sortUrl") ?: ""
+            searchKey = it.getString("searchKey")
+        }
+    }
+
+    fun loadArticles(rssSource: RssSource) {
+        isLoading = true
+        page = 1
+        order = System.currentTimeMillis()
+        loadJob?.cancel()
+        loadJob = Rss.getArticles(
+            viewModelScope,
+            sortName,
+            sortUrl,
+            rssSource,
+            page,
+            searchKey,
+            webViewPoolScope = WebViewPool.Scope.RSS
+        ).onSuccess(IO) {
+            nextPageUrl = it.second
+            val articles = it.first
+            articles.forEach { rssArticle ->
+                rssArticle.order = order--
+            }
+            appDb.rssArticleDao.insert(*articles.toTypedArray())
+            if (!rssSource.ruleNextPage.isNullOrEmpty()) {
+                appDb.rssArticleDao.clearOld(rssSource.sourceUrl, sortName, order)
+            }
+            val hasMore = articles.isNotEmpty() && !rssSource.ruleNextPage.isNullOrEmpty()
+            loadFinallyLiveData.postValue(hasMore)
+            isLoading = false
+        }.onError {
+            loadFinallyLiveData.postValue(false)
+            AppLog.put("rss获取内容失败", it)
+            loadErrorLiveData.postValue(it.stackTraceStr)
+        }
+    }
+
+    fun loadMore(rssSource: RssSource) {
+        isLoading = true
+        page++
+        val pageUrl = nextPageUrl
+        if (pageUrl.isNullOrEmpty()) {
+            loadFinallyLiveData.postValue(false)
+            return
+        }
+        loadJob?.cancel()
+        loadJob = Rss.getArticles(
+            viewModelScope,
+            sortName,
+            pageUrl,
+            rssSource,
+            page,
+            searchKey,
+            webViewPoolScope = WebViewPool.Scope.RSS
+        ).onSuccess(IO) {
+            nextPageUrl = it.second
+            loadMoreSuccess(it.first)
+            isLoading = false
+        }.onError {
+            loadFinallyLiveData.postValue(false)
+            AppLog.put("rss获取内容失败", it)
+            loadErrorLiveData.postValue(it.stackTraceStr)
+        }
+    }
+
+    private fun loadMoreSuccess(articles: MutableList<RssArticle>) {
+        if (articles.isEmpty()) {
+            loadFinallyLiveData.postValue(false)
+            return
+        }
+        val firstArticle = articles.first()
+        val dbFirstArticle = appDb.rssArticleDao.get(firstArticle.origin, firstArticle.link, firstArticle.sort)
+        val lastArticle = articles.last()
+        val dbLastArticle = appDb.rssArticleDao.get(lastArticle.origin, lastArticle.link, firstArticle.sort)
+        if (dbFirstArticle != null && dbLastArticle != null) {
+            loadFinallyLiveData.postValue(false)
+        } else {
+            articles.forEach {
+                it.order = order--
+            }
+            appDb.rssArticleDao.append(*articles.toTypedArray())
+        }
+    }
+
+    fun cancelLoading() {
+        loadJob?.cancel()
+        loadJob = null
+        isLoading = false
+    }
+
+    override fun onCleared() {
+        cancelLoading()
+        WebViewPool.destroyScope(WebViewPool.Scope.RSS)
+        super.onCleared()
+    }
+
+}

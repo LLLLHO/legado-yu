@@ -1,1 +1,41 @@
-cmVxdWlyZS5jb25maWcoewogICAgYmFzZVVybDogJ2pzJywKICAgIHBhdGhzOiB7CiAgICAgICAgbWFya2VkOiAnbWFya2VkLm1pbicsCiAgICAgICAgbWFya2VkSGlnaGxpZ2h0OiAnbWFya2VkLWhpZ2hsaWdodC51bWQnLAogICAgICAgIGhpZ2hsaWdodDogJ2hpZ2hsaWdodC5taW4nLAogICAgfSwKICAgIHNoaW06IHsKICAgICAgICBtYXJrZWQ6IHsKICAgICAgICAgICAgZXhwb3J0czogJ21hcmtlZCcsCiAgICAgICAgfSwKICAgICAgICBtYXJrZWRIaWdobGlnaHQ6IHsKICAgICAgICAgICAgZXhwb3J0czogJ21hcmtlZEhpZ2hsaWdodCcsCiAgICAgICAgfSwKICAgICAgICBoaWdobGlnaHQ6IHsKICAgICAgICAgICAgZXhwb3J0czogJ2hsanMnLAogICAgICAgIH0sCiAgICB9LAp9KTsKCnJlcXVpcmUoWydtYXJrZWQnLCAnbWFya2VkSGlnaGxpZ2h0JywgJ2hpZ2hsaWdodCddLCAobWFya2VkLCBtZGhsLCBobGpzKSA9PiB7CiAgICBtYXJrZWQudXNlKAogICAgICAgIG1kaGwubWFya2VkSGlnaGxpZ2h0KHsKICAgICAgICAgICAgbGFuZ1ByZWZpeDogJ3RoZW1lLXZzMjAxNS1taW4gaGxqcyBsYW5ndWFnZS0nLAogICAgICAgICAgICBoaWdobGlnaHQoY29kZSwgbGFuZykgewogICAgICAgICAgICAgICAgY29uc3QgbGFuZ3VhZ2UgPSBobGpzLmdldExhbmd1YWdlKGxhbmcpID8gbGFuZyA6ICd0eHQnOwogICAgICAgICAgICAgICAgY29uc3QgcmVzdWx0ID0gaGxqcy5oaWdobGlnaHQoY29kZSwge2xhbmd1YWdlfSk7CiAgICAgICAgICAgICAgICByZXR1cm4gcmVzdWx0LnZhbHVlOwogICAgICAgICAgICB9LAogICAgICAgIH0pCiAgICApOwoKICAgIGNvbnN0IHBhdGggPSAnL2hlbHAvbWQvJzsKICAgIGNvbnN0IGZpbGUgPSBsb2NhdGlvbi5oYXNoLnNsaWNlKDEpLnRyaW0oKTsKICAgIGlmICghZmlsZSkgcmV0dXJuOwogICAgZmV0Y2goYCR7cGF0aH0ke2ZpbGV9Lm1kYCkKICAgICAgICAudGhlbigocmVzcG9uc2UpID0+IHJlc3BvbnNlLnRleHQoKSkKICAgICAgICAudGhlbigobWRfdGV4dCkgPT4gewogICAgICAgICAgICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnbWR2aWV3ZXInKS5pbm5lckhUTUwgPSBtYXJrZWQucGFyc2UobWRfdGV4dCk7CiAgICAgICAgfSk7Cn0pOwo=
+require.config({
+    baseUrl: 'js',
+    paths: {
+        marked: 'marked.min',
+        markedHighlight: 'marked-highlight.umd',
+        highlight: 'highlight.min',
+    },
+    shim: {
+        marked: {
+            exports: 'marked',
+        },
+        markedHighlight: {
+            exports: 'markedHighlight',
+        },
+        highlight: {
+            exports: 'hljs',
+        },
+    },
+});
+
+require(['marked', 'markedHighlight', 'highlight'], (marked, mdhl, hljs) => {
+    marked.use(
+        mdhl.markedHighlight({
+            langPrefix: 'theme-vs2015-min hljs language-',
+            highlight(code, lang) {
+                const language = hljs.getLanguage(lang) ? lang : 'txt';
+                const result = hljs.highlight(code, {language});
+                return result.value;
+            },
+        })
+    );
+
+    const path = '/help/md/';
+    const file = location.hash.slice(1).trim();
+    if (!file) return;
+    fetch(`${path}${file}.md`)
+        .then((response) => response.text())
+        .then((md_text) => {
+            document.getElementById('mdviewer').innerHTML = marked.parse(md_text);
+        });
+});

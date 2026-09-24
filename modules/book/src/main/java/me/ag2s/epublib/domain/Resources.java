@@ -1,1 +1,418 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGFuZHJvaWQudXRpbC5CYXNlNjQ7CgppbXBvcnQgamF2YS5pby5TZXJpYWxpemFibGU7CmltcG9ydCBqYXZhLnV0aWwuQXJyYXlMaXN0OwppbXBvcnQgamF2YS51dGlsLkFycmF5czsKaW1wb3J0IGphdmEudXRpbC5Db2xsZWN0aW9uOwppbXBvcnQgamF2YS51dGlsLkhhc2hNYXA7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKaW1wb3J0IGphdmEudXRpbC5NYXA7CmltcG9ydCBqYXZhLnV0aWwucmVnZXguTWF0Y2hlcjsKaW1wb3J0IGphdmEudXRpbC5yZWdleC5QYXR0ZXJuOwoKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5Db25zdGFudHM7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC5TdHJpbmdVdGlsOwoKLyoqCiAqIEFsbCB0aGUgcmVzb3VyY2VzIHRoYXQgbWFrZSB1cCB0aGUgYm9vay4KICogWEhUTUwgZmlsZXMsIGltYWdlcyBhbmQgZXB1YiB4bWwgZG9jdW1lbnRzIG11c3QgYmUgaGVyZS4KICoKICogQGF1dGhvciBwYXVsCiAqLwpwdWJsaWMgY2xhc3MgUmVzb3VyY2VzIGltcGxlbWVudHMgU2VyaWFsaXphYmxlIHsKCiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBsb25nIHNlcmlhbFZlcnNpb25VSUQgPSAyNDUwODc2OTUzMzgzODcxNDUxTDsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBJTUFHRV9QUkVGSVggPSAiaW1hZ2VfIjsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIFN0cmluZyBJVEVNX1BSRUZJWCA9ICJpdGVtXyI7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBQYXR0ZXJuIGRhdGFVcmlSZWdleCA9IFBhdHRlcm4uY29tcGlsZSgiZGF0YTooW1xcdy9cXC1cXC5dKyk7YmFzZTY0LCguKikiKTsKICAgIHByaXZhdGUgaW50IGxhc3RJZCA9IDE7CgogICAgcHJpdmF0ZSBNYXA8U3RyaW5nLCBSZXNvdXJjZT4gcmVzb3VyY2VzID0gbmV3IEhhc2hNYXA8PigpOwoKICAgIHByaXZhdGUgZmluYWwgTWFwPFN0cmluZywgUmVzb3VyY2U+IHJlc291cmNlc0J5SWQgPSBuZXcgSGFzaE1hcDw+KCk7CgogICAgLyoqCiAgICAgKiBBZGRzIGEgcmVzb3VyY2UgdG8gdGhlIHJlc291cmNlcy4KICAgICAqIDxwPgogICAgICogRml4ZXMgdGhlIHJlc291cmNlcyBpZCBhbmQgaHJlZiBpZiBuZWNlc3NhcnkuCiAgICAgKgogICAgICogQHBhcmFtIHJlc291cmNlIHJlc291cmNlCiAgICAgKiBAcmV0dXJuIHRoZSBuZXdseSBhZGRlZCByZXNvdXJjZQogICAgICovCiAgICBwdWJsaWMgUmVzb3VyY2UgYWRkKFJlc291cmNlIHJlc291cmNlKSB7CiAgICAgICAgZml4UmVzb3VyY2VIcmVmKHJlc291cmNlKTsKICAgICAgICBmaXhSZXNvdXJjZUlkKHJlc291cmNlKTsKICAgICAgICB0aGlzLnJlc291cmNlcy5wdXQocmVzb3VyY2UuZ2V0SHJlZigpLCByZXNvdXJjZSk7CiAgICAgICAgcmVzb3VyY2VzQnlJZC5wdXQocmVzb3VyY2UuZ2V0SWQoKSwgcmVzb3VyY2UpOwogICAgICAgIHJldHVybiByZXNvdXJjZTsKICAgIH0KCiAgICAvKioKICAgICAqIENoZWNrcyB0aGUgaWQgb2YgdGhlIGdpdmVuIHJlc291cmNlIGFuZCBjaGFuZ2VzIHRvIGEgdW5pcXVlIGlkZW50aWZpZXIgaWYgaXQgaXNuJ3Qgb25lIGFscmVhZHkuCiAgICAgKgogICAgICogQHBhcmFtIHJlc291cmNlIHJlc291cmNlCiAgICAgKi8KICAgIHB1YmxpYyB2b2lkIGZpeFJlc291cmNlSWQoUmVzb3VyY2UgcmVzb3VyY2UpIHsKICAgICAgICBTdHJpbmcgcmVzb3VyY2VJZCA9IHJlc291cmNlLmdldElkKCk7CgogICAgICAgIC8vIGZpcnN0IHRyeSBhbmQgY3JlYXRlIGEgdW5pcXVlIGlkIGJhc2VkIG9uIHRoZSByZXNvdXJjZSdzIGhyZWYKICAgICAgICBpZiAoU3RyaW5nVXRpbC5pc0JsYW5rKHJlc291cmNlLmdldElkKCkpKSB7CiAgICAgICAgICAgIHJlc291cmNlSWQgPSBTdHJpbmdVdGlsLnN1YnN0cmluZ0JlZm9yZUxhc3QocmVzb3VyY2UuZ2V0SHJlZigpLCAnLicpOwogICAgICAgICAgICByZXNvdXJjZUlkID0gU3RyaW5nVXRpbC5zdWJzdHJpbmdBZnRlckxhc3QocmVzb3VyY2VJZCwgJy8nKTsKICAgICAgICB9CgogICAgICAgIHJlc291cmNlSWQgPSBtYWtlVmFsaWRJZChyZXNvdXJjZUlkLCByZXNvdXJjZSk7CgogICAgICAgIC8vIGNoZWNrIGlmIHRoZSBpZCBpcyB1bmlxdWUuIGlmIG5vdDogY3JlYXRlIG9uZSBmcm9tIHNjcmF0Y2gKICAgICAgICBpZiAoU3RyaW5nVXRpbC5pc0JsYW5rKHJlc291cmNlSWQpIHx8IGNvbnRhaW5zSWQocmVzb3VyY2VJZCkpIHsKICAgICAgICAgICAgcmVzb3VyY2VJZCA9IGNyZWF0ZVVuaXF1ZVJlc291cmNlSWQocmVzb3VyY2UpOwogICAgICAgIH0KICAgICAgICByZXNvdXJjZS5zZXRJZChyZXNvdXJjZUlkKTsKICAgIH0KCiAgICAvKioKICAgICAqIENoZWNrIGlmIHRoZSBpZCBpcyBhIHZhbGlkIGlkZW50aWZpZXIuIGlmIG5vdDogcHJlcGVuZCB3aXRoIHZhbGlkIGlkZW50aWZpZXIKICAgICAqCiAgICAgKiBAcGFyYW0gcmVzb3VyY2UgcmVzb3VyY2UKICAgICAqIEByZXR1cm4gYSB2YWxpZCBpZAogICAgICovCiAgICBwcml2YXRlIFN0cmluZyBtYWtlVmFsaWRJZChTdHJpbmcgcmVzb3VyY2VJZCwgUmVzb3VyY2UgcmVzb3VyY2UpIHsKICAgICAgICBpZiAoU3RyaW5nVXRpbC5pc05vdEJsYW5rKHJlc291cmNlSWQpICYmICFDaGFyYWN0ZXIKICAgICAgICAgICAgICAgIC5pc0phdmFJZGVudGlmaWVyU3RhcnQocmVzb3VyY2VJZC5jaGFyQXQoMCkpKSB7CiAgICAgICAgICAgIHJlc291cmNlSWQgPSBnZXRSZXNvdXJjZUl0ZW1QcmVmaXgocmVzb3VyY2UpICsgcmVzb3VyY2VJZDsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlc291cmNlSWQ7CiAgICB9CgogICAgcHJpdmF0ZSBTdHJpbmcgZ2V0UmVzb3VyY2VJdGVtUHJlZml4KFJlc291cmNlIHJlc291cmNlKSB7CiAgICAgICAgU3RyaW5nIHJlc3VsdDsKICAgICAgICBpZiAoTWVkaWFUeXBlcy5pc0JpdG1hcEltYWdlKHJlc291cmNlLmdldE1lZGlhVHlwZSgpKSkgewogICAgICAgICAgICByZXN1bHQgPSBJTUFHRV9QUkVGSVg7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmVzdWx0ID0gSVRFTV9QUkVGSVg7CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQ7CiAgICB9CgogICAgLyoqCiAgICAgKiBDcmVhdGVzIGEgbmV3IHJlc291cmNlIGlkIHRoYXQgaXMgZ3VhcmFudGVlZCB0byBiZSB1bmlxdWUgZm9yIHRoaXMgc2V0IG9mIFJlc291cmNlcwogICAgICoKICAgICAqIEBwYXJhbSByZXNvdXJjZSByZXNvdXJjZQogICAgICogQHJldHVybiBhIG5ldyByZXNvdXJjZSBpZCB0aGF0IGlzIGd1YXJhbnRlZWQgdG8gYmUgdW5pcXVlIGZvciB0aGlzIHNldCBvZiBSZXNvdXJjZXMKICAgICAqLwogICAgcHJpdmF0ZSBTdHJpbmcgY3JlYXRlVW5pcXVlUmVzb3VyY2VJZChSZXNvdXJjZSByZXNvdXJjZSkgewogICAgICAgIGludCBjb3VudGVyID0gbGFzdElkOwogICAgICAgIGlmIChjb3VudGVyID09IEludGVnZXIuTUFYX1ZBTFVFKSB7CiAgICAgICAgICAgIGlmIChyZXNvdXJjZXMuc2l6ZSgpID09IEludGVnZXIuTUFYX1ZBTFVFKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBuZXcgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKAogICAgICAgICAgICAgICAgICAgICAgICAiUmVzb3VyY2VzIGNvbnRhaW5zICIgKyBJbnRlZ2VyLk1BWF9WQUxVRQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICsgIiBlbGVtZW50czogbm8gbmV3IGVsZW1lbnRzIGNhbiBiZSBhZGRlZCIpOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgY291bnRlciA9IDE7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgU3RyaW5nIHByZWZpeCA9IGdldFJlc291cmNlSXRlbVByZWZpeChyZXNvdXJjZSk7CiAgICAgICAgU3RyaW5nIHJlc3VsdCA9IHByZWZpeCArIGNvdW50ZXI7CiAgICAgICAgd2hpbGUgKGNvbnRhaW5zSWQocmVzdWx0KSkgewogICAgICAgICAgICByZXN1bHQgPSBwcmVmaXggKyAoKytjb3VudGVyKTsKICAgICAgICB9CiAgICAgICAgbGFzdElkID0gY291bnRlcjsKICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgfQoKICAgIC8qKgogICAgICogV2hldGhlciB0aGUgbWFwIG9mIHJlc291cmNlcyBhbHJlYWR5IGNvbnRhaW5zIGEgcmVzb3VyY2Ugd2l0aCB0aGUgZ2l2ZW4gaWQuCiAgICAgKgogICAgICogQHBhcmFtIGlkIGlkCiAgICAgKiBAcmV0dXJuIFdoZXRoZXIgdGhlIG1hcCBvZiByZXNvdXJjZXMgYWxyZWFkeSBjb250YWlucyBhIHJlc291cmNlIHdpdGggdGhlIGdpdmVuIGlkLgogICAgICovCiAgICBwdWJsaWMgYm9vbGVhbiBjb250YWluc0lkKFN0cmluZyBpZCkgewogICAgICAgIGlmIChTdHJpbmdVdGlsLmlzQmxhbmsoaWQpKSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlc291cmNlc0J5SWQuY29udGFpbnNLZXkoaWQpOwogICAgfQoKICAgIC8qKgogICAgICogR2V0cyB0aGUgcmVzb3VyY2Ugd2l0aCB0aGUgZ2l2ZW4gaWQuCiAgICAgKgogICAgICogQHBhcmFtIGlkIGlkCiAgICAgKiBAcmV0dXJuIG51bGwgaWYgbm90IGZvdW5kCiAgICAgKi8KICAgIHB1YmxpYyBSZXNvdXJjZSBnZXRCeUlkKFN0cmluZyBpZCkgewogICAgICAgIGlmIChTdHJpbmdVdGlsLmlzQmxhbmsoaWQpKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzb3VyY2VzQnlJZC5nZXQoaWQpOwogICAgfQoKICAgIHB1YmxpYyBSZXNvdXJjZSBnZXRCeVByb3BlcnRpZXMoU3RyaW5nIHByb3BlcnRpZXMpIHsKICAgICAgICBpZiAoU3RyaW5nVXRpbC5pc0JsYW5rKHByb3BlcnRpZXMpKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgICAgICBmb3IgKFJlc291cmNlIHJlc291cmNlIDogcmVzb3VyY2VzLnZhbHVlcygpKSB7CiAgICAgICAgICAgIGlmIChwcm9wZXJ0aWVzLmVxdWFscyhyZXNvdXJjZS5nZXRQcm9wZXJ0aWVzKCkpKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gcmVzb3VyY2U7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGw7CiAgICB9CgogICAgLyoqCiAgICAgKiBSZW1vdmUgdGhlIHJlc291cmNlIHdpdGggdGhlIGdpdmVuIGhyZWYuCiAgICAgKgogICAgICogQHBhcmFtIGhyZWYgaHJlZgogICAgICogQHJldHVybiB0aGUgcmVtb3ZlZCByZXNvdXJjZSwgbnVsbCBpZiBub3QgZm91bmQKICAgICAqLwogICAgcHVibGljIFJlc291cmNlIHJlbW92ZShTdHJpbmcgaHJlZikgewogICAgICAgIHJldHVybiByZXNvdXJjZXMucmVtb3ZlKGhyZWYpOwogICAgfQoKICAgIHByaXZhdGUgdm9pZCBmaXhSZXNvdXJjZUhyZWYoUmVzb3VyY2UgcmVzb3VyY2UpIHsKICAgICAgICBpZiAoU3RyaW5nVXRpbC5pc05vdEJsYW5rKHJlc291cmNlLmdldEhyZWYoKSkKICAgICAgICAgICAgICAgICYmICFyZXNvdXJjZXMuY29udGFpbnNLZXkocmVzb3VyY2UuZ2V0SHJlZigpKSkgewogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGlmIChTdHJpbmdVdGlsLmlzQmxhbmsocmVzb3VyY2UuZ2V0SHJlZigpKSkgewogICAgICAgICAgICBpZiAocmVzb3VyY2UuZ2V0TWVkaWFUeXBlKCkgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgdGhyb3cgbmV3IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigKICAgICAgICAgICAgICAgICAgICAgICAgIlJlc291cmNlIG11c3QgaGF2ZSBlaXRoZXIgYSBNZWRpYVR5cGUgb3IgYSBocmVmIik7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaW50IGkgPSAxOwogICAgICAgICAgICBTdHJpbmcgaHJlZiA9IGNyZWF0ZUhyZWYocmVzb3VyY2UuZ2V0TWVkaWFUeXBlKCksIGkpOwogICAgICAgICAgICB3aGlsZSAocmVzb3VyY2VzLmNvbnRhaW5zS2V5KGhyZWYpKSB7CiAgICAgICAgICAgICAgICBocmVmID0gY3JlYXRlSHJlZihyZXNvdXJjZS5nZXRNZWRpYVR5cGUoKSwgKCsraSkpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJlc291cmNlLnNldEhyZWYoaHJlZik7CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgU3RyaW5nIGNyZWF0ZUhyZWYoTWVkaWFUeXBlIG1lZGlhVHlwZSwgaW50IGNvdW50ZXIpIHsKICAgICAgICBpZiAoTWVkaWFUeXBlcy5pc0JpdG1hcEltYWdlKG1lZGlhVHlwZSkpIHsKICAgICAgICAgICAgcmV0dXJuIElNQUdFX1BSRUZJWCArIGNvdW50ZXIgKyBtZWRpYVR5cGUuZ2V0RGVmYXVsdEV4dGVuc2lvbigpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHJldHVybiBJVEVNX1BSRUZJWCArIGNvdW50ZXIgKyBtZWRpYVR5cGUuZ2V0RGVmYXVsdEV4dGVuc2lvbigpOwogICAgICAgIH0KICAgIH0KCgogICAgcHVibGljIGJvb2xlYW4gaXNFbXB0eSgpIHsKICAgICAgICByZXR1cm4gcmVzb3VyY2VzLmlzRW1wdHkoKTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBudW1iZXIgb2YgcmVzb3VyY2VzCiAgICAgKgogICAgICogQHJldHVybiBUaGUgbnVtYmVyIG9mIHJlc291cmNlcwogICAgICovCiAgICBwdWJsaWMgaW50IHNpemUoKSB7CiAgICAgICAgcmV0dXJuIHJlc291cmNlcy5zaXplKCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgcmVzb3VyY2VzIHRoYXQgbWFrZSB1cCB0aGlzIGJvb2suCiAgICAgKiBSZXNvdXJjZXMgY2FuIGJlIHhodG1sIHBhZ2VzLCBpbWFnZXMsIHhtbCBkb2N1bWVudHMsIGV0Yy4KICAgICAqCiAgICAgKiBAcmV0dXJuIFRoZSByZXNvdXJjZXMgdGhhdCBtYWtlIHVwIHRoaXMgYm9vay4KICAgICAqLwogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCiAgICBwdWJsaWMgTWFwPFN0cmluZywgUmVzb3VyY2U+IGdldFJlc291cmNlTWFwKCkgewogICAgICAgIHJldHVybiByZXNvdXJjZXM7CiAgICB9CgogICAgcHVibGljIENvbGxlY3Rpb248UmVzb3VyY2U+IGdldEFsbCgpIHsKICAgICAgICByZXR1cm4gcmVzb3VyY2VzLnZhbHVlcygpOwogICAgfQoKCiAgICAvKioKICAgICAqIFdoZXRoZXIgdGhlcmUgZXhpc3RzIGEgcmVzb3VyY2Ugd2l0aCB0aGUgZ2l2ZW4gaHJlZgogICAgICoKICAgICAqIEBwYXJhbSBocmVmIGhyZWYKICAgICAqIEByZXR1cm4gV2hldGhlciB0aGVyZSBleGlzdHMgYSByZXNvdXJjZSB3aXRoIHRoZSBnaXZlbiBocmVmCiAgICAgKi8KICAgIHB1YmxpYyBib29sZWFuIG5vdENvbnRhaW5zQnlIcmVmKFN0cmluZyBocmVmKSB7CiAgICAgICAgaWYgKFN0cmluZ1V0aWwuaXNCbGFuayhocmVmKSkgewogICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZXR1cm4gIXJlc291cmNlcy5jb250YWluc0tleSgKICAgICAgICAgICAgICAgICAgICBTdHJpbmdVdGlsLnN1YnN0cmluZ0JlZm9yZShocmVmLCBDb25zdGFudHMuRlJBR01FTlRfU0VQQVJBVE9SX0NIQVIpKTsKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiBXaGV0aGVyIHRoZXJlIGV4aXN0cyBhIHJlc291cmNlIHdpdGggdGhlIGdpdmVuIGhyZWYKICAgICAqCiAgICAgKiBAcGFyYW0gaHJlZiBocmVmCiAgICAgKiBAcmV0dXJuIFdoZXRoZXIgdGhlcmUgZXhpc3RzIGEgcmVzb3VyY2Ugd2l0aCB0aGUgZ2l2ZW4gaHJlZgogICAgICovCiAgICBAU3VwcHJlc3NXYXJuaW5ncygidW51c2VkIikKICAgIHB1YmxpYyBib29sZWFuIGNvbnRhaW5zQnlIcmVmKFN0cmluZyBocmVmKSB7CiAgICAgICAgcmV0dXJuICFub3RDb250YWluc0J5SHJlZihocmVmKTsKICAgIH0KCiAgICAvKioKICAgICAqIFNldHMgdGhlIGNvbGxlY3Rpb24gb2YgUmVzb3VyY2VzIHRvIHRoZSBnaXZlbiBjb2xsZWN0aW9uIG9mIHJlc291cmNlcwogICAgICoKICAgICAqIEBwYXJhbSByZXNvdXJjZXMgcmVzb3VyY2VzCiAgICAgKi8KICAgIHB1YmxpYyB2b2lkIHNldChDb2xsZWN0aW9uPFJlc291cmNlPiByZXNvdXJjZXMpIHsKICAgICAgICB0aGlzLnJlc291cmNlcy5jbGVhcigpOwogICAgICAgIHJlc291cmNlc0J5SWQuY2xlYXIoKTsKICAgICAgICBhZGRBbGwocmVzb3VyY2VzKTsKICAgIH0KCiAgICAvKioKICAgICAqIEFkZHMgYWxsIHJlc291cmNlcyBmcm9tIHRoZSBnaXZlbiBDb2xsZWN0aW9uIG9mIHJlc291cmNlcyB0byB0aGUgZXhpc3RpbmcgY29sbGVjdGlvbi4KICAgICAqCiAgICAgKiBAcGFyYW0gcmVzb3VyY2VzIHJlc291cmNlcwogICAgICovCiAgICBwdWJsaWMgdm9pZCBhZGRBbGwoQ29sbGVjdGlvbjxSZXNvdXJjZT4gcmVzb3VyY2VzKSB7CiAgICAgICAgZm9yIChSZXNvdXJjZSByZXNvdXJjZSA6IHJlc291cmNlcykgewogICAgICAgICAgICBhZGQocmVzb3VyY2UpOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIFNldHMgdGhlIGNvbGxlY3Rpb24gb2YgUmVzb3VyY2VzIHRvIHRoZSBnaXZlbiBjb2xsZWN0aW9uIG9mIHJlc291cmNlcwogICAgICoKICAgICAqIEBwYXJhbSByZXNvdXJjZXMgQSBtYXAgd2l0aCBhcyBrZXlzIHRoZSByZXNvdXJjZXMgaHJlZiBhbmQgYXMgdmFsdWVzIHRoZSBSZXNvdXJjZXMKICAgICAqLwogICAgcHVibGljIHZvaWQgc2V0KE1hcDxTdHJpbmcsIFJlc291cmNlPiByZXNvdXJjZXMpIHsKICAgICAgICB0aGlzLnJlc291cmNlcyA9IG5ldyBIYXNoTWFwPD4ocmVzb3VyY2VzKTsKICAgICAgICByZXNvdXJjZXNCeUlkLmNsZWFyKCk7CiAgICAgICAgZm9yIChSZXNvdXJjZSByZXNvdXJjZSA6IHJlc291cmNlcy52YWx1ZXMoKSkgewogICAgICAgICAgICByZXNvdXJjZXNCeUlkLnB1dChyZXNvdXJjZS5nZXRJZCgpLCByZXNvdXJjZSk7CiAgICAgICAgfQogICAgfQoKCiAgICAvKioKICAgICAqIEZpcnN0IHRyaWVzIHRvIGZpbmQgYSByZXNvdXJjZSB3aXRoIGFzIGlkIHRoZSBnaXZlbiBpZE9ySHJlZiwgaWYgdGhhdAogICAgICogZmFpbHMgaXQgdHJpZXMgdG8gZmluZCBvbmUgd2l0aCB0aGUgaWRPckhyZWYgYXMgaHJlZi4KICAgICAqCiAgICAgKiBAcGFyYW0gaWRPckhyZWYgaWRPckhyZWYKICAgICAqIEByZXR1cm4gdGhlIGZvdW5kIFJlc291cmNlCiAgICAgKi8KICAgIHB1YmxpYyBSZXNvdXJjZSBnZXRCeUlkT3JIcmVmKFN0cmluZyBpZE9ySHJlZikgewogICAgICAgIFJlc291cmNlIHJlc291cmNlID0gZ2V0QnlJZChpZE9ySHJlZik7CiAgICAgICAgaWYgKHJlc291cmNlID09IG51bGwpIHsKICAgICAgICAgICAgcmVzb3VyY2UgPSBnZXRCeUhyZWYoaWRPckhyZWYpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzb3VyY2U7CiAgICB9CgoKICAgIC8qKgogICAgICogR2V0cyB0aGUgcmVzb3VyY2Ugd2l0aCB0aGUgZ2l2ZW4gaHJlZi4KICAgICAqIElmIHRoZSBnaXZlbiBocmVmIGNvbnRhaW5zIGEgZnJhZ21lbnRJZCB0aGVuIHRoYXQgZnJhZ21lbnQgaWQgd2lsbCBiZSBpZ25vcmVkLgogICAgICoKICAgICAqIEBwYXJhbSBocmVmIGhyZWYKICAgICAqIEByZXR1cm4gbnVsbCBpZiBub3QgZm91bmQuCiAgICAgKi8KICAgIHB1YmxpYyBSZXNvdXJjZSBnZXRCeUhyZWYoU3RyaW5nIGhyZWYpIHsKICAgICAgICBpZiAoU3RyaW5nVXRpbC5pc0JsYW5rKGhyZWYpKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgICAgICBocmVmID0gU3RyaW5nVXRpbC5zdWJzdHJpbmdCZWZvcmUoaHJlZiwgQ29uc3RhbnRzLkZSQUdNRU5UX1NFUEFSQVRPUl9DSEFSKTsKCiAgICAgICAgaWYgKCFTdHJpbmdVdGlsLnN0YXJ0c1dpdGhJZ25vcmVDYXNlKGhyZWYsICJkYXRhIikpIHsKICAgICAgICAgICAgcmV0dXJuIHJlc291cmNlcy5nZXQoaHJlZik7CiAgICAgICAgfQoKICAgICAgICBNYXRjaGVyIGRhdGFVcmlNYXRjaGVyID0gZGF0YVVyaVJlZ2V4Lm1hdGNoZXIoaHJlZik7CiAgICAgICAgaWYgKGRhdGFVcmlNYXRjaGVyLmZpbmQoKSkgewogICAgICAgICAgICBTdHJpbmcgZGF0YVVyaU1lZGlhVHlwZVN0cmluZyA9IGRhdGFVcmlNYXRjaGVyLmdyb3VwKDEpOwogICAgICAgICAgICBNZWRpYVR5cGUgZGF0YVVyaU1lZGlhVHlwZSA9IG5ldyBNZWRpYVR5cGUoZGF0YVVyaU1lZGlhVHlwZVN0cmluZywgIi4iICsgU3RyaW5nVXRpbC5zdWJzdHJpbmdBZnRlckxhc3QoZGF0YVVyaU1lZGlhVHlwZVN0cmluZywgJy8nKSk7CiAgICAgICAgICAgIGJ5dGVbXSBkYXRhVXJpRGF0YSA9IEJhc2U2NC5kZWNvZGUoZGF0YVVyaU1hdGNoZXIuZ3JvdXAoMiksIEJhc2U2NC5ERUZBVUxUKTsKICAgICAgICAgICAgcmV0dXJuIG5ldyBSZXNvdXJjZShkYXRhVXJpRGF0YSwgZGF0YVVyaU1lZGlhVHlwZSk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuIHJlc291cmNlcy5nZXQoaHJlZik7CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICogR2V0cyB0aGUgZmlyc3QgcmVzb3VyY2UgKHJhbmRvbSBvcmRlcikgd2l0aCB0aGUgZ2l2ZSBtZWRpYXR5cGUuCiAgICAgKiA8cD4KICAgICAqIFVzZWZ1bCBmb3IgbG9va2luZyB1cCB0aGUgdGFibGUgb2YgY29udGVudHMgYXMgaXQncyBzdXBwb3NlZCB0byBiZSB0aGUgb25seSByZXNvdXJjZSB3aXRoIE5DWCBtZWRpYXR5cGUuCiAgICAgKgogICAgICogQHBhcmFtIG1lZGlhVHlwZSBtZWRpYVR5cGUKICAgICAqIEByZXR1cm4gdGhlIGZpcnN0IHJlc291cmNlIChyYW5kb20gb3JkZXIpIHdpdGggdGhlIGdpdmUgbWVkaWF0eXBlLgogICAgICovCiAgICBwdWJsaWMgUmVzb3VyY2UgZmluZEZpcnN0UmVzb3VyY2VCeU1lZGlhVHlwZShNZWRpYVR5cGUgbWVkaWFUeXBlKSB7CiAgICAgICAgcmV0dXJuIGZpbmRGaXJzdFJlc291cmNlQnlNZWRpYVR5cGUocmVzb3VyY2VzLnZhbHVlcygpLCBtZWRpYVR5cGUpOwogICAgfQoKICAgIC8qKgogICAgICogR2V0cyB0aGUgZmlyc3QgcmVzb3VyY2UgKHJhbmRvbSBvcmRlcikgd2l0aCB0aGUgZ2l2ZSBtZWRpYXR5cGUuCiAgICAgKiA8cD4KICAgICAqIFVzZWZ1bCBmb3IgbG9va2luZyB1cCB0aGUgdGFibGUgb2YgY29udGVudHMgYXMgaXQncyBzdXBwb3NlZCB0byBiZSB0aGUgb25seSByZXNvdXJjZSB3aXRoIE5DWCBtZWRpYXR5cGUuCiAgICAgKgogICAgICogQHBhcmFtIG1lZGlhVHlwZSBtZWRpYVR5cGUKICAgICAqIEByZXR1cm4gdGhlIGZpcnN0IHJlc291cmNlIChyYW5kb20gb3JkZXIpIHdpdGggdGhlIGdpdmUgbWVkaWF0eXBlLgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFJlc291cmNlIGZpbmRGaXJzdFJlc291cmNlQnlNZWRpYVR5cGUoCiAgICAgICAgICAgIENvbGxlY3Rpb248UmVzb3VyY2U+IHJlc291cmNlcywgTWVkaWFUeXBlIG1lZGlhVHlwZSkgewogICAgICAgIGZvciAoUmVzb3VyY2UgcmVzb3VyY2UgOiByZXNvdXJjZXMpIHsKICAgICAgICAgICAgaWYgKHJlc291cmNlLmdldE1lZGlhVHlwZSgpID09IG1lZGlhVHlwZSkgewogICAgICAgICAgICAgICAgcmV0dXJuIHJlc291cmNlOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsOwogICAgfQoKICAgIC8qKgogICAgICogQWxsIHJlc291cmNlcyB0aGF0IGhhdmUgdGhlIGdpdmVuIE1lZGlhVHlwZS4KICAgICAqCiAgICAgKiBAcGFyYW0gbWVkaWFUeXBlIG1lZGlhVHlwZQogICAgICogQHJldHVybiBBbGwgcmVzb3VyY2VzIHRoYXQgaGF2ZSB0aGUgZ2l2ZW4gTWVkaWFUeXBlLgogICAgICovCiAgICBwdWJsaWMgTGlzdDxSZXNvdXJjZT4gZ2V0UmVzb3VyY2VzQnlNZWRpYVR5cGUoTWVkaWFUeXBlIG1lZGlhVHlwZSkgewogICAgICAgIExpc3Q8UmVzb3VyY2U+IHJlc3VsdCA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIGlmIChtZWRpYVR5cGUgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgICAgIH0KICAgICAgICBmb3IgKFJlc291cmNlIHJlc291cmNlIDogZ2V0QWxsKCkpIHsKICAgICAgICAgICAgaWYgKHJlc291cmNlLmdldE1lZGlhVHlwZSgpID09IG1lZGlhVHlwZSkgewogICAgICAgICAgICAgICAgcmVzdWx0LmFkZChyZXNvdXJjZSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJlc3VsdDsKICAgIH0KCiAgICAvKioKICAgICAqIEFsbCBSZXNvdXJjZXMgdGhhdCBtYXRjaCBhbnkgb2YgdGhlIGdpdmVuIGxpc3Qgb2YgTWVkaWFUeXBlcwogICAgICoKICAgICAqIEBwYXJhbSBtZWRpYVR5cGVzIG1lZGlhVHlwZQogICAgICogQHJldHVybiBBbGwgUmVzb3VyY2VzIHRoYXQgbWF0Y2ggYW55IG9mIHRoZSBnaXZlbiBsaXN0IG9mIE1lZGlhVHlwZXMKICAgICAqLwogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCiAgICBwdWJsaWMgTGlzdDxSZXNvdXJjZT4gZ2V0UmVzb3VyY2VzQnlNZWRpYVR5cGVzKE1lZGlhVHlwZVtdIG1lZGlhVHlwZXMpIHsKICAgICAgICBMaXN0PFJlc291cmNlPiByZXN1bHQgPSBuZXcgQXJyYXlMaXN0PD4oKTsKICAgICAgICBpZiAobWVkaWFUeXBlcyA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiByZXN1bHQ7CiAgICAgICAgfQoKICAgICAgICAvLyB0aGlzIGlzIHRoZSBmYXN0ZXN0IHdheSBvZiBkb2luZyB0aGlzIGFjY29yZGluZyB0bwogICAgICAgIC8vIGh0dHA6Ly9zdGFja292ZXJmbG93LmNvbS9xdWVzdGlvbnMvMTEyODcyMy9pbi1qYXZhLWhvdy1jYW4taS10ZXN0LWlmLWFuLWFycmF5LWNvbnRhaW5zLWEtY2VydGFpbi12YWx1ZQogICAgICAgIExpc3Q8TWVkaWFUeXBlPiBtZWRpYVR5cGVzTGlzdCA9IEFycmF5cy5hc0xpc3QobWVkaWFUeXBlcyk7CiAgICAgICAgZm9yIChSZXNvdXJjZSByZXNvdXJjZSA6IGdldEFsbCgpKSB7CiAgICAgICAgICAgIGlmIChtZWRpYVR5cGVzTGlzdC5jb250YWlucyhyZXNvdXJjZS5nZXRNZWRpYVR5cGUoKSkpIHsKICAgICAgICAgICAgICAgIHJlc3VsdC5hZGQocmVzb3VyY2UpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQ7CiAgICB9CgoKICAgIC8qKgogICAgICogQWxsIHJlc291cmNlIGhyZWZzCiAgICAgKgogICAgICogQHJldHVybiBhbGwgcmVzb3VyY2UgaHJlZnMKICAgICAqLwogICAgcHVibGljIENvbGxlY3Rpb248U3RyaW5nPiBnZXRBbGxIcmVmcygpIHsKICAgICAgICByZXR1cm4gcmVzb3VyY2VzLmtleVNldCgpOwogICAgfQp9Cg==
+package me.ag2s.epublib.domain;
+
+import android.util.Base64;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Collection;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+import me.ag2s.epublib.Constants;
+import me.ag2s.epublib.util.StringUtil;
+
+/**
+ * All the resources that make up the book.
+ * XHTML files, images and epub xml documents must be here.
+ *
+ * @author paul
+ */
+public class Resources implements Serializable {
+
+    private static final long serialVersionUID = 2450876953383871451L;
+    private static final String IMAGE_PREFIX = "image_";
+    private static final String ITEM_PREFIX = "item_";
+    private static final Pattern dataUriRegex = Pattern.compile("data:([\\w/\\-\\.]+);base64,(.*)");
+    private int lastId = 1;
+
+    private Map<String, Resource> resources = new HashMap<>();
+
+    private final Map<String, Resource> resourcesById = new HashMap<>();
+
+    /**
+     * Adds a resource to the resources.
+     * <p>
+     * Fixes the resources id and href if necessary.
+     *
+     * @param resource resource
+     * @return the newly added resource
+     */
+    public Resource add(Resource resource) {
+        fixResourceHref(resource);
+        fixResourceId(resource);
+        this.resources.put(resource.getHref(), resource);
+        resourcesById.put(resource.getId(), resource);
+        return resource;
+    }
+
+    /**
+     * Checks the id of the given resource and changes to a unique identifier if it isn't one already.
+     *
+     * @param resource resource
+     */
+    public void fixResourceId(Resource resource) {
+        String resourceId = resource.getId();
+
+        // first try and create a unique id based on the resource's href
+        if (StringUtil.isBlank(resource.getId())) {
+            resourceId = StringUtil.substringBeforeLast(resource.getHref(), '.');
+            resourceId = StringUtil.substringAfterLast(resourceId, '/');
+        }
+
+        resourceId = makeValidId(resourceId, resource);
+
+        // check if the id is unique. if not: create one from scratch
+        if (StringUtil.isBlank(resourceId) || containsId(resourceId)) {
+            resourceId = createUniqueResourceId(resource);
+        }
+        resource.setId(resourceId);
+    }
+
+    /**
+     * Check if the id is a valid identifier. if not: prepend with valid identifier
+     *
+     * @param resource resource
+     * @return a valid id
+     */
+    private String makeValidId(String resourceId, Resource resource) {
+        if (StringUtil.isNotBlank(resourceId) && !Character
+                .isJavaIdentifierStart(resourceId.charAt(0))) {
+            resourceId = getResourceItemPrefix(resource) + resourceId;
+        }
+        return resourceId;
+    }
+
+    private String getResourceItemPrefix(Resource resource) {
+        String result;
+        if (MediaTypes.isBitmapImage(resource.getMediaType())) {
+            result = IMAGE_PREFIX;
+        } else {
+            result = ITEM_PREFIX;
+        }
+        return result;
+    }
+
+    /**
+     * Creates a new resource id that is guaranteed to be unique for this set of Resources
+     *
+     * @param resource resource
+     * @return a new resource id that is guaranteed to be unique for this set of Resources
+     */
+    private String createUniqueResourceId(Resource resource) {
+        int counter = lastId;
+        if (counter == Integer.MAX_VALUE) {
+            if (resources.size() == Integer.MAX_VALUE) {
+                throw new IllegalArgumentException(
+                        "Resources contains " + Integer.MAX_VALUE
+                                + " elements: no new elements can be added");
+            } else {
+                counter = 1;
+            }
+        }
+        String prefix = getResourceItemPrefix(resource);
+        String result = prefix + counter;
+        while (containsId(result)) {
+            result = prefix + (++counter);
+        }
+        lastId = counter;
+        return result;
+    }
+
+    /**
+     * Whether the map of resources already contains a resource with the given id.
+     *
+     * @param id id
+     * @return Whether the map of resources already contains a resource with the given id.
+     */
+    public boolean containsId(String id) {
+        if (StringUtil.isBlank(id)) {
+            return false;
+        }
+        return resourcesById.containsKey(id);
+    }
+
+    /**
+     * Gets the resource with the given id.
+     *
+     * @param id id
+     * @return null if not found
+     */
+    public Resource getById(String id) {
+        if (StringUtil.isBlank(id)) {
+            return null;
+        }
+        return resourcesById.get(id);
+    }
+
+    public Resource getByProperties(String properties) {
+        if (StringUtil.isBlank(properties)) {
+            return null;
+        }
+        for (Resource resource : resources.values()) {
+            if (properties.equals(resource.getProperties())) {
+                return resource;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Remove the resource with the given href.
+     *
+     * @param href href
+     * @return the removed resource, null if not found
+     */
+    public Resource remove(String href) {
+        return resources.remove(href);
+    }
+
+    private void fixResourceHref(Resource resource) {
+        if (StringUtil.isNotBlank(resource.getHref())
+                && !resources.containsKey(resource.getHref())) {
+            return;
+        }
+        if (StringUtil.isBlank(resource.getHref())) {
+            if (resource.getMediaType() == null) {
+                throw new IllegalArgumentException(
+                        "Resource must have either a MediaType or a href");
+            }
+            int i = 1;
+            String href = createHref(resource.getMediaType(), i);
+            while (resources.containsKey(href)) {
+                href = createHref(resource.getMediaType(), (++i));
+            }
+            resource.setHref(href);
+        }
+    }
+
+    private String createHref(MediaType mediaType, int counter) {
+        if (MediaTypes.isBitmapImage(mediaType)) {
+            return IMAGE_PREFIX + counter + mediaType.getDefaultExtension();
+        } else {
+            return ITEM_PREFIX + counter + mediaType.getDefaultExtension();
+        }
+    }
+
+
+    public boolean isEmpty() {
+        return resources.isEmpty();
+    }
+
+    /**
+     * The number of resources
+     *
+     * @return The number of resources
+     */
+    public int size() {
+        return resources.size();
+    }
+
+    /**
+     * The resources that make up this book.
+     * Resources can be xhtml pages, images, xml documents, etc.
+     *
+     * @return The resources that make up this book.
+     */
+    @SuppressWarnings("unused")
+    public Map<String, Resource> getResourceMap() {
+        return resources;
+    }
+
+    public Collection<Resource> getAll() {
+        return resources.values();
+    }
+
+
+    /**
+     * Whether there exists a resource with the given href
+     *
+     * @param href href
+     * @return Whether there exists a resource with the given href
+     */
+    public boolean notContainsByHref(String href) {
+        if (StringUtil.isBlank(href)) {
+            return true;
+        } else {
+            return !resources.containsKey(
+                    StringUtil.substringBefore(href, Constants.FRAGMENT_SEPARATOR_CHAR));
+        }
+    }
+
+    /**
+     * Whether there exists a resource with the given href
+     *
+     * @param href href
+     * @return Whether there exists a resource with the given href
+     */
+    @SuppressWarnings("unused")
+    public boolean containsByHref(String href) {
+        return !notContainsByHref(href);
+    }
+
+    /**
+     * Sets the collection of Resources to the given collection of resources
+     *
+     * @param resources resources
+     */
+    public void set(Collection<Resource> resources) {
+        this.resources.clear();
+        resourcesById.clear();
+        addAll(resources);
+    }
+
+    /**
+     * Adds all resources from the given Collection of resources to the existing collection.
+     *
+     * @param resources resources
+     */
+    public void addAll(Collection<Resource> resources) {
+        for (Resource resource : resources) {
+            add(resource);
+        }
+    }
+
+    /**
+     * Sets the collection of Resources to the given collection of resources
+     *
+     * @param resources A map with as keys the resources href and as values the Resources
+     */
+    public void set(Map<String, Resource> resources) {
+        this.resources = new HashMap<>(resources);
+        resourcesById.clear();
+        for (Resource resource : resources.values()) {
+            resourcesById.put(resource.getId(), resource);
+        }
+    }
+
+
+    /**
+     * First tries to find a resource with as id the given idOrHref, if that
+     * fails it tries to find one with the idOrHref as href.
+     *
+     * @param idOrHref idOrHref
+     * @return the found Resource
+     */
+    public Resource getByIdOrHref(String idOrHref) {
+        Resource resource = getById(idOrHref);
+        if (resource == null) {
+            resource = getByHref(idOrHref);
+        }
+        return resource;
+    }
+
+
+    /**
+     * Gets the resource with the given href.
+     * If the given href contains a fragmentId then that fragment id will be ignored.
+     *
+     * @param href href
+     * @return null if not found.
+     */
+    public Resource getByHref(String href) {
+        if (StringUtil.isBlank(href)) {
+            return null;
+        }
+        href = StringUtil.substringBefore(href, Constants.FRAGMENT_SEPARATOR_CHAR);
+
+        if (!StringUtil.startsWithIgnoreCase(href, "data")) {
+            return resources.get(href);
+        }
+
+        Matcher dataUriMatcher = dataUriRegex.matcher(href);
+        if (dataUriMatcher.find()) {
+            String dataUriMediaTypeString = dataUriMatcher.group(1);
+            MediaType dataUriMediaType = new MediaType(dataUriMediaTypeString, "." + StringUtil.substringAfterLast(dataUriMediaTypeString, '/'));
+            byte[] dataUriData = Base64.decode(dataUriMatcher.group(2), Base64.DEFAULT);
+            return new Resource(dataUriData, dataUriMediaType);
+        } else {
+            return resources.get(href);
+        }
+    }
+
+    /**
+     * Gets the first resource (random order) with the give mediatype.
+     * <p>
+     * Useful for looking up the table of contents as it's supposed to be the only resource with NCX mediatype.
+     *
+     * @param mediaType mediaType
+     * @return the first resource (random order) with the give mediatype.
+     */
+    public Resource findFirstResourceByMediaType(MediaType mediaType) {
+        return findFirstResourceByMediaType(resources.values(), mediaType);
+    }
+
+    /**
+     * Gets the first resource (random order) with the give mediatype.
+     * <p>
+     * Useful for looking up the table of contents as it's supposed to be the only resource with NCX mediatype.
+     *
+     * @param mediaType mediaType
+     * @return the first resource (random order) with the give mediatype.
+     */
+    public static Resource findFirstResourceByMediaType(
+            Collection<Resource> resources, MediaType mediaType) {
+        for (Resource resource : resources) {
+            if (resource.getMediaType() == mediaType) {
+                return resource;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * All resources that have the given MediaType.
+     *
+     * @param mediaType mediaType
+     * @return All resources that have the given MediaType.
+     */
+    public List<Resource> getResourcesByMediaType(MediaType mediaType) {
+        List<Resource> result = new ArrayList<>();
+        if (mediaType == null) {
+            return result;
+        }
+        for (Resource resource : getAll()) {
+            if (resource.getMediaType() == mediaType) {
+                result.add(resource);
+            }
+        }
+        return result;
+    }
+
+    /**
+     * All Resources that match any of the given list of MediaTypes
+     *
+     * @param mediaTypes mediaType
+     * @return All Resources that match any of the given list of MediaTypes
+     */
+    @SuppressWarnings("unused")
+    public List<Resource> getResourcesByMediaTypes(MediaType[] mediaTypes) {
+        List<Resource> result = new ArrayList<>();
+        if (mediaTypes == null) {
+            return result;
+        }
+
+        // this is the fastest way of doing this according to
+        // http://stackoverflow.com/questions/1128723/in-java-how-can-i-test-if-an-array-contains-a-certain-value
+        List<MediaType> mediaTypesList = Arrays.asList(mediaTypes);
+        for (Resource resource : getAll()) {
+            if (mediaTypesList.contains(resource.getMediaType())) {
+                result.add(resource);
+            }
+        }
+        return result;
+    }
+
+
+    /**
+     * All resource hrefs
+     *
+     * @return all resource hrefs
+     */
+    public Collection<String> getAllHrefs() {
+        return resources.keySet();
+    }
+}

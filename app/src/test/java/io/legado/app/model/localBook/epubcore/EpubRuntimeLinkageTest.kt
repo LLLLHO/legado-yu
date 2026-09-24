@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZQoKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViUnVudGltZUxpbmthZ2VUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGBjcml0aWNhbCBkaXJlY3QgcnVudGltZSBjbGFzc2VzIGluaXRpYWxpemUgdG9nZXRoZXJgKCkgewogICAgICAgIHZhbCBsb2FkZXIgPSBqYXZhQ2xhc3MuY2xhc3NMb2FkZXIKICAgICAgICBsaXN0T2YoCiAgICAgICAgICAgICJpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5wa2cuRXB1YlBhY2thZ2VQYXJzZXIiLAogICAgICAgICAgICAiaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUudG9jLkVwdWJUb2NQYXJzZXIiLAogICAgICAgICAgICAiaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuZm9udC5FcHViRm9udERlb2JmdXNjYXRpbmdBcmNoaXZlIiwKICAgICAgICAgICAgImlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmRpcmVjdC5FcHViRGlyZWN0U2Vzc2lvbiIsCiAgICAgICAgICAgICJpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QuRXB1YkRpcmVjdENzc01lZGlhUG9saWN5IiwKICAgICAgICAgICAgImlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLmRpcmVjdC5FcHViRGlyZWN0Q29udGVudENsYXNzaWZpZXIiLAogICAgICAgICAgICAiaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuZGlyZWN0LkVwdWJEaXJlY3RQdWJsaXNoZXJDc3MiLAogICAgICAgICAgICAiaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuZGlyZWN0LkVwdWJEaXJlY3REb2N1bWVudEJ1aWxkZXIiLAogICAgICAgICAgICAiaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuZGlyZWN0LkVwdWJEaXJlY3RSYW5nZVBvbGljeSIsCiAgICAgICAgICAgICJpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUuRXB1YkNvcmVGYWNhZGUiLAogICAgICAgICAgICAiaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuZmFjYWRlLkVwdWJDb3JlUHJvdmlkZXIiLAogICAgICAgICAgICAiaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUud2ViLkVwdWJXZWJEb2N1bWVudExvYWRNYXJrZXIiLAogICAgICAgICAgICAiaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQuZXB1Yi5FcHViRGlyZWN0V2ViTGF5ZXIiLAogICAgICAgICAgICAiaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQuZXB1Yi5FcHViUmVhZFZpZXciCiAgICAgICAgKS5mb3JFYWNoIHsgY2xhc3NOYW1lIC0+CiAgICAgICAgICAgIENsYXNzLmZvck5hbWUoY2xhc3NOYW1lLCB0cnVlLCBsb2FkZXIpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore
+
+import org.junit.Test
+
+class EpubRuntimeLinkageTest {
+
+    @Test
+    fun `critical direct runtime classes initialize together`() {
+        val loader = javaClass.classLoader
+        listOf(
+            "io.legado.app.model.localBook.epubcore.pkg.EpubPackageParser",
+            "io.legado.app.model.localBook.epubcore.toc.EpubTocParser",
+            "io.legado.app.model.localBook.epubcore.font.EpubFontDeobfuscatingArchive",
+            "io.legado.app.model.localBook.epubcore.direct.EpubDirectSession",
+            "io.legado.app.model.localBook.epubcore.direct.EpubDirectCssMediaPolicy",
+            "io.legado.app.model.localBook.epubcore.direct.EpubDirectContentClassifier",
+            "io.legado.app.model.localBook.epubcore.direct.EpubDirectPublisherCss",
+            "io.legado.app.model.localBook.epubcore.direct.EpubDirectDocumentBuilder",
+            "io.legado.app.model.localBook.epubcore.direct.EpubDirectRangePolicy",
+            "io.legado.app.model.localBook.epubcore.facade.EpubCoreFacade",
+            "io.legado.app.model.localBook.epubcore.facade.EpubCoreProvider",
+            "io.legado.app.model.localBook.epubcore.web.EpubWebDocumentLoadMarker",
+            "io.legado.app.ui.book.read.epub.EpubDirectWebLayer",
+            "io.legado.app.ui.book.read.epub.EpubReadView"
+        ).forEach { className ->
+            Class.forName(className, true, loader)
+        }
+    }
+}

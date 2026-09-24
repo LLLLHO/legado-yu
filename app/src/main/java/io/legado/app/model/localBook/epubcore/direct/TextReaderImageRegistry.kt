@@ -1,1 +1,118 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBqYXZhLmlvLkNsb3NlYWJsZQppbXBvcnQgamF2YS5sYW5nLnJlZi5XZWFrUmVmZXJlbmNlCmltcG9ydCBqYXZhLnNlY3VyaXR5Lk1lc3NhZ2VEaWdlc3QKaW1wb3J0IGphdmEudXRpbC5Db2xsZWN0aW9ucwoKLyoqCiAqIE9ubHkgcmVnaXN0ZXJlZCBjaGFwdGVyIGltYWdlcyBtYXkgc3RhcnQgbmF0aXZlIHdvcmsuIFBhdGhzIGNvbnRhaW4gb3BhcXVlCiAqIGlkZW50aXRpZXMgcmF0aGVyIHRoYW4gc291cmNlIFVSTHMsIFNWRyBwYXlsb2Fkcywgb3IgZXhlY3V0YWJsZSBzb3VyY2UgcnVsZXMuCiAqCiAqIEtlZXAgdGhlIHJldHVybmVkIG1hcCBpbiB0aGUgcHJlcGFyZWQgY2hhcHRlcjogaXQgb3ducyB0aGUgcmVxdWVzdCBtZXRhZGF0YS4KICogVGhlIHNlc3Npb24gcmVnaXN0cnkgZGVsaWJlcmF0ZWx5IGhvbGRzIG9ubHkgd2VhayByZWZlcmVuY2VzIHRvIHRoYXQgbWV0YWRhdGEuCiAqLwppbnRlcm5hbCBjbGFzcyBUZXh0UmVhZGVySW1hZ2VSZWdpc3RyeSA6IENsb3NlYWJsZSB7CiAgICBwcml2YXRlIHZhbCBlbnRyaWVzID0gSGFzaE1hcDxTdHJpbmcsIFdlYWtSZWZlcmVuY2U8VGV4dFJlYWRlckltYWdlUmVxdWVzdD4+KCkKCiAgICBAVm9sYXRpbGUKICAgIHByaXZhdGUgdmFyIGNsb3NlZCA9IGZhbHNlCgogICAgZnVuIHJlZ2lzdGVyKHJlcXVlc3RzOiBDb2xsZWN0aW9uPFRleHRSZWFkZXJJbWFnZVJlcXVlc3Q+KTogTWFwPFN0cmluZywgVGV4dFJlYWRlckltYWdlUmVxdWVzdD4gewogICAgICAgIGNoZWNrKCFjbG9zZWQpIHsgIkltYWdlIHJlZ2lzdHJ5IGlzIGNsb3NlZCIgfQogICAgICAgIC8vIEhhc2hpbmcgYSBjaGFwdGVyIHdpdGggbGFyZ2UgU1ZHL3NjcmlwdCBzb3VyY2VzIG11c3Qgbm90IGJsb2NrIFdlYlZpZXcKICAgICAgICAvLyBsb29rdXBzIG9yIHNlc3Npb24gY2xvc2UuIFZhbGlkYXRlIHRoZSBjb21wbGV0ZSBiYXRjaCBiZWZvcmUgbXV0YXRpb24uCiAgICAgICAgdmFsIGNhbmRpZGF0ZXMgPSBMaW5rZWRIYXNoTWFwPFN0cmluZywgVGV4dFJlYWRlckltYWdlUmVxdWVzdD4oKQogICAgICAgIGZvciAocmVxdWVzdCBpbiByZXF1ZXN0cykgewogICAgICAgICAgICB2YWwgcGF0aCA9IHBhdGhGb3IocmVxdWVzdCkKICAgICAgICAgICAgdmFsIHByZXZpb3VzID0gY2FuZGlkYXRlcy5wdXQocGF0aCwgcmVxdWVzdCkKICAgICAgICAgICAgY2hlY2socHJldmlvdXMgPT0gbnVsbCB8fCBwcmV2aW91cyA9PSByZXF1ZXN0KSB7ICJJbWFnZSByZXNvdXJjZSBpZGVudGl0eSBjb2xsaXNpb24iIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIHN5bmNocm9uaXplZCh0aGlzKSB7CiAgICAgICAgICAgIGNoZWNrKCFjbG9zZWQpIHsgIkltYWdlIHJlZ2lzdHJ5IGlzIGNsb3NlZCIgfQogICAgICAgICAgICAvLyBDbGVhbiBkZWFkIGNoYXB0ZXJzIG9uY2UgcGVyIGJhdGNoLCBuZXZlciBvbmNlIHBlciBpbWFnZS4KICAgICAgICAgICAgdmFsIGl0ZXJhdG9yID0gZW50cmllcy5pdGVyYXRvcigpCiAgICAgICAgICAgIHdoaWxlIChpdGVyYXRvci5oYXNOZXh0KCkpIHsKICAgICAgICAgICAgICAgIGlmIChpdGVyYXRvci5uZXh0KCkudmFsdWUuZ2V0KCkgPT0gbnVsbCkgaXRlcmF0b3IucmVtb3ZlKCkKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgcmVnaXN0ZXJlZCA9IExpbmtlZEhhc2hNYXA8U3RyaW5nLCBUZXh0UmVhZGVySW1hZ2VSZXF1ZXN0PihjYW5kaWRhdGVzLnNpemUpCiAgICAgICAgICAgIGZvciAoKHBhdGgsIHJlcXVlc3QpIGluIGNhbmRpZGF0ZXMpIHsKICAgICAgICAgICAgICAgIHZhbCBleGlzdGluZyA9IGVudHJpZXNbcGF0aF0/LmdldCgpCiAgICAgICAgICAgICAgICBjaGVjayhleGlzdGluZyA9PSBudWxsIHx8IGV4aXN0aW5nID09IHJlcXVlc3QpIHsgIkltYWdlIHJlc291cmNlIGlkZW50aXR5IGNvbGxpc2lvbiIgfQogICAgICAgICAgICAgICAgLy8gUmV1c2UgYSBsaXZlIGVxdWl2YWxlbnQgcmVxdWVzdCBzbyBlaXRoZXIgY2hhcHRlcidzIHJldHVybmVkCiAgICAgICAgICAgICAgICAvLyBtYXAga2VlcHMgaXQgYWxpdmUgaWYgYW5vdGhlciBwcmVwYXJhdGlvbiBpcyBkaXNjYXJkZWQuCiAgICAgICAgICAgICAgICByZWdpc3RlcmVkW3BhdGhdID0gZXhpc3RpbmcgPzogcmVxdWVzdAogICAgICAgICAgICB9CiAgICAgICAgICAgIGZvciAoKHBhdGgsIHJlcXVlc3QpIGluIHJlZ2lzdGVyZWQpIHsKICAgICAgICAgICAgICAgIGVudHJpZXNbcGF0aF0gPSBXZWFrUmVmZXJlbmNlKHJlcXVlc3QpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgQ29sbGVjdGlvbnMudW5tb2RpZmlhYmxlTWFwKHJlZ2lzdGVyZWQpCiAgICAgICAgfQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBsb29rdXAocGF0aDogU3RyaW5nKTogVGV4dFJlYWRlckltYWdlUmVxdWVzdD8gewogICAgICAgIGlmIChjbG9zZWQpIHJldHVybiBudWxsCiAgICAgICAgdmFsIHJlZmVyZW5jZSA9IGVudHJpZXNbcGF0aF0gPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gcmVmZXJlbmNlLmdldCgpLmFsc28geyBpZiAoaXQgPT0gbnVsbCkgZW50cmllcy5yZW1vdmUocGF0aCkgfQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpIHsKICAgICAgICBjbG9zZWQgPSB0cnVlCiAgICAgICAgZW50cmllcy5jbGVhcigpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcGF0aEZvcihyZXF1ZXN0OiBUZXh0UmVhZGVySW1hZ2VSZXF1ZXN0KTogU3RyaW5nIHsKICAgICAgICByZXF1aXJlKHJlcXVlc3QuY2hhcHRlckluZGV4ID49IDApIHsgIkludmFsaWQgaW1hZ2UgY2hhcHRlciBpbmRleCIgfQogICAgICAgIHJlcXVpcmUoc2VnbWVudC5tYXRjaGVzKHJlcXVlc3QucmVuZGVyUmV2aXNpb24pKSB7ICJJbnZhbGlkIGltYWdlIHJlbmRlciByZXZpc2lvbiIgfQogICAgICAgIHJlcXVpcmUoc2VnbWVudC5tYXRjaGVzKHJlcXVlc3QuaW1hZ2UuaWQpKSB7ICJJbnZhbGlkIGltYWdlIGlkZW50aWZpZXIiIH0KICAgICAgICByZXR1cm4gInRleHQtaW1hZ2UvJHtyZXF1ZXN0LmNoYXB0ZXJJbmRleH0vJHtyZXF1ZXN0LnJlbmRlclJldmlzaW9ufS8iICsKICAgICAgICAgICAgIiR7cmVxdWVzdC5pbWFnZS5pZH0tJHtmaW5nZXJwcmludChyZXF1ZXN0KX0iCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmluZ2VycHJpbnQocmVxdWVzdDogVGV4dFJlYWRlckltYWdlUmVxdWVzdCk6IFN0cmluZyB7CiAgICAgICAgdmFsIGRpZ2VzdCA9IE1lc3NhZ2VEaWdlc3QuZ2V0SW5zdGFuY2UoIlNIQS0yNTYiKQogICAgICAgIGZ1biBmaWVsZCh2YWx1ZTogU3RyaW5nPykgewogICAgICAgICAgICBpZiAodmFsdWUgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgZGlnZXN0LnVwZGF0ZShieXRlQXJyYXlPZigtMSwgLTEsIC0xLCAtMSkpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB2YWwgYnl0ZXMgPSB2YWx1ZS50b0J5dGVBcnJheShDaGFyc2V0cy5VVEZfOCkKICAgICAgICAgICAgICAgIC8vIExlbmd0aCBwcmVmaXhlcyBkaXN0aW5ndWlzaCBudWxsLCBlbXB0eSBhbmQgZW1iZWRkZWQgc2VwYXJhdG9ycy4KICAgICAgICAgICAgICAgIGRpZ2VzdC51cGRhdGUoYnl0ZUFycmF5T2YoCiAgICAgICAgICAgICAgICAgICAgKGJ5dGVzLnNpemUgdXNociAyNCkudG9CeXRlKCksCiAgICAgICAgICAgICAgICAgICAgKGJ5dGVzLnNpemUgdXNociAxNikudG9CeXRlKCksCiAgICAgICAgICAgICAgICAgICAgKGJ5dGVzLnNpemUgdXNociA4KS50b0J5dGUoKSwKICAgICAgICAgICAgICAgICAgICBieXRlcy5zaXplLnRvQnl0ZSgpCiAgICAgICAgICAgICAgICApKQogICAgICAgICAgICAgICAgZGlnZXN0LnVwZGF0ZShieXRlcykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBmaWVsZChyZXF1ZXN0LmNoYXB0ZXJVcmwpCiAgICAgICAgZmllbGQocmVxdWVzdC5tYW5hZ2VkQnViYmxlLnRvU3RyaW5nKCkpCiAgICAgICAgd2l0aChyZXF1ZXN0LmltYWdlKSB7CiAgICAgICAgICAgIGZpZWxkKGlkKQogICAgICAgICAgICBmaWVsZChzb3VyY2UpCiAgICAgICAgICAgIGZpZWxkKHJlbmRlclNvdXJjZSkKICAgICAgICAgICAgZmllbGQoY2xpY2spCiAgICAgICAgICAgIGZpZWxkKGlubGluZS50b1N0cmluZygpKQogICAgICAgICAgICBmaWVsZCh3aWR0aCkKICAgICAgICAgICAgZmllbGQoaGVpZ2h0KQogICAgICAgICAgICBmaWVsZChhbGlnbm1lbnQpCiAgICAgICAgICAgIGZpZWxkKHNvdXJjZVN0eWxlKQogICAgICAgIH0KICAgICAgICB2YWwgYnl0ZXMgPSBkaWdlc3QuZGlnZXN0KCkKICAgICAgICByZXR1cm4gYnVpbGRTdHJpbmcoMTYpIHsKICAgICAgICAgICAgZm9yIChpbmRleCBpbiAwIHVudGlsIDgpIHsKICAgICAgICAgICAgICAgIHZhbCB2YWx1ZSA9IGJ5dGVzW2luZGV4XS50b0ludCgpIGFuZCAweGZmCiAgICAgICAgICAgICAgICBhcHBlbmQoaGV4W3ZhbHVlIHVzaHIgNF0pCiAgICAgICAgICAgICAgICBhcHBlbmQoaGV4W3ZhbHVlIGFuZCAweDBmXSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBzZWdtZW50ID0gUmVnZXgoIltBLVphLXowLTlfLV17MSw2NH0iKQogICAgICAgIGNvbnN0IHZhbCBoZXggPSAiMDEyMzQ1Njc4OWFiY2RlZiIKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.direct
+
+import java.io.Closeable
+import java.lang.ref.WeakReference
+import java.security.MessageDigest
+import java.util.Collections
+
+/**
+ * Only registered chapter images may start native work. Paths contain opaque
+ * identities rather than source URLs, SVG payloads, or executable source rules.
+ *
+ * Keep the returned map in the prepared chapter: it owns the request metadata.
+ * The session registry deliberately holds only weak references to that metadata.
+ */
+internal class TextReaderImageRegistry : Closeable {
+    private val entries = HashMap<String, WeakReference<TextReaderImageRequest>>()
+
+    @Volatile
+    private var closed = false
+
+    fun register(requests: Collection<TextReaderImageRequest>): Map<String, TextReaderImageRequest> {
+        check(!closed) { "Image registry is closed" }
+        // Hashing a chapter with large SVG/script sources must not block WebView
+        // lookups or session close. Validate the complete batch before mutation.
+        val candidates = LinkedHashMap<String, TextReaderImageRequest>()
+        for (request in requests) {
+            val path = pathFor(request)
+            val previous = candidates.put(path, request)
+            check(previous == null || previous == request) { "Image resource identity collision" }
+        }
+        return synchronized(this) {
+            check(!closed) { "Image registry is closed" }
+            // Clean dead chapters once per batch, never once per image.
+            val iterator = entries.iterator()
+            while (iterator.hasNext()) {
+                if (iterator.next().value.get() == null) iterator.remove()
+            }
+            val registered = LinkedHashMap<String, TextReaderImageRequest>(candidates.size)
+            for ((path, request) in candidates) {
+                val existing = entries[path]?.get()
+                check(existing == null || existing == request) { "Image resource identity collision" }
+                // Reuse a live equivalent request so either chapter's returned
+                // map keeps it alive if another preparation is discarded.
+                registered[path] = existing ?: request
+            }
+            for ((path, request) in registered) {
+                entries[path] = WeakReference(request)
+            }
+            Collections.unmodifiableMap(registered)
+        }
+    }
+
+    @Synchronized
+    fun lookup(path: String): TextReaderImageRequest? {
+        if (closed) return null
+        val reference = entries[path] ?: return null
+        return reference.get().also { if (it == null) entries.remove(path) }
+    }
+
+    @Synchronized
+    override fun close() {
+        closed = true
+        entries.clear()
+    }
+
+    private fun pathFor(request: TextReaderImageRequest): String {
+        require(request.chapterIndex >= 0) { "Invalid image chapter index" }
+        require(segment.matches(request.renderRevision)) { "Invalid image render revision" }
+        require(segment.matches(request.image.id)) { "Invalid image identifier" }
+        return "text-image/${request.chapterIndex}/${request.renderRevision}/" +
+            "${request.image.id}-${fingerprint(request)}"
+    }
+
+    private fun fingerprint(request: TextReaderImageRequest): String {
+        val digest = MessageDigest.getInstance("SHA-256")
+        fun field(value: String?) {
+            if (value == null) {
+                digest.update(byteArrayOf(-1, -1, -1, -1))
+            } else {
+                val bytes = value.toByteArray(Charsets.UTF_8)
+                // Length prefixes distinguish null, empty and embedded separators.
+                digest.update(byteArrayOf(
+                    (bytes.size ushr 24).toByte(),
+                    (bytes.size ushr 16).toByte(),
+                    (bytes.size ushr 8).toByte(),
+                    bytes.size.toByte()
+                ))
+                digest.update(bytes)
+            }
+        }
+        field(request.chapterUrl)
+        field(request.managedBubble.toString())
+        with(request.image) {
+            field(id)
+            field(source)
+            field(renderSource)
+            field(click)
+            field(inline.toString())
+            field(width)
+            field(height)
+            field(alignment)
+            field(sourceStyle)
+        }
+        val bytes = digest.digest()
+        return buildString(16) {
+            for (index in 0 until 8) {
+                val value = bytes[index].toInt() and 0xff
+                append(hex[value ushr 4])
+                append(hex[value and 0x0f])
+            }
+        }
+    }
+
+    private companion object {
+        val segment = Regex("[A-Za-z0-9_-]{1,64}")
+        const val hex = "0123456789abcdef"
+    }
+}

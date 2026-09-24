@@ -1,1 +1,232 @@
-IyAtLS0tLS0tLSBDb25maWcgUGF0aDogYmFzZS9hbmRyb2lkL3Byb2d1YXJkL3NoYXJlZF93aXRoX2Nyb25ldC5mbGFncyAtLS0tLS0tLQojIENvcHlyaWdodCAyMDE2IFRoZSBDaHJvbWl1bSBBdXRob3JzCiMgVXNlIG9mIHRoaXMgc291cmNlIGNvZGUgaXMgZ292ZXJuZWQgYnkgYSBCU0Qtc3R5bGUgbGljZW5zZSB0aGF0IGNhbiBiZQojIGZvdW5kIGluIHRoZSBMSUNFTlNFIGZpbGUuCgojIENvbnRhaW5zIGZsYWdzIHRoYXQgd2Ugd2FudCB0byBhcHBseSBub3Qgb25seSB0byBDaHJvbWl1bSBBUEtzLCBidXQgYWxzbyB0bwojIHRoaXJkLXBhcnR5IGFwcHMgdGhhdCBidW5kbGUgdGhlIENyb25ldCBsaWJyYXJ5LgoKIyBXQVJOSU5HOiBydWxlcyBpbiB0aGlzIGZpbGUgYXJlIGFwcGxpZWQgdG8gZW50aXJlIHRoaXJkLXBhcnR5IEFQS3MsIG5vdCBqdXN0CiMgQ2hyb21pdW0gY29kZS4gVGhleSBNVVNUIGJlIHNjb3BlZCBhcHByb3ByaWF0ZWx5IHRvIGF2b2lkIHNpZGUgZWZmZWN0cyBvbiBhcHAKIyBjb2RlIHRoYXQgd2UgZG8gbm90IG93bi4KCiMgS2VlcCBhbGwgQ1JFQVRPUiBmaWVsZHMgd2l0aGluIFBhcmNlbGFibGUgdGhhdCBhcmUga2VwdC4KLWtlZXBjbGFzc21lbWJlcnMgY2xhc3MgIWNyX2FsbG93dW51c2VkLG9yZy5jaHJvbWl1bS4qKiBpbXBsZW1lbnRzIGFuZHJvaWQub3MuUGFyY2VsYWJsZSB7CiAgcHVibGljIHN0YXRpYyAqKiogQ1JFQVRPUjsKfQoKIyBEb24ndCBvYmZ1c2NhdGUgUGFyY2VsYWJsZXMgYXMgdGhleSBtaWdodCBiZSBtYXJzaGFsbGVkIG91dHNpZGUgQ2hyb21lLgojIElmIHdlIGFubm90YXRlZCBhbGwgUGFyY2VsYWJsZXMgdGhhdCBnZXQgcHV0IGludG8gQnVuZGxlcyBvdGhlciB0aGFuCiMgZm9yIHNhdmVJbnN0YW5jZVN0YXRlIChlLmcuIFBlbmRpbmdJbnRlbnRzKSwgdGhlbiB3ZSBjb3VsZCBhY3R1YWxseSBrZWVwIHRoZQojIG5hbWVzIG9mIGp1c3QgdGhvc2Ugb25lcy4gRm9yIG5vdywgd2UnbGwganVzdCBrZWVwIHRoZW0gYWxsLgota2VlcG5hbWVzLGFsbG93YWNjZXNzbW9kaWZpY2F0aW9uIGNsYXNzICFjcl9hbGxvd3VudXNlZCxvcmcuY2hyb21pdW0uKiogaW1wbGVtZW50cyBhbmRyb2lkLm9zLlBhcmNlbGFibGUge30KCiMgS2VlcCBhbGwgZW51bSB2YWx1ZXMgYW5kIHZhbHVlT2YgbWV0aG9kcy4gU2VlCiMgaHR0cDovL3Byb2d1YXJkLnNvdXJjZWZvcmdlLm5ldC9pbmRleC5odG1sI21hbnVhbC9leGFtcGxlcy5odG1sCiMgZm9yIHRoZSByZWFzb24gZm9yIHRoaXMuIEFsc28sIHNlZSBodHRwOi8vY3JidWcuY29tLzI0ODAzNy4KLWtlZXBjbGFzc21lbWJlcnMgZW51bSAhY3JfYWxsb3d1bnVzZWQsb3JnLmNocm9taXVtLioqIHsKICAgIHB1YmxpYyBzdGF0aWMgKipbXSB2YWx1ZXMoKTsKfQoKIyBSZXF1aXJlZCB0byByZW1vdmUgZmllbGRzIHVudGlsIGIvMjc0ODAyMzU1IGlzIHJlc29sdmVkLgotYXNzdW1ldmFsdWVzIGNsYXNzICFjcl9hbGxvd3VudXNlZCwqKiB7CiAgZmluYWwgb3JnLmNocm9taXVtLmJhc2UuVGhyZWFkVXRpbHMkVGhyZWFkQ2hlY2tlciAqIHJldHVybiBfTk9OTlVMTF87Cn0KIyAtLS0tLS0tLSBDb25maWcgUGF0aDogYnVpbGQvYW5kcm9pZC9jaHJvbWl1bV9hbm5vdGF0aW9ucy5mbGFncyAtLS0tLS0tLQojIENvcHlyaWdodCAyMDIyIFRoZSBDaHJvbWl1bSBBdXRob3JzCiMgVXNlIG9mIHRoaXMgc291cmNlIGNvZGUgaXMgZ292ZXJuZWQgYnkgYSBCU0Qtc3R5bGUgbGljZW5zZSB0aGF0IGNhbiBiZQojIGZvdW5kIGluIHRoZSBMSUNFTlNFIGZpbGUuCgojIENvbnRhaW5zIGZsYWdzIHJlbGF0ZWQgdG8gYW5ub3RhdGlvbnMgaW4gLy9idWlsZC9hbmRyb2lkIHRoYXQgY2FuIGJlIHNhZmVseQojIHNoYXJlZCB3aXRoIENyb25ldCwgYW5kIHRodXMgd291bGQgYmUgYXBwcm9wcmlhdGUgZm9yIHRoaXJkLXBhcnR5IGFwcHMgdG8KIyBpbmNsdWRlLgoKIyBLZWVwIGFsbCBhbm5vdGF0aW9uIHJlbGF0ZWQgYXR0cmlidXRlcyB0aGF0IGNhbiBhZmZlY3QgcnVudGltZQota2VlcGF0dHJpYnV0ZXMgUnVudGltZVZpc2libGUqQW5ub3RhdGlvbnMKLWtlZXBhdHRyaWJ1dGVzIEFubm90YXRpb25EZWZhdWx0CgojIEtlZXBzIGZvciBjbGFzcyBsZXZlbCBhbm5vdGF0aW9ucy4KLWtlZXAsYWxsb3dhY2Nlc3Ntb2RpZmljYXRpb24gQG9yZy5jaHJvbWl1bS5idWlsZC5hbm5vdGF0aW9ucy5Vc2VkQnlSZWZsZWN0aW9uIGNsYXNzICoqIHt9CgojIEtlZXBzIGZvciBtZXRob2QgbGV2ZWwgYW5ub3RhdGlvbnMuCi1rZWVwY2xhc3Nlc3dpdGhtZW1iZXJzLGFsbG93YWNjZXNzbW9kaWZpY2F0aW9uIGNsYXNzICoqIHsKICBAb3JnLmNocm9taXVtLmJ1aWxkLmFubm90YXRpb25zLlVzZWRCeVJlZmxlY3Rpb24gPG1ldGhvZHM+Owp9Ci1rZWVwY2xhc3Nlc3dpdGhtZW1iZXJzLGFsbG93YWNjZXNzbW9kaWZpY2F0aW9uIGNsYXNzICoqIHsKICBAb3JnLmNocm9taXVtLmJ1aWxkLmFubm90YXRpb25zLlVzZWRCeVJlZmxlY3Rpb24gPGZpZWxkcz47Cn0KCiMgTmV2ZXIgaW5saW5lIGNsYXNzZXMsIG1ldGhvZHMsIG9yIGZpZWxkcyB3aXRoIHRoaXMgYW5ub3RhdGlvbiwgYnV0IGFsbG93CiMgc2hyaW5raW5nIGFuZCBvYmZ1c2NhdGlvbi4KIyBSZWxldmFudCB0byBmaWVsZHMgd2hlbiB0aGV5IGFyZSBuZWVkZWQgdG8gc3RvcmUgc3Ryb25nIHJlZmVyZW5jZXMgdG8gb2JqZWN0cwojIHRoYXQgYXJlIGhlbGQgYXMgd2VhayByZWZlcmVuY2VzIGJ5IG5hdGl2ZSBjb2RlLgotaWYgQG9yZy5jaHJvbWl1bS5idWlsZC5hbm5vdGF0aW9ucy5Eb05vdElubGluZSBjbGFzcyAqIHsKICAgICoqKiAqKC4uLik7Cn0KLWtlZXAsYWxsb3dvYmZ1c2NhdGlvbixhbGxvd2FjY2Vzc21vZGlmaWNhdGlvbiBjbGFzcyA8MT4gewogICAgKioqIDwyPiguLi4pOwp9Ci1rZWVwY2xhc3NtZW1iZXJzLGFsbG93b2JmdXNjYXRpb24sYWxsb3dhY2Nlc3Ntb2RpZmljYXRpb24gY2xhc3MgKiB7CiAgIEBvcmcuY2hyb21pdW0uYnVpbGQuYW5ub3RhdGlvbnMuRG9Ob3RJbmxpbmUgPG1ldGhvZHM+Owp9Ci1rZWVwY2xhc3NtZW1iZXJzLGFsbG93b2JmdXNjYXRpb24sYWxsb3dhY2Nlc3Ntb2RpZmljYXRpb24gY2xhc3MgKiB7CiAgIEBvcmcuY2hyb21pdW0uYnVpbGQuYW5ub3RhdGlvbnMuRG9Ob3RJbmxpbmUgPGZpZWxkcz47Cn0KCi1hbHdheXNpbmxpbmUgY2xhc3MgKiB7CiAgICBAb3JnLmNocm9taXVtLmJ1aWxkLmFubm90YXRpb25zLkFsd2F5c0lubGluZSAqOwp9CgojIEtlZXAgYWxsIGxvZ3MgKExvZy5WRVJCT1NFID0gMikuIFI4IGRvZXMgbm90IGFsbG93IHNldHRpbmcgdG8gMC4KLW1heGltdW1yZW1vdmVkYW5kcm9pZGxvZ2xldmVsIDEgY2xhc3MgKiogewogICBAb3JnLmNocm9taXVtLmJ1aWxkLmFubm90YXRpb25zLkRvTm90U3RyaXBMb2dzIDxtZXRob2RzPjsKfQotbWF4aW11bXJlbW92ZWRhbmRyb2lkbG9nbGV2ZWwgMSBAb3JnLmNocm9taXVtLmJ1aWxkLmFubm90YXRpb25zLkRvTm90U3RyaXBMb2dzIGNsYXNzICoqIHsKICAgPG1ldGhvZHM+Owp9CgojIE5ldmVyIG1lcmdlIGNsYXNzZXMgaG9yaXpvbnRhbGx5IG9yIHZlcnRpY2FsbHkgd2l0aCB0aGlzIGFubm90YXRpb24uCiMgUmVsZXZhbnQgdG8gY2xhc3NlcyBiZWluZyB1c2VkIGFzIGEga2V5IGluIG1hcHMgb3Igc2V0cy4KLWtlZXAsYWxsb3dhY2Nlc3Ntb2RpZmljYXRpb24sYWxsb3dvYmZ1c2NhdGlvbixhbGxvd3Nocmlua2luZyBAb3JnLmNocm9taXVtLmJ1aWxkLmFubm90YXRpb25zLkRvTm90Q2xhc3NNZXJnZSBjbGFzcyAqCgojIE1hcmsgbWVtYmVycyBhbm5vdGF0ZWQgd2l0aCBJZGVudGlmaWVyTmFtZVN0cmluZyBhcyBpZGVudGlmaWVyIG5hbWUgc3RyaW5ncwotaWRlbnRpZmllcm5hbWVzdHJpbmcgY2xhc3MgKiB7CiAgICBAb3JnLmNocm9taXVtLmJ1aWxkLmFubm90YXRpb25zLklkZW50aWZpZXJOYW1lU3RyaW5nICo7Cn0KCiMgTWFyayBmaWVsZHMgd2l0aCB0aGlzIHRvIGhlbHAgUjggZmlndXJlIG91dCB0aGF0IHRoZXkgY2Fubm90IGJlIG51bGwuCiMgVXNlIGFzc3VtZXZhbHVlcyBpbiBhZGRpdGlvbiB0byBhc3N1bWVub3NpZGVlZmZlY3RzIGJsb2NrIGJlY2F1c2UgR29vZ2xlMyBwcm9ndWFyZCBjYW5ub3QgcGFyc2UKIyBhc3N1bWVub3NpZGVlZmZlY3RzIGJsb2NrcyB3aGljaCBvdmVyd3JpdGUgcmV0dXJuIHZhbHVlLgotYXNzdW1ldmFsdWVzIGNsYXNzICoqIHsKICBAb3JnLmNocm9taXVtLmJ1aWxkLmFubm90YXRpb25zLkFzc3VtZU5vbk51bGwgKioqICooLi4uKSByZXR1cm4gX05PTk5VTExfOwp9Ci1hc3N1bWVub3NpZGVlZmZlY3RzIGNsYXNzICoqIHsKICBAb3JnLmNocm9taXVtLmJ1aWxkLmFubm90YXRpb25zLkFzc3VtZU5vbk51bGwgKioqICooLi4uKTsKfQotYXNzdW1ldmFsdWVzIGNsYXNzICoqIHsKICBAb3JnLmNocm9taXVtLmJ1aWxkLmFubm90YXRpb25zLkFzc3VtZU5vbk51bGwgKioqICogcmV0dXJuIF9OT05OVUxMXzsKfQotYXNzdW1lbm9zaWRlZWZmZWN0cyBjbGFzcyAqKiB7CiAgQG9yZy5jaHJvbWl1bS5idWlsZC5hbm5vdGF0aW9ucy5Bc3N1bWVOb25OdWxsICoqKiAqOwp9CiMgLS0tLS0tLS0gQ29uZmlnIFBhdGg6IGNvbXBvbmVudHMvY3JvbmV0L2FuZHJvaWQvY3JvbmV0X2ltcGxfY29tbW9uX3Byb2d1YXJkLmNmZyAtLS0tLS0tLQojIFByb2d1YXJkIGNvbmZpZyBmb3IgYXBwcyB0aGF0IGRlcGVuZCBvbiBjcm9uZXRfaW1wbF9jb21tb25famF2YS5qYXIuCgojIFVzZWQgdGhyb3VnaCByZWZsZWN0aW9uIGJ5IHRoZSBBUEkgY29kZSB0byBmaWd1cmUgb3V0IHRoZSB2ZXJzaW9uIG9mIHRoZSBpbXBsCiMgY29kZSBpdCdzIHRhbGtpbmcgdG8uCi1rZWVwIHB1YmxpYyBjbGFzcyBvcmcuY2hyb21pdW0ubmV0LmltcGwuSW1wbFZlcnNpb24gewogIHB1YmxpYyAqOwp9CgotZG9udHdhcm4gY29tLmdvb2dsZS5lcnJvcnByb25lLmFubm90YXRpb25zLkRvTm90TW9jawojIC0tLS0tLS0tIENvbmZpZyBQYXRoOiBjb21wb25lbnRzL2Nyb25ldC9hbmRyb2lkL2Nyb25ldF9pbXBsX25hdGl2ZV9wcm9ndWFyZC5jZmcgLS0tLS0tLS0KIyBQcm9ndWFyZCBjb25maWcgZm9yIGFwcHMgdGhhdCBkZXBlbmQgb24gY3JvbmV0X2ltcGxfbmF0aXZlX2phdmEuamFyLgoKIyBUaGlzIGNvbnN0cnVjdG9yIGlzIGNhbGxlZCB1c2luZyB0aGUgcmVmbGVjdGlvbiBmcm9tIENyb25ldCBBUEkgKGNyb25ldF9hcGkuamFyKS4KLWtlZXAgY2xhc3Mgb3JnLmNocm9taXVtLm5ldC5pbXBsLk5hdGl2ZUNyb25ldFByb3ZpZGVyIHsKICAgIHB1YmxpYyA8aW5pdD4oYW5kcm9pZC5jb250ZW50LkNvbnRleHQpOwp9CgojIFdoaWxlIENocm9tZSBkb2Vzbid0IG5lZWQgdG8ga2VlcCB0aGVzZSB3aXRoIHRoZWlyIHZlcnNpb24gb2YgUjgsIHNvbWUgY3JvbmV0CiMgdXNlcnMgbWF5IGJlIG9uIG90aGVyIG9wdGltaXplcnMgd2hpY2ggc3RpbGwgcmVxdWlyZSB0aGUgYW5ub3RhdGlvbiB0byBiZQojIGtlcHQgaW4gb3JkZXIgZm9yIHRoZSBrZWVwIHJ1bGVzIHRvIHdvcmsuCi1rZWVwIEBpbnRlcmZhY2Ugb3JnLmNocm9taXVtLmJ1aWxkLmFubm90YXRpb25zLkRvTm90SW5saW5lCi1rZWVwIEBpbnRlcmZhY2Ugb3JnLmNocm9taXVtLmJ1aWxkLmFubm90YXRpb25zLlVzZWRCeVJlZmxlY3Rpb24KLWtlZXAgQGludGVyZmFjZSBvcmcuY2hyb21pdW0uYnVpbGQuYW5ub3RhdGlvbnMuSWRlbnRpZmllck5hbWVTdHJpbmcKLWtlZXAgQGludGVyZmFjZSBvcmcuam5pX3plcm8uQWNjZXNzZWRCeU5hdGl2ZQota2VlcCBAaW50ZXJmYWNlIG9yZy5qbmlfemVyby5DYWxsZWRCeU5hdGl2ZQota2VlcCBAaW50ZXJmYWNlIG9yZy5qbmlfemVyby5DYWxsZWRCeU5hdGl2ZVVuY2hlY2tlZAoKIyBTdXBwcmVzcyB1bm5lY2Vzc2FyeSB3YXJuaW5ncy4KLWRvbnRub3RlIG9yZy5jaHJvbWl1bS5uZXQuUHJveHlDaGFuZ2VMaXN0ZW5lciRQcm94eVJlY2VpdmVyCi1kb250bm90ZSBvcmcuY2hyb21pdW0ubmV0LkFuZHJvaWRLZXlTdG9yZQojIE5lZWRzICd2b2lkIHNldFRleHRBcHBlYXJhbmNlKGludCknIChBUEkgbGV2ZWwgMjMpLgotZG9udHdhcm4gb3JnLmNocm9taXVtLmJhc2UuQXBpQ29tcGF0aWJpbGl0eVV0aWxzCiMgTmVlZHMgJ2Jvb2xlYW4gb25TZWFyY2hSZXF1ZXN0ZWQoYW5kcm9pZC52aWV3LlNlYXJjaEV2ZW50KScgKEFQSSBsZXZlbCAyMykuCi1kb250d2FybiBvcmcuY2hyb21pdW0uYmFzZS5XaW5kb3dDYWxsYmFja1dyYXBwZXIKCiMgR2VuZXJhdGVkIGZvciBjaHJvbWUgYXBrIGFuZCBub3QgaW5jbHVkZWQgaW50byBjcm9uZXQuCi1kb250d2FybiBvcmcuY2hyb21pdW0uYmFzZS5tdWx0aWRleC5DaHJvbWl1bU11bHRpRGV4SW5zdGFsbGVyCi1kb250d2FybiBvcmcuY2hyb21pdW0uYmFzZS5saWJyYXJ5X2xvYWRlci5MaWJyYXJ5TG9hZGVyCi1kb250d2FybiBvcmcuY2hyb21pdW0uYmFzZS5TeXNVdGlscwotZG9udHdhcm4gb3JnLmNocm9taXVtLmJ1aWxkLk5hdGl2ZUxpYnJhcmllcwoKIyBPYmplY3RzIG9mIHRoaXMgdHlwZSBhcmUgcGFzc2VkIGFyb3VuZCBieSBuYXRpdmUgY29kZSwgYnV0IHRoZSBjbGFzcwojIGlzIG5ldmVyIHVzZWQgZGlyZWN0bHkgYnkgbmF0aXZlIGNvZGUuIFNpbmNlIHRoZSBjbGFzcyBpcyBub3QgbG9hZGVkLCBpdCBkb2VzCiMgbm90IG5lZWQgdG8gYmUgcHJlc2VydmVkIGFzIGFuIGVudHJ5IHBvaW50LgotZG9udG5vdGUgb3JnLmNocm9taXVtLm5ldC5VcmxSZXF1ZXN0JFJlc3BvbnNlSGVhZGVyc01hcAojIGh0dHBzOi8vYW5kcm9pZC5nb29nbGVzb3VyY2UuY29tL3BsYXRmb3JtL3Nkay8rL21hcnNobWFsbG93LW1yMS1yZWxlYXNlL2ZpbGVzL3Byb2d1YXJkLWFuZHJvaWQudHh0IzU0Ci1kb250d2FybiBhbmRyb2lkLnN1cHBvcnQuKioKCiMgVGhpcyBjbGFzcyBzaG91bGQgYmUgZXhwbGljaXRseSBrZXB0IHRvIGF2b2lkIGZhaWx1cmUgaWYKIyBjbGFzcy9tZXJnaW5nL2hvcml6b250YWwgcHJvZ3VhcmQgb3B0aW1pemF0aW9uIGlzIGVuYWJsZWQuCi1rZWVwIGNsYXNzIG9yZy5jaHJvbWl1bS5iYXNlLkNvbGxlY3Rpb25VdGlsCgojIFNraXAgcHJvdG9idWYgcnVudGltZSBjaGVjayBmb3IgaXNPbkFuZHJvaWREZXZpY2UoKS4KIyBBIG5pY2UtdG8taGF2ZSBvcHRpbWl6YXRpb24gc2hhbWVsZXNzbHkgc3RvbGVuIGZyb20gLy90aGlyZF9wYXJ0eS9wcm90b2J1Zi9qYXZhL2xpdGUvcHJvZ3VhcmQucGdjZmcuCi1hc3N1bWV2YWx1ZXMgY2xhc3MgY29tLmdvb2dsZS5wcm90b2J1Zi5BbmRyb2lkIHsKICAgIHN0YXRpYyBib29sZWFuIEFTU1VNRV9BTkRST0lEIHJldHVybiB0cnVlOwp9CgojIFNlZSBjcmJ1Zy5jb20vMTQ0MDk4Ny4gV2UgbXVzdCBrZWVwIGV2ZXJ5IG5hdGl2ZSB0aGF0IHdlIGFyZSBtYW51YWxseQojIHJlZ2lzdGVyaW5nLiBJZiBDcm9uZXQgYnVtcHMgaXRzIG1pbi1zZGsgcGFzdCAyMSwgd2UgbWF5IGJlIGFibGUgdG8gbW92ZSB0bwojIGF1dG9tYXRpYyBKTkkgcmVnaXN0cmF0aW9uLgota2VlcGNsYXNzZXN3aXRobWVtYmVycyxpbmNsdWRlZGVzY3JpcHRvcmNsYXNzZXMsYWxsb3dhY2Nlc3Ntb2RpZmljYXRpb24gY2xhc3Mgb3JnLmNocm9taXVtLioqLEouTiB7CiAgbmF0aXZlIDxtZXRob2RzPjsKfQoKIyBQcm90b2J1ZiBidWlsZGVyIHVzZXMgcmVmbGVjdGlvbiBzbyBtYWtlIHN1cmUgUHJvR3VhcmQgbGVhdmVzIGl0IGFsb25lLiBTZWUKIyBodHRwczovL2NyYnVnLmNvbS8xMzk1NzY0LgojIE5vdGUgdGhhdCB3ZSBjYW4ndCBzaW1wbHkgdXNlIHRoZSBydWxlIGZyb20KIyAvL3RoaXJkX3BhcnR5L3Byb3RvYnVmL2phdmEvbGl0ZS9wcm9ndWFyZC5wZ2NmZywgYmVjYXVzZSBzb21lIHVzZXJzIHdobwojIGNvbnN1bWUgb3VyIFByb0d1YXJkIHJ1bGVzIGRvIG5vdCB3YW50IGFsbCB0aGVpciBwcm90b3MgdG8gYmUga2VwdC4gSW5zdGVhZCwKIyB1c2UgYSBtb3JlIHNwZWNpZmljIHJ1bGUgdGhhdCBjb3ZlcnMgQ2hyb21pdW0gcHJvdG9zIG9ubHkuCi1rZWVwY2xhc3NtZW1iZXJzIGNsYXNzIG9yZy5jaHJvbWl1bS4qKiBleHRlbmRzIGNvbS5nb29nbGUucHJvdG9idWYuR2VuZXJhdGVkTWVzc2FnZUxpdGUgewogIDxmaWVsZHM+Owp9CiMgLS0tLS0tLS0gQ29uZmlnIFBhdGg6IGNvbXBvbmVudHMvY3JvbmV0L2FuZHJvaWQvY3JvbmV0X3NoYXJlZF9wcm9ndWFyZC5jZmcgLS0tLS0tLS0KIyBQcm9ndWFyZCBjb25maWcgZm9yIGFwcHMgdGhhdCBkZXBlbmQgb24gY3JvbmV0X3NoYXJlZF9qYXZhLmphciAod2hpY2ggc2hvdWxkCiMgYmUgYWxsIGFwcHMgdGhhdCBkZXBlbmQgb24gYW55IHBhcnQgb2YgQ3JvbmV0KQoKIyBQYXJ0IG9mIHRoZSBBbmRyb2lkIFN5c3RlbSBTREssIHNvIFByb0d1YXJkIHdvbid0IGJlIGFibGUgdG8gcmVzb2x2ZSBpdCBpZgojIHJ1bm5pbmcgYWdhaW5zdCB0aGUgc3RhbmRhcmQgU0RLLgotZG9udHdhcm4gYW5kcm9pZC51dGlsLlN0YXRzRXZlbnQKLWRvbnR3YXJuIGFuZHJvaWQudXRpbC5TdGF0c0V2ZW50JCoKIyBUaGVyZSBpcyBhbHNvIGFuIHVuZGVmaW5lZCByZWZlcmVuY2UgdG8gYW5kcm9pZC51dGlsLlN0YXRzTG9nLndyaXRlKCksIHdoaWNoCiMgUjggYXBwZWFycyB0byBiZSBmaW5lIHdpdGggYnV0IG90aGVyIHByb2Nlc3NvcnMgKGUuZy4gaW50ZXJuYWwgR29vZ2xlCiMgUHJvR3VhcmQpIG1heSBub3QgYmUuIFNlZSBiLzMxNTI2OTQ5Ni4KLWRvbnR3YXJuIGFuZHJvaWQudXRpbC5TdGF0c0xvZwojIC0tLS0tLS0tIENvbmZpZyBQYXRoOiB0aGlyZF9wYXJ0eS9hbmRyb2lkeC9hbmRyb2lkeF9hbm5vdGF0aW9ucy5mbGFncyAtLS0tLS0tLQojIENvcHlyaWdodCAyMDIzIFRoZSBDaHJvbWl1bSBBdXRob3JzCiMgVXNlIG9mIHRoaXMgc291cmNlIGNvZGUgaXMgZ292ZXJuZWQgYnkgYSBCU0Qtc3R5bGUgbGljZW5zZSB0aGF0IGNhbiBiZQojIGZvdW5kIGluIHRoZSBMSUNFTlNFIGZpbGUuCgota2VlcCBAYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwIGNsYXNzICoKLWtlZXBjbGFzc2Vzd2l0aG1lbWJlcnMsYWxsb3dhY2Nlc3Ntb2RpZmljYXRpb24gY2xhc3MgKiB7CiAgQGFuZHJvaWR4LmFubm90YXRpb24uS2VlcCA8ZmllbGRzPjsKfQota2VlcGNsYXNzZXN3aXRobWVtYmVycyxhbGxvd2FjY2Vzc21vZGlmaWNhdGlvbiBjbGFzcyAqIHsKICBAYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwIDxtZXRob2RzPjsKfQojIC0tLS0tLS0tIENvbmZpZyBQYXRoOiB0aGlyZF9wYXJ0eS9qbmlfemVyby9wcm9ndWFyZC5mbGFncyAtLS0tLS0tLQojIENvcHlyaWdodCAyMDIzIFRoZSBDaHJvbWl1bSBBdXRob3JzCiMgVXNlIG9mIHRoaXMgc291cmNlIGNvZGUgaXMgZ292ZXJuZWQgYnkgYSBCU0Qtc3R5bGUgbGljZW5zZSB0aGF0IGNhbiBiZQojIGZvdW5kIGluIHRoZSBMSUNFTlNFIGZpbGUuCgojIEtlZXBzIGZvciBtZXRob2QgbGV2ZWwgYW5ub3RhdGlvbnMuCi1rZWVwY2xhc3Nlc3dpdGhtZW1iZXJzLGFsbG93YWNjZXNzbW9kaWZpY2F0aW9uIGNsYXNzICoqIHsKICBAb3JnLmpuaV96ZXJvLkFjY2Vzc2VkQnlOYXRpdmUgPGZpZWxkcz47Cn0KLWtlZXBjbGFzc2Vzd2l0aG1lbWJlcnMsaW5jbHVkZWRlc2NyaXB0b3JjbGFzc2VzLGFsbG93YWNjZXNzbW9kaWZpY2F0aW9uIGNsYXNzICoqIHsKICBAb3JnLmpuaV96ZXJvLkNhbGxlZEJ5TmF0aXZlIDxtZXRob2RzPjsKfQota2VlcGNsYXNzZXN3aXRobWVtYmVycyxpbmNsdWRlZGVzY3JpcHRvcmNsYXNzZXMsYWxsb3dhY2Nlc3Ntb2RpZmljYXRpb24gY2xhc3MgKiogewogIEBvcmcuam5pX3plcm8uQ2FsbGVkQnlOYXRpdmVVbmNoZWNrZWQgPG1ldGhvZHM+Owp9CgojIEFsbG93IHVudXNlZCBuYXRpdmUgbWV0aG9kcyB0byBiZSByZW1vdmVkLCBidXQgcHJldmVudCByZW5hbWluZyBvbiB0aG9zZSB0aGF0CiMgYXJlIGtlcHQuCiMgVE9ETyhjcmJ1Zy5jb20vMzE1OTczNDkxKTogUmVzdHJpY3QgdGhlIGJyb2FkIHNjb3BlIG9mIHRoaXMgcnVsZS4KLWtlZXBjbGFzc2Vzd2l0aG1lbWJlcm5hbWVzLGluY2x1ZGVkZXNjcmlwdG9yY2xhc3NlcyxhbGxvd2FjY2Vzc21vZGlmaWNhdGlvbiBjbGFzcyAqKiB7CiAgbmF0aXZlIDxtZXRob2RzPjsKfQo=
+# -------- Config Path: base/android/proguard/shared_with_cronet.flags --------
+# Copyright 2016 The Chromium Authors
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+# Contains flags that we want to apply not only to Chromium APKs, but also to
+# third-party apps that bundle the Cronet library.
+
+# WARNING: rules in this file are applied to entire third-party APKs, not just
+# Chromium code. They MUST be scoped appropriately to avoid side effects on app
+# code that we do not own.
+
+# Keep all CREATOR fields within Parcelable that are kept.
+-keepclassmembers class !cr_allowunused,org.chromium.** implements android.os.Parcelable {
+  public static *** CREATOR;
+}
+
+# Don't obfuscate Parcelables as they might be marshalled outside Chrome.
+# If we annotated all Parcelables that get put into Bundles other than
+# for saveInstanceState (e.g. PendingIntents), then we could actually keep the
+# names of just those ones. For now, we'll just keep them all.
+-keepnames,allowaccessmodification class !cr_allowunused,org.chromium.** implements android.os.Parcelable {}
+
+# Keep all enum values and valueOf methods. See
+# http://proguard.sourceforge.net/index.html#manual/examples.html
+# for the reason for this. Also, see http://crbug.com/248037.
+-keepclassmembers enum !cr_allowunused,org.chromium.** {
+    public static **[] values();
+}
+
+# Required to remove fields until b/274802355 is resolved.
+-assumevalues class !cr_allowunused,** {
+  final org.chromium.base.ThreadUtils$ThreadChecker * return _NONNULL_;
+}
+# -------- Config Path: build/android/chromium_annotations.flags --------
+# Copyright 2022 The Chromium Authors
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+# Contains flags related to annotations in //build/android that can be safely
+# shared with Cronet, and thus would be appropriate for third-party apps to
+# include.
+
+# Keep all annotation related attributes that can affect runtime
+-keepattributes RuntimeVisible*Annotations
+-keepattributes AnnotationDefault
+
+# Keeps for class level annotations.
+-keep,allowaccessmodification @org.chromium.build.annotations.UsedByReflection class ** {}
+
+# Keeps for method level annotations.
+-keepclasseswithmembers,allowaccessmodification class ** {
+  @org.chromium.build.annotations.UsedByReflection <methods>;
+}
+-keepclasseswithmembers,allowaccessmodification class ** {
+  @org.chromium.build.annotations.UsedByReflection <fields>;
+}
+
+# Never inline classes, methods, or fields with this annotation, but allow
+# shrinking and obfuscation.
+# Relevant to fields when they are needed to store strong references to objects
+# that are held as weak references by native code.
+-if @org.chromium.build.annotations.DoNotInline class * {
+    *** *(...);
+}
+-keep,allowobfuscation,allowaccessmodification class <1> {
+    *** <2>(...);
+}
+-keepclassmembers,allowobfuscation,allowaccessmodification class * {
+   @org.chromium.build.annotations.DoNotInline <methods>;
+}
+-keepclassmembers,allowobfuscation,allowaccessmodification class * {
+   @org.chromium.build.annotations.DoNotInline <fields>;
+}
+
+-alwaysinline class * {
+    @org.chromium.build.annotations.AlwaysInline *;
+}
+
+# Keep all logs (Log.VERBOSE = 2). R8 does not allow setting to 0.
+-maximumremovedandroidloglevel 1 class ** {
+   @org.chromium.build.annotations.DoNotStripLogs <methods>;
+}
+-maximumremovedandroidloglevel 1 @org.chromium.build.annotations.DoNotStripLogs class ** {
+   <methods>;
+}
+
+# Never merge classes horizontally or vertically with this annotation.
+# Relevant to classes being used as a key in maps or sets.
+-keep,allowaccessmodification,allowobfuscation,allowshrinking @org.chromium.build.annotations.DoNotClassMerge class *
+
+# Mark members annotated with IdentifierNameString as identifier name strings
+-identifiernamestring class * {
+    @org.chromium.build.annotations.IdentifierNameString *;
+}
+
+# Mark fields with this to help R8 figure out that they cannot be null.
+# Use assumevalues in addition to assumenosideeffects block because Google3 proguard cannot parse
+# assumenosideeffects blocks which overwrite return value.
+-assumevalues class ** {
+  @org.chromium.build.annotations.AssumeNonNull *** *(...) return _NONNULL_;
+}
+-assumenosideeffects class ** {
+  @org.chromium.build.annotations.AssumeNonNull *** *(...);
+}
+-assumevalues class ** {
+  @org.chromium.build.annotations.AssumeNonNull *** * return _NONNULL_;
+}
+-assumenosideeffects class ** {
+  @org.chromium.build.annotations.AssumeNonNull *** *;
+}
+# -------- Config Path: components/cronet/android/cronet_impl_common_proguard.cfg --------
+# Proguard config for apps that depend on cronet_impl_common_java.jar.
+
+# Used through reflection by the API code to figure out the version of the impl
+# code it's talking to.
+-keep public class org.chromium.net.impl.ImplVersion {
+  public *;
+}
+
+-dontwarn com.google.errorprone.annotations.DoNotMock
+# -------- Config Path: components/cronet/android/cronet_impl_native_proguard.cfg --------
+# Proguard config for apps that depend on cronet_impl_native_java.jar.
+
+# This constructor is called using the reflection from Cronet API (cronet_api.jar).
+-keep class org.chromium.net.impl.NativeCronetProvider {
+    public <init>(android.content.Context);
+}
+
+# While Chrome doesn't need to keep these with their version of R8, some cronet
+# users may be on other optimizers which still require the annotation to be
+# kept in order for the keep rules to work.
+-keep @interface org.chromium.build.annotations.DoNotInline
+-keep @interface org.chromium.build.annotations.UsedByReflection
+-keep @interface org.chromium.build.annotations.IdentifierNameString
+-keep @interface org.jni_zero.AccessedByNative
+-keep @interface org.jni_zero.CalledByNative
+-keep @interface org.jni_zero.CalledByNativeUnchecked
+
+# Suppress unnecessary warnings.
+-dontnote org.chromium.net.ProxyChangeListener$ProxyReceiver
+-dontnote org.chromium.net.AndroidKeyStore
+# Needs 'void setTextAppearance(int)' (API level 23).
+-dontwarn org.chromium.base.ApiCompatibilityUtils
+# Needs 'boolean onSearchRequested(android.view.SearchEvent)' (API level 23).
+-dontwarn org.chromium.base.WindowCallbackWrapper
+
+# Generated for chrome apk and not included into cronet.
+-dontwarn org.chromium.base.multidex.ChromiumMultiDexInstaller
+-dontwarn org.chromium.base.library_loader.LibraryLoader
+-dontwarn org.chromium.base.SysUtils
+-dontwarn org.chromium.build.NativeLibraries
+
+# Objects of this type are passed around by native code, but the class
+# is never used directly by native code. Since the class is not loaded, it does
+# not need to be preserved as an entry point.
+-dontnote org.chromium.net.UrlRequest$ResponseHeadersMap
+# https://android.googlesource.com/platform/sdk/+/marshmallow-mr1-release/files/proguard-android.txt#54
+-dontwarn android.support.**
+
+# This class should be explicitly kept to avoid failure if
+# class/merging/horizontal proguard optimization is enabled.
+-keep class org.chromium.base.CollectionUtil
+
+# Skip protobuf runtime check for isOnAndroidDevice().
+# A nice-to-have optimization shamelessly stolen from //third_party/protobuf/java/lite/proguard.pgcfg.
+-assumevalues class com.google.protobuf.Android {
+    static boolean ASSUME_ANDROID return true;
+}
+
+# See crbug.com/1440987. We must keep every native that we are manually
+# registering. If Cronet bumps its min-sdk past 21, we may be able to move to
+# automatic JNI registration.
+-keepclasseswithmembers,includedescriptorclasses,allowaccessmodification class org.chromium.**,J.N {
+  native <methods>;
+}
+
+# Protobuf builder uses reflection so make sure ProGuard leaves it alone. See
+# https://crbug.com/1395764.
+# Note that we can't simply use the rule from
+# //third_party/protobuf/java/lite/proguard.pgcfg, because some users who
+# consume our ProGuard rules do not want all their protos to be kept. Instead,
+# use a more specific rule that covers Chromium protos only.
+-keepclassmembers class org.chromium.** extends com.google.protobuf.GeneratedMessageLite {
+  <fields>;
+}
+# -------- Config Path: components/cronet/android/cronet_shared_proguard.cfg --------
+# Proguard config for apps that depend on cronet_shared_java.jar (which should
+# be all apps that depend on any part of Cronet)
+
+# Part of the Android System SDK, so ProGuard won't be able to resolve it if
+# running against the standard SDK.
+-dontwarn android.util.StatsEvent
+-dontwarn android.util.StatsEvent$*
+# There is also an undefined reference to android.util.StatsLog.write(), which
+# R8 appears to be fine with but other processors (e.g. internal Google
+# ProGuard) may not be. See b/315269496.
+-dontwarn android.util.StatsLog
+# -------- Config Path: third_party/androidx/androidx_annotations.flags --------
+# Copyright 2023 The Chromium Authors
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+-keep @androidx.annotation.Keep class *
+-keepclasseswithmembers,allowaccessmodification class * {
+  @androidx.annotation.Keep <fields>;
+}
+-keepclasseswithmembers,allowaccessmodification class * {
+  @androidx.annotation.Keep <methods>;
+}
+# -------- Config Path: third_party/jni_zero/proguard.flags --------
+# Copyright 2023 The Chromium Authors
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+# Keeps for method level annotations.
+-keepclasseswithmembers,allowaccessmodification class ** {
+  @org.jni_zero.AccessedByNative <fields>;
+}
+-keepclasseswithmembers,includedescriptorclasses,allowaccessmodification class ** {
+  @org.jni_zero.CalledByNative <methods>;
+}
+-keepclasseswithmembers,includedescriptorclasses,allowaccessmodification class ** {
+  @org.jni_zero.CalledByNativeUnchecked <methods>;
+}
+
+# Allow unused native methods to be removed, but prevent renaming on those that
+# are kept.
+# TODO(crbug.com/315973491): Restrict the broad scope of this rule.
+-keepclasseswithmembernames,includedescriptorclasses,allowaccessmodification class ** {
+  native <methods>;
+}

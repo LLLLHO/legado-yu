@@ -1,1 +1,47 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkucmVzdWx0LmNvbnRyYWN0LkFjdGl2aXR5UmVzdWx0Q29udHJhY3QKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC5hcHAuQXBwQ29tcGF0QWN0aXZpdHkKaW1wb3J0IGFuZHJvaWR4LmNvcmUuYXBwLkFjdGl2aXR5T3B0aW9uc0NvbXBhdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhYmxlQ29udGludWF0aW9uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3VzcGVuZENhbmNlbGxhYmxlQ29yb3V0aW5lCmltcG9ydCBrb3RsaW4uY29yb3V0aW5lcy5yZXN1bWUKCmZ1biA8SSwgTz4gQXBwQ29tcGF0QWN0aXZpdHkucmVnaXN0ZXJGb3JBY3Rpdml0eVJlc3VsdChjb250cmFjdDogQWN0aXZpdHlSZXN1bHRDb250cmFjdDxJLCBPPik6IEFjdGl2aXR5UmVzdWx0TGF1bmNoZXJBd2FpdDxJLCBPPiB7CiAgICBsYXRlaW5pdCB2YXIgY291dDogQ2FuY2VsbGFibGVDb250aW51YXRpb248Tz4KICAgIHZhbCBsYXVuY2hlciA9IHJlZ2lzdGVyRm9yQWN0aXZpdHlSZXN1bHQoY29udHJhY3QpIHsKICAgICAgICBpZiAoY291dC5pc0FjdGl2ZSkgewogICAgICAgICAgICBjb3V0LnJlc3VtZShpdCkKICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gb2JqZWN0IDogQWN0aXZpdHlSZXN1bHRMYXVuY2hlckF3YWl0PEksIE8+KCkgewogICAgICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGxhdW5jaChpbnB1dDogSSwgb3B0aW9uczogQWN0aXZpdHlPcHRpb25zQ29tcGF0Pyk6IE8gewogICAgICAgICAgICByZXR1cm4gc3VzcGVuZENhbmNlbGxhYmxlQ29yb3V0aW5lIHsKICAgICAgICAgICAgICAgIGNvdXQgPSBpdAogICAgICAgICAgICAgICAgbGF1bmNoZXIubGF1bmNoKGlucHV0LCBvcHRpb25zKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gdW5yZWdpc3RlcigpIHsKICAgICAgICAgICAgbGF1bmNoZXIudW5yZWdpc3RlcigpCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gZ2V0Q29udHJhY3QoKTogQWN0aXZpdHlSZXN1bHRDb250cmFjdDxJLCAqPiB7CiAgICAgICAgICAgIHJldHVybiBsYXVuY2hlci5jb250cmFjdAogICAgICAgIH0KICAgIH0KfQoKYWJzdHJhY3QgY2xhc3MgQWN0aXZpdHlSZXN1bHRMYXVuY2hlckF3YWl0PEksIE8+IHsKCiAgICBzdXNwZW5kIGZ1biBsYXVuY2goaW5wdXQ6IEkpOiBPIHsKICAgICAgICByZXR1cm4gbGF1bmNoKGlucHV0LCBudWxsKQogICAgfQoKICAgIGFic3RyYWN0IHN1c3BlbmQgZnVuIGxhdW5jaChpbnB1dDogSSwgb3B0aW9uczogQWN0aXZpdHlPcHRpb25zQ29tcGF0Pyk6IE8KCiAgICBhYnN0cmFjdCBmdW4gdW5yZWdpc3RlcigpCgogICAgYWJzdHJhY3QgZnVuIGdldENvbnRyYWN0KCk6IEFjdGl2aXR5UmVzdWx0Q29udHJhY3Q8SSwgKj4KCn0K
+package io.legado.app.utils
+
+import androidx.activity.result.contract.ActivityResultContract
+import androidx.appcompat.app.AppCompatActivity
+import androidx.core.app.ActivityOptionsCompat
+import kotlinx.coroutines.CancellableContinuation
+import kotlinx.coroutines.suspendCancellableCoroutine
+import kotlin.coroutines.resume
+
+fun <I, O> AppCompatActivity.registerForActivityResult(contract: ActivityResultContract<I, O>): ActivityResultLauncherAwait<I, O> {
+    lateinit var cout: CancellableContinuation<O>
+    val launcher = registerForActivityResult(contract) {
+        if (cout.isActive) {
+            cout.resume(it)
+        }
+    }
+    return object : ActivityResultLauncherAwait<I, O>() {
+        override suspend fun launch(input: I, options: ActivityOptionsCompat?): O {
+            return suspendCancellableCoroutine {
+                cout = it
+                launcher.launch(input, options)
+            }
+        }
+
+        override fun unregister() {
+            launcher.unregister()
+        }
+
+        override fun getContract(): ActivityResultContract<I, *> {
+            return launcher.contract
+        }
+    }
+}
+
+abstract class ActivityResultLauncherAwait<I, O> {
+
+    suspend fun launch(input: I): O {
+        return launch(input, null)
+    }
+
+    abstract suspend fun launch(input: I, options: ActivityOptionsCompat?): O
+
+    abstract fun unregister()
+
+    abstract fun getContract(): ActivityResultContract<I, *>
+
+}

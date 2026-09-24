@@ -1,1 +1,170 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmltcG9ydCBvcmcuanNvdXAuSnNvdXAKaW1wb3J0IG9yZy5qc291cC5ub2Rlcy5Eb2N1bWVudAppbXBvcnQgb3JnLmpzb3VwLm5vZGVzLkVsZW1lbnQKaW1wb3J0IG9yZy5qc291cC5ub2Rlcy5Ob2RlCmltcG9ydCBvcmcuanNvdXAucGFyc2VyLlBhcnNlcgppbXBvcnQgamF2YS5uZXQuVVJMRGVjb2RlcgppbXBvcnQgamF2YS51dGlsLklkZW50aXR5SGFzaE1hcAoKLyoqCiAqIEN1dHMgYSBsb2dpY2FsIGNoYXB0ZXIgb3V0IG9mIGFuIFhIVE1MIHJlc291cmNlIHRoYXQgaXMgc2hhcmVkIGJ5IHNldmVyYWwKICogVE9DIGVudHJpZXMuICBUaGUgY29tcGxldGUgc291cmNlIGRvY3VtZW50IG11c3QgcmVtYWluIGluIHRoZSBzb3VyY2UgY2FjaGU7CiAqIHRoaXMgb3BlcmF0aW9uIGlzIGRlbGliZXJhdGVseSBhcHBsaWVkIHRvIGEgZnJlc2ggcGFyc2UgZm9yIGVhY2ggd2luZG93LgogKgogKiBUaGUgaW50ZXJ2YWwgaXMgW3N0YXJ0LCBlbmQpOiB0aGUgZWxlbWVudCBpZGVudGlmaWVkIGJ5IFtzdGFydEZyYWdtZW50SWRdCiAqIGFuZCBhbGwgZm9sbG93aW5nIGNvbnRlbnQgYXJlIGtlcHQsIHdoaWxlIHRoZSBlbGVtZW50IGlkZW50aWZpZWQgYnkKICogW2VuZEZyYWdtZW50SWRdIGFuZCBldmVyeXRoaW5nIGFmdGVyIGl0IGFyZSByZW1vdmVkLiAgT25seSBib2R5IGRlc2NlbmRhbnRzCiAqIGFyZSB0b3VjaGVkLCBzbyB0aGUgcHVibGljYXRpb24gaGVhZCwgc3R5bGVzaGVldHMsIHNjcmlwdHMgYW5kIGRvY3VtZW50CiAqIG1ldGFkYXRhIHJlbWFpbiBpbnRhY3QuCiAqLwppbnRlcm5hbCBvYmplY3QgRXB1YkRpcmVjdEZyYWdtZW50V2luZG93UG9saWN5IHsKCiAgICBkYXRhIGNsYXNzIFJlc3VsdCgKICAgICAgICB2YWwgaHRtbDogU3RyaW5nLAogICAgICAgIHZhbCBhcHBsaWVkOiBCb29sZWFuCiAgICApCgogICAgZnVuIGFwcGx5KAogICAgICAgIHNvdXJjZUh0bWw6IFN0cmluZywKICAgICAgICBzdGFydEZyYWdtZW50SWQ6IFN0cmluZz8sCiAgICAgICAgZW5kRnJhZ21lbnRJZDogU3RyaW5nPwogICAgKTogUmVzdWx0IHsKICAgICAgICB2YWwgc3RhcnRJZCA9IG5vcm1hbGl6ZUZyYWdtZW50KHN0YXJ0RnJhZ21lbnRJZCkKICAgICAgICB2YWwgZW5kSWQgPSBub3JtYWxpemVGcmFnbWVudChlbmRGcmFnbWVudElkKQogICAgICAgIGlmIChzdGFydElkID09IG51bGwgJiYgZW5kSWQgPT0gbnVsbCkgcmV0dXJuIFJlc3VsdChzb3VyY2VIdG1sLCBmYWxzZSkKICAgICAgICBpZiAoc291cmNlSHRtbC5pc0JsYW5rKCkpIHJldHVybiBSZXN1bHQoc291cmNlSHRtbCwgZmFsc2UpCgogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICB2YWwgZG9jdW1lbnQgPSBwYXJzZShzb3VyY2VIdG1sKSA/OiByZXR1cm4gUmVzdWx0KHNvdXJjZUh0bWwsIGZhbHNlKQogICAgICAgICAgICB2YWwgYm9keSA9IGRvY3VtZW50LmJvZHkoKSA/OiByZXR1cm4gUmVzdWx0KHNvdXJjZUh0bWwsIGZhbHNlKQogICAgICAgICAgICB2YWwgc3RhcnQgPSBzdGFydElkPy5sZXQgeyBmaW5kVGFyZ2V0KGRvY3VtZW50LCBpdCkgfQogICAgICAgICAgICB2YWwgZW5kID0gZW5kSWQ/LmxldCB7IGZpbmRUYXJnZXQoZG9jdW1lbnQsIGl0KSB9CgogICAgICAgICAgICAvLyBBIG1pc3NpbmcgYm91bmRhcnkgaXMgdW5zYWZlIHRvIGludGVycHJldCBhcyBhIHN1Y2Nlc3NmdWwgc2xpY2UuIFRoZQogICAgICAgICAgICAvLyBydW50aW1lIGNhbiBzdGlsbCB1c2UgaXRzIG9yaWdpbmFsIGZyYWdtZW50LXdpbmRvdyBsb2dpYyBpbiB0aGlzIGNhc2UuCiAgICAgICAgICAgIGlmICgoc3RhcnRJZCAhPSBudWxsICYmIHN0YXJ0ID09IG51bGwpIHx8IChlbmRJZCAhPSBudWxsICYmIGVuZCA9PSBudWxsKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIFJlc3VsdChzb3VyY2VIdG1sLCBmYWxzZSkKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoc3RhcnQgIT0gbnVsbCAmJiAhaXNCb2R5RGVzY2VuZGFudChib2R5LCBzdGFydCkpIHJldHVybiBSZXN1bHQoc291cmNlSHRtbCwgZmFsc2UpCiAgICAgICAgICAgIGlmIChlbmQgIT0gbnVsbCAmJiAhaXNCb2R5RGVzY2VuZGFudChib2R5LCBlbmQpKSByZXR1cm4gUmVzdWx0KHNvdXJjZUh0bWwsIGZhbHNlKQoKICAgICAgICAgICAgdmFsIHJhbmdlcyA9IElkZW50aXR5SGFzaE1hcDxOb2RlLCBOb2RlUmFuZ2U+KCkKICAgICAgICAgICAgdmFyIGN1cnNvciA9IDAKICAgICAgICAgICAgZnVuIGluZGV4KG5vZGU6IE5vZGUpIHsKICAgICAgICAgICAgICAgIHZhbCBiZWdpbiA9IGN1cnNvcisrCiAgICAgICAgICAgICAgICBub2RlLmNoaWxkTm9kZXMoKS5mb3JFYWNoKDo6aW5kZXgpCiAgICAgICAgICAgICAgICByYW5nZXNbbm9kZV0gPSBOb2RlUmFuZ2UoYmVnaW4sIGN1cnNvcikKICAgICAgICAgICAgfQogICAgICAgICAgICBpbmRleChib2R5KQoKICAgICAgICAgICAgdmFsIGJvZHlSYW5nZSA9IHJhbmdlc1tib2R5XSA/OiByZXR1cm4gUmVzdWx0KHNvdXJjZUh0bWwsIGZhbHNlKQogICAgICAgICAgICB2YWwgbG93ZXIgPSBzdGFydD8ubGV0IHsgcmFuZ2VzW2l0XT8uc3RhcnQgfSA/OiBmaXJzdEJvZHlDaGlsZFN0YXJ0KGJvZHksIHJhbmdlcykKICAgICAgICAgICAgdmFsIHVwcGVyID0gZW5kPy5sZXQgeyByYW5nZXNbaXRdPy5zdGFydCB9ID86IGJvZHlSYW5nZS5lbmQKICAgICAgICAgICAgaWYgKGxvd2VyID09IG51bGwgfHwgbG93ZXIgPj0gdXBwZXIpIHJldHVybiBSZXN1bHQoc291cmNlSHRtbCwgZmFsc2UpCgogICAgICAgICAgICAvLyBBIHN0YXJ0IGFmdGVyIGFuIGVuZCBpcyBhbiBpbnZhbGlkL2FtYmlndW91cyBUT0MgcmFuZ2UuIERvIG5vdAogICAgICAgICAgICAvLyBkZXN0cnVjdGl2ZWx5IHJlaW50ZXJwcmV0IGl0LgogICAgICAgICAgICBpZiAoc3RhcnQgIT0gbnVsbCAmJiBlbmQgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgdmFsIHN0YXJ0UmFuZ2UgPSByYW5nZXNbc3RhcnRdID86IHJldHVybiBSZXN1bHQoc291cmNlSHRtbCwgZmFsc2UpCiAgICAgICAgICAgICAgICB2YWwgZW5kUmFuZ2UgPSByYW5nZXNbZW5kXSA/OiByZXR1cm4gUmVzdWx0KHNvdXJjZUh0bWwsIGZhbHNlKQogICAgICAgICAgICAgICAgaWYgKHN0YXJ0UmFuZ2Uuc3RhcnQgPj0gZW5kUmFuZ2Uuc3RhcnQpIHJldHVybiBSZXN1bHQoc291cmNlSHRtbCwgZmFsc2UpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHRyaW1PdXRzaWRlKGJvZHksIGxvd2VyLCB1cHBlciwgcmFuZ2VzKQogICAgICAgICAgICBkb2N1bWVudC5vdXRwdXRTZXR0aW5ncygpCiAgICAgICAgICAgICAgICAucHJldHR5UHJpbnQoZmFsc2UpCiAgICAgICAgICAgICAgICAuc3ludGF4KERvY3VtZW50Lk91dHB1dFNldHRpbmdzLlN5bnRheC54bWwpCiAgICAgICAgICAgIFJlc3VsdChkb2N1bWVudC5vdXRlckh0bWwoKSwgdHJ1ZSkKICAgICAgICB9IGNhdGNoIChfOiBTdGFja092ZXJmbG93RXJyb3IpIHsKICAgICAgICAgICAgUmVzdWx0KHNvdXJjZUh0bWwsIGZhbHNlKQogICAgICAgIH0gY2F0Y2ggKF86IFJ1bnRpbWVFeGNlcHRpb24pIHsKICAgICAgICAgICAgUmVzdWx0KHNvdXJjZUh0bWwsIGZhbHNlKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBwYXJzZShzb3VyY2VIdG1sOiBTdHJpbmcpOiBEb2N1bWVudD8gewogICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIEpzb3VwLnBhcnNlKHNvdXJjZUh0bWwsICIiLCBQYXJzZXIueG1sUGFyc2VyKCkpCiAgICAgICAgfS5nZXRPckVsc2UgewogICAgICAgICAgICBydW5DYXRjaGluZyB7IEpzb3VwLnBhcnNlKHNvdXJjZUh0bWwpIH0uZ2V0T3JOdWxsKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZmluZFRhcmdldChkb2N1bWVudDogRG9jdW1lbnQsIGZyYWdtZW50SWQ6IFN0cmluZyk6IEVsZW1lbnQ/IHsKICAgICAgICB2YWwgY2FuZGlkYXRlcyA9IGZyYWdtZW50Q2FuZGlkYXRlcyhmcmFnbWVudElkKQogICAgICAgIHZhbCBib2R5ID0gZG9jdW1lbnQuYm9keSgpCiAgICAgICAgLy8gU2VhcmNoIGJvZHkgZmlyc3QuIEFuIGlkIGluIGhlYWQgKGZvciBleGFtcGxlIGEgc3R5bGVzaGVldCBtYXJrZXIpCiAgICAgICAgLy8gbXVzdCBuZXZlciBiZWNvbWUgYSBjaGFwdGVyIGJvdW5kYXJ5LgogICAgICAgIGNhbmRpZGF0ZXMuZm9yRWFjaCB7IGNhbmRpZGF0ZSAtPgogICAgICAgICAgICBib2R5LmFsbEVsZW1lbnRzLmZpcnN0T3JOdWxsIHsgZWxlbWVudCAtPgogICAgICAgICAgICAgICAgZWxlbWVudC5hdHRyKCJpZCIpID09IGNhbmRpZGF0ZSB8fAogICAgICAgICAgICAgICAgICAgIGVsZW1lbnQuYXR0cigieG1sOmlkIikgPT0gY2FuZGlkYXRlIHx8CiAgICAgICAgICAgICAgICAgICAgKGVsZW1lbnQubm9ybWFsTmFtZSgpLmVxdWFscygiYSIsIHRydWUpICYmIGVsZW1lbnQuYXR0cigibmFtZSIpID09IGNhbmRpZGF0ZSkKICAgICAgICAgICAgfT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biBmcmFnbWVudENhbmRpZGF0ZXModmFsdWU6IFN0cmluZyk6IExpc3Q8U3RyaW5nPiB7CiAgICAgICAgdmFsIHJlc3VsdCA9IExpbmtlZEhhc2hTZXQ8U3RyaW5nPigpCiAgICAgICAgdmFyIGN1cnJlbnQgPSB2YWx1ZQogICAgICAgIHJlcGVhdCgzKSB7CiAgICAgICAgICAgIGlmICghcmVzdWx0LmFkZChjdXJyZW50KSkgcmV0dXJuQHJlcGVhdAogICAgICAgICAgICB2YWwgZGVjb2RlZCA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIC8vICcrJyBpcyBhIHZhbGlkIGZyYWdtZW50IGNoYXJhY3RlcjsgVVJMRGVjb2RlciB3b3VsZCB0dXJuIGl0CiAgICAgICAgICAgICAgICAvLyBpbnRvIGEgc3BhY2UgdW5sZXNzIGl0IGlzIHByb3RlY3RlZCBmaXJzdC4KICAgICAgICAgICAgICAgIFVSTERlY29kZXIuZGVjb2RlKGN1cnJlbnQucmVwbGFjZSgiKyIsICIlMkIiKSwgQ2hhcnNldHMuVVRGXzgubmFtZSgpKQogICAgICAgICAgICB9LmdldE9yTnVsbCgpID86IHJldHVybkByZXBlYXQKICAgICAgICAgICAgaWYgKGRlY29kZWQgPT0gY3VycmVudCkgcmV0dXJuQHJlcGVhdAogICAgICAgICAgICBjdXJyZW50ID0gZGVjb2RlZAogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0LnRvTGlzdCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbm9ybWFsaXplRnJhZ21lbnQodmFsdWU6IFN0cmluZz8pOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gdmFsdWUKICAgICAgICAgICAgPy50cmltKCkKICAgICAgICAgICAgPy5yZW1vdmVQcmVmaXgoIiMiKQogICAgICAgICAgICA/LnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNCb2R5RGVzY2VuZGFudChib2R5OiBFbGVtZW50LCBub2RlOiBOb2RlKTogQm9vbGVhbiB7CiAgICAgICAgdmFyIGN1cnJlbnQ6IE5vZGU/ID0gbm9kZQogICAgICAgIHdoaWxlIChjdXJyZW50ICE9IG51bGwpIHsKICAgICAgICAgICAgaWYgKGN1cnJlbnQgPT09IGJvZHkpIHJldHVybiB0cnVlCiAgICAgICAgICAgIGN1cnJlbnQgPSBjdXJyZW50LnBhcmVudE5vZGUoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gZmFsc2UKICAgIH0KCiAgICBwcml2YXRlIGZ1biBmaXJzdEJvZHlDaGlsZFN0YXJ0KAogICAgICAgIGJvZHk6IEVsZW1lbnQsCiAgICAgICAgcmFuZ2VzOiBJZGVudGl0eUhhc2hNYXA8Tm9kZSwgTm9kZVJhbmdlPgogICAgKTogSW50PyB7CiAgICAgICAgcmV0dXJuIGJvZHkuY2hpbGROb2RlcygpLmZpcnN0T3JOdWxsKCk/LmxldCB7IHJhbmdlc1tpdF0/LnN0YXJ0IH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB0cmltT3V0c2lkZSgKICAgICAgICBwYXJlbnQ6IE5vZGUsCiAgICAgICAgbG93ZXI6IEludCwKICAgICAgICB1cHBlcjogSW50LAogICAgICAgIHJhbmdlczogSWRlbnRpdHlIYXNoTWFwPE5vZGUsIE5vZGVSYW5nZT4KICAgICkgewogICAgICAgIC8vIFNuYXBzaG90IGNoaWxkcmVuIGJlY2F1c2UgcmVtb3ZhbCBtdXRhdGVzIEpzb3VwJ3MgY2hpbGQgbGlzdC4KICAgICAgICBwYXJlbnQuY2hpbGROb2RlcygpLnRvTGlzdCgpLmZvckVhY2ggeyBjaGlsZCAtPgogICAgICAgICAgICB2YWwgcmFuZ2UgPSByYW5nZXNbY2hpbGRdID86IHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgIGlmIChyYW5nZS5lbmQgPD0gbG93ZXIgfHwgcmFuZ2Uuc3RhcnQgPj0gdXBwZXIpIHsKICAgICAgICAgICAgICAgIGNoaWxkLnJlbW92ZSgpCiAgICAgICAgICAgIH0gZWxzZSBpZiAocmFuZ2Uuc3RhcnQgPCBsb3dlciB8fCByYW5nZS5lbmQgPiB1cHBlcikgewogICAgICAgICAgICAgICAgdHJpbU91dHNpZGUoY2hpbGQsIGxvd2VyLCB1cHBlciwgcmFuZ2VzKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBOb2RlUmFuZ2UoCiAgICAgICAgdmFsIHN0YXJ0OiBJbnQsCiAgICAgICAgdmFsIGVuZDogSW50CiAgICApCn0K
+package io.legado.app.model.localBook.epubcore.facade
+
+import org.jsoup.Jsoup
+import org.jsoup.nodes.Document
+import org.jsoup.nodes.Element
+import org.jsoup.nodes.Node
+import org.jsoup.parser.Parser
+import java.net.URLDecoder
+import java.util.IdentityHashMap
+
+/**
+ * Cuts a logical chapter out of an XHTML resource that is shared by several
+ * TOC entries.  The complete source document must remain in the source cache;
+ * this operation is deliberately applied to a fresh parse for each window.
+ *
+ * The interval is [start, end): the element identified by [startFragmentId]
+ * and all following content are kept, while the element identified by
+ * [endFragmentId] and everything after it are removed.  Only body descendants
+ * are touched, so the publication head, stylesheets, scripts and document
+ * metadata remain intact.
+ */
+internal object EpubDirectFragmentWindowPolicy {
+
+    data class Result(
+        val html: String,
+        val applied: Boolean
+    )
+
+    fun apply(
+        sourceHtml: String,
+        startFragmentId: String?,
+        endFragmentId: String?
+    ): Result {
+        val startId = normalizeFragment(startFragmentId)
+        val endId = normalizeFragment(endFragmentId)
+        if (startId == null && endId == null) return Result(sourceHtml, false)
+        if (sourceHtml.isBlank()) return Result(sourceHtml, false)
+
+        return try {
+            val document = parse(sourceHtml) ?: return Result(sourceHtml, false)
+            val body = document.body() ?: return Result(sourceHtml, false)
+            val start = startId?.let { findTarget(document, it) }
+            val end = endId?.let { findTarget(document, it) }
+
+            // A missing boundary is unsafe to interpret as a successful slice. The
+            // runtime can still use its original fragment-window logic in this case.
+            if ((startId != null && start == null) || (endId != null && end == null)) {
+                return Result(sourceHtml, false)
+            }
+            if (start != null && !isBodyDescendant(body, start)) return Result(sourceHtml, false)
+            if (end != null && !isBodyDescendant(body, end)) return Result(sourceHtml, false)
+
+            val ranges = IdentityHashMap<Node, NodeRange>()
+            var cursor = 0
+            fun index(node: Node) {
+                val begin = cursor++
+                node.childNodes().forEach(::index)
+                ranges[node] = NodeRange(begin, cursor)
+            }
+            index(body)
+
+            val bodyRange = ranges[body] ?: return Result(sourceHtml, false)
+            val lower = start?.let { ranges[it]?.start } ?: firstBodyChildStart(body, ranges)
+            val upper = end?.let { ranges[it]?.start } ?: bodyRange.end
+            if (lower == null || lower >= upper) return Result(sourceHtml, false)
+
+            // A start after an end is an invalid/ambiguous TOC range. Do not
+            // destructively reinterpret it.
+            if (start != null && end != null) {
+                val startRange = ranges[start] ?: return Result(sourceHtml, false)
+                val endRange = ranges[end] ?: return Result(sourceHtml, false)
+                if (startRange.start >= endRange.start) return Result(sourceHtml, false)
+            }
+
+            trimOutside(body, lower, upper, ranges)
+            document.outputSettings()
+                .prettyPrint(false)
+                .syntax(Document.OutputSettings.Syntax.xml)
+            Result(document.outerHtml(), true)
+        } catch (_: StackOverflowError) {
+            Result(sourceHtml, false)
+        } catch (_: RuntimeException) {
+            Result(sourceHtml, false)
+        }
+    }
+
+    private fun parse(sourceHtml: String): Document? {
+        return runCatching {
+            Jsoup.parse(sourceHtml, "", Parser.xmlParser())
+        }.getOrElse {
+            runCatching { Jsoup.parse(sourceHtml) }.getOrNull()
+        }
+    }
+
+    private fun findTarget(document: Document, fragmentId: String): Element? {
+        val candidates = fragmentCandidates(fragmentId)
+        val body = document.body()
+        // Search body first. An id in head (for example a stylesheet marker)
+        // must never become a chapter boundary.
+        candidates.forEach { candidate ->
+            body.allElements.firstOrNull { element ->
+                element.attr("id") == candidate ||
+                    element.attr("xml:id") == candidate ||
+                    (element.normalName().equals("a", true) && element.attr("name") == candidate)
+            }?.let { return it }
+        }
+        return null
+    }
+
+    private fun fragmentCandidates(value: String): List<String> {
+        val result = LinkedHashSet<String>()
+        var current = value
+        repeat(3) {
+            if (!result.add(current)) return@repeat
+            val decoded = runCatching {
+                // '+' is a valid fragment character; URLDecoder would turn it
+                // into a space unless it is protected first.
+                URLDecoder.decode(current.replace("+", "%2B"), Charsets.UTF_8.name())
+            }.getOrNull() ?: return@repeat
+            if (decoded == current) return@repeat
+            current = decoded
+        }
+        return result.toList()
+    }
+
+    private fun normalizeFragment(value: String?): String? {
+        return value
+            ?.trim()
+            ?.removePrefix("#")
+            ?.takeIf { it.isNotEmpty() }
+    }
+
+    private fun isBodyDescendant(body: Element, node: Node): Boolean {
+        var current: Node? = node
+        while (current != null) {
+            if (current === body) return true
+            current = current.parentNode()
+        }
+        return false
+    }
+
+    private fun firstBodyChildStart(
+        body: Element,
+        ranges: IdentityHashMap<Node, NodeRange>
+    ): Int? {
+        return body.childNodes().firstOrNull()?.let { ranges[it]?.start }
+    }
+
+    private fun trimOutside(
+        parent: Node,
+        lower: Int,
+        upper: Int,
+        ranges: IdentityHashMap<Node, NodeRange>
+    ) {
+        // Snapshot children because removal mutates Jsoup's child list.
+        parent.childNodes().toList().forEach { child ->
+            val range = ranges[child] ?: return@forEach
+            if (range.end <= lower || range.start >= upper) {
+                child.remove()
+            } else if (range.start < lower || range.end > upper) {
+                trimOutside(child, lower, upper, ranges)
+            }
+        }
+    }
+
+    private data class NodeRange(
+        val start: Int,
+        val end: Int
+    )
+}

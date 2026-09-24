@@ -1,1 +1,76 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmZpbGUKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQub3MuRW52aXJvbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5NdXRhYmxlTGl2ZURhdGEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlVmlld01vZGVsCmltcG9ydCBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbi5Ob1N0YWNrVHJhY2VFeGNlcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCmltcG9ydCBqYXZhLmlvLkZpbGUKCmNsYXNzIEZpbGVQaWNrZXJWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKCiAgICB2YXIgcm9vdERvYzogRmlsZT8gPSBFbnZpcm9ubWVudC5nZXRFeHRlcm5hbFN0b3JhZ2VEaXJlY3RvcnkoKQogICAgdmFyIHN1YkRvY3MgPSBtdXRhYmxlTGlzdE9mPEZpbGU+KCkKICAgIHZhbCBmaWxlc0xpdmVEYXRhID0gTXV0YWJsZUxpdmVEYXRhPExpc3Q8RmlsZT4+KCkKICAgIHZhciBtb2RlOiBJbnQgPSBIYW5kbGVGaWxlQ29udHJhY3QuRklMRQogICAgdmFyIGlzU2hvd0hpZGVEaXI6IEJvb2xlYW4gPSBmYWxzZQogICAgdmFyIGFsbG93RXh0ZW5zaW9uczogQXJyYXk8U3RyaW5nPj8gPSBudWxsCiAgICB2YWwgaXNTZWxlY3REaXI6IEJvb2xlYW4gZ2V0KCkgPSBtb2RlID09IEhhbmRsZUZpbGVDb250cmFjdC5ESVIKICAgIHZhbCBpc1NlbGVjdEZpbGU6IEJvb2xlYW4gZ2V0KCkgPSBtb2RlID09IEhhbmRsZUZpbGVDb250cmFjdC5GSUxFCiAgICB2YWwgbGFzdERpcjogRmlsZT8gZ2V0KCkgPSBzdWJEb2NzLmxhc3RPck51bGwoKSA/OiByb290RG9jCgogICAgZnVuIGluaXREYXRhKGFyZ3VtZW50czogQnVuZGxlPykgewogICAgICAgIGFyZ3VtZW50cz8ubGV0IHsKICAgICAgICAgICAgbW9kZSA9IGl0LmdldEludCgibW9kZSIsIEhhbmRsZUZpbGVDb250cmFjdC5GSUxFKQogICAgICAgICAgICBpc1Nob3dIaWRlRGlyID0gaXQuZ2V0Qm9vbGVhbigiaXNTaG93SGlkZURpciIpCiAgICAgICAgICAgIGl0LmdldFN0cmluZygiaW5pdFBhdGgiKT8ubGV0IHsgcGF0aCAtPgogICAgICAgICAgICAgICAgcm9vdERvYyA9IEZpbGUocGF0aCkKICAgICAgICAgICAgfQogICAgICAgICAgICBhbGxvd0V4dGVuc2lvbnMgPSBpdC5nZXRTdHJpbmdBcnJheSgiYWxsb3dFeHRlbnNpb25zIikKICAgICAgICB9CiAgICAgICAgdXBGaWxlcyhyb290RG9jKQogICAgfQoKICAgIGZ1biB1cEZpbGVzKHBhcmVudEZpbGU6IEZpbGU/KSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHBhcmVudEZpbGUgPzogcmV0dXJuQGV4ZWN1dGUgZW1wdHlMaXN0KCkKICAgICAgICAgICAgaWYgKHBhcmVudEZpbGUgPT0gcm9vdERvYykgewogICAgICAgICAgICAgICAgcGFyZW50RmlsZS5saXN0RmlsZXMoKT8uc29ydGVkV2l0aCgKICAgICAgICAgICAgICAgICAgICBjb21wYXJlQnkoeyBpdC5pc0ZpbGUgfSwgeyBpdC5uYW1lIH0pCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB2YWwgbGlzdCA9IGFycmF5TGlzdE9mKHBhcmVudEZpbGUpCiAgICAgICAgICAgICAgICBwYXJlbnRGaWxlLmxpc3RGaWxlcygpPy5zb3J0ZWRXaXRoKAogICAgICAgICAgICAgICAgICAgIGNvbXBhcmVCeSh7IGl0LmlzRmlsZSB9LCB7IGl0Lm5hbWUgfSkKICAgICAgICAgICAgICAgICk/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgbGlzdC5hZGRBbGwoaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBsaXN0CiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uU3RhcnQgewogICAgICAgICAgICBmaWxlc0xpdmVEYXRhLnBvc3RWYWx1ZShlbXB0eUxpc3QoKSkKICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIGZpbGVzTGl2ZURhdGEucG9zdFZhbHVlKGl0ID86IGVtcHR5TGlzdCgpKQogICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgIGNvbnRleHQudG9hc3RPblVpKGl0LmxvY2FsaXplZE1lc3NhZ2UpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBjcmVhdGVGb2xkZXIobmFtZTogU3RyaW5nKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBkaXIgPSBsYXN0RGlyID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi54i25paH5Lu25aS55LiN5a2Y5ZyoIikKICAgICAgICAgICAgdmFsIGZvbGRlciA9IEZpbGUoZGlyLCBuYW1lKQogICAgICAgICAgICBpZiAoIWZvbGRlci5jYW5vbmljYWxQYXRoLmNvbnRhaW5zKGRpci5jYW5vbmljYWxQYXRoKSkgewogICAgICAgICAgICAgICAgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLpnZ7ms5Xmlofku7blkI0iKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGZvbGRlci5ta2RpcigpCiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICB1cEZpbGVzKGxhc3REaXIpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkoaXQubG9jYWxpemVkTWVzc2FnZSkKICAgICAgICB9CiAgICB9Cgp9
+package io.legado.app.ui.file
+
+import android.app.Application
+import android.os.Bundle
+import android.os.Environment
+import androidx.lifecycle.MutableLiveData
+import io.legado.app.base.BaseViewModel
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.utils.toastOnUi
+import java.io.File
+
+class FilePickerViewModel(application: Application) : BaseViewModel(application) {
+
+    var rootDoc: File? = Environment.getExternalStorageDirectory()
+    var subDocs = mutableListOf<File>()
+    val filesLiveData = MutableLiveData<List<File>>()
+    var mode: Int = HandleFileContract.FILE
+    var isShowHideDir: Boolean = false
+    var allowExtensions: Array<String>? = null
+    val isSelectDir: Boolean get() = mode == HandleFileContract.DIR
+    val isSelectFile: Boolean get() = mode == HandleFileContract.FILE
+    val lastDir: File? get() = subDocs.lastOrNull() ?: rootDoc
+
+    fun initData(arguments: Bundle?) {
+        arguments?.let {
+            mode = it.getInt("mode", HandleFileContract.FILE)
+            isShowHideDir = it.getBoolean("isShowHideDir")
+            it.getString("initPath")?.let { path ->
+                rootDoc = File(path)
+            }
+            allowExtensions = it.getStringArray("allowExtensions")
+        }
+        upFiles(rootDoc)
+    }
+
+    fun upFiles(parentFile: File?) {
+        execute {
+            parentFile ?: return@execute emptyList()
+            if (parentFile == rootDoc) {
+                parentFile.listFiles()?.sortedWith(
+                    compareBy({ it.isFile }, { it.name })
+                )
+            } else {
+                val list = arrayListOf(parentFile)
+                parentFile.listFiles()?.sortedWith(
+                    compareBy({ it.isFile }, { it.name })
+                )?.let {
+                    list.addAll(it)
+                }
+                list
+            }
+        }.onStart {
+            filesLiveData.postValue(emptyList())
+        }.onSuccess {
+            filesLiveData.postValue(it ?: emptyList())
+        }.onError {
+            context.toastOnUi(it.localizedMessage)
+        }
+    }
+
+    fun createFolder(name: String) {
+        execute {
+            val dir = lastDir ?: throw NoStackTraceException("父文件夹不存在")
+            val folder = File(dir, name)
+            if (!folder.canonicalPath.contains(dir.canonicalPath)) {
+                throw NoStackTraceException("非法文件名")
+            }
+            folder.mkdir()
+        }.onSuccess {
+            upFiles(lastDir)
+        }.onError {
+            context.toastOnUi(it.localizedMessage)
+        }
+    }
+
+}

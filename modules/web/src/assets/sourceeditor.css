@@ -1,1 +1,13 @@
-QGltcG9ydCAnLi9rYmQuY3NzJzsKQGltcG9ydCAnLi9jb2RlLmNzcyc7Cgpib2R5IHsKICBwYWRkaW5nOiAwOwogIG1hcmdpbjogMDsKfQoKLmVsLXRhYnNfX2hlYWRlciB7CiAgcG9zaXRpb246IHN0aWNreTsKICB0b3A6IDBweDsKICB6LWluZGV4OiAyOwp9Cg==
+@import './kbd.css';
+@import './code.css';
+
+body {
+  padding: 0;
+  margin: 0;
+}
+
+.el-tabs__header {
+  position: sticky;
+  top: 0px;
+  z-index: 2;
+}

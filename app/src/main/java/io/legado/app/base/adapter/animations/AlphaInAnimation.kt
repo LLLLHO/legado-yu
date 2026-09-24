@@ -1,1 +1,18 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5hbmltYXRpb25zCgppbXBvcnQgYW5kcm9pZC5hbmltYXRpb24uQW5pbWF0b3IKaW1wb3J0IGFuZHJvaWQuYW5pbWF0aW9uLk9iamVjdEFuaW1hdG9yCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwoKCmNsYXNzIEFscGhhSW5BbmltYXRpb24gQEp2bU92ZXJsb2FkcyBjb25zdHJ1Y3Rvcihwcml2YXRlIHZhbCBtRnJvbTogRmxvYXQgPSBERUZBVUxUX0FMUEhBX0ZST00pIDoKICAgIEJhc2VBbmltYXRpb24gewoKICAgIG92ZXJyaWRlIGZ1biBnZXRBbmltYXRvcnModmlldzogVmlldyk6IEFycmF5PEFuaW1hdG9yPiA9CiAgICAgICAgYXJyYXlPZihPYmplY3RBbmltYXRvci5vZkZsb2F0KHZpZXcsICJhbHBoYSIsIG1Gcm9tLCAxZikpCgogICAgY29tcGFuaW9uIG9iamVjdCB7CgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIERFRkFVTFRfQUxQSEFfRlJPTSA9IDBmCiAgICB9Cn0K
+package io.legado.app.base.adapter.animations
+
+import android.animation.Animator
+import android.animation.ObjectAnimator
+import android.view.View
+
+
+class AlphaInAnimation @JvmOverloads constructor(private val mFrom: Float = DEFAULT_ALPHA_FROM) :
+    BaseAnimation {
+
+    override fun getAnimators(view: View): Array<Animator> =
+        arrayOf(ObjectAnimator.ofFloat(view, "alpha", mFrom, 1f))
+
+    companion object {
+
+        private const val DEFAULT_ALPHA_FROM = 0f
+    }
+}

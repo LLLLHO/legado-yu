@@ -1,1 +1,97 @@
-ewogICJjb21tZW50cyI6IHsKICAgICJibG9ja0NvbW1lbnQiOiBbCiAgICAgICI8IS0tIiwKICAgICAgIi0tPiIKICAgIF0KICB9LAogICJicmFja2V0cyI6IFsKICAgIFsKICAgICAgInsiLAogICAgICAifSIKICAgIF0sCiAgICBbCiAgICAgICJbIiwKICAgICAgIl0iCiAgICBdLAogICAgWwogICAgICAiKCIsCiAgICAgICIpIgogICAgXQogIF0sCiAgImNvbG9yaXplZEJyYWNrZXRQYWlycyI6IFtdLAogICJhdXRvQ2xvc2luZ1BhaXJzIjogWwogICAgewogICAgICAib3BlbiI6ICJ7IiwKICAgICAgImNsb3NlIjogIn0iCiAgICB9LAogICAgewogICAgICAib3BlbiI6ICJbIiwKICAgICAgImNsb3NlIjogIl0iCiAgICB9LAogICAgewogICAgICAib3BlbiI6ICIoIiwKICAgICAgImNsb3NlIjogIikiCiAgICB9LAogICAgewogICAgICAib3BlbiI6ICI8IiwKICAgICAgImNsb3NlIjogIj4iLAogICAgICAibm90SW4iOiBbCiAgICAgICAgInN0cmluZyIKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgIm9wZW4iOiAiYCIsCiAgICAgICJjbG9zZSI6ICJgIgogICAgfSwKICAgIHsKICAgICAgIm9wZW4iOiAiYGBgIiwKICAgICAgImNsb3NlIjogImBgYCIKICAgIH0KICBdLAogICJzdXJyb3VuZGluZ1BhaXJzIjogWwogICAgWwogICAgICAiKCIsCiAgICAgICIpIgogICAgXSwKICAgIFsKICAgICAgIlsiLAogICAgICAiXSIKICAgIF0sCiAgICBbCiAgICAgICJgIiwKICAgICAgImAiCiAgICBdLAogICAgWwogICAgICAiXyIsCiAgICAgICJfIgogICAgXSwKICAgIFsKICAgICAgIioiLAogICAgICAiKiIKICAgIF0sCiAgICBbCiAgICAgICJ7IiwKICAgICAgIn0iCiAgICBdLAogICAgWwogICAgICAiJyIsCiAgICAgICInIgogICAgXSwKICAgIFsKICAgICAgIlwiIiwKICAgICAgIlwiIgogICAgXQogIF0sCiAgImZvbGRpbmciOiB7CiAgICAib2ZmU2lkZSI6IHRydWUsCiAgICAibWFya2VycyI6IHsKICAgICAgInN0YXJ0IjogIl5cXHMqPCEtLVxccyojP3JlZ2lvblxcYi4qLS0+IiwKICAgICAgImVuZCI6ICJeXFxzKjwhLS1cXHMqIz9lbmRyZWdpb25cXGIuKi0tPiIKICAgIH0KICB9LAogICJ3b3JkUGF0dGVybiI6IHsKICAgICJwYXR0ZXJuIjogIihcXHB7QWxwaGFiZXRpY318XFxwe051bWJlcn18XFxwe05vbnNwYWNpbmdfTWFya30pKCgoXFxwe0FscGhhYmV0aWN9fFxccHtOdW1iZXJ9fFxccHtOb25zcGFjaW5nX01hcmt9KXxbX10pPyhcXHB7QWxwaGFiZXRpY318XFxwe051bWJlcn18XFxwe05vbnNwYWNpbmdfTWFya30pKSoiLAogICAgImZsYWdzIjogInVnIgogIH0KfQ==
+{
+  "comments": {
+    "blockComment": [
+      "<!--",
+      "-->"
+    ]
+  },
+  "brackets": [
+    [
+      "{",
+      "}"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "(",
+      ")"
+    ]
+  ],
+  "colorizedBracketPairs": [],
+  "autoClosingPairs": [
+    {
+      "open": "{",
+      "close": "}"
+    },
+    {
+      "open": "[",
+      "close": "]"
+    },
+    {
+      "open": "(",
+      "close": ")"
+    },
+    {
+      "open": "<",
+      "close": ">",
+      "notIn": [
+        "string"
+      ]
+    },
+    {
+      "open": "`",
+      "close": "`"
+    },
+    {
+      "open": "```",
+      "close": "```"
+    }
+  ],
+  "surroundingPairs": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "`",
+      "`"
+    ],
+    [
+      "_",
+      "_"
+    ],
+    [
+      "*",
+      "*"
+    ],
+    [
+      "{",
+      "}"
+    ],
+    [
+      "'",
+      "'"
+    ],
+    [
+      "\"",
+      "\""
+    ]
+  ],
+  "folding": {
+    "offSide": true,
+    "markers": {
+      "start": "^\\s*<!--\\s*#?region\\b.*-->",
+      "end": "^\\s*<!--\\s*#?endregion\\b.*-->"
+    }
+  },
+  "wordPattern": {
+    "pattern": "(\\p{Alphabetic}|\\p{Number}|\\p{Nonspacing_Mark})(((\\p{Alphabetic}|\\p{Number}|\\p{Nonspacing_Mark})|[_])?(\\p{Alphabetic}|\\p{Number}|\\p{Nonspacing_Mark}))*",
+    "flags": "ug"
+  }
+}

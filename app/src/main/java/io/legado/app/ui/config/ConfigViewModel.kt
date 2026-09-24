@@ -1,1 +1,53 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVZpZXdNb2RlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuQXBwQ2xvdWRTdG9yYWdlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5Cb29rSGVscAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5GaWxlVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucmVzdGFydAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5kZWxheQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgpjbGFzcyBDb25maWdWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKCiAgICBmdW4gdXBDbG91ZFN0b3JhZ2VDb25maWcoKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIEFwcENsb3VkU3RvcmFnZS51cENvbmZpZygpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biB1cFdlYkRhdkNvbmZpZygpID0gdXBDbG91ZFN0b3JhZ2VDb25maWcoKQoKICAgIGZ1biBjbGVhckNhY2hlKCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBCb29rSGVscC5jbGVhckNhY2hlKCkKICAgICAgICAgICAgRmlsZVV0aWxzLmRlbGV0ZShjb250ZXh0LmNhY2hlRGlyLmFic29sdXRlUGF0aCkKICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIGNvbnRleHQudG9hc3RPblVpKFIuc3RyaW5nLmNsZWFyX2NhY2hlX3N1Y2Nlc3MpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBjbGVhcldlYlZpZXdEYXRhKCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBGaWxlVXRpbHMuZGVsZXRlKGNvbnRleHQuZ2V0RGlyKCJ3ZWJ2aWV3IiwgQ29udGV4dC5NT0RFX1BSSVZBVEUpKQogICAgICAgICAgICBGaWxlVXRpbHMuZGVsZXRlKGNvbnRleHQuZ2V0RGlyKCJod3Nfd2VidmlldyIsIENvbnRleHQuTU9ERV9QUklWQVRFKSwgdHJ1ZSkKICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkoUi5zdHJpbmcuY2xlYXJfd2Vidmlld19kYXRhX3N1Y2Nlc3MpCiAgICAgICAgICAgIGRlbGF5KDMwMDApCiAgICAgICAgICAgIGFwcEN0eC5yZXN0YXJ0KCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNocmlua0RhdGFiYXNlKCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBhcHBEYi5vcGVuSGVscGVyLndyaXRhYmxlRGF0YWJhc2UuZXhlY1NRTCgiVkFDVVVNIikKICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIGNvbnRleHQudG9hc3RPblVpKFIuc3RyaW5nLnN1Y2Nlc3MpCiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.ui.config
+
+import android.app.Application
+import android.content.Context
+import io.legado.app.R
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.help.AppCloudStorage
+import io.legado.app.help.book.BookHelp
+import io.legado.app.utils.FileUtils
+import io.legado.app.utils.restart
+import io.legado.app.utils.toastOnUi
+import kotlinx.coroutines.delay
+import splitties.init.appCtx
+
+class ConfigViewModel(application: Application) : BaseViewModel(application) {
+
+    fun upCloudStorageConfig() {
+        execute {
+            AppCloudStorage.upConfig()
+        }
+    }
+
+    fun upWebDavConfig() = upCloudStorageConfig()
+
+    fun clearCache() {
+        execute {
+            BookHelp.clearCache()
+            FileUtils.delete(context.cacheDir.absolutePath)
+        }.onSuccess {
+            context.toastOnUi(R.string.clear_cache_success)
+        }
+    }
+
+    fun clearWebViewData() {
+        execute {
+            FileUtils.delete(context.getDir("webview", Context.MODE_PRIVATE))
+            FileUtils.delete(context.getDir("hws_webview", Context.MODE_PRIVATE), true)
+            context.toastOnUi(R.string.clear_webview_data_success)
+            delay(3000)
+            appCtx.restart()
+        }
+    }
+
+    fun shrinkDatabase() {
+        execute {
+            appDb.openHelper.writableDatabase.execSQL("VACUUM")
+        }.onSuccess {
+            context.toastOnUi(R.string.success)
+        }
+    }
+
+}

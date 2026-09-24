@@ -1,1 +1,3 @@
-Ly8vIDxyZWZlcmVuY2UgdHlwZXM9InZpdGUvY2xpZW50IiAvPgoKZGVjbGFyZSBtb2R1bGUgInZ1ZTMtdmlydHVhbC1zY3JvbGwtbGlzdCI7Cg==
+/// <reference types="vite/client" />
+
+declare module "vue3-virtual-scroll-list";

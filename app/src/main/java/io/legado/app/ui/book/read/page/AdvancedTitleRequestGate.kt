@@ -1,1 +1,122 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlCgppbnRlcm5hbCBlbnVtIGNsYXNzIEFkdmFuY2VkVGl0bGVTbG90IHsKICAgIFBSSU1BUlksCiAgICBQQUlSCn0KCmludGVybmFsIGRhdGEgY2xhc3MgQWR2YW5jZWRUaXRsZVJlcXVlc3RUb2tlbigKICAgIHZhbCBjb250ZW50R2VuZXJhdGlvbjogTG9uZywKICAgIHZhbCByZXF1ZXN0R2VuZXJhdGlvbjogTG9uZywKICAgIHZhbCBzbG90OiBBZHZhbmNlZFRpdGxlU2xvdCwKICAgIHZhbCBjb21wb3NpdGlvbktleTogU3RyaW5nLAogICAgdmFsIHNvdXJjZUlkOiBTdHJpbmcKKQoKLyoqIFJlamVjdHMgc3RhbGUgTG90dGllIGNhbGxiYWNrcyBhbmQgdHJhY2tzIGVhY2ggdGl0bGUgZnJvbSBsb2FkIHRocm91Z2ggZmlyc3QgcHJlc2VudGF0aW9uLiAqLwppbnRlcm5hbCBjbGFzcyBBZHZhbmNlZFRpdGxlUmVxdWVzdEdhdGUgewoKICAgIHZhciBjb250ZW50R2VuZXJhdGlvbjogTG9uZyA9IDBMCiAgICAgICAgcHJpdmF0ZSBzZXQKCiAgICBwcml2YXRlIHZhciByZXF1ZXN0R2VuZXJhdGlvbjogTG9uZyA9IDBMCiAgICBwcml2YXRlIHZhbCBjdXJyZW50UmVxdWVzdHMgPSBhcnJheU9mTnVsbHM8QWR2YW5jZWRUaXRsZVJlcXVlc3RUb2tlbj4oQWR2YW5jZWRUaXRsZVNsb3QuZW50cmllcy5zaXplKQogICAgcHJpdmF0ZSB2YWwgcmVhZHlSZXF1ZXN0cyA9IGFycmF5T2ZOdWxsczxBZHZhbmNlZFRpdGxlUmVxdWVzdFRva2VuPihBZHZhbmNlZFRpdGxlU2xvdC5lbnRyaWVzLnNpemUpCiAgICBwcml2YXRlIHZhbCBwcmVzZW50ZWRSZXF1ZXN0cyA9CiAgICAgICAgYXJyYXlPZk51bGxzPEFkdmFuY2VkVGl0bGVSZXF1ZXN0VG9rZW4+KEFkdmFuY2VkVGl0bGVTbG90LmVudHJpZXMuc2l6ZSkKICAgIHByaXZhdGUgdmFsIGZhaWxlZFJlcXVlc3RzID0KICAgICAgICBhcnJheU9mTnVsbHM8QWR2YW5jZWRUaXRsZVJlcXVlc3RUb2tlbj4oQWR2YW5jZWRUaXRsZVNsb3QuZW50cmllcy5zaXplKQoKICAgIGZ1biBuZXh0Q29udGVudCgpOiBMb25nIHsKICAgICAgICBjb250ZW50R2VuZXJhdGlvbisrCiAgICAgICAgY3VycmVudFJlcXVlc3RzLmZpbGwobnVsbCkKICAgICAgICByZWFkeVJlcXVlc3RzLmZpbGwobnVsbCkKICAgICAgICBwcmVzZW50ZWRSZXF1ZXN0cy5maWxsKG51bGwpCiAgICAgICAgZmFpbGVkUmVxdWVzdHMuZmlsbChudWxsKQogICAgICAgIHJldHVybiBjb250ZW50R2VuZXJhdGlvbgogICAgfQoKICAgIGZ1biBiZWdpbigKICAgICAgICBzbG90OiBBZHZhbmNlZFRpdGxlU2xvdCwKICAgICAgICBjb21wb3NpdGlvbktleTogU3RyaW5nLAogICAgICAgIHNvdXJjZUlkOiBTdHJpbmcKICAgICk6IEFkdmFuY2VkVGl0bGVSZXF1ZXN0VG9rZW4gewogICAgICAgIHZhbCB0b2tlbiA9IEFkdmFuY2VkVGl0bGVSZXF1ZXN0VG9rZW4oCiAgICAgICAgICAgIGNvbnRlbnRHZW5lcmF0aW9uID0gY29udGVudEdlbmVyYXRpb24sCiAgICAgICAgICAgIHJlcXVlc3RHZW5lcmF0aW9uID0gKytyZXF1ZXN0R2VuZXJhdGlvbiwKICAgICAgICAgICAgc2xvdCA9IHNsb3QsCiAgICAgICAgICAgIGNvbXBvc2l0aW9uS2V5ID0gY29tcG9zaXRpb25LZXksCiAgICAgICAgICAgIHNvdXJjZUlkID0gc291cmNlSWQKICAgICAgICApCiAgICAgICAgY3VycmVudFJlcXVlc3RzW3Nsb3Qub3JkaW5hbF0gPSB0b2tlbgogICAgICAgIHJlYWR5UmVxdWVzdHNbc2xvdC5vcmRpbmFsXSA9IG51bGwKICAgICAgICBwcmVzZW50ZWRSZXF1ZXN0c1tzbG90Lm9yZGluYWxdID0gbnVsbAogICAgICAgIGZhaWxlZFJlcXVlc3RzW3Nsb3Qub3JkaW5hbF0gPSBudWxsCiAgICAgICAgcmV0dXJuIHRva2VuCiAgICB9CgogICAgZnVuIGNsZWFyKHNsb3Q6IEFkdmFuY2VkVGl0bGVTbG90KSB7CiAgICAgICAgY3VycmVudFJlcXVlc3RzW3Nsb3Qub3JkaW5hbF0gPSBudWxsCiAgICAgICAgcmVhZHlSZXF1ZXN0c1tzbG90Lm9yZGluYWxdID0gbnVsbAogICAgICAgIHByZXNlbnRlZFJlcXVlc3RzW3Nsb3Qub3JkaW5hbF0gPSBudWxsCiAgICAgICAgZmFpbGVkUmVxdWVzdHNbc2xvdC5vcmRpbmFsXSA9IG51bGwKICAgIH0KCiAgICBmdW4gYWNjZXB0cyh0b2tlbjogQWR2YW5jZWRUaXRsZVJlcXVlc3RUb2tlbik6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB0b2tlbi5jb250ZW50R2VuZXJhdGlvbiA9PSBjb250ZW50R2VuZXJhdGlvbiAmJgogICAgICAgICAgICBjdXJyZW50UmVxdWVzdHNbdG9rZW4uc2xvdC5vcmRpbmFsXSA9PSB0b2tlbgogICAgfQoKICAgIGZ1biBtYXJrUmVhZHkodG9rZW46IEFkdmFuY2VkVGl0bGVSZXF1ZXN0VG9rZW4pOiBCb29sZWFuIHsKICAgICAgICBpZiAoIWFjY2VwdHModG9rZW4pKSByZXR1cm4gZmFsc2UKICAgICAgICByZWFkeVJlcXVlc3RzW3Rva2VuLnNsb3Qub3JkaW5hbF0gPSB0b2tlbgogICAgICAgIHByZXNlbnRlZFJlcXVlc3RzW3Rva2VuLnNsb3Qub3JkaW5hbF0gPSBudWxsCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBmdW4gbWFya1ByZXNlbnRlZCh0b2tlbjogQWR2YW5jZWRUaXRsZVJlcXVlc3RUb2tlbik6IEJvb2xlYW4gewogICAgICAgIGlmICghYWNjZXB0cyh0b2tlbikgfHwgcmVhZHlSZXF1ZXN0c1t0b2tlbi5zbG90Lm9yZGluYWxdICE9IHRva2VuKSByZXR1cm4gZmFsc2UKICAgICAgICBwcmVzZW50ZWRSZXF1ZXN0c1t0b2tlbi5zbG90Lm9yZGluYWxdID0gdG9rZW4KICAgICAgICByZXR1cm4gdHJ1ZQogICAgfQoKICAgIC8qKiBSZWNvcmRzIGEgY3VycmVudC1yZXF1ZXN0IGZhaWx1cmUgd2hpbGUga2VlcGluZyBpdHMgaWRlbnRpdHkgZm9yIGR1cGxpY2F0ZSBzdXBwcmVzc2lvbi4gKi8KICAgIGZ1biBmYWlsKHRva2VuOiBBZHZhbmNlZFRpdGxlUmVxdWVzdFRva2VuKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKCFhY2NlcHRzKHRva2VuKSkgcmV0dXJuIGZhbHNlCiAgICAgICAgcmVhZHlSZXF1ZXN0c1t0b2tlbi5zbG90Lm9yZGluYWxdID0gbnVsbAogICAgICAgIHByZXNlbnRlZFJlcXVlc3RzW3Rva2VuLnNsb3Qub3JkaW5hbF0gPSBudWxsCiAgICAgICAgZmFpbGVkUmVxdWVzdHNbdG9rZW4uc2xvdC5vcmRpbmFsXSA9IHRva2VuCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICAvKioKICAgICAqIFRydWUgb25jZSB0aGlzIHNsb3QncyBjdXJyZW50IHJlcXVlc3QgaGFzIGdlbnVpbmVseSBmYWlsZWQuIENhbGxlcnMgdXNlIGl0IHRvCiAgICAgKiBkZWNpZGUgd2hldGhlciB0aGUgcGxhaW4tdGV4dCB0aXRsZSBtYXkgYmUgcGFpbnRlZDsgYSBzbG90IHRoYXQgaXMgbWVyZWx5IHN0aWxsCiAgICAgKiBsb2FkaW5nIG11c3Qgc3RheSBibGFuayBzbyB0aGUgYWR2YW5jZWQgdGl0bGUgZG9lcyBub3QgYXBwZWFyIHRvIHJlcGxhY2UgaXQuCiAgICAgKi8KICAgIGZ1biBoYXNGYWlsZWQoc2xvdDogQWR2YW5jZWRUaXRsZVNsb3QpOiBCb29sZWFuIHsKICAgICAgICB2YWwgdG9rZW4gPSBmYWlsZWRSZXF1ZXN0c1tzbG90Lm9yZGluYWxdID86IHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiBhY2NlcHRzKHRva2VuKQogICAgfQoKICAgIGZ1biByZWFkeVRva2VuKHNsb3Q6IEFkdmFuY2VkVGl0bGVTbG90KTogQWR2YW5jZWRUaXRsZVJlcXVlc3RUb2tlbj8gewogICAgICAgIHZhbCB0b2tlbiA9IHJlYWR5UmVxdWVzdHNbc2xvdC5vcmRpbmFsXSA/OiByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiB0b2tlbi50YWtlSWYoOjphY2NlcHRzKQogICAgfQoKICAgIGZ1biBwcmVzZW50ZWRUb2tlbihzbG90OiBBZHZhbmNlZFRpdGxlU2xvdCk6IEFkdmFuY2VkVGl0bGVSZXF1ZXN0VG9rZW4/IHsKICAgICAgICB2YWwgdG9rZW4gPSBwcmVzZW50ZWRSZXF1ZXN0c1tzbG90Lm9yZGluYWxdID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIHRva2VuLnRha2VJZig6OmFjY2VwdHMpCiAgICB9CgogICAgZnVuIGhhc0N1cnJlbnQoCiAgICAgICAgc2xvdDogQWR2YW5jZWRUaXRsZVNsb3QsCiAgICAgICAgY29tcG9zaXRpb25LZXk6IFN0cmluZywKICAgICAgICBzb3VyY2VJZDogU3RyaW5nCiAgICApOiBCb29sZWFuIHsKICAgICAgICB2YWwgdG9rZW4gPSBjdXJyZW50UmVxdWVzdHNbc2xvdC5vcmRpbmFsXSA/OiByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gdG9rZW4uY29udGVudEdlbmVyYXRpb24gPT0gY29udGVudEdlbmVyYXRpb24gJiYKICAgICAgICAgICAgdG9rZW4uY29tcG9zaXRpb25LZXkgPT0gY29tcG9zaXRpb25LZXkgJiYKICAgICAgICAgICAgdG9rZW4uc291cmNlSWQgPT0gc291cmNlSWQKICAgIH0KfQo=
+package io.legado.app.ui.book.read.page
+
+internal enum class AdvancedTitleSlot {
+    PRIMARY,
+    PAIR
+}
+
+internal data class AdvancedTitleRequestToken(
+    val contentGeneration: Long,
+    val requestGeneration: Long,
+    val slot: AdvancedTitleSlot,
+    val compositionKey: String,
+    val sourceId: String
+)
+
+/** Rejects stale Lottie callbacks and tracks each title from load through first presentation. */
+internal class AdvancedTitleRequestGate {
+
+    var contentGeneration: Long = 0L
+        private set
+
+    private var requestGeneration: Long = 0L
+    private val currentRequests = arrayOfNulls<AdvancedTitleRequestToken>(AdvancedTitleSlot.entries.size)
+    private val readyRequests = arrayOfNulls<AdvancedTitleRequestToken>(AdvancedTitleSlot.entries.size)
+    private val presentedRequests =
+        arrayOfNulls<AdvancedTitleRequestToken>(AdvancedTitleSlot.entries.size)
+    private val failedRequests =
+        arrayOfNulls<AdvancedTitleRequestToken>(AdvancedTitleSlot.entries.size)
+
+    fun nextContent(): Long {
+        contentGeneration++
+        currentRequests.fill(null)
+        readyRequests.fill(null)
+        presentedRequests.fill(null)
+        failedRequests.fill(null)
+        return contentGeneration
+    }
+
+    fun begin(
+        slot: AdvancedTitleSlot,
+        compositionKey: String,
+        sourceId: String
+    ): AdvancedTitleRequestToken {
+        val token = AdvancedTitleRequestToken(
+            contentGeneration = contentGeneration,
+            requestGeneration = ++requestGeneration,
+            slot = slot,
+            compositionKey = compositionKey,
+            sourceId = sourceId
+        )
+        currentRequests[slot.ordinal] = token
+        readyRequests[slot.ordinal] = null
+        presentedRequests[slot.ordinal] = null
+        failedRequests[slot.ordinal] = null
+        return token
+    }
+
+    fun clear(slot: AdvancedTitleSlot) {
+        currentRequests[slot.ordinal] = null
+        readyRequests[slot.ordinal] = null
+        presentedRequests[slot.ordinal] = null
+        failedRequests[slot.ordinal] = null
+    }
+
+    fun accepts(token: AdvancedTitleRequestToken): Boolean {
+        return token.contentGeneration == contentGeneration &&
+            currentRequests[token.slot.ordinal] == token
+    }
+
+    fun markReady(token: AdvancedTitleRequestToken): Boolean {
+        if (!accepts(token)) return false
+        readyRequests[token.slot.ordinal] = token
+        presentedRequests[token.slot.ordinal] = null
+        return true
+    }
+
+    fun markPresented(token: AdvancedTitleRequestToken): Boolean {
+        if (!accepts(token) || readyRequests[token.slot.ordinal] != token) return false
+        presentedRequests[token.slot.ordinal] = token
+        return true
+    }
+
+    /** Records a current-request failure while keeping its identity for duplicate suppression. */
+    fun fail(token: AdvancedTitleRequestToken): Boolean {
+        if (!accepts(token)) return false
+        readyRequests[token.slot.ordinal] = null
+        presentedRequests[token.slot.ordinal] = null
+        failedRequests[token.slot.ordinal] = token
+        return true
+    }
+
+    /**
+     * True once this slot's current request has genuinely failed. Callers use it to
+     * decide whether the plain-text title may be painted; a slot that is merely still
+     * loading must stay blank so the advanced title does not appear to replace it.
+     */
+    fun hasFailed(slot: AdvancedTitleSlot): Boolean {
+        val token = failedRequests[slot.ordinal] ?: return false
+        return accepts(token)
+    }
+
+    fun readyToken(slot: AdvancedTitleSlot): AdvancedTitleRequestToken? {
+        val token = readyRequests[slot.ordinal] ?: return null
+        return token.takeIf(::accepts)
+    }
+
+    fun presentedToken(slot: AdvancedTitleSlot): AdvancedTitleRequestToken? {
+        val token = presentedRequests[slot.ordinal] ?: return null
+        return token.takeIf(::accepts)
+    }
+
+    fun hasCurrent(
+        slot: AdvancedTitleSlot,
+        compositionKey: String,
+        sourceId: String
+    ): Boolean {
+        val token = currentRequests[slot.ordinal] ?: return false
+        return token.contentGeneration == contentGeneration &&
+            token.compositionKey == compositionKey &&
+            token.sourceId == sourceId
+    }
+}

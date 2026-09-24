@@ -1,1 +1,319 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uQ29tcG9zZVZpZXcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5saWZlY3ljbGVTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZUFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkFjdGl2aXR5UzNDb250YWluZXJNYW5hZ2VCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuQXBwQ2xvdWRTdG9yYWdlCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZC5TM0Nsb3VkU3RvcmFnZUJhY2tlbmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLmNsb3VkLlMzQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZC5TM0NvbnRhaW5lcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuY2xvdWQuUzNDb250YWluZXJTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBNYW5hZ2VtZW50TWVudUFjdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5zaG93Q29tcG9zZUNvbmZpcm1EaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2Uuc2hvd0NvbXBvc2VUZXh0Rm9ybURpYWxvZ1dpdGhDaGVja3MKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmRpYWxvZy5XYWl0RGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAppbXBvcnQgamF2YS51dGlsLkxvY2FsZQppbXBvcnQga290bGluLm1hdGguY2VpbAppbXBvcnQga290bGluLm1hdGgubWF4CgpjbGFzcyBTM0NvbnRhaW5lck1hbmFnZUFjdGl2aXR5IDogQmFzZUFjdGl2aXR5PEFjdGl2aXR5UzNDb250YWluZXJNYW5hZ2VCaW5kaW5nPigpIHsKCiAgICBvdmVycmlkZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhBY3Rpdml0eVMzQ29udGFpbmVyTWFuYWdlQmluZGluZzo6aW5mbGF0ZSkKCiAgICBwcml2YXRlIHZhbCBjb250YWluZXJzU3RhdGUgPSBtdXRhYmxlU3RhdGVPZjxMaXN0PFMzQ29udGFpbmVyPj4oZW1wdHlMaXN0KCkpCiAgICBwcml2YXRlIHZhbCB3YWl0RGlhbG9nIGJ5IGxhenkgeyBXYWl0RGlhbG9nKHRoaXMpIH0KCiAgICBvdmVycmlkZSBmdW4gb25BY3Rpdml0eUNyZWF0ZWQoc2F2ZWRJbnN0YW5jZVN0YXRlOiBCdW5kbGU/KSB7CiAgICAgICAgaW5pdENvbXBvc2VDb250ZW50KCkKICAgICAgICByZWxvYWQoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3koKSB7CiAgICAgICAgc3VwZXIub25EZXN0cm95KCkKICAgICAgICB3YWl0RGlhbG9nLmRpc21pc3MoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGluaXRDb21wb3NlQ29udGVudCgpIHsKICAgICAgICB2YWwgY29udGFpbmVyID0gYmluZGluZy5yb290IGFzPyBWaWV3R3JvdXAgPzogcmV0dXJuCiAgICAgICAgY29udGFpbmVyLnJlbW92ZUFsbFZpZXdzKCkKICAgICAgICB2YWwgY3YgPSBDb21wb3NlVmlldyh0aGlzKS5hcHBseSB7CiAgICAgICAgICAgIHNldFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5KFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5LkRpc3Bvc2VPblZpZXdUcmVlTGlmZWN5Y2xlRGVzdHJveWVkKQogICAgICAgICAgICBsYXlvdXRQYXJhbXMgPSBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zKAogICAgICAgICAgICAgICAgVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQsCiAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVAogICAgICAgICAgICApCiAgICAgICAgICAgIHNldENvbnRlbnQgewogICAgICAgICAgICAgICAgUzNDb250YWluZXJNYW5hZ2VTY3JlZW4oCiAgICAgICAgICAgICAgICAgICAgY29udGFpbmVycyA9IGNvbnRhaW5lcnNTdGF0ZS52YWx1ZSwKICAgICAgICAgICAgICAgICAgICBvbkJhY2sgPSB7IGZpbmlzaCgpIH0sCiAgICAgICAgICAgICAgICAgICAgb25BZGQgPSB7IHNob3dFZGl0RGlhbG9nKG51bGwpIH0sCiAgICAgICAgICAgICAgICAgICAgb25JdGVtQ2xpY2sgPSB7IHNob3dFZGl0RGlhbG9nKGl0KSB9LAogICAgICAgICAgICAgICAgICAgIG9uTW9yZUFjdGlvbnMgPSA6OmNvbnRhaW5lckFjdGlvbnMKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBjb250YWluZXIuYWRkVmlldyhjdikKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWxvYWQoKSB7CiAgICAgICAgY29udGFpbmVyc1N0YXRlLnZhbHVlID0gQXBwQ2xvdWRTdG9yYWdlLmxpc3RDb250YWluZXJzKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG93RWRpdERpYWxvZyhpdGVtOiBTM0NvbnRhaW5lcj8gPSBudWxsKSB7CiAgICAgICAgc2hvd0NvbXBvc2VUZXh0Rm9ybURpYWxvZ1dpdGhDaGVja3MoCiAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKGlmIChpdGVtID09IG51bGwpIFIuc3RyaW5nLnMzX2NvbnRhaW5lcl9hZGQgZWxzZSBSLnN0cmluZy5zM19jb250YWluZXJfZWRpdCksCiAgICAgICAgICAgIGxhYmVscyA9IGxpc3RPZigKICAgICAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5zM19jb250YWluZXJfbmFtZSksCiAgICAgICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuczNfZW5kcG9pbnQpLAogICAgICAgICAgICAgICAgZ2V0U3RyaW5nKFIuc3RyaW5nLnMzX2J1Y2tldCksCiAgICAgICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuczNfYWNjZXNzX2tleSksCiAgICAgICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuczNfc2VjcmV0X2tleSksCiAgICAgICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuczNfY29udGFpbmVyX2NhcGFjaXR5X2diKSwKICAgICAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5zM19wcmVmaXgpLAogICAgICAgICAgICAgICAgZ2V0U3RyaW5nKFIuc3RyaW5nLnMzX3JlZ2lvbiksCiAgICAgICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuczNfc2Vzc2lvbl90b2tlbikKICAgICAgICAgICAgKSwKICAgICAgICAgICAgaW5pdGlhbFZhbHVlcyA9IGxpc3RPZigKICAgICAgICAgICAgICAgIGl0ZW0/Lm5hbWUub3JFbXB0eSgpLAogICAgICAgICAgICAgICAgaXRlbT8uZW5kcG9pbnQub3JFbXB0eSgpLAogICAgICAgICAgICAgICAgaXRlbT8uYnVja2V0Lm9yRW1wdHkoKSwKICAgICAgICAgICAgICAgIGl0ZW0/LmFjY2Vzc0tleS5vckVtcHR5KCksCiAgICAgICAgICAgICAgICBpdGVtPy5zZWNyZXRLZXkub3JFbXB0eSgpLAogICAgICAgICAgICAgICAgY2FwYWNpdHlNYlRvR2JUZXh0KGl0ZW0/LmNhcGFjaXR5TWIgPzogREVGQVVMVF9DQVBBQ0lUWV9NQiksCiAgICAgICAgICAgICAgICBpdGVtPy5wcmVmaXggPzogImxlZ2FkbyIsCiAgICAgICAgICAgICAgICBpdGVtPy5yZWdpb24gPzogImF1dG8iLAogICAgICAgICAgICAgICAgaXRlbT8uc2Vzc2lvblRva2VuLm9yRW1wdHkoKQogICAgICAgICAgICApLAogICAgICAgICAgICBwYXNzd29yZEZpZWxkcyA9IHNldE9mKEZJRUxEX1NFQ1JFVF9LRVksIEZJRUxEX1NFU1NJT05fVE9LRU4pLAogICAgICAgICAgICBjaGVja2JveExhYmVscyA9IGxpc3RPZigKICAgICAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5zM19jb250YWluZXJfZW5hYmxlZCksCiAgICAgICAgICAgICAgICBnZXRTdHJpbmcoUi5zdHJpbmcuczNfcGF0aF9zdHlsZSkKICAgICAgICAgICAgKSwKICAgICAgICAgICAgY2hlY2tlZEluZGljZXMgPSBsaXN0T2ZOb3ROdWxsKAogICAgICAgICAgICAgICAgaWYgKGl0ZW0/LmVuYWJsZWQgPzogdHJ1ZSkgQ0hFQ0tfRU5BQkxFRCBlbHNlIG51bGwsCiAgICAgICAgICAgICAgICBpZiAoaXRlbT8ucGF0aFN0eWxlID86IHRydWUpIENIRUNLX1BBVEhfU1RZTEUgZWxzZSBudWxsCiAgICAgICAgICAgICkudG9TZXQoKSwKICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IHsgdmFsdWVzLCBjaGVja3MgLT4KICAgICAgICAgICAgICAgIHNhdmVEaWFsb2dJdGVtKGl0ZW0sIHZhbHVlcywgY2hlY2tzKT8ubGV0IHsgc2F2ZWQgLT4KICAgICAgICAgICAgICAgICAgICBpZiAoaXRlbSA9PSBudWxsKSByZWZyZXNoQ2FwYWNpdHkoc2F2ZWQsIHNob3dXYWl0ID0gZmFsc2UpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2F2ZURpYWxvZ0l0ZW0oCiAgICAgICAgb2xkSXRlbTogUzNDb250YWluZXI/LAogICAgICAgIGZpZWxkczogTGlzdDxTdHJpbmc+LAogICAgICAgIGNoZWNrczogQm9vbGVhbkFycmF5CiAgICApOiBTM0NvbnRhaW5lcj8gewogICAgICAgIHZhbCBwYXRoU3R5bGUgPSBjaGVja3MuY2hlY2tlZEF0KENIRUNLX1BBVEhfU1RZTEUsIGRlZmF1bHQgPSB0cnVlKQogICAgICAgIHZhbCBwYXJzZWQgPSBTM0NvbmZpZy5wYXJzZUFkZHJlc3MoCiAgICAgICAgICAgIGZpZWxkcy5maWVsZEF0KEZJRUxEX0VORFBPSU5UKSwKICAgICAgICAgICAgZmllbGRzLmZpZWxkQXQoRklFTERfQlVDS0VUKSwKICAgICAgICAgICAgZmllbGRzLmZpZWxkQXQoRklFTERfUkVHSU9OKSwKICAgICAgICAgICAgcGF0aFN0eWxlCiAgICAgICAgKQogICAgICAgIHZhbCBjYXBhY2l0eU1iID0gZ2JUZXh0VG9DYXBhY2l0eU1iKGZpZWxkcy5maWVsZEF0KEZJRUxEX0NBUEFDSVRZKSkKICAgICAgICB2YWwgdXNlZEJ5dGVzID0gb2xkSXRlbT8udXNlZEJ5dGVzPy5jb2VyY2VBdExlYXN0KDBMKSA/OiAwTAogICAgICAgIGlmIChwYXJzZWQuZW5kcG9pbnQuaXNCbGFuaygpIHx8IHBhcnNlZC5idWNrZXQuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHRvYXN0T25VaShSLnN0cmluZy5zM19jb250YWluZXJfZW5kcG9pbnRfYnVja2V0X3JlcXVpcmVkKQogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgICBpZiAoZmllbGRzLmZpZWxkQXQoRklFTERfQUNDRVNTX0tFWSkuaXNCbGFuaygpCiAgICAgICAgICAgIHx8IGZpZWxkcy5maWVsZEF0KEZJRUxEX1NFQ1JFVF9LRVkpLmlzQmxhbmsoKQogICAgICAgICkgewogICAgICAgICAgICB0b2FzdE9uVWkoUi5zdHJpbmcuczNfY29udGFpbmVyX2tleV9yZXF1aXJlZCkKICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICB9CiAgICAgICAgdmFsIG5ld0l0ZW0gPSBTM0NvbnRhaW5lcigKICAgICAgICAgICAgaWQgPSBvbGRJdGVtPy5pZCA/OiBTM0NvbnRhaW5lci5uZXdJZCgpLAogICAgICAgICAgICBuYW1lID0gZmllbGRzLmZpZWxkQXQoRklFTERfTkFNRSkudHJpbSgpLmlmQmxhbmsgeyBwYXJzZWQuYnVja2V0IH0sCiAgICAgICAgICAgIGVuZHBvaW50ID0gcGFyc2VkLmVuZHBvaW50LAogICAgICAgICAgICBidWNrZXQgPSBwYXJzZWQuYnVja2V0LAogICAgICAgICAgICBwcmVmaXggPSBmaWVsZHMuZmllbGRBdChGSUVMRF9QUkVGSVgpLnRyaW0oKS5pZkJsYW5rIHsgImxlZ2FkbyIgfSwKICAgICAgICAgICAgcmVnaW9uID0gcGFyc2VkLnJlZ2lvbi5pZkJsYW5rIHsgImF1dG8iIH0sCiAgICAgICAgICAgIGFjY2Vzc0tleSA9IGZpZWxkcy5maWVsZEF0KEZJRUxEX0FDQ0VTU19LRVkpLnRyaW0oKSwKICAgICAgICAgICAgc2VjcmV0S2V5ID0gZmllbGRzLmZpZWxkQXQoRklFTERfU0VDUkVUX0tFWSkudHJpbSgpLAogICAgICAgICAgICBzZXNzaW9uVG9rZW4gPSBmaWVsZHMuZmllbGRBdChGSUVMRF9TRVNTSU9OX1RPS0VOKS50cmltKCkuaWZCbGFuayB7IG51bGwgfSwKICAgICAgICAgICAgcGF0aFN0eWxlID0gcGFyc2VkLnBhdGhTdHlsZSwKICAgICAgICAgICAgY2FwYWNpdHlNYiA9IGNhcGFjaXR5TWIsCiAgICAgICAgICAgIHVzZWRCeXRlcyA9IGlmIChjYXBhY2l0eU1iID4gMCkgdXNlZEJ5dGVzLmNvZXJjZUF0TW9zdChtYlRvQnl0ZXMoY2FwYWNpdHlNYikpIGVsc2UgdXNlZEJ5dGVzLAogICAgICAgICAgICBsYXN0UmVmcmVzaFRpbWUgPSBvbGRJdGVtPy5sYXN0UmVmcmVzaFRpbWUgPzogMEwsCiAgICAgICAgICAgIGlzRnVsbCA9IGNhcGFjaXR5TWIgPiAwICYmIHVzZWRCeXRlcyA+PSBtYlRvQnl0ZXMoY2FwYWNpdHlNYiksCiAgICAgICAgICAgIGVuYWJsZWQgPSBjaGVja3MuY2hlY2tlZEF0KENIRUNLX0VOQUJMRUQsIGRlZmF1bHQgPSB0cnVlKQogICAgICAgICkKICAgICAgICBBcHBDbG91ZFN0b3JhZ2UuYWRkQ29udGFpbmVyKG5ld0l0ZW0pCiAgICAgICAgaWYgKEFwcENsb3VkU3RvcmFnZS5zZWxlY3RlZENvbnRhaW5lcihTM0NvbnRhaW5lclNjb3BlLkRFRkFVTFQpID09IG51bGwpIHsKICAgICAgICAgICAgQXBwQ2xvdWRTdG9yYWdlLnNlbGVjdENvbnRhaW5lcihTM0NvbnRhaW5lclNjb3BlLkRFRkFVTFQsIG5ld0l0ZW0uaWQpCiAgICAgICAgfQogICAgICAgIHJlbG9hZCgpCiAgICAgICAgcmV0dXJuIG5ld0l0ZW0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjb250YWluZXJBY3Rpb25zKGl0ZW06IFMzQ29udGFpbmVyKTogTGlzdDxBcHBNYW5hZ2VtZW50TWVudUFjdGlvbj4gewogICAgICAgIHZhbCBhY3Rpb25zID0gbGlzdE9mKAogICAgICAgICAgICBBY3Rpb24uRURJVCwKICAgICAgICAgICAgQWN0aW9uLlRFU1QsCiAgICAgICAgICAgIEFjdGlvbi5SRUZSRVNILAogICAgICAgICAgICBBY3Rpb24uU0VUX0RFRkFVTFQsCiAgICAgICAgICAgIGlmIChpdGVtLmVuYWJsZWQpIEFjdGlvbi5ESVNBQkxFIGVsc2UgQWN0aW9uLkVOQUJMRSwKICAgICAgICAgICAgQWN0aW9uLkRFTEVURQogICAgICAgICkKICAgICAgICByZXR1cm4gYWN0aW9ucy5tYXAgeyBhY3Rpb24gLT4KICAgICAgICAgICAgQXBwTWFuYWdlbWVudE1lbnVBY3Rpb24oCiAgICAgICAgICAgICAgICB0ZXh0ID0gZ2V0U3RyaW5nKGFjdGlvbi50aXRsZVJlcyksCiAgICAgICAgICAgICAgICBkYW5nZXIgPSBhY3Rpb24gPT0gQWN0aW9uLkRFTEVURQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIHdoZW4gKGFjdGlvbikgewogICAgICAgICAgICAgICAgICAgIEFjdGlvbi5FRElUIC0+IHNob3dFZGl0RGlhbG9nKGl0ZW0pCiAgICAgICAgICAgICAgICAgICAgQWN0aW9uLlRFU1QgLT4gdGVzdENvbm5lY3Rpb24oaXRlbSkKICAgICAgICAgICAgICAgICAgICBBY3Rpb24uUkVGUkVTSCAtPiByZWZyZXNoQ2FwYWNpdHkoaXRlbSkKICAgICAgICAgICAgICAgICAgICBBY3Rpb24uU0VUX0RFRkFVTFQgLT4gewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoIWl0ZW0uZW5hYmxlZCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLnMzX2NvbnRhaW5lcl9kaXNhYmxlZCkKICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEFwcENsb3VkU3RvcmFnZS5zZWxlY3RDb250YWluZXIoUzNDb250YWluZXJTY29wZS5ERUZBVUxULCBpdGVtLmlkKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLnMzX2NvbnRhaW5lcl9zZXRfZGVmYXVsdF9zdWNjZXNzKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVsb2FkKCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBBY3Rpb24uRU5BQkxFIC0+IHVwZGF0ZUl0ZW0oaXRlbS5jb3B5KGVuYWJsZWQgPSB0cnVlLCBpc0Z1bGwgPSBmYWxzZSkpCiAgICAgICAgICAgICAgICAgICAgQWN0aW9uLkRJU0FCTEUgLT4gdXBkYXRlSXRlbShpdGVtLmNvcHkoZW5hYmxlZCA9IGZhbHNlKSkKICAgICAgICAgICAgICAgICAgICBBY3Rpb24uREVMRVRFIC0+IGNvbmZpcm1EZWxldGUoaXRlbSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cGRhdGVJdGVtKGl0ZW06IFMzQ29udGFpbmVyKSB7CiAgICAgICAgQXBwQ2xvdWRTdG9yYWdlLnVwZGF0ZUNvbnRhaW5lcihpdGVtKQogICAgICAgIHJlbG9hZCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29uZmlybURlbGV0ZShpdGVtOiBTM0NvbnRhaW5lcikgewogICAgICAgIHNob3dDb21wb3NlQ29uZmlybURpYWxvZygKICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuczNfY29udGFpbmVyX2RlbGV0ZSksCiAgICAgICAgICAgIG1lc3NhZ2UgPSBnZXRTdHJpbmcoCiAgICAgICAgICAgICAgICBSLnN0cmluZy5zM19jb250YWluZXJfZGVsZXRlX2NvbmZpcm0sCiAgICAgICAgICAgICAgICBBcHBDbG91ZFN0b3JhZ2UuY29udGFpbmVyRGlzcGxheUxhYmVsKGl0ZW0pCiAgICAgICAgICAgICksCiAgICAgICAgICAgIHBvc2l0aXZlVGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5kZWxldGUpLAogICAgICAgICAgICBuZWdhdGl2ZVRleHQgPSBnZXRTdHJpbmcoUi5zdHJpbmcuY2FuY2VsKSwKICAgICAgICAgICAgZGFuZ2VyUG9zaXRpdmUgPSB0cnVlLAogICAgICAgICAgICBvblBvc2l0aXZlID0gewogICAgICAgICAgICAgICAgQXBwQ2xvdWRTdG9yYWdlLmRlbGV0ZUNvbnRhaW5lcihpdGVtLmlkKQogICAgICAgICAgICAgICAgcmVsb2FkKCkKICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB0ZXN0Q29ubmVjdGlvbihpdGVtOiBTM0NvbnRhaW5lcikgewogICAgICAgIHdhaXREaWFsb2cuc2V0VGV4dChSLnN0cmluZy5sb2FkaW5nKQogICAgICAgIHdhaXREaWFsb2cuc2hvdygpCiAgICAgICAgbGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgICAgICAgICBTM0Nsb3VkU3RvcmFnZUJhY2tlbmQoUzNDb250YWluZXJTY29wZS5ERUZBVUxULCBpdGVtLmlkKS5jaGVjaygpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgICAgIHRvYXN0T25VaShSLnN0cmluZy5zM19jb250YWluZXJfdGVzdF9zdWNjZXNzKQogICAgICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgICAgICB0b2FzdE9uVWkoZ2V0U3RyaW5nKFIuc3RyaW5nLnMzX2NvbnRhaW5lcl90ZXN0X2ZhaWxlZCwgaXQubG9jYWxpemVkTWVzc2FnZS5vckVtcHR5KCkpKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHdhaXREaWFsb2cuZGlzbWlzcygpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlZnJlc2hDYXBhY2l0eShpdGVtOiBTM0NvbnRhaW5lciwgc2hvd1dhaXQ6IEJvb2xlYW4gPSB0cnVlKSB7CiAgICAgICAgaWYgKHNob3dXYWl0KSB7CiAgICAgICAgICAgIHdhaXREaWFsb2cuc2V0VGV4dChSLnN0cmluZy5sb2FkaW5nKQogICAgICAgICAgICB3YWl0RGlhbG9nLnNob3coKQogICAgICAgIH0KICAgICAgICBsaWZlY3ljbGVTY29wZS5sYXVuY2ggewogICAgICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgeyBBcHBDbG91ZFN0b3JhZ2UucmVmcmVzaFVzYWdlKGl0ZW0uaWQpIH0KICAgICAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLnMzX2NvbnRhaW5lcl9jYXBhY2l0eV9yZWZyZXNoZWQpCiAgICAgICAgICAgICAgICByZWxvYWQoKQogICAgICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgICAgICB0b2FzdE9uVWkoaXQubG9jYWxpemVkTWVzc2FnZS5vckVtcHR5KCkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHNob3dXYWl0KSB3YWl0RGlhbG9nLmRpc21pc3MoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGVudW0gY2xhc3MgQWN0aW9uKHZhbCB0aXRsZVJlczogSW50KSB7CiAgICAgICAgRURJVChSLnN0cmluZy5zM19jb250YWluZXJfZWRpdCksCiAgICAgICAgVEVTVChSLnN0cmluZy5zM19jb250YWluZXJfdGVzdCksCiAgICAgICAgUkVGUkVTSChSLnN0cmluZy5zM19jb250YWluZXJfcmVmcmVzaF9jYXBhY2l0eSksCiAgICAgICAgU0VUX0RFRkFVTFQoUi5zdHJpbmcuczNfY29udGFpbmVyX3NldF9kZWZhdWx0KSwKICAgICAgICBFTkFCTEUoUi5zdHJpbmcuczNfY29udGFpbmVyX2VuYWJsZSksCiAgICAgICAgRElTQUJMRShSLnN0cmluZy5zM19jb250YWluZXJfZGlzYWJsZSksCiAgICAgICAgREVMRVRFKFIuc3RyaW5nLnMzX2NvbnRhaW5lcl9kZWxldGUpCiAgICB9CgogICAgaW50ZXJuYWwgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIERFRkFVTFRfQ0FQQUNJVFlfTUIgPSA1TCAqIDEwMjRMCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgRklFTERfTkFNRSA9IDAKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBGSUVMRF9FTkRQT0lOVCA9IDEKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBGSUVMRF9CVUNLRVQgPSAyCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgRklFTERfQUNDRVNTX0tFWSA9IDMKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBGSUVMRF9TRUNSRVRfS0VZID0gNAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEZJRUxEX0NBUEFDSVRZID0gNQogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEZJRUxEX1BSRUZJWCA9IDYKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBGSUVMRF9SRUdJT04gPSA3CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgRklFTERfU0VTU0lPTl9UT0tFTiA9IDgKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBDSEVDS19FTkFCTEVEID0gMAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIENIRUNLX1BBVEhfU1RZTEUgPSAxCgogICAgICAgIHByaXZhdGUgZnVuIExpc3Q8U3RyaW5nPi5maWVsZEF0KGluZGV4OiBJbnQpOiBTdHJpbmcgPSBnZXRPck51bGwoaW5kZXgpLm9yRW1wdHkoKQoKICAgICAgICBwcml2YXRlIGZ1biBCb29sZWFuQXJyYXkuY2hlY2tlZEF0KGluZGV4OiBJbnQsIGRlZmF1bHQ6IEJvb2xlYW4pOiBCb29sZWFuIHsKICAgICAgICAgICAgcmV0dXJuIGlmIChpbmRleCBpbiBpbmRpY2VzKSB0aGlzW2luZGV4XSBlbHNlIGRlZmF1bHQKICAgICAgICB9CgogICAgICAgIGludGVybmFsIGZ1biBtYlRvQnl0ZXModmFsdWU6IExvbmcpOiBMb25nID0gdmFsdWUuY29lcmNlQXRMZWFzdCgwTCkgKiAxMDI0TCAqIDEwMjRMCiAgICAgICAgcHJpdmF0ZSBmdW4gZ2JUZXh0VG9DYXBhY2l0eU1iKHZhbHVlOiBTdHJpbmcpOiBMb25nIHsKICAgICAgICAgICAgdmFsIGdiID0gdmFsdWUudHJpbSgpLnRvRG91YmxlT3JOdWxsKCkgPzogcmV0dXJuIDBMCiAgICAgICAgICAgIGlmIChnYiA8PSAwLjApIHJldHVybiAwTAogICAgICAgICAgICByZXR1cm4gbWF4KGNlaWwoZ2IgKiAxMDI0LjApLnRvTG9uZygpLCAxTCkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGNhcGFjaXR5TWJUb0diVGV4dCh2YWx1ZTogTG9uZyk6IFN0cmluZyB7CiAgICAgICAgICAgIGlmICh2YWx1ZSA8PSAwTCkgcmV0dXJuICIiCiAgICAgICAgICAgIHZhbCBnYiA9IHZhbHVlIC8gMTAyNC4wCiAgICAgICAgICAgIHJldHVybiBpZiAodmFsdWUgJSAxMDI0TCA9PSAwTCkgewogICAgICAgICAgICAgICAgKHZhbHVlIC8gMTAyNEwpLnRvU3RyaW5nKCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIFN0cmluZy5mb3JtYXQoTG9jYWxlLlVTLCAiJS4yZiIsIGdiKS50cmltRW5kKCcwJykudHJpbUVuZCgnLicpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGludGVybmFsIGZ1biBmb3JtYXRCeXRlcyh2YWx1ZTogTG9uZyk6IFN0cmluZyB7CiAgICAgICAgICAgIHZhbCBieXRlcyA9IHZhbHVlLmNvZXJjZUF0TGVhc3QoMEwpLnRvRG91YmxlKCkKICAgICAgICAgICAgdmFsIGdiID0gYnl0ZXMgLyAxMDI0LjAgLyAxMDI0LjAgLyAxMDI0LjAKICAgICAgICAgICAgcmV0dXJuIGlmIChnYiA+PSAxLjApIHsKICAgICAgICAgICAgICAgICIke2Zvcm1hdERlY2ltYWwoZ2IpfSBHQiIKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHZhbCBtYiA9IGJ5dGVzIC8gMTAyNC4wIC8gMTAyNC4wCiAgICAgICAgICAgICAgICAiJHttYXgobWIudG9Mb25nKCksIDBMKX0gTUIiCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGZvcm1hdERlY2ltYWwodmFsdWU6IERvdWJsZSk6IFN0cmluZyB7CiAgICAgICAgICAgIHJldHVybiBTdHJpbmcuZm9ybWF0KExvY2FsZS5VUywgIiUuMmYiLCB2YWx1ZSkudHJpbUVuZCgnMCcpLnRyaW1FbmQoJy4nKQogICAgICAgIH0KCiAgICB9Cn0K
+package io.legado.app.ui.config
+
+import android.os.Bundle
+import android.view.ViewGroup
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.BaseActivity
+import io.legado.app.databinding.ActivityS3ContainerManageBinding
+import io.legado.app.help.AppCloudStorage
+import io.legado.app.lib.cloud.S3CloudStorageBackend
+import io.legado.app.lib.cloud.S3Config
+import io.legado.app.lib.cloud.S3Container
+import io.legado.app.lib.cloud.S3ContainerScope
+import io.legado.app.ui.widget.compose.AppManagementMenuAction
+import io.legado.app.ui.widget.compose.showComposeConfirmDialog
+import io.legado.app.ui.widget.compose.showComposeTextFormDialogWithChecks
+import io.legado.app.ui.widget.dialog.WaitDialog
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.util.Locale
+import kotlin.math.ceil
+import kotlin.math.max
+
+class S3ContainerManageActivity : BaseActivity<ActivityS3ContainerManageBinding>() {
+
+    override val binding by viewBinding(ActivityS3ContainerManageBinding::inflate)
+
+    private val containersState = mutableStateOf<List<S3Container>>(emptyList())
+    private val waitDialog by lazy { WaitDialog(this) }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        initComposeContent()
+        reload()
+    }
+
+    override fun onDestroy() {
+        super.onDestroy()
+        waitDialog.dismiss()
+    }
+
+    private fun initComposeContent() {
+        val container = binding.root as? ViewGroup ?: return
+        container.removeAllViews()
+        val cv = ComposeView(this).apply {
+            setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+            layoutParams = ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.MATCH_PARENT
+            )
+            setContent {
+                S3ContainerManageScreen(
+                    containers = containersState.value,
+                    onBack = { finish() },
+                    onAdd = { showEditDialog(null) },
+                    onItemClick = { showEditDialog(it) },
+                    onMoreActions = ::containerActions
+                )
+            }
+        }
+        container.addView(cv)
+    }
+
+    private fun reload() {
+        containersState.value = AppCloudStorage.listContainers()
+    }
+
+    private fun showEditDialog(item: S3Container? = null) {
+        showComposeTextFormDialogWithChecks(
+            title = getString(if (item == null) R.string.s3_container_add else R.string.s3_container_edit),
+            labels = listOf(
+                getString(R.string.s3_container_name),
+                getString(R.string.s3_endpoint),
+                getString(R.string.s3_bucket),
+                getString(R.string.s3_access_key),
+                getString(R.string.s3_secret_key),
+                getString(R.string.s3_container_capacity_gb),
+                getString(R.string.s3_prefix),
+                getString(R.string.s3_region),
+                getString(R.string.s3_session_token)
+            ),
+            initialValues = listOf(
+                item?.name.orEmpty(),
+                item?.endpoint.orEmpty(),
+                item?.bucket.orEmpty(),
+                item?.accessKey.orEmpty(),
+                item?.secretKey.orEmpty(),
+                capacityMbToGbText(item?.capacityMb ?: DEFAULT_CAPACITY_MB),
+                item?.prefix ?: "legado",
+                item?.region ?: "auto",
+                item?.sessionToken.orEmpty()
+            ),
+            passwordFields = setOf(FIELD_SECRET_KEY, FIELD_SESSION_TOKEN),
+            checkboxLabels = listOf(
+                getString(R.string.s3_container_enabled),
+                getString(R.string.s3_path_style)
+            ),
+            checkedIndices = listOfNotNull(
+                if (item?.enabled ?: true) CHECK_ENABLED else null,
+                if (item?.pathStyle ?: true) CHECK_PATH_STYLE else null
+            ).toSet(),
+            onPositive = { values, checks ->
+                saveDialogItem(item, values, checks)?.let { saved ->
+                    if (item == null) refreshCapacity(saved, showWait = false)
+                }
+            }
+        )
+    }
+
+    private fun saveDialogItem(
+        oldItem: S3Container?,
+        fields: List<String>,
+        checks: BooleanArray
+    ): S3Container? {
+        val pathStyle = checks.checkedAt(CHECK_PATH_STYLE, default = true)
+        val parsed = S3Config.parseAddress(
+            fields.fieldAt(FIELD_ENDPOINT),
+            fields.fieldAt(FIELD_BUCKET),
+            fields.fieldAt(FIELD_REGION),
+            pathStyle
+        )
+        val capacityMb = gbTextToCapacityMb(fields.fieldAt(FIELD_CAPACITY))
+        val usedBytes = oldItem?.usedBytes?.coerceAtLeast(0L) ?: 0L
+        if (parsed.endpoint.isBlank() || parsed.bucket.isBlank()) {
+            toastOnUi(R.string.s3_container_endpoint_bucket_required)
+            return null
+        }
+        if (fields.fieldAt(FIELD_ACCESS_KEY).isBlank()
+            || fields.fieldAt(FIELD_SECRET_KEY).isBlank()
+        ) {
+            toastOnUi(R.string.s3_container_key_required)
+            return null
+        }
+        val newItem = S3Container(
+            id = oldItem?.id ?: S3Container.newId(),
+            name = fields.fieldAt(FIELD_NAME).trim().ifBlank { parsed.bucket },
+            endpoint = parsed.endpoint,
+            bucket = parsed.bucket,
+            prefix = fields.fieldAt(FIELD_PREFIX).trim().ifBlank { "legado" },
+            region = parsed.region.ifBlank { "auto" },
+            accessKey = fields.fieldAt(FIELD_ACCESS_KEY).trim(),
+            secretKey = fields.fieldAt(FIELD_SECRET_KEY).trim(),
+            sessionToken = fields.fieldAt(FIELD_SESSION_TOKEN).trim().ifBlank { null },
+            pathStyle = parsed.pathStyle,
+            capacityMb = capacityMb,
+            usedBytes = if (capacityMb > 0) usedBytes.coerceAtMost(mbToBytes(capacityMb)) else usedBytes,
+            lastRefreshTime = oldItem?.lastRefreshTime ?: 0L,
+            isFull = capacityMb > 0 && usedBytes >= mbToBytes(capacityMb),
+            enabled = checks.checkedAt(CHECK_ENABLED, default = true)
+        )
+        AppCloudStorage.addContainer(newItem)
+        if (AppCloudStorage.selectedContainer(S3ContainerScope.DEFAULT) == null) {
+            AppCloudStorage.selectContainer(S3ContainerScope.DEFAULT, newItem.id)
+        }
+        reload()
+        return newItem
+    }
+
+    private fun containerActions(item: S3Container): List<AppManagementMenuAction> {
+        val actions = listOf(
+            Action.EDIT,
+            Action.TEST,
+            Action.REFRESH,
+            Action.SET_DEFAULT,
+            if (item.enabled) Action.DISABLE else Action.ENABLE,
+            Action.DELETE
+        )
+        return actions.map { action ->
+            AppManagementMenuAction(
+                text = getString(action.titleRes),
+                danger = action == Action.DELETE
+            ) {
+                when (action) {
+                    Action.EDIT -> showEditDialog(item)
+                    Action.TEST -> testConnection(item)
+                    Action.REFRESH -> refreshCapacity(item)
+                    Action.SET_DEFAULT -> {
+                        if (!item.enabled) {
+                            toastOnUi(R.string.s3_container_disabled)
+                        } else {
+                            AppCloudStorage.selectContainer(S3ContainerScope.DEFAULT, item.id)
+                            toastOnUi(R.string.s3_container_set_default_success)
+                            reload()
+                        }
+                    }
+                    Action.ENABLE -> updateItem(item.copy(enabled = true, isFull = false))
+                    Action.DISABLE -> updateItem(item.copy(enabled = false))
+                    Action.DELETE -> confirmDelete(item)
+                }
+            }
+        }
+    }
+
+    private fun updateItem(item: S3Container) {
+        AppCloudStorage.updateContainer(item)
+        reload()
+    }
+
+    private fun confirmDelete(item: S3Container) {
+        showComposeConfirmDialog(
+            title = getString(R.string.s3_container_delete),
+            message = getString(
+                R.string.s3_container_delete_confirm,
+                AppCloudStorage.containerDisplayLabel(item)
+            ),
+            positiveText = getString(R.string.delete),
+            negativeText = getString(R.string.cancel),
+            dangerPositive = true,
+            onPositive = {
+                AppCloudStorage.deleteContainer(item.id)
+                reload()
+            }
+        )
+    }
+
+    private fun testConnection(item: S3Container) {
+        waitDialog.setText(R.string.loading)
+        waitDialog.show()
+        lifecycleScope.launch {
+            runCatching {
+                withContext(Dispatchers.IO) {
+                    S3CloudStorageBackend(S3ContainerScope.DEFAULT, item.id).check()
+                }
+            }.onSuccess {
+                toastOnUi(R.string.s3_container_test_success)
+            }.onFailure {
+                toastOnUi(getString(R.string.s3_container_test_failed, it.localizedMessage.orEmpty()))
+            }
+            waitDialog.dismiss()
+        }
+    }
+
+    private fun refreshCapacity(item: S3Container, showWait: Boolean = true) {
+        if (showWait) {
+            waitDialog.setText(R.string.loading)
+            waitDialog.show()
+        }
+        lifecycleScope.launch {
+            runCatching {
+                withContext(Dispatchers.IO) { AppCloudStorage.refreshUsage(item.id) }
+            }.onSuccess {
+                toastOnUi(R.string.s3_container_capacity_refreshed)
+                reload()
+            }.onFailure {
+                toastOnUi(it.localizedMessage.orEmpty())
+            }
+            if (showWait) waitDialog.dismiss()
+        }
+    }
+
+    private enum class Action(val titleRes: Int) {
+        EDIT(R.string.s3_container_edit),
+        TEST(R.string.s3_container_test),
+        REFRESH(R.string.s3_container_refresh_capacity),
+        SET_DEFAULT(R.string.s3_container_set_default),
+        ENABLE(R.string.s3_container_enable),
+        DISABLE(R.string.s3_container_disable),
+        DELETE(R.string.s3_container_delete)
+    }
+
+    internal companion object {
+        const val DEFAULT_CAPACITY_MB = 5L * 1024L
+        private const val FIELD_NAME = 0
+        private const val FIELD_ENDPOINT = 1
+        private const val FIELD_BUCKET = 2
+        private const val FIELD_ACCESS_KEY = 3
+        private const val FIELD_SECRET_KEY = 4
+        private const val FIELD_CAPACITY = 5
+        private const val FIELD_PREFIX = 6
+        private const val FIELD_REGION = 7
+        private const val FIELD_SESSION_TOKEN = 8
+        private const val CHECK_ENABLED = 0
+        private const val CHECK_PATH_STYLE = 1
+
+        private fun List<String>.fieldAt(index: Int): String = getOrNull(index).orEmpty()
+
+        private fun BooleanArray.checkedAt(index: Int, default: Boolean): Boolean {
+            return if (index in indices) this[index] else default
+        }
+
+        internal fun mbToBytes(value: Long): Long = value.coerceAtLeast(0L) * 1024L * 1024L
+        private fun gbTextToCapacityMb(value: String): Long {
+            val gb = value.trim().toDoubleOrNull() ?: return 0L
+            if (gb <= 0.0) return 0L
+            return max(ceil(gb * 1024.0).toLong(), 1L)
+        }
+
+        private fun capacityMbToGbText(value: Long): String {
+            if (value <= 0L) return ""
+            val gb = value / 1024.0
+            return if (value % 1024L == 0L) {
+                (value / 1024L).toString()
+            } else {
+                String.format(Locale.US, "%.2f", gb).trimEnd('0').trimEnd('.')
+            }
+        }
+
+        internal fun formatBytes(value: Long): String {
+            val bytes = value.coerceAtLeast(0L).toDouble()
+            val gb = bytes / 1024.0 / 1024.0 / 1024.0
+            return if (gb >= 1.0) {
+                "${formatDecimal(gb)} GB"
+            } else {
+                val mb = bytes / 1024.0 / 1024.0
+                "${max(mb.toLong(), 0L)} MB"
+            }
+        }
+
+        private fun formatDecimal(value: Double): String {
+            return String.format(Locale.US, "%.2f", value).trimEnd('0').trimEnd('.')
+        }
+
+    }
+}

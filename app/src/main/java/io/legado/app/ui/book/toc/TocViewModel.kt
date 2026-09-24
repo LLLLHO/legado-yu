@@ -1,1 +1,110 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sudG9jCgoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBhbmRyb2lkLm5ldC5VcmkKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5NdXRhYmxlTGl2ZURhdGEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbi5Ob1N0YWNrVHJhY2VFeGNlcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuUmVhZEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLkxvY2FsQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5GaWxlRG9jCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuY3JlYXRlRmlsZUlmTm90RXhpc3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMub3Blbk91dHB1dFN0cmVhbQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMud3JpdGVUZXh0CgpjbGFzcyBUb2NWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKICAgIHZhciBib29rVXJsOiBTdHJpbmcgPSAiIgogICAgdmFyIGJvb2tEYXRhID0gTXV0YWJsZUxpdmVEYXRhPEJvb2s+KCkKCiAgICBmdW4gaW5pdEJvb2soYm9va1VybDogU3RyaW5nKSB7CiAgICAgICAgdGhpcy5ib29rVXJsID0gYm9va1VybAogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICBhcHBEYi5ib29rRGFvLmdldEJvb2soYm9va1VybCk/LmxldCB7CiAgICAgICAgICAgICAgICBib29rRGF0YS5wb3N0VmFsdWUoaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwQm9va1RvY1J1bGUoYm9vazogQm9vaywgY29tcGxldGU6IChUaHJvd2FibGU/KSAtPiBVbml0KSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGFwcERiLmJvb2tEYW8udXBkYXRlKGJvb2spCiAgICAgICAgICAgIExvY2FsQm9vay5nZXRDaGFwdGVyTGlzdChib29rKS5sZXQgewogICAgICAgICAgICAgICAgYXBwRGIuYm9va0NoYXB0ZXJEYW8uZGVsQnlCb29rKGJvb2suYm9va1VybCkKICAgICAgICAgICAgICAgIGFwcERiLmJvb2tDaGFwdGVyRGFvLmluc2VydCgqaXQudG9UeXBlZEFycmF5KCkpCiAgICAgICAgICAgICAgICBhcHBEYi5ib29rRGFvLnVwZGF0ZShib29rKQogICAgICAgICAgICAgICAgUmVhZEJvb2sub25DaGFwdGVyTGlzdFVwZGF0ZWQoYm9vaykKICAgICAgICAgICAgICAgIGJvb2tEYXRhLnBvc3RWYWx1ZShib29rKQogICAgICAgICAgICB9CiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICBjb21wbGV0ZS5pbnZva2UobnVsbCkKICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICBjb21wbGV0ZS5pbnZva2UoaXQpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biByZXZlcnNlVG9jKHN1Y2Nlc3M6IChib29rOiBCb29rKSAtPiBVbml0KSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIGJvb2tEYXRhLnZhbHVlPy5hcHBseSB7CiAgICAgICAgICAgICAgICBzZXRSZXZlcnNlVG9jKCFnZXRSZXZlcnNlVG9jKCkpCiAgICAgICAgICAgICAgICB2YWwgdG9jID0gYXBwRGIuYm9va0NoYXB0ZXJEYW8uZ2V0Q2hhcHRlckxpc3QoYm9va1VybCkKICAgICAgICAgICAgICAgIHZhbCBuZXdUb2MgPSB0b2MucmV2ZXJzZWQoKQogICAgICAgICAgICAgICAgbmV3VG9jLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGJvb2tDaGFwdGVyIC0+CiAgICAgICAgICAgICAgICAgICAgYm9va0NoYXB0ZXIuaW5kZXggPSBpbmRleAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgYXBwRGIuYm9va0NoYXB0ZXJEYW8uaW5zZXJ0KCpuZXdUb2MudG9UeXBlZEFycmF5KCkpCiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIGl0Py5sZXQoc3VjY2VzcykKICAgICAgICB9CiAgICB9CgogICAgZnVuIHNhdmVCb29rbWFyayh0cmVlVXJpOiBVcmkpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIGJvb2sgPSBib29rRGF0YS52YWx1ZQogICAgICAgICAgICAgICAgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLm5vX2Jvb2spKQogICAgICAgICAgICB2YWwgZmlsZU5hbWUgPSAiYm9va21hcmstJHtib29rLm5hbWV9ICR7Ym9vay5hdXRob3J9Lmpzb24iCiAgICAgICAgICAgIHZhbCBkb2MgPSBGaWxlRG9jLmZyb21VcmkodHJlZVVyaSwgdHJ1ZSkKICAgICAgICAgICAgZG9jLmNyZWF0ZUZpbGVJZk5vdEV4aXN0KGZpbGVOYW1lKS53cml0ZVRleHQoCiAgICAgICAgICAgICAgICBHU09OLnRvSnNvbigKICAgICAgICAgICAgICAgICAgICBhcHBEYi5ib29rbWFya0Rhby5nZXRCeUJvb2soYm9vay5uYW1lLCBib29rLmF1dGhvcikKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgKQogICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgIEFwcExvZy5wdXQoIuWvvOWHuuWksei0pVxuJHtpdC5sb2NhbGl6ZWRNZXNzYWdlfSIsIGl0LCB0cnVlKQogICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkoIuWvvOWHuuaIkOWKnyIpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzYXZlQm9va21hcmtNZCh0cmVlVXJpOiBVcmkpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIGJvb2sgPSBib29rRGF0YS52YWx1ZQogICAgICAgICAgICAgICAgPzogdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLm5vX2Jvb2spKQogICAgICAgICAgICB2YWwgZmlsZU5hbWUgPSAiYm9va21hcmstJHtib29rLm5hbWV9ICR7Ym9vay5hdXRob3J9Lm1kIgogICAgICAgICAgICB2YWwgdHJlZURvYyA9IEZpbGVEb2MuZnJvbVVyaSh0cmVlVXJpLCB0cnVlKQogICAgICAgICAgICB2YWwgZmlsZURvYyA9IHRyZWVEb2MuY3JlYXRlRmlsZUlmTm90RXhpc3QoZmlsZU5hbWUpCiAgICAgICAgICAgICAgICAub3Blbk91dHB1dFN0cmVhbSgpCiAgICAgICAgICAgICAgICAuZ2V0T3JUaHJvdygpCiAgICAgICAgICAgIGZpbGVEb2MudXNlIHsgb3V0cHV0U3RyZWFtIC0+CiAgICAgICAgICAgICAgICBvdXRwdXRTdHJlYW0ud3JpdGUoIiMjICR7Ym9vay5uYW1lfSAke2Jvb2suYXV0aG9yfVxuXG4iLnRvQnl0ZUFycmF5KCkpCiAgICAgICAgICAgICAgICBhcHBEYi5ib29rbWFya0Rhby5nZXRCeUJvb2soYm9vay5uYW1lLCBib29rLmF1dGhvcikuZm9yRWFjaCB7CiAgICAgICAgICAgICAgICAgICAgb3V0cHV0U3RyZWFtLndyaXRlKCIjIyMjICR7aXQuY2hhcHRlck5hbWV9XG5cbiIudG9CeXRlQXJyYXkoKSkKICAgICAgICAgICAgICAgICAgICBvdXRwdXRTdHJlYW0ud3JpdGUoIiMjIyMjIyDljp/mlodcbiAke2l0LmJvb2tUZXh0fVxuXG4iLnRvQnl0ZUFycmF5KCkpCiAgICAgICAgICAgICAgICAgICAgb3V0cHV0U3RyZWFtLndyaXRlKCIjIyMjIyMg5pGY6KaBXG4gJHtpdC5jb250ZW50fVxuXG4iLnRvQnl0ZUFycmF5KCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICBBcHBMb2cucHV0KCLlr7zlh7rlpLHotKVcbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iLCBpdCwgdHJ1ZSkKICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIGNvbnRleHQudG9hc3RPblVpKCLlr7zlh7rmiJDlip8iKQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.ui.book.toc
+
+
+import android.app.Application
+import android.net.Uri
+import androidx.lifecycle.MutableLiveData
+import io.legado.app.R
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Book
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.model.ReadBook
+import io.legado.app.model.localBook.LocalBook
+import io.legado.app.utils.FileDoc
+import io.legado.app.utils.GSON
+import io.legado.app.utils.createFileIfNotExist
+import io.legado.app.utils.openOutputStream
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.writeText
+
+class TocViewModel(application: Application) : BaseViewModel(application) {
+    var bookUrl: String = ""
+    var bookData = MutableLiveData<Book>()
+
+    fun initBook(bookUrl: String) {
+        this.bookUrl = bookUrl
+        execute {
+            appDb.bookDao.getBook(bookUrl)?.let {
+                bookData.postValue(it)
+            }
+        }
+    }
+
+    fun upBookTocRule(book: Book, complete: (Throwable?) -> Unit) {
+        execute {
+            appDb.bookDao.update(book)
+            LocalBook.getChapterList(book).let {
+                appDb.bookChapterDao.delByBook(book.bookUrl)
+                appDb.bookChapterDao.insert(*it.toTypedArray())
+                appDb.bookDao.update(book)
+                ReadBook.onChapterListUpdated(book)
+                bookData.postValue(book)
+            }
+        }.onSuccess {
+            complete.invoke(null)
+        }.onError {
+            complete.invoke(it)
+        }
+    }
+
+    fun reverseToc(success: (book: Book) -> Unit) {
+        execute {
+            bookData.value?.apply {
+                setReverseToc(!getReverseToc())
+                val toc = appDb.bookChapterDao.getChapterList(bookUrl)
+                val newToc = toc.reversed()
+                newToc.forEachIndexed { index, bookChapter ->
+                    bookChapter.index = index
+                }
+                appDb.bookChapterDao.insert(*newToc.toTypedArray())
+            }
+        }.onSuccess {
+            it?.let(success)
+        }
+    }
+
+    fun saveBookmark(treeUri: Uri) {
+        execute {
+            val book = bookData.value
+                ?: throw NoStackTraceException(context.getString(R.string.no_book))
+            val fileName = "bookmark-${book.name} ${book.author}.json"
+            val doc = FileDoc.fromUri(treeUri, true)
+            doc.createFileIfNotExist(fileName).writeText(
+                GSON.toJson(
+                    appDb.bookmarkDao.getByBook(book.name, book.author)
+                )
+            )
+        }.onError {
+            AppLog.put("导出失败\n${it.localizedMessage}", it, true)
+        }.onSuccess {
+            context.toastOnUi("导出成功")
+        }
+    }
+
+    fun saveBookmarkMd(treeUri: Uri) {
+        execute {
+            val book = bookData.value
+                ?: throw NoStackTraceException(context.getString(R.string.no_book))
+            val fileName = "bookmark-${book.name} ${book.author}.md"
+            val treeDoc = FileDoc.fromUri(treeUri, true)
+            val fileDoc = treeDoc.createFileIfNotExist(fileName)
+                .openOutputStream()
+                .getOrThrow()
+            fileDoc.use { outputStream ->
+                outputStream.write("## ${book.name} ${book.author}\n\n".toByteArray())
+                appDb.bookmarkDao.getByBook(book.name, book.author).forEach {
+                    outputStream.write("#### ${it.chapterName}\n\n".toByteArray())
+                    outputStream.write("###### 原文\n ${it.bookText}\n\n".toByteArray())
+                    outputStream.write("###### 摘要\n ${it.content}\n\n".toByteArray())
+                }
+            }
+        }.onError {
+            AppLog.put("导出失败\n${it.localizedMessage}", it, true)
+        }.onSuccess {
+            context.toastOnUi("导出成功")
+        }
+    }
+
+}

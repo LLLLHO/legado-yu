@@ -1,1 +1,95 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRGVsZXRlCmltcG9ydCBhbmRyb2lkeC5yb29tLkluc2VydAppbXBvcnQgYW5kcm9pZHgucm9vbS5PbkNvbmZsaWN0U3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LnJvb20uUXVlcnkKaW1wb3J0IGFuZHJvaWR4LnJvb20uVHJhbnNhY3Rpb24KaW1wb3J0IGFuZHJvaWR4LnJvb20uVXBkYXRlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXJhY3RlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFyYWN0ZXJSZWxhdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwoKQERhbwppbnRlcmZhY2UgQm9va0NoYXJhY3RlckRhbyB7CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGJvb2tfY2hhcmFjdGVycyBXSEVSRSBib29rVXJsID0gOmJvb2tVcmwgT1JERVIgQlkgcm9sZUxldmVsIERFU0MsIHNvcnRPcmRlciBBU0MsIGlkIEFTQyIpCiAgICBmdW4gZmxvd0NoYXJhY3RlcnMoYm9va1VybDogU3RyaW5nKTogRmxvdzxMaXN0PEJvb2tDaGFyYWN0ZXI+PgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBib29rX2NoYXJhY3RlcnMgV0hFUkUgYm9va1VybCA9IDpib29rVXJsIE9SREVSIEJZIHJvbGVMZXZlbCBERVNDLCBzb3J0T3JkZXIgQVNDLCBpZCBBU0MiKQogICAgZnVuIGNoYXJhY3RlcnMoYm9va1VybDogU3RyaW5nKTogTGlzdDxCb29rQ2hhcmFjdGVyPgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBib29rX2NoYXJhY3RlcnMgT1JERVIgQlkgYm9va1VybCBBU0MsIHJvbGVMZXZlbCBERVNDLCBzb3J0T3JkZXIgQVNDLCBpZCBBU0MiKQogICAgZnVuIGFsbENoYXJhY3RlcnMoKTogTGlzdDxCb29rQ2hhcmFjdGVyPgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBib29rX2NoYXJhY3RlcnMgV0hFUkUgaWQgPSA6aWQiKQogICAgZnVuIGdldENoYXJhY3RlcihpZDogTG9uZyk6IEJvb2tDaGFyYWN0ZXI/CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGJvb2tfY2hhcmFjdGVycyBXSEVSRSBib29rVXJsID0gOmJvb2tVcmwgQU5EIG5hbWUgPSA6bmFtZSBMSU1JVCAxIikKICAgIGZ1biBnZXRDaGFyYWN0ZXIoYm9va1VybDogU3RyaW5nLCBuYW1lOiBTdHJpbmcpOiBCb29rQ2hhcmFjdGVyPwoKICAgIEBRdWVyeSgiU0VMRUNUIE1BWChzb3J0T3JkZXIpIEZST00gYm9va19jaGFyYWN0ZXJzIFdIRVJFIGJvb2tVcmwgPSA6Ym9va1VybCIpCiAgICBmdW4gbWF4Q2hhcmFjdGVyT3JkZXIoYm9va1VybDogU3RyaW5nKTogSW50PwoKICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQogICAgZnVuIGluc2VydENoYXJhY3RlcihjaGFyYWN0ZXI6IEJvb2tDaGFyYWN0ZXIpOiBMb25nCgogICAgQFVwZGF0ZQogICAgZnVuIHVwZGF0ZUNoYXJhY3RlcihjaGFyYWN0ZXI6IEJvb2tDaGFyYWN0ZXIpCgogICAgQERlbGV0ZQogICAgZnVuIGRlbGV0ZUNoYXJhY3RlcihjaGFyYWN0ZXI6IEJvb2tDaGFyYWN0ZXIpCgogICAgQFF1ZXJ5KCJERUxFVEUgRlJPTSBib29rX2NoYXJhY3RlcnMgV0hFUkUgaWQgPSA6aWQiKQogICAgZnVuIGRlbGV0ZUNoYXJhY3RlckJ5SWQoaWQ6IExvbmcpCgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGJvb2tfY2hhcmFjdGVyX3JlbGF0aW9ucyBXSEVSRSBib29rVXJsID0gOmJvb2tVcmwgT1JERVIgQlkgc29ydE9yZGVyIEFTQywgaWQgQVNDIikKICAgIGZ1biBmbG93UmVsYXRpb25zKGJvb2tVcmw6IFN0cmluZyk6IEZsb3c8TGlzdDxCb29rQ2hhcmFjdGVyUmVsYXRpb24+PgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBib29rX2NoYXJhY3Rlcl9yZWxhdGlvbnMgV0hFUkUgYm9va1VybCA9IDpib29rVXJsIE9SREVSIEJZIHNvcnRPcmRlciBBU0MsIGlkIEFTQyIpCiAgICBmdW4gcmVsYXRpb25zKGJvb2tVcmw6IFN0cmluZyk6IExpc3Q8Qm9va0NoYXJhY3RlclJlbGF0aW9uPgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBib29rX2NoYXJhY3Rlcl9yZWxhdGlvbnMgT1JERVIgQlkgYm9va1VybCBBU0MsIHNvcnRPcmRlciBBU0MsIGlkIEFTQyIpCiAgICBmdW4gYWxsUmVsYXRpb25zKCk6IExpc3Q8Qm9va0NoYXJhY3RlclJlbGF0aW9uPgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBib29rX2NoYXJhY3Rlcl9yZWxhdGlvbnMgV0hFUkUgaWQgPSA6aWQiKQogICAgZnVuIGdldFJlbGF0aW9uKGlkOiBMb25nKTogQm9va0NoYXJhY3RlclJlbGF0aW9uPwoKICAgIEBRdWVyeSgKICAgICAgICAiIiIKICAgICAgICBTRUxFQ1QgKiBGUk9NIGJvb2tfY2hhcmFjdGVyX3JlbGF0aW9ucwogICAgICAgIFdIRVJFIGJvb2tVcmwgPSA6Ym9va1VybAogICAgICAgICAgQU5EIGZyb21DaGFyYWN0ZXJJZCA9IDpmcm9tQ2hhcmFjdGVySWQKICAgICAgICAgIEFORCB0b0NoYXJhY3RlcklkID0gOnRvQ2hhcmFjdGVySWQKICAgICAgICAgIEFORCByZWxhdGlvbk5hbWUgPSA6cmVsYXRpb25OYW1lCiAgICAgICAgTElNSVQgMQogICAgICAgICIiIgogICAgKQogICAgZnVuIGdldFJlbGF0aW9uKAogICAgICAgIGJvb2tVcmw6IFN0cmluZywKICAgICAgICBmcm9tQ2hhcmFjdGVySWQ6IExvbmcsCiAgICAgICAgdG9DaGFyYWN0ZXJJZDogTG9uZywKICAgICAgICByZWxhdGlvbk5hbWU6IFN0cmluZwogICAgKTogQm9va0NoYXJhY3RlclJlbGF0aW9uPwoKICAgIEBRdWVyeSgiU0VMRUNUIE1BWChzb3J0T3JkZXIpIEZST00gYm9va19jaGFyYWN0ZXJfcmVsYXRpb25zIFdIRVJFIGJvb2tVcmwgPSA6Ym9va1VybCIpCiAgICBmdW4gbWF4UmVsYXRpb25PcmRlcihib29rVXJsOiBTdHJpbmcpOiBJbnQ/CgogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LlJFUExBQ0UpCiAgICBmdW4gaW5zZXJ0UmVsYXRpb24ocmVsYXRpb246IEJvb2tDaGFyYWN0ZXJSZWxhdGlvbik6IExvbmcKCiAgICBAVXBkYXRlCiAgICBmdW4gdXBkYXRlUmVsYXRpb24ocmVsYXRpb246IEJvb2tDaGFyYWN0ZXJSZWxhdGlvbikKCiAgICBARGVsZXRlCiAgICBmdW4gZGVsZXRlUmVsYXRpb24ocmVsYXRpb246IEJvb2tDaGFyYWN0ZXJSZWxhdGlvbikKCiAgICBAUXVlcnkoIkRFTEVURSBGUk9NIGJvb2tfY2hhcmFjdGVyX3JlbGF0aW9ucyBXSEVSRSBpZCA9IDppZCIpCiAgICBmdW4gZGVsZXRlUmVsYXRpb25CeUlkKGlkOiBMb25nKQoKICAgIEBUcmFuc2FjdGlvbgogICAgZnVuIGRlbGV0ZUNoYXJhY3RlcldpdGhSZWxhdGlvbnMoY2hhcmFjdGVyOiBCb29rQ2hhcmFjdGVyKSB7CiAgICAgICAgZGVsZXRlQ2hhcmFjdGVyKGNoYXJhY3RlcikKICAgIH0KfQo=
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Delete
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import androidx.room.Transaction
+import androidx.room.Update
+import io.legado.app.data.entities.BookCharacter
+import io.legado.app.data.entities.BookCharacterRelation
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface BookCharacterDao {
+
+    @Query("SELECT * FROM book_characters WHERE bookUrl = :bookUrl ORDER BY roleLevel DESC, sortOrder ASC, id ASC")
+    fun flowCharacters(bookUrl: String): Flow<List<BookCharacter>>
+
+    @Query("SELECT * FROM book_characters WHERE bookUrl = :bookUrl ORDER BY roleLevel DESC, sortOrder ASC, id ASC")
+    fun characters(bookUrl: String): List<BookCharacter>
+
+    @Query("SELECT * FROM book_characters ORDER BY bookUrl ASC, roleLevel DESC, sortOrder ASC, id ASC")
+    fun allCharacters(): List<BookCharacter>
+
+    @Query("SELECT * FROM book_characters WHERE id = :id")
+    fun getCharacter(id: Long): BookCharacter?
+
+    @Query("SELECT * FROM book_characters WHERE bookUrl = :bookUrl AND name = :name LIMIT 1")
+    fun getCharacter(bookUrl: String, name: String): BookCharacter?
+
+    @Query("SELECT MAX(sortOrder) FROM book_characters WHERE bookUrl = :bookUrl")
+    fun maxCharacterOrder(bookUrl: String): Int?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insertCharacter(character: BookCharacter): Long
+
+    @Update
+    fun updateCharacter(character: BookCharacter)
+
+    @Delete
+    fun deleteCharacter(character: BookCharacter)
+
+    @Query("DELETE FROM book_characters WHERE id = :id")
+    fun deleteCharacterById(id: Long)
+
+    @Query("SELECT * FROM book_character_relations WHERE bookUrl = :bookUrl ORDER BY sortOrder ASC, id ASC")
+    fun flowRelations(bookUrl: String): Flow<List<BookCharacterRelation>>
+
+    @Query("SELECT * FROM book_character_relations WHERE bookUrl = :bookUrl ORDER BY sortOrder ASC, id ASC")
+    fun relations(bookUrl: String): List<BookCharacterRelation>
+
+    @Query("SELECT * FROM book_character_relations ORDER BY bookUrl ASC, sortOrder ASC, id ASC")
+    fun allRelations(): List<BookCharacterRelation>
+
+    @Query("SELECT * FROM book_character_relations WHERE id = :id")
+    fun getRelation(id: Long): BookCharacterRelation?
+
+    @Query(
+        """
+        SELECT * FROM book_character_relations
+        WHERE bookUrl = :bookUrl
+          AND fromCharacterId = :fromCharacterId
+          AND toCharacterId = :toCharacterId
+          AND relationName = :relationName
+        LIMIT 1
+        """
+    )
+    fun getRelation(
+        bookUrl: String,
+        fromCharacterId: Long,
+        toCharacterId: Long,
+        relationName: String
+    ): BookCharacterRelation?
+
+    @Query("SELECT MAX(sortOrder) FROM book_character_relations WHERE bookUrl = :bookUrl")
+    fun maxRelationOrder(bookUrl: String): Int?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insertRelation(relation: BookCharacterRelation): Long
+
+    @Update
+    fun updateRelation(relation: BookCharacterRelation)
+
+    @Delete
+    fun deleteRelation(relation: BookCharacterRelation)
+
+    @Query("DELETE FROM book_character_relations WHERE id = :id")
+    fun deleteRelationById(id: Long)
+
+    @Transaction
+    fun deleteCharacterWithRelations(character: BookCharacter) {
+        deleteCharacter(character)
+    }
+}

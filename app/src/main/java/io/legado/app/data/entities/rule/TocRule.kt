@@ -1,1 +1,34 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMucnVsZQoKaW1wb3J0IGFuZHJvaWQub3MuUGFyY2VsYWJsZQppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25EZXNlcmlhbGl6ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuSU5JVElBTF9HU09OCmltcG9ydCBrb3RsaW54LnBhcmNlbGl6ZS5QYXJjZWxpemUKCkBQYXJjZWxpemUKZGF0YSBjbGFzcyBUb2NSdWxlKAogICAgdmFyIHByZVVwZGF0ZUpzOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciBjaGFwdGVyTGlzdDogU3RyaW5nPyA9IG51bGwsCiAgICB2YXIgY2hhcHRlck5hbWU6IFN0cmluZz8gPSBudWxsLAogICAgdmFyIGNoYXB0ZXJVcmw6IFN0cmluZz8gPSBudWxsLAogICAgdmFyIGZvcm1hdEpzOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciBpc1ZvbHVtZTogU3RyaW5nPyA9IG51bGwsCiAgICB2YXIgaXNWaXA6IFN0cmluZz8gPSBudWxsLAogICAgdmFyIGlzUGF5OiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciB1cGRhdGVUaW1lOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciBuZXh0VG9jVXJsOiBTdHJpbmc/ID0gbnVsbAopIDogUGFyY2VsYWJsZSB7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CgogICAgICAgIHZhbCBqc29uRGVzZXJpYWxpemVyID0gSnNvbkRlc2VyaWFsaXplcjxUb2NSdWxlPz4geyBqc29uLCBfLCBfIC0+CiAgICAgICAgICAgIHdoZW4gewogICAgICAgICAgICAgICAganNvbi5pc0pzb25PYmplY3QgLT4gSU5JVElBTF9HU09OLmZyb21Kc29uKGpzb24sIFRvY1J1bGU6OmNsYXNzLmphdmEpCiAgICAgICAgICAgICAgICBqc29uLmlzSnNvblByaW1pdGl2ZSAtPiBJTklUSUFMX0dTT04uZnJvbUpzb24oanNvbi5hc1N0cmluZywgVG9jUnVsZTo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgIH0KCn0=
+package io.legado.app.data.entities.rule
+
+import android.os.Parcelable
+import com.google.gson.JsonDeserializer
+import io.legado.app.utils.INITIAL_GSON
+import kotlinx.parcelize.Parcelize
+
+@Parcelize
+data class TocRule(
+    var preUpdateJs: String? = null,
+    var chapterList: String? = null,
+    var chapterName: String? = null,
+    var chapterUrl: String? = null,
+    var formatJs: String? = null,
+    var isVolume: String? = null,
+    var isVip: String? = null,
+    var isPay: String? = null,
+    var updateTime: String? = null,
+    var nextTocUrl: String? = null
+) : Parcelable {
+
+    companion object {
+
+        val jsonDeserializer = JsonDeserializer<TocRule?> { json, _, _ ->
+            when {
+                json.isJsonObject -> INITIAL_GSON.fromJson(json, TocRule::class.java)
+                json.isJsonPrimitive -> INITIAL_GSON.fromJson(json.asString, TocRule::class.java)
+                else -> null
+            }
+        }
+
+    }
+
+}

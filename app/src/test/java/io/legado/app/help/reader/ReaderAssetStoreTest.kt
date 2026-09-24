@@ -1,1 +1,149 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyCgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkdzb24KaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlJ1bGUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CmltcG9ydCBvcmcuanVuaXQucnVsZXMuVGVtcG9yYXJ5Rm9sZGVyCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KCmNsYXNzIFJlYWRlckFzc2V0U3RvcmVUZXN0IHsKICAgIEBnZXQ6UnVsZSB2YWwgdGVtcG9yYXJ5ID0gVGVtcG9yYXJ5Rm9sZGVyKCkKICAgIHByaXZhdGUgZnVuIHN0b3JlKCkgPSBSZWFkZXJBc3NldFN0b3JlKHRlbXBvcmFyeS5uZXdGb2xkZXIoKSkKCiAgICBAVGVzdCBmdW4gaW1wb3J0c0J5Q29udGVudEFuZEtlZXBzUmVmZXJlbmNlc1N0YWJsZUFjcm9zc1JlbmFtZSgpIHsKICAgICAgICB2YWwgc3RvcmUgPSBzdG9yZSgpCiAgICAgICAgdmFsIGJ5dGVzID0gUmVhZGVyQXNzZXRGaXh0dXJlcy5wbmcoKQogICAgICAgIHZhbCBmaXJzdCA9IHN0b3JlLmltcG9ydChieXRlcy5pbnB1dFN0cmVhbSgpLCAi57qi6ImyLnBuZyIpCiAgICAgICAgdmFsIGR1cGxpY2F0ZSA9IHN0b3JlLmltcG9ydChieXRlcy5pbnB1dFN0cmVhbSgpLCAi5Y+m5LiA5Liq5ZCN5a2XLnBuZyIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGZpcnN0LCBkdXBsaWNhdGUpOyBhc3NlcnRFcXVhbHMoMSwgc3RvcmUubGlicmFyeSgpLmFzc2V0cy5zaXplKQogICAgICAgIHN0b3JlLnJlbmFtZShmaXJzdC5pZCwgIuaWsOWQjeensCIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGZpcnN0LmlkLCBzdG9yZS5saWJyYXJ5KCkuYXNzZXRzLnNpbmdsZSgpLmlkKQogICAgICAgIGFzc2VydEVxdWFscygi5paw5ZCN56ewIiwgUmVhZGVyQXNzZXRTdG9yZShzdG9yZS5kaXJlY3RvcnkpLmZpbmQoZmlyc3QuaWQpPy5uYW1lKQogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKGJ5dGVzLCBzdG9yZS52ZXJpZmllZEJ5dGVzKGZpcnN0LmlkKSkKICAgICAgICBhc3NlcnRGYWxzZShGaWxlKHN0b3JlLmRpcmVjdG9yeSwgImxpYnJhcnkuanNvbiIpLnJlYWRUZXh0KCkuY29udGFpbnMoImRhdGE6aW1hZ2UiKSkKICAgIH0KCiAgICBAVGVzdCBmdW4ganBlZ1RyYWlsZXJTdXJ2aXZlc0ltcG9ydERlZHVwbGljYXRpb25BbmRCYWNrdXAoKSB7CiAgICAgICAgdmFsIG9yaWdpbmFsID0gc3RvcmUoKQogICAgICAgIHZhbCBieXRlcyA9IFJlYWRlckFzc2V0Rml4dHVyZXMuanBlZygpICsgIlxuUGhvdG8gZWRpdG9yIG1ldGFkYXRhXG4iLnRvQnl0ZUFycmF5KCkKICAgICAgICB2YWwgYXNzZXQgPSBvcmlnaW5hbC5pbXBvcnQoYnl0ZXMuaW5wdXRTdHJlYW0oKSwgIuiDjOaZry5qcGVnIikKICAgICAgICBhc3NlcnRFcXVhbHMoImltYWdlL2pwZWciLCBhc3NldC5taW1lVHlwZSk7IGFzc2VydEVxdWFscygianBnIiwgYXNzZXQuZXh0ZW5zaW9uKQogICAgICAgIGFzc2VydEVxdWFscygyLCBhc3NldC53aWR0aCk7IGFzc2VydEVxdWFscygzLCBhc3NldC5oZWlnaHQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKFJlYWRlckFzc2V0U3RvcmUuc2hhMjU2KGJ5dGVzKSwgYXNzZXQuaWQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGFzc2V0LCBvcmlnaW5hbC5pbXBvcnQoYnl0ZXMuaW5wdXRTdHJlYW0oKSwgIuWJr+acrC5qcGciKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgb3JpZ2luYWwubGlicmFyeSgpLmFzc2V0cy5zaXplKQogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKGJ5dGVzLCBvcmlnaW5hbC52ZXJpZmllZEJ5dGVzKGFzc2V0LmlkKSkKICAgICAgICB2YWwgYmFja3VwID0gdGVtcG9yYXJ5Lm5ld0ZvbGRlcigpCiAgICAgICAgb3JpZ2luYWwuYmFja3VwVG8oYmFja3VwKQogICAgICAgIHZhbCByZXN0b3JlZCA9IHN0b3JlKCk7IHJlc3RvcmVkLnJlc3RvcmVGcm9tKGJhY2t1cCkKICAgICAgICBhc3NlcnRFcXVhbHMoYXNzZXQsIHJlc3RvcmVkLmZpbmQoYXNzZXQuaWQpKQogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKGJ5dGVzLCByZXN0b3JlZC52ZXJpZmllZEJ5dGVzKGFzc2V0LmlkKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gc2FtZU5hbWVEaWZmZXJlbnRDb250ZW50c1JlbWFpbkRpZmZlcmVudEFzc2V0cygpIHsKICAgICAgICB2YWwgc3RvcmUgPSBzdG9yZSgpCiAgICAgICAgdmFsIGEgPSBzdG9yZS5pbXBvcnQoUmVhZGVyQXNzZXRGaXh0dXJlcy5wbmcoMjU1KS5pbnB1dFN0cmVhbSgpLCAi5Zu+LnBuZyIpCiAgICAgICAgdmFsIGIgPSBzdG9yZS5pbXBvcnQoUmVhZGVyQXNzZXRGaXh0dXJlcy5wbmcoMTAwKS5pbnB1dFN0cmVhbSgpLCAi5Zu+LnBuZyIpCiAgICAgICAgYXNzZXJ0Tm90RXF1YWxzKGEuaWQsIGIuaWQpOyBhc3NlcnRFcXVhbHMoMiwgc3RvcmUubGlicmFyeSgpLmFzc2V0cy5zaXplKQogICAgfQoKICAgIEBUZXN0IGZ1biBleHRlbnNpb25Db21lc0Zyb21Db250ZW50QW5kTmFtZXNDYW5ub3RCZWNvbWVQYXRocygpIHsKICAgICAgICB2YWwgc3RvcmUgPSBzdG9yZSgpCiAgICAgICAgdmFsIGFzc2V0ID0gc3RvcmUuaW1wb3J0KFJlYWRlckFzc2V0Rml4dHVyZXMucG5nKCkuaW5wdXRTdHJlYW0oKSwgIi4uL3dyb25nLnR0ZiIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJpbWFnZSIsIGFzc2V0LmtpbmQpOyBhc3NlcnRFcXVhbHMoInBuZyIsIGFzc2V0LmV4dGVuc2lvbikKICAgICAgICBhc3NlcnRGYWxzZShhc3NldC5uYW1lLmNvbnRhaW5zKCcvJykpCiAgICAgICAgYXNzZXJ0TnVsbChzdG9yZS5maWxlKCIuLi8uLi9vdXRzaWRlIikpCiAgICB9CgogICAgQFRlc3QgZnVuIG1hbGZvcm1lZEFuZEhhc2hNaXNtYXRjaGVkSW1wb3J0c0xlYXZlTm9JbmRleE9yVGVtcG9yYXJ5RmlsZXMoKSB7CiAgICAgICAgdmFsIHN0b3JlID0gc3RvcmUoKQogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgc3RvcmUuaW1wb3J0KEJ5dGVBcnJheSgxMDApLmlucHV0U3RyZWFtKCksICJiYWQudHRmIikgfQogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgc3RvcmUuaW1wb3J0KFJlYWRlckFzc2V0Rml4dHVyZXMucG5nKCkuaW5wdXRTdHJlYW0oKSwgIndyb25nLnBuZyIsICJhIi5yZXBlYXQoNjQpKSB9CiAgICAgICAgYXNzZXJ0VHJ1ZShzdG9yZS5saWJyYXJ5KCkuYXNzZXRzLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnRUcnVlKEZpbGUoc3RvcmUuZGlyZWN0b3J5LCAiZmlsZXMiKS5saXN0RmlsZXMoKS5vckVtcHR5KCkuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0IGZ1biByZWltcG9ydFJlcGFpcnNDb3JydXB0RmlsZVdpdGhvdXRDaGFuZ2luZ05hbWVPcklkKCkgewogICAgICAgIHZhbCBzdG9yZSA9IHN0b3JlKCk7IHZhbCBieXRlcyA9IFJlYWRlckFzc2V0Rml4dHVyZXMucG5nKCkKICAgICAgICB2YWwgYXNzZXQgPSBzdG9yZS5pbXBvcnQoYnl0ZXMuaW5wdXRTdHJlYW0oKSwgIuWOn+WQjeensCIpCiAgICAgICAgdmFsIHJldmlzaW9uID0gc3RvcmUucmV2aXNpb24oKQogICAgICAgIHN0b3JlLmZpbGUoYXNzZXQuaWQpISEud3JpdGVCeXRlcyhieXRlcy5jb3B5T2YoKS5hcHBseSB7IHRoaXNbMjBdID0gNDIgfSkKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IHN0b3JlLnZlcmlmaWVkQnl0ZXMoYXNzZXQuaWQpIH0KICAgICAgICB2YWwgcmVwYWlyZWQgPSBzdG9yZS5pbXBvcnQoYnl0ZXMuaW5wdXRTdHJlYW0oKSwgIuaWsOaWh+S7tuWQjSIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGFzc2V0LCByZXBhaXJlZCk7IGFzc2VydE5vdEVxdWFscyhyZXZpc2lvbiwgc3RvcmUucmV2aXNpb24oKSkKICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhieXRlcywgc3RvcmUudmVyaWZpZWRCeXRlcyhhc3NldC5pZCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGJhY2t1cEluY2x1ZGVzSW1wb3J0ZWRCeXRlc0FuZEV4Y2x1ZGVzRGV2aWNlU3BlY2lmaWNHcmFudHMoKSB7CiAgICAgICAgdmFsIG9yaWdpbmFsID0gc3RvcmUoKQogICAgICAgIHZhbCBhc3NldCA9IG9yaWdpbmFsLmltcG9ydChSZWFkZXJBc3NldEZpeHR1cmVzLnBuZygpLmlucHV0U3RyZWFtKCksICLog4zmma8iKQogICAgICAgIG9yaWdpbmFsLmFkZEZvbGRlcigi5pys5py65paH5Lu25aS5IiwgImNvbnRlbnQ6Ly9sb2NhbC90cmVlL2EiKQogICAgICAgIHZhbCBiYWNrdXAgPSB0ZW1wb3JhcnkubmV3Rm9sZGVyKCkKICAgICAgICBvcmlnaW5hbC5iYWNrdXBUbyhiYWNrdXApCiAgICAgICAgYXNzZXJ0VHJ1ZShSZWFkZXJBc3NldFN0b3JlKGJhY2t1cCkubGlicmFyeSgpLmZvbGRlcnMuaXNFbXB0eSgpKQogICAgICAgIHZhbCByZXN0b3JlZCA9IHN0b3JlKCk7IHJlc3RvcmVkLnJlc3RvcmVGcm9tKGJhY2t1cCkKICAgICAgICBhc3NlcnRFcXVhbHMoYXNzZXQsIHJlc3RvcmVkLmZpbmQoYXNzZXQuaWQpKQogICAgICAgIGFzc2VydEFycmF5RXF1YWxzKG9yaWdpbmFsLnZlcmlmaWVkQnl0ZXMoYXNzZXQuaWQpLCByZXN0b3JlZC52ZXJpZmllZEJ5dGVzKGFzc2V0LmlkKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gY29ycnVwdEJhdGNoRmFpbHNCZWZvcmVJbXBvcnRpbmdBbnlNZW1iZXIoKSB7CiAgICAgICAgdmFsIHN0b3JlID0gc3RvcmUoKQogICAgICAgIHZhbCBmaXJzdCA9IFJlYWRlckFzc2V0Rml4dHVyZXMucG5nKCkKICAgICAgICB2YWwgZ29vZCA9IFJlYWRlckFzc2V0UGF5bG9hZChSZWFkZXJBc3NldFN0b3JlLnNoYTI1NihmaXJzdCksICJnb29kIiwgZmlyc3QpCiAgICAgICAgdmFsIGJhZCA9IFJlYWRlckFzc2V0UGF5bG9hZCgiYSIucmVwZWF0KDY0KSwgImJhZCIsIFJlYWRlckFzc2V0Rml4dHVyZXMuc2ZudCgpKQogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgc3RvcmUuaW1wb3J0QWxsKGxpc3RPZihnb29kLCBiYWQpKSB9CiAgICAgICAgYXNzZXJ0VHJ1ZShzdG9yZS5saWJyYXJ5KCkuYXNzZXRzLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gcmVzdG9yZVZhbGlkYXRlc0V2ZXJ5UmVzb3VyY2VCZWZvcmVNdXRhdGluZ0V4aXN0aW5nTGlicmFyeSgpIHsKICAgICAgICB2YWwgdGFyZ2V0ID0gc3RvcmUoKTsgdGFyZ2V0LmltcG9ydChSZWFkZXJBc3NldEZpeHR1cmVzLnBuZygxMCkuaW5wdXRTdHJlYW0oKSwgIuS/neeVmSIpCiAgICAgICAgdmFsIGJlZm9yZSA9IHRhcmdldC5saWJyYXJ5KCkKICAgICAgICB2YWwgc291cmNlID0gc3RvcmUoKQogICAgICAgIHNvdXJjZS5pbXBvcnQoUmVhZGVyQXNzZXRGaXh0dXJlcy5wbmcoMjApLmlucHV0U3RyZWFtKCksICLmlrDlm77niYciKQogICAgICAgIHZhbCBicm9rZW4gPSBzb3VyY2UuaW1wb3J0KFJlYWRlckFzc2V0Rml4dHVyZXMucG5nKDMwKS5pbnB1dFN0cmVhbSgpLCAi5o2f5Z2PIikKICAgICAgICBzb3VyY2UuZmlsZShicm9rZW4uaWQpISEud3JpdGVCeXRlcyhCeXRlQXJyYXkoYnJva2VuLnNpemUudG9JbnQoKSkpCiAgICAgICAgYXNzZXJ0VGhyb3dzKElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbjo6Y2xhc3MuamF2YSkgeyB0YXJnZXQucmVzdG9yZUZyb20oc291cmNlLmRpcmVjdG9yeSkgfQogICAgICAgIGFzc2VydEVxdWFscyhiZWZvcmUsIHRhcmdldC5saWJyYXJ5KCkpCiAgICB9CgogICAgQFRlc3QgZnVuIG1pc3NpbmdBbmRTcG9vZmVkTWV0YWRhdGFDYW5ub3RCZUV4cG9ydGVkQXNPdGhlck1pbWVUeXBlcygpIHsKICAgICAgICB2YWwgb3JpZ2luYWwgPSBzdG9yZSgpCiAgICAgICAgdmFsIGFzc2V0ID0gb3JpZ2luYWwuaW1wb3J0KFJlYWRlckFzc2V0Rml4dHVyZXMucG5nKCkuaW5wdXRTdHJlYW0oKSwgIuWbvueJhyIpCiAgICAgICAgdmFsIGluZGV4ID0gRmlsZShvcmlnaW5hbC5kaXJlY3RvcnksICJsaWJyYXJ5Lmpzb24iKQogICAgICAgIGluZGV4LndyaXRlVGV4dChHc29uKCkudG9Kc29uKFJlYWRlckFzc2V0TGlicmFyeShhc3NldHMgPSBsaXN0T2YoYXNzZXQuY29weShtaW1lVHlwZSA9ICJ0ZXh0L2h0bWwiKSkpKSkKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IFJlYWRlckFzc2V0U3RvcmUob3JpZ2luYWwuZGlyZWN0b3J5KS5saWJyYXJ5KCkgfQogICAgICAgIGluZGV4LndyaXRlVGV4dChHc29uKCkudG9Kc29uKFJlYWRlckFzc2V0TGlicmFyeShhc3NldHMgPSBsaXN0T2YoYXNzZXQuY29weSh3aWR0aCA9IDIpKSkpKQogICAgICAgIGFzc2VydFRocm93cyhJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb246OmNsYXNzLmphdmEpIHsgUmVhZGVyQXNzZXRTdG9yZShvcmlnaW5hbC5kaXJlY3RvcnkpLnZlcmlmaWVkQnl0ZXMoYXNzZXQuaWQpIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gbG9jYWxGb2xkZXJMaW5rc0FyZURlZHVwbGljYXRlZEFuZFJlbW92aW5nVGhlbUtlZXBzSW1wb3J0cygpIHsKICAgICAgICB2YWwgc3RvcmUgPSBzdG9yZSgpCiAgICAgICAgdmFsIGFzc2V0ID0gc3RvcmUuaW1wb3J0KFJlYWRlckFzc2V0Rml4dHVyZXMucG5nKCkuaW5wdXRTdHJlYW0oKSwgIue0oOadkCIpCiAgICAgICAgdmFsIGZvbGRlciA9IHN0b3JlLmFkZEZvbGRlcigi5paH5Lu25aS5IiwgImZpbGU6Ly8vc3RvcmFnZS/ntKDmnZAiKQogICAgICAgIGFzc2VydEVxdWFscyhmb2xkZXIsIHN0b3JlLmFkZEZvbGRlcigi6YeN5aSNIiwgImZpbGU6Ly8vc3RvcmFnZS/ntKDmnZAiKSkKICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IHN0b3JlLmFkZEZvbGRlcigi572R57ucIiwgImh0dHBzOi8vZXhhbXBsZS5jb20iKSB9CiAgICAgICAgc3RvcmUucmVtb3ZlRm9sZGVyKGZvbGRlci5pZCkKICAgICAgICBhc3NlcnRUcnVlKHN0b3JlLmxpYnJhcnkoKS5mb2xkZXJzLmlzRW1wdHkoKSk7IGFzc2VydE5vdE51bGwoc3RvcmUuZmlsZShhc3NldC5pZCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGh1Z2VVbmtub3duTGVuZ3RoSW5wdXRTdG9wc0JlZm9yZUl0Q2FuRmlsbFN0b3JhZ2UoKSB7CiAgICAgICAgdmFsIHN0b3JlID0gc3RvcmUoKQogICAgICAgIHZhbCBzdHJlYW0gPSBvYmplY3QgOiBJbnB1dFN0cmVhbSgpIHsKICAgICAgICAgICAgdmFyIGNvdW50ID0gMEwKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIHJlYWQoKSA9IDAKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIHJlYWQoYjogQnl0ZUFycmF5LCBvZmY6IEludCwgbGVuOiBJbnQpOiBJbnQgeyBjb3VudCArPSBsZW47IHJldHVybiBsZW4gfQogICAgICAgIH0KICAgICAgICBhc3NlcnRUaHJvd3MoSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uOjpjbGFzcy5qYXZhKSB7IHN0b3JlLmltcG9ydChzdHJlYW0sICJ0b28tbGFyZ2UudHRmIikgfQogICAgICAgIGFzc2VydFRydWUoc3RyZWFtLmNvdW50IDw9IFJlYWRlckFzc2V0Rm9ybWF0Lk1BWF9GSUxFX0JZVEVTICsgODE5MikKICAgICAgICBhc3NlcnRUcnVlKEZpbGUoc3RvcmUuZGlyZWN0b3J5LCAiZmlsZXMiKS5saXN0RmlsZXMoKS5vckVtcHR5KCkuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0IGZ1biBkZWxldGlvbkFsc29SZW1vdmVzQUNvcnJ1cHRMZW5ndGhGaWxlKCkgewogICAgICAgIHZhbCBzdG9yZSA9IHN0b3JlKCk7IHZhbCBhc3NldCA9IHN0b3JlLmltcG9ydChSZWFkZXJBc3NldEZpeHR1cmVzLnBuZygpLmlucHV0U3RyZWFtKCksICLlm77niYciKQogICAgICAgIHZhbCBmaWxlID0gc3RvcmUuZmlsZShhc3NldC5pZCkhITsgZmlsZS53cml0ZUJ5dGVzKGJ5dGVBcnJheU9mKDApKQogICAgICAgIHN0b3JlLmRlbGV0ZShhc3NldC5pZCkKICAgICAgICBhc3NlcnRGYWxzZShmaWxlLmV4aXN0cygpKTsgYXNzZXJ0TnVsbChzdG9yZS5maW5kKGFzc2V0LmlkKSkKICAgIH0KfQo=
+package io.legado.app.help.reader
+
+import com.google.gson.Gson
+import org.junit.Assert.*
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.io.File
+import java.io.InputStream
+
+class ReaderAssetStoreTest {
+    @get:Rule val temporary = TemporaryFolder()
+    private fun store() = ReaderAssetStore(temporary.newFolder())
+
+    @Test fun importsByContentAndKeepsReferencesStableAcrossRename() {
+        val store = store()
+        val bytes = ReaderAssetFixtures.png()
+        val first = store.import(bytes.inputStream(), "红色.png")
+        val duplicate = store.import(bytes.inputStream(), "另一个名字.png")
+        assertEquals(first, duplicate); assertEquals(1, store.library().assets.size)
+        store.rename(first.id, "新名称")
+        assertEquals(first.id, store.library().assets.single().id)
+        assertEquals("新名称", ReaderAssetStore(store.directory).find(first.id)?.name)
+        assertArrayEquals(bytes, store.verifiedBytes(first.id))
+        assertFalse(File(store.directory, "library.json").readText().contains("data:image"))
+    }
+
+    @Test fun jpegTrailerSurvivesImportDeduplicationAndBackup() {
+        val original = store()
+        val bytes = ReaderAssetFixtures.jpeg() + "\nPhoto editor metadata\n".toByteArray()
+        val asset = original.import(bytes.inputStream(), "背景.jpeg")
+        assertEquals("image/jpeg", asset.mimeType); assertEquals("jpg", asset.extension)
+        assertEquals(2, asset.width); assertEquals(3, asset.height)
+        assertEquals(ReaderAssetStore.sha256(bytes), asset.id)
+        assertEquals(asset, original.import(bytes.inputStream(), "副本.jpg"))
+        assertEquals(1, original.library().assets.size)
+        assertArrayEquals(bytes, original.verifiedBytes(asset.id))
+        val backup = temporary.newFolder()
+        original.backupTo(backup)
+        val restored = store(); restored.restoreFrom(backup)
+        assertEquals(asset, restored.find(asset.id))
+        assertArrayEquals(bytes, restored.verifiedBytes(asset.id))
+    }
+
+    @Test fun sameNameDifferentContentsRemainDifferentAssets() {
+        val store = store()
+        val a = store.import(ReaderAssetFixtures.png(255).inputStream(), "图.png")
+        val b = store.import(ReaderAssetFixtures.png(100).inputStream(), "图.png")
+        assertNotEquals(a.id, b.id); assertEquals(2, store.library().assets.size)
+    }
+
+    @Test fun extensionComesFromContentAndNamesCannotBecomePaths() {
+        val store = store()
+        val asset = store.import(ReaderAssetFixtures.png().inputStream(), "../wrong.ttf")
+        assertEquals("image", asset.kind); assertEquals("png", asset.extension)
+        assertFalse(asset.name.contains('/'))
+        assertNull(store.file("../../outside"))
+    }
+
+    @Test fun malformedAndHashMismatchedImportsLeaveNoIndexOrTemporaryFiles() {
+        val store = store()
+        assertThrows(IllegalArgumentException::class.java) { store.import(ByteArray(100).inputStream(), "bad.ttf") }
+        assertThrows(IllegalArgumentException::class.java) { store.import(ReaderAssetFixtures.png().inputStream(), "wrong.png", "a".repeat(64)) }
+        assertTrue(store.library().assets.isEmpty())
+        assertTrue(File(store.directory, "files").listFiles().orEmpty().isEmpty())
+    }
+
+    @Test fun reimportRepairsCorruptFileWithoutChangingNameOrId() {
+        val store = store(); val bytes = ReaderAssetFixtures.png()
+        val asset = store.import(bytes.inputStream(), "原名称")
+        val revision = store.revision()
+        store.file(asset.id)!!.writeBytes(bytes.copyOf().apply { this[20] = 42 })
+        assertThrows(IllegalArgumentException::class.java) { store.verifiedBytes(asset.id) }
+        val repaired = store.import(bytes.inputStream(), "新文件名")
+        assertEquals(asset, repaired); assertNotEquals(revision, store.revision())
+        assertArrayEquals(bytes, store.verifiedBytes(asset.id))
+    }
+
+    @Test fun backupIncludesImportedBytesAndExcludesDeviceSpecificGrants() {
+        val original = store()
+        val asset = original.import(ReaderAssetFixtures.png().inputStream(), "背景")
+        original.addFolder("本机文件夹", "content://local/tree/a")
+        val backup = temporary.newFolder()
+        original.backupTo(backup)
+        assertTrue(ReaderAssetStore(backup).library().folders.isEmpty())
+        val restored = store(); restored.restoreFrom(backup)
+        assertEquals(asset, restored.find(asset.id))
+        assertArrayEquals(original.verifiedBytes(asset.id), restored.verifiedBytes(asset.id))
+    }
+
+    @Test fun corruptBatchFailsBeforeImportingAnyMember() {
+        val store = store()
+        val first = ReaderAssetFixtures.png()
+        val good = ReaderAssetPayload(ReaderAssetStore.sha256(first), "good", first)
+        val bad = ReaderAssetPayload("a".repeat(64), "bad", ReaderAssetFixtures.sfnt())
+        assertThrows(IllegalArgumentException::class.java) { store.importAll(listOf(good, bad)) }
+        assertTrue(store.library().assets.isEmpty())
+    }
+
+    @Test fun restoreValidatesEveryResourceBeforeMutatingExistingLibrary() {
+        val target = store(); target.import(ReaderAssetFixtures.png(10).inputStream(), "保留")
+        val before = target.library()
+        val source = store()
+        source.import(ReaderAssetFixtures.png(20).inputStream(), "新图片")
+        val broken = source.import(ReaderAssetFixtures.png(30).inputStream(), "损坏")
+        source.file(broken.id)!!.writeBytes(ByteArray(broken.size.toInt()))
+        assertThrows(IllegalArgumentException::class.java) { target.restoreFrom(source.directory) }
+        assertEquals(before, target.library())
+    }
+
+    @Test fun missingAndSpoofedMetadataCannotBeExportedAsOtherMimeTypes() {
+        val original = store()
+        val asset = original.import(ReaderAssetFixtures.png().inputStream(), "图片")
+        val index = File(original.directory, "library.json")
+        index.writeText(Gson().toJson(ReaderAssetLibrary(assets = listOf(asset.copy(mimeType = "text/html")))))
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetStore(original.directory).library() }
+        index.writeText(Gson().toJson(ReaderAssetLibrary(assets = listOf(asset.copy(width = 2)))))
+        assertThrows(IllegalArgumentException::class.java) { ReaderAssetStore(original.directory).verifiedBytes(asset.id) }
+    }
+
+    @Test fun localFolderLinksAreDeduplicatedAndRemovingThemKeepsImports() {
+        val store = store()
+        val asset = store.import(ReaderAssetFixtures.png().inputStream(), "素材")
+        val folder = store.addFolder("文件夹", "file:///storage/素材")
+        assertEquals(folder, store.addFolder("重复", "file:///storage/素材"))
+        assertThrows(IllegalArgumentException::class.java) { store.addFolder("网络", "https://example.com") }
+        store.removeFolder(folder.id)
+        assertTrue(store.library().folders.isEmpty()); assertNotNull(store.file(asset.id))
+    }
+
+    @Test fun hugeUnknownLengthInputStopsBeforeItCanFillStorage() {
+        val store = store()
+        val stream = object : InputStream() {
+            var count = 0L
+            override fun read() = 0
+            override fun read(b: ByteArray, off: Int, len: Int): Int { count += len; return len }
+        }
+        assertThrows(IllegalArgumentException::class.java) { store.import(stream, "too-large.ttf") }
+        assertTrue(stream.count <= ReaderAssetFormat.MAX_FILE_BYTES + 8192)
+        assertTrue(File(store.directory, "files").listFiles().orEmpty().isEmpty())
+    }
+
+    @Test fun deletionAlsoRemovesACorruptLengthFile() {
+        val store = store(); val asset = store.import(ReaderAssetFixtures.png().inputStream(), "图片")
+        val file = store.file(asset.id)!!; file.writeBytes(byteArrayOf(0))
+        store.delete(asset.id)
+        assertFalse(file.exists()); assertNull(store.find(asset.id))
+    }
+}

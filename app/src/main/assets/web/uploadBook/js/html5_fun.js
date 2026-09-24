@@ -1,1 +1,257 @@
-LyoqCiAqIOWkhOeQhuaLluaLveS4iuS8oAogKi8KCXZhciBpc0RyYWdPdmVyCQk9IGZhbHNlOy8v5ouW5ou96Kem5Y+R54K5Cgl2YXIgZmlsZU51bWJlcgkJPSAtMTsgLy/kuIrkvKDmlofku7bnvJblj7cKCXZhciBmaWxlTnVtYmVyUGV4CT0gInp5RmlsZVVwbG9hZF8iOyAvL+e8luWPt+WJjee8gAoJdmFyIGN1cnJVcGxvYWRmaWxlICA9IHt9OyAvL+W9k+WJjeS4iuS8oOeahOaWh+S7tuWvueixoQoJCgl2YXIgdXBsb2FkUXVldWUJCT0gW107Ly/kuIrkvKDpmJ/liJfpm4blkIgKCXZhciBpc1VwbG9hZGluZwkJPSBmYWxzZTsvL+aYr+WQpuato+WcqOS4iuS8oAoJCgl2YXIgWEhSOwoJdHJ5eyAKCQlYSFIgPSBuZXcgWE1MSHR0cFJlcXVlc3QoKTsgCgl9Y2F0Y2goZSl7fQoJCihmdW5jdGlvbihpc1N1cHBvcnRGaWxlVXBsb2FkKXsKCQoJLy/kuI3mlK/mjIHmi5bmi73kuIrkvKDvvIzmiJbogIUg5LiN5pSv5oyBRm9ybURhdGEg77yM5pi+56S6V2lGaeihqOekugoJaWYoIWlzU3VwcG9ydEZpbGVVcGxvYWQpewoJCSQoIiNkcmFnIHRib2R5IHRyOmxhc3QtY2hpbGQgdGQgc3BhbiIpLmh0bWwoJ+aCqOeahOa1j+iniOWZqOS4jeaUr+aMgeaLluaLveS4iuS8oCcpOwoJCXJldHVybjsKCS8v5pu05o2i5qC35byPCgl9ZWxzZXsKCQkkKCIjZHJhZyB0Ym9keSB0cjpsYXN0LWNoaWxkIHRkIHNwYW4iKS5odG1sKCfor7flsIblm77kuabmiJblrZfkvZPmi5bmi73oh7PmraTljbPlj6/kuIrkvKAnKTsKCX0KCglhZGRFdmVudCgpOwoJCgkvKioKCSAqIOa3u+WKoOS6i+S7tgoJICovCglmdW5jdGlvbiBhZGRFdmVudCgpewoJCXZhciBjbGljayA9ICQoJyNjbGljaycpWzBdOwoJCXZhciBkcm9wQXJlYSA9ICQoJyNkcmFnJylbMF07CgkJY2xpY2suYWRkRXZlbnRMaXN0ZW5lcignY2hhbmdlJywgaGFuZGxlRHJvcCwgZmFsc2UpOwoJCWRyb3BBcmVhLmFkZEV2ZW50TGlzdGVuZXIoJ2RyYWdvdmVyJywgaGFuZGxlRHJhZ092ZXIsIGZhbHNlKTsKCQlkcm9wQXJlYS5hZGRFdmVudExpc3RlbmVyKCdkcmFnbGVhdmUnLCBoYW5kbGVEcmFnTGVhdmUsIGZhbHNlKTsKCQlkcm9wQXJlYS5hZGRFdmVudExpc3RlbmVyKCdkcm9wJywgaGFuZGxlRHJvcCwgZmFsc2UpOwoJfSAKCgkvKioKCSAqIOadvuW8gOaLluaLveaWh+S7tueahOWkhOeQhu+8jOi/m+ihjOS4iuS8oAoJICovCglmdW5jdGlvbiBoYW5kbGVEcm9wKGV2dCl7CgkJCgkJZXZ0LnN0b3BQcm9wYWdhdGlvbigpOwoJCWV2dC5wcmV2ZW50RGVmYXVsdCgpOwoKCQkkKCcjZHJhZycpLnJlbW92ZUNsYXNzKCdhY3RpdmUnKTsKCQkKCQlpc0RyYWdPdmVyID0gZmFsc2U7CgkJCgkJdmFyIGZpbGU9e307CgkJdmFyIGVycm9yTXNncyA9IFtdOwoKCQl2YXIgbGVuID0gMDsKCQlpZih0eXBlb2YgKHRoaXMuZmlsZXMpID09ICdvYmplY3QnKXsKCQkJbGVuID0gdGhpcy5maWxlcy5sZW5ndGg7CgkJfWVsc2V7CgkJCWxlbiA9IGV2dC5kYXRhVHJhbnNmZXIuZmlsZXMubGVuZ3RoOwoJCX0KCgoJCWZvcih2YXIgaT0wOyBpIDwgbGVuOyBpKyspewoJCQlmaWxlTnVtYmVyICsrIDsKCgkJCWlmKHR5cGVvZih0aGlzLmZpbGVzKSA9PSAnb2JqZWN0Jyl7CgkJCQlmaWxlID0gdGhpcy5maWxlc1tpXTsKCQkJfWVsc2V7CgkJCQlmaWxlID0gZXZ0LmRhdGFUcmFuc2Zlci5maWxlc1tpXTsKCQkJfQoKCQkJLy/mo4DmtYvmlofku7YKCQkJbXNnID0gY2hlY2tGaWxlKGZpbGUpOwoJCQkvL+aWh+S7tuWPr+S7pemAmui/hwoJCQlpZighbXNnKXsKCQkJCWZpbGUuaWQgPSBmaWxlTnVtYmVyUGV4K2ZpbGVOdW1iZXI7CgoJCQkJLy/mt7vliqDlhajlsYAKCQkJCWZpbGVzVXBsb2FkLnB1c2goZmlsZSk7CgkJCQkvL+a3u+WKoOS4iuS8oOmYn+WIlwoJCQkJdXBsb2FkUXVldWUucHVzaChmaWxlKTsKCQkJCS8v5Zyo6aG16Z2i6L+b6KGM5bGV56S6CgkJCQlmaWxlUXVldWVkUEMoZmlsZSwgMSk7CgkJCX1lbHNlewoJCQkJZXJyb3JNc2dzLnB1c2gobXNnKQoJCQl9CgkJfQoKCQlpZihlcnJvck1zZ3MubGVuZ3RoPjApewoJCQkvL+WPqumAieaLqeWBmuS4gOS4qui/m+ihjOS4iuS8oAoJCQlpZihsZW49PTEpewoJCQkJYWxlcnQoZXJyb3JNc2dzWzBdKTsKCQkJCQoJCQl9ZWxzZXsKCQkJCWFsZXJ0KCLkvaDpgInmi6nkuoYiK2xlbisi5Liq5paH5Lu277yM5Y+q6IO95LiK5LygIisobGVuIC0gZXJyb3JNc2dzLmxlbmd0aCkrIuS4quaWh+S7tuOAglxu6K+36YCJ5oup5Y+v5pSv5oyB5paH5Lu25qC85byP5LiU5paH5Lu25ZCN5LiN6IO96YeN5aSN44CCIik7CgkJCX0JCQkKCQl9CgoJCS8v5ou/5Ye656ys5LiA5Liq77yM6L+b6KGM5LiK5LygCgkJaWYoIWlzVXBsb2FkaW5nICYmIHVwbG9hZFF1ZXVlLmxlbmd0aD4wKSB1cGxvYWRGaWxlcyh1cGxvYWRRdWV1ZS5zaGlmdCgpKTsKCgkJLy/muIXnqbppbnB1dOWGheWuue+8jOmYsuatouS4pOasoeS4iuS8oOaWh+S7tuS4gOagt++8jGNoYW5nZeS6i+S7tuS4jeinpuWPkQoJCWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdjbGljaycpLnZhbHVlID0gJyc7CgoJfQoKCWZ1bmN0aW9uIGhhbmRsZURyYWdPdmVyKGV2dCl7CgkJCQkKCQlldnQuc3RvcFByb3BhZ2F0aW9uKCk7CgkJZXZ0LnByZXZlbnREZWZhdWx0KCk7CgkJLy/pmLLmraLlpJrmrKFET03mk43kvZwKCQlpZiAoIWlzRHJhZ092ZXIpIHsKICAgICAgICAgICAgJCgnI2RyYWcnKS5hZGRDbGFzcygnYWN0aXZlJyk7CgkJCWlzRHJhZ092ZXIgPSB0cnVlOwoJCX0KCQkKCQkKCX0KCQoJZnVuY3Rpb24gaGFuZGxlRHJhZ0xlYXZlKGV2dCl7CgkJCgkJZXZ0LnN0b3BQcm9wYWdhdGlvbigpOwoJCWV2dC5wcmV2ZW50RGVmYXVsdCgpOwoJCWlzRHJhZ092ZXIgPSBmYWxzZTsKCQkkKCcjZHJhZycpLnJlbW92ZUNsYXNzKCdhY3RpdmUnKTsKCX0KCgoKCWZ1bmN0aW9uIHVwbG9hZEZpbGVzKGZpbGUpewoJCWNvbnNvbGUubG9nKGZpbGUpOwoJCS8v5q2j5Zyo5LiK5LygCgkJaXNVcGxvYWRpbmcgPSB0cnVlOwoJCS8v6K6+572u5LiK5Lyg55qE5pWw5o2uCi8vICAgICAgICB2YXIgcmVhZGVyID0gbmV3IEZpbGVSZWFkZXIoKTsKLy8gICAgICAgIHJlYWRlci5yZWFkQXNEYXRhVVJMKGZpbGUpOwovLyAgICAgICAgcmVhZGVyLm9ubG9hZCA9IGZ1bmN0aW9uIChlKSB7Ci8vICAgICAgICAgICAgdmFyIGRhdGEgPSBlLnRhcmdldC5yZXN1bHQ7CiAgICAgICAgICAgIHZhciBmZCA9IG5ldyBGb3JtRGF0YSgpOwogICAgICAgICAgICBmZC5hcHBlbmQoImZpbGVOYW1lIiwgZmlsZS5uYW1lKTsKICAgICAgICAgICAgZmQuYXBwZW5kKCJmaWxlRGF0YSIsIGZpbGUpOwogICAgICAgICAgICAvL+iuvue9ruW9k+WJjeeahOS4iuS8oOWvueixoQogICAgICAgICAgICBjdXJyVXBsb2FkZmlsZSA9IGZpbGU7CiAgICAgICAgICAgIGlmKFhIUi5yZWFkeVN0YXRlPjApewogICAgICAgICAgICAgICAgWEhSID0gbmV3IFhNTEh0dHBSZXF1ZXN0KCk7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIFhIUi51cGxvYWQuYWRkRXZlbnRMaXN0ZW5lcigicHJvZ3Jlc3MiLCBwcm9ncmVzcywgZmFsc2UpOwogICAgICAgICAgICBYSFIudXBsb2FkLmFkZEV2ZW50TGlzdGVuZXIoImxvYWQiLCByZXF1ZXN0TG9hZCwgZmFsc2UpOwogICAgICAgICAgICBYSFIudXBsb2FkLmFkZEV2ZW50TGlzdGVuZXIoImVycm9yIiwgZXJyb3IsIGZhbHNlKTsKICAgICAgICAgICAgWEhSLnVwbG9hZC5hZGRFdmVudExpc3RlbmVyKCJhYm9ydCIsIGFib3J0LCBmYWxzZSk7CiAgICAgICAgICAgIFhIUi51cGxvYWQuYWRkRXZlbnRMaXN0ZW5lcigibG9hZGVuZCIsIGxvYWRlbmQsIGZhbHNlKTsKICAgICAgICAgICAgWEhSLnVwbG9hZC5hZGRFdmVudExpc3RlbmVyKCJsb2Fkc3RhcnQiLCBsb2Fkc3RhcnQsIGZhbHNlKTsKICAgICAgICAgICAgWEhSLm9wZW4oIlBPU1QiLCBjb25maWcudXJsKTsKICAgIC8vCQlYSFIuc2V0UmVxdWVzdEhlYWRlcigiQ29udGVudC1UeXBlIiwiYXBwbGljYXRpb24vb2N0ZXQtc3RyZWFtIik7CiAgICAgICAgICAgIFhIUi5zZW5kKGZkKTsKICAgICAgICAgICAgWEhSLm9ucmVhZHlzdGF0ZWNoYW5nZSA9IGZ1bmN0aW9uKCkgewoKICAgICAgICAgICAgICAgIC8v5Y+q6KaB5LiK5Lyg5a6M5oiQ5LiN566h5oiQ5Yqf5aSx6LSlCiAgICAgICAgICAgICAgICBpZiAoWEhSLnJlYWR5U3RhdGUgPT0gNCApewoKICAgICAgICAgICAgICAgICAgICBpZihYSFIuc3RhdHVzID09IDIwMCl7CiAgICAgICAgICAgICAgICAgICAgICAgIHVwbG9hZFN1Y2Nlc3MoY3VyclVwbG9hZGZpbGUsIHt9LCBYSFIuc3RhdHVzKQogICAgICAgICAgICAgICAgICAgIH1lbHNlewogICAgICAgICAgICAgICAgICAgICAgICB1cGxvYWRFcnJvcigpCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICAvL+i/m+ihjOS4i+S4gOS4quS4iuS8oAogICAgICAgICAgICAgICAgICAgIG5leHRVcGxvYWQoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9OwovLwkJfTsKCX0KCgkvL+ivt+axguWujOaIkO+8jOaXoOiuuuWksei0peaIluaIkOWKnwoJZnVuY3Rpb24gbG9hZGVuZChldnQpewoJLy8JY29uc29sZS5sb2coImxvYWRlbmQiLCtuZXcgRGF0ZSgpLGV2dCk7Cgl9CgkvL+ivt+axguW8gOWniwoJZnVuY3Rpb24gbG9hZHN0YXJ0KGV2dCl7CgkvLwljb25zb2xlLmxvZygibG9hZHN0YXJ0IixldnQpOwoJfQoJCgkvL+WcqOivt+axguWPkemAgeaIluaOpeaUtuaVsOaNruacn+mXtO+8jOWcqOacjeWKoeWZqOaMh+WumueahOaXtumXtOmXtOmalOinpuWPkeOAggoJZnVuY3Rpb24gcHJvZ3Jlc3MoZXZ0KXsKCQl1cGxvYWRQcm9ncmVzcyhjdXJyVXBsb2FkZmlsZSwgIGV2dC5sb2FkZWQgfHwgZXZ0LnBvc2l0aW9uICwgZXZ0LnRvdGFsKQoJfQoJCgkvL+WcqOivt+axguiiq+WPlua2iOaXtuinpuWPke+8jOS+i+Wmgu+8jOWcqOiwg+eUqCBhYm9ydCgpIOaWueazleaXtuOAggoJZnVuY3Rpb24gYWJvcnQoZXZ0KXsKCS8vCWNvbnNvbGUubG9nKCJhYm9ydCIsZXZ0KTsKCX0KCQoJLy/lnKjor7fmsYLlpLHotKXml7bop6blj5HjgIIKCWZ1bmN0aW9uIGVycm9yKGV2dCl7CgkJLy/nu4jmraJhamF46K+35rGCCgkJWEhSLmFib3J0KCk7CgkJdXBsb2FkRXJyb3IoKTsKCQluZXh0VXBsb2FkKCk7Cgl9CgkKCS8v5Zyo6K+35rGC5oiQ5Yqf5a6M5oiQ5pe26Kem5Y+R44CCCglmdW5jdGlvbiByZXF1ZXN0TG9hZChldnQpewoJLy8JY29uc29sZS5sb2coInJlcXVlc3RMb2FkIiwgK25ldyBEYXRlKCksZXZ0KTsKCX0KCQoJLy/ov5vooYzkuIvkuIDkuKrkuIrkvKAKCWZ1bmN0aW9uIG5leHRVcGxvYWQoKXsKCQlpc1VwbG9hZGluZyA9IGZhbHNlOwoJCWlmKHVwbG9hZFF1ZXVlLmxlbmd0aD4wKXsKCQkJIHVwbG9hZEZpbGVzKHVwbG9hZFF1ZXVlLnNoaWZ0KCkpOwkJCgkJfWVsc2V7CgkJCSAvL+exs+acieato+WcqOS4iuS8oOeahOS6hgoJCQkgY3VyclVwbG9hZGZpbGUgID0ge30KCQl9Cgl9CgkKCS8v5LiK5Lyg5Ye66ZSZ6K+v5LqG77yM5q+U5aaC5pat572R77yMCglmdW5jdGlvbiB1cGxvYWRFcnJvcigpewoJCS8v56e76Zmk5YWo5bGA5Y+Y6YeP5Lit55qE77yM5LiK5Lyg5Ye66ZSZ55qECgkJcmVtb3ZlRmlsZUZyb21GaWxlc1VwbG9hZChmaWxlc1VwbG9hZCwgY3VyclVwbG9hZGZpbGUuaWQpOwoJCXZhciBmaWxlID0gY3VyclVwbG9hZGZpbGU7CgkJZmlsZU1hcFtmaWxlLm5hbWVdLnJlbW92ZUNsYXNzKCdyZWQnKS5hZGRDbGFzcygnb3Bfd3JvbmcnKS5odG1sKCcnKTsKCX0KCQoJCgkvL+WvueWklumDqOazqOWGjOeahOWHveaVsAoJdmFyIEhUTUw1RnVucyA9IHsKCQkvKioKCQkgKiDlj5bmtojkuIrkvKAKCQkgKiBAcGFyYW0gc3RyaW5nIGZpZCDmlofku7bnmoRJZCAKCQkgKi8KCQljYW5jZWxVcGxvYWQgOiBmdW5jdGlvbihmaWQpewoJCQkKCQkJdmFyIGZpbGVzVXBsb2FkS2V5ID0gLTE7CgkJCXZhciB1cGxvYWRRdWV1ZUtleSA9IC0xOwoJCQkKCQkJCgkJCS8v5LuO5YWo5bGA5Lit5Yig6Zmk5paH5Lu2CgkJCXJlbW92ZUZpbGVGcm9tRmlsZXNVcGxvYWQoZmlsZXNVcGxvYWQsIGZpZCkKCQkJCgkJCS8v5aaC5p6c5piv5q2j5Zyo5LiK5Lyg55qE77yMQUpBWOWPlua2iAoJCQlpZihjdXJyVXBsb2FkZmlsZS5pZCA9PSBmaWQpewoJCQkJWEhSLmFib3J0KCk7CgkJCX1lbHNlewoJCQkJLy/ku47kuIrkvKDpmJ/liJfkuK3np7vpmaQKCQkJCXJlbW92ZUZpbGVGcm9tRmlsZXNVcGxvYWQodXBsb2FkUXVldWUsIGZpZCkKCQkJfQoJCX0KCX07CgkKCXdpbmRvdy5IVE1MNUZ1bnMgPSBIVE1MNUZ1bnM7CgkKCn0pKCJGb3JtRGF0YSIgaW4gd2luZG93ICYmICJvbmRyb3AiIGluIGRvY3VtZW50LmJvZHkpOw==
+/**
+ * 处理拖拽上传
+ */
+	var isDragOver		= false;//拖拽触发点
+	var fileNumber		= -1; //上传文件编号
+	var fileNumberPex	= "zyFileUpload_"; //编号前缀
+	var currUploadfile  = {}; //当前上传的文件对象
+	
+	var uploadQueue		= [];//上传队列集合
+	var isUploading		= false;//是否正在上传
+	
+	var XHR;
+	try{ 
+		XHR = new XMLHttpRequest(); 
+	}catch(e){}
+	
+(function(isSupportFileUpload){
+	
+	//不支持拖拽上传，或者 不支持FormData ，显示WiFi表示
+	if(!isSupportFileUpload){
+		$("#drag tbody tr:last-child td span").html('您的浏览器不支持拖拽上传');
+		return;
+	//更换样式
+	}else{
+		$("#drag tbody tr:last-child td span").html('请将图书或字体拖拽至此即可上传');
+	}
+
+	addEvent();
+	
+	/**
+	 * 添加事件
+	 */
+	function addEvent(){
+		var click = $('#click')[0];
+		var dropArea = $('#drag')[0];
+		click.addEventListener('change', handleDrop, false);
+		dropArea.addEventListener('dragover', handleDragOver, false);
+		dropArea.addEventListener('dragleave', handleDragLeave, false);
+		dropArea.addEventListener('drop', handleDrop, false);
+	} 
+
+	/**
+	 * 松开拖拽文件的处理，进行上传
+	 */
+	function handleDrop(evt){
+		
+		evt.stopPropagation();
+		evt.preventDefault();
+
+		$('#drag').removeClass('active');
+		
+		isDragOver = false;
+		
+		var file={};
+		var errorMsgs = [];
+
+		var len = 0;
+		if(typeof (this.files) == 'object'){
+			len = this.files.length;
+		}else{
+			len = evt.dataTransfer.files.length;
+		}
+
+
+		for(var i=0; i < len; i++){
+			fileNumber ++ ;
+
+			if(typeof(this.files) == 'object'){
+				file = this.files[i];
+			}else{
+				file = evt.dataTransfer.files[i];
+			}
+
+			//检测文件
+			msg = checkFile(file);
+			//文件可以通过
+			if(!msg){
+				file.id = fileNumberPex+fileNumber;
+
+				//添加全局
+				filesUpload.push(file);
+				//添加上传队列
+				uploadQueue.push(file);
+				//在页面进行展示
+				fileQueuedPC(file, 1);
+			}else{
+				errorMsgs.push(msg)
+			}
+		}
+
+		if(errorMsgs.length>0){
+			//只选择做一个进行上传
+			if(len==1){
+				alert(errorMsgs[0]);
+				
+			}else{
+				alert("你选择了"+len+"个文件，只能上传"+(len - errorMsgs.length)+"个文件。\n请选择可支持文件格式且文件名不能重复。");
+			}			
+		}
+
+		//拿出第一个，进行上传
+		if(!isUploading && uploadQueue.length>0) uploadFiles(uploadQueue.shift());
+
+		//清空input内容，防止两次上传文件一样，change事件不触发
+		document.getElementById('click').value = '';
+
+	}
+
+	function handleDragOver(evt){
+				
+		evt.stopPropagation();
+		evt.preventDefault();
+		//防止多次DOM操作
+		if (!isDragOver) {
+            $('#drag').addClass('active');
+			isDragOver = true;
+		}
+		
+		
+	}
+	
+	function handleDragLeave(evt){
+		
+		evt.stopPropagation();
+		evt.preventDefault();
+		isDragOver = false;
+		$('#drag').removeClass('active');
+	}
+
+
+
+	function uploadFiles(file){
+		console.log(file);
+		//正在上传
+		isUploading = true;
+		//设置上传的数据
+//        var reader = new FileReader();
+//        reader.readAsDataURL(file);
+//        reader.onload = function (e) {
+//            var data = e.target.result;
+            var fd = new FormData();
+            fd.append("fileName", file.name);
+            fd.append("fileData", file);
+            //设置当前的上传对象
+            currUploadfile = file;
+            if(XHR.readyState>0){
+                XHR = new XMLHttpRequest();
+            }
+
+            XHR.upload.addEventListener("progress", progress, false);
+            XHR.upload.addEventListener("load", requestLoad, false);
+            XHR.upload.addEventListener("error", error, false);
+            XHR.upload.addEventListener("abort", abort, false);
+            XHR.upload.addEventListener("loadend", loadend, false);
+            XHR.upload.addEventListener("loadstart", loadstart, false);
+            XHR.open("POST", config.url);
+    //		XHR.setRequestHeader("Content-Type","application/octet-stream");
+            XHR.send(fd);
+            XHR.onreadystatechange = function() {
+
+                //只要上传完成不管成功失败
+                if (XHR.readyState == 4 ){
+
+                    if(XHR.status == 200){
+                        uploadSuccess(currUploadfile, {}, XHR.status)
+                    }else{
+                        uploadError()
+                    }
+
+                    //进行下一个上传
+                    nextUpload()
+                }
+            };
+//		};
+	}
+
+	//请求完成，无论失败或成功
+	function loadend(evt){
+	//	console.log("loadend",+new Date(),evt);
+	}
+	//请求开始
+	function loadstart(evt){
+	//	console.log("loadstart",evt);
+	}
+	
+	//在请求发送或接收数据期间，在服务器指定的时间间隔触发。
+	function progress(evt){
+		uploadProgress(currUploadfile,  evt.loaded || evt.position , evt.total)
+	}
+	
+	//在请求被取消时触发，例如，在调用 abort() 方法时。
+	function abort(evt){
+	//	console.log("abort",evt);
+	}
+	
+	//在请求失败时触发。
+	function error(evt){
+		//终止ajax请求
+		XHR.abort();
+		uploadError();
+		nextUpload();
+	}
+	
+	//在请求成功完成时触发。
+	function requestLoad(evt){
+	//	console.log("requestLoad", +new Date(),evt);
+	}
+	
+	//进行下一个上传
+	function nextUpload(){
+		isUploading = false;
+		if(uploadQueue.length>0){
+			 uploadFiles(uploadQueue.shift());		
+		}else{
+			 //米有正在上传的了
+			 currUploadfile  = {}
+		}
+	}
+	
+	//上传出错误了，比如断网，
+	function uploadError(){
+		//移除全局变量中的，上传出错的
+		removeFileFromFilesUpload(filesUpload, currUploadfile.id);
+		var file = currUploadfile;
+		fileMap[file.name].removeClass('red').addClass('op_wrong').html('');
+	}
+	
+	
+	//对外部注册的函数
+	var HTML5Funs = {
+		/**
+		 * 取消上传
+		 * @param string fid 文件的Id 
+		 */
+		cancelUpload : function(fid){
+			
+			var filesUploadKey = -1;
+			var uploadQueueKey = -1;
+			
+			
+			//从全局中删除文件
+			removeFileFromFilesUpload(filesUpload, fid)
+			
+			//如果是正在上传的，AJAX取消
+			if(currUploadfile.id == fid){
+				XHR.abort();
+			}else{
+				//从上传队列中移除
+				removeFileFromFilesUpload(uploadQueue, fid)
+			}
+		}
+	};
+	
+	window.HTML5Funs = HTML5Funs;
+	
+
+})("FormData" in window && "ondrop" in document.body);

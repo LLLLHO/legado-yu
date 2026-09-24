@@ -1,1 +1,45 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQuTU9ERV9QUklWQVRFCmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuZWRpdAppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgpvYmplY3QgU291cmNlQ29uZmlnIHsKICAgIHByaXZhdGUgdmFsIHNwID0gYXBwQ3R4LmdldFNoYXJlZFByZWZlcmVuY2VzKCJTb3VyY2VDb25maWciLCBNT0RFX1BSSVZBVEUpCiAgICBmdW4gc2V0Qm9va1Njb3JlKG9yaWdpbjogU3RyaW5nLCBuYW1lOiBTdHJpbmcsIGF1dGhvcjogU3RyaW5nLCBzY29yZTogSW50KSB7CiAgICAgICAgc3AuZWRpdCB7CiAgICAgICAgICAgIHZhbCBwcmVTY29yZSA9IGdldEJvb2tTY29yZShvcmlnaW4sIG5hbWUsIGF1dGhvcikKICAgICAgICAgICAgdmFyIG5ld1Njb3JlID0gc2NvcmUKICAgICAgICAgICAgaWYgKHByZVNjb3JlICE9IDApIHsKICAgICAgICAgICAgICAgIG5ld1Njb3JlID0gc2NvcmUgLSBwcmVTY29yZQogICAgICAgICAgICB9CgogICAgICAgICAgICBwdXRJbnQob3JpZ2luLCBnZXRTb3VyY2VTY29yZShvcmlnaW4pICsgbmV3U2NvcmUpCgogICAgICAgICAgICBwdXRJbnQoIiR7b3JpZ2lufV8ke25hbWV9XyR7YXV0aG9yfSIsIHNjb3JlKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZ2V0Qm9va1Njb3JlKG9yaWdpbjogU3RyaW5nLCBuYW1lOiBTdHJpbmcsIGF1dGhvcjogU3RyaW5nKTogSW50IHsKICAgICAgICByZXR1cm4gc3AuZ2V0SW50KCIke29yaWdpbn1fJHtuYW1lfV8ke2F1dGhvcn0iLCAwKQogICAgfQoKICAgIGZ1biBnZXRTb3VyY2VTY29yZShvcmlnaW46IFN0cmluZyk6IEludCB7CiAgICAgICAgcmV0dXJuIHNwLmdldEludChvcmlnaW4sIDApCiAgICB9CgoKICAgIGZ1biByZW1vdmVTb3VyY2Uob3JpZ2luOiBTdHJpbmcpIHsKICAgICAgICBzcC5hbGwua2V5cy5maWx0ZXIgewogICAgICAgICAgICBpdC5zdGFydHNXaXRoKG9yaWdpbikKICAgICAgICB9LmxldCB7CiAgICAgICAgICAgIHNwLmVkaXQgewogICAgICAgICAgICAgICAgaXQuZm9yRWFjaCB7CiAgICAgICAgICAgICAgICAgICAgcmVtb3ZlKGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKCn0=
+package io.legado.app.help.config
+
+import android.content.Context.MODE_PRIVATE
+import androidx.core.content.edit
+import splitties.init.appCtx
+
+object SourceConfig {
+    private val sp = appCtx.getSharedPreferences("SourceConfig", MODE_PRIVATE)
+    fun setBookScore(origin: String, name: String, author: String, score: Int) {
+        sp.edit {
+            val preScore = getBookScore(origin, name, author)
+            var newScore = score
+            if (preScore != 0) {
+                newScore = score - preScore
+            }
+
+            putInt(origin, getSourceScore(origin) + newScore)
+
+            putInt("${origin}_${name}_${author}", score)
+        }
+    }
+
+    fun getBookScore(origin: String, name: String, author: String): Int {
+        return sp.getInt("${origin}_${name}_${author}", 0)
+    }
+
+    fun getSourceScore(origin: String): Int {
+        return sp.getInt(origin, 0)
+    }
+
+
+    fun removeSource(origin: String) {
+        sp.all.keys.filter {
+            it.startsWith(origin)
+        }.let {
+            sp.edit {
+                it.forEach {
+                    remove(it)
+                }
+            }
+        }
+    }
+
+
+}

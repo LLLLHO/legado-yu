@@ -1,1 +1,220 @@
-IyDluK7liqnmlofmoaMKCuOAkOa4qemmqOaPkOmGkuOAkSAq5pys5biu5Yqp5Y+v5Lul5Zyo4oCcKirmiJHnmoQqKuKAneKAlOKAlOWPs+S4iuinkuW4ruWKqeaMiemSruWGjeasoeaJk+W8gO+8jOabtOaWsOWJjeS4gOWumuimgeWBmuWlveWkh+S7ve+8jOS7peWFjeaVsOaNruS4ouWkse+8gSoKCiMjIOaWsOS6uuW/heivuyAKCiMjIyAxLiDkuLrku4DkuYjnrKzkuIDmrKHlronoo4Xlpb3kuYvlkI7ku4DkuYjkuJzopb/pg73msqHmnInvvJ8K6ZiF6K+75Y+q5piv5LiA5Liq6L2s56CB5bel5YW377yM5LiN5o+Q5L6b5YaF5a6544CCCgojIyMgMi4g5q2j5paH5Ye6546w57y65a2X5ryP5a2X44CB5YaF5a6557y65aSx5oiW5o6S54mI6ZSZ5Lmx562J5oOF5Ya177yM5aaC5L2V5aSE55CG77yfCuacieWPr+iDveaYr+WHgOWMluinhOWImeWHuueOsOmXrumimO+8jOWFiOWFs+mXreabv+aNouWHgOWMluW5tuWIt+aWsO+8jOWGjeinguWvn+aYr+WQpuato+W4uOOAguWmguaenOato+W4uOivtOaYjuWHgOWMluinhOWImeWtmOWcqOivr+adgO+8jOWmguaenOWFs+mXreWQjuS7jeeEtuWHuueOsOebuOWFs+mXrumimO+8jOivt+eCueWHu+a6kOmTvuaOpeafpeeci+WOn+aWh+S4juato+aWh+aYr+WQpuebuOWQjO+8jOWmguaenOS4jeWQjO+8jOWGjei/m+ihjOWPjemmiOOAggoKIyMjIDMuIOa8q+eUu+a6kOeci+S5puaYvuekuuS5seegge+8jOWmguS9leino+WGs++8nwrjgJDlvILmrKHlhYPjgJHlkozjgJDpmIXor7vjgJHmmK/kuKTkuKrkuI3lkIznmoTova/ku7bvvIwqKuS4pOS4qui9r+S7tueahOa6kOW5tuS4jemAmueUqCoq77yM6K+35a+85YWl44CQ6ZiF6K+744CR55qE5pSv5oyB55qE5ryr55S75rqQ77yBCgojIyDkuabmupDnm7jlhbMKCiMjIyAxLiDlpoLkvZXlr7zlhaXmnKzlnLDkuabmupDmlofku7bvvJ8K5Lul5a+85YWlIFFRIOaOpeaUtuWIsOeahOS5pua6kOaWh+S7tuS4uuS+i++8mgoqIOS4i+i9vee+pOaWh+S7tumHjOeahOS5pua6kOaWh+S7tu+8mwoqIOaJk+W8gOOAkOmYheivu+OAkei9r+S7tu+8mwoqIOeCueWHu+KAnCoq5oiR55qEKirigJ3igJTigJTigJwqKuS5pua6kOeuoeeQhioq4oCd77ybCiog54K55Ye75Y+z5LiK6KeS6YCJ5oup4oCcKirmnKzlnLDlr7zlhaUqKuKAne+8mwoqIOW3puS4i+inkumAieaLqeS5pua6kOaWh+S7tuaJgOWcqOeahOi3r+W+hO+8mwoqIOeCueWHu+S5pua6kOaWh+S7tuWvvOWFpe+8mwoqIOWvvOWFpeWQjui/lOWbnuS5pua6kOeuoeeQhueVjOmdou+8mwoKKirjgJDms6jjgJEqKiAKMS4gKuaWsOeJiCBRUSDmlofku7bkuIvovb3ot6/lvoTvvJpgQW5kcm9pZC9kYXRhL2NvbS50ZW5jZW50Lm1vYmlsZXFxL1RlbmNlbnQvUVFmaWxlX3JlY3YvYOOAgioKMi4gKuS5pua6kOagvOW8j+WQjue8gOaciSAudHh0IOWSjCAuanNvbu+8jOWFtuS4rSAuanNvbiDmlofku7blnKjmn5Dkupvmg4XlhrXkuIvlj6/og73ml6Dms5Xlr7zlhaXvvIzpnIDopoHkv67mlLnlkI7nvIDkuLogLnR4dCDmiY3lj6/lr7zlhaXjgIIqCgojIyMgMi4g5aaC5L2V5paw5bu65aSn5L2s5Y+R55qE5Y2V54us5Lmm5rqQ77yfCiog5aSN5Yi25Lmm5rqQ5Luj56CB77ybCiog5omT5byA6ZiF6K+76L2v5Lu277ybCiog54K55Ye74oCcKirmiJHnmoQqKuKAneKAlOKAlOKAnCoq5Lmm5rqQ566h55CGKirigJ3vvJsKKiDlj7PkuIrop5LigJwqKuKBnSoq4oCd4oCU4oCU4oCcKiorIOaWsOW7uuS5pua6kCoq4oCd77ybCiog6L+b5YWl5ZCO54K55Ye75Y+z5LiK6KeS4oCcKirigZ0qKuKAneKAlOKAlOKAnCoq57KY6LS05rqQKirigJ3vvJsKKiDnspjotLTlrozmiJDlkI7ngrnlh7vkuIrmlrnkv53lrZjigJwqKvCflqsqKuKAneaMiemSru+8mwoqIOacrOasoeaWsOW7uuWNleeLrOS5pua6kOaTjeS9nOWujOaIkOOAggoKKirjgJDms6jjgJEqKiAq5aaC5p6c5Lmm5rqQ5pyJ6ZSZ6K+v5oiW6ICF5aSN5Yi25LiN5YWo5Lya5pi+56S65qC85byP6ZSZ6K+v77yM6K+36YeN5paw5aSN5Yi244CCKgoKIyMjIDMuIOS4uuS7gOS5iOWvvOWFpSAyLjAg5Lmm5rqQ5ZCO5peg5rOV6ZiF6K+777yfCumDqOWIhiAyLjAg5Lmm5rqQ5bm25LiN6YCC55So5LqOIDMuMCDniYjmnKznmoTpmIXor7vvvIzlu7rorq7lr7zlhaXlkI7ov5vooYznrZvpgInjgIIKCiMjIyA0LiDjgJDpmIXor7vjgJEyLjAg5pWw5o2u5aaC5L2V5a+85YWl44CQ6ZiF6K+744CRMy4w77yfCuWFiOWvueOAkOmYheivu+OAkTIuMCDnmoTmlbDmja7ov5vooYzlpIfku73vvIznhLblkI7ov5vlhaXjgJDpmIXor7vjgJEzLjDvvIzngrnlh7vigJwqKuaIkeeahCoq4oCd77yM6YCJ5oup4oCcKirlpIfku73kuI7mgaLlpI0qKuKAne+8jOWGjeeCueWHu+KAnCoq5a+85YWl5pen54mI5pys5pWw5o2uKirigJ3jgIIKCiMjIyA1LiDlpoLkvZXnu5nmnIvlj4vliIbkuqvmiJHnmoTkuabmupDvvJ8KKiDmiZPlvIDjgJDpmIXor7vjgJHova/ku7bvvJsKKiDngrnlh7vlpIfku73vvJsKKiDmiZPlvIDmiYvmnLrns7vnu5/oh6rluKbnmoTmlofku7bnrqHnkIbvvJsKKiDlnKjmiYvmnLrlhoXnva7lrZjlgqjmoLnnm67lvZXmib7liLAgYFl1ZUR1My4wYCDmlofku7blpLnvvJsKKiDmib7liLAgYG15Qm9va1NvdXJjZS5qc29uYO+8jOmVv+aMiemAieaLqeWIhuS6q++8mwoqIOmAieaLqeW+ruS/oeWIhuS6q+aIluiAhSBRUSDliIbkuqvvvJsKKiDpgInmi6nkvaDopoHliIbkuqvnmoTlpb3lj4vngrnlh7vlj5HpgIHvvJsKKiDlpb3lj4vmjqXmlLblkI7lnKjmiYvmnLrlhoXnva7lrZjlgqjmoLnnm67lvZXmib7liLAgYG15Qm9va1NvdXJjZS5qc29uYCDmlofku7bvvJsKKiDlpI3liLbor6Xmlofku7bliLDmiYvmnLrlhoXnva7lrZjlgqjmoLnnm67lvZXmib7liLAgYFl1ZUR1My4wYCDmlofku7blpLnvvIjlpoLlt7LmnInor6Xmlofku7bor7flhYjliKDpmaTor6Xmlofku7bmiJbogIXlpIfku73liLDlhbbku5blnLDmlrnlho3lpI3liLbliLDmlofku7blpLnvvInvvJsKKiDmiZPlvIDjgJDpmIXor7vjgJHova/ku7bngrnlh7vmgaLlpI3jgIIKCioq44CQ5rOo44CRKioKMS4gKuWkh+S7vei3r+W+hOWmguW3suS/ruaUuei/h+ivt+WcqOS/ruaUueWQjueahOi3r+W+hOS4i+afpeaJvuS5pua6kOaWh+S7tuOAgioKMi4gKkFuZHJvaWQgMTAg5Y+K5Lul5LiL54mI5pys57O757uf77yM5paw54mIIFFRIOaWh+S7tuaOpeaUtui3r+W+hOWcqCBgQW5kcm9pZC9kYXRhL2NvbS50ZW5jZW50Lm1vYmlsZXFxL1RlbmNlbnQvUVFmaWxlX3JlY3YvYO+8jOaXp+eJiCBRUSDmlofku7bmjqXmlLbot6/lvoTliJnlnKggYFRlbmNlbnQvUVFmaWxlX3JlY3YvYO+8m+aWsOeJiOW+ruS/oeaWh+S7tuaOpeaUtui3r+W+hOWcqCBgQW5kcm9pZC9kYXRhL2NvbS50ZW5jZW50Lm1vYmlsZXFxL1RlbmNlbnQvTWljcm9Nc2cvRG93bmxvYWRg77yM5pen54mI5b6u5L+h5paH5Lu25o6l5pS26Lev5b6E5YiZ5ZyoIGBUZW5jZW50L01pY3JvTXNnL0Rvd25sb2FkYOOAgioKMy4gKkFuZHJvaWQgMTEg5Y+K5Lul5LiK57O757uf54mI5pys55So5oi377yM55Sx5LqO57O757uf6ZmQ5Yi277yM5peg5rOV6K6/6ZeuIGBBbmRyb2lkL2RhdGFgIOebruW9leOAgioKCiMjIyA2LiDmlYjpqozkuabmupDmmL7npLrlpLHmlYjlsLHor7TmmI7kuabmupDkuI3og73nlKjkuoblkJfvvJ8K5pWI6aqM5Lmm5rqQ5Y+q5piv5rWL6K+V5Lmm5rqQ77yM5Y+v5Lul5YGa5Li65Y+C6ICD77yM5L2G5aSx5pWI5LqG5LiN5Luj6KGo5Lmm5rqQ5LiN6IO955So5LqG44CCCgojIyMgNy4g4oCc5Y+R546w4oCd5ZKM5q2j54mI5Lmm5rqQ6IO95LiN6IO95L2/55So77yfCuWPkeeOsOWSjOato+eJiOS5pua6kOWPquiDveeUqOadpeaJvuS5puaIlueci+aOkuihjOamnO+8jOS4jeiDveeUqOadpeeci+S5pu+8jOWmgumcgOeci+S5puivt+WIh+aNouS5pua6kOOAggoKIyMjIDguIOS4uuS7gOS5iOS5pua6kOi/meS5iOWkmu+8jOKAnOWPkeeOsOKAnemHjOWNtOWPquacieS4gOeCueeCue+8nwrkuabmupDmg7PopoHlnKjlj5HnjrDnlYzpnaLph4zmmL7npLrpnIDopoHlnKjkuabmupDph4zmt7vliqDlj5HnjrDop4TliJnvvIzlubbkuI3mmK/miYDmnInkuabmupDpg73mnInlj5HnjrDop4TliJnjgIIKCiMjIOacrOWcsC9XZWJEYXbov5znqIvkuabnsY3nm7jlhbMKCiMjIyAxLiDnm67liY3pmIXor7vmlK/mjIHlk6rkupvmoLzlvI/nmoTmnKzlnLDkuabnsY3vvJ8K55uu5YmN5pSv5oyBIFRYVCDlkowgRVBVQiDmoLzlvI/jgIIKCiMjIyAyLiDlpoLkvZXlr7zlhaXmnKzlnLAvV2ViRGF26L+c56iL5Lmm57GN77yfCuacrOWcsO+8muWcqOS5puaetumhtemdoueCueWHu+WPs+S4iuinkuKAnCoq4oGdKirigJ3vvIzpgInmi6nigJwqKua3u+WKoOacrOWcsCoq4oCd77yM5o6I5LqI55u45YWz5p2D6ZmQ5ZCO5Y2z5Y+v5a+85YWl5pys5Zyw5Lmm57GN44CC5Lmf5Y+v5Zyo5paH5Lu2566h55CG5Zmo5Lit5L2/55So44CQ6ZiF6K+744CR5omT5byA55u45YWz5Lmm57GN44CCCgrov5znqIvvvJrlnKjkuLvpobXpnaLngrnlh7vlj7PkuIrop5Ig4oCcKirigZ0qKuKAne+8jOmAieaLqSAqKldlYkRhduS5puexjSoq77yM5q2j56Gu6YWN572u5aW95ZCO5Y2z5Y+v55yL5Yiw5LiK5Lyg55qE6L+c56iL5Lmm57GN77yM54K55Ye7ICoq5Yqg5YWl5Lmm5p62Kiog5oyJ6ZKu5a+85YWl5Y2z5Y+v44CCCgojIyMgMy4g5aaC5L2V5LiK5Lyg5pys5Zyw5Lmm57GN5YiwIFdlYkRhdiDov5znqIvvvJ8K6ZW/5oyJ5pys5Zyw5Lmm57GN77yM6L+b5YWl5Lmm57GN6K+m5oOF6aG177yM54K55Ye75Y+z5LiK6KeSIOKAnCoq4oGdKirigJ3vvIzpgInmi6kgKirkuIrkvKBXZWJEYXYqKu+8jOetieW+heWHoOenkuWQjuWNs+WPr+S4iuS8oOWIsOi/nOeoi+OAggoK5oiW6L+b5YWl5Lmm57GN57yT5a2Y6aG16Z2i77yM54K55Ye75Y+z5LiK6KeSIOKAnCoq4oGdKirigJ3vvIzpgInmi6kgKirlr7zlh7rliLAgV2ViRGF2KirvvIzlnKjkuabnsY3lr7zlh7rml7bkvr/lj6/lkIzml7bkuIrkvKDliLDov5znqIvjgIIKCiMjIyA0LiDlr7zlhaUgVFhUIOaWh+S7tuaPkOekuuKAnExvYWRUb2NFcnJvcuKAneaIluKAnExpc3QgaXMgZW1wdHnigJ3mmK/mgI7kuYjlm57kuovvvJ8KKiDor7flhYjljrvlupTnlKjor6bmg4XkuK3noa7orqTmmK/lkKbmjojkuojkuobjgJDpmIXor7vjgJHigJzor7vlhpnmiYvmnLrlrZjlgqjigJ3nmoTmnYPpmZDjgIIKKiDoh6rliqjor4bliKvnm67lvZXlpLHotKXvvIzlj6/og73mmK/nm7jlhbPnm67lvZXop4TliJnmnKrlvIDlkK/vvIzor7fngrnlh7vlj7PkuIrop5LnmoTmjaLmupDmjInpkq7miYvliqjmm7TmjaLnm67lvZXop4TliJnjgIIKCuWmguaenOWwneivleaJgOacieinhOWImeWdh+aXoOazleivhuWIq++8jOivt+WcqCBHaXRIdWIg5LiK5o+Q5LqkIElzc3VlIOW5tumZhOS4iuebuOWFsyBUWFQg5paH5Lu277yM5Lmf5Y+v5Lul5Y+R6YCB6YKu5Lu26IezIGlAcW5tbGdiLnRyYWRl77yI5qCH6aKY77yabGVnYWRvIOacrOWcsOaWh+S7tueroOiKguaXoOazleivhuWIq++8m+WGheWuueWvueWFtuWFt+S9k+aDheWGtei/m+ihjOeugOimgeivtOaYju+8jOmZhOS7tuS4iuS8oOebuOWFsyBUWFQg5paH5Lu277yJ44CCCgojIyMgNS4g5aaC5L2V5LiL6L295Lmm57GN5Yiw5pys5Zyw77yfCuaKiuWcqOe6v+S5puexjeWKoOWFpeWIsOS5puaetuWQju+8jOWcqOS5puaetumhtemdoueCueWHu+WPs+S4iuinku+8jOmAieaLqeKAnCoq56a757q/57yT5a2YKirigJ3ljbPlj6/jgIIKCiMjIyA2LiDlpoLkvZXoh6rlrprkuYnlr7zlh7rnmoQgVFhUIOaIliBFUFVCIOaWh+S7tuWQjeensO+8nwoqIOeCueWHu+KAnCoq56a757q/57yT5a2YKirigJzigJTigJTigJ0qKuWvvOWHuuaWh+S7tuWQjSoq4oCcCiog5L2/55So5pa55rOVOgogIC0g5a+85Ye65paH5Lu25ZCN5pSv5oyBIGpzIOivreazlQogIC0g5Y+v55So5Y+Y6YePOiBuYW1l77yI5Lmm5ZCN77yJ5ZKMIGF1dGhvcu+8iOS9nOiAhe+8iQogIC0g56S65L6LOgogID4gbmFtZSArICLkvZzogIU6IiArIGF1dGhvcgogIC0g5a+85Ye65paH5Lu25ZCNOgogID4gIExlZ2FkbyDmmK/mnIDlpb3nmoTlnKjnur/pmIXor7vova/ku7Yg5L2c6ICFOiBrdW5mZWkKCioq44CQ5rOo44CRKiogKm5hbWXjgIFhdXRob3Ig562J5Y+Y6YeP5LiO5a2X56ym5Liy55qE5ou85o6l6YO96ZyA6KaB5ZyoIEpTT04g5LiK5LiL5paH546v5aKD5Lit6L+b6KGM77yM5Y2z5b+F6aG75L2/55SoIGB7fWAg5bCG5Y+Y6YeP5LiO5a2X56ym5Liy5YyF6KO56LW35p2l44CCKgoKIyMjIDcuIOS4uuS7gOS5iOaIkeaJk+W8gOacrOWcsOeahCBUWFQg5paH5Lu277yM5pi+56S65YaF5a655Y205piv5Lmx56CB77yfCumDqOWIhue8lueggeWcqOmYheivu+S4iuS8muivhuWIq+mUmeivr++8jOW7uuiuruWFiOeUqOaWh+acrOe8lui+keWZqOi9rOaNouS4uuW4uOeUqOeahCBVVEYtOCDmoLzlvI/jgIIKCiMjIyA4LiDpmIXor7vlr7npg6jliIbmiormraPmlofvvIjlpoLmiYDmnInlkKvlvJXlj7fnmoTlj6XlrZDvvInor4bliKvmiJDmoIfpopjvvIzlpoLkvZXop6PlhrPvvJ8K54K55Ye75Y+z5LiK6KeS5pu05o2i55uu5b2V6KeE5YiZ5Y2z5Y+v44CCCgojIyDkuabnsY3nlYzpnaLnm7jlhbMKCiMjIyAxLiDlpoLkvZXliLfmlrDkuabmnrbvvJ8K5Zyo5Lmm5p6255WM6Z2i5LiL5ouJ5Y2z5Y+v5Yi35paw44CCCgojIyMgMi4g5Lmm5p6255WM6Z2i5Lmm57GN5Y+z5LiK6KeS55qE57qi6Imy5oiW6ICF54Gw6Imy6IOM5pmv5bCP5pWw5a2X5Luj6KGo5LuA5LmI77yfCue6ouiJsuS7o+ihqOS5puexjeacieabtOaWsO+8jOeBsOiJsuS7o+ihqOaXoOabtOaWsO+8jOaVsOWtl+S7o+ihqOacquivu+eroOiKguOAggoKIyMjIDMuIOWmguS9leafpeeci+S5puexjeivpuaDhe+8nwrplb/mjInkuabnsY3ljbPlj6/mn6XnnIvjgIIKCiMjIyA0LiDlpoLkvZXlr7nkuabmnrbkuIrnmoTkuabov5vooYzliKDpmaTjgIHliIfmjaLkuabmnrbnmoTmk43kvZzvvJ8K5Lmm57GN6K+m5oOF6aG15pON5L2c5Y2z5Y+v44CCCgojIyMgNS4g5aaC5L2V56aB5q2i5oiW5YWB6K645p+Q5pys5Lmm5pu05paw77yfCuS5puexjeivpuaDhemhte+8jOeCueWHu+WPs+S4iuinkuKAlOKAlOKAnCoq5YWB6K645pu05pawKirigJ3jgIIKCiMjIyA2LiDlpoLkvZXmm7TmjaLlsI/or7TlsIHpnaLjgIHlkI3lrZfjgIHkvZzogIXmiJbnroDku4vvvJ8K5Lmm57GN6K+m5oOF6aG177yM54K55Ye75Y+z5LiK6KeS5L+u5pS55oyJ6ZKu44CCCgojIyMgNy4g5oCO5LmI5L2/55So6Ieq5a6a5LmJ5a2X5L2T77yfCumYheivu+eVjOmdouKAlOKAlOKAnCoq5a2X5L2TKirigJ3igJTigJTngrnlh7vlj7PkuIrop5LpgInmi6nlrZfkvZPmlofku7bot6/lvoTjgIIKCiMjIyA4LiDnm67liY3mlK/mjIHlk6rkupvmoLzlvI/nmoTlrZfkvZPmlofku7bvvJ8K55uu5YmN5pSv5oyBIFRURiDlkowgT1RGIOagvOW8j+OAggoKIyMjIDkuIOS5puexjee7j+W4uOKAnOato+WcqOWKoOi9veS4reKAneaAjuS5iOWKnu+8nwrlnKjnur/kuabnsY3lh7rnjrDov5nkuKrpl67popjpgJrluLjmmK/nlLHkuo7mupDotKjph4/kuI3lpb3miJbkuI3lhbzlrrnlvJXotbfnmoTvvIzlj6/ku6XmjaLlhbblroPmupDlpJror5Xor5XvvJvmnKzlnLDkuabnsY3lh7rnjrDov5nkuKrpl67popjlpKfmpoLnjofmmK/nm67lvZXop4TliJnpl67popjvvIzmiYvliqjliIfmjaLop4TliJnlj6/ku6Xop6PlhrPjgIIKCiMjIyAxMC4g5Lmm57GN5YaF5a655Y+q5pyJ5qCH6aKY77yM5q2j5paH5YaF5a655piv6Lev5b6E5oCO5LmI5Yqe77yfCumAmuW4uOaYr+e8k+WtmOi3r+W+hOW8lei1t+eahO+8jOabtOaNoue8k+WtmOi3r+W+hOWNs+WPr+OAggoKIyMjIDExLiDnnIvkuabml7blpoLpgYfliLDigJznm67lvZXkuLrnqbrigJ3jgIHigJzliqDovb3lpLHotKXigJ3miJbplb/kuLLoi7HmlofnrYnmg4XlhrXmgI7kuYjlip7vvJ8K5Zyo57q/5Lmm57GN5LiA6Iis5piv5Lmm5rqQ6Zeu6aKY77yM5YiH5o2i5oiW5pu05paw5Lmm5rqQ5Y2z5Y+v44CC5pys5Zyw5Lmm57GN6K+35bCd6K+V5omL5Yqo5pu05o2i55uu5b2V6KeE5YiZ44CCCgojIyMgMTIuIOS4uuS7gOS5iOavj+S4gOeroOeahOacgOWQjuS4gOmhte+8jOmYheivu+eahOaWh+Wtl+WSjOaoque6v+iDjOaZr+aAu+aYr+WvueS4jem9kO+8nwror7flnKjigJwqKuiuvue9rioq4oCd4oCU4oCU4oCcKirmloflrZflupXpg6jlr7npvZAqKuKAnemAiemhueS4reWFs+mXreW6lemDqOWvuem9kO+8jOWGjeiwg+aVtOaOkueJiOOAggoKIyMjIDEzLiDmvKvnlLvmupDmiJblm77niYfnq6DoioLlj6rog73nnIvliLDnrKzkuIDpobXvvIzlpoLkvZXop6PlhrPvvJ8K6K+35YWI5p+l55yL5Y6f572R6aG15piv5ZCm5q2j5bi477yM6Iul5q2j5bi477yM6K+35Zyo5Lmm57GN6ZiF6K+755WM6Z2i54K55Ye75Y+z5LiK6KeS55qE4oCcKirigZ0qKuKAneaMiemSru+8jOWcqOW8ueWHuueahOiPnOWNleS4re+8jOmAieaLqeKAnCoq57+76aG15Yqo55S7KOacrOS5pikqKuKAne+8jOWwhue/u+mhteWKqOeUu+abtOaUueS4uuKAnCoq5rua5YqoKirigJ3jgIIKCiMjIyAxNC4g6ZiF6K+75Zu+54mH56ug6IqC44CB5ryr55S75oiWIEVQVUIg5o+S5Zu+5pe277yM5Zu+54mH6KKr57yp5pS+5Yiw5LiA6aG15Lit77yM5Lul6Iez5peg5rOV55yL5riF77yM5aaC5L2V5aSE55CG77yfCiog5Li05pe25aSE55CG5pa55qGI77ya6ZW/5oyJ5Zu+54mH5Y+v5Lul6L+b6KGM5Y+M5oyH57yp5pS+44CC5Zu+54mH56ug6IqC6K+35YWI5Y+C6ICDIFExMyDkuK3nmoTmlrnmoYjlsIbnv7vpobXliqjnlLvmm7TmlLnkuLrigJwqKua7muWKqCoq4oCd44CCCiogMy4wIOaXp+eJiOWPr+S7peeCueWHu+S5puexjeeVjOmdoueahOeroOiKguagh+mimOi/m+WFpeKAnCoq57yW6L6R5Lmm5rqQKirigJ3nlYzpnaLvvIzlnKjigJwqKuato+aWhyoq4oCd4oCU4oCU4oCcKirlm77niYfmoLflvI8qKuKAneS4reWhq+WFpSAqYGZ1bGxgKu+8jOS/neWtmOabtOaUue+8jOWIt+aWsOW9k+WJjeeroOiKguWNs+WPr+OAggoqIDMuMCDmlrDniYjlj6/ku6Xnm7TmjqXlnKjkuabnsY3pmIXor7vnlYzpnaLngrnlh7vlj7PkuIrop5LnmoTigJwqKuKBnSoq4oCd5oyJ6ZKu77yM6YCJ5oup4oCcKirlm77niYfmoLflvI8qKuKAneKAlOKAlCoqKmBmdWxsYCoqKuOAggoKCiMjIOabv+aNouWHgOWMluebuOWFswoKIyMjIDEuIOabv+aNouWHgOWMluaYr+S7gOS5iO+8nwrmm7/mjaLlh4DljJblj6/ku6XljrvpmaTkuabnsY3lhoXlrrnph4znmoTlub/lkYrjgIHplJnliKvlrZfjgIHlsY/olL3or43nrYnjgIIKCiMjIyAyLiDlpoLkvZXoh6rlt7Hloavlhpnlh4DljJbmm7/mjaLop4TliJnvvJ8KKiDnrKzkuIDooYzvvJrmm7/mjaLop4TliJnlkI3np7DjgILor7fmoLnmja7oh6rlt7HpnIDmsYLlr7nmm7/mjaLlh4DljJbop4TliJnov5vooYzlkb3lkI3vvJsKKiDnrKzkuozooYzvvJrliIbnu4TjgILlh4DljJbop4TliJnnmoTliIbnu4Tnu4TliKvvvJsKKiDnrKzkuInooYzvvJrmm7/mjaLop4TliJnjgILloavlhpnpnIDopoHooqvmm7/mjaLnmoTlhoXlrrnvvJsKKiDnrKzlm5vooYzvvJrmm7/mjaLkuLrjgILloavlhpnmg7Pmm7/mjaLmiJDnmoTlhoXlrrnvvIjlpoLkuI3loavliJnpu5jorqTooajnpLrliKDpmaTnrKzkuInooYzph4zloavlhpnnmoTlhoXlrrnvvInvvJsKKiDnrKzkupTooYzvvJrmm7/mjaLojIPlm7TvvIzpgInloavkuablkI3miJbogIXmupDlkI3jgILloavlhpnmraTmm7/mjaLlh4DljJbop4TliJnpnIDopoHlr7nlk6rmnKzkuabnsY3miJbogIXlk6rkuKrkuabmupDnlJ/mlYjvvIjlpoLkuI3loavliJnlr7nmiYDmnInkuabnsY3lkozkuabmupDnlJ/mlYjvvInjgIIKCioq44CQ5rOo44CRKiogKuWmguW4uOinhOWOu+mZpOaWueazleWOu+mZpOS4jeaOie+8jOWImemcgOimgeWLvumAieKAnOS9v+eUqOato+WImeihqOi+vuW8j+KAne+8jOWQjOaXtuesrOS4ieihjOmHjOeahOabv+aNouinhOWImeS5n+mcgOimgeaMieeFp+ato+WImeihqOi+vuW8j+adpeWhq+WGme+8iOato+WImeihqOi+vuW8j+Whq+WGmeaWueazleWPr+iHquihjOe9keS4iuaQnOe0ouWtpuS5oO+8ieOAgioKCgojIyDlpIfku73nm7jlhbMKCiMjIyAxLiDkupHlpIfku73lnKjlk6rvvJ8K4oCcKirmiJHnmoQqKuKAneKAlOKAlOKAnCoq5aSH5Lu95LiO5oGi5aSNKirigJ3igJTigJTigJwqKldlYkRhdiDorr7nva4qKuKAneOAggoKIyMjIDIuIOWmguS9leaTjeS9nOi/m+ihjOS6keWkh+S7ve+8nwoqIOS+p+agj+iuvue9ru+8jFdlYkRhdiDorr7nva7vvJsKKiDmraPnoa7loavlhpkgV2ViREFWIOacjeWKoeWZqOWcsOWdgOOAgei0puWPt+WSjOWvhuegge+8mwoqIOaXoOmcgOaTjeS9nO+8jEFQUCDpu5jorqTmr4/lpKnoh6rliqjkupHlpIfku73kuIDmrKHjgIIKCuS9nOiAheWcqOatpOivmuaMmuaOqOiNkOS9v+eUqOOAkOWdmuaenOS6keOAkei/m+ihjCBXZWJEYXYg5aSH5Lu944CCCgrlpoLmnpznm7TmjqXlnKjmiYvmnLrkuIrms6jlhozvvIzpobvkuIvovb3jgJDlnZrmnpzkupHjgJFBUFDvvIzmraXpqqTovoPkuLrnuYHnkJDjgILmjqjojZDlnKjnlLXohJHkuIrov5vooYzmk43kvZzvvJoKMS4g5omT5byA5rOo5YaM6ZO+5o6l77yaaHR0cHM6Ly93d3cuamlhbmd1b3l1bi5jb20vZC9zaWdudXAg77ybCjIuIOazqOWGjOWQju+8jOi/m+WFpeWdmuaenOS6ke+8mwozLiDngrnlh7vlj7PkuIrop5LotKbmiLflkI3lpITpgInmi6nigJwqKui0puaIt+S/oeaBryoq4oCd77yM54S25ZCO6YCJ5oup4oCcKirlronlhajpgInpobkqKuKAne+8mwo0LiDlnKjigJwqKuWuieWFqOmAiemhuSoq4oCd5Lit5om+5Yiw4oCcKirnrKzkuInmlrnlupTnlKjnrqHnkIYqKuKAne+8jOW5tumAieaLqeKAnCoq5re75Yqg5bqU55SoKirigJ3vvIzovpPlhaXlkI3np7DvvIjlpoLigJzpmIXor7vigJ3vvInlkI7vvIzkvJrnlJ/miJDlr4bnoIHvvIzpgInmi6nlrozmiJDvvJsKNS4g5YW25LitIGBodHRwczovL2Rhdi5qaWFuZ3VveXVuLmNvbS9kYXYvYCDlsLHmmK/loavlhaXigJwqKldlYkRBViDmnI3liqHlmajlnLDlnYAqKuKAneeahOWGheWuue+8jOKAnCoq5L2/55So5oOF5Ya1KirigJ3lkI7pnaLnmoTpgq7nrrHlnLDlnYDlsLHmmK/kvaDnmoTigJwqKldlYkRBViDotKblj7cqKuKAne+8jOeCueWHu+KAnCoq5pi+56S65a+G56CBKirigJzlkI7lvpfliLDnmoTlr4bnoIHlsLHmmK/kvaDnmoTigJwqKldlYkRBViDlr4bnoIEqKuKAneOAggoKIyMjIDMuIOWFs+S6juS6keWkh+S7veeahOebuOWFs+ivtOaYjgoK5Zyo5q2j56Gu6K6+572u5aW95LqR5aSH5Lu955qE5oOF5Ya15LiL77yMQVBQIOm7mOiupOavj+WkqeiHquWKqOS6keWkh+S7veS4gOasoe+8jOW9k+aXpeWkmuasoeaJi+WKqOS6keWkh+S7veS8muWvueW9k+aXpeeahOaXp+S6keWkh+S7veaWh+S7tui/m+ihjOimhueblu+8jOW5tuS4jeS8muimhuebluS5i+WJjeWPiuS5i+WQjuS4jeWQjOaXpeacn+eahOWkh+S7veaWh+S7tu+8jOavj+WkqeaJgOiHquWKqOS6keWkh+S7veeahOaWh+S7tuS8muaMieeFp+aXpeacn+i/m+ihjOWRveWQjeOAggoKIyMjIDQuIOacrOWcsOWkh+S7veWSjOS6keWkh+S7vemDveiDveWkh+S7veWTquS6m+S4nOilv++8nwrkuabmnrbjgIHnnIvkuabov5vluqbjgIHmkJzntKLorrDlvZXjgIHkuabmupDjgIHmm7/mjaLlkowgQVBQIOiuvue9ruetiemDveS8muWkh+S7ve+8jOWfuuacrOa2teebluaJgOacieWGheWuueOAggoKIyMjIDUuIOWHuueOsOafkOS6m+acquefpSBCdWcg5oCO5LmI5Yqe77yfCua4hemZpOi9r+S7tuaVsOaNruivleivleeci++8jOS4jeihjOWGjei/m+ihjOWPjemmiOOAggoKCiMjIOWFtuS7lgoKIyMjIDEuIOWmguS9leWQrOS5pu+8nwrlj6/ku6Xkvb/nlKjmiYvmnLroh6rluKbnmoTmnJfor7vlvJXmk47vvIzkuZ/lj6/kvb/nlKjnrKzkuInmlrnlpoIgR29vZ2xl77yI6LC35q2M77yJ5oiW5bCP57Gz562J5pyX6K+75byV5pOO44CCCgrjgJDlhbfkvZPmk43kvZzjgJEq5a6J6KOF4oCU4oCU57O757uf6K6+572u4oCU4oCU5YW25LuW6auY57qn6K6+572u4oCU4oCU6L6F5Yqp5Yqf6IO94oCU4oCUVFRTIOi+k+WHuuKAlOKAlOmAieaLqeWuieijheeahOacl+ivu+W8leaTju+8iOS4jeWQjOWTgeeJjOaJi+acuueahOaTjeS9nOaWueazleWPiuatpemqpOS5n+S4jeWQjO+8jOinhuaDheWGteiAjOWumu+8ieOAgioKCiMjIyAyLiDlpoLkvZXorr7nva7lsY/luZXmlrnlkJHjgIHlsY/luZXmmL7npLrml7bplb/jgIHmmL7npLov6ZqQ6JeP54q25oCB5qCP44CB5pi+56S6L+makOiXj+WvvOiIquagj+OAgemfs+mHj+mUrue/u+mhteOAgemVv+aMiemAieaLqeaWh+acrOOAgeeCueWHu+aAu+aYr+e/u+S4i+S4gOmhteaIluiHquWumuS5iee/u+mhteaMiemUru+8nwrpmIXor7vnlYzpnaLigJTigJTigJwqKuiuvue9rioq4oCd77yI5Y+v5LiK5YiS77yM5LiL6Z2i6L+Y5pyJ5YW25LuW6K6+572u77yJ44CCCgojIyMgMy4g5pCc57Si55qE5pe25YCZ5oSf6KeJ5omL5py65Y2h6aG/77yM5aaC5L2V6Kej5Yaz77yfCuKAnCoq5oiR55qEKirigJ3igJTigJTigJwqKuWFtuS7luiuvue9rioq4oCd4oCU4oCU6LCD5L2O4oCcKirmm7TmlrDlkozmkJzntKLnur/nqIvmlbAqKuKAneOAggo=
+# 帮助文档
+
+【温馨提醒】 *本帮助可以在“**我的**”——右上角帮助按钮再次打开，更新前一定要做好备份，以免数据丢失！*
+
+## 新人必读 
+
+### 1. 为什么第一次安装好之后什么东西都没有？
+阅读只是一个转码工具，不提供内容。
+
+### 2. 正文出现缺字漏字、内容缺失或排版错乱等情况，如何处理？
+有可能是净化规则出现问题，先关闭替换净化并刷新，再观察是否正常。如果正常说明净化规则存在误杀，如果关闭后仍然出现相关问题，请点击源链接查看原文与正文是否相同，如果不同，再进行反馈。
+
+### 3. 漫画源看书显示乱码，如何解决？
+【异次元】和【阅读】是两个不同的软件，**两个软件的源并不通用**，请导入【阅读】的支持的漫画源！
+
+## 书源相关
+
+### 1. 如何导入本地书源文件？
+以导入 QQ 接收到的书源文件为例：
+* 下载群文件里的书源文件；
+* 打开【阅读】软件；
+* 点击“**我的**”——“**书源管理**”；
+* 点击右上角选择“**本地导入**”；
+* 左下角选择书源文件所在的路径；
+* 点击书源文件导入；
+* 导入后返回书源管理界面；
+
+**【注】** 
+1. *新版 QQ 文件下载路径：`Android/data/com.tencent.mobileqq/Tencent/QQfile_recv/`。*
+2. *书源格式后缀有 .txt 和 .json，其中 .json 文件在某些情况下可能无法导入，需要修改后缀为 .txt 才可导入。*
+
+### 2. 如何新建大佬发的单独书源？
+* 复制书源代码；
+* 打开阅读软件；
+* 点击“**我的**”——“**书源管理**”；
+* 右上角“**⁝**”——“**+ 新建书源**”；
+* 进入后点击右上角“**⁝**”——“**粘贴源**”；
+* 粘贴完成后点击上方保存“**🖫**”按钮；
+* 本次新建单独书源操作完成。
+
+**【注】** *如果书源有错误或者复制不全会显示格式错误，请重新复制。*
+
+### 3. 为什么导入 2.0 书源后无法阅读？
+部分 2.0 书源并不适用于 3.0 版本的阅读，建议导入后进行筛选。
+
+### 4. 【阅读】2.0 数据如何导入【阅读】3.0？
+先对【阅读】2.0 的数据进行备份，然后进入【阅读】3.0，点击“**我的**”，选择“**备份与恢复**”，再点击“**导入旧版本数据**”。
+
+### 5. 如何给朋友分享我的书源？
+* 打开【阅读】软件；
+* 点击备份；
+* 打开手机系统自带的文件管理；
+* 在手机内置存储根目录找到 `YueDu3.0` 文件夹；
+* 找到 `myBookSource.json`，长按选择分享；
+* 选择微信分享或者 QQ 分享；
+* 选择你要分享的好友点击发送；
+* 好友接收后在手机内置存储根目录找到 `myBookSource.json` 文件；
+* 复制该文件到手机内置存储根目录找到 `YueDu3.0` 文件夹（如已有该文件请先删除该文件或者备份到其他地方再复制到文件夹）；
+* 打开【阅读】软件点击恢复。
+
+**【注】**
+1. *备份路径如已修改过请在修改后的路径下查找书源文件。*
+2. *Android 10 及以下版本系统，新版 QQ 文件接收路径在 `Android/data/com.tencent.mobileqq/Tencent/QQfile_recv/`，旧版 QQ 文件接收路径则在 `Tencent/QQfile_recv/`；新版微信文件接收路径在 `Android/data/com.tencent.mobileqq/Tencent/MicroMsg/Download`，旧版微信文件接收路径则在 `Tencent/MicroMsg/Download`。*
+3. *Android 11 及以上系统版本用户，由于系统限制，无法访问 `Android/data` 目录。*
+
+### 6. 效验书源显示失效就说明书源不能用了吗？
+效验书源只是测试书源，可以做为参考，但失效了不代表书源不能用了。
+
+### 7. “发现”和正版书源能不能使用？
+发现和正版书源只能用来找书或看排行榜，不能用来看书，如需看书请切换书源。
+
+### 8. 为什么书源这么多，“发现”里却只有一点点？
+书源想要在发现界面里显示需要在书源里添加发现规则，并不是所有书源都有发现规则。
+
+## 本地/WebDav远程书籍相关
+
+### 1. 目前阅读支持哪些格式的本地书籍？
+目前支持 TXT 和 EPUB 格式。
+
+### 2. 如何导入本地/WebDav远程书籍？
+本地：在书架页面点击右上角“**⁝**”，选择“**添加本地**”，授予相关权限后即可导入本地书籍。也可在文件管理器中使用【阅读】打开相关书籍。
+
+远程：在主页面点击右上角 “**⁝**”，选择 **WebDav书籍**，正确配置好后即可看到上传的远程书籍，点击 **加入书架** 按钮导入即可。
+
+### 3. 如何上传本地书籍到 WebDav 远程？
+长按本地书籍，进入书籍详情页，点击右上角 “**⁝**”，选择 **上传WebDav**，等待几秒后即可上传到远程。
+
+或进入书籍缓存页面，点击右上角 “**⁝**”，选择 **导出到 WebDav**，在书籍导出时便可同时上传到远程。
+
+### 4. 导入 TXT 文件提示“LoadTocError”或“List is empty”是怎么回事？
+* 请先去应用详情中确认是否授予了【阅读】“读写手机存储”的权限。
+* 自动识别目录失败，可能是相关目录规则未开启，请点击右上角的换源按钮手动更换目录规则。
+
+如果尝试所有规则均无法识别，请在 GitHub 上提交 Issue 并附上相关 TXT 文件，也可以发送邮件至 i@qnmlgb.trade（标题：legado 本地文件章节无法识别；内容对其具体情况进行简要说明，附件上传相关 TXT 文件）。
+
+### 5. 如何下载书籍到本地？
+把在线书籍加入到书架后，在书架页面点击右上角，选择“**离线缓存**”即可。
+
+### 6. 如何自定义导出的 TXT 或 EPUB 文件名称？
+* 点击“**离线缓存**“——”**导出文件名**“
+* 使用方法:
+  - 导出文件名支持 js 语法
+  - 可用变量: name（书名）和 author（作者）
+  - 示例:
+  > name + "作者:" + author
+  - 导出文件名:
+  >  Legado 是最好的在线阅读软件 作者: kunfei
+
+**【注】** *name、author 等变量与字符串的拼接都需要在 JSON 上下文环境中进行，即必须使用 `{}` 将变量与字符串包裹起来。*
+
+### 7. 为什么我打开本地的 TXT 文件，显示内容却是乱码？
+部分编码在阅读上会识别错误，建议先用文本编辑器转换为常用的 UTF-8 格式。
+
+### 8. 阅读对部分把正文（如所有含引号的句子）识别成标题，如何解决？
+点击右上角更换目录规则即可。
+
+## 书籍界面相关
+
+### 1. 如何刷新书架？
+在书架界面下拉即可刷新。
+
+### 2. 书架界面书籍右上角的红色或者灰色背景小数字代表什么？
+红色代表书籍有更新，灰色代表无更新，数字代表未读章节。
+
+### 3. 如何查看书籍详情？
+长按书籍即可查看。
+
+### 4. 如何对书架上的书进行删除、切换书架的操作？
+书籍详情页操作即可。
+
+### 5. 如何禁止或允许某本书更新？
+书籍详情页，点击右上角——“**允许更新**”。
+
+### 6. 如何更换小说封面、名字、作者或简介？
+书籍详情页，点击右上角修改按钮。
+
+### 7. 怎么使用自定义字体？
+阅读界面——“**字体**”——点击右上角选择字体文件路径。
+
+### 8. 目前支持哪些格式的字体文件？
+目前支持 TTF 和 OTF 格式。
+
+### 9. 书籍经常“正在加载中”怎么办？
+在线书籍出现这个问题通常是由于源质量不好或不兼容引起的，可以换其它源多试试；本地书籍出现这个问题大概率是目录规则问题，手动切换规则可以解决。
+
+### 10. 书籍内容只有标题，正文内容是路径怎么办？
+通常是缓存路径引起的，更换缓存路径即可。
+
+### 11. 看书时如遇到“目录为空”、“加载失败”或长串英文等情况怎么办？
+在线书籍一般是书源问题，切换或更新书源即可。本地书籍请尝试手动更换目录规则。
+
+### 12. 为什么每一章的最后一页，阅读的文字和横线背景总是对不齐？
+请在“**设置**”——“**文字底部对齐**”选项中关闭底部对齐，再调整排版。
+
+### 13. 漫画源或图片章节只能看到第一页，如何解决？
+请先查看原网页是否正常，若正常，请在书籍阅读界面点击右上角的“**⁝**”按钮，在弹出的菜单中，选择“**翻页动画(本书)**”，将翻页动画更改为“**滚动**”。
+
+### 14. 阅读图片章节、漫画或 EPUB 插图时，图片被缩放到一页中，以至无法看清，如何处理？
+* 临时处理方案：长按图片可以进行双指缩放。图片章节请先参考 Q13 中的方案将翻页动画更改为“**滚动**”。
+* 3.0 旧版可以点击书籍界面的章节标题进入“**编辑书源**”界面，在“**正文**”——“**图片样式**”中填入 *`full`*，保存更改，刷新当前章节即可。
+* 3.0 新版可以直接在书籍阅读界面点击右上角的“**⁝**”按钮，选择“**图片样式**”——***`full`***。
+
+
+## 替换净化相关
+
+### 1. 替换净化是什么？
+替换净化可以去除书籍内容里的广告、错别字、屏蔽词等。
+
+### 2. 如何自己填写净化替换规则？
+* 第一行：替换规则名称。请根据自己需求对替换净化规则进行命名；
+* 第二行：分组。净化规则的分组组别；
+* 第三行：替换规则。填写需要被替换的内容；
+* 第四行：替换为。填写想替换成的内容（如不填则默认表示删除第三行里填写的内容）；
+* 第五行：替换范围，选填书名或者源名。填写此替换净化规则需要对哪本书籍或者哪个书源生效（如不填则对所有书籍和书源生效）。
+
+**【注】** *如常规去除方法去除不掉，则需要勾选“使用正则表达式”，同时第三行里的替换规则也需要按照正则表达式来填写（正则表达式填写方法可自行网上搜索学习）。*
+
+
+## 备份相关
+
+### 1. 云备份在哪？
+“**我的**”——“**备份与恢复**”——“**WebDav 设置**”。
+
+### 2. 如何操作进行云备份？
+* 侧栏设置，WebDav 设置；
+* 正确填写 WebDAV 服务器地址、账号和密码；
+* 无需操作，APP 默认每天自动云备份一次。
+
+作者在此诚挚推荐使用【坚果云】进行 WebDav 备份。
+
+如果直接在手机上注册，须下载【坚果云】APP，步骤较为繁琐。推荐在电脑上进行操作：
+1. 打开注册链接：https://www.jianguoyun.com/d/signup ；
+2. 注册后，进入坚果云；
+3. 点击右上角账户名处选择“**账户信息**”，然后选择“**安全选项**”；
+4. 在“**安全选项**”中找到“**第三方应用管理**”，并选择“**添加应用**”，输入名称（如“阅读”）后，会生成密码，选择完成；
+5. 其中 `https://dav.jianguoyun.com/dav/` 就是填入“**WebDAV 服务器地址**”的内容，“**使用情况**”后面的邮箱地址就是你的“**WebDAV 账号**”，点击“**显示密码**“后得到的密码就是你的“**WebDAV 密码**”。
+
+### 3. 关于云备份的相关说明
+
+在正确设置好云备份的情况下，APP 默认每天自动云备份一次，当日多次手动云备份会对当日的旧云备份文件进行覆盖，并不会覆盖之前及之后不同日期的备份文件，每天所自动云备份的文件会按照日期进行命名。
+
+### 4. 本地备份和云备份都能备份哪些东西？
+书架、看书进度、搜索记录、书源、替换和 APP 设置等都会备份，基本涵盖所有内容。
+
+### 5. 出现某些未知 Bug 怎么办？
+清除软件数据试试看，不行再进行反馈。
+
+
+## 其他
+
+### 1. 如何听书？
+可以使用手机自带的朗读引擎，也可使用第三方如 Google（谷歌）或小米等朗读引擎。
+
+【具体操作】*安装——系统设置——其他高级设置——辅助功能——TTS 输出——选择安装的朗读引擎（不同品牌手机的操作方法及步骤也不同，视情况而定）。*
+
+### 2. 如何设置屏幕方向、屏幕显示时长、显示/隐藏状态栏、显示/隐藏导航栏、音量键翻页、长按选择文本、点击总是翻下一页或自定义翻页按键？
+阅读界面——“**设置**”（可上划，下面还有其他设置）。
+
+### 3. 搜索的时候感觉手机卡顿，如何解决？
+“**我的**”——“**其他设置**”——调低“**更新和搜索线程数**”。

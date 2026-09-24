@@ -1,1 +1,76 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGFsb3VkLnJvbGUKCmRhdGEgY2xhc3MgUmVhZEFsb3VkU291bmRFZmZlY3RDYW5kaWRhdGUoCiAgICB2YWwgaWQ6IFN0cmluZywKICAgIHZhbCBwYXJhZ3JhcGhJbmRleDogSW50LAogICAgdmFsIHN0YXJ0OiBJbnQsCiAgICB2YWwgZW5kOiBJbnQsCiAgICB2YWwgY3VlOiBTdHJpbmcsCiAgICB2YWwgdGV4dDogU3RyaW5nLAogICAgdmFsIGNvbnRleHQ6IFN0cmluZywKICAgIHZhbCByZWFzb246IFN0cmluZwopCgpkYXRhIGNsYXNzIFJlYWRBbG91ZFNvdW5kRWZmZWN0UHJlcHJvY2Vzc1Jlc3VsdCgKICAgIHZhbCB2ZXJzaW9uOiBTdHJpbmcsCiAgICB2YWwgY2FuZGlkYXRlczogTGlzdDxSZWFkQWxvdWRTb3VuZEVmZmVjdENhbmRpZGF0ZT4KKQoKb2JqZWN0IFJlYWRBbG91ZFNvdW5kRWZmZWN0UHJlcHJvY2Vzc29yIHsKCiAgICBjb25zdCB2YWwgVkVSU0lPTiA9ICJidWlsdGluLXNmeC1jYW5kaWRhdGUtdjEiCgogICAgZnVuIHByb2Nlc3MoCiAgICAgICAgcGFyYWdyYXBoczogTGlzdDxTdHJpbmc+LAogICAgICAgIHBhcmFncmFwaE9mZnNldDogSW50ID0gMCwKICAgICAgICBjb25maWc6IFJlYWRBbG91ZFByZXByb2Nlc3NSdWxlQ29uZmlnID0gUmVhZEFsb3VkUHJlcHJvY2Vzc1J1bGVDb25maWcuY3VycmVudCgpCiAgICApOiBSZWFkQWxvdWRTb3VuZEVmZmVjdFByZXByb2Nlc3NSZXN1bHQgewogICAgICAgIGlmIChwYXJhZ3JhcGhzLmlzRW1wdHkoKSkgewogICAgICAgICAgICByZXR1cm4gUmVhZEFsb3VkU291bmRFZmZlY3RQcmVwcm9jZXNzUmVzdWx0KFZFUlNJT04sIGVtcHR5TGlzdCgpKQogICAgICAgIH0KICAgICAgICB2YWwgY3VlUGF0dGVybnMgPSBjb25maWcuc291bmRFZmZlY3RDdWVQYXR0ZXJucwogICAgICAgICAgICAubWFwIHsgaXQudHJpbSgpIH0KICAgICAgICAgICAgLmZpbHRlciB7IGl0LmlzTm90QmxhbmsoKSB9CiAgICAgICAgICAgIC5kaXN0aW5jdCgpCiAgICAgICAgaWYgKGN1ZVBhdHRlcm5zLmlzRW1wdHkoKSkgewogICAgICAgICAgICByZXR1cm4gUmVhZEFsb3VkU291bmRFZmZlY3RQcmVwcm9jZXNzUmVzdWx0KFZFUlNJT04sIGVtcHR5TGlzdCgpKQogICAgICAgIH0KICAgICAgICB2YWwgZXhjbHVkZXMgPSBjb25maWcuc291bmRFZmZlY3RFeGNsdWRlUGF0dGVybnMKICAgICAgICAgICAgLm1hcCB7IGl0LnRyaW0oKSB9CiAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgIHZhbCBjb250ZXh0Q2hhcnMgPSBjb25maWcuc291bmRFZmZlY3RDb250ZXh0Q2hhcnMuY29lcmNlSW4oOCwgMTIwKQogICAgICAgIHZhbCBjYW5kaWRhdGVzID0gbXV0YWJsZUxpc3RPZjxSZWFkQWxvdWRTb3VuZEVmZmVjdENhbmRpZGF0ZT4oKQogICAgICAgIHBhcmFncmFwaHMuZm9yRWFjaEluZGV4ZWQgeyBsb2NhbEluZGV4LCBwYXJhZ3JhcGggLT4KICAgICAgICAgICAgdmFsIHBhcmFncmFwaEluZGV4ID0gcGFyYWdyYXBoT2Zmc2V0ICsgbG9jYWxJbmRleAogICAgICAgICAgICBjdWVQYXR0ZXJucy5mb3JFYWNoIHsgY3VlIC0+CiAgICAgICAgICAgICAgICB2YXIgc3RhcnQgPSBwYXJhZ3JhcGguaW5kZXhPZihjdWUpCiAgICAgICAgICAgICAgICB3aGlsZSAoc3RhcnQgPj0gMCkgewogICAgICAgICAgICAgICAgICAgIHZhbCBlbmQgPSBzdGFydCArIGN1ZS5sZW5ndGgKICAgICAgICAgICAgICAgICAgICB2YWwgY29udGV4dFN0YXJ0ID0gKHN0YXJ0IC0gY29udGV4dENoYXJzKS5jb2VyY2VBdExlYXN0KDApCiAgICAgICAgICAgICAgICAgICAgdmFsIGNvbnRleHRFbmQgPSAoZW5kICsgY29udGV4dENoYXJzKS5jb2VyY2VBdE1vc3QocGFyYWdyYXBoLmxlbmd0aCkKICAgICAgICAgICAgICAgICAgICB2YWwgY29udGV4dCA9IHBhcmFncmFwaC5zdWJzdHJpbmcoY29udGV4dFN0YXJ0LCBjb250ZXh0RW5kKQogICAgICAgICAgICAgICAgICAgIGlmIChleGNsdWRlcy5ub25lIHsgY29udGV4dC5jb250YWlucyhpdCkgfSkgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgaGFzaCA9IEludGVnZXIudG9IZXhTdHJpbmcoIiRwYXJhZ3JhcGhJbmRleHwkc3RhcnR8JGN1ZXwkY29udGV4dCIuaGFzaENvZGUoKSkKICAgICAgICAgICAgICAgICAgICAgICAgY2FuZGlkYXRlcyArPSBSZWFkQWxvdWRTb3VuZEVmZmVjdENhbmRpZGF0ZSgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlkID0gInNmeF8ke3BhcmFncmFwaEluZGV4fV8ke3N0YXJ0fV8kaGFzaCIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwYXJhZ3JhcGhJbmRleCA9IHBhcmFncmFwaEluZGV4LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RhcnQgPSBzdGFydCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVuZCA9IGVuZCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGN1ZSA9IGN1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBwYXJhZ3JhcGguc3Vic3RyaW5nKHN0YXJ0LCBlbmQpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29udGV4dCA9IGNvbnRleHQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZWFzb24gPSAiY3VlX3BhdHRlcm4iCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgc3RhcnQgPSBwYXJhZ3JhcGguaW5kZXhPZihjdWUsIGVuZCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gUmVhZEFsb3VkU291bmRFZmZlY3RQcmVwcm9jZXNzUmVzdWx0KAogICAgICAgICAgICB2ZXJzaW9uID0gVkVSU0lPTiwKICAgICAgICAgICAgY2FuZGlkYXRlcyA9IGNhbmRpZGF0ZXMKICAgICAgICAgICAgICAgIC5kaXN0aW5jdEJ5IHsgaXQucGFyYWdyYXBoSW5kZXggdG8gaXQuc3RhcnQgfQogICAgICAgICAgICAgICAgLnNvcnRlZFdpdGgoY29tcGFyZUJ5PFJlYWRBbG91ZFNvdW5kRWZmZWN0Q2FuZGlkYXRlPiB7IGl0LnBhcmFncmFwaEluZGV4IH0udGhlbkJ5IHsgaXQuc3RhcnQgfSkKICAgICAgICApCiAgICB9Cn0K
+package io.legado.app.help.readaloud.role
+
+data class ReadAloudSoundEffectCandidate(
+    val id: String,
+    val paragraphIndex: Int,
+    val start: Int,
+    val end: Int,
+    val cue: String,
+    val text: String,
+    val context: String,
+    val reason: String
+)
+
+data class ReadAloudSoundEffectPreprocessResult(
+    val version: String,
+    val candidates: List<ReadAloudSoundEffectCandidate>
+)
+
+object ReadAloudSoundEffectPreprocessor {
+
+    const val VERSION = "builtin-sfx-candidate-v1"
+
+    fun process(
+        paragraphs: List<String>,
+        paragraphOffset: Int = 0,
+        config: ReadAloudPreprocessRuleConfig = ReadAloudPreprocessRuleConfig.current()
+    ): ReadAloudSoundEffectPreprocessResult {
+        if (paragraphs.isEmpty()) {
+            return ReadAloudSoundEffectPreprocessResult(VERSION, emptyList())
+        }
+        val cuePatterns = config.soundEffectCuePatterns
+            .map { it.trim() }
+            .filter { it.isNotBlank() }
+            .distinct()
+        if (cuePatterns.isEmpty()) {
+            return ReadAloudSoundEffectPreprocessResult(VERSION, emptyList())
+        }
+        val excludes = config.soundEffectExcludePatterns
+            .map { it.trim() }
+            .filter { it.isNotBlank() }
+        val contextChars = config.soundEffectContextChars.coerceIn(8, 120)
+        val candidates = mutableListOf<ReadAloudSoundEffectCandidate>()
+        paragraphs.forEachIndexed { localIndex, paragraph ->
+            val paragraphIndex = paragraphOffset + localIndex
+            cuePatterns.forEach { cue ->
+                var start = paragraph.indexOf(cue)
+                while (start >= 0) {
+                    val end = start + cue.length
+                    val contextStart = (start - contextChars).coerceAtLeast(0)
+                    val contextEnd = (end + contextChars).coerceAtMost(paragraph.length)
+                    val context = paragraph.substring(contextStart, contextEnd)
+                    if (excludes.none { context.contains(it) }) {
+                        val hash = Integer.toHexString("$paragraphIndex|$start|$cue|$context".hashCode())
+                        candidates += ReadAloudSoundEffectCandidate(
+                            id = "sfx_${paragraphIndex}_${start}_$hash",
+                            paragraphIndex = paragraphIndex,
+                            start = start,
+                            end = end,
+                            cue = cue,
+                            text = paragraph.substring(start, end),
+                            context = context,
+                            reason = "cue_pattern"
+                        )
+                    }
+                    start = paragraph.indexOf(cue, end)
+                }
+            }
+        }
+        return ReadAloudSoundEffectPreprocessResult(
+            version = VERSION,
+            candidates = candidates
+                .distinctBy { it.paragraphIndex to it.start }
+                .sortedWith(compareBy<ReadAloudSoundEffectCandidate> { it.paragraphIndex }.thenBy { it.start })
+        )
+    }
+}

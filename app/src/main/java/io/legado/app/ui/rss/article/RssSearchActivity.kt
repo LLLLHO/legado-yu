@@ -1,1 +1,104 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5hcnRpY2xlCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQudmlldy5pbnB1dG1ldGhvZC5JbnB1dE1ldGhvZE1hbmFnZXIKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LmFkZENhbGxiYWNrCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS52aWV3TW9kZWxzCmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQud2lkZ2V0LlNlYXJjaFZpZXcKaW1wb3J0IGFuZHJvaWR4LmZyYWdtZW50LmFwcC5jb21taXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLlZNQmFzZUFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkFjdGl2aXR5UnNzU2VhcmNoQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuVG9wQmFyU2VhcmNoU3R5bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmFwcGx5VWlCb2R5VHlwZWZhY2VEZWVwCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS51aVR5cGVmYWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnN0YXJ0QWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKCmNsYXNzIFJzc1NlYXJjaEFjdGl2aXR5IDogVk1CYXNlQWN0aXZpdHk8QWN0aXZpdHlSc3NTZWFyY2hCaW5kaW5nLCBSc3NTb3J0Vmlld01vZGVsPigpIHsKCiAgICBvdmVycmlkZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhBY3Rpdml0eVJzc1NlYXJjaEJpbmRpbmc6OmluZmxhdGUpCiAgICBvdmVycmlkZSB2YWwgdmlld01vZGVsIGJ5IHZpZXdNb2RlbHM8UnNzU29ydFZpZXdNb2RlbD4oKQoKICAgIG92ZXJyaWRlIGZ1biBvbkFjdGl2aXR5Q3JlYXRlZChzYXZlZEluc3RhbmNlU3RhdGU6IGFuZHJvaWQub3MuQnVuZGxlPykgewogICAgICAgIGJpbmRpbmcudGl0bGVCYXIudGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcucnNzX3NlYXJjaF9oaW50KQogICAgICAgIHNldHVwU2VhcmNoVmlldygpCiAgICAgICAgaW5pdERhdGEoKQogICAgICAgIG9uQmFja1ByZXNzZWREaXNwYXRjaGVyLmFkZENhbGxiYWNrKHRoaXMpIHsKICAgICAgICAgICAgZmluaXNoKCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uTmV3SW50ZW50KGludGVudDogSW50ZW50KSB7CiAgICAgICAgc3VwZXIub25OZXdJbnRlbnQoaW50ZW50KQogICAgICAgIHNldEludGVudChpbnRlbnQpCiAgICAgICAgYmluZGluZy5zZWFyY2hWaWV3LnNldFF1ZXJ5KCIiLCBmYWxzZSkKICAgICAgICBpbml0RGF0YSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdERhdGEoKSB7CiAgICAgICAgdmlld01vZGVsLmluaXREYXRhKGludGVudCkgewogICAgICAgICAgICB2YWwgc291cmNlID0gdmlld01vZGVsLnJzc1NvdXJjZQogICAgICAgICAgICBpZiAoc291cmNlID09IG51bGwgfHwgc291cmNlLnNlYXJjaFVybC5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgICAgIHRvYXN0T25VaShSLnN0cmluZy5yc3Nfc291cmNlX2VtcHR5KQogICAgICAgICAgICAgICAgZmluaXNoKCkKICAgICAgICAgICAgICAgIHJldHVybkBpbml0RGF0YQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBrZXkgPSBpbnRlbnQuZ2V0U3RyaW5nRXh0cmEoImtleSIpLm9yRW1wdHkoKQogICAgICAgICAgICBpZiAoa2V5LmlzQmxhbmsoKSkgewogICAgICAgICAgICAgICAgYmluZGluZy5zZWFyY2hWaWV3LnBvc3QgewogICAgICAgICAgICAgICAgICAgIGJpbmRpbmcuc2VhcmNoVmlldy5yZXF1ZXN0Rm9jdXMoKQogICAgICAgICAgICAgICAgICAgIChnZXRTeXN0ZW1TZXJ2aWNlKENvbnRleHQuSU5QVVRfTUVUSE9EX1NFUlZJQ0UpIGFzPyBJbnB1dE1ldGhvZE1hbmFnZXIpCiAgICAgICAgICAgICAgICAgICAgICAgID8uc2hvd1NvZnRJbnB1dChiaW5kaW5nLnNlYXJjaFZpZXcuZmluZEZvY3VzKCksIElucHV0TWV0aG9kTWFuYWdlci5TSE9XX0lNUExJQ0lUKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgYmluZGluZy5zZWFyY2hWaWV3LnNldFF1ZXJ5KGtleSwgZmFsc2UpCiAgICAgICAgICAgICAgICBzdWJtaXRTZWFyY2goa2V5KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNldHVwU2VhcmNoVmlldygpIHsKICAgICAgICBiaW5kaW5nLnNlYXJjaFZpZXcuYXBwbHlVaUJvZHlUeXBlZmFjZURlZXAodWlUeXBlZmFjZSgpKQogICAgICAgIFRvcEJhclNlYXJjaFN0eWxlLmFwcGx5KGJpbmRpbmcuc2VhcmNoVmlldykKICAgICAgICBiaW5kaW5nLnNlYXJjaFZpZXcucXVlcnlIaW50ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLnJzc19zZWFyY2hfaGludCkKICAgICAgICBiaW5kaW5nLnNlYXJjaFZpZXcuaXNTdWJtaXRCdXR0b25FbmFibGVkID0gdHJ1ZQogICAgICAgIGJpbmRpbmcuc2VhcmNoVmlldy5zZXRPblF1ZXJ5VGV4dExpc3RlbmVyKG9iamVjdCA6IFNlYXJjaFZpZXcuT25RdWVyeVRleHRMaXN0ZW5lciB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblF1ZXJ5VGV4dFN1Ym1pdChxdWVyeTogU3RyaW5nPyk6IEJvb2xlYW4gewogICAgICAgICAgICAgICAgdmFsIGtleSA9IHF1ZXJ5Py50cmltKCkub3JFbXB0eSgpCiAgICAgICAgICAgICAgICBpZiAoa2V5LmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICAgICAgICAgIGJpbmRpbmcuc2VhcmNoVmlldy5jbGVhckZvY3VzKCkKICAgICAgICAgICAgICAgICAgICBzdWJtaXRTZWFyY2goa2V5KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICAgICAgfQoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUXVlcnlUZXh0Q2hhbmdlKG5ld1RleHQ6IFN0cmluZz8pOiBCb29sZWFuID0gZmFsc2UKICAgICAgICB9KQogICAgfQoKICAgIHByaXZhdGUgZnVuIHN1Ym1pdFNlYXJjaChrZXk6IFN0cmluZykgewogICAgICAgIHZhbCBzb3VyY2UgPSB2aWV3TW9kZWwucnNzU291cmNlID86IHJldHVybgogICAgICAgIHZhbCBzZWFyY2hVcmwgPSBzb3VyY2Uuc2VhcmNoVXJsID86IHJldHVybgogICAgICAgIHZpZXdNb2RlbC5zZWFyY2hLZXkgPSBrZXkKICAgICAgICBiaW5kaW5nLnRpdGxlQmFyLnRpdGxlID0ga2V5CiAgICAgICAgc3VwcG9ydEZyYWdtZW50TWFuYWdlci5jb21taXQgewogICAgICAgICAgICByZXBsYWNlKAogICAgICAgICAgICAgICAgUi5pZC5mcmFnbWVudF9jb250YWluZXIsCiAgICAgICAgICAgICAgICBSc3NBcnRpY2xlc0ZyYWdtZW50KGdldFN0cmluZyhSLnN0cmluZy5zZWFyY2gpLCBzZWFyY2hVcmwsIGtleSksCiAgICAgICAgICAgICAgICAicnNzX3NlYXJjaF9yZXN1bHQiCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgZnVuIHN0YXJ0KGNvbnRleHQ6IENvbnRleHQsIHNvdXJjZVVybDogU3RyaW5nLCBrZXk6IFN0cmluZz8gPSBudWxsKSB7CiAgICAgICAgICAgIGNvbnRleHQuc3RhcnRBY3Rpdml0eTxSc3NTZWFyY2hBY3Rpdml0eT4gewogICAgICAgICAgICAgICAgcHV0RXh0cmEoInNvdXJjZVVybCIsIHNvdXJjZVVybCkKICAgICAgICAgICAgICAgIHB1dEV4dHJhKCJrZXkiLCBrZXkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.rss.article
+
+import android.content.Context
+import android.content.Intent
+import android.view.inputmethod.InputMethodManager
+import androidx.activity.addCallback
+import androidx.activity.viewModels
+import androidx.appcompat.widget.SearchView
+import androidx.fragment.app.commit
+import io.legado.app.R
+import io.legado.app.base.VMBaseActivity
+import io.legado.app.databinding.ActivityRssSearchBinding
+import io.legado.app.lib.theme.TopBarSearchStyle
+import io.legado.app.lib.theme.applyUiBodyTypefaceDeep
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.utils.startActivity
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+class RssSearchActivity : VMBaseActivity<ActivityRssSearchBinding, RssSortViewModel>() {
+
+    override val binding by viewBinding(ActivityRssSearchBinding::inflate)
+    override val viewModel by viewModels<RssSortViewModel>()
+
+    override fun onActivityCreated(savedInstanceState: android.os.Bundle?) {
+        binding.titleBar.title = getString(R.string.rss_search_hint)
+        setupSearchView()
+        initData()
+        onBackPressedDispatcher.addCallback(this) {
+            finish()
+        }
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        setIntent(intent)
+        binding.searchView.setQuery("", false)
+        initData()
+    }
+
+    private fun initData() {
+        viewModel.initData(intent) {
+            val source = viewModel.rssSource
+            if (source == null || source.searchUrl.isNullOrBlank()) {
+                toastOnUi(R.string.rss_source_empty)
+                finish()
+                return@initData
+            }
+            val key = intent.getStringExtra("key").orEmpty()
+            if (key.isBlank()) {
+                binding.searchView.post {
+                    binding.searchView.requestFocus()
+                    (getSystemService(Context.INPUT_METHOD_SERVICE) as? InputMethodManager)
+                        ?.showSoftInput(binding.searchView.findFocus(), InputMethodManager.SHOW_IMPLICIT)
+                }
+            } else {
+                binding.searchView.setQuery(key, false)
+                submitSearch(key)
+            }
+        }
+    }
+
+    private fun setupSearchView() {
+        binding.searchView.applyUiBodyTypefaceDeep(uiTypeface())
+        TopBarSearchStyle.apply(binding.searchView)
+        binding.searchView.queryHint = getString(R.string.rss_search_hint)
+        binding.searchView.isSubmitButtonEnabled = true
+        binding.searchView.setOnQueryTextListener(object : SearchView.OnQueryTextListener {
+            override fun onQueryTextSubmit(query: String?): Boolean {
+                val key = query?.trim().orEmpty()
+                if (key.isNotBlank()) {
+                    binding.searchView.clearFocus()
+                    submitSearch(key)
+                }
+                return true
+            }
+
+            override fun onQueryTextChange(newText: String?): Boolean = false
+        })
+    }
+
+    private fun submitSearch(key: String) {
+        val source = viewModel.rssSource ?: return
+        val searchUrl = source.searchUrl ?: return
+        viewModel.searchKey = key
+        binding.titleBar.title = key
+        supportFragmentManager.commit {
+            replace(
+                R.id.fragment_container,
+                RssArticlesFragment(getString(R.string.search), searchUrl, key),
+                "rss_search_result"
+            )
+        }
+    }
+
+    companion object {
+        fun start(context: Context, sourceUrl: String, key: String? = null) {
+            context.startActivity<RssSearchActivity> {
+                putExtra("sourceUrl", sourceUrl)
+                putExtra("key", key)
+            }
+        }
+    }
+}

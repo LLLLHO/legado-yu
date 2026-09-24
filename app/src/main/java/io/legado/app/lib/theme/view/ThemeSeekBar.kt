@@ -1,1 +1,19 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS52aWV3CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuQXBwQ29tcGF0U2Vla0JhcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYWNjZW50Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuYXBwbHlUaW50CgovKioKICogQGF1dGhvciBBaWRhbiBGb2xsZXN0YWQgKGFmb2xsZXN0YWQpCiAqLwpjbGFzcyBUaGVtZVNlZWtCYXIoY29udGV4dDogQ29udGV4dCwgYXR0cnM6IEF0dHJpYnV0ZVNldCkgOiBBcHBDb21wYXRTZWVrQmFyKGNvbnRleHQsIGF0dHJzKSB7CgogICAgaW5pdCB7CiAgICAgICAgaWYgKCFpc0luRWRpdE1vZGUpIHsKICAgICAgICAgICAgYXBwbHlUaW50KGNvbnRleHQuYWNjZW50Q29sb3IpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.lib.theme.view
+
+import android.content.Context
+import android.util.AttributeSet
+import androidx.appcompat.widget.AppCompatSeekBar
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.utils.applyTint
+
+/**
+ * @author Aidan Follestad (afollestad)
+ */
+class ThemeSeekBar(context: Context, attrs: AttributeSet) : AppCompatSeekBar(context, attrs) {
+
+    init {
+        if (!isInEditMode) {
+            applyTint(context.accentColor)
+        }
+    }
+}

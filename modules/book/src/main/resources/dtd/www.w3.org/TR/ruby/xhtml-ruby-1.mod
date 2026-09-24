@@ -1,1 +1,142 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBSdWJ5IE1vZHVsZSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1ydWJ5LTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OS0yMDAxIFczQyAoTUlULCBJTlJJQSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLXJ1YnktMS5tb2QsdiA0LjAgMjAwMS8wNC8wMyAyMzoxNDozMyBhbHRoZWltIEV4cCAkCgogICAgICAgICBUaGlzIG1vZHVsZSBpcyBiYXNlZCBvbiB0aGUgVzNDIFJ1YnkgQW5ub3RhdGlvbiBTcGVjaWZpY2F0aW9uOgoKICAgICAgICAgICAgaHR0cDovL3d3dy53My5vcmcvVFIvcnVieQoKICAgICAgICAgVGhpcyBEVEQgbW9kdWxlIGlzIGlkZW50aWZpZWQgYnkgdGhlIFBVQkxJQyBhbmQgU1lTVEVNIGlkZW50aWZpZXJzOgoKICAgICAgICAgICBQVUJMSUMgIi0vL1czQy8vRUxFTUVOVFMgWEhUTUwgUnVieSAxLjAvL0VOIgogICAgICAgICAgIFNZU1RFTSAiaHR0cDovL3d3dy53My5vcmcvVFIvcnVieS94aHRtbC1ydWJ5LTEubW9kIgoKICAgICAgICAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tIFJ1YnkgRWxlbWVudHMKCiAgICAgICAgICAgIHJ1YnksIHJiYywgcnRjLCByYiwgcnQsIHJwCgogICAgICAgICBUaGlzIG1vZHVsZSBkZWNsYXJlcyB0aGUgZWxlbWVudHMgYW5kIHRoZWlyIGF0dHJpYnV0ZXMgdXNlZCB0bwogICAgICAgICBzdXBwb3J0IHJ1YnkgYW5ub3RhdGlvbiBtYXJrdXAuCiAgICAtLT4KCiAgICA8IS0tIGRlY2xhcmUgcXVhbGlmaWVkIGVsZW1lbnQgdHlwZSBuYW1lczoKICAgIC0tPgogICAgPCFFTlRJVFkgJSBydWJ5LnFuYW1lICAicnVieSIgPjwhRU5USVRZICUgcmJjLnFuYW1lICAicmJjIiA+PCFFTlRJVFkgJSBydGMucW5hbWUgICJydGMiID48IUVOVElUWSAlIHJiLnFuYW1lICAicmIiID48IUVOVElUWSAlIHJ0LnFuYW1lICAicnQiID48IUVOVElUWSAlIHJwLnFuYW1lICAicnAiID4KCiAgICA8IS0tIHJwIGZhbGxiYWNrIGlzIGluY2x1ZGVkIGJ5IGRlZmF1bHQuCiAgICAtLT4KICAgIDwhRU5USVRZICUgUnVieS5mYWxsYmFjayAiSU5DTFVERSIgPjwhRU5USVRZICUgUnVieS5mYWxsYmFjay5tYW5kYXRvcnkgIklHTk9SRSIgPgoKICAgIDwhLS0gQ29tcGxleCBydWJ5IGlzIGluY2x1ZGVkIGJ5IGRlZmF1bHQ7IGl0IG1heSBiZQogICAgICAgICBvdmVycmlkZGVuIGJ5IG90aGVyIG1vZHVsZXMgdG8gaWdub3JlIGl0LgogICAgLS0+CiAgICA8IUVOVElUWSAlIFJ1YnkuY29tcGxleCAiSU5DTFVERSIgPgoKICAgIDwhLS0gRnJhZ21lbnRzIGZvciB0aGUgY29udGVudCBtb2RlbCBvZiB0aGUgcnVieSBlbGVtZW50IC0tPgogICAgPCFbJVJ1YnkuZmFsbGJhY2s7WzwhWyVSdWJ5LmZhbGxiYWNrLm1hbmRhdG9yeTtbPCFFTlRJVFkgJSBSdWJ5LmNvbnRlbnQuc2ltcGxlIiggJXJiLnFuYW1lOywgJXJwLnFuYW1lOywgJXJ0LnFuYW1lOywgJXJwLnFuYW1lOyApIj5dXT48IUVOVElUWSAlIFJ1YnkuY29udGVudC5zaW1wbGUiKCAlcmIucW5hbWU7LCAoICVydC5xbmFtZTsgfCAoICVycC5xbmFtZTssICVydC5xbmFtZTssICVycC5xbmFtZTsgKSApICkiPl1dPjwhRU5USVRZICUgUnVieS5jb250ZW50LnNpbXBsZSAiKCAlcmIucW5hbWU7LCAlcnQucW5hbWU7ICkiID4KCiAgICA8IVslUnVieS5jb21wbGV4O1s8IUVOVElUWSAlIFJ1YnkuY29udGVudC5jb21wbGV4InwgKCAlcmJjLnFuYW1lOywgJXJ0Yy5xbmFtZTssICVydGMucW5hbWU7PyApIj5dXT48IUVOVElUWSAlIFJ1YnkuY29udGVudC5jb21wbGV4ICIiID4KCiAgICA8IS0tIENvbnRlbnQgbW9kZWxzIG9mIHRoZSByYiBhbmQgdGhlIHJ0IGVsZW1lbnRzIGFyZSBpbnRlbmRlZCB0bwogICAgICAgICBhbGxvdyBvdGhlciBpbmxpbmUtbGV2ZWwgZWxlbWVudHMgb2YgaXRzIHBhcmVudCBtYXJrdXAgbGFuZ3VhZ2UsCiAgICAgICAgIGJ1dCBpdCBzaG91bGQgbm90IGluY2x1ZGUgcnVieSBkZXNjZW5kZW50IGVsZW1lbnRzLiBUaGUgZm9sbG93aW5nCiAgICAgICAgIHBhcmFtZXRlciBlbnRpdHkgJU5vUnVieS5jb250ZW50OyBjYW4gYmUgdXNlZCB0byByZWRlZmluZQogICAgICAgICB0aG9zZSBjb250ZW50IG1vZGVscyB3aXRoIG1pbmltdW0gZWZmb3J0LiAgSXQncyBkZWZpbmVkIGFzCiAgICAgICAgICcoICNQQ0RBVEEgKScgYnkgZGVmYXVsdC4KICAgIC0tPgogICAgPCFFTlRJVFkgJSBOb1J1YnkuY29udGVudCAiKCAjUENEQVRBICkiID4KCiAgICA8IS0tIG9uZSBvciBtb3JlIGRpZ2l0cyAoTlVNQkVSKSAtLT4KICAgIDwhRU5USVRZICUgTnVtYmVyLmRhdGF0eXBlICJDREFUQSIgPgoKICAgIDwhLS0gcnVieSBlbGVtZW50IC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgcnVieS5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVydWJ5LmVsZW1lbnQ7WzwhRU5USVRZICUgcnVieS5jb250ZW50IiggJVJ1YnkuY29udGVudC5zaW1wbGU7ICVSdWJ5LmNvbnRlbnQuY29tcGxleDsgKSI+PCFFTEVNRU5UICVydWJ5LnFuYW1lOyAgJXJ1YnkuY29udGVudDsgPjwhLS0gZW5kIG9mIHJ1YnkuZWxlbWVudCAtLT5dXT4KCiAgICA8IVslUnVieS5jb21wbGV4O1s8IS0tIHJiYyAocnVieSBiYXNlIGNvbXBvbmVudCkgZWxlbWVudCAuLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICAgICAgPCFFTlRJVFkgJSByYmMuZWxlbWVudCAgIklOQ0xVREUiID48IVslcmJjLmVsZW1lbnQ7WzwhRU5USVRZICUgcmJjLmNvbnRlbnQiKCVyYi5xbmFtZTspKyI+PCFFTEVNRU5UICVyYmMucW5hbWU7ICAlcmJjLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiByYmMuZWxlbWVudCAtLT5dXT4KCiAgICAgICAgPCEtLSBydGMgKHJ1YnkgdGV4dCBjb21wb25lbnQpIGVsZW1lbnQgLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgICAgIDwhRU5USVRZICUgcnRjLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJXJ0Yy5lbGVtZW50O1s8IUVOVElUWSAlIHJ0Yy5jb250ZW50IiglcnQucW5hbWU7KSsiPjwhRUxFTUVOVCAlcnRjLnFuYW1lOyAgJXJ0Yy5jb250ZW50OyA+PCEtLSBlbmQgb2YgcnRjLmVsZW1lbnQgLS0+XV0+XV0+CgogICAgPCEtLSByYiAocnVieSBiYXNlKSBlbGVtZW50IC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCFFTlRJVFkgJSByYi5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVyYi5lbGVtZW50O1s8IS0tICVyYi5jb250ZW50OyB1c2VzICVOb1J1YnkuY29udGVudDsgYXMgaXRzIGNvbnRlbnQgbW9kZWwsCiAgICAgd2hpY2ggaXMgJyggI1BDREFUQSApJyBieSBkZWZhdWx0LiBJdCBtYXkgYmUgb3ZlcnJpZGRlbgogICAgIGJ5IG90aGVyIG1vZHVsZXMgdG8gYWxsb3cgb3RoZXIgaW5saW5lLWxldmVsIGVsZW1lbnRzCiAgICAgb2YgaXRzIHBhcmVudCBtYXJrdXAgbGFuZ3VhZ2UsIGJ1dCBpdCBzaG91bGQgbm90IGluY2x1ZGUKICAgICBydWJ5IGRlc2NlbmRlbnQgZWxlbWVudHMuCi0tPgogICAgPCFFTlRJVFkgJSByYi5jb250ZW50ICIlTm9SdWJ5LmNvbnRlbnQ7IiA+PCFFTEVNRU5UICVyYi5xbmFtZTsgICVyYi5jb250ZW50OyA+PCEtLSBlbmQgb2YgcmIuZWxlbWVudCAtLT5dXT4KCiAgICA8IS0tIHJ0IChydWJ5IHRleHQpIGVsZW1lbnQgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IUVOVElUWSAlIHJ0LmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJXJ0LmVsZW1lbnQ7WzwhLS0gJXJ0LmNvbnRlbnQ7IHVzZXMgJU5vUnVieS5jb250ZW50OyBhcyBpdHMgY29udGVudCBtb2RlbCwKICAgICB3aGljaCBpcyAnKCAjUENEQVRBICknIGJ5IGRlZmF1bHQuIEl0IG1heSBiZSBvdmVycmlkZGVuCiAgICAgYnkgb3RoZXIgbW9kdWxlcyB0byBhbGxvdyBvdGhlciBpbmxpbmUtbGV2ZWwgZWxlbWVudHMKICAgICBvZiBpdHMgcGFyZW50IG1hcmt1cCBsYW5ndWFnZSwgYnV0IGl0IHNob3VsZCBub3QgaW5jbHVkZQogICAgIHJ1YnkgZGVzY2VuZGVudCBlbGVtZW50cy4KLS0+CiAgICA8IUVOVElUWSAlIHJ0LmNvbnRlbnQgIiVOb1J1YnkuY29udGVudDsiID4KCiAgICA8IUVMRU1FTlQgJXJ0LnFuYW1lOyAgJXJ0LmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBydC5lbGVtZW50IC0tPl1dPgoKICAgIDwhLS0gcmJzcGFuIGF0dHJpYnV0ZSBpcyB1c2VkIGZvciBjb21wbGV4IHJ1Ynkgb25seSAuLi4uLi4gLS0+CiAgICA8IVslUnVieS5jb21wbGV4O1s8IUVOVElUWSAlIHJ0LmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJXJ0LmF0dGxpc3Q7WzwhQVRUTElTVCAlcnQucW5hbWU7cmJzcGFuICAgICAgICAgJU51bWJlci5kYXRhdHlwZTsgICAgICAiMSI+PCEtLSBlbmQgb2YgcnQuYXR0bGlzdCAtLT5dXT5dXT4KCiAgICA8IS0tIHJwIChydWJ5IHBhcmVudGhlc2lzKSBlbGVtZW50IC4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IVslUnVieS5mYWxsYmFjaztbPCFFTlRJVFkgJSBycC5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVycC5lbGVtZW50O1s8IUVOVElUWSAlIHJwLmNvbnRlbnQiKCAjUENEQVRBICkiPjwhRUxFTUVOVCAlcnAucW5hbWU7ICAlcnAuY29udGVudDsgPjwhLS0gZW5kIG9mIHJwLmVsZW1lbnQgLS0+XV0+XV0+CgogICAgPCEtLSBSdWJ5IENvbW1vbiBBdHRyaWJ1dGVzCgogICAgICAgICBUaGUgZm9sbG93aW5nIG9wdGlvbmFsIEFUVExJU1QgZGVjbGFyYXRpb25zIHByb3ZpZGUgYW4gZWFzeSB3YXkKICAgICAgICAgdG8gZGVmaW5lIGNvbW1vbiBhdHRyaWJ1dGVzIGZvciBydWJ5IGVsZW1lbnRzLiAgVGhlc2UgZGVjbGFyYXRpb25zCiAgICAgICAgIGFyZSBpZ25vcmVkIGJ5IGRlZmF1bHQuCgogICAgICAgICBSdWJ5IGVsZW1lbnRzIGFyZSBpbnRlbmRlZCB0byBoYXZlIGNvbW1vbiBhdHRyaWJ1dGVzIG9mIGl0cwogICAgICAgICBwYXJlbnQgbWFya3VwIGxhbmd1YWdlLiAgRm9yIGV4YW1wbGUsIGlmIGEgbWFya3VwIGxhbmd1YWdlIGRlZmluZXMKICAgICAgICAgY29tbW9uIGF0dHJpYnV0ZXMgYXMgYSBwYXJhbWV0ZXIgZW50aXR5ICVhdHRyczssIHlvdSBtYXkgYWRkCiAgICAgICAgIHRob3NlIGF0dHJpYnV0ZXMgYnkganVzdCBkZWNsYXJpbmcgdGhlIGZvbGxvd2luZyBwYXJhbWV0ZXIgZW50aXRpZXMKCiAgICAgICAgICAgICA8IUVOVElUWSAlIFJ1YnkuY29tbW9uLmF0dGxpc3RzICAiSU5DTFVERSIgPgogICAgICAgICAgICAgPCFFTlRJVFkgJSBSdWJ5LmNvbW1vbi5hdHRyaWIgICIlYXR0cnM7IiA+CgogICAgICAgICBiZWZvcmUgaW5jbHVkaW5nIHRoZSBSdWJ5IG1vZHVsZS4KICAgIC0tPgoKICAgIDwhRU5USVRZICUgUnVieS5jb21tb24uYXR0bGlzdHMgICJJR05PUkUiID48IVslUnVieS5jb21tb24uYXR0bGlzdHM7WzwhRU5USVRZICUgUnVieS5jb21tb24uYXR0cmliICAiIiA+CgogICAgPCEtLSBjb21tb24gYXR0cmlidXRlcyBmb3IgcnVieSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCFFTlRJVFkgJSBSdWJ5LmNvbW1vbi5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVSdWJ5LmNvbW1vbi5hdHRsaXN0O1s8IUFUVExJU1QgJXJ1YnkucW5hbWU7JVJ1YnkuY29tbW9uLmF0dHJpYjs+PCEtLSBlbmQgb2YgUnVieS5jb21tb24uYXR0bGlzdCAtLT5dXT4KCiAgICA8IVslUnVieS5jb21wbGV4O1s8IS0tIGNvbW1vbiBhdHRyaWJ1dGVzIGZvciByYmMgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICAgICAgPCFFTlRJVFkgJSBSYmMuY29tbW9uLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJVJiYy5jb21tb24uYXR0bGlzdDtbPCFBVFRMSVNUICVyYmMucW5hbWU7JVJ1YnkuY29tbW9uLmF0dHJpYjs+PCEtLSBlbmQgb2YgUmJjLmNvbW1vbi5hdHRsaXN0IC0tPl1dPgoKICAgICAgICA8IS0tIGNvbW1vbiBhdHRyaWJ1dGVzIGZvciBydGMgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICAgICAgPCFFTlRJVFkgJSBSdGMuY29tbW9uLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJVJ0Yy5jb21tb24uYXR0bGlzdDtbPCFBVFRMSVNUICVydGMucW5hbWU7JVJ1YnkuY29tbW9uLmF0dHJpYjs+PCEtLSBlbmQgb2YgUnRjLmNvbW1vbi5hdHRsaXN0IC0tPl1dPl1dPgoKICAgIDwhLS0gY29tbW9uIGF0dHJpYnV0ZXMgZm9yIHJiIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgUmIuY29tbW9uLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJVJiLmNvbW1vbi5hdHRsaXN0O1s8IUFUVExJU1QgJXJiLnFuYW1lOyVSdWJ5LmNvbW1vbi5hdHRyaWI7PjwhLS0gZW5kIG9mIFJiLmNvbW1vbi5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gY29tbW9uIGF0dHJpYnV0ZXMgZm9yIHJ0IC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgUnQuY29tbW9uLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJVJ0LmNvbW1vbi5hdHRsaXN0O1s8IUFUVExJU1QgJXJ0LnFuYW1lOyVSdWJ5LmNvbW1vbi5hdHRyaWI7PjwhLS0gZW5kIG9mIFJ0LmNvbW1vbi5hdHRsaXN0IC0tPl1dPgoKICAgIDwhWyVSdWJ5LmZhbGxiYWNrO1s8IS0tIGNvbW1vbiBhdHRyaWJ1dGVzIGZvciBycCAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICAgICAgPCFFTlRJVFkgJSBScC5jb21tb24uYXR0bGlzdCAgIklOQ0xVREUiID48IVslUnAuY29tbW9uLmF0dGxpc3Q7WzwhQVRUTElTVCAlcnAucW5hbWU7JVJ1YnkuY29tbW9uLmF0dHJpYjs+PCEtLSBlbmQgb2YgUnAuY29tbW9uLmF0dGxpc3QgLS0+XV0+XV0+XV0+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtcnVieS0xLm1vZCAtLT4K
+<!-- ...................................................................... -->
+    <!-- XHTML Ruby Module .................................................... -->
+    <!-- file: xhtml-ruby-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1999-2001 W3C (MIT, INRIA, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-ruby-1.mod,v 4.0 2001/04/03 23:14:33 altheim Exp $
+
+         This module is based on the W3C Ruby Annotation Specification:
+
+            http://www.w3.org/TR/ruby
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Ruby 1.0//EN"
+           SYSTEM "http://www.w3.org/TR/ruby/xhtml-ruby-1.mod"
+
+         ...................................................................... -->
+
+    <!-- Ruby Elements
+
+            ruby, rbc, rtc, rb, rt, rp
+
+         This module declares the elements and their attributes used to
+         support ruby annotation markup.
+    -->
+
+    <!-- declare qualified element type names:
+    -->
+    <!ENTITY % ruby.qname  "ruby" ><!ENTITY % rbc.qname  "rbc" ><!ENTITY % rtc.qname  "rtc" ><!ENTITY % rb.qname  "rb" ><!ENTITY % rt.qname  "rt" ><!ENTITY % rp.qname  "rp" >
+
+    <!-- rp fallback is included by default.
+    -->
+    <!ENTITY % Ruby.fallback "INCLUDE" ><!ENTITY % Ruby.fallback.mandatory "IGNORE" >
+
+    <!-- Complex ruby is included by default; it may be
+         overridden by other modules to ignore it.
+    -->
+    <!ENTITY % Ruby.complex "INCLUDE" >
+
+    <!-- Fragments for the content model of the ruby element -->
+    <![%Ruby.fallback;[<![%Ruby.fallback.mandatory;[<!ENTITY % Ruby.content.simple"( %rb.qname;, %rp.qname;, %rt.qname;, %rp.qname; )">]]><!ENTITY % Ruby.content.simple"( %rb.qname;, ( %rt.qname; | ( %rp.qname;, %rt.qname;, %rp.qname; ) ) )">]]><!ENTITY % Ruby.content.simple "( %rb.qname;, %rt.qname; )" >
+
+    <![%Ruby.complex;[<!ENTITY % Ruby.content.complex"| ( %rbc.qname;, %rtc.qname;, %rtc.qname;? )">]]><!ENTITY % Ruby.content.complex "" >
+
+    <!-- Content models of the rb and the rt elements are intended to
+         allow other inline-level elements of its parent markup language,
+         but it should not include ruby descendent elements. The following
+         parameter entity %NoRuby.content; can be used to redefine
+         those content models with minimum effort.  It's defined as
+         '( #PCDATA )' by default.
+    -->
+    <!ENTITY % NoRuby.content "( #PCDATA )" >
+
+    <!-- one or more digits (NUMBER) -->
+    <!ENTITY % Number.datatype "CDATA" >
+
+    <!-- ruby element ...................................... -->
+
+    <!ENTITY % ruby.element  "INCLUDE" ><![%ruby.element;[<!ENTITY % ruby.content"( %Ruby.content.simple; %Ruby.content.complex; )"><!ELEMENT %ruby.qname;  %ruby.content; ><!-- end of ruby.element -->]]>
+
+    <![%Ruby.complex;[<!-- rbc (ruby base component) element ................. -->
+
+        <!ENTITY % rbc.element  "INCLUDE" ><![%rbc.element;[<!ENTITY % rbc.content"(%rb.qname;)+"><!ELEMENT %rbc.qname;  %rbc.content; ><!-- end of rbc.element -->]]>
+
+        <!-- rtc (ruby text component) element ................. -->
+
+        <!ENTITY % rtc.element  "INCLUDE" ><![%rtc.element;[<!ENTITY % rtc.content"(%rt.qname;)+"><!ELEMENT %rtc.qname;  %rtc.content; ><!-- end of rtc.element -->]]>]]>
+
+    <!-- rb (ruby base) element ............................ -->
+
+    <!ENTITY % rb.element  "INCLUDE" ><![%rb.element;[<!-- %rb.content; uses %NoRuby.content; as its content model,
+     which is '( #PCDATA )' by default. It may be overridden
+     by other modules to allow other inline-level elements
+     of its parent markup language, but it should not include
+     ruby descendent elements.
+-->
+    <!ENTITY % rb.content "%NoRuby.content;" ><!ELEMENT %rb.qname;  %rb.content; ><!-- end of rb.element -->]]>
+
+    <!-- rt (ruby text) element ............................ -->
+
+    <!ENTITY % rt.element  "INCLUDE" ><![%rt.element;[<!-- %rt.content; uses %NoRuby.content; as its content model,
+     which is '( #PCDATA )' by default. It may be overridden
+     by other modules to allow other inline-level elements
+     of its parent markup language, but it should not include
+     ruby descendent elements.
+-->
+    <!ENTITY % rt.content "%NoRuby.content;" >
+
+    <!ELEMENT %rt.qname;  %rt.content; ><!-- end of rt.element -->]]>
+
+    <!-- rbspan attribute is used for complex ruby only ...... -->
+    <![%Ruby.complex;[<!ENTITY % rt.attlist  "INCLUDE" ><![%rt.attlist;[<!ATTLIST %rt.qname;rbspan         %Number.datatype;      "1"><!-- end of rt.attlist -->]]>]]>
+
+    <!-- rp (ruby parenthesis) element ..................... -->
+
+    <![%Ruby.fallback;[<!ENTITY % rp.element  "INCLUDE" ><![%rp.element;[<!ENTITY % rp.content"( #PCDATA )"><!ELEMENT %rp.qname;  %rp.content; ><!-- end of rp.element -->]]>]]>
+
+    <!-- Ruby Common Attributes
+
+         The following optional ATTLIST declarations provide an easy way
+         to define common attributes for ruby elements.  These declarations
+         are ignored by default.
+
+         Ruby elements are intended to have common attributes of its
+         parent markup language.  For example, if a markup language defines
+         common attributes as a parameter entity %attrs;, you may add
+         those attributes by just declaring the following parameter entities
+
+             <!ENTITY % Ruby.common.attlists  "INCLUDE" >
+             <!ENTITY % Ruby.common.attrib  "%attrs;" >
+
+         before including the Ruby module.
+    -->
+
+    <!ENTITY % Ruby.common.attlists  "IGNORE" ><![%Ruby.common.attlists;[<!ENTITY % Ruby.common.attrib  "" >
+
+    <!-- common attributes for ruby ........................ -->
+
+    <!ENTITY % Ruby.common.attlist  "INCLUDE" ><![%Ruby.common.attlist;[<!ATTLIST %ruby.qname;%Ruby.common.attrib;><!-- end of Ruby.common.attlist -->]]>
+
+    <![%Ruby.complex;[<!-- common attributes for rbc ......................... -->
+
+        <!ENTITY % Rbc.common.attlist  "INCLUDE" ><![%Rbc.common.attlist;[<!ATTLIST %rbc.qname;%Ruby.common.attrib;><!-- end of Rbc.common.attlist -->]]>
+
+        <!-- common attributes for rtc ......................... -->
+
+        <!ENTITY % Rtc.common.attlist  "INCLUDE" ><![%Rtc.common.attlist;[<!ATTLIST %rtc.qname;%Ruby.common.attrib;><!-- end of Rtc.common.attlist -->]]>]]>
+
+    <!-- common attributes for rb .......................... -->
+
+    <!ENTITY % Rb.common.attlist  "INCLUDE" ><![%Rb.common.attlist;[<!ATTLIST %rb.qname;%Ruby.common.attrib;><!-- end of Rb.common.attlist -->]]>
+
+    <!-- common attributes for rt .......................... -->
+
+    <!ENTITY % Rt.common.attlist  "INCLUDE" ><![%Rt.common.attlist;[<!ATTLIST %rt.qname;%Ruby.common.attrib;><!-- end of Rt.common.attlist -->]]>
+
+    <![%Ruby.fallback;[<!-- common attributes for rp .......................... -->
+
+        <!ENTITY % Rp.common.attlist  "INCLUDE" ><![%Rp.common.attlist;[<!ATTLIST %rp.qname;%Ruby.common.attrib;><!-- end of Rp.common.attlist -->]]>]]>]]>
+
+    <!-- end of xhtml-ruby-1.mod -->

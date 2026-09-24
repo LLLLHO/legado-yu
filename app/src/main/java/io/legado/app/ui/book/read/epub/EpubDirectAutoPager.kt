@@ -1,1 +1,134 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBjbGFzcyBFcHViRGlyZWN0QXV0b1BhZ2VyKAogICAgcHJpdmF0ZSB2YWwgcG9zdERlbGF5ZWQ6IChSdW5uYWJsZSwgTG9uZykgLT4gVW5pdCwKICAgIHByaXZhdGUgdmFsIHJlbW92ZUNhbGxiYWNrczogKFJ1bm5hYmxlKSAtPiBVbml0LAogICAgcHJpdmF0ZSB2YWwgaW50ZXJ2YWxNaWxsaXM6ICgpIC0+IExvbmcsCiAgICBwcml2YXRlIHZhbCByZXF1ZXN0TmV4dFBhZ2U6ICgpIC0+IEVwdWJQYWdlVHVyblJlc3VsdCwKICAgIHByaXZhdGUgdmFsIG9uU3RvcHBlZDogKCkgLT4gVW5pdAopIDogUnVubmFibGUgewoKICAgIGVudW0gY2xhc3MgU3RhdGUgewogICAgICAgIFN0b3BwZWQsCiAgICAgICAgUnVubmluZywKICAgICAgICBXYWl0aW5nRm9yQ29tbWl0CiAgICB9CgogICAgZGF0YSBjbGFzcyBQb3NpdGlvbigKICAgICAgICB2YWwgY2hhcHRlckluZGV4OiBJbnQsCiAgICAgICAgdmFsIHBhZ2VJbmRleDogSW50CiAgICApCgogICAgdmFyIHN0YXRlOiBTdGF0ZSA9IFN0YXRlLlN0b3BwZWQKICAgICAgICBwcml2YXRlIHNldAoKICAgIHZhbCBpc1J1bm5pbmc6IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IHN0YXRlICE9IFN0YXRlLlN0b3BwZWQKCiAgICBwcml2YXRlIHZhciBwYXVzZWQgPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgY29tbWl0dGVkUG9zaXRpb246IFBvc2l0aW9uPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHJlcXVlc3RTb3VyY2U6IFBvc2l0aW9uPyA9IG51bGwKICAgIHByaXZhdGUgdmFsIGNvbW1pdFRpbWVvdXQgPSBSdW5uYWJsZSB7CiAgICAgICAgaWYgKHN0YXRlID09IFN0YXRlLldhaXRpbmdGb3JDb21taXQpIHN0b3BJbnRlcm5hbChub3RpZnkgPSB0cnVlKQogICAgfQoKICAgIGZ1biBzdGFydChwb3NpdGlvbjogUG9zaXRpb24pOiBCb29sZWFuIHsKICAgICAgICBpZiAoaXNSdW5uaW5nKSByZXR1cm4gZmFsc2UKICAgICAgICBjb21taXR0ZWRQb3NpdGlvbiA9IHBvc2l0aW9uCiAgICAgICAgcmVxdWVzdFNvdXJjZSA9IG51bGwKICAgICAgICBwYXVzZWQgPSBmYWxzZQogICAgICAgIHN0YXRlID0gU3RhdGUuUnVubmluZwogICAgICAgIHNjaGVkdWxlTmV4dCgpCiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBmdW4gc3RvcCgpIHsKICAgICAgICBzdG9wSW50ZXJuYWwobm90aWZ5ID0gdHJ1ZSkKICAgIH0KCiAgICBmdW4gcGF1c2UoKSB7CiAgICAgICAgaWYgKCFpc1J1bm5pbmcgfHwgcGF1c2VkKSByZXR1cm4KICAgICAgICBwYXVzZWQgPSB0cnVlCiAgICAgICAgcmVtb3ZlQ2FsbGJhY2tzKHRoaXMpCiAgICAgICAgaWYgKHN0YXRlID09IFN0YXRlLldhaXRpbmdGb3JDb21taXQpIHsKICAgICAgICAgICAgY2xlYXJDb21taXRXYWl0KCkKICAgICAgICAgICAgc3RhdGUgPSBTdGF0ZS5SdW5uaW5nCiAgICAgICAgfQogICAgfQoKICAgIGZ1biByZXN1bWUoKSB7CiAgICAgICAgaWYgKCFpc1J1bm5pbmcgfHwgIXBhdXNlZCkgcmV0dXJuCiAgICAgICAgcGF1c2VkID0gZmFsc2UKICAgICAgICBpZiAoc3RhdGUgPT0gU3RhdGUuUnVubmluZykgc2NoZWR1bGVOZXh0KCkKICAgIH0KCiAgICBmdW4gb25QYWdlQ29tbWl0dGVkKHBvc2l0aW9uOiBQb3NpdGlvbikgewogICAgICAgIHZhbCBjaGFuZ2VkID0gcG9zaXRpb24gIT0gY29tbWl0dGVkUG9zaXRpb24KICAgICAgICBjb21taXR0ZWRQb3NpdGlvbiA9IHBvc2l0aW9uCiAgICAgICAgd2hlbiB7CiAgICAgICAgICAgIHN0YXRlID09IFN0YXRlLldhaXRpbmdGb3JDb21taXQgJiYgcG9zaXRpb24gIT0gcmVxdWVzdFNvdXJjZSAtPiB7CiAgICAgICAgICAgICAgICBjbGVhckNvbW1pdFdhaXQoKQogICAgICAgICAgICAgICAgc3RhdGUgPSBTdGF0ZS5SdW5uaW5nCiAgICAgICAgICAgICAgICBpZiAoIXBhdXNlZCkgc2NoZWR1bGVOZXh0KCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgc3RhdGUgPT0gU3RhdGUuUnVubmluZyAmJiBjaGFuZ2VkICYmICFwYXVzZWQgLT4gc2NoZWR1bGVOZXh0KCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHJ1bigpIHsKICAgICAgICBpZiAoc3RhdGUgIT0gU3RhdGUuUnVubmluZyB8fCBwYXVzZWQpIHJldHVybgogICAgICAgIHJlbW92ZUNhbGxiYWNrcyh0aGlzKQogICAgICAgIHJlcXVlc3RTb3VyY2UgPSBjb21taXR0ZWRQb3NpdGlvbgogICAgICAgIHN0YXRlID0gU3RhdGUuV2FpdGluZ0ZvckNvbW1pdAogICAgICAgIHZhbCBhY2NlcHRlZCA9IHJ1bkNhdGNoaW5nIHsgcmVxdWVzdE5leHRQYWdlKCkgfQogICAgICAgICAgICAuZ2V0T3JEZWZhdWx0KEVwdWJQYWdlVHVyblJlc3VsdC5VbmF2YWlsYWJsZSkKICAgICAgICAgICAgLmxldCB7CiAgICAgICAgICAgICAgICBpdCA9PSBFcHViUGFnZVR1cm5SZXN1bHQuTW92ZWRXaXRoaW5DaGFwdGVyIHx8CiAgICAgICAgICAgICAgICAgICAgaXQgPT0gRXB1YlBhZ2VUdXJuUmVzdWx0LkJvdW5kYXJ5UmVxdWlyZWQgfHwKICAgICAgICAgICAgICAgICAgICBpdCA9PSBFcHViUGFnZVR1cm5SZXN1bHQuUXVldWVkCiAgICAgICAgICAgIH0KICAgICAgICBpZiAoYWNjZXB0ZWQpIHsKICAgICAgICAgICAgcG9zdERlbGF5ZWQoY29tbWl0VGltZW91dCwgV0FJVElOR19DT01NSVRfVElNRU9VVF9NUykKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzdG9wSW50ZXJuYWwobm90aWZ5ID0gdHJ1ZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIG9uVHVybkNhbmNlbGxlZCgpIHsKICAgICAgICBpZiAoc3RhdGUgIT0gU3RhdGUuV2FpdGluZ0ZvckNvbW1pdCkgcmV0dXJuCiAgICAgICAgY2xlYXJDb21taXRXYWl0KCkKICAgICAgICBzdGF0ZSA9IFN0YXRlLlJ1bm5pbmcKICAgICAgICBpZiAoIXBhdXNlZCkgc2NoZWR1bGVOZXh0KCkKICAgIH0KCiAgICBmdW4gb25UdXJuRmFpbGVkKCkgewogICAgICAgIGlmIChpc1J1bm5pbmcpIHN0b3BJbnRlcm5hbChub3RpZnkgPSB0cnVlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNjaGVkdWxlTmV4dCgpIHsKICAgICAgICByZW1vdmVDYWxsYmFja3ModGhpcykKICAgICAgICBwb3N0RGVsYXllZCh0aGlzLCBpbnRlcnZhbE1pbGxpcygpLmNvZXJjZUF0TGVhc3QoTUlOX0lOVEVSVkFMX01TKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzdG9wSW50ZXJuYWwobm90aWZ5OiBCb29sZWFuKSB7CiAgICAgICAgaWYgKCFpc1J1bm5pbmcpIHJldHVybgogICAgICAgIHJlbW92ZUNhbGxiYWNrcyh0aGlzKQogICAgICAgIGNsZWFyQ29tbWl0V2FpdCgpCiAgICAgICAgc3RhdGUgPSBTdGF0ZS5TdG9wcGVkCiAgICAgICAgcGF1c2VkID0gZmFsc2UKICAgICAgICBjb21taXR0ZWRQb3NpdGlvbiA9IG51bGwKICAgICAgICByZXF1ZXN0U291cmNlID0gbnVsbAogICAgICAgIGlmIChub3RpZnkpIG9uU3RvcHBlZCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2xlYXJDb21taXRXYWl0KCkgewogICAgICAgIHJlbW92ZUNhbGxiYWNrcyhjb21taXRUaW1lb3V0KQogICAgICAgIHJlcXVlc3RTb3VyY2UgPSBudWxsCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUlOX0lOVEVSVkFMX01TID0gMV8wMDBMCiAgICAgICAgaW50ZXJuYWwgY29uc3QgdmFsIFdBSVRJTkdfQ09NTUlUX1RJTUVPVVRfTVMgPSAxNV8wMDBMCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+internal class EpubDirectAutoPager(
+    private val postDelayed: (Runnable, Long) -> Unit,
+    private val removeCallbacks: (Runnable) -> Unit,
+    private val intervalMillis: () -> Long,
+    private val requestNextPage: () -> EpubPageTurnResult,
+    private val onStopped: () -> Unit
+) : Runnable {
+
+    enum class State {
+        Stopped,
+        Running,
+        WaitingForCommit
+    }
+
+    data class Position(
+        val chapterIndex: Int,
+        val pageIndex: Int
+    )
+
+    var state: State = State.Stopped
+        private set
+
+    val isRunning: Boolean
+        get() = state != State.Stopped
+
+    private var paused = false
+    private var committedPosition: Position? = null
+    private var requestSource: Position? = null
+    private val commitTimeout = Runnable {
+        if (state == State.WaitingForCommit) stopInternal(notify = true)
+    }
+
+    fun start(position: Position): Boolean {
+        if (isRunning) return false
+        committedPosition = position
+        requestSource = null
+        paused = false
+        state = State.Running
+        scheduleNext()
+        return true
+    }
+
+    fun stop() {
+        stopInternal(notify = true)
+    }
+
+    fun pause() {
+        if (!isRunning || paused) return
+        paused = true
+        removeCallbacks(this)
+        if (state == State.WaitingForCommit) {
+            clearCommitWait()
+            state = State.Running
+        }
+    }
+
+    fun resume() {
+        if (!isRunning || !paused) return
+        paused = false
+        if (state == State.Running) scheduleNext()
+    }
+
+    fun onPageCommitted(position: Position) {
+        val changed = position != committedPosition
+        committedPosition = position
+        when {
+            state == State.WaitingForCommit && position != requestSource -> {
+                clearCommitWait()
+                state = State.Running
+                if (!paused) scheduleNext()
+            }
+
+            state == State.Running && changed && !paused -> scheduleNext()
+        }
+    }
+
+    override fun run() {
+        if (state != State.Running || paused) return
+        removeCallbacks(this)
+        requestSource = committedPosition
+        state = State.WaitingForCommit
+        val accepted = runCatching { requestNextPage() }
+            .getOrDefault(EpubPageTurnResult.Unavailable)
+            .let {
+                it == EpubPageTurnResult.MovedWithinChapter ||
+                    it == EpubPageTurnResult.BoundaryRequired ||
+                    it == EpubPageTurnResult.Queued
+            }
+        if (accepted) {
+            postDelayed(commitTimeout, WAITING_COMMIT_TIMEOUT_MS)
+        } else {
+            stopInternal(notify = true)
+        }
+    }
+
+    fun onTurnCancelled() {
+        if (state != State.WaitingForCommit) return
+        clearCommitWait()
+        state = State.Running
+        if (!paused) scheduleNext()
+    }
+
+    fun onTurnFailed() {
+        if (isRunning) stopInternal(notify = true)
+    }
+
+    private fun scheduleNext() {
+        removeCallbacks(this)
+        postDelayed(this, intervalMillis().coerceAtLeast(MIN_INTERVAL_MS))
+    }
+
+    private fun stopInternal(notify: Boolean) {
+        if (!isRunning) return
+        removeCallbacks(this)
+        clearCommitWait()
+        state = State.Stopped
+        paused = false
+        committedPosition = null
+        requestSource = null
+        if (notify) onStopped()
+    }
+
+    private fun clearCommitWait() {
+        removeCallbacks(commitTimeout)
+        requestSource = null
+    }
+
+    companion object {
+        private const val MIN_INTERVAL_MS = 1_000L
+        internal const val WAITING_COMMIT_TIMEOUT_MS = 15_000L
+    }
+}

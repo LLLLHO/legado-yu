@@ -1,1 +1,178 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZXB1YjsKCmltcG9ydCBvcmcudzNjLmRvbS5Eb2N1bWVudDsKaW1wb3J0IG9yZy53M2MuZG9tLkVsZW1lbnQ7CmltcG9ydCBvcmcudzNjLmRvbS5Ob2RlOwppbXBvcnQgb3JnLnczYy5kb20uTm9kZUxpc3Q7CmltcG9ydCBvcmcudzNjLmRvbS5UZXh0OwoKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuTGlzdDsKCmltcG9ydCBtZS5hZzJzLmVwdWJsaWIudXRpbC5TdHJpbmdVdGlsOwoKLyoqCiAqIFV0aWxpdHkgbWV0aG9kcyBmb3Igd29ya2luZyB3aXRoIHRoZSBET00uCiAqCiAqIEBhdXRob3IgcGF1bAogKi8KLy8gcGFja2FnZQpjbGFzcyBET01VdGlsIHsKCiAgICAvKioKICAgICAqIEZpcnN0IHRyaWVzIHRvIGdldCB0aGUgYXR0cmlidXRlIHZhbHVlIGJ5IGRvaW5nIGFuIGdldEF0dHJpYnV0ZU5TIG9uIHRoZSBlbGVtZW50LCBpZiB0aGF0IGdldHMgYW4gZW1wdHkgZWxlbWVudCBpdCBkb2VzIGEgZ2V0QXR0cmlidXRlIHdpdGhvdXQgbmFtZXNwYWNlLgogICAgICoKICAgICAqIEBwYXJhbSBlbGVtZW50ICAgZWxlbWVudAogICAgICogQHBhcmFtIG5hbWVzcGFjZSBuYW1lc3BhY2UKICAgICAqIEBwYXJhbSBhdHRyaWJ1dGUgYXR0cmlidXRlCiAgICAgKiBAcmV0dXJuIFN0cmluZyBBdHRyaWJ1dGUKICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0QXR0cmlidXRlKEVsZW1lbnQgZWxlbWVudCwgU3RyaW5nIG5hbWVzcGFjZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTdHJpbmcgYXR0cmlidXRlKSB7CiAgICAgICAgU3RyaW5nIHJlc3VsdCA9IGVsZW1lbnQuZ2V0QXR0cmlidXRlTlMobmFtZXNwYWNlLCBhdHRyaWJ1dGUpOwogICAgICAgIGlmIChTdHJpbmdVdGlsLmlzRW1wdHkocmVzdWx0KSkgewogICAgICAgICAgICByZXN1bHQgPSBlbGVtZW50LmdldEF0dHJpYnV0ZShhdHRyaWJ1dGUpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgfQoKICAgIC8qKgogICAgICogR2V0cyBhbGwgZGVzY2VuZGFudCBlbGVtZW50cyBvZiB0aGUgZ2l2ZW4gcGFyZW50RWxlbWVudCB3aXRoIHRoZSBnaXZlbiBuYW1lc3BhY2UgYW5kIHRhZ25hbWUgYW5kIHJldHVybnMgdGhlaXIgdGV4dCBjaGlsZCBhcyBhIGxpc3Qgb2YgU3RyaW5nLgogICAgICoKICAgICAqIEBwYXJhbSBwYXJlbnRFbGVtZW50IHBhcmVudEVsZW1lbnQKICAgICAqIEBwYXJhbSBuYW1lc3BhY2UgICAgIG5hbWVzcGFjZQogICAgICogQHBhcmFtIHRhZ05hbWUgICAgICAgdGFnTmFtZQogICAgICogQHJldHVybiBMaXN0PFN0cmluZz4KICAgICAqLwogICAgcHVibGljIHN0YXRpYyBMaXN0PFN0cmluZz4gZ2V0RWxlbWVudHNUZXh0Q2hpbGQoRWxlbWVudCBwYXJlbnRFbGVtZW50LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU3RyaW5nIG5hbWVzcGFjZSwgU3RyaW5nIHRhZ05hbWUpIHsKICAgICAgICBOb2RlTGlzdCBlbGVtZW50cyA9IHBhcmVudEVsZW1lbnQKICAgICAgICAgICAgICAgIC5nZXRFbGVtZW50c0J5VGFnTmFtZU5TKG5hbWVzcGFjZSwgdGFnTmFtZSk7CiAgICAgICAgLy9BcnJheUxpc3Qg5Yid5aeL5YyW5pe25oyH5a6a6ZW/5bqm5o+Q6auY5oCn6IO9CiAgICAgICAgTGlzdDxTdHJpbmc+IHJlc3VsdCA9IG5ldyBBcnJheUxpc3Q8PihlbGVtZW50cy5nZXRMZW5ndGgoKSk7CiAgICAgICAgZm9yIChpbnQgaSA9IDA7IGkgPCBlbGVtZW50cy5nZXRMZW5ndGgoKTsgaSsrKSB7CiAgICAgICAgICAgIHJlc3VsdC5hZGQoZ2V0VGV4dENoaWxkcmVuQ29udGVudCgoRWxlbWVudCkgZWxlbWVudHMuaXRlbShpKSkpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0OwogICAgfQoKICAgIC8qKgogICAgICogRmluZHMgaW4gdGhlIGN1cnJlbnQgZG9jdW1lbnQgdGhlIGZpcnN0IGVsZW1lbnQgd2l0aCB0aGUgZ2l2ZW4gbmFtZXNwYWNlIGFuZCBlbGVtZW50TmFtZSBhbmQgd2l0aCB0aGUgZ2l2ZW4gZmluZEF0dHJpYnV0ZU5hbWUgYW5kIGZpbmRBdHRyaWJ1dGVWYWx1ZS4KICAgICAqIEl0IHRoZW4gcmV0dXJucyB0aGUgdmFsdWUgb2YgdGhlIGdpdmVuIHJlc3VsdEF0dHJpYnV0ZU5hbWUuCiAgICAgKgogICAgICogQHBhcmFtIGRvY3VtZW50ICAgICAgICAgICAgZG9jdW1lbnQKICAgICAqIEBwYXJhbSBuYW1lc3BhY2UgICAgICAgICAgIG5hbWVzcGFjZQogICAgICogQHBhcmFtIGVsZW1lbnROYW1lICAgICAgICAgZWxlbWVudE5hbWUKICAgICAqIEBwYXJhbSBmaW5kQXR0cmlidXRlTmFtZSAgIGZpbmRBdHRyaWJ1dGVOYW1lCiAgICAgKiBAcGFyYW0gZmluZEF0dHJpYnV0ZVZhbHVlICBmaW5kQXR0cmlidXRlVmFsdWUKICAgICAqIEBwYXJhbSByZXN1bHRBdHRyaWJ1dGVOYW1lIHJlc3VsdEF0dHJpYnV0ZU5hbWUKICAgICAqIEByZXR1cm4gU3RyaW5nIHZhbHVlCiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgU3RyaW5nIGdldEZpbmRBdHRyaWJ1dGVWYWx1ZShEb2N1bWVudCBkb2N1bWVudCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTdHJpbmcgbmFtZXNwYWNlLCBTdHJpbmcgZWxlbWVudE5hbWUsIFN0cmluZyBmaW5kQXR0cmlidXRlTmFtZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTdHJpbmcgZmluZEF0dHJpYnV0ZVZhbHVlLCBTdHJpbmcgcmVzdWx0QXR0cmlidXRlTmFtZSkgewogICAgICAgIE5vZGVMaXN0IG1ldGFUYWdzID0gZG9jdW1lbnQuZ2V0RWxlbWVudHNCeVRhZ05hbWVOUyhuYW1lc3BhY2UsIGVsZW1lbnROYW1lKTsKICAgICAgICBmb3IgKGludCBpID0gMDsgaSA8IG1ldGFUYWdzLmdldExlbmd0aCgpOyBpKyspIHsKICAgICAgICAgICAgRWxlbWVudCBtZXRhRWxlbWVudCA9IChFbGVtZW50KSBtZXRhVGFncy5pdGVtKGkpOwogICAgICAgICAgICBpZiAoZmluZEF0dHJpYnV0ZVZhbHVlCiAgICAgICAgICAgICAgICAgICAgLmVxdWFsc0lnbm9yZUNhc2UobWV0YUVsZW1lbnQuZ2V0QXR0cmlidXRlKGZpbmRBdHRyaWJ1dGVOYW1lKSkKICAgICAgICAgICAgICAgICAgICAmJiBTdHJpbmdVdGlsCiAgICAgICAgICAgICAgICAgICAgLmlzTm90QmxhbmsobWV0YUVsZW1lbnQuZ2V0QXR0cmlidXRlKHJlc3VsdEF0dHJpYnV0ZU5hbWUpKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIG1ldGFFbGVtZW50LmdldEF0dHJpYnV0ZShyZXN1bHRBdHRyaWJ1dGVOYW1lKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbDsKICAgIH0KCiAgICAvKioKICAgICAqIEdldHMgdGhlIGZpcnN0IGVsZW1lbnQgdGhhdCBpcyBhIGNoaWxkIG9mIHRoZSBwYXJlbnRFbGVtZW50IGFuZCBoYXMgdGhlIGdpdmVuIG5hbWVzcGFjZSBhbmQgdGFnTmFtZQogICAgICoKICAgICAqIEBwYXJhbSBwYXJlbnRFbGVtZW50IHBhcmVudEVsZW1lbnQKICAgICAqIEBwYXJhbSBuYW1lc3BhY2UgICAgIG5hbWVzcGFjZQogICAgICogQHBhcmFtIHRhZ05hbWUgICAgICAgdGFnTmFtZQogICAgICogQHJldHVybiBFbGVtZW50CiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgTm9kZUxpc3QgZ2V0RWxlbWVudHNCeVRhZ05hbWVOUyhFbGVtZW50IHBhcmVudEVsZW1lbnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU3RyaW5nIG5hbWVzcGFjZSwgU3RyaW5nIHRhZ05hbWUpIHsKICAgICAgICBOb2RlTGlzdCBub2RlcyA9IHBhcmVudEVsZW1lbnQuZ2V0RWxlbWVudHNCeVRhZ05hbWVOUyhuYW1lc3BhY2UsIHRhZ05hbWUpOwogICAgICAgIGlmIChub2Rlcy5nZXRMZW5ndGgoKSAhPSAwKSB7CiAgICAgICAgICAgIHJldHVybiBub2RlczsKICAgICAgICB9CiAgICAgICAgbm9kZXMgPSBwYXJlbnRFbGVtZW50LmdldEVsZW1lbnRzQnlUYWdOYW1lKHRhZ05hbWUpOwogICAgICAgIGlmIChub2Rlcy5nZXRMZW5ndGgoKSA9PSAwKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgICAgICByZXR1cm4gbm9kZXM7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXRzIHRoZSBmaXJzdCBlbGVtZW50IHRoYXQgaXMgYSBjaGlsZCBvZiB0aGUgcGFyZW50RWxlbWVudCBhbmQgaGFzIHRoZSBnaXZlbiBuYW1lc3BhY2UgYW5kIHRhZ05hbWUKICAgICAqCiAgICAgKiBAcGFyYW0gcGFyZW50RWxlbWVudCBwYXJlbnRFbGVtZW50CiAgICAgKiBAcGFyYW0gbmFtZXNwYWNlICAgICBuYW1lc3BhY2UKICAgICAqIEBwYXJhbSB0YWdOYW1lICAgICAgIHRhZ05hbWUKICAgICAqIEByZXR1cm4gRWxlbWVudAogICAgICovCiAgICBwdWJsaWMgc3RhdGljIE5vZGVMaXN0IGdldEVsZW1lbnRzQnlUYWdOYW1lTlMoRG9jdW1lbnQgcGFyZW50RWxlbWVudCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBTdHJpbmcgbmFtZXNwYWNlLCBTdHJpbmcgdGFnTmFtZSkgewogICAgICAgIE5vZGVMaXN0IG5vZGVzID0gcGFyZW50RWxlbWVudC5nZXRFbGVtZW50c0J5VGFnTmFtZU5TKG5hbWVzcGFjZSwgdGFnTmFtZSk7CiAgICAgICAgaWYgKG5vZGVzLmdldExlbmd0aCgpICE9IDApIHsKICAgICAgICAgICAgcmV0dXJuIG5vZGVzOwogICAgICAgIH0KICAgICAgICBub2RlcyA9IHBhcmVudEVsZW1lbnQuZ2V0RWxlbWVudHNCeVRhZ05hbWUodGFnTmFtZSk7CiAgICAgICAgaWYgKG5vZGVzLmdldExlbmd0aCgpID09IDApIHsKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQogICAgICAgIHJldHVybiBub2RlczsKICAgIH0KCiAgICAvKioKICAgICAqIEdldHMgdGhlIGZpcnN0IGVsZW1lbnQgdGhhdCBpcyBhIGNoaWxkIG9mIHRoZSBwYXJlbnRFbGVtZW50IGFuZCBoYXMgdGhlIGdpdmVuIG5hbWVzcGFjZSBhbmQgdGFnTmFtZQogICAgICoKICAgICAqIEBwYXJhbSBwYXJlbnRFbGVtZW50IHBhcmVudEVsZW1lbnQKICAgICAqIEBwYXJhbSBuYW1lc3BhY2UgICAgIG5hbWVzcGFjZQogICAgICogQHBhcmFtIHRhZ05hbWUgICAgICAgdGFnTmFtZQogICAgICogQHJldHVybiBFbGVtZW50CiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgRWxlbWVudCBnZXRGaXJzdEVsZW1lbnRCeVRhZ05hbWVOUyhFbGVtZW50IHBhcmVudEVsZW1lbnQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgU3RyaW5nIG5hbWVzcGFjZSwgU3RyaW5nIHRhZ05hbWUpIHsKICAgICAgICBOb2RlTGlzdCBub2RlcyA9IHBhcmVudEVsZW1lbnQuZ2V0RWxlbWVudHNCeVRhZ05hbWVOUyhuYW1lc3BhY2UsIHRhZ05hbWUpOwogICAgICAgIGlmIChub2Rlcy5nZXRMZW5ndGgoKSAhPSAwKSB7CiAgICAgICAgICAgIHJldHVybiAoRWxlbWVudCkgbm9kZXMuaXRlbSgwKTsKICAgICAgICB9CiAgICAgICAgbm9kZXMgPSBwYXJlbnRFbGVtZW50LmdldEVsZW1lbnRzQnlUYWdOYW1lKHRhZ05hbWUpOwogICAgICAgIGlmIChub2Rlcy5nZXRMZW5ndGgoKSA9PSAwKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgICAgICByZXR1cm4gKEVsZW1lbnQpIG5vZGVzLml0ZW0oMCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgY29udGVudHMgb2YgYWxsIFRleHQgbm9kZXMgdGhhdCBhcmUgY2hpbGRyZW4gb2YgdGhlIGdpdmVuIHBhcmVudEVsZW1lbnQuCiAgICAgKiBUaGUgcmVzdWx0IGlzIHRyaW0oKS1lZC4KICAgICAqIDxwPgogICAgICogVGhlIHJlYXNvbiBmb3IgdGhpcyBtb3JlIGNvbXBsaWNhdGVkIHByb2NlZHVyZSBpbnN0ZWFkIG9mIGp1c3QgcmV0dXJuaW5nIHRoZSBkYXRhIG9mIHRoZSBmaXJzdENoaWxkIGlzIHRoYXQKICAgICAqIHdoZW4gdGhlIHRleHQgaXMgQ2hpbmVzZSBjaGFyYWN0ZXJzIHRoZW4gb24gQW5kcm9pZCBlYWNoIENoYXJhY2F0ZXIgaXMgcmVwcmVzZW50ZWQgaW4gdGhlIERPTSBhcwogICAgICogYW4gaW5kaXZpZHVhbCBUZXh0IG5vZGUuCiAgICAgKgogICAgICogQHBhcmFtIHBhcmVudEVsZW1lbnQgcGFyZW50RWxlbWVudAogICAgICogQHJldHVybiBTdHJpbmcgdmFsdWUKICAgICAqLwogICAgcHVibGljIHN0YXRpYyBTdHJpbmcgZ2V0VGV4dENoaWxkcmVuQ29udGVudChFbGVtZW50IHBhcmVudEVsZW1lbnQpIHsKICAgICAgICBpZiAocGFyZW50RWxlbWVudCA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgICAgICBTdHJpbmdCdWlsZGVyIHJlc3VsdCA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgTm9kZUxpc3QgY2hpbGROb2RlcyA9IHBhcmVudEVsZW1lbnQuZ2V0Q2hpbGROb2RlcygpOwogICAgICAgIGZvciAoaW50IGkgPSAwOyBpIDwgY2hpbGROb2Rlcy5nZXRMZW5ndGgoKTsgaSsrKSB7CiAgICAgICAgICAgIE5vZGUgbm9kZSA9IGNoaWxkTm9kZXMuaXRlbShpKTsKICAgICAgICAgICAgaWYgKChub2RlID09IG51bGwpIHx8CiAgICAgICAgICAgICAgICAgICAgKG5vZGUuZ2V0Tm9kZVR5cGUoKSAhPSBOb2RlLlRFWFRfTk9ERSkpIHsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJlc3VsdC5hcHBlbmQoKChUZXh0KSBub2RlKS5nZXREYXRhKCkpOwogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0LnRvU3RyaW5nKCkudHJpbSgpOwogICAgfQoKfQo=
+package me.ag2s.epublib.epub;
+
+import org.w3c.dom.Document;
+import org.w3c.dom.Element;
+import org.w3c.dom.Node;
+import org.w3c.dom.NodeList;
+import org.w3c.dom.Text;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import me.ag2s.epublib.util.StringUtil;
+
+/**
+ * Utility methods for working with the DOM.
+ *
+ * @author paul
+ */
+// package
+class DOMUtil {
+
+    /**
+     * First tries to get the attribute value by doing an getAttributeNS on the element, if that gets an empty element it does a getAttribute without namespace.
+     *
+     * @param element   element
+     * @param namespace namespace
+     * @param attribute attribute
+     * @return String Attribute
+     */
+    public static String getAttribute(Element element, String namespace,
+                                      String attribute) {
+        String result = element.getAttributeNS(namespace, attribute);
+        if (StringUtil.isEmpty(result)) {
+            result = element.getAttribute(attribute);
+        }
+        return result;
+    }
+
+    /**
+     * Gets all descendant elements of the given parentElement with the given namespace and tagname and returns their text child as a list of String.
+     *
+     * @param parentElement parentElement
+     * @param namespace     namespace
+     * @param tagName       tagName
+     * @return List<String>
+     */
+    public static List<String> getElementsTextChild(Element parentElement,
+                                                    String namespace, String tagName) {
+        NodeList elements = parentElement
+                .getElementsByTagNameNS(namespace, tagName);
+        //ArrayList 初始化时指定长度提高性能
+        List<String> result = new ArrayList<>(elements.getLength());
+        for (int i = 0; i < elements.getLength(); i++) {
+            result.add(getTextChildrenContent((Element) elements.item(i)));
+        }
+        return result;
+    }
+
+    /**
+     * Finds in the current document the first element with the given namespace and elementName and with the given findAttributeName and findAttributeValue.
+     * It then returns the value of the given resultAttributeName.
+     *
+     * @param document            document
+     * @param namespace           namespace
+     * @param elementName         elementName
+     * @param findAttributeName   findAttributeName
+     * @param findAttributeValue  findAttributeValue
+     * @param resultAttributeName resultAttributeName
+     * @return String value
+     */
+    public static String getFindAttributeValue(Document document,
+                                               String namespace, String elementName, String findAttributeName,
+                                               String findAttributeValue, String resultAttributeName) {
+        NodeList metaTags = document.getElementsByTagNameNS(namespace, elementName);
+        for (int i = 0; i < metaTags.getLength(); i++) {
+            Element metaElement = (Element) metaTags.item(i);
+            if (findAttributeValue
+                    .equalsIgnoreCase(metaElement.getAttribute(findAttributeName))
+                    && StringUtil
+                    .isNotBlank(metaElement.getAttribute(resultAttributeName))) {
+                return metaElement.getAttribute(resultAttributeName);
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Gets the first element that is a child of the parentElement and has the given namespace and tagName
+     *
+     * @param parentElement parentElement
+     * @param namespace     namespace
+     * @param tagName       tagName
+     * @return Element
+     */
+    public static NodeList getElementsByTagNameNS(Element parentElement,
+                                                  String namespace, String tagName) {
+        NodeList nodes = parentElement.getElementsByTagNameNS(namespace, tagName);
+        if (nodes.getLength() != 0) {
+            return nodes;
+        }
+        nodes = parentElement.getElementsByTagName(tagName);
+        if (nodes.getLength() == 0) {
+            return null;
+        }
+        return nodes;
+    }
+
+    /**
+     * Gets the first element that is a child of the parentElement and has the given namespace and tagName
+     *
+     * @param parentElement parentElement
+     * @param namespace     namespace
+     * @param tagName       tagName
+     * @return Element
+     */
+    public static NodeList getElementsByTagNameNS(Document parentElement,
+                                                  String namespace, String tagName) {
+        NodeList nodes = parentElement.getElementsByTagNameNS(namespace, tagName);
+        if (nodes.getLength() != 0) {
+            return nodes;
+        }
+        nodes = parentElement.getElementsByTagName(tagName);
+        if (nodes.getLength() == 0) {
+            return null;
+        }
+        return nodes;
+    }
+
+    /**
+     * Gets the first element that is a child of the parentElement and has the given namespace and tagName
+     *
+     * @param parentElement parentElement
+     * @param namespace     namespace
+     * @param tagName       tagName
+     * @return Element
+     */
+    public static Element getFirstElementByTagNameNS(Element parentElement,
+                                                     String namespace, String tagName) {
+        NodeList nodes = parentElement.getElementsByTagNameNS(namespace, tagName);
+        if (nodes.getLength() != 0) {
+            return (Element) nodes.item(0);
+        }
+        nodes = parentElement.getElementsByTagName(tagName);
+        if (nodes.getLength() == 0) {
+            return null;
+        }
+        return (Element) nodes.item(0);
+    }
+
+    /**
+     * The contents of all Text nodes that are children of the given parentElement.
+     * The result is trim()-ed.
+     * <p>
+     * The reason for this more complicated procedure instead of just returning the data of the firstChild is that
+     * when the text is Chinese characters then on Android each Characater is represented in the DOM as
+     * an individual Text node.
+     *
+     * @param parentElement parentElement
+     * @return String value
+     */
+    public static String getTextChildrenContent(Element parentElement) {
+        if (parentElement == null) {
+            return null;
+        }
+        StringBuilder result = new StringBuilder();
+        NodeList childNodes = parentElement.getChildNodes();
+        for (int i = 0; i < childNodes.getLength(); i++) {
+            Node node = childNodes.item(i);
+            if ((node == null) ||
+                    (node.getNodeType() != Node.TEXT_NODE)) {
+                continue;
+            }
+            result.append(((Text) node).getData());
+        }
+        return result.toString().trim();
+    }
+
+}

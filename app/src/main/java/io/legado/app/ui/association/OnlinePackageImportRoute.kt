@@ -1,1 +1,63 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKc2VhbGVkIGludGVyZmFjZSBPbmxpbmVQYWNrYWdlSW1wb3J0Um91dGUgewoKICAgIGRhdGEgY2xhc3MgUGFyYWdyYXBoUnVsZSh2YWwgc291cmNlVXJsOiBTdHJpbmcpIDogT25saW5lUGFja2FnZUltcG9ydFJvdXRlCgogICAgZGF0YSBjbGFzcyBCdWJibGUodmFsIHNvdXJjZVVybDogU3RyaW5nKSA6IE9ubGluZVBhY2thZ2VJbXBvcnRSb3V0ZQoKICAgIGRhdGEgY2xhc3MgQXV0b1Rhc2sodmFsIHNvdXJjZVVybDogU3RyaW5nKSA6IE9ubGluZVBhY2thZ2VJbXBvcnRSb3V0ZQoKICAgIGRhdGEgY2xhc3MgSW52YWxpZCh2YWwgcmVhc29uOiBTdHJpbmcpIDogT25saW5lUGFja2FnZUltcG9ydFJvdXRlCgogICAgZGF0YSBvYmplY3QgT3RoZXIgOiBPbmxpbmVQYWNrYWdlSW1wb3J0Um91dGUKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIHZhbCBzdXBwb3J0ZWRTY2hlbWVzID0gc2V0T2YoImxlZ2FkbyIsICJ5dWVkdSIpCiAgICAgICAgcHJpdmF0ZSB2YWwgcGFyYWdyYXBoUGF0aHMgPSBzZXRPZigiL3BhcmFncmFwaHJ1bGUiLCAiL3BhcmFncmFwaHJ1bGVzIikKICAgICAgICAvLyBgL2F1dG9gIGlzIHRoZSBsb25nLXN0YW5kaW5nIGdlbmVyaWMgaW1wb3J0IHJvdXRlLiAgSXQgbXVzdCBmYWxsCiAgICAgICAgLy8gdGhyb3VnaCB0byBPbkxpbmVJbXBvcnRBY3Rpdml0eSdzIGNvbnRlbnQtdHlwZSBkZXRlY3Rpb24uICBSZXNlcnZlCiAgICAgICAgLy8gb25seSBleHBsaWNpdCBhdXRvLXRhc2sgcGF0aHMgZm9yIHRoZSB0YXNrIGltcG9ydGVyIHNvIGJvb2stc291cmNlCiAgICAgICAgLy8gbGlua3Mgc3VjaCBhcyBsZWdhZG86Ly9pbXBvcnQvYXV0bz9zcmM9Li4uIGtlZXAgdGhlaXIgb2xkIG1lYW5pbmcuCiAgICAgICAgcHJpdmF0ZSB2YWwgYXV0b1Rhc2tQYXRocyA9IHNldE9mKCIvYXV0b3Rhc2siLCAiL2F1dG90YXNrcyIpCgogICAgICAgIGZ1biBwYXJzZSgKICAgICAgICAgICAgc2NoZW1lOiBTdHJpbmc/LAogICAgICAgICAgICBob3N0OiBTdHJpbmc/LAogICAgICAgICAgICBwYXRoOiBTdHJpbmc/LAogICAgICAgICAgICBzb3VyY2VVcmw6IFN0cmluZz8KICAgICAgICApOiBPbmxpbmVQYWNrYWdlSW1wb3J0Um91dGUgewogICAgICAgICAgICBpZiAoc2NoZW1lPy5sb3dlcmNhc2UoTG9jYWxlLlJPT1QpICFpbiBzdXBwb3J0ZWRTY2hlbWVzKSByZXR1cm4gT3RoZXIKICAgICAgICAgICAgdmFsIG5vcm1hbGl6ZWRQYXRoID0gcGF0aD8ubG93ZXJjYXNlKExvY2FsZS5ST09UKSA/OiByZXR1cm4gT3RoZXIKICAgICAgICAgICAgdmFsIHRhcmdldCA9IHdoZW4gKG5vcm1hbGl6ZWRQYXRoKSB7CiAgICAgICAgICAgICAgICBpbiBwYXJhZ3JhcGhQYXRocyAtPiBUYXJnZXQuUEFSQUdSQVBIX1JVTEUKICAgICAgICAgICAgICAgIGluIGF1dG9UYXNrUGF0aHMgLT4gVGFyZ2V0LkFVVE9fVEFTSwogICAgICAgICAgICAgICAgIi9idWJibGUiIC0+IFRhcmdldC5MRUdBQ1lfQlVCQkxFCiAgICAgICAgICAgICAgICAiL2J1YmJsZXBhY2thZ2UiIC0+IFRhcmdldC5CVUJCTEUKICAgICAgICAgICAgICAgIGVsc2UgLT4gcmV0dXJuIE90aGVyCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHRhcmdldCAhPSBUYXJnZXQuTEVHQUNZX0JVQkJMRSAmJiAhaG9zdC5lcXVhbHMoImltcG9ydCIsIGlnbm9yZUNhc2UgPSB0cnVlKSkgewogICAgICAgICAgICAgICAgcmV0dXJuIEludmFsaWQoIkltcG9ydCBsaW5rIGhvc3QgbXVzdCBiZSBpbXBvcnQiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBzb3VyY2UgPSBzb3VyY2VVcmwub3JFbXB0eSgpCiAgICAgICAgICAgIGlmIChzb3VyY2UuaXNCbGFuaygpKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gSW52YWxpZCgiSW1wb3J0IGxpbmsgaXMgbWlzc2luZyBzcmMiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiB3aGVuICh0YXJnZXQpIHsKICAgICAgICAgICAgICAgIFRhcmdldC5QQVJBR1JBUEhfUlVMRSAtPiBQYXJhZ3JhcGhSdWxlKHNvdXJjZSkKICAgICAgICAgICAgICAgIFRhcmdldC5BVVRPX1RBU0sgLT4gQXV0b1Rhc2soc291cmNlKQogICAgICAgICAgICAgICAgVGFyZ2V0LkJVQkJMRSwKICAgICAgICAgICAgICAgIFRhcmdldC5MRUdBQ1lfQlVCQkxFIC0+IEJ1YmJsZShzb3VyY2UpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZW51bSBjbGFzcyBUYXJnZXQgewogICAgICAgICAgICBQQVJBR1JBUEhfUlVMRSwKICAgICAgICAgICAgQVVUT19UQVNLLAogICAgICAgICAgICBCVUJCTEUsCiAgICAgICAgICAgIExFR0FDWV9CVUJCTEUKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.association
+
+import java.util.Locale
+
+sealed interface OnlinePackageImportRoute {
+
+    data class ParagraphRule(val sourceUrl: String) : OnlinePackageImportRoute
+
+    data class Bubble(val sourceUrl: String) : OnlinePackageImportRoute
+
+    data class AutoTask(val sourceUrl: String) : OnlinePackageImportRoute
+
+    data class Invalid(val reason: String) : OnlinePackageImportRoute
+
+    data object Other : OnlinePackageImportRoute
+
+    companion object {
+        private val supportedSchemes = setOf("legado", "yuedu")
+        private val paragraphPaths = setOf("/paragraphrule", "/paragraphrules")
+        // `/auto` is the long-standing generic import route.  It must fall
+        // through to OnLineImportActivity's content-type detection.  Reserve
+        // only explicit auto-task paths for the task importer so book-source
+        // links such as legado://import/auto?src=... keep their old meaning.
+        private val autoTaskPaths = setOf("/autotask", "/autotasks")
+
+        fun parse(
+            scheme: String?,
+            host: String?,
+            path: String?,
+            sourceUrl: String?
+        ): OnlinePackageImportRoute {
+            if (scheme?.lowercase(Locale.ROOT) !in supportedSchemes) return Other
+            val normalizedPath = path?.lowercase(Locale.ROOT) ?: return Other
+            val target = when (normalizedPath) {
+                in paragraphPaths -> Target.PARAGRAPH_RULE
+                in autoTaskPaths -> Target.AUTO_TASK
+                "/bubble" -> Target.LEGACY_BUBBLE
+                "/bubblepackage" -> Target.BUBBLE
+                else -> return Other
+            }
+            if (target != Target.LEGACY_BUBBLE && !host.equals("import", ignoreCase = true)) {
+                return Invalid("Import link host must be import")
+            }
+            val source = sourceUrl.orEmpty()
+            if (source.isBlank()) {
+                return Invalid("Import link is missing src")
+            }
+            return when (target) {
+                Target.PARAGRAPH_RULE -> ParagraphRule(source)
+                Target.AUTO_TASK -> AutoTask(source)
+                Target.BUBBLE,
+                Target.LEGACY_BUBBLE -> Bubble(source)
+            }
+        }
+
+        private enum class Target {
+            PARAGRAPH_RULE,
+            AUTO_TASK,
+            BUBBLE,
+            LEGACY_BUBBLE
+        }
+    }
+}

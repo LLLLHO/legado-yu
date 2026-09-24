@@ -1,1 +1,50 @@
-LyoKICogRGVjb21waWxlZCB3aXRoIENGUiAwLjE1Mi4KICovCnBhY2thZ2UgY29tLnNjcmlwdAoKaW1wb3J0IGNvbS5zY3JpcHQuU2NyaXB0Q29udGV4dC5Db21wYW5pb24uRU5HSU5FX1NDT1BFCmltcG9ydCBjb20uc2NyaXB0LlNjcmlwdENvbnRleHQuQ29tcGFuaW9uLkdMT0JBTF9TQ09QRQppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5TY3JpcHRhYmxlCmltcG9ydCBrb3RsaW4uY29yb3V0aW5lcy5Db3JvdXRpbmVDb250ZXh0CgphYnN0cmFjdCBjbGFzcyBDb21waWxlZFNjcmlwdCB7CgogICAgYWJzdHJhY3QgZnVuIGdldEVuZ2luZSgpOiBTY3JpcHRFbmdpbmUKCiAgICBAVGhyb3dzKFNjcmlwdEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBmdW4gZXZhbChjb250ZXh0OiBTY3JpcHRDb250ZXh0KTogQW55PyB7CiAgICAgICAgcmV0dXJuIGV2YWwoZ2V0RW5naW5lKCkuZ2V0UnVudGltZVNjb3BlKGNvbnRleHQpKQogICAgfQoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBldmFsKHNjb3BlOiBTY3JpcHRhYmxlKTogQW55PyB7CiAgICAgICAgcmV0dXJuIGV2YWwoc2NvcGUsIG51bGwpCiAgICB9CgogICAgQFRocm93cyhTY3JpcHRFeGNlcHRpb246OmNsYXNzKQogICAgYWJzdHJhY3QgZnVuIGV2YWwoc2NvcGU6IFNjcmlwdGFibGUsIGNvcm91dGluZUNvbnRleHQ6IENvcm91dGluZUNvbnRleHQ/KTogQW55PwoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcykKICAgIGFic3RyYWN0IHN1c3BlbmQgZnVuIGV2YWxTdXNwZW5kKHNjb3BlOiBTY3JpcHRhYmxlKTogQW55PwoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBldmFsKGJpbmRpbmdzOiBCaW5kaW5ncz8pOiBBbnk/IHsKICAgICAgICB2YXIgY3R4dCA9IGdldEVuZ2luZSgpLmNvbnRleHQKICAgICAgICBpZiAoYmluZGluZ3MgIT0gbnVsbCkgewogICAgICAgICAgICB2YWwgdGVtcENvbnRleHQgPSBTaW1wbGVTY3JpcHRDb250ZXh0KCkKICAgICAgICAgICAgdGVtcENvbnRleHQuc2V0QmluZGluZ3MoYmluZGluZ3MsIEVOR0lORV9TQ09QRSkKICAgICAgICAgICAgdGVtcENvbnRleHQuc2V0QmluZGluZ3MoY3R4dC5nZXRCaW5kaW5ncyhHTE9CQUxfU0NPUEUpLCBHTE9CQUxfU0NPUEUpCiAgICAgICAgICAgIHRlbXBDb250ZXh0LndyaXRlciA9IGN0eHQud3JpdGVyCiAgICAgICAgICAgIHRlbXBDb250ZXh0LnJlYWRlciA9IGN0eHQucmVhZGVyCiAgICAgICAgICAgIHRlbXBDb250ZXh0LmVycm9yV3JpdGVyID0gY3R4dC5lcnJvcldyaXRlcgogICAgICAgICAgICBjdHh0ID0gdGVtcENvbnRleHQKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRoaXMuZXZhbChjdHh0KQogICAgfQoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBldmFsKCk6IEFueT8gewogICAgICAgIHJldHVybiB0aGlzLmV2YWwoZ2V0RW5naW5lKCkuY29udGV4dCkKICAgIH0KfQ==
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.script
+
+import com.script.ScriptContext.Companion.ENGINE_SCOPE
+import com.script.ScriptContext.Companion.GLOBAL_SCOPE
+import org.mozilla.javascript.Scriptable
+import kotlin.coroutines.CoroutineContext
+
+abstract class CompiledScript {
+
+    abstract fun getEngine(): ScriptEngine
+
+    @Throws(ScriptException::class)
+    fun eval(context: ScriptContext): Any? {
+        return eval(getEngine().getRuntimeScope(context))
+    }
+
+    @Throws(ScriptException::class)
+    fun eval(scope: Scriptable): Any? {
+        return eval(scope, null)
+    }
+
+    @Throws(ScriptException::class)
+    abstract fun eval(scope: Scriptable, coroutineContext: CoroutineContext?): Any?
+
+    @Throws(ScriptException::class)
+    abstract suspend fun evalSuspend(scope: Scriptable): Any?
+
+    @Throws(ScriptException::class)
+    fun eval(bindings: Bindings?): Any? {
+        var ctxt = getEngine().context
+        if (bindings != null) {
+            val tempContext = SimpleScriptContext()
+            tempContext.setBindings(bindings, ENGINE_SCOPE)
+            tempContext.setBindings(ctxt.getBindings(GLOBAL_SCOPE), GLOBAL_SCOPE)
+            tempContext.writer = ctxt.writer
+            tempContext.reader = ctxt.reader
+            tempContext.errorWriter = ctxt.errorWriter
+            ctxt = tempContext
+        }
+        return this.eval(ctxt)
+    }
+
+    @Throws(ScriptException::class)
+    fun eval(): Any? {
+        return this.eval(getEngine().context)
+    }
+}

@@ -1,1 +1,53 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPG1lbnUgeG1sbnM6YW5kcm9pZD0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vYXBrL3Jlcy9hbmRyb2lkIgogICAgeG1sbnM6YXBwPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzLWF1dG8iCiAgICB4bWxuczp0b29scz0iaHR0cDovL3NjaGVtYXMuYW5kcm9pZC5jb20vdG9vbHMiCiAgICB0b29sczppZ25vcmU9IkFsd2F5c1Nob3dBY3Rpb24iPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X3NlbGVjdF9mb2xkZXIiCiAgICAgICAgYW5kcm9pZDppY29uPSJAZHJhd2FibGUvaWNfZm9sZGVyX29wZW4iCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9zZWxlY3RfZm9sZGVyIgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249ImFsd2F5cyIgLz4KCiAgICA8aXRlbQogICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9zb3J0IgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvc29ydCIKICAgICAgICBhbmRyb2lkOmljb249IkBkcmF3YWJsZS9pY19zb3J0IgogICAgICAgIGFwcDpzaG93QXNBY3Rpb249ImFsd2F5cyI+CgogICAgICAgIDxtZW51PgoKICAgICAgICAgICAgPGl0ZW0KICAgICAgICAgICAgICAgIGFuZHJvaWQ6aWQ9IkAraWQvbWVudV9zb3J0X25hbWUiCiAgICAgICAgICAgICAgICBhbmRyb2lkOmNoZWNrYWJsZT0idHJ1ZSIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvc29ydF9ieV9uYW1lIgogICAgICAgICAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgICAgICAgICA8aXRlbQogICAgICAgICAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X3NvcnRfc2l6ZSIKICAgICAgICAgICAgICAgIGFuZHJvaWQ6Y2hlY2thYmxlPSJ0cnVlIgogICAgICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9zb3J0X2J5X3NpemUiCiAgICAgICAgICAgICAgICBhcHA6c2hvd0FzQWN0aW9uPSJuZXZlciIgLz4KCiAgICAgICAgICAgIDxpdGVtCiAgICAgICAgICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfc29ydF90aW1lIgogICAgICAgICAgICAgICAgYW5kcm9pZDpjaGVja2FibGU9InRydWUiCiAgICAgICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL3NvcnRfYnlfdGltZSIKICAgICAgICAgICAgICAgIGFwcDpzaG93QXNBY3Rpb249Im5ldmVyIiAvPgoKICAgICAgICA8L21lbnU+CgogICAgPC9pdGVtPgoKICAgIDxpdGVtCiAgICAgICAgYW5kcm9pZDppZD0iQCtpZC9tZW51X3NjYW5fZm9sZGVyIgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvc2Nhbl9mb2xkZXIiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+CgogICAgPGl0ZW0KICAgICAgICBhbmRyb2lkOmlkPSJAK2lkL21lbnVfaW1wb3J0X2ZpbGVfbmFtZSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2ltcG9ydF9maWxlX25hbWUiCiAgICAgICAgYXBwOnNob3dBc0FjdGlvbj0ibmV2ZXIiIC8+Cgo8L21lbnU+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="AlwaysShowAction">
+
+    <item
+        android:id="@+id/menu_select_folder"
+        android:icon="@drawable/ic_folder_open"
+        android:title="@string/select_folder"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/menu_sort"
+        android:title="@string/sort"
+        android:icon="@drawable/ic_sort"
+        app:showAsAction="always">
+
+        <menu>
+
+            <item
+                android:id="@+id/menu_sort_name"
+                android:checkable="true"
+                android:title="@string/sort_by_name"
+                app:showAsAction="never" />
+
+            <item
+                android:id="@+id/menu_sort_size"
+                android:checkable="true"
+                android:title="@string/sort_by_size"
+                app:showAsAction="never" />
+
+            <item
+                android:id="@+id/menu_sort_time"
+                android:checkable="true"
+                android:title="@string/sort_by_time"
+                app:showAsAction="never" />
+
+        </menu>
+
+    </item>
+
+    <item
+        android:id="@+id/menu_scan_folder"
+        android:title="@string/scan_folder"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/menu_import_file_name"
+        android:title="@string/import_file_name"
+        app:showAsAction="never" />
+
+</menu>

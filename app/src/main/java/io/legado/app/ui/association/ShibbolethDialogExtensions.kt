@@ -1,1 +1,56 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LmFwcC5BcHBDb21wYXRBY3Rpdml0eQppbXBvcnQgYW5kcm9pZHguZnJhZ21lbnQuYXBwLkZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5EaXJlY3RMaW5rVXBsb2FkCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnNob3dDb21wb3NlVGV4dElucHV0RGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLlNoaWJib2xldGhDb2RlYwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zZW5kVG9DbGlwCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQoKZnVuIEFwcENvbXBhdEFjdGl2aXR5LnNob3dTaGliYm9sZXRoRGlhbG9nKHVybDogU3RyaW5nLCB0eXBlOiBTdHJpbmcpIHsKICAgIHZhbCBjb2RlID0gY3JlYXRlU2hpYmJvbGV0aCh1cmwsIHR5cGUpID86IHJldHVybgogICAgc2hvd0NvbXBvc2VUZXh0SW5wdXREaWFsb2coCiAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuc2hpYmJvbGV0aCksCiAgICAgICAgaGludCA9IGdldFN0cmluZyhSLnN0cmluZy5zaGliYm9sZXRoKSwKICAgICAgICBpbml0aWFsVmFsdWUgPSBjb2RlLAogICAgICAgIHJlYWRPbmx5ID0gdHJ1ZSwKICAgICAgICBwb3NpdGl2ZVRleHQgPSBnZXRTdHJpbmcoUi5zdHJpbmcuY29weV90ZXh0KSwKICAgICAgICBvblBvc2l0aXZlID0geyBzZW5kVG9DbGlwKGNvZGUpIH0KICAgICkKfQoKZnVuIEZyYWdtZW50LnNob3dTaGliYm9sZXRoRGlhbG9nKHVybDogU3RyaW5nLCB0eXBlOiBTdHJpbmcpIHsKICAgIHZhbCBjb2RlID0gY3JlYXRlU2hpYmJvbGV0aCh1cmwsIHR5cGUpID86IHJldHVybgogICAgc2hvd0NvbXBvc2VUZXh0SW5wdXREaWFsb2coCiAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuc2hpYmJvbGV0aCksCiAgICAgICAgaGludCA9IGdldFN0cmluZyhSLnN0cmluZy5zaGliYm9sZXRoKSwKICAgICAgICBpbml0aWFsVmFsdWUgPSBjb2RlLAogICAgICAgIHJlYWRPbmx5ID0gdHJ1ZSwKICAgICAgICBwb3NpdGl2ZVRleHQgPSBnZXRTdHJpbmcoUi5zdHJpbmcuY29weV90ZXh0KSwKICAgICAgICBvblBvc2l0aXZlID0geyByZXF1aXJlQ29udGV4dCgpLnNlbmRUb0NsaXAoY29kZSkgfQogICAgKQp9Cgpwcml2YXRlIGZ1biBBcHBDb21wYXRBY3Rpdml0eS5jcmVhdGVTaGliYm9sZXRoKHVybDogU3RyaW5nLCB0eXBlOiBTdHJpbmcpOiBTdHJpbmc/IHsKICAgIHJldHVybiBTaGliYm9sZXRoQ29kZWMuZW5jb2RlKAogICAgICAgIHVybCA9IHVybCwKICAgICAgICB0eXBlID0gdHlwZSwKICAgICAgICBleHBpcnlEYXlzID0gRGlyZWN0TGlua1VwbG9hZC5nZXRFeHBpcnlEYXRlKCkKICAgICkuZ2V0T3JFbHNlIHsKICAgICAgICB0b2FzdE9uVWkoUi5zdHJpbmcuc2hpYmJvbGV0aF9odHRwc19vbmx5KQogICAgICAgIG51bGwKICAgIH0KfQoKcHJpdmF0ZSBmdW4gRnJhZ21lbnQuY3JlYXRlU2hpYmJvbGV0aCh1cmw6IFN0cmluZywgdHlwZTogU3RyaW5nKTogU3RyaW5nPyB7CiAgICByZXR1cm4gU2hpYmJvbGV0aENvZGVjLmVuY29kZSgKICAgICAgICB1cmwgPSB1cmwsCiAgICAgICAgdHlwZSA9IHR5cGUsCiAgICAgICAgZXhwaXJ5RGF5cyA9IERpcmVjdExpbmtVcGxvYWQuZ2V0RXhwaXJ5RGF0ZSgpCiAgICApLmdldE9yRWxzZSB7CiAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLnNoaWJib2xldGhfaHR0cHNfb25seSkKICAgICAgICBudWxsCiAgICB9Cn0K
+package io.legado.app.ui.association
+
+import androidx.appcompat.app.AppCompatActivity
+import androidx.fragment.app.Fragment
+import io.legado.app.R
+import io.legado.app.help.DirectLinkUpload
+import io.legado.app.ui.widget.compose.showComposeTextInputDialog
+import io.legado.app.utils.ShibbolethCodec
+import io.legado.app.utils.sendToClip
+import io.legado.app.utils.toastOnUi
+
+fun AppCompatActivity.showShibbolethDialog(url: String, type: String) {
+    val code = createShibboleth(url, type) ?: return
+    showComposeTextInputDialog(
+        title = getString(R.string.shibboleth),
+        hint = getString(R.string.shibboleth),
+        initialValue = code,
+        readOnly = true,
+        positiveText = getString(R.string.copy_text),
+        onPositive = { sendToClip(code) }
+    )
+}
+
+fun Fragment.showShibbolethDialog(url: String, type: String) {
+    val code = createShibboleth(url, type) ?: return
+    showComposeTextInputDialog(
+        title = getString(R.string.shibboleth),
+        hint = getString(R.string.shibboleth),
+        initialValue = code,
+        readOnly = true,
+        positiveText = getString(R.string.copy_text),
+        onPositive = { requireContext().sendToClip(code) }
+    )
+}
+
+private fun AppCompatActivity.createShibboleth(url: String, type: String): String? {
+    return ShibbolethCodec.encode(
+        url = url,
+        type = type,
+        expiryDays = DirectLinkUpload.getExpiryDate()
+    ).getOrElse {
+        toastOnUi(R.string.shibboleth_https_only)
+        null
+    }
+}
+
+private fun Fragment.createShibboleth(url: String, type: String): String? {
+    return ShibbolethCodec.encode(
+        url = url,
+        type = type,
+        expiryDays = DirectLinkUpload.getExpiryDate()
+    ).getOrElse {
+        toastOnUi(R.string.shibboleth_https_only)
+        null
+    }
+}

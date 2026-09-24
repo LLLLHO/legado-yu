@@ -1,1 +1,44 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5zb3VyY2UubWFuYWdlCgppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5jb2xsZWN0QXNTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkNvbXBvc2VWaWV3CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLlZpZXdDb21wb3NpdGlvblN0cmF0ZWd5CmltcG9ydCBhbmRyb2lkeC5mcmFnbWVudC5hcHAuYWN0aXZpdHlWaWV3TW9kZWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5Db21wb3NlRGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2UuQ29tcG9zZUdyb3VwTWFuYWdlRGlhbG9nQ29udGVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBEaWFsb2dTaXplCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5jb25mbGF0ZQoKY2xhc3MgR3JvdXBNYW5hZ2VEaWFsb2cgOiBDb21wb3NlRGlhbG9nRnJhZ21lbnQoKSB7CgogICAgb3ZlcnJpZGUgdmFsIGRpYWxvZ1NpemU6IEFwcERpYWxvZ1NpemUgPSBBcHBEaWFsb2dTaXplLk1hbmFnZW1lbnQKICAgIG92ZXJyaWRlIHZhbCBkaWFsb2dXaW5kb3dBbmltYXRpb25zOiBJbnQgPSBSLnN0eWxlLkFuaW1EaWFsb2dGYWRlCiAgICBvdmVycmlkZSB2YWwgZGlhbG9nSGVpZ2h0OiBJbnQgPSBhbmRyb2lkLnZpZXcuVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQKICAgIHByaXZhdGUgdmFsIHZpZXdNb2RlbDogUnNzU291cmNlVmlld01vZGVsIGJ5IGFjdGl2aXR5Vmlld01vZGVscygpCgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlVmlldygKICAgICAgICBpbmZsYXRlcjogYW5kcm9pZC52aWV3LkxheW91dEluZmxhdGVyLAogICAgICAgIGNvbnRhaW5lcjogYW5kcm9pZC52aWV3LlZpZXdHcm91cD8sCiAgICAgICAgc2F2ZWRJbnN0YW5jZVN0YXRlOiBhbmRyb2lkLm9zLkJ1bmRsZT8KICAgICk6IFZpZXcgewogICAgICAgIHJldHVybiBDb21wb3NlVmlldyhyZXF1aXJlQ29udGV4dCgpKS5hcHBseSB7CiAgICAgICAgICAgIHNldFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5KFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5LkRpc3Bvc2VPblZpZXdUcmVlTGlmZWN5Y2xlRGVzdHJveWVkKQogICAgICAgICAgICBzZXRDb250ZW50IHsKICAgICAgICAgICAgICAgIHZhbCBncm91cHMgYnkgYXBwRGIucnNzU291cmNlRGFvLmZsb3dHcm91cHMoKQogICAgICAgICAgICAgICAgICAgIC5jb25mbGF0ZSgpCiAgICAgICAgICAgICAgICAgICAgLmNvbGxlY3RBc1N0YXRlKGluaXRpYWwgPSBlbXB0eUxpc3QoKSkKICAgICAgICAgICAgICAgIENvbXBvc2VHcm91cE1hbmFnZURpYWxvZ0NvbnRlbnQoCiAgICAgICAgICAgICAgICAgICAgZ3JvdXBzID0gZ3JvdXBzLAogICAgICAgICAgICAgICAgICAgIG9uQWRkR3JvdXAgPSB2aWV3TW9kZWw6OmFkZEdyb3VwLAogICAgICAgICAgICAgICAgICAgIG9uUmVuYW1lR3JvdXAgPSB7IG9sZCwgbmV3IC0+IHZpZXdNb2RlbC51cEdyb3VwKG9sZCwgbmV3KSB9LAogICAgICAgICAgICAgICAgICAgIG9uRGVsZXRlR3JvdXAgPSB2aWV3TW9kZWw6OmRlbEdyb3VwLAogICAgICAgICAgICAgICAgICAgIG9uRGlzbWlzcyA9IHsgZGlzbWlzc0FsbG93aW5nU3RhdGVMb3NzKCkgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.ui.rss.source.manage
+
+import android.view.View
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.fragment.app.activityViewModels
+import io.legado.app.R
+import io.legado.app.data.appDb
+import io.legado.app.ui.widget.compose.ComposeDialogFragment
+import io.legado.app.ui.widget.compose.ComposeGroupManageDialogContent
+import io.legado.app.ui.widget.compose.AppDialogSize
+import kotlinx.coroutines.flow.conflate
+
+class GroupManageDialog : ComposeDialogFragment() {
+
+    override val dialogSize: AppDialogSize = AppDialogSize.Management
+    override val dialogWindowAnimations: Int = R.style.AnimDialogFade
+    override val dialogHeight: Int = android.view.ViewGroup.LayoutParams.WRAP_CONTENT
+    private val viewModel: RssSourceViewModel by activityViewModels()
+
+    override fun onCreateView(
+        inflater: android.view.LayoutInflater,
+        container: android.view.ViewGroup?,
+        savedInstanceState: android.os.Bundle?
+    ): View {
+        return ComposeView(requireContext()).apply {
+            setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+            setContent {
+                val groups by appDb.rssSourceDao.flowGroups()
+                    .conflate()
+                    .collectAsState(initial = emptyList())
+                ComposeGroupManageDialogContent(
+                    groups = groups,
+                    onAddGroup = viewModel::addGroup,
+                    onRenameGroup = { old, new -> viewModel.upGroup(old, new) },
+                    onDeleteGroup = viewModel::delGroup,
+                    onDismiss = { dismissAllowingStateLoss() }
+                )
+            }
+        }
+    }
+}

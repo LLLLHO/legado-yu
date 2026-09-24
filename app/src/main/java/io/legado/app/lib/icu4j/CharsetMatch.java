@@ -1,1 +1,241 @@
-Ly8gwqkgMjAxNiBhbmQgbGF0ZXI6IFVuaWNvZGUsIEluYy4gYW5kIG90aGVycy4KLy8gTGljZW5zZSAmIHRlcm1zIG9mIHVzZTogaHR0cDovL3d3dy51bmljb2RlLm9yZy9jb3B5cmlnaHQuaHRtbAovKgogKiAqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioKICogQ29weXJpZ2h0IChDKSAyMDA1LTIwMTYsIEludGVybmF0aW9uYWwgQnVzaW5lc3MgTWFjaGluZXMgQ29ycG9yYXRpb24gYW5kICAgICoKICogb3RoZXJzLiBBbGwgUmlnaHRzIFJlc2VydmVkLiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICoKICogKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqKioqCiAqLwpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAubGliLmljdTRqOwoKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5SW5wdXRTdHJlYW07CmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbTsKaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW1SZWFkZXI7CmltcG9ydCBqYXZhLmlvLlJlYWRlcjsKCgovKioKICogVGhpcyBjbGFzcyByZXByZXNlbnRzIGEgY2hhcnNldCB0aGF0IGhhcyBiZWVuIGlkZW50aWZpZWQgYnkgYSBDaGFyc2V0RGV0ZWN0b3IKICogYXMgYSBwb3NzaWJsZSBlbmNvZGluZyBmb3IgYSBzZXQgb2YgaW5wdXQgZGF0YS4gIEZyb20gYW4gaW5zdGFuY2Ugb2YgdGhpcwogKiBjbGFzcywgeW91IGNhbiBhc2sgZm9yIGEgY29uZmlkZW5jZSBsZXZlbCBpbiB0aGUgY2hhcnNldCBpZGVudGlmaWNhdGlvbiwKICogb3IgZm9yIEphdmEgUmVhZGVyIG9yIFN0cmluZyB0byBhY2Nlc3MgdGhlIG9yaWdpbmFsIGJ5dGUgZGF0YSBpbiBVbmljb2RlIGZvcm0uCiAqIDxwPgogKiBJbnN0YW5jZXMgb2YgdGhpcyBjbGFzcyBhcmUgY3JlYXRlZCBvbmx5IGJ5IENoYXJzZXREZXRlY3RvcnMuCiAqIDxwPgogKiBOb3RlOiAgdGhpcyBjbGFzcyBoYXMgYSBuYXR1cmFsIG9yZGVyaW5nIHRoYXQgaXMgaW5jb25zaXN0ZW50IHdpdGggZXF1YWxzLgogKiBUaGUgbmF0dXJhbCBvcmRlcmluZyBpcyBiYXNlZCBvbiB0aGUgbWF0Y2ggY29uZmlkZW5jZSB2YWx1ZS4KICoKICogQHN0YWJsZSBJQ1UgMy40CiAqLwpAU3VwcHJlc3NXYXJuaW5ncyh7IkphdmFEb2MiLCAidW51c2VkIn0pCnB1YmxpYyBjbGFzcyBDaGFyc2V0TWF0Y2ggaW1wbGVtZW50cyBDb21wYXJhYmxlPENoYXJzZXRNYXRjaD4gewoKCiAgICAvKioKICAgICAqIENyZWF0ZSBhIGphdmEuaW8uUmVhZGVyIGZvciByZWFkaW5nIHRoZSBVbmljb2RlIGNoYXJhY3RlciBkYXRhIGNvcnJlc3BvbmRpbmcKICAgICAqIHRvIHRoZSBvcmlnaW5hbCBieXRlIGRhdGEgc3VwcGxpZWQgdG8gdGhlIENoYXJzZXQgZGV0ZWN0IG9wZXJhdGlvbi4KICAgICAqIDxwPgogICAgICogQ0FVVElPTjogIGlmIHRoZSBzb3VyY2Ugb2YgdGhlIGJ5dGUgZGF0YSB3YXMgYW4gSW5wdXRTdHJlYW0sIGEgUmVhZGVyCiAgICAgKiBjYW4gYmUgY3JlYXRlZCBmb3Igb25seSBvbmUgbWF0Y2hpbmcgY2hhciBzZXQgdXNpbmcgdGhpcyBtZXRob2QuICBJZiBtb3JlCiAgICAgKiB0aGFuIG9uZSBjaGFyc2V0IG5lZWRzIHRvIGJlIHRyaWVkLCB0aGUgY2FsbGVyIHdpbGwgbmVlZCB0byByZXNldAogICAgICogdGhlIElucHV0U3RyZWFtIGFuZCBjcmVhdGUgSW5wdXRTdHJlYW1SZWFkZXJzIGl0c2VsZiwgYmFzZWQgb24gdGhlIGNoYXJzZXQgbmFtZS4KICAgICAqCiAgICAgKiBAcmV0dXJuIHRoZSBSZWFkZXIgZm9yIHRoZSBVbmljb2RlIGNoYXJhY3RlciBkYXRhLgogICAgICogQHN0YWJsZSBJQ1UgMy40CiAgICAgKi8KICAgIHB1YmxpYyBSZWFkZXIgZ2V0UmVhZGVyKCkgewogICAgICAgIElucHV0U3RyZWFtIGlucHV0U3RyZWFtID0gZklucHV0U3RyZWFtOwoKICAgICAgICBpZiAoaW5wdXRTdHJlYW0gPT0gbnVsbCkgewogICAgICAgICAgICBpbnB1dFN0cmVhbSA9IG5ldyBCeXRlQXJyYXlJbnB1dFN0cmVhbShmUmF3SW5wdXQsIDAsIGZSYXdMZW5ndGgpOwogICAgICAgIH0KCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgaW5wdXRTdHJlYW0ucmVzZXQoKTsKICAgICAgICAgICAgcmV0dXJuIG5ldyBJbnB1dFN0cmVhbVJlYWRlcihpbnB1dFN0cmVhbSwgZ2V0TmFtZSgpKTsKICAgICAgICB9IGNhdGNoIChJT0V4Y2VwdGlvbiBlKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIENyZWF0ZSBhIEphdmEgU3RyaW5nIGZyb20gVW5pY29kZSBjaGFyYWN0ZXIgZGF0YSBjb3JyZXNwb25kaW5nCiAgICAgKiB0byB0aGUgb3JpZ2luYWwgYnl0ZSBkYXRhIHN1cHBsaWVkIHRvIHRoZSBDaGFyc2V0IGRldGVjdCBvcGVyYXRpb24uCiAgICAgKgogICAgICogQHJldHVybiBhIFN0cmluZyBjcmVhdGVkIGZyb20gdGhlIGNvbnZlcnRlZCBpbnB1dCBkYXRhLgogICAgICogQHN0YWJsZSBJQ1UgMy40CiAgICAgKi8KICAgIHB1YmxpYyBTdHJpbmcgZ2V0U3RyaW5nKCkgdGhyb3dzIGphdmEuaW8uSU9FeGNlcHRpb24gewogICAgICAgIHJldHVybiBnZXRTdHJpbmcoLTEpOwoKICAgIH0KCiAgICAvKioKICAgICAqIENyZWF0ZSBhIEphdmEgU3RyaW5nIGZyb20gVW5pY29kZSBjaGFyYWN0ZXIgZGF0YSBjb3JyZXNwb25kaW5nCiAgICAgKiB0byB0aGUgb3JpZ2luYWwgYnl0ZSBkYXRhIHN1cHBsaWVkIHRvIHRoZSBDaGFyc2V0IGRldGVjdCBvcGVyYXRpb24uCiAgICAgKiBUaGUgbGVuZ3RoIG9mIHRoZSByZXR1cm5lZCBzdHJpbmcgaXMgbGltaXRlZCB0byB0aGUgc3BlY2lmaWVkIHNpemU7CiAgICAgKiB0aGUgc3RyaW5nIHdpbGwgYmUgdHJ1bmN0YXRlZCB0byB0aGlzIGxlbmd0aCBpZiBuZWNlc3NhcnkuICBBIGxpbWl0IHZhbHVlIG9mCiAgICAgKiB6ZXJvIG9yIGxlc3MgaXMgaWdub3JlZCwgYW5kIHRyZWF0ZWQgYXMgbm8gbGltaXQuCiAgICAgKgogICAgICogQHBhcmFtIG1heExlbmd0aCBUaGUgbWF4aW1pdW0gbGVuZ3RoIG9mIHRoZSBTdHJpbmcgdG8gYmUgY3JlYXRlZCB3aGVuIHRoZQogICAgICogICAgICAgICAgICAgICAgICBzb3VyY2Ugb2YgdGhlIGRhdGEgaXMgYW4gaW5wdXQgc3RyZWFtLCBvciAtMSBmb3IKICAgICAqICAgICAgICAgICAgICAgICAgdW5saW1pdGVkIGxlbmd0aC4KICAgICAqIEByZXR1cm4gYSBTdHJpbmcgY3JlYXRlZCBmcm9tIHRoZSBjb252ZXJ0ZWQgaW5wdXQgZGF0YS4KICAgICAqIEBzdGFibGUgSUNVIDMuNAogICAgICovCiAgICBwdWJsaWMgU3RyaW5nIGdldFN0cmluZyhpbnQgbWF4TGVuZ3RoKSB0aHJvd3MgamF2YS5pby5JT0V4Y2VwdGlvbiB7CiAgICAgICAgU3RyaW5nIHJlc3VsdDsKICAgICAgICBpZiAoZklucHV0U3RyZWFtICE9IG51bGwpIHsKICAgICAgICAgICAgU3RyaW5nQnVpbGRlciBzYiA9IG5ldyBTdHJpbmdCdWlsZGVyKCk7CiAgICAgICAgICAgIGNoYXJbXSBidWZmZXIgPSBuZXcgY2hhclsxMDI0XTsKICAgICAgICAgICAgUmVhZGVyIHJlYWRlciA9IGdldFJlYWRlcigpOwogICAgICAgICAgICBpbnQgbWF4ID0gbWF4TGVuZ3RoIDwgMCA/IEludGVnZXIuTUFYX1ZBTFVFIDogbWF4TGVuZ3RoOwogICAgICAgICAgICBpbnQgYnl0ZXNSZWFkOwoKICAgICAgICAgICAgd2hpbGUgKChieXRlc1JlYWQgPSByZWFkZXIucmVhZChidWZmZXIsIDAsIE1hdGgubWluKG1heCwgMTAyNCkpKSA+PSAwKSB7CiAgICAgICAgICAgICAgICBzYi5hcHBlbmQoYnVmZmVyLCAwLCBieXRlc1JlYWQpOwogICAgICAgICAgICAgICAgbWF4IC09IGJ5dGVzUmVhZDsKICAgICAgICAgICAgfQoKICAgICAgICAgICAgcmVhZGVyLmNsb3NlKCk7CgogICAgICAgICAgICByZXR1cm4gc2IudG9TdHJpbmcoKTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBTdHJpbmcgbmFtZSA9IGdldE5hbWUoKTsKICAgICAgICAgICAgLyoKICAgICAgICAgICAgICogZ2V0TmFtZSgpIG1heSByZXR1cm4gYSBuYW1lIHdpdGggYSBzdWZmaXggJ3J0bCcgb3IgJ2x0cicuIFRoaXMgY2Fubm90CiAgICAgICAgICAgICAqIGJlIHVzZWQgdG8gb3BlbiBhIGNoYXJzZXQgKGUuZy4gSUJNNDI0X3J0bCkuIFRoZSBlbmRpbmcgJ19ydGwnIG9yICdsdHInCiAgICAgICAgICAgICAqIHNob3VsZCBiZSBzdHJpcHBlZCBvZmYgYmVmb3JlIGNyZWF0aW5nIHRoZSBzdHJpbmcuCiAgICAgICAgICAgICAqLwogICAgICAgICAgICBpbnQgc3RhcnRTdWZmaXggPSAhbmFtZS5jb250YWlucygiX3J0bCIpID8gbmFtZS5pbmRleE9mKCJfbHRyIikgOiBuYW1lLmluZGV4T2YoIl9ydGwiKTsKICAgICAgICAgICAgaWYgKHN0YXJ0U3VmZml4ID4gMCkgewogICAgICAgICAgICAgICAgbmFtZSA9IG5hbWUuc3Vic3RyaW5nKDAsIHN0YXJ0U3VmZml4KTsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXN1bHQgPSBuZXcgU3RyaW5nKGZSYXdJbnB1dCwgbmFtZSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQ7CgogICAgfQoKICAgIC8qKgogICAgICogR2V0IGFuIGluZGljYXRpb24gb2YgdGhlIGNvbmZpZGVuY2UgaW4gdGhlIGNoYXJzZXQgZGV0ZWN0ZWQuCiAgICAgKiBDb25maWRlbmNlIHZhbHVlcyByYW5nZSBmcm9tIDAtMTAwLCB3aXRoIGxhcmdlciBudW1iZXJzIGluZGljYXRpbmcKICAgICAqIGEgYmV0dGVyIG1hdGNoIG9mIHRoZSBpbnB1dCBkYXRhIHRvIHRoZSBjaGFyYWN0ZXJpc3RpY3Mgb2YgdGhlCiAgICAgKiBjaGFyc2V0LgogICAgICoKICAgICAqIEByZXR1cm4gdGhlIGNvbmZpZGVuY2UgaW4gdGhlIGNoYXJzZXQgbWF0Y2gKICAgICAqIEBzdGFibGUgSUNVIDMuNAogICAgICovCiAgICBwdWJsaWMgaW50IGdldENvbmZpZGVuY2UoKSB7CiAgICAgICAgcmV0dXJuIGZDb25maWRlbmNlOwogICAgfQoKICAgIC8qKgogICAgICogR2V0IHRoZSBuYW1lIG9mIHRoZSBkZXRlY3RlZCBjaGFyc2V0LgogICAgICogVGhlIG5hbWUgd2lsbCBiZSBvbmUgdGhhdCBjYW4gYmUgdXNlZCB3aXRoIG90aGVyIEFQSXMgb24gdGhlCiAgICAgKiBwbGF0Zm9ybSB0aGF0IGFjY2VwdCBjaGFyc2V0IG5hbWVzLiAgSXQgaXMgdGhlICJDYW5vbmljYWwgbmFtZSIKICAgICAqIGFzIGRlZmluZWQgYnkgdGhlIGNsYXNzIGphdmEubmlvLmNoYXJzZXQuQ2hhcnNldDsgZm9yCiAgICAgKiBjaGFyc2V0cyB0aGF0IGFyZSByZWdpc3RlcmVkIHdpdGggdGhlIElBTkEgY2hhcnNldCByZWdpc3RyeSwKICAgICAqIHRoaXMgaXMgdGhlIE1JTUUtcHJlZmVycmVkIHJlZ2lzdGVyZCBuYW1lLgogICAgICoKICAgICAqIEByZXR1cm4gVGhlIG5hbWUgb2YgdGhlIGNoYXJzZXQuCiAgICAgKiBAc3RhYmxlIElDVSAzLjQKICAgICAqIEBzZWUgamF2YS5uaW8uY2hhcnNldC5DaGFyc2V0CiAgICAgKiBAc2VlIGphdmEuaW8uSW5wdXRTdHJlYW1SZWFkZXIKICAgICAqLwogICAgcHVibGljIFN0cmluZyBnZXROYW1lKCkgewogICAgICAgIHJldHVybiBmQ2hhcnNldE5hbWU7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXQgdGhlIElTTyBjb2RlIGZvciB0aGUgbGFuZ3VhZ2Ugb2YgdGhlIGRldGVjdGVkIGNoYXJzZXQuCiAgICAgKgogICAgICogQHJldHVybiBUaGUgSVNPIGNvZGUgZm9yIHRoZSBsYW5ndWFnZSBvciA8Y29kZT5udWxsPC9jb2RlPiBpZiB0aGUgbGFuZ3VhZ2UgY2Fubm90IGJlIGRldGVybWluZWQuCiAgICAgKiBAc3RhYmxlIElDVSAzLjQKICAgICAqLwogICAgcHVibGljIFN0cmluZyBnZXRMYW5ndWFnZSgpIHsKICAgICAgICByZXR1cm4gZkxhbmc7CiAgICB9CgogICAgLyoqCiAgICAgKiBDb21wYXJlIHRvIG90aGVyIENoYXJzZXRNYXRjaCBvYmplY3RzLgogICAgICogQ29tcGFyaXNvbiBpcyBiYXNlZCBvbiB0aGUgbWF0Y2ggY29uZmlkZW5jZSB2YWx1ZSwgd2hpY2gKICAgICAqIGFsbG93cyBDaGFyc2V0RGV0ZWN0b3IuZGV0ZWN0QWxsKCkgdG8gb3JkZXIgaXRzIHJlc3VsdHMuCiAgICAgKgogICAgICogQHBhcmFtIG90aGVyIHRoZSBDaGFyc2V0TWF0Y2ggb2JqZWN0IHRvIGNvbXBhcmUgYWdhaW5zdC4KICAgICAqIEByZXR1cm4gYSBuZWdhdGl2ZSBpbnRlZ2VyLCB6ZXJvLCBvciBhIHBvc2l0aXZlIGludGVnZXIgYXMgdGhlCiAgICAgKiBjb25maWRlbmNlIGxldmVsIG9mIHRoaXMgQ2hhcnNldE1hdGNoCiAgICAgKiBpcyBsZXNzIHRoYW4sIGVxdWFsIHRvLCBvciBncmVhdGVyIHRoYW4gdGhhdCBvZgogICAgICogdGhlIGFyZ3VtZW50LgogICAgICogQHRocm93cyBDbGFzc0Nhc3RFeGNlcHRpb24gaWYgdGhlIGFyZ3VtZW50IGlzIG5vdCBhIENoYXJzZXRNYXRjaC4KICAgICAqIEBzdGFibGUgSUNVIDQuNAogICAgICovCiAgICBAT3ZlcnJpZGUKICAgIHB1YmxpYyBpbnQgY29tcGFyZVRvKENoYXJzZXRNYXRjaCBvdGhlcikgewogICAgICAgIGludCBjb21wYXJlUmVzdWx0ID0gMDsKICAgICAgICBpZiAodGhpcy5mQ29uZmlkZW5jZSA+IG90aGVyLmZDb25maWRlbmNlKSB7CiAgICAgICAgICAgIGNvbXBhcmVSZXN1bHQgPSAxOwogICAgICAgIH0gZWxzZSBpZiAodGhpcy5mQ29uZmlkZW5jZSA8IG90aGVyLmZDb25maWRlbmNlKSB7CiAgICAgICAgICAgIGNvbXBhcmVSZXN1bHQgPSAtMTsKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGNvbXBhcmVSZXN1bHQ7CiAgICB9CgogICAgLyoKICAgICAqICBDb25zdHJ1Y3Rvci4gIEltcGxlbWVudGF0aW9uIGludGVybmFsCiAgICAgKi8KICAgIENoYXJzZXRNYXRjaChDaGFyc2V0RGV0ZWN0b3IgZGV0LCBDaGFyc2V0UmVjb2duaXplciByZWMsIGludCBjb25mKSB7CiAgICAgICAgZkNvbmZpZGVuY2UgPSBjb25mOwoKICAgICAgICAvLyBUaGUgcmVmZXJlbmNlcyB0byB0aGUgb3JpZ2luYWwgYXBwbGljYXRpb24gaW5wdXQgZGF0YSBtdXN0IGJlIGNvcGllZCBvdXQKICAgICAgICAvLyAgIG9mIHRoZSBjaGFyc2V0IHJlY29nbml6ZXIgdG8gaGVyZSwgaW4gY2FzZSB0aGUgYXBwbGljYXRpb24gcmVzZXRzIHRoZQogICAgICAgIC8vICAgcmVjb2duaXplciBiZWZvcmUgdXNpbmcgdGhpcyBDaGFyc2V0TWF0Y2guCiAgICAgICAgaWYgKGRldC5mSW5wdXRTdHJlYW0gPT0gbnVsbCkgewogICAgICAgICAgICAvLyBXZSBvbmx5IHdhbnQgdGhlIGV4aXN0aW5nIGlucHV0IGJ5dGUgZGF0YSBpZiBpdCBjYW1lIHN0cmFpZ2h0IGZyb20gdGhlIHVzZXIsCiAgICAgICAgICAgIC8vICAgbm90IGlmIGlzIGp1c3QgdGhlIGhlYWQgb2YgYSBzdHJlYW0uCiAgICAgICAgICAgIGZSYXdJbnB1dCA9IGRldC5mUmF3SW5wdXQ7CiAgICAgICAgICAgIGZSYXdMZW5ndGggPSBkZXQuZlJhd0xlbmd0aDsKICAgICAgICB9CiAgICAgICAgZklucHV0U3RyZWFtID0gZGV0LmZJbnB1dFN0cmVhbTsKICAgICAgICBmQ2hhcnNldE5hbWUgPSByZWMuZ2V0TmFtZSgpOwogICAgICAgIGZMYW5nID0gcmVjLmdldExhbmd1YWdlKCk7CiAgICB9CgogICAgLyoKICAgICAqICBDb25zdHJ1Y3Rvci4gIEltcGxlbWVudGF0aW9uIGludGVybmFsCiAgICAgKi8KICAgIENoYXJzZXRNYXRjaChDaGFyc2V0RGV0ZWN0b3IgZGV0LCBDaGFyc2V0UmVjb2duaXplciByZWMsIGludCBjb25mLCBTdHJpbmcgY3NOYW1lLCBTdHJpbmcgbGFuZykgewogICAgICAgIGZDb25maWRlbmNlID0gY29uZjsKCiAgICAgICAgLy8gVGhlIHJlZmVyZW5jZXMgdG8gdGhlIG9yaWdpbmFsIGFwcGxpY2F0aW9uIGlucHV0IGRhdGEgbXVzdCBiZSBjb3BpZWQgb3V0CiAgICAgICAgLy8gICBvZiB0aGUgY2hhcnNldCByZWNvZ25pemVyIHRvIGhlcmUsIGluIGNhc2UgdGhlIGFwcGxpY2F0aW9uIHJlc2V0cyB0aGUKICAgICAgICAvLyAgIHJlY29nbml6ZXIgYmVmb3JlIHVzaW5nIHRoaXMgQ2hhcnNldE1hdGNoLgogICAgICAgIGlmIChkZXQuZklucHV0U3RyZWFtID09IG51bGwpIHsKICAgICAgICAgICAgLy8gV2Ugb25seSB3YW50IHRoZSBleGlzdGluZyBpbnB1dCBieXRlIGRhdGEgaWYgaXQgY2FtZSBzdHJhaWdodCBmcm9tIHRoZSB1c2VyLAogICAgICAgICAgICAvLyAgIG5vdCBpZiBpcyBqdXN0IHRoZSBoZWFkIG9mIGEgc3RyZWFtLgogICAgICAgICAgICBmUmF3SW5wdXQgPSBkZXQuZlJhd0lucHV0OwogICAgICAgICAgICBmUmF3TGVuZ3RoID0gZGV0LmZSYXdMZW5ndGg7CiAgICAgICAgfQogICAgICAgIGZJbnB1dFN0cmVhbSA9IGRldC5mSW5wdXRTdHJlYW07CiAgICAgICAgZkNoYXJzZXROYW1lID0gY3NOYW1lOwogICAgICAgIGZMYW5nID0gbGFuZzsKICAgIH0KCgogICAgLy8KICAgIC8vICAgUHJpdmF0ZSBEYXRhCiAgICAvLwogICAgcHJpdmF0ZSBmaW5hbCBpbnQgZkNvbmZpZGVuY2U7CiAgICBwcml2YXRlIGJ5dGVbXSBmUmF3SW5wdXQgPSBudWxsOyAgICAgLy8gT3JpZ2luYWwsIHVudG91Y2hlZCBpbnB1dCBieXRlcy4KICAgIC8vICBJZiB1c2VyIGdhdmUgdXMgYSBieXRlIGFycmF5LCB0aGlzIGlzIGl0LgogICAgcHJpdmF0ZSBpbnQgZlJhd0xlbmd0aDsgICAgICAgICAgIC8vIExlbmd0aCBvZiBkYXRhIGluIGZSYXdJbnB1dCBhcnJheS4KCiAgICBwcml2YXRlIGZpbmFsIElucHV0U3RyZWFtIGZJbnB1dFN0cmVhbTsgIC8vIFVzZXIncyBpbnB1dCBzdHJlYW0sIG9yIG51bGwgaWYgdGhlIHVzZXIKICAgIC8vICAgZ2F2ZSB1cyBhIGJ5dGUgYXJyYXkuCgogICAgcHJpdmF0ZSBmaW5hbCBTdHJpbmcgZkNoYXJzZXROYW1lOyAgICAgICAgIC8vIFRoZSBuYW1lIG9mIHRoZSBjaGFyc2V0IHRoaXMgQ2hhcnNldE1hdGNoCiAgICAvLyAgIHJlcHJlc2VudHMuICBGaWxsZWQgaW4gYnkgdGhlIHJlY29nbml6ZXIuCiAgICBwcml2YXRlIGZpbmFsIFN0cmluZyBmTGFuZzsgICAgICAgICAgICAgICAgLy8gVGhlIGxhbmd1YWdlLCBpZiBvbmUgd2FzIGRldGVybWluZWQgYnkKICAgIC8vICAgdGhlIHJlY29nbml6ZXIgZHVyaW5nIHRoZSBkZXRlY3Qgb3BlcmF0aW9uLgp9Cg==
+// © 2016 and later: Unicode, Inc. and others.
+// License & terms of use: http://www.unicode.org/copyright.html
+/*
+ * ******************************************************************************
+ * Copyright (C) 2005-2016, International Business Machines Corporation and    *
+ * others. All Rights Reserved.                                                *
+ * ******************************************************************************
+ */
+package io.legado.app.lib.icu4j;
+
+import java.io.ByteArrayInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.io.Reader;
+
+
+/**
+ * This class represents a charset that has been identified by a CharsetDetector
+ * as a possible encoding for a set of input data.  From an instance of this
+ * class, you can ask for a confidence level in the charset identification,
+ * or for Java Reader or String to access the original byte data in Unicode form.
+ * <p>
+ * Instances of this class are created only by CharsetDetectors.
+ * <p>
+ * Note:  this class has a natural ordering that is inconsistent with equals.
+ * The natural ordering is based on the match confidence value.
+ *
+ * @stable ICU 3.4
+ */
+@SuppressWarnings({"JavaDoc", "unused"})
+public class CharsetMatch implements Comparable<CharsetMatch> {
+
+
+    /**
+     * Create a java.io.Reader for reading the Unicode character data corresponding
+     * to the original byte data supplied to the Charset detect operation.
+     * <p>
+     * CAUTION:  if the source of the byte data was an InputStream, a Reader
+     * can be created for only one matching char set using this method.  If more
+     * than one charset needs to be tried, the caller will need to reset
+     * the InputStream and create InputStreamReaders itself, based on the charset name.
+     *
+     * @return the Reader for the Unicode character data.
+     * @stable ICU 3.4
+     */
+    public Reader getReader() {
+        InputStream inputStream = fInputStream;
+
+        if (inputStream == null) {
+            inputStream = new ByteArrayInputStream(fRawInput, 0, fRawLength);
+        }
+
+        try {
+            inputStream.reset();
+            return new InputStreamReader(inputStream, getName());
+        } catch (IOException e) {
+            return null;
+        }
+    }
+
+    /**
+     * Create a Java String from Unicode character data corresponding
+     * to the original byte data supplied to the Charset detect operation.
+     *
+     * @return a String created from the converted input data.
+     * @stable ICU 3.4
+     */
+    public String getString() throws java.io.IOException {
+        return getString(-1);
+
+    }
+
+    /**
+     * Create a Java String from Unicode character data corresponding
+     * to the original byte data supplied to the Charset detect operation.
+     * The length of the returned string is limited to the specified size;
+     * the string will be trunctated to this length if necessary.  A limit value of
+     * zero or less is ignored, and treated as no limit.
+     *
+     * @param maxLength The maximium length of the String to be created when the
+     *                  source of the data is an input stream, or -1 for
+     *                  unlimited length.
+     * @return a String created from the converted input data.
+     * @stable ICU 3.4
+     */
+    public String getString(int maxLength) throws java.io.IOException {
+        String result;
+        if (fInputStream != null) {
+            StringBuilder sb = new StringBuilder();
+            char[] buffer = new char[1024];
+            Reader reader = getReader();
+            int max = maxLength < 0 ? Integer.MAX_VALUE : maxLength;
+            int bytesRead;
+
+            while ((bytesRead = reader.read(buffer, 0, Math.min(max, 1024))) >= 0) {
+                sb.append(buffer, 0, bytesRead);
+                max -= bytesRead;
+            }
+
+            reader.close();
+
+            return sb.toString();
+        } else {
+            String name = getName();
+            /*
+             * getName() may return a name with a suffix 'rtl' or 'ltr'. This cannot
+             * be used to open a charset (e.g. IBM424_rtl). The ending '_rtl' or 'ltr'
+             * should be stripped off before creating the string.
+             */
+            int startSuffix = !name.contains("_rtl") ? name.indexOf("_ltr") : name.indexOf("_rtl");
+            if (startSuffix > 0) {
+                name = name.substring(0, startSuffix);
+            }
+            result = new String(fRawInput, name);
+        }
+        return result;
+
+    }
+
+    /**
+     * Get an indication of the confidence in the charset detected.
+     * Confidence values range from 0-100, with larger numbers indicating
+     * a better match of the input data to the characteristics of the
+     * charset.
+     *
+     * @return the confidence in the charset match
+     * @stable ICU 3.4
+     */
+    public int getConfidence() {
+        return fConfidence;
+    }
+
+    /**
+     * Get the name of the detected charset.
+     * The name will be one that can be used with other APIs on the
+     * platform that accept charset names.  It is the "Canonical name"
+     * as defined by the class java.nio.charset.Charset; for
+     * charsets that are registered with the IANA charset registry,
+     * this is the MIME-preferred registerd name.
+     *
+     * @return The name of the charset.
+     * @stable ICU 3.4
+     * @see java.nio.charset.Charset
+     * @see java.io.InputStreamReader
+     */
+    public String getName() {
+        return fCharsetName;
+    }
+
+    /**
+     * Get the ISO code for the language of the detected charset.
+     *
+     * @return The ISO code for the language or <code>null</code> if the language cannot be determined.
+     * @stable ICU 3.4
+     */
+    public String getLanguage() {
+        return fLang;
+    }
+
+    /**
+     * Compare to other CharsetMatch objects.
+     * Comparison is based on the match confidence value, which
+     * allows CharsetDetector.detectAll() to order its results.
+     *
+     * @param other the CharsetMatch object to compare against.
+     * @return a negative integer, zero, or a positive integer as the
+     * confidence level of this CharsetMatch
+     * is less than, equal to, or greater than that of
+     * the argument.
+     * @throws ClassCastException if the argument is not a CharsetMatch.
+     * @stable ICU 4.4
+     */
+    @Override
+    public int compareTo(CharsetMatch other) {
+        int compareResult = 0;
+        if (this.fConfidence > other.fConfidence) {
+            compareResult = 1;
+        } else if (this.fConfidence < other.fConfidence) {
+            compareResult = -1;
+        }
+        return compareResult;
+    }
+
+    /*
+     *  Constructor.  Implementation internal
+     */
+    CharsetMatch(CharsetDetector det, CharsetRecognizer rec, int conf) {
+        fConfidence = conf;
+
+        // The references to the original application input data must be copied out
+        //   of the charset recognizer to here, in case the application resets the
+        //   recognizer before using this CharsetMatch.
+        if (det.fInputStream == null) {
+            // We only want the existing input byte data if it came straight from the user,
+            //   not if is just the head of a stream.
+            fRawInput = det.fRawInput;
+            fRawLength = det.fRawLength;
+        }
+        fInputStream = det.fInputStream;
+        fCharsetName = rec.getName();
+        fLang = rec.getLanguage();
+    }
+
+    /*
+     *  Constructor.  Implementation internal
+     */
+    CharsetMatch(CharsetDetector det, CharsetRecognizer rec, int conf, String csName, String lang) {
+        fConfidence = conf;
+
+        // The references to the original application input data must be copied out
+        //   of the charset recognizer to here, in case the application resets the
+        //   recognizer before using this CharsetMatch.
+        if (det.fInputStream == null) {
+            // We only want the existing input byte data if it came straight from the user,
+            //   not if is just the head of a stream.
+            fRawInput = det.fRawInput;
+            fRawLength = det.fRawLength;
+        }
+        fInputStream = det.fInputStream;
+        fCharsetName = csName;
+        fLang = lang;
+    }
+
+
+    //
+    //   Private Data
+    //
+    private final int fConfidence;
+    private byte[] fRawInput = null;     // Original, untouched input bytes.
+    //  If user gave us a byte array, this is it.
+    private int fRawLength;           // Length of data in fRawInput array.
+
+    private final InputStream fInputStream;  // User's input stream, or null if the user
+    //   gave us a byte array.
+
+    private final String fCharsetName;         // The name of the charset this CharsetMatch
+    //   represents.  Filled in by the recognizer.
+    private final String fLang;                // The language, if one was determined by
+    //   the recognizer during the detect operation.
+}

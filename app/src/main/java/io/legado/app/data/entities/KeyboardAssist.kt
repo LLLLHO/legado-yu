@@ -1,1 +1,20 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbGFibGUKaW1wb3J0IGFuZHJvaWR4LnJvb20uQ29sdW1uSW5mbwppbXBvcnQgYW5kcm9pZHgucm9vbS5FbnRpdHkKaW1wb3J0IGtvdGxpbngucGFyY2VsaXplLlBhcmNlbGl6ZQoKCkBQYXJjZWxpemUKQEVudGl0eSh0YWJsZU5hbWUgPSAia2V5Ym9hcmRBc3Npc3RzIiwgcHJpbWFyeUtleXMgPSBbInR5cGUiLCAia2V5Il0pCmRhdGEgY2xhc3MgS2V5Ym9hcmRBc3Npc3QoCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgdHlwZTogSW50ID0gMCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFyIGtleTogU3RyaW5nLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YXIgdmFsdWU6IFN0cmluZywKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIwIikKICAgIHZhciBzZXJpYWxObzogSW50ID0gMAopIDogUGFyY2VsYWJsZQ==
+package io.legado.app.data.entities
+
+import android.os.Parcelable
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import kotlinx.parcelize.Parcelize
+
+
+@Parcelize
+@Entity(tableName = "keyboardAssists", primaryKeys = ["type", "key"])
+data class KeyboardAssist(
+    @ColumnInfo(defaultValue = "0")
+    var type: Int = 0,
+    @ColumnInfo(defaultValue = "")
+    var key: String,
+    @ColumnInfo(defaultValue = "")
+    var value: String,
+    @ColumnInfo(defaultValue = "0")
+    var serialNo: Int = 0
+) : Parcelable

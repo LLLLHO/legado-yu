@@ -1,1 +1,44 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMucnVsZQoKaW1wb3J0IGFuZHJvaWQub3MuUGFyY2VsYWJsZQppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25EZXNlcmlhbGl6ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuSU5JVElBTF9HU09OCmltcG9ydCBrb3RsaW54LnBhcmNlbGl6ZS5QYXJjZWxpemUKCi8qKgogKiDmraPmloflpITnkIbop4TliJkKICovCkBQYXJjZWxpemUKZGF0YSBjbGFzcyBDb250ZW50UnVsZSgKICAgIHZhciBjb250ZW50OiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciBzdWJDb250ZW50OiBTdHJpbmc/ID0gbnVsbCwgLy/lia/mlofop4TliJnvvIzmi7zmjqXlnKjmraPmloflkI7pnaLmiJbogIXojrflj5bmrYzor43nrYkKICAgIHZhciB0aXRsZTogU3RyaW5nPyA9IG51bGwsIC8v5pyJ5Lqb572R56uZ5Y+q6IO95Zyo5q2j5paH5Lit6I635Y+W5qCH6aKYCiAgICB2YXIgbmV4dENvbnRlbnRVcmw6IFN0cmluZz8gPSBudWxsLAogICAgdmFyIHdlYkpzOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciBzb3VyY2VSZWdleDogU3RyaW5nPyA9IG51bGwsCiAgICB2YXIgcmVwbGFjZVJlZ2V4OiBTdHJpbmc/ID0gbnVsbCwgLy/mm7/mjaLop4TliJkKICAgIHZhciBpbWFnZVN0eWxlOiBTdHJpbmc/ID0gbnVsbCwgICAvL+m7mOiupOWkp+Wwj+WxheS4rSxGVUxM5pyA5aSn5a695bqmCiAgICB2YXIgaW1hZ2VEZWNvZGU6IFN0cmluZz8gPSBudWxsLCAvL+WbvueJh2J5dGVz5LqM5qyh6Kej5a+GanMsIOi/lOWbnuino+WvhuWQjueahGJ5dGVzCiAgICB2YXIgcGF5QWN0aW9uOiBTdHJpbmc/ID0gbnVsbCwgICAgLy/otK3kubDmk43kvZwsanPmiJbogIXljIXlkKt7e2pzfX3nmoR1cmwKICAgIC8qKiAg55uR5ZCs5Yiw5LqL5Lu25ZCO5omn6KGM55qE5Zue6LCDanPku6PnoIEgICoqLwogICAgdmFyIGNhbGxCYWNrSnM6IFN0cmluZz8gPSBudWxsCikgOiBQYXJjZWxhYmxlIHsKCgogICAgY29tcGFuaW9uIG9iamVjdCB7CgogICAgICAgIHZhbCBqc29uRGVzZXJpYWxpemVyID0gSnNvbkRlc2VyaWFsaXplcjxDb250ZW50UnVsZT8+IHsganNvbiwgXywgXyAtPgogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIGpzb24uaXNKc29uT2JqZWN0IC0+IElOSVRJQUxfR1NPTi5mcm9tSnNvbihqc29uLCBDb250ZW50UnVsZTo6Y2xhc3MuamF2YSkKICAgICAgICAgICAgICAgIGpzb24uaXNKc29uUHJpbWl0aXZlIC0+IElOSVRJQUxfR1NPTi5mcm9tSnNvbigKICAgICAgICAgICAgICAgICAgICBqc29uLmFzU3RyaW5nLAogICAgICAgICAgICAgICAgICAgIENvbnRlbnRSdWxlOjpjbGFzcy5qYXZhCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBlbHNlIC0+IG51bGwKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICB9CgoKfQ==
+package io.legado.app.data.entities.rule
+
+import android.os.Parcelable
+import com.google.gson.JsonDeserializer
+import io.legado.app.utils.INITIAL_GSON
+import kotlinx.parcelize.Parcelize
+
+/**
+ * 正文处理规则
+ */
+@Parcelize
+data class ContentRule(
+    var content: String? = null,
+    var subContent: String? = null, //副文规则，拼接在正文后面或者获取歌词等
+    var title: String? = null, //有些网站只能在正文中获取标题
+    var nextContentUrl: String? = null,
+    var webJs: String? = null,
+    var sourceRegex: String? = null,
+    var replaceRegex: String? = null, //替换规则
+    var imageStyle: String? = null,   //默认大小居中,FULL最大宽度
+    var imageDecode: String? = null, //图片bytes二次解密js, 返回解密后的bytes
+    var payAction: String? = null,    //购买操作,js或者包含{{js}}的url
+    /**  监听到事件后执行的回调js代码  **/
+    var callBackJs: String? = null
+) : Parcelable {
+
+
+    companion object {
+
+        val jsonDeserializer = JsonDeserializer<ContentRule?> { json, _, _ ->
+            when {
+                json.isJsonObject -> INITIAL_GSON.fromJson(json, ContentRule::class.java)
+                json.isJsonPrimitive -> INITIAL_GSON.fromJson(
+                    json.asString,
+                    ContentRule::class.java
+                )
+                else -> null
+            }
+        }
+
+    }
+
+
+}

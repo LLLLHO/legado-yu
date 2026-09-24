@@ -1,1 +1,66 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5Db2x1bW5JbmZvCmltcG9ydCBhbmRyb2lkeC5yb29tLkRhbwppbXBvcnQgYW5kcm9pZHgucm9vbS5JbnNlcnQKaW1wb3J0IGFuZHJvaWR4LnJvb20uT25Db25mbGljdFN0cmF0ZWd5CmltcG9ydCBhbmRyb2lkeC5yb29tLlF1ZXJ5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQ2FjaGUKCkBEYW8KaW50ZXJmYWNlIENhY2hlRGFvIHsKCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20gY2FjaGVzIHdoZXJlIGBrZXlgID0gOmtleSIpCiAgICBmdW4gZ2V0KGtleTogU3RyaW5nKTogQ2FjaGU/CgogICAgQFF1ZXJ5KCJzZWxlY3QgdmFsdWUgZnJvbSBjYWNoZXMgd2hlcmUgYGtleWAgPSA6a2V5IGFuZCAoZGVhZGxpbmUgPSAwIG9yIGRlYWRsaW5lID4gOm5vdykiKQogICAgZnVuIGdldChrZXk6IFN0cmluZywgbm93OiBMb25nKTogU3RyaW5nPwoKICAgIEBRdWVyeSgKICAgICAgICAiIiJzZWxlY3QgbGVuZ3RoKGNhc3QodmFsdWUgYXMgYmxvYikpIGFzIGJ5dGVDb3VudCwKICAgICAgICBjYXNlIHdoZW4gbGVuZ3RoKGNhc3QodmFsdWUgYXMgYmxvYikpIDw9IDptYXhCeXRlcyB0aGVuIHZhbHVlIGVsc2UgbnVsbCBlbmQgYXMgdmFsdWUKICAgICAgICBmcm9tIGNhY2hlcyB3aGVyZSBga2V5YCA9IDprZXkgYW5kIChkZWFkbGluZSA9IDAgb3IgZGVhZGxpbmUgPiA6bm93KSIiIgogICAgKQogICAgZnVuIGdldEJvdW5kZWRWYWx1ZShrZXk6IFN0cmluZywgbm93OiBMb25nLCBtYXhCeXRlczogTG9uZyk6IEJvdW5kZWRDYWNoZVZhbHVlPwoKICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQogICAgZnVuIGluc2VydCh2YXJhcmcgY2FjaGU6IENhY2hlKQoKICAgIEBRdWVyeSgKICAgICAgICAiIiJzZWxlY3QgKiBmcm9tIGNhY2hlcwogICAgICAgIHdoZXJlIGBrZXlgIGxpa2UgJ3VzZXJJbmZvXyUnCiAgICAgICAgb3IgYGtleWAgbGlrZSAnc291cmNlVmFyaWFibGVfJScKICAgICAgICBvciBga2V5YCBsaWtlICd2XyUnIiIiCiAgICApCiAgICBmdW4gZ2V0U291cmNlUnVudGltZUNhY2hlcygpOiBMaXN0PENhY2hlPgoKICAgIEBRdWVyeSgiZGVsZXRlIGZyb20gY2FjaGVzIHdoZXJlIGBrZXlgID0gOmtleSIpCiAgICBmdW4gZGVsZXRlKGtleTogU3RyaW5nKQoKICAgIEBRdWVyeSgiZGVsZXRlIGZyb20gY2FjaGVzIHdoZXJlIGBrZXlgID0gOmtleSBhbmQgdmFsdWUgaXMgOnZhbHVlIikKICAgIGZ1biBkZWxldGVJZlZhbHVlTWF0Y2hlcyhrZXk6IFN0cmluZywgdmFsdWU6IFN0cmluZz8pCgogICAgQFF1ZXJ5KAogICAgICAgICIiImRlbGV0ZSBmcm9tIGNhY2hlcyB3aGVyZSBga2V5YCA9IDprZXkKICAgICAgICBhbmQgbGVuZ3RoKGNhc3QodmFsdWUgYXMgYmxvYikpID4gOm1heEJ5dGVzIiIiCiAgICApCiAgICBmdW4gZGVsZXRlSWZWYWx1ZU92ZXJzaXplZChrZXk6IFN0cmluZywgbWF4Qnl0ZXM6IExvbmcpCgogICAgQFF1ZXJ5KAogICAgICAgICIiImRlbGV0ZSBmcm9tIGNhY2hlcyB3aGVyZSBga2V5YCBsaWtlICd2XycgfHwgOmtleSB8fCAnXyUnCiAgICAgICAgb3IgYGtleWAgPSAndXNlckluZm9fJyB8fCA6a2V5CiAgICAgICAgb3IgYGtleWAgPSAnbG9naW5IZWFkZXJfJyB8fCA6a2V5CiAgICAgICAgb3IgYGtleWAgPSAnc291cmNlVmFyaWFibGVfJyB8fCA6a2V5CiAgICAgICAgb3IgYGtleWAgPSAnaW5mb01hcF8nIHx8IDprZXkiIiIKICAgICkKICAgIGZ1biBkZWxldGVTb3VyY2VWYXJpYWJsZXMoa2V5OiBTdHJpbmcpCgogICAgQFF1ZXJ5KCJkZWxldGUgZnJvbSBjYWNoZXMgd2hlcmUgZGVhZGxpbmUgPiAwIGFuZCBkZWFkbGluZSA8IDpub3ciKQogICAgZnVuIGNsZWFyRGVhZGxpbmUobm93OiBMb25nKQoKfQoKZGF0YSBjbGFzcyBCb3VuZGVkQ2FjaGVWYWx1ZSgKICAgIEBDb2x1bW5JbmZvKG5hbWUgPSAiYnl0ZUNvdW50IikgdmFsIGJ5dGVDb3VudDogTG9uZywKICAgIEBDb2x1bW5JbmZvKG5hbWUgPSAidmFsdWUiKSB2YWwgdmFsdWU6IFN0cmluZz8KKQo=
+package io.legado.app.data.dao
+
+import androidx.room.ColumnInfo
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import io.legado.app.data.entities.Cache
+
+@Dao
+interface CacheDao {
+
+    @Query("select * from caches where `key` = :key")
+    fun get(key: String): Cache?
+
+    @Query("select value from caches where `key` = :key and (deadline = 0 or deadline > :now)")
+    fun get(key: String, now: Long): String?
+
+    @Query(
+        """select length(cast(value as blob)) as byteCount,
+        case when length(cast(value as blob)) <= :maxBytes then value else null end as value
+        from caches where `key` = :key and (deadline = 0 or deadline > :now)"""
+    )
+    fun getBoundedValue(key: String, now: Long, maxBytes: Long): BoundedCacheValue?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg cache: Cache)
+
+    @Query(
+        """select * from caches
+        where `key` like 'userInfo_%'
+        or `key` like 'sourceVariable_%'
+        or `key` like 'v_%'"""
+    )
+    fun getSourceRuntimeCaches(): List<Cache>
+
+    @Query("delete from caches where `key` = :key")
+    fun delete(key: String)
+
+    @Query("delete from caches where `key` = :key and value is :value")
+    fun deleteIfValueMatches(key: String, value: String?)
+
+    @Query(
+        """delete from caches where `key` = :key
+        and length(cast(value as blob)) > :maxBytes"""
+    )
+    fun deleteIfValueOversized(key: String, maxBytes: Long)
+
+    @Query(
+        """delete from caches where `key` like 'v_' || :key || '_%'
+        or `key` = 'userInfo_' || :key
+        or `key` = 'loginHeader_' || :key
+        or `key` = 'sourceVariable_' || :key
+        or `key` = 'infoMap_' || :key"""
+    )
+    fun deleteSourceVariables(key: String)
+
+    @Query("delete from caches where deadline > 0 and deadline < :now")
+    fun clearDeadline(now: Long)
+
+}
+
+data class BoundedCacheValue(
+    @ColumnInfo(name = "byteCount") val byteCount: Long,
+    @ColumnInfo(name = "value") val value: String?
+)

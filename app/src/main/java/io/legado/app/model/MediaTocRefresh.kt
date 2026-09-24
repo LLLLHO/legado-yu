@@ -1,1 +1,67 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9vawppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tDaGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5leGNlcHRpb24uTm9TdGFja1RyYWNlRXhjZXB0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5Cb29rSGVscAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwud2ViQm9vay5XZWJCb29rCgpvYmplY3QgTWVkaWFUb2NSZWZyZXNoIHsKCiAgICBmdW4gc2hvdWxkUmVmcmVzaChjaGFwdGVyOiBCb29rQ2hhcHRlcik6IEJvb2xlYW4gewogICAgICAgIGlmICghQXBwQ29uZmlnLmF1dG9SZWZyZXNoTWVkaWFUb2MpIHJldHVybiBmYWxzZQogICAgICAgIGlmIChjaGFwdGVyLmlzVm9sdW1lKSByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgdXJsID0gY2hhcHRlci51cmwudHJpbSgpCiAgICAgICAgcmV0dXJuIHVybC5pc0JsYW5rKCkgfHwgdXJsLnN0YXJ0c1dpdGgoY2hhcHRlci50aXRsZSkKICAgIH0KCiAgICBzdXNwZW5kIGZ1biByZWZyZXNoKAogICAgICAgIHNvdXJjZTogQm9va1NvdXJjZSwKICAgICAgICBib29rOiBCb29rLAogICAgICAgIGluZGV4OiBJbnQsCiAgICAgICAgcnVuUHJlVXBkYXRlSnM6IEJvb2xlYW4gPSBmYWxzZSwKICAgICAgICBmcm9tQm9va0luZm86IEJvb2xlYW4gPSBmYWxzZQogICAgKTogQm9va0NoYXB0ZXI/IHsKICAgICAgICBpZiAoIUFwcENvbmZpZy5hdXRvUmVmcmVzaE1lZGlhVG9jKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBvbGRCb29rID0gYm9vay5jb3B5KCkKICAgICAgICB2YWwgb2xkQ2hhcHRlcnMgPSBhcHBEYi5ib29rQ2hhcHRlckRhby5nZXRDaGFwdGVyTGlzdChvbGRCb29rLmJvb2tVcmwpCiAgICAgICAgdmFsIGNoYXB0ZXJzID0gV2ViQm9vay5nZXRDaGFwdGVyTGlzdEF3YWl0KAogICAgICAgICAgICBzb3VyY2UsCiAgICAgICAgICAgIGJvb2ssCiAgICAgICAgICAgIHJ1blBlckpzID0gcnVuUHJlVXBkYXRlSnMsCiAgICAgICAgICAgIGlzRnJvbUJvb2tJbmZvID0gZnJvbUJvb2tJbmZvCiAgICAgICAgKS5nZXRPclRocm93KCkKICAgICAgICB2YWxpZGF0ZUNoYXB0ZXJzKG9sZENoYXB0ZXJzLCBjaGFwdGVycywgaW5kZXgpCiAgICAgICAgYXBwRGIucnVuSW5UcmFuc2FjdGlvbiB7CiAgICAgICAgICAgIEJvb2tIZWxwLnJlbWFwQ29udGVudENhY2hlKG9sZEJvb2ssIG9sZENoYXB0ZXJzLCBjaGFwdGVycykKICAgICAgICAgICAgaWYgKG9sZEJvb2suYm9va1VybCA9PSBib29rLmJvb2tVcmwpIHsKICAgICAgICAgICAgICAgIGFwcERiLmJvb2tEYW8udXBkYXRlKGJvb2spCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBhcHBEYi5ib29rRGFvLnJlcGxhY2Uob2xkQm9vaywgYm9vaykKICAgICAgICAgICAgICAgIEJvb2tIZWxwLnVwZGF0ZUNhY2hlRm9sZGVyKG9sZEJvb2ssIGJvb2spCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXBwRGIuYm9va0NoYXB0ZXJEYW8uZGVsQnlCb29rKG9sZEJvb2suYm9va1VybCkKICAgICAgICAgICAgYXBwRGIuYm9va0NoYXB0ZXJEYW8uaW5zZXJ0KCpjaGFwdGVycy50b1R5cGVkQXJyYXkoKSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGNoYXB0ZXJzLmdldE9yTnVsbChpbmRleCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB2YWxpZGF0ZUNoYXB0ZXJzKAogICAgICAgIG9sZENoYXB0ZXJzOiBMaXN0PEJvb2tDaGFwdGVyPiwKICAgICAgICBuZXdDaGFwdGVyczogTGlzdDxCb29rQ2hhcHRlcj4sCiAgICAgICAgdGFyZ2V0SW5kZXg6IEludAogICAgKSB7CiAgICAgICAgaWYgKG5ld0NoYXB0ZXJzLmlzRW1wdHkoKSkgewogICAgICAgICAgICB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIm1lZGlhIGNhdGFsb2cgcmVmcmVzaCByZXR1cm5lZCBlbXB0eSB0b2MiKQogICAgICAgIH0KICAgICAgICBpZiAobmV3Q2hhcHRlcnMuZ2V0T3JOdWxsKHRhcmdldEluZGV4KSA9PSBudWxsKSB7CiAgICAgICAgICAgIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigibWVkaWEgY2F0YWxvZyByZWZyZXNoIGxvc3QgY3VycmVudCBjaGFwdGVyIikKICAgICAgICB9CiAgICAgICAgaWYgKG9sZENoYXB0ZXJzLnNpemUgPj0gMyAmJiBuZXdDaGFwdGVycy5zaXplIDwgb2xkQ2hhcHRlcnMuc2l6ZSAvIDIpIHsKICAgICAgICAgICAgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJtZWRpYSBjYXRhbG9nIHJlZnJlc2ggcmV0dXJuZWQgdG9vIGZldyBjaGFwdGVycyIpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.model
+
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.data.entities.BookSource
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.book.BookHelp
+import io.legado.app.help.config.AppConfig
+import io.legado.app.model.webBook.WebBook
+
+object MediaTocRefresh {
+
+    fun shouldRefresh(chapter: BookChapter): Boolean {
+        if (!AppConfig.autoRefreshMediaToc) return false
+        if (chapter.isVolume) return false
+        val url = chapter.url.trim()
+        return url.isBlank() || url.startsWith(chapter.title)
+    }
+
+    suspend fun refresh(
+        source: BookSource,
+        book: Book,
+        index: Int,
+        runPreUpdateJs: Boolean = false,
+        fromBookInfo: Boolean = false
+    ): BookChapter? {
+        if (!AppConfig.autoRefreshMediaToc) return null
+        val oldBook = book.copy()
+        val oldChapters = appDb.bookChapterDao.getChapterList(oldBook.bookUrl)
+        val chapters = WebBook.getChapterListAwait(
+            source,
+            book,
+            runPerJs = runPreUpdateJs,
+            isFromBookInfo = fromBookInfo
+        ).getOrThrow()
+        validateChapters(oldChapters, chapters, index)
+        appDb.runInTransaction {
+            BookHelp.remapContentCache(oldBook, oldChapters, chapters)
+            if (oldBook.bookUrl == book.bookUrl) {
+                appDb.bookDao.update(book)
+            } else {
+                appDb.bookDao.replace(oldBook, book)
+                BookHelp.updateCacheFolder(oldBook, book)
+            }
+            appDb.bookChapterDao.delByBook(oldBook.bookUrl)
+            appDb.bookChapterDao.insert(*chapters.toTypedArray())
+        }
+        return chapters.getOrNull(index)
+    }
+
+    private fun validateChapters(
+        oldChapters: List<BookChapter>,
+        newChapters: List<BookChapter>,
+        targetIndex: Int
+    ) {
+        if (newChapters.isEmpty()) {
+            throw NoStackTraceException("media catalog refresh returned empty toc")
+        }
+        if (newChapters.getOrNull(targetIndex) == null) {
+            throw NoStackTraceException("media catalog refresh lost current chapter")
+        }
+        if (oldChapters.size >= 3 && newChapters.size < oldChapters.size / 2) {
+            throw NoStackTraceException("media catalog refresh returned too few chapters")
+        }
+    }
+}

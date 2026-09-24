@@ -1,1 +1,305 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQucmVzLkNvbG9yU3RhdGVMaXN0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBvcnRlckR1ZmYKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUG9ydGVyRHVmZkNvbG9yRmlsdGVyCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkNvbG9yRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWQudmlldy5NZW51CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC53aWRnZXQuSW1hZ2VWaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5UZXh0VmlldwppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Db2xvckludAppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5TdHlsZVJlcwppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LndpZGdldC5Ub29sYmFyCmltcG9ydCBhbmRyb2lkeC5jb3JlLmdyYXBoaWNzLmFscGhhCmltcG9ydCBhbmRyb2lkeC5jb3JlLnZpZXcuV2luZG93SW5zZXRzQ29tcGF0CmltcG9ydCBhbmRyb2lkeC5jb3JlLnZpZXcuY2hpbGRyZW4KaW1wb3J0IGNvbS5nb29nbGUuYW5kcm9pZC5tYXRlcmlhbC5hcHBiYXIuQXBwQmFyTGF5b3V0CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5lbGV2YXRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnByaW1hcnlDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudGl0bGVUZXh0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnRpdGxlVHlwZWZhY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnRyYW5zcGFyZW50TmF2QmFyCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNldE9uQXBwbHlXaW5kb3dJbnNldHNMaXN0ZW5lckNvbXBhdAppbXBvcnQgc3BsaXR0aWVzLnZpZXdzLmJvdHRvbVBhZGRpbmcKaW1wb3J0IHNwbGl0dGllcy52aWV3cy50b3BQYWRkaW5nCgpAU3VwcHJlc3MoInVudXNlZCIsICJNZW1iZXJWaXNpYmlsaXR5Q2FuQmVQcml2YXRlIikKY2xhc3MgVGl0bGVCYXIgQEp2bU92ZXJsb2FkcyBjb25zdHJ1Y3RvcigKICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICBhdHRyczogQXR0cmlidXRlU2V0PyA9IG51bGwKKSA6IEFwcEJhckxheW91dChjb250ZXh0LCBhdHRycykgewoKICAgIHZhbCB0b29sYmFyOiBUb29sYmFyCiAgICB2YWwgbWVudTogTWVudQogICAgICAgIGdldCgpID0gdG9vbGJhci5tZW51CgogICAgdmFyIHRpdGxlOiBDaGFyU2VxdWVuY2U/CiAgICAgICAgZ2V0KCkgPSB0b29sYmFyLnRpdGxlCiAgICAgICAgc2V0KHRpdGxlKSB7CiAgICAgICAgICAgIGlmICh0b29sYmFyLnRpdGxlICE9IHRpdGxlKSB7CiAgICAgICAgICAgICAgICB0b29sYmFyLnRpdGxlID0gdGl0bGUKICAgICAgICAgICAgICAgIHBvc3QgeyBhcHBseVRpdGxlU3R5bGUoKSB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgdmFyIHN1YnRpdGxlOiBDaGFyU2VxdWVuY2U/CiAgICAgICAgZ2V0KCkgPSB0b29sYmFyLnN1YnRpdGxlCiAgICAgICAgc2V0KHN1YnRpdGxlKSB7CiAgICAgICAgICAgIGlmICh0b29sYmFyLnN1YnRpdGxlICE9IHN1YnRpdGxlKSB7CiAgICAgICAgICAgICAgICB0b29sYmFyLnN1YnRpdGxlID0gc3VidGl0bGUKICAgICAgICAgICAgICAgIHBvc3QgeyBhcHBseVRpdGxlU3R5bGUoKSB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgcHJpdmF0ZSB2YWwgZGlzcGxheUhvbWVBc1VwOiBCb29sZWFuCiAgICBwcml2YXRlIHZhbCBuYXZpZ2F0aW9uSWNvblRpbnQ6IENvbG9yU3RhdGVMaXN0PwogICAgcHJpdmF0ZSB2YWwgbmF2aWdhdGlvbkljb25UaW50TW9kZTogSW50CiAgICBwcml2YXRlIHZhbCBmaXRTdGF0dXNCYXI6IEJvb2xlYW4KICAgIHByaXZhdGUgdmFsIGZpdE5hdmlnYXRpb25CYXI6IEJvb2xlYW4KICAgIHByaXZhdGUgdmFsIGF0dGFjaFRvQWN0aXZpdHk6IEJvb2xlYW4KICAgIHByaXZhdGUgdmFsIG9wYXF1ZTogQm9vbGVhbgogICAgcHJpdmF0ZSB2YWwgZm9yY2VEYXJrVGV4dDogQm9vbGVhbgoKICAgIGluaXQgewogICAgICAgIHZhbCBhID0gY29udGV4dC5vYnRhaW5TdHlsZWRBdHRyaWJ1dGVzKAogICAgICAgICAgICBhdHRycywgUi5zdHlsZWFibGUuVGl0bGVCYXIsCiAgICAgICAgICAgIFIuYXR0ci50aXRsZUJhclN0eWxlLCAwCiAgICAgICAgKQogICAgICAgIG5hdmlnYXRpb25JY29uVGludCA9IGEuZ2V0Q29sb3JTdGF0ZUxpc3QoUi5zdHlsZWFibGUuVGl0bGVCYXJfbmF2aWdhdGlvbkljb25UaW50KQogICAgICAgIG5hdmlnYXRpb25JY29uVGludE1vZGUgPSBhLmdldEludChSLnN0eWxlYWJsZS5UaXRsZUJhcl9uYXZpZ2F0aW9uSWNvblRpbnRNb2RlLCA5KQogICAgICAgIGF0dGFjaFRvQWN0aXZpdHkgPSBhLmdldEJvb2xlYW4oUi5zdHlsZWFibGUuVGl0bGVCYXJfYXR0YWNoVG9BY3Rpdml0eSwgdHJ1ZSkKICAgICAgICBkaXNwbGF5SG9tZUFzVXAgPSBhLmdldEJvb2xlYW4oUi5zdHlsZWFibGUuVGl0bGVCYXJfZGlzcGxheUhvbWVBc1VwLCB0cnVlKQogICAgICAgIGZpdFN0YXR1c0JhciA9IGEuZ2V0Qm9vbGVhbihSLnN0eWxlYWJsZS5UaXRsZUJhcl9maXRTdGF0dXNCYXIsIHRydWUpCiAgICAgICAgZml0TmF2aWdhdGlvbkJhciA9IGEuZ2V0Qm9vbGVhbihSLnN0eWxlYWJsZS5UaXRsZUJhcl9maXROYXZpZ2F0aW9uQmFyLCBmYWxzZSkKICAgICAgICBvcGFxdWUgPSBhLmdldEJvb2xlYW4oUi5zdHlsZWFibGUuVGl0bGVCYXJfb3BhcXVlLCBmYWxzZSkKICAgICAgICB2YWwgdGhlbWVNb2RlID0gYS5nZXRJbnQoUi5zdHlsZWFibGUuVGl0bGVCYXJfdGhlbWVNb2RlLCAwKQogICAgICAgIGZvcmNlRGFya1RleHQgPSB0aGVtZU1vZGUgPT0gMQoKICAgICAgICB2YWwgbmF2aWdhdGlvbkljb24gPSBhLmdldERyYXdhYmxlKFIuc3R5bGVhYmxlLlRpdGxlQmFyX25hdmlnYXRpb25JY29uKQogICAgICAgIHZhbCBuYXZpZ2F0aW9uQ29udGVudERlc2NyaXB0aW9uID0KICAgICAgICAgICAgYS5nZXRUZXh0KFIuc3R5bGVhYmxlLlRpdGxlQmFyX25hdmlnYXRpb25Db250ZW50RGVzY3JpcHRpb24pCiAgICAgICAgdmFsIHRpdGxlVGV4dCA9IGEuZ2V0U3RyaW5nKFIuc3R5bGVhYmxlLlRpdGxlQmFyX3RpdGxlKQogICAgICAgIHZhbCBzdWJ0aXRsZVRleHQgPSBhLmdldFN0cmluZyhSLnN0eWxlYWJsZS5UaXRsZUJhcl9zdWJ0aXRsZSkKCiAgICAgICAgd2hlbiAodGhlbWVNb2RlKSB7CiAgICAgICAgICAgIDEgLT4gaW5mbGF0ZShjb250ZXh0LCBSLmxheW91dC52aWV3X3RpdGxlX2Jhcl9kYXJrLCB0aGlzKQogICAgICAgICAgICBlbHNlIC0+IGluZmxhdGUoY29udGV4dCwgUi5sYXlvdXQudmlld190aXRsZV9iYXIsIHRoaXMpCiAgICAgICAgfQogICAgICAgIHRvb2xiYXIgPSBmaW5kVmlld0J5SWQoUi5pZC50b29sYmFyKQoKICAgICAgICB0b29sYmFyLmFwcGx5IHsKICAgICAgICAgICAgbmF2aWdhdGlvbkljb24/LmxldCB7CiAgICAgICAgICAgICAgICB0aGlzLm5hdmlnYXRpb25JY29uID0gaXQKICAgICAgICAgICAgICAgIHRoaXMubmF2aWdhdGlvbkNvbnRlbnREZXNjcmlwdGlvbiA9IG5hdmlnYXRpb25Db250ZW50RGVzY3JpcHRpb24KICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKGEuaGFzVmFsdWUoUi5zdHlsZWFibGUuVGl0bGVCYXJfdGl0bGVUZXh0QXBwZWFyYW5jZSkpIHsKICAgICAgICAgICAgICAgIHRoaXMuc2V0VGl0bGVUZXh0QXBwZWFyYW5jZSgKICAgICAgICAgICAgICAgICAgICBjb250ZXh0LAogICAgICAgICAgICAgICAgICAgIGEuZ2V0UmVzb3VyY2VJZChSLnN0eWxlYWJsZS5UaXRsZUJhcl90aXRsZVRleHRBcHBlYXJhbmNlLCAwKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoYS5oYXNWYWx1ZShSLnN0eWxlYWJsZS5UaXRsZUJhcl90aXRsZVRleHRDb2xvcikpIHsKICAgICAgICAgICAgICAgIHRoaXMuc2V0VGl0bGVUZXh0Q29sb3IoYS5nZXRDb2xvcihSLnN0eWxlYWJsZS5UaXRsZUJhcl90aXRsZVRleHRDb2xvciwgLTB4MSkpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmIChhLmhhc1ZhbHVlKFIuc3R5bGVhYmxlLlRpdGxlQmFyX3N1YnRpdGxlVGV4dEFwcGVhcmFuY2UpKSB7CiAgICAgICAgICAgICAgICB0aGlzLnNldFN1YnRpdGxlVGV4dEFwcGVhcmFuY2UoCiAgICAgICAgICAgICAgICAgICAgY29udGV4dCwKICAgICAgICAgICAgICAgICAgICBhLmdldFJlc291cmNlSWQoUi5zdHlsZWFibGUuVGl0bGVCYXJfc3VidGl0bGVUZXh0QXBwZWFyYW5jZSwgMCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKGEuaGFzVmFsdWUoUi5zdHlsZWFibGUuVGl0bGVCYXJfc3VidGl0bGVUZXh0Q29sb3IpKSB7CiAgICAgICAgICAgICAgICB0aGlzLnNldFN1YnRpdGxlVGV4dENvbG9yKGEuZ2V0Q29sb3IoUi5zdHlsZWFibGUuVGl0bGVCYXJfc3VidGl0bGVUZXh0Q29sb3IsIC0weDEpKQogICAgICAgICAgICB9CgoKICAgICAgICAgICAgaWYgKGEuaGFzVmFsdWUoUi5zdHlsZWFibGUuVGl0bGVCYXJfY29udGVudEluc2V0TGVmdCkKICAgICAgICAgICAgICAgIHx8IGEuaGFzVmFsdWUoUi5zdHlsZWFibGUuVGl0bGVCYXJfY29udGVudEluc2V0UmlnaHQpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgdGhpcy5zZXRDb250ZW50SW5zZXRzQWJzb2x1dGUoCiAgICAgICAgICAgICAgICAgICAgYS5nZXREaW1lbnNpb25QaXhlbFNpemUoUi5zdHlsZWFibGUuVGl0bGVCYXJfY29udGVudEluc2V0TGVmdCwgMCksCiAgICAgICAgICAgICAgICAgICAgYS5nZXREaW1lbnNpb25QaXhlbFNpemUoUi5zdHlsZWFibGUuVGl0bGVCYXJfY29udGVudEluc2V0UmlnaHQsIDApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmIChhLmhhc1ZhbHVlKFIuc3R5bGVhYmxlLlRpdGxlQmFyX2NvbnRlbnRJbnNldFN0YXJ0KQogICAgICAgICAgICAgICAgfHwgYS5oYXNWYWx1ZShSLnN0eWxlYWJsZS5UaXRsZUJhcl9jb250ZW50SW5zZXRFbmQpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgdGhpcy5zZXRDb250ZW50SW5zZXRzUmVsYXRpdmUoCiAgICAgICAgICAgICAgICAgICAgYS5nZXREaW1lbnNpb25QaXhlbFNpemUoUi5zdHlsZWFibGUuVGl0bGVCYXJfY29udGVudEluc2V0U3RhcnQsIDApLAogICAgICAgICAgICAgICAgICAgIGEuZ2V0RGltZW5zaW9uUGl4ZWxTaXplKFIuc3R5bGVhYmxlLlRpdGxlQmFyX2NvbnRlbnRJbnNldEVuZCwgMCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKGEuaGFzVmFsdWUoUi5zdHlsZWFibGUuVGl0bGVCYXJfY29udGVudEluc2V0U3RhcnRXaXRoTmF2aWdhdGlvbikpIHsKICAgICAgICAgICAgICAgIHRoaXMuY29udGVudEluc2V0U3RhcnRXaXRoTmF2aWdhdGlvbiA9IGEuZ2V0RGltZW5zaW9uUGl4ZWxPZmZzZXQoCiAgICAgICAgICAgICAgICAgICAgUi5zdHlsZWFibGUuVGl0bGVCYXJfY29udGVudEluc2V0U3RhcnRXaXRoTmF2aWdhdGlvbiwgMAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoYS5oYXNWYWx1ZShSLnN0eWxlYWJsZS5UaXRsZUJhcl9jb250ZW50SW5zZXRFbmRXaXRoQWN0aW9ucykpIHsKICAgICAgICAgICAgICAgIHRoaXMuY29udGVudEluc2V0RW5kV2l0aEFjdGlvbnMgPSBhLmdldERpbWVuc2lvblBpeGVsT2Zmc2V0KAogICAgICAgICAgICAgICAgICAgIFIuc3R5bGVhYmxlLlRpdGxlQmFyX2NvbnRlbnRJbnNldEVuZFdpdGhBY3Rpb25zLCAwCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmICghdGl0bGVUZXh0LmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICAgICAgdGhpcy50aXRsZSA9IHRpdGxlVGV4dAogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoIXN1YnRpdGxlVGV4dC5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgICAgIHRoaXMuc3VidGl0bGUgPSBzdWJ0aXRsZVRleHQKICAgICAgICAgICAgfQoKICAgICAgICAgICAgaWYgKGEuaGFzVmFsdWUoUi5zdHlsZWFibGUuVGl0bGVCYXJfY29udGVudExheW91dCkpIHsKICAgICAgICAgICAgICAgIGluZmxhdGUoY29udGV4dCwgYS5nZXRSZXNvdXJjZUlkKFIuc3R5bGVhYmxlLlRpdGxlQmFyX2NvbnRlbnRMYXlvdXQsIDApLCB0aGlzKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGFwcGx5VGl0bGVTdHlsZSgpCgogICAgICAgIGlmICghaXNJbkVkaXRNb2RlKSB7Ci8vICAgICAgICAgICAgaWYgKGZpdFN0YXR1c0JhcikgewovLyAgICAgICAgICAgICAgICBzZXRQYWRkaW5nKHBhZGRpbmdMZWZ0LCBjb250ZXh0LnN0YXR1c0JhckhlaWdodCwgcGFkZGluZ1JpZ2h0LCBwYWRkaW5nQm90dG9tKQovLyAgICAgICAgICAgIH0KLy8KLy8gICAgICAgICAgICBpZiAoZml0TmF2aWdhdGlvbkJhcikgewovLyAgICAgICAgICAgICAgICBzZXRQYWRkaW5nKHBhZGRpbmdMZWZ0LCBwYWRkaW5nVG9wLCBwYWRkaW5nUmlnaHQsIGNvbnRleHQubmF2aWdhdGlvbkJhckhlaWdodCkKLy8gICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoZml0U3RhdHVzQmFyIHx8IGZpdE5hdmlnYXRpb25CYXIpIHsKICAgICAgICAgICAgICAgIHNldE9uQXBwbHlXaW5kb3dJbnNldHNMaXN0ZW5lckNvbXBhdCB7IF8sIHdpbmRvd0luc2V0cyAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBpbnNldHMgPSB3aW5kb3dJbnNldHMuZ2V0SW5zZXRzKFdpbmRvd0luc2V0c0NvbXBhdC5UeXBlLnN5c3RlbUJhcnMoKSkKICAgICAgICAgICAgICAgICAgICBpZiAoZml0U3RhdHVzQmFyKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRvcFBhZGRpbmcgPSBpbnNldHMudG9wCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmIChmaXROYXZpZ2F0aW9uQmFyKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGJvdHRvbVBhZGRpbmcgPSBpbnNldHMuYm90dG9tCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHdpbmRvd0luc2V0cwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoQXBwQ29uZmlnLmlzRUlua01vZGUpIHsKICAgICAgICAgICAgICAgIHNldEJhY2tncm91bmRSZXNvdXJjZShSLmRyYXdhYmxlLmJnX2VpbmtfYm9yZGVyX2JvdHRvbSkKICAgICAgICAgICAgfSBlbHNlIGlmICghb3BhcXVlICYmIGNvbnRleHQudHJhbnNwYXJlbnROYXZCYXIpIHsKICAgICAgICAgICAgICAgIHNldEJhY2tncm91bmRDb2xvcihDb2xvci5UUkFOU1BBUkVOVCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHNldEJhY2tncm91bmRDb2xvcihjb250ZXh0LnByaW1hcnlDb2xvcikKICAgICAgICAgICAgICAgIGVsZXZhdGlvbiA9IGNvbnRleHQuZWxldmF0aW9uCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHN0YXRlTGlzdEFuaW1hdG9yID0gbnVsbAogICAgICAgIH0KICAgICAgICBhLnJlY3ljbGUoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkF0dGFjaGVkVG9XaW5kb3coKSB7CiAgICAgICAgc3VwZXIub25BdHRhY2hlZFRvV2luZG93KCkKICAgICAgICBhdHRhY2hUb0FjdGl2aXR5KCkKICAgICAgICBwb3N0IHsgYXBwbHlUaXRsZVN0eWxlKCkgfQogICAgfQoKICAgIGZ1biBzZXROYXZpZ2F0aW9uT25DbGlja0xpc3RlbmVyKGNsaWNrTGlzdGVuZXI6ICgoVmlldykgLT4gVW5pdCkpIHsKICAgICAgICB0b29sYmFyLnNldE5hdmlnYXRpb25PbkNsaWNrTGlzdGVuZXIoY2xpY2tMaXN0ZW5lcikKICAgIH0KCiAgICBmdW4gc2V0VGl0bGUodGl0bGVJZDogSW50KSB7CiAgICAgICAgdG9vbGJhci5zZXRUaXRsZSh0aXRsZUlkKQogICAgICAgIHBvc3QgeyBhcHBseVRpdGxlU3R5bGUoKSB9CiAgICB9CgogICAgZnVuIHNldFN1YlRpdGxlKHN1YnRpdGxlSWQ6IEludCkgewogICAgICAgIHRvb2xiYXIuc2V0U3VidGl0bGUoc3VidGl0bGVJZCkKICAgICAgICBwb3N0IHsgYXBwbHlUaXRsZVN0eWxlKCkgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFwcGx5VGl0bGVTdHlsZSgpIHsKICAgICAgICBpZiAoaXNJbkVkaXRNb2RlKSByZXR1cm4KICAgICAgICB2YWwgdHlwZWZhY2UgPSBjb250ZXh0LnRpdGxlVHlwZWZhY2UoKQogICAgICAgIHZhbCB0ZXh0Q29sb3IgPSBpZiAoZm9yY2VEYXJrVGV4dCkgQ29sb3IuV0hJVEUgZWxzZSBjb250ZXh0LnRpdGxlVGV4dENvbG9yCiAgICAgICAgdG9vbGJhci5zZXRUaXRsZVRleHRDb2xvcih0ZXh0Q29sb3IpCiAgICAgICAgdG9vbGJhci5zZXRTdWJ0aXRsZVRleHRDb2xvcih0ZXh0Q29sb3IpCiAgICAgICAgc2V0Q29sb3JGaWx0ZXIodGV4dENvbG9yKQogICAgICAgIHRvb2xiYXIuY2hpbGRyZW4uZmlsdGVySXNJbnN0YW5jZTxUZXh0Vmlldz4oKS5mb3JFYWNoIHsKICAgICAgICAgICAgaXQudHlwZWZhY2UgPSB0eXBlZmFjZQogICAgICAgICAgICBpdC5zZXRUZXh0Q29sb3IodGV4dENvbG9yKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2V0VGl0bGVUZXh0Q29sb3IoQENvbG9ySW50IGNvbG9yOiBJbnQpIHsKICAgICAgICB0b29sYmFyLnNldFRpdGxlVGV4dENvbG9yKGNvbG9yKQogICAgfQoKICAgIGZ1biBzZXRUaXRsZVRleHRBcHBlYXJhbmNlKEBTdHlsZVJlcyByZXNJZDogSW50KSB7CiAgICAgICAgdG9vbGJhci5zZXRUaXRsZVRleHRBcHBlYXJhbmNlKGNvbnRleHQsIHJlc0lkKQogICAgfQoKICAgIGZ1biBzZXRTdWJUaXRsZVRleHRDb2xvcihAQ29sb3JJbnQgY29sb3I6IEludCkgewogICAgICAgIHRvb2xiYXIuc2V0U3VidGl0bGVUZXh0Q29sb3IoY29sb3IpCiAgICB9CgogICAgZnVuIHNldFN1YlRpdGxlVGV4dEFwcGVhcmFuY2UoQFN0eWxlUmVzIHJlc0lkOiBJbnQpIHsKICAgICAgICB0b29sYmFyLnNldFN1YnRpdGxlVGV4dEFwcGVhcmFuY2UoY29udGV4dCwgcmVzSWQpCiAgICB9CgogICAgZnVuIHNldFRleHRDb2xvcihAQ29sb3JJbnQgY29sb3I6IEludCkgewogICAgICAgIHNldFRpdGxlVGV4dENvbG9yKGNvbG9yKQogICAgICAgIHNldFN1YlRpdGxlVGV4dENvbG9yKGNvbG9yKQogICAgfQoKICAgIGZ1biBzZXRDb2xvckZpbHRlcihAQ29sb3JJbnQgY29sb3I6IEludCkgewogICAgICAgIHZhbCBjb2xvckZpbHRlciA9IFBvcnRlckR1ZmZDb2xvckZpbHRlcihjb2xvciwgUG9ydGVyRHVmZi5Nb2RlLlNSQ19BVE9QKQogICAgICAgIHRvb2xiYXIuY2hpbGRyZW4uZmlyc3RPck51bGwgeyBpdCBpcyBJbWFnZVZpZXcgfT8uYmFja2dyb3VuZD8uY29sb3JGaWx0ZXIgPSBjb2xvckZpbHRlcgogICAgICAgIHRvb2xiYXIubmF2aWdhdGlvbkljb24/LmNvbG9yRmlsdGVyID0gY29sb3JGaWx0ZXIKICAgICAgICB0b29sYmFyLm92ZXJmbG93SWNvbj8uY29sb3JGaWx0ZXIgPSBjb2xvckZpbHRlcgogICAgICAgIHRvb2xiYXIubWVudS5jaGlsZHJlbi5mb3JFYWNoIHsKICAgICAgICAgICAgaXQuaWNvbj8uY29sb3JGaWx0ZXIgPSBjb2xvckZpbHRlcgogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2V0QmFja2dyb3VuZENvbG9yKGNvbG9yOiBJbnQpIHsKICAgICAgICBpZiAoY29sb3IuYWxwaGEgPCAyNTUpIHsKICAgICAgICAgICAgLy/ov5nph4zkuI3og73mlLnkuLowZizmlLnkuLowZuWcqOaoquWxj+aooeW8j+S4i+aWh+Wtl+WSjOWbvuagh+minOiJsuS8muWPmAogICAgICAgICAgICBlbGV2YXRpb24gPSAwLjFmCiAgICAgICAgfQogICAgICAgIHN1cGVyLnNldEJhY2tncm91bmRDb2xvcihjb2xvcikKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2V0QmFja2dyb3VuZChiYWNrZ3JvdW5kOiBEcmF3YWJsZT8pIHsKICAgICAgICBpZiAoYmFja2dyb3VuZCBpcyBDb2xvckRyYXdhYmxlKSB7CiAgICAgICAgICAgIGlmIChiYWNrZ3JvdW5kLmFscGhhIDwgMjU1KSB7CiAgICAgICAgICAgICAgICAvL+i/memHjOS4jeiDveaUueS4ujBmLOaUueS4ujBm5Zyo5qiq5bGP5qih5byP5LiL5paH5a2X5ZKM5Zu+5qCH6aKc6Imy5Lya5Y+YCiAgICAgICAgICAgICAgICBlbGV2YXRpb24gPSAwLjFmCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgc3VwZXIuc2V0QmFja2dyb3VuZChiYWNrZ3JvdW5kKQogICAgfQoKICAgIGZ1biBvbk11bHRpV2luZG93TW9kZUNoYW5nZWQoaXNJbk11bHRpV2luZG93TW9kZTogQm9vbGVhbiwgZnVsbFNjcmVlbjogQm9vbGVhbikgewovLyAgICAgICAgaWYgKGZpdFN0YXR1c0JhcikgewovLyAgICAgICAgICAgIHZhbCB0b3BQYWRkaW5nID0gaWYgKCFpc0luTXVsdGlXaW5kb3dNb2RlICYmIGZ1bGxTY3JlZW4pIGNvbnRleHQuc3RhdHVzQmFySGVpZ2h0IGVsc2UgMAovLyAgICAgICAgICAgIHNldFBhZGRpbmcocGFkZGluZ0xlZnQsIHRvcFBhZGRpbmcsIHBhZGRpbmdSaWdodCwgcGFkZGluZ0JvdHRvbSkKLy8gICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBhdHRhY2hUb0FjdGl2aXR5KCkgewogICAgICAgIGlmIChhdHRhY2hUb0FjdGl2aXR5KSB7CiAgICAgICAgICAgIGFjdGl2aXR5Py5sZXQgewogICAgICAgICAgICAgICAgaXQuc2V0U3VwcG9ydEFjdGlvbkJhcih0b29sYmFyKQogICAgICAgICAgICAgICAgaXQuc3VwcG9ydEFjdGlvbkJhcj8uc2V0RGlzcGxheUhvbWVBc1VwRW5hYmxlZChkaXNwbGF5SG9tZUFzVXApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.ui.widget
+
+import android.content.Context
+import android.content.res.ColorStateList
+import android.graphics.Color
+import android.graphics.PorterDuff
+import android.graphics.PorterDuffColorFilter
+import android.graphics.drawable.ColorDrawable
+import android.graphics.drawable.Drawable
+import android.util.AttributeSet
+import android.view.Menu
+import android.view.View
+import android.widget.ImageView
+import android.widget.TextView
+import androidx.annotation.ColorInt
+import androidx.annotation.StyleRes
+import androidx.appcompat.widget.Toolbar
+import androidx.core.graphics.alpha
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.children
+import com.google.android.material.appbar.AppBarLayout
+import io.legado.app.R
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.theme.elevation
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.lib.theme.titleTextColor
+import io.legado.app.lib.theme.titleTypeface
+import io.legado.app.lib.theme.transparentNavBar
+import io.legado.app.utils.activity
+import io.legado.app.utils.setOnApplyWindowInsetsListenerCompat
+import splitties.views.bottomPadding
+import splitties.views.topPadding
+
+@Suppress("unused", "MemberVisibilityCanBePrivate")
+class TitleBar @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : AppBarLayout(context, attrs) {
+
+    val toolbar: Toolbar
+    val menu: Menu
+        get() = toolbar.menu
+
+    var title: CharSequence?
+        get() = toolbar.title
+        set(title) {
+            if (toolbar.title != title) {
+                toolbar.title = title
+                post { applyTitleStyle() }
+            }
+        }
+
+    var subtitle: CharSequence?
+        get() = toolbar.subtitle
+        set(subtitle) {
+            if (toolbar.subtitle != subtitle) {
+                toolbar.subtitle = subtitle
+                post { applyTitleStyle() }
+            }
+        }
+
+    private val displayHomeAsUp: Boolean
+    private val navigationIconTint: ColorStateList?
+    private val navigationIconTintMode: Int
+    private val fitStatusBar: Boolean
+    private val fitNavigationBar: Boolean
+    private val attachToActivity: Boolean
+    private val opaque: Boolean
+    private val forceDarkText: Boolean
+
+    init {
+        val a = context.obtainStyledAttributes(
+            attrs, R.styleable.TitleBar,
+            R.attr.titleBarStyle, 0
+        )
+        navigationIconTint = a.getColorStateList(R.styleable.TitleBar_navigationIconTint)
+        navigationIconTintMode = a.getInt(R.styleable.TitleBar_navigationIconTintMode, 9)
+        attachToActivity = a.getBoolean(R.styleable.TitleBar_attachToActivity, true)
+        displayHomeAsUp = a.getBoolean(R.styleable.TitleBar_displayHomeAsUp, true)
+        fitStatusBar = a.getBoolean(R.styleable.TitleBar_fitStatusBar, true)
+        fitNavigationBar = a.getBoolean(R.styleable.TitleBar_fitNavigationBar, false)
+        opaque = a.getBoolean(R.styleable.TitleBar_opaque, false)
+        val themeMode = a.getInt(R.styleable.TitleBar_themeMode, 0)
+        forceDarkText = themeMode == 1
+
+        val navigationIcon = a.getDrawable(R.styleable.TitleBar_navigationIcon)
+        val navigationContentDescription =
+            a.getText(R.styleable.TitleBar_navigationContentDescription)
+        val titleText = a.getString(R.styleable.TitleBar_title)
+        val subtitleText = a.getString(R.styleable.TitleBar_subtitle)
+
+        when (themeMode) {
+            1 -> inflate(context, R.layout.view_title_bar_dark, this)
+            else -> inflate(context, R.layout.view_title_bar, this)
+        }
+        toolbar = findViewById(R.id.toolbar)
+
+        toolbar.apply {
+            navigationIcon?.let {
+                this.navigationIcon = it
+                this.navigationContentDescription = navigationContentDescription
+            }
+
+            if (a.hasValue(R.styleable.TitleBar_titleTextAppearance)) {
+                this.setTitleTextAppearance(
+                    context,
+                    a.getResourceId(R.styleable.TitleBar_titleTextAppearance, 0)
+                )
+            }
+
+            if (a.hasValue(R.styleable.TitleBar_titleTextColor)) {
+                this.setTitleTextColor(a.getColor(R.styleable.TitleBar_titleTextColor, -0x1))
+            }
+
+            if (a.hasValue(R.styleable.TitleBar_subtitleTextAppearance)) {
+                this.setSubtitleTextAppearance(
+                    context,
+                    a.getResourceId(R.styleable.TitleBar_subtitleTextAppearance, 0)
+                )
+            }
+
+            if (a.hasValue(R.styleable.TitleBar_subtitleTextColor)) {
+                this.setSubtitleTextColor(a.getColor(R.styleable.TitleBar_subtitleTextColor, -0x1))
+            }
+
+
+            if (a.hasValue(R.styleable.TitleBar_contentInsetLeft)
+                || a.hasValue(R.styleable.TitleBar_contentInsetRight)
+            ) {
+                this.setContentInsetsAbsolute(
+                    a.getDimensionPixelSize(R.styleable.TitleBar_contentInsetLeft, 0),
+                    a.getDimensionPixelSize(R.styleable.TitleBar_contentInsetRight, 0)
+                )
+            }
+
+            if (a.hasValue(R.styleable.TitleBar_contentInsetStart)
+                || a.hasValue(R.styleable.TitleBar_contentInsetEnd)
+            ) {
+                this.setContentInsetsRelative(
+                    a.getDimensionPixelSize(R.styleable.TitleBar_contentInsetStart, 0),
+                    a.getDimensionPixelSize(R.styleable.TitleBar_contentInsetEnd, 0)
+                )
+            }
+
+            if (a.hasValue(R.styleable.TitleBar_contentInsetStartWithNavigation)) {
+                this.contentInsetStartWithNavigation = a.getDimensionPixelOffset(
+                    R.styleable.TitleBar_contentInsetStartWithNavigation, 0
+                )
+            }
+
+            if (a.hasValue(R.styleable.TitleBar_contentInsetEndWithActions)) {
+                this.contentInsetEndWithActions = a.getDimensionPixelOffset(
+                    R.styleable.TitleBar_contentInsetEndWithActions, 0
+                )
+            }
+
+            if (!titleText.isNullOrBlank()) {
+                this.title = titleText
+            }
+
+            if (!subtitleText.isNullOrBlank()) {
+                this.subtitle = subtitleText
+            }
+
+            if (a.hasValue(R.styleable.TitleBar_contentLayout)) {
+                inflate(context, a.getResourceId(R.styleable.TitleBar_contentLayout, 0), this)
+            }
+        }
+        applyTitleStyle()
+
+        if (!isInEditMode) {
+//            if (fitStatusBar) {
+//                setPadding(paddingLeft, context.statusBarHeight, paddingRight, paddingBottom)
+//            }
+//
+//            if (fitNavigationBar) {
+//                setPadding(paddingLeft, paddingTop, paddingRight, context.navigationBarHeight)
+//            }
+
+            if (fitStatusBar || fitNavigationBar) {
+                setOnApplyWindowInsetsListenerCompat { _, windowInsets ->
+                    val insets = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars())
+                    if (fitStatusBar) {
+                        topPadding = insets.top
+                    }
+                    if (fitNavigationBar) {
+                        bottomPadding = insets.bottom
+                    }
+                    windowInsets
+                }
+            }
+
+            if (AppConfig.isEInkMode) {
+                setBackgroundResource(R.drawable.bg_eink_border_bottom)
+            } else if (!opaque && context.transparentNavBar) {
+                setBackgroundColor(Color.TRANSPARENT)
+            } else {
+                setBackgroundColor(context.primaryColor)
+                elevation = context.elevation
+            }
+
+            stateListAnimator = null
+        }
+        a.recycle()
+    }
+
+    override fun onAttachedToWindow() {
+        super.onAttachedToWindow()
+        attachToActivity()
+        post { applyTitleStyle() }
+    }
+
+    fun setNavigationOnClickListener(clickListener: ((View) -> Unit)) {
+        toolbar.setNavigationOnClickListener(clickListener)
+    }
+
+    fun setTitle(titleId: Int) {
+        toolbar.setTitle(titleId)
+        post { applyTitleStyle() }
+    }
+
+    fun setSubTitle(subtitleId: Int) {
+        toolbar.setSubtitle(subtitleId)
+        post { applyTitleStyle() }
+    }
+
+    private fun applyTitleStyle() {
+        if (isInEditMode) return
+        val typeface = context.titleTypeface()
+        val textColor = if (forceDarkText) Color.WHITE else context.titleTextColor
+        toolbar.setTitleTextColor(textColor)
+        toolbar.setSubtitleTextColor(textColor)
+        setColorFilter(textColor)
+        toolbar.children.filterIsInstance<TextView>().forEach {
+            it.typeface = typeface
+            it.setTextColor(textColor)
+        }
+    }
+
+    fun setTitleTextColor(@ColorInt color: Int) {
+        toolbar.setTitleTextColor(color)
+    }
+
+    fun setTitleTextAppearance(@StyleRes resId: Int) {
+        toolbar.setTitleTextAppearance(context, resId)
+    }
+
+    fun setSubTitleTextColor(@ColorInt color: Int) {
+        toolbar.setSubtitleTextColor(color)
+    }
+
+    fun setSubTitleTextAppearance(@StyleRes resId: Int) {
+        toolbar.setSubtitleTextAppearance(context, resId)
+    }
+
+    fun setTextColor(@ColorInt color: Int) {
+        setTitleTextColor(color)
+        setSubTitleTextColor(color)
+    }
+
+    fun setColorFilter(@ColorInt color: Int) {
+        val colorFilter = PorterDuffColorFilter(color, PorterDuff.Mode.SRC_ATOP)
+        toolbar.children.firstOrNull { it is ImageView }?.background?.colorFilter = colorFilter
+        toolbar.navigationIcon?.colorFilter = colorFilter
+        toolbar.overflowIcon?.colorFilter = colorFilter
+        toolbar.menu.children.forEach {
+            it.icon?.colorFilter = colorFilter
+        }
+    }
+
+    override fun setBackgroundColor(color: Int) {
+        if (color.alpha < 255) {
+            //这里不能改为0f,改为0f在横屏模式下文字和图标颜色会变
+            elevation = 0.1f
+        }
+        super.setBackgroundColor(color)
+    }
+
+    override fun setBackground(background: Drawable?) {
+        if (background is ColorDrawable) {
+            if (background.alpha < 255) {
+                //这里不能改为0f,改为0f在横屏模式下文字和图标颜色会变
+                elevation = 0.1f
+            }
+        }
+        super.setBackground(background)
+    }
+
+    fun onMultiWindowModeChanged(isInMultiWindowMode: Boolean, fullScreen: Boolean) {
+//        if (fitStatusBar) {
+//            val topPadding = if (!isInMultiWindowMode && fullScreen) context.statusBarHeight else 0
+//            setPadding(paddingLeft, topPadding, paddingRight, paddingBottom)
+//        }
+    }
+
+    private fun attachToActivity() {
+        if (attachToActivity) {
+            activity?.let {
+                it.setSupportActionBar(toolbar)
+                it.supportActionBar?.setDisplayHomeAsUpEnabled(displayHomeAsUp)
+            }
+        }
+    }
+
+}

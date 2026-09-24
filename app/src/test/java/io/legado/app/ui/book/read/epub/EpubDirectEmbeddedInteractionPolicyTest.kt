@@ -1,1 +1,39 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YkRpcmVjdEVtYmVkZGVkSW50ZXJhY3Rpb25Qb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGBicmlkZ2UgaW50ZXJhY3Rpb24gaXMgYWNjZXB0ZWQgb25seSBkdXJpbmcgbmF0aXZlIHRvdWNoYCgpIHsKICAgICAgICB2YWwgcG9saWN5ID0gRXB1YkRpcmVjdEVtYmVkZGVkSW50ZXJhY3Rpb25Qb2xpY3koKQoKICAgICAgICBhc3NlcnRGYWxzZShwb2xpY3kub25CcmlkZ2VTdGF0ZSgxLCB0cnVlKSkKICAgICAgICBwb2xpY3kub25OYXRpdmVUb3VjaFN0YXJ0ZWQoKQogICAgICAgIGFzc2VydFRydWUocG9saWN5Lm9uQnJpZGdlU3RhdGUoMSwgdHJ1ZSkpCiAgICAgICAgcG9saWN5Lm9uTmF0aXZlVG91Y2hGaW5pc2hlZCgpCiAgICAgICAgYXNzZXJ0RmFsc2UocG9saWN5Lm9uQnJpZGdlU3RhdGUoMiwgdHJ1ZSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc3RhbGUgYnJpZGdlIGNvbXBsZXRpb24gY2Fubm90IGNsZWFyIGEgbmV3ZXIgaW50ZXJhY3Rpb25gKCkgewogICAgICAgIHZhbCBwb2xpY3kgPSBFcHViRGlyZWN0RW1iZWRkZWRJbnRlcmFjdGlvblBvbGljeSgpCgogICAgICAgIHBvbGljeS5vbk5hdGl2ZVRvdWNoU3RhcnRlZCgpCiAgICAgICAgYXNzZXJ0VHJ1ZShwb2xpY3kub25CcmlkZ2VTdGF0ZSg0LCB0cnVlKSkKICAgICAgICBhc3NlcnRUcnVlKHBvbGljeS5vbkJyaWRnZVN0YXRlKDMsIGZhbHNlKSkKICAgICAgICBhc3NlcnRGYWxzZShwb2xpY3kub25CcmlkZ2VTdGF0ZSg0LCBmYWxzZSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgY3VycmVudCBpbnRlcmFjdGlvbiBjYW4gcmVsZWFzZSBhbmQgcmVjbGFpbSB0aGUgZ2VzdHVyZWAoKSB7CiAgICAgICAgdmFsIHBvbGljeSA9IEVwdWJEaXJlY3RFbWJlZGRlZEludGVyYWN0aW9uUG9saWN5KCkKCiAgICAgICAgcG9saWN5Lm9uTmF0aXZlVG91Y2hTdGFydGVkKCkKICAgICAgICBhc3NlcnRUcnVlKHBvbGljeS5vbkJyaWRnZVN0YXRlKDcsIHRydWUpKQogICAgICAgIGFzc2VydEZhbHNlKHBvbGljeS5vbkJyaWRnZVN0YXRlKDcsIGZhbHNlKSkKICAgICAgICBhc3NlcnRUcnVlKHBvbGljeS5vbkJyaWRnZVN0YXRlKDcsIHRydWUpKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectEmbeddedInteractionPolicyTest {
+
+    @Test
+    fun `bridge interaction is accepted only during native touch`() {
+        val policy = EpubDirectEmbeddedInteractionPolicy()
+
+        assertFalse(policy.onBridgeState(1, true))
+        policy.onNativeTouchStarted()
+        assertTrue(policy.onBridgeState(1, true))
+        policy.onNativeTouchFinished()
+        assertFalse(policy.onBridgeState(2, true))
+    }
+
+    @Test
+    fun `stale bridge completion cannot clear a newer interaction`() {
+        val policy = EpubDirectEmbeddedInteractionPolicy()
+
+        policy.onNativeTouchStarted()
+        assertTrue(policy.onBridgeState(4, true))
+        assertTrue(policy.onBridgeState(3, false))
+        assertFalse(policy.onBridgeState(4, false))
+    }
+
+    @Test
+    fun `current interaction can release and reclaim the gesture`() {
+        val policy = EpubDirectEmbeddedInteractionPolicy()
+
+        policy.onNativeTouchStarted()
+        assertTrue(policy.onBridgeState(7, true))
+        assertFalse(policy.onBridgeState(7, false))
+        assertTrue(policy.onBridgeState(7, true))
+    }
+}

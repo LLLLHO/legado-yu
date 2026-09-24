@@ -1,1 +1,19 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmNvbnN0YW50CgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5JbnREZWYKCkBTdXBwcmVzcygiQ29uc3RQcm9wZXJ0eU5hbWUiKQpvYmplY3QgQm9va1NvdXJjZVR5cGUgewoKICAgIGNvbnN0IHZhbCBkZWZhdWx0ID0gMCAgICAgICAgICAgLy8gMCDmlofmnKwKICAgIGNvbnN0IHZhbCBhdWRpbyA9IDEgICAgICAgICAgICAgLy8gMSDpn7PpopEKICAgIGNvbnN0IHZhbCBpbWFnZSA9IDIgICAgICAgICAgICAvLyAyIOWbvueJhwogICAgY29uc3QgdmFsIGZpbGUgPSAzICAgICAgICAgICAgICAgLy8gMyDlj6rmj5DkvpvkuIvovb3mnI3liqHnmoTnvZHnq5kKICAgIGNvbnN0IHZhbCB2aWRlbyA9IDQgICAgICAgICAgICAgLy80IOinhumikQoKICAgIEBUYXJnZXQoQW5ub3RhdGlvblRhcmdldC5WQUxVRV9QQVJBTUVURVIpCiAgICBAUmV0ZW50aW9uKEFubm90YXRpb25SZXRlbnRpb24uU09VUkNFKQogICAgQEludERlZihkZWZhdWx0LCBhdWRpbywgaW1hZ2UsIGZpbGUsIHZpZGVvKQogICAgYW5ub3RhdGlvbiBjbGFzcyBUeXBlCgp9
+package io.legado.app.constant
+
+import androidx.annotation.IntDef
+
+@Suppress("ConstPropertyName")
+object BookSourceType {
+
+    const val default = 0           // 0 文本
+    const val audio = 1             // 1 音频
+    const val image = 2            // 2 图片
+    const val file = 3               // 3 只提供下载服务的网站
+    const val video = 4             //4 视频
+
+    @Target(AnnotationTarget.VALUE_PARAMETER)
+    @Retention(AnnotationRetention.SOURCE)
+    @IntDef(default, audio, image, file, video)
+    annotation class Type
+
+}

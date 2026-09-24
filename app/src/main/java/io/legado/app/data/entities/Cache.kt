@@ -1,1 +1,13 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkVudGl0eQppbXBvcnQgYW5kcm9pZHgucm9vbS5JbmRleAppbXBvcnQgYW5kcm9pZHgucm9vbS5QcmltYXJ5S2V5CgpARW50aXR5KHRhYmxlTmFtZSA9ICJjYWNoZXMiLCBpbmRpY2VzID0gWyhJbmRleCh2YWx1ZSA9IFsia2V5Il0sIHVuaXF1ZSA9IHRydWUpKV0pCmRhdGEgY2xhc3MgQ2FjaGUoCiAgICBAUHJpbWFyeUtleQogICAgdmFsIGtleTogU3RyaW5nID0gIiIsCiAgICB2YXIgdmFsdWU6IFN0cmluZz8gPSBudWxsLAogICAgdmFyIGRlYWRsaW5lOiBMb25nID0gMEwKKQ==
+package io.legado.app.data.entities
+
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "caches", indices = [(Index(value = ["key"], unique = true))])
+data class Cache(
+    @PrimaryKey
+    val key: String = "",
+    var value: String? = null,
+    var deadline: Long = 0L
+)

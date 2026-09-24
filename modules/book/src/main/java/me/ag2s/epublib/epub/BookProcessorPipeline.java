@@ -1,1 +1,73 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZXB1YjsKCmltcG9ydCBhbmRyb2lkLnV0aWwuTG9nOwoKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuQ29sbGVjdGlvbjsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwoKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5kb21haW4uRXB1YkJvb2s7CgovKioKICogQSBib29rIHByb2Nlc3NvciB0aGF0IGNvbWJpbmVzIHNldmVyYWwgb3RoZXIgYm9va3Byb2Nlc3NvcnMKICogPHA+CiAqIEZpeGVzIGNvdmVycGFnZS9jb3ZlcmltYWdlLgogKiBDbGVhbnMgdXAgdGhlIFhIVE1MLgogKgogKiBAYXV0aG9yIHBhdWwuc2llZ21hbm4KICovCkBTdXBwcmVzc1dhcm5pbmdzKCJ1bnVzZWQgZGVjbGFyYXRpb24iKQpwdWJsaWMgY2xhc3MgQm9va1Byb2Nlc3NvclBpcGVsaW5lIGltcGxlbWVudHMgQm9va1Byb2Nlc3NvciB7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgU3RyaW5nIFRBRyA9IEJvb2tQcm9jZXNzb3JQaXBlbGluZS5jbGFzcy5nZXROYW1lKCk7CiAgICBwcml2YXRlIExpc3Q8Qm9va1Byb2Nlc3Nvcj4gYm9va1Byb2Nlc3NvcnM7CgogICAgcHVibGljIEJvb2tQcm9jZXNzb3JQaXBlbGluZSgpIHsKICAgICAgICB0aGlzKG51bGwpOwogICAgfQoKICAgIHB1YmxpYyBCb29rUHJvY2Vzc29yUGlwZWxpbmUoTGlzdDxCb29rUHJvY2Vzc29yPiBib29rUHJvY2Vzc2luZ1BpcGVsaW5lKSB7CiAgICAgICAgdGhpcy5ib29rUHJvY2Vzc29ycyA9IGJvb2tQcm9jZXNzaW5nUGlwZWxpbmU7CiAgICB9CgogICAgQE92ZXJyaWRlCiAgICBwdWJsaWMgRXB1YkJvb2sgcHJvY2Vzc0Jvb2soRXB1YkJvb2sgYm9vaykgewogICAgICAgIGlmIChib29rUHJvY2Vzc29ycyA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBib29rOwogICAgICAgIH0KICAgICAgICBmb3IgKEJvb2tQcm9jZXNzb3IgYm9va1Byb2Nlc3NvciA6IGJvb2tQcm9jZXNzb3JzKSB7CiAgICAgICAgICAgIHRyeSB7CiAgICAgICAgICAgICAgICBib29rID0gYm9va1Byb2Nlc3Nvci5wcm9jZXNzQm9vayhib29rKTsKICAgICAgICAgICAgfSBjYXRjaCAoRXhjZXB0aW9uIGUpIHsKICAgICAgICAgICAgICAgIExvZy5lKFRBRywgZS5nZXRNZXNzYWdlKCksIGUpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBib29rOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIGFkZEJvb2tQcm9jZXNzb3IoQm9va1Byb2Nlc3NvciBib29rUHJvY2Vzc29yKSB7CiAgICAgICAgaWYgKHRoaXMuYm9va1Byb2Nlc3NvcnMgPT0gbnVsbCkgewogICAgICAgICAgICBib29rUHJvY2Vzc29ycyA9IG5ldyBBcnJheUxpc3Q8PigpOwogICAgICAgIH0KICAgICAgICB0aGlzLmJvb2tQcm9jZXNzb3JzLmFkZChib29rUHJvY2Vzc29yKTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBhZGRCb29rUHJvY2Vzc29ycyhDb2xsZWN0aW9uPEJvb2tQcm9jZXNzb3I+IGJvb2tQcm9jZXNzb3JzKSB7CiAgICAgICAgaWYgKHRoaXMuYm9va1Byb2Nlc3NvcnMgPT0gbnVsbCkgewogICAgICAgICAgICB0aGlzLmJvb2tQcm9jZXNzb3JzID0gbmV3IEFycmF5TGlzdDw+KCk7CiAgICAgICAgfQogICAgICAgIHRoaXMuYm9va1Byb2Nlc3NvcnMuYWRkQWxsKGJvb2tQcm9jZXNzb3JzKTsKICAgIH0KCgogICAgcHVibGljIExpc3Q8Qm9va1Byb2Nlc3Nvcj4gZ2V0Qm9va1Byb2Nlc3NvcnMoKSB7CiAgICAgICAgcmV0dXJuIGJvb2tQcm9jZXNzb3JzOwogICAgfQoKCiAgICBwdWJsaWMgdm9pZCBzZXRCb29rUHJvY2Vzc2luZ1BpcGVsaW5lKAogICAgICAgICAgICBMaXN0PEJvb2tQcm9jZXNzb3I+IGJvb2tQcm9jZXNzaW5nUGlwZWxpbmUpIHsKICAgICAgICB0aGlzLmJvb2tQcm9jZXNzb3JzID0gYm9va1Byb2Nlc3NpbmdQaXBlbGluZTsKICAgIH0KCn0K
+package me.ag2s.epublib.epub;
+
+import android.util.Log;
+
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.List;
+
+import me.ag2s.epublib.domain.EpubBook;
+
+/**
+ * A book processor that combines several other bookprocessors
+ * <p>
+ * Fixes coverpage/coverimage.
+ * Cleans up the XHTML.
+ *
+ * @author paul.siegmann
+ */
+@SuppressWarnings("unused declaration")
+public class BookProcessorPipeline implements BookProcessor {
+
+    private static final String TAG = BookProcessorPipeline.class.getName();
+    private List<BookProcessor> bookProcessors;
+
+    public BookProcessorPipeline() {
+        this(null);
+    }
+
+    public BookProcessorPipeline(List<BookProcessor> bookProcessingPipeline) {
+        this.bookProcessors = bookProcessingPipeline;
+    }
+
+    @Override
+    public EpubBook processBook(EpubBook book) {
+        if (bookProcessors == null) {
+            return book;
+        }
+        for (BookProcessor bookProcessor : bookProcessors) {
+            try {
+                book = bookProcessor.processBook(book);
+            } catch (Exception e) {
+                Log.e(TAG, e.getMessage(), e);
+            }
+        }
+        return book;
+    }
+
+    public void addBookProcessor(BookProcessor bookProcessor) {
+        if (this.bookProcessors == null) {
+            bookProcessors = new ArrayList<>();
+        }
+        this.bookProcessors.add(bookProcessor);
+    }
+
+    public void addBookProcessors(Collection<BookProcessor> bookProcessors) {
+        if (this.bookProcessors == null) {
+            this.bookProcessors = new ArrayList<>();
+        }
+        this.bookProcessors.addAll(bookProcessors);
+    }
+
+
+    public List<BookProcessor> getBookProcessors() {
+        return bookProcessors;
+    }
+
+
+    public void setBookProcessingPipeline(
+            List<BookProcessor> bookProcessingPipeline) {
+        this.bookProcessors = bookProcessingPipeline;
+    }
+
+}

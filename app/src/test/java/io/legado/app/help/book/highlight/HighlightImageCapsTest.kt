@@ -1,1 +1,28 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LioKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBIaWdobGlnaHRJbWFnZUNhcHNUZXN0IHsKICAgIEBUZXN0IGZ1biB1bnNsaWNlZElubGluZUFydHdvcmtQcm90ZWN0c05hcnJvd0VkZ2VzSW5zdGVhZE9mU2NhbGluZ1RyYW5zcGFyZW50TWFyZ2luc1dpdGhMaW5lV2lkdGgoKSB7CiAgICAgICAgdmFsIHJ1bGUgPSBIaWdobGlnaHRSdWxlKGtleXdvcmQgPSAi5paH5a2XIiwgYXNzZXQgPSAiaW1hZ2UiLCBpbWFnZVdpZHRoID0gOTYwLCBpbWFnZUhlaWdodCA9IDI1NCwKICAgICAgICAgICAgc3R5bGVDc3NUZXh0ID0gImRpc3BsYXk6aW5saW5lO3BhZGRpbmc6OXB4IDE2cHg7YmFja2dyb3VuZC1zaXplOjEwMCUgMTAwJTsiKQogICAgICAgIHZhbCBjc3MgPSBIaWdobGlnaHRTdHlsZS5jc3MocnVsZSwgSGlnaGxpZ2h0U3R5bGUuUGFsZXR0ZSgpKSB7ICJhc3NldC5wbmciIH0KICAgICAgICBhc3NlcnRUcnVlKGNzcy5jb250YWlucygiYm9yZGVyLWltYWdlLXNsaWNlOjQ5LjgwMzE1MCUgMTIuNTAwMDAwJSA0OS44MDMxNTAlIDEyLjUwMDAwMCUgZmlsbCFpbXBvcnRhbnQiKSkKICAgICAgICBhc3NlcnRUcnVlKGNzcy5jb250YWlucygiYm9yZGVyLWltYWdlLXdpZHRoOmF1dG8haW1wb3J0YW50IikpCiAgICAgICAgYXNzZXJ0VHJ1ZShjc3MuY29udGFpbnMoImJvcmRlci1pbWFnZS1vdXRzZXQ6OXB4IDE2cHggOXB4IDE2cHghaW1wb3J0YW50IikpCiAgICAgICAgYXNzZXJ0VHJ1ZShjc3MuY29udGFpbnMoInBhZGRpbmc6MCFpbXBvcnRhbnQiKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gcmV0YWluc0V4cGxpY2l0U3RyZXRjaFJlY3RhbmdsZXNBbmRVbmtub3duSW1hZ2VEaW1lbnNpb25zKCkgewogICAgICAgIHZhbCBydWxlID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIuaWh+WtlyIsIGFzc2V0ID0gImltYWdlIiwgaW1hZ2VXaWR0aCA9IDEwMCwgaW1hZ2VIZWlnaHQgPSAyMCwKICAgICAgICAgICAgc3R5bGVDc3NUZXh0ID0gImRpc3BsYXk6aW5saW5lO3BhZGRpbmc6NHB4IDEycHg7cmVlZGVuLWJhY2tncm91bmQtbmluZS1zbGljZTo0OSA5IDUxIDExOyIpCiAgICAgICAgdmFsIGNzcyA9IEhpZ2hsaWdodFN0eWxlLmNzcyhydWxlLCBIaWdobGlnaHRTdHlsZS5QYWxldHRlKCkpIHsgImFzc2V0LnBuZyIgfQogICAgICAgIGFzc2VydFRydWUoY3NzLmNvbnRhaW5zKCJib3JkZXItaW1hZ2Utc2xpY2U6NDUuMDAwMCUgNDkuMDAwMCUgNDUuMDAwMCUgNDkuMDAwMCUgZmlsbCFpbXBvcnRhbnQiKSkKICAgICAgICBhc3NlcnRUcnVlKGNzcy5jb250YWlucygiYm9yZGVyLWltYWdlLXdpZHRoOmF1dG8haW1wb3J0YW50IikpCiAgICAgICAgdmFsIHVua25vd24gPSBIaWdobGlnaHRTdHlsZS5jc3MocnVsZS5jb3B5KGltYWdlV2lkdGggPSAwLCBpbWFnZUhlaWdodCA9IDAsCiAgICAgICAgICAgIHN0eWxlQ3NzVGV4dCA9ICJkaXNwbGF5OmlubGluZTtwYWRkaW5nOjRweCAxMnB4OyIpLCBIaWdobGlnaHRTdHlsZS5QYWxldHRlKCkpIHsgImFzc2V0LnBuZyIgfQogICAgICAgIGFzc2VydFRydWUodW5rbm93bi5jb250YWlucygiYm9yZGVyLWltYWdlLXNsaWNlOjAgZmlsbCFpbXBvcnRhbnQiKSkKICAgICAgICBhc3NlcnRUcnVlKHVua25vd24uY29udGFpbnMoImJvcmRlci1pbWFnZS13aWR0aDowIWltcG9ydGFudCIpKQogICAgfQp9Cg==
+package io.legado.app.help.book.highlight
+
+import org.junit.Assert.*
+import org.junit.Test
+
+class HighlightImageCapsTest {
+    @Test fun unslicedInlineArtworkProtectsNarrowEdgesInsteadOfScalingTransparentMarginsWithLineWidth() {
+        val rule = HighlightRule(keyword = "文字", asset = "image", imageWidth = 960, imageHeight = 254,
+            styleCssText = "display:inline;padding:9px 16px;background-size:100% 100%;")
+        val css = HighlightStyle.css(rule, HighlightStyle.Palette()) { "asset.png" }
+        assertTrue(css.contains("border-image-slice:49.803150% 12.500000% 49.803150% 12.500000% fill!important"))
+        assertTrue(css.contains("border-image-width:auto!important"))
+        assertTrue(css.contains("border-image-outset:9px 16px 9px 16px!important"))
+        assertTrue(css.contains("padding:0!important"))
+    }
+
+    @Test fun retainsExplicitStretchRectanglesAndUnknownImageDimensions() {
+        val rule = HighlightRule(keyword = "文字", asset = "image", imageWidth = 100, imageHeight = 20,
+            styleCssText = "display:inline;padding:4px 12px;reeden-background-nine-slice:49 9 51 11;")
+        val css = HighlightStyle.css(rule, HighlightStyle.Palette()) { "asset.png" }
+        assertTrue(css.contains("border-image-slice:45.0000% 49.0000% 45.0000% 49.0000% fill!important"))
+        assertTrue(css.contains("border-image-width:auto!important"))
+        val unknown = HighlightStyle.css(rule.copy(imageWidth = 0, imageHeight = 0,
+            styleCssText = "display:inline;padding:4px 12px;"), HighlightStyle.Palette()) { "asset.png" }
+        assertTrue(unknown.contains("border-image-slice:0 fill!important"))
+        assertTrue(unknown.contains("border-image-width:0!important"))
+    }
+}

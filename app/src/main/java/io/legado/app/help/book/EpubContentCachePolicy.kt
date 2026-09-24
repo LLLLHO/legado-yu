@@ -1,1 +1,30 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLkVwdWJGaWxlCgppbnRlcm5hbCBvYmplY3QgRXB1YkNvbnRlbnRDYWNoZVBvbGljeSB7CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTE9DQUxfQ09OVEVOVF9GQUlMVVJFX1BSRUZJWCA9ICLojrflj5bmnKzlnLDkuabnsY3lhoXlrrnlpLHotKUiCiAgICBwcml2YXRlIGNvbnN0IHZhbCBMRUdBQ1lfVEVYVF9XUkFQUEVSID0gIjx1c2VodG1sIgoKICAgIGZ1biBpc0ZhaWx1cmVQYXlsb2FkKGlzRXB1YjogQm9vbGVhbiwgY29udGVudDogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGlzRXB1YiAmJiBjb250ZW50LnRyaW1TdGFydCgpLnN0YXJ0c1dpdGgoTE9DQUxfQ09OVEVOVF9GQUlMVVJFX1BSRUZJWCkKICAgIH0KCiAgICBmdW4gbmVlZHNSZW5kZXJlclJlZnJlc2goCiAgICAgICAgaXNFcHViOiBCb29sZWFuLAogICAgICAgIGFkYXB0U3BlY2lhbFN0eWxlOiBCb29sZWFuLAogICAgICAgIHVzZUVwdWJDb3JlOiBCb29sZWFuLAogICAgICAgIGNvbnRlbnQ6IFN0cmluZwogICAgKTogQm9vbGVhbiB7CiAgICAgICAgaWYgKCFpc0VwdWIgfHwgIWFkYXB0U3BlY2lhbFN0eWxlKSByZXR1cm4gZmFsc2UKICAgICAgICByZXR1cm4gaWYgKHVzZUVwdWJDb3JlKSB7CiAgICAgICAgICAgICFjb250ZW50LmNvbnRhaW5zKEVwdWJGaWxlLk5BVElWRV9DT05URU5UX0ZMQUcpIHx8CiAgICAgICAgICAgICAgICAhY29udGVudC5jb250YWlucyhFcHViRmlsZS5OQVRJVkVfTEFZT1VUX0ZMQUcpIHx8CiAgICAgICAgICAgICAgICAhY29udGVudC5jb250YWlucyhFcHViRmlsZS5OQVRJVkVfQ09OVEVOVF9WRVJTSU9OX0ZMQUcpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgY29udGVudC5jb250YWlucyhFcHViRmlsZS5OQVRJVkVfQ09OVEVOVF9GTEFHKSB8fAogICAgICAgICAgICAgICAgY29udGVudC50cmltU3RhcnQoKS5zdGFydHNXaXRoKExFR0FDWV9URVhUX1dSQVBQRVIsIGlnbm9yZUNhc2UgPSB0cnVlKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.help.book
+
+import io.legado.app.model.localBook.EpubFile
+
+internal object EpubContentCachePolicy {
+
+    private const val LOCAL_CONTENT_FAILURE_PREFIX = "获取本地书籍内容失败"
+    private const val LEGACY_TEXT_WRAPPER = "<usehtml"
+
+    fun isFailurePayload(isEpub: Boolean, content: String): Boolean {
+        return isEpub && content.trimStart().startsWith(LOCAL_CONTENT_FAILURE_PREFIX)
+    }
+
+    fun needsRendererRefresh(
+        isEpub: Boolean,
+        adaptSpecialStyle: Boolean,
+        useEpubCore: Boolean,
+        content: String
+    ): Boolean {
+        if (!isEpub || !adaptSpecialStyle) return false
+        return if (useEpubCore) {
+            !content.contains(EpubFile.NATIVE_CONTENT_FLAG) ||
+                !content.contains(EpubFile.NATIVE_LAYOUT_FLAG) ||
+                !content.contains(EpubFile.NATIVE_CONTENT_VERSION_FLAG)
+        } else {
+            content.contains(EpubFile.NATIVE_CONTENT_FLAG) ||
+                content.trimStart().startsWith(LEGACY_TEXT_WRAPPER, ignoreCase = true)
+        }
+    }
+}

@@ -1,1 +1,57 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbGFibGUKaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbk9iamVjdAppbXBvcnQga290bGlueC5wYXJjZWxpemUuUGFyY2VsaXplCmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0CgovKioKICog5pyN5Yqh5ZmoCiAqLwpAUGFyY2VsaXplCkBFbnRpdHkodGFibGVOYW1lID0gInNlcnZlcnMiKQpkYXRhIGNsYXNzIFNlcnZlcigKICAgIEBQcmltYXJ5S2V5CiAgICB2YXIgaWQ6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKICAgIHZhciBuYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhciB0eXBlOiBUWVBFID0gVFlQRS5XRUJEQVYsCiAgICB2YXIgY29uZmlnOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhciBzb3J0TnVtYmVyOiBJbnQgPSAwCikgOiBQYXJjZWxhYmxlIHsKCiAgICBlbnVtIGNsYXNzIFRZUEUgewogICAgICAgIFdFQkRBVgogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBoYXNoQ29kZSgpOiBJbnQgewogICAgICAgIHJldHVybiBpZC5oYXNoQ29kZSgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGVxdWFscyhvdGhlcjogQW55Pyk6IEJvb2xlYW4gewogICAgICAgIGlmIChvdGhlciBpcyBTZXJ2ZXIpIHsKICAgICAgICAgICAgcmV0dXJuIGlkID09IG90aGVyLmlkCiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZQogICAgfQoKICAgIGZ1biBnZXRDb25maWdKc29uT2JqZWN0KCk6IEpTT05PYmplY3Q/IHsKICAgICAgICB2YWwganNvbiA9IGNvbmZpZwogICAgICAgIGpzb24gPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gSlNPTk9iamVjdChqc29uKQogICAgfQoKICAgIGZ1biBnZXRXZWJEYXZDb25maWcoKTogV2ViRGF2Q29uZmlnPyB7CiAgICAgICAgcmV0dXJuIGlmICh0eXBlID09IFRZUEUuV0VCREFWKSBHU09OLmZyb21Kc29uT2JqZWN0PFdlYkRhdkNvbmZpZz4oY29uZmlnKS5nZXRPck51bGwoKSBlbHNlIG51bGwKICAgIH0KCiAgICBAUGFyY2VsaXplCiAgICBkYXRhIGNsYXNzIFdlYkRhdkNvbmZpZygKICAgICAgICB2YXIgdXJsOiBTdHJpbmcsCiAgICAgICAgdmFyIHVzZXJuYW1lOiBTdHJpbmcsCiAgICAgICAgdmFyIHBhc3N3b3JkOiBTdHJpbmcKICAgICkgOiBQYXJjZWxhYmxlCgp9
+package io.legado.app.data.entities
+
+import android.os.Parcelable
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import kotlinx.parcelize.Parcelize
+import org.json.JSONObject
+
+/**
+ * 服务器
+ */
+@Parcelize
+@Entity(tableName = "servers")
+data class Server(
+    @PrimaryKey
+    var id: Long = System.currentTimeMillis(),
+    var name: String = "",
+    var type: TYPE = TYPE.WEBDAV,
+    var config: String? = null,
+    var sortNumber: Int = 0
+) : Parcelable {
+
+    enum class TYPE {
+        WEBDAV
+    }
+
+    override fun hashCode(): Int {
+        return id.hashCode()
+    }
+
+    override fun equals(other: Any?): Boolean {
+        if (other is Server) {
+            return id == other.id
+        }
+        return false
+    }
+
+    fun getConfigJsonObject(): JSONObject? {
+        val json = config
+        json ?: return null
+        return JSONObject(json)
+    }
+
+    fun getWebDavConfig(): WebDavConfig? {
+        return if (type == TYPE.WEBDAV) GSON.fromJsonObject<WebDavConfig>(config).getOrNull() else null
+    }
+
+    @Parcelize
+    data class WebDavConfig(
+        var url: String,
+        var username: String,
+        var password: String
+    ) : Parcelable
+
+}

@@ -1,1 +1,94 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgSW1hZ2VTb3VyY2VPcHRpb25zVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBuZXN0ZWRSZXF1ZXN0T3B0aW9uc0RvTm90SGlkZVRoZUNsaWNrT3JEYXRhUGF5bG9hZEJvdW5kYXJ5KCkgewogICAgICAgIHZhbCBwYXJzZWQgPSBJbWFnZVNvdXJjZU9wdGlvbnMucGFyc2UoImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxBQUFBLHtcImhlYWRlcnNcIjp7XCJSZWZlcmVyXCI6XCJodHRwczovL2Jvb2svXCJ9LFwiY2xpY2tcIjpcInNvdXJjZSgpXCIsXCJyZXRyeVwiOjJ9IikhIQogICAgICAgIGFzc2VydEVxdWFscygiZGF0YTppbWFnZS9wbmc7YmFzZTY0LEFBQUEiLCBwYXJzZWQuc291cmNlKQogICAgICAgIGFzc2VydEVxdWFscygic291cmNlKCkiLCBwYXJzZWQuY2xpY2spCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJ7XCJSZWZlcmVyXCI6XCJodHRwczovL2Jvb2svXCJ9IiwgcGFyc2VkLm9wdGlvbigiaGVhZGVycyIpKQogICAgICAgIGFzc2VydEVxdWFscygiMiIsIHBhcnNlZC5vcHRpb24oInJldHJ5IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBwYXJzZXNDbGlja0FuZFByZXNlbnRhdGlvbk9wdGlvbnMoKSB7CiAgICAgICAgdmFsIHBhcnNlZCA9IEltYWdlU291cmNlT3B0aW9ucy5wYXJzZSgKICAgICAgICAgICAgImh0dHBzOi8vZXhhbXBsZS5jb20vaW1hZ2UucG5nLHtcImNsaWNrXCI6XCJqYXZhLnRvYXN0KCdvaycpXCIsXCJ3aWR0aFwiOlwiNTAlXCIsXCJzdHlsZVwiOlwiY2VudGVyXCJ9IgogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJodHRwczovL2V4YW1wbGUuY29tL2ltYWdlLnBuZyIsIHBhcnNlZD8uc291cmNlKQogICAgICAgIGFzc2VydEVxdWFscygiamF2YS50b2FzdCgnb2snKSIsIHBhcnNlZD8uY2xpY2spCiAgICAgICAgYXNzZXJ0RXF1YWxzKCI1MCUiLCBwYXJzZWQ/LndpZHRoKQogICAgICAgIGFzc2VydEVxdWFscygiY2VudGVyIiwgcGFyc2VkPy5zdHlsZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGFjY2VwdHNMZWdhY3lTaW5nbGVRdW90ZWRBbmRIdG1sRXNjYXBlZE9wdGlvbnMoKSB7CiAgICAgICAgdmFsIHBhcnNlZCA9IEltYWdlU291cmNlT3B0aW9ucy5wYXJzZSgKICAgICAgICAgICAgImh0dHBzOi8vZXhhbXBsZS5jb20vaW1hZ2UucG5nLCYjMTIzOyZxdW90O09uQ2xpY2smcXVvdDs6JnF1b3Q7amF2YS50b2FzdCgnYSxiJykmcXVvdDsmIzEyNTsiCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRFcXVhbHMoImphdmEudG9hc3QoJ2EsYicpIiwgcGFyc2VkPy5jbGljaykKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgICJqYXZhLnRvYXN0KFwic2luZ2xlXCIpIiwKICAgICAgICAgICAgSW1hZ2VTb3VyY2VPcHRpb25zLmNsaWNrKCJodHRwczovL2V4YW1wbGUuY29tL2ltYWdlLnBuZyx7J2NsaWNrJzonamF2YS50b2FzdChcInNpbmdsZVwiKSd9IikKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBrZWVwc0RhdGFTdmdQYXlsb2FkU2VwYXJhdGVGcm9tT3B0aW9ucygpIHsKICAgICAgICB2YWwgcGFyc2VkID0gSW1hZ2VTb3VyY2VPcHRpb25zLnBhcnNlKAogICAgICAgICAgICAiZGF0YTppbWFnZS9zdmcreG1sO2Jhc2U2NCxQSE4yWnk4Kyx7XCJjbGlja1wiOlwiamF2YS50b2FzdCgnc3ZnJylcIn0iCiAgICAgICAgKQoKICAgICAgICBhc3NlcnRFcXVhbHMoImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5OCsiLCBwYXJzZWQ/LnNvdXJjZSkKICAgICAgICBhc3NlcnRFcXVhbHMoImphdmEudG9hc3QoJ3N2ZycpIiwgcGFyc2VkPy5jbGljaykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGFjY2VwdHNPcHRpb25zRXNjYXBlZEZvckFuSHRtbEF0dHJpYnV0ZSgpIHsKICAgICAgICB2YWwgcGFyc2VkID0gSW1hZ2VTb3VyY2VPcHRpb25zLnBhcnNlKAogICAgICAgICAgICAiaHR0cHM6Ly9leGFtcGxlLmNvbS9pbWFnZS5wbmcse1xcXCJjbGlja1xcXCI6XFxcImphdmEudG9hc3QoJ29rJylcXFwiLFxcXCJ3aWR0aFxcXCI6XFxcIjUwJVxcXCJ9IgogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJqYXZhLnRvYXN0KCdvaycpIiwgcGFyc2VkPy5jbGljaykKICAgICAgICBhc3NlcnRFcXVhbHMoIjUwJSIsIHBhcnNlZD8ud2lkdGgpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBwcmVzZXJ2ZXNFc2NhcGVkUXVvdGVzSW5zaWRlQW5Fc2NhcGVkT3B0aW9uVmFsdWUoKSB7CiAgICAgICAgdmFsIHBhcnNlZCA9IEltYWdlU291cmNlT3B0aW9ucy5wYXJzZSgKICAgICAgICAgICAgImh0dHBzOi8vZXhhbXBsZS5jb20vaW1hZ2UucG5nLHtcXFwiY2xpY2tcXFwiOlxcXCJqYXZhLnRvYXN0KFxcXFxcXFwib2tcXFxcXFxcIilcXFwifSIKICAgICAgICApCgogICAgICAgIGFzc2VydEVxdWFscygiamF2YS50b2FzdChcIm9rXCIpIiwgcGFyc2VkPy5jbGljaykKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHByZXNlcnZlc1VybHNXaXRob3V0VmFsaWRPcHRpb25zKCkgewogICAgICAgIHZhbCByYXcgPSAiaHR0cHM6Ly9leGFtcGxlLmNvbS9pbWFnZS5wbmcsbm90LWpzb24iCgogICAgICAgIGFzc2VydEVxdWFscyhyYXcsIEltYWdlU291cmNlT3B0aW9ucy5wYXJzZShyYXcpPy5zb3VyY2UpCiAgICAgICAgYXNzZXJ0TnVsbChJbWFnZVNvdXJjZU9wdGlvbnMuY2xpY2socmF3KSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHByZXNlcnZlc0ltYWdlUGF5bG9hZEFuZFVzZXNUaGVMYXN0VmFsaWRPcHRpb25TdWZmaXgoKSB7CiAgICAgICAgdmFsIHN2ZyA9ICJkYXRhOmltYWdlL3N2Zyt4bWwsPHN2ZyBkYXRhLW5vdGU9Jyx7bm90LW9wdGlvbnN9Jz4mYW1wOzwvc3ZnPiIKICAgICAgICB2YWwgcmF3ID0gIiRzdmcseyZxdW90O2NsaWNrJnF1b3Q7OiZxdW90O2phdmEudG9hc3QoJ29rJykmcXVvdDt9IgoKICAgICAgICB2YWwgcGFyc2VkID0gSW1hZ2VTb3VyY2VPcHRpb25zLnBhcnNlKHJhdykKCiAgICAgICAgYXNzZXJ0RXF1YWxzKHN2ZywgcGFyc2VkPy5zb3VyY2UpCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJqYXZhLnRvYXN0KCdvaycpIiwgcGFyc2VkPy5jbGljaykKICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgICJodHRwczovL2V4YW1wbGUuY29tL2ltYWdlLnN2Zz9sYWJlbD1hJmFtcDtiIiwKICAgICAgICAgICAgSW1hZ2VTb3VyY2VPcHRpb25zLnBhcnNlKCJodHRwczovL2V4YW1wbGUuY29tL2ltYWdlLnN2Zz9sYWJlbD1hJmFtcDtiIik/LnNvdXJjZQogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.help
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class ImageSourceOptionsTest {
+
+    @Test
+    fun nestedRequestOptionsDoNotHideTheClickOrDataPayloadBoundary() {
+        val parsed = ImageSourceOptions.parse("data:image/png;base64,AAAA,{\"headers\":{\"Referer\":\"https://book/\"},\"click\":\"source()\",\"retry\":2}")!!
+        assertEquals("data:image/png;base64,AAAA", parsed.source)
+        assertEquals("source()", parsed.click)
+        assertEquals("{\"Referer\":\"https://book/\"}", parsed.option("headers"))
+        assertEquals("2", parsed.option("retry"))
+    }
+
+    @Test
+    fun parsesClickAndPresentationOptions() {
+        val parsed = ImageSourceOptions.parse(
+            "https://example.com/image.png,{\"click\":\"java.toast('ok')\",\"width\":\"50%\",\"style\":\"center\"}"
+        )
+
+        assertEquals("https://example.com/image.png", parsed?.source)
+        assertEquals("java.toast('ok')", parsed?.click)
+        assertEquals("50%", parsed?.width)
+        assertEquals("center", parsed?.style)
+    }
+
+    @Test
+    fun acceptsLegacySingleQuotedAndHtmlEscapedOptions() {
+        val parsed = ImageSourceOptions.parse(
+            "https://example.com/image.png,&#123;&quot;OnClick&quot;:&quot;java.toast('a,b')&quot;&#125;"
+        )
+
+        assertEquals("java.toast('a,b')", parsed?.click)
+        assertEquals(
+            "java.toast(\"single\")",
+            ImageSourceOptions.click("https://example.com/image.png,{'click':'java.toast(\"single\")'}")
+        )
+    }
+
+    @Test
+    fun keepsDataSvgPayloadSeparateFromOptions() {
+        val parsed = ImageSourceOptions.parse(
+            "data:image/svg+xml;base64,PHN2Zy8+,{\"click\":\"java.toast('svg')\"}"
+        )
+
+        assertEquals("data:image/svg+xml;base64,PHN2Zy8+", parsed?.source)
+        assertEquals("java.toast('svg')", parsed?.click)
+    }
+
+    @Test
+    fun acceptsOptionsEscapedForAnHtmlAttribute() {
+        val parsed = ImageSourceOptions.parse(
+            "https://example.com/image.png,{\\\"click\\\":\\\"java.toast('ok')\\\",\\\"width\\\":\\\"50%\\\"}"
+        )
+
+        assertEquals("java.toast('ok')", parsed?.click)
+        assertEquals("50%", parsed?.width)
+    }
+
+    @Test
+    fun preservesEscapedQuotesInsideAnEscapedOptionValue() {
+        val parsed = ImageSourceOptions.parse(
+            "https://example.com/image.png,{\\\"click\\\":\\\"java.toast(\\\\\\\"ok\\\\\\\")\\\"}"
+        )
+
+        assertEquals("java.toast(\"ok\")", parsed?.click)
+    }
+
+    @Test
+    fun preservesUrlsWithoutValidOptions() {
+        val raw = "https://example.com/image.png,not-json"
+
+        assertEquals(raw, ImageSourceOptions.parse(raw)?.source)
+        assertNull(ImageSourceOptions.click(raw))
+    }
+
+    @Test
+    fun preservesImagePayloadAndUsesTheLastValidOptionSuffix() {
+        val svg = "data:image/svg+xml,<svg data-note=',{not-options}'>&amp;</svg>"
+        val raw = "$svg,{&quot;click&quot;:&quot;java.toast('ok')&quot;}"
+
+        val parsed = ImageSourceOptions.parse(raw)
+
+        assertEquals(svg, parsed?.source)
+        assertEquals("java.toast('ok')", parsed?.click)
+        assertEquals(
+            "https://example.com/image.svg?label=a&amp;b",
+            ImageSourceOptions.parse("https://example.com/image.svg?label=a&amp;b")?.source
+        )
+    }
+}

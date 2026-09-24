@@ -1,1 +1,38 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBFZGl0aW5nIEVsZW1lbnRzIE1vZHVsZSAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1lZGl0LTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDA1IFczQyAoTUlULCBFUkNJTSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLWVkaXQtMS5tb2QsdiAxLjEgMjAxMC8wNy8yOSAxMzo0Mjo0NyBiZXJ0YWlscyBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VMRU1FTlRTIFhIVE1MIEVkaXRpbmcgTWFya3VwIDEuMC8vRU4iCiAgICAgICAgICAgU1lTVEVNICJodHRwOi8vd3d3LnczLm9yZy9NYXJrVXAvRFREL3hodG1sLWVkaXQtMS5tb2QiCgogICAgICAgICBSZXZpc2lvbnM6CiAgICAgICAgIChub25lKQogICAgICAgICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tIEVkaXRpbmcgRWxlbWVudHMKCiAgICAgICAgICAgIGlucywgZGVsCgogICAgICAgICBUaGlzIG1vZHVsZSBkZWNsYXJlcyBlbGVtZW50IHR5cGVzIGFuZCBhdHRyaWJ1dGVzIHVzZWQgdG8gaW5kaWNhdGUKICAgICAgICAgaW5zZXJ0ZWQgYW5kIGRlbGV0ZWQgY29udGVudCB3aGlsZSBlZGl0aW5nIGEgZG9jdW1lbnQuCiAgICAtLT4KCiAgICA8IS0tIGluczogSW5zZXJ0ZWQgVGV4dCAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IUVOVElUWSAlIGlucy5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVpbnMuZWxlbWVudDtbPCFFTlRJVFkgJSBpbnMuY29udGVudCIoICNQQ0RBVEEgfCAlRmxvdy5taXg7ICkqIj48IUVOVElUWSAlIGlucy5xbmFtZSAgImlucyIgPjwhRUxFTUVOVCAlaW5zLnFuYW1lOyAgJWlucy5jb250ZW50OyA+PCEtLSBlbmQgb2YgaW5zLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBpbnMuYXR0bGlzdCAgIklOQ0xVREUiID48IVslaW5zLmF0dGxpc3Q7WzwhQVRUTElTVCAlaW5zLnFuYW1lOyVDb21tb24uYXR0cmliO2NpdGUgICAgICAgICAlVVJJLmRhdGF0eXBlOyAgICAgICAgICAgI0lNUExJRURkYXRldGltZSAgICAgJURhdGV0aW1lLmRhdGF0eXBlOyAgICAgICNJTVBMSUVEPjwhLS0gZW5kIG9mIGlucy5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gZGVsOiBEZWxldGVkIFRleHQgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgZGVsLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJWRlbC5lbGVtZW50O1s8IUVOVElUWSAlIGRlbC5jb250ZW50IiggI1BDREFUQSB8ICVGbG93Lm1peDsgKSoiPjwhRU5USVRZICUgZGVsLnFuYW1lICAiZGVsIiA+PCFFTEVNRU5UICVkZWwucW5hbWU7ICAlZGVsLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBkZWwuZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIGRlbC5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVkZWwuYXR0bGlzdDtbPCFBVFRMSVNUICVkZWwucW5hbWU7JUNvbW1vbi5hdHRyaWI7Y2l0ZSAgICAgICAgICVVUkkuZGF0YXR5cGU7ICAgICAgICAgICAjSU1QTElFRGRhdGV0aW1lICAgICAlRGF0ZXRpbWUuZGF0YXR5cGU7ICAgICAgI0lNUExJRUQ+PCEtLSBlbmQgb2YgZGVsLmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtZWRpdC0xLm1vZCAtLT4K
+<!-- ...................................................................... -->
+    <!-- XHTML Editing Elements Module  ....................................... -->
+    <!-- file: xhtml-edit-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-edit-1.mod,v 1.1 2010/07/29 13:42:47 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Editing Markup 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-edit-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Editing Elements
+
+            ins, del
+
+         This module declares element types and attributes used to indicate
+         inserted and deleted content while editing a document.
+    -->
+
+    <!-- ins: Inserted Text  ............................... -->
+
+    <!ENTITY % ins.element  "INCLUDE" ><![%ins.element;[<!ENTITY % ins.content"( #PCDATA | %Flow.mix; )*"><!ENTITY % ins.qname  "ins" ><!ELEMENT %ins.qname;  %ins.content; ><!-- end of ins.element -->]]>
+
+    <!ENTITY % ins.attlist  "INCLUDE" ><![%ins.attlist;[<!ATTLIST %ins.qname;%Common.attrib;cite         %URI.datatype;           #IMPLIEDdatetime     %Datetime.datatype;      #IMPLIED><!-- end of ins.attlist -->]]>
+
+    <!-- del: Deleted Text  ................................ -->
+
+    <!ENTITY % del.element  "INCLUDE" ><![%del.element;[<!ENTITY % del.content"( #PCDATA | %Flow.mix; )*"><!ENTITY % del.qname  "del" ><!ELEMENT %del.qname;  %del.content; ><!-- end of del.element -->]]>
+
+    <!ENTITY % del.attlist  "INCLUDE" ><![%del.attlist;[<!ATTLIST %del.qname;%Common.attrib;cite         %URI.datatype;           #IMPLIEDdatetime     %Datetime.datatype;      #IMPLIED><!-- end of del.attlist -->]]>
+
+    <!-- end of xhtml-edit-1.mod -->

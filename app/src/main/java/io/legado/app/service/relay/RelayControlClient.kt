@@ -1,1 +1,158 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UucmVsYXkKCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmRucy5EbnNTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuZG5zLndpdGhEbnNTY29wZQppbXBvcnQgb2todHRwMy5NZWRpYVR5cGUuQ29tcGFuaW9uLnRvTWVkaWFUeXBlCmltcG9ydCBva2h0dHAzLk9rSHR0cENsaWVudAppbXBvcnQgb2todHRwMy5SZXF1ZXN0CmltcG9ydCBva2h0dHAzLlJlcXVlc3RCb2R5LkNvbXBhbmlvbi50b1JlcXVlc3RCb2R5CmltcG9ydCBva2h0dHAzLkh0dHBVcmwuQ29tcGFuaW9uLnRvSHR0cFVybE9yTnVsbAppbXBvcnQgb2tpby5CdWZmZXIKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LlRpbWVVbml0CgppbnRlcm5hbCBkYXRhIGNsYXNzIFJlbGF5U2hhcmVSZXN1bHQoCiAgICB2YWwgaWQ6IFN0cmluZywKICAgIHZhbCBzaGFyZVVybDogU3RyaW5nLAogICAgdmFsIGV4cGlyZXNBdDogTG9uZywKICAgIHZhbCBhbGxvd1Byb2dyZXNzOiBCb29sZWFuID0gZmFsc2UsCiAgICB2YWwgcGVybWFuZW50OiBCb29sZWFuID0gZmFsc2UKKQoKaW50ZXJuYWwgY2xhc3MgUmVsYXlDb250cm9sQ2xpZW50KAogICAgcHJpdmF0ZSB2YWwgY29uZmlnOiBSZWxheUNvbmZpZywKICAgIHByaXZhdGUgdmFsIGNsaWVudDogT2tIdHRwQ2xpZW50ID0gT2tIdHRwQ2xpZW50LkJ1aWxkZXIoKQogICAgICAgIC53aXRoRG5zU2NvcGUoRG5zU2NvcGUuUkVMQVkpCiAgICAgICAgLmNvbm5lY3RUaW1lb3V0KDE1LCBUaW1lVW5pdC5TRUNPTkRTKQogICAgICAgIC5yZWFkVGltZW91dCgyMCwgVGltZVVuaXQuU0VDT05EUykKICAgICAgICAud3JpdGVUaW1lb3V0KDE1LCBUaW1lVW5pdC5TRUNPTkRTKQogICAgICAgIC5yZXRyeU9uQ29ubmVjdGlvbkZhaWx1cmUoZmFsc2UpCiAgICAgICAgLmJ1aWxkKCkKKSB7CiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfUkVTUE9OU0VfQllURVMgPSA2NCAqIDEwMjRMCiAgICAgICAgcHJpdmF0ZSB2YWwgSlNPTiA9ICJhcHBsaWNhdGlvbi9qc29uOyBjaGFyc2V0PXV0Zi04Ii50b01lZGlhVHlwZSgpCiAgICB9CgogICAgZnVuIHByb3Zpc2lvbihhZG1pblRva2VuOiBDaGFyQXJyYXkpOiBTdHJpbmcgewogICAgICAgIHJlcXVpcmUoYWRtaW5Ub2tlbi5zaXplID49IDMyKSB7ICJEZXBsb3ltZW50IHRva2VuIG11c3QgY29udGFpbiBhdCBsZWFzdCAzMiBjaGFyYWN0ZXJzIiB9CiAgICAgICAgdmFsIHRva2VuID0gU3RyaW5nKGFkbWluVG9rZW4pCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIGJvZHlCeXRlcyA9IEdTT04udG9Kc29uKAogICAgICAgICAgICAgICAgbWFwT2YoImRldmljZVZlcmlmaWVyIiB0byBSZWxheUF1dGhlbnRpY2F0b3IuZGV2aWNlVmVyaWZpZXIoY29uZmlnLmlkZW50aXR5KSkKICAgICAgICAgICAgKS50b0J5dGVBcnJheShDaGFyc2V0cy5VVEZfOCkKICAgICAgICAgICAgdmFsIHVybCA9IGNvbmZpZy53b3JrZXJVcmwubmV3QnVpbGRlcigpCiAgICAgICAgICAgICAgICAuYWRkUGF0aFNlZ21lbnRzKCJ2MS9hZG1pbi9kZXZpY2VzIikKICAgICAgICAgICAgICAgIC5hZGRQYXRoU2VnbWVudChjb25maWcuaWRlbnRpdHkuZGV2aWNlSWQpCiAgICAgICAgICAgICAgICAuYnVpbGQoKQogICAgICAgICAgICB2YWwgcmVxdWVzdCA9IFJlcXVlc3QuQnVpbGRlcigpCiAgICAgICAgICAgICAgICAudXJsKHVybCkKICAgICAgICAgICAgICAgIC5wdXQoYm9keUJ5dGVzLnRvUmVxdWVzdEJvZHkoSlNPTikpCiAgICAgICAgICAgICAgICAuaGVhZGVyKCJBdXRob3JpemF0aW9uIiwgIkJlYXJlciAkdG9rZW4iKQogICAgICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICAgICAgdmFsIHJlc3BvbnNlID0gR1NPTi5mcm9tSnNvbihleGVjdXRlKHJlcXVlc3QpLCBQcm92aXNpb25SZXN1bHQ6OmNsYXNzLmphdmEpCiAgICAgICAgICAgIHJlcXVpcmUocmVzcG9uc2UuZGV2aWNlSWQgPT0gY29uZmlnLmlkZW50aXR5LmRldmljZUlkKQogICAgICAgICAgICB2YWwgcGFydHMgPSByZXNwb25zZS5kZXZpY2VIYW5kbGUuc3BsaXQoJy4nKQogICAgICAgICAgICByZXR1cm4gcmVzcG9uc2UuZGV2aWNlSGFuZGxlLnRha2VJZiB7CiAgICAgICAgICAgICAgICBwYXJ0cy5zaXplID09IDIgJiYgcGFydHNbMF0gPT0gY29uZmlnLmlkZW50aXR5LmRldmljZUlkICYmCiAgICAgICAgICAgICAgICAgICAgcGFydHNbMV0ubWF0Y2hlcyhSZWdleCgiXltBLVphLXowLTlfLV17MjJ9JCIpKQogICAgICAgICAgICB9ID86IHRocm93IElPRXhjZXB0aW9uKCJXb3JrZXIgcmV0dXJuZWQgYW4gaW52YWxpZCBkZXZpY2UgaGFuZGxlIikKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBhZG1pblRva2VuLmZpbGwoJ1x1MDAwMCcpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBjcmVhdGVSZWFkU2hhcmUoCiAgICAgICAgZXhwaXJlc0luU2Vjb25kczogSW50ID0gNyAqIDI0ICogNjAgKiA2MCwKICAgICAgICBwZXJtYW5lbnQ6IEJvb2xlYW4gPSBmYWxzZSwKICAgICAgICBhbGxvd1Byb2dyZXNzOiBCb29sZWFuID0gZmFsc2UKICAgICk6IFJlbGF5U2hhcmVSZXN1bHQgewogICAgICAgIHJlcXVpcmUocGVybWFuZW50IHx8IGV4cGlyZXNJblNlY29uZHMgaW4gNjAuLjJfNTkyXzAwMCkKICAgICAgICB2YWwgcGF0aCA9ICIvdjEvZGV2aWNlL3NoYXJlIgogICAgICAgIHZhbCBib2R5Qnl0ZXMgPSBHU09OLnRvSnNvbigKICAgICAgICAgICAgbWFwT2YoCiAgICAgICAgICAgICAgICAic2NvcGUiIHRvICJyZWFkIiwKICAgICAgICAgICAgICAgICJleHBpcmVzSW5TZWNvbmRzIiB0byBleHBpcmVzSW5TZWNvbmRzLAogICAgICAgICAgICAgICAgInBlcm1hbmVudCIgdG8gcGVybWFuZW50LAogICAgICAgICAgICAgICAgImFsbG93UHJvZ3Jlc3MiIHRvIGFsbG93UHJvZ3Jlc3MKICAgICAgICAgICAgKQogICAgICAgICkudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpCiAgICAgICAgdmFsIHByb29mID0gUmVsYXlBdXRoZW50aWNhdG9yLmNyZWF0ZUNvbnRyb2xQcm9vZihjb25maWcuaWRlbnRpdHksICJQT1NUIiwgcGF0aCwgYm9keUJ5dGVzKQogICAgICAgIHZhbCByZXF1ZXN0ID0gUmVxdWVzdC5CdWlsZGVyKCkKICAgICAgICAgICAgLnVybChjb25maWcud29ya2VyVXJsLm5ld0J1aWxkZXIoKS5hZGRQYXRoU2VnbWVudHMoInYxL2RldmljZS9zaGFyZSIpLmJ1aWxkKCkpCiAgICAgICAgICAgIC5wb3N0KGJvZHlCeXRlcy50b1JlcXVlc3RCb2R5KEpTT04pKQogICAgICAgICAgICAuc2lnbmVkKHByb29mKQogICAgICAgICAgICAuYnVpbGQoKQogICAgICAgIHZhbCByZXNwb25zZSA9IGV4ZWN1dGUocmVxdWVzdCkKICAgICAgICB2YWwgcGFyc2VkID0gR1NPTi5mcm9tSnNvbihyZXNwb25zZSwgUmVsYXlTaGFyZVJlc3VsdDo6Y2xhc3MuamF2YSkKICAgICAgICB2YWwgc2hhcmVVcmwgPSBwYXJzZWQuc2hhcmVVcmwudG9IdHRwVXJsT3JOdWxsKCkKICAgICAgICB2YWwgZXhwZWN0ZWRQYXRoID0gIi9kLyR7Y29uZmlnLnJlcXVpcmVEZXZpY2VIYW5kbGUoKX0vIgogICAgICAgIHZhbCB0b2tlbiA9IHNoYXJlVXJsPy5mcmFnbWVudD8ucmVtb3ZlUHJlZml4KCJ0b2tlbj0iKQogICAgICAgIHJlcXVpcmUoCiAgICAgICAgICAgIHBhcnNlZC5pZC5tYXRjaGVzKFJlZ2V4KCJeW0EtWmEtejAtOV8tXXsxNiw2NH0kIikpICYmCiAgICAgICAgICAgICAgICBzaGFyZVVybCAhPSBudWxsICYmIHNoYXJlVXJsLnNjaGVtZSA9PSAiaHR0cHMiICYmCiAgICAgICAgICAgICAgICBzaGFyZVVybC5ob3N0ID09IGNvbmZpZy53b3JrZXJVcmwuaG9zdCAmJiBzaGFyZVVybC5wb3J0ID09IGNvbmZpZy53b3JrZXJVcmwucG9ydCAmJgogICAgICAgICAgICAgICAgc2hhcmVVcmwuZW5jb2RlZFBhdGggPT0gZXhwZWN0ZWRQYXRoICYmIHNoYXJlVXJsLnF1ZXJ5ID09IG51bGwgJiYKICAgICAgICAgICAgICAgIHNoYXJlVXJsLnVzZXJuYW1lLmlzRW1wdHkoKSAmJiBzaGFyZVVybC5wYXNzd29yZC5pc0VtcHR5KCkgJiYKICAgICAgICAgICAgICAgIHNoYXJlVXJsLmZyYWdtZW50Py5zdGFydHNXaXRoKCJ0b2tlbj0iKSA9PSB0cnVlICYmCiAgICAgICAgICAgICAgICB0b2tlbj8ubWF0Y2hlcyhSZWdleCgiXltBLVphLXowLTlfLV17MTYsNjR9XFwuW0EtWmEtejAtOV8tXXsyNCw2NH0kIikpID09IHRydWUgJiYKICAgICAgICAgICAgICAgIHRva2VuPy5zdWJzdHJpbmdCZWZvcmUoJy4nKSA9PSBwYXJzZWQuaWQgJiYKICAgICAgICAgICAgICAgIHBhcnNlZC5leHBpcmVzQXQgPiBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSAvIDEwMDBMICYmCiAgICAgICAgICAgICAgICBwYXJzZWQucGVybWFuZW50ID09IHBlcm1hbmVudCAmJiBwYXJzZWQuYWxsb3dQcm9ncmVzcyA9PSBhbGxvd1Byb2dyZXNzCiAgICAgICAgKSB7CiAgICAgICAgICAgICJXb3JrZXIgcmV0dXJuZWQgYW4gaW52YWxpZCBzaGFyZSBsaW5rIgogICAgICAgIH0KICAgICAgICByZXR1cm4gcGFyc2VkCiAgICB9CgogICAgZnVuIHJldm9rZVNoYXJlKGlkOiBTdHJpbmcpIHsKICAgICAgICByZXF1aXJlKGlkLm1hdGNoZXMoUmVnZXgoIl5bQS1aYS16MC05Xy1dezE2LDY0fSQiKSkpIHsgIkludmFsaWQgc2hhcmUgaWQiIH0KICAgICAgICB2YWwgcGF0aCA9ICIvdjEvZGV2aWNlL3NoYXJlLyRpZCIKICAgICAgICB2YWwgcHJvb2YgPSBSZWxheUF1dGhlbnRpY2F0b3IuY3JlYXRlQ29udHJvbFByb29mKGNvbmZpZy5pZGVudGl0eSwgIkRFTEVURSIsIHBhdGgsIEJ5dGVBcnJheSgwKSkKICAgICAgICB2YWwgcmVxdWVzdCA9IFJlcXVlc3QuQnVpbGRlcigpCiAgICAgICAgICAgIC51cmwoY29uZmlnLndvcmtlclVybC5uZXdCdWlsZGVyKCkuYWRkUGF0aFNlZ21lbnRzKCJ2MS9kZXZpY2Uvc2hhcmUiKS5hZGRQYXRoU2VnbWVudChpZCkuYnVpbGQoKSkKICAgICAgICAgICAgLmRlbGV0ZSgpCiAgICAgICAgICAgIC5zaWduZWQocHJvb2YpCiAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgZXhlY3V0ZShyZXF1ZXN0KQogICAgfQoKICAgIGZ1biBjbG9zZSgpIHsKICAgICAgICBjb25maWcuaWRlbnRpdHkuc2VjcmV0LmZpbGwoMCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBSZXF1ZXN0LkJ1aWxkZXIuc2lnbmVkKHByb29mOiBSZWxheUF1dGhlbnRpY2F0b3IuQ29ubmVjdFByb29mKTogUmVxdWVzdC5CdWlsZGVyIHsKICAgICAgICByZXR1cm4gaGVhZGVyKCJ4LWxlZ2Fkby1kZXZpY2UtaWQiLCBjb25maWcuaWRlbnRpdHkuZGV2aWNlSWQpCiAgICAgICAgICAgIC5oZWFkZXIoIngtbGVnYWRvLWRldmljZS1oYW5kbGUiLCBjb25maWcucmVxdWlyZURldmljZUhhbmRsZSgpKQogICAgICAgICAgICAuaGVhZGVyKCJ4LWxlZ2Fkby10aW1lc3RhbXAiLCBwcm9vZi50aW1lc3RhbXApCiAgICAgICAgICAgIC5oZWFkZXIoIngtbGVnYWRvLW5vbmNlIiwgcHJvb2Yubm9uY2UpCiAgICAgICAgICAgIC5oZWFkZXIoIngtbGVnYWRvLXNpZ25hdHVyZSIsIHByb29mLnNpZ25hdHVyZSkKICAgIH0KCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgUHJvdmlzaW9uUmVzdWx0KHZhbCBkZXZpY2VJZDogU3RyaW5nID0gIiIsIHZhbCBkZXZpY2VIYW5kbGU6IFN0cmluZyA9ICIiKQoKICAgIHByaXZhdGUgZnVuIGV4ZWN1dGUocmVxdWVzdDogUmVxdWVzdCk6IFN0cmluZyB7CiAgICAgICAgY2xpZW50Lm5ld0NhbGwocmVxdWVzdCkuZXhlY3V0ZSgpLnVzZSB7IHJlc3BvbnNlIC0+CiAgICAgICAgICAgIHZhbCB0ZXh0ID0gcmVzcG9uc2UuYm9keT8ubGV0KDo6cmVhZEJvdW5kZWQpLm9yRW1wdHkoKQogICAgICAgICAgICBpZiAoIXJlc3BvbnNlLmlzU3VjY2Vzc2Z1bCkgewogICAgICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIldvcmtlciByZXF1ZXN0IGZhaWxlZCAoJHtyZXNwb25zZS5jb2RlfSkiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiB0ZXh0CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlYWRCb3VuZGVkKGJvZHk6IG9raHR0cDMuUmVzcG9uc2VCb2R5KTogU3RyaW5nIHsKICAgICAgICBpZiAoYm9keS5jb250ZW50TGVuZ3RoKCkgPiBNQVhfUkVTUE9OU0VfQllURVMpIHRocm93IElPRXhjZXB0aW9uKCJXb3JrZXIgcmVzcG9uc2UgaXMgdG9vIGxhcmdlIikKICAgICAgICB2YWwgYnVmZmVyID0gQnVmZmVyKCkKICAgICAgICB2YWwgc291cmNlID0gYm9keS5zb3VyY2UoKQogICAgICAgIHZhciB0b3RhbCA9IDBMCiAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgdmFsIHJlYWQgPSBzb3VyY2UucmVhZChidWZmZXIsIG1pbk9mKDggKiAxMDI0TCwgTUFYX1JFU1BPTlNFX0JZVEVTICsgMSAtIHRvdGFsKSkKICAgICAgICAgICAgaWYgKHJlYWQgPCAwKSBicmVhawogICAgICAgICAgICB0b3RhbCArPSByZWFkCiAgICAgICAgICAgIGlmICh0b3RhbCA+IE1BWF9SRVNQT05TRV9CWVRFUykgdGhyb3cgSU9FeGNlcHRpb24oIldvcmtlciByZXNwb25zZSBpcyB0b28gbGFyZ2UiKQogICAgICAgIH0KICAgICAgICByZXR1cm4gYnVmZmVyLnJlYWRTdHJpbmcoQ2hhcnNldHMuVVRGXzgpCiAgICB9Cn0K
+package io.legado.app.service.relay
+
+import io.legado.app.utils.GSON
+import io.legado.app.help.http.dns.DnsScope
+import io.legado.app.help.http.dns.withDnsScope
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.OkHttpClient
+import okhttp3.Request
+import okhttp3.RequestBody.Companion.toRequestBody
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import okio.Buffer
+import java.io.IOException
+import java.util.concurrent.TimeUnit
+
+internal data class RelayShareResult(
+    val id: String,
+    val shareUrl: String,
+    val expiresAt: Long,
+    val allowProgress: Boolean = false,
+    val permanent: Boolean = false
+)
+
+internal class RelayControlClient(
+    private val config: RelayConfig,
+    private val client: OkHttpClient = OkHttpClient.Builder()
+        .withDnsScope(DnsScope.RELAY)
+        .connectTimeout(15, TimeUnit.SECONDS)
+        .readTimeout(20, TimeUnit.SECONDS)
+        .writeTimeout(15, TimeUnit.SECONDS)
+        .retryOnConnectionFailure(false)
+        .build()
+) {
+    companion object {
+        private const val MAX_RESPONSE_BYTES = 64 * 1024L
+        private val JSON = "application/json; charset=utf-8".toMediaType()
+    }
+
+    fun provision(adminToken: CharArray): String {
+        require(adminToken.size >= 32) { "Deployment token must contain at least 32 characters" }
+        val token = String(adminToken)
+        try {
+            val bodyBytes = GSON.toJson(
+                mapOf("deviceVerifier" to RelayAuthenticator.deviceVerifier(config.identity))
+            ).toByteArray(Charsets.UTF_8)
+            val url = config.workerUrl.newBuilder()
+                .addPathSegments("v1/admin/devices")
+                .addPathSegment(config.identity.deviceId)
+                .build()
+            val request = Request.Builder()
+                .url(url)
+                .put(bodyBytes.toRequestBody(JSON))
+                .header("Authorization", "Bearer $token")
+                .build()
+            val response = GSON.fromJson(execute(request), ProvisionResult::class.java)
+            require(response.deviceId == config.identity.deviceId)
+            val parts = response.deviceHandle.split('.')
+            return response.deviceHandle.takeIf {
+                parts.size == 2 && parts[0] == config.identity.deviceId &&
+                    parts[1].matches(Regex("^[A-Za-z0-9_-]{22}$"))
+            } ?: throw IOException("Worker returned an invalid device handle")
+        } finally {
+            adminToken.fill('\u0000')
+        }
+    }
+
+    fun createReadShare(
+        expiresInSeconds: Int = 7 * 24 * 60 * 60,
+        permanent: Boolean = false,
+        allowProgress: Boolean = false
+    ): RelayShareResult {
+        require(permanent || expiresInSeconds in 60..2_592_000)
+        val path = "/v1/device/share"
+        val bodyBytes = GSON.toJson(
+            mapOf(
+                "scope" to "read",
+                "expiresInSeconds" to expiresInSeconds,
+                "permanent" to permanent,
+                "allowProgress" to allowProgress
+            )
+        ).toByteArray(Charsets.UTF_8)
+        val proof = RelayAuthenticator.createControlProof(config.identity, "POST", path, bodyBytes)
+        val request = Request.Builder()
+            .url(config.workerUrl.newBuilder().addPathSegments("v1/device/share").build())
+            .post(bodyBytes.toRequestBody(JSON))
+            .signed(proof)
+            .build()
+        val response = execute(request)
+        val parsed = GSON.fromJson(response, RelayShareResult::class.java)
+        val shareUrl = parsed.shareUrl.toHttpUrlOrNull()
+        val expectedPath = "/d/${config.requireDeviceHandle()}/"
+        val token = shareUrl?.fragment?.removePrefix("token=")
+        require(
+            parsed.id.matches(Regex("^[A-Za-z0-9_-]{16,64}$")) &&
+                shareUrl != null && shareUrl.scheme == "https" &&
+                shareUrl.host == config.workerUrl.host && shareUrl.port == config.workerUrl.port &&
+                shareUrl.encodedPath == expectedPath && shareUrl.query == null &&
+                shareUrl.username.isEmpty() && shareUrl.password.isEmpty() &&
+                shareUrl.fragment?.startsWith("token=") == true &&
+                token?.matches(Regex("^[A-Za-z0-9_-]{16,64}\\.[A-Za-z0-9_-]{24,64}$")) == true &&
+                token?.substringBefore('.') == parsed.id &&
+                parsed.expiresAt > System.currentTimeMillis() / 1000L &&
+                parsed.permanent == permanent && parsed.allowProgress == allowProgress
+        ) {
+            "Worker returned an invalid share link"
+        }
+        return parsed
+    }
+
+    fun revokeShare(id: String) {
+        require(id.matches(Regex("^[A-Za-z0-9_-]{16,64}$"))) { "Invalid share id" }
+        val path = "/v1/device/share/$id"
+        val proof = RelayAuthenticator.createControlProof(config.identity, "DELETE", path, ByteArray(0))
+        val request = Request.Builder()
+            .url(config.workerUrl.newBuilder().addPathSegments("v1/device/share").addPathSegment(id).build())
+            .delete()
+            .signed(proof)
+            .build()
+        execute(request)
+    }
+
+    fun close() {
+        config.identity.secret.fill(0)
+    }
+
+    private fun Request.Builder.signed(proof: RelayAuthenticator.ConnectProof): Request.Builder {
+        return header("x-legado-device-id", config.identity.deviceId)
+            .header("x-legado-device-handle", config.requireDeviceHandle())
+            .header("x-legado-timestamp", proof.timestamp)
+            .header("x-legado-nonce", proof.nonce)
+            .header("x-legado-signature", proof.signature)
+    }
+
+    private data class ProvisionResult(val deviceId: String = "", val deviceHandle: String = "")
+
+    private fun execute(request: Request): String {
+        client.newCall(request).execute().use { response ->
+            val text = response.body?.let(::readBounded).orEmpty()
+            if (!response.isSuccessful) {
+                throw IOException("Worker request failed (${response.code})")
+            }
+            return text
+        }
+    }
+
+    private fun readBounded(body: okhttp3.ResponseBody): String {
+        if (body.contentLength() > MAX_RESPONSE_BYTES) throw IOException("Worker response is too large")
+        val buffer = Buffer()
+        val source = body.source()
+        var total = 0L
+        while (true) {
+            val read = source.read(buffer, minOf(8 * 1024L, MAX_RESPONSE_BYTES + 1 - total))
+            if (read < 0) break
+            total += read
+            if (total > MAX_RESPONSE_BYTES) throw IOException("Worker response is too large")
+        }
+        return buffer.readString(Charsets.UTF_8)
+    }
+}

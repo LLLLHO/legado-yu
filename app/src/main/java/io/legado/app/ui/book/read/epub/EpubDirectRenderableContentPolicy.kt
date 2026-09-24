@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBvYmplY3QgRXB1YkRpcmVjdFJlbmRlcmFibGVDb250ZW50UG9saWN5IHsKCiAgICBmdW4gcmVxdWlyZXNSZW5kZXJhYmxlQ29udGVudCgKICAgICAgICBoYXNUZXh0OiBCb29sZWFuLAogICAgICAgIHNpbmdsZVBhZ2U6IEJvb2xlYW4sCiAgICAgICAgZnVsbFBhZ2VBcnR3b3JrOiBCb29sZWFuLAogICAgICAgIGR1b2thbkdhbGxlcnk6IEJvb2xlYW4KICAgICk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBoYXNUZXh0IHx8IHNpbmdsZVBhZ2UgfHwgZnVsbFBhZ2VBcnR3b3JrIHx8IGR1b2thbkdhbGxlcnkKICAgIH0KCiAgICBmdW4gY2FuQWN0aXZhdGUocmVxdWlyZXNSZW5kZXJhYmxlQ29udGVudDogQm9vbGVhbiwgaGFzUmVuZGVyYWJsZUNvbnRlbnQ6IEJvb2xlYW4pOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gIXJlcXVpcmVzUmVuZGVyYWJsZUNvbnRlbnQgfHwgaGFzUmVuZGVyYWJsZUNvbnRlbnQKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+internal object EpubDirectRenderableContentPolicy {
+
+    fun requiresRenderableContent(
+        hasText: Boolean,
+        singlePage: Boolean,
+        fullPageArtwork: Boolean,
+        duokanGallery: Boolean
+    ): Boolean {
+        return hasText || singlePage || fullPageArtwork || duokanGallery
+    }
+
+    fun canActivate(requiresRenderableContent: Boolean, hasRenderableContent: Boolean): Boolean {
+        return !requiresRenderableContent || hasRenderableContent
+    }
+}

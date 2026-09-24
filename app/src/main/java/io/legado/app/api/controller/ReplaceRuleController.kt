@@ -1,1 +1,98 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmFwaS5jb250cm9sbGVyCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5hcGkuUmV0dXJuRGF0YQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmFwcERiCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUmVwbGFjZVJ1bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbk9iamVjdAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5yZXBsYWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnN0YWNrVHJhY2VTdHIKCm9iamVjdCBSZXBsYWNlUnVsZUNvbnRyb2xsZXIgewoKICAgIHZhbCBhbGxSdWxlczogUmV0dXJuRGF0YQogICAgICAgIGdldCgpIHsKICAgICAgICAgICAgdmFsIHJ1bGVzID0gYXBwRGIucmVwbGFjZVJ1bGVEYW8uYWxsCiAgICAgICAgICAgIHZhbCByZXR1cm5EYXRhID0gUmV0dXJuRGF0YSgpCiAgICAgICAgICAgIHJldHVybkRhdGEuc2V0RGF0YShHU09OLnRvSnNvbihydWxlcykpCiAgICAgICAgICAgIHJldHVybiByZXR1cm5EYXRhCiAgICAgICAgfQoKCiAgICBmdW4gc2F2ZVJ1bGUocG9zdERhdGE6IFN0cmluZz8pOiBSZXR1cm5EYXRhIHsKICAgICAgICB2YWwgcmV0dXJuRGF0YSA9IFJldHVybkRhdGEoKQogICAgICAgIHBvc3REYXRhID86IHJldHVybiByZXR1cm5EYXRhLnNldEVycm9yTXNnKCLmlbDmja7kuI3og73kuLrnqboiKQogICAgICAgIHZhbCBydWxlID0gR1NPTi5mcm9tSnNvbk9iamVjdDxSZXBsYWNlUnVsZT4ocG9zdERhdGEpLmdldE9yTnVsbCgpCiAgICAgICAgaWYgKHJ1bGUgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm5EYXRhLnNldEVycm9yTXNnKCLmoLzlvI/kuI3lr7kiKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGlmIChydWxlLm9yZGVyID09IEludC5NSU5fVkFMVUUpIHsKICAgICAgICAgICAgICAgIHJ1bGUub3JkZXIgPSBhcHBEYi5yZXBsYWNlUnVsZURhby5tYXhPcmRlciArIDEKICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBEYi5yZXBsYWNlUnVsZURhby5pbnNlcnQocnVsZSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJldHVybkRhdGEKICAgIH0KCgogICAgZnVuIGRlbGV0ZShwb3N0RGF0YTogU3RyaW5nPyk6IFJldHVybkRhdGEgewogICAgICAgIHZhbCByZXR1cm5EYXRhID0gUmV0dXJuRGF0YSgpCiAgICAgICAgcG9zdERhdGEgPzogcmV0dXJuIHJldHVybkRhdGEuc2V0RXJyb3JNc2coIuaVsOaNruS4jeiDveS4uuepuiIpCiAgICAgICAgdmFsIHJ1bGUgPSBHU09OLmZyb21Kc29uT2JqZWN0PFJlcGxhY2VSdWxlPihwb3N0RGF0YSkuZ2V0T3JOdWxsKCkKICAgICAgICBpZiAocnVsZSA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybkRhdGEuc2V0RXJyb3JNc2coIuagvOW8j+S4jeWvuSIpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgYXBwRGIucmVwbGFjZVJ1bGVEYW8uZGVsZXRlKHJ1bGUpCiAgICAgICAgfQogICAgICAgIHJldHVybiByZXR1cm5EYXRhCiAgICB9CgogICAgLyoqCiAgICAgKiDkvKDlhaXmtYvor5XmlbDmja7moLzlvI8KICAgICAqIHsKICAgICAqICBydWxlOiBSZXBsYWNlLAogICAgICogIHRleHQ6ICJ4eHgiCiAgICAgKiB9CiAgICAgKi8KICAgIGZ1biB0ZXN0UnVsZShwb3N0RGF0YTogU3RyaW5nPyk6IFJldHVybkRhdGEgewogICAgICAgIHZhbCByZXR1cm5EYXRhID0gUmV0dXJuRGF0YSgpCiAgICAgICAgcG9zdERhdGEgPzogcmV0dXJuIHJldHVybkRhdGEuc2V0RXJyb3JNc2coIuaVsOaNruS4jeiDveS4uuepuiIpCiAgICAgICAgdmFsIG1hcCA9IEdTT04uZnJvbUpzb25PYmplY3Q8TWFwPFN0cmluZywgKj4+KHBvc3REYXRhKS5nZXRPck51bGwoKQogICAgICAgIGlmIChtYXAgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm5EYXRhLnNldEVycm9yTXNnKCLmoLzlvI/kuI3lr7kiKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCBydWxlID0gbWFwWyJydWxlIl0/LmxldCB7CiAgICAgICAgICAgICAgICBpZiAoaXQgaXMgU3RyaW5nKSB7CiAgICAgICAgICAgICAgICAgICAgR1NPTi5mcm9tSnNvbk9iamVjdDxSZXBsYWNlUnVsZT4oaXQpLmdldE9yTnVsbCgpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIEdTT04uZnJvbUpzb25PYmplY3Q8UmVwbGFjZVJ1bGU+KEdTT04udG9Kc29uKGl0KSkuZ2V0T3JOdWxsKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAocnVsZSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICByZXR1cm5EYXRhLnNldEVycm9yTXNnKCLmoLzlvI/kuI3lr7kiKQogICAgICAgICAgICAgICAgcmV0dXJuIHJldHVybkRhdGEKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAocnVsZS5wYXR0ZXJuLmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgcmV0dXJuRGF0YS5zZXRFcnJvck1zZygi5pu/5o2i6KeE5YiZ5LiN6IO95Li656m6IikKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgdGV4dCA9IG1hcFsidGV4dCJdIGFzIFN0cmluZwogICAgICAgICAgICB2YWwgY29udGVudCA9IHRyeSB7CiAgICAgICAgICAgICAgICBpZiAocnVsZS5pc1JlZ2V4KSB7CiAgICAgICAgICAgICAgICAgICAgdGV4dC5yZXBsYWNlKAogICAgICAgICAgICAgICAgICAgICAgICBydWxlLm5hbWUsCiAgICAgICAgICAgICAgICAgICAgICAgIHJ1bGUucGF0dGVybi50b1JlZ2V4KCksCiAgICAgICAgICAgICAgICAgICAgICAgIHJ1bGUucmVwbGFjZW1lbnQsCiAgICAgICAgICAgICAgICAgICAgICAgIHJ1bGUuZ2V0VmFsaWRUaW1lb3V0TWlsbGlzZWNvbmQoKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgdGV4dC5yZXBsYWNlKHJ1bGUucGF0dGVybiwgcnVsZS5yZXBsYWNlbWVudCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICBlLnN0YWNrVHJhY2VTdHIKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm5EYXRhLnNldERhdGEoY29udGVudCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJldHVybkRhdGEKICAgIH0KCn0=
+package io.legado.app.api.controller
+
+import io.legado.app.api.ReturnData
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.ReplaceRule
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.replace
+import io.legado.app.utils.stackTraceStr
+
+object ReplaceRuleController {
+
+    val allRules: ReturnData
+        get() {
+            val rules = appDb.replaceRuleDao.all
+            val returnData = ReturnData()
+            returnData.setData(GSON.toJson(rules))
+            return returnData
+        }
+
+
+    fun saveRule(postData: String?): ReturnData {
+        val returnData = ReturnData()
+        postData ?: return returnData.setErrorMsg("数据不能为空")
+        val rule = GSON.fromJsonObject<ReplaceRule>(postData).getOrNull()
+        if (rule == null) {
+            returnData.setErrorMsg("格式不对")
+        } else {
+            if (rule.order == Int.MIN_VALUE) {
+                rule.order = appDb.replaceRuleDao.maxOrder + 1
+            }
+            appDb.replaceRuleDao.insert(rule)
+        }
+        return returnData
+    }
+
+
+    fun delete(postData: String?): ReturnData {
+        val returnData = ReturnData()
+        postData ?: return returnData.setErrorMsg("数据不能为空")
+        val rule = GSON.fromJsonObject<ReplaceRule>(postData).getOrNull()
+        if (rule == null) {
+            returnData.setErrorMsg("格式不对")
+        } else {
+            appDb.replaceRuleDao.delete(rule)
+        }
+        return returnData
+    }
+
+    /**
+     * 传入测试数据格式
+     * {
+     *  rule: Replace,
+     *  text: "xxx"
+     * }
+     */
+    fun testRule(postData: String?): ReturnData {
+        val returnData = ReturnData()
+        postData ?: return returnData.setErrorMsg("数据不能为空")
+        val map = GSON.fromJsonObject<Map<String, *>>(postData).getOrNull()
+        if (map == null) {
+            returnData.setErrorMsg("格式不对")
+        } else {
+            val rule = map["rule"]?.let {
+                if (it is String) {
+                    GSON.fromJsonObject<ReplaceRule>(it).getOrNull()
+                } else {
+                    GSON.fromJsonObject<ReplaceRule>(GSON.toJson(it)).getOrNull()
+                }
+            }
+            if (rule == null) {
+                returnData.setErrorMsg("格式不对")
+                return returnData
+            }
+            if (rule.pattern.isEmpty()) {
+                returnData.setErrorMsg("替换规则不能为空")
+            }
+            val text = map["text"] as String
+            val content = try {
+                if (rule.isRegex) {
+                    text.replace(
+                        rule.name,
+                        rule.pattern.toRegex(),
+                        rule.replacement,
+                        rule.getValidTimeoutMillisecond()
+                    )
+                } else {
+                    text.replace(rule.pattern, rule.replacement)
+                }
+            } catch (e: Exception) {
+                e.stackTraceStr
+            }
+            returnData.setData(content)
+        }
+        return returnData
+    }
+
+}

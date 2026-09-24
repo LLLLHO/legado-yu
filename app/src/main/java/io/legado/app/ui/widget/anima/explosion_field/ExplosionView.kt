@@ -1,1 +1,156 @@
-LyoKICogQ29weXJpZ2h0IChDKSAyMDE1IHR5cmFudGdpdAogKgogKiBMaWNlbnNlZCB1bmRlciB0aGUgQXBhY2hlIExpY2Vuc2UsIFZlcnNpb24gMi4wICh0aGUgIkxpY2Vuc2UiKTsKICogeW91IG1heSBub3QgdXNlIHRoaXMgZmlsZSBleGNlcHQgaW4gY29tcGxpYW5jZSB3aXRoIHRoZSBMaWNlbnNlLgogKiBZb3UgbWF5IG9idGFpbiBhIGNvcHkgb2YgdGhlIExpY2Vuc2UgYXQKICoKICogICAgICBodHRwOi8vd3d3LmFwYWNoZS5vcmcvbGljZW5zZXMvTElDRU5TRS0yLjAKICoKICogVW5sZXNzIHJlcXVpcmVkIGJ5IGFwcGxpY2FibGUgbGF3IG9yIGFncmVlZCB0byBpbiB3cml0aW5nLCBzb2Z0d2FyZQogKiBkaXN0cmlidXRlZCB1bmRlciB0aGUgTGljZW5zZSBpcyBkaXN0cmlidXRlZCBvbiBhbiAiQVMgSVMiIEJBU0lTLAogKiBXSVRIT1VUIFdBUlJBTlRJRVMgT1IgQ09ORElUSU9OUyBPRiBBTlkgS0lORCwgZWl0aGVyIGV4cHJlc3Mgb3IgaW1wbGllZC4KICogU2VlIHRoZSBMaWNlbnNlIGZvciB0aGUgc3BlY2lmaWMgbGFuZ3VhZ2UgZ292ZXJuaW5nIHBlcm1pc3Npb25zIGFuZAogKiBsaW1pdGF0aW9ucyB1bmRlciB0aGUgTGljZW5zZS4KICovCnBhY2thZ2UgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuYW5pbWEuZXhwbG9zaW9uX2ZpZWxkCgppbXBvcnQgYW5kcm9pZC5hbmltYXRpb24uQW5pbWF0b3IKaW1wb3J0IGFuZHJvaWQuYW5pbWF0aW9uLkFuaW1hdG9yTGlzdGVuZXJBZGFwdGVyCmltcG9ydCBhbmRyb2lkLmFuaW1hdGlvbi5WYWx1ZUFuaW1hdG9yCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3QKaW1wb3J0IGFuZHJvaWQubWVkaWEuTWVkaWFQbGF5ZXIKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkRlYnVnTG9nCgppbXBvcnQgamF2YS51dGlsLioKCgpAU3VwcHJlc3MoInVudXNlZCIpCmNsYXNzIEV4cGxvc2lvblZpZXcgQEp2bU92ZXJsb2FkcyBjb25zdHJ1Y3Rvcihjb250ZXh0OiBDb250ZXh0LCBhdHRyczogQXR0cmlidXRlU2V0PyA9IG51bGwpIDoKICAgIFZpZXcoY29udGV4dCwgYXR0cnMpIHsKCiAgICBwcml2YXRlIHZhciBjdXN0b21EdXJhdGlvbiA9IEV4cGxvc2lvbkFuaW1hdG9yLkRFRkFVTFRfRFVSQVRJT04KICAgIHByaXZhdGUgdmFyIGlkUGxheUFuaW1hdGlvbkVmZmVjdCA9IDAKICAgIHByaXZhdGUgdmFyIG1aQW5pbWF0b3JMaXN0ZW5lcjogT25BbmltYXRvckxpc3RlbmVyPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIG1PbkNsaWNrTGlzdGVuZXI6IE9uQ2xpY2tMaXN0ZW5lcj8gPSBudWxsCgogICAgcHJpdmF0ZSB2YWwgbUV4cGxvc2lvbnMgPSBBcnJheUxpc3Q8RXhwbG9zaW9uQW5pbWF0b3I+KCkKICAgIHByaXZhdGUgdmFsIG1FeHBhbmRJbnNldCA9IEludEFycmF5KDIpCgogICAgaW5pdCB7CiAgICAgICAgQXJyYXlzLmZpbGwobUV4cGFuZEluc2V0LCBVdGlscy5kcDJQeCgzMikpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRHJhdyhjYW52YXM6IENhbnZhcykgewogICAgICAgIHN1cGVyLm9uRHJhdyhjYW52YXMpCiAgICAgICAgZm9yIChleHBsb3Npb24gaW4gbUV4cGxvc2lvbnMpIHsKICAgICAgICAgICAgZXhwbG9zaW9uLmRyYXcoY2FudmFzKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcGxheVNvdW5kQW5pbWF0aW9uRWZmZWN0KGlkOiBJbnQpIHsKICAgICAgICB0aGlzLmlkUGxheUFuaW1hdGlvbkVmZmVjdCA9IGlkCiAgICB9CgogICAgZnVuIHNldEN1c3RvbUR1cmF0aW9uKGN1c3RvbUR1cmF0aW9uOiBMb25nKSB7CiAgICAgICAgdGhpcy5jdXN0b21EdXJhdGlvbiA9IGN1c3RvbUR1cmF0aW9uCiAgICB9CgogICAgZnVuIGFkZEFjdGlvbkV2ZW50KGlFdmVudHM6IE9uQW5pbWF0b3JMaXN0ZW5lcikgewogICAgICAgIHRoaXMubVpBbmltYXRvckxpc3RlbmVyID0gaUV2ZW50cwogICAgfQoKCiAgICBmdW4gZXhwYW5kRXhwbG9zaW9uQm91bmQoZHg6IEludCwgZHk6IEludCkgewogICAgICAgIG1FeHBhbmRJbnNldFswXSA9IGR4CiAgICAgICAgbUV4cGFuZEluc2V0WzFdID0gZHkKICAgIH0KCiAgICBASnZtT3ZlcmxvYWRzCiAgICBmdW4gZXhwbG9kZShiaXRtYXA6IEJpdG1hcD8sIGJvdW5kOiBSZWN0LCBzdGFydERlbGF5OiBMb25nLCB2aWV3OiBWaWV3PyA9IG51bGwpIHsKICAgICAgICB2YWwgY3VycmVudER1cmF0aW9uID0gY3VzdG9tRHVyYXRpb24KICAgICAgICB2YWwgZXhwbG9zaW9uID0gRXhwbG9zaW9uQW5pbWF0b3IodGhpcywgYml0bWFwISEsIGJvdW5kKQogICAgICAgIGV4cGxvc2lvbi5hZGRMaXN0ZW5lcihvYmplY3QgOiBBbmltYXRvckxpc3RlbmVyQWRhcHRlcigpIHsKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uQW5pbWF0aW9uRW5kKGFuaW1hdGlvbjogQW5pbWF0b3IpIHsKICAgICAgICAgICAgICAgIG1FeHBsb3Npb25zLnJlbW92ZShhbmltYXRpb24pCiAgICAgICAgICAgICAgICB2aWV3Py5sZXQgewogICAgICAgICAgICAgICAgICAgIHZpZXcuc2NhbGVYID0gMWYKICAgICAgICAgICAgICAgICAgICB2aWV3LnNjYWxlWSA9IDFmCiAgICAgICAgICAgICAgICAgICAgdmlldy5hbHBoYSA9IDFmCiAgICAgICAgICAgICAgICAgICAgLy92aWV3LnNldE9uQ2xpY2tMaXN0ZW5lcihtT25DbGlja0xpc3RlbmVyKS8vc2V0IGV2ZW50CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9KQogICAgICAgIGV4cGxvc2lvbi5zdGFydERlbGF5ID0gc3RhcnREZWxheQogICAgICAgIGV4cGxvc2lvbi5kdXJhdGlvbiA9IGN1cnJlbnREdXJhdGlvbgogICAgICAgIG1FeHBsb3Npb25zLmFkZChleHBsb3Npb24pCiAgICAgICAgZXhwbG9zaW9uLnN0YXJ0KCkKICAgIH0KCiAgICBASnZtT3ZlcmxvYWRzCiAgICBmdW4gZXhwbG9kZSh2aWV3OiBWaWV3LCByZXN0YXJ0U3RhdGU6IEJvb2xlYW4/ID0gZmFsc2UpIHsKCiAgICAgICAgdmFsIHIgPSBSZWN0KCkKICAgICAgICB2aWV3LmdldEdsb2JhbFZpc2libGVSZWN0KHIpCiAgICAgICAgdmFsIGxvY2F0aW9uID0gSW50QXJyYXkoMikKICAgICAgICBnZXRMb2NhdGlvbk9uU2NyZWVuKGxvY2F0aW9uKQogICAgICAgIHIub2Zmc2V0KC1sb2NhdGlvblswXSwgLWxvY2F0aW9uWzFdKQogICAgICAgIHIuaW5zZXQoLW1FeHBhbmRJbnNldFswXSwgLW1FeHBhbmRJbnNldFsxXSkKICAgICAgICB2YWwgc3RhcnREZWxheSA9IDEwMAogICAgICAgIHZhbCBhbmltYXRvciA9IFZhbHVlQW5pbWF0b3Iub2ZGbG9hdCgwZiwgMWYpLnNldER1cmF0aW9uKDE1MCkKICAgICAgICBhbmltYXRvci5hZGRVcGRhdGVMaXN0ZW5lcihvYmplY3QgOiBWYWx1ZUFuaW1hdG9yLkFuaW1hdG9yVXBkYXRlTGlzdGVuZXIgewoKICAgICAgICAgICAgdmFyIHJhbmRvbSA9IFJhbmRvbSgpCgogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25BbmltYXRpb25VcGRhdGUoYW5pbWF0aW9uOiBWYWx1ZUFuaW1hdG9yKSB7CiAgICAgICAgICAgICAgICB2aWV3LnRyYW5zbGF0aW9uWCA9IChyYW5kb20ubmV4dEZsb2F0KCkgLSAwLjVmKSAqIHZpZXcud2lkdGgudG9GbG9hdCgpICogMC4wNWYKICAgICAgICAgICAgICAgIHZpZXcudHJhbnNsYXRpb25ZID0gKHJhbmRvbS5uZXh0RmxvYXQoKSAtIDAuNWYpICogdmlldy5oZWlnaHQudG9GbG9hdCgpICogMC4wNWYKICAgICAgICAgICAgfQogICAgICAgIH0pCgogICAgICAgIGFuaW1hdG9yLmFkZExpc3RlbmVyKG9iamVjdCA6IEFuaW1hdG9yLkFuaW1hdG9yTGlzdGVuZXIgewogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25BbmltYXRpb25TdGFydChhbmltYXRvcjogQW5pbWF0b3IpIHsKICAgICAgICAgICAgICAgIGlmIChpZFBsYXlBbmltYXRpb25FZmZlY3QgIT0gMCkKICAgICAgICAgICAgICAgICAgICBNZWRpYVBsYXllci5jcmVhdGUoY29udGV4dCwgaWRQbGF5QW5pbWF0aW9uRWZmZWN0KS5zdGFydCgpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkFuaW1hdGlvbkVuZChhbmltYXRvcjogQW5pbWF0b3IpIHsKICAgICAgICAgICAgICAgIGlmIChtWkFuaW1hdG9yTGlzdGVuZXIgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIG1aQW5pbWF0b3JMaXN0ZW5lciEhLm9uQW5pbWF0aW9uRW5kKGFuaW1hdG9yLCB0aGlzQEV4cGxvc2lvblZpZXcpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkFuaW1hdGlvbkNhbmNlbChhbmltYXRvcjogQW5pbWF0b3IpIHsKICAgICAgICAgICAgICAgIERlYnVnTG9nLmkoamF2YUNsYXNzLm5hbWUsICJDQU5DRUwiKQogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25BbmltYXRpb25SZXBlYXQoYW5pbWF0b3I6IEFuaW1hdG9yKSB7CiAgICAgICAgICAgICAgICBEZWJ1Z0xvZy5pKGphdmFDbGFzcy5uYW1lLCAiUkVQRUFUIikKICAgICAgICAgICAgfQogICAgICAgIH0pCgogICAgICAgIGFuaW1hdG9yLnN0YXJ0KCkKICAgICAgICB2aWV3LmFuaW1hdGUoKS5zZXREdXJhdGlvbigxNTApLnNldFN0YXJ0RGVsYXkoc3RhcnREZWxheS50b0xvbmcoKSkuc2NhbGVYKDBmKS5zY2FsZVkoMGYpCiAgICAgICAgICAgIC5hbHBoYSgwZikuc3RhcnQoKQogICAgICAgIGlmIChyZXN0YXJ0U3RhdGUhISkKICAgICAgICAgICAgZXhwbG9kZShVdGlscy5jcmVhdGVCaXRtYXBGcm9tVmlldyh2aWV3KSwgciwgc3RhcnREZWxheS50b0xvbmcoKSwgdmlldykKICAgICAgICBlbHNlCiAgICAgICAgICAgIGV4cGxvZGUoVXRpbHMuY3JlYXRlQml0bWFwRnJvbVZpZXcodmlldyksIHIsIHN0YXJ0RGVsYXkudG9Mb25nKCkpCgogICAgfQoKICAgIGZ1biBjbGVhcigpIHsKICAgICAgICBtRXhwbG9zaW9ucy5jbGVhcigpCiAgICAgICAgaW52YWxpZGF0ZSgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldE9uQ2xpY2tMaXN0ZW5lcihtT25DbGlja0xpc3RlbmVyOiBPbkNsaWNrTGlzdGVuZXI/KSB7CiAgICAgICAgdGhpcy5tT25DbGlja0xpc3RlbmVyID0gbU9uQ2xpY2tMaXN0ZW5lcgogICAgfQoKfQo=
+/*
+ * Copyright (C) 2015 tyrantgit
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+package io.legado.app.ui.widget.anima.explosion_field
+
+import android.animation.Animator
+import android.animation.AnimatorListenerAdapter
+import android.animation.ValueAnimator
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.graphics.Rect
+import android.media.MediaPlayer
+import android.util.AttributeSet
+import android.view.View
+import io.legado.app.utils.DebugLog
+
+import java.util.*
+
+
+@Suppress("unused")
+class ExplosionView @JvmOverloads constructor(context: Context, attrs: AttributeSet? = null) :
+    View(context, attrs) {
+
+    private var customDuration = ExplosionAnimator.DEFAULT_DURATION
+    private var idPlayAnimationEffect = 0
+    private var mZAnimatorListener: OnAnimatorListener? = null
+    private var mOnClickListener: OnClickListener? = null
+
+    private val mExplosions = ArrayList<ExplosionAnimator>()
+    private val mExpandInset = IntArray(2)
+
+    init {
+        Arrays.fill(mExpandInset, Utils.dp2Px(32))
+    }
+
+    override fun onDraw(canvas: Canvas) {
+        super.onDraw(canvas)
+        for (explosion in mExplosions) {
+            explosion.draw(canvas)
+        }
+    }
+
+    fun playSoundAnimationEffect(id: Int) {
+        this.idPlayAnimationEffect = id
+    }
+
+    fun setCustomDuration(customDuration: Long) {
+        this.customDuration = customDuration
+    }
+
+    fun addActionEvent(iEvents: OnAnimatorListener) {
+        this.mZAnimatorListener = iEvents
+    }
+
+
+    fun expandExplosionBound(dx: Int, dy: Int) {
+        mExpandInset[0] = dx
+        mExpandInset[1] = dy
+    }
+
+    @JvmOverloads
+    fun explode(bitmap: Bitmap?, bound: Rect, startDelay: Long, view: View? = null) {
+        val currentDuration = customDuration
+        val explosion = ExplosionAnimator(this, bitmap!!, bound)
+        explosion.addListener(object : AnimatorListenerAdapter() {
+            override fun onAnimationEnd(animation: Animator) {
+                mExplosions.remove(animation)
+                view?.let {
+                    view.scaleX = 1f
+                    view.scaleY = 1f
+                    view.alpha = 1f
+                    //view.setOnClickListener(mOnClickListener)//set event
+                }
+            }
+        })
+        explosion.startDelay = startDelay
+        explosion.duration = currentDuration
+        mExplosions.add(explosion)
+        explosion.start()
+    }
+
+    @JvmOverloads
+    fun explode(view: View, restartState: Boolean? = false) {
+
+        val r = Rect()
+        view.getGlobalVisibleRect(r)
+        val location = IntArray(2)
+        getLocationOnScreen(location)
+        r.offset(-location[0], -location[1])
+        r.inset(-mExpandInset[0], -mExpandInset[1])
+        val startDelay = 100
+        val animator = ValueAnimator.ofFloat(0f, 1f).setDuration(150)
+        animator.addUpdateListener(object : ValueAnimator.AnimatorUpdateListener {
+
+            var random = Random()
+
+            override fun onAnimationUpdate(animation: ValueAnimator) {
+                view.translationX = (random.nextFloat() - 0.5f) * view.width.toFloat() * 0.05f
+                view.translationY = (random.nextFloat() - 0.5f) * view.height.toFloat() * 0.05f
+            }
+        })
+
+        animator.addListener(object : Animator.AnimatorListener {
+            override fun onAnimationStart(animator: Animator) {
+                if (idPlayAnimationEffect != 0)
+                    MediaPlayer.create(context, idPlayAnimationEffect).start()
+            }
+
+            override fun onAnimationEnd(animator: Animator) {
+                if (mZAnimatorListener != null) {
+                    mZAnimatorListener!!.onAnimationEnd(animator, this@ExplosionView)
+                }
+            }
+
+            override fun onAnimationCancel(animator: Animator) {
+                DebugLog.i(javaClass.name, "CANCEL")
+            }
+
+            override fun onAnimationRepeat(animator: Animator) {
+                DebugLog.i(javaClass.name, "REPEAT")
+            }
+        })
+
+        animator.start()
+        view.animate().setDuration(150).setStartDelay(startDelay.toLong()).scaleX(0f).scaleY(0f)
+            .alpha(0f).start()
+        if (restartState!!)
+            explode(Utils.createBitmapFromView(view), r, startDelay.toLong(), view)
+        else
+            explode(Utils.createBitmapFromView(view), r, startDelay.toLong())
+
+    }
+
+    fun clear() {
+        mExplosions.clear()
+        invalidate()
+    }
+
+    override fun setOnClickListener(mOnClickListener: OnClickListener?) {
+        this.mOnClickListener = mOnClickListener
+    }
+
+}

@@ -1,1 +1,120 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3RGCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLlBpY3R1cmVEcmF3YWJsZQppbXBvcnQgYW5kcm9pZC51dGlsLlNpemUKaW1wb3J0IGphdmEuaW8uRmlsZUlucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtCmltcG9ydCBjb20uY2F2ZXJvY2suYW5kcm9pZHN2Zy5TVkcKaW1wb3J0IGNvbS5jYXZlcm9jay5hbmRyb2lkc3ZnLlNWR0V4dGVybmFsRmlsZVJlc29sdmVyCgpAU3VwcHJlc3MoIldlYWtlckFjY2VzcyIsICJNZW1iZXJWaXNpYmlsaXR5Q2FuQmVQcml2YXRlIikKb2JqZWN0IFN2Z1V0aWxzIHsKCiAgICBwcml2YXRlIHZhbCBleHRlcm5hbFJlc29sdmVyTG9jayA9IEFueSgpCgogICAgLyoqCiAgICAgKiDku45TdmfkuK3op6PnoIFiaXRtYXAKICAgICAqLwogICAgCiAgICBmdW4gY3JlYXRlQml0bWFwKGZpbGVQYXRoOiBTdHJpbmcsIHdpZHRoOiBJbnQsIGhlaWdodDogSW50PyA9IG51bGwpOiBCaXRtYXA/IHsKICAgICAgICByZXR1cm4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgRmlsZUlucHV0U3RyZWFtKGZpbGVQYXRoKS51c2UgeyBpbnB1dFN0cmVhbSAtPgogICAgICAgICAgICAgICAgY3JlYXRlQml0bWFwKGlucHV0U3RyZWFtLCB3aWR0aCwgaGVpZ2h0KQogICAgICAgICAgICB9CiAgICAgICAgfS5nZXRPck51bGwoKQogICAgfQoKICAgIGZ1biBjcmVhdGVCaXRtYXAoaW5wdXRTdHJlYW06IElucHV0U3RyZWFtLCB3aWR0aDogSW50LCBoZWlnaHQ6IEludD8gPSBudWxsKTogQml0bWFwPyB7CiAgICAgICAgcmV0dXJuIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGNyZWF0ZUJpdG1hcE9yVGhyb3coaW5wdXRTdHJlYW0sIHdpZHRoLCBoZWlnaHQpCiAgICAgICAgfS5nZXRPck51bGwoKQogICAgfQoKICAgIGZ1biBjcmVhdGVCaXRtYXAoCiAgICAgICAgaW5wdXRTdHJlYW06IElucHV0U3RyZWFtLAogICAgICAgIHdpZHRoOiBJbnQsCiAgICAgICAgaGVpZ2h0OiBJbnQ/ID0gbnVsbCwKICAgICAgICByZXNvbHZlcjogU1ZHRXh0ZXJuYWxGaWxlUmVzb2x2ZXIKICAgICk6IEJpdG1hcD8gewogICAgICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBjcmVhdGVCaXRtYXBPclRocm93KGlucHV0U3RyZWFtLCB3aWR0aCwgaGVpZ2h0LCByZXNvbHZlcikKICAgICAgICB9LmdldE9yTnVsbCgpCiAgICB9CgogICAgaW50ZXJuYWwgZnVuIGNyZWF0ZUJpdG1hcE9yVGhyb3coCiAgICAgICAgaW5wdXRTdHJlYW06IElucHV0U3RyZWFtLAogICAgICAgIHdpZHRoOiBJbnQsCiAgICAgICAgaGVpZ2h0OiBJbnQ/ID0gbnVsbCwKICAgICAgICByZXNvbHZlcjogU1ZHRXh0ZXJuYWxGaWxlUmVzb2x2ZXI/ID0gbnVsbAogICAgKTogQml0bWFwID0gc3luY2hyb25pemVkKGV4dGVybmFsUmVzb2x2ZXJMb2NrKSB7CiAgICAgICAgaWYgKHJlc29sdmVyICE9IG51bGwpIFNWRy5yZWdpc3RlckV4dGVybmFsRmlsZVJlc29sdmVyKHJlc29sdmVyKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBzdmcgPSBTVkcuZ2V0RnJvbUlucHV0U3RyZWFtKGlucHV0U3RyZWFtKQogICAgICAgICAgICBjcmVhdGVCaXRtYXAoc3ZnLCB3aWR0aCwgaGVpZ2h0KQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIGlmIChyZXNvbHZlciAhPSBudWxsKSBTVkcuZGVyZWdpc3RlckV4dGVybmFsRmlsZVJlc29sdmVyKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGNyZWF0ZURyYXdhYmxlKGlucHV0U3RyZWFtOiBJbnB1dFN0cmVhbSk6IFBhaXI8UGljdHVyZURyYXdhYmxlLCBTaXplPj8gewogICAgICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBzeW5jaHJvbml6ZWQoZXh0ZXJuYWxSZXNvbHZlckxvY2spIHsKICAgICAgICAgICAgICAgIHZhbCBzdmcgPSBTVkcuZ2V0RnJvbUlucHV0U3RyZWFtKGlucHV0U3RyZWFtKQogICAgICAgICAgICAgICAgdmFsIHNpemUgPSBnZXRTaXplKHN2ZykKICAgICAgICAgICAgICAgIHZhbCBwaWN0dXJlID0gc3ZnLnJlbmRlclRvUGljdHVyZSgpCiAgICAgICAgICAgICAgICBQYWlyKFBpY3R1cmVEcmF3YWJsZShwaWN0dXJlKSwgc2l6ZSkKICAgICAgICAgICAgfQogICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgIH0KCiAgICAvL+iOt+WPlnN2Z+WbvueJh+Wkp+WwjwogICAgZnVuIGdldFNpemUoZmlsZVBhdGg6IFN0cmluZyk6IFNpemU/IHsKICAgICAgICByZXR1cm4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgRmlsZUlucHV0U3RyZWFtKGZpbGVQYXRoKS51c2UgeyBpbnB1dFN0cmVhbSAtPgogICAgICAgICAgICAgICAgZ2V0U2l6ZShpbnB1dFN0cmVhbSkKICAgICAgICAgICAgfQogICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgIH0KCiAgICBmdW4gZ2V0U2l6ZShpbnB1dFN0cmVhbTogSW5wdXRTdHJlYW0pOiBTaXplPyB7CiAgICAgICAgcmV0dXJuIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHN5bmNocm9uaXplZChleHRlcm5hbFJlc29sdmVyTG9jaykgewogICAgICAgICAgICAgICAgdmFsIHN2ZyA9IFNWRy5nZXRGcm9tSW5wdXRTdHJlYW0oaW5wdXRTdHJlYW0pCiAgICAgICAgICAgICAgICBnZXRTaXplKHN2ZykKICAgICAgICAgICAgfQogICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgIH0KCiAgICAvLy8vLy8vIHByaXZhdGUgbWV0aG9kCiAgICBwcml2YXRlIGZ1biBjcmVhdGVCaXRtYXAoc3ZnOiBTVkcsIHdpZHRoOiBJbnQ/ID0gbnVsbCwgaGVpZ2h0OiBJbnQ/ID0gbnVsbCk6IEJpdG1hcCB7CiAgICAgICAgdmFsIHNpemUgPSBnZXRTaXplKHN2ZykKICAgICAgICB2YWwgYml0bWFwU2l6ZSA9IHJlcXVpcmVOb3ROdWxsKAogICAgICAgICAgICBTdmdCaXRtYXBTaXplUG9saWN5LmZpdFdpdGhpbihzaXplLndpZHRoLCBzaXplLmhlaWdodCwgd2lkdGgsIGhlaWdodCkKICAgICAgICApIHsgImludmFsaWQgU1ZHIGRpbWVuc2lvbnMiIH0KCiAgICAgICAgdmFsIHZpZXdCb3g6IFJlY3RGPyA9IHN2Zy5kb2N1bWVudFZpZXdCb3gKICAgICAgICBpZiAodmlld0JveCA9PSBudWxsICYmIHNpemUud2lkdGggPiAwICYmIHNpemUuaGVpZ2h0ID4gMCkgewogICAgICAgICAgICBzdmcuc2V0RG9jdW1lbnRWaWV3Qm94KDBmLCAwZiwgc3ZnLmRvY3VtZW50V2lkdGgsIHN2Zy5kb2N1bWVudEhlaWdodCkKICAgICAgICB9CgogICAgICAgIHN2Zy5zZXREb2N1bWVudFdpZHRoKCIxMDAlIikKICAgICAgICBzdmcuc2V0RG9jdW1lbnRIZWlnaHQoIjEwMCUiKQoKICAgICAgICB2YWwgYml0bWFwID0gQml0bWFwLmNyZWF0ZUJpdG1hcChiaXRtYXBTaXplLndpZHRoLCBiaXRtYXBTaXplLmhlaWdodCwgQml0bWFwLkNvbmZpZy5BUkdCXzg4ODgpCgogICAgICAgIHN2Zy5yZW5kZXJUb0NhbnZhcyhDYW52YXMoYml0bWFwKSkKICAgICAgICByZXR1cm4gYml0bWFwCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0U2l6ZShzdmc6IFNWRyk6IFNpemUgewogICAgICAgIHZhbCB3aWR0aCA9IHN2Zy5kb2N1bWVudFdpZHRoLnRvSW50KCkudGFrZUlmIHsgaXQgPiAwIH0KICAgICAgICAgICAgPzogKHN2Zy5kb2N1bWVudFZpZXdCb3gucmlnaHQgLSBzdmcuZG9jdW1lbnRWaWV3Qm94LmxlZnQpLnRvSW50KCkKICAgICAgICB2YWwgaGVpZ2h0ID0gc3ZnLmRvY3VtZW50SGVpZ2h0LnRvSW50KCkudGFrZUlmIHsgaXQgPiAwIH0KICAgICAgICAgICAgPzogKHN2Zy5kb2N1bWVudFZpZXdCb3guYm90dG9tIC0gc3ZnLmRvY3VtZW50Vmlld0JveC50b3ApLnRvSW50KCkKICAgICAgICByZXR1cm4gU2l6ZSh3aWR0aCwgaGVpZ2h0KSAgICAgIAogICAgfQoKfQo=
+package io.legado.app.utils
+
+import android.graphics.Canvas
+import android.graphics.Bitmap
+import android.graphics.RectF
+import android.graphics.drawable.PictureDrawable
+import android.util.Size
+import java.io.FileInputStream
+import java.io.InputStream
+import com.caverock.androidsvg.SVG
+import com.caverock.androidsvg.SVGExternalFileResolver
+
+@Suppress("WeakerAccess", "MemberVisibilityCanBePrivate")
+object SvgUtils {
+
+    private val externalResolverLock = Any()
+
+    /**
+     * 从Svg中解码bitmap
+     */
+    
+    fun createBitmap(filePath: String, width: Int, height: Int? = null): Bitmap? {
+        return kotlin.runCatching {
+            FileInputStream(filePath).use { inputStream ->
+                createBitmap(inputStream, width, height)
+            }
+        }.getOrNull()
+    }
+
+    fun createBitmap(inputStream: InputStream, width: Int, height: Int? = null): Bitmap? {
+        return kotlin.runCatching {
+            createBitmapOrThrow(inputStream, width, height)
+        }.getOrNull()
+    }
+
+    fun createBitmap(
+        inputStream: InputStream,
+        width: Int,
+        height: Int? = null,
+        resolver: SVGExternalFileResolver
+    ): Bitmap? {
+        return kotlin.runCatching {
+            createBitmapOrThrow(inputStream, width, height, resolver)
+        }.getOrNull()
+    }
+
+    internal fun createBitmapOrThrow(
+        inputStream: InputStream,
+        width: Int,
+        height: Int? = null,
+        resolver: SVGExternalFileResolver? = null
+    ): Bitmap = synchronized(externalResolverLock) {
+        if (resolver != null) SVG.registerExternalFileResolver(resolver)
+        try {
+            val svg = SVG.getFromInputStream(inputStream)
+            createBitmap(svg, width, height)
+        } finally {
+            if (resolver != null) SVG.deregisterExternalFileResolver()
+        }
+    }
+
+    fun createDrawable(inputStream: InputStream): Pair<PictureDrawable, Size>? {
+        return kotlin.runCatching {
+            synchronized(externalResolverLock) {
+                val svg = SVG.getFromInputStream(inputStream)
+                val size = getSize(svg)
+                val picture = svg.renderToPicture()
+                Pair(PictureDrawable(picture), size)
+            }
+        }.getOrNull()
+    }
+
+    //获取svg图片大小
+    fun getSize(filePath: String): Size? {
+        return kotlin.runCatching {
+            FileInputStream(filePath).use { inputStream ->
+                getSize(inputStream)
+            }
+        }.getOrNull()
+    }
+
+    fun getSize(inputStream: InputStream): Size? {
+        return kotlin.runCatching {
+            synchronized(externalResolverLock) {
+                val svg = SVG.getFromInputStream(inputStream)
+                getSize(svg)
+            }
+        }.getOrNull()
+    }
+
+    /////// private method
+    private fun createBitmap(svg: SVG, width: Int? = null, height: Int? = null): Bitmap {
+        val size = getSize(svg)
+        val bitmapSize = requireNotNull(
+            SvgBitmapSizePolicy.fitWithin(size.width, size.height, width, height)
+        ) { "invalid SVG dimensions" }
+
+        val viewBox: RectF? = svg.documentViewBox
+        if (viewBox == null && size.width > 0 && size.height > 0) {
+            svg.setDocumentViewBox(0f, 0f, svg.documentWidth, svg.documentHeight)
+        }
+
+        svg.setDocumentWidth("100%")
+        svg.setDocumentHeight("100%")
+
+        val bitmap = Bitmap.createBitmap(bitmapSize.width, bitmapSize.height, Bitmap.Config.ARGB_8888)
+
+        svg.renderToCanvas(Canvas(bitmap))
+        return bitmap
+    }
+
+    private fun getSize(svg: SVG): Size {
+        val width = svg.documentWidth.toInt().takeIf { it > 0 }
+            ?: (svg.documentViewBox.right - svg.documentViewBox.left).toInt()
+        val height = svg.documentHeight.toInt().takeIf { it > 0 }
+            ?: (svg.documentViewBox.bottom - svg.documentViewBox.top).toInt()
+        return Size(width, height)      
+    }
+
+}

@@ -1,1 +1,155 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25FbGVtZW50CmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvbk9iamVjdAppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25QYXJzZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5QYXJhZ3JhcGhSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgoKb2JqZWN0IFBhcmFncmFwaFJ1bGVQYWNrYWdlUGFyc2VyIHsKICAgIGNvbnN0IHZhbCBGT1JNQVQgPSAibGVnYWRvLnBhcmFncmFwaC1ydWxlcyIKICAgIGNvbnN0IHZhbCBTQ0hFTUFfVkVSU0lPTiA9IDEKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9SVUxFUyA9IDI1NgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1NDUklQVF9DSEFSUyA9IDFfMDQ4XzU3NgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1ZBUlNfUEVSX1JVTEUgPSAyNTYKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9WQVJfTkFNRV9DSEFSUyA9IDIwMAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX1ZBUl9WQUxVRV9DSEFSUyA9IDY1XzUzNgoKICAgIGZ1biBwYXJzZShmaWxlOiBGaWxlKTogUGFyYWdyYXBoUnVsZUltcG9ydFBhY2thZ2UgewogICAgICAgIFBhcmFncmFwaFJ1bGVJbXBvcnRQb2xpY3kucmVxdWlyZVBhY2thZ2VGaWxlKGZpbGUpCiAgICAgICAgdmFsIHJvb3QgPSBmaWxlLmJ1ZmZlcmVkUmVhZGVyKENoYXJzZXRzLlVURl84KS51c2UgeyByZWFkZXIgLT4KICAgICAgICAgICAgSnNvblBhcnNlci5wYXJzZVJlYWRlcihyZWFkZXIpCiAgICAgICAgfQogICAgICAgIHJldHVybiBwYXJzZUVsZW1lbnQocm9vdCkKICAgIH0KCiAgICBpbnRlcm5hbCBmdW4gcGFyc2UocmF3OiBTdHJpbmcpOiBQYXJhZ3JhcGhSdWxlSW1wb3J0UGFja2FnZSB7CiAgICAgICAgUGFyYWdyYXBoUnVsZUltcG9ydFBvbGljeS5yZXF1aXJlUGFja2FnZVRleHQocmF3KQogICAgICAgIHJldHVybiBwYXJzZUVsZW1lbnQoSnNvblBhcnNlci5wYXJzZVN0cmluZyhyYXcpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlRWxlbWVudChyb290OiBKc29uRWxlbWVudCk6IFBhcmFncmFwaFJ1bGVJbXBvcnRQYWNrYWdlIHsKICAgICAgICB2YWwgZW50cmllczogTGlzdDxQYXJhZ3JhcGhSdWxlSW1wb3J0RW50cnk+CiAgICAgICAgaWYgKHJvb3QuaXNKc29uQXJyYXkpIHsKICAgICAgICAgICAgdmFsIHBhcnNlZCA9IEFycmF5TGlzdDxQYXJhZ3JhcGhSdWxlSW1wb3J0RW50cnk+KHJvb3QuYXNKc29uQXJyYXkuc2l6ZSgpKQogICAgICAgICAgICBmb3IgKGVsZW1lbnQgaW4gcm9vdC5hc0pzb25BcnJheSkgewogICAgICAgICAgICAgICAgcGFyc2VkLmFkZChQYXJhZ3JhcGhSdWxlSW1wb3J0RW50cnkocGFyc2VSdWxlKGVsZW1lbnQpKSkKICAgICAgICAgICAgfQogICAgICAgICAgICBlbnRyaWVzID0gcGFyc2VkCiAgICAgICAgfSBlbHNlIGlmIChyb290LmlzSnNvbk9iamVjdCAmJiBpc1BhY2thZ2VFbnZlbG9wZShyb290LmFzSnNvbk9iamVjdCkpIHsKICAgICAgICAgICAgZW50cmllcyA9IHBhcnNlRW52ZWxvcGUocm9vdC5hc0pzb25PYmplY3QpCiAgICAgICAgfSBlbHNlIGlmIChyb290LmlzSnNvbk9iamVjdCkgewogICAgICAgICAgICBlbnRyaWVzID0gbGlzdE9mKFBhcmFncmFwaFJ1bGVJbXBvcnRFbnRyeShwYXJzZVJ1bGUocm9vdCkpKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJQYXJhZ3JhcGggcnVsZSBwYWNrYWdlIG11c3QgYmUgYSBKU09OIG9iamVjdCBvciBhcnJheSIpCiAgICAgICAgfQogICAgICAgIHZhbGlkYXRlRW50cmllcyhlbnRyaWVzKQogICAgICAgIHJldHVybiBQYXJhZ3JhcGhSdWxlSW1wb3J0UGFja2FnZShlbnRyaWVzKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlRW52ZWxvcGUocm9vdDogSnNvbk9iamVjdCk6IExpc3Q8UGFyYWdyYXBoUnVsZUltcG9ydEVudHJ5PiB7CiAgICAgICAgdmFsIGZvcm1hdEVsZW1lbnQgPSByb290LmdldCgiZm9ybWF0IikKICAgICAgICB2YWwgZm9ybWF0ID0gaWYgKGZvcm1hdEVsZW1lbnQgPT0gbnVsbCB8fCBmb3JtYXRFbGVtZW50LmlzSnNvbk51bGwpIG51bGwgZWxzZSBmb3JtYXRFbGVtZW50LmFzU3RyaW5nCiAgICAgICAgaWYgKGZvcm1hdCAhPSBGT1JNQVQpIHRocm93IElPRXhjZXB0aW9uKCJVbnN1cHBvcnRlZCBwYXJhZ3JhcGggcnVsZSBwYWNrYWdlIGZvcm1hdCIpCiAgICAgICAgdmFsIHZlcnNpb25FbGVtZW50ID0gcm9vdC5nZXQoInNjaGVtYVZlcnNpb24iKQogICAgICAgIHZhbCBzY2hlbWFWZXJzaW9uID0gaWYgKHZlcnNpb25FbGVtZW50ID09IG51bGwgfHwgdmVyc2lvbkVsZW1lbnQuaXNKc29uTnVsbCkgbnVsbCBlbHNlIHZlcnNpb25FbGVtZW50LmFzSW50CiAgICAgICAgaWYgKHNjaGVtYVZlcnNpb24gIT0gU0NIRU1BX1ZFUlNJT04pIHsKICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oIlVuc3VwcG9ydGVkIHBhcmFncmFwaCBydWxlIHNjaGVtYSB2ZXJzaW9uOiAkc2NoZW1hVmVyc2lvbiIpCiAgICAgICAgfQogICAgICAgIHZhbCBydWxlcyA9IHJvb3QuZ2V0KCJydWxlcyIpCiAgICAgICAgaWYgKHJ1bGVzID09IG51bGwgfHwgIXJ1bGVzLmlzSnNvbkFycmF5KSB7CiAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJQYXJhZ3JhcGggcnVsZSBwYWNrYWdlIGlzIG1pc3NpbmcgcnVsZXMiKQogICAgICAgIH0KICAgICAgICB2YWwgcGFyc2VkID0gQXJyYXlMaXN0PFBhcmFncmFwaFJ1bGVJbXBvcnRFbnRyeT4ocnVsZXMuYXNKc29uQXJyYXkuc2l6ZSgpKQogICAgICAgIGZvciAoZWxlbWVudCBpbiBydWxlcy5hc0pzb25BcnJheSkgewogICAgICAgICAgICBpZiAoIWVsZW1lbnQuaXNKc29uT2JqZWN0KSB0aHJvdyBJT0V4Y2VwdGlvbigiUGFyYWdyYXBoIHJ1bGUgZW50cnkgbXVzdCBiZSBhbiBvYmplY3QiKQogICAgICAgICAgICB2YWwgZW50cnkgPSBlbGVtZW50LmFzSnNvbk9iamVjdAogICAgICAgICAgICB2YWwgcnVsZUVsZW1lbnQgPSBlbnRyeS5nZXQoInJ1bGUiKQogICAgICAgICAgICAgICAgPzogdGhyb3cgSU9FeGNlcHRpb24oIlBhcmFncmFwaCBydWxlIGVudHJ5IGlzIG1pc3NpbmcgcnVsZSIpCiAgICAgICAgICAgIHZhbCB2YXJzSW5jbHVkZWQgPSBlbnRyeS5oYXMoInZhcnMiKQogICAgICAgICAgICB2YWwgdmFyc0VsZW1lbnQgPSBlbnRyeS5nZXQoInZhcnMiKQogICAgICAgICAgICB2YWwgdmFycyA9IGlmICh2YXJzRWxlbWVudCA9PSBudWxsKSBlbXB0eU1hcCgpIGVsc2UgcGFyc2VWYXJzKHZhcnNFbGVtZW50KQogICAgICAgICAgICB2YWwgZXhwb3J0RWxlbWVudCA9IGVudHJ5LmdldCgiZXhwb3J0SWQiKQogICAgICAgICAgICB2YXIgZXhwb3J0SWQ6IFN0cmluZz8gPSBudWxsCiAgICAgICAgICAgIGlmIChleHBvcnRFbGVtZW50ICE9IG51bGwgJiYgIWV4cG9ydEVsZW1lbnQuaXNKc29uTnVsbCkgewogICAgICAgICAgICAgICAgZXhwb3J0SWQgPSBleHBvcnRFbGVtZW50LmFzU3RyaW5nLnRyaW0oKS5pZkVtcHR5IHsgbnVsbCB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcGFyc2VkLmFkZChQYXJhZ3JhcGhSdWxlSW1wb3J0RW50cnkocGFyc2VSdWxlKHJ1bGVFbGVtZW50KSwgdmFycywgdmFyc0luY2x1ZGVkLCBleHBvcnRJZCkpCiAgICAgICAgfQogICAgICAgIHJldHVybiBwYXJzZWQKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwYXJzZVJ1bGUoZWxlbWVudDogSnNvbkVsZW1lbnQpOiBQYXJhZ3JhcGhSdWxlIHsKICAgICAgICB0cnkgewogICAgICAgICAgICByZXR1cm4gR1NPTi5mcm9tSnNvbihlbGVtZW50LCBQYXJhZ3JhcGhSdWxlOjpjbGFzcy5qYXZhKQogICAgICAgICAgICAgICAgPzogdGhyb3cgSU9FeGNlcHRpb24oIlBhcmFncmFwaCBydWxlIGVudHJ5IGlzIGVtcHR5IikKICAgICAgICB9IGNhdGNoIChlcnJvcjogSU9FeGNlcHRpb24pIHsKICAgICAgICAgICAgdGhyb3cgZXJyb3IKICAgICAgICB9IGNhdGNoIChlcnJvcjogVGhyb3dhYmxlKSB7CiAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJJbnZhbGlkIHBhcmFncmFwaCBydWxlIGVudHJ5IiwgZXJyb3IpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlVmFycyhlbGVtZW50OiBKc29uRWxlbWVudCk6IE1hcDxTdHJpbmcsIFN0cmluZz4gewogICAgICAgIGlmICghZWxlbWVudC5pc0pzb25PYmplY3QpIHRocm93IElPRXhjZXB0aW9uKCJQYXJhZ3JhcGggcnVsZSB2YXJzIG11c3QgYmUgYW4gb2JqZWN0IikKICAgICAgICB2YWwgcGFyc2VkID0gTGlua2VkSGFzaE1hcDxTdHJpbmcsIFN0cmluZz4oKQogICAgICAgIGZvciAoKG5hbWUsIHZhbHVlKSBpbiBlbGVtZW50LmFzSnNvbk9iamVjdC5lbnRyeVNldCgpKSB7CiAgICAgICAgICAgIGlmICghdmFsdWUuaXNKc29uUHJpbWl0aXZlIHx8ICF2YWx1ZS5hc0pzb25QcmltaXRpdmUuaXNTdHJpbmcpIHsKICAgICAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJQYXJhZ3JhcGggcnVsZSB2YXIgdmFsdWVzIG11c3QgYmUgc3RyaW5ncyIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcGFyc2VkW25hbWVdID0gdmFsdWUuYXNTdHJpbmcKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHBhcnNlZAogICAgfQoKICAgIHByaXZhdGUgZnVuIHZhbGlkYXRlRW50cmllcyhlbnRyaWVzOiBMaXN0PFBhcmFncmFwaFJ1bGVJbXBvcnRFbnRyeT4pIHsKICAgICAgICBpZiAoZW50cmllcy5pc0VtcHR5KCkpIHRocm93IElPRXhjZXB0aW9uKCJQYXJhZ3JhcGggcnVsZSBwYWNrYWdlIGlzIGVtcHR5IikKICAgICAgICBpZiAoZW50cmllcy5zaXplID4gTUFYX1JVTEVTKSB0aHJvdyBJT0V4Y2VwdGlvbigiUGFyYWdyYXBoIHJ1bGUgcGFja2FnZSBjb250YWlucyB0b28gbWFueSBydWxlcyIpCiAgICAgICAgZm9yIChlbnRyeSBpbiBlbnRyaWVzKSB7CiAgICAgICAgICAgIHZhbGlkYXRlUnVsZShlbnRyeSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdmFsaWRhdGVSdWxlKGVudHJ5OiBQYXJhZ3JhcGhSdWxlSW1wb3J0RW50cnkpIHsKICAgICAgICB2YWwgcnVsZSA9IGVudHJ5LnJ1bGUKICAgICAgICBydWxlLm5hbWUgPSBydWxlLm5hbWUudHJpbSgpCiAgICAgICAgaWYgKHJ1bGUubmFtZS5pc0VtcHR5KCkpIHRocm93IElPRXhjZXB0aW9uKCJQYXJhZ3JhcGggcnVsZSBuYW1lIG11c3Qgbm90IGJlIGVtcHR5IikKICAgICAgICBpZiAocnVsZS5uYW1lLmxlbmd0aCA+IE1BWF9QQVJBR1JBUEhfUlVMRV9OQU1FX0NIQVJTKSB7CiAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJQYXJhZ3JhcGggcnVsZSBuYW1lIGlzIHRvbyBsb25nIikKICAgICAgICB9CiAgICAgICAgdmFsaWRhdGVUZXh0KCJzY3JpcHQiLCBydWxlLnNjcmlwdCwgTUFYX1NDUklQVF9DSEFSUywgdHJ1ZSkKICAgICAgICB2YWxpZGF0ZVRleHQoImpzTGliIiwgcnVsZS5qc0xpYiwgTUFYX1NDUklQVF9DSEFSUywgZmFsc2UpCiAgICAgICAgdmFsaWRhdGVUZXh0KCJsb2dpblVpIiwgcnVsZS5sb2dpblVpLCBNQVhfU0NSSVBUX0NIQVJTLCBmYWxzZSkKICAgICAgICAvLyBCYXNlU291cmNlLmdldExvZ2luSnMoKSBldmFsdWF0ZXMgbG9naW5VcmwgYXMgSmF2YVNjcmlwdC4gSXQgbWF5IGxlZ2l0aW1hdGVseSBjb250YWluCiAgICAgICAgLy8gc3BhY2VzLCB0YWJzIGFuZCBsaW5lIGJyZWFrcywgc28gdmFsaWRhdGUgaXQgYXMgYSBzY3JpcHQgcmF0aGVyIHRoYW4gYXMgYSBuZXR3b3JrIFVSTC4KICAgICAgICB2YWxpZGF0ZVRleHQoImxvZ2luVXJsIiwgcnVsZS5sb2dpblVybCwgTUFYX1NDUklQVF9DSEFSUywgZmFsc2UpCiAgICAgICAgaWYgKGVudHJ5LnZhcnMuc2l6ZSA+IE1BWF9WQVJTX1BFUl9SVUxFKSB7CiAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJQYXJhZ3JhcGggcnVsZSBjb250YWlucyB0b28gbWFueSB2YXJpYWJsZXMiKQogICAgICAgIH0KICAgICAgICB2YWwgZXhwb3J0SWQgPSBlbnRyeS5leHBvcnRJZAogICAgICAgIGlmIChleHBvcnRJZCAhPSBudWxsICYmCiAgICAgICAgICAgIChleHBvcnRJZC5sZW5ndGggPiBNQVhfUEFSQUdSQVBIX1JVTEVfTkFNRV9DSEFSUyB8fCBleHBvcnRJZC5hbnkgeyBpdC5pc0lTT0NvbnRyb2woKSB9KQogICAgICAgICkgewogICAgICAgICAgICB0aHJvdyBJT0V4Y2VwdGlvbigiUGFyYWdyYXBoIHJ1bGUgZXhwb3J0SWQgaXMgaW52YWxpZCIpCiAgICAgICAgfQogICAgICAgIGZvciAoKG5hbWUsIHZhbHVlKSBpbiBlbnRyeS52YXJzKSB7CiAgICAgICAgICAgIGlmIChuYW1lLmxlbmd0aCA+IE1BWF9WQVJfTkFNRV9DSEFSUyB8fCBuYW1lLmFueSB7IGl0ID09ICdcdTAwMDAnIH0pIHsKICAgICAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJQYXJhZ3JhcGggcnVsZSB2YXJpYWJsZSBuYW1lIGlzIGludmFsaWQiKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICh2YWx1ZS5sZW5ndGggPiBNQVhfVkFSX1ZBTFVFX0NIQVJTIHx8IHZhbHVlLmFueSB7IGl0ID09ICdcdTAwMDAnIH0pIHsKICAgICAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJQYXJhZ3JhcGggcnVsZSB2YXJpYWJsZSB2YWx1ZSBpcyBpbnZhbGlkIikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB2YWxpZGF0ZVRleHQoZmllbGQ6IFN0cmluZywgdmFsdWU6IFN0cmluZywgbWF4Q2hhcnM6IEludCwgcmVxdWlyZWQ6IEJvb2xlYW4pIHsKICAgICAgICBpZiAocmVxdWlyZWQgJiYgdmFsdWUuaXNCbGFuaygpKSB0aHJvdyBJT0V4Y2VwdGlvbigiUGFyYWdyYXBoIHJ1bGUgJGZpZWxkIG11c3Qgbm90IGJlIGVtcHR5IikKICAgICAgICBpZiAodmFsdWUubGVuZ3RoID4gbWF4Q2hhcnMpIHRocm93IElPRXhjZXB0aW9uKCJQYXJhZ3JhcGggcnVsZSAkZmllbGQgaXMgdG9vIGxvbmciKQogICAgICAgIGlmICh2YWx1ZS5hbnkgeyBpdCA9PSAnXHUwMDAwJyB9KSB0aHJvdyBJT0V4Y2VwdGlvbigiUGFyYWdyYXBoIHJ1bGUgJGZpZWxkIGNvbnRhaW5zIGludmFsaWQgY2hhcmFjdGVycyIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNQYWNrYWdlRW52ZWxvcGUocm9vdDogSnNvbk9iamVjdCk6IEJvb2xlYW4gPQogICAgICAgIHJvb3QuaGFzKCJmb3JtYXQiKSB8fCByb290Lmhhcygic2NoZW1hVmVyc2lvbiIpIHx8IHJvb3QuaGFzKCJydWxlcyIpCn0K
+package io.legado.app.ui.association
+
+import com.google.gson.JsonElement
+import com.google.gson.JsonObject
+import com.google.gson.JsonParser
+import io.legado.app.data.entities.ParagraphRule
+import io.legado.app.utils.GSON
+import java.io.File
+import java.io.IOException
+
+object ParagraphRulePackageParser {
+    const val FORMAT = "legado.paragraph-rules"
+    const val SCHEMA_VERSION = 1
+    private const val MAX_RULES = 256
+    private const val MAX_SCRIPT_CHARS = 1_048_576
+    private const val MAX_VARS_PER_RULE = 256
+    private const val MAX_VAR_NAME_CHARS = 200
+    private const val MAX_VAR_VALUE_CHARS = 65_536
+
+    fun parse(file: File): ParagraphRuleImportPackage {
+        ParagraphRuleImportPolicy.requirePackageFile(file)
+        val root = file.bufferedReader(Charsets.UTF_8).use { reader ->
+            JsonParser.parseReader(reader)
+        }
+        return parseElement(root)
+    }
+
+    internal fun parse(raw: String): ParagraphRuleImportPackage {
+        ParagraphRuleImportPolicy.requirePackageText(raw)
+        return parseElement(JsonParser.parseString(raw))
+    }
+
+    private fun parseElement(root: JsonElement): ParagraphRuleImportPackage {
+        val entries: List<ParagraphRuleImportEntry>
+        if (root.isJsonArray) {
+            val parsed = ArrayList<ParagraphRuleImportEntry>(root.asJsonArray.size())
+            for (element in root.asJsonArray) {
+                parsed.add(ParagraphRuleImportEntry(parseRule(element)))
+            }
+            entries = parsed
+        } else if (root.isJsonObject && isPackageEnvelope(root.asJsonObject)) {
+            entries = parseEnvelope(root.asJsonObject)
+        } else if (root.isJsonObject) {
+            entries = listOf(ParagraphRuleImportEntry(parseRule(root)))
+        } else {
+            throw IOException("Paragraph rule package must be a JSON object or array")
+        }
+        validateEntries(entries)
+        return ParagraphRuleImportPackage(entries)
+    }
+
+    private fun parseEnvelope(root: JsonObject): List<ParagraphRuleImportEntry> {
+        val formatElement = root.get("format")
+        val format = if (formatElement == null || formatElement.isJsonNull) null else formatElement.asString
+        if (format != FORMAT) throw IOException("Unsupported paragraph rule package format")
+        val versionElement = root.get("schemaVersion")
+        val schemaVersion = if (versionElement == null || versionElement.isJsonNull) null else versionElement.asInt
+        if (schemaVersion != SCHEMA_VERSION) {
+            throw IOException("Unsupported paragraph rule schema version: $schemaVersion")
+        }
+        val rules = root.get("rules")
+        if (rules == null || !rules.isJsonArray) {
+            throw IOException("Paragraph rule package is missing rules")
+        }
+        val parsed = ArrayList<ParagraphRuleImportEntry>(rules.asJsonArray.size())
+        for (element in rules.asJsonArray) {
+            if (!element.isJsonObject) throw IOException("Paragraph rule entry must be an object")
+            val entry = element.asJsonObject
+            val ruleElement = entry.get("rule")
+                ?: throw IOException("Paragraph rule entry is missing rule")
+            val varsIncluded = entry.has("vars")
+            val varsElement = entry.get("vars")
+            val vars = if (varsElement == null) emptyMap() else parseVars(varsElement)
+            val exportElement = entry.get("exportId")
+            var exportId: String? = null
+            if (exportElement != null && !exportElement.isJsonNull) {
+                exportId = exportElement.asString.trim().ifEmpty { null }
+            }
+            parsed.add(ParagraphRuleImportEntry(parseRule(ruleElement), vars, varsIncluded, exportId))
+        }
+        return parsed
+    }
+
+    private fun parseRule(element: JsonElement): ParagraphRule {
+        try {
+            return GSON.fromJson(element, ParagraphRule::class.java)
+                ?: throw IOException("Paragraph rule entry is empty")
+        } catch (error: IOException) {
+            throw error
+        } catch (error: Throwable) {
+            throw IOException("Invalid paragraph rule entry", error)
+        }
+    }
+
+    private fun parseVars(element: JsonElement): Map<String, String> {
+        if (!element.isJsonObject) throw IOException("Paragraph rule vars must be an object")
+        val parsed = LinkedHashMap<String, String>()
+        for ((name, value) in element.asJsonObject.entrySet()) {
+            if (!value.isJsonPrimitive || !value.asJsonPrimitive.isString) {
+                throw IOException("Paragraph rule var values must be strings")
+            }
+            parsed[name] = value.asString
+        }
+        return parsed
+    }
+
+    private fun validateEntries(entries: List<ParagraphRuleImportEntry>) {
+        if (entries.isEmpty()) throw IOException("Paragraph rule package is empty")
+        if (entries.size > MAX_RULES) throw IOException("Paragraph rule package contains too many rules")
+        for (entry in entries) {
+            validateRule(entry)
+        }
+    }
+
+    private fun validateRule(entry: ParagraphRuleImportEntry) {
+        val rule = entry.rule
+        rule.name = rule.name.trim()
+        if (rule.name.isEmpty()) throw IOException("Paragraph rule name must not be empty")
+        if (rule.name.length > MAX_PARAGRAPH_RULE_NAME_CHARS) {
+            throw IOException("Paragraph rule name is too long")
+        }
+        validateText("script", rule.script, MAX_SCRIPT_CHARS, true)
+        validateText("jsLib", rule.jsLib, MAX_SCRIPT_CHARS, false)
+        validateText("loginUi", rule.loginUi, MAX_SCRIPT_CHARS, false)
+        // BaseSource.getLoginJs() evaluates loginUrl as JavaScript. It may legitimately contain
+        // spaces, tabs and line breaks, so validate it as a script rather than as a network URL.
+        validateText("loginUrl", rule.loginUrl, MAX_SCRIPT_CHARS, false)
+        if (entry.vars.size > MAX_VARS_PER_RULE) {
+            throw IOException("Paragraph rule contains too many variables")
+        }
+        val exportId = entry.exportId
+        if (exportId != null &&
+            (exportId.length > MAX_PARAGRAPH_RULE_NAME_CHARS || exportId.any { it.isISOControl() })
+        ) {
+            throw IOException("Paragraph rule exportId is invalid")
+        }
+        for ((name, value) in entry.vars) {
+            if (name.length > MAX_VAR_NAME_CHARS || name.any { it == '\u0000' }) {
+                throw IOException("Paragraph rule variable name is invalid")
+            }
+            if (value.length > MAX_VAR_VALUE_CHARS || value.any { it == '\u0000' }) {
+                throw IOException("Paragraph rule variable value is invalid")
+            }
+        }
+    }
+
+    private fun validateText(field: String, value: String, maxChars: Int, required: Boolean) {
+        if (required && value.isBlank()) throw IOException("Paragraph rule $field must not be empty")
+        if (value.length > maxChars) throw IOException("Paragraph rule $field is too long")
+        if (value.any { it == '\u0000' }) throw IOException("Paragraph rule $field contains invalid characters")
+    }
+
+    private fun isPackageEnvelope(root: JsonObject): Boolean =
+        root.has("format") || root.has("schemaVersion") || root.has("rules")
+}

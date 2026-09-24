@@ -1,1 +1,282 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuU2hhcmVkUHJlZmVyZW5jZXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uQ29sb3JJbnQKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uQ29sb3JSZXMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuRGlzcG9zYWJsZUVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dAppbXBvcnQgYW5kcm9pZHguY29yZS5jb250ZW50LkNvbnRleHRDb21wYXQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuZ3JhcGhpY3MudG9Db2xvckludAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuQ29sb3JVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5kZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZkludAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRQcmVmU3RyaW5nCmltcG9ydCBqYXZhLmlvLkZpbGUKCmRhdGEgY2xhc3MgVGhlbWVVaVBhbGV0dGUoCiAgICBAcGFyYW06Q29sb3JJbnQgdmFsIGNhcmRDb2xvcjogSW50LAogICAgQHBhcmFtOkNvbG9ySW50IHZhbCBtdXRlZENvbG9yOiBJbnQsCiAgICBAcGFyYW06Q29sb3JJbnQgdmFsIHNlYXJjaEZpZWxkQmFja2dyb3VuZENvbG9yOiBJbnQsCiAgICBAcGFyYW06Q29sb3JJbnQgdmFsIHRhYkJhY2tncm91bmRDb2xvcjogSW50LAogICAgQHBhcmFtOkNvbG9ySW50IHZhbCBzaGVsZkNvbG9yOiBJbnQsCiAgICBAcGFyYW06Q29sb3JJbnQgdmFsIGRpdmlkZXJDb2xvcjogSW50LAogICAgdmFsIGhhc0N1c3RvbUNhcmRDb2xvcjogQm9vbGVhbiwKICAgIHZhbCBoYXNDdXN0b21NdXRlZENvbG9yOiBCb29sZWFuLAogICAgdmFsIHNpZ25hdHVyZTogU3RyaW5nCikKCnByaXZhdGUgdmFsIHRoZW1lVWlDb2xvcktleXMgPSBsaXN0T2YoCiAgICBQcmVmZXJLZXkudGhlbWVDYXJkQ29sb3IsCiAgICBQcmVmZXJLZXkudGhlbWVDYXJkQ29sb3JOLAogICAgUHJlZmVyS2V5LnRoZW1lTXV0ZWRDb2xvciwKICAgIFByZWZlcktleS50aGVtZU11dGVkQ29sb3JOLAogICAgUHJlZmVyS2V5LnRoZW1lU2VhcmNoRmllbGRCYWNrZ3JvdW5kQ29sb3IsCiAgICBQcmVmZXJLZXkudGhlbWVTZWFyY2hGaWVsZEJhY2tncm91bmRDb2xvck4sCiAgICBQcmVmZXJLZXkudGhlbWVUYWJCYWNrZ3JvdW5kQ29sb3IsCiAgICBQcmVmZXJLZXkudGhlbWVUYWJCYWNrZ3JvdW5kQ29sb3JOLAogICAgUHJlZmVyS2V5LnRoZW1lU2hlbGZDb2xvciwKICAgIFByZWZlcktleS50aGVtZVNoZWxmQ29sb3JOCikKcHJpdmF0ZSB2YWwgdGhlbWVVaVNoYXBlS2V5cyA9IGxpc3RPZigKICAgIFByZWZlcktleS5wYW5lbEJvcmRlckNvbG9yLAogICAgUHJlZmVyS2V5LnBhbmVsQm9yZGVyQ29sb3JOLAogICAgUHJlZmVyS2V5LnBhbmVsQm9yZGVyQWxwaGEsCiAgICBQcmVmZXJLZXkucGFuZWxCb3JkZXJBbHBoYU4sCiAgICBQcmVmZXJLZXkucGFuZWxCZ0ltYWdlLAogICAgUHJlZmVyS2V5LnBhbmVsQmdJbWFnZU4sCiAgICBQcmVmZXJLZXkucGFuZWxCZ1NjYWxlVHlwZSwKICAgIFByZWZlcktleS5wYW5lbEJnU2NhbGVUeXBlTiwKICAgIFByZWZlcktleS51aUNvcm5lclNjYWxlLAogICAgUHJlZmVyS2V5LnVpQ29ybmVyU2NhbGVOLAogICAgUHJlZmVyS2V5LnVpQ29ybmVyU2VhcmNoRm9sbG93LAogICAgUHJlZmVyS2V5LnVpQ29ybmVyU2VhcmNoRm9sbG93TiwKICAgIFByZWZlcktleS51aUNvcm5lclJlcGx5Rm9sbG93LAogICAgUHJlZmVyS2V5LnVpQ29ybmVyUmVwbHlGb2xsb3dOLAogICAgUHJlZmVyS2V5LnVpTGF5b3V0QWxwaGEsCiAgICBQcmVmZXJLZXkudWlMYXlvdXRBbHBoYU4sCiAgICBQcmVmZXJLZXkudWlDb3JuZXJFZmZlY3RMZXZlbCwKICAgIFByZWZlcktleS5kaWFsb2dBbHBoYSwKICAgIFByZWZlcktleS5kaWFsb2dBbHBoYU4sCiAgICBQcmVmZXJLZXkudGhlbWVDYXJkU2hhZG93LAogICAgUHJlZmVyS2V5LnRoZW1lQ2FyZFNoYWRvd04sCiAgICBQcmVmZXJLZXkudGhlbWVDYXJkQmFja2dyb3VuZEJsdXIsCiAgICBQcmVmZXJLZXkudGhlbWVDYXJkQmFja2dyb3VuZEJsdXJOLAogICAgUHJlZmVyS2V5LmJvb2tDb3ZlclNoYWRvdwopCnByaXZhdGUgdmFsIHRoZW1lVWlUeXBvZ3JhcGh5S2V5cyA9IGxpc3RPZigKICAgIFByZWZlcktleS5mb250U2NhbGUsCiAgICBQcmVmZXJLZXkuZm9udFNjYWxlTiwKICAgIFByZWZlcktleS51aUZvbnRQYXRoLAogICAgUHJlZmVyS2V5LnVpRm9udFBhdGhOLAogICAgUHJlZmVyS2V5LnRpdGxlRm9udFBhdGgsCiAgICBQcmVmZXJLZXkudGl0bGVGb250UGF0aE4sCiAgICBQcmVmZXJLZXkudWlGb250Q29sb3IsCiAgICBQcmVmZXJLZXkudWlGb250Q29sb3JOLAogICAgUHJlZmVyS2V5LnRpdGxlRm9udENvbG9yLAogICAgUHJlZmVyS2V5LnRpdGxlRm9udENvbG9yTgopCnByaXZhdGUgdmFsIHRoZW1lVWlEZXBlbmRlbmN5S2V5U2V0ID0gKAogICAgdGhlbWVVaUNvbG9yS2V5cyArIHRoZW1lVWlTaGFwZUtleXMgKyB0aGVtZVVpVHlwb2dyYXBoeUtleXMgKyBsaXN0T2YoCiAgICAgICAgUHJlZmVyS2V5LnRoZW1lTW9kZSwKICAgICAgICBQcmVmZXJLZXkuY1ByaW1hcnksCiAgICAgICAgUHJlZmVyS2V5LmNBY2NlbnQsCiAgICAgICAgUHJlZmVyS2V5LmNCYWNrZ3JvdW5kLAogICAgICAgIFByZWZlcktleS5jQkJhY2tncm91bmQsCiAgICAgICAgUHJlZmVyS2V5LmNOUHJpbWFyeSwKICAgICAgICBQcmVmZXJLZXkuY05BY2NlbnQsCiAgICAgICAgUHJlZmVyS2V5LmNOQmFja2dyb3VuZCwKICAgICAgICBQcmVmZXJLZXkuY05CQmFja2dyb3VuZAogICAgKQopLnRvU2V0KCkKCmZ1biBDb250ZXh0LnRoZW1lVWlQYWxldHRlKCk6IFRoZW1lVWlQYWxldHRlIHsKICAgIHZhbCBjdXN0b21DYXJkQ29sb3IgPSB0aGVtZUNvbG9yT3JOdWxsKFByZWZlcktleS50aGVtZUNhcmRDb2xvcikKICAgIHZhbCBjdXN0b21NdXRlZENvbG9yID0gdGhlbWVDb2xvck9yTnVsbChQcmVmZXJLZXkudGhlbWVNdXRlZENvbG9yKQogICAgcmV0dXJuIFRoZW1lVWlQYWxldHRlKAogICAgICAgIGNhcmRDb2xvciA9IGN1c3RvbUNhcmRDb2xvciA/OiB0aGVtZUNhcmRDb2xvck9yRGVmYXVsdCgpLAogICAgICAgIG11dGVkQ29sb3IgPSBjdXN0b21NdXRlZENvbG9yID86IHRoZW1lTXV0ZWRDb2xvck9yRGVmYXVsdCgpLAogICAgICAgIHNlYXJjaEZpZWxkQmFja2dyb3VuZENvbG9yID0gdGhlbWVTZWFyY2hGaWVsZEJhY2tncm91bmRDb2xvck9yRGVmYXVsdCgpLAogICAgICAgIHRhYkJhY2tncm91bmRDb2xvciA9IHRoZW1lVGFiQmFja2dyb3VuZENvbG9yT3JEZWZhdWx0KCksCiAgICAgICAgc2hlbGZDb2xvciA9IHRoZW1lU2hlbGZDb2xvck9yRGVmYXVsdCgpLAogICAgICAgIGRpdmlkZXJDb2xvciA9IHRoZW1lRGl2aWRlckNvbG9yT3JEZWZhdWx0KCksCiAgICAgICAgaGFzQ3VzdG9tQ2FyZENvbG9yID0gY3VzdG9tQ2FyZENvbG9yICE9IG51bGwsCiAgICAgICAgaGFzQ3VzdG9tTXV0ZWRDb2xvciA9IGN1c3RvbU11dGVkQ29sb3IgIT0gbnVsbCwKICAgICAgICBzaWduYXR1cmUgPSB0aGVtZVVpU2lnbmF0dXJlKCkKICAgICkKfQoKQENvbXBvc2FibGUKZnVuIHJlbWVtYmVyVGhlbWVVaVBhbGV0dGUoKTogVGhlbWVVaVBhbGV0dGUgewogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudAogICAgdmFyIHNpZ25hdHVyZSBieSByZW1lbWJlcihjb250ZXh0KSB7CiAgICAgICAgbXV0YWJsZVN0YXRlT2YoY29udGV4dC50aGVtZVVpU2lnbmF0dXJlKCkpCiAgICB9CiAgICBEaXNwb3NhYmxlRWZmZWN0KGNvbnRleHQpIHsKICAgICAgICB2YWwgZGVmYXVsdFByZWZzID0gY29udGV4dC5kZWZhdWx0U2hhcmVkUHJlZmVyZW5jZXMKICAgICAgICB2YWwgdGhlbWVTdG9yZVByZWZzID0gVGhlbWVTdG9yZS5wcmVmcyhjb250ZXh0KQogICAgICAgIHZhbCBkZWZhdWx0TGlzdGVuZXIgPSBTaGFyZWRQcmVmZXJlbmNlcy5PblNoYXJlZFByZWZlcmVuY2VDaGFuZ2VMaXN0ZW5lciB7IF8sIGtleSAtPgogICAgICAgICAgICBpZiAoa2V5ICE9IG51bGwgJiYga2V5IGluIHRoZW1lVWlEZXBlbmRlbmN5S2V5U2V0KSB7CiAgICAgICAgICAgICAgICBzaWduYXR1cmUgPSBjb250ZXh0LnRoZW1lVWlTaWduYXR1cmUoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHZhbCB0aGVtZVN0b3JlTGlzdGVuZXIgPSBTaGFyZWRQcmVmZXJlbmNlcy5PblNoYXJlZFByZWZlcmVuY2VDaGFuZ2VMaXN0ZW5lciB7IF8sIGtleSAtPgogICAgICAgICAgICBpZiAoa2V5ID09IFRoZW1lU3RvcmVQcmVmS2V5cy5WQUxVRVNfQ0hBTkdFRCkgewogICAgICAgICAgICAgICAgc2lnbmF0dXJlID0gY29udGV4dC50aGVtZVVpU2lnbmF0dXJlKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBkZWZhdWx0UHJlZnMucmVnaXN0ZXJPblNoYXJlZFByZWZlcmVuY2VDaGFuZ2VMaXN0ZW5lcihkZWZhdWx0TGlzdGVuZXIpCiAgICAgICAgdGhlbWVTdG9yZVByZWZzLnJlZ2lzdGVyT25TaGFyZWRQcmVmZXJlbmNlQ2hhbmdlTGlzdGVuZXIodGhlbWVTdG9yZUxpc3RlbmVyKQogICAgICAgIG9uRGlzcG9zZSB7CiAgICAgICAgICAgIGRlZmF1bHRQcmVmcy51bnJlZ2lzdGVyT25TaGFyZWRQcmVmZXJlbmNlQ2hhbmdlTGlzdGVuZXIoZGVmYXVsdExpc3RlbmVyKQogICAgICAgICAgICB0aGVtZVN0b3JlUHJlZnMudW5yZWdpc3Rlck9uU2hhcmVkUHJlZmVyZW5jZUNoYW5nZUxpc3RlbmVyKHRoZW1lU3RvcmVMaXN0ZW5lcikKICAgICAgICB9CiAgICB9CiAgICByZXR1cm4gcmVtZW1iZXIoY29udGV4dCwgc2lnbmF0dXJlKSB7CiAgICAgICAgY29udGV4dC50aGVtZVVpUGFsZXR0ZSgpCiAgICB9Cn0KCmZ1biBDb250ZXh0LnRoZW1lVWlTaWduYXR1cmUoKTogU3RyaW5nIHsKICAgIHZhbCB0aGVtZU1vZGUgPSBnZXRQcmVmU3RyaW5nKFByZWZlcktleS50aGVtZU1vZGUsICIwIikKICAgIHZhbCByYXdQcmVmcyA9IHRoZW1lVWlDb2xvcktleXMuam9pblRvU3RyaW5nKCJ8IikgeyBrZXkgLT4KICAgICAgICAiJHtrZXl9PSR7Z2V0UHJlZlN0cmluZyhrZXkpLm9yRW1wdHkoKX0iCiAgICB9CiAgICB2YWwgc2hhcGVQcmVmcyA9IGxpc3RPZigKICAgICAgICAiYm9yZGVyPSR7Z2V0UHJlZlN0cmluZyhQcmVmZXJLZXkucGFuZWxCb3JkZXJDb2xvcikub3JFbXB0eSgpfSIsCiAgICAgICAgImJvcmRlck49JHtnZXRQcmVmU3RyaW5nKFByZWZlcktleS5wYW5lbEJvcmRlckNvbG9yTikub3JFbXB0eSgpfSIsCiAgICAgICAgImJvcmRlckFscGhhPSR7Z2V0UHJlZkludChQcmVmZXJLZXkucGFuZWxCb3JkZXJBbHBoYSwgMTAwKX0iLAogICAgICAgICJib3JkZXJBbHBoYU49JHtnZXRQcmVmSW50KFByZWZlcktleS5wYW5lbEJvcmRlckFscGhhTiwgMTAwKX0iLAogICAgICAgICJjb3JuZXI9JHtnZXRQcmVmU3RyaW5nKFRoZW1lUnVudGltZUtleXMudWlDb3JuZXJTY2FsZSgpLCAiMSIpLm9yRW1wdHkoKX0iLAogICAgICAgICJzZWFyY2hGb2xsb3c9JHtBcHBDb25maWcudWlDb3JuZXJTZWFyY2hGb2xsb3d9IiwKICAgICAgICAicmVwbHlGb2xsb3c9JHtBcHBDb25maWcudWlDb3JuZXJSZXBseUZvbGxvd30iLAogICAgICAgICJsYXlvdXRBbHBoYT0ke0FwcENvbmZpZy51aUxheW91dEFscGhhfSIsCiAgICAgICAgImRpYWxvZ0FscGhhPSR7QXBwQ29uZmlnLmRpYWxvZ0FscGhhfSIsCiAgICAgICAgImNhcmRTaGFkb3c9JHtnZXRQcmVmSW50KFRoZW1lUnVudGltZUtleXMudGhlbWVDYXJkU2hhZG93KCksIC0xKX0iLAogICAgICAgICJjYXJkQmFja2dyb3VuZEJsdXI9JHtnZXRQcmVmSW50KFRoZW1lUnVudGltZUtleXMudGhlbWVDYXJkQmFja2dyb3VuZEJsdXIoKSwgLTEpfSIsCiAgICAgICAgImJvb2tDb3ZlclNoYWRvdz0ke0FwcENvbmZpZy5ib29rQ292ZXJTaGFkb3d9IiwKICAgICAgICAiZm9udFNjYWxlPSR7Z2V0UHJlZkludChUaGVtZVJ1bnRpbWVLZXlzLmZvbnRTY2FsZSgpLCAwKX0iLAogICAgICAgICJ1aUZvbnQ9JHtnZXRQcmVmU3RyaW5nKFRoZW1lUnVudGltZUtleXMudWlGb250UGF0aCgpKS5vckVtcHR5KCl9IiwKICAgICAgICAidGl0bGVGb250PSR7Z2V0UHJlZlN0cmluZyhUaGVtZVJ1bnRpbWVLZXlzLnRpdGxlRm9udFBhdGgoKSkub3JFbXB0eSgpfSIsCiAgICAgICAgInVpRm9udENvbG9yPSR7Z2V0UHJlZlN0cmluZyhUaGVtZVJ1bnRpbWVLZXlzLnVpRm9udENvbG9yKCkpLm9yRW1wdHkoKX0iLAogICAgICAgICJ0aXRsZUZvbnRDb2xvcj0ke2dldFByZWZTdHJpbmcoVGhlbWVSdW50aW1lS2V5cy50aXRsZUZvbnRDb2xvcigpKS5vckVtcHR5KCl9IiwKICAgICAgICAicGFuZWxJbWFnZT0ke3RoZW1lUGFuZWxJbWFnZVNpZ25hdHVyZSgpfSIKICAgICkuam9pblRvU3RyaW5nKCJ8IikKICAgIHZhbCBjb21wdXRlZENvbG9ycyA9IGxpc3RPZigKICAgICAgICAiY2FyZD0ke3RoZW1lQ2FyZENvbG9yT3JEZWZhdWx0KCl9IiwKICAgICAgICAibXV0ZWQ9JHt0aGVtZU11dGVkQ29sb3JPckRlZmF1bHQoKX0iLAogICAgICAgICJzZWFyY2g9JHt0aGVtZVNlYXJjaEZpZWxkQmFja2dyb3VuZENvbG9yT3JEZWZhdWx0KCl9IiwKICAgICAgICAidGFiPSR7dGhlbWVUYWJCYWNrZ3JvdW5kQ29sb3JPckRlZmF1bHQoKX0iLAogICAgICAgICJzaGVsZj0ke3RoZW1lU2hlbGZDb2xvck9yRGVmYXVsdCgpfSIsCiAgICAgICAgImRpdmlkZXI9JHt0aGVtZURpdmlkZXJDb2xvck9yRGVmYXVsdCgpfSIKICAgICkuam9pblRvU3RyaW5nKCJ8IikKICAgIHJldHVybiAibW9kZT0kdGhlbWVNb2RlfG5pZ2h0PSR7QXBwQ29uZmlnLmlzTmlnaHRUaGVtZX18ZUluaz0ke0FwcENvbmZpZy5pc0VJbmtNb2RlfXx0aGVtZVN0b3JlPSR7VGhlbWVTdG9yZS52YWx1ZXNDaGFuZ2VkKHRoaXMpfXwkcmF3UHJlZnN8JHNoYXBlUHJlZnN8JGNvbXB1dGVkQ29sb3JzIgp9Cgpwcml2YXRlIGZ1biBDb250ZXh0LnRoZW1lUGFuZWxJbWFnZVNpZ25hdHVyZSgpOiBTdHJpbmcgewogICAgdmFsIGltYWdlS2V5ID0gaWYgKEFwcENvbmZpZy5pc05pZ2h0VGhlbWUpIFByZWZlcktleS5wYW5lbEJnSW1hZ2VOIGVsc2UgUHJlZmVyS2V5LnBhbmVsQmdJbWFnZQogICAgdmFsIHNjYWxlS2V5ID0gaWYgKEFwcENvbmZpZy5pc05pZ2h0VGhlbWUpIFByZWZlcktleS5wYW5lbEJnU2NhbGVUeXBlTiBlbHNlIFByZWZlcktleS5wYW5lbEJnU2NhbGVUeXBlCiAgICB2YWwgcGF0aCA9IGdldFByZWZTdHJpbmcoaW1hZ2VLZXkpLm9yRW1wdHkoKQogICAgdmFsIG1vZGUgPSBnZXRQcmVmU3RyaW5nKHNjYWxlS2V5KS5vckVtcHR5KCkKICAgIHZhbCBmaWxlS2V5ID0gcGF0aC50YWtlVW5sZXNzIHsgaXQuaXNCbGFuaygpIHx8IGl0LnN0YXJ0c1dpdGgoImh0dHAiLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfQogICAgICAgID8ubGV0KDo6RmlsZSkKICAgICAgICA/LnRha2VJZiB7IGl0LmV4aXN0cygpIH0KICAgICAgICA/LmxldCB7ICIke2l0LmFic29sdXRlUGF0aH06JHtpdC5sZW5ndGgoKX06JHtpdC5sYXN0TW9kaWZpZWQoKX0iIH0KICAgICAgICA/OiBwYXRoCiAgICByZXR1cm4gIiRmaWxlS2V5fCRtb2RlfCR7VWlDb3JuZXIubGF5b3V0QWxwaGEoKX0iCn0KCkBDb2xvckludApmdW4gQ29udGV4dC50aGVtZUNhcmRDb2xvck9yRGVmYXVsdCgpOiBJbnQgewogICAgcmV0dXJuIHRoZW1lQ29sb3JPckRlZmF1bHQoUHJlZmVyS2V5LnRoZW1lQ2FyZENvbG9yLCBSLmNvbG9yLmJhY2tncm91bmRfY2FyZCkKfQoKQENvbG9ySW50CmZ1biBDb250ZXh0LnRoZW1lTXV0ZWRDb2xvck9yRGVmYXVsdCgpOiBJbnQgewogICAgcmV0dXJuIHRoZW1lQ29sb3JPckRlZmF1bHQoUHJlZmVyS2V5LnRoZW1lTXV0ZWRDb2xvciwgUi5jb2xvci5iYWNrZ3JvdW5kX21lbnUpCn0KCkBDb2xvckludApmdW4gQ29udGV4dC50aGVtZVNlYXJjaEZpZWxkQmFja2dyb3VuZENvbG9yT3JEZWZhdWx0KCk6IEludCB7CiAgICByZXR1cm4gdGhlbWVDb2xvck9yRGVmYXVsdChQcmVmZXJLZXkudGhlbWVTZWFyY2hGaWVsZEJhY2tncm91bmRDb2xvciwgUi5jb2xvci5iYWNrZ3JvdW5kX21lbnUpCn0KCkBDb2xvckludApmdW4gQ29udGV4dC50aGVtZVNlYXJjaEZpZWxkQmFja2dyb3VuZENvbG9yT3JOdWxsKCk6IEludD8gewogICAgcmV0dXJuIHRoZW1lQ29sb3JPck51bGwoUHJlZmVyS2V5LnRoZW1lU2VhcmNoRmllbGRCYWNrZ3JvdW5kQ29sb3IpCn0KCkBDb2xvckludApmdW4gQ29udGV4dC50aGVtZVRhYkJhY2tncm91bmRDb2xvck9yRGVmYXVsdCgpOiBJbnQgewogICAgcmV0dXJuIHRoZW1lQ29sb3JPckRlZmF1bHQoUHJlZmVyS2V5LnRoZW1lVGFiQmFja2dyb3VuZENvbG9yLCBSLmNvbG9yLmJhY2tncm91bmRfbWVudSkKfQoKQENvbG9ySW50CmZ1biBDb250ZXh0LnRoZW1lU2hlbGZDb2xvck9yRGVmYXVsdCgpOiBJbnQgewogICAgcmV0dXJuIHRoZW1lQ29sb3JPck51bGwoUHJlZmVyS2V5LnRoZW1lU2hlbGZDb2xvcikgPzogYmFja2dyb3VuZENvbG9yCn0KCkBDb2xvckludApmdW4gQ29udGV4dC50aGVtZURpdmlkZXJDb2xvck9yRGVmYXVsdCgpOiBJbnQgewogICAgaWYgKCFoYXNDdXN0b21UaGVtZVN1cmZhY2VDb2xvcnMoKSkgewogICAgICAgIHJldHVybiBDb250ZXh0Q29tcGF0LmdldENvbG9yKHRoaXMsIFIuY29sb3IuYmdfZGl2aWRlcl9saW5lKQogICAgfQogICAgdmFsIHN1cmZhY2UgPSB0aGVtZUNhcmRDb2xvck9yRGVmYXVsdCgpCiAgICB2YWwgZWRnZSA9IGlmIChDb2xvclV0aWxzLmlzQ29sb3JMaWdodChzdXJmYWNlKSkgQ29sb3IuQkxBQ0sgZWxzZSBDb2xvci5XSElURQogICAgcmV0dXJuIENvbG9yVXRpbHMud2l0aEFscGhhKGVkZ2UsIGlmIChDb2xvclV0aWxzLmlzQ29sb3JMaWdodChzdXJmYWNlKSkgMC4xMGYgZWxzZSAwLjE2ZikKfQoKZnVuIENvbnRleHQuaGFzQ3VzdG9tVGhlbWVTdXJmYWNlQ29sb3JzKCk6IEJvb2xlYW4gewogICAgcmV0dXJuIHRoZW1lQ29sb3JPck51bGwoUHJlZmVyS2V5LnRoZW1lQ2FyZENvbG9yKSAhPSBudWxsIHx8CiAgICAgICAgdGhlbWVDb2xvck9yTnVsbChQcmVmZXJLZXkudGhlbWVNdXRlZENvbG9yKSAhPSBudWxsCn0KCkBDb2xvckludApmdW4gQ29udGV4dC50aGVtZUNvbG9yT3JEZWZhdWx0KGtleTogU3RyaW5nLCBAQ29sb3JSZXMgZGVmYXVsdENvbG9yOiBJbnQpOiBJbnQgewogICAgcmV0dXJuIHRoZW1lQ29sb3JPck51bGwoa2V5KSA/OiBDb250ZXh0Q29tcGF0LmdldENvbG9yKHRoaXMsIGRlZmF1bHRDb2xvcikKfQoKQENvbG9ySW50CmZ1biBDb250ZXh0LnRoZW1lQ29sb3JPck51bGwoa2V5OiBTdHJpbmcpOiBJbnQ/IHsKICAgIHJldHVybiBnZXRQcmVmU3RyaW5nKFRoZW1lUnVudGltZUtleXMuYWN0aXZlQ29sb3JLZXkoa2V5KSkudG9UaGVtZUNvbG9ySW50T3JOdWxsKCkKfQoKQENvbG9ySW50CnByaXZhdGUgZnVuIFN0cmluZz8udG9UaGVtZUNvbG9ySW50T3JOdWxsKCk6IEludD8gewogICAgdmFsIHJhdyA9IHRoaXM/LnRyaW0oKT8udGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0gPzogcmV0dXJuIG51bGwKICAgIHZhbCBub3JtYWxpemVkID0gcmF3Lm5vcm1hbGl6ZWRUaGVtZUNvbG9yU3RyaW5nKCkgPzogcmV0dXJuIG51bGwKICAgIHJldHVybiBydW5DYXRjaGluZyB7CiAgICAgICAgbm9ybWFsaXplZC50b0NvbG9ySW50KCkKICAgIH0uZ2V0T3JOdWxsKCk/LmxldCB7CiAgICAgICAgQ29sb3IucmdiKENvbG9yLnJlZChpdCksIENvbG9yLmdyZWVuKGl0KSwgQ29sb3IuYmx1ZShpdCkpCiAgICB9Cn0KCnByaXZhdGUgZnVuIFN0cmluZy5ub3JtYWxpemVkVGhlbWVDb2xvclN0cmluZygpOiBTdHJpbmc/IHsKICAgIHZhbCB2YWx1ZSA9IHRyaW0oKQogICAgdmFsIHdpdGhvdXRQcmVmaXggPSB2YWx1ZQogICAgICAgIC5yZW1vdmVQcmVmaXgoIiMiKQogICAgICAgIC5yZW1vdmVQcmVmaXgoIjB4IikKICAgICAgICAucmVtb3ZlUHJlZml4KCIwWCIpCiAgICB2YWwgaXNIZXggPSB3aXRob3V0UHJlZml4LmlzTm90RW1wdHkoKSAmJiB3aXRob3V0UHJlZml4LmFsbCB7IGl0IGluICcwJy4uJzknIHx8IGl0IGluICdhJy4uJ2YnIHx8IGl0IGluICdBJy4uJ0YnIH0KICAgIGlmICghaXNIZXgpIHsKICAgICAgICByZXR1cm4gdmFsdWUKICAgIH0KICAgIHZhbCBhcmdiID0gd2hlbiAod2l0aG91dFByZWZpeC5sZW5ndGgpIHsKICAgICAgICAzIC0+ICJGRiIgKyB3aXRob3V0UHJlZml4Lm1hcCB7ICIkaXQkaXQiIH0uam9pblRvU3RyaW5nKCIiKQogICAgICAgIDQgLT4gd2l0aG91dFByZWZpeC5tYXAgeyAiJGl0JGl0IiB9LmpvaW5Ub1N0cmluZygiIikKICAgICAgICA2IC0+ICJGRiR3aXRob3V0UHJlZml4IgogICAgICAgIDggLT4gd2l0aG91dFByZWZpeAogICAgICAgIGVsc2UgLT4gcmV0dXJuIG51bGwKICAgIH0KICAgIHJldHVybiAiIyR7YXJnYi51cHBlcmNhc2UoKX0iCn0K
+package io.legado.app.lib.theme
+
+import android.content.Context
+import android.content.SharedPreferences
+import android.graphics.Color
+import androidx.annotation.ColorInt
+import androidx.annotation.ColorRes
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalContext
+import androidx.core.content.ContextCompat
+import androidx.core.graphics.toColorInt
+import io.legado.app.R
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AppConfig
+import io.legado.app.utils.ColorUtils
+import io.legado.app.utils.defaultSharedPreferences
+import io.legado.app.utils.getPrefInt
+import io.legado.app.utils.getPrefString
+import java.io.File
+
+data class ThemeUiPalette(
+    @param:ColorInt val cardColor: Int,
+    @param:ColorInt val mutedColor: Int,
+    @param:ColorInt val searchFieldBackgroundColor: Int,
+    @param:ColorInt val tabBackgroundColor: Int,
+    @param:ColorInt val shelfColor: Int,
+    @param:ColorInt val dividerColor: Int,
+    val hasCustomCardColor: Boolean,
+    val hasCustomMutedColor: Boolean,
+    val signature: String
+)
+
+private val themeUiColorKeys = listOf(
+    PreferKey.themeCardColor,
+    PreferKey.themeCardColorN,
+    PreferKey.themeMutedColor,
+    PreferKey.themeMutedColorN,
+    PreferKey.themeSearchFieldBackgroundColor,
+    PreferKey.themeSearchFieldBackgroundColorN,
+    PreferKey.themeTabBackgroundColor,
+    PreferKey.themeTabBackgroundColorN,
+    PreferKey.themeShelfColor,
+    PreferKey.themeShelfColorN
+)
+private val themeUiShapeKeys = listOf(
+    PreferKey.panelBorderColor,
+    PreferKey.panelBorderColorN,
+    PreferKey.panelBorderAlpha,
+    PreferKey.panelBorderAlphaN,
+    PreferKey.panelBgImage,
+    PreferKey.panelBgImageN,
+    PreferKey.panelBgScaleType,
+    PreferKey.panelBgScaleTypeN,
+    PreferKey.uiCornerScale,
+    PreferKey.uiCornerScaleN,
+    PreferKey.uiCornerSearchFollow,
+    PreferKey.uiCornerSearchFollowN,
+    PreferKey.uiCornerReplyFollow,
+    PreferKey.uiCornerReplyFollowN,
+    PreferKey.uiLayoutAlpha,
+    PreferKey.uiLayoutAlphaN,
+    PreferKey.uiCornerEffectLevel,
+    PreferKey.dialogAlpha,
+    PreferKey.dialogAlphaN,
+    PreferKey.themeCardShadow,
+    PreferKey.themeCardShadowN,
+    PreferKey.themeCardBackgroundBlur,
+    PreferKey.themeCardBackgroundBlurN,
+    PreferKey.bookCoverShadow
+)
+private val themeUiTypographyKeys = listOf(
+    PreferKey.fontScale,
+    PreferKey.fontScaleN,
+    PreferKey.uiFontPath,
+    PreferKey.uiFontPathN,
+    PreferKey.titleFontPath,
+    PreferKey.titleFontPathN,
+    PreferKey.uiFontColor,
+    PreferKey.uiFontColorN,
+    PreferKey.titleFontColor,
+    PreferKey.titleFontColorN
+)
+private val themeUiDependencyKeySet = (
+    themeUiColorKeys + themeUiShapeKeys + themeUiTypographyKeys + listOf(
+        PreferKey.themeMode,
+        PreferKey.cPrimary,
+        PreferKey.cAccent,
+        PreferKey.cBackground,
+        PreferKey.cBBackground,
+        PreferKey.cNPrimary,
+        PreferKey.cNAccent,
+        PreferKey.cNBackground,
+        PreferKey.cNBBackground
+    )
+).toSet()
+
+fun Context.themeUiPalette(): ThemeUiPalette {
+    val customCardColor = themeColorOrNull(PreferKey.themeCardColor)
+    val customMutedColor = themeColorOrNull(PreferKey.themeMutedColor)
+    return ThemeUiPalette(
+        cardColor = customCardColor ?: themeCardColorOrDefault(),
+        mutedColor = customMutedColor ?: themeMutedColorOrDefault(),
+        searchFieldBackgroundColor = themeSearchFieldBackgroundColorOrDefault(),
+        tabBackgroundColor = themeTabBackgroundColorOrDefault(),
+        shelfColor = themeShelfColorOrDefault(),
+        dividerColor = themeDividerColorOrDefault(),
+        hasCustomCardColor = customCardColor != null,
+        hasCustomMutedColor = customMutedColor != null,
+        signature = themeUiSignature()
+    )
+}
+
+@Composable
+fun rememberThemeUiPalette(): ThemeUiPalette {
+    val context = LocalContext.current
+    var signature by remember(context) {
+        mutableStateOf(context.themeUiSignature())
+    }
+    DisposableEffect(context) {
+        val defaultPrefs = context.defaultSharedPreferences
+        val themeStorePrefs = ThemeStore.prefs(context)
+        val defaultListener = SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
+            if (key != null && key in themeUiDependencyKeySet) {
+                signature = context.themeUiSignature()
+            }
+        }
+        val themeStoreListener = SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
+            if (key == ThemeStorePrefKeys.VALUES_CHANGED) {
+                signature = context.themeUiSignature()
+            }
+        }
+        defaultPrefs.registerOnSharedPreferenceChangeListener(defaultListener)
+        themeStorePrefs.registerOnSharedPreferenceChangeListener(themeStoreListener)
+        onDispose {
+            defaultPrefs.unregisterOnSharedPreferenceChangeListener(defaultListener)
+            themeStorePrefs.unregisterOnSharedPreferenceChangeListener(themeStoreListener)
+        }
+    }
+    return remember(context, signature) {
+        context.themeUiPalette()
+    }
+}
+
+fun Context.themeUiSignature(): String {
+    val themeMode = getPrefString(PreferKey.themeMode, "0")
+    val rawPrefs = themeUiColorKeys.joinToString("|") { key ->
+        "${key}=${getPrefString(key).orEmpty()}"
+    }
+    val shapePrefs = listOf(
+        "border=${getPrefString(PreferKey.panelBorderColor).orEmpty()}",
+        "borderN=${getPrefString(PreferKey.panelBorderColorN).orEmpty()}",
+        "borderAlpha=${getPrefInt(PreferKey.panelBorderAlpha, 100)}",
+        "borderAlphaN=${getPrefInt(PreferKey.panelBorderAlphaN, 100)}",
+        "corner=${getPrefString(ThemeRuntimeKeys.uiCornerScale(), "1").orEmpty()}",
+        "searchFollow=${AppConfig.uiCornerSearchFollow}",
+        "replyFollow=${AppConfig.uiCornerReplyFollow}",
+        "layoutAlpha=${AppConfig.uiLayoutAlpha}",
+        "dialogAlpha=${AppConfig.dialogAlpha}",
+        "cardShadow=${getPrefInt(ThemeRuntimeKeys.themeCardShadow(), -1)}",
+        "cardBackgroundBlur=${getPrefInt(ThemeRuntimeKeys.themeCardBackgroundBlur(), -1)}",
+        "bookCoverShadow=${AppConfig.bookCoverShadow}",
+        "fontScale=${getPrefInt(ThemeRuntimeKeys.fontScale(), 0)}",
+        "uiFont=${getPrefString(ThemeRuntimeKeys.uiFontPath()).orEmpty()}",
+        "titleFont=${getPrefString(ThemeRuntimeKeys.titleFontPath()).orEmpty()}",
+        "uiFontColor=${getPrefString(ThemeRuntimeKeys.uiFontColor()).orEmpty()}",
+        "titleFontColor=${getPrefString(ThemeRuntimeKeys.titleFontColor()).orEmpty()}",
+        "panelImage=${themePanelImageSignature()}"
+    ).joinToString("|")
+    val computedColors = listOf(
+        "card=${themeCardColorOrDefault()}",
+        "muted=${themeMutedColorOrDefault()}",
+        "search=${themeSearchFieldBackgroundColorOrDefault()}",
+        "tab=${themeTabBackgroundColorOrDefault()}",
+        "shelf=${themeShelfColorOrDefault()}",
+        "divider=${themeDividerColorOrDefault()}"
+    ).joinToString("|")
+    return "mode=$themeMode|night=${AppConfig.isNightTheme}|eInk=${AppConfig.isEInkMode}|themeStore=${ThemeStore.valuesChanged(this)}|$rawPrefs|$shapePrefs|$computedColors"
+}
+
+private fun Context.themePanelImageSignature(): String {
+    val imageKey = if (AppConfig.isNightTheme) PreferKey.panelBgImageN else PreferKey.panelBgImage
+    val scaleKey = if (AppConfig.isNightTheme) PreferKey.panelBgScaleTypeN else PreferKey.panelBgScaleType
+    val path = getPrefString(imageKey).orEmpty()
+    val mode = getPrefString(scaleKey).orEmpty()
+    val fileKey = path.takeUnless { it.isBlank() || it.startsWith("http", ignoreCase = true) }
+        ?.let(::File)
+        ?.takeIf { it.exists() }
+        ?.let { "${it.absolutePath}:${it.length()}:${it.lastModified()}" }
+        ?: path
+    return "$fileKey|$mode|${UiCorner.layoutAlpha()}"
+}
+
+@ColorInt
+fun Context.themeCardColorOrDefault(): Int {
+    return themeColorOrDefault(PreferKey.themeCardColor, R.color.background_card)
+}
+
+@ColorInt
+fun Context.themeMutedColorOrDefault(): Int {
+    return themeColorOrDefault(PreferKey.themeMutedColor, R.color.background_menu)
+}
+
+@ColorInt
+fun Context.themeSearchFieldBackgroundColorOrDefault(): Int {
+    return themeColorOrDefault(PreferKey.themeSearchFieldBackgroundColor, R.color.background_menu)
+}
+
+@ColorInt
+fun Context.themeSearchFieldBackgroundColorOrNull(): Int? {
+    return themeColorOrNull(PreferKey.themeSearchFieldBackgroundColor)
+}
+
+@ColorInt
+fun Context.themeTabBackgroundColorOrDefault(): Int {
+    return themeColorOrDefault(PreferKey.themeTabBackgroundColor, R.color.background_menu)
+}
+
+@ColorInt
+fun Context.themeShelfColorOrDefault(): Int {
+    return themeColorOrNull(PreferKey.themeShelfColor) ?: backgroundColor
+}
+
+@ColorInt
+fun Context.themeDividerColorOrDefault(): Int {
+    if (!hasCustomThemeSurfaceColors()) {
+        return ContextCompat.getColor(this, R.color.bg_divider_line)
+    }
+    val surface = themeCardColorOrDefault()
+    val edge = if (ColorUtils.isColorLight(surface)) Color.BLACK else Color.WHITE
+    return ColorUtils.withAlpha(edge, if (ColorUtils.isColorLight(surface)) 0.10f else 0.16f)
+}
+
+fun Context.hasCustomThemeSurfaceColors(): Boolean {
+    return themeColorOrNull(PreferKey.themeCardColor) != null ||
+        themeColorOrNull(PreferKey.themeMutedColor) != null
+}
+
+@ColorInt
+fun Context.themeColorOrDefault(key: String, @ColorRes defaultColor: Int): Int {
+    return themeColorOrNull(key) ?: ContextCompat.getColor(this, defaultColor)
+}
+
+@ColorInt
+fun Context.themeColorOrNull(key: String): Int? {
+    return getPrefString(ThemeRuntimeKeys.activeColorKey(key)).toThemeColorIntOrNull()
+}
+
+@ColorInt
+private fun String?.toThemeColorIntOrNull(): Int? {
+    val raw = this?.trim()?.takeIf { it.isNotBlank() } ?: return null
+    val normalized = raw.normalizedThemeColorString() ?: return null
+    return runCatching {
+        normalized.toColorInt()
+    }.getOrNull()?.let {
+        Color.rgb(Color.red(it), Color.green(it), Color.blue(it))
+    }
+}
+
+private fun String.normalizedThemeColorString(): String? {
+    val value = trim()
+    val withoutPrefix = value
+        .removePrefix("#")
+        .removePrefix("0x")
+        .removePrefix("0X")
+    val isHex = withoutPrefix.isNotEmpty() && withoutPrefix.all { it in '0'..'9' || it in 'a'..'f' || it in 'A'..'F' }
+    if (!isHex) {
+        return value
+    }
+    val argb = when (withoutPrefix.length) {
+        3 -> "FF" + withoutPrefix.map { "$it$it" }.joinToString("")
+        4 -> withoutPrefix.map { "$it$it" }.joinToString("")
+        6 -> "FF$withoutPrefix"
+        8 -> withoutPrefix
+        else -> return null
+    }
+    return "#${argb.uppercase()}"
+}

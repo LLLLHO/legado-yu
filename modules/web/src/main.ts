@@ -1,1 +1,25 @@
-aW1wb3J0IHsgY3JlYXRlQXBwIH0gZnJvbSAndnVlJwppbXBvcnQgQXBwIGZyb20gJy4vQXBwLnZ1ZScKaW1wb3J0IHJvdXRlciBmcm9tICdAL3JvdXRlcicKaW1wb3J0IHN0b3JlIGZyb20gJ0Avc3RvcmUnCmltcG9ydCB7IGluaXRpYWxpemVSZWxheVNlc3Npb24gfSBmcm9tICdAL2FwaS9yZWxheScKaW1wb3J0ICdlbGVtZW50LXBsdXMvdGhlbWUtY2hhbGsvZGFyay9jc3MtdmFycy5jc3MnCgp2b2lkIGluaXRpYWxpemVSZWxheVNlc3Npb24oKQogIC5jYXRjaCgoKSA9PiB1bmRlZmluZWQpCiAgLmZpbmFsbHkoKCkgPT4gY3JlYXRlQXBwKEFwcCkudXNlKHN0b3JlKS51c2Uocm91dGVyKS5tb3VudCgnI2FwcCcpKQovLyDkuabmnrYg5ZCM5q2lRWxlbWVudCBQTFVTIOWknOmXtOaooeW8jwp3YXRjaCgKICAoKSA9PiB1c2VCb29rU3RvcmUoc3RvcmUpLmlzTmlnaHQsCiAgaXNOaWdodCA9PiB7CiAgICBpZiAoaXNOaWdodCkgewogICAgICBkb2N1bWVudC5kb2N1bWVudEVsZW1lbnQuY2xhc3NMaXN0LmFkZCgnZGFyaycpCiAgICB9IGVsc2UgewogICAgICBkb2N1bWVudC5kb2N1bWVudEVsZW1lbnQuY2xhc3NMaXN0LnJlbW92ZSgnZGFyaycpCiAgICB9CiAgfSwKKQoKd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoJ3ZpdGU6cHJlbG9hZEVycm9yJywgZXZlbnQgPT4gewogIGV2ZW50LnByZXZlbnREZWZhdWx0KCkKfSkK
+import { createApp } from 'vue'
+import App from './App.vue'
+import router from '@/router'
+import store from '@/store'
+import { initializeRelaySession } from '@/api/relay'
+import 'element-plus/theme-chalk/dark/css-vars.css'
+
+void initializeRelaySession()
+  .catch(() => undefined)
+  .finally(() => createApp(App).use(store).use(router).mount('#app'))
+// 书架 同步Element PLUS 夜间模式
+watch(
+  () => useBookStore(store).isNight,
+  isNight => {
+    if (isNight) {
+      document.documentElement.classList.add('dark')
+    } else {
+      document.documentElement.classList.remove('dark')
+    }
+  },
+)
+
+window.addEventListener('vite:preloadError', event => {
+  event.preventDefault()
+})

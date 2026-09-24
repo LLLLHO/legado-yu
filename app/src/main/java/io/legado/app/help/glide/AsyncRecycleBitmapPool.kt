@@ -1,1 +1,25 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcAppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLmxvYWQuZW5naW5lLmJpdG1hcF9yZWN5Y2xlLkJpdG1hcFBvb2wKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLmVuZ2luZS5iaXRtYXBfcmVjeWNsZS5CaXRtYXBQb29sQWRhcHRlcgppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLmxvYWQuZW5naW5lLmJpdG1hcF9yZWN5Y2xlLkxydUJpdG1hcFBvb2wKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5nbG9iYWxFeGVjdXRvcgoKY2xhc3MgQXN5bmNSZWN5Y2xlQml0bWFwUG9vbChwcml2YXRlIHZhbCBkZWxlZ2F0ZTogQml0bWFwUG9vbCkgOiBCaXRtYXBQb29sIGJ5IGRlbGVnYXRlIHsKCiAgICBjb25zdHJ1Y3RvcihtYXhTaXplOiBJbnQpIDogdGhpcygKICAgICAgICBpZiAobWF4U2l6ZSA+IDApIHsKICAgICAgICAgICAgTHJ1Qml0bWFwUG9vbChtYXhTaXplLnRvTG9uZygpKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIEJpdG1hcFBvb2xBZGFwdGVyKCkKICAgICAgICB9CiAgICApCgogICAgb3ZlcnJpZGUgZnVuIHB1dChiaXRtYXA6IEJpdG1hcCkgewogICAgICAgIGdsb2JhbEV4ZWN1dG9yLmV4ZWN1dGUgewogICAgICAgICAgICBkZWxlZ2F0ZS5wdXQoYml0bWFwKQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.help.glide
+
+import android.graphics.Bitmap
+import com.bumptech.glide.load.engine.bitmap_recycle.BitmapPool
+import com.bumptech.glide.load.engine.bitmap_recycle.BitmapPoolAdapter
+import com.bumptech.glide.load.engine.bitmap_recycle.LruBitmapPool
+import io.legado.app.help.globalExecutor
+
+class AsyncRecycleBitmapPool(private val delegate: BitmapPool) : BitmapPool by delegate {
+
+    constructor(maxSize: Int) : this(
+        if (maxSize > 0) {
+            LruBitmapPool(maxSize.toLong())
+        } else {
+            BitmapPoolAdapter()
+        }
+    )
+
+    override fun put(bitmap: Bitmap) {
+        globalExecutor.execute {
+            delegate.put(bitmap)
+        }
+    }
+
+}

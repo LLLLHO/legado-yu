@@ -1,1 +1,518 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBhbmRyb2lkLnV0aWwuQmFzZTY0CmltcG9ydCBhbmRyb2lkLndlYmtpdC5KYXZhc2NyaXB0SW50ZXJmYWNlCmltcG9ydCBjbi5odXRvb2wuY3J5cHRvLmRpZ2VzdC5EaWdlc3RVdGlsCmltcG9ydCBjbi5odXRvb2wuY3J5cHRvLmRpZ2VzdC5ITWFjCmltcG9ydCBjbi5odXRvb2wuY3J5cHRvLnN5bW1ldHJpYy5TeW1tZXRyaWNDcnlwdG8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jcnlwdG8uQXN5bW1ldHJpY0NyeXB0bwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNyeXB0by5TaWduCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY3J5cHRvLlN5bW1ldHJpY0NyeXB0b0FuZHJvaWQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTUQ1VXRpbHMKCgovKioKICoganPliqDop6Plr4bmianlsZXnsbssIOWcqGpz5Lit6YCa6L+HamF2YeWPmOmHj+iwg+eUqAogKiDmt7vliqDmlrnms5XvvIzor7fmm7TmlrDmlofmoaMvbGVnYWRvL2FwcC9zcmMvbWFpbi9hc3NldHMvaGVscC9Kc0hlbHAubWQKICovCkBTdXBwcmVzcygidW51c2VkIikKaW50ZXJmYWNlIEpzRW5jb2RlVXRpbHMgewoKICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gbWQ1RW5jb2RlKHN0cjogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gTUQ1VXRpbHMubWQ1RW5jb2RlKHN0cikKICAgIH0KCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIG1kNUVuY29kZTE2KHN0cjogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gTUQ1VXRpbHMubWQ1RW5jb2RlMTYoc3RyKQogICAgfQoKCiAgICAvLyoqKioqKioqKioqKioqKioqKuWvueensOWKoOWvhuino+WvhioqKioqKioqKioqKioqKioqKioqKioqKi8vCgogICAgLyoqCiAgICAgKiDlnKhqc+S4rei/meagt+S9v+eUqAogICAgICogamF2YS5jcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmRlY3J5cHQoZGF0YSkKICAgICAqIGphdmEuY3JlYXRlU3ltbWV0cmljQ3J5cHRvKHRyYW5zZm9ybWF0aW9uLCBrZXksIGl2KS5kZWNyeXB0U3RyKGRhdGEpCgogICAgICogamF2YS5jcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmVuY3J5cHQoZGF0YSkKICAgICAqIGphdmEuY3JlYXRlU3ltbWV0cmljQ3J5cHRvKHRyYW5zZm9ybWF0aW9uLCBrZXksIGl2KS5lbmNyeXB0QmFzZTY0KGRhdGEpCiAgICAgKiBqYXZhLmNyZWF0ZVN5bW1ldHJpY0NyeXB0byh0cmFuc2Zvcm1hdGlvbiwga2V5LCBpdikuZW5jcnlwdEhleChkYXRhKQogICAgICovCgogICAgLyog6LCD55SoU3ltbWV0cmljQ3J5cHRvIGtleeS4um51bGzml7bkvb/nlKjpmo/mnLrlr4bpkqUqLwogICAgZnVuIGNyZWF0ZVN5bW1ldHJpY0NyeXB0bygKICAgICAgICB0cmFuc2Zvcm1hdGlvbjogU3RyaW5nLAogICAgICAgIGtleTogQnl0ZUFycmF5PywKICAgICAgICBpdjogQnl0ZUFycmF5PwogICAgKTogU3ltbWV0cmljQ3J5cHRvIHsKICAgICAgICB2YWwgc3ltbWV0cmljQ3J5cHRvID0gU3ltbWV0cmljQ3J5cHRvQW5kcm9pZCh0cmFuc2Zvcm1hdGlvbiwga2V5KQogICAgICAgIHJldHVybiBpZiAoaXYgIT0gbnVsbCAmJiBpdi5pc05vdEVtcHR5KCkpIHN5bW1ldHJpY0NyeXB0by5zZXRJdihpdikgZWxzZSBzeW1tZXRyaWNDcnlwdG8KICAgIH0KCiAgICBmdW4gY3JlYXRlU3ltbWV0cmljQ3J5cHRvKAogICAgICAgIHRyYW5zZm9ybWF0aW9uOiBTdHJpbmcsCiAgICAgICAga2V5OiBCeXRlQXJyYXkKICAgICk6IFN5bW1ldHJpY0NyeXB0byB7CiAgICAgICAgcmV0dXJuIGNyZWF0ZVN5bW1ldHJpY0NyeXB0byh0cmFuc2Zvcm1hdGlvbiwga2V5LCBudWxsKQogICAgfQoKICAgIGZ1biBjcmVhdGVTeW1tZXRyaWNDcnlwdG8oCiAgICAgICAgdHJhbnNmb3JtYXRpb246IFN0cmluZywKICAgICAgICBrZXk6IFN0cmluZwogICAgKTogU3ltbWV0cmljQ3J5cHRvIHsKICAgICAgICByZXR1cm4gY3JlYXRlU3ltbWV0cmljQ3J5cHRvKHRyYW5zZm9ybWF0aW9uLCBrZXksIG51bGwpCiAgICB9CgogICAgZnVuIGNyZWF0ZVN5bW1ldHJpY0NyeXB0bygKICAgICAgICB0cmFuc2Zvcm1hdGlvbjogU3RyaW5nLAogICAgICAgIGtleTogU3RyaW5nLAogICAgICAgIGl2OiBTdHJpbmc/CiAgICApOiBTeW1tZXRyaWNDcnlwdG8gewogICAgICAgIHJldHVybiBjcmVhdGVTeW1tZXRyaWNDcnlwdG8oCiAgICAgICAgICAgIHRyYW5zZm9ybWF0aW9uLCBrZXkuZW5jb2RlVG9CeXRlQXJyYXkoKSwgaXY/LmVuY29kZVRvQnl0ZUFycmF5KCkKICAgICAgICApCiAgICB9CiAgICAvLyoqKioqKioqKioqKioqKioqKumdnuWvueensOWKoOWvhuino+WvhioqKioqKioqKioqKioqKioqKioqKioqKi8vCgogICAgLyoga2V5c+mDveS4um51bGzml7bkvb/nlKjpmo/mnLrlr4bpkqUgKi8KICAgIGZ1biBjcmVhdGVBc3ltbWV0cmljQ3J5cHRvKAogICAgICAgIHRyYW5zZm9ybWF0aW9uOiBTdHJpbmcKICAgICk6IEFzeW1tZXRyaWNDcnlwdG8gewogICAgICAgIHJldHVybiBBc3ltbWV0cmljQ3J5cHRvKHRyYW5zZm9ybWF0aW9uKQogICAgfQoKICAgIC8vKioqKioqKioqKioqKioqKioq562+5ZCNKioqKioqKioqKioqKioqKioqKioqKioqLy8KICAgIGZ1biBjcmVhdGVTaWduKAogICAgICAgIGFsZ29yaXRobTogU3RyaW5nCiAgICApOiBTaWduIHsKICAgICAgICByZXR1cm4gU2lnbihhbGdvcml0aG0pCiAgICB9CiAgICAvLyoqKioqKioqKioqKioqKioqKuWvueensOWKoOWvhuino+Wvhm9sZCoqKioqKioqKioqKioqKioqKioqKioqKi8vCgogICAgLy8vLy9BRVMKICAgIC8qKgogICAgICogQUVTIOino+eggeS4uiBCeXRlQXJyYXkKICAgICAqIEBwYXJhbSBzdHIg5Lyg5YWl55qEQUVT5Yqg5a+G55qE5pWw5o2uCiAgICAgKiBAcGFyYW0ga2V5IEFFUyDop6Plr4bnmoRrZXkKICAgICAqIEBwYXJhbSB0cmFuc2Zvcm1hdGlvbiBBRVPliqDlr4bnmoTmlrnlvI8KICAgICAqIEBwYXJhbSBpdiBFQ0LmqKHlvI/nmoTlgY/np7vlkJHph48KICAgICAqLwogICAgQERlcHJlY2F0ZWQoCiAgICAgICAgIui/h+S6jue5geeQkOW8g+eUqCIsCiAgICAgICAgUmVwbGFjZVdpdGgoImNyZWF0ZVN5bW1ldHJpY0NyeXB0byh0cmFuc2Zvcm1hdGlvbiwga2V5LCBpdikuZGVjcnlwdChzdHIpIikKICAgICkKICAgIGZ1biBhZXNEZWNvZGVUb0J5dGVBcnJheSgKICAgICAgICBzdHI6IFN0cmluZywga2V5OiBTdHJpbmcsIHRyYW5zZm9ybWF0aW9uOiBTdHJpbmcsIGl2OiBTdHJpbmcKICAgICk6IEJ5dGVBcnJheT8gewogICAgICAgIHJldHVybiBjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmRlY3J5cHQoc3RyKQogICAgfQoKICAgIC8qKgogICAgICogQUVTIOino+eggeS4uiBTdHJpbmcKICAgICAqIEBwYXJhbSBzdHIg5Lyg5YWl55qEQUVT5Yqg5a+G55qE5pWw5o2uCiAgICAgKiBAcGFyYW0ga2V5IEFFUyDop6Plr4bnmoRrZXkKICAgICAqIEBwYXJhbSB0cmFuc2Zvcm1hdGlvbiBBRVPliqDlr4bnmoTmlrnlvI8KICAgICAqIEBwYXJhbSBpdiBFQ0LmqKHlvI/nmoTlgY/np7vlkJHph48KICAgICAqLwogICAgQERlcHJlY2F0ZWQoCiAgICAgICAgIui/h+S6jue5geeQkOW8g+eUqCzkvYbmmK93ZWLpnIDopoHosIPnlKgiLAogICAgICAgIFJlcGxhY2VXaXRoKCJjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmRlY3J5cHRTdHIoc3RyKSIpCiAgICApCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIGFlc0RlY29kZVRvU3RyaW5nKAogICAgICAgIHN0cjogU3RyaW5nLCBrZXk6IFN0cmluZywgdHJhbnNmb3JtYXRpb246IFN0cmluZywgaXY6IFN0cmluZwogICAgKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIGNyZWF0ZVN5bW1ldHJpY0NyeXB0byh0cmFuc2Zvcm1hdGlvbiwga2V5LCBpdikuZGVjcnlwdFN0cihzdHIpCiAgICB9CgogICAgLyoqCiAgICAgKiBBRVPop6PnoIHkuLpTdHJpbmfvvIznrpfms5Xlj4LmlbDnu4/ov4dCYXNlNjTliqDlr4YKICAgICAqCiAgICAgKiBAcGFyYW0gZGF0YSDliqDlr4bnmoTlrZfnrKbkuLIKICAgICAqIEBwYXJhbSBrZXkgQmFzZTY05ZCO55qE5a+G6ZKlCiAgICAgKiBAcGFyYW0gbW9kZSDmqKHlvI8KICAgICAqIEBwYXJhbSBwYWRkaW5nIOihpeeggeaWueW8jwogICAgICogQHBhcmFtIGl2IEJhc2U2NOWQjueahOWKoOebkAogICAgICogQHJldHVybiDop6Plr4blkI7nmoTlrZfnrKbkuLIKICAgICAqLwogICAgQERlcHJlY2F0ZWQoCiAgICAgICAgIui/h+S6jue5geeQkOW8g+eUqCzkvYbmmK93ZWLpnIDopoHosIPnlKgiLAogICAgICAgIFJlcGxhY2VXaXRoKCJjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmRlY3J5cHRTdHIoZGF0YSkiKQogICAgKQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBhZXNEZWNvZGVBcmdzQmFzZTY0U3RyKAogICAgICAgIGRhdGE6IFN0cmluZywKICAgICAgICBrZXk6IFN0cmluZywKICAgICAgICBtb2RlOiBTdHJpbmcsCiAgICAgICAgcGFkZGluZzogU3RyaW5nLAogICAgICAgIGl2OiBTdHJpbmcKICAgICk6IFN0cmluZz8gewogICAgICAgIHJldHVybiBjcmVhdGVTeW1tZXRyaWNDcnlwdG8oCiAgICAgICAgICAgICJBRVMvJHttb2RlfS8ke3BhZGRpbmd9IiwKICAgICAgICAgICAgQmFzZTY0LmRlY29kZShrZXksIEJhc2U2NC5OT19XUkFQKSwKICAgICAgICAgICAgQmFzZTY0LmRlY29kZShpdiwgQmFzZTY0Lk5PX1dSQVApCiAgICAgICAgKS5kZWNyeXB0U3RyKGRhdGEpCiAgICB9CgogICAgLyoqCiAgICAgKiDlt7Lnu49iYXNlNjTnmoRBRVMg6Kej56CB5Li6IEJ5dGVBcnJheQogICAgICogQHBhcmFtIHN0ciDkvKDlhaXnmoRBRVMgQmFzZTY05Yqg5a+G55qE5pWw5o2uCiAgICAgKiBAcGFyYW0ga2V5IEFFUyDop6Plr4bnmoRrZXkKICAgICAqIEBwYXJhbSB0cmFuc2Zvcm1hdGlvbiBBRVPliqDlr4bnmoTmlrnlvI8KICAgICAqIEBwYXJhbSBpdiBFQ0LmqKHlvI/nmoTlgY/np7vlkJHph48KICAgICAqLwogICAgQERlcHJlY2F0ZWQoCiAgICAgICAgIui/h+S6jue5geeQkOW8g+eUqCIsCiAgICAgICAgUmVwbGFjZVdpdGgoImNyZWF0ZVN5bW1ldHJpY0NyeXB0byh0cmFuc2Zvcm1hdGlvbiwga2V5LCBpdikuZGVjcnlwdChzdHIpIikKICAgICkKICAgIGZ1biBhZXNCYXNlNjREZWNvZGVUb0J5dGVBcnJheSgKICAgICAgICBzdHI6IFN0cmluZywga2V5OiBTdHJpbmcsIHRyYW5zZm9ybWF0aW9uOiBTdHJpbmcsIGl2OiBTdHJpbmcKICAgICk6IEJ5dGVBcnJheT8gewogICAgICAgIHJldHVybiBjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmRlY3J5cHQoc3RyKQogICAgfQoKICAgIC8qKgogICAgICog5bey57uPYmFzZTY055qEQUVTIOino+eggeS4uiBTdHJpbmcKICAgICAqIEBwYXJhbSBzdHIg5Lyg5YWl55qEQUVTIEJhc2U2NOWKoOWvhueahOaVsOaNrgogICAgICogQHBhcmFtIGtleSBBRVMg6Kej5a+G55qEa2V5CiAgICAgKiBAcGFyYW0gdHJhbnNmb3JtYXRpb24gQUVT5Yqg5a+G55qE5pa55byPCiAgICAgKiBAcGFyYW0gaXYgRUNC5qih5byP55qE5YGP56e75ZCR6YePCiAgICAgKi8KICAgIEBEZXByZWNhdGVkKAogICAgICAgICLov4fkuo7nuYHnkJDlvIPnlKgs5L2G5pivd2Vi6ZyA6KaB6LCD55SoIiwKICAgICAgICBSZXBsYWNlV2l0aCgiY3JlYXRlU3ltbWV0cmljQ3J5cHRvKHRyYW5zZm9ybWF0aW9uLCBrZXksIGl2KS5kZWNyeXB0U3RyKHN0cikiKQogICAgKQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBhZXNCYXNlNjREZWNvZGVUb1N0cmluZygKICAgICAgICBzdHI6IFN0cmluZywga2V5OiBTdHJpbmcsIHRyYW5zZm9ybWF0aW9uOiBTdHJpbmcsIGl2OiBTdHJpbmcKICAgICk6IFN0cmluZz8gewogICAgICAgIHJldHVybiBjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmRlY3J5cHRTdHIoc3RyKQogICAgfQoKICAgIC8qKgogICAgICog5Yqg5a+GYWVz5Li6Qnl0ZUFycmF5CiAgICAgKiBAcGFyYW0gZGF0YSDkvKDlhaXnmoTljp/lp4vmlbDmja4KICAgICAqIEBwYXJhbSBrZXkgQUVT5Yqg5a+G55qEa2V5CiAgICAgKiBAcGFyYW0gdHJhbnNmb3JtYXRpb24gQUVT5Yqg5a+G55qE5pa55byPCiAgICAgKiBAcGFyYW0gaXYgRUNC5qih5byP55qE5YGP56e75ZCR6YePCiAgICAgKi8KICAgIEBEZXByZWNhdGVkKAogICAgICAgICLov4fkuo7nuYHnkJDlvIPnlKgiLAogICAgICAgIFJlcGxhY2VXaXRoKCJjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmRlY3J5cHQoZGF0YSkiKQogICAgKQogICAgZnVuIGFlc0VuY29kZVRvQnl0ZUFycmF5KAogICAgICAgIGRhdGE6IFN0cmluZywga2V5OiBTdHJpbmcsIHRyYW5zZm9ybWF0aW9uOiBTdHJpbmcsIGl2OiBTdHJpbmcKICAgICk6IEJ5dGVBcnJheT8gewogICAgICAgIHJldHVybiBjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmVuY3J5cHQoZGF0YSkKICAgIH0KCiAgICAvKioKICAgICAqIOWKoOWvhmFlc+S4ulN0cmluZwogICAgICogQHBhcmFtIGRhdGEg5Lyg5YWl55qE5Y6f5aeL5pWw5o2uCiAgICAgKiBAcGFyYW0ga2V5IEFFU+WKoOWvhueahGtleQogICAgICogQHBhcmFtIHRyYW5zZm9ybWF0aW9uIEFFU+WKoOWvhueahOaWueW8jwogICAgICogQHBhcmFtIGl2IEVDQuaooeW8j+eahOWBj+enu+WQkemHjwogICAgICovCiAgICBARGVwcmVjYXRlZCgKICAgICAgICAi6L+H5LqO57mB55CQ5byD55SoLOS9huaYr3dlYumcgOimgeiwg+eUqCIsCiAgICAgICAgUmVwbGFjZVdpdGgoImNyZWF0ZVN5bW1ldHJpY0NyeXB0byh0cmFuc2Zvcm1hdGlvbiwga2V5LCBpdikuZGVjcnlwdFN0cihkYXRhKSIpCiAgICApCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIGFlc0VuY29kZVRvU3RyaW5nKAogICAgICAgIGRhdGE6IFN0cmluZywga2V5OiBTdHJpbmcsIHRyYW5zZm9ybWF0aW9uOiBTdHJpbmcsIGl2OiBTdHJpbmcKICAgICk6IFN0cmluZz8gewogICAgICAgIHJldHVybiBjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmRlY3J5cHRTdHIoZGF0YSkKICAgIH0KCiAgICAvKioKICAgICAqIOWKoOWvhmFlc+WQjkJhc2U2NOWMlueahEJ5dGVBcnJheQogICAgICogQHBhcmFtIGRhdGEg5Lyg5YWl55qE5Y6f5aeL5pWw5o2uCiAgICAgKiBAcGFyYW0ga2V5IEFFU+WKoOWvhueahGtleQogICAgICogQHBhcmFtIHRyYW5zZm9ybWF0aW9uIEFFU+WKoOWvhueahOaWueW8jwogICAgICogQHBhcmFtIGl2IEVDQuaooeW8j+eahOWBj+enu+WQkemHjwogICAgICovCiAgICBARGVwcmVjYXRlZCgKICAgICAgICAi6L+H5LqO57mB55CQ5byD55SoIiwKICAgICAgICBSZXBsYWNlV2l0aCgiY3JlYXRlU3ltbWV0cmljQ3J5cHRvKHRyYW5zZm9ybWF0aW9uLCBrZXksIGl2KS5lbmNyeXB0QmFzZTY0KGRhdGEpLnRvQnl0ZUFycmF5KCkiKQogICAgKQogICAgZnVuIGFlc0VuY29kZVRvQmFzZTY0Qnl0ZUFycmF5KAogICAgICAgIGRhdGE6IFN0cmluZywga2V5OiBTdHJpbmcsIHRyYW5zZm9ybWF0aW9uOiBTdHJpbmcsIGl2OiBTdHJpbmcKICAgICk6IEJ5dGVBcnJheT8gewogICAgICAgIHJldHVybiBjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmVuY3J5cHRCYXNlNjQoZGF0YSkudG9CeXRlQXJyYXkoKQogICAgfQoKICAgIC8qKgogICAgICog5Yqg5a+GYWVz5ZCOQmFzZTY05YyW55qEU3RyaW5nCiAgICAgKiBAcGFyYW0gZGF0YSDkvKDlhaXnmoTljp/lp4vmlbDmja4KICAgICAqIEBwYXJhbSBrZXkgQUVT5Yqg5a+G55qEa2V5CiAgICAgKiBAcGFyYW0gdHJhbnNmb3JtYXRpb24gQUVT5Yqg5a+G55qE5pa55byPCiAgICAgKiBAcGFyYW0gaXYgRUNC5qih5byP55qE5YGP56e75ZCR6YePCiAgICAgKi8KICAgIEBEZXByZWNhdGVkKAogICAgICAgICLov4fkuo7nuYHnkJDlvIPnlKgs5L2G5pivd2Vi6ZyA6KaB6LCD55SoIiwKICAgICAgICBSZXBsYWNlV2l0aCgiY3JlYXRlU3ltbWV0cmljQ3J5cHRvKHRyYW5zZm9ybWF0aW9uLCBrZXksIGl2KS5lbmNyeXB0QmFzZTY0KGRhdGEpIikKICAgICkKICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gYWVzRW5jb2RlVG9CYXNlNjRTdHJpbmcoCiAgICAgICAgZGF0YTogU3RyaW5nLCBrZXk6IFN0cmluZywgdHJhbnNmb3JtYXRpb246IFN0cmluZywgaXY6IFN0cmluZwogICAgKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIGNyZWF0ZVN5bW1ldHJpY0NyeXB0byh0cmFuc2Zvcm1hdGlvbiwga2V5LCBpdikuZW5jcnlwdEJhc2U2NChkYXRhKQogICAgfQoKCiAgICAvKioKICAgICAqIEFFU+WKoOWvhuW5tui9rOS4ukJhc2U2NO+8jOeul+azleWPguaVsOe7j+i/h0Jhc2U2NOWKoOWvhgogICAgICoKICAgICAqIEBwYXJhbSBkYXRhIOiiq+WKoOWvhueahOWtl+espuS4sgogICAgICogQHBhcmFtIGtleSBCYXNlNjTlkI7nmoTlr4bpkqUKICAgICAqIEBwYXJhbSBtb2RlIOaooeW8jwogICAgICogQHBhcmFtIHBhZGRpbmcg6KGl56CB5pa55byPCiAgICAgKiBAcGFyYW0gaXYgQmFzZTY05ZCO55qE5Yqg55uQCiAgICAgKiBAcmV0dXJuIOWKoOWvhuWQjueahEJhc2U2NAogICAgICovCiAgICBARGVwcmVjYXRlZCgKICAgICAgICAi6L+H5LqO57mB55CQ5byD55SoLOS9huaYr3dlYumcgOimgeiwg+eUqCIsCiAgICAgICAgUmVwbGFjZVdpdGgoImNyZWF0ZVN5bW1ldHJpY0NyeXB0byh0cmFuc2Zvcm1hdGlvbiwga2V5LCBpdikuZW5jcnlwdEJhc2U2NChkYXRhKSIpCiAgICApCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIGFlc0VuY29kZUFyZ3NCYXNlNjRTdHIoCiAgICAgICAgZGF0YTogU3RyaW5nLAogICAgICAgIGtleTogU3RyaW5nLAogICAgICAgIG1vZGU6IFN0cmluZywKICAgICAgICBwYWRkaW5nOiBTdHJpbmcsCiAgICAgICAgaXY6IFN0cmluZwogICAgKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIGNyZWF0ZVN5bW1ldHJpY0NyeXB0bygiQUVTLyR7bW9kZX0vJHtwYWRkaW5nfSIsIGtleSwgaXYpLmVuY3J5cHRCYXNlNjQoZGF0YSkKICAgIH0KCiAgICAvLy8vL0RFUwogICAgQERlcHJlY2F0ZWQoCiAgICAgICAgIui/h+S6jue5geeQkOW8g+eUqCzkvYbmmK93ZWLpnIDopoHosIPnlKgiLAogICAgICAgIFJlcGxhY2VXaXRoKCJjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmRlY3J5cHRTdHIoZGF0YSkiKQogICAgKQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBkZXNEZWNvZGVUb1N0cmluZygKICAgICAgICBkYXRhOiBTdHJpbmcsIGtleTogU3RyaW5nLCB0cmFuc2Zvcm1hdGlvbjogU3RyaW5nLCBpdjogU3RyaW5nCiAgICApOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gY3JlYXRlU3ltbWV0cmljQ3J5cHRvKHRyYW5zZm9ybWF0aW9uLCBrZXksIGl2KS5kZWNyeXB0U3RyKGRhdGEpCiAgICB9CgogICAgQERlcHJlY2F0ZWQoCiAgICAgICAgIui/h+S6jue5geeQkOW8g+eUqCzkvYbmmK93ZWLpnIDopoHosIPnlKgiLAogICAgICAgIFJlcGxhY2VXaXRoKCJjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmRlY3J5cHRTdHIoZGF0YSkiKQogICAgKQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBkZXNCYXNlNjREZWNvZGVUb1N0cmluZygKICAgICAgICBkYXRhOiBTdHJpbmcsIGtleTogU3RyaW5nLCB0cmFuc2Zvcm1hdGlvbjogU3RyaW5nLCBpdjogU3RyaW5nCiAgICApOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gY3JlYXRlU3ltbWV0cmljQ3J5cHRvKHRyYW5zZm9ybWF0aW9uLCBrZXksIGl2KS5kZWNyeXB0U3RyKGRhdGEpCiAgICB9CgogICAgQERlcHJlY2F0ZWQoCiAgICAgICAgIui/h+S6jue5geeQkOW8g+eUqCzkvYbmmK93ZWLpnIDopoHosIPnlKgiLAogICAgICAgIFJlcGxhY2VXaXRoKCJjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmVuY3J5cHQoZGF0YSkiKQogICAgKQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBkZXNFbmNvZGVUb1N0cmluZygKICAgICAgICBkYXRhOiBTdHJpbmcsIGtleTogU3RyaW5nLCB0cmFuc2Zvcm1hdGlvbjogU3RyaW5nLCBpdjogU3RyaW5nCiAgICApOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gU3RyaW5nKGNyZWF0ZVN5bW1ldHJpY0NyeXB0byh0cmFuc2Zvcm1hdGlvbiwga2V5LCBpdikuZW5jcnlwdChkYXRhKSkKICAgIH0KCiAgICBARGVwcmVjYXRlZCgKICAgICAgICAi6L+H5LqO57mB55CQ5byD55SoLOS9huaYr3dlYumcgOimgeiwg+eUqCIsCiAgICAgICAgUmVwbGFjZVdpdGgoImNyZWF0ZVN5bW1ldHJpY0NyeXB0byh0cmFuc2Zvcm1hdGlvbiwga2V5LCBpdikuZW5jcnlwdEJhc2U2NChkYXRhKSIpCiAgICApCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIGRlc0VuY29kZVRvQmFzZTY0U3RyaW5nKAogICAgICAgIGRhdGE6IFN0cmluZywga2V5OiBTdHJpbmcsIHRyYW5zZm9ybWF0aW9uOiBTdHJpbmcsIGl2OiBTdHJpbmcKICAgICk6IFN0cmluZz8gewogICAgICAgIHJldHVybiBjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmVuY3J5cHRCYXNlNjQoZGF0YSkKICAgIH0KCiAgICAvLy8vLy8zREVTCiAgICAvKioKICAgICAqIDNERVPop6Plr4YKICAgICAqCiAgICAgKiBAcGFyYW0gZGF0YSDliqDlr4bnmoTlrZfnrKbkuLIKICAgICAqIEBwYXJhbSBrZXkg5a+G6ZKlCiAgICAgKiBAcGFyYW0gbW9kZSDmqKHlvI8KICAgICAqIEBwYXJhbSBwYWRkaW5nIOihpeeggeaWueW8jwogICAgICogQHBhcmFtIGl2IOWKoOebkAogICAgICogQHJldHVybiDop6Plr4blkI7nmoTlrZfnrKbkuLIKICAgICAqLwogICAgQERlcHJlY2F0ZWQoCiAgICAgICAgIui/h+S6jue5geeQkOW8g+eUqCzkvYbmmK93ZWLpnIDopoHosIPnlKgiLAogICAgICAgIFJlcGxhY2VXaXRoKCJjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmRlY3J5cHRTdHIoZGF0YSkiKQogICAgKQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biB0cmlwbGVERVNEZWNvZGVTdHIoCiAgICAgICAgZGF0YTogU3RyaW5nLAogICAgICAgIGtleTogU3RyaW5nLAogICAgICAgIG1vZGU6IFN0cmluZywKICAgICAgICBwYWRkaW5nOiBTdHJpbmcsCiAgICAgICAgaXY6IFN0cmluZwogICAgKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIGNyZWF0ZVN5bW1ldHJpY0NyeXB0bygiREVTZWRlLyR7bW9kZX0vJHtwYWRkaW5nfSIsIGtleSwgaXYpLmRlY3J5cHRTdHIoZGF0YSkKICAgIH0KCiAgICAvKioKICAgICAqIDNERVPop6Plr4bvvIznrpfms5Xlj4LmlbDnu4/ov4dCYXNlNjTliqDlr4YKICAgICAqCiAgICAgKiBAcGFyYW0gZGF0YSDliqDlr4bnmoTlrZfnrKbkuLIKICAgICAqIEBwYXJhbSBrZXkgQmFzZTY05ZCO55qE5a+G6ZKlCiAgICAgKiBAcGFyYW0gbW9kZSDmqKHlvI8KICAgICAqIEBwYXJhbSBwYWRkaW5nIOihpeeggeaWueW8jwogICAgICogQHBhcmFtIGl2IEJhc2U2NOWQjueahOWKoOebkAogICAgICogQHJldHVybiDop6Plr4blkI7nmoTlrZfnrKbkuLIKICAgICAqLwogICAgQERlcHJlY2F0ZWQoCiAgICAgICAgIui/h+S6jue5geeQkOW8g+eUqCzkvYbmmK93ZWLpnIDopoHosIPnlKgiLAogICAgICAgIFJlcGxhY2VXaXRoKCJjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmRlY3J5cHRTdHIoZGF0YSkiKQogICAgKQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biB0cmlwbGVERVNEZWNvZGVBcmdzQmFzZTY0U3RyKAogICAgICAgIGRhdGE6IFN0cmluZywKICAgICAgICBrZXk6IFN0cmluZywKICAgICAgICBtb2RlOiBTdHJpbmcsCiAgICAgICAgcGFkZGluZzogU3RyaW5nLAogICAgICAgIGl2OiBTdHJpbmcKICAgICk6IFN0cmluZz8gewogICAgICAgIHJldHVybiBjcmVhdGVTeW1tZXRyaWNDcnlwdG8oCiAgICAgICAgICAgICJERVNlZGUvJHttb2RlfS8ke3BhZGRpbmd9IiwKICAgICAgICAgICAgQmFzZTY0LmRlY29kZShrZXksIEJhc2U2NC5OT19XUkFQKSwKICAgICAgICAgICAgaXYuZW5jb2RlVG9CeXRlQXJyYXkoKQogICAgICAgICkuZGVjcnlwdFN0cihkYXRhKQogICAgfQoKCiAgICAvKioKICAgICAqIDNERVPliqDlr4blubbovazkuLpCYXNlNjQKICAgICAqCiAgICAgKiBAcGFyYW0gZGF0YSDooqvliqDlr4bnmoTlrZfnrKbkuLIKICAgICAqIEBwYXJhbSBrZXkg5a+G6ZKlCiAgICAgKiBAcGFyYW0gbW9kZSDmqKHlvI8KICAgICAqIEBwYXJhbSBwYWRkaW5nIOihpeeggeaWueW8jwogICAgICogQHBhcmFtIGl2IOWKoOebkAogICAgICogQHJldHVybiDliqDlr4blkI7nmoRCYXNlNjQKICAgICAqLwogICAgQERlcHJlY2F0ZWQoCiAgICAgICAgIui/h+S6jue5geeQkOW8g+eUqCzkvYbmmK93ZWLpnIDopoHosIPnlKgiLAogICAgICAgIFJlcGxhY2VXaXRoKCJjcmVhdGVTeW1tZXRyaWNDcnlwdG8odHJhbnNmb3JtYXRpb24sIGtleSwgaXYpLmVuY3J5cHRCYXNlNjQoZGF0YSkiKQogICAgKQogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biB0cmlwbGVERVNFbmNvZGVCYXNlNjRTdHIoCiAgICAgICAgZGF0YTogU3RyaW5nLAogICAgICAgIGtleTogU3RyaW5nLAogICAgICAgIG1vZGU6IFN0cmluZywKICAgICAgICBwYWRkaW5nOiBTdHJpbmcsCiAgICAgICAgaXY6IFN0cmluZwogICAgKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIGNyZWF0ZVN5bW1ldHJpY0NyeXB0bygiREVTZWRlLyR7bW9kZX0vJHtwYWRkaW5nfSIsIGtleSwgaXYpCiAgICAgICAgICAgIC5lbmNyeXB0QmFzZTY0KGRhdGEpCiAgICB9CgogICAgLyoqCiAgICAgKiAzREVT5Yqg5a+G5bm26L2s5Li6QmFzZTY077yM566X5rOV5Y+C5pWw57uP6L+HQmFzZTY05Yqg5a+GCiAgICAgKgogICAgICogQHBhcmFtIGRhdGEg6KKr5Yqg5a+G55qE5a2X56ym5LiyCiAgICAgKiBAcGFyYW0ga2V5IEJhc2U2NOWQjueahOWvhumSpQogICAgICogQHBhcmFtIG1vZGUg5qih5byPCiAgICAgKiBAcGFyYW0gcGFkZGluZyDooaXnoIHmlrnlvI8KICAgICAqIEBwYXJhbSBpdiBCYXNlNjTlkI7nmoTliqDnm5AKICAgICAqIEByZXR1cm4g5Yqg5a+G5ZCO55qEQmFzZTY0CiAgICAgKi8KICAgIEBEZXByZWNhdGVkKAogICAgICAgICLov4fkuo7nuYHnkJDlvIPnlKgs5L2G5pivd2Vi6ZyA6KaB6LCD55SoIiwKICAgICAgICBSZXBsYWNlV2l0aCgiY3JlYXRlU3ltbWV0cmljQ3J5cHRvKHRyYW5zZm9ybWF0aW9uLCBrZXksIGl2KS5lbmNyeXB0QmFzZTY0KGRhdGEpIikKICAgICkKICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gdHJpcGxlREVTRW5jb2RlQXJnc0Jhc2U2NFN0cigKICAgICAgICBkYXRhOiBTdHJpbmcsCiAgICAgICAga2V5OiBTdHJpbmcsCiAgICAgICAgbW9kZTogU3RyaW5nLAogICAgICAgIHBhZGRpbmc6IFN0cmluZywKICAgICAgICBpdjogU3RyaW5nCiAgICApOiBTdHJpbmc/IHsKICAgICAgICByZXR1cm4gY3JlYXRlU3ltbWV0cmljQ3J5cHRvKAogICAgICAgICAgICAiREVTZWRlLyR7bW9kZX0vJHtwYWRkaW5nfSIsCiAgICAgICAgICAgIEJhc2U2NC5kZWNvZGUoa2V5LCBCYXNlNjQuTk9fV1JBUCksCiAgICAgICAgICAgIGl2LmVuY29kZVRvQnl0ZUFycmF5KCkKICAgICAgICApLmVuY3J5cHRCYXNlNjQoZGF0YSkKICAgIH0KCi8vKioqKioqKioqKioqKioqKioq5raI5oGv5pGY6KaBL+aVo+WIl+a2iOaBr+mJtOWIq+eggSoqKioqKioqKioqKioqKioqKioqKioqKi8vCgogICAgLyoqCiAgICAgKiDnlJ/miJDmkZjopoHvvIzlubbovazkuLoxNui/m+WItuWtl+espuS4sgogICAgICoKICAgICAqIEBwYXJhbSBkYXRhIOiiq+aRmOimgeaVsOaNrgogICAgICogQHBhcmFtIGFsZ29yaXRobSDnrb7lkI3nrpfms5UKICAgICAqIEByZXR1cm4gMTbov5vliLblrZfnrKbkuLIKICAgICAqLwogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBkaWdlc3RIZXgoCiAgICAgICAgZGF0YTogU3RyaW5nLAogICAgICAgIGFsZ29yaXRobTogU3RyaW5nLAogICAgKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gRGlnZXN0VXRpbC5kaWdlc3RlcihhbGdvcml0aG0pLmRpZ2VzdEhleChkYXRhKQogICAgfQoKICAgIC8qKgogICAgICog55Sf5oiQ5pGY6KaB77yM5bm26L2s5Li6QmFzZTY05a2X56ym5LiyCiAgICAgKgogICAgICogQHBhcmFtIGRhdGEg6KKr5pGY6KaB5pWw5o2uCiAgICAgKiBAcGFyYW0gYWxnb3JpdGhtIOetvuWQjeeul+azlQogICAgICogQHJldHVybiBCYXNlNjTlrZfnrKbkuLIKICAgICAqLwogICAgQEphdmFzY3JpcHRJbnRlcmZhY2UKICAgIGZ1biBkaWdlc3RCYXNlNjRTdHIoCiAgICAgICAgZGF0YTogU3RyaW5nLAogICAgICAgIGFsZ29yaXRobTogU3RyaW5nLAogICAgKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gQmFzZTY0LmVuY29kZVRvU3RyaW5nKERpZ2VzdFV0aWwuZGlnZXN0ZXIoYWxnb3JpdGhtKS5kaWdlc3QoZGF0YSksIEJhc2U2NC5OT19XUkFQKQogICAgfQoKICAgIC8qKgogICAgICog55Sf5oiQ5pWj5YiX5raI5oGv6Ym05Yir56CB77yM5bm26L2s5Li6MTbov5vliLblrZfnrKbkuLIKICAgICAqCiAgICAgKiBAcGFyYW0gZGF0YSDooqvmkZjopoHmlbDmja4KICAgICAqIEBwYXJhbSBhbGdvcml0aG0g562+5ZCN566X5rOVCiAgICAgKiBAcGFyYW0ga2V5IOWvhumSpQogICAgICogQHJldHVybiAxNui/m+WItuWtl+espuS4sgogICAgICovCiAgICBAU3VwcHJlc3MoIkZ1bmN0aW9uTmFtZSIpCiAgICBASmF2YXNjcmlwdEludGVyZmFjZQogICAgZnVuIEhNYWNIZXgoCiAgICAgICAgZGF0YTogU3RyaW5nLAogICAgICAgIGFsZ29yaXRobTogU3RyaW5nLAogICAgICAgIGtleTogU3RyaW5nCiAgICApOiBTdHJpbmcgewogICAgICAgIHJldHVybiBITWFjKGFsZ29yaXRobSwga2V5LnRvQnl0ZUFycmF5KCkpLmRpZ2VzdEhleChkYXRhKQogICAgfQoKICAgIC8qKgogICAgICog55Sf5oiQ5pWj5YiX5raI5oGv6Ym05Yir56CB77yM5bm26L2s5Li6QmFzZTY05a2X56ym5LiyCiAgICAgKgogICAgICogQHBhcmFtIGRhdGEg6KKr5pGY6KaB5pWw5o2uCiAgICAgKiBAcGFyYW0gYWxnb3JpdGhtIOetvuWQjeeul+azlQogICAgICogQHBhcmFtIGtleSDlr4bpkqUKICAgICAqIEByZXR1cm4gQmFzZTY05a2X56ym5LiyCiAgICAgKi8KICAgIEBTdXBwcmVzcygiRnVuY3Rpb25OYW1lIikKICAgIEBKYXZhc2NyaXB0SW50ZXJmYWNlCiAgICBmdW4gSE1hY0Jhc2U2NCgKICAgICAgICBkYXRhOiBTdHJpbmcsCiAgICAgICAgYWxnb3JpdGhtOiBTdHJpbmcsCiAgICAgICAga2V5OiBTdHJpbmcKICAgICk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIEJhc2U2NC5lbmNvZGVUb1N0cmluZygKICAgICAgICAgICAgSE1hYyhhbGdvcml0aG0sIGtleS50b0J5dGVBcnJheSgpKS5kaWdlc3QoZGF0YSksCiAgICAgICAgICAgIEJhc2U2NC5OT19XUkFQCiAgICAgICAgKQogICAgfQoKCn0=
+package io.legado.app.help
+
+import android.util.Base64
+import android.webkit.JavascriptInterface
+import cn.hutool.crypto.digest.DigestUtil
+import cn.hutool.crypto.digest.HMac
+import cn.hutool.crypto.symmetric.SymmetricCrypto
+import io.legado.app.help.crypto.AsymmetricCrypto
+import io.legado.app.help.crypto.Sign
+import io.legado.app.help.crypto.SymmetricCryptoAndroid
+import io.legado.app.utils.MD5Utils
+
+
+/**
+ * js加解密扩展类, 在js中通过java变量调用
+ * 添加方法，请更新文档/legado/app/src/main/assets/help/JsHelp.md
+ */
+@Suppress("unused")
+interface JsEncodeUtils {
+
+    @JavascriptInterface
+    fun md5Encode(str: String): String {
+        return MD5Utils.md5Encode(str)
+    }
+
+    @JavascriptInterface
+    fun md5Encode16(str: String): String {
+        return MD5Utils.md5Encode16(str)
+    }
+
+
+    //******************对称加密解密************************//
+
+    /**
+     * 在js中这样使用
+     * java.createSymmetricCrypto(transformation, key, iv).decrypt(data)
+     * java.createSymmetricCrypto(transformation, key, iv).decryptStr(data)
+
+     * java.createSymmetricCrypto(transformation, key, iv).encrypt(data)
+     * java.createSymmetricCrypto(transformation, key, iv).encryptBase64(data)
+     * java.createSymmetricCrypto(transformation, key, iv).encryptHex(data)
+     */
+
+    /* 调用SymmetricCrypto key为null时使用随机密钥*/
+    fun createSymmetricCrypto(
+        transformation: String,
+        key: ByteArray?,
+        iv: ByteArray?
+    ): SymmetricCrypto {
+        val symmetricCrypto = SymmetricCryptoAndroid(transformation, key)
+        return if (iv != null && iv.isNotEmpty()) symmetricCrypto.setIv(iv) else symmetricCrypto
+    }
+
+    fun createSymmetricCrypto(
+        transformation: String,
+        key: ByteArray
+    ): SymmetricCrypto {
+        return createSymmetricCrypto(transformation, key, null)
+    }
+
+    fun createSymmetricCrypto(
+        transformation: String,
+        key: String
+    ): SymmetricCrypto {
+        return createSymmetricCrypto(transformation, key, null)
+    }
+
+    fun createSymmetricCrypto(
+        transformation: String,
+        key: String,
+        iv: String?
+    ): SymmetricCrypto {
+        return createSymmetricCrypto(
+            transformation, key.encodeToByteArray(), iv?.encodeToByteArray()
+        )
+    }
+    //******************非对称加密解密************************//
+
+    /* keys都为null时使用随机密钥 */
+    fun createAsymmetricCrypto(
+        transformation: String
+    ): AsymmetricCrypto {
+        return AsymmetricCrypto(transformation)
+    }
+
+    //******************签名************************//
+    fun createSign(
+        algorithm: String
+    ): Sign {
+        return Sign(algorithm)
+    }
+    //******************对称加密解密old************************//
+
+    /////AES
+    /**
+     * AES 解码为 ByteArray
+     * @param str 传入的AES加密的数据
+     * @param key AES 解密的key
+     * @param transformation AES加密的方式
+     * @param iv ECB模式的偏移向量
+     */
+    @Deprecated(
+        "过于繁琐弃用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).decrypt(str)")
+    )
+    fun aesDecodeToByteArray(
+        str: String, key: String, transformation: String, iv: String
+    ): ByteArray? {
+        return createSymmetricCrypto(transformation, key, iv).decrypt(str)
+    }
+
+    /**
+     * AES 解码为 String
+     * @param str 传入的AES加密的数据
+     * @param key AES 解密的key
+     * @param transformation AES加密的方式
+     * @param iv ECB模式的偏移向量
+     */
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).decryptStr(str)")
+    )
+    @JavascriptInterface
+    fun aesDecodeToString(
+        str: String, key: String, transformation: String, iv: String
+    ): String? {
+        return createSymmetricCrypto(transformation, key, iv).decryptStr(str)
+    }
+
+    /**
+     * AES解码为String，算法参数经过Base64加密
+     *
+     * @param data 加密的字符串
+     * @param key Base64后的密钥
+     * @param mode 模式
+     * @param padding 补码方式
+     * @param iv Base64后的加盐
+     * @return 解密后的字符串
+     */
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).decryptStr(data)")
+    )
+    @JavascriptInterface
+    fun aesDecodeArgsBase64Str(
+        data: String,
+        key: String,
+        mode: String,
+        padding: String,
+        iv: String
+    ): String? {
+        return createSymmetricCrypto(
+            "AES/${mode}/${padding}",
+            Base64.decode(key, Base64.NO_WRAP),
+            Base64.decode(iv, Base64.NO_WRAP)
+        ).decryptStr(data)
+    }
+
+    /**
+     * 已经base64的AES 解码为 ByteArray
+     * @param str 传入的AES Base64加密的数据
+     * @param key AES 解密的key
+     * @param transformation AES加密的方式
+     * @param iv ECB模式的偏移向量
+     */
+    @Deprecated(
+        "过于繁琐弃用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).decrypt(str)")
+    )
+    fun aesBase64DecodeToByteArray(
+        str: String, key: String, transformation: String, iv: String
+    ): ByteArray? {
+        return createSymmetricCrypto(transformation, key, iv).decrypt(str)
+    }
+
+    /**
+     * 已经base64的AES 解码为 String
+     * @param str 传入的AES Base64加密的数据
+     * @param key AES 解密的key
+     * @param transformation AES加密的方式
+     * @param iv ECB模式的偏移向量
+     */
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).decryptStr(str)")
+    )
+    @JavascriptInterface
+    fun aesBase64DecodeToString(
+        str: String, key: String, transformation: String, iv: String
+    ): String? {
+        return createSymmetricCrypto(transformation, key, iv).decryptStr(str)
+    }
+
+    /**
+     * 加密aes为ByteArray
+     * @param data 传入的原始数据
+     * @param key AES加密的key
+     * @param transformation AES加密的方式
+     * @param iv ECB模式的偏移向量
+     */
+    @Deprecated(
+        "过于繁琐弃用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).decrypt(data)")
+    )
+    fun aesEncodeToByteArray(
+        data: String, key: String, transformation: String, iv: String
+    ): ByteArray? {
+        return createSymmetricCrypto(transformation, key, iv).encrypt(data)
+    }
+
+    /**
+     * 加密aes为String
+     * @param data 传入的原始数据
+     * @param key AES加密的key
+     * @param transformation AES加密的方式
+     * @param iv ECB模式的偏移向量
+     */
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).decryptStr(data)")
+    )
+    @JavascriptInterface
+    fun aesEncodeToString(
+        data: String, key: String, transformation: String, iv: String
+    ): String? {
+        return createSymmetricCrypto(transformation, key, iv).decryptStr(data)
+    }
+
+    /**
+     * 加密aes后Base64化的ByteArray
+     * @param data 传入的原始数据
+     * @param key AES加密的key
+     * @param transformation AES加密的方式
+     * @param iv ECB模式的偏移向量
+     */
+    @Deprecated(
+        "过于繁琐弃用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).encryptBase64(data).toByteArray()")
+    )
+    fun aesEncodeToBase64ByteArray(
+        data: String, key: String, transformation: String, iv: String
+    ): ByteArray? {
+        return createSymmetricCrypto(transformation, key, iv).encryptBase64(data).toByteArray()
+    }
+
+    /**
+     * 加密aes后Base64化的String
+     * @param data 传入的原始数据
+     * @param key AES加密的key
+     * @param transformation AES加密的方式
+     * @param iv ECB模式的偏移向量
+     */
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).encryptBase64(data)")
+    )
+    @JavascriptInterface
+    fun aesEncodeToBase64String(
+        data: String, key: String, transformation: String, iv: String
+    ): String? {
+        return createSymmetricCrypto(transformation, key, iv).encryptBase64(data)
+    }
+
+
+    /**
+     * AES加密并转为Base64，算法参数经过Base64加密
+     *
+     * @param data 被加密的字符串
+     * @param key Base64后的密钥
+     * @param mode 模式
+     * @param padding 补码方式
+     * @param iv Base64后的加盐
+     * @return 加密后的Base64
+     */
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).encryptBase64(data)")
+    )
+    @JavascriptInterface
+    fun aesEncodeArgsBase64Str(
+        data: String,
+        key: String,
+        mode: String,
+        padding: String,
+        iv: String
+    ): String? {
+        return createSymmetricCrypto("AES/${mode}/${padding}", key, iv).encryptBase64(data)
+    }
+
+    /////DES
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).decryptStr(data)")
+    )
+    @JavascriptInterface
+    fun desDecodeToString(
+        data: String, key: String, transformation: String, iv: String
+    ): String? {
+        return createSymmetricCrypto(transformation, key, iv).decryptStr(data)
+    }
+
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).decryptStr(data)")
+    )
+    @JavascriptInterface
+    fun desBase64DecodeToString(
+        data: String, key: String, transformation: String, iv: String
+    ): String? {
+        return createSymmetricCrypto(transformation, key, iv).decryptStr(data)
+    }
+
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).encrypt(data)")
+    )
+    @JavascriptInterface
+    fun desEncodeToString(
+        data: String, key: String, transformation: String, iv: String
+    ): String? {
+        return String(createSymmetricCrypto(transformation, key, iv).encrypt(data))
+    }
+
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).encryptBase64(data)")
+    )
+    @JavascriptInterface
+    fun desEncodeToBase64String(
+        data: String, key: String, transformation: String, iv: String
+    ): String? {
+        return createSymmetricCrypto(transformation, key, iv).encryptBase64(data)
+    }
+
+    //////3DES
+    /**
+     * 3DES解密
+     *
+     * @param data 加密的字符串
+     * @param key 密钥
+     * @param mode 模式
+     * @param padding 补码方式
+     * @param iv 加盐
+     * @return 解密后的字符串
+     */
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).decryptStr(data)")
+    )
+    @JavascriptInterface
+    fun tripleDESDecodeStr(
+        data: String,
+        key: String,
+        mode: String,
+        padding: String,
+        iv: String
+    ): String? {
+        return createSymmetricCrypto("DESede/${mode}/${padding}", key, iv).decryptStr(data)
+    }
+
+    /**
+     * 3DES解密，算法参数经过Base64加密
+     *
+     * @param data 加密的字符串
+     * @param key Base64后的密钥
+     * @param mode 模式
+     * @param padding 补码方式
+     * @param iv Base64后的加盐
+     * @return 解密后的字符串
+     */
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).decryptStr(data)")
+    )
+    @JavascriptInterface
+    fun tripleDESDecodeArgsBase64Str(
+        data: String,
+        key: String,
+        mode: String,
+        padding: String,
+        iv: String
+    ): String? {
+        return createSymmetricCrypto(
+            "DESede/${mode}/${padding}",
+            Base64.decode(key, Base64.NO_WRAP),
+            iv.encodeToByteArray()
+        ).decryptStr(data)
+    }
+
+
+    /**
+     * 3DES加密并转为Base64
+     *
+     * @param data 被加密的字符串
+     * @param key 密钥
+     * @param mode 模式
+     * @param padding 补码方式
+     * @param iv 加盐
+     * @return 加密后的Base64
+     */
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).encryptBase64(data)")
+    )
+    @JavascriptInterface
+    fun tripleDESEncodeBase64Str(
+        data: String,
+        key: String,
+        mode: String,
+        padding: String,
+        iv: String
+    ): String? {
+        return createSymmetricCrypto("DESede/${mode}/${padding}", key, iv)
+            .encryptBase64(data)
+    }
+
+    /**
+     * 3DES加密并转为Base64，算法参数经过Base64加密
+     *
+     * @param data 被加密的字符串
+     * @param key Base64后的密钥
+     * @param mode 模式
+     * @param padding 补码方式
+     * @param iv Base64后的加盐
+     * @return 加密后的Base64
+     */
+    @Deprecated(
+        "过于繁琐弃用,但是web需要调用",
+        ReplaceWith("createSymmetricCrypto(transformation, key, iv).encryptBase64(data)")
+    )
+    @JavascriptInterface
+    fun tripleDESEncodeArgsBase64Str(
+        data: String,
+        key: String,
+        mode: String,
+        padding: String,
+        iv: String
+    ): String? {
+        return createSymmetricCrypto(
+            "DESede/${mode}/${padding}",
+            Base64.decode(key, Base64.NO_WRAP),
+            iv.encodeToByteArray()
+        ).encryptBase64(data)
+    }
+
+//******************消息摘要/散列消息鉴别码************************//
+
+    /**
+     * 生成摘要，并转为16进制字符串
+     *
+     * @param data 被摘要数据
+     * @param algorithm 签名算法
+     * @return 16进制字符串
+     */
+    @JavascriptInterface
+    fun digestHex(
+        data: String,
+        algorithm: String,
+    ): String {
+        return DigestUtil.digester(algorithm).digestHex(data)
+    }
+
+    /**
+     * 生成摘要，并转为Base64字符串
+     *
+     * @param data 被摘要数据
+     * @param algorithm 签名算法
+     * @return Base64字符串
+     */
+    @JavascriptInterface
+    fun digestBase64Str(
+        data: String,
+        algorithm: String,
+    ): String {
+        return Base64.encodeToString(DigestUtil.digester(algorithm).digest(data), Base64.NO_WRAP)
+    }
+
+    /**
+     * 生成散列消息鉴别码，并转为16进制字符串
+     *
+     * @param data 被摘要数据
+     * @param algorithm 签名算法
+     * @param key 密钥
+     * @return 16进制字符串
+     */
+    @Suppress("FunctionName")
+    @JavascriptInterface
+    fun HMacHex(
+        data: String,
+        algorithm: String,
+        key: String
+    ): String {
+        return HMac(algorithm, key.toByteArray()).digestHex(data)
+    }
+
+    /**
+     * 生成散列消息鉴别码，并转为Base64字符串
+     *
+     * @param data 被摘要数据
+     * @param algorithm 签名算法
+     * @param key 密钥
+     * @return Base64字符串
+     */
+    @Suppress("FunctionName")
+    @JavascriptInterface
+    fun HMacBase64(
+        data: String,
+        algorithm: String,
+        key: String
+    ): String {
+        return Base64.encodeToString(
+            HMac(algorithm, key.toByteArray()).digest(data),
+            Base64.NO_WRAP
+        )
+    }
+
+
+}

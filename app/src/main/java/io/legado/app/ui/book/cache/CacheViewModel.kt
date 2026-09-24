@@ -1,1 +1,50 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suY2FjaGUKCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLk11dGFibGVMaXZlRGF0YQppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLkJhc2VWaWV3TW9kZWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLkJvb2tIZWxwCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5pc0xvY2FsCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29yb3V0aW5lLkNvcm91dGluZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zZW5kVmFsdWUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5lbnN1cmVBY3RpdmUKaW1wb3J0IGtvdGxpbi5jb2xsZWN0aW9ucy5zZXQKCgpjbGFzcyBDYWNoZVZpZXdNb2RlbChhcHBsaWNhdGlvbjogQXBwbGljYXRpb24pIDogQmFzZVZpZXdNb2RlbChhcHBsaWNhdGlvbikgewogICAgdmFsIHVwQWRhcHRlckxpdmVEYXRhID0gTXV0YWJsZUxpdmVEYXRhPFN0cmluZz4oKQoKICAgIHByaXZhdGUgdmFyIGxvYWRDaGFwdGVyQ29yb3V0aW5lOiBDb3JvdXRpbmU8VW5pdD4/ID0gbnVsbAogICAgdmFsIGNhY2hlQ2hhcHRlcnMgPSBoYXNoTWFwT2Y8U3RyaW5nLCBIYXNoU2V0PFN0cmluZz4+KCkKCiAgICBmdW4gbG9hZENhY2hlRmlsZXMoYm9va3M6IExpc3Q8Qm9vaz4pIHsKICAgICAgICBsb2FkQ2hhcHRlckNvcm91dGluZT8uY2FuY2VsKCkKICAgICAgICBsb2FkQ2hhcHRlckNvcm91dGluZSA9IGV4ZWN1dGUgewogICAgICAgICAgICBib29rcy5mb3JFYWNoIHsgYm9vayAtPgogICAgICAgICAgICAgICAgaWYgKCFib29rLmlzTG9jYWwgJiYgIWNhY2hlQ2hhcHRlcnMuY29udGFpbnMoYm9vay5ib29rVXJsKSkgewogICAgICAgICAgICAgICAgICAgIHZhbCBjaGFwdGVyQ2FjaGVzID0gaGFzaFNldE9mPFN0cmluZz4oKQogICAgICAgICAgICAgICAgICAgIHZhbCBjYWNoZU5hbWVzID0gQm9va0hlbHAuZ2V0Q2hhcHRlckZpbGVzKGJvb2spCiAgICAgICAgICAgICAgICAgICAgaWYgKGNhY2hlTmFtZXMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGFwcERiLmJvb2tDaGFwdGVyRGFvLmdldENoYXB0ZXJMaXN0KGJvb2suYm9va1VybCkuYWxzbyB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBib29rLnRvdGFsQ2hhcHRlck51bSA9IGl0LnNpemUKICAgICAgICAgICAgICAgICAgICAgICAgfS5mb3JFYWNoIHsgY2hhcHRlciAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNoYXB0ZXIuaXNWb2x1bWUgfHwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBCb29rSGVscC5nZXRDaGFwdGVyQ2FjaGVGaWxlTmFtZXMoYm9vaywgY2hhcHRlcikKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLmFueShjYWNoZU5hbWVzOjpjb250YWlucykKICAgICAgICAgICAgICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGNoYXB0ZXJDYWNoZXMuYWRkKGNoYXB0ZXIudXJsKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGNhY2hlQ2hhcHRlcnNbYm9vay5ib29rVXJsXSA9IGNoYXB0ZXJDYWNoZXMKICAgICAgICAgICAgICAgICAgICB1cEFkYXB0ZXJMaXZlRGF0YS5zZW5kVmFsdWUoYm9vay5ib29rVXJsKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.ui.book.cache
+
+import android.app.Application
+import androidx.lifecycle.MutableLiveData
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Book
+import io.legado.app.help.book.BookHelp
+import io.legado.app.help.book.isLocal
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.utils.sendValue
+import kotlinx.coroutines.ensureActive
+import kotlin.collections.set
+
+
+class CacheViewModel(application: Application) : BaseViewModel(application) {
+    val upAdapterLiveData = MutableLiveData<String>()
+
+    private var loadChapterCoroutine: Coroutine<Unit>? = null
+    val cacheChapters = hashMapOf<String, HashSet<String>>()
+
+    fun loadCacheFiles(books: List<Book>) {
+        loadChapterCoroutine?.cancel()
+        loadChapterCoroutine = execute {
+            books.forEach { book ->
+                if (!book.isLocal && !cacheChapters.contains(book.bookUrl)) {
+                    val chapterCaches = hashSetOf<String>()
+                    val cacheNames = BookHelp.getChapterFiles(book)
+                    if (cacheNames.isNotEmpty()) {
+                        appDb.bookChapterDao.getChapterList(book.bookUrl).also {
+                            book.totalChapterNum = it.size
+                        }.forEach { chapter ->
+                            if (
+                                chapter.isVolume ||
+                                BookHelp.getChapterCacheFileNames(book, chapter)
+                                    .any(cacheNames::contains)
+                            ) {
+                                chapterCaches.add(chapter.url)
+                            }
+                        }
+                    }
+                    cacheChapters[book.bookUrl] = chapterCaches
+                    upAdapterLiveData.sendValue(book.bookUrl)
+                }
+                ensureActive()
+            }
+        }
+    }
+
+}

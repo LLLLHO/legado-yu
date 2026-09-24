@@ -1,1 +1,323 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKCmltcG9ydCBqYXZhLmlvLlNlcmlhbGl6YWJsZTsKaW1wb3J0IGphdmEudXRpbC5BcnJheUxpc3Q7CmltcG9ydCBqYXZhLnV0aWwuTGlua2VkSGFzaE1hcDsKaW1wb3J0IGphdmEudXRpbC5MaXN0OwppbXBvcnQgamF2YS51dGlsLk1hcDsKCi8qKgogKiBSZXByZXNlbnRhdGlvbiBvZiBhIEJvb2suCiAqIDxwPgogKiBBbGwgcmVzb3VyY2VzIG9mIGEgQm9vayAoaHRtbCwgY3NzLCB4bWwsIGZvbnRzLCBpbWFnZXMpIGFyZSByZXByZXNlbnRlZAogKiBhcyBSZXNvdXJjZXMuIFNlZSBnZXRSZXNvdXJjZXMoKSBmb3IgYWNjZXNzIHRvIHRoZXNlLjxici8+CiAqIEEgQm9vayBhcyAzIGluZGV4ZXMgaW50byB0aGVzZSBSZXNvdXJjZXMsIGFzIHBlciB0aGUgZXB1YiBzcGVjaWZpY2F0aW9uLjxici8+CiAqIDxkbD4KICogPGR0PlNwaW5lPC9kdD4KICogPGRkPnRoZXNlIGFyZSB0aGUgUmVzb3VyY2VzIHRvIGJlIHNob3duIHdoZW4gYSB1c2VyIHJlYWRzIHRoZSBib29rIGZyb20KICogc3RhcnQgdG8gZmluaXNoLjwvZGQ+CiAqIDxkdD5UYWJsZSBvZiBDb250ZW50czxkdD4KICogPGRkPlRoZSB0YWJsZSBvZiBjb250ZW50cy4gVGFibGUgb2YgQ29udGVudHMgcmVmZXJlbmNlcyBtYXkgYmUgaW4gYQogKiBkaWZmZXJlbnQgb3JkZXIgYW5kIGNvbnRhaW4gZGlmZmVyZW50IFJlc291cmNlcyB0aGFuIHRoZSBzcGluZSwgYW5kIG9mdGVuIGRvLgogKiA8ZHQ+R3VpZGU8L2R0PgogKiA8ZGQ+VGhlIEd1aWRlIGhhcyByZWZlcmVuY2VzIHRvIGEgc2V0IG9mIHNwZWNpYWwgUmVzb3VyY2VzIGxpa2UgdGhlCiAqIGNvdmVyIHBhZ2UsIHRoZSBHbG9zc2FyeSwgdGhlIGNvcHlyaWdodCBwYWdlLCBldGMuCiAqIDwvZGw+CiAqIDxwLz4KICogVGhlIGNvbXBsaWNhdGlvbiBpcyB0aGF0IHRoZXNlIDMgaW5kZXhlcyBtYXkgYW5kIHVzdWFsbHkgZG8gcG9pbnQgdG8KICogZGlmZmVyZW50IHBhZ2VzLgogKiBBIGNoYXB0ZXIgbWF5IGJlIHNwbGl0IHVwIGluIDIgcGllY2VzIHRvIGZpdCBpdCBpbiB0byBtZW1vcnkuIFRoZW4gdGhlCiAqIHNwaW5lIHdpbGwgY29udGFpbiBib3RoIHBpZWNlcywgYnV0IHRoZSBUYWJsZSBvZiBDb250ZW50cyBvbmx5IHRoZSBmaXJzdC4KICogPHA+CiAqIFRoZSBDb250ZW50IHBhZ2UgbWF5IGJlIGluIHRoZSBUYWJsZSBvZiBDb250ZW50cywgdGhlIEd1aWRlLCBidXQgbm90CiAqIGluIHRoZSBTcGluZS4KICogRXRjLgogKiA8cC8+CiAqIDxwPgogKiBQbGVhc2Ugc2VlIHRoZSBpbGx1c3RyYXRpb24gYXQ6IGRvYy9zY2hlbWEuc3ZnCiAqCiAqIEBhdXRob3IgcGF1bAogKiBAYXV0aG9yIGpha2UKICovCnB1YmxpYyBjbGFzcyBFcHViQm9vayBpbXBsZW1lbnRzIFNlcmlhbGl6YWJsZSB7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBzZXJpYWxWZXJzaW9uVUlEID0gMjA2ODM1NTE3MDg5NTc3MDEwMEw7CgogICAgcHJpdmF0ZSBSZXNvdXJjZXMgcmVzb3VyY2VzID0gbmV3IFJlc291cmNlcygpOwogICAgcHJpdmF0ZSBNZXRhZGF0YSBtZXRhZGF0YSA9IG5ldyBNZXRhZGF0YSgpOwogICAgcHJpdmF0ZSBTcGluZSBzcGluZSA9IG5ldyBTcGluZSgpOwogICAgcHJpdmF0ZSBUYWJsZU9mQ29udGVudHMgdGFibGVPZkNvbnRlbnRzID0gbmV3IFRhYmxlT2ZDb250ZW50cygpOwogICAgcHJpdmF0ZSBmaW5hbCBHdWlkZSBndWlkZSA9IG5ldyBHdWlkZSgpOwogICAgcHJpdmF0ZSBSZXNvdXJjZSBvcGZSZXNvdXJjZTsKICAgIHByaXZhdGUgUmVzb3VyY2UgbmN4UmVzb3VyY2U7CiAgICBwcml2YXRlIFJlc291cmNlIGNvdmVySW1hZ2U7CgoKICAgIHByaXZhdGUgU3RyaW5nIHZlcnNpb24gPSAiMi4wIjsKCiAgICBwdWJsaWMgU3RyaW5nIGdldFZlcnNpb24oKSB7CiAgICAgICAgcmV0dXJuIHZlcnNpb247CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0VmVyc2lvbihTdHJpbmcgdmVyc2lvbikgewogICAgICAgIHRoaXMudmVyc2lvbiA9IHZlcnNpb247CiAgICB9CgogICAgcHVibGljIGJvb2xlYW4gaXNFcHViMygpIHsKICAgICAgICByZXR1cm4gdGhpcy52ZXJzaW9uLnN0YXJ0c1dpdGgoIjMuIik7CiAgICB9CgogICAgQFN1cHByZXNzV2FybmluZ3MoIlVudXNlZFJldHVyblZhbHVlIikKICAgIHB1YmxpYyBUT0NSZWZlcmVuY2UgYWRkU2VjdGlvbigKICAgICAgICAgICAgVE9DUmVmZXJlbmNlIHBhcmVudFNlY3Rpb24sIFN0cmluZyBzZWN0aW9uVGl0bGUsIFJlc291cmNlIHJlc291cmNlKSB7CiAgICAgICAgcmV0dXJuIGFkZFNlY3Rpb24ocGFyZW50U2VjdGlvbiwgc2VjdGlvblRpdGxlLCByZXNvdXJjZSwgbnVsbCk7CiAgICB9CgogICAgLyoqCiAgICAgKiBBZGRzIHRoZSByZXNvdXJjZSB0byB0aGUgdGFibGUgb2YgY29udGVudHMgb2YgdGhlIGJvb2sgYXMgYSBjaGlsZAogICAgICogc2VjdGlvbiBvZiB0aGUgZ2l2ZW4gcGFyZW50U2VjdGlvbgogICAgICoKICAgICAqIEBwYXJhbSBwYXJlbnRTZWN0aW9uIHBhcmVudFNlY3Rpb24KICAgICAqIEBwYXJhbSBzZWN0aW9uVGl0bGUgIHNlY3Rpb25UaXRsZQogICAgICogQHBhcmFtIHJlc291cmNlICAgICAgcmVzb3VyY2UKICAgICAqIEBwYXJhbSBmcmFnbWVudElkICAgIGZyYWdtZW50SWQKICAgICAqIEByZXR1cm4gVGhlIHRhYmxlIG9mIGNvbnRlbnRzCiAgICAgKi8KICAgIHB1YmxpYyBUT0NSZWZlcmVuY2UgYWRkU2VjdGlvbigKICAgICAgICAgICAgVE9DUmVmZXJlbmNlIHBhcmVudFNlY3Rpb24sIFN0cmluZyBzZWN0aW9uVGl0bGUsIFJlc291cmNlIHJlc291cmNlLAogICAgICAgICAgICBTdHJpbmcgZnJhZ21lbnRJZCkgewogICAgICAgIGdldFJlc291cmNlcygpLmFkZChyZXNvdXJjZSk7CiAgICAgICAgaWYgKHNwaW5lLmZpbmRGaXJzdFJlc291cmNlQnlJZChyZXNvdXJjZS5nZXRJZCgpKSA8IDApIHsKICAgICAgICAgICAgc3BpbmUuYWRkU3BpbmVSZWZlcmVuY2UobmV3IFNwaW5lUmVmZXJlbmNlKHJlc291cmNlKSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBwYXJlbnRTZWN0aW9uLmFkZENoaWxkU2VjdGlvbigKICAgICAgICAgICAgICAgIG5ldyBUT0NSZWZlcmVuY2Uoc2VjdGlvblRpdGxlLCByZXNvdXJjZSwgZnJhZ21lbnRJZCkpOwogICAgfQoKICAgIHB1YmxpYyBUT0NSZWZlcmVuY2UgYWRkU2VjdGlvbihTdHJpbmcgdGl0bGUsIFJlc291cmNlIHJlc291cmNlKSB7CiAgICAgICAgcmV0dXJuIGFkZFNlY3Rpb24odGl0bGUsIHJlc291cmNlLCBudWxsKTsKICAgIH0KCiAgICAvKioKICAgICAqIEFkZHMgYSByZXNvdXJjZSB0byB0aGUgYm9vaydzIHNldCBvZiByZXNvdXJjZXMsIHRhYmxlIG9mIGNvbnRlbnRzIGFuZAogICAgICogaWYgdGhlcmUgaXMgbm8gcmVzb3VyY2Ugd2l0aCB0aGUgaWQgaW4gdGhlIHNwaW5lIGFsc28gYWRkcyBpdCB0byB0aGUgc3BpbmUuCiAgICAgKgogICAgICogQHBhcmFtIHRpdGxlICAgICAgdGl0bGUKICAgICAqIEBwYXJhbSByZXNvdXJjZSAgIHJlc291cmNlCiAgICAgKiBAcGFyYW0gZnJhZ21lbnRJZCBmcmFnbWVudElkCiAgICAgKiBAcmV0dXJuIFRoZSB0YWJsZSBvZiBjb250ZW50cwogICAgICovCiAgICBwdWJsaWMgVE9DUmVmZXJlbmNlIGFkZFNlY3Rpb24oCiAgICAgICAgICAgIFN0cmluZyB0aXRsZSwgUmVzb3VyY2UgcmVzb3VyY2UsIFN0cmluZyBmcmFnbWVudElkKSB7CiAgICAgICAgZ2V0UmVzb3VyY2VzKCkuYWRkKHJlc291cmNlKTsKICAgICAgICBUT0NSZWZlcmVuY2UgdG9jUmVmZXJlbmNlID0gdGFibGVPZkNvbnRlbnRzCiAgICAgICAgICAgICAgICAuYWRkVE9DUmVmZXJlbmNlKG5ldyBUT0NSZWZlcmVuY2UodGl0bGUsIHJlc291cmNlLCBmcmFnbWVudElkKSk7CiAgICAgICAgaWYgKHNwaW5lLmZpbmRGaXJzdFJlc291cmNlQnlJZChyZXNvdXJjZS5nZXRJZCgpKSA8IDApIHsKICAgICAgICAgICAgc3BpbmUuYWRkU3BpbmVSZWZlcmVuY2UobmV3IFNwaW5lUmVmZXJlbmNlKHJlc291cmNlKSk7CiAgICAgICAgfQogICAgICAgIHJldHVybiB0b2NSZWZlcmVuY2U7CiAgICB9CgogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCiAgICBwdWJsaWMgdm9pZCBnZW5lcmF0ZVNwaW5lRnJvbVRhYmxlT2ZDb250ZW50cygpIHsKICAgICAgICBTcGluZSBzcGluZSA9IG5ldyBTcGluZSh0YWJsZU9mQ29udGVudHMpOwoKICAgICAgICAvLyBpbiBjYXNlIHRoZSB0b2NSZXNvdXJjZSB3YXMgYWxyZWFkeSBmb3VuZCBhbmQgYXNzaWduZWQKICAgICAgICBzcGluZS5zZXRUb2NSZXNvdXJjZSh0aGlzLnNwaW5lLmdldFRvY1Jlc291cmNlKCkpOwoKICAgICAgICB0aGlzLnNwaW5lID0gc3BpbmU7CiAgICB9CgogICAgLyoqCiAgICAgKiBUaGUgQm9vaydzIG1ldGFkYXRhICh0aXRsZXMsIGF1dGhvcnMsIGV0YykKICAgICAqCiAgICAgKiBAcmV0dXJuIFRoZSBCb29rJ3MgbWV0YWRhdGEgKHRpdGxlcywgYXV0aG9ycywgZXRjKQogICAgICovCiAgICBwdWJsaWMgTWV0YWRhdGEgZ2V0TWV0YWRhdGEoKSB7CiAgICAgICAgcmV0dXJuIG1ldGFkYXRhOwogICAgfQoKICAgIHB1YmxpYyB2b2lkIHNldE1ldGFkYXRhKE1ldGFkYXRhIG1ldGFkYXRhKSB7CiAgICAgICAgdGhpcy5tZXRhZGF0YSA9IG1ldGFkYXRhOwogICAgfQoKCiAgICBwdWJsaWMgdm9pZCBzZXRSZXNvdXJjZXMoUmVzb3VyY2VzIHJlc291cmNlcykgewogICAgICAgIHRoaXMucmVzb3VyY2VzID0gcmVzb3VyY2VzOwogICAgfQoKICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJ1bnVzZWQiKQogICAgcHVibGljIFJlc291cmNlIGFkZFJlc291cmNlKFJlc291cmNlIHJlc291cmNlKSB7CiAgICAgICAgcmV0dXJuIHJlc291cmNlcy5hZGQocmVzb3VyY2UpOwogICAgfQoKICAgIC8qKgogICAgICogVGhlIGNvbGxlY3Rpb24gb2YgYWxsIGltYWdlcywgY2hhcHRlcnMsIHNlY3Rpb25zLCB4aHRtbCBmaWxlcywKICAgICAqIHN0eWxlc2hlZXRzLCBldGMgdGhhdCBtYWtlIHVwIHRoZSBib29rLgogICAgICoKICAgICAqIEByZXR1cm4gVGhlIGNvbGxlY3Rpb24gb2YgYWxsIGltYWdlcywgY2hhcHRlcnMsIHNlY3Rpb25zLCB4aHRtbCBmaWxlcywKICAgICAqIHN0eWxlc2hlZXRzLCBldGMgdGhhdCBtYWtlIHVwIHRoZSBib29rLgogICAgICovCiAgICBwdWJsaWMgUmVzb3VyY2VzIGdldFJlc291cmNlcygpIHsKICAgICAgICByZXR1cm4gcmVzb3VyY2VzOwogICAgfQoKCiAgICAvKioKICAgICAqIFRoZSBzZWN0aW9ucyBvZiB0aGUgYm9vayB0aGF0IHNob3VsZCBiZSBzaG93biBpZiBhIHVzZXIgcmVhZHMgdGhlIGJvb2sKICAgICAqIGZyb20gc3RhcnQgdG8gZmluaXNoLgogICAgICoKICAgICAqIEByZXR1cm4gVGhlIFNwaW5lCiAgICAgKi8KICAgIHB1YmxpYyBTcGluZSBnZXRTcGluZSgpIHsKICAgICAgICByZXR1cm4gc3BpbmU7CiAgICB9CgoKICAgIHB1YmxpYyB2b2lkIHNldFNwaW5lKFNwaW5lIHNwaW5lKSB7CiAgICAgICAgdGhpcy5zcGluZSA9IHNwaW5lOwogICAgfQoKCiAgICAvKioKICAgICAqIFRoZSBUYWJsZSBvZiBDb250ZW50cyBvZiB0aGUgYm9vay4KICAgICAqCiAgICAgKiBAcmV0dXJuIFRoZSBUYWJsZSBvZiBDb250ZW50cyBvZiB0aGUgYm9vay4KICAgICAqLwogICAgcHVibGljIFRhYmxlT2ZDb250ZW50cyBnZXRUYWJsZU9mQ29udGVudHMoKSB7CiAgICAgICAgcmV0dXJuIHRhYmxlT2ZDb250ZW50czsKICAgIH0KCgogICAgcHVibGljIHZvaWQgc2V0VGFibGVPZkNvbnRlbnRzKFRhYmxlT2ZDb250ZW50cyB0YWJsZU9mQ29udGVudHMpIHsKICAgICAgICB0aGlzLnRhYmxlT2ZDb250ZW50cyA9IHRhYmxlT2ZDb250ZW50czsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBib29rJ3MgY292ZXIgcGFnZSBhcyBhIFJlc291cmNlLgogICAgICogQW4gWEhUTUwgZG9jdW1lbnQgY29udGFpbmluZyBhIGxpbmsgdG8gdGhlIGNvdmVyIGltYWdlLgogICAgICoKICAgICAqIEByZXR1cm4gVGhlIGJvb2sncyBjb3ZlciBwYWdlIGFzIGEgUmVzb3VyY2UKICAgICAqLwogICAgcHVibGljIFJlc291cmNlIGdldENvdmVyUGFnZSgpIHsKICAgICAgICBSZXNvdXJjZSBjb3ZlclBhZ2UgPSBndWlkZS5nZXRDb3ZlclBhZ2UoKTsKICAgICAgICBpZiAoY292ZXJQYWdlID09IG51bGwpIHsKICAgICAgICAgICAgY292ZXJQYWdlID0gc3BpbmUuZ2V0UmVzb3VyY2UoMCk7CiAgICAgICAgfQogICAgICAgIHJldHVybiBjb3ZlclBhZ2U7CiAgICB9CgoKICAgIHB1YmxpYyB2b2lkIHNldENvdmVyUGFnZShSZXNvdXJjZSBjb3ZlclBhZ2UpIHsKICAgICAgICBpZiAoY292ZXJQYWdlID09IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBpZiAocmVzb3VyY2VzLm5vdENvbnRhaW5zQnlIcmVmKGNvdmVyUGFnZS5nZXRIcmVmKCkpKSB7CiAgICAgICAgICAgIHJlc291cmNlcy5hZGQoY292ZXJQYWdlKTsKICAgICAgICB9CiAgICAgICAgZ3VpZGUuc2V0Q292ZXJQYWdlKGNvdmVyUGFnZSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBHZXRzIHRoZSBmaXJzdCBub24tYmxhbmsgdGl0bGUgZnJvbSB0aGUgYm9vaydzIG1ldGFkYXRhLgogICAgICoKICAgICAqIEByZXR1cm4gdGhlIGZpcnN0IG5vbi1ibGFuayB0aXRsZSBmcm9tIHRoZSBib29rJ3MgbWV0YWRhdGEuCiAgICAgKi8KICAgIHB1YmxpYyBTdHJpbmcgZ2V0VGl0bGUoKSB7CiAgICAgICAgcmV0dXJuIGdldE1ldGFkYXRhKCkuZ2V0Rmlyc3RUaXRsZSgpOwogICAgfQoKCiAgICAvKioKICAgICAqIFRoZSBib29rJ3MgY292ZXIgaW1hZ2UuCiAgICAgKgogICAgICogQHJldHVybiBUaGUgYm9vaydzIGNvdmVyIGltYWdlLgogICAgICovCiAgICBwdWJsaWMgUmVzb3VyY2UgZ2V0Q292ZXJJbWFnZSgpIHsKICAgICAgICByZXR1cm4gY292ZXJJbWFnZTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRDb3ZlckltYWdlKFJlc291cmNlIGNvdmVySW1hZ2UpIHsKICAgICAgICBpZiAoY292ZXJJbWFnZSA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgaWYgKHJlc291cmNlcy5ub3RDb250YWluc0J5SHJlZihjb3ZlckltYWdlLmdldEhyZWYoKSkpIHsKICAgICAgICAgICAgcmVzb3VyY2VzLmFkZChjb3ZlckltYWdlKTsKICAgICAgICB9CiAgICAgICAgdGhpcy5jb3ZlckltYWdlID0gY292ZXJJbWFnZTsKICAgIH0KCiAgICAvKioKICAgICAqIFRoZSBndWlkZTsgY29udGFpbnMgcmVmZXJlbmNlcyB0byBzcGVjaWFsIHNlY3Rpb25zIG9mIHRoZSBib29rIGxpa2UKICAgICAqIGNvbG9waG9uLCBnbG9zc2FyeSwgZXRjLgogICAgICoKICAgICAqIEByZXR1cm4gVGhlIGd1aWRlOyBjb250YWlucyByZWZlcmVuY2VzIHRvIHNwZWNpYWwgc2VjdGlvbnMgb2YgdGhlIGJvb2sKICAgICAqIGxpa2UgY29sb3Bob24sIGdsb3NzYXJ5LCBldGMuCiAgICAgKi8KICAgIHB1YmxpYyBHdWlkZSBnZXRHdWlkZSgpIHsKICAgICAgICByZXR1cm4gZ3VpZGU7CiAgICB9CgogICAgLyoqCiAgICAgKiBBbGwgUmVzb3VyY2VzIG9mIHRoZSBCb29rIHRoYXQgY2FuIGJlIHJlYWNoZWQgdmlhIHRoZSBTcGluZSwgdGhlCiAgICAgKiBUYWJsZU9mQ29udGVudHMgb3IgdGhlIEd1aWRlLgogICAgICogPHAvPgogICAgICogQ29uc2lzdHMgb2YgYSBsaXN0IG9mICJyZWFjaGFibGUiIHJlc291cmNlczoKICAgICAqIDx1bD4KICAgICAqIDxsaT5UaGUgY292ZXJwYWdlPC9saT4KICAgICAqIDxsaT5UaGUgcmVzb3VyY2VzIG9mIHRoZSBTcGluZSB0aGF0IGFyZSBub3QgYWxyZWFkeSBpbiB0aGUgcmVzdWx0PC9saT4KICAgICAqIDxsaT5UaGUgcmVzb3VyY2VzIG9mIHRoZSBUYWJsZSBvZiBDb250ZW50cyB0aGF0IGFyZSBub3QgYWxyZWFkeSBpbiB0aGUKICAgICAqIHJlc3VsdDwvbGk+CiAgICAgKiA8bGk+VGhlIHJlc291cmNlcyBvZiB0aGUgR3VpZGUgdGhhdCBhcmUgbm90IGFscmVhZHkgaW4gdGhlIHJlc3VsdDwvbGk+CiAgICAgKiA8L3VsPgogICAgICogVG8gZ2V0IGFsbCBodG1sIGZpbGVzIHRoYXQgbWFrZSB1cCB0aGUgZXB1YiBmaWxlIHVzZQogICAgICoge0BsaW5rICNnZXRSZXNvdXJjZXMoKX0KICAgICAqCiAgICAgKiBAcmV0dXJuIEFsbCBSZXNvdXJjZXMgb2YgdGhlIEJvb2sgdGhhdCBjYW4gYmUgcmVhY2hlZCB2aWEgdGhlIFNwaW5lLAogICAgICogdGhlIFRhYmxlT2ZDb250ZW50cyBvciB0aGUgR3VpZGUuCiAgICAgKi8KICAgIHB1YmxpYyBMaXN0PFJlc291cmNlPiBnZXRDb250ZW50cygpIHsKICAgICAgICBNYXA8U3RyaW5nLCBSZXNvdXJjZT4gcmVzdWx0ID0gbmV3IExpbmtlZEhhc2hNYXA8PigpOwogICAgICAgIGFkZFRvQ29udGVudHNSZXN1bHQoZ2V0Q292ZXJQYWdlKCksIHJlc3VsdCk7CgogICAgICAgIGZvciAoU3BpbmVSZWZlcmVuY2Ugc3BpbmVSZWZlcmVuY2UgOiBnZXRTcGluZSgpLmdldFNwaW5lUmVmZXJlbmNlcygpKSB7CiAgICAgICAgICAgIGFkZFRvQ29udGVudHNSZXN1bHQoc3BpbmVSZWZlcmVuY2UuZ2V0UmVzb3VyY2UoKSwgcmVzdWx0KTsKICAgICAgICB9CgogICAgICAgIGZvciAoUmVzb3VyY2UgcmVzb3VyY2UgOiBnZXRUYWJsZU9mQ29udGVudHMoKS5nZXRBbGxVbmlxdWVSZXNvdXJjZXMoKSkgewogICAgICAgICAgICBhZGRUb0NvbnRlbnRzUmVzdWx0KHJlc291cmNlLCByZXN1bHQpOwogICAgICAgIH0KCiAgICAgICAgZm9yIChHdWlkZVJlZmVyZW5jZSBndWlkZVJlZmVyZW5jZSA6IGdldEd1aWRlKCkuZ2V0UmVmZXJlbmNlcygpKSB7CiAgICAgICAgICAgIGFkZFRvQ29udGVudHNSZXN1bHQoZ3VpZGVSZWZlcmVuY2UuZ2V0UmVzb3VyY2UoKSwgcmVzdWx0KTsKICAgICAgICB9CgogICAgICAgIHJldHVybiBuZXcgQXJyYXlMaXN0PD4ocmVzdWx0LnZhbHVlcygpKTsKICAgIH0KCiAgICBwcml2YXRlIHN0YXRpYyB2b2lkIGFkZFRvQ29udGVudHNSZXN1bHQoUmVzb3VyY2UgcmVzb3VyY2UsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgTWFwPFN0cmluZywgUmVzb3VyY2U+IGFsbFJlYWNoYWJsZVJlc291cmNlcykgewogICAgICAgIGlmIChyZXNvdXJjZSAhPSBudWxsICYmICghYWxsUmVhY2hhYmxlUmVzb3VyY2VzCiAgICAgICAgICAgICAgICAuY29udGFpbnNLZXkocmVzb3VyY2UuZ2V0SHJlZigpKSkpIHsKICAgICAgICAgICAgYWxsUmVhY2hhYmxlUmVzb3VyY2VzLnB1dChyZXNvdXJjZS5nZXRIcmVmKCksIHJlc291cmNlKTsKICAgICAgICB9CiAgICB9CgogICAgcHVibGljIFJlc291cmNlIGdldE9wZlJlc291cmNlKCkgewogICAgICAgIHJldHVybiBvcGZSZXNvdXJjZTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXRPcGZSZXNvdXJjZShSZXNvdXJjZSBvcGZSZXNvdXJjZSkgewogICAgICAgIHRoaXMub3BmUmVzb3VyY2UgPSBvcGZSZXNvdXJjZTsKICAgIH0KCiAgICBwdWJsaWMgdm9pZCBzZXROY3hSZXNvdXJjZShSZXNvdXJjZSBuY3hSZXNvdXJjZSkgewogICAgICAgIHRoaXMubmN4UmVzb3VyY2UgPSBuY3hSZXNvdXJjZTsKICAgIH0KCiAgICBwdWJsaWMgUmVzb3VyY2UgZ2V0TmN4UmVzb3VyY2UoKSB7CiAgICAgICAgcmV0dXJuIG5jeFJlc291cmNlOwogICAgfQp9Cgo=
+package me.ag2s.epublib.domain;
+
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+
+/**
+ * Representation of a Book.
+ * <p>
+ * All resources of a Book (html, css, xml, fonts, images) are represented
+ * as Resources. See getResources() for access to these.<br/>
+ * A Book as 3 indexes into these Resources, as per the epub specification.<br/>
+ * <dl>
+ * <dt>Spine</dt>
+ * <dd>these are the Resources to be shown when a user reads the book from
+ * start to finish.</dd>
+ * <dt>Table of Contents<dt>
+ * <dd>The table of contents. Table of Contents references may be in a
+ * different order and contain different Resources than the spine, and often do.
+ * <dt>Guide</dt>
+ * <dd>The Guide has references to a set of special Resources like the
+ * cover page, the Glossary, the copyright page, etc.
+ * </dl>
+ * <p/>
+ * The complication is that these 3 indexes may and usually do point to
+ * different pages.
+ * A chapter may be split up in 2 pieces to fit it in to memory. Then the
+ * spine will contain both pieces, but the Table of Contents only the first.
+ * <p>
+ * The Content page may be in the Table of Contents, the Guide, but not
+ * in the Spine.
+ * Etc.
+ * <p/>
+ * <p>
+ * Please see the illustration at: doc/schema.svg
+ *
+ * @author paul
+ * @author jake
+ */
+public class EpubBook implements Serializable {
+
+    private static final long serialVersionUID = 2068355170895770100L;
+
+    private Resources resources = new Resources();
+    private Metadata metadata = new Metadata();
+    private Spine spine = new Spine();
+    private TableOfContents tableOfContents = new TableOfContents();
+    private final Guide guide = new Guide();
+    private Resource opfResource;
+    private Resource ncxResource;
+    private Resource coverImage;
+
+
+    private String version = "2.0";
+
+    public String getVersion() {
+        return version;
+    }
+
+    public void setVersion(String version) {
+        this.version = version;
+    }
+
+    public boolean isEpub3() {
+        return this.version.startsWith("3.");
+    }
+
+    @SuppressWarnings("UnusedReturnValue")
+    public TOCReference addSection(
+            TOCReference parentSection, String sectionTitle, Resource resource) {
+        return addSection(parentSection, sectionTitle, resource, null);
+    }
+
+    /**
+     * Adds the resource to the table of contents of the book as a child
+     * section of the given parentSection
+     *
+     * @param parentSection parentSection
+     * @param sectionTitle  sectionTitle
+     * @param resource      resource
+     * @param fragmentId    fragmentId
+     * @return The table of contents
+     */
+    public TOCReference addSection(
+            TOCReference parentSection, String sectionTitle, Resource resource,
+            String fragmentId) {
+        getResources().add(resource);
+        if (spine.findFirstResourceById(resource.getId()) < 0) {
+            spine.addSpineReference(new SpineReference(resource));
+        }
+        return parentSection.addChildSection(
+                new TOCReference(sectionTitle, resource, fragmentId));
+    }
+
+    public TOCReference addSection(String title, Resource resource) {
+        return addSection(title, resource, null);
+    }
+
+    /**
+     * Adds a resource to the book's set of resources, table of contents and
+     * if there is no resource with the id in the spine also adds it to the spine.
+     *
+     * @param title      title
+     * @param resource   resource
+     * @param fragmentId fragmentId
+     * @return The table of contents
+     */
+    public TOCReference addSection(
+            String title, Resource resource, String fragmentId) {
+        getResources().add(resource);
+        TOCReference tocReference = tableOfContents
+                .addTOCReference(new TOCReference(title, resource, fragmentId));
+        if (spine.findFirstResourceById(resource.getId()) < 0) {
+            spine.addSpineReference(new SpineReference(resource));
+        }
+        return tocReference;
+    }
+
+    @SuppressWarnings("unused")
+    public void generateSpineFromTableOfContents() {
+        Spine spine = new Spine(tableOfContents);
+
+        // in case the tocResource was already found and assigned
+        spine.setTocResource(this.spine.getTocResource());
+
+        this.spine = spine;
+    }
+
+    /**
+     * The Book's metadata (titles, authors, etc)
+     *
+     * @return The Book's metadata (titles, authors, etc)
+     */
+    public Metadata getMetadata() {
+        return metadata;
+    }
+
+    public void setMetadata(Metadata metadata) {
+        this.metadata = metadata;
+    }
+
+
+    public void setResources(Resources resources) {
+        this.resources = resources;
+    }
+
+    @SuppressWarnings("unused")
+    public Resource addResource(Resource resource) {
+        return resources.add(resource);
+    }
+
+    /**
+     * The collection of all images, chapters, sections, xhtml files,
+     * stylesheets, etc that make up the book.
+     *
+     * @return The collection of all images, chapters, sections, xhtml files,
+     * stylesheets, etc that make up the book.
+     */
+    public Resources getResources() {
+        return resources;
+    }
+
+
+    /**
+     * The sections of the book that should be shown if a user reads the book
+     * from start to finish.
+     *
+     * @return The Spine
+     */
+    public Spine getSpine() {
+        return spine;
+    }
+
+
+    public void setSpine(Spine spine) {
+        this.spine = spine;
+    }
+
+
+    /**
+     * The Table of Contents of the book.
+     *
+     * @return The Table of Contents of the book.
+     */
+    public TableOfContents getTableOfContents() {
+        return tableOfContents;
+    }
+
+
+    public void setTableOfContents(TableOfContents tableOfContents) {
+        this.tableOfContents = tableOfContents;
+    }
+
+    /**
+     * The book's cover page as a Resource.
+     * An XHTML document containing a link to the cover image.
+     *
+     * @return The book's cover page as a Resource
+     */
+    public Resource getCoverPage() {
+        Resource coverPage = guide.getCoverPage();
+        if (coverPage == null) {
+            coverPage = spine.getResource(0);
+        }
+        return coverPage;
+    }
+
+
+    public void setCoverPage(Resource coverPage) {
+        if (coverPage == null) {
+            return;
+        }
+        if (resources.notContainsByHref(coverPage.getHref())) {
+            resources.add(coverPage);
+        }
+        guide.setCoverPage(coverPage);
+    }
+
+    /**
+     * Gets the first non-blank title from the book's metadata.
+     *
+     * @return the first non-blank title from the book's metadata.
+     */
+    public String getTitle() {
+        return getMetadata().getFirstTitle();
+    }
+
+
+    /**
+     * The book's cover image.
+     *
+     * @return The book's cover image.
+     */
+    public Resource getCoverImage() {
+        return coverImage;
+    }
+
+    public void setCoverImage(Resource coverImage) {
+        if (coverImage == null) {
+            return;
+        }
+        if (resources.notContainsByHref(coverImage.getHref())) {
+            resources.add(coverImage);
+        }
+        this.coverImage = coverImage;
+    }
+
+    /**
+     * The guide; contains references to special sections of the book like
+     * colophon, glossary, etc.
+     *
+     * @return The guide; contains references to special sections of the book
+     * like colophon, glossary, etc.
+     */
+    public Guide getGuide() {
+        return guide;
+    }
+
+    /**
+     * All Resources of the Book that can be reached via the Spine, the
+     * TableOfContents or the Guide.
+     * <p/>
+     * Consists of a list of "reachable" resources:
+     * <ul>
+     * <li>The coverpage</li>
+     * <li>The resources of the Spine that are not already in the result</li>
+     * <li>The resources of the Table of Contents that are not already in the
+     * result</li>
+     * <li>The resources of the Guide that are not already in the result</li>
+     * </ul>
+     * To get all html files that make up the epub file use
+     * {@link #getResources()}
+     *
+     * @return All Resources of the Book that can be reached via the Spine,
+     * the TableOfContents or the Guide.
+     */
+    public List<Resource> getContents() {
+        Map<String, Resource> result = new LinkedHashMap<>();
+        addToContentsResult(getCoverPage(), result);
+
+        for (SpineReference spineReference : getSpine().getSpineReferences()) {
+            addToContentsResult(spineReference.getResource(), result);
+        }
+
+        for (Resource resource : getTableOfContents().getAllUniqueResources()) {
+            addToContentsResult(resource, result);
+        }
+
+        for (GuideReference guideReference : getGuide().getReferences()) {
+            addToContentsResult(guideReference.getResource(), result);
+        }
+
+        return new ArrayList<>(result.values());
+    }
+
+    private static void addToContentsResult(Resource resource,
+                                            Map<String, Resource> allReachableResources) {
+        if (resource != null && (!allReachableResources
+                .containsKey(resource.getHref()))) {
+            allReachableResources.put(resource.getHref(), resource);
+        }
+    }
+
+    public Resource getOpfResource() {
+        return opfResource;
+    }
+
+    public void setOpfResource(Resource opfResource) {
+        this.opfResource = opfResource;
+    }
+
+    public void setNcxResource(Resource ncxResource) {
+        this.ncxResource = ncxResource;
+    }
+
+    public Resource getNcxResource() {
+        return ncxResource;
+    }
+}
+

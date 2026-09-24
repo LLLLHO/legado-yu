@@ -1,1 +1,212 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4uYm9va3NoZWxmLmNvbXBvc2UKCmltcG9ydCBjb20uZ29vZ2xlLmdzb24ucmVmbGVjdC5UeXBlVG9rZW4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5kYW8uQm9va1NoZWxmRGlzcGxheQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tHcm91cAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRGaWxlCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbVJlYWRlcgppbXBvcnQgamF2YS5pby5PdXRwdXRTdHJlYW1Xcml0ZXIKaW1wb3J0IGphdmEuc2VjdXJpdHkuTWVzc2FnZURpZ2VzdAppbXBvcnQgamF2YS51dGlsLkxpbmtlZEhhc2hNYXAKCm9iamVjdCBCb29rc2hlbGZTbmFwc2hvdFN0b3JlIHsKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBWRVJTSU9OID0gMQogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX01FTU9SWV9TTkFQU0hPVFMgPSAxMgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0RJU0tfU05BUFNIT1RTID0gMjQKCiAgICBwcml2YXRlIHZhbCBzbmFwc2hvdFR5cGUgPSBvYmplY3QgOiBUeXBlVG9rZW48U25hcHNob3Q+KCkge30udHlwZQogICAgcHJpdmF0ZSB2YWwgcm9vdERpcjogRmlsZQogICAgICAgIGdldCgpID0gYXBwQ3R4LmZpbGVzRGlyLmdldEZpbGUoImJvb2tzaGVsZlNuYXBzaG90cyIpLmFwcGx5IHsgbWtkaXJzKCkgfQoKICAgIHByaXZhdGUgdmFsIG1lbW9yeVNuYXBzaG90cyA9IG9iamVjdCA6IExpbmtlZEhhc2hNYXA8U3RyaW5nLCBTbmFwc2hvdD4oMTYsIDAuNzVmLCB0cnVlKSB7CiAgICAgICAgb3ZlcnJpZGUgZnVuIHJlbW92ZUVsZGVzdEVudHJ5KGVsZGVzdDogTXV0YWJsZU1hcC5NdXRhYmxlRW50cnk8U3RyaW5nLCBTbmFwc2hvdD4/KTogQm9vbGVhbiB7CiAgICAgICAgICAgIHJldHVybiBzaXplID4gTUFYX01FTU9SWV9TTkFQU0hPVFMKICAgICAgICB9CiAgICB9CgogICAgZnVuIGJ1aWxkS2V5KAogICAgICAgIHN0eWxlOiBTdHJpbmcsCiAgICAgICAgZ3JvdXBJZDogTG9uZywKICAgICAgICBzb3J0OiBJbnQsCiAgICAgICAgdGFnRmlsdGVyOiBTdHJpbmcsCiAgICAgICAgZ3JvdXBzOiBMaXN0PEJvb2tHcm91cD4KICAgICk6IFN0cmluZyB7CiAgICAgICAgdmFsIGdyb3VwU2lnbmF0dXJlID0gZ3JvdXBzCiAgICAgICAgICAgIC5zb3J0ZWRXaXRoKGNvbXBhcmVCeTxCb29rR3JvdXA+IHsgaXQub3JkZXIgfS50aGVuQnkgeyBpdC5ncm91cElkIH0pCiAgICAgICAgICAgIC5qb2luVG9TdHJpbmcoc2VwYXJhdG9yID0gInwiKSB7CiAgICAgICAgICAgICAgICAiJHtpdC5ncm91cElkfSwke2l0Lmdyb3VwTmFtZX0sJHtpdC5jb3Zlci5vckVtcHR5KCl9LCR7aXQub3JkZXJ9LCIgKwogICAgICAgICAgICAgICAgICAgICIke2l0LmVuYWJsZVJlZnJlc2h9LCR7aXQuc2hvd30sJHtpdC5ib29rU29ydH0sJHtpdC5vbmx5VXBkYXRlUmVhZH0iCiAgICAgICAgICAgIH0KICAgICAgICB2YWwgZ3JvdXBUYWdzID0gQXBwQ29uZmlnLmJvb2tzaGVsZkdyb3VwVGFnc1tncm91cElkXQogICAgICAgICAgICAub3JFbXB0eSgpCiAgICAgICAgICAgIC5qb2luVG9TdHJpbmcoc2VwYXJhdG9yID0gInwiKQogICAgICAgIHZhbCBoaWRkZW5UYWdzID0gQXBwQ29uZmlnLmJvb2tzaGVsZkhpZGRlblRhZ3NbZ3JvdXBJZF0KICAgICAgICAgICAgLm9yRW1wdHkoKQogICAgICAgICAgICAuc29ydGVkKCkKICAgICAgICAgICAgLmpvaW5Ub1N0cmluZyhzZXBhcmF0b3IgPSAifCIpCiAgICAgICAgdmFsIHJhd0tleSA9IGxpc3RPZigKICAgICAgICAgICAgInZlcnNpb249JFZFUlNJT04iLAogICAgICAgICAgICAic3R5bGU9JHN0eWxlIiwKICAgICAgICAgICAgImdyb3VwSWQ9JGdyb3VwSWQiLAogICAgICAgICAgICAic29ydD0kc29ydCIsCiAgICAgICAgICAgICJ0YWdGaWx0ZXI9JHt0YWdGaWx0ZXIudHJpbSgpfSIsCiAgICAgICAgICAgICJsYXlvdXQ9JHtBcHBDb25maWcuYm9va3NoZWxmTGF5b3V0fSIsCiAgICAgICAgICAgICJtYXJnaW49JHtBcHBDb25maWcuYm9va3NoZWxmTWFyZ2lufSIsCiAgICAgICAgICAgICJsaXN0U3R5bGU9JHtBcHBDb25maWcuYm9va3NoZWxmTGlzdEl0ZW1TdHlsZX0iLAogICAgICAgICAgICAic2hvd1VucmVhZD0ke0FwcENvbmZpZy5zaG93VW5yZWFkfSIsCiAgICAgICAgICAgICJzaG93TGFzdFVwZGF0ZVRpbWU9JHtBcHBDb25maWcuc2hvd0xhc3RVcGRhdGVUaW1lfSIsCiAgICAgICAgICAgICJncm91cFRhZ3M9JGdyb3VwVGFncyIsCiAgICAgICAgICAgICJoaWRkZW5UYWdzPSRoaWRkZW5UYWdzIiwKICAgICAgICAgICAgImdyb3Vwcz0kZ3JvdXBTaWduYXR1cmUiCiAgICAgICAgKS5qb2luVG9TdHJpbmcoc2VwYXJhdG9yID0gIlxuIikKICAgICAgICByZXR1cm4gIiRzdHlsZS0ke3NoYTI1NihyYXdLZXkpLnRha2UoMzIpfSIKICAgIH0KCiAgICBmdW4gZ2V0TWVtb3J5KGtleTogU3RyaW5nKTogTGlzdDxCb29rc2hlbGZJdGVtVWk+PyB7CiAgICAgICAgcmV0dXJuIHN5bmNocm9uaXplZChtZW1vcnlTbmFwc2hvdHMpIHsKICAgICAgICAgICAgbWVtb3J5U25hcHNob3RzW2tleV0/LnRha2VJZiB7IGl0LmlzVmFsaWQoa2V5KSB9Py50b0l0ZW1zKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlYWQoa2V5OiBTdHJpbmcpOiBMaXN0PEJvb2tzaGVsZkl0ZW1VaT4/IHsKICAgICAgICBnZXRNZW1vcnkoa2V5KT8ubGV0IHsgcmV0dXJuIGl0IH0KICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB2YWwgZmlsZSA9IHNuYXBzaG90RmlsZShrZXkpCiAgICAgICAgICAgIGlmICghZmlsZS5leGlzdHMoKSkgcmV0dXJuIG51bGwKICAgICAgICAgICAgSW5wdXRTdHJlYW1SZWFkZXIoZmlsZS5pbnB1dFN0cmVhbSgpLCBDaGFyc2V0cy5VVEZfOCkudXNlIHsgcmVhZGVyIC0+CiAgICAgICAgICAgICAgICAoR1NPTi5mcm9tSnNvbihyZWFkZXIsIHNuYXBzaG90VHlwZSkgYXM/IFNuYXBzaG90KQogICAgICAgICAgICAgICAgICAgID8udGFrZUlmIHsgaXQuaXNWYWxpZChrZXkpIH0KICAgICAgICAgICAgICAgICAgICA/LmFsc28geyBzbmFwc2hvdCAtPgogICAgICAgICAgICAgICAgICAgICAgICBzeW5jaHJvbml6ZWQobWVtb3J5U25hcHNob3RzKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBtZW1vcnlTbmFwc2hvdHNba2V5XSA9IHNuYXBzaG90CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgPy50b0l0ZW1zKCkKICAgICAgICAgICAgfQogICAgICAgIH0uZ2V0T3JOdWxsKCkKICAgIH0KCiAgICBmdW4gc2F2ZShrZXk6IFN0cmluZywgaXRlbXM6IExpc3Q8Qm9va3NoZWxmSXRlbVVpPikgewogICAgICAgIGlmIChpdGVtcy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgcmVtb3ZlKGtleSkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHZhbCBzbmFwc2hvdCA9IFNuYXBzaG90KAogICAgICAgICAgICB2ZXJzaW9uID0gVkVSU0lPTiwKICAgICAgICAgICAga2V5ID0ga2V5LAogICAgICAgICAgICBzYXZlZEF0ID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCksCiAgICAgICAgICAgIGl0ZW1zID0gaXRlbXMubWFwTm90TnVsbCB7IGl0ZW0gLT4KICAgICAgICAgICAgICAgIHdoZW4gKGl0ZW0pIHsKICAgICAgICAgICAgICAgICAgICBpcyBCb29rc2hlbGZCb29rSXRlbVVpIC0+IFNuYXBzaG90SXRlbSgKICAgICAgICAgICAgICAgICAgICAgICAgdHlwZSA9IFNuYXBzaG90SXRlbS5UWVBFX0JPT0ssCiAgICAgICAgICAgICAgICAgICAgICAgIGRpc3BsYXkgPSBpdGVtLmRpc3BsYXkuY29weShyZWFkQ29uZmlnID0gbnVsbCksCiAgICAgICAgICAgICAgICAgICAgICAgIHVucmVhZENvdW50ID0gaXRlbS51bnJlYWRDb3VudCwKICAgICAgICAgICAgICAgICAgICAgICAgaGFzTmV3Q2hhcHRlciA9IGl0ZW0uaGFzTmV3Q2hhcHRlciwKICAgICAgICAgICAgICAgICAgICAgICAgdGFncyA9IGl0ZW0udGFncywKICAgICAgICAgICAgICAgICAgICAgICAgbGFzdFVwZGF0ZVRleHQgPSBpdGVtLmxhc3RVcGRhdGVUZXh0CiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgIGlzIEJvb2tzaGVsZkZvbGRlckl0ZW1VaSAtPiBTbmFwc2hvdEl0ZW0oCiAgICAgICAgICAgICAgICAgICAgICAgIHR5cGUgPSBTbmFwc2hvdEl0ZW0uVFlQRV9GT0xERVIsCiAgICAgICAgICAgICAgICAgICAgICAgIGdyb3VwID0gaXRlbS5ncm91cAogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICkKICAgICAgICBzeW5jaHJvbml6ZWQobWVtb3J5U25hcHNob3RzKSB7CiAgICAgICAgICAgIG1lbW9yeVNuYXBzaG90c1trZXldID0gc25hcHNob3QKICAgICAgICB9CiAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB2YWwgdGFyZ2V0ID0gc25hcHNob3RGaWxlKGtleSkKICAgICAgICAgICAgdmFsIHRlbXAgPSBzbmFwc2hvdEZpbGUoIiRrZXkudG1wIikKICAgICAgICAgICAgT3V0cHV0U3RyZWFtV3JpdGVyKHRlbXAub3V0cHV0U3RyZWFtKCksIENoYXJzZXRzLlVURl84KS51c2UgeyB3cml0ZXIgLT4KICAgICAgICAgICAgICAgIEdTT04udG9Kc29uKHNuYXBzaG90LCBzbmFwc2hvdFR5cGUsIHdyaXRlcikKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAodGFyZ2V0LmV4aXN0cygpKSB7CiAgICAgICAgICAgICAgICB0YXJnZXQuZGVsZXRlKCkKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoIXRlbXAucmVuYW1lVG8odGFyZ2V0KSkgewogICAgICAgICAgICAgICAgdGVtcC5jb3B5VG8odGFyZ2V0LCBvdmVyd3JpdGUgPSB0cnVlKQogICAgICAgICAgICAgICAgdGVtcC5kZWxldGUoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHRyaW1EaXNrU25hcHNob3RzKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVtb3ZlKGtleTogU3RyaW5nKSB7CiAgICAgICAgc3luY2hyb25pemVkKG1lbW9yeVNuYXBzaG90cykgewogICAgICAgICAgICBtZW1vcnlTbmFwc2hvdHMucmVtb3ZlKGtleSkKICAgICAgICB9CiAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBzbmFwc2hvdEZpbGUoa2V5KS5kZWxldGUoKQogICAgICAgICAgICBzbmFwc2hvdEZpbGUoIiRrZXkudG1wIikuZGVsZXRlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc25hcHNob3RGaWxlKGtleTogU3RyaW5nKTogRmlsZSB7CiAgICAgICAgcmV0dXJuIHJvb3REaXIuZ2V0RmlsZSgiJHtrZXkucmVwbGFjZShSZWdleCgiW15BLVphLXowLTlfLi1dIiksICJfIil9Lmpzb24iKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHRyaW1EaXNrU25hcHNob3RzKCkgewogICAgICAgIHJvb3REaXIubGlzdEZpbGVzKCkKICAgICAgICAgICAgPy5maWx0ZXIgeyBpdC5pc0ZpbGUgJiYgaXQuZXh0ZW5zaW9uID09ICJqc29uIiAmJiAhaXQubmFtZS5lbmRzV2l0aCgiLnRtcC5qc29uIikgfQogICAgICAgICAgICA/LnNvcnRlZEJ5RGVzY2VuZGluZyB7IGl0Lmxhc3RNb2RpZmllZCgpIH0KICAgICAgICAgICAgPy5kcm9wKE1BWF9ESVNLX1NOQVBTSE9UUykKICAgICAgICAgICAgPy5mb3JFYWNoIHsgaXQuZGVsZXRlKCkgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNoYTI1Nih2YWx1ZTogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgZGlnZXN0ID0gTWVzc2FnZURpZ2VzdC5nZXRJbnN0YW5jZSgiU0hBLTI1NiIpCiAgICAgICAgICAgIC5kaWdlc3QodmFsdWUudG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpKQogICAgICAgIHJldHVybiBkaWdlc3Quam9pblRvU3RyaW5nKHNlcGFyYXRvciA9ICIiKSB7ICIlMDJ4Ii5mb3JtYXQoaXQudG9JbnQoKSBhbmQgMHhmZikgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIFNuYXBzaG90LmlzVmFsaWQoZXhwZWN0ZWRLZXk6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB2ZXJzaW9uID09IFZFUlNJT04gJiYga2V5ID09IGV4cGVjdGVkS2V5CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gU25hcHNob3QudG9JdGVtcygpOiBMaXN0PEJvb2tzaGVsZkl0ZW1VaT4gewogICAgICAgIHJldHVybiBpdGVtcy5tYXBOb3ROdWxsIHsgaXRlbSAtPgogICAgICAgICAgICB3aGVuIChpdGVtLnR5cGUpIHsKICAgICAgICAgICAgICAgIFNuYXBzaG90SXRlbS5UWVBFX0JPT0sgLT4gaXRlbS5kaXNwbGF5Py5sZXQgeyBkaXNwbGF5IC0+CiAgICAgICAgICAgICAgICAgICAgQm9va3NoZWxmQm9va0l0ZW1VaSgKICAgICAgICAgICAgICAgICAgICAgICAgZGlzcGxheSA9IGRpc3BsYXksCiAgICAgICAgICAgICAgICAgICAgICAgIGlzVXBkYXRpbmcgPSBmYWxzZSwKICAgICAgICAgICAgICAgICAgICAgICAgdW5yZWFkQ291bnQgPSBpdGVtLnVucmVhZENvdW50LAogICAgICAgICAgICAgICAgICAgICAgICBoYXNOZXdDaGFwdGVyID0gaXRlbS5oYXNOZXdDaGFwdGVyLAogICAgICAgICAgICAgICAgICAgICAgICB0YWdzID0gaXRlbS50YWdzLm9yRW1wdHkoKSwKICAgICAgICAgICAgICAgICAgICAgICAgbGFzdFVwZGF0ZVRleHQgPSBpdGVtLmxhc3RVcGRhdGVUZXh0CiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgU25hcHNob3RJdGVtLlRZUEVfRk9MREVSIC0+IGl0ZW0uZ3JvdXA/LmxldCg6OkJvb2tzaGVsZkZvbGRlckl0ZW1VaSkKICAgICAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBTbmFwc2hvdCgKICAgICAgICB2YWwgdmVyc2lvbjogSW50ID0gVkVSU0lPTiwKICAgICAgICB2YWwga2V5OiBTdHJpbmcgPSAiIiwKICAgICAgICB2YWwgc2F2ZWRBdDogTG9uZyA9IDBMLAogICAgICAgIHZhbCBpdGVtczogTGlzdDxTbmFwc2hvdEl0ZW0+ID0gZW1wdHlMaXN0KCkKICAgICkKCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgU25hcHNob3RJdGVtKAogICAgICAgIHZhbCB0eXBlOiBTdHJpbmcgPSAiIiwKICAgICAgICB2YWwgZ3JvdXA6IEJvb2tHcm91cD8gPSBudWxsLAogICAgICAgIHZhbCBkaXNwbGF5OiBCb29rU2hlbGZEaXNwbGF5PyA9IG51bGwsCiAgICAgICAgdmFsIHVucmVhZENvdW50OiBJbnQgPSAwLAogICAgICAgIHZhbCBoYXNOZXdDaGFwdGVyOiBCb29sZWFuID0gZmFsc2UsCiAgICAgICAgdmFsIHRhZ3M6IExpc3Q8U3RyaW5nPj8gPSBudWxsLAogICAgICAgIHZhbCBsYXN0VXBkYXRlVGV4dDogU3RyaW5nPyA9IG51bGwKICAgICkgewogICAgICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgICAgICBjb25zdCB2YWwgVFlQRV9CT09LID0gImJvb2siCiAgICAgICAgICAgIGNvbnN0IHZhbCBUWVBFX0ZPTERFUiA9ICJmb2xkZXIiCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.ui.main.bookshelf.compose
+
+import com.google.gson.reflect.TypeToken
+import io.legado.app.data.dao.BookShelfDisplay
+import io.legado.app.data.entities.BookGroup
+import io.legado.app.help.config.AppConfig
+import io.legado.app.utils.GSON
+import io.legado.app.utils.getFile
+import splitties.init.appCtx
+import java.io.File
+import java.io.InputStreamReader
+import java.io.OutputStreamWriter
+import java.security.MessageDigest
+import java.util.LinkedHashMap
+
+object BookshelfSnapshotStore {
+
+    private const val VERSION = 1
+    private const val MAX_MEMORY_SNAPSHOTS = 12
+    private const val MAX_DISK_SNAPSHOTS = 24
+
+    private val snapshotType = object : TypeToken<Snapshot>() {}.type
+    private val rootDir: File
+        get() = appCtx.filesDir.getFile("bookshelfSnapshots").apply { mkdirs() }
+
+    private val memorySnapshots = object : LinkedHashMap<String, Snapshot>(16, 0.75f, true) {
+        override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, Snapshot>?): Boolean {
+            return size > MAX_MEMORY_SNAPSHOTS
+        }
+    }
+
+    fun buildKey(
+        style: String,
+        groupId: Long,
+        sort: Int,
+        tagFilter: String,
+        groups: List<BookGroup>
+    ): String {
+        val groupSignature = groups
+            .sortedWith(compareBy<BookGroup> { it.order }.thenBy { it.groupId })
+            .joinToString(separator = "|") {
+                "${it.groupId},${it.groupName},${it.cover.orEmpty()},${it.order}," +
+                    "${it.enableRefresh},${it.show},${it.bookSort},${it.onlyUpdateRead}"
+            }
+        val groupTags = AppConfig.bookshelfGroupTags[groupId]
+            .orEmpty()
+            .joinToString(separator = "|")
+        val hiddenTags = AppConfig.bookshelfHiddenTags[groupId]
+            .orEmpty()
+            .sorted()
+            .joinToString(separator = "|")
+        val rawKey = listOf(
+            "version=$VERSION",
+            "style=$style",
+            "groupId=$groupId",
+            "sort=$sort",
+            "tagFilter=${tagFilter.trim()}",
+            "layout=${AppConfig.bookshelfLayout}",
+            "margin=${AppConfig.bookshelfMargin}",
+            "listStyle=${AppConfig.bookshelfListItemStyle}",
+            "showUnread=${AppConfig.showUnread}",
+            "showLastUpdateTime=${AppConfig.showLastUpdateTime}",
+            "groupTags=$groupTags",
+            "hiddenTags=$hiddenTags",
+            "groups=$groupSignature"
+        ).joinToString(separator = "\n")
+        return "$style-${sha256(rawKey).take(32)}"
+    }
+
+    fun getMemory(key: String): List<BookshelfItemUi>? {
+        return synchronized(memorySnapshots) {
+            memorySnapshots[key]?.takeIf { it.isValid(key) }?.toItems()
+        }
+    }
+
+    fun read(key: String): List<BookshelfItemUi>? {
+        getMemory(key)?.let { return it }
+        return runCatching {
+            val file = snapshotFile(key)
+            if (!file.exists()) return null
+            InputStreamReader(file.inputStream(), Charsets.UTF_8).use { reader ->
+                (GSON.fromJson(reader, snapshotType) as? Snapshot)
+                    ?.takeIf { it.isValid(key) }
+                    ?.also { snapshot ->
+                        synchronized(memorySnapshots) {
+                            memorySnapshots[key] = snapshot
+                        }
+                    }
+                    ?.toItems()
+            }
+        }.getOrNull()
+    }
+
+    fun save(key: String, items: List<BookshelfItemUi>) {
+        if (items.isEmpty()) {
+            remove(key)
+            return
+        }
+        val snapshot = Snapshot(
+            version = VERSION,
+            key = key,
+            savedAt = System.currentTimeMillis(),
+            items = items.mapNotNull { item ->
+                when (item) {
+                    is BookshelfBookItemUi -> SnapshotItem(
+                        type = SnapshotItem.TYPE_BOOK,
+                        display = item.display.copy(readConfig = null),
+                        unreadCount = item.unreadCount,
+                        hasNewChapter = item.hasNewChapter,
+                        tags = item.tags,
+                        lastUpdateText = item.lastUpdateText
+                    )
+                    is BookshelfFolderItemUi -> SnapshotItem(
+                        type = SnapshotItem.TYPE_FOLDER,
+                        group = item.group
+                    )
+                }
+            }
+        )
+        synchronized(memorySnapshots) {
+            memorySnapshots[key] = snapshot
+        }
+        runCatching {
+            val target = snapshotFile(key)
+            val temp = snapshotFile("$key.tmp")
+            OutputStreamWriter(temp.outputStream(), Charsets.UTF_8).use { writer ->
+                GSON.toJson(snapshot, snapshotType, writer)
+            }
+            if (target.exists()) {
+                target.delete()
+            }
+            if (!temp.renameTo(target)) {
+                temp.copyTo(target, overwrite = true)
+                temp.delete()
+            }
+            trimDiskSnapshots()
+        }
+    }
+
+    private fun remove(key: String) {
+        synchronized(memorySnapshots) {
+            memorySnapshots.remove(key)
+        }
+        runCatching {
+            snapshotFile(key).delete()
+            snapshotFile("$key.tmp").delete()
+        }
+    }
+
+    private fun snapshotFile(key: String): File {
+        return rootDir.getFile("${key.replace(Regex("[^A-Za-z0-9_.-]"), "_")}.json")
+    }
+
+    private fun trimDiskSnapshots() {
+        rootDir.listFiles()
+            ?.filter { it.isFile && it.extension == "json" && !it.name.endsWith(".tmp.json") }
+            ?.sortedByDescending { it.lastModified() }
+            ?.drop(MAX_DISK_SNAPSHOTS)
+            ?.forEach { it.delete() }
+    }
+
+    private fun sha256(value: String): String {
+        val digest = MessageDigest.getInstance("SHA-256")
+            .digest(value.toByteArray(Charsets.UTF_8))
+        return digest.joinToString(separator = "") { "%02x".format(it.toInt() and 0xff) }
+    }
+
+    private fun Snapshot.isValid(expectedKey: String): Boolean {
+        return version == VERSION && key == expectedKey
+    }
+
+    private fun Snapshot.toItems(): List<BookshelfItemUi> {
+        return items.mapNotNull { item ->
+            when (item.type) {
+                SnapshotItem.TYPE_BOOK -> item.display?.let { display ->
+                    BookshelfBookItemUi(
+                        display = display,
+                        isUpdating = false,
+                        unreadCount = item.unreadCount,
+                        hasNewChapter = item.hasNewChapter,
+                        tags = item.tags.orEmpty(),
+                        lastUpdateText = item.lastUpdateText
+                    )
+                }
+                SnapshotItem.TYPE_FOLDER -> item.group?.let(::BookshelfFolderItemUi)
+                else -> null
+            }
+        }
+    }
+
+    private data class Snapshot(
+        val version: Int = VERSION,
+        val key: String = "",
+        val savedAt: Long = 0L,
+        val items: List<SnapshotItem> = emptyList()
+    )
+
+    private data class SnapshotItem(
+        val type: String = "",
+        val group: BookGroup? = null,
+        val display: BookShelfDisplay? = null,
+        val unreadCount: Int = 0,
+        val hasNewChapter: Boolean = false,
+        val tags: List<String>? = null,
+        val lastUpdateText: String? = null
+    ) {
+        companion object {
+            const val TYPE_BOOK = "book"
+            const val TYPE_FOLDER = "folder"
+        }
+    }
+}

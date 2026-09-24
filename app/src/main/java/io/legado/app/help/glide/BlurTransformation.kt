@@ -1,1 +1,30 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcAppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5JbnRSYW5nZQppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLmxvYWQuZW5naW5lLmJpdG1hcF9yZWN5Y2xlLkJpdG1hcFBvb2wKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5sb2FkLnJlc291cmNlLmJpdG1hcC5CaXRtYXBUcmFuc2Zvcm1hdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zdGFja0JsdXIKaW1wb3J0IGphdmEuc2VjdXJpdHkuTWVzc2FnZURpZ2VzdAoKLyoqCiAqIOaooeezigogKiBAcmFkaXVzOiAwLi4yNQogKi8KY2xhc3MgQmx1clRyYW5zZm9ybWF0aW9uKAogICAgQHBhcmFtOkludFJhbmdlKGZyb20gPSAwLCB0byA9IDI1KSBwcml2YXRlIHZhbCByYWRpdXM6IEludAopIDogQml0bWFwVHJhbnNmb3JtYXRpb24oKSB7CgogICAgb3ZlcnJpZGUgZnVuIHRyYW5zZm9ybSgKICAgICAgICBwb29sOiBCaXRtYXBQb29sLAogICAgICAgIHRvVHJhbnNmb3JtOiBCaXRtYXAsCiAgICAgICAgb3V0V2lkdGg6IEludCwKICAgICAgICBvdXRIZWlnaHQ6IEludAogICAgKTogQml0bWFwIHsKICAgICAgICByZXR1cm4gdG9UcmFuc2Zvcm0uc3RhY2tCbHVyKHJhZGl1cykKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gdXBkYXRlRGlza0NhY2hlS2V5KG1lc3NhZ2VEaWdlc3Q6IE1lc3NhZ2VEaWdlc3QpIHsKICAgICAgICBtZXNzYWdlRGlnZXN0LnVwZGF0ZSgiYmx1ciB0cmFuc2Zvcm1hdGlvbiIudG9CeXRlQXJyYXkoKSkKICAgIH0KfQo=
+package io.legado.app.help.glide
+
+import android.graphics.Bitmap
+import androidx.annotation.IntRange
+import com.bumptech.glide.load.engine.bitmap_recycle.BitmapPool
+import com.bumptech.glide.load.resource.bitmap.BitmapTransformation
+import io.legado.app.utils.stackBlur
+import java.security.MessageDigest
+
+/**
+ * 模糊
+ * @radius: 0..25
+ */
+class BlurTransformation(
+    @param:IntRange(from = 0, to = 25) private val radius: Int
+) : BitmapTransformation() {
+
+    override fun transform(
+        pool: BitmapPool,
+        toTransform: Bitmap,
+        outWidth: Int,
+        outHeight: Int
+    ): Bitmap {
+        return toTransform.stackBlur(radius)
+    }
+
+    override fun updateDiskCacheKey(messageDigest: MessageDigest) {
+        messageDigest.update("blur transformation".toByteArray())
+    }
+}

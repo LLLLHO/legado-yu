@@ -1,1 +1,19 @@
-aW1wb3J0IHsgY3JlYXRlQXBwIH0gZnJvbSAndnVlJwppbXBvcnQgQXBwIGZyb20gJ0AvQXBwLnZ1ZScKaW1wb3J0IGJvb2tSb3V0ZXIgZnJvbSAnQC9yb3V0ZXIvYm9va1JvdXRlcicKaW1wb3J0IHN0b3JlIGZyb20gJ0Avc3RvcmUnCmltcG9ydCAnZWxlbWVudC1wbHVzL3RoZW1lLWNoYWxrL2RhcmsvY3NzLXZhcnMuY3NzJwoKY3JlYXRlQXBwKEFwcCkudXNlKHN0b3JlKS51c2UoYm9va1JvdXRlcikubW91bnQoJyNhcHAnKQoKLy8g5ZCM5q2lRWxlbWVudCBQTFVTIOWknOmXtOaooeW8jwp3YXRjaCgKICAoKSA9PiB1c2VCb29rU3RvcmUoKS5pc05pZ2h0LAogIGlzTmlnaHQgPT4gewogICAgaWYgKGlzTmlnaHQpIHsKICAgICAgZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50LmNsYXNzTGlzdC5hZGQoJ2RhcmsnKQogICAgfSBlbHNlIHsKICAgICAgZG9jdW1lbnQuZG9jdW1lbnRFbGVtZW50LmNsYXNzTGlzdC5yZW1vdmUoJ2RhcmsnKQogICAgfQogIH0sCikK
+import { createApp } from 'vue'
+import App from '@/App.vue'
+import bookRouter from '@/router/bookRouter'
+import store from '@/store'
+import 'element-plus/theme-chalk/dark/css-vars.css'
+
+createApp(App).use(store).use(bookRouter).mount('#app')
+
+// 同步Element PLUS 夜间模式
+watch(
+  () => useBookStore().isNight,
+  isNight => {
+    if (isNight) {
+      document.documentElement.classList.add('dark')
+    } else {
+      document.documentElement.classList.remove('dark')
+    }
+  },
+)

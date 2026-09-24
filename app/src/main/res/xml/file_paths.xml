@@ -1,1 +1,24 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHBhdGhzPgogICAgPGV4dGVybmFsLXBhdGgKICAgICAgICBuYW1lPSJmaWxlc19jYWNoZSIKICAgICAgICBwYXRoPSJBbmRyb2lkL2RhdGEvY29tLmt1bmZlaS5ib29rc2hlbGYvY2FjaGUiIC8+CiAgICA8ZXh0ZXJuYWwtcGF0aAogICAgICAgIG5hbWU9ImV4dGVybmFsX3N0b3JhZ2Vfcm9vdCIKICAgICAgICBwYXRoPSIuIiAvPgogICAgPGZpbGVzLXBhdGgKICAgICAgICBuYW1lPSJzaGFyZSIKICAgICAgICBwYXRoPSIuIiAvPgogICAgPGV4dGVybmFsLWZpbGVzLXBhdGgKICAgICAgICBuYW1lPSJleHRlcm5hbF9maWxlcyIKICAgICAgICBwYXRoPSIuIiAvPgogICAgPGNhY2hlLXBhdGgKICAgICAgICBuYW1lPSJjYWNoZSIKICAgICAgICBwYXRoPSIuIiAvPgogICAgPGV4dGVybmFsLWNhY2hlLXBhdGgKICAgICAgICBuYW1lPSJleHRlcm5hbF9jYWNoZSIKICAgICAgICBwYXRoPSIuIiAvPgogICAgPGZpbGVzLXBhdGgKICAgICAgICBuYW1lPSJmaWxlcyIKICAgICAgICBwYXRoPSIuIiAvPgo8L3BhdGhzPg==
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-path
+        name="files_cache"
+        path="Android/data/com.kunfei.bookshelf/cache" />
+    <external-path
+        name="external_storage_root"
+        path="." />
+    <files-path
+        name="share"
+        path="." />
+    <external-files-path
+        name="external_files"
+        path="." />
+    <cache-path
+        name="cache"
+        path="." />
+    <external-cache-path
+        name="external_cache"
+        path="." />
+    <files-path
+        name="files"
+        path="." />
+</paths>

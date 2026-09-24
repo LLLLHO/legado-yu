@@ -1,1 +1,28 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBQcmVzZW50YXRpb24gTW9kdWxlIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1wcmVzLTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDA1IFczQyAoTUlULCBFUkNJTSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLXByZXMtMS5tb2QsdiAxLjEgMjAxMC8wNy8yOSAxMzo0Mjo0OCBiZXJ0YWlscyBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VMRU1FTlRTIFhIVE1MIFByZXNlbnRhdGlvbiAxLjAvL0VOIgogICAgICAgICAgIFNZU1RFTSAiaHR0cDovL3d3dy53My5vcmcvTWFya1VwL0RURC94aHRtbC1wcmVzLTEubW9kIgoKICAgICAgICAgUmV2aXNpb25zOgogICAgICAgICAobm9uZSkKICAgICAgICAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBQcmVzZW50YXRpb25hbCBFbGVtZW50cwoKICAgICAgICAgVGhpcyBtb2R1bGUgZGVmaW5lcyBlbGVtZW50cyBhbmQgdGhlaXIgYXR0cmlidXRlcyBmb3IKICAgICAgICAgc2ltcGxlIHByZXNlbnRhdGlvbi1yZWxhdGVkIG1hcmt1cC4KICAgIC0tPgoKICAgIDwhRU5USVRZICUgeGh0bWwtaW5scHJlcy5tb2R1bGUgIklOQ0xVREUiID48IVsleGh0bWwtaW5scHJlcy5tb2R1bGU7WzwhRU5USVRZICUgeGh0bWwtaW5scHJlcy5tb2RQVUJMSUMgIi0vL1czQy8vRUxFTUVOVFMgWEhUTUwgSW5saW5lIFByZXNlbnRhdGlvbiAxLjAvL0VOIiJ4aHRtbC1pbmxwcmVzLTEubW9kIiA+JXhodG1sLWlubHByZXMubW9kO11dPgoKICAgIDwhRU5USVRZICUgeGh0bWwtYmxrcHJlcy5tb2R1bGUgIklOQ0xVREUiID48IVsleGh0bWwtYmxrcHJlcy5tb2R1bGU7WzwhRU5USVRZICUgeGh0bWwtYmxrcHJlcy5tb2RQVUJMSUMgIi0vL1czQy8vRUxFTUVOVFMgWEhUTUwgQmxvY2sgUHJlc2VudGF0aW9uIDEuMC8vRU4iInhodG1sLWJsa3ByZXMtMS5tb2QiID4leGh0bWwtYmxrcHJlcy5tb2Q7XV0+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtcHJlcy0xLm1vZCAtLT4K
+<!-- ...................................................................... -->
+    <!-- XHTML Presentation Module ............................................ -->
+    <!-- file: xhtml-pres-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-pres-1.mod,v 1.1 2010/07/29 13:42:48 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Presentation 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-pres-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Presentational Elements
+
+         This module defines elements and their attributes for
+         simple presentation-related markup.
+    -->
+
+    <!ENTITY % xhtml-inlpres.module "INCLUDE" ><![%xhtml-inlpres.module;[<!ENTITY % xhtml-inlpres.modPUBLIC "-//W3C//ELEMENTS XHTML Inline Presentation 1.0//EN""xhtml-inlpres-1.mod" >%xhtml-inlpres.mod;]]>
+
+    <!ENTITY % xhtml-blkpres.module "INCLUDE" ><![%xhtml-blkpres.module;[<!ENTITY % xhtml-blkpres.modPUBLIC "-//W3C//ELEMENTS XHTML Block Presentation 1.0//EN""xhtml-blkpres-1.mod" >%xhtml-blkpres.mod;]]>
+
+    <!-- end of xhtml-pres-1.mod -->

@@ -1,1 +1,339 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0CgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQudGV4dC5tZXRob2QuTGlua01vdmVtZW50TWV0aG9kCmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuTW90aW9uRXZlbnQKaW1wb3J0IGFuZHJvaWQudmlldy5WZWxvY2l0eVRyYWNrZXIKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3Q29uZmlndXJhdGlvbgppbXBvcnQgYW5kcm9pZC52aWV3LmFuaW1hdGlvbi5JbnRlcnBvbGF0b3IKaW1wb3J0IGFuZHJvaWQud2lkZ2V0Lk92ZXJTY3JvbGxlcgppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LndpZGdldC5BcHBDb21wYXRUZXh0VmlldwppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3LlZpZXdDb21wYXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnVpVHlwZWZhY2UKaW1wb3J0IGtvdGxpbi5tYXRoLmFicwppbXBvcnQga290bGluLm1hdGgubWF4CmltcG9ydCBrb3RsaW4ubWF0aC5taW4KCgovKioKICog5bWM5aWX5oOv5oCn5rua5YqoIFRleHRWaWV3CiAqLwpjbGFzcyBTY3JvbGxUZXh0Vmlldyhjb250ZXh0OiBDb250ZXh0LCBhdHRyczogQXR0cmlidXRlU2V0PykgOgogICAgQXBwQ29tcGF0VGV4dFZpZXcoY29udGV4dCwgYXR0cnMpIHsKCiAgICAvL+aYr+WQpuWIsOmhtuaIluiAheWIsOW6leeahOagh+W/lwogICAgcHJpdmF0ZSB2YXIgZGlzYWxsb3dJbnRlcmNlcHQgPSB0cnVlCgogICAgcHJpdmF0ZSB2YWwgc2Nyb2xsU3RhdGVJZGxlID0gMAogICAgcHJpdmF0ZSB2YWwgc2Nyb2xsU3RhdGVEcmFnZ2luZyA9IDEKICAgIHZhbCBzY3JvbGxTdGF0ZVNldHRsaW5nID0gMgoKICAgIHByaXZhdGUgdmFsIG1WaWV3Rmxpbmc6IFZpZXdGbGluZyBieSBsYXp5IHsgVmlld0ZsaW5nKCkgfQogICAgcHJpdmF0ZSB2YWwgdmVsb2NpdHlUcmFja2VyOiBWZWxvY2l0eVRyYWNrZXIgYnkgbGF6eSB7IFZlbG9jaXR5VHJhY2tlci5vYnRhaW4oKSB9CiAgICBwcml2YXRlIHZhciBtU2Nyb2xsU3RhdGUgPSBzY3JvbGxTdGF0ZUlkbGUKICAgIHByaXZhdGUgdmFyIG1MYXN0VG91Y2hZOiBJbnQgPSAwCiAgICBwcml2YXRlIHZhciBtVG91Y2hTbG9wOiBJbnQgPSAwCiAgICBwcml2YXRlIHZhciBtTWluRmxpbmdWZWxvY2l0eTogSW50ID0gMAogICAgcHJpdmF0ZSB2YXIgbU1heEZsaW5nVmVsb2NpdHk6IEludCA9IDAKCiAgICAvL+a7keWKqOi3neemu+eahOacgOWkp+i+ueeVjAogICAgcHJpdmF0ZSB2YXIgbU9mZnNldEhlaWdodDogSW50ID0gMAogICAgdmFyIG9uU2Nyb2xsSW50ZXJjZXB0Q2hhbmdlOiAoKEJvb2xlYW4pIC0+IFVuaXQpPyA9IG51bGwKICAgIHZhciBub3RpZnlQYXJlbnRJbnRlcmNlcHQgPSB0cnVlCiAgICB2YXIgb25Ib3Jpem9udGFsU3dpcGU6ICgoSW50KSAtPiBVbml0KT8gPSBudWxsCiAgICB2YXIgb25Ub3BQdWxsUmVmcmVzaDogKCgpIC0+IFVuaXQpPyA9IG51bGwKICAgIHZhciBwdWxsUmVmcmVzaFRocmVzaG9sZDogSW50ID0gMAogICAgcHJpdmF0ZSB2YXIgbURvd25YID0gMGYKICAgIHByaXZhdGUgdmFyIG1Eb3duWSA9IDBmCiAgICBwcml2YXRlIHZhciBtR2VzdHVyZURpcmVjdGlvbiA9IDAKICAgIHByaXZhdGUgdmFyIG1QdWxsUmVmcmVzaEFybWVkID0gZmFsc2UKCiAgICAvL2YoeCkgPSAoeC0xKV41ICsgMQogICAgcHJpdmF0ZSB2YWwgc1F1aW50aWNJbnRlcnBvbGF0b3IgPSBJbnRlcnBvbGF0b3IgewogICAgICAgIHZhciB0ID0gaXQKICAgICAgICB0IC09IDEuMGYKICAgICAgICB0ICogdCAqIHQgKiB0ICogdCArIDEuMGYKICAgIH0KCiAgICBpbml0IHsKICAgICAgICB2YWwgdmMgPSBWaWV3Q29uZmlndXJhdGlvbi5nZXQoY29udGV4dCkKICAgICAgICBtVG91Y2hTbG9wID0gdmMuc2NhbGVkVG91Y2hTbG9wCiAgICAgICAgbU1pbkZsaW5nVmVsb2NpdHkgPSB2Yy5zY2FsZWRNaW5pbXVtRmxpbmdWZWxvY2l0eQogICAgICAgIG1NYXhGbGluZ1ZlbG9jaXR5ID0gdmMuc2NhbGVkTWF4aW11bUZsaW5nVmVsb2NpdHkKICAgICAgICBpZiAoIWlzSW5FZGl0TW9kZSkgewogICAgICAgICAgICB0eXBlZmFjZSA9IGNvbnRleHQudWlUeXBlZmFjZSgpCiAgICAgICAgfQogICAgICAgIG1vdmVtZW50TWV0aG9kID0gTGlua01vdmVtZW50TWV0aG9kLmdldEluc3RhbmNlKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25NZWFzdXJlKHdpZHRoTWVhc3VyZVNwZWM6IEludCwgaGVpZ2h0TWVhc3VyZVNwZWM6IEludCkgewogICAgICAgIHN1cGVyLm9uTWVhc3VyZSh3aWR0aE1lYXN1cmVTcGVjLCBoZWlnaHRNZWFzdXJlU3BlYykKICAgICAgICBpbml0T2Zmc2V0SGVpZ2h0KCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TaXplQ2hhbmdlZCh3OiBJbnQsIGg6IEludCwgb2xkdzogSW50LCBvbGRoOiBJbnQpIHsKICAgICAgICBzdXBlci5vblNpemVDaGFuZ2VkKHcsIGgsIG9sZHcsIG9sZGgpCiAgICAgICAgaWYgKGggIT0gb2xkaCB8fCB3ICE9IG9sZHcpIHsKICAgICAgICAgICAgaW5pdE9mZnNldEhlaWdodCgpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblRleHRDaGFuZ2VkKAogICAgICAgIHRleHQ6IENoYXJTZXF1ZW5jZSwKICAgICAgICBzdGFydDogSW50LAogICAgICAgIGxlbmd0aEJlZm9yZTogSW50LAogICAgICAgIGxlbmd0aEFmdGVyOiBJbnQKICAgICkgewogICAgICAgIHN1cGVyLm9uVGV4dENoYW5nZWQodGV4dCwgc3RhcnQsIGxlbmd0aEJlZm9yZSwgbGVuZ3RoQWZ0ZXIpCiAgICAgICAgaW5pdE9mZnNldEhlaWdodCgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGRpc3BhdGNoVG91Y2hFdmVudChldmVudDogTW90aW9uRXZlbnQpOiBCb29sZWFuIHsKICAgICAgICB2ZWxvY2l0eVRyYWNrZXIuYWRkTW92ZW1lbnQoZXZlbnQpCiAgICAgICAgd2hlbiAoZXZlbnQuYWN0aW9uTWFza2VkKSB7CiAgICAgICAgICAgIE1vdGlvbkV2ZW50LkFDVElPTl9ET1dOIC0+IHsKICAgICAgICAgICAgICAgIHNldFNjcm9sbFN0YXRlKHNjcm9sbFN0YXRlSWRsZSkKICAgICAgICAgICAgICAgIG1Eb3duWCA9IGV2ZW50LngKICAgICAgICAgICAgICAgIG1Eb3duWSA9IGV2ZW50LnkKICAgICAgICAgICAgICAgIG1MYXN0VG91Y2hZID0gKGV2ZW50LnkgKyAwLjVmKS50b0ludCgpCiAgICAgICAgICAgICAgICBtR2VzdHVyZURpcmVjdGlvbiA9IDAKICAgICAgICAgICAgICAgIG1QdWxsUmVmcmVzaEFybWVkID0gZmFsc2UKICAgICAgICAgICAgICAgIHVwZGF0ZVBhcmVudEludGVyY2VwdChjYW5TY3JvbGwoKSkKICAgICAgICAgICAgfQogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fTU9WRSAtPiB7CiAgICAgICAgICAgICAgICB2YWwgeSA9IChldmVudC55ICsgMC41ZikudG9JbnQoKQogICAgICAgICAgICAgICAgdmFyIGR5ID0gbUxhc3RUb3VjaFkgLSB5CiAgICAgICAgICAgICAgICB2YWwgZHhBYnMgPSBhYnMoZXZlbnQueCAtIG1Eb3duWCkKICAgICAgICAgICAgICAgIHZhbCBkeUFicyA9IGFicyhldmVudC55IC0gbURvd25ZKQogICAgICAgICAgICAgICAgaWYgKG1HZXN0dXJlRGlyZWN0aW9uID09IDApIHsKICAgICAgICAgICAgICAgICAgICBtR2VzdHVyZURpcmVjdGlvbiA9IHdoZW4gewogICAgICAgICAgICAgICAgICAgICAgICBvbkhvcml6b250YWxTd2lwZSAhPSBudWxsICYmIGR4QWJzID4gbVRvdWNoU2xvcCAmJiBkeEFicyA+IGR5QWJzICogMS4zNWYgLT4gMQogICAgICAgICAgICAgICAgICAgICAgICBkeUFicyA+IG1Ub3VjaFNsb3AgJiYgZHlBYnMgPiBkeEFicyAtPiAyCiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gMAogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChtR2VzdHVyZURpcmVjdGlvbiA9PSAxKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCBjYW5TY3JvbGxJbkRpcmVjdGlvbiA9IGNhblNjcm9sbFZlcnRpY2FsbHkoZHkpCiAgICAgICAgICAgICAgICB1cGRhdGVQYXJlbnRJbnRlcmNlcHQoY2FuU2Nyb2xsSW5EaXJlY3Rpb24pCiAgICAgICAgICAgICAgICBpZiAobVNjcm9sbFN0YXRlICE9IHNjcm9sbFN0YXRlRHJhZ2dpbmcpIHsKICAgICAgICAgICAgICAgICAgICB2YXIgc3RhcnRTY3JvbGwgPSBmYWxzZQoKICAgICAgICAgICAgICAgICAgICBpZiAoYWJzKGR5KSA+IG1Ub3VjaFNsb3ApIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGR5ID4gMCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgZHkgLT0gbVRvdWNoU2xvcAogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgZHkgKz0gbVRvdWNoU2xvcAogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIHN0YXJ0U2Nyb2xsID0gY2FuU2Nyb2xsSW5EaXJlY3Rpb24KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaWYgKHN0YXJ0U2Nyb2xsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNldFNjcm9sbFN0YXRlKHNjcm9sbFN0YXRlRHJhZ2dpbmcpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKG1TY3JvbGxTdGF0ZSA9PSBzY3JvbGxTdGF0ZURyYWdnaW5nKSB7CiAgICAgICAgICAgICAgICAgICAgc2Nyb2xsQnkoMCwgZHkpCiAgICAgICAgICAgICAgICAgICAgbUxhc3RUb3VjaFkgPSB5CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICAgICAgICAgIH0gZWxzZSBpZiAobUdlc3R1cmVEaXJlY3Rpb24gPT0gMiAmJiBvblRvcFB1bGxSZWZyZXNoICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICBtUHVsbFJlZnJlc2hBcm1lZCA9IGV2ZW50LnkgLSBtRG93blkgPiBwdWxsUmVmcmVzaFRocmVzaG9sZCAmJgogICAgICAgICAgICAgICAgICAgICAgICAhY2FuU2Nyb2xsVmVydGljYWxseSgtMSkKICAgICAgICAgICAgICAgICAgICByZXR1cm4gY2FuU2Nyb2xsKCkgfHwgbVB1bGxSZWZyZXNoQXJtZWQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBNb3Rpb25FdmVudC5BQ1RJT05fVVAgLT4gewogICAgICAgICAgICAgICAgdmFyIGZsaW5nU3RhcnRlZCA9IGZhbHNlCiAgICAgICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgICAgICBtR2VzdHVyZURpcmVjdGlvbiA9PSAxIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgb25Ib3Jpem9udGFsU3dpcGU/Lmludm9rZShpZiAoZXZlbnQueCA8IG1Eb3duWCkgMSBlbHNlIC0xKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBtUHVsbFJlZnJlc2hBcm1lZCAtPiB7CiAgICAgICAgICAgICAgICAgICAgICAgIG9uVG9wUHVsbFJlZnJlc2g/Lmludm9rZSgpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgICAgICAgICB2ZWxvY2l0eVRyYWNrZXIuY29tcHV0ZUN1cnJlbnRWZWxvY2l0eSgxMDAwLCBtTWF4RmxpbmdWZWxvY2l0eS50b0Zsb2F0KCkpCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCB5VmVsb2NpdHkgPSB2ZWxvY2l0eVRyYWNrZXIueVZlbG9jaXR5CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChhYnMoeVZlbG9jaXR5KSA+IG1NaW5GbGluZ1ZlbG9jaXR5ICYmIGNhblNjcm9sbFZlcnRpY2FsbHkoLXlWZWxvY2l0eS50b0ludCgpKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgbVZpZXdGbGluZy5mbGluZygteVZlbG9jaXR5LnRvSW50KCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmbGluZ1N0YXJ0ZWQgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZXRTY3JvbGxTdGF0ZShzY3JvbGxTdGF0ZUlkbGUpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgaGFuZGxlZCA9IG1HZXN0dXJlRGlyZWN0aW9uICE9IDAgfHwgbVB1bGxSZWZyZXNoQXJtZWQKICAgICAgICAgICAgICAgIHJlc2V0VG91Y2gocmVsZWFzZVBhcmVudCA9ICFmbGluZ1N0YXJ0ZWQpCiAgICAgICAgICAgICAgICBpZiAoaGFuZGxlZCkgewogICAgICAgICAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHJldHVybiBzdXBlci5kaXNwYXRjaFRvdWNoRXZlbnQoZXZlbnQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgTW90aW9uRXZlbnQuQUNUSU9OX0NBTkNFTCAtPiB7CiAgICAgICAgICAgICAgICByZXNldFRvdWNoKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gc3VwZXIuZGlzcGF0Y2hUb3VjaEV2ZW50KGV2ZW50KQogICAgfQoKICAgIEBTdXBwcmVzc0xpbnQoIkNsaWNrYWJsZVZpZXdBY2Nlc3NpYmlsaXR5IikKICAgIG92ZXJyaWRlIGZ1biBvblRvdWNoRXZlbnQoZXZlbnQ6IE1vdGlvbkV2ZW50KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHN1cGVyLm9uVG91Y2hFdmVudChldmVudCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gY2FuU2Nyb2xsVmVydGljYWxseShkaXJlY3Rpb246IEludCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAgZGlyZWN0aW9uID4gMCAtPiBzY3JvbGxZIDwgbU9mZnNldEhlaWdodAogICAgICAgICAgICBkaXJlY3Rpb24gPCAwIC0+IHNjcm9sbFkgPiAwCiAgICAgICAgICAgIGVsc2UgLT4gY2FuU2Nyb2xsKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBkYXRlUGFyZW50SW50ZXJjZXB0KGRpc2FsbG93OiBCb29sZWFuKSB7CiAgICAgICAgZGlzYWxsb3dJbnRlcmNlcHQgPSBkaXNhbGxvdwogICAgICAgIGlmIChub3RpZnlQYXJlbnRJbnRlcmNlcHQpIHsKICAgICAgICAgICAgcGFyZW50LnJlcXVlc3REaXNhbGxvd0ludGVyY2VwdFRvdWNoRXZlbnQoZGlzYWxsb3cpCiAgICAgICAgICAgIG9uU2Nyb2xsSW50ZXJjZXB0Q2hhbmdlPy5pbnZva2UoZGlzYWxsb3cpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzY3JvbGxUbyh4OiBJbnQsIHk6IEludCkgewogICAgICAgIHN1cGVyLnNjcm9sbFRvKHgsIG1pbih5LCBtT2Zmc2V0SGVpZ2h0KSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbml0T2Zmc2V0SGVpZ2h0KCkgewogICAgICAgIHZhbCBtTGF5b3V0SGVpZ2h0OiBJbnQKCiAgICAgICAgLy/ojrflvpflhoXlrrnpnaLmnb8KICAgICAgICB2YWwgbUxheW91dCA9IGxheW91dCA/OiByZXR1cm4KICAgICAgICAvL+iOt+W+l+WGheWuuemdouadv+eahOmrmOW6pgogICAgICAgIG1MYXlvdXRIZWlnaHQgPSBtTGF5b3V0LmhlaWdodAogICAgICAgIC8v6I635Y+W5LiK5YaF6L656LedCiAgICAgICAgdmFsIHBhZGRpbmdUb3A6IEludCA9IHRvdGFsUGFkZGluZ1RvcAogICAgICAgIC8v6I635Y+W5LiL5YaF6L656LedCiAgICAgICAgdmFsIHBhZGRpbmdCb3R0b206IEludCA9IHRvdGFsUGFkZGluZ0JvdHRvbQoKICAgICAgICAvL+iOt+W+l+aOp+S7tueahOWunumZhemrmOW6pgogICAgICAgIHZhbCBtSGVpZ2h0OiBJbnQgPSBtZWFzdXJlZEhlaWdodAoKICAgICAgICAvL+iuoeeul+a7keWKqOi3neemu+eahOi+ueeVjAogICAgICAgIG1PZmZzZXRIZWlnaHQgPSBtTGF5b3V0SGVpZ2h0ICsgcGFkZGluZ1RvcCArIHBhZGRpbmdCb3R0b20gLSBtSGVpZ2h0CiAgICAgICAgaWYgKG1PZmZzZXRIZWlnaHQgPD0gMCkgewogICAgICAgICAgICBzY3JvbGxUbygwLCAwKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjYW5TY3JvbGwoKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIG1PZmZzZXRIZWlnaHQgPiAwCiAgICB9CgogICAgZnVuIHJlZnJlc2hTY3JvbGxCb3VuZHMoKSB7CiAgICAgICAgaW5pdE9mZnNldEhlaWdodCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVzZXRUb3VjaChyZWxlYXNlUGFyZW50OiBCb29sZWFuID0gdHJ1ZSkgewogICAgICAgIGlmIChyZWxlYXNlUGFyZW50KSB7CiAgICAgICAgICAgIHVwZGF0ZVBhcmVudEludGVyY2VwdChmYWxzZSkKICAgICAgICB9CiAgICAgICAgbUdlc3R1cmVEaXJlY3Rpb24gPSAwCiAgICAgICAgbVB1bGxSZWZyZXNoQXJtZWQgPSBmYWxzZQogICAgICAgIHZlbG9jaXR5VHJhY2tlci5jbGVhcigpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2V0U2Nyb2xsU3RhdGUoc3RhdGU6IEludCkgewogICAgICAgIGlmIChzdGF0ZSA9PSBtU2Nyb2xsU3RhdGUpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIG1TY3JvbGxTdGF0ZSA9IHN0YXRlCiAgICAgICAgaWYgKHN0YXRlICE9IHNjcm9sbFN0YXRlU2V0dGxpbmcpIHsKICAgICAgICAgICAgbVZpZXdGbGluZy5zdG9wKCkKICAgICAgICB9CiAgICB9CgogICAgLyoqCiAgICAgKiDmg6/mgKfmu5rliqgKICAgICAqLwogICAgcHJpdmF0ZSBpbm5lciBjbGFzcyBWaWV3RmxpbmcgOiBSdW5uYWJsZSB7CgogICAgICAgIHByaXZhdGUgdmFyIG1MYXN0RmxpbmdZID0gMAogICAgICAgIHByaXZhdGUgdmFsIG1TY3JvbGxlcjogT3ZlclNjcm9sbGVyID0gT3ZlclNjcm9sbGVyKGNvbnRleHQsIHNRdWludGljSW50ZXJwb2xhdG9yKQogICAgICAgIHByaXZhdGUgdmFyIG1FYXRSdW5PbkFuaW1hdGlvblJlcXVlc3QgPSBmYWxzZQogICAgICAgIHByaXZhdGUgdmFyIG1SZVNjaGVkdWxlUG9zdEFuaW1hdGlvbkNhbGxiYWNrID0gZmFsc2UKCiAgICAgICAgb3ZlcnJpZGUgZnVuIHJ1bigpIHsKICAgICAgICAgICAgZGlzYWJsZVJ1bk9uQW5pbWF0aW9uUmVxdWVzdHMoKQogICAgICAgICAgICB2YWwgc2Nyb2xsZXIgPSBtU2Nyb2xsZXIKICAgICAgICAgICAgaWYgKHNjcm9sbGVyLmNvbXB1dGVTY3JvbGxPZmZzZXQoKSkgewogICAgICAgICAgICAgICAgdmFsIHkgPSBzY3JvbGxlci5jdXJyWQogICAgICAgICAgICAgICAgdmFsIGR5ID0geSAtIG1MYXN0RmxpbmdZCiAgICAgICAgICAgICAgICBtTGFzdEZsaW5nWSA9IHkKICAgICAgICAgICAgICAgIHZhciBjb25zdW1lZCA9IGZhbHNlCiAgICAgICAgICAgICAgICBpZiAoZHkgPCAwICYmIHNjcm9sbFkgPiAwKSB7CiAgICAgICAgICAgICAgICAgICAgc2Nyb2xsQnkoMCwgbWF4KGR5LCAtc2Nyb2xsWSkpCiAgICAgICAgICAgICAgICAgICAgY29uc3VtZWQgPSB0cnVlCiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKGR5ID4gMCAmJiBzY3JvbGxZIDwgbU9mZnNldEhlaWdodCkgewogICAgICAgICAgICAgICAgICAgIHNjcm9sbEJ5KDAsIG1pbihkeSwgbU9mZnNldEhlaWdodCAtIHNjcm9sbFkpKQogICAgICAgICAgICAgICAgICAgIGNvbnN1bWVkID0gdHJ1ZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGNvbnN1bWVkICYmICFzY3JvbGxlci5pc0ZpbmlzaGVkKSB7CiAgICAgICAgICAgICAgICAgICAgcG9zdE9uQW5pbWF0aW9uKCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgc3RvcCgpCiAgICAgICAgICAgICAgICAgICAgc2V0U2Nyb2xsU3RhdGUoc2Nyb2xsU3RhdGVJZGxlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgc3RvcCgpCiAgICAgICAgICAgICAgICBzZXRTY3JvbGxTdGF0ZShzY3JvbGxTdGF0ZUlkbGUpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZW5hYmxlUnVuT25BbmltYXRpb25SZXF1ZXN0cygpCiAgICAgICAgfQoKICAgICAgICBmdW4gZmxpbmcodmVsb2NpdHlZOiBJbnQpIHsKICAgICAgICAgICAgbUxhc3RGbGluZ1kgPSAwCiAgICAgICAgICAgIHNldFNjcm9sbFN0YXRlKHNjcm9sbFN0YXRlU2V0dGxpbmcpCiAgICAgICAgICAgIG1TY3JvbGxlci5mbGluZygKICAgICAgICAgICAgICAgIDAsCiAgICAgICAgICAgICAgICAwLAogICAgICAgICAgICAgICAgMCwKICAgICAgICAgICAgICAgIHZlbG9jaXR5WSwKICAgICAgICAgICAgICAgIEludGVnZXIuTUlOX1ZBTFVFLAogICAgICAgICAgICAgICAgSW50ZWdlci5NQVhfVkFMVUUsCiAgICAgICAgICAgICAgICBJbnRlZ2VyLk1JTl9WQUxVRSwKICAgICAgICAgICAgICAgIEludGVnZXIuTUFYX1ZBTFVFCiAgICAgICAgICAgICkKICAgICAgICAgICAgcG9zdE9uQW5pbWF0aW9uKCkKICAgICAgICB9CgogICAgICAgIGZ1biBzdG9wKCkgewogICAgICAgICAgICByZW1vdmVDYWxsYmFja3ModGhpcykKICAgICAgICAgICAgbVNjcm9sbGVyLmFib3J0QW5pbWF0aW9uKCkKICAgICAgICAgICAgdXBkYXRlUGFyZW50SW50ZXJjZXB0KGZhbHNlKQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gZGlzYWJsZVJ1bk9uQW5pbWF0aW9uUmVxdWVzdHMoKSB7CiAgICAgICAgICAgIG1SZVNjaGVkdWxlUG9zdEFuaW1hdGlvbkNhbGxiYWNrID0gZmFsc2UKICAgICAgICAgICAgbUVhdFJ1bk9uQW5pbWF0aW9uUmVxdWVzdCA9IHRydWUKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGVuYWJsZVJ1bk9uQW5pbWF0aW9uUmVxdWVzdHMoKSB7CiAgICAgICAgICAgIG1FYXRSdW5PbkFuaW1hdGlvblJlcXVlc3QgPSBmYWxzZQogICAgICAgICAgICBpZiAobVJlU2NoZWR1bGVQb3N0QW5pbWF0aW9uQ2FsbGJhY2spIHsKICAgICAgICAgICAgICAgIHBvc3RPbkFuaW1hdGlvbigpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgICAgIGZ1biBwb3N0T25BbmltYXRpb24oKSB7CiAgICAgICAgICAgIGlmIChtRWF0UnVuT25BbmltYXRpb25SZXF1ZXN0KSB7CiAgICAgICAgICAgICAgICBtUmVTY2hlZHVsZVBvc3RBbmltYXRpb25DYWxsYmFjayA9IHRydWUKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHJlbW92ZUNhbGxiYWNrcyh0aGlzKQogICAgICAgICAgICAgICAgVmlld0NvbXBhdC5wb3N0T25BbmltYXRpb24odGhpc0BTY3JvbGxUZXh0VmlldywgdGhpcykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.ui.widget.text
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.text.method.LinkMovementMethod
+import android.util.AttributeSet
+import android.view.MotionEvent
+import android.view.VelocityTracker
+import android.view.ViewConfiguration
+import android.view.animation.Interpolator
+import android.widget.OverScroller
+import androidx.appcompat.widget.AppCompatTextView
+import androidx.core.view.ViewCompat
+import io.legado.app.lib.theme.uiTypeface
+import kotlin.math.abs
+import kotlin.math.max
+import kotlin.math.min
+
+
+/**
+ * 嵌套惯性滚动 TextView
+ */
+class ScrollTextView(context: Context, attrs: AttributeSet?) :
+    AppCompatTextView(context, attrs) {
+
+    //是否到顶或者到底的标志
+    private var disallowIntercept = true
+
+    private val scrollStateIdle = 0
+    private val scrollStateDragging = 1
+    val scrollStateSettling = 2
+
+    private val mViewFling: ViewFling by lazy { ViewFling() }
+    private val velocityTracker: VelocityTracker by lazy { VelocityTracker.obtain() }
+    private var mScrollState = scrollStateIdle
+    private var mLastTouchY: Int = 0
+    private var mTouchSlop: Int = 0
+    private var mMinFlingVelocity: Int = 0
+    private var mMaxFlingVelocity: Int = 0
+
+    //滑动距离的最大边界
+    private var mOffsetHeight: Int = 0
+    var onScrollInterceptChange: ((Boolean) -> Unit)? = null
+    var notifyParentIntercept = true
+    var onHorizontalSwipe: ((Int) -> Unit)? = null
+    var onTopPullRefresh: (() -> Unit)? = null
+    var pullRefreshThreshold: Int = 0
+    private var mDownX = 0f
+    private var mDownY = 0f
+    private var mGestureDirection = 0
+    private var mPullRefreshArmed = false
+
+    //f(x) = (x-1)^5 + 1
+    private val sQuinticInterpolator = Interpolator {
+        var t = it
+        t -= 1.0f
+        t * t * t * t * t + 1.0f
+    }
+
+    init {
+        val vc = ViewConfiguration.get(context)
+        mTouchSlop = vc.scaledTouchSlop
+        mMinFlingVelocity = vc.scaledMinimumFlingVelocity
+        mMaxFlingVelocity = vc.scaledMaximumFlingVelocity
+        if (!isInEditMode) {
+            typeface = context.uiTypeface()
+        }
+        movementMethod = LinkMovementMethod.getInstance()
+    }
+
+    override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+        super.onMeasure(widthMeasureSpec, heightMeasureSpec)
+        initOffsetHeight()
+    }
+
+    override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
+        super.onSizeChanged(w, h, oldw, oldh)
+        if (h != oldh || w != oldw) {
+            initOffsetHeight()
+        }
+    }
+
+    override fun onTextChanged(
+        text: CharSequence,
+        start: Int,
+        lengthBefore: Int,
+        lengthAfter: Int
+    ) {
+        super.onTextChanged(text, start, lengthBefore, lengthAfter)
+        initOffsetHeight()
+    }
+
+    override fun dispatchTouchEvent(event: MotionEvent): Boolean {
+        velocityTracker.addMovement(event)
+        when (event.actionMasked) {
+            MotionEvent.ACTION_DOWN -> {
+                setScrollState(scrollStateIdle)
+                mDownX = event.x
+                mDownY = event.y
+                mLastTouchY = (event.y + 0.5f).toInt()
+                mGestureDirection = 0
+                mPullRefreshArmed = false
+                updateParentIntercept(canScroll())
+            }
+            MotionEvent.ACTION_MOVE -> {
+                val y = (event.y + 0.5f).toInt()
+                var dy = mLastTouchY - y
+                val dxAbs = abs(event.x - mDownX)
+                val dyAbs = abs(event.y - mDownY)
+                if (mGestureDirection == 0) {
+                    mGestureDirection = when {
+                        onHorizontalSwipe != null && dxAbs > mTouchSlop && dxAbs > dyAbs * 1.35f -> 1
+                        dyAbs > mTouchSlop && dyAbs > dxAbs -> 2
+                        else -> 0
+                    }
+                }
+                if (mGestureDirection == 1) {
+                    return true
+                }
+                val canScrollInDirection = canScrollVertically(dy)
+                updateParentIntercept(canScrollInDirection)
+                if (mScrollState != scrollStateDragging) {
+                    var startScroll = false
+
+                    if (abs(dy) > mTouchSlop) {
+                        if (dy > 0) {
+                            dy -= mTouchSlop
+                        } else {
+                            dy += mTouchSlop
+                        }
+                        startScroll = canScrollInDirection
+                    }
+                    if (startScroll) {
+                        setScrollState(scrollStateDragging)
+                    }
+                }
+                if (mScrollState == scrollStateDragging) {
+                    scrollBy(0, dy)
+                    mLastTouchY = y
+                    return true
+                } else if (mGestureDirection == 2 && onTopPullRefresh != null) {
+                    mPullRefreshArmed = event.y - mDownY > pullRefreshThreshold &&
+                        !canScrollVertically(-1)
+                    return canScroll() || mPullRefreshArmed
+                }
+            }
+            MotionEvent.ACTION_UP -> {
+                var flingStarted = false
+                when {
+                    mGestureDirection == 1 -> {
+                        onHorizontalSwipe?.invoke(if (event.x < mDownX) 1 else -1)
+                    }
+                    mPullRefreshArmed -> {
+                        onTopPullRefresh?.invoke()
+                    }
+                    else -> {
+                        velocityTracker.computeCurrentVelocity(1000, mMaxFlingVelocity.toFloat())
+                        val yVelocity = velocityTracker.yVelocity
+                        if (abs(yVelocity) > mMinFlingVelocity && canScrollVertically(-yVelocity.toInt())) {
+                            mViewFling.fling(-yVelocity.toInt())
+                            flingStarted = true
+                        } else {
+                            setScrollState(scrollStateIdle)
+                        }
+                    }
+                }
+                val handled = mGestureDirection != 0 || mPullRefreshArmed
+                resetTouch(releaseParent = !flingStarted)
+                if (handled) {
+                    return true
+                } else {
+                    return super.dispatchTouchEvent(event)
+                }
+            }
+            MotionEvent.ACTION_CANCEL -> {
+                resetTouch()
+            }
+        }
+        return super.dispatchTouchEvent(event)
+    }
+
+    @SuppressLint("ClickableViewAccessibility")
+    override fun onTouchEvent(event: MotionEvent): Boolean {
+        return super.onTouchEvent(event)
+    }
+
+    override fun canScrollVertically(direction: Int): Boolean {
+        return when {
+            direction > 0 -> scrollY < mOffsetHeight
+            direction < 0 -> scrollY > 0
+            else -> canScroll()
+        }
+    }
+
+    private fun updateParentIntercept(disallow: Boolean) {
+        disallowIntercept = disallow
+        if (notifyParentIntercept) {
+            parent.requestDisallowInterceptTouchEvent(disallow)
+            onScrollInterceptChange?.invoke(disallow)
+        }
+    }
+
+    override fun scrollTo(x: Int, y: Int) {
+        super.scrollTo(x, min(y, mOffsetHeight))
+    }
+
+    private fun initOffsetHeight() {
+        val mLayoutHeight: Int
+
+        //获得内容面板
+        val mLayout = layout ?: return
+        //获得内容面板的高度
+        mLayoutHeight = mLayout.height
+        //获取上内边距
+        val paddingTop: Int = totalPaddingTop
+        //获取下内边距
+        val paddingBottom: Int = totalPaddingBottom
+
+        //获得控件的实际高度
+        val mHeight: Int = measuredHeight
+
+        //计算滑动距离的边界
+        mOffsetHeight = mLayoutHeight + paddingTop + paddingBottom - mHeight
+        if (mOffsetHeight <= 0) {
+            scrollTo(0, 0)
+        }
+    }
+
+    private fun canScroll(): Boolean {
+        return mOffsetHeight > 0
+    }
+
+    fun refreshScrollBounds() {
+        initOffsetHeight()
+    }
+
+    private fun resetTouch(releaseParent: Boolean = true) {
+        if (releaseParent) {
+            updateParentIntercept(false)
+        }
+        mGestureDirection = 0
+        mPullRefreshArmed = false
+        velocityTracker.clear()
+    }
+
+    private fun setScrollState(state: Int) {
+        if (state == mScrollState) {
+            return
+        }
+        mScrollState = state
+        if (state != scrollStateSettling) {
+            mViewFling.stop()
+        }
+    }
+
+    /**
+     * 惯性滚动
+     */
+    private inner class ViewFling : Runnable {
+
+        private var mLastFlingY = 0
+        private val mScroller: OverScroller = OverScroller(context, sQuinticInterpolator)
+        private var mEatRunOnAnimationRequest = false
+        private var mReSchedulePostAnimationCallback = false
+
+        override fun run() {
+            disableRunOnAnimationRequests()
+            val scroller = mScroller
+            if (scroller.computeScrollOffset()) {
+                val y = scroller.currY
+                val dy = y - mLastFlingY
+                mLastFlingY = y
+                var consumed = false
+                if (dy < 0 && scrollY > 0) {
+                    scrollBy(0, max(dy, -scrollY))
+                    consumed = true
+                } else if (dy > 0 && scrollY < mOffsetHeight) {
+                    scrollBy(0, min(dy, mOffsetHeight - scrollY))
+                    consumed = true
+                }
+                if (consumed && !scroller.isFinished) {
+                    postOnAnimation()
+                } else {
+                    stop()
+                    setScrollState(scrollStateIdle)
+                }
+            } else {
+                stop()
+                setScrollState(scrollStateIdle)
+            }
+            enableRunOnAnimationRequests()
+        }
+
+        fun fling(velocityY: Int) {
+            mLastFlingY = 0
+            setScrollState(scrollStateSettling)
+            mScroller.fling(
+                0,
+                0,
+                0,
+                velocityY,
+                Integer.MIN_VALUE,
+                Integer.MAX_VALUE,
+                Integer.MIN_VALUE,
+                Integer.MAX_VALUE
+            )
+            postOnAnimation()
+        }
+
+        fun stop() {
+            removeCallbacks(this)
+            mScroller.abortAnimation()
+            updateParentIntercept(false)
+        }
+
+        private fun disableRunOnAnimationRequests() {
+            mReSchedulePostAnimationCallback = false
+            mEatRunOnAnimationRequest = true
+        }
+
+        private fun enableRunOnAnimationRequests() {
+            mEatRunOnAnimationRequest = false
+            if (mReSchedulePostAnimationCallback) {
+                postOnAnimation()
+            }
+        }
+
+        @Suppress("DEPRECATION")
+        fun postOnAnimation() {
+            if (mEatRunOnAnimationRequest) {
+                mReSchedulePostAnimationCallback = true
+            } else {
+                removeCallbacks(this)
+                ViewCompat.postOnAnimation(this@ScrollTextView, this)
+            }
+        }
+    }
+
+}

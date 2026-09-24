@@ -1,1 +1,475 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuTWVudQppbXBvcnQgYW5kcm9pZC52aWV3Lk1lbnVJdGVtCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uVmlld0NvbXBvc2l0aW9uU3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5saWZlY3ljbGVTY29wZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZUFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkV2ZW50QnVzCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGFiaW5kaW5nLkFjdGl2aXR5QWlQcm92aWRlck1hbmFnZUJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5uZXdDYWxsUmVzcG9uc2VCb2R5CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5pbXBvcnRIdHRwQ2xpZW50IGFzIG9rSHR0cENsaWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5maWxlLkhhbmRsZUZpbGVDb250cmFjdAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5tYWluLmFpLkFpSW1hZ2VQcm92aWRlckNvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBNYW5hZ2VtZW50TWVudUFjdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5zaG93Q29tcG9zZUFjdGlvbkxpc3REaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmNvbXBvc2Uuc2hvd0NvbXBvc2VDb25maXJtRGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnNob3dDb21wb3NlVGV4dElucHV0RGlhbG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucG9zdEV2ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnJlYWRUZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNlbmRUb0NsaXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudG9hc3RPblVpCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBvcmcuanNvbi5KU09OQXJyYXkKaW1wb3J0IG9yZy5qc29uLkpTT05PYmplY3QKaW1wb3J0IGphdmEudXRpbC5VVUlECgpjbGFzcyBBaUltYWdlUHJvdmlkZXJNYW5hZ2VBY3Rpdml0eSA6IEJhc2VBY3Rpdml0eTxBY3Rpdml0eUFpUHJvdmlkZXJNYW5hZ2VCaW5kaW5nPigpIHsKCiAgICBvdmVycmlkZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhBY3Rpdml0eUFpUHJvdmlkZXJNYW5hZ2VCaW5kaW5nOjppbmZsYXRlKQogICAgcHJpdmF0ZSB2YWwgcHJvdmlkZXJzU3RhdGUgPSBtdXRhYmxlU3RhdGVPZjxMaXN0PEFpSW1hZ2VQcm92aWRlckNvbmZpZz4+KGVtcHR5TGlzdCgpKQogICAgcHJpdmF0ZSB2YWwgY3VycmVudFByb3ZpZGVySWRTdGF0ZSA9IG11dGFibGVTdGF0ZU9mKCIiKQogICAgcHJpdmF0ZSB2YWwgaW1wb3J0UnVsZSA9IHJlZ2lzdGVyRm9yQWN0aXZpdHlSZXN1bHQoSGFuZGxlRmlsZUNvbnRyYWN0KCkpIHsgcmVzdWx0IC0+CiAgICAgICAgcmVzdWx0LnVyaT8ubGV0IHsgdXJpIC0+CiAgICAgICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICAgICAgcGFyc2VJbXBvcnRlZFJ1bGVzKHVyaS5yZWFkVGV4dCh0aGlzQEFpSW1hZ2VQcm92aWRlck1hbmFnZUFjdGl2aXR5KSkKICAgICAgICAgICAgICAgIH0ub25TdWNjZXNzIHsgcnVsZXMgLT4KICAgICAgICAgICAgICAgICAgICBpbXBvcnRSdWxlcyhydWxlcykKICAgICAgICAgICAgICAgIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAgICAgICB0b2FzdE9uVWkoaXQubG9jYWxpemVkTWVzc2FnZSA/OiBnZXRTdHJpbmcoUi5zdHJpbmcud3JvbmdfZm9ybWF0KSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIHByaXZhdGUgdmFsIGV4cG9ydFJ1bGVSZXN1bHQgPSByZWdpc3RlckZvckFjdGl2aXR5UmVzdWx0KEhhbmRsZUZpbGVDb250cmFjdCgpKSB7IHJlc3VsdCAtPgogICAgICAgIHJlc3VsdC51cmk/LmxldCB7IHVyaSAtPgogICAgICAgICAgICB2YWwgdmFsdWUgPSB1cmkudG9TdHJpbmcoKQogICAgICAgICAgICBpZiAodmFsdWUuc3RhcnRzV2l0aCgiaHR0cDovLyIsIHRydWUpIHx8IHZhbHVlLnN0YXJ0c1dpdGgoImh0dHBzOi8vIiwgdHJ1ZSkpIHsKICAgICAgICAgICAgICAgIHNob3dDb21wb3NlQ29uZmlybURpYWxvZygKICAgICAgICAgICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy51cGxvYWRfdXJsKSwKICAgICAgICAgICAgICAgICAgICBtZXNzYWdlID0gdmFsdWUsCiAgICAgICAgICAgICAgICAgICAgcG9zaXRpdmVUZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNvcHlfdGV4dCksCiAgICAgICAgICAgICAgICAgICAgbmVnYXRpdmVUZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmNhbmNlbCksCiAgICAgICAgICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgc2VuZFRvQ2xpcCh2YWx1ZSkKICAgICAgICAgICAgICAgICAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLmNvcHlfY29tcGxldGUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLmV4cG9ydF9zdWNjZXNzKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkFjdGl2aXR5Q3JlYXRlZChzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBiaW5kaW5nLmNvbXBvc2VSb290LnNldFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5KAogICAgICAgICAgICBWaWV3Q29tcG9zaXRpb25TdHJhdGVneS5EaXNwb3NlT25WaWV3VHJlZUxpZmVjeWNsZURlc3Ryb3llZAogICAgICAgICkKICAgICAgICBiaW5kaW5nLmNvbXBvc2VSb290LnNldENvbnRlbnQgewogICAgICAgICAgICBBaUltYWdlUHJvdmlkZXJNYW5hZ2VTY3JlZW4oCiAgICAgICAgICAgICAgICBwcm92aWRlcnMgPSBwcm92aWRlcnNTdGF0ZS52YWx1ZSwKICAgICAgICAgICAgICAgIGN1cnJlbnRQcm92aWRlcklkID0gY3VycmVudFByb3ZpZGVySWRTdGF0ZS52YWx1ZSwKICAgICAgICAgICAgICAgIG9uQmFjayA9IHsgZmluaXNoKCkgfSwKICAgICAgICAgICAgICAgIG9uSW1wb3J0UnVsZXMgPSB7IHNob3dJbXBvcnRBY3Rpb25zKCkgfSwKICAgICAgICAgICAgICAgIG9uRXhwb3J0UnVsZXMgPSB7IGV4cG9ydEFsbFJ1bGVzKCkgfSwKICAgICAgICAgICAgICAgIG9uQWRkID0geyBzaG93QWRkU2VsZWN0b3IoKSB9LAogICAgICAgICAgICAgICAgb25PcGVuUHJvdmlkZXIgPSB7IHByb3ZpZGVyIC0+CiAgICAgICAgICAgICAgICAgICAgb3BlbkVkaXQoQWlJbWFnZVByb3ZpZGVyRWRpdEFjdGl2aXR5Lm5ld0ludGVudCh0aGlzLCBwcm92aWRlci5pZCwgcHJvdmlkZXIudHlwZSkpCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgcHJvdmlkZXJBY3Rpb25zID0gOjpwcm92aWRlckFjdGlvbnMKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25SZXN1bWUoKSB7CiAgICAgICAgc3VwZXIub25SZXN1bWUoKQogICAgICAgIHJlbG9hZCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVsb2FkKCkgewogICAgICAgIEFwcENvbmZpZy5lbnN1cmVDdXJyZW50SW1hZ2VQcm92aWRlcigpCiAgICAgICAgdmFsIHByb3ZpZGVycyA9IEFwcENvbmZpZy5haUltYWdlUHJvdmlkZXJMaXN0LnNvcnRlZEJ5IHsgaXQub3JkZXIgfQogICAgICAgIHByb3ZpZGVyc1N0YXRlLnZhbHVlID0gcHJvdmlkZXJzCiAgICAgICAgY3VycmVudFByb3ZpZGVySWRTdGF0ZS52YWx1ZSA9IEFwcENvbmZpZy5haUN1cnJlbnRJbWFnZVByb3ZpZGVyPy5pZC5vckVtcHR5KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG93QWRkU2VsZWN0b3IoKSB7CiAgICAgICAgdmFsIGxhYmVscyA9IGxpc3RPZigKICAgICAgICAgICAgZ2V0U3RyaW5nKFIuc3RyaW5nLmFpX2ltYWdlX3Byb3ZpZGVyX29wZW5haSksCiAgICAgICAgICAgIGdldFN0cmluZyhSLnN0cmluZy5haV9pbWFnZV9wcm92aWRlcl9qcyksCiAgICAgICAgICAgICLlr7zlhaUgSlMg55Sf5Zu+6KeE5YiZIgogICAgICAgICkKICAgICAgICBzaG93Q29tcG9zZUFjdGlvbkxpc3REaWFsb2coCiAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmFkZCksCiAgICAgICAgICAgIGxhYmVscyA9IGxhYmVscwogICAgICAgICkgeyBpbmRleCAtPgogICAgICAgICAgICBpZiAoaW5kZXggPT0gMikgewogICAgICAgICAgICAgICAgc2hvd0ltcG9ydEFjdGlvbnMoKQogICAgICAgICAgICAgICAgcmV0dXJuQHNob3dDb21wb3NlQWN0aW9uTGlzdERpYWxvZwogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCB0eXBlID0gaWYgKGluZGV4ID09IDApIEFpSW1hZ2VQcm92aWRlckNvbmZpZy5UWVBFX09QRU5BSSBlbHNlIEFpSW1hZ2VQcm92aWRlckNvbmZpZy5UWVBFX0pTCiAgICAgICAgICAgIG9wZW5FZGl0KEFpSW1hZ2VQcm92aWRlckVkaXRBY3Rpdml0eS5uZXdJbnRlbnQodGhpcywgbnVsbCwgdHlwZSkpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkNvbXBhdENyZWF0ZU9wdGlvbnNNZW51KG1lbnU6IE1lbnUpOiBCb29sZWFuIHsKICAgICAgICBtZW51LmFkZCgwLCBNRU5VX0lNUE9SVF9SVUxFLCAwLCAi5a+85YWl6KeE5YiZIikuc2V0U2hvd0FzQWN0aW9uKE1lbnVJdGVtLlNIT1dfQVNfQUNUSU9OX05FVkVSKQogICAgICAgIG1lbnUuYWRkKDAsIE1FTlVfRVhQT1JUX1JVTEVTLCAxLCAi5a+85Ye66KeE5YiZIikuc2V0U2hvd0FzQWN0aW9uKE1lbnVJdGVtLlNIT1dfQVNfQUNUSU9OX05FVkVSKQogICAgICAgIHJldHVybiBzdXBlci5vbkNvbXBhdENyZWF0ZU9wdGlvbnNNZW51KG1lbnUpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ29tcGF0T3B0aW9uc0l0ZW1TZWxlY3RlZChpdGVtOiBNZW51SXRlbSk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB3aGVuIChpdGVtLml0ZW1JZCkgewogICAgICAgICAgICBNRU5VX0lNUE9SVF9SVUxFIC0+IHsKICAgICAgICAgICAgICAgIHNob3dJbXBvcnRBY3Rpb25zKCkKICAgICAgICAgICAgICAgIHRydWUKICAgICAgICAgICAgfQogICAgICAgICAgICBNRU5VX0VYUE9SVF9SVUxFUyAtPiB7CiAgICAgICAgICAgICAgICBleHBvcnRBbGxSdWxlcygpCiAgICAgICAgICAgICAgICB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZWxzZSAtPiBzdXBlci5vbkNvbXBhdE9wdGlvbnNJdGVtU2VsZWN0ZWQoaXRlbSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gb3BlbkVkaXQoaW50ZW50OiBJbnRlbnQpIHsKICAgICAgICBzdGFydEFjdGl2aXR5KGludGVudCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwcm92aWRlckFjdGlvbnMocHJvdmlkZXI6IEFpSW1hZ2VQcm92aWRlckNvbmZpZyk6IExpc3Q8QXBwTWFuYWdlbWVudE1lbnVBY3Rpb24+IHsKICAgICAgICB2YWwgaXNKc1J1bGUgPSBwcm92aWRlci50eXBlID09IEFpSW1hZ2VQcm92aWRlckNvbmZpZy5UWVBFX0pTCiAgICAgICAgdmFsIGlzQ3VycmVudCA9IHByb3ZpZGVyLmlkID09IEFwcENvbmZpZy5haUN1cnJlbnRJbWFnZVByb3ZpZGVySWQKICAgICAgICByZXR1cm4gYnVpbGRMaXN0IHsKICAgICAgICAgICAgaWYgKCFpc0N1cnJlbnQpIHsKICAgICAgICAgICAgICAgIGFkZCgKICAgICAgICAgICAgICAgICAgICBBcHBNYW5hZ2VtZW50TWVudUFjdGlvbigi6K6+5Li65b2T5YmN55Sf5Zu+5qih5Z6LIikgewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoIXByb3ZpZGVyLmVuYWJsZWQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRvYXN0T25VaSgi6K+35YWI5ZCv55So6K+l55Sf5Zu+5qih5Z6LIikKICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEFwcENvbmZpZy5haUN1cnJlbnRJbWFnZVByb3ZpZGVySWQgPSBwcm92aWRlci5pZAogICAgICAgICAgICAgICAgICAgICAgICAgICAgbm90aWZ5QWlDb25maWdDaGFuZ2VkKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlbG9hZCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0b2FzdE9uVWkoIuW3suiuvuS4uuW9k+WJjeeUn+WbvuaooeWeiyIpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYWRkKAogICAgICAgICAgICAgICAgQXBwTWFuYWdlbWVudE1lbnVBY3Rpb24oZ2V0U3RyaW5nKGlmIChwcm92aWRlci5lbmFibGVkKSBSLnN0cmluZy5kaXNhYmxlIGVsc2UgUi5zdHJpbmcuZW5hYmxlKSkgewogICAgICAgICAgICAgICAgICAgIEFwcENvbmZpZy5haUltYWdlUHJvdmlkZXJMaXN0ID0gQXBwQ29uZmlnLmFpSW1hZ2VQcm92aWRlckxpc3QubWFwIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGl0LmlkID09IHByb3ZpZGVyLmlkKSBpdC5jb3B5KGVuYWJsZWQgPSAhaXQuZW5hYmxlZCkgZWxzZSBpdAogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBub3RpZnlBaUNvbmZpZ0NoYW5nZWQoKQogICAgICAgICAgICAgICAgICAgIHJlbG9hZCgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICAgICAgYWRkKAogICAgICAgICAgICAgICAgQXBwTWFuYWdlbWVudE1lbnVBY3Rpb24oZ2V0U3RyaW5nKFIuc3RyaW5nLmVkaXQpKSB7CiAgICAgICAgICAgICAgICAgICAgb3BlbkVkaXQoCiAgICAgICAgICAgICAgICAgICAgICAgIEFpSW1hZ2VQcm92aWRlckVkaXRBY3Rpdml0eS5uZXdJbnRlbnQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB0aGlzQEFpSW1hZ2VQcm92aWRlck1hbmFnZUFjdGl2aXR5LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHJvdmlkZXIuaWQsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwcm92aWRlci50eXBlCiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICAgICAgaWYgKGlzSnNSdWxlKSB7CiAgICAgICAgICAgICAgICBhZGQoQXBwTWFuYWdlbWVudE1lbnVBY3Rpb24oIuWvvOWHuuinhOWImSIpIHsgZXhwb3J0UnVsZShwcm92aWRlcikgfSkKICAgICAgICAgICAgICAgIGFkZCgKICAgICAgICAgICAgICAgICAgICBBcHBNYW5hZ2VtZW50TWVudUFjdGlvbigi5aSN5Yi26KeE5YiZIikgewogICAgICAgICAgICAgICAgICAgICAgICBzZW5kVG9DbGlwKHNlcmlhbGl6ZVJ1bGUocHJvdmlkZXIpKQogICAgICAgICAgICAgICAgICAgICAgICB0b2FzdE9uVWkoUi5zdHJpbmcuY29weV9jb21wbGV0ZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgYWRkKAogICAgICAgICAgICAgICAgQXBwTWFuYWdlbWVudE1lbnVBY3Rpb24oCiAgICAgICAgICAgICAgICAgICAgdGV4dCA9IGdldFN0cmluZyhSLnN0cmluZy5kZWxldGUpLAogICAgICAgICAgICAgICAgICAgIGRhbmdlciA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgY29uZmlybURlbGV0ZShwcm92aWRlcikgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKCiAgICBwcml2YXRlIGZ1biBzaG93SW1wb3J0QWN0aW9ucygpIHsKICAgICAgICBzaG93Q29tcG9zZUFjdGlvbkxpc3REaWFsb2coCiAgICAgICAgICAgIHRpdGxlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmltcG9ydF9zdHIpLAogICAgICAgICAgICBsYWJlbHMgPSBsaXN0T2YoZ2V0U3RyaW5nKFIuc3RyaW5nLmltcG9ydF9zdHIpLCBnZXRTdHJpbmcoUi5zdHJpbmcuaW1wb3J0X29uX2xpbmUpKQogICAgICAgICkgeyBpbmRleCAtPgogICAgICAgICAgICB3aGVuIChpbmRleCkgewogICAgICAgICAgICAgICAgMCAtPiBsYXVuY2hJbXBvcnRGaWxlKCkKICAgICAgICAgICAgICAgIDEgLT4gc2hvd0ltcG9ydFVybERpYWxvZygpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbGF1bmNoSW1wb3J0RmlsZSgpIHsKICAgICAgICBpbXBvcnRSdWxlLmxhdW5jaCB7CiAgICAgICAgICAgIG1vZGUgPSBIYW5kbGVGaWxlQ29udHJhY3QuRklMRQogICAgICAgICAgICB0aXRsZSA9IGdldFN0cmluZyhSLnN0cmluZy5pbXBvcnRfc3RyKQogICAgICAgICAgICBhbGxvd0V4dGVuc2lvbnMgPSBhcnJheU9mKCJqc29uIikKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2hvd0ltcG9ydFVybERpYWxvZygpIHsKICAgICAgICBzaG93Q29tcG9zZVRleHRJbnB1dERpYWxvZygKICAgICAgICAgICAgdGl0bGUgPSBnZXRTdHJpbmcoUi5zdHJpbmcuaW1wb3J0X29uX2xpbmUpLAogICAgICAgICAgICBoaW50ID0gImh0dHBzOi8vLi4uIiwKICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IHsgdmFsdWUgLT4KICAgICAgICAgICAgICAgIHZhbCB1cmwgPSB2YWx1ZS50cmltKCkKICAgICAgICAgICAgICAgIGlmICh1cmwuaXNOb3RFbXB0eSgpKSBpbXBvcnRSdWxlc0Zyb21VcmwodXJsKQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGltcG9ydFJ1bGVzRnJvbVVybCh1cmw6IFN0cmluZykgewogICAgICAgIGxpZmVjeWNsZVNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHZhbCB0ZXh0ID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgICAgICAgICBva0h0dHBDbGllbnQubmV3Q2FsbFJlc3BvbnNlQm9keSB7IHVybCh1cmwpIH0udXNlIHsgaXQuc3RyaW5nKCkgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcGFyc2VJbXBvcnRlZFJ1bGVzKHRleHQpCiAgICAgICAgICAgIH0ub25TdWNjZXNzIHsgcnVsZXMgLT4KICAgICAgICAgICAgICAgIGltcG9ydFJ1bGVzKHJ1bGVzKQogICAgICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgICAgICB0b2FzdE9uVWkoaXQubG9jYWxpemVkTWVzc2FnZSA/OiBnZXRTdHJpbmcoUi5zdHJpbmcud3JvbmdfZm9ybWF0KSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBwYXJzZUltcG9ydGVkUnVsZXMocmF3OiBTdHJpbmcpOiBMaXN0PEFpSW1hZ2VQcm92aWRlckNvbmZpZz4gewogICAgICAgIHZhbCB0ZXh0ID0gcmF3LnRyaW0oKQogICAgICAgIGlmICh0ZXh0LmlzQmxhbmsoKSkgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICAgICAgdmFsIHJvb3QgPSBpZiAodGV4dC5zdGFydHNXaXRoKCJbIikpIEpTT05BcnJheSh0ZXh0KSBlbHNlIEpTT05PYmplY3QodGV4dCkKICAgICAgICB2YWwgYXJyYXkgPSB3aGVuIChyb290KSB7CiAgICAgICAgICAgIGlzIEpTT05BcnJheSAtPiByb290CiAgICAgICAgICAgIGlzIEpTT05PYmplY3QgLT4gcm9vdC5vcHRKU09OQXJyYXkoInJ1bGVzIikgPzogSlNPTkFycmF5KCkucHV0KHJvb3QpCiAgICAgICAgICAgIGVsc2UgLT4gSlNPTkFycmF5KCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGJ1aWxkTGlzdCB7CiAgICAgICAgICAgIGZvciAoaW5kZXggaW4gMCB1bnRpbCBhcnJheS5sZW5ndGgoKSkgewogICAgICAgICAgICAgICAgdmFsIGpzb24gPSBhcnJheS5vcHRKU09OT2JqZWN0KGluZGV4KSA/OiBjb250aW51ZQogICAgICAgICAgICAgICAgcGFyc2VSdWxlKGpzb24pPy5sZXQgeyBhZGQoaXQpIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBwYXJzZVJ1bGUoanNvbjogSlNPTk9iamVjdCk6IEFpSW1hZ2VQcm92aWRlckNvbmZpZz8gewogICAgICAgIHZhbCB0eXBlID0ganNvbi5vcHRTdHJpbmcoInR5cGUiKS5pZkJsYW5rIHsKICAgICAgICAgICAgd2hlbiB7CiAgICAgICAgICAgICAgICBqc29uLm9wdFN0cmluZygic2NyaXB0IikuaXNOb3RCbGFuaygpIC0+IEFpSW1hZ2VQcm92aWRlckNvbmZpZy5UWVBFX0pTCiAgICAgICAgICAgICAgICBqc29uLm9wdFN0cmluZygic2hvd1J1bGUiKS5pc05vdEJsYW5rKCkgfHwganNvbi5vcHRTdHJpbmcoInVybFJ1bGUiKS5pc05vdEJsYW5rKCkgLT4gQWlJbWFnZVByb3ZpZGVyQ29uZmlnLlRZUEVfSlMKICAgICAgICAgICAgICAgIGVsc2UgLT4gIiIKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAodHlwZSAhPSBBaUltYWdlUHJvdmlkZXJDb25maWcuVFlQRV9KUykgcmV0dXJuIG51bGwKICAgICAgICB2YWwgc2NyaXB0ID0ganNvbi5vcHRTdHJpbmcoInNjcmlwdCIpCiAgICAgICAgICAgIC5pZkJsYW5rIHsganNvbi5vcHRTdHJpbmcoInJ1bGUiKSB9CiAgICAgICAgICAgIC5pZkJsYW5rIHsgbGVnYWN5QWlJbWFnZVJ1bGVTY3JpcHQoanNvbikgfQogICAgICAgICAgICAudHJpbSgpCiAgICAgICAgaWYgKHNjcmlwdC5pc0JsYW5rKCkpIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIEFpSW1hZ2VQcm92aWRlckNvbmZpZygKICAgICAgICAgICAgbmFtZSA9IGpzb24ub3B0U3RyaW5nKCJuYW1lIikuaWZCbGFuayB7IGdldFN0cmluZyhSLnN0cmluZy5haV9pbWFnZV9wcm92aWRlcl9qcykgfSwKICAgICAgICAgICAgdHlwZSA9IEFpSW1hZ2VQcm92aWRlckNvbmZpZy5UWVBFX0pTLAogICAgICAgICAgICBtb2RlbCA9IGpzb24ub3B0U3RyaW5nKCJtb2RlbCIpLmlmQmxhbmsgeyAiSlMiIH0sCiAgICAgICAgICAgIHN0eWxlUHJvbXB0ID0ganNvbi5vcHRTdHJpbmcoInN0eWxlUHJvbXB0IiksCiAgICAgICAgICAgIGpzTGliID0ganNvbi5vcHRTdHJpbmcoImpzTGliIiksCiAgICAgICAgICAgIGxvZ2luVXJsID0ganNvbi5vcHRTdHJpbmcoImxvZ2luVXJsIiksCiAgICAgICAgICAgIGxvZ2luVWkgPSBqc29uLm9wdFN0cmluZygibG9naW5VaSIpLAogICAgICAgICAgICBlbmFibGVkQ29va2llSmFyID0ganNvbi5vcHRCb29sZWFuKCJlbmFibGVkQ29va2llSmFyIiwgZmFsc2UpLAogICAgICAgICAgICBzY3JpcHQgPSBzY3JpcHQsCiAgICAgICAgICAgIHRpbWVvdXRNaWxsaXNlY29uZCA9IGpzb24ub3B0TG9uZygidGltZW91dE1pbGxpc2Vjb25kIiwgMzAwXzAwMEwpLnRha2VJZiB7IGl0ID4gMEwgfSA/OiAzMDBfMDAwTCwKICAgICAgICAgICAgb3JkZXIgPSBqc29uLm9wdEludCgib3JkZXIiLCAwKSwKICAgICAgICAgICAgZW5hYmxlZCA9IGpzb24ub3B0Qm9vbGVhbigiZW5hYmxlZCIsIHRydWUpCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxlZ2FjeUFpSW1hZ2VSdWxlU2NyaXB0KGpzb246IEpTT05PYmplY3QpOiBTdHJpbmcgewogICAgICAgIHZhbCBzaG93UnVsZSA9IGpzb24ub3B0U3RyaW5nKCJzaG93UnVsZSIpLnRyaW0oKQogICAgICAgIHZhbCB1cmxSdWxlID0ganNvbi5vcHRTdHJpbmcoInVybFJ1bGUiKS50cmltKCkKICAgICAgICBpZiAoc2hvd1J1bGUuaXNCbGFuaygpICYmIHVybFJ1bGUuaXNCbGFuaygpKSByZXR1cm4gIiIKICAgICAgICByZXR1cm4gYnVpbGRTdHJpbmcgewogICAgICAgICAgICBhcHBlbmRMaW5lKCIvKiBDb252ZXJ0ZWQgZnJvbSBsZWdhY3kgQUkgaW1hZ2Ugc2hvd1J1bGUvdXJsUnVsZS4gKi8iKQogICAgICAgICAgICBhcHBlbmRMaW5lKCJ2YXIgX19sZWdhY3lVcmxSdWxlID0gJHtKU09OT2JqZWN0LnF1b3RlKHVybFJ1bGUpfTsiKQogICAgICAgICAgICBhcHBlbmRMaW5lKCJ2YXIgX19sZWdhY3lTaG93UnVsZSA9ICR7SlNPTk9iamVjdC5xdW90ZShzaG93UnVsZSl9OyIpCiAgICAgICAgICAgIGFwcGVuZExpbmUoCiAgICAgICAgICAgICAgICAiIiIKICAgICAgICAgICAgICAgIGZ1bmN0aW9uIF9fbGVnYWN5RXZhbFJ1bGUocnVsZSkgewogICAgICAgICAgICAgICAgICAgIGlmICghcnVsZSkgcmV0dXJuIHJlc3VsdDsKICAgICAgICAgICAgICAgICAgICB2YXIgY29kZSA9IFN0cmluZyhydWxlKTsKICAgICAgICAgICAgICAgICAgICBpZiAoY29kZS5pbmRleE9mKCdAanM6JykgPT09IDApIGNvZGUgPSBjb2RlLnN1YnN0cmluZyg0KTsKICAgICAgICAgICAgICAgICAgICByZXR1cm4gZXZhbChjb2RlKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGZ1bmN0aW9uIF9fbGVnYWN5Rmlyc3RJbWFnZSh2YWx1ZSkgewogICAgICAgICAgICAgICAgICAgIGlmICh2YWx1ZSA9PSBudWxsKSByZXR1cm4gJyc7CiAgICAgICAgICAgICAgICAgICAgdmFyIHRleHQgPSBTdHJpbmcodmFsdWUpLnRyaW0oKTsKICAgICAgICAgICAgICAgICAgICBpZiAoL14oaHR0cHM/OnxkYXRhOmltYWdlXC8pL2kudGVzdCh0ZXh0KSkgcmV0dXJuIHRleHQ7CiAgICAgICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHRleHQuY2hhckF0KDApID09PSAneycpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhciBvYmplY3RWYWx1ZSA9IEpTT04ucGFyc2UodGV4dCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gb2JqZWN0VmFsdWUudXJsIHx8IG9iamVjdFZhbHVlLnNyYyB8fCBvYmplY3RWYWx1ZS5pbWFnZSB8fCBvYmplY3RWYWx1ZS5kYXRhIHx8ICcnOwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICh0ZXh0LmNoYXJBdCgwKSA9PT0gJ1snKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YXIgYXJyYXlWYWx1ZSA9IEpTT04ucGFyc2UodGV4dCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoYXJyYXlWYWx1ZS5sZW5ndGggPiAwKSByZXR1cm4gX19sZWdhY3lGaXJzdEltYWdlKGFycmF5VmFsdWVbMF0pOwogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoZSkge30KICAgICAgICAgICAgICAgICAgICB2YXIgbWF0Y2ggPSB0ZXh0Lm1hdGNoKC88aW1nW14+XStzcmNccyo9XHMqWyInXShbXiInXSspWyInXS9pKTsKICAgICAgICAgICAgICAgICAgICBpZiAobWF0Y2ggJiYgbWF0Y2hbMV0pIHJldHVybiBtYXRjaFsxXTsKICAgICAgICAgICAgICAgICAgICBtYXRjaCA9IHRleHQubWF0Y2goL2h0dHBzPzpcL1wvW15ccyInPD5dKy9pKTsKICAgICAgICAgICAgICAgICAgICBpZiAobWF0Y2ggJiYgbWF0Y2hbMF0pIHJldHVybiBtYXRjaFswXTsKICAgICAgICAgICAgICAgICAgICBtYXRjaCA9IHRleHQubWF0Y2goL2RhdGE6aW1hZ2VcL1thLXpBLVowLTkuKy1dKztiYXNlNjQsW0EtWmEtejAtOSsvPV0rL2kpOwogICAgICAgICAgICAgICAgICAgIGlmIChtYXRjaCAmJiBtYXRjaFswXSkgcmV0dXJuIG1hdGNoWzBdOwogICAgICAgICAgICAgICAgICAgIHJldHVybiB0ZXh0OwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFyIF9fbGVnYWN5UHJvbXB0ID0gcHJvbXB0OwogICAgICAgICAgICAgICAgdmFyIGtleSA9IF9fbGVnYWN5UHJvbXB0OwogICAgICAgICAgICAgICAgdmFyIHJlc3VsdCA9IF9fbGVnYWN5UHJvbXB0OwogICAgICAgICAgICAgICAgaWYgKF9fbGVnYWN5VXJsUnVsZSkgewogICAgICAgICAgICAgICAgICAgIHZhciBfX2xlZ2FjeVVybFJlc3VsdCA9IF9fbGVnYWN5RXZhbFJ1bGUoX19sZWdhY3lVcmxSdWxlKTsKICAgICAgICAgICAgICAgICAgICBpZiAodHlwZW9mIF9fbGVnYWN5VXJsUmVzdWx0ICE9PSAndW5kZWZpbmVkJykgcmVzdWx0ID0gX19sZWdhY3lVcmxSZXN1bHQ7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoX19sZWdhY3lTaG93UnVsZSkgewogICAgICAgICAgICAgICAgICAgIHZhciBfX2xlZ2FjeVNob3dSZXN1bHQgPSBfX2xlZ2FjeUV2YWxSdWxlKF9fbGVnYWN5U2hvd1J1bGUpOwogICAgICAgICAgICAgICAgICAgIGlmICh0eXBlb2YgX19sZWdhY3lTaG93UmVzdWx0ICE9PSAndW5kZWZpbmVkJykgcmVzdWx0ID0gX19sZWdhY3lTaG93UmVzdWx0OwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmVzdWx0ID0gX19sZWdhY3lGaXJzdEltYWdlKHJlc3VsdCk7CiAgICAgICAgICAgICAgICAiIiIudHJpbUluZGVudCgpCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW1wb3J0UnVsZXMocnVsZXM6IExpc3Q8QWlJbWFnZVByb3ZpZGVyQ29uZmlnPikgewogICAgICAgIHZhbCB2YWxpZFJ1bGVzID0gcnVsZXMuZmlsdGVyIHsgaXQudHlwZSA9PSBBaUltYWdlUHJvdmlkZXJDb25maWcuVFlQRV9KUyAmJiBpdC5zY3JpcHQuaXNOb3RCbGFuaygpIH0KICAgICAgICBpZiAodmFsaWRSdWxlcy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLndyb25nX2Zvcm1hdCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHZhbCBuZWVkRGVmYXVsdFByb3ZpZGVyID0gQXBwQ29uZmlnLmFpQ3VycmVudEltYWdlUHJvdmlkZXIgPT0gbnVsbAogICAgICAgIHZhbCBzdGFydE9yZGVyID0gKEFwcENvbmZpZy5haUltYWdlUHJvdmlkZXJMaXN0Lm1heE9mT3JOdWxsIHsgaXQub3JkZXIgfSA/OiAtMSkgKyAxCiAgICAgICAgdmFsIGltcG9ydGVkUnVsZXMgPSB2YWxpZFJ1bGVzLm1hcEluZGV4ZWQgeyBpbmRleCwgcnVsZSAtPgogICAgICAgICAgICBydWxlLmNvcHkoCiAgICAgICAgICAgICAgICBpZCA9IFVVSUQucmFuZG9tVVVJRCgpLnRvU3RyaW5nKCksCiAgICAgICAgICAgICAgICBuYW1lID0gcnVsZS5uYW1lLnRyaW0oKS5pZkJsYW5rIHsgIueUn+WbvuinhOWImSIgfSwKICAgICAgICAgICAgICAgIHR5cGUgPSBBaUltYWdlUHJvdmlkZXJDb25maWcuVFlQRV9KUywKICAgICAgICAgICAgICAgIGJhc2VVcmwgPSAiIiwKICAgICAgICAgICAgICAgIGFwaUtleSA9ICIiLAogICAgICAgICAgICAgICAgaGVhZGVycyA9ICIiLAogICAgICAgICAgICAgICAgZGVmYXVsdFBhcmFtc0pzb24gPSAiIiwKICAgICAgICAgICAgICAgIG9yZGVyID0gc3RhcnRPcmRlciArIGluZGV4LAogICAgICAgICAgICAgICAgZW5hYmxlZCA9IGlmIChuZWVkRGVmYXVsdFByb3ZpZGVyICYmIGluZGV4ID09IDApIHRydWUgZWxzZSBydWxlLmVuYWJsZWQKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICBBcHBDb25maWcuYWlJbWFnZVByb3ZpZGVyTGlzdCA9IEFwcENvbmZpZy5haUltYWdlUHJvdmlkZXJMaXN0ICsgaW1wb3J0ZWRSdWxlcwogICAgICAgIGlmIChuZWVkRGVmYXVsdFByb3ZpZGVyKSB7CiAgICAgICAgICAgIEFwcENvbmZpZy5lbnN1cmVDdXJyZW50SW1hZ2VQcm92aWRlcihpbXBvcnRlZFJ1bGVzLmZpcnN0T3JOdWxsKCk/LmlkKQogICAgICAgIH0KICAgICAgICBub3RpZnlBaUNvbmZpZ0NoYW5nZWQoKQogICAgICAgIHJlbG9hZCgpCiAgICAgICAgdG9hc3RPblVpKCLlt7Llr7zlhaUgJHt2YWxpZFJ1bGVzLnNpemV9IOS4queUn+WbvuinhOWImSIpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZXhwb3J0UnVsZShwcm92aWRlcjogQWlJbWFnZVByb3ZpZGVyQ29uZmlnKSB7CiAgICAgICAgZXhwb3J0UnVsZVJlc3VsdC5sYXVuY2ggewogICAgICAgICAgICBtb2RlID0gSGFuZGxlRmlsZUNvbnRyYWN0LkVYUE9SVAogICAgICAgICAgICBmaWxlRGF0YSA9IEhhbmRsZUZpbGVDb250cmFjdC5GaWxlRGF0YSgKICAgICAgICAgICAgICAgICJhaS1pbWFnZS1ydWxlLSR7c2FmZUZpbGVOYW1lKHByb3ZpZGVyLmRpc3BsYXlOYW1lKCkpfS5qc29uIiwKICAgICAgICAgICAgICAgIHNlcmlhbGl6ZVJ1bGUocHJvdmlkZXIpLnRvQnl0ZUFycmF5KCksCiAgICAgICAgICAgICAgICAiYXBwbGljYXRpb24vanNvbiIKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBleHBvcnRBbGxSdWxlcygpIHsKICAgICAgICB2YWwgcnVsZXMgPSBBcHBDb25maWcuYWlJbWFnZVByb3ZpZGVyTGlzdAogICAgICAgICAgICAuZmlsdGVyIHsgaXQudHlwZSA9PSBBaUltYWdlUHJvdmlkZXJDb25maWcuVFlQRV9KUyAmJiBpdC5zY3JpcHQuaXNOb3RCbGFuaygpIH0KICAgICAgICAgICAgLnNvcnRlZEJ5IHsgaXQub3JkZXIgfQogICAgICAgIGlmIChydWxlcy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgdG9hc3RPblVpKFIuc3RyaW5nLndyb25nX2Zvcm1hdCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGV4cG9ydFJ1bGVzKHJ1bGVzKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGV4cG9ydFJ1bGVzKHByb3ZpZGVyczogTGlzdDxBaUltYWdlUHJvdmlkZXJDb25maWc+KSB7CiAgICAgICAgZXhwb3J0UnVsZVJlc3VsdC5sYXVuY2ggewogICAgICAgICAgICBtb2RlID0gSGFuZGxlRmlsZUNvbnRyYWN0LkVYUE9SVAogICAgICAgICAgICBmaWxlRGF0YSA9IEhhbmRsZUZpbGVDb250cmFjdC5GaWxlRGF0YSgKICAgICAgICAgICAgICAgICJhaS1pbWFnZS1ydWxlcy5qc29uIiwKICAgICAgICAgICAgICAgIHNlcmlhbGl6ZVJ1bGVzKHByb3ZpZGVycykudG9CeXRlQXJyYXkoKSwKICAgICAgICAgICAgICAgICJhcHBsaWNhdGlvbi9qc29uIgogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNlcmlhbGl6ZVJ1bGUocHJvdmlkZXI6IEFpSW1hZ2VQcm92aWRlckNvbmZpZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIEdTT04udG9Kc29uKAogICAgICAgICAgICBtYXBPZigKICAgICAgICAgICAgICAgICJ0eXBlIiB0byAiYWlfaW1hZ2VfcnVsZSIsCiAgICAgICAgICAgICAgICAidmVyc2lvbiIgdG8gMSwKICAgICAgICAgICAgICAgICJydWxlcyIgdG8gbGlzdE9mKHNhbml0aXplZFJ1bGUocHJvdmlkZXIpKQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNlcmlhbGl6ZVJ1bGVzKHByb3ZpZGVyczogTGlzdDxBaUltYWdlUHJvdmlkZXJDb25maWc+KTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gR1NPTi50b0pzb24oCiAgICAgICAgICAgIG1hcE9mKAogICAgICAgICAgICAgICAgInR5cGUiIHRvICJhaV9pbWFnZV9ydWxlIiwKICAgICAgICAgICAgICAgICJ2ZXJzaW9uIiB0byAxLAogICAgICAgICAgICAgICAgInJ1bGVzIiB0byBwcm92aWRlcnMubWFwKDo6c2FuaXRpemVkUnVsZSkKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzYW5pdGl6ZWRSdWxlKHByb3ZpZGVyOiBBaUltYWdlUHJvdmlkZXJDb25maWcpOiBBaUltYWdlUHJvdmlkZXJDb25maWcgewogICAgICAgIHJldHVybiBwcm92aWRlci5jb3B5KAogICAgICAgICAgICB0eXBlID0gQWlJbWFnZVByb3ZpZGVyQ29uZmlnLlRZUEVfSlMsCiAgICAgICAgICAgIGJhc2VVcmwgPSAiIiwKICAgICAgICAgICAgYXBpS2V5ID0gIiIsCiAgICAgICAgICAgIGhlYWRlcnMgPSAiIiwKICAgICAgICAgICAgZGVmYXVsdFBhcmFtc0pzb24gPSAiIgogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzYWZlRmlsZU5hbWUodmFsdWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHZhbHVlLnRyaW0oKS5pZkJsYW5rIHsgImFpLWltYWdlLXJ1bGUiIH0KICAgICAgICAgICAgLnJlcGxhY2UoUmVnZXgoIiIiW1xcLzoqPyI8PnxdIiIiKSwgIl8iKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNvbmZpcm1EZWxldGUocHJvdmlkZXI6IEFpSW1hZ2VQcm92aWRlckNvbmZpZykgewogICAgICAgIHNob3dDb21wb3NlQ29uZmlybURpYWxvZygKICAgICAgICAgICAgdGl0bGUgPSBwcm92aWRlci5kaXNwbGF5TmFtZSgpLAogICAgICAgICAgICBtZXNzYWdlID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmRlbGV0ZSksCiAgICAgICAgICAgIGRhbmdlclBvc2l0aXZlID0gdHJ1ZSwKICAgICAgICAgICAgb25Qb3NpdGl2ZSA9IHsKICAgICAgICAgICAgICAgIEFwcENvbmZpZy5haUltYWdlUHJvdmlkZXJMaXN0ID0gQXBwQ29uZmlnLmFpSW1hZ2VQcm92aWRlckxpc3QuZmlsdGVyTm90IHsgaXQuaWQgPT0gcHJvdmlkZXIuaWQgfQogICAgICAgICAgICAgICAgbm90aWZ5QWlDb25maWdDaGFuZ2VkKCkKICAgICAgICAgICAgICAgIHJlbG9hZCgpCiAgICAgICAgICAgICAgICB0b2FzdE9uVWkoUi5zdHJpbmcuZGVsZXRlKQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIG5vdGlmeUFpQ29uZmlnQ2hhbmdlZCgpIHsKICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuQUlfQ09ORklHX0NIQU5HRUQsIHRydWUpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUVOVV9JTVBPUlRfUlVMRSA9IDEKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNRU5VX0VYUE9SVF9SVUxFUyA9IDIKICAgIH0KfQo=
+package io.legado.app.ui.config
+
+import android.content.Intent
+import android.os.Bundle
+import android.view.Menu
+import android.view.MenuItem
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.R
+import io.legado.app.base.BaseActivity
+import io.legado.app.constant.EventBus
+import io.legado.app.databinding.ActivityAiProviderManageBinding
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.http.newCallResponseBody
+import io.legado.app.help.http.importHttpClient as okHttpClient
+import io.legado.app.ui.file.HandleFileContract
+import io.legado.app.ui.main.ai.AiImageProviderConfig
+import io.legado.app.ui.widget.compose.AppManagementMenuAction
+import io.legado.app.ui.widget.compose.showComposeActionListDialog
+import io.legado.app.ui.widget.compose.showComposeConfirmDialog
+import io.legado.app.ui.widget.compose.showComposeTextInputDialog
+import io.legado.app.utils.GSON
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.readText
+import io.legado.app.utils.sendToClip
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import org.json.JSONArray
+import org.json.JSONObject
+import java.util.UUID
+
+class AiImageProviderManageActivity : BaseActivity<ActivityAiProviderManageBinding>() {
+
+    override val binding by viewBinding(ActivityAiProviderManageBinding::inflate)
+    private val providersState = mutableStateOf<List<AiImageProviderConfig>>(emptyList())
+    private val currentProviderIdState = mutableStateOf("")
+    private val importRule = registerForActivityResult(HandleFileContract()) { result ->
+        result.uri?.let { uri ->
+            lifecycleScope.launch {
+                runCatching {
+                    parseImportedRules(uri.readText(this@AiImageProviderManageActivity))
+                }.onSuccess { rules ->
+                    importRules(rules)
+                }.onFailure {
+                    toastOnUi(it.localizedMessage ?: getString(R.string.wrong_format))
+                }
+            }
+        }
+    }
+    private val exportRuleResult = registerForActivityResult(HandleFileContract()) { result ->
+        result.uri?.let { uri ->
+            val value = uri.toString()
+            if (value.startsWith("http://", true) || value.startsWith("https://", true)) {
+                showComposeConfirmDialog(
+                    title = getString(R.string.upload_url),
+                    message = value,
+                    positiveText = getString(R.string.copy_text),
+                    negativeText = getString(R.string.cancel),
+                    onPositive = {
+                        sendToClip(value)
+                        toastOnUi(R.string.copy_complete)
+                    }
+                )
+            } else {
+                toastOnUi(R.string.export_success)
+            }
+        }
+    }
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        binding.composeRoot.setViewCompositionStrategy(
+            ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed
+        )
+        binding.composeRoot.setContent {
+            AiImageProviderManageScreen(
+                providers = providersState.value,
+                currentProviderId = currentProviderIdState.value,
+                onBack = { finish() },
+                onImportRules = { showImportActions() },
+                onExportRules = { exportAllRules() },
+                onAdd = { showAddSelector() },
+                onOpenProvider = { provider ->
+                    openEdit(AiImageProviderEditActivity.newIntent(this, provider.id, provider.type))
+                },
+                providerActions = ::providerActions
+            )
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        reload()
+    }
+
+    private fun reload() {
+        AppConfig.ensureCurrentImageProvider()
+        val providers = AppConfig.aiImageProviderList.sortedBy { it.order }
+        providersState.value = providers
+        currentProviderIdState.value = AppConfig.aiCurrentImageProvider?.id.orEmpty()
+    }
+
+    private fun showAddSelector() {
+        val labels = listOf(
+            getString(R.string.ai_image_provider_openai),
+            getString(R.string.ai_image_provider_js),
+            "导入 JS 生图规则"
+        )
+        showComposeActionListDialog(
+            title = getString(R.string.add),
+            labels = labels
+        ) { index ->
+            if (index == 2) {
+                showImportActions()
+                return@showComposeActionListDialog
+            }
+            val type = if (index == 0) AiImageProviderConfig.TYPE_OPENAI else AiImageProviderConfig.TYPE_JS
+            openEdit(AiImageProviderEditActivity.newIntent(this, null, type))
+        }
+    }
+
+    override fun onCompatCreateOptionsMenu(menu: Menu): Boolean {
+        menu.add(0, MENU_IMPORT_RULE, 0, "导入规则").setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER)
+        menu.add(0, MENU_EXPORT_RULES, 1, "导出规则").setShowAsAction(MenuItem.SHOW_AS_ACTION_NEVER)
+        return super.onCompatCreateOptionsMenu(menu)
+    }
+
+    override fun onCompatOptionsItemSelected(item: MenuItem): Boolean {
+        return when (item.itemId) {
+            MENU_IMPORT_RULE -> {
+                showImportActions()
+                true
+            }
+            MENU_EXPORT_RULES -> {
+                exportAllRules()
+                true
+            }
+            else -> super.onCompatOptionsItemSelected(item)
+        }
+    }
+
+    private fun openEdit(intent: Intent) {
+        startActivity(intent)
+    }
+
+    private fun providerActions(provider: AiImageProviderConfig): List<AppManagementMenuAction> {
+        val isJsRule = provider.type == AiImageProviderConfig.TYPE_JS
+        val isCurrent = provider.id == AppConfig.aiCurrentImageProviderId
+        return buildList {
+            if (!isCurrent) {
+                add(
+                    AppManagementMenuAction("设为当前生图模型") {
+                        if (!provider.enabled) {
+                            toastOnUi("请先启用该生图模型")
+                        } else {
+                            AppConfig.aiCurrentImageProviderId = provider.id
+                            notifyAiConfigChanged()
+                            reload()
+                            toastOnUi("已设为当前生图模型")
+                        }
+                    }
+                )
+            }
+            add(
+                AppManagementMenuAction(getString(if (provider.enabled) R.string.disable else R.string.enable)) {
+                    AppConfig.aiImageProviderList = AppConfig.aiImageProviderList.map {
+                        if (it.id == provider.id) it.copy(enabled = !it.enabled) else it
+                    }
+                    notifyAiConfigChanged()
+                    reload()
+                }
+            )
+            add(
+                AppManagementMenuAction(getString(R.string.edit)) {
+                    openEdit(
+                        AiImageProviderEditActivity.newIntent(
+                            this@AiImageProviderManageActivity,
+                            provider.id,
+                            provider.type
+                        )
+                    )
+                }
+            )
+            if (isJsRule) {
+                add(AppManagementMenuAction("导出规则") { exportRule(provider) })
+                add(
+                    AppManagementMenuAction("复制规则") {
+                        sendToClip(serializeRule(provider))
+                        toastOnUi(R.string.copy_complete)
+                    }
+                )
+            }
+            add(
+                AppManagementMenuAction(
+                    text = getString(R.string.delete),
+                    danger = true,
+                    onClick = { confirmDelete(provider) }
+                )
+            )
+        }
+    }
+
+
+    private fun showImportActions() {
+        showComposeActionListDialog(
+            title = getString(R.string.import_str),
+            labels = listOf(getString(R.string.import_str), getString(R.string.import_on_line))
+        ) { index ->
+            when (index) {
+                0 -> launchImportFile()
+                1 -> showImportUrlDialog()
+            }
+        }
+    }
+
+    private fun launchImportFile() {
+        importRule.launch {
+            mode = HandleFileContract.FILE
+            title = getString(R.string.import_str)
+            allowExtensions = arrayOf("json")
+        }
+    }
+
+    private fun showImportUrlDialog() {
+        showComposeTextInputDialog(
+            title = getString(R.string.import_on_line),
+            hint = "https://...",
+            onPositive = { value ->
+                val url = value.trim()
+                if (url.isNotEmpty()) importRulesFromUrl(url)
+            }
+        )
+    }
+
+    private fun importRulesFromUrl(url: String) {
+        lifecycleScope.launch {
+            runCatching {
+                val text = withContext(Dispatchers.IO) {
+                    okHttpClient.newCallResponseBody { url(url) }.use { it.string() }
+                }
+                parseImportedRules(text)
+            }.onSuccess { rules ->
+                importRules(rules)
+            }.onFailure {
+                toastOnUi(it.localizedMessage ?: getString(R.string.wrong_format))
+            }
+        }
+    }
+
+    private fun parseImportedRules(raw: String): List<AiImageProviderConfig> {
+        val text = raw.trim()
+        if (text.isBlank()) return emptyList()
+        val root = if (text.startsWith("[")) JSONArray(text) else JSONObject(text)
+        val array = when (root) {
+            is JSONArray -> root
+            is JSONObject -> root.optJSONArray("rules") ?: JSONArray().put(root)
+            else -> JSONArray()
+        }
+        return buildList {
+            for (index in 0 until array.length()) {
+                val json = array.optJSONObject(index) ?: continue
+                parseRule(json)?.let { add(it) }
+            }
+        }
+    }
+
+    private fun parseRule(json: JSONObject): AiImageProviderConfig? {
+        val type = json.optString("type").ifBlank {
+            when {
+                json.optString("script").isNotBlank() -> AiImageProviderConfig.TYPE_JS
+                json.optString("showRule").isNotBlank() || json.optString("urlRule").isNotBlank() -> AiImageProviderConfig.TYPE_JS
+                else -> ""
+            }
+        }
+        if (type != AiImageProviderConfig.TYPE_JS) return null
+        val script = json.optString("script")
+            .ifBlank { json.optString("rule") }
+            .ifBlank { legacyAiImageRuleScript(json) }
+            .trim()
+        if (script.isBlank()) return null
+        return AiImageProviderConfig(
+            name = json.optString("name").ifBlank { getString(R.string.ai_image_provider_js) },
+            type = AiImageProviderConfig.TYPE_JS,
+            model = json.optString("model").ifBlank { "JS" },
+            stylePrompt = json.optString("stylePrompt"),
+            jsLib = json.optString("jsLib"),
+            loginUrl = json.optString("loginUrl"),
+            loginUi = json.optString("loginUi"),
+            enabledCookieJar = json.optBoolean("enabledCookieJar", false),
+            script = script,
+            timeoutMillisecond = json.optLong("timeoutMillisecond", 300_000L).takeIf { it > 0L } ?: 300_000L,
+            order = json.optInt("order", 0),
+            enabled = json.optBoolean("enabled", true)
+        )
+    }
+
+    private fun legacyAiImageRuleScript(json: JSONObject): String {
+        val showRule = json.optString("showRule").trim()
+        val urlRule = json.optString("urlRule").trim()
+        if (showRule.isBlank() && urlRule.isBlank()) return ""
+        return buildString {
+            appendLine("/* Converted from legacy AI image showRule/urlRule. */")
+            appendLine("var __legacyUrlRule = ${JSONObject.quote(urlRule)};")
+            appendLine("var __legacyShowRule = ${JSONObject.quote(showRule)};")
+            appendLine(
+                """
+                function __legacyEvalRule(rule) {
+                    if (!rule) return result;
+                    var code = String(rule);
+                    if (code.indexOf('@js:') === 0) code = code.substring(4);
+                    return eval(code);
+                }
+                function __legacyFirstImage(value) {
+                    if (value == null) return '';
+                    var text = String(value).trim();
+                    if (/^(https?:|data:image\/)/i.test(text)) return text;
+                    try {
+                        if (text.charAt(0) === '{') {
+                            var objectValue = JSON.parse(text);
+                            return objectValue.url || objectValue.src || objectValue.image || objectValue.data || '';
+                        }
+                        if (text.charAt(0) === '[') {
+                            var arrayValue = JSON.parse(text);
+                            if (arrayValue.length > 0) return __legacyFirstImage(arrayValue[0]);
+                        }
+                    } catch (e) {}
+                    var match = text.match(/<img[^>]+src\s*=\s*["']([^"']+)["']/i);
+                    if (match && match[1]) return match[1];
+                    match = text.match(/https?:\/\/[^\s"'<>]+/i);
+                    if (match && match[0]) return match[0];
+                    match = text.match(/data:image\/[a-zA-Z0-9.+-]+;base64,[A-Za-z0-9+/=]+/i);
+                    if (match && match[0]) return match[0];
+                    return text;
+                }
+                var __legacyPrompt = prompt;
+                var key = __legacyPrompt;
+                var result = __legacyPrompt;
+                if (__legacyUrlRule) {
+                    var __legacyUrlResult = __legacyEvalRule(__legacyUrlRule);
+                    if (typeof __legacyUrlResult !== 'undefined') result = __legacyUrlResult;
+                }
+                if (__legacyShowRule) {
+                    var __legacyShowResult = __legacyEvalRule(__legacyShowRule);
+                    if (typeof __legacyShowResult !== 'undefined') result = __legacyShowResult;
+                }
+                result = __legacyFirstImage(result);
+                """.trimIndent()
+            )
+        }
+    }
+
+    private fun importRules(rules: List<AiImageProviderConfig>) {
+        val validRules = rules.filter { it.type == AiImageProviderConfig.TYPE_JS && it.script.isNotBlank() }
+        if (validRules.isEmpty()) {
+            toastOnUi(R.string.wrong_format)
+            return
+        }
+        val needDefaultProvider = AppConfig.aiCurrentImageProvider == null
+        val startOrder = (AppConfig.aiImageProviderList.maxOfOrNull { it.order } ?: -1) + 1
+        val importedRules = validRules.mapIndexed { index, rule ->
+            rule.copy(
+                id = UUID.randomUUID().toString(),
+                name = rule.name.trim().ifBlank { "生图规则" },
+                type = AiImageProviderConfig.TYPE_JS,
+                baseUrl = "",
+                apiKey = "",
+                headers = "",
+                defaultParamsJson = "",
+                order = startOrder + index,
+                enabled = if (needDefaultProvider && index == 0) true else rule.enabled
+            )
+        }
+        AppConfig.aiImageProviderList = AppConfig.aiImageProviderList + importedRules
+        if (needDefaultProvider) {
+            AppConfig.ensureCurrentImageProvider(importedRules.firstOrNull()?.id)
+        }
+        notifyAiConfigChanged()
+        reload()
+        toastOnUi("已导入 ${validRules.size} 个生图规则")
+    }
+
+    private fun exportRule(provider: AiImageProviderConfig) {
+        exportRuleResult.launch {
+            mode = HandleFileContract.EXPORT
+            fileData = HandleFileContract.FileData(
+                "ai-image-rule-${safeFileName(provider.displayName())}.json",
+                serializeRule(provider).toByteArray(),
+                "application/json"
+            )
+        }
+    }
+
+    private fun exportAllRules() {
+        val rules = AppConfig.aiImageProviderList
+            .filter { it.type == AiImageProviderConfig.TYPE_JS && it.script.isNotBlank() }
+            .sortedBy { it.order }
+        if (rules.isEmpty()) {
+            toastOnUi(R.string.wrong_format)
+            return
+        }
+        exportRules(rules)
+    }
+
+    private fun exportRules(providers: List<AiImageProviderConfig>) {
+        exportRuleResult.launch {
+            mode = HandleFileContract.EXPORT
+            fileData = HandleFileContract.FileData(
+                "ai-image-rules.json",
+                serializeRules(providers).toByteArray(),
+                "application/json"
+            )
+        }
+    }
+
+    private fun serializeRule(provider: AiImageProviderConfig): String {
+        return GSON.toJson(
+            mapOf(
+                "type" to "ai_image_rule",
+                "version" to 1,
+                "rules" to listOf(sanitizedRule(provider))
+            )
+        )
+    }
+
+    private fun serializeRules(providers: List<AiImageProviderConfig>): String {
+        return GSON.toJson(
+            mapOf(
+                "type" to "ai_image_rule",
+                "version" to 1,
+                "rules" to providers.map(::sanitizedRule)
+            )
+        )
+    }
+
+    private fun sanitizedRule(provider: AiImageProviderConfig): AiImageProviderConfig {
+        return provider.copy(
+            type = AiImageProviderConfig.TYPE_JS,
+            baseUrl = "",
+            apiKey = "",
+            headers = "",
+            defaultParamsJson = ""
+        )
+    }
+
+    private fun safeFileName(value: String): String {
+        return value.trim().ifBlank { "ai-image-rule" }
+            .replace(Regex("""[\\/:*?"<>|]"""), "_")
+    }
+
+    private fun confirmDelete(provider: AiImageProviderConfig) {
+        showComposeConfirmDialog(
+            title = provider.displayName(),
+            message = getString(R.string.delete),
+            dangerPositive = true,
+            onPositive = {
+                AppConfig.aiImageProviderList = AppConfig.aiImageProviderList.filterNot { it.id == provider.id }
+                notifyAiConfigChanged()
+                reload()
+                toastOnUi(R.string.delete)
+            }
+        )
+    }
+
+    private fun notifyAiConfigChanged() {
+        postEvent(EventBus.AI_CONFIG_CHANGED, true)
+    }
+
+    companion object {
+        private const val MENU_IMPORT_RULE = 1
+        private const val MENU_EXPORT_RULES = 2
+    }
+}

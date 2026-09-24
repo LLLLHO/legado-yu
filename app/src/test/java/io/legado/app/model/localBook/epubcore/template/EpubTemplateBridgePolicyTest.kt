@@ -1,1 +1,258 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5Kc29uQXJyYXkKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5Kc29uT2JqZWN0CmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvblBhcnNlcgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0Tm90TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlRlbXBsYXRlQnJpZGdlUG9saWN5VGVzdCB7CiAgICBwcml2YXRlIGZ1biB3aXJlKHR5cGU6IFN0cmluZywgZmllbGRzOiBTdHJpbmcgPSAiIiwgdG9rZW46IFN0cmluZyA9ICI3Iik6IFN0cmluZyA9CiAgICAgICAgIntcInR5cGVcIjpcIiR0eXBlXCIsXCJ0b2tlblwiOiR0b2tlbiR7aWYgKGZpZWxkcy5pc0VtcHR5KCkpICIiIGVsc2UgIiwkZmllbGRzIn19IgoKICAgIHByaXZhdGUgZnVuIHBhcnNlKHJhdzogU3RyaW5nKSA9IEVwdWJUZW1wbGF0ZUJyaWRnZVBvbGljeS5wYXJzZShyYXcsIDcpCgogICAgcHJpdmF0ZSBmdW4gc2VsZWN0aW9uKCk6IEpzb25PYmplY3QgPSBKc29uUGFyc2VyLnBhcnNlU3RyaW5nKHdpcmUoInNlbGVjdGlvbiIsCiAgICAgICAgIiIiInRleHQiOiLpgInkuK3nmoTwn4yF5q2j5paHIiwicmVjdHMiOlt7ImxlZnQiOi0yLjUsInRvcCI6NCwicmlnaHQiOjYwLCJib3R0b20iOjMyfV0sInZpZXdwb3J0V2lkdGgiOjQwMCwidmlld3BvcnRIZWlnaHQiOjcwMCIiIgogICAgKSkuYXNKc29uT2JqZWN0CgogICAgQFRlc3QgZnVuIGBvcmRpbmFyeSBzZWxlY3Rpb24gcmVqZWN0cyByZW1vdmVkIGNyb3NzIHBhZ2UgY29udHJvbCBmaWVsZHNgKCkgewogICAgICAgIGZvciAobmFtZSBpbiBsaXN0T2YoImNvbnRyb2xsZWQiLCAiY2hhbmdlZCIsICJzdGFydCIsICJlbmQiLCAicmVxdWVzdCIsICJnZXN0dXJlIiwgInBhZ2VJbmRleCIpKSB7CiAgICAgICAgICAgIGFzc2VydE51bGwocGFyc2Uoc2VsZWN0aW9uKCkuYXBwbHkgeyBhZGRQcm9wZXJ0eShuYW1lLCAxKSB9LnRvU3RyaW5nKCkpKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gYGxhcmdlIG9yZGluYXJ5IHNlbGVjdGlvbnMgcmVtYWluIGF2YWlsYWJsZSB3aXRob3V0IGNvbnRyb2wgbWV0YWRhdGFgKCkgewogICAgICAgIHZhbCB2YWx1ZSA9IHNlbGVjdGlvbigpLmFwcGx5IHsgYWRkUHJvcGVydHkoInRleHQiLCAidGV4dCIucmVwZWF0KDIwMDAwKSkgfQogICAgICAgIGFzc2VydE5vdE51bGwocGFyc2UodmFsdWUudG9TdHJpbmcoKSkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdmFsaWRNZXNzYWdlcygpOiBNYXA8U3RyaW5nLCBTdHJpbmc+ID0gbGlua2VkTWFwT2YoCiAgICAgICAgInN0YWJsZSIgdG8gd2lyZSgic3RhYmxlIiksCiAgICAgICAgImVycm9yIiB0byB3aXJlKCJlcnJvciIsICIiIiJtZXNzYWdlIjoiVGVtcGxhdGUgZmFpbGVkIiIiIiksCiAgICAgICAgIm1ldHJpY3MiIHRvIHdpcmUoIm1ldHJpY3MiLCAiIiIicGFnZUNvdW50IjozLCJwYWdlSW5kZXgiOjIsImxheW91dFJldmlzaW9uIjowIiIiKSwKICAgICAgICAicmVuZGVyU3RhdGUiIHRvIHdpcmUoInJlbmRlclN0YXRlIiwgIiIiInZpc3VhbFJldmlzaW9uIjowLCJsYXlvdXRQZW5kaW5nIjp0cnVlIiIiKSwKICAgICAgICAiY29udGVudENoYW5nZWQiIHRvIHdpcmUoImNvbnRlbnRDaGFuZ2VkIiwgIiIiInJldmlzaW9uIjowIiIiKSwKICAgICAgICAidGV4dFBvc2l0aW9uIiB0byB3aXJlKCJ0ZXh0UG9zaXRpb24iLCAiIiIicGFnZSI6MCwicmV2aXNpb24iOjAsIm9mZnNldCI6MTIiIiIpLAogICAgICAgICJzZWxlY3Rpb24iIHRvIHNlbGVjdGlvbigpLnRvU3RyaW5nKCksCiAgICAgICAgInNvdXJjZUltYWdlIiB0byB3aXJlKCJzb3VyY2VJbWFnZSIsICIiIiJwYWdlIjowLCJyZXZpc2lvbiI6MCwiaW1hZ2VJZCI6ImltYWdlLTEyIiwic2VxdWVuY2UiOjEiIiIpLAogICAgICAgICJpbWFnZSIgdG8gd2lyZSgiaW1hZ2UiLCAiIiIidXJsIjoiaHR0cHM6Ly90ZXh0LXNlc3Npb24uZXB1Yi5sb2NhbC9pbWFnZS8xIiIiIiksCiAgICAgICAgImxpbmsiIHRvIHdpcmUoImxpbmsiLCAiIiIidXJsIjoiI2NoYXB0ZXItdGl0bGUiIiIiKSwKICAgICAgICAiYW5ub3RhdGlvblN0YXRlIiB0byB3aXJlKCJhbm5vdGF0aW9uU3RhdGUiLCAiIiIidmlzaWJsZSI6dHJ1ZSIiIiksCiAgICAgICAgImJvdW5kYXJ5IiB0byB3aXJlKCJib3VuZGFyeSIsICIiIiJkaXJlY3Rpb24iOjEiIiIpLAogICAgICAgICJlbWJlZGRlZEludGVyYWN0aW9uIiB0byB3aXJlKCJlbWJlZGRlZEludGVyYWN0aW9uIiwgIiIiImludGVyYWN0aW9uSWQiOjAsImFjdGl2ZSI6ZmFsc2UiIiIpCiAgICApCgogICAgQFRlc3QgZnVuIGBldmVyeSBzdXBwb3J0ZWQgZXZlbnQgcmV0dXJucyBhbiBpbnRhY3QgdmFsaWRhdGVkIGZsYXQgcGF5bG9hZGAoKSB7CiAgICAgICAgdmFsaWRNZXNzYWdlcygpLmZvckVhY2ggeyAodHlwZSwgcmF3KSAtPgogICAgICAgICAgICB2YWwgbWVzc2FnZSA9IHBhcnNlKHJhdykKICAgICAgICAgICAgYXNzZXJ0Tm90TnVsbCh0eXBlLCBtZXNzYWdlKQogICAgICAgICAgICBhc3NlcnRFcXVhbHModHlwZSwgbWVzc2FnZSEhLnR5cGUpCiAgICAgICAgICAgIGFzc2VydEVxdWFscyg3TCwgbWVzc2FnZS50b2tlbikKICAgICAgICAgICAgYXNzZXJ0RXF1YWxzKEpzb25QYXJzZXIucGFyc2VTdHJpbmcocmF3KSwgbWVzc2FnZS5wYXlsb2FkKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gYHN0YWxlIHRva2VucyB1bmtub3duIGV2ZW50cyBhbmQgZXhlY3V0YWJsZSBleHRyYSBmaWVsZHMgYXJlIHJlamVjdGVkYCgpIHsKICAgICAgICB2YWxpZE1lc3NhZ2VzKCkudmFsdWVzLmZvckVhY2ggeyBhc3NlcnROdWxsKEVwdWJUZW1wbGF0ZUJyaWRnZVBvbGljeS5wYXJzZShpdCwgOCkpIH0KICAgICAgICBsaXN0T2YoImV2YWwiLCAiZXhlY3V0ZSIsICJqYXZhIiwgIm9uU3RhYmxlIiwgIk1ldHJpY3MiLCAiIikuZm9yRWFjaCB7CiAgICAgICAgICAgIGFzc2VydE51bGwocGFyc2Uod2lyZShpdCkpKQogICAgICAgIH0KICAgICAgICB2YWxpZE1lc3NhZ2VzKCkudmFsdWVzLmZvckVhY2ggeyByYXcgLT4KICAgICAgICAgICAgdmFsIHBheWxvYWQgPSBKc29uUGFyc2VyLnBhcnNlU3RyaW5nKHJhdykuYXNKc29uT2JqZWN0CiAgICAgICAgICAgIHBheWxvYWQuYWRkUHJvcGVydHkoInNjcmlwdCIsICJqYXZhLm9wZW5VcmwoJ2ludGVudDovL2FyYml0cmFyeScpIikKICAgICAgICAgICAgYXNzZXJ0TnVsbChwYXlsb2FkLnRvU3RyaW5nKCksIHBhcnNlKHBheWxvYWQudG9TdHJpbmcoKSkpCiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgcmVxdWlyZWQgZmllbGRzIG11c3QgYmUgcHJlc2VudCBhbmQgbnVsbCBpcyBuZXZlciBjb2VyY2VkYCgpIHsKICAgICAgICB2YWxpZE1lc3NhZ2VzKCkudmFsdWVzLmZvckVhY2ggeyByYXcgLT4KICAgICAgICAgICAgdmFsIG9yaWdpbmFsID0gSnNvblBhcnNlci5wYXJzZVN0cmluZyhyYXcpLmFzSnNvbk9iamVjdAogICAgICAgICAgICBvcmlnaW5hbC5rZXlTZXQoKS5mb3JFYWNoIHsgbmFtZSAtPgogICAgICAgICAgICAgICAgdmFsIG1pc3NpbmcgPSBvcmlnaW5hbC5kZWVwQ29weSgpLmFwcGx5IHsgcmVtb3ZlKG5hbWUpIH0KICAgICAgICAgICAgICAgIGFzc2VydE51bGwobWlzc2luZy50b1N0cmluZygpLCBwYXJzZShtaXNzaW5nLnRvU3RyaW5nKCkpKQogICAgICAgICAgICAgICAgdmFsIG51bGxWYWx1ZSA9IG9yaWdpbmFsLmRlZXBDb3B5KCkuYXBwbHkgeyBhZGQobmFtZSwgbnVsbCkgfQogICAgICAgICAgICAgICAgYXNzZXJ0TnVsbChudWxsVmFsdWUudG9TdHJpbmcoKSwgcGFyc2UobnVsbFZhbHVlLnRvU3RyaW5nKCkpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIEBUZXN0IGZ1biBgbnVtZXJpYyBzdHJpbmdzIGZyYWN0aW9ucyBib29sZWFucyBhbmQgdW5zYWZlIHRva2VuIGludGVnZXJzIGFyZSByZWplY3RlZCBleGFjdGx5YCgpIHsKICAgICAgICBsaXN0T2YoIlwiN1wiIiwgInRydWUiLCAibnVsbCIsICJbXSIsICJ7fSIsICI3LjEiLCAiNy4wMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMSIsCiAgICAgICAgICAgICItMSIsICI5MDA3MTk5MjU0NzQwOTkyIiwgIjFlOTk5OTk5OTk5OSIpLmZvckVhY2ggeyB2YWx1ZSAtPgogICAgICAgICAgICBhc3NlcnROdWxsKHZhbHVlLCBwYXJzZSh3aXJlKCJzdGFibGUiLCB0b2tlbiA9IHZhbHVlKSkpCiAgICAgICAgfQogICAgICAgIGFzc2VydE5vdE51bGwocGFyc2Uod2lyZSgic3RhYmxlIiwgdG9rZW4gPSAiNy4wMDAiKSkpCiAgICAgICAgYXNzZXJ0Tm90TnVsbChwYXJzZSh3aXJlKCJzdGFibGUiLCB0b2tlbiA9ICI3ZTAiKSkpCiAgICAgICAgdmFsIG1heGltdW0gPSBFcHViVGVtcGxhdGVCcmlkZ2VQb2xpY3kuTUFYX1NBRkVfSU5URUdFUgogICAgICAgIGFzc2VydE5vdE51bGwoRXB1YlRlbXBsYXRlQnJpZGdlUG9saWN5LnBhcnNlKHdpcmUoInN0YWJsZSIsIHRva2VuID0gIiRtYXhpbXVtIiksIG1heGltdW0pKQogICAgICAgIGFzc2VydE51bGwoRXB1YlRlbXBsYXRlQnJpZGdlUG9saWN5LnBhcnNlKHdpcmUoInN0YWJsZSIsIHRva2VuID0gIiR7bWF4aW11bSArIDF9IiksIG1heGltdW0gKyAxKSkKICAgICAgICBhc3NlcnROb3ROdWxsKEVwdWJUZW1wbGF0ZUJyaWRnZVBvbGljeS5wYXJzZSh3aXJlKCJzdGFibGUiLCB0b2tlbiA9ICItMSIpLCAtMSkpCiAgICAgICAgYXNzZXJ0Tm90TnVsbChFcHViVGVtcGxhdGVCcmlkZ2VQb2xpY3kucGFyc2Uod2lyZSgic3RhYmxlIiwgdG9rZW4gPSAiLSR7bWF4aW11bX0iKSwgLW1heGltdW0pKQogICAgICAgIGFzc2VydE51bGwoRXB1YlRlbXBsYXRlQnJpZGdlUG9saWN5LnBhcnNlKHdpcmUoInN0YWJsZSIsIHRva2VuID0gIi0ke21heGltdW0gKyAxfSIpLCAtbWF4aW11bSAtIDEpKQogICAgICAgIGFzc2VydE51bGwoRXB1YlRlbXBsYXRlQnJpZGdlUG9saWN5LnBhcnNlKHdpcmUoInN0YWJsZSIsIHRva2VuID0gIi0xLjAwMDAwMDAwMDAwMDAwMDAwMDAxIiksIC0xKSkKICAgICAgICBhc3NlcnROb3ROdWxsKEVwdWJUZW1wbGF0ZUJyaWRnZVBvbGljeS5wYXJzZSh3aXJlKCJzdGFibGUiLCB0b2tlbiA9ICItMWUwIiksIC0xKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYG5lZ2F0aXZlIHByZWxvYWQgZXZlbnRzIHZhbGlkYXRlIHdpdGhvdXQgYWNjZXB0aW5nIHN0YWxlIG9yIHByb21vdGVkIG93bmVyc2AoKSB7CiAgICAgICAgZm9yIChwcmVsb2FkVG9rZW4gaW4gbGlzdE9mKC0xTCwgLTE3TCwgLUVwdWJUZW1wbGF0ZUJyaWRnZVBvbGljeS5NQVhfU0FGRV9JTlRFR0VSKSkgewogICAgICAgICAgICB2YWxpZE1lc3NhZ2VzKCkuZm9yRWFjaCB7ICh0eXBlLCByYXcpIC0+CiAgICAgICAgICAgICAgICB2YWwgcGF5bG9hZCA9IEpzb25QYXJzZXIucGFyc2VTdHJpbmcocmF3KS5hc0pzb25PYmplY3QuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIGFkZFByb3BlcnR5KCJ0b2tlbiIsIHByZWxvYWRUb2tlbikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCB3aXJlID0gcGF5bG9hZC50b1N0cmluZygpCiAgICAgICAgICAgICAgICB2YWwgYWNjZXB0ZWQgPSBFcHViVGVtcGxhdGVCcmlkZ2VQb2xpY3kucGFyc2Uod2lyZSwgcHJlbG9hZFRva2VuKQogICAgICAgICAgICAgICAgYXNzZXJ0Tm90TnVsbCgiJHR5cGUgd2l0aCBwcmVsb2FkIHRva2VuICRwcmVsb2FkVG9rZW4iLCBhY2NlcHRlZCkKICAgICAgICAgICAgICAgIGFzc2VydEVxdWFscyhwcmVsb2FkVG9rZW4sIGFjY2VwdGVkISEudG9rZW4pCiAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMocGF5bG9hZCwgYWNjZXB0ZWQucGF5bG9hZCkKICAgICAgICAgICAgICAgIGFzc2VydE51bGwoIiR0eXBlIG11c3Qgbm90IGVudGVyIGFub3RoZXIgcHJlbG9hZCIsIEVwdWJUZW1wbGF0ZUJyaWRnZVBvbGljeS5wYXJzZSh3aXJlLCBwcmVsb2FkVG9rZW4gKyAxKSkKICAgICAgICAgICAgICAgIGFzc2VydE51bGwoIiR0eXBlIG11c3Qgbm90IHN1cnZpdmUgcHJvbW90aW9uIiwgRXB1YlRlbXBsYXRlQnJpZGdlUG9saWN5LnBhcnNlKHdpcmUsIDcpKQogICAgICAgICAgICAgICAgYXNzZXJ0TnVsbCgiJHR5cGUgZm9yZWdyb3VuZCBldmVudCBtdXN0IG5vdCBlbnRlciBwcmVsb2FkIiwgRXB1YlRlbXBsYXRlQnJpZGdlUG9saWN5LnBhcnNlKHJhdywgcHJlbG9hZFRva2VuKSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gYG5hdGl2ZSBpbnRlZ2VyIGZpZWxkcyBhcmUgYm91bmRlZCBiZWZvcmUgZ2V0QXNJbnQgY2FuIHRydW5jYXRlIG9yIG92ZXJmbG93YCgpIHsKICAgICAgICBsaXN0T2YoIi0xIiwgIjEuNSIsICIxLjAwMDAwMDAwMDAwMDAwMDAwMDAxIiwgIjIxNDc0ODM2NDgiLCAiMWUxMDAwIiwgIlwiMVwiIiwgInRydWUiKS5mb3JFYWNoIHsgdmFsdWUgLT4KICAgICAgICAgICAgYXNzZXJ0TnVsbCh2YWx1ZSwgcGFyc2Uod2lyZSgidGV4dFBvc2l0aW9uIiwgIlwicGFnZVwiOiR2YWx1ZSxcInJldmlzaW9uXCI6MCxcIm9mZnNldFwiOjAiKSkpCiAgICAgICAgICAgIGFzc2VydE51bGwodmFsdWUsIHBhcnNlKHdpcmUoInRleHRQb3NpdGlvbiIsICJcInBhZ2VcIjowLFwicmV2aXNpb25cIjowLFwib2Zmc2V0XCI6JHZhbHVlIikpKQogICAgICAgIH0KICAgICAgICBhc3NlcnROb3ROdWxsKHBhcnNlKHdpcmUoInRleHRQb3NpdGlvbiIsICIiIiJwYWdlIjoyMTQ3NDgzNjQ3LCJyZXZpc2lvbiI6OTAwNzE5OTI1NDc0MDk5MSwib2Zmc2V0IjoyMTQ3NDgzNjQ3IiIiKSkpCiAgICAgICAgYXNzZXJ0TnVsbChwYXJzZSh3aXJlKCJ0ZXh0UG9zaXRpb24iLCAiIiIicGFnZSI6MCwicmV2aXNpb24iOjkwMDcxOTkyNTQ3NDA5OTIsIm9mZnNldCI6MCIiIikpKQogICAgICAgIGFzc2VydE51bGwocGFyc2Uod2lyZSgibWV0cmljcyIsICIiIiJwYWdlQ291bnQiOjAsInBhZ2VJbmRleCI6MCwibGF5b3V0UmV2aXNpb24iOjAiIiIpKSkKICAgICAgICBhc3NlcnROdWxsKHBhcnNlKHdpcmUoIm1ldHJpY3MiLCAiIiIicGFnZUNvdW50IjoyLCJwYWdlSW5kZXgiOjIsImxheW91dFJldmlzaW9uIjowIiIiKSkpCiAgICAgICAgYXNzZXJ0TnVsbChwYXJzZSh3aXJlKCJtZXRyaWNzIiwgIiIiInBhZ2VDb3VudCI6MiwicGFnZUluZGV4IjotMSwibGF5b3V0UmV2aXNpb24iOjAiIiIpKSkKICAgICAgICBhc3NlcnROb3ROdWxsKHBhcnNlKHdpcmUoIm1ldHJpY3MiLCAiIiIicGFnZUNvdW50IjoyMTQ3NDgzNjQ3LCJwYWdlSW5kZXgiOjIxNDc0ODM2NDYsImxheW91dFJldmlzaW9uIjowIiIiKSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBib29sZWFuIGZpZWxkcyByZWplY3Qgc3RyaW5nIGFuZCBudW1iZXIgY29lcmNpb25zYCgpIHsKICAgICAgICBsaXN0T2YoIlwidHJ1ZVwiIiwgIlwiZmFsc2VcIiIsICIxIiwgIjAiLCAibnVsbCIsICJbXSIsICJ7fSIpLmZvckVhY2ggeyB2YWx1ZSAtPgogICAgICAgICAgICBhc3NlcnROdWxsKHBhcnNlKHdpcmUoInJlbmRlclN0YXRlIiwgIlwidmlzdWFsUmV2aXNpb25cIjowLFwibGF5b3V0UGVuZGluZ1wiOiR2YWx1ZSIpKSkKICAgICAgICAgICAgYXNzZXJ0TnVsbChwYXJzZSh3aXJlKCJlbWJlZGRlZEludGVyYWN0aW9uIiwgIlwiaW50ZXJhY3Rpb25JZFwiOjAsXCJhY3RpdmVcIjokdmFsdWUiKSkpCiAgICAgICAgICAgIGFzc2VydE51bGwocGFyc2Uod2lyZSgiYW5ub3RhdGlvblN0YXRlIiwgIlwidmlzaWJsZVwiOiR2YWx1ZSIpKSkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0TnVsbChwYXJzZSh3aXJlKCJlbWJlZGRlZEludGVyYWN0aW9uIiwgIiIiImludGVyYWN0aW9uSWQiOi0xLCJhY3RpdmUiOnRydWUiIiIpKSkKICAgICAgICBhc3NlcnROb3ROdWxsKHBhcnNlKHdpcmUoImFubm90YXRpb25TdGF0ZSIsICIiIiJ2aXNpYmxlIjpmYWxzZSIiIikpKQogICAgfQoKICAgIEBUZXN0IGZ1biBgc2Nyb2xsIGJvdW5kYXJ5IGFjY2VwdHMgb25seSBzaWduZWQgdW5pdCBkaXJlY3Rpb25zYCgpIHsKICAgICAgICBhc3NlcnROb3ROdWxsKHBhcnNlKHdpcmUoImJvdW5kYXJ5IiwgIiIiImRpcmVjdGlvbiI6LTEiIiIpKSkKICAgICAgICBhc3NlcnROb3ROdWxsKHBhcnNlKHdpcmUoImJvdW5kYXJ5IiwgIiIiImRpcmVjdGlvbiI6MSIiIikpKQogICAgICAgIGxpc3RPZigiMCIsICIyIiwgIi0yIiwgIi0xLjUiLCAiXCIxXCIiLCAidHJ1ZSIsICJudWxsIikuZm9yRWFjaCB7IHZhbHVlIC0+CiAgICAgICAgICAgIGFzc2VydE51bGwodmFsdWUsIHBhcnNlKHdpcmUoImJvdW5kYXJ5IiwgIlwiZGlyZWN0aW9uXCI6JHZhbHVlIikpKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gYGNvbnRlbnQgcmV2aXNpb25zIHJlamVjdCBuZWdhdGl2ZSBmcmFjdGlvbmFsIGFuZCBpbXByZWNpc2UgdmFsdWVzYCgpIHsKICAgICAgICBmb3IgKHZhbHVlIGluIGxpc3RPZigiLTEiLCAiMC41IiwgIjkwMDcxOTkyNTQ3NDA5OTIiLCAiXCIxXCIiLCAidHJ1ZSIpKSB7CiAgICAgICAgICAgIGFzc2VydE51bGwocGFyc2Uod2lyZSgiY29udGVudENoYW5nZWQiLCAiXCJyZXZpc2lvblwiOiR2YWx1ZSIpKSkKICAgICAgICB9CiAgICAgICAgYXNzZXJ0Tm90TnVsbChwYXJzZSh3aXJlKCJjb250ZW50Q2hhbmdlZCIsICJcInJldmlzaW9uXCI6OTAwNzE5OTI1NDc0MDk5MSIpKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYHN0cmljdCBKU09OIHJlamVjdHMgZHVwbGljYXRlIGRlY29kZWQga2V5cyBjb21tZW50cyB0cmFpbGluZyBkb2N1bWVudHMgYW5kIGV4Y2Vzc2l2ZSBkZXB0aGAoKSB7CiAgICAgICAgbGlzdE9mKAogICAgICAgICAgICAiIiJ7InR5cGUiOiJzdGFibGUiLCJ0b2tlbiI6NywidG9rZW4iOjd9IiIiLAogICAgICAgICAgICAiIiJ7InR5cGUiOiJzdGFibGUiLCJ0b2tlbiI6NywiXHUwMDc0b2tlbiI6N30iIiIsCiAgICAgICAgICAgICIiInsidHlwZSI6InN0YWJsZSIsInR5cGUiOiJzdGFibGUiLCJ0b2tlbiI6N30iIiIsCiAgICAgICAgICAgICIiInsndHlwZSc6J3N0YWJsZScsJ3Rva2VuJzo3fSIiIiwKICAgICAgICAgICAgIiIie3R5cGU6InN0YWJsZSIsdG9rZW46N30iIiIsCiAgICAgICAgICAgICIiInsidHlwZSI6InN0YWJsZSIsInRva2VuIjo3LH0iIiIsCiAgICAgICAgICAgICIiInsidHlwZSI6InN0YWJsZSIsInRva2VuIjo3fS8vIGlnbm9yZWQiIiIsCiAgICAgICAgICAgIHdpcmUoInN0YWJsZSIpICsgd2lyZSgic3RhYmxlIiksCiAgICAgICAgICAgICJbXSIsICJudWxsIiwgImZhbHNlIiwgIiIsCiAgICAgICAgICAgIHdpcmUoInN0YWJsZSIsICJcImV4dHJhXCI6IiArICJbIi5yZXBlYXQoMTAwMCkgKyAiMCIgKyAiXSIucmVwZWF0KDEwMDApKQogICAgICAgICkuZm9yRWFjaCB7IGFzc2VydE51bGwoaXQudGFrZSgxMjApLCBwYXJzZShpdCkpIH0KICAgICAgICB2YWwgZHVwbGljYXRlUmVjdCA9IHNlbGVjdGlvbigpLnRvU3RyaW5nKCkucmVwbGFjZSgiXCJsZWZ0XCI6LTIuNSIsICJcImxlZnRcIjotMi41LFwibGVmdFwiOjAiKQogICAgICAgIGFzc2VydE51bGwocGFyc2UoZHVwbGljYXRlUmVjdCkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBzZWxlY3Rpb24gZ2VvbWV0cnkgcmVqZWN0cyBub25udW1iZXJzIG5vbmZpbml0ZSBmbG9hdHMgaW52YWxpZCBkaW1lbnNpb25zIGFuZCByZXZlcnNlZCByZWN0YW5nbGVzYCgpIHsKICAgICAgICBsaXN0T2YoIlwiMVwiIiwgInRydWUiLCAibnVsbCIsICIxZTMwOSIsICIxZTEwMCIpLmZvckVhY2ggeyB2YWx1ZSAtPgogICAgICAgICAgICB2YWwgcmF3ID0gc2VsZWN0aW9uKCkudG9TdHJpbmcoKS5yZXBsYWNlKCJcImxlZnRcIjotMi41IiwgIlwibGVmdFwiOiR2YWx1ZSIpCiAgICAgICAgICAgIGFzc2VydE51bGwodmFsdWUsIHBhcnNlKHJhdykpCiAgICAgICAgfQogICAgICAgIGxpc3RPZigiMCIsICItMSIsICIxZS0xMDAwIiwgIjFlLTEwMCIsICIxZTEwMCIsICJcIjQwMFwiIikuZm9yRWFjaCB7IHZhbHVlIC0+CiAgICAgICAgICAgIHZhbCByYXcgPSBzZWxlY3Rpb24oKS50b1N0cmluZygpLnJlcGxhY2UoIlwidmlld3BvcnRXaWR0aFwiOjQwMCIsICJcInZpZXdwb3J0V2lkdGhcIjokdmFsdWUiKQogICAgICAgICAgICBhc3NlcnROdWxsKHZhbHVlLCBwYXJzZShyYXcpKQogICAgICAgIH0KICAgICAgICBsaXN0T2YoIk5hTiIsICJJbmZpbml0eSIsICItSW5maW5pdHkiKS5mb3JFYWNoIHsgdmFsdWUgLT4KICAgICAgICAgICAgYXNzZXJ0TnVsbChwYXJzZShzZWxlY3Rpb24oKS50b1N0cmluZygpLnJlcGxhY2UoIlwibGVmdFwiOi0yLjUiLCAiXCJsZWZ0XCI6JHZhbHVlIikpKQogICAgICAgIH0KICAgICAgICB2YWwgYmFja3dhcmQgPSBzZWxlY3Rpb24oKS5hcHBseSB7IGdldEFzSnNvbkFycmF5KCJyZWN0cyIpWzBdLmFzSnNvbk9iamVjdC5hZGRQcm9wZXJ0eSgicmlnaHQiLCAtMykgfQogICAgICAgIGFzc2VydE51bGwocGFyc2UoYmFja3dhcmQudG9TdHJpbmcoKSkpCiAgICAgICAgdmFsIG92ZXJmbG93V2lkdGggPSBzZWxlY3Rpb24oKS5hcHBseSB7CiAgICAgICAgICAgIGdldEFzSnNvbkFycmF5KCJyZWN0cyIpWzBdLmFzSnNvbk9iamVjdC5hcHBseSB7CiAgICAgICAgICAgICAgICBhZGRQcm9wZXJ0eSgibGVmdCIsIC0zZTM4KTsgYWRkUHJvcGVydHkoInJpZ2h0IiwgM2UzOCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBhc3NlcnROdWxsKHBhcnNlKG92ZXJmbG93V2lkdGgudG9TdHJpbmcoKSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBzZWxlY3Rpb24gcmVjdGFuZ2xlIHNoYXBlIGFuZCBjb3VudCBhcmUgY2hlY2tlZCBiZWZvcmUgbmF0aXZlIGl0ZXJhdGlvbmAoKSB7CiAgICAgICAgdmFsIG9yaWdpbmFsID0gc2VsZWN0aW9uKCkKICAgICAgICBsaXN0T2YoIltdIiwgIm51bGwiLCAiMSIsICJcInJlY3RcIiIsICJ7XCJsZWZ0XCI6MH0iKS5mb3JFYWNoIHsgcmVjdGFuZ2xlIC0+CiAgICAgICAgICAgIHZhbCBwYXlsb2FkID0gb3JpZ2luYWwuZGVlcENvcHkoKQogICAgICAgICAgICBwYXlsb2FkLmFkZCgicmVjdHMiLCBKc29uUGFyc2VyLnBhcnNlU3RyaW5nKCJbJHJlY3RhbmdsZV0iKSkKICAgICAgICAgICAgYXNzZXJ0TnVsbChwYXlsb2FkLnRvU3RyaW5nKCksIHBhcnNlKHBheWxvYWQudG9TdHJpbmcoKSkpCiAgICAgICAgfQogICAgICAgIHZhbCBleHRyYSA9IG9yaWdpbmFsLmRlZXBDb3B5KCkuYXBwbHkgeyBnZXRBc0pzb25BcnJheSgicmVjdHMiKVswXS5hc0pzb25PYmplY3QuYWRkUHJvcGVydHkoImV4ZWN1dGUiLCAiYW55dGhpbmciKSB9CiAgICAgICAgYXNzZXJ0TnVsbChwYXJzZShleHRyYS50b1N0cmluZygpKSkKICAgICAgICB2YWwgYXRMaW1pdCA9IG9yaWdpbmFsLmRlZXBDb3B5KCkuYXBwbHkgewogICAgICAgICAgICB2YWwgcmVjdGFuZ2xlID0gZ2V0QXNKc29uQXJyYXkoInJlY3RzIilbMF0KICAgICAgICAgICAgYWRkKCJyZWN0cyIsIEpzb25BcnJheSgpLmFwcGx5IHsgcmVwZWF0KEVwdWJUZW1wbGF0ZUJyaWRnZVBvbGljeS5NQVhfU0VMRUNUSU9OX1JFQ1RTKSB7IGFkZChyZWN0YW5nbGUuZGVlcENvcHkoKSkgfSB9KQogICAgICAgIH0KICAgICAgICBhc3NlcnROb3ROdWxsKHBhcnNlKGF0TGltaXQudG9TdHJpbmcoKSkpCiAgICAgICAgYXRMaW1pdC5nZXRBc0pzb25BcnJheSgicmVjdHMiKS5hZGQoYXRMaW1pdC5nZXRBc0pzb25BcnJheSgicmVjdHMiKVswXS5kZWVwQ29weSgpKQogICAgICAgIGFzc2VydE51bGwocGFyc2UoYXRMaW1pdC50b1N0cmluZygpKSkKICAgICAgICB2YWwgY2xlYXIgPSBvcmlnaW5hbC5kZWVwQ29weSgpLmFwcGx5IHsgYWRkUHJvcGVydHkoInRleHQiLCAiIik7IGFkZCgicmVjdHMiLCBKc29uQXJyYXkoKSkgfQogICAgICAgIGFzc2VydE5vdE51bGwocGFyc2UoY2xlYXIudG9TdHJpbmcoKSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBtZXNzYWdlIGFuZCBzZWxlY3Rpb24gdGV4dCBidWRnZXRzIHVzZSBVVEYxNiBsZW5ndGhzIHdpdGhvdXQgc2lsZW50bHkgdHJ1bmNhdGluZ2AoKSB7CiAgICAgICAgdmFsIGxpbWl0ID0gRXB1YlRlbXBsYXRlQnJpZGdlUG9saWN5Lk1BWF9SQVdfQ0hBUlMKICAgICAgICB2YWwgc3RhYmxlID0gd2lyZSgic3RhYmxlIikKICAgICAgICBhc3NlcnROb3ROdWxsKHBhcnNlKCIgIi5yZXBlYXQobGltaXQgLSBzdGFibGUubGVuZ3RoKSArIHN0YWJsZSkpCiAgICAgICAgYXNzZXJ0TnVsbChwYXJzZSgiICIucmVwZWF0KGxpbWl0IC0gc3RhYmxlLmxlbmd0aCArIDEpICsgc3RhYmxlKSkKICAgICAgICB2YWwgcGF5bG9hZCA9IHNlbGVjdGlvbigpLmFwcGx5IHsgYWRkUHJvcGVydHkoInRleHQiLCAi8J+MhSIucmVwZWF0KEVwdWJUZW1wbGF0ZUJyaWRnZVBvbGljeS5NQVhfU0VMRUNUSU9OX0NIQVJTIC8gMikpIH0KICAgICAgICBhc3NlcnROb3ROdWxsKHBhcnNlKHBheWxvYWQudG9TdHJpbmcoKSkpCiAgICAgICAgcGF5bG9hZC5hZGRQcm9wZXJ0eSgidGV4dCIsIHBheWxvYWQuZ2V0KCJ0ZXh0IikuYXNTdHJpbmcgKyAieCIpCiAgICAgICAgYXNzZXJ0TnVsbChwYXJzZShwYXlsb2FkLnRvU3RyaW5nKCkpKQogICAgICAgIGFzc2VydE5vdE51bGwocGFyc2Uod2lyZSgiZXJyb3IiLCAiXCJtZXNzYWdlXCI6XCIkeyJ4Ii5yZXBlYXQoMjAwMCl9XCIiKSkpCiAgICAgICAgYXNzZXJ0TnVsbChwYXJzZSh3aXJlKCJlcnJvciIsICJcIm1lc3NhZ2VcIjpcIiR7IngiLnJlcGVhdCgyMDAxKX1cIiIpKSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYHNvdXJjZSBpbWFnZSBldmVudHMgY2Fycnkgb25seSBhbiBleGlzdGluZy1mb3JtYXQgaWQgYW5kIHBvc2l0aXZlIHJlcGxheSBzZXF1ZW5jZWAoKSB7CiAgICAgICAgbGlzdE9mKCIiLCAib3RoZXItMSIsICJpbWFnZS0tMSIsICJqYXZhc2NyaXB0OmFsZXJ0KDEpIiwgImltYWdlLSIgKyAiMSIucmVwZWF0KDU5KSkuZm9yRWFjaCB7IGlkIC0+CiAgICAgICAgICAgIGFzc2VydE51bGwocGFyc2Uod2lyZSgic291cmNlSW1hZ2UiLCAiXCJwYWdlXCI6MCxcInJldmlzaW9uXCI6MCxcImltYWdlSWRcIjpcIiRpZFwiLFwic2VxdWVuY2VcIjoxIikpKQogICAgICAgIH0KICAgICAgICBhc3NlcnROb3ROdWxsKHBhcnNlKHdpcmUoInNvdXJjZUltYWdlIiwgIlwicGFnZVwiOjAsXCJyZXZpc2lvblwiOjAsXCJpbWFnZUlkXCI6XCJpbWFnZS0keyIxIi5yZXBlYXQoNTgpfVwiLFwic2VxdWVuY2VcIjoxIikpKQogICAgICAgIGFzc2VydE51bGwocGFyc2Uod2lyZSgic291cmNlSW1hZ2UiLCAiIiIicGFnZSI6MCwicmV2aXNpb24iOjAsImltYWdlSWQiOiJpbWFnZS0wIiwic2VxdWVuY2UiOjAiIiIpKSkKICAgICAgICBhc3NlcnROdWxsKHBhcnNlKHdpcmUoInNvdXJjZUltYWdlIiwgIiIiInBhZ2UiOjAsInJldmlzaW9uIjowLCJpbWFnZUlkIjoiaW1hZ2UtMCIsInNlcXVlbmNlIjoxLCJjbGljayI6ImphdmEuZXZhbCgneCcpIiIiKSkpCiAgICB9CgogICAgQFRlc3QgZnVuIGBpbWFnZSBhbmQgbGluayBVUkxzIGFkbWl0IG9ubHkgdGhlaXIgaW50ZW5kZWQgc2NoZW1lcyBhbmQgYm91bmRlZCBzdHJpbmdzYCgpIHsKICAgICAgICBmdW4gdXJsKHR5cGU6IFN0cmluZywgdmFsdWU6IFN0cmluZykgPSBKc29uT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICBhZGRQcm9wZXJ0eSgidHlwZSIsIHR5cGUpOyBhZGRQcm9wZXJ0eSgidG9rZW4iLCA3KTsgYWRkUHJvcGVydHkoInVybCIsIHZhbHVlKQogICAgICAgIH0udG9TdHJpbmcoKQogICAgICAgIGxpc3RPZigiaHR0cHM6Ly9leGFtcGxlLm9yZy9yZWFkI3BhZ2UiLCAiSFRUUDovL0VYQU1QTEUuT1JHLyIsICJodHRwczovL1s6OjFdOjQ0My9pbWFnZS5wbmciKS5mb3JFYWNoIHsgdmFsdWUgLT4KICAgICAgICAgICAgYXNzZXJ0Tm90TnVsbCh2YWx1ZSwgcGFyc2UodXJsKCJpbWFnZSIsIHZhbHVlKSkpCiAgICAgICAgICAgIGFzc2VydE5vdE51bGwodmFsdWUsIHBhcnNlKHVybCgibGluayIsIHZhbHVlKSkpCiAgICAgICAgfQogICAgICAgIGFzc2VydE5vdE51bGwocGFyc2UodXJsKCJsaW5rIiwgIiPmraPmlociKSkpCiAgICAgICAgYXNzZXJ0TnVsbChwYXJzZSh1cmwoImltYWdlIiwgIiPmraPmlociKSkpCiAgICAgICAgbGlzdE9mKCJkYXRhOmltYWdlL3BuZztiYXNlNjQsQUE9PSIsICJkYXRhOmltYWdlL3N2Zyt4bWwsJTNDc3ZnJTJGJTNFIiwgImJsb2I6aHR0cHM6Ly9leGFtcGxlLm9yZy9hc3NldC1pZCIsICJibG9iOm51bGwvYXNzZXQtaWQiKS5mb3JFYWNoIHsgdmFsdWUgLT4KICAgICAgICAgICAgYXNzZXJ0Tm90TnVsbCh2YWx1ZSwgcGFyc2UodXJsKCJpbWFnZSIsIHZhbHVlKSkpCiAgICAgICAgICAgIGFzc2VydE51bGwodmFsdWUsIHBhcnNlKHVybCgibGluayIsIHZhbHVlKSkpCiAgICAgICAgfQogICAgICAgIGxpc3RPZigiamF2YXNjcmlwdDphbGVydCgxKSIsICJmaWxlOi8vL3ByaXZhdGUvYm9vayIsICJjb250ZW50Oi8vcHJpdmF0ZS9ib29rIiwgImludGVudDovL29wZW4jSW50ZW50O2VuZCIsCiAgICAgICAgICAgICJkYXRhOnRleHQvaHRtbCwlM0NzY3JpcHQlM0UiLCAiZGF0YTppbWFnZS9wbmcsIiwgImJsb2I6amF2YXNjcmlwdDphbGVydCgxKSIsICJibG9iOmZpbGU6Ly8vcHJpdmF0ZS9pbWFnZSIsICJibG9iOm51bGwvIiwKICAgICAgICAgICAgImh0dHBzOi8vL21pc3NpbmctaG9zdCIsICJodHRwczovL3VzZXJAIiwgImh0dHBzOi8vZXhhbXBsZS5vcmc6OTk5OTkvaW1hZ2UiLCAiL3JlbGF0aXZlIiwgIi8vZXhhbXBsZS5vcmciLCAiIGh0dHBzOi8vZXhhbXBsZS5vcmciLAogICAgICAgICAgICAiaHR0cHM6Ly9leGFtcGxlLm9yZy9cbnNjcmlwdCIsICJodHRwczovL2V4YW1wbGUub3JnL1x1MjAyOHNjcmlwdCIsICJodHRwczovL2V4YW1wbGUub3JnLyIgKyAieCIucmVwZWF0KDgxOTIpKS5mb3JFYWNoIHsgdmFsdWUgLT4KICAgICAgICAgICAgYXNzZXJ0TnVsbCh2YWx1ZS50YWtlKDEyMCksIHBhcnNlKHVybCgiaW1hZ2UiLCB2YWx1ZSkpKQogICAgICAgICAgICBhc3NlcnROdWxsKHZhbHVlLnRha2UoMTIwKSwgcGFyc2UodXJsKCJsaW5rIiwgdmFsdWUpKSkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.template
+
+import com.google.gson.JsonArray
+import com.google.gson.JsonObject
+import com.google.gson.JsonParser
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertNull
+import org.junit.Test
+
+class EpubTemplateBridgePolicyTest {
+    private fun wire(type: String, fields: String = "", token: String = "7"): String =
+        "{\"type\":\"$type\",\"token\":$token${if (fields.isEmpty()) "" else ",$fields"}}"
+
+    private fun parse(raw: String) = EpubTemplateBridgePolicy.parse(raw, 7)
+
+    private fun selection(): JsonObject = JsonParser.parseString(wire("selection",
+        """"text":"选中的🌅正文","rects":[{"left":-2.5,"top":4,"right":60,"bottom":32}],"viewportWidth":400,"viewportHeight":700"""
+    )).asJsonObject
+
+    @Test fun `ordinary selection rejects removed cross page control fields`() {
+        for (name in listOf("controlled", "changed", "start", "end", "request", "gesture", "pageIndex")) {
+            assertNull(parse(selection().apply { addProperty(name, 1) }.toString()))
+        }
+    }
+
+    @Test fun `large ordinary selections remain available without control metadata`() {
+        val value = selection().apply { addProperty("text", "text".repeat(20000)) }
+        assertNotNull(parse(value.toString()))
+    }
+
+    private fun validMessages(): Map<String, String> = linkedMapOf(
+        "stable" to wire("stable"),
+        "error" to wire("error", """"message":"Template failed""""),
+        "metrics" to wire("metrics", """"pageCount":3,"pageIndex":2,"layoutRevision":0"""),
+        "renderState" to wire("renderState", """"visualRevision":0,"layoutPending":true"""),
+        "contentChanged" to wire("contentChanged", """"revision":0"""),
+        "textPosition" to wire("textPosition", """"page":0,"revision":0,"offset":12"""),
+        "selection" to selection().toString(),
+        "sourceImage" to wire("sourceImage", """"page":0,"revision":0,"imageId":"image-12","sequence":1"""),
+        "image" to wire("image", """"url":"https://text-session.epub.local/image/1""""),
+        "link" to wire("link", """"url":"#chapter-title""""),
+        "annotationState" to wire("annotationState", """"visible":true"""),
+        "boundary" to wire("boundary", """"direction":1"""),
+        "embeddedInteraction" to wire("embeddedInteraction", """"interactionId":0,"active":false""")
+    )
+
+    @Test fun `every supported event returns an intact validated flat payload`() {
+        validMessages().forEach { (type, raw) ->
+            val message = parse(raw)
+            assertNotNull(type, message)
+            assertEquals(type, message!!.type)
+            assertEquals(7L, message.token)
+            assertEquals(JsonParser.parseString(raw), message.payload)
+        }
+    }
+
+    @Test fun `stale tokens unknown events and executable extra fields are rejected`() {
+        validMessages().values.forEach { assertNull(EpubTemplateBridgePolicy.parse(it, 8)) }
+        listOf("eval", "execute", "java", "onStable", "Metrics", "").forEach {
+            assertNull(parse(wire(it)))
+        }
+        validMessages().values.forEach { raw ->
+            val payload = JsonParser.parseString(raw).asJsonObject
+            payload.addProperty("script", "java.openUrl('intent://arbitrary')")
+            assertNull(payload.toString(), parse(payload.toString()))
+        }
+    }
+
+    @Test fun `required fields must be present and null is never coerced`() {
+        validMessages().values.forEach { raw ->
+            val original = JsonParser.parseString(raw).asJsonObject
+            original.keySet().forEach { name ->
+                val missing = original.deepCopy().apply { remove(name) }
+                assertNull(missing.toString(), parse(missing.toString()))
+                val nullValue = original.deepCopy().apply { add(name, null) }
+                assertNull(nullValue.toString(), parse(nullValue.toString()))
+            }
+        }
+    }
+
+    @Test fun `numeric strings fractions booleans and unsafe token integers are rejected exactly`() {
+        listOf("\"7\"", "true", "null", "[]", "{}", "7.1", "7.00000000000000000000000001",
+            "-1", "9007199254740992", "1e9999999999").forEach { value ->
+            assertNull(value, parse(wire("stable", token = value)))
+        }
+        assertNotNull(parse(wire("stable", token = "7.000")))
+        assertNotNull(parse(wire("stable", token = "7e0")))
+        val maximum = EpubTemplateBridgePolicy.MAX_SAFE_INTEGER
+        assertNotNull(EpubTemplateBridgePolicy.parse(wire("stable", token = "$maximum"), maximum))
+        assertNull(EpubTemplateBridgePolicy.parse(wire("stable", token = "${maximum + 1}"), maximum + 1))
+        assertNotNull(EpubTemplateBridgePolicy.parse(wire("stable", token = "-1"), -1))
+        assertNotNull(EpubTemplateBridgePolicy.parse(wire("stable", token = "-${maximum}"), -maximum))
+        assertNull(EpubTemplateBridgePolicy.parse(wire("stable", token = "-${maximum + 1}"), -maximum - 1))
+        assertNull(EpubTemplateBridgePolicy.parse(wire("stable", token = "-1.00000000000000000001"), -1))
+        assertNotNull(EpubTemplateBridgePolicy.parse(wire("stable", token = "-1e0"), -1))
+    }
+
+    @Test fun `negative preload events validate without accepting stale or promoted owners`() {
+        for (preloadToken in listOf(-1L, -17L, -EpubTemplateBridgePolicy.MAX_SAFE_INTEGER)) {
+            validMessages().forEach { (type, raw) ->
+                val payload = JsonParser.parseString(raw).asJsonObject.apply {
+                    addProperty("token", preloadToken)
+                }
+                val wire = payload.toString()
+                val accepted = EpubTemplateBridgePolicy.parse(wire, preloadToken)
+                assertNotNull("$type with preload token $preloadToken", accepted)
+                assertEquals(preloadToken, accepted!!.token)
+                assertEquals(payload, accepted.payload)
+                assertNull("$type must not enter another preload", EpubTemplateBridgePolicy.parse(wire, preloadToken + 1))
+                assertNull("$type must not survive promotion", EpubTemplateBridgePolicy.parse(wire, 7))
+                assertNull("$type foreground event must not enter preload", EpubTemplateBridgePolicy.parse(raw, preloadToken))
+            }
+        }
+    }
+
+    @Test fun `native integer fields are bounded before getAsInt can truncate or overflow`() {
+        listOf("-1", "1.5", "1.00000000000000000001", "2147483648", "1e1000", "\"1\"", "true").forEach { value ->
+            assertNull(value, parse(wire("textPosition", "\"page\":$value,\"revision\":0,\"offset\":0")))
+            assertNull(value, parse(wire("textPosition", "\"page\":0,\"revision\":0,\"offset\":$value")))
+        }
+        assertNotNull(parse(wire("textPosition", """"page":2147483647,"revision":9007199254740991,"offset":2147483647""")))
+        assertNull(parse(wire("textPosition", """"page":0,"revision":9007199254740992,"offset":0""")))
+        assertNull(parse(wire("metrics", """"pageCount":0,"pageIndex":0,"layoutRevision":0""")))
+        assertNull(parse(wire("metrics", """"pageCount":2,"pageIndex":2,"layoutRevision":0""")))
+        assertNull(parse(wire("metrics", """"pageCount":2,"pageIndex":-1,"layoutRevision":0""")))
+        assertNotNull(parse(wire("metrics", """"pageCount":2147483647,"pageIndex":2147483646,"layoutRevision":0""")))
+    }
+
+    @Test fun `boolean fields reject string and number coercions`() {
+        listOf("\"true\"", "\"false\"", "1", "0", "null", "[]", "{}").forEach { value ->
+            assertNull(parse(wire("renderState", "\"visualRevision\":0,\"layoutPending\":$value")))
+            assertNull(parse(wire("embeddedInteraction", "\"interactionId\":0,\"active\":$value")))
+            assertNull(parse(wire("annotationState", "\"visible\":$value")))
+        }
+        assertNull(parse(wire("embeddedInteraction", """"interactionId":-1,"active":true""")))
+        assertNotNull(parse(wire("annotationState", """"visible":false""")))
+    }
+
+    @Test fun `scroll boundary accepts only signed unit directions`() {
+        assertNotNull(parse(wire("boundary", """"direction":-1""")))
+        assertNotNull(parse(wire("boundary", """"direction":1""")))
+        listOf("0", "2", "-2", "-1.5", "\"1\"", "true", "null").forEach { value ->
+            assertNull(value, parse(wire("boundary", "\"direction\":$value")))
+        }
+    }
+
+    @Test fun `content revisions reject negative fractional and imprecise values`() {
+        for (value in listOf("-1", "0.5", "9007199254740992", "\"1\"", "true")) {
+            assertNull(parse(wire("contentChanged", "\"revision\":$value")))
+        }
+        assertNotNull(parse(wire("contentChanged", "\"revision\":9007199254740991")))
+    }
+
+    @Test fun `strict JSON rejects duplicate decoded keys comments trailing documents and excessive depth`() {
+        listOf(
+            """{"type":"stable","token":7,"token":7}""",
+            """{"type":"stable","token":7,"\u0074oken":7}""",
+            """{"type":"stable","type":"stable","token":7}""",
+            """{'type':'stable','token':7}""",
+            """{type:"stable",token:7}""",
+            """{"type":"stable","token":7,}""",
+            """{"type":"stable","token":7}// ignored""",
+            wire("stable") + wire("stable"),
+            "[]", "null", "false", "",
+            wire("stable", "\"extra\":" + "[".repeat(1000) + "0" + "]".repeat(1000))
+        ).forEach { assertNull(it.take(120), parse(it)) }
+        val duplicateRect = selection().toString().replace("\"left\":-2.5", "\"left\":-2.5,\"left\":0")
+        assertNull(parse(duplicateRect))
+    }
+
+    @Test fun `selection geometry rejects nonnumbers nonfinite floats invalid dimensions and reversed rectangles`() {
+        listOf("\"1\"", "true", "null", "1e309", "1e100").forEach { value ->
+            val raw = selection().toString().replace("\"left\":-2.5", "\"left\":$value")
+            assertNull(value, parse(raw))
+        }
+        listOf("0", "-1", "1e-1000", "1e-100", "1e100", "\"400\"").forEach { value ->
+            val raw = selection().toString().replace("\"viewportWidth\":400", "\"viewportWidth\":$value")
+            assertNull(value, parse(raw))
+        }
+        listOf("NaN", "Infinity", "-Infinity").forEach { value ->
+            assertNull(parse(selection().toString().replace("\"left\":-2.5", "\"left\":$value")))
+        }
+        val backward = selection().apply { getAsJsonArray("rects")[0].asJsonObject.addProperty("right", -3) }
+        assertNull(parse(backward.toString()))
+        val overflowWidth = selection().apply {
+            getAsJsonArray("rects")[0].asJsonObject.apply {
+                addProperty("left", -3e38); addProperty("right", 3e38)
+            }
+        }
+        assertNull(parse(overflowWidth.toString()))
+    }
+
+    @Test fun `selection rectangle shape and count are checked before native iteration`() {
+        val original = selection()
+        listOf("[]", "null", "1", "\"rect\"", "{\"left\":0}").forEach { rectangle ->
+            val payload = original.deepCopy()
+            payload.add("rects", JsonParser.parseString("[$rectangle]"))
+            assertNull(payload.toString(), parse(payload.toString()))
+        }
+        val extra = original.deepCopy().apply { getAsJsonArray("rects")[0].asJsonObject.addProperty("execute", "anything") }
+        assertNull(parse(extra.toString()))
+        val atLimit = original.deepCopy().apply {
+            val rectangle = getAsJsonArray("rects")[0]
+            add("rects", JsonArray().apply { repeat(EpubTemplateBridgePolicy.MAX_SELECTION_RECTS) { add(rectangle.deepCopy()) } })
+        }
+        assertNotNull(parse(atLimit.toString()))
+        atLimit.getAsJsonArray("rects").add(atLimit.getAsJsonArray("rects")[0].deepCopy())
+        assertNull(parse(atLimit.toString()))
+        val clear = original.deepCopy().apply { addProperty("text", ""); add("rects", JsonArray()) }
+        assertNotNull(parse(clear.toString()))
+    }
+
+    @Test fun `message and selection text budgets use UTF16 lengths without silently truncating`() {
+        val limit = EpubTemplateBridgePolicy.MAX_RAW_CHARS
+        val stable = wire("stable")
+        assertNotNull(parse(" ".repeat(limit - stable.length) + stable))
+        assertNull(parse(" ".repeat(limit - stable.length + 1) + stable))
+        val payload = selection().apply { addProperty("text", "🌅".repeat(EpubTemplateBridgePolicy.MAX_SELECTION_CHARS / 2)) }
+        assertNotNull(parse(payload.toString()))
+        payload.addProperty("text", payload.get("text").asString + "x")
+        assertNull(parse(payload.toString()))
+        assertNotNull(parse(wire("error", "\"message\":\"${"x".repeat(2000)}\"")))
+        assertNull(parse(wire("error", "\"message\":\"${"x".repeat(2001)}\"")))
+    }
+
+    @Test fun `source image events carry only an existing-format id and positive replay sequence`() {
+        listOf("", "other-1", "image--1", "javascript:alert(1)", "image-" + "1".repeat(59)).forEach { id ->
+            assertNull(parse(wire("sourceImage", "\"page\":0,\"revision\":0,\"imageId\":\"$id\",\"sequence\":1")))
+        }
+        assertNotNull(parse(wire("sourceImage", "\"page\":0,\"revision\":0,\"imageId\":\"image-${"1".repeat(58)}\",\"sequence\":1")))
+        assertNull(parse(wire("sourceImage", """"page":0,"revision":0,"imageId":"image-0","sequence":0""")))
+        assertNull(parse(wire("sourceImage", """"page":0,"revision":0,"imageId":"image-0","sequence":1,"click":"java.eval('x')""")))
+    }
+
+    @Test fun `image and link URLs admit only their intended schemes and bounded strings`() {
+        fun url(type: String, value: String) = JsonObject().apply {
+            addProperty("type", type); addProperty("token", 7); addProperty("url", value)
+        }.toString()
+        listOf("https://example.org/read#page", "HTTP://EXAMPLE.ORG/", "https://[::1]:443/image.png").forEach { value ->
+            assertNotNull(value, parse(url("image", value)))
+            assertNotNull(value, parse(url("link", value)))
+        }
+        assertNotNull(parse(url("link", "#正文")))
+        assertNull(parse(url("image", "#正文")))
+        listOf("data:image/png;base64,AA==", "data:image/svg+xml,%3Csvg%2F%3E", "blob:https://example.org/asset-id", "blob:null/asset-id").forEach { value ->
+            assertNotNull(value, parse(url("image", value)))
+            assertNull(value, parse(url("link", value)))
+        }
+        listOf("javascript:alert(1)", "file:///private/book", "content://private/book", "intent://open#Intent;end",
+            "data:text/html,%3Cscript%3E", "data:image/png,", "blob:javascript:alert(1)", "blob:file:///private/image", "blob:null/",
+            "https:///missing-host", "https://user@", "https://example.org:99999/image", "/relative", "//example.org", " https://example.org",
+            "https://example.org/\nscript", "https://example.org/\u2028script", "https://example.org/" + "x".repeat(8192)).forEach { value ->
+            assertNull(value.take(120), parse(url("image", value)))
+            assertNull(value.take(120), parse(url("link", value)))
+        }
+    }
+}

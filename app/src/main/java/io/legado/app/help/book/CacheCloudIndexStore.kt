@@ -1,1 +1,101 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTUQ1VXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZXh0ZXJuYWxGaWxlcwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbk9iamVjdAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRGaWxlCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKaW1wb3J0IGphdmEuaW8uRmlsZQoKZGF0YSBjbGFzcyBDYWNoZUNsb3VkSW5kZXgoCiAgICB2YWwgdmVyc2lvbjogSW50ID0gMSwKICAgIHZhbCBpdGVtczogTGlzdDxDYWNoZUNsb3VkSW5kZXhJdGVtPiA9IGVtcHR5TGlzdCgpCikKCmRhdGEgY2xhc3MgQ2FjaGVDbG91ZEluZGV4SXRlbSgKICAgIHZhbCBjYWNoZUtleTogU3RyaW5nID0gIiIsCiAgICB2YWwgZ3JvdXBLZXk6IFN0cmluZyA9ICIiLAogICAgdmFsIHNvdXJjZUtleTogU3RyaW5nID0gIiIsCiAgICB2YWwgbW9kZTogU3RyaW5nID0gIiIsCiAgICB2YWwgYm9va1VybDogU3RyaW5nID0gIiIsCiAgICB2YWwgb3JpZ2luOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBvcmlnaW5OYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBuYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBhdXRob3I6IFN0cmluZyA9ICIiLAogICAgdmFsIGNvdmVyVXJsOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCBpbnRybzogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgbGF0ZXN0Q2hhcHRlclRpdGxlOiBTdHJpbmc/ID0gbnVsbCwKICAgIHZhbCB0eXBlOiBJbnQgPSAwLAogICAgdmFsIHRvdGFsQ2hhcHRlckNvdW50OiBJbnQgPSAwLAogICAgdmFsIGNhY2hlZENoYXB0ZXJDb3VudDogSW50ID0gMCwKICAgIHZhbCB6aXBGaWxlTmFtZTogU3RyaW5nID0gIiIsCiAgICB2YWwgdXBkYXRlZEF0OiBMb25nID0gMEwKKQoKb2JqZWN0IENhY2hlQ2xvdWRJbmRleFN0b3JlIHsKCiAgICBwcml2YXRlIGNvbnN0IHZhbCBSRU1PVEVfRklMRV9OQU1FID0gImNhY2hlX2luZGV4Lmpzb24iCiAgICBwcml2YXRlIGNvbnN0IHZhbCBMT0NBTF9GSUxFX1BSRUZJWCA9ICJjYWNoZV9pbmRleF9sb2NhbF8iCgogICAgcHJpdmF0ZSB2YWwgcm9vdERpcjogRmlsZQogICAgICAgIGdldCgpID0gYXBwQ3R4LmV4dGVybmFsRmlsZXMuZ2V0RmlsZSgiY2FjaGVQYWNrYWdlcyIpCgogICAgZnVuIHJlbW90ZUZpbGVOYW1lKCk6IFN0cmluZyA9IFJFTU9URV9GSUxFX05BTUUKCiAgICBmdW4gcmVhZExvY2FsKHN0b3JhZ2VLZXk6IFN0cmluZyk6IExpc3Q8Q2FjaGVDbG91ZEluZGV4SXRlbT4gewogICAgICAgIHZhbCBmaWxlID0gbG9jYWxGaWxlKHN0b3JhZ2VLZXkpCiAgICAgICAgaWYgKCFmaWxlLmV4aXN0cygpKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICByZXR1cm4gR1NPTi5mcm9tSnNvbk9iamVjdDxDYWNoZUNsb3VkSW5kZXg+KGZpbGUucmVhZFRleHQoKSkuZ2V0T3JOdWxsKCk/Lml0ZW1zLm9yRW1wdHkoKQogICAgfQoKICAgIGZ1biB3cml0ZUxvY2FsKGl0ZW1zOiBMaXN0PENhY2hlQ2xvdWRJbmRleEl0ZW0+LCBzdG9yYWdlS2V5OiBTdHJpbmcpIHsKICAgICAgICByb290RGlyLm1rZGlycygpCiAgICAgICAgbG9jYWxGaWxlKHN0b3JhZ2VLZXkpLndyaXRlVGV4dCgKICAgICAgICAgICAgR1NPTi50b0pzb24oCiAgICAgICAgICAgICAgICBDYWNoZUNsb3VkSW5kZXgoaXRlbXMgPSBpdGVtcy5zb3J0ZWRCeURlc2NlbmRpbmcgeyBpdC51cGRhdGVkQXQgfSkKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBmdW4gdXBzZXJ0TG9jYWwoaXRlbTogQ2FjaGVDbG91ZEluZGV4SXRlbSwgc3RvcmFnZUtleTogU3RyaW5nKSB7CiAgICAgICAgdmFsIG1lcmdlZCA9IGxpbmtlZE1hcE9mPFN0cmluZywgQ2FjaGVDbG91ZEluZGV4SXRlbT4oKQogICAgICAgIHJlYWRMb2NhbChzdG9yYWdlS2V5KS5mb3JFYWNoIHsgbWVyZ2VkW2l0LmNhY2hlS2V5XSA9IGl0IH0KICAgICAgICB2YWwgY3VycmVudCA9IG1lcmdlZFtpdGVtLmNhY2hlS2V5XQogICAgICAgIGlmIChjdXJyZW50ID09IG51bGwgfHwgaXRlbS51cGRhdGVkQXQgPj0gY3VycmVudC51cGRhdGVkQXQpIHsKICAgICAgICAgICAgbWVyZ2VkW2l0ZW0uY2FjaGVLZXldID0gaXRlbQogICAgICAgIH0KICAgICAgICB3cml0ZUxvY2FsKG1lcmdlZC52YWx1ZXMudG9MaXN0KCksIHN0b3JhZ2VLZXkpCiAgICB9CgogICAgZnVuIHJlbW92ZUxvY2FsKGNhY2hlS2V5OiBTdHJpbmcsIHN0b3JhZ2VLZXk6IFN0cmluZykgewogICAgICAgIHdyaXRlTG9jYWwocmVhZExvY2FsKHN0b3JhZ2VLZXkpLmZpbHRlck5vdCB7IGl0LmNhY2hlS2V5ID09IGNhY2hlS2V5IH0sIHN0b3JhZ2VLZXkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbG9jYWxGaWxlKHN0b3JhZ2VLZXk6IFN0cmluZyk6IEZpbGUgewogICAgICAgIHZhbCBkaWdlc3QgPSBNRDVVdGlscy5tZDVFbmNvZGUoc3RvcmFnZUtleS5pZkJsYW5rIHsgImRlZmF1bHQiIH0pCiAgICAgICAgcmV0dXJuIHJvb3REaXIuZ2V0RmlsZSgiJExPQ0FMX0ZJTEVfUFJFRklYJGRpZ2VzdC5qc29uIikKICAgIH0KfQoKZnVuIEJvb2suY2FjaGVHcm91cEtleShtb2RlOiBTdHJpbmcpOiBTdHJpbmcgewogICAgcmV0dXJuIGxpc3RPZihtb2RlLCBuYW1lLnRyaW0oKSwgZ2V0UmVhbEF1dGhvcigpLnRyaW0oKSkuam9pblRvU3RyaW5nKHNlcGFyYXRvciA9ICJcdTAwMUYiKQp9CgpmdW4gQm9vay5jYWNoZVNvdXJjZUtleSgpOiBTdHJpbmcgewogICAgcmV0dXJuIGxpc3RPZihvcmlnaW4uaWZCbGFuayB7IG9yaWdpbk5hbWUgfSwgYm9va1VybCkuam9pblRvU3RyaW5nKHNlcGFyYXRvciA9ICJcdTAwMUYiKQp9CgpmdW4gQm9vay5jYWNoZVJlbW90ZUtleShtb2RlOiBTdHJpbmcpOiBTdHJpbmcgewogICAgcmV0dXJuIGxpc3RPZihtb2RlLCBjYWNoZVNvdXJjZUtleSgpKS5qb2luVG9TdHJpbmcoc2VwYXJhdG9yID0gIlx1MDAxRiIpCn0KCmZ1biBCb29rLmNhY2hlU291cmNlTmFtZSgpOiBTdHJpbmcgewogICAgcmV0dXJuIHdoZW4gewogICAgICAgIGlzTG9jYWwgLT4gYXBwQ3R4LmdldFN0cmluZyhpby5sZWdhZG8uYXBwLlIuc3RyaW5nLmxvY2FsKQogICAgICAgIG9yaWdpbk5hbWUuaXNOb3RCbGFuaygpIC0+IG9yaWdpbk5hbWUKICAgICAgICBvcmlnaW4uaXNOb3RCbGFuaygpIC0+IG9yaWdpbgogICAgICAgIGVsc2UgLT4gYXBwQ3R4LmdldFN0cmluZyhpby5sZWdhZG8uYXBwLlIuc3RyaW5nLnVua25vd24pCiAgICB9Cn0K
+package io.legado.app.help.book
+
+import io.legado.app.data.entities.Book
+import io.legado.app.utils.GSON
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.externalFiles
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.getFile
+import splitties.init.appCtx
+import java.io.File
+
+data class CacheCloudIndex(
+    val version: Int = 1,
+    val items: List<CacheCloudIndexItem> = emptyList()
+)
+
+data class CacheCloudIndexItem(
+    val cacheKey: String = "",
+    val groupKey: String = "",
+    val sourceKey: String = "",
+    val mode: String = "",
+    val bookUrl: String = "",
+    val origin: String = "",
+    val originName: String = "",
+    val name: String = "",
+    val author: String = "",
+    val coverUrl: String? = null,
+    val intro: String? = null,
+    val latestChapterTitle: String? = null,
+    val type: Int = 0,
+    val totalChapterCount: Int = 0,
+    val cachedChapterCount: Int = 0,
+    val zipFileName: String = "",
+    val updatedAt: Long = 0L
+)
+
+object CacheCloudIndexStore {
+
+    private const val REMOTE_FILE_NAME = "cache_index.json"
+    private const val LOCAL_FILE_PREFIX = "cache_index_local_"
+
+    private val rootDir: File
+        get() = appCtx.externalFiles.getFile("cachePackages")
+
+    fun remoteFileName(): String = REMOTE_FILE_NAME
+
+    fun readLocal(storageKey: String): List<CacheCloudIndexItem> {
+        val file = localFile(storageKey)
+        if (!file.exists()) return emptyList()
+        return GSON.fromJsonObject<CacheCloudIndex>(file.readText()).getOrNull()?.items.orEmpty()
+    }
+
+    fun writeLocal(items: List<CacheCloudIndexItem>, storageKey: String) {
+        rootDir.mkdirs()
+        localFile(storageKey).writeText(
+            GSON.toJson(
+                CacheCloudIndex(items = items.sortedByDescending { it.updatedAt })
+            )
+        )
+    }
+
+    fun upsertLocal(item: CacheCloudIndexItem, storageKey: String) {
+        val merged = linkedMapOf<String, CacheCloudIndexItem>()
+        readLocal(storageKey).forEach { merged[it.cacheKey] = it }
+        val current = merged[item.cacheKey]
+        if (current == null || item.updatedAt >= current.updatedAt) {
+            merged[item.cacheKey] = item
+        }
+        writeLocal(merged.values.toList(), storageKey)
+    }
+
+    fun removeLocal(cacheKey: String, storageKey: String) {
+        writeLocal(readLocal(storageKey).filterNot { it.cacheKey == cacheKey }, storageKey)
+    }
+
+    private fun localFile(storageKey: String): File {
+        val digest = MD5Utils.md5Encode(storageKey.ifBlank { "default" })
+        return rootDir.getFile("$LOCAL_FILE_PREFIX$digest.json")
+    }
+}
+
+fun Book.cacheGroupKey(mode: String): String {
+    return listOf(mode, name.trim(), getRealAuthor().trim()).joinToString(separator = "\u001F")
+}
+
+fun Book.cacheSourceKey(): String {
+    return listOf(origin.ifBlank { originName }, bookUrl).joinToString(separator = "\u001F")
+}
+
+fun Book.cacheRemoteKey(mode: String): String {
+    return listOf(mode, cacheSourceKey()).joinToString(separator = "\u001F")
+}
+
+fun Book.cacheSourceName(): String {
+    return when {
+        isLocal -> appCtx.getString(io.legado.app.R.string.local)
+        originName.isNotBlank() -> originName
+        origin.isNotBlank() -> origin
+        else -> appCtx.getString(io.legado.app.R.string.unknown)
+    }
+}

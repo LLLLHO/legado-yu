@@ -1,1 +1,104 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuc3RvcmFnZQoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuY29tcHJlc3MuU2FmZVppcEV4dHJhY3RvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5jb21wcmVzcy5TYWZlWmlwTGltaXRzCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQppbXBvcnQga290bGluLm1hdGgubWluCgppbnRlcm5hbCBkYXRhIGNsYXNzIEJhY2t1cEFyY2hpdmVQb2xpY3koCiAgICB2YWwgbWF4QXJjaGl2ZUJ5dGVzOiBMb25nID0gOEwgKiAxMDI0TCAqIDEwMjRMICogMTAyNEwsCiAgICB2YWwgbWF4RW50cmllczogSW50ID0gMTAwXzAwMCwKICAgIHZhbCBtYXhFbnRyeUJ5dGVzOiBMb25nID0gNTEyTCAqIDEwMjRMICogMTAyNEwsCiAgICB2YWwgbWF4VG90YWxCeXRlczogTG9uZyA9IDhMICogMTAyNEwgKiAxMDI0TCAqIDEwMjRMLAogICAgdmFsIHJlc2VydmVkRnJlZUJ5dGVzOiBMb25nID0gMjU2TCAqIDEwMjRMICogMTAyNEwsCiAgICB2YWwgbWF4Q29tcHJlc3Npb25SYXRpbzogTG9uZyA9IDEwXzAwMEwKKSB7CiAgICBpbml0IHsKICAgICAgICByZXF1aXJlKG1heEFyY2hpdmVCeXRlcyA+IDBMKQogICAgICAgIHJlcXVpcmUobWF4RW50cmllcyA+IDApCiAgICAgICAgcmVxdWlyZShtYXhFbnRyeUJ5dGVzID4gMEwpCiAgICAgICAgcmVxdWlyZShtYXhUb3RhbEJ5dGVzID4gMEwpCiAgICAgICAgcmVxdWlyZShyZXNlcnZlZEZyZWVCeXRlcyA+PSAwTCkKICAgICAgICByZXF1aXJlKG1heENvbXByZXNzaW9uUmF0aW8gPiAwTCkKICAgIH0KCiAgICBmdW4gbGltaXRzRm9yKHVzYWJsZVNwYWNlOiBMb25nKTogU2FmZVppcExpbWl0cyB7CiAgICAgICAgdmFsIHdyaXRhYmxlQnVkZ2V0ID0gbWluKG1heFRvdGFsQnl0ZXMsIHVzYWJsZVNwYWNlIC0gcmVzZXJ2ZWRGcmVlQnl0ZXMpCiAgICAgICAgcmVxdWlyZSh3cml0YWJsZUJ1ZGdldCA+IDBMKSB7ICJpbnN1ZmZpY2llbnQgc3RvcmFnZSBzcGFjZSBmb3IgYmFja3VwIHJlc3RvcmUiIH0KICAgICAgICByZXR1cm4gU2FmZVppcExpbWl0cygKICAgICAgICAgICAgbWF4RW50cmllcyA9IG1heEVudHJpZXMsCiAgICAgICAgICAgIG1heEVudHJ5Qnl0ZXMgPSBtaW4obWF4RW50cnlCeXRlcywgd3JpdGFibGVCdWRnZXQpLAogICAgICAgICAgICBtYXhUb3RhbEJ5dGVzID0gd3JpdGFibGVCdWRnZXQsCiAgICAgICAgICAgIG1heENvbXByZXNzaW9uUmF0aW8gPSBtYXhDb21wcmVzc2lvblJhdGlvCiAgICAgICAgKQogICAgfQp9CgppbnRlcm5hbCBvYmplY3QgQmFja3VwQXJjaGl2ZUV4dHJhY3RvciB7CgogICAgcHJpdmF0ZSB2YWwgZGVmYXVsdFBvbGljeSA9IEJhY2t1cEFyY2hpdmVQb2xpY3koKQoKICAgIGZ1biBjb3B5VG9UZW1wb3JhcnlGaWxlKAogICAgICAgIGlucHV0OiBJbnB1dFN0cmVhbSwKICAgICAgICB0YXJnZXQ6IEZpbGUsCiAgICAgICAgcG9saWN5OiBCYWNrdXBBcmNoaXZlUG9saWN5ID0gZGVmYXVsdFBvbGljeQogICAgKSB7CiAgICAgICAgdGFyZ2V0LnBhcmVudEZpbGU/LmxldCB7IHBhcmVudCAtPgogICAgICAgICAgICBjaGVjayhwYXJlbnQubWtkaXJzKCkgfHwgcGFyZW50LmlzRGlyZWN0b3J5KSB7ICJ1bmFibGUgdG8gY3JlYXRlIGJhY2t1cCBjYWNoZSBkaXJlY3RvcnkiIH0KICAgICAgICB9CiAgICAgICAgdmFyIGNvcGllZCA9IDBMCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgRmlsZU91dHB1dFN0cmVhbSh0YXJnZXQpLnVzZSB7IG91dHB1dCAtPgogICAgICAgICAgICAgICAgdmFsIGJ1ZmZlciA9IEJ5dGVBcnJheShERUZBVUxUX0JVRkZFUl9TSVpFKQogICAgICAgICAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgY291bnQgPSBpbnB1dC5yZWFkKGJ1ZmZlcikKICAgICAgICAgICAgICAgICAgICBpZiAoY291bnQgPCAwKSBicmVhawogICAgICAgICAgICAgICAgICAgIGlmIChjb3VudCA9PSAwKSBjb250aW51ZQogICAgICAgICAgICAgICAgICAgIGNvcGllZCArPSBjb3VudC50b0xvbmcoKQogICAgICAgICAgICAgICAgICAgIGlmIChjb3BpZWQgPiBwb2xpY3kubWF4QXJjaGl2ZUJ5dGVzKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKCJiYWNrdXAgYXJjaGl2ZSBleGNlZWRzIHRoZSBzYWZldHkgbGltaXQiKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBvdXRwdXQud3JpdGUoYnVmZmVyLCAwLCBjb3VudCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGVycm9yOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgdGFyZ2V0LmRlbGV0ZSgpCiAgICAgICAgICAgIHRocm93IGVycm9yCiAgICAgICAgfQogICAgICAgIHJlcXVpcmUoY29waWVkID4gMEwpIHsgImJhY2t1cCBhcmNoaXZlIGlzIGVtcHR5IiB9CiAgICB9CgogICAgZnVuIGV4dHJhY3QoCiAgICAgICAgemlwRmlsZTogRmlsZSwKICAgICAgICBkZXN0aW5hdGlvbjogRmlsZSwKICAgICAgICBwb2xpY3k6IEJhY2t1cEFyY2hpdmVQb2xpY3kgPSBkZWZhdWx0UG9saWN5LAogICAgICAgIHVzYWJsZVNwYWNlOiBMb25nID0gZGVzdGluYXRpb24ucGFyZW50RmlsZT8udXNhYmxlU3BhY2UgPzogZGVzdGluYXRpb24udXNhYmxlU3BhY2UKICAgICkgewogICAgICAgIHJlcXVpcmUoemlwRmlsZS5pc0ZpbGUgJiYgemlwRmlsZS5sZW5ndGgoKSBpbiAxLi5wb2xpY3kubWF4QXJjaGl2ZUJ5dGVzKSB7CiAgICAgICAgICAgICJiYWNrdXAgYXJjaGl2ZSBpcyBlbXB0eSBvciB0b28gbGFyZ2UiCiAgICAgICAgfQogICAgICAgIHJlc2V0RGVzdGluYXRpb24oZGVzdGluYXRpb24pCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgU2FmZVppcEV4dHJhY3Rvci5leHRyYWN0KAogICAgICAgICAgICAgICAgemlwRmlsZSA9IHppcEZpbGUsCiAgICAgICAgICAgICAgICBkZXN0aW5hdGlvbiA9IGRlc3RpbmF0aW9uLAogICAgICAgICAgICAgICAgbGltaXRzID0gcG9saWN5LmxpbWl0c0Zvcih1c2FibGVTcGFjZSkKICAgICAgICAgICAgKQogICAgICAgIH0gY2F0Y2ggKGVycm9yOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyByZXNldERlc3RpbmF0aW9uKGRlc3RpbmF0aW9uKSB9CiAgICAgICAgICAgIHRocm93IGVycm9yCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlc2V0RGVzdGluYXRpb24oZGVzdGluYXRpb246IEZpbGUpIHsKICAgICAgICBpZiAoZGVzdGluYXRpb24uZXhpc3RzKCkgJiYgIWRlc3RpbmF0aW9uLmRlbGV0ZVJlY3Vyc2l2ZWx5KCkpIHsKICAgICAgICAgICAgdGhyb3cgSU9FeGNlcHRpb24oInVuYWJsZSB0byBjbGVhciBiYWNrdXAgcmVzdG9yZSBkaXJlY3RvcnkiKQogICAgICAgIH0KICAgICAgICBjaGVjayhkZXN0aW5hdGlvbi5ta2RpcnMoKSB8fCBkZXN0aW5hdGlvbi5pc0RpcmVjdG9yeSkgewogICAgICAgICAgICAidW5hYmxlIHRvIGNyZWF0ZSBiYWNrdXAgcmVzdG9yZSBkaXJlY3RvcnkiCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.help.storage
+
+import io.legado.app.utils.compress.SafeZipExtractor
+import io.legado.app.utils.compress.SafeZipLimits
+import java.io.File
+import java.io.FileOutputStream
+import java.io.IOException
+import java.io.InputStream
+import kotlin.math.min
+
+internal data class BackupArchivePolicy(
+    val maxArchiveBytes: Long = 8L * 1024L * 1024L * 1024L,
+    val maxEntries: Int = 100_000,
+    val maxEntryBytes: Long = 512L * 1024L * 1024L,
+    val maxTotalBytes: Long = 8L * 1024L * 1024L * 1024L,
+    val reservedFreeBytes: Long = 256L * 1024L * 1024L,
+    val maxCompressionRatio: Long = 10_000L
+) {
+    init {
+        require(maxArchiveBytes > 0L)
+        require(maxEntries > 0)
+        require(maxEntryBytes > 0L)
+        require(maxTotalBytes > 0L)
+        require(reservedFreeBytes >= 0L)
+        require(maxCompressionRatio > 0L)
+    }
+
+    fun limitsFor(usableSpace: Long): SafeZipLimits {
+        val writableBudget = min(maxTotalBytes, usableSpace - reservedFreeBytes)
+        require(writableBudget > 0L) { "insufficient storage space for backup restore" }
+        return SafeZipLimits(
+            maxEntries = maxEntries,
+            maxEntryBytes = min(maxEntryBytes, writableBudget),
+            maxTotalBytes = writableBudget,
+            maxCompressionRatio = maxCompressionRatio
+        )
+    }
+}
+
+internal object BackupArchiveExtractor {
+
+    private val defaultPolicy = BackupArchivePolicy()
+
+    fun copyToTemporaryFile(
+        input: InputStream,
+        target: File,
+        policy: BackupArchivePolicy = defaultPolicy
+    ) {
+        target.parentFile?.let { parent ->
+            check(parent.mkdirs() || parent.isDirectory) { "unable to create backup cache directory" }
+        }
+        var copied = 0L
+        try {
+            FileOutputStream(target).use { output ->
+                val buffer = ByteArray(DEFAULT_BUFFER_SIZE)
+                while (true) {
+                    val count = input.read(buffer)
+                    if (count < 0) break
+                    if (count == 0) continue
+                    copied += count.toLong()
+                    if (copied > policy.maxArchiveBytes) {
+                        throw IOException("backup archive exceeds the safety limit")
+                    }
+                    output.write(buffer, 0, count)
+                }
+            }
+        } catch (error: Throwable) {
+            target.delete()
+            throw error
+        }
+        require(copied > 0L) { "backup archive is empty" }
+    }
+
+    fun extract(
+        zipFile: File,
+        destination: File,
+        policy: BackupArchivePolicy = defaultPolicy,
+        usableSpace: Long = destination.parentFile?.usableSpace ?: destination.usableSpace
+    ) {
+        require(zipFile.isFile && zipFile.length() in 1..policy.maxArchiveBytes) {
+            "backup archive is empty or too large"
+        }
+        resetDestination(destination)
+        try {
+            SafeZipExtractor.extract(
+                zipFile = zipFile,
+                destination = destination,
+                limits = policy.limitsFor(usableSpace)
+            )
+        } catch (error: Throwable) {
+            runCatching { resetDestination(destination) }
+            throw error
+        }
+    }
+
+    private fun resetDestination(destination: File) {
+        if (destination.exists() && !destination.deleteRecursively()) {
+            throw IOException("unable to clear backup restore directory")
+        }
+        check(destination.mkdirs() || destination.isDirectory) {
+            "unable to create backup restore directory"
+        }
+    }
+}

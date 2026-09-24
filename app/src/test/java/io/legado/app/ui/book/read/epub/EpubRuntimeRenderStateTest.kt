@@ -1,1 +1,147 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlJ1bnRpbWVSZW5kZXJTdGF0ZVRlc3QgewogICAgQFRlc3QKICAgIGZ1biBgaW1hZ2UgY29tcGxldGlvbiBkdXJpbmcgYW5pbWF0aW9uIHJlcXVpcmVzIGEgZnJlc2ggbWVhc3VyZW1lbnQgYmVmb3JlIGNhcHR1cmVgKCkgewogICAgICAgIHZhbCBzdGF0ZSA9IHJlYWR5U3RhdGUoKQogICAgICAgIHZhbCBiZWZvcmVBbmltYXRpb24gPSBzdGF0ZS5zZXF1ZW5jZQogICAgICAgIGFzc2VydFRydWUoc3RhdGUuY2hhbmdlZCg3TCwgMkwsIHRydWUpKQogICAgICAgIGFzc2VydEZhbHNlKHN0YXRlLmNhbkNhcHR1cmUpCiAgICAgICAgYXNzZXJ0VHJ1ZShzdGF0ZS5jaGFuZ2VkKDdMLCAyTCwgZmFsc2UpKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUubmVlZHNNZXRyaWNzKQogICAgICAgIGFzc2VydEZhbHNlKHN0YXRlLm1lYXN1cmVkKDdMLCAxTCwgZmFsc2UsIGJlZm9yZUFuaW1hdGlvbikpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhdGUuY2FuQ2FwdHVyZSkKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLm1lYXN1cmVkKDdMLCAyTCwgZmFsc2UsIHN0YXRlLnNlcXVlbmNlKSkKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLmNhbkNhcHR1cmUpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbGF0ZSBpbWFnZSB1cGRhdGUgaW52YWxpZGF0ZXMgYW4gaW4gZmxpZ2h0IG1lYXN1cmVtZW50IGV2ZW4gd2hlbiBwYWdlIHNpemUgaXMgdW5jaGFuZ2VkYCgpIHsKICAgICAgICB2YWwgc3RhdGUgPSByZWFkeVN0YXRlKCkKICAgICAgICBzdGF0ZS5yZXF1aXJlTWV0cmljcygpCiAgICAgICAgdmFsIGluRmxpZ2h0ID0gc3RhdGUuc2VxdWVuY2UKICAgICAgICBzdGF0ZS5jaGFuZ2VkKDdMLCAyTCwgdHJ1ZSkKICAgICAgICBzdGF0ZS5jaGFuZ2VkKDdMLCAyTCwgZmFsc2UpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhdGUubWVhc3VyZWQoN0wsIDJMLCBmYWxzZSwgaW5GbGlnaHQpKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUubmVlZHNNZXRyaWNzKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUubWVhc3VyZWQoN0wsIDJMLCBmYWxzZSwgc3RhdGUuc2VxdWVuY2UpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG9sZCBjaGFwdGVyIGNhbGxiYWNrcyBjYW5ub3QgdW5sb2NrIGEgcmV1c2VkIFdlYlZpZXdgKCkgewogICAgICAgIHZhbCBzdGF0ZSA9IHJlYWR5U3RhdGUoKQogICAgICAgIHZhbCBvbGRTZXF1ZW5jZSA9IHN0YXRlLnNlcXVlbmNlCiAgICAgICAgc3RhdGUucmVzZXQoOEwpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhdGUuY2hhbmdlZCg3TCwgMzBMLCBmYWxzZSkpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhdGUubWVhc3VyZWQoN0wsIDMwTCwgZmFsc2UsIG9sZFNlcXVlbmNlKSkKICAgICAgICBhc3NlcnRGYWxzZShzdGF0ZS5jYW5DYXB0dXJlKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUuY2hhbmdlZCg4TCwgMEwsIGZhbHNlKSkKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLm1lYXN1cmVkKDhMLCAwTCwgZmFsc2UsIHN0YXRlLnNlcXVlbmNlKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMEwsIHN0YXRlLnZpc3VhbFJldmlzaW9uKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYG9sZGVyIHNldHRsZWQgbm90aWZpY2F0aW9uIGRvZXMgbm90IGVyYXNlIGEgbmV3ZXIgcGVuZGluZyBsYXlvdXRgKCkgewogICAgICAgIHZhbCBzdGF0ZSA9IHJlYWR5U3RhdGUoKQogICAgICAgIHN0YXRlLmNoYW5nZWQoN0wsIDNMLCB0cnVlKQogICAgICAgIGFzc2VydEZhbHNlKHN0YXRlLmNoYW5nZWQoN0wsIDJMLCBmYWxzZSkpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhdGUubWVhc3VyZWQoN0wsIDJMLCBmYWxzZSwgc3RhdGUuc2VxdWVuY2UpKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUubGF5b3V0UGVuZGluZykKICAgICAgICBhc3NlcnRGYWxzZShzdGF0ZS5jYW5DYXB0dXJlKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHNlbGVjdGlvbiBkZWZlcnJlZCBsYXlvdXQgY2Fubm90IGJlY29tZSBhIHJldXNhYmxlIGZyYW1lYCgpIHsKICAgICAgICB2YWwgc3RhdGUgPSByZWFkeVN0YXRlKCkKICAgICAgICBzdGF0ZS5jaGFuZ2VkKDdMLCAyTCwgdHJ1ZSkKICAgICAgICByZXBlYXQoMykgeyBhc3NlcnRGYWxzZShzdGF0ZS5tZWFzdXJlZCg3TCwgMkwsIHRydWUsIHN0YXRlLnNlcXVlbmNlKSkgfQogICAgICAgIGFzc2VydEZhbHNlKHN0YXRlLmNhbkNhcHR1cmUpCiAgICAgICAgc3RhdGUuY2hhbmdlZCg3TCwgMkwsIGZhbHNlKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUubWVhc3VyZWQoN0wsIDJMLCBmYWxzZSwgc3RhdGUuc2VxdWVuY2UpKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUuY2FuQ2FwdHVyZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwaXhlbCBjaGFuZ2UgcmVqZWN0cyBhbiBvbGQgY2FwdHVyZSBkZXNwaXRlIHVuY2hhbmdlZCBwYWdlIGFuZCBsYXlvdXQgcmV2aXNpb25gKCkgewogICAgICAgIHZhbCByZWxlYXNlZCA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIGNhY2hlID0gRXB1YkNvbW1pdHRlZFBhZ2VTbmFwc2hvdENhY2hlPFN0cmluZz4ocmVsZWFzZWQ6OmFkZCkKICAgICAgICB2YWwgb2xkID0gRXB1YkNvbW1pdHRlZFBhZ2VTbmFwc2hvdEtleSg3TCwgN0wsIDEsIDAsIDMsIDRMLCA0MDAsIDcwMCwgdmlzdWFsUmV2aXNpb24gPSAxTCkKICAgICAgICB2YWwgbGF0ZXN0ID0gb2xkLmNvcHkodmlzdWFsUmV2aXNpb24gPSAyTCkKICAgICAgICB2YWwgb2xkQ2FwdHVyZSA9IGNhY2hlLmJlZ2luKG9sZCkKICAgICAgICBhc3NlcnRGYWxzZShjYWNoZS5jb21wbGV0ZShvbGRDYXB0dXJlLCBsYXRlc3QsICJvbGQtaW1hZ2UiKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJvbGQtaW1hZ2UiKSwgcmVsZWFzZWQpCiAgICAgICAgYXNzZXJ0TnVsbChjYWNoZS5wZWVrKGxhdGVzdCkpCiAgICAgICAgdmFsIG5ld0NhcHR1cmUgPSBjYWNoZS5iZWdpbihsYXRlc3QpCiAgICAgICAgYXNzZXJ0VHJ1ZShjYWNoZS5jb21wbGV0ZShuZXdDYXB0dXJlLCBsYXRlc3QsICJsb2FkZWQtaW1hZ2UiKSkKICAgICAgICBhc3NlcnROdWxsKGNhY2hlLnBlZWsob2xkKSkKICAgICAgICBhc3NlcnRFcXVhbHMoImxvYWRlZC1pbWFnZSIsIGNhY2hlLnBlZWsobGF0ZXN0KSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBtYW55IGR1cGxpY2F0ZSByZXF1ZXN0cyBjb2FsZXNjZSB3aXRob3V0IGludmFsaWRhdGluZyB0aGVpciBvd24gbWVhc3VyZW1lbnRgKCkgewogICAgICAgIHZhbCBzdGF0ZSA9IHJlYWR5U3RhdGUoKQogICAgICAgIHN0YXRlLnJlcXVpcmVNZXRyaWNzKCkKICAgICAgICB2YWwgc2VxdWVuY2UgPSBzdGF0ZS5zZXF1ZW5jZQogICAgICAgIHJlcGVhdCg1MCkgeyBzdGF0ZS5yZXF1aXJlTWV0cmljcygpIH0KICAgICAgICBhc3NlcnRFcXVhbHMoc2VxdWVuY2UsIHN0YXRlLnNlcXVlbmNlKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUubWVhc3VyZWQoN0wsIDFMLCBmYWxzZSwgc2VxdWVuY2UpKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUuY2FuQ2FwdHVyZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwZW5kaW5nIGJyaWRnZSBub3RpZmljYXRpb24gY2Fubm90IHJlb3BlbiBhIHJldmlzaW9uIGFscmVhZHkgbWVhc3VyZWQgYXMgc2V0dGxlZGAoKSB7CiAgICAgICAgdmFsIHN0YXRlID0gcmVhZHlTdGF0ZSgpCiAgICAgICAgYXNzZXJ0VHJ1ZShzdGF0ZS5tZWFzdXJlZCg3TCwgMkwsIGZhbHNlLCBzdGF0ZS5zZXF1ZW5jZSkpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhdGUuY2hhbmdlZCg3TCwgMkwsIHRydWUpKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUuY2FuQ2FwdHVyZSkKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLmNoYW5nZWQoN0wsIDNMLCB0cnVlKSkKICAgICAgICBhc3NlcnRGYWxzZShzdGF0ZS5jYW5DYXB0dXJlKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHNldHRsZWQgcmV2aXNpb24gZmVuY2UgaXMgbG9jYWwgdG8gaXRzIGRvY3VtZW50IHRva2VuYCgpIHsKICAgICAgICB2YWwgc3RhdGUgPSByZWFkeVN0YXRlKCkKICAgICAgICBzdGF0ZS5yZXNldCg4TCkKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLmNoYW5nZWQoOEwsIDBMLCB0cnVlKSkKICAgICAgICBhc3NlcnRGYWxzZShzdGF0ZS5jYW5DYXB0dXJlKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUuY2hhbmdlZCg4TCwgMEwsIGZhbHNlKSkKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLm1lYXN1cmVkKDhMLCAwTCwgZmFsc2UsIHN0YXRlLnNlcXVlbmNlKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzZXR0bGVkIHF1ZXJ5IGNvbXBsZXRlcyB0aGUgY3VycmVudCBwZW5kaW5nIHJldmlzaW9uIGJlZm9yZSBpdHMgYnJpZGdlIHJlcGx5YCgpIHsKICAgICAgICB2YWwgc3RhdGUgPSByZWFkeVN0YXRlKCkKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLmNoYW5nZWQoN0wsIDJMLCB0cnVlKSkKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLm1lYXN1cmVkKDdMLCAyTCwgZmFsc2UsIHN0YXRlLnNlcXVlbmNlKSkKICAgICAgICBhc3NlcnRUcnVlKHN0YXRlLmNhbkNhcHR1cmUpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhdGUuY2hhbmdlZCg3TCwgMkwsIGZhbHNlKSkKICAgICAgICBhc3NlcnRGYWxzZShzdGF0ZS5jaGFuZ2VkKDdMLCAyTCwgdHJ1ZSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgdGVtcGxhdGUgcGFnZSBwcmVzZW50YXRpb24gcHJlc2VydmVzIGNvbnRlbnQgaWRlbnRpdHkgd2hpbGUgcmVhbCBlZGl0cyBpbnZhbGlkYXRlIGl0YCgpIHsKICAgICAgICB2YWwgc3RhdGUgPSByZWFkeVN0YXRlKCkKICAgICAgICBhc3NlcnRGYWxzZShzdGF0ZS5jb250ZW50Q2hhbmdlZCg3TCwgM0wpKQogICAgICAgIHN0YXRlLmNoYW5nZWQoN0wsIDJMLCB0cnVlKQogICAgICAgIGFzc2VydEZhbHNlKHN0YXRlLmNvbnRlbnRDaGFuZ2VkKDdMLCAzTCkpCiAgICAgICAgYXNzZXJ0VHJ1ZShzdGF0ZS5jb250ZW50Q2hhbmdlZCg3TCwgNEwpKQogICAgICAgIGFzc2VydEZhbHNlKHN0YXRlLmNvbnRlbnRDaGFuZ2VkKDdMLCAzTCkpCiAgICAgICAgYXNzZXJ0RmFsc2Uoc3RhdGUuY29udGVudENoYW5nZWQoNkwsIDVMKSkKICAgICAgICBhc3NlcnRFcXVhbHMoNEwsIHN0YXRlLmNvbnRlbnRSZXZpc2lvbikKICAgICAgICBzdGF0ZS5yZXNldCg4TCkKICAgICAgICBhc3NlcnRGYWxzZShzdGF0ZS5jb250ZW50Q2hhbmdlZCg4TCwgMEwpKQogICAgICAgIGFzc2VydFRydWUoc3RhdGUuY29udGVudENoYW5nZWQoOEwsIDFMKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkeVN0YXRlKCkgPSBFcHViUnVudGltZVJlbmRlclN0YXRlKCkuYXBwbHkgewogICAgICAgIHJlc2V0KDdMKQogICAgICAgIGNoYW5nZWQoN0wsIDFMLCBmYWxzZSkKICAgICAgICBjaGVjayhtZWFzdXJlZCg3TCwgMUwsIGZhbHNlLCBzZXF1ZW5jZSkpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubRuntimeRenderStateTest {
+    @Test
+    fun `image completion during animation requires a fresh measurement before capture`() {
+        val state = readyState()
+        val beforeAnimation = state.sequence
+        assertTrue(state.changed(7L, 2L, true))
+        assertFalse(state.canCapture)
+        assertTrue(state.changed(7L, 2L, false))
+        assertTrue(state.needsMetrics)
+        assertFalse(state.measured(7L, 1L, false, beforeAnimation))
+        assertFalse(state.canCapture)
+        assertTrue(state.measured(7L, 2L, false, state.sequence))
+        assertTrue(state.canCapture)
+    }
+
+    @Test
+    fun `late image update invalidates an in flight measurement even when page size is unchanged`() {
+        val state = readyState()
+        state.requireMetrics()
+        val inFlight = state.sequence
+        state.changed(7L, 2L, true)
+        state.changed(7L, 2L, false)
+        assertFalse(state.measured(7L, 2L, false, inFlight))
+        assertTrue(state.needsMetrics)
+        assertTrue(state.measured(7L, 2L, false, state.sequence))
+    }
+
+    @Test
+    fun `old chapter callbacks cannot unlock a reused WebView`() {
+        val state = readyState()
+        val oldSequence = state.sequence
+        state.reset(8L)
+        assertFalse(state.changed(7L, 30L, false))
+        assertFalse(state.measured(7L, 30L, false, oldSequence))
+        assertFalse(state.canCapture)
+        assertTrue(state.changed(8L, 0L, false))
+        assertTrue(state.measured(8L, 0L, false, state.sequence))
+        assertEquals(0L, state.visualRevision)
+    }
+
+    @Test
+    fun `older settled notification does not erase a newer pending layout`() {
+        val state = readyState()
+        state.changed(7L, 3L, true)
+        assertFalse(state.changed(7L, 2L, false))
+        assertFalse(state.measured(7L, 2L, false, state.sequence))
+        assertTrue(state.layoutPending)
+        assertFalse(state.canCapture)
+    }
+
+    @Test
+    fun `selection deferred layout cannot become a reusable frame`() {
+        val state = readyState()
+        state.changed(7L, 2L, true)
+        repeat(3) { assertFalse(state.measured(7L, 2L, true, state.sequence)) }
+        assertFalse(state.canCapture)
+        state.changed(7L, 2L, false)
+        assertTrue(state.measured(7L, 2L, false, state.sequence))
+        assertTrue(state.canCapture)
+    }
+
+    @Test
+    fun `pixel change rejects an old capture despite unchanged page and layout revision`() {
+        val released = mutableListOf<String>()
+        val cache = EpubCommittedPageSnapshotCache<String>(released::add)
+        val old = EpubCommittedPageSnapshotKey(7L, 7L, 1, 0, 3, 4L, 400, 700, visualRevision = 1L)
+        val latest = old.copy(visualRevision = 2L)
+        val oldCapture = cache.begin(old)
+        assertFalse(cache.complete(oldCapture, latest, "old-image"))
+        assertEquals(listOf("old-image"), released)
+        assertNull(cache.peek(latest))
+        val newCapture = cache.begin(latest)
+        assertTrue(cache.complete(newCapture, latest, "loaded-image"))
+        assertNull(cache.peek(old))
+        assertEquals("loaded-image", cache.peek(latest))
+    }
+
+    @Test
+    fun `many duplicate requests coalesce without invalidating their own measurement`() {
+        val state = readyState()
+        state.requireMetrics()
+        val sequence = state.sequence
+        repeat(50) { state.requireMetrics() }
+        assertEquals(sequence, state.sequence)
+        assertTrue(state.measured(7L, 1L, false, sequence))
+        assertTrue(state.canCapture)
+    }
+
+    @Test
+    fun `pending bridge notification cannot reopen a revision already measured as settled`() {
+        val state = readyState()
+        assertTrue(state.measured(7L, 2L, false, state.sequence))
+        assertFalse(state.changed(7L, 2L, true))
+        assertTrue(state.canCapture)
+        assertTrue(state.changed(7L, 3L, true))
+        assertFalse(state.canCapture)
+    }
+
+    @Test
+    fun `settled revision fence is local to its document token`() {
+        val state = readyState()
+        state.reset(8L)
+        assertTrue(state.changed(8L, 0L, true))
+        assertFalse(state.canCapture)
+        assertTrue(state.changed(8L, 0L, false))
+        assertTrue(state.measured(8L, 0L, false, state.sequence))
+    }
+
+    @Test
+    fun `settled query completes the current pending revision before its bridge reply`() {
+        val state = readyState()
+        assertTrue(state.changed(7L, 2L, true))
+        assertTrue(state.measured(7L, 2L, false, state.sequence))
+        assertTrue(state.canCapture)
+        assertFalse(state.changed(7L, 2L, false))
+        assertFalse(state.changed(7L, 2L, true))
+    }
+
+    @Test
+    fun `template page presentation preserves content identity while real edits invalidate it`() {
+        val state = readyState()
+        assertFalse(state.contentChanged(7L, 3L))
+        state.changed(7L, 2L, true)
+        assertFalse(state.contentChanged(7L, 3L))
+        assertTrue(state.contentChanged(7L, 4L))
+        assertFalse(state.contentChanged(7L, 3L))
+        assertFalse(state.contentChanged(6L, 5L))
+        assertEquals(4L, state.contentRevision)
+        state.reset(8L)
+        assertFalse(state.contentChanged(8L, 0L))
+        assertTrue(state.contentChanged(8L, 1L))
+    }
+
+    private fun readyState() = EpubRuntimeRenderState().apply {
+        reset(7L)
+        changed(7L, 1L, false)
+        check(measured(7L, 1L, false, sequence))
+    }
+}

@@ -1,1 +1,138 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suYXVkaW8KCmltcG9ydCBhbmRyb2lkLmFwcC5BcHBsaWNhdGlvbgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLk11dGFibGVMaXZlRGF0YQppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVZpZXdNb2RlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQm9va1R5cGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuRXZlbnRCdXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rQ2hhcHRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLkJvb2tIZWxwCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5nZXRCb29rU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5yZW1vdmVUeXBlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5zaW11bGF0ZWRUb3RhbENoYXB0ZXJOdW0KaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuQXVkaW9QbGF5CmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmluaGVyaXROb3RTaGVsZlN0YXRlRnJvbQppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5yZXNvbHZlU3RvcmVkQm9va3NoZWxmU3RhdGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwud2ViQm9vay5XZWJCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnBvc3RFdmVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKCmNsYXNzIEF1ZGlvUGxheVZpZXdNb2RlbChhcHBsaWNhdGlvbjogQXBwbGljYXRpb24pIDogQmFzZVZpZXdNb2RlbChhcHBsaWNhdGlvbikgewogICAgdmFsIHRpdGxlRGF0YSA9IE11dGFibGVMaXZlRGF0YTxTdHJpbmc+KCkKICAgIHZhbCBjb3ZlckRhdGEgPSBNdXRhYmxlTGl2ZURhdGE8U3RyaW5nPigpCiAgICB2YWwgY3VzdG9tQnRuTGlzdERhdGEgPSBNdXRhYmxlTGl2ZURhdGE8Qm9vbGVhbj4oKQoKICAgIGZ1biBpbml0RGF0YShpbnRlbnQ6IEludGVudCwgc3VjY2VzczogKCgpIC0+IFVuaXQpKSA9IEF1ZGlvUGxheS5hcHBseSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIHZhbCBib29rVXJsID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKCJib29rVXJsIikgPzogYm9vaz8uYm9va1VybCA/OiByZXR1cm5AZXhlY3V0ZQogICAgICAgICAgICB2YWwgc3RvcmVkQm9vayA9IGFwcERiLmJvb2tEYW8uZ2V0Qm9vayhib29rVXJsKQogICAgICAgICAgICB2YWwgdGFyZ2V0Qm9vayA9IHN0b3JlZEJvb2sgPzogcnVuIHsKICAgICAgICAgICAgICAgIGJvb2s/LmFsc28geyBhcHBEYi5ib29rRGFvLmluc2VydChpdCkgfSA/OiByZXR1cm5AZXhlY3V0ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIGluQm9va3NoZWxmID0gcmVzb2x2ZVN0b3JlZEJvb2tzaGVsZlN0YXRlKHN0b3JlZEJvb2spCiAgICAgICAgICAgIGluaXRCb29rKHRhcmdldEJvb2spCiAgICAgICAgfS5vblN1Y2Nlc3MgewogICAgICAgICAgICBzdWNjZXNzLmludm9rZSgpCiAgICAgICAgfS5vbkZpbmFsbHkgewogICAgICAgICAgICBzYXZlUmVhZCh0cnVlKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGluaXRCb29rKGJvb2s6IEJvb2spIHsKICAgICAgICB2YWwgaXNTYW1lQm9vayA9IEF1ZGlvUGxheS5ib29rPy5ib29rVXJsID09IGJvb2suYm9va1VybAogICAgICAgIGlmIChpc1NhbWVCb29rKSB7CiAgICAgICAgICAgIEF1ZGlvUGxheS51cERhdGEoYm9vaykKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBBdWRpb1BsYXkucmVzZXREYXRhKGJvb2spCiAgICAgICAgfQogICAgICAgIGN1c3RvbUJ0bkxpc3REYXRhLnBvc3RWYWx1ZShBdWRpb1BsYXkuYm9va1NvdXJjZT8uY3VzdG9tQnV0dG9uID09IHRydWUpCiAgICAgICAgdGl0bGVEYXRhLnBvc3RWYWx1ZShib29rLm5hbWUpCiAgICAgICAgY292ZXJEYXRhLnBvc3RWYWx1ZShib29rLmdldERpc3BsYXlDb3ZlcigpKQogICAgICAgIGlmIChib29rLnRvY1VybC5pc0VtcHR5KCkgJiYgIWxvYWRCb29rSW5mbyhib29rKSkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgaWYgKEF1ZGlvUGxheS5jaGFwdGVyU2l6ZSA9PSAwICYmICFsb2FkQ2hhcHRlckxpc3QoYm9vaykpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gbG9hZEJvb2tJbmZvKGJvb2s6IEJvb2spOiBCb29sZWFuIHsKICAgICAgICB2YWwgYm9va1NvdXJjZSA9IEF1ZGlvUGxheS5ib29rU291cmNlID86IHJldHVybiB0cnVlCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgV2ViQm9vay5nZXRCb29rSW5mb0F3YWl0KGJvb2tTb3VyY2UsIGJvb2spCiAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIEFwcExvZy5wdXQoIuivpuaDhemhteWHuumUmTogJHtlLmxvY2FsaXplZE1lc3NhZ2V9IiwgZSwgdHJ1ZSkKICAgICAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gbG9hZENoYXB0ZXJMaXN0KGJvb2s6IEJvb2spOiBCb29sZWFuIHsKICAgICAgICB2YWwgYm9va1NvdXJjZSA9IEF1ZGlvUGxheS5ib29rU291cmNlID86IHJldHVybiB0cnVlCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIG9sZEJvb2sgPSBib29rLmNvcHkoKQogICAgICAgICAgICB2YWwgY0xpc3QgPSBXZWJCb29rLmdldENoYXB0ZXJMaXN0QXdhaXQoYm9va1NvdXJjZSwgYm9vaykuZ2V0T3JUaHJvdygpCiAgICAgICAgICAgIHZhbCBvbGRDaGFwdGVyTGlzdCA9IGFwcERiLmJvb2tDaGFwdGVyRGFvLmdldENoYXB0ZXJMaXN0KG9sZEJvb2suYm9va1VybCkKICAgICAgICAgICAgQm9va0hlbHAucmVtYXBDb250ZW50Q2FjaGUob2xkQm9vaywgb2xkQ2hhcHRlckxpc3QsIGNMaXN0KQogICAgICAgICAgICBpZiAob2xkQm9vay5ib29rVXJsID09IGJvb2suYm9va1VybCkgewogICAgICAgICAgICAgICAgYXBwRGIuYm9va0Rhby51cGRhdGUoYm9vaykKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGFwcERiLmJvb2tEYW8ucmVwbGFjZShvbGRCb29rLCBib29rKQogICAgICAgICAgICAgICAgQm9va0hlbHAudXBkYXRlQ2FjaGVGb2xkZXIob2xkQm9vaywgYm9vaykKICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBEYi5ib29rQ2hhcHRlckRhby5kZWxCeUJvb2sob2xkQm9vay5ib29rVXJsKQogICAgICAgICAgICBhcHBEYi5ib29rQ2hhcHRlckRhby5pbnNlcnQoKmNMaXN0LnRvVHlwZWRBcnJheSgpKQogICAgICAgICAgICBBdWRpb1BsYXkuY2hhcHRlclNpemUgPSBjTGlzdC5zaXplCiAgICAgICAgICAgIEF1ZGlvUGxheS5zaW11bGF0ZWRDaGFwdGVyU2l6ZSA9IGJvb2suc2ltdWxhdGVkVG90YWxDaGFwdGVyTnVtKCkKICAgICAgICAgICAgQXVkaW9QbGF5LnVwRHVyQ2hhcHRlcigpCiAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgfSBjYXRjaCAoXzogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGNvbnRleHQudG9hc3RPblVpKFIuc3RyaW5nLmVycm9yX2xvYWRfdG9jKQogICAgICAgICAgICByZXR1cm4gZmFsc2UKICAgICAgICB9CiAgICB9CgogICAgZnVuIHVwU291cmNlKCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICB2YWwgYm9vayA9IEF1ZGlvUGxheS5ib29rID86IHJldHVybkBleGVjdXRlCiAgICAgICAgICAgIEF1ZGlvUGxheS5ib29rU291cmNlID0gYm9vay5nZXRCb29rU291cmNlKCk/LmFsc297CiAgICAgICAgICAgICAgICBjdXN0b21CdG5MaXN0RGF0YS5wb3N0VmFsdWUoaXQuY3VzdG9tQnV0dG9uKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBjaGFuZ2VUbyhzb3VyY2U6IEJvb2tTb3VyY2UsIGJvb2s6IEJvb2ssIHRvYzogTGlzdDxCb29rQ2hhcHRlcj4pIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIG9sZEJvb2sgPSBBdWRpb1BsYXkuYm9vawogICAgICAgICAgICBvbGRCb29rPy5taWdyYXRlVG8oYm9vaywgdG9jKQogICAgICAgICAgICBib29rLmluaGVyaXROb3RTaGVsZlN0YXRlRnJvbShvbGRCb29rKQogICAgICAgICAgICBib29rLnJlbW92ZVR5cGUoQm9va1R5cGUudXBkYXRlRXJyb3IpCiAgICAgICAgICAgIG9sZEJvb2s/LmRlbGV0ZSgpCiAgICAgICAgICAgIGFwcERiLmJvb2tEYW8uaW5zZXJ0KGJvb2spCiAgICAgICAgICAgIEF1ZGlvUGxheS5ib29rID0gYm9vawogICAgICAgICAgICBBdWRpb1BsYXkuYm9va1NvdXJjZSA9IHNvdXJjZQogICAgICAgICAgICBhcHBEYi5ib29rQ2hhcHRlckRhby5pbnNlcnQoKnRvYy50b1R5cGVkQXJyYXkoKSkKICAgICAgICAgICAgQXVkaW9QbGF5LnVwRHVyQ2hhcHRlcigpCiAgICAgICAgfS5vbkZpbmFsbHkgewogICAgICAgICAgICBwb3N0RXZlbnQoRXZlbnRCdXMuU09VUkNFX0NIQU5HRUQsIGJvb2suYm9va1VybCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlbW92ZUZyb21Cb29rc2hlbGYoc3VjY2VzczogKCgpIC0+IFVuaXQpPykgewogICAgICAgIHZhbCBib29rVXJsID0gQXVkaW9QbGF5LmJvb2s/LmJvb2tVcmwKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgYm9va1VybD8ubGV0KGFwcERiLmJvb2tEYW86OmRlbGV0ZUlmTm90U2hlbGYpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgQXBwTG9nLnB1dCgi5Yig6Zmk5Li05pe26Z+z6aKR5Lmm5aSx6LSlOiBib29rVXJsPSRib29rVXJsIiwgaXQpCiAgICAgICAgfS5vbkZpbmFsbHkgewogICAgICAgICAgICBzdWNjZXNzPy5pbnZva2UoKQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.ui.book.audio
+
+import android.app.Application
+import android.content.Intent
+import androidx.lifecycle.MutableLiveData
+import io.legado.app.R
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.BookType
+import io.legado.app.constant.EventBus
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.data.entities.BookSource
+import io.legado.app.help.book.BookHelp
+import io.legado.app.help.book.getBookSource
+import io.legado.app.help.book.removeType
+import io.legado.app.help.book.simulatedTotalChapterNum
+import io.legado.app.model.AudioPlay
+import io.legado.app.model.inheritNotShelfStateFrom
+import io.legado.app.model.resolveStoredBookshelfState
+import io.legado.app.model.webBook.WebBook
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.toastOnUi
+
+class AudioPlayViewModel(application: Application) : BaseViewModel(application) {
+    val titleData = MutableLiveData<String>()
+    val coverData = MutableLiveData<String>()
+    val customBtnListData = MutableLiveData<Boolean>()
+
+    fun initData(intent: Intent, success: (() -> Unit)) = AudioPlay.apply {
+        execute {
+            val bookUrl = intent.getStringExtra("bookUrl") ?: book?.bookUrl ?: return@execute
+            val storedBook = appDb.bookDao.getBook(bookUrl)
+            val targetBook = storedBook ?: run {
+                book?.also { appDb.bookDao.insert(it) } ?: return@execute
+            }
+            inBookshelf = resolveStoredBookshelfState(storedBook)
+            initBook(targetBook)
+        }.onSuccess {
+            success.invoke()
+        }.onFinally {
+            saveRead(true)
+        }
+    }
+
+    private suspend fun initBook(book: Book) {
+        val isSameBook = AudioPlay.book?.bookUrl == book.bookUrl
+        if (isSameBook) {
+            AudioPlay.upData(book)
+        } else {
+            AudioPlay.resetData(book)
+        }
+        customBtnListData.postValue(AudioPlay.bookSource?.customButton == true)
+        titleData.postValue(book.name)
+        coverData.postValue(book.getDisplayCover())
+        if (book.tocUrl.isEmpty() && !loadBookInfo(book)) {
+            return
+        }
+        if (AudioPlay.chapterSize == 0 && !loadChapterList(book)) {
+            return
+        }
+    }
+
+    private suspend fun loadBookInfo(book: Book): Boolean {
+        val bookSource = AudioPlay.bookSource ?: return true
+        try {
+            WebBook.getBookInfoAwait(bookSource, book)
+            return true
+        } catch (e: Exception) {
+            AppLog.put("详情页出错: ${e.localizedMessage}", e, true)
+            return false
+        }
+    }
+
+    private suspend fun loadChapterList(book: Book): Boolean {
+        val bookSource = AudioPlay.bookSource ?: return true
+        try {
+            val oldBook = book.copy()
+            val cList = WebBook.getChapterListAwait(bookSource, book).getOrThrow()
+            val oldChapterList = appDb.bookChapterDao.getChapterList(oldBook.bookUrl)
+            BookHelp.remapContentCache(oldBook, oldChapterList, cList)
+            if (oldBook.bookUrl == book.bookUrl) {
+                appDb.bookDao.update(book)
+            } else {
+                appDb.bookDao.replace(oldBook, book)
+                BookHelp.updateCacheFolder(oldBook, book)
+            }
+            appDb.bookChapterDao.delByBook(oldBook.bookUrl)
+            appDb.bookChapterDao.insert(*cList.toTypedArray())
+            AudioPlay.chapterSize = cList.size
+            AudioPlay.simulatedChapterSize = book.simulatedTotalChapterNum()
+            AudioPlay.upDurChapter()
+            return true
+        } catch (_: Exception) {
+            context.toastOnUi(R.string.error_load_toc)
+            return false
+        }
+    }
+
+    fun upSource() {
+        execute {
+            val book = AudioPlay.book ?: return@execute
+            AudioPlay.bookSource = book.getBookSource()?.also{
+                customBtnListData.postValue(it.customButton)
+            }
+        }
+    }
+
+    fun changeTo(source: BookSource, book: Book, toc: List<BookChapter>) {
+        execute {
+            val oldBook = AudioPlay.book
+            oldBook?.migrateTo(book, toc)
+            book.inheritNotShelfStateFrom(oldBook)
+            book.removeType(BookType.updateError)
+            oldBook?.delete()
+            appDb.bookDao.insert(book)
+            AudioPlay.book = book
+            AudioPlay.bookSource = source
+            appDb.bookChapterDao.insert(*toc.toTypedArray())
+            AudioPlay.upDurChapter()
+        }.onFinally {
+            postEvent(EventBus.SOURCE_CHANGED, book.bookUrl)
+        }
+    }
+
+    fun removeFromBookshelf(success: (() -> Unit)?) {
+        val bookUrl = AudioPlay.book?.bookUrl
+        execute {
+            bookUrl?.let(appDb.bookDao::deleteIfNotShelf)
+        }.onError {
+            AppLog.put("删除临时音频书失败: bookUrl=$bookUrl", it)
+        }.onFinally {
+            success?.invoke()
+        }
+    }
+
+}

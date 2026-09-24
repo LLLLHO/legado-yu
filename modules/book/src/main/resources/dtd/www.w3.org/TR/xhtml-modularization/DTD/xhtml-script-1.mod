@@ -1,1 +1,39 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBEb2N1bWVudCBTY3JpcHRpbmcgTW9kdWxlICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1zY3JpcHQtMS5tb2QKCiAgICAgICAgIFRoaXMgaXMgWEhUTUwsIGEgcmVmb3JtdWxhdGlvbiBvZiBIVE1MIGFzIGEgbW9kdWxhciBYTUwgYXBwbGljYXRpb24uCiAgICAgICAgIENvcHlyaWdodCAxOTk4LTIwMDUgVzNDIChNSVQsIEVSQ0lNLCBLZWlvKSwgQWxsIFJpZ2h0cyBSZXNlcnZlZC4KICAgICAgICAgUmV2aXNpb246ICRJZDogeGh0bWwtc2NyaXB0LTEubW9kLHYgMS4xIDIwMTAvMDcvMjkgMTM6NDI6NDggYmVydGFpbHMgRXhwICQgU01JCgogICAgICAgICBUaGlzIERURCBtb2R1bGUgaXMgaWRlbnRpZmllZCBieSB0aGUgUFVCTElDIGFuZCBTWVNURU0gaWRlbnRpZmllcnM6CgogICAgICAgICAgIFBVQkxJQyAiLS8vVzNDLy9FTEVNRU5UUyBYSFRNTCBTY3JpcHRpbmcgMS4wLy9FTiIKICAgICAgICAgICBTWVNURU0gImh0dHA6Ly93d3cudzMub3JnL01hcmtVcC9EVEQveGh0bWwtc2NyaXB0LTEubW9kIgoKICAgICAgICAgUmV2aXNpb25zOgogICAgICAgICAobm9uZSkKICAgICAgICAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBTY3JpcHRpbmcKCiAgICAgICAgICAgIHNjcmlwdCwgbm9zY3JpcHQKCiAgICAgICAgIFRoaXMgbW9kdWxlIGRlY2xhcmVzIGVsZW1lbnQgdHlwZXMgYW5kIGF0dHJpYnV0ZXMgdXNlZCB0byBwcm92aWRlCiAgICAgICAgIHN1cHBvcnQgZm9yIGV4ZWN1dGFibGUgc2NyaXB0cyBhcyB3ZWxsIGFzIGFuIGFsdGVybmF0ZSBjb250ZW50CiAgICAgICAgIGNvbnRhaW5lciB3aGVyZSBzY3JpcHRzIGFyZSBub3Qgc3VwcG9ydGVkLgogICAgLS0+CgogICAgPCEtLSBzY3JpcHQ6IFNjcmlwdGluZyBTdGF0ZW1lbnQgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCFFTlRJVFkgJSBzY3JpcHQuZWxlbWVudCAgIklOQ0xVREUiID48IVslc2NyaXB0LmVsZW1lbnQ7WzwhRU5USVRZICUgc2NyaXB0LmNvbnRlbnQgICIoICNQQ0RBVEEgKSIgPjwhRU5USVRZICUgc2NyaXB0LnFuYW1lICAic2NyaXB0IiA+PCFFTEVNRU5UICVzY3JpcHQucW5hbWU7ICAlc2NyaXB0LmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBzY3JpcHQuZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIHNjcmlwdC5hdHRsaXN0ICAiSU5DTFVERSIgPjwhWyVzY3JpcHQuYXR0bGlzdDtbPCFBVFRMSVNUICVzY3JpcHQucW5hbWU7JVhIVE1MLnhtbG5zLmF0dHJpYjsgICAgJWlkLmF0dHJpYjt4bWw6c3BhY2UgICAgKCBwcmVzZXJ2ZSApICAgICAgICAgICAgICNGSVhFRCAncHJlc2VydmUnY2hhcnNldCAgICAgICVDaGFyc2V0LmRhdGF0eXBlOyAgICAgICAjSU1QTElFRHR5cGUgICAgICAgICAlQ29udGVudFR5cGUuZGF0YXR5cGU7ICAgI1JFUVVJUkVEc3JjICAgICAgICAgICVVUkkuZGF0YXR5cGU7ICAgICAgICAgICAjSU1QTElFRGRlZmVyICAgICAgICAoIGRlZmVyICkgICAgICAgICAgICAgICAgI0lNUExJRUQ+PCEtLSBlbmQgb2Ygc2NyaXB0LmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBub3NjcmlwdDogTm8tU2NyaXB0IEFsdGVybmF0ZSBDb250ZW50IC4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCFFTlRJVFkgJSBub3NjcmlwdC5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVub3NjcmlwdC5lbGVtZW50O1s8IUVOVElUWSAlIG5vc2NyaXB0LmNvbnRlbnQiKCAlQmxvY2subWl4OyApKyI+PCFFTlRJVFkgJSBub3NjcmlwdC5xbmFtZSAgIm5vc2NyaXB0IiA+PCFFTEVNRU5UICVub3NjcmlwdC5xbmFtZTsgICVub3NjcmlwdC5jb250ZW50OyA+PCEtLSBlbmQgb2Ygbm9zY3JpcHQuZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIG5vc2NyaXB0LmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJW5vc2NyaXB0LmF0dGxpc3Q7WzwhQVRUTElTVCAlbm9zY3JpcHQucW5hbWU7JUNvbW1vbi5hdHRyaWI7PjwhLS0gZW5kIG9mIG5vc2NyaXB0LmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtc2NyaXB0LTEubW9kIC0tPgo=
+<!-- ...................................................................... -->
+    <!-- XHTML Document Scripting Module  ..................................... -->
+    <!-- file: xhtml-script-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-script-1.mod,v 1.1 2010/07/29 13:42:48 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Scripting 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-script-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Scripting
+
+            script, noscript
+
+         This module declares element types and attributes used to provide
+         support for executable scripts as well as an alternate content
+         container where scripts are not supported.
+    -->
+
+    <!-- script: Scripting Statement ....................... -->
+
+    <!ENTITY % script.element  "INCLUDE" ><![%script.element;[<!ENTITY % script.content  "( #PCDATA )" ><!ENTITY % script.qname  "script" ><!ELEMENT %script.qname;  %script.content; ><!-- end of script.element -->]]>
+
+    <!ENTITY % script.attlist  "INCLUDE" ><![%script.attlist;[<!ATTLIST %script.qname;%XHTML.xmlns.attrib;    %id.attrib;xml:space    ( preserve )             #FIXED 'preserve'charset      %Charset.datatype;       #IMPLIEDtype         %ContentType.datatype;   #REQUIREDsrc          %URI.datatype;           #IMPLIEDdefer        ( defer )                #IMPLIED><!-- end of script.attlist -->]]>
+
+    <!-- noscript: No-Script Alternate Content ............. -->
+
+    <!ENTITY % noscript.element  "INCLUDE" ><![%noscript.element;[<!ENTITY % noscript.content"( %Block.mix; )+"><!ENTITY % noscript.qname  "noscript" ><!ELEMENT %noscript.qname;  %noscript.content; ><!-- end of noscript.element -->]]>
+
+    <!ENTITY % noscript.attlist  "INCLUDE" ><![%noscript.attlist;[<!ATTLIST %noscript.qname;%Common.attrib;><!-- end of noscript.attlist -->]]>
+
+    <!-- end of xhtml-script-1.mod -->

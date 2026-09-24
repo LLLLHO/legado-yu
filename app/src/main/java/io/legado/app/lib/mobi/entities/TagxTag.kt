@@ -1,1 +1,8 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIFRhZ3hUYWcoCiAgICB2YWwgdGFnOiBJbnQsCiAgICB2YWwgbnVtVmFsdWVzOiBJbnQsCiAgICB2YWwgYml0bWFzazogSW50LAogICAgdmFsIGNvbnRyb2xCeXRlOiBJbnQsCikK
+package io.legado.app.lib.mobi.entities
+
+data class TagxTag(
+    val tag: Int,
+    val numValues: Int,
+    val bitmask: Int,
+    val controlByte: Int,
+)

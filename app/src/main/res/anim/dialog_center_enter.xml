@@ -1,1 +1,19 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNldCB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICBhbmRyb2lkOmludGVycG9sYXRvcj0iQGFuZHJvaWQ6aW50ZXJwb2xhdG9yL2Zhc3Rfb3V0X3Nsb3dfaW4iPgoKICAgIDxhbHBoYQogICAgICAgIGFuZHJvaWQ6ZHVyYXRpb249IjE4MCIKICAgICAgICBhbmRyb2lkOmZyb21BbHBoYT0iMCIKICAgICAgICBhbmRyb2lkOnRvQWxwaGE9IjEiIC8+CgogICAgPHNjYWxlCiAgICAgICAgYW5kcm9pZDpkdXJhdGlvbj0iMjIwIgogICAgICAgIGFuZHJvaWQ6ZnJvbVhTY2FsZT0iMC45NCIKICAgICAgICBhbmRyb2lkOmZyb21ZU2NhbGU9IjAuOTQiCiAgICAgICAgYW5kcm9pZDpwaXZvdFg9IjUwJSIKICAgICAgICBhbmRyb2lkOnBpdm90WT0iNTAlIgogICAgICAgIGFuZHJvaWQ6dG9YU2NhbGU9IjEiCiAgICAgICAgYW5kcm9pZDp0b1lTY2FsZT0iMSIgLz4KCjwvc2V0Pgo=
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:interpolator/fast_out_slow_in">
+
+    <alpha
+        android:duration="180"
+        android:fromAlpha="0"
+        android:toAlpha="1" />
+
+    <scale
+        android:duration="220"
+        android:fromXScale="0.94"
+        android:fromYScale="0.94"
+        android:pivotX="50%"
+        android:pivotY="50%"
+        android:toXScale="1"
+        android:toYScale="1" />
+
+</set>

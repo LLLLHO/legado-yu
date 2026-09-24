@@ -1,1 +1,44 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suc291cmNlLmRlYnVnCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5hZGFwdGVyLkl0ZW1WaWV3SG9sZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5SZWN5Y2xlckFkYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuSXRlbUxvZ0JpbmRpbmcKCmNsYXNzIEJvb2tTb3VyY2VEZWJ1Z0FkYXB0ZXIoY29udGV4dDogQ29udGV4dCkgOgogICAgUmVjeWNsZXJBZGFwdGVyPFN0cmluZywgSXRlbUxvZ0JpbmRpbmc+KGNvbnRleHQpIHsKCiAgICBvdmVycmlkZSBmdW4gZ2V0Vmlld0JpbmRpbmcocGFyZW50OiBWaWV3R3JvdXApOiBJdGVtTG9nQmluZGluZyB7CiAgICAgICAgcmV0dXJuIEl0ZW1Mb2dCaW5kaW5nLmluZmxhdGUoaW5mbGF0ZXIsIHBhcmVudCwgZmFsc2UpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGNvbnZlcnQoCiAgICAgICAgaG9sZGVyOiBJdGVtVmlld0hvbGRlciwKICAgICAgICBiaW5kaW5nOiBJdGVtTG9nQmluZGluZywKICAgICAgICBpdGVtOiBTdHJpbmcsCiAgICAgICAgcGF5bG9hZHM6IE11dGFibGVMaXN0PEFueT4KICAgICkgewogICAgICAgIGJpbmRpbmcuYXBwbHkgewogICAgICAgICAgICBpZiAodGV4dFZpZXcuZ2V0VGFnKFIuaWQudGFnMSkgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgdmFsIGxpc3RlbmVyID0gb2JqZWN0IDogVmlldy5PbkF0dGFjaFN0YXRlQ2hhbmdlTGlzdGVuZXIgewogICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblZpZXdBdHRhY2hlZFRvV2luZG93KHY6IFZpZXcpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dFZpZXcuaXNDdXJzb3JWaXNpYmxlID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dFZpZXcuaXNDdXJzb3JWaXNpYmxlID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uVmlld0RldGFjaGVkRnJvbVdpbmRvdyh2OiBWaWV3KSB7fQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdGV4dFZpZXcuYWRkT25BdHRhY2hTdGF0ZUNoYW5nZUxpc3RlbmVyKGxpc3RlbmVyKQogICAgICAgICAgICAgICAgdGV4dFZpZXcuc2V0VGFnKFIuaWQudGFnMSwgbGlzdGVuZXIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdGV4dFZpZXcudGV4dCA9IGl0ZW0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHJlZ2lzdGVyTGlzdGVuZXIoaG9sZGVyOiBJdGVtVmlld0hvbGRlciwgYmluZGluZzogSXRlbUxvZ0JpbmRpbmcpIHsKICAgICAgICAvL25vdGhpbmcKICAgIH0KfQ==
+package io.legado.app.ui.book.source.debug
+
+import android.content.Context
+import android.view.View
+import android.view.ViewGroup
+import io.legado.app.R
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.databinding.ItemLogBinding
+
+class BookSourceDebugAdapter(context: Context) :
+    RecyclerAdapter<String, ItemLogBinding>(context) {
+
+    override fun getViewBinding(parent: ViewGroup): ItemLogBinding {
+        return ItemLogBinding.inflate(inflater, parent, false)
+    }
+
+    override fun convert(
+        holder: ItemViewHolder,
+        binding: ItemLogBinding,
+        item: String,
+        payloads: MutableList<Any>
+    ) {
+        binding.apply {
+            if (textView.getTag(R.id.tag1) == null) {
+                val listener = object : View.OnAttachStateChangeListener {
+                    override fun onViewAttachedToWindow(v: View) {
+                        textView.isCursorVisible = false
+                        textView.isCursorVisible = true
+                    }
+
+                    override fun onViewDetachedFromWindow(v: View) {}
+                }
+                textView.addOnAttachStateChangeListener(listener)
+                textView.setTag(R.id.tag1, listener)
+            }
+            textView.text = item
+        }
+    }
+
+    override fun registerListener(holder: ItemViewHolder, binding: ItemLogBinding) {
+        //nothing
+    }
+}

@@ -1,1 +1,37 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuQmFzZVZpZXdNb2RlbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5Tb3VyY2VUeXBlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuc291cmNlLlNvdXJjZUhlbHAKCmNsYXNzIFZlcmlmaWNhdGlvbkNvZGVWaWV3TW9kZWwoYXBwOiBBcHBsaWNhdGlvbik6IEJhc2VWaWV3TW9kZWwoYXBwKSB7CgogICAgdmFyIHNvdXJjZU9yaWdpbiA9ICIiCiAgICB2YXIgc291cmNlTmFtZSA9ICIiCiAgICBwcml2YXRlIHZhciBzb3VyY2VUeXBlID0gU291cmNlVHlwZS5ib29rCgogICAgZnVuIGluaXREYXRhKGFyZ3VtZW50czogQnVuZGxlKSB7CiAgICAgICAgc291cmNlTmFtZSA9IGFyZ3VtZW50cy5nZXRTdHJpbmcoInNvdXJjZU5hbWUiKSA/OiAiIgogICAgICAgIHNvdXJjZU9yaWdpbiA9IGFyZ3VtZW50cy5nZXRTdHJpbmcoInNvdXJjZU9yaWdpbiIpID86ICIiCiAgICAgICAgc291cmNlVHlwZSA9IGFyZ3VtZW50cy5nZXRJbnQoInNvdXJjZVR5cGUiLCBTb3VyY2VUeXBlLmJvb2spCiAgICB9CgogICAgZnVuIGRpc2FibGVTb3VyY2UoYmxvY2s6ICgpIC0+IFVuaXQpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgU291cmNlSGVscC5lbmFibGVTb3VyY2Uoc291cmNlT3JpZ2luLCBzb3VyY2VUeXBlLCBmYWxzZSkKICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIGJsb2NrLmludm9rZSgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkZWxldGVTb3VyY2UoYmxvY2s6ICgpIC0+IFVuaXQpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgU291cmNlSGVscC5kZWxldGVTb3VyY2Uoc291cmNlT3JpZ2luLCBzb3VyY2VUeXBlKQogICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgYmxvY2suaW52b2tlKCkKICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.ui.association
+
+import android.app.Application
+import android.os.Bundle
+import io.legado.app.base.BaseViewModel
+import io.legado.app.constant.SourceType
+import io.legado.app.help.source.SourceHelp
+
+class VerificationCodeViewModel(app: Application): BaseViewModel(app) {
+
+    var sourceOrigin = ""
+    var sourceName = ""
+    private var sourceType = SourceType.book
+
+    fun initData(arguments: Bundle) {
+        sourceName = arguments.getString("sourceName") ?: ""
+        sourceOrigin = arguments.getString("sourceOrigin") ?: ""
+        sourceType = arguments.getInt("sourceType", SourceType.book)
+    }
+
+    fun disableSource(block: () -> Unit) {
+        execute {
+            SourceHelp.enableSource(sourceOrigin, sourceType, false)
+        }.onSuccess {
+            block.invoke()
+        }
+    }
+
+    fun deleteSource(block: () -> Unit) {
+        execute {
+            SourceHelp.deleteSource(sourceOrigin, sourceType)
+        }.onSuccess {
+            block.invoke()
+        }
+    }
+
+}

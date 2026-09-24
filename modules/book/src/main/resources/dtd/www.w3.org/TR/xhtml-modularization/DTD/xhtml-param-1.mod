@@ -1,1 +1,33 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBQYXJhbSBFbGVtZW50IE1vZHVsZSAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KICAgIDwhLS0gZmlsZTogeGh0bWwtcGFyYW0tMS5tb2QKCiAgICAgICAgIFRoaXMgaXMgWEhUTUwsIGEgcmVmb3JtdWxhdGlvbiBvZiBIVE1MIGFzIGEgbW9kdWxhciBYTUwgYXBwbGljYXRpb24uCiAgICAgICAgIENvcHlyaWdodCAxOTk4LTIwMDUgVzNDIChNSVQsIEVSQ0lNLCBLZWlvKSwgQWxsIFJpZ2h0cyBSZXNlcnZlZC4KICAgICAgICAgUmV2aXNpb246ICRJZDogeGh0bWwtcGFyYW0tMS5tb2QsdiAxLjEgMjAxMC8wNy8yOSAxMzo0Mjo0OCBiZXJ0YWlscyBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VMRU1FTlRTIFhIVE1MIFBhcmFtIEVsZW1lbnQgMS4wLy9FTiIKICAgICAgICAgICBTWVNURU0gImh0dHA6Ly93d3cudzMub3JnL01hcmtVcC9EVEQveGh0bWwtcGFyYW0tMS5tb2QiCgogICAgICAgICBSZXZpc2lvbnM6CiAgICAgICAgIChub25lKQogICAgICAgICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLiAtLT4KCiAgICA8IS0tIFBhcmFtZXRlcnMgZm9yIEphdmEgQXBwbGV0cyBhbmQgRW1iZWRkZWQgT2JqZWN0cwoKICAgICAgICAgICAgcGFyYW0KCiAgICAgICAgIFRoaXMgbW9kdWxlIHByb3ZpZGVzIGRlY2xhcmF0aW9ucyBmb3IgdGhlIHBhcmFtIGVsZW1lbnQsCiAgICAgICAgIHVzZWQgdG8gcHJvdmlkZSBuYW1lZCBwcm9wZXJ0eSB2YWx1ZXMgZm9yIHRoZSBhcHBsZXQKICAgICAgICAgYW5kIG9iamVjdCBlbGVtZW50cy4KICAgIC0tPgoKICAgIDwhLS0gcGFyYW06IE5hbWVkIFByb3BlcnR5IFZhbHVlIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgcGFyYW0uZWxlbWVudCAgIklOQ0xVREUiID48IVslcGFyYW0uZWxlbWVudDtbPCFFTlRJVFkgJSBwYXJhbS5jb250ZW50ICAiRU1QVFkiID48IUVOVElUWSAlIHBhcmFtLnFuYW1lICAicGFyYW0iID48IUVMRU1FTlQgJXBhcmFtLnFuYW1lOyAgJXBhcmFtLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBwYXJhbS5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgcGFyYW0uYXR0bGlzdCAgIklOQ0xVREUiID48IVslcGFyYW0uYXR0bGlzdDtbPCFBVFRMSVNUICVwYXJhbS5xbmFtZTslWEhUTUwueG1sbnMuYXR0cmliOyVpZC5hdHRyaWI7bmFtZSAgICAgICAgIENEQVRBICAgICAgICAgICAgICAgICAgICAjUkVRVUlSRUR2YWx1ZSAgICAgICAgQ0RBVEEgICAgICAgICAgICAgICAgICAgICNJTVBMSUVEdmFsdWV0eXBlICAgICggZGF0YSB8IHJlZiB8IG9iamVjdCApICAnZGF0YSd0eXBlICAgICAgICAgJUNvbnRlbnRUeXBlLmRhdGF0eXBlOyAgICNJTVBMSUVEPjwhLS0gZW5kIG9mIHBhcmFtLmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtcGFyYW0tMS5tb2QgLS0+Cg==
+<!-- ...................................................................... -->
+    <!-- XHTML Param Element Module  ..................................... -->
+    <!-- file: xhtml-param-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-param-1.mod,v 1.1 2010/07/29 13:42:48 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Param Element 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-param-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Parameters for Java Applets and Embedded Objects
+
+            param
+
+         This module provides declarations for the param element,
+         used to provide named property values for the applet
+         and object elements.
+    -->
+
+    <!-- param: Named Property Value ....................... -->
+
+    <!ENTITY % param.element  "INCLUDE" ><![%param.element;[<!ENTITY % param.content  "EMPTY" ><!ENTITY % param.qname  "param" ><!ELEMENT %param.qname;  %param.content; ><!-- end of param.element -->]]>
+
+    <!ENTITY % param.attlist  "INCLUDE" ><![%param.attlist;[<!ATTLIST %param.qname;%XHTML.xmlns.attrib;%id.attrib;name         CDATA                    #REQUIREDvalue        CDATA                    #IMPLIEDvaluetype    ( data | ref | object )  'data'type         %ContentType.datatype;   #IMPLIED><!-- end of param.attlist -->]]>
+
+    <!-- end of xhtml-param-1.mod -->

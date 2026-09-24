@@ -1,1 +1,49 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YkRpcmVjdEZyYW1lUmVhZGluZXNzUG9saWN5VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgcmVxdWlyZXMgZXhhY3QgY2hhcHRlciBwYWdlIHJlc291cmNlcyBhbmQgdmlld3BvcnQgcGl4ZWxzYCgpIHsKICAgICAgICBhc3NlcnRUcnVlKHJlYWR5KCkpCiAgICAgICAgYXNzZXJ0RmFsc2UocmVhZHkoYWN0dWFsQ2hhcHRlckluZGV4ID0gOCkpCiAgICAgICAgYXNzZXJ0RmFsc2UocmVhZHkoYWN0dWFsUGFnZUluZGV4ID0gNCkpCiAgICAgICAgYXNzZXJ0RmFsc2UocmVhZHkocmVzb3VyY2VzUmVhZHkgPSBmYWxzZSkpCiAgICAgICAgYXNzZXJ0RmFsc2UocmVhZHkoaGFzUmVuZGVyYWJsZUNvbnRlbnQgPSBmYWxzZSkpCiAgICAgICAgYXNzZXJ0RmFsc2UocmVhZHkoaGFzVmlld3BvcnRDb250ZW50ID0gZmFsc2UpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGFsbG93cyBpbnRlbnRpb25hbGx5IGVtcHR5IHN0cnVjdHVyYWwgcGFnZSBhZnRlciByZXNvdXJjZXMgc2V0dGxlYCgpIHsKICAgICAgICBhc3NlcnRUcnVlKAogICAgICAgICAgICByZWFkeSgKICAgICAgICAgICAgICAgIHJlcXVpcmVzUmVuZGVyYWJsZUNvbnRlbnQgPSBmYWxzZSwKICAgICAgICAgICAgICAgIGhhc1JlbmRlcmFibGVDb250ZW50ID0gZmFsc2UsCiAgICAgICAgICAgICAgICBoYXNWaWV3cG9ydENvbnRlbnQgPSBmYWxzZQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlYWR5KAogICAgICAgIGFjdHVhbENoYXB0ZXJJbmRleDogSW50PyA9IDcsCiAgICAgICAgYWN0dWFsUGFnZUluZGV4OiBJbnQ/ID0gMywKICAgICAgICByZXNvdXJjZXNSZWFkeTogQm9vbGVhbiA9IHRydWUsCiAgICAgICAgcmVxdWlyZXNSZW5kZXJhYmxlQ29udGVudDogQm9vbGVhbiA9IHRydWUsCiAgICAgICAgaGFzUmVuZGVyYWJsZUNvbnRlbnQ6IEJvb2xlYW4gPSB0cnVlLAogICAgICAgIGhhc1ZpZXdwb3J0Q29udGVudDogQm9vbGVhbiA9IHRydWUKICAgICk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBFcHViRGlyZWN0RnJhbWVSZWFkaW5lc3NQb2xpY3kuaXNSZWFkeSgKICAgICAgICAgICAgZXhwZWN0ZWRDaGFwdGVySW5kZXggPSA3LAogICAgICAgICAgICBhY3R1YWxDaGFwdGVySW5kZXggPSBhY3R1YWxDaGFwdGVySW5kZXgsCiAgICAgICAgICAgIGV4cGVjdGVkUGFnZUluZGV4ID0gMywKICAgICAgICAgICAgYWN0dWFsUGFnZUluZGV4ID0gYWN0dWFsUGFnZUluZGV4LAogICAgICAgICAgICByZXNvdXJjZXNSZWFkeSA9IHJlc291cmNlc1JlYWR5LAogICAgICAgICAgICByZXF1aXJlc1JlbmRlcmFibGVDb250ZW50ID0gcmVxdWlyZXNSZW5kZXJhYmxlQ29udGVudCwKICAgICAgICAgICAgaGFzUmVuZGVyYWJsZUNvbnRlbnQgPSBoYXNSZW5kZXJhYmxlQ29udGVudCwKICAgICAgICAgICAgaGFzVmlld3BvcnRDb250ZW50ID0gaGFzVmlld3BvcnRDb250ZW50CiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectFrameReadinessPolicyTest {
+
+    @Test
+    fun `requires exact chapter page resources and viewport pixels`() {
+        assertTrue(ready())
+        assertFalse(ready(actualChapterIndex = 8))
+        assertFalse(ready(actualPageIndex = 4))
+        assertFalse(ready(resourcesReady = false))
+        assertFalse(ready(hasRenderableContent = false))
+        assertFalse(ready(hasViewportContent = false))
+    }
+
+    @Test
+    fun `allows intentionally empty structural page after resources settle`() {
+        assertTrue(
+            ready(
+                requiresRenderableContent = false,
+                hasRenderableContent = false,
+                hasViewportContent = false
+            )
+        )
+    }
+
+    private fun ready(
+        actualChapterIndex: Int? = 7,
+        actualPageIndex: Int? = 3,
+        resourcesReady: Boolean = true,
+        requiresRenderableContent: Boolean = true,
+        hasRenderableContent: Boolean = true,
+        hasViewportContent: Boolean = true
+    ): Boolean {
+        return EpubDirectFrameReadinessPolicy.isReady(
+            expectedChapterIndex = 7,
+            actualChapterIndex = actualChapterIndex,
+            expectedPageIndex = 3,
+            actualPageIndex = actualPageIndex,
+            resourcesReady = resourcesReady,
+            requiresRenderableContent = requiresRenderableContent,
+            hasRenderableContent = hasRenderableContent,
+            hasViewportContent = hasViewportContent
+        )
+    }
+}

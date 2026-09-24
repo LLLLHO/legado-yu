@@ -1,1 +1,51 @@
-IiIiUHJlcGFyZSB0aGUgb2ZmaWNpYWwtc2l0ZSBpbGx1c3RyYXRpb25zIGZvciB0aGUgb2ZmbGluZSwgbm9uLW9mZmljaWFsIHRoZW1lLgoKUmVxdWlyZXMgUGlsbG93LiBVc2FnZTogcHl0aG9uIHByZXBhcmUtZG9yYWVtb24tYXJ0d29yay5weSBbUGlsbG93IG1vZHVsZSBkaXJlY3RvcnldCiIiIgpmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKZnJvbSB1cmxsaWIucmVxdWVzdCBpbXBvcnQgUmVxdWVzdCwgdXJsb3Blbgpmcm9tIGNvbmN1cnJlbnQuZnV0dXJlcyBpbXBvcnQgVGhyZWFkUG9vbEV4ZWN1dG9yCmZyb20gaW8gaW1wb3J0IEJ5dGVzSU8KaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KaW1wb3J0IHN5cwoKaWYgbGVuKHN5cy5hcmd2KSA+IDE6CiAgICBzeXMucGF0aC5pbnNlcnQoMCwgc3lzLmFyZ3ZbMV0pCmZyb20gUElMIGltcG9ydCBJbWFnZQoKSEVSRSA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnQgLyAnZG9yYWVtb24nCkFTU0VUUyA9IEhFUkUgLyAnYXNzZXRzJwpCQVNFID0gJ2h0dHBzOi8vZG9yYS13b3JsZC5jb20vJwpTT1VSQ0VTID0gewogICAgJ2ZyaWVuZHMud2VicCc6ICdhc3NldHMvaW1hZ2VzL2hkL2hkX2JnX3MwMV9jaGFyYS53ZWJwJywKICAgICdwb3J0cmFpdC53ZWJwJzogJ2Fzc2V0cy9pbWFnZXMvY2hhcmFjdGVycy9kb3JhZW1vbi9kb3JhZW1vbi9pY28ucG5nJywKfQoKZGVmIHByZXBhcmUoZW50cnkpOgogICAgbmFtZSwgcmVsYXRpdmUgPSBlbnRyeQogICAgdXJsID0gQkFTRSArIHJlbGF0aXZlCiAgICByYXcgPSB1cmxvcGVuKFJlcXVlc3QodXJsLCBoZWFkZXJzPXsnVXNlci1BZ2VudCc6ICdNb3ppbGxhLzUuMCd9KSwgdGltZW91dD0zMCkucmVhZCgpCiAgICBpbWFnZSA9IEltYWdlLm9wZW4oQnl0ZXNJTyhyYXcpKS5jb252ZXJ0KCdSR0JBJykKICAgIGFscGhhX21heCA9IGltYWdlLmdldGNoYW5uZWwoJ0EnKS5nZXRleHRyZW1hKClbMV0KICAgIHByb2Nlc3NpbmcgPSAnUkdCQSBjb252ZXJzaW9uIGFuZCBXZWJQIGVuY29kaW5nOyBvcmlnaW5hbCBjb2xvdXJzIGFuZCBjb21wb3NpdGlvbiBwcmVzZXJ2ZWQuJwogICAgaWYgYWxwaGFfbWF4IGFuZCBhbHBoYV9tYXggPCAyNTU6CiAgICAgICAgaW1hZ2UucHV0YWxwaGEoaW1hZ2UuZ2V0Y2hhbm5lbCgnQScpLnBvaW50KGxhbWJkYSBhOiByb3VuZChhICogMjU1IC8gYWxwaGFfbWF4KSkpCiAgICAgICAgcHJvY2Vzc2luZyArPSBmJyBOb3JtYWxpemVkIHVuaWZvcm0gYXJ0d29yayB0cmFuc3BhcmVuY3kgZnJvbSBtYXhpbXVtIGFscGhhIHthbHBoYV9tYXh9IHRvIDI1NS4nCiAgICBpbWFnZS50aHVtYm5haWwoKDkxMCwgNDYwKSwgSW1hZ2UuUmVzYW1wbGluZy5MQU5DWk9TKQogICAgdGFyZ2V0ID0gQVNTRVRTIC8gbmFtZQogICAgaW1hZ2Uuc2F2ZSh0YXJnZXQsICdXRUJQJywgcXVhbGl0eT05NCwgbWV0aG9kPTYpCiAgICByZXR1cm4gZGljdChmaWxlPSdhc3NldHMvJyArIG5hbWUsIHVybD11cmwsIHNvdXJjZVNoYTI1Nj1oYXNobGliLnNoYTI1NihyYXcpLmhleGRpZ2VzdCgpLAogICAgICAgIHNoYTI1Nj1oYXNobGliLnNoYTI1Nih0YXJnZXQucmVhZF9ieXRlcygpKS5oZXhkaWdlc3QoKSwgd2lkdGg9aW1hZ2Uud2lkdGgsIGhlaWdodD1pbWFnZS5oZWlnaHQsCiAgICAgICAgYnl0ZXM9dGFyZ2V0LnN0YXQoKS5zdF9zaXplLCBwcm9jZXNzaW5nPXByb2Nlc3NpbmcsCiAgICAgICAgY29weXJpZ2h0PSdGdWppa28tUHJvIC8gU2hvZ2FrdWthbiBhbmQgcmVzcGVjdGl2ZSByaWdodHMgaG9sZGVyczsgbm9uLW9mZmljaWFsIHJlYWRlciB0aGVtZS4nKQoKZGVmIG1haW4oKToKICAgIEFTU0VUUy5ta2RpcihwYXJlbnRzPVRydWUsIGV4aXN0X29rPVRydWUpCiAgICB3aXRoIFRocmVhZFBvb2xFeGVjdXRvcihtYXhfd29ya2Vycz0yKSBhcyBwb29sOgogICAgICAgIHJlY29yZHMgPSBsaXN0KHBvb2wubWFwKHByZXBhcmUsIFNPVVJDRVMuaXRlbXMoKSkpCiAgICAoSEVSRSAvICdzb3VyY2VzLmpzb24nKS53cml0ZV90ZXh0KGpzb24uZHVtcHMocmVjb3JkcywgZW5zdXJlX2FzY2lpPUZhbHNlLCBpbmRlbnQ9MikgKyAnXG4nLCBlbmNvZGluZz0ndXRmLTgnKQogICAgcHJpbnQoanNvbi5kdW1wcyhyZWNvcmRzLCBlbnN1cmVfYXNjaWk9RmFsc2UsIGluZGVudD0yKSkKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBtYWluKCkK
+"""Prepare the official-site illustrations for the offline, non-official theme.
+
+Requires Pillow. Usage: python prepare-doraemon-artwork.py [Pillow module directory]
+"""
+from pathlib import Path
+from urllib.request import Request, urlopen
+from concurrent.futures import ThreadPoolExecutor
+from io import BytesIO
+import hashlib
+import json
+import sys
+
+if len(sys.argv) > 1:
+    sys.path.insert(0, sys.argv[1])
+from PIL import Image
+
+HERE = Path(__file__).resolve().parent / 'doraemon'
+ASSETS = HERE / 'assets'
+BASE = 'https://dora-world.com/'
+SOURCES = {
+    'friends.webp': 'assets/images/hd/hd_bg_s01_chara.webp',
+    'portrait.webp': 'assets/images/characters/doraemon/doraemon/ico.png',
+}
+
+def prepare(entry):
+    name, relative = entry
+    url = BASE + relative
+    raw = urlopen(Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=30).read()
+    image = Image.open(BytesIO(raw)).convert('RGBA')
+    alpha_max = image.getchannel('A').getextrema()[1]
+    processing = 'RGBA conversion and WebP encoding; original colours and composition preserved.'
+    if alpha_max and alpha_max < 255:
+        image.putalpha(image.getchannel('A').point(lambda a: round(a * 255 / alpha_max)))
+        processing += f' Normalized uniform artwork transparency from maximum alpha {alpha_max} to 255.'
+    image.thumbnail((910, 460), Image.Resampling.LANCZOS)
+    target = ASSETS / name
+    image.save(target, 'WEBP', quality=94, method=6)
+    return dict(file='assets/' + name, url=url, sourceSha256=hashlib.sha256(raw).hexdigest(),
+        sha256=hashlib.sha256(target.read_bytes()).hexdigest(), width=image.width, height=image.height,
+        bytes=target.stat().st_size, processing=processing,
+        copyright='Fujiko-Pro / Shogakukan and respective rights holders; non-official reader theme.')
+
+def main():
+    ASSETS.mkdir(parents=True, exist_ok=True)
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        records = list(pool.map(prepare, SOURCES.items()))
+    (HERE / 'sources.json').write_text(json.dumps(records, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(json.dumps(records, ensure_ascii=False, indent=2))
+
+if __name__ == '__main__':
+    main()

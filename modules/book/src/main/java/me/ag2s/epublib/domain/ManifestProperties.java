@@ -1,1 +1,6 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKcHVibGljIGludGVyZmFjZSBNYW5pZmVzdFByb3BlcnRpZXMgewoKICAgIFN0cmluZyBnZXROYW1lKCk7Cn0K
+package me.ag2s.epublib.domain;
+
+public interface ManifestProperties {
+
+    String getName();
+}

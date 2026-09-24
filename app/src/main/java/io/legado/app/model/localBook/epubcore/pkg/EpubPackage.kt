@@ -1,1 +1,47 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5wa2cKCmRhdGEgY2xhc3MgRXB1YlBhY2thZ2UoCiAgICB2YWwgb3BmUGF0aDogU3RyaW5nLAogICAgdmFsIG1ldGFkYXRhOiBFcHViTWV0YWRhdGEsCiAgICB2YWwgbWFuaWZlc3Q6IE1hcDxTdHJpbmcsIEVwdWJNYW5pZmVzdEl0ZW0+LAogICAgdmFsIHNwaW5lOiBMaXN0PEVwdWJTcGluZUl0ZW0+LAogICAgdmFsIG5hdkhyZWY6IFN0cmluZz8sCiAgICB2YWwgbmN4SHJlZjogU3RyaW5nPywKICAgIHZhbCBjb3ZlckhyZWY6IFN0cmluZz8sCiAgICB2YWwgcmVuZGl0aW9uOiBFcHViUmVuZGl0aW9uLAogICAgdmFsIHBhZ2VQcm9ncmVzc2lvbkRpcmVjdGlvbjogU3RyaW5nPwopIHsKICAgIHZhbCByZW5kaXRpb25MYXlvdXQ6IFN0cmluZz8KICAgICAgICBnZXQoKSA9IHJlbmRpdGlvbi5sYXlvdXQKfQoKZGF0YSBjbGFzcyBFcHViUmVuZGl0aW9uKAogICAgdmFsIGxheW91dDogU3RyaW5nPyA9IG51bGwsCiAgICB2YWwgb3JpZW50YXRpb246IFN0cmluZyA9ICJhdXRvIiwKICAgIHZhbCBzcHJlYWQ6IFN0cmluZyA9ICJhdXRvIiwKICAgIHZhbCB2aWV3cG9ydFdpZHRoOiBGbG9hdD8gPSBudWxsLAogICAgdmFsIHZpZXdwb3J0SGVpZ2h0OiBGbG9hdD8gPSBudWxsCikKCmRhdGEgY2xhc3MgRXB1Yk1ldGFkYXRhKAogICAgdmFsIHRpdGxlOiBTdHJpbmc/LAogICAgdmFsIGNyZWF0b3I6IFN0cmluZz8sCiAgICB2YWwgbGFuZ3VhZ2U6IFN0cmluZz8sCiAgICB2YWwgaWRlbnRpZmllcjogU3RyaW5nPwopCgpkYXRhIGNsYXNzIEVwdWJNYW5pZmVzdEl0ZW0oCiAgICB2YWwgaWQ6IFN0cmluZywKICAgIHZhbCBocmVmOiBTdHJpbmcsCiAgICB2YWwgbWVkaWFUeXBlOiBTdHJpbmcsCiAgICB2YWwgcHJvcGVydGllczogU2V0PFN0cmluZz4KKQoKZGF0YSBjbGFzcyBFcHViU3BpbmVJdGVtKAogICAgdmFsIGluZGV4OiBJbnQsCiAgICB2YWwgaWRSZWY6IFN0cmluZywKICAgIHZhbCBocmVmOiBTdHJpbmcsCiAgICB2YWwgbGluZWFyOiBCb29sZWFuLAogICAgdmFsIHByb3BlcnRpZXM6IFNldDxTdHJpbmc+LAogICAgdmFsIHJlbmRpdGlvbjogRXB1YlJlbmRpdGlvbiA9IEVwdWJSZW5kaXRpb24oKQopCg==
+package io.legado.app.model.localBook.epubcore.pkg
+
+data class EpubPackage(
+    val opfPath: String,
+    val metadata: EpubMetadata,
+    val manifest: Map<String, EpubManifestItem>,
+    val spine: List<EpubSpineItem>,
+    val navHref: String?,
+    val ncxHref: String?,
+    val coverHref: String?,
+    val rendition: EpubRendition,
+    val pageProgressionDirection: String?
+) {
+    val renditionLayout: String?
+        get() = rendition.layout
+}
+
+data class EpubRendition(
+    val layout: String? = null,
+    val orientation: String = "auto",
+    val spread: String = "auto",
+    val viewportWidth: Float? = null,
+    val viewportHeight: Float? = null
+)
+
+data class EpubMetadata(
+    val title: String?,
+    val creator: String?,
+    val language: String?,
+    val identifier: String?
+)
+
+data class EpubManifestItem(
+    val id: String,
+    val href: String,
+    val mediaType: String,
+    val properties: Set<String>
+)
+
+data class EpubSpineItem(
+    val index: Int,
+    val idRef: String,
+    val href: String,
+    val linear: Boolean,
+    val properties: Set<String>,
+    val rendition: EpubRendition = EpubRendition()
+)

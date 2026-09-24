@@ -1,1 +1,159 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlR5cGVmYWNlCmltcG9ydCBhbmRyb2lkLnRleHQuU3Bhbm5hYmxlCmltcG9ydCBhbmRyb2lkLnRleHQuU3Bhbm5hYmxlU3RyaW5nQnVpbGRlcgppbXBvcnQgYW5kcm9pZC50ZXh0LlRleHRQYWludAppbXBvcnQgYW5kcm9pZC50ZXh0LnN0eWxlLkFic29sdXRlU2l6ZVNwYW4KaW1wb3J0IGFuZHJvaWQudGV4dC5zdHlsZS5TdHlsZVNwYW4KaW1wb3J0IGFuZHJvaWQudGV4dC5zdHlsZS5NZXRyaWNBZmZlY3RpbmdTcGFuCmltcG9ydCBhbmRyb2lkeC5jb3JlLmdyYXBoaWNzLnRvQ29sb3JJbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5yZWFkZXIuUmVhZGVyQXNzZXRSZWZlcmVuY2VzCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyLlJlYWRlckFzc2V0cwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5lbnRpdGllcy5UZXh0TGluZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5lbnRpdGllcy5jb2x1bW4uQmFzZUNvbHVtbgppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5lbnRpdGllcy5jb2x1bW4uVGV4dEJhc2VDb2x1bW4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuY29sdW1uLlRleHRDb2x1bW4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5yZWFkLnBhZ2UuZW50aXRpZXMuY29sdW1uLlRleHRIdG1sQ29sdW1uCgovKiogTmF0aXZlIHBhaW50IHNwYW5zIHNoYXJlIHRoZSBtYXRjaGVyOyBjb21wbGV4IGJveC9pbWFnZSBDU1MgaXMgaGFuZGxlZCBieSB0aGUgRGlyZWN0IHJlbmRlcmVyLiAqLwpjbGFzcyBOYXRpdmVIaWdobGlnaHRzKHJ1bGVzOiBMaXN0PEhpZ2hsaWdodFJ1bGU+LCBwYWxldHRlOiBIaWdobGlnaHRTdHlsZS5QYWxldHRlKSB7CiAgICBwcml2YXRlIHZhbCBtYXRjaGVyID0gSGlnaGxpZ2h0TWF0Y2hlcihydWxlcykKICAgIHByaXZhdGUgdmFsIHN0eWxlcyA9IHJ1bGVzLmFzc29jaWF0ZSB7IHJ1bGUgLT4KICAgICAgICBydWxlLmlkIHRvIEhpZ2hsaWdodFN0eWxlLmRlY2xhcmF0aW9ucyhydWxlLCBwYWxldHRlKSB7ICIiIH0KICAgIH0KICAgIHByaXZhdGUgdmFsIGZvbnRzID0gcnVsZXMuZmxhdE1hcCB7IFJlYWRlckFzc2V0UmVmZXJlbmNlcy5mb250SWRzKGl0LnN0eWxlQ3NzVGV4dCkgfS5kaXN0aW5jdCgpCiAgICAgICAgLmFzc29jaWF0ZVdpdGggeyBSZWFkZXJBc3NldHMudHlwZWZhY2UoaXQpIH0KICAgIHByaXZhdGUgZnVuIHR5cGVmYWNlKHN0eWxlOiBNYXA8U3RyaW5nLCBTdHJpbmc+KTogVHlwZWZhY2U/ID0KICAgICAgICBSZWFkZXJBc3NldFJlZmVyZW5jZXMuZm9udElkcyhzdHlsZVsiZm9udC1mYW1pbHkiXS5vckVtcHR5KCkpLmZpcnN0Tm90TnVsbE9mT3JOdWxsIHsgZm9udHNbaXRdIH0KICAgIGRhdGEgY2xhc3MgUnVuKHZhbCBzdGFydDogSW50LCB2YWwgZW5kOiBJbnQsIHZhbCBzdHlsZTogTWFwPFN0cmluZywgU3RyaW5nPikKICAgIGRhdGEgY2xhc3MgUHJlcGFyZWQodmFsIHRleHQ6IENoYXJTZXF1ZW5jZSwgdmFsIHJ1bnM6IExpc3Q8UnVuPiwgdmFsIG1ldHJpY3NDaGFuZ2VkOiBCb29sZWFuLCB2YWwgc2NhbGU6IEZsb2F0KQoKICAgIGZ1biBwcmVwYXJlKHRleHQ6IFN0cmluZywgdGl0bGU6IEJvb2xlYW4sIHBhaW50OiBUZXh0UGFpbnQpOiBQcmVwYXJlZCB7CiAgICAgICAgdmFsIG1hdGNoZXMgPSBtYXRjaGVyLm1hdGNoZXModGV4dCwgdGl0bGUpCiAgICAgICAgaWYgKG1hdGNoZXMuaXNFbXB0eSgpKSByZXR1cm4gUHJlcGFyZWQodGV4dCwgZW1wdHlMaXN0KCksIGZhbHNlLCAxZikKICAgICAgICB2YWwgY3V0cyA9IChsaXN0T2YoMCwgdGV4dC5sZW5ndGgpICsgbWF0Y2hlcy5mbGF0TWFwIHsgbGlzdE9mKGl0LnN0YXJ0LCBpdC5lbmQpIH0pLmRpc3RpbmN0KCkuc29ydGVkKCkKICAgICAgICB2YWwgcnVucyA9IGN1dHMuemlwV2l0aE5leHQoKS5tYXBOb3ROdWxsIHsgKHN0YXJ0LCBlbmQpIC0+CiAgICAgICAgICAgIHZhbCBhY3RpdmUgPSBtYXRjaGVzLmZpbHRlciB7IGl0LnN0YXJ0IDw9IHN0YXJ0ICYmIGl0LmVuZCA+PSBlbmQgfQogICAgICAgICAgICBpZiAoYWN0aXZlLmlzRW1wdHkoKSkgbnVsbCBlbHNlIFJ1bihzdGFydCwgZW5kLCBidWlsZE1hcCB7CiAgICAgICAgICAgICAgICBhY3RpdmUuZm9yRWFjaCB7IHB1dEFsbChzdHlsZXNbaXQucnVsZS5pZF0ub3JFbXB0eSgpKSB9CiAgICAgICAgICAgIH0pCiAgICAgICAgfQogICAgICAgIHZhbCBzcGFubmVkID0gU3Bhbm5hYmxlU3RyaW5nQnVpbGRlcih0ZXh0KQogICAgICAgIHZhciBjaGFuZ2VkID0gZmFsc2UKICAgICAgICB2YXIgc2NhbGUgPSAxZgogICAgICAgIHJ1bnMuZm9yRWFjaCB7IHJ1biAtPgogICAgICAgICAgICB0eXBlZmFjZShydW4uc3R5bGUpPy5sZXQgeyBmYWNlIC0+CiAgICAgICAgICAgICAgICBzcGFubmVkLnNldFNwYW4oUmVzb3VyY2VGb250U3BhbihmYWNlKSwgcnVuLnN0YXJ0LCBydW4uZW5kLCBTcGFubmFibGUuU1BBTl9FWENMVVNJVkVfRVhDTFVTSVZFKQogICAgICAgICAgICAgICAgY2hhbmdlZCA9IHRydWUKICAgICAgICAgICAgICAgIHZhbCBtZXRyaWNzID0gVGV4dFBhaW50KHBhaW50KS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgdHlwZWZhY2UgPSBmYWNlCiAgICAgICAgICAgICAgICAgICAgdGV4dFNpemUgPSB0ZXh0U2l6ZShydW4uc3R5bGUsIHBhaW50LnRleHRTaXplKQogICAgICAgICAgICAgICAgfS5mb250TWV0cmljcwogICAgICAgICAgICAgICAgdmFsIGJhc2UgPSBwYWludC5mb250TWV0cmljcwogICAgICAgICAgICAgICAgc2NhbGUgPSBtYXhPZihzY2FsZSwgKChtZXRyaWNzLmJvdHRvbSAtIG1ldHJpY3MudG9wKSAvIChiYXNlLmJvdHRvbSAtIGJhc2UudG9wKS5jb2VyY2VBdExlYXN0KDFmKSkuY29lcmNlSW4oMWYsIDNmKSkKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgc2l6ZSA9IHRleHRTaXplKHJ1bi5zdHlsZSwgcGFpbnQudGV4dFNpemUpCiAgICAgICAgICAgIGlmIChzaXplICE9IHBhaW50LnRleHRTaXplKSB7CiAgICAgICAgICAgICAgICBzcGFubmVkLnNldFNwYW4oQWJzb2x1dGVTaXplU3BhbihzaXplLnRvSW50KCkpLCBydW4uc3RhcnQsIHJ1bi5lbmQsIFNwYW5uYWJsZS5TUEFOX0VYQ0xVU0lWRV9FWENMVVNJVkUpCiAgICAgICAgICAgICAgICBjaGFuZ2VkID0gdHJ1ZQogICAgICAgICAgICAgICAgc2NhbGUgPSBtYXhPZihzY2FsZSwgc2l6ZSAvIHBhaW50LnRleHRTaXplKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBzdHlsZSA9IGZvbnRTdHlsZShydW4uc3R5bGUpCiAgICAgICAgICAgIGlmIChzdHlsZSAhPSBUeXBlZmFjZS5OT1JNQUwpIHsKICAgICAgICAgICAgICAgIHNwYW5uZWQuc2V0U3BhbihTdHlsZVNwYW4oc3R5bGUpLCBydW4uc3RhcnQsIHJ1bi5lbmQsIFNwYW5uYWJsZS5TUEFOX0VYQ0xVU0lWRV9FWENMVVNJVkUpCiAgICAgICAgICAgICAgICBjaGFuZ2VkID0gdHJ1ZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBQcmVwYXJlZChpZiAoY2hhbmdlZCkgc3Bhbm5lZCBlbHNlIHRleHQsIHJ1bnMsIGNoYW5nZWQsIHNjYWxlKQogICAgfQoKICAgIGZ1biBtZWFzdXJlKHByZXBhcmVkOiBQcmVwYXJlZCwgcGFpbnQ6IFRleHRQYWludCwgd2lkdGhzOiBGbG9hdEFycmF5KSB7CiAgICAgICAgaWYgKCFwcmVwYXJlZC5tZXRyaWNzQ2hhbmdlZCkgcmV0dXJuCiAgICAgICAgdmFsIHRleHQgPSBwcmVwYXJlZC50ZXh0LnRvU3RyaW5nKCkKICAgICAgICBwcmVwYXJlZC5ydW5zLmZvckVhY2ggeyBydW4gLT4KICAgICAgICAgICAgdmFsIGNvcHkgPSBUZXh0UGFpbnQocGFpbnQpCiAgICAgICAgICAgIGNvcHkudGV4dFNpemUgPSB0ZXh0U2l6ZShydW4uc3R5bGUsIHBhaW50LnRleHRTaXplKQogICAgICAgICAgICB2YWwgY29tYmluZWRTdHlsZSA9IChwYWludC50eXBlZmFjZT8uc3R5bGUgPzogVHlwZWZhY2UuTk9STUFMKSBvciBmb250U3R5bGUocnVuLnN0eWxlKQogICAgICAgICAgICBjb3B5LnR5cGVmYWNlID0gVHlwZWZhY2UuY3JlYXRlKHR5cGVmYWNlKHJ1bi5zdHlsZSkgPzogcGFpbnQudHlwZWZhY2UsIHdoZW4gKGNvbWJpbmVkU3R5bGUpIHsKICAgICAgICAgICAgICAgIFR5cGVmYWNlLkJPTEQgLT4gVHlwZWZhY2UuQk9MRAogICAgICAgICAgICAgICAgVHlwZWZhY2UuSVRBTElDIC0+IFR5cGVmYWNlLklUQUxJQwogICAgICAgICAgICAgICAgVHlwZWZhY2UuQk9MRF9JVEFMSUMgLT4gVHlwZWZhY2UuQk9MRF9JVEFMSUMKICAgICAgICAgICAgICAgIGVsc2UgLT4gVHlwZWZhY2UuTk9STUFMCiAgICAgICAgICAgIH0pCiAgICAgICAgICAgIHZhbCBtZWFzdXJlZCA9IEZsb2F0QXJyYXkocnVuLmVuZCAtIHJ1bi5zdGFydCkKICAgICAgICAgICAgY29weS5nZXRUZXh0V2lkdGhzKHRleHQsIHJ1bi5zdGFydCwgcnVuLmVuZCwgbWVhc3VyZWQpCiAgICAgICAgICAgIG1lYXN1cmVkLmNvcHlJbnRvKHdpZHRocywgcnVuLnN0YXJ0KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYXBwbHkobGluZTogVGV4dExpbmUsIGxpbmVTdGFydDogSW50LCBwcmVwYXJlZDogUHJlcGFyZWQsIHBhaW50OiBUZXh0UGFpbnQpIHsKICAgICAgICBpZiAocHJlcGFyZWQucnVucy5pc0VtcHR5KCkpIHJldHVybgogICAgICAgIHZhciBvZmZzZXQgPSBsaW5lU3RhcnQKICAgICAgICBsaW5lLm1hcENvbHVtbnMgeyBjb2x1bW4gLT4KICAgICAgICAgICAgdmFsIHN0YXJ0ID0gb2Zmc2V0CiAgICAgICAgICAgIG9mZnNldCArPSAoY29sdW1uIGFzPyBUZXh0QmFzZUNvbHVtbik/LmNoYXJEYXRhPy5sZW5ndGggPzogMQogICAgICAgICAgICB2YWwgcnVuID0gcHJlcGFyZWQucnVucy5sYXN0T3JOdWxsIHsgc3RhcnQgPCBpdC5lbmQgJiYgb2Zmc2V0ID4gaXQuc3RhcnQgfQogICAgICAgICAgICBpZiAocnVuID09IG51bGwgfHwgY29sdW1uICFpcyBUZXh0QmFzZUNvbHVtbikgY29sdW1uCiAgICAgICAgICAgIGVsc2UgZGVjb3JhdGUoY29sdW1uLCBydW4uc3R5bGUsIHBhaW50KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWNvcmF0ZShjb2x1bW46IFRleHRCYXNlQ29sdW1uLCBzdHlsZTogTWFwPFN0cmluZywgU3RyaW5nPiwgcGFpbnQ6IFRleHRQYWludCk6IEJhc2VDb2x1bW4gewogICAgICAgIHZhbCBvbGQgPSBjb2x1bW4gYXM/IFRleHRIdG1sQ29sdW1uCiAgICAgICAgaWYgKG9sZCA9PSBudWxsICYmIGNvbHVtbiAhaXMgVGV4dENvbHVtbikgcmV0dXJuIGNvbHVtbgogICAgICAgIHZhbCBmb250U3R5bGUgPSBmb250U3R5bGUoc3R5bGUpCiAgICAgICAgdmFsIGRlY29yYXRpb24gPSBzdHlsZVsidGV4dC1kZWNvcmF0aW9uLWxpbmUiXSA/OiBzdHlsZVsidGV4dC1kZWNvcmF0aW9uIl0ub3JFbXB0eSgpCiAgICAgICAgcmV0dXJuIFRleHRIdG1sQ29sdW1uKAogICAgICAgICAgICBzdGFydCA9IGNvbHVtbi5zdGFydCwgZW5kID0gY29sdW1uLmVuZCwgY2hhckRhdGEgPSBjb2x1bW4uY2hhckRhdGEsCiAgICAgICAgICAgIG1UZXh0U2l6ZSA9IG9sZD8ubVRleHRTaXplID86IHRleHRTaXplKHN0eWxlLCBwYWludC50ZXh0U2l6ZSksCiAgICAgICAgICAgIG1UZXh0Q29sb3IgPSBwYXJzZUNvbG9yKHN0eWxlWyJjb2xvciJdKSA/OiBvbGQ/Lm1UZXh0Q29sb3IsCiAgICAgICAgICAgIGxpbmtVcmwgPSBvbGQ/LmxpbmtVcmwsCiAgICAgICAgICAgIGlzQm9sZCA9IGZvbnRTdHlsZSBhbmQgVHlwZWZhY2UuQk9MRCAhPSAwIHx8IG9sZD8uaXNCb2xkID09IHRydWUsCiAgICAgICAgICAgIGlzSXRhbGljID0gZm9udFN0eWxlIGFuZCBUeXBlZmFjZS5JVEFMSUMgIT0gMCB8fCBvbGQ/LmlzSXRhbGljID09IHRydWUsCiAgICAgICAgICAgIGlzVW5kZXJsaW5lID0gZGVjb3JhdGlvbi5jb250YWlucygidW5kZXJsaW5lIikgfHwgb2xkPy5pc1VuZGVybGluZSA9PSB0cnVlLAogICAgICAgICAgICBpc1N0cmlrZXRocm91Z2ggPSBkZWNvcmF0aW9uLmNvbnRhaW5zKCJsaW5lLXRocm91Z2giKSB8fCBvbGQ/LmlzU3RyaWtldGhyb3VnaCA9PSB0cnVlLAogICAgICAgICAgICBiYWNrZ3JvdW5kQ29sb3IgPSBwYXJzZUNvbG9yKHN0eWxlWyJiYWNrZ3JvdW5kLWNvbG9yIl0pID86IG9sZD8uYmFja2dyb3VuZENvbG9yLAogICAgICAgICAgICBodG1sVHlwZWZhY2UgPSB0eXBlZmFjZShzdHlsZSkgPzogb2xkPy5odG1sVHlwZWZhY2UgPzogcGFpbnQudHlwZWZhY2UKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBjbGFzcyBSZXNvdXJjZUZvbnRTcGFuKHByaXZhdGUgdmFsIGZhY2U6IFR5cGVmYWNlKSA6IE1ldHJpY0FmZmVjdGluZ1NwYW4oKSB7CiAgICAgICAgb3ZlcnJpZGUgZnVuIHVwZGF0ZURyYXdTdGF0ZSh0cDogVGV4dFBhaW50KSA9IGFwcGx5KHRwKQogICAgICAgIG92ZXJyaWRlIGZ1biB1cGRhdGVNZWFzdXJlU3RhdGUodHA6IFRleHRQYWludCkgPSBhcHBseSh0cCkKICAgICAgICBwcml2YXRlIGZ1biBhcHBseSh0cDogVGV4dFBhaW50KSB7IHRwLnR5cGVmYWNlID0gVHlwZWZhY2UuY3JlYXRlKGZhY2UsIHRwLnR5cGVmYWNlPy5zdHlsZSA/OiBUeXBlZmFjZS5OT1JNQUwpIH0KICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGZ1biBmb250U3R5bGUoc3R5bGU6IE1hcDxTdHJpbmcsIFN0cmluZz4pOiBJbnQgPQogICAgICAgICAgICAoaWYgKHN0eWxlWyJmb250LXdlaWdodCJdID09ICJib2xkIiB8fCAoc3R5bGVbImZvbnQtd2VpZ2h0Il0/LnRvSW50T3JOdWxsKCkgPzogMCkgPj0gNjAwKSBUeXBlZmFjZS5CT0xEIGVsc2UgMCkgb3IKICAgICAgICAgICAgICAgIChpZiAoc3R5bGVbImZvbnQtc3R5bGUiXSBpbiBzZXRPZigiaXRhbGljIiwgIm9ibGlxdWUiKSkgVHlwZWZhY2UuSVRBTElDIGVsc2UgMCkKCiAgICAgICAgcHJpdmF0ZSBmdW4gdGV4dFNpemUoc3R5bGU6IE1hcDxTdHJpbmcsIFN0cmluZz4sIGJhc2U6IEZsb2F0KTogRmxvYXQgewogICAgICAgICAgICB2YWwgdmFsdWUgPSBzdHlsZVsiZm9udC1zaXplIl0gPzogcmV0dXJuIGJhc2UKICAgICAgICAgICAgdmFsIG51bWJlciA9IFJlZ2V4KCJeWzAtOS5dKyIpLmZpbmQodmFsdWUpPy52YWx1ZT8udG9GbG9hdE9yTnVsbCgpID86IHJldHVybiBiYXNlCiAgICAgICAgICAgIHZhbCBzaXplID0gd2hlbiB7CiAgICAgICAgICAgICAgICB2YWx1ZS5lbmRzV2l0aCgiZW0iKSAtPiBiYXNlICogbnVtYmVyCiAgICAgICAgICAgICAgICB2YWx1ZS5lbmRzV2l0aCgiJSIpIC0+IGJhc2UgKiBudW1iZXIgLyAxMDBmCiAgICAgICAgICAgICAgICB2YWx1ZS5lbmRzV2l0aCgicHgiKSAtPiBudW1iZXIgKiBzcGxpdHRpZXMuaW5pdC5hcHBDdHgucmVzb3VyY2VzLmRpc3BsYXlNZXRyaWNzLmRlbnNpdHkKICAgICAgICAgICAgICAgIGVsc2UgLT4gYmFzZQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBzaXplLmNvZXJjZUluKGJhc2UgKiAuNWYsIGJhc2UgKiAzZikKICAgICAgICB9CgogICAgICAgIGZ1biBwYXJzZUNvbG9yKGNzczogU3RyaW5nPyk6IEludD8gewogICAgICAgICAgICBjc3MgPzogcmV0dXJuIG51bGwKICAgICAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIGlmIChjc3Muc3RhcnRzV2l0aCgicmdiIikpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgdmFsdWVzID0gY3NzLnN1YnN0cmluZ0FmdGVyKCcoJykuc3Vic3RyaW5nQmVmb3JlKCcpJykuc3BsaXQoJywnKS5tYXAgeyBpdC50cmltKCkudG9GbG9hdCgpIH0KICAgICAgICAgICAgICAgICAgICByZXF1aXJlKHZhbHVlcy5zaXplIGluIDMuLjQpCiAgICAgICAgICAgICAgICAgICAgQ29sb3IuYXJnYigoKHZhbHVlcy5nZXRPck51bGwoMykgPzogMWYpLmNvZXJjZUluKDBmLCAxZikgKiAyNTUpLnRvSW50KCksCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbHVlc1swXS50b0ludCgpLmNvZXJjZUluKDAsIDI1NSksIHZhbHVlc1sxXS50b0ludCgpLmNvZXJjZUluKDAsIDI1NSksIHZhbHVlc1syXS50b0ludCgpLmNvZXJjZUluKDAsIDI1NSkpCiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgKGNzcy5zdGFydHNXaXRoKCIjIikgJiYgY3NzLmxlbmd0aCA9PSA5KSB7CiAgICAgICAgICAgICAgICAgICAgKCIjIiArIGNzcy50YWtlTGFzdCgyKSArIGNzcy5zdWJzdHJpbmcoMSwgNykpLnRvQ29sb3JJbnQoKQogICAgICAgICAgICAgICAgfSBlbHNlIGNzcy50b0NvbG9ySW50KCkKICAgICAgICAgICAgfS5nZXRPck51bGwoKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.help.book.highlight
+
+import android.graphics.Color
+import android.graphics.Typeface
+import android.text.Spannable
+import android.text.SpannableStringBuilder
+import android.text.TextPaint
+import android.text.style.AbsoluteSizeSpan
+import android.text.style.StyleSpan
+import android.text.style.MetricAffectingSpan
+import androidx.core.graphics.toColorInt
+import io.legado.app.help.reader.ReaderAssetReferences
+import io.legado.app.help.reader.ReaderAssets
+import io.legado.app.ui.book.read.page.entities.TextLine
+import io.legado.app.ui.book.read.page.entities.column.BaseColumn
+import io.legado.app.ui.book.read.page.entities.column.TextBaseColumn
+import io.legado.app.ui.book.read.page.entities.column.TextColumn
+import io.legado.app.ui.book.read.page.entities.column.TextHtmlColumn
+
+/** Native paint spans share the matcher; complex box/image CSS is handled by the Direct renderer. */
+class NativeHighlights(rules: List<HighlightRule>, palette: HighlightStyle.Palette) {
+    private val matcher = HighlightMatcher(rules)
+    private val styles = rules.associate { rule ->
+        rule.id to HighlightStyle.declarations(rule, palette) { "" }
+    }
+    private val fonts = rules.flatMap { ReaderAssetReferences.fontIds(it.styleCssText) }.distinct()
+        .associateWith { ReaderAssets.typeface(it) }
+    private fun typeface(style: Map<String, String>): Typeface? =
+        ReaderAssetReferences.fontIds(style["font-family"].orEmpty()).firstNotNullOfOrNull { fonts[it] }
+    data class Run(val start: Int, val end: Int, val style: Map<String, String>)
+    data class Prepared(val text: CharSequence, val runs: List<Run>, val metricsChanged: Boolean, val scale: Float)
+
+    fun prepare(text: String, title: Boolean, paint: TextPaint): Prepared {
+        val matches = matcher.matches(text, title)
+        if (matches.isEmpty()) return Prepared(text, emptyList(), false, 1f)
+        val cuts = (listOf(0, text.length) + matches.flatMap { listOf(it.start, it.end) }).distinct().sorted()
+        val runs = cuts.zipWithNext().mapNotNull { (start, end) ->
+            val active = matches.filter { it.start <= start && it.end >= end }
+            if (active.isEmpty()) null else Run(start, end, buildMap {
+                active.forEach { putAll(styles[it.rule.id].orEmpty()) }
+            })
+        }
+        val spanned = SpannableStringBuilder(text)
+        var changed = false
+        var scale = 1f
+        runs.forEach { run ->
+            typeface(run.style)?.let { face ->
+                spanned.setSpan(ResourceFontSpan(face), run.start, run.end, Spannable.SPAN_EXCLUSIVE_EXCLUSIVE)
+                changed = true
+                val metrics = TextPaint(paint).apply {
+                    typeface = face
+                    textSize = textSize(run.style, paint.textSize)
+                }.fontMetrics
+                val base = paint.fontMetrics
+                scale = maxOf(scale, ((metrics.bottom - metrics.top) / (base.bottom - base.top).coerceAtLeast(1f)).coerceIn(1f, 3f))
+            }
+            val size = textSize(run.style, paint.textSize)
+            if (size != paint.textSize) {
+                spanned.setSpan(AbsoluteSizeSpan(size.toInt()), run.start, run.end, Spannable.SPAN_EXCLUSIVE_EXCLUSIVE)
+                changed = true
+                scale = maxOf(scale, size / paint.textSize)
+            }
+            val style = fontStyle(run.style)
+            if (style != Typeface.NORMAL) {
+                spanned.setSpan(StyleSpan(style), run.start, run.end, Spannable.SPAN_EXCLUSIVE_EXCLUSIVE)
+                changed = true
+            }
+        }
+        return Prepared(if (changed) spanned else text, runs, changed, scale)
+    }
+
+    fun measure(prepared: Prepared, paint: TextPaint, widths: FloatArray) {
+        if (!prepared.metricsChanged) return
+        val text = prepared.text.toString()
+        prepared.runs.forEach { run ->
+            val copy = TextPaint(paint)
+            copy.textSize = textSize(run.style, paint.textSize)
+            val combinedStyle = (paint.typeface?.style ?: Typeface.NORMAL) or fontStyle(run.style)
+            copy.typeface = Typeface.create(typeface(run.style) ?: paint.typeface, when (combinedStyle) {
+                Typeface.BOLD -> Typeface.BOLD
+                Typeface.ITALIC -> Typeface.ITALIC
+                Typeface.BOLD_ITALIC -> Typeface.BOLD_ITALIC
+                else -> Typeface.NORMAL
+            })
+            val measured = FloatArray(run.end - run.start)
+            copy.getTextWidths(text, run.start, run.end, measured)
+            measured.copyInto(widths, run.start)
+        }
+    }
+
+    fun apply(line: TextLine, lineStart: Int, prepared: Prepared, paint: TextPaint) {
+        if (prepared.runs.isEmpty()) return
+        var offset = lineStart
+        line.mapColumns { column ->
+            val start = offset
+            offset += (column as? TextBaseColumn)?.charData?.length ?: 1
+            val run = prepared.runs.lastOrNull { start < it.end && offset > it.start }
+            if (run == null || column !is TextBaseColumn) column
+            else decorate(column, run.style, paint)
+        }
+    }
+
+    private fun decorate(column: TextBaseColumn, style: Map<String, String>, paint: TextPaint): BaseColumn {
+        val old = column as? TextHtmlColumn
+        if (old == null && column !is TextColumn) return column
+        val fontStyle = fontStyle(style)
+        val decoration = style["text-decoration-line"] ?: style["text-decoration"].orEmpty()
+        return TextHtmlColumn(
+            start = column.start, end = column.end, charData = column.charData,
+            mTextSize = old?.mTextSize ?: textSize(style, paint.textSize),
+            mTextColor = parseColor(style["color"]) ?: old?.mTextColor,
+            linkUrl = old?.linkUrl,
+            isBold = fontStyle and Typeface.BOLD != 0 || old?.isBold == true,
+            isItalic = fontStyle and Typeface.ITALIC != 0 || old?.isItalic == true,
+            isUnderline = decoration.contains("underline") || old?.isUnderline == true,
+            isStrikethrough = decoration.contains("line-through") || old?.isStrikethrough == true,
+            backgroundColor = parseColor(style["background-color"]) ?: old?.backgroundColor,
+            htmlTypeface = typeface(style) ?: old?.htmlTypeface ?: paint.typeface
+        )
+    }
+
+    private class ResourceFontSpan(private val face: Typeface) : MetricAffectingSpan() {
+        override fun updateDrawState(tp: TextPaint) = apply(tp)
+        override fun updateMeasureState(tp: TextPaint) = apply(tp)
+        private fun apply(tp: TextPaint) { tp.typeface = Typeface.create(face, tp.typeface?.style ?: Typeface.NORMAL) }
+    }
+
+    companion object {
+        private fun fontStyle(style: Map<String, String>): Int =
+            (if (style["font-weight"] == "bold" || (style["font-weight"]?.toIntOrNull() ?: 0) >= 600) Typeface.BOLD else 0) or
+                (if (style["font-style"] in setOf("italic", "oblique")) Typeface.ITALIC else 0)
+
+        private fun textSize(style: Map<String, String>, base: Float): Float {
+            val value = style["font-size"] ?: return base
+            val number = Regex("^[0-9.]+").find(value)?.value?.toFloatOrNull() ?: return base
+            val size = when {
+                value.endsWith("em") -> base * number
+                value.endsWith("%") -> base * number / 100f
+                value.endsWith("px") -> number * splitties.init.appCtx.resources.displayMetrics.density
+                else -> base
+            }
+            return size.coerceIn(base * .5f, base * 3f)
+        }
+
+        fun parseColor(css: String?): Int? {
+            css ?: return null
+            return runCatching {
+                if (css.startsWith("rgb")) {
+                    val values = css.substringAfter('(').substringBefore(')').split(',').map { it.trim().toFloat() }
+                    require(values.size in 3..4)
+                    Color.argb(((values.getOrNull(3) ?: 1f).coerceIn(0f, 1f) * 255).toInt(),
+                        values[0].toInt().coerceIn(0, 255), values[1].toInt().coerceIn(0, 255), values[2].toInt().coerceIn(0, 255))
+                } else if (css.startsWith("#") && css.length == 9) {
+                    ("#" + css.takeLast(2) + css.substring(1, 7)).toColorInt()
+                } else css.toColorInt()
+            }.getOrNull()
+        }
+    }
+}

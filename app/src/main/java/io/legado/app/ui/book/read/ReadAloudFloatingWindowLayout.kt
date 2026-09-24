@@ -1,1 +1,76 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9JbnQKCmludGVybmFsIGRhdGEgY2xhc3MgUmVhZEFsb3VkRmxvYXRpbmdXaW5kb3dCb3VuZHMoCiAgICB2YWwgbWluWDogSW50LAogICAgdmFsIG1heFg6IEludCwKICAgIHZhbCBtaW5ZOiBJbnQsCiAgICB2YWwgbWF4WTogSW50CikKCmludGVybmFsIG9iamVjdCBSZWFkQWxvdWRGbG9hdGluZ1dpbmRvd0xheW91dCB7CgogICAgZnVuIGJvdW5kcygKICAgICAgICBzY3JlZW5XaWR0aDogSW50LAogICAgICAgIHNjcmVlbkhlaWdodDogSW50LAogICAgICAgIGluc2V0TGVmdDogSW50LAogICAgICAgIGluc2V0VG9wOiBJbnQsCiAgICAgICAgaW5zZXRSaWdodDogSW50LAogICAgICAgIGluc2V0Qm90dG9tOiBJbnQsCiAgICAgICAgd2luZG93V2lkdGg6IEludCwKICAgICAgICB3aW5kb3dIZWlnaHQ6IEludCwKICAgICAgICBzaWRlTWFyZ2luOiBJbnQsCiAgICAgICAgYm90dG9tTWFyZ2luOiBJbnQKICAgICk6IFJlYWRBbG91ZEZsb2F0aW5nV2luZG93Qm91bmRzIHsKICAgICAgICB2YWwgbWluWCA9IChpbnNldExlZnQgKyBzaWRlTWFyZ2luKS5jb2VyY2VBdExlYXN0KDApCiAgICAgICAgdmFsIG1heFggPSAoc2NyZWVuV2lkdGggLSBpbnNldFJpZ2h0IC0gd2luZG93V2lkdGggLSBzaWRlTWFyZ2luKS5jb2VyY2VBdExlYXN0KG1pblgpCiAgICAgICAgdmFsIG1pblkgPSAoaW5zZXRUb3AgKyBzaWRlTWFyZ2luKS5jb2VyY2VBdExlYXN0KDApCiAgICAgICAgdmFsIG1heFkgPSAoc2NyZWVuSGVpZ2h0IC0gaW5zZXRCb3R0b20gLSB3aW5kb3dIZWlnaHQgLSBib3R0b21NYXJnaW4pLmNvZXJjZUF0TGVhc3QobWluWSkKICAgICAgICByZXR1cm4gUmVhZEFsb3VkRmxvYXRpbmdXaW5kb3dCb3VuZHMobWluWCwgbWF4WCwgbWluWSwgbWF4WSkKICAgIH0KCiAgICBmdW4geEZvclNpZGUoc2lkZTogSW50LCBib3VuZHM6IFJlYWRBbG91ZEZsb2F0aW5nV2luZG93Qm91bmRzKTogSW50IHsKICAgICAgICByZXR1cm4gaWYgKHNpZGUuY29lcmNlSW4oMCwgMSkgPT0gMCkgYm91bmRzLm1pblggZWxzZSBib3VuZHMubWF4WAogICAgfQoKICAgIGZ1biBzaWRlRm9yWCh4OiBJbnQsIGJvdW5kczogUmVhZEFsb3VkRmxvYXRpbmdXaW5kb3dCb3VuZHMpOiBJbnQgewogICAgICAgIHZhbCBjZW50ZXIgPSBib3VuZHMubWluWCArIChib3VuZHMubWF4WCAtIGJvdW5kcy5taW5YKSAvIDJmCiAgICAgICAgcmV0dXJuIGlmICh4IDwgY2VudGVyKSAwIGVsc2UgMQogICAgfQoKICAgIGZ1biB5Rm9yUGVyY2VudChwZXJjZW50OiBJbnQsIGJvdW5kczogUmVhZEFsb3VkRmxvYXRpbmdXaW5kb3dCb3VuZHMpOiBJbnQgewogICAgICAgIHZhbCByYW5nZSA9IGJvdW5kcy5tYXhZIC0gYm91bmRzLm1pblkKICAgICAgICBpZiAocmFuZ2UgPD0gMCkgcmV0dXJuIGJvdW5kcy5taW5ZCiAgICAgICAgcmV0dXJuIGJvdW5kcy5taW5ZICsgKHJhbmdlICogcGVyY2VudC5jb2VyY2VJbigwLCAxMDApIC8gMTAwZikucm91bmRUb0ludCgpCiAgICB9CgogICAgZnVuIHBlcmNlbnRGb3JZKHk6IEludCwgYm91bmRzOiBSZWFkQWxvdWRGbG9hdGluZ1dpbmRvd0JvdW5kcyk6IEludCB7CiAgICAgICAgdmFsIHJhbmdlID0gYm91bmRzLm1heFkgLSBib3VuZHMubWluWQogICAgICAgIGlmIChyYW5nZSA8PSAwKSByZXR1cm4gMAogICAgICAgIHJldHVybiAoKCh5LmNvZXJjZUluKGJvdW5kcy5taW5ZLCBib3VuZHMubWF4WSkgLSBib3VuZHMubWluWSkgKiAxMDBmKSAvIHJhbmdlKQogICAgICAgICAgICAucm91bmRUb0ludCgpCiAgICAgICAgICAgIC5jb2VyY2VJbigwLCAxMDApCiAgICB9CgogICAgZnVuIHJlYWRlckhlaWdodChhdmFpbGFibGVIZWlnaHQ6IEludCwgbWluSGVpZ2h0OiBJbnQsIGhlaWdodFBlcmNlbnQ6IEludCk6IEludCB7CiAgICAgICAgaWYgKGF2YWlsYWJsZUhlaWdodCA8PSAwKSByZXR1cm4gMAogICAgICAgIHZhbCBzYWZlTWluSGVpZ2h0ID0gbWluSGVpZ2h0LmNvZXJjZUluKDAsIGF2YWlsYWJsZUhlaWdodCkKICAgICAgICByZXR1cm4gKGF2YWlsYWJsZUhlaWdodCAqIGhlaWdodFBlcmNlbnQuY29lcmNlSW4oMCwgMTAwKSAvIDEwMGYpCiAgICAgICAgICAgIC5yb3VuZFRvSW50KCkKICAgICAgICAgICAgLmNvZXJjZUluKHNhZmVNaW5IZWlnaHQsIGF2YWlsYWJsZUhlaWdodCkKICAgIH0KCiAgICBmdW4gZWRnZUJhbGxYKHNpZGU6IEludCwgc2NyZWVuV2lkdGg6IEludCwgd2luZG93U2l6ZTogSW50KTogSW50IHsKICAgICAgICB2YWwgaGFsZldpbmRvdyA9IHdpbmRvd1NpemUuY29lcmNlQXRMZWFzdCgwKSAvIDIKICAgICAgICByZXR1cm4gaWYgKHNpZGUuY29lcmNlSW4oMCwgMSkgPT0gMCkgewogICAgICAgICAgICAtaGFsZldpbmRvdwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHNjcmVlbldpZHRoLmNvZXJjZUF0TGVhc3QoaGFsZldpbmRvdykgLSBoYWxmV2luZG93CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzaG91bGRTdXBwcmVzcyhwYW5lbFZpc2libGU6IEJvb2xlYW4sIGFwcEZvcmVncm91bmQ6IEJvb2xlYW4pOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gcGFuZWxWaXNpYmxlICYmIGFwcEZvcmVncm91bmQKICAgIH0KfQo=
+package io.legado.app.ui.book.read
+
+import kotlin.math.roundToInt
+
+internal data class ReadAloudFloatingWindowBounds(
+    val minX: Int,
+    val maxX: Int,
+    val minY: Int,
+    val maxY: Int
+)
+
+internal object ReadAloudFloatingWindowLayout {
+
+    fun bounds(
+        screenWidth: Int,
+        screenHeight: Int,
+        insetLeft: Int,
+        insetTop: Int,
+        insetRight: Int,
+        insetBottom: Int,
+        windowWidth: Int,
+        windowHeight: Int,
+        sideMargin: Int,
+        bottomMargin: Int
+    ): ReadAloudFloatingWindowBounds {
+        val minX = (insetLeft + sideMargin).coerceAtLeast(0)
+        val maxX = (screenWidth - insetRight - windowWidth - sideMargin).coerceAtLeast(minX)
+        val minY = (insetTop + sideMargin).coerceAtLeast(0)
+        val maxY = (screenHeight - insetBottom - windowHeight - bottomMargin).coerceAtLeast(minY)
+        return ReadAloudFloatingWindowBounds(minX, maxX, minY, maxY)
+    }
+
+    fun xForSide(side: Int, bounds: ReadAloudFloatingWindowBounds): Int {
+        return if (side.coerceIn(0, 1) == 0) bounds.minX else bounds.maxX
+    }
+
+    fun sideForX(x: Int, bounds: ReadAloudFloatingWindowBounds): Int {
+        val center = bounds.minX + (bounds.maxX - bounds.minX) / 2f
+        return if (x < center) 0 else 1
+    }
+
+    fun yForPercent(percent: Int, bounds: ReadAloudFloatingWindowBounds): Int {
+        val range = bounds.maxY - bounds.minY
+        if (range <= 0) return bounds.minY
+        return bounds.minY + (range * percent.coerceIn(0, 100) / 100f).roundToInt()
+    }
+
+    fun percentForY(y: Int, bounds: ReadAloudFloatingWindowBounds): Int {
+        val range = bounds.maxY - bounds.minY
+        if (range <= 0) return 0
+        return (((y.coerceIn(bounds.minY, bounds.maxY) - bounds.minY) * 100f) / range)
+            .roundToInt()
+            .coerceIn(0, 100)
+    }
+
+    fun readerHeight(availableHeight: Int, minHeight: Int, heightPercent: Int): Int {
+        if (availableHeight <= 0) return 0
+        val safeMinHeight = minHeight.coerceIn(0, availableHeight)
+        return (availableHeight * heightPercent.coerceIn(0, 100) / 100f)
+            .roundToInt()
+            .coerceIn(safeMinHeight, availableHeight)
+    }
+
+    fun edgeBallX(side: Int, screenWidth: Int, windowSize: Int): Int {
+        val halfWindow = windowSize.coerceAtLeast(0) / 2
+        return if (side.coerceIn(0, 1) == 0) {
+            -halfWindow
+        } else {
+            screenWidth.coerceAtLeast(halfWindow) - halfWindow
+        }
+    }
+
+    fun shouldSuppress(panelVisible: Boolean, appForeground: Boolean): Boolean {
+        return panelVisible && appForeground
+    }
+}

@@ -1,1 +1,46 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5zZXJ0CmltcG9ydCBhbmRyb2lkeC5yb29tLk9uQ29uZmxpY3RTdHJhdGVneQppbXBvcnQgYW5kcm9pZHgucm9vbS5RdWVyeQppbXBvcnQgYW5kcm9pZHgucm9vbS5VcGRhdGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rQ2hhcHRlcgoKQERhbwppbnRlcmZhY2UgQm9va0NoYXB0ZXJEYW8gewoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBjaGFwdGVycyB3aGVyZSBib29rVXJsID0gOmJvb2tVcmwgYW5kIHRpdGxlIGxpa2UgJyUnfHw6a2V5fHwnJScgb3JkZXIgYnkgYGluZGV4YCIpCiAgICBmdW4gc2VhcmNoKGJvb2tVcmw6IFN0cmluZywga2V5OiBTdHJpbmcpOiBMaXN0PEJvb2tDaGFwdGVyPgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBjaGFwdGVycyB3aGVyZSBib29rVXJsID0gOmJvb2tVcmwgYW5kIGBpbmRleGAgPj0gOnN0YXJ0IGFuZCBgaW5kZXhgIDw9IDplbmQgYW5kIHRpdGxlIGxpa2UgJyUnfHw6a2V5fHwnJScgb3JkZXIgYnkgYGluZGV4YCIpCiAgICBmdW4gc2VhcmNoKGJvb2tVcmw6IFN0cmluZywga2V5OiBTdHJpbmcsIHN0YXJ0OiBJbnQsIGVuZDogSW50KTogTGlzdDxCb29rQ2hhcHRlcj4KCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20gY2hhcHRlcnMgd2hlcmUgYm9va1VybCA9IDpib29rVXJsIG9yZGVyIGJ5IGBpbmRleGAiKQogICAgZnVuIGdldENoYXB0ZXJMaXN0KGJvb2tVcmw6IFN0cmluZyk6IExpc3Q8Qm9va0NoYXB0ZXI+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGNoYXB0ZXJzIHdoZXJlIGJvb2tVcmwgPSA6Ym9va1VybCBhbmQgYGluZGV4YCA+PSA6c3RhcnQgYW5kIGBpbmRleGAgPD0gOmVuZCBvcmRlciBieSBgaW5kZXhgIikKICAgIGZ1biBnZXRDaGFwdGVyTGlzdChib29rVXJsOiBTdHJpbmcsIHN0YXJ0OiBJbnQsIGVuZDogSW50KTogTGlzdDxCb29rQ2hhcHRlcj4KCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20gY2hhcHRlcnMgd2hlcmUgYm9va1VybCA9IDpib29rVXJsIGFuZCBgaW5kZXhgID0gOmluZGV4IikKICAgIGZ1biBnZXRDaGFwdGVyKGJvb2tVcmw6IFN0cmluZywgaW5kZXg6IEludCk6IEJvb2tDaGFwdGVyPwoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSBjaGFwdGVycyB3aGVyZSBib29rVXJsID0gOmJvb2tVcmwgYW5kIGB0aXRsZWAgPSA6dGl0bGUiKQogICAgZnVuIGdldENoYXB0ZXIoYm9va1VybDogU3RyaW5nLCB0aXRsZTogU3RyaW5nKTogQm9va0NoYXB0ZXI/CgogICAgQFF1ZXJ5KCJzZWxlY3QgY291bnQodXJsKSBmcm9tIGNoYXB0ZXJzIHdoZXJlIGJvb2tVcmwgPSA6Ym9va1VybCIpCiAgICBmdW4gZ2V0Q2hhcHRlckNvdW50KGJvb2tVcmw6IFN0cmluZyk6IEludAoKICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQogICAgZnVuIGluc2VydCh2YXJhcmcgYm9va0NoYXB0ZXI6IEJvb2tDaGFwdGVyKQoKICAgIEBVcGRhdGUKICAgIGZ1biB1cGRhdGUodmFyYXJnIGJvb2tDaGFwdGVyOiBCb29rQ2hhcHRlcikKCiAgICBAUXVlcnkoImRlbGV0ZSBmcm9tIGNoYXB0ZXJzIHdoZXJlIGJvb2tVcmwgPSA6Ym9va1VybCIpCiAgICBmdW4gZGVsQnlCb29rKGJvb2tVcmw6IFN0cmluZykKCiAgICBAUXVlcnkoInVwZGF0ZSBjaGFwdGVycyBzZXQgd29yZENvdW50ID0gOndvcmRDb3VudCB3aGVyZSBib29rVXJsID0gOmJvb2tVcmwgYW5kIHVybCA9IDp1cmwiKQogICAgZnVuIHVwV29yZENvdW50KGJvb2tVcmw6IFN0cmluZywgdXJsOiBTdHJpbmcsIHdvcmRDb3VudDogU3RyaW5nKQoKfQ==
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import androidx.room.Update
+import io.legado.app.data.entities.BookChapter
+
+@Dao
+interface BookChapterDao {
+
+    @Query("SELECT * FROM chapters where bookUrl = :bookUrl and title like '%'||:key||'%' order by `index`")
+    fun search(bookUrl: String, key: String): List<BookChapter>
+
+    @Query("SELECT * FROM chapters where bookUrl = :bookUrl and `index` >= :start and `index` <= :end and title like '%'||:key||'%' order by `index`")
+    fun search(bookUrl: String, key: String, start: Int, end: Int): List<BookChapter>
+
+    @Query("select * from chapters where bookUrl = :bookUrl order by `index`")
+    fun getChapterList(bookUrl: String): List<BookChapter>
+
+    @Query("select * from chapters where bookUrl = :bookUrl and `index` >= :start and `index` <= :end order by `index`")
+    fun getChapterList(bookUrl: String, start: Int, end: Int): List<BookChapter>
+
+    @Query("select * from chapters where bookUrl = :bookUrl and `index` = :index")
+    fun getChapter(bookUrl: String, index: Int): BookChapter?
+
+    @Query("select * from chapters where bookUrl = :bookUrl and `title` = :title")
+    fun getChapter(bookUrl: String, title: String): BookChapter?
+
+    @Query("select count(url) from chapters where bookUrl = :bookUrl")
+    fun getChapterCount(bookUrl: String): Int
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg bookChapter: BookChapter)
+
+    @Update
+    fun update(vararg bookChapter: BookChapter)
+
+    @Query("delete from chapters where bookUrl = :bookUrl")
+    fun delByBook(bookUrl: String)
+
+    @Query("update chapters set wordCount = :wordCount where bookUrl = :bookUrl and url = :url")
+    fun upWordCount(bookUrl: String, url: String, wordCount: String)
+
+}

@@ -1,1 +1,61 @@
-IyBMZWdhZG8gRG93bmxvYWQgR2F0ZQoKQ2xvdWRmbGFyZSBXb3JrZXIgZG93bmxvYWQgZ2F0ZSBmb3IgdGhlIHByaXZhdGUgQVJNNjQgQVBLIHN0b3JlZCBpbiBDbG91ZGZsYXJlIFIyLgoKVGhlIFdvcmtlciBjaGVja3MgYERPV05MT0FEX0tFWWAsIHJlYWRzIHVwZGF0ZSBtZXRhZGF0YSBmcm9tIFIyLCBhbmQgc3RyZWFtcyB0aGUgQVBLIGZyb20gUjIuIEdpdEh1YiBSZWxlYXNlIGNhbiByZW1haW4gYXMgYSBiYWNrdXAgcmVjb3JkLCBidXQgZG93bmxvYWRzIG5vIGxvbmdlciBkZXBlbmQgb24gR2l0SHViLgoKIyMgUjIgT2JqZWN0cwoKQ2lyY2xlQ0kgd3JpdGVzIHRoZXNlIGZpeGVkIG9iamVjdHMgb24gZXZlcnkgcmVsZWFzZSBidWlsZDoKCi0gYGxlZ2Fkby1hcm02NC12OGEuYXBrYAotIGBsYXRlc3QuanNvbmAKClRoZSBBUEsga2V5IGlzIG92ZXJ3cml0dGVuIG9uIGV2ZXJ5IGJ1aWxkIHRvIGF2b2lkIGFjY3VtdWxhdGluZyBvbGQgQVBLIGZpbGVzLgoKIyMgQ29uZmlndXJlCgpgd3JhbmdsZXIudG9tbGAgYmluZHMgdGhlIFIyIGJ1Y2tldDoKCmBgYHRvbWwKW1tyMl9idWNrZXRzXV0KYmluZGluZyA9ICJBUEtfQlVDS0VUIgpidWNrZXRfbmFtZSA9ICJteWJ1Z2dldCIKYGBgCgpTdG9yZSB0aGUgZG93bmxvYWQgcGFzc3dvcmQgYXMgYSBXb3JrZXIgc2VjcmV0OgoKYGBgcG93ZXJzaGVsbApjZCBjbG91ZGZsYXJlL2Rvd25sb2FkLWdhdGUKbnBtIGluc3RhbGwKbnB4IHdyYW5nbGVyIHNlY3JldCBwdXQgRE9XTkxPQURfS0VZCmBgYAoKIyMgUnVuIExvY2FsbHkKCkNyZWF0ZSBgLmRldi52YXJzYCBmb3IgbG9jYWwgdGVzdGluZyBvbmx5OgoKYGBgdGV4dApET1dOTE9BRF9LRVk9eW91ci1kb3dubG9hZC1rZXkKYGBgCgpUaGVuIHN0YXJ0IHRoZSBXb3JrZXI6CgpgYGBwb3dlcnNoZWxsCm5wbSBydW4gZGV2CmBgYAoKIyMgRGVwbG95CgpgYGBwb3dlcnNoZWxsCm5wbSBydW4gZGVwbG95CmBgYAoKIyMgQVBJCgpUaGUgQW5kcm9pZCBhcHAgY2FuIHVzZSB0aGUgV29ya2VyIHJvb3QgVVJMIGFzIGl0cyBpbnRlcm5hbCBiZXRhIHVwZGF0ZSBhZGRyZXNzOgoKLSBgR0VUIC9sYXRlc3RgIHdpdGggaGVhZGVyIGBYLURvd25sb2FkLUtleTogPERPV05MT0FEX0tFWT5gIHJldHVybnMgbWV0YWRhdGEuCi0gYEdFVCAvZG93bmxvYWRgIHdpdGggaGVhZGVyIGBYLURvd25sb2FkLUtleTogPERPV05MT0FEX0tFWT5gIHN0cmVhbXMgdGhlIEFQSy4KClRoZSB3ZWIgZm9ybSBhdCBgL2Agc2VuZHMgdGhlIGtleSB2aWEgYFBPU1QgL2Rvd25sb2FkYC4K
+# Legado Download Gate
+
+Cloudflare Worker download gate for the private ARM64 APK stored in Cloudflare R2.
+
+The Worker checks `DOWNLOAD_KEY`, reads update metadata from R2, and streams the APK from R2. GitHub Release can remain as a backup record, but downloads no longer depend on GitHub.
+
+## R2 Objects
+
+CircleCI writes these fixed objects on every release build:
+
+- `legado-arm64-v8a.apk`
+- `latest.json`
+
+The APK key is overwritten on every build to avoid accumulating old APK files.
+
+## Configure
+
+`wrangler.toml` binds the R2 bucket:
+
+```toml
+[[r2_buckets]]
+binding = "APK_BUCKET"
+bucket_name = "mybugget"
+```
+
+Store the download password as a Worker secret:
+
+```powershell
+cd cloudflare/download-gate
+npm install
+npx wrangler secret put DOWNLOAD_KEY
+```
+
+## Run Locally
+
+Create `.dev.vars` for local testing only:
+
+```text
+DOWNLOAD_KEY=your-download-key
+```
+
+Then start the Worker:
+
+```powershell
+npm run dev
+```
+
+## Deploy
+
+```powershell
+npm run deploy
+```
+
+## API
+
+The Android app can use the Worker root URL as its internal beta update address:
+
+- `GET /latest` with header `X-Download-Key: <DOWNLOAD_KEY>` returns metadata.
+- `GET /download` with header `X-Download-Key: <DOWNLOAD_KEY>` streams the APK.
+
+The web form at `/` sends the key via `POST /download`.

@@ -1,1 +1,45 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC50ZXh0LlRleHRQYWludAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5ib29rLnJlYWQucGFnZS5wcm92aWRlci5DaGFwdGVyUHJvdmlkZXIucmV2aWV3Q2hhcgoKdmFsIFRleHRQYWludC50ZXh0SGVpZ2h0OiBGbG9hdAogICAgZ2V0KCkgPSBmb250TWV0cmljcy5ydW4geyBkZXNjZW50IC0gYXNjZW50ICsgbGVhZGluZyB9CgovKioKICog6I635Y+W5paH5pys5Lit5q+P5Liq5a2X56ym55qE5a695bqmCiAqCiAqIOiwg+eUqCBnZXRUZXh0V2lkdGhzIOiOt+WPluavj+S4quWtl+espuWuveW6pgogKiBBbmRyb2lkIDE1IOmAgumFje+8muiAg+iZkSBsZXR0ZXJTcGFjaW5nIOWxnuaAp+WvuemmluWwvuWtl+espuWuveW6pueahOW9seWTje+8jAogKiDlr7nnrKzkuIDkuKrlkozmnIDlkI7kuIDkuKrpnZ7pm7blrr3luqblrZfnrKblop7liqDljYrkuKrlrZfnrKbpl7Tot53nmoTooaXlgb8KICoKICogQHBhcmFtIHRleHQg6KaB5rWL6YeP55qE5paH5pysCiAqIEBwYXJhbSB3aWR0aHMg5a2Y5YKo5q+P5Liq5a2X56ym5a695bqm55qE5pWw57uE77yM6ZW/5bqm5LiO5paH5pys6ZW/5bqm5LiA6Ie0CiAqLwpmdW4gVGV4dFBhaW50LmdldFRleHRXaWR0aHNDb21wYXQodGV4dDogU3RyaW5nLCB3aWR0aHM6IEZsb2F0QXJyYXksIHJldmlld0NoYXJXaWR0aDogRmxvYXQpIHsKICAgIGdldFRleHRXaWR0aHModGV4dCwgd2lkdGhzKQogICAgdmFsIGxhc3RSZXZpZXcgPSB0ZXh0Lmxhc3RPck51bGwoKSA9PSByZXZpZXdDaGFyCiAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuVkFOSUxMQV9JQ0VfQ1JFQU0pIHsKICAgICAgICB2YWwgbGV0dGVyU3BhY2luZyA9IGxldHRlclNwYWNpbmcgKiB0ZXh0U2l6ZQogICAgICAgIHZhbCBsZXR0ZXJTcGFjaW5nSGFsZiA9IGxldHRlclNwYWNpbmcgKiAwLjVmCiAgICAgICAgZm9yIChpIGluIHdpZHRocy5pbmRpY2VzKSB7CiAgICAgICAgICAgIGlmICh3aWR0aHNbaV0gPiAwKSB7CiAgICAgICAgICAgICAgICB3aWR0aHNbaV0gKz0gbGV0dGVyU3BhY2luZ0hhbGYKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKGxhc3RSZXZpZXcpIHsKICAgICAgICAgICAgd2lkdGhzW3RleHQubGFzdEluZGV4XSArPSBsZXR0ZXJTcGFjaW5nCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBmb3IgKGkgaW4gdGV4dC5sYXN0SW5kZXggZG93blRvIDApIHsKICAgICAgICAgICAgaWYgKHdpZHRoc1tpXSA+IDApIHsKICAgICAgICAgICAgICAgIHdpZHRoc1tpXSArPSBsZXR0ZXJTcGFjaW5nSGFsZgogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0gZWxzZSBpZiAobGFzdFJldmlldykgewogICAgICAgIHdpZHRoc1t0ZXh0Lmxhc3RJbmRleF0gPSByZXZpZXdDaGFyV2lkdGgKICAgIH0KfQo=
+package io.legado.app.utils
+
+import android.os.Build
+import android.text.TextPaint
+import io.legado.app.ui.book.read.page.provider.ChapterProvider.reviewChar
+
+val TextPaint.textHeight: Float
+    get() = fontMetrics.run { descent - ascent + leading }
+
+/**
+ * 获取文本中每个字符的宽度
+ *
+ * 调用 getTextWidths 获取每个字符宽度
+ * Android 15 适配：考虑 letterSpacing 属性对首尾字符宽度的影响，
+ * 对第一个和最后一个非零宽度字符增加半个字符间距的补偿
+ *
+ * @param text 要测量的文本
+ * @param widths 存储每个字符宽度的数组，长度与文本长度一致
+ */
+fun TextPaint.getTextWidthsCompat(text: String, widths: FloatArray, reviewCharWidth: Float) {
+    getTextWidths(text, widths)
+    val lastReview = text.lastOrNull() == reviewChar
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.VANILLA_ICE_CREAM) {
+        val letterSpacing = letterSpacing * textSize
+        val letterSpacingHalf = letterSpacing * 0.5f
+        for (i in widths.indices) {
+            if (widths[i] > 0) {
+                widths[i] += letterSpacingHalf
+                break
+            }
+        }
+        if (lastReview) {
+            widths[text.lastIndex] += letterSpacing
+            return
+        }
+        for (i in text.lastIndex downTo 0) {
+            if (widths[i] > 0) {
+                widths[i] += letterSpacingHalf
+                break
+            }
+        }
+    } else if (lastReview) {
+        widths[text.lastIndex] = reviewCharWidth
+    }
+}

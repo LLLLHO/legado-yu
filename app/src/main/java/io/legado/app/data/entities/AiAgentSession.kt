@@ -1,1 +1,57 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKCkBFbnRpdHkoCiAgICB0YWJsZU5hbWUgPSAiYWlfYWdlbnRfc2Vzc2lvbnMiLAogICAgaW5kaWNlcyA9IFsKICAgICAgICBJbmRleCh2YWx1ZSA9IFsic2NvcGUiLCAidXBkYXRlZEF0Il0pLAogICAgICAgIEluZGV4KHZhbHVlID0gWyJzdGF0dXMiLCAidXBkYXRlZEF0Il0pCiAgICBdCikKZGF0YSBjbGFzcyBBaUFnZW50U2Vzc2lvbigKICAgIEBQcmltYXJ5S2V5CiAgICB2YWwgc2Vzc2lvbklkOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIHNjb3BlOiBTdHJpbmcgPSBTQ09QRV9DSEFULAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgc3RhdHVzOiBTdHJpbmcgPSBTVEFUVVNfSURMRSwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIGN1cnJlbnRHb2FsOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIGN1cnJlbnRUYXNrOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIGN1cnJlbnRTdGVwOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIGNvbnRleHRKc29uOiBTdHJpbmcgPSAiIiwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIHBlbmRpbmdDb25maXJtYXRpb25zSnNvbjogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCByZXRyeVN0YXRlSnNvbjogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBsYXN0RXJyb3I6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFsIGNyZWF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjAiKQogICAgdmFsIHVwZGF0ZWRBdDogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCikgewogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFNDT1BFX0NIQVQgPSAiY2hhdCIKICAgICAgICBjb25zdCB2YWwgU0NPUEVfUkVBRF9BSSA9ICJyZWFkX2FpIgogICAgICAgIGNvbnN0IHZhbCBTQ09QRV9ST0xFUExBWSA9ICJyb2xlcGxheSIKICAgICAgICBjb25zdCB2YWwgU0NPUEVfUkVBRF9BTE9VRF9ST0xFID0gInJlYWRfYWxvdWRfcm9sZSIKICAgICAgICBjb25zdCB2YWwgU0NPUEVfUkVBRF9BTE9VRF9BVURJTyA9ICJyZWFkX2Fsb3VkX2F1ZGlvIgoKICAgICAgICBjb25zdCB2YWwgU1RBVFVTX0lETEUgPSAiaWRsZSIKICAgICAgICBjb25zdCB2YWwgU1RBVFVTX1JVTk5JTkcgPSAicnVubmluZyIKICAgICAgICBjb25zdCB2YWwgU1RBVFVTX1dBSVRJTkdfUkVTVU1FID0gIndhaXRpbmdfcmVzdW1lIgogICAgICAgIGNvbnN0IHZhbCBTVEFUVVNfV0FJVElOR19VU0VSID0gIndhaXRpbmdfdXNlciIKICAgICAgICBjb25zdCB2YWwgU1RBVFVTX0RPTkUgPSAiZG9uZSIKICAgICAgICBjb25zdCB2YWwgU1RBVFVTX0ZBSUxFRCA9ICJmYWlsZWQiCiAgICAgICAgY29uc3QgdmFsIFNUQVRVU19DQU5DRUxMRUQgPSAiY2FuY2VsbGVkIgogICAgICAgIGNvbnN0IHZhbCBTVEFUVVNfSU5URVJSVVBURUQgPSAiaW50ZXJydXB0ZWQiCiAgICB9Cn0K
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(
+    tableName = "ai_agent_sessions",
+    indices = [
+        Index(value = ["scope", "updatedAt"]),
+        Index(value = ["status", "updatedAt"])
+    ]
+)
+data class AiAgentSession(
+    @PrimaryKey
+    val sessionId: String = "",
+    @ColumnInfo(defaultValue = "")
+    val scope: String = SCOPE_CHAT,
+    @ColumnInfo(defaultValue = "")
+    val status: String = STATUS_IDLE,
+    @ColumnInfo(defaultValue = "")
+    val currentGoal: String = "",
+    @ColumnInfo(defaultValue = "")
+    val currentTask: String = "",
+    @ColumnInfo(defaultValue = "")
+    val currentStep: String = "",
+    @ColumnInfo(defaultValue = "")
+    val contextJson: String = "",
+    @ColumnInfo(defaultValue = "")
+    val pendingConfirmationsJson: String = "",
+    @ColumnInfo(defaultValue = "")
+    val retryStateJson: String = "",
+    @ColumnInfo(defaultValue = "")
+    val lastError: String = "",
+    @ColumnInfo(defaultValue = "0")
+    val createdAt: Long = System.currentTimeMillis(),
+    @ColumnInfo(defaultValue = "0")
+    val updatedAt: Long = System.currentTimeMillis()
+) {
+    companion object {
+        const val SCOPE_CHAT = "chat"
+        const val SCOPE_READ_AI = "read_ai"
+        const val SCOPE_ROLEPLAY = "roleplay"
+        const val SCOPE_READ_ALOUD_ROLE = "read_aloud_role"
+        const val SCOPE_READ_ALOUD_AUDIO = "read_aloud_audio"
+
+        const val STATUS_IDLE = "idle"
+        const val STATUS_RUNNING = "running"
+        const val STATUS_WAITING_RESUME = "waiting_resume"
+        const val STATUS_WAITING_USER = "waiting_user"
+        const val STATUS_DONE = "done"
+        const val STATUS_FAILED = "failed"
+        const val STATUS_CANCELLED = "cancelled"
+        const val STATUS_INTERRUPTED = "interrupted"
+    }
+}

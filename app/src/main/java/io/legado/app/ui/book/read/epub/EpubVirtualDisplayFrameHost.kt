@@ -1,1 +1,310 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgYW5kcm9pZC5hcHAuUHJlc2VudGF0aW9uCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGl4ZWxGb3JtYXQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuQ29sb3JEcmF3YWJsZQppbXBvcnQgYW5kcm9pZC5oYXJkd2FyZS5kaXNwbGF5LkRpc3BsYXlNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLmhhcmR3YXJlLmRpc3BsYXkuVmlydHVhbERpc3BsYXkKaW1wb3J0IGFuZHJvaWQubWVkaWEuSW1hZ2UKaW1wb3J0IGFuZHJvaWQubWVkaWEuSW1hZ2VSZWFkZXIKaW1wb3J0IGFuZHJvaWQub3MuSGFuZGxlcgppbXBvcnQgYW5kcm9pZC5vcy5IYW5kbGVyVGhyZWFkCmltcG9ydCBhbmRyb2lkLm9zLkxvb3BlcgppbXBvcnQgYW5kcm9pZC52aWV3LkRpc3BsYXkKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkLnZpZXcuV2luZG93TWFuYWdlcgppbXBvcnQgYW5kcm9pZC53aWRnZXQuRnJhbWVMYXlvdXQKaW1wb3J0IGphdmEuaW8uQ2xvc2VhYmxlCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5hdG9taWMuQXRvbWljTG9uZwoKLyoqCiAqIE93bnMgYW4gaXNvbGF0ZWQgaGFyZHdhcmUtcmVuZGVyZWQgZGlzcGxheSB3aG9zZSBmaW5hbCBmcmFtZXMgY2FuIGJlIGNhcHR1cmVkCiAqIHdpdGhvdXQgaW5jbHVkaW5nIG92ZXJsYXlzIGZyb20gdGhlIHZpc2libGUgcmVhZGVyIHdpbmRvdy4KICovCmludGVybmFsIGNsYXNzIEVwdWJWaXJ0dWFsRGlzcGxheUZyYW1lSG9zdCgKICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICB2YWwgd2lkdGg6IEludCwKICAgIHZhbCBoZWlnaHQ6IEludCwKICAgIGRlbnNpdHlEcGk6IEludAopIDogQ2xvc2VhYmxlIHsKCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgUGVuZGluZ0NhcHR1cmUoCiAgICAgICAgdmFsIGlkOiBMb25nLAogICAgICAgIHZhbCBtaW5pbXVtRnJhbWVTZXF1ZW5jZTogTG9uZywKICAgICAgICB2YWwgYmVmb3JlRGVsaXZlcnk6ICgoQml0bWFwKSAtPiBVbml0KT8sCiAgICAgICAgdmFsIGNhbGxiYWNrOiAoUmVzdWx0PEJpdG1hcD4pIC0+IFVuaXQKICAgICkKCiAgICBwcml2YXRlIHZhbCBtYWluSGFuZGxlciA9IEhhbmRsZXIoTG9vcGVyLmdldE1haW5Mb29wZXIoKSkKICAgIHByaXZhdGUgdmFsIGNhcHR1cmVUaHJlYWQ6IEhhbmRsZXJUaHJlYWQKICAgIHByaXZhdGUgdmFsIGNhcHR1cmVIYW5kbGVyOiBIYW5kbGVyCiAgICBwcml2YXRlIHZhbCBpbWFnZVJlYWRlcjogSW1hZ2VSZWFkZXIKICAgIHByaXZhdGUgdmFsIGZyYW1lU2VxdWVuY2UgPSBBdG9taWNMb25nKDBMKQogICAgcHJpdmF0ZSB2YWwgcmVxdWVzdFNlcXVlbmNlID0gQXRvbWljTG9uZygwTCkKICAgIHByaXZhdGUgdmFsIHN0YXRlTG9jayA9IEFueSgpCiAgICBwcml2YXRlIHZhciBwZW5kaW5nQ2FwdHVyZTogUGVuZGluZ0NhcHR1cmU/ID0gbnVsbAogICAgQFZvbGF0aWxlCiAgICBwcml2YXRlIHZhciBjbG9zZWQgPSBmYWxzZQoKICAgIHByaXZhdGUgdmFsIHZpcnR1YWxEaXNwbGF5OiBWaXJ0dWFsRGlzcGxheQogICAgcHJpdmF0ZSB2YWwgcHJlc2VudGF0aW9uOiBSZW5kZXJQcmVzZW50YXRpb24KCiAgICB2YWwgcmVuZGVyQ29udGV4dDogQ29udGV4dAogICAgICAgIGdldCgpID0gcHJlc2VudGF0aW9uLmNvbnRleHQKCiAgICBpbml0IHsKICAgICAgICBjaGVjayhMb29wZXIubXlMb29wZXIoKSA9PSBMb29wZXIuZ2V0TWFpbkxvb3BlcigpKSB7CiAgICAgICAgICAgICJFUFVCIHZpcnR1YWwgZGlzcGxheSBtdXN0IGJlIGNyZWF0ZWQgb24gdGhlIG1haW4gdGhyZWFkIgogICAgICAgIH0KICAgICAgICByZXF1aXJlKHdpZHRoID4gMCAmJiBoZWlnaHQgPiAwKQogICAgICAgIHJlcXVpcmUoZGVuc2l0eURwaSA+IDApCgogICAgICAgIHZhbCBkaXNwbGF5TWFuYWdlciA9IGNoZWNrTm90TnVsbChjb250ZXh0LmdldFN5c3RlbVNlcnZpY2UoQ29udGV4dC5ESVNQTEFZX1NFUlZJQ0UpIGFzPyBEaXNwbGF5TWFuYWdlcikgewogICAgICAgICAgICAiRVBVQiB2aXJ0dWFsIGRpc3BsYXkgc2VydmljZSBpcyB1bmF2YWlsYWJsZSIKICAgICAgICB9CiAgICAgICAgY2FwdHVyZVRocmVhZCA9IEhhbmRsZXJUaHJlYWQoImVwdWItdmlydHVhbC1mcmFtZSIpCiAgICAgICAgdmFyIHJlYWRlcjogSW1hZ2VSZWFkZXI/ID0gbnVsbAogICAgICAgIHZhciBkaXNwbGF5OiBWaXJ0dWFsRGlzcGxheT8gPSBudWxsCiAgICAgICAgdmFyIHdpbmRvdzogUmVuZGVyUHJlc2VudGF0aW9uPyA9IG51bGwKICAgICAgICB0cnkgewogICAgICAgICAgICBjYXB0dXJlVGhyZWFkLnN0YXJ0KCkKICAgICAgICAgICAgY2FwdHVyZUhhbmRsZXIgPSBIYW5kbGVyKGNhcHR1cmVUaHJlYWQubG9vcGVyKQogICAgICAgICAgICBpbWFnZVJlYWRlciA9IEltYWdlUmVhZGVyLm5ld0luc3RhbmNlKHdpZHRoLCBoZWlnaHQsIFBpeGVsRm9ybWF0LlJHQkFfODg4OCwgTUFYX0lNQUdFUykKICAgICAgICAgICAgICAgIC5hbHNvIHsgcmVhZGVyID0gaXQgfQogICAgICAgICAgICB2aXJ0dWFsRGlzcGxheSA9IGNoZWNrTm90TnVsbCgKICAgICAgICAgICAgICAgIGRpc3BsYXlNYW5hZ2VyLmNyZWF0ZVZpcnR1YWxEaXNwbGF5KAogICAgICAgICAgICAgICAgICAgIERJU1BMQVlfTkFNRSwgd2lkdGgsIGhlaWdodCwgZGVuc2l0eURwaSwgaW1hZ2VSZWFkZXIuc3VyZmFjZSwKICAgICAgICAgICAgICAgICAgICBEaXNwbGF5TWFuYWdlci5WSVJUVUFMX0RJU1BMQVlfRkxBR19PV05fQ09OVEVOVF9PTkxZIG9yCiAgICAgICAgICAgICAgICAgICAgICAgIERpc3BsYXlNYW5hZ2VyLlZJUlRVQUxfRElTUExBWV9GTEFHX1BSRVNFTlRBVElPTgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICApIHsgIlVuYWJsZSB0byBjcmVhdGUgRVBVQiB2aXJ0dWFsIGRpc3BsYXkiIH0uYWxzbyB7IGRpc3BsYXkgPSBpdCB9CiAgICAgICAgICAgIHByZXNlbnRhdGlvbiA9IFJlbmRlclByZXNlbnRhdGlvbihjb250ZXh0LCB2aXJ0dWFsRGlzcGxheS5kaXNwbGF5LCB3aWR0aCwgaGVpZ2h0KQogICAgICAgICAgICAgICAgLmFsc28geyB3aW5kb3cgPSBpdCB9CiAgICAgICAgICAgIHByZXNlbnRhdGlvbi5zaG93KCkKICAgICAgICAgICAgaW1hZ2VSZWFkZXIuc2V0T25JbWFnZUF2YWlsYWJsZUxpc3RlbmVyKDo6b25JbWFnZUF2YWlsYWJsZSwgY2FwdHVyZUhhbmRsZXIpCiAgICAgICAgfSBjYXRjaCAodGhyb3dhYmxlOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgY2xvc2VkID0gdHJ1ZQogICAgICAgICAgICBydW5DYXRjaGluZyB7IHJlYWRlcj8uc2V0T25JbWFnZUF2YWlsYWJsZUxpc3RlbmVyKG51bGwsIG51bGwpIH0KICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyB3aW5kb3c/LmRpc21pc3MoKSB9CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgZGlzcGxheT8uc2V0U3VyZmFjZShudWxsKSB9CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgZGlzcGxheT8ucmVsZWFzZSgpIH0KICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgeyByZWFkZXI/LmNsb3NlKCkgfQogICAgICAgICAgICBydW5DYXRjaGluZyB7IGNhcHR1cmVUaHJlYWQucXVpdFNhZmVseSgpIH0KICAgICAgICAgICAgdGhyb3cgdGhyb3dhYmxlCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzZXRDb250ZW50KHZpZXc6IFZpZXcpIHsKICAgICAgICBjaGVja01haW5UaHJlYWQoKQogICAgICAgIGNoZWNrKCFjbG9zZWQpIHsgIkVQVUIgdmlydHVhbCBkaXNwbGF5IGlzIGNsb3NlZCIgfQogICAgICAgICh2aWV3LnBhcmVudCBhcz8gVmlld0dyb3VwKT8ucmVtb3ZlVmlldyh2aWV3KQogICAgICAgIHByZXNlbnRhdGlvbi5jb250YWluZXIucmVtb3ZlQWxsVmlld3MoKQogICAgICAgIHByZXNlbnRhdGlvbi5jb250YWluZXIuYWRkVmlldygKICAgICAgICAgICAgdmlldywKICAgICAgICAgICAgRnJhbWVMYXlvdXQuTGF5b3V0UGFyYW1zKAogICAgICAgICAgICAgICAgVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQsCiAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVAogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIGZ1biBjYXB0dXJlKAogICAgICAgIHRpbWVvdXRNaWxsaXM6IExvbmcgPSBERUZBVUxUX0NBUFRVUkVfVElNRU9VVF9NUywKICAgICAgICBiZWZvcmVEZWxpdmVyeTogKChCaXRtYXApIC0+IFVuaXQpPyA9IG51bGwsCiAgICAgICAgY2FsbGJhY2s6IChSZXN1bHQ8Qml0bWFwPikgLT4gVW5pdAogICAgKSB7CiAgICAgICAgY2hlY2tNYWluVGhyZWFkKCkKICAgICAgICByZXF1aXJlKHRpbWVvdXRNaWxsaXMgPiAwTCkKICAgICAgICBpZiAoY2xvc2VkKSB7CiAgICAgICAgICAgIGNhbGxiYWNrKFJlc3VsdC5mYWlsdXJlKElsbGVnYWxTdGF0ZUV4Y2VwdGlvbigiRVBVQiB2aXJ0dWFsIGRpc3BsYXkgaXMgY2xvc2VkIikpKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgdmFsIHJlcXVlc3RJZCA9IHJlcXVlc3RTZXF1ZW5jZS5pbmNyZW1lbnRBbmRHZXQoKQogICAgICAgIGNhcHR1cmVIYW5kbGVyLnBvc3QgewogICAgICAgICAgICBpZiAoY2xvc2VkKSB7CiAgICAgICAgICAgICAgICBtYWluSGFuZGxlci5wb3N0IHsKICAgICAgICAgICAgICAgICAgICBjYWxsYmFjayhSZXN1bHQuZmFpbHVyZShJbGxlZ2FsU3RhdGVFeGNlcHRpb24oIkVQVUIgdmlydHVhbCBkaXNwbGF5IGlzIGNsb3NlZCIpKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJldHVybkBwb3N0CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZHJhaW5JbWFnZXMoKQogICAgICAgICAgICBpZiAoY2xvc2VkKSB7CiAgICAgICAgICAgICAgICBtYWluSGFuZGxlci5wb3N0IHsKICAgICAgICAgICAgICAgICAgICBjYWxsYmFjayhSZXN1bHQuZmFpbHVyZShJbGxlZ2FsU3RhdGVFeGNlcHRpb24oIkVQVUIgdmlydHVhbCBkaXNwbGF5IGlzIGNsb3NlZCIpKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJldHVybkBwb3N0CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHJlcXVlc3QgPSBQZW5kaW5nQ2FwdHVyZSgKICAgICAgICAgICAgICAgIGlkID0gcmVxdWVzdElkLAogICAgICAgICAgICAgICAgbWluaW11bUZyYW1lU2VxdWVuY2UgPSBmcmFtZVNlcXVlbmNlLmdldCgpICsgMUwsCiAgICAgICAgICAgICAgICBiZWZvcmVEZWxpdmVyeSA9IGJlZm9yZURlbGl2ZXJ5LAogICAgICAgICAgICAgICAgY2FsbGJhY2sgPSBjYWxsYmFjawogICAgICAgICAgICApCiAgICAgICAgICAgIHZhbCByZXBsYWNlZCA9IHN5bmNocm9uaXplZChzdGF0ZUxvY2spIHsKICAgICAgICAgICAgICAgIHBlbmRpbmdDYXB0dXJlLmFsc28geyBwZW5kaW5nQ2FwdHVyZSA9IHJlcXVlc3QgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJlcGxhY2VkPy5sZXQgewogICAgICAgICAgICAgICAgZGVsaXZlcigKICAgICAgICAgICAgICAgICAgICBpdCwKICAgICAgICAgICAgICAgICAgICBSZXN1bHQuZmFpbHVyZShJbGxlZ2FsU3RhdGVFeGNlcHRpb24oIkVQVUIgZnJhbWUgY2FwdHVyZSB3YXMgc3VwZXJzZWRlZCIpKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGNhcHR1cmVIYW5kbGVyLnBvc3REZWxheWVkKHsgdGltZW91dChyZXF1ZXN0KSB9LCB0aW1lb3V0TWlsbGlzKQogICAgICAgICAgICBtYWluSGFuZGxlci5wb3N0IHsKICAgICAgICAgICAgICAgIGlmICghY2xvc2VkKSB7CiAgICAgICAgICAgICAgICAgICAgcHJlc2VudGF0aW9uLmNvbnRhaW5lci5pbnZhbGlkYXRlKCkKICAgICAgICAgICAgICAgICAgICBwcmVzZW50YXRpb24uY29udGFpbmVyLmdldENoaWxkQXQoMCk/LmludmFsaWRhdGUoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBjbG9zZSgpIHsKICAgICAgICBjaGVja01haW5UaHJlYWQoKQogICAgICAgIGlmIChjbG9zZWQpIHJldHVybgogICAgICAgIGNsb3NlZCA9IHRydWUKICAgICAgICB2YWwgcGVuZGluZyA9IHN5bmNocm9uaXplZChzdGF0ZUxvY2spIHsKICAgICAgICAgICAgcGVuZGluZ0NhcHR1cmUuYWxzbyB7IHBlbmRpbmdDYXB0dXJlID0gbnVsbCB9CiAgICAgICAgfQogICAgICAgIHBlbmRpbmc/LmxldCB7CiAgICAgICAgICAgIGRlbGl2ZXIoaXQsIFJlc3VsdC5mYWlsdXJlKElsbGVnYWxTdGF0ZUV4Y2VwdGlvbigiRVBVQiB2aXJ0dWFsIGRpc3BsYXkgd2FzIGNsb3NlZCIpKSkKICAgICAgICB9CiAgICAgICAgaW1hZ2VSZWFkZXIuc2V0T25JbWFnZUF2YWlsYWJsZUxpc3RlbmVyKG51bGwsIG51bGwpCiAgICAgICAgcnVuQ2F0Y2hpbmcgeyBwcmVzZW50YXRpb24uZGlzbWlzcygpIH0KICAgICAgICBydW5DYXRjaGluZyB7IHZpcnR1YWxEaXNwbGF5LnNldFN1cmZhY2UobnVsbCkgfQogICAgICAgIHJ1bkNhdGNoaW5nIHsgdmlydHVhbERpc3BsYXkucmVsZWFzZSgpIH0KICAgICAgICBjYXB0dXJlSGFuZGxlci5wb3N0IHsKICAgICAgICAgICAgZHJhaW5JbWFnZXMoKQogICAgICAgICAgICBpbWFnZVJlYWRlci5jbG9zZSgpCiAgICAgICAgICAgIGNhcHR1cmVUaHJlYWQucXVpdFNhZmVseSgpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIG9uSW1hZ2VBdmFpbGFibGUocmVhZGVyOiBJbWFnZVJlYWRlcikgewogICAgICAgIHZhbCBpbWFnZSA9IHJ1bkNhdGNoaW5nIHsgcmVhZGVyLmFjcXVpcmVMYXRlc3RJbWFnZSgpIH0uZ2V0T3JOdWxsKCkgPzogcmV0dXJuCiAgICAgICAgdmFsIHNlcXVlbmNlID0gZnJhbWVTZXF1ZW5jZS5pbmNyZW1lbnRBbmRHZXQoKQogICAgICAgIHZhbCByZXF1ZXN0ID0gc3luY2hyb25pemVkKHN0YXRlTG9jaykgewogICAgICAgICAgICBwZW5kaW5nQ2FwdHVyZT8udGFrZUlmIHsgc2VxdWVuY2UgPj0gaXQubWluaW11bUZyYW1lU2VxdWVuY2UgfQogICAgICAgICAgICAgICAgPy5hbHNvIHsgcGVuZGluZ0NhcHR1cmUgPSBudWxsIH0KICAgICAgICB9CiAgICAgICAgaWYgKHJlcXVlc3QgPT0gbnVsbCkgewogICAgICAgICAgICBpbWFnZS5jbG9zZSgpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgcmVzdWx0ID0gcnVuQ2F0Y2hpbmcgeyBpbWFnZS50b0JpdG1hcCh3aWR0aCwgaGVpZ2h0KSB9CiAgICAgICAgaW1hZ2UuY2xvc2UoKQogICAgICAgIC8vIFRoZSBjYWxsZXIgbWF5IGNvcHkgb3duZWQgcmF3IHBpeGVscyBoZXJlLiBObyBVSSBvciBhbmltYXRpb24gaGFzIHRoZSBCaXRtYXAgeWV0LgogICAgICAgIHJlc3VsdC5nZXRPck51bGwoKT8ubGV0IHsgYml0bWFwIC0+IHJ1bkNhdGNoaW5nIHsgcmVxdWVzdC5iZWZvcmVEZWxpdmVyeT8uaW52b2tlKGJpdG1hcCkgfSB9CiAgICAgICAgZGVsaXZlcihyZXF1ZXN0LCByZXN1bHQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdGltZW91dChyZXF1ZXN0OiBQZW5kaW5nQ2FwdHVyZSkgewogICAgICAgIHZhbCBhY3RpdmUgPSBzeW5jaHJvbml6ZWQoc3RhdGVMb2NrKSB7CiAgICAgICAgICAgIGlmIChwZW5kaW5nQ2FwdHVyZSAhPT0gcmVxdWVzdCkgZmFsc2UgZWxzZSB7CiAgICAgICAgICAgICAgICBwZW5kaW5nQ2FwdHVyZSA9IG51bGwKICAgICAgICAgICAgICAgIHRydWUKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoYWN0aXZlKSB7CiAgICAgICAgICAgIGRlbGl2ZXIoCiAgICAgICAgICAgICAgICByZXF1ZXN0LAogICAgICAgICAgICAgICAgUmVzdWx0LmZhaWx1cmUoSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJFUFVCIHZpcnR1YWwgZnJhbWUgY2FwdHVyZSB0aW1lZCBvdXQiKSkKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWxpdmVyKHJlcXVlc3Q6IFBlbmRpbmdDYXB0dXJlLCByZXN1bHQ6IFJlc3VsdDxCaXRtYXA+KSB7CiAgICAgICAgbWFpbkhhbmRsZXIucG9zdCB7IHJlcXVlc3QuY2FsbGJhY2socmVzdWx0KSB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZHJhaW5JbWFnZXMoKSB7CiAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgdmFsIGltYWdlID0gcnVuQ2F0Y2hpbmcgeyBpbWFnZVJlYWRlci5hY3F1aXJlTGF0ZXN0SW1hZ2UoKSB9LmdldE9yTnVsbCgpID86IHJldHVybgogICAgICAgICAgICBmcmFtZVNlcXVlbmNlLmluY3JlbWVudEFuZEdldCgpCiAgICAgICAgICAgIGltYWdlLmNsb3NlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY2hlY2tNYWluVGhyZWFkKCkgewogICAgICAgIGNoZWNrKExvb3Blci5teUxvb3BlcigpID09IExvb3Blci5nZXRNYWluTG9vcGVyKCkpIHsKICAgICAgICAgICAgIkVQVUIgdmlydHVhbCBkaXNwbGF5IG9wZXJhdGlvbiBtdXN0IHJ1biBvbiB0aGUgbWFpbiB0aHJlYWQiCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgY2xhc3MgUmVuZGVyUHJlc2VudGF0aW9uKAogICAgICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICAgICAgZGlzcGxheTogRGlzcGxheSwKICAgICAgICB3aWR0aDogSW50LAogICAgICAgIGhlaWdodDogSW50CiAgICApIDogUHJlc2VudGF0aW9uKGNvbnRleHQsIGRpc3BsYXkpIHsKCiAgICAgICAgdmFsIGNvbnRhaW5lciA9IEZyYW1lTGF5b3V0KHRoaXMuY29udGV4dCkuYXBwbHkgewogICAgICAgICAgICBzZXRCYWNrZ3JvdW5kQ29sb3IoQ29sb3IuVFJBTlNQQVJFTlQpCiAgICAgICAgICAgIGNsaXBDaGlsZHJlbiA9IHRydWUKICAgICAgICAgICAgY2xpcFRvUGFkZGluZyA9IHRydWUKICAgICAgICB9CgogICAgICAgIGluaXQgewogICAgICAgICAgICB3aW5kb3c/LmFwcGx5IHsKICAgICAgICAgICAgICAgIHNldEJhY2tncm91bmREcmF3YWJsZShDb2xvckRyYXdhYmxlKENvbG9yLlRSQU5TUEFSRU5UKSkKICAgICAgICAgICAgICAgIHNldExheW91dCh3aWR0aCwgaGVpZ2h0KQogICAgICAgICAgICAgICAgLy8gQSByZW5kZXItb25seSBkaXNwbGF5IG11c3QgbmV2ZXIgdGFrZSBmb2N1cyBmcm9tIHRoZSByZWFkZXIgb3IKICAgICAgICAgICAgICAgIC8vIGFjcXVpcmUgZGlhbG9nIGRpbW1pbmcvaW5wdXQgYmVoYXZpb3VyIGR1cmluZyBmcmFtZSBwcmVmZXRjaC4KICAgICAgICAgICAgICAgIGFkZEZsYWdzKFdpbmRvd01hbmFnZXIuTGF5b3V0UGFyYW1zLkZMQUdfSEFSRFdBUkVfQUNDRUxFUkFURUQgb3IKICAgICAgICAgICAgICAgICAgICBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy5GTEFHX05PVF9GT0NVU0FCTEUgb3IKICAgICAgICAgICAgICAgICAgICBXaW5kb3dNYW5hZ2VyLkxheW91dFBhcmFtcy5GTEFHX05PVF9UT1VDSEFCTEUpCiAgICAgICAgICAgICAgICBjbGVhckZsYWdzKFdpbmRvd01hbmFnZXIuTGF5b3V0UGFyYW1zLkZMQUdfRElNX0JFSElORCkKICAgICAgICAgICAgfQogICAgICAgICAgICBzZXRDb250ZW50VmlldygKICAgICAgICAgICAgICAgIGNvbnRhaW5lciwKICAgICAgICAgICAgICAgIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMod2lkdGgsIGhlaWdodCkKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBJbWFnZS50b0JpdG1hcChleHBlY3RlZFdpZHRoOiBJbnQsIGV4cGVjdGVkSGVpZ2h0OiBJbnQpOiBCaXRtYXAgewogICAgICAgIHJlcXVpcmUod2lkdGggPT0gZXhwZWN0ZWRXaWR0aCAmJiBoZWlnaHQgPT0gZXhwZWN0ZWRIZWlnaHQpIHsKICAgICAgICAgICAgIlVuZXhwZWN0ZWQgdmlydHVhbCBmcmFtZSBzaXplICR7d2lkdGh9eCR7aGVpZ2h0fSIKICAgICAgICB9CiAgICAgICAgdmFsIHBsYW5lID0gcGxhbmVzLnNpbmdsZU9yTnVsbCgpCiAgICAgICAgICAgID86IGVycm9yKCJVbmV4cGVjdGVkIHZpcnR1YWwgZnJhbWUgcGxhbmUgY291bnQgJHtwbGFuZXMuc2l6ZX0iKQogICAgICAgIHZhbCBwaXhlbFN0cmlkZSA9IHBsYW5lLnBpeGVsU3RyaWRlCiAgICAgICAgdmFsIHJvd1N0cmlkZSA9IHBsYW5lLnJvd1N0cmlkZQogICAgICAgIHZhbCBwYWRkZWRXaWR0aCA9IEVwdWJWaXJ0dWFsRnJhbWVMYXlvdXQucGFkZGVkV2lkdGgoCiAgICAgICAgICAgIHdpZHRoID0gZXhwZWN0ZWRXaWR0aCwKICAgICAgICAgICAgcGl4ZWxTdHJpZGUgPSBwaXhlbFN0cmlkZSwKICAgICAgICAgICAgcm93U3RyaWRlID0gcm93U3RyaWRlCiAgICAgICAgKSA/OiBlcnJvcigKICAgICAgICAgICAgIlVuc3VwcG9ydGVkIHZpcnR1YWwgZnJhbWUgc3RyaWRlOiB3aWR0aD0kZXhwZWN0ZWRXaWR0aCwgIiArCiAgICAgICAgICAgICAgICAicGl4ZWxTdHJpZGU9JHBpeGVsU3RyaWRlLCByb3dTdHJpZGU9JHJvd1N0cmlkZSIKICAgICAgICApCiAgICAgICAgdmFsIGJ1ZmZlciA9IHBsYW5lLmJ1ZmZlcgogICAgICAgIGJ1ZmZlci5yZXdpbmQoKQogICAgICAgIHZhbCBwYWRkZWQgPSBCaXRtYXAuY3JlYXRlQml0bWFwKHBhZGRlZFdpZHRoLCBleHBlY3RlZEhlaWdodCwgQml0bWFwLkNvbmZpZy5BUkdCXzg4ODgpCiAgICAgICAgcGFkZGVkLmNvcHlQaXhlbHNGcm9tQnVmZmVyKGJ1ZmZlcikKICAgICAgICBpZiAocGFkZGVkV2lkdGggPT0gZXhwZWN0ZWRXaWR0aCkgcmV0dXJuIHBhZGRlZAogICAgICAgIHJldHVybiBCaXRtYXAuY3JlYXRlQml0bWFwKHBhZGRlZCwgMCwgMCwgZXhwZWN0ZWRXaWR0aCwgZXhwZWN0ZWRIZWlnaHQpLmFsc28gewogICAgICAgICAgICBwYWRkZWQucmVjeWNsZSgpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIERJU1BMQVlfTkFNRSA9ICJsZWdhZG8tZXB1Yi1wYWdlLXJlbmRlciIKICAgICAgICBjb25zdCB2YWwgTUFYX0lNQUdFUyA9IDMKICAgICAgICBjb25zdCB2YWwgREVGQVVMVF9DQVBUVVJFX1RJTUVPVVRfTVMgPSAxXzUwMEwKICAgIH0KfQoKaW50ZXJuYWwgb2JqZWN0IEVwdWJWaXJ0dWFsRnJhbWVMYXlvdXQgewoKICAgIGZ1biBwYWRkZWRXaWR0aCh3aWR0aDogSW50LCBwaXhlbFN0cmlkZTogSW50LCByb3dTdHJpZGU6IEludCk6IEludD8gewogICAgICAgIGlmICh3aWR0aCA8PSAwIHx8IHBpeGVsU3RyaWRlIDw9IDAgfHwgcm93U3RyaWRlIDw9IDApIHJldHVybiBudWxsCiAgICAgICAgdmFsIG1pbmltdW1Sb3dCeXRlcyA9IHdpZHRoLnRvTG9uZygpICogcGl4ZWxTdHJpZGUKICAgICAgICBpZiAocm93U3RyaWRlIDwgbWluaW11bVJvd0J5dGVzIHx8IHJvd1N0cmlkZSAlIHBpeGVsU3RyaWRlICE9IDApIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIHJvd1N0cmlkZSAvIHBpeGVsU3RyaWRlCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import android.app.Presentation
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.Color
+import android.graphics.PixelFormat
+import android.graphics.drawable.ColorDrawable
+import android.hardware.display.DisplayManager
+import android.hardware.display.VirtualDisplay
+import android.media.Image
+import android.media.ImageReader
+import android.os.Handler
+import android.os.HandlerThread
+import android.os.Looper
+import android.view.Display
+import android.view.View
+import android.view.ViewGroup
+import android.view.WindowManager
+import android.widget.FrameLayout
+import java.io.Closeable
+import java.util.concurrent.atomic.AtomicLong
+
+/**
+ * Owns an isolated hardware-rendered display whose final frames can be captured
+ * without including overlays from the visible reader window.
+ */
+internal class EpubVirtualDisplayFrameHost(
+    context: Context,
+    val width: Int,
+    val height: Int,
+    densityDpi: Int
+) : Closeable {
+
+    private data class PendingCapture(
+        val id: Long,
+        val minimumFrameSequence: Long,
+        val beforeDelivery: ((Bitmap) -> Unit)?,
+        val callback: (Result<Bitmap>) -> Unit
+    )
+
+    private val mainHandler = Handler(Looper.getMainLooper())
+    private val captureThread: HandlerThread
+    private val captureHandler: Handler
+    private val imageReader: ImageReader
+    private val frameSequence = AtomicLong(0L)
+    private val requestSequence = AtomicLong(0L)
+    private val stateLock = Any()
+    private var pendingCapture: PendingCapture? = null
+    @Volatile
+    private var closed = false
+
+    private val virtualDisplay: VirtualDisplay
+    private val presentation: RenderPresentation
+
+    val renderContext: Context
+        get() = presentation.context
+
+    init {
+        check(Looper.myLooper() == Looper.getMainLooper()) {
+            "EPUB virtual display must be created on the main thread"
+        }
+        require(width > 0 && height > 0)
+        require(densityDpi > 0)
+
+        val displayManager = checkNotNull(context.getSystemService(Context.DISPLAY_SERVICE) as? DisplayManager) {
+            "EPUB virtual display service is unavailable"
+        }
+        captureThread = HandlerThread("epub-virtual-frame")
+        var reader: ImageReader? = null
+        var display: VirtualDisplay? = null
+        var window: RenderPresentation? = null
+        try {
+            captureThread.start()
+            captureHandler = Handler(captureThread.looper)
+            imageReader = ImageReader.newInstance(width, height, PixelFormat.RGBA_8888, MAX_IMAGES)
+                .also { reader = it }
+            virtualDisplay = checkNotNull(
+                displayManager.createVirtualDisplay(
+                    DISPLAY_NAME, width, height, densityDpi, imageReader.surface,
+                    DisplayManager.VIRTUAL_DISPLAY_FLAG_OWN_CONTENT_ONLY or
+                        DisplayManager.VIRTUAL_DISPLAY_FLAG_PRESENTATION
+                )
+            ) { "Unable to create EPUB virtual display" }.also { display = it }
+            presentation = RenderPresentation(context, virtualDisplay.display, width, height)
+                .also { window = it }
+            presentation.show()
+            imageReader.setOnImageAvailableListener(::onImageAvailable, captureHandler)
+        } catch (throwable: Throwable) {
+            closed = true
+            runCatching { reader?.setOnImageAvailableListener(null, null) }
+            runCatching { window?.dismiss() }
+            runCatching { display?.setSurface(null) }
+            runCatching { display?.release() }
+            runCatching { reader?.close() }
+            runCatching { captureThread.quitSafely() }
+            throw throwable
+        }
+    }
+
+    fun setContent(view: View) {
+        checkMainThread()
+        check(!closed) { "EPUB virtual display is closed" }
+        (view.parent as? ViewGroup)?.removeView(view)
+        presentation.container.removeAllViews()
+        presentation.container.addView(
+            view,
+            FrameLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.MATCH_PARENT
+            )
+        )
+    }
+
+    fun capture(
+        timeoutMillis: Long = DEFAULT_CAPTURE_TIMEOUT_MS,
+        beforeDelivery: ((Bitmap) -> Unit)? = null,
+        callback: (Result<Bitmap>) -> Unit
+    ) {
+        checkMainThread()
+        require(timeoutMillis > 0L)
+        if (closed) {
+            callback(Result.failure(IllegalStateException("EPUB virtual display is closed")))
+            return
+        }
+        val requestId = requestSequence.incrementAndGet()
+        captureHandler.post {
+            if (closed) {
+                mainHandler.post {
+                    callback(Result.failure(IllegalStateException("EPUB virtual display is closed")))
+                }
+                return@post
+            }
+            drainImages()
+            if (closed) {
+                mainHandler.post {
+                    callback(Result.failure(IllegalStateException("EPUB virtual display is closed")))
+                }
+                return@post
+            }
+            val request = PendingCapture(
+                id = requestId,
+                minimumFrameSequence = frameSequence.get() + 1L,
+                beforeDelivery = beforeDelivery,
+                callback = callback
+            )
+            val replaced = synchronized(stateLock) {
+                pendingCapture.also { pendingCapture = request }
+            }
+            replaced?.let {
+                deliver(
+                    it,
+                    Result.failure(IllegalStateException("EPUB frame capture was superseded"))
+                )
+            }
+            captureHandler.postDelayed({ timeout(request) }, timeoutMillis)
+            mainHandler.post {
+                if (!closed) {
+                    presentation.container.invalidate()
+                    presentation.container.getChildAt(0)?.invalidate()
+                }
+            }
+        }
+    }
+
+    override fun close() {
+        checkMainThread()
+        if (closed) return
+        closed = true
+        val pending = synchronized(stateLock) {
+            pendingCapture.also { pendingCapture = null }
+        }
+        pending?.let {
+            deliver(it, Result.failure(IllegalStateException("EPUB virtual display was closed")))
+        }
+        imageReader.setOnImageAvailableListener(null, null)
+        runCatching { presentation.dismiss() }
+        runCatching { virtualDisplay.setSurface(null) }
+        runCatching { virtualDisplay.release() }
+        captureHandler.post {
+            drainImages()
+            imageReader.close()
+            captureThread.quitSafely()
+        }
+    }
+
+    private fun onImageAvailable(reader: ImageReader) {
+        val image = runCatching { reader.acquireLatestImage() }.getOrNull() ?: return
+        val sequence = frameSequence.incrementAndGet()
+        val request = synchronized(stateLock) {
+            pendingCapture?.takeIf { sequence >= it.minimumFrameSequence }
+                ?.also { pendingCapture = null }
+        }
+        if (request == null) {
+            image.close()
+            return
+        }
+        val result = runCatching { image.toBitmap(width, height) }
+        image.close()
+        // The caller may copy owned raw pixels here. No UI or animation has the Bitmap yet.
+        result.getOrNull()?.let { bitmap -> runCatching { request.beforeDelivery?.invoke(bitmap) } }
+        deliver(request, result)
+    }
+
+    private fun timeout(request: PendingCapture) {
+        val active = synchronized(stateLock) {
+            if (pendingCapture !== request) false else {
+                pendingCapture = null
+                true
+            }
+        }
+        if (active) {
+            deliver(
+                request,
+                Result.failure(IllegalStateException("EPUB virtual frame capture timed out"))
+            )
+        }
+    }
+
+    private fun deliver(request: PendingCapture, result: Result<Bitmap>) {
+        mainHandler.post { request.callback(result) }
+    }
+
+    private fun drainImages() {
+        while (true) {
+            val image = runCatching { imageReader.acquireLatestImage() }.getOrNull() ?: return
+            frameSequence.incrementAndGet()
+            image.close()
+        }
+    }
+
+    private fun checkMainThread() {
+        check(Looper.myLooper() == Looper.getMainLooper()) {
+            "EPUB virtual display operation must run on the main thread"
+        }
+    }
+
+    private class RenderPresentation(
+        context: Context,
+        display: Display,
+        width: Int,
+        height: Int
+    ) : Presentation(context, display) {
+
+        val container = FrameLayout(this.context).apply {
+            setBackgroundColor(Color.TRANSPARENT)
+            clipChildren = true
+            clipToPadding = true
+        }
+
+        init {
+            window?.apply {
+                setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
+                setLayout(width, height)
+                // A render-only display must never take focus from the reader or
+                // acquire dialog dimming/input behaviour during frame prefetch.
+                addFlags(WindowManager.LayoutParams.FLAG_HARDWARE_ACCELERATED or
+                    WindowManager.LayoutParams.FLAG_NOT_FOCUSABLE or
+                    WindowManager.LayoutParams.FLAG_NOT_TOUCHABLE)
+                clearFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND)
+            }
+            setContentView(
+                container,
+                ViewGroup.LayoutParams(width, height)
+            )
+        }
+    }
+
+    private fun Image.toBitmap(expectedWidth: Int, expectedHeight: Int): Bitmap {
+        require(width == expectedWidth && height == expectedHeight) {
+            "Unexpected virtual frame size ${width}x${height}"
+        }
+        val plane = planes.singleOrNull()
+            ?: error("Unexpected virtual frame plane count ${planes.size}")
+        val pixelStride = plane.pixelStride
+        val rowStride = plane.rowStride
+        val paddedWidth = EpubVirtualFrameLayout.paddedWidth(
+            width = expectedWidth,
+            pixelStride = pixelStride,
+            rowStride = rowStride
+        ) ?: error(
+            "Unsupported virtual frame stride: width=$expectedWidth, " +
+                "pixelStride=$pixelStride, rowStride=$rowStride"
+        )
+        val buffer = plane.buffer
+        buffer.rewind()
+        val padded = Bitmap.createBitmap(paddedWidth, expectedHeight, Bitmap.Config.ARGB_8888)
+        padded.copyPixelsFromBuffer(buffer)
+        if (paddedWidth == expectedWidth) return padded
+        return Bitmap.createBitmap(padded, 0, 0, expectedWidth, expectedHeight).also {
+            padded.recycle()
+        }
+    }
+
+    private companion object {
+        const val DISPLAY_NAME = "legado-epub-page-render"
+        const val MAX_IMAGES = 3
+        const val DEFAULT_CAPTURE_TIMEOUT_MS = 1_500L
+    }
+}
+
+internal object EpubVirtualFrameLayout {
+
+    fun paddedWidth(width: Int, pixelStride: Int, rowStride: Int): Int? {
+        if (width <= 0 || pixelStride <= 0 || rowStride <= 0) return null
+        val minimumRowBytes = width.toLong() * pixelStride
+        if (rowStride < minimumRowBytes || rowStride % pixelStride != 0) return null
+        return rowStride / pixelStride
+    }
+}

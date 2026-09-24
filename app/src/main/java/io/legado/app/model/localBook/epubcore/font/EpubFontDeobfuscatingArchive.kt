@@ -1,1 +1,183 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mb250CgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwubG9jYWxCb29rLmVwdWJjb3JlLkVwdWJSZWdleAppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuYXJjaGl2ZS5FcHViQXJjaGl2ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuYXJjaGl2ZS5FcHViUGF0aAppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUucGtnLlhtbFRvb2xzCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5wa2cuYXR0cgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUucGtnLmVsZW1lbnRzCmltcG9ydCBqYXZhLmlvLkZpbHRlcklucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtCmltcG9ydCBqYXZhLnNlY3VyaXR5Lk1lc3NhZ2VEaWdlc3QKCmludGVybmFsIGNsYXNzIEVwdWJGb250RGVvYmZ1c2NhdGluZ0FyY2hpdmUgcHJpdmF0ZSBjb25zdHJ1Y3RvcigKICAgIHByaXZhdGUgdmFsIGRlbGVnYXRlOiBFcHViQXJjaGl2ZSwKICAgIHByaXZhdGUgdmFsIHRyYW5zZm9ybWF0aW9uczogTWFwPFN0cmluZywgVHJhbnNmb3JtYXRpb24+CikgOiBFcHViQXJjaGl2ZSB7CgogICAgb3ZlcnJpZGUgZnVuIGV4aXN0cyhwYXRoOiBTdHJpbmcpOiBCb29sZWFuID0gZGVsZWdhdGUuZXhpc3RzKHBhdGgpCgogICAgb3ZlcnJpZGUgZnVuIGxpc3QoKTogTGlzdDxTdHJpbmc+ID0gZGVsZWdhdGUubGlzdCgpCgogICAgb3ZlcnJpZGUgZnVuIGNhbm9uaWNhbFBhdGgocGF0aDogU3RyaW5nKTogU3RyaW5nPyA9IGRlbGVnYXRlLmNhbm9uaWNhbFBhdGgocGF0aCkKCiAgICBvdmVycmlkZSBmdW4gcmVhZEJ5dGVzKHBhdGg6IFN0cmluZywgbWF4Qnl0ZXM6IExvbmcpOiBCeXRlQXJyYXkgewogICAgICAgIHZhbCBieXRlcyA9IGRlbGVnYXRlLnJlYWRCeXRlcyhwYXRoLCBtYXhCeXRlcykKICAgICAgICB0cmFuc2Zvcm1hdGlvbihwYXRoKT8uYXBwbHkoYnl0ZXMpCiAgICAgICAgcmV0dXJuIGJ5dGVzCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGVudHJ5U2l6ZShwYXRoOiBTdHJpbmcpOiBMb25nPyA9IGRlbGVnYXRlLmVudHJ5U2l6ZShwYXRoKQoKICAgIG92ZXJyaWRlIGZ1biBvcGVuU3RyZWFtKHBhdGg6IFN0cmluZyk6IElucHV0U3RyZWFtIHsKICAgICAgICB2YWwgc291cmNlID0gZGVsZWdhdGUub3BlblN0cmVhbShwYXRoKQogICAgICAgIHZhbCB0cmFuc2Zvcm1hdGlvbiA9IHRyYW5zZm9ybWF0aW9uKHBhdGgpID86IHJldHVybiBzb3VyY2UKICAgICAgICByZXR1cm4gWG9yUHJlZml4SW5wdXRTdHJlYW0oc291cmNlLCB0cmFuc2Zvcm1hdGlvbi5rZXksIHRyYW5zZm9ybWF0aW9uLnByZWZpeExlbmd0aCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gY2xvc2UoKSA9IGRlbGVnYXRlLmNsb3NlKCkKCiAgICBwcml2YXRlIGZ1biB0cmFuc2Zvcm1hdGlvbihwYXRoOiBTdHJpbmcpOiBUcmFuc2Zvcm1hdGlvbj8gewogICAgICAgIHZhbCBjYW5vbmljYWwgPSBkZWxlZ2F0ZS5jYW5vbmljYWxQYXRoKEVwdWJQYXRoLnN0cmlwRnJhZ21lbnQocGF0aCkpID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIHRyYW5zZm9ybWF0aW9uc1tjYW5vbmljYWxdCiAgICB9CgogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIFRyYW5zZm9ybWF0aW9uKAogICAgICAgIHZhbCBrZXk6IEJ5dGVBcnJheSwKICAgICAgICB2YWwgcHJlZml4TGVuZ3RoOiBJbnQKICAgICkgewogICAgICAgIGZ1biBhcHBseShieXRlczogQnl0ZUFycmF5KSB7CiAgICAgICAgICAgIHJlcGVhdChtaW5PZihwcmVmaXhMZW5ndGgsIGJ5dGVzLnNpemUpKSB7IGluZGV4IC0+CiAgICAgICAgICAgICAgICBieXRlc1tpbmRleF0gPSAoYnl0ZXNbaW5kZXhdLnRvSW50KCkgeG9yIGtleVtpbmRleCAlIGtleS5zaXplXS50b0ludCgpKS50b0J5dGUoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgY2xhc3MgWG9yUHJlZml4SW5wdXRTdHJlYW0oCiAgICAgICAgc291cmNlOiBJbnB1dFN0cmVhbSwKICAgICAgICBwcml2YXRlIHZhbCBrZXk6IEJ5dGVBcnJheSwKICAgICAgICBwcml2YXRlIHZhbCBwcmVmaXhMZW5ndGg6IEludAogICAgKSA6IEZpbHRlcklucHV0U3RyZWFtKHNvdXJjZSkgewoKICAgICAgICBwcml2YXRlIHZhciBwb3NpdGlvbiA9IDBMCiAgICAgICAgcHJpdmF0ZSB2YXIgbWFya2VkUG9zaXRpb24gPSAtMUwKCiAgICAgICAgb3ZlcnJpZGUgZnVuIHJlYWQoKTogSW50IHsKICAgICAgICAgICAgdmFsIHZhbHVlID0gc3VwZXIucmVhZCgpCiAgICAgICAgICAgIGlmICh2YWx1ZSA8IDApIHJldHVybiB2YWx1ZQogICAgICAgICAgICB2YWwgZGVjb2RlZCA9IGlmIChwb3NpdGlvbiA8IHByZWZpeExlbmd0aCkgewogICAgICAgICAgICAgICAgdmFsdWUgeG9yIChrZXlbKHBvc2l0aW9uICUga2V5LnNpemUpLnRvSW50KCldLnRvSW50KCkgYW5kIDB4ZmYpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB2YWx1ZQogICAgICAgICAgICB9CiAgICAgICAgICAgIHBvc2l0aW9uKysKICAgICAgICAgICAgcmV0dXJuIGRlY29kZWQKICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biByZWFkKGJ1ZmZlcjogQnl0ZUFycmF5LCBvZmZzZXQ6IEludCwgbGVuZ3RoOiBJbnQpOiBJbnQgewogICAgICAgICAgICB2YWwgY291bnQgPSBzdXBlci5yZWFkKGJ1ZmZlciwgb2Zmc2V0LCBsZW5ndGgpCiAgICAgICAgICAgIGlmIChjb3VudCA8PSAwKSByZXR1cm4gY291bnQKICAgICAgICAgICAgdmFsIHRyYW5zZm9ybWVkID0gbWluT2YoY291bnQudG9Mb25nKCksIChwcmVmaXhMZW5ndGggLSBwb3NpdGlvbikuY29lcmNlQXRMZWFzdCgwTCkpLnRvSW50KCkKICAgICAgICAgICAgcmVwZWF0KHRyYW5zZm9ybWVkKSB7IHJlbGF0aXZlSW5kZXggLT4KICAgICAgICAgICAgICAgIHZhbCBhYnNvbHV0ZVBvc2l0aW9uID0gcG9zaXRpb24gKyByZWxhdGl2ZUluZGV4CiAgICAgICAgICAgICAgICB2YWwgYnVmZmVySW5kZXggPSBvZmZzZXQgKyByZWxhdGl2ZUluZGV4CiAgICAgICAgICAgICAgICBidWZmZXJbYnVmZmVySW5kZXhdID0gKAogICAgICAgICAgICAgICAgICAgIGJ1ZmZlcltidWZmZXJJbmRleF0udG9JbnQoKSB4b3IKICAgICAgICAgICAgICAgICAgICAgICAga2V5WyhhYnNvbHV0ZVBvc2l0aW9uICUga2V5LnNpemUpLnRvSW50KCldLnRvSW50KCkKICAgICAgICAgICAgICAgICAgICApLnRvQnl0ZSgpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcG9zaXRpb24gKz0gY291bnQKICAgICAgICAgICAgcmV0dXJuIGNvdW50CiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gc2tpcChieXRlQ291bnQ6IExvbmcpOiBMb25nIHsKICAgICAgICAgICAgcmV0dXJuIHN1cGVyLnNraXAoYnl0ZUNvdW50KS5hbHNvIHsgcG9zaXRpb24gKz0gaXQgfQogICAgICAgIH0KCiAgICAgICAgQFN5bmNocm9uaXplZAogICAgICAgIG92ZXJyaWRlIGZ1biBtYXJrKHJlYWRMaW1pdDogSW50KSB7CiAgICAgICAgICAgIHN1cGVyLm1hcmsocmVhZExpbWl0KQogICAgICAgICAgICBtYXJrZWRQb3NpdGlvbiA9IHBvc2l0aW9uCiAgICAgICAgfQoKICAgICAgICBAU3luY2hyb25pemVkCiAgICAgICAgb3ZlcnJpZGUgZnVuIHJlc2V0KCkgewogICAgICAgICAgICBzdXBlci5yZXNldCgpCiAgICAgICAgICAgIGlmIChtYXJrZWRQb3NpdGlvbiA+PSAwTCkgcG9zaXRpb24gPSBtYXJrZWRQb3NpdGlvbgogICAgICAgIH0KICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBFTkNSWVBUSU9OX1BBVEggPSAiTUVUQS1JTkYvZW5jcnlwdGlvbi54bWwiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0VOQ1JZUFRJT05fQllURVMgPSAxTCAqIDEwMjRMICogMTAyNEwKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBJRFBGX0FMR09SSVRITSA9ICJodHRwOi8vd3d3LmlkcGYub3JnLzIwMDgvZW1iZWRkaW5nIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFET0JFX0FMR09SSVRITSA9ICJodHRwOi8vbnMuYWRvYmUuY29tL3BkZi9lbmMjUkMiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgSURQRl9QUkVGSVhfTEVOR1RIID0gMTA0MAogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFET0JFX1BSRUZJWF9MRU5HVEggPSAxMDI0CiAgICAgICAgcHJpdmF0ZSB2YWwgU0NIRU1FID0gRXB1YlJlZ2V4LmNvbXBpbGUoIl5bYS16QS1aXVthLXpBLVowLTkrLi1dKjoiKQogICAgICAgIHByaXZhdGUgdmFsIFVVSURfUFJFRklYID0gRXB1YlJlZ2V4LmNvbXBpbGUoIl51cm46dXVpZDoiLCBSZWdleE9wdGlvbi5JR05PUkVfQ0FTRSkKICAgICAgICBwcml2YXRlIHZhbCBYTUxfV0hJVEVTUEFDRSA9IHNldE9mKCcgJywgJ1x0JywgJ1xyJywgJ1xuJykKCiAgICAgICAgZnVuIHdyYXAoZGVsZWdhdGU6IEVwdWJBcmNoaXZlLCBwdWJsaWNhdGlvbklkZW50aWZpZXI6IFN0cmluZz8pOiBFcHViQXJjaGl2ZSB7CiAgICAgICAgICAgIHZhbCBlbmNyeXB0aW9uUGF0aCA9IGRlbGVnYXRlLmNhbm9uaWNhbFBhdGgoRU5DUllQVElPTl9QQVRIKSA/OiByZXR1cm4gZGVsZWdhdGUKICAgICAgICAgICAgdmFsIGRvY3VtZW50ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgWG1sVG9vbHMucGFyc2UoZGVsZWdhdGUucmVhZEJ5dGVzKGVuY3J5cHRpb25QYXRoLCBNQVhfRU5DUllQVElPTl9CWVRFUykpCiAgICAgICAgICAgIH0uZ2V0T3JFbHNlIHsgZXJyb3IgLT4KICAgICAgICAgICAgICAgIEFwcExvZy5wdXREZWJ1ZygiRVBVQiBmb250IGVuY3J5cHRpb24gbWV0YWRhdGEgY291bGQgbm90IGJlIHBhcnNlZCIsIGVycm9yKQogICAgICAgICAgICAgICAgcmV0dXJuIGRlbGVnYXRlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIG5vcm1hbGl6ZWRJZGVudGlmaWVyID0gcHVibGljYXRpb25JZGVudGlmaWVyCiAgICAgICAgICAgICAgICA/LmZpbHRlck5vdChYTUxfV0hJVEVTUEFDRTo6Y29udGFpbnMpCiAgICAgICAgICAgICAgICA/LnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9CiAgICAgICAgICAgIHZhbCBpZHBmS2V5IGJ5IGxhenkgewogICAgICAgICAgICAgICAgbm9ybWFsaXplZElkZW50aWZpZXI/LmxldCB7IGlkZW50aWZpZXIgLT4KICAgICAgICAgICAgICAgICAgICBNZXNzYWdlRGlnZXN0LmdldEluc3RhbmNlKCJTSEEtMSIpLmRpZ2VzdChpZGVudGlmaWVyLnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgYWRvYmVLZXkgYnkgbGF6eSB7IG5vcm1hbGl6ZWRJZGVudGlmaWVyPy5sZXQoOjphZG9iZUtleSkgfQogICAgICAgICAgICB2YWwgdHJhbnNmb3JtYXRpb25zID0gTGlua2VkSGFzaE1hcDxTdHJpbmcsIFRyYW5zZm9ybWF0aW9uPigpCiAgICAgICAgICAgIGRvY3VtZW50LmVsZW1lbnRzKCJFbmNyeXB0ZWREYXRhIikuZm9yRWFjaCB7IGVuY3J5cHRlZERhdGEgLT4KICAgICAgICAgICAgICAgIHZhbCBhbGdvcml0aG0gPSBlbmNyeXB0ZWREYXRhLmVsZW1lbnRzKCJFbmNyeXB0aW9uTWV0aG9kIikKICAgICAgICAgICAgICAgICAgICAuZmlyc3RPck51bGwoKQogICAgICAgICAgICAgICAgICAgID8ubGV0IHsgaXQuYXR0cigiQWxnb3JpdGhtIikgPzogaXQuYXR0cigiYWxnb3JpdGhtIikgfQogICAgICAgICAgICAgICAgICAgID8udHJpbSgpCiAgICAgICAgICAgICAgICAgICAgPzogcmV0dXJuQGZvckVhY2gKICAgICAgICAgICAgICAgIHZhbCB0cmFuc2Zvcm1hdGlvbiA9IHdoZW4gKGFsZ29yaXRobSkgewogICAgICAgICAgICAgICAgICAgIElEUEZfQUxHT1JJVEhNIC0+IGlkcGZLZXk/LmxldCB7IFRyYW5zZm9ybWF0aW9uKGl0LCBJRFBGX1BSRUZJWF9MRU5HVEgpIH0KICAgICAgICAgICAgICAgICAgICBBRE9CRV9BTEdPUklUSE0gLT4gYWRvYmVLZXk/LmxldCB7IFRyYW5zZm9ybWF0aW9uKGl0LCBBRE9CRV9QUkVGSVhfTEVOR1RIKSB9CiAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiBudWxsCiAgICAgICAgICAgICAgICB9ID86IHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgICAgICB2YWwgdXJpID0gZW5jcnlwdGVkRGF0YS5lbGVtZW50cygiQ2lwaGVyUmVmZXJlbmNlIikKICAgICAgICAgICAgICAgICAgICAuZmlyc3RPck51bGwoKQogICAgICAgICAgICAgICAgICAgID8ubGV0IHsgaXQuYXR0cigiVVJJIikgPzogaXQuYXR0cigidXJpIikgfQogICAgICAgICAgICAgICAgICAgID8udHJpbSgpCiAgICAgICAgICAgICAgICAgICAgPzogcmV0dXJuQGZvckVhY2gKICAgICAgICAgICAgICAgIHZhbCBwYXRoID0gYXJjaGl2ZVBhdGgoZGVsZWdhdGUsIHVyaSkgPzogcmV0dXJuQGZvckVhY2gKICAgICAgICAgICAgICAgIHRyYW5zZm9ybWF0aW9ucy5wdXRJZkFic2VudChwYXRoLCB0cmFuc2Zvcm1hdGlvbikKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gaWYgKHRyYW5zZm9ybWF0aW9ucy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgICAgIGRlbGVnYXRlCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBFcHViRm9udERlb2JmdXNjYXRpbmdBcmNoaXZlKGRlbGVnYXRlLCB0cmFuc2Zvcm1hdGlvbnMpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGFyY2hpdmVQYXRoKGFyY2hpdmU6IEVwdWJBcmNoaXZlLCB1cmk6IFN0cmluZyk6IFN0cmluZz8gewogICAgICAgICAgICBpZiAodXJpLmlzQmxhbmsoKSB8fCB1cmkuc3RhcnRzV2l0aCgiLy8iKSB8fCBTQ0hFTUUuY29udGFpbnNNYXRjaEluKHVyaSkpIHJldHVybiBudWxsCiAgICAgICAgICAgIHZhbCBub3JtYWxpemVkID0gRXB1YlBhdGguc3RyaXBGcmFnbWVudChFcHViUGF0aC5yZXNvbHZlKCIiLCB1cmkpKQogICAgICAgICAgICAgICAgLnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9ID86IHJldHVybiBudWxsCiAgICAgICAgICAgIHJldHVybiBhcmNoaXZlLmNhbm9uaWNhbFBhdGgobm9ybWFsaXplZCkKICAgICAgICB9CgogICAgICAgIHByaXZhdGUgZnVuIGFkb2JlS2V5KGlkZW50aWZpZXI6IFN0cmluZyk6IEJ5dGVBcnJheT8gewogICAgICAgICAgICB2YWwgaGV4ID0gaWRlbnRpZmllcgogICAgICAgICAgICAgICAgLnJlcGxhY2UoVVVJRF9QUkVGSVgsICIiKQogICAgICAgICAgICAgICAgLnJlcGxhY2UoIi0iLCAiIikKICAgICAgICAgICAgaWYgKGhleC5sZW5ndGggIT0gMzIgfHwgaGV4LmFueSB7IGl0LmRpZ2l0VG9JbnRPck51bGwoMTYpID09IG51bGwgfSkgcmV0dXJuIG51bGwKICAgICAgICAgICAgcmV0dXJuIEJ5dGVBcnJheSgxNikgeyBpbmRleCAtPgogICAgICAgICAgICAgICAgaGV4LnN1YnN0cmluZyhpbmRleCAqIDIsIGluZGV4ICogMiArIDIpLnRvSW50KDE2KS50b0J5dGUoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.font
+
+import io.legado.app.constant.AppLog
+import io.legado.app.model.localBook.epubcore.EpubRegex
+import io.legado.app.model.localBook.epubcore.archive.EpubArchive
+import io.legado.app.model.localBook.epubcore.archive.EpubPath
+import io.legado.app.model.localBook.epubcore.pkg.XmlTools
+import io.legado.app.model.localBook.epubcore.pkg.attr
+import io.legado.app.model.localBook.epubcore.pkg.elements
+import java.io.FilterInputStream
+import java.io.InputStream
+import java.security.MessageDigest
+
+internal class EpubFontDeobfuscatingArchive private constructor(
+    private val delegate: EpubArchive,
+    private val transformations: Map<String, Transformation>
+) : EpubArchive {
+
+    override fun exists(path: String): Boolean = delegate.exists(path)
+
+    override fun list(): List<String> = delegate.list()
+
+    override fun canonicalPath(path: String): String? = delegate.canonicalPath(path)
+
+    override fun readBytes(path: String, maxBytes: Long): ByteArray {
+        val bytes = delegate.readBytes(path, maxBytes)
+        transformation(path)?.apply(bytes)
+        return bytes
+    }
+
+    override fun entrySize(path: String): Long? = delegate.entrySize(path)
+
+    override fun openStream(path: String): InputStream {
+        val source = delegate.openStream(path)
+        val transformation = transformation(path) ?: return source
+        return XorPrefixInputStream(source, transformation.key, transformation.prefixLength)
+    }
+
+    override fun close() = delegate.close()
+
+    private fun transformation(path: String): Transformation? {
+        val canonical = delegate.canonicalPath(EpubPath.stripFragment(path)) ?: return null
+        return transformations[canonical]
+    }
+
+    private data class Transformation(
+        val key: ByteArray,
+        val prefixLength: Int
+    ) {
+        fun apply(bytes: ByteArray) {
+            repeat(minOf(prefixLength, bytes.size)) { index ->
+                bytes[index] = (bytes[index].toInt() xor key[index % key.size].toInt()).toByte()
+            }
+        }
+    }
+
+    private class XorPrefixInputStream(
+        source: InputStream,
+        private val key: ByteArray,
+        private val prefixLength: Int
+    ) : FilterInputStream(source) {
+
+        private var position = 0L
+        private var markedPosition = -1L
+
+        override fun read(): Int {
+            val value = super.read()
+            if (value < 0) return value
+            val decoded = if (position < prefixLength) {
+                value xor (key[(position % key.size).toInt()].toInt() and 0xff)
+            } else {
+                value
+            }
+            position++
+            return decoded
+        }
+
+        override fun read(buffer: ByteArray, offset: Int, length: Int): Int {
+            val count = super.read(buffer, offset, length)
+            if (count <= 0) return count
+            val transformed = minOf(count.toLong(), (prefixLength - position).coerceAtLeast(0L)).toInt()
+            repeat(transformed) { relativeIndex ->
+                val absolutePosition = position + relativeIndex
+                val bufferIndex = offset + relativeIndex
+                buffer[bufferIndex] = (
+                    buffer[bufferIndex].toInt() xor
+                        key[(absolutePosition % key.size).toInt()].toInt()
+                    ).toByte()
+            }
+            position += count
+            return count
+        }
+
+        override fun skip(byteCount: Long): Long {
+            return super.skip(byteCount).also { position += it }
+        }
+
+        @Synchronized
+        override fun mark(readLimit: Int) {
+            super.mark(readLimit)
+            markedPosition = position
+        }
+
+        @Synchronized
+        override fun reset() {
+            super.reset()
+            if (markedPosition >= 0L) position = markedPosition
+        }
+    }
+
+    companion object {
+        private const val ENCRYPTION_PATH = "META-INF/encryption.xml"
+        private const val MAX_ENCRYPTION_BYTES = 1L * 1024L * 1024L
+        private const val IDPF_ALGORITHM = "http://www.idpf.org/2008/embedding"
+        private const val ADOBE_ALGORITHM = "http://ns.adobe.com/pdf/enc#RC"
+        private const val IDPF_PREFIX_LENGTH = 1040
+        private const val ADOBE_PREFIX_LENGTH = 1024
+        private val SCHEME = EpubRegex.compile("^[a-zA-Z][a-zA-Z0-9+.-]*:")
+        private val UUID_PREFIX = EpubRegex.compile("^urn:uuid:", RegexOption.IGNORE_CASE)
+        private val XML_WHITESPACE = setOf(' ', '\t', '\r', '\n')
+
+        fun wrap(delegate: EpubArchive, publicationIdentifier: String?): EpubArchive {
+            val encryptionPath = delegate.canonicalPath(ENCRYPTION_PATH) ?: return delegate
+            val document = runCatching {
+                XmlTools.parse(delegate.readBytes(encryptionPath, MAX_ENCRYPTION_BYTES))
+            }.getOrElse { error ->
+                AppLog.putDebug("EPUB font encryption metadata could not be parsed", error)
+                return delegate
+            }
+            val normalizedIdentifier = publicationIdentifier
+                ?.filterNot(XML_WHITESPACE::contains)
+                ?.takeIf { it.isNotEmpty() }
+            val idpfKey by lazy {
+                normalizedIdentifier?.let { identifier ->
+                    MessageDigest.getInstance("SHA-1").digest(identifier.toByteArray(Charsets.UTF_8))
+                }
+            }
+            val adobeKey by lazy { normalizedIdentifier?.let(::adobeKey) }
+            val transformations = LinkedHashMap<String, Transformation>()
+            document.elements("EncryptedData").forEach { encryptedData ->
+                val algorithm = encryptedData.elements("EncryptionMethod")
+                    .firstOrNull()
+                    ?.let { it.attr("Algorithm") ?: it.attr("algorithm") }
+                    ?.trim()
+                    ?: return@forEach
+                val transformation = when (algorithm) {
+                    IDPF_ALGORITHM -> idpfKey?.let { Transformation(it, IDPF_PREFIX_LENGTH) }
+                    ADOBE_ALGORITHM -> adobeKey?.let { Transformation(it, ADOBE_PREFIX_LENGTH) }
+                    else -> null
+                } ?: return@forEach
+                val uri = encryptedData.elements("CipherReference")
+                    .firstOrNull()
+                    ?.let { it.attr("URI") ?: it.attr("uri") }
+                    ?.trim()
+                    ?: return@forEach
+                val path = archivePath(delegate, uri) ?: return@forEach
+                transformations.putIfAbsent(path, transformation)
+            }
+            return if (transformations.isEmpty()) {
+                delegate
+            } else {
+                EpubFontDeobfuscatingArchive(delegate, transformations)
+            }
+        }
+
+        private fun archivePath(archive: EpubArchive, uri: String): String? {
+            if (uri.isBlank() || uri.startsWith("//") || SCHEME.containsMatchIn(uri)) return null
+            val normalized = EpubPath.stripFragment(EpubPath.resolve("", uri))
+                .takeIf { it.isNotBlank() } ?: return null
+            return archive.canonicalPath(normalized)
+        }
+
+        private fun adobeKey(identifier: String): ByteArray? {
+            val hex = identifier
+                .replace(UUID_PREFIX, "")
+                .replace("-", "")
+            if (hex.length != 32 || hex.any { it.digitToIntOrNull(16) == null }) return null
+            return ByteArray(16) { index ->
+                hex.substring(index * 2, index * 2 + 2).toInt(16).toByte()
+            }
+        }
+    }
+}

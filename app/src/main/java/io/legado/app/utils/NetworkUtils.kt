@@ -1,1 +1,311 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5uZXQuQ29ubmVjdGl2aXR5TWFuYWdlcgppbXBvcnQgYW5kcm9pZC5uZXQuTmV0d29ya0NhcGFiaWxpdGllcwppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgY24uaHV0b29sLmNvcmUubGFuZy5WYWxpZGF0b3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgb2todHRwMy5pbnRlcm5hbC5wdWJsaWNzdWZmaXguUHVibGljU3VmZml4RGF0YWJhc2UKaW1wb3J0IHNwbGl0dGllcy5zeXN0ZW1zZXJ2aWNlcy5jb25uZWN0aXZpdHlNYW5hZ2VyCmltcG9ydCBqYXZhLm5ldC5JbmV0QWRkcmVzcwppbXBvcnQgamF2YS5uZXQuTmV0d29ya0ludGVyZmFjZQppbXBvcnQgamF2YS5uZXQuU29ja2V0RXhjZXB0aW9uCmltcG9ydCBqYXZhLm5ldC5VUkwKaW1wb3J0IGphdmEudXRpbC5CaXRTZXQKaW1wb3J0IGphdmEudXRpbC5FbnVtZXJhdGlvbgoKQFN1cHByZXNzKCJ1bnVzZWQiLCAiTWVtYmVyVmlzaWJpbGl0eUNhbkJlUHJpdmF0ZSIpCm9iamVjdCBOZXR3b3JrVXRpbHMgewoKICAgIC8qKgogICAgICog5Yik5pat5piv5ZCm6IGU572RCiAgICAgKi8KICAgIEBTdXBwcmVzc0xpbnQoIk9ic29sZXRlU2RrSW50IikKICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgZnVuIGlzQXZhaWxhYmxlKCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICBxdWVyeU5ldHdvcmtBdmFpbGFibGUoKQogICAgICAgIH0gY2F0Y2ggKF86IE91dE9mTWVtb3J5RXJyb3IpIHsKICAgICAgICAgICAgZmFsc2UKICAgICAgICB9IGNhdGNoIChfOiBSdW50aW1lRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGZhbHNlCiAgICAgICAgfQogICAgfQoKICAgIEBTdXBwcmVzc0xpbnQoIk9ic29sZXRlU2RrSW50IikKICAgIEBTdXBwcmVzcygiREVQUkVDQVRJT04iKQogICAgcHJpdmF0ZSBmdW4gcXVlcnlOZXR3b3JrQXZhaWxhYmxlKCk6IEJvb2xlYW4gewogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPCAyMykgewogICAgICAgICAgICB2YWwgbVdpRmlOZXR3b3JrSW5mbyA9IGNvbm5lY3Rpdml0eU1hbmFnZXIuYWN0aXZlTmV0d29ya0luZm8KICAgICAgICAgICAgaWYgKG1XaUZpTmV0d29ya0luZm8gIT0gbnVsbCkgewogICAgICAgICAgICAgICAgLy8gV0lGSQogICAgICAgICAgICAgICAgcmV0dXJuIG1XaUZpTmV0d29ya0luZm8udHlwZSA9PSBDb25uZWN0aXZpdHlNYW5hZ2VyLlRZUEVfV0lGSSB8fAogICAgICAgICAgICAgICAgICAgICAgICAvLyDnp7vliqjmlbDmja4KICAgICAgICAgICAgICAgICAgICAgICAgbVdpRmlOZXR3b3JrSW5mby50eXBlID09IENvbm5lY3Rpdml0eU1hbmFnZXIuVFlQRV9NT0JJTEUgfHwKICAgICAgICAgICAgICAgICAgICAgICAgLy8g5Lul5aSq572RCiAgICAgICAgICAgICAgICAgICAgICAgIG1XaUZpTmV0d29ya0luZm8udHlwZSA9PSBDb25uZWN0aXZpdHlNYW5hZ2VyLlRZUEVfRVRIRVJORVQgfHwKICAgICAgICAgICAgICAgICAgICAgICAgLy8gVlBOCiAgICAgICAgICAgICAgICAgICAgICAgIG1XaUZpTmV0d29ya0luZm8udHlwZSA9PSBDb25uZWN0aXZpdHlNYW5hZ2VyLlRZUEVfVlBOCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICB2YWwgbmV0d29yayA9IGNvbm5lY3Rpdml0eU1hbmFnZXIuYWN0aXZlTmV0d29yawogICAgICAgICAgICBpZiAobmV0d29yayAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICB2YWwgbmMgPSBjb25uZWN0aXZpdHlNYW5hZ2VyLmdldE5ldHdvcmtDYXBhYmlsaXRpZXMobmV0d29yaykKICAgICAgICAgICAgICAgIGlmIChuYyAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICAgICAgLy8gV0lGSQogICAgICAgICAgICAgICAgICAgIHJldHVybiBuYy5oYXNUcmFuc3BvcnQoTmV0d29ya0NhcGFiaWxpdGllcy5UUkFOU1BPUlRfV0lGSSkgfHwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC8vIOenu+WKqOaVsOaNrgogICAgICAgICAgICAgICAgICAgICAgICAgICAgbmMuaGFzVHJhbnNwb3J0KE5ldHdvcmtDYXBhYmlsaXRpZXMuVFJBTlNQT1JUX0NFTExVTEFSKSB8fAogICAgICAgICAgICAgICAgICAgICAgICAgICAgLy8g5Lul5aSq572RCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBuYy5oYXNUcmFuc3BvcnQoTmV0d29ya0NhcGFiaWxpdGllcy5UUkFOU1BPUlRfRVRIRVJORVQpIHx8CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAvLyBWUE4KICAgICAgICAgICAgICAgICAgICAgICAgICAgIG5jLmhhc1RyYW5zcG9ydChOZXR3b3JrQ2FwYWJpbGl0aWVzLlRSQU5TUE9SVF9WUE4pCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICB9CgogICAgcHJpdmF0ZSB2YWwgbm90TmVlZEVuY29kaW5nUXVlcnk6IEJpdFNldCBieSBsYXp5IHsKICAgICAgICB2YWwgYml0U2V0ID0gQml0U2V0KDI1NikKICAgICAgICBmb3IgKGkgaW4gJ2EnLmNvZGUuLid6Jy5jb2RlKSB7CiAgICAgICAgICAgIGJpdFNldC5zZXQoaSkKICAgICAgICB9CiAgICAgICAgZm9yIChpIGluICdBJy5jb2RlLi4nWicuY29kZSkgewogICAgICAgICAgICBiaXRTZXQuc2V0KGkpCiAgICAgICAgfQogICAgICAgIGZvciAoaSBpbiAnMCcuY29kZS4uJzknLmNvZGUpIHsKICAgICAgICAgICAgYml0U2V0LnNldChpKQogICAgICAgIH0KICAgICAgICBmb3IgKGNoYXIgaW4gIiEkJigpKissLS4vOjs9P0BbXFxdXl9ge3x9fiIpIHsKICAgICAgICAgICAgYml0U2V0LnNldChjaGFyLmNvZGUpCiAgICAgICAgfQogICAgICAgIHJldHVybkBsYXp5IGJpdFNldAogICAgfQoKICAgIHByaXZhdGUgdmFsIG5vdE5lZWRFbmNvZGluZ0Zvcm06IEJpdFNldCBieSBsYXp5IHsKICAgICAgICB2YWwgYml0U2V0ID0gQml0U2V0KDI1NikKICAgICAgICBmb3IgKGkgaW4gJ2EnLmNvZGUuLid6Jy5jb2RlKSB7CiAgICAgICAgICAgIGJpdFNldC5zZXQoaSkKICAgICAgICB9CiAgICAgICAgZm9yIChpIGluICdBJy5jb2RlLi4nWicuY29kZSkgewogICAgICAgICAgICBiaXRTZXQuc2V0KGkpCiAgICAgICAgfQogICAgICAgIGZvciAoaSBpbiAnMCcuY29kZS4uJzknLmNvZGUpIHsKICAgICAgICAgICAgYml0U2V0LnNldChpKQogICAgICAgIH0KICAgICAgICBmb3IgKGNoYXIgaW4gIiotLl8iKSB7CiAgICAgICAgICAgIGJpdFNldC5zZXQoY2hhci5jb2RlKQogICAgICAgIH0KICAgICAgICByZXR1cm5AbGF6eSBiaXRTZXQKICAgIH0KCiAgICAvKioKICAgICAqIOaUr+aMgUpBVkHnmoRVUkxFbmNvZGVyLmVuY29kZeWHuuadpeeahHN0cmluZ+WBmuWIpOaWreOAgiDljbM6IOWwhicgJ+i9rOaIkCcrJwogICAgICogMC05YS16QS1a5L+d55WZIDxicj48L2JyPgogICAgICogISAqICcgKCApIDsgOiBAICYgPSArICQgLCAvID8gIyBbIF0g5L+d55WZCiAgICAgKiDlhbbku5blrZfnrKbovazmiJAlWFjnmoTmoLzlvI/vvIxY5pivMTbov5vliLbnmoTlpKflhpnlrZfnrKbvvIzojIPlm7TmmK9bMC05QS1GXQogICAgICovCiAgICBmdW4gZW5jb2RlZFF1ZXJ5KHN0cjogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgdmFyIG5lZWRFbmNvZGUgPSBmYWxzZQogICAgICAgIHZhciBpID0gMAogICAgICAgIHdoaWxlIChpIDwgc3RyLmxlbmd0aCkgewogICAgICAgICAgICB2YWwgYyA9IHN0cltpXQogICAgICAgICAgICBpZiAobm90TmVlZEVuY29kaW5nUXVlcnkuZ2V0KGMuY29kZSkpIHsKICAgICAgICAgICAgICAgIGkrKwogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoYyA9PSAnJScgJiYgaSArIDIgPCBzdHIubGVuZ3RoKSB7CiAgICAgICAgICAgICAgICAvLyDliKTmlq3mmK/lkKbnrKblkIh1cmxFbmNvZGXop4TojIMKICAgICAgICAgICAgICAgIHZhbCBjMSA9IHN0clsrK2ldCiAgICAgICAgICAgICAgICB2YWwgYzIgPSBzdHJbKytpXQogICAgICAgICAgICAgICAgaWYgKGlzRGlnaXQxNkNoYXIoYzEpICYmIGlzRGlnaXQxNkNoYXIoYzIpKSB7CiAgICAgICAgICAgICAgICAgICAgaSsrCiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAvLyDlhbbku5blrZfnrKbvvIzogq/lrprpnIDopoF1cmxFbmNvZGUKICAgICAgICAgICAgbmVlZEVuY29kZSA9IHRydWUKICAgICAgICAgICAgYnJlYWsKICAgICAgICB9CgogICAgICAgIHJldHVybiAhbmVlZEVuY29kZQogICAgfQoKICAgIGZ1biBlbmNvZGVkRm9ybShzdHI6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHZhciBuZWVkRW5jb2RlID0gZmFsc2UKICAgICAgICB2YXIgaSA9IDAKICAgICAgICB3aGlsZSAoaSA8IHN0ci5sZW5ndGgpIHsKICAgICAgICAgICAgdmFsIGMgPSBzdHJbaV0KICAgICAgICAgICAgaWYgKG5vdE5lZWRFbmNvZGluZ0Zvcm0uZ2V0KGMuY29kZSkpIHsKICAgICAgICAgICAgICAgIGkrKwogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoYyA9PSAnJScgJiYgaSArIDIgPCBzdHIubGVuZ3RoKSB7CiAgICAgICAgICAgICAgICAvLyDliKTmlq3mmK/lkKbnrKblkIh1cmxFbmNvZGXop4TojIMKICAgICAgICAgICAgICAgIHZhbCBjMSA9IHN0clsrK2ldCiAgICAgICAgICAgICAgICB2YWwgYzIgPSBzdHJbKytpXQogICAgICAgICAgICAgICAgaWYgKGlzRGlnaXQxNkNoYXIoYzEpICYmIGlzRGlnaXQxNkNoYXIoYzIpKSB7CiAgICAgICAgICAgICAgICAgICAgaSsrCiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAvLyDlhbbku5blrZfnrKbvvIzogq/lrprpnIDopoF1cmxFbmNvZGUKICAgICAgICAgICAgbmVlZEVuY29kZSA9IHRydWUKICAgICAgICAgICAgYnJlYWsKICAgICAgICB9CgogICAgICAgIHJldHVybiAhbmVlZEVuY29kZQogICAgfQoKICAgIC8qKgogICAgICog5Yik5patY+aYr+WQpuaYrzE26L+b5Yi255qE5a2X56ymCiAgICAgKi8KICAgIHByaXZhdGUgZnVuIGlzRGlnaXQxNkNoYXIoYzogQ2hhcik6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBjIGluICcwJy4uJzknIHx8IGMgaW4gJ0EnLi4nRicgfHwgYyBpbiAnYScuLidmJwogICAgfQoKICAgIC8qKgogICAgICog6I635Y+W57ud5a+55Zyw5Z2ACiAgICAgKi8KICAgIGZ1biBnZXRBYnNvbHV0ZVVSTChiYXNlVVJMOiBTdHJpbmc/LCByZWxhdGl2ZVBhdGg6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgaWYgKGJhc2VVUkwuaXNOdWxsT3JFbXB0eSgpKSByZXR1cm4gcmVsYXRpdmVQYXRoLnRyaW0oKQogICAgICAgIHZhciBhYnNvbHV0ZVVybDogVVJMPyA9IG51bGwKICAgICAgICB0cnkgewogICAgICAgICAgICBhYnNvbHV0ZVVybCA9IFVSTChiYXNlVVJMLnN1YnN0cmluZ0JlZm9yZSgiLCIpKQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgfQogICAgICAgIHJldHVybiBnZXRBYnNvbHV0ZVVSTChhYnNvbHV0ZVVybCwgcmVsYXRpdmVQYXRoKQogICAgfQoKICAgIC8qKgogICAgICog6I635Y+W57ud5a+55Zyw5Z2ACiAgICAgKi8KICAgIGZ1biBnZXRBYnNvbHV0ZVVSTChiYXNlVVJMOiBVUkw/LCByZWxhdGl2ZVBhdGg6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIHJlbGF0aXZlUGF0aFRyaW0gPSByZWxhdGl2ZVBhdGgudHJpbSgpCiAgICAgICAgaWYgKGJhc2VVUkwgPT0gbnVsbCkgcmV0dXJuIHJlbGF0aXZlUGF0aFRyaW0KICAgICAgICBpZiAocmVsYXRpdmVQYXRoVHJpbS5pc0Fic1VybCgpKSByZXR1cm4gcmVsYXRpdmVQYXRoVHJpbQogICAgICAgIGlmIChyZWxhdGl2ZVBhdGhUcmltLmlzRGF0YVVybCgpKSByZXR1cm4gcmVsYXRpdmVQYXRoVHJpbQogICAgICAgIGlmIChyZWxhdGl2ZVBhdGhUcmltLnN0YXJ0c1dpdGgoImphdmFzY3JpcHQiKSkgcmV0dXJuICIiCiAgICAgICAgdmFyIHJlbGF0aXZlVXJsID0gcmVsYXRpdmVQYXRoVHJpbQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHZhbCBwYXJzZVVybCA9IFVSTChiYXNlVVJMLCByZWxhdGl2ZVBhdGgpCiAgICAgICAgICAgIHJlbGF0aXZlVXJsID0gcGFyc2VVcmwudG9TdHJpbmcoKQogICAgICAgICAgICByZXR1cm4gcmVsYXRpdmVVcmwKICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgQXBwTG9nLnB1dCgi572R5Z2A5ou85o6l5Ye66ZSZXG4ke2UubG9jYWxpemVkTWVzc2FnZX0iLCBlKQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVsYXRpdmVVcmwKICAgIH0KCiAgICBmdW4gZ2V0QmFzZVVybCh1cmw6IFN0cmluZz8pOiBTdHJpbmc/IHsKICAgICAgICB1cmwgPzogcmV0dXJuIG51bGwKICAgICAgICBpZiAodXJsLnN0YXJ0c1dpdGgoImh0dHA6Ly8iLCB0cnVlKQogICAgICAgICAgICB8fCB1cmwuc3RhcnRzV2l0aCgiaHR0cHM6Ly8iLCB0cnVlKQogICAgICAgICkgewogICAgICAgICAgICB2YWwgaW5kZXggPSB1cmwuaW5kZXhPZigiLyIsIDkpCiAgICAgICAgICAgIHJldHVybiBpZiAoaW5kZXggPT0gLTEpIHsKICAgICAgICAgICAgICAgIHVybAogICAgICAgICAgICB9IGVsc2UgdXJsLnN1YnN0cmluZygwLCBpbmRleCkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICAvKioKICAgICAqIOiOt+WPluWfn+WQje+8jOS+m2Nvb2tpZeS/neWtmOWSjOivu+WPlu+8jOWkhOeQhuWksei0pei/lOWbnuS8oOWFpeeahHVybAogICAgICogaHR0cDovLzEuMi4zLjQgPT4gMS4yLjMuNAogICAgICogaHR0cHM6Ly93d3cuZXhhbXBsZS5jb20gPT4gIGV4YW1wbGUuY29tCiAgICAgKiBodHRwOi8vd3d3LmJpcXVnZS5jb20uY24gPT4gYmlxdWdlLmNvbS5jbgogICAgICogaHR0cDovL3d3dy5jb250ZW50LmV4YW1wbGUuY29tID0+IGV4YW1wbGUuY29tCiAgICAgKi8KICAgIGZ1biBnZXRTdWJEb21haW4odXJsOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBiYXNlVXJsID0gZ2V0QmFzZVVybCh1cmwpID86IHJldHVybiB1cmwKICAgICAgICByZXR1cm4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIG1VUkwgPSBVUkwoYmFzZVVybCkKICAgICAgICAgICAgdmFsIGhvc3Q6IFN0cmluZyA9IG1VUkwuaG9zdAogICAgICAgICAgICAvL21VUkwuc2NoZW1lIGh0dHBzL2h0dHAKICAgICAgICAgICAgLy/liKTmlq3mmK/lkKbkuLppcAogICAgICAgICAgICBpZiAoaXNJUEFkZHJlc3MoaG9zdCkpIHJldHVybiBob3N0CiAgICAgICAgICAgIC8vUHVibGljU3VmZml4RGF0YWJhc2XlpITnkIbln5/lkI0KICAgICAgICAgICAgUHVibGljU3VmZml4RGF0YWJhc2UuZ2V0KCkuZ2V0RWZmZWN0aXZlVGxkUGx1c09uZShob3N0KSA/OiBob3N0CiAgICAgICAgfS5nZXRPckRlZmF1bHQoYmFzZVVybCkKICAgIH0KCiAgICBmdW4gZ2V0U3ViRG9tYWluT3JOdWxsKHVybDogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIGJhc2VVcmwgPSBnZXRCYXNlVXJsKHVybCkgPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdmFsIG1VUkwgPSBVUkwoYmFzZVVybCkKICAgICAgICAgICAgdmFsIGhvc3Q6IFN0cmluZyA9IG1VUkwuaG9zdAogICAgICAgICAgICAvL21VUkwuc2NoZW1lIGh0dHBzL2h0dHAKICAgICAgICAgICAgLy/liKTmlq3mmK/lkKbkuLppcAogICAgICAgICAgICBpZiAoaXNJUEFkZHJlc3MoaG9zdCkpIHJldHVybiBob3N0CiAgICAgICAgICAgIC8vUHVibGljU3VmZml4RGF0YWJhc2XlpITnkIbln5/lkI0KICAgICAgICAgICAgUHVibGljU3VmZml4RGF0YWJhc2UuZ2V0KCkuZ2V0RWZmZWN0aXZlVGxkUGx1c09uZShob3N0KSA/OiBob3N0CiAgICAgICAgfS5nZXRPckRlZmF1bHQobnVsbCkKICAgIH0KCiAgICBmdW4gZ2V0RG9tYWluKHVybDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwgYmFzZVVybCA9IGdldEJhc2VVcmwodXJsKSA/OiByZXR1cm4gdXJsCiAgICAgICAgcmV0dXJuIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIFVSTChiYXNlVXJsKS5ob3N0CiAgICAgICAgfS5nZXRPckRlZmF1bHQoYmFzZVVybCkKICAgIH0KCiAgICAvKioKICAgICAqIEdldCBsb2NhbCBJcCBhZGRyZXNzLgogICAgICovCiAgICBmdW4gZ2V0TG9jYWxJUEFkZHJlc3MoKTogTGlzdDxJbmV0QWRkcmVzcz4gewogICAgICAgIHZhbCBlbnVtZXJhdGlvbjogRW51bWVyYXRpb248TmV0d29ya0ludGVyZmFjZT4KICAgICAgICB0cnkgewogICAgICAgICAgICBlbnVtZXJhdGlvbiA9IE5ldHdvcmtJbnRlcmZhY2UuZ2V0TmV0d29ya0ludGVyZmFjZXMoKQogICAgICAgIH0gY2F0Y2ggKGU6IFNvY2tldEV4Y2VwdGlvbikgewogICAgICAgICAgICBlLnByaW50T25EZWJ1ZygpCiAgICAgICAgICAgIHJldHVybiBlbXB0eUxpc3QoKQogICAgICAgIH0KCiAgICAgICAgdmFsIGFkZHJlc3NMaXN0ID0gbXV0YWJsZUxpc3RPZjxJbmV0QWRkcmVzcz4oKQoKICAgICAgICB3aGlsZSAoZW51bWVyYXRpb24uaGFzTW9yZUVsZW1lbnRzKCkpIHsKICAgICAgICAgICAgdmFsIG5pZiA9IGVudW1lcmF0aW9uLm5leHRFbGVtZW50KCkKICAgICAgICAgICAgdmFsIGFkZHJlc3NlcyA9IG5pZi5pbmV0QWRkcmVzc2VzID86IGNvbnRpbnVlCiAgICAgICAgICAgIHdoaWxlIChhZGRyZXNzZXMuaGFzTW9yZUVsZW1lbnRzKCkpIHsKICAgICAgICAgICAgICAgIHZhbCBhZGRyZXNzID0gYWRkcmVzc2VzLm5leHRFbGVtZW50KCkKICAgICAgICAgICAgICAgIGlmICghYWRkcmVzcy5pc0xvb3BiYWNrQWRkcmVzcyAmJiBpc0lQdjRBZGRyZXNzKGFkZHJlc3MuaG9zdEFkZHJlc3MpKSB7CiAgICAgICAgICAgICAgICAgICAgYWRkcmVzc0xpc3QuYWRkKGFkZHJlc3MpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGFkZHJlc3NMaXN0CiAgICB9CgogICAgLyoqCiAgICAgKiBDaGVjayBpZiB2YWxpZCBJUFY0IGFkZHJlc3MuCiAgICAgKgogICAgICogQHBhcmFtIGlucHV0IHRoZSBhZGRyZXNzIHN0cmluZyB0byBjaGVjayBmb3IgdmFsaWRpdHkuCiAgICAgKiBAcmV0dXJuIFRydWUgaWYgdGhlIGlucHV0IHBhcmFtZXRlciBpcyBhIHZhbGlkIElQdjQgYWRkcmVzcy4KICAgICAqLwogICAgZnVuIGlzSVB2NEFkZHJlc3MoaW5wdXQ6IFN0cmluZz8pOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gaW5wdXQgIT0gbnVsbCAmJiBpbnB1dC5pc05vdEVtcHR5KCkKICAgICAgICAgICAgICAgICYmIGlucHV0WzBdIGluICcxJy4uJzknCiAgICAgICAgICAgICAgICAmJiBpbnB1dC5jb3VudCB7IGl0ID09ICcuJyB9ID09IDMKICAgICAgICAgICAgICAgICYmIFZhbGlkYXRvci5pc0lwdjQoaW5wdXQpCiAgICB9CgogICAgLyoqCiAgICAgKiBDaGVjayBpZiB2YWxpZCBJUFY2IGFkZHJlc3MuCiAgICAgKi8KICAgIGZ1biBpc0lQdjZBZGRyZXNzKGlucHV0OiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGlucHV0ICE9IG51bGwgJiYgaW5wdXQuY29udGFpbnMoIjoiKSAmJiBWYWxpZGF0b3IuaXNJcHY2KGlucHV0KQogICAgfQoKICAgIC8qKgogICAgICogQ2hlY2sgaWYgdmFsaWQgSVAgYWRkcmVzcy4KICAgICAqLwogICAgZnVuIGlzSVBBZGRyZXNzKGlucHV0OiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGlzSVB2NEFkZHJlc3MoaW5wdXQpIHx8IGlzSVB2NkFkZHJlc3MoaW5wdXQpCiAgICB9Cgp9Cg==
+package io.legado.app.utils
+
+import android.annotation.SuppressLint
+import android.net.ConnectivityManager
+import android.net.NetworkCapabilities
+import android.os.Build
+import cn.hutool.core.lang.Validator
+import io.legado.app.constant.AppLog
+import io.legado.app.help.config.AppConfig
+import okhttp3.internal.publicsuffix.PublicSuffixDatabase
+import splitties.systemservices.connectivityManager
+import java.net.InetAddress
+import java.net.NetworkInterface
+import java.net.SocketException
+import java.net.URL
+import java.util.BitSet
+import java.util.Enumeration
+
+@Suppress("unused", "MemberVisibilityCanBePrivate")
+object NetworkUtils {
+
+    /**
+     * 判断是否联网
+     */
+    @SuppressLint("ObsoleteSdkInt")
+    @Suppress("DEPRECATION")
+    fun isAvailable(): Boolean {
+        return try {
+            queryNetworkAvailable()
+        } catch (_: OutOfMemoryError) {
+            false
+        } catch (_: RuntimeException) {
+            false
+        }
+    }
+
+    @SuppressLint("ObsoleteSdkInt")
+    @Suppress("DEPRECATION")
+    private fun queryNetworkAvailable(): Boolean {
+        if (Build.VERSION.SDK_INT < 23) {
+            val mWiFiNetworkInfo = connectivityManager.activeNetworkInfo
+            if (mWiFiNetworkInfo != null) {
+                // WIFI
+                return mWiFiNetworkInfo.type == ConnectivityManager.TYPE_WIFI ||
+                        // 移动数据
+                        mWiFiNetworkInfo.type == ConnectivityManager.TYPE_MOBILE ||
+                        // 以太网
+                        mWiFiNetworkInfo.type == ConnectivityManager.TYPE_ETHERNET ||
+                        // VPN
+                        mWiFiNetworkInfo.type == ConnectivityManager.TYPE_VPN
+            }
+        } else {
+            val network = connectivityManager.activeNetwork
+            if (network != null) {
+                val nc = connectivityManager.getNetworkCapabilities(network)
+                if (nc != null) {
+                    // WIFI
+                    return nc.hasTransport(NetworkCapabilities.TRANSPORT_WIFI) ||
+                            // 移动数据
+                            nc.hasTransport(NetworkCapabilities.TRANSPORT_CELLULAR) ||
+                            // 以太网
+                            nc.hasTransport(NetworkCapabilities.TRANSPORT_ETHERNET) ||
+                            // VPN
+                            nc.hasTransport(NetworkCapabilities.TRANSPORT_VPN)
+                }
+            }
+        }
+        return false
+    }
+
+    private val notNeedEncodingQuery: BitSet by lazy {
+        val bitSet = BitSet(256)
+        for (i in 'a'.code..'z'.code) {
+            bitSet.set(i)
+        }
+        for (i in 'A'.code..'Z'.code) {
+            bitSet.set(i)
+        }
+        for (i in '0'.code..'9'.code) {
+            bitSet.set(i)
+        }
+        for (char in "!$&()*+,-./:;=?@[\\]^_`{|}~") {
+            bitSet.set(char.code)
+        }
+        return@lazy bitSet
+    }
+
+    private val notNeedEncodingForm: BitSet by lazy {
+        val bitSet = BitSet(256)
+        for (i in 'a'.code..'z'.code) {
+            bitSet.set(i)
+        }
+        for (i in 'A'.code..'Z'.code) {
+            bitSet.set(i)
+        }
+        for (i in '0'.code..'9'.code) {
+            bitSet.set(i)
+        }
+        for (char in "*-._") {
+            bitSet.set(char.code)
+        }
+        return@lazy bitSet
+    }
+
+    /**
+     * 支持JAVA的URLEncoder.encode出来的string做判断。 即: 将' '转成'+'
+     * 0-9a-zA-Z保留 <br></br>
+     * ! * ' ( ) ; : @ & = + $ , / ? # [ ] 保留
+     * 其他字符转成%XX的格式，X是16进制的大写字符，范围是[0-9A-F]
+     */
+    fun encodedQuery(str: String): Boolean {
+        var needEncode = false
+        var i = 0
+        while (i < str.length) {
+            val c = str[i]
+            if (notNeedEncodingQuery.get(c.code)) {
+                i++
+                continue
+            }
+            if (c == '%' && i + 2 < str.length) {
+                // 判断是否符合urlEncode规范
+                val c1 = str[++i]
+                val c2 = str[++i]
+                if (isDigit16Char(c1) && isDigit16Char(c2)) {
+                    i++
+                    continue
+                }
+            }
+            // 其他字符，肯定需要urlEncode
+            needEncode = true
+            break
+        }
+
+        return !needEncode
+    }
+
+    fun encodedForm(str: String): Boolean {
+        var needEncode = false
+        var i = 0
+        while (i < str.length) {
+            val c = str[i]
+            if (notNeedEncodingForm.get(c.code)) {
+                i++
+                continue
+            }
+            if (c == '%' && i + 2 < str.length) {
+                // 判断是否符合urlEncode规范
+                val c1 = str[++i]
+                val c2 = str[++i]
+                if (isDigit16Char(c1) && isDigit16Char(c2)) {
+                    i++
+                    continue
+                }
+            }
+            // 其他字符，肯定需要urlEncode
+            needEncode = true
+            break
+        }
+
+        return !needEncode
+    }
+
+    /**
+     * 判断c是否是16进制的字符
+     */
+    private fun isDigit16Char(c: Char): Boolean {
+        return c in '0'..'9' || c in 'A'..'F' || c in 'a'..'f'
+    }
+
+    /**
+     * 获取绝对地址
+     */
+    fun getAbsoluteURL(baseURL: String?, relativePath: String): String {
+        if (baseURL.isNullOrEmpty()) return relativePath.trim()
+        var absoluteUrl: URL? = null
+        try {
+            absoluteUrl = URL(baseURL.substringBefore(","))
+        } catch (e: Exception) {
+            e.printOnDebug()
+        }
+        return getAbsoluteURL(absoluteUrl, relativePath)
+    }
+
+    /**
+     * 获取绝对地址
+     */
+    fun getAbsoluteURL(baseURL: URL?, relativePath: String): String {
+        val relativePathTrim = relativePath.trim()
+        if (baseURL == null) return relativePathTrim
+        if (relativePathTrim.isAbsUrl()) return relativePathTrim
+        if (relativePathTrim.isDataUrl()) return relativePathTrim
+        if (relativePathTrim.startsWith("javascript")) return ""
+        var relativeUrl = relativePathTrim
+        try {
+            val parseUrl = URL(baseURL, relativePath)
+            relativeUrl = parseUrl.toString()
+            return relativeUrl
+        } catch (e: Exception) {
+            AppLog.put("网址拼接出错\n${e.localizedMessage}", e)
+        }
+        return relativeUrl
+    }
+
+    fun getBaseUrl(url: String?): String? {
+        url ?: return null
+        if (url.startsWith("http://", true)
+            || url.startsWith("https://", true)
+        ) {
+            val index = url.indexOf("/", 9)
+            return if (index == -1) {
+                url
+            } else url.substring(0, index)
+        }
+        return null
+    }
+
+    /**
+     * 获取域名，供cookie保存和读取，处理失败返回传入的url
+     * http://1.2.3.4 => 1.2.3.4
+     * https://www.example.com =>  example.com
+     * http://www.biquge.com.cn => biquge.com.cn
+     * http://www.content.example.com => example.com
+     */
+    fun getSubDomain(url: String): String {
+        val baseUrl = getBaseUrl(url) ?: return url
+        return kotlin.runCatching {
+            val mURL = URL(baseUrl)
+            val host: String = mURL.host
+            //mURL.scheme https/http
+            //判断是否为ip
+            if (isIPAddress(host)) return host
+            //PublicSuffixDatabase处理域名
+            PublicSuffixDatabase.get().getEffectiveTldPlusOne(host) ?: host
+        }.getOrDefault(baseUrl)
+    }
+
+    fun getSubDomainOrNull(url: String): String? {
+        val baseUrl = getBaseUrl(url) ?: return null
+        return kotlin.runCatching {
+            val mURL = URL(baseUrl)
+            val host: String = mURL.host
+            //mURL.scheme https/http
+            //判断是否为ip
+            if (isIPAddress(host)) return host
+            //PublicSuffixDatabase处理域名
+            PublicSuffixDatabase.get().getEffectiveTldPlusOne(host) ?: host
+        }.getOrDefault(null)
+    }
+
+    fun getDomain(url: String): String {
+        val baseUrl = getBaseUrl(url) ?: return url
+        return kotlin.runCatching {
+            URL(baseUrl).host
+        }.getOrDefault(baseUrl)
+    }
+
+    /**
+     * Get local Ip address.
+     */
+    fun getLocalIPAddress(): List<InetAddress> {
+        val enumeration: Enumeration<NetworkInterface>
+        try {
+            enumeration = NetworkInterface.getNetworkInterfaces()
+        } catch (e: SocketException) {
+            e.printOnDebug()
+            return emptyList()
+        }
+
+        val addressList = mutableListOf<InetAddress>()
+
+        while (enumeration.hasMoreElements()) {
+            val nif = enumeration.nextElement()
+            val addresses = nif.inetAddresses ?: continue
+            while (addresses.hasMoreElements()) {
+                val address = addresses.nextElement()
+                if (!address.isLoopbackAddress && isIPv4Address(address.hostAddress)) {
+                    addressList.add(address)
+                }
+            }
+        }
+        return addressList
+    }
+
+    /**
+     * Check if valid IPV4 address.
+     *
+     * @param input the address string to check for validity.
+     * @return True if the input parameter is a valid IPv4 address.
+     */
+    fun isIPv4Address(input: String?): Boolean {
+        return input != null && input.isNotEmpty()
+                && input[0] in '1'..'9'
+                && input.count { it == '.' } == 3
+                && Validator.isIpv4(input)
+    }
+
+    /**
+     * Check if valid IPV6 address.
+     */
+    fun isIPv6Address(input: String?): Boolean {
+        return input != null && input.contains(":") && Validator.isIpv6(input)
+    }
+
+    /**
+     * Check if valid IP address.
+     */
+    fun isIPAddress(input: String?): Boolean {
+        return isIPv4Address(input) || isIPv6Address(input)
+    }
+
+}

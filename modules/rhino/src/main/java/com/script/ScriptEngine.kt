@@ -1,1 +1,71 @@
-LyoKICogRGVjb21waWxlZCB3aXRoIENGUiAwLjE1Mi4KICovCnBhY2thZ2UgY29tLnNjcmlwdAoKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuU2NyaXB0YWJsZQppbXBvcnQgamF2YS5pby5SZWFkZXIKaW1wb3J0IGtvdGxpbi5jb3JvdXRpbmVzLkNvcm91dGluZUNvbnRleHQKCmludGVyZmFjZSBTY3JpcHRFbmdpbmUgewogICAgdmFyIGNvbnRleHQ6IFNjcmlwdENvbnRleHQKCiAgICBmdW4gY3JlYXRlQmluZGluZ3MoKTogQmluZGluZ3M/CgogICAgQFRocm93cyhTY3JpcHRFeGNlcHRpb246OmNsYXNzKQogICAgZnVuIGV2YWwocmVhZGVyOiBSZWFkZXIsIHNjb3BlOiBTY3JpcHRhYmxlKTogQW55PwoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBldmFsKHJlYWRlcjogUmVhZGVyLCBzY29wZTogU2NyaXB0YWJsZSwgY29yb3V0aW5lQ29udGV4dDogQ29yb3V0aW5lQ29udGV4dD8pOiBBbnk/CgogICAgQFRocm93cyhTY3JpcHRFeGNlcHRpb246OmNsYXNzKQogICAgc3VzcGVuZCBmdW4gZXZhbFN1c3BlbmQocmVhZGVyOiBSZWFkZXIsIHNjb3BlOiBTY3JpcHRhYmxlKTogQW55PwoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBldmFsKHNjcmlwdDogU3RyaW5nLCBzY29wZTogU2NyaXB0YWJsZSk6IEFueT8KCiAgICBAVGhyb3dzKFNjcmlwdEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBzdXNwZW5kIGZ1biBldmFsU3VzcGVuZChzY3JpcHQ6IFN0cmluZywgc2NvcGU6IFNjcmlwdGFibGUpOiBBbnk/CgogICAgQFRocm93cyhTY3JpcHRFeGNlcHRpb246OmNsYXNzKQogICAgZnVuIGV2YWwoc2NyaXB0OiBTdHJpbmcsIHNjb3BlOiBTY3JpcHRhYmxlLCBjb3JvdXRpbmVDb250ZXh0OiBDb3JvdXRpbmVDb250ZXh0Pyk6IEFueT8KCiAgICBAVGhyb3dzKFNjcmlwdEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBmdW4gZXZhbChyZWFkZXI6IFJlYWRlcik6IEFueT8KCiAgICBAVGhyb3dzKFNjcmlwdEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBmdW4gZXZhbChyZWFkZXI6IFJlYWRlciwgYmluZGluZ3M6IEJpbmRpbmdzKTogQW55PwoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBldmFsKHJlYWRlcjogUmVhZGVyLCBjb250ZXh0OiBTY3JpcHRDb250ZXh0KTogQW55PwoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBldmFsKHNjcmlwdDogU3RyaW5nKTogQW55PwoKICAgIEBUaHJvd3MoU2NyaXB0RXhjZXB0aW9uOjpjbGFzcykKICAgIGZ1biBldmFsKHNjcmlwdDogU3RyaW5nLCBiaW5kaW5nczogQmluZGluZ3MpOiBBbnk/CgogICAgQFRocm93cyhTY3JpcHRFeGNlcHRpb246OmNsYXNzKQogICAgZnVuIGV2YWwoc2NyaXB0OiBTdHJpbmcsIGJpbmRpbmdzOiBTY3JpcHRCaW5kaW5ncyk6IEFueT8KCiAgICBAVGhyb3dzKFNjcmlwdEV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBmdW4gZXZhbChzY3JpcHQ6IFN0cmluZywgY29udGV4dDogU2NyaXB0Q29udGV4dCk6IEFueT8KCiAgICBmdW4gZ2V0UnVudGltZVNjb3BlKGJpbmRpbmdzOiBTY3JpcHRCaW5kaW5ncyk6IFNjcmlwdGFibGUKCiAgICBmdW4gZ2V0UnVudGltZVNjb3BlKGNvbnRleHQ6IFNjcmlwdENvbnRleHQpOiBTY3JpcHRhYmxlCgogICAgZnVuIGdldFNjcmlwdENvbnRleHQoYmluZGluZ3M6IEJpbmRpbmdzKTogU2NyaXB0Q29udGV4dAoKICAgIG9wZXJhdG9yIGZ1biBnZXQoa2V5OiBTdHJpbmcpOiBBbnk/CgogICAgZnVuIGdldEJpbmRpbmdzKHNjb3BlOiBJbnQpOiBCaW5kaW5ncz8KCiAgICBmdW4gcHV0KGtleTogU3RyaW5nLCB2YWx1ZTogQW55PykKCiAgICBmdW4gc2V0QmluZGluZ3MoYmluZGluZ3M6IEJpbmRpbmdzPywgc2NvcGU6IEludCkKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgRklMRU5BTUUgPSAiamF2YXguc2NyaXB0LmZpbGVuYW1lIgogICAgfQp9
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.script
+
+import org.mozilla.javascript.Scriptable
+import java.io.Reader
+import kotlin.coroutines.CoroutineContext
+
+interface ScriptEngine {
+    var context: ScriptContext
+
+    fun createBindings(): Bindings?
+
+    @Throws(ScriptException::class)
+    fun eval(reader: Reader, scope: Scriptable): Any?
+
+    @Throws(ScriptException::class)
+    fun eval(reader: Reader, scope: Scriptable, coroutineContext: CoroutineContext?): Any?
+
+    @Throws(ScriptException::class)
+    suspend fun evalSuspend(reader: Reader, scope: Scriptable): Any?
+
+    @Throws(ScriptException::class)
+    fun eval(script: String, scope: Scriptable): Any?
+
+    @Throws(ScriptException::class)
+    suspend fun evalSuspend(script: String, scope: Scriptable): Any?
+
+    @Throws(ScriptException::class)
+    fun eval(script: String, scope: Scriptable, coroutineContext: CoroutineContext?): Any?
+
+    @Throws(ScriptException::class)
+    fun eval(reader: Reader): Any?
+
+    @Throws(ScriptException::class)
+    fun eval(reader: Reader, bindings: Bindings): Any?
+
+    @Throws(ScriptException::class)
+    fun eval(reader: Reader, context: ScriptContext): Any?
+
+    @Throws(ScriptException::class)
+    fun eval(script: String): Any?
+
+    @Throws(ScriptException::class)
+    fun eval(script: String, bindings: Bindings): Any?
+
+    @Throws(ScriptException::class)
+    fun eval(script: String, bindings: ScriptBindings): Any?
+
+    @Throws(ScriptException::class)
+    fun eval(script: String, context: ScriptContext): Any?
+
+    fun getRuntimeScope(bindings: ScriptBindings): Scriptable
+
+    fun getRuntimeScope(context: ScriptContext): Scriptable
+
+    fun getScriptContext(bindings: Bindings): ScriptContext
+
+    operator fun get(key: String): Any?
+
+    fun getBindings(scope: Int): Bindings?
+
+    fun put(key: String, value: Any?)
+
+    fun setBindings(bindings: Bindings?, scope: Int)
+
+    companion object {
+        const val FILENAME = "javax.script.filename"
+    }
+}

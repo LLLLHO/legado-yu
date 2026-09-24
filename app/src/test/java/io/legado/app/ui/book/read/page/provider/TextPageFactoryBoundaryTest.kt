@@ -1,1 +1,44 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5wYWdlLnByb3ZpZGVyCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgVGV4dFBhZ2VGYWN0b3J5Qm91bmRhcnlUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGBzY3JvbGwgbW9kZSB3YWl0cyBmb3IgbmV4dCBjaGFwdGVyIGxheW91dCB0byBmaW5pc2hgKCkgewogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBjYW5FbnRlck5leHRUZXh0Q2hhcHRlcigKICAgICAgICAgICAgICAgIGhhc0N1cnJlbnRDaGFwdGVyID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGlzU2Nyb2xsID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGhhc05leHRDaGFwdGVyID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGlzTmV4dENoYXB0ZXJDb21wbGV0ZWQgPSBmYWxzZQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHNjcm9sbCBtb2RlIGVudGVycyBjb21wbGV0ZWQgbmV4dCBjaGFwdGVyYCgpIHsKICAgICAgICBhc3NlcnRUcnVlKAogICAgICAgICAgICBjYW5FbnRlck5leHRUZXh0Q2hhcHRlcigKICAgICAgICAgICAgICAgIGhhc0N1cnJlbnRDaGFwdGVyID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGlzU2Nyb2xsID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGhhc05leHRDaGFwdGVyID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGlzTmV4dENoYXB0ZXJDb21wbGV0ZWQgPSB0cnVlCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcGFnZWQgbW9kZSBjYW4gcmVxdWVzdCBhbiB1bmxvYWRlZCBuZXh0IGNoYXB0ZXJgKCkgewogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIGNhbkVudGVyTmV4dFRleHRDaGFwdGVyKAogICAgICAgICAgICAgICAgaGFzQ3VycmVudENoYXB0ZXIgPSB0cnVlLAogICAgICAgICAgICAgICAgaXNTY3JvbGwgPSBmYWxzZSwKICAgICAgICAgICAgICAgIGhhc05leHRDaGFwdGVyID0gZmFsc2UsCiAgICAgICAgICAgICAgICBpc05leHRDaGFwdGVyQ29tcGxldGVkID0gZmFsc2UKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.page.provider
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class TextPageFactoryBoundaryTest {
+
+    @Test
+    fun `scroll mode waits for next chapter layout to finish`() {
+        assertFalse(
+            canEnterNextTextChapter(
+                hasCurrentChapter = true,
+                isScroll = true,
+                hasNextChapter = true,
+                isNextChapterCompleted = false
+            )
+        )
+    }
+
+    @Test
+    fun `scroll mode enters completed next chapter`() {
+        assertTrue(
+            canEnterNextTextChapter(
+                hasCurrentChapter = true,
+                isScroll = true,
+                hasNextChapter = true,
+                isNextChapterCompleted = true
+            )
+        )
+    }
+
+    @Test
+    fun `paged mode can request an unloaded next chapter`() {
+        assertTrue(
+            canEnterNextTextChapter(
+                hasCurrentChapter = true,
+                isScroll = false,
+                hasNextChapter = false,
+                isNextChapterCompleted = false
+            )
+        )
+    }
+}

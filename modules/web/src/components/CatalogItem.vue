@@ -1,1 +1,51 @@
-PHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9IndyYXBwZXIiPgogICAgPGRpdgogICAgICB2LWZvcj0iY2F0YSBpbiBjYXRhcyIKICAgICAgY2xhc3M9ImNhdGEtdGV4dCIKICAgICAgOmtleT0iY2F0YS51cmwiCiAgICAgIDpjbGFzcz0ieyBzZWxlY3RlZDogaXNTZWxlY3RlZChjYXRhLmluZGV4KSB9IgogICAgICBAY2xpY2s9ImdvdG9DaGFwdGVyKGNhdGEpIgogICAgPgogICAgICB7eyBjYXRhLnRpdGxlIH19CiAgICA8L2Rpdj4KICA8L2Rpdj4KPC90ZW1wbGF0ZT4KPHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB0eXBlIHsgQm9va0NoYXB0ZXIgfSBmcm9tICdAL2Jvb2snCgpjb25zdCBwcm9wcyA9IGRlZmluZVByb3BzPHsKICBpbmRleDogbnVtYmVyCiAgc291cmNlOiBCb29rQ2hhcHRlciB8IHsgaW5kZXg6IG51bWJlcjsgY2F0YXM6IEJvb2tDaGFwdGVyW10gfQogIGdvdG9DaGFwdGVyOiAoY2hhcHRlcjogQm9va0NoYXB0ZXIpID0+IHZvaWQKICBjdXJyZW50Q2hhcHRlckluZGV4OiBudW1iZXIKfT4oKQoKY29uc3QgaXNTZWxlY3RlZCA9IChpZHg6IG51bWJlcikgPT4gewogIHJldHVybiBpZHggPT0gcHJvcHMuY3VycmVudENoYXB0ZXJJbmRleAp9CgovLyBQQ+erryDkuIDkuKromZrmi5/liJfooajkuK3mnInkuKTkuKrnq6DoioIKY29uc3QgY2F0YXMgPSBjb21wdXRlZCgoKSA9PiB7CiAgY29uc3Qgc291cmNlID0gcHJvcHMuc291cmNlCiAgaWYgKCdjYXRhcycgaW4gc291cmNlKSByZXR1cm4gc291cmNlLmNhdGFzCiAgcmV0dXJuIFtwcm9wcy5zb3VyY2UgYXMgQm9va0NoYXB0ZXJdCn0pCjwvc2NyaXB0PgoKPHN0eWxlIGxhbmc9InNjc3MiIHNjb3BlZD4KLnNlbGVjdGVkIHsKICBjb2xvcjogI2ViNDI1OTsKfQoud3JhcHBlciB7CiAgZGlzcGxheTogZmxleDsKCiAgLmNhdGEtdGV4dCB7CiAgICB3aWR0aDogMTAwJTsKICAgIG1hcmdpbi1yaWdodDogMjZweDsKICAgIG92ZXJmbG93OiBoaWRkZW47CiAgICB3aGl0ZS1zcGFjZTogbm93cmFwOwogICAgdGV4dC1vdmVyZmxvdzogZWxsaXBzaXM7CiAgfQp9Cjwvc3R5bGU+Cg==
+<template>
+  <div class="wrapper">
+    <div
+      v-for="cata in catas"
+      class="cata-text"
+      :key="cata.url"
+      :class="{ selected: isSelected(cata.index) }"
+      @click="gotoChapter(cata)"
+    >
+      {{ cata.title }}
+    </div>
+  </div>
+</template>
+<script setup lang="ts">
+import type { BookChapter } from '@/book'
+
+const props = defineProps<{
+  index: number
+  source: BookChapter | { index: number; catas: BookChapter[] }
+  gotoChapter: (chapter: BookChapter) => void
+  currentChapterIndex: number
+}>()
+
+const isSelected = (idx: number) => {
+  return idx == props.currentChapterIndex
+}
+
+// PC端 一个虚拟列表中有两个章节
+const catas = computed(() => {
+  const source = props.source
+  if ('catas' in source) return source.catas
+  return [props.source as BookChapter]
+})
+</script>
+
+<style lang="scss" scoped>
+.selected {
+  color: #eb4259;
+}
+.wrapper {
+  display: flex;
+
+  .cata-text {
+    width: 100%;
+    margin-right: 26px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+}
+</style>

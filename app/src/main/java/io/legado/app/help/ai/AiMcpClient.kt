@@ -1,1 +1,423 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBpby5sZWdhZG8uYXBwLkJ1aWxkQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5uZXdDYWxsUmVzcG9uc2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLmFpSHR0cENsaWVudCBhcyBva0h0dHBDbGllbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLnBvc3RKc29uCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLm1haW4uYWkuQWlNY3BTZXJ2ZXJDb25maWcKaW1wb3J0IG9raHR0cDMuUmVzcG9uc2UKaW1wb3J0IG9raHR0cDMuUmVzcG9uc2VCb2R5CmltcG9ydCBvcmcuanNvbi5KU09OQXJyYXkKaW1wb3J0IG9yZy5qc29uLkpTT05PYmplY3QKaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKaW1wb3J0IGphdmEudXRpbC5VVUlECgpvYmplY3QgQWlNY3BDbGllbnQgewoKICAgIHByaXZhdGUgY29uc3QgdmFsIFBST1RPQ09MX1ZFUlNJT04gPSAiMjAyNS0wNi0xOCIKICAgIHByaXZhdGUgY29uc3QgdmFsIEhFQURFUl9QUk9UT0NPTF9WRVJTSU9OID0gIk1DUC1Qcm90b2NvbC1WZXJzaW9uIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgSEVBREVSX1NFU1NJT05fSUQgPSAiTWNwLVNlc3Npb24tSWQiCiAgICBwcml2YXRlIGNvbnN0IHZhbCBUT09MX0NBQ0hFX1RUTF9NUyA9IDYwXzAwMEwKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9NQ1BfUkVTUE9OU0VfQllURVMgPSAxXzA0OF81NzZMCgogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIFNlc3Npb25TdGF0ZSgKICAgICAgICB2YWwgc2Vzc2lvbklkOiBTdHJpbmc/LAogICAgICAgIHZhbCBwcm90b2NvbFZlcnNpb246IFN0cmluZywKICAgICAgICB2YWwgY29uZmlnRmluZ2VycHJpbnQ6IFN0cmluZwogICAgKQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBDYWNoZWRUb29scygKICAgICAgICB2YWwgZmluZ2VycHJpbnQ6IFN0cmluZywKICAgICAgICB2YWwgY3JlYXRlZEF0OiBMb25nLAogICAgICAgIHZhbCB0b29sczogTGlzdDxBaVJlc29sdmVkVG9vbD4KICAgICkKCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgTWNwVG9vbERlc2NyaXB0b3IoCiAgICAgICAgdmFsIG5hbWU6IFN0cmluZywKICAgICAgICB2YWwgdGl0bGU6IFN0cmluZywKICAgICAgICB2YWwgZGVzY3JpcHRpb246IFN0cmluZywKICAgICAgICB2YWwgaW5wdXRTY2hlbWE6IEpTT05PYmplY3QKICAgICkKCiAgICBwcml2YXRlIHZhbCBzZXNzaW9uTWFwID0gbXV0YWJsZU1hcE9mPFN0cmluZywgU2Vzc2lvblN0YXRlPigpCiAgICBwcml2YXRlIHZhbCB0b29sQ2FjaGUgPSBtdXRhYmxlTWFwT2Y8U3RyaW5nLCBDYWNoZWRUb29scz4oKQoKICAgIHN1c3BlbmQgZnVuIHJlc29sdmVUb29scyhzZXJ2ZXJzOiBMaXN0PEFpTWNwU2VydmVyQ29uZmlnPik6IExpc3Q8QWlSZXNvbHZlZFRvb2w+IHsKICAgICAgICB2YWwgcmVzdWx0ID0gbXV0YWJsZUxpc3RPZjxBaVJlc29sdmVkVG9vbD4oKQogICAgICAgIHZhbCB1c2VkTmFtZXMgPSBtdXRhYmxlU2V0T2Y8U3RyaW5nPigpCiAgICAgICAgc2VydmVycy5maWx0ZXIgeyBpdC5lbmFibGVkIH0uZm9yRWFjaCB7IHNlcnZlciAtPgogICAgICAgICAgICB2YWwgZmluZ2VycHJpbnQgPSBzZXJ2ZXIuZmluZ2VycHJpbnQoKQogICAgICAgICAgICB2YWwgY2FjaGVkID0gdG9vbENhY2hlW3NlcnZlci5pZF0KICAgICAgICAgICAgaWYgKGNhY2hlZCAhPSBudWxsCiAgICAgICAgICAgICAgICAmJiBjYWNoZWQuZmluZ2VycHJpbnQgPT0gZmluZ2VycHJpbnQKICAgICAgICAgICAgICAgICYmIFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpIC0gY2FjaGVkLmNyZWF0ZWRBdCA8IFRPT0xfQ0FDSEVfVFRMX01TCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgY2FjaGVkLnRvb2xzLmZvckVhY2ggewogICAgICAgICAgICAgICAgICAgIGlmICh1c2VkTmFtZXMuYWRkKGl0Lm5hbWUpKSByZXN1bHQgKz0gaXQKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJldHVybkBmb3JFYWNoCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHRvb2xzID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgdmFsIGxvY2FsTmFtZXMgPSB1c2VkTmFtZXMudG9NdXRhYmxlU2V0KCkKICAgICAgICAgICAgICAgIGxpc3RUb29scyhzZXJ2ZXIpLm1hcEluZGV4ZWQgeyBpbmRleCwgZGVzY3JpcHRvciAtPgogICAgICAgICAgICAgICAgICAgIHZhbCBhbGlhcyA9IGJ1aWxkVG9vbEFsaWFzKHNlcnZlciwgZGVzY3JpcHRvci5uYW1lLCBpbmRleCwgbG9jYWxOYW1lcykKICAgICAgICAgICAgICAgICAgICBsb2NhbE5hbWVzICs9IGFsaWFzCiAgICAgICAgICAgICAgICAgICAgYnVpbGRSZXNvbHZlZFRvb2woc2VydmVyLCBhbGlhcywgZGVzY3JpcHRvcikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfS5nZXRPckVsc2UgewogICAgICAgICAgICAgICAgc2Vzc2lvbk1hcC5yZW1vdmUoc2VydmVyLmlkKQogICAgICAgICAgICAgICAgZW1wdHlMaXN0KCkKICAgICAgICAgICAgfQogICAgICAgICAgICB0b29sQ2FjaGVbc2VydmVyLmlkXSA9IENhY2hlZFRvb2xzKAogICAgICAgICAgICAgICAgZmluZ2VycHJpbnQgPSBmaW5nZXJwcmludCwKICAgICAgICAgICAgICAgIGNyZWF0ZWRBdCA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgICAgICAgICAgICAgdG9vbHMgPSB0b29scwogICAgICAgICAgICApCiAgICAgICAgICAgIHRvb2xzLmZvckVhY2ggewogICAgICAgICAgICAgICAgaWYgKHVzZWROYW1lcy5hZGQoaXQubmFtZSkpIHJlc3VsdCArPSBpdAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGxpc3RUb29scyhzZXJ2ZXI6IEFpTWNwU2VydmVyQ29uZmlnKTogTGlzdDxNY3BUb29sRGVzY3JpcHRvcj4gewogICAgICAgIHZhbCBzZXNzaW9uID0gZW5zdXJlU2Vzc2lvbihzZXJ2ZXIpCiAgICAgICAgdmFsIHRvb2xzID0gbXV0YWJsZUxpc3RPZjxNY3BUb29sRGVzY3JpcHRvcj4oKQogICAgICAgIHZhciBjdXJzb3I6IFN0cmluZz8gPSBudWxsCiAgICAgICAgZG8gewogICAgICAgICAgICB2YWwgcmVxdWVzdElkID0gbmV4dFJlcXVlc3RJZCgpCiAgICAgICAgICAgIHZhbCBwYXJhbXMgPSBKU09OT2JqZWN0KCkKICAgICAgICAgICAgY3Vyc29yPy5sZXQgeyBwYXJhbXMucHV0KCJjdXJzb3IiLCBpdCkgfQogICAgICAgICAgICB2YWwgcmVzcG9uc2UgPSBwb3N0SnNvblJwYygKICAgICAgICAgICAgICAgIHNlcnZlciA9IHNlcnZlciwKICAgICAgICAgICAgICAgIHNlc3Npb24gPSBzZXNzaW9uLAogICAgICAgICAgICAgICAgYm9keSA9IGpzb25ScGNSZXF1ZXN0KCJ0b29scy9saXN0IiwgcGFyYW1zLCByZXF1ZXN0SWQpLAogICAgICAgICAgICAgICAgcmVxdWVzdElkID0gcmVxdWVzdElkCiAgICAgICAgICAgICkKICAgICAgICAgICAgdmFsIHJlc3VsdCA9IHJlc3BvbnNlLm9wdEpTT05PYmplY3QoInJlc3VsdCIpID86IEpTT05PYmplY3QoKQogICAgICAgICAgICB2YWwgdG9vbEFycmF5ID0gcmVzdWx0Lm9wdEpTT05BcnJheSgidG9vbHMiKSA/OiBKU09OQXJyYXkoKQogICAgICAgICAgICBmb3IgKGluZGV4IGluIDAgdW50aWwgdG9vbEFycmF5Lmxlbmd0aCgpKSB7CiAgICAgICAgICAgICAgICB2YWwgdG9vbCA9IHRvb2xBcnJheS5vcHRKU09OT2JqZWN0KGluZGV4KSA/OiBjb250aW51ZQogICAgICAgICAgICAgICAgdG9vbHMgKz0gTWNwVG9vbERlc2NyaXB0b3IoCiAgICAgICAgICAgICAgICAgICAgbmFtZSA9IHRvb2wub3B0U3RyaW5nKCJuYW1lIiksCiAgICAgICAgICAgICAgICAgICAgdGl0bGUgPSB0b29sLm9wdFN0cmluZygidGl0bGUiKSwKICAgICAgICAgICAgICAgICAgICBkZXNjcmlwdGlvbiA9IHRvb2wub3B0U3RyaW5nKCJkZXNjcmlwdGlvbiIpLAogICAgICAgICAgICAgICAgICAgIGlucHV0U2NoZW1hID0gdG9vbC5vcHRKU09OT2JqZWN0KCJpbnB1dFNjaGVtYSIpID86IGVtcHR5T2JqZWN0U2NoZW1hKCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgICAgICBjdXJzb3IgPSByZXN1bHQub3B0U3RyaW5nKCJuZXh0Q3Vyc29yIikudGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0KICAgICAgICB9IHdoaWxlIChjdXJzb3IgIT0gbnVsbCkKICAgICAgICByZXR1cm4gdG9vbHMuZmlsdGVyIHsgaXQubmFtZS5pc05vdEJsYW5rKCkgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGJ1aWxkUmVzb2x2ZWRUb29sKAogICAgICAgIHNlcnZlcjogQWlNY3BTZXJ2ZXJDb25maWcsCiAgICAgICAgYWxpYXM6IFN0cmluZywKICAgICAgICBkZXNjcmlwdG9yOiBNY3BUb29sRGVzY3JpcHRvcgogICAgKTogQWlSZXNvbHZlZFRvb2wgewogICAgICAgIHZhbCBkZXNjcmlwdGlvbiA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICAgICAgYXBwZW5kKCJNQ1AgIikKICAgICAgICAgICAgYXBwZW5kKHNlcnZlci5uYW1lKQogICAgICAgICAgICBpZiAoZGVzY3JpcHRvci50aXRsZS5pc05vdEJsYW5rKCkgJiYgZGVzY3JpcHRvci50aXRsZSAhPSBkZXNjcmlwdG9yLm5hbWUpIHsKICAgICAgICAgICAgICAgIGFwcGVuZCgiIC0gIikKICAgICAgICAgICAgICAgIGFwcGVuZChkZXNjcmlwdG9yLnRpdGxlKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChkZXNjcmlwdG9yLmRlc2NyaXB0aW9uLmlzTm90QmxhbmsoKSkgewogICAgICAgICAgICAgICAgYXBwZW5kKCI6ICIpCiAgICAgICAgICAgICAgICBhcHBlbmQoZGVzY3JpcHRvci5kZXNjcmlwdGlvbikKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gQWlSZXNvbHZlZFRvb2woCiAgICAgICAgICAgIG5hbWUgPSBhbGlhcywKICAgICAgICAgICAgZGVmaW5pdGlvbiA9IEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgICAgICBwdXQoInR5cGUiLCAiZnVuY3Rpb24iKQogICAgICAgICAgICAgICAgcHV0KAogICAgICAgICAgICAgICAgICAgICJmdW5jdGlvbiIsCiAgICAgICAgICAgICAgICAgICAgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJuYW1lIiwgYWxpYXMpCiAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgiZGVzY3JpcHRpb24iLCBkZXNjcmlwdGlvbikKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJwYXJhbWV0ZXJzIiwgc2FuaXRpemVTY2hlbWEoZGVzY3JpcHRvci5pbnB1dFNjaGVtYSkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9LAogICAgICAgICAgICBleGVjdXRlID0geyBhcmdzIC0+CiAgICAgICAgICAgICAgICBjYWxsVG9vbChzZXJ2ZXIsIGRlc2NyaXB0b3IubmFtZSwgYXJncykKICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KCiAgICBzdXNwZW5kIGZ1biBjYWxsVG9vbCgKICAgICAgICBzZXJ2ZXI6IEFpTWNwU2VydmVyQ29uZmlnLAogICAgICAgIHRvb2xOYW1lOiBTdHJpbmcsCiAgICAgICAgYXJndW1lbnRzOiBKU09OT2JqZWN0PwogICAgKTogU3RyaW5nIHsKICAgICAgICB2YWwgc2Vzc2lvbiA9IGVuc3VyZVNlc3Npb24oc2VydmVyKQogICAgICAgIHZhbCByZXF1ZXN0SWQgPSBuZXh0UmVxdWVzdElkKCkKICAgICAgICB2YWwgcmVzcG9uc2UgPSBwb3N0SnNvblJwYygKICAgICAgICAgICAgc2VydmVyID0gc2VydmVyLAogICAgICAgICAgICBzZXNzaW9uID0gc2Vzc2lvbiwKICAgICAgICAgICAgYm9keSA9IGpzb25ScGNSZXF1ZXN0KAogICAgICAgICAgICAgICAgbWV0aG9kID0gInRvb2xzL2NhbGwiLAogICAgICAgICAgICAgICAgcGFyYW1zID0gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICBwdXQoIm5hbWUiLCB0b29sTmFtZSkKICAgICAgICAgICAgICAgICAgICBwdXQoImFyZ3VtZW50cyIsIGFyZ3VtZW50cyA/OiBKU09OT2JqZWN0KCkpCiAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgaWQgPSByZXF1ZXN0SWQKICAgICAgICAgICAgKSwKICAgICAgICAgICAgcmVxdWVzdElkID0gcmVxdWVzdElkCiAgICAgICAgKQogICAgICAgIHJldHVybiAocmVzcG9uc2Uub3B0SlNPTk9iamVjdCgicmVzdWx0IikgPzogSlNPTk9iamVjdCgpKS50b1N0cmluZygpCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBlbnN1cmVTZXNzaW9uKHNlcnZlcjogQWlNY3BTZXJ2ZXJDb25maWcpOiBTZXNzaW9uU3RhdGUgewogICAgICAgIHZhbCBmaW5nZXJwcmludCA9IHNlcnZlci5maW5nZXJwcmludCgpCiAgICAgICAgdmFsIGN1cnJlbnQgPSBzZXNzaW9uTWFwW3NlcnZlci5pZF0KICAgICAgICBpZiAoY3VycmVudCAhPSBudWxsICYmIGN1cnJlbnQuY29uZmlnRmluZ2VycHJpbnQgPT0gZmluZ2VycHJpbnQpIHsKICAgICAgICAgICAgcmV0dXJuIGN1cnJlbnQKICAgICAgICB9CiAgICAgICAgdmFsIHJlcXVlc3RJZCA9IG5leHRSZXF1ZXN0SWQoKQogICAgICAgIHZhbCBpbml0aWFsaXplQm9keSA9IGpzb25ScGNSZXF1ZXN0KAogICAgICAgICAgICBtZXRob2QgPSAiaW5pdGlhbGl6ZSIsCiAgICAgICAgICAgIHBhcmFtcyA9IEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgICAgICBwdXQoInByb3RvY29sVmVyc2lvbiIsIFBST1RPQ09MX1ZFUlNJT04pCiAgICAgICAgICAgICAgICBwdXQoCiAgICAgICAgICAgICAgICAgICAgImNsaWVudEluZm8iLAogICAgICAgICAgICAgICAgICAgIEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgibmFtZSIsICJMZWdhZG8iKQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoInZlcnNpb24iLCBCdWlsZENvbmZpZy5WRVJTSU9OX05BTUUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgcHV0KCJjYXBhYmlsaXRpZXMiLCBKU09OT2JqZWN0KCkpCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGlkID0gcmVxdWVzdElkCiAgICAgICAgKQogICAgICAgIHZhbCByZXNwb25zZSA9IG9rSHR0cENsaWVudC5uZXdDYWxsUmVzcG9uc2UgewogICAgICAgICAgICB1cmwoc2VydmVyLmVuZHBvaW50KQogICAgICAgICAgICBhZGRIZWFkZXIoIkFjY2VwdCIsICJhcHBsaWNhdGlvbi9qc29uLCB0ZXh0L2V2ZW50LXN0cmVhbSIpCiAgICAgICAgICAgIGFkZEhlYWRlcigiQ29udGVudC1UeXBlIiwgImFwcGxpY2F0aW9uL2pzb24iKQogICAgICAgICAgICBzZXJ2ZXIuYXBpS2V5LnRyaW0oKS50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfT8ubGV0IHsKICAgICAgICAgICAgICAgIGFkZEhlYWRlcigiQXV0aG9yaXphdGlvbiIsICJCZWFyZXIgJGl0IikKICAgICAgICAgICAgfQogICAgICAgICAgICBwb3N0SnNvbihpbml0aWFsaXplQm9keS50b1N0cmluZygpKQogICAgICAgIH0KICAgICAgICByZXNwb25zZS51c2UgeyByYXdSZXNwb25zZSAtPgogICAgICAgICAgICB2YWwgcnBjUmVzcG9uc2UgPSByZWFkSnNvblJwY1Jlc3BvbnNlKHJhd1Jlc3BvbnNlLCByZXF1ZXN0SWQpCiAgICAgICAgICAgIHZhbCByZXN1bHQgPSBycGNSZXNwb25zZS5vcHRKU09OT2JqZWN0KCJyZXN1bHQiKSA/OiBKU09OT2JqZWN0KCkKICAgICAgICAgICAgdmFsIHNlc3Npb24gPSBTZXNzaW9uU3RhdGUoCiAgICAgICAgICAgICAgICBzZXNzaW9uSWQgPSByYXdSZXNwb25zZS5oZWFkZXIoSEVBREVSX1NFU1NJT05fSUQpLAogICAgICAgICAgICAgICAgcHJvdG9jb2xWZXJzaW9uID0gcmVzdWx0Lm9wdFN0cmluZygicHJvdG9jb2xWZXJzaW9uIikuaWZCbGFuayB7IFBST1RPQ09MX1ZFUlNJT04gfSwKICAgICAgICAgICAgICAgIGNvbmZpZ0ZpbmdlcnByaW50ID0gZmluZ2VycHJpbnQKICAgICAgICAgICAgKQogICAgICAgICAgICBzZXNzaW9uTWFwW3NlcnZlci5pZF0gPSBzZXNzaW9uCiAgICAgICAgICAgIHRvb2xDYWNoZS5yZW1vdmUoc2VydmVyLmlkKQogICAgICAgICAgICBzZW5kSW5pdGlhbGl6ZWROb3RpZmljYXRpb24oc2VydmVyLCBzZXNzaW9uKQogICAgICAgICAgICByZXR1cm4gc2Vzc2lvbgogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIHNlbmRJbml0aWFsaXplZE5vdGlmaWNhdGlvbigKICAgICAgICBzZXJ2ZXI6IEFpTWNwU2VydmVyQ29uZmlnLAogICAgICAgIHNlc3Npb246IFNlc3Npb25TdGF0ZQogICAgKSB7CiAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBva0h0dHBDbGllbnQubmV3Q2FsbFJlc3BvbnNlIHsKICAgICAgICAgICAgICAgIHVybChzZXJ2ZXIuZW5kcG9pbnQpCiAgICAgICAgICAgICAgICBhZGRIZWFkZXIoIkFjY2VwdCIsICJhcHBsaWNhdGlvbi9qc29uLCB0ZXh0L2V2ZW50LXN0cmVhbSIpCiAgICAgICAgICAgICAgICBhZGRIZWFkZXIoIkNvbnRlbnQtVHlwZSIsICJhcHBsaWNhdGlvbi9qc29uIikKICAgICAgICAgICAgICAgIGFkZEhlYWRlcihIRUFERVJfUFJPVE9DT0xfVkVSU0lPTiwgc2Vzc2lvbi5wcm90b2NvbFZlcnNpb24pCiAgICAgICAgICAgICAgICBzZXNzaW9uLnNlc3Npb25JZD8ubGV0IHsgYWRkSGVhZGVyKEhFQURFUl9TRVNTSU9OX0lELCBpdCkgfQogICAgICAgICAgICAgICAgc2VydmVyLmFwaUtleS50cmltKCkudGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgYWRkSGVhZGVyKCJBdXRob3JpemF0aW9uIiwgIkJlYXJlciAkaXQiKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcG9zdEpzb24oCiAgICAgICAgICAgICAgICAgICAgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJqc29ucnBjIiwgIjIuMCIpCiAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgibWV0aG9kIiwgIm5vdGlmaWNhdGlvbnMvaW5pdGlhbGl6ZWQiKQogICAgICAgICAgICAgICAgICAgIH0udG9TdHJpbmcoKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9LmNsb3NlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBwb3N0SnNvblJwYygKICAgICAgICBzZXJ2ZXI6IEFpTWNwU2VydmVyQ29uZmlnLAogICAgICAgIHNlc3Npb246IFNlc3Npb25TdGF0ZSwKICAgICAgICBib2R5OiBKU09OT2JqZWN0LAogICAgICAgIHJlcXVlc3RJZDogU3RyaW5nCiAgICApOiBKU09OT2JqZWN0IHsKICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBva0h0dHBDbGllbnQubmV3Q2FsbFJlc3BvbnNlIHsKICAgICAgICAgICAgICAgIHVybChzZXJ2ZXIuZW5kcG9pbnQpCiAgICAgICAgICAgICAgICBhZGRIZWFkZXIoIkFjY2VwdCIsICJhcHBsaWNhdGlvbi9qc29uLCB0ZXh0L2V2ZW50LXN0cmVhbSIpCiAgICAgICAgICAgICAgICBhZGRIZWFkZXIoIkNvbnRlbnQtVHlwZSIsICJhcHBsaWNhdGlvbi9qc29uIikKICAgICAgICAgICAgICAgIGFkZEhlYWRlcihIRUFERVJfUFJPVE9DT0xfVkVSU0lPTiwgc2Vzc2lvbi5wcm90b2NvbFZlcnNpb24pCiAgICAgICAgICAgICAgICBzZXNzaW9uLnNlc3Npb25JZD8ubGV0IHsgYWRkSGVhZGVyKEhFQURFUl9TRVNTSU9OX0lELCBpdCkgfQogICAgICAgICAgICAgICAgc2VydmVyLmFwaUtleS50cmltKCkudGFrZUlmIHsgaXQuaXNOb3RCbGFuaygpIH0/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgYWRkSGVhZGVyKCJBdXRob3JpemF0aW9uIiwgIkJlYXJlciAkaXQiKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcG9zdEpzb24oYm9keS50b1N0cmluZygpKQogICAgICAgICAgICB9LnVzZSB7IHJhd1Jlc3BvbnNlIC0+CiAgICAgICAgICAgICAgICByZWFkSnNvblJwY1Jlc3BvbnNlKHJhd1Jlc3BvbnNlLCByZXF1ZXN0SWQpCiAgICAgICAgICAgIH0KICAgICAgICB9LnJlY292ZXJDYXRjaGluZyB7CiAgICAgICAgICAgIHNlc3Npb25NYXAucmVtb3ZlKHNlcnZlci5pZCkKICAgICAgICAgICAgdG9vbENhY2hlLnJlbW92ZShzZXJ2ZXIuaWQpCiAgICAgICAgICAgIHZhbCBmcmVzaFNlc3Npb24gPSBlbnN1cmVTZXNzaW9uKHNlcnZlcikKICAgICAgICAgICAgb2tIdHRwQ2xpZW50Lm5ld0NhbGxSZXNwb25zZSB7CiAgICAgICAgICAgICAgICB1cmwoc2VydmVyLmVuZHBvaW50KQogICAgICAgICAgICAgICAgYWRkSGVhZGVyKCJBY2NlcHQiLCAiYXBwbGljYXRpb24vanNvbiwgdGV4dC9ldmVudC1zdHJlYW0iKQogICAgICAgICAgICAgICAgYWRkSGVhZGVyKCJDb250ZW50LVR5cGUiLCAiYXBwbGljYXRpb24vanNvbiIpCiAgICAgICAgICAgICAgICBhZGRIZWFkZXIoSEVBREVSX1BST1RPQ09MX1ZFUlNJT04sIGZyZXNoU2Vzc2lvbi5wcm90b2NvbFZlcnNpb24pCiAgICAgICAgICAgICAgICBmcmVzaFNlc3Npb24uc2Vzc2lvbklkPy5sZXQgeyBhZGRIZWFkZXIoSEVBREVSX1NFU1NJT05fSUQsIGl0KSB9CiAgICAgICAgICAgICAgICBzZXJ2ZXIuYXBpS2V5LnRyaW0oKS50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfT8ubGV0IHsKICAgICAgICAgICAgICAgICAgICBhZGRIZWFkZXIoIkF1dGhvcml6YXRpb24iLCAiQmVhcmVyICRpdCIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBwb3N0SnNvbihib2R5LnRvU3RyaW5nKCkpCiAgICAgICAgICAgIH0udXNlIHsgcmF3UmVzcG9uc2UgLT4KICAgICAgICAgICAgICAgIHJlYWRKc29uUnBjUmVzcG9uc2UocmF3UmVzcG9uc2UsIHJlcXVlc3RJZCkKICAgICAgICAgICAgfQogICAgICAgIH0uZ2V0T3JUaHJvdygpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZEpzb25ScGNSZXNwb25zZShyZXNwb25zZTogUmVzcG9uc2UsIHJlcXVlc3RJZDogU3RyaW5nKTogSlNPTk9iamVjdCB7CiAgICAgICAgdmFsIGJvZHkgPSByZXNwb25zZS5ib2R5ID86IHRocm93IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbigiTUNQIGVtcHR5IHJlc3BvbnNlIGJvZHkiKQogICAgICAgIGlmICghcmVzcG9uc2UuaXNTdWNjZXNzZnVsKSB7CiAgICAgICAgICAgIHZhbCBwYXlsb2FkID0gcmVzcG9uc2UucGVla0JvZHkoMTZfMzg0KS5zdHJpbmcoKQogICAgICAgICAgICB0aHJvdyBJbGxlZ2FsU3RhdGVFeGNlcHRpb24oCiAgICAgICAgICAgICAgICAiTUNQICR7cmVzcG9uc2UuY29kZX0gJHtyZXNwb25zZS5tZXNzYWdlfTogJHtleHRyYWN0SnNvblJwY0Vycm9yKHBheWxvYWQpfSIKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICB2YWwgY29udGVudExlbmd0aCA9IGJvZHkuY29udGVudExlbmd0aCgpCiAgICAgICAgaWYgKGNvbnRlbnRMZW5ndGggPiBNQVhfTUNQX1JFU1BPTlNFX0JZVEVTKSB7CiAgICAgICAgICAgIHRocm93IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbigiTUNQIHJlc3BvbnNlIGlzIHRvbyBsYXJnZSIpCiAgICAgICAgfQogICAgICAgIHZhbCBwYXlsb2FkID0gYm9keS5zdHJpbmdMaW1pdGVkKE1BWF9NQ1BfUkVTUE9OU0VfQllURVMsICJNQ1AgcmVzcG9uc2UgaXMgdG9vIGxhcmdlIikKICAgICAgICBpZiAocGF5bG9hZC5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgcmV0dXJuIEpTT05PYmplY3QoKQogICAgICAgIH0KICAgICAgICB2YWwgaXNTc2UgPSByZXNwb25zZS5oZWFkZXIoIkNvbnRlbnQtVHlwZSIpLm9yRW1wdHkoKS5jb250YWlucygidGV4dC9ldmVudC1zdHJlYW0iKQogICAgICAgIHZhbCBycGNSZXNwb25zZSA9IGlmIChpc1NzZSkgewogICAgICAgICAgICBwYXJzZVNzZVBheWxvYWQocGF5bG9hZCwgcmVxdWVzdElkKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIEpTT05PYmplY3QocGF5bG9hZCkKICAgICAgICB9CiAgICAgICAgcnBjUmVzcG9uc2Uub3B0SlNPTk9iamVjdCgiZXJyb3IiKT8ubGV0IHsgZXJyb3IgLT4KICAgICAgICAgICAgdGhyb3cgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKAogICAgICAgICAgICAgICAgZXJyb3Iub3B0U3RyaW5nKCJtZXNzYWdlIikuaWZCbGFuayB7IGVycm9yLnRvU3RyaW5nKCkgfQogICAgICAgICAgICApCiAgICAgICAgfQogICAgICAgIHJldHVybiBycGNSZXNwb25zZQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlU3NlUGF5bG9hZChwYXlsb2FkOiBTdHJpbmcsIHJlcXVlc3RJZDogU3RyaW5nKTogSlNPTk9iamVjdCB7CiAgICAgICAgdmFsIGV2ZW50RGF0YSA9IFN0cmluZ0J1aWxkZXIoKQogICAgICAgIHBheWxvYWQubGluZVNlcXVlbmNlKCkuZm9yRWFjaCB7IHJhd0xpbmUgLT4KICAgICAgICAgICAgdmFsIGxpbmUgPSByYXdMaW5lLnRyaW1FbmQoKQogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIGxpbmUuc3RhcnRzV2l0aCgiZGF0YToiKSAtPiB7CiAgICAgICAgICAgICAgICAgICAgZXZlbnREYXRhLmFwcGVuZChsaW5lLnJlbW92ZVByZWZpeCgiZGF0YToiKS50cmltKCkpLmFwcGVuZCgnXG4nKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGxpbmUuaXNCbGFuaygpIC0+IHsKICAgICAgICAgICAgICAgICAgICBpZiAoZXZlbnREYXRhLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwganNvbiA9IEpTT05PYmplY3QoZXZlbnREYXRhLnRvU3RyaW5nKCkudHJpbSgpKQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoanNvbi5vcHQoImlkIik/LnRvU3RyaW5nKCkgPT0gcmVxdWVzdElkKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4ganNvbgogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGV2ZW50RGF0YS5jbGVhcigpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGlmIChldmVudERhdGEuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgIHZhbCBqc29uID0gSlNPTk9iamVjdChldmVudERhdGEudG9TdHJpbmcoKS50cmltKCkpCiAgICAgICAgICAgIGlmIChqc29uLm9wdCgiaWQiKT8udG9TdHJpbmcoKSA9PSByZXF1ZXN0SWQpIHsKICAgICAgICAgICAgICAgIHJldHVybiBqc29uCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdGhyb3cgSWxsZWdhbFN0YXRlRXhjZXB0aW9uKCJNQ1AgU1NFIHJlc3BvbnNlIG1pc3NpbmcgbWF0Y2hpbmcgaWQiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIFJlc3BvbnNlQm9keS5zdHJpbmdMaW1pdGVkKG1heEJ5dGVzOiBMb25nLCB0b29MYXJnZU1lc3NhZ2U6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGNvbnRlbnRMZW5ndGggPSBjb250ZW50TGVuZ3RoKCkKICAgICAgICBpZiAoY29udGVudExlbmd0aCA+IG1heEJ5dGVzKSB7CiAgICAgICAgICAgIHRocm93IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbih0b29MYXJnZU1lc3NhZ2UpCiAgICAgICAgfQogICAgICAgIHZhbCBzb3VyY2UgPSBzb3VyY2UoKQogICAgICAgIHNvdXJjZS5yZXF1ZXN0KG1heEJ5dGVzICsgMUwpCiAgICAgICAgaWYgKHNvdXJjZS5idWZmZXIuc2l6ZSA+IG1heEJ5dGVzKSB7CiAgICAgICAgICAgIHRocm93IElsbGVnYWxTdGF0ZUV4Y2VwdGlvbih0b29MYXJnZU1lc3NhZ2UpCiAgICAgICAgfQogICAgICAgIHZhbCBjaGFyc2V0ID0gY29udGVudFR5cGUoKT8uY2hhcnNldChDaGFyc2V0cy5VVEZfOCkgPzogQ2hhcnNldHMuVVRGXzgKICAgICAgICByZXR1cm4gc291cmNlLmJ1ZmZlci5yZWFkU3RyaW5nKGNoYXJzZXQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2FuaXRpemVTY2hlbWEoc2NoZW1hOiBKU09OT2JqZWN0Pyk6IEpTT05PYmplY3QgewogICAgICAgIHZhbCByZXN1bHQgPSBzY2hlbWE/LmxldCB7IEpTT05PYmplY3QoaXQudG9TdHJpbmcoKSkgfSA/OiBKU09OT2JqZWN0KCkKICAgICAgICBpZiAocmVzdWx0Lm9wdFN0cmluZygidHlwZSIpLmlzQmxhbmsoKSkgewogICAgICAgICAgICByZXN1bHQucHV0KCJ0eXBlIiwgIm9iamVjdCIpCiAgICAgICAgfQogICAgICAgIGlmICghcmVzdWx0LmhhcygicHJvcGVydGllcyIpKSB7CiAgICAgICAgICAgIHJlc3VsdC5wdXQoInByb3BlcnRpZXMiLCBKU09OT2JqZWN0KCkpCiAgICAgICAgfQogICAgICAgIHJldHVybiByZXN1bHQKICAgIH0KCiAgICBwcml2YXRlIGZ1biBlbXB0eU9iamVjdFNjaGVtYSgpOiBKU09OT2JqZWN0IHsKICAgICAgICByZXR1cm4gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgcHV0KCJ0eXBlIiwgIm9iamVjdCIpCiAgICAgICAgICAgIHB1dCgicHJvcGVydGllcyIsIEpTT05PYmplY3QoKSkKICAgICAgICAgICAgcHV0KCJhZGRpdGlvbmFsUHJvcGVydGllcyIsIHRydWUpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGJ1aWxkVG9vbEFsaWFzKAogICAgICAgIHNlcnZlcjogQWlNY3BTZXJ2ZXJDb25maWcsCiAgICAgICAgdG9vbE5hbWU6IFN0cmluZywKICAgICAgICBpbmRleDogSW50LAogICAgICAgIHVzZWROYW1lczogQ29sbGVjdGlvbjxTdHJpbmc+CiAgICApOiBTdHJpbmcgewogICAgICAgIHZhbCBzZXJ2ZXJTbHVnID0gc2x1ZyhzZXJ2ZXIubmFtZSkudGFrZSgxNikuaWZCbGFuayB7ICJzZXJ2ZXIiIH0KICAgICAgICB2YWwgdG9vbFNsdWcgPSBzbHVnKHRvb2xOYW1lKS50YWtlKDMyKS5pZkJsYW5rIHsgInRvb2wiIH0KICAgICAgICB2YWwgYmFzZSA9ICJtY3BfJHtzZXJ2ZXJTbHVnfV8ke3Rvb2xTbHVnfSIKICAgICAgICB2YXIgY2FuZGlkYXRlID0gYmFzZS50YWtlKDY0KQogICAgICAgIGlmIChjYW5kaWRhdGUgIWluIHVzZWROYW1lcykgcmV0dXJuIGNhbmRpZGF0ZQogICAgICAgIHZhbCBzdWZmaXggPSAiXyR7c2VydmVyLmlkLmZpbHRlciB7IGl0LmlzTGV0dGVyT3JEaWdpdCgpIH0udGFrZUxhc3QoNil9XyR7aW5kZXggKyAxfSIKICAgICAgICBjYW5kaWRhdGUgPSAoYmFzZS50YWtlKDY0IC0gc3VmZml4Lmxlbmd0aCkgKyBzdWZmaXgpLnRha2UoNjQpCiAgICAgICAgcmV0dXJuIGNhbmRpZGF0ZQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNsdWcodmFsdWU6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHZhbHVlLmxvd2VyY2FzZShMb2NhbGUuZ2V0RGVmYXVsdCgpKQogICAgICAgICAgICAubWFwIHsgY2ggLT4KICAgICAgICAgICAgICAgIHdoZW4gewogICAgICAgICAgICAgICAgICAgIGNoLmlzTGV0dGVyT3JEaWdpdCgpIC0+IGNoCiAgICAgICAgICAgICAgICAgICAgZWxzZSAtPiAnXycKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAuam9pblRvU3RyaW5nKCIiKQogICAgICAgICAgICAucmVwbGFjZShSZWdleCgiXysiKSwgIl8iKQogICAgICAgICAgICAudHJpbSgnXycpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gQWlNY3BTZXJ2ZXJDb25maWcuZmluZ2VycHJpbnQoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gbGlzdE9mKGlkLCBuYW1lLnRyaW0oKSwgZW5kcG9pbnQudHJpbSgpLCBhcGlLZXkudHJpbSgpLCBlbmFibGVkKS5qb2luVG9TdHJpbmcoInwiKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGpzb25ScGNSZXF1ZXN0KG1ldGhvZDogU3RyaW5nLCBwYXJhbXM6IEpTT05PYmplY3QsIGlkOiBTdHJpbmcpOiBKU09OT2JqZWN0IHsKICAgICAgICByZXR1cm4gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgcHV0KCJqc29ucnBjIiwgIjIuMCIpCiAgICAgICAgICAgIHB1dCgiaWQiLCBpZCkKICAgICAgICAgICAgcHV0KCJtZXRob2QiLCBtZXRob2QpCiAgICAgICAgICAgIHB1dCgicGFyYW1zIiwgcGFyYW1zKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBuZXh0UmVxdWVzdElkKCk6IFN0cmluZyA9IFVVSUQucmFuZG9tVVVJRCgpLnRvU3RyaW5nKCkKCiAgICBwcml2YXRlIGZ1biBleHRyYWN0SnNvblJwY0Vycm9yKHBheWxvYWQ6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgSlNPTk9iamVjdChwYXlsb2FkKS5vcHRKU09OT2JqZWN0KCJlcnJvciIpPy5vcHRTdHJpbmcoIm1lc3NhZ2UiKQogICAgICAgIH0uZ2V0T3JOdWxsKCkub3JFbXB0eSgpLmlmQmxhbmsgeyBwYXlsb2FkIH0KICAgIH0KfQo=
+package io.legado.app.help.ai
+
+import io.legado.app.BuildConfig
+import io.legado.app.help.http.newCallResponse
+import io.legado.app.help.http.aiHttpClient as okHttpClient
+import io.legado.app.help.http.postJson
+import io.legado.app.ui.main.ai.AiMcpServerConfig
+import okhttp3.Response
+import okhttp3.ResponseBody
+import org.json.JSONArray
+import org.json.JSONObject
+import java.util.Locale
+import java.util.UUID
+
+object AiMcpClient {
+
+    private const val PROTOCOL_VERSION = "2025-06-18"
+    private const val HEADER_PROTOCOL_VERSION = "MCP-Protocol-Version"
+    private const val HEADER_SESSION_ID = "Mcp-Session-Id"
+    private const val TOOL_CACHE_TTL_MS = 60_000L
+    private const val MAX_MCP_RESPONSE_BYTES = 1_048_576L
+
+    private data class SessionState(
+        val sessionId: String?,
+        val protocolVersion: String,
+        val configFingerprint: String
+    )
+
+    private data class CachedTools(
+        val fingerprint: String,
+        val createdAt: Long,
+        val tools: List<AiResolvedTool>
+    )
+
+    private data class McpToolDescriptor(
+        val name: String,
+        val title: String,
+        val description: String,
+        val inputSchema: JSONObject
+    )
+
+    private val sessionMap = mutableMapOf<String, SessionState>()
+    private val toolCache = mutableMapOf<String, CachedTools>()
+
+    suspend fun resolveTools(servers: List<AiMcpServerConfig>): List<AiResolvedTool> {
+        val result = mutableListOf<AiResolvedTool>()
+        val usedNames = mutableSetOf<String>()
+        servers.filter { it.enabled }.forEach { server ->
+            val fingerprint = server.fingerprint()
+            val cached = toolCache[server.id]
+            if (cached != null
+                && cached.fingerprint == fingerprint
+                && System.currentTimeMillis() - cached.createdAt < TOOL_CACHE_TTL_MS
+            ) {
+                cached.tools.forEach {
+                    if (usedNames.add(it.name)) result += it
+                }
+                return@forEach
+            }
+            val tools = runCatching {
+                val localNames = usedNames.toMutableSet()
+                listTools(server).mapIndexed { index, descriptor ->
+                    val alias = buildToolAlias(server, descriptor.name, index, localNames)
+                    localNames += alias
+                    buildResolvedTool(server, alias, descriptor)
+                }
+            }.getOrElse {
+                sessionMap.remove(server.id)
+                emptyList()
+            }
+            toolCache[server.id] = CachedTools(
+                fingerprint = fingerprint,
+                createdAt = System.currentTimeMillis(),
+                tools = tools
+            )
+            tools.forEach {
+                if (usedNames.add(it.name)) result += it
+            }
+        }
+        return result
+    }
+
+    private suspend fun listTools(server: AiMcpServerConfig): List<McpToolDescriptor> {
+        val session = ensureSession(server)
+        val tools = mutableListOf<McpToolDescriptor>()
+        var cursor: String? = null
+        do {
+            val requestId = nextRequestId()
+            val params = JSONObject()
+            cursor?.let { params.put("cursor", it) }
+            val response = postJsonRpc(
+                server = server,
+                session = session,
+                body = jsonRpcRequest("tools/list", params, requestId),
+                requestId = requestId
+            )
+            val result = response.optJSONObject("result") ?: JSONObject()
+            val toolArray = result.optJSONArray("tools") ?: JSONArray()
+            for (index in 0 until toolArray.length()) {
+                val tool = toolArray.optJSONObject(index) ?: continue
+                tools += McpToolDescriptor(
+                    name = tool.optString("name"),
+                    title = tool.optString("title"),
+                    description = tool.optString("description"),
+                    inputSchema = tool.optJSONObject("inputSchema") ?: emptyObjectSchema()
+                )
+            }
+            cursor = result.optString("nextCursor").takeIf { it.isNotBlank() }
+        } while (cursor != null)
+        return tools.filter { it.name.isNotBlank() }
+    }
+
+    private fun buildResolvedTool(
+        server: AiMcpServerConfig,
+        alias: String,
+        descriptor: McpToolDescriptor
+    ): AiResolvedTool {
+        val description = buildString {
+            append("MCP ")
+            append(server.name)
+            if (descriptor.title.isNotBlank() && descriptor.title != descriptor.name) {
+                append(" - ")
+                append(descriptor.title)
+            }
+            if (descriptor.description.isNotBlank()) {
+                append(": ")
+                append(descriptor.description)
+            }
+        }
+        return AiResolvedTool(
+            name = alias,
+            definition = JSONObject().apply {
+                put("type", "function")
+                put(
+                    "function",
+                    JSONObject().apply {
+                        put("name", alias)
+                        put("description", description)
+                        put("parameters", sanitizeSchema(descriptor.inputSchema))
+                    }
+                )
+            },
+            execute = { args ->
+                callTool(server, descriptor.name, args)
+            }
+        )
+    }
+
+    suspend fun callTool(
+        server: AiMcpServerConfig,
+        toolName: String,
+        arguments: JSONObject?
+    ): String {
+        val session = ensureSession(server)
+        val requestId = nextRequestId()
+        val response = postJsonRpc(
+            server = server,
+            session = session,
+            body = jsonRpcRequest(
+                method = "tools/call",
+                params = JSONObject().apply {
+                    put("name", toolName)
+                    put("arguments", arguments ?: JSONObject())
+                },
+                id = requestId
+            ),
+            requestId = requestId
+        )
+        return (response.optJSONObject("result") ?: JSONObject()).toString()
+    }
+
+    private suspend fun ensureSession(server: AiMcpServerConfig): SessionState {
+        val fingerprint = server.fingerprint()
+        val current = sessionMap[server.id]
+        if (current != null && current.configFingerprint == fingerprint) {
+            return current
+        }
+        val requestId = nextRequestId()
+        val initializeBody = jsonRpcRequest(
+            method = "initialize",
+            params = JSONObject().apply {
+                put("protocolVersion", PROTOCOL_VERSION)
+                put(
+                    "clientInfo",
+                    JSONObject().apply {
+                        put("name", "Legado")
+                        put("version", BuildConfig.VERSION_NAME)
+                    }
+                )
+                put("capabilities", JSONObject())
+            },
+            id = requestId
+        )
+        val response = okHttpClient.newCallResponse {
+            url(server.endpoint)
+            addHeader("Accept", "application/json, text/event-stream")
+            addHeader("Content-Type", "application/json")
+            server.apiKey.trim().takeIf { it.isNotBlank() }?.let {
+                addHeader("Authorization", "Bearer $it")
+            }
+            postJson(initializeBody.toString())
+        }
+        response.use { rawResponse ->
+            val rpcResponse = readJsonRpcResponse(rawResponse, requestId)
+            val result = rpcResponse.optJSONObject("result") ?: JSONObject()
+            val session = SessionState(
+                sessionId = rawResponse.header(HEADER_SESSION_ID),
+                protocolVersion = result.optString("protocolVersion").ifBlank { PROTOCOL_VERSION },
+                configFingerprint = fingerprint
+            )
+            sessionMap[server.id] = session
+            toolCache.remove(server.id)
+            sendInitializedNotification(server, session)
+            return session
+        }
+    }
+
+    private suspend fun sendInitializedNotification(
+        server: AiMcpServerConfig,
+        session: SessionState
+    ) {
+        runCatching {
+            okHttpClient.newCallResponse {
+                url(server.endpoint)
+                addHeader("Accept", "application/json, text/event-stream")
+                addHeader("Content-Type", "application/json")
+                addHeader(HEADER_PROTOCOL_VERSION, session.protocolVersion)
+                session.sessionId?.let { addHeader(HEADER_SESSION_ID, it) }
+                server.apiKey.trim().takeIf { it.isNotBlank() }?.let {
+                    addHeader("Authorization", "Bearer $it")
+                }
+                postJson(
+                    JSONObject().apply {
+                        put("jsonrpc", "2.0")
+                        put("method", "notifications/initialized")
+                    }.toString()
+                )
+            }.close()
+        }
+    }
+
+    private suspend fun postJsonRpc(
+        server: AiMcpServerConfig,
+        session: SessionState,
+        body: JSONObject,
+        requestId: String
+    ): JSONObject {
+        return runCatching {
+            okHttpClient.newCallResponse {
+                url(server.endpoint)
+                addHeader("Accept", "application/json, text/event-stream")
+                addHeader("Content-Type", "application/json")
+                addHeader(HEADER_PROTOCOL_VERSION, session.protocolVersion)
+                session.sessionId?.let { addHeader(HEADER_SESSION_ID, it) }
+                server.apiKey.trim().takeIf { it.isNotBlank() }?.let {
+                    addHeader("Authorization", "Bearer $it")
+                }
+                postJson(body.toString())
+            }.use { rawResponse ->
+                readJsonRpcResponse(rawResponse, requestId)
+            }
+        }.recoverCatching {
+            sessionMap.remove(server.id)
+            toolCache.remove(server.id)
+            val freshSession = ensureSession(server)
+            okHttpClient.newCallResponse {
+                url(server.endpoint)
+                addHeader("Accept", "application/json, text/event-stream")
+                addHeader("Content-Type", "application/json")
+                addHeader(HEADER_PROTOCOL_VERSION, freshSession.protocolVersion)
+                freshSession.sessionId?.let { addHeader(HEADER_SESSION_ID, it) }
+                server.apiKey.trim().takeIf { it.isNotBlank() }?.let {
+                    addHeader("Authorization", "Bearer $it")
+                }
+                postJson(body.toString())
+            }.use { rawResponse ->
+                readJsonRpcResponse(rawResponse, requestId)
+            }
+        }.getOrThrow()
+    }
+
+    private fun readJsonRpcResponse(response: Response, requestId: String): JSONObject {
+        val body = response.body ?: throw IllegalStateException("MCP empty response body")
+        if (!response.isSuccessful) {
+            val payload = response.peekBody(16_384).string()
+            throw IllegalStateException(
+                "MCP ${response.code} ${response.message}: ${extractJsonRpcError(payload)}"
+            )
+        }
+        val contentLength = body.contentLength()
+        if (contentLength > MAX_MCP_RESPONSE_BYTES) {
+            throw IllegalStateException("MCP response is too large")
+        }
+        val payload = body.stringLimited(MAX_MCP_RESPONSE_BYTES, "MCP response is too large")
+        if (payload.isBlank()) {
+            return JSONObject()
+        }
+        val isSse = response.header("Content-Type").orEmpty().contains("text/event-stream")
+        val rpcResponse = if (isSse) {
+            parseSsePayload(payload, requestId)
+        } else {
+            JSONObject(payload)
+        }
+        rpcResponse.optJSONObject("error")?.let { error ->
+            throw IllegalStateException(
+                error.optString("message").ifBlank { error.toString() }
+            )
+        }
+        return rpcResponse
+    }
+
+    private fun parseSsePayload(payload: String, requestId: String): JSONObject {
+        val eventData = StringBuilder()
+        payload.lineSequence().forEach { rawLine ->
+            val line = rawLine.trimEnd()
+            when {
+                line.startsWith("data:") -> {
+                    eventData.append(line.removePrefix("data:").trim()).append('\n')
+                }
+
+                line.isBlank() -> {
+                    if (eventData.isNotEmpty()) {
+                        val json = JSONObject(eventData.toString().trim())
+                        if (json.opt("id")?.toString() == requestId) {
+                            return json
+                        }
+                        eventData.clear()
+                    }
+                }
+            }
+        }
+        if (eventData.isNotEmpty()) {
+            val json = JSONObject(eventData.toString().trim())
+            if (json.opt("id")?.toString() == requestId) {
+                return json
+            }
+        }
+        throw IllegalStateException("MCP SSE response missing matching id")
+    }
+
+    private fun ResponseBody.stringLimited(maxBytes: Long, tooLargeMessage: String): String {
+        val contentLength = contentLength()
+        if (contentLength > maxBytes) {
+            throw IllegalStateException(tooLargeMessage)
+        }
+        val source = source()
+        source.request(maxBytes + 1L)
+        if (source.buffer.size > maxBytes) {
+            throw IllegalStateException(tooLargeMessage)
+        }
+        val charset = contentType()?.charset(Charsets.UTF_8) ?: Charsets.UTF_8
+        return source.buffer.readString(charset)
+    }
+
+    private fun sanitizeSchema(schema: JSONObject?): JSONObject {
+        val result = schema?.let { JSONObject(it.toString()) } ?: JSONObject()
+        if (result.optString("type").isBlank()) {
+            result.put("type", "object")
+        }
+        if (!result.has("properties")) {
+            result.put("properties", JSONObject())
+        }
+        return result
+    }
+
+    private fun emptyObjectSchema(): JSONObject {
+        return JSONObject().apply {
+            put("type", "object")
+            put("properties", JSONObject())
+            put("additionalProperties", true)
+        }
+    }
+
+    private fun buildToolAlias(
+        server: AiMcpServerConfig,
+        toolName: String,
+        index: Int,
+        usedNames: Collection<String>
+    ): String {
+        val serverSlug = slug(server.name).take(16).ifBlank { "server" }
+        val toolSlug = slug(toolName).take(32).ifBlank { "tool" }
+        val base = "mcp_${serverSlug}_${toolSlug}"
+        var candidate = base.take(64)
+        if (candidate !in usedNames) return candidate
+        val suffix = "_${server.id.filter { it.isLetterOrDigit() }.takeLast(6)}_${index + 1}"
+        candidate = (base.take(64 - suffix.length) + suffix).take(64)
+        return candidate
+    }
+
+    private fun slug(value: String): String {
+        return value.lowercase(Locale.getDefault())
+            .map { ch ->
+                when {
+                    ch.isLetterOrDigit() -> ch
+                    else -> '_'
+                }
+            }
+            .joinToString("")
+            .replace(Regex("_+"), "_")
+            .trim('_')
+    }
+
+    private fun AiMcpServerConfig.fingerprint(): String {
+        return listOf(id, name.trim(), endpoint.trim(), apiKey.trim(), enabled).joinToString("|")
+    }
+
+    private fun jsonRpcRequest(method: String, params: JSONObject, id: String): JSONObject {
+        return JSONObject().apply {
+            put("jsonrpc", "2.0")
+            put("id", id)
+            put("method", method)
+            put("params", params)
+        }
+    }
+
+    private fun nextRequestId(): String = UUID.randomUUID().toString()
+
+    private fun extractJsonRpcError(payload: String): String {
+        return runCatching {
+            JSONObject(payload).optJSONObject("error")?.optString("message")
+        }.getOrNull().orEmpty().ifBlank { payload }
+    }
+}

@@ -1,1 +1,17 @@
-KGZ1bmN0aW9uICgpIHsKICAndXNlIHN0cmljdCc7CiAgdmFyIHJlYWRlciA9IHdpbmRvdy5yZWFkZXJUZW1wbGF0ZTsKICBmdW5jdGlvbiBwZXJpb2QoKSB7CiAgICB2YXIgdGltZSA9IC8oPzpefFxzKShcZHsxLDJ9KTpcZHsyfS8uZXhlYyhTdHJpbmcocmVhZGVyLmZpZWxkcy50aW1lIHx8ICcnKSk7CiAgICB2YXIgaG91ciA9IHRpbWUgPyBOdW1iZXIodGltZVsxXSkgOiBuZXcgRGF0ZSgpLmdldEhvdXJzKCk7CiAgICByZXR1cm4gaG91ciA+PSAxOSB8fCBob3VyIDwgNiA/ICduaWdodCcgOiBob3VyID49IDE2ID8gJ2V2ZW5pbmcnIDogJ2RheSc7CiAgfQogIGZ1bmN0aW9uIGRlY29yYXRlKHBhZ2UpIHsKICAgIHZhciBuZXh0ID0gcGVyaW9kKCk7CiAgICBpZiAocGFnZS5nZXRBdHRyaWJ1dGUoJ2RhdGEtZG9yYS1wZXJpb2QnKSAhPT0gbmV4dCkgcGFnZS5zZXRBdHRyaWJ1dGUoJ2RhdGEtZG9yYS1wZXJpb2QnLCBuZXh0KTsKICB9CiAgcmVhZGVyLm9uKCdiZWZvcmVQYWdlJywgZnVuY3Rpb24gKGV2ZW50KSB7IGRlY29yYXRlKGV2ZW50LnBhZ2UpOyB9KTsKICByZWFkZXIub24oJ2ZpZWxkc0NoYW5nZScsIGZ1bmN0aW9uICgpIHsgcmVhZGVyLnBhZ2VzLmZvckVhY2goZGVjb3JhdGUpOyB9LCB7ZmllbGRzOiBbJ3RpbWUnXX0pOwogIC8vIE5vIHRpbWVycywgc2Nyb2xsIGxpc3RlbmVycywgcGVyLWZyYW1lIERPTSB3cml0ZXMgb3IgbmV0d29yayByZXF1ZXN0cy4KICAvLyBUaGUgaGVhZGVyLCBmb290ZXIgYW5kIGFydHdvcmsgc3RheSBzdGlsbCB3aGlsZSB0aGUgY2VudHJhbCByZWFkaW5nIGZyYW1lIHNjcm9sbHMuCn0pKCk7Cg==
+(function () {
+  'use strict';
+  var reader = window.readerTemplate;
+  function period() {
+    var time = /(?:^|\s)(\d{1,2}):\d{2}/.exec(String(reader.fields.time || ''));
+    var hour = time ? Number(time[1]) : new Date().getHours();
+    return hour >= 19 || hour < 6 ? 'night' : hour >= 16 ? 'evening' : 'day';
+  }
+  function decorate(page) {
+    var next = period();
+    if (page.getAttribute('data-dora-period') !== next) page.setAttribute('data-dora-period', next);
+  }
+  reader.on('beforePage', function (event) { decorate(event.page); });
+  reader.on('fieldsChange', function () { reader.pages.forEach(decorate); }, {fields: ['time']});
+  // No timers, scroll listeners, per-frame DOM writes or network requests.
+  // The header, footer and artwork stay still while the central reading frame scrolls.
+})();

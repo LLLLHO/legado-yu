@@ -1,1 +1,7 @@
-IyDmlL7nva7kuIDkupvmqKHlnZfnsbsKCiogYW5hbHl6ZVJ1bGUg5Lmm5rqQ6KeE5YiZ6Kej5p6QCiogbG9jYWxCb29rIOacrOWcsOS5puexjeino+aekAoqIHJzcyDorqLpmIXop4TliJnop6PmnpAKKiB3ZWJCb29rIOiOt+WPlue9kee7nOS5puexjQoK
+# 放置一些模块类
+
+* analyzeRule 书源规则解析
+* localBook 本地书籍解析
+* rss 订阅规则解析
+* webBook 获取网络书籍
+

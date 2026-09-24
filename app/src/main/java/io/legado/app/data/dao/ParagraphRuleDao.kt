@@ -1,1 +1,81 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRGVsZXRlCmltcG9ydCBhbmRyb2lkeC5yb29tLkluc2VydAppbXBvcnQgYW5kcm9pZHgucm9vbS5PbkNvbmZsaWN0U3RyYXRlZ3kKaW1wb3J0IGFuZHJvaWR4LnJvb20uUXVlcnkKaW1wb3J0IGFuZHJvaWR4LnJvb20uVXBkYXRlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va1BhcmFncmFwaFJ1bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5QYXJhZ3JhcGhSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUGFyYWdyYXBoUnVsZVZhcgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwoKQERhbwppbnRlcmZhY2UgUGFyYWdyYXBoUnVsZURhbyB7CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIHBhcmFncmFwaF9ydWxlcyBPUkRFUiBCWSBzb3J0T3JkZXIgQVNDLCBpZCBBU0MiKQogICAgZnVuIGZsb3dBbGwoKTogRmxvdzxMaXN0PFBhcmFncmFwaFJ1bGU+PgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBwYXJhZ3JhcGhfcnVsZXMgT1JERVIgQlkgc29ydE9yZGVyIEFTQywgaWQgQVNDIikKICAgIGZ1biBhbGwoKTogTGlzdDxQYXJhZ3JhcGhSdWxlPgoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBwYXJhZ3JhcGhfcnVsZXMgV0hFUkUgaWQgPSA6aWQiKQogICAgZnVuIGdldChpZDogTG9uZyk6IFBhcmFncmFwaFJ1bGU/CgogICAgQFF1ZXJ5KCJTRUxFQ1QgTUFYKHNvcnRPcmRlcikgRlJPTSBwYXJhZ3JhcGhfcnVsZXMiKQogICAgZnVuIG1heE9yZGVyKCk6IEludD8KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biBpbnNlcnQocnVsZTogUGFyYWdyYXBoUnVsZSk6IExvbmcKCiAgICBAVXBkYXRlCiAgICBmdW4gdXBkYXRlKHJ1bGU6IFBhcmFncmFwaFJ1bGUpCgogICAgQERlbGV0ZQogICAgZnVuIGRlbGV0ZShydWxlOiBQYXJhZ3JhcGhSdWxlKQoKICAgIEBRdWVyeSgiIiIKICAgICAgICBTRUxFQ1Qgci4qIEZST00gcGFyYWdyYXBoX3J1bGVzIHIKICAgICAgICBJTk5FUiBKT0lOIGJvb2tfcGFyYWdyYXBoX3J1bGVzIGIgT04gYi5ydWxlSWQgPSByLmlkCiAgICAgICAgV0hFUkUgYi5ib29rVXJsID0gOmJvb2tVcmwgQU5EIGIuZW5hYmxlZCA9IDEKICAgICAgICBPUkRFUiBCWSBiLnNvcnRPcmRlciBBU0MsIHIuc29ydE9yZGVyIEFTQywgci5pZCBBU0MKICAgICIiIikKICAgIGZ1biBlbmFibGVkUnVsZXNGb3JCb29rKGJvb2tVcmw6IFN0cmluZyk6IExpc3Q8UGFyYWdyYXBoUnVsZT4KCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gYm9va19wYXJhZ3JhcGhfcnVsZXMgV0hFUkUgYm9va1VybCA9IDpib29rVXJsIE9SREVSIEJZIHNvcnRPcmRlciBBU0MsIHJ1bGVJZCBBU0MiKQogICAgZnVuIGJvb2tSdWxlcyhib29rVXJsOiBTdHJpbmcpOiBMaXN0PEJvb2tQYXJhZ3JhcGhSdWxlPgoKICAgIEBRdWVyeSgiU0VMRUNUIHJ1bGVJZCBGUk9NIGJvb2tfcGFyYWdyYXBoX3J1bGVzIFdIRVJFIGJvb2tVcmwgPSA6Ym9va1VybCBBTkQgZW5hYmxlZCA9IDEgT1JERVIgQlkgc29ydE9yZGVyIEFTQywgcnVsZUlkIEFTQyIpCiAgICBmdW4gZW5hYmxlZFJ1bGVJZHNGb3JCb29rKGJvb2tVcmw6IFN0cmluZyk6IExpc3Q8TG9uZz4KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biBpbnNlcnRCb29rUnVsZShydWxlOiBCb29rUGFyYWdyYXBoUnVsZSkKCiAgICBAVXBkYXRlCiAgICBmdW4gdXBkYXRlQm9va1J1bGUocnVsZTogQm9va1BhcmFncmFwaFJ1bGUpCgogICAgQFF1ZXJ5KCJERUxFVEUgRlJPTSBib29rX3BhcmFncmFwaF9ydWxlcyBXSEVSRSBib29rVXJsID0gOmJvb2tVcmwgQU5EIHJ1bGVJZCA9IDpydWxlSWQiKQogICAgZnVuIGRlbGV0ZUJvb2tSdWxlKGJvb2tVcmw6IFN0cmluZywgcnVsZUlkOiBMb25nKQoKICAgIEBRdWVyeSgiREVMRVRFIEZST00gYm9va19wYXJhZ3JhcGhfcnVsZXMgV0hFUkUgcnVsZUlkID0gOnJ1bGVJZCIpCiAgICBmdW4gZGVsZXRlQm9va1J1bGVzQnlSdWxlKHJ1bGVJZDogTG9uZykKCiAgICBAUXVlcnkoIlNFTEVDVCAqIEZST00gcGFyYWdyYXBoX3J1bGVfdmFycyBXSEVSRSBydWxlSWQgPSA6cnVsZUlkIE9SREVSIEJZIG5hbWUgQVNDIikKICAgIGZ1biB2YXJzKHJ1bGVJZDogTG9uZyk6IExpc3Q8UGFyYWdyYXBoUnVsZVZhcj4KCiAgICBAUXVlcnkoIlNFTEVDVCB2YWx1ZSBGUk9NIHBhcmFncmFwaF9ydWxlX3ZhcnMgV0hFUkUgcnVsZUlkID0gOnJ1bGVJZCBBTkQgbmFtZSA9IDpuYW1lIikKICAgIGZ1biB2YXJWYWx1ZShydWxlSWQ6IExvbmcsIG5hbWU6IFN0cmluZyk6IFN0cmluZz8KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biBwdXRWYXIodmFsdWU6IFBhcmFncmFwaFJ1bGVWYXIpCgogICAgQFF1ZXJ5KCJERUxFVEUgRlJPTSBwYXJhZ3JhcGhfcnVsZV92YXJzIFdIRVJFIHJ1bGVJZCA9IDpydWxlSWQiKQogICAgZnVuIGRlbGV0ZVZhcnMocnVsZUlkOiBMb25nKQoKICAgIGZ1biBkZWxldGVXaXRoUmVsYXRpb25zKHJ1bGU6IFBhcmFncmFwaFJ1bGUpIHsKICAgICAgICBkZWxldGVCb29rUnVsZXNCeVJ1bGUocnVsZS5pZCkKICAgICAgICBkZWxldGVWYXJzKHJ1bGUuaWQpCiAgICAgICAgZGVsZXRlKHJ1bGUpCiAgICB9Cn0K
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Delete
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import androidx.room.Update
+import io.legado.app.data.entities.BookParagraphRule
+import io.legado.app.data.entities.ParagraphRule
+import io.legado.app.data.entities.ParagraphRuleVar
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface ParagraphRuleDao {
+
+    @Query("SELECT * FROM paragraph_rules ORDER BY sortOrder ASC, id ASC")
+    fun flowAll(): Flow<List<ParagraphRule>>
+
+    @Query("SELECT * FROM paragraph_rules ORDER BY sortOrder ASC, id ASC")
+    fun all(): List<ParagraphRule>
+
+    @Query("SELECT * FROM paragraph_rules WHERE id = :id")
+    fun get(id: Long): ParagraphRule?
+
+    @Query("SELECT MAX(sortOrder) FROM paragraph_rules")
+    fun maxOrder(): Int?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(rule: ParagraphRule): Long
+
+    @Update
+    fun update(rule: ParagraphRule)
+
+    @Delete
+    fun delete(rule: ParagraphRule)
+
+    @Query("""
+        SELECT r.* FROM paragraph_rules r
+        INNER JOIN book_paragraph_rules b ON b.ruleId = r.id
+        WHERE b.bookUrl = :bookUrl AND b.enabled = 1
+        ORDER BY b.sortOrder ASC, r.sortOrder ASC, r.id ASC
+    """)
+    fun enabledRulesForBook(bookUrl: String): List<ParagraphRule>
+
+    @Query("SELECT * FROM book_paragraph_rules WHERE bookUrl = :bookUrl ORDER BY sortOrder ASC, ruleId ASC")
+    fun bookRules(bookUrl: String): List<BookParagraphRule>
+
+    @Query("SELECT ruleId FROM book_paragraph_rules WHERE bookUrl = :bookUrl AND enabled = 1 ORDER BY sortOrder ASC, ruleId ASC")
+    fun enabledRuleIdsForBook(bookUrl: String): List<Long>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insertBookRule(rule: BookParagraphRule)
+
+    @Update
+    fun updateBookRule(rule: BookParagraphRule)
+
+    @Query("DELETE FROM book_paragraph_rules WHERE bookUrl = :bookUrl AND ruleId = :ruleId")
+    fun deleteBookRule(bookUrl: String, ruleId: Long)
+
+    @Query("DELETE FROM book_paragraph_rules WHERE ruleId = :ruleId")
+    fun deleteBookRulesByRule(ruleId: Long)
+
+    @Query("SELECT * FROM paragraph_rule_vars WHERE ruleId = :ruleId ORDER BY name ASC")
+    fun vars(ruleId: Long): List<ParagraphRuleVar>
+
+    @Query("SELECT value FROM paragraph_rule_vars WHERE ruleId = :ruleId AND name = :name")
+    fun varValue(ruleId: Long, name: String): String?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun putVar(value: ParagraphRuleVar)
+
+    @Query("DELETE FROM paragraph_rule_vars WHERE ruleId = :ruleId")
+    fun deleteVars(ruleId: Long)
+
+    fun deleteWithRelations(rule: ParagraphRule) {
+        deleteBookRulesByRule(rule.id)
+        deleteVars(rule.id)
+        delete(rule)
+    }
+}

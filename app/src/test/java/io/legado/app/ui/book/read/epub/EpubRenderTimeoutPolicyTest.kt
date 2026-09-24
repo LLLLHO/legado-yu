@@ -1,1 +1,25 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJSZW5kZXJUaW1lb3V0UG9saWN5VGVzdCB7CiAgICBAVGVzdCBmdW4gYGNvbGQgZnJhbWVzIGFsbG93IHRoZSBzYW1lIHN0YXJ0dXAgd29yayBhcyBhIGZvcmVncm91bmQgY2hhcHRlcmAoKSB7CiAgICAgICAgZm9yICh0ZW1wbGF0ZSBpbiBsaXN0T2YoZmFsc2UsIHRydWUpKSB7CiAgICAgICAgICAgIGFzc2VydEVxdWFscyhFcHViUmVuZGVyVGltZW91dFBvbGljeS5zdGFydHVwKHRlbXBsYXRlKSwKICAgICAgICAgICAgICAgIEVwdWJSZW5kZXJUaW1lb3V0UG9saWN5LmZyYW1lKHRlbXBsYXRlLCByZXVzYWJsZSA9IGZhbHNlKSkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QgZnVuIGB3YXJtIHBhZ2UgY2FwdHVyZSBrZWVwcyBpdHMgc2hvcnQgdGltZW91dGAoKSB7CiAgICAgICAgZm9yICh0ZW1wbGF0ZSBpbiBsaXN0T2YoZmFsc2UsIHRydWUpKSB7CiAgICAgICAgICAgIGFzc2VydEVxdWFscyg2XzAwMEwsIEVwdWJSZW5kZXJUaW1lb3V0UG9saWN5LmZyYW1lKHRlbXBsYXRlLCByZXVzYWJsZSA9IHRydWUpKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdCBmdW4gYHRlbXBsYXRlIGltYWdlIHByZXBhcmF0aW9uIGFuZCBwYWdpbmF0aW9uIGZpdCBpbiB0aGUgc3RhcnR1cCBidWRnZXRgKCkgewogICAgICAgIGFzc2VydFRydWUoRXB1YlJlbmRlclRpbWVvdXRQb2xpY3kuc3RhcnR1cCh0cnVlKSA+PSAxMjBfMDAwTCArIDQ1XzAwMEwpCiAgICAgICAgYXNzZXJ0VHJ1ZShFcHViUmVuZGVyVGltZW91dFBvbGljeS5zdGFydHVwKGZhbHNlKSA+IDI1Xzk3MkwpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubRenderTimeoutPolicyTest {
+    @Test fun `cold frames allow the same startup work as a foreground chapter`() {
+        for (template in listOf(false, true)) {
+            assertEquals(EpubRenderTimeoutPolicy.startup(template),
+                EpubRenderTimeoutPolicy.frame(template, reusable = false))
+        }
+    }
+
+    @Test fun `warm page capture keeps its short timeout`() {
+        for (template in listOf(false, true)) {
+            assertEquals(6_000L, EpubRenderTimeoutPolicy.frame(template, reusable = true))
+        }
+    }
+
+    @Test fun `template image preparation and pagination fit in the startup budget`() {
+        assertTrue(EpubRenderTimeoutPolicy.startup(true) >= 120_000L + 45_000L)
+        assertTrue(EpubRenderTimeoutPolicy.startup(false) > 25_972L)
+    }
+}

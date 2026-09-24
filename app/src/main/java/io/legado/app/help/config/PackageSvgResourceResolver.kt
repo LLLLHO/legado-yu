@@ -1,1 +1,99 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwRmFjdG9yeQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5UeXBlZmFjZQppbXBvcnQgY29tLmNhdmVyb2NrLmFuZHJvaWRzdmcuU1ZHRXh0ZXJuYWxGaWxlUmVzb2x2ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5BcHBGb250CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLlN2Z1V0aWxzCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uRmlsZUlucHV0U3RyZWFtCgppbnRlcm5hbCBjbGFzcyBQYWNrYWdlU3ZnUmVzb3VyY2VSZXNvbHZlcigKICAgIHByaXZhdGUgdmFsIHJvb3Q6IEZpbGU/LAogICAgcHJpdmF0ZSB2YWwgcmVzb3VyY2VzOiBMaXN0PFBhY2thZ2VSZXNvdXJjZT4sCiAgICBwcml2YXRlIHZhbCB0YXJnZXRXaWR0aDogSW50LAogICAgcHJpdmF0ZSB2YWwgdGFyZ2V0SGVpZ2h0OiBJbnQsCiAgICBwcml2YXRlIHZhbCBmYWxsYmFja1R5cGVmYWNlOiAoKSAtPiBUeXBlZmFjZT8gPSB7IEFwcEZvbnQucmVhZGVyKCkgfSwKKSA6IFNWR0V4dGVybmFsRmlsZVJlc29sdmVyKCkgewoKICAgIHByaXZhdGUgdmFsIHJlc29sdmluZ0ltYWdlcyA9IFRocmVhZExvY2FsLndpdGhJbml0aWFsIHsgaGFzaFNldE9mPFN0cmluZz4oKSB9CgogICAgb3ZlcnJpZGUgZnVuIHJlc29sdmVJbWFnZShmaWxlbmFtZTogU3RyaW5nKTogQml0bWFwPyB7CiAgICAgICAgdmFsIHJlc291cmNlUm9vdCA9IHJvb3QgPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgZmlsZSA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgUGFja2FnZVJlc291cmNlUG9saWN5LnJlc29sdmUoCiAgICAgICAgICAgICAgICByZXNvdXJjZVJvb3QsCiAgICAgICAgICAgICAgICByZXNvdXJjZXMsCiAgICAgICAgICAgICAgICBmaWxlbmFtZSwKICAgICAgICAgICAgICAgIFBhY2thZ2VSZXNvdXJjZVBvbGljeS5UWVBFX0lNQUdFCiAgICAgICAgICAgICkKICAgICAgICB9LmdldE9yTnVsbCgpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIGlkZW50aXR5ID0gZmlsZS5jYW5vbmljYWxQYXRoCiAgICAgICAgdmFsIHJlc29sdmluZyA9IHJlcXVpcmVOb3ROdWxsKHJlc29sdmluZ0ltYWdlcy5nZXQoKSkKICAgICAgICBpZiAoIXJlc29sdmluZy5hZGQoaWRlbnRpdHkpKSByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICBpZiAoZmlsZS5leHRlbnNpb24uZXF1YWxzKCJzdmciLCBpZ25vcmVDYXNlID0gdHJ1ZSkpIHsKICAgICAgICAgICAgICAgIEZpbGVJbnB1dFN0cmVhbShmaWxlKS51c2UgeyBpbnB1dCAtPgogICAgICAgICAgICAgICAgICAgIFN2Z1V0aWxzLmNyZWF0ZUJpdG1hcChpbnB1dCwgdGFyZ2V0V2lkdGguY29lcmNlQXRMZWFzdCgxKSwgdGFyZ2V0SGVpZ2h0LmNvZXJjZUF0TGVhc3QoMSkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBkZWNvZGVSYXN0ZXIoZmlsZSkKICAgICAgICAgICAgfQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIHJlc29sdmluZy5yZW1vdmUoaWRlbnRpdHkpCiAgICAgICAgICAgIGlmIChyZXNvbHZpbmcuaXNFbXB0eSgpKSByZXNvbHZpbmdJbWFnZXMucmVtb3ZlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVjb2RlUmFzdGVyKGZpbGU6IEZpbGUpOiBCaXRtYXA/IHsKICAgICAgICB2YWwgYm91bmRzID0gQml0bWFwRmFjdG9yeS5PcHRpb25zKCkuYXBwbHkgeyBpbkp1c3REZWNvZGVCb3VuZHMgPSB0cnVlIH0KICAgICAgICBCaXRtYXBGYWN0b3J5LmRlY29kZUZpbGUoZmlsZS5hYnNvbHV0ZVBhdGgsIGJvdW5kcykKICAgICAgICBpZiAoYm91bmRzLm91dFdpZHRoIDw9IDAgfHwgYm91bmRzLm91dEhlaWdodCA8PSAwKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCB3aWR0aCA9IHRhcmdldFdpZHRoLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICB2YWwgaGVpZ2h0ID0gdGFyZ2V0SGVpZ2h0LmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICB2YXIgc2FtcGxlU2l6ZSA9IDEKICAgICAgICB3aGlsZSAoYm91bmRzLm91dFdpZHRoIC8gKHNhbXBsZVNpemUgKiAyKSA+PSB3aWR0aCAmJgogICAgICAgICAgICBib3VuZHMub3V0SGVpZ2h0IC8gKHNhbXBsZVNpemUgKiAyKSA+PSBoZWlnaHQKICAgICAgICApIHsKICAgICAgICAgICAgc2FtcGxlU2l6ZSAqPSAyCiAgICAgICAgfQogICAgICAgIHJldHVybiBCaXRtYXBGYWN0b3J5LmRlY29kZUZpbGUoCiAgICAgICAgICAgIGZpbGUuYWJzb2x1dGVQYXRoLAogICAgICAgICAgICBCaXRtYXBGYWN0b3J5Lk9wdGlvbnMoKS5hcHBseSB7IGluU2FtcGxlU2l6ZSA9IHNhbXBsZVNpemUgfQogICAgICAgICkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcmVzb2x2ZUZvbnQoZm9udE5hbWU6IFN0cmluZywgZm9udFdlaWdodDogSW50LCBmb250U3R5bGU6IFN0cmluZyk6IFR5cGVmYWNlPyB7CiAgICAgICAgdmFsIGJvbGQgPSBmb250V2VpZ2h0ID49IDYwMAogICAgICAgIHZhbCBpdGFsaWMgPSBmb250U3R5bGUuY29udGFpbnMoIml0YWxpYyIsIGlnbm9yZUNhc2UgPSB0cnVlKSB8fAogICAgICAgICAgICBmb250U3R5bGUuY29udGFpbnMoIm9ibGlxdWUiLCBpZ25vcmVDYXNlID0gdHJ1ZSkKICAgICAgICB2YWwgc3R5bGUgPSBBcHBGb250LlN0eWxlKGJvbGQgPSBib2xkLCBpdGFsaWMgPSBpdGFsaWMpCgogICAgICAgIC8vIDEpIHBhY2thZ2UgcmVzb3VyY2UgKGluY2x1ZGluZyBwYWNrYWdlOiBhbGlhc2VzKQogICAgICAgIHZhbCBmaWxlID0gcm9vdD8ubGV0IHsgcmVzb3VyY2VSb290IC0+CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIFBhY2thZ2VSZXNvdXJjZVBvbGljeS5yZXNvbHZlKAogICAgICAgICAgICAgICAgICAgIHJlc291cmNlUm9vdCwKICAgICAgICAgICAgICAgICAgICByZXNvdXJjZXMsCiAgICAgICAgICAgICAgICAgICAgZm9udE5hbWUsCiAgICAgICAgICAgICAgICAgICAgUGFja2FnZVJlc291cmNlUG9saWN5LlRZUEVfRk9OVAogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9LmdldE9yTnVsbCgpCiAgICAgICAgfQogICAgICAgIGlmIChmaWxlICE9IG51bGwpIHsKICAgICAgICAgICAgdmFsIGJhc2UgPSBydW5DYXRjaGluZyB7IFR5cGVmYWNlLmNyZWF0ZUZyb21GaWxlKGZpbGUpIH0uZ2V0T3JOdWxsKCkKICAgICAgICAgICAgaWYgKGJhc2UgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgcmV0dXJuIEFwcEZvbnQudHlwZWZhY2UobnVsbCwgc3R5bGUsIGZhbGxiYWNrID0gYmFzZSkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgLy8gMikgQGZvbnQ6TmFtZSAvIHJlYWRlciAvIHN5c3RlbSAvIHBhdGggdmlhIEFwcEZvbnQKICAgICAgICB2YWwgcHJlZmVycmVkID0gcnVuQ2F0Y2hpbmcgeyBmYWxsYmFja1R5cGVmYWNlKCkgfS5nZXRPck51bGwoKQogICAgICAgIHJldHVybiBBcHBGb250LnR5cGVmYWNlKGZvbnROYW1lLCBzdHlsZSwgZmFsbGJhY2sgPSBwcmVmZXJyZWQgPzogQXBwRm9udC5zeXN0ZW1EZWZhdWx0KCkpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGlzRm9ybWF0U3VwcG9ydGVkKG1pbWVUeXBlOiBTdHJpbmcpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gbWltZVR5cGUuc3RhcnRzV2l0aCgiaW1hZ2UvIiwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICB9Cn0K
+package io.legado.app.help.config
+
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.Typeface
+import com.caverock.androidsvg.SVGExternalFileResolver
+import io.legado.app.help.AppFont
+import io.legado.app.utils.SvgUtils
+import java.io.File
+import java.io.FileInputStream
+
+internal class PackageSvgResourceResolver(
+    private val root: File?,
+    private val resources: List<PackageResource>,
+    private val targetWidth: Int,
+    private val targetHeight: Int,
+    private val fallbackTypeface: () -> Typeface? = { AppFont.reader() },
+) : SVGExternalFileResolver() {
+
+    private val resolvingImages = ThreadLocal.withInitial { hashSetOf<String>() }
+
+    override fun resolveImage(filename: String): Bitmap? {
+        val resourceRoot = root ?: return null
+        val file = runCatching {
+            PackageResourcePolicy.resolve(
+                resourceRoot,
+                resources,
+                filename,
+                PackageResourcePolicy.TYPE_IMAGE
+            )
+        }.getOrNull() ?: return null
+        val identity = file.canonicalPath
+        val resolving = requireNotNull(resolvingImages.get())
+        if (!resolving.add(identity)) return null
+        return try {
+            if (file.extension.equals("svg", ignoreCase = true)) {
+                FileInputStream(file).use { input ->
+                    SvgUtils.createBitmap(input, targetWidth.coerceAtLeast(1), targetHeight.coerceAtLeast(1))
+                }
+            } else {
+                decodeRaster(file)
+            }
+        } finally {
+            resolving.remove(identity)
+            if (resolving.isEmpty()) resolvingImages.remove()
+        }
+    }
+
+    private fun decodeRaster(file: File): Bitmap? {
+        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+        BitmapFactory.decodeFile(file.absolutePath, bounds)
+        if (bounds.outWidth <= 0 || bounds.outHeight <= 0) return null
+        val width = targetWidth.coerceAtLeast(1)
+        val height = targetHeight.coerceAtLeast(1)
+        var sampleSize = 1
+        while (bounds.outWidth / (sampleSize * 2) >= width &&
+            bounds.outHeight / (sampleSize * 2) >= height
+        ) {
+            sampleSize *= 2
+        }
+        return BitmapFactory.decodeFile(
+            file.absolutePath,
+            BitmapFactory.Options().apply { inSampleSize = sampleSize }
+        )
+    }
+
+    override fun resolveFont(fontName: String, fontWeight: Int, fontStyle: String): Typeface? {
+        val bold = fontWeight >= 600
+        val italic = fontStyle.contains("italic", ignoreCase = true) ||
+            fontStyle.contains("oblique", ignoreCase = true)
+        val style = AppFont.Style(bold = bold, italic = italic)
+
+        // 1) package resource (including package: aliases)
+        val file = root?.let { resourceRoot ->
+            runCatching {
+                PackageResourcePolicy.resolve(
+                    resourceRoot,
+                    resources,
+                    fontName,
+                    PackageResourcePolicy.TYPE_FONT
+                )
+            }.getOrNull()
+        }
+        if (file != null) {
+            val base = runCatching { Typeface.createFromFile(file) }.getOrNull()
+            if (base != null) {
+                return AppFont.typeface(null, style, fallback = base)
+            }
+        }
+
+        // 2) @font:Name / reader / system / path via AppFont
+        val preferred = runCatching { fallbackTypeface() }.getOrNull()
+        return AppFont.typeface(fontName, style, fallback = preferred ?: AppFont.systemDefault())
+    }
+
+    override fun isFormatSupported(mimeType: String): Boolean {
+        return mimeType.startsWith("image/", ignoreCase = true)
+    }
+}

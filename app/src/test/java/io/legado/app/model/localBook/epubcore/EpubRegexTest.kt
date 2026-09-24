@@ -1,1 +1,22 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZQoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJSZWdleFRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4gYHByZXNlcnZlcyB2YWxpZCBwYXR0ZXJuIGJlaGF2aW9yYCgpIHsKICAgICAgICB2YWwgcmVnZXggPSBFcHViUmVnZXguY29tcGlsZSgiZXB1Yi1bMC05XSsiLCBSZWdleE9wdGlvbi5JR05PUkVfQ0FTRSkKCiAgICAgICAgYXNzZXJ0VHJ1ZShyZWdleC5tYXRjaGVzKCJFUFVCLTQyIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgaW52YWxpZCBvcHRpb25hbCBwYXR0ZXJuIGNhbm5vdCBwb2lzb24gaXRzIG93bmVyYCgpIHsKICAgICAgICB2YWwgcmVnZXggPSBFcHViUmVnZXguY29tcGlsZSgiWyIpCgogICAgICAgIGFzc2VydEZhbHNlKHJlZ2V4LmNvbnRhaW5zTWF0Y2hJbigiYW55IEVQVUIgZG9jdW1lbnQiKSkKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubRegexTest {
+
+    @Test
+    fun `preserves valid pattern behavior`() {
+        val regex = EpubRegex.compile("epub-[0-9]+", RegexOption.IGNORE_CASE)
+
+        assertTrue(regex.matches("EPUB-42"))
+    }
+
+    @Test
+    fun `invalid optional pattern cannot poison its owner`() {
+        val regex = EpubRegex.compile("[")
+
+        assertFalse(regex.containsMatchIn("any EPUB document"))
+    }
+}

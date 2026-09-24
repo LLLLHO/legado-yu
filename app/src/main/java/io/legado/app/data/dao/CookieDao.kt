@@ -1,1 +1,26 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQ29va2llCgpARGFvCmludGVyZmFjZSBDb29raWVEYW8gewoKICAgIEBRdWVyeSgiU0VMRUNUICogRlJPTSBjb29raWVzIFdoZXJlIHVybCA9IDp1cmwiKQogICAgZnVuIGdldCh1cmw6IFN0cmluZyk6IENvb2tpZT8KCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20gY29va2llcyB3aGVyZSB1cmwgbGlrZSAnJXwlJyIpCiAgICBmdW4gZ2V0T2tIdHRwQ29va2llcygpOiBMaXN0PENvb2tpZT4KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biBpbnNlcnQodmFyYXJnIGNvb2tpZTogQ29va2llKQoKICAgIEBVcGRhdGUKICAgIGZ1biB1cGRhdGUodmFyYXJnIGNvb2tpZTogQ29va2llKQoKICAgIEBRdWVyeSgiZGVsZXRlIGZyb20gY29va2llcyB3aGVyZSB1cmwgPSA6dXJsIikKICAgIGZ1biBkZWxldGUodXJsOiBTdHJpbmcpCgogICAgQFF1ZXJ5KCJkZWxldGUgZnJvbSBjb29raWVzIHdoZXJlIHVybCBsaWtlICclfCUnIikKICAgIGZ1biBkZWxldGVPa0h0dHAoKQp9
+package io.legado.app.data.dao
+
+import androidx.room.*
+import io.legado.app.data.entities.Cookie
+
+@Dao
+interface CookieDao {
+
+    @Query("SELECT * FROM cookies Where url = :url")
+    fun get(url: String): Cookie?
+
+    @Query("select * from cookies where url like '%|%'")
+    fun getOkHttpCookies(): List<Cookie>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg cookie: Cookie)
+
+    @Update
+    fun update(vararg cookie: Cookie)
+
+    @Query("delete from cookies where url = :url")
+    fun delete(url: String)
+
+    @Query("delete from cookies where url like '%|%'")
+    fun deleteOkHttp()
+}

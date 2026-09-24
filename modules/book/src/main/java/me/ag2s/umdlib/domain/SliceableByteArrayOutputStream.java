@@ -1,1 +1,37 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi5kb21haW47CgppbXBvcnQgamF2YS5pby5CeXRlQXJyYXlPdXRwdXRTdHJlYW07CmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uOwppbXBvcnQgamF2YS5pby5PdXRwdXRTdHJlYW07CmltcG9ydCBqYXZhLm5pby5jaGFyc2V0LkNoYXJzZXQ7CmltcG9ydCBqYXZhLnV0aWwuQXJyYXlzOwoKLyoqCiAqIEEge0BsaW5rIEJ5dGVBcnJheU91dHB1dFN0cmVhbX0gdGhhdCBjYW4gY29weSBvciB3cml0ZSBhIGJvdW5kZWQgcmFuZ2UKICogd2l0aG91dCBmaXJzdCBjbG9uaW5nIHRoZSBjb21wbGV0ZSBhY2N1bXVsYXRlZCBjb250ZW50LgogKi8KY2xhc3MgU2xpY2VhYmxlQnl0ZUFycmF5T3V0cHV0U3RyZWFtIGV4dGVuZHMgQnl0ZUFycmF5T3V0cHV0U3RyZWFtIHsKCiAgICBzeW5jaHJvbml6ZWQgYnl0ZVtdIGNvcHlSYW5nZShpbnQgZnJvbUluZGV4LCBpbnQgdG9JbmRleCkgewogICAgICAgIGNoZWNrUmFuZ2UoZnJvbUluZGV4LCB0b0luZGV4IC0gZnJvbUluZGV4KTsKICAgICAgICByZXR1cm4gQXJyYXlzLmNvcHlPZlJhbmdlKGJ1ZiwgZnJvbUluZGV4LCB0b0luZGV4KTsKICAgIH0KCiAgICBzeW5jaHJvbml6ZWQgdm9pZCB3cml0ZVJhbmdlVG8oT3V0cHV0U3RyZWFtIG91dHB1dCwgaW50IG9mZnNldCwgaW50IGxlbmd0aCkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBjaGVja1JhbmdlKG9mZnNldCwgbGVuZ3RoKTsKICAgICAgICBvdXRwdXQud3JpdGUoYnVmLCBvZmZzZXQsIGxlbmd0aCk7CiAgICB9CgogICAgc3luY2hyb25pemVkIFN0cmluZyBkZWNvZGVSYW5nZShpbnQgb2Zmc2V0LCBpbnQgbGVuZ3RoLCBDaGFyc2V0IGNoYXJzZXQpIHsKICAgICAgICBjaGVja1JhbmdlKG9mZnNldCwgbGVuZ3RoKTsKICAgICAgICByZXR1cm4gbmV3IFN0cmluZyhidWYsIG9mZnNldCwgbGVuZ3RoLCBjaGFyc2V0KTsKICAgIH0KCiAgICBwcml2YXRlIHZvaWQgY2hlY2tSYW5nZShpbnQgb2Zmc2V0LCBpbnQgbGVuZ3RoKSB7CiAgICAgICAgaWYgKG9mZnNldCA8IDAgfHwgbGVuZ3RoIDwgMCB8fCBvZmZzZXQgPiBjb3VudCAtIGxlbmd0aCkgewogICAgICAgICAgICB0aHJvdyBuZXcgSW5kZXhPdXRPZkJvdW5kc0V4Y2VwdGlvbigKICAgICAgICAgICAgICAgICAgICAiUmFuZ2UgWyIgKyBvZmZzZXQgKyAiLCAiICsgKG9mZnNldCArIGxlbmd0aCkgKyAiKSBleGNlZWRzIGNvbnRlbnQgc2l6ZSAiICsgY291bnQKICAgICAgICAgICAgKTsKICAgICAgICB9CiAgICB9Cn0K
+package me.ag2s.umdlib.domain;
+
+import java.io.ByteArrayOutputStream;
+import java.io.IOException;
+import java.io.OutputStream;
+import java.nio.charset.Charset;
+import java.util.Arrays;
+
+/**
+ * A {@link ByteArrayOutputStream} that can copy or write a bounded range
+ * without first cloning the complete accumulated content.
+ */
+class SliceableByteArrayOutputStream extends ByteArrayOutputStream {
+
+    synchronized byte[] copyRange(int fromIndex, int toIndex) {
+        checkRange(fromIndex, toIndex - fromIndex);
+        return Arrays.copyOfRange(buf, fromIndex, toIndex);
+    }
+
+    synchronized void writeRangeTo(OutputStream output, int offset, int length) throws IOException {
+        checkRange(offset, length);
+        output.write(buf, offset, length);
+    }
+
+    synchronized String decodeRange(int offset, int length, Charset charset) {
+        checkRange(offset, length);
+        return new String(buf, offset, length, charset);
+    }
+
+    private void checkRange(int offset, int length) {
+        if (offset < 0 || length < 0 || offset > count - length) {
+            throw new IndexOutOfBoundsException(
+                    "Range [" + offset + ", " + (offset + length) + ") exceeds content size " + count
+            );
+        }
+    }
+}

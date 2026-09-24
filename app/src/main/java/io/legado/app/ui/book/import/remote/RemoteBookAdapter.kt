@@ -1,1 +1,157 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW1wb3J0LnJlbW90ZQoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5hZGFwdGVyLkl0ZW1WaWV3SG9sZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5SZWN5Y2xlckFkYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwQ29uc3QKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuSXRlbUltcG9ydEJvb2tCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLnJlbW90ZS5SZW1vdGVCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkNvbnZlcnRVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nb25lCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmludmlzaWJsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aXNpYmxlCgoKLyoqCiAqIOmAgumFjeWZqAogKiBAYXV0aG9yIHFpYW5mYW5ndW9qaW4KICovCmNsYXNzIFJlbW90ZUJvb2tBZGFwdGVyKGNvbnRleHQ6IENvbnRleHQsIHZhbCBjYWxsQmFjazogQ2FsbEJhY2spIDoKICAgIFJlY3ljbGVyQWRhcHRlcjxSZW1vdGVCb29rLCBJdGVtSW1wb3J0Qm9va0JpbmRpbmc+KGNvbnRleHQpIHsKICAgIHZhciBzZWxlY3RlZCA9IGhhc2hTZXRPZjxSZW1vdGVCb29rPigpCiAgICB2YXIgY2hlY2thYmxlQ291bnQgPSAwCgogICAgb3ZlcnJpZGUgZnVuIGdldFZpZXdCaW5kaW5nKHBhcmVudDogVmlld0dyb3VwKTogSXRlbUltcG9ydEJvb2tCaW5kaW5nIHsKICAgICAgICByZXR1cm4gSXRlbUltcG9ydEJvb2tCaW5kaW5nLmluZmxhdGUoaW5mbGF0ZXIsIHBhcmVudCwgZmFsc2UpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ3VycmVudExpc3RDaGFuZ2VkKCkgewogICAgICAgIHVwQ2hlY2thYmxlQ291bnQoKQogICAgfQoKICAgIC8qKgogICAgICog57uR5a6aUmVjeWNsZVZpZXcg5Lit5q+P5LiA5Liq6aG555qE6KeG5Zu+5ZKM5pWw5o2uCiAgICAgKi8KICAgIG92ZXJyaWRlIGZ1biBjb252ZXJ0KAogICAgICAgIGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsCiAgICAgICAgYmluZGluZzogSXRlbUltcG9ydEJvb2tCaW5kaW5nLAogICAgICAgIGl0ZW06IFJlbW90ZUJvb2ssCiAgICAgICAgcGF5bG9hZHM6IE11dGFibGVMaXN0PEFueT4KICAgICkgewogICAgICAgIGJpbmRpbmcucnVuIHsKICAgICAgICAgICAgaWYgKHBheWxvYWRzLmlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgaWYgKGl0ZW0uaXNEaXIpIHsKICAgICAgICAgICAgICAgICAgICBpdkljb24uc2V0SW1hZ2VSZXNvdXJjZShSLmRyYXdhYmxlLmljX2ZvbGRlcikKICAgICAgICAgICAgICAgICAgICBpdkljb24udmlzaWJsZSgpCiAgICAgICAgICAgICAgICAgICAgY2JTZWxlY3QuaW52aXNpYmxlKCkKICAgICAgICAgICAgICAgICAgICBsbEJyaWVmLmdvbmUoKQogICAgICAgICAgICAgICAgICAgIGNiU2VsZWN0LmlzQ2hlY2tlZCA9IGZhbHNlCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGlmIChpdGVtLmlzT25Cb29rU2hlbGYpIHsKICAgICAgICAgICAgICAgICAgICAgICAgaXZJY29uLnNldEltYWdlUmVzb3VyY2UoUi5kcmF3YWJsZS5pY19ib29rX2hhcykKICAgICAgICAgICAgICAgICAgICAgICAgaXZJY29uLnZpc2libGUoKQogICAgICAgICAgICAgICAgICAgICAgICBjYlNlbGVjdC5pbnZpc2libGUoKQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGl2SWNvbi5pbnZpc2libGUoKQogICAgICAgICAgICAgICAgICAgICAgICBjYlNlbGVjdC52aXNpYmxlKCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgbGxCcmllZi52aXNpYmxlKCkKICAgICAgICAgICAgICAgICAgICB0dlRhZy50ZXh0ID0gaXRlbS5jb250ZW50VHlwZQogICAgICAgICAgICAgICAgICAgIHR2U2l6ZS50ZXh0ID0gQ29udmVydFV0aWxzLmZvcm1hdEZpbGVTaXplKGl0ZW0uc2l6ZSkKICAgICAgICAgICAgICAgICAgICB0dkRhdGUudGV4dCA9IEFwcENvbnN0LmRhdGVGb3JtYXQuZm9ybWF0KGl0ZW0ubGFzdE1vZGlmeSkKICAgICAgICAgICAgICAgICAgICBjYlNlbGVjdC5pc0NoZWNrZWQgPSBzZWxlY3RlZC5jb250YWlucyhpdGVtKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdHZOYW1lLnRleHQgPSBpdGVtLmZpbGVuYW1lCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBjYlNlbGVjdC5pc0NoZWNrZWQgPSBzZWxlY3RlZC5jb250YWlucyhpdGVtKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biByZWdpc3Rlckxpc3RlbmVyKGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsIGJpbmRpbmc6IEl0ZW1JbXBvcnRCb29rQmluZGluZykgewogICAgICAgIGhvbGRlci5pdGVtVmlldy5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBnZXRJdGVtKGhvbGRlci5sYXlvdXRQb3NpdGlvbik/LmxldCB7CiAgICAgICAgICAgICAgICBpZiAoaXQuaXNEaXIpIHsKICAgICAgICAgICAgICAgICAgICBjYWxsQmFjay5vcGVuRGlyKGl0KQogICAgICAgICAgICAgICAgfSBlbHNlIGlmICghaXQuaXNPbkJvb2tTaGVsZikgewogICAgICAgICAgICAgICAgICAgIGlmICghc2VsZWN0ZWQuY29udGFpbnMoaXQpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkLmFkZChpdCkKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZC5yZW1vdmUoaXQpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIG5vdGlmeUl0ZW1DaGFuZ2VkKGhvbGRlci5sYXlvdXRQb3NpdGlvbiwgdHJ1ZSkKICAgICAgICAgICAgICAgICAgICBjYWxsQmFjay51cENvdW50VmlldygpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIC8qIOeCueWHu+W8gOWni+mYheivuyAqLwogICAgICAgICAgICAgICAgICAgIGNhbGxCYWNrLnN0YXJ0UmVhZChpdCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBob2xkZXIuaXRlbVZpZXcuc2V0T25Mb25nQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIGdldEl0ZW0oaG9sZGVyLmxheW91dFBvc2l0aW9uKT8ubGV0IHsgcmVtb3RlQm9vayAtPgogICAgICAgICAgICAgICAgaWYgKHJlbW90ZUJvb2suaXNPbkJvb2tTaGVsZikgewogICAgICAgICAgICAgICAgICAgIGNhbGxCYWNrLmFkZFRvQm9va1NoZWxmQWdhaW4ocmVtb3RlQm9vaykKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB0cnVlCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwQ2hlY2thYmxlQ291bnQoKSB7CiAgICAgICAgY2hlY2thYmxlQ291bnQgPSAwCiAgICAgICAgZ2V0SXRlbXMoKS5mb3JFYWNoIHsKICAgICAgICAgICAgaWYgKCFpdC5pc0RpciAmJiAhaXQuaXNPbkJvb2tTaGVsZikgewogICAgICAgICAgICAgICAgY2hlY2thYmxlQ291bnQrKwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGNhbGxCYWNrLnVwQ291bnRWaWV3KCkKICAgIH0KCiAgICBAU3VwcHJlc3NMaW50KCJOb3RpZnlEYXRhU2V0Q2hhbmdlZCIpCiAgICBmdW4gc2VsZWN0QWxsKHNlbGVjdEFsbDogQm9vbGVhbikgewogICAgICAgIGlmIChzZWxlY3RBbGwpIHsKICAgICAgICAgICAgZ2V0SXRlbXMoKS5mb3JFYWNoIHsKICAgICAgICAgICAgICAgIGlmICghaXQuaXNEaXIgJiYgIWl0LmlzT25Cb29rU2hlbGYpIHsKICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZC5hZGQoaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzZWxlY3RlZC5jbGVhcigpCiAgICAgICAgfQogICAgICAgIG5vdGlmeURhdGFTZXRDaGFuZ2VkKCkKICAgICAgICBjYWxsQmFjay51cENvdW50VmlldygpCiAgICB9CgogICAgZnVuIHJldmVydFNlbGVjdGlvbigpIHsKICAgICAgICBnZXRJdGVtcygpLmZvckVhY2ggewogICAgICAgICAgICBpZiAoIWl0LmlzRGlyICYmICFpdC5pc09uQm9va1NoZWxmKSB7CiAgICAgICAgICAgICAgICBpZiAoc2VsZWN0ZWQuY29udGFpbnMoaXQpKSB7CiAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWQucmVtb3ZlKGl0KQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZC5hZGQoaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgbm90aWZ5SXRlbVJhbmdlQ2hhbmdlZCgwLCBpdGVtQ291bnQsIHRydWUpCiAgICAgICAgY2FsbEJhY2sudXBDb3VudFZpZXcoKQogICAgfQoKICAgIGZ1biByZW1vdmVTZWxlY3Rpb24oKSB7CiAgICAgICAgZm9yIChpIGluIGdldEl0ZW1zKCkubGFzdEluZGV4IGRvd25UbyAwKSB7CiAgICAgICAgICAgIGlmIChnZXRJdGVtKGkpIGluIHNlbGVjdGVkKSB7CiAgICAgICAgICAgICAgICByZW1vdmVJdGVtKGkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgoKICAgIGludGVyZmFjZSBDYWxsQmFjayB7CiAgICAgICAgZnVuIG9wZW5EaXIocmVtb3RlQm9vazogUmVtb3RlQm9vaykKICAgICAgICBmdW4gdXBDb3VudFZpZXcoKQogICAgICAgIGZ1biBzdGFydFJlYWQocmVtb3RlQm9vazogUmVtb3RlQm9vaykKICAgICAgICBmdW4gYWRkVG9Cb29rU2hlbGZBZ2FpbihyZW1vdGVCb29rOiBSZW1vdGVCb29rKQogICAgfQp9Cg==
+package io.legado.app.ui.book.import.remote
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.view.ViewGroup
+import io.legado.app.R
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.constant.AppConst
+import io.legado.app.databinding.ItemImportBookBinding
+import io.legado.app.model.remote.RemoteBook
+import io.legado.app.utils.ConvertUtils
+import io.legado.app.utils.gone
+import io.legado.app.utils.invisible
+import io.legado.app.utils.visible
+
+
+/**
+ * 适配器
+ * @author qianfanguojin
+ */
+class RemoteBookAdapter(context: Context, val callBack: CallBack) :
+    RecyclerAdapter<RemoteBook, ItemImportBookBinding>(context) {
+    var selected = hashSetOf<RemoteBook>()
+    var checkableCount = 0
+
+    override fun getViewBinding(parent: ViewGroup): ItemImportBookBinding {
+        return ItemImportBookBinding.inflate(inflater, parent, false)
+    }
+
+    override fun onCurrentListChanged() {
+        upCheckableCount()
+    }
+
+    /**
+     * 绑定RecycleView 中每一个项的视图和数据
+     */
+    override fun convert(
+        holder: ItemViewHolder,
+        binding: ItemImportBookBinding,
+        item: RemoteBook,
+        payloads: MutableList<Any>
+    ) {
+        binding.run {
+            if (payloads.isEmpty()) {
+                if (item.isDir) {
+                    ivIcon.setImageResource(R.drawable.ic_folder)
+                    ivIcon.visible()
+                    cbSelect.invisible()
+                    llBrief.gone()
+                    cbSelect.isChecked = false
+                } else {
+                    if (item.isOnBookShelf) {
+                        ivIcon.setImageResource(R.drawable.ic_book_has)
+                        ivIcon.visible()
+                        cbSelect.invisible()
+                    } else {
+                        ivIcon.invisible()
+                        cbSelect.visible()
+                    }
+                    llBrief.visible()
+                    tvTag.text = item.contentType
+                    tvSize.text = ConvertUtils.formatFileSize(item.size)
+                    tvDate.text = AppConst.dateFormat.format(item.lastModify)
+                    cbSelect.isChecked = selected.contains(item)
+                }
+                tvName.text = item.filename
+            } else {
+                cbSelect.isChecked = selected.contains(item)
+            }
+        }
+    }
+
+    override fun registerListener(holder: ItemViewHolder, binding: ItemImportBookBinding) {
+        holder.itemView.setOnClickListener {
+            getItem(holder.layoutPosition)?.let {
+                if (it.isDir) {
+                    callBack.openDir(it)
+                } else if (!it.isOnBookShelf) {
+                    if (!selected.contains(it)) {
+                        selected.add(it)
+                    } else {
+                        selected.remove(it)
+                    }
+                    notifyItemChanged(holder.layoutPosition, true)
+                    callBack.upCountView()
+                } else {
+                    /* 点击开始阅读 */
+                    callBack.startRead(it)
+                }
+            }
+        }
+        holder.itemView.setOnLongClickListener {
+            getItem(holder.layoutPosition)?.let { remoteBook ->
+                if (remoteBook.isOnBookShelf) {
+                    callBack.addToBookShelfAgain(remoteBook)
+                }
+            }
+            true
+        }
+    }
+
+    private fun upCheckableCount() {
+        checkableCount = 0
+        getItems().forEach {
+            if (!it.isDir && !it.isOnBookShelf) {
+                checkableCount++
+            }
+        }
+        callBack.upCountView()
+    }
+
+    @SuppressLint("NotifyDataSetChanged")
+    fun selectAll(selectAll: Boolean) {
+        if (selectAll) {
+            getItems().forEach {
+                if (!it.isDir && !it.isOnBookShelf) {
+                    selected.add(it)
+                }
+            }
+        } else {
+            selected.clear()
+        }
+        notifyDataSetChanged()
+        callBack.upCountView()
+    }
+
+    fun revertSelection() {
+        getItems().forEach {
+            if (!it.isDir && !it.isOnBookShelf) {
+                if (selected.contains(it)) {
+                    selected.remove(it)
+                } else {
+                    selected.add(it)
+                }
+            }
+        }
+        notifyItemRangeChanged(0, itemCount, true)
+        callBack.upCountView()
+    }
+
+    fun removeSelection() {
+        for (i in getItems().lastIndex downTo 0) {
+            if (getItem(i) in selected) {
+                removeItem(i)
+            }
+        }
+    }
+
+
+    interface CallBack {
+        fun openDir(remoteBook: RemoteBook)
+        fun upCountView()
+        fun startRead(remoteBook: RemoteBook)
+        fun addToBookShelfAgain(remoteBook: RemoteBook)
+    }
+}

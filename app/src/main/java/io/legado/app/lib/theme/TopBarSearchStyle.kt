@@ -1,1 +1,73 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZQoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkNvbG9yCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkRyYXdhYmxlCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkdyYWRpZW50RHJhd2FibGUKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuU2VhcmNoVmlldwppbXBvcnQgYW5kcm9pZHguY29yZS5ncmFwaGljcy5Db2xvclV0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5kcFRvUHgKCm9iamVjdCBUb3BCYXJTZWFyY2hTdHlsZSB7CgogICAgZnVuIHN1cmZhY2VDb2xvcigpOiBJbnQgewogICAgICAgIHJldHVybiBpZiAoQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSkgewogICAgICAgICAgICBDb2xvclV0aWxzLnNldEFscGhhQ29tcG9uZW50KENvbG9yLnJnYig1MiwgNTIsIDU2KSwgKDAuNDJmICogMjU1KS50b0ludCgpKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIENvbG9yVXRpbHMuc2V0QWxwaGFDb21wb25lbnQoQ29sb3IucmdiKDEyMCwgMTIwLCAxMjgpLCAoMC4xOGYgKiAyNTUpLnRvSW50KCkpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzdXJmYWNlQ29sb3IoY29udGV4dDogQ29udGV4dCk6IEludCB7CiAgICAgICAgdmFsIGNvbmZpZ3VyZWQgPSBjb250ZXh0LnRoZW1lU2VhcmNoRmllbGRCYWNrZ3JvdW5kQ29sb3JPck51bGwoKQogICAgICAgIGlmIChjb25maWd1cmVkICE9IG51bGwpIHsKICAgICAgICAgICAgdmFsIGFscGhhID0gaWYgKEFwcENvbmZpZy5pc05pZ2h0VGhlbWUpIDAuNDJmIGVsc2UgMC4xOGYKICAgICAgICAgICAgcmV0dXJuIENvbG9yVXRpbHMuc2V0QWxwaGFDb21wb25lbnQoY29uZmlndXJlZCwgKGFscGhhICogMjU1KS50b0ludCgpKQogICAgICAgIH0KICAgICAgICByZXR1cm4gc3VyZmFjZUNvbG9yKCkKICAgIH0KCiAgICBmdW4gcHJlc3NlZFN1cmZhY2VDb2xvcigpOiBJbnQgewogICAgICAgIHJldHVybiBpZiAoQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSkgewogICAgICAgICAgICBDb2xvclV0aWxzLnNldEFscGhhQ29tcG9uZW50KENvbG9yLnJnYig4MiwgODIsIDg2KSwgKDAuNTBmICogMjU1KS50b0ludCgpKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIENvbG9yVXRpbHMuc2V0QWxwaGFDb21wb25lbnQoQ29sb3IucmdiKDEyMCwgMTIwLCAxMjgpLCAoMC4yOGYgKiAyNTUpLnRvSW50KCkpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBwcmVzc2VkU3VyZmFjZUNvbG9yKGNvbnRleHQ6IENvbnRleHQpOiBJbnQgewogICAgICAgIHZhbCBjb25maWd1cmVkID0gY29udGV4dC50aGVtZVNlYXJjaEZpZWxkQmFja2dyb3VuZENvbG9yT3JOdWxsKCkKICAgICAgICBpZiAoY29uZmlndXJlZCAhPSBudWxsKSB7CiAgICAgICAgICAgIHZhbCBhbHBoYSA9IGlmIChBcHBDb25maWcuaXNOaWdodFRoZW1lKSAwLjUwZiBlbHNlIDAuMjhmCiAgICAgICAgICAgIHJldHVybiBDb2xvclV0aWxzLnNldEFscGhhQ29tcG9uZW50KGNvbmZpZ3VyZWQsIChhbHBoYSAqIDI1NSkudG9JbnQoKSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHByZXNzZWRTdXJmYWNlQ29sb3IoKQogICAgfQoKICAgIGZ1biBzdHJva2VDb2xvcihjb250ZXh0OiBDb250ZXh0KTogSW50IHsKICAgICAgICB2YWwgYWxwaGEgPSBpZiAoQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSkgMC4xMGYgZWxzZSAwLjA4ZgogICAgICAgIHJldHVybiBDb2xvclV0aWxzLnNldEFscGhhQ29tcG9uZW50KGNvbnRleHQucHJpbWFyeVRleHRDb2xvciwgKGFscGhhICogMjU1KS50b0ludCgpKQogICAgfQoKICAgIGZ1biByYWRpdXMoKTogRmxvYXQgewogICAgICAgIHJldHVybiBVaUNvcm5lci5zZWFyY2hSYWRpdXMoMThmKQogICAgfQoKICAgIGZ1biBzZWFyY2hWaWV3QmFja2dyb3VuZChjb250ZXh0OiBDb250ZXh0KTogRHJhd2FibGUgewogICAgICAgIHJldHVybiBHcmFkaWVudERyYXdhYmxlKCkuYXBwbHkgewogICAgICAgICAgICBzaGFwZSA9IEdyYWRpZW50RHJhd2FibGUuUkVDVEFOR0xFCiAgICAgICAgICAgIGNvcm5lclJhZGl1cyA9IHJhZGl1cygpCiAgICAgICAgICAgIHNldENvbG9yKHN1cmZhY2VDb2xvcihjb250ZXh0KSkKICAgICAgICAgICAgc2V0U3Ryb2tlKDEuZHBUb1B4KCksIHN0cm9rZUNvbG9yKGNvbnRleHQpKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYWN0aW9uQmFja2dyb3VuZChjb250ZXh0OiBDb250ZXh0KTogRHJhd2FibGUgewogICAgICAgIHJldHVybiBVaUNvcm5lci5hY3Rpb25TZWxlY3RvcihzdXJmYWNlQ29sb3IoY29udGV4dCksIHByZXNzZWRTdXJmYWNlQ29sb3IoY29udGV4dCksIHJhZGl1cygpKQogICAgfQoKICAgIGZ1biBhcHBseShzZWFyY2hWaWV3OiBTZWFyY2hWaWV3KSB7CiAgICAgICAgc2VhcmNoVmlldy5iYWNrZ3JvdW5kID0gc2VhcmNoVmlld0JhY2tncm91bmQoc2VhcmNoVmlldy5jb250ZXh0KQogICAgfQp9Cg==
+package io.legado.app.lib.theme
+
+import android.content.Context
+import android.graphics.Color
+import android.graphics.drawable.Drawable
+import android.graphics.drawable.GradientDrawable
+import androidx.appcompat.widget.SearchView
+import androidx.core.graphics.ColorUtils
+import io.legado.app.help.config.AppConfig
+import io.legado.app.utils.dpToPx
+
+object TopBarSearchStyle {
+
+    fun surfaceColor(): Int {
+        return if (AppConfig.isNightTheme) {
+            ColorUtils.setAlphaComponent(Color.rgb(52, 52, 56), (0.42f * 255).toInt())
+        } else {
+            ColorUtils.setAlphaComponent(Color.rgb(120, 120, 128), (0.18f * 255).toInt())
+        }
+    }
+
+    fun surfaceColor(context: Context): Int {
+        val configured = context.themeSearchFieldBackgroundColorOrNull()
+        if (configured != null) {
+            val alpha = if (AppConfig.isNightTheme) 0.42f else 0.18f
+            return ColorUtils.setAlphaComponent(configured, (alpha * 255).toInt())
+        }
+        return surfaceColor()
+    }
+
+    fun pressedSurfaceColor(): Int {
+        return if (AppConfig.isNightTheme) {
+            ColorUtils.setAlphaComponent(Color.rgb(82, 82, 86), (0.50f * 255).toInt())
+        } else {
+            ColorUtils.setAlphaComponent(Color.rgb(120, 120, 128), (0.28f * 255).toInt())
+        }
+    }
+
+    fun pressedSurfaceColor(context: Context): Int {
+        val configured = context.themeSearchFieldBackgroundColorOrNull()
+        if (configured != null) {
+            val alpha = if (AppConfig.isNightTheme) 0.50f else 0.28f
+            return ColorUtils.setAlphaComponent(configured, (alpha * 255).toInt())
+        }
+        return pressedSurfaceColor()
+    }
+
+    fun strokeColor(context: Context): Int {
+        val alpha = if (AppConfig.isNightTheme) 0.10f else 0.08f
+        return ColorUtils.setAlphaComponent(context.primaryTextColor, (alpha * 255).toInt())
+    }
+
+    fun radius(): Float {
+        return UiCorner.searchRadius(18f)
+    }
+
+    fun searchViewBackground(context: Context): Drawable {
+        return GradientDrawable().apply {
+            shape = GradientDrawable.RECTANGLE
+            cornerRadius = radius()
+            setColor(surfaceColor(context))
+            setStroke(1.dpToPx(), strokeColor(context))
+        }
+    }
+
+    fun actionBackground(context: Context): Drawable {
+        return UiCorner.actionSelector(surfaceColor(context), pressedSurfaceColor(context), radius())
+    }
+
+    fun apply(searchView: SearchView) {
+        searchView.background = searchViewBackground(searchView.context)
+    }
+}

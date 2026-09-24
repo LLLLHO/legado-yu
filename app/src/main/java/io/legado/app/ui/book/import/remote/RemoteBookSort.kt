@@ -1,1 +1,5 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW1wb3J0LnJlbW90ZQoKZW51bSBjbGFzcyBSZW1vdGVCb29rU29ydCB7CiAgICBEZWZhdWx0LCBOYW1lCn0=
+package io.legado.app.ui.book.import.remote
+
+enum class RemoteBookSort {
+    Default, Name
+}

@@ -1,1 +1,279 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wcmVmcwoKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkeC5wcmVmZXJlbmNlLlByZWZlcmVuY2VHcm91cAppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlVmlld0hvbGRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLlRoZW1lQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5VaUNvcm5lcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudGhlbWVDYXJkQ29sb3JPckRlZmF1bHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnRoZW1lRGl2aWRlckNvbG9yT3JEZWZhdWx0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZTdHJpbmcKaW1wb3J0IGphdmEuaW8uRmlsZQppbXBvcnQgamF2YS5sYW5nLnJlZi5XZWFrUmVmZXJlbmNlCmltcG9ydCBqYXZhLnV0aWwuV2Vha0hhc2hNYXAKaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9JbnQKaW1wb3J0IGFuZHJvaWR4LnByZWZlcmVuY2UuUHJlZmVyZW5jZSBhcyBBbmRyb2lkUHJlZmVyZW5jZQppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlQ2F0ZWdvcnkgYXMgQW5kcm9pZFByZWZlcmVuY2VDYXRlZ29yeQoKb2JqZWN0IFByZWZlcmVuY2VJdGVtU3R5bGUgewoKICAgIHByaXZhdGUgdmFsIGl0ZW1IZWlnaHRzID0gV2Vha0hhc2hNYXA8QW5kcm9pZFByZWZlcmVuY2UsIEludD4oKQogICAgcHJpdmF0ZSB2YWwgaXRlbVZpZXdzID0gV2Vha0hhc2hNYXA8QW5kcm9pZFByZWZlcmVuY2UsIFdlYWtSZWZlcmVuY2U8Vmlldz4+KCkKICAgIHByaXZhdGUgdmFsIHBlbmRpbmdHcm91cFJlZnJlc2ggPSBXZWFrSGFzaE1hcDxQcmVmZXJlbmNlR3JvdXAsIEJvb2xlYW4+KCkKCiAgICBmdW4gYXBwbHkocHJlZmVyZW5jZTogQW5kcm9pZFByZWZlcmVuY2UsIGhvbGRlcjogUHJlZmVyZW5jZVZpZXdIb2xkZXIpIHsKICAgICAgICB2YWwgcGFyZW50ID0gcHJlZmVyZW5jZS5wYXJlbnQgPzogcmV0dXJuCiAgICAgICAgaG9sZGVyLmlzRGl2aWRlckFsbG93ZWRBYm92ZSA9IGZhbHNlCiAgICAgICAgaG9sZGVyLmlzRGl2aWRlckFsbG93ZWRCZWxvdyA9IGZhbHNlCiAgICAgICAgaXRlbVZpZXdzW3ByZWZlcmVuY2VdID0gV2Vha1JlZmVyZW5jZShob2xkZXIuaXRlbVZpZXcpCiAgICAgICAgaG9sZGVyLml0ZW1WaWV3LnJlY29yZEhlaWdodElmUmVhZHkocHJlZmVyZW5jZSwgcGFyZW50KQogICAgICAgIGFwcGx5QmFja2dyb3VuZChwcmVmZXJlbmNlLCBob2xkZXIuaXRlbVZpZXcsIHBhcmVudCkKICAgICAgICBob2xkZXIuaXRlbVZpZXcucG9zdCB7CiAgICAgICAgICAgIHZhbCBoZWlnaHQgPSBob2xkZXIuaXRlbVZpZXcucmVhbEhlaWdodCgpCiAgICAgICAgICAgIGlmIChoZWlnaHQgPiAwICYmIGl0ZW1IZWlnaHRzW3ByZWZlcmVuY2VdICE9IGhlaWdodCkgewogICAgICAgICAgICAgICAgaXRlbUhlaWdodHNbcHJlZmVyZW5jZV0gPSBoZWlnaHQKICAgICAgICAgICAgICAgIHNjaGVkdWxlR3JvdXBSZWZyZXNoKGhvbGRlci5pdGVtVmlldywgcGFyZW50KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFwcGx5QmFja2dyb3VuZCgKICAgICAgICBwcmVmZXJlbmNlOiBBbmRyb2lkUHJlZmVyZW5jZSwKICAgICAgICBpdGVtVmlldzogVmlldywKICAgICAgICBwYXJlbnQ6IFByZWZlcmVuY2VHcm91cAogICAgKSB7CiAgICAgICAgdmFsIGhhc1ByZXYgPSBoYXNWaXNpYmxlU2libGluZyhwYXJlbnQsIHByZWZlcmVuY2UsIGZvcndhcmQgPSBmYWxzZSkKICAgICAgICB2YWwgaGFzTmV4dCA9IGhhc1Zpc2libGVTaWJsaW5nKHBhcmVudCwgcHJlZmVyZW5jZSwgZm9yd2FyZCA9IHRydWUpCiAgICAgICAgdmFsIGl0ZW1CYXNlQ29sb3IgPSBwcmVmZXJlbmNlLmNvbnRleHQudGhlbWVDYXJkQ29sb3JPckRlZmF1bHQoKQogICAgICAgIHZhbCBpdGVtQ29sb3IgPSBVaUNvcm5lci5zdXJmYWNlQ29sb3IoaXRlbUJhc2VDb2xvcikKICAgICAgICB2YWwgcHJlc3NlZENvbG9yID0gVWlDb3JuZXIuc3VyZmFjZUNvbG9yKGl0ZW1CYXNlQ29sb3IsIHByZXNzZWQgPSB0cnVlKQogICAgICAgIHZhbCBkaXZpZGVyQ29sb3IgPSBwcmVmZXJlbmNlLmNvbnRleHQudGhlbWVEaXZpZGVyQ29sb3JPckRlZmF1bHQoKQogICAgICAgIHZhbCByYWRpdXMgPSBVaUNvcm5lci5wYW5lbFJhZGl1cyhwcmVmZXJlbmNlLmNvbnRleHQpCiAgICAgICAgdmFsIGRpdmlkZXJJbnNldCA9IGl0ZW1WaWV3LmRwKDE2KS50b0Zsb2F0KCkKICAgICAgICB2YWwgcGFuZWwgPSBidWlsZFBhbmVsSW1hZ2UoaXRlbVZpZXcsIHByZWZlcmVuY2UsIHBhcmVudCwgcmFkaXVzKQogICAgICAgIHZhbCBpbWFnZUtleSA9IHBhbmVsSW1hZ2VLZXkocHJlZmVyZW5jZSkKICAgICAgICB2YWwgZ3JvdXBIZWlnaHQgPSBwYW5lbD8uZ3JvdXBIZWlnaHQgPzogMAogICAgICAgIHZhbCBvZmZzZXRZID0gcGFuZWw/Lm9mZnNldFkgPzogMAogICAgICAgIHZhbCBib3JkZXJDb2xvciA9IFVpQ29ybmVyLnBhbmVsQm9yZGVyQ29sb3IocHJlZmVyZW5jZS5jb250ZXh0KQogICAgICAgIHZhbCBib3JkZXJXaWR0aCA9IGl0ZW1WaWV3LmRwKDEpLnRvRmxvYXQoKQogICAgICAgIHZhbCBjdXJyZW50ID0gaXRlbVZpZXcuYmFja2dyb3VuZCBhcz8gUHJlZmVyZW5jZUdyb3VwQmFja2dyb3VuZERyYXdhYmxlCiAgICAgICAgaWYgKGN1cnJlbnQgPT0gbnVsbCB8fCAhY3VycmVudC5oYXNTYW1lQ29uZmlnKAogICAgICAgICAgICAgICAgbm9ybWFsQ29sb3IgPSBpdGVtQ29sb3IsCiAgICAgICAgICAgICAgICBwcmVzc2VkQ29sb3IgPSBwcmVzc2VkQ29sb3IsCiAgICAgICAgICAgICAgICBkaXZpZGVyQ29sb3IgPSBkaXZpZGVyQ29sb3IsCiAgICAgICAgICAgICAgICByYWRpdXMgPSByYWRpdXMsCiAgICAgICAgICAgICAgICBoYXNQcmV2ID0gaGFzUHJldiwKICAgICAgICAgICAgICAgIGhhc05leHQgPSBoYXNOZXh0LAogICAgICAgICAgICAgICAgZGl2aWRlckluc2V0ID0gZGl2aWRlckluc2V0LAogICAgICAgICAgICAgICAgcGFuZWxJbWFnZUtleSA9IGltYWdlS2V5LAogICAgICAgICAgICAgICAgZ3JvdXBIZWlnaHQgPSBncm91cEhlaWdodCwKICAgICAgICAgICAgICAgIG9mZnNldFkgPSBvZmZzZXRZLAogICAgICAgICAgICAgICAgYm9yZGVyQ29sb3IgPSBib3JkZXJDb2xvciwKICAgICAgICAgICAgICAgIGJvcmRlcldpZHRoID0gYm9yZGVyV2lkdGgKICAgICAgICAgICAgKQogICAgICAgICkgewogICAgICAgICAgICBpdGVtVmlldy5iYWNrZ3JvdW5kID0gUHJlZmVyZW5jZUdyb3VwQmFja2dyb3VuZERyYXdhYmxlKAogICAgICAgICAgICAgICAgbm9ybWFsQ29sb3IgPSBpdGVtQ29sb3IsCiAgICAgICAgICAgICAgICBwcmVzc2VkQ29sb3IgPSBwcmVzc2VkQ29sb3IsCiAgICAgICAgICAgICAgICBkaXZpZGVyQ29sb3IgPSBkaXZpZGVyQ29sb3IsCiAgICAgICAgICAgICAgICByYWRpdXMgPSByYWRpdXMsCiAgICAgICAgICAgICAgICBoYXNQcmV2ID0gaGFzUHJldiwKICAgICAgICAgICAgICAgIGhhc05leHQgPSBoYXNOZXh0LAogICAgICAgICAgICAgICAgZGl2aWRlckluc2V0ID0gZGl2aWRlckluc2V0LAogICAgICAgICAgICAgICAgcGFuZWxJbWFnZSA9IHBhbmVsPy5kcmF3YWJsZSwKICAgICAgICAgICAgICAgIHBhbmVsSW1hZ2VLZXkgPSBpbWFnZUtleSwKICAgICAgICAgICAgICAgIGdyb3VwSGVpZ2h0ID0gZ3JvdXBIZWlnaHQsCiAgICAgICAgICAgICAgICBvZmZzZXRZID0gb2Zmc2V0WSwKICAgICAgICAgICAgICAgIGJvcmRlckNvbG9yID0gYm9yZGVyQ29sb3IsCiAgICAgICAgICAgICAgICBib3JkZXJXaWR0aCA9IGJvcmRlcldpZHRoCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgaXRlbVZpZXcudXBkYXRlR3JvdXBNYXJnaW5zKCFoYXNQcmV2LCAhaGFzTmV4dCwgcGFyZW50KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGhhc1Zpc2libGVTaWJsaW5nKAogICAgICAgIHBhcmVudDogUHJlZmVyZW5jZUdyb3VwLAogICAgICAgIHByZWZlcmVuY2U6IEFuZHJvaWRQcmVmZXJlbmNlLAogICAgICAgIGZvcndhcmQ6IEJvb2xlYW4KICAgICk6IEJvb2xlYW4gewogICAgICAgIHZhbCBpbmRleCA9IHBhcmVudC5pbmRleE9mKHByZWZlcmVuY2UpCiAgICAgICAgaWYgKGluZGV4ID09IC0xKSByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgcmFuZ2UgPSBpZiAoZm9yd2FyZCkgewogICAgICAgICAgICAoaW5kZXggKyAxKSB1bnRpbCBwYXJlbnQucHJlZmVyZW5jZUNvdW50CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgKGluZGV4IC0gMSkgZG93blRvIDAKICAgICAgICB9CiAgICAgICAgZm9yIChpIGluIHJhbmdlKSB7CiAgICAgICAgICAgIHZhbCBzaWJsaW5nID0gcGFyZW50LmdldFByZWZlcmVuY2UoaSkKICAgICAgICAgICAgaWYgKCFzaWJsaW5nLmlzVmlzaWJsZSkgY29udGludWUKICAgICAgICAgICAgaWYgKHNpYmxpbmcgaXMgQW5kcm9pZFByZWZlcmVuY2VDYXRlZ29yeSkgcmV0dXJuIGZhbHNlCiAgICAgICAgICAgIHJldHVybiB0cnVlCiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZQogICAgfQoKICAgIHByaXZhdGUgZnVuIFByZWZlcmVuY2VHcm91cC5pbmRleE9mKHByZWZlcmVuY2U6IEFuZHJvaWRQcmVmZXJlbmNlKTogSW50IHsKICAgICAgICBmb3IgKGkgaW4gMCB1bnRpbCBwcmVmZXJlbmNlQ291bnQpIHsKICAgICAgICAgICAgaWYgKGdldFByZWZlcmVuY2UoaSkgPT0gcHJlZmVyZW5jZSkgcmV0dXJuIGkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIC0xCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdmlzaWJsZUdyb3VwTWVtYmVycygKICAgICAgICBwYXJlbnQ6IFByZWZlcmVuY2VHcm91cCwKICAgICAgICBwcmVmZXJlbmNlOiBBbmRyb2lkUHJlZmVyZW5jZQogICAgKTogTGlzdDxBbmRyb2lkUHJlZmVyZW5jZT4gewogICAgICAgIHZhbCBpbmRleCA9IHBhcmVudC5pbmRleE9mKHByZWZlcmVuY2UpCiAgICAgICAgaWYgKGluZGV4ID09IC0xKSByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICB2YXIgc3RhcnQgPSBpbmRleAogICAgICAgIHdoaWxlIChzdGFydCA+IDApIHsKICAgICAgICAgICAgdmFsIHByZXYgPSBwYXJlbnQuZ2V0UHJlZmVyZW5jZShzdGFydCAtIDEpCiAgICAgICAgICAgIGlmIChwcmV2LmlzVmlzaWJsZSAmJiBwcmV2IGlzIEFuZHJvaWRQcmVmZXJlbmNlQ2F0ZWdvcnkpIGJyZWFrCiAgICAgICAgICAgIHN0YXJ0LS0KICAgICAgICB9CiAgICAgICAgdmFyIGVuZCA9IGluZGV4CiAgICAgICAgd2hpbGUgKGVuZCArIDEgPCBwYXJlbnQucHJlZmVyZW5jZUNvdW50KSB7CiAgICAgICAgICAgIHZhbCBuZXh0ID0gcGFyZW50LmdldFByZWZlcmVuY2UoZW5kICsgMSkKICAgICAgICAgICAgaWYgKG5leHQuaXNWaXNpYmxlICYmIG5leHQgaXMgQW5kcm9pZFByZWZlcmVuY2VDYXRlZ29yeSkgYnJlYWsKICAgICAgICAgICAgZW5kKysKICAgICAgICB9CiAgICAgICAgdmFsIHJlc3VsdCA9IEFycmF5TGlzdDxBbmRyb2lkUHJlZmVyZW5jZT4oKQogICAgICAgIGZvciAoaSBpbiBzdGFydC4uZW5kKSB7CiAgICAgICAgICAgIHZhbCBzaWJsaW5nID0gcGFyZW50LmdldFByZWZlcmVuY2UoaSkKICAgICAgICAgICAgaWYgKHNpYmxpbmcuaXNWaXNpYmxlICYmIHNpYmxpbmcgIWlzIEFuZHJvaWRQcmVmZXJlbmNlQ2F0ZWdvcnkpIHsKICAgICAgICAgICAgICAgIHJlc3VsdC5hZGQoc2libGluZykKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gcmVzdWx0CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gVmlldy51cGRhdGVHcm91cE1hcmdpbnMoCiAgICAgICAgaXNGaXJzdDogQm9vbGVhbiwKICAgICAgICBpc0xhc3Q6IEJvb2xlYW4sCiAgICAgICAgcGFyZW50OiBQcmVmZXJlbmNlR3JvdXAKICAgICkgewogICAgICAgIHZhbCBscCA9IGxheW91dFBhcmFtcyBhcz8gVmlld0dyb3VwLk1hcmdpbkxheW91dFBhcmFtcyA/OiByZXR1cm4KICAgICAgICB2YWwgaG9yaXpvbnRhbCA9IGRwKDEyKQogICAgICAgIHZhbCBlZGdlID0gaWYgKHBhcmVudCBpcyBBbmRyb2lkUHJlZmVyZW5jZUNhdGVnb3J5KSAwIGVsc2UgZHAoOCkKICAgICAgICB2YWwgdG9wID0gaWYgKGlzRmlyc3QpIGVkZ2UgZWxzZSAwCiAgICAgICAgdmFsIGJvdHRvbSA9IGlmIChpc0xhc3QpIGRwKDgpIGVsc2UgMAogICAgICAgIGlmICgKICAgICAgICAgICAgbHAubGVmdE1hcmdpbiAhPSBob3Jpem9udGFsIHx8CiAgICAgICAgICAgIGxwLnJpZ2h0TWFyZ2luICE9IGhvcml6b250YWwgfHwKICAgICAgICAgICAgbHAudG9wTWFyZ2luICE9IHRvcCB8fAogICAgICAgICAgICBscC5ib3R0b21NYXJnaW4gIT0gYm90dG9tCiAgICAgICAgKSB7CiAgICAgICAgICAgIGxwLnNldE1hcmdpbnMoaG9yaXpvbnRhbCwgdG9wLCBob3Jpem9udGFsLCBib3R0b20pCiAgICAgICAgICAgIGxheW91dFBhcmFtcyA9IGxwCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIFZpZXcuZHAodmFsdWU6IEludCk6IEludCB7CiAgICAgICAgcmV0dXJuIChyZXNvdXJjZXMuZGlzcGxheU1ldHJpY3MuZGVuc2l0eSAqIHZhbHVlKS5yb3VuZFRvSW50KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBWaWV3LnJlYWxIZWlnaHQoKTogSW50IHsKICAgICAgICByZXR1cm4gaGVpZ2h0LmNvZXJjZUF0TGVhc3QobWVhc3VyZWRIZWlnaHQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gVmlldy5yZWNvcmRIZWlnaHRJZlJlYWR5KAogICAgICAgIHByZWZlcmVuY2U6IEFuZHJvaWRQcmVmZXJlbmNlLAogICAgICAgIHBhcmVudDogUHJlZmVyZW5jZUdyb3VwCiAgICApIHsKICAgICAgICB2YWwgaGVpZ2h0ID0gcmVhbEhlaWdodCgpCiAgICAgICAgaWYgKGhlaWdodCA+IDAgJiYgaXRlbUhlaWdodHNbcHJlZmVyZW5jZV0gIT0gaGVpZ2h0KSB7CiAgICAgICAgICAgIGl0ZW1IZWlnaHRzW3ByZWZlcmVuY2VdID0gaGVpZ2h0CiAgICAgICAgICAgIHNjaGVkdWxlR3JvdXBSZWZyZXNoKHRoaXMsIHBhcmVudCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2NoZWR1bGVHcm91cFJlZnJlc2goYW5jaG9yOiBWaWV3LCBwYXJlbnQ6IFByZWZlcmVuY2VHcm91cCkgewogICAgICAgIGlmIChwZW5kaW5nR3JvdXBSZWZyZXNoW3BhcmVudF0gPT0gdHJ1ZSkgcmV0dXJuCiAgICAgICAgcGVuZGluZ0dyb3VwUmVmcmVzaFtwYXJlbnRdID0gdHJ1ZQogICAgICAgIGFuY2hvci5wb3N0IHsKICAgICAgICAgICAgcGVuZGluZ0dyb3VwUmVmcmVzaC5yZW1vdmUocGFyZW50KQogICAgICAgICAgICByZWZyZXNoVmlzaWJsZUdyb3VwKHBhcmVudCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVmcmVzaFZpc2libGVHcm91cChwYXJlbnQ6IFByZWZlcmVuY2VHcm91cCkgewogICAgICAgIGZvciAoaSBpbiAwIHVudGlsIHBhcmVudC5wcmVmZXJlbmNlQ291bnQpIHsKICAgICAgICAgICAgdmFsIHByZWZlcmVuY2UgPSBwYXJlbnQuZ2V0UHJlZmVyZW5jZShpKQogICAgICAgICAgICBpZiAoIXByZWZlcmVuY2UuaXNWaXNpYmxlIHx8IHByZWZlcmVuY2UgaXMgQW5kcm9pZFByZWZlcmVuY2VDYXRlZ29yeSkgY29udGludWUKICAgICAgICAgICAgdmFsIHZpZXcgPSBpdGVtVmlld3NbcHJlZmVyZW5jZV0/LmdldCgpID86IGNvbnRpbnVlCiAgICAgICAgICAgIGFwcGx5QmFja2dyb3VuZChwcmVmZXJlbmNlLCB2aWV3LCBwYXJlbnQpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhbmVsSW1hZ2VLZXkocHJlZmVyZW5jZTogQW5kcm9pZFByZWZlcmVuY2UpOiBTdHJpbmcgewogICAgICAgIHZhbCBwYXRoID0gcHJlZmVyZW5jZS5jb250ZXh0LmdldFByZWZTdHJpbmcoCiAgICAgICAgICAgIGlmIChBcHBDb25maWcuaXNOaWdodFRoZW1lKSBQcmVmZXJLZXkucGFuZWxCZ0ltYWdlTiBlbHNlIFByZWZlcktleS5wYW5lbEJnSW1hZ2UKICAgICAgICApLm9yRW1wdHkoKQogICAgICAgIHZhbCBtb2RlID0gcHJlZmVyZW5jZS5jb250ZXh0LmdldFByZWZTdHJpbmcoCiAgICAgICAgICAgIGlmIChBcHBDb25maWcuaXNOaWdodFRoZW1lKSBQcmVmZXJLZXkucGFuZWxCZ1NjYWxlVHlwZU4gZWxzZSBQcmVmZXJLZXkucGFuZWxCZ1NjYWxlVHlwZQogICAgICAgICkub3JFbXB0eSgpCiAgICAgICAgdmFsIGZpbGVLZXkgPSBwYXRoLnRha2VVbmxlc3MgeyBpdC5pc0JsYW5rKCkgfHwgaXQuc3RhcnRzV2l0aCgiaHR0cCIsIGlnbm9yZUNhc2UgPSB0cnVlKSB9CiAgICAgICAgICAgID8ubGV0KDo6RmlsZSkKICAgICAgICAgICAgPy50YWtlSWYgeyBpdC5leGlzdHMoKSB9CiAgICAgICAgICAgID8ubGV0IHsgIiR7aXQuYWJzb2x1dGVQYXRofToke2l0Lmxlbmd0aCgpfToke2l0Lmxhc3RNb2RpZmllZCgpfSIgfQogICAgICAgICAgICA/OiBwYXRoCiAgICAgICAgcmV0dXJuICIkZmlsZUtleXwkbW9kZXwke1VpQ29ybmVyLmxheW91dEFscGhhKCl9IgogICAgfQoKICAgIHByaXZhdGUgZnVuIGJ1aWxkUGFuZWxJbWFnZSgKICAgICAgICBpdGVtVmlldzogVmlldywKICAgICAgICBwcmVmZXJlbmNlOiBBbmRyb2lkUHJlZmVyZW5jZSwKICAgICAgICBwYXJlbnQ6IFByZWZlcmVuY2VHcm91cCwKICAgICAgICByYWRpdXM6IEZsb2F0CiAgICApOiBQYW5lbEltYWdlPyB7CiAgICAgICAgdmFsIHBhdGggPSBwcmVmZXJlbmNlLmNvbnRleHQuZ2V0UHJlZlN0cmluZygKICAgICAgICAgICAgaWYgKEFwcENvbmZpZy5pc05pZ2h0VGhlbWUpIFByZWZlcktleS5wYW5lbEJnSW1hZ2VOIGVsc2UgUHJlZmVyS2V5LnBhbmVsQmdJbWFnZQogICAgICAgICkKICAgICAgICB2YWwgYml0bWFwID0gVWlDb3JuZXIubG9hZFBhbmVsQml0bWFwKHBhdGgpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIG1vZGUgPSBwcmVmZXJlbmNlLmNvbnRleHQuZ2V0UHJlZlN0cmluZygKICAgICAgICAgICAgaWYgKEFwcENvbmZpZy5pc05pZ2h0VGhlbWUpIFByZWZlcktleS5wYW5lbEJnU2NhbGVUeXBlTiBlbHNlIFByZWZlcktleS5wYW5lbEJnU2NhbGVUeXBlCiAgICAgICAgKSA/OiBUaGVtZUNvbmZpZy5QQU5FTF9CR19DUk9QCiAgICAgICAgdmFsIG1lbWJlcnMgPSB2aXNpYmxlR3JvdXBNZW1iZXJzKHBhcmVudCwgcHJlZmVyZW5jZSkKICAgICAgICBpZiAobWVtYmVycy5pc0VtcHR5KCkpIHJldHVybiBudWxsCiAgICAgICAgdmFyIGdyb3VwSGVpZ2h0ID0gMAogICAgICAgIHZhciBvZmZzZXRZID0gMAogICAgICAgIHZhciByZWFjaGVkQ3VycmVudCA9IGZhbHNlCiAgICAgICAgdmFsIGZhbGxiYWNrSGVpZ2h0ID0gaXRlbVZpZXcuZHAoNjApCiAgICAgICAgZm9yIChtZW1iZXIgaW4gbWVtYmVycykgewogICAgICAgICAgICB2YWwgaGVpZ2h0ID0gaXRlbUhlaWdodHNbbWVtYmVyXQogICAgICAgICAgICAgICAgPzogaWYgKG1lbWJlciA9PSBwcmVmZXJlbmNlKSB7CiAgICAgICAgICAgICAgICAgICAgaXRlbVZpZXcucmVhbEhlaWdodCgpLnRha2VJZiB7IGl0ID4gMCB9ID86IHJldHVybiBudWxsCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGZhbGxiYWNrSGVpZ2h0CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChtZW1iZXIgPT0gcHJlZmVyZW5jZSkgewogICAgICAgICAgICAgICAgcmVhY2hlZEN1cnJlbnQgPSB0cnVlCiAgICAgICAgICAgIH0gZWxzZSBpZiAoIXJlYWNoZWRDdXJyZW50KSB7CiAgICAgICAgICAgICAgICBvZmZzZXRZICs9IGhlaWdodAogICAgICAgICAgICB9CiAgICAgICAgICAgIGdyb3VwSGVpZ2h0ICs9IGhlaWdodAogICAgICAgIH0KICAgICAgICBpZiAoZ3JvdXBIZWlnaHQgPD0gMCkgcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gUGFuZWxJbWFnZSgKICAgICAgICAgICAgZHJhd2FibGUgPSBHcm91cFBhbmVsSW1hZ2VEcmF3YWJsZSgKICAgICAgICAgICAgICAgIGJpdG1hcCA9IGJpdG1hcCwKICAgICAgICAgICAgICAgIG1vZGUgPSBtb2RlLAogICAgICAgICAgICAgICAgZ3JvdXBIZWlnaHQgPSBncm91cEhlaWdodCwKICAgICAgICAgICAgICAgIG9mZnNldFkgPSBvZmZzZXRZLAogICAgICAgICAgICAgICAgdG9wUmFkaXVzID0gaWYgKGhhc1Zpc2libGVTaWJsaW5nKHBhcmVudCwgcHJlZmVyZW5jZSwgZm9yd2FyZCA9IGZhbHNlKSkgMGYgZWxzZSByYWRpdXMsCiAgICAgICAgICAgICAgICBib3R0b21SYWRpdXMgPSBpZiAoaGFzVmlzaWJsZVNpYmxpbmcocGFyZW50LCBwcmVmZXJlbmNlLCBmb3J3YXJkID0gdHJ1ZSkpIDBmIGVsc2UgcmFkaXVzCiAgICAgICAgICAgICksCiAgICAgICAgICAgIGdyb3VwSGVpZ2h0ID0gZ3JvdXBIZWlnaHQsCiAgICAgICAgICAgIG9mZnNldFkgPSBvZmZzZXRZCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBQYW5lbEltYWdlKAogICAgICAgIHZhbCBkcmF3YWJsZTogYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5EcmF3YWJsZSwKICAgICAgICB2YWwgZ3JvdXBIZWlnaHQ6IEludCwKICAgICAgICB2YWwgb2Zmc2V0WTogSW50CiAgICApCn0K
+package io.legado.app.lib.prefs
+
+import android.view.View
+import android.view.ViewGroup
+import androidx.preference.PreferenceGroup
+import androidx.preference.PreferenceViewHolder
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.config.ThemeConfig
+import io.legado.app.lib.theme.UiCorner
+import io.legado.app.lib.theme.themeCardColorOrDefault
+import io.legado.app.lib.theme.themeDividerColorOrDefault
+import io.legado.app.utils.getPrefString
+import java.io.File
+import java.lang.ref.WeakReference
+import java.util.WeakHashMap
+import kotlin.math.roundToInt
+import androidx.preference.Preference as AndroidPreference
+import androidx.preference.PreferenceCategory as AndroidPreferenceCategory
+
+object PreferenceItemStyle {
+
+    private val itemHeights = WeakHashMap<AndroidPreference, Int>()
+    private val itemViews = WeakHashMap<AndroidPreference, WeakReference<View>>()
+    private val pendingGroupRefresh = WeakHashMap<PreferenceGroup, Boolean>()
+
+    fun apply(preference: AndroidPreference, holder: PreferenceViewHolder) {
+        val parent = preference.parent ?: return
+        holder.isDividerAllowedAbove = false
+        holder.isDividerAllowedBelow = false
+        itemViews[preference] = WeakReference(holder.itemView)
+        holder.itemView.recordHeightIfReady(preference, parent)
+        applyBackground(preference, holder.itemView, parent)
+        holder.itemView.post {
+            val height = holder.itemView.realHeight()
+            if (height > 0 && itemHeights[preference] != height) {
+                itemHeights[preference] = height
+                scheduleGroupRefresh(holder.itemView, parent)
+            }
+        }
+    }
+
+    private fun applyBackground(
+        preference: AndroidPreference,
+        itemView: View,
+        parent: PreferenceGroup
+    ) {
+        val hasPrev = hasVisibleSibling(parent, preference, forward = false)
+        val hasNext = hasVisibleSibling(parent, preference, forward = true)
+        val itemBaseColor = preference.context.themeCardColorOrDefault()
+        val itemColor = UiCorner.surfaceColor(itemBaseColor)
+        val pressedColor = UiCorner.surfaceColor(itemBaseColor, pressed = true)
+        val dividerColor = preference.context.themeDividerColorOrDefault()
+        val radius = UiCorner.panelRadius(preference.context)
+        val dividerInset = itemView.dp(16).toFloat()
+        val panel = buildPanelImage(itemView, preference, parent, radius)
+        val imageKey = panelImageKey(preference)
+        val groupHeight = panel?.groupHeight ?: 0
+        val offsetY = panel?.offsetY ?: 0
+        val borderColor = UiCorner.panelBorderColor(preference.context)
+        val borderWidth = itemView.dp(1).toFloat()
+        val current = itemView.background as? PreferenceGroupBackgroundDrawable
+        if (current == null || !current.hasSameConfig(
+                normalColor = itemColor,
+                pressedColor = pressedColor,
+                dividerColor = dividerColor,
+                radius = radius,
+                hasPrev = hasPrev,
+                hasNext = hasNext,
+                dividerInset = dividerInset,
+                panelImageKey = imageKey,
+                groupHeight = groupHeight,
+                offsetY = offsetY,
+                borderColor = borderColor,
+                borderWidth = borderWidth
+            )
+        ) {
+            itemView.background = PreferenceGroupBackgroundDrawable(
+                normalColor = itemColor,
+                pressedColor = pressedColor,
+                dividerColor = dividerColor,
+                radius = radius,
+                hasPrev = hasPrev,
+                hasNext = hasNext,
+                dividerInset = dividerInset,
+                panelImage = panel?.drawable,
+                panelImageKey = imageKey,
+                groupHeight = groupHeight,
+                offsetY = offsetY,
+                borderColor = borderColor,
+                borderWidth = borderWidth
+            )
+        }
+        itemView.updateGroupMargins(!hasPrev, !hasNext, parent)
+    }
+
+    private fun hasVisibleSibling(
+        parent: PreferenceGroup,
+        preference: AndroidPreference,
+        forward: Boolean
+    ): Boolean {
+        val index = parent.indexOf(preference)
+        if (index == -1) return false
+        val range = if (forward) {
+            (index + 1) until parent.preferenceCount
+        } else {
+            (index - 1) downTo 0
+        }
+        for (i in range) {
+            val sibling = parent.getPreference(i)
+            if (!sibling.isVisible) continue
+            if (sibling is AndroidPreferenceCategory) return false
+            return true
+        }
+        return false
+    }
+
+    private fun PreferenceGroup.indexOf(preference: AndroidPreference): Int {
+        for (i in 0 until preferenceCount) {
+            if (getPreference(i) == preference) return i
+        }
+        return -1
+    }
+
+    private fun visibleGroupMembers(
+        parent: PreferenceGroup,
+        preference: AndroidPreference
+    ): List<AndroidPreference> {
+        val index = parent.indexOf(preference)
+        if (index == -1) return emptyList()
+        var start = index
+        while (start > 0) {
+            val prev = parent.getPreference(start - 1)
+            if (prev.isVisible && prev is AndroidPreferenceCategory) break
+            start--
+        }
+        var end = index
+        while (end + 1 < parent.preferenceCount) {
+            val next = parent.getPreference(end + 1)
+            if (next.isVisible && next is AndroidPreferenceCategory) break
+            end++
+        }
+        val result = ArrayList<AndroidPreference>()
+        for (i in start..end) {
+            val sibling = parent.getPreference(i)
+            if (sibling.isVisible && sibling !is AndroidPreferenceCategory) {
+                result.add(sibling)
+            }
+        }
+        return result
+    }
+
+    private fun View.updateGroupMargins(
+        isFirst: Boolean,
+        isLast: Boolean,
+        parent: PreferenceGroup
+    ) {
+        val lp = layoutParams as? ViewGroup.MarginLayoutParams ?: return
+        val horizontal = dp(12)
+        val edge = if (parent is AndroidPreferenceCategory) 0 else dp(8)
+        val top = if (isFirst) edge else 0
+        val bottom = if (isLast) dp(8) else 0
+        if (
+            lp.leftMargin != horizontal ||
+            lp.rightMargin != horizontal ||
+            lp.topMargin != top ||
+            lp.bottomMargin != bottom
+        ) {
+            lp.setMargins(horizontal, top, horizontal, bottom)
+            layoutParams = lp
+        }
+    }
+
+    private fun View.dp(value: Int): Int {
+        return (resources.displayMetrics.density * value).roundToInt()
+    }
+
+    private fun View.realHeight(): Int {
+        return height.coerceAtLeast(measuredHeight)
+    }
+
+    private fun View.recordHeightIfReady(
+        preference: AndroidPreference,
+        parent: PreferenceGroup
+    ) {
+        val height = realHeight()
+        if (height > 0 && itemHeights[preference] != height) {
+            itemHeights[preference] = height
+            scheduleGroupRefresh(this, parent)
+        }
+    }
+
+    private fun scheduleGroupRefresh(anchor: View, parent: PreferenceGroup) {
+        if (pendingGroupRefresh[parent] == true) return
+        pendingGroupRefresh[parent] = true
+        anchor.post {
+            pendingGroupRefresh.remove(parent)
+            refreshVisibleGroup(parent)
+        }
+    }
+
+    private fun refreshVisibleGroup(parent: PreferenceGroup) {
+        for (i in 0 until parent.preferenceCount) {
+            val preference = parent.getPreference(i)
+            if (!preference.isVisible || preference is AndroidPreferenceCategory) continue
+            val view = itemViews[preference]?.get() ?: continue
+            applyBackground(preference, view, parent)
+        }
+    }
+
+    private fun panelImageKey(preference: AndroidPreference): String {
+        val path = preference.context.getPrefString(
+            if (AppConfig.isNightTheme) PreferKey.panelBgImageN else PreferKey.panelBgImage
+        ).orEmpty()
+        val mode = preference.context.getPrefString(
+            if (AppConfig.isNightTheme) PreferKey.panelBgScaleTypeN else PreferKey.panelBgScaleType
+        ).orEmpty()
+        val fileKey = path.takeUnless { it.isBlank() || it.startsWith("http", ignoreCase = true) }
+            ?.let(::File)
+            ?.takeIf { it.exists() }
+            ?.let { "${it.absolutePath}:${it.length()}:${it.lastModified()}" }
+            ?: path
+        return "$fileKey|$mode|${UiCorner.layoutAlpha()}"
+    }
+
+    private fun buildPanelImage(
+        itemView: View,
+        preference: AndroidPreference,
+        parent: PreferenceGroup,
+        radius: Float
+    ): PanelImage? {
+        val path = preference.context.getPrefString(
+            if (AppConfig.isNightTheme) PreferKey.panelBgImageN else PreferKey.panelBgImage
+        )
+        val bitmap = UiCorner.loadPanelBitmap(path) ?: return null
+        val mode = preference.context.getPrefString(
+            if (AppConfig.isNightTheme) PreferKey.panelBgScaleTypeN else PreferKey.panelBgScaleType
+        ) ?: ThemeConfig.PANEL_BG_CROP
+        val members = visibleGroupMembers(parent, preference)
+        if (members.isEmpty()) return null
+        var groupHeight = 0
+        var offsetY = 0
+        var reachedCurrent = false
+        val fallbackHeight = itemView.dp(60)
+        for (member in members) {
+            val height = itemHeights[member]
+                ?: if (member == preference) {
+                    itemView.realHeight().takeIf { it > 0 } ?: return null
+                } else {
+                    fallbackHeight
+                }
+            if (member == preference) {
+                reachedCurrent = true
+            } else if (!reachedCurrent) {
+                offsetY += height
+            }
+            groupHeight += height
+        }
+        if (groupHeight <= 0) return null
+        return PanelImage(
+            drawable = GroupPanelImageDrawable(
+                bitmap = bitmap,
+                mode = mode,
+                groupHeight = groupHeight,
+                offsetY = offsetY,
+                topRadius = if (hasVisibleSibling(parent, preference, forward = false)) 0f else radius,
+                bottomRadius = if (hasVisibleSibling(parent, preference, forward = true)) 0f else radius
+            ),
+            groupHeight = groupHeight,
+            offsetY = offsetY
+        )
+    }
+
+    private data class PanelImage(
+        val drawable: android.graphics.drawable.Drawable,
+        val groupHeight: Int,
+        val offsetY: Int
+    )
+}

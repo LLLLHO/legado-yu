@@ -1,1 +1,81 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuRXZlbnRCdXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuUHJlZmVyS2V5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZTdHJpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZkJvb2xlYW4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucG9zdEV2ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnB1dFByZWZCb29sZWFuCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnB1dFByZWZTdHJpbmcKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAoKb2JqZWN0IE1haW5MYXlvdXRQcmVzZXRDb25maWcgewoKICAgIGNvbnN0IHZhbCBQUkVTRVRfREVGQVVMVCA9ICJkZWZhdWx0IgogICAgY29uc3QgdmFsIFBSRVNFVF9SRUdVTEFSID0gInJlZ3VsYXIiCiAgICBjb25zdCB2YWwgUFJFU0VUX1NJREVCQVIgPSAic2lkZWJhciIKCiAgICBwcml2YXRlIHZhbCB2YWxpZFByZXNldHMgPSBzZXRPZihQUkVTRVRfREVGQVVMVCwgUFJFU0VUX1JFR1VMQVIsIFBSRVNFVF9TSURFQkFSKQoKICAgIGZ1biBjdXJyZW50UHJlc2V0KCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIGFwcEN0eC5nZXRQcmVmU3RyaW5nKFByZWZlcktleS5tYWluTGF5b3V0UHJlc2V0LCBQUkVTRVRfREVGQVVMVCkKICAgICAgICAgICAgPy50YWtlSWYgeyBpdCBpbiB2YWxpZFByZXNldHMgfQogICAgICAgICAgICA/OiBQUkVTRVRfREVGQVVMVAogICAgfQoKICAgIGZ1biBkZWZhdWx0Qm90dG9tTGF5b3V0TW9kZSgpOiBTdHJpbmcgewogICAgICAgIHJldHVybiB3aGVuIChjdXJyZW50UHJlc2V0KCkpIHsKICAgICAgICAgICAgUFJFU0VUX1JFR1VMQVIgLT4gInN0YW5kYXJkIgogICAgICAgICAgICBQUkVTRVRfU0lERUJBUiAtPiAic2lkZWJhciIKICAgICAgICAgICAgZWxzZSAtPiAiZmxvYXRpbmciCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkZWZhdWx0VG9wQmFyU3R5bGUoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LmRlZmF1bHRUb3BCYXJTdHlsZSwgVG9wQmFyQ29uZmlnLlNUWUxFX0RFRkFVTFQpCiAgICAgICAgICAgID8udGFrZUlmIHsgaXQgaW4gc2V0T2YoVG9wQmFyQ29uZmlnLlNUWUxFX0RFRkFVTFQsIFRvcEJhckNvbmZpZy5TVFlMRV9SRUdVTEFSKSB9CiAgICAgICAgICAgID86IHdoZW4gKGN1cnJlbnRQcmVzZXQoKSkgewogICAgICAgICAgICAgICAgUFJFU0VUX1JFR1VMQVIgLT4gVG9wQmFyQ29uZmlnLlNUWUxFX1JFR1VMQVIKICAgICAgICAgICAgICAgIGVsc2UgLT4gVG9wQmFyQ29uZmlnLlNUWUxFX0RFRkFVTFQKICAgICAgICAgICAgfQogICAgfQoKICAgIGZ1biBkZWZhdWx0VG9wQmFyU2hvd1NlYXJjaCgpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gYXBwQ3R4LmdldFByZWZCb29sZWFuKFByZWZlcktleS5kZWZhdWx0VG9wQmFyU2hvd1NlYXJjaCwgZmFsc2UpCiAgICB9CgogICAgZnVuIGZsb2F0aW5nQm90dG9tQmFySGlkZVNlYXJjaCgpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gYXBwQ3R4LmdldFByZWZCb29sZWFuKFByZWZlcktleS5mbG9hdGluZ0JvdHRvbUJhckhpZGVTZWFyY2gsIGZhbHNlKQogICAgfQoKICAgIGZ1biBhcHBseShjb250ZXh0OiBDb250ZXh0LCBwcmVzZXQ6IFN0cmluZywgbm90aWZ5OiBCb29sZWFuID0gdHJ1ZSkgewogICAgICAgIHZhbCBuZXh0UHJlc2V0ID0gcHJlc2V0LnRha2VJZiB7IGl0IGluIHZhbGlkUHJlc2V0cyB9ID86IFBSRVNFVF9ERUZBVUxUCiAgICAgICAgdmFsIHRvcEJhclN0eWxlID0gd2hlbiAobmV4dFByZXNldCkgewogICAgICAgICAgICBQUkVTRVRfUkVHVUxBUiAtPiBUb3BCYXJDb25maWcuU1RZTEVfUkVHVUxBUgogICAgICAgICAgICBlbHNlIC0+IFRvcEJhckNvbmZpZy5TVFlMRV9ERUZBVUxUCiAgICAgICAgfQogICAgICAgIHZhbCBib3R0b21MYXlvdXRNb2RlID0gd2hlbiAobmV4dFByZXNldCkgewogICAgICAgICAgICBQUkVTRVRfUkVHVUxBUiAtPiAic3RhbmRhcmQiCiAgICAgICAgICAgIFBSRVNFVF9TSURFQkFSIC0+ICJzaWRlYmFyIgogICAgICAgICAgICBlbHNlIC0+ICJmbG9hdGluZyIKICAgICAgICB9CiAgICAgICAgY29udGV4dC5wdXRQcmVmU3RyaW5nKFByZWZlcktleS5tYWluTGF5b3V0UHJlc2V0LCBuZXh0UHJlc2V0KQogICAgICAgIGNvbnRleHQucHV0UHJlZlN0cmluZyhQcmVmZXJLZXkuZGVmYXVsdFRvcEJhclN0eWxlLCB0b3BCYXJTdHlsZSkKICAgICAgICBjb250ZXh0LnB1dFByZWZTdHJpbmcoUHJlZmVyS2V5Lm5hdmlnYXRpb25CYXJQYWNrYWdlRGF5LCBOYXZpZ2F0aW9uQmFySWNvbkNvbmZpZy5ERUZBVUxUX0RJUl9OQU1FKQogICAgICAgIGNvbnRleHQucHV0UHJlZlN0cmluZyhQcmVmZXJLZXkubmF2aWdhdGlvbkJhclBhY2thZ2VOaWdodCwgTmF2aWdhdGlvbkJhckljb25Db25maWcuREVGQVVMVF9ESVJfTkFNRSkKICAgICAgICBjb250ZXh0LnB1dFByZWZTdHJpbmcoUHJlZmVyS2V5LnRvcEJhclBhY2thZ2VEYXksIFRvcEJhckNvbmZpZy5ERUZBVUxUX0RJUl9OQU1FKQogICAgICAgIGNvbnRleHQucHV0UHJlZlN0cmluZyhQcmVmZXJLZXkudG9wQmFyUGFja2FnZU5pZ2h0LCBUb3BCYXJDb25maWcuREVGQVVMVF9ESVJfTkFNRSkKICAgICAgICBjb250ZXh0LnB1dFByZWZCb29sZWFuKFByZWZlcktleS5kZWZhdWx0VG9wQmFyU2hvd1NlYXJjaCwgZmFsc2UpCiAgICAgICAgY29udGV4dC5wdXRQcmVmQm9vbGVhbihQcmVmZXJLZXkuZmxvYXRpbmdCb3R0b21CYXJIaWRlU2VhcmNoLCBmYWxzZSkKICAgICAgICBBcHBDb25maWcuYm90dG9tQmFyTGF5b3V0TW9kZSA9IGJvdHRvbUxheW91dE1vZGUKICAgICAgICBBcHBDb25maWcuYm90dG9tQmFyU2lkZWJhckdyYXZpdHkgPSAic3RhcnQiCiAgICAgICAgQXBwQ29uZmlnLmJvdHRvbUJhckVmZmVjdE1vZGUgPSBpZiAoYm90dG9tTGF5b3V0TW9kZSA9PSAic3RhbmRhcmQiKSAic29saWQiIGVsc2UgImdsYXNzIgogICAgICAgIGlmIChib3R0b21MYXlvdXRNb2RlID09ICJzaWRlYmFyIikgewogICAgICAgICAgICBjb250ZXh0LnB1dFByZWZCb29sZWFuKFByZWZlcktleS5tZXJnZURpc2NvdmVyeVJzcywgZmFsc2UpCiAgICAgICAgfQogICAgICAgIGlmIChub3RpZnkpIHsKICAgICAgICAgICAgcG9zdEV2ZW50KEV2ZW50QnVzLk5PVElGWV9NQUlOLCB0cnVlKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.help.config
+
+import android.content.Context
+import io.legado.app.constant.EventBus
+import io.legado.app.constant.PreferKey
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.getPrefBoolean
+import io.legado.app.utils.postEvent
+import io.legado.app.utils.putPrefBoolean
+import io.legado.app.utils.putPrefString
+import splitties.init.appCtx
+
+object MainLayoutPresetConfig {
+
+    const val PRESET_DEFAULT = "default"
+    const val PRESET_REGULAR = "regular"
+    const val PRESET_SIDEBAR = "sidebar"
+
+    private val validPresets = setOf(PRESET_DEFAULT, PRESET_REGULAR, PRESET_SIDEBAR)
+
+    fun currentPreset(): String {
+        return appCtx.getPrefString(PreferKey.mainLayoutPreset, PRESET_DEFAULT)
+            ?.takeIf { it in validPresets }
+            ?: PRESET_DEFAULT
+    }
+
+    fun defaultBottomLayoutMode(): String {
+        return when (currentPreset()) {
+            PRESET_REGULAR -> "standard"
+            PRESET_SIDEBAR -> "sidebar"
+            else -> "floating"
+        }
+    }
+
+    fun defaultTopBarStyle(): String {
+        return appCtx.getPrefString(PreferKey.defaultTopBarStyle, TopBarConfig.STYLE_DEFAULT)
+            ?.takeIf { it in setOf(TopBarConfig.STYLE_DEFAULT, TopBarConfig.STYLE_REGULAR) }
+            ?: when (currentPreset()) {
+                PRESET_REGULAR -> TopBarConfig.STYLE_REGULAR
+                else -> TopBarConfig.STYLE_DEFAULT
+            }
+    }
+
+    fun defaultTopBarShowSearch(): Boolean {
+        return appCtx.getPrefBoolean(PreferKey.defaultTopBarShowSearch, false)
+    }
+
+    fun floatingBottomBarHideSearch(): Boolean {
+        return appCtx.getPrefBoolean(PreferKey.floatingBottomBarHideSearch, false)
+    }
+
+    fun apply(context: Context, preset: String, notify: Boolean = true) {
+        val nextPreset = preset.takeIf { it in validPresets } ?: PRESET_DEFAULT
+        val topBarStyle = when (nextPreset) {
+            PRESET_REGULAR -> TopBarConfig.STYLE_REGULAR
+            else -> TopBarConfig.STYLE_DEFAULT
+        }
+        val bottomLayoutMode = when (nextPreset) {
+            PRESET_REGULAR -> "standard"
+            PRESET_SIDEBAR -> "sidebar"
+            else -> "floating"
+        }
+        context.putPrefString(PreferKey.mainLayoutPreset, nextPreset)
+        context.putPrefString(PreferKey.defaultTopBarStyle, topBarStyle)
+        context.putPrefString(PreferKey.navigationBarPackageDay, NavigationBarIconConfig.DEFAULT_DIR_NAME)
+        context.putPrefString(PreferKey.navigationBarPackageNight, NavigationBarIconConfig.DEFAULT_DIR_NAME)
+        context.putPrefString(PreferKey.topBarPackageDay, TopBarConfig.DEFAULT_DIR_NAME)
+        context.putPrefString(PreferKey.topBarPackageNight, TopBarConfig.DEFAULT_DIR_NAME)
+        context.putPrefBoolean(PreferKey.defaultTopBarShowSearch, false)
+        context.putPrefBoolean(PreferKey.floatingBottomBarHideSearch, false)
+        AppConfig.bottomBarLayoutMode = bottomLayoutMode
+        AppConfig.bottomBarSidebarGravity = "start"
+        AppConfig.bottomBarEffectMode = if (bottomLayoutMode == "standard") "solid" else "glass"
+        if (bottomLayoutMode == "sidebar") {
+            context.putPrefBoolean(PreferKey.mergeDiscoveryRss, false)
+        }
+        if (notify) {
+            postEvent(EventBus.NOTIFY_MAIN, true)
+        }
+    }
+}

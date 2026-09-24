@@ -1,1 +1,72 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wZXJtaXNzaW9uCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5TdHJpbmdSZXMKCkBTdXBwcmVzcygidW51c2VkIikKY2xhc3MgUGVybWlzc2lvbnNDb21wYXQgcHJpdmF0ZSBjb25zdHJ1Y3RvcigpIHsKCiAgICBwcml2YXRlIHZhciByZXF1ZXN0OiBSZXF1ZXN0PyA9IG51bGwKCiAgICBmdW4gcmVxdWVzdCgpIHsKICAgICAgICBSZXF1ZXN0TWFuYWdlci5wdXNoUmVxdWVzdChyZXF1ZXN0KQogICAgfQoKICAgIGNsYXNzIEJ1aWxkZXIgewogICAgICAgIHByaXZhdGUgdmFsIHJlcXVlc3Q6IFJlcXVlc3QgPSBSZXF1ZXN0KCkKCiAgICAgICAgZnVuIGFkZFBlcm1pc3Npb25zKHZhcmFyZyBwZXJtaXNzaW9uczogU3RyaW5nKTogQnVpbGRlciB7CiAgICAgICAgICAgIHJlcXVlc3QuYWRkUGVybWlzc2lvbnMoKnBlcm1pc3Npb25zKQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIG9uR3JhbnRlZChjYWxsYmFjazogKCkgLT4gVW5pdCk6IEJ1aWxkZXIgewogICAgICAgICAgICByZXF1ZXN0LnNldE9uR3JhbnRlZENhbGxiYWNrKG9iamVjdCA6IE9uUGVybWlzc2lvbnNHcmFudGVkQ2FsbGJhY2sgewogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUGVybWlzc2lvbnNHcmFudGVkKCkgewogICAgICAgICAgICAgICAgICAgIGNhbGxiYWNrKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSkKICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICB9CgogICAgICAgIGZ1biBvbkRlbmllZChjYWxsYmFjazogKGRlbmllZFBlcm1pc3Npb25zOiBBcnJheTxTdHJpbmc+KSAtPiBVbml0KTogQnVpbGRlciB7CiAgICAgICAgICAgIHJlcXVlc3Quc2V0T25EZW5pZWRDYWxsYmFjayhvYmplY3QgOiBPblBlcm1pc3Npb25zRGVuaWVkQ2FsbGJhY2sgewogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uUGVybWlzc2lvbnNEZW5pZWQoZGVuaWVkUGVybWlzc2lvbnM6IEFycmF5PFN0cmluZz4pIHsKICAgICAgICAgICAgICAgICAgICBjYWxsYmFjayhkZW5pZWRQZXJtaXNzaW9ucykKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSkKICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICB9CgogICAgICAgIGZ1biBvbkVycm9yKGNhbGxiYWNrOiAoZTogRXhjZXB0aW9uKSAtPiBVbml0KTogQnVpbGRlciB7CiAgICAgICAgICAgIHJlcXVlc3Quc2V0T25FcnJvckNhbGxCYWNrKG9iamVjdCA6IE9uRXJyb3JDYWxsYmFja3sKICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkVycm9yKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIGNhbGxiYWNrKGUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0pCiAgICAgICAgICAgIHJldHVybiB0aGlzCiAgICAgICAgfQoKICAgICAgICBmdW4gcmF0aW9uYWxlKHJhdGlvbmFsZTogQ2hhclNlcXVlbmNlKTogQnVpbGRlciB7CiAgICAgICAgICAgIHJlcXVlc3Quc2V0UmF0aW9uYWxlKHJhdGlvbmFsZSkKICAgICAgICAgICAgcmV0dXJuIHRoaXMKICAgICAgICB9CgogICAgICAgIGZ1biByYXRpb25hbGUoQFN0cmluZ1JlcyByZXNJZDogSW50KTogQnVpbGRlciB7CiAgICAgICAgICAgIHJlcXVlc3Quc2V0UmF0aW9uYWxlKHJlc0lkKQogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KCiAgICAgICAgZnVuIGJ1aWxkKCk6IFBlcm1pc3Npb25zQ29tcGF0IHsKICAgICAgICAgICAgdmFsIGNvbXBhdCA9IFBlcm1pc3Npb25zQ29tcGF0KCkKICAgICAgICAgICAgY29tcGF0LnJlcXVlc3QgPSByZXF1ZXN0CiAgICAgICAgICAgIHJldHVybiBjb21wYXQKICAgICAgICB9CgogICAgICAgIGZ1biByZXF1ZXN0KCk6IFBlcm1pc3Npb25zQ29tcGF0IHsKICAgICAgICAgICAgdmFsIGNvbXBhdCA9IGJ1aWxkKCkKICAgICAgICAgICAgY29tcGF0LnJlcXVlc3QoKQogICAgICAgICAgICByZXR1cm4gY29tcGF0CiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.lib.permission
+
+import androidx.annotation.StringRes
+
+@Suppress("unused")
+class PermissionsCompat private constructor() {
+
+    private var request: Request? = null
+
+    fun request() {
+        RequestManager.pushRequest(request)
+    }
+
+    class Builder {
+        private val request: Request = Request()
+
+        fun addPermissions(vararg permissions: String): Builder {
+            request.addPermissions(*permissions)
+            return this
+        }
+
+        fun onGranted(callback: () -> Unit): Builder {
+            request.setOnGrantedCallback(object : OnPermissionsGrantedCallback {
+                override fun onPermissionsGranted() {
+                    callback()
+                }
+            })
+            return this
+        }
+
+        fun onDenied(callback: (deniedPermissions: Array<String>) -> Unit): Builder {
+            request.setOnDeniedCallback(object : OnPermissionsDeniedCallback {
+                override fun onPermissionsDenied(deniedPermissions: Array<String>) {
+                    callback(deniedPermissions)
+                }
+            })
+            return this
+        }
+
+        fun onError(callback: (e: Exception) -> Unit): Builder {
+            request.setOnErrorCallBack(object : OnErrorCallback{
+                override fun onError(e: Exception) {
+                    callback(e)
+                }
+            })
+            return this
+        }
+
+        fun rationale(rationale: CharSequence): Builder {
+            request.setRationale(rationale)
+            return this
+        }
+
+        fun rationale(@StringRes resId: Int): Builder {
+            request.setRationale(resId)
+            return this
+        }
+
+        fun build(): PermissionsCompat {
+            val compat = PermissionsCompat()
+            compat.request = request
+            return compat
+        }
+
+        fun request(): PermissionsCompat {
+            val compat = build()
+            compat.request()
+            return compat
+        }
+    }
+
+}

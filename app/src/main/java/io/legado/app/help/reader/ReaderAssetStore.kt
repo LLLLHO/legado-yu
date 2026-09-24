@@ -1,1 +1,202 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyCgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkdzb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXRvbWljVGV4dEZpbGVTdG9yZQppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLkZpbGVPdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuc2VjdXJpdHkuTWVzc2FnZURpZ2VzdAppbXBvcnQgamF2YS51dGlsLlVVSUQKCmNsYXNzIFJlYWRlckFzc2V0U3RvcmUodmFsIGRpcmVjdG9yeTogRmlsZSkgewogICAgcHJpdmF0ZSB2YWwgZ3NvbiA9IEdzb24oKQogICAgcHJpdmF0ZSB2YWwgaW5kZXggZ2V0KCkgPSBGaWxlKGRpcmVjdG9yeSwgImxpYnJhcnkuanNvbiIpCiAgICBwcml2YXRlIHZhbCBhdG9taWMgYnkgbGF6eSB7IEF0b21pY1RleHRGaWxlU3RvcmUoaW5kZXgpIH0KICAgIHByaXZhdGUgdmFyIGNhY2hlZDogUmVhZGVyQXNzZXRMaWJyYXJ5PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGdlbmVyYXRpb24gPSAwTAoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBsaWJyYXJ5KCk6IFJlYWRlckFzc2V0TGlicmFyeSB7CiAgICAgICAgY2FjaGVkPy5sZXQgeyByZXR1cm4gaXQgfQogICAgICAgIGF0b21pYy5yZWNvdmVySW50ZXJydXB0ZWRDb21taXQoKQogICAgICAgIHZhbCByZXN1bHQgPSBpZiAoaW5kZXguaXNGaWxlKSB7CiAgICAgICAgICAgIHJlcXVpcmUoaW5kZXgubGVuZ3RoKCkgPD0gNEwgKiAxMDI0ICogMTAyNCkgeyAi57Sg5p2Q55uu5b2V6L+H5aSnIiB9CiAgICAgICAgICAgIHJlcXVpcmVOb3ROdWxsKGdzb24uZnJvbUpzb24oaW5kZXgucmVhZFRleHQoQ2hhcnNldHMuVVRGXzgpLCBSZWFkZXJBc3NldExpYnJhcnk6OmNsYXNzLmphdmEpKSB7ICLntKDmnZDnm67lvZXkuLrnqboiIH0KICAgICAgICB9IGVsc2UgUmVhZGVyQXNzZXRMaWJyYXJ5KCkKICAgICAgICB2YWxpZGF0ZShyZXN1bHQpCiAgICAgICAgY2FjaGVkID0gcmVzdWx0CiAgICAgICAgcmV0dXJuIHJlc3VsdAogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biByZXZpc2lvbigpOiBTdHJpbmcgPSAiJHtpbmRleC5sYXN0TW9kaWZpZWQoKX06JGdlbmVyYXRpb24iCgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGludmFsaWRhdGUoKSB7IGNhY2hlZCA9IG51bGw7IGdlbmVyYXRpb24rKyB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGZpbmQoaWQ6IFN0cmluZyk6IFJlYWRlckFzc2V0PyA9IGxpYnJhcnkoKS5hc3NldHMuZmluZCB7IGl0LmlkID09IGlkIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gZmlsZShpZDogU3RyaW5nKTogRmlsZT8gewogICAgICAgIGlmICghUmVhZGVyQXNzZXRSZWZlcmVuY2VzLnZhbGlkSWQoaWQpKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBhc3NldCA9IGZpbmQoaWQpID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIEZpbGUoRmlsZShkaXJlY3RvcnksICJmaWxlcyIpLCBpZCkudGFrZUlmIHsgaXQuaXNGaWxlICYmIGl0Lmxlbmd0aCgpID09IGFzc2V0LnNpemUgfQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBpbXBvcnQoaW5wdXQ6IElucHV0U3RyZWFtLCBuYW1lOiBTdHJpbmcsIGV4cGVjdGVkSWQ6IFN0cmluZz8gPSBudWxsKTogUmVhZGVyQXNzZXQgewogICAgICAgIHZhbCBmaWxlcyA9IEZpbGUoZGlyZWN0b3J5LCAiZmlsZXMiKS5hcHBseSB7IGNoZWNrKGlzRGlyZWN0b3J5IHx8IG1rZGlycygpKSB7ICLml6Dms5XliJvlu7rntKDmnZDmlofku7blpLkiIH0gfQogICAgICAgIHZhbCB0ZW1wID0gRmlsZS5jcmVhdGVUZW1wRmlsZSgiYXNzZXQtIiwgIi50bXAiLCBmaWxlcykKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgZGlnZXN0ID0gTWVzc2FnZURpZ2VzdC5nZXRJbnN0YW5jZSgiU0hBLTI1NiIpCiAgICAgICAgICAgIHZhciBzaXplID0gMEwKICAgICAgICAgICAgaW5wdXQudXNlIHsgc291cmNlIC0+IEZpbGVPdXRwdXRTdHJlYW0odGVtcCkudXNlIHsgb3V0cHV0IC0+CiAgICAgICAgICAgICAgICB2YWwgYnVmZmVyID0gQnl0ZUFycmF5KDgxOTIpCiAgICAgICAgICAgICAgICB3aGlsZSAodHJ1ZSkgewogICAgICAgICAgICAgICAgICAgIHZhbCBjb3VudCA9IHNvdXJjZS5yZWFkKGJ1ZmZlcikKICAgICAgICAgICAgICAgICAgICBpZiAoY291bnQgPCAwKSBicmVhawogICAgICAgICAgICAgICAgICAgIGlmIChjb3VudCA9PSAwKSBjb250aW51ZQogICAgICAgICAgICAgICAgICAgIHNpemUgKz0gY291bnQKICAgICAgICAgICAgICAgICAgICByZXF1aXJlKHNpemUgPD0gUmVhZGVyQXNzZXRGb3JtYXQuTUFYX0ZJTEVfQllURVMpIHsgIuWNleS4que0oOadkOS4jeiDvei2hei/hyA2NCBNaUIiIH0KICAgICAgICAgICAgICAgICAgICBkaWdlc3QudXBkYXRlKGJ1ZmZlciwgMCwgY291bnQpOyBvdXRwdXQud3JpdGUoYnVmZmVyLCAwLCBjb3VudCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIG91dHB1dC5mZC5zeW5jKCkKICAgICAgICAgICAgfSB9CiAgICAgICAgICAgIHZhbCBpZCA9IGRpZ2VzdC5kaWdlc3QoKS5qb2luVG9TdHJpbmcoIiIpIHsgIiUwMngiLmZvcm1hdChpdC50b0ludCgpIGFuZCAyNTUpIH0KICAgICAgICAgICAgcmVxdWlyZShleHBlY3RlZElkID09IG51bGwgfHwgZXhwZWN0ZWRJZCA9PSBpZCkgeyAi57Sg5p2Q5qCh6aqM5aSx6LSlIiB9CiAgICAgICAgICAgIHZhbCBmb3JtYXQgPSBSZWFkZXJBc3NldEZvcm1hdC5pbnNwZWN0KHRlbXAucmVhZEJ5dGVzKCkpCiAgICAgICAgICAgIHZhbCBvcmlnaW5hbCA9IGxpYnJhcnkoKQogICAgICAgICAgICB2YWwgZXhpc3RpbmcgPSBvcmlnaW5hbC5hc3NldHMuZmluZCB7IGl0LmlkID09IGlkIH0KICAgICAgICAgICAgdmFsIGFzc2V0ID0gZXhpc3RpbmcgPzogUmVhZGVyQXNzZXQoaWQsIGNsZWFuTmFtZShuYW1lKSwgZm9ybWF0LmtpbmQsIGZvcm1hdC5taW1lLCBmb3JtYXQuZXh0ZW5zaW9uLAogICAgICAgICAgICAgICAgc2l6ZSwgZm9ybWF0LndpZHRoLCBmb3JtYXQuaGVpZ2h0KQogICAgICAgICAgICBpZiAoZXhpc3RpbmcgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgcmVxdWlyZShvcmlnaW5hbC5hc3NldHMuc2l6ZSA8IDIwNDgpIHsgIue0oOadkOaVsOmHj+i+vuWIsOS4iumZkO+8jOivt+WFiOaVtOeQhue0oOadkCIgfQogICAgICAgICAgICAgICAgcmVxdWlyZShvcmlnaW5hbC5hc3NldHMuc3VtT2YgeyBpdC5zaXplIH0gKyBzaXplIDw9IDUxMkwgKiAxMDI0ICogMTAyNCkgeyAi57Sg5p2Q5bqT6LaF6L+HIDUxMiBNaULvvIzor7flhYjmlbTnkIbntKDmnZAiIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgdGFyZ2V0ID0gRmlsZShmaWxlcywgaWQpCiAgICAgICAgICAgIGlmICghdGFyZ2V0LmlzRmlsZSB8fCB0YXJnZXQubGVuZ3RoKCkgIT0gc2l6ZSB8fCBzaGEyNTYodGFyZ2V0LnJlYWRCeXRlcygpKSAhPSBpZCkgewogICAgICAgICAgICAgICAgY2hlY2soIXRhcmdldC5leGlzdHMoKSB8fCB0YXJnZXQuZGVsZXRlKCkpIHsgIuaXoOazleS/ruWkjee0oOadkOaWh+S7tiIgfQogICAgICAgICAgICAgICAgY2hlY2sodGVtcC5yZW5hbWVUbyh0YXJnZXQpKSB7ICLml6Dms5Xkv53lrZjntKDmnZDmlofku7YiIH0KICAgICAgICAgICAgICAgIGdlbmVyYXRpb24rKwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChleGlzdGluZyA9PSBudWxsKSBzYXZlKG9yaWdpbmFsLmNvcHkoYXNzZXRzID0gb3JpZ2luYWwuYXNzZXRzICsgYXNzZXQpKQogICAgICAgICAgICByZXR1cm4gYXNzZXQKICAgICAgICB9IGZpbmFsbHkgeyB0ZW1wLmRlbGV0ZSgpIH0KICAgIH0KCiAgICAvKiogVmFsaWRhdGUgdGhlIHdob2xlIGJhdGNoIGFuZCBpdHMgY2FwYWNpdHkgYmVmb3JlIGltcG9ydGluZyBhbnkgbWVtYmVyLiAqLwogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGltcG9ydEFsbChwYXlsb2FkczogTGlzdDxSZWFkZXJBc3NldFBheWxvYWQ+KTogTGlzdDxSZWFkZXJBc3NldD4gewogICAgICAgIHZhbCB1bmlxdWUgPSBwYXlsb2Fkcy5kaXN0aW5jdEJ5IHsgaXQuaWQgfQogICAgICAgIHVuaXF1ZS5mb3JFYWNoIHsgaXQudmFsaWRhdGUoKSB9CiAgICAgICAgdmFsIG9yaWdpbmFsID0gbGlicmFyeSgpCiAgICAgICAgdmFsIGFkZGVkID0gdW5pcXVlLmZpbHRlciB7IGluY29taW5nIC0+IG9yaWdpbmFsLmFzc2V0cy5ub25lIHsgaXQuaWQgPT0gaW5jb21pbmcuaWQgfSB9CiAgICAgICAgcmVxdWlyZShvcmlnaW5hbC5hc3NldHMuc2l6ZSArIGFkZGVkLnNpemUgPD0gMjA0OCAmJgogICAgICAgICAgICBvcmlnaW5hbC5hc3NldHMuc3VtT2YgeyBpdC5zaXplIH0gKyBhZGRlZC5zdW1PZiB7IGl0LmJ5dGVzLnNpemUudG9Mb25nKCkgfSA8PSA1MTJMICogMTAyNCAqIDEwMjQpIHsKICAgICAgICAgICAgIue0oOadkOW6k+epuumXtOS4jei2s++8jOivt+WFiOaVtOeQhue0oOadkCIKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHVuaXF1ZS5tYXAgeyBpbXBvcnQoaXQuYnl0ZXMuaW5wdXRTdHJlYW0oKSwgaXQubmFtZSwgaXQuaWQpIH0KICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gcGF5bG9hZChpZDogU3RyaW5nKTogUmVhZGVyQXNzZXRQYXlsb2FkIHsKICAgICAgICB2YWwgYXNzZXQgPSBmaW5kKGlkKSA/OiBlcnJvcigi5byV55So55qE57Sg5p2Q5bey5Lii5aSx77yaJGlkIikKICAgICAgICByZXR1cm4gUmVhZGVyQXNzZXRQYXlsb2FkKGlkLCBhc3NldC5uYW1lLCB2ZXJpZmllZEJ5dGVzKGlkKSkKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gcmVuYW1lKGlkOiBTdHJpbmcsIG5hbWU6IFN0cmluZykgewogICAgICAgIHZhbCBvcmlnaW5hbCA9IGxpYnJhcnkoKQogICAgICAgIHJlcXVpcmUob3JpZ2luYWwuYXNzZXRzLmFueSB7IGl0LmlkID09IGlkIH0pIHsgIue0oOadkOW3suiiq+WIoOmZpCIgfQogICAgICAgIHNhdmUob3JpZ2luYWwuY29weShhc3NldHMgPSBvcmlnaW5hbC5hc3NldHMubWFwIHsgaWYgKGl0LmlkID09IGlkKSBpdC5jb3B5KG5hbWUgPSBjbGVhbk5hbWUobmFtZSkpIGVsc2UgaXQgfSkpCiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGRlbGV0ZShpZDogU3RyaW5nKSB7CiAgICAgICAgdmFsIG9yaWdpbmFsID0gbGlicmFyeSgpCiAgICAgICAgaWYgKG9yaWdpbmFsLmFzc2V0cy5ub25lIHsgaXQuaWQgPT0gaWQgfSkgcmV0dXJuCiAgICAgICAgdmFsIHN0b3JlZCA9IEZpbGUoRmlsZShkaXJlY3RvcnksICJmaWxlcyIpLCBpZCkKICAgICAgICBzYXZlKG9yaWdpbmFsLmNvcHkoYXNzZXRzID0gb3JpZ2luYWwuYXNzZXRzLmZpbHRlck5vdCB7IGl0LmlkID09IGlkIH0pKQogICAgICAgIHN0b3JlZC5kZWxldGUoKQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBhZGRGb2xkZXIobmFtZTogU3RyaW5nLCB1cmk6IFN0cmluZyk6IFJlYWRlckFzc2V0Rm9sZGVyIHsKICAgICAgICByZXF1aXJlKHVyaS5zdGFydHNXaXRoKCJjb250ZW50Oi8vIikgfHwgdXJpLnN0YXJ0c1dpdGgoImZpbGU6Ly8iKSkgeyAi5LuF5pSv5oyB5pys5Zyw57Sg5p2Q5paH5Lu25aS5IiB9CiAgICAgICAgdmFsIG9yaWdpbmFsID0gbGlicmFyeSgpCiAgICAgICAgb3JpZ2luYWwuZm9sZGVycy5maW5kIHsgaXQudXJpID09IHVyaSB9Py5sZXQgeyByZXR1cm4gaXQgfQogICAgICAgIHJlcXVpcmUob3JpZ2luYWwuZm9sZGVycy5zaXplIDwgMzIpIHsgIuacgOWkmuS/neWtmCAzMiDkuKrntKDmnZDmnaXmupDmlofku7blpLkiIH0KICAgICAgICB2YWwgZm9sZGVyID0gUmVhZGVyQXNzZXRGb2xkZXIoVVVJRC5yYW5kb21VVUlEKCkudG9TdHJpbmcoKSwgY2xlYW5OYW1lKG5hbWUpLCB1cmkpCiAgICAgICAgc2F2ZShvcmlnaW5hbC5jb3B5KGZvbGRlcnMgPSBvcmlnaW5hbC5mb2xkZXJzICsgZm9sZGVyKSkKICAgICAgICByZXR1cm4gZm9sZGVyCiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIHJlbW92ZUZvbGRlcihpZDogU3RyaW5nKSB7IHNhdmUobGlicmFyeSgpLmxldCB7IGl0LmNvcHkoZm9sZGVycyA9IGl0LmZvbGRlcnMuZmlsdGVyTm90IHsgZm9sZGVyIC0+IGZvbGRlci5pZCA9PSBpZCB9KSB9KSB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGJhY2t1cFRvKHRhcmdldDogRmlsZSkgewogICAgICAgIHZhbCBzb3VyY2UgPSBsaWJyYXJ5KCkKICAgICAgICB0YXJnZXQubWtkaXJzKCkKICAgICAgICAvLyBEZXZpY2Utc3BlY2lmaWMgU0FGIGdyYW50cyBhcmUgbm90IHBvcnRhYmxlLiBJbXBvcnRlZCBmaWxlcyBhcmUuCiAgICAgICAgc291cmNlLmFzc2V0cy5mb3JFYWNoIHsgYXNzZXQgLT4KICAgICAgICAgICAgdmFsIGJ5dGVzID0gdmVyaWZpZWRCeXRlcyhhc3NldC5pZCkKICAgICAgICAgICAgRmlsZSh0YXJnZXQsICJmaWxlcy8ke2Fzc2V0LmlkfSIpLmFwcGx5IHsgcGFyZW50RmlsZT8ubWtkaXJzKCk7IHdyaXRlQnl0ZXMoYnl0ZXMpIH0KICAgICAgICB9CiAgICAgICAgRmlsZSh0YXJnZXQsICJsaWJyYXJ5Lmpzb24iKS53cml0ZVRleHQoZ3Nvbi50b0pzb24oc291cmNlLmNvcHkoZm9sZGVycyA9IGVtcHR5TGlzdCgpKSksIENoYXJzZXRzLlVURl84KQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biByZXN0b3JlRnJvbShzb3VyY2U6IEZpbGUpIHsKICAgICAgICBpZiAoIUZpbGUoc291cmNlLCAibGlicmFyeS5qc29uIikuaXNGaWxlKSByZXR1cm4KICAgICAgICB2YWwgaW5jb21pbmcgPSBSZWFkZXJBc3NldFN0b3JlKHNvdXJjZSkKICAgICAgICB2YWwgYXNzZXRzID0gaW5jb21pbmcubGlicmFyeSgpLmFzc2V0cwogICAgICAgIHZhbCBvcmlnaW5hbCA9IGxpYnJhcnkoKQogICAgICAgIHZhbCBhZGRlZCA9IGFzc2V0cy5maWx0ZXIgeyBhc3NldCAtPiBvcmlnaW5hbC5hc3NldHMubm9uZSB7IGl0LmlkID09IGFzc2V0LmlkIH0gfQogICAgICAgIHJlcXVpcmUob3JpZ2luYWwuYXNzZXRzLnNpemUgKyBhZGRlZC5zaXplIDw9IDIwNDggJiYKICAgICAgICAgICAgb3JpZ2luYWwuYXNzZXRzLnN1bU9mIHsgaXQuc2l6ZSB9ICsgYWRkZWQuc3VtT2YgeyBpdC5zaXplIH0gPD0gNTEyTCAqIDEwMjQgKiAxMDI0KSB7ICLntKDmnZDlupPnqbrpl7TkuI3otrMiIH0KICAgICAgICBhc3NldHMuZm9yRWFjaCB7IGluY29taW5nLnZlcmlmaWVkQnl0ZXMoaXQuaWQpIH0KICAgICAgICBhc3NldHMuZm9yRWFjaCB7IGFzc2V0IC0+IGltcG9ydChpbmNvbWluZy5maWxlKGFzc2V0LmlkKSEhLmlucHV0U3RyZWFtKCksIGFzc2V0Lm5hbWUsIGFzc2V0LmlkKSB9CiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIHZlcmlmaWVkQnl0ZXMoaWQ6IFN0cmluZyk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIGZpbGUgPSBmaWxlKGlkKSA/OiBlcnJvcigi57Sg5p2Q5bey5Lii5aSx77yM6K+36YeN5paw5a+85YWl77yaIiArIChmaW5kKGlkKT8ubmFtZSA/OiBpZCkpCiAgICAgICAgdmFsIGJ5dGVzID0gZmlsZS5yZWFkQnl0ZXMoKQogICAgICAgIHJlcXVpcmUoc2hhMjU2KGJ5dGVzKSA9PSBpZCkgeyAi57Sg5p2Q5bey5o2f5Z2P77yM6K+36YeN5paw5a+85YWl77yaIiArIGZpbmQoaWQpPy5uYW1lIH0KICAgICAgICB2YWwgZm9ybWF0ID0gUmVhZGVyQXNzZXRGb3JtYXQuaW5zcGVjdChieXRlcykKICAgICAgICB2YWwgYXNzZXQgPSByZXF1aXJlTm90TnVsbChmaW5kKGlkKSkKICAgICAgICByZXF1aXJlKGZvcm1hdC5raW5kID09IGFzc2V0LmtpbmQgJiYgZm9ybWF0Lm1pbWUgPT0gYXNzZXQubWltZVR5cGUgJiYgZm9ybWF0LmV4dGVuc2lvbiA9PSBhc3NldC5leHRlbnNpb24gJiYKICAgICAgICAgICAgZm9ybWF0LndpZHRoID09IGFzc2V0LndpZHRoICYmIGZvcm1hdC5oZWlnaHQgPT0gYXNzZXQuaGVpZ2h0KSB7ICLntKDmnZDkv6Hmga/kuI7mlofku7bkuI3kuIDoh7TvvJoke2Fzc2V0Lm5hbWV9IiB9CiAgICAgICAgcmV0dXJuIGJ5dGVzCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2F2ZSh2YWx1ZTogUmVhZGVyQXNzZXRMaWJyYXJ5KSB7CiAgICAgICAgdmFsaWRhdGUodmFsdWUpCiAgICAgICAgYXRvbWljLndyaXRlVmVyaWZpZWQoZ3Nvbi50b0pzb24odmFsdWUpKSB7IGdzb24uZnJvbUpzb24oaXQsIFJlYWRlckFzc2V0TGlicmFyeTo6Y2xhc3MuamF2YSkgPT0gdmFsdWUgfQogICAgICAgIGNhY2hlZCA9IHZhbHVlOyBnZW5lcmF0aW9uKysKICAgIH0KCiAgICBwcml2YXRlIGZ1biB2YWxpZGF0ZSh2YWx1ZTogUmVhZGVyQXNzZXRMaWJyYXJ5KSB7CiAgICAgICAgcmVxdWlyZSh2YWx1ZS52ZXJzaW9uID09IDEgJiYgdmFsdWUuYXNzZXRzLnNpemUgPD0gMjA0OCAmJiB2YWx1ZS5mb2xkZXJzLnNpemUgPD0gMzIpIHsgIuS4jeaUr+aMgeeahOe0oOadkOebruW9lSIgfQogICAgICAgIHJlcXVpcmUodmFsdWUuYXNzZXRzLm1hcCB7IGl0LmlkIH0uZGlzdGluY3QoKS5zaXplID09IHZhbHVlLmFzc2V0cy5zaXplICYmIHZhbHVlLmFzc2V0cy5hbGwgewogICAgICAgICAgICBSZWFkZXJBc3NldFJlZmVyZW5jZXMudmFsaWRJZChpdC5pZCkgJiYgaXQua2luZCBpbiBzZXRPZigiZm9udCIsICJpbWFnZSIpICYmIGl0LnNpemUgaW4gMS4uUmVhZGVyQXNzZXRGb3JtYXQuTUFYX0ZJTEVfQllURVMgJiYKICAgICAgICAgICAgICAgIGl0Lm5hbWUuaXNOb3RCbGFuaygpICYmIGl0Lm5hbWUubGVuZ3RoIDw9IDI1NiAmJiBzdXBwb3J0ZWRUeXBlc1tpdC5leHRlbnNpb25dID09IGl0Lm1pbWVUeXBlICYmCiAgICAgICAgICAgICAgICAoaXQua2luZCA9PSAiaW1hZ2UiKSA9PSBpdC5taW1lVHlwZS5zdGFydHNXaXRoKCJpbWFnZS8iKQogICAgICAgIH0pIHsgIue0oOadkOebruW9leWGheWuueaXoOaViCIgfQogICAgICAgIHJlcXVpcmUodmFsdWUuYXNzZXRzLnN1bU9mIHsgaXQuc2l6ZSB9IDw9IDUxMkwgKiAxMDI0ICogMTAyNCkgeyAi57Sg5p2Q5bqT6LaF6L+H5aSn5bCP5LiK6ZmQIiB9CiAgICAgICAgcmVxdWlyZSh2YWx1ZS5mb2xkZXJzLm1hcCB7IGl0LmlkIH0uZGlzdGluY3QoKS5zaXplID09IHZhbHVlLmZvbGRlcnMuc2l6ZSAmJiB2YWx1ZS5mb2xkZXJzLmFsbCB7CiAgICAgICAgICAgIGl0LmlkLmxlbmd0aCA8PSA2NCAmJiBpdC5uYW1lLmxlbmd0aCA8PSAyNTYgJiYgaXQudXJpLmxlbmd0aCA8PSA4MTkyICYmCiAgICAgICAgICAgICAgICAoaXQudXJpLnN0YXJ0c1dpdGgoImNvbnRlbnQ6Ly8iKSB8fCBpdC51cmkuc3RhcnRzV2l0aCgiZmlsZTovLyIpKQogICAgICAgIH0pIHsgIue0oOadkOadpea6kOaWh+S7tuWkueaXoOaViCIgfQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBzdXBwb3J0ZWRUeXBlcyA9IG1hcE9mKCJwbmciIHRvICJpbWFnZS9wbmciLCAianBnIiB0byAiaW1hZ2UvanBlZyIsICJnaWYiIHRvICJpbWFnZS9naWYiLAogICAgICAgICAgICAid2VicCIgdG8gImltYWdlL3dlYnAiLCAidHRmIiB0byAiZm9udC90dGYiLCAib3RmIiB0byAiZm9udC9vdGYiLCAidHRjIiB0byAiZm9udC9jb2xsZWN0aW9uIiwKICAgICAgICAgICAgIndvZmYiIHRvICJmb250L3dvZmYiLCAid29mZjIiIHRvICJmb250L3dvZmYyIikKICAgICAgICBmdW4gc2hhMjU2KGJ5dGVzOiBCeXRlQXJyYXkpID0gTWVzc2FnZURpZ2VzdC5nZXRJbnN0YW5jZSgiU0hBLTI1NiIpLmRpZ2VzdChieXRlcykuam9pblRvU3RyaW5nKCIiKSB7ICIlMDJ4Ii5mb3JtYXQoaXQudG9JbnQoKSBhbmQgMjU1KSB9CiAgICAgICAgZnVuIGNsZWFuTmFtZShuYW1lOiBTdHJpbmcpID0gbmFtZS50cmltKCkucmVwbGFjZShSZWdleCgiW1xccHtDbnRybH0vXFxcXF0iKSwgIl8iKS50YWtlKDI1NikuaWZCbGFuayB7ICLmnKrlkb3lkI3ntKDmnZAiIH0KICAgIH0KfQo=
+package io.legado.app.help.reader
+
+import com.google.gson.Gson
+import io.legado.app.help.config.AtomicTextFileStore
+import java.io.File
+import java.io.FileOutputStream
+import java.io.InputStream
+import java.security.MessageDigest
+import java.util.UUID
+
+class ReaderAssetStore(val directory: File) {
+    private val gson = Gson()
+    private val index get() = File(directory, "library.json")
+    private val atomic by lazy { AtomicTextFileStore(index) }
+    private var cached: ReaderAssetLibrary? = null
+    private var generation = 0L
+
+    @Synchronized
+    fun library(): ReaderAssetLibrary {
+        cached?.let { return it }
+        atomic.recoverInterruptedCommit()
+        val result = if (index.isFile) {
+            require(index.length() <= 4L * 1024 * 1024) { "素材目录过大" }
+            requireNotNull(gson.fromJson(index.readText(Charsets.UTF_8), ReaderAssetLibrary::class.java)) { "素材目录为空" }
+        } else ReaderAssetLibrary()
+        validate(result)
+        cached = result
+        return result
+    }
+
+    @Synchronized
+    fun revision(): String = "${index.lastModified()}:$generation"
+
+    @Synchronized
+    fun invalidate() { cached = null; generation++ }
+
+    @Synchronized
+    fun find(id: String): ReaderAsset? = library().assets.find { it.id == id }
+
+    @Synchronized
+    fun file(id: String): File? {
+        if (!ReaderAssetReferences.validId(id)) return null
+        val asset = find(id) ?: return null
+        return File(File(directory, "files"), id).takeIf { it.isFile && it.length() == asset.size }
+    }
+
+    @Synchronized
+    fun import(input: InputStream, name: String, expectedId: String? = null): ReaderAsset {
+        val files = File(directory, "files").apply { check(isDirectory || mkdirs()) { "无法创建素材文件夹" } }
+        val temp = File.createTempFile("asset-", ".tmp", files)
+        try {
+            val digest = MessageDigest.getInstance("SHA-256")
+            var size = 0L
+            input.use { source -> FileOutputStream(temp).use { output ->
+                val buffer = ByteArray(8192)
+                while (true) {
+                    val count = source.read(buffer)
+                    if (count < 0) break
+                    if (count == 0) continue
+                    size += count
+                    require(size <= ReaderAssetFormat.MAX_FILE_BYTES) { "单个素材不能超过 64 MiB" }
+                    digest.update(buffer, 0, count); output.write(buffer, 0, count)
+                }
+                output.fd.sync()
+            } }
+            val id = digest.digest().joinToString("") { "%02x".format(it.toInt() and 255) }
+            require(expectedId == null || expectedId == id) { "素材校验失败" }
+            val format = ReaderAssetFormat.inspect(temp.readBytes())
+            val original = library()
+            val existing = original.assets.find { it.id == id }
+            val asset = existing ?: ReaderAsset(id, cleanName(name), format.kind, format.mime, format.extension,
+                size, format.width, format.height)
+            if (existing == null) {
+                require(original.assets.size < 2048) { "素材数量达到上限，请先整理素材" }
+                require(original.assets.sumOf { it.size } + size <= 512L * 1024 * 1024) { "素材库超过 512 MiB，请先整理素材" }
+            }
+            val target = File(files, id)
+            if (!target.isFile || target.length() != size || sha256(target.readBytes()) != id) {
+                check(!target.exists() || target.delete()) { "无法修复素材文件" }
+                check(temp.renameTo(target)) { "无法保存素材文件" }
+                generation++
+            }
+            if (existing == null) save(original.copy(assets = original.assets + asset))
+            return asset
+        } finally { temp.delete() }
+    }
+
+    /** Validate the whole batch and its capacity before importing any member. */
+    @Synchronized
+    fun importAll(payloads: List<ReaderAssetPayload>): List<ReaderAsset> {
+        val unique = payloads.distinctBy { it.id }
+        unique.forEach { it.validate() }
+        val original = library()
+        val added = unique.filter { incoming -> original.assets.none { it.id == incoming.id } }
+        require(original.assets.size + added.size <= 2048 &&
+            original.assets.sumOf { it.size } + added.sumOf { it.bytes.size.toLong() } <= 512L * 1024 * 1024) {
+            "素材库空间不足，请先整理素材"
+        }
+        return unique.map { import(it.bytes.inputStream(), it.name, it.id) }
+    }
+
+    @Synchronized
+    fun payload(id: String): ReaderAssetPayload {
+        val asset = find(id) ?: error("引用的素材已丢失：$id")
+        return ReaderAssetPayload(id, asset.name, verifiedBytes(id))
+    }
+
+    @Synchronized
+    fun rename(id: String, name: String) {
+        val original = library()
+        require(original.assets.any { it.id == id }) { "素材已被删除" }
+        save(original.copy(assets = original.assets.map { if (it.id == id) it.copy(name = cleanName(name)) else it }))
+    }
+
+    @Synchronized
+    fun delete(id: String) {
+        val original = library()
+        if (original.assets.none { it.id == id }) return
+        val stored = File(File(directory, "files"), id)
+        save(original.copy(assets = original.assets.filterNot { it.id == id }))
+        stored.delete()
+    }
+
+    @Synchronized
+    fun addFolder(name: String, uri: String): ReaderAssetFolder {
+        require(uri.startsWith("content://") || uri.startsWith("file://")) { "仅支持本地素材文件夹" }
+        val original = library()
+        original.folders.find { it.uri == uri }?.let { return it }
+        require(original.folders.size < 32) { "最多保存 32 个素材来源文件夹" }
+        val folder = ReaderAssetFolder(UUID.randomUUID().toString(), cleanName(name), uri)
+        save(original.copy(folders = original.folders + folder))
+        return folder
+    }
+
+    @Synchronized
+    fun removeFolder(id: String) { save(library().let { it.copy(folders = it.folders.filterNot { folder -> folder.id == id }) }) }
+
+    @Synchronized
+    fun backupTo(target: File) {
+        val source = library()
+        target.mkdirs()
+        // Device-specific SAF grants are not portable. Imported files are.
+        source.assets.forEach { asset ->
+            val bytes = verifiedBytes(asset.id)
+            File(target, "files/${asset.id}").apply { parentFile?.mkdirs(); writeBytes(bytes) }
+        }
+        File(target, "library.json").writeText(gson.toJson(source.copy(folders = emptyList())), Charsets.UTF_8)
+    }
+
+    @Synchronized
+    fun restoreFrom(source: File) {
+        if (!File(source, "library.json").isFile) return
+        val incoming = ReaderAssetStore(source)
+        val assets = incoming.library().assets
+        val original = library()
+        val added = assets.filter { asset -> original.assets.none { it.id == asset.id } }
+        require(original.assets.size + added.size <= 2048 &&
+            original.assets.sumOf { it.size } + added.sumOf { it.size } <= 512L * 1024 * 1024) { "素材库空间不足" }
+        assets.forEach { incoming.verifiedBytes(it.id) }
+        assets.forEach { asset -> import(incoming.file(asset.id)!!.inputStream(), asset.name, asset.id) }
+    }
+
+    @Synchronized
+    fun verifiedBytes(id: String): ByteArray {
+        val file = file(id) ?: error("素材已丢失，请重新导入：" + (find(id)?.name ?: id))
+        val bytes = file.readBytes()
+        require(sha256(bytes) == id) { "素材已损坏，请重新导入：" + find(id)?.name }
+        val format = ReaderAssetFormat.inspect(bytes)
+        val asset = requireNotNull(find(id))
+        require(format.kind == asset.kind && format.mime == asset.mimeType && format.extension == asset.extension &&
+            format.width == asset.width && format.height == asset.height) { "素材信息与文件不一致：${asset.name}" }
+        return bytes
+    }
+
+    private fun save(value: ReaderAssetLibrary) {
+        validate(value)
+        atomic.writeVerified(gson.toJson(value)) { gson.fromJson(it, ReaderAssetLibrary::class.java) == value }
+        cached = value; generation++
+    }
+
+    private fun validate(value: ReaderAssetLibrary) {
+        require(value.version == 1 && value.assets.size <= 2048 && value.folders.size <= 32) { "不支持的素材目录" }
+        require(value.assets.map { it.id }.distinct().size == value.assets.size && value.assets.all {
+            ReaderAssetReferences.validId(it.id) && it.kind in setOf("font", "image") && it.size in 1..ReaderAssetFormat.MAX_FILE_BYTES &&
+                it.name.isNotBlank() && it.name.length <= 256 && supportedTypes[it.extension] == it.mimeType &&
+                (it.kind == "image") == it.mimeType.startsWith("image/")
+        }) { "素材目录内容无效" }
+        require(value.assets.sumOf { it.size } <= 512L * 1024 * 1024) { "素材库超过大小上限" }
+        require(value.folders.map { it.id }.distinct().size == value.folders.size && value.folders.all {
+            it.id.length <= 64 && it.name.length <= 256 && it.uri.length <= 8192 &&
+                (it.uri.startsWith("content://") || it.uri.startsWith("file://"))
+        }) { "素材来源文件夹无效" }
+    }
+
+    companion object {
+        val supportedTypes = mapOf("png" to "image/png", "jpg" to "image/jpeg", "gif" to "image/gif",
+            "webp" to "image/webp", "ttf" to "font/ttf", "otf" to "font/otf", "ttc" to "font/collection",
+            "woff" to "font/woff", "woff2" to "font/woff2")
+        fun sha256(bytes: ByteArray) = MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it.toInt() and 255) }
+        fun cleanName(name: String) = name.trim().replace(Regex("[\\p{Cntrl}/\\\\]"), "_").take(256).ifBlank { "未命名素材" }
+    }
+}

@@ -1,1 +1,175 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5yZWN5Y2xlci5zY3JvbGxlcgoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkLndpZGdldC5GcmFtZUxheW91dAppbXBvcnQgYW5kcm9pZC53aWRnZXQuUmVsYXRpdmVMYXlvdXQKaW1wb3J0IGFuZHJvaWR4LmFubm90YXRpb24uQ29sb3JJbnQKaW1wb3J0IGFuZHJvaWR4LmNvbnN0cmFpbnRsYXlvdXQud2lkZ2V0LkNvbnN0cmFpbnRMYXlvdXQKaW1wb3J0IGFuZHJvaWR4LmNvb3JkaW5hdG9ybGF5b3V0LndpZGdldC5Db29yZGluYXRvckxheW91dAppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5SZWN5Y2xlclZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgoKQFN1cHByZXNzKCJNZW1iZXJWaXNpYmlsaXR5Q2FuQmVQcml2YXRlIiwgInVudXNlZCIpCmNsYXNzIEZhc3RTY3JvbGxSZWN5Y2xlclZpZXcgOiBSZWN5Y2xlclZpZXcgewoKICAgIHByaXZhdGUgbGF0ZWluaXQgdmFyIG1GYXN0U2Nyb2xsZXI6IEZhc3RTY3JvbGxlcgoKICAgIGNvbnN0cnVjdG9yKGNvbnRleHQ6IENvbnRleHQpIDogc3VwZXIoY29udGV4dCkgewogICAgICAgIGxheW91dChjb250ZXh0LCBudWxsKQogICAgICAgIGxheW91dFBhcmFtcyA9CiAgICAgICAgICAgIExheW91dFBhcmFtcyhMYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5ULCBMYXlvdXRQYXJhbXMuV1JBUF9DT05URU5UKQogICAgfQoKICAgIEBKdm1PdmVybG9hZHMKICAgIGNvbnN0cnVjdG9yKAogICAgICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICAgICAgYXR0cnM6IEF0dHJpYnV0ZVNldCwKICAgICAgICBkZWZTdHlsZUF0dHI6IEludCA9IDAKICAgICkgOiBzdXBlcihjb250ZXh0LCBhdHRycywgZGVmU3R5bGVBdHRyKSB7CiAgICAgICAgbGF5b3V0KGNvbnRleHQsIGF0dHJzKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxheW91dChjb250ZXh0OiBDb250ZXh0LCBhdHRyczogQXR0cmlidXRlU2V0PykgewogICAgICAgIG1GYXN0U2Nyb2xsZXIgPSBGYXN0U2Nyb2xsZXIoY29udGV4dCwgYXR0cnMpCiAgICAgICAgbUZhc3RTY3JvbGxlci5pZCA9IFIuaWQuZmFzdF9zY3JvbGxlcgogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRBZGFwdGVyKGFkYXB0ZXI6IEFkYXB0ZXI8Kj4/KSB7CiAgICAgICAgc3VwZXIuc2V0QWRhcHRlcihhZGFwdGVyKQogICAgICAgIGlmIChhZGFwdGVyIGlzIEZhc3RTY3JvbGxlci5TZWN0aW9uSW5kZXhlcikgewogICAgICAgICAgICBzZXRTZWN0aW9uSW5kZXhlcihhZGFwdGVyIGFzIEZhc3RTY3JvbGxlci5TZWN0aW9uSW5kZXhlcj8pCiAgICAgICAgfSBlbHNlIGlmIChhZGFwdGVyID09IG51bGwpIHsKICAgICAgICAgICAgc2V0U2VjdGlvbkluZGV4ZXIobnVsbCkKICAgICAgICB9CiAgICB9CgoKICAgIG92ZXJyaWRlIGZ1biBzZXRWaXNpYmlsaXR5KHZpc2liaWxpdHk6IEludCkgewogICAgICAgIHN1cGVyLnNldFZpc2liaWxpdHkodmlzaWJpbGl0eSkKICAgICAgICBtRmFzdFNjcm9sbGVyLnZpc2liaWxpdHkgPSB2aXNpYmlsaXR5CiAgICB9CgoKICAgIC8qKgogICAgICogU2V0IHRoZSBbRmFzdFNjcm9sbGVyLlNlY3Rpb25JbmRleGVyXSBmb3IgdGhlIFtGYXN0U2Nyb2xsZXJdLgogICAgICoKICAgICAqIEBwYXJhbSBzZWN0aW9uSW5kZXhlciBUaGUgU2VjdGlvbkluZGV4ZXIgdGhhdCBwcm92aWRlcyBzZWN0aW9uIHRleHQgZm9yIHRoZSBGYXN0U2Nyb2xsZXIKICAgICAqLwogICAgZnVuIHNldFNlY3Rpb25JbmRleGVyKHNlY3Rpb25JbmRleGVyOiBGYXN0U2Nyb2xsZXIuU2VjdGlvbkluZGV4ZXI/KSB7CiAgICAgICAgbUZhc3RTY3JvbGxlci5zZXRTZWN0aW9uSW5kZXhlcihzZWN0aW9uSW5kZXhlcikKICAgIH0KCgogICAgLyoqCiAgICAgKiBTZXQgdGhlIGVuYWJsZWQgc3RhdGUgb2YgZmFzdCBzY3JvbGxpbmcuCiAgICAgKgogICAgICogQHBhcmFtIGVuYWJsZWQgVHJ1ZSB0byBlbmFibGUgZmFzdCBzY3JvbGxpbmcsIGZhbHNlIG90aGVyd2lzZQogICAgICovCiAgICBmdW4gc2V0RmFzdFNjcm9sbEVuYWJsZWQoZW5hYmxlZDogQm9vbGVhbikgewogICAgICAgIG1GYXN0U2Nyb2xsZXIuaXNFbmFibGVkID0gZW5hYmxlZAogICAgfQoKCiAgICAvKioKICAgICAqIEhpZGUgdGhlIHNjcm9sbGJhciB3aGVuIG5vdCBzY3JvbGxpbmcuCiAgICAgKgogICAgICogQHBhcmFtIGhpZGVTY3JvbGxiYXIgVHJ1ZSB0byBoaWRlIHRoZSBzY3JvbGxiYXIsIGZhbHNlIHRvIHNob3cKICAgICAqLwogICAgZnVuIHNldEhpZGVTY3JvbGxiYXIoaGlkZVNjcm9sbGJhcjogQm9vbGVhbikgewogICAgICAgIG1GYXN0U2Nyb2xsZXIuc2V0RmFkZVNjcm9sbGJhcihoaWRlU2Nyb2xsYmFyKQogICAgfQoKICAgIC8qKgogICAgICogRGlzcGxheSBhIHNjcm9sbCB0cmFjayB3aGlsZSBzY3JvbGxpbmcuCiAgICAgKgogICAgICogQHBhcmFtIHZpc2libGUgVHJ1ZSB0byBzaG93IHNjcm9sbCB0cmFjaywgZmFsc2UgdG8gaGlkZQogICAgICovCiAgICBmdW4gc2V0VHJhY2tWaXNpYmxlKHZpc2libGU6IEJvb2xlYW4pIHsKICAgICAgICBtRmFzdFNjcm9sbGVyLnNldFRyYWNrVmlzaWJsZSh2aXNpYmxlKQogICAgfQoKICAgIC8qKgogICAgICogU2V0IHRoZSBjb2xvciBvZiB0aGUgc2Nyb2xsIHRyYWNrLgogICAgICoKICAgICAqIEBwYXJhbSBjb2xvciBUaGUgY29sb3IgZm9yIHRoZSBzY3JvbGwgdHJhY2sKICAgICAqLwogICAgZnVuIHNldFRyYWNrQ29sb3IoQENvbG9ySW50IGNvbG9yOiBJbnQpIHsKICAgICAgICBtRmFzdFNjcm9sbGVyLnNldFRyYWNrQ29sb3IoY29sb3IpCiAgICB9CgoKICAgIC8qKgogICAgICogU2V0IHRoZSBjb2xvciBmb3IgdGhlIHNjcm9sbCBoYW5kbGUuCiAgICAgKgogICAgICogQHBhcmFtIGNvbG9yIFRoZSBjb2xvciBmb3IgdGhlIHNjcm9sbCBoYW5kbGUKICAgICAqLwogICAgZnVuIHNldEhhbmRsZUNvbG9yKEBDb2xvckludCBjb2xvcjogSW50KSB7CiAgICAgICAgbUZhc3RTY3JvbGxlci5zZXRIYW5kbGVDb2xvcihjb2xvcikKICAgIH0KCgogICAgLyoqCiAgICAgKiBTaG93IHRoZSBzZWN0aW9uIGJ1YmJsZSB3aGlsZSBzY3JvbGxpbmcuCiAgICAgKgogICAgICogQHBhcmFtIHZpc2libGUgVHJ1ZSB0byBzaG93IHRoZSBidWJibGUsIGZhbHNlIHRvIGhpZGUKICAgICAqLwogICAgZnVuIHNldEJ1YmJsZVZpc2libGUodmlzaWJsZTogQm9vbGVhbikgewogICAgICAgIG1GYXN0U2Nyb2xsZXIuc2V0QnViYmxlVmlzaWJsZSh2aXNpYmxlKQogICAgfQoKCiAgICAvKioKICAgICAqIFNldCB0aGUgYmFja2dyb3VuZCBjb2xvciBvZiB0aGUgaW5kZXggYnViYmxlLgogICAgICoKICAgICAqIEBwYXJhbSBjb2xvciBUaGUgYmFja2dyb3VuZCBjb2xvciBmb3IgdGhlIGluZGV4IGJ1YmJsZQogICAgICovCiAgICBmdW4gc2V0QnViYmxlQ29sb3IoQENvbG9ySW50IGNvbG9yOiBJbnQpIHsKICAgICAgICBtRmFzdFNjcm9sbGVyLnNldEJ1YmJsZUNvbG9yKGNvbG9yKQogICAgfQoKCiAgICAvKioKICAgICAqIFNldCB0aGUgdGV4dCBjb2xvciBvZiB0aGUgaW5kZXggYnViYmxlLgogICAgICoKICAgICAqIEBwYXJhbSBjb2xvciBUaGUgdGV4dCBjb2xvciBmb3IgdGhlIGluZGV4IGJ1YmJsZQogICAgICovCiAgICBmdW4gc2V0QnViYmxlVGV4dENvbG9yKEBDb2xvckludCBjb2xvcjogSW50KSB7CiAgICAgICAgbUZhc3RTY3JvbGxlci5zZXRCdWJibGVUZXh0Q29sb3IoY29sb3IpCiAgICB9CgoKICAgIC8qKgogICAgICogU2V0IHRoZSBmYXN0IHNjcm9sbCBzdGF0ZSBjaGFuZ2UgbGlzdGVuZXIuCiAgICAgKgogICAgICogQHBhcmFtIGZhc3RTY3JvbGxTdGF0ZUNoYW5nZUxpc3RlbmVyIFRoZSBpbnRlcmZhY2UgdGhhdCB3aWxsIGxpc3RlbiB0byBmYXN0c2Nyb2xsIHN0YXRlIGNoYW5nZSBldmVudHMKICAgICAqLwogICAgZnVuIHNldEZhc3RTY3JvbGxTdGF0ZUNoYW5nZUxpc3RlbmVyKGZhc3RTY3JvbGxTdGF0ZUNoYW5nZUxpc3RlbmVyOiBGYXN0U2Nyb2xsU3RhdGVDaGFuZ2VMaXN0ZW5lcikgewogICAgICAgIG1GYXN0U2Nyb2xsZXIuc2V0RmFzdFNjcm9sbFN0YXRlQ2hhbmdlTGlzdGVuZXIoZmFzdFNjcm9sbFN0YXRlQ2hhbmdlTGlzdGVuZXIpCiAgICB9CgoKICAgIG92ZXJyaWRlIGZ1biBvbkF0dGFjaGVkVG9XaW5kb3coKSB7CiAgICAgICAgc3VwZXIub25BdHRhY2hlZFRvV2luZG93KCkKICAgICAgICBtRmFzdFNjcm9sbGVyLmF0dGFjaFJlY3ljbGVyVmlldyh0aGlzKQogICAgICAgIHZhciBwYXJlbnQgPSBwYXJlbnQKICAgICAgICB3aGlsZSAocGFyZW50ICE9IG51bGwpIHsKICAgICAgICAgICAgd2hlbiAocGFyZW50KSB7CiAgICAgICAgICAgICAgICBpcyBDb25zdHJhaW50TGF5b3V0LCBpcyBDb29yZGluYXRvckxheW91dCwgaXMgRnJhbWVMYXlvdXQsIGlzIFJlbGF0aXZlTGF5b3V0IC0+IGJyZWFrCiAgICAgICAgICAgICAgICBlbHNlIC0+IHBhcmVudCA9IHBhcmVudC5wYXJlbnQKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAocGFyZW50IGlzIFZpZXdHcm91cCAmJiBwYXJlbnQuaW5kZXhPZkNoaWxkKG1GYXN0U2Nyb2xsZXIpID09IC0xKSB7CiAgICAgICAgICAgIHBhcmVudC5hZGRWaWV3KG1GYXN0U2Nyb2xsZXIpCiAgICAgICAgICAgIG1GYXN0U2Nyb2xsZXIuc2V0TGF5b3V0UGFyYW1zKHBhcmVudCkKICAgICAgICB9CiAgICB9CgoKICAgIG92ZXJyaWRlIGZ1biBvbkRldGFjaGVkRnJvbVdpbmRvdygpIHsKICAgICAgICBtRmFzdFNjcm9sbGVyLmRldGFjaFJlY3ljbGVyVmlldygpCiAgICAgICAgc3VwZXIub25EZXRhY2hlZEZyb21XaW5kb3coKQogICAgfQoKfQ==
+package io.legado.app.ui.widget.recycler.scroller
+
+import android.content.Context
+import android.util.AttributeSet
+import android.view.ViewGroup
+import android.widget.FrameLayout
+import android.widget.RelativeLayout
+import androidx.annotation.ColorInt
+import androidx.constraintlayout.widget.ConstraintLayout
+import androidx.coordinatorlayout.widget.CoordinatorLayout
+import androidx.recyclerview.widget.RecyclerView
+import io.legado.app.R
+
+@Suppress("MemberVisibilityCanBePrivate", "unused")
+class FastScrollRecyclerView : RecyclerView {
+
+    private lateinit var mFastScroller: FastScroller
+
+    constructor(context: Context) : super(context) {
+        layout(context, null)
+        layoutParams =
+            LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT)
+    }
+
+    @JvmOverloads
+    constructor(
+        context: Context,
+        attrs: AttributeSet,
+        defStyleAttr: Int = 0
+    ) : super(context, attrs, defStyleAttr) {
+        layout(context, attrs)
+    }
+
+    private fun layout(context: Context, attrs: AttributeSet?) {
+        mFastScroller = FastScroller(context, attrs)
+        mFastScroller.id = R.id.fast_scroller
+    }
+
+    override fun setAdapter(adapter: Adapter<*>?) {
+        super.setAdapter(adapter)
+        if (adapter is FastScroller.SectionIndexer) {
+            setSectionIndexer(adapter as FastScroller.SectionIndexer?)
+        } else if (adapter == null) {
+            setSectionIndexer(null)
+        }
+    }
+
+
+    override fun setVisibility(visibility: Int) {
+        super.setVisibility(visibility)
+        mFastScroller.visibility = visibility
+    }
+
+
+    /**
+     * Set the [FastScroller.SectionIndexer] for the [FastScroller].
+     *
+     * @param sectionIndexer The SectionIndexer that provides section text for the FastScroller
+     */
+    fun setSectionIndexer(sectionIndexer: FastScroller.SectionIndexer?) {
+        mFastScroller.setSectionIndexer(sectionIndexer)
+    }
+
+
+    /**
+     * Set the enabled state of fast scrolling.
+     *
+     * @param enabled True to enable fast scrolling, false otherwise
+     */
+    fun setFastScrollEnabled(enabled: Boolean) {
+        mFastScroller.isEnabled = enabled
+    }
+
+
+    /**
+     * Hide the scrollbar when not scrolling.
+     *
+     * @param hideScrollbar True to hide the scrollbar, false to show
+     */
+    fun setHideScrollbar(hideScrollbar: Boolean) {
+        mFastScroller.setFadeScrollbar(hideScrollbar)
+    }
+
+    /**
+     * Display a scroll track while scrolling.
+     *
+     * @param visible True to show scroll track, false to hide
+     */
+    fun setTrackVisible(visible: Boolean) {
+        mFastScroller.setTrackVisible(visible)
+    }
+
+    /**
+     * Set the color of the scroll track.
+     *
+     * @param color The color for the scroll track
+     */
+    fun setTrackColor(@ColorInt color: Int) {
+        mFastScroller.setTrackColor(color)
+    }
+
+
+    /**
+     * Set the color for the scroll handle.
+     *
+     * @param color The color for the scroll handle
+     */
+    fun setHandleColor(@ColorInt color: Int) {
+        mFastScroller.setHandleColor(color)
+    }
+
+
+    /**
+     * Show the section bubble while scrolling.
+     *
+     * @param visible True to show the bubble, false to hide
+     */
+    fun setBubbleVisible(visible: Boolean) {
+        mFastScroller.setBubbleVisible(visible)
+    }
+
+
+    /**
+     * Set the background color of the index bubble.
+     *
+     * @param color The background color for the index bubble
+     */
+    fun setBubbleColor(@ColorInt color: Int) {
+        mFastScroller.setBubbleColor(color)
+    }
+
+
+    /**
+     * Set the text color of the index bubble.
+     *
+     * @param color The text color for the index bubble
+     */
+    fun setBubbleTextColor(@ColorInt color: Int) {
+        mFastScroller.setBubbleTextColor(color)
+    }
+
+
+    /**
+     * Set the fast scroll state change listener.
+     *
+     * @param fastScrollStateChangeListener The interface that will listen to fastscroll state change events
+     */
+    fun setFastScrollStateChangeListener(fastScrollStateChangeListener: FastScrollStateChangeListener) {
+        mFastScroller.setFastScrollStateChangeListener(fastScrollStateChangeListener)
+    }
+
+
+    override fun onAttachedToWindow() {
+        super.onAttachedToWindow()
+        mFastScroller.attachRecyclerView(this)
+        var parent = parent
+        while (parent != null) {
+            when (parent) {
+                is ConstraintLayout, is CoordinatorLayout, is FrameLayout, is RelativeLayout -> break
+                else -> parent = parent.parent
+            }
+        }
+        if (parent is ViewGroup && parent.indexOfChild(mFastScroller) == -1) {
+            parent.addView(mFastScroller)
+            mFastScroller.setLayoutParams(parent)
+        }
+    }
+
+
+    override fun onDetachedFromWindow() {
+        mFastScroller.detachRecyclerView()
+        super.onDetachedFromWindow()
+    }
+
+}

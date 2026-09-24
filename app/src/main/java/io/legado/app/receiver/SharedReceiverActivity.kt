@@ -1,1 +1,60 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnJlY2VpdmVyCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkludGVudAppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC5hcHAuQXBwQ29tcGF0QWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkuYm9vay5zZWFyY2guU2VhcmNoQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkubWFpbi5NYWluQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhcnRBY3Rpdml0eQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgpjbGFzcyBTaGFyZWRSZWNlaXZlckFjdGl2aXR5IDogQXBwQ29tcGF0QWN0aXZpdHkoKSB7CgogICAgcHJpdmF0ZSB2YWwgcmVjZWl2aW5nVHlwZSA9ICJ0ZXh0L3BsYWluIgoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGUpCiAgICAgICAgaW5pdEludGVudCgpCiAgICAgICAgZmluaXNoKCkKICAgIH0KCiAgICBAU3VwcHJlc3NMaW50KCJPYnNvbGV0ZVNka0ludCIpCiAgICBwcml2YXRlIGZ1biBpbml0SW50ZW50KCkgewogICAgICAgIHdoZW4gewogICAgICAgICAgICBpbnRlbnQuYWN0aW9uID09IEludGVudC5BQ1RJT05fU0VORCAmJiBpbnRlbnQudHlwZSA9PSByZWNlaXZpbmdUeXBlIC0+IHsKICAgICAgICAgICAgICAgIGludGVudC5nZXRTdHJpbmdFeHRyYShJbnRlbnQuRVhUUkFfVEVYVCk/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgZGlzcG9zZShpdCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5NCiAgICAgICAgICAgICAgICAgICAgJiYgaW50ZW50LmFjdGlvbiA9PSBJbnRlbnQuQUNUSU9OX1BST0NFU1NfVEVYVAogICAgICAgICAgICAgICAgICAgICYmIGludGVudC50eXBlID09IHJlY2VpdmluZ1R5cGUgLT4gewogICAgICAgICAgICAgICAgaW50ZW50LmdldFN0cmluZ0V4dHJhKEludGVudC5FWFRSQV9QUk9DRVNTX1RFWFQpPy5sZXQgewogICAgICAgICAgICAgICAgICAgIGRpc3Bvc2UoaXQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaW50ZW50LmdldFN0cmluZ0V4dHJhKCJhY3Rpb24iKSA9PSAicmVhZEFsb3VkIiAtPiB7CiAgICAgICAgICAgICAgICBNZWRpYUJ1dHRvblJlY2VpdmVyLnJlYWRBbG91ZChhcHBDdHgsIGZhbHNlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRpc3Bvc2UodGV4dDogU3RyaW5nKSB7CiAgICAgICAgaWYgKHRleHQuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICB2YWwgdXJscyA9IHRleHQuc3BsaXQoIlxccyIudG9SZWdleCgpKS5kcm9wTGFzdFdoaWxlIHsgaXQuaXNFbXB0eSgpIH0udG9UeXBlZEFycmF5KCkKICAgICAgICB2YWwgcmVzdWx0ID0gU3RyaW5nQnVpbGRlcigpCiAgICAgICAgZm9yICh1cmwgaW4gdXJscykgewogICAgICAgICAgICBpZiAodXJsLm1hdGNoZXMoImh0dHAuKyIudG9SZWdleCgpKSkKICAgICAgICAgICAgICAgIHJlc3VsdC5hcHBlbmQoIlxuIikuYXBwZW5kKHVybC50cmltIHsgaXQgPD0gJyAnIH0pCiAgICAgICAgfQogICAgICAgIGlmIChyZXN1bHQubGVuZ3RoID4gMSkgewogICAgICAgICAgICBzdGFydEFjdGl2aXR5PE1haW5BY3Rpdml0eT4oKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIFNlYXJjaEFjdGl2aXR5LnN0YXJ0KHRoaXMsIHRleHQpCiAgICAgICAgfQogICAgfQp9
+package io.legado.app.receiver
+
+import android.annotation.SuppressLint
+import android.content.Intent
+import android.os.Build
+import android.os.Bundle
+import androidx.appcompat.app.AppCompatActivity
+import io.legado.app.ui.book.search.SearchActivity
+import io.legado.app.ui.main.MainActivity
+import io.legado.app.utils.startActivity
+import splitties.init.appCtx
+
+class SharedReceiverActivity : AppCompatActivity() {
+
+    private val receivingType = "text/plain"
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        initIntent()
+        finish()
+    }
+
+    @SuppressLint("ObsoleteSdkInt")
+    private fun initIntent() {
+        when {
+            intent.action == Intent.ACTION_SEND && intent.type == receivingType -> {
+                intent.getStringExtra(Intent.EXTRA_TEXT)?.let {
+                    dispose(it)
+                }
+            }
+            Build.VERSION.SDK_INT >= Build.VERSION_CODES.M
+                    && intent.action == Intent.ACTION_PROCESS_TEXT
+                    && intent.type == receivingType -> {
+                intent.getStringExtra(Intent.EXTRA_PROCESS_TEXT)?.let {
+                    dispose(it)
+                }
+            }
+            intent.getStringExtra("action") == "readAloud" -> {
+                MediaButtonReceiver.readAloud(appCtx, false)
+            }
+        }
+    }
+
+    private fun dispose(text: String) {
+        if (text.isBlank()) {
+            return
+        }
+        val urls = text.split("\\s".toRegex()).dropLastWhile { it.isEmpty() }.toTypedArray()
+        val result = StringBuilder()
+        for (url in urls) {
+            if (url.matches("http.+".toRegex()))
+                result.append("\n").append(url.trim { it <= ' ' })
+        }
+        if (result.length > 1) {
+            startActivity<MainActivity>()
+        } else {
+            SearchActivity.start(this, text)
+        }
+    }
+}

@@ -1,1 +1,406 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuUHJlZmVyS2V5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuQ2FjaGVNYW5hZ2VyCmltcG9ydCBpby5sZWdhZG8uYXBwLnNlcnZpY2UuQXV0b1Rhc2tTZXJ2aWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTUQ1VXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZkJvb2xlYW4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhY2tUcmFjZVN0cgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMuTXV0ZXgKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgamF2YS50ZXh0LlNpbXBsZURhdGVGb3JtYXQKaW1wb3J0IGphdmEudXRpbC5EYXRlCmltcG9ydCBqYXZhLnV0aWwuTG9jYWxlCgovKiogVHJhbnNhY3Rpb25hbCBwZXJzaXN0ZW5jZSBmYWNhZGUuIEV4ZWN1dGlvbiBhbmQgQW5kcm9pZCBzY2hlZHVsaW5nIGFyZSBzZXBhcmF0ZSBsYXllcnMuICovCm9iamVjdCBBdXRvVGFzayB7CiAgICBjb25zdCB2YWwgU09VUkNFX0tFWSA9ICJhdXRvX3Rhc2siCiAgICBjb25zdCB2YWwgU09VUkNFX1RZUEUgPSAiYXV0b1Rhc2siCiAgICAvKiogRXhwbGljaXQgZXh0cmFzIHVzZWQgd2hlbiBvcGVuaW5nIHRoZSBzb3VyY2UtbG9naW4gc2NyZWVuIGZvciBhIHRhc2suICovCiAgICBjb25zdCB2YWwgRVhUUkFfVEFTS19JRCA9ICJhdXRvVGFza0lkIgogICAgY29uc3QgdmFsIEVYVFJBX1NPVVJDRV9LRVkgPSAiYXV0b1Rhc2tTb3VyY2VLZXkiCiAgICBjb25zdCB2YWwgREVGQVVMVF9DUk9OID0gQXV0b1Rhc2tSdWxlLkRFRkFVTFRfQ1JPTgogICAgcHJpdmF0ZSBjb25zdCB2YWwgQk9PS19UQVNLX1BSRUZJWCA9ICJib29rX3VwZGF0ZToiCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfTE9HX0xFTkdUSCA9IDRfMDAwCiAgICBwcml2YXRlIHZhbCBzaGFyZWRFeGVjdXRpb25Mb2NrID0gTXV0ZXgoKQoKICAgIC8qKiBTdGFibGUgSUQgc2hhcmVkIGJ5IGJvb2sgZGV0YWlscywgYm9va3NoZWxmIGJhdGNoIGFjdGlvbnMgYW5kIGRlbGV0aW9uLiAqLwogICAgZnVuIGJvb2tUYXNrSWQoYm9va1VybDogU3RyaW5nKTogU3RyaW5nID0KICAgICAgICBCT09LX1RBU0tfUFJFRklYICsgTUQ1VXRpbHMubWQ1RW5jb2RlMTYoYm9va1VybCkKCiAgICAvKioKICAgICAqIEJ1aWxkcyB0aGUgc21hbGwgSlMgdmFsdWUgY29uc3VtZWQgYnkgW0F1dG9UYXNrUHJvdG9jb2xdLiBLZWVwaW5nIHRoZQogICAgICogYm9vayBVUkwgaW4gdGhlIGFjdGlvbiAocmF0aGVyIHRoYW4gaW4gdGhlIHRhc2sgaWQgYWxvbmUpIG1ha2VzIGV4cG9ydGVkCiAgICAgKiBydWxlcyBwb3J0YWJsZSBhbmQgbGV0cyB0aGUgcHJvdG9jb2wgdmFsaWRhdGUgdGhlIHRhcmdldCBleHBsaWNpdGx5LgogICAgICovCiAgICBmdW4gYnVpbGRCb29rVXBkYXRlU2NyaXB0KAogICAgICAgIGJvb2tVcmw6IFN0cmluZywKICAgICAgICBub3RpZnlFbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgICAgICBjYWNoZUVuYWJsZWQ6IEJvb2xlYW4gPSBmYWxzZQogICAgKTogU3RyaW5nIHsKICAgICAgICByZXF1aXJlKGJvb2tVcmwuaXNOb3RCbGFuaygpKSB7ICJib29rVXJsIG11c3Qgbm90IGJlIGJsYW5rIiB9CiAgICAgICAgdmFsIGFjdGlvbiA9IGxpbmtlZE1hcE9mPFN0cmluZywgQW55Pz4oCiAgICAgICAgICAgICJ0eXBlIiB0byAicmVmcmVzaFRvYyIsCiAgICAgICAgICAgICJib29rVXJsIiB0byBib29rVXJsLAogICAgICAgICAgICAibm90aWZ5IiB0byBsaW5rZWRNYXBPZjxTdHJpbmcsIEFueT8+KAogICAgICAgICAgICAgICAgImVuYWJsZSIgdG8gbm90aWZ5RW5hYmxlZCwKICAgICAgICAgICAgICAgICJtaW5Db3VudCIgdG8gMQogICAgICAgICAgICApLAogICAgICAgICAgICAiY2FjaGUiIHRvIGxpbmtlZE1hcE9mPFN0cmluZywgQW55Pz4oImVuYWJsZSIgdG8gY2FjaGVFbmFibGVkKQogICAgICAgICkKICAgICAgICB2YWwgcGF5bG9hZCA9IGxpbmtlZE1hcE9mPFN0cmluZywgQW55Pz4oImFjdGlvbnMiIHRvIGxpc3RPZihhY3Rpb24pKQogICAgICAgIHJldHVybiAidmFyIF9fYXV0b1Rhc2sgPSAke0dTT04udG9Kc29uKHBheWxvYWQpfTtcbl9fYXV0b1Rhc2siCiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGFsbCgpOiBMaXN0PEF1dG9UYXNrUnVsZT4gewogICAgICAgIG1pZ3JhdGVMZWdhY3lSdWxlc0lmTmVlZGVkKCkKICAgICAgICByZXR1cm4gYXBwRGIuYXV0b1Rhc2tSdWxlRGFvLmFsbCgpCiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGZsb3dBbGwoKTogRmxvdzxMaXN0PEF1dG9UYXNrUnVsZT4+IHsKICAgICAgICBtaWdyYXRlTGVnYWN5UnVsZXNJZk5lZWRlZCgpCiAgICAgICAgcmV0dXJuIGFwcERiLmF1dG9UYXNrUnVsZURhby5mbG93QWxsKCkKICAgIH0KCiAgICAvKioKICAgICAqIFJlc29sdmVzIGEgcGVyc2lzdGVkIHRhc2sgYnkgaXRzIHN0YWJsZSBpZC4gVGhlIGxvb2t1cCBpcyBhbHNvIHVzZWQgYnkKICAgICAqIGVudHJ5IHBvaW50cyB0aGF0IGNhbiBydW4gYmVmb3JlIHRoZSB0YXNrIHNjcmVlbiBoYXMgb3BlbmVkLCBzbyBpdCBtdXN0CiAgICAgKiBwZXJmb3JtIHRoZSBsZWdhY3ktY2FjaGUgbWlncmF0aW9uIGl0c2VsZiByYXRoZXIgdGhhbiByZWx5aW5nIG9uCiAgICAgKiBbYWxsXSBvciBbZmxvd0FsbF0gaGF2aW5nIGJlZW4gY2FsbGVkIGZpcnN0LgogICAgICovCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gZ2V0KGlkOiBTdHJpbmcpOiBBdXRvVGFza1J1bGU/IHsKICAgICAgICB2YWwgbm9ybWFsaXplZElkID0gaWQudHJpbSgpLnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9ID86IHJldHVybiBudWxsCiAgICAgICAgbWlncmF0ZUxlZ2FjeVJ1bGVzSWZOZWVkZWQoKQogICAgICAgIHJldHVybiBhcHBEYi5hdXRvVGFza1J1bGVEYW8uZ2V0KG5vcm1hbGl6ZWRJZCkKICAgICAgICAgICAgPzogYXBwRGIuYXV0b1Rhc2tSdWxlRGFvLmFsbCgpLmZpcnN0T3JOdWxsIHsgaXQuaWQudHJpbSgpID09IG5vcm1hbGl6ZWRJZCB9CiAgICB9CgogICAgLyoqCiAgICAgKiBSZXNvbHZlcyB0aGUgaWQgY2FycmllZCBieSBhIHRlbXBvcmFyeSBzb3VyY2Uga2V5IHN1Y2ggYXMKICAgICAqIGBhdXRvX3Rhc2s6PGlkPmAuIFByZWZpeCBtYXRjaGluZyBpcyBkZWxpYmVyYXRlbHkgY2FzZS1pbnNlbnNpdGl2ZSBzbwogICAgICogbGlua3MgcHJvZHVjZWQgYnkgb2xkZXIgYnVpbGRzIHJlbWFpbiB1c2FibGUuCiAgICAgKi8KICAgIGZ1biBnZXRCeVNvdXJjZUtleShyYXdTb3VyY2VLZXk6IFN0cmluZz8pOiBBdXRvVGFza1J1bGU/IHsKICAgICAgICB2YWwgY2FuZGlkYXRlcyA9IHNvdXJjZVRhc2tJZENhbmRpZGF0ZXMocmF3U291cmNlS2V5KS50b011dGFibGVMaXN0KCkKICAgICAgICBub3JtYWxpemVTb3VyY2VUYXNrSWQocmF3U291cmNlS2V5KT8ubGV0IHsgbm9ybWFsaXplZCAtPgogICAgICAgICAgICAvLyBBbHNvIHByb2JlIGNhbm9uaWNhbCBwcmVmaXhlcy4gQSBmZXcgZWFybHkgZXhwb3J0cyBwZXJzaXN0ZWQgdGhlCiAgICAgICAgICAgIC8vIHByZWZpeCBhcyBwYXJ0IG9mIHRoZSBwcmltYXJ5IGtleSBpdHNlbGYuCiAgICAgICAgICAgIGNhbmRpZGF0ZXMgKz0gc291cmNlS2V5KG5vcm1hbGl6ZWQpCiAgICAgICAgICAgIGNhbmRpZGF0ZXMgKz0gIkF1dG9UYXNrOiRub3JtYWxpemVkIgogICAgICAgICAgICBjYW5kaWRhdGVzICs9ICJhdXRvLXRhc2s6JG5vcm1hbGl6ZWQiCiAgICAgICAgfQogICAgICAgIHJldHVybiBjYW5kaWRhdGVzCiAgICAgICAgICAgIC5kaXN0aW5jdCgpCiAgICAgICAgICAgIC5hc1NlcXVlbmNlKCkKICAgICAgICAgICAgLm1hcE5vdE51bGwoOjpnZXQpCiAgICAgICAgICAgIC5maXJzdE9yTnVsbCgpCiAgICB9CgogICAgZnVuIHNvdXJjZUtleSh0YXNrSWQ6IFN0cmluZyk6IFN0cmluZyA9ICIkU09VUkNFX0tFWToke3Rhc2tJZC50cmltKCl9IgoKICAgIGZ1biBpc0F1dG9UYXNrVHlwZSh0eXBlOiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHR5cGU/LnRyaW0oKT8uZXF1YWxzKFNPVVJDRV9UWVBFLCBpZ25vcmVDYXNlID0gdHJ1ZSkgPT0gdHJ1ZSB8fAogICAgICAgICAgICB0eXBlPy50cmltKCk/LmVxdWFscyhTT1VSQ0VfS0VZLCBpZ25vcmVDYXNlID0gdHJ1ZSkgPT0gdHJ1ZSB8fAogICAgICAgICAgICB0eXBlPy50cmltKCk/LmVxdWFscygiYXV0by10YXNrIiwgaWdub3JlQ2FzZSA9IHRydWUpID09IHRydWUKICAgIH0KCiAgICAvKiogUmV0dXJucyB0cnVlIGZvciBhIGtleSB3aXRoIGFueSBvZiB0aGUgcHJlZml4ZXMgZW1pdHRlZCBieSBvbGQgYnVpbGRzLiAqLwogICAgZnVuIGlzQXV0b1Rhc2tTb3VyY2VLZXkodmFsdWU6IFN0cmluZz8pOiBCb29sZWFuIHsKICAgICAgICB2YWwgdGV4dCA9IHZhbHVlPy50cmltKCkub3JFbXB0eSgpCiAgICAgICAgdmFsIHNlcGFyYXRvciA9IHRleHQuaW5kZXhPZignOicpCiAgICAgICAgaWYgKHNlcGFyYXRvciA8PSAwKSByZXR1cm4gZmFsc2UKICAgICAgICB2YWwgcHJlZml4ID0gdGV4dC5zdWJzdHJpbmcoMCwgc2VwYXJhdG9yKQogICAgICAgIHJldHVybiBwcmVmaXguZXF1YWxzKFNPVVJDRV9LRVksIGlnbm9yZUNhc2UgPSB0cnVlKSB8fAogICAgICAgICAgICBwcmVmaXguZXF1YWxzKFNPVVJDRV9UWVBFLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfHwKICAgICAgICAgICAgcHJlZml4LmVxdWFscygiYXV0by10YXNrIiwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICB9CgogICAgLyoqCiAgICAgKiBSZXNvbHZlcyB0aGUgdGFzayBpZCBjYXJyaWVkIGJ5IGEgbG9naW4gSW50ZW50LiBUaGUgZGVkaWNhdGVkIGV4dHJhcyBhcmUKICAgICAqIHByZWZlcnJlZCwgd2hpbGUgdGhlIHBsYWluIGBrZXlgL2B0YXNrSWRgIG5hbWVzIGtlZXAgbGlua3MgZnJvbSBvbGRlcgogICAgICogYnVpbGRzIHdvcmtpbmcuIFRoaXMgZnVuY3Rpb24gaXMgcHVyZSBzbyBpdHMgY29tcGF0aWJpbGl0eSBjb250cmFjdCBjYW4KICAgICAqIGJlIGNvdmVyZWQgd2l0aG91dCBjcmVhdGluZyBhbiBBbmRyb2lkIGFjdGl2aXR5IG9yIGRhdGFiYXNlLgogICAgICovCiAgICBmdW4gcmVzb2x2ZVRhc2tJZCgKICAgICAgICBzb3VyY2VUeXBlOiBTdHJpbmc/LAogICAgICAgIGtleTogU3RyaW5nPywKICAgICAgICB0YXNrSWQ6IFN0cmluZz8gPSBudWxsLAogICAgICAgIHNvdXJjZUtleTogU3RyaW5nPyA9IG51bGwKICAgICk6IFN0cmluZz8gewogICAgICAgIHZhbCBlbWJlZGRlZFR5cGVJZCA9IHNvdXJjZVR5cGUKICAgICAgICAgICAgPy50YWtlSWYoOjppc0F1dG9UYXNrU291cmNlS2V5KQogICAgICAgICAgICA/LmxldCg6Om5vcm1hbGl6ZVNvdXJjZVRhc2tJZCkKICAgICAgICB2YWwgZGVkaWNhdGVkVGFza0lkID0gdGFza0lkPy50cmltKCk/LnRha2VJZiB7IGl0LmlzTm90RW1wdHkoKSB9CiAgICAgICAgdmFsIGRlZGljYXRlZFNvdXJjZUtleSA9IHNvdXJjZUtleT8udHJpbSgpPy50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfQogICAgICAgIHZhbCBrZXlWYWx1ZSA9IGtleT8udHJpbSgpPy50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfQogICAgICAgIHZhbCBjYW5kaWRhdGUgPSB3aGVuIHsKICAgICAgICAgICAgZW1iZWRkZWRUeXBlSWQgIT0gbnVsbCAtPiBlbWJlZGRlZFR5cGVJZAogICAgICAgICAgICBpc0F1dG9UYXNrVHlwZShzb3VyY2VUeXBlKSAtPiBkZWRpY2F0ZWRUYXNrSWQKICAgICAgICAgICAgICAgID86IGRlZGljYXRlZFNvdXJjZUtleT8ubGV0KDo6bm9ybWFsaXplU291cmNlVGFza0lkKQogICAgICAgICAgICAgICAgPzoga2V5VmFsdWU/LmxldCg6Om5vcm1hbGl6ZVNvdXJjZVRhc2tJZCkKICAgICAgICAgICAgZGVkaWNhdGVkU291cmNlS2V5ICE9IG51bGwgJiYgaXNBdXRvVGFza1NvdXJjZUtleShkZWRpY2F0ZWRTb3VyY2VLZXkpIC0+CiAgICAgICAgICAgICAgICBub3JtYWxpemVTb3VyY2VUYXNrSWQoZGVkaWNhdGVkU291cmNlS2V5KQogICAgICAgICAgICBrZXlWYWx1ZSAhPSBudWxsICYmIGlzQXV0b1Rhc2tTb3VyY2VLZXkoa2V5VmFsdWUpIC0+CiAgICAgICAgICAgICAgICBub3JtYWxpemVTb3VyY2VUYXNrSWQoa2V5VmFsdWUpCiAgICAgICAgICAgIGRlZGljYXRlZFRhc2tJZCAhPSBudWxsIC0+IGRlZGljYXRlZFRhc2tJZAogICAgICAgICAgICBlbHNlIC0+IG51bGwKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGNhbmRpZGF0ZT8udHJpbSgpPy50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfQogICAgfQoKICAgIGZ1biBub3JtYWxpemVTb3VyY2VUYXNrSWQoc291cmNlS2V5OiBTdHJpbmc/KTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIHNvdXJjZVRhc2tJZENhbmRpZGF0ZXMoc291cmNlS2V5KS5sYXN0T3JOdWxsKCkKICAgIH0KCiAgICAvKiogSW5jbHVkZXMgdGhlIG9yaWdpbmFsIGtleSBzbyBkYXRhYmFzZXMgZnJvbSBhbiBvbGRlciBidWlsZCByZW1haW4gcmVhZGFibGUuICovCiAgICBmdW4gc291cmNlVGFza0lkQ2FuZGlkYXRlcyhzb3VyY2VLZXk6IFN0cmluZz8pOiBMaXN0PFN0cmluZz4gewogICAgICAgIHZhciB2YWx1ZSA9IHNvdXJjZUtleT8udHJpbSgpPy50YWtlSWYgeyBpdC5pc05vdEVtcHR5KCkgfSA/OiByZXR1cm4gZW1wdHlMaXN0KCkKICAgICAgICB2YWwgY2FuZGlkYXRlcyA9IGxpbmtlZFNldE9mPFN0cmluZz4oKQogICAgICAgIHdoaWxlICh2YWx1ZS5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgdmFsIHNlcGFyYXRvciA9IHZhbHVlLmluZGV4T2YoJzonKQogICAgICAgICAgICBpZiAoc2VwYXJhdG9yID4gMCAmJiBpc0F1dG9UYXNrUHJlZml4KHZhbHVlLnN1YnN0cmluZygwLCBzZXBhcmF0b3IpKSkgewogICAgICAgICAgICAgICAgdmFsIG5leHQgPSB2YWx1ZS5zdWJzdHJpbmcoc2VwYXJhdG9yICsgMSkudHJpbSgpCiAgICAgICAgICAgICAgICBpZiAobmV4dC5pc0VtcHR5KCkpIGJyZWFrCiAgICAgICAgICAgICAgICBjYW5kaWRhdGVzICs9IHZhbHVlCiAgICAgICAgICAgICAgICB2YWx1ZSA9IG5leHQKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGNhbmRpZGF0ZXMgKz0gdmFsdWUKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGNhbmRpZGF0ZXMudG9MaXN0KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBpc0F1dG9UYXNrUHJlZml4KHByZWZpeDogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHByZWZpeC5lcXVhbHMoU09VUkNFX0tFWSwgaWdub3JlQ2FzZSA9IHRydWUpIHx8CiAgICAgICAgICAgIHByZWZpeC5lcXVhbHMoU09VUkNFX1RZUEUsIGlnbm9yZUNhc2UgPSB0cnVlKSB8fAogICAgICAgICAgICBwcmVmaXguZXF1YWxzKCJhdXRvLXRhc2siLCBpZ25vcmVDYXNlID0gdHJ1ZSkKICAgIH0KCiAgICAvKiogTXV0YWJsZSBjb3B5IGtlcHQgZm9yIGNhbGxlcnMgdGhhdCBuZWVkIHRvIGJ1aWxkIGEgYmF0Y2ggb3BlcmF0aW9uLiAqLwogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGdldFJ1bGVzKCk6IE11dGFibGVMaXN0PEF1dG9UYXNrUnVsZT4gPSBhbGwoKS50b011dGFibGVMaXN0KCkKCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gdXBzZXJ0KHJ1bGU6IEF1dG9UYXNrUnVsZSk6IEF1dG9UYXNrUnVsZSB7CiAgICAgICAgdmFsIGVycm9ycyA9IEF1dG9UYXNrUnVsZVZhbGlkYXRvci52YWxpZGF0ZShydWxlKQogICAgICAgIHJlcXVpcmUoZXJyb3JzLmlzRW1wdHkoKSkgeyAiSW52YWxpZCBBdXRvVGFzayBydWxlOiAkZXJyb3JzIiB9CiAgICAgICAgdmFsIHN0b3JlZCA9IGFwcERiLnJ1bkluVHJhbnNhY3Rpb248QXV0b1Rhc2tSdWxlPiB7CiAgICAgICAgICAgIHZhbCBleGlzdGluZyA9IGFwcERiLmF1dG9UYXNrUnVsZURhby5nZXQocnVsZS5pZCkKICAgICAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBydWxlLmNvcHkoCiAgICAgICAgICAgICAgICBpZCA9IHJ1bGUuaWQudHJpbSgpLAogICAgICAgICAgICAgICAgbmFtZSA9IHJ1bGUubmFtZS50cmltKCksCiAgICAgICAgICAgICAgICBjcm9uID0gcnVsZS5jcm9uPy50cmltKCksCiAgICAgICAgICAgICAgICBzY3JpcHQgPSBydWxlLm5vcm1hbGl6ZWRTY3JpcHQoKSwKICAgICAgICAgICAgICAgIHNvcnRPcmRlciA9IGV4aXN0aW5nPy5zb3J0T3JkZXIKICAgICAgICAgICAgICAgICAgICA/OiAoKGFwcERiLmF1dG9UYXNrUnVsZURhby5tYXhPcmRlcigpID86IC0xKSArIDEpCiAgICAgICAgICAgICkKICAgICAgICAgICAgYXBwRGIuYXV0b1Rhc2tSdWxlRGFvLmluc2VydChub3JtYWxpemVkKQogICAgICAgICAgICBub3JtYWxpemVkCiAgICAgICAgfQogICAgICAgIHJlZnJlc2hTY2hlZHVsZSgpCiAgICAgICAgcmV0dXJuIHN0b3JlZAogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biB1cGRhdGUoaWQ6IFN0cmluZywgdHJhbnNmb3JtOiAoQXV0b1Rhc2tSdWxlKSAtPiBBdXRvVGFza1J1bGUpOiBBdXRvVGFza1J1bGU/IHsKICAgICAgICB2YWwgZXhpc3RpbmcgPSBhcHBEYi5hdXRvVGFza1J1bGVEYW8uZ2V0KGlkKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBjYW5kaWRhdGUgPSB0cmFuc2Zvcm0oZXhpc3RpbmcpLmNvcHkoaWQgPSBleGlzdGluZy5pZCwgc29ydE9yZGVyID0gZXhpc3Rpbmcuc29ydE9yZGVyKQogICAgICAgIHJldHVybiB1cHNlcnQoY2FuZGlkYXRlKQogICAgfQoKICAgIC8qKiBQZXJzaXN0cyBleGVjdXRpb24gbWV0YWRhdGEgd2l0aG91dCByZS12YWxpZGF0aW5nIHRoZSB1c2VyLWF1dGhvcmVkIHJ1bGUuICovCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gdXBkYXRlUnVudGltZShpZDogU3RyaW5nLCB0cmFuc2Zvcm06IChBdXRvVGFza1J1bGUpIC0+IEF1dG9UYXNrUnVsZSk6IEF1dG9UYXNrUnVsZT8gewogICAgICAgIHZhbCBleGlzdGluZyA9IGFwcERiLmF1dG9UYXNrUnVsZURhby5nZXQoaWQpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIHVwZGF0ZWQgPSB0cmFuc2Zvcm0oZXhpc3RpbmcpLmNvcHkoaWQgPSBleGlzdGluZy5pZCwgc29ydE9yZGVyID0gZXhpc3Rpbmcuc29ydE9yZGVyKQogICAgICAgIHJldHVybiB1cGRhdGVkLnRha2VJZiB7IGFwcERiLmF1dG9UYXNrUnVsZURhby51cGRhdGUoaXQpID09IDEgfQogICAgfQoKICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBzZXRFbmFibGVkKGlkOiBTdHJpbmcsIGVuYWJsZWQ6IEJvb2xlYW4pOiBCb29sZWFuIHsKICAgICAgICB2YWwgZXhpc3RpbmcgPSBhcHBEYi5hdXRvVGFza1J1bGVEYW8uZ2V0KGlkKSA/OiByZXR1cm4gZmFsc2UKICAgICAgICBpZiAoZW5hYmxlZCkgewogICAgICAgICAgICByZXF1aXJlKEF1dG9UYXNrUnVsZVZhbGlkYXRvci5pc1ZhbGlkKGV4aXN0aW5nKSkgeyAiQ2Fubm90IGVuYWJsZSBhbiBpbnZhbGlkIEF1dG9UYXNrIHJ1bGUiIH0KICAgICAgICB9CiAgICAgICAgdmFsIGNoYW5nZWQgPSBhcHBEYi5hdXRvVGFza1J1bGVEYW8udXBkYXRlRW5hYmxlZChpZCwgZW5hYmxlZCkgPT0gMQogICAgICAgIGlmIChjaGFuZ2VkKSByZWZyZXNoU2NoZWR1bGUoKQogICAgICAgIHJldHVybiBjaGFuZ2VkCiAgICB9CgogICAgQFN5bmNocm9uaXplZAogICAgZnVuIGRlbGV0ZShpZDogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGNoYW5nZWQgPSBhcHBEYi5hdXRvVGFza1J1bGVEYW8uZGVsZXRlKGlkKSA9PSAxCiAgICAgICAgaWYgKGNoYW5nZWQpIHJlZnJlc2hTY2hlZHVsZSgpCiAgICAgICAgcmV0dXJuIGNoYW5nZWQKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gZGVsZXRlKHZhcmFyZyBpZHM6IFN0cmluZyk6IEludCB7CiAgICAgICAgaWYgKGlkcy5pc0VtcHR5KCkpIHJldHVybiAwCiAgICAgICAgdmFsIGRlbGV0ZWQgPSBhcHBEYi5ydW5JblRyYW5zYWN0aW9uPEludD4gewogICAgICAgICAgICBpZHMuZGlzdGluY3QoKS5jb3VudCB7IGFwcERiLmF1dG9UYXNrUnVsZURhby5kZWxldGUoaXQpID09IDEgfQogICAgICAgIH0KICAgICAgICBpZiAoZGVsZXRlZCA+IDApIHJlZnJlc2hTY2hlZHVsZSgpCiAgICAgICAgcmV0dXJuIGRlbGV0ZWQKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gdXBzZXJ0KHJ1bGVzOiBMaXN0PEF1dG9UYXNrUnVsZT4pOiBMaXN0PEF1dG9UYXNrUnVsZT4gewogICAgICAgIGlmIChydWxlcy5pc0VtcHR5KCkpIHJldHVybiBlbXB0eUxpc3QoKQogICAgICAgIHZhbCBzdG9yZWQgPSBhcHBEYi5ydW5JblRyYW5zYWN0aW9uPExpc3Q8QXV0b1Rhc2tSdWxlPj4gewogICAgICAgICAgICBydWxlcy5tYXAgeyBydWxlIC0+IHVwc2VydEluVHJhbnNhY3Rpb24ocnVsZSkgfQogICAgICAgIH0KICAgICAgICByZWZyZXNoU2NoZWR1bGUoKQogICAgICAgIHJldHVybiBzdG9yZWQKICAgIH0KCiAgICBAU3luY2hyb25pemVkCiAgICBmdW4gcmVvcmRlcihvcmRlcmVkSWRzOiBMaXN0PFN0cmluZz4pIHsKICAgICAgICBhcHBEYi5ydW5JblRyYW5zYWN0aW9uIHsKICAgICAgICAgICAgdmFsIGV4aXN0aW5nID0gYXBwRGIuYXV0b1Rhc2tSdWxlRGFvLmFsbCgpCiAgICAgICAgICAgIHZhbCBieUlkID0gZXhpc3RpbmcuYXNzb2NpYXRlQnkoQXV0b1Rhc2tSdWxlOjppZCkKICAgICAgICAgICAgdmFsIHNlZW4gPSBIYXNoU2V0PFN0cmluZz4oZXhpc3Rpbmcuc2l6ZSkKICAgICAgICAgICAgdmFsIG9yZGVyZWQgPSBidWlsZExpc3QoZXhpc3Rpbmcuc2l6ZSkgewogICAgICAgICAgICAgICAgb3JkZXJlZElkcy5mb3JFYWNoIHsgaWQgLT4KICAgICAgICAgICAgICAgICAgICBpZiAoc2Vlbi5hZGQoaWQpKSBieUlkW2lkXT8ubGV0KDo6YWRkKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZXhpc3RpbmcuZm9yRWFjaCB7IHJ1bGUgLT4gaWYgKHNlZW4uYWRkKHJ1bGUuaWQpKSBhZGQocnVsZSkgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIG9yZGVyZWQuZm9yRWFjaEluZGV4ZWQgeyBpbmRleCwgcnVsZSAtPgogICAgICAgICAgICAgICAgYXBwRGIuYXV0b1Rhc2tSdWxlRGFvLnVwZGF0ZU9yZGVyKHJ1bGUuaWQsIGluZGV4KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJlZnJlc2hTY2hlZHVsZSgpCiAgICB9CgogICAgLyoqIEJ1aWxkcyB0aGUgdGVtcG9yYXJ5IHNvdXJjZSBvYmplY3QgdXNlZCB0byBleGVjdXRlIG9uZSB0YXNrJ3Mgc2NyaXB0LiAqLwogICAgZnVuIGJ1aWxkU291cmNlKHRhc2s6IEF1dG9UYXNrUnVsZSk6IEJvb2tTb3VyY2UgPSBCb29rU291cmNlKAogICAgICAgIGJvb2tTb3VyY2VVcmwgPSBzb3VyY2VLZXkodGFzay5pZCksCiAgICAgICAgYm9va1NvdXJjZU5hbWUgPSB0YXNrLm5hbWUKICAgICkuYXBwbHkgewogICAgICAgIGpzTGliID0gdGFzay5qc0xpYgogICAgICAgIGhlYWRlciA9IHRhc2suaGVhZGVyCiAgICAgICAgY29uY3VycmVudFJhdGUgPSB0YXNrLmNvbmN1cnJlbnRSYXRlCiAgICAgICAgZW5hYmxlZENvb2tpZUphciA9IHRhc2suZW5hYmxlZENvb2tpZUphcgogICAgICAgIGxvZ2luVXJsID0gdGFzay5sb2dpblVybAogICAgICAgIGxvZ2luVWkgPSB0YXNrLmxvZ2luVWkKICAgICAgICBsb2dpbkNoZWNrSnMgPSB0YXNrLmxvZ2luQ2hlY2tKcwogICAgfQoKICAgIC8qKgogICAgICogQ3JlYXRlcyB0aGUgb25lIGV4ZWN1dGlvbiBwaXBlbGluZSB1c2VkIGJ5IGJvdGggdGhlIHNjaGVkdWxlciBhbmQgdGhlCiAgICAgKiBmb3JlZ3JvdW5kIHRhc2sgZGVidWdnZXIuIFRoZSBzaGFyZWQgbG9jayBwcmV2ZW50cyBhIG1hbnVhbCBydW4gZnJvbQogICAgICogcmFjaW5nIGEgYmFja2dyb3VuZCByZWZyZXNoIG9wZXJhdGlvbi4KICAgICAqLwogICAgZnVuIGV4ZWN1dGlvbkNvb3JkaW5hdG9yKGNvbnRleHQ6IENvbnRleHQgPSBhcHBDdHgpOiBBdXRvVGFza0V4ZWN1dGlvbkNvb3JkaW5hdG9yIHsKICAgICAgICByZXR1cm4gQXV0b1Rhc2tFeGVjdXRpb25Db29yZGluYXRvcigKICAgICAgICAgICAgc2NyaXB0RXhlY3V0b3IgPSB7IHJ1bGUgLT4KICAgICAgICAgICAgICAgIGJ1aWxkU291cmNlKHJ1bGUpLmV2YWxKUyhydWxlLm5vcm1hbGl6ZWRTY3JpcHQoKSkKICAgICAgICAgICAgfSwKICAgICAgICAgICAgYWN0aW9uSGFuZGxlciA9IHsgcnVsZSwgdmFsdWUsIGxvZ2dlciAtPgogICAgICAgICAgICAgICAgQXV0b1Rhc2tQcm90b2NvbC5oYW5kbGUoCiAgICAgICAgICAgICAgICAgICAgcmVzdWx0ID0gdmFsdWUsCiAgICAgICAgICAgICAgICAgICAgY29udGV4dCA9IGNvbnRleHQuYXBwbGljYXRpb25Db250ZXh0LAogICAgICAgICAgICAgICAgICAgIHRhc2tOYW1lID0gcnVsZS5uYW1lLAogICAgICAgICAgICAgICAgICAgIGxvZ2dlciA9IGxvZ2dlcgogICAgICAgICAgICAgICAgKS5sZXQgeyBoYW5kbGVkIC0+CiAgICAgICAgICAgICAgICAgICAgQXV0b1Rhc2tBY3Rpb25SZXN1bHQoCiAgICAgICAgICAgICAgICAgICAgICAgIGhhbmRsZWQgPSBoYW5kbGVkLmhhbmRsZWQsCiAgICAgICAgICAgICAgICAgICAgICAgIHN1bW1hcmllcyA9IGhhbmRsZWQuZGV0YWlscywKICAgICAgICAgICAgICAgICAgICAgICAgZGV0YWlsID0gaGFuZGxlZC5zdW1tYXJ5CiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9LAogICAgICAgICAgICBleGVjdXRpb25Mb2NrID0gc2hhcmVkRXhlY3V0aW9uTG9jawogICAgICAgICkKICAgIH0KCiAgICBmdW4gbm9ybWFsaXplU2NyaXB0KHNjcmlwdDogU3RyaW5nKTogU3RyaW5nID0gQXV0b1Rhc2tSdWxlLm5vcm1hbGl6ZVNjcmlwdChzY3JpcHQpCgogICAgZnVuIHN0YXJ0KGNvbnRleHQ6IENvbnRleHQpID0gQXV0b1Rhc2tTZXJ2aWNlLnN0YXJ0KGNvbnRleHQpCgogICAgZnVuIHN0b3AoY29udGV4dDogQ29udGV4dCkgPSBBdXRvVGFza1NlcnZpY2Uuc3RvcChjb250ZXh0KQoKICAgIGZ1biByZWZyZXNoU2NoZWR1bGUoY29udGV4dDogQ29udGV4dCA9IGFwcEN0eCkgewogICAgICAgIGlmIChjb250ZXh0LmdldFByZWZCb29sZWFuKFByZWZlcktleS5hdXRvVGFza1NlcnZpY2UpKSB7CiAgICAgICAgICAgIEF1dG9UYXNrU2VydmljZS5yZWZyZXNoKGNvbnRleHQpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBidWlsZExhc3RMb2coCiAgICAgICAgbGluZXM6IExpc3Q8U3RyaW5nPiwKICAgICAgICBkZXRhaWw6IFN0cmluZz8sCiAgICAgICAgY29zdE1zOiBMb25nLAogICAgICAgIHJ1bkF0OiBMb25nCiAgICApOiBTdHJpbmcgPSBidWlsZFN0cmluZyB7CiAgICAgICAgYXBwZW5kKCJbT0tdICIpLmFwcGVuZChmb3JtYXRMb2dUaW1lKHJ1bkF0KSkuYXBwZW5kKCdcbicpCiAgICAgICAgYXBwZW5kKCLogJfml7Y6ICIpLmFwcGVuZChjb3N0TXMuY29lcmNlQXRMZWFzdCgwTCkpLmFwcGVuZCgibXMiKQogICAgICAgIGlmIChsaW5lcy5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgYXBwZW5kKCdcbicpLmFwcGVuZCgi5Yqo5L2cOiIpCiAgICAgICAgICAgIGxpbmVzLnRha2UoNjQpLmZvckVhY2ggeyBhcHBlbmQoJ1xuJykuYXBwZW5kKCItICIpLmFwcGVuZChpdCkgfQogICAgICAgIH0KICAgICAgICBkZXRhaWw/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9Py5sZXQgewogICAgICAgICAgICBhcHBlbmQoJ1xuJykuYXBwZW5kKCLov5Tlm546ICIpLmFwcGVuZChpdCkKICAgICAgICB9CiAgICB9LmlmQmxhbmsgeyAi5omn6KGM5a6M5oiQIiB9LnRha2UoTUFYX0xPR19MRU5HVEgpCgogICAgZnVuIGJ1aWxkRXJyb3JMb2cobXNnOiBTdHJpbmcsIGVycm9yOiBUaHJvd2FibGU/LCBydW5BdDogTG9uZyk6IFN0cmluZyA9IGJ1aWxkU3RyaW5nIHsKICAgICAgICBhcHBlbmQoIltGQUlMXSAiKS5hcHBlbmQoZm9ybWF0TG9nVGltZShydW5BdCkpLmFwcGVuZCgnXG4nKQogICAgICAgIGFwcGVuZCgi6ZSZ6K+vOiAiKS5hcHBlbmQobXNnKQogICAgICAgIGVycm9yPy5zdGFja1RyYWNlU3RyPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfT8ubGV0IHsKICAgICAgICAgICAgYXBwZW5kKCdcbicpLmFwcGVuZCgi5aCG5qCIOlxuIikuYXBwZW5kKGl0KQogICAgICAgIH0KICAgIH0udGFrZShNQVhfTE9HX0xFTkdUSCkKCiAgICAvKioKICAgICAqIFJldHVybnMgdHJ1ZSBvbmx5IHdoZW4gbGVnYWN5IGRhdGEgd2FzIGNvbW1pdHRlZCBhbmQgdGhlIG1hdGNoaW5nIGNhY2hlCiAgICAgKiByb3cgd2FzIHJlbW92ZWQgaW4gdGhlIHNhbWUgdHJhbnNhY3Rpb24uCiAgICAgKi8KICAgIEBTeW5jaHJvbml6ZWQKICAgIGZ1biBtaWdyYXRlTGVnYWN5UnVsZXNJZk5lZWRlZCgpOiBCb29sZWFuIHsKICAgICAgICBpZiAoYXBwRGIuYXV0b1Rhc2tSdWxlRGFvLmNvdW50KCkgIT0gMCkgcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIGxlZ2FjeUpzb24gPSBDYWNoZU1hbmFnZXIuZ2V0KEF1dG9UYXNrTGVnYWN5TWlncmF0aW9uLkNBQ0hFX0tFWSkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIHJ1bGVzID0gQXV0b1Rhc2tMZWdhY3lNaWdyYXRpb24ucGFyc2UobGVnYWN5SnNvbikuZ2V0T3JOdWxsKCkgPzogcmV0dXJuIGZhbHNlCiAgICAgICAgdmFsIG1pZ3JhdGVkID0gYXBwRGIucnVuSW5UcmFuc2FjdGlvbjxCb29sZWFuPiB7CiAgICAgICAgICAgIGlmIChhcHBEYi5hdXRvVGFza1J1bGVEYW8uY291bnQoKSAhPSAwKSByZXR1cm5AcnVuSW5UcmFuc2FjdGlvbiBmYWxzZQogICAgICAgICAgICBpZiAocnVsZXMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICBhcHBEYi5hdXRvVGFza1J1bGVEYW8uaW5zZXJ0KCpydWxlcy50b1R5cGVkQXJyYXkoKSkKICAgICAgICAgICAgICAgIGNoZWNrKGFwcERiLmF1dG9UYXNrUnVsZURhby5jb3VudCgpID09IHJ1bGVzLnNpemUpIHsKICAgICAgICAgICAgICAgICAgICAiQXV0b1Rhc2sgbGVnYWN5IG1pZ3JhdGlvbiBkaWQgbm90IHBlcnNpc3QgZXZlcnkgcnVsZSIKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBhcHBEYi5jYWNoZURhby5kZWxldGVJZlZhbHVlTWF0Y2hlcyhBdXRvVGFza0xlZ2FjeU1pZ3JhdGlvbi5DQUNIRV9LRVksIGxlZ2FjeUpzb24pCiAgICAgICAgICAgIHRydWUKICAgICAgICB9CiAgICAgICAgaWYgKG1pZ3JhdGVkKSBDYWNoZU1hbmFnZXIuZGVsZXRlTWVtb3J5KEF1dG9UYXNrTGVnYWN5TWlncmF0aW9uLkNBQ0hFX0tFWSkKICAgICAgICByZXR1cm4gbWlncmF0ZWQKICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cHNlcnRJblRyYW5zYWN0aW9uKHJ1bGU6IEF1dG9UYXNrUnVsZSk6IEF1dG9UYXNrUnVsZSB7CiAgICAgICAgdmFsIGVycm9ycyA9IEF1dG9UYXNrUnVsZVZhbGlkYXRvci52YWxpZGF0ZShydWxlKQogICAgICAgIHJlcXVpcmUoZXJyb3JzLmlzRW1wdHkoKSkgeyAiSW52YWxpZCBBdXRvVGFzayBydWxlOiAkZXJyb3JzIiB9CiAgICAgICAgdmFsIGV4aXN0aW5nID0gYXBwRGIuYXV0b1Rhc2tSdWxlRGFvLmdldChydWxlLmlkKQogICAgICAgIHZhbCBzdG9yZWQgPSBydWxlLmNvcHkoCiAgICAgICAgICAgIGlkID0gcnVsZS5pZC50cmltKCksCiAgICAgICAgICAgIG5hbWUgPSBydWxlLm5hbWUudHJpbSgpLAogICAgICAgICAgICBjcm9uID0gcnVsZS5jcm9uPy50cmltKCksCiAgICAgICAgICAgIHNjcmlwdCA9IHJ1bGUubm9ybWFsaXplZFNjcmlwdCgpLAogICAgICAgICAgICBzb3J0T3JkZXIgPSBleGlzdGluZz8uc29ydE9yZGVyCiAgICAgICAgICAgICAgICA/OiAoKGFwcERiLmF1dG9UYXNrUnVsZURhby5tYXhPcmRlcigpID86IC0xKSArIDEpCiAgICAgICAgKQogICAgICAgIGFwcERiLmF1dG9UYXNrUnVsZURhby5pbnNlcnQoc3RvcmVkKQogICAgICAgIHJldHVybiBzdG9yZWQKICAgIH0KCiAgICBwcml2YXRlIGZ1biBmb3JtYXRMb2dUaW1lKHRpbWU6IExvbmcpOiBTdHJpbmcgPQogICAgICAgIFNpbXBsZURhdGVGb3JtYXQoInl5eXktTU0tZGQgSEg6bW06c3MiLCBMb2NhbGUuZ2V0RGVmYXVsdCgpKS5mb3JtYXQoRGF0ZSh0aW1lKSkKfQo=
+package io.legado.app.model
+
+import android.content.Context
+import io.legado.app.constant.PreferKey
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BookSource
+import io.legado.app.help.CacheManager
+import io.legado.app.service.AutoTaskService
+import io.legado.app.utils.GSON
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.getPrefBoolean
+import io.legado.app.utils.stackTraceStr
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.sync.Mutex
+import splitties.init.appCtx
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+/** Transactional persistence facade. Execution and Android scheduling are separate layers. */
+object AutoTask {
+    const val SOURCE_KEY = "auto_task"
+    const val SOURCE_TYPE = "autoTask"
+    /** Explicit extras used when opening the source-login screen for a task. */
+    const val EXTRA_TASK_ID = "autoTaskId"
+    const val EXTRA_SOURCE_KEY = "autoTaskSourceKey"
+    const val DEFAULT_CRON = AutoTaskRule.DEFAULT_CRON
+    private const val BOOK_TASK_PREFIX = "book_update:"
+    private const val MAX_LOG_LENGTH = 4_000
+    private val sharedExecutionLock = Mutex()
+
+    /** Stable ID shared by book details, bookshelf batch actions and deletion. */
+    fun bookTaskId(bookUrl: String): String =
+        BOOK_TASK_PREFIX + MD5Utils.md5Encode16(bookUrl)
+
+    /**
+     * Builds the small JS value consumed by [AutoTaskProtocol]. Keeping the
+     * book URL in the action (rather than in the task id alone) makes exported
+     * rules portable and lets the protocol validate the target explicitly.
+     */
+    fun buildBookUpdateScript(
+        bookUrl: String,
+        notifyEnabled: Boolean = true,
+        cacheEnabled: Boolean = false
+    ): String {
+        require(bookUrl.isNotBlank()) { "bookUrl must not be blank" }
+        val action = linkedMapOf<String, Any?>(
+            "type" to "refreshToc",
+            "bookUrl" to bookUrl,
+            "notify" to linkedMapOf<String, Any?>(
+                "enable" to notifyEnabled,
+                "minCount" to 1
+            ),
+            "cache" to linkedMapOf<String, Any?>("enable" to cacheEnabled)
+        )
+        val payload = linkedMapOf<String, Any?>("actions" to listOf(action))
+        return "var __autoTask = ${GSON.toJson(payload)};\n__autoTask"
+    }
+
+    @Synchronized
+    fun all(): List<AutoTaskRule> {
+        migrateLegacyRulesIfNeeded()
+        return appDb.autoTaskRuleDao.all()
+    }
+
+    @Synchronized
+    fun flowAll(): Flow<List<AutoTaskRule>> {
+        migrateLegacyRulesIfNeeded()
+        return appDb.autoTaskRuleDao.flowAll()
+    }
+
+    /**
+     * Resolves a persisted task by its stable id. The lookup is also used by
+     * entry points that can run before the task screen has opened, so it must
+     * perform the legacy-cache migration itself rather than relying on
+     * [all] or [flowAll] having been called first.
+     */
+    @Synchronized
+    fun get(id: String): AutoTaskRule? {
+        val normalizedId = id.trim().takeIf { it.isNotEmpty() } ?: return null
+        migrateLegacyRulesIfNeeded()
+        return appDb.autoTaskRuleDao.get(normalizedId)
+            ?: appDb.autoTaskRuleDao.all().firstOrNull { it.id.trim() == normalizedId }
+    }
+
+    /**
+     * Resolves the id carried by a temporary source key such as
+     * `auto_task:<id>`. Prefix matching is deliberately case-insensitive so
+     * links produced by older builds remain usable.
+     */
+    fun getBySourceKey(rawSourceKey: String?): AutoTaskRule? {
+        val candidates = sourceTaskIdCandidates(rawSourceKey).toMutableList()
+        normalizeSourceTaskId(rawSourceKey)?.let { normalized ->
+            // Also probe canonical prefixes. A few early exports persisted the
+            // prefix as part of the primary key itself.
+            candidates += sourceKey(normalized)
+            candidates += "AutoTask:$normalized"
+            candidates += "auto-task:$normalized"
+        }
+        return candidates
+            .distinct()
+            .asSequence()
+            .mapNotNull(::get)
+            .firstOrNull()
+    }
+
+    fun sourceKey(taskId: String): String = "$SOURCE_KEY:${taskId.trim()}"
+
+    fun isAutoTaskType(type: String?): Boolean {
+        return type?.trim()?.equals(SOURCE_TYPE, ignoreCase = true) == true ||
+            type?.trim()?.equals(SOURCE_KEY, ignoreCase = true) == true ||
+            type?.trim()?.equals("auto-task", ignoreCase = true) == true
+    }
+
+    /** Returns true for a key with any of the prefixes emitted by old builds. */
+    fun isAutoTaskSourceKey(value: String?): Boolean {
+        val text = value?.trim().orEmpty()
+        val separator = text.indexOf(':')
+        if (separator <= 0) return false
+        val prefix = text.substring(0, separator)
+        return prefix.equals(SOURCE_KEY, ignoreCase = true) ||
+            prefix.equals(SOURCE_TYPE, ignoreCase = true) ||
+            prefix.equals("auto-task", ignoreCase = true)
+    }
+
+    /**
+     * Resolves the task id carried by a login Intent. The dedicated extras are
+     * preferred, while the plain `key`/`taskId` names keep links from older
+     * builds working. This function is pure so its compatibility contract can
+     * be covered without creating an Android activity or database.
+     */
+    fun resolveTaskId(
+        sourceType: String?,
+        key: String?,
+        taskId: String? = null,
+        sourceKey: String? = null
+    ): String? {
+        val embeddedTypeId = sourceType
+            ?.takeIf(::isAutoTaskSourceKey)
+            ?.let(::normalizeSourceTaskId)
+        val dedicatedTaskId = taskId?.trim()?.takeIf { it.isNotEmpty() }
+        val dedicatedSourceKey = sourceKey?.trim()?.takeIf { it.isNotEmpty() }
+        val keyValue = key?.trim()?.takeIf { it.isNotEmpty() }
+        val candidate = when {
+            embeddedTypeId != null -> embeddedTypeId
+            isAutoTaskType(sourceType) -> dedicatedTaskId
+                ?: dedicatedSourceKey?.let(::normalizeSourceTaskId)
+                ?: keyValue?.let(::normalizeSourceTaskId)
+            dedicatedSourceKey != null && isAutoTaskSourceKey(dedicatedSourceKey) ->
+                normalizeSourceTaskId(dedicatedSourceKey)
+            keyValue != null && isAutoTaskSourceKey(keyValue) ->
+                normalizeSourceTaskId(keyValue)
+            dedicatedTaskId != null -> dedicatedTaskId
+            else -> null
+        }
+        return candidate?.trim()?.takeIf { it.isNotEmpty() }
+    }
+
+    fun normalizeSourceTaskId(sourceKey: String?): String? {
+        return sourceTaskIdCandidates(sourceKey).lastOrNull()
+    }
+
+    /** Includes the original key so databases from an older build remain readable. */
+    fun sourceTaskIdCandidates(sourceKey: String?): List<String> {
+        var value = sourceKey?.trim()?.takeIf { it.isNotEmpty() } ?: return emptyList()
+        val candidates = linkedSetOf<String>()
+        while (value.isNotEmpty()) {
+            val separator = value.indexOf(':')
+            if (separator > 0 && isAutoTaskPrefix(value.substring(0, separator))) {
+                val next = value.substring(separator + 1).trim()
+                if (next.isEmpty()) break
+                candidates += value
+                value = next
+            } else {
+                candidates += value
+                break
+            }
+        }
+        return candidates.toList()
+    }
+
+    private fun isAutoTaskPrefix(prefix: String): Boolean {
+        return prefix.equals(SOURCE_KEY, ignoreCase = true) ||
+            prefix.equals(SOURCE_TYPE, ignoreCase = true) ||
+            prefix.equals("auto-task", ignoreCase = true)
+    }
+
+    /** Mutable copy kept for callers that need to build a batch operation. */
+    @Synchronized
+    fun getRules(): MutableList<AutoTaskRule> = all().toMutableList()
+
+    @Synchronized
+    fun upsert(rule: AutoTaskRule): AutoTaskRule {
+        val errors = AutoTaskRuleValidator.validate(rule)
+        require(errors.isEmpty()) { "Invalid AutoTask rule: $errors" }
+        val stored = appDb.runInTransaction<AutoTaskRule> {
+            val existing = appDb.autoTaskRuleDao.get(rule.id)
+            val normalized = rule.copy(
+                id = rule.id.trim(),
+                name = rule.name.trim(),
+                cron = rule.cron?.trim(),
+                script = rule.normalizedScript(),
+                sortOrder = existing?.sortOrder
+                    ?: ((appDb.autoTaskRuleDao.maxOrder() ?: -1) + 1)
+            )
+            appDb.autoTaskRuleDao.insert(normalized)
+            normalized
+        }
+        refreshSchedule()
+        return stored
+    }
+
+    @Synchronized
+    fun update(id: String, transform: (AutoTaskRule) -> AutoTaskRule): AutoTaskRule? {
+        val existing = appDb.autoTaskRuleDao.get(id) ?: return null
+        val candidate = transform(existing).copy(id = existing.id, sortOrder = existing.sortOrder)
+        return upsert(candidate)
+    }
+
+    /** Persists execution metadata without re-validating the user-authored rule. */
+    @Synchronized
+    fun updateRuntime(id: String, transform: (AutoTaskRule) -> AutoTaskRule): AutoTaskRule? {
+        val existing = appDb.autoTaskRuleDao.get(id) ?: return null
+        val updated = transform(existing).copy(id = existing.id, sortOrder = existing.sortOrder)
+        return updated.takeIf { appDb.autoTaskRuleDao.update(it) == 1 }
+    }
+
+    @Synchronized
+    fun setEnabled(id: String, enabled: Boolean): Boolean {
+        val existing = appDb.autoTaskRuleDao.get(id) ?: return false
+        if (enabled) {
+            require(AutoTaskRuleValidator.isValid(existing)) { "Cannot enable an invalid AutoTask rule" }
+        }
+        val changed = appDb.autoTaskRuleDao.updateEnabled(id, enabled) == 1
+        if (changed) refreshSchedule()
+        return changed
+    }
+
+    @Synchronized
+    fun delete(id: String): Boolean {
+        val changed = appDb.autoTaskRuleDao.delete(id) == 1
+        if (changed) refreshSchedule()
+        return changed
+    }
+
+    @Synchronized
+    fun delete(vararg ids: String): Int {
+        if (ids.isEmpty()) return 0
+        val deleted = appDb.runInTransaction<Int> {
+            ids.distinct().count { appDb.autoTaskRuleDao.delete(it) == 1 }
+        }
+        if (deleted > 0) refreshSchedule()
+        return deleted
+    }
+
+    @Synchronized
+    fun upsert(rules: List<AutoTaskRule>): List<AutoTaskRule> {
+        if (rules.isEmpty()) return emptyList()
+        val stored = appDb.runInTransaction<List<AutoTaskRule>> {
+            rules.map { rule -> upsertInTransaction(rule) }
+        }
+        refreshSchedule()
+        return stored
+    }
+
+    @Synchronized
+    fun reorder(orderedIds: List<String>) {
+        appDb.runInTransaction {
+            val existing = appDb.autoTaskRuleDao.all()
+            val byId = existing.associateBy(AutoTaskRule::id)
+            val seen = HashSet<String>(existing.size)
+            val ordered = buildList(existing.size) {
+                orderedIds.forEach { id ->
+                    if (seen.add(id)) byId[id]?.let(::add)
+                }
+                existing.forEach { rule -> if (seen.add(rule.id)) add(rule) }
+            }
+            ordered.forEachIndexed { index, rule ->
+                appDb.autoTaskRuleDao.updateOrder(rule.id, index)
+            }
+        }
+        refreshSchedule()
+    }
+
+    /** Builds the temporary source object used to execute one task's script. */
+    fun buildSource(task: AutoTaskRule): BookSource = BookSource(
+        bookSourceUrl = sourceKey(task.id),
+        bookSourceName = task.name
+    ).apply {
+        jsLib = task.jsLib
+        header = task.header
+        concurrentRate = task.concurrentRate
+        enabledCookieJar = task.enabledCookieJar
+        loginUrl = task.loginUrl
+        loginUi = task.loginUi
+        loginCheckJs = task.loginCheckJs
+    }
+
+    /**
+     * Creates the one execution pipeline used by both the scheduler and the
+     * foreground task debugger. The shared lock prevents a manual run from
+     * racing a background refresh operation.
+     */
+    fun executionCoordinator(context: Context = appCtx): AutoTaskExecutionCoordinator {
+        return AutoTaskExecutionCoordinator(
+            scriptExecutor = { rule ->
+                buildSource(rule).evalJS(rule.normalizedScript())
+            },
+            actionHandler = { rule, value, logger ->
+                AutoTaskProtocol.handle(
+                    result = value,
+                    context = context.applicationContext,
+                    taskName = rule.name,
+                    logger = logger
+                ).let { handled ->
+                    AutoTaskActionResult(
+                        handled = handled.handled,
+                        summaries = handled.details,
+                        detail = handled.summary
+                    )
+                }
+            },
+            executionLock = sharedExecutionLock
+        )
+    }
+
+    fun normalizeScript(script: String): String = AutoTaskRule.normalizeScript(script)
+
+    fun start(context: Context) = AutoTaskService.start(context)
+
+    fun stop(context: Context) = AutoTaskService.stop(context)
+
+    fun refreshSchedule(context: Context = appCtx) {
+        if (context.getPrefBoolean(PreferKey.autoTaskService)) {
+            AutoTaskService.refresh(context)
+        }
+    }
+
+    fun buildLastLog(
+        lines: List<String>,
+        detail: String?,
+        costMs: Long,
+        runAt: Long
+    ): String = buildString {
+        append("[OK] ").append(formatLogTime(runAt)).append('\n')
+        append("耗时: ").append(costMs.coerceAtLeast(0L)).append("ms")
+        if (lines.isNotEmpty()) {
+            append('\n').append("动作:")
+            lines.take(64).forEach { append('\n').append("- ").append(it) }
+        }
+        detail?.takeIf { it.isNotBlank() }?.let {
+            append('\n').append("返回: ").append(it)
+        }
+    }.ifBlank { "执行完成" }.take(MAX_LOG_LENGTH)
+
+    fun buildErrorLog(msg: String, error: Throwable?, runAt: Long): String = buildString {
+        append("[FAIL] ").append(formatLogTime(runAt)).append('\n')
+        append("错误: ").append(msg)
+        error?.stackTraceStr?.takeIf { it.isNotBlank() }?.let {
+            append('\n').append("堆栈:\n").append(it)
+        }
+    }.take(MAX_LOG_LENGTH)
+
+    /**
+     * Returns true only when legacy data was committed and the matching cache
+     * row was removed in the same transaction.
+     */
+    @Synchronized
+    fun migrateLegacyRulesIfNeeded(): Boolean {
+        if (appDb.autoTaskRuleDao.count() != 0) return false
+        val legacyJson = CacheManager.get(AutoTaskLegacyMigration.CACHE_KEY) ?: return false
+        val rules = AutoTaskLegacyMigration.parse(legacyJson).getOrNull() ?: return false
+        val migrated = appDb.runInTransaction<Boolean> {
+            if (appDb.autoTaskRuleDao.count() != 0) return@runInTransaction false
+            if (rules.isNotEmpty()) {
+                appDb.autoTaskRuleDao.insert(*rules.toTypedArray())
+                check(appDb.autoTaskRuleDao.count() == rules.size) {
+                    "AutoTask legacy migration did not persist every rule"
+                }
+            }
+            appDb.cacheDao.deleteIfValueMatches(AutoTaskLegacyMigration.CACHE_KEY, legacyJson)
+            true
+        }
+        if (migrated) CacheManager.deleteMemory(AutoTaskLegacyMigration.CACHE_KEY)
+        return migrated
+    }
+
+    private fun upsertInTransaction(rule: AutoTaskRule): AutoTaskRule {
+        val errors = AutoTaskRuleValidator.validate(rule)
+        require(errors.isEmpty()) { "Invalid AutoTask rule: $errors" }
+        val existing = appDb.autoTaskRuleDao.get(rule.id)
+        val stored = rule.copy(
+            id = rule.id.trim(),
+            name = rule.name.trim(),
+            cron = rule.cron?.trim(),
+            script = rule.normalizedScript(),
+            sortOrder = existing?.sortOrder
+                ?: ((appDb.autoTaskRuleDao.maxOrder() ?: -1) + 1)
+        )
+        appDb.autoTaskRuleDao.insert(stored)
+        return stored
+    }
+
+    private fun formatLogTime(time: Long): String =
+        SimpleDateFormat("yyyy-MM-dd HH:mm:ss", Locale.getDefault()).format(Date(time))
+}

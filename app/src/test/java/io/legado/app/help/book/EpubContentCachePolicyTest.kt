@@ -1,1 +1,97 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJDb250ZW50Q2FjaGVQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGByZWplY3RzIGhpc3RvcmljYWwgbG9jYWwgZXB1YiBmYWlsdXJlIGJvZHlgKCkgewogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIEVwdWJDb250ZW50Q2FjaGVQb2xpY3kuaXNGYWlsdXJlUGF5bG9hZCgKICAgICAgICAgICAgICAgIGlzRXB1YiA9IHRydWUsCiAgICAgICAgICAgICAgICBjb250ZW50ID0gIuiOt+WPluacrOWcsOS5puexjeWGheWuueWksei0pVxuaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuZGlyZWN0LkVwdWJEaXJlY3RTZXNzaW9uIGlzIGNsb3NlZCIKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBkb2VzIG5vdCByZWplY3Qgb3JkaW5hcnkgZXB1YiBvciBub24gZXB1YiBjb250ZW50YCgpIHsKICAgICAgICBhc3NlcnRGYWxzZShFcHViQ29udGVudENhY2hlUG9saWN5LmlzRmFpbHVyZVBheWxvYWQoaXNFcHViID0gdHJ1ZSwgY29udGVudCA9ICLmraPluLjmraPmlociKSkKICAgICAgICBhc3NlcnRGYWxzZSgKICAgICAgICAgICAgRXB1YkNvbnRlbnRDYWNoZVBvbGljeS5pc0ZhaWx1cmVQYXlsb2FkKAogICAgICAgICAgICAgICAgaXNFcHViID0gZmFsc2UsCiAgICAgICAgICAgICAgICBjb250ZW50ID0gIuiOt+WPluacrOWcsOS5puexjeWGheWuueWksei0pVxu5q2j5paH5Lit55qE5pmu6YCa5Y+l5a2QIgogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHRleHQgcmVuZGVyZXIgcmVmcmVzaGVzIG5hdGl2ZSBhbmQgbGVnYWN5IHdyYXBwZWQgY2FjaGVzYCgpIHsKICAgICAgICBhc3NlcnRUcnVlKAogICAgICAgICAgICBFcHViQ29udGVudENhY2hlUG9saWN5Lm5lZWRzUmVuZGVyZXJSZWZyZXNoKAogICAgICAgICAgICAgICAgaXNFcHViID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGFkYXB0U3BlY2lhbFN0eWxlID0gdHJ1ZSwKICAgICAgICAgICAgICAgIHVzZUVwdWJDb3JlID0gZmFsc2UsCiAgICAgICAgICAgICAgICBjb250ZW50ID0gIjxlcHViLW5hdGl2ZSBkYXRhLW5hdGl2ZS12ZXI9XCIyXCIgZGF0YS1ocmVmPVwiY2hhcHRlci54aHRtbFwiIC8+IgogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydFRydWUoCiAgICAgICAgICAgIEVwdWJDb250ZW50Q2FjaGVQb2xpY3kubmVlZHNSZW5kZXJlclJlZnJlc2goCiAgICAgICAgICAgICAgICBpc0VwdWIgPSB0cnVlLAogICAgICAgICAgICAgICAgYWRhcHRTcGVjaWFsU3R5bGUgPSB0cnVlLAogICAgICAgICAgICAgICAgdXNlRXB1YkNvcmUgPSBmYWxzZSwKICAgICAgICAgICAgICAgIGNvbnRlbnQgPSAiICA8VVNFSFRNTD48IS0tZXB1Yi10ZXh0LXZlcj0xLS0+5pen5q2j5paHPC9VU0VIVE1MPiIKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICBhc3NlcnRGYWxzZSgKICAgICAgICAgICAgRXB1YkNvbnRlbnRDYWNoZVBvbGljeS5uZWVkc1JlbmRlcmVyUmVmcmVzaCgKICAgICAgICAgICAgICAgIGlzRXB1YiA9IHRydWUsCiAgICAgICAgICAgICAgICBhZGFwdFNwZWNpYWxTdHlsZSA9IHRydWUsCiAgICAgICAgICAgICAgICB1c2VFcHViQ29yZSA9IGZhbHNlLAogICAgICAgICAgICAgICAgY29udGVudCA9ICLmraPmlodcbjxpbWcgc3JjPVwiaW1hZ2VzL2EucG5nXCI+IgogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGRpcmVjdCByZW5kZXJlciBzdGlsbCByZXF1aXJlcyB0aGUgY29tcGxldGUgbmF0aXZlIGNhY2hlIGNvbnRyYWN0YCgpIHsKICAgICAgICBhc3NlcnRUcnVlKAogICAgICAgICAgICBFcHViQ29udGVudENhY2hlUG9saWN5Lm5lZWRzUmVuZGVyZXJSZWZyZXNoKAogICAgICAgICAgICAgICAgaXNFcHViID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGFkYXB0U3BlY2lhbFN0eWxlID0gdHJ1ZSwKICAgICAgICAgICAgICAgIHVzZUVwdWJDb3JlID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGNvbnRlbnQgPSAiPGVwdWItbmF0aXZlIGRhdGEtaHJlZj1cImNoYXB0ZXIueGh0bWxcIiAvPiIKICAgICAgICAgICAgKQogICAgICAgICkKICAgICAgICBhc3NlcnRGYWxzZSgKICAgICAgICAgICAgRXB1YkNvbnRlbnRDYWNoZVBvbGljeS5uZWVkc1JlbmRlcmVyUmVmcmVzaCgKICAgICAgICAgICAgICAgIGlzRXB1YiA9IHRydWUsCiAgICAgICAgICAgICAgICBhZGFwdFNwZWNpYWxTdHlsZSA9IHRydWUsCiAgICAgICAgICAgICAgICB1c2VFcHViQ29yZSA9IHRydWUsCiAgICAgICAgICAgICAgICBjb250ZW50ID0gIjxlcHViLW5hdGl2ZSBkYXRhLW5hdGl2ZS12ZXI9XCIyXCIgZGF0YS1ocmVmPVwiY2hhcHRlci54aHRtbFwiIC8+IgogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYHJlbmRlcmVyIGNhY2hlIG1pZ3JhdGlvbiBpcyBsaW1pdGVkIHRvIHN0eWxlZCBlcHViIGNvbnRlbnRgKCkgewogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViQ29udGVudENhY2hlUG9saWN5Lm5lZWRzUmVuZGVyZXJSZWZyZXNoKAogICAgICAgICAgICAgICAgaXNFcHViID0gZmFsc2UsCiAgICAgICAgICAgICAgICBhZGFwdFNwZWNpYWxTdHlsZSA9IHRydWUsCiAgICAgICAgICAgICAgICB1c2VFcHViQ29yZSA9IGZhbHNlLAogICAgICAgICAgICAgICAgY29udGVudCA9ICI8dXNlaHRtbD7mma7pgJrnvZHpobXmraPmloc8L3VzZWh0bWw+IgogICAgICAgICAgICApCiAgICAgICAgKQogICAgICAgIGFzc2VydEZhbHNlKAogICAgICAgICAgICBFcHViQ29udGVudENhY2hlUG9saWN5Lm5lZWRzUmVuZGVyZXJSZWZyZXNoKAogICAgICAgICAgICAgICAgaXNFcHViID0gdHJ1ZSwKICAgICAgICAgICAgICAgIGFkYXB0U3BlY2lhbFN0eWxlID0gZmFsc2UsCiAgICAgICAgICAgICAgICB1c2VFcHViQ29yZSA9IGZhbHNlLAogICAgICAgICAgICAgICAgY29udGVudCA9ICI8dXNlaHRtbD7ml6cgRVBVQiDmraPmloc8L3VzZWh0bWw+IgogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQp9Cg==
+package io.legado.app.help.book
+
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubContentCachePolicyTest {
+
+    @Test
+    fun `rejects historical local epub failure body`() {
+        assertTrue(
+            EpubContentCachePolicy.isFailurePayload(
+                isEpub = true,
+                content = "获取本地书籍内容失败\nio.legado.app.model.localBook.epubcore.direct.EpubDirectSession is closed"
+            )
+        )
+    }
+
+    @Test
+    fun `does not reject ordinary epub or non epub content`() {
+        assertFalse(EpubContentCachePolicy.isFailurePayload(isEpub = true, content = "正常正文"))
+        assertFalse(
+            EpubContentCachePolicy.isFailurePayload(
+                isEpub = false,
+                content = "获取本地书籍内容失败\n正文中的普通句子"
+            )
+        )
+    }
+
+    @Test
+    fun `text renderer refreshes native and legacy wrapped caches`() {
+        assertTrue(
+            EpubContentCachePolicy.needsRendererRefresh(
+                isEpub = true,
+                adaptSpecialStyle = true,
+                useEpubCore = false,
+                content = "<epub-native data-native-ver=\"2\" data-href=\"chapter.xhtml\" />"
+            )
+        )
+        assertTrue(
+            EpubContentCachePolicy.needsRendererRefresh(
+                isEpub = true,
+                adaptSpecialStyle = true,
+                useEpubCore = false,
+                content = "  <USEHTML><!--epub-text-ver=1-->旧正文</USEHTML>"
+            )
+        )
+        assertFalse(
+            EpubContentCachePolicy.needsRendererRefresh(
+                isEpub = true,
+                adaptSpecialStyle = true,
+                useEpubCore = false,
+                content = "正文\n<img src=\"images/a.png\">"
+            )
+        )
+    }
+
+    @Test
+    fun `direct renderer still requires the complete native cache contract`() {
+        assertTrue(
+            EpubContentCachePolicy.needsRendererRefresh(
+                isEpub = true,
+                adaptSpecialStyle = true,
+                useEpubCore = true,
+                content = "<epub-native data-href=\"chapter.xhtml\" />"
+            )
+        )
+        assertFalse(
+            EpubContentCachePolicy.needsRendererRefresh(
+                isEpub = true,
+                adaptSpecialStyle = true,
+                useEpubCore = true,
+                content = "<epub-native data-native-ver=\"2\" data-href=\"chapter.xhtml\" />"
+            )
+        )
+    }
+
+    @Test
+    fun `renderer cache migration is limited to styled epub content`() {
+        assertFalse(
+            EpubContentCachePolicy.needsRendererRefresh(
+                isEpub = false,
+                adaptSpecialStyle = true,
+                useEpubCore = false,
+                content = "<usehtml>普通网页正文</usehtml>"
+            )
+        )
+        assertFalse(
+            EpubContentCachePolicy.needsRendererRefresh(
+                isEpub = true,
+                adaptSpecialStyle = false,
+                useEpubCore = false,
+                content = "<usehtml>旧 EPUB 正文</usehtml>"
+            )
+        )
+    }
+}

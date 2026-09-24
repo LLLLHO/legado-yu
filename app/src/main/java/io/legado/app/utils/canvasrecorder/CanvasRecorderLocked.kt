@@ -1,1 +1,72 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLmNhbnZhc3JlY29yZGVyCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LmxvY2tzLlJlZW50cmFudExvY2sKCmNsYXNzIENhbnZhc1JlY29yZGVyTG9ja2VkKHByaXZhdGUgdmFsIGRlbGVnYXRlOiBDYW52YXNSZWNvcmRlcikgOgogICAgQ2FudmFzUmVjb3JkZXIgYnkgZGVsZWdhdGUgewoKICAgIHZhciBsb2NrOiBSZWVudHJhbnRMb2NrPyA9IFJlZW50cmFudExvY2soKQoKICAgIHByaXZhdGUgZnVuIGluaXRMb2NrKCkgewogICAgICAgIGlmIChsb2NrID09IG51bGwpIHsKICAgICAgICAgICAgc3luY2hyb25pemVkKHRoaXMpIHsKICAgICAgICAgICAgICAgIGlmIChsb2NrID09IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICBsb2NrID0gUmVlbnRyYW50TG9jaygpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGJlZ2luUmVjb3JkaW5nKHdpZHRoOiBJbnQsIGhlaWdodDogSW50KTogQ2FudmFzIHsKICAgICAgICBpbml0TG9jaygpCiAgICAgICAgbG9jayEhLmxvY2soKQogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICBkZWxlZ2F0ZS5iZWdpblJlY29yZGluZyh3aWR0aCwgaGVpZ2h0KQogICAgICAgIH0gY2F0Y2ggKGVycm9yOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgbG9jayEhLnVubG9jaygpCiAgICAgICAgICAgIHRocm93IGVycm9yCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBlbmRSZWNvcmRpbmcoKSB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgZGVsZWdhdGUuZW5kUmVjb3JkaW5nKCkKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBsb2NrISEudW5sb2NrKCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGRyYXcoY2FudmFzOiBDYW52YXMpIHsKICAgICAgICBpZiAobG9jayA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBsb2NrISEubG9jaygpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgZGVsZWdhdGUuZHJhdyhjYW52YXMpCiAgICAgICAgfSBmaW5hbGx5IHsKICAgICAgICAgICAgbG9jayEhLnVubG9jaygpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBpc0xvY2tlZCgpOiBCb29sZWFuIHsKICAgICAgICBpZiAobG9jayA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZQogICAgICAgIH0KICAgICAgICByZXR1cm4gbG9jayEhLmlzTG9ja2VkCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHJlY3ljbGUoKSB7CiAgICAgICAgaWYgKGxvY2sgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgbG9jayEhLmxvY2soKQogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGRlbGVnYXRlLnJlY3ljbGUoKQogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICAgIGxvY2shIS51bmxvY2soKQogICAgICAgIH0KICAgICAgICBsb2NrID0gbnVsbAogICAgfQoKfQo=
+package io.legado.app.utils.canvasrecorder
+
+import android.graphics.Canvas
+import java.util.concurrent.locks.ReentrantLock
+
+class CanvasRecorderLocked(private val delegate: CanvasRecorder) :
+    CanvasRecorder by delegate {
+
+    var lock: ReentrantLock? = ReentrantLock()
+
+    private fun initLock() {
+        if (lock == null) {
+            synchronized(this) {
+                if (lock == null) {
+                    lock = ReentrantLock()
+                }
+            }
+        }
+    }
+
+    override fun beginRecording(width: Int, height: Int): Canvas {
+        initLock()
+        lock!!.lock()
+        return try {
+            delegate.beginRecording(width, height)
+        } catch (error: Throwable) {
+            lock!!.unlock()
+            throw error
+        }
+    }
+
+    override fun endRecording() {
+        try {
+            delegate.endRecording()
+        } finally {
+            lock!!.unlock()
+        }
+    }
+
+    override fun draw(canvas: Canvas) {
+        if (lock == null) {
+            return
+        }
+        lock!!.lock()
+        try {
+            delegate.draw(canvas)
+        } finally {
+            lock!!.unlock()
+        }
+    }
+
+    override fun isLocked(): Boolean {
+        if (lock == null) {
+            return false
+        }
+        return lock!!.isLocked
+    }
+
+    override fun recycle() {
+        if (lock == null) {
+            return
+        }
+        lock!!.lock()
+        try {
+            delegate.recycle()
+        } finally {
+            lock!!.unlock()
+        }
+        lock = null
+    }
+
+}

@@ -1,1 +1,58 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuQXBwQ29tcGF0VGV4dFZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuU2VsZWN0b3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLlRoZW1lU3RvcmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLlVpQ29ybmVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS51aVR5cGVmYWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkNvbG9yVXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZHBUb1B4CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldENvbXBhdENvbG9yCgpjbGFzcyBBY2NlbnRCZ1RleHRWaWV3IEBKdm1PdmVybG9hZHMgY29uc3RydWN0b3IoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgYXR0cnM6IEF0dHJpYnV0ZVNldD8gPSBudWxsCikgOiBBcHBDb21wYXRUZXh0Vmlldyhjb250ZXh0LCBhdHRycykgewoKICAgIHByaXZhdGUgdmFyIHJhZGl1cyA9IDAKCiAgICBpbml0IHsKICAgICAgICB2YWwgdHlwZWRBcnJheSA9IGNvbnRleHQub2J0YWluU3R5bGVkQXR0cmlidXRlcyhhdHRycywgUi5zdHlsZWFibGUuQWNjZW50QmdUZXh0VmlldykKICAgICAgICByYWRpdXMgPSAodHlwZWRBcnJheS5nZXREaW1lbnNpb25QaXhlbE9mZnNldChSLnN0eWxlYWJsZS5BY2NlbnRCZ1RleHRWaWV3X3JhZGl1cywgcmFkaXVzKSAqCiAgICAgICAgICAgIFVpQ29ybmVyLnNjYWxlKCkpLnRvSW50KCkKICAgICAgICB0eXBlZEFycmF5LnJlY3ljbGUoKQogICAgICAgIGlmICghaXNJbkVkaXRNb2RlKSB7CiAgICAgICAgICAgIHR5cGVmYWNlID0gY29udGV4dC51aVR5cGVmYWNlKCkKICAgICAgICB9CiAgICAgICAgdXBCYWNrZ3JvdW5kKCkKICAgIH0KCiAgICBmdW4gc2V0UmFkaXVzKHJhZGl1czogSW50KSB7CiAgICAgICAgdGhpcy5yYWRpdXMgPSByYWRpdXMuZHBUb1B4KCkKICAgICAgICB1cEJhY2tncm91bmQoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwQmFja2dyb3VuZCgpIHsKICAgICAgICB2YWwgYWNjZW50Q29sb3IgPSBpZiAoaXNJbkVkaXRNb2RlKSB7CiAgICAgICAgICAgIGNvbnRleHQuZ2V0Q29tcGF0Q29sb3IoUi5jb2xvci5hY2NlbnQpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgVGhlbWVTdG9yZS5hY2NlbnRDb2xvcihjb250ZXh0KQogICAgICAgIH0KICAgICAgICBiYWNrZ3JvdW5kID0gU2VsZWN0b3Iuc2hhcGVCdWlsZCgpCiAgICAgICAgICAgIC5zZXRDb3JuZXJSYWRpdXMocmFkaXVzKQogICAgICAgICAgICAuc2V0RGVmYXVsdEJnQ29sb3IoYWNjZW50Q29sb3IpCiAgICAgICAgICAgIC5zZXRQcmVzc2VkQmdDb2xvcihDb2xvclV0aWxzLmRhcmtlbkNvbG9yKGFjY2VudENvbG9yKSkKICAgICAgICAgICAgLmNyZWF0ZSgpCiAgICAgICAgc2V0VGV4dENvbG9yKAogICAgICAgICAgICBpZiAoQ29sb3JVdGlscy5pc0NvbG9yTGlnaHQoYWNjZW50Q29sb3IpKSB7CiAgICAgICAgICAgICAgICBDb2xvci5CTEFDSwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgQ29sb3IuV0hJVEUKICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KfQo=
+package io.legado.app.ui.widget.text
+
+import android.content.Context
+import android.graphics.Color
+import android.util.AttributeSet
+import androidx.appcompat.widget.AppCompatTextView
+import io.legado.app.R
+import io.legado.app.lib.theme.Selector
+import io.legado.app.lib.theme.ThemeStore
+import io.legado.app.lib.theme.UiCorner
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.utils.ColorUtils
+import io.legado.app.utils.dpToPx
+import io.legado.app.utils.getCompatColor
+
+class AccentBgTextView @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : AppCompatTextView(context, attrs) {
+
+    private var radius = 0
+
+    init {
+        val typedArray = context.obtainStyledAttributes(attrs, R.styleable.AccentBgTextView)
+        radius = (typedArray.getDimensionPixelOffset(R.styleable.AccentBgTextView_radius, radius) *
+            UiCorner.scale()).toInt()
+        typedArray.recycle()
+        if (!isInEditMode) {
+            typeface = context.uiTypeface()
+        }
+        upBackground()
+    }
+
+    fun setRadius(radius: Int) {
+        this.radius = radius.dpToPx()
+        upBackground()
+    }
+
+    private fun upBackground() {
+        val accentColor = if (isInEditMode) {
+            context.getCompatColor(R.color.accent)
+        } else {
+            ThemeStore.accentColor(context)
+        }
+        background = Selector.shapeBuild()
+            .setCornerRadius(radius)
+            .setDefaultBgColor(accentColor)
+            .setPressedBgColor(ColorUtils.darkenColor(accentColor))
+            .create()
+        setTextColor(
+            if (ColorUtils.isColorLight(accentColor)) {
+                Color.BLACK
+            } else {
+                Color.WHITE
+            }
+        )
+    }
+}

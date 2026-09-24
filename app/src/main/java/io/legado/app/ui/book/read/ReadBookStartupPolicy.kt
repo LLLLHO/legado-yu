@@ -1,1 +1,30 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKaW50ZXJuYWwgb2JqZWN0IFJlYWRCb29rU3RhcnR1cFBvbGljeSB7CgogICAgZW51bSBjbGFzcyBDb250ZW50TG9hZGVyIHsKICAgICAgICBESVJFQ1RfRVBVQiwKICAgICAgICBTVEFOREFSRAogICAgfQoKICAgIGRhdGEgY2xhc3MgRGVjaXNpb24oCiAgICAgICAgdmFsIGNvbnRlbnRMb2FkZXI6IENvbnRlbnRMb2FkZXIsCiAgICAgICAgdmFsIG5vdGlmeUNvbnRlbnREdXJpbmdSZXNldDogQm9vbGVhbgogICAgKQoKICAgIGZ1biBkZWNpZGUoaXNFcHViOiBCb29sZWFuLCB1c2VFcHViQ29yZTogQm9vbGVhbiwgZGlyZWN0VGV4dDogQm9vbGVhbiA9IGZhbHNlKTogRGVjaXNpb24gewogICAgICAgIHZhbCBsb2FkZXIgPSBpZiAoKGlzRXB1YiAmJiB1c2VFcHViQ29yZSkgfHwgZGlyZWN0VGV4dCkgewogICAgICAgICAgICBDb250ZW50TG9hZGVyLkRJUkVDVF9FUFVCCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQ29udGVudExvYWRlci5TVEFOREFSRAogICAgICAgIH0KICAgICAgICByZXR1cm4gRGVjaXNpb24oCiAgICAgICAgICAgIGNvbnRlbnRMb2FkZXIgPSBsb2FkZXIsCiAgICAgICAgICAgIG5vdGlmeUNvbnRlbnREdXJpbmdSZXNldCA9IGxvYWRlciAhPSBDb250ZW50TG9hZGVyLkRJUkVDVF9FUFVCCiAgICAgICAgKQogICAgfQoKICAgIGZ1biBzaG91bGRQcmVwYXJlRGlyZWN0Q29udGVudChzdGF0dXNNZXNzYWdlOiBTdHJpbmc/KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHN0YXR1c01lc3NhZ2UgPT0gbnVsbAogICAgfQp9Cg==
+package io.legado.app.ui.book.read
+
+internal object ReadBookStartupPolicy {
+
+    enum class ContentLoader {
+        DIRECT_EPUB,
+        STANDARD
+    }
+
+    data class Decision(
+        val contentLoader: ContentLoader,
+        val notifyContentDuringReset: Boolean
+    )
+
+    fun decide(isEpub: Boolean, useEpubCore: Boolean, directText: Boolean = false): Decision {
+        val loader = if ((isEpub && useEpubCore) || directText) {
+            ContentLoader.DIRECT_EPUB
+        } else {
+            ContentLoader.STANDARD
+        }
+        return Decision(
+            contentLoader = loader,
+            notifyContentDuringReset = loader != ContentLoader.DIRECT_EPUB
+        )
+    }
+
+    fun shouldPrepareDirectContent(statusMessage: String?): Boolean {
+        return statusMessage == null
+    }
+}

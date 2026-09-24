@@ -1,1 +1,75 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuQml0bWFwRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTUQ1VXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuY29tcHJlc3NQcmVzZXJ2aW5nQWxwaGEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHJlZmVycmVkQ292ZXJFeHRlbnNpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuU3VwZXJ2aXNvckpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLkZpbGVPdXRwdXRTdHJlYW0KCm9iamVjdCBDb3ZlclRodW1ibmFpbENhY2hlIHsKCiAgICBwcml2YXRlIGNvbnN0IHZhbCB0aHVtYldpZHRoID0gMjQwCiAgICBwcml2YXRlIGNvbnN0IHZhbCB0aHVtYkhlaWdodCA9IDMyMAogICAgcHJpdmF0ZSBjb25zdCB2YWwgZGlyTmFtZSA9ICJjb3Zlcl90aHVtYnNfdjIiCiAgICBwcml2YXRlIHZhbCBzY29wZSA9IENvcm91dGluZVNjb3BlKFN1cGVydmlzb3JKb2IoKSArIERpc3BhdGNoZXJzLklPKQoKICAgIHByaXZhdGUgZnVuIGZpbGUoY29udGV4dDogQ29udGV4dCwga2V5OiBTdHJpbmc/LCBleHRlbnNpb246IFN0cmluZyk6IEZpbGU/IHsKICAgICAgICBpZiAoa2V5LmlzTnVsbE9yQmxhbmsoKSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgZGlyID0gRmlsZShjb250ZXh0LmNhY2hlRGlyLCBkaXJOYW1lKQogICAgICAgIHJldHVybiBGaWxlKGRpciwgIiR7TUQ1VXRpbHMubWQ1RW5jb2RlKGtleSl9LiRleHRlbnNpb24iKQogICAgfQoKICAgIGZ1biBleGlzdGluZyhjb250ZXh0OiBDb250ZXh0LCBrZXk6IFN0cmluZz8pOiBGaWxlPyB7CiAgICAgICAgaWYgKGtleS5pc051bGxPckJsYW5rKCkpIHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIGxpc3RPZigicG5nIiwgImpwZyIpCiAgICAgICAgICAgIC5hc1NlcXVlbmNlKCkKICAgICAgICAgICAgLm1hcE5vdE51bGwgeyBmaWxlKGNvbnRleHQsIGtleSwgaXQpIH0KICAgICAgICAgICAgLmZpcnN0T3JOdWxsIHsgaXQuZXhpc3RzKCkgJiYgaXQubGVuZ3RoKCkgPiAwTCB9CiAgICB9CgogICAgZnVuIHNhdmVBc3luYyhjb250ZXh0OiBDb250ZXh0LCBrZXk6IFN0cmluZz8sIGRyYXdhYmxlOiBEcmF3YWJsZSkgewogICAgICAgIHZhbCBjYWNoZUtleSA9IGtleQogICAgICAgIGlmIChjYWNoZUtleS5pc051bGxPckJsYW5rKCkpIHJldHVybgogICAgICAgIHZhbCBzb3VyY2UgPSAoZHJhd2FibGUgYXM/IEJpdG1hcERyYXdhYmxlKT8uYml0bWFwID86IHJldHVybgogICAgICAgIGlmIChzb3VyY2UuaXNSZWN5Y2xlZCB8fCBzb3VyY2Uud2lkdGggPD0gMCB8fCBzb3VyY2UuaGVpZ2h0IDw9IDApIHJldHVybgogICAgICAgIHZhbCBhcHBDb250ZXh0ID0gY29udGV4dC5hcHBsaWNhdGlvbkNvbnRleHQKICAgICAgICBzY29wZS5sYXVuY2ggewogICAgICAgICAgICBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICBzYXZlQml0bWFwKGFwcENvbnRleHQsIGNhY2hlS2V5LCBzb3VyY2UpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIHNhdmVCbG9ja2luZyhjb250ZXh0OiBDb250ZXh0LCBrZXk6IFN0cmluZz8sIGRyYXdhYmxlOiBEcmF3YWJsZSkgewogICAgICAgIHZhbCBjYWNoZUtleSA9IGtleQogICAgICAgIGlmIChjYWNoZUtleS5pc051bGxPckJsYW5rKCkpIHJldHVybgogICAgICAgIHZhbCBzb3VyY2UgPSAoZHJhd2FibGUgYXM/IEJpdG1hcERyYXdhYmxlKT8uYml0bWFwID86IHJldHVybgogICAgICAgIGlmIChzb3VyY2UuaXNSZWN5Y2xlZCB8fCBzb3VyY2Uud2lkdGggPD0gMCB8fCBzb3VyY2UuaGVpZ2h0IDw9IDApIHJldHVybgogICAgICAgIHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgc2F2ZUJpdG1hcChjb250ZXh0LmFwcGxpY2F0aW9uQ29udGV4dCwgY2FjaGVLZXksIHNvdXJjZSkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2F2ZUJpdG1hcChjb250ZXh0OiBDb250ZXh0LCBrZXk6IFN0cmluZywgc291cmNlOiBCaXRtYXApIHsKICAgICAgICB2YWwgdGh1bWIgPSBCaXRtYXAuY3JlYXRlU2NhbGVkQml0bWFwKHNvdXJjZSwgdGh1bWJXaWR0aCwgdGh1bWJIZWlnaHQsIHRydWUpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgdmFsIGV4dGVuc2lvbiA9IHRodW1iLnByZWZlcnJlZENvdmVyRXh0ZW5zaW9uKCkKICAgICAgICAgICAgdmFsIHRhcmdldCA9IGZpbGUoY29udGV4dCwga2V5LCBleHRlbnNpb24pID86IHJldHVybgogICAgICAgICAgICBpZiAodGFyZ2V0LmV4aXN0cygpICYmIHRhcmdldC5sZW5ndGgoKSA+IDBMKSByZXR1cm4KICAgICAgICAgICAgdGFyZ2V0LnBhcmVudEZpbGU/Lm1rZGlycygpCiAgICAgICAgICAgIEZpbGVPdXRwdXRTdHJlYW0odGFyZ2V0KS51c2UgeyBvdXQgLT4KICAgICAgICAgICAgICAgIHRodW1iLmNvbXByZXNzUHJlc2VydmluZ0FscGhhKG91dCwgODYpCiAgICAgICAgICAgIH0KICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBpZiAodGh1bWIgIT09IHNvdXJjZSkgdGh1bWIucmVjeWNsZSgpCiAgICAgICAgfQogICAgfQp9Cg==
+package io.legado.app.help
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.drawable.BitmapDrawable
+import android.graphics.drawable.Drawable
+import io.legado.app.utils.MD5Utils
+import io.legado.app.utils.compressPreservingAlpha
+import io.legado.app.utils.preferredCoverExtension
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
+import java.io.File
+import java.io.FileOutputStream
+
+object CoverThumbnailCache {
+
+    private const val thumbWidth = 240
+    private const val thumbHeight = 320
+    private const val dirName = "cover_thumbs_v2"
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+
+    private fun file(context: Context, key: String?, extension: String): File? {
+        if (key.isNullOrBlank()) return null
+        val dir = File(context.cacheDir, dirName)
+        return File(dir, "${MD5Utils.md5Encode(key)}.$extension")
+    }
+
+    fun existing(context: Context, key: String?): File? {
+        if (key.isNullOrBlank()) return null
+        return listOf("png", "jpg")
+            .asSequence()
+            .mapNotNull { file(context, key, it) }
+            .firstOrNull { it.exists() && it.length() > 0L }
+    }
+
+    fun saveAsync(context: Context, key: String?, drawable: Drawable) {
+        val cacheKey = key
+        if (cacheKey.isNullOrBlank()) return
+        val source = (drawable as? BitmapDrawable)?.bitmap ?: return
+        if (source.isRecycled || source.width <= 0 || source.height <= 0) return
+        val appContext = context.applicationContext
+        scope.launch {
+            runCatching {
+                saveBitmap(appContext, cacheKey, source)
+            }
+        }
+    }
+
+    fun saveBlocking(context: Context, key: String?, drawable: Drawable) {
+        val cacheKey = key
+        if (cacheKey.isNullOrBlank()) return
+        val source = (drawable as? BitmapDrawable)?.bitmap ?: return
+        if (source.isRecycled || source.width <= 0 || source.height <= 0) return
+        runCatching {
+            saveBitmap(context.applicationContext, cacheKey, source)
+        }
+    }
+
+    private fun saveBitmap(context: Context, key: String, source: Bitmap) {
+        val thumb = Bitmap.createScaledBitmap(source, thumbWidth, thumbHeight, true)
+        try {
+            val extension = thumb.preferredCoverExtension()
+            val target = file(context, key, extension) ?: return
+            if (target.exists() && target.length() > 0L) return
+            target.parentFile?.mkdirs()
+            FileOutputStream(target).use { out ->
+                thumb.compressPreservingAlpha(out, 86)
+            }
+        } finally {
+            if (thumb !== source) thumb.recycle()
+        }
+    }
+}

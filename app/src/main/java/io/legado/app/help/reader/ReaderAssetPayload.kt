@@ -1,1 +1,10 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyCgovKiogQSB2ZXJpZmllZCwgcG9ydGFibGUgcmVzb3VyY2UuIEJ5dGVzIGFyZSBrZXB0IG91dCBvZiB0aGUgb24tZGV2aWNlIGxpYnJhcnkgaW5kZXguICovCmRhdGEgY2xhc3MgUmVhZGVyQXNzZXRQYXlsb2FkKHZhbCBpZDogU3RyaW5nLCB2YWwgbmFtZTogU3RyaW5nLCB2YWwgYnl0ZXM6IEJ5dGVBcnJheSkgewogICAgZnVuIHZhbGlkYXRlKCk6IFJlYWRlckFzc2V0Rm9ybWF0LkZvcm1hdCB7CiAgICAgICAgcmVxdWlyZShSZWFkZXJBc3NldFJlZmVyZW5jZXMudmFsaWRJZChpZCkgJiYgUmVhZGVyQXNzZXRTdG9yZS5zaGEyNTYoYnl0ZXMpID09IGlkKSB7ICLntKDmnZDmoKHpqozlpLHotKUiIH0KICAgICAgICByZXF1aXJlKG5hbWUuaXNOb3RCbGFuaygpICYmIG5hbWUubGVuZ3RoIDw9IDI1NikgeyAi57Sg5p2Q5ZCN56ew5peg5pWIIiB9CiAgICAgICAgcmV0dXJuIFJlYWRlckFzc2V0Rm9ybWF0Lmluc3BlY3QoYnl0ZXMpCiAgICB9Cn0K
+package io.legado.app.help.reader
+
+/** A verified, portable resource. Bytes are kept out of the on-device library index. */
+data class ReaderAssetPayload(val id: String, val name: String, val bytes: ByteArray) {
+    fun validate(): ReaderAssetFormat.Format {
+        require(ReaderAssetReferences.validId(id) && ReaderAssetStore.sha256(bytes) == id) { "素材校验失败" }
+        require(name.isNotBlank() && name.length <= 256) { "素材名称无效" }
+        return ReaderAssetFormat.inspect(bytes)
+    }
+}

@@ -1,1 +1,73 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlOwppbXBvcnQgamF2YS51dGlsLkFycmF5czsKaW1wb3J0IGphdmEudXRpbC5Db2xsZWN0aW9uOwoKLyoqCiAqIE1lZGlhVHlwZSBpcyB1c2VkIHRvIHRlbGwgdGhlIHR5cGUgb2YgY29udGVudCBhIHJlc291cmNlIGlzLgogKiA8cD4KICogRXhhbXBsZXMgb2YgbWVkaWF0eXBlcyBhcmUgaW1hZ2UvZ2lmLCB0ZXh0L2NzcyBhbmQgYXBwbGljYXRpb24veGh0bWwreG1sCiAqIDxwPgogKiBBbGwgYWxsb3dlZCBtZWRpYVR5cGVzIGFyZSBtYWludGFpbmVkIGJ5ZSB0aGUgTWVkaWFUeXBlU2VydmljZS4KICoKICogQGF1dGhvciBwYXVsCiAqIEBzZWUgTWVkaWFUeXBlcwogKi8KcHVibGljIGNsYXNzIE1lZGlhVHlwZSBpbXBsZW1lbnRzIFNlcmlhbGl6YWJsZSB7CgogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgbG9uZyBzZXJpYWxWZXJzaW9uVUlEID0gLTcyNTYwOTExNTM3Mjc1MDY3ODhMOwogICAgcHJpdmF0ZSBmaW5hbCBTdHJpbmcgbmFtZTsKICAgIHByaXZhdGUgZmluYWwgU3RyaW5nIGRlZmF1bHRFeHRlbnNpb247CiAgICBwcml2YXRlIGZpbmFsIENvbGxlY3Rpb248U3RyaW5nPiBleHRlbnNpb25zOwoKICAgIHB1YmxpYyBNZWRpYVR5cGUoU3RyaW5nIG5hbWUsIFN0cmluZyBkZWZhdWx0RXh0ZW5zaW9uKSB7CiAgICAgICAgdGhpcyhuYW1lLCBkZWZhdWx0RXh0ZW5zaW9uLCBuZXcgU3RyaW5nW117ZGVmYXVsdEV4dGVuc2lvbn0pOwogICAgfQoKICAgIHB1YmxpYyBNZWRpYVR5cGUoU3RyaW5nIG5hbWUsIFN0cmluZyBkZWZhdWx0RXh0ZW5zaW9uLAogICAgICAgICAgICAgICAgICAgICBTdHJpbmdbXSBleHRlbnNpb25zKSB7CiAgICAgICAgdGhpcyhuYW1lLCBkZWZhdWx0RXh0ZW5zaW9uLCBBcnJheXMuYXNMaXN0KGV4dGVuc2lvbnMpKTsKICAgIH0KCiAgICBwdWJsaWMgaW50IGhhc2hDb2RlKCkgewogICAgICAgIGlmIChuYW1lID09IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgfQogICAgICAgIHJldHVybiBuYW1lLmhhc2hDb2RlKCk7CiAgICB9CgogICAgcHVibGljIE1lZGlhVHlwZShTdHJpbmcgbmFtZSwgU3RyaW5nIGRlZmF1bHRFeHRlbnNpb24sCiAgICAgICAgICAgICAgICAgICAgIENvbGxlY3Rpb248U3RyaW5nPiBtZXh0ZW5zaW9ucykgewogICAgICAgIHN1cGVyKCk7CiAgICAgICAgdGhpcy5uYW1lID0gbmFtZTsKICAgICAgICB0aGlzLmRlZmF1bHRFeHRlbnNpb24gPSBkZWZhdWx0RXh0ZW5zaW9uOwogICAgICAgIHRoaXMuZXh0ZW5zaW9ucyA9IG1leHRlbnNpb25zOwogICAgfQoKICAgIHB1YmxpYyBTdHJpbmcgZ2V0TmFtZSgpIHsKICAgICAgICByZXR1cm4gbmFtZTsKICAgIH0KCgogICAgcHVibGljIFN0cmluZyBnZXREZWZhdWx0RXh0ZW5zaW9uKCkgewogICAgICAgIHJldHVybiBkZWZhdWx0RXh0ZW5zaW9uOwogICAgfQoKCiAgICBwdWJsaWMgQ29sbGVjdGlvbjxTdHJpbmc+IGdldEV4dGVuc2lvbnMoKSB7CiAgICAgICAgcmV0dXJuIGV4dGVuc2lvbnM7CiAgICB9CgogICAgcHVibGljIGJvb2xlYW4gZXF1YWxzKE9iamVjdCBvdGhlck1lZGlhVHlwZSkgewogICAgICAgIGlmICghKG90aGVyTWVkaWFUeXBlIGluc3RhbmNlb2YgTWVkaWFUeXBlKSkgewogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQogICAgICAgIHJldHVybiBuYW1lLmVxdWFscygoKE1lZGlhVHlwZSkgb3RoZXJNZWRpYVR5cGUpLmdldE5hbWUoKSk7CiAgICB9CgogICAgQFN1cHByZXNzV2FybmluZ3MoIk51bGxhYmxlUHJvYmxlbXMiKQogICAgcHVibGljIFN0cmluZyB0b1N0cmluZygpIHsKICAgICAgICByZXR1cm4gbmFtZTsKICAgIH0KfQo=
+package me.ag2s.epublib.domain;
+
+import java.io.Serializable;
+import java.util.Arrays;
+import java.util.Collection;
+
+/**
+ * MediaType is used to tell the type of content a resource is.
+ * <p>
+ * Examples of mediatypes are image/gif, text/css and application/xhtml+xml
+ * <p>
+ * All allowed mediaTypes are maintained bye the MediaTypeService.
+ *
+ * @author paul
+ * @see MediaTypes
+ */
+public class MediaType implements Serializable {
+
+    private static final long serialVersionUID = -7256091153727506788L;
+    private final String name;
+    private final String defaultExtension;
+    private final Collection<String> extensions;
+
+    public MediaType(String name, String defaultExtension) {
+        this(name, defaultExtension, new String[]{defaultExtension});
+    }
+
+    public MediaType(String name, String defaultExtension,
+                     String[] extensions) {
+        this(name, defaultExtension, Arrays.asList(extensions));
+    }
+
+    public int hashCode() {
+        if (name == null) {
+            return 0;
+        }
+        return name.hashCode();
+    }
+
+    public MediaType(String name, String defaultExtension,
+                     Collection<String> mextensions) {
+        super();
+        this.name = name;
+        this.defaultExtension = defaultExtension;
+        this.extensions = mextensions;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+
+    public String getDefaultExtension() {
+        return defaultExtension;
+    }
+
+
+    public Collection<String> getExtensions() {
+        return extensions;
+    }
+
+    public boolean equals(Object otherMediaType) {
+        if (!(otherMediaType instanceof MediaType)) {
+            return false;
+        }
+        return name.equals(((MediaType) otherMediaType).getName());
+    }
+
+    @SuppressWarnings("NullableProblems")
+    public String toString() {
+        return name;
+    }
+}

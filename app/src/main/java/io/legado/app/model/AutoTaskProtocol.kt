@@ -1,1 +1,381 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvcmUuYXBwLk5vdGlmaWNhdGlvbkNvbXBhdAppbXBvcnQgYW5kcm9pZHguY29yZS5hcHAuTm90aWZpY2F0aW9uTWFuYWdlckNvbXBhdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmFwaS5jb250cm9sbGVyLkJvb2tDb250cm9sbGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcENvbnN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50Lk5vdGlmaWNhdGlvbklkCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmlzTG9jYWwKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbkFycmF5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uT2JqZWN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzSnNvbkFycmF5CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmlzSnNvbk9iamVjdAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc1RydWUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jdXJyZW50Q29yb3V0aW5lQ29udGV4dAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmVuc3VyZUFjdGl2ZQppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5OYXRpdmVBcnJheQppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5TY3JpcHRhYmxlCmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0LlNjcmlwdGFibGVPYmplY3QKaW1wb3J0IG9yZy5tb3ppbGxhLmphdmFzY3JpcHQuVW5kZWZpbmVkCmltcG9ydCBvcmcubW96aWxsYS5qYXZhc2NyaXB0LldyYXBwZXIKaW1wb3J0IGphdmEudGV4dC5TaW1wbGVEYXRlRm9ybWF0CmltcG9ydCBqYXZhLnV0aWwuRGF0ZQppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoKLyoqIEJ1aWx0LWluIGFjdGlvbnMgcmV0dXJuZWQgYnkgYW4gQXV0b1Rhc2sgc2NyaXB0LiAqLwpvYmplY3QgQXV0b1Rhc2tQcm90b2NvbCB7CgogICAgZGF0YSBjbGFzcyBIYW5kbGVSZXN1bHQoCiAgICAgICAgdmFsIGhhbmRsZWQ6IEJvb2xlYW4sCiAgICAgICAgdmFsIHN1bW1hcnk6IFN0cmluZz8gPSBudWxsLAogICAgICAgIHZhbCBkZXRhaWxzOiBMaXN0PFN0cmluZz4gPSBlbXB0eUxpc3QoKQogICAgKQoKICAgIHN1c3BlbmQgZnVuIGhhbmRsZSgKICAgICAgICByZXN1bHQ6IEFueT8sCiAgICAgICAgY29udGV4dDogQ29udGV4dCwKICAgICAgICB0YXNrTmFtZTogU3RyaW5nPyA9IG51bGwsCiAgICAgICAgbG9nZ2VyOiAoKFN0cmluZykgLT4gVW5pdCk/ID0gbnVsbAogICAgKTogSGFuZGxlUmVzdWx0IHsKICAgICAgICB2YWwgYWN0aW9ucyA9IEF1dG9UYXNrQWN0aW9uUGFyc2VyLnBhcnNlKHJlc3VsdCkgPzogcmV0dXJuIEhhbmRsZVJlc3VsdChmYWxzZSkKICAgICAgICB2YWwgc3VtbWFyaWVzID0gQXJyYXlMaXN0PFN0cmluZz4oYWN0aW9ucy5zaXplKQogICAgICAgIGZvciAoYWN0aW9uIGluIGFjdGlvbnMpIHsKICAgICAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgICAgICB2YWwgc3VtbWFyeSA9IGhhbmRsZUFjdGlvbihhY3Rpb24sIGNvbnRleHQsIHRhc2tOYW1lKQogICAgICAgICAgICBpZiAoc3VtbWFyeS5pc05vdEJsYW5rKCkpIHsKICAgICAgICAgICAgICAgIHN1bW1hcmllcyArPSBzdW1tYXJ5CiAgICAgICAgICAgICAgICBsb2dnZXI/Lmludm9rZShzdW1tYXJ5KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBIYW5kbGVSZXN1bHQoCiAgICAgICAgICAgIGhhbmRsZWQgPSB0cnVlLAogICAgICAgICAgICBzdW1tYXJ5ID0gc3VtbWFyaWVzLmpvaW5Ub1N0cmluZygiIHwgIikuaWZCbGFuayB7IG51bGwgfSwKICAgICAgICAgICAgZGV0YWlscyA9IHN1bW1hcmllcwogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGhhbmRsZUFjdGlvbigKICAgICAgICBhY3Rpb246IE1hcDxTdHJpbmcsIEFueT8+LAogICAgICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICAgICAgdGFza05hbWU6IFN0cmluZz8KICAgICk6IFN0cmluZyB7CiAgICAgICAgdmFsIHR5cGUgPSBhY3Rpb24uc3RyaW5nKCJ0eXBlIik/Lmxvd2VyY2FzZShMb2NhbGUuUk9PVCkub3JFbXB0eSgpCiAgICAgICAgcmV0dXJuIHdoZW4gKHR5cGUpIHsKICAgICAgICAgICAgInJlZnJlc2h0b2MiIC0+IGhhbmRsZVJlZnJlc2hUb2MoYWN0aW9uLCBjb250ZXh0KQogICAgICAgICAgICAibm90aWZ5IiAtPiBoYW5kbGVOb3RpZnkoYWN0aW9uLCBjb250ZXh0LCB0YXNrTmFtZSkKICAgICAgICAgICAgZWxzZSAtPiB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oInVua25vd24gYXV0byB0YXNrIGFjdGlvbjogJHR5cGUiKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGhhbmRsZVJlZnJlc2hUb2MoCiAgICAgICAgYWN0aW9uOiBNYXA8U3RyaW5nLCBBbnk/PiwKICAgICAgICBjb250ZXh0OiBDb250ZXh0CiAgICApOiBTdHJpbmcgewogICAgICAgIHZhbCBib29rVXJsID0gYWN0aW9uLnN0cmluZygiYm9va1VybCIpLm9yRW1wdHkoKQogICAgICAgIGlmIChib29rVXJsLmlzQmxhbmsoKSkgcmV0dXJuICJyZWZyZXNoVG9jIOe8uuWwkSBib29rVXJsIgogICAgICAgIHZhbCBib29rID0gYXBwRGIuYm9va0Rhby5nZXRCb29rKGJvb2tVcmwpCiAgICAgICAgICAgID86IHJldHVybiAicmVmcmVzaFRvYyDmnKrmib7liLDkuabnsY0iCgogICAgICAgIHJldHVybiBBdXRvVGFza0Jvb2tPcGVyYXRpb25HYXRlLndpdGhCb29rKGJvb2tVcmwpIHsKICAgICAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgICAgICB2YWwgYmVmb3JlID0gYXBwRGIuYm9va0NoYXB0ZXJEYW8uZ2V0Q2hhcHRlckxpc3QoYm9va1VybCkKICAgICAgICAgICAgdmFsIHJlZnJlc2ggPSBCb29rQ29udHJvbGxlci5yZWZyZXNoVG9jKG1hcE9mKCJ1cmwiIHRvIGxpc3RPZihib29rVXJsKSkpCiAgICAgICAgICAgIGlmICghcmVmcmVzaC5pc1N1Y2Nlc3MpIHsKICAgICAgICAgICAgICAgIHJldHVybkB3aXRoQm9vayAi44CKJHtib29rLm5hbWV944CL5Yi35paw5aSx6LSlOiAke3JlZnJlc2guZXJyb3JNc2d9IgogICAgICAgICAgICB9CiAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgdmFsIGFmdGVyID0gYXBwRGIuYm9va0NoYXB0ZXJEYW8uZ2V0Q2hhcHRlckxpc3QoYm9va1VybCkKICAgICAgICAgICAgdmFsIGRpZmYgPSBBdXRvVGFza1RvY0RpZmYuYmV0d2VlbigKICAgICAgICAgICAgICAgIGJlZm9yZS50b0F1dG9UYXNrQ2hhcHRlclNuYXBzaG90cygpLAogICAgICAgICAgICAgICAgYWZ0ZXIudG9BdXRvVGFza0NoYXB0ZXJTbmFwc2hvdHMoKQogICAgICAgICAgICApCiAgICAgICAgICAgIHZhbCBub3RpZnkgPSBhY3Rpb24ubWFwKCJub3RpZnkiKQogICAgICAgICAgICB2YWwgbm90aWZ5RW5hYmxlZCA9IG5vdGlmeT8uYm9vbGVhbigiZW5hYmxlIiwgdHJ1ZSkgPzogZmFsc2UKICAgICAgICAgICAgdmFsIG5vdGlmeU1pbiA9IChub3RpZnk/LmludCgibWluQ291bnQiKSA/OiAxKS5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgICAgIHZhbCBjYWNoZSA9IGFjdGlvbi5tYXAoImNhY2hlIikKICAgICAgICAgICAgdmFsIGNhY2hlRW5hYmxlZCA9IGNhY2hlPy5ib29sZWFuKCJlbmFibGUiLCBmYWxzZSkgPzogZmFsc2UKICAgICAgICAgICAgdmFsIHNob3VsZE5vdGlmeSA9IG5vdGlmeUVuYWJsZWQgJiYgZGlmZi5uZXdDb3VudCA+PSBub3RpZnlNaW4KICAgICAgICAgICAgaWYgKHNob3VsZE5vdGlmeSkgewogICAgICAgICAgICAgICAgbm90aWZ5Qm9va1VwZGF0ZSgKICAgICAgICAgICAgICAgICAgICBjb250ZXh0ID0gY29udGV4dCwKICAgICAgICAgICAgICAgICAgICBib29rID0gYm9vaywKICAgICAgICAgICAgICAgICAgICBuZXdDb3VudCA9IGRpZmYubmV3Q291bnQsCiAgICAgICAgICAgICAgICAgICAgbGF0ZXN0VGl0bGUgPSBsYXRlc3RDaGFwdGVyVGl0bGUoYWZ0ZXIpLAogICAgICAgICAgICAgICAgICAgIHRpdGxlVGVtcGxhdGUgPSBub3RpZnk/LnN0cmluZygidGl0bGUiKSwKICAgICAgICAgICAgICAgICAgICBjb250ZW50VGVtcGxhdGUgPSBub3RpZnk/LnN0cmluZygiY29udGVudCIpCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIHF1ZXVlZCA9IGlmIChjYWNoZUVuYWJsZWQgJiYgZGlmZi5uZXdDb3VudCA+IDAgJiYgIWJvb2suaXNMb2NhbCkgewogICAgICAgICAgICAgICAgcXVldWVOZXdDaGFwdGVyUmFuZ2VzKGNvbnRleHQsIGJvb2ssIGRpZmYuYWRkZWQubWFwIHsgaXQuaW5kZXggfSkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIDAKICAgICAgICAgICAgfQogICAgICAgICAgICBidWlsZFJlZnJlc2hTdW1tYXJ5KGJvb2ssIGRpZmYsIHNob3VsZE5vdGlmeSwgcXVldWVkKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBxdWV1ZU5ld0NoYXB0ZXJSYW5nZXMoCiAgICAgICAgY29udGV4dDogQ29udGV4dCwKICAgICAgICBib29rOiBCb29rLAogICAgICAgIGluZGV4ZXM6IExpc3Q8SW50PgogICAgKTogSW50IHsKICAgICAgICBpZiAoaW5kZXhlcy5pc0VtcHR5KCkpIHJldHVybiAwCiAgICAgICAgdmFsIHNvcnRlZCA9IGluZGV4ZXMuZGlzdGluY3QoKS5zb3J0ZWQoKQogICAgICAgIHZhciBzdGFydCA9IHNvcnRlZC5maXJzdCgpCiAgICAgICAgdmFyIHByZXZpb3VzID0gc3RhcnQKICAgICAgICB2YXIgcXVldWVkID0gMAogICAgICAgIGZ1biBlbnF1ZXVlKHJhbmdlU3RhcnQ6IEludCwgcmFuZ2VFbmQ6IEludCkgewogICAgICAgICAgICBpZiAocmFuZ2VTdGFydCA+IHJhbmdlRW5kKSByZXR1cm4KICAgICAgICAgICAgQ2FjaGVCb29rLnN0YXJ0KGNvbnRleHQsIGJvb2ssIHJhbmdlU3RhcnQsIHJhbmdlRW5kKQogICAgICAgICAgICBxdWV1ZWQgKz0gcmFuZ2VFbmQgLSByYW5nZVN0YXJ0ICsgMQogICAgICAgIH0KICAgICAgICBzb3J0ZWQuZHJvcCgxKS5mb3JFYWNoIHsgaW5kZXggLT4KICAgICAgICAgICAgaWYgKGluZGV4ID09IHByZXZpb3VzICsgMSkgewogICAgICAgICAgICAgICAgcHJldmlvdXMgPSBpbmRleAogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgZW5xdWV1ZShzdGFydCwgcHJldmlvdXMpCiAgICAgICAgICAgICAgICBzdGFydCA9IGluZGV4CiAgICAgICAgICAgICAgICBwcmV2aW91cyA9IGluZGV4CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgZW5xdWV1ZShzdGFydCwgcHJldmlvdXMpCiAgICAgICAgcmV0dXJuIHF1ZXVlZAogICAgfQoKICAgIHByaXZhdGUgZnVuIGhhbmRsZU5vdGlmeSgKICAgICAgICBhY3Rpb246IE1hcDxTdHJpbmcsIEFueT8+LAogICAgICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICAgICAgdGFza05hbWU6IFN0cmluZz8KICAgICk6IFN0cmluZyB7CiAgICAgICAgdmFsIHRpbWUgPSBmb3JtYXRUaW1lKFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLCAiTU0tZGQgSEg6bW0iKQogICAgICAgIHZhbCB0aXRsZSA9IGZvcm1hdENvbW1vblRlbXBsYXRlKAogICAgICAgICAgICBhY3Rpb24uc3RyaW5nKCJ0aXRsZSIpID86IGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmF1dG9fdGFza19ub3RpZnlfdGl0bGUpLAogICAgICAgICAgICB0YXNrTmFtZSwKICAgICAgICAgICAgdGltZQogICAgICAgICkKICAgICAgICB2YWwgY29udGVudCA9IGZvcm1hdENvbW1vblRlbXBsYXRlKAogICAgICAgICAgICBhY3Rpb24uc3RyaW5nKCJjb250ZW50IikKICAgICAgICAgICAgICAgID86IGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmF1dG9fdGFza19ub3RpZnlfY29udGVudCwgdGFza05hbWUub3JFbXB0eSgpKSwKICAgICAgICAgICAgdGFza05hbWUsCiAgICAgICAgICAgIHRpbWUKICAgICAgICApCiAgICAgICAgdmFsIHByaW9yaXR5ID0gd2hlbiAoYWN0aW9uLnN0cmluZygibGV2ZWwiKT8ubG93ZXJjYXNlKExvY2FsZS5ST09UKSkgewogICAgICAgICAgICAiaGlnaCIsICJlcnJvciIsICJmYWlsIiwgImZhaWxlZCIgLT4gTm90aWZpY2F0aW9uQ29tcGF0LlBSSU9SSVRZX0hJR0gKICAgICAgICAgICAgImxvdyIgLT4gTm90aWZpY2F0aW9uQ29tcGF0LlBSSU9SSVRZX0xPVwogICAgICAgICAgICBlbHNlIC0+IE5vdGlmaWNhdGlvbkNvbXBhdC5QUklPUklUWV9ERUZBVUxUCiAgICAgICAgfQogICAgICAgIHZhbCBpZCA9IGFjdGlvbi5pbnQoImlkIik/LmxldCB7CiAgICAgICAgICAgIE5vdGlmaWNhdGlvbklkLkF1dG9UYXNrTm90aWZ5QmFzZSArIChpdCBhbmQgMHg3ZmZmKQogICAgICAgIH0gPzogcnVuIHsKICAgICAgICAgICAgTm90aWZpY2F0aW9uSWQuQXV0b1Rhc2tOb3RpZnlCYXNlICsKICAgICAgICAgICAgICAgICgiJHt0YXNrTmFtZS5vckVtcHR5KCl9fCR0aXRsZXwkY29udGVudCIuaGFzaENvZGUoKSBhbmQgMHg3ZmZmKQogICAgICAgIH0KICAgICAgICBOb3RpZmljYXRpb25NYW5hZ2VyQ29tcGF0LmZyb20oY29udGV4dCkubm90aWZ5KAogICAgICAgICAgICBpZCwKICAgICAgICAgICAgTm90aWZpY2F0aW9uQ29tcGF0LkJ1aWxkZXIoY29udGV4dCwgQXBwQ29uc3QuY2hhbm5lbElkV2ViKQogICAgICAgICAgICAgICAgLnNldFNtYWxsSWNvbihSLmRyYXdhYmxlLmljX3dlYl9zZXJ2aWNlX25vdGkpCiAgICAgICAgICAgICAgICAuc2V0Q29udGVudFRpdGxlKHRpdGxlKQogICAgICAgICAgICAgICAgLnNldENvbnRlbnRUZXh0KGNvbnRlbnQpCiAgICAgICAgICAgICAgICAuc2V0U3R5bGUoTm90aWZpY2F0aW9uQ29tcGF0LkJpZ1RleHRTdHlsZSgpLmJpZ1RleHQoY29udGVudCkpCiAgICAgICAgICAgICAgICAuc2V0QXV0b0NhbmNlbCh0cnVlKQogICAgICAgICAgICAgICAgLnNldE9ubHlBbGVydE9uY2UodHJ1ZSkKICAgICAgICAgICAgICAgIC5zZXRQcmlvcml0eShwcmlvcml0eSkKICAgICAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgKQogICAgICAgIHJldHVybiAi6YCa55+lOiAkdGl0bGUiCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbm90aWZ5Qm9va1VwZGF0ZSgKICAgICAgICBjb250ZXh0OiBDb250ZXh0LAogICAgICAgIGJvb2s6IEJvb2ssCiAgICAgICAgbmV3Q291bnQ6IEludCwKICAgICAgICBsYXRlc3RUaXRsZTogU3RyaW5nPywKICAgICAgICB0aXRsZVRlbXBsYXRlOiBTdHJpbmc/LAogICAgICAgIGNvbnRlbnRUZW1wbGF0ZTogU3RyaW5nPwogICAgKSB7CiAgICAgICAgdmFsIHRpbWUgPSBmb3JtYXRUaW1lKFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLCAiTU0tZGQgSEg6bW0iKQogICAgICAgIHZhbCBkZWZhdWx0VGl0bGUgPSBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5hdXRvX3Rhc2tfYm9va191cGRhdGVfdGl0bGUsIGJvb2submFtZSkKICAgICAgICB2YWwgZGVmYXVsdENvbnRlbnQgPSBpZiAobGF0ZXN0VGl0bGUuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgIGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLmF1dG9fdGFza19ib29rX3VwZGF0ZV9jb250ZW50X2NvdW50LCBuZXdDb3VudCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5hdXRvX3Rhc2tfYm9va191cGRhdGVfY29udGVudCwgbmV3Q291bnQsIGxhdGVzdFRpdGxlKQogICAgICAgIH0KICAgICAgICB2YWwgdGl0bGUgPSBmb3JtYXRCb29rVGVtcGxhdGUoCiAgICAgICAgICAgIHRpdGxlVGVtcGxhdGUgPzogZGVmYXVsdFRpdGxlLAogICAgICAgICAgICBib29rLAogICAgICAgICAgICBuZXdDb3VudCwKICAgICAgICAgICAgbGF0ZXN0VGl0bGUsCiAgICAgICAgICAgIHRpbWUKICAgICAgICApCiAgICAgICAgdmFsIGNvbnRlbnQgPSBmb3JtYXRCb29rVGVtcGxhdGUoCiAgICAgICAgICAgIGNvbnRlbnRUZW1wbGF0ZSA/OiBkZWZhdWx0Q29udGVudCwKICAgICAgICAgICAgYm9vaywKICAgICAgICAgICAgbmV3Q291bnQsCiAgICAgICAgICAgIGxhdGVzdFRpdGxlLAogICAgICAgICAgICB0aW1lCiAgICAgICAgKQogICAgICAgIHZhbCBpZCA9IE5vdGlmaWNhdGlvbklkLkF1dG9UYXNrQm9va1VwZGF0ZUJhc2UgKwogICAgICAgICAgICAoYm9vay5ib29rVXJsLmhhc2hDb2RlKCkgYW5kIEludC5NQVhfVkFMVUUpICUgMTBfMDAwCiAgICAgICAgTm90aWZpY2F0aW9uTWFuYWdlckNvbXBhdC5mcm9tKGNvbnRleHQpLm5vdGlmeSgKICAgICAgICAgICAgaWQsCiAgICAgICAgICAgIE5vdGlmaWNhdGlvbkNvbXBhdC5CdWlsZGVyKGNvbnRleHQsIEFwcENvbnN0LmNoYW5uZWxJZFdlYikKICAgICAgICAgICAgICAgIC5zZXRTbWFsbEljb24oUi5kcmF3YWJsZS5pY193ZWJfc2VydmljZV9ub3RpKQogICAgICAgICAgICAgICAgLnNldENvbnRlbnRUaXRsZSh0aXRsZSkKICAgICAgICAgICAgICAgIC5zZXRDb250ZW50VGV4dChjb250ZW50KQogICAgICAgICAgICAgICAgLnNldFN0eWxlKE5vdGlmaWNhdGlvbkNvbXBhdC5CaWdUZXh0U3R5bGUoKS5iaWdUZXh0KGNvbnRlbnQpKQogICAgICAgICAgICAgICAgLnNldEF1dG9DYW5jZWwodHJ1ZSkKICAgICAgICAgICAgICAgIC5zZXRPbmx5QWxlcnRPbmNlKHRydWUpCiAgICAgICAgICAgICAgICAuYnVpbGQoKQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBidWlsZFJlZnJlc2hTdW1tYXJ5KAogICAgICAgIGJvb2s6IEJvb2ssCiAgICAgICAgZGlmZjogQXV0b1Rhc2tUb2NEaWZmLAogICAgICAgIG5vdGlmaWVkOiBCb29sZWFuLAogICAgICAgIHF1ZXVlZDogSW50CiAgICApOiBTdHJpbmcgewogICAgICAgIHZhbCBuYW1lID0gYm9vay5uYW1lLmlmQmxhbmsgeyBib29rLmJvb2tVcmwgfQogICAgICAgIHZhbCBwYXJ0cyA9IEFycmF5TGlzdDxTdHJpbmc+KDQpCiAgICAgICAgcGFydHMgKz0gIuOAiiRuYW1l44CLIgogICAgICAgIHBhcnRzICs9IGlmIChkaWZmLm5ld0NvdW50ID4gMCkgIiske2RpZmYubmV3Q291bnR9IiBlbHNlICLml6Dmm7TmlrAiCiAgICAgICAgaWYgKGRpZmYuaW5zZXJ0ZWQuaXNOb3RFbXB0eSgpKSBwYXJ0cyArPSAi5o+S5YWlJHtkaWZmLmluc2VydGVkLnNpemV9IgogICAgICAgIGlmIChkaWZmLnJlbW92ZWQuaXNOb3RFbXB0eSgpKSBwYXJ0cyArPSAi5Yig6ZmkJHtkaWZmLnJlbW92ZWQuc2l6ZX0iCiAgICAgICAgaWYgKGRpZmYubW92ZWQuaXNOb3RFbXB0eSgpICYmIGRpZmYuYWRkZWQuaXNFbXB0eSgpKSBwYXJ0cyArPSAi6YeN5o6SIgogICAgICAgIGlmIChkaWZmLmhhc0R1cGxpY2F0ZUNoYXB0ZXJzKSBwYXJ0cyArPSAi6YeN5aSN6Lqr5Lu9JHtkaWZmLmR1cGxpY2F0ZUtleXMuc2l6ZX0iCiAgICAgICAgaWYgKG5vdGlmaWVkKSBwYXJ0cyArPSAi5bey6YCa55+lIgogICAgICAgIGlmIChxdWV1ZWQgPiAwKSBwYXJ0cyArPSAi5bey5o6S6Zif57yT5a2YJHF1ZXVlZCIKICAgICAgICByZXR1cm4gcGFydHMuam9pblRvU3RyaW5nKCIgIikKICAgIH0KCiAgICBwcml2YXRlIGZ1biBsYXRlc3RDaGFwdGVyVGl0bGUobGlzdDogTGlzdDxCb29rQ2hhcHRlcj4pOiBTdHJpbmc/ID0KICAgICAgICBsaXN0Lmxhc3RPck51bGwgeyAhaXQuaXNWb2x1bWUgfT8udGl0bGUgPzogbGlzdC5sYXN0T3JOdWxsKCk/LnRpdGxlCgogICAgcHJpdmF0ZSBmdW4gZm9ybWF0Qm9va1RlbXBsYXRlKAogICAgICAgIHRlbXBsYXRlOiBTdHJpbmcsCiAgICAgICAgYm9vazogQm9vaywKICAgICAgICBuZXdDb3VudDogSW50LAogICAgICAgIGxhdGVzdFRpdGxlOiBTdHJpbmc/LAogICAgICAgIHRpbWU6IFN0cmluZwogICAgKTogU3RyaW5nID0gdGVtcGxhdGUKICAgICAgICAucmVwbGFjZSgie2Jvb2t9IiwgYm9vay5uYW1lKQogICAgICAgIC5yZXBsYWNlKCJ7YXV0aG9yfSIsIGJvb2suYXV0aG9yKQogICAgICAgIC5yZXBsYWNlKCJ7bmV3Q291bnR9IiwgbmV3Q291bnQudG9TdHJpbmcoKSkKICAgICAgICAucmVwbGFjZSgie2NoYXB0ZXJ9IiwgbGF0ZXN0VGl0bGUub3JFbXB0eSgpKQogICAgICAgIC5yZXBsYWNlKCJ7dGltZX0iLCB0aW1lKQoKICAgIHByaXZhdGUgZnVuIGZvcm1hdENvbW1vblRlbXBsYXRlKHRlbXBsYXRlOiBTdHJpbmcsIHRhc2tOYW1lOiBTdHJpbmc/LCB0aW1lOiBTdHJpbmcpOiBTdHJpbmcgPQogICAgICAgIHRlbXBsYXRlLnJlcGxhY2UoInt0YXNrfSIsIHRhc2tOYW1lLm9yRW1wdHkoKSkucmVwbGFjZSgie3RpbWV9IiwgdGltZSkKCiAgICBwcml2YXRlIGZ1biBmb3JtYXRUaW1lKHRpbWU6IExvbmcsIHBhdHRlcm46IFN0cmluZyk6IFN0cmluZyA9CiAgICAgICAgU2ltcGxlRGF0ZUZvcm1hdChwYXR0ZXJuLCBMb2NhbGUuZ2V0RGVmYXVsdCgpKS5mb3JtYXQoRGF0ZSh0aW1lKSkKCiAgICBwcml2YXRlIGZ1biBNYXA8U3RyaW5nLCBBbnk/Pi5zdHJpbmcoa2V5OiBTdHJpbmcpOiBTdHJpbmc/ID0KICAgICAgICB2YWx1ZUlnbm9yZUNhc2Uoa2V5KT8udG9TdHJpbmcoKT8udHJpbSgpPy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQoKICAgIHByaXZhdGUgZnVuIE1hcDxTdHJpbmcsIEFueT8+LmludChrZXk6IFN0cmluZyk6IEludD8gPSB3aGVuICh2YWwgdmFsdWUgPSB2YWx1ZUlnbm9yZUNhc2Uoa2V5KSkgewogICAgICAgIGlzIE51bWJlciAtPiB2YWx1ZS50b0ludCgpCiAgICAgICAgaXMgU3RyaW5nIC0+IHZhbHVlLnRyaW0oKS50b0ludE9yTnVsbCgpCiAgICAgICAgZWxzZSAtPiBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gTWFwPFN0cmluZywgQW55Pz4uYm9vbGVhbihrZXk6IFN0cmluZywgZGVmYXVsdDogQm9vbGVhbik6IEJvb2xlYW4gPQogICAgICAgIHdoZW4gKHZhbCB2YWx1ZSA9IHZhbHVlSWdub3JlQ2FzZShrZXkpKSB7CiAgICAgICAgICAgIGlzIEJvb2xlYW4gLT4gdmFsdWUKICAgICAgICAgICAgaXMgTnVtYmVyIC0+IHZhbHVlLnRvSW50KCkgIT0gMAogICAgICAgICAgICBpcyBTdHJpbmcgLT4gdmFsdWUuaXNUcnVlKGRlZmF1bHQpCiAgICAgICAgICAgIGVsc2UgLT4gZGVmYXVsdAogICAgICAgIH0KCiAgICBwcml2YXRlIGZ1biBNYXA8U3RyaW5nLCBBbnk/Pi5tYXAoa2V5OiBTdHJpbmcpOiBNYXA8U3RyaW5nLCBBbnk/Pj8gPQogICAgICAgIHZhbHVlSWdub3JlQ2FzZShrZXkpLmFzU3RyaW5nTWFwKCkKCiAgICBwcml2YXRlIGZ1biBNYXA8U3RyaW5nLCBBbnk/Pi52YWx1ZUlnbm9yZUNhc2Uoa2V5OiBTdHJpbmcpOiBBbnk/ID0KICAgICAgICB0aGlzW2tleV0gPzogZW50cmllcy5maXJzdE9yTnVsbCB7IGl0LmtleS5lcXVhbHMoa2V5LCBpZ25vcmVDYXNlID0gdHJ1ZSkgfT8udmFsdWUKCiAgICBwcml2YXRlIGZ1biBBbnk/LmFzU3RyaW5nTWFwKCk6IE1hcDxTdHJpbmcsIEFueT8+PyA9IHdoZW4gKHRoaXMpIHsKICAgICAgICBpcyBNYXA8KiwgKj4gLT4gTGlua2VkSGFzaE1hcDxTdHJpbmcsIEFueT8+KCkuYWxzbyB7IG91dCAtPgogICAgICAgICAgICBmb3JFYWNoIHsgKGtleSwgdmFsdWUpIC0+IGlmIChrZXkgIT0gbnVsbCkgb3V0W2tleS50b1N0cmluZygpXSA9IHZhbHVlIH0KICAgICAgICB9CiAgICAgICAgZWxzZSAtPiBudWxsCiAgICB9Cn0KCi8qKiBJc29sYXRlZCBwYXJzZXIgc28gbWFsZm9ybWVkIHNjcmlwdCByZXR1cm4gdmFsdWVzIG5ldmVyIHJlYWNoIGFjdGlvbiBjb2RlLiAqLwpvYmplY3QgQXV0b1Rhc2tBY3Rpb25QYXJzZXIgewogICAgZnVuIHBhcnNlKHJlc3VsdDogQW55Pyk6IExpc3Q8TWFwPFN0cmluZywgQW55Pz4+PyB7CiAgICAgICAgaWYgKHJlc3VsdCA9PSBudWxsKSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBqc29uID0gd2hlbiAocmVzdWx0KSB7CiAgICAgICAgICAgIGlzIFN0cmluZyAtPiByZXN1bHQKICAgICAgICAgICAgaXMgU2NyaXB0YWJsZSAtPiBydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICBHU09OLnRvSnNvbihyZXN1bHQudG9Kc29uQ29tcGF0aWJsZSgpKQogICAgICAgICAgICB9LmdldE9yTnVsbCgpCiAgICAgICAgICAgIGVsc2UgLT4gcnVuQ2F0Y2hpbmcgeyBHU09OLnRvSnNvbihyZXN1bHQpIH0uZ2V0T3JOdWxsKCkKICAgICAgICB9ID86IHJldHVybiBudWxsCiAgICAgICAgcmV0dXJuIHBhcnNlSnNvbihqc29uKQogICAgfQoKICAgIC8qKiBDb252ZXJ0IFJoaW5vIHZhbHVlcyBiZWZvcmUgaGFuZGluZyB0aGVtIHRvIEdzb247IFJoaW5vIG9iamVjdHMgYXJlIG5vdAogICAgICogR3NvbiBiZWFucyBhbmQgc2VyaWFsaXppbmcgdGhlbSBkaXJlY3RseSBjYW4gcmVjdXJzZSB0aHJvdWdoIHByb3RvdHlwZXMuICovCiAgICBwcml2YXRlIGZ1biBBbnk/LnRvSnNvbkNvbXBhdGlibGUoKTogQW55PyA9IHdoZW4gKHRoaXMpIHsKICAgICAgICBudWxsLCBpcyBTdHJpbmcsIGlzIE51bWJlciwgaXMgQm9vbGVhbiAtPiB0aGlzCiAgICAgICAgVW5kZWZpbmVkLmluc3RhbmNlIC0+IG51bGwKICAgICAgICBpcyBXcmFwcGVyIC0+IHVud3JhcCgpLnRvSnNvbkNvbXBhdGlibGUoKQogICAgICAgIGlzIE5hdGl2ZUFycmF5IC0+IHsKICAgICAgICAgICAgaWRzLnNvcnRlZEJ5IHsgaXQudG9TdHJpbmcoKS50b0ludE9yTnVsbCgpID86IEludC5NQVhfVkFMVUUgfQogICAgICAgICAgICAgICAgLm1hcCB7IGtleSAtPiBzY3JpcHRhYmxlUHJvcGVydHkodGhpcywga2V5KS50b0pzb25Db21wYXRpYmxlKCkgfQogICAgICAgIH0KICAgICAgICBpcyBTY3JpcHRhYmxlIC0+IHsKICAgICAgICAgICAgTGlua2VkSGFzaE1hcDxTdHJpbmcsIEFueT8+KCkuYWxzbyB7IG91dCAtPgogICAgICAgICAgICAgICAgaWRzLmZvckVhY2ggeyBrZXkgLT4KICAgICAgICAgICAgICAgICAgICB2YWwgbmFtZSA9IGtleS50b1N0cmluZygpCiAgICAgICAgICAgICAgICAgICAgb3V0W25hbWVdID0gc2NyaXB0YWJsZVByb3BlcnR5KHRoaXMsIGtleSkudG9Kc29uQ29tcGF0aWJsZSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaXMgTWFwPCosICo+IC0+IExpbmtlZEhhc2hNYXA8U3RyaW5nLCBBbnk/PigpLmFsc28geyBvdXQgLT4KICAgICAgICAgICAgZm9yRWFjaCB7IChrZXksIHZhbHVlKSAtPiBpZiAoa2V5ICE9IG51bGwpIG91dFtrZXkudG9TdHJpbmcoKV0gPSB2YWx1ZS50b0pzb25Db21wYXRpYmxlKCkgfQogICAgICAgIH0KICAgICAgICBpcyBJdGVyYWJsZTwqPiAtPiBtYXAgeyBpdC50b0pzb25Db21wYXRpYmxlKCkgfQogICAgICAgIGVsc2UgLT4gdGhpcwogICAgfQoKICAgIHByaXZhdGUgZnVuIHNjcmlwdGFibGVQcm9wZXJ0eShzY3JpcHRhYmxlOiBTY3JpcHRhYmxlLCBrZXk6IEFueSk6IEFueT8gPSB3aGVuIChrZXkpIHsKICAgICAgICBpcyBOdW1iZXIgLT4gc2NyaXB0YWJsZS5nZXQoa2V5LnRvSW50KCksIHNjcmlwdGFibGUpCiAgICAgICAgZWxzZSAtPiBTY3JpcHRhYmxlT2JqZWN0LmdldFByb3BlcnR5KHNjcmlwdGFibGUsIGtleS50b1N0cmluZygpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHBhcnNlSnNvbih0ZXh0OiBTdHJpbmcpOiBMaXN0PE1hcDxTdHJpbmcsIEFueT8+Pj8gewogICAgICAgIHZhbCB0cmltbWVkID0gdGV4dC50cmltKCkKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIHRyaW1tZWQuaXNKc29uQXJyYXkoKSAtPiBHU09OLmZyb21Kc29uQXJyYXk8TWFwPFN0cmluZywgQW55Pz4+KHRyaW1tZWQpCiAgICAgICAgICAgICAgICAuZ2V0T3JOdWxsKCk/Lm1hcE5vdE51bGwgeyBpdC5hc1N0cmluZ01hcCgpIH0KICAgICAgICAgICAgdHJpbW1lZC5pc0pzb25PYmplY3QoKSAtPiB7CiAgICAgICAgICAgICAgICB2YWwgcm9vdCA9IEdTT04uZnJvbUpzb25PYmplY3Q8TWFwPFN0cmluZywgQW55Pz4+KHRyaW1tZWQpLmdldE9yTnVsbCgpCiAgICAgICAgICAgICAgICAgICAgPy5hc1N0cmluZ01hcCgpID86IHJldHVybiBudWxsCiAgICAgICAgICAgICAgICB2YWwgYWN0aW9ucyA9IHJvb3QudmFsdWVJZ25vcmVDYXNlKCJhY3Rpb25zIikKICAgICAgICAgICAgICAgIHdoZW4gKGFjdGlvbnMpIHsKICAgICAgICAgICAgICAgICAgICBpcyBMaXN0PCo+IC0+IGFjdGlvbnMubWFwTm90TnVsbCB7IGl0LmFzU3RyaW5nTWFwKCkgfQogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gaWYgKHJvb3QudmFsdWVJZ25vcmVDYXNlKCJ0eXBlIikgIT0gbnVsbCkgbGlzdE9mKHJvb3QpIGVsc2UgbnVsbAogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGVsc2UgLT4gbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBBbnk/LmFzU3RyaW5nTWFwKCk6IE1hcDxTdHJpbmcsIEFueT8+PyA9IHdoZW4gKHRoaXMpIHsKICAgICAgICBpcyBNYXA8KiwgKj4gLT4gTGlua2VkSGFzaE1hcDxTdHJpbmcsIEFueT8+KCkuYWxzbyB7IG91dCAtPgogICAgICAgICAgICBmb3JFYWNoIHsgKGtleSwgdmFsdWUpIC0+IGlmIChrZXkgIT0gbnVsbCkgb3V0W2tleS50b1N0cmluZygpXSA9IHZhbHVlIH0KICAgICAgICB9CiAgICAgICAgZWxzZSAtPiBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gTWFwPFN0cmluZywgQW55Pz4udmFsdWVJZ25vcmVDYXNlKGtleTogU3RyaW5nKTogQW55PyA9CiAgICAgICAgdGhpc1trZXldID86IGVudHJpZXMuZmlyc3RPck51bGwgeyBpdC5rZXkuZXF1YWxzKGtleSwgaWdub3JlQ2FzZSA9IHRydWUpIH0/LnZhbHVlCn0K
+package io.legado.app.model
+
+import android.content.Context
+import androidx.core.app.NotificationCompat
+import androidx.core.app.NotificationManagerCompat
+import io.legado.app.R
+import io.legado.app.api.controller.BookController
+import io.legado.app.constant.AppConst
+import io.legado.app.constant.NotificationId
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.help.book.isLocal
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonArray
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.isJsonArray
+import io.legado.app.utils.isJsonObject
+import io.legado.app.utils.isTrue
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
+import org.mozilla.javascript.NativeArray
+import org.mozilla.javascript.Scriptable
+import org.mozilla.javascript.ScriptableObject
+import org.mozilla.javascript.Undefined
+import org.mozilla.javascript.Wrapper
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+/** Built-in actions returned by an AutoTask script. */
+object AutoTaskProtocol {
+
+    data class HandleResult(
+        val handled: Boolean,
+        val summary: String? = null,
+        val details: List<String> = emptyList()
+    )
+
+    suspend fun handle(
+        result: Any?,
+        context: Context,
+        taskName: String? = null,
+        logger: ((String) -> Unit)? = null
+    ): HandleResult {
+        val actions = AutoTaskActionParser.parse(result) ?: return HandleResult(false)
+        val summaries = ArrayList<String>(actions.size)
+        for (action in actions) {
+            currentCoroutineContext().ensureActive()
+            val summary = handleAction(action, context, taskName)
+            if (summary.isNotBlank()) {
+                summaries += summary
+                logger?.invoke(summary)
+            }
+        }
+        return HandleResult(
+            handled = true,
+            summary = summaries.joinToString(" | ").ifBlank { null },
+            details = summaries
+        )
+    }
+
+    private suspend fun handleAction(
+        action: Map<String, Any?>,
+        context: Context,
+        taskName: String?
+    ): String {
+        val type = action.string("type")?.lowercase(Locale.ROOT).orEmpty()
+        return when (type) {
+            "refreshtoc" -> handleRefreshToc(action, context)
+            "notify" -> handleNotify(action, context, taskName)
+            else -> throw IllegalArgumentException("unknown auto task action: $type")
+        }
+    }
+
+    private suspend fun handleRefreshToc(
+        action: Map<String, Any?>,
+        context: Context
+    ): String {
+        val bookUrl = action.string("bookUrl").orEmpty()
+        if (bookUrl.isBlank()) return "refreshToc 缺少 bookUrl"
+        val book = appDb.bookDao.getBook(bookUrl)
+            ?: return "refreshToc 未找到书籍"
+
+        return AutoTaskBookOperationGate.withBook(bookUrl) {
+            currentCoroutineContext().ensureActive()
+            val before = appDb.bookChapterDao.getChapterList(bookUrl)
+            val refresh = BookController.refreshToc(mapOf("url" to listOf(bookUrl)))
+            if (!refresh.isSuccess) {
+                return@withBook "《${book.name}》刷新失败: ${refresh.errorMsg}"
+            }
+            currentCoroutineContext().ensureActive()
+            val after = appDb.bookChapterDao.getChapterList(bookUrl)
+            val diff = AutoTaskTocDiff.between(
+                before.toAutoTaskChapterSnapshots(),
+                after.toAutoTaskChapterSnapshots()
+            )
+            val notify = action.map("notify")
+            val notifyEnabled = notify?.boolean("enable", true) ?: false
+            val notifyMin = (notify?.int("minCount") ?: 1).coerceAtLeast(1)
+            val cache = action.map("cache")
+            val cacheEnabled = cache?.boolean("enable", false) ?: false
+            val shouldNotify = notifyEnabled && diff.newCount >= notifyMin
+            if (shouldNotify) {
+                notifyBookUpdate(
+                    context = context,
+                    book = book,
+                    newCount = diff.newCount,
+                    latestTitle = latestChapterTitle(after),
+                    titleTemplate = notify?.string("title"),
+                    contentTemplate = notify?.string("content")
+                )
+            }
+            val queued = if (cacheEnabled && diff.newCount > 0 && !book.isLocal) {
+                queueNewChapterRanges(context, book, diff.added.map { it.index })
+            } else {
+                0
+            }
+            buildRefreshSummary(book, diff, shouldNotify, queued)
+        }
+    }
+
+    private fun queueNewChapterRanges(
+        context: Context,
+        book: Book,
+        indexes: List<Int>
+    ): Int {
+        if (indexes.isEmpty()) return 0
+        val sorted = indexes.distinct().sorted()
+        var start = sorted.first()
+        var previous = start
+        var queued = 0
+        fun enqueue(rangeStart: Int, rangeEnd: Int) {
+            if (rangeStart > rangeEnd) return
+            CacheBook.start(context, book, rangeStart, rangeEnd)
+            queued += rangeEnd - rangeStart + 1
+        }
+        sorted.drop(1).forEach { index ->
+            if (index == previous + 1) {
+                previous = index
+            } else {
+                enqueue(start, previous)
+                start = index
+                previous = index
+            }
+        }
+        enqueue(start, previous)
+        return queued
+    }
+
+    private fun handleNotify(
+        action: Map<String, Any?>,
+        context: Context,
+        taskName: String?
+    ): String {
+        val time = formatTime(System.currentTimeMillis(), "MM-dd HH:mm")
+        val title = formatCommonTemplate(
+            action.string("title") ?: context.getString(R.string.auto_task_notify_title),
+            taskName,
+            time
+        )
+        val content = formatCommonTemplate(
+            action.string("content")
+                ?: context.getString(R.string.auto_task_notify_content, taskName.orEmpty()),
+            taskName,
+            time
+        )
+        val priority = when (action.string("level")?.lowercase(Locale.ROOT)) {
+            "high", "error", "fail", "failed" -> NotificationCompat.PRIORITY_HIGH
+            "low" -> NotificationCompat.PRIORITY_LOW
+            else -> NotificationCompat.PRIORITY_DEFAULT
+        }
+        val id = action.int("id")?.let {
+            NotificationId.AutoTaskNotifyBase + (it and 0x7fff)
+        } ?: run {
+            NotificationId.AutoTaskNotifyBase +
+                ("${taskName.orEmpty()}|$title|$content".hashCode() and 0x7fff)
+        }
+        NotificationManagerCompat.from(context).notify(
+            id,
+            NotificationCompat.Builder(context, AppConst.channelIdWeb)
+                .setSmallIcon(R.drawable.ic_web_service_noti)
+                .setContentTitle(title)
+                .setContentText(content)
+                .setStyle(NotificationCompat.BigTextStyle().bigText(content))
+                .setAutoCancel(true)
+                .setOnlyAlertOnce(true)
+                .setPriority(priority)
+                .build()
+        )
+        return "通知: $title"
+    }
+
+    private fun notifyBookUpdate(
+        context: Context,
+        book: Book,
+        newCount: Int,
+        latestTitle: String?,
+        titleTemplate: String?,
+        contentTemplate: String?
+    ) {
+        val time = formatTime(System.currentTimeMillis(), "MM-dd HH:mm")
+        val defaultTitle = context.getString(R.string.auto_task_book_update_title, book.name)
+        val defaultContent = if (latestTitle.isNullOrBlank()) {
+            context.getString(R.string.auto_task_book_update_content_count, newCount)
+        } else {
+            context.getString(R.string.auto_task_book_update_content, newCount, latestTitle)
+        }
+        val title = formatBookTemplate(
+            titleTemplate ?: defaultTitle,
+            book,
+            newCount,
+            latestTitle,
+            time
+        )
+        val content = formatBookTemplate(
+            contentTemplate ?: defaultContent,
+            book,
+            newCount,
+            latestTitle,
+            time
+        )
+        val id = NotificationId.AutoTaskBookUpdateBase +
+            (book.bookUrl.hashCode() and Int.MAX_VALUE) % 10_000
+        NotificationManagerCompat.from(context).notify(
+            id,
+            NotificationCompat.Builder(context, AppConst.channelIdWeb)
+                .setSmallIcon(R.drawable.ic_web_service_noti)
+                .setContentTitle(title)
+                .setContentText(content)
+                .setStyle(NotificationCompat.BigTextStyle().bigText(content))
+                .setAutoCancel(true)
+                .setOnlyAlertOnce(true)
+                .build()
+        )
+    }
+
+    private fun buildRefreshSummary(
+        book: Book,
+        diff: AutoTaskTocDiff,
+        notified: Boolean,
+        queued: Int
+    ): String {
+        val name = book.name.ifBlank { book.bookUrl }
+        val parts = ArrayList<String>(4)
+        parts += "《$name》"
+        parts += if (diff.newCount > 0) "+${diff.newCount}" else "无更新"
+        if (diff.inserted.isNotEmpty()) parts += "插入${diff.inserted.size}"
+        if (diff.removed.isNotEmpty()) parts += "删除${diff.removed.size}"
+        if (diff.moved.isNotEmpty() && diff.added.isEmpty()) parts += "重排"
+        if (diff.hasDuplicateChapters) parts += "重复身份${diff.duplicateKeys.size}"
+        if (notified) parts += "已通知"
+        if (queued > 0) parts += "已排队缓存$queued"
+        return parts.joinToString(" ")
+    }
+
+    private fun latestChapterTitle(list: List<BookChapter>): String? =
+        list.lastOrNull { !it.isVolume }?.title ?: list.lastOrNull()?.title
+
+    private fun formatBookTemplate(
+        template: String,
+        book: Book,
+        newCount: Int,
+        latestTitle: String?,
+        time: String
+    ): String = template
+        .replace("{book}", book.name)
+        .replace("{author}", book.author)
+        .replace("{newCount}", newCount.toString())
+        .replace("{chapter}", latestTitle.orEmpty())
+        .replace("{time}", time)
+
+    private fun formatCommonTemplate(template: String, taskName: String?, time: String): String =
+        template.replace("{task}", taskName.orEmpty()).replace("{time}", time)
+
+    private fun formatTime(time: Long, pattern: String): String =
+        SimpleDateFormat(pattern, Locale.getDefault()).format(Date(time))
+
+    private fun Map<String, Any?>.string(key: String): String? =
+        valueIgnoreCase(key)?.toString()?.trim()?.takeIf { it.isNotBlank() }
+
+    private fun Map<String, Any?>.int(key: String): Int? = when (val value = valueIgnoreCase(key)) {
+        is Number -> value.toInt()
+        is String -> value.trim().toIntOrNull()
+        else -> null
+    }
+
+    private fun Map<String, Any?>.boolean(key: String, default: Boolean): Boolean =
+        when (val value = valueIgnoreCase(key)) {
+            is Boolean -> value
+            is Number -> value.toInt() != 0
+            is String -> value.isTrue(default)
+            else -> default
+        }
+
+    private fun Map<String, Any?>.map(key: String): Map<String, Any?>? =
+        valueIgnoreCase(key).asStringMap()
+
+    private fun Map<String, Any?>.valueIgnoreCase(key: String): Any? =
+        this[key] ?: entries.firstOrNull { it.key.equals(key, ignoreCase = true) }?.value
+
+    private fun Any?.asStringMap(): Map<String, Any?>? = when (this) {
+        is Map<*, *> -> LinkedHashMap<String, Any?>().also { out ->
+            forEach { (key, value) -> if (key != null) out[key.toString()] = value }
+        }
+        else -> null
+    }
+}
+
+/** Isolated parser so malformed script return values never reach action code. */
+object AutoTaskActionParser {
+    fun parse(result: Any?): List<Map<String, Any?>>? {
+        if (result == null) return null
+        val json = when (result) {
+            is String -> result
+            is Scriptable -> runCatching {
+                GSON.toJson(result.toJsonCompatible())
+            }.getOrNull()
+            else -> runCatching { GSON.toJson(result) }.getOrNull()
+        } ?: return null
+        return parseJson(json)
+    }
+
+    /** Convert Rhino values before handing them to Gson; Rhino objects are not
+     * Gson beans and serializing them directly can recurse through prototypes. */
+    private fun Any?.toJsonCompatible(): Any? = when (this) {
+        null, is String, is Number, is Boolean -> this
+        Undefined.instance -> null
+        is Wrapper -> unwrap().toJsonCompatible()
+        is NativeArray -> {
+            ids.sortedBy { it.toString().toIntOrNull() ?: Int.MAX_VALUE }
+                .map { key -> scriptableProperty(this, key).toJsonCompatible() }
+        }
+        is Scriptable -> {
+            LinkedHashMap<String, Any?>().also { out ->
+                ids.forEach { key ->
+                    val name = key.toString()
+                    out[name] = scriptableProperty(this, key).toJsonCompatible()
+                }
+            }
+        }
+        is Map<*, *> -> LinkedHashMap<String, Any?>().also { out ->
+            forEach { (key, value) -> if (key != null) out[key.toString()] = value.toJsonCompatible() }
+        }
+        is Iterable<*> -> map { it.toJsonCompatible() }
+        else -> this
+    }
+
+    private fun scriptableProperty(scriptable: Scriptable, key: Any): Any? = when (key) {
+        is Number -> scriptable.get(key.toInt(), scriptable)
+        else -> ScriptableObject.getProperty(scriptable, key.toString())
+    }
+
+    private fun parseJson(text: String): List<Map<String, Any?>>? {
+        val trimmed = text.trim()
+        return when {
+            trimmed.isJsonArray() -> GSON.fromJsonArray<Map<String, Any?>>(trimmed)
+                .getOrNull()?.mapNotNull { it.asStringMap() }
+            trimmed.isJsonObject() -> {
+                val root = GSON.fromJsonObject<Map<String, Any?>>(trimmed).getOrNull()
+                    ?.asStringMap() ?: return null
+                val actions = root.valueIgnoreCase("actions")
+                when (actions) {
+                    is List<*> -> actions.mapNotNull { it.asStringMap() }
+                    else -> if (root.valueIgnoreCase("type") != null) listOf(root) else null
+                }
+            }
+            else -> null
+        }
+    }
+
+    private fun Any?.asStringMap(): Map<String, Any?>? = when (this) {
+        is Map<*, *> -> LinkedHashMap<String, Any?>().also { out ->
+            forEach { (key, value) -> if (key != null) out[key.toString()] = value }
+        }
+        else -> null
+    }
+
+    private fun Map<String, Any?>.valueIgnoreCase(key: String): Any? =
+        this[key] ?: entries.firstOrNull { it.key.equals(key, ignoreCase = true) }?.value
+}

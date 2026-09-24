@@ -1,1 +1,313 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZkJvb2xlYW4KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZkludAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRQcmVmU3RyaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnB1dFByZWZCb29sZWFuCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnB1dFByZWZJbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHV0UHJlZlN0cmluZwppbXBvcnQgb3JnLmpzb24uSlNPTkFycmF5CmltcG9ydCBvcmcuanNvbi5KU09OT2JqZWN0CmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKCm9iamVjdCBBaVNldHRpbmdzVG9vbCB7CgogICAgcHJpdmF0ZSBjb25zdCB2YWwgVE9PTF9HRVRfU0VUVElOR1MgPSAiZ2V0X2FwcF9zZXR0aW5ncyIKICAgIHByaXZhdGUgY29uc3QgdmFsIFRPT0xfU0VUX1NFVFRJTkcgPSAic2V0X2FwcF9zZXR0aW5nIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgVE9PTF9TRVRfU0VUVElOR1NfQkFUQ0ggPSAic2V0X2FwcF9zZXR0aW5nc19iYXRjaCIKCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgU2V0dGluZ0RlZigKICAgICAgICB2YWwga2V5OiBTdHJpbmcsCiAgICAgICAgdmFsIHR5cGU6IFN0cmluZywKICAgICAgICB2YWwgdmFsdWVzOiBTZXQ8U3RyaW5nPiA9IGVtcHR5U2V0KCksCiAgICAgICAgdmFsIG1pbjogSW50PyA9IG51bGwsCiAgICAgICAgdmFsIG1heDogSW50PyA9IG51bGwKICAgICkKCiAgICBwcml2YXRlIHZhbCBzZXR0aW5nRGVmcyA9IGxpc3RPZigKICAgICAgICBTZXR0aW5nRGVmKFByZWZlcktleS50aGVtZU1vZGUsICJpbnQiLCBtaW4gPSAwLCBtYXggPSAzKSwKICAgICAgICBTZXR0aW5nRGVmKFByZWZlcktleS5tb2Rlcm5EaXNjb3ZlcnlQYWdlLCAiYm9vbGVhbiIpLAogICAgICAgIFNldHRpbmdEZWYoCiAgICAgICAgICAgIFByZWZlcktleS5kaXNjb3ZlcnlQYWdlTW9kZSwKICAgICAgICAgICAgInN0cmluZyIsCiAgICAgICAgICAgIHZhbHVlcyA9IHNldE9mKAogICAgICAgICAgICAgICAgQXBwQ29uZmlnLkRJU0NPVkVSWV9QQUdFX01PREVfTEVHQUNZLAogICAgICAgICAgICAgICAgQXBwQ29uZmlnLkRJU0NPVkVSWV9QQUdFX01PREVfTU9ERVJOLAogICAgICAgICAgICAgICAgQXBwQ29uZmlnLkRJU0NPVkVSWV9QQUdFX01PREVfU1VJVEUKICAgICAgICAgICAgKQogICAgICAgICksCiAgICAgICAgU2V0dGluZ0RlZihQcmVmZXJLZXkubW9kZXJuUnNzUGFnZSwgImJvb2xlYW4iKSwKICAgICAgICBTZXR0aW5nRGVmKFByZWZlcktleS5kZWZhdWx0SG9tZVBhZ2UsICJzdHJpbmciLCB2YWx1ZXMgPSBzZXRPZigiYm9va3NoZWxmIiwgImV4cGxvcmUiLCAicnNzIiwgIm15IikpLAogICAgICAgIFNldHRpbmdEZWYoUHJlZmVyS2V5LmFpQXNzaXN0YW50RW5hYmxlZCwgImJvb2xlYW4iKSwKICAgICAgICBTZXR0aW5nRGVmKFByZWZlcktleS5haUVudGVyVG9TZW5kLCAiYm9vbGVhbiIpLAogICAgICAgIFNldHRpbmdEZWYoUHJlZmVyS2V5LmFpVGF2aWx5RW5hYmxlZCwgImJvb2xlYW4iKSwKICAgICAgICBTZXR0aW5nRGVmKFByZWZlcktleS5haVRhdmlseVRvcGljLCAic3RyaW5nIiwgdmFsdWVzID0gc2V0T2YoImdlbmVyYWwiLCAibmV3cyIsICJmaW5hbmNlIikpLAogICAgICAgIFNldHRpbmdEZWYoUHJlZmVyS2V5LmFpVGF2aWx5U2VhcmNoRGVwdGgsICJzdHJpbmciLCB2YWx1ZXMgPSBzZXRPZigiYmFzaWMiLCAiYWR2YW5jZWQiLCAidWx0cmEtZmFzdCIpKSwKICAgICAgICBTZXR0aW5nRGVmKFByZWZlcktleS5haVRhdmlseU1heFJlc3VsdHMsICJpbnQiLCBtaW4gPSAxLCBtYXggPSAxMCksCiAgICAgICAgU2V0dGluZ0RlZihQcmVmZXJLZXkuYWlBZ2VudE1heFRvb2xSb3VuZHMsICJpbnQiLCBtaW4gPSA0LCBtYXggPSA2NCksCiAgICAgICAgU2V0dGluZ0RlZihQcmVmZXJLZXkuYWlBZ2VudFRvb2xNYXhBdHRlbXB0cywgImludCIsIG1pbiA9IDEsIG1heCA9IDUpLAogICAgICAgIFNldHRpbmdEZWYoUHJlZmVyS2V5LmFpQWdlbnRUb29sUmV0cnlCYWNrb2ZmTWlsbGlzLCAiaW50IiwgbWluID0gMCwgbWF4ID0gNTAwMCkKICAgICkKICAgIHByaXZhdGUgdmFsIHNldHRpbmdEZWZNYXAgPSBzZXR0aW5nRGVmcy5hc3NvY2lhdGVCeSB7IGl0LmtleSB9CgogICAgZnVuIHJlc29sdmVkVG9vbHMoKTogTGlzdDxBaVJlc29sdmVkVG9vbD4gewogICAgICAgIHJldHVybiBsaXN0T2YoCiAgICAgICAgICAgIEFpUmVzb2x2ZWRUb29sKAogICAgICAgICAgICAgICAgbmFtZSA9IFRPT0xfR0VUX1NFVFRJTkdTLAogICAgICAgICAgICAgICAgZGVmaW5pdGlvbiA9IGdldFNldHRpbmdzRGVmaW5pdGlvbigpLAogICAgICAgICAgICAgICAgZXhlY3V0ZSA9IHsgYXJncyAtPiBnZXRTZXR0aW5ncyhhcmdzKSB9CiAgICAgICAgICAgICksCiAgICAgICAgICAgIEFpUmVzb2x2ZWRUb29sKAogICAgICAgICAgICAgICAgbmFtZSA9IFRPT0xfU0VUX1NFVFRJTkcsCiAgICAgICAgICAgICAgICBkZWZpbml0aW9uID0gc2V0U2V0dGluZ0RlZmluaXRpb24oKSwKICAgICAgICAgICAgICAgIGV4ZWN1dGUgPSB7IGFyZ3MgLT4gc2V0U2V0dGluZyhhcmdzKSB9CiAgICAgICAgICAgICksCiAgICAgICAgICAgIEFpUmVzb2x2ZWRUb29sKAogICAgICAgICAgICAgICAgbmFtZSA9IFRPT0xfU0VUX1NFVFRJTkdTX0JBVENILAogICAgICAgICAgICAgICAgZGVmaW5pdGlvbiA9IHNldFNldHRpbmdzQmF0Y2hEZWZpbml0aW9uKCksCiAgICAgICAgICAgICAgICBleGVjdXRlID0geyBhcmdzIC0+IHNldFNldHRpbmdzQmF0Y2goYXJncykgfQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldFNldHRpbmdzRGVmaW5pdGlvbigpID0gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICBwdXQoInR5cGUiLCAiZnVuY3Rpb24iKQogICAgICAgIHB1dCgiZnVuY3Rpb24iLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICBwdXQoIm5hbWUiLCBUT09MX0dFVF9TRVRUSU5HUykKICAgICAgICAgICAgcHV0KCJkZXNjcmlwdGlvbiIsICLor7vlj5blupTnlKjlj6/lhazlvIDphY3nva7pobnjgILmlK/mjIHmjIkga2V5IOaIluWIhuexu+ivu+WPluOAgiIpCiAgICAgICAgICAgIHB1dCgicGFyYW1ldGVycyIsIEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgICAgICBwdXQoInR5cGUiLCAib2JqZWN0IikKICAgICAgICAgICAgICAgIHB1dCgicHJvcGVydGllcyIsIEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgcHV0KCJrZXlzIiwgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJ0eXBlIiwgImFycmF5IikKICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJpdGVtcyIsIEpTT05PYmplY3QoKS5hcHBseSB7IHB1dCgidHlwZSIsICJzdHJpbmciKSB9KQogICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICAgICAgcHV0KCJjYXRlZ29yeSIsIEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJzdHJpbmciKQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoImVudW0iLCBKU09OQXJyYXkobGlzdE9mKCJ1aSIsICJkaXNjb3ZlcnkiLCAic3Vic2NyaXB0aW9uIiwgImFpIikpKQogICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICAgcHV0KCJhZGRpdGlvbmFsUHJvcGVydGllcyIsIGZhbHNlKQogICAgICAgICAgICB9KQogICAgICAgIH0pCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2V0U2V0dGluZ0RlZmluaXRpb24oKSA9IEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgcHV0KCJ0eXBlIiwgImZ1bmN0aW9uIikKICAgICAgICBwdXQoImZ1bmN0aW9uIiwgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgcHV0KCJuYW1lIiwgVE9PTF9TRVRfU0VUVElORykKICAgICAgICAgICAgcHV0KCJkZXNjcmlwdGlvbiIsICLkv67mlLnljZXkuKrnmb3lkI3ljZXorr7nva7pobnjgIIiKQogICAgICAgICAgICBwdXQoInBhcmFtZXRlcnMiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgcHV0KCJ0eXBlIiwgIm9iamVjdCIpCiAgICAgICAgICAgICAgICBwdXQoInByb3BlcnRpZXMiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIHB1dCgia2V5IiwgSlNPTk9iamVjdCgpLmFwcGx5IHsgcHV0KCJ0eXBlIiwgInN0cmluZyIpIH0pCiAgICAgICAgICAgICAgICAgICAgcHV0KCJ2YWx1ZSIsIEpTT05PYmplY3QoKS5hcHBseSB7IHB1dCgiZGVzY3JpcHRpb24iLCAi5oyJIGtleSDnsbvlnovkvKDlgLwiKSB9KQogICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgIHB1dCgicmVxdWlyZWQiLCBKU09OQXJyYXkobGlzdE9mKCJrZXkiLCAidmFsdWUiKSkpCiAgICAgICAgICAgICAgICBwdXQoImFkZGl0aW9uYWxQcm9wZXJ0aWVzIiwgZmFsc2UpCiAgICAgICAgICAgIH0pCiAgICAgICAgfSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzZXRTZXR0aW5nc0JhdGNoRGVmaW5pdGlvbigpID0gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICBwdXQoInR5cGUiLCAiZnVuY3Rpb24iKQogICAgICAgIHB1dCgiZnVuY3Rpb24iLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICBwdXQoIm5hbWUiLCBUT09MX1NFVF9TRVRUSU5HU19CQVRDSCkKICAgICAgICAgICAgcHV0KCJkZXNjcmlwdGlvbiIsICLmibnph4/kv67mlLnnmb3lkI3ljZXorr7nva7pobnjgIIiKQogICAgICAgICAgICBwdXQoInBhcmFtZXRlcnMiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgcHV0KCJ0eXBlIiwgIm9iamVjdCIpCiAgICAgICAgICAgICAgICBwdXQoInByb3BlcnRpZXMiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIHB1dCgiaXRlbXMiLCBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgICAgICBwdXQoInR5cGUiLCAiYXJyYXkiKQogICAgICAgICAgICAgICAgICAgICAgICBwdXQoIml0ZW1zIiwgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidHlwZSIsICJvYmplY3QiKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcHV0KCJwcm9wZXJ0aWVzIiwgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBwdXQoImtleSIsIEpTT05PYmplY3QoKS5hcHBseSB7IHB1dCgidHlwZSIsICJzdHJpbmciKSB9KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHB1dCgidmFsdWUiLCBKU09OT2JqZWN0KCkuYXBwbHkgeyBwdXQoImRlc2NyaXB0aW9uIiwgIuaMiSBrZXkg57G75Z6L5Lyg5YC8IikgfSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBwdXQoInJlcXVpcmVkIiwgSlNPTkFycmF5KGxpc3RPZigia2V5IiwgInZhbHVlIikpKQogICAgICAgICAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICAgICAgIH0pCiAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICAgcHV0KCJyZXF1aXJlZCIsIEpTT05BcnJheShsaXN0T2YoIml0ZW1zIikpKQogICAgICAgICAgICAgICAgcHV0KCJhZGRpdGlvbmFsUHJvcGVydGllcyIsIGZhbHNlKQogICAgICAgICAgICB9KQogICAgICAgIH0pCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0U2V0dGluZ3MoYXJndW1lbnRzOiBKU09OT2JqZWN0Pyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGNhdGVnb3J5ID0gYXJndW1lbnRzPy5vcHRTdHJpbmcoImNhdGVnb3J5Iik/LnRyaW0oKS5vckVtcHR5KCkKICAgICAgICB2YWwga2V5cyA9IGxpbmtlZFNldE9mPFN0cmluZz4oKS5hcHBseSB7CiAgICAgICAgICAgIGFyZ3VtZW50cz8ub3B0SlNPTkFycmF5KCJrZXlzIik/LmxldCB7IGFycmF5IC0+CiAgICAgICAgICAgICAgICBmb3IgKGluZGV4IGluIDAgdW50aWwgYXJyYXkubGVuZ3RoKCkpIHsKICAgICAgICAgICAgICAgICAgICBhcnJheS5vcHRTdHJpbmcoaW5kZXgpPy50cmltKCk/LnRha2VJZiB7IGl0LmlzTm90QmxhbmsoKSB9Py5sZXQoOjphZGQpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKGlzRW1wdHkoKSkgewogICAgICAgICAgICAgICAgYWRkQWxsKGNhdGVnb3J5S2V5cyhjYXRlZ29yeSkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIGl0ZW1zID0gSlNPTkFycmF5KCkKICAgICAgICBrZXlzLmZvckVhY2ggeyBrZXkgLT4KICAgICAgICAgICAgdmFsIGRlZiA9IHNldHRpbmdEZWZNYXBba2V5XSA/OiByZXR1cm5AZm9yRWFjaAogICAgICAgICAgICBpdGVtcy5wdXQoSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHB1dCgia2V5Iiwga2V5KQogICAgICAgICAgICAgICAgcHV0KCJ0eXBlIiwgZGVmLnR5cGUpCiAgICAgICAgICAgICAgICBwdXQoInZhbHVlIiwgcmVhZFNldHRpbmdWYWx1ZShrZXksIGRlZi50eXBlKSkKICAgICAgICAgICAgfSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIEpTT05PYmplY3QoKS5hcHBseSB7CiAgICAgICAgICAgIHB1dCgib2siLCB0cnVlKQogICAgICAgICAgICBwdXQoImNvdW50IiwgaXRlbXMubGVuZ3RoKCkpCiAgICAgICAgICAgIHB1dCgiaXRlbXMiLCBpdGVtcykKICAgICAgICB9LnRvU3RyaW5nKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzZXRTZXR0aW5nKGFyZ3VtZW50czogSlNPTk9iamVjdD8pOiBTdHJpbmcgewogICAgICAgIGlmIChhcmd1bWVudHMgPT0gbnVsbCkgcmV0dXJuIGpzb25FcnJvcigibWlzc2luZyBhcmd1bWVudHMiKQogICAgICAgIHZhbCBrZXkgPSBhcmd1bWVudHMub3B0U3RyaW5nKCJrZXkiKS50cmltKCkKICAgICAgICB2YWwgdmFsdWUgPSBhcmd1bWVudHMub3B0KCJ2YWx1ZSIpCiAgICAgICAgdmFsIHJlc3VsdCA9IGFwcGx5U2V0dGluZyhrZXksIHZhbHVlKQogICAgICAgIHJldHVybiBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICBwdXQoIm9rIiwgcmVzdWx0Lm9wdEJvb2xlYW4oIm9rIikpCiAgICAgICAgICAgIHB1dCgicmVzdWx0IiwgcmVzdWx0KQogICAgICAgIH0udG9TdHJpbmcoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHNldFNldHRpbmdzQmF0Y2goYXJndW1lbnRzOiBKU09OT2JqZWN0Pyk6IFN0cmluZyB7CiAgICAgICAgaWYgKGFyZ3VtZW50cyA9PSBudWxsKSByZXR1cm4ganNvbkVycm9yKCJtaXNzaW5nIGFyZ3VtZW50cyIpCiAgICAgICAgdmFsIGl0ZW1zID0gYXJndW1lbnRzLm9wdEpTT05BcnJheSgiaXRlbXMiKSA/OiByZXR1cm4ganNvbkVycm9yKCJtaXNzaW5nIGl0ZW1zIikKICAgICAgICB2YWwgcmVzdWx0cyA9IEpTT05BcnJheSgpCiAgICAgICAgdmFyIHN1Y2Nlc3NDb3VudCA9IDAKICAgICAgICBmb3IgKGluZGV4IGluIDAgdW50aWwgaXRlbXMubGVuZ3RoKCkpIHsKICAgICAgICAgICAgdmFsIGl0ZW0gPSBpdGVtcy5vcHRKU09OT2JqZWN0KGluZGV4KSA/OiBjb250aW51ZQogICAgICAgICAgICB2YWwga2V5ID0gaXRlbS5vcHRTdHJpbmcoImtleSIpLnRyaW0oKQogICAgICAgICAgICB2YWwgdmFsdWUgPSBpdGVtLm9wdCgidmFsdWUiKQogICAgICAgICAgICB2YWwgcmVzdWx0ID0gYXBwbHlTZXR0aW5nKGtleSwgdmFsdWUpCiAgICAgICAgICAgIGlmIChyZXN1bHQub3B0Qm9vbGVhbigib2siKSkgc3VjY2Vzc0NvdW50KysKICAgICAgICAgICAgcmVzdWx0cy5wdXQocmVzdWx0KQogICAgICAgIH0KICAgICAgICByZXR1cm4gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgcHV0KCJvayIsIHN1Y2Nlc3NDb3VudCA9PSByZXN1bHRzLmxlbmd0aCgpKQogICAgICAgICAgICBwdXQoInN1Y2Nlc3NDb3VudCIsIHN1Y2Nlc3NDb3VudCkKICAgICAgICAgICAgcHV0KCJ0b3RhbENvdW50IiwgcmVzdWx0cy5sZW5ndGgoKSkKICAgICAgICAgICAgcHV0KCJyZXN1bHRzIiwgcmVzdWx0cykKICAgICAgICB9LnRvU3RyaW5nKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBhcHBseVNldHRpbmcoa2V5OiBTdHJpbmcsIHJhd1ZhbHVlOiBBbnk/KTogSlNPTk9iamVjdCB7CiAgICAgICAgdmFsIGRlZiA9IHNldHRpbmdEZWZNYXBba2V5XSA/OiByZXR1cm4gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgcHV0KCJvayIsIGZhbHNlKQogICAgICAgICAgICBwdXQoImtleSIsIGtleSkKICAgICAgICAgICAgcHV0KCJlcnJvciIsICJ1bnN1cHBvcnRlZCBrZXkiKQogICAgICAgIH0KICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB3aGVuIChkZWYudHlwZSkgewogICAgICAgICAgICAgICAgImJvb2xlYW4iIC0+IHsKICAgICAgICAgICAgICAgICAgICB2YWwgdmFsdWUgPSB3aGVuIChyYXdWYWx1ZSkgewogICAgICAgICAgICAgICAgICAgICAgICBpcyBCb29sZWFuIC0+IHJhd1ZhbHVlCiAgICAgICAgICAgICAgICAgICAgICAgIGlzIFN0cmluZyAtPiByYXdWYWx1ZS5lcXVhbHMoInRydWUiLCB0cnVlKQogICAgICAgICAgICAgICAgICAgICAgICBpcyBOdW1iZXIgLT4gcmF3VmFsdWUudG9JbnQoKSAhPSAwCiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJpbnZhbGlkIGJvb2xlYW4iKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAoa2V5ID09IFByZWZlcktleS5tb2Rlcm5EaXNjb3ZlcnlQYWdlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEFwcENvbmZpZy5kaXNjb3ZlcnlQYWdlTW9kZSA9IGlmICh2YWx1ZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgQXBwQ29uZmlnLkRJU0NPVkVSWV9QQUdFX01PREVfTU9ERVJOCiAgICAgICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBBcHBDb25maWcuRElTQ09WRVJZX1BBR0VfTU9ERV9MRUdBQ1kKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGFwcEN0eC5wdXRQcmVmQm9vbGVhbihrZXksIHZhbHVlKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAiaW50IiAtPiB7CiAgICAgICAgICAgICAgICAgICAgdmFsIHZhbHVlID0gd2hlbiAocmF3VmFsdWUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgaXMgTnVtYmVyIC0+IHJhd1ZhbHVlLnRvSW50KCkKICAgICAgICAgICAgICAgICAgICAgICAgaXMgU3RyaW5nIC0+IHJhd1ZhbHVlLnRvSW50T3JOdWxsKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgID86IHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiaW52YWxpZCBpbnQiKQogICAgICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiaW52YWxpZCBpbnQiKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB2YWwgbGltaXRlZCA9IHZhbHVlLmNvZXJjZUluKGRlZi5taW4gPzogSW50Lk1JTl9WQUxVRSwgZGVmLm1heCA/OiBJbnQuTUFYX1ZBTFVFKQogICAgICAgICAgICAgICAgICAgIGFwcEN0eC5wdXRQcmVmSW50KGtleSwgbGltaXRlZCkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgICAgICB2YWwgdmFsdWUgPSByYXdWYWx1ZT8udG9TdHJpbmcoKT8udHJpbSgpLm9yRW1wdHkoKQogICAgICAgICAgICAgICAgICAgIGlmIChkZWYudmFsdWVzLmlzTm90RW1wdHkoKSAmJiB2YWx1ZSAhaW4gZGVmLnZhbHVlcykgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oImludmFsaWQgZW51bSIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGlmIChrZXkgPT0gUHJlZmVyS2V5LmRpc2NvdmVyeVBhZ2VNb2RlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEFwcENvbmZpZy5kaXNjb3ZlcnlQYWdlTW9kZSA9IHZhbHVlCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgYXBwQ3R4LnB1dFByZWZTdHJpbmcoa2V5LCB2YWx1ZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHB1dCgib2siLCB0cnVlKQogICAgICAgICAgICAgICAgcHV0KCJrZXkiLCBrZXkpCiAgICAgICAgICAgICAgICBwdXQoInZhbHVlIiwgcmVhZFNldHRpbmdWYWx1ZShrZXksIGRlZi50eXBlKSkKICAgICAgICAgICAgfQogICAgICAgIH0uZ2V0T3JFbHNlIHsKICAgICAgICAgICAgSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHB1dCgib2siLCBmYWxzZSkKICAgICAgICAgICAgICAgIHB1dCgia2V5Iiwga2V5KQogICAgICAgICAgICAgICAgcHV0KCJlcnJvciIsIGl0LmxvY2FsaXplZE1lc3NhZ2UgPzogImZhaWxlZCIpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZFNldHRpbmdWYWx1ZShrZXk6IFN0cmluZywgdHlwZTogU3RyaW5nKTogQW55PyB7CiAgICAgICAgaWYgKGtleSA9PSBQcmVmZXJLZXkuZGlzY292ZXJ5UGFnZU1vZGUpIHsKICAgICAgICAgICAgcmV0dXJuIEFwcENvbmZpZy5kaXNjb3ZlcnlQYWdlTW9kZQogICAgICAgIH0KICAgICAgICBpZiAoa2V5ID09IFByZWZlcktleS5tb2Rlcm5EaXNjb3ZlcnlQYWdlKSB7CiAgICAgICAgICAgIHJldHVybiBBcHBDb25maWcubW9kZXJuRGlzY292ZXJ5UGFnZQogICAgICAgIH0KICAgICAgICByZXR1cm4gd2hlbiAodHlwZSkgewogICAgICAgICAgICAiYm9vbGVhbiIgLT4gYXBwQ3R4LmdldFByZWZCb29sZWFuKGtleSwgZmFsc2UpCiAgICAgICAgICAgICJpbnQiIC0+IGFwcEN0eC5nZXRQcmVmSW50KGtleSwgMCkKICAgICAgICAgICAgZWxzZSAtPiBhcHBDdHguZ2V0UHJlZlN0cmluZyhrZXkpLm9yRW1wdHkoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjYXRlZ29yeUtleXMoY2F0ZWdvcnk6IFN0cmluZyk6IExpc3Q8U3RyaW5nPiB7CiAgICAgICAgcmV0dXJuIHdoZW4gKGNhdGVnb3J5KSB7CiAgICAgICAgICAgICJkaXNjb3ZlcnkiIC0+IGxpc3RPZigKICAgICAgICAgICAgICAgIFByZWZlcktleS5kaXNjb3ZlcnlQYWdlTW9kZSwKICAgICAgICAgICAgICAgIFByZWZlcktleS5tb2Rlcm5EaXNjb3ZlcnlQYWdlCiAgICAgICAgICAgICkKCiAgICAgICAgICAgICJzdWJzY3JpcHRpb24iIC0+IGxpc3RPZigKICAgICAgICAgICAgICAgIFByZWZlcktleS5tb2Rlcm5Sc3NQYWdlCiAgICAgICAgICAgICkKCiAgICAgICAgICAgICJhaSIgLT4gbGlzdE9mKAogICAgICAgICAgICAgICAgUHJlZmVyS2V5LmFpQXNzaXN0YW50RW5hYmxlZCwKICAgICAgICAgICAgICAgIFByZWZlcktleS5haUVudGVyVG9TZW5kLAogICAgICAgICAgICAgICAgUHJlZmVyS2V5LmFpVGF2aWx5RW5hYmxlZCwKICAgICAgICAgICAgICAgIFByZWZlcktleS5haVRhdmlseVRvcGljLAogICAgICAgICAgICAgICAgUHJlZmVyS2V5LmFpVGF2aWx5U2VhcmNoRGVwdGgsCiAgICAgICAgICAgICAgICBQcmVmZXJLZXkuYWlUYXZpbHlNYXhSZXN1bHRzLAogICAgICAgICAgICAgICAgUHJlZmVyS2V5LmFpQWdlbnRNYXhUb29sUm91bmRzLAogICAgICAgICAgICAgICAgUHJlZmVyS2V5LmFpQWdlbnRUb29sTWF4QXR0ZW1wdHMsCiAgICAgICAgICAgICAgICBQcmVmZXJLZXkuYWlBZ2VudFRvb2xSZXRyeUJhY2tvZmZNaWxsaXMKICAgICAgICAgICAgKQoKICAgICAgICAgICAgZWxzZSAtPiBsaXN0T2YoCiAgICAgICAgICAgICAgICBQcmVmZXJLZXkudGhlbWVNb2RlLAogICAgICAgICAgICAgICAgUHJlZmVyS2V5LmRlZmF1bHRIb21lUGFnZQogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGpzb25FcnJvcihtZXNzYWdlOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICBwdXQoIm9rIiwgZmFsc2UpCiAgICAgICAgICAgIHB1dCgiZXJyb3IiLCBtZXNzYWdlKQogICAgICAgIH0udG9TdHJpbmcoKQogICAgfQp9Cg==
+package io.legado.app.help.ai
+
+import io.legado.app.constant.PreferKey
+import io.legado.app.help.config.AppConfig
+import io.legado.app.utils.getPrefBoolean
+import io.legado.app.utils.getPrefInt
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.putPrefBoolean
+import io.legado.app.utils.putPrefInt
+import io.legado.app.utils.putPrefString
+import org.json.JSONArray
+import org.json.JSONObject
+import splitties.init.appCtx
+
+object AiSettingsTool {
+
+    private const val TOOL_GET_SETTINGS = "get_app_settings"
+    private const val TOOL_SET_SETTING = "set_app_setting"
+    private const val TOOL_SET_SETTINGS_BATCH = "set_app_settings_batch"
+
+    private data class SettingDef(
+        val key: String,
+        val type: String,
+        val values: Set<String> = emptySet(),
+        val min: Int? = null,
+        val max: Int? = null
+    )
+
+    private val settingDefs = listOf(
+        SettingDef(PreferKey.themeMode, "int", min = 0, max = 3),
+        SettingDef(PreferKey.modernDiscoveryPage, "boolean"),
+        SettingDef(
+            PreferKey.discoveryPageMode,
+            "string",
+            values = setOf(
+                AppConfig.DISCOVERY_PAGE_MODE_LEGACY,
+                AppConfig.DISCOVERY_PAGE_MODE_MODERN,
+                AppConfig.DISCOVERY_PAGE_MODE_SUITE
+            )
+        ),
+        SettingDef(PreferKey.modernRssPage, "boolean"),
+        SettingDef(PreferKey.defaultHomePage, "string", values = setOf("bookshelf", "explore", "rss", "my")),
+        SettingDef(PreferKey.aiAssistantEnabled, "boolean"),
+        SettingDef(PreferKey.aiEnterToSend, "boolean"),
+        SettingDef(PreferKey.aiTavilyEnabled, "boolean"),
+        SettingDef(PreferKey.aiTavilyTopic, "string", values = setOf("general", "news", "finance")),
+        SettingDef(PreferKey.aiTavilySearchDepth, "string", values = setOf("basic", "advanced", "ultra-fast")),
+        SettingDef(PreferKey.aiTavilyMaxResults, "int", min = 1, max = 10),
+        SettingDef(PreferKey.aiAgentMaxToolRounds, "int", min = 4, max = 64),
+        SettingDef(PreferKey.aiAgentToolMaxAttempts, "int", min = 1, max = 5),
+        SettingDef(PreferKey.aiAgentToolRetryBackoffMillis, "int", min = 0, max = 5000)
+    )
+    private val settingDefMap = settingDefs.associateBy { it.key }
+
+    fun resolvedTools(): List<AiResolvedTool> {
+        return listOf(
+            AiResolvedTool(
+                name = TOOL_GET_SETTINGS,
+                definition = getSettingsDefinition(),
+                execute = { args -> getSettings(args) }
+            ),
+            AiResolvedTool(
+                name = TOOL_SET_SETTING,
+                definition = setSettingDefinition(),
+                execute = { args -> setSetting(args) }
+            ),
+            AiResolvedTool(
+                name = TOOL_SET_SETTINGS_BATCH,
+                definition = setSettingsBatchDefinition(),
+                execute = { args -> setSettingsBatch(args) }
+            )
+        )
+    }
+
+    private fun getSettingsDefinition() = JSONObject().apply {
+        put("type", "function")
+        put("function", JSONObject().apply {
+            put("name", TOOL_GET_SETTINGS)
+            put("description", "读取应用可公开配置项。支持按 key 或分类读取。")
+            put("parameters", JSONObject().apply {
+                put("type", "object")
+                put("properties", JSONObject().apply {
+                    put("keys", JSONObject().apply {
+                        put("type", "array")
+                        put("items", JSONObject().apply { put("type", "string") })
+                    })
+                    put("category", JSONObject().apply {
+                        put("type", "string")
+                        put("enum", JSONArray(listOf("ui", "discovery", "subscription", "ai")))
+                    })
+                })
+                put("additionalProperties", false)
+            })
+        })
+    }
+
+    private fun setSettingDefinition() = JSONObject().apply {
+        put("type", "function")
+        put("function", JSONObject().apply {
+            put("name", TOOL_SET_SETTING)
+            put("description", "修改单个白名单设置项。")
+            put("parameters", JSONObject().apply {
+                put("type", "object")
+                put("properties", JSONObject().apply {
+                    put("key", JSONObject().apply { put("type", "string") })
+                    put("value", JSONObject().apply { put("description", "按 key 类型传值") })
+                })
+                put("required", JSONArray(listOf("key", "value")))
+                put("additionalProperties", false)
+            })
+        })
+    }
+
+    private fun setSettingsBatchDefinition() = JSONObject().apply {
+        put("type", "function")
+        put("function", JSONObject().apply {
+            put("name", TOOL_SET_SETTINGS_BATCH)
+            put("description", "批量修改白名单设置项。")
+            put("parameters", JSONObject().apply {
+                put("type", "object")
+                put("properties", JSONObject().apply {
+                    put("items", JSONObject().apply {
+                        put("type", "array")
+                        put("items", JSONObject().apply {
+                            put("type", "object")
+                            put("properties", JSONObject().apply {
+                                put("key", JSONObject().apply { put("type", "string") })
+                                put("value", JSONObject().apply { put("description", "按 key 类型传值") })
+                            })
+                            put("required", JSONArray(listOf("key", "value")))
+                        })
+                    })
+                })
+                put("required", JSONArray(listOf("items")))
+                put("additionalProperties", false)
+            })
+        })
+    }
+
+    private fun getSettings(arguments: JSONObject?): String {
+        val category = arguments?.optString("category")?.trim().orEmpty()
+        val keys = linkedSetOf<String>().apply {
+            arguments?.optJSONArray("keys")?.let { array ->
+                for (index in 0 until array.length()) {
+                    array.optString(index)?.trim()?.takeIf { it.isNotBlank() }?.let(::add)
+                }
+            }
+            if (isEmpty()) {
+                addAll(categoryKeys(category))
+            }
+        }
+        val items = JSONArray()
+        keys.forEach { key ->
+            val def = settingDefMap[key] ?: return@forEach
+            items.put(JSONObject().apply {
+                put("key", key)
+                put("type", def.type)
+                put("value", readSettingValue(key, def.type))
+            })
+        }
+        return JSONObject().apply {
+            put("ok", true)
+            put("count", items.length())
+            put("items", items)
+        }.toString()
+    }
+
+    private fun setSetting(arguments: JSONObject?): String {
+        if (arguments == null) return jsonError("missing arguments")
+        val key = arguments.optString("key").trim()
+        val value = arguments.opt("value")
+        val result = applySetting(key, value)
+        return JSONObject().apply {
+            put("ok", result.optBoolean("ok"))
+            put("result", result)
+        }.toString()
+    }
+
+    private fun setSettingsBatch(arguments: JSONObject?): String {
+        if (arguments == null) return jsonError("missing arguments")
+        val items = arguments.optJSONArray("items") ?: return jsonError("missing items")
+        val results = JSONArray()
+        var successCount = 0
+        for (index in 0 until items.length()) {
+            val item = items.optJSONObject(index) ?: continue
+            val key = item.optString("key").trim()
+            val value = item.opt("value")
+            val result = applySetting(key, value)
+            if (result.optBoolean("ok")) successCount++
+            results.put(result)
+        }
+        return JSONObject().apply {
+            put("ok", successCount == results.length())
+            put("successCount", successCount)
+            put("totalCount", results.length())
+            put("results", results)
+        }.toString()
+    }
+
+    private fun applySetting(key: String, rawValue: Any?): JSONObject {
+        val def = settingDefMap[key] ?: return JSONObject().apply {
+            put("ok", false)
+            put("key", key)
+            put("error", "unsupported key")
+        }
+        return runCatching {
+            when (def.type) {
+                "boolean" -> {
+                    val value = when (rawValue) {
+                        is Boolean -> rawValue
+                        is String -> rawValue.equals("true", true)
+                        is Number -> rawValue.toInt() != 0
+                        else -> throw IllegalArgumentException("invalid boolean")
+                    }
+                    if (key == PreferKey.modernDiscoveryPage) {
+                        AppConfig.discoveryPageMode = if (value) {
+                            AppConfig.DISCOVERY_PAGE_MODE_MODERN
+                        } else {
+                            AppConfig.DISCOVERY_PAGE_MODE_LEGACY
+                        }
+                    } else {
+                        appCtx.putPrefBoolean(key, value)
+                    }
+                }
+
+                "int" -> {
+                    val value = when (rawValue) {
+                        is Number -> rawValue.toInt()
+                        is String -> rawValue.toIntOrNull()
+                            ?: throw IllegalArgumentException("invalid int")
+                        else -> throw IllegalArgumentException("invalid int")
+                    }
+                    val limited = value.coerceIn(def.min ?: Int.MIN_VALUE, def.max ?: Int.MAX_VALUE)
+                    appCtx.putPrefInt(key, limited)
+                }
+
+                else -> {
+                    val value = rawValue?.toString()?.trim().orEmpty()
+                    if (def.values.isNotEmpty() && value !in def.values) {
+                        throw IllegalArgumentException("invalid enum")
+                    }
+                    if (key == PreferKey.discoveryPageMode) {
+                        AppConfig.discoveryPageMode = value
+                    } else {
+                        appCtx.putPrefString(key, value)
+                    }
+                }
+            }
+            JSONObject().apply {
+                put("ok", true)
+                put("key", key)
+                put("value", readSettingValue(key, def.type))
+            }
+        }.getOrElse {
+            JSONObject().apply {
+                put("ok", false)
+                put("key", key)
+                put("error", it.localizedMessage ?: "failed")
+            }
+        }
+    }
+
+    private fun readSettingValue(key: String, type: String): Any? {
+        if (key == PreferKey.discoveryPageMode) {
+            return AppConfig.discoveryPageMode
+        }
+        if (key == PreferKey.modernDiscoveryPage) {
+            return AppConfig.modernDiscoveryPage
+        }
+        return when (type) {
+            "boolean" -> appCtx.getPrefBoolean(key, false)
+            "int" -> appCtx.getPrefInt(key, 0)
+            else -> appCtx.getPrefString(key).orEmpty()
+        }
+    }
+
+    private fun categoryKeys(category: String): List<String> {
+        return when (category) {
+            "discovery" -> listOf(
+                PreferKey.discoveryPageMode,
+                PreferKey.modernDiscoveryPage
+            )
+
+            "subscription" -> listOf(
+                PreferKey.modernRssPage
+            )
+
+            "ai" -> listOf(
+                PreferKey.aiAssistantEnabled,
+                PreferKey.aiEnterToSend,
+                PreferKey.aiTavilyEnabled,
+                PreferKey.aiTavilyTopic,
+                PreferKey.aiTavilySearchDepth,
+                PreferKey.aiTavilyMaxResults,
+                PreferKey.aiAgentMaxToolRounds,
+                PreferKey.aiAgentToolMaxAttempts,
+                PreferKey.aiAgentToolRetryBackoffMillis
+            )
+
+            else -> listOf(
+                PreferKey.themeMode,
+                PreferKey.defaultHomePage
+            )
+        }
+    }
+
+    private fun jsonError(message: String): String {
+        return JSONObject().apply {
+            put("ok", false)
+            put("error", message)
+        }.toString()
+    }
+}

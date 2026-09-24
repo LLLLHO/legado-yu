@@ -1,1 +1,51 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwCgppbXBvcnQgYW5kcm9pZHgucm9vbS5Sb29tCmltcG9ydCBhbmRyb2lkeC5yb29tLm1pZ3JhdGlvbi5NaWdyYXRpb24KaW1wb3J0IGFuZHJvaWR4LnJvb20udGVzdGluZy5NaWdyYXRpb25UZXN0SGVscGVyCmltcG9ydCBhbmRyb2lkeC5zcWxpdGUuZGIuZnJhbWV3b3JrLkZyYW1ld29ya1NRTGl0ZU9wZW5IZWxwZXJGYWN0b3J5CmltcG9ydCBhbmRyb2lkeC50ZXN0LmV4dC5qdW5pdC5ydW5uZXJzLkFuZHJvaWRKVW5pdDQKaW1wb3J0IGFuZHJvaWR4LnRlc3QucGxhdGZvcm0uYXBwLkluc3RydW1lbnRhdGlvblJlZ2lzdHJ5CmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuQXBwRGF0YWJhc2UKaW1wb3J0IG9yZy5qdW5pdC5SdWxlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgb3JnLmp1bml0LnJ1bm5lci5SdW5XaXRoCmltcG9ydCBqYXZhLmlvLklPRXhjZXB0aW9uCgpAUnVuV2l0aChBbmRyb2lkSlVuaXQ0OjpjbGFzcykKY2xhc3MgTWlncmF0aW9uVGVzdCB7CgogICAgcHJpdmF0ZSB2YWwgVEVTVF9EQiA9ICJtaWdyYXRpb24tdGVzdCIKCiAgICBwcml2YXRlIHZhbCBBTExfTUlHUkFUSU9OUyA9IGFycmF5T2Y8TWlncmF0aW9uPigKCiAgICApCgogICAgQGdldDpSdWxlCiAgICB2YWwgaGVscGVyOiBNaWdyYXRpb25UZXN0SGVscGVyID0gTWlncmF0aW9uVGVzdEhlbHBlcigKICAgICAgICBJbnN0cnVtZW50YXRpb25SZWdpc3RyeS5nZXRJbnN0cnVtZW50YXRpb24oKSwKICAgICAgICBBcHBEYXRhYmFzZTo6Y2xhc3MuamF2YS5jYW5vbmljYWxOYW1lLAogICAgICAgIEZyYW1ld29ya1NRTGl0ZU9wZW5IZWxwZXJGYWN0b3J5KCkKICAgICkKCiAgICBAVGVzdAogICAgQFRocm93cyhJT0V4Y2VwdGlvbjo6Y2xhc3MpCiAgICBmdW4gbWlncmF0ZUFsbCgpIHsKICAgICAgICAvLyBDcmVhdGUgZWFybGllc3QgdmVyc2lvbiBvZiB0aGUgZGF0YWJhc2UuCiAgICAgICAgaGVscGVyLmNyZWF0ZURhdGFiYXNlKFRFU1RfREIsIDUwKS5hcHBseSB7CiAgICAgICAgICAgIGNsb3NlKCkKICAgICAgICB9CgogICAgICAgIC8vIE9wZW4gbGF0ZXN0IHZlcnNpb24gb2YgdGhlIGRhdGFiYXNlLiBSb29tIHdpbGwgdmFsaWRhdGUgdGhlIHNjaGVtYQogICAgICAgIC8vIG9uY2UgYWxsIG1pZ3JhdGlvbnMgZXhlY3V0ZS4KICAgICAgICBSb29tLmRhdGFiYXNlQnVpbGRlcigKICAgICAgICAgICAgSW5zdHJ1bWVudGF0aW9uUmVnaXN0cnkuZ2V0SW5zdHJ1bWVudGF0aW9uKCkudGFyZ2V0Q29udGV4dCwKICAgICAgICAgICAgQXBwRGF0YWJhc2U6OmNsYXNzLmphdmEsCiAgICAgICAgICAgIFRFU1RfREIKICAgICAgICApLmFkZE1pZ3JhdGlvbnMoKkFMTF9NSUdSQVRJT05TKQogICAgICAgICAgICAuYnVpbGQoKS5hcHBseSB7CiAgICAgICAgICAgICAgICBvcGVuSGVscGVyLndyaXRhYmxlRGF0YWJhc2UKICAgICAgICAgICAgICAgIGNsb3NlKCkKICAgICAgICAgICAgfQogICAgfQp9
+package io.legado.app
+
+import androidx.room.Room
+import androidx.room.migration.Migration
+import androidx.room.testing.MigrationTestHelper
+import androidx.sqlite.db.framework.FrameworkSQLiteOpenHelperFactory
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import io.legado.app.data.AppDatabase
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import java.io.IOException
+
+@RunWith(AndroidJUnit4::class)
+class MigrationTest {
+
+    private val TEST_DB = "migration-test"
+
+    private val ALL_MIGRATIONS = arrayOf<Migration>(
+
+    )
+
+    @get:Rule
+    val helper: MigrationTestHelper = MigrationTestHelper(
+        InstrumentationRegistry.getInstrumentation(),
+        AppDatabase::class.java.canonicalName,
+        FrameworkSQLiteOpenHelperFactory()
+    )
+
+    @Test
+    @Throws(IOException::class)
+    fun migrateAll() {
+        // Create earliest version of the database.
+        helper.createDatabase(TEST_DB, 50).apply {
+            close()
+        }
+
+        // Open latest version of the database. Room will validate the schema
+        // once all migrations execute.
+        Room.databaseBuilder(
+            InstrumentationRegistry.getInstrumentation().targetContext,
+            AppDatabase::class.java,
+            TEST_DB
+        ).addMigrations(*ALL_MIGRATIONS)
+            .build().apply {
+                openHelper.writableDatabase
+                close()
+            }
+    }
+}

@@ -1,1 +1,16 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5yZWN5Y2xlcgoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkeC5jb3JlLmNvbnRlbnQuQ29udGV4dENvbXBhdAppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5EaXZpZGVySXRlbURlY29yYXRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgoKY2xhc3MgVmVydGljYWxEaXZpZGVyKGNvbnRleHQ6IENvbnRleHQpIDogRGl2aWRlckl0ZW1EZWNvcmF0aW9uKGNvbnRleHQsIFZFUlRJQ0FMKSB7CgogICAgaW5pdCB7CiAgICAgICAgQ29udGV4dENvbXBhdC5nZXREcmF3YWJsZShjb250ZXh0LCBSLmRyYXdhYmxlLmljX2RpdmlkZXIpPy5sZXQgewogICAgICAgICAgICB0aGlzLnNldERyYXdhYmxlKGl0KQogICAgICAgIH0KICAgIH0KCn0=
+package io.legado.app.ui.widget.recycler
+
+import android.content.Context
+import androidx.core.content.ContextCompat
+import androidx.recyclerview.widget.DividerItemDecoration
+import io.legado.app.R
+
+class VerticalDivider(context: Context) : DividerItemDecoration(context, VERTICAL) {
+
+    init {
+        ContextCompat.getDrawable(context, R.drawable.ic_divider)?.let {
+            this.setDrawable(it)
+        }
+    }
+
+}

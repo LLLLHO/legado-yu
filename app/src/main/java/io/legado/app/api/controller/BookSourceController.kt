@@ -1,1 +1,80 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmFwaS5jb250cm9sbGVyCgoKaW1wb3J0IGFuZHJvaWQudGV4dC5UZXh0VXRpbHMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYXBpLlJldHVybkRhdGEKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5zb3VyY2UuU291cmNlSGVscAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uQXJyYXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZnJvbUpzb25PYmplY3QKCm9iamVjdCBCb29rU291cmNlQ29udHJvbGxlciB7CgogICAgdmFsIHNvdXJjZXM6IFJldHVybkRhdGEKICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIHZhbCBib29rU291cmNlcyA9IGFwcERiLmJvb2tTb3VyY2VEYW8uYWxsCiAgICAgICAgICAgIHZhbCByZXR1cm5EYXRhID0gUmV0dXJuRGF0YSgpCiAgICAgICAgICAgIHJldHVybiBpZiAoYm9va1NvdXJjZXMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICByZXR1cm5EYXRhLnNldEVycm9yTXNnKCLorr7lpIfmupDliJfooajkuLrnqboiKQogICAgICAgICAgICB9IGVsc2UgcmV0dXJuRGF0YS5zZXREYXRhKGJvb2tTb3VyY2VzKQogICAgICAgIH0KCiAgICBmdW4gc2F2ZVNvdXJjZShwb3N0RGF0YTogU3RyaW5nPyk6IFJldHVybkRhdGEgewogICAgICAgIHZhbCByZXR1cm5EYXRhID0gUmV0dXJuRGF0YSgpCiAgICAgICAgcG9zdERhdGEgPzogcmV0dXJuIHJldHVybkRhdGEuc2V0RXJyb3JNc2coIuaVsOaNruS4jeiDveS4uuepuiIpCiAgICAgICAgdmFsIGJvb2tTb3VyY2UgPSBHU09OLmZyb21Kc29uT2JqZWN0PEJvb2tTb3VyY2U+KHBvc3REYXRhKS5nZXRPck51bGwoKQogICAgICAgIGlmIChib29rU291cmNlICE9IG51bGwpIHsKICAgICAgICAgICAgaWYgKFRleHRVdGlscy5pc0VtcHR5KGJvb2tTb3VyY2UuYm9va1NvdXJjZU5hbWUpIHx8IFRleHRVdGlscy5pc0VtcHR5KGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCkpIHsKICAgICAgICAgICAgICAgIHJldHVybkRhdGEuc2V0RXJyb3JNc2coIua6kOWQjeensOWSjFVSTOS4jeiDveS4uuepuiIpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBhcHBEYi5ib29rU291cmNlRGFvLmluc2VydChib29rU291cmNlKQogICAgICAgICAgICAgICAgcmV0dXJuRGF0YS5zZXREYXRhKCIiKQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuRGF0YS5zZXRFcnJvck1zZygi6L2s5o2i5rqQ5aSx6LSlIikKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHJldHVybkRhdGEKICAgIH0KCiAgICBmdW4gc2F2ZVNvdXJjZXMocG9zdERhdGE6IFN0cmluZz8pOiBSZXR1cm5EYXRhIHsKICAgICAgICBwb3N0RGF0YSA/OiByZXR1cm4gUmV0dXJuRGF0YSgpLnNldEVycm9yTXNnKCLmlbDmja7kuLrnqboiKQogICAgICAgIHZhbCBva1NvdXJjZXMgPSBhcnJheUxpc3RPZjxCb29rU291cmNlPigpCiAgICAgICAgdmFsIGJvb2tTb3VyY2VzID0gR1NPTi5mcm9tSnNvbkFycmF5PEJvb2tTb3VyY2U+KHBvc3REYXRhKS5nZXRPck51bGwoKQogICAgICAgIGlmIChib29rU291cmNlcy5pc051bGxPckVtcHR5KCkpIHsKICAgICAgICAgICAgcmV0dXJuIFJldHVybkRhdGEoKS5zZXRFcnJvck1zZygi6L2s5o2i5rqQ5aSx6LSlIikKICAgICAgICB9CiAgICAgICAgYm9va1NvdXJjZXMuZm9yRWFjaCB7IGJvb2tTb3VyY2UgLT4KICAgICAgICAgICAgaWYgKGJvb2tTb3VyY2UuYm9va1NvdXJjZU5hbWUuaXNOb3RCbGFuaygpCiAgICAgICAgICAgICAgICAmJiBib29rU291cmNlLmJvb2tTb3VyY2VVcmwuaXNOb3RCbGFuaygpCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgYXBwRGIuYm9va1NvdXJjZURhby5pbnNlcnQoYm9va1NvdXJjZSkKICAgICAgICAgICAgICAgIG9rU291cmNlcy5hZGQoYm9va1NvdXJjZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gUmV0dXJuRGF0YSgpLnNldERhdGEob2tTb3VyY2VzKQogICAgfQoKICAgIGZ1biBnZXRTb3VyY2UocGFyYW1ldGVyczogTWFwPFN0cmluZywgTGlzdDxTdHJpbmc+Pik6IFJldHVybkRhdGEgewogICAgICAgIHZhbCB1cmwgPSBwYXJhbWV0ZXJzWyJ1cmwiXT8uZmlyc3RPck51bGwoKQogICAgICAgIHZhbCByZXR1cm5EYXRhID0gUmV0dXJuRGF0YSgpCiAgICAgICAgaWYgKHVybC5pc051bGxPckVtcHR5KCkpIHsKICAgICAgICAgICAgcmV0dXJuIHJldHVybkRhdGEuc2V0RXJyb3JNc2coIuWPguaVsHVybOS4jeiDveS4uuepuu+8jOivt+aMh+Wumua6kOWcsOWdgCIpCiAgICAgICAgfQogICAgICAgIHZhbCBib29rU291cmNlID0gYXBwRGIuYm9va1NvdXJjZURhby5nZXRCb29rU291cmNlKHVybCkKICAgICAgICAgICAgPzogcmV0dXJuIHJldHVybkRhdGEuc2V0RXJyb3JNc2coIuacquaJvuWIsOa6kO+8jOivt+ajgOafpeS5pua6kOWcsOWdgCIpCiAgICAgICAgcmV0dXJuIHJldHVybkRhdGEuc2V0RGF0YShib29rU291cmNlKQogICAgfQoKICAgIGZ1biBkZWxldGVTb3VyY2VzKHBvc3REYXRhOiBTdHJpbmc/KTogUmV0dXJuRGF0YSB7CiAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgR1NPTi5mcm9tSnNvbkFycmF5PEJvb2tTb3VyY2U+KHBvc3REYXRhKS5nZXRPclRocm93KCkubGV0IHsKICAgICAgICAgICAgICAgIFNvdXJjZUhlbHAuZGVsZXRlQm9va1NvdXJjZXMoaXQpCiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgIHJldHVybiBSZXR1cm5EYXRhKCkuc2V0RXJyb3JNc2coaXQubG9jYWxpemVkTWVzc2FnZSA/OiAi5pWw5o2u5qC85byP6ZSZ6K+vIikKICAgICAgICB9CiAgICAgICAgcmV0dXJuIFJldHVybkRhdGEoKS5zZXREYXRhKCLlt7LmiafooYwiLypva1NvdXJjZXMqLykKICAgIH0KfQo=
+package io.legado.app.api.controller
+
+
+import android.text.TextUtils
+import io.legado.app.api.ReturnData
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.BookSource
+import io.legado.app.help.source.SourceHelp
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonArray
+import io.legado.app.utils.fromJsonObject
+
+object BookSourceController {
+
+    val sources: ReturnData
+        get() {
+            val bookSources = appDb.bookSourceDao.all
+            val returnData = ReturnData()
+            return if (bookSources.isEmpty()) {
+                returnData.setErrorMsg("设备源列表为空")
+            } else returnData.setData(bookSources)
+        }
+
+    fun saveSource(postData: String?): ReturnData {
+        val returnData = ReturnData()
+        postData ?: return returnData.setErrorMsg("数据不能为空")
+        val bookSource = GSON.fromJsonObject<BookSource>(postData).getOrNull()
+        if (bookSource != null) {
+            if (TextUtils.isEmpty(bookSource.bookSourceName) || TextUtils.isEmpty(bookSource.bookSourceUrl)) {
+                returnData.setErrorMsg("源名称和URL不能为空")
+            } else {
+                appDb.bookSourceDao.insert(bookSource)
+                returnData.setData("")
+            }
+        } else {
+            returnData.setErrorMsg("转换源失败")
+        }
+        return returnData
+    }
+
+    fun saveSources(postData: String?): ReturnData {
+        postData ?: return ReturnData().setErrorMsg("数据为空")
+        val okSources = arrayListOf<BookSource>()
+        val bookSources = GSON.fromJsonArray<BookSource>(postData).getOrNull()
+        if (bookSources.isNullOrEmpty()) {
+            return ReturnData().setErrorMsg("转换源失败")
+        }
+        bookSources.forEach { bookSource ->
+            if (bookSource.bookSourceName.isNotBlank()
+                && bookSource.bookSourceUrl.isNotBlank()
+            ) {
+                appDb.bookSourceDao.insert(bookSource)
+                okSources.add(bookSource)
+            }
+        }
+        return ReturnData().setData(okSources)
+    }
+
+    fun getSource(parameters: Map<String, List<String>>): ReturnData {
+        val url = parameters["url"]?.firstOrNull()
+        val returnData = ReturnData()
+        if (url.isNullOrEmpty()) {
+            return returnData.setErrorMsg("参数url不能为空，请指定源地址")
+        }
+        val bookSource = appDb.bookSourceDao.getBookSource(url)
+            ?: return returnData.setErrorMsg("未找到源，请检查书源地址")
+        return returnData.setData(bookSource)
+    }
+
+    fun deleteSources(postData: String?): ReturnData {
+        kotlin.runCatching {
+            GSON.fromJsonArray<BookSource>(postData).getOrThrow().let {
+                SourceHelp.deleteBookSources(it)
+            }
+        }.onFailure {
+            return ReturnData().setErrorMsg(it.localizedMessage ?: "数据格式错误")
+        }
+        return ReturnData().setData("已执行"/*okSources*/)
+    }
+}

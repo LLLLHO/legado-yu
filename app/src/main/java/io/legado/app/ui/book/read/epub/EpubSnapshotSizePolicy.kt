@@ -1,1 +1,16 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBvYmplY3QgRXB1YlNuYXBzaG90U2l6ZVBvbGljeSB7CgogICAgZGF0YSBjbGFzcyBTaXplKHZhbCB3aWR0aDogSW50LCB2YWwgaGVpZ2h0OiBJbnQpCgogICAgZnVuIHNpemVGb3Iod2lkdGg6IEludCwgaGVpZ2h0OiBJbnQsIHBpeGVsQnVkZ2V0OiBMb25nKTogU2l6ZSB7CiAgICAgICAgdmFsIHNhZmVXaWR0aCA9IHdpZHRoLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICB2YWwgc2FmZUhlaWdodCA9IGhlaWdodC5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgLy8gQWN0aXZlIHBhZ2UgYW5pbWF0aW9uIGZyYW1lcyBtdXN0IHN0YXkgcGl4ZWwtaWRlbnRpY2FsIHRvIHRoZSBwaHlzaWNhbAogICAgICAgIC8vIHZpZXdwb3J0LiBNZW1vcnkgcHJlc3N1cmUgaXMgaGFuZGxlZCBieSByZXRhaW5pbmcgZmV3ZXIgZnJhbWVzLCBuZXZlciBieQogICAgICAgIC8vIGJsdXJyaW5nIHRoZSBzb3VyY2UgYW5kIHRhcmdldCBwYWdlcy4KICAgICAgICBwaXhlbEJ1ZGdldC5jb2VyY2VBdExlYXN0KDFMKQogICAgICAgIHJldHVybiBTaXplKHdpZHRoID0gc2FmZVdpZHRoLCBoZWlnaHQgPSBzYWZlSGVpZ2h0KQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+internal object EpubSnapshotSizePolicy {
+
+    data class Size(val width: Int, val height: Int)
+
+    fun sizeFor(width: Int, height: Int, pixelBudget: Long): Size {
+        val safeWidth = width.coerceAtLeast(1)
+        val safeHeight = height.coerceAtLeast(1)
+        // Active page animation frames must stay pixel-identical to the physical
+        // viewport. Memory pressure is handled by retaining fewer frames, never by
+        // blurring the source and target pages.
+        pixelBudget.coerceAtLeast(1L)
+        return Size(width = safeWidth, height = safeHeight)
+    }
+}

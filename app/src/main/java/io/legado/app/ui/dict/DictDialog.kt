@@ -1,1 +1,219 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmRpY3QKCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC50ZXh0Lm1ldGhvZC5MaW5rTW92ZW1lbnRNZXRob2QKaW1wb3J0IGFuZHJvaWQudmlldy5HcmF2aXR5CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZC52aWV3LnRleHRjbGFzc2lmaWVyLlRleHRDbGFzc2lmaWVyCmltcG9ydCBhbmRyb2lkLndpZGdldC5UZXh0VmlldwppbXBvcnQgYW5kcm9pZHguZnJhZ21lbnQuYXBwLnZpZXdNb2RlbHMKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5saWZlY3ljbGVTY29wZQppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLkdsaWRlCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUucmVxdWVzdC5SZXF1ZXN0T3B0aW9ucwppbXBvcnQgY29tLmdvb2dsZS5hbmRyb2lkLm1hdGVyaWFsLnRhYnMuVGFiTGF5b3V0CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlRGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5EaWN0UnVsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5EaWFsb2dEaWN0QmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLkdsaWRlSW1hZ2VHZXR0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5UZXh0Vmlld1RhZ0hhbmRsZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLlVpQ29ybmVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hY2NlbnRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYmFja2dyb3VuZENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5zZWNvbmRhcnlUZXh0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnVpVHlwZWZhY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0LmRpYWxvZy5QaG90b0RpYWxvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5kcFRvUHgKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2V0SHRtbAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zZXRMYXlvdXQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2V0TWFya2Rvd24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2hvd0RpYWxvZ0ZyYWdtZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCmltcG9ydCBpby5ub3RpZXMubWFya3dvbi5NYXJrd29uCmltcG9ydCBpby5ub3RpZXMubWFya3dvbi5leHQudGFibGVzLlRhYmxlUGx1Z2luCmltcG9ydCBpby5ub3RpZXMubWFya3dvbi5odG1sLkh0bWxQbHVnaW4KaW1wb3J0IGlvLm5vdGllcy5tYXJrd29uLmltYWdlLmdsaWRlLkdsaWRlSW1hZ2VzUGx1Z2luCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMuSU8KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoQ29udGV4dAoKLyoqCiAqIOivjeWFuAogKi8KY2xhc3MgRGljdERpYWxvZygpIDogQmFzZURpYWxvZ0ZyYWdtZW50KFIubGF5b3V0LmRpYWxvZ19kaWN0KSB7CgogICAgY29uc3RydWN0b3Iod29yZDogU3RyaW5nKSA6IHRoaXMoKSB7CiAgICAgICAgYXJndW1lbnRzID0gQnVuZGxlKCkuYXBwbHkgewogICAgICAgICAgICBwdXRTdHJpbmcoIndvcmQiLCB3b3JkKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHZhbCB2aWV3TW9kZWwgYnkgdmlld01vZGVsczxEaWN0Vmlld01vZGVsPigpCiAgICBwcml2YXRlIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKERpYWxvZ0RpY3RCaW5kaW5nOjpiaW5kKQogICAgcHJpdmF0ZSB2YXIgd29yZDogU3RyaW5nPyA9IG51bGwKICAgIHByaXZhdGUgdmFsIGltZ0F2YWlsYWJsZVdpZHRoIGJ5IGxhenkgewogICAgICAgIHZhbCB0ZXh0VmlldyA9IGJpbmRpbmcudHZEaWN0CiAgICAgICAgdGV4dFZpZXcud2lkdGggLSB0ZXh0Vmlldy5wYWRkaW5nTGVmdCAtIHRleHRWaWV3LnBhZGRpbmdSaWdodAogICAgfQogICAgcHJpdmF0ZSB2YXIgaW5pdEdldHRlciA9IGZhbHNlCiAgICBwcml2YXRlIHZhbCBnbGlkZUltYWdlR2V0dGVyIGJ5IGxhenkgewogICAgICAgIGluaXRHZXR0ZXIgPSB0cnVlCiAgICAgICAgR2xpZGVJbWFnZUdldHRlcigKICAgICAgICAgICAgcmVxdWlyZUNvbnRleHQoKSwKICAgICAgICAgICAgYmluZGluZy50dkRpY3QsCiAgICAgICAgICAgIHRoaXNARGljdERpYWxvZy5saWZlY3ljbGUsCiAgICAgICAgICAgIGltZ0F2YWlsYWJsZVdpZHRoCiAgICAgICAgKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblN0YXJ0KCkgewogICAgICAgIHN1cGVyLm9uU3RhcnQoKQogICAgICAgIHNldExheW91dChWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwgVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRnJhZ21lbnRDcmVhdGVkKHZpZXc6IFZpZXcsIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIGJpbmRpbmcudHZEaWN0Lm1vdmVtZW50TWV0aG9kID0gTGlua01vdmVtZW50TWV0aG9kKCkKICAgICAgICB3b3JkID0gYXJndW1lbnRzPy5nZXRTdHJpbmcoIndvcmQiKQogICAgICAgIGlmICh3b3JkLmlzTnVsbE9yRW1wdHkoKSkgewogICAgICAgICAgICB0b2FzdE9uVWkoUi5zdHJpbmcuY2Fubm90X2VtcHR5KQogICAgICAgICAgICBkaXNtaXNzKCkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGJpbmRpbmcudGFiTGF5b3V0LnNldEJhY2tncm91bmRDb2xvcihiYWNrZ3JvdW5kQ29sb3IpCiAgICAgICAgYmluZGluZy50YWJMYXlvdXQuc2V0U2VsZWN0ZWRUYWJJbmRpY2F0b3JDb2xvcihhY2NlbnRDb2xvcikKICAgICAgICBiaW5kaW5nLnRhYkxheW91dC5hZGRPblRhYlNlbGVjdGVkTGlzdGVuZXIob2JqZWN0IDogVGFiTGF5b3V0Lk9uVGFiU2VsZWN0ZWRMaXN0ZW5lciB7CiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblRhYlJlc2VsZWN0ZWQodGFiOiBUYWJMYXlvdXQuVGFiKSB7CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblRhYlVuc2VsZWN0ZWQodGFiOiBUYWJMYXlvdXQuVGFiKSB7CiAgICAgICAgICAgICAgICB1cGRhdGVEaWN0VGFicygpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvblRhYlNlbGVjdGVkKHRhYjogVGFiTGF5b3V0LlRhYikgewogICAgICAgICAgICAgICAgdXBkYXRlRGljdFRhYnMoKQogICAgICAgICAgICAgICAgdmFsIGRpY3RSdWxlID0gdGFiLnRhZyBhcyBEaWN0UnVsZQogICAgICAgICAgICAgICAgYmluZGluZy5yb3RhdGVMb2FkaW5nLnZpc2libGUoKQogICAgICAgICAgICAgICAgdmlld01vZGVsLmRpY3QoZGljdFJ1bGUsIHdvcmQhISkgewogICAgICAgICAgICAgICAgICAgIGJpbmRpbmcucm90YXRlTG9hZGluZy5pblZpc2libGUoKQogICAgICAgICAgICAgICAgICAgIHZhbCBjb250ZW50VHJpbVMgPSBpdC50cmltU3RhcnQoKQogICAgICAgICAgICAgICAgICAgIGlmIChjb250ZW50VHJpbVMuc3RhcnRzV2l0aCgiPG1kPiIpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBsYXN0SW5kZXggPSBjb250ZW50VHJpbVMubGFzdEluZGV4T2YoIjwiKQogICAgICAgICAgICAgICAgICAgICAgICBpZiAobGFzdEluZGV4IDwgNCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgYmluZGluZy50dkRpY3QudGV4dCA9IGNvbnRlbnRUcmltUwogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuQGRpY3QKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgbWFyayA9IGNvbnRlbnRUcmltUy5zdWJzdHJpbmcoNCwgbGFzdEluZGV4KQogICAgICAgICAgICAgICAgICAgICAgICB2aWV3TGlmZWN5Y2xlT3duZXIubGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gQnVpbGQuVkVSU0lPTl9DT0RFUy5PKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgYmluZGluZy50dkRpY3Quc2V0VGV4dENsYXNzaWZpZXIoVGV4dENsYXNzaWZpZXIuTk9fT1ApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgbWFya3dvbjogTWFya3dvbgogICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG1hcmtkb3duID0gd2l0aENvbnRleHQoSU8pIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtYXJrd29uID0gTWFya3dvbi5idWlsZGVyKHJlcXVpcmVDb250ZXh0KCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC51c2VQbHVnaW4oCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBHbGlkZUltYWdlc1BsdWdpbi5jcmVhdGUoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgR2xpZGUud2l0aChyZXF1aXJlQ29udGV4dCgpKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAuYXBwbHlEZWZhdWx0UmVxdWVzdE9wdGlvbnMoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBSZXF1ZXN0T3B0aW9ucygpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLm92ZXJyaWRlKGltZ0F2YWlsYWJsZVdpZHRoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5lbmNvZGVRdWFsaXR5KDg4KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLnVzZVBsdWdpbihIdG1sUGx1Z2luLmNyZWF0ZSgpKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAudXNlUGx1Z2luKFRhYmxlUGx1Z2luLmNyZWF0ZShyZXF1aXJlQ29udGV4dCgpKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLmJ1aWxkKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBtYXJrd29uLnRvTWFya2Rvd24obWFyaykKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgIGJpbmRpbmcudHZEaWN0LnNldE1hcmtkb3duKAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIG1hcmt3b24sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgbWFya2Rvd24sCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaW1nT25Mb25nQ2xpY2tMaXN0ZW5lciA9IHsgc291cmNlIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNob3dEaWFsb2dGcmFnbWVudChQaG90b0RpYWxvZyhzb3VyY2UpKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm5AZGljdAogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB2YWwgdGV4dFZpZXdUYWdIYW5kbGVyID0gVGV4dFZpZXdUYWdIYW5kbGVyKG9iamVjdCA6IFRleHRWaWV3VGFnSGFuZGxlci5PbkJ1dHRvbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25CdXR0b25DbGljayhuYW1lOiBTdHJpbmcsIGNsaWNrOiBTdHJpbmcpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZpZXdNb2RlbC5vbkJ1dHRvbkNsaWNrKGRpY3RSdWxlLCAiYnV0dG9uICRuYW1lIiwgY2xpY2spCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICAgICAgIGJpbmRpbmcudHZEaWN0LnNldEh0bWwoCiAgICAgICAgICAgICAgICAgICAgICAgIGl0LAogICAgICAgICAgICAgICAgICAgICAgICBnbGlkZUltYWdlR2V0dGVyLAogICAgICAgICAgICAgICAgICAgICAgICB0ZXh0Vmlld1RhZ0hhbmRsZXIsCiAgICAgICAgICAgICAgICAgICAgICAgIGltZ09uTG9uZ0NsaWNrTGlzdGVuZXIgPSB7IHNvdXJjZSAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2hvd0RpYWxvZ0ZyYWdtZW50KFBob3RvRGlhbG9nKHNvdXJjZSkpCiAgICAgICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAgIGltZ09uQ2xpY2tMaXN0ZW5lciA9IHsgY2xpY2sgIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB2aWV3TW9kZWwub25CdXR0b25DbGljayhkaWN0UnVsZSwgImltYWdlIiwgY2xpY2spCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9KQogICAgICAgIHZpZXdNb2RlbC5pbml0RGF0YSB7CiAgICAgICAgICAgIGl0LmZvckVhY2ggeyBkICAtPgogICAgICAgICAgICAgICAgYmluZGluZy50YWJMYXlvdXQuYWRkVGFiKGJpbmRpbmcudGFiTGF5b3V0Lm5ld1RhYigpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICBjdXN0b21WaWV3ID0gY3JlYXRlRGljdFRhYlZpZXcoZC5uYW1lLCBmYWxzZSkKICAgICAgICAgICAgICAgICAgICB0YWcgPSBkCiAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICB9CiAgICAgICAgICAgIHNldHVwVGFiTGF5b3V0TW9kZShpdC5zaXplKQogICAgICAgICAgICB1cGRhdGVEaWN0VGFicygpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNyZWF0ZURpY3RUYWJWaWV3KG5hbWU6IFN0cmluZywgc2VsZWN0ZWQ6IEJvb2xlYW4pOiBUZXh0VmlldyB7CiAgICAgICAgcmV0dXJuIFRleHRWaWV3KHJlcXVpcmVDb250ZXh0KCkpLmFwcGx5IHsKICAgICAgICAgICAgdGV4dCA9IG5hbWUKICAgICAgICAgICAgZ3Jhdml0eSA9IEdyYXZpdHkuQ0VOVEVSCiAgICAgICAgICAgIG1heExpbmVzID0gMQogICAgICAgICAgICBpbmNsdWRlRm9udFBhZGRpbmcgPSBmYWxzZQogICAgICAgICAgICBpc1NlbGVjdGVkID0gc2VsZWN0ZWQKICAgICAgICAgICAgc2V0VGV4dENvbG9yKGlmIChzZWxlY3RlZCkgYWNjZW50Q29sb3IgZWxzZSBzZWNvbmRhcnlUZXh0Q29sb3IpCiAgICAgICAgICAgIHRleHRTaXplID0gMTRmCiAgICAgICAgICAgIHR5cGVmYWNlID0gcmVxdWlyZUNvbnRleHQoKS51aVR5cGVmYWNlKCkKICAgICAgICAgICAgc2V0UGFkZGluZygxNC5kcFRvUHgoKSwgOC5kcFRvUHgoKSwgMTQuZHBUb1B4KCksIDguZHBUb1B4KCkpCiAgICAgICAgICAgIGJhY2tncm91bmQgPSBVaUNvcm5lci5hY3Rpb25TZWxlY3RvcigKICAgICAgICAgICAgICAgIGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IuVFJBTlNQQVJFTlQsCiAgICAgICAgICAgICAgICBiYWNrZ3JvdW5kQ29sb3IsCiAgICAgICAgICAgICAgICBVaUNvcm5lci5hY3Rpb25SYWRpdXMocmVxdWlyZUNvbnRleHQoKSkKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB1cGRhdGVEaWN0VGFicygpIHsKICAgICAgICBmb3IgKGluZGV4IGluIDAgdW50aWwgYmluZGluZy50YWJMYXlvdXQudGFiQ291bnQpIHsKICAgICAgICAgICAgdmFsIHRhYiA9IGJpbmRpbmcudGFiTGF5b3V0LmdldFRhYkF0KGluZGV4KSA/OiBjb250aW51ZQogICAgICAgICAgICB2YWwgc2VsZWN0ZWQgPSB0YWIuaXNTZWxlY3RlZAogICAgICAgICAgICAodGFiLmN1c3RvbVZpZXcgYXM/IFRleHRWaWV3KT8ucnVuIHsKICAgICAgICAgICAgICAgIGlzU2VsZWN0ZWQgPSBzZWxlY3RlZAogICAgICAgICAgICAgICAgc2V0VGV4dENvbG9yKGlmIChzZWxlY3RlZCkgYWNjZW50Q29sb3IgZWxzZSBzZWNvbmRhcnlUZXh0Q29sb3IpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgLy/moLnmja7lt7LlkK/nlKjor43lhbjmlbDliqjmgIHpgInlj5bluIPlsYAKICAgIHByaXZhdGUgZnVuIHNldHVwVGFiTGF5b3V0TW9kZShkaWN0Q291bnQ6IEludCkgewogICAgICAgIGlmIChkaWN0Q291bnQgPD0gNCkgewogICAgICAgICAgICBiaW5kaW5nLnRhYkxheW91dC50YWJNb2RlID0gVGFiTGF5b3V0Lk1PREVfRklYRUQKICAgICAgICAgICAgYmluZGluZy50YWJMYXlvdXQudGFiR3Jhdml0eSA9IFRhYkxheW91dC5HUkFWSVRZX0ZJTEwKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBiaW5kaW5nLnRhYkxheW91dC50YWJNb2RlID0gVGFiTGF5b3V0Lk1PREVfU0NST0xMQUJMRQogICAgICAgICAgICBiaW5kaW5nLnRhYkxheW91dC50YWJHcmF2aXR5ID0gVGFiTGF5b3V0LkdSQVZJVFlfQ0VOVEVSCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkRlc3Ryb3lWaWV3KCkgewogICAgICAgIHN1cGVyLm9uRGVzdHJveVZpZXcoKQogICAgICAgIGlmIChpbml0R2V0dGVyKSB7CiAgICAgICAgICAgIGdsaWRlSW1hZ2VHZXR0ZXIuY2xlYXIoKQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.ui.dict
+
+import android.os.Build
+import android.os.Bundle
+import android.text.method.LinkMovementMethod
+import android.view.Gravity
+import android.view.View
+import android.view.ViewGroup
+import android.view.textclassifier.TextClassifier
+import android.widget.TextView
+import androidx.fragment.app.viewModels
+import androidx.lifecycle.lifecycleScope
+import com.bumptech.glide.Glide
+import com.bumptech.glide.request.RequestOptions
+import com.google.android.material.tabs.TabLayout
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.data.entities.DictRule
+import io.legado.app.databinding.DialogDictBinding
+import io.legado.app.help.GlideImageGetter
+import io.legado.app.help.TextViewTagHandler
+import io.legado.app.lib.theme.UiCorner
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.backgroundColor
+import io.legado.app.lib.theme.secondaryTextColor
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.ui.widget.dialog.PhotoDialog
+import io.legado.app.utils.dpToPx
+import io.legado.app.utils.setHtml
+import io.legado.app.utils.setLayout
+import io.legado.app.utils.setMarkdown
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.toastOnUi
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import io.noties.markwon.Markwon
+import io.noties.markwon.ext.tables.TablePlugin
+import io.noties.markwon.html.HtmlPlugin
+import io.noties.markwon.image.glide.GlideImagesPlugin
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+/**
+ * 词典
+ */
+class DictDialog() : BaseDialogFragment(R.layout.dialog_dict) {
+
+    constructor(word: String) : this() {
+        arguments = Bundle().apply {
+            putString("word", word)
+        }
+    }
+
+    private val viewModel by viewModels<DictViewModel>()
+    private val binding by viewBinding(DialogDictBinding::bind)
+    private var word: String? = null
+    private val imgAvailableWidth by lazy {
+        val textView = binding.tvDict
+        textView.width - textView.paddingLeft - textView.paddingRight
+    }
+    private var initGetter = false
+    private val glideImageGetter by lazy {
+        initGetter = true
+        GlideImageGetter(
+            requireContext(),
+            binding.tvDict,
+            this@DictDialog.lifecycle,
+            imgAvailableWidth
+        )
+    }
+
+    override fun onStart() {
+        super.onStart()
+        setLayout(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
+    }
+
+    override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+        binding.tvDict.movementMethod = LinkMovementMethod()
+        word = arguments?.getString("word")
+        if (word.isNullOrEmpty()) {
+            toastOnUi(R.string.cannot_empty)
+            dismiss()
+            return
+        }
+        binding.tabLayout.setBackgroundColor(backgroundColor)
+        binding.tabLayout.setSelectedTabIndicatorColor(accentColor)
+        binding.tabLayout.addOnTabSelectedListener(object : TabLayout.OnTabSelectedListener {
+            override fun onTabReselected(tab: TabLayout.Tab) {
+            }
+
+            override fun onTabUnselected(tab: TabLayout.Tab) {
+                updateDictTabs()
+            }
+
+            override fun onTabSelected(tab: TabLayout.Tab) {
+                updateDictTabs()
+                val dictRule = tab.tag as DictRule
+                binding.rotateLoading.visible()
+                viewModel.dict(dictRule, word!!) {
+                    binding.rotateLoading.inVisible()
+                    val contentTrimS = it.trimStart()
+                    if (contentTrimS.startsWith("<md>")) {
+                        val lastIndex = contentTrimS.lastIndexOf("<")
+                        if (lastIndex < 4) {
+                            binding.tvDict.text = contentTrimS
+                            return@dict
+                        }
+                        val mark = contentTrimS.substring(4, lastIndex)
+                        viewLifecycleOwner.lifecycleScope.launch {
+                            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                                binding.tvDict.setTextClassifier(TextClassifier.NO_OP)
+                            }
+                            val markwon: Markwon
+                            val markdown = withContext(IO) {
+                                markwon = Markwon.builder(requireContext())
+                                    .usePlugin(
+                                        GlideImagesPlugin.create(
+                                            Glide.with(requireContext())
+                                                .applyDefaultRequestOptions(
+                                                    RequestOptions()
+                                                        .override(imgAvailableWidth)
+                                                        .encodeQuality(88)
+                                                )
+                                        )
+                                    )
+                                    .usePlugin(HtmlPlugin.create())
+                                    .usePlugin(TablePlugin.create(requireContext()))
+                                    .build()
+                                markwon.toMarkdown(mark)
+                            }
+                            binding.tvDict.setMarkdown(
+                                markwon,
+                                markdown,
+                                imgOnLongClickListener = { source ->
+                                    showDialogFragment(PhotoDialog(source))
+                                }
+                            )
+                        }
+                        return@dict
+                    }
+                    val textViewTagHandler = TextViewTagHandler(object : TextViewTagHandler.OnButtonClickListener {
+                        override fun onButtonClick(name: String, click: String) {
+                            viewModel.onButtonClick(dictRule, "button $name", click)
+                        }
+                    })
+                    binding.tvDict.setHtml(
+                        it,
+                        glideImageGetter,
+                        textViewTagHandler,
+                        imgOnLongClickListener = { source ->
+                            showDialogFragment(PhotoDialog(source))
+                        },
+                        imgOnClickListener = { click  ->
+                            viewModel.onButtonClick(dictRule, "image", click)
+                        }
+                    )
+                }
+            }
+        })
+        viewModel.initData {
+            it.forEach { d  ->
+                binding.tabLayout.addTab(binding.tabLayout.newTab().apply {
+                    customView = createDictTabView(d.name, false)
+                    tag = d
+                })
+            }
+            setupTabLayoutMode(it.size)
+            updateDictTabs()
+        }
+    }
+
+    private fun createDictTabView(name: String, selected: Boolean): TextView {
+        return TextView(requireContext()).apply {
+            text = name
+            gravity = Gravity.CENTER
+            maxLines = 1
+            includeFontPadding = false
+            isSelected = selected
+            setTextColor(if (selected) accentColor else secondaryTextColor)
+            textSize = 14f
+            typeface = requireContext().uiTypeface()
+            setPadding(14.dpToPx(), 8.dpToPx(), 14.dpToPx(), 8.dpToPx())
+            background = UiCorner.actionSelector(
+                android.graphics.Color.TRANSPARENT,
+                backgroundColor,
+                UiCorner.actionRadius(requireContext())
+            )
+        }
+    }
+
+    private fun updateDictTabs() {
+        for (index in 0 until binding.tabLayout.tabCount) {
+            val tab = binding.tabLayout.getTabAt(index) ?: continue
+            val selected = tab.isSelected
+            (tab.customView as? TextView)?.run {
+                isSelected = selected
+                setTextColor(if (selected) accentColor else secondaryTextColor)
+            }
+        }
+    }
+
+    //根据已启用词典数动态选取布局
+    private fun setupTabLayoutMode(dictCount: Int) {
+        if (dictCount <= 4) {
+            binding.tabLayout.tabMode = TabLayout.MODE_FIXED
+            binding.tabLayout.tabGravity = TabLayout.GRAVITY_FILL
+        } else {
+            binding.tabLayout.tabMode = TabLayout.MODE_SCROLLABLE
+            binding.tabLayout.tabGravity = TabLayout.GRAVITY_CENTER
+        }
+    }
+
+    override fun onDestroyView() {
+        super.onDestroyView()
+        if (initGetter) {
+            glideImageGetter.clear()
+        }
+    }
+}

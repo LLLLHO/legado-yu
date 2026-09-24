@@ -1,1 +1,59 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQWlCb29rSW1hZ2VQcmV2aWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYWkuQWlJbWFnZUdhbGxlcnlNYW5hZ2VyCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ2FuY2VsbGF0aW9uRXhjZXB0aW9uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Kb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5lbnN1cmVBY3RpdmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKCi8qKiBVSS10aHJlYWQgcmVxdWVzdHMgc2hhcmUgb25lIHF1ZXJ5OyByZXR1cm5pbmcgZnJvbSB0aGUgZ2FsbGVyeSBjYW4gcmVxdWVzdCBvbmUgZnJlc2ggcGFzcy4gKi8KaW50ZXJuYWwgY2xhc3MgQm9va0luZm9HYWxsZXJ5TG9hZGVyKAogICAgcHJpdmF0ZSB2YWwgc2NvcGU6IENvcm91dGluZVNjb3BlLAogICAgcHJpdmF0ZSB2YWwgcXVlcnk6IHN1c3BlbmQgKFN0cmluZykgLT4gQWlCb29rSW1hZ2VQcmV2aWV3ID0gQWlJbWFnZUdhbGxlcnlNYW5hZ2VyOjpib29rUHJldmlldywKICAgIHByaXZhdGUgdmFsIG9uRXJyb3I6IChUaHJvd2FibGUpIC0+IFVuaXQgPSB7IEFwcExvZy5wdXQoIkJvb2sgZGV0YWlsIGdhbGxlcnkgbG9hZCBmYWlsZWQiLCBpdCkgfQopIHsKICAgIHByaXZhdGUgdmFyIGpvYjogSm9iPyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGJvb2tLZXk6IFN0cmluZz8gPSBudWxsCiAgICBwcml2YXRlIHZhciBnZW5lcmF0aW9uID0gMEwKICAgIHByaXZhdGUgdmFyIHJlZnJlc2hQZW5kaW5nID0gZmFsc2UKICAgIHByaXZhdGUgdmFyIGNhbGxiYWNrOiAoKEFpQm9va0ltYWdlUHJldmlldykgLT4gVW5pdCk/ID0gbnVsbAoKICAgIGZ1biBsb2FkKGtleTogU3RyaW5nLCBmb3JjZVJlZnJlc2g6IEJvb2xlYW4gPSBmYWxzZSwgb25Mb2FkZWQ6IChBaUJvb2tJbWFnZVByZXZpZXcpIC0+IFVuaXQpIHsKICAgICAgICBpZiAoa2V5ID09IGJvb2tLZXkgJiYgam9iPy5pc0FjdGl2ZSA9PSB0cnVlKSB7CiAgICAgICAgICAgIGNhbGxiYWNrID0gb25Mb2FkZWQKICAgICAgICAgICAgcmVmcmVzaFBlbmRpbmcgPSByZWZyZXNoUGVuZGluZyB8fCBmb3JjZVJlZnJlc2gKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHZhbCByZXF1ZXN0R2VuZXJhdGlvbiA9ICsrZ2VuZXJhdGlvbgogICAgICAgIGpvYj8uY2FuY2VsKCkKICAgICAgICBib29rS2V5ID0ga2V5CiAgICAgICAgY2FsbGJhY2sgPSBvbkxvYWRlZAogICAgICAgIHJlZnJlc2hQZW5kaW5nID0gZmFsc2UKICAgICAgICBqb2IgPSBzY29wZS5sYXVuY2ggewogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgZG8gewogICAgICAgICAgICAgICAgICAgIHJlZnJlc2hQZW5kaW5nID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICB2YWwgcmVzdWx0ID0gdHJ5IHsKICAgICAgICAgICAgICAgICAgICAgICAgcXVlcnkoa2V5KQogICAgICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yOiBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgZXJyb3IKICAgICAgICAgICAgICAgICAgICB9IGNhdGNoIChlcnJvcjogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG9uRXJyb3IoZXJyb3IpCiAgICAgICAgICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgICAgICAgICBpZiAocmVxdWVzdEdlbmVyYXRpb24gIT0gZ2VuZXJhdGlvbikgcmV0dXJuQGxhdW5jaAogICAgICAgICAgICAgICAgICAgIGlmIChyZXN1bHQgIT0gbnVsbCkgY2FsbGJhY2s/Lmludm9rZShyZXN1bHQpCiAgICAgICAgICAgICAgICB9IHdoaWxlIChyZWZyZXNoUGVuZGluZyAmJiByZXF1ZXN0R2VuZXJhdGlvbiA9PSBnZW5lcmF0aW9uKQogICAgICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICAgICAgaWYgKHJlcXVlc3RHZW5lcmF0aW9uID09IGdlbmVyYXRpb24pIHsKICAgICAgICAgICAgICAgICAgICBjYWxsYmFjayA9IG51bGwKICAgICAgICAgICAgICAgICAgICBqb2IgPSBudWxsCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.ui.book.info
+
+import io.legado.app.constant.AppLog
+import io.legado.app.data.entities.AiBookImagePreview
+import io.legado.app.help.ai.AiImageGalleryManager
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.launch
+
+/** UI-thread requests share one query; returning from the gallery can request one fresh pass. */
+internal class BookInfoGalleryLoader(
+    private val scope: CoroutineScope,
+    private val query: suspend (String) -> AiBookImagePreview = AiImageGalleryManager::bookPreview,
+    private val onError: (Throwable) -> Unit = { AppLog.put("Book detail gallery load failed", it) }
+) {
+    private var job: Job? = null
+    private var bookKey: String? = null
+    private var generation = 0L
+    private var refreshPending = false
+    private var callback: ((AiBookImagePreview) -> Unit)? = null
+
+    fun load(key: String, forceRefresh: Boolean = false, onLoaded: (AiBookImagePreview) -> Unit) {
+        if (key == bookKey && job?.isActive == true) {
+            callback = onLoaded
+            refreshPending = refreshPending || forceRefresh
+            return
+        }
+        val requestGeneration = ++generation
+        job?.cancel()
+        bookKey = key
+        callback = onLoaded
+        refreshPending = false
+        job = scope.launch {
+            try {
+                do {
+                    refreshPending = false
+                    val result = try {
+                        query(key)
+                    } catch (error: CancellationException) {
+                        throw error
+                    } catch (error: Exception) {
+                        onError(error)
+                        null
+                    }
+                    ensureActive()
+                    if (requestGeneration != generation) return@launch
+                    if (result != null) callback?.invoke(result)
+                } while (refreshPending && requestGeneration == generation)
+            } finally {
+                if (requestGeneration == generation) {
+                    callback = null
+                    job = null
+                }
+            }
+        }
+    }
+}

@@ -1,1 +1,232 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpCgppbXBvcnQgYW5kcm9pZC5vcy5QYXJjZWxGaWxlRGVzY3JpcHRvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS5lbnRpdGllcy5FeHRoUmVjb3JkVHlwZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS5lbnRpdGllcy5LRjhIZWFkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkuZW50aXRpZXMuTW9iaUVudHJ5SGVhZGVycwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS5lbnRpdGllcy5Nb2JpSGVhZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzLlBhbG1Eb2NIZWFkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkudXRpbHMucmVhZFN0cmluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS51dGlscy5yZWFkVUludDE2CmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLnV0aWxzLnJlYWRVSW50MzIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkudXRpbHMucmVhZFVJbnQ4CmltcG9ydCBqYXZhLm5pby5CeXRlQnVmZmVyCmltcG9ydCBqYXZhLm5pby5jaGFyc2V0LkNoYXJzZXQKCmNsYXNzIE1vYmlSZWFkZXIgewoKICAgIGZ1biByZWFkTW9iaShwZmQ6IFBhcmNlbEZpbGVEZXNjcmlwdG9yKTogTW9iaUJvb2sgewogICAgICAgIHZhbCBwZGJGaWxlID0gUERCRmlsZShwZmQpCiAgICAgICAgdmFsIHJlY29yZDAgPSBwZGJGaWxlLmdldFJlY29yZERhdGEoMCkKCiAgICAgICAgdmFyIG1vYmlFbnRyeUhlYWRlcnMgPSByZWFkTW9iaUVudHJ5SGVhZGVycyhyZWNvcmQwKQogICAgICAgIHZhbCBtb2JpID0gbW9iaUVudHJ5SGVhZGVycy5tb2JpCiAgICAgICAgdmFsIGV4dGggPSBtb2JpRW50cnlIZWFkZXJzLmV4dGgKICAgICAgICB2YWwgcmVzb3VyY2VTdGFydCA9IG1vYmkucmVzb3VyY2VTdGFydAoKICAgICAgICB2YXIgaXNLRjggPSBtb2JpLnZlcnNpb24gPj0gOAoKICAgICAgICB2YXIga2Y4Qm91bmRhcnlPZmZzZXQgPSAwCgogICAgICAgIGlmICghaXNLRjgpIHsKICAgICAgICAgICAgdmFsIGJvdW5kYXJ5ID0gZXh0aFsiYm91bmRhcnkiXSBhcz8gSW50CiAgICAgICAgICAgIGlmIChib3VuZGFyeSAhPSBudWxsICYmIGJvdW5kYXJ5ICE9IC0xKSB7CiAgICAgICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgICAgICAgIHZhbCBidWZmZXIgPSBwZGJGaWxlLmdldFJlY29yZERhdGEoYm91bmRhcnkpCiAgICAgICAgICAgICAgICAgICAgbW9iaUVudHJ5SGVhZGVycyA9IHJlYWRNb2JpRW50cnlIZWFkZXJzKGJ1ZmZlcikKICAgICAgICAgICAgICAgICAgICBrZjhCb3VuZGFyeU9mZnNldCA9IGJvdW5kYXJ5CiAgICAgICAgICAgICAgICAgICAgaXNLRjggPSB0cnVlCiAgICAgICAgICAgICAgICB9IGNhdGNoIChlOiBFeGNlcHRpb24pIHsKICAgICAgICAgICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIHJldHVybiBpZiAoaXNLRjgpIHsKICAgICAgICAgICAgS0Y4Qm9vayhwZGJGaWxlLCBtb2JpRW50cnlIZWFkZXJzLCBrZjhCb3VuZGFyeU9mZnNldCwgcmVzb3VyY2VTdGFydCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBLRjZCb29rKHBkYkZpbGUsIG1vYmlFbnRyeUhlYWRlcnMsIGtmOEJvdW5kYXJ5T2Zmc2V0LCByZXNvdXJjZVN0YXJ0KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkTW9iaUVudHJ5SGVhZGVycyhidWZmZXI6IEJ5dGVCdWZmZXIpOiBNb2JpRW50cnlIZWFkZXJzIHsKICAgICAgICB2YWwgcGFsbURvY0hlYWRlciA9IHJlYWRQYWxtRG9jSGVhZGVyKGJ1ZmZlcikKICAgICAgICB2YWwgbW9iaUhlYWRlciA9IHJlYWRNb2JpSGVhZGVyKGJ1ZmZlcikKICAgICAgICB2YWwgZXh0aCA9IGlmIChtb2JpSGVhZGVyLmV4dGhGbGFnIGFuZCAwYjEwMF8wMDAwICE9IDApIHsKICAgICAgICAgICAgYnVmZmVyLnBvc2l0aW9uKG1vYmlIZWFkZXIubGVuZ3RoICsgMTYpCiAgICAgICAgICAgIHJlYWRFeHRoKGJ1ZmZlci5zbGljZSgpKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGVtcHR5TWFwKCkKICAgICAgICB9CiAgICAgICAgdmFsIGtGOEhlYWRlciA9IGlmIChtb2JpSGVhZGVyLnZlcnNpb24gPj0gOCkgewogICAgICAgICAgICByZWFkS0Y4SGVhZGVyKGJ1ZmZlcikKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBudWxsCiAgICAgICAgfQogICAgICAgIHJldHVybiBNb2JpRW50cnlIZWFkZXJzKHBhbG1Eb2NIZWFkZXIsIG1vYmlIZWFkZXIsIGV4dGgsIGtGOEhlYWRlcikKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkRXh0aChidWZmZXI6IEJ5dGVCdWZmZXIpOiBNYXA8U3RyaW5nLCBBbnk+IHsKICAgICAgICB2YWwgbWFnaWMgPSBidWZmZXIucmVhZFN0cmluZygwLCA0KQogICAgICAgIGNoZWNrKG1hZ2ljID09ICJFWFRIIikgeyAiSW52YWxpZCBFWFRIIGhlYWRlciIgfQogICAgICAgIHZhbCBjb3VudCA9IGJ1ZmZlci5yZWFkVUludDMyKDgpCiAgICAgICAgdmFyIG9mZnNldCA9IDEyCiAgICAgICAgdmFsIG1hcCA9IEhhc2hNYXA8U3RyaW5nLCBBbnk+KCkKICAgICAgICBmb3IgKGkgaW4gMC4uPGNvdW50KSB7CiAgICAgICAgICAgIHZhbCB0eXBlID0gYnVmZmVyLnJlYWRVSW50MzIob2Zmc2V0KQogICAgICAgICAgICB2YWwgbGVuZ3RoID0gYnVmZmVyLnJlYWRVSW50MzIob2Zmc2V0ICsgNCkKICAgICAgICAgICAgaWYgKHR5cGUgaW4gZXh0aFJlY29yZFR5cGVNYXApIHsKICAgICAgICAgICAgICAgIHZhbCBleHRoUmVjb3JkVHlwZSA9IGV4dGhSZWNvcmRUeXBlTWFwW3R5cGVdISEKICAgICAgICAgICAgICAgIHZhbCBuYW1lID0gZXh0aFJlY29yZFR5cGUubmFtZQogICAgICAgICAgICAgICAgdmFsIGRhdGE6IEFueSA9IGlmIChleHRoUmVjb3JkVHlwZS50eXBlID09ICJ1aW50IikgewogICAgICAgICAgICAgICAgICAgIGJ1ZmZlci5yZWFkVUludDMyKG9mZnNldCArIDgpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGJ1ZmZlci5yZWFkU3RyaW5nKG9mZnNldCArIDgsIGxlbmd0aCAtIDgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoZXh0aFJlY29yZFR5cGUubWFueSkgewogICAgICAgICAgICAgICAgICAgIGlmICghbWFwLmNvbnRhaW5zKG5hbWUpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIG1hcFtuYW1lXSA9IGFycmF5TGlzdE9mPFN0cmluZz4oKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBAU3VwcHJlc3MoIlVOQ0hFQ0tFRF9DQVNUIikKICAgICAgICAgICAgICAgICAgICB2YWwgYXJyYXkgPSBtYXBbbmFtZV0gYXMgQXJyYXlMaXN0PFN0cmluZz4KICAgICAgICAgICAgICAgICAgICBhcnJheS5hZGQoZGF0YSBhcyBTdHJpbmcpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIG1hcFtuYW1lXSA9IGRhdGEKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBvZmZzZXQgKz0gbGVuZ3RoCiAgICAgICAgfQogICAgICAgIHJldHVybiBtYXAKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkUGFsbURvY0hlYWRlcihjb250ZW50OiBCeXRlQnVmZmVyKTogUGFsbURvY0hlYWRlciB7CgogICAgICAgIHZhbCBjb21wcmVzc2lvbiA9IGNvbnRlbnQucmVhZFVJbnQxNigwKQogICAgICAgIHZhbCBudW1UZXh0UmVjb3JkcyA9IGNvbnRlbnQucmVhZFVJbnQxNig4KQogICAgICAgIHZhbCByZWNvcmRTaXplID0gY29udGVudC5yZWFkVUludDE2KDEwKQogICAgICAgIHZhbCBlbmNyeXB0aW9uID0gY29udGVudC5yZWFkVUludDE2KDEyKQoKICAgICAgICByZXR1cm4gUGFsbURvY0hlYWRlcihjb21wcmVzc2lvbiwgbnVtVGV4dFJlY29yZHMsIHJlY29yZFNpemUsIGVuY3J5cHRpb24pCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZE1vYmlIZWFkZXIoY29udGVudDogQnl0ZUJ1ZmZlcik6IE1vYmlIZWFkZXIgewoKICAgICAgICB2YWwgaWRlbnRpZmllciA9IGNvbnRlbnQucmVhZFN0cmluZygxNiwgNCkKCiAgICAgICAgY2hlY2soaWRlbnRpZmllciA9PSAiTU9CSSIpIHsgIk1pc3NpbmcgTU9CSSBoZWFkZXIiIH0KCiAgICAgICAgdmFsIGxlbmd0aCA9IGNvbnRlbnQucmVhZFVJbnQzMigyMCkKICAgICAgICB2YWwgdHlwZSA9IGNvbnRlbnQucmVhZFVJbnQzMigyNCkKICAgICAgICB2YWwgZW5jb2RpbmcgPSBjb250ZW50LnJlYWRVSW50MzIoMjgpCiAgICAgICAgdmFsIHVpZCA9IGNvbnRlbnQucmVhZFVJbnQzMigzMikKICAgICAgICB2YWwgdmVyc2lvbiA9IGNvbnRlbnQucmVhZFVJbnQzMigzNikKICAgICAgICB2YWwgdGl0bGVPZmZzZXQgPSBjb250ZW50LnJlYWRVSW50MzIoODQpCiAgICAgICAgdmFsIHRpdGxlTGVuZ3RoID0gY29udGVudC5yZWFkVUludDMyKDg4KQogICAgICAgIHZhbCBsb2NhbGVSZWdpb24gPSBjb250ZW50LnJlYWRVSW50OCg5NCkKICAgICAgICB2YWwgbG9jYWxlTGFuZ3VhZ2UgPSBjb250ZW50LnJlYWRVSW50OCg5NSkKICAgICAgICB2YWwgcmVzb3VyY2VTdGFyID0gY29udGVudC5yZWFkVUludDMyKDEwOCkKICAgICAgICB2YWwgaHVmZmNkaWMgPSBjb250ZW50LnJlYWRVSW50MzIoMTEyKQogICAgICAgIHZhbCBudW1IdWZmY2RpYyA9IGNvbnRlbnQucmVhZFVJbnQzMigxMTYpCiAgICAgICAgdmFsIGV4dGhGbGFnID0gY29udGVudC5yZWFkVUludDMyKDEyOCkKICAgICAgICB2YWwgdHJhaWxpbmdGbGFncyA9IGNvbnRlbnQucmVhZFVJbnQzMigyNDApCiAgICAgICAgdmFsIGluZHggPSBjb250ZW50LnJlYWRVSW50MzIoMjQ0KQogICAgICAgIHZhbCBjaGFyc2V0OiBDaGFyc2V0ID0gd2hlbiAoZW5jb2RpbmcpIHsKICAgICAgICAgICAgNjUwMDEgLT4gQ2hhcnNldHMuVVRGXzgKICAgICAgICAgICAgMTI1MiAtPiBDaGFyc2V0LmZvck5hbWUoIndpbmRvd3MtMTI1MiIpCiAgICAgICAgICAgIGVsc2UgLT4gZXJyb3IoInVua25vd24gY2hhcnNldCAkZW5jb2RpbmciKQogICAgICAgIH0KICAgICAgICB2YWwgdGl0bGUgPSBjb250ZW50LnJlYWRTdHJpbmcodGl0bGVPZmZzZXQsIHRpdGxlTGVuZ3RoLCBjaGFyc2V0KQoKICAgICAgICB2YWwgbGFuZyA9IG1vYmlMYW5nTWFwW2xvY2FsZUxhbmd1YWdlXQogICAgICAgIHZhbCBsYW5ndWFnZSA9IGxhbmc/LmdldE9yTnVsbChsb2NhbGVSZWdpb24gc2hyIDIpID86IGxhbmc/LmZpcnN0KCkgPzogIiIKCiAgICAgICAgcmV0dXJuIE1vYmlIZWFkZXIoCiAgICAgICAgICAgIGlkZW50aWZpZXIsIGxlbmd0aCwgdHlwZSwgZW5jb2RpbmcsIHVpZCwgdmVyc2lvbiwgdGl0bGVPZmZzZXQsIHRpdGxlTGVuZ3RoLAogICAgICAgICAgICBsb2NhbGVSZWdpb24sIGxvY2FsZUxhbmd1YWdlLCByZXNvdXJjZVN0YXIsIGh1ZmZjZGljLCBudW1IdWZmY2RpYywgZXh0aEZsYWcsCiAgICAgICAgICAgIHRyYWlsaW5nRmxhZ3MsIGluZHgsIHRpdGxlLCBsYW5ndWFnZQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkS0Y4SGVhZGVyKGNvbnRlbnQ6IEJ5dGVCdWZmZXIpOiBLRjhIZWFkZXIgewogICAgICAgIHZhbCBmZHN0ID0gY29udGVudC5yZWFkVUludDMyKDE5MikKICAgICAgICB2YWwgbnVtRmRzdCA9IGNvbnRlbnQucmVhZFVJbnQzMigxOTYpCiAgICAgICAgdmFsIGZyYWcgPSBjb250ZW50LnJlYWRVSW50MzIoMjQ4KQogICAgICAgIHZhbCBza2VsID0gY29udGVudC5yZWFkVUludDMyKDI1MikKICAgICAgICB2YWwgZ3VpZGUgPSBjb250ZW50LnJlYWRVSW50MzIoMjYwKQoKICAgICAgICByZXR1cm4gS0Y4SGVhZGVyKGZkc3QsIG51bUZkc3QsIGZyYWcsIHNrZWwsIGd1aWRlKQogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHZhbCBleHRoUmVjb3JkVHlwZU1hcCA9IG1hcE9mKAogICAgICAgICAgICAxMDAgdG8gRXh0aFJlY29yZFR5cGUoImNyZWF0b3IiLCAic3RyaW5nIiwgdHJ1ZSksCiAgICAgICAgICAgIDEwMSB0byBFeHRoUmVjb3JkVHlwZSgicHVibGlzaGVyIiksCiAgICAgICAgICAgIDEwMyB0byBFeHRoUmVjb3JkVHlwZSgiZGVzY3JpcHRpb24iKSwKICAgICAgICAgICAgMTA0IHRvIEV4dGhSZWNvcmRUeXBlKCJpc2JuIiksCiAgICAgICAgICAgIDEwNSB0byBFeHRoUmVjb3JkVHlwZSgic3ViamVjdCIsICJzdHJpbmciLCB0cnVlKSwKICAgICAgICAgICAgMTA2IHRvIEV4dGhSZWNvcmRUeXBlKCJkYXRlIiksCiAgICAgICAgICAgIDEwOCB0byBFeHRoUmVjb3JkVHlwZSgiY29udHJpYnV0b3IiLCAic3RyaW5nIiwgdHJ1ZSksCiAgICAgICAgICAgIDEwOSB0byBFeHRoUmVjb3JkVHlwZSgicmlnaHRzIiksCiAgICAgICAgICAgIDExMCB0byBFeHRoUmVjb3JkVHlwZSgic3ViamVjdENvZGUiLCAic3RyaW5nIiwgdHJ1ZSksCiAgICAgICAgICAgIDExMiB0byBFeHRoUmVjb3JkVHlwZSgic291cmNlIiwgInN0cmluZyIsIHRydWUpLAogICAgICAgICAgICAxMTMgdG8gRXh0aFJlY29yZFR5cGUoImFzaW4iKSwKICAgICAgICAgICAgMTIxIHRvIEV4dGhSZWNvcmRUeXBlKCJib3VuZGFyeSIsICJ1aW50IiksCiAgICAgICAgICAgIDEyMiB0byBFeHRoUmVjb3JkVHlwZSgiZml4ZWRMYXlvdXQiKSwKICAgICAgICAgICAgMTI1IHRvIEV4dGhSZWNvcmRUeXBlKCJudW1SZXNvdXJjZXMiLCAidWludCIpLAogICAgICAgICAgICAxMjYgdG8gRXh0aFJlY29yZFR5cGUoIm9yaWdpbmFsUmVzb2x1dGlvbiIpLAogICAgICAgICAgICAxMjcgdG8gRXh0aFJlY29yZFR5cGUoInplcm9HdXR0ZXIiKSwKICAgICAgICAgICAgMTI4IHRvIEV4dGhSZWNvcmRUeXBlKCJ6ZXJvTWFyZ2luIiksCiAgICAgICAgICAgIDEyOSB0byBFeHRoUmVjb3JkVHlwZSgiY292ZXJVUkkiKSwKICAgICAgICAgICAgMTMyIHRvIEV4dGhSZWNvcmRUeXBlKCJyZWdpb25NYWduaWZpY2F0aW9uIiksCiAgICAgICAgICAgIDIwMSB0byBFeHRoUmVjb3JkVHlwZSgiY292ZXJPZmZzZXQiLCAidWludCIpLAogICAgICAgICAgICAyMDIgdG8gRXh0aFJlY29yZFR5cGUoInRodW1ibmFpbE9mZnNldCIsICJ1aW50IiksCiAgICAgICAgICAgIDIwNCB0byBFeHRoUmVjb3JkVHlwZSgiY3JlYXRvclNvZnR3YXJlIiwgInVpbnQiKSwKICAgICAgICAgICAgNTAzIHRvIEV4dGhSZWNvcmRUeXBlKCJ0aXRsZSIpLAogICAgICAgICAgICA1MjQgdG8gRXh0aFJlY29yZFR5cGUoImxhbmd1YWdlIiwgInN0cmluZyIsIHRydWUpLAogICAgICAgICAgICA1MjcgdG8gRXh0aFJlY29yZFR5cGUoInBhZ2VQcm9ncmVzc2lvbkRpcmVjdGlvbiIpLAogICAgICAgICkKCiAgICAgICAgdmFsIG1vYmlMYW5nTWFwID0gbWFwT2YoCiAgICAgICAgICAgIDEgdG8gbGlzdE9mKAogICAgICAgICAgICAgICAgImFyIiwgImFyLVNBIiwgImFyLUlRIiwgImFyLUVHIiwgImFyLUxZIiwgImFyLURaIiwgImFyLU1BIiwgImFyLVROIiwgImFyLU9NIiwKICAgICAgICAgICAgICAgICJhci1ZRSIsICJhci1TWSIsICJhci1KTyIsICJhci1MQiIsICJhci1LVyIsICJhci1BRSIsICJhci1CSCIsICJhci1RQSIKICAgICAgICAgICAgKSwKICAgICAgICAgICAgMiB0byBsaXN0T2YoImJnIiksIDMgdG8gbGlzdE9mKCJjYSIpLAogICAgICAgICAgICA0IHRvIGxpc3RPZigiemgiLCAiemgtVFciLCAiemgtQ04iLCAiemgtSEsiLCAiemgtU0ciKSwKICAgICAgICAgICAgNSB0byBsaXN0T2YoImNzIiksIDYgdG8gbGlzdE9mKCJkYSIpLAogICAgICAgICAgICA3IHRvIGxpc3RPZigiZGUiLCAiZGUtREUiLCAiZGUtQ0giLCAiZGUtQVQiLCAiZGUtTFUiLCAiZGUtTEkiKSwgOCB0byBsaXN0T2YoImVsIiksCiAgICAgICAgICAgIDkgdG8gbGlzdE9mKAogICAgICAgICAgICAgICAgImVuIiwgImVuLVVTIiwgImVuLUdCIiwgImVuLUFVIiwgImVuLUNBIiwgImVuLU5aIiwgImVuLUlFIiwgImVuLVpBIiwKICAgICAgICAgICAgICAgICJlbi1KTSIsIG51bGwsICJlbi1CWiIsICJlbi1UVCIsICJlbi1aVyIsICJlbi1QSCIKICAgICAgICAgICAgKSwKICAgICAgICAgICAgMTAgdG8gbGlzdE9mKAogICAgICAgICAgICAgICAgImVzIiwgImVzLUVTIiwgImVzLU1YIiwgbnVsbCwgImVzLUdUIiwgImVzLUNSIiwgImVzLVBBIiwgImVzLURPIiwKICAgICAgICAgICAgICAgICJlcy1WRSIsICJlcy1DTyIsICJlcy1QRSIsICJlcy1BUiIsICJlcy1FQyIsICJlcy1DTCIsICJlcy1VWSIsICJlcy1QWSIsCiAgICAgICAgICAgICAgICAiZXMtQk8iLCAiZXMtU1YiLCAiZXMtSE4iLCAiZXMtTkkiLCAiZXMtUFIiCiAgICAgICAgICAgICksCiAgICAgICAgICAgIDExIHRvIGxpc3RPZigiZmkiKSwKICAgICAgICAgICAgMTIgdG8gbGlzdE9mKCJmciIsICJmci1GUiIsICJmci1CRSIsICJmci1DQSIsICJmci1DSCIsICJmci1MVSIsICJmci1NQyIpLAogICAgICAgICAgICAxMyB0byBsaXN0T2YoImhlIiksIDE0IHRvIGxpc3RPZigiaHUiKSwgMTUgdG8gbGlzdE9mKCJpcyIpLAogICAgICAgICAgICAxNiB0byBsaXN0T2YoIml0IiwgIml0LUlUIiwgIml0LUNIIiksIDE3IHRvIGxpc3RPZigiamEiKSwgMTggdG8gbGlzdE9mKCJrbyIpLAogICAgICAgICAgICAxOSB0byBsaXN0T2YoIm5sIiwgIm5sLU5MIiwgIm5sLUJFIiksIDIwIHRvIGxpc3RPZigibm8iLCAibmIiLCAibm4iKSwKICAgICAgICAgICAgMjEgdG8gbGlzdE9mKCJwbCIpLCAyMiB0byBsaXN0T2YoInB0IiwgInB0LUJSIiwgInB0LVBUIiksIDIzIHRvIGxpc3RPZigicm0iKSwKICAgICAgICAgICAgMjQgdG8gbGlzdE9mKCJybyIpLCAyNSB0byBsaXN0T2YoInJ1IiksIDI2IHRvIGxpc3RPZigiaHIiLCBudWxsLCAic3IiKSwKICAgICAgICAgICAgMjcgdG8gbGlzdE9mKCJzayIpLCAyOCB0byBsaXN0T2YoInNxIiksIDI5IHRvIGxpc3RPZigic3YiLCAic3YtU0UiLCAic3YtRkkiKSwKICAgICAgICAgICAgMzAgdG8gbGlzdE9mKCJ0aCIpLCAzMSB0byBsaXN0T2YoInRyIiksIDMyIHRvIGxpc3RPZigidXIiKSwgMzMgdG8gbGlzdE9mKCJpZCIpLAogICAgICAgICAgICAzNCB0byBsaXN0T2YoInVrIiksIDM1IHRvIGxpc3RPZigiYmUiKSwgMzYgdG8gbGlzdE9mKCJzbCIpLCAzNyB0byBsaXN0T2YoImV0IiksCiAgICAgICAgICAgIDM4IHRvIGxpc3RPZigibHYiKSwgMzkgdG8gbGlzdE9mKCJsdCIpLCA0MSB0byBsaXN0T2YoImZhIiksIDQyIHRvIGxpc3RPZigidmkiKSwKICAgICAgICAgICAgNDMgdG8gbGlzdE9mKCJoeSIpLCA0NCB0byBsaXN0T2YoImF6IiksIDQ1IHRvIGxpc3RPZigiZXUiKSwgNDYgdG8gbGlzdE9mKCJoc2IiKSwKICAgICAgICAgICAgNDcgdG8gbGlzdE9mKCJtayIpLCA0OCB0byBsaXN0T2YoInN0IiksIDQ5IHRvIGxpc3RPZigidHMiKSwgNTAgdG8gbGlzdE9mKCJ0biIpLAogICAgICAgICAgICA1MiB0byBsaXN0T2YoInhoIiksIDUzIHRvIGxpc3RPZigienUiKSwgNTQgdG8gbGlzdE9mKCJhZiIpLCA1NSB0byBsaXN0T2YoImthIiksCiAgICAgICAgICAgIDU2IHRvIGxpc3RPZigiZm8iKSwgNTcgdG8gbGlzdE9mKCJoaSIpLCA1OCB0byBsaXN0T2YoIm10IiksIDU5IHRvIGxpc3RPZigic2UiKSwKICAgICAgICAgICAgNjIgdG8gbGlzdE9mKCJtcyIpLCA2MyB0byBsaXN0T2YoImtrIiksIDY1IHRvIGxpc3RPZigic3ciKSwKICAgICAgICAgICAgNjcgdG8gbGlzdE9mKCJ1eiIsIG51bGwsICJ1ei1VWiIpLCA2OCB0byBsaXN0T2YoInR0IiksIDY5IHRvIGxpc3RPZigiYm4iKSwKICAgICAgICAgICAgNzAgdG8gbGlzdE9mKCJwYSIpLCA3MSB0byBsaXN0T2YoImd1IiksIDcyIHRvIGxpc3RPZigib3IiKSwgNzMgdG8gbGlzdE9mKCJ0YSIpLAogICAgICAgICAgICA3NCB0byBsaXN0T2YoInRlIiksIDc1IHRvIGxpc3RPZigia24iKSwgNzYgdG8gbGlzdE9mKCJtbCIpLCA3NyB0byBsaXN0T2YoImFzIiksCiAgICAgICAgICAgIDc4IHRvIGxpc3RPZigibXIiKSwgNzkgdG8gbGlzdE9mKCJzYSIpLCA4MiB0byBsaXN0T2YoImN5IiwgImN5LUdCIiksCiAgICAgICAgICAgIDgzIHRvIGxpc3RPZigiZ2wiLCAiZ2wtRVMiKSwgODcgdG8gbGlzdE9mKCJrb2siKSwgOTcgdG8gbGlzdE9mKCJuZSIpLAogICAgICAgICAgICA5OCB0byBsaXN0T2YoImZ5IikKICAgICAgICApCiAgICB9Cgp9Cg==
+package io.legado.app.lib.mobi
+
+import android.os.ParcelFileDescriptor
+import io.legado.app.lib.mobi.entities.ExthRecordType
+import io.legado.app.lib.mobi.entities.KF8Header
+import io.legado.app.lib.mobi.entities.MobiEntryHeaders
+import io.legado.app.lib.mobi.entities.MobiHeader
+import io.legado.app.lib.mobi.entities.PalmDocHeader
+import io.legado.app.lib.mobi.utils.readString
+import io.legado.app.lib.mobi.utils.readUInt16
+import io.legado.app.lib.mobi.utils.readUInt32
+import io.legado.app.lib.mobi.utils.readUInt8
+import java.nio.ByteBuffer
+import java.nio.charset.Charset
+
+class MobiReader {
+
+    fun readMobi(pfd: ParcelFileDescriptor): MobiBook {
+        val pdbFile = PDBFile(pfd)
+        val record0 = pdbFile.getRecordData(0)
+
+        var mobiEntryHeaders = readMobiEntryHeaders(record0)
+        val mobi = mobiEntryHeaders.mobi
+        val exth = mobiEntryHeaders.exth
+        val resourceStart = mobi.resourceStart
+
+        var isKF8 = mobi.version >= 8
+
+        var kf8BoundaryOffset = 0
+
+        if (!isKF8) {
+            val boundary = exth["boundary"] as? Int
+            if (boundary != null && boundary != -1) {
+                try {
+                    val buffer = pdbFile.getRecordData(boundary)
+                    mobiEntryHeaders = readMobiEntryHeaders(buffer)
+                    kf8BoundaryOffset = boundary
+                    isKF8 = true
+                } catch (e: Exception) {
+                    e.printStackTrace()
+                }
+            }
+        }
+
+        return if (isKF8) {
+            KF8Book(pdbFile, mobiEntryHeaders, kf8BoundaryOffset, resourceStart)
+        } else {
+            KF6Book(pdbFile, mobiEntryHeaders, kf8BoundaryOffset, resourceStart)
+        }
+    }
+
+    private fun readMobiEntryHeaders(buffer: ByteBuffer): MobiEntryHeaders {
+        val palmDocHeader = readPalmDocHeader(buffer)
+        val mobiHeader = readMobiHeader(buffer)
+        val exth = if (mobiHeader.exthFlag and 0b100_0000 != 0) {
+            buffer.position(mobiHeader.length + 16)
+            readExth(buffer.slice())
+        } else {
+            emptyMap()
+        }
+        val kF8Header = if (mobiHeader.version >= 8) {
+            readKF8Header(buffer)
+        } else {
+            null
+        }
+        return MobiEntryHeaders(palmDocHeader, mobiHeader, exth, kF8Header)
+    }
+
+    private fun readExth(buffer: ByteBuffer): Map<String, Any> {
+        val magic = buffer.readString(0, 4)
+        check(magic == "EXTH") { "Invalid EXTH header" }
+        val count = buffer.readUInt32(8)
+        var offset = 12
+        val map = HashMap<String, Any>()
+        for (i in 0..<count) {
+            val type = buffer.readUInt32(offset)
+            val length = buffer.readUInt32(offset + 4)
+            if (type in exthRecordTypeMap) {
+                val exthRecordType = exthRecordTypeMap[type]!!
+                val name = exthRecordType.name
+                val data: Any = if (exthRecordType.type == "uint") {
+                    buffer.readUInt32(offset + 8)
+                } else {
+                    buffer.readString(offset + 8, length - 8)
+                }
+                if (exthRecordType.many) {
+                    if (!map.contains(name)) {
+                        map[name] = arrayListOf<String>()
+                    }
+                    @Suppress("UNCHECKED_CAST")
+                    val array = map[name] as ArrayList<String>
+                    array.add(data as String)
+                } else {
+                    map[name] = data
+                }
+            }
+            offset += length
+        }
+        return map
+    }
+
+    private fun readPalmDocHeader(content: ByteBuffer): PalmDocHeader {
+
+        val compression = content.readUInt16(0)
+        val numTextRecords = content.readUInt16(8)
+        val recordSize = content.readUInt16(10)
+        val encryption = content.readUInt16(12)
+
+        return PalmDocHeader(compression, numTextRecords, recordSize, encryption)
+    }
+
+    private fun readMobiHeader(content: ByteBuffer): MobiHeader {
+
+        val identifier = content.readString(16, 4)
+
+        check(identifier == "MOBI") { "Missing MOBI header" }
+
+        val length = content.readUInt32(20)
+        val type = content.readUInt32(24)
+        val encoding = content.readUInt32(28)
+        val uid = content.readUInt32(32)
+        val version = content.readUInt32(36)
+        val titleOffset = content.readUInt32(84)
+        val titleLength = content.readUInt32(88)
+        val localeRegion = content.readUInt8(94)
+        val localeLanguage = content.readUInt8(95)
+        val resourceStar = content.readUInt32(108)
+        val huffcdic = content.readUInt32(112)
+        val numHuffcdic = content.readUInt32(116)
+        val exthFlag = content.readUInt32(128)
+        val trailingFlags = content.readUInt32(240)
+        val indx = content.readUInt32(244)
+        val charset: Charset = when (encoding) {
+            65001 -> Charsets.UTF_8
+            1252 -> Charset.forName("windows-1252")
+            else -> error("unknown charset $encoding")
+        }
+        val title = content.readString(titleOffset, titleLength, charset)
+
+        val lang = mobiLangMap[localeLanguage]
+        val language = lang?.getOrNull(localeRegion shr 2) ?: lang?.first() ?: ""
+
+        return MobiHeader(
+            identifier, length, type, encoding, uid, version, titleOffset, titleLength,
+            localeRegion, localeLanguage, resourceStar, huffcdic, numHuffcdic, exthFlag,
+            trailingFlags, indx, title, language
+        )
+    }
+
+    private fun readKF8Header(content: ByteBuffer): KF8Header {
+        val fdst = content.readUInt32(192)
+        val numFdst = content.readUInt32(196)
+        val frag = content.readUInt32(248)
+        val skel = content.readUInt32(252)
+        val guide = content.readUInt32(260)
+
+        return KF8Header(fdst, numFdst, frag, skel, guide)
+    }
+
+    companion object {
+        val exthRecordTypeMap = mapOf(
+            100 to ExthRecordType("creator", "string", true),
+            101 to ExthRecordType("publisher"),
+            103 to ExthRecordType("description"),
+            104 to ExthRecordType("isbn"),
+            105 to ExthRecordType("subject", "string", true),
+            106 to ExthRecordType("date"),
+            108 to ExthRecordType("contributor", "string", true),
+            109 to ExthRecordType("rights"),
+            110 to ExthRecordType("subjectCode", "string", true),
+            112 to ExthRecordType("source", "string", true),
+            113 to ExthRecordType("asin"),
+            121 to ExthRecordType("boundary", "uint"),
+            122 to ExthRecordType("fixedLayout"),
+            125 to ExthRecordType("numResources", "uint"),
+            126 to ExthRecordType("originalResolution"),
+            127 to ExthRecordType("zeroGutter"),
+            128 to ExthRecordType("zeroMargin"),
+            129 to ExthRecordType("coverURI"),
+            132 to ExthRecordType("regionMagnification"),
+            201 to ExthRecordType("coverOffset", "uint"),
+            202 to ExthRecordType("thumbnailOffset", "uint"),
+            204 to ExthRecordType("creatorSoftware", "uint"),
+            503 to ExthRecordType("title"),
+            524 to ExthRecordType("language", "string", true),
+            527 to ExthRecordType("pageProgressionDirection"),
+        )
+
+        val mobiLangMap = mapOf(
+            1 to listOf(
+                "ar", "ar-SA", "ar-IQ", "ar-EG", "ar-LY", "ar-DZ", "ar-MA", "ar-TN", "ar-OM",
+                "ar-YE", "ar-SY", "ar-JO", "ar-LB", "ar-KW", "ar-AE", "ar-BH", "ar-QA"
+            ),
+            2 to listOf("bg"), 3 to listOf("ca"),
+            4 to listOf("zh", "zh-TW", "zh-CN", "zh-HK", "zh-SG"),
+            5 to listOf("cs"), 6 to listOf("da"),
+            7 to listOf("de", "de-DE", "de-CH", "de-AT", "de-LU", "de-LI"), 8 to listOf("el"),
+            9 to listOf(
+                "en", "en-US", "en-GB", "en-AU", "en-CA", "en-NZ", "en-IE", "en-ZA",
+                "en-JM", null, "en-BZ", "en-TT", "en-ZW", "en-PH"
+            ),
+            10 to listOf(
+                "es", "es-ES", "es-MX", null, "es-GT", "es-CR", "es-PA", "es-DO",
+                "es-VE", "es-CO", "es-PE", "es-AR", "es-EC", "es-CL", "es-UY", "es-PY",
+                "es-BO", "es-SV", "es-HN", "es-NI", "es-PR"
+            ),
+            11 to listOf("fi"),
+            12 to listOf("fr", "fr-FR", "fr-BE", "fr-CA", "fr-CH", "fr-LU", "fr-MC"),
+            13 to listOf("he"), 14 to listOf("hu"), 15 to listOf("is"),
+            16 to listOf("it", "it-IT", "it-CH"), 17 to listOf("ja"), 18 to listOf("ko"),
+            19 to listOf("nl", "nl-NL", "nl-BE"), 20 to listOf("no", "nb", "nn"),
+            21 to listOf("pl"), 22 to listOf("pt", "pt-BR", "pt-PT"), 23 to listOf("rm"),
+            24 to listOf("ro"), 25 to listOf("ru"), 26 to listOf("hr", null, "sr"),
+            27 to listOf("sk"), 28 to listOf("sq"), 29 to listOf("sv", "sv-SE", "sv-FI"),
+            30 to listOf("th"), 31 to listOf("tr"), 32 to listOf("ur"), 33 to listOf("id"),
+            34 to listOf("uk"), 35 to listOf("be"), 36 to listOf("sl"), 37 to listOf("et"),
+            38 to listOf("lv"), 39 to listOf("lt"), 41 to listOf("fa"), 42 to listOf("vi"),
+            43 to listOf("hy"), 44 to listOf("az"), 45 to listOf("eu"), 46 to listOf("hsb"),
+            47 to listOf("mk"), 48 to listOf("st"), 49 to listOf("ts"), 50 to listOf("tn"),
+            52 to listOf("xh"), 53 to listOf("zu"), 54 to listOf("af"), 55 to listOf("ka"),
+            56 to listOf("fo"), 57 to listOf("hi"), 58 to listOf("mt"), 59 to listOf("se"),
+            62 to listOf("ms"), 63 to listOf("kk"), 65 to listOf("sw"),
+            67 to listOf("uz", null, "uz-UZ"), 68 to listOf("tt"), 69 to listOf("bn"),
+            70 to listOf("pa"), 71 to listOf("gu"), 72 to listOf("or"), 73 to listOf("ta"),
+            74 to listOf("te"), 75 to listOf("kn"), 76 to listOf("ml"), 77 to listOf("as"),
+            78 to listOf("mr"), 79 to listOf("sa"), 82 to listOf("cy", "cy-GB"),
+            83 to listOf("gl", "gl-ES"), 87 to listOf("kok"), 97 to listOf("ne"),
+            98 to listOf("fy")
+        )
+    }
+
+}

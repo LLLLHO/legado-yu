@@ -1,1 +1,24 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGFuZHJvaWR4LnByZWZlcmVuY2UuUHJlZmVyZW5jZVNjcmVlbiB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICB4bWxuczphcHA9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMtYXV0byI+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLk5hbWVMaXN0UHJlZmVyZW5jZQogICAgICAgIGFuZHJvaWQ6ZGVmYXVsdFZhbHVlPSJtb2Rlcm4iCiAgICAgICAgYW5kcm9pZDprZXk9Im1vZGVybkRpc2NvdmVyeU1vZGUiCiAgICAgICAgYW5kcm9pZDpzdW1tYXJ5PSJAc3RyaW5nL21vZGVybl9kaXNjb3ZlcnlfcGFnZV9zdW1tYXJ5IgogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvbW9kZXJuX2Rpc2NvdmVyeV9wYWdlIgogICAgICAgIGFwcDplbnRyaWVzPSJAYXJyYXkvZGlzY292ZXJ5X3BhZ2VfbW9kZV9lbnRyaWVzIgogICAgICAgIGFwcDplbnRyeVZhbHVlcz0iQGFycmF5L2Rpc2NvdmVyeV9wYWdlX21vZGVfdmFsdWVzIgogICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiIC8+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICBhbmRyb2lkOmtleT0ic2VhcmNoX2p1bXBfbW9kZXJuRGlzY292ZXJ5TW9kZSIKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL21vZGVybl9kaXNjb3ZlcnlfcGFnZSIKICAgICAgICBhbmRyb2lkOnZpc2libGU9ImZhbHNlIiAvPgoKICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlCiAgICAgICAgYW5kcm9pZDprZXk9ImRpc2NvdmVyeVBhZ2VMYXlvdXQiCiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9kaXNjb3ZlcnlfcGFnZV9sYXlvdXQiCiAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCjwvYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlU2NyZWVuPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <io.legado.app.lib.prefs.NameListPreference
+        android:defaultValue="modern"
+        android:key="modernDiscoveryMode"
+        android:summary="@string/modern_discovery_page_summary"
+        android:title="@string/modern_discovery_page"
+        app:entries="@array/discovery_page_mode_entries"
+        app:entryValues="@array/discovery_page_mode_values"
+        app:iconSpaceReserved="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="search_jump_modernDiscoveryMode"
+        android:title="@string/modern_discovery_page"
+        android:visible="false" />
+
+    <io.legado.app.lib.prefs.Preference
+        android:key="discoveryPageLayout"
+        android:title="@string/discovery_page_layout"
+        app:iconSpaceReserved="false" />
+
+</androidx.preference.PreferenceScreen>

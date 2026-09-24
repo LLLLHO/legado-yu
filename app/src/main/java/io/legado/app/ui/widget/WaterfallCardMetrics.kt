@@ -1,1 +1,29 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldAoKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgoKb2JqZWN0IFdhdGVyZmFsbENhcmRNZXRyaWNzIHsKCiAgICBkYXRhIGNsYXNzIE1ldHJpY3MoCiAgICAgICAgdmFsIGNhcmRXaWR0aDogSW50LAogICAgICAgIHZhbCBjYXJkSGVpZ2h0OiBJbnQsCiAgICAgICAgdmFsIGNvdmVySGVpZ2h0OiBJbnQKICAgICkKCiAgICBmdW4gcmVzb2x2ZShwYXJlbnQ6IFZpZXdHcm91cCwgY29sdW1uczogSW50KTogTWV0cmljcyB7CiAgICAgICAgdmFsIHJlc291cmNlcyA9IHBhcmVudC5yZXNvdXJjZXMKICAgICAgICB2YWwgc2FmZUNvbHVtbnMgPSBjb2x1bW5zLmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICB2YWwgcGFyZW50V2lkdGggPSBwYXJlbnQud2lkdGgudGFrZUlmIHsgaXQgPiAwIH0KICAgICAgICAgICAgPzogcmVzb3VyY2VzLmRpc3BsYXlNZXRyaWNzLndpZHRoUGl4ZWxzCiAgICAgICAgdmFsIGdhcCA9IHJlc291cmNlcy5nZXREaW1lbnNpb25QaXhlbFNpemUoUi5kaW1lbi53YXRlcmZhbGxfY2FyZF9nYXApCiAgICAgICAgdmFsIGhvcml6b250YWxTcGFjZSA9IHBhcmVudC5wYWRkaW5nU3RhcnQgKyBwYXJlbnQucGFkZGluZ0VuZCArIHNhZmVDb2x1bW5zICogZ2FwCiAgICAgICAgdmFsIGNhcmRXaWR0aCA9ICgocGFyZW50V2lkdGggLSBob3Jpem9udGFsU3BhY2UpIC8gc2FmZUNvbHVtbnMpCiAgICAgICAgICAgIC5jb2VyY2VBdExlYXN0KHJlc291cmNlcy5nZXREaW1lbnNpb25QaXhlbFNpemUoUi5kaW1lbi53YXRlcmZhbGxfY2FyZF9taW5fd2lkdGgpKQogICAgICAgIHZhbCBjYXJkSGVpZ2h0ID0gKGNhcmRXaWR0aCAqIHJlc291cmNlcy5nZXRJbnRlZ2VyKFIuaW50ZWdlci53YXRlcmZhbGxfY2FyZF9oZWlnaHRfcmF0aW9feDEwMCkgLyAxMDBmKS50b0ludCgpCiAgICAgICAgICAgIC5jb2VyY2VBdExlYXN0KHJlc291cmNlcy5nZXREaW1lbnNpb25QaXhlbFNpemUoUi5kaW1lbi53YXRlcmZhbGxfY2FyZF9taW5faGVpZ2h0KSkKICAgICAgICB2YWwgY292ZXJIZWlnaHQgPSAoY2FyZFdpZHRoICogcmVzb3VyY2VzLmdldEludGVnZXIoUi5pbnRlZ2VyLndhdGVyZmFsbF9jb3Zlcl9oZWlnaHRfcmF0aW9feDEwMCkgLyAxMDBmKS50b0ludCgpCiAgICAgICAgICAgIC5jb2VyY2VBdExlYXN0KHJlc291cmNlcy5nZXREaW1lbnNpb25QaXhlbFNpemUoUi5kaW1lbi53YXRlcmZhbGxfY292ZXJfbWluX2hlaWdodCkpCiAgICAgICAgcmV0dXJuIE1ldHJpY3MoY2FyZFdpZHRoLCBjYXJkSGVpZ2h0LCBjb3ZlckhlaWdodCkKICAgIH0KfQo=
+package io.legado.app.ui.widget
+
+import android.view.ViewGroup
+import io.legado.app.R
+
+object WaterfallCardMetrics {
+
+    data class Metrics(
+        val cardWidth: Int,
+        val cardHeight: Int,
+        val coverHeight: Int
+    )
+
+    fun resolve(parent: ViewGroup, columns: Int): Metrics {
+        val resources = parent.resources
+        val safeColumns = columns.coerceAtLeast(1)
+        val parentWidth = parent.width.takeIf { it > 0 }
+            ?: resources.displayMetrics.widthPixels
+        val gap = resources.getDimensionPixelSize(R.dimen.waterfall_card_gap)
+        val horizontalSpace = parent.paddingStart + parent.paddingEnd + safeColumns * gap
+        val cardWidth = ((parentWidth - horizontalSpace) / safeColumns)
+            .coerceAtLeast(resources.getDimensionPixelSize(R.dimen.waterfall_card_min_width))
+        val cardHeight = (cardWidth * resources.getInteger(R.integer.waterfall_card_height_ratio_x100) / 100f).toInt()
+            .coerceAtLeast(resources.getDimensionPixelSize(R.dimen.waterfall_card_min_height))
+        val coverHeight = (cardWidth * resources.getInteger(R.integer.waterfall_cover_height_ratio_x100) / 100f).toInt()
+            .coerceAtLeast(resources.getDimensionPixelSize(R.dimen.waterfall_cover_min_height))
+        return Metrics(cardWidth, cardHeight, coverHeight)
+    }
+}

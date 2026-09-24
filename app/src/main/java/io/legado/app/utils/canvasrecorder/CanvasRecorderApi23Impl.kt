@@ -1,1 +1,47 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzLmNhbnZhc3JlY29yZGVyCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGljdHVyZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5jYW52YXNyZWNvcmRlci5wb29scy5QaWN0dXJlUG9vbAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5vYmplY3Rwb29sLnN5bmNocm9uaXplZAoKY2xhc3MgQ2FudmFzUmVjb3JkZXJBcGkyM0ltcGwgOiBCYXNlQ2FudmFzUmVjb3JkZXIoKSB7CgogICAgcHJpdmF0ZSB2YXIgcGljdHVyZTogUGljdHVyZT8gPSBudWxsCgogICAgb3ZlcnJpZGUgdmFsIHdpZHRoIGdldCgpID0gcGljdHVyZT8ud2lkdGggPzogLTEKICAgIG92ZXJyaWRlIHZhbCBoZWlnaHQgZ2V0KCkgPSBwaWN0dXJlPy5oZWlnaHQgPzogLTEKCiAgICBwcml2YXRlIGZ1biBpbml0UGljdHVyZSgpIHsKICAgICAgICBpZiAocGljdHVyZSA9PSBudWxsKSB7CiAgICAgICAgICAgIHBpY3R1cmUgPSBwaWN0dXJlUG9vbC5vYnRhaW4oKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gYmVnaW5SZWNvcmRpbmcod2lkdGg6IEludCwgaGVpZ2h0OiBJbnQpOiBDYW52YXMgewogICAgICAgIGluaXRQaWN0dXJlKCkKICAgICAgICByZXR1cm4gcGljdHVyZSEhLmJlZ2luUmVjb3JkaW5nKHdpZHRoLCBoZWlnaHQpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGVuZFJlY29yZGluZygpIHsKICAgICAgICBwaWN0dXJlISEuZW5kUmVjb3JkaW5nKCkKICAgICAgICBzdXBlci5lbmRSZWNvcmRpbmcoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBkcmF3KGNhbnZhczogQ2FudmFzKSB7CiAgICAgICAgaWYgKHBpY3R1cmUgPT0gbnVsbCkgcmV0dXJuCiAgICAgICAgY2FudmFzLmRyYXdQaWN0dXJlKHBpY3R1cmUhISkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcmVjeWNsZSgpIHsKICAgICAgICBzdXBlci5yZWN5Y2xlKCkKICAgICAgICBpZiAocGljdHVyZSA9PSBudWxsKSByZXR1cm4KICAgICAgICBwaWN0dXJlUG9vbC5yZWN5Y2xlKHBpY3R1cmUhISkKICAgICAgICBwaWN0dXJlID0gbnVsbAogICAgfQoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIHByaXZhdGUgdmFsIHBpY3R1cmVQb29sID0gUGljdHVyZVBvb2woKS5zeW5jaHJvbml6ZWQoKQogICAgfQoKfQo=
+package io.legado.app.utils.canvasrecorder
+
+import android.graphics.Canvas
+import android.graphics.Picture
+import io.legado.app.utils.canvasrecorder.pools.PicturePool
+import io.legado.app.utils.objectpool.synchronized
+
+class CanvasRecorderApi23Impl : BaseCanvasRecorder() {
+
+    private var picture: Picture? = null
+
+    override val width get() = picture?.width ?: -1
+    override val height get() = picture?.height ?: -1
+
+    private fun initPicture() {
+        if (picture == null) {
+            picture = picturePool.obtain()
+        }
+    }
+
+    override fun beginRecording(width: Int, height: Int): Canvas {
+        initPicture()
+        return picture!!.beginRecording(width, height)
+    }
+
+    override fun endRecording() {
+        picture!!.endRecording()
+        super.endRecording()
+    }
+
+    override fun draw(canvas: Canvas) {
+        if (picture == null) return
+        canvas.drawPicture(picture!!)
+    }
+
+    override fun recycle() {
+        super.recycle()
+        if (picture == null) return
+        picturePool.recycle(picture!!)
+        picture = null
+    }
+
+    companion object {
+        private val picturePool = PicturePool().synchronized()
+    }
+
+}

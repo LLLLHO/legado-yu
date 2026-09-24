@@ -1,1 +1,240 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuU2hhcGVEcmF3YWJsZQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5zaGFwZXMuUm91bmRSZWN0U2hhcGUKaW1wb3J0IGFuZHJvaWQudGV4dC5UZXh0VXRpbHMKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWQudXRpbC5UeXBlZFZhbHVlCmltcG9ydCBhbmRyb2lkLnZpZXcuR3Jhdml0eQppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3R3JvdXAKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkZyYW1lTGF5b3V0CmltcG9ydCBhbmRyb2lkLndpZGdldC5GcmFtZUxheW91dC5MYXlvdXRQYXJhbXMKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuQXBwQ29tcGF0VGV4dFZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYWNjZW50Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnVpVHlwZWZhY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuQ29sb3JVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRDb21wYXRDb2xvcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pbnZpc2libGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMudmlzaWJsZQoKCi8qKgogKiBDcmVhdGVkIGJ5IG1pbGFkIGhleWRhcmkgb24gNS82LzIwMTYuCiAqLwpAU3VwcHJlc3MoIk1lbWJlclZpc2liaWxpdHlDYW5CZVByaXZhdGUiLCAidW51c2VkIikKY2xhc3MgQmFkZ2VWaWV3IEBKdm1PdmVybG9hZHMgY29uc3RydWN0b3IoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgYXR0cnM6IEF0dHJpYnV0ZVNldD8gPSBudWxsCikgOiBBcHBDb21wYXRUZXh0Vmlldyhjb250ZXh0LCBhdHRycykgewoKICAgIHZhciBpc0hpZGVPbk51bGwgPSB0cnVlCiAgICAgICAgc2V0KGhpZGVPbk51bGwpIHsKICAgICAgICAgICAgZmllbGQgPSBoaWRlT25OdWxsCiAgICAgICAgICAgIHRleHQgPSB0ZXh0CiAgICAgICAgfQogICAgcHJpdmF0ZSB2YXIgcmFkaXVzOiBGbG9hdCA9IDAudG9GbG9hdCgpCiAgICBwcml2YXRlIHZhciBmbGF0YW5nbGU6IEJvb2xlYW4KCiAgICB2YWwgYmFkZ2VDb3VudDogSW50PwogICAgICAgIGdldCgpIHsKICAgICAgICAgICAgaWYgKHRleHQgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgdGV4dCA9IHRleHQudG9TdHJpbmcoKQogICAgICAgICAgICByZXR1cm4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIEludGVnZXIucGFyc2VJbnQodGV4dCkKICAgICAgICAgICAgfS5nZXRPck51bGwoKQogICAgICAgIH0KCiAgICB2YXIgYmFkZ2VHcmF2aXR5OiBJbnQKICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIHZhbCBwYXJhbXMgPSBsYXlvdXRQYXJhbXMgYXMgTGF5b3V0UGFyYW1zCiAgICAgICAgICAgIHJldHVybiBwYXJhbXMuZ3Jhdml0eQogICAgICAgIH0KICAgICAgICBzZXQoZ3Jhdml0eSkgewogICAgICAgICAgICB2YWwgcGFyYW1zID0gbGF5b3V0UGFyYW1zIGFzIExheW91dFBhcmFtcwogICAgICAgICAgICBwYXJhbXMuZ3Jhdml0eSA9IGdyYXZpdHkKICAgICAgICAgICAgbGF5b3V0UGFyYW1zID0gcGFyYW1zCiAgICAgICAgfQoKICAgIHZhbCBiYWRnZU1hcmdpbjogSW50QXJyYXkKICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIHZhbCBwYXJhbXMgPSBsYXlvdXRQYXJhbXMgYXMgTGF5b3V0UGFyYW1zCiAgICAgICAgICAgIHJldHVybiBpbnRBcnJheU9mKAogICAgICAgICAgICAgICAgcGFyYW1zLmxlZnRNYXJnaW4sCiAgICAgICAgICAgICAgICBwYXJhbXMudG9wTWFyZ2luLAogICAgICAgICAgICAgICAgcGFyYW1zLnJpZ2h0TWFyZ2luLAogICAgICAgICAgICAgICAgcGFyYW1zLmJvdHRvbU1hcmdpbgogICAgICAgICAgICApCiAgICAgICAgfQoKICAgIGluaXQgewogICAgICAgIHZhbCB0eXBlZEFycmF5ID0gY29udGV4dC5vYnRhaW5TdHlsZWRBdHRyaWJ1dGVzKGF0dHJzLCBSLnN0eWxlYWJsZS5CYWRnZVZpZXcpCiAgICAgICAgdmFsIHJhZGlvcyA9CiAgICAgICAgICAgIHR5cGVkQXJyYXkuZ2V0RGltZW5zaW9uUGl4ZWxPZmZzZXQoUi5zdHlsZWFibGUuQmFkZ2VWaWV3X3JhZGl1cywgOCkKICAgICAgICBmbGF0YW5nbGUgPQogICAgICAgICAgICB0eXBlZEFycmF5LmdldEJvb2xlYW4oUi5zdHlsZWFibGUuQmFkZ2VWaWV3X3VwX2ZsYXRfYW5nbGUsIGZhbHNlKQogICAgICAgIHR5cGVkQXJyYXkucmVjeWNsZSgpCgogICAgICAgIGlmIChsYXlvdXRQYXJhbXMgIWlzIExheW91dFBhcmFtcykgewogICAgICAgICAgICB2YWwgbGF5b3V0UGFyYW1zID0gTGF5b3V0UGFyYW1zKAogICAgICAgICAgICAgICAgVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQsCiAgICAgICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLldSQVBfQ09OVEVOVCwKICAgICAgICAgICAgICAgIEdyYXZpdHkuQ0VOVEVSCiAgICAgICAgICAgICkKICAgICAgICAgICAgc2V0TGF5b3V0UGFyYW1zKGxheW91dFBhcmFtcykKICAgICAgICB9CgogICAgICAgIC8vc2V0VHlwZWZhY2UoVHlwZWZhY2UuREVGQVVMVF9CT0xEKTsKICAgICAgICBzZXRUZXh0U2l6ZShUeXBlZFZhbHVlLkNPTVBMRVhfVU5JVF9TUCwgMTFmKQogICAgICAgIGlmICghaXNJbkVkaXRNb2RlKSB7CiAgICAgICAgICAgIHR5cGVmYWNlID0gY29udGV4dC51aVR5cGVmYWNlKCkKICAgICAgICB9CiAgICAgICAgc2V0UGFkZGluZyhkaXAyUHgoNWYpLCBkaXAyUHgoMWYpLCBkaXAyUHgoNWYpLCBkaXAyUHgoMWYpKQogICAgICAgIHJhZGl1cyA9IHJhZGlvcy50b0Zsb2F0KCkKCiAgICAgICAgLy8gc2V0IGRlZmF1bHQgYmFja2dyb3VuZAogICAgICAgIHNldEJhY2tncm91bmQocmFkaXVzLCBjb250ZXh0LmFjY2VudENvbG9yKQoKICAgICAgICBncmF2aXR5ID0gR3Jhdml0eS5DRU5URVIKCiAgICAgICAgLy8gZGVmYXVsdCB2YWx1ZXMKICAgICAgICBpc0hpZGVPbk51bGwgPSB0cnVlCiAgICAgICAgc2V0QmFkZ2VDb3VudCgwKQogICAgICAgIG1pbldpZHRoID0gZGlwMlB4KDE2ZikKICAgICAgICBtaW5IZWlnaHQgPSBkaXAyUHgoMTZmKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRCYWNrZ3JvdW5kQ29sb3IoY29sb3I6IEludCkgewogICAgICAgIHZhbCBiYWNrZ3JvdW5kID0gYmFja2dyb3VuZAogICAgICAgIGlmIChiYWNrZ3JvdW5kIGlzIFNoYXBlRHJhd2FibGUgJiYgYmFja2dyb3VuZC5wYWludC5jb2xvciA9PSBjb2xvcikgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgc2V0QmFja2dyb3VuZChyYWRpdXMsIGNvbG9yKQogICAgfQoKICAgIGZ1biBzZXRCYWNrZ3JvdW5kKGRpcFJhZGl1czogRmxvYXQsIGJhZGdlQ29sb3I6IEludCkgewogICAgICAgIHZhbCByYWRpdXMgPSBkaXAyUHgoZGlwUmFkaXVzKS50b0Zsb2F0KCkKICAgICAgICB2YWwgcmFkaXVzQXJyYXkgPQogICAgICAgICAgICBmbG9hdEFycmF5T2YocmFkaXVzLCByYWRpdXMsIHJhZGl1cywgcmFkaXVzLCByYWRpdXMsIHJhZGl1cywgcmFkaXVzLCByYWRpdXMpCiAgICAgICAgaWYgKGZsYXRhbmdsZSkgewogICAgICAgICAgICByYWRpdXNBcnJheS5maWxsKDBmLCAwLCAzKQogICAgICAgIH0KCiAgICAgICAgdmFsIHJvdW5kUmVjdCA9IFJvdW5kUmVjdFNoYXBlKHJhZGl1c0FycmF5LCBudWxsLCBudWxsKQogICAgICAgIHZhbCBiZ0RyYXdhYmxlID0gU2hhcGVEcmF3YWJsZShyb3VuZFJlY3QpCiAgICAgICAgYmdEcmF3YWJsZS5wYWludC5jb2xvciA9IGJhZGdlQ29sb3IKICAgICAgICBiYWNrZ3JvdW5kID0gYmdEcmF3YWJsZQogICAgICAgIHNldFRleHRDb2xvcigKICAgICAgICAgICAgaWYgKENvbG9yVXRpbHMuaXNDb2xvckxpZ2h0KGJhZGdlQ29sb3IpKSB7CiAgICAgICAgICAgICAgICBDb2xvci5CTEFDSwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgQ29sb3IuV0hJVEUKICAgICAgICAgICAgfQogICAgICAgICkKICAgIH0KCiAgICAvKioKICAgICAqIEBzZWUgYW5kcm9pZC53aWRnZXQuVGV4dFZpZXcuc2V0VGV4dAogICAgICovCiAgICBvdmVycmlkZSBmdW4gc2V0VGV4dCh0ZXh0OiBDaGFyU2VxdWVuY2UsIHR5cGU6IEJ1ZmZlclR5cGUpIHsKICAgICAgICBpZiAoaXNIaWRlT25OdWxsICYmIFRleHRVdGlscy5pc0VtcHR5KHRleHQpKSB7CiAgICAgICAgICAgIGludmlzaWJsZSgpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmlzaWJsZSgpCiAgICAgICAgfQogICAgICAgIHN1cGVyLnNldFRleHQodGV4dCwgdHlwZSkKICAgIH0KCiAgICBmdW4gc2V0QmFkZ2VDb3VudChjb3VudDogSW50KSB7CiAgICAgICAgdGV4dCA9IGlmIChjb3VudCA9PSAwKSAiIiBlbHNlIGNvdW50LnRvU3RyaW5nKCkKICAgIH0KCiAgICBmdW4gc2V0SGlnaGxpZ2h0KGhpZ2hsaWdodDogQm9vbGVhbikgewogICAgICAgIGlmIChoaWdobGlnaHQpIHsKICAgICAgICAgICAgc2V0QmFja2dyb3VuZENvbG9yKGNvbnRleHQuYWNjZW50Q29sb3IpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgc2V0QmFja2dyb3VuZENvbG9yKGNvbnRleHQuZ2V0Q29tcGF0Q29sb3IoUi5jb2xvci5kYXJrZXJfZ3JheSkpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzZXRCYWRnZU1hcmdpbihkaXBNYXJnaW46IEludCkgewogICAgICAgIHNldEJhZGdlTWFyZ2luKGRpcE1hcmdpbiwgZGlwTWFyZ2luLCBkaXBNYXJnaW4sIGRpcE1hcmdpbikKICAgIH0KCiAgICBmdW4gc2V0QmFkZ2VNYXJnaW4oCiAgICAgICAgbGVmdERpcE1hcmdpbjogSW50LAogICAgICAgIHRvcERpcE1hcmdpbjogSW50LAogICAgICAgIHJpZ2h0RGlwTWFyZ2luOiBJbnQsCiAgICAgICAgYm90dG9tRGlwTWFyZ2luOiBJbnQKICAgICkgewogICAgICAgIHZhbCBwYXJhbXMgPSBsYXlvdXRQYXJhbXMgYXMgTGF5b3V0UGFyYW1zCiAgICAgICAgcGFyYW1zLmxlZnRNYXJnaW4gPSBkaXAyUHgobGVmdERpcE1hcmdpbi50b0Zsb2F0KCkpCiAgICAgICAgcGFyYW1zLnRvcE1hcmdpbiA9IGRpcDJQeCh0b3BEaXBNYXJnaW4udG9GbG9hdCgpKQogICAgICAgIHBhcmFtcy5yaWdodE1hcmdpbiA9IGRpcDJQeChyaWdodERpcE1hcmdpbi50b0Zsb2F0KCkpCiAgICAgICAgcGFyYW1zLmJvdHRvbU1hcmdpbiA9IGRpcDJQeChib3R0b21EaXBNYXJnaW4udG9GbG9hdCgpKQogICAgICAgIGxheW91dFBhcmFtcyA9IHBhcmFtcwogICAgfQoKICAgIGZ1biBpbmNyZW1lbnRCYWRnZUNvdW50KGluY3JlbWVudDogSW50KSB7CiAgICAgICAgdmFsIGNvdW50ID0gYmFkZ2VDb3VudAogICAgICAgIGlmIChjb3VudCA9PSBudWxsKSB7CiAgICAgICAgICAgIHNldEJhZGdlQ291bnQoaW5jcmVtZW50KQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHNldEJhZGdlQ291bnQoaW5jcmVtZW50ICsgY291bnQpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBkZWNyZW1lbnRCYWRnZUNvdW50KGRlY3JlbWVudDogSW50KSB7CiAgICAgICAgaW5jcmVtZW50QmFkZ2VDb3VudCgtZGVjcmVtZW50KQogICAgfQoKICAgIC8qKgogICAgICogQXR0YWNoIHRoZSBCYWRnZVZpZXcgdG8gdGhlIHRhcmdldCB2aWV3CiAgICAgKiBAcGFyYW0gdGFyZ2V0IHRoZSB2aWV3IHRvIGF0dGFjaCB0aGUgQmFkZ2VWaWV3CiAgICAgKi8KICAgIGZ1biBzZXRUYXJnZXRWaWV3KHRhcmdldDogVmlldz8pIHsKICAgICAgICBpZiAocGFyZW50ICE9IG51bGwpIHsKICAgICAgICAgICAgKHBhcmVudCBhcyBWaWV3R3JvdXApLnJlbW92ZVZpZXcodGhpcykKICAgICAgICB9CgogICAgICAgIGlmICh0YXJnZXQgPT0gbnVsbCkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CgogICAgICAgIGlmICh0YXJnZXQucGFyZW50IGlzIEZyYW1lTGF5b3V0KSB7CiAgICAgICAgICAgICh0YXJnZXQucGFyZW50IGFzIEZyYW1lTGF5b3V0KS5hZGRWaWV3KHRoaXMpCgogICAgICAgIH0gZWxzZSBpZiAodGFyZ2V0LnBhcmVudCBpcyBWaWV3R3JvdXApIHsKICAgICAgICAgICAgLy8gdXNlIGEgbmV3IEZyYW1lTGF5b3V0IGNvbnRhaW5lciBmb3IgYWRkaW5nIGJhZGdlCiAgICAgICAgICAgIHZhbCBwYXJlbnRDb250YWluZXIgPSB0YXJnZXQucGFyZW50IGFzIFZpZXdHcm91cAogICAgICAgICAgICB2YWwgZ3JvdXBJbmRleCA9IHBhcmVudENvbnRhaW5lci5pbmRleE9mQ2hpbGQodGFyZ2V0KQogICAgICAgICAgICBwYXJlbnRDb250YWluZXIucmVtb3ZlVmlldyh0YXJnZXQpCgogICAgICAgICAgICB2YWwgYmFkZ2VDb250YWluZXIgPSBGcmFtZUxheW91dChjb250ZXh0KQogICAgICAgICAgICB2YWwgcGFyZW50TGF5b3V0UGFyYW1zID0gdGFyZ2V0LmxheW91dFBhcmFtcwoKICAgICAgICAgICAgYmFkZ2VDb250YWluZXIubGF5b3V0UGFyYW1zID0gcGFyZW50TGF5b3V0UGFyYW1zCiAgICAgICAgICAgIHRhcmdldC5sYXlvdXRQYXJhbXMgPSBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zKAogICAgICAgICAgICAgICAgVmlld0dyb3VwLkxheW91dFBhcmFtcy5NQVRDSF9QQVJFTlQsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5UCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIHBhcmVudENvbnRhaW5lci5hZGRWaWV3KGJhZGdlQ29udGFpbmVyLCBncm91cEluZGV4LCBwYXJlbnRMYXlvdXRQYXJhbXMpCiAgICAgICAgICAgIGJhZGdlQ29udGFpbmVyLmFkZFZpZXcodGFyZ2V0KQoKICAgICAgICAgICAgYmFkZ2VDb250YWluZXIuYWRkVmlldyh0aGlzKQogICAgICAgIH0KCiAgICB9CgogICAgLyoqCiAgICAgKiBjb252ZXJ0cyBkaXAgdG8gcHgKICAgICAqLwogICAgcHJpdmF0ZSBmdW4gZGlwMlB4KGRpcDogRmxvYXQpOiBJbnQgewogICAgICAgIHJldHVybiAoZGlwICogY29udGV4dC5yZXNvdXJjZXMuZGlzcGxheU1ldHJpY3MuZGVuc2l0eSArIDAuNWYpLnRvSW50KCkKICAgIH0KfQo=
+package io.legado.app.ui.widget.text
+
+import android.content.Context
+import android.graphics.Color
+import android.graphics.drawable.ShapeDrawable
+import android.graphics.drawable.shapes.RoundRectShape
+import android.text.TextUtils
+import android.util.AttributeSet
+import android.util.TypedValue
+import android.view.Gravity
+import android.view.View
+import android.view.ViewGroup
+import android.widget.FrameLayout
+import android.widget.FrameLayout.LayoutParams
+import androidx.appcompat.widget.AppCompatTextView
+import io.legado.app.R
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.utils.ColorUtils
+import io.legado.app.utils.getCompatColor
+import io.legado.app.utils.invisible
+import io.legado.app.utils.visible
+
+
+/**
+ * Created by milad heydari on 5/6/2016.
+ */
+@Suppress("MemberVisibilityCanBePrivate", "unused")
+class BadgeView @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : AppCompatTextView(context, attrs) {
+
+    var isHideOnNull = true
+        set(hideOnNull) {
+            field = hideOnNull
+            text = text
+        }
+    private var radius: Float = 0.toFloat()
+    private var flatangle: Boolean
+
+    val badgeCount: Int?
+        get() {
+            if (text == null) {
+                return null
+            }
+            val text = text.toString()
+            return kotlin.runCatching {
+                Integer.parseInt(text)
+            }.getOrNull()
+        }
+
+    var badgeGravity: Int
+        get() {
+            val params = layoutParams as LayoutParams
+            return params.gravity
+        }
+        set(gravity) {
+            val params = layoutParams as LayoutParams
+            params.gravity = gravity
+            layoutParams = params
+        }
+
+    val badgeMargin: IntArray
+        get() {
+            val params = layoutParams as LayoutParams
+            return intArrayOf(
+                params.leftMargin,
+                params.topMargin,
+                params.rightMargin,
+                params.bottomMargin
+            )
+        }
+
+    init {
+        val typedArray = context.obtainStyledAttributes(attrs, R.styleable.BadgeView)
+        val radios =
+            typedArray.getDimensionPixelOffset(R.styleable.BadgeView_radius, 8)
+        flatangle =
+            typedArray.getBoolean(R.styleable.BadgeView_up_flat_angle, false)
+        typedArray.recycle()
+
+        if (layoutParams !is LayoutParams) {
+            val layoutParams = LayoutParams(
+                ViewGroup.LayoutParams.WRAP_CONTENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT,
+                Gravity.CENTER
+            )
+            setLayoutParams(layoutParams)
+        }
+
+        //setTypeface(Typeface.DEFAULT_BOLD);
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
+        if (!isInEditMode) {
+            typeface = context.uiTypeface()
+        }
+        setPadding(dip2Px(5f), dip2Px(1f), dip2Px(5f), dip2Px(1f))
+        radius = radios.toFloat()
+
+        // set default background
+        setBackground(radius, context.accentColor)
+
+        gravity = Gravity.CENTER
+
+        // default values
+        isHideOnNull = true
+        setBadgeCount(0)
+        minWidth = dip2Px(16f)
+        minHeight = dip2Px(16f)
+    }
+
+    override fun setBackgroundColor(color: Int) {
+        val background = background
+        if (background is ShapeDrawable && background.paint.color == color) {
+            return
+        }
+        setBackground(radius, color)
+    }
+
+    fun setBackground(dipRadius: Float, badgeColor: Int) {
+        val radius = dip2Px(dipRadius).toFloat()
+        val radiusArray =
+            floatArrayOf(radius, radius, radius, radius, radius, radius, radius, radius)
+        if (flatangle) {
+            radiusArray.fill(0f, 0, 3)
+        }
+
+        val roundRect = RoundRectShape(radiusArray, null, null)
+        val bgDrawable = ShapeDrawable(roundRect)
+        bgDrawable.paint.color = badgeColor
+        background = bgDrawable
+        setTextColor(
+            if (ColorUtils.isColorLight(badgeColor)) {
+                Color.BLACK
+            } else {
+                Color.WHITE
+            }
+        )
+    }
+
+    /**
+     * @see android.widget.TextView.setText
+     */
+    override fun setText(text: CharSequence, type: BufferType) {
+        if (isHideOnNull && TextUtils.isEmpty(text)) {
+            invisible()
+        } else {
+            visible()
+        }
+        super.setText(text, type)
+    }
+
+    fun setBadgeCount(count: Int) {
+        text = if (count == 0) "" else count.toString()
+    }
+
+    fun setHighlight(highlight: Boolean) {
+        if (highlight) {
+            setBackgroundColor(context.accentColor)
+        } else {
+            setBackgroundColor(context.getCompatColor(R.color.darker_gray))
+        }
+    }
+
+    fun setBadgeMargin(dipMargin: Int) {
+        setBadgeMargin(dipMargin, dipMargin, dipMargin, dipMargin)
+    }
+
+    fun setBadgeMargin(
+        leftDipMargin: Int,
+        topDipMargin: Int,
+        rightDipMargin: Int,
+        bottomDipMargin: Int
+    ) {
+        val params = layoutParams as LayoutParams
+        params.leftMargin = dip2Px(leftDipMargin.toFloat())
+        params.topMargin = dip2Px(topDipMargin.toFloat())
+        params.rightMargin = dip2Px(rightDipMargin.toFloat())
+        params.bottomMargin = dip2Px(bottomDipMargin.toFloat())
+        layoutParams = params
+    }
+
+    fun incrementBadgeCount(increment: Int) {
+        val count = badgeCount
+        if (count == null) {
+            setBadgeCount(increment)
+        } else {
+            setBadgeCount(increment + count)
+        }
+    }
+
+    fun decrementBadgeCount(decrement: Int) {
+        incrementBadgeCount(-decrement)
+    }
+
+    /**
+     * Attach the BadgeView to the target view
+     * @param target the view to attach the BadgeView
+     */
+    fun setTargetView(target: View?) {
+        if (parent != null) {
+            (parent as ViewGroup).removeView(this)
+        }
+
+        if (target == null) {
+            return
+        }
+
+        if (target.parent is FrameLayout) {
+            (target.parent as FrameLayout).addView(this)
+
+        } else if (target.parent is ViewGroup) {
+            // use a new FrameLayout container for adding badge
+            val parentContainer = target.parent as ViewGroup
+            val groupIndex = parentContainer.indexOfChild(target)
+            parentContainer.removeView(target)
+
+            val badgeContainer = FrameLayout(context)
+            val parentLayoutParams = target.layoutParams
+
+            badgeContainer.layoutParams = parentLayoutParams
+            target.layoutParams = ViewGroup.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT
+            )
+
+            parentContainer.addView(badgeContainer, groupIndex, parentLayoutParams)
+            badgeContainer.addView(target)
+
+            badgeContainer.addView(this)
+        }
+
+    }
+
+    /**
+     * converts dip to px
+     */
+    private fun dip2Px(dip: Float): Int {
+        return (dip * context.resources.displayMetrics.density + 0.5f).toInt()
+    }
+}

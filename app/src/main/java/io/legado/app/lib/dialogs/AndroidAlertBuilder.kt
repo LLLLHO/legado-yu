@@ -1,1 +1,189 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5kaWFsb2dzCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5EaWFsb2dJbnRlcmZhY2UKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQudmlldy5LZXlFdmVudAppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC5hcHAuQWxlcnREaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmFwcGx5VWlCb2R5VHlwZWZhY2VEZWVwCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5kaWFsb2dTdXJmYWNlQmFja2dyb3VuZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudWlUeXBlZmFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hcHBseVRpbnQKCmludGVybmFsIGNsYXNzIEFuZHJvaWRBbGVydEJ1aWxkZXIob3ZlcnJpZGUgdmFsIGN0eDogQ29udGV4dCkgOiBBbGVydEJ1aWxkZXI8QWxlcnREaWFsb2c+IHsKICAgIHByaXZhdGUgdmFsIGJ1aWxkZXIgPSBBbGVydERpYWxvZy5CdWlsZGVyKGN0eCkKCiAgICBvdmVycmlkZSBmdW4gc2V0VGl0bGUodGl0bGU6IENoYXJTZXF1ZW5jZSkgewogICAgICAgIGJ1aWxkZXIuc2V0VGl0bGUodGl0bGUpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldFRpdGxlKHRpdGxlUmVzb3VyY2U6IEludCkgewogICAgICAgIGJ1aWxkZXIuc2V0VGl0bGUodGl0bGVSZXNvdXJjZSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2V0TWVzc2FnZShtZXNzYWdlOiBDaGFyU2VxdWVuY2UpIHsKICAgICAgICBidWlsZGVyLnNldE1lc3NhZ2UobWVzc2FnZSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2V0TWVzc2FnZShtZXNzYWdlUmVzb3VyY2U6IEludCkgewogICAgICAgIGJ1aWxkZXIuc2V0TWVzc2FnZShtZXNzYWdlUmVzb3VyY2UpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldEljb24oaWNvbjogRHJhd2FibGUpIHsKICAgICAgICBidWlsZGVyLnNldEljb24oaWNvbikKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2V0SWNvbihpY29uUmVzb3VyY2U6IEludCkgewogICAgICAgIGJ1aWxkZXIuc2V0SWNvbihpY29uUmVzb3VyY2UpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldEN1c3RvbVRpdGxlKGN1c3RvbVRpdGxlOiBWaWV3KSB7CiAgICAgICAgY3VzdG9tVGl0bGUuYXBwbHlVaUJvZHlUeXBlZmFjZURlZXAoY3R4LnVpVHlwZWZhY2UoKSkKICAgICAgICBidWlsZGVyLnNldEN1c3RvbVRpdGxlKGN1c3RvbVRpdGxlKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBzZXRDdXN0b21WaWV3KGN1c3RvbVZpZXc6IFZpZXcpIHsKICAgICAgICBjdXN0b21WaWV3LmFwcGx5VWlCb2R5VHlwZWZhY2VEZWVwKGN0eC51aVR5cGVmYWNlKCkpCiAgICAgICAgYnVpbGRlci5zZXRWaWV3KGN1c3RvbVZpZXcpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNldENhbmNlbGFibGUoaXNDYW5jZWxhYmxlOiBCb29sZWFuKSB7CiAgICAgICAgYnVpbGRlci5zZXRDYW5jZWxhYmxlKGlzQ2FuY2VsYWJsZSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25DYW5jZWxsZWQoaGFuZGxlcjogKERpYWxvZ0ludGVyZmFjZSkgLT4gVW5pdCkgewogICAgICAgIGJ1aWxkZXIuc2V0T25DYW5jZWxMaXN0ZW5lcihoYW5kbGVyKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbktleVByZXNzZWQoaGFuZGxlcjogKGRpYWxvZzogRGlhbG9nSW50ZXJmYWNlLCBrZXlDb2RlOiBJbnQsIGU6IEtleUV2ZW50KSAtPiBCb29sZWFuKSB7CiAgICAgICAgYnVpbGRlci5zZXRPbktleUxpc3RlbmVyKGhhbmRsZXIpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHBvc2l0aXZlQnV0dG9uKAogICAgICAgIGJ1dHRvblRleHQ6IFN0cmluZywKICAgICAgICBvbkNsaWNrZWQ6ICgoZGlhbG9nOiBEaWFsb2dJbnRlcmZhY2UpIC0+IFVuaXQpPwogICAgKSB7CiAgICAgICAgYnVpbGRlci5zZXRQb3NpdGl2ZUJ1dHRvbihidXR0b25UZXh0KSB7IGRpYWxvZywgXyAtPiBvbkNsaWNrZWQ/Lmludm9rZShkaWFsb2cpIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcG9zaXRpdmVCdXR0b24oCiAgICAgICAgYnV0dG9uVGV4dFJlc291cmNlOiBJbnQsCiAgICAgICAgb25DbGlja2VkOiAoKGRpYWxvZzogRGlhbG9nSW50ZXJmYWNlKSAtPiBVbml0KT8KICAgICkgewogICAgICAgIGJ1aWxkZXIuc2V0UG9zaXRpdmVCdXR0b24oYnV0dG9uVGV4dFJlc291cmNlKSB7IGRpYWxvZywgXyAtPiBvbkNsaWNrZWQ/Lmludm9rZShkaWFsb2cpIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gbmVnYXRpdmVCdXR0b24oCiAgICAgICAgYnV0dG9uVGV4dDogU3RyaW5nLAogICAgICAgIG9uQ2xpY2tlZDogKChkaWFsb2c6IERpYWxvZ0ludGVyZmFjZSkgLT4gVW5pdCk/CiAgICApIHsKICAgICAgICBidWlsZGVyLnNldE5lZ2F0aXZlQnV0dG9uKGJ1dHRvblRleHQpIHsgZGlhbG9nLCBfIC0+IG9uQ2xpY2tlZD8uaW52b2tlKGRpYWxvZykgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBuZWdhdGl2ZUJ1dHRvbigKICAgICAgICBidXR0b25UZXh0UmVzb3VyY2U6IEludCwKICAgICAgICBvbkNsaWNrZWQ6ICgoZGlhbG9nOiBEaWFsb2dJbnRlcmZhY2UpIC0+IFVuaXQpPwogICAgKSB7CiAgICAgICAgYnVpbGRlci5zZXROZWdhdGl2ZUJ1dHRvbihidXR0b25UZXh0UmVzb3VyY2UpIHsgZGlhbG9nLCBfIC0+IG9uQ2xpY2tlZD8uaW52b2tlKGRpYWxvZykgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBuZXV0cmFsQnV0dG9uKAogICAgICAgIGJ1dHRvblRleHQ6IFN0cmluZywKICAgICAgICBvbkNsaWNrZWQ6ICgoZGlhbG9nOiBEaWFsb2dJbnRlcmZhY2UpIC0+IFVuaXQpPwogICAgKSB7CiAgICAgICAgYnVpbGRlci5zZXROZXV0cmFsQnV0dG9uKGJ1dHRvblRleHQpIHsgZGlhbG9nLCBfIC0+IG9uQ2xpY2tlZD8uaW52b2tlKGRpYWxvZykgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBuZXV0cmFsQnV0dG9uKAogICAgICAgIGJ1dHRvblRleHRSZXNvdXJjZTogSW50LAogICAgICAgIG9uQ2xpY2tlZDogKChkaWFsb2c6IERpYWxvZ0ludGVyZmFjZSkgLT4gVW5pdCk/CiAgICApIHsKICAgICAgICBidWlsZGVyLnNldE5ldXRyYWxCdXR0b24oYnV0dG9uVGV4dFJlc291cmNlKSB7IGRpYWxvZywgXyAtPiBvbkNsaWNrZWQ/Lmludm9rZShkaWFsb2cpIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25EaXNtaXNzKGhhbmRsZXI6IChkaWFsb2c6IERpYWxvZ0ludGVyZmFjZSkgLT4gVW5pdCkgewogICAgICAgIGJ1aWxkZXIuc2V0T25EaXNtaXNzTGlzdGVuZXIoaGFuZGxlcikKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gaXRlbXMoCiAgICAgICAgaXRlbXM6IExpc3Q8Q2hhclNlcXVlbmNlPiwKICAgICAgICBvbkl0ZW1TZWxlY3RlZDogKGRpYWxvZzogRGlhbG9nSW50ZXJmYWNlLCBpbmRleDogSW50KSAtPiBVbml0CiAgICApIHsKICAgICAgICBidWlsZGVyLnNldEl0ZW1zKEFycmF5KGl0ZW1zLnNpemUpIHsgaSAtPiBpdGVtc1tpXS50b1N0cmluZygpIH0pIHsgZGlhbG9nLCB3aGljaCAtPgogICAgICAgICAgICBvbkl0ZW1TZWxlY3RlZChkaWFsb2csIHdoaWNoKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gPFQ+IGl0ZW1zKAogICAgICAgIGl0ZW1zOiBMaXN0PFQ+LAogICAgICAgIG9uSXRlbVNlbGVjdGVkOiAoZGlhbG9nOiBEaWFsb2dJbnRlcmZhY2UsIGl0ZW06IFQsIGluZGV4OiBJbnQpIC0+IFVuaXQKICAgICkgewogICAgICAgIGJ1aWxkZXIuc2V0SXRlbXMoQXJyYXkoaXRlbXMuc2l6ZSkgeyBpIC0+IGl0ZW1zW2ldLnRvU3RyaW5nKCkgfSkgeyBkaWFsb2csIHdoaWNoIC0+CiAgICAgICAgICAgIG9uSXRlbVNlbGVjdGVkKGRpYWxvZywgaXRlbXNbd2hpY2hdLCB3aGljaCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG11bHRpQ2hvaWNlSXRlbXMoCiAgICAgICAgaXRlbXM6IEFycmF5PFN0cmluZz4sCiAgICAgICAgY2hlY2tlZEl0ZW1zOiBCb29sZWFuQXJyYXksCiAgICAgICAgb25DbGljazogKGRpYWxvZzogRGlhbG9nSW50ZXJmYWNlLCB3aGljaDogSW50LCBpc0NoZWNrZWQ6IEJvb2xlYW4pIC0+IFVuaXQKICAgICkgewogICAgICAgIGJ1aWxkZXIuc2V0TXVsdGlDaG9pY2VJdGVtcyhpdGVtcywgY2hlY2tlZEl0ZW1zKSB7IGRpYWxvZywgd2hpY2gsIGlzQ2hlY2tlZCAtPgogICAgICAgICAgICBvbkNsaWNrKGRpYWxvZywgd2hpY2gsIGlzQ2hlY2tlZCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHNpbmdsZUNob2ljZUl0ZW1zKAogICAgICAgIGl0ZW1zOiBBcnJheTxTdHJpbmc+LAogICAgICAgIGNoZWNrZWRJdGVtOiBJbnQsCiAgICAgICAgb25DbGljazogKChkaWFsb2c6IERpYWxvZ0ludGVyZmFjZSwgd2hpY2g6IEludCkgLT4gVW5pdCk/CiAgICApIHsKICAgICAgICBidWlsZGVyLnNldFNpbmdsZUNob2ljZUl0ZW1zKGl0ZW1zLCBjaGVja2VkSXRlbSkgeyBkaWFsb2csIHdoaWNoIC0+CiAgICAgICAgICAgIG9uQ2xpY2s/Lmludm9rZShkaWFsb2csIHdoaWNoKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gYnVpbGQoKTogQWxlcnREaWFsb2cgewogICAgICAgIHZhbCBkaWFsb2cgPSBidWlsZGVyLmNyZWF0ZSgpCiAgICAgICAgZGlhbG9nLnNldE9uU2hvd0xpc3RlbmVyIHsKICAgICAgICAgICAgZGlhbG9nLndpbmRvdz8uZGVjb3JWaWV3Py5hcHBseVVpQm9keVR5cGVmYWNlRGVlcChjdHgudWlUeXBlZmFjZSgpKQogICAgICAgIH0KICAgICAgICBkaWFsb2cud2luZG93Py5ydW4gewogICAgICAgICAgICBpZiAoQXBwQ29uZmlnLmlzRUlua01vZGUpIHsKICAgICAgICAgICAgICAgIHZhbCBhdHRyID0gYXR0cmlidXRlcwogICAgICAgICAgICAgICAgYXR0ci5kaW1BbW91bnQgPSAwZgogICAgICAgICAgICAgICAgYXR0ci53aW5kb3dBbmltYXRpb25zID0gMAogICAgICAgICAgICAgICAgYXR0cmlidXRlcyA9IGF0dHIKICAgICAgICAgICAgICAgIHNldEJhY2tncm91bmREcmF3YWJsZVJlc291cmNlKFIuZHJhd2FibGUuYmdfZWlua19ib3JkZXJfZGlhbG9nKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdmFsIGF0dHIgPSBhdHRyaWJ1dGVzCiAgICAgICAgICAgICAgICBhdHRyLndpbmRvd0FuaW1hdGlvbnMgPSBSLnN0eWxlLkFuaW1EaWFsb2dDZW50ZXIKICAgICAgICAgICAgICAgIGF0dHJpYnV0ZXMgPSBhdHRyCiAgICAgICAgICAgICAgICBzZXRCYWNrZ3JvdW5kRHJhd2FibGUoY3R4LmRpYWxvZ1N1cmZhY2VCYWNrZ3JvdW5kKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBkaWFsb2cKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc2hvdygpOiBBbGVydERpYWxvZyB7CiAgICAgICAgdmFsIGRpYWxvZyA9IGJ1aWxkZXIuc2hvdygpLmFwcGx5VGludCgpCiAgICAgICAgZGlhbG9nLndpbmRvdz8ucnVuIHsKICAgICAgICAgICAgaWYgKEFwcENvbmZpZy5pc0VJbmtNb2RlKSB7CiAgICAgICAgICAgICAgICB2YWwgYXR0ciA9IGF0dHJpYnV0ZXMKICAgICAgICAgICAgICAgIGF0dHIuZGltQW1vdW50ID0gMGYKICAgICAgICAgICAgICAgIGF0dHIud2luZG93QW5pbWF0aW9ucyA9IDAKICAgICAgICAgICAgICAgIGF0dHJpYnV0ZXMgPSBhdHRyCiAgICAgICAgICAgICAgICBzZXRCYWNrZ3JvdW5kRHJhd2FibGVSZXNvdXJjZShSLmRyYXdhYmxlLmJnX2VpbmtfYm9yZGVyX2RpYWxvZykKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIHZhbCBhdHRyID0gYXR0cmlidXRlcwogICAgICAgICAgICAgICAgYXR0ci53aW5kb3dBbmltYXRpb25zID0gUi5zdHlsZS5BbmltRGlhbG9nQ2VudGVyCiAgICAgICAgICAgICAgICBhdHRyaWJ1dGVzID0gYXR0cgogICAgICAgICAgICAgICAgc2V0QmFja2dyb3VuZERyYXdhYmxlKGN0eC5kaWFsb2dTdXJmYWNlQmFja2dyb3VuZCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gZGlhbG9nCiAgICB9Cn0K
+package io.legado.app.lib.dialogs
+
+import android.content.Context
+import android.content.DialogInterface
+import android.graphics.drawable.Drawable
+import android.view.KeyEvent
+import android.view.View
+import androidx.appcompat.app.AlertDialog
+import io.legado.app.R
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.theme.applyUiBodyTypefaceDeep
+import io.legado.app.lib.theme.dialogSurfaceBackground
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.utils.applyTint
+
+internal class AndroidAlertBuilder(override val ctx: Context) : AlertBuilder<AlertDialog> {
+    private val builder = AlertDialog.Builder(ctx)
+
+    override fun setTitle(title: CharSequence) {
+        builder.setTitle(title)
+    }
+
+    override fun setTitle(titleResource: Int) {
+        builder.setTitle(titleResource)
+    }
+
+    override fun setMessage(message: CharSequence) {
+        builder.setMessage(message)
+    }
+
+    override fun setMessage(messageResource: Int) {
+        builder.setMessage(messageResource)
+    }
+
+    override fun setIcon(icon: Drawable) {
+        builder.setIcon(icon)
+    }
+
+    override fun setIcon(iconResource: Int) {
+        builder.setIcon(iconResource)
+    }
+
+    override fun setCustomTitle(customTitle: View) {
+        customTitle.applyUiBodyTypefaceDeep(ctx.uiTypeface())
+        builder.setCustomTitle(customTitle)
+    }
+
+    override fun setCustomView(customView: View) {
+        customView.applyUiBodyTypefaceDeep(ctx.uiTypeface())
+        builder.setView(customView)
+    }
+
+    override fun setCancelable(isCancelable: Boolean) {
+        builder.setCancelable(isCancelable)
+    }
+
+    override fun onCancelled(handler: (DialogInterface) -> Unit) {
+        builder.setOnCancelListener(handler)
+    }
+
+    override fun onKeyPressed(handler: (dialog: DialogInterface, keyCode: Int, e: KeyEvent) -> Boolean) {
+        builder.setOnKeyListener(handler)
+    }
+
+    override fun positiveButton(
+        buttonText: String,
+        onClicked: ((dialog: DialogInterface) -> Unit)?
+    ) {
+        builder.setPositiveButton(buttonText) { dialog, _ -> onClicked?.invoke(dialog) }
+    }
+
+    override fun positiveButton(
+        buttonTextResource: Int,
+        onClicked: ((dialog: DialogInterface) -> Unit)?
+    ) {
+        builder.setPositiveButton(buttonTextResource) { dialog, _ -> onClicked?.invoke(dialog) }
+    }
+
+    override fun negativeButton(
+        buttonText: String,
+        onClicked: ((dialog: DialogInterface) -> Unit)?
+    ) {
+        builder.setNegativeButton(buttonText) { dialog, _ -> onClicked?.invoke(dialog) }
+    }
+
+    override fun negativeButton(
+        buttonTextResource: Int,
+        onClicked: ((dialog: DialogInterface) -> Unit)?
+    ) {
+        builder.setNegativeButton(buttonTextResource) { dialog, _ -> onClicked?.invoke(dialog) }
+    }
+
+    override fun neutralButton(
+        buttonText: String,
+        onClicked: ((dialog: DialogInterface) -> Unit)?
+    ) {
+        builder.setNeutralButton(buttonText) { dialog, _ -> onClicked?.invoke(dialog) }
+    }
+
+    override fun neutralButton(
+        buttonTextResource: Int,
+        onClicked: ((dialog: DialogInterface) -> Unit)?
+    ) {
+        builder.setNeutralButton(buttonTextResource) { dialog, _ -> onClicked?.invoke(dialog) }
+    }
+
+    override fun onDismiss(handler: (dialog: DialogInterface) -> Unit) {
+        builder.setOnDismissListener(handler)
+    }
+
+    override fun items(
+        items: List<CharSequence>,
+        onItemSelected: (dialog: DialogInterface, index: Int) -> Unit
+    ) {
+        builder.setItems(Array(items.size) { i -> items[i].toString() }) { dialog, which ->
+            onItemSelected(dialog, which)
+        }
+    }
+
+    override fun <T> items(
+        items: List<T>,
+        onItemSelected: (dialog: DialogInterface, item: T, index: Int) -> Unit
+    ) {
+        builder.setItems(Array(items.size) { i -> items[i].toString() }) { dialog, which ->
+            onItemSelected(dialog, items[which], which)
+        }
+    }
+
+    override fun multiChoiceItems(
+        items: Array<String>,
+        checkedItems: BooleanArray,
+        onClick: (dialog: DialogInterface, which: Int, isChecked: Boolean) -> Unit
+    ) {
+        builder.setMultiChoiceItems(items, checkedItems) { dialog, which, isChecked ->
+            onClick(dialog, which, isChecked)
+        }
+    }
+
+    override fun singleChoiceItems(
+        items: Array<String>,
+        checkedItem: Int,
+        onClick: ((dialog: DialogInterface, which: Int) -> Unit)?
+    ) {
+        builder.setSingleChoiceItems(items, checkedItem) { dialog, which ->
+            onClick?.invoke(dialog, which)
+        }
+    }
+
+    override fun build(): AlertDialog {
+        val dialog = builder.create()
+        dialog.setOnShowListener {
+            dialog.window?.decorView?.applyUiBodyTypefaceDeep(ctx.uiTypeface())
+        }
+        dialog.window?.run {
+            if (AppConfig.isEInkMode) {
+                val attr = attributes
+                attr.dimAmount = 0f
+                attr.windowAnimations = 0
+                attributes = attr
+                setBackgroundDrawableResource(R.drawable.bg_eink_border_dialog)
+            } else {
+                val attr = attributes
+                attr.windowAnimations = R.style.AnimDialogCenter
+                attributes = attr
+                setBackgroundDrawable(ctx.dialogSurfaceBackground)
+            }
+        }
+        return dialog
+    }
+
+    override fun show(): AlertDialog {
+        val dialog = builder.show().applyTint()
+        dialog.window?.run {
+            if (AppConfig.isEInkMode) {
+                val attr = attributes
+                attr.dimAmount = 0f
+                attr.windowAnimations = 0
+                attributes = attr
+                setBackgroundDrawableResource(R.drawable.bg_eink_border_dialog)
+            } else {
+                val attr = attributes
+                attr.windowAnimations = R.style.AnimDialogCenter
+                attributes = attr
+                setBackgroundDrawable(ctx.dialogSurfaceBackground)
+            }
+        }
+        return dialog
+    }
+}

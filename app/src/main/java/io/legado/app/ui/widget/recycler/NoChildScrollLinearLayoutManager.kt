@@ -1,1 +1,25 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5yZWN5Y2xlcgoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5MaW5lYXJMYXlvdXRNYW5hZ2VyCmltcG9ydCBhbmRyb2lkeC5yZWN5Y2xlcnZpZXcud2lkZ2V0LlJlY3ljbGVyVmlldwoKY2xhc3MgTm9DaGlsZFNjcm9sbExpbmVhckxheW91dE1hbmFnZXIgQEp2bU92ZXJsb2FkcyBjb25zdHJ1Y3RvcigKICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICBhdHRyczogQXR0cmlidXRlU2V0PyA9IG51bGwsCiAgICBkZWZTdHlsZUF0dHI6IEludCA9IDAsCiAgICBkZWZTdHlsZVJlczogSW50ID0gMAopIDogTGluZWFyTGF5b3V0TWFuYWdlcihjb250ZXh0LCBhdHRycywgZGVmU3R5bGVBdHRyLCBkZWZTdHlsZVJlcykgewoKICAgIG92ZXJyaWRlIGZ1biBvblJlcXVlc3RDaGlsZEZvY3VzKAogICAgICAgIHBhcmVudDogUmVjeWNsZXJWaWV3LAogICAgICAgIHN0YXRlOiBSZWN5Y2xlclZpZXcuU3RhdGUsCiAgICAgICAgY2hpbGQ6IFZpZXcsCiAgICAgICAgZm9jdXNlZDogVmlldz8KICAgICk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB0cnVlCiAgICB9Cgp9Cg==
+package io.legado.app.ui.widget.recycler
+
+import android.content.Context
+import android.util.AttributeSet
+import android.view.View
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+
+class NoChildScrollLinearLayoutManager @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null,
+    defStyleAttr: Int = 0,
+    defStyleRes: Int = 0
+) : LinearLayoutManager(context, attrs, defStyleAttr, defStyleRes) {
+
+    override fun onRequestChildFocus(
+        parent: RecyclerView,
+        state: RecyclerView.State,
+        child: View,
+        focused: View?
+    ): Boolean {
+        return true
+    }
+
+}

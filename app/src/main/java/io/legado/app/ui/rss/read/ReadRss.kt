@@ -1,1 +1,122 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5yZWFkCgppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LmFwcC5BcHBDb21wYXRBY3Rpdml0eQppbXBvcnQgYW5kcm9pZHguZnJhZ21lbnQuYXBwLkZyYWdtZW50CmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUubGlmZWN5Y2xlU2NvcGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlNvdXJjZVR5cGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5hcHBEYgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlJzc0FydGljbGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NSZWFkUmVjb3JkCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUnNzU291cmNlCmltcG9ydCBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbi5Db250ZW50RW1wdHlFeGNlcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwucnNzLlJzcwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS52aWRlby5WaWRlb1BsYXllckFjdGl2aXR5CmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5kaWFsb2cuUGhvdG9EaWFsb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTmV0d29ya1V0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNob3dEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zdGFydEFjdGl2aXR5CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMuSU8KCm9iamVjdCBSZWFkUnNzIHsKICAgIC8qKgogICAgICog6YCa6L+HUlNT5Y6G5Y+y6K6w5b2V54K55Ye76ZiF6K+7CiAgICAgKi8KICAgIGZ1biByZWFkUnNzKGFjdGl2aXR5OiBBcHBDb21wYXRBY3Rpdml0eSwgcmVjb3JkOiBSc3NSZWFkUmVjb3JkKSB7CiAgICAgICAgdmFsIHR5cGUgPSByZWNvcmQudHlwZQogICAgICAgIGlmICh0eXBlID09IDApIHsKICAgICAgICAgICAgUmVhZFJzc0FjdGl2aXR5LnN0YXJ0KAogICAgICAgICAgICAgICAgYWN0aXZpdHksCiAgICAgICAgICAgICAgICByZWNvcmQub3JpZ2luLAogICAgICAgICAgICAgICAgcmVjb3JkLnRpdGxlLAogICAgICAgICAgICAgICAgbGluayA9IHJlY29yZC5yZWNvcmQsCiAgICAgICAgICAgICAgICBzb3J0ID0gcmVjb3JkLnNvcnQKICAgICAgICAgICAgKQogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgaWYgKHR5cGUgPT0gMikgewogICAgICAgICAgICBhY3Rpdml0eS5zdGFydEFjdGl2aXR5PFZpZGVvUGxheWVyQWN0aXZpdHk+IHsKICAgICAgICAgICAgICAgIHB1dEV4dHJhKCJzb3VyY2VLZXkiLCByZWNvcmQub3JpZ2luKQogICAgICAgICAgICAgICAgcHV0RXh0cmEoInNvdXJjZVR5cGUiLCBTb3VyY2VUeXBlLnJzcykKICAgICAgICAgICAgICAgIHB1dEV4dHJhKCJyZWNvcmQiLCByZWNvcmQucmVjb3JkKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICByZWFkTm9IdG1sKGFjdGl2aXR5LCByZWNvcmQsIHR5cGUpCiAgICB9CgogICAgZnVuIHJlYWRSc3MoZnJhZ21lbnQ6IEZyYWdtZW50LCByc3NBcnRpY2xlOiBSc3NBcnRpY2xlLHJzc1NvdXJjZTogUnNzU291cmNlPyA9IG51bGwpIHsKICAgICAgICB2YWwgcnNzUmVhZFJlY29yZCA9IHJzc0FydGljbGUudG9SZWNvcmQoKQogICAgICAgIGFwcERiLnJzc1JlYWRSZWNvcmREYW8uaW5zZXJ0UmVjb3JkKHJzc1JlYWRSZWNvcmQpCiAgICAgICAgdmFsIHR5cGUgPSByc3NBcnRpY2xlLnR5cGUKICAgICAgICBpZiAodHlwZSA9PSAwKSB7CiAgICAgICAgICAgIC8vd2Vi572R6aG1CiAgICAgICAgICAgIFJlYWRSc3NBY3Rpdml0eS5zdGFydCgKICAgICAgICAgICAgICAgIGZyYWdtZW50LnJlcXVpcmVDb250ZXh0KCksCiAgICAgICAgICAgICAgICByc3NBcnRpY2xlLm9yaWdpbiwKICAgICAgICAgICAgICAgIHJzc0FydGljbGUudGl0bGUsCiAgICAgICAgICAgICAgICBsaW5rID0gcnNzQXJ0aWNsZS5saW5rLAogICAgICAgICAgICAgICAgc29ydCA9IHJzc0FydGljbGUuc29ydAogICAgICAgICAgICApCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpZiAodHlwZSA9PSAyKSB7CiAgICAgICAgICAgIC8v6KeG6aKR5pKt5pS+CiAgICAgICAgICAgIGZyYWdtZW50LnN0YXJ0QWN0aXZpdHk8VmlkZW9QbGF5ZXJBY3Rpdml0eT4gewogICAgICAgICAgICAgICAgcHV0RXh0cmEoInNvdXJjZUtleSIsIHJzc0FydGljbGUub3JpZ2luKQogICAgICAgICAgICAgICAgcHV0RXh0cmEoInNvdXJjZVR5cGUiLCBTb3VyY2VUeXBlLnJzcykKICAgICAgICAgICAgICAgIHB1dEV4dHJhKCJyZWNvcmQiLCByc3NBcnRpY2xlLmxpbmspCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIHJlYWROb0h0bWwoZnJhZ21lbnQsIHJzc0FydGljbGUsIHJzc1NvdXJjZSwgdHlwZSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkTm9IdG1sKGZyYWdtZW50OiBGcmFnbWVudCwgcnNzQXJ0aWNsZTogUnNzQXJ0aWNsZSwgcnNzU291cmNlOiBSc3NTb3VyY2U/ID0gbnVsbCwgdHlwZTogSW50KSB7CiAgICAgICAgdmFsIHJzc1NvdXJjZSA9IHJzc1NvdXJjZSA/OiBhcHBEYi5yc3NTb3VyY2VEYW8uZ2V0QnlLZXkocnNzQXJ0aWNsZS5vcmlnaW4pCiAgICAgICAgcnNzU291cmNlPy5sZXQgeyBzIC0+CiAgICAgICAgICAgIHZhbCBydWxlQ29udGVudCA9IHMucnVsZUNvbnRlbnQKICAgICAgICAgICAgaWYgKHJ1bGVDb250ZW50LmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICAgICAgd2hlbiAodHlwZSkgewogICAgICAgICAgICAgICAgICAgIDEgLT4gZnJhZ21lbnQuc2hvd0RpYWxvZ0ZyYWdtZW50KFBob3RvRGlhbG9nKHJzc0FydGljbGUubGluaykpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBSc3MuZ2V0Q29udGVudChmcmFnbWVudC52aWV3TGlmZWN5Y2xlT3duZXIubGlmZWN5Y2xlU2NvcGUsIHJzc0FydGljbGUsIHJ1bGVDb250ZW50LCBzKQogICAgICAgICAgICAgICAgICAgIC5vblN1Y2Nlc3MoSU8pIHsgYm9keSAtPgogICAgICAgICAgICAgICAgICAgICAgICBpZiAoYm9keS5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRocm93IENvbnRlbnRFbXB0eUV4Y2VwdGlvbigi5q2j5paH5Li656m6IikKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICB2YWwgdXJsID0gTmV0d29ya1V0aWxzLmdldEFic29sdXRlVVJMKHJzc0FydGljbGUubGluaywgYm9keSkKICAgICAgICAgICAgICAgICAgICAgICAgd2hlbiAodHlwZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgMSAtPiBmcmFnbWVudC5zaG93RGlhbG9nRnJhZ21lbnQoUGhvdG9EaWFsb2codXJsKSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoIuWKoOi9veS4uumTvuaOpeeahOato+aWh+Wksei0pSIsIGl0LCB0cnVlKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkTm9IdG1sKGFjdGl2aXR5OiBBcHBDb21wYXRBY3Rpdml0eSwgcmVjb3JkOiBSc3NSZWFkUmVjb3JkLCB0eXBlOiBJbnQpIHsKICAgICAgICB2YWwgcnNzU291cmNlID0gYXBwRGIucnNzU291cmNlRGFvLmdldEJ5S2V5KHJlY29yZC5vcmlnaW4pCiAgICAgICAgcnNzU291cmNlPy5sZXQgeyBzIC0+CiAgICAgICAgICAgIHZhbCBydWxlQ29udGVudCA9IHMucnVsZUNvbnRlbnQKICAgICAgICAgICAgaWYgKHJ1bGVDb250ZW50LmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICAgICAgd2hlbiAodHlwZSkgewogICAgICAgICAgICAgICAgICAgIDEgLT4gYWN0aXZpdHkuc2hvd0RpYWxvZ0ZyYWdtZW50KFBob3RvRGlhbG9nKHJlY29yZC5yZWNvcmQpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgUnNzLmdldENvbnRlbnQoYWN0aXZpdHkubGlmZWN5Y2xlU2NvcGUsIHJlY29yZC50b1Jzc0FydGljbGUoKSwgcnVsZUNvbnRlbnQsIHMpCiAgICAgICAgICAgICAgICAgICAgLm9uU3VjY2VzcyhJTykgeyBib2R5IC0+CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCB1cmwgPSBOZXR3b3JrVXRpbHMuZ2V0QWJzb2x1dGVVUkwocmVjb3JkLnJlY29yZCwgYm9keSkKICAgICAgICAgICAgICAgICAgICAgICAgd2hlbiAodHlwZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgMSAtPiBhY3Rpdml0eS5zaG93RGlhbG9nRnJhZ21lbnQoUGhvdG9EaWFsb2codXJsKSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0ub25FcnJvciB7CiAgICAgICAgICAgICAgICAgICAgICAgIEFwcExvZy5wdXQoIuWKoOi9veS4uumTvuaOpeeahOato+aWh+Wksei0pSIsIGl0LCB0cnVlKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCn0=
+package io.legado.app.ui.rss.read
+
+import androidx.appcompat.app.AppCompatActivity
+import androidx.fragment.app.Fragment
+import androidx.lifecycle.lifecycleScope
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.SourceType
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.RssArticle
+import io.legado.app.data.entities.RssReadRecord
+import io.legado.app.data.entities.RssSource
+import io.legado.app.exception.ContentEmptyException
+import io.legado.app.model.rss.Rss
+import io.legado.app.ui.video.VideoPlayerActivity
+import io.legado.app.ui.widget.dialog.PhotoDialog
+import io.legado.app.utils.NetworkUtils
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.startActivity
+import kotlinx.coroutines.Dispatchers.IO
+
+object ReadRss {
+    /**
+     * 通过RSS历史记录点击阅读
+     */
+    fun readRss(activity: AppCompatActivity, record: RssReadRecord) {
+        val type = record.type
+        if (type == 0) {
+            ReadRssActivity.start(
+                activity,
+                record.origin,
+                record.title,
+                link = record.record,
+                sort = record.sort
+            )
+            return
+        }
+        if (type == 2) {
+            activity.startActivity<VideoPlayerActivity> {
+                putExtra("sourceKey", record.origin)
+                putExtra("sourceType", SourceType.rss)
+                putExtra("record", record.record)
+            }
+            return
+        }
+        readNoHtml(activity, record, type)
+    }
+
+    fun readRss(fragment: Fragment, rssArticle: RssArticle,rssSource: RssSource? = null) {
+        val rssReadRecord = rssArticle.toRecord()
+        appDb.rssReadRecordDao.insertRecord(rssReadRecord)
+        val type = rssArticle.type
+        if (type == 0) {
+            //web网页
+            ReadRssActivity.start(
+                fragment.requireContext(),
+                rssArticle.origin,
+                rssArticle.title,
+                link = rssArticle.link,
+                sort = rssArticle.sort
+            )
+            return
+        }
+        if (type == 2) {
+            //视频播放
+            fragment.startActivity<VideoPlayerActivity> {
+                putExtra("sourceKey", rssArticle.origin)
+                putExtra("sourceType", SourceType.rss)
+                putExtra("record", rssArticle.link)
+            }
+            return
+        }
+        readNoHtml(fragment, rssArticle, rssSource, type)
+    }
+
+    private fun readNoHtml(fragment: Fragment, rssArticle: RssArticle, rssSource: RssSource? = null, type: Int) {
+        val rssSource = rssSource ?: appDb.rssSourceDao.getByKey(rssArticle.origin)
+        rssSource?.let { s ->
+            val ruleContent = s.ruleContent
+            if (ruleContent.isNullOrBlank()) {
+                when (type) {
+                    1 -> fragment.showDialogFragment(PhotoDialog(rssArticle.link))
+                }
+            } else {
+                Rss.getContent(fragment.viewLifecycleOwner.lifecycleScope, rssArticle, ruleContent, s)
+                    .onSuccess(IO) { body ->
+                        if (body.isBlank()) {
+                            throw ContentEmptyException("正文为空")
+                        }
+                        val url = NetworkUtils.getAbsoluteURL(rssArticle.link, body)
+                        when (type) {
+                            1 -> fragment.showDialogFragment(PhotoDialog(url))
+                        }
+                    }.onError {
+                        AppLog.put("加载为链接的正文失败", it, true)
+                    }
+            }
+        }
+    }
+
+    private fun readNoHtml(activity: AppCompatActivity, record: RssReadRecord, type: Int) {
+        val rssSource = appDb.rssSourceDao.getByKey(record.origin)
+        rssSource?.let { s ->
+            val ruleContent = s.ruleContent
+            if (ruleContent.isNullOrBlank()) {
+                when (type) {
+                    1 -> activity.showDialogFragment(PhotoDialog(record.record))
+                }
+            } else {
+                Rss.getContent(activity.lifecycleScope, record.toRssArticle(), ruleContent, s)
+                    .onSuccess(IO) { body ->
+                        val url = NetworkUtils.getAbsoluteURL(record.record, body)
+                        when (type) {
+                            1 -> activity.showDialogFragment(PhotoDialog(url))
+                        }
+                    }.onError {
+                        AppLog.put("加载为链接的正文失败", it, true)
+                    }
+            }
+        }
+    }
+
+}

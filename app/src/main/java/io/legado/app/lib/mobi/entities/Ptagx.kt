@@ -1,1 +1,8 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIFB0YWd4KAogICAgdmFsIHRhZzogSW50LAogICAgdmFsIHRhZ1ZhbHVlQ291bnQ6IEludCwKICAgIHZhbCB2YWx1ZUNvdW50OiBJbnQ/LAogICAgdmFsIHZhbHVlQnl0ZXM6IEludD8KKQo=
+package io.legado.app.lib.mobi.entities
+
+data class Ptagx(
+    val tag: Int,
+    val tagValueCount: Int,
+    val valueCount: Int?,
+    val valueBytes: Int?
+)

@@ -1,1 +1,290 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5kaWFsb2cKCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5jb250ZW50Lk11dGFibGVDb250ZXh0V3JhcHBlcgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5vcy5IYW5kbGVyCmltcG9ydCBhbmRyb2lkLm9zLkxvb3BlcgppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZC53ZWJraXQuV2ViU2V0dGluZ3MKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXcKaW1wb3J0IGFuZHJvaWQud2Via2l0LldlYlZpZXdDbGllbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAud2ViVmlldy5Qb29sZWRXZWJWaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAud2ViVmlldy5XZWJKc0V4dGVuc2lvbnMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkucnNzLnJlYWQuVmlzaWJsZVdlYlZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2V0RGFya2VuaW5nQWxsb3dlZAppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLnV0aWwuQXJyYXlEZXF1ZQppbXBvcnQga290bGluLnJhbmRvbS5SYW5kb20KCmNsYXNzIENvbW1lbnRXZWJWaWV3U2Vzc2lvbiB7CgogICAgcHJpdmF0ZSB2YWwgbWFpbkhhbmRsZXIgPSBIYW5kbGVyKExvb3Blci5nZXRNYWluTG9vcGVyKCkpCiAgICBwcml2YXRlIHZhbCBhbGxXZWJWaWV3cyA9IG11dGFibGVMaXN0T2Y8UG9vbGVkV2ViVmlldz4oKQogICAgcHJpdmF0ZSB2YWwgaWRsZVBvb2wgPSBBcnJheURlcXVlPFBvb2xlZFdlYlZpZXc+KCkKICAgIHByaXZhdGUgdmFsIHJlc2V0dGluZ0lkcyA9IG11dGFibGVTZXRPZjxTdHJpbmc+KCkKICAgIHByaXZhdGUgdmFsIHJlc2V0VG9rZW5zID0gbXV0YWJsZU1hcE9mPFN0cmluZywgSW50PigpCiAgICBwcml2YXRlIHZhciBkZXN0cm95ZWQgPSBmYWxzZQoKICAgIHZhbCBpc1ByZXBhcmVkOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSAhZGVzdHJveWVkICYmIGFsbFdlYlZpZXdzLmFueSB7ICFpdC5pc0luVXNlIH0KCiAgICBmdW4gcHJlcGFyZShjb250ZXh0OiBDb250ZXh0KSB7CiAgICAgICAgcnVuT25NYWluIHsKICAgICAgICAgICAgcHJlcGFyZU9uTWFpbihjb250ZXh0LmFwcGxpY2F0aW9uQ29udGV4dCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGFjcXVpcmUoY29udGV4dDogQ29udGV4dCk6IFBvb2xlZFdlYlZpZXcgewogICAgICAgIGNoZWNrKExvb3Blci5teUxvb3BlcigpID09IExvb3Blci5nZXRNYWluTG9vcGVyKCkpIHsKICAgICAgICAgICAgIkNvbW1lbnRXZWJWaWV3U2Vzc2lvbi5hY3F1aXJlIG11c3QgcnVuIG9uIG1haW4gdGhyZWFkIgogICAgICAgIH0KICAgICAgICBpZiAoZGVzdHJveWVkKSB7CiAgICAgICAgICAgIGNsZWFyU3RhdGVPbk1haW4oKQogICAgICAgICAgICBkZXN0cm95ZWQgPSBmYWxzZQogICAgICAgIH0KICAgICAgICB2YWwgcG9vbGVkID0gcG9sbElkbGUoKQogICAgICAgICAgICA/OiBhbGxXZWJWaWV3cy5maXJzdE9yTnVsbCB7ICFpdC5pc0luVXNlICYmIGl0LmlkICFpbiByZXNldHRpbmdJZHMgfQogICAgICAgICAgICA/OiBpZiAoYWxsV2ViVmlld3Muc2l6ZSA8IE1BWF9XRUJfVklFV19DT1VOVCkgewogICAgICAgICAgICAgICAgY3JlYXRlTmV3V2ViVmlldygpLmFsc28oYWxsV2ViVmlld3M6OmFkZCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGFsbFdlYlZpZXdzCiAgICAgICAgICAgICAgICAgICAgLmZpbHRlciB7ICFpdC5pc0luVXNlIH0KICAgICAgICAgICAgICAgICAgICAubWluQnlPck51bGwgeyBpdC5sYXN0VXNlVGltZSB9CiAgICAgICAgICAgICAgICAgICAgPzogZXJyb3IoIk5vIGlkbGUgY29tbWVudCBXZWJWaWV3IikKICAgICAgICAgICAgfQogICAgICAgIGludmFsaWRhdGVSZXNldChwb29sZWQpCiAgICAgICAgaWRsZVBvb2wucmVtb3ZlKHBvb2xlZCkKICAgICAgICByZXNldHRpbmdJZHMucmVtb3ZlKHBvb2xlZC5pZCkKICAgICAgICBwb29sZWQudXBDb250ZXh0KGNvbnRleHQpCiAgICAgICAgcG9vbGVkLmlzSW5Vc2UgPSB0cnVlCiAgICAgICAgcG9vbGVkLnJlYWxXZWJWaWV3LnJ1biB7CiAgICAgICAgICAgIGFuaW1hdGUoKS5jYW5jZWwoKQogICAgICAgICAgICBjbGVhckFuaW1hdGlvbigpCiAgICAgICAgICAgIHNldHRpbmdzLnNldERhcmtlbmluZ0FsbG93ZWQoQXBwQ29uZmlnLmlzTmlnaHRUaGVtZSkKICAgICAgICAgICAgc2V0QmFja2dyb3VuZENvbG9yKENvbG9yLlRSQU5TUEFSRU5UKQogICAgICAgICAgICBhbHBoYSA9IDFmCiAgICAgICAgICAgIHZpc2liaWxpdHkgPSBXZWJWaWV3LlZJU0lCTEUKICAgICAgICAgICAgdHJhbnNsYXRpb25ZID0gMGYKICAgICAgICAgICAgcmVzdW1lVGltZXJzKCkKICAgICAgICAgICAgb25SZXN1bWUoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gcG9vbGVkCiAgICB9CgogICAgZnVuIGRldGFjaEZvclJldXNlKHBvb2xlZDogUG9vbGVkV2ViVmlldykgewogICAgICAgIHJ1bk9uTWFpbiB7CiAgICAgICAgICAgIGlmICghYWxsV2ViVmlld3MuY29udGFpbnMocG9vbGVkKSkgewogICAgICAgICAgICAgICAgZGVzdHJveVBvb2xlZChwb29sZWQpCiAgICAgICAgICAgICAgICByZXR1cm5AcnVuT25NYWluCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmVzZXRGb3JSZXVzZU9uTWFpbihwb29sZWQpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biByZWxlYXNlQWZ0ZXJEZWxheShkZWxheU1pbGxpczogTG9uZyA9IDBMKSB7CiAgICAgICAgZGVzdHJveSgpCiAgICB9CgogICAgZnVuIGRlc3Ryb3koKSB7CiAgICAgICAgcnVuT25NYWluIHsKICAgICAgICAgICAgZGVzdHJveU9uTWFpbigpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biB0cmltTWVtb3J5KGxldmVsOiBJbnQpIHsKICAgICAgICBpZiAobGV2ZWwgPCBhbmRyb2lkLmNvbnRlbnQuQ29tcG9uZW50Q2FsbGJhY2tzMi5UUklNX01FTU9SWV9SVU5OSU5HX0xPVykgcmV0dXJuCiAgICAgICAgcnVuT25NYWluIHsKICAgICAgICAgICAgdHJpbUlkbGVPbk1haW4oKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBwcmVwYXJlT25NYWluKGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICBpZiAoZGVzdHJveWVkKSB7CiAgICAgICAgICAgIGNsZWFyU3RhdGVPbk1haW4oKQogICAgICAgICAgICBkZXN0cm95ZWQgPSBmYWxzZQogICAgICAgIH0KICAgICAgICBpZiAoaWRsZVBvb2wuaXNOb3RFbXB0eSgpIHx8IGFsbFdlYlZpZXdzLnNpemUgPj0gTUFYX1dFQl9WSUVXX0NPVU5UKSByZXR1cm4KICAgICAgICBjcmVhdGVOZXdXZWJWaWV3KCkuYWxzbyB7IHBvb2xlZCAtPgogICAgICAgICAgICBwb29sZWQudXBDb250ZXh0KGNvbnRleHQpCiAgICAgICAgICAgIHBvb2xlZC5pc0luVXNlID0gZmFsc2UKICAgICAgICAgICAgcG9vbGVkLmxhc3RVc2VUaW1lID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCkKICAgICAgICAgICAgcG9vbGVkLnJlYWxXZWJWaWV3LnJ1biB7CiAgICAgICAgICAgICAgICBzZXRCYWNrZ3JvdW5kQ29sb3IoQ29sb3IuVFJBTlNQQVJFTlQpCiAgICAgICAgICAgICAgICB2aXNpYmlsaXR5ID0gV2ViVmlldy5JTlZJU0lCTEUKICAgICAgICAgICAgICAgIGFscGhhID0gMGYKICAgICAgICAgICAgICAgIG9uUGF1c2UoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFsbFdlYlZpZXdzLmFkZChwb29sZWQpCiAgICAgICAgICAgIG9mZmVySWRsZShwb29sZWQpCiAgICAgICAgfQogICAgfQoKICAgIEBTdXBwcmVzc0xpbnQoIlNldEphdmFTY3JpcHRFbmFibGVkIikKICAgIHByaXZhdGUgZnVuIGNyZWF0ZU5ld1dlYlZpZXcoKTogUG9vbGVkV2ViVmlldyB7CiAgICAgICAgdmFsIHdlYlZpZXcgPSBWaXNpYmxlV2ViVmlldyhNdXRhYmxlQ29udGV4dFdyYXBwZXIoYXBwQ3R4KSkKICAgICAgICB3ZWJWaWV3LmxheW91dFBhcmFtcyA9IFZpZXdHcm91cC5MYXlvdXRQYXJhbXMoCiAgICAgICAgICAgIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuTUFUQ0hfUEFSRU5ULAogICAgICAgICAgICBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVAogICAgICAgICkKICAgICAgICB3ZWJWaWV3LnNldHRpbmdzLmFwcGx5IHsKICAgICAgICAgICAgamF2YVNjcmlwdEVuYWJsZWQgPSB0cnVlCiAgICAgICAgICAgIG1peGVkQ29udGVudE1vZGUgPSBXZWJTZXR0aW5ncy5NSVhFRF9DT05URU5UX0FMV0FZU19BTExPVwogICAgICAgICAgICBkb21TdG9yYWdlRW5hYmxlZCA9IHRydWUKICAgICAgICAgICAgbWVkaWFQbGF5YmFja1JlcXVpcmVzVXNlckdlc3R1cmUgPSBmYWxzZQogICAgICAgICAgICBhbGxvd0NvbnRlbnRBY2Nlc3MgPSB0cnVlCiAgICAgICAgICAgIGJ1aWx0SW5ab29tQ29udHJvbHMgPSB0cnVlCiAgICAgICAgICAgIGRpc3BsYXlab29tQ29udHJvbHMgPSBmYWxzZQogICAgICAgICAgICB0ZXh0Wm9vbSA9IDEwMAogICAgICAgIH0KICAgICAgICB3ZWJWaWV3LnNldEJhY2tncm91bmRDb2xvcihDb2xvci5UUkFOU1BBUkVOVCkKICAgICAgICByZXR1cm4gUG9vbGVkV2ViVmlldyh3ZWJWaWV3LCBnZW5lcmF0ZUlkKCkpCiAgICB9CgogICAgQFN1cHByZXNzTGludCgiU2V0SmF2YVNjcmlwdEVuYWJsZWQiKQogICAgcHJpdmF0ZSBmdW4gcmVzZXRGb3JSZXVzZU9uTWFpbihwb29sZWQ6IFBvb2xlZFdlYlZpZXcpIHsKICAgICAgICB2YWwgd2ViVmlldyA9IHBvb2xlZC5yZWFsV2ViVmlldwogICAgICAgICh3ZWJWaWV3LnBhcmVudCBhcz8gVmlld0dyb3VwKT8ucmVtb3ZlVmlldyh3ZWJWaWV3KQogICAgICAgIGlkbGVQb29sLnJlbW92ZShwb29sZWQpCiAgICAgICAgcG9vbGVkLmlzSW5Vc2UgPSBmYWxzZQogICAgICAgIHBvb2xlZC5sYXN0VXNlVGltZSA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgcG9vbGVkLnVwQ29udGV4dChhcHBDdHgpCiAgICAgICAgdmFsIHJlc2V0VG9rZW4gPSBuZXh0UmVzZXRUb2tlbihwb29sZWQpCiAgICAgICAgcmVzZXR0aW5nSWRzLmFkZChwb29sZWQuaWQpCiAgICAgICAgd2ViVmlldy5ydW4gewogICAgICAgICAgICBhbmltYXRlKCkuY2FuY2VsKCkKICAgICAgICAgICAgY2xlYXJBbmltYXRpb24oKQogICAgICAgICAgICBzdG9wTG9hZGluZygpCiAgICAgICAgICAgIGNsZWFyRm9jdXMoKQogICAgICAgICAgICBzZXRPbkxvbmdDbGlja0xpc3RlbmVyKG51bGwpCiAgICAgICAgICAgIHNldE9uVG91Y2hMaXN0ZW5lcihudWxsKQogICAgICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTSkgewogICAgICAgICAgICAgICAgc2V0T25TY3JvbGxDaGFuZ2VMaXN0ZW5lcihudWxsKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHNldERvd25sb2FkTGlzdGVuZXIobnVsbCkKICAgICAgICAgICAgb3V0bGluZVByb3ZpZGVyID0gbnVsbAogICAgICAgICAgICBjbGlwVG9PdXRsaW5lID0gZmFsc2UKICAgICAgICAgICAgd2ViQ2hyb21lQ2xpZW50ID0gbnVsbAogICAgICAgICAgICByZW1vdmVKYXZhc2NyaXB0SW50ZXJmYWNlKFdlYkpzRXh0ZW5zaW9ucy5uYW1lQmFzaWMpCiAgICAgICAgICAgIHJlbW92ZUphdmFzY3JpcHRJbnRlcmZhY2UoV2ViSnNFeHRlbnNpb25zLm5hbWVKYXZhKQogICAgICAgICAgICByZW1vdmVKYXZhc2NyaXB0SW50ZXJmYWNlKFdlYkpzRXh0ZW5zaW9ucy5uYW1lU291cmNlKQogICAgICAgICAgICByZW1vdmVKYXZhc2NyaXB0SW50ZXJmYWNlKFdlYkpzRXh0ZW5zaW9ucy5uYW1lQ2FjaGUpCiAgICAgICAgICAgIHNldHRpbmdzLmFwcGx5IHsKICAgICAgICAgICAgICAgIGJsb2NrTmV0d29ya0ltYWdlID0gZmFsc2UKICAgICAgICAgICAgICAgIGNhY2hlTW9kZSA9IFdlYlNldHRpbmdzLkxPQURfREVGQVVMVAogICAgICAgICAgICAgICAgdXNlV2lkZVZpZXdQb3J0ID0gZmFsc2UKICAgICAgICAgICAgICAgIGxvYWRXaXRoT3ZlcnZpZXdNb2RlID0gZmFsc2UKICAgICAgICAgICAgICAgIHRleHRab29tID0gMTAwCiAgICAgICAgICAgIH0KICAgICAgICAgICAgd2ViVmlld0NsaWVudCA9IG9iamVjdCA6IFdlYlZpZXdDbGllbnQoKSB7CiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gb25QYWdlRmluaXNoZWQodmlldzogV2ViVmlldz8sIHVybDogU3RyaW5nPykgewogICAgICAgICAgICAgICAgICAgIGlmICh1cmwgIT0gQkxBTktfSFRNTCB8fCByZXNldFRva2Vuc1twb29sZWQuaWRdICE9IHJlc2V0VG9rZW4gfHwgcG9vbGVkLmlzSW5Vc2UpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHZpZXc/LnNldHRpbmdzPy5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGphdmFTY3JpcHRFbmFibGVkID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgamF2YVNjcmlwdEVuYWJsZWQgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgIGJsb2NrTmV0d29ya0ltYWdlID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgY2FjaGVNb2RlID0gV2ViU2V0dGluZ3MuTE9BRF9ERUZBVUxUCiAgICAgICAgICAgICAgICAgICAgICAgIHVzZVdpZGVWaWV3UG9ydCA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgIGxvYWRXaXRoT3ZlcnZpZXdNb2RlID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgdGV4dFpvb20gPSAxMDAKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgdmlldz8ub25QYXVzZSgpCiAgICAgICAgICAgICAgICAgICAgcmVzZXR0aW5nSWRzLnJlbW92ZShwb29sZWQuaWQpCiAgICAgICAgICAgICAgICAgICAgb2ZmZXJJZGxlKHBvb2xlZCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBsb2FkVXJsKEJMQU5LX0hUTUwpCiAgICAgICAgICAgIGNsZWFySGlzdG9yeSgpCiAgICAgICAgICAgIGFscGhhID0gMWYKICAgICAgICAgICAgdmlzaWJpbGl0eSA9IFdlYlZpZXcuVklTSUJMRQogICAgICAgICAgICB0cmFuc2xhdGlvblkgPSAwZgogICAgICAgICAgICBvblBhdXNlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVzdHJveU9uTWFpbigpIHsKICAgICAgICBkZXN0cm95ZWQgPSB0cnVlCiAgICAgICAgbWFpbkhhbmRsZXIucmVtb3ZlQ2FsbGJhY2tzQW5kTWVzc2FnZXMobnVsbCkKICAgICAgICBhbGxXZWJWaWV3cy50b0xpc3QoKS5mb3JFYWNoKDo6ZGVzdHJveVBvb2xlZCkKICAgICAgICBjbGVhclN0YXRlT25NYWluKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biB0cmltSWRsZU9uTWFpbigpIHsKICAgICAgICBhbGxXZWJWaWV3cy5maWx0ZXIgeyAhaXQuaXNJblVzZSB9LnRvTGlzdCgpLmZvckVhY2goOjpkZXN0cm95UG9vbGVkKQogICAgICAgIGlmIChhbGxXZWJWaWV3cy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgZGVzdHJveWVkID0gdHJ1ZQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZXN0cm95UG9vbGVkKHBvb2xlZDogUG9vbGVkV2ViVmlldykgewogICAgICAgIGlkbGVQb29sLnJlbW92ZShwb29sZWQpCiAgICAgICAgcmVzZXR0aW5nSWRzLnJlbW92ZShwb29sZWQuaWQpCiAgICAgICAgcmVzZXRUb2tlbnMucmVtb3ZlKHBvb2xlZC5pZCkKICAgICAgICBhbGxXZWJWaWV3cy5yZW1vdmUocG9vbGVkKQogICAgICAgIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCB3ZWJWaWV3ID0gcG9vbGVkLnJlYWxXZWJWaWV3CiAgICAgICAgICAgICh3ZWJWaWV3LnBhcmVudCBhcz8gVmlld0dyb3VwKT8ucmVtb3ZlVmlldyh3ZWJWaWV3KQogICAgICAgICAgICB3ZWJWaWV3LnN0b3BMb2FkaW5nKCkKICAgICAgICAgICAgd2ViVmlldy5jbGVhckhpc3RvcnkoKQogICAgICAgICAgICB3ZWJWaWV3LmNsZWFyQ2FjaGUoZmFsc2UpCiAgICAgICAgICAgIHdlYlZpZXcucmVtb3ZlQWxsVmlld3MoKQogICAgICAgICAgICB3ZWJWaWV3LmRlc3Ryb3koKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBjbGVhclN0YXRlT25NYWluKCkgewogICAgICAgIGlkbGVQb29sLmNsZWFyKCkKICAgICAgICByZXNldHRpbmdJZHMuY2xlYXIoKQogICAgICAgIHJlc2V0VG9rZW5zLmNsZWFyKCkKICAgICAgICBhbGxXZWJWaWV3cy5jbGVhcigpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcG9sbElkbGUoKTogUG9vbGVkV2ViVmlldz8gewogICAgICAgIHdoaWxlIChpZGxlUG9vbC5pc05vdEVtcHR5KCkpIHsKICAgICAgICAgICAgdmFsIHBvb2xlZCA9IGlkbGVQb29sLnBvbGxMYXN0KCkKICAgICAgICAgICAgaWYgKHBvb2xlZCAhPSBudWxsICYmICFwb29sZWQuaXNJblVzZSAmJiBwb29sZWQuaWQgIWluIHJlc2V0dGluZ0lkcyAmJiBhbGxXZWJWaWV3cy5jb250YWlucyhwb29sZWQpKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gcG9vbGVkCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBwcml2YXRlIGZ1biBvZmZlcklkbGUocG9vbGVkOiBQb29sZWRXZWJWaWV3KSB7CiAgICAgICAgaWYgKGRlc3Ryb3llZCB8fCBwb29sZWQuaXNJblVzZSB8fCBwb29sZWQuaWQgaW4gcmVzZXR0aW5nSWRzIHx8ICFhbGxXZWJWaWV3cy5jb250YWlucyhwb29sZWQpKSByZXR1cm4KICAgICAgICBpZGxlUG9vbC5yZW1vdmUocG9vbGVkKQogICAgICAgIGlkbGVQb29sLm9mZmVyTGFzdChwb29sZWQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbmV4dFJlc2V0VG9rZW4ocG9vbGVkOiBQb29sZWRXZWJWaWV3KTogSW50IHsKICAgICAgICB2YWwgdG9rZW4gPSAocmVzZXRUb2tlbnNbcG9vbGVkLmlkXSA/OiAwKSArIDEKICAgICAgICByZXNldFRva2Vuc1twb29sZWQuaWRdID0gdG9rZW4KICAgICAgICByZXR1cm4gdG9rZW4KICAgIH0KCiAgICBwcml2YXRlIGZ1biBpbnZhbGlkYXRlUmVzZXQocG9vbGVkOiBQb29sZWRXZWJWaWV3KSB7CiAgICAgICAgcmVzZXRUb2tlbnNbcG9vbGVkLmlkXSA9IChyZXNldFRva2Vuc1twb29sZWQuaWRdID86IDApICsgMQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJ1bk9uTWFpbihibG9jazogKCkgLT4gVW5pdCkgewogICAgICAgIGlmIChMb29wZXIubXlMb29wZXIoKSA9PSBMb29wZXIuZ2V0TWFpbkxvb3BlcigpKSB7CiAgICAgICAgICAgIGJsb2NrKCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBtYWluSGFuZGxlci5wb3N0KGJsb2NrKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBnZW5lcmF0ZUlkKCk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuICJjb21tZW50X3dlYl8ke1N5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpfV8ke1JhbmRvbS5uZXh0TG9uZygpfSIKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICB2YWwgc2hhcmVkOiBDb21tZW50V2ViVmlld1Nlc3Npb24gYnkgbGF6eSB7IENvbW1lbnRXZWJWaWV3U2Vzc2lvbigpIH0KICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfV0VCX1ZJRVdfQ09VTlQgPSAyCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQkxBTktfSFRNTCA9ICJhYm91dDpibGFuayIKICAgIH0KfQ==
+package io.legado.app.ui.widget.dialog
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.content.MutableContextWrapper
+import android.graphics.Color
+import android.os.Build
+import android.os.Handler
+import android.os.Looper
+import android.view.ViewGroup
+import android.webkit.WebSettings
+import android.webkit.WebView
+import android.webkit.WebViewClient
+import io.legado.app.help.config.AppConfig
+import io.legado.app.help.webView.PooledWebView
+import io.legado.app.help.webView.WebJsExtensions
+import io.legado.app.ui.rss.read.VisibleWebView
+import io.legado.app.utils.setDarkeningAllowed
+import splitties.init.appCtx
+import java.util.ArrayDeque
+import kotlin.random.Random
+
+class CommentWebViewSession {
+
+    private val mainHandler = Handler(Looper.getMainLooper())
+    private val allWebViews = mutableListOf<PooledWebView>()
+    private val idlePool = ArrayDeque<PooledWebView>()
+    private val resettingIds = mutableSetOf<String>()
+    private val resetTokens = mutableMapOf<String, Int>()
+    private var destroyed = false
+
+    val isPrepared: Boolean
+        get() = !destroyed && allWebViews.any { !it.isInUse }
+
+    fun prepare(context: Context) {
+        runOnMain {
+            prepareOnMain(context.applicationContext)
+        }
+    }
+
+    fun acquire(context: Context): PooledWebView {
+        check(Looper.myLooper() == Looper.getMainLooper()) {
+            "CommentWebViewSession.acquire must run on main thread"
+        }
+        if (destroyed) {
+            clearStateOnMain()
+            destroyed = false
+        }
+        val pooled = pollIdle()
+            ?: allWebViews.firstOrNull { !it.isInUse && it.id !in resettingIds }
+            ?: if (allWebViews.size < MAX_WEB_VIEW_COUNT) {
+                createNewWebView().also(allWebViews::add)
+            } else {
+                allWebViews
+                    .filter { !it.isInUse }
+                    .minByOrNull { it.lastUseTime }
+                    ?: error("No idle comment WebView")
+            }
+        invalidateReset(pooled)
+        idlePool.remove(pooled)
+        resettingIds.remove(pooled.id)
+        pooled.upContext(context)
+        pooled.isInUse = true
+        pooled.realWebView.run {
+            animate().cancel()
+            clearAnimation()
+            settings.setDarkeningAllowed(AppConfig.isNightTheme)
+            setBackgroundColor(Color.TRANSPARENT)
+            alpha = 1f
+            visibility = WebView.VISIBLE
+            translationY = 0f
+            resumeTimers()
+            onResume()
+        }
+        return pooled
+    }
+
+    fun detachForReuse(pooled: PooledWebView) {
+        runOnMain {
+            if (!allWebViews.contains(pooled)) {
+                destroyPooled(pooled)
+                return@runOnMain
+            }
+            resetForReuseOnMain(pooled)
+        }
+    }
+
+    fun releaseAfterDelay(delayMillis: Long = 0L) {
+        destroy()
+    }
+
+    fun destroy() {
+        runOnMain {
+            destroyOnMain()
+        }
+    }
+
+    fun trimMemory(level: Int) {
+        if (level < android.content.ComponentCallbacks2.TRIM_MEMORY_RUNNING_LOW) return
+        runOnMain {
+            trimIdleOnMain()
+        }
+    }
+
+    private fun prepareOnMain(context: Context) {
+        if (destroyed) {
+            clearStateOnMain()
+            destroyed = false
+        }
+        if (idlePool.isNotEmpty() || allWebViews.size >= MAX_WEB_VIEW_COUNT) return
+        createNewWebView().also { pooled ->
+            pooled.upContext(context)
+            pooled.isInUse = false
+            pooled.lastUseTime = System.currentTimeMillis()
+            pooled.realWebView.run {
+                setBackgroundColor(Color.TRANSPARENT)
+                visibility = WebView.INVISIBLE
+                alpha = 0f
+                onPause()
+            }
+            allWebViews.add(pooled)
+            offerIdle(pooled)
+        }
+    }
+
+    @SuppressLint("SetJavaScriptEnabled")
+    private fun createNewWebView(): PooledWebView {
+        val webView = VisibleWebView(MutableContextWrapper(appCtx))
+        webView.layoutParams = ViewGroup.LayoutParams(
+            ViewGroup.LayoutParams.MATCH_PARENT,
+            ViewGroup.LayoutParams.MATCH_PARENT
+        )
+        webView.settings.apply {
+            javaScriptEnabled = true
+            mixedContentMode = WebSettings.MIXED_CONTENT_ALWAYS_ALLOW
+            domStorageEnabled = true
+            mediaPlaybackRequiresUserGesture = false
+            allowContentAccess = true
+            builtInZoomControls = true
+            displayZoomControls = false
+            textZoom = 100
+        }
+        webView.setBackgroundColor(Color.TRANSPARENT)
+        return PooledWebView(webView, generateId())
+    }
+
+    @SuppressLint("SetJavaScriptEnabled")
+    private fun resetForReuseOnMain(pooled: PooledWebView) {
+        val webView = pooled.realWebView
+        (webView.parent as? ViewGroup)?.removeView(webView)
+        idlePool.remove(pooled)
+        pooled.isInUse = false
+        pooled.lastUseTime = System.currentTimeMillis()
+        pooled.upContext(appCtx)
+        val resetToken = nextResetToken(pooled)
+        resettingIds.add(pooled.id)
+        webView.run {
+            animate().cancel()
+            clearAnimation()
+            stopLoading()
+            clearFocus()
+            setOnLongClickListener(null)
+            setOnTouchListener(null)
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+                setOnScrollChangeListener(null)
+            }
+            setDownloadListener(null)
+            outlineProvider = null
+            clipToOutline = false
+            webChromeClient = null
+            removeJavascriptInterface(WebJsExtensions.nameBasic)
+            removeJavascriptInterface(WebJsExtensions.nameJava)
+            removeJavascriptInterface(WebJsExtensions.nameSource)
+            removeJavascriptInterface(WebJsExtensions.nameCache)
+            settings.apply {
+                blockNetworkImage = false
+                cacheMode = WebSettings.LOAD_DEFAULT
+                useWideViewPort = false
+                loadWithOverviewMode = false
+                textZoom = 100
+            }
+            webViewClient = object : WebViewClient() {
+                override fun onPageFinished(view: WebView?, url: String?) {
+                    if (url != BLANK_HTML || resetTokens[pooled.id] != resetToken || pooled.isInUse) {
+                        return
+                    }
+                    view?.settings?.apply {
+                        javaScriptEnabled = false
+                        javaScriptEnabled = true
+                        blockNetworkImage = false
+                        cacheMode = WebSettings.LOAD_DEFAULT
+                        useWideViewPort = false
+                        loadWithOverviewMode = false
+                        textZoom = 100
+                    }
+                    view?.onPause()
+                    resettingIds.remove(pooled.id)
+                    offerIdle(pooled)
+                }
+            }
+            loadUrl(BLANK_HTML)
+            clearHistory()
+            alpha = 1f
+            visibility = WebView.VISIBLE
+            translationY = 0f
+            onPause()
+        }
+    }
+
+    private fun destroyOnMain() {
+        destroyed = true
+        mainHandler.removeCallbacksAndMessages(null)
+        allWebViews.toList().forEach(::destroyPooled)
+        clearStateOnMain()
+    }
+
+    private fun trimIdleOnMain() {
+        allWebViews.filter { !it.isInUse }.toList().forEach(::destroyPooled)
+        if (allWebViews.isEmpty()) {
+            destroyed = true
+        }
+    }
+
+    private fun destroyPooled(pooled: PooledWebView) {
+        idlePool.remove(pooled)
+        resettingIds.remove(pooled.id)
+        resetTokens.remove(pooled.id)
+        allWebViews.remove(pooled)
+        kotlin.runCatching {
+            val webView = pooled.realWebView
+            (webView.parent as? ViewGroup)?.removeView(webView)
+            webView.stopLoading()
+            webView.clearHistory()
+            webView.clearCache(false)
+            webView.removeAllViews()
+            webView.destroy()
+        }
+    }
+
+    private fun clearStateOnMain() {
+        idlePool.clear()
+        resettingIds.clear()
+        resetTokens.clear()
+        allWebViews.clear()
+    }
+
+    private fun pollIdle(): PooledWebView? {
+        while (idlePool.isNotEmpty()) {
+            val pooled = idlePool.pollLast()
+            if (pooled != null && !pooled.isInUse && pooled.id !in resettingIds && allWebViews.contains(pooled)) {
+                return pooled
+            }
+        }
+        return null
+    }
+
+    private fun offerIdle(pooled: PooledWebView) {
+        if (destroyed || pooled.isInUse || pooled.id in resettingIds || !allWebViews.contains(pooled)) return
+        idlePool.remove(pooled)
+        idlePool.offerLast(pooled)
+    }
+
+    private fun nextResetToken(pooled: PooledWebView): Int {
+        val token = (resetTokens[pooled.id] ?: 0) + 1
+        resetTokens[pooled.id] = token
+        return token
+    }
+
+    private fun invalidateReset(pooled: PooledWebView) {
+        resetTokens[pooled.id] = (resetTokens[pooled.id] ?: 0) + 1
+    }
+
+    private fun runOnMain(block: () -> Unit) {
+        if (Looper.myLooper() == Looper.getMainLooper()) {
+            block()
+        } else {
+            mainHandler.post(block)
+        }
+    }
+
+    private fun generateId(): String {
+        return "comment_web_${System.currentTimeMillis()}_${Random.nextLong()}"
+    }
+
+    companion object {
+        val shared: CommentWebViewSession by lazy { CommentWebViewSession() }
+        private const val MAX_WEB_VIEW_COUNT = 2
+        private const val BLANK_HTML = "about:blank"
+    }
+}

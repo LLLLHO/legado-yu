@@ -1,1 +1,61 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5Db2xvcgppbXBvcnQgamF2YS51dGlsLioKCkBTdXBwcmVzcygidW51c2VkIikKY2xhc3MgUmFuZG9tQ29sb3IoYWxwaGE6IEludCwgbG93ZXI6IEludCwgdXBwZXI6IEludCkgewoKICAgIGNvbnN0cnVjdG9yKCkgOiB0aGlzKDI1NSwgODAsIDIwMCkKCiAgICBwcml2YXRlIHZhciBhbHBoYTogSW50ID0gMAogICAgcHJpdmF0ZSB2YXIgbG93ZXI6IEludCA9IDAKICAgIHByaXZhdGUgdmFyIHVwcGVyOiBJbnQgPSAwCgogICAgaW5pdCB7CiAgICAgICAgcmVxdWlyZSh1cHBlciA+IGxvd2VyKSB7ICJtdXN0IGJlIGxvd2VyIDwgdXBwZXIiIH0KICAgICAgICBzZXRBbHBoYShhbHBoYSkKICAgICAgICBzZXRMb3dlcihsb3dlcikKICAgICAgICBzZXRVcHBlcih1cHBlcikKICAgIH0KCiAgICAvL+maj+acuuaVsOaYr+WJjemXrSAg5ZCO5byACiAgICBmdW4gYnVpbGQoKTogSW50IHsKICAgICAgICB2YWwgcmVkID0gZ2V0TG93ZXIoKSArIFJhbmRvbSgpLm5leHRJbnQoZ2V0VXBwZXIoKSAtIGdldExvd2VyKCkgKyAxKQogICAgICAgIHZhbCBncmVlbiA9IGdldExvd2VyKCkgKyBSYW5kb20oKS5uZXh0SW50KGdldFVwcGVyKCkgLSBnZXRMb3dlcigpICsgMSkKICAgICAgICB2YWwgYmx1ZSA9IGdldExvd2VyKCkgKyBSYW5kb20oKS5uZXh0SW50KGdldFVwcGVyKCkgLSBnZXRMb3dlcigpICsgMSkKICAgICAgICByZXR1cm4gQ29sb3IuYXJnYihnZXRBbHBoYSgpLCByZWQsIGdyZWVuLCBibHVlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldEFscGhhKCk6IEludCB7CiAgICAgICAgcmV0dXJuIGFscGhhCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2V0QWxwaGEoYWxwaGE6IEludCkgewogICAgICAgIHZhciBhbHBoYTEgPSBhbHBoYQogICAgICAgIGlmIChhbHBoYTEgPiAyNTUpIGFscGhhMSA9IDI1NQogICAgICAgIGlmIChhbHBoYTEgPCAwKSBhbHBoYTEgPSAwCiAgICAgICAgdGhpcy5hbHBoYSA9IGFscGhhMQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldExvd2VyKCk6IEludCB7CiAgICAgICAgcmV0dXJuIGxvd2VyCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2V0TG93ZXIobG93ZXI6IEludCkgewogICAgICAgIHZhciBsb3dlcjEgPSBsb3dlcgogICAgICAgIGlmIChsb3dlcjEgPCAwKSBsb3dlcjEgPSAwCiAgICAgICAgdGhpcy5sb3dlciA9IGxvd2VyMQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldFVwcGVyKCk6IEludCB7CiAgICAgICAgcmV0dXJuIHVwcGVyCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2V0VXBwZXIodXBwZXI6IEludCkgewogICAgICAgIHZhciB1cHBlcjEgPSB1cHBlcgogICAgICAgIGlmICh1cHBlcjEgPiAyNTUpIHVwcGVyMSA9IDI1NQogICAgICAgIHRoaXMudXBwZXIgPSB1cHBlcjEKICAgIH0KCn0=
+package io.legado.app.utils
+
+import android.graphics.Color
+import java.util.*
+
+@Suppress("unused")
+class RandomColor(alpha: Int, lower: Int, upper: Int) {
+
+    constructor() : this(255, 80, 200)
+
+    private var alpha: Int = 0
+    private var lower: Int = 0
+    private var upper: Int = 0
+
+    init {
+        require(upper > lower) { "must be lower < upper" }
+        setAlpha(alpha)
+        setLower(lower)
+        setUpper(upper)
+    }
+
+    //随机数是前闭  后开
+    fun build(): Int {
+        val red = getLower() + Random().nextInt(getUpper() - getLower() + 1)
+        val green = getLower() + Random().nextInt(getUpper() - getLower() + 1)
+        val blue = getLower() + Random().nextInt(getUpper() - getLower() + 1)
+        return Color.argb(getAlpha(), red, green, blue)
+    }
+
+    private fun getAlpha(): Int {
+        return alpha
+    }
+
+    private fun setAlpha(alpha: Int) {
+        var alpha1 = alpha
+        if (alpha1 > 255) alpha1 = 255
+        if (alpha1 < 0) alpha1 = 0
+        this.alpha = alpha1
+    }
+
+    private fun getLower(): Int {
+        return lower
+    }
+
+    private fun setLower(lower: Int) {
+        var lower1 = lower
+        if (lower1 < 0) lower1 = 0
+        this.lower = lower1
+    }
+
+    private fun getUpper(): Int {
+        return upper
+    }
+
+    private fun setUpper(upper: Int) {
+        var upper1 = upper
+        if (upper1 > 255) upper1 = 255
+        this.upper = upper1
+    }
+
+}

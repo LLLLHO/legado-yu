@@ -1,1 +1,88 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mb250CgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuYXJjaGl2ZS5aaXBFcHViQXJjaGl2ZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRBcnJheUVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5SdWxlCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQgb3JnLmp1bml0LnJ1bGVzLlRlbXBvcmFyeUZvbGRlcgppbXBvcnQgamF2YS51dGlsLnppcC5aaXBFbnRyeQppbXBvcnQgamF2YS51dGlsLnppcC5aaXBPdXRwdXRTdHJlYW0KCmNsYXNzIEVwdWJGb250RGVvYmZ1c2NhdGluZ0FyY2hpdmVUZXN0IHsKCiAgICBAZ2V0OlJ1bGUKICAgIHZhbCB0ZW1wb3JhcnlGb2xkZXIgPSBUZW1wb3JhcnlGb2xkZXIoKQoKICAgIEBUZXN0CiAgICBmdW4gYGlkcGYgYW5kIGFkb2JlIG9iZnVzY2F0ZWQgZm9udHMgYXJlIGRlY29kZWQgZm9yIGJ5dGVzIGFuZCBzdHJlYW1zYCgpIHsKICAgICAgICB2YWwgaWRlbnRpZmllciA9ICJ1cm46dXVpZDowMTIzIDQ1NjctODlhYi1jZGVmLVxuMDEyMy00NTY3ODlhYmNkZWYiCiAgICAgICAgdmFsIGlkcGZLZXkgPSBoZXhCeXRlcygiNzllMjZlMWM0ZjU0MjAwYWQ0ZTQ1YTgxMzRkOTk5MzdhZjNjN2VlZSIpCiAgICAgICAgdmFsIGFkb2JlS2V5ID0gaGV4Qnl0ZXMoIjAxMjM0NTY3ODlhYmNkZWYwMTIzNDU2Nzg5YWJjZGVmIikKICAgICAgICB2YWwgaWRwZlBsYWluID0gQnl0ZUFycmF5KDEzMDApIHsgaW5kZXggLT4gKChpbmRleCAqIDMxICsgNykgYW5kIDB4ZmYpLnRvQnl0ZSgpIH0KICAgICAgICB2YWwgYWRvYmVQbGFpbiA9IEJ5dGVBcnJheSgxMjAwKSB7IGluZGV4IC0+ICgoaW5kZXggKiAxNyArIDExKSBhbmQgMHhmZikudG9CeXRlKCkgfQogICAgICAgIHZhbCB1bnRvdWNoZWQgPSBieXRlQXJyYXlPZig5LCA4LCA3LCA2KQogICAgICAgIHZhbCBlbnRyaWVzID0gbGlua2VkTWFwT2YoCiAgICAgICAgICAgICJNRVRBLUlORi9FbmNyeXB0aW9uLlhNTCIgdG8gIiIiCiAgICAgICAgICAgICAgICA8ZW5jcnlwdGlvbiB4bWxucz0idXJuOm9hc2lzOm5hbWVzOnRjOm9wZW5kb2N1bWVudDp4bWxuczpjb250YWluZXIiCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB4bWxuczplbmM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDEvMDQveG1sZW5jIyI+CiAgICAgICAgICAgICAgICAgIDxlbmM6RW5jcnlwdGVkRGF0YT4KICAgICAgICAgICAgICAgICAgICA8ZW5jOkVuY3J5cHRpb25NZXRob2QgQWxnb3JpdGhtPSJodHRwOi8vd3d3LmlkcGYub3JnLzIwMDgvZW1iZWRkaW5nIiAvPgogICAgICAgICAgICAgICAgICAgIDxlbmM6Q2lwaGVyRGF0YT48ZW5jOkNpcGhlclJlZmVyZW5jZSBVUkk9Ik9FQlBTL0ZvbnRzL0lEUEYlMjBGb250Lk9URiIgLz48L2VuYzpDaXBoZXJEYXRhPgogICAgICAgICAgICAgICAgICA8L2VuYzpFbmNyeXB0ZWREYXRhPgogICAgICAgICAgICAgICAgICA8ZW5jOkVuY3J5cHRlZERhdGE+CiAgICAgICAgICAgICAgICAgICAgPGVuYzpFbmNyeXB0aW9uTWV0aG9kIEFsZ29yaXRobT0iaHR0cDovL25zLmFkb2JlLmNvbS9wZGYvZW5jI1JDIiAvPgogICAgICAgICAgICAgICAgICAgIDxlbmM6Q2lwaGVyRGF0YT48ZW5jOkNpcGhlclJlZmVyZW5jZSBVUkk9Ik9FQlBTL0ZvbnRzL0Fkb2JlLlRURiIgLz48L2VuYzpDaXBoZXJEYXRhPgogICAgICAgICAgICAgICAgICA8L2VuYzpFbmNyeXB0ZWREYXRhPgogICAgICAgICAgICAgICAgPC9lbmNyeXB0aW9uPgogICAgICAgICAgICAiIiIudHJpbUluZGVudCgpLnRvQnl0ZUFycmF5KCksCiAgICAgICAgICAgICJPRUJQUy9Gb250cy9JRFBGIEZvbnQuT1RGIiB0byB4b3JQcmVmaXgoaWRwZlBsYWluLCBpZHBmS2V5LCAxMDQwKSwKICAgICAgICAgICAgIk9FQlBTL0ZvbnRzL0Fkb2JlLlRURiIgdG8geG9yUHJlZml4KGFkb2JlUGxhaW4sIGFkb2JlS2V5LCAxMDI0KSwKICAgICAgICAgICAgIk9FQlBTL0ZvbnRzL1VudG91Y2hlZC5XT0ZGMiIgdG8gdW50b3VjaGVkCiAgICAgICAgKQogICAgICAgIHZhbCBmaWxlID0gdGVtcG9yYXJ5Rm9sZGVyLm5ld0ZpbGUoIm9iZnVzY2F0ZWQtZm9udHMuZXB1YiIpCiAgICAgICAgWmlwT3V0cHV0U3RyZWFtKGZpbGUub3V0cHV0U3RyZWFtKCkpLnVzZSB7IG91dHB1dCAtPgogICAgICAgICAgICBlbnRyaWVzLmZvckVhY2ggeyAobmFtZSwgYnl0ZXMpIC0+CiAgICAgICAgICAgICAgICBvdXRwdXQucHV0TmV4dEVudHJ5KFppcEVudHJ5KG5hbWUpKQogICAgICAgICAgICAgICAgb3V0cHV0LndyaXRlKGJ5dGVzKQogICAgICAgICAgICAgICAgb3V0cHV0LmNsb3NlRW50cnkoKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBFcHViRm9udERlb2JmdXNjYXRpbmdBcmNoaXZlLndyYXAoWmlwRXB1YkFyY2hpdmUoZmlsZSksIGlkZW50aWZpZXIpLnVzZSB7IGFyY2hpdmUgLT4KICAgICAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMoCiAgICAgICAgICAgICAgICBpZHBmUGxhaW4sCiAgICAgICAgICAgICAgICBhcmNoaXZlLnJlYWRCeXRlcygib2VicHMvZm9udHMvaWRwZiBmb250Lm90ZiIsIDIwNDgpCiAgICAgICAgICAgICkKICAgICAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMoCiAgICAgICAgICAgICAgICBhZG9iZVBsYWluLAogICAgICAgICAgICAgICAgYXJjaGl2ZS5yZWFkQnl0ZXMoIk9FQlBTL0ZvbnRzL0Fkb2JlLlRURiIsIDIwNDgpCiAgICAgICAgICAgICkKICAgICAgICAgICAgYXNzZXJ0QXJyYXlFcXVhbHMoCiAgICAgICAgICAgICAgICB1bnRvdWNoZWQsCiAgICAgICAgICAgICAgICBhcmNoaXZlLnJlYWRCeXRlcygiT0VCUFMvRm9udHMvVW50b3VjaGVkLldPRkYyIiwgMjA0OCkKICAgICAgICAgICAgKQoKICAgICAgICAgICAgYXJjaGl2ZS5vcGVuU3RyZWFtKCJPRUJQUy9Gb250cy9JRFBGIEZvbnQuT1RGIikudXNlIHsgc3RyZWFtIC0+CiAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoMTAzMkwsIHN0cmVhbS5za2lwKDEwMzJMKSkKICAgICAgICAgICAgICAgIHZhbCBhY3R1YWwgPSBCeXRlQXJyYXkoMzIpCiAgICAgICAgICAgICAgICBhc3NlcnRFcXVhbHMoYWN0dWFsLnNpemUsIHN0cmVhbS5yZWFkKGFjdHVhbCkpCiAgICAgICAgICAgICAgICBhc3NlcnRBcnJheUVxdWFscyhpZHBmUGxhaW4uY29weU9mUmFuZ2UoMTAzMiwgMTA2NCksIGFjdHVhbCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB4b3JQcmVmaXgoc291cmNlOiBCeXRlQXJyYXksIGtleTogQnl0ZUFycmF5LCBsZW5ndGg6IEludCk6IEJ5dGVBcnJheSB7CiAgICAgICAgcmV0dXJuIHNvdXJjZS5jb3B5T2YoKS5hbHNvIHsgb3V0cHV0IC0+CiAgICAgICAgICAgIHJlcGVhdChtaW5PZihsZW5ndGgsIG91dHB1dC5zaXplKSkgeyBpbmRleCAtPgogICAgICAgICAgICAgICAgb3V0cHV0W2luZGV4XSA9IChvdXRwdXRbaW5kZXhdLnRvSW50KCkgeG9yIGtleVtpbmRleCAlIGtleS5zaXplXS50b0ludCgpKS50b0J5dGUoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGhleEJ5dGVzKHZhbHVlOiBTdHJpbmcpOiBCeXRlQXJyYXkgewogICAgICAgIHJldHVybiBCeXRlQXJyYXkodmFsdWUubGVuZ3RoIC8gMikgeyBpbmRleCAtPgogICAgICAgICAgICB2YWx1ZS5zdWJzdHJpbmcoaW5kZXggKiAyLCBpbmRleCAqIDIgKyAyKS50b0ludCgxNikudG9CeXRlKCkKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.font
+
+import io.legado.app.model.localBook.epubcore.archive.ZipEpubArchive
+import org.junit.Assert.assertArrayEquals
+import org.junit.Assert.assertEquals
+import org.junit.Rule
+import org.junit.Test
+import org.junit.rules.TemporaryFolder
+import java.util.zip.ZipEntry
+import java.util.zip.ZipOutputStream
+
+class EpubFontDeobfuscatingArchiveTest {
+
+    @get:Rule
+    val temporaryFolder = TemporaryFolder()
+
+    @Test
+    fun `idpf and adobe obfuscated fonts are decoded for bytes and streams`() {
+        val identifier = "urn:uuid:0123 4567-89ab-cdef-\n0123-456789abcdef"
+        val idpfKey = hexBytes("79e26e1c4f54200ad4e45a8134d99937af3c7eee")
+        val adobeKey = hexBytes("0123456789abcdef0123456789abcdef")
+        val idpfPlain = ByteArray(1300) { index -> ((index * 31 + 7) and 0xff).toByte() }
+        val adobePlain = ByteArray(1200) { index -> ((index * 17 + 11) and 0xff).toByte() }
+        val untouched = byteArrayOf(9, 8, 7, 6)
+        val entries = linkedMapOf(
+            "META-INF/Encryption.XML" to """
+                <encryption xmlns="urn:oasis:names:tc:opendocument:xmlns:container"
+                            xmlns:enc="http://www.w3.org/2001/04/xmlenc#">
+                  <enc:EncryptedData>
+                    <enc:EncryptionMethod Algorithm="http://www.idpf.org/2008/embedding" />
+                    <enc:CipherData><enc:CipherReference URI="OEBPS/Fonts/IDPF%20Font.OTF" /></enc:CipherData>
+                  </enc:EncryptedData>
+                  <enc:EncryptedData>
+                    <enc:EncryptionMethod Algorithm="http://ns.adobe.com/pdf/enc#RC" />
+                    <enc:CipherData><enc:CipherReference URI="OEBPS/Fonts/Adobe.TTF" /></enc:CipherData>
+                  </enc:EncryptedData>
+                </encryption>
+            """.trimIndent().toByteArray(),
+            "OEBPS/Fonts/IDPF Font.OTF" to xorPrefix(idpfPlain, idpfKey, 1040),
+            "OEBPS/Fonts/Adobe.TTF" to xorPrefix(adobePlain, adobeKey, 1024),
+            "OEBPS/Fonts/Untouched.WOFF2" to untouched
+        )
+        val file = temporaryFolder.newFile("obfuscated-fonts.epub")
+        ZipOutputStream(file.outputStream()).use { output ->
+            entries.forEach { (name, bytes) ->
+                output.putNextEntry(ZipEntry(name))
+                output.write(bytes)
+                output.closeEntry()
+            }
+        }
+
+        EpubFontDeobfuscatingArchive.wrap(ZipEpubArchive(file), identifier).use { archive ->
+            assertArrayEquals(
+                idpfPlain,
+                archive.readBytes("oebps/fonts/idpf font.otf", 2048)
+            )
+            assertArrayEquals(
+                adobePlain,
+                archive.readBytes("OEBPS/Fonts/Adobe.TTF", 2048)
+            )
+            assertArrayEquals(
+                untouched,
+                archive.readBytes("OEBPS/Fonts/Untouched.WOFF2", 2048)
+            )
+
+            archive.openStream("OEBPS/Fonts/IDPF Font.OTF").use { stream ->
+                assertEquals(1032L, stream.skip(1032L))
+                val actual = ByteArray(32)
+                assertEquals(actual.size, stream.read(actual))
+                assertArrayEquals(idpfPlain.copyOfRange(1032, 1064), actual)
+            }
+        }
+    }
+
+    private fun xorPrefix(source: ByteArray, key: ByteArray, length: Int): ByteArray {
+        return source.copyOf().also { output ->
+            repeat(minOf(length, output.size)) { index ->
+                output[index] = (output[index].toInt() xor key[index % key.size].toInt()).toByte()
+            }
+        }
+    }
+
+    private fun hexBytes(value: String): ByteArray {
+        return ByteArray(value.length / 2) { index ->
+            value.substring(index * 2, index * 2 + 2).toInt(16).toByte()
+        }
+    }
+}

@@ -1,1 +1,142 @@
-ewogICJhcHBsZSI6IHsKICAgICJ3aWR0aCI6IDE2LAogICAgImhlaWdodCI6IDE2CiAgfSwKICAiYm9vayI6IHsKICAgICJ3aWR0aCI6IDE2LAogICAgImhlaWdodCI6IDE2CiAgfSwKICAiY2xvY2siOiB7CiAgICAid2lkdGgiOiAxNiwKICAgICJoZWlnaHQiOiAxNgogIH0sCiAgImNvYmJsZXN0b25lIjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJjb21wYXNzIjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJjcmVlcGVyLWJvZHkiOiB7CiAgICAid2lkdGgiOiA4LAogICAgImhlaWdodCI6IDEyCiAgfSwKICAiY3JlZXBlci1mYWNlIjogewogICAgIndpZHRoIjogOCwKICAgICJoZWlnaHQiOiA4CiAgfSwKICAiY3JlZXBlci1mb290IjogewogICAgIndpZHRoIjogNCwKICAgICJoZWlnaHQiOiA2CiAgfSwKICAiY3JlZXBlciI6IHsKICAgICJ3aWR0aCI6IDY0LAogICAgImhlaWdodCI6IDMyCiAgfSwKICAiZGVlcHNsYXRlIjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJkaWFtb25kLW9yZSI6IHsKICAgICJ3aWR0aCI6IDE2LAogICAgImhlaWdodCI6IDE2CiAgfSwKICAiZGlhbW9uZC1waWNrYXhlIjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJkaWFtb25kIjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJkaXJ0IjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJlbWVyYWxkIjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJlbmNoYW50ZWQtYm9vayI6IHsKICAgICJ3aWR0aCI6IDE2LAogICAgImhlaWdodCI6IDE2CiAgfSwKICAiZW5kZXItcGVhcmwiOiB7CiAgICAid2lkdGgiOiAxNiwKICAgICJoZWlnaHQiOiAxNgogIH0sCiAgImZpcmUiOiB7CiAgICAid2lkdGgiOiAxNiwKICAgICJoZWlnaHQiOiA1MTIKICB9LAogICJncmFzcy1zaWRlIjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJncmFzcy10b3AtdGludGVkIjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJncmFzcy10b3AiOiB7CiAgICAid2lkdGgiOiAxNiwKICAgICJoZWlnaHQiOiAxNgogIH0sCiAgImhlYXJ0IjogewogICAgIndpZHRoIjogOSwKICAgICJoZWlnaHQiOiA5CiAgfSwKICAiaG90YmFyLXNlbGVjdGlvbiI6IHsKICAgICJ3aWR0aCI6IDI0LAogICAgImhlaWdodCI6IDIzCiAgfSwKICAiaG90YmFyIjogewogICAgIndpZHRoIjogMTgyLAogICAgImhlaWdodCI6IDIyCiAgfSwKICAibWFwLWJhY2tncm91bmQiOiB7CiAgICAid2lkdGgiOiA2NCwKICAgICJoZWlnaHQiOiA2NAogIH0sCiAgIm1hcCI6IHsKICAgICJ3aWR0aCI6IDE2LAogICAgImhlaWdodCI6IDE2CiAgfSwKICAibW9zc3ktY29iYmxlc3RvbmUiOiB7CiAgICAid2lkdGgiOiAxNiwKICAgICJoZWlnaHQiOiAxNgogIH0sCiAgIm9hay1sZWF2ZXMtdGludGVkIjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJvYWstbGVhdmVzIjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJvYWstbG9nIjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJvYWstcGxhbmtzIjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJzdG9uZSI6IHsKICAgICJ3aWR0aCI6IDE2LAogICAgImhlaWdodCI6IDE2CiAgfSwKICAidG9yY2giOiB7CiAgICAid2lkdGgiOiAxNiwKICAgICJoZWlnaHQiOiAxNgogIH0sCiAgIndhdGVyLWZyYW1lIjogewogICAgIndpZHRoIjogMTYsCiAgICAiaGVpZ2h0IjogMTYKICB9LAogICJ3YXRlciI6IHsKICAgICJ3aWR0aCI6IDE2LAogICAgImhlaWdodCI6IDUxMgogIH0KfQo=
+{
+  "apple": {
+    "width": 16,
+    "height": 16
+  },
+  "book": {
+    "width": 16,
+    "height": 16
+  },
+  "clock": {
+    "width": 16,
+    "height": 16
+  },
+  "cobblestone": {
+    "width": 16,
+    "height": 16
+  },
+  "compass": {
+    "width": 16,
+    "height": 16
+  },
+  "creeper-body": {
+    "width": 8,
+    "height": 12
+  },
+  "creeper-face": {
+    "width": 8,
+    "height": 8
+  },
+  "creeper-foot": {
+    "width": 4,
+    "height": 6
+  },
+  "creeper": {
+    "width": 64,
+    "height": 32
+  },
+  "deepslate": {
+    "width": 16,
+    "height": 16
+  },
+  "diamond-ore": {
+    "width": 16,
+    "height": 16
+  },
+  "diamond-pickaxe": {
+    "width": 16,
+    "height": 16
+  },
+  "diamond": {
+    "width": 16,
+    "height": 16
+  },
+  "dirt": {
+    "width": 16,
+    "height": 16
+  },
+  "emerald": {
+    "width": 16,
+    "height": 16
+  },
+  "enchanted-book": {
+    "width": 16,
+    "height": 16
+  },
+  "ender-pearl": {
+    "width": 16,
+    "height": 16
+  },
+  "fire": {
+    "width": 16,
+    "height": 512
+  },
+  "grass-side": {
+    "width": 16,
+    "height": 16
+  },
+  "grass-top-tinted": {
+    "width": 16,
+    "height": 16
+  },
+  "grass-top": {
+    "width": 16,
+    "height": 16
+  },
+  "heart": {
+    "width": 9,
+    "height": 9
+  },
+  "hotbar-selection": {
+    "width": 24,
+    "height": 23
+  },
+  "hotbar": {
+    "width": 182,
+    "height": 22
+  },
+  "map-background": {
+    "width": 64,
+    "height": 64
+  },
+  "map": {
+    "width": 16,
+    "height": 16
+  },
+  "mossy-cobblestone": {
+    "width": 16,
+    "height": 16
+  },
+  "oak-leaves-tinted": {
+    "width": 16,
+    "height": 16
+  },
+  "oak-leaves": {
+    "width": 16,
+    "height": 16
+  },
+  "oak-log": {
+    "width": 16,
+    "height": 16
+  },
+  "oak-planks": {
+    "width": 16,
+    "height": 16
+  },
+  "stone": {
+    "width": 16,
+    "height": 16
+  },
+  "torch": {
+    "width": 16,
+    "height": 16
+  },
+  "water-frame": {
+    "width": 16,
+    "height": 16
+  },
+  "water": {
+    "width": 16,
+    "height": 512
+  }
+}

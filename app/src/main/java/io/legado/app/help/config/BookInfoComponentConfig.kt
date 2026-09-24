@@ -1,1 +1,111 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5TdHJpbmdSZXMKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuUgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZlN0cmluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wdXRQcmVmU3RyaW5nCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKCmVudW0gY2xhc3MgQm9va0luZm9Db21wb25lbnRUeXBlKAogICAgQFN0cmluZ1JlcyB2YWwgdGl0bGVSZXM6IEludCwKICAgIEBTdHJpbmdSZXMgdmFsIGhpbnRSZXM6IEludAopIHsKICAgIEhFQURFUihSLnN0cmluZy5ib29rX2luZm9fY29tcG9uZW50X2hlYWRlciwgUi5zdHJpbmcuYm9va19pbmZvX2NvbXBvbmVudF9oZWFkZXJfaGludCksCiAgICBNRVRBKFIuc3RyaW5nLmJvb2tfaW5mb19jb21wb25lbnRfbWV0YSwgUi5zdHJpbmcuYm9va19pbmZvX2NvbXBvbmVudF9tZXRhX2hpbnQpLAogICAgQUNUSU9OUyhSLnN0cmluZy5yZWFkaW5nLCBSLnN0cmluZy5hZGRfdG9fYm9va3NoZWxmKSwKICAgIERFVEFJTChSLnN0cmluZy5ib29rX2luZm9fY29tcG9uZW50X2RldGFpbCwgUi5zdHJpbmcuYm9va19pbmZvX2NvbXBvbmVudF9kZXRhaWxfaGludCksCiAgICBDQVRBTE9HKFIuc3RyaW5nLmJvb2tfaW5mb190YWJfdG9jLCBSLnN0cmluZy52aWV3X3RvYyksCiAgICBBSV9JTUFHRVMoUi5zdHJpbmcuYm9va19pbmZvX2NvbXBvbmVudF9haV9pbWFnZXMsIFIuc3RyaW5nLmJvb2tfaW5mb19jb21wb25lbnRfYWlfaW1hZ2VzX2hpbnQpOwoKICAgIGNvbXBhbmlvbiBvYmplY3QgewogICAgICAgIGZ1biBmcm9tS2V5KGtleTogU3RyaW5nPyk6IEJvb2tJbmZvQ29tcG9uZW50VHlwZT8gewogICAgICAgICAgICByZXR1cm4gZW50cmllcy5maXJzdE9yTnVsbCB7IGl0Lm5hbWUuZXF1YWxzKGtleSwgaWdub3JlQ2FzZSA9IHRydWUpIH0KICAgICAgICB9CiAgICB9Cn0KCmRhdGEgY2xhc3MgQm9va0luZm9Db21wb25lbnRJdGVtKAogICAgdmFsIHR5cGU6IEJvb2tJbmZvQ29tcG9uZW50VHlwZSwKICAgIHZhciBlbmFibGVkOiBCb29sZWFuCikKCmVudW0gY2xhc3MgQm9va0luZm9QYWdlU3R5bGUodmFsIGtleTogU3RyaW5nKSB7CiAgICBDTEFTU0lDKCJjbGFzc2ljIiksCiAgICBJTU1FUlNJVkVfQ09NUE9TRSgiaW1tZXJzaXZlX2NvbXBvc2UiKTsKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gZnJvbUtleShrZXk6IFN0cmluZz8pOiBCb29rSW5mb1BhZ2VTdHlsZSB7CiAgICAgICAgICAgIHJldHVybiBlbnRyaWVzLmZpcnN0T3JOdWxsIHsgaXQua2V5LmVxdWFscyhrZXksIGlnbm9yZUNhc2UgPSB0cnVlKSB9CiAgICAgICAgICAgICAgICA/OiBDTEFTU0lDCiAgICAgICAgfQogICAgfQp9CgpvYmplY3QgQm9va0luZm9Db21wb25lbnRDb25maWcgewoKICAgIHByaXZhdGUgdmFsIGRlZmF1bHRPcmRlciA9IGxpc3RPZigKICAgICAgICBCb29rSW5mb0NvbXBvbmVudFR5cGUuSEVBREVSLAogICAgICAgIEJvb2tJbmZvQ29tcG9uZW50VHlwZS5NRVRBLAogICAgICAgIEJvb2tJbmZvQ29tcG9uZW50VHlwZS5ERVRBSUwsCiAgICAgICAgQm9va0luZm9Db21wb25lbnRUeXBlLkNBVEFMT0cgLy8g6ZiF6K+7WVXvvJrnp7vpmaQgQUkg5Zu+54mH57uE5Lu2CiAgICApCgogICAgcHJpdmF0ZSB2YWwgbWFuYWdlYWJsZVR5cGVzID0gZGVmYXVsdE9yZGVyLnRvU2V0KCkKICAgIGZ1biBsb2FkKCk6IE11dGFibGVMaXN0PEJvb2tJbmZvQ29tcG9uZW50SXRlbT4gewogICAgICAgIHZhbCByYXcgPSBhcHBDdHguZ2V0UHJlZlN0cmluZyhQcmVmZXJLZXkuYm9va0luZm9Db21wb25lbnRzKS5vckVtcHR5KCkudHJpbSgpCiAgICAgICAgaWYgKHJhdy5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgcmV0dXJuIGRlZmF1bHRJdGVtcygpCiAgICAgICAgfQogICAgICAgIHZhbCBwYXJzZWQgPSByYXcuc3BsaXQoIiwiKQogICAgICAgICAgICAubWFwTm90TnVsbCB7IGVudHJ5IC0+CiAgICAgICAgICAgICAgICB2YWwgcGFydHMgPSBlbnRyeS5zcGxpdCgiOiIpCiAgICAgICAgICAgICAgICB2YWwgdHlwZSA9IEJvb2tJbmZvQ29tcG9uZW50VHlwZS5mcm9tS2V5KHBhcnRzLmdldE9yTnVsbCgwKT8udHJpbSgpKQogICAgICAgICAgICAgICAgICAgID8udGFrZUlmIHsgaXQgaW4gbWFuYWdlYWJsZVR5cGVzIH0KICAgICAgICAgICAgICAgIHZhbCBlbmFibGVkID0gcGFydHMuZ2V0T3JOdWxsKDEpPy50cmltKCkgIT0gIjAiCiAgICAgICAgICAgICAgICB0eXBlPy5sZXQgeyBCb29rSW5mb0NvbXBvbmVudEl0ZW0oaXQsIGVuYWJsZWQpIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAudG9NdXRhYmxlTGlzdCgpCiAgICAgICAgZGVmYXVsdE9yZGVyLmZvckVhY2ggeyB0eXBlIC0+CiAgICAgICAgICAgIGlmIChwYXJzZWQubm9uZSB7IGl0LnR5cGUgPT0gdHlwZSB9KSB7CiAgICAgICAgICAgICAgICB2YWwgaW5zZXJ0SW5kZXggPSBkZWZhdWx0T3JkZXIKICAgICAgICAgICAgICAgICAgICAudGFrZVdoaWxlIHsgaXQgIT0gdHlwZSB9CiAgICAgICAgICAgICAgICAgICAgLmxhc3RPck51bGwgeyBwcmV2aW91cyAtPiBwYXJzZWQuYW55IHsgaXQudHlwZSA9PSBwcmV2aW91cyB9IH0KICAgICAgICAgICAgICAgICAgICA/LmxldCB7IHByZXZpb3VzIC0+IHBhcnNlZC5pbmRleE9mRmlyc3QgeyBpdC50eXBlID09IHByZXZpb3VzIH0gKyAxIH0KICAgICAgICAgICAgICAgICAgICA/OiBwYXJzZWQuc2l6ZQogICAgICAgICAgICAgICAgcGFyc2VkLmFkZChpbnNlcnRJbmRleC5jb2VyY2VJbigwLCBwYXJzZWQuc2l6ZSksIEJvb2tJbmZvQ29tcG9uZW50SXRlbSh0eXBlLCB0cnVlKSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gcGFyc2VkLmRpc3RpbmN0QnkgeyBpdC50eXBlIH0udG9NdXRhYmxlTGlzdCgpCiAgICB9CgogICAgZnVuIHNhdmUoaXRlbXM6IExpc3Q8Qm9va0luZm9Db21wb25lbnRJdGVtPikgewogICAgICAgIHZhbCBub3JtYWxpemVkID0gaXRlbXMuZmlsdGVyIHsgaXQudHlwZSBpbiBtYW5hZ2VhYmxlVHlwZXMgfS5kaXN0aW5jdEJ5IHsgaXQudHlwZSB9LmlmRW1wdHkgeyBkZWZhdWx0SXRlbXMoKSB9CiAgICAgICAgdmFsIHNhZmVJdGVtcyA9IGlmIChub3JtYWxpemVkLm5vbmUgeyBpdC5lbmFibGVkIH0pIHsKICAgICAgICAgICAgbm9ybWFsaXplZC5tYXBJbmRleGVkIHsgaW5kZXgsIGl0ZW0gLT4gaXRlbS5jb3B5KGVuYWJsZWQgPSBpbmRleCA9PSAwKSB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbm9ybWFsaXplZAogICAgICAgIH0KICAgICAgICB2YWwgcmF3ID0gc2FmZUl0ZW1zLmpvaW5Ub1N0cmluZygiLCIpIHsKICAgICAgICAgICAgIiR7aXQudHlwZS5uYW1lfToke2lmIChpdC5lbmFibGVkKSAxIGVsc2UgMH0iCiAgICAgICAgfQogICAgICAgIGFwcEN0eC5wdXRQcmVmU3RyaW5nKFByZWZlcktleS5ib29rSW5mb0NvbXBvbmVudHMsIHJhdykKICAgIH0KCiAgICBmdW4gcmVzZXQoKSB7CiAgICAgICAgc2F2ZShkZWZhdWx0SXRlbXMoKSkKICAgIH0KCiAgICBmdW4gbG9hZFN0eWxlKCk6IEJvb2tJbmZvUGFnZVN0eWxlIHsKICAgICAgICByZXR1cm4gQm9va0luZm9QYWdlU3R5bGUuZnJvbUtleShhcHBDdHguZ2V0UHJlZlN0cmluZyhQcmVmZXJLZXkuYm9va0luZm9QYWdlU3R5bGUpKQogICAgfQoKICAgIGZ1biBzYXZlU3R5bGUoc3R5bGU6IEJvb2tJbmZvUGFnZVN0eWxlKSB7CiAgICAgICAgYXBwQ3R4LnB1dFByZWZTdHJpbmcoUHJlZmVyS2V5LmJvb2tJbmZvUGFnZVN0eWxlLCBzdHlsZS5rZXkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZGVmYXVsdEl0ZW1zKCk6IE11dGFibGVMaXN0PEJvb2tJbmZvQ29tcG9uZW50SXRlbT4gewogICAgICAgIHJldHVybiBkZWZhdWx0T3JkZXIubWFwIHsgQm9va0luZm9Db21wb25lbnRJdGVtKGl0LCB0cnVlKSB9LnRvTXV0YWJsZUxpc3QoKQogICAgfQp9Cg==
+package io.legado.app.help.config
+
+import androidx.annotation.StringRes
+import io.legado.app.R
+import io.legado.app.constant.PreferKey
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.putPrefString
+import splitties.init.appCtx
+
+enum class BookInfoComponentType(
+    @StringRes val titleRes: Int,
+    @StringRes val hintRes: Int
+) {
+    HEADER(R.string.book_info_component_header, R.string.book_info_component_header_hint),
+    META(R.string.book_info_component_meta, R.string.book_info_component_meta_hint),
+    ACTIONS(R.string.reading, R.string.add_to_bookshelf),
+    DETAIL(R.string.book_info_component_detail, R.string.book_info_component_detail_hint),
+    CATALOG(R.string.book_info_tab_toc, R.string.view_toc),
+    AI_IMAGES(R.string.book_info_component_ai_images, R.string.book_info_component_ai_images_hint);
+
+    companion object {
+        fun fromKey(key: String?): BookInfoComponentType? {
+            return entries.firstOrNull { it.name.equals(key, ignoreCase = true) }
+        }
+    }
+}
+
+data class BookInfoComponentItem(
+    val type: BookInfoComponentType,
+    var enabled: Boolean
+)
+
+enum class BookInfoPageStyle(val key: String) {
+    CLASSIC("classic"),
+    IMMERSIVE_COMPOSE("immersive_compose");
+
+    companion object {
+        fun fromKey(key: String?): BookInfoPageStyle {
+            return entries.firstOrNull { it.key.equals(key, ignoreCase = true) }
+                ?: CLASSIC
+        }
+    }
+}
+
+object BookInfoComponentConfig {
+
+    private val defaultOrder = listOf(
+        BookInfoComponentType.HEADER,
+        BookInfoComponentType.META,
+        BookInfoComponentType.DETAIL,
+        BookInfoComponentType.CATALOG,
+        BookInfoComponentType.AI_IMAGES
+    )
+
+    private val manageableTypes = defaultOrder.toSet()
+    fun load(): MutableList<BookInfoComponentItem> {
+        val raw = appCtx.getPrefString(PreferKey.bookInfoComponents).orEmpty().trim()
+        if (raw.isEmpty()) {
+            return defaultItems()
+        }
+        val parsed = raw.split(",")
+            .mapNotNull { entry ->
+                val parts = entry.split(":")
+                val type = BookInfoComponentType.fromKey(parts.getOrNull(0)?.trim())
+                    ?.takeIf { it in manageableTypes }
+                val enabled = parts.getOrNull(1)?.trim() != "0"
+                type?.let { BookInfoComponentItem(it, enabled) }
+            }
+            .toMutableList()
+        defaultOrder.forEach { type ->
+            if (parsed.none { it.type == type }) {
+                val insertIndex = defaultOrder
+                    .takeWhile { it != type }
+                    .lastOrNull { previous -> parsed.any { it.type == previous } }
+                    ?.let { previous -> parsed.indexOfFirst { it.type == previous } + 1 }
+                    ?: parsed.size
+                parsed.add(insertIndex.coerceIn(0, parsed.size), BookInfoComponentItem(type, true))
+            }
+        }
+        return parsed.distinctBy { it.type }.toMutableList()
+    }
+
+    fun save(items: List<BookInfoComponentItem>) {
+        val normalized = items.filter { it.type in manageableTypes }.distinctBy { it.type }.ifEmpty { defaultItems() }
+        val safeItems = if (normalized.none { it.enabled }) {
+            normalized.mapIndexed { index, item -> item.copy(enabled = index == 0) }
+        } else {
+            normalized
+        }
+        val raw = safeItems.joinToString(",") {
+            "${it.type.name}:${if (it.enabled) 1 else 0}"
+        }
+        appCtx.putPrefString(PreferKey.bookInfoComponents, raw)
+    }
+
+    fun reset() {
+        save(defaultItems())
+    }
+
+    fun loadStyle(): BookInfoPageStyle {
+        return BookInfoPageStyle.fromKey(appCtx.getPrefString(PreferKey.bookInfoPageStyle))
+    }
+
+    fun saveStyle(style: BookInfoPageStyle) {
+        appCtx.putPrefString(PreferKey.bookInfoPageStyle, style.key)
+    }
+
+    private fun defaultItems(): MutableList<BookInfoComponentItem> {
+        return defaultOrder.map { BookInfoComponentItem(it, true) }.toMutableList()
+    }
+}

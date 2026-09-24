@@ -1,1 +1,93 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmF1dG9UYXNrCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS52aWV3TW9kZWxzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLlZpZXdDb21wb3NpdGlvblN0cmF0ZWd5CmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTGlmZWN5Y2xlCmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUubGlmZWN5Y2xlU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5yZXBlYXRPbkxpZmVjeWNsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuVk1CYXNlQWN0aXZpdHkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuQWN0aXZpdHlBdXRvVGFza0RlYnVnQmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBNYW5hZ2VtZW50QWN0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkFwcE1hbmFnZW1lbnRNZW51QWN0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkFwcE1hbmFnZW1lbnRTY2FmZm9sZAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy52aWV3YmluZGluZ2RlbGVnYXRlLnZpZXdCaW5kaW5nCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCgpjbGFzcyBBdXRvVGFza0RlYnVnQWN0aXZpdHkgOiBWTUJhc2VBY3Rpdml0eTxBY3Rpdml0eUF1dG9UYXNrRGVidWdCaW5kaW5nLCBBdXRvVGFza0RlYnVnVmlld01vZGVsPigpIHsKCiAgICBvdmVycmlkZSB2YWwgYmluZGluZyBieSB2aWV3QmluZGluZyhBY3Rpdml0eUF1dG9UYXNrRGVidWdCaW5kaW5nOjppbmZsYXRlKQogICAgb3ZlcnJpZGUgdmFsIHZpZXdNb2RlbCBieSB2aWV3TW9kZWxzPEF1dG9UYXNrRGVidWdWaWV3TW9kZWw+KCkKCiAgICBwcml2YXRlIHZhciBkZWJ1Z1N0YXRlIGJ5IG11dGFibGVTdGF0ZU9mPEF1dG9UYXNrRGVidWdTdGF0ZT4oQXV0b1Rhc2tEZWJ1Z1N0YXRlLklkbGUpCgogICAgb3ZlcnJpZGUgZnVuIG9uQWN0aXZpdHlDcmVhdGVkKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIGJpbmRpbmcuY29tcG9zZVJvb3Quc2V0Vmlld0NvbXBvc2l0aW9uU3RyYXRlZ3koCiAgICAgICAgICAgIFZpZXdDb21wb3NpdGlvblN0cmF0ZWd5LkRpc3Bvc2VPblZpZXdUcmVlTGlmZWN5Y2xlRGVzdHJveWVkCiAgICAgICAgKQogICAgICAgIGJpbmRpbmcuY29tcG9zZVJvb3Quc2V0Q29udGVudCB7CiAgICAgICAgICAgIHZhbCBydW5uaW5nID0gZGVidWdTdGF0ZSBpcyBBdXRvVGFza0RlYnVnU3RhdGUuUnVubmluZwogICAgICAgICAgICB2YWwgdGl0bGUgPSB3aGVuICh2YWwgc3RhdGUgPSBkZWJ1Z1N0YXRlKSB7CiAgICAgICAgICAgICAgICBpcyBBdXRvVGFza0RlYnVnU3RhdGUuUnVubmluZyAtPiBzdGF0ZS50YXNrLm5hbWUKICAgICAgICAgICAgICAgIGlzIEF1dG9UYXNrRGVidWdTdGF0ZS5GaW5pc2hlZCAtPiBzdGF0ZS50YXNrLm5hbWUKICAgICAgICAgICAgICAgIGlzIEF1dG9UYXNrRGVidWdTdGF0ZS5DYW5jZWxsZWQgLT4gc3RhdGUudGFzay5uYW1lCiAgICAgICAgICAgICAgICBlbHNlIC0+IGdldFN0cmluZyhSLnN0cmluZy5hdXRvX3Rhc2tfZGVidWdfdGl0bGUpCiAgICAgICAgICAgIH0uaWZCbGFuayB7IGdldFN0cmluZyhSLnN0cmluZy5hdXRvX3Rhc2tfZGVidWdfdGl0bGUpIH0KICAgICAgICAgICAgQXBwTWFuYWdlbWVudFNjYWZmb2xkKAogICAgICAgICAgICAgICAgdGl0bGUgPSB0aXRsZSwKICAgICAgICAgICAgICAgIHNlbGVjdGVkQ291bnQgPSAwLAogICAgICAgICAgICAgICAgdG90YWxDb3VudCA9IDAsCiAgICAgICAgICAgICAgICB0b3BBY3Rpb25zID0gbGlzdE9mKAogICAgICAgICAgICAgICAgICAgIEFwcE1hbmFnZW1lbnRBY3Rpb24oCiAgICAgICAgICAgICAgICAgICAgICAgIHRleHQgPSBnZXRTdHJpbmcoUi5zdHJpbmcuYXV0b190YXNrX2RlYnVnX2NhbmNlbCksCiAgICAgICAgICAgICAgICAgICAgICAgIGljb25SZXMgPSBSLmRyYXdhYmxlLmljX3N0b3BfYmxhY2tfMjRkcCwKICAgICAgICAgICAgICAgICAgICAgICAgZGFuZ2VyID0gdHJ1ZSwKICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHZpZXdNb2RlbDo6Y2FuY2VsLAogICAgICAgICAgICAgICAgICAgICAgICBtZW51QWN0aW9ucyA9IG51bGwKICAgICAgICAgICAgICAgICAgICApLnRha2VJZiB7IHJ1bm5pbmcgfSA/OiBBcHBNYW5hZ2VtZW50QWN0aW9uKAogICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLm1vcmVfbWVudSksCiAgICAgICAgICAgICAgICAgICAgICAgIGljb25SZXMgPSBSLmRyYXdhYmxlLmljX21vcmVfdmVydCwKICAgICAgICAgICAgICAgICAgICAgICAgbWVudUFjdGlvbnMgPSA6OmRlYnVnTWVudUFjdGlvbnMKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICApLAogICAgICAgICAgICAgICAgb25CYWNrID0gOjpmaW5pc2gKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBBdXRvVGFza0RlYnVnU2NyZWVuKAogICAgICAgICAgICAgICAgICAgIHN0YXRlID0gZGVidWdTdGF0ZSwKICAgICAgICAgICAgICAgICAgICBvbkNhbmNlbCA9IHZpZXdNb2RlbDo6Y2FuY2VsLAogICAgICAgICAgICAgICAgICAgIG9uQ2xlYXJMb2dzID0gdmlld01vZGVsOjpjbGVhckxpdmVMb2dzCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgb2JzZXJ2ZVN0YXRlKCkKICAgICAgICB2aWV3TW9kZWwubG9hZEFuZFN0YXJ0KGludGVudC5nZXRTdHJpbmdFeHRyYShFWFRSQV9UQVNLX0lEKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBvYnNlcnZlU3RhdGUoKSB7CiAgICAgICAgbGlmZWN5Y2xlU2NvcGUubGF1bmNoIHsKICAgICAgICAgICAgcmVwZWF0T25MaWZlY3ljbGUoTGlmZWN5Y2xlLlN0YXRlLlNUQVJURUQpIHsKICAgICAgICAgICAgICAgIHZpZXdNb2RlbC5zdGF0ZS5jb2xsZWN0IHsgZGVidWdTdGF0ZSA9IGl0IH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWJ1Z01lbnVBY3Rpb25zKCk6IExpc3Q8QXBwTWFuYWdlbWVudE1lbnVBY3Rpb24+ID0gbGlzdE9mKAogICAgICAgIEFwcE1hbmFnZW1lbnRNZW51QWN0aW9uKAogICAgICAgICAgICB0ZXh0ID0gZ2V0U3RyaW5nKFIuc3RyaW5nLmF1dG9fdGFza19kZWJ1Z19jbGVhciksCiAgICAgICAgICAgIG9uQ2xpY2sgPSB2aWV3TW9kZWw6OmNsZWFyTGl2ZUxvZ3MKICAgICAgICApCiAgICApCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgRVhUUkFfVEFTS19JRCA9ICJ0YXNrSWQiCgogICAgICAgIGZ1biBzdGFydEludGVudChjb250ZXh0OiBDb250ZXh0LCB0YXNrSWQ6IFN0cmluZyk6IEludGVudCA9CiAgICAgICAgICAgIEludGVudChjb250ZXh0LCBBdXRvVGFza0RlYnVnQWN0aXZpdHk6OmNsYXNzLmphdmEpLnB1dEV4dHJhKEVYVFJBX1RBU0tfSUQsIHRhc2tJZCkKICAgIH0KfQo=
+package io.legado.app.ui.autoTask
+
+import android.content.Context
+import android.content.Intent
+import android.os.Bundle
+import androidx.activity.viewModels
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.lifecycleScope
+import androidx.lifecycle.repeatOnLifecycle
+import io.legado.app.R
+import io.legado.app.base.VMBaseActivity
+import io.legado.app.databinding.ActivityAutoTaskDebugBinding
+import io.legado.app.ui.widget.compose.AppManagementAction
+import io.legado.app.ui.widget.compose.AppManagementMenuAction
+import io.legado.app.ui.widget.compose.AppManagementScaffold
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+import kotlinx.coroutines.launch
+
+class AutoTaskDebugActivity : VMBaseActivity<ActivityAutoTaskDebugBinding, AutoTaskDebugViewModel>() {
+
+    override val binding by viewBinding(ActivityAutoTaskDebugBinding::inflate)
+    override val viewModel by viewModels<AutoTaskDebugViewModel>()
+
+    private var debugState by mutableStateOf<AutoTaskDebugState>(AutoTaskDebugState.Idle)
+
+    override fun onActivityCreated(savedInstanceState: Bundle?) {
+        binding.composeRoot.setViewCompositionStrategy(
+            ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed
+        )
+        binding.composeRoot.setContent {
+            val running = debugState is AutoTaskDebugState.Running
+            val title = when (val state = debugState) {
+                is AutoTaskDebugState.Running -> state.task.name
+                is AutoTaskDebugState.Finished -> state.task.name
+                is AutoTaskDebugState.Cancelled -> state.task.name
+                else -> getString(R.string.auto_task_debug_title)
+            }.ifBlank { getString(R.string.auto_task_debug_title) }
+            AppManagementScaffold(
+                title = title,
+                selectedCount = 0,
+                totalCount = 0,
+                topActions = listOf(
+                    AppManagementAction(
+                        text = getString(R.string.auto_task_debug_cancel),
+                        iconRes = R.drawable.ic_stop_black_24dp,
+                        danger = true,
+                        onClick = viewModel::cancel,
+                        menuActions = null
+                    ).takeIf { running } ?: AppManagementAction(
+                        text = getString(R.string.more_menu),
+                        iconRes = R.drawable.ic_more_vert,
+                        menuActions = ::debugMenuActions
+                    )
+                ),
+                onBack = ::finish
+            ) {
+                AutoTaskDebugScreen(
+                    state = debugState,
+                    onCancel = viewModel::cancel,
+                    onClearLogs = viewModel::clearLiveLogs
+                )
+            }
+        }
+        observeState()
+        viewModel.loadAndStart(intent.getStringExtra(EXTRA_TASK_ID))
+    }
+
+    private fun observeState() {
+        lifecycleScope.launch {
+            repeatOnLifecycle(Lifecycle.State.STARTED) {
+                viewModel.state.collect { debugState = it }
+            }
+        }
+    }
+
+    private fun debugMenuActions(): List<AppManagementMenuAction> = listOf(
+        AppManagementMenuAction(
+            text = getString(R.string.auto_task_debug_clear),
+            onClick = viewModel::clearLiveLogs
+        )
+    )
+
+    companion object {
+        private const val EXTRA_TASK_ID = "taskId"
+
+        fun startIntent(context: Context, taskId: String): Intent =
+            Intent(context, AutoTaskDebugActivity::class.java).putExtra(EXTRA_TASK_ID, taskId)
+    }
+}

@@ -1,1 +1,42 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5FcHViUmVnZXgKCmludGVybmFsIGRhdGEgY2xhc3MgRXB1YkRpcmVjdEJ5dGVSYW5nZSgKICAgIHZhbCBzdGFydDogTG9uZywKICAgIHZhbCBlbmRJbmNsdXNpdmU6IExvbmcKKSB7CiAgICB2YWwgbGVuZ3RoOiBMb25nIGdldCgpID0gZW5kSW5jbHVzaXZlIC0gc3RhcnQgKyAxTAp9CgppbnRlcm5hbCBvYmplY3QgRXB1YkRpcmVjdFJhbmdlUG9saWN5IHsKCiAgICBmdW4gcGFyc2UoaGVhZGVyOiBTdHJpbmc/LCBzaXplOiBMb25nKTogRXB1YkRpcmVjdEJ5dGVSYW5nZT8gewogICAgICAgIGlmIChoZWFkZXIuaXNOdWxsT3JCbGFuaygpIHx8IHNpemUgPD0gMEwpIHJldHVybiBudWxsCiAgICAgICAgdmFsIG1hdGNoID0gUkFOR0VfSEVBREVSLm1hdGNoRW50aXJlKGhlYWRlci50cmltKCkpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIHZhbHVlID0gbWF0Y2guZ3JvdXBWYWx1ZXNbMV0udHJpbSgpCiAgICAgICAgaWYgKCctJyAhaW4gdmFsdWUpIHJldHVybiBudWxsCiAgICAgICAgdmFsIHN0YXJ0VGV4dCA9IHZhbHVlLnN1YnN0cmluZ0JlZm9yZSgnLScpLnRyaW0oKQogICAgICAgIHZhbCBlbmRUZXh0ID0gdmFsdWUuc3Vic3RyaW5nQWZ0ZXIoJy0nKS50cmltKCkKICAgICAgICBpZiAoc3RhcnRUZXh0LmlzQmxhbmsoKSkgewogICAgICAgICAgICB2YWwgc3VmZml4TGVuZ3RoID0gZW5kVGV4dC50b0xvbmdPck51bGwoKT8uY29lcmNlQXRNb3N0KHNpemUpID86IHJldHVybiBudWxsCiAgICAgICAgICAgIGlmIChzdWZmaXhMZW5ndGggPD0gMEwpIHJldHVybiBudWxsCiAgICAgICAgICAgIHJldHVybiBFcHViRGlyZWN0Qnl0ZVJhbmdlKHNpemUgLSBzdWZmaXhMZW5ndGgsIHNpemUgLSAxTCkKICAgICAgICB9CiAgICAgICAgdmFsIHN0YXJ0ID0gc3RhcnRUZXh0LnRvTG9uZ09yTnVsbCgpID86IHJldHVybiBudWxsCiAgICAgICAgaWYgKHN0YXJ0ICFpbiAwIHVudGlsIHNpemUpIHJldHVybiBudWxsCiAgICAgICAgdmFsIGVuZCA9IGVuZFRleHQudG9Mb25nT3JOdWxsKCk/LmNvZXJjZUF0TW9zdChzaXplIC0gMUwpID86IChzaXplIC0gMUwpCiAgICAgICAgaWYgKGVuZCA8IHN0YXJ0KSByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBFcHViRGlyZWN0Qnl0ZVJhbmdlKHN0YXJ0LCBlbmQpCiAgICB9CgogICAgZnVuIHNob3VsZFByZXBhcmVEaXNrQ2FjaGUoaGVhZGVyOiBTdHJpbmc/LCBzaXplOiBMb25nPyk6IEJvb2xlYW4gewogICAgICAgIGlmIChzaXplID09IG51bGwpIHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiBwYXJzZShoZWFkZXIsIHNpemUpPy5zdGFydD8ubGV0IHsgaXQgPiAwTCB9ID09IHRydWUKICAgIH0KCiAgICBwcml2YXRlIHZhbCBSQU5HRV9IRUFERVIgPSBFcHViUmVnZXguY29tcGlsZSgKICAgICAgICAiYnl0ZXNcXHMqPVxccyooW14sXSspIiwKICAgICAgICBSZWdleE9wdGlvbi5JR05PUkVfQ0FTRQogICAgKQp9Cg==
+package io.legado.app.model.localBook.epubcore.direct
+
+import io.legado.app.model.localBook.epubcore.EpubRegex
+
+internal data class EpubDirectByteRange(
+    val start: Long,
+    val endInclusive: Long
+) {
+    val length: Long get() = endInclusive - start + 1L
+}
+
+internal object EpubDirectRangePolicy {
+
+    fun parse(header: String?, size: Long): EpubDirectByteRange? {
+        if (header.isNullOrBlank() || size <= 0L) return null
+        val match = RANGE_HEADER.matchEntire(header.trim()) ?: return null
+        val value = match.groupValues[1].trim()
+        if ('-' !in value) return null
+        val startText = value.substringBefore('-').trim()
+        val endText = value.substringAfter('-').trim()
+        if (startText.isBlank()) {
+            val suffixLength = endText.toLongOrNull()?.coerceAtMost(size) ?: return null
+            if (suffixLength <= 0L) return null
+            return EpubDirectByteRange(size - suffixLength, size - 1L)
+        }
+        val start = startText.toLongOrNull() ?: return null
+        if (start !in 0 until size) return null
+        val end = endText.toLongOrNull()?.coerceAtMost(size - 1L) ?: (size - 1L)
+        if (end < start) return null
+        return EpubDirectByteRange(start, end)
+    }
+
+    fun shouldPrepareDiskCache(header: String?, size: Long?): Boolean {
+        if (size == null) return false
+        return parse(header, size)?.start?.let { it > 0L } == true
+    }
+
+    private val RANGE_HEADER = EpubRegex.compile(
+        "bytes\\s*=\\s*([^,]+)",
+        RegexOption.IGNORE_CASE
+    )
+}

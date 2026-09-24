@@ -1,1 +1,43 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUnNzQXJ0aWNsZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwoKQERhbwppbnRlcmZhY2UgUnNzQXJ0aWNsZURhbyB7CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIHJzc0FydGljbGVzIHdoZXJlIG9yaWdpbiA9IDpvcmlnaW4gYW5kIGxpbmsgPSA6bGluayBhbmQgc29ydCA9IDpzb3J0IikKICAgIGZ1biBnZXQob3JpZ2luOiBTdHJpbmcsIGxpbms6IFN0cmluZywgc29ydDogU3RyaW5nKTogUnNzQXJ0aWNsZT8KCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20gcnNzQXJ0aWNsZXMgd2hlcmUgb3JpZ2luID0gOm9yaWdpbiBhbmQgbGluayA9IDpsaW5rIikKICAgIGZ1biBnZXRCeUxpbmsob3JpZ2luOiBTdHJpbmcsIGxpbms6IFN0cmluZyk6IFJzc0FydGljbGU/CgogICAgQFF1ZXJ5KAogICAgICAgICIiInNlbGVjdCB0MS5saW5rLCB0MS5zb3J0LCB0MS5vcmlnaW4sIHQxLmBvcmRlcmAsIHQxLnRpdGxlLCB0MS5jb250ZW50LCAKICAgICAgICAgICAgdDEuZGVzY3JpcHRpb24sIHQxLmltYWdlLCB0MS5gZ3JvdXBgLCB0MS5wdWJEYXRlLCB0MS52YXJpYWJsZSwgdDEudHlwZSwgdDEuZHVyUG9zLCBpZk51bGwodDIucmVhZCwgMCkgYXMgcmVhZAogICAgICAgIGZyb20gcnNzQXJ0aWNsZXMgYXMgdDEgbGVmdCBqb2luIHJzc1JlYWRSZWNvcmRzIGFzIHQyCiAgICAgICAgb24gdDEubGluayA9IHQyLnJlY29yZCAgd2hlcmUgdDEub3JpZ2luID0gOm9yaWdpbiBhbmQgdDEuc29ydCA9IDpzb3J0CiAgICAgICAgb3JkZXIgYnkgYG9yZGVyYCBkZXNjIiIiCiAgICApCiAgICBmdW4gZmxvd0J5T3JpZ2luU29ydChvcmlnaW46IFN0cmluZywgc29ydDogU3RyaW5nKTogRmxvdzxMaXN0PFJzc0FydGljbGU+PgoKICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQogICAgZnVuIGluc2VydCh2YXJhcmcgcnNzQXJ0aWNsZTogUnNzQXJ0aWNsZSkKCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuSUdOT1JFKQogICAgZnVuIGFwcGVuZCh2YXJhcmcgcnNzQXJ0aWNsZTogUnNzQXJ0aWNsZSkKCiAgICBAUXVlcnkoImRlbGV0ZSBmcm9tIHJzc0FydGljbGVzIHdoZXJlIG9yaWdpbiA9IDpvcmlnaW4gYW5kIHNvcnQgPSA6c29ydCBhbmQgYG9yZGVyYCA8IDpvcmRlciIpCiAgICBmdW4gY2xlYXJPbGQob3JpZ2luOiBTdHJpbmcsIHNvcnQ6IFN0cmluZywgb3JkZXI6IExvbmcpCgogICAgQFVwZGF0ZQogICAgZnVuIHVwZGF0ZSh2YXJhcmcgcnNzQXJ0aWNsZTogUnNzQXJ0aWNsZSkKCiAgICBAUXVlcnkoInVwZGF0ZSByc3NBcnRpY2xlcyBzZXQgb3JpZ2luID0gOm9yaWdpbiB3aGVyZSBvcmlnaW4gPSA6b2xkT3JpZ2luIikKICAgIGZ1biB1cGRhdGVPcmlnaW4ob3JpZ2luOiBTdHJpbmcsIG9sZE9yaWdpbjogU3RyaW5nKQoKICAgIEBRdWVyeSgiZGVsZXRlIGZyb20gcnNzQXJ0aWNsZXMgd2hlcmUgb3JpZ2luID0gOm9yaWdpbiIpCiAgICBmdW4gZGVsZXRlKG9yaWdpbjogU3RyaW5nKQoKfQ==
+package io.legado.app.data.dao
+
+import androidx.room.*
+import io.legado.app.data.entities.RssArticle
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface RssArticleDao {
+
+    @Query("select * from rssArticles where origin = :origin and link = :link and sort = :sort")
+    fun get(origin: String, link: String, sort: String): RssArticle?
+
+    @Query("select * from rssArticles where origin = :origin and link = :link")
+    fun getByLink(origin: String, link: String): RssArticle?
+
+    @Query(
+        """select t1.link, t1.sort, t1.origin, t1.`order`, t1.title, t1.content, 
+            t1.description, t1.image, t1.`group`, t1.pubDate, t1.variable, t1.type, t1.durPos, ifNull(t2.read, 0) as read
+        from rssArticles as t1 left join rssReadRecords as t2
+        on t1.link = t2.record  where t1.origin = :origin and t1.sort = :sort
+        order by `order` desc"""
+    )
+    fun flowByOriginSort(origin: String, sort: String): Flow<List<RssArticle>>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg rssArticle: RssArticle)
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    fun append(vararg rssArticle: RssArticle)
+
+    @Query("delete from rssArticles where origin = :origin and sort = :sort and `order` < :order")
+    fun clearOld(origin: String, sort: String, order: Long)
+
+    @Update
+    fun update(vararg rssArticle: RssArticle)
+
+    @Query("update rssArticles set origin = :origin where origin = :oldOrigin")
+    fun updateOrigin(origin: String, oldOrigin: String)
+
+    @Query("delete from rssArticles where origin = :origin")
+    fun delete(origin: String)
+
+}

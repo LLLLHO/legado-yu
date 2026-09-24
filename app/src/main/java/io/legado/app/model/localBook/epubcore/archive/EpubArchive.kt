@@ -1,1 +1,34 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5hcmNoaXZlCgppbXBvcnQgamF2YS5pby5DbG9zZWFibGUKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5SW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEudXRpbC5Mb2NhbGUKCmludGVyZmFjZSBFcHViQXJjaGl2ZSA6IENsb3NlYWJsZSB7CiAgICBmdW4gZXhpc3RzKHBhdGg6IFN0cmluZyk6IEJvb2xlYW4KICAgIGZ1biBsaXN0KCk6IExpc3Q8U3RyaW5nPgogICAgZnVuIGNhbm9uaWNhbFBhdGgocGF0aDogU3RyaW5nKTogU3RyaW5nPyB7CiAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBFcHViUGF0aC5ub3JtYWxpemUocGF0aCkKICAgICAgICB2YXIgY2FzZUluc2Vuc2l0aXZlTWF0Y2g6IFN0cmluZz8gPSBudWxsCiAgICAgICAgbGlzdCgpLmZvckVhY2ggeyBlbnRyeSAtPgogICAgICAgICAgICB2YWwgY2FuZGlkYXRlID0gRXB1YlBhdGgubm9ybWFsaXplKGVudHJ5KQogICAgICAgICAgICBpZiAoY2FuZGlkYXRlID09IG5vcm1hbGl6ZWQpIHJldHVybiBjYW5kaWRhdGUKICAgICAgICAgICAgaWYgKGNhc2VJbnNlbnNpdGl2ZU1hdGNoID09IG51bGwgJiYKICAgICAgICAgICAgICAgIGNhbmRpZGF0ZS5sb3dlcmNhc2UoTG9jYWxlLlJPT1QpID09IG5vcm1hbGl6ZWQubG93ZXJjYXNlKExvY2FsZS5ST09UKQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIGNhc2VJbnNlbnNpdGl2ZU1hdGNoID0gY2FuZGlkYXRlCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGNhc2VJbnNlbnNpdGl2ZU1hdGNoCiAgICB9CiAgICBmdW4gcmVhZEJ5dGVzKHBhdGg6IFN0cmluZywgbWF4Qnl0ZXM6IExvbmcgPSBERUZBVUxUX01BWF9FTlRSWV9CWVRFUyk6IEJ5dGVBcnJheQogICAgZnVuIGVudHJ5U2l6ZShwYXRoOiBTdHJpbmcpOiBMb25nPyA9IG51bGwKICAgIGZ1biBvcGVuU3RyZWFtKHBhdGg6IFN0cmluZyk6IElucHV0U3RyZWFtID0gQnl0ZUFycmF5SW5wdXRTdHJlYW0ocmVhZEJ5dGVzKHBhdGgpKQoKICAgIGZ1biByZWFkVGV4dChwYXRoOiBTdHJpbmcpOiBTdHJpbmcgPSByZWFkQnl0ZXMocGF0aCkudG9TdHJpbmcoQ2hhcnNldHMuVVRGXzgpCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIERFRkFVTFRfTUFYX0VOVFJZX0JZVEVTID0gMzJMICogMTAyNEwgKiAxMDI0TAogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.archive
+
+import java.io.Closeable
+import java.io.ByteArrayInputStream
+import java.io.InputStream
+import java.util.Locale
+
+interface EpubArchive : Closeable {
+    fun exists(path: String): Boolean
+    fun list(): List<String>
+    fun canonicalPath(path: String): String? {
+        val normalized = EpubPath.normalize(path)
+        var caseInsensitiveMatch: String? = null
+        list().forEach { entry ->
+            val candidate = EpubPath.normalize(entry)
+            if (candidate == normalized) return candidate
+            if (caseInsensitiveMatch == null &&
+                candidate.lowercase(Locale.ROOT) == normalized.lowercase(Locale.ROOT)
+            ) {
+                caseInsensitiveMatch = candidate
+            }
+        }
+        return caseInsensitiveMatch
+    }
+    fun readBytes(path: String, maxBytes: Long = DEFAULT_MAX_ENTRY_BYTES): ByteArray
+    fun entrySize(path: String): Long? = null
+    fun openStream(path: String): InputStream = ByteArrayInputStream(readBytes(path))
+
+    fun readText(path: String): String = readBytes(path).toString(Charsets.UTF_8)
+
+    companion object {
+        const val DEFAULT_MAX_ENTRY_BYTES = 32L * 1024L * 1024L
+    }
+}

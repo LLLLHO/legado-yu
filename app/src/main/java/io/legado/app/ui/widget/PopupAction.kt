@@ -1,1 +1,74 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkLndpZGdldC5Qb3B1cFdpbmRvdwppbXBvcnQgaW8ubGVnYWRvLmFwcC5iYXNlLmFkYXB0ZXIuSXRlbVZpZXdIb2xkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5hZGFwdGVyLlJlY3ljbGVyQWRhcHRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5JdGVtVGV4dEJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuUG9wdXBBY3Rpb25CaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5kaWFsb2dzLlNlbGVjdEl0ZW0KaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZHBUb1B4CmltcG9ydCBzcGxpdHRpZXMuc3lzdGVtc2VydmljZXMubGF5b3V0SW5mbGF0ZXIKCmNsYXNzIFBvcHVwQWN0aW9uKHByaXZhdGUgdmFsIGNvbnRleHQ6IENvbnRleHQpIDoKICAgIFBvcHVwV2luZG93KFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuV1JBUF9DT05URU5ULCBWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLldSQVBfQ09OVEVOVCkgewoKICAgIHZhbCBiaW5kaW5nID0gUG9wdXBBY3Rpb25CaW5kaW5nLmluZmxhdGUoY29udGV4dC5sYXlvdXRJbmZsYXRlcikKICAgIHZhbCBhZGFwdGVyIGJ5IGxhenkgewogICAgICAgIEFkYXB0ZXIoY29udGV4dCkuYXBwbHkgewogICAgICAgICAgICBzZXRIYXNTdGFibGVJZHModHJ1ZSkKICAgICAgICB9CiAgICB9CiAgICB2YXIgb25BY3Rpb25DbGljazogKChhY3Rpb246IFN0cmluZykgLT4gVW5pdCk/ID0gbnVsbAoKICAgIGluaXQgewogICAgICAgIGNvbnRlbnRWaWV3ID0gYmluZGluZy5yb290CgogICAgICAgIGlzVG91Y2hhYmxlID0gdHJ1ZQogICAgICAgIGlzT3V0c2lkZVRvdWNoYWJsZSA9IGZhbHNlCiAgICAgICAgaXNGb2N1c2FibGUgPSB0cnVlCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLkxPTExJUE9QKSB7CiAgICAgICAgICAgIGVsZXZhdGlvbiA9IDE0Zi5kcFRvUHgoKQogICAgICAgIH0KCiAgICAgICAgYmluZGluZy5yZWN5Y2xlclZpZXcuYWRhcHRlciA9IGFkYXB0ZXIKICAgIH0KCiAgICBmdW4gc2V0SXRlbXMoaXRlbXM6IExpc3Q8U2VsZWN0SXRlbTxTdHJpbmc+PikgewogICAgICAgIGFkYXB0ZXIuc2V0SXRlbXMoaXRlbXMpCiAgICB9CgogICAgaW5uZXIgY2xhc3MgQWRhcHRlcihjb250ZXh0OiBDb250ZXh0KSA6CiAgICAgICAgUmVjeWNsZXJBZGFwdGVyPFNlbGVjdEl0ZW08U3RyaW5nPiwgSXRlbVRleHRCaW5kaW5nPihjb250ZXh0KSB7CgogICAgICAgIG92ZXJyaWRlIGZ1biBnZXRJdGVtSWQocG9zaXRpb246IEludCk6IExvbmcgewogICAgICAgICAgICByZXR1cm4gcG9zaXRpb24udG9Mb25nKCkKICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBnZXRWaWV3QmluZGluZyhwYXJlbnQ6IFZpZXdHcm91cCk6IEl0ZW1UZXh0QmluZGluZyB7CiAgICAgICAgICAgIHJldHVybiBJdGVtVGV4dEJpbmRpbmcuaW5mbGF0ZShpbmZsYXRlciwgcGFyZW50LCBmYWxzZSkKICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biBjb252ZXJ0KAogICAgICAgICAgICBob2xkZXI6IEl0ZW1WaWV3SG9sZGVyLAogICAgICAgICAgICBiaW5kaW5nOiBJdGVtVGV4dEJpbmRpbmcsCiAgICAgICAgICAgIGl0ZW06IFNlbGVjdEl0ZW08U3RyaW5nPiwKICAgICAgICAgICAgcGF5bG9hZHM6IE11dGFibGVMaXN0PEFueT4KICAgICAgICApIHsKICAgICAgICAgICAgd2l0aChiaW5kaW5nKSB7CiAgICAgICAgICAgICAgICB0ZXh0Vmlldy50ZXh0ID0gaXRlbS50aXRsZQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gcmVnaXN0ZXJMaXN0ZW5lcihob2xkZXI6IEl0ZW1WaWV3SG9sZGVyLCBiaW5kaW5nOiBJdGVtVGV4dEJpbmRpbmcpIHsKICAgICAgICAgICAgaG9sZGVyLml0ZW1WaWV3LnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgICAgICBnZXRJdGVtKGhvbGRlci5sYXlvdXRQb3NpdGlvbik/LmxldCB7IGl0ZW0gLT4KICAgICAgICAgICAgICAgICAgICBvbkFjdGlvbkNsaWNrPy5pbnZva2UoaXRlbS52YWx1ZSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.ui.widget
+
+import android.content.Context
+import android.os.Build
+import android.view.ViewGroup
+import android.widget.PopupWindow
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.databinding.ItemTextBinding
+import io.legado.app.databinding.PopupActionBinding
+import io.legado.app.lib.dialogs.SelectItem
+import io.legado.app.utils.dpToPx
+import splitties.systemservices.layoutInflater
+
+class PopupAction(private val context: Context) :
+    PopupWindow(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT) {
+
+    val binding = PopupActionBinding.inflate(context.layoutInflater)
+    val adapter by lazy {
+        Adapter(context).apply {
+            setHasStableIds(true)
+        }
+    }
+    var onActionClick: ((action: String) -> Unit)? = null
+
+    init {
+        contentView = binding.root
+
+        isTouchable = true
+        isOutsideTouchable = false
+        isFocusable = true
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.LOLLIPOP) {
+            elevation = 14f.dpToPx()
+        }
+
+        binding.recyclerView.adapter = adapter
+    }
+
+    fun setItems(items: List<SelectItem<String>>) {
+        adapter.setItems(items)
+    }
+
+    inner class Adapter(context: Context) :
+        RecyclerAdapter<SelectItem<String>, ItemTextBinding>(context) {
+
+        override fun getItemId(position: Int): Long {
+            return position.toLong()
+        }
+
+        override fun getViewBinding(parent: ViewGroup): ItemTextBinding {
+            return ItemTextBinding.inflate(inflater, parent, false)
+        }
+
+        override fun convert(
+            holder: ItemViewHolder,
+            binding: ItemTextBinding,
+            item: SelectItem<String>,
+            payloads: MutableList<Any>
+        ) {
+            with(binding) {
+                textView.text = item.title
+            }
+        }
+
+        override fun registerListener(holder: ItemViewHolder, binding: ItemTextBinding) {
+            holder.itemView.setOnClickListener {
+                getItem(holder.layoutPosition)?.let { item ->
+                    onActionClick?.invoke(item.value)
+                }
+            }
+        }
+    }
+
+}

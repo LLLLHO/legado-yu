@@ -1,1 +1,12 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29yb3V0aW5lCgppbXBvcnQga290bGluLmNvcm91dGluZXMuY2FuY2VsbGF0aW9uLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgoKY2xhc3MgQWN0aXZlbHlDYW5jZWxFeGNlcHRpb24gOiBDYW5jZWxsYXRpb25FeGNlcHRpb24oKSB7CgogICAgb3ZlcnJpZGUgZnVuIGZpbGxJblN0YWNrVHJhY2UoKTogVGhyb3dhYmxlIHsKICAgICAgICBzdGFja1RyYWNlID0gZW1wdHlBcnJheSgpCiAgICAgICAgcmV0dXJuIHRoaXMKICAgIH0KCn0K
+package io.legado.app.help.coroutine
+
+import kotlin.coroutines.cancellation.CancellationException
+
+class ActivelyCancelException : CancellationException() {
+
+    override fun fillInStackTrace(): Throwable {
+        stackTrace = emptyArray()
+        return this
+    }
+
+}

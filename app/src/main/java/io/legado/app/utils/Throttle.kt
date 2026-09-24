@@ -1,1 +1,16 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgpAU3VwcHJlc3MoInVudXNlZCIpCmNsYXNzIFRocm90dGxlPFQ+KAogICAgd2FpdDogTG9uZyA9IDBMLAogICAgbGVhZGluZzogQm9vbGVhbiA9IHRydWUsCiAgICB0cmFpbGluZzogQm9vbGVhbiA9IHRydWUsCiAgICBmdW5jOiAoKSAtPiBUCikgOiBEZWJvdW5jZTxUPih3YWl0LCB3YWl0LCBsZWFkaW5nLCB0cmFpbGluZywgZnVuYykKCmZ1biA8VD4gdGhyb3R0bGUoCiAgICB3YWl0OiBMb25nID0gMEwsCiAgICBsZWFkaW5nOiBCb29sZWFuID0gdHJ1ZSwKICAgIHRyYWlsaW5nOiBCb29sZWFuID0gdHJ1ZSwKICAgIGZ1bmM6ICgpIC0+IFQKKSA9IFRocm90dGxlKHdhaXQsIGxlYWRpbmcsIHRyYWlsaW5nLCBmdW5jKQo=
+package io.legado.app.utils
+
+@Suppress("unused")
+class Throttle<T>(
+    wait: Long = 0L,
+    leading: Boolean = true,
+    trailing: Boolean = true,
+    func: () -> T
+) : Debounce<T>(wait, wait, leading, trailing, func)
+
+fun <T> throttle(
+    wait: Long = 0L,
+    leading: Boolean = true,
+    trailing: Boolean = true,
+    func: () -> T
+) = Throttle(wait, leading, trailing, func)

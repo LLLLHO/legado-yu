@@ -1,1 +1,174 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgb2todHRwMy5IdHRwVXJsLkNvbXBhbmlvbi50b0h0dHBVcmxPck51bGwKaW1wb3J0IGtvdGxpbi5yYW5kb20uUmFuZG9tCgovKioKICogQ29kZWMgZm9yIHRoZSBjbGlwYm9hcmQgaW1wb3J0IGNvZGVzIHVzZWQgYnkgTHVveWFjaGVuZy9sZWdhZG8tRS4KICoKICogS2VlcCB0aGUgdG9rZW4gdGFibGUgYW5kIGVudmVsb3BlIGNvbXBhdGlibGUgd2l0aCB0aGUgdXBzdHJlYW0gaW1wbGVtZW50YXRpb24gc28gY29kZXMgY2FuIGJlCiAqIGV4Y2hhbmdlZCBiZXR3ZWVuIHRoZSB0d28gYXBwcy4gUGFyc2luZyBpcyBpbnRlbnRpb25hbGx5IHN0cmljdGVyIHRoYW4gdXBzdHJlYW06IG1hbGZvcm1lZAogKiBtZXRhZGF0YSByZXR1cm5zIGEgZmFpbHVyZSBpbnN0ZWFkIG9mIHRocm93aW5nIGZyb20gYSBzdWJzdHJpbmcgb3BlcmF0aW9uIGluIHRoZSBVSSB0aHJlYWQuCiAqLwpvYmplY3QgU2hpYmJvbGV0aENvZGVjIHsKCiAgICBjb25zdCB2YWwgTUFYX0NPREVfQ0hBUlMgPSAxNiAqIDEwMjQKCiAgICBjb25zdCB2YWwgQk9PS19TT1VSQ0UgPSAic3kiCiAgICBjb25zdCB2YWwgUlNTX1NPVVJDRSA9ICJkeSIKICAgIGNvbnN0IHZhbCBESUNUX1JVTEUgPSAiemQiCiAgICBjb25zdCB2YWwgUkVQTEFDRV9SVUxFID0gImpoIgogICAgY29uc3QgdmFsIFRPQ19SVUxFID0gIm1sIgogICAgY29uc3QgdmFsIFRUU19SVUxFID0gImxkIgoKICAgIHByaXZhdGUgY29uc3QgdmFsIFVSTF9NQVJLRVIgPSAiI0w6IgogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUlMTElTX1BSRUZJWF9TQ0FMRSA9IDFfMDAwXzAwMEwKCiAgICBwcml2YXRlIHZhbCBtYXBwaW5ncyA9IGxpbmtlZE1hcE9mKAogICAgICAgICJodHRwczovLyIgdG8gbGlzdE9mKFVSTF9NQVJLRVIpLAogICAgICAgICIuIiB0byBsaXN0T2YoIueUtSIsICLlupciLCAi5Z6rIiwgIuauvyIsICLjgIIiKSwKICAgICAgICAiJSIgdG8gbGlzdE9mKCLnmb0iLCAi55m+IiwgIuaLnCIsICLmkYYiLCAi8J+SryIpLAogICAgICAgICIvIiB0byBsaXN0T2YoIuadoCIsICLliJoiLCAi6ZKiIiwgIuWylyIsICLwn465IiksCiAgICAgICAgInppcCIgdG8gbGlzdE9mKCLljosiLCAi5LqaIiwgIuWRgCIsICLniZkiLCAi8J+mhiIpLAogICAgICAgICJqc29uIiB0byBsaXN0T2YoIuS4siIsICLnqb8iLCAi6Ii5IiwgIuS8oCIsICLwn5qiIiksCiAgICAgICAgIjQiIHRvIGxpc3RPZigi5ZubIiwgIuaYryIsICLml7YiLCAi5LidIiwgIvCflZMiKSwKICAgICAgICAiNSIgdG8gbGlzdE9mKCLkupQiLCAi5q2mIiwgIuivryIsICLli78iLCAi8J+VlCIpLAogICAgICAgICI2IiB0byBsaXN0T2YoIuWFrSIsICLliJgiLCAi55WZIiwgIumZhiIsICLwn5WVIiksCiAgICAgICAgIjAiIHRvIGxpc3RPZigi6Zu2IiwgIuWPpiIsICLnjrIiLCAi54G1IiwgIuKPsCIpLAogICAgICAgICJjb20iIHRvIGxpc3RPZigi8J+bnDEiLCAi8J+MkDEiLCAi8J+MjzEiKSwKICAgICAgICAiY24iIHRvIGxpc3RPZigi8J+bnDIiLCAi8J+MkDIiLCAi8J+MjzIiKSwKICAgICAgICAibmV0IiB0byBsaXN0T2YoIvCfm5wzIiwgIvCfjJAzIiwgIvCfjI8zIiksCiAgICAgICAgIm9yZyIgdG8gbGlzdE9mKCLwn5ucNyIsICLwn4yQNyIsICLwn4yPNyIpLAogICAgICAgICJ4eXoiIHRvIGxpc3RPZigi8J+bnDgiLCAi8J+MkDgiLCAi8J+MjzgiKSwKICAgICAgICAibWUiIHRvIGxpc3RPZigi8J+bnDkiLCAi8J+MkDkiLCAi8J+MjzkiKQogICAgKQoKICAgIHByaXZhdGUgdmFsIHNvcnRlZE1hcHBpbmdLZXlzID0gbWFwcGluZ3Mua2V5cy5zb3J0ZWRCeURlc2NlbmRpbmcoU3RyaW5nOjpsZW5ndGgpCgogICAgcHJpdmF0ZSB2YWwgcmV2ZXJzZU1hcHBpbmdzID0gbWFwcGluZ3MuZmxhdE1hcCB7IChvcmlnaW5hbCwgcmVwbGFjZW1lbnRzKSAtPgogICAgICAgIHJlcGxhY2VtZW50cy5tYXAgeyByZXBsYWNlbWVudCAtPiByZXBsYWNlbWVudCB0byBvcmlnaW5hbCB9CiAgICB9LnNvcnRlZEJ5RGVzY2VuZGluZyB7IChyZXBsYWNlbWVudCwgXykgLT4gcmVwbGFjZW1lbnQubGVuZ3RoIH0KCiAgICBkYXRhIGNsYXNzIFBheWxvYWQoCiAgICAgICAgdmFsIHVybDogU3RyaW5nLAogICAgICAgIHZhbCB0eXBlOiBTdHJpbmcsCiAgICAgICAgdmFsIGN1c3RvbVdvcmQ6IFN0cmluZywKICAgICAgICB2YWwgZXhwaXJlc0F0TWlsbGlzOiBMb25nPwogICAgKSB7CiAgICAgICAgZnVuIGlzRXhwaXJlZChub3dNaWxsaXM6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSk6IEJvb2xlYW4gewogICAgICAgICAgICByZXR1cm4gZXhwaXJlc0F0TWlsbGlzPy5sZXQgeyBpdCA8IG5vd01pbGxpcyB9ID09IHRydWUKICAgICAgICB9CiAgICB9CgogICAgZnVuIGxvb2tzTGlrZUNvZGUodGV4dDogU3RyaW5nPyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB0ZXh0ICE9IG51bGwgJiYgdGV4dC5sZW5ndGggPD0gTUFYX0NPREVfQ0hBUlMgJiYgdGV4dC5jb250YWlucyhVUkxfTUFSS0VSKQogICAgfQoKICAgIGZ1biBjYW5FbmNvZGVVcmwodXJsOiBTdHJpbmcpOiBCb29sZWFuID0gdmFsaWRhdGVkSHR0cHNVcmwodXJsKSAhPSBudWxsCgogICAgZnVuIGVuY29kZSgKICAgICAgICB1cmw6IFN0cmluZywKICAgICAgICB0eXBlOiBTdHJpbmcsCiAgICAgICAgdGltZU1pbGxpczogTG9uZyA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpLAogICAgICAgIGV4cGlyeURheXM6IEludCA9IDAKICAgICk6IFJlc3VsdDxTdHJpbmc+ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgIHJlcXVpcmUoY2FuRW5jb2RlVXJsKHVybCkpIHsKICAgICAgICAgICAgIk9ubHkgSFRUUFMgZGlyZWN0IGxpbmtzIGNhbiBiZSBjb252ZXJ0ZWQgdG8gYW4gaW1wb3J0IGNvZGUiCiAgICAgICAgfQogICAgICAgIHJlcXVpcmUodHlwZSBpbiBzdXBwb3J0ZWRUeXBlcykgeyAiVW5zdXBwb3J0ZWQgaW1wb3J0IGNvZGUgdHlwZTogJHR5cGUiIH0KICAgICAgICByZXF1aXJlKGV4cGlyeURheXMgPj0gMCkgeyAiRXhwaXJ5IGRheXMgbXVzdCBub3QgYmUgbmVnYXRpdmUiIH0KCiAgICAgICAgdmFsIG5vcm1hbGl6ZWRVcmwgPSByZXF1aXJlTm90TnVsbCh2YWxpZGF0ZWRIdHRwc1VybCh1cmwpKQogICAgICAgIHZhbCByYW5kb20gPSBSYW5kb20odGltZU1pbGxpcykKICAgICAgICB2YWwgZW5jb2RlZFVybCA9IGJ1aWxkU3RyaW5nKG5vcm1hbGl6ZWRVcmwubGVuZ3RoKSB7CiAgICAgICAgICAgIHZhciBpbmRleCA9IDAKICAgICAgICAgICAgd2hpbGUgKGluZGV4IDwgbm9ybWFsaXplZFVybC5sZW5ndGgpIHsKICAgICAgICAgICAgICAgIHZhbCBrZXkgPSBzb3J0ZWRNYXBwaW5nS2V5cy5maXJzdE9yTnVsbCB7IG5vcm1hbGl6ZWRVcmwuc3RhcnRzV2l0aChpdCwgaW5kZXgpIH0KICAgICAgICAgICAgICAgIGlmIChrZXkgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgICAgIGFwcGVuZChub3JtYWxpemVkVXJsW2luZGV4XSkKICAgICAgICAgICAgICAgICAgICBpbmRleCsrCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHZhbCByZXBsYWNlbWVudHMgPSByZXF1aXJlTm90TnVsbChtYXBwaW5nc1trZXldKQogICAgICAgICAgICAgICAgICAgIGFwcGVuZChyZXBsYWNlbWVudHNbcmFuZG9tLm5leHRJbnQocmVwbGFjZW1lbnRzLnNpemUpXSkKICAgICAgICAgICAgICAgICAgICBpbmRleCArPSBrZXkubGVuZ3RoCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIGV4cGlyZXNBdCA9IGlmIChleHBpcnlEYXlzID09IDApIHsKICAgICAgICAgICAgMEwKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBNYXRoLmFkZEV4YWN0KAogICAgICAgICAgICAgICAgdGltZU1pbGxpcywKICAgICAgICAgICAgICAgIE1hdGgubXVsdGlwbHlFeGFjdChleHBpcnlEYXlzLnRvTG9uZygpLCAyNEwgKiA2MEwgKiA2MEwgKiAxMDAwTCkKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICB2YWwgZXhwaXJ5UHJlZml4ID0gZXhwaXJlc0F0LnRvU3RyaW5nKCkudGFrZSg3KQogICAgICAgICLlpI3liLblj6Pku6TliLDpmIXor7vlr7zlhaUkZW5jb2RlZFVybO+8gSR0eXBlwqkkZXhwaXJ5UHJlZml4wqVTaWdtYV4iCiAgICB9CgogICAgZnVuIGRlY29kZSh0ZXh0OiBTdHJpbmcpOiBSZXN1bHQ8UGF5bG9hZD4gPSBydW5DYXRjaGluZyB7CiAgICAgICAgcmVxdWlyZSh0ZXh0Lmxlbmd0aCA8PSBNQVhfQ09ERV9DSEFSUykgeyAiSW1wb3J0IGNvZGUgaXMgdG9vIGxvbmciIH0KICAgICAgICB2YWwgbWFya2VySW5kZXggPSB0ZXh0LmluZGV4T2YoVVJMX01BUktFUikKICAgICAgICByZXF1aXJlKG1hcmtlckluZGV4ID49IDApIHsgIkltcG9ydCBjb2RlIG1hcmtlciBpcyBtaXNzaW5nIiB9CgogICAgICAgIHZhbCB1cmxFbmQgPSB0ZXh0LmluZGV4T2YoJ++8gScsIG1hcmtlckluZGV4KS5sZXQgeyBpZiAoaXQgPj0gMCkgaXQgZWxzZSB0ZXh0Lmxlbmd0aCB9CiAgICAgICAgcmVxdWlyZSh1cmxFbmQgPiBtYXJrZXJJbmRleCkgeyAiSW1wb3J0IGNvZGUgVVJMIGlzIG1pc3NpbmciIH0KICAgICAgICB2YXIgdXJsID0gdGV4dC5zdWJzdHJpbmcobWFya2VySW5kZXgsIHVybEVuZCkKICAgICAgICByZXZlcnNlTWFwcGluZ3MuZm9yRWFjaCB7IChyZXBsYWNlbWVudCwgb3JpZ2luYWwpIC0+CiAgICAgICAgICAgIHVybCA9IHVybC5yZXBsYWNlKHJlcGxhY2VtZW50LCBvcmlnaW5hbCkKICAgICAgICB9CiAgICAgICAgcmVxdWlyZSh1cmwubm9uZSB7IGl0LmlzV2hpdGVzcGFjZSgpIHx8IGl0LmlzSVNPQ29udHJvbCgpIH0pIHsgIkltcG9ydCBjb2RlIFVSTCBpcyBpbnZhbGlkIiB9CiAgICAgICAgdmFsIHBhcnNlZFVybCA9IHVybC50b0h0dHBVcmxPck51bGwoKQogICAgICAgICAgICA/OiB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkltcG9ydCBjb2RlIFVSTCBpcyBpbnZhbGlkIikKICAgICAgICByZXF1aXJlKHBhcnNlZFVybC5pc0h0dHBzICYmIHBhcnNlZFVybC51c2VybmFtZS5pc0VtcHR5KCkgJiYgcGFyc2VkVXJsLnBhc3N3b3JkLmlzRW1wdHkoKSkgewogICAgICAgICAgICAiSW1wb3J0IGNvZGUgVVJMIGlzIGludmFsaWQiCiAgICAgICAgfQogICAgICAgIHVybCA9IHBhcnNlZFVybC50b1N0cmluZygpCgogICAgICAgIGlmICh1cmxFbmQgPT0gdGV4dC5sZW5ndGgpIHsKICAgICAgICAgICAgcmV0dXJuQHJ1bkNhdGNoaW5nIFBheWxvYWQodXJsLCAiIiwgIiIsIG51bGwpCiAgICAgICAgfQoKICAgICAgICB2YWwgdHlwZVN0YXJ0ID0gdXJsRW5kICsgMQogICAgICAgIHZhbCBleHBpcnlTZXBhcmF0b3IgPSB0ZXh0LmluZGV4T2YoJ8KpJywgdHlwZVN0YXJ0KQogICAgICAgIHZhbCB0eXBlID0gaWYgKGV4cGlyeVNlcGFyYXRvciA+PSB0eXBlU3RhcnQpIHsKICAgICAgICAgICAgdGV4dC5zdWJzdHJpbmcodHlwZVN0YXJ0LCBleHBpcnlTZXBhcmF0b3IpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdGV4dC5zdWJzdHJpbmcodHlwZVN0YXJ0KS50cmltKCkKICAgICAgICB9CgogICAgICAgIHZhciBjdXN0b21Xb3JkID0gIiIKICAgICAgICB2YXIgZXhwaXJlc0F0TWlsbGlzOiBMb25nPyA9IG51bGwKICAgICAgICBpZiAoZXhwaXJ5U2VwYXJhdG9yID49IDApIHsKICAgICAgICAgICAgdmFsIGN1c3RvbVNlcGFyYXRvciA9IHRleHQuaW5kZXhPZignwqUnLCBleHBpcnlTZXBhcmF0b3IgKyAxKQogICAgICAgICAgICByZXF1aXJlKGN1c3RvbVNlcGFyYXRvciA+IGV4cGlyeVNlcGFyYXRvcikgeyAiSW1wb3J0IGNvZGUgZXhwaXJ5IG1ldGFkYXRhIGlzIGludmFsaWQiIH0KICAgICAgICAgICAgdmFsIGV4cGlyeVByZWZpeCA9IHRleHQuc3Vic3RyaW5nKGV4cGlyeVNlcGFyYXRvciArIDEsIGN1c3RvbVNlcGFyYXRvcikKICAgICAgICAgICAgdmFsIHByZWZpeFZhbHVlID0gZXhwaXJ5UHJlZml4LnRvTG9uZ09yTnVsbCgpCiAgICAgICAgICAgICAgICA/OiB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkltcG9ydCBjb2RlIGV4cGlyeSBtZXRhZGF0YSBpcyBpbnZhbGlkIikKICAgICAgICAgICAgaWYgKHByZWZpeFZhbHVlID4gMCkgewogICAgICAgICAgICAgICAgZXhwaXJlc0F0TWlsbGlzID0gTWF0aC5tdWx0aXBseUV4YWN0KHByZWZpeFZhbHVlLCBNSUxMSVNfUFJFRklYX1NDQUxFKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBzdWZmaXhFbmQgPSB0ZXh0LmluZGV4T2YoJ14nLCBjdXN0b21TZXBhcmF0b3IgKyAxKQogICAgICAgICAgICAgICAgLmxldCB7IGlmIChpdCA+PSAwKSBpdCBlbHNlIHRleHQubGVuZ3RoIH0KICAgICAgICAgICAgY3VzdG9tV29yZCA9IHRleHQuc3Vic3RyaW5nKGN1c3RvbVNlcGFyYXRvciArIDEsIHN1ZmZpeEVuZCkKICAgICAgICB9CgogICAgICAgIFBheWxvYWQodXJsLCB0eXBlLCBjdXN0b21Xb3JkLCBleHBpcmVzQXRNaWxsaXMpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdmFsaWRhdGVkSHR0cHNVcmwodmFsdWU6IFN0cmluZyk6IFN0cmluZz8gewogICAgICAgIGlmICh2YWx1ZS5hbnkgeyBpdC5pc1doaXRlc3BhY2UoKSB8fCBpdC5pc0lTT0NvbnRyb2woKSB9KSByZXR1cm4gbnVsbAogICAgICAgIHZhbCBwYXJzZWQgPSB2YWx1ZS50b0h0dHBVcmxPck51bGwoKSA/OiByZXR1cm4gbnVsbAogICAgICAgIGlmICghcGFyc2VkLmlzSHR0cHMgfHwgcGFyc2VkLnVzZXJuYW1lLmlzTm90RW1wdHkoKSB8fCBwYXJzZWQucGFzc3dvcmQuaXNOb3RFbXB0eSgpKSByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBwYXJzZWQudG9TdHJpbmcoKQogICAgfQoKICAgIHZhbCBzdXBwb3J0ZWRUeXBlcyA9IHNldE9mKAogICAgICAgIEJPT0tfU09VUkNFLAogICAgICAgIFJTU19TT1VSQ0UsCiAgICAgICAgRElDVF9SVUxFLAogICAgICAgIFJFUExBQ0VfUlVMRSwKICAgICAgICBUT0NfUlVMRSwKICAgICAgICBUVFNfUlVMRQogICAgKQp9Cg==
+package io.legado.app.utils
+
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import kotlin.random.Random
+
+/**
+ * Codec for the clipboard import codes used by Luoyacheng/legado-E.
+ *
+ * Keep the token table and envelope compatible with the upstream implementation so codes can be
+ * exchanged between the two apps. Parsing is intentionally stricter than upstream: malformed
+ * metadata returns a failure instead of throwing from a substring operation in the UI thread.
+ */
+object ShibbolethCodec {
+
+    const val MAX_CODE_CHARS = 16 * 1024
+
+    const val BOOK_SOURCE = "sy"
+    const val RSS_SOURCE = "dy"
+    const val DICT_RULE = "zd"
+    const val REPLACE_RULE = "jh"
+    const val TOC_RULE = "ml"
+    const val TTS_RULE = "ld"
+
+    private const val URL_MARKER = "#L:"
+    private const val MILLIS_PREFIX_SCALE = 1_000_000L
+
+    private val mappings = linkedMapOf(
+        "https://" to listOf(URL_MARKER),
+        "." to listOf("电", "店", "垫", "殿", "。"),
+        "%" to listOf("白", "百", "拜", "摆", "💯"),
+        "/" to listOf("杠", "刚", "钢", "岗", "🎹"),
+        "zip" to listOf("压", "亚", "呀", "牙", "🦆"),
+        "json" to listOf("串", "穿", "船", "传", "🚢"),
+        "4" to listOf("四", "是", "时", "丝", "🕓"),
+        "5" to listOf("五", "武", "误", "勿", "🕔"),
+        "6" to listOf("六", "刘", "留", "陆", "🕕"),
+        "0" to listOf("零", "另", "玲", "灵", "⏰"),
+        "com" to listOf("🛜1", "🌐1", "🌏1"),
+        "cn" to listOf("🛜2", "🌐2", "🌏2"),
+        "net" to listOf("🛜3", "🌐3", "🌏3"),
+        "org" to listOf("🛜7", "🌐7", "🌏7"),
+        "xyz" to listOf("🛜8", "🌐8", "🌏8"),
+        "me" to listOf("🛜9", "🌐9", "🌏9")
+    )
+
+    private val sortedMappingKeys = mappings.keys.sortedByDescending(String::length)
+
+    private val reverseMappings = mappings.flatMap { (original, replacements) ->
+        replacements.map { replacement -> replacement to original }
+    }.sortedByDescending { (replacement, _) -> replacement.length }
+
+    data class Payload(
+        val url: String,
+        val type: String,
+        val customWord: String,
+        val expiresAtMillis: Long?
+    ) {
+        fun isExpired(nowMillis: Long = System.currentTimeMillis()): Boolean {
+            return expiresAtMillis?.let { it < nowMillis } == true
+        }
+    }
+
+    fun looksLikeCode(text: String?): Boolean {
+        return text != null && text.length <= MAX_CODE_CHARS && text.contains(URL_MARKER)
+    }
+
+    fun canEncodeUrl(url: String): Boolean = validatedHttpsUrl(url) != null
+
+    fun encode(
+        url: String,
+        type: String,
+        timeMillis: Long = System.currentTimeMillis(),
+        expiryDays: Int = 0
+    ): Result<String> = runCatching {
+        require(canEncodeUrl(url)) {
+            "Only HTTPS direct links can be converted to an import code"
+        }
+        require(type in supportedTypes) { "Unsupported import code type: $type" }
+        require(expiryDays >= 0) { "Expiry days must not be negative" }
+
+        val normalizedUrl = requireNotNull(validatedHttpsUrl(url))
+        val random = Random(timeMillis)
+        val encodedUrl = buildString(normalizedUrl.length) {
+            var index = 0
+            while (index < normalizedUrl.length) {
+                val key = sortedMappingKeys.firstOrNull { normalizedUrl.startsWith(it, index) }
+                if (key == null) {
+                    append(normalizedUrl[index])
+                    index++
+                } else {
+                    val replacements = requireNotNull(mappings[key])
+                    append(replacements[random.nextInt(replacements.size)])
+                    index += key.length
+                }
+            }
+        }
+        val expiresAt = if (expiryDays == 0) {
+            0L
+        } else {
+            Math.addExact(
+                timeMillis,
+                Math.multiplyExact(expiryDays.toLong(), 24L * 60L * 60L * 1000L)
+            )
+        }
+        val expiryPrefix = expiresAt.toString().take(7)
+        "复制口令到阅读导入$encodedUrl！$type©$expiryPrefix¥Sigma^"
+    }
+
+    fun decode(text: String): Result<Payload> = runCatching {
+        require(text.length <= MAX_CODE_CHARS) { "Import code is too long" }
+        val markerIndex = text.indexOf(URL_MARKER)
+        require(markerIndex >= 0) { "Import code marker is missing" }
+
+        val urlEnd = text.indexOf('！', markerIndex).let { if (it >= 0) it else text.length }
+        require(urlEnd > markerIndex) { "Import code URL is missing" }
+        var url = text.substring(markerIndex, urlEnd)
+        reverseMappings.forEach { (replacement, original) ->
+            url = url.replace(replacement, original)
+        }
+        require(url.none { it.isWhitespace() || it.isISOControl() }) { "Import code URL is invalid" }
+        val parsedUrl = url.toHttpUrlOrNull()
+            ?: throw IllegalArgumentException("Import code URL is invalid")
+        require(parsedUrl.isHttps && parsedUrl.username.isEmpty() && parsedUrl.password.isEmpty()) {
+            "Import code URL is invalid"
+        }
+        url = parsedUrl.toString()
+
+        if (urlEnd == text.length) {
+            return@runCatching Payload(url, "", "", null)
+        }
+
+        val typeStart = urlEnd + 1
+        val expirySeparator = text.indexOf('©', typeStart)
+        val type = if (expirySeparator >= typeStart) {
+            text.substring(typeStart, expirySeparator)
+        } else {
+            text.substring(typeStart).trim()
+        }
+
+        var customWord = ""
+        var expiresAtMillis: Long? = null
+        if (expirySeparator >= 0) {
+            val customSeparator = text.indexOf('¥', expirySeparator + 1)
+            require(customSeparator > expirySeparator) { "Import code expiry metadata is invalid" }
+            val expiryPrefix = text.substring(expirySeparator + 1, customSeparator)
+            val prefixValue = expiryPrefix.toLongOrNull()
+                ?: throw IllegalArgumentException("Import code expiry metadata is invalid")
+            if (prefixValue > 0) {
+                expiresAtMillis = Math.multiplyExact(prefixValue, MILLIS_PREFIX_SCALE)
+            }
+            val suffixEnd = text.indexOf('^', customSeparator + 1)
+                .let { if (it >= 0) it else text.length }
+            customWord = text.substring(customSeparator + 1, suffixEnd)
+        }
+
+        Payload(url, type, customWord, expiresAtMillis)
+    }
+
+    private fun validatedHttpsUrl(value: String): String? {
+        if (value.any { it.isWhitespace() || it.isISOControl() }) return null
+        val parsed = value.toHttpUrlOrNull() ?: return null
+        if (!parsed.isHttps || parsed.username.isNotEmpty() || parsed.password.isNotEmpty()) return null
+        return parsed.toString()
+    }
+
+    val supportedTypes = setOf(
+        BOOK_SOURCE,
+        RSS_SOURCE,
+        DICT_RULE,
+        REPLACE_RULE,
+        TOC_RULE,
+        TTS_RULE
+    )
+}

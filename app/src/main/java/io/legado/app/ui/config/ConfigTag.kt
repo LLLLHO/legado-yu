@@ -1,1 +1,16 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmNvbmZpZwoKb2JqZWN0IENvbmZpZ1RhZyB7CgogICAgY29uc3QgdmFsIE9USEVSX0NPTkZJRyA9ICJvdGhlckNvbmZpZyIKICAgIGNvbnN0IHZhbCBORVRXT1JLX0ROU19DT05GSUcgPSAibmV0d29ya0Ruc0NvbmZpZyIKICAgIGNvbnN0IHZhbCBUSEVNRV9DT05GSUcgPSAidGhlbWVDb25maWciCiAgICBjb25zdCB2YWwgQkFDS1VQX0NPTkZJRyA9ICJiYWNrdXBDb25maWciCiAgICBjb25zdCB2YWwgQUlfQ09ORklHID0gImFpQ29uZmlnIgogICAgY29uc3QgdmFsIENPVkVSX0NPTkZJRyA9ICJjb3ZlckNvbmZpZyIKICAgIGNvbnN0IHZhbCBXRUxDT01FX0NPTkZJRyA9ICJ3ZWxjb21lQ29uZmlnIgogICAgY29uc3QgdmFsIERJU0NPVkVSWV9TVUJTQ1JJUFRJT05fQ09ORklHID0gImRpc2NvdmVyeVN1YnNjcmlwdGlvbkNvbmZpZyIKICAgIGNvbnN0IHZhbCBESVNDT1ZFUllfQ09ORklHID0gImRpc2NvdmVyeUNvbmZpZyIKICAgIGNvbnN0IHZhbCBTVUJTQ1JJUFRJT05fQ09ORklHID0gInN1YnNjcmlwdGlvbkNvbmZpZyIKCn0K
+package io.legado.app.ui.config
+
+object ConfigTag {
+
+    const val OTHER_CONFIG = "otherConfig"
+    const val NETWORK_DNS_CONFIG = "networkDnsConfig"
+    const val THEME_CONFIG = "themeConfig"
+    const val BACKUP_CONFIG = "backupConfig"
+    const val AI_CONFIG = "aiConfig"
+    const val COVER_CONFIG = "coverConfig"
+    const val WELCOME_CONFIG = "welcomeConfig"
+    const val DISCOVERY_SUBSCRIPTION_CONFIG = "discoverySubscriptionConfig"
+    const val DISCOVERY_CONFIG = "discoveryConfig"
+    const val SUBSCRIPTION_CONFIG = "subscriptionConfig"
+
+}

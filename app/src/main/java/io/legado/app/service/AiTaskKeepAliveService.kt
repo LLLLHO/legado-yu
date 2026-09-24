@@ -1,1 +1,98 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UKCmltcG9ydCBhbmRyb2lkLmFwcC5QZW5kaW5nSW50ZW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRyb2lkLm9zLlBvd2VyTWFuYWdlcgppbXBvcnQgYW5kcm9pZHguY29yZS5hcHAuTm90aWZpY2F0aW9uQ29tcGF0CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlU2VydmljZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBDb25zdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5Ob3RpZmljYXRpb25JZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmFpLkFpVGFza0tlZXBBbGl2ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS5tYWluLk1haW5BY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hY3Rpdml0eVBlbmRpbmdJbnRlbnQKaW1wb3J0IHNwbGl0dGllcy5zeXN0ZW1zZXJ2aWNlcy5ub3RpZmljYXRpb25NYW5hZ2VyCmltcG9ydCBzcGxpdHRpZXMuc3lzdGVtc2VydmljZXMucG93ZXJNYW5hZ2VyCgpjbGFzcyBBaVRhc2tLZWVwQWxpdmVTZXJ2aWNlIDogQmFzZVNlcnZpY2UoKSB7CgogICAgcHJpdmF0ZSB2YWwgd2FrZUxvY2s6IFBvd2VyTWFuYWdlci5XYWtlTG9jayBieSBsYXp5IHsKICAgICAgICBwb3dlck1hbmFnZXIubmV3V2FrZUxvY2soUG93ZXJNYW5hZ2VyLlBBUlRJQUxfV0FLRV9MT0NLLCAibGVnYWRvOkFpVGFza0tlZXBBbGl2ZVNlcnZpY2UiKQogICAgICAgICAgICAuYXBwbHkgeyBzZXRSZWZlcmVuY2VDb3VudGVkKGZhbHNlKSB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uU3RhcnRDb21tYW5kKGludGVudDogSW50ZW50PywgZmxhZ3M6IEludCwgc3RhcnRJZDogSW50KTogSW50IHsKICAgICAgICB3aGVuIChpbnRlbnQ/LmFjdGlvbikgewogICAgICAgICAgICBBQ1RJT05fU1RPUCAtPiB7CiAgICAgICAgICAgICAgICByZWxlYXNlV2FrZUxvY2soKQogICAgICAgICAgICAgICAgc3RvcFNlbGYoKQogICAgICAgICAgICAgICAgcmV0dXJuIHN1cGVyLm9uU3RhcnRDb21tYW5kKGludGVudCwgZmxhZ3MsIHN0YXJ0SWQpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgQUNUSU9OX1JFRlJFU0ggLT4gewogICAgICAgICAgICAgICAgc3luY1dha2VMb2NrKCkKICAgICAgICAgICAgICAgIHVwTm90aWZpY2F0aW9uKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gc3VwZXIub25TdGFydENvbW1hbmQoaW50ZW50LCBmbGFncywgc3RhcnRJZCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gc3RhcnRGb3JlZ3JvdW5kTm90aWZpY2F0aW9uKCkgewogICAgICAgIHN5bmNXYWtlTG9jaygpCiAgICAgICAgc3RhcnRGb3JlZ3JvdW5kKE5vdGlmaWNhdGlvbklkLkFpVGFza1NlcnZpY2UsIGNyZWF0ZU5vdGlmaWNhdGlvbigpLmJ1aWxkKCkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdXBOb3RpZmljYXRpb24oKSB7CiAgICAgICAgc3luY1dha2VMb2NrKCkKICAgICAgICBub3RpZmljYXRpb25NYW5hZ2VyLm5vdGlmeShOb3RpZmljYXRpb25JZC5BaVRhc2tTZXJ2aWNlLCBjcmVhdGVOb3RpZmljYXRpb24oKS5idWlsZCgpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHN5bmNXYWtlTG9jaygpIHsKICAgICAgICBpZiAoQWlUYXNrS2VlcEFsaXZlLmFjdGl2ZUNvdW50ID4gMCkgewogICAgICAgICAgICBpZiAoIXdha2VMb2NrLmlzSGVsZCkgewogICAgICAgICAgICAgICAgd2FrZUxvY2suYWNxdWlyZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZWxlYXNlV2FrZUxvY2soKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWxlYXNlV2FrZUxvY2soKSB7CiAgICAgICAgaWYgKHdha2VMb2NrLmlzSGVsZCkgewogICAgICAgICAgICB3YWtlTG9jay5yZWxlYXNlKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY3JlYXRlTm90aWZpY2F0aW9uKCk6IE5vdGlmaWNhdGlvbkNvbXBhdC5CdWlsZGVyIHsKICAgICAgICB2YWwgY291bnQgPSBBaVRhc2tLZWVwQWxpdmUuYWN0aXZlQ291bnQuY29lcmNlQXRMZWFzdCgxKQogICAgICAgIHZhbCB0YXNrcyA9IEFpVGFza0tlZXBBbGl2ZS5hY3RpdmVUYXNrU25hcHNob3QoKQogICAgICAgIHZhbCB0ZXh0ID0gaWYgKGNvdW50ID4gMSkgewogICAgICAgICAgICB0YXNrcy50YWtlKDMpCiAgICAgICAgICAgICAgICAuam9pblRvU3RyaW5nKCJcbiIpIHsgIiR7aXQudGl0bGV977yaJHtpdC5kaXNwbGF5VGV4dH0iIH0KICAgICAgICAgICAgICAgIC5pZkJsYW5rIHsgIui/mOaciSAkY291bnQg5LiqIEFJIOS7u+WKoei/kOihjOS4rSIgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIEFpVGFza0tlZXBBbGl2ZS5jb250ZW50CiAgICAgICAgfQogICAgICAgIHZhbCB0aXRsZSA9IGlmIChjb3VudCA+IDEpICJBSeS7u+WKoeWkhOeQhuS4rSDCtyAkY291bnQg5LiqIiBlbHNlIEFpVGFza0tlZXBBbGl2ZS50aXRsZQogICAgICAgIHJldHVybiBOb3RpZmljYXRpb25Db21wYXQuQnVpbGRlcih0aGlzLCBBcHBDb25zdC5jaGFubmVsSWRBaVRhc2spCiAgICAgICAgICAgIC5zZXRTbWFsbEljb24oUi5kcmF3YWJsZS5pY193ZWJfc2VydmljZV9ub3RpKQogICAgICAgICAgICAuc2V0Q29udGVudFRpdGxlKHRpdGxlKQogICAgICAgICAgICAuc2V0Q29udGVudFRleHQodGV4dC5saW5lU2VxdWVuY2UoKS5maXJzdE9yTnVsbCgpLm9yRW1wdHkoKSkKICAgICAgICAgICAgLnNldFN0eWxlKE5vdGlmaWNhdGlvbkNvbXBhdC5CaWdUZXh0U3R5bGUoKS5iaWdUZXh0KHRleHQpKQogICAgICAgICAgICAuc2V0T25nb2luZyh0cnVlKQogICAgICAgICAgICAuc2V0T25seUFsZXJ0T25jZSh0cnVlKQogICAgICAgICAgICAuc2V0VmlzaWJpbGl0eShOb3RpZmljYXRpb25Db21wYXQuVklTSUJJTElUWV9QVUJMSUMpCiAgICAgICAgICAgIC5zZXRGb3JlZ3JvdW5kU2VydmljZUJlaGF2aW9yKE5vdGlmaWNhdGlvbkNvbXBhdC5GT1JFR1JPVU5EX1NFUlZJQ0VfSU1NRURJQVRFKQogICAgICAgICAgICAuc2V0Q29udGVudEludGVudChhY3Rpdml0eVBlbmRpbmdJbnRlbnQ8TWFpbkFjdGl2aXR5PigiYWlUYXNrIikpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRGVzdHJveSgpIHsKICAgICAgICByZWxlYXNlV2FrZUxvY2soKQogICAgICAgIHN1cGVyLm9uRGVzdHJveSgpCiAgICAgICAgbm90aWZpY2F0aW9uTWFuYWdlci5jYW5jZWwoTm90aWZpY2F0aW9uSWQuQWlUYXNrU2VydmljZSkKICAgIH0KCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBjb25zdCB2YWwgQUNUSU9OX1JFRlJFU0ggPSAiaW8ubGVnYWRvLmFwcC5hY3Rpb24uQUlfVEFTS19SRUZSRVNIIgogICAgICAgIGNvbnN0IHZhbCBBQ1RJT05fU1RPUCA9ICJpby5sZWdhZG8uYXBwLmFjdGlvbi5BSV9UQVNLX1NUT1AiCiAgICB9Cn0K
+package io.legado.app.service
+
+import android.app.PendingIntent
+import android.content.Intent
+import android.os.PowerManager
+import androidx.core.app.NotificationCompat
+import io.legado.app.R
+import io.legado.app.base.BaseService
+import io.legado.app.constant.AppConst
+import io.legado.app.constant.NotificationId
+import io.legado.app.help.ai.AiTaskKeepAlive
+import io.legado.app.ui.main.MainActivity
+import io.legado.app.utils.activityPendingIntent
+import splitties.systemservices.notificationManager
+import splitties.systemservices.powerManager
+
+class AiTaskKeepAliveService : BaseService() {
+
+    private val wakeLock: PowerManager.WakeLock by lazy {
+        powerManager.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "legado:AiTaskKeepAliveService")
+            .apply { setReferenceCounted(false) }
+    }
+
+    override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        when (intent?.action) {
+            ACTION_STOP -> {
+                releaseWakeLock()
+                stopSelf()
+                return super.onStartCommand(intent, flags, startId)
+            }
+            ACTION_REFRESH -> {
+                syncWakeLock()
+                upNotification()
+            }
+        }
+        return super.onStartCommand(intent, flags, startId)
+    }
+
+    override fun startForegroundNotification() {
+        syncWakeLock()
+        startForeground(NotificationId.AiTaskService, createNotification().build())
+    }
+
+    private fun upNotification() {
+        syncWakeLock()
+        notificationManager.notify(NotificationId.AiTaskService, createNotification().build())
+    }
+
+    private fun syncWakeLock() {
+        if (AiTaskKeepAlive.activeCount > 0) {
+            if (!wakeLock.isHeld) {
+                wakeLock.acquire()
+            }
+        } else {
+            releaseWakeLock()
+        }
+    }
+
+    private fun releaseWakeLock() {
+        if (wakeLock.isHeld) {
+            wakeLock.release()
+        }
+    }
+
+    private fun createNotification(): NotificationCompat.Builder {
+        val count = AiTaskKeepAlive.activeCount.coerceAtLeast(1)
+        val tasks = AiTaskKeepAlive.activeTaskSnapshot()
+        val text = if (count > 1) {
+            tasks.take(3)
+                .joinToString("\n") { "${it.title}：${it.displayText}" }
+                .ifBlank { "还有 $count 个 AI 任务运行中" }
+        } else {
+            AiTaskKeepAlive.content
+        }
+        val title = if (count > 1) "AI任务处理中 · $count 个" else AiTaskKeepAlive.title
+        return NotificationCompat.Builder(this, AppConst.channelIdAiTask)
+            .setSmallIcon(R.drawable.ic_web_service_noti)
+            .setContentTitle(title)
+            .setContentText(text.lineSequence().firstOrNull().orEmpty())
+            .setStyle(NotificationCompat.BigTextStyle().bigText(text))
+            .setOngoing(true)
+            .setOnlyAlertOnce(true)
+            .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
+            .setForegroundServiceBehavior(NotificationCompat.FOREGROUND_SERVICE_IMMEDIATE)
+            .setContentIntent(activityPendingIntent<MainActivity>("aiTask"))
+    }
+
+    override fun onDestroy() {
+        releaseWakeLock()
+        super.onDestroy()
+        notificationManager.cancel(NotificationId.AiTaskService)
+    }
+
+    companion object {
+        const val ACTION_REFRESH = "io.legado.app.action.AI_TASK_REFRESH"
+        const val ACTION_STOP = "io.legado.app.action.AI_TASK_STOP"
+    }
+}

@@ -1,1 +1,45 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLmRyYXdhYmxlLkRyYXdhYmxlCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUuR2xpZGUKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5SZXF1ZXN0QnVpbGRlcgppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLlJlcXVlc3RNYW5hZ2VyCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUucmVxdWVzdC5SZXF1ZXN0T3B0aW9ucwppbXBvcnQgY29tLmJ1bXB0ZWNoLmdsaWRlLnJlcXVlc3QudGFyZ2V0LlRhcmdldAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmdsaWRlLk9rSHR0cE1vZGVsTG9hZGVyCmltcG9ydCBpby5ub3RpZXMubWFya3dvbi5NYXJrd29uCmltcG9ydCBpby5ub3RpZXMubWFya3dvbi5leHQudGFibGVzLlRhYmxlUGx1Z2luCmltcG9ydCBpby5ub3RpZXMubWFya3dvbi5odG1sLkh0bWxQbHVnaW4KaW1wb3J0IGlvLm5vdGllcy5tYXJrd29uLmltYWdlLkFzeW5jRHJhd2FibGUKaW1wb3J0IGlvLm5vdGllcy5tYXJrd29uLmltYWdlLmdsaWRlLkdsaWRlSW1hZ2VzUGx1Z2luCgppbnRlcm5hbCBmdW4gY3JlYXRlQm9va0luZm9NYXJrd29uKGNvbnRleHQ6IENvbnRleHQsIHNvdXJjZVVybDogU3RyaW5nLCBpbWFnZU1heFdpZHRoOiBJbnQpOiBNYXJrd29uIHsKICAgIHJldHVybiBNYXJrd29uLmJ1aWxkZXIoY29udGV4dCkKICAgICAgICAudXNlUGx1Z2luKEdsaWRlSW1hZ2VzUGx1Z2luLmNyZWF0ZShCb29rSW5mb0ludHJvSW1hZ2VTdG9yZShHbGlkZS53aXRoKGNvbnRleHQpLCBzb3VyY2VVcmwsIGltYWdlTWF4V2lkdGgpKSkKICAgICAgICAudXNlUGx1Z2luKEh0bWxQbHVnaW4uY3JlYXRlKCkpCiAgICAgICAgLnVzZVBsdWdpbihUYWJsZVBsdWdpbi5jcmVhdGUoY29udGV4dCkpCiAgICAgICAgLmJ1aWxkKCkKfQoKLyoqIFJlcXVlc3Qgb3B0aW9ucyBiZWxvbmcgdG8gaW50cm8gaW1hZ2VzLCBuZXZlciB0byB0aGUgc2hhcmVkIEFjdGl2aXR5IFJlcXVlc3RNYW5hZ2VyLiAqLwppbnRlcm5hbCBjbGFzcyBCb29rSW5mb0ludHJvSW1hZ2VTdG9yZSgKICAgIHByaXZhdGUgdmFsIHJlcXVlc3RNYW5hZ2VyOiBSZXF1ZXN0TWFuYWdlciwKICAgIHNvdXJjZVVybDogU3RyaW5nLAogICAgaW1hZ2VNYXhXaWR0aDogSW50CikgOiBHbGlkZUltYWdlc1BsdWdpbi5HbGlkZVN0b3JlIHsKICAgIHByaXZhdGUgdmFsIG9wdGlvbnMgPSBSZXF1ZXN0T3B0aW9ucygpCiAgICAgICAgLm92ZXJyaWRlKGltYWdlTWF4V2lkdGguY29lcmNlQXRMZWFzdCgxKSkKICAgICAgICAuZW5jb2RlUXVhbGl0eSg4OCkKICAgICAgICAuc2V0KE9rSHR0cE1vZGVsTG9hZGVyLnNvdXJjZU9yaWdpbk9wdGlvbiwgc291cmNlVXJsKQoKICAgIG92ZXJyaWRlIGZ1biBsb2FkKGRyYXdhYmxlOiBBc3luY0RyYXdhYmxlKTogUmVxdWVzdEJ1aWxkZXI8RHJhd2FibGU+ID0KICAgICAgICBsb2FkKGRyYXdhYmxlLmRlc3RpbmF0aW9uKQoKICAgIGludGVybmFsIGZ1biBsb2FkKGRlc3RpbmF0aW9uOiBTdHJpbmcpOiBSZXF1ZXN0QnVpbGRlcjxEcmF3YWJsZT4gPQogICAgICAgIHJlcXVlc3RNYW5hZ2VyLmxvYWQoZGVzdGluYXRpb24pLmFwcGx5KG9wdGlvbnMpCgogICAgb3ZlcnJpZGUgZnVuIGNhbmNlbCh0YXJnZXQ6IFRhcmdldDwqPikgewogICAgICAgIHJlcXVlc3RNYW5hZ2VyLmNsZWFyKHRhcmdldCkKICAgIH0KfQo=
+package io.legado.app.ui.book.info
+
+import android.content.Context
+import android.graphics.drawable.Drawable
+import com.bumptech.glide.Glide
+import com.bumptech.glide.RequestBuilder
+import com.bumptech.glide.RequestManager
+import com.bumptech.glide.request.RequestOptions
+import com.bumptech.glide.request.target.Target
+import io.legado.app.help.glide.OkHttpModelLoader
+import io.noties.markwon.Markwon
+import io.noties.markwon.ext.tables.TablePlugin
+import io.noties.markwon.html.HtmlPlugin
+import io.noties.markwon.image.AsyncDrawable
+import io.noties.markwon.image.glide.GlideImagesPlugin
+
+internal fun createBookInfoMarkwon(context: Context, sourceUrl: String, imageMaxWidth: Int): Markwon {
+    return Markwon.builder(context)
+        .usePlugin(GlideImagesPlugin.create(BookInfoIntroImageStore(Glide.with(context), sourceUrl, imageMaxWidth)))
+        .usePlugin(HtmlPlugin.create())
+        .usePlugin(TablePlugin.create(context))
+        .build()
+}
+
+/** Request options belong to intro images, never to the shared Activity RequestManager. */
+internal class BookInfoIntroImageStore(
+    private val requestManager: RequestManager,
+    sourceUrl: String,
+    imageMaxWidth: Int
+) : GlideImagesPlugin.GlideStore {
+    private val options = RequestOptions()
+        .override(imageMaxWidth.coerceAtLeast(1))
+        .encodeQuality(88)
+        .set(OkHttpModelLoader.sourceOriginOption, sourceUrl)
+
+    override fun load(drawable: AsyncDrawable): RequestBuilder<Drawable> =
+        load(drawable.destination)
+
+    internal fun load(destination: String): RequestBuilder<Drawable> =
+        requestManager.load(destination).apply(options)
+
+    override fun cancel(target: Target<*>) {
+        requestManager.clear(target)
+    }
+}

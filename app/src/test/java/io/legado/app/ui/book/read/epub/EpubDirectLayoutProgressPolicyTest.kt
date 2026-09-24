@@ -1,1 +1,22 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViRGlyZWN0TGF5b3V0UHJvZ3Jlc3NQb2xpY3lUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIHByZXNlcnZlc1Byb2dyZXNzV2hlblBhZ2VDb3VudENoYW5nZXMoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIEVwdWJEaXJlY3RMYXlvdXRQcm9ncmVzc1BvbGljeS5yZW1hcFBhZ2VJbmRleCgwLCAxMCwgMjApKQogICAgICAgIGFzc2VydEVxdWFscygxMSwgRXB1YkRpcmVjdExheW91dFByb2dyZXNzUG9saWN5LnJlbWFwUGFnZUluZGV4KDUsIDEwLCAyMCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDE5LCBFcHViRGlyZWN0TGF5b3V0UHJvZ3Jlc3NQb2xpY3kucmVtYXBQYWdlSW5kZXgoOSwgMTAsIDIwKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgRXB1YkRpcmVjdExheW91dFByb2dyZXNzUG9saWN5LnJlbWFwUGFnZUluZGV4KDUsIDIwLCAxMCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBoYW5kbGVzU2luZ2xlUGFnZUFuZEludmFsaWRDb3VudHMoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIEVwdWJEaXJlY3RMYXlvdXRQcm9ncmVzc1BvbGljeS5yZW1hcFBhZ2VJbmRleCgzLCAxLCAyMCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIEVwdWJEaXJlY3RMYXlvdXRQcm9ncmVzc1BvbGljeS5yZW1hcFBhZ2VJbmRleCgzLCAyMCwgMSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIEVwdWJEaXJlY3RMYXlvdXRQcm9ncmVzc1BvbGljeS5yZW1hcFBhZ2VJbmRleCgtMiwgMCwgMCkpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class EpubDirectLayoutProgressPolicyTest {
+
+    @Test
+    fun preservesProgressWhenPageCountChanges() {
+        assertEquals(0, EpubDirectLayoutProgressPolicy.remapPageIndex(0, 10, 20))
+        assertEquals(11, EpubDirectLayoutProgressPolicy.remapPageIndex(5, 10, 20))
+        assertEquals(19, EpubDirectLayoutProgressPolicy.remapPageIndex(9, 10, 20))
+        assertEquals(2, EpubDirectLayoutProgressPolicy.remapPageIndex(5, 20, 10))
+    }
+
+    @Test
+    fun handlesSinglePageAndInvalidCounts() {
+        assertEquals(0, EpubDirectLayoutProgressPolicy.remapPageIndex(3, 1, 20))
+        assertEquals(0, EpubDirectLayoutProgressPolicy.remapPageIndex(3, 20, 1))
+        assertEquals(0, EpubDirectLayoutProgressPolicy.remapPageIndex(-2, 0, 0))
+    }
+}

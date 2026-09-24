@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAud2ViVmlldwoKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLndpZGdldC5GcmFtZUxheW91dAppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LmFwcC5BcHBDb21wYXRBY3Rpdml0eQoKLyoqIEVtcHR5IGRlYnVnLW9ubHkgaG9zdCBmb3IgcmVhbCBEaWFsb2dGcmFnbWVudCBhbmQgbXVsdGlwbGUtV2ViVmlldyBsaWZlY3ljbGUgdGVzdHMuICovCmNsYXNzIFdlYlZpZXdEaWFsb2dMaWZlY3ljbGVUZXN0QWN0aXZpdHkgOiBBcHBDb21wYXRBY3Rpdml0eSgpIHsKICAgIGxhdGVpbml0IHZhciB0ZXN0Um9vdDogRnJhbWVMYXlvdXQKICAgICAgICBwcml2YXRlIHNldAoKICAgIG92ZXJyaWRlIGZ1biBvbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGU6IEJ1bmRsZT8pIHsKICAgICAgICBzdXBlci5vbkNyZWF0ZShzYXZlZEluc3RhbmNlU3RhdGUpCiAgICAgICAgdGVzdFJvb3QgPSBGcmFtZUxheW91dCh0aGlzKQogICAgICAgIHNldENvbnRlbnRWaWV3KHRlc3RSb290KQogICAgfQp9Cg==
+package io.legado.app.help.webView
+
+import android.os.Bundle
+import android.widget.FrameLayout
+import androidx.appcompat.app.AppCompatActivity
+
+/** Empty debug-only host for real DialogFragment and multiple-WebView lifecycle tests. */
+class WebViewDialogLifecycleTestActivity : AppCompatActivity() {
+    lateinit var testRoot: FrameLayout
+        private set
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        testRoot = FrameLayout(this)
+        setContentView(testRoot)
+    }
+}

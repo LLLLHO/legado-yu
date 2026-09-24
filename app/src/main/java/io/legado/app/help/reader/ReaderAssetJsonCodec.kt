@@ -1,1 +1,47 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyCgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25FbGVtZW50CmltcG9ydCBjb20uZ29vZ2xlLmdzb24uc3RyZWFtLkpzb25Xcml0ZXIKaW1wb3J0IGphdmEudXRpbC5CYXNlNjQKCi8qKiBPcHRpb25hbCByZXNvdXJjZXMgaW4gUkVEMDE7IG9sZCBSZWVkZW4gZmllbGRzIGFuZCB0aGUgZ3ppcCBKU09OIGNvbnRhaW5lciBzdGF5IGludGFjdC4gKi8Kb2JqZWN0IFJlYWRlckFzc2V0SnNvbkNvZGVjIHsKICAgIGNvbnN0IHZhbCBNQVhfQllURVMgPSAyNCAqIDEwMjQgKiAxMDI0CiAgICBjb25zdCB2YWwgTUFYX0NPVU5UID0gMTI4CgogICAgZnVuIHJlYWQodmFsdWU6IEpzb25FbGVtZW50Pyk6IExpc3Q8UmVhZGVyQXNzZXRQYXlsb2FkPiB7CiAgICAgICAgaWYgKHZhbHVlID09IG51bGwgfHwgdmFsdWUuaXNKc29uTnVsbCkgcmV0dXJuIGVtcHR5TGlzdCgpCiAgICAgICAgcmVxdWlyZSh2YWx1ZS5pc0pzb25BcnJheSAmJiB2YWx1ZS5hc0pzb25BcnJheS5zaXplKCkgPD0gTUFYX0NPVU5UKSB7ICLntKDmnZDliJfooajml6DmlYjmiJbmlbDph4/ov4flpJoiIH0KICAgICAgICB2YWwgaWRzID0gaGFzaFNldE9mPFN0cmluZz4oKQogICAgICAgIHZhciB0b3RhbCA9IDBMCiAgICAgICAgcmV0dXJuIHZhbHVlLmFzSnNvbkFycmF5Lm1hcCB7IGVsZW1lbnQgLT4KICAgICAgICAgICAgcmVxdWlyZShlbGVtZW50LmlzSnNvbk9iamVjdCkgeyAi57Sg5p2Q5p2h55uu5peg5pWIIiB9CiAgICAgICAgICAgIHZhbCBvYmogPSBlbGVtZW50LmFzSnNvbk9iamVjdAogICAgICAgICAgICB2YWwgaWQgPSBvYmouZ2V0KCJpZCIpPy5hc1N0cmluZy5vckVtcHR5KCkKICAgICAgICAgICAgdmFsIG5hbWUgPSBvYmouZ2V0KCJuYW1lIik/LmFzU3RyaW5nLm9yRW1wdHkoKQogICAgICAgICAgICB2YWwgZW5jb2RlZCA9IG9iai5nZXQoImRhdGEiKT8uYXNTdHJpbmcub3JFbXB0eSgpCiAgICAgICAgICAgIHJlcXVpcmUoUmVhZGVyQXNzZXRSZWZlcmVuY2VzLnZhbGlkSWQoaWQpICYmIGlkcy5hZGQoaWQpKSB7ICLntKDmnZDmoIfor4bml6DmlYjmiJbph43lpI0iIH0KICAgICAgICAgICAgcmVxdWlyZShlbmNvZGVkLmxlbmd0aCA8PSAoKE1BWF9CWVRFUyAtIHRvdGFsKSAvIDMgKyAxKSAqIDQpIHsgIuinhOWImeWMheS4reeahOe0oOadkOaAu+mHj+i2hei/hyAyNCBNaUIiIH0KICAgICAgICAgICAgdmFsIGJ5dGVzID0gQmFzZTY0LmdldERlY29kZXIoKS5kZWNvZGUoZW5jb2RlZCkKICAgICAgICAgICAgdG90YWwgKz0gYnl0ZXMuc2l6ZQogICAgICAgICAgICByZXF1aXJlKHRvdGFsIDw9IE1BWF9CWVRFUykgeyAi6KeE5YiZ5YyF5Lit55qE57Sg5p2Q5oC76YeP6LaF6L+HIDI0IE1pQiIgfQogICAgICAgICAgICBSZWFkZXJBc3NldFBheWxvYWQoaWQsIG5hbWUsIGJ5dGVzKS5hbHNvIHsgaXQudmFsaWRhdGUoKSB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biB3cml0ZSh3cml0ZXI6IEpzb25Xcml0ZXIsIGlkczogU2V0PFN0cmluZz4sIHJlc291cmNlOiAoU3RyaW5nKSAtPiBSZWFkZXJBc3NldFBheWxvYWQ/KSB7CiAgICAgICAgcmVxdWlyZShpZHMuc2l6ZSA8PSBNQVhfQ09VTlQpIHsgIuW8leeUqOeahOe0oOadkOi/h+Wkmu+8jOivt+WIhuaJueWvvOWHuiIgfQogICAgICAgIHZhciB0b3RhbCA9IDBMCiAgICAgICAgd3JpdGVyLmJlZ2luQXJyYXkoKQogICAgICAgIGlkcy5mb3JFYWNoIHsgaWQgLT4KICAgICAgICAgICAgdmFsIHBheWxvYWQgPSByZXF1aXJlTm90TnVsbChyZXNvdXJjZShpZCkpIHsgIuW8leeUqOeahOe0oOadkOW3suS4ouWkse+8jOivt+mHjeaWsOWvvOWFpeWQjuWGjeWvvOWHuu+8miRpZCIgfQogICAgICAgICAgICByZXF1aXJlKHBheWxvYWQuaWQgPT0gaWQpIHsgIue0oOadkOagh+ivhuS4jeS4gOiHtCIgfQogICAgICAgICAgICBwYXlsb2FkLnZhbGlkYXRlKCkKICAgICAgICAgICAgdG90YWwgKz0gcGF5bG9hZC5ieXRlcy5zaXplCiAgICAgICAgICAgIHJlcXVpcmUodG90YWwgPD0gTUFYX0JZVEVTKSB7ICLop4TliJnljIXkuK3nmoTntKDmnZDotoXov4cgMjQgTWlC77yM6K+35YiG5om55a+85Ye6IiB9CiAgICAgICAgICAgIHdyaXRlci5iZWdpbk9iamVjdCgpLm5hbWUoImlkIikudmFsdWUoaWQpLm5hbWUoIm5hbWUiKS52YWx1ZShwYXlsb2FkLm5hbWUpCiAgICAgICAgICAgICAgICAubmFtZSgiZGF0YSIpLnZhbHVlKEJhc2U2NC5nZXRFbmNvZGVyKCkuZW5jb2RlVG9TdHJpbmcocGF5bG9hZC5ieXRlcykpLmVuZE9iamVjdCgpCiAgICAgICAgfQogICAgICAgIHdyaXRlci5lbmRBcnJheSgpCiAgICB9Cn0K
+package io.legado.app.help.reader
+
+import com.google.gson.JsonElement
+import com.google.gson.stream.JsonWriter
+import java.util.Base64
+
+/** Optional resources in RED01; old Reeden fields and the gzip JSON container stay intact. */
+object ReaderAssetJsonCodec {
+    const val MAX_BYTES = 24 * 1024 * 1024
+    const val MAX_COUNT = 128
+
+    fun read(value: JsonElement?): List<ReaderAssetPayload> {
+        if (value == null || value.isJsonNull) return emptyList()
+        require(value.isJsonArray && value.asJsonArray.size() <= MAX_COUNT) { "素材列表无效或数量过多" }
+        val ids = hashSetOf<String>()
+        var total = 0L
+        return value.asJsonArray.map { element ->
+            require(element.isJsonObject) { "素材条目无效" }
+            val obj = element.asJsonObject
+            val id = obj.get("id")?.asString.orEmpty()
+            val name = obj.get("name")?.asString.orEmpty()
+            val encoded = obj.get("data")?.asString.orEmpty()
+            require(ReaderAssetReferences.validId(id) && ids.add(id)) { "素材标识无效或重复" }
+            require(encoded.length <= ((MAX_BYTES - total) / 3 + 1) * 4) { "规则包中的素材总量超过 24 MiB" }
+            val bytes = Base64.getDecoder().decode(encoded)
+            total += bytes.size
+            require(total <= MAX_BYTES) { "规则包中的素材总量超过 24 MiB" }
+            ReaderAssetPayload(id, name, bytes).also { it.validate() }
+        }
+    }
+
+    fun write(writer: JsonWriter, ids: Set<String>, resource: (String) -> ReaderAssetPayload?) {
+        require(ids.size <= MAX_COUNT) { "引用的素材过多，请分批导出" }
+        var total = 0L
+        writer.beginArray()
+        ids.forEach { id ->
+            val payload = requireNotNull(resource(id)) { "引用的素材已丢失，请重新导入后再导出：$id" }
+            require(payload.id == id) { "素材标识不一致" }
+            payload.validate()
+            total += payload.bytes.size
+            require(total <= MAX_BYTES) { "规则包中的素材超过 24 MiB，请分批导出" }
+            writer.beginObject().name("id").value(id).name("name").value(payload.name)
+                .name("data").value(Base64.getEncoder().encodeToString(payload.bytes)).endObject()
+        }
+        writer.endArray()
+    }
+}

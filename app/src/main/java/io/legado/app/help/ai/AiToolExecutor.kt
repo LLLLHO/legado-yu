@@ -1,1 +1,128 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLlRpbWVvdXRDYW5jZWxsYXRpb25FeGNlcHRpb24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRoVGltZW91dAppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdAppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS5uZXQuU29ja2V0RXhjZXB0aW9uCgppbnRlcm5hbCBvYmplY3QgQWlUb29sRXhlY3V0b3IgewoKICAgIHByaXZhdGUgY29uc3QgdmFsIERFRkFVTFRfVE9PTF9USU1FT1VUX01JTExJUyA9IDEyMF8wMDBMCiAgICBwcml2YXRlIGNvbnN0IHZhbCBJTUFHRV9UT09MX1RJTUVPVVRfTUlMTElTID0gMzAwXzAwMEwKICAgIHByaXZhdGUgY29uc3QgdmFsIE5FVFdPUktfQUJPUlRfUkVUUllfQ09VTlQgPSAxCgogICAgcHJpdmF0ZSB2YWwgaW1hZ2VUb29sTmFtZXMgPSBzZXRPZigKICAgICAgICAiZ2VuZXJhdGVfaW1hZ2UiLAogICAgICAgICJnZW5lcmF0ZV9ib29rX2NoYXJhY3Rlcl9hdmF0YXIiCiAgICApCgogICAgcHJpdmF0ZSB2YWwgcmV0cnlhYmxlVG9vbE5hbWVzID0gc2V0T2YoCiAgICAgICAgInF1ZXJ5X2Jvb2tzaGVsZiIsCiAgICAgICAgImdldF9ib29rc2hlbGZfYm9va19pbmZvIiwKICAgICAgICAibGlzdF9ib29rX2NoYXB0ZXJzIiwKICAgICAgICAicmVhZF9ib29rX2NoYXB0ZXJfY29udGVudCIsCiAgICAgICAgInF1ZXJ5X3JlYWRfcmVjb3JkcyIsCiAgICAgICAgImxpc3RfYm9va19zb3VyY2VzIiwKICAgICAgICAic2VhcmNoX2Jvb2tfc291cmNlIiwKICAgICAgICAiZ2V0X2Jvb2tfc291cmNlIiwKICAgICAgICAiZmV0Y2hfc291cmNlX2h0bWwiLAogICAgICAgICJkZWJ1Z19ib29rX3NvdXJjZSIsCiAgICAgICAgIndvcmtzcGFjZV9pbXBvcnRfYm9va19zb3VyY2UiLAogICAgICAgICJ3b3Jrc3BhY2VfZGVidWdfYm9va19zb3VyY2UiLAogICAgICAgICJyZWFkaW5nX2FqYXgiLAogICAgICAgICJyZWFkaW5nX3dlYnZpZXciLAogICAgICAgICJjYXB0dXJlX3dlYl9yZXF1ZXN0cyIsCiAgICAgICAgInNlYXJjaF93ZWJfdGF2aWx5IiwKICAgICAgICAiZ2VuZXJhdGVfaW1hZ2UiLAogICAgICAgICJnZW5lcmF0ZV9ib29rX2NoYXJhY3Rlcl9hdmF0YXIiLAogICAgICAgICJsaXN0X2Jvb2tfY2hhcmFjdGVycyIsCiAgICAgICAgImxpc3RfYm9va19jaGFyYWN0ZXJfcmVsYXRpb25zIiwKICAgICAgICAiZ2V0X2FwcF9zZXR0aW5ncyIKICAgICkKCiAgICBzdXNwZW5kIGZ1biBleGVjdXRlKAogICAgICAgIHRvb2xDYWxsOiBBaUFnZW50VG9vbENhbGwsCiAgICAgICAgdG9vbE1hcDogTWFwPFN0cmluZywgQWlSZXNvbHZlZFRvb2w+LAogICAgICAgIG9wdGlvbnM6IEFpVG9vbEV4ZWN1dGlvbk9wdGlvbnMKICAgICk6IFN0cmluZyB7CiAgICAgICAgdmFsIGVuYWJsZWQgPSBBcHBDb25maWcuYWlFbmFibGVkVG9vbE5hbWVzLmlmRW1wdHkgeyBBaVRvb2xSZWdpc3RyeS5kZWZhdWx0RW5hYmxlZFRvb2xzIH0KICAgICAgICBpZiAoIW9wdGlvbnMudXNlQWxsVG9vbHMgJiYgdG9vbENhbGwubmFtZSAhaW4gZW5hYmxlZCAmJiB0b29sQ2FsbC5uYW1lICFpbiBvcHRpb25zLmV4dHJhVG9vbE5hbWVzKSB7CiAgICAgICAgICAgIHJldHVybiBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgcHV0KCJvayIsIGZhbHNlKQogICAgICAgICAgICAgICAgcHV0KCJlcnJvciIsICJUb29sIGlzIGRpc2FibGVkOiAke3Rvb2xDYWxsLm5hbWV9IikKICAgICAgICAgICAgfS50b1N0cmluZygpCiAgICAgICAgfQogICAgICAgIHZhbCByZXNvbHZlZFRvb2wgPSB0b29sTWFwW3Rvb2xDYWxsLm5hbWVdCiAgICAgICAgaWYgKHJlc29sdmVkVG9vbCA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgcHV0KCJvayIsIGZhbHNlKQogICAgICAgICAgICAgICAgcHV0KCJlcnJvciIsICJVbmtub3duIHRvb2w6ICR7dG9vbENhbGwubmFtZX0iKQogICAgICAgICAgICB9LnRvU3RyaW5nKCkKICAgICAgICB9CiAgICAgICAgdmFsIGFyZ3VtZW50cyA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgdG9vbENhbGwuYXJndW1lbnRzLnRyaW0oKS50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfT8ubGV0KDo6SlNPTk9iamVjdCkKICAgICAgICB9LmdldE9yRWxzZSB7IHRocm93YWJsZSAtPgogICAgICAgICAgICByZXR1cm4gSlNPTk9iamVjdCgpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHB1dCgib2siLCBmYWxzZSkKICAgICAgICAgICAgICAgIHB1dCgiZXJyb3IiLCB0aHJvd2FibGUubWVzc2FnZSA/OiB0aHJvd2FibGUuamF2YUNsYXNzLnNpbXBsZU5hbWUpCiAgICAgICAgICAgIH0udG9TdHJpbmcoKQogICAgICAgIH0KICAgICAgICByZXR1cm4gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICB2YXIgbGFzdEVycm9yOiBUaHJvd2FibGU/ID0gbnVsbAogICAgICAgICAgICByZXBlYXQoTkVUV09SS19BQk9SVF9SRVRSWV9DT1VOVCArIDEpIHsgYXR0ZW1wdCAtPgogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICByZXR1cm5AcnVuQ2F0Y2hpbmcgd2l0aFRpbWVvdXQodG9vbFRpbWVvdXRNaWxsaXModG9vbENhbGwubmFtZSkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgcmVzb2x2ZWRUb29sLmV4ZWN1dGUoYXJndW1lbnRzKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0gY2F0Y2ggKHRocm93YWJsZTogVGhyb3dhYmxlKSB7CiAgICAgICAgICAgICAgICAgICAgbGFzdEVycm9yID0gdGhyb3dhYmxlCiAgICAgICAgICAgICAgICAgICAgaWYgKGF0dGVtcHQgPj0gTkVUV09SS19BQk9SVF9SRVRSWV9DT1VOVCB8fAogICAgICAgICAgICAgICAgICAgICAgICB0b29sQ2FsbC5uYW1lICFpbiByZXRyeWFibGVUb29sTmFtZXMgfHwKICAgICAgICAgICAgICAgICAgICAgICAgIXRocm93YWJsZS5pc0FpUmV0cnlhYmxlTmV0d29ya0Fib3J0KCkKICAgICAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgdGhyb3cgdGhyb3dhYmxlCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHRocm93IGxhc3RFcnJvciA/OiBJbGxlZ2FsU3RhdGVFeGNlcHRpb24oIlRvb2wgZmFpbGVkIikKICAgICAgICB9LmdldE9yRWxzZSB7IHRocm93YWJsZSAtPgogICAgICAgICAgICBKU09OT2JqZWN0KCkuYXBwbHkgewogICAgICAgICAgICAgICAgcHV0KCJvayIsIGZhbHNlKQogICAgICAgICAgICAgICAgcHV0KAogICAgICAgICAgICAgICAgICAgICJlcnJvciIsCiAgICAgICAgICAgICAgICAgICAgaWYgKHRocm93YWJsZSBpcyBUaW1lb3V0Q2FuY2VsbGF0aW9uRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICJUb29sIHRpbWVkIG91dCBhZnRlciAke3Rvb2xUaW1lb3V0TWlsbGlzKHRvb2xDYWxsLm5hbWUpfSBtcyIKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICB0aHJvd2FibGUubWVzc2FnZSA/OiB0aHJvd2FibGUuamF2YUNsYXNzLnNpbXBsZU5hbWUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0udG9TdHJpbmcoKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biB0b29sVGltZW91dE1pbGxpcyhuYW1lOiBTdHJpbmcpOiBMb25nIHsKICAgICAgICByZXR1cm4gaWYgKG5hbWUgaW4gaW1hZ2VUb29sTmFtZXMpIElNQUdFX1RPT0xfVElNRU9VVF9NSUxMSVMgZWxzZSBERUZBVUxUX1RPT0xfVElNRU9VVF9NSUxMSVMKICAgIH0KfQoKaW50ZXJuYWwgZnVuIFRocm93YWJsZS5pc0FpUmV0cnlhYmxlTmV0d29ya0Fib3J0KCk6IEJvb2xlYW4gewogICAgdmFyIGN1cnJlbnQ6IFRocm93YWJsZT8gPSB0aGlzCiAgICB3aGlsZSAoY3VycmVudCAhPSBudWxsKSB7CiAgICAgICAgdmFsIG1lc3NhZ2UgPSBjdXJyZW50Lm1lc3NhZ2Uub3JFbXB0eSgpLmxvd2VyY2FzZSgpCiAgICAgICAgaWYgKGN1cnJlbnQgaXMgU29ja2V0RXhjZXB0aW9uKSByZXR1cm4gdHJ1ZQogICAgICAgIGlmIChjdXJyZW50IGlzIElPRXhjZXB0aW9uICYmICgKICAgICAgICAgICAgICAgICJzb2Z0d2FyZSBjYXVzZWQgY29ubmVjdGlvbiBhYm9ydCIgaW4gbWVzc2FnZSB8fAogICAgICAgICAgICAgICAgICAgICAgICAiY29ubmVjdGlvbiByZXNldCIgaW4gbWVzc2FnZSB8fAogICAgICAgICAgICAgICAgICAgICAgICAidW5leHBlY3RlZCBlbmQgb2Ygc3RyZWFtIiBpbiBtZXNzYWdlIHx8CiAgICAgICAgICAgICAgICAgICAgICAgICJzdHJlYW0gd2FzIHJlc2V0IiBpbiBtZXNzYWdlIHx8CiAgICAgICAgICAgICAgICAgICAgICAgICJjbG9zZWQiIGluIG1lc3NhZ2UgJiYgImNvbm5lY3Rpb24iIGluIG1lc3NhZ2UKICAgICAgICAgICAgICAgICkKICAgICAgICApIHsKICAgICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CiAgICAgICAgY3VycmVudCA9IGN1cnJlbnQuY2F1c2UKICAgIH0KICAgIHJldHVybiBmYWxzZQp9Cg==
+package io.legado.app.help.ai
+
+import io.legado.app.help.config.AppConfig
+import kotlinx.coroutines.TimeoutCancellationException
+import kotlinx.coroutines.withTimeout
+import org.json.JSONObject
+import java.io.IOException
+import java.net.SocketException
+
+internal object AiToolExecutor {
+
+    private const val DEFAULT_TOOL_TIMEOUT_MILLIS = 120_000L
+    private const val IMAGE_TOOL_TIMEOUT_MILLIS = 300_000L
+    private const val NETWORK_ABORT_RETRY_COUNT = 1
+
+    private val imageToolNames = setOf(
+        "generate_image",
+        "generate_book_character_avatar"
+    )
+
+    private val retryableToolNames = setOf(
+        "query_bookshelf",
+        "get_bookshelf_book_info",
+        "list_book_chapters",
+        "read_book_chapter_content",
+        "query_read_records",
+        "list_book_sources",
+        "search_book_source",
+        "get_book_source",
+        "fetch_source_html",
+        "debug_book_source",
+        "workspace_import_book_source",
+        "workspace_debug_book_source",
+        "reading_ajax",
+        "reading_webview",
+        "capture_web_requests",
+        "search_web_tavily",
+        "generate_image",
+        "generate_book_character_avatar",
+        "list_book_characters",
+        "list_book_character_relations",
+        "get_app_settings"
+    )
+
+    suspend fun execute(
+        toolCall: AiAgentToolCall,
+        toolMap: Map<String, AiResolvedTool>,
+        options: AiToolExecutionOptions
+    ): String {
+        val enabled = AppConfig.aiEnabledToolNames.ifEmpty { AiToolRegistry.defaultEnabledTools }
+        if (!options.useAllTools && toolCall.name !in enabled && toolCall.name !in options.extraToolNames) {
+            return JSONObject().apply {
+                put("ok", false)
+                put("error", "Tool is disabled: ${toolCall.name}")
+            }.toString()
+        }
+        val resolvedTool = toolMap[toolCall.name]
+        if (resolvedTool == null) {
+            return JSONObject().apply {
+                put("ok", false)
+                put("error", "Unknown tool: ${toolCall.name}")
+            }.toString()
+        }
+        val arguments = runCatching {
+            toolCall.arguments.trim().takeIf { it.isNotBlank() }?.let(::JSONObject)
+        }.getOrElse { throwable ->
+            return JSONObject().apply {
+                put("ok", false)
+                put("error", throwable.message ?: throwable.javaClass.simpleName)
+            }.toString()
+        }
+        return runCatching {
+            var lastError: Throwable? = null
+            repeat(NETWORK_ABORT_RETRY_COUNT + 1) { attempt ->
+                try {
+                    return@runCatching withTimeout(toolTimeoutMillis(toolCall.name)) {
+                        resolvedTool.execute(arguments)
+                    }
+                } catch (throwable: Throwable) {
+                    lastError = throwable
+                    if (attempt >= NETWORK_ABORT_RETRY_COUNT ||
+                        toolCall.name !in retryableToolNames ||
+                        !throwable.isAiRetryableNetworkAbort()
+                    ) {
+                        throw throwable
+                    }
+                }
+            }
+            throw lastError ?: IllegalStateException("Tool failed")
+        }.getOrElse { throwable ->
+            JSONObject().apply {
+                put("ok", false)
+                put(
+                    "error",
+                    if (throwable is TimeoutCancellationException) {
+                        "Tool timed out after ${toolTimeoutMillis(toolCall.name)} ms"
+                    } else {
+                        throwable.message ?: throwable.javaClass.simpleName
+                    }
+                )
+            }.toString()
+        }
+    }
+
+    private fun toolTimeoutMillis(name: String): Long {
+        return if (name in imageToolNames) IMAGE_TOOL_TIMEOUT_MILLIS else DEFAULT_TOOL_TIMEOUT_MILLIS
+    }
+}
+
+internal fun Throwable.isAiRetryableNetworkAbort(): Boolean {
+    var current: Throwable? = this
+    while (current != null) {
+        val message = current.message.orEmpty().lowercase()
+        if (current is SocketException) return true
+        if (current is IOException && (
+                "software caused connection abort" in message ||
+                        "connection reset" in message ||
+                        "unexpected end of stream" in message ||
+                        "stream was reset" in message ||
+                        "closed" in message && "connection" in message
+                )
+        ) {
+            return true
+        }
+        current = current.cause
+    }
+    return false
+}

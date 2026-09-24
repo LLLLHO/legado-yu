@@ -1,1 +1,67 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jcm9uZXQKCmltcG9ydCBhbmRyb2lkeC5hbm5vdGF0aW9uLktlZXAKaW1wb3J0IG9raHR0cDMuUmVxdWVzdEJvZHkKaW1wb3J0IG9raW8uQnVmZmVyCmltcG9ydCBvcmcuY2hyb21pdW0ubmV0LlVwbG9hZERhdGFQcm92aWRlcgppbXBvcnQgb3JnLmNocm9taXVtLm5ldC5VcGxvYWREYXRhU2luawppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS5uaW8uQnl0ZUJ1ZmZlcgoKQEtlZXAKY2xhc3MgQm9keVVwbG9hZFByb3ZpZGVyKHByaXZhdGUgdmFsIGJvZHk6IFJlcXVlc3RCb2R5KSA6IFVwbG9hZERhdGFQcm92aWRlcigpLCBBdXRvQ2xvc2VhYmxlIHsKCiAgICBwcml2YXRlIHZhbCBidWZmZXIgPSBCdWZmZXIoKQoKICAgIEBWb2xhdGlsZQogICAgcHJpdmF0ZSB2YXIgZmlsbGVkOiBCb29sZWFuID0gZmFsc2UKCiAgICBpbml0IHsKICAgICAgICBmaWxsQnVmZmVyKCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBmaWxsQnVmZmVyKCkgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIGJ1ZmZlci5jbGVhcigpCiAgICAgICAgICAgIGZpbGxlZCA9IHRydWUKICAgICAgICAgICAgYm9keS53cml0ZVRvKGJ1ZmZlcikKICAgICAgICAgICAgYnVmZmVyLmZsdXNoKCkKICAgICAgICB9IGNhdGNoIChlOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpCiAgICAgICAgfQogICAgfQoKICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgb3ZlcnJpZGUgZnVuIGdldExlbmd0aCgpOiBMb25nIHsKICAgICAgICByZXR1cm4gYm9keS5jb250ZW50TGVuZ3RoKCkKICAgIH0KCiAgICBAVGhyb3dzKElPRXhjZXB0aW9uOjpjbGFzcykKICAgIG92ZXJyaWRlIGZ1biByZWFkKHVwbG9hZERhdGFTaW5rOiBVcGxvYWREYXRhU2luaywgYnl0ZUJ1ZmZlcjogQnl0ZUJ1ZmZlcikgewogICAgICAgIGlmICghZmlsbGVkKSB7CiAgICAgICAgICAgIGZpbGxCdWZmZXIoKQogICAgICAgIH0KICAgICAgICBjaGVjayhieXRlQnVmZmVyLmhhc1JlbWFpbmluZygpKSB7ICJDcm9uZXQgcGFzc2VkIGEgYnVmZmVyIHdpdGggbm8gYnl0ZXMgcmVtYWluaW5nIiB9CiAgICAgICAgdmFyIHJlYWQ6IEludAogICAgICAgIHZhciBieXRlc1JlYWQgPSAwCiAgICAgICAgd2hpbGUgKGJ5dGVzUmVhZCA9PSAwKSB7CiAgICAgICAgICAgIHJlYWQgPSBidWZmZXIucmVhZChieXRlQnVmZmVyKQogICAgICAgICAgICBieXRlc1JlYWQgKz0gcmVhZAogICAgICAgIH0KICAgICAgICB1cGxvYWREYXRhU2luay5vblJlYWRTdWNjZWVkZWQoZmFsc2UpCiAgICB9CgogICAgQFRocm93cyhJT0V4Y2VwdGlvbjo6Y2xhc3MpCiAgICBvdmVycmlkZSBmdW4gcmV3aW5kKHVwbG9hZERhdGFTaW5rOiBVcGxvYWREYXRhU2luaykgewogICAgICAgIGNoZWNrKGJvZHkuaXNPbmVTaG90KCkpIHsgIk9raHR0cCBSZXF1ZXN0Qm9keSBpcyBvbmVTaG90IiB9CiAgICAgICAgZmlsbGVkID0gZmFsc2UKICAgICAgICBmaWxsQnVmZmVyKCkKICAgICAgICB1cGxvYWREYXRhU2luay5vblJld2luZFN1Y2NlZWRlZCgpCiAgICB9CgogICAgQFRocm93cyhJT0V4Y2VwdGlvbjo6Y2xhc3MpCiAgICBvdmVycmlkZSBmdW4gY2xvc2UoKSB7CiAgICAgICAgYnVmZmVyLmNsb3NlKCkKICAgICAgICBzdXBlci5jbG9zZSgpCiAgICB9Cn0K
+package io.legado.app.lib.cronet
+
+import androidx.annotation.Keep
+import okhttp3.RequestBody
+import okio.Buffer
+import org.chromium.net.UploadDataProvider
+import org.chromium.net.UploadDataSink
+import java.io.IOException
+import java.nio.ByteBuffer
+
+@Keep
+class BodyUploadProvider(private val body: RequestBody) : UploadDataProvider(), AutoCloseable {
+
+    private val buffer = Buffer()
+
+    @Volatile
+    private var filled: Boolean = false
+
+    init {
+        fillBuffer()
+    }
+
+    private fun fillBuffer() {
+        try {
+            buffer.clear()
+            filled = true
+            body.writeTo(buffer)
+            buffer.flush()
+        } catch (e: IOException) {
+            e.printStackTrace()
+        }
+    }
+
+    @Throws(IOException::class)
+    override fun getLength(): Long {
+        return body.contentLength()
+    }
+
+    @Throws(IOException::class)
+    override fun read(uploadDataSink: UploadDataSink, byteBuffer: ByteBuffer) {
+        if (!filled) {
+            fillBuffer()
+        }
+        check(byteBuffer.hasRemaining()) { "Cronet passed a buffer with no bytes remaining" }
+        var read: Int
+        var bytesRead = 0
+        while (bytesRead == 0) {
+            read = buffer.read(byteBuffer)
+            bytesRead += read
+        }
+        uploadDataSink.onReadSucceeded(false)
+    }
+
+    @Throws(IOException::class)
+    override fun rewind(uploadDataSink: UploadDataSink) {
+        check(body.isOneShot()) { "Okhttp RequestBody is oneShot" }
+        filled = false
+        fillBuffer()
+        uploadDataSink.onRewindSucceeded()
+    }
+
+    @Throws(IOException::class)
+    override fun close() {
+        buffer.close()
+        super.close()
+    }
+}

@@ -1,1 +1,56 @@
-PHRlbXBsYXRlPgogIDxlbC1jaGVja2JveAogICAgc2l6ZT0ibGFyZ2UiCiAgICBib3JkZXIKICAgIDp2YWx1ZT0ic291cmNlVXJsIgogICAgOmNsYXNzPSJ7CiAgICAgIGVycm9yOiBpc1NhdmVFcnJvciwKICAgICAgZWRpdDogc291cmNlVXJsID09IGN1cnJlbnRTb3VyY2VVcmwsCiAgICB9IgogID4KICAgIHt7IGdldFNvdXJjZU5hbWUoc291cmNlKSB9fQogICAgPGVsLWJ1dHRvbiB0ZXh0IDppY29uPSJFZGl0IiBAY2xpY2s9ImhhbmRsZVNvdXJjZUNsaWNrKHNvdXJjZSkiIC8+CiAgPC9lbC1jaGVja2JveD4KPC90ZW1wbGF0ZT4KCjxzY3JpcHQgc2V0dXAgbGFuZz0idHMiPgppbXBvcnQgeyBFZGl0IH0gZnJvbSAnQGVsZW1lbnQtcGx1cy9pY29ucy12dWUnCmltcG9ydCB7IGdldFNvdXJjZVVuaXF1ZUtleSwgZ2V0U291cmNlTmFtZSB9IGZyb20gJ0AvdXRpbHMvc291Y2UnCmltcG9ydCB0eXBlIHsgU291cmNlIH0gZnJvbSAnQC9zb3VyY2UnCgpjb25zdCBwcm9wcyA9IGRlZmluZVByb3BzPHsKICBzb3VyY2U6IFNvdXJjZQp9PigpCgpjb25zdCBzdG9yZSA9IHVzZVNvdXJjZVN0b3JlKCkKCmNvbnN0IGN1cnJlbnRTb3VyY2VVcmwgPSBjb21wdXRlZCgoKSA9PiBzdG9yZS5jdXJyZW50U291cmNlVXJsKQpjb25zdCBzb3VyY2VVcmwgPSBjb21wdXRlZCgoKSA9PiBnZXRTb3VyY2VVbmlxdWVLZXkocHJvcHMuc291cmNlKSkKCmNvbnN0IGhhbmRsZVNvdXJjZUNsaWNrID0gKHNvdXJjZTogU291cmNlKSA9PiB7CiAgc3RvcmUuY2hhbmdlQ3VycmVudFNvdXJjZShzb3VyY2UpCn0KY29uc3QgaXNTYXZlRXJyb3IgPSBjb21wdXRlZCgoKSA9PiB7CiAgY29uc3QgbWFwID0gc3RvcmUuc2F2ZWRTb3VyY2VzTWFwCiAgaWYgKG1hcC5zaXplID09IDApIHJldHVybiBmYWxzZQogIHJldHVybiAhbWFwLmhhcyhzb3VyY2VVcmwudmFsdWUpCn0pCjwvc2NyaXB0Pgo8c3R5bGUgbGFuZz0ic2NzcyIgc2NvcGVkPgo6ZGVlcCguZWwtY2hlY2tib3hfX2xhYmVsKSB7CiAgZmxleDogMTsKICBkaXNwbGF5OiBmbGV4OwogIGp1c3RpZnktY29udGVudDogc3BhY2UtYmV0d2VlbjsKICBhbGlnbi1pdGVtczogY2VudGVyOwp9Ci5lcnJvciB7CiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1lbC1jb2xvci1lcnJvcikgIWltcG9ydGFudDsKICBjb2xvcjogdmFyKC0tZWwtY29sb3ItZXJyb3IpICFpbXBvcnRhbnQ7CiAgLS1lbC1jaGVja2JveC1jaGVja2VkLXRleHQtY29sb3I6IHZhcigtLWVsLWNvbG9yLWVycm9yKTsKICAtLWVsLWNoZWNrYm94LWNoZWNrZWQtYmctY29sb3I6IHZhcigtLWVsLWNvbG9yLWVycm9yKTsKICAtLWVsLWNoZWNrYm94LWNoZWNrZWQtaW5wdXQtYm9yZGVyLWNvbG9yOiB2YXIoLS1lbC1jb2xvci1lcnJvcik7Cn0KLmVkaXQgewogIGJvcmRlci1jb2xvcjogdmFyKC0tZWwtY29sb3ItZGFyaykgIWltcG9ydGFudDsKfQo8L3N0eWxlPgo=
+<template>
+  <el-checkbox
+    size="large"
+    border
+    :value="sourceUrl"
+    :class="{
+      error: isSaveError,
+      edit: sourceUrl == currentSourceUrl,
+    }"
+  >
+    {{ getSourceName(source) }}
+    <el-button text :icon="Edit" @click="handleSourceClick(source)" />
+  </el-checkbox>
+</template>
+
+<script setup lang="ts">
+import { Edit } from '@element-plus/icons-vue'
+import { getSourceUniqueKey, getSourceName } from '@/utils/souce'
+import type { Source } from '@/source'
+
+const props = defineProps<{
+  source: Source
+}>()
+
+const store = useSourceStore()
+
+const currentSourceUrl = computed(() => store.currentSourceUrl)
+const sourceUrl = computed(() => getSourceUniqueKey(props.source))
+
+const handleSourceClick = (source: Source) => {
+  store.changeCurrentSource(source)
+}
+const isSaveError = computed(() => {
+  const map = store.savedSourcesMap
+  if (map.size == 0) return false
+  return !map.has(sourceUrl.value)
+})
+</script>
+<style lang="scss" scoped>
+:deep(.el-checkbox__label) {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.error {
+  border-color: var(--el-color-error) !important;
+  color: var(--el-color-error) !important;
+  --el-checkbox-checked-text-color: var(--el-color-error);
+  --el-checkbox-checked-bg-color: var(--el-color-error);
+  --el-checkbox-checked-input-border-color: var(--el-color-error);
+}
+.edit {
+  border-color: var(--el-color-dark) !important;
+}
+</style>

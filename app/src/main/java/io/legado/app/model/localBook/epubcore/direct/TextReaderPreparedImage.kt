@@ -1,1 +1,8 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCi8qKiBGaW5hbCBsb2NhbCBwaXhlbHMgYW5kIHByZXNlbnRhdGlvbiBtZXRhZGF0YSBhdmFpbGFibGUgYmVmb3JlIHRoZSBkb2N1bWVudCBpcyBzaG93bi4gKi8KZGF0YSBjbGFzcyBUZXh0UmVhZGVyUHJlcGFyZWRJbWFnZSgKICAgIHZhbCBkYXRhVXJpOiBTdHJpbmcsCiAgICB2YWwgc2NhbGU6IEZsb2F0ID0gMWYsCiAgICB2YWwgaXNCdWJibGU6IEJvb2xlYW4gPSB0cnVlCikK
+package io.legado.app.model.localBook.epubcore.direct
+
+/** Final local pixels and presentation metadata available before the document is shown. */
+data class TextReaderPreparedImage(
+    val dataUri: String,
+    val scale: Float = 1f,
+    val isBubble: Boolean = true
+)

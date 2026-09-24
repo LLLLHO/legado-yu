@@ -1,1 +1,22 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJSZWFkRW5naW5lUG9saWN5VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgbWlzc2luZyBhbmQgdW5rbm93biB2YWx1ZXMgc2VsZWN0IHRoZSBkaXJlY3QgY29yZWAoKSB7CiAgICAgICAgYXNzZXJ0RXF1YWxzKEVwdWJSZWFkRW5naW5lUG9saWN5LkNPUkUsIEVwdWJSZWFkRW5naW5lUG9saWN5Lm5vcm1hbGl6ZShudWxsKSkKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YlJlYWRFbmdpbmVQb2xpY3kuQ09SRSwgRXB1YlJlYWRFbmdpbmVQb2xpY3kubm9ybWFsaXplKCJsZWdhY3kiKSkKICAgICAgICBhc3NlcnRUcnVlKEVwdWJSZWFkRW5naW5lUG9saWN5LnVzZXNDb3JlKCJ1bmtub3duIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgcGxhaW4gdGV4dCBpcyB1c2VkIG9ubHkgd2hlbiBleHBsaWNpdGx5IHNlbGVjdGVkYCgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoRXB1YlJlYWRFbmdpbmVQb2xpY3kuVEVYVCwgRXB1YlJlYWRFbmdpbmVQb2xpY3kubm9ybWFsaXplKCJ0ZXh0IikpCiAgICAgICAgYXNzZXJ0RmFsc2UoRXB1YlJlYWRFbmdpbmVQb2xpY3kudXNlc0NvcmUoInRleHQiKSkKICAgIH0KfQo=
+package io.legado.app.help.config
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubReadEnginePolicyTest {
+
+    @Test
+    fun `missing and unknown values select the direct core`() {
+        assertEquals(EpubReadEnginePolicy.CORE, EpubReadEnginePolicy.normalize(null))
+        assertEquals(EpubReadEnginePolicy.CORE, EpubReadEnginePolicy.normalize("legacy"))
+        assertTrue(EpubReadEnginePolicy.usesCore("unknown"))
+    }
+
+    @Test
+    fun `plain text is used only when explicitly selected`() {
+        assertEquals(EpubReadEnginePolicy.TEXT, EpubReadEnginePolicy.normalize("text"))
+        assertFalse(EpubReadEnginePolicy.usesCore("text"))
+    }
+}

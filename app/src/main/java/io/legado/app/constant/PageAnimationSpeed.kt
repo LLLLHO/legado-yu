@@ -1,1 +1,17 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmNvbnN0YW50CgplbnVtIGNsYXNzIFBhZ2VBbmltYXRpb25TcGVlZCgKICAgIHZhbCBwcmVmZXJlbmNlVmFsdWU6IEludCwKICAgIHZhbCBkdXJhdGlvbk1pbGxpczogSW50CikgewogICAgRVhUUkVNRSgwLCAxODApLAogICAgU1RBTkRBUkQoMSwgMzAwKSwKICAgIFJFTEFYRUQoMiwgNDIwKSwKICAgIEVMRUdBTlQoMywgNTYwKTsKCiAgICBjb21wYW5pb24gb2JqZWN0IHsKICAgICAgICBmdW4gZnJvbVByZWZlcmVuY2UodmFsdWU6IEludCk6IFBhZ2VBbmltYXRpb25TcGVlZCB7CiAgICAgICAgICAgIHJldHVybiBlbnRyaWVzLmZpcnN0T3JOdWxsIHsgaXQucHJlZmVyZW5jZVZhbHVlID09IHZhbHVlIH0gPzogU1RBTkRBUkQKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.constant
+
+enum class PageAnimationSpeed(
+    val preferenceValue: Int,
+    val durationMillis: Int
+) {
+    EXTREME(0, 180),
+    STANDARD(1, 300),
+    RELAXED(2, 420),
+    ELEGANT(3, 560);
+
+    companion object {
+        fun fromPreference(value: Int): PageAnimationSpeed {
+            return entries.firstOrNull { it.preferenceValue == value } ?: STANDARD
+        }
+    }
+}

@@ -1,1 +1,7 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIFRhZ3hIZWFkZXIoCiAgICB2YWwgbWFnaWM6IFN0cmluZywKICAgIHZhbCBsZW5ndGg6IEludCwKICAgIHZhbCBudW1Db250cm9sQnl0ZXM6IEludAopCg==
+package io.legado.app.lib.mobi.entities
+
+data class TagxHeader(
+    val magic: String,
+    val length: Int,
+    val numControlBytes: Int
+)

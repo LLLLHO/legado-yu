@@ -1,1 +1,22 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCnB1YmxpYyBlbnVtIE1hbmlmZXN0SXRlbVByb3BlcnRpZXMgaW1wbGVtZW50cyBNYW5pZmVzdFByb3BlcnRpZXMgewogICAgQ09WRVJfSU1BR0UoImNvdmVyLWltYWdlIiksCiAgICBNQVRITUwoIm1hdGhtbCIpLAogICAgTkFWKCJuYXYiKSwKICAgIFJFTU9URV9SRVNPVVJDRVMoInJlbW90ZS1yZXNvdXJjZXMiKSwKICAgIFNDUklQVEVEKCJzY3JpcHRlZCIpLAogICAgU1ZHKCJzdmciKSwKICAgIFNXSVRDSCgic3dpdGNoIik7CgogICAgcHJpdmF0ZSBmaW5hbCBTdHJpbmcgbmFtZTsKCiAgICBNYW5pZmVzdEl0ZW1Qcm9wZXJ0aWVzKFN0cmluZyBuYW1lKSB7CiAgICAgICAgdGhpcy5uYW1lID0gbmFtZTsKICAgIH0KCiAgICBwdWJsaWMgU3RyaW5nIGdldE5hbWUoKSB7CiAgICAgICAgcmV0dXJuIG5hbWU7CiAgICB9Cn0K
+package me.ag2s.epublib.domain;
+
+@SuppressWarnings("unused")
+public enum ManifestItemProperties implements ManifestProperties {
+    COVER_IMAGE("cover-image"),
+    MATHML("mathml"),
+    NAV("nav"),
+    REMOTE_RESOURCES("remote-resources"),
+    SCRIPTED("scripted"),
+    SVG("svg"),
+    SWITCH("switch");
+
+    private final String name;
+
+    ManifestItemProperties(String name) {
+        this.name = name;
+    }
+
+    public String getName() {
+        return name;
+    }
+}

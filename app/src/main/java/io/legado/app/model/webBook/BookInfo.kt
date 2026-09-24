@@ -1,1 +1,178 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLndlYkJvb2sKCmltcG9ydCBhbmRyb2lkLnRleHQuVGV4dFV0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va1NvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5leGNlcHRpb24uTm9TdGFja1RyYWNlRXhjZXB0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5Cb29rSGVscAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmJvb2suaXNXZWJGaWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLkRlYnVnCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlLkFuYWx5emVSdWxlLkNvbXBhbmlvbi5zZXRDb3JvdXRpbmVDb250ZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkRlYnVnTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkh0bWxGb3JtYXR0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTmV0d29ya1V0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLlN0cmluZ1V0aWxzLndvcmRDb3VudEZvcm1hdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmN1cnJlbnRDb3JvdXRpbmVDb250ZXh0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZW5zdXJlQWN0aXZlCmltcG9ydCBzcGxpdHRpZXMuaW5pdC5hcHBDdHgKCgovKioKICog6I635Y+W6K+m5oOFCiAqLwpvYmplY3QgQm9va0luZm8gewoKICAgIEBUaHJvd3MoRXhjZXB0aW9uOjpjbGFzcykKICAgIHN1c3BlbmQgZnVuIGFuYWx5emVCb29rSW5mbygKICAgICAgICBib29rU291cmNlOiBCb29rU291cmNlLAogICAgICAgIGJvb2s6IEJvb2ssCiAgICAgICAgYmFzZVVybDogU3RyaW5nLAogICAgICAgIHJlZGlyZWN0VXJsOiBTdHJpbmcsCiAgICAgICAgYm9keTogU3RyaW5nPywKICAgICAgICBjYW5SZU5hbWU6IEJvb2xlYW4sCiAgICApIHsKICAgICAgICBib2R5ID86IHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigKICAgICAgICAgICAgYXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5lcnJvcl9nZXRfd2ViX2NvbnRlbnQsIGJhc2VVcmwpCiAgICAgICAgKQogICAgICAgIERlYnVnLmxvZyhib29rU291cmNlLmJvb2tTb3VyY2VVcmwsICLiiaHojrflj5bmiJDlip86JHtiYXNlVXJsfSIpCiAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgYm9keSwgc3RhdGUgPSAyMCkKICAgICAgICB2YWwgYW5hbHl6ZVJ1bGUgPSBBbmFseXplUnVsZShib29rLCBib29rU291cmNlKQogICAgICAgIGFuYWx5emVSdWxlLnNldENvbnRlbnQoYm9keSkuc2V0QmFzZVVybChiYXNlVXJsKQogICAgICAgIGFuYWx5emVSdWxlLnNldFJlZGlyZWN0VXJsKHJlZGlyZWN0VXJsKQogICAgICAgIGFuYWx5emVSdWxlLnNldENvcm91dGluZUNvbnRleHQoY3VycmVudENvcm91dGluZUNvbnRleHQoKSkKICAgICAgICBhbmFseXplQm9va0luZm8oYm9vaywgYm9keSwgYW5hbHl6ZVJ1bGUsIGJvb2tTb3VyY2UsIGJhc2VVcmwsIHJlZGlyZWN0VXJsLCBjYW5SZU5hbWUpCiAgICB9CgogICAgc3VzcGVuZCBmdW4gYW5hbHl6ZUJvb2tJbmZvKAogICAgICAgIGJvb2s6IEJvb2ssCiAgICAgICAgYm9keTogU3RyaW5nLAogICAgICAgIGFuYWx5emVSdWxlOiBBbmFseXplUnVsZSwKICAgICAgICBib29rU291cmNlOiBCb29rU291cmNlLAogICAgICAgIGJhc2VVcmw6IFN0cmluZywKICAgICAgICByZWRpcmVjdFVybDogU3RyaW5nLAogICAgICAgIGNhblJlTmFtZTogQm9vbGVhbiwKICAgICkgewogICAgICAgIHZhbCBpbmZvUnVsZSA9IGJvb2tTb3VyY2UuZ2V0Qm9va0luZm9SdWxlKCkKICAgICAgICBpbmZvUnVsZS5pbml0Py5sZXQgewogICAgICAgICAgICBpZiAoaXQuaXNOb3RCbGFuaygpKSB7CiAgICAgICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4omh5omn6KGM6K+m5oOF6aG15Yid5aeL5YyW6KeE5YiZIikKICAgICAgICAgICAgICAgIGFuYWx5emVSdWxlLnNldENvbnRlbnQoYW5hbHl6ZVJ1bGUuZ2V0RWxlbWVudChpdCkpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdmFsIG1DYW5SZU5hbWUgPSBjYW5SZU5hbWUgJiYgIWluZm9SdWxlLmNhblJlTmFtZS5pc051bGxPckJsYW5rKCkKICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUjOiOt+WPluS5puWQjSIpCiAgICAgICAgQm9va0hlbHAuZm9ybWF0Qm9va05hbWUoYW5hbHl6ZVJ1bGUuZ2V0U3RyaW5nKGluZm9SdWxlLm5hbWUpKS5sZXQgewogICAgICAgICAgICBpZiAoaXQuaXNOb3RFbXB0eSgpICYmIChtQ2FuUmVOYW1lIHx8IGJvb2submFtZS5pc0VtcHR5KCkpKSB7CiAgICAgICAgICAgICAgICBib29rLm5hbWUgPSBpdAogICAgICAgICAgICB9CiAgICAgICAgICAgIERlYnVnLmxvZyhib29rU291cmNlLmJvb2tTb3VyY2VVcmwsICLilJQke2l0fSIpCiAgICAgICAgfQogICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSM6I635Y+W5L2c6ICFIikKICAgICAgICBCb29rSGVscC5mb3JtYXRCb29rQXV0aG9yKGFuYWx5emVSdWxlLmdldFN0cmluZyhpbmZvUnVsZS5hdXRob3IpKS5sZXQgewogICAgICAgICAgICBpZiAoaXQuaXNOb3RFbXB0eSgpICYmIChtQ2FuUmVOYW1lIHx8IGJvb2suYXV0aG9yLmlzRW1wdHkoKSkpIHsKICAgICAgICAgICAgICAgIGJvb2suYXV0aG9yID0gaXQKICAgICAgICAgICAgfQogICAgICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSUJHtpdH0iKQogICAgICAgIH0KICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUjOiOt+WPluWIhuexuyIpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYW5hbHl6ZVJ1bGUuZ2V0U3RyaW5nTGlzdChpbmZvUnVsZS5raW5kKQogICAgICAgICAgICAgICAgPy5qb2luVG9TdHJpbmcoIiwiKQogICAgICAgICAgICAgICAgPy5sZXQgewogICAgICAgICAgICAgICAgICAgIGlmIChpdC5pc05vdEVtcHR5KCkpIGJvb2sua2luZCA9IGl0CiAgICAgICAgICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUlCR7aXR9IikKICAgICAgICAgICAgICAgIH0gPzogRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUlCIpCiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUlCR7ZS5sb2NhbGl6ZWRNZXNzYWdlfSIpCiAgICAgICAgICAgIERlYnVnTG9nLmUoIuiOt+WPluWIhuexu+WHuumUmSIsIGUpCiAgICAgICAgfQogICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSM6I635Y+W5a2X5pWwIikKICAgICAgICB0cnkgewogICAgICAgICAgICB3b3JkQ291bnRGb3JtYXQoYW5hbHl6ZVJ1bGUuZ2V0U3RyaW5nKGluZm9SdWxlLndvcmRDb3VudCkpLmxldCB7CiAgICAgICAgICAgICAgICBpZiAoaXQuaXNOb3RFbXB0eSgpKSBib29rLndvcmRDb3VudCA9IGl0CiAgICAgICAgICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSUJHtpdH0iKQogICAgICAgICAgICB9CiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUlCR7ZS5sb2NhbGl6ZWRNZXNzYWdlfSIpCiAgICAgICAgICAgIERlYnVnTG9nLmUoIuiOt+WPluWtl+aVsOWHuumUmSIsIGUpCiAgICAgICAgfQogICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSM6I635Y+W5pyA5paw56ug6IqCIikKICAgICAgICB0cnkgewogICAgICAgICAgICBhbmFseXplUnVsZS5nZXRTdHJpbmcoaW5mb1J1bGUubGFzdENoYXB0ZXIpLmxldCB7CiAgICAgICAgICAgICAgICBpZiAoaXQuaXNOb3RFbXB0eSgpKSBib29rLmxhdGVzdENoYXB0ZXJUaXRsZSA9IGl0CiAgICAgICAgICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSUJHtpdH0iKQogICAgICAgICAgICB9CiAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUlCR7ZS5sb2NhbGl6ZWRNZXNzYWdlfSIpCiAgICAgICAgICAgIERlYnVnTG9nLmUoIuiOt+WPluacgOaWsOeroOiKguWHuumUmSIsIGUpCiAgICAgICAgfQogICAgICAgIGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkuZW5zdXJlQWN0aXZlKCkKICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSM6I635Y+W566A5LuLIikKICAgICAgICB0cnkgewogICAgICAgICAgICB2YWwgaW50cm8gPSBhbmFseXplUnVsZS5nZXRTdHJpbmcoaW5mb1J1bGUuaW50cm8pCiAgICAgICAgICAgIHZhbCBpbnRyb1RyaW1TID0gaW50cm8udHJpbVN0YXJ0KCkKICAgICAgICAgICAgaWYgKGludHJvVHJpbVMuc3RhcnRzV2l0aCgiPHVzZWh0bWw+IikgfHwgaW50cm9UcmltUy5zdGFydHNXaXRoKCI8bWQ+IikgfHwgaW50cm9UcmltUy5zdGFydHNXaXRoKCI8dXNld2ViPiIpKSB7CiAgICAgICAgICAgICAgICBib29rLmludHJvID0gaW50cm9UcmltUwogICAgICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUlCR7aW50cm9UcmltU30iKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgSHRtbEZvcm1hdHRlci5mb3JtYXQoaW50cm8pLmxldCB7CiAgICAgICAgICAgICAgICAgICAgaWYgKGl0LmlzTm90RW1wdHkoKSkgYm9vay5pbnRybyA9IGl0CiAgICAgICAgICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUlCR7aXR9IikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgIERlYnVnLmxvZyhib29rU291cmNlLmJvb2tTb3VyY2VVcmwsICLilJQke2UubG9jYWxpemVkTWVzc2FnZX0iKQogICAgICAgICAgICBEZWJ1Z0xvZy5lKCLojrflj5bnroDku4vlh7rplJkiLCBlKQogICAgICAgIH0KICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUjOiOt+WPluWwgemdoumTvuaOpSIpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYW5hbHl6ZVJ1bGUuZ2V0U3RyaW5nKGluZm9SdWxlLmNvdmVyVXJsKS5sZXQgewogICAgICAgICAgICAgICAgaWYgKGl0LmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICAgICAgICAgIGJvb2suY292ZXJVcmwgPQogICAgICAgICAgICAgICAgICAgICAgICBOZXR3b3JrVXRpbHMuZ2V0QWJzb2x1dGVVUkwocmVkaXJlY3RVcmwsIGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUlCR7aXR9IikKICAgICAgICAgICAgfQogICAgICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikgewogICAgICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgIERlYnVnLmxvZyhib29rU291cmNlLmJvb2tTb3VyY2VVcmwsICLilJQke2UubG9jYWxpemVkTWVzc2FnZX0iKQogICAgICAgICAgICBEZWJ1Z0xvZy5lKCLojrflj5blsIHpnaLlh7rplJkiLCBlKQogICAgICAgIH0KICAgICAgICBjdXJyZW50Q29yb3V0aW5lQ29udGV4dCgpLmVuc3VyZUFjdGl2ZSgpCiAgICAgICAgaWYgKCFib29rLmlzV2ViRmlsZSkgewogICAgICAgICAgICBEZWJ1Zy5sb2coYm9va1NvdXJjZS5ib29rU291cmNlVXJsLCAi4pSM6I635Y+W55uu5b2V6ZO+5o6lIikKICAgICAgICAgICAgYm9vay50b2NVcmwgPSBhbmFseXplUnVsZS5nZXRTdHJpbmcoaW5mb1J1bGUudG9jVXJsLCBpc1VybCA9IHRydWUpCiAgICAgICAgICAgIGlmIChib29rLnRvY1VybC5pc0VtcHR5KCkpIGJvb2sudG9jVXJsID0gYmFzZVVybAogICAgICAgICAgICBpZiAoYm9vay50b2NVcmwgPT0gYmFzZVVybCkgewogICAgICAgICAgICAgICAgYm9vay50b2NIdG1sID0gYm9keQogICAgICAgICAgICB9CiAgICAgICAgICAgIERlYnVnLmxvZyhib29rU291cmNlLmJvb2tTb3VyY2VVcmwsICLilJQke2Jvb2sudG9jVXJsfSIpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUjOiOt+WPluaWh+S7tuS4i+i9vemTvuaOpSIpCiAgICAgICAgICAgIGJvb2suZG93bmxvYWRVcmxzID0gYW5hbHl6ZVJ1bGUuZ2V0U3RyaW5nTGlzdChpbmZvUnVsZS5kb3dubG9hZFVybHMsIGlzVXJsID0gdHJ1ZSkKICAgICAgICAgICAgaWYgKGJvb2suZG93bmxvYWRVcmxzLmlzTnVsbE9yRW1wdHkoKSkgewogICAgICAgICAgICAgICAgRGVidWcubG9nKGJvb2tTb3VyY2UuYm9va1NvdXJjZVVybCwgIuKUlCIpCiAgICAgICAgICAgICAgICB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuS4i+i9vemTvuaOpeS4uuepuiIpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBEZWJ1Zy5sb2coCiAgICAgICAgICAgICAgICAgICAgYm9va1NvdXJjZS5ib29rU291cmNlVXJsLAogICAgICAgICAgICAgICAgICAgICLilJQiICsgVGV4dFV0aWxzLmpvaW4oIu+8jFxuIiwgYm9vay5kb3dubG9hZFVybHMhISkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCn0=
+package io.legado.app.model.webBook
+
+import android.text.TextUtils
+import io.legado.app.R
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookSource
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.book.BookHelp
+import io.legado.app.help.book.isWebFile
+import io.legado.app.model.Debug
+import io.legado.app.model.analyzeRule.AnalyzeRule
+import io.legado.app.model.analyzeRule.AnalyzeRule.Companion.setCoroutineContext
+import io.legado.app.utils.DebugLog
+import io.legado.app.utils.HtmlFormatter
+import io.legado.app.utils.NetworkUtils
+import io.legado.app.utils.StringUtils.wordCountFormat
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
+import splitties.init.appCtx
+
+
+/**
+ * 获取详情
+ */
+object BookInfo {
+
+    @Throws(Exception::class)
+    suspend fun analyzeBookInfo(
+        bookSource: BookSource,
+        book: Book,
+        baseUrl: String,
+        redirectUrl: String,
+        body: String?,
+        canReName: Boolean,
+    ) {
+        body ?: throw NoStackTraceException(
+            appCtx.getString(R.string.error_get_web_content, baseUrl)
+        )
+        Debug.log(bookSource.bookSourceUrl, "≡获取成功:${baseUrl}")
+        Debug.log(bookSource.bookSourceUrl, body, state = 20)
+        val analyzeRule = AnalyzeRule(book, bookSource)
+        analyzeRule.setContent(body).setBaseUrl(baseUrl)
+        analyzeRule.setRedirectUrl(redirectUrl)
+        analyzeRule.setCoroutineContext(currentCoroutineContext())
+        analyzeBookInfo(book, body, analyzeRule, bookSource, baseUrl, redirectUrl, canReName)
+    }
+
+    suspend fun analyzeBookInfo(
+        book: Book,
+        body: String,
+        analyzeRule: AnalyzeRule,
+        bookSource: BookSource,
+        baseUrl: String,
+        redirectUrl: String,
+        canReName: Boolean,
+    ) {
+        val infoRule = bookSource.getBookInfoRule()
+        infoRule.init?.let {
+            if (it.isNotBlank()) {
+                currentCoroutineContext().ensureActive()
+                Debug.log(bookSource.bookSourceUrl, "≡执行详情页初始化规则")
+                analyzeRule.setContent(analyzeRule.getElement(it))
+            }
+        }
+        val mCanReName = canReName && !infoRule.canReName.isNullOrBlank()
+        currentCoroutineContext().ensureActive()
+        Debug.log(bookSource.bookSourceUrl, "┌获取书名")
+        BookHelp.formatBookName(analyzeRule.getString(infoRule.name)).let {
+            if (it.isNotEmpty() && (mCanReName || book.name.isEmpty())) {
+                book.name = it
+            }
+            Debug.log(bookSource.bookSourceUrl, "└${it}")
+        }
+        currentCoroutineContext().ensureActive()
+        Debug.log(bookSource.bookSourceUrl, "┌获取作者")
+        BookHelp.formatBookAuthor(analyzeRule.getString(infoRule.author)).let {
+            if (it.isNotEmpty() && (mCanReName || book.author.isEmpty())) {
+                book.author = it
+            }
+            Debug.log(bookSource.bookSourceUrl, "└${it}")
+        }
+        currentCoroutineContext().ensureActive()
+        Debug.log(bookSource.bookSourceUrl, "┌获取分类")
+        try {
+            analyzeRule.getStringList(infoRule.kind)
+                ?.joinToString(",")
+                ?.let {
+                    if (it.isNotEmpty()) book.kind = it
+                    Debug.log(bookSource.bookSourceUrl, "└${it}")
+                } ?: Debug.log(bookSource.bookSourceUrl, "└")
+        } catch (e: Exception) {
+            currentCoroutineContext().ensureActive()
+            Debug.log(bookSource.bookSourceUrl, "└${e.localizedMessage}")
+            DebugLog.e("获取分类出错", e)
+        }
+        currentCoroutineContext().ensureActive()
+        Debug.log(bookSource.bookSourceUrl, "┌获取字数")
+        try {
+            wordCountFormat(analyzeRule.getString(infoRule.wordCount)).let {
+                if (it.isNotEmpty()) book.wordCount = it
+                Debug.log(bookSource.bookSourceUrl, "└${it}")
+            }
+        } catch (e: Exception) {
+            currentCoroutineContext().ensureActive()
+            Debug.log(bookSource.bookSourceUrl, "└${e.localizedMessage}")
+            DebugLog.e("获取字数出错", e)
+        }
+        currentCoroutineContext().ensureActive()
+        Debug.log(bookSource.bookSourceUrl, "┌获取最新章节")
+        try {
+            analyzeRule.getString(infoRule.lastChapter).let {
+                if (it.isNotEmpty()) book.latestChapterTitle = it
+                Debug.log(bookSource.bookSourceUrl, "└${it}")
+            }
+        } catch (e: Exception) {
+            currentCoroutineContext().ensureActive()
+            Debug.log(bookSource.bookSourceUrl, "└${e.localizedMessage}")
+            DebugLog.e("获取最新章节出错", e)
+        }
+        currentCoroutineContext().ensureActive()
+        Debug.log(bookSource.bookSourceUrl, "┌获取简介")
+        try {
+            val intro = analyzeRule.getString(infoRule.intro)
+            val introTrimS = intro.trimStart()
+            if (introTrimS.startsWith("<usehtml>") || introTrimS.startsWith("<md>") || introTrimS.startsWith("<useweb>")) {
+                book.intro = introTrimS
+                Debug.log(bookSource.bookSourceUrl, "└${introTrimS}")
+            } else {
+                HtmlFormatter.format(intro).let {
+                    if (it.isNotEmpty()) book.intro = it
+                    Debug.log(bookSource.bookSourceUrl, "└${it}")
+                }
+            }
+        } catch (e: Exception) {
+            currentCoroutineContext().ensureActive()
+            Debug.log(bookSource.bookSourceUrl, "└${e.localizedMessage}")
+            DebugLog.e("获取简介出错", e)
+        }
+        currentCoroutineContext().ensureActive()
+        Debug.log(bookSource.bookSourceUrl, "┌获取封面链接")
+        try {
+            analyzeRule.getString(infoRule.coverUrl).let {
+                if (it.isNotEmpty()) {
+                    book.coverUrl =
+                        NetworkUtils.getAbsoluteURL(redirectUrl, it)
+                }
+                Debug.log(bookSource.bookSourceUrl, "└${it}")
+            }
+        } catch (e: Exception) {
+            currentCoroutineContext().ensureActive()
+            Debug.log(bookSource.bookSourceUrl, "└${e.localizedMessage}")
+            DebugLog.e("获取封面出错", e)
+        }
+        currentCoroutineContext().ensureActive()
+        if (!book.isWebFile) {
+            Debug.log(bookSource.bookSourceUrl, "┌获取目录链接")
+            book.tocUrl = analyzeRule.getString(infoRule.tocUrl, isUrl = true)
+            if (book.tocUrl.isEmpty()) book.tocUrl = baseUrl
+            if (book.tocUrl == baseUrl) {
+                book.tocHtml = body
+            }
+            Debug.log(bookSource.bookSourceUrl, "└${book.tocUrl}")
+        } else {
+            Debug.log(bookSource.bookSourceUrl, "┌获取文件下载链接")
+            book.downloadUrls = analyzeRule.getStringList(infoRule.downloadUrls, isUrl = true)
+            if (book.downloadUrls.isNullOrEmpty()) {
+                Debug.log(bookSource.bookSourceUrl, "└")
+                throw NoStackTraceException("下载链接为空")
+            } else {
+                Debug.log(
+                    bookSource.bookSourceUrl,
+                    "└" + TextUtils.join("，\n", book.downloadUrls!!)
+                )
+            }
+        }
+    }
+
+}

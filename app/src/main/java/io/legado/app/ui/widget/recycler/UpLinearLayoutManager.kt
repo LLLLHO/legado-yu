@@ -1,1 +1,46 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5yZWN5Y2xlcgoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkeC5yZWN5Y2xlcnZpZXcud2lkZ2V0LkxpbmVhckxheW91dE1hbmFnZXIKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuTGluZWFyU21vb3RoU2Nyb2xsZXIKCkBTdXBwcmVzcygiTWVtYmVyVmlzaWJpbGl0eUNhbkJlUHJpdmF0ZSIsICJ1bnVzZWQiKQpjbGFzcyBVcExpbmVhckxheW91dE1hbmFnZXIodmFsIGNvbnRleHQ6IENvbnRleHQpIDogTGluZWFyTGF5b3V0TWFuYWdlcihjb250ZXh0KSB7CgogICAgZnVuIHNtb290aFNjcm9sbFRvUG9zaXRpb24ocG9zaXRpb246IEludCkgewogICAgICAgIHNtb290aFNjcm9sbFRvUG9zaXRpb24ocG9zaXRpb24sIDApCiAgICB9CgogICAgZnVuIHNtb290aFNjcm9sbFRvUG9zaXRpb24ocG9zaXRpb246IEludCwgb2Zmc2V0OiBJbnQpIHsKICAgICAgICB2YWwgc2Nyb2xsZXIgPSBVcExpbmVhclNtb290aFNjcm9sbGVyKGNvbnRleHQpCiAgICAgICAgc2Nyb2xsZXIudGFyZ2V0UG9zaXRpb24gPSBwb3NpdGlvbgogICAgICAgIHNjcm9sbGVyLm9mZnNldCA9IG9mZnNldAogICAgICAgIHN0YXJ0U21vb3RoU2Nyb2xsKHNjcm9sbGVyKQogICAgfQoKICAgIGNsYXNzIFVwTGluZWFyU21vb3RoU2Nyb2xsZXIoY29udGV4dDogQ29udGV4dD8pIDogTGluZWFyU21vb3RoU2Nyb2xsZXIoY29udGV4dCkgewogICAgICAgIHZhciBvZmZzZXQgPSAwCgogICAgICAgIG92ZXJyaWRlIGZ1biBnZXRWZXJ0aWNhbFNuYXBQcmVmZXJlbmNlKCk6IEludCB7CiAgICAgICAgICAgIHJldHVybiBTTkFQX1RPX1NUQVJUCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gZ2V0SG9yaXpvbnRhbFNuYXBQcmVmZXJlbmNlKCk6IEludCB7CiAgICAgICAgICAgIHJldHVybiBTTkFQX1RPX1NUQVJUCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gY2FsY3VsYXRlRHRUb0ZpdCgKICAgICAgICAgICAgdmlld1N0YXJ0OiBJbnQsCiAgICAgICAgICAgIHZpZXdFbmQ6IEludCwKICAgICAgICAgICAgYm94U3RhcnQ6IEludCwKICAgICAgICAgICAgYm94RW5kOiBJbnQsCiAgICAgICAgICAgIHNuYXBQcmVmZXJlbmNlOiBJbnQKICAgICAgICApOiBJbnQgewogICAgICAgICAgICBpZiAoc25hcFByZWZlcmVuY2UgPT0gU05BUF9UT19TVEFSVCkgewogICAgICAgICAgICAgICAgcmV0dXJuIGJveFN0YXJ0IC0gdmlld1N0YXJ0ICsgb2Zmc2V0CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJzbmFwIHByZWZlcmVuY2Ugc2hvdWxkIGJlIFNOQVBfVE9fU1RBUlQiKQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.ui.widget.recycler
+
+import android.content.Context
+import androidx.recyclerview.widget.LinearLayoutManager
+import androidx.recyclerview.widget.LinearSmoothScroller
+
+@Suppress("MemberVisibilityCanBePrivate", "unused")
+class UpLinearLayoutManager(val context: Context) : LinearLayoutManager(context) {
+
+    fun smoothScrollToPosition(position: Int) {
+        smoothScrollToPosition(position, 0)
+    }
+
+    fun smoothScrollToPosition(position: Int, offset: Int) {
+        val scroller = UpLinearSmoothScroller(context)
+        scroller.targetPosition = position
+        scroller.offset = offset
+        startSmoothScroll(scroller)
+    }
+
+    class UpLinearSmoothScroller(context: Context?) : LinearSmoothScroller(context) {
+        var offset = 0
+
+        override fun getVerticalSnapPreference(): Int {
+            return SNAP_TO_START
+        }
+
+        override fun getHorizontalSnapPreference(): Int {
+            return SNAP_TO_START
+        }
+
+        override fun calculateDtToFit(
+            viewStart: Int,
+            viewEnd: Int,
+            boxStart: Int,
+            boxEnd: Int,
+            snapPreference: Int
+        ): Int {
+            if (snapPreference == SNAP_TO_START) {
+                return boxStart - viewStart + offset
+            }
+            throw IllegalArgumentException("snap preference should be SNAP_TO_START")
+        }
+    }
+
+}

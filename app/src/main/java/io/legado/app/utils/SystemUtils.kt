@@ -1,1 +1,54 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZpdHkKaW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZC5wcm92aWRlci5TZXR0aW5ncwppbXBvcnQgYW5kcm9pZC52aWV3LkRpc3BsYXkKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgc3BsaXR0aWVzLnN5c3RlbXNlcnZpY2VzLmRpc3BsYXlNYW5hZ2VyCmltcG9ydCBzcGxpdHRpZXMuc3lzdGVtc2VydmljZXMucG93ZXJNYW5hZ2VyCgoKQFN1cHByZXNzKCJ1bnVzZWQiKQpvYmplY3QgU3lzdGVtVXRpbHMgewoKICAgIEBTdXBwcmVzc0xpbnQoIk9ic29sZXRlU2RrSW50IikKICAgIGZ1biBpZ25vcmVCYXR0ZXJ5T3B0aW1pemF0aW9uKGFjdGl2aXR5OiBBY3Rpdml0eSkgewogICAgICAgIGlmIChhbmRyb2lkLm9zLkJ1aWxkLlZFUlNJT04uU0RLX0lOVCA8IGFuZHJvaWQub3MuQnVpbGQuVkVSU0lPTl9DT0RFUy5NKSByZXR1cm4KCiAgICAgICAgdmFsIGhhc0lnbm9yZWQgPSBwb3dlck1hbmFnZXIuaXNJZ25vcmluZ0JhdHRlcnlPcHRpbWl6YXRpb25zKGFjdGl2aXR5LnBhY2thZ2VOYW1lKQogICAgICAgIC8vICDliKTmlq3lvZPliY1BUFDmmK/lkKbmnInliqDlhaXnlLXmsaDkvJjljJbnmoTnmb3lkI3ljZXvvIzlpoLmnpzmsqHmnInvvIzlvLnlh7rliqDlhaXnlLXmsaDkvJjljJbnmoTnmb3lkI3ljZXnmoTorr7nva7lr7nor53moYbjgIIKICAgICAgICBpZiAoIWhhc0lnbm9yZWQpIHsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgIEBTdXBwcmVzc0xpbnQoIkJhdHRlcnlMaWZlIikKICAgICAgICAgICAgICAgIHZhbCBpbnRlbnQgPSBJbnRlbnQoU2V0dGluZ3MuQUNUSU9OX1JFUVVFU1RfSUdOT1JFX0JBVFRFUllfT1BUSU1JWkFUSU9OUykKICAgICAgICAgICAgICAgIGludGVudC5kYXRhID0gVXJpLnBhcnNlKCJwYWNrYWdlOiIgKyBhY3Rpdml0eS5wYWNrYWdlTmFtZSkKICAgICAgICAgICAgICAgIGFjdGl2aXR5LnN0YXJ0QWN0aXZpdHkoaW50ZW50KQogICAgICAgICAgICB9IGNhdGNoIChpZ25vcmVkOiBUaHJvd2FibGUpIHsKICAgICAgICAgICAgfQoKICAgICAgICB9CiAgICB9CgogICAgZnVuIGlzU2NyZWVuT24oKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGRpc3BsYXlNYW5hZ2VyLmRpc3BsYXlzLmZpbHRlck5vdE51bGwoKS5hbnkgewogICAgICAgICAgICBpdC5zdGF0ZSAhPSBEaXNwbGF5LlNUQVRFX09GRgogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOWxj+W5leWDj+e0oOWuveW6pgogICAgICovCiAgICB2YWwgc2NyZWVuV2lkdGhQeCBieSBsYXp5IHsKICAgICAgICBhcHBDdHgucmVzb3VyY2VzLmRpc3BsYXlNZXRyaWNzLndpZHRoUGl4ZWxzCiAgICB9CgogICAgLyoqCiAgICAgKiDlsY/luZXlg4/ntKDpq5jluqYKICAgICAqLwogICAgdmFsIHNjcmVlbkhlaWdodFB4IGJ5IGxhenkgewogICAgICAgIGFwcEN0eC5yZXNvdXJjZXMuZGlzcGxheU1ldHJpY3MuaGVpZ2h0UGl4ZWxzCiAgICB9Cn0K
+package io.legado.app.utils
+
+import android.annotation.SuppressLint
+import android.app.Activity
+import android.content.Intent
+import android.net.Uri
+import android.provider.Settings
+import android.view.Display
+import splitties.init.appCtx
+import splitties.systemservices.displayManager
+import splitties.systemservices.powerManager
+
+
+@Suppress("unused")
+object SystemUtils {
+
+    @SuppressLint("ObsoleteSdkInt")
+    fun ignoreBatteryOptimization(activity: Activity) {
+        if (android.os.Build.VERSION.SDK_INT < android.os.Build.VERSION_CODES.M) return
+
+        val hasIgnored = powerManager.isIgnoringBatteryOptimizations(activity.packageName)
+        //  判断当前APP是否有加入电池优化的白名单，如果没有，弹出加入电池优化的白名单的设置对话框。
+        if (!hasIgnored) {
+            try {
+                @SuppressLint("BatteryLife")
+                val intent = Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS)
+                intent.data = Uri.parse("package:" + activity.packageName)
+                activity.startActivity(intent)
+            } catch (ignored: Throwable) {
+            }
+
+        }
+    }
+
+    fun isScreenOn(): Boolean {
+        return displayManager.displays.filterNotNull().any {
+            it.state != Display.STATE_OFF
+        }
+    }
+
+    /**
+     * 屏幕像素宽度
+     */
+    val screenWidthPx by lazy {
+        appCtx.resources.displayMetrics.widthPixels
+    }
+
+    /**
+     * 屏幕像素高度
+     */
+    val screenHeightPx by lazy {
+        appCtx.resources.displayMetrics.heightPixels
+    }
+}

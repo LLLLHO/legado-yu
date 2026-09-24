@@ -1,1 +1,45 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUnNzU3RhcgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwoKQERhbwppbnRlcmZhY2UgUnNzU3RhckRhbyB7CgogICAgQGdldDpRdWVyeSgic2VsZWN0ICogZnJvbSByc3NTdGFycyBvcmRlciBieSBzdGFyVGltZSBkZXNjIikKICAgIHZhbCBhbGw6IExpc3Q8UnNzU3Rhcj4KCiAgICBAUXVlcnkoInNlbGVjdCBgZ3JvdXBgIGZyb20gcnNzU3RhcnMgZ3JvdXAgYnkgYGdyb3VwYCBvcmRlciBieSBgZ3JvdXBgIikKICAgIGZ1biBmbG93R3JvdXBzKCk6IEZsb3c8TGlzdDxTdHJpbmc+PgoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSByc3NTdGFycyB3aGVyZSBgZ3JvdXBgID0gOmdyb3VwIG9yZGVyIGJ5IHN0YXJUaW1lIGRlc2MiKQogICAgZnVuIGZsb3dCeUdyb3VwKGdyb3VwOiBTdHJpbmcpOiBGbG93PExpc3Q8UnNzU3Rhcj4+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIHJzc1N0YXJzIHdoZXJlIG9yaWdpbiA9IDpvcmlnaW4gYW5kIGxpbmsgPSA6bGluayIpCiAgICBmdW4gZ2V0KG9yaWdpbjogU3RyaW5nLCBsaW5rOiBTdHJpbmcpOiBSc3NTdGFyPwoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSByc3NTdGFycyBvcmRlciBieSBzdGFyVGltZSBkZXNjIikKICAgIGZ1biBsaXZlQWxsKCk6IEZsb3c8TGlzdDxSc3NTdGFyPj4KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biBpbnNlcnQodmFyYXJnIHJzc1N0YXI6IFJzc1N0YXIpCgogICAgQFVwZGF0ZQogICAgZnVuIHVwZGF0ZSh2YXJhcmcgcnNzU3RhcjogUnNzU3RhcikKCiAgICBAUXVlcnkoInVwZGF0ZSByc3NTdGFycyBzZXQgb3JpZ2luID0gOm9yaWdpbiB3aGVyZSBvcmlnaW4gPSA6b2xkT3JpZ2luIikKICAgIGZ1biB1cGRhdGVPcmlnaW4ob3JpZ2luOiBTdHJpbmcsIG9sZE9yaWdpbjogU3RyaW5nKQoKICAgIEBRdWVyeSgiZGVsZXRlIGZyb20gcnNzU3RhcnMgd2hlcmUgb3JpZ2luID0gOm9yaWdpbiIpCiAgICBmdW4gZGVsZXRlKG9yaWdpbjogU3RyaW5nKQoKICAgIEBRdWVyeSgiZGVsZXRlIGZyb20gcnNzU3RhcnMgd2hlcmUgb3JpZ2luID0gOm9yaWdpbiBhbmQgbGluayA9IDpsaW5rIikKICAgIGZ1biBkZWxldGUob3JpZ2luOiBTdHJpbmcsIGxpbms6IFN0cmluZykKCiAgICBAUXVlcnkoImRlbGV0ZSBmcm9tIHJzc1N0YXJzIHdoZXJlIGBncm91cGAgPSA6Z3JvdXAiKQogICAgZnVuIGRlbGV0ZUJ5R3JvdXAoZ3JvdXA6IFN0cmluZykKCiAgICBAUXVlcnkoImRlbGV0ZSBmcm9tIHJzc1N0YXJzIikKICAgIGZ1biBkZWxldGVBbGwoKQp9
+package io.legado.app.data.dao
+
+import androidx.room.*
+import io.legado.app.data.entities.RssStar
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface RssStarDao {
+
+    @get:Query("select * from rssStars order by starTime desc")
+    val all: List<RssStar>
+
+    @Query("select `group` from rssStars group by `group` order by `group`")
+    fun flowGroups(): Flow<List<String>>
+
+    @Query("select * from rssStars where `group` = :group order by starTime desc")
+    fun flowByGroup(group: String): Flow<List<RssStar>>
+
+    @Query("select * from rssStars where origin = :origin and link = :link")
+    fun get(origin: String, link: String): RssStar?
+
+    @Query("select * from rssStars order by starTime desc")
+    fun liveAll(): Flow<List<RssStar>>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg rssStar: RssStar)
+
+    @Update
+    fun update(vararg rssStar: RssStar)
+
+    @Query("update rssStars set origin = :origin where origin = :oldOrigin")
+    fun updateOrigin(origin: String, oldOrigin: String)
+
+    @Query("delete from rssStars where origin = :origin")
+    fun delete(origin: String)
+
+    @Query("delete from rssStars where origin = :origin and link = :link")
+    fun delete(origin: String, link: String)
+
+    @Query("delete from rssStars where `group` = :group")
+    fun deleteByGroup(group: String)
+
+    @Query("delete from rssStars")
+    fun deleteAll()
+}

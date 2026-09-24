@@ -1,1 +1,90 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFib3V0CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ2FudmFzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlBhaW50CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3RGCmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuVWlDb3JuZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuQ29sb3JVdGlscwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5kcFRvUHgKaW1wb3J0IGphdmEudGltZS5Mb2NhbERhdGUKaW1wb3J0IGtvdGxpbi5tYXRoLmNlaWwKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKZGF0YSBjbGFzcyBSZWFkSGVhdG1hcENlbGwoCiAgICB2YWwgZGF0ZTogTG9jYWxEYXRlLAogICAgdmFsIHJlYWRUaW1lOiBMb25nCikKCmNsYXNzIFJlYWRIZWF0bWFwVmlldyBASnZtT3ZlcmxvYWRzIGNvbnN0cnVjdG9yKAogICAgY29udGV4dDogQ29udGV4dCwKICAgIGF0dHJzOiBBdHRyaWJ1dGVTZXQ/ID0gbnVsbAopIDogVmlldyhjb250ZXh0LCBhdHRycykgewoKICAgIHByaXZhdGUgdmFsIGNlbGxQYWludCA9IFBhaW50KFBhaW50LkFOVElfQUxJQVNfRkxBRykKICAgIHByaXZhdGUgdmFsIGNlbGxSZWN0ID0gUmVjdEYoKQogICAgcHJpdmF0ZSB2YWwgY2VsbEdhcCA9IDRmLmRwVG9QeCgpCiAgICBwcml2YXRlIHZhbCBtaW5DZWxsU2l6ZSA9IDhmLmRwVG9QeCgpCiAgICBwcml2YXRlIHZhbCBjb3JuZXJSYWRpdXM6IEZsb2F0CiAgICAgICAgZ2V0KCkgPSBVaUNvcm5lci5zY2FsZWREcCg0ZikKCiAgICBwcml2YXRlIHZhciBjZWxsczogTGlzdDxSZWFkSGVhdG1hcENlbGw+ID0gZW1wdHlMaXN0KCkKICAgIHByaXZhdGUgdmFyIGFjY2VudENvbG9yOiBJbnQgPSAwCiAgICBwcml2YXRlIHZhciBzdXJmYWNlQ29sb3I6IEludCA9IDAKICAgIHByaXZhdGUgdmFyIGVtcHR5Q2VsbENvbG9yOiBJbnQgPSAwCgogICAgZnVuIHN1Ym1pdCgKICAgICAgICBlbnRyaWVzOiBMaXN0PFJlYWRIZWF0bWFwQ2VsbD4sCiAgICAgICAgYWNjZW50Q29sb3I6IEludCwKICAgICAgICBzdXJmYWNlQ29sb3I6IEludAogICAgKSB7CiAgICAgICAgY2VsbHMgPSBlbnRyaWVzCiAgICAgICAgdGhpcy5hY2NlbnRDb2xvciA9IGFjY2VudENvbG9yCiAgICAgICAgdGhpcy5zdXJmYWNlQ29sb3IgPSBzdXJmYWNlQ29sb3IKICAgICAgICBlbXB0eUNlbGxDb2xvciA9IENvbG9yVXRpbHMuYmxlbmRDb2xvcnMoc3VyZmFjZUNvbG9yLCBhY2NlbnRDb2xvciwgMC4wOGYpCiAgICAgICAgaW52YWxpZGF0ZSgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRHJhdyhjYW52YXM6IENhbnZhcykgewogICAgICAgIHN1cGVyLm9uRHJhdyhjYW52YXMpCiAgICAgICAgaWYgKGNlbGxzLmlzRW1wdHkoKSkgcmV0dXJuCgogICAgICAgIHZhbCBjb2x1bW5zID0gY2VpbChjZWxscy5zaXplIC8gN2YpLnRvSW50KCkuY29lcmNlQXRMZWFzdCgxKQogICAgICAgIHZhbCBhdmFpbGFibGVXaWR0aCA9ICh3aWR0aCAtIHBhZGRpbmdMZWZ0IC0gcGFkZGluZ1JpZ2h0KS50b0Zsb2F0KCkKICAgICAgICB2YWwgYXZhaWxhYmxlSGVpZ2h0ID0gKGhlaWdodCAtIHBhZGRpbmdUb3AgLSBwYWRkaW5nQm90dG9tKS50b0Zsb2F0KCkKICAgICAgICBpZiAoYXZhaWxhYmxlV2lkdGggPD0gMGYgfHwgYXZhaWxhYmxlSGVpZ2h0IDw9IDBmKSByZXR1cm4KCiAgICAgICAgdmFsIGNlbGxTaXplQnlXaWR0aCA9IChhdmFpbGFibGVXaWR0aCAtIGNlbGxHYXAgKiAoY29sdW1ucyAtIDEpKSAvIGNvbHVtbnMKICAgICAgICB2YWwgY2VsbFNpemVCeUhlaWdodCA9IChhdmFpbGFibGVIZWlnaHQgLSBjZWxsR2FwICogNikgLyA3ZgogICAgICAgIHZhbCBjZWxsU2l6ZSA9IG1pbihjZWxsU2l6ZUJ5V2lkdGgsIGNlbGxTaXplQnlIZWlnaHQpLmNvZXJjZUF0TGVhc3QobWluQ2VsbFNpemUpCiAgICAgICAgdmFsIGNvbnRlbnRXaWR0aCA9IGNlbGxTaXplICogY29sdW1ucyArIGNlbGxHYXAgKiAoY29sdW1ucyAtIDEpCiAgICAgICAgdmFsIGNvbnRlbnRIZWlnaHQgPSBjZWxsU2l6ZSAqIDcgKyBjZWxsR2FwICogNgogICAgICAgIHZhbCBzdGFydFggPSBwYWRkaW5nTGVmdCArIChhdmFpbGFibGVXaWR0aCAtIGNvbnRlbnRXaWR0aCkgLyAyZgogICAgICAgIHZhbCBzdGFydFkgPSBwYWRkaW5nVG9wICsgKGF2YWlsYWJsZUhlaWdodCAtIGNvbnRlbnRIZWlnaHQpIC8gMmYKICAgICAgICB2YWwgbWF4UmVhZFRpbWUgPSBjZWxscy5tYXhPZk9yTnVsbCB7IGl0LnJlYWRUaW1lIH0/LmNvZXJjZUF0TGVhc3QoMUwpID86IDFMCgogICAgICAgIGNlbGxzLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGNlbGwgLT4KICAgICAgICAgICAgdmFsIGNvbHVtbiA9IGluZGV4IC8gNwogICAgICAgICAgICB2YWwgcm93ID0gaW5kZXggJSA3CiAgICAgICAgICAgIHZhbCBsZWZ0ID0gc3RhcnRYICsgY29sdW1uICogKGNlbGxTaXplICsgY2VsbEdhcCkKICAgICAgICAgICAgdmFsIHRvcCA9IHN0YXJ0WSArIHJvdyAqIChjZWxsU2l6ZSArIGNlbGxHYXApCiAgICAgICAgICAgIGNlbGxSZWN0LnNldChsZWZ0LCB0b3AsIGxlZnQgKyBjZWxsU2l6ZSwgdG9wICsgY2VsbFNpemUpCiAgICAgICAgICAgIGNlbGxQYWludC5jb2xvciA9IHJlc29sdmVDZWxsQ29sb3IoY2VsbC5yZWFkVGltZSwgbWF4UmVhZFRpbWUpCiAgICAgICAgICAgIGNhbnZhcy5kcmF3Um91bmRSZWN0KGNlbGxSZWN0LCBjb3JuZXJSYWRpdXMsIGNvcm5lclJhZGl1cywgY2VsbFBhaW50KQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZXNvbHZlQ2VsbENvbG9yKHJlYWRUaW1lOiBMb25nLCBtYXhSZWFkVGltZTogTG9uZyk6IEludCB7CiAgICAgICAgaWYgKHJlYWRUaW1lIDw9IDBMKSByZXR1cm4gZW1wdHlDZWxsQ29sb3IKICAgICAgICB2YWwgcmF0aW8gPSAocmVhZFRpbWUudG9GbG9hdCgpIC8gbWF4UmVhZFRpbWUudG9GbG9hdCgpKS5jb2VyY2VJbigwZiwgMWYpCiAgICAgICAgdmFsIGZyYWN0aW9uID0gd2hlbiB7CiAgICAgICAgICAgIHJhdGlvID49IDAuODVmIC0+IDAuOTJmCiAgICAgICAgICAgIHJhdGlvID49IDAuNjVmIC0+IDAuNzhmCiAgICAgICAgICAgIHJhdGlvID49IDAuNGYgLT4gMC42ZgogICAgICAgICAgICBlbHNlIC0+IDAuMzZmCiAgICAgICAgfQogICAgICAgIHJldHVybiBDb2xvclV0aWxzLmJsZW5kQ29sb3JzKHN1cmZhY2VDb2xvciwgYWNjZW50Q29sb3IsIGZyYWN0aW9uKQogICAgfQp9Cg==
+package io.legado.app.ui.about
+
+import android.content.Context
+import android.graphics.Canvas
+import android.graphics.Paint
+import android.graphics.RectF
+import android.util.AttributeSet
+import android.view.View
+import io.legado.app.lib.theme.UiCorner
+import io.legado.app.utils.ColorUtils
+import io.legado.app.utils.dpToPx
+import java.time.LocalDate
+import kotlin.math.ceil
+import kotlin.math.min
+
+data class ReadHeatmapCell(
+    val date: LocalDate,
+    val readTime: Long
+)
+
+class ReadHeatmapView @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : View(context, attrs) {
+
+    private val cellPaint = Paint(Paint.ANTI_ALIAS_FLAG)
+    private val cellRect = RectF()
+    private val cellGap = 4f.dpToPx()
+    private val minCellSize = 8f.dpToPx()
+    private val cornerRadius: Float
+        get() = UiCorner.scaledDp(4f)
+
+    private var cells: List<ReadHeatmapCell> = emptyList()
+    private var accentColor: Int = 0
+    private var surfaceColor: Int = 0
+    private var emptyCellColor: Int = 0
+
+    fun submit(
+        entries: List<ReadHeatmapCell>,
+        accentColor: Int,
+        surfaceColor: Int
+    ) {
+        cells = entries
+        this.accentColor = accentColor
+        this.surfaceColor = surfaceColor
+        emptyCellColor = ColorUtils.blendColors(surfaceColor, accentColor, 0.08f)
+        invalidate()
+    }
+
+    override fun onDraw(canvas: Canvas) {
+        super.onDraw(canvas)
+        if (cells.isEmpty()) return
+
+        val columns = ceil(cells.size / 7f).toInt().coerceAtLeast(1)
+        val availableWidth = (width - paddingLeft - paddingRight).toFloat()
+        val availableHeight = (height - paddingTop - paddingBottom).toFloat()
+        if (availableWidth <= 0f || availableHeight <= 0f) return
+
+        val cellSizeByWidth = (availableWidth - cellGap * (columns - 1)) / columns
+        val cellSizeByHeight = (availableHeight - cellGap * 6) / 7f
+        val cellSize = min(cellSizeByWidth, cellSizeByHeight).coerceAtLeast(minCellSize)
+        val contentWidth = cellSize * columns + cellGap * (columns - 1)
+        val contentHeight = cellSize * 7 + cellGap * 6
+        val startX = paddingLeft + (availableWidth - contentWidth) / 2f
+        val startY = paddingTop + (availableHeight - contentHeight) / 2f
+        val maxReadTime = cells.maxOfOrNull { it.readTime }?.coerceAtLeast(1L) ?: 1L
+
+        cells.forEachIndexed { index, cell ->
+            val column = index / 7
+            val row = index % 7
+            val left = startX + column * (cellSize + cellGap)
+            val top = startY + row * (cellSize + cellGap)
+            cellRect.set(left, top, left + cellSize, top + cellSize)
+            cellPaint.color = resolveCellColor(cell.readTime, maxReadTime)
+            canvas.drawRoundRect(cellRect, cornerRadius, cornerRadius, cellPaint)
+        }
+    }
+
+    private fun resolveCellColor(readTime: Long, maxReadTime: Long): Int {
+        if (readTime <= 0L) return emptyCellColor
+        val ratio = (readTime.toFloat() / maxReadTime.toFloat()).coerceIn(0f, 1f)
+        val fraction = when {
+            ratio >= 0.85f -> 0.92f
+            ratio >= 0.65f -> 0.78f
+            ratio >= 0.4f -> 0.6f
+            else -> 0.36f
+        }
+        return ColorUtils.blendColors(surfaceColor, accentColor, fraction)
+    }
+}

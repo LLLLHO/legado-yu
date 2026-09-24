@@ -1,1 +1,20 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cAoKaW1wb3J0IG9raHR0cDMuSW50ZXJjZXB0b3IKaW1wb3J0IG9raHR0cDMuUmVzcG9uc2UKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb24KCm9iamVjdCBPa0h0dHBFeGNlcHRpb25JbnRlcmNlcHRvciA6IEludGVyY2VwdG9yIHsKCiAgICBAVGhyb3dzKElPRXhjZXB0aW9uOjpjbGFzcykKICAgIG92ZXJyaWRlIGZ1biBpbnRlcmNlcHQoY2hhaW46IEludGVyY2VwdG9yLkNoYWluKTogUmVzcG9uc2UgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJldHVybiBjaGFpbi5wcm9jZWVkKGNoYWluLnJlcXVlc3QoKSkKICAgICAgICB9IGNhdGNoIChlOiBJT0V4Y2VwdGlvbikgewogICAgICAgICAgICB0aHJvdyBlCiAgICAgICAgfSBjYXRjaCAoZTogVGhyb3dhYmxlKSB7CiAgICAgICAgICAgIHRocm93IElPRXhjZXB0aW9uKGUpCiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.help.http
+
+import okhttp3.Interceptor
+import okhttp3.Response
+import java.io.IOException
+
+object OkHttpExceptionInterceptor : Interceptor {
+
+    @Throws(IOException::class)
+    override fun intercept(chain: Interceptor.Chain): Response {
+        try {
+            return chain.proceed(chain.request())
+        } catch (e: IOException) {
+            throw e
+        } catch (e: Throwable) {
+            throw IOException(e)
+        }
+    }
+
+}

@@ -1,1 +1,67 @@
-PHRlbXBsYXRlPgogIDxlbC1pbnB1dAogICAgdi1pZj0iaXNCb29rU291cmNlIgogICAgaWQ9ImRlYnVnLWtleSIKICAgIHYtbW9kZWw9InNlYXJjaEtleSIKICAgIHBsYWNlaG9sZGVyPSLmkJzntKLkuablkI3jgIHkvZzogIUiCiAgICA6cHJlZml4LWljb249IlNlYXJjaCIKICAgIHN0eWxlPSJwYWRkaW5nLWJvdHRvbTogNHB4IgogICAgQGtleWRvd24uZW50ZXI9InN0YXJ0RGVidWciCiAgLz4KICA8ZWwtaW5wdXQKICAgIGlkPSJkZWJ1Zy10ZXh0IgogICAgdi1tb2RlbD0icHJpbnREZWJ1ZyIKICAgIHR5cGU9InRleHRhcmVhIgogICAgcmVhZG9ubHkKICAgIDpyb3dzPSIyOSIKICAgIHBsYWNlaG9sZGVyPSLov5nph4znlKjkuo7ovpPlh7rosIPor5Xkv6Hmga8iCiAgLz4KPC90ZW1wbGF0ZT4KCjxzY3JpcHQgc2V0dXAgbGFuZz0idHMiPgppbXBvcnQgQVBJIGZyb20gJ0BhcGknCmltcG9ydCB7IFNlYXJjaCB9IGZyb20gJ0BlbGVtZW50LXBsdXMvaWNvbnMtdnVlJwoKY29uc3Qgc3RvcmUgPSB1c2VTb3VyY2VTdG9yZSgpCgpjb25zdCBwcmludERlYnVnID0gcmVmKCcnKQpjb25zdCBzZWFyY2hLZXkgPSByZWYoJycpCgp3YXRjaCgKICAoKSA9PiBzdG9yZS5pc0RlYnVnaW5nLAogICgpID0+IHsKICAgIGlmIChzdG9yZS5pc0RlYnVnaW5nKSBzdGFydERlYnVnKCkKICB9LAopCgpjb25zdCBhcHBlbmREZWJ1Z01zZyA9IChtc2c6IHN0cmluZykgPT4gewogIGNvbnN0IGRlYnVnRG9tID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvcignI2RlYnVnLXRleHQnKQogIGRlYnVnRG9tIS5zY3JvbGxUb3AgPSBkZWJ1Z0RvbSEuc2Nyb2xsSGVpZ2h0CiAgcHJpbnREZWJ1Zy52YWx1ZSArPSBtc2cgKyAnXG4nCn0KY29uc3Qgc3RhcnREZWJ1ZyA9IGFzeW5jICgpID0+IHsKICBwcmludERlYnVnLnZhbHVlID0gJycKICB0cnkgewogICAgYXdhaXQgQVBJLnNhdmVTb3VyY2Uoc3RvcmUuY3VycmVudFNvdXJjZSkKICB9IGNhdGNoIChlKSB7CiAgICBzdG9yZS5kZWJ1Z0ZpbmlzaCgpCiAgICB0aHJvdyBlCiAgfQogIEFQSS5kZWJ1ZygKICAgIHN0b3JlLmN1cnJlbnRTb3VyY2VVcmwsCiAgICBzZWFyY2hLZXkudmFsdWUgfHwgc3RvcmUuc2VhcmNoS2V5LAogICAgYXBwZW5kRGVidWdNc2csCiAgICBzdG9yZS5kZWJ1Z0ZpbmlzaCwKICApCn0KCmNvbnN0IGlzQm9va1NvdXJjZSA9IGNvbXB1dGVkKCgpID0+IHsKICByZXR1cm4gL2Jvb2tTb3VyY2UvaS50ZXN0KHdpbmRvdy5sb2NhdGlvbi5ocmVmKQp9KQo8L3NjcmlwdD4KCjxzdHlsZSBsYW5nPSJzY3NzIiBzY29wZWQ+CjpkZWVwKCNkZWJ1Zy10ZXh0KSB7CiAgaGVpZ2h0OiBjYWxjKDEwMHZoIC0gNDVweCAtIDM2cHggLSA1cHgpOwp9Cjwvc3R5bGU+Cg==
+<template>
+  <el-input
+    v-if="isBookSource"
+    id="debug-key"
+    v-model="searchKey"
+    placeholder="搜索书名、作者"
+    :prefix-icon="Search"
+    style="padding-bottom: 4px"
+    @keydown.enter="startDebug"
+  />
+  <el-input
+    id="debug-text"
+    v-model="printDebug"
+    type="textarea"
+    readonly
+    :rows="29"
+    placeholder="这里用于输出调试信息"
+  />
+</template>
+
+<script setup lang="ts">
+import API from '@api'
+import { Search } from '@element-plus/icons-vue'
+
+const store = useSourceStore()
+
+const printDebug = ref('')
+const searchKey = ref('')
+
+watch(
+  () => store.isDebuging,
+  () => {
+    if (store.isDebuging) startDebug()
+  },
+)
+
+const appendDebugMsg = (msg: string) => {
+  const debugDom = document.querySelector('#debug-text')
+  debugDom!.scrollTop = debugDom!.scrollHeight
+  printDebug.value += msg + '\n'
+}
+const startDebug = async () => {
+  printDebug.value = ''
+  try {
+    await API.saveSource(store.currentSource)
+  } catch (e) {
+    store.debugFinish()
+    throw e
+  }
+  API.debug(
+    store.currentSourceUrl,
+    searchKey.value || store.searchKey,
+    appendDebugMsg,
+    store.debugFinish,
+  )
+}
+
+const isBookSource = computed(() => {
+  return /bookSource/i.test(window.location.href)
+})
+</script>
+
+<style lang="scss" scoped>
+:deep(#debug-text) {
+  height: calc(100vh - 45px - 36px - 5px);
+}
+</style>

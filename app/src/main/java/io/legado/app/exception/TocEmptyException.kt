@@ -1,1 +1,6 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbgoKLyoqCiAqIOebruW9leS4uuepugogKi8KY2xhc3MgVG9jRW1wdHlFeGNlcHRpb24obXNnOiBTdHJpbmcpIDogTm9TdGFja1RyYWNlRXhjZXB0aW9uKG1zZyk=
+package io.legado.app.exception
+
+/**
+ * 目录为空
+ */
+class TocEmptyException(msg: String) : NoStackTraceException(msg)

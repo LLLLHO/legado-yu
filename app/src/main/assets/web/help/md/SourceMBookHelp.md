@@ -1,1 +1,29 @@
-IyDkuabmupDnrqHnkIbnlYzpnaLluK7liqkKCiog5Lmm5rqQ5Y+z5LiK6KeS5qCH5b+XCiAgKiDnu7/ngrnooajnpLrkuabmupDmnInlj5HnjrAs5LiU5ZCv55So5LqG5Y+R546wCiAgKiDnuqLngrnooajnpLrkuabmupDmnInlj5HnjrAs5L2G5piv5pyq5ZCv55SoCiAgKiDmsqHmnInmoIflv5fooajnpLrmraTkuabmupDmsqHmnInlj5HnjrAKKiDlj7PkuIrop5LmnInliIbnu4Toj5zljZUs5Y+v5Lul5oyJ5YiG57uE562b6YCJ5Lmm5rqQCiog5Y+z5LiK6KeS5pu05aSa6I+c5Y2V6YeM5YyF5ZCrCiAgKiDmlrDlu7rkuabmupAKICAqIOacrOWcsOWvvOWFpQogICog572R57uc5a+85YWlCiAgKiDkuoznu7TnoIHlr7zlhaUKICAqIOWIhuS6q+mAieS4rea6kAoqIOmAieaLqea6kOeahOabtOWkmuaTjeS9nOWcqOWPs+S4i+inkueahOiPnOWNlemHjOmdoizmk43kvZzpg73mmK/pkojlr7npgInmi6nnmoTkuabmupAKICAqIOWQr+eUqOaJgOmAiQogICog56aB55So5omA6YCJCiAgKiDmt7vliqDliIbnu4QKICAqIOenu+mZpOWIhue7hAogICog5ZCv55So5Y+R546wCiAgKiDnpoHnlKjlj5HnjrAKICAqIOe9rumhtuaJgOmAiQogICog572u5bqV5omA6YCJCiAgKiDlr7zlh7rmiYDpgIkKICAqIOagoemqjOaJgOmAiQoqIOagoemqjOS5pua6kOWPr+aJuemHj+agoemqjOS5pua6kO+8jOeUseS6jue9kee7nOetieWOn+WboOe7k+aenOS7hemZkOWPguiAgwogICogIuagoemqjOaIkOWKnyLmmK/mjIfmiYDpgInnmoTmoKHpqozpobnnm67lhajpg6jpgJrov4cKICAqIOWPr+ato+W4uOivhuWIq+aQnOe0ouS4uuepuuOAgeWPkeeOsOS4uuepuuOAgeaQnOe0oijlj5HnjrAp55uu5b2V5Li656m644CB5pCc57SiKOWPkeeOsCnmraPmlofkuLrnqbrjgIHmoKHpqozotoXml7bjgIFqc+aJp+ihjOmUmeivr+WvvOiHtOeahOWkseaViO+8jOWFtuS9meeahOWOn+WboOinhuS4uue9keermeWkseaViAogICog5qCh6aqM5pCc57Si5LyY5YWI5L2/55So5Lmm5rqQ5aGr5YaZ55qE5qCh6aqM5YWz6ZSu6K+N77yM5LiN5a2Y5Zyo5pe25L2/55So55So5oi36L6T5YWl55qE5YWz6ZSu6K+NCiAgKiDmoKHpqoznu5PmnZ/lkI7kvJroh6rliqjnrZvpgIki5aSx5pWIIuS5pua6kA==
+# 书源管理界面帮助
+
+* 书源右上角标志
+  * 绿点表示书源有发现,且启用了发现
+  * 红点表示书源有发现,但是未启用
+  * 没有标志表示此书源没有发现
+* 右上角有分组菜单,可以按分组筛选书源
+* 右上角更多菜单里包含
+  * 新建书源
+  * 本地导入
+  * 网络导入
+  * 二维码导入
+  * 分享选中源
+* 选择源的更多操作在右下角的菜单里面,操作都是针对选择的书源
+  * 启用所选
+  * 禁用所选
+  * 添加分组
+  * 移除分组
+  * 启用发现
+  * 禁用发现
+  * 置顶所选
+  * 置底所选
+  * 导出所选
+  * 校验所选
+* 校验书源可批量校验书源，由于网络等原因结果仅限参考
+  * "校验成功"是指所选的校验项目全部通过
+  * 可正常识别搜索为空、发现为空、搜索(发现)目录为空、搜索(发现)正文为空、校验超时、js执行错误导致的失效，其余的原因视为网站失效
+  * 校验搜索优先使用书源填写的校验关键词，不存在时使用用户输入的关键词
+  * 校验结束后会自动筛选"失效"书源

@@ -1,1 +1,87 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0CgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWQudmlldy5MYXlvdXRJbmZsYXRlcgppbXBvcnQgYW5kcm9pZC52aWV3Lk1vdGlvbkV2ZW50CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZC53aWRnZXQuQXJyYXlBZGFwdGVyCmltcG9ydCBhbmRyb2lkLndpZGdldC5JbWFnZVZpZXcKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRleHRWaWV3CmltcG9ydCBhbmRyb2lkeC5hcHBjb21wYXQud2lkZ2V0LkFwcENvbXBhdEF1dG9Db21wbGV0ZVRleHRWaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmFjY2VudENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS51aVR5cGVmYWNlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmFwcGx5VGludAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nb25lCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpc2libGUKCgpAU3VwcHJlc3MoInVudXNlZCIpCmNsYXNzIEF1dG9Db21wbGV0ZVRleHRWaWV3IEBKdm1PdmVybG9hZHMgY29uc3RydWN0b3IoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgYXR0cnM6IEF0dHJpYnV0ZVNldD8gPSBudWxsCikgOiBBcHBDb21wYXRBdXRvQ29tcGxldGVUZXh0Vmlldyhjb250ZXh0LCBhdHRycykgewoKICAgIHZhciBkZWxDYWxsQmFjazogKCh2YWx1ZTogU3RyaW5nKSAtPiBVbml0KT8gPSBudWxsCgogICAgaW5pdCB7CiAgICAgICAgYXBwbHlUaW50KGNvbnRleHQuYWNjZW50Q29sb3IpCiAgICAgICAgaWYgKCFpc0luRWRpdE1vZGUpIHsKICAgICAgICAgICAgdHlwZWZhY2UgPSBjb250ZXh0LnVpVHlwZWZhY2UoKQogICAgICAgIH0KICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuVkFOSUxMQV9JQ0VfQ1JFQU0pIHsKICAgICAgICAgICAgaXNMb2NhbGVQcmVmZXJyZWRMaW5lSGVpZ2h0Rm9yTWluaW11bVVzZWQgPSBmYWxzZQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZW5vdWdoVG9GaWx0ZXIoKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIHRydWUKICAgIH0KCiAgICBAU3VwcHJlc3NMaW50KCJDbGlja2FibGVWaWV3QWNjZXNzaWJpbGl0eSIpCiAgICBvdmVycmlkZSBmdW4gb25Ub3VjaEV2ZW50KGV2ZW50OiBNb3Rpb25FdmVudD8pOiBCb29sZWFuIHsKICAgICAgICBpZiAoZXZlbnQ/LmFjdGlvbiA9PSBNb3Rpb25FdmVudC5BQ1RJT05fRE9XTikgewogICAgICAgICAgICBzaG93RHJvcERvd24oKQogICAgICAgIH0KICAgICAgICByZXR1cm4gc3VwZXIub25Ub3VjaEV2ZW50KGV2ZW50KQogICAgfQoKICAgIGZ1biBzZXRGaWx0ZXJWYWx1ZXModmFsdWVzOiBMaXN0PFN0cmluZz4/KSB7CiAgICAgICAgdmFsdWVzPy5sZXQgewogICAgICAgICAgICBzZXRBZGFwdGVyKE15QWRhcHRlcihjb250ZXh0LCB2YWx1ZXMpKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2V0RmlsdGVyVmFsdWVzKHZhcmFyZyB2YWx1ZTogU3RyaW5nKSB7CiAgICAgICAgc2V0QWRhcHRlcihNeUFkYXB0ZXIoY29udGV4dCwgdmFsdWUudG9NdXRhYmxlTGlzdCgpKSkKICAgIH0KCiAgICBpbm5lciBjbGFzcyBNeUFkYXB0ZXIoY29udGV4dDogQ29udGV4dCwgdmFsdWVzOiBMaXN0PFN0cmluZz4pIDoKICAgICAgICBBcnJheUFkYXB0ZXI8U3RyaW5nPihjb250ZXh0LCBhbmRyb2lkLlIubGF5b3V0LnNpbXBsZV9kcm9wZG93bl9pdGVtXzFsaW5lLCB2YWx1ZXMpIHsKCiAgICAgICAgb3ZlcnJpZGUgZnVuIGdldFZpZXcocG9zaXRpb246IEludCwgY29udmVydFZpZXc6IFZpZXc/LCBwYXJlbnQ6IFZpZXdHcm91cCk6IFZpZXcgewogICAgICAgICAgICB2YWwgdmlldyA9IGNvbnZlcnRWaWV3ID86IExheW91dEluZmxhdGVyLmZyb20oY29udGV4dCkKICAgICAgICAgICAgICAgIC5pbmZsYXRlKFIubGF5b3V0Lml0ZW1fMWxpbmVfdGV4dF9hbmRfZGVsLCBwYXJlbnQsIGZhbHNlKQogICAgICAgICAgICB2YWwgdGV4dFZpZXcgPSB2aWV3LmZpbmRWaWV3QnlJZDxUZXh0Vmlldz4oUi5pZC50ZXh0X3ZpZXcpCiAgICAgICAgICAgIHRleHRWaWV3LnRleHQgPSBnZXRJdGVtKHBvc2l0aW9uKQogICAgICAgICAgICBpZiAoIXRleHRWaWV3LmlzSW5FZGl0TW9kZSkgewogICAgICAgICAgICAgICAgdGV4dFZpZXcudHlwZWZhY2UgPSBjb250ZXh0LnVpVHlwZWZhY2UoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBpdkRlbGV0ZSA9IHZpZXcuZmluZFZpZXdCeUlkPEltYWdlVmlldz4oUi5pZC5pdl9kZWxldGUpCiAgICAgICAgICAgIGlmIChkZWxDYWxsQmFjayAhPSBudWxsKSBpdkRlbGV0ZS52aXNpYmxlKCkgZWxzZSBpdkRlbGV0ZS5nb25lKCkKICAgICAgICAgICAgaXZEZWxldGUuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgICAgIGdldEl0ZW0ocG9zaXRpb24pPy5sZXQgewogICAgICAgICAgICAgICAgICAgIHJlbW92ZShpdCkKICAgICAgICAgICAgICAgICAgICBkZWxDYWxsQmFjaz8uaW52b2tlKGl0KQogICAgICAgICAgICAgICAgICAgIHNob3dEcm9wRG93bigpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHZpZXcKICAgICAgICB9CiAgICB9Cgp9Cg==
+package io.legado.app.ui.widget.text
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.os.Build
+import android.util.AttributeSet
+import android.view.LayoutInflater
+import android.view.MotionEvent
+import android.view.View
+import android.view.ViewGroup
+import android.widget.ArrayAdapter
+import android.widget.ImageView
+import android.widget.TextView
+import androidx.appcompat.widget.AppCompatAutoCompleteTextView
+import io.legado.app.R
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.utils.applyTint
+import io.legado.app.utils.gone
+import io.legado.app.utils.visible
+
+
+@Suppress("unused")
+class AutoCompleteTextView @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : AppCompatAutoCompleteTextView(context, attrs) {
+
+    var delCallBack: ((value: String) -> Unit)? = null
+
+    init {
+        applyTint(context.accentColor)
+        if (!isInEditMode) {
+            typeface = context.uiTypeface()
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.VANILLA_ICE_CREAM) {
+            isLocalePreferredLineHeightForMinimumUsed = false
+        }
+    }
+
+    override fun enoughToFilter(): Boolean {
+        return true
+    }
+
+    @SuppressLint("ClickableViewAccessibility")
+    override fun onTouchEvent(event: MotionEvent?): Boolean {
+        if (event?.action == MotionEvent.ACTION_DOWN) {
+            showDropDown()
+        }
+        return super.onTouchEvent(event)
+    }
+
+    fun setFilterValues(values: List<String>?) {
+        values?.let {
+            setAdapter(MyAdapter(context, values))
+        }
+    }
+
+    fun setFilterValues(vararg value: String) {
+        setAdapter(MyAdapter(context, value.toMutableList()))
+    }
+
+    inner class MyAdapter(context: Context, values: List<String>) :
+        ArrayAdapter<String>(context, android.R.layout.simple_dropdown_item_1line, values) {
+
+        override fun getView(position: Int, convertView: View?, parent: ViewGroup): View {
+            val view = convertView ?: LayoutInflater.from(context)
+                .inflate(R.layout.item_1line_text_and_del, parent, false)
+            val textView = view.findViewById<TextView>(R.id.text_view)
+            textView.text = getItem(position)
+            if (!textView.isInEditMode) {
+                textView.typeface = context.uiTypeface()
+            }
+            val ivDelete = view.findViewById<ImageView>(R.id.iv_delete)
+            if (delCallBack != null) ivDelete.visible() else ivDelete.gone()
+            ivDelete.setOnClickListener {
+                getItem(position)?.let {
+                    remove(it)
+                    delCallBack?.invoke(it)
+                    showDropDown()
+                }
+            }
+            return view
+        }
+    }
+
+}

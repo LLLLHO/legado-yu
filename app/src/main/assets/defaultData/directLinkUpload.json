@@ -1,1 +1,23 @@
-WwogIHsKICAgICJ1cGxvYWRVcmwiOiAiaHR0cHM6Ly9zeS5ueWFzYW1hLm5ldC9zaHV5dWFuLHtcIm1ldGhvZFwiOlwiUE9TVFwiLFwiYm9keVwiOiB7XCJmaWxlXCI6IFwiZmlsZVJlcXVlc3RcIn0sXCJ0eXBlXCI6IFwibXVsdGlwYXJ0L2Zvcm0tZGF0YVwifSIsCiAgICAiZG93bmxvYWRVcmxSdWxlIjogIiQuZGF0YUBqczppZiAocmVzdWx0ID09ICcnKSBcbiAnJyBcbiBlbHNlIFxuICdodHRwczovL3NodXl1YW4ubnlhc2FtYS5uZXQvc2h1eXVhbi8nICsgcmVzdWx0IiwKICAgICJzdW1tYXJ5IjogIuWWteWFrOWtkOe9keebmOKRoCjmnInmlYjmnJ8zMOWkqcK36aaZ5rivR+WPoykiLAogICAgImNvbXByZXNzIjogZmFsc2UsCiAgICAiZXhwaXJ5RGF0ZSI6IDMwCiAgfSwKICB7CiAgICAidXBsb2FkVXJsIjogImh0dHBzOi8vc3kubWd6Ni5jb20vc2h1eXVhbix7XCJtZXRob2RcIjpcIlBPU1RcIixcImJvZHlcIjoge1wiZmlsZVwiOiBcImZpbGVSZXF1ZXN0XCJ9LFwidHlwZVwiOiBcIm11bHRpcGFydC9mb3JtLWRhdGFcIn0iLAogICAgImRvd25sb2FkVXJsUnVsZSI6ICIkLmRhdGFAanM6aWYgKHJlc3VsdCA9PSAnJykgXG4gJycgXG4gZWxzZSBcbiAnaHR0cHM6Ly9zaHV5dWFuLm1nejYuY29tL3NodXl1YW4vJyArIHJlc3VsdCIsCiAgICAic3VtbWFyeSI6ICLllrXlhazlrZDnvZHnm5jikaEo5pyJ5pWI5pyfN+WkqSkiLAogICAgImNvbXByZXNzIjogZmFsc2UsCiAgICAiZXhwaXJ5RGF0ZSI6IDcKICB9LAogIHsKICAgICJ1cGxvYWRVcmwiOiAiaHR0cDovL3YyLmp0MTIuZXUvdXAtdjIucGhwLHtcIm1ldGhvZFwiOlwiUE9TVFwiLFwiYm9keVwiOiB7XCJmaWxlXCI6IFwiZmlsZVJlcXVlc3RcIn0sXCJ0eXBlXCI6IFwibXVsdGlwYXJ0L2Zvcm0tZGF0YVwifSIsCiAgICAiZG93bmxvYWRVcmxSdWxlIjogIiQubXNnIiwKICAgICJzdW1tYXJ5IjogIuapmOa2guS5pua6kOe9keebmDIuMCBCZXRhKOawuOS5heacieaViCkiLAogICAgImNvbXByZXNzIjogZmFsc2UsCiAgICAiZXhwaXJ5RGF0ZSI6IDAKICB9Cl0K
+[
+  {
+    "uploadUrl": "https://sy.nyasama.net/shuyuan,{\"method\":\"POST\",\"body\": {\"file\": \"fileRequest\"},\"type\": \"multipart/form-data\"}",
+    "downloadUrlRule": "$.data@js:if (result == '') \n '' \n else \n 'https://shuyuan.nyasama.net/shuyuan/' + result",
+    "summary": "喵公子网盘①(有效期30天·香港G口)",
+    "compress": false,
+    "expiryDate": 30
+  },
+  {
+    "uploadUrl": "https://sy.mgz6.com/shuyuan,{\"method\":\"POST\",\"body\": {\"file\": \"fileRequest\"},\"type\": \"multipart/form-data\"}",
+    "downloadUrlRule": "$.data@js:if (result == '') \n '' \n else \n 'https://shuyuan.mgz6.com/shuyuan/' + result",
+    "summary": "喵公子网盘②(有效期7天)",
+    "compress": false,
+    "expiryDate": 7
+  },
+  {
+    "uploadUrl": "http://v2.jt12.eu/up-v2.php,{\"method\":\"POST\",\"body\": {\"file\": \"fileRequest\"},\"type\": \"multipart/form-data\"}",
+    "downloadUrlRule": "$.msg",
+    "summary": "橘涂书源网盘2.0 Beta(永久有效)",
+    "compress": false,
+    "expiryDate": 0
+  }
+]

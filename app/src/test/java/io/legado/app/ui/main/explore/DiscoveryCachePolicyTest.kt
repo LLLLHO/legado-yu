@@ -1,1 +1,88 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4uZXhwbG9yZQoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5TZWFyY2hCb29rCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRGYWxzZQppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnROdWxsCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydE5vdE51bGwKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0VHJ1ZQppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIERpc2NvdmVyeUNhY2hlUG9saWN5VGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBjb3VudHNVdGY4V2l0aG91dEFsbG9jYXRpbmdFbmNvZGVkQ29weSgpIHsKICAgICAgICBhc3NlcnRFcXVhbHMoNUwsIERpc2NvdmVyeUNhY2hlUG9saWN5LnV0ZjhCeXRlQ291bnQoImhlbGxvIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDZMLCBEaXNjb3ZlcnlDYWNoZVBvbGljeS51dGY4Qnl0ZUNvdW50KCLkuabmupAiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoNEwsIERpc2NvdmVyeUNhY2hlUG9saWN5LnV0ZjhCeXRlQ291bnQoIvCfmIAiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoOEwsIERpc2NvdmVyeUNhY2hlUG9saWN5LnV0ZjhCeXRlQ291bnQoIkHkuabwn5iAIikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biByZWplY3RzTWlzc2luZ09yT3ZlcnNpemVkU3RvcmVkUm93cygpIHsKICAgICAgICBhc3NlcnRGYWxzZShEaXNjb3ZlcnlDYWNoZVBvbGljeS5jYW5SZWFkKG51bGwpKQogICAgICAgIGFzc2VydFRydWUoRGlzY292ZXJ5Q2FjaGVQb2xpY3kuY2FuUmVhZChEaXNjb3ZlcnlDYWNoZVBvbGljeS5NQVhfU1FMSVRFX1ZBTFVFX0JZVEVTKSkKICAgICAgICBhc3NlcnRGYWxzZShEaXNjb3ZlcnlDYWNoZVBvbGljeS5jYW5SZWFkKERpc2NvdmVyeUNhY2hlUG9saWN5Lk1BWF9TUUxJVEVfVkFMVUVfQllURVMgKyAxKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHN0b3BzT3ZlcnNpemVkSnNvbkJlZm9yZUl0Q2FuUmVhY2hDdXJzb3JXaW5kb3coKSB7CiAgICAgICAgdmFsIGF0TGltaXQgPSAiYSIucmVwZWF0KERpc2NvdmVyeUNhY2hlUG9saWN5Lk1BWF9TUUxJVEVfVkFMVUVfQllURVMudG9JbnQoKSkKICAgICAgICBhc3NlcnRUcnVlKERpc2NvdmVyeUNhY2hlUG9saWN5LmNhblN0b3JlKGF0TGltaXQpKQogICAgICAgIGFzc2VydEZhbHNlKERpc2NvdmVyeUNhY2hlUG9saWN5LmNhblN0b3JlKCIkYXRMaW1pdCsiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGJvdW5kZWRTZXJpYWxpemF0aW9uU3RvcHNCZWZvcmVCdWlsZGluZ092ZXJzaXplZEpzb24oKSB7CiAgICAgICAgYXNzZXJ0Tm90TnVsbChEaXNjb3ZlcnlDYWNoZVBvbGljeS50b0JvdW5kZWRKc29uKG1hcE9mKCJ2YWx1ZSIgdG8gInNtYWxsIikpKQogICAgICAgIGFzc2VydE51bGwoCiAgICAgICAgICAgIERpc2NvdmVyeUNhY2hlUG9saWN5LnRvQm91bmRlZEpzb24oCiAgICAgICAgICAgICAgICBtYXBPZigidmFsdWUiIHRvICJhIi5yZXBlYXQoRGlzY292ZXJ5Q2FjaGVQb2xpY3kuTUFYX1NRTElURV9WQUxVRV9CWVRFUy50b0ludCgpKSkKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGNvbXBhY3Rpb25Ecm9wc1J1bnRpbWVIdG1sQW5kQm91bmRzRGlzcGxheVRleHQoKSB7CiAgICAgICAgdmFsIHNvdXJjZSA9IFNlYXJjaEJvb2soCiAgICAgICAgICAgIGJvb2tVcmwgPSAiaHR0cHM6Ly9leGFtcGxlLmNvbS9ib29rIiwKICAgICAgICAgICAgb3JpZ2luID0gImh0dHBzOi8vZXhhbXBsZS5jb20vc291cmNlIiwKICAgICAgICAgICAgbmFtZSA9ICJuIi5yZXBlYXQoMV8wMDApLAogICAgICAgICAgICBpbnRybyA9ICJpIi5yZXBlYXQoMTBfMDAwKQogICAgICAgICkuYXBwbHkgewogICAgICAgICAgICBpbmZvSHRtbCA9ICJ4Ii5yZXBlYXQoMjBfMDAwKQogICAgICAgICAgICB0b2NIdG1sID0gInkiLnJlcGVhdCgyMF8wMDApCiAgICAgICAgfQoKICAgICAgICB2YWwgY29tcGFjdCA9IHJlcXVpcmVOb3ROdWxsKERpc2NvdmVyeUNhY2hlUG9saWN5LmNvbXBhY3Qoc291cmNlKSkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDUxMiwgY29tcGFjdC5uYW1lLmxlbmd0aCkKICAgICAgICBhc3NlcnRFcXVhbHMoNF8wOTYsIGNvbXBhY3QuaW50cm8/Lmxlbmd0aCkKICAgICAgICBhc3NlcnROdWxsKGNvbXBhY3QuaW5mb0h0bWwpCiAgICAgICAgYXNzZXJ0TnVsbChjb21wYWN0LnRvY0h0bWwpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHNvdXJjZS5ib29rVXJsLCBjb21wYWN0LmJvb2tVcmwpCiAgICAgICAgYXNzZXJ0RXF1YWxzKHNvdXJjZS5vcmlnaW4sIGNvbXBhY3Qub3JpZ2luKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gY29tcGFjdGlvblJlamVjdHNVbmJvdW5kZWRTb3VyY2VDb250cm9sbGVkRmllbGRzKCkgewogICAgICAgIHZhbCBvdmVyc2l6ZWRWYXJpYWJsZSA9IFNlYXJjaEJvb2soCiAgICAgICAgICAgIGJvb2tVcmwgPSAiaHR0cHM6Ly9leGFtcGxlLmNvbS9ib29rIiwKICAgICAgICAgICAgb3JpZ2luID0gImh0dHBzOi8vZXhhbXBsZS5jb20vc291cmNlIiwKICAgICAgICAgICAgdmFyaWFibGUgPSAidiIucmVwZWF0KDIwXzAwMCkKICAgICAgICApCgogICAgICAgIGFzc2VydE51bGwoRGlzY292ZXJ5Q2FjaGVQb2xpY3kuY29tcGFjdChvdmVyc2l6ZWRWYXJpYWJsZSkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBjb21wYWN0aW9uUmVqZWN0c092ZXJzaXplZFRvY1VybEluc3RlYWRPZkNsZWFyaW5nUmVxdWlyZWRTdGF0ZSgpIHsKICAgICAgICB2YWwgYm9vayA9IFNlYXJjaEJvb2soCiAgICAgICAgICAgIGJvb2tVcmwgPSAiaHR0cHM6Ly9leGFtcGxlLmNvbS9ib29rIiwKICAgICAgICAgICAgb3JpZ2luID0gImh0dHBzOi8vZXhhbXBsZS5jb20vc291cmNlIiwKICAgICAgICAgICAgdG9jVXJsID0gInQiLnJlcGVhdCg0MF8wMDApCiAgICAgICAgKQoKICAgICAgICBhc3NlcnROdWxsKERpc2NvdmVyeUNhY2hlUG9saWN5LmNvbXBhY3QoYm9vaykpCiAgICB9Cn0K
+package io.legado.app.ui.main.explore
+
+import io.legado.app.data.entities.SearchBook
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class DiscoveryCachePolicyTest {
+
+    @Test
+    fun countsUtf8WithoutAllocatingEncodedCopy() {
+        assertEquals(5L, DiscoveryCachePolicy.utf8ByteCount("hello"))
+        assertEquals(6L, DiscoveryCachePolicy.utf8ByteCount("书源"))
+        assertEquals(4L, DiscoveryCachePolicy.utf8ByteCount("😀"))
+        assertEquals(8L, DiscoveryCachePolicy.utf8ByteCount("A书😀"))
+    }
+
+    @Test
+    fun rejectsMissingOrOversizedStoredRows() {
+        assertFalse(DiscoveryCachePolicy.canRead(null))
+        assertTrue(DiscoveryCachePolicy.canRead(DiscoveryCachePolicy.MAX_SQLITE_VALUE_BYTES))
+        assertFalse(DiscoveryCachePolicy.canRead(DiscoveryCachePolicy.MAX_SQLITE_VALUE_BYTES + 1))
+    }
+
+    @Test
+    fun stopsOversizedJsonBeforeItCanReachCursorWindow() {
+        val atLimit = "a".repeat(DiscoveryCachePolicy.MAX_SQLITE_VALUE_BYTES.toInt())
+        assertTrue(DiscoveryCachePolicy.canStore(atLimit))
+        assertFalse(DiscoveryCachePolicy.canStore("$atLimit+"))
+    }
+
+    @Test
+    fun boundedSerializationStopsBeforeBuildingOversizedJson() {
+        assertNotNull(DiscoveryCachePolicy.toBoundedJson(mapOf("value" to "small")))
+        assertNull(
+            DiscoveryCachePolicy.toBoundedJson(
+                mapOf("value" to "a".repeat(DiscoveryCachePolicy.MAX_SQLITE_VALUE_BYTES.toInt()))
+            )
+        )
+    }
+
+    @Test
+    fun compactionDropsRuntimeHtmlAndBoundsDisplayText() {
+        val source = SearchBook(
+            bookUrl = "https://example.com/book",
+            origin = "https://example.com/source",
+            name = "n".repeat(1_000),
+            intro = "i".repeat(10_000)
+        ).apply {
+            infoHtml = "x".repeat(20_000)
+            tocHtml = "y".repeat(20_000)
+        }
+
+        val compact = requireNotNull(DiscoveryCachePolicy.compact(source))
+
+        assertEquals(512, compact.name.length)
+        assertEquals(4_096, compact.intro?.length)
+        assertNull(compact.infoHtml)
+        assertNull(compact.tocHtml)
+        assertEquals(source.bookUrl, compact.bookUrl)
+        assertEquals(source.origin, compact.origin)
+    }
+
+    @Test
+    fun compactionRejectsUnboundedSourceControlledFields() {
+        val oversizedVariable = SearchBook(
+            bookUrl = "https://example.com/book",
+            origin = "https://example.com/source",
+            variable = "v".repeat(20_000)
+        )
+
+        assertNull(DiscoveryCachePolicy.compact(oversizedVariable))
+    }
+
+    @Test
+    fun compactionRejectsOversizedTocUrlInsteadOfClearingRequiredState() {
+        val book = SearchBook(
+            bookUrl = "https://example.com/book",
+            origin = "https://example.com/source",
+            tocUrl = "t".repeat(40_000)
+        )
+
+        assertNull(DiscoveryCachePolicy.compact(book))
+    }
+}

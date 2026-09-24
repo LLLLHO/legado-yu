@@ -1,1 +1,338 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlcz4KCiAgICA8IS0tIEdvb2dsZSdzIE1hdGVyaWFsIERlc2lnbiBjb2xvcnMgZnJvbQogICAgaHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9kZXNpZ24vc3BlYy9zdHlsZS9jb2xvci5odG1sI2NvbG9yLWNvbG9yLXBhbGV0dGUgLS0+CgogICAgPCEtLSBJdGVtcyBMaWdodCAtLT4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9iYWNrZ3JvdW5kIj5AY29sb3IvbWRfZ3JleV81MDwvY29sb3I+CiAgICA8IS0tIDEyJSAtLT4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9kaXZpZGVycyI+IzFGMDAwMDAwPC9jb2xvcj4KICAgIDwhLS0gMzglIC0tPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpZ2h0X2Rpc2FibGVkIj4jNjEwMDAwMDA8L2NvbG9yPgogICAgPCEtLSA1NCUgLS0+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGlnaHRfc2Vjb25kYXJ5Ij4jOEEwMDAwMDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpZ2h0X3ByaW1hcnlfaWNvbiI+IzhBMDAwMDAwPC9jb2xvcj4KICAgIDwhLS0gODclIC0tPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpZ2h0X3ByaW1hcnlfdGV4dCI+I0RFMDAwMDAwPC9jb2xvcj4KICAgIDwhLS0gb3RoZXIgc3BlY2lmaWNhdGlvbnMgLS0+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGlnaHRfc3RhdHVzYmFyIj5AY29sb3IvbWRfZ3JleV8zMDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpZ2h0X2FwcGJhciI+QGNvbG9yL21kX2dyZXlfMTAwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9jYXJkcyI+QGNvbG9yL21kX3doaXRlXzEwMDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpZ2h0X2RpYWxvZ3MiPkBjb2xvci9tZF93aGl0ZV8xMDAwPC9jb2xvcj4KCiAgICA8IS0tIEl0ZW1zIERhcmsgLS0+CiAgICA8Y29sb3IgbmFtZT0ibWRfZGFya19iYWNrZ3JvdW5kIj5AY29sb3IvbWRfZ3JleV84NTA8L2NvbG9yPgogICAgPCEtLSAxMiUgLS0+CiAgICA8Y29sb3IgbmFtZT0ibWRfZGFya19kaXZpZGVycyI+IzFGRkZGRkZGPC9jb2xvcj4KICAgIDwhLS0gMzAlIC0tPgogICAgPGNvbG9yIG5hbWU9Im1kX2RhcmtfZGlzYWJsZWQiPiM0REZGRkZGRjwvY29sb3I+CiAgICA8IS0tIDcwJSAtLT4KICAgIDxjb2xvciBuYW1lPSJtZF9kYXJrX3NlY29uZGFyeSI+I0IzRkZGRkZGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kYXJrX3ByaW1hcnlfaWNvbiI+I0IzRkZGRkZGPC9jb2xvcj4KICAgIDwhLS0gMTAwJSAtLT4KICAgIDxjb2xvciBuYW1lPSJtZF9kYXJrX3ByaW1hcnlfdGV4dCI+I0ZGRkZGRkZGPC9jb2xvcj4KICAgIDwhLS0gb3RoZXIgc3BlY2lmaWNhdGlvbnMgLS0+CiAgICA8Y29sb3IgbmFtZT0ibWRfZGFya19zdGF0dXNiYXIiPkBjb2xvci9tZF9ibGFja18xMDAwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kYXJrX2FwcGJhciI+QGNvbG9yL21kX2dyZXlfOTAwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kYXJrX2NhcmRzIj5AY29sb3IvbWRfZ3JleV84MDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2RhcmtfZGlhbG9ncyI+QGNvbG9yL21kX2dyZXlfODAwPC9jb2xvcj4KCiAgICA8IS0tIFJlZCAtLT4KICAgIDxjb2xvciBuYW1lPSJtZF9yZWRfNTAiPiNGRkVCRUU8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3JlZF8xMDAiPiNGRkNERDI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3JlZF8yMDAiPiNFRjlBOUE8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3JlZF8zMDAiPiNFNTczNzM8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3JlZF80MDAiPiNFRjUzNTA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3JlZF81MDAiPiNGNDQzMzY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3JlZF82MDAiPiNFNTM5MzU8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3JlZF83MDAiPiNEMzJGMkY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3JlZF84MDAiPiNDNjI4Mjg8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3JlZF85MDAiPiNCNzFDMUM8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3JlZF9BMTAwIj4jRkY4QTgwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9yZWRfQTIwMCI+I0ZGNTI1MjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfcmVkX0E0MDAiPiNGRjE3NDQ8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3JlZF9BNzAwIj4jRDUwMDAwPC9jb2xvcj4KCiAgICA8IS0tIFBpbmsgLS0+CiAgICA8Y29sb3IgbmFtZT0ibWRfcGlua181MCI+I0ZDRTRFQzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfcGlua18xMDAiPiNGOEJCRDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3BpbmtfMjAwIj4jRjQ4RkIxPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9waW5rXzMwMCI+I0YwNjI5MjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfcGlua180MDAiPiNFQzQwN0E8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3BpbmtfNTAwIj4jRTkxRTYzPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9waW5rXzYwMCI+I0Q4MUI2MDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfcGlua183MDAiPiNDMjE4NUI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3BpbmtfODAwIj4jQUQxNDU3PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9waW5rXzkwMCI+Izg4MEU0RjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfcGlua19BMTAwIj4jRkY4MEFCPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9waW5rX0EyMDAiPiNGRjQwODE8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3BpbmtfQTQwMCI+I0Y1MDA1NzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfcGlua19BNzAwIj4jQzUxMTYyPC9jb2xvcj4KCiAgICA8IS0tIFB1cnBsZSAtLT4KICAgIDxjb2xvciBuYW1lPSJtZF9wdXJwbGVfNTAiPiNGM0U1RjU8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3B1cnBsZV8xMDAiPiNFMUJFRTc8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3B1cnBsZV8yMDAiPiNDRTkzRDg8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3B1cnBsZV8zMDAiPiNCQTY4Qzg8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3B1cnBsZV80MDAiPiNBQjQ3QkM8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3B1cnBsZV81MDAiPiM5QzI3QjA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3B1cnBsZV82MDAiPiM4RTI0QUE8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3B1cnBsZV83MDAiPiM3QjFGQTI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3B1cnBsZV84MDAiPiM2QTFCOUE8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3B1cnBsZV85MDAiPiM0QTE0OEM8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3B1cnBsZV9BMTAwIj4jRUE4MEZDPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9wdXJwbGVfQTIwMCI+I0UwNDBGQjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfcHVycGxlX0E0MDAiPiNENTAwRjk8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3B1cnBsZV9BNzAwIj4jQUEwMEZGPC9jb2xvcj4KCiAgICA8IS0tIERlZXAgUHVycGxlIC0tPgogICAgPGNvbG9yIG5hbWU9Im1kX2RlZXBfcHVycGxlXzUwIj4jRURFN0Y2PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX3B1cnBsZV8xMDAiPiNEMUM0RTk8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2RlZXBfcHVycGxlXzIwMCI+I0IzOUREQjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfZGVlcF9wdXJwbGVfMzAwIj4jOTU3NUNEPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX3B1cnBsZV80MDAiPiM3RTU3QzI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2RlZXBfcHVycGxlXzUwMCI+IzY3M0FCNzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfZGVlcF9wdXJwbGVfNjAwIj4jNUUzNUIxPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX3B1cnBsZV83MDAiPiM1MTJEQTg8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2RlZXBfcHVycGxlXzgwMCI+IzQ1MjdBMDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfZGVlcF9wdXJwbGVfOTAwIj4jMzExQjkyPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX3B1cnBsZV9BMTAwIj4jQjM4OEZGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX3B1cnBsZV9BMjAwIj4jN0M0REZGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX3B1cnBsZV9BNDAwIj4jNjUxRkZGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX3B1cnBsZV9BNzAwIj4jNjIwMEVBPC9jb2xvcj4KCiAgICA8IS0tIEluZGlnbyAtLT4KICAgIDxjb2xvciBuYW1lPSJtZF9pbmRpZ29fNTAiPiNFOEVBRjY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2luZGlnb18xMDAiPiNDNUNBRTk8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2luZGlnb18yMDAiPiM5RkE4REE8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2luZGlnb18zMDAiPiM3OTg2Q0I8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2luZGlnb180MDAiPiM1QzZCQzA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2luZGlnb181MDAiPiMzRjUxQjU8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2luZGlnb182MDAiPiMzOTQ5QUI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2luZGlnb183MDAiPiMzMDNGOUY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2luZGlnb184MDAiPiMyODM1OTM8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2luZGlnb185MDAiPiMxQTIzN0U8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2luZGlnb19BMTAwIj4jOEM5RUZGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9pbmRpZ29fQTIwMCI+IzUzNkRGRTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfaW5kaWdvX0E0MDAiPiMzRDVBRkU8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2luZGlnb19BNzAwIj4jMzA0RkZFPC9jb2xvcj4KCiAgICA8IS0tIEJsdWUgLS0+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV81MCI+I0UzRjJGRDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV8xMDAiPiNCQkRFRkI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2JsdWVfMjAwIj4jOTBDQUY5PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ibHVlXzMwMCI+IzY0QjVGNjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV80MDAiPiM0MkE1RjU8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2JsdWVfNTAwIj4jMjE5NkYzPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ibHVlXzYwMCI+IzFFODhFNTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV83MDAiPiMxOTc2RDI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2JsdWVfODAwIj4jMTU2NUMwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ibHVlXzkwMCI+IzBENDdBMTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV9BMTAwIj4jODJCMUZGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ibHVlX0EyMDAiPiM0NDhBRkY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2JsdWVfQTQwMCI+IzI5NzlGRjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV9BNzAwIj4jMjk2MkZGPC9jb2xvcj4KCiAgICA8IS0tIExpZ2h0IEJsdWUgLS0+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGlnaHRfYmx1ZV81MCI+I0UxRjVGRTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGlnaHRfYmx1ZV8xMDAiPiNCM0U1RkM8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpZ2h0X2JsdWVfMjAwIj4jODFENEZBPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9ibHVlXzMwMCI+IzRGQzNGNzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGlnaHRfYmx1ZV80MDAiPiMyOUI2RjY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpZ2h0X2JsdWVfNTAwIj4jMDNBOUY0PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9ibHVlXzYwMCI+IzAzOUJFNTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGlnaHRfYmx1ZV83MDAiPiMwMjg4RDE8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpZ2h0X2JsdWVfODAwIj4jMDI3N0JEPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9ibHVlXzkwMCI+IzAxNTc5QjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGlnaHRfYmx1ZV9BMTAwIj4jODBEOEZGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9ibHVlX0EyMDAiPiM0MEM0RkY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpZ2h0X2JsdWVfQTQwMCI+IzAwQjBGRjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGlnaHRfYmx1ZV9BNzAwIj4jMDA5MUVBPC9jb2xvcj4KCiAgICA8IS0tIEN5YW4gLS0+CiAgICA8Y29sb3IgbmFtZT0ibWRfY3lhbl81MCI+I0UwRjdGQTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfY3lhbl8xMDAiPiNCMkVCRjI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2N5YW5fMjAwIj4jODBERUVBPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9jeWFuXzMwMCI+IzRERDBFMTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfY3lhbl80MDAiPiMyNkM2REE8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2N5YW5fNTAwIj4jMDBCQ0Q0PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9jeWFuXzYwMCI+IzAwQUNDMTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfY3lhbl83MDAiPiMwMDk3QTc8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2N5YW5fODAwIj4jMDA4MzhGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9jeWFuXzkwMCI+IzAwNjA2NDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfY3lhbl9BMTAwIj4jODRGRkZGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9jeWFuX0EyMDAiPiMxOEZGRkY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2N5YW5fQTQwMCI+IzAwRTVGRjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfY3lhbl9BNzAwIj4jMDBCOEQ0PC9jb2xvcj4KCiAgICA8IS0tIFRlYWwgLS0+CiAgICA8Y29sb3IgbmFtZT0ibWRfdGVhbF81MCI+I0UwRjJGMTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfdGVhbF8xMDAiPiNCMkRGREI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3RlYWxfMjAwIj4jODBDQkM0PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF90ZWFsXzMwMCI+IzREQjZBQzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfdGVhbF80MDAiPiMyNkE2OUE8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3RlYWxfNTAwIj4jMDA5Njg4PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF90ZWFsXzYwMCI+IzAwODk3QjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfdGVhbF83MDAiPiMwMDc5NkI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3RlYWxfODAwIj4jMDA2OTVDPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF90ZWFsXzkwMCI+IzAwNEQ0MDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfdGVhbF9BMTAwIj4jQTdGRkVCPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF90ZWFsX0EyMDAiPiM2NEZGREE8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3RlYWxfQTQwMCI+IzFERTlCNjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfdGVhbF9BNzAwIj4jMDBCRkE1PC9jb2xvcj4KCiAgICA8IS0tIEdyZWVuIC0tPgogICAgPGNvbG9yIG5hbWU9Im1kX2dyZWVuXzUwIj4jRThGNUU5PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ncmVlbl8xMDAiPiNDOEU2Qzk8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2dyZWVuXzIwMCI+I0E1RDZBNzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfZ3JlZW5fMzAwIj4jODFDNzg0PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ncmVlbl80MDAiPiM2NkJCNkE8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2dyZWVuXzUwMCI+IzRDQUY1MDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfZ3JlZW5fNjAwIj4jNDNBMDQ3PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ncmVlbl83MDAiPiMzODhFM0M8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2dyZWVuXzgwMCI+IzJFN0QzMjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfZ3JlZW5fOTAwIj4jMUI1RTIwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ncmVlbl9BMTAwIj4jQjlGNkNBPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ncmVlbl9BMjAwIj4jNjlGMEFFPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ncmVlbl9BNDAwIj4jMDBFNjc2PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ncmVlbl9BNzAwIj4jMDBDODUzPC9jb2xvcj4KCiAgICA8IS0tIExpZ2h0IEdyZWVuIC0tPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpZ2h0X2dyZWVuXzUwIj4jRjFGOEU5PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9ncmVlbl8xMDAiPiNEQ0VEQzg8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpZ2h0X2dyZWVuXzIwMCI+I0M1RTFBNTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGlnaHRfZ3JlZW5fMzAwIj4jQUVENTgxPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9ncmVlbl80MDAiPiM5Q0NDNjU8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpZ2h0X2dyZWVuXzUwMCI+IzhCQzM0QTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGlnaHRfZ3JlZW5fNjAwIj4jN0NCMzQyPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9ncmVlbl83MDAiPiM2ODlGMzg8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpZ2h0X2dyZWVuXzgwMCI+IzU1OEIyRjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGlnaHRfZ3JlZW5fOTAwIj4jMzM2OTFFPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9ncmVlbl9BMTAwIj4jQ0NGRjkwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9ncmVlbl9BMjAwIj4jQjJGRjU5PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9ncmVlbl9BNDAwIj4jNzZGRjAzPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saWdodF9ncmVlbl9BNzAwIj4jNjRERDE3PC9jb2xvcj4KCiAgICA8IS0tIExpbWUgLS0+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGltZV81MCI+I0Y5RkJFNzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGltZV8xMDAiPiNGMEY0QzM8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpbWVfMjAwIj4jRTZFRTlDPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saW1lXzMwMCI+I0RDRTc3NTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGltZV80MDAiPiNENEUxNTc8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpbWVfNTAwIj4jQ0REQzM5PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saW1lXzYwMCI+I0MwQ0EzMzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGltZV83MDAiPiNBRkI0MkI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpbWVfODAwIj4jOUU5RDI0PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saW1lXzkwMCI+IzgyNzcxNzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGltZV9BMTAwIj4jRjRGRjgxPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9saW1lX0EyMDAiPiNFRUZGNDE8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2xpbWVfQTQwMCI+I0M2RkYwMDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfbGltZV9BNzAwIj4jQUVFQTAwPC9jb2xvcj4KCiAgICA8IS0tIFllbGxvdyAtLT4KICAgIDxjb2xvciBuYW1lPSJtZF95ZWxsb3dfNTAiPiNGRkZERTc8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3llbGxvd18xMDAiPiNGRkY5QzQ8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3llbGxvd18yMDAiPiNGRkY1OUQ8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3llbGxvd18zMDAiPiNGRkYxNzY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3llbGxvd180MDAiPiNGRkVFNTg8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3llbGxvd181MDAiPiNGRkVCM0I8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3llbGxvd182MDAiPiNGREQ4MzU8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3llbGxvd183MDAiPiNGQkMwMkQ8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3llbGxvd184MDAiPiNGOUE4MjU8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3llbGxvd185MDAiPiNGNTdGMTc8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3llbGxvd19BMTAwIj4jRkZGRjhEPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF95ZWxsb3dfQTIwMCI+I0ZGRkYwMDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfeWVsbG93X0E0MDAiPiNGRkVBMDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3llbGxvd19BNzAwIj4jRkZENjAwPC9jb2xvcj4KCiAgICA8IS0tIEFtYmVyIC0tPgogICAgPGNvbG9yIG5hbWU9Im1kX2FtYmVyXzUwIj4jRkZGOEUxPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9hbWJlcl8xMDAiPiNGRkVDQjM8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2FtYmVyXzIwMCI+I0ZGRTA4MjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYW1iZXJfMzAwIj4jRkZENTRGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9hbWJlcl80MDAiPiNGRkNBMjg8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2FtYmVyXzUwMCI+I0ZGQzEwNzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYW1iZXJfNjAwIj4jRkZCMzAwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9hbWJlcl83MDAiPiNGRkEwMDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2FtYmVyXzgwMCI+I0ZGOEYwMDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYW1iZXJfOTAwIj4jRkY2RjAwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9hbWJlcl9BMTAwIj4jRkZFNTdGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9hbWJlcl9BMjAwIj4jRkZENzQwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9hbWJlcl9BNDAwIj4jRkZDNDAwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9hbWJlcl9BNzAwIj4jRkZBQjAwPC9jb2xvcj4KCiAgICA8IS0tIE9yYW5nZSAtLT4KICAgIDxjb2xvciBuYW1lPSJtZF9vcmFuZ2VfNTAiPiNGRkYzRTA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX29yYW5nZV8xMDAiPiNGRkUwQjI8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX29yYW5nZV8yMDAiPiNGRkNDODA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX29yYW5nZV8zMDAiPiNGRkI3NEQ8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX29yYW5nZV80MDAiPiNGRkE3MjY8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX29yYW5nZV81MDAiPiNGRjk4MDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX29yYW5nZV82MDAiPiNGQjhDMDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX29yYW5nZV83MDAiPiNGNTdDMDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX29yYW5nZV84MDAiPiNFRjZDMDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX29yYW5nZV85MDAiPiNFNjUxMDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX29yYW5nZV9BMTAwIj4jRkZEMTgwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9vcmFuZ2VfQTIwMCI+I0ZGQUI0MDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfb3JhbmdlX0E0MDAiPiNGRjkxMDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX29yYW5nZV9BNzAwIj4jRkY2RDAwPC9jb2xvcj4KCiAgICA8IS0tIERlZXAgT3JhbmdlIC0tPgogICAgPGNvbG9yIG5hbWU9Im1kX2RlZXBfb3JhbmdlXzUwIj4jRkJFOUU3PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX29yYW5nZV8xMDAiPiNGRkNDQkM8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2RlZXBfb3JhbmdlXzIwMCI+I0ZGQUI5MTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfZGVlcF9vcmFuZ2VfMzAwIj4jRkY4QTY1PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX29yYW5nZV80MDAiPiNGRjcwNDM8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2RlZXBfb3JhbmdlXzUwMCI+I0ZGNTcyMjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfZGVlcF9vcmFuZ2VfNjAwIj4jRjQ1MTFFPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX29yYW5nZV83MDAiPiNFNjRBMTk8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2RlZXBfb3JhbmdlXzgwMCI+I0Q4NDMxNTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfZGVlcF9vcmFuZ2VfOTAwIj4jQkYzNjBDPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX29yYW5nZV9BMTAwIj4jRkY5RTgwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX29yYW5nZV9BMjAwIj4jRkY2RTQwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX29yYW5nZV9BNDAwIj4jRkYzRDAwPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9kZWVwX29yYW5nZV9BNzAwIj4jREQyQzAwPC9jb2xvcj4KCiAgICA8IS0tIEJyb3duIC0tPgogICAgPGNvbG9yIG5hbWU9Im1kX2Jyb3duXzUwIj4jRUZFQkU5PC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9icm93bl8xMDAiPiNEN0NDQzg8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2Jyb3duXzIwMCI+I0JDQUFBNDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYnJvd25fMzAwIj4jQTE4ODdGPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9icm93bl80MDAiPiM4RDZFNjM8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2Jyb3duXzUwMCI+Izc5NTU0ODwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYnJvd25fNjAwIj4jNkQ0QzQxPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9icm93bl83MDAiPiM1RDQwMzc8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2Jyb3duXzgwMCI+IzRFMzQyRTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYnJvd25fOTAwIj4jM0UyNzIzPC9jb2xvcj4KCiAgICA8IS0tIEdyZXkgLS0+CiAgICA8Y29sb3IgbmFtZT0ibWRfZ3JleV81MCI+I0ZBRkFGQTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfZ3JleV8xMDAiPiNGNUY1RjU8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2dyZXlfMjAwIj4jRUVFRUVFPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ncmV5XzMwMCI+I0UwRTBFMDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfZ3JleV80MDAiPiNCREJEQkQ8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2dyZXlfNTAwIj4jOUU5RTlFPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ncmV5XzYwMCI+Izc1NzU3NTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfZ3JleV83MDAiPiM2MTYxNjE8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX2dyZXlfODAwIj4jNDI0MjQyPC9jb2xvcj4KICAgIDxjb2xvciBuYW1lPSJtZF9ncmV5Xzg1MCI+IzMwMzAzMDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfZ3JleV85MDAiPiMyMTIxMjE8L2NvbG9yPgoKICAgIDwhLS0gQmx1ZSBHcmV5IC0tPgogICAgPGNvbG9yIG5hbWU9Im1kX2JsdWVfZ3JleV81MCI+I0VDRUZGMTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV9ncmV5XzEwMCI+I0NGRDhEQzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV9ncmV5XzIwMCI+I0IwQkVDNTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV9ncmV5XzMwMCI+IzkwQTRBRTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV9ncmV5XzQwMCI+Izc4OTA5QzwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV9ncmV5XzUwMCI+IzYwN0Q4QjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV9ncmV5XzYwMCI+IzU0NkU3QTwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV9ncmV5XzcwMCI+IzQ1NUE2NDwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV9ncmV5XzgwMCI+IzM3NDc0RjwvY29sb3I+CiAgICA8Y29sb3IgbmFtZT0ibWRfYmx1ZV9ncmV5XzkwMCI+IzI2MzIzODwvY29sb3I+CgogICAgPCEtLSBCbGFjayAmIFdoaXRlIC0tPgogICAgPGNvbG9yIG5hbWU9Im1kX2JsYWNrXzEwMDAiPiMwMDAwMDA8L2NvbG9yPgogICAgPGNvbG9yIG5hbWU9Im1kX3doaXRlXzEwMDAiPiNGRkZGRkY8L2NvbG9yPgoKPC9yZXNvdXJjZXM+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Google's Material Design colors from
+    https://www.google.com/design/spec/style/color.html#color-color-palette -->
+
+    <!-- Items Light -->
+    <color name="md_light_background">@color/md_grey_50</color>
+    <!-- 12% -->
+    <color name="md_light_dividers">#1F000000</color>
+    <!-- 38% -->
+    <color name="md_light_disabled">#61000000</color>
+    <!-- 54% -->
+    <color name="md_light_secondary">#8A000000</color>
+    <color name="md_light_primary_icon">#8A000000</color>
+    <!-- 87% -->
+    <color name="md_light_primary_text">#DE000000</color>
+    <!-- other specifications -->
+    <color name="md_light_statusbar">@color/md_grey_300</color>
+    <color name="md_light_appbar">@color/md_grey_100</color>
+    <color name="md_light_cards">@color/md_white_1000</color>
+    <color name="md_light_dialogs">@color/md_white_1000</color>
+
+    <!-- Items Dark -->
+    <color name="md_dark_background">@color/md_grey_850</color>
+    <!-- 12% -->
+    <color name="md_dark_dividers">#1FFFFFFF</color>
+    <!-- 30% -->
+    <color name="md_dark_disabled">#4DFFFFFF</color>
+    <!-- 70% -->
+    <color name="md_dark_secondary">#B3FFFFFF</color>
+    <color name="md_dark_primary_icon">#B3FFFFFF</color>
+    <!-- 100% -->
+    <color name="md_dark_primary_text">#FFFFFFFF</color>
+    <!-- other specifications -->
+    <color name="md_dark_statusbar">@color/md_black_1000</color>
+    <color name="md_dark_appbar">@color/md_grey_900</color>
+    <color name="md_dark_cards">@color/md_grey_800</color>
+    <color name="md_dark_dialogs">@color/md_grey_800</color>
+
+    <!-- Red -->
+    <color name="md_red_50">#FFEBEE</color>
+    <color name="md_red_100">#FFCDD2</color>
+    <color name="md_red_200">#EF9A9A</color>
+    <color name="md_red_300">#E57373</color>
+    <color name="md_red_400">#EF5350</color>
+    <color name="md_red_500">#F44336</color>
+    <color name="md_red_600">#E53935</color>
+    <color name="md_red_700">#D32F2F</color>
+    <color name="md_red_800">#C62828</color>
+    <color name="md_red_900">#B71C1C</color>
+    <color name="md_red_A100">#FF8A80</color>
+    <color name="md_red_A200">#FF5252</color>
+    <color name="md_red_A400">#FF1744</color>
+    <color name="md_red_A700">#D50000</color>
+
+    <!-- Pink -->
+    <color name="md_pink_50">#FCE4EC</color>
+    <color name="md_pink_100">#F8BBD0</color>
+    <color name="md_pink_200">#F48FB1</color>
+    <color name="md_pink_300">#F06292</color>
+    <color name="md_pink_400">#EC407A</color>
+    <color name="md_pink_500">#E91E63</color>
+    <color name="md_pink_600">#D81B60</color>
+    <color name="md_pink_700">#C2185B</color>
+    <color name="md_pink_800">#AD1457</color>
+    <color name="md_pink_900">#880E4F</color>
+    <color name="md_pink_A100">#FF80AB</color>
+    <color name="md_pink_A200">#FF4081</color>
+    <color name="md_pink_A400">#F50057</color>
+    <color name="md_pink_A700">#C51162</color>
+
+    <!-- Purple -->
+    <color name="md_purple_50">#F3E5F5</color>
+    <color name="md_purple_100">#E1BEE7</color>
+    <color name="md_purple_200">#CE93D8</color>
+    <color name="md_purple_300">#BA68C8</color>
+    <color name="md_purple_400">#AB47BC</color>
+    <color name="md_purple_500">#9C27B0</color>
+    <color name="md_purple_600">#8E24AA</color>
+    <color name="md_purple_700">#7B1FA2</color>
+    <color name="md_purple_800">#6A1B9A</color>
+    <color name="md_purple_900">#4A148C</color>
+    <color name="md_purple_A100">#EA80FC</color>
+    <color name="md_purple_A200">#E040FB</color>
+    <color name="md_purple_A400">#D500F9</color>
+    <color name="md_purple_A700">#AA00FF</color>
+
+    <!-- Deep Purple -->
+    <color name="md_deep_purple_50">#EDE7F6</color>
+    <color name="md_deep_purple_100">#D1C4E9</color>
+    <color name="md_deep_purple_200">#B39DDB</color>
+    <color name="md_deep_purple_300">#9575CD</color>
+    <color name="md_deep_purple_400">#7E57C2</color>
+    <color name="md_deep_purple_500">#673AB7</color>
+    <color name="md_deep_purple_600">#5E35B1</color>
+    <color name="md_deep_purple_700">#512DA8</color>
+    <color name="md_deep_purple_800">#4527A0</color>
+    <color name="md_deep_purple_900">#311B92</color>
+    <color name="md_deep_purple_A100">#B388FF</color>
+    <color name="md_deep_purple_A200">#7C4DFF</color>
+    <color name="md_deep_purple_A400">#651FFF</color>
+    <color name="md_deep_purple_A700">#6200EA</color>
+
+    <!-- Indigo -->
+    <color name="md_indigo_50">#E8EAF6</color>
+    <color name="md_indigo_100">#C5CAE9</color>
+    <color name="md_indigo_200">#9FA8DA</color>
+    <color name="md_indigo_300">#7986CB</color>
+    <color name="md_indigo_400">#5C6BC0</color>
+    <color name="md_indigo_500">#3F51B5</color>
+    <color name="md_indigo_600">#3949AB</color>
+    <color name="md_indigo_700">#303F9F</color>
+    <color name="md_indigo_800">#283593</color>
+    <color name="md_indigo_900">#1A237E</color>
+    <color name="md_indigo_A100">#8C9EFF</color>
+    <color name="md_indigo_A200">#536DFE</color>
+    <color name="md_indigo_A400">#3D5AFE</color>
+    <color name="md_indigo_A700">#304FFE</color>
+
+    <!-- Blue -->
+    <color name="md_blue_50">#E3F2FD</color>
+    <color name="md_blue_100">#BBDEFB</color>
+    <color name="md_blue_200">#90CAF9</color>
+    <color name="md_blue_300">#64B5F6</color>
+    <color name="md_blue_400">#42A5F5</color>
+    <color name="md_blue_500">#2196F3</color>
+    <color name="md_blue_600">#1E88E5</color>
+    <color name="md_blue_700">#1976D2</color>
+    <color name="md_blue_800">#1565C0</color>
+    <color name="md_blue_900">#0D47A1</color>
+    <color name="md_blue_A100">#82B1FF</color>
+    <color name="md_blue_A200">#448AFF</color>
+    <color name="md_blue_A400">#2979FF</color>
+    <color name="md_blue_A700">#2962FF</color>
+
+    <!-- Light Blue -->
+    <color name="md_light_blue_50">#E1F5FE</color>
+    <color name="md_light_blue_100">#B3E5FC</color>
+    <color name="md_light_blue_200">#81D4FA</color>
+    <color name="md_light_blue_300">#4FC3F7</color>
+    <color name="md_light_blue_400">#29B6F6</color>
+    <color name="md_light_blue_500">#03A9F4</color>
+    <color name="md_light_blue_600">#039BE5</color>
+    <color name="md_light_blue_700">#0288D1</color>
+    <color name="md_light_blue_800">#0277BD</color>
+    <color name="md_light_blue_900">#01579B</color>
+    <color name="md_light_blue_A100">#80D8FF</color>
+    <color name="md_light_blue_A200">#40C4FF</color>
+    <color name="md_light_blue_A400">#00B0FF</color>
+    <color name="md_light_blue_A700">#0091EA</color>
+
+    <!-- Cyan -->
+    <color name="md_cyan_50">#E0F7FA</color>
+    <color name="md_cyan_100">#B2EBF2</color>
+    <color name="md_cyan_200">#80DEEA</color>
+    <color name="md_cyan_300">#4DD0E1</color>
+    <color name="md_cyan_400">#26C6DA</color>
+    <color name="md_cyan_500">#00BCD4</color>
+    <color name="md_cyan_600">#00ACC1</color>
+    <color name="md_cyan_700">#0097A7</color>
+    <color name="md_cyan_800">#00838F</color>
+    <color name="md_cyan_900">#006064</color>
+    <color name="md_cyan_A100">#84FFFF</color>
+    <color name="md_cyan_A200">#18FFFF</color>
+    <color name="md_cyan_A400">#00E5FF</color>
+    <color name="md_cyan_A700">#00B8D4</color>
+
+    <!-- Teal -->
+    <color name="md_teal_50">#E0F2F1</color>
+    <color name="md_teal_100">#B2DFDB</color>
+    <color name="md_teal_200">#80CBC4</color>
+    <color name="md_teal_300">#4DB6AC</color>
+    <color name="md_teal_400">#26A69A</color>
+    <color name="md_teal_500">#009688</color>
+    <color name="md_teal_600">#00897B</color>
+    <color name="md_teal_700">#00796B</color>
+    <color name="md_teal_800">#00695C</color>
+    <color name="md_teal_900">#004D40</color>
+    <color name="md_teal_A100">#A7FFEB</color>
+    <color name="md_teal_A200">#64FFDA</color>
+    <color name="md_teal_A400">#1DE9B6</color>
+    <color name="md_teal_A700">#00BFA5</color>
+
+    <!-- Green -->
+    <color name="md_green_50">#E8F5E9</color>
+    <color name="md_green_100">#C8E6C9</color>
+    <color name="md_green_200">#A5D6A7</color>
+    <color name="md_green_300">#81C784</color>
+    <color name="md_green_400">#66BB6A</color>
+    <color name="md_green_500">#4CAF50</color>
+    <color name="md_green_600">#43A047</color>
+    <color name="md_green_700">#388E3C</color>
+    <color name="md_green_800">#2E7D32</color>
+    <color name="md_green_900">#1B5E20</color>
+    <color name="md_green_A100">#B9F6CA</color>
+    <color name="md_green_A200">#69F0AE</color>
+    <color name="md_green_A400">#00E676</color>
+    <color name="md_green_A700">#00C853</color>
+
+    <!-- Light Green -->
+    <color name="md_light_green_50">#F1F8E9</color>
+    <color name="md_light_green_100">#DCEDC8</color>
+    <color name="md_light_green_200">#C5E1A5</color>
+    <color name="md_light_green_300">#AED581</color>
+    <color name="md_light_green_400">#9CCC65</color>
+    <color name="md_light_green_500">#8BC34A</color>
+    <color name="md_light_green_600">#7CB342</color>
+    <color name="md_light_green_700">#689F38</color>
+    <color name="md_light_green_800">#558B2F</color>
+    <color name="md_light_green_900">#33691E</color>
+    <color name="md_light_green_A100">#CCFF90</color>
+    <color name="md_light_green_A200">#B2FF59</color>
+    <color name="md_light_green_A400">#76FF03</color>
+    <color name="md_light_green_A700">#64DD17</color>
+
+    <!-- Lime -->
+    <color name="md_lime_50">#F9FBE7</color>
+    <color name="md_lime_100">#F0F4C3</color>
+    <color name="md_lime_200">#E6EE9C</color>
+    <color name="md_lime_300">#DCE775</color>
+    <color name="md_lime_400">#D4E157</color>
+    <color name="md_lime_500">#CDDC39</color>
+    <color name="md_lime_600">#C0CA33</color>
+    <color name="md_lime_700">#AFB42B</color>
+    <color name="md_lime_800">#9E9D24</color>
+    <color name="md_lime_900">#827717</color>
+    <color name="md_lime_A100">#F4FF81</color>
+    <color name="md_lime_A200">#EEFF41</color>
+    <color name="md_lime_A400">#C6FF00</color>
+    <color name="md_lime_A700">#AEEA00</color>
+
+    <!-- Yellow -->
+    <color name="md_yellow_50">#FFFDE7</color>
+    <color name="md_yellow_100">#FFF9C4</color>
+    <color name="md_yellow_200">#FFF59D</color>
+    <color name="md_yellow_300">#FFF176</color>
+    <color name="md_yellow_400">#FFEE58</color>
+    <color name="md_yellow_500">#FFEB3B</color>
+    <color name="md_yellow_600">#FDD835</color>
+    <color name="md_yellow_700">#FBC02D</color>
+    <color name="md_yellow_800">#F9A825</color>
+    <color name="md_yellow_900">#F57F17</color>
+    <color name="md_yellow_A100">#FFFF8D</color>
+    <color name="md_yellow_A200">#FFFF00</color>
+    <color name="md_yellow_A400">#FFEA00</color>
+    <color name="md_yellow_A700">#FFD600</color>
+
+    <!-- Amber -->
+    <color name="md_amber_50">#FFF8E1</color>
+    <color name="md_amber_100">#FFECB3</color>
+    <color name="md_amber_200">#FFE082</color>
+    <color name="md_amber_300">#FFD54F</color>
+    <color name="md_amber_400">#FFCA28</color>
+    <color name="md_amber_500">#FFC107</color>
+    <color name="md_amber_600">#FFB300</color>
+    <color name="md_amber_700">#FFA000</color>
+    <color name="md_amber_800">#FF8F00</color>
+    <color name="md_amber_900">#FF6F00</color>
+    <color name="md_amber_A100">#FFE57F</color>
+    <color name="md_amber_A200">#FFD740</color>
+    <color name="md_amber_A400">#FFC400</color>
+    <color name="md_amber_A700">#FFAB00</color>
+
+    <!-- Orange -->
+    <color name="md_orange_50">#FFF3E0</color>
+    <color name="md_orange_100">#FFE0B2</color>
+    <color name="md_orange_200">#FFCC80</color>
+    <color name="md_orange_300">#FFB74D</color>
+    <color name="md_orange_400">#FFA726</color>
+    <color name="md_orange_500">#FF9800</color>
+    <color name="md_orange_600">#FB8C00</color>
+    <color name="md_orange_700">#F57C00</color>
+    <color name="md_orange_800">#EF6C00</color>
+    <color name="md_orange_900">#E65100</color>
+    <color name="md_orange_A100">#FFD180</color>
+    <color name="md_orange_A200">#FFAB40</color>
+    <color name="md_orange_A400">#FF9100</color>
+    <color name="md_orange_A700">#FF6D00</color>
+
+    <!-- Deep Orange -->
+    <color name="md_deep_orange_50">#FBE9E7</color>
+    <color name="md_deep_orange_100">#FFCCBC</color>
+    <color name="md_deep_orange_200">#FFAB91</color>
+    <color name="md_deep_orange_300">#FF8A65</color>
+    <color name="md_deep_orange_400">#FF7043</color>
+    <color name="md_deep_orange_500">#FF5722</color>
+    <color name="md_deep_orange_600">#F4511E</color>
+    <color name="md_deep_orange_700">#E64A19</color>
+    <color name="md_deep_orange_800">#D84315</color>
+    <color name="md_deep_orange_900">#BF360C</color>
+    <color name="md_deep_orange_A100">#FF9E80</color>
+    <color name="md_deep_orange_A200">#FF6E40</color>
+    <color name="md_deep_orange_A400">#FF3D00</color>
+    <color name="md_deep_orange_A700">#DD2C00</color>
+
+    <!-- Brown -->
+    <color name="md_brown_50">#EFEBE9</color>
+    <color name="md_brown_100">#D7CCC8</color>
+    <color name="md_brown_200">#BCAAA4</color>
+    <color name="md_brown_300">#A1887F</color>
+    <color name="md_brown_400">#8D6E63</color>
+    <color name="md_brown_500">#795548</color>
+    <color name="md_brown_600">#6D4C41</color>
+    <color name="md_brown_700">#5D4037</color>
+    <color name="md_brown_800">#4E342E</color>
+    <color name="md_brown_900">#3E2723</color>
+
+    <!-- Grey -->
+    <color name="md_grey_50">#FAFAFA</color>
+    <color name="md_grey_100">#F5F5F5</color>
+    <color name="md_grey_200">#EEEEEE</color>
+    <color name="md_grey_300">#E0E0E0</color>
+    <color name="md_grey_400">#BDBDBD</color>
+    <color name="md_grey_500">#9E9E9E</color>
+    <color name="md_grey_600">#757575</color>
+    <color name="md_grey_700">#616161</color>
+    <color name="md_grey_800">#424242</color>
+    <color name="md_grey_850">#303030</color>
+    <color name="md_grey_900">#212121</color>
+
+    <!-- Blue Grey -->
+    <color name="md_blue_grey_50">#ECEFF1</color>
+    <color name="md_blue_grey_100">#CFD8DC</color>
+    <color name="md_blue_grey_200">#B0BEC5</color>
+    <color name="md_blue_grey_300">#90A4AE</color>
+    <color name="md_blue_grey_400">#78909C</color>
+    <color name="md_blue_grey_500">#607D8B</color>
+    <color name="md_blue_grey_600">#546E7A</color>
+    <color name="md_blue_grey_700">#455A64</color>
+    <color name="md_blue_grey_800">#37474F</color>
+    <color name="md_blue_grey_900">#263238</color>
+
+    <!-- Black & White -->
+    <color name="md_black_1000">#000000</color>
+    <color name="md_white_1000">#FFFFFF</color>
+
+</resources>

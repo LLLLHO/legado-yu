@@ -1,1 +1,96 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsCgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNhbmNlbGxhdGlvbkV4Y2VwdGlvbgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmFzeW5jCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZGVsYXkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5ydW5CbG9ja2luZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhUaW1lb3V0CmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgQXV0b1Rhc2tFeGVjdXRpb25UZXN0IHsKCiAgICBwcml2YXRlIGZ1biBydWxlKGlkOiBTdHJpbmcgPSAidGFzayIpID0gQXV0b1Rhc2tSdWxlKAogICAgICAgIGlkID0gaWQsCiAgICAgICAgbmFtZSA9IGlkLAogICAgICAgIGNyb24gPSAiKiAqICogKiAqIiwKICAgICAgICBzY3JpcHQgPSAicmV0dXJuIDEiCiAgICApCgogICAgQFRlc3QKICAgIGZ1biBzZXJpYWxpemVzQ29uY3VycmVudFRhc2tzKCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgdmFyIGFjdGl2ZSA9IDAKICAgICAgICB2YXIgbWF4QWN0aXZlID0gMAogICAgICAgIHZhbCBjb29yZGluYXRvciA9IEF1dG9UYXNrRXhlY3V0aW9uQ29vcmRpbmF0b3IoCiAgICAgICAgICAgIHNjcmlwdEV4ZWN1dG9yID0gQXV0b1Rhc2tTY3JpcHRFeGVjdXRvciB7CiAgICAgICAgICAgICAgICBhY3RpdmUrKwogICAgICAgICAgICAgICAgbWF4QWN0aXZlID0gbWF4T2YobWF4QWN0aXZlLCBhY3RpdmUpCiAgICAgICAgICAgICAgICBkZWxheSgyNSkKICAgICAgICAgICAgICAgIGFjdGl2ZS0tCiAgICAgICAgICAgICAgICAib2siCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGFjdGlvbkhhbmRsZXIgPSBBdXRvVGFza0FjdGlvbkhhbmRsZXIgeyBfLCBfLCBfIC0+CiAgICAgICAgICAgICAgICBBdXRvVGFza0FjdGlvblJlc3VsdChoYW5kbGVkID0gdHJ1ZSkKICAgICAgICAgICAgfQogICAgICAgICkKCiAgICAgICAgdmFsIGZpcnN0ID0gYXN5bmMgeyBjb29yZGluYXRvci5ydW4ocnVsZSgiYSIpKSB9CiAgICAgICAgdmFsIHNlY29uZCA9IGFzeW5jIHsgY29vcmRpbmF0b3IucnVuKHJ1bGUoImIiKSkgfQogICAgICAgIGFzc2VydEVxdWFscyhBdXRvVGFza1J1blN0YXR1cy5TVUNDRVNTLCBmaXJzdC5hd2FpdCgpLnN0YXR1cykKICAgICAgICBhc3NlcnRFcXVhbHMoQXV0b1Rhc2tSdW5TdGF0dXMuU1VDQ0VTUywgc2Vjb25kLmF3YWl0KCkuc3RhdHVzKQogICAgICAgIGFzc2VydEVxdWFscygxLCBtYXhBY3RpdmUpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBkaXN0aW5ndWlzaGVzVGltZW91dEZyb21QYXJlbnRDYW5jZWxsYXRpb24oKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YWwgY29vcmRpbmF0b3IgPSBBdXRvVGFza0V4ZWN1dGlvbkNvb3JkaW5hdG9yKAogICAgICAgICAgICBzY3JpcHRFeGVjdXRvciA9IEF1dG9UYXNrU2NyaXB0RXhlY3V0b3IgewogICAgICAgICAgICAgICAgZGVsYXkoMV8yMDApCiAgICAgICAgICAgICAgICAibGF0ZSIKICAgICAgICAgICAgfSwKICAgICAgICAgICAgYWN0aW9uSGFuZGxlciA9IEF1dG9UYXNrQWN0aW9uSGFuZGxlciB7IF8sIF8sIF8gLT4gQXV0b1Rhc2tBY3Rpb25SZXN1bHQodHJ1ZSkgfQogICAgICAgICkKCiAgICAgICAgdmFsIHRpbWVkT3V0ID0gY29vcmRpbmF0b3IucnVuKHJ1bGUoKSwgdGltZW91dE1zID0gMV8wMDBMKQogICAgICAgIGFzc2VydEVxdWFscyhBdXRvVGFza1J1blN0YXR1cy5USU1FRF9PVVQsIHRpbWVkT3V0LnN0YXR1cykKCiAgICAgICAgdmFsIGpvYiA9IGFzeW5jIHsgY29vcmRpbmF0b3IucnVuKHJ1bGUoImNhbmNlbCIpLCB0aW1lb3V0TXMgPSAxMF8wMDBMKSB9CiAgICAgICAgZGVsYXkoMjApCiAgICAgICAgam9iLmNhbmNlbCgpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgam9iLmF3YWl0KCkKICAgICAgICAgICAgdGhyb3cgQXNzZXJ0aW9uRXJyb3IoImNhbmNlbGxhdGlvbiBzaG91bGQgcHJvcGFnYXRlIikKICAgICAgICB9IGNhdGNoIChfOiBDYW5jZWxsYXRpb25FeGNlcHRpb24pIHsKICAgICAgICAgICAgYXNzZXJ0VHJ1ZSh0cnVlKQogICAgICAgIH0KICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlamVjdHNJbnZhbGlkUnVsZXNCZWZvcmVDYWxsaW5nU2NyaXB0KCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgdmFyIGNhbGxlZCA9IGZhbHNlCiAgICAgICAgdmFsIGNvb3JkaW5hdG9yID0gQXV0b1Rhc2tFeGVjdXRpb25Db29yZGluYXRvcigKICAgICAgICAgICAgc2NyaXB0RXhlY3V0b3IgPSBBdXRvVGFza1NjcmlwdEV4ZWN1dG9yIHsKICAgICAgICAgICAgICAgIGNhbGxlZCA9IHRydWUKICAgICAgICAgICAgICAgICJ1bmV4cGVjdGVkIgogICAgICAgICAgICB9LAogICAgICAgICAgICBhY3Rpb25IYW5kbGVyID0gQXV0b1Rhc2tBY3Rpb25IYW5kbGVyIHsgXywgXywgXyAtPiBBdXRvVGFza0FjdGlvblJlc3VsdCh0cnVlKSB9CiAgICAgICAgKQogICAgICAgIHZhbCByZXN1bHQgPSBjb29yZGluYXRvci5ydW4ocnVsZSgpLmNvcHkoY3JvbiA9ICJpbnZhbGlkIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKEF1dG9UYXNrUnVuU3RhdHVzLklOVkFMSUQsIHJlc3VsdC5zdGF0dXMpCiAgICAgICAgYXNzZXJ0VHJ1ZSghY2FsbGVkKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcmVwb3J0c1VuaGFuZGxlZFNjcmlwdEFzTm9BY3Rpb25BbmRCb3VuZHNEZXRhaWxzKCkgPSBydW5CbG9ja2luZyB7CiAgICAgICAgdmFsIGNvb3JkaW5hdG9yID0gQXV0b1Rhc2tFeGVjdXRpb25Db29yZGluYXRvcigKICAgICAgICAgICAgc2NyaXB0RXhlY3V0b3IgPSBBdXRvVGFza1NjcmlwdEV4ZWN1dG9yIHsgInJhdyIgfSwKICAgICAgICAgICAgYWN0aW9uSGFuZGxlciA9IEF1dG9UYXNrQWN0aW9uSGFuZGxlciB7IF8sIF8sIF8gLT4KICAgICAgICAgICAgICAgIEF1dG9UYXNrQWN0aW9uUmVzdWx0KGhhbmRsZWQgPSBmYWxzZSwgZGV0YWlsID0gIngiLnJlcGVhdCgxMF8wMDApKQogICAgICAgICAgICB9CiAgICAgICAgKQogICAgICAgIHZhbCByZXN1bHQgPSB3aXRoVGltZW91dCgyXzAwMEwpIHsgY29vcmRpbmF0b3IucnVuKHJ1bGUoKSkgfQogICAgICAgIGFzc2VydEVxdWFscyhBdXRvVGFza1J1blN0YXR1cy5OT19BQ1RJT04sIHJlc3VsdC5zdGF0dXMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDRfMDAwLCByZXN1bHQuZGV0YWlsPy5sZW5ndGgpCiAgICB9Cn0K
+package io.legado.app.model
+
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.async
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withTimeout
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class AutoTaskExecutionTest {
+
+    private fun rule(id: String = "task") = AutoTaskRule(
+        id = id,
+        name = id,
+        cron = "* * * * *",
+        script = "return 1"
+    )
+
+    @Test
+    fun serializesConcurrentTasks() = runBlocking {
+        var active = 0
+        var maxActive = 0
+        val coordinator = AutoTaskExecutionCoordinator(
+            scriptExecutor = AutoTaskScriptExecutor {
+                active++
+                maxActive = maxOf(maxActive, active)
+                delay(25)
+                active--
+                "ok"
+            },
+            actionHandler = AutoTaskActionHandler { _, _, _ ->
+                AutoTaskActionResult(handled = true)
+            }
+        )
+
+        val first = async { coordinator.run(rule("a")) }
+        val second = async { coordinator.run(rule("b")) }
+        assertEquals(AutoTaskRunStatus.SUCCESS, first.await().status)
+        assertEquals(AutoTaskRunStatus.SUCCESS, second.await().status)
+        assertEquals(1, maxActive)
+    }
+
+    @Test
+    fun distinguishesTimeoutFromParentCancellation() = runBlocking {
+        val coordinator = AutoTaskExecutionCoordinator(
+            scriptExecutor = AutoTaskScriptExecutor {
+                delay(1_200)
+                "late"
+            },
+            actionHandler = AutoTaskActionHandler { _, _, _ -> AutoTaskActionResult(true) }
+        )
+
+        val timedOut = coordinator.run(rule(), timeoutMs = 1_000L)
+        assertEquals(AutoTaskRunStatus.TIMED_OUT, timedOut.status)
+
+        val job = async { coordinator.run(rule("cancel"), timeoutMs = 10_000L) }
+        delay(20)
+        job.cancel()
+        try {
+            job.await()
+            throw AssertionError("cancellation should propagate")
+        } catch (_: CancellationException) {
+            assertTrue(true)
+        }
+    }
+
+    @Test
+    fun rejectsInvalidRulesBeforeCallingScript() = runBlocking {
+        var called = false
+        val coordinator = AutoTaskExecutionCoordinator(
+            scriptExecutor = AutoTaskScriptExecutor {
+                called = true
+                "unexpected"
+            },
+            actionHandler = AutoTaskActionHandler { _, _, _ -> AutoTaskActionResult(true) }
+        )
+        val result = coordinator.run(rule().copy(cron = "invalid"))
+        assertEquals(AutoTaskRunStatus.INVALID, result.status)
+        assertTrue(!called)
+    }
+
+    @Test
+    fun reportsUnhandledScriptAsNoActionAndBoundsDetails() = runBlocking {
+        val coordinator = AutoTaskExecutionCoordinator(
+            scriptExecutor = AutoTaskScriptExecutor { "raw" },
+            actionHandler = AutoTaskActionHandler { _, _, _ ->
+                AutoTaskActionResult(handled = false, detail = "x".repeat(10_000))
+            }
+        )
+        val result = withTimeout(2_000L) { coordinator.run(rule()) }
+        assertEquals(AutoTaskRunStatus.NO_ACTION, result.status)
+        assertEquals(4_000, result.detail?.length)
+    }
+}

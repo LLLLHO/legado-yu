@@ -1,1 +1,446 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpCgppbXBvcnQgYW5kcm9pZC51dGlsLlNwYXJzZUFycmF5CmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmRlY29tcHJlc3MuRGVjb21wcmVzc29yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmRlY29tcHJlc3MuSHVmZmNkaWNEZWNvbXByZXNzb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkuZGVjb21wcmVzcy5Mejc3RGVjb21wcmVzc29yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmRlY29tcHJlc3MuUGxhaW5EZWNvbXByZXNzb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkuZW50aXRpZXMuSW5kZXhEYXRhCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzLkluZGV4RW50cnkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkuZW50aXRpZXMuSW5kZXhUYWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkuZW50aXRpZXMuSW5keEhlYWRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS5lbnRpdGllcy5Nb2JpRW50cnlIZWFkZXJzCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzLk1vYmlNZXRhZGF0YQppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS5lbnRpdGllcy5OQ1gKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkuZW50aXRpZXMuUHRhZ3gKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkuZW50aXRpZXMuVE9DCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzLlRhZ3hIZWFkZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkuZW50aXRpZXMuVGFneFRhZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS51dGlscy5hbmQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkudXRpbHMucmVhZFN0cmluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS51dGlscy5yZWFkVUludDE2QXJyYXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLm1vYmkudXRpbHMucmVhZFVJbnQzMgppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIubW9iaS51dGlscy5yZWFkVUludDgKaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5SW5wdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KaW1wb3J0IGphdmEubmlvLkJ5dGVCdWZmZXIKaW1wb3J0IGphdmEubmlvLmNoYXJzZXQuQ2hhcnNldAppbXBvcnQga290bGluLm1hdGguYWJzCmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKaW1wb3J0IGtvdGxpbi5tYXRoLm1pbgoKQFN1cHByZXNzKCJTcGVsbENoZWNraW5nSW5zcGVjdGlvbiIpCmFic3RyYWN0IGNsYXNzIE1vYmlCb29rKAogICAgcHJpdmF0ZSB2YWwgcGRiRmlsZTogUERCRmlsZSwKICAgIHZhbCBoZWFkZXJzOiBNb2JpRW50cnlIZWFkZXJzLAogICAgcHJpdmF0ZSB2YWwga2Y4Qm91bmRhcnlPZmZzZXQ6IEludCwKICAgIHByaXZhdGUgdmFsIHJlc291cmNlU3RhcnQ6IEludCwKKSB7CiAgICB2YWwgbW9iaSA9IGhlYWRlcnMubW9iaQogICAgdmFsIHBhbG1kb2MgPSBoZWFkZXJzLnBhbG1kb2MKICAgIHByaXZhdGUgdmFsIGV4dGggPSBoZWFkZXJzLmV4dGgKICAgIHByaXZhdGUgdmFsIHRyYWlsaW5nRmxhZ3MgPSBtb2JpLnRyYWlsaW5nRmxhZ3MKCiAgICB2YWwgY2hhcnNldDogQ2hhcnNldCA9IHdoZW4gKHZhbCBjaGFyc2V0ID0gbW9iaS5lbmNvZGluZykgewogICAgICAgIDY1MDAxIC0+IENoYXJzZXRzLlVURl84CiAgICAgICAgMTI1MiAtPiBDaGFyc2V0LmZvck5hbWUoIndpbmRvd3MtMTI1MiIpCiAgICAgICAgZWxzZSAtPiBlcnJvcigidW5rbm93biBjaGFyc2V0ICRjaGFyc2V0IikKICAgIH0KCiAgICBwcml2YXRlIHZhbCBkZWNvbXByZXNzb3I6IERlY29tcHJlc3NvciA9IHdoZW4gKHZhbCBjb21wcmVzc2lvbiA9IHBhbG1kb2MuY29tcHJlc3Npb24pIHsKICAgICAgICAxIC0+IFBsYWluRGVjb21wcmVzc29yKCkKICAgICAgICAyIC0+IEx6NzdEZWNvbXByZXNzb3IobWF4KDQwOTYsIHBhbG1kb2MucmVjb3JkU2l6ZSkpCiAgICAgICAgMTc0ODAgLT4gSHVmZmNkaWNEZWNvbXByZXNzb3IodGhpcywgbW9iaSkKICAgICAgICBlbHNlIC0+IGVycm9yKCJ1bmtub3duIGNvbXByZXNzaW9uICRjaGFyc2V0IikKICAgIH0KCiAgICBAU3VwcHJlc3MoIlVOQ0hFQ0tFRF9DQVNUIikKICAgIHZhbCBtZXRhZGF0YTogTW9iaU1ldGFkYXRhIGJ5IGxhenkgewogICAgICAgIE1vYmlNZXRhZGF0YSgKICAgICAgICAgICAgbW9iaS51aWQudG9TdHJpbmcoKSwKICAgICAgICAgICAgZXh0aFsidGl0bGUiXSBhcz8gU3RyaW5nID86IG1vYmkudGl0bGUsCiAgICAgICAgICAgIGV4dGhbImNyZWF0b3IiXSBhcz8gTGlzdDxTdHJpbmc+ID86IGVtcHR5TGlzdCgpLAogICAgICAgICAgICBleHRoWyJwdWJsaXNoZXIiXSBhcz8gU3RyaW5nID86ICIiLAogICAgICAgICAgICBleHRoWyJsYW5ndWFnZSJdIGFzPyBTdHJpbmcgPzogbW9iaS5sYW5ndWVnZSwKICAgICAgICAgICAgZXh0aFsiZGF0ZSJdIGFzPyBTdHJpbmcgPzogIiIsCiAgICAgICAgICAgIGV4dGhbImRlc2NyaXB0aW9uIl0gYXM/IFN0cmluZyA/OiAiIiwKICAgICAgICAgICAgZXh0aFsic3ViamVjdCJdIGFzPyBMaXN0PFN0cmluZz4gPzogZW1wdHlMaXN0KCksCiAgICAgICAgICAgIGV4dGhbInJpZ2h0cyJdIGFzPyBTdHJpbmcgPzogIiIKICAgICAgICApCiAgICB9CgogICAgdmFyIHRvYzogTGlzdDxUT0M+PyA9IG51bGwKCiAgICBwcml2YXRlIHZhciB0ZXh0UmVjb3JkT2Zmc2V0cyA9IGFycmF5TGlzdE9mPEludD4oKQoKICAgIGluaXQgewogICAgICAgIGJ1aWxkVGV4dFJlY29yZE9mZnNldHMoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGJ1aWxkVGV4dFJlY29yZE9mZnNldHMoKSB7CiAgICAgICAgdmFyIG9mZnNldCA9IDAKICAgICAgICBmb3IgKGkgaW4gMC4uPHBhbG1kb2MubnVtVGV4dFJlY29yZHMpIHsKICAgICAgICAgICAgb2Zmc2V0ICs9IGdldFRleHRSZWNvcmQoaSkuc2l6ZQogICAgICAgICAgICB0ZXh0UmVjb3JkT2Zmc2V0cy5hZGQob2Zmc2V0KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZ2V0UmVjb3JkKGluZGV4OiBJbnQpOiBCeXRlQnVmZmVyIHsKICAgICAgICByZXR1cm4gcGRiRmlsZS5nZXRSZWNvcmREYXRhKGtmOEJvdW5kYXJ5T2Zmc2V0ICsgaW5kZXgpCiAgICB9CgogICAgZnVuIGdldFRleHRSZWNvcmQoaW5kZXg6IEludCk6IEJ5dGVBcnJheSB7CiAgICAgICAgaWYgKGluZGV4IDwgMCAmJiBpbmRleCA+PSBwYWxtZG9jLm51bVRleHRSZWNvcmRzKSB7CiAgICAgICAgICAgIHRocm93IEluZGV4T3V0T2ZCb3VuZHNFeGNlcHRpb24oIlRleHQgcmVjb3JkIGluZGV4IG91dCBvZiBib3VuZHMiKQogICAgICAgIH0KICAgICAgICB2YXIgY29udGVudCA9IGdldFJlY29yZChpbmRleCArIDEpLmFycmF5KCkKICAgICAgICBjb250ZW50ID0gcmVtb3ZlVHJhaWxpbmdFbnRyaWVzKGNvbnRlbnQpCiAgICAgICAgcmV0dXJuIGRlY29tcHJlc3Nvci5kZWNvbXByZXNzKGNvbnRlbnQpCiAgICB9CgogICAgZnVuIGdldFRleHRSZWNvcmRJbnB1dFN0cmVhbSgpOiBJbnB1dFN0cmVhbSB7CiAgICAgICAgcmV0dXJuIG9iamVjdCA6IElucHV0U3RyZWFtKCkgewoKICAgICAgICAgICAgcHJpdmF0ZSB2YXIgaW5kZXggPSAtMQogICAgICAgICAgICBwcml2YXRlIHZhciBiaXM6IEJ5dGVBcnJheUlucHV0U3RyZWFtID0gZW1wdHlCeXRlQXJyYXlJbnB1dFN0cmVhbQogICAgICAgICAgICBwcml2YXRlIHZhciBhdmFpbGFibGUgPSB0ZXh0UmVjb3JkT2Zmc2V0cy5sYXN0KCkKICAgICAgICAgICAgcHJpdmF0ZSB2YXIgcG9zID0gMAoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIHJlYWQoKTogSW50IHsKICAgICAgICAgICAgICAgIGlmIChpbmRleCA+PSBwYWxtZG9jLm51bVRleHRSZWNvcmRzKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIC0xCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgaWYgKGJpcy5hdmFpbGFibGUoKSA9PSAwKSB7CiAgICAgICAgICAgICAgICAgICAgaWYgKCsraW5kZXggPj0gcGFsbWRvYy5udW1UZXh0UmVjb3JkcykgewogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gLTEKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgYmlzID0gZ2V0VGV4dFJlY29yZChpbmRleCkuaW5wdXRTdHJlYW0oKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIHZhbCBiID0gYmlzLnJlYWQoKQoKICAgICAgICAgICAgICAgIGF2YWlsYWJsZS0tCiAgICAgICAgICAgICAgICBwb3MrKwoKICAgICAgICAgICAgICAgIHJldHVybiBiCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBza2lwKG46IExvbmcpOiBMb25nIHsKICAgICAgICAgICAgICAgIGlmIChuID09IDBMKSByZXR1cm4gMEwKCiAgICAgICAgICAgICAgICB2YWwgbjEgPSBtaW4oYXZhaWxhYmxlLCBuLnRvSW50KCkpCgogICAgICAgICAgICAgICAgaWYgKG4xIDwgYmlzLmF2YWlsYWJsZSgpKSB7CiAgICAgICAgICAgICAgICAgICAgYmlzLnNraXAobjEudG9Mb25nKCkpCgogICAgICAgICAgICAgICAgICAgIGF2YWlsYWJsZSAtPSBuMQogICAgICAgICAgICAgICAgICAgIHBvcyArPSBuMQoKICAgICAgICAgICAgICAgICAgICByZXR1cm4gbjEudG9Mb25nKCkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICB2YWwgYkluZGV4ID0gdGV4dFJlY29yZE9mZnNldHMuYmluYXJ5U2VhcmNoKHBvcyArIG4xKQogICAgICAgICAgICAgICAgaW5kZXggPSBhYnMoYkluZGV4ICsgMSkKCiAgICAgICAgICAgICAgICBiaXMgPSBnZXRUZXh0UmVjb3JkKGluZGV4KS5pbnB1dFN0cmVhbSgpCgogICAgICAgICAgICAgICAgdmFsIG9mZnNldCA9IHRleHRSZWNvcmRPZmZzZXRzLmdldE9yTnVsbChpbmRleCAtIDEpID86IDAKICAgICAgICAgICAgICAgIGJpcy5za2lwKChwb3MgKyBuMSAtIG9mZnNldCkudG9Mb25nKCkpCgogICAgICAgICAgICAgICAgYXZhaWxhYmxlIC09IG4xCiAgICAgICAgICAgICAgICBwb3MgKz0gbjEKCiAgICAgICAgICAgICAgICByZXR1cm4gbjEudG9Mb25nKCkKICAgICAgICAgICAgfQoKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGF2YWlsYWJsZSgpOiBJbnQgewogICAgICAgICAgICAgICAgcmV0dXJuIGF2YWlsYWJsZQogICAgICAgICAgICB9CgogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biByZW1vdmVUcmFpbGluZ0VudHJpZXMoYnl0ZUFycmF5OiBCeXRlQXJyYXkpOiBCeXRlQXJyYXkgewogICAgICAgIGlmICh0cmFpbGluZ0ZsYWdzID09IDApIHJldHVybiBieXRlQXJyYXkKICAgICAgICB2YWwgbXVsdGlieXRlID0gdHJhaWxpbmdGbGFncyBhbmQgMSAhPSAwCiAgICAgICAgdmFsIG51bVRyYWlsaW5nRW50cmllcyA9ICh0cmFpbGluZ0ZsYWdzIHNociAxKS5jb3VudE9uZUJpdHMoKQogICAgICAgIHZhbCBsYXN0SW5kZXggPSBieXRlQXJyYXkubGFzdEluZGV4CiAgICAgICAgdmFyIGV4dHJhU2l6ZSA9IDAKICAgICAgICBmb3IgKGkgaW4gMC4uPG51bVRyYWlsaW5nRW50cmllcykgewogICAgICAgICAgICB2YXIgdmFsdWUgPSAwCiAgICAgICAgICAgIGZvciAoaiBpbiBtYXgoMCwgbGFzdEluZGV4IC0gNCAtIGV4dHJhU2l6ZSkuLm1heCgwLCBsYXN0SW5kZXggLSBleHRyYVNpemUpKSB7CiAgICAgICAgICAgICAgICB2YWwgYnl0ZSA9IGJ5dGVBcnJheVtqXQogICAgICAgICAgICAgICAgaWYgKGJ5dGUgYW5kIDBiMTAwMF8wMDAwICE9IDApIHsKICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IDAKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbHVlID0gKHZhbHVlIHNobCA3KSBvciAoYnl0ZSBhbmQgMGIxMTFfMTExMSkKICAgICAgICAgICAgfQogICAgICAgICAgICBleHRyYVNpemUgKz0gdmFsdWUKICAgICAgICB9CiAgICAgICAgaWYgKG11bHRpYnl0ZSkgewogICAgICAgICAgICB2YWwgYnl0ZSA9IGJ5dGVBcnJheVtieXRlQXJyYXkubGFzdEluZGV4IC0gZXh0cmFTaXplXQogICAgICAgICAgICBleHRyYVNpemUgKz0gKGJ5dGUgYW5kIDBiMTEpICsgMQogICAgICAgIH0KICAgICAgICByZXR1cm4gYnl0ZUFycmF5LmNvcHlPZlJhbmdlKDAsIGJ5dGVBcnJheS5zaXplIC0gZXh0cmFTaXplKQogICAgfQoKICAgIGZ1biBnZXRSZXNvdXJjZShpbmRleDogSW50KTogQnl0ZUJ1ZmZlciB7CiAgICAgICAgcmV0dXJuIHBkYkZpbGUuZ2V0UmVjb3JkRGF0YShyZXNvdXJjZVN0YXJ0ICsgaW5kZXgpCiAgICB9CgogICAgZnVuIGdldE5DWCgpOiBMaXN0PE5DWD4/IHsKICAgICAgICB2YWwgaW5keEluZGV4ID0gbW9iaS5pbmR4CiAgICAgICAgaWYgKGluZHhJbmRleCA9PSAtMSkgewogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgICB2YWwgaW5kZXhEYXRhID0gZ2V0SW5kZXhEYXRhKGluZHhJbmRleCkKICAgICAgICB2YWwgaXRlbXMgPSBpbmRleERhdGEudGFibGUubWFwSW5kZXhlZCB7IGluZGV4LCBpbmRleEVudHJ5IC0+CiAgICAgICAgICAgIHZhbCB0YWdNYXAgPSBpbmRleEVudHJ5LnRhZ01hcAogICAgICAgICAgICBOQ1goCiAgICAgICAgICAgICAgICBpbmRleCwKICAgICAgICAgICAgICAgIHRhZ01hcFsxXT8udGFnVmFsdWVzPy5nZXRPck51bGwoMCksCiAgICAgICAgICAgICAgICB0YWdNYXBbMl0/LnRhZ1ZhbHVlcz8uZ2V0T3JOdWxsKDApLAogICAgICAgICAgICAgICAgaW5kZXhEYXRhLmNuY3hbdGFnTWFwWzNdLnRhZ1ZhbHVlc1swXV0sCiAgICAgICAgICAgICAgICB0YWdNYXBbNF0/LnRhZ1ZhbHVlcz8uZ2V0T3JOdWxsKDApLAogICAgICAgICAgICAgICAgdGFnTWFwWzZdPy50YWdWYWx1ZXMsCiAgICAgICAgICAgICAgICB0YWdNYXBbMjFdPy50YWdWYWx1ZXM/LmdldE9yTnVsbCgwKSwKICAgICAgICAgICAgICAgIHRhZ01hcFsyMl0/LnRhZ1ZhbHVlcz8uZ2V0T3JOdWxsKDApLAogICAgICAgICAgICAgICAgdGFnTWFwWzIzXT8udGFnVmFsdWVzPy5nZXRPck51bGwoMCksCiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIHZhbCBwYXJlbnRJdGVtTWFwID0gaGFzaE1hcE9mPEludCwgQXJyYXlMaXN0PE5DWD4+KCkKCiAgICAgICAgaXRlbXMuZm9yRWFjaCB7CiAgICAgICAgICAgIHZhbCBwYXJlbnQgPSBpdC5wYXJlbnQgPzogcmV0dXJuQGZvckVhY2gKICAgICAgICAgICAgdmFsIGFycmF5ID0gcGFyZW50SXRlbU1hcC5nZXRPclB1dChwYXJlbnQpIHsgYXJyYXlMaXN0T2YoKSB9CiAgICAgICAgICAgIGFycmF5LmFkZChpdCkKICAgICAgICB9CgogICAgICAgIGZ1biBnZXRDaGlsZHJlbihpdGVtOiBOQ1gpOiBOQ1ggewogICAgICAgICAgICBpZiAoaXRlbS5maXJzdENoaWxkID09IG51bGwpIHJldHVybiBpdGVtCiAgICAgICAgICAgIGl0ZW0uY2hpbGRyZW4gPSBwYXJlbnRJdGVtTWFwW2l0ZW0uaW5kZXhdPy5tYXAoOjpnZXRDaGlsZHJlbikKICAgICAgICAgICAgcmV0dXJuIGl0ZW0KICAgICAgICB9CgogICAgICAgIHJldHVybiBpdGVtcy5maWx0ZXIgeyBpdC5oZWFkaW5nTGV2ZWwgPT0gMCB9Lm1hcCg6OmdldENoaWxkcmVuKQogICAgfQoKICAgIGZ1biBnZXRDb3ZlcigpOiBCeXRlQXJyYXk/IHsKICAgICAgICB2YWwgY292ZXJPZmZzZXQgPSBleHRoWyJjb3Zlck9mZnNldCJdIGFzPyBJbnQKICAgICAgICB2YWwgdGh1bWJuYWlsT2Zmc2V0ID0gZXh0aFsidGh1bWJuYWlsT2Zmc2V0Il0gYXM/IEludAoKICAgICAgICBpZiAoY292ZXJPZmZzZXQgIT0gbnVsbCAmJiBjb3Zlck9mZnNldCAhPSAtMSkgewogICAgICAgICAgICByZXR1cm4gZ2V0UmVzb3VyY2UoY292ZXJPZmZzZXQpLmFycmF5KCkKICAgICAgICB9CgogICAgICAgIGlmICh0aHVtYm5haWxPZmZzZXQgIT0gbnVsbCAmJiB0aHVtYm5haWxPZmZzZXQgIT0gLTEpIHsKICAgICAgICAgICAgcmV0dXJuIGdldFJlc291cmNlKHRodW1ibmFpbE9mZnNldCkuYXJyYXkoKQogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIG51bGwKICAgIH0KCiAgICBmdW4gZ2V0SW5kZXhEYXRhKGluZHhJbmRleDogSW50KTogSW5kZXhEYXRhIHsKICAgICAgICB2YWwgaW5keFJlY29yZCA9IGdldFJlY29yZChpbmR4SW5kZXgpCiAgICAgICAgdmFsIGluZHggPSByZWFkSW5keEhlYWRlcihpbmR4UmVjb3JkKQogICAgICAgIGluZHhSZWNvcmQucG9zaXRpb24oaW5keC5sZW5ndGgpCiAgICAgICAgdmFsIHRhZ3hCdWZmZXIgPSBpbmR4UmVjb3JkLnNsaWNlKCkKICAgICAgICB2YWwgdGFneCA9IHJlYWRUYWd4SGVhZGVyKHRhZ3hCdWZmZXIpCiAgICAgICAgdmFsIHRhZ1RhYmxlID0gcmVhZFRhZ3hUYWdzKHRhZ3gsIHRhZ3hCdWZmZXIpCiAgICAgICAgdmFsIGNuY3ggPSByZWFkQ25jeChpbmR4SW5kZXgsIGluZHgpCgogICAgICAgIHZhbCB0YWJsZSA9IGFycmF5TGlzdE9mPEluZGV4RW50cnk+KCkKCiAgICAgICAgZm9yIChpIGluIDAuLjxpbmR4Lm51bVJlY29yZHMpIHsKICAgICAgICAgICAgdmFsIGluZHhCdWZmZXIgPSBnZXRSZWNvcmQoaW5keEluZGV4ICsgMSArIGkpCiAgICAgICAgICAgIHZhbCBpbmR4SGVhZGVyID0gcmVhZEluZHhIZWFkZXIoaW5keEJ1ZmZlcikKICAgICAgICAgICAgdmFsIGlkeHQgPSByZWFkSWR4dChpbmR4QnVmZmVyLCBpbmR4SGVhZGVyKQogICAgICAgICAgICBmb3IgKGogaW4gMC4uPGluZHhIZWFkZXIubnVtUmVjb3JkcykgewogICAgICAgICAgICAgICAgdmFsIGlkeHRPZmZzZXQgPSBpZHh0W2pdCiAgICAgICAgICAgICAgICB2YWwgZW50cnkgPSByZWFkSW5kZXhFbnRyeShpbmR4QnVmZmVyLCB0YWd4LCB0YWdUYWJsZSwgaWR4dE9mZnNldCkKICAgICAgICAgICAgICAgIHRhYmxlLmFkZChlbnRyeSkKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIEluZGV4RGF0YSh0YWJsZSwgY25jeCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkSW5kZXhFbnRyeSgKICAgICAgICBpbmR4QnVmZmVyOiBCeXRlQnVmZmVyLAogICAgICAgIHRhZ3g6IFRhZ3hIZWFkZXIsCiAgICAgICAgdGFnVGFibGU6IExpc3Q8VGFneFRhZz4sCiAgICAgICAgaWR4dE9mZnNldDogSW50CiAgICApOiBJbmRleEVudHJ5IHsKICAgICAgICB2YWwgYXJyYXkgPSBpbmR4QnVmZmVyLmFycmF5KCkKCiAgICAgICAgdmFsIGxlbiA9IGluZHhCdWZmZXIucmVhZFVJbnQ4KGlkeHRPZmZzZXQpCiAgICAgICAgdmFsIGxhYmVsID0gaW5keEJ1ZmZlci5yZWFkU3RyaW5nKGlkeHRPZmZzZXQgKyAxLCBsZW4pCgogICAgICAgIHZhbCBwdGFneHMgPSBhcnJheUxpc3RPZjxQdGFneD4oKQogICAgICAgIHZhbCBzdGFydFBvcyA9IGlkeHRPZmZzZXQgKyAxICsgbGVuCiAgICAgICAgdmFyIGNvbnRyb2xCeXRlSW5kZXggPSAwCiAgICAgICAgdmFyIHBvcyA9IHN0YXJ0UG9zICsgdGFneC5udW1Db250cm9sQnl0ZXMKCiAgICAgICAgZm9yICh0YWcgaW4gdGFnVGFibGUpIHsKICAgICAgICAgICAgaWYgKHRhZy5jb250cm9sQnl0ZSA9PSAxKSB7CiAgICAgICAgICAgICAgICBjb250cm9sQnl0ZUluZGV4KysKICAgICAgICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIG9mZnNldCA9IHN0YXJ0UG9zICsgY29udHJvbEJ5dGVJbmRleAogICAgICAgICAgICB2YXIgdmFsdWUgPSBpbmR4QnVmZmVyLnJlYWRVSW50OChvZmZzZXQpIGFuZCB0YWcuYml0bWFzawogICAgICAgICAgICBpZiAodmFsdWUgPT0gdGFnLmJpdG1hc2spIHsKICAgICAgICAgICAgICAgIGlmICh0YWcuYml0bWFzay5jb3VudE9uZUJpdHMoKSA+IDEpIHsKICAgICAgICAgICAgICAgICAgICB2YXIgdiA9IDAKICAgICAgICAgICAgICAgICAgICBmb3IgKGEgaW4gcG9zLi48bWluKHBvcyArIDQsIGFycmF5LnNpemUpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBieXRlID0gYXJyYXlbYV0KICAgICAgICAgICAgICAgICAgICAgICAgdiA9ICh2IHNobCA3KSBvciAoYnl0ZSBhbmQgMGIxMTFfMTExMSkKICAgICAgICAgICAgICAgICAgICAgICAgcG9zKysKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKGJ5dGUgYW5kIDBiMTAwMF8wMDAwICE9IDApIGJyZWFrCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIHB0YWd4cy5hZGQoUHRhZ3godGFnLnRhZywgdGFnLm51bVZhbHVlcywgbnVsbCwgdikpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIHB0YWd4cy5hZGQoUHRhZ3godGFnLnRhZywgdGFnLm51bVZhbHVlcywgMSwgbnVsbCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB2YXIgbWFzayA9IHRhZy5iaXRtYXNrCiAgICAgICAgICAgICAgICB3aGlsZSAoKG1hc2sgYW5kIDEpID09IDApIHsKICAgICAgICAgICAgICAgICAgICBtYXNrID0gbWFzayBzaHIgMQogICAgICAgICAgICAgICAgICAgIHZhbHVlID0gdmFsdWUgc2hyIDEKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHB0YWd4cy5hZGQoUHRhZ3godGFnLnRhZywgdGFnLm51bVZhbHVlcywgdmFsdWUsIG51bGwpKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICB2YWwgdGFncyA9IGFycmF5TGlzdE9mPEluZGV4VGFnPigpCiAgICAgICAgdmFsIHRhZ01hcCA9IFNwYXJzZUFycmF5PEluZGV4VGFnPigpCgogICAgICAgIGZvciAocHRhZ3ggaW4gcHRhZ3hzKSB7CiAgICAgICAgICAgIHZhbCB2YWx1ZXMgPSBhcnJheUxpc3RPZjxJbnQ+KCkKICAgICAgICAgICAgaWYgKHB0YWd4LnZhbHVlQ291bnQgIT0gbnVsbCkgewogICAgICAgICAgICAgICAgcmVwZWF0KHB0YWd4LnZhbHVlQ291bnQgKiBwdGFneC50YWdWYWx1ZUNvdW50KSB7CiAgICAgICAgICAgICAgICAgICAgdmFyIHYgPSAwCiAgICAgICAgICAgICAgICAgICAgZm9yIChhIGluIHBvcy4uPG1pbihwb3MgKyA0LCBhcnJheS5zaXplKSkgewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgYnl0ZSA9IGFycmF5W2FdCiAgICAgICAgICAgICAgICAgICAgICAgIHYgPSAodiBzaGwgNykgb3IgKGJ5dGUgYW5kIDBiMTExXzExMTEpCiAgICAgICAgICAgICAgICAgICAgICAgIHBvcysrCiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChieXRlIGFuZCAwYjEwMDBfMDAwMCAhPSAwKSBicmVhawogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB2YWx1ZXMuYWRkKHYpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB2YXIgY291bnQgPSAwCiAgICAgICAgICAgICAgICB3aGlsZSAoY291bnQgPCBwdGFneC52YWx1ZUJ5dGVzISEpIHsKICAgICAgICAgICAgICAgICAgICB2YXIgdiA9IDAKICAgICAgICAgICAgICAgICAgICBmb3IgKGEgaW4gcG9zLi48bWluKHBvcyArIDQsIGFycmF5LnNpemUpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBieXRlID0gYXJyYXlbYV0KICAgICAgICAgICAgICAgICAgICAgICAgdiA9ICh2IHNobCA3KSBvciAoYnl0ZSBhbmQgMGIxMTFfMTExMSkKICAgICAgICAgICAgICAgICAgICAgICAgcG9zKysKICAgICAgICAgICAgICAgICAgICAgICAgY291bnQrKwogICAgICAgICAgICAgICAgICAgICAgICBpZiAoYnl0ZSBhbmQgMGIxMDAwXzAwMDAgIT0gMCkgYnJlYWsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgdmFsdWVzLmFkZCh2KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCB0YWcgPSBJbmRleFRhZyhwdGFneC50YWcsIHZhbHVlcykKICAgICAgICAgICAgdGFncy5hZGQodGFnKQogICAgICAgICAgICB0YWdNYXBbdGFnLnRhZ0lkXSA9IHRhZwogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIEluZGV4RW50cnkobGFiZWwsIHRhZ3MsIHRhZ01hcCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biByZWFkSWR4dChidWZmZXI6IEJ5dGVCdWZmZXIsIGluZHhIZWFkZXI6IEluZHhIZWFkZXIpOiBJbnRBcnJheSB7CiAgICAgICAgcmV0dXJuIGJ1ZmZlci5yZWFkVUludDE2QXJyYXkoaW5keEhlYWRlci5pZHh0ICsgNCwgaW5keEhlYWRlci5udW1SZWNvcmRzKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlYWRUYWd4VGFncyh0YWd4OiBUYWd4SGVhZGVyLCB0YWd4QnVmZmVyOiBCeXRlQnVmZmVyKTogTGlzdDxUYWd4VGFnPiB7CiAgICAgICAgdmFsIG51bVRhZ3MgPSAodGFneC5sZW5ndGggLSAxMikgLyA0CiAgICAgICAgdmFsIHRhZ3MgPSBhcnJheUxpc3RPZjxUYWd4VGFnPigpCiAgICAgICAgdGFneEJ1ZmZlci5wb3NpdGlvbigxMikKICAgICAgICBmb3IgKGkgaW4gMC4uPG51bVRhZ3MpIHsKICAgICAgICAgICAgdmFsIHRhZyA9IHRhZ3hCdWZmZXIucmVhZFVJbnQ4KCkKICAgICAgICAgICAgdmFsIG51bVZhbHVlcyA9IHRhZ3hCdWZmZXIucmVhZFVJbnQ4KCkKICAgICAgICAgICAgdmFsIGJpdG1hc2sgPSB0YWd4QnVmZmVyLnJlYWRVSW50OCgpCiAgICAgICAgICAgIHZhbCBjb250cm9sQnl0ZSA9IHRhZ3hCdWZmZXIucmVhZFVJbnQ4KCkKICAgICAgICAgICAgdGFncy5hZGQoVGFneFRhZyh0YWcsIG51bVZhbHVlcywgYml0bWFzaywgY29udHJvbEJ5dGUpKQogICAgICAgIH0KICAgICAgICByZXR1cm4gdGFncwogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlYWRDbmN4KGluZHhJbmRleDogSW50LCBpbmR4OiBJbmR4SGVhZGVyKTogU3BhcnNlQXJyYXk8U3RyaW5nPiB7CiAgICAgICAgdmFsIGNuY3ggPSBTcGFyc2VBcnJheTxTdHJpbmc+KCkKICAgICAgICB2YXIgY25jeFJlY29yZE9mZnNldCA9IDAKICAgICAgICBmb3IgKGkgaW4gMC4uPGluZHgubnVtQ25jeCkgewogICAgICAgICAgICB2YWwgcmVjb3JkID0gZ2V0UmVjb3JkKGluZHhJbmRleCArIGluZHgubnVtUmVjb3JkcyArIGkgKyAxKQogICAgICAgICAgICB2YWwgYXJyYXkgPSByZWNvcmQuYXJyYXkoKQogICAgICAgICAgICB2YXIgcG9zID0gMAogICAgICAgICAgICB3aGlsZSAocG9zIDwgYXJyYXkuc2l6ZSkgewogICAgICAgICAgICAgICAgdmFsIGluZGV4ID0gcG9zCiAgICAgICAgICAgICAgICB2YXIgdmFsdWUgPSAwCiAgICAgICAgICAgICAgICB2YXIgbGVuZ3RoID0gMAogICAgICAgICAgICAgICAgZm9yIChhIGluIHBvcy4uPG1pbihwb3MgKyA0LCBhcnJheS5zaXplKSkgewogICAgICAgICAgICAgICAgICAgIHZhbCBieXRlID0gYXJyYXlbYV0KICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9ICh2YWx1ZSBzaGwgNykgb3IgKGJ5dGUgYW5kIDBiMTExXzExMTEpCiAgICAgICAgICAgICAgICAgICAgbGVuZ3RoKysKICAgICAgICAgICAgICAgICAgICBpZiAoYnl0ZSBhbmQgMGIxMDAwXzAwMDAgIT0gMCkgYnJlYWsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHBvcyArPSBsZW5ndGgKICAgICAgICAgICAgICAgIHZhbCByZXN1bHQgPSByZWNvcmQucmVhZFN0cmluZyhwb3MsIHZhbHVlLCBjaGFyc2V0KQogICAgICAgICAgICAgICAgcG9zICs9IHZhbHVlCiAgICAgICAgICAgICAgICBjbmN4W2NuY3hSZWNvcmRPZmZzZXQgKyBpbmRleF0gPSByZXN1bHQKICAgICAgICAgICAgfQogICAgICAgICAgICBjbmN4UmVjb3JkT2Zmc2V0ICs9IDB4MTAwMDAKICAgICAgICB9CgogICAgICAgIHJldHVybiBjbmN4CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZEluZHhIZWFkZXIoaW5keDogQnl0ZUJ1ZmZlcik6IEluZHhIZWFkZXIgewogICAgICAgIHZhbCBtYWdpYyA9IGluZHgucmVhZFN0cmluZygwLCA0KQogICAgICAgIGlmIChtYWdpYyAhPSAiSU5EWCIpIHsKICAgICAgICAgICAgZXJyb3IoIkludmFsaWQgSU5EWCByZWNvcmQiKQogICAgICAgIH0KICAgICAgICB2YWwgbGVuZ3RoID0gaW5keC5yZWFkVUludDMyKDQpCiAgICAgICAgdmFsIHR5cGUgPSBpbmR4LnJlYWRVSW50MzIoOCkKICAgICAgICB2YWwgaWR4dCA9IGluZHgucmVhZFVJbnQzMigyMCkKICAgICAgICB2YWwgbnVtUmVjb3JkcyA9IGluZHgucmVhZFVJbnQzMigyNCkKICAgICAgICB2YWwgZW5jb2RpbmcgPSBpbmR4LnJlYWRVSW50MzIoMjgpCiAgICAgICAgdmFsIGxhbmd1YWdlID0gaW5keC5yZWFkVUludDMyKDMyKQogICAgICAgIHZhbCB0b3RhbCA9IGluZHgucmVhZFVJbnQzMigzNikKICAgICAgICB2YWwgb3JkdCA9IGluZHgucmVhZFVJbnQzMig0MCkKICAgICAgICB2YWwgbGlndCA9IGluZHgucmVhZFVJbnQzMig0NCkKICAgICAgICB2YWwgbnVtTGlndCA9IGluZHgucmVhZFVJbnQzMig0OCkKICAgICAgICB2YWwgbnVtQ25jeCA9IGluZHgucmVhZFVJbnQzMig1MikKCiAgICAgICAgcmV0dXJuIEluZHhIZWFkZXIoCiAgICAgICAgICAgIG1hZ2ljLCBsZW5ndGgsIHR5cGUsIGlkeHQsIG51bVJlY29yZHMsIGVuY29kaW5nLCBsYW5ndWFnZSwgdG90YWwsIG9yZHQsCiAgICAgICAgICAgIGxpZ3QsIG51bUxpZ3QsIG51bUNuY3gKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVhZFRhZ3hIZWFkZXIoYnVmZmVyOiBCeXRlQnVmZmVyKTogVGFneEhlYWRlciB7CiAgICAgICAgdmFsIG1hZ2ljID0gYnVmZmVyLnJlYWRTdHJpbmcoMCwgNCkKICAgICAgICBpZiAobWFnaWMgIT0gIlRBR1giKSB7CiAgICAgICAgICAgIGVycm9yKCJJbnZhbGlkIElORFggcmVjb3JkIikKICAgICAgICB9CiAgICAgICAgdmFsIGxlbmd0aCA9IGJ1ZmZlci5yZWFkVUludDMyKDQpCiAgICAgICAgdmFsIG51bUNvbnRyb2xCeXRlcyA9IGJ1ZmZlci5yZWFkVUludDMyKDgpCgogICAgICAgIHJldHVybiBUYWd4SGVhZGVyKG1hZ2ljLCBsZW5ndGgsIG51bUNvbnRyb2xCeXRlcykKICAgIH0KCiAgICBmdW4gY2xvc2UoKSB7CiAgICAgICAgcGRiRmlsZS5jbG9zZSgpCiAgICB9CgogICAgcHJvdGVjdGVkIGZ1biBmaW5hbGl6ZSgpIHsKICAgICAgICBjbG9zZSgpCiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSB2YWwgZW1wdHlCeXRlQXJyYXlJbnB1dFN0cmVhbSA9IEJ5dGVBcnJheUlucHV0U3RyZWFtKEJ5dGVBcnJheSgwKSkKICAgIH0KCn0K
+package io.legado.app.lib.mobi
+
+import android.util.SparseArray
+import io.legado.app.lib.mobi.decompress.Decompressor
+import io.legado.app.lib.mobi.decompress.HuffcdicDecompressor
+import io.legado.app.lib.mobi.decompress.Lz77Decompressor
+import io.legado.app.lib.mobi.decompress.PlainDecompressor
+import io.legado.app.lib.mobi.entities.IndexData
+import io.legado.app.lib.mobi.entities.IndexEntry
+import io.legado.app.lib.mobi.entities.IndexTag
+import io.legado.app.lib.mobi.entities.IndxHeader
+import io.legado.app.lib.mobi.entities.MobiEntryHeaders
+import io.legado.app.lib.mobi.entities.MobiMetadata
+import io.legado.app.lib.mobi.entities.NCX
+import io.legado.app.lib.mobi.entities.Ptagx
+import io.legado.app.lib.mobi.entities.TOC
+import io.legado.app.lib.mobi.entities.TagxHeader
+import io.legado.app.lib.mobi.entities.TagxTag
+import io.legado.app.lib.mobi.utils.and
+import io.legado.app.lib.mobi.utils.readString
+import io.legado.app.lib.mobi.utils.readUInt16Array
+import io.legado.app.lib.mobi.utils.readUInt32
+import io.legado.app.lib.mobi.utils.readUInt8
+import java.io.ByteArrayInputStream
+import java.io.InputStream
+import java.nio.ByteBuffer
+import java.nio.charset.Charset
+import kotlin.math.abs
+import kotlin.math.max
+import kotlin.math.min
+
+@Suppress("SpellCheckingInspection")
+abstract class MobiBook(
+    private val pdbFile: PDBFile,
+    val headers: MobiEntryHeaders,
+    private val kf8BoundaryOffset: Int,
+    private val resourceStart: Int,
+) {
+    val mobi = headers.mobi
+    val palmdoc = headers.palmdoc
+    private val exth = headers.exth
+    private val trailingFlags = mobi.trailingFlags
+
+    val charset: Charset = when (val charset = mobi.encoding) {
+        65001 -> Charsets.UTF_8
+        1252 -> Charset.forName("windows-1252")
+        else -> error("unknown charset $charset")
+    }
+
+    private val decompressor: Decompressor = when (val compression = palmdoc.compression) {
+        1 -> PlainDecompressor()
+        2 -> Lz77Decompressor(max(4096, palmdoc.recordSize))
+        17480 -> HuffcdicDecompressor(this, mobi)
+        else -> error("unknown compression $charset")
+    }
+
+    @Suppress("UNCHECKED_CAST")
+    val metadata: MobiMetadata by lazy {
+        MobiMetadata(
+            mobi.uid.toString(),
+            exth["title"] as? String ?: mobi.title,
+            exth["creator"] as? List<String> ?: emptyList(),
+            exth["publisher"] as? String ?: "",
+            exth["language"] as? String ?: mobi.languege,
+            exth["date"] as? String ?: "",
+            exth["description"] as? String ?: "",
+            exth["subject"] as? List<String> ?: emptyList(),
+            exth["rights"] as? String ?: ""
+        )
+    }
+
+    var toc: List<TOC>? = null
+
+    private var textRecordOffsets = arrayListOf<Int>()
+
+    init {
+        buildTextRecordOffsets()
+    }
+
+    private fun buildTextRecordOffsets() {
+        var offset = 0
+        for (i in 0..<palmdoc.numTextRecords) {
+            offset += getTextRecord(i).size
+            textRecordOffsets.add(offset)
+        }
+    }
+
+    fun getRecord(index: Int): ByteBuffer {
+        return pdbFile.getRecordData(kf8BoundaryOffset + index)
+    }
+
+    fun getTextRecord(index: Int): ByteArray {
+        if (index < 0 && index >= palmdoc.numTextRecords) {
+            throw IndexOutOfBoundsException("Text record index out of bounds")
+        }
+        var content = getRecord(index + 1).array()
+        content = removeTrailingEntries(content)
+        return decompressor.decompress(content)
+    }
+
+    fun getTextRecordInputStream(): InputStream {
+        return object : InputStream() {
+
+            private var index = -1
+            private var bis: ByteArrayInputStream = emptyByteArrayInputStream
+            private var available = textRecordOffsets.last()
+            private var pos = 0
+
+            override fun read(): Int {
+                if (index >= palmdoc.numTextRecords) {
+                    return -1
+                }
+
+                if (bis.available() == 0) {
+                    if (++index >= palmdoc.numTextRecords) {
+                        return -1
+                    }
+                    bis = getTextRecord(index).inputStream()
+                }
+
+                val b = bis.read()
+
+                available--
+                pos++
+
+                return b
+            }
+
+            override fun skip(n: Long): Long {
+                if (n == 0L) return 0L
+
+                val n1 = min(available, n.toInt())
+
+                if (n1 < bis.available()) {
+                    bis.skip(n1.toLong())
+
+                    available -= n1
+                    pos += n1
+
+                    return n1.toLong()
+                }
+
+                val bIndex = textRecordOffsets.binarySearch(pos + n1)
+                index = abs(bIndex + 1)
+
+                bis = getTextRecord(index).inputStream()
+
+                val offset = textRecordOffsets.getOrNull(index - 1) ?: 0
+                bis.skip((pos + n1 - offset).toLong())
+
+                available -= n1
+                pos += n1
+
+                return n1.toLong()
+            }
+
+            override fun available(): Int {
+                return available
+            }
+
+        }
+    }
+
+    private fun removeTrailingEntries(byteArray: ByteArray): ByteArray {
+        if (trailingFlags == 0) return byteArray
+        val multibyte = trailingFlags and 1 != 0
+        val numTrailingEntries = (trailingFlags shr 1).countOneBits()
+        val lastIndex = byteArray.lastIndex
+        var extraSize = 0
+        for (i in 0..<numTrailingEntries) {
+            var value = 0
+            for (j in max(0, lastIndex - 4 - extraSize)..max(0, lastIndex - extraSize)) {
+                val byte = byteArray[j]
+                if (byte and 0b1000_0000 != 0) {
+                    value = 0
+                }
+                value = (value shl 7) or (byte and 0b111_1111)
+            }
+            extraSize += value
+        }
+        if (multibyte) {
+            val byte = byteArray[byteArray.lastIndex - extraSize]
+            extraSize += (byte and 0b11) + 1
+        }
+        return byteArray.copyOfRange(0, byteArray.size - extraSize)
+    }
+
+    fun getResource(index: Int): ByteBuffer {
+        return pdbFile.getRecordData(resourceStart + index)
+    }
+
+    fun getNCX(): List<NCX>? {
+        val indxIndex = mobi.indx
+        if (indxIndex == -1) {
+            return null
+        }
+        val indexData = getIndexData(indxIndex)
+        val items = indexData.table.mapIndexed { index, indexEntry ->
+            val tagMap = indexEntry.tagMap
+            NCX(
+                index,
+                tagMap[1]?.tagValues?.getOrNull(0),
+                tagMap[2]?.tagValues?.getOrNull(0),
+                indexData.cncx[tagMap[3].tagValues[0]],
+                tagMap[4]?.tagValues?.getOrNull(0),
+                tagMap[6]?.tagValues,
+                tagMap[21]?.tagValues?.getOrNull(0),
+                tagMap[22]?.tagValues?.getOrNull(0),
+                tagMap[23]?.tagValues?.getOrNull(0),
+            )
+        }
+
+        val parentItemMap = hashMapOf<Int, ArrayList<NCX>>()
+
+        items.forEach {
+            val parent = it.parent ?: return@forEach
+            val array = parentItemMap.getOrPut(parent) { arrayListOf() }
+            array.add(it)
+        }
+
+        fun getChildren(item: NCX): NCX {
+            if (item.firstChild == null) return item
+            item.children = parentItemMap[item.index]?.map(::getChildren)
+            return item
+        }
+
+        return items.filter { it.headingLevel == 0 }.map(::getChildren)
+    }
+
+    fun getCover(): ByteArray? {
+        val coverOffset = exth["coverOffset"] as? Int
+        val thumbnailOffset = exth["thumbnailOffset"] as? Int
+
+        if (coverOffset != null && coverOffset != -1) {
+            return getResource(coverOffset).array()
+        }
+
+        if (thumbnailOffset != null && thumbnailOffset != -1) {
+            return getResource(thumbnailOffset).array()
+        }
+
+        return null
+    }
+
+    fun getIndexData(indxIndex: Int): IndexData {
+        val indxRecord = getRecord(indxIndex)
+        val indx = readIndxHeader(indxRecord)
+        indxRecord.position(indx.length)
+        val tagxBuffer = indxRecord.slice()
+        val tagx = readTagxHeader(tagxBuffer)
+        val tagTable = readTagxTags(tagx, tagxBuffer)
+        val cncx = readCncx(indxIndex, indx)
+
+        val table = arrayListOf<IndexEntry>()
+
+        for (i in 0..<indx.numRecords) {
+            val indxBuffer = getRecord(indxIndex + 1 + i)
+            val indxHeader = readIndxHeader(indxBuffer)
+            val idxt = readIdxt(indxBuffer, indxHeader)
+            for (j in 0..<indxHeader.numRecords) {
+                val idxtOffset = idxt[j]
+                val entry = readIndexEntry(indxBuffer, tagx, tagTable, idxtOffset)
+                table.add(entry)
+            }
+        }
+
+        return IndexData(table, cncx)
+    }
+
+    private fun readIndexEntry(
+        indxBuffer: ByteBuffer,
+        tagx: TagxHeader,
+        tagTable: List<TagxTag>,
+        idxtOffset: Int
+    ): IndexEntry {
+        val array = indxBuffer.array()
+
+        val len = indxBuffer.readUInt8(idxtOffset)
+        val label = indxBuffer.readString(idxtOffset + 1, len)
+
+        val ptagxs = arrayListOf<Ptagx>()
+        val startPos = idxtOffset + 1 + len
+        var controlByteIndex = 0
+        var pos = startPos + tagx.numControlBytes
+
+        for (tag in tagTable) {
+            if (tag.controlByte == 1) {
+                controlByteIndex++
+                continue
+            }
+            val offset = startPos + controlByteIndex
+            var value = indxBuffer.readUInt8(offset) and tag.bitmask
+            if (value == tag.bitmask) {
+                if (tag.bitmask.countOneBits() > 1) {
+                    var v = 0
+                    for (a in pos..<min(pos + 4, array.size)) {
+                        val byte = array[a]
+                        v = (v shl 7) or (byte and 0b111_1111)
+                        pos++
+                        if (byte and 0b1000_0000 != 0) break
+                    }
+                    ptagxs.add(Ptagx(tag.tag, tag.numValues, null, v))
+                } else {
+                    ptagxs.add(Ptagx(tag.tag, tag.numValues, 1, null))
+                }
+            } else {
+                var mask = tag.bitmask
+                while ((mask and 1) == 0) {
+                    mask = mask shr 1
+                    value = value shr 1
+                }
+                ptagxs.add(Ptagx(tag.tag, tag.numValues, value, null))
+            }
+        }
+
+        val tags = arrayListOf<IndexTag>()
+        val tagMap = SparseArray<IndexTag>()
+
+        for (ptagx in ptagxs) {
+            val values = arrayListOf<Int>()
+            if (ptagx.valueCount != null) {
+                repeat(ptagx.valueCount * ptagx.tagValueCount) {
+                    var v = 0
+                    for (a in pos..<min(pos + 4, array.size)) {
+                        val byte = array[a]
+                        v = (v shl 7) or (byte and 0b111_1111)
+                        pos++
+                        if (byte and 0b1000_0000 != 0) break
+                    }
+                    values.add(v)
+                }
+            } else {
+                var count = 0
+                while (count < ptagx.valueBytes!!) {
+                    var v = 0
+                    for (a in pos..<min(pos + 4, array.size)) {
+                        val byte = array[a]
+                        v = (v shl 7) or (byte and 0b111_1111)
+                        pos++
+                        count++
+                        if (byte and 0b1000_0000 != 0) break
+                    }
+                    values.add(v)
+                }
+            }
+            val tag = IndexTag(ptagx.tag, values)
+            tags.add(tag)
+            tagMap[tag.tagId] = tag
+        }
+
+        return IndexEntry(label, tags, tagMap)
+    }
+
+    private fun readIdxt(buffer: ByteBuffer, indxHeader: IndxHeader): IntArray {
+        return buffer.readUInt16Array(indxHeader.idxt + 4, indxHeader.numRecords)
+    }
+
+    private fun readTagxTags(tagx: TagxHeader, tagxBuffer: ByteBuffer): List<TagxTag> {
+        val numTags = (tagx.length - 12) / 4
+        val tags = arrayListOf<TagxTag>()
+        tagxBuffer.position(12)
+        for (i in 0..<numTags) {
+            val tag = tagxBuffer.readUInt8()
+            val numValues = tagxBuffer.readUInt8()
+            val bitmask = tagxBuffer.readUInt8()
+            val controlByte = tagxBuffer.readUInt8()
+            tags.add(TagxTag(tag, numValues, bitmask, controlByte))
+        }
+        return tags
+    }
+
+    private fun readCncx(indxIndex: Int, indx: IndxHeader): SparseArray<String> {
+        val cncx = SparseArray<String>()
+        var cncxRecordOffset = 0
+        for (i in 0..<indx.numCncx) {
+            val record = getRecord(indxIndex + indx.numRecords + i + 1)
+            val array = record.array()
+            var pos = 0
+            while (pos < array.size) {
+                val index = pos
+                var value = 0
+                var length = 0
+                for (a in pos..<min(pos + 4, array.size)) {
+                    val byte = array[a]
+                    value = (value shl 7) or (byte and 0b111_1111)
+                    length++
+                    if (byte and 0b1000_0000 != 0) break
+                }
+                pos += length
+                val result = record.readString(pos, value, charset)
+                pos += value
+                cncx[cncxRecordOffset + index] = result
+            }
+            cncxRecordOffset += 0x10000
+        }
+
+        return cncx
+    }
+
+    private fun readIndxHeader(indx: ByteBuffer): IndxHeader {
+        val magic = indx.readString(0, 4)
+        if (magic != "INDX") {
+            error("Invalid INDX record")
+        }
+        val length = indx.readUInt32(4)
+        val type = indx.readUInt32(8)
+        val idxt = indx.readUInt32(20)
+        val numRecords = indx.readUInt32(24)
+        val encoding = indx.readUInt32(28)
+        val language = indx.readUInt32(32)
+        val total = indx.readUInt32(36)
+        val ordt = indx.readUInt32(40)
+        val ligt = indx.readUInt32(44)
+        val numLigt = indx.readUInt32(48)
+        val numCncx = indx.readUInt32(52)
+
+        return IndxHeader(
+            magic, length, type, idxt, numRecords, encoding, language, total, ordt,
+            ligt, numLigt, numCncx
+        )
+    }
+
+    private fun readTagxHeader(buffer: ByteBuffer): TagxHeader {
+        val magic = buffer.readString(0, 4)
+        if (magic != "TAGX") {
+            error("Invalid INDX record")
+        }
+        val length = buffer.readUInt32(4)
+        val numControlBytes = buffer.readUInt32(8)
+
+        return TagxHeader(magic, length, numControlBytes)
+    }
+
+    fun close() {
+        pdbFile.close()
+    }
+
+    protected fun finalize() {
+        close()
+    }
+
+    companion object {
+        private val emptyByteArrayInputStream = ByteArrayInputStream(ByteArray(0))
+    }
+
+}

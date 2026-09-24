@@ -1,1 +1,6 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgpkYXRhIGNsYXNzIEZkc3RIZWFkZXIoCiAgICB2YWwgbWFnaWM6IFN0cmluZywKICAgIHZhbCBudW1FbnRyaWVzOiBJbnQKKQo=
+package io.legado.app.lib.mobi.entities
+
+data class FdstHeader(
+    val magic: String,
+    val numEntries: Int
+)

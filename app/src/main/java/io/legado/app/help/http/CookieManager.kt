@@ -1,1 +1,170 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cAoKaW1wb3J0IGFuZHJvaWQud2Via2l0LkNvb2tpZU1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5DYWNoZU1hbmFnZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuTmV0d29ya1V0aWxzCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnNwbGl0Tm90QmxhbmsKaW1wb3J0IG9raHR0cDMuQ29va2llCmltcG9ydCBva2h0dHAzLkhlYWRlcnMKaW1wb3J0IG9raHR0cDMuSHR0cFVybAppbXBvcnQgb2todHRwMy5IdHRwVXJsLkNvbXBhbmlvbi50b0h0dHBVcmxPck51bGwKaW1wb3J0IG9raHR0cDMuUmVxdWVzdAppbXBvcnQgb2todHRwMy5SZXNwb25zZQppbXBvcnQgb3JnLmpzb3VwLkNvbm5lY3Rpb24KCkBTdXBwcmVzcygiQ29uc3RQcm9wZXJ0eU5hbWUiKQpvYmplY3QgQ29va2llTWFuYWdlciB7CiAgICAvKioKICAgICAqIDxkb21haW4+X3Nlc3Npb25fY29va2llIOS8muivneacnyBjb29raWXvvIzlupTnlKjph43lkK/lkI7lpLHmlYgKICAgICAqIDxkb21haW4+X2Nvb2tpZSBjb29raWVzIOe8k+WtmAogICAgICovCgogICAgY29uc3QgdmFsIGNvb2tpZUphckhlYWRlciA9ICJDb29raWVKYXIiCgogICAgLyoqCiAgICAgKiDku47lk43lupTkuK3kv53lrZhDb29raWVzCiAgICAgKi8KICAgIGZ1biBzYXZlUmVzcG9uc2UocmVzcG9uc2U6IFJlc3BvbnNlKSB7CiAgICAgICAgdmFsIHVybCA9IHJlc3BvbnNlLnJlcXVlc3QudXJsCiAgICAgICAgdmFsIGhlYWRlcnMgPSByZXNwb25zZS5oZWFkZXJzCiAgICAgICAgc2F2ZUNvb2tpZXNGcm9tSGVhZGVycyh1cmwsIGhlYWRlcnMpCiAgICB9CgogICAgZnVuIHNhdmVSZXNwb25zZShyZXNwb25zZTogQ29ubmVjdGlvbi5SZXNwb25zZSkgewogICAgICAgIHZhbCB1cmwgPSByZXNwb25zZS51cmwoKS50b0h0dHBVcmxPck51bGwoKSA/OiByZXR1cm4KICAgICAgICB2YWwgaGVhZGVycyA9IHJlc3BvbnNlLm11bHRpSGVhZGVycygpLnRvSGVhZGVycygpCiAgICAgICAgc2F2ZUNvb2tpZXNGcm9tSGVhZGVycyh1cmwsIGhlYWRlcnMpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2F2ZUNvb2tpZXNGcm9tSGVhZGVycyh1cmw6IEh0dHBVcmwsIGhlYWRlcnM6IEhlYWRlcnMpIHsKICAgICAgICB2YWwgZG9tYWluID0gTmV0d29ya1V0aWxzLmdldFN1YkRvbWFpbih1cmwudG9TdHJpbmcoKSkKICAgICAgICB2YWwgY29va2llcyA9IENvb2tpZS5wYXJzZUFsbCh1cmwsIGhlYWRlcnMpCgogICAgICAgIHZhbCBzZXNzaW9uQ29va2llID0gY29va2llcy5maWx0ZXIgeyAhaXQucGVyc2lzdGVudCB9LmdldFN0cmluZygpCiAgICAgICAgdXBkYXRlU2Vzc2lvbkNvb2tpZShkb21haW4sIHNlc3Npb25Db29raWUpCgogICAgICAgIHZhbCBjb29raWVTdHJpbmcgPSBjb29raWVzLmZpbHRlciB7IGl0LnBlcnNpc3RlbnQgfS5nZXRTdHJpbmcoKQogICAgICAgIENvb2tpZVN0b3JlLnJlcGxhY2VDb29raWUoZG9tYWluLCBjb29raWVTdHJpbmcpCiAgICB9CgogICAgLyoqCiAgICAgKiDliqDovb1Db29raWVz5Yiw6K+35rGC5LitCiAgICAgKi8KICAgIGZ1biBsb2FkUmVxdWVzdChyZXF1ZXN0OiBSZXF1ZXN0KTogUmVxdWVzdCB7CiAgICAgICAgdmFsIHVybCA9IHJlcXVlc3QudXJsLnRvU3RyaW5nKCkKICAgICAgICB2YWwgZG9tYWluID0gTmV0d29ya1V0aWxzLmdldFN1YkRvbWFpbih1cmwpCgogICAgICAgIHZhbCBjb29raWUgPSBDb29raWVTdG9yZS5nZXRDb29raWUoZG9tYWluKQogICAgICAgIHZhbCByZXF1ZXN0Q29va2llID0gcmVxdWVzdC5oZWFkZXIoIkNvb2tpZSIpCgogICAgICAgIHZhbCBuZXdDb29raWUgPSBtZXJnZUNvb2tpZXMocmVxdWVzdENvb2tpZSwgY29va2llKSA/OiByZXR1cm4gcmVxdWVzdAoKICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICByZXR1cm4gcmVxdWVzdC5uZXdCdWlsZGVyKCkKICAgICAgICAgICAgICAgIC5oZWFkZXIoIkNvb2tpZSIsIG5ld0Nvb2tpZSkKICAgICAgICAgICAgICAgIC5idWlsZCgpCiAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICBDb29raWVTdG9yZS5yZW1vdmVDb29raWUodXJsKQogICAgICAgICAgICB2YWwgbXNnID0gIuiuvue9rmNvb2tpZeWHuumUme+8jOW3sua4hemZpGNvb2tpZSAkZG9tYWluIGNvb2tpZTokbmV3Q29va2llXG4kaXQiCiAgICAgICAgICAgIEFwcExvZy5wdXQobXNnLCBpdCkKICAgICAgICB9CgogICAgICAgIHJldHVybiByZXF1ZXN0CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0U2Vzc2lvbkNvb2tpZU1hcChkb21haW46IFN0cmluZyk6IE11dGFibGVNYXA8U3RyaW5nLCBTdHJpbmc+PyB7CiAgICAgICAgcmV0dXJuIGdldFNlc3Npb25Db29raWUoZG9tYWluKT8ubGV0IHsgQ29va2llU3RvcmUuY29va2llVG9NYXAoaXQpIH0KICAgIH0KCiAgICBmdW4gZ2V0U2Vzc2lvbkNvb2tpZShkb21haW46IFN0cmluZyk6IFN0cmluZz8gewogICAgICAgIHJldHVybiBDYWNoZU1hbmFnZXIuZ2V0RnJvbU1lbW9yeSgiJHtkb21haW59X3Nlc3Npb25fY29va2llIikgYXM/IFN0cmluZwogICAgfQoKICAgIHByaXZhdGUgZnVuIHVwZGF0ZVNlc3Npb25Db29raWUoZG9tYWluOiBTdHJpbmcsIGNvb2tpZXM6IFN0cmluZykgewogICAgICAgIHZhbCBzZXNzaW9uQ29va2llID0gZ2V0U2Vzc2lvbkNvb2tpZShkb21haW4pCiAgICAgICAgaWYgKHNlc3Npb25Db29raWUuaXNOdWxsT3JFbXB0eSgpKSB7CiAgICAgICAgICAgIENhY2hlTWFuYWdlci5wdXRNZW1vcnkoIiR7ZG9tYWlufV9zZXNzaW9uX2Nvb2tpZSIsIGNvb2tpZXMpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KCiAgICAgICAgdmFsIGNrID0gbWVyZ2VDb29raWVzKHNlc3Npb25Db29raWUsIGNvb2tpZXMpID86IHJldHVybgogICAgICAgIENhY2hlTWFuYWdlci5wdXRNZW1vcnkoIiR7ZG9tYWlufV9zZXNzaW9uX2Nvb2tpZSIsIGNrKQogICAgfQoKICAgIGZ1biBtZXJnZUNvb2tpZXModmFyYXJnIGNvb2tpZXM6IFN0cmluZz8pOiBTdHJpbmc/IHsKICAgICAgICB2YWwgY29va2llTWFwID0gbWVyZ2VDb29raWVzVG9NYXAoKmNvb2tpZXMpCiAgICAgICAgcmV0dXJuIENvb2tpZVN0b3JlLm1hcFRvQ29va2llKGNvb2tpZU1hcCkKICAgIH0KCiAgICBmdW4gbWVyZ2VDb29raWVzVG9NYXAodmFyYXJnIGNvb2tpZXM6IFN0cmluZz8pOiBNdXRhYmxlTWFwPFN0cmluZywgU3RyaW5nPiB7CiAgICAgICAgcmV0dXJuIGNvb2tpZXMuZmlsdGVyTm90TnVsbCgpLm1hcCB7CiAgICAgICAgICAgIENvb2tpZVN0b3JlLmNvb2tpZVRvTWFwKGl0KQogICAgICAgIH0ucmVkdWNlIHsgYWNjLCBjb29raWVNYXAgLT4KICAgICAgICAgICAgYWNjLmFwcGx5IHsgcHV0QWxsKGNvb2tpZU1hcCkgfQogICAgICAgIH0KICAgIH0KCiAgICAvKioKICAgICAqIOWIoOmZpOWNleS4qkNvb2tpZQogICAgICovCiAgICBmdW4gcmVtb3ZlQ29va2llKHVybDogU3RyaW5nLCBrZXk6IFN0cmluZykgewogICAgICAgIHZhbCBkb21haW4gPSBOZXR3b3JrVXRpbHMuZ2V0U3ViRG9tYWluKHVybCkKCiAgICAgICAgZ2V0U2Vzc2lvbkNvb2tpZU1hcChkb21haW4pPy5sZXQgewogICAgICAgICAgICBpdC5yZW1vdmUoa2V5KQogICAgICAgICAgICBDb29raWVTdG9yZS5tYXBUb0Nvb2tpZShpdCk/LmxldCB7IGNvb2tpZSAtPgogICAgICAgICAgICAgICAgQ2FjaGVNYW5hZ2VyLnB1dE1lbW9yeSgiJHtkb21haW59X3Nlc3Npb25fY29va2llIiwgY29va2llKQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICB2YWwgY29va2llID0gZ2V0Q29va2llTm9TZXNzaW9uKHVybCkKICAgICAgICBpZiAoY29va2llLmlzTm90RW1wdHkoKSkgewogICAgICAgICAgICB2YWwgY29va2llTWFwID0gQ29va2llU3RvcmUuY29va2llVG9NYXAoY29va2llKS5hcHBseSB7IHJlbW92ZShrZXkpIH0KICAgICAgICAgICAgQ29va2llU3RvcmUubWFwVG9Db29raWUoY29va2llTWFwKT8ubGV0IHsKICAgICAgICAgICAgICAgIENvb2tpZVN0b3JlLnNldENvb2tpZSh1cmwsIGl0KQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBnZXRDb29raWVOb1Nlc3Npb24odXJsOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBkb21haW4gPSBOZXR3b3JrVXRpbHMuZ2V0U3ViRG9tYWluKHVybCkKICAgICAgICB2YWwgY2FjaGVDb29raWUgPSBDYWNoZU1hbmFnZXIuZ2V0RnJvbU1lbW9yeSgiJHtkb21haW59X2Nvb2tpZSIpIGFzPyBTdHJpbmcKCiAgICAgICAgcmV0dXJuIGlmIChjYWNoZUNvb2tpZSAhPSBudWxsKSB7CiAgICAgICAgICAgIGNhY2hlQ29va2llCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIGNvb2tpZUJlYW4gPSBhcHBEYi5jb29raWVEYW8uZ2V0KGRvbWFpbikKICAgICAgICAgICAgY29va2llQmVhbj8uY29va2llID86ICIiCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBhcHBseVRvV2ViVmlldyh1cmw6IFN0cmluZykgewogICAgICAgIHZhbCBiYXNlVXJsID0gTmV0d29ya1V0aWxzLmdldEJhc2VVcmwodXJsKSA/OiByZXR1cm4KICAgICAgICB2YWwgY29va2llcyA9IENvb2tpZVN0b3JlLmdldENvb2tpZSh1cmwpLnNwbGl0Tm90QmxhbmsoIjsiKQogICAgICAgIHZhbCBjb29raWVNYW5hZ2VyID0gQ29va2llTWFuYWdlci5nZXRJbnN0YW5jZSgpCiAgICAgICAgY29va2llTWFuYWdlci5yZW1vdmVTZXNzaW9uQ29va2llcyhudWxsKQogICAgICAgIGNvb2tpZXMuZm9yRWFjaCB7CiAgICAgICAgICAgIGNvb2tpZU1hbmFnZXIuc2V0Q29va2llKGJhc2VVcmwsIGl0KQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gTGlzdDxDb29raWU+LmdldFN0cmluZygpID0gYnVpbGRTdHJpbmcgewogICAgICAgIHRoaXNAZ2V0U3RyaW5nLmZvckVhY2hJbmRleGVkIHsgaW5kZXgsIGNvb2tpZSAtPgogICAgICAgICAgICBpZiAoaW5kZXggPiAwKSBhcHBlbmQoIjsgIikKICAgICAgICAgICAgYXBwZW5kKGNvb2tpZS5uYW1lKS5hcHBlbmQoJz0nKS5hcHBlbmQoY29va2llLnZhbHVlKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBNYXA8U3RyaW5nLCBMaXN0PFN0cmluZz4+LnRvSGVhZGVycygpOiBIZWFkZXJzIHsKICAgICAgICByZXR1cm4gSGVhZGVycy5CdWlsZGVyKCkuYXBwbHkgewogICAgICAgICAgICB0aGlzQHRvSGVhZGVycy5mb3JFYWNoIHsgKGssIHYpIC0+CiAgICAgICAgICAgICAgICB2LmZvckVhY2ggewogICAgICAgICAgICAgICAgICAgIGFkZChrLCBpdCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0uYnVpbGQoKQogICAgfQoKfQo=
+package io.legado.app.help.http
+
+import android.webkit.CookieManager
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.help.CacheManager
+import io.legado.app.utils.NetworkUtils
+import io.legado.app.utils.splitNotBlank
+import okhttp3.Cookie
+import okhttp3.Headers
+import okhttp3.HttpUrl
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+import okhttp3.Request
+import okhttp3.Response
+import org.jsoup.Connection
+
+@Suppress("ConstPropertyName")
+object CookieManager {
+    /**
+     * <domain>_session_cookie 会话期 cookie，应用重启后失效
+     * <domain>_cookie cookies 缓存
+     */
+
+    const val cookieJarHeader = "CookieJar"
+
+    /**
+     * 从响应中保存Cookies
+     */
+    fun saveResponse(response: Response) {
+        val url = response.request.url
+        val headers = response.headers
+        saveCookiesFromHeaders(url, headers)
+    }
+
+    fun saveResponse(response: Connection.Response) {
+        val url = response.url().toHttpUrlOrNull() ?: return
+        val headers = response.multiHeaders().toHeaders()
+        saveCookiesFromHeaders(url, headers)
+    }
+
+    private fun saveCookiesFromHeaders(url: HttpUrl, headers: Headers) {
+        val domain = NetworkUtils.getSubDomain(url.toString())
+        val cookies = Cookie.parseAll(url, headers)
+
+        val sessionCookie = cookies.filter { !it.persistent }.getString()
+        updateSessionCookie(domain, sessionCookie)
+
+        val cookieString = cookies.filter { it.persistent }.getString()
+        CookieStore.replaceCookie(domain, cookieString)
+    }
+
+    /**
+     * 加载Cookies到请求中
+     */
+    fun loadRequest(request: Request): Request {
+        val url = request.url.toString()
+        val domain = NetworkUtils.getSubDomain(url)
+
+        val cookie = CookieStore.getCookie(domain)
+        val requestCookie = request.header("Cookie")
+
+        val newCookie = mergeCookies(requestCookie, cookie) ?: return request
+
+        kotlin.runCatching {
+            return request.newBuilder()
+                .header("Cookie", newCookie)
+                .build()
+        }.onFailure {
+            CookieStore.removeCookie(url)
+            val msg = "设置cookie出错，已清除cookie $domain cookie:$newCookie\n$it"
+            AppLog.put(msg, it)
+        }
+
+        return request
+    }
+
+    private fun getSessionCookieMap(domain: String): MutableMap<String, String>? {
+        return getSessionCookie(domain)?.let { CookieStore.cookieToMap(it) }
+    }
+
+    fun getSessionCookie(domain: String): String? {
+        return CacheManager.getFromMemory("${domain}_session_cookie") as? String
+    }
+
+    private fun updateSessionCookie(domain: String, cookies: String) {
+        val sessionCookie = getSessionCookie(domain)
+        if (sessionCookie.isNullOrEmpty()) {
+            CacheManager.putMemory("${domain}_session_cookie", cookies)
+            return
+        }
+
+        val ck = mergeCookies(sessionCookie, cookies) ?: return
+        CacheManager.putMemory("${domain}_session_cookie", ck)
+    }
+
+    fun mergeCookies(vararg cookies: String?): String? {
+        val cookieMap = mergeCookiesToMap(*cookies)
+        return CookieStore.mapToCookie(cookieMap)
+    }
+
+    fun mergeCookiesToMap(vararg cookies: String?): MutableMap<String, String> {
+        return cookies.filterNotNull().map {
+            CookieStore.cookieToMap(it)
+        }.reduce { acc, cookieMap ->
+            acc.apply { putAll(cookieMap) }
+        }
+    }
+
+    /**
+     * 删除单个Cookie
+     */
+    fun removeCookie(url: String, key: String) {
+        val domain = NetworkUtils.getSubDomain(url)
+
+        getSessionCookieMap(domain)?.let {
+            it.remove(key)
+            CookieStore.mapToCookie(it)?.let { cookie ->
+                CacheManager.putMemory("${domain}_session_cookie", cookie)
+            }
+        }
+
+        val cookie = getCookieNoSession(url)
+        if (cookie.isNotEmpty()) {
+            val cookieMap = CookieStore.cookieToMap(cookie).apply { remove(key) }
+            CookieStore.mapToCookie(cookieMap)?.let {
+                CookieStore.setCookie(url, it)
+            }
+        }
+    }
+
+    fun getCookieNoSession(url: String): String {
+        val domain = NetworkUtils.getSubDomain(url)
+        val cacheCookie = CacheManager.getFromMemory("${domain}_cookie") as? String
+
+        return if (cacheCookie != null) {
+            cacheCookie
+        } else {
+            val cookieBean = appDb.cookieDao.get(domain)
+            cookieBean?.cookie ?: ""
+        }
+    }
+
+    fun applyToWebView(url: String) {
+        val baseUrl = NetworkUtils.getBaseUrl(url) ?: return
+        val cookies = CookieStore.getCookie(url).splitNotBlank(";")
+        val cookieManager = CookieManager.getInstance()
+        cookieManager.removeSessionCookies(null)
+        cookies.forEach {
+            cookieManager.setCookie(baseUrl, it)
+        }
+    }
+
+    fun List<Cookie>.getString() = buildString {
+        this@getString.forEachIndexed { index, cookie ->
+            if (index > 0) append("; ")
+            append(cookie.name).append('=').append(cookie.value)
+        }
+    }
+
+    private fun Map<String, List<String>>.toHeaders(): Headers {
+        return Headers.Builder().apply {
+            this@toHeaders.forEach { (k, v) ->
+                v.forEach {
+                    add(k, it)
+                }
+            }
+        }.build()
+    }
+
+}

@@ -1,1 +1,133 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZHgucm9vbS53aXRoVHJhbnNhY3Rpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5BcHBEYXRhYmFzZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlBhcmFncmFwaFJ1bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5QYXJhZ3JhcGhSdWxlVmFyCmltcG9ydCBqYXZhLmlvLkZpbGUKCmNsYXNzIFBhcmFncmFwaFJ1bGVQYWNrYWdlSW1wb3J0ZXIoCiAgICBwcml2YXRlIHZhbCBkYXRhYmFzZTogQXBwRGF0YWJhc2UKKSB7CiAgICBmdW4gaW5zcGVjdChmaWxlOiBGaWxlKTogUGFyYWdyYXBoUnVsZUltcG9ydEluc3BlY3Rpb24gewogICAgICAgIHZhbCBwYWNrYWdlRGF0YSA9IFBhcmFncmFwaFJ1bGVQYWNrYWdlUGFyc2VyLnBhcnNlKGZpbGUpCiAgICAgICAgdmFsIGV4aXN0aW5nTmFtZXMgPSBIYXNoU2V0PFN0cmluZz4oKQogICAgICAgIGZvciAocnVsZSBpbiBkYXRhYmFzZS5wYXJhZ3JhcGhSdWxlRGFvLmFsbCgpKSB7CiAgICAgICAgICAgIGV4aXN0aW5nTmFtZXMuYWRkKHJ1bGUubmFtZSkKICAgICAgICB9CiAgICAgICAgdmFsIGNvbmZsaWN0cyA9IGNvdW50UGFyYWdyYXBoUnVsZU5hbWVDb25mbGljdHMoCiAgICAgICAgICAgIGltcG9ydGVkTmFtZXMgPSBwYWNrYWdlRGF0YS5lbnRyaWVzLm1hcCB7IGl0LnJ1bGUubmFtZSB9LAogICAgICAgICAgICBleGlzdGluZ05hbWVzID0gZXhpc3RpbmdOYW1lcwogICAgICAgICkKICAgICAgICByZXR1cm4gUGFyYWdyYXBoUnVsZUltcG9ydEluc3BlY3Rpb24ocGFja2FnZURhdGEsIGNvbmZsaWN0cykKICAgIH0KCiAgICBzdXNwZW5kIGZ1biBpbXBvcnQoCiAgICAgICAgaW5zcGVjdGlvbjogUGFyYWdyYXBoUnVsZUltcG9ydEluc3BlY3Rpb24sCiAgICAgICAgc3RyYXRlZ3k6IFBhcmFncmFwaFJ1bGVDb25mbGljdFN0cmF0ZWd5CiAgICApOiBQYXJhZ3JhcGhSdWxlSW1wb3J0UmVzdWx0ID0gZGF0YWJhc2Uud2l0aFRyYW5zYWN0aW9uIHsKICAgICAgICBpbXBvcnRJblRyYW5zYWN0aW9uKGluc3BlY3Rpb24sIHN0cmF0ZWd5KQogICAgfQoKICAgIHByaXZhdGUgZnVuIGltcG9ydEluVHJhbnNhY3Rpb24oCiAgICAgICAgaW5zcGVjdGlvbjogUGFyYWdyYXBoUnVsZUltcG9ydEluc3BlY3Rpb24sCiAgICAgICAgc3RyYXRlZ3k6IFBhcmFncmFwaFJ1bGVDb25mbGljdFN0cmF0ZWd5CiAgICApOiBQYXJhZ3JhcGhSdWxlSW1wb3J0UmVzdWx0IHsKICAgICAgICB2YWwgZGFvID0gZGF0YWJhc2UucGFyYWdyYXBoUnVsZURhbwogICAgICAgIHZhbCBleGlzdGluZ0J5TmFtZSA9IEhhc2hNYXA8U3RyaW5nLCBQYXJhZ3JhcGhSdWxlPigpCiAgICAgICAgdmFsIHVzZWROYW1lcyA9IEhhc2hTZXQ8U3RyaW5nPigpCiAgICAgICAgZm9yIChydWxlIGluIGRhby5hbGwoKSkgewogICAgICAgICAgICB2YWwga2V5ID0gcnVsZS5uYW1lCiAgICAgICAgICAgIGV4aXN0aW5nQnlOYW1lLnB1dElmQWJzZW50KGtleSwgcnVsZSkKICAgICAgICAgICAgdXNlZE5hbWVzLmFkZChrZXkpCiAgICAgICAgfQogICAgICAgIHZhciBuZXh0T3JkZXIgPSAoZGFvLm1heE9yZGVyKCkgPzogLTEpICsgMQogICAgICAgIHZhciBpbnNlcnRlZCA9IDAKICAgICAgICB2YXIgb3ZlcndyaXR0ZW4gPSAwCiAgICAgICAgdmFyIHNraXBwZWQgPSAwCiAgICAgICAgdmFyIHJlbmFtZWQgPSAwCgogICAgICAgIGZvciAoZW50cnkgaW4gaW5zcGVjdGlvbi5wYWNrYWdlRGF0YS5lbnRyaWVzKSB7CiAgICAgICAgICAgIHZhbCBpbXBvcnRlZCA9IGVudHJ5LnJ1bGUKICAgICAgICAgICAgdmFsIGtleSA9IGltcG9ydGVkLm5hbWUKICAgICAgICAgICAgdmFsIGNvbmZsaWN0ID0gZXhpc3RpbmdCeU5hbWVba2V5XQogICAgICAgICAgICBpZiAoY29uZmxpY3QgPT0gbnVsbCkgewogICAgICAgICAgICAgICAgdmFsIG9yZGVyID0gbmV4dE9yZGVyKysKICAgICAgICAgICAgICAgIHZhbCBpZCA9IGluc2VydE5ldyhlbnRyeSwgaW1wb3J0ZWQubmFtZSwgb3JkZXIpCiAgICAgICAgICAgICAgICBleGlzdGluZ0J5TmFtZVtrZXldID0gaW1wb3J0ZWQuY29weShpZCA9IGlkLCBvcmRlciA9IG9yZGVyKQogICAgICAgICAgICAgICAgdXNlZE5hbWVzLmFkZChrZXkpCiAgICAgICAgICAgICAgICBpbnNlcnRlZCsrCiAgICAgICAgICAgIH0gZWxzZSBpZiAoc3RyYXRlZ3kgPT0gUGFyYWdyYXBoUnVsZUNvbmZsaWN0U3RyYXRlZ3kuU0tJUCkgewogICAgICAgICAgICAgICAgc2tpcHBlZCsrCiAgICAgICAgICAgIH0gZWxzZSBpZiAoc3RyYXRlZ3kgPT0gUGFyYWdyYXBoUnVsZUNvbmZsaWN0U3RyYXRlZ3kuT1ZFUldSSVRFKSB7CiAgICAgICAgICAgICAgICB2YWwgdXBkYXRlZCA9IGltcG9ydGVkLmNvcHkoCiAgICAgICAgICAgICAgICAgICAgaWQgPSBjb25mbGljdC5pZCwKICAgICAgICAgICAgICAgICAgICBuYW1lID0gY29uZmxpY3QubmFtZSwKICAgICAgICAgICAgICAgICAgICBvcmRlciA9IGNvbmZsaWN0Lm9yZGVyLAogICAgICAgICAgICAgICAgICAgIHVwZGF0ZVRpbWUgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgZGFvLnVwZGF0ZSh1cGRhdGVkKQogICAgICAgICAgICAgICAgaWYgKGVudHJ5LnZhcnNJbmNsdWRlZCkgcmVwbGFjZVZhcnMoY29uZmxpY3QuaWQsIGVudHJ5LnZhcnMpCiAgICAgICAgICAgICAgICBleGlzdGluZ0J5TmFtZVtrZXldID0gdXBkYXRlZAogICAgICAgICAgICAgICAgb3ZlcndyaXR0ZW4rKwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdmFsIHJlbmFtZWRWYWx1ZSA9IG51bWJlcmVkSW1wb3J0ZWROYW1lKGltcG9ydGVkLm5hbWUsIHVzZWROYW1lcykKICAgICAgICAgICAgICAgIHZhbCByZW5hbWVkS2V5ID0gcmVuYW1lZFZhbHVlCiAgICAgICAgICAgICAgICB2YWwgb3JkZXIgPSBuZXh0T3JkZXIrKwogICAgICAgICAgICAgICAgdmFsIGlkID0gaW5zZXJ0TmV3KGVudHJ5LCByZW5hbWVkVmFsdWUsIG9yZGVyKQogICAgICAgICAgICAgICAgZXhpc3RpbmdCeU5hbWVbcmVuYW1lZEtleV0gPSBpbXBvcnRlZC5jb3B5KGlkID0gaWQsIG5hbWUgPSByZW5hbWVkVmFsdWUsIG9yZGVyID0gb3JkZXIpCiAgICAgICAgICAgICAgICB1c2VkTmFtZXMuYWRkKHJlbmFtZWRLZXkpCiAgICAgICAgICAgICAgICBpbnNlcnRlZCsrCiAgICAgICAgICAgICAgICByZW5hbWVkKysKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gUGFyYWdyYXBoUnVsZUltcG9ydFJlc3VsdChpbnNlcnRlZCwgb3ZlcndyaXR0ZW4sIHNraXBwZWQsIHJlbmFtZWQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5zZXJ0TmV3KGVudHJ5OiBQYXJhZ3JhcGhSdWxlSW1wb3J0RW50cnksIG5hbWU6IFN0cmluZywgb3JkZXI6IEludCk6IExvbmcgewogICAgICAgIHZhbCBpZCA9IGRhdGFiYXNlLnBhcmFncmFwaFJ1bGVEYW8uaW5zZXJ0KAogICAgICAgICAgICBlbnRyeS5ydWxlLmNvcHkoCiAgICAgICAgICAgICAgICBpZCA9IDBMLAogICAgICAgICAgICAgICAgbmFtZSA9IG5hbWUsCiAgICAgICAgICAgICAgICBvcmRlciA9IG9yZGVyLAogICAgICAgICAgICAgICAgdXBkYXRlVGltZSA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgICAgICkKICAgICAgICApCiAgICAgICAgaWYgKGVudHJ5LnZhcnNJbmNsdWRlZCkgcmVwbGFjZVZhcnMoaWQsIGVudHJ5LnZhcnMpCiAgICAgICAgcmV0dXJuIGlkCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVwbGFjZVZhcnMocnVsZUlkOiBMb25nLCB2YXJzOiBNYXA8U3RyaW5nLCBTdHJpbmc+KSB7CiAgICAgICAgdmFsIGRhbyA9IGRhdGFiYXNlLnBhcmFncmFwaFJ1bGVEYW8KICAgICAgICBkYW8uZGVsZXRlVmFycyhydWxlSWQpCiAgICAgICAgZm9yICgobmFtZSwgdmFsdWUpIGluIHZhcnMpIHsKICAgICAgICAgICAgZGFvLnB1dFZhcihQYXJhZ3JhcGhSdWxlVmFyKHJ1bGVJZCwgbmFtZSwgdmFsdWUpKQogICAgICAgIH0KICAgIH0KCn0KCmludGVybmFsIGZ1biBjb3VudFBhcmFncmFwaFJ1bGVOYW1lQ29uZmxpY3RzKAogICAgaW1wb3J0ZWROYW1lczogTGlzdDxTdHJpbmc+LAogICAgZXhpc3RpbmdOYW1lczogU2V0PFN0cmluZz4KKTogSW50IHsKICAgIHZhbCB1c2VkTmFtZXMgPSBIYXNoU2V0KGV4aXN0aW5nTmFtZXMpCiAgICB2YXIgY29uZmxpY3RDb3VudCA9IDAKICAgIGZvciAobmFtZSBpbiBpbXBvcnRlZE5hbWVzKSB7CiAgICAgICAgaWYgKCF1c2VkTmFtZXMuYWRkKG5hbWUpKSBjb25mbGljdENvdW50KysKICAgIH0KICAgIHJldHVybiBjb25mbGljdENvdW50Cn0KCmludGVybmFsIGZ1biBudW1iZXJlZEltcG9ydGVkTmFtZShiYXNlTmFtZTogU3RyaW5nLCB1c2VkTmFtZXM6IFNldDxTdHJpbmc+KTogU3RyaW5nIHsKICAgIHZhciBpbmRleCA9IDIKICAgIHdoaWxlICh0cnVlKSB7CiAgICAgICAgdmFsIHN1ZmZpeCA9ICIgKCRpbmRleCkiCiAgICAgICAgdmFsIHByZWZpeCA9IGJhc2VOYW1lCiAgICAgICAgICAgIC50YWtlKChNQVhfUEFSQUdSQVBIX1JVTEVfTkFNRV9DSEFSUyAtIHN1ZmZpeC5sZW5ndGgpLmNvZXJjZUF0TGVhc3QoMSkpCiAgICAgICAgICAgIC50cmltRW5kKCkKICAgICAgICB2YWwgY2FuZGlkYXRlID0gcHJlZml4ICsgc3VmZml4CiAgICAgICAgaWYgKGNhbmRpZGF0ZSAhaW4gdXNlZE5hbWVzKSByZXR1cm4gY2FuZGlkYXRlCiAgICAgICAgaW5kZXgrKwogICAgfQp9Cg==
+package io.legado.app.ui.association
+
+import androidx.room.withTransaction
+import io.legado.app.data.AppDatabase
+import io.legado.app.data.entities.ParagraphRule
+import io.legado.app.data.entities.ParagraphRuleVar
+import java.io.File
+
+class ParagraphRulePackageImporter(
+    private val database: AppDatabase
+) {
+    fun inspect(file: File): ParagraphRuleImportInspection {
+        val packageData = ParagraphRulePackageParser.parse(file)
+        val existingNames = HashSet<String>()
+        for (rule in database.paragraphRuleDao.all()) {
+            existingNames.add(rule.name)
+        }
+        val conflicts = countParagraphRuleNameConflicts(
+            importedNames = packageData.entries.map { it.rule.name },
+            existingNames = existingNames
+        )
+        return ParagraphRuleImportInspection(packageData, conflicts)
+    }
+
+    suspend fun import(
+        inspection: ParagraphRuleImportInspection,
+        strategy: ParagraphRuleConflictStrategy
+    ): ParagraphRuleImportResult = database.withTransaction {
+        importInTransaction(inspection, strategy)
+    }
+
+    private fun importInTransaction(
+        inspection: ParagraphRuleImportInspection,
+        strategy: ParagraphRuleConflictStrategy
+    ): ParagraphRuleImportResult {
+        val dao = database.paragraphRuleDao
+        val existingByName = HashMap<String, ParagraphRule>()
+        val usedNames = HashSet<String>()
+        for (rule in dao.all()) {
+            val key = rule.name
+            existingByName.putIfAbsent(key, rule)
+            usedNames.add(key)
+        }
+        var nextOrder = (dao.maxOrder() ?: -1) + 1
+        var inserted = 0
+        var overwritten = 0
+        var skipped = 0
+        var renamed = 0
+
+        for (entry in inspection.packageData.entries) {
+            val imported = entry.rule
+            val key = imported.name
+            val conflict = existingByName[key]
+            if (conflict == null) {
+                val order = nextOrder++
+                val id = insertNew(entry, imported.name, order)
+                existingByName[key] = imported.copy(id = id, order = order)
+                usedNames.add(key)
+                inserted++
+            } else if (strategy == ParagraphRuleConflictStrategy.SKIP) {
+                skipped++
+            } else if (strategy == ParagraphRuleConflictStrategy.OVERWRITE) {
+                val updated = imported.copy(
+                    id = conflict.id,
+                    name = conflict.name,
+                    order = conflict.order,
+                    updateTime = System.currentTimeMillis()
+                )
+                dao.update(updated)
+                if (entry.varsIncluded) replaceVars(conflict.id, entry.vars)
+                existingByName[key] = updated
+                overwritten++
+            } else {
+                val renamedValue = numberedImportedName(imported.name, usedNames)
+                val renamedKey = renamedValue
+                val order = nextOrder++
+                val id = insertNew(entry, renamedValue, order)
+                existingByName[renamedKey] = imported.copy(id = id, name = renamedValue, order = order)
+                usedNames.add(renamedKey)
+                inserted++
+                renamed++
+            }
+        }
+        return ParagraphRuleImportResult(inserted, overwritten, skipped, renamed)
+    }
+
+    private fun insertNew(entry: ParagraphRuleImportEntry, name: String, order: Int): Long {
+        val id = database.paragraphRuleDao.insert(
+            entry.rule.copy(
+                id = 0L,
+                name = name,
+                order = order,
+                updateTime = System.currentTimeMillis()
+            )
+        )
+        if (entry.varsIncluded) replaceVars(id, entry.vars)
+        return id
+    }
+
+    private fun replaceVars(ruleId: Long, vars: Map<String, String>) {
+        val dao = database.paragraphRuleDao
+        dao.deleteVars(ruleId)
+        for ((name, value) in vars) {
+            dao.putVar(ParagraphRuleVar(ruleId, name, value))
+        }
+    }
+
+}
+
+internal fun countParagraphRuleNameConflicts(
+    importedNames: List<String>,
+    existingNames: Set<String>
+): Int {
+    val usedNames = HashSet(existingNames)
+    var conflictCount = 0
+    for (name in importedNames) {
+        if (!usedNames.add(name)) conflictCount++
+    }
+    return conflictCount
+}
+
+internal fun numberedImportedName(baseName: String, usedNames: Set<String>): String {
+    var index = 2
+    while (true) {
+        val suffix = " ($index)"
+        val prefix = baseName
+            .take((MAX_PARAGRAPH_RULE_NAME_CHARS - suffix.length).coerceAtLeast(1))
+            .trimEnd()
+        val candidate = prefix + suffix
+        if (candidate !in usedNames) return candidate
+        index++
+    }
+}

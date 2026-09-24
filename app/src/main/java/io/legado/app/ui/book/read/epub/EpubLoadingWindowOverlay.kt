@@ -1,1 +1,108 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQ29sb3JGaWx0ZXIKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuUGl4ZWxGb3JtYXQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkLnZpZXcuV2luZG93CmltcG9ydCBhbmRyb2lkeC5jb3JlLmdyYXBoaWNzLkluc2V0cwppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3LlZpZXdDb21wYXQKaW1wb3J0IGFuZHJvaWR4LmNvcmUudmlldy5XaW5kb3dJbnNldHNDb21wYXQKaW1wb3J0IGFuZHJvaWR4LmNvcmUudmlldy5XaW5kb3dJbnNldHNDb250cm9sbGVyQ29tcGF0CgovKioKICogRHJhd3MgYWNyb3NzIHRoZSBkZWNvciwgaW5jbHVkaW5nIHN5c3RlbSBiYXJzLCB3aXRob3V0IHJlc2l6aW5nIHRoZSByZWFkZXIgb3IKICogaW50ZXJjZXB0aW5nIHRvdWNoZXMuIFJlbW92ZWQgYmVmb3JlIG1lbnVzIGFwcGVhciBhbmQgd2hlbiB0aGUgZmlyc3QgcGFnZSBpcyByZWFkeS4KICovCmludGVybmFsIGNsYXNzIEVwdWJMb2FkaW5nV2luZG93T3ZlcmxheSgKICAgIHByaXZhdGUgdmFsIHdpbmRvdzogV2luZG93LAogICAgcHJpdmF0ZSB2YWwgcmVhZGVyOiBFcHViUmVhZFZpZXcKKSB7CiAgICBwcml2YXRlIHZhbCBkZWNvciA9IHdpbmRvdy5kZWNvclZpZXcgYXMgVmlld0dyb3VwCiAgICBwcml2YXRlIHZhbCBjb250cm9sbGVyID0gV2luZG93SW5zZXRzQ29udHJvbGxlckNvbXBhdCh3aW5kb3csIGRlY29yKQogICAgcHJpdmF0ZSB2YXIgc2F2ZWRCYXJzOiBCYXJzPyA9IG51bGwKICAgIHZhciBpc1Nob3dpbmc6IEJvb2xlYW4gPSBmYWxzZQogICAgICAgIHByaXZhdGUgc2V0CgogICAgcHJpdmF0ZSBkYXRhIGNsYXNzIEJhcnMoCiAgICAgICAgdmFsIHN0YXR1czogSW50LCB2YWwgbmF2aWdhdGlvbjogSW50LCB2YWwgZGFya1N0YXR1czogQm9vbGVhbiwgdmFsIGRhcmtOYXZpZ2F0aW9uOiBCb29sZWFuLAogICAgICAgIHZhbCBzdGF0dXNDb250cmFzdDogQm9vbGVhbiwgdmFsIG5hdmlnYXRpb25Db250cmFzdDogQm9vbGVhbgogICAgKQoKICAgIHByaXZhdGUgdmFsIGRyYXdhYmxlID0gb2JqZWN0IDogRHJhd2FibGUoKSB7CiAgICAgICAgb3ZlcnJpZGUgZnVuIGRyYXcoY2FudmFzOiBDYW52YXMpIHsKICAgICAgICAgICAgaWYgKCFpc1Nob3dpbmcgfHwgIXJlYWRlci5oYXNMb2FkaW5nUHJlc2VudGF0aW9uKSByZXR1cm4KICAgICAgICAgICAgdmFsIGluc2V0cyA9IFZpZXdDb21wYXQuZ2V0Um9vdFdpbmRvd0luc2V0cyhkZWNvcikKICAgICAgICAgICAgICAgID8uZ2V0SW5zZXRzKFdpbmRvd0luc2V0c0NvbXBhdC5UeXBlLnN5c3RlbUJhcnMoKSBvciBXaW5kb3dJbnNldHNDb21wYXQuVHlwZS5kaXNwbGF5Q3V0b3V0KCkpCiAgICAgICAgICAgICAgICA/OiBJbnNldHMuTk9ORQogICAgICAgICAgICByZWFkZXIuZHJhd0xvYWRpbmdQcmVzZW50YXRpb24oY2FudmFzLCBib3VuZHMud2lkdGgoKSwgYm91bmRzLmhlaWdodCgpLCBpbnNldHMpCiAgICAgICAgfQogICAgICAgIG92ZXJyaWRlIGZ1biBzZXRBbHBoYShhbHBoYTogSW50KSA9IFVuaXQKICAgICAgICBvdmVycmlkZSBmdW4gc2V0Q29sb3JGaWx0ZXIoY29sb3JGaWx0ZXI6IENvbG9yRmlsdGVyPykgPSBVbml0CiAgICAgICAgQERlcHJlY2F0ZWQoIkRlcHJlY2F0ZWQgaW4gQW5kcm9pZCIpCiAgICAgICAgb3ZlcnJpZGUgZnVuIGdldE9wYWNpdHkoKTogSW50ID0gUGl4ZWxGb3JtYXQuT1BBUVVFCiAgICB9CiAgICBwcml2YXRlIHZhbCBsYXlvdXRMaXN0ZW5lciA9IFZpZXcuT25MYXlvdXRDaGFuZ2VMaXN0ZW5lciB7IF8sIF8sIF8sIF8sIF8sIF8sIF8sIF8sIF8gLT4KICAgICAgICBkcmF3YWJsZS5zZXRCb3VuZHMoMCwgMCwgZGVjb3Iud2lkdGgsIGRlY29yLmhlaWdodCkKICAgICAgICBkcmF3YWJsZS5pbnZhbGlkYXRlU2VsZigpCiAgICB9CgogICAgQFN1cHByZXNzKCJERVBSRUNBVElPTiIpCiAgICBmdW4gdXBkYXRlKHNob3c6IEJvb2xlYW4pIHsKICAgICAgICBpZiAoIXNob3cpIHsKICAgICAgICAgICAgZGlzbWlzcygpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpZiAoIWlzU2hvd2luZykgewogICAgICAgICAgICBpc1Nob3dpbmcgPSB0cnVlCiAgICAgICAgICAgIHJlYWRlci5sb2FkaW5nRHJhd25JbldpbmRvdyA9IHRydWUKICAgICAgICAgICAgZHJhd2FibGUuc2V0Qm91bmRzKDAsIDAsIGRlY29yLndpZHRoLCBkZWNvci5oZWlnaHQpCiAgICAgICAgICAgIGRlY29yLm92ZXJsYXkuYWRkKGRyYXdhYmxlKQogICAgICAgICAgICBkZWNvci5hZGRPbkxheW91dENoYW5nZUxpc3RlbmVyKGxheW91dExpc3RlbmVyKQogICAgICAgIH0KICAgICAgICBpZiAoc2F2ZWRCYXJzID09IG51bGwpIHsKICAgICAgICAgICAgc2F2ZWRCYXJzID0gQmFycyh3aW5kb3cuc3RhdHVzQmFyQ29sb3IsIHdpbmRvdy5uYXZpZ2F0aW9uQmFyQ29sb3IsCiAgICAgICAgICAgICAgICBjb250cm9sbGVyLmlzQXBwZWFyYW5jZUxpZ2h0U3RhdHVzQmFycywgY29udHJvbGxlci5pc0FwcGVhcmFuY2VMaWdodE5hdmlnYXRpb25CYXJzLAogICAgICAgICAgICAgICAgQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IDI5ICYmIHdpbmRvdy5pc1N0YXR1c0JhckNvbnRyYXN0RW5mb3JjZWQsCiAgICAgICAgICAgICAgICBCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gMjkgJiYgd2luZG93LmlzTmF2aWdhdGlvbkJhckNvbnRyYXN0RW5mb3JjZWQpCiAgICAgICAgfQogICAgICAgIHdpbmRvdy5zdGF0dXNCYXJDb2xvciA9IENvbG9yLlRSQU5TUEFSRU5UCiAgICAgICAgd2luZG93Lm5hdmlnYXRpb25CYXJDb2xvciA9IENvbG9yLlRSQU5TUEFSRU5UCiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSAyOSkgewogICAgICAgICAgICB3aW5kb3cuaXNTdGF0dXNCYXJDb250cmFzdEVuZm9yY2VkID0gZmFsc2UKICAgICAgICAgICAgd2luZG93LmlzTmF2aWdhdGlvbkJhckNvbnRyYXN0RW5mb3JjZWQgPSBmYWxzZQogICAgICAgIH0KICAgICAgICBjb250cm9sbGVyLmlzQXBwZWFyYW5jZUxpZ2h0U3RhdHVzQmFycyA9IHJlYWRlci5sb2FkaW5nUGFsZXR0ZS5kYXJrU3RhdHVzSWNvbnMKICAgICAgICBjb250cm9sbGVyLmlzQXBwZWFyYW5jZUxpZ2h0TmF2aWdhdGlvbkJhcnMgPSByZWFkZXIubG9hZGluZ1BhbGV0dGUuZGFya05hdmlnYXRpb25JY29ucwogICAgICAgIGRyYXdhYmxlLmludmFsaWRhdGVTZWxmKCkKICAgIH0KCiAgICAvKiogQ2FsbGVkIGJlZm9yZSB0aGUgaG9zdCByZWNvbXB1dGVzIGl0cyBub3JtYWwgYmFycywgc28gYSB0aGVtZSBjaGFuZ2UgY2Fubm90IHJlc3RvcmUgc3RhbGUgY29sb3JzLiAqLwogICAgQFN1cHByZXNzKCJERVBSRUNBVElPTiIpCiAgICBmdW4gcmVzdG9yZVN5c3RlbUJhcnMoKSB7CiAgICAgICAgdmFsIGJhcnMgPSBzYXZlZEJhcnMgPzogcmV0dXJuCiAgICAgICAgc2F2ZWRCYXJzID0gbnVsbAogICAgICAgIHdpbmRvdy5zdGF0dXNCYXJDb2xvciA9IGJhcnMuc3RhdHVzCiAgICAgICAgd2luZG93Lm5hdmlnYXRpb25CYXJDb2xvciA9IGJhcnMubmF2aWdhdGlvbgogICAgICAgIGNvbnRyb2xsZXIuaXNBcHBlYXJhbmNlTGlnaHRTdGF0dXNCYXJzID0gYmFycy5kYXJrU3RhdHVzCiAgICAgICAgY29udHJvbGxlci5pc0FwcGVhcmFuY2VMaWdodE5hdmlnYXRpb25CYXJzID0gYmFycy5kYXJrTmF2aWdhdGlvbgogICAgICAgIGlmIChCdWlsZC5WRVJTSU9OLlNES19JTlQgPj0gMjkpIHsKICAgICAgICAgICAgd2luZG93LmlzU3RhdHVzQmFyQ29udHJhc3RFbmZvcmNlZCA9IGJhcnMuc3RhdHVzQ29udHJhc3QKICAgICAgICAgICAgd2luZG93LmlzTmF2aWdhdGlvbkJhckNvbnRyYXN0RW5mb3JjZWQgPSBiYXJzLm5hdmlnYXRpb25Db250cmFzdAogICAgICAgIH0KICAgIH0KCiAgICBmdW4gZGlzbWlzcygpIHsKICAgICAgICBpZiAoaXNTaG93aW5nKSB7CiAgICAgICAgICAgIGlzU2hvd2luZyA9IGZhbHNlCiAgICAgICAgICAgIGRlY29yLm92ZXJsYXkucmVtb3ZlKGRyYXdhYmxlKQogICAgICAgICAgICBkZWNvci5yZW1vdmVPbkxheW91dENoYW5nZUxpc3RlbmVyKGxheW91dExpc3RlbmVyKQogICAgICAgICAgICByZWFkZXIubG9hZGluZ0RyYXduSW5XaW5kb3cgPSBmYWxzZQogICAgICAgIH0KICAgICAgICByZXN0b3JlU3lzdGVtQmFycygpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.ColorFilter
+import android.graphics.PixelFormat
+import android.graphics.drawable.Drawable
+import android.os.Build
+import android.view.View
+import android.view.ViewGroup
+import android.view.Window
+import androidx.core.graphics.Insets
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowInsetsCompat
+import androidx.core.view.WindowInsetsControllerCompat
+
+/**
+ * Draws across the decor, including system bars, without resizing the reader or
+ * intercepting touches. Removed before menus appear and when the first page is ready.
+ */
+internal class EpubLoadingWindowOverlay(
+    private val window: Window,
+    private val reader: EpubReadView
+) {
+    private val decor = window.decorView as ViewGroup
+    private val controller = WindowInsetsControllerCompat(window, decor)
+    private var savedBars: Bars? = null
+    var isShowing: Boolean = false
+        private set
+
+    private data class Bars(
+        val status: Int, val navigation: Int, val darkStatus: Boolean, val darkNavigation: Boolean,
+        val statusContrast: Boolean, val navigationContrast: Boolean
+    )
+
+    private val drawable = object : Drawable() {
+        override fun draw(canvas: Canvas) {
+            if (!isShowing || !reader.hasLoadingPresentation) return
+            val insets = ViewCompat.getRootWindowInsets(decor)
+                ?.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
+                ?: Insets.NONE
+            reader.drawLoadingPresentation(canvas, bounds.width(), bounds.height(), insets)
+        }
+        override fun setAlpha(alpha: Int) = Unit
+        override fun setColorFilter(colorFilter: ColorFilter?) = Unit
+        @Deprecated("Deprecated in Android")
+        override fun getOpacity(): Int = PixelFormat.OPAQUE
+    }
+    private val layoutListener = View.OnLayoutChangeListener { _, _, _, _, _, _, _, _, _ ->
+        drawable.setBounds(0, 0, decor.width, decor.height)
+        drawable.invalidateSelf()
+    }
+
+    @Suppress("DEPRECATION")
+    fun update(show: Boolean) {
+        if (!show) {
+            dismiss()
+            return
+        }
+        if (!isShowing) {
+            isShowing = true
+            reader.loadingDrawnInWindow = true
+            drawable.setBounds(0, 0, decor.width, decor.height)
+            decor.overlay.add(drawable)
+            decor.addOnLayoutChangeListener(layoutListener)
+        }
+        if (savedBars == null) {
+            savedBars = Bars(window.statusBarColor, window.navigationBarColor,
+                controller.isAppearanceLightStatusBars, controller.isAppearanceLightNavigationBars,
+                Build.VERSION.SDK_INT >= 29 && window.isStatusBarContrastEnforced,
+                Build.VERSION.SDK_INT >= 29 && window.isNavigationBarContrastEnforced)
+        }
+        window.statusBarColor = Color.TRANSPARENT
+        window.navigationBarColor = Color.TRANSPARENT
+        if (Build.VERSION.SDK_INT >= 29) {
+            window.isStatusBarContrastEnforced = false
+            window.isNavigationBarContrastEnforced = false
+        }
+        controller.isAppearanceLightStatusBars = reader.loadingPalette.darkStatusIcons
+        controller.isAppearanceLightNavigationBars = reader.loadingPalette.darkNavigationIcons
+        drawable.invalidateSelf()
+    }
+
+    /** Called before the host recomputes its normal bars, so a theme change cannot restore stale colors. */
+    @Suppress("DEPRECATION")
+    fun restoreSystemBars() {
+        val bars = savedBars ?: return
+        savedBars = null
+        window.statusBarColor = bars.status
+        window.navigationBarColor = bars.navigation
+        controller.isAppearanceLightStatusBars = bars.darkStatus
+        controller.isAppearanceLightNavigationBars = bars.darkNavigation
+        if (Build.VERSION.SDK_INT >= 29) {
+            window.isStatusBarContrastEnforced = bars.statusContrast
+            window.isNavigationBarContrastEnforced = bars.navigationContrast
+        }
+    }
+
+    fun dismiss() {
+        if (isShowing) {
+            isShowing = false
+            decor.overlay.remove(drawable)
+            decor.removeOnLayoutChangeListener(layoutListener)
+            reader.loadingDrawnInWindow = false
+        }
+        restoreSystemBars()
+    }
+}

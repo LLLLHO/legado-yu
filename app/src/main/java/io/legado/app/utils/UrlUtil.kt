@@ -1,1 +1,171 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5CdWlsZENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwUGF0dGVybi5zZW1pY29sb25SZWdleAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuYW5hbHl6ZVJ1bGUuQW5hbHl6ZVVybAppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5hbmFseXplUnVsZS5DdXN0b21VcmwKaW1wb3J0IGphdmEubmV0Lkh0dHBVUkxDb25uZWN0aW9uCmltcG9ydCBqYXZhLm5ldC5VUkwKaW1wb3J0IGphdmEubmV0LlVSTERlY29kZXIKCm9iamVjdCBVcmxVdGlsIHsKCiAgICAvLyDmnInml7blgJnmlofku7blkI3lnKhxdWVyeemHjO+8jOaIquWPlnBhdGjkvJrmiKrliLDlhbbku5blhoXlrrkKICAgIC8vIGh0dHBzOi8vd3d3LmV4YW1wbGUuY29tL2Rvd25sb2FkLnBocD9maWxlbmFtZT3mlofku7YudHh0CiAgICAvLyBodHRwczovL3d3dy5leGFtcGxlLmNvbS90eHQv5paH5Lu2LnR4dD90b2tlbj0xMjM0NTYKICAgIHByaXZhdGUgdmFsIHVuRXhwZWN0RmlsZVN1ZmZpeHMgPSBhcnJheU9mKAogICAgICAgICJwaHAiLCAiaHRtbCIKICAgICkKCiAgICBmdW4gcmVwbGFjZVJlc2VydmVkQ2hhcih0ZXh0OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHJldHVybiB0ZXh0LnJlcGxhY2UoIiUiLCAiJTI1IikKICAgICAgICAgICAgLnJlcGxhY2UoIiAiLCAiJTIwIikKICAgICAgICAgICAgLnJlcGxhY2UoIlwiIiwgIiUyMiIpCiAgICAgICAgICAgIC5yZXBsYWNlKCIjIiwgIiUyMyIpCiAgICAgICAgICAgIC5yZXBsYWNlKCImIiwgIiUyNiIpCiAgICAgICAgICAgIC5yZXBsYWNlKCIoIiwgIiUyOCIpCiAgICAgICAgICAgIC5yZXBsYWNlKCIpIiwgIiUyOSIpCiAgICAgICAgICAgIC5yZXBsYWNlKCIrIiwgIiUyQiIpCiAgICAgICAgICAgIC5yZXBsYWNlKCIsIiwgIiUyQyIpCiAgICAgICAgICAgIC5yZXBsYWNlKCIvIiwgIiUyRiIpCiAgICAgICAgICAgIC5yZXBsYWNlKCI6IiwgIiUzQSIpCiAgICAgICAgICAgIC5yZXBsYWNlKCI7IiwgIiUzQiIpCiAgICAgICAgICAgIC5yZXBsYWNlKCI8IiwgIiUzQyIpCiAgICAgICAgICAgIC5yZXBsYWNlKCI9IiwgIiUzRCIpCiAgICAgICAgICAgIC5yZXBsYWNlKCI+IiwgIiUzRSIpCiAgICAgICAgICAgIC5yZXBsYWNlKCI/IiwgIiUzRiIpCiAgICAgICAgICAgIC5yZXBsYWNlKCJAIiwgIiU0MCIpCiAgICAgICAgICAgIC5yZXBsYWNlKCJcXCIsICIlNUMiKQogICAgICAgICAgICAucmVwbGFjZSgifCIsICIlN0MiKQogICAgfQoKCiAgICAvKiDpmIXor7vlrprkuYnnmoR1cmwse3VybE9wdGlvbn0gKi8KICAgIGZ1biBnZXRGaWxlTmFtZShhbmFseXplVXJsOiBBbmFseXplVXJsKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIGdldEZpbGVOYW1lKGFuYWx5emVVcmwudXJsLCBhbmFseXplVXJsLmhlYWRlck1hcCkKICAgIH0KCiAgICAvKioKICAgICAqIOagueaNrue9kee7nHVybOiOt+WPluaWh+S7tuS/oeaBryDmlofku7blkI0KICAgICAqLwogICAgQFN1cHByZXNzKCJNZW1iZXJWaXNpYmlsaXR5Q2FuQmVQcml2YXRlIikKICAgIGZ1biBnZXRGaWxlTmFtZShmaWxlVXJsOiBTdHJpbmcsIGhlYWRlck1hcDogTWFwPFN0cmluZywgU3RyaW5nPj8gPSBudWxsKTogU3RyaW5nPyB7CiAgICAgICAgcmV0dXJuIGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCB1cmwgPSBVUkwoZmlsZVVybCkKICAgICAgICAgICAgdmFyIGZpbGVOYW1lOiBTdHJpbmc/ID0gZ2V0RmlsZU5hbWVGcm9tUGF0aCh1cmwpCiAgICAgICAgICAgIGlmIChmaWxlTmFtZSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICBmaWxlTmFtZSA9IGdldEZpbGVOYW1lRnJvbVJlc3BvbnNlSGVhZGVyKHVybCwgaGVhZGVyTWFwKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGZpbGVOYW1lCiAgICAgICAgfS5nZXRPck51bGwoKQogICAgfQoKICAgIEBTdXBwcmVzcygiTWVtYmVyVmlzaWJpbGl0eUNhbkJlUHJpdmF0ZSIpCiAgICBwcml2YXRlIGZ1biBnZXRGaWxlTmFtZUZyb21SZXNwb25zZUhlYWRlcigKICAgICAgICB1cmw6IFVSTCwKICAgICAgICBoZWFkZXJNYXA6IE1hcDxTdHJpbmcsIFN0cmluZz4/ID0gbnVsbAogICAgKTogU3RyaW5nPyB7CiAgICAgICAgLy8gSEVBROaWueW8j+iOt+WPlumTvuaOpeWTjeW6lOWktOS/oeaBrwogICAgICAgIHZhbCBjb25uOiBIdHRwVVJMQ29ubmVjdGlvbiA9IHVybC5vcGVuQ29ubmVjdGlvbigpIGFzIEh0dHBVUkxDb25uZWN0aW9uCiAgICAgICAgY29ubi5yZXF1ZXN0TWV0aG9kID0gIkhFQUQiCiAgICAgICAgLy8g5LiL6L296ZO+5o6l5Y+v6IO96L+Y6ZyA6KaBaGVhZGVy5omN6IO95oiQ5Yqf6K6/6ZeuCiAgICAgICAgaGVhZGVyTWFwPy5mb3JFYWNoIHsgKGtleSwgdmFsdWUpIC0+CiAgICAgICAgICAgIGNvbm4uc2V0UmVxdWVzdFByb3BlcnR5KGtleSwgdmFsdWUpCiAgICAgICAgfQogICAgICAgIC8vIOemgeatoumHjeWumuWQkSDlkKbliJnojrflj5bkuI3liLDlk43lupTlpLTov5Tlm57nmoRMb2NhdGlvbgogICAgICAgIGNvbm4uaW5zdGFuY2VGb2xsb3dSZWRpcmVjdHMgPSBmYWxzZQogICAgICAgIGNvbm4uY29ubmVjdCgpCgogICAgICAgIGlmIChBcHBDb25maWcucmVjb3JkTG9nIHx8IEJ1aWxkQ29uZmlnLkRFQlVHKSB7CiAgICAgICAgICAgIHZhbCBoZWFkZXJzID0gY29ubi5oZWFkZXJGaWVsZHMKICAgICAgICAgICAgdmFsIGhlYWRlcnNTdHJpbmcgPSBidWlsZFN0cmluZyB7CiAgICAgICAgICAgICAgICBoZWFkZXJzLmZvckVhY2ggeyAoa2V5LCB2YWx1ZSkgLT4KICAgICAgICAgICAgICAgICAgIHZhbHVlLmZvckVhY2ggewogICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZChrZXkpCiAgICAgICAgICAgICAgICAgICAgICAgYXBwZW5kKCI6ICIpCiAgICAgICAgICAgICAgICAgICAgICAgYXBwZW5kKGl0KQogICAgICAgICAgICAgICAgICAgICAgIGFwcGVuZCgiXG4iKQogICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgQXBwTG9nLnB1dCgiJHVybCByZXNwb25zZSBoZWFkZXI6XG4kaGVhZGVyc1N0cmluZyIpCiAgICAgICAgfQoKICAgICAgICAvLyB2YWwgZmlsZVNpemUgPSBjb25uLmdldENvbnRlbnRMZW5ndGhMb25nKCkgLyAxMDI0CiAgICAgICAgLyoqIENvbnRlbnQtRGlzcG9zaXRpb24g5a2Y5Zyo5LiJ56eN5oOF5Ya1IOaWh+S7tuWQjeW6lOivpeeUqOW8leWPtyDmnInkupvnlKjnqbrmoLwKICAgICAgICAgKiBmaWxlbmFtZT0iZmlsZW5hbWUiCiAgICAgICAgICogZmlsZW5hbWUqPSJjaGFyc2V0JydmaWxlbmFtZSIKICAgICAgICAgKi8KICAgICAgICB2YWwgcmF3OiBTdHJpbmc/ID0gY29ubi5nZXRIZWFkZXJGaWVsZCgiQ29udGVudC1EaXNwb3NpdGlvbiIpCiAgICAgICAgLy8gTG9jYXRpb27ot7PovazliLDlrp7pmYXpk77mjqUKICAgICAgICB2YWwgcmVkaXJlY3RVcmw6IFN0cmluZz8gPSBjb25uLmdldEhlYWRlckZpZWxkKCJMb2NhdGlvbiIpCgogICAgICAgIHJldHVybiBpZiAocmF3ICE9IG51bGwpIHsKICAgICAgICAgICAgdmFsIGZpbGVOYW1lcyA9IHJhdy5zcGxpdChzZW1pY29sb25SZWdleCkuZmlsdGVyIHsgaXQuY29udGFpbnMoImZpbGVuYW1lIikgfQogICAgICAgICAgICB2YWwgbmFtZXMgPSBoYXNoU2V0T2Y8U3RyaW5nPigpCiAgICAgICAgICAgIGZpbGVOYW1lcy5mb3JFYWNoIHsKICAgICAgICAgICAgICAgIHZhbCBmaWxlTmFtZSA9IGl0LnN1YnN0cmluZ0FmdGVyKCI9IikKICAgICAgICAgICAgICAgICAgICAudHJpbSgpCiAgICAgICAgICAgICAgICAgICAgLnJlcGxhY2UoIl5cIiIudG9SZWdleCgpLCAiIikKICAgICAgICAgICAgICAgICAgICAucmVwbGFjZSgiXCIkIi50b1JlZ2V4KCksICIiKQogICAgICAgICAgICAgICAgaWYgKGl0LmNvbnRhaW5zKCJmaWxlbmFtZSoiKSkgewogICAgICAgICAgICAgICAgICAgIHZhbCBkYXRhID0gZmlsZU5hbWUuc3BsaXQoIicnIikKICAgICAgICAgICAgICAgICAgICBuYW1lcy5hZGQoVVJMRGVjb2Rlci5kZWNvZGUoZGF0YVsxXSwgZGF0YVswXSkpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIG5hbWVzLmFkZChmaWxlTmFtZSkKICAgICAgICAgICAgICAgICAgICAvKiDlpb3lg4/kuI3nlKjov5nmoLcKICAgICAgICAgICAgICAgICAgICBuYW1lcy5hZGQoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBTdHJpbmcoCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBmaWxlTmFtZS50b0J5dGVBcnJheShTdGFuZGFyZENoYXJzZXRzLklTT184ODU5XzEpLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgU3RhbmRhcmRDaGFyc2V0cy5VVEZfOAogICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgICAgICovCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgfQogICAgICAgICAgIG5hbWVzLmZpcnN0T3JOdWxsKCkKICAgICAgICB9IGVsc2UgaWYgKHJlZGlyZWN0VXJsICE9IG51bGwpIHsKICAgICAgICAgICAgdmFsIG5ld1VybD0gVVJMKFVSTERlY29kZXIuZGVjb2RlKHJlZGlyZWN0VXJsLCAiVVRGLTgiKSkKICAgICAgICAgICAgZ2V0RmlsZU5hbWVGcm9tUGF0aChuZXdVcmwpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgQXBwTG9nLnB1dCgiQ2Fubm90IG9idGFpbiBVUkwgZmlsZSBuYW1lLCBlbmFibGUgcmVjb3JkTG9nIGZvciByZXNwb25zZSBoZWFkZXIiKQogICAgICAgICAgICBudWxsCiAgICAgICAgfQogICAgfQogICAgCiAgICBwcml2YXRlIGZ1biBnZXRGaWxlTmFtZUZyb21QYXRoKGZpbGVVcmw6IFVSTCk6IFN0cmluZz8gewogICAgICAgIHZhbCBwYXRoID0gZmlsZVVybC5wYXRoID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIHN1ZmZpeCA9IGdldFN1ZmZpeChwYXRoLCAiIikKICAgICAgICByZXR1cm4gaWYgKAogICAgICAgICAgIHN1ZmZpeCAhPSAiIiAmJiAhdW5FeHBlY3RGaWxlU3VmZml4cy5jb250YWlucyhzdWZmaXgpCiAgICAgICAgKSB7CiAgICAgICAgICAgIHBhdGguc3Vic3RyaW5nQWZ0ZXJMYXN0KCIvIikKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBBcHBMb2cucHV0KCJnZXRGaWxlTmFtZUZyb21QYXRoOiBVbmV4cGVjdGVkIGZpbGUgc3VmZml4OiAkc3VmZml4IikKICAgICAgICAgICAgbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHZhbCBmaWxlU3VmZml4UmVnZXggPSBSZWdleCgiXlthLXpcXGRdKyQiLCBSZWdleE9wdGlvbi5JR05PUkVfQ0FTRSkKCiAgICAvKiDojrflj5blkIjms5XnmoTmlofku7blkI7nvIAgKi8KICAgIGZ1biBnZXRTdWZmaXgoc3RyOiBTdHJpbmcsIGRlZmF1bHQ6IFN0cmluZz8gPSBudWxsKTogU3RyaW5nIHsKICAgICAgICB2YWwgc3VmZml4ID0gQ3VzdG9tVXJsKHN0cikuZ2V0VXJsKCkKICAgICAgICAgICAgLnN1YnN0cmluZ0FmdGVyTGFzdCgiLyIpCiAgICAgICAgICAgIC5zdWJzdHJpbmdCZWZvcmUoIj8iKQogICAgICAgICAgICAuc3Vic3RyaW5nQmVmb3JlKCIjIikKICAgICAgICAgICAgLnN1YnN0cmluZ0FmdGVyTGFzdCgiLiIsICIiKQogICAgICAgIC8v5qOA5p+l5oiq5Y+W55qE5ZCO57yA5a2X56ym5piv5ZCm5ZCI5rOVIFthLXpBLVowLTldCiAgICAgICAgcmV0dXJuIGlmIChzdWZmaXgubGVuZ3RoID4gNSB8fCAhc3VmZml4Lm1hdGNoZXMoZmlsZVN1ZmZpeFJlZ2V4KSkgewogICAgICAgICAgICBpZiAoZGVmYXVsdCA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCJDYW5ub3QgZmluZCBsZWdhbCBzdWZmaXg6XG4gdGFyZ2V0OiAkc3RyXG4gc3VmZml4OiAkc3VmZml4IikKICAgICAgICAgICAgfQogICAgICAgICAgICBkZWZhdWx0ID86ICJleHQiCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgc3VmZml4CiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.utils
+
+import io.legado.app.BuildConfig
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.AppPattern.semicolonRegex
+import io.legado.app.help.config.AppConfig
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import io.legado.app.model.analyzeRule.CustomUrl
+import java.net.HttpURLConnection
+import java.net.URL
+import java.net.URLDecoder
+
+object UrlUtil {
+
+    // 有时候文件名在query里，截取path会截到其他内容
+    // https://www.example.com/download.php?filename=文件.txt
+    // https://www.example.com/txt/文件.txt?token=123456
+    private val unExpectFileSuffixs = arrayOf(
+        "php", "html"
+    )
+
+    fun replaceReservedChar(text: String): String {
+        return text.replace("%", "%25")
+            .replace(" ", "%20")
+            .replace("\"", "%22")
+            .replace("#", "%23")
+            .replace("&", "%26")
+            .replace("(", "%28")
+            .replace(")", "%29")
+            .replace("+", "%2B")
+            .replace(",", "%2C")
+            .replace("/", "%2F")
+            .replace(":", "%3A")
+            .replace(";", "%3B")
+            .replace("<", "%3C")
+            .replace("=", "%3D")
+            .replace(">", "%3E")
+            .replace("?", "%3F")
+            .replace("@", "%40")
+            .replace("\\", "%5C")
+            .replace("|", "%7C")
+    }
+
+
+    /* 阅读定义的url,{urlOption} */
+    fun getFileName(analyzeUrl: AnalyzeUrl): String? {
+        return getFileName(analyzeUrl.url, analyzeUrl.headerMap)
+    }
+
+    /**
+     * 根据网络url获取文件信息 文件名
+     */
+    @Suppress("MemberVisibilityCanBePrivate")
+    fun getFileName(fileUrl: String, headerMap: Map<String, String>? = null): String? {
+        return kotlin.runCatching {
+            val url = URL(fileUrl)
+            var fileName: String? = getFileNameFromPath(url)
+            if (fileName == null) {
+                fileName = getFileNameFromResponseHeader(url, headerMap)
+            }
+            fileName
+        }.getOrNull()
+    }
+
+    @Suppress("MemberVisibilityCanBePrivate")
+    private fun getFileNameFromResponseHeader(
+        url: URL,
+        headerMap: Map<String, String>? = null
+    ): String? {
+        // HEAD方式获取链接响应头信息
+        val conn: HttpURLConnection = url.openConnection() as HttpURLConnection
+        conn.requestMethod = "HEAD"
+        // 下载链接可能还需要header才能成功访问
+        headerMap?.forEach { (key, value) ->
+            conn.setRequestProperty(key, value)
+        }
+        // 禁止重定向 否则获取不到响应头返回的Location
+        conn.instanceFollowRedirects = false
+        conn.connect()
+
+        if (AppConfig.recordLog || BuildConfig.DEBUG) {
+            val headers = conn.headerFields
+            val headersString = buildString {
+                headers.forEach { (key, value) ->
+                   value.forEach {
+                       append(key)
+                       append(": ")
+                       append(it)
+                       append("\n")
+                   }
+               }
+            }
+            AppLog.put("$url response header:\n$headersString")
+        }
+
+        // val fileSize = conn.getContentLengthLong() / 1024
+        /** Content-Disposition 存在三种情况 文件名应该用引号 有些用空格
+         * filename="filename"
+         * filename*="charset''filename"
+         */
+        val raw: String? = conn.getHeaderField("Content-Disposition")
+        // Location跳转到实际链接
+        val redirectUrl: String? = conn.getHeaderField("Location")
+
+        return if (raw != null) {
+            val fileNames = raw.split(semicolonRegex).filter { it.contains("filename") }
+            val names = hashSetOf<String>()
+            fileNames.forEach {
+                val fileName = it.substringAfter("=")
+                    .trim()
+                    .replace("^\"".toRegex(), "")
+                    .replace("\"$".toRegex(), "")
+                if (it.contains("filename*")) {
+                    val data = fileName.split("''")
+                    names.add(URLDecoder.decode(data[1], data[0]))
+                } else {
+                    names.add(fileName)
+                    /* 好像不用这样
+                    names.add(
+                            String(
+                            fileName.toByteArray(StandardCharsets.ISO_8859_1),
+                            StandardCharsets.UTF_8
+                        )
+                    )
+                    */
+                }
+           }
+           names.firstOrNull()
+        } else if (redirectUrl != null) {
+            val newUrl= URL(URLDecoder.decode(redirectUrl, "UTF-8"))
+            getFileNameFromPath(newUrl)
+        } else {
+            AppLog.put("Cannot obtain URL file name, enable recordLog for response header")
+            null
+        }
+    }
+    
+    private fun getFileNameFromPath(fileUrl: URL): String? {
+        val path = fileUrl.path ?: return null
+        val suffix = getSuffix(path, "")
+        return if (
+           suffix != "" && !unExpectFileSuffixs.contains(suffix)
+        ) {
+            path.substringAfterLast("/")
+        } else {
+            AppLog.put("getFileNameFromPath: Unexpected file suffix: $suffix")
+            null
+        }
+    }
+
+    private val fileSuffixRegex = Regex("^[a-z\\d]+$", RegexOption.IGNORE_CASE)
+
+    /* 获取合法的文件后缀 */
+    fun getSuffix(str: String, default: String? = null): String {
+        val suffix = CustomUrl(str).getUrl()
+            .substringAfterLast("/")
+            .substringBefore("?")
+            .substringBefore("#")
+            .substringAfterLast(".", "")
+        //检查截取的后缀字符是否合法 [a-zA-Z0-9]
+        return if (suffix.length > 5 || !suffix.matches(fileSuffixRegex)) {
+            if (default == null) {
+                AppLog.put("Cannot find legal suffix:\n target: $str\n suffix: $suffix")
+            }
+            default ?: "ext"
+        } else {
+            suffix
+        }
+    }
+
+}

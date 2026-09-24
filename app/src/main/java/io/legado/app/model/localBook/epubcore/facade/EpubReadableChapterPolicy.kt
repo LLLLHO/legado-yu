@@ -1,1 +1,52 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5mYWNhZGUKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKCi8qKiBPbmUgZGVmaW5pdGlvbiBvZiBhIGNoYXB0ZXIgdGhhdCBtYXkgYmUgb3BlbmVkIGJ5IHNlcXVlbnRpYWwgRVBVQiBuYXZpZ2F0aW9uLiAqLwppbnRlcm5hbCBvYmplY3QgRXB1YlJlYWRhYmxlQ2hhcHRlclBvbGljeSB7CgogICAgZnVuIGlzUmVhZGFibGUoY2hhcHRlcjogQm9va0NoYXB0ZXI/KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGNoYXB0ZXIgIT0gbnVsbCAmJiAhY2hhcHRlci51cmwuc3RhcnRzV2l0aCgic2tpcDoiKQogICAgfQoKICAgIGZ1biBpc0xvZ2ljYWwoY2hhcHRlcjogQm9va0NoYXB0ZXI/KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIGlzUmVhZGFibGUoY2hhcHRlcikgJiYgIUVwdWJDaGFwdGVyTWV0YWRhdGEuaXNIaWRkZW5Gcm9tVG9jKGNoYXB0ZXIhISkKICAgIH0KCiAgICBmdW4gYWRqYWNlbnQoCiAgICAgICAgY2hhcHRlcnM6IExpc3Q8Qm9va0NoYXB0ZXI+LAogICAgICAgIGN1cnJlbnRJbmRleDogSW50LAogICAgICAgIGRpcmVjdGlvbjogSW50CiAgICApOiBJbnQ/IHsKICAgICAgICB2YWwgcmVhZGFibGUgPSBjaGFwdGVycy5hc1NlcXVlbmNlKCkuZmlsdGVyKDo6aXNSZWFkYWJsZSkKICAgICAgICByZXR1cm4gaWYgKGRpcmVjdGlvbiA8IDApIHsKICAgICAgICAgICAgcmVhZGFibGUuZmlsdGVyIHsgaXQuaW5kZXggPCBjdXJyZW50SW5kZXggfS5tYXhPZk9yTnVsbCB7IGl0LmluZGV4IH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICByZWFkYWJsZS5maWx0ZXIgeyBpdC5pbmRleCA+IGN1cnJlbnRJbmRleCB9Lm1pbk9mT3JOdWxsIHsgaXQuaW5kZXggfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gYWRqYWNlbnRMb2dpY2FsKAogICAgICAgIGNoYXB0ZXJzOiBMaXN0PEJvb2tDaGFwdGVyPiwKICAgICAgICBjdXJyZW50SW5kZXg6IEludCwKICAgICAgICBkaXJlY3Rpb246IEludAogICAgKTogSW50PyB7CiAgICAgICAgdmFsIGxvZ2ljYWwgPSBjaGFwdGVycy5hc1NlcXVlbmNlKCkuZmlsdGVyKDo6aXNMb2dpY2FsKQogICAgICAgIHJldHVybiBpZiAoZGlyZWN0aW9uIDwgMCkgewogICAgICAgICAgICBsb2dpY2FsLmZpbHRlciB7IGl0LmluZGV4IDwgY3VycmVudEluZGV4IH0ubWF4T2ZPck51bGwgeyBpdC5pbmRleCB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbG9naWNhbC5maWx0ZXIgeyBpdC5pbmRleCA+IGN1cnJlbnRJbmRleCB9Lm1pbk9mT3JOdWxsIHsgaXQuaW5kZXggfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVzb2x2ZSgKICAgICAgICBjaGFwdGVyczogTGlzdDxCb29rQ2hhcHRlcj4sCiAgICAgICAgcmVxdWVzdGVkSW5kZXg6IEludCwKICAgICAgICBwcmVmZXJyZWREaXJlY3Rpb246IEludCA9IDEKICAgICk6IEludD8gewogICAgICAgIGlmIChpc1JlYWRhYmxlKGNoYXB0ZXJzLmZpcnN0T3JOdWxsIHsgaXQuaW5kZXggPT0gcmVxdWVzdGVkSW5kZXggfSkpIHJldHVybiByZXF1ZXN0ZWRJbmRleAogICAgICAgIHJldHVybiBhZGphY2VudChjaGFwdGVycywgcmVxdWVzdGVkSW5kZXgsIHByZWZlcnJlZERpcmVjdGlvbikKICAgICAgICAgICAgPzogYWRqYWNlbnQoY2hhcHRlcnMsIHJlcXVlc3RlZEluZGV4LCAtcHJlZmVycmVkRGlyZWN0aW9uKQogICAgfQoKfQo=
+package io.legado.app.model.localBook.epubcore.facade
+
+import io.legado.app.data.entities.BookChapter
+
+/** One definition of a chapter that may be opened by sequential EPUB navigation. */
+internal object EpubReadableChapterPolicy {
+
+    fun isReadable(chapter: BookChapter?): Boolean {
+        return chapter != null && !chapter.url.startsWith("skip:")
+    }
+
+    fun isLogical(chapter: BookChapter?): Boolean {
+        return isReadable(chapter) && !EpubChapterMetadata.isHiddenFromToc(chapter!!)
+    }
+
+    fun adjacent(
+        chapters: List<BookChapter>,
+        currentIndex: Int,
+        direction: Int
+    ): Int? {
+        val readable = chapters.asSequence().filter(::isReadable)
+        return if (direction < 0) {
+            readable.filter { it.index < currentIndex }.maxOfOrNull { it.index }
+        } else {
+            readable.filter { it.index > currentIndex }.minOfOrNull { it.index }
+        }
+    }
+
+    fun adjacentLogical(
+        chapters: List<BookChapter>,
+        currentIndex: Int,
+        direction: Int
+    ): Int? {
+        val logical = chapters.asSequence().filter(::isLogical)
+        return if (direction < 0) {
+            logical.filter { it.index < currentIndex }.maxOfOrNull { it.index }
+        } else {
+            logical.filter { it.index > currentIndex }.minOfOrNull { it.index }
+        }
+    }
+
+    fun resolve(
+        chapters: List<BookChapter>,
+        requestedIndex: Int,
+        preferredDirection: Int = 1
+    ): Int? {
+        if (isReadable(chapters.firstOrNull { it.index == requestedIndex })) return requestedIndex
+        return adjacent(chapters, requestedIndex, preferredDirection)
+            ?: adjacent(chapters, requestedIndex, -preferredDirection)
+    }
+
+}

@@ -1,1 +1,12 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkVudGl0eQppbXBvcnQgYW5kcm9pZHgucm9vbS5JbmRleAppbXBvcnQgYW5kcm9pZHgucm9vbS5QcmltYXJ5S2V5CgpARW50aXR5KHRhYmxlTmFtZSA9ICJjb29raWVzIiwgaW5kaWNlcyA9IFsoSW5kZXgodmFsdWUgPSBbInVybCJdLCB1bmlxdWUgPSB0cnVlKSldKQpkYXRhIGNsYXNzIENvb2tpZSgKICAgIEBQcmltYXJ5S2V5CiAgICB2YXIgdXJsOiBTdHJpbmcgPSAiIiwKICAgIHZhciBjb29raWU6IFN0cmluZyA9ICIiCik=
+package io.legado.app.data.entities
+
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "cookies", indices = [(Index(value = ["url"], unique = true))])
+data class Cookie(
+    @PrimaryKey
+    var url: String = "",
+    var cookie: String = ""
+)

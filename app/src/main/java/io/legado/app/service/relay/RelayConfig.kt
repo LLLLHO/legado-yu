@@ -1,1 +1,62 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnNlcnZpY2UucmVsYXkKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZGVmYXVsdFNoYXJlZFByZWZlcmVuY2VzCmltcG9ydCBva2h0dHAzLkh0dHBVcmwKaW1wb3J0IG9raHR0cDMuSHR0cFVybC5Db21wYW5pb24udG9IdHRwVXJsT3JOdWxsCgppbnRlcm5hbCBkYXRhIGNsYXNzIFJlbGF5Q29uZmlnKAogICAgdmFsIHdvcmtlclVybDogSHR0cFVybCwKICAgIHZhbCBkZXZpY2VOYW1lOiBTdHJpbmcsCiAgICB2YWwgaWRlbnRpdHk6IFJlbGF5SWRlbnRpdHksCiAgICB2YWwgZGV2aWNlSGFuZGxlOiBTdHJpbmc/CikgewogICAgLyoqIE9rSHR0cCBwZXJmb3JtcyBhIHNlY3VyZSBXZWJTb2NrZXQgdXBncmFkZSBmb3IgYW4gSFRUUFMgcmVxdWVzdCBVUkwuICovCiAgICB2YWwgc29ja2V0VXJsOiBIdHRwVXJsCiAgICAgICAgZ2V0KCkgPSB3b3JrZXJVcmwubmV3QnVpbGRlcigpCiAgICAgICAgICAgIC5hZGRQYXRoU2VnbWVudHMoInYxL2RldmljZS9jb25uZWN0IikKICAgICAgICAgICAgLmFkZFF1ZXJ5UGFyYW1ldGVyKCJkZXZpY2VIYW5kbGUiLCByZXF1aXJlRGV2aWNlSGFuZGxlKCkpCiAgICAgICAgICAgIC5idWlsZCgpCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIERFRkFVTFRfV09SS0VSX1VSTCA9ICJodHRwczovLyIKCiAgICAgICAgZnVuIGxvYWQoY29udGV4dDogQ29udGV4dCk6IFJlc3VsdDxSZWxheUNvbmZpZz4gPSBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIGNoZWNrKFJlbGF5U2VjcmV0U3RvcmUuaXNTdXBwb3J0ZWQpIHsKICAgICAgICAgICAgICAgICJBbmRyb2lkIDYuMCBvciBuZXdlciBpcyByZXF1aXJlZCBmb3Igc2VjdXJlIGNyZWRlbnRpYWwgc3RvcmFnZSIKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgcHJlZnMgPSBjb250ZXh0LmRlZmF1bHRTaGFyZWRQcmVmZXJlbmNlcwogICAgICAgICAgICB2YWwgcmF3VXJsID0gcHJlZnMuZ2V0U3RyaW5nKFByZWZlcktleS5wdWJsaWNXZWJSZWxheVdvcmtlclVybCwgIiIpLm9yRW1wdHkoKQogICAgICAgICAgICB2YWwgdXJsID0gbm9ybWFsaXplV29ya2VyVXJsKHJhd1VybCkKICAgICAgICAgICAgdmFsIGRldmljZU5hbWUgPSBwcmVmcy5nZXRTdHJpbmcoUHJlZmVyS2V5LnB1YmxpY1dlYlJlbGF5RGV2aWNlTmFtZSwgbnVsbCkKICAgICAgICAgICAgICAgIC5vckVtcHR5KCkKICAgICAgICAgICAgICAgIC50cmltKCkKICAgICAgICAgICAgICAgIC5pZkJsYW5rIHsgQnVpbGQuTU9ERUw/LnRyaW0oKS5vckVtcHR5KCkuaWZCbGFuayB7ICJBbmRyb2lkIGRldmljZSIgfSB9CiAgICAgICAgICAgICAgICAudGFrZSg2NCkKICAgICAgICAgICAgdmFsIGlkZW50aXR5ID0gUmVsYXlTZWNyZXRTdG9yZShjb250ZXh0KS5sb2FkT3JDcmVhdGUoKQogICAgICAgICAgICB2YWwgcGFpcmVkV29ya2VyVXJsID0gcHJlZnMuZ2V0U3RyaW5nKFByZWZlcktleS5wdWJsaWNXZWJSZWxheVBhaXJlZFdvcmtlclVybCwgbnVsbCkKICAgICAgICAgICAgdmFsIGRldmljZUhhbmRsZSA9IHByZWZzLmdldFN0cmluZyhQcmVmZXJLZXkucHVibGljV2ViUmVsYXlEZXZpY2VIYW5kbGUsIG51bGwpCiAgICAgICAgICAgICAgICA/LnRyaW0oKQogICAgICAgICAgICAgICAgPy50YWtlSWYgeyBpdCA9PSAiJHtpZGVudGl0eS5kZXZpY2VJZH0uJHtpdC5zdWJzdHJpbmdBZnRlcignLicsICIiKX0iIH0KICAgICAgICAgICAgICAgID8udGFrZUlmIHsgaXQubWF0Y2hlcyhSZWdleCgiXltBLVphLXowLTlfLV17MjJ9XFwuW0EtWmEtejAtOV8tXXsyMn0kIikpIH0KICAgICAgICAgICAgICAgID8udGFrZUlmIHsgcGFpcmVkV29ya2VyVXJsID09IHVybC50b1N0cmluZygpLnRyaW1FbmQoJy8nKSB9CiAgICAgICAgICAgIFJlbGF5Q29uZmlnKHVybCwgZGV2aWNlTmFtZSwgaWRlbnRpdHksIGRldmljZUhhbmRsZSkKICAgICAgICB9CgogICAgICAgIGZ1biBub3JtYWxpemVXb3JrZXJVcmwocmF3OiBTdHJpbmcpOiBIdHRwVXJsIHsKICAgICAgICAgICAgdmFsIHRyaW1tZWQgPSByYXcudHJpbSgpLnRyaW1FbmQoJy8nKQogICAgICAgICAgICB2YWwgdXJsID0gdHJpbW1lZC50b0h0dHBVcmxPck51bGwoKSA/OiB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIkludmFsaWQgV29ya2VyIFVSTCIpCiAgICAgICAgICAgIHJlcXVpcmUodXJsLnNjaGVtZSA9PSAiaHR0cHMiKSB7ICJXb3JrZXIgVVJMIG11c3QgdXNlIEhUVFBTIiB9CiAgICAgICAgICAgIHJlcXVpcmUodXJsLnVzZXJuYW1lLmlzRW1wdHkoKSAmJiB1cmwucGFzc3dvcmQuaXNFbXB0eSgpKSB7ICJXb3JrZXIgVVJMIG11c3Qgbm90IGNvbnRhaW4gY3JlZGVudGlhbHMiIH0KICAgICAgICAgICAgcmVxdWlyZSh1cmwucXVlcnkgPT0gbnVsbCAmJiB1cmwuZnJhZ21lbnQgPT0gbnVsbCkgeyAiV29ya2VyIFVSTCBtdXN0IG5vdCBjb250YWluIGEgcXVlcnkgb3IgZnJhZ21lbnQiIH0KICAgICAgICAgICAgcmVxdWlyZSh1cmwuZW5jb2RlZFBhdGggPT0gIi8iKSB7ICJXb3JrZXIgVVJMIG11c3Qgbm90IGNvbnRhaW4gYSBwYXRoIiB9CiAgICAgICAgICAgIHJldHVybiB1cmwKICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlcXVpcmVEZXZpY2VIYW5kbGUoKTogU3RyaW5nID0gcmVxdWlyZU5vdE51bGwoZGV2aWNlSGFuZGxlKSB7CiAgICAgICAgIkRldmljZSBtdXN0IGJlIHBhaXJlZCB3aXRoIHRoaXMgV29ya2VyIGZpcnN0IgogICAgfQp9Cg==
+package io.legado.app.service.relay
+
+import android.content.Context
+import android.os.Build
+import io.legado.app.constant.PreferKey
+import io.legado.app.utils.defaultSharedPreferences
+import okhttp3.HttpUrl
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
+
+internal data class RelayConfig(
+    val workerUrl: HttpUrl,
+    val deviceName: String,
+    val identity: RelayIdentity,
+    val deviceHandle: String?
+) {
+    /** OkHttp performs a secure WebSocket upgrade for an HTTPS request URL. */
+    val socketUrl: HttpUrl
+        get() = workerUrl.newBuilder()
+            .addPathSegments("v1/device/connect")
+            .addQueryParameter("deviceHandle", requireDeviceHandle())
+            .build()
+
+    companion object {
+        const val DEFAULT_WORKER_URL = "https://"
+
+        fun load(context: Context): Result<RelayConfig> = runCatching {
+            check(RelaySecretStore.isSupported) {
+                "Android 6.0 or newer is required for secure credential storage"
+            }
+            val prefs = context.defaultSharedPreferences
+            val rawUrl = prefs.getString(PreferKey.publicWebRelayWorkerUrl, "").orEmpty()
+            val url = normalizeWorkerUrl(rawUrl)
+            val deviceName = prefs.getString(PreferKey.publicWebRelayDeviceName, null)
+                .orEmpty()
+                .trim()
+                .ifBlank { Build.MODEL?.trim().orEmpty().ifBlank { "Android device" } }
+                .take(64)
+            val identity = RelaySecretStore(context).loadOrCreate()
+            val pairedWorkerUrl = prefs.getString(PreferKey.publicWebRelayPairedWorkerUrl, null)
+            val deviceHandle = prefs.getString(PreferKey.publicWebRelayDeviceHandle, null)
+                ?.trim()
+                ?.takeIf { it == "${identity.deviceId}.${it.substringAfter('.', "")}" }
+                ?.takeIf { it.matches(Regex("^[A-Za-z0-9_-]{22}\\.[A-Za-z0-9_-]{22}$")) }
+                ?.takeIf { pairedWorkerUrl == url.toString().trimEnd('/') }
+            RelayConfig(url, deviceName, identity, deviceHandle)
+        }
+
+        fun normalizeWorkerUrl(raw: String): HttpUrl {
+            val trimmed = raw.trim().trimEnd('/')
+            val url = trimmed.toHttpUrlOrNull() ?: throw IllegalArgumentException("Invalid Worker URL")
+            require(url.scheme == "https") { "Worker URL must use HTTPS" }
+            require(url.username.isEmpty() && url.password.isEmpty()) { "Worker URL must not contain credentials" }
+            require(url.query == null && url.fragment == null) { "Worker URL must not contain a query or fragment" }
+            require(url.encodedPath == "/") { "Worker URL must not contain a path" }
+            return url
+        }
+    }
+
+    fun requireDeviceHandle(): String = requireNotNull(deviceHandle) {
+        "Device must be paired with this Worker first"
+    }
+}

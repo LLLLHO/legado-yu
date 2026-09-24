@@ -1,1 +1,72 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rQ2hhcHRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuZmFjYWRlLkVwdWJDaGFwdGVyTWV0YWRhdGEKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEJvb2tJbmZvQ2hhcHRlclByZXZpZXdDYWNoZVRlc3QgewogICAgcHJpdmF0ZSBmdW4gY2hhcHRlcnMoc2l6ZTogSW50KSA9IExpc3Qoc2l6ZSkgewogICAgICAgIEJvb2tDaGFwdGVyKGJvb2tVcmwgPSAiYm9vayIsIGluZGV4ID0gaXQsIHVybCA9ICIkaXQiLCB0aXRsZSA9ICJDaGFwdGVyICRpdCIpCiAgICB9CgogICAgQFRlc3QgZnVuIGBmaWx0ZXJzIHZvbHVtZXMgYW5kIHBoeXNpY2FsIGNvbnRpbnVhdGlvbnMgd2hpbGUga2VlcGluZyBzb3VyY2UgaW5kaWNlc2AoKSB7CiAgICAgICAgdmFsIGNoYXB0ZXJzID0gY2hhcHRlcnMoMzApCiAgICAgICAgY2hhcHRlcnNbMl0uaXNWb2x1bWUgPSB0cnVlCiAgICAgICAgY2hhcHRlcnNbNF0udmFyaWFibGVNYXBbRXB1YkNoYXB0ZXJNZXRhZGF0YS5Ub2NIaWRkZW5LZXldID0gInRydWUiCiAgICAgICAgdmFsIHJlc3VsdCA9IEJvb2tJbmZvQ2hhcHRlclByZXZpZXdDYWNoZSgpLmdldCgiYm9vayIsIGNoYXB0ZXJzLCAxMCkKICAgICAgICBhc3NlcnRFcXVhbHMoMjgsIHJlc3VsdC5jb3VudCkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDAsIDEsIDMsIDUsIDYsIDcsIDgsIDksIDEwLCAxMSwgMTIsIDEzLCAxNCwgMTUsIDE2LCAxNyksIHJlc3VsdC5maXJzdC5tYXAgeyBpdC5pbmRleCB9KQogICAgICAgIGFzc2VydEVxdWFscygoNi4uMTQpLnRvTGlzdCgpLCByZXN1bHQuY3VycmVudC5tYXAgeyBpdC5pbmRleCB9KQogICAgfQoKICAgIEBUZXN0IGZ1biBgdW5yZWxhdGVkIHVwZGF0ZXMgZG8gbm90IHNjYW4gYSBsYXJnZSBkaXJlY3RvcnkgYWdhaW5gKCkgewogICAgICAgIHZhbCBzb3VyY2UgPSBjaGFwdGVycygxMF8wMDApCiAgICAgICAgdmFyIHJlYWRzID0gMAogICAgICAgIHZhbCBjb3VudGVkID0gb2JqZWN0IDogQWJzdHJhY3RMaXN0PEJvb2tDaGFwdGVyPigpIHsKICAgICAgICAgICAgb3ZlcnJpZGUgdmFsIHNpemUgPSBzb3VyY2Uuc2l6ZQogICAgICAgICAgICBvdmVycmlkZSBmdW4gZ2V0KGluZGV4OiBJbnQpOiBCb29rQ2hhcHRlciB7IHJlYWRzKys7IHJldHVybiBzb3VyY2VbaW5kZXhdIH0KICAgICAgICB9CiAgICAgICAgdmFsIGNhY2hlID0gQm9va0luZm9DaGFwdGVyUHJldmlld0NhY2hlKCkKICAgICAgICB2YWwgZmlyc3QgPSBjYWNoZS5nZXQoImJvb2siLCBjb3VudGVkLCA1MDAwKQogICAgICAgIHZhbCBpbml0aWFsUmVhZHMgPSByZWFkcwogICAgICAgIHJlcGVhdCgxMDApIHsgYXNzZXJ0U2FtZShmaXJzdCwgY2FjaGUuZ2V0KCJib29rIiwgY291bnRlZCwgNTAwMCkpIH0KICAgICAgICB2YWwgbW92ZWQgPSBjYWNoZS5nZXQoImJvb2siLCBjb3VudGVkLCA5MDAwKQogICAgICAgIGFzc2VydEVxdWFscyhpbml0aWFsUmVhZHMsIHJlYWRzKQogICAgICAgIGFzc2VydFNhbWUoZmlyc3QuZmlyc3QsIG1vdmVkLmZpcnN0KQogICAgICAgIGFzc2VydEVxdWFscygoODk5Ni4uOTAwNCkudG9MaXN0KCksIG1vdmVkLmN1cnJlbnQubWFwIHsgaXQuaW5kZXggfSkKICAgIH0KCiAgICBAVGVzdCBmdW4gYGNoYXB0ZXIgZW1pc3Npb24gaW52YWxpZGF0ZXMgaW4tcGxhY2UgZWRpdHMgYW5kIGhpZGRlbiBtZXRhZGF0YWAoKSB7CiAgICAgICAgdmFsIHNvdXJjZSA9IGNoYXB0ZXJzKDEwKQogICAgICAgIHZhbCBjYWNoZSA9IEJvb2tJbmZvQ2hhcHRlclByZXZpZXdDYWNoZSgpCiAgICAgICAgY2FjaGUuZ2V0KCJib29rIiwgc291cmNlLCA1KQogICAgICAgIHNvdXJjZVs1XS50aXRsZSA9ICJFZGl0ZWQiCiAgICAgICAgc291cmNlWzRdLnZhcmlhYmxlTWFwW0VwdWJDaGFwdGVyTWV0YWRhdGEuVG9jSGlkZGVuS2V5XSA9ICJ0cnVlIgogICAgICAgIGNhY2hlLmludmFsaWRhdGUoKQogICAgICAgIHZhbCByZXN1bHQgPSBjYWNoZS5nZXQoImJvb2siLCBzb3VyY2UsIDUpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDksIHJlc3VsdC5jb3VudCkKICAgICAgICBhc3NlcnRFcXVhbHMoIkVkaXRlZCIsIHJlc3VsdC5jdXJyZW50LnNpbmdsZSB7IGl0LmluZGV4ID09IDUgfS50aXRsZSkKICAgICAgICBhc3NlcnRGYWxzZShyZXN1bHQuY3VycmVudC5hbnkgeyBpdC5pbmRleCA9PSA0IH0pCiAgICB9CgogICAgQFRlc3QgZnVuIGBzYW1lIGxlbmd0aCByZXBsYWNlbWVudCBhbmQgYW5vdGhlciBib29rIGNhbm5vdCByZXVzZSBvbGQgcHJldmlld3NgKCkgewogICAgICAgIHZhbCBjYWNoZSA9IEJvb2tJbmZvQ2hhcHRlclByZXZpZXdDYWNoZSgpCiAgICAgICAgdmFsIGZpcnN0ID0gY2FjaGUuZ2V0KCJib29rIiwgY2hhcHRlcnMoNSksIDApCiAgICAgICAgdmFsIHJlcGxhY2VtZW50ID0gY2hhcHRlcnMoNSkub25FYWNoIHsgaXQudGl0bGUgPSAiUmVwbGFjZW1lbnQiIH0KICAgICAgICB2YWwgc2Vjb25kID0gY2FjaGUuZ2V0KCJib29rIiwgcmVwbGFjZW1lbnQsIDApCiAgICAgICAgYXNzZXJ0Tm90U2FtZShmaXJzdCwgc2Vjb25kKQogICAgICAgIGFzc2VydFRydWUoc2Vjb25kLmZpcnN0LmFsbCB7IGl0LnRpdGxlID09ICJSZXBsYWNlbWVudCIgfSkKICAgICAgICByZXBsYWNlbWVudFswXS50aXRsZSA9ICJBbm90aGVyIGJvb2siCiAgICAgICAgYXNzZXJ0RXF1YWxzKCJBbm90aGVyIGJvb2siLCBjYWNoZS5nZXQoIm90aGVyIiwgcmVwbGFjZW1lbnQsIDApLmZpcnN0WzBdLnRpdGxlKQogICAgfQoKICAgIEBUZXN0IGZ1biBgZW1wdHkgbWlzc2luZyBmaXJzdCBhbmQgZmluYWwgcG9zaXRpb25zIHN0YXkgd2l0aGluIHRoZSBkaXJlY3RvcnlgKCkgewogICAgICAgIHZhbCBjYWNoZSA9IEJvb2tJbmZvQ2hhcHRlclByZXZpZXdDYWNoZShmaXJzdFBhZ2VTaXplID0gMTIpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIGNhY2hlLmdldCgiYm9vayIsIGVtcHR5TGlzdCgpLCAtMSkuY291bnQpCiAgICAgICAgdmFsIHNvdXJjZSA9IGNoYXB0ZXJzKDMwKQogICAgICAgIGFzc2VydEVxdWFscygoMC4uNCkudG9MaXN0KCksIGNhY2hlLmdldCgiYm9vayIsIHNvdXJjZSwgLTEpLmN1cnJlbnQubWFwIHsgaXQuaW5kZXggfSkKICAgICAgICBhc3NlcnRFcXVhbHMoKDI1Li4yOSkudG9MaXN0KCksIGNhY2hlLmdldCgiYm9vayIsIHNvdXJjZSwgMjkpLmN1cnJlbnQubWFwIHsgaXQuaW5kZXggfSkKICAgICAgICBhc3NlcnRFcXVhbHMoMTIsIGNhY2hlLmdldCgiYm9vayIsIHNvdXJjZSwgMjkpLmZpcnN0LnNpemUpCiAgICB9Cn0K
+package io.legado.app.ui.book.info
+
+import io.legado.app.data.entities.BookChapter
+import io.legado.app.model.localBook.epubcore.facade.EpubChapterMetadata
+import org.junit.Assert.*
+import org.junit.Test
+
+class BookInfoChapterPreviewCacheTest {
+    private fun chapters(size: Int) = List(size) {
+        BookChapter(bookUrl = "book", index = it, url = "$it", title = "Chapter $it")
+    }
+
+    @Test fun `filters volumes and physical continuations while keeping source indices`() {
+        val chapters = chapters(30)
+        chapters[2].isVolume = true
+        chapters[4].variableMap[EpubChapterMetadata.TocHiddenKey] = "true"
+        val result = BookInfoChapterPreviewCache().get("book", chapters, 10)
+        assertEquals(28, result.count)
+        assertEquals(listOf(0, 1, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17), result.first.map { it.index })
+        assertEquals((6..14).toList(), result.current.map { it.index })
+    }
+
+    @Test fun `unrelated updates do not scan a large directory again`() {
+        val source = chapters(10_000)
+        var reads = 0
+        val counted = object : AbstractList<BookChapter>() {
+            override val size = source.size
+            override fun get(index: Int): BookChapter { reads++; return source[index] }
+        }
+        val cache = BookInfoChapterPreviewCache()
+        val first = cache.get("book", counted, 5000)
+        val initialReads = reads
+        repeat(100) { assertSame(first, cache.get("book", counted, 5000)) }
+        val moved = cache.get("book", counted, 9000)
+        assertEquals(initialReads, reads)
+        assertSame(first.first, moved.first)
+        assertEquals((8996..9004).toList(), moved.current.map { it.index })
+    }
+
+    @Test fun `chapter emission invalidates in-place edits and hidden metadata`() {
+        val source = chapters(10)
+        val cache = BookInfoChapterPreviewCache()
+        cache.get("book", source, 5)
+        source[5].title = "Edited"
+        source[4].variableMap[EpubChapterMetadata.TocHiddenKey] = "true"
+        cache.invalidate()
+        val result = cache.get("book", source, 5)
+        assertEquals(9, result.count)
+        assertEquals("Edited", result.current.single { it.index == 5 }.title)
+        assertFalse(result.current.any { it.index == 4 })
+    }
+
+    @Test fun `same length replacement and another book cannot reuse old previews`() {
+        val cache = BookInfoChapterPreviewCache()
+        val first = cache.get("book", chapters(5), 0)
+        val replacement = chapters(5).onEach { it.title = "Replacement" }
+        val second = cache.get("book", replacement, 0)
+        assertNotSame(first, second)
+        assertTrue(second.first.all { it.title == "Replacement" })
+        replacement[0].title = "Another book"
+        assertEquals("Another book", cache.get("other", replacement, 0).first[0].title)
+    }
+
+    @Test fun `empty missing first and final positions stay within the directory`() {
+        val cache = BookInfoChapterPreviewCache(firstPageSize = 12)
+        assertEquals(0, cache.get("book", emptyList(), -1).count)
+        val source = chapters(30)
+        assertEquals((0..4).toList(), cache.get("book", source, -1).current.map { it.index })
+        assertEquals((25..29).toList(), cache.get("book", source, 29).current.map { it.index })
+        assertEquals(12, cache.get("book", source, 29).first.size)
+    }
+}

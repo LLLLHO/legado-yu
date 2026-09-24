@@ -1,1 +1,351 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGFsb3VkLnJvbGUKCmRhdGEgY2xhc3MgUmVhZEFsb3VkUm9sZVJhbmdlKAogICAgdmFsIHBhcmFncmFwaEluZGV4OiBJbnQsCiAgICB2YWwgc3RhcnQ6IEludCwKICAgIHZhbCBlbmQ6IEludAopCgpkYXRhIGNsYXNzIFJlYWRBbG91ZFJvbGVVbml0KAogICAgdmFsIGlkOiBTdHJpbmcsCiAgICB2YWwga2luZDogU3RyaW5nLAogICAgdmFsIHJvbGVUeXBlOiBTdHJpbmcsCiAgICB2YWwgY2hhcmFjdGVyTmFtZTogU3RyaW5nLAogICAgdmFsIGNoYXJhY3RlcklkOiBMb25nID0gMEwsCiAgICB2YWwgcmFuZ2VzOiBMaXN0PFJlYWRBbG91ZFJvbGVSYW5nZT4sCiAgICB2YWwgdGV4dDogU3RyaW5nLAogICAgdmFsIHNwZWFrZXJIaW50OiBTdHJpbmcgPSAiIiwKICAgIHZhbCBlbW90aW9uTmFtZTogU3RyaW5nID0gIiIsCiAgICB2YWwgZW1vdGlvblRhZzogU3RyaW5nID0gIiIsCiAgICB2YWwgY29uZmlkZW5jZTogRG91YmxlID0gMC4wLAogICAgdmFsIG5lZWRzQWk6IEJvb2xlYW4gPSBmYWxzZSwKICAgIHZhbCByZWFzb246IFN0cmluZyA9ICIiLAogICAgdmFsIGN1ZUJlZm9yZTogU3RyaW5nID0gIiIsCiAgICB2YWwgY3VlQWZ0ZXI6IFN0cmluZyA9ICIiCikgewogICAgdmFsIGZpcnN0UGFyYWdyYXBoSW5kZXg6IEludAogICAgICAgIGdldCgpID0gcmFuZ2VzLmZpcnN0T3JOdWxsKCk/LnBhcmFncmFwaEluZGV4ID86IC0xCgogICAgdmFsIGZpcnN0U3RhcnQ6IEludAogICAgICAgIGdldCgpID0gcmFuZ2VzLmZpcnN0T3JOdWxsKCk/LnN0YXJ0ID86IDAKCiAgICBmdW4gdG91Y2hlcyhwYXJhZ3JhcGhJbmRpY2VzOiBTZXQ8SW50Pik6IEJvb2xlYW4gewogICAgICAgIHJldHVybiByYW5nZXMuYW55IHsgaXQucGFyYWdyYXBoSW5kZXggaW4gcGFyYWdyYXBoSW5kaWNlcyB9CiAgICB9Cn0KCmRhdGEgY2xhc3MgUmVhZEFsb3VkUm9sZVByZXByb2Nlc3NSZXN1bHQoCiAgICB2YWwgdmVyc2lvbjogU3RyaW5nLAogICAgdmFsIHVuaXRzOiBMaXN0PFJlYWRBbG91ZFJvbGVVbml0PgopCgpvYmplY3QgUmVhZEFsb3VkUm9sZVByZXByb2Nlc3NvciB7CgogICAgY29uc3QgdmFsIFZFUlNJT04gPSAiYnVpbHRpbi1kaWFsb2d1ZS1jbHVzdGVyLXY0IgoKICAgIHByaXZhdGUgdmFsIGRlZmF1bHRRdW90ZVBhaXJzID0gbWFwT2YoCiAgICAgICAgJ+KAnCcgdG8gJ+KAnScsCiAgICAgICAgJ+KAmCcgdG8gJ+KAmScsCiAgICAgICAgJyInIHRvICciJywKICAgICAgICAnXCcnIHRvICdcJycsCiAgICAgICAgJ+OAjCcgdG8gJ+OAjScsCiAgICAgICAgJ+OAjicgdG8gJ+OAjycKICAgICkKICAgIHByaXZhdGUgdmFsIGRlZmF1bHRTZW50ZW5jZVB1bmN0dWF0aW9uID0gc2V0T2YoJ+OAgicsICfvvIEnLCAn77yfJywgJ+KApicsICchJywgJz8nKQogICAgcHJpdmF0ZSB2YWwgZGVmYXVsdFRob3VnaHRDdWVQYXR0ZXJucyA9IGxpc3RPZigi5b+D6YGTIiwgIuaal+mBkyIsICLmg7PpgZMiLCAi5b+D5oOzIikKCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgUnVsZUNvbmZpZygKICAgICAgICB2YWwgcXVvdGVQYWlyczogTWFwPENoYXIsIENoYXI+ID0gZGVmYXVsdFF1b3RlUGFpcnMsCiAgICAgICAgdmFsIHNlbnRlbmNlUHVuY3R1YXRpb246IFNldDxDaGFyPiA9IGRlZmF1bHRTZW50ZW5jZVB1bmN0dWF0aW9uLAogICAgICAgIHZhbCB0aG91Z2h0Q3VlUGF0dGVybnM6IExpc3Q8U3RyaW5nPiA9IGRlZmF1bHRUaG91Z2h0Q3VlUGF0dGVybnMsCiAgICAgICAgdmFsIGRpYWxvZ3VlTWluTGVuZ3RoOiBJbnQgPSA2LAogICAgICAgIHZhbCBlbXBoYXNpc01heExlbmd0aDogSW50ID0gOCwKICAgICAgICB2YWwgY29sb25DdWVNYXhMZW5ndGg6IEludCA9IDI0LAogICAgICAgIHZhbCBtZXJnZUNyb3NzUGFyYWdyYXBoUXVvdGU6IEJvb2xlYW4gPSB0cnVlCiAgICApIHsKICAgICAgICB2YWwgdGhvdWdodEN1ZVJlZ2V4OiBSZWdleCBieSBsYXp5IHsKICAgICAgICAgICAgdmFsIHBhdHRlcm4gPSB0aG91Z2h0Q3VlUGF0dGVybnMKICAgICAgICAgICAgICAgIC5maWx0ZXIgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICAgICAgLmpvaW5Ub1N0cmluZygifCIpIHsgUmVnZXguZXNjYXBlKGl0KSB9CiAgICAgICAgICAgICAgICAuaWZCbGFuayB7ICLlv4PpgZN85pqX6YGTfOaDs+mBk3zlv4Pmg7MiIH0KICAgICAgICAgICAgUmVnZXgoIig/OiRwYXR0ZXJuKVxccypb77yMLOOAge+8mjpdP1xccyokIikKICAgICAgICB9CiAgICB9CgogICAgZnVuIHByb2Nlc3MoCiAgICAgICAgcGFyYWdyYXBoczogTGlzdDxTdHJpbmc+LAogICAgICAgIHBhcmFncmFwaE9mZnNldDogSW50ID0gMAogICAgKTogUmVhZEFsb3VkUm9sZVByZXByb2Nlc3NSZXN1bHQgewogICAgICAgIHZhbCBjb25maWcgPSBsb2FkUnVsZUNvbmZpZygpCiAgICAgICAgaWYgKHBhcmFncmFwaHMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgIHJldHVybiBSZWFkQWxvdWRSb2xlUHJlcHJvY2Vzc1Jlc3VsdChWRVJTSU9OLCBlbXB0eUxpc3QoKSkKICAgICAgICB9CiAgICAgICAgdmFsIHVuaXRzID0gbXV0YWJsZUxpc3RPZjxSZWFkQWxvdWRSb2xlVW5pdD4oKQogICAgICAgIHZhciBvcGVuUXVvdGU6IE9wZW5RdW90ZT8gPSBudWxsCiAgICAgICAgcGFyYWdyYXBocy5mb3JFYWNoSW5kZXhlZCB7IGxvY2FsSW5kZXgsIHRleHQgLT4KICAgICAgICAgICAgdmFsIHBhcmFncmFwaEluZGV4ID0gcGFyYWdyYXBoT2Zmc2V0ICsgbG9jYWxJbmRleAogICAgICAgICAgICB2YXIgY3Vyc29yID0gMAogICAgICAgICAgICB2YXIgaW5kZXggPSAwCgogICAgICAgICAgICBvcGVuUXVvdGU/LmxldCB7IG9wZW4gLT4KICAgICAgICAgICAgICAgIHZhbCBjbG9zZUluZGV4ID0gdGV4dC5pbmRleE9mKG9wZW4uY2xvc2VDaGFyKQogICAgICAgICAgICAgICAgaWYgKGNsb3NlSW5kZXggPj0gMCkgewogICAgICAgICAgICAgICAgICAgIHZhbCByYW5nZXMgPSBvcGVuLnJhbmdlcyArIFJlYWRBbG91ZFJvbGVSYW5nZShwYXJhZ3JhcGhJbmRleCwgMCwgY2xvc2VJbmRleCArIDEpCiAgICAgICAgICAgICAgICAgICAgdW5pdHMgKz0gcXVvdGVVbml0KHBhcmFncmFwaHMsIHBhcmFncmFwaE9mZnNldCwgcmFuZ2VzLCBvcGVuLm9wZW5DaGFyLCBvcGVuLmNsb3NlQ2hhciwgY29uZmlnKQogICAgICAgICAgICAgICAgICAgIGN1cnNvciA9IGNsb3NlSW5kZXggKyAxCiAgICAgICAgICAgICAgICAgICAgaW5kZXggPSBjdXJzb3IKICAgICAgICAgICAgICAgICAgICBvcGVuUXVvdGUgPSBudWxsCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIG9wZW4ucmFuZ2VzICs9IFJlYWRBbG91ZFJvbGVSYW5nZShwYXJhZ3JhcGhJbmRleCwgMCwgdGV4dC5sZW5ndGgpCiAgICAgICAgICAgICAgICAgICAgY3Vyc29yID0gdGV4dC5sZW5ndGgKICAgICAgICAgICAgICAgICAgICBpbmRleCA9IHRleHQubGVuZ3RoCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHdoaWxlIChpbmRleCA8IHRleHQubGVuZ3RoKSB7CiAgICAgICAgICAgICAgICB2YWwgY2xvc2VDaGFyID0gY29uZmlnLnF1b3RlUGFpcnNbdGV4dFtpbmRleF1dCiAgICAgICAgICAgICAgICBpZiAoY2xvc2VDaGFyID09IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICBpbmRleCsrCiAgICAgICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhbCBlbmRRdW90ZSA9IGZpbmRDbG9zaW5nUXVvdGUodGV4dCwgaW5kZXggKyAxLCBjbG9zZUNoYXIpCiAgICAgICAgICAgICAgICBpZiAoZW5kUXVvdGUgPj0gMCkgewogICAgICAgICAgICAgICAgICAgIGFkZFBsYWluVW5pdHModW5pdHMsIHBhcmFncmFwaEluZGV4LCB0ZXh0LCBjdXJzb3IsIGluZGV4LCBjb25maWcpCiAgICAgICAgICAgICAgICAgICAgdmFsIHJhbmdlID0gUmVhZEFsb3VkUm9sZVJhbmdlKHBhcmFncmFwaEluZGV4LCBpbmRleCwgZW5kUXVvdGUgKyAxKQogICAgICAgICAgICAgICAgICAgIHVuaXRzICs9IHF1b3RlVW5pdChwYXJhZ3JhcGhzLCBwYXJhZ3JhcGhPZmZzZXQsIGxpc3RPZihyYW5nZSksIHRleHRbaW5kZXhdLCBjbG9zZUNoYXIsIGNvbmZpZykKICAgICAgICAgICAgICAgICAgICBjdXJzb3IgPSBlbmRRdW90ZSArIDEKICAgICAgICAgICAgICAgICAgICBpbmRleCA9IGN1cnNvcgogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBhZGRQbGFpblVuaXRzKHVuaXRzLCBwYXJhZ3JhcGhJbmRleCwgdGV4dCwgY3Vyc29yLCBpbmRleCwgY29uZmlnKQogICAgICAgICAgICAgICAgICAgIG9wZW5RdW90ZSA9IE9wZW5RdW90ZSgKICAgICAgICAgICAgICAgICAgICAgICAgb3BlbkNoYXIgPSB0ZXh0W2luZGV4XSwKICAgICAgICAgICAgICAgICAgICAgICAgY2xvc2VDaGFyID0gY2xvc2VDaGFyLAogICAgICAgICAgICAgICAgICAgICAgICByYW5nZXMgPSBtdXRhYmxlTGlzdE9mKFJlYWRBbG91ZFJvbGVSYW5nZShwYXJhZ3JhcGhJbmRleCwgaW5kZXgsIHRleHQubGVuZ3RoKSkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgY3Vyc29yID0gdGV4dC5sZW5ndGgKICAgICAgICAgICAgICAgICAgICBpbmRleCA9IHRleHQubGVuZ3RoCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYWRkUGxhaW5Vbml0cyh1bml0cywgcGFyYWdyYXBoSW5kZXgsIHRleHQsIGN1cnNvciwgdGV4dC5sZW5ndGgsIGNvbmZpZykKICAgICAgICB9CgogICAgICAgIG9wZW5RdW90ZT8ubGV0IHsgb3BlbiAtPgogICAgICAgICAgICBpZiAob3Blbi5yYW5nZXMuaXNOb3RFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICB1bml0cyArPSBxdW90ZVVuaXQocGFyYWdyYXBocywgcGFyYWdyYXBoT2Zmc2V0LCBvcGVuLnJhbmdlcywgb3Blbi5vcGVuQ2hhciwgb3Blbi5jbG9zZUNoYXIsIGNvbmZpZykKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcmV0dXJuIFJlYWRBbG91ZFJvbGVQcmVwcm9jZXNzUmVzdWx0KAogICAgICAgICAgICB2ZXJzaW9uID0gVkVSU0lPTiwKICAgICAgICAgICAgdW5pdHMgPSB1bml0cwogICAgICAgICAgICAgICAgLmZpbHRlciB7IGl0LnJhbmdlcy5pc05vdEVtcHR5KCkgJiYgaXQudGV4dC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICAgICAgLnNvcnRlZFdpdGgoY29tcGFyZUJ5PFJlYWRBbG91ZFJvbGVVbml0PiB7IGl0LmZpcnN0UGFyYWdyYXBoSW5kZXggfS50aGVuQnkgeyBpdC5maXJzdFN0YXJ0IH0pCiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGFkZFBsYWluVW5pdHMoCiAgICAgICAgdW5pdHM6IE11dGFibGVMaXN0PFJlYWRBbG91ZFJvbGVVbml0PiwKICAgICAgICBwYXJhZ3JhcGhJbmRleDogSW50LAogICAgICAgIHRleHQ6IFN0cmluZywKICAgICAgICBzdGFydDogSW50LAogICAgICAgIGVuZDogSW50LAogICAgICAgIGNvbmZpZzogUnVsZUNvbmZpZwogICAgKSB7CiAgICAgICAgaWYgKHN0YXJ0ID49IGVuZCkgcmV0dXJuCiAgICAgICAgdmFsIHJhdyA9IHRleHQuc3Vic3RyaW5nKHN0YXJ0LCBlbmQpCiAgICAgICAgaWYgKHJhdy5pc0JsYW5rKCkpIHJldHVybgogICAgICAgIHZhbCBjb2xvbkluZGV4ID0gcmF3LmluZGV4T2ZGaXJzdCB7IGl0ID09ICfvvJonIHx8IGl0ID09ICc6JyB9CiAgICAgICAgaWYgKGNvbG9uSW5kZXggaW4gMS4uY29uZmlnLmNvbG9uQ3VlTWF4TGVuZ3RoKSB7CiAgICAgICAgICAgIHZhbCBwcmVmaXggPSByYXcuc3Vic3RyaW5nKDAsIGNvbG9uSW5kZXgpLnRyaW0oKQogICAgICAgICAgICB2YWwgc3BlZWNoU3RhcnQgPSBzdGFydCArIGNvbG9uSW5kZXggKyAxCiAgICAgICAgICAgIGlmIChzcGVlY2hTdGFydCA8IGVuZCAmJiBwcmVmaXguaXNOb3RCbGFuaygpICYmIGlzU2ltcGxlQ3VlUHJlZml4KHByZWZpeCkpIHsKICAgICAgICAgICAgICAgIHVuaXRzICs9IHVuaXQoCiAgICAgICAgICAgICAgICAgICAga2luZCA9ICJkaWFsb2d1ZSIsCiAgICAgICAgICAgICAgICAgICAgcm9sZVR5cGUgPSAiY2hhcmFjdGVyIiwKICAgICAgICAgICAgICAgICAgICBjaGFyYWN0ZXJOYW1lID0gIiIsCiAgICAgICAgICAgICAgICAgICAgcmFuZ2VzID0gbGlzdE9mKFJlYWRBbG91ZFJvbGVSYW5nZShwYXJhZ3JhcGhJbmRleCwgc3RhcnQsIGVuZCkpLAogICAgICAgICAgICAgICAgICAgIHRleHQgPSByYXcsCiAgICAgICAgICAgICAgICAgICAgY29uZmlkZW5jZSA9IDAuNDYsCiAgICAgICAgICAgICAgICAgICAgbmVlZHNBaSA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgcmVhc29uID0gImNvbG9uX2RpYWxvZ3VlIgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdW5pdHMgKz0gdW5pdCgKICAgICAgICAgICAga2luZCA9ICJuYXJyYXRvciIsCiAgICAgICAgICAgIHJvbGVUeXBlID0gIm5hcnJhdG9yIiwKICAgICAgICAgICAgY2hhcmFjdGVyTmFtZSA9ICLml4Hnmb0iLAogICAgICAgICAgICByYW5nZXMgPSBsaXN0T2YoUmVhZEFsb3VkUm9sZVJhbmdlKHBhcmFncmFwaEluZGV4LCBzdGFydCwgZW5kKSksCiAgICAgICAgICAgIHRleHQgPSByYXcsCiAgICAgICAgICAgIGNvbmZpZGVuY2UgPSAwLjgyLAogICAgICAgICAgICByZWFzb24gPSAicGxhaW5fdGV4dCIKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcXVvdGVVbml0KAogICAgICAgIHBhcmFncmFwaHM6IExpc3Q8U3RyaW5nPiwKICAgICAgICBwYXJhZ3JhcGhPZmZzZXQ6IEludCwKICAgICAgICByYW5nZXM6IExpc3Q8UmVhZEFsb3VkUm9sZVJhbmdlPiwKICAgICAgICBvcGVuQ2hhcjogQ2hhciwKICAgICAgICBjbG9zZUNoYXI6IENoYXIsCiAgICAgICAgY29uZmlnOiBSdWxlQ29uZmlnCiAgICApOiBSZWFkQWxvdWRSb2xlVW5pdCB7CiAgICAgICAgdmFsIHRleHQgPSByYW5nZXMuam9pblRvU3RyaW5nKCJcbiIpIHsgcmFuZ2UgLT4KICAgICAgICAgICAgdmFsIHBhcmFncmFwaCA9IHBhcmFncmFwaHMuZ2V0T3JOdWxsKHJhbmdlLnBhcmFncmFwaEluZGV4IC0gcGFyYWdyYXBoT2Zmc2V0KS5vckVtcHR5KCkKICAgICAgICAgICAgcGFyYWdyYXBoLnN1YnN0cmluZyhyYW5nZS5zdGFydC5jb2VyY2VJbigwLCBwYXJhZ3JhcGgubGVuZ3RoKSwgcmFuZ2UuZW5kLmNvZXJjZUluKDAsIHBhcmFncmFwaC5sZW5ndGgpKQogICAgICAgIH0KICAgICAgICB2YWwgcHJlZml4ID0gY29udGV4dEJlZm9yZShwYXJhZ3JhcGhzLCBwYXJhZ3JhcGhPZmZzZXQsIHJhbmdlcy5maXJzdCgpKQogICAgICAgIHZhbCBzdWZmaXggPSBjb250ZXh0QWZ0ZXIocGFyYWdyYXBocywgcGFyYWdyYXBoT2Zmc2V0LCByYW5nZXMubGFzdCgpKQogICAgICAgIHZhbCBpbm5lciA9IHRleHQKICAgICAgICAgICAgLnRyaW0oKQogICAgICAgICAgICAudHJpbShvcGVuQ2hhciwgY2xvc2VDaGFyLCAn4oCcJywgJ+KAnScsICfigJgnLCAn4oCZJywgJyInLCAnXCcnLCAn44CMJywgJ+OAjScsICfjgI4nLCAn44CPJykKICAgICAgICAgICAgLnRyaW0oKQogICAgICAgIHZhbCBpc0Nyb3NzUGFyYWdyYXBoID0gcmFuZ2VzLm1hcCB7IGl0LnBhcmFncmFwaEluZGV4IH0uZGlzdGluY3QoKS5zaXplID4gMQogICAgICAgIHZhbCBsb29rc0xpa2VEaWFsb2d1ZSA9IChpc0Nyb3NzUGFyYWdyYXBoICYmIGNvbmZpZy5tZXJnZUNyb3NzUGFyYWdyYXBoUXVvdGUpIHx8CiAgICAgICAgICAgIGlubmVyLmxlbmd0aCA+PSBjb25maWcuZGlhbG9ndWVNaW5MZW5ndGggfHwKICAgICAgICAgICAgaW5uZXIuYW55IHsgaXQgaW4gY29uZmlnLnNlbnRlbmNlUHVuY3R1YXRpb24gfQogICAgICAgIHZhbCB0aG91Z2h0ID0gY29uZmlnLnRob3VnaHRDdWVSZWdleC5jb250YWluc01hdGNoSW4ocHJlZml4LnRha2VMYXN0KDQwKSkgfHwKICAgICAgICAgICAgc3VmZml4LnRha2UoNDApLmNvbnRhaW5zKCLlv4Pmg7MiKSB8fAogICAgICAgICAgICBzdWZmaXgudGFrZSg0MCkuY29udGFpbnMoIuW/g+mBkyIpIHx8CiAgICAgICAgICAgIHN1ZmZpeC50YWtlKDQwKS5jb250YWlucygi5pqX6YGTIikKCiAgICAgICAgaWYgKCFsb29rc0xpa2VEaWFsb2d1ZSkgewogICAgICAgICAgICB2YWwga2luZCA9IGlmIChpbm5lci5sZW5ndGggPD0gY29uZmlnLmVtcGhhc2lzTWF4TGVuZ3RoKSAiZW1waGFzaXMiIGVsc2UgImNpdGF0aW9uIgogICAgICAgICAgICByZXR1cm4gdW5pdCgKICAgICAgICAgICAgICAgIGtpbmQgPSBraW5kLAogICAgICAgICAgICAgICAgcm9sZVR5cGUgPSAibmFycmF0b3IiLAogICAgICAgICAgICAgICAgY2hhcmFjdGVyTmFtZSA9ICLml4Hnmb0iLAogICAgICAgICAgICAgICAgcmFuZ2VzID0gcmFuZ2VzLAogICAgICAgICAgICAgICAgdGV4dCA9IHRleHQsCiAgICAgICAgICAgICAgICBjb25maWRlbmNlID0gMC43MiwKICAgICAgICAgICAgICAgIG5lZWRzQWkgPSBmYWxzZSwKICAgICAgICAgICAgICAgIHJlYXNvbiA9ICJxdW90ZWRfJGtpbmQiLAogICAgICAgICAgICAgICAgY3VlQmVmb3JlID0gcHJlZml4LAogICAgICAgICAgICAgICAgY3VlQWZ0ZXIgPSBzdWZmaXgKICAgICAgICAgICAgKQogICAgICAgIH0KCiAgICAgICAgdmFsIHJvbGVUeXBlID0gaWYgKHRob3VnaHQpICJ0aG91Z2h0IiBlbHNlICJjaGFyYWN0ZXIiCiAgICAgICAgcmV0dXJuIHVuaXQoCiAgICAgICAgICAgIGtpbmQgPSBpZiAodGhvdWdodCkgInRob3VnaHQiIGVsc2UgImRpYWxvZ3VlIiwKICAgICAgICAgICAgcm9sZVR5cGUgPSByb2xlVHlwZSwKICAgICAgICAgICAgY2hhcmFjdGVyTmFtZSA9ICIiLAogICAgICAgICAgICByYW5nZXMgPSByYW5nZXMsCiAgICAgICAgICAgIHRleHQgPSB0ZXh0LAogICAgICAgICAgICBjb25maWRlbmNlID0gMC40NiwKICAgICAgICAgICAgbmVlZHNBaSA9IHRydWUsCiAgICAgICAgICAgIHJlYXNvbiA9ICJxdW90ZWRfZGlhbG9ndWUiLAogICAgICAgICAgICBjdWVCZWZvcmUgPSBwcmVmaXgsCiAgICAgICAgICAgIGN1ZUFmdGVyID0gc3VmZml4CiAgICAgICAgKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxvYWRSdWxlQ29uZmlnKCk6IFJ1bGVDb25maWcgewogICAgICAgIHJldHVybiBydW5DYXRjaGluZyB7CiAgICAgICAgICAgIHZhbCBjb25maWcgPSBSZWFkQWxvdWRQcmVwcm9jZXNzUnVsZUNvbmZpZy5jdXJyZW50KCkKICAgICAgICAgICAgUnVsZUNvbmZpZygKICAgICAgICAgICAgICAgIHF1b3RlUGFpcnMgPSBjb25maWcucXVvdGVQYWlycwogICAgICAgICAgICAgICAgICAgIC5tYXBOb3ROdWxsIHsgcGFpciAtPgogICAgICAgICAgICAgICAgICAgICAgICB2YWwgb3BlbiA9IHBhaXIub3Blbi5maXJzdE9yTnVsbCgpID86IHJldHVybkBtYXBOb3ROdWxsIG51bGwKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGNsb3NlID0gcGFpci5jbG9zZS5maXJzdE9yTnVsbCgpID86IHJldHVybkBtYXBOb3ROdWxsIG51bGwKICAgICAgICAgICAgICAgICAgICAgICAgb3BlbiB0byBjbG9zZQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAudG9NYXAoKQogICAgICAgICAgICAgICAgICAgIC5pZkVtcHR5IHsgZGVmYXVsdFF1b3RlUGFpcnMgfSwKICAgICAgICAgICAgICAgIHNlbnRlbmNlUHVuY3R1YXRpb24gPSBjb25maWcuc2VudGVuY2VQdW5jdHVhdGlvbgogICAgICAgICAgICAgICAgICAgIC50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfQogICAgICAgICAgICAgICAgICAgID8udG9TZXQoKQogICAgICAgICAgICAgICAgICAgID86IGRlZmF1bHRTZW50ZW5jZVB1bmN0dWF0aW9uLAogICAgICAgICAgICAgICAgdGhvdWdodEN1ZVBhdHRlcm5zID0gY29uZmlnLnRob3VnaHRDdWVQYXR0ZXJucy5pZkVtcHR5IHsgZGVmYXVsdFRob3VnaHRDdWVQYXR0ZXJucyB9LAogICAgICAgICAgICAgICAgZGlhbG9ndWVNaW5MZW5ndGggPSBjb25maWcuZGlhbG9ndWVNaW5MZW5ndGgsCiAgICAgICAgICAgICAgICBlbXBoYXNpc01heExlbmd0aCA9IGNvbmZpZy5lbXBoYXNpc01heExlbmd0aCwKICAgICAgICAgICAgICAgIGNvbG9uQ3VlTWF4TGVuZ3RoID0gY29uZmlnLmNvbG9uQ3VlTWF4TGVuZ3RoLAogICAgICAgICAgICAgICAgbWVyZ2VDcm9zc1BhcmFncmFwaFF1b3RlID0gY29uZmlnLm1lcmdlQ3Jvc3NQYXJhZ3JhcGhRdW90ZQogICAgICAgICAgICApCiAgICAgICAgfS5nZXRPckVsc2UgewogICAgICAgICAgICBSdWxlQ29uZmlnKCkKICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdW5pdCgKICAgICAgICBraW5kOiBTdHJpbmcsCiAgICAgICAgcm9sZVR5cGU6IFN0cmluZywKICAgICAgICBjaGFyYWN0ZXJOYW1lOiBTdHJpbmcsCiAgICAgICAgY2hhcmFjdGVySWQ6IExvbmcgPSAwTCwKICAgICAgICByYW5nZXM6IExpc3Q8UmVhZEFsb3VkUm9sZVJhbmdlPiwKICAgICAgICB0ZXh0OiBTdHJpbmcsCiAgICAgICAgc3BlYWtlckhpbnQ6IFN0cmluZyA9ICIiLAogICAgICAgIGVtb3Rpb25OYW1lOiBTdHJpbmcgPSAiIiwKICAgICAgICBlbW90aW9uVGFnOiBTdHJpbmcgPSAiIiwKICAgICAgICBjb25maWRlbmNlOiBEb3VibGUgPSAwLjAsCiAgICAgICAgbmVlZHNBaTogQm9vbGVhbiA9IGZhbHNlLAogICAgICAgIHJlYXNvbjogU3RyaW5nID0gIiIsCiAgICAgICAgY3VlQmVmb3JlOiBTdHJpbmcgPSAiIiwKICAgICAgICBjdWVBZnRlcjogU3RyaW5nID0gIiIKICAgICk6IFJlYWRBbG91ZFJvbGVVbml0IHsKICAgICAgICB2YWwgZmlyc3QgPSByYW5nZXMuZmlyc3QoKQogICAgICAgIHZhbCBsYXN0ID0gcmFuZ2VzLmxhc3QoKQogICAgICAgIHZhbCBoYXNoID0gSW50ZWdlci50b0hleFN0cmluZyh0ZXh0Lmhhc2hDb2RlKCkpCiAgICAgICAgdmFsIGlkID0gInVfJHtmaXJzdC5wYXJhZ3JhcGhJbmRleH1fJHtmaXJzdC5zdGFydH1fJHtsYXN0LnBhcmFncmFwaEluZGV4fV8ke2xhc3QuZW5kfV8ke2tpbmR9XyRoYXNoIgogICAgICAgIHJldHVybiBSZWFkQWxvdWRSb2xlVW5pdCgKICAgICAgICAgICAgaWQgPSBpZCwKICAgICAgICAgICAga2luZCA9IGtpbmQsCiAgICAgICAgICAgIHJvbGVUeXBlID0gcm9sZVR5cGUsCiAgICAgICAgICAgIGNoYXJhY3Rlck5hbWUgPSBjaGFyYWN0ZXJOYW1lLAogICAgICAgICAgICBjaGFyYWN0ZXJJZCA9IGNoYXJhY3RlcklkLAogICAgICAgICAgICByYW5nZXMgPSByYW5nZXMsCiAgICAgICAgICAgIHRleHQgPSB0ZXh0LAogICAgICAgICAgICBzcGVha2VySGludCA9IHNwZWFrZXJIaW50LAogICAgICAgICAgICBlbW90aW9uTmFtZSA9IGVtb3Rpb25OYW1lLAogICAgICAgICAgICBlbW90aW9uVGFnID0gZW1vdGlvblRhZywKICAgICAgICAgICAgY29uZmlkZW5jZSA9IGNvbmZpZGVuY2UuY29lcmNlSW4oMC4wLCAxLjApLAogICAgICAgICAgICBuZWVkc0FpID0gbmVlZHNBaSwKICAgICAgICAgICAgcmVhc29uID0gcmVhc29uLAogICAgICAgICAgICBjdWVCZWZvcmUgPSBjdWVCZWZvcmUudGFrZSgxNjApLAogICAgICAgICAgICBjdWVBZnRlciA9IGN1ZUFmdGVyLnRha2UoMTYwKQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBmaW5kQ2xvc2luZ1F1b3RlKHRleHQ6IFN0cmluZywgc3RhcnQ6IEludCwgY2xvc2VDaGFyOiBDaGFyKTogSW50IHsKICAgICAgICBpZiAoc3RhcnQgPj0gdGV4dC5sZW5ndGgpIHJldHVybiAtMQogICAgICAgIHJldHVybiB0ZXh0LmluZGV4T2YoY2xvc2VDaGFyLCBzdGFydCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBjb250ZXh0QmVmb3JlKAogICAgICAgIHBhcmFncmFwaHM6IExpc3Q8U3RyaW5nPiwKICAgICAgICBwYXJhZ3JhcGhPZmZzZXQ6IEludCwKICAgICAgICByYW5nZTogUmVhZEFsb3VkUm9sZVJhbmdlCiAgICApOiBTdHJpbmcgewogICAgICAgIHZhbCBsb2NhbEluZGV4ID0gcmFuZ2UucGFyYWdyYXBoSW5kZXggLSBwYXJhZ3JhcGhPZmZzZXQKICAgICAgICB2YWwgY3VycmVudCA9IHBhcmFncmFwaHMuZ2V0T3JOdWxsKGxvY2FsSW5kZXgpLm9yRW1wdHkoKQogICAgICAgICAgICAuc3Vic3RyaW5nKDAsIHJhbmdlLnN0YXJ0LmNvZXJjZUluKDAsIHBhcmFncmFwaHMuZ2V0T3JOdWxsKGxvY2FsSW5kZXgpLm9yRW1wdHkoKS5sZW5ndGgpKQogICAgICAgIHZhbCBwcmV2aW91cyA9IHBhcmFncmFwaHMuZ2V0T3JOdWxsKGxvY2FsSW5kZXggLSAxKS5vckVtcHR5KCkudGFrZUxhc3QoNDApCiAgICAgICAgcmV0dXJuIChwcmV2aW91cyArICJcbiIgKyBjdXJyZW50KS50YWtlTGFzdCgxMDApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29udGV4dEFmdGVyKAogICAgICAgIHBhcmFncmFwaHM6IExpc3Q8U3RyaW5nPiwKICAgICAgICBwYXJhZ3JhcGhPZmZzZXQ6IEludCwKICAgICAgICByYW5nZTogUmVhZEFsb3VkUm9sZVJhbmdlCiAgICApOiBTdHJpbmcgewogICAgICAgIHZhbCBsb2NhbEluZGV4ID0gcmFuZ2UucGFyYWdyYXBoSW5kZXggLSBwYXJhZ3JhcGhPZmZzZXQKICAgICAgICB2YWwgY3VycmVudFBhcmFncmFwaCA9IHBhcmFncmFwaHMuZ2V0T3JOdWxsKGxvY2FsSW5kZXgpLm9yRW1wdHkoKQogICAgICAgIHZhbCBjdXJyZW50ID0gY3VycmVudFBhcmFncmFwaC5zdWJzdHJpbmcocmFuZ2UuZW5kLmNvZXJjZUluKDAsIGN1cnJlbnRQYXJhZ3JhcGgubGVuZ3RoKSkKICAgICAgICB2YWwgbmV4dCA9IHBhcmFncmFwaHMuZ2V0T3JOdWxsKGxvY2FsSW5kZXggKyAxKS5vckVtcHR5KCkudGFrZSg0MCkKICAgICAgICByZXR1cm4gKGN1cnJlbnQgKyAiXG4iICsgbmV4dCkudGFrZSgxMDApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNTaW1wbGVDdWVQcmVmaXgodmFsdWU6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHZhbCB0ZXh0ID0gdmFsdWUudHJpbSgpLnRyaW0oJ+KAnCcsICfigJ0nLCAn4oCYJywgJ+KAmScsICciJywgJ1wnJywgJ++8jCcsICcsJywgJ+OAgicsICfvvJonLCAnOicpCiAgICAgICAgaWYgKHRleHQubGVuZ3RoICFpbiAxLi4yNCkgcmV0dXJuIGZhbHNlCiAgICAgICAgaWYgKHRleHQuYW55IHsgaXQgPT0gJ1xuJyB8fCBpdCA9PSAnXHInIHx8IGl0ID09ICdcdCcgfSkgcmV0dXJuIGZhbHNlCiAgICAgICAgcmV0dXJuIHRleHQubm9uZSB7IGl0IGluICLvvIHvvJ/vvJshPzvvvIjvvIkoKeOAiuOAizw+W13jgJDjgJEiIH0KICAgIH0KCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgT3BlblF1b3RlKAogICAgICAgIHZhbCBvcGVuQ2hhcjogQ2hhciwKICAgICAgICB2YWwgY2xvc2VDaGFyOiBDaGFyLAogICAgICAgIHZhbCByYW5nZXM6IE11dGFibGVMaXN0PFJlYWRBbG91ZFJvbGVSYW5nZT4KICAgICkKfQo=
+package io.legado.app.help.readaloud.role
+
+data class ReadAloudRoleRange(
+    val paragraphIndex: Int,
+    val start: Int,
+    val end: Int
+)
+
+data class ReadAloudRoleUnit(
+    val id: String,
+    val kind: String,
+    val roleType: String,
+    val characterName: String,
+    val characterId: Long = 0L,
+    val ranges: List<ReadAloudRoleRange>,
+    val text: String,
+    val speakerHint: String = "",
+    val emotionName: String = "",
+    val emotionTag: String = "",
+    val confidence: Double = 0.0,
+    val needsAi: Boolean = false,
+    val reason: String = "",
+    val cueBefore: String = "",
+    val cueAfter: String = ""
+) {
+    val firstParagraphIndex: Int
+        get() = ranges.firstOrNull()?.paragraphIndex ?: -1
+
+    val firstStart: Int
+        get() = ranges.firstOrNull()?.start ?: 0
+
+    fun touches(paragraphIndices: Set<Int>): Boolean {
+        return ranges.any { it.paragraphIndex in paragraphIndices }
+    }
+}
+
+data class ReadAloudRolePreprocessResult(
+    val version: String,
+    val units: List<ReadAloudRoleUnit>
+)
+
+object ReadAloudRolePreprocessor {
+
+    const val VERSION = "builtin-dialogue-cluster-v4"
+
+    private val defaultQuotePairs = mapOf(
+        '“' to '”',
+        '‘' to '’',
+        '"' to '"',
+        '\'' to '\'',
+        '「' to '」',
+        '『' to '』'
+    )
+    private val defaultSentencePunctuation = setOf('。', '！', '？', '…', '!', '?')
+    private val defaultThoughtCuePatterns = listOf("心道", "暗道", "想道", "心想")
+
+    private data class RuleConfig(
+        val quotePairs: Map<Char, Char> = defaultQuotePairs,
+        val sentencePunctuation: Set<Char> = defaultSentencePunctuation,
+        val thoughtCuePatterns: List<String> = defaultThoughtCuePatterns,
+        val dialogueMinLength: Int = 6,
+        val emphasisMaxLength: Int = 8,
+        val colonCueMaxLength: Int = 24,
+        val mergeCrossParagraphQuote: Boolean = true
+    ) {
+        val thoughtCueRegex: Regex by lazy {
+            val pattern = thoughtCuePatterns
+                .filter { it.isNotBlank() }
+                .joinToString("|") { Regex.escape(it) }
+                .ifBlank { "心道|暗道|想道|心想" }
+            Regex("(?:$pattern)\\s*[，,、：:]?\\s*$")
+        }
+    }
+
+    fun process(
+        paragraphs: List<String>,
+        paragraphOffset: Int = 0
+    ): ReadAloudRolePreprocessResult {
+        val config = loadRuleConfig()
+        if (paragraphs.isEmpty()) {
+            return ReadAloudRolePreprocessResult(VERSION, emptyList())
+        }
+        val units = mutableListOf<ReadAloudRoleUnit>()
+        var openQuote: OpenQuote? = null
+        paragraphs.forEachIndexed { localIndex, text ->
+            val paragraphIndex = paragraphOffset + localIndex
+            var cursor = 0
+            var index = 0
+
+            openQuote?.let { open ->
+                val closeIndex = text.indexOf(open.closeChar)
+                if (closeIndex >= 0) {
+                    val ranges = open.ranges + ReadAloudRoleRange(paragraphIndex, 0, closeIndex + 1)
+                    units += quoteUnit(paragraphs, paragraphOffset, ranges, open.openChar, open.closeChar, config)
+                    cursor = closeIndex + 1
+                    index = cursor
+                    openQuote = null
+                } else {
+                    open.ranges += ReadAloudRoleRange(paragraphIndex, 0, text.length)
+                    cursor = text.length
+                    index = text.length
+                }
+            }
+
+            while (index < text.length) {
+                val closeChar = config.quotePairs[text[index]]
+                if (closeChar == null) {
+                    index++
+                    continue
+                }
+                val endQuote = findClosingQuote(text, index + 1, closeChar)
+                if (endQuote >= 0) {
+                    addPlainUnits(units, paragraphIndex, text, cursor, index, config)
+                    val range = ReadAloudRoleRange(paragraphIndex, index, endQuote + 1)
+                    units += quoteUnit(paragraphs, paragraphOffset, listOf(range), text[index], closeChar, config)
+                    cursor = endQuote + 1
+                    index = cursor
+                } else {
+                    addPlainUnits(units, paragraphIndex, text, cursor, index, config)
+                    openQuote = OpenQuote(
+                        openChar = text[index],
+                        closeChar = closeChar,
+                        ranges = mutableListOf(ReadAloudRoleRange(paragraphIndex, index, text.length))
+                    )
+                    cursor = text.length
+                    index = text.length
+                }
+            }
+            addPlainUnits(units, paragraphIndex, text, cursor, text.length, config)
+        }
+
+        openQuote?.let { open ->
+            if (open.ranges.isNotEmpty()) {
+                units += quoteUnit(paragraphs, paragraphOffset, open.ranges, open.openChar, open.closeChar, config)
+            }
+        }
+
+        return ReadAloudRolePreprocessResult(
+            version = VERSION,
+            units = units
+                .filter { it.ranges.isNotEmpty() && it.text.isNotBlank() }
+                .sortedWith(compareBy<ReadAloudRoleUnit> { it.firstParagraphIndex }.thenBy { it.firstStart })
+        )
+    }
+
+    private fun addPlainUnits(
+        units: MutableList<ReadAloudRoleUnit>,
+        paragraphIndex: Int,
+        text: String,
+        start: Int,
+        end: Int,
+        config: RuleConfig
+    ) {
+        if (start >= end) return
+        val raw = text.substring(start, end)
+        if (raw.isBlank()) return
+        val colonIndex = raw.indexOfFirst { it == '：' || it == ':' }
+        if (colonIndex in 1..config.colonCueMaxLength) {
+            val prefix = raw.substring(0, colonIndex).trim()
+            val speechStart = start + colonIndex + 1
+            if (speechStart < end && prefix.isNotBlank() && isSimpleCuePrefix(prefix)) {
+                units += unit(
+                    kind = "dialogue",
+                    roleType = "character",
+                    characterName = "",
+                    ranges = listOf(ReadAloudRoleRange(paragraphIndex, start, end)),
+                    text = raw,
+                    confidence = 0.46,
+                    needsAi = true,
+                    reason = "colon_dialogue"
+                )
+                return
+            }
+        }
+        units += unit(
+            kind = "narrator",
+            roleType = "narrator",
+            characterName = "旁白",
+            ranges = listOf(ReadAloudRoleRange(paragraphIndex, start, end)),
+            text = raw,
+            confidence = 0.82,
+            reason = "plain_text"
+        )
+    }
+
+    private fun quoteUnit(
+        paragraphs: List<String>,
+        paragraphOffset: Int,
+        ranges: List<ReadAloudRoleRange>,
+        openChar: Char,
+        closeChar: Char,
+        config: RuleConfig
+    ): ReadAloudRoleUnit {
+        val text = ranges.joinToString("\n") { range ->
+            val paragraph = paragraphs.getOrNull(range.paragraphIndex - paragraphOffset).orEmpty()
+            paragraph.substring(range.start.coerceIn(0, paragraph.length), range.end.coerceIn(0, paragraph.length))
+        }
+        val prefix = contextBefore(paragraphs, paragraphOffset, ranges.first())
+        val suffix = contextAfter(paragraphs, paragraphOffset, ranges.last())
+        val inner = text
+            .trim()
+            .trim(openChar, closeChar, '“', '”', '‘', '’', '"', '\'', '「', '」', '『', '』')
+            .trim()
+        val isCrossParagraph = ranges.map { it.paragraphIndex }.distinct().size > 1
+        val looksLikeDialogue = (isCrossParagraph && config.mergeCrossParagraphQuote) ||
+            inner.length >= config.dialogueMinLength ||
+            inner.any { it in config.sentencePunctuation }
+        val thought = config.thoughtCueRegex.containsMatchIn(prefix.takeLast(40)) ||
+            suffix.take(40).contains("心想") ||
+            suffix.take(40).contains("心道") ||
+            suffix.take(40).contains("暗道")
+
+        if (!looksLikeDialogue) {
+            val kind = if (inner.length <= config.emphasisMaxLength) "emphasis" else "citation"
+            return unit(
+                kind = kind,
+                roleType = "narrator",
+                characterName = "旁白",
+                ranges = ranges,
+                text = text,
+                confidence = 0.72,
+                needsAi = false,
+                reason = "quoted_$kind",
+                cueBefore = prefix,
+                cueAfter = suffix
+            )
+        }
+
+        val roleType = if (thought) "thought" else "character"
+        return unit(
+            kind = if (thought) "thought" else "dialogue",
+            roleType = roleType,
+            characterName = "",
+            ranges = ranges,
+            text = text,
+            confidence = 0.46,
+            needsAi = true,
+            reason = "quoted_dialogue",
+            cueBefore = prefix,
+            cueAfter = suffix
+        )
+    }
+
+    private fun loadRuleConfig(): RuleConfig {
+        return runCatching {
+            val config = ReadAloudPreprocessRuleConfig.current()
+            RuleConfig(
+                quotePairs = config.quotePairs
+                    .mapNotNull { pair ->
+                        val open = pair.open.firstOrNull() ?: return@mapNotNull null
+                        val close = pair.close.firstOrNull() ?: return@mapNotNull null
+                        open to close
+                    }
+                    .toMap()
+                    .ifEmpty { defaultQuotePairs },
+                sentencePunctuation = config.sentencePunctuation
+                    .takeIf { it.isNotBlank() }
+                    ?.toSet()
+                    ?: defaultSentencePunctuation,
+                thoughtCuePatterns = config.thoughtCuePatterns.ifEmpty { defaultThoughtCuePatterns },
+                dialogueMinLength = config.dialogueMinLength,
+                emphasisMaxLength = config.emphasisMaxLength,
+                colonCueMaxLength = config.colonCueMaxLength,
+                mergeCrossParagraphQuote = config.mergeCrossParagraphQuote
+            )
+        }.getOrElse {
+            RuleConfig()
+        }
+    }
+
+    private fun unit(
+        kind: String,
+        roleType: String,
+        characterName: String,
+        characterId: Long = 0L,
+        ranges: List<ReadAloudRoleRange>,
+        text: String,
+        speakerHint: String = "",
+        emotionName: String = "",
+        emotionTag: String = "",
+        confidence: Double = 0.0,
+        needsAi: Boolean = false,
+        reason: String = "",
+        cueBefore: String = "",
+        cueAfter: String = ""
+    ): ReadAloudRoleUnit {
+        val first = ranges.first()
+        val last = ranges.last()
+        val hash = Integer.toHexString(text.hashCode())
+        val id = "u_${first.paragraphIndex}_${first.start}_${last.paragraphIndex}_${last.end}_${kind}_$hash"
+        return ReadAloudRoleUnit(
+            id = id,
+            kind = kind,
+            roleType = roleType,
+            characterName = characterName,
+            characterId = characterId,
+            ranges = ranges,
+            text = text,
+            speakerHint = speakerHint,
+            emotionName = emotionName,
+            emotionTag = emotionTag,
+            confidence = confidence.coerceIn(0.0, 1.0),
+            needsAi = needsAi,
+            reason = reason,
+            cueBefore = cueBefore.take(160),
+            cueAfter = cueAfter.take(160)
+        )
+    }
+
+    private fun findClosingQuote(text: String, start: Int, closeChar: Char): Int {
+        if (start >= text.length) return -1
+        return text.indexOf(closeChar, start)
+    }
+
+    private fun contextBefore(
+        paragraphs: List<String>,
+        paragraphOffset: Int,
+        range: ReadAloudRoleRange
+    ): String {
+        val localIndex = range.paragraphIndex - paragraphOffset
+        val current = paragraphs.getOrNull(localIndex).orEmpty()
+            .substring(0, range.start.coerceIn(0, paragraphs.getOrNull(localIndex).orEmpty().length))
+        val previous = paragraphs.getOrNull(localIndex - 1).orEmpty().takeLast(40)
+        return (previous + "\n" + current).takeLast(100)
+    }
+
+    private fun contextAfter(
+        paragraphs: List<String>,
+        paragraphOffset: Int,
+        range: ReadAloudRoleRange
+    ): String {
+        val localIndex = range.paragraphIndex - paragraphOffset
+        val currentParagraph = paragraphs.getOrNull(localIndex).orEmpty()
+        val current = currentParagraph.substring(range.end.coerceIn(0, currentParagraph.length))
+        val next = paragraphs.getOrNull(localIndex + 1).orEmpty().take(40)
+        return (current + "\n" + next).take(100)
+    }
+
+    private fun isSimpleCuePrefix(value: String): Boolean {
+        val text = value.trim().trim('“', '”', '‘', '’', '"', '\'', '，', ',', '。', '：', ':')
+        if (text.length !in 1..24) return false
+        if (text.any { it == '\n' || it == '\r' || it == '\t' }) return false
+        return text.none { it in "！？；!?;（）()《》<>[]【】" }
+    }
+
+    private data class OpenQuote(
+        val openChar: Char,
+        val closeChar: Char,
+        val ranges: MutableList<ReadAloudRoleRange>
+    )
+}

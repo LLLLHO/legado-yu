@@ -1,1 +1,80 @@
-LyoKICogQ29weXJpZ2h0IChDKSAyMDE1IHR5cmFudGdpdAogKgogKiBMaWNlbnNlZCB1bmRlciB0aGUgQXBhY2hlIExpY2Vuc2UsIFZlcnNpb24gMi4wICh0aGUgIkxpY2Vuc2UiKTsKICogeW91IG1heSBub3QgdXNlIHRoaXMgZmlsZSBleGNlcHQgaW4gY29tcGxpYW5jZSB3aXRoIHRoZSBMaWNlbnNlLgogKiBZb3UgbWF5IG9idGFpbiBhIGNvcHkgb2YgdGhlIExpY2Vuc2UgYXQKICoKICogICAgICBodHRwOi8vd3d3LmFwYWNoZS5vcmcvbGljZW5zZXMvTElDRU5TRS0yLjAKICoKICogVW5sZXNzIHJlcXVpcmVkIGJ5IGFwcGxpY2FibGUgbGF3IG9yIGFncmVlZCB0byBpbiB3cml0aW5nLCBzb2Z0d2FyZQogKiBkaXN0cmlidXRlZCB1bmRlciB0aGUgTGljZW5zZSBpcyBkaXN0cmlidXRlZCBvbiBhbiAiQVMgSVMiIEJBU0lTLAogKiBXSVRIT1VUIFdBUlJBTlRJRVMgT1IgQ09ORElUSU9OUyBPRiBBTlkgS0lORCwgZWl0aGVyIGV4cHJlc3Mgb3IgaW1wbGllZC4KICogU2VlIHRoZSBMaWNlbnNlIGZvciB0aGUgc3BlY2lmaWMgbGFuZ3VhZ2UgZ292ZXJuaW5nIHBlcm1pc3Npb25zIGFuZAogKiBsaW1pdGF0aW9ucyB1bmRlciB0aGUgTGljZW5zZS4KICovCnBhY2thZ2UgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuYW5pbWEuZXhwbG9zaW9uX2ZpZWxkCgoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5yZXMuUmVzb3VyY2VzCmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLkJpdG1hcAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5DYW52YXMKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuQml0bWFwRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5JbWFnZVZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucHJpbnRPbkRlYnVnCgoKaW1wb3J0IGtvdGxpbi5tYXRoLnJvdW5kVG9JbnQKCm9iamVjdCBVdGlscyB7CgogICAgcHJpdmF0ZSB2YWwgREVOU0lUWSA9IFJlc291cmNlcy5nZXRTeXN0ZW0oKS5kaXNwbGF5TWV0cmljcy5kZW5zaXR5CiAgICBwcml2YXRlIHZhbCBzQ2FudmFzID0gQ2FudmFzKCkKCiAgICBmdW4gZHAyUHgoZHA6IEludCk6IEludCB7CiAgICAgICAgcmV0dXJuIChkcCAqIERFTlNJVFkpLnJvdW5kVG9JbnQoKQogICAgfQoKICAgIGZ1biBjcmVhdGVCaXRtYXBGcm9tVmlldyh2aWV3OiBWaWV3KTogQml0bWFwPyB7CiAgICAgICAgaWYgKHZpZXcgaXMgSW1hZ2VWaWV3KSB7CiAgICAgICAgICAgIHZhbCBkcmF3YWJsZSA9IHZpZXcuZHJhd2FibGUKICAgICAgICAgICAgaWYgKGRyYXdhYmxlICE9IG51bGwgJiYgZHJhd2FibGUgaXMgQml0bWFwRHJhd2FibGUpIHsKICAgICAgICAgICAgICAgIHJldHVybiBkcmF3YWJsZS5iaXRtYXAKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB2aWV3LmNsZWFyRm9jdXMoKQogICAgICAgIHZhbCBiaXRtYXAgPSBjcmVhdGVCaXRtYXBTYWZlbHkoCiAgICAgICAgICAgIHZpZXcud2lkdGgsCiAgICAgICAgICAgIHZpZXcuaGVpZ2h0LCBCaXRtYXAuQ29uZmlnLkFSR0JfODg4OCwgMQogICAgICAgICkKICAgICAgICBpZiAoYml0bWFwICE9IG51bGwpIHsKICAgICAgICAgICAgc3luY2hyb25pemVkKHNDYW52YXMpIHsKICAgICAgICAgICAgICAgIHZhbCBjYW52YXMgPSBzQ2FudmFzCiAgICAgICAgICAgICAgICBjYW52YXMuc2V0Qml0bWFwKGJpdG1hcCkKICAgICAgICAgICAgICAgIHZpZXcuZHJhdyhjYW52YXMpCiAgICAgICAgICAgICAgICBjYW52YXMuc2V0Qml0bWFwKG51bGwpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcmV0dXJuIGJpdG1hcAogICAgfQoKICAgIHByaXZhdGUgZnVuIGNyZWF0ZUJpdG1hcFNhZmVseSgKICAgICAgICB3aWR0aDogSW50LAogICAgICAgIGhlaWdodDogSW50LAogICAgICAgIGNvbmZpZzogQml0bWFwLkNvbmZpZywKICAgICAgICByZXRyeUNvdW50OiBJbnQKICAgICk6IEJpdG1hcD8gewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIHJldHVybiBCaXRtYXAuY3JlYXRlQml0bWFwKHdpZHRoLCBoZWlnaHQsIGNvbmZpZykKICAgICAgICB9IGNhdGNoIChlOiBPdXRPZk1lbW9yeUVycm9yKSB7CiAgICAgICAgICAgIGUucHJpbnRPbkRlYnVnKCkKICAgICAgICAgICAgaWYgKHJldHJ5Q291bnQgPiAwKSB7CiAgICAgICAgICAgICAgICBTeXN0ZW0uZ2MoKQogICAgICAgICAgICAgICAgcmV0dXJuIGNyZWF0ZUJpdG1hcFNhZmVseSh3aWR0aCwgaGVpZ2h0LCBjb25maWcsIHJldHJ5Q291bnQgLSAxKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBudWxsCiAgICAgICAgfQoKICAgIH0KfQo=
+/*
+ * Copyright (C) 2015 tyrantgit
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *      http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ */
+package io.legado.app.ui.widget.anima.explosion_field
+
+
+import android.content.res.Resources
+import android.graphics.Bitmap
+import android.graphics.Canvas
+import android.graphics.drawable.BitmapDrawable
+import android.view.View
+import android.widget.ImageView
+import io.legado.app.utils.printOnDebug
+
+
+import kotlin.math.roundToInt
+
+object Utils {
+
+    private val DENSITY = Resources.getSystem().displayMetrics.density
+    private val sCanvas = Canvas()
+
+    fun dp2Px(dp: Int): Int {
+        return (dp * DENSITY).roundToInt()
+    }
+
+    fun createBitmapFromView(view: View): Bitmap? {
+        if (view is ImageView) {
+            val drawable = view.drawable
+            if (drawable != null && drawable is BitmapDrawable) {
+                return drawable.bitmap
+            }
+        }
+        view.clearFocus()
+        val bitmap = createBitmapSafely(
+            view.width,
+            view.height, Bitmap.Config.ARGB_8888, 1
+        )
+        if (bitmap != null) {
+            synchronized(sCanvas) {
+                val canvas = sCanvas
+                canvas.setBitmap(bitmap)
+                view.draw(canvas)
+                canvas.setBitmap(null)
+            }
+        }
+        return bitmap
+    }
+
+    private fun createBitmapSafely(
+        width: Int,
+        height: Int,
+        config: Bitmap.Config,
+        retryCount: Int
+    ): Bitmap? {
+        try {
+            return Bitmap.createBitmap(width, height, config)
+        } catch (e: OutOfMemoryError) {
+            e.printOnDebug()
+            if (retryCount > 0) {
+                System.gc()
+                return createBitmapSafely(width, height, config, retryCount - 1)
+            }
+            return null
+        }
+
+    }
+}

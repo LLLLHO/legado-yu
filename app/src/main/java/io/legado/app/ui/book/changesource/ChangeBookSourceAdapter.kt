@@ -1,1 +1,256 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suY2hhbmdlc291cmNlCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZHguY29yZS5ncmFwaGljcy5kcmF3YWJsZS5EcmF3YWJsZUNvbXBhdAppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3LmlzVmlzaWJsZQppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5EaWZmVXRpbAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5EaWZmUmVjeWNsZXJBZGFwdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5JdGVtVmlld0hvbGRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLlNlYXJjaEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuSXRlbUNoYW5nZVNvdXJjZUJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb25maWcuQXBwQ29uZmlnCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5kaWFsb2dzLmFsZXJ0CmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5wcmltYXJ5VGV4dENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5zZWNvbmRhcnlUZXh0Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnVpVHlwZWZhY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudWkud2lkZ2V0Lk1vZGVybkFjdGlvblBvcHVwCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldENvbXBhdENvbG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdvbmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaW52aXNpYmxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpc2libGUKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAppbXBvcnQgc3BsaXR0aWVzLnZpZXdzLm9uTG9uZ0NsaWNrCgoKY2xhc3MgQ2hhbmdlQm9va1NvdXJjZUFkYXB0ZXIoCiAgICBjb250ZXh0OiBDb250ZXh0LAogICAgdmFsIHZpZXdNb2RlbDogQ2hhbmdlQm9va1NvdXJjZVZpZXdNb2RlbCwKICAgIHZhbCBjYWxsQmFjazogQ2FsbEJhY2sKKSA6IERpZmZSZWN5Y2xlckFkYXB0ZXI8U2VhcmNoQm9vaywgSXRlbUNoYW5nZVNvdXJjZUJpbmRpbmc+KGNvbnRleHQpIHsKCiAgICBwcml2YXRlIHZhciBtb2Rlcm5NZW51UG9wdXA6IE1vZGVybkFjdGlvblBvcHVwLkhhbmRsZT8gPSBudWxsCiAgICBwcml2YXRlIHZhbCBwcmltYXJ5VGV4dENvbG9yID0gY29udGV4dC5wcmltYXJ5VGV4dENvbG9yCiAgICBwcml2YXRlIHZhbCBzZWNvbmRhcnlUZXh0Q29sb3IgPSBjb250ZXh0LnNlY29uZGFyeVRleHRDb2xvcgogICAgcHJpdmF0ZSB2YWwgdWlUeXBlZmFjZSA9IGNvbnRleHQudWlUeXBlZmFjZSgpCgogICAgb3ZlcnJpZGUgdmFsIGRpZmZJdGVtQ2FsbGJhY2sgPSBvYmplY3QgOiBEaWZmVXRpbC5JdGVtQ2FsbGJhY2s8U2VhcmNoQm9vaz4oKSB7CiAgICAgICAgb3ZlcnJpZGUgZnVuIGFyZUl0ZW1zVGhlU2FtZShvbGRJdGVtOiBTZWFyY2hCb29rLCBuZXdJdGVtOiBTZWFyY2hCb29rKTogQm9vbGVhbiB7CiAgICAgICAgICAgIHJldHVybiBvbGRJdGVtLmJvb2tVcmwgPT0gbmV3SXRlbS5ib29rVXJsCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gYXJlQ29udGVudHNUaGVTYW1lKG9sZEl0ZW06IFNlYXJjaEJvb2ssIG5ld0l0ZW06IFNlYXJjaEJvb2spOiBCb29sZWFuIHsKICAgICAgICAgICAgcmV0dXJuIG9sZEl0ZW0ub3JpZ2luTmFtZSA9PSBuZXdJdGVtLm9yaWdpbk5hbWUKICAgICAgICAgICAgICAgICAgICAmJiBvbGRJdGVtLmdldERpc3BsYXlMYXN0Q2hhcHRlclRpdGxlKCkgPT0gbmV3SXRlbS5nZXREaXNwbGF5TGFzdENoYXB0ZXJUaXRsZSgpCiAgICAgICAgICAgICAgICAgICAgJiYgb2xkSXRlbS5jaGFwdGVyV29yZENvdW50VGV4dCA9PSBuZXdJdGVtLmNoYXB0ZXJXb3JkQ291bnRUZXh0CiAgICAgICAgICAgICAgICAgICAgJiYgb2xkSXRlbS5yZXNwb25kVGltZSA9PSBuZXdJdGVtLnJlc3BvbmRUaW1lCiAgICAgICAgfQoKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0Vmlld0JpbmRpbmcocGFyZW50OiBWaWV3R3JvdXApOiBJdGVtQ2hhbmdlU291cmNlQmluZGluZyB7CiAgICAgICAgcmV0dXJuIEl0ZW1DaGFuZ2VTb3VyY2VCaW5kaW5nLmluZmxhdGUoaW5mbGF0ZXIsIHBhcmVudCwgZmFsc2UpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGNvbnZlcnQoCiAgICAgICAgaG9sZGVyOiBJdGVtVmlld0hvbGRlciwKICAgICAgICBiaW5kaW5nOiBJdGVtQ2hhbmdlU291cmNlQmluZGluZywKICAgICAgICBpdGVtOiBTZWFyY2hCb29rLAogICAgICAgIHBheWxvYWRzOiBNdXRhYmxlTGlzdDxBbnk+CiAgICApIHsKICAgICAgICBiaW5kaW5nLmFwcGx5IHsKICAgICAgICAgICAgdHZPcmlnaW4udHlwZWZhY2UgPSB1aVR5cGVmYWNlCiAgICAgICAgICAgIHR2QXV0aG9yLnR5cGVmYWNlID0gdWlUeXBlZmFjZQogICAgICAgICAgICB0dkxhc3QudHlwZWZhY2UgPSB1aVR5cGVmYWNlCiAgICAgICAgICAgIHR2Q3VycmVudENoYXB0ZXJXb3JkQ291bnQudHlwZWZhY2UgPSB1aVR5cGVmYWNlCiAgICAgICAgICAgIHR2UmVzcG9uZFRpbWUudHlwZWZhY2UgPSB1aVR5cGVmYWNlCiAgICAgICAgICAgIHR2T3JpZ2luLnNldFRleHRDb2xvcihwcmltYXJ5VGV4dENvbG9yKQogICAgICAgICAgICB0dkF1dGhvci5zZXRUZXh0Q29sb3Ioc2Vjb25kYXJ5VGV4dENvbG9yKQogICAgICAgICAgICB0dkxhc3Quc2V0VGV4dENvbG9yKHNlY29uZGFyeVRleHRDb2xvcikKICAgICAgICAgICAgdHZDdXJyZW50Q2hhcHRlcldvcmRDb3VudC5zZXRUZXh0Q29sb3Ioc2Vjb25kYXJ5VGV4dENvbG9yKQogICAgICAgICAgICB0dlJlc3BvbmRUaW1lLnNldFRleHRDb2xvcihzZWNvbmRhcnlUZXh0Q29sb3IpCiAgICAgICAgICAgIGl2Q2hlY2tlZC5kcmF3YWJsZT8ubGV0IHsgRHJhd2FibGVDb21wYXQuc2V0VGludChpdCwgcHJpbWFyeVRleHRDb2xvcikgfQogICAgICAgICAgICBpZiAocGF5bG9hZHMuaXNFbXB0eSgpKSB7CiAgICAgICAgICAgICAgICB0dk9yaWdpbi50ZXh0ID0gaXRlbS5vcmlnaW5OYW1lCiAgICAgICAgICAgICAgICB0dkF1dGhvci50ZXh0ID0gaXRlbS5hdXRob3IKICAgICAgICAgICAgICAgIHR2TGFzdC50ZXh0ID0gaXRlbS5nZXREaXNwbGF5TGFzdENoYXB0ZXJUaXRsZSgpCiAgICAgICAgICAgICAgICB0dkN1cnJlbnRDaGFwdGVyV29yZENvdW50LnRleHQgPSBpdGVtLmNoYXB0ZXJXb3JkQ291bnRUZXh0CiAgICAgICAgICAgICAgICB0dlJlc3BvbmRUaW1lLnRleHQgPSBjb250ZXh0LmdldFN0cmluZyhSLnN0cmluZy5yZXNwb25kVGltZSwgaXRlbS5yZXNwb25kVGltZSkKICAgICAgICAgICAgICAgIGlmIChjYWxsQmFjay5vbGRCb29rVXJsID09IGl0ZW0uYm9va1VybCkgewogICAgICAgICAgICAgICAgICAgIGl2Q2hlY2tlZC52aXNpYmxlKCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgaXZDaGVja2VkLmludmlzaWJsZSgpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBmb3IgKGkgaW4gcGF5bG9hZHMuaW5kaWNlcykgewogICAgICAgICAgICAgICAgICAgIHZhbCBidW5kbGUgPSBwYXlsb2Fkc1tpXSBhcyBCdW5kbGUKICAgICAgICAgICAgICAgICAgICBidW5kbGUua2V5U2V0KCkuZm9yRWFjaCB7CiAgICAgICAgICAgICAgICAgICAgICAgIHdoZW4gKGl0KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAibmFtZSIgLT4gdHZPcmlnaW4udGV4dCA9IGl0ZW0ub3JpZ2luTmFtZQogICAgICAgICAgICAgICAgICAgICAgICAgICAgImxhdGVzdCIgLT4gdHZMYXN0LnRleHQgPSBpdGVtLmdldERpc3BsYXlMYXN0Q2hhcHRlclRpdGxlKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICJ1cEN1clNvdXJjZSIgLT4gaWYgKGNhbGxCYWNrLm9sZEJvb2tVcmwgPT0gaXRlbS5ib29rVXJsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgaXZDaGVja2VkLnZpc2libGUoKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBpdkNoZWNrZWQuaW52aXNpYmxlKCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgc2NvcmUgPSBjYWxsQmFjay5nZXRCb29rU2NvcmUoaXRlbSkKICAgICAgICAgICAgaWYgKHNjb3JlID4gMCkgewogICAgICAgICAgICAgICAgYmluZGluZy5pdkJhZC5nb25lKCkKICAgICAgICAgICAgICAgIGJpbmRpbmcuaXZHb29kLnZpc2libGUoKQogICAgICAgICAgICAgICAgRHJhd2FibGVDb21wYXQuc2V0VGludCgKICAgICAgICAgICAgICAgICAgICBiaW5kaW5nLml2R29vZC5kcmF3YWJsZSwKICAgICAgICAgICAgICAgICAgICBhcHBDdHguZ2V0Q29tcGF0Q29sb3IoUi5jb2xvci5tZF9yZWRfQTIwMCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIERyYXdhYmxlQ29tcGF0LnNldFRpbnQoCiAgICAgICAgICAgICAgICAgICAgYmluZGluZy5pdkJhZC5kcmF3YWJsZSwKICAgICAgICAgICAgICAgICAgICBhcHBDdHguZ2V0Q29tcGF0Q29sb3IoUi5jb2xvci5tZF9ibHVlXzEwMCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfSBlbHNlIGlmIChzY29yZSA8IDApIHsKICAgICAgICAgICAgICAgIGJpbmRpbmcuaXZHb29kLmdvbmUoKQogICAgICAgICAgICAgICAgYmluZGluZy5pdkJhZC52aXNpYmxlKCkKICAgICAgICAgICAgICAgIERyYXdhYmxlQ29tcGF0LnNldFRpbnQoCiAgICAgICAgICAgICAgICAgICAgYmluZGluZy5pdkdvb2QuZHJhd2FibGUsCiAgICAgICAgICAgICAgICAgICAgYXBwQ3R4LmdldENvbXBhdENvbG9yKFIuY29sb3IubWRfcmVkXzEwMCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIERyYXdhYmxlQ29tcGF0LnNldFRpbnQoCiAgICAgICAgICAgICAgICAgICAgYmluZGluZy5pdkJhZC5kcmF3YWJsZSwKICAgICAgICAgICAgICAgICAgICBhcHBDdHguZ2V0Q29tcGF0Q29sb3IoUi5jb2xvci5tZF9ibHVlX0EyMDApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBiaW5kaW5nLml2R29vZC52aXNpYmxlKCkKICAgICAgICAgICAgICAgIGJpbmRpbmcuaXZCYWQudmlzaWJsZSgpCiAgICAgICAgICAgICAgICBEcmF3YWJsZUNvbXBhdC5zZXRUaW50KAogICAgICAgICAgICAgICAgICAgIGJpbmRpbmcuaXZHb29kLmRyYXdhYmxlLAogICAgICAgICAgICAgICAgICAgIGFwcEN0eC5nZXRDb21wYXRDb2xvcihSLmNvbG9yLm1kX3JlZF8xMDApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBEcmF3YWJsZUNvbXBhdC5zZXRUaW50KAogICAgICAgICAgICAgICAgICAgIGJpbmRpbmcuaXZCYWQuZHJhd2FibGUsCiAgICAgICAgICAgICAgICAgICAgYXBwQ3R4LmdldENvbXBhdENvbG9yKFIuY29sb3IubWRfYmx1ZV8xMDApCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGlmIChBcHBDb25maWcuY2hhbmdlU291cmNlTG9hZFdvcmRDb3VudCAmJiAhaXRlbS5jaGFwdGVyV29yZENvdW50VGV4dC5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgICAgIHR2Q3VycmVudENoYXB0ZXJXb3JkQ291bnQudmlzaWJsZSgpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB0dkN1cnJlbnRDaGFwdGVyV29yZENvdW50LmdvbmUoKQogICAgICAgICAgICB9CgogICAgICAgICAgICBpZiAoQXBwQ29uZmlnLmNoYW5nZVNvdXJjZUxvYWRXb3JkQ291bnQgJiYgaXRlbS5yZXNwb25kVGltZSA+PSAwKSB7CiAgICAgICAgICAgICAgICB0dlJlc3BvbmRUaW1lLnZpc2libGUoKQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdHZSZXNwb25kVGltZS5nb25lKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gcmVnaXN0ZXJMaXN0ZW5lcihob2xkZXI6IEl0ZW1WaWV3SG9sZGVyLCBiaW5kaW5nOiBJdGVtQ2hhbmdlU291cmNlQmluZGluZykgewogICAgICAgIGJpbmRpbmcuaXZHb29kLnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIGlmIChiaW5kaW5nLml2QmFkLmlzVmlzaWJsZSkgewogICAgICAgICAgICAgICAgRHJhd2FibGVDb21wYXQuc2V0VGludCgKICAgICAgICAgICAgICAgICAgICBiaW5kaW5nLml2R29vZC5kcmF3YWJsZSwKICAgICAgICAgICAgICAgICAgICBhcHBDdHguZ2V0Q29tcGF0Q29sb3IoUi5jb2xvci5tZF9yZWRfQTIwMCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGJpbmRpbmcuaXZCYWQuZ29uZSgpCiAgICAgICAgICAgICAgICBnZXRJdGVtKGhvbGRlci5sYXlvdXRQb3NpdGlvbik/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgY2FsbEJhY2suc2V0Qm9va1Njb3JlKGl0LCAxKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgRHJhd2FibGVDb21wYXQuc2V0VGludCgKICAgICAgICAgICAgICAgICAgICBiaW5kaW5nLml2R29vZC5kcmF3YWJsZSwKICAgICAgICAgICAgICAgICAgICBhcHBDdHguZ2V0Q29tcGF0Q29sb3IoUi5jb2xvci5tZF9yZWRfMTAwKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgYmluZGluZy5pdkJhZC52aXNpYmxlKCkKICAgICAgICAgICAgICAgIGdldEl0ZW0oaG9sZGVyLmxheW91dFBvc2l0aW9uKT8ubGV0IHsKICAgICAgICAgICAgICAgICAgICBjYWxsQmFjay5zZXRCb29rU2NvcmUoaXQsIDApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgYmluZGluZy5pdkJhZC5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBpZiAoYmluZGluZy5pdkdvb2QuaXNWaXNpYmxlKSB7CiAgICAgICAgICAgICAgICBEcmF3YWJsZUNvbXBhdC5zZXRUaW50KAogICAgICAgICAgICAgICAgICAgIGJpbmRpbmcuaXZCYWQuZHJhd2FibGUsCiAgICAgICAgICAgICAgICAgICAgYXBwQ3R4LmdldENvbXBhdENvbG9yKFIuY29sb3IubWRfYmx1ZV9BMjAwKQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgYmluZGluZy5pdkdvb2QuZ29uZSgpCiAgICAgICAgICAgICAgICBnZXRJdGVtKGhvbGRlci5sYXlvdXRQb3NpdGlvbik/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgY2FsbEJhY2suc2V0Qm9va1Njb3JlKGl0LCAtMSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIERyYXdhYmxlQ29tcGF0LnNldFRpbnQoCiAgICAgICAgICAgICAgICAgICAgYmluZGluZy5pdkJhZC5kcmF3YWJsZSwKICAgICAgICAgICAgICAgICAgICBhcHBDdHguZ2V0Q29tcGF0Q29sb3IoUi5jb2xvci5tZF9ibHVlXzEwMCkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIGJpbmRpbmcuaXZHb29kLnZpc2libGUoKQogICAgICAgICAgICAgICAgZ2V0SXRlbShob2xkZXIubGF5b3V0UG9zaXRpb24pPy5sZXQgewogICAgICAgICAgICAgICAgICAgIGNhbGxCYWNrLnNldEJvb2tTY29yZShpdCwgMCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBob2xkZXIuaXRlbVZpZXcuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgZ2V0SXRlbShob2xkZXIubGF5b3V0UG9zaXRpb24pPy5sZXQgewogICAgICAgICAgICAgICAgaWYgKGl0LmJvb2tVcmwgIT0gY2FsbEJhY2sub2xkQm9va1VybCkgewogICAgICAgICAgICAgICAgICAgIGNhbGxCYWNrLmNoYW5nZVRvKGl0KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGhvbGRlci5pdGVtVmlldy5vbkxvbmdDbGljayB7CiAgICAgICAgICAgIHNob3dNZW51KGhvbGRlci5pdGVtVmlldywgZ2V0SXRlbShob2xkZXIubGF5b3V0UG9zaXRpb24pKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG93TWVudSh2aWV3OiBWaWV3LCBzZWFyY2hCb29rOiBTZWFyY2hCb29rPykgewogICAgICAgIHNlYXJjaEJvb2sgPzogcmV0dXJuCiAgICAgICAgbW9kZXJuTWVudVBvcHVwID0gTW9kZXJuQWN0aW9uUG9wdXAuc2hvd0Zyb21NZW51KAogICAgICAgICAgICB2aWV3LAogICAgICAgICAgICBSLm1lbnUuY2hhbmdlX3NvdXJjZV9pdGVtLAogICAgICAgICAgICBtb2Rlcm5NZW51UG9wdXAKICAgICAgICApIHsKICAgICAgICAgICAgd2hlbiAoaXQuaXRlbUlkKSB7CiAgICAgICAgICAgICAgICBSLmlkLm1lbnVfdG9wX3NvdXJjZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgY2FsbEJhY2sudG9wU291cmNlKHNlYXJjaEJvb2spCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgUi5pZC5tZW51X2JvdHRvbV9zb3VyY2UgLT4gewogICAgICAgICAgICAgICAgICAgIGNhbGxCYWNrLmJvdHRvbVNvdXJjZShzZWFyY2hCb29rKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIFIuaWQubWVudV9lZGl0X3NvdXJjZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgY2FsbEJhY2suZWRpdFNvdXJjZShzZWFyY2hCb29rKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIFIuaWQubWVudV9kaXNhYmxlX3NvdXJjZSAtPiB7CiAgICAgICAgICAgICAgICAgICAgY2FsbEJhY2suZGlzYWJsZVNvdXJjZShzZWFyY2hCb29rKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIFIuaWQubWVudV9kZWxldGVfc291cmNlIC0+IGNvbnRleHQuYWxlcnQoUi5zdHJpbmcuZHJhdykgewogICAgICAgICAgICAgICAgICAgIHNldE1lc3NhZ2UoY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuc3VyZV9kZWwpICsgIlxuIiArIHNlYXJjaEJvb2sub3JpZ2luTmFtZSkKICAgICAgICAgICAgICAgICAgICBub0J1dHRvbigpCiAgICAgICAgICAgICAgICAgICAgeWVzQnV0dG9uIHsKICAgICAgICAgICAgICAgICAgICAgICAgY2FsbEJhY2suZGVsZXRlU291cmNlKHNlYXJjaEJvb2spCiAgICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZUl0ZW1zKDAsIGl0ZW1Db3VudCwgbGlzdE9mPEludD4oKSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdHJ1ZQogICAgICAgIH0KICAgIH0KCiAgICBpbnRlcmZhY2UgQ2FsbEJhY2sgewogICAgICAgIHZhbCBvbGRCb29rVXJsOiBTdHJpbmc/CiAgICAgICAgZnVuIGNoYW5nZVRvKHNlYXJjaEJvb2s6IFNlYXJjaEJvb2spCiAgICAgICAgZnVuIHRvcFNvdXJjZShzZWFyY2hCb29rOiBTZWFyY2hCb29rKQogICAgICAgIGZ1biBib3R0b21Tb3VyY2Uoc2VhcmNoQm9vazogU2VhcmNoQm9vaykKICAgICAgICBmdW4gZWRpdFNvdXJjZShzZWFyY2hCb29rOiBTZWFyY2hCb29rKQogICAgICAgIGZ1biBkaXNhYmxlU291cmNlKHNlYXJjaEJvb2s6IFNlYXJjaEJvb2spCiAgICAgICAgZnVuIGRlbGV0ZVNvdXJjZShzZWFyY2hCb29rOiBTZWFyY2hCb29rKQogICAgICAgIGZ1biBzZXRCb29rU2NvcmUoc2VhcmNoQm9vazogU2VhcmNoQm9vaywgc2NvcmU6IEludCkKICAgICAgICBmdW4gZ2V0Qm9va1Njb3JlKHNlYXJjaEJvb2s6IFNlYXJjaEJvb2spOiBJbnQKICAgIH0KfQo=
+package io.legado.app.ui.book.changesource
+
+import android.content.Context
+import android.os.Bundle
+import android.view.View
+import android.view.ViewGroup
+import androidx.core.graphics.drawable.DrawableCompat
+import androidx.core.view.isVisible
+import androidx.recyclerview.widget.DiffUtil
+import io.legado.app.R
+import io.legado.app.base.adapter.DiffRecyclerAdapter
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.data.entities.SearchBook
+import io.legado.app.databinding.ItemChangeSourceBinding
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.dialogs.alert
+import io.legado.app.lib.theme.primaryTextColor
+import io.legado.app.lib.theme.secondaryTextColor
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.ui.widget.ModernActionPopup
+import io.legado.app.utils.getCompatColor
+import io.legado.app.utils.gone
+import io.legado.app.utils.invisible
+import io.legado.app.utils.visible
+import splitties.init.appCtx
+import splitties.views.onLongClick
+
+
+class ChangeBookSourceAdapter(
+    context: Context,
+    val viewModel: ChangeBookSourceViewModel,
+    val callBack: CallBack
+) : DiffRecyclerAdapter<SearchBook, ItemChangeSourceBinding>(context) {
+
+    private var modernMenuPopup: ModernActionPopup.Handle? = null
+    private val primaryTextColor = context.primaryTextColor
+    private val secondaryTextColor = context.secondaryTextColor
+    private val uiTypeface = context.uiTypeface()
+
+    override val diffItemCallback = object : DiffUtil.ItemCallback<SearchBook>() {
+        override fun areItemsTheSame(oldItem: SearchBook, newItem: SearchBook): Boolean {
+            return oldItem.bookUrl == newItem.bookUrl
+        }
+
+        override fun areContentsTheSame(oldItem: SearchBook, newItem: SearchBook): Boolean {
+            return oldItem.originName == newItem.originName
+                    && oldItem.getDisplayLastChapterTitle() == newItem.getDisplayLastChapterTitle()
+                    && oldItem.chapterWordCountText == newItem.chapterWordCountText
+                    && oldItem.respondTime == newItem.respondTime
+        }
+
+    }
+
+    override fun getViewBinding(parent: ViewGroup): ItemChangeSourceBinding {
+        return ItemChangeSourceBinding.inflate(inflater, parent, false)
+    }
+
+    override fun convert(
+        holder: ItemViewHolder,
+        binding: ItemChangeSourceBinding,
+        item: SearchBook,
+        payloads: MutableList<Any>
+    ) {
+        binding.apply {
+            tvOrigin.typeface = uiTypeface
+            tvAuthor.typeface = uiTypeface
+            tvLast.typeface = uiTypeface
+            tvCurrentChapterWordCount.typeface = uiTypeface
+            tvRespondTime.typeface = uiTypeface
+            tvOrigin.setTextColor(primaryTextColor)
+            tvAuthor.setTextColor(secondaryTextColor)
+            tvLast.setTextColor(secondaryTextColor)
+            tvCurrentChapterWordCount.setTextColor(secondaryTextColor)
+            tvRespondTime.setTextColor(secondaryTextColor)
+            ivChecked.drawable?.let { DrawableCompat.setTint(it, primaryTextColor) }
+            if (payloads.isEmpty()) {
+                tvOrigin.text = item.originName
+                tvAuthor.text = item.author
+                tvLast.text = item.getDisplayLastChapterTitle()
+                tvCurrentChapterWordCount.text = item.chapterWordCountText
+                tvRespondTime.text = context.getString(R.string.respondTime, item.respondTime)
+                if (callBack.oldBookUrl == item.bookUrl) {
+                    ivChecked.visible()
+                } else {
+                    ivChecked.invisible()
+                }
+            } else {
+                for (i in payloads.indices) {
+                    val bundle = payloads[i] as Bundle
+                    bundle.keySet().forEach {
+                        when (it) {
+                            "name" -> tvOrigin.text = item.originName
+                            "latest" -> tvLast.text = item.getDisplayLastChapterTitle()
+                            "upCurSource" -> if (callBack.oldBookUrl == item.bookUrl) {
+                                ivChecked.visible()
+                            } else {
+                                ivChecked.invisible()
+                            }
+                        }
+                    }
+                }
+            }
+            val score = callBack.getBookScore(item)
+            if (score > 0) {
+                binding.ivBad.gone()
+                binding.ivGood.visible()
+                DrawableCompat.setTint(
+                    binding.ivGood.drawable,
+                    appCtx.getCompatColor(R.color.md_red_A200)
+                )
+                DrawableCompat.setTint(
+                    binding.ivBad.drawable,
+                    appCtx.getCompatColor(R.color.md_blue_100)
+                )
+            } else if (score < 0) {
+                binding.ivGood.gone()
+                binding.ivBad.visible()
+                DrawableCompat.setTint(
+                    binding.ivGood.drawable,
+                    appCtx.getCompatColor(R.color.md_red_100)
+                )
+                DrawableCompat.setTint(
+                    binding.ivBad.drawable,
+                    appCtx.getCompatColor(R.color.md_blue_A200)
+                )
+            } else {
+                binding.ivGood.visible()
+                binding.ivBad.visible()
+                DrawableCompat.setTint(
+                    binding.ivGood.drawable,
+                    appCtx.getCompatColor(R.color.md_red_100)
+                )
+                DrawableCompat.setTint(
+                    binding.ivBad.drawable,
+                    appCtx.getCompatColor(R.color.md_blue_100)
+                )
+            }
+
+            if (AppConfig.changeSourceLoadWordCount && !item.chapterWordCountText.isNullOrBlank()) {
+                tvCurrentChapterWordCount.visible()
+            } else {
+                tvCurrentChapterWordCount.gone()
+            }
+
+            if (AppConfig.changeSourceLoadWordCount && item.respondTime >= 0) {
+                tvRespondTime.visible()
+            } else {
+                tvRespondTime.gone()
+            }
+        }
+    }
+
+    override fun registerListener(holder: ItemViewHolder, binding: ItemChangeSourceBinding) {
+        binding.ivGood.setOnClickListener {
+            if (binding.ivBad.isVisible) {
+                DrawableCompat.setTint(
+                    binding.ivGood.drawable,
+                    appCtx.getCompatColor(R.color.md_red_A200)
+                )
+                binding.ivBad.gone()
+                getItem(holder.layoutPosition)?.let {
+                    callBack.setBookScore(it, 1)
+                }
+            } else {
+                DrawableCompat.setTint(
+                    binding.ivGood.drawable,
+                    appCtx.getCompatColor(R.color.md_red_100)
+                )
+                binding.ivBad.visible()
+                getItem(holder.layoutPosition)?.let {
+                    callBack.setBookScore(it, 0)
+                }
+            }
+        }
+        binding.ivBad.setOnClickListener {
+            if (binding.ivGood.isVisible) {
+                DrawableCompat.setTint(
+                    binding.ivBad.drawable,
+                    appCtx.getCompatColor(R.color.md_blue_A200)
+                )
+                binding.ivGood.gone()
+                getItem(holder.layoutPosition)?.let {
+                    callBack.setBookScore(it, -1)
+                }
+            } else {
+                DrawableCompat.setTint(
+                    binding.ivBad.drawable,
+                    appCtx.getCompatColor(R.color.md_blue_100)
+                )
+                binding.ivGood.visible()
+                getItem(holder.layoutPosition)?.let {
+                    callBack.setBookScore(it, 0)
+                }
+            }
+        }
+        holder.itemView.setOnClickListener {
+            getItem(holder.layoutPosition)?.let {
+                if (it.bookUrl != callBack.oldBookUrl) {
+                    callBack.changeTo(it)
+                }
+            }
+        }
+        holder.itemView.onLongClick {
+            showMenu(holder.itemView, getItem(holder.layoutPosition))
+        }
+    }
+
+    private fun showMenu(view: View, searchBook: SearchBook?) {
+        searchBook ?: return
+        modernMenuPopup = ModernActionPopup.showFromMenu(
+            view,
+            R.menu.change_source_item,
+            modernMenuPopup
+        ) {
+            when (it.itemId) {
+                R.id.menu_top_source -> {
+                    callBack.topSource(searchBook)
+                }
+
+                R.id.menu_bottom_source -> {
+                    callBack.bottomSource(searchBook)
+                }
+
+                R.id.menu_edit_source -> {
+                    callBack.editSource(searchBook)
+                }
+
+                R.id.menu_disable_source -> {
+                    callBack.disableSource(searchBook)
+                }
+
+                R.id.menu_delete_source -> context.alert(R.string.draw) {
+                    setMessage(context.getString(R.string.sure_del) + "\n" + searchBook.originName)
+                    noButton()
+                    yesButton {
+                        callBack.deleteSource(searchBook)
+                        updateItems(0, itemCount, listOf<Int>())
+                    }
+                }
+            }
+            true
+        }
+    }
+
+    interface CallBack {
+        val oldBookUrl: String?
+        fun changeTo(searchBook: SearchBook)
+        fun topSource(searchBook: SearchBook)
+        fun bottomSource(searchBook: SearchBook)
+        fun editSource(searchBook: SearchBook)
+        fun disableSource(searchBook: SearchBook)
+        fun deleteSource(searchBook: SearchBook)
+        fun setBookScore(searchBook: SearchBook, score: Int)
+        fun getBookScore(searchBook: SearchBook): Int
+    }
+}

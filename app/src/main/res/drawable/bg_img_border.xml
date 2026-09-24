@@ -1,1 +1,13 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHNoYXBlIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCI+CiAgICA8c29saWQgYW5kcm9pZDpjb2xvcj0iQGNvbG9yL2JhY2tncm91bmQiIC8+CiAgICA8c3Ryb2tlCiAgICAgICAgYW5kcm9pZDp3aWR0aD0iMWRwIgogICAgICAgIGFuZHJvaWQ6Y29sb3I9IkBjb2xvci9iZ19kaXZpZGVyX2xpbmUiIC8+CiAgICA8Y29ybmVycyBhbmRyb2lkOnJhZGl1cz0iMWRwIiAvPgogICAgPHBhZGRpbmcKICAgICAgICBhbmRyb2lkOmxlZnQ9IjBkcCIKICAgICAgICBhbmRyb2lkOnRvcD0iMGRwIgogICAgICAgIGFuZHJvaWQ6cmlnaHQ9IjBkcCIKICAgICAgICBhbmRyb2lkOmJvdHRvbT0iMGRwIiAvPgo8L3NoYXBlPg==
+<?xml version="1.0" encoding="UTF-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/background" />
+    <stroke
+        android:width="1dp"
+        android:color="@color/bg_divider_line" />
+    <corners android:radius="1dp" />
+    <padding
+        android:left="0dp"
+        android:top="0dp"
+        android:right="0dp"
+        android:bottom="0dp" />
+</shape>

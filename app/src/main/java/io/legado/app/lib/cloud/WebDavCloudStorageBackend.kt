@@ -1,1 +1,211 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5jbG91ZAoKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcExvZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5QcmVmZXJLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLk5vU3RhY2tUcmFjZUV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmNvbmZpZy5BcHBDb25maWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLndlYmRhdi5BdXRob3JpemF0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi53ZWJkYXYuV2ViRGF2CmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi53ZWJkYXYuV2ViRGF2RXhjZXB0aW9uCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLnJlbW90ZS5SZW1vdGVCb29rV2ViRGF2CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZTdHJpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMucmVtb3ZlUHJlZgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zeW5jLk11dGV4CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuc3luYy53aXRoTG9jawppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGtvdGxpbi5zeXN0ZW0ubWVhc3VyZVRpbWVNaWxsaXMKCmNsYXNzIFdlYkRhdkNsb3VkU3RvcmFnZUJhY2tlbmQgOiBDbG91ZFN0b3JhZ2VCYWNrZW5kIHsKCiAgICBwcml2YXRlIGRhdGEgY2xhc3MgV2ViRGF2Q29uZmlnKAogICAgICAgIHZhbCByb290VXJsOiBTdHJpbmcsCiAgICAgICAgdmFsIGFjY291bnQ6IFN0cmluZywKICAgICAgICB2YWwgcGFzc3dvcmQ6IFN0cmluZwogICAgKQoKICAgIHByaXZhdGUgZGF0YSBjbGFzcyBDb25maWd1cmVkV2ViRGF2KAogICAgICAgIHZhbCBjb25maWc6IFdlYkRhdkNvbmZpZywKICAgICAgICB2YWwgYXV0aG9yaXphdGlvbjogQXV0aG9yaXphdGlvbiwKICAgICAgICB2YWwgcm9vdFJlYWR5OiBCb29sZWFuID0gZmFsc2UKICAgICkKCiAgICBwcml2YXRlIHZhbCBkZWZhdWx0V2ViRGF2VXJsID0gImh0dHBzOi8vZGF2LmppYW5ndW95dW4uY29tL2Rhdi8iCiAgICBwcml2YXRlIHZhbCBjb25maWdNdXRleCA9IE11dGV4KCkKICAgIEBWb2xhdGlsZQogICAgcHJpdmF0ZSB2YXIgY29uZmlndXJlZFdlYkRhdjogQ29uZmlndXJlZFdlYkRhdj8gPSBudWxsCiAgICB2YXIgZGVmYXVsdEJvb2tXZWJEYXY6IFJlbW90ZUJvb2tXZWJEYXY/ID0gbnVsbAogICAgICAgIHByaXZhdGUgc2V0CgogICAgb3ZlcnJpZGUgdmFsIGlzT2s6IEJvb2xlYW4KICAgICAgICBnZXQoKSA9IGxhdGVzdENvbmZpZ09yTnVsbCgpICE9IG51bGwKCiAgICBvdmVycmlkZSB2YWwgaXNKaWFuR3VvWXVuOiBCb29sZWFuCiAgICAgICAgZ2V0KCkgPSAoY29uZmlndXJlZFdlYkRhdj8uY29uZmlnPy5yb290VXJsID86IG5vcm1hbGl6ZWRSb290VXJsKCkpLnN0YXJ0c1dpdGgoZGVmYXVsdFdlYkRhdlVybCwgdHJ1ZSkKCiAgICBwcml2YXRlIGZ1biBub3JtYWxpemVkUm9vdFVybCgpOiBTdHJpbmcgewogICAgICAgIHZhbCBjb25maWdVcmwgPSBhcHBDdHguZ2V0UHJlZlN0cmluZyhQcmVmZXJLZXkud2ViRGF2VXJsKT8udHJpbSgpCiAgICAgICAgdmFyIHVybCA9IGlmIChjb25maWdVcmwuaXNOdWxsT3JFbXB0eSgpKSBkZWZhdWx0V2ViRGF2VXJsIGVsc2UgY29uZmlnVXJsCiAgICAgICAgaWYgKCF1cmwuZW5kc1dpdGgoIi8iKSkgdXJsID0gIiR1cmwvIgogICAgICAgIEFwcENvbmZpZy53ZWJEYXZEaXI/LnRyaW0oKT8ubGV0IHsKICAgICAgICAgICAgaWYgKGl0LmlzTm90RW1wdHkoKSkgdXJsID0gIiR1cmwkaXQvIgogICAgICAgIH0KICAgICAgICByZXR1cm4gdXJsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gbGF0ZXN0Q29uZmlnT3JOdWxsKCk6IFdlYkRhdkNvbmZpZz8gewogICAgICAgIHZhbCBhY2NvdW50ID0gYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LndlYkRhdkFjY291bnQpPy50cmltKCkub3JFbXB0eSgpCiAgICAgICAgdmFsIHBhc3N3b3JkID0gYXBwQ3R4LmdldFByZWZTdHJpbmcoUHJlZmVyS2V5LndlYkRhdlBhc3N3b3JkKS5vckVtcHR5KCkKICAgICAgICBpZiAoYWNjb3VudC5pc0VtcHR5KCkgfHwgcGFzc3dvcmQuaXNFbXB0eSgpKSByZXR1cm4gbnVsbAogICAgICAgIHJldHVybiBXZWJEYXZDb25maWcoCiAgICAgICAgICAgIHJvb3RVcmwgPSBub3JtYWxpemVkUm9vdFVybCgpLAogICAgICAgICAgICBhY2NvdW50ID0gYWNjb3VudCwKICAgICAgICAgICAgcGFzc3dvcmQgPSBwYXNzd29yZAogICAgICAgICkKICAgIH0KCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biB1cENvbmZpZygpIHsKICAgICAgICBlbnN1cmVDb25maWd1cmVkKHJlcXVpcmVkID0gZmFsc2UsIHByZXBhcmVSb290ID0gZmFsc2UsIGNoZWNrQXV0aCA9IGZhbHNlKQogICAgfQoKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGNoZWNrKCkgewogICAgICAgIHZhbCB3ZWJEYXYgPSBlbnN1cmVDb25maWd1cmVkKHByZXBhcmVSb290ID0gZmFsc2UsIGNoZWNrQXV0aCA9IGZhbHNlKQogICAgICAgIGNoZWNrQXV0aG9yaXphdGlvbih3ZWJEYXYuY29uZmlnLnJvb3RVcmwsIHdlYkRhdi5hdXRob3JpemF0aW9uKQogICAgfQoKICAgIHByaXZhdGUgc3VzcGVuZCBmdW4gY2hlY2tBdXRob3JpemF0aW9uKHJvb3RVcmw6IFN0cmluZywgYXV0aDogQXV0aG9yaXphdGlvbikgewogICAgICAgIGlmICghV2ViRGF2KHJvb3RVcmwsIGF1dGgpLmNoZWNrKCkpIHsKICAgICAgICAgICAgY29uZmlndXJlZFdlYkRhdiA9IG51bGwKICAgICAgICAgICAgZGVmYXVsdEJvb2tXZWJEYXYgPSBudWxsCiAgICAgICAgICAgIGFwcEN0eC5yZW1vdmVQcmVmKFByZWZlcktleS53ZWJEYXZQYXNzd29yZCkKICAgICAgICAgICAgYXBwQ3R4LnRvYXN0T25VaShSLnN0cmluZy53ZWJkYXZfYXBwbGljYXRpb25fYXV0aG9yaXphdGlvbl9lcnJvcikKICAgICAgICAgICAgdGhyb3cgV2ViRGF2RXhjZXB0aW9uKGFwcEN0eC5nZXRTdHJpbmcoUi5zdHJpbmcud2ViZGF2X2FwcGxpY2F0aW9uX2F1dGhvcml6YXRpb25fZXJyb3IpKQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIG1ha2VSb290RGlycyhyb290VXJsOiBTdHJpbmcsIGF1dGg6IEF1dGhvcml6YXRpb24pIHsKICAgICAgICB2YWwgZWxhcHNlZCA9IG1lYXN1cmVUaW1lTWlsbGlzIHsKICAgICAgICAgICAgbGlzdE9mKCIiLCAiYm9va1Byb2dyZXNzLyIsICJib29rcy8iLCAiYmFja2dyb3VuZC8iLCAidGhlbWVzLyIsICJuYXZpZ2F0aW9uQmFycy8iLCAidG9wQmFycy8iLCAiY292ZXJDb2xsZWN0aW9ucy8iLCAiYnViYmxlcy8iKQogICAgICAgICAgICAgICAgLmZvckVhY2ggeyBXZWJEYXYocm9vdFVybCArIGl0LCBhdXRoKS5tYWtlQXNEaXIoKSB9CiAgICAgICAgfQogICAgICAgIEFwcExvZy5wdXQoIldlYkRBVuebruW9leWIneWni+WMluWujOaIkDogJHtlbGFwc2VkfW1zIikKICAgIH0KCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBtYWtlRGlyKHBhdGg6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHZhbCB3ZWJEYXYgPSBlbnN1cmVDb25maWd1cmVkKHByZXBhcmVSb290ID0gZmFsc2UpCiAgICAgICAgcmV0dXJuIFdlYkRhdihyZXNvbHZlKHdlYkRhdi5jb25maWcucm9vdFVybCwgcGF0aCksIHdlYkRhdi5hdXRob3JpemF0aW9uKS5tYWtlQXNEaXIoKQogICAgfQoKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGxpc3RGaWxlcyhwYXRoOiBTdHJpbmcpOiBMaXN0PENsb3VkU3RvcmFnZUZpbGU+IHsKICAgICAgICB2YWwgd2ViRGF2ID0gZW5zdXJlQ29uZmlndXJlZChwcmVwYXJlUm9vdCA9IGZhbHNlKQogICAgICAgIHZhciBmaWxlcyA9IGVtcHR5TGlzdDxDbG91ZFN0b3JhZ2VGaWxlPigpCiAgICAgICAgdmFsIGVsYXBzZWQgPSBtZWFzdXJlVGltZU1pbGxpcyB7CiAgICAgICAgICAgIGZpbGVzID0gV2ViRGF2KHJlc29sdmUod2ViRGF2LmNvbmZpZy5yb290VXJsLCBwYXRoKSwgd2ViRGF2LmF1dGhvcml6YXRpb24pLmxpc3RGaWxlcygpLm1hcCB7CiAgICAgICAgICAgICAgICBDbG91ZFN0b3JhZ2VGaWxlKAogICAgICAgICAgICAgICAgICAgIHBhdGggPSBpdC5wYXRoLAogICAgICAgICAgICAgICAgICAgIGRpc3BsYXlOYW1lID0gaXQuZGlzcGxheU5hbWUsCiAgICAgICAgICAgICAgICAgICAgc2l6ZSA9IGl0LnNpemUsCiAgICAgICAgICAgICAgICAgICAgbGFzdE1vZGlmeSA9IGl0Lmxhc3RNb2RpZnksCiAgICAgICAgICAgICAgICAgICAgaXNEaXIgPSBpdC5pc0RpcgogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIEFwcExvZy5wdXQoIldlYkRBVuWIl+WHuuebruW9leWujOaIkDogcGF0aD0kcGF0aCwgY291bnQ9JHtmaWxlcy5zaXplfSwgJHtlbGFwc2VkfW1zIikKICAgICAgICByZXR1cm4gZmlsZXMKICAgIH0KCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBleGlzdHMocGF0aDogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIHdlYkRhdiA9IGVuc3VyZUNvbmZpZ3VyZWQocHJlcGFyZVJvb3QgPSBmYWxzZSkKICAgICAgICByZXR1cm4gV2ViRGF2KHJlc29sdmUod2ViRGF2LmNvbmZpZy5yb290VXJsLCBwYXRoKSwgd2ViRGF2LmF1dGhvcml6YXRpb24pLmV4aXN0cygpCiAgICB9CgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gdXBsb2FkKHBhdGg6IFN0cmluZywgbG9jYWxQYXRoOiBTdHJpbmcsIGNvbnRlbnRUeXBlOiBTdHJpbmcpIHsKICAgICAgICB2YWwgd2ViRGF2ID0gZW5zdXJlQ29uZmlndXJlZCgpCiAgICAgICAgV2ViRGF2KHJlc29sdmUod2ViRGF2LmNvbmZpZy5yb290VXJsLCBwYXRoKSwgd2ViRGF2LmF1dGhvcml6YXRpb24pLnVwbG9hZChsb2NhbFBhdGgsIGNvbnRlbnRUeXBlKQogICAgfQoKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIHVwbG9hZChwYXRoOiBTdHJpbmcsIGZpbGU6IEZpbGUsIGNvbnRlbnRUeXBlOiBTdHJpbmcpIHsKICAgICAgICB2YWwgd2ViRGF2ID0gZW5zdXJlQ29uZmlndXJlZCgpCiAgICAgICAgV2ViRGF2KHJlc29sdmUod2ViRGF2LmNvbmZpZy5yb290VXJsLCBwYXRoKSwgd2ViRGF2LmF1dGhvcml6YXRpb24pLnVwbG9hZChmaWxlLCBjb250ZW50VHlwZSkKICAgIH0KCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biB1cGxvYWQocGF0aDogU3RyaW5nLCBieXRlQXJyYXk6IEJ5dGVBcnJheSwgY29udGVudFR5cGU6IFN0cmluZykgewogICAgICAgIHZhbCB3ZWJEYXYgPSBlbnN1cmVDb25maWd1cmVkKCkKICAgICAgICBXZWJEYXYocmVzb2x2ZSh3ZWJEYXYuY29uZmlnLnJvb3RVcmwsIHBhdGgpLCB3ZWJEYXYuYXV0aG9yaXphdGlvbikudXBsb2FkKGJ5dGVBcnJheSwgY29udGVudFR5cGUpCiAgICB9CgogICAgb3ZlcnJpZGUgc3VzcGVuZCBmdW4gdXBsb2FkKHBhdGg6IFN0cmluZywgdXJpOiBVcmksIGNvbnRlbnRUeXBlOiBTdHJpbmcpIHsKICAgICAgICB2YWwgd2ViRGF2ID0gZW5zdXJlQ29uZmlndXJlZCgpCiAgICAgICAgV2ViRGF2KHJlc29sdmUod2ViRGF2LmNvbmZpZy5yb290VXJsLCBwYXRoKSwgd2ViRGF2LmF1dGhvcml6YXRpb24pLnVwbG9hZCh1cmksIGNvbnRlbnRUeXBlKQogICAgfQoKICAgIG92ZXJyaWRlIHN1c3BlbmQgZnVuIGRvd25sb2FkKHBhdGg6IFN0cmluZyk6IEJ5dGVBcnJheSB7CiAgICAgICAgdmFsIHdlYkRhdiA9IGVuc3VyZUNvbmZpZ3VyZWQocHJlcGFyZVJvb3QgPSBmYWxzZSkKICAgICAgICByZXR1cm4gV2ViRGF2KHJlc29sdmUod2ViRGF2LmNvbmZpZy5yb290VXJsLCBwYXRoKSwgd2ViRGF2LmF1dGhvcml6YXRpb24pLmRvd25sb2FkKCkKICAgIH0KCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBkb3dubG9hZFRvKHBhdGg6IFN0cmluZywgZmlsZTogRmlsZSwgcmVwbGFjZUV4aXN0aW5nOiBCb29sZWFuKSB7CiAgICAgICAgZmlsZS5wYXJlbnRGaWxlPy5ta2RpcnMoKQogICAgICAgIHZhbCB3ZWJEYXYgPSBlbnN1cmVDb25maWd1cmVkKHByZXBhcmVSb290ID0gZmFsc2UpCiAgICAgICAgV2ViRGF2KHJlc29sdmUod2ViRGF2LmNvbmZpZy5yb290VXJsLCBwYXRoKSwgd2ViRGF2LmF1dGhvcml6YXRpb24pLmRvd25sb2FkVG8oZmlsZS5hYnNvbHV0ZVBhdGgsIHJlcGxhY2VFeGlzdGluZykKICAgIH0KCiAgICBvdmVycmlkZSBzdXNwZW5kIGZ1biBkZWxldGUocGF0aDogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIHdlYkRhdiA9IGVuc3VyZUNvbmZpZ3VyZWQocHJlcGFyZVJvb3QgPSBmYWxzZSkKICAgICAgICByZXR1cm4gV2ViRGF2KHJlc29sdmUod2ViRGF2LmNvbmZpZy5yb290VXJsLCBwYXRoKSwgd2ViRGF2LmF1dGhvcml6YXRpb24pLmRlbGV0ZSgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVzb2x2ZShyb290VXJsOiBTdHJpbmcsIHBhdGg6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHJvb3RVcmwgKyBwYXRoLnRyaW1TdGFydCgnLycpCiAgICB9CgogICAgcHJpdmF0ZSBzdXNwZW5kIGZ1biBlbnN1cmVDb25maWd1cmVkKAogICAgICAgIHJlcXVpcmVkOiBCb29sZWFuID0gdHJ1ZSwKICAgICAgICBwcmVwYXJlUm9vdDogQm9vbGVhbiA9IHRydWUsCiAgICAgICAgY2hlY2tBdXRoOiBCb29sZWFuID0gdHJ1ZQogICAgKTogQ29uZmlndXJlZFdlYkRhdiB7CiAgICAgICAgdmFsIGxhdGVzdENvbmZpZyA9IGxhdGVzdENvbmZpZ09yTnVsbCgpCiAgICAgICAgaWYgKGxhdGVzdENvbmZpZyA9PSBudWxsKSB7CiAgICAgICAgICAgIGNvbmZpZ3VyZWRXZWJEYXYgPSBudWxsCiAgICAgICAgICAgIGRlZmF1bHRCb29rV2ViRGF2ID0gbnVsbAogICAgICAgICAgICBpZiAocmVxdWlyZWQpIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigiV2ViREFWIG5vdCBjb25maWd1cmVkIikKICAgICAgICAgICAgcmV0dXJuIENvbmZpZ3VyZWRXZWJEYXYoV2ViRGF2Q29uZmlnKG5vcm1hbGl6ZWRSb290VXJsKCksICIiLCAiIiksIEF1dGhvcml6YXRpb24oIiIsICIiKSkKICAgICAgICB9CiAgICAgICAgY29uZmlndXJlZFdlYkRhdj8udGFrZUlmIHsgaXQuY29uZmlnID09IGxhdGVzdENvbmZpZyB9Py5sZXQgeyBjb25maWd1cmVkIC0+CiAgICAgICAgICAgIGlmICghcHJlcGFyZVJvb3QgfHwgY29uZmlndXJlZC5yb290UmVhZHkpIHJldHVybiBjb25maWd1cmVkCiAgICAgICAgfQogICAgICAgIHJldHVybiBjb25maWdNdXRleC53aXRoTG9jayB7CiAgICAgICAgICAgIHZhbCBsb2NrZWRDb25maWcgPSBsYXRlc3RDb25maWdPck51bGwoKQogICAgICAgICAgICBpZiAobG9ja2VkQ29uZmlnID09IG51bGwpIHsKICAgICAgICAgICAgICAgIGNvbmZpZ3VyZWRXZWJEYXYgPSBudWxsCiAgICAgICAgICAgICAgICBkZWZhdWx0Qm9va1dlYkRhdiA9IG51bGwKICAgICAgICAgICAgICAgIGlmIChyZXF1aXJlZCkgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCJXZWJEQVYgbm90IGNvbmZpZ3VyZWQiKQogICAgICAgICAgICAgICAgcmV0dXJuQHdpdGhMb2NrIENvbmZpZ3VyZWRXZWJEYXYoV2ViRGF2Q29uZmlnKG5vcm1hbGl6ZWRSb290VXJsKCksICIiLCAiIiksIEF1dGhvcml6YXRpb24oIiIsICIiKSkKICAgICAgICAgICAgfQogICAgICAgICAgICBjb25maWd1cmVkV2ViRGF2Py50YWtlSWYgeyBpdC5jb25maWcgPT0gbG9ja2VkQ29uZmlnIH0/LmxldCB7IGNvbmZpZ3VyZWQgLT4KICAgICAgICAgICAgICAgIGlmICghcHJlcGFyZVJvb3QgfHwgY29uZmlndXJlZC5yb290UmVhZHkpIHJldHVybkB3aXRoTG9jayBjb25maWd1cmVkCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGF1dGggPSBBdXRob3JpemF0aW9uKGxvY2tlZENvbmZpZy5hY2NvdW50LCBsb2NrZWRDb25maWcucGFzc3dvcmQpCiAgICAgICAgICAgIGlmIChjaGVja0F1dGggJiYgY29uZmlndXJlZFdlYkRhdj8uY29uZmlnICE9IGxvY2tlZENvbmZpZykgewogICAgICAgICAgICAgICAgY2hlY2tBdXRob3JpemF0aW9uKGxvY2tlZENvbmZpZy5yb290VXJsLCBhdXRoKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBiYXNlID0gQ29uZmlndXJlZFdlYkRhdigKICAgICAgICAgICAgICAgIGNvbmZpZyA9IGxvY2tlZENvbmZpZywKICAgICAgICAgICAgICAgIGF1dGhvcml6YXRpb24gPSBhdXRoLAogICAgICAgICAgICAgICAgcm9vdFJlYWR5ID0gY29uZmlndXJlZFdlYkRhdj8udGFrZUlmIHsgaXQuY29uZmlnID09IGxvY2tlZENvbmZpZyB9Py5yb290UmVhZHkgPT0gdHJ1ZQogICAgICAgICAgICApCiAgICAgICAgICAgIHZhbCBjb25maWd1cmVkID0gaWYgKHByZXBhcmVSb290ICYmICFiYXNlLnJvb3RSZWFkeSkgewogICAgICAgICAgICAgICAgbWFrZVJvb3REaXJzKGxvY2tlZENvbmZpZy5yb290VXJsLCBhdXRoKQogICAgICAgICAgICAgICAgYmFzZS5jb3B5KHJvb3RSZWFkeSA9IHRydWUpCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBiYXNlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgZGVmYXVsdEJvb2tXZWJEYXYgPSBSZW1vdGVCb29rV2ViRGF2KCIke2xvY2tlZENvbmZpZy5yb290VXJsfWJvb2tzLyIsIGF1dGgpCiAgICAgICAgICAgIGNvbmZpZ3VyZWRXZWJEYXYgPSBjb25maWd1cmVkCiAgICAgICAgICAgIGNvbmZpZ3VyZWQKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.lib.cloud
+
+import android.net.Uri
+import io.legado.app.R
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.PreferKey
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.webdav.Authorization
+import io.legado.app.lib.webdav.WebDav
+import io.legado.app.lib.webdav.WebDavException
+import io.legado.app.model.remote.RemoteBookWebDav
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.removePref
+import io.legado.app.utils.toastOnUi
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import splitties.init.appCtx
+import java.io.File
+import kotlin.system.measureTimeMillis
+
+class WebDavCloudStorageBackend : CloudStorageBackend {
+
+    private data class WebDavConfig(
+        val rootUrl: String,
+        val account: String,
+        val password: String
+    )
+
+    private data class ConfiguredWebDav(
+        val config: WebDavConfig,
+        val authorization: Authorization,
+        val rootReady: Boolean = false
+    )
+
+    private val defaultWebDavUrl = "https://dav.jianguoyun.com/dav/"
+    private val configMutex = Mutex()
+    @Volatile
+    private var configuredWebDav: ConfiguredWebDav? = null
+    var defaultBookWebDav: RemoteBookWebDav? = null
+        private set
+
+    override val isOk: Boolean
+        get() = latestConfigOrNull() != null
+
+    override val isJianGuoYun: Boolean
+        get() = (configuredWebDav?.config?.rootUrl ?: normalizedRootUrl()).startsWith(defaultWebDavUrl, true)
+
+    private fun normalizedRootUrl(): String {
+        val configUrl = appCtx.getPrefString(PreferKey.webDavUrl)?.trim()
+        var url = if (configUrl.isNullOrEmpty()) defaultWebDavUrl else configUrl
+        if (!url.endsWith("/")) url = "$url/"
+        AppConfig.webDavDir?.trim()?.let {
+            if (it.isNotEmpty()) url = "$url$it/"
+        }
+        return url
+    }
+
+    private fun latestConfigOrNull(): WebDavConfig? {
+        val account = appCtx.getPrefString(PreferKey.webDavAccount)?.trim().orEmpty()
+        val password = appCtx.getPrefString(PreferKey.webDavPassword).orEmpty()
+        if (account.isEmpty() || password.isEmpty()) return null
+        return WebDavConfig(
+            rootUrl = normalizedRootUrl(),
+            account = account,
+            password = password
+        )
+    }
+
+    override suspend fun upConfig() {
+        ensureConfigured(required = false, prepareRoot = false, checkAuth = false)
+    }
+
+    override suspend fun check() {
+        val webDav = ensureConfigured(prepareRoot = false, checkAuth = false)
+        checkAuthorization(webDav.config.rootUrl, webDav.authorization)
+    }
+
+    private suspend fun checkAuthorization(rootUrl: String, auth: Authorization) {
+        if (!WebDav(rootUrl, auth).check()) {
+            configuredWebDav = null
+            defaultBookWebDav = null
+            appCtx.removePref(PreferKey.webDavPassword)
+            appCtx.toastOnUi(R.string.webdav_application_authorization_error)
+            throw WebDavException(appCtx.getString(R.string.webdav_application_authorization_error))
+        }
+    }
+
+    private suspend fun makeRootDirs(rootUrl: String, auth: Authorization) {
+        val elapsed = measureTimeMillis {
+            listOf("", "bookProgress/", "books/", "background/", "themes/", "navigationBars/", "topBars/", "coverCollections/", "bubbles/")
+                .forEach { WebDav(rootUrl + it, auth).makeAsDir() }
+        }
+        AppLog.put("WebDAV目录初始化完成: ${elapsed}ms")
+    }
+
+    override suspend fun makeDir(path: String): Boolean {
+        val webDav = ensureConfigured(prepareRoot = false)
+        return WebDav(resolve(webDav.config.rootUrl, path), webDav.authorization).makeAsDir()
+    }
+
+    override suspend fun listFiles(path: String): List<CloudStorageFile> {
+        val webDav = ensureConfigured(prepareRoot = false)
+        var files = emptyList<CloudStorageFile>()
+        val elapsed = measureTimeMillis {
+            files = WebDav(resolve(webDav.config.rootUrl, path), webDav.authorization).listFiles().map {
+                CloudStorageFile(
+                    path = it.path,
+                    displayName = it.displayName,
+                    size = it.size,
+                    lastModify = it.lastModify,
+                    isDir = it.isDir
+                )
+            }
+        }
+        AppLog.put("WebDAV列出目录完成: path=$path, count=${files.size}, ${elapsed}ms")
+        return files
+    }
+
+    override suspend fun exists(path: String): Boolean {
+        val webDav = ensureConfigured(prepareRoot = false)
+        return WebDav(resolve(webDav.config.rootUrl, path), webDav.authorization).exists()
+    }
+
+    override suspend fun upload(path: String, localPath: String, contentType: String) {
+        val webDav = ensureConfigured()
+        WebDav(resolve(webDav.config.rootUrl, path), webDav.authorization).upload(localPath, contentType)
+    }
+
+    override suspend fun upload(path: String, file: File, contentType: String) {
+        val webDav = ensureConfigured()
+        WebDav(resolve(webDav.config.rootUrl, path), webDav.authorization).upload(file, contentType)
+    }
+
+    override suspend fun upload(path: String, byteArray: ByteArray, contentType: String) {
+        val webDav = ensureConfigured()
+        WebDav(resolve(webDav.config.rootUrl, path), webDav.authorization).upload(byteArray, contentType)
+    }
+
+    override suspend fun upload(path: String, uri: Uri, contentType: String) {
+        val webDav = ensureConfigured()
+        WebDav(resolve(webDav.config.rootUrl, path), webDav.authorization).upload(uri, contentType)
+    }
+
+    override suspend fun download(path: String): ByteArray {
+        val webDav = ensureConfigured(prepareRoot = false)
+        return WebDav(resolve(webDav.config.rootUrl, path), webDav.authorization).download()
+    }
+
+    override suspend fun downloadTo(path: String, file: File, replaceExisting: Boolean) {
+        file.parentFile?.mkdirs()
+        val webDav = ensureConfigured(prepareRoot = false)
+        WebDav(resolve(webDav.config.rootUrl, path), webDav.authorization).downloadTo(file.absolutePath, replaceExisting)
+    }
+
+    override suspend fun delete(path: String): Boolean {
+        val webDav = ensureConfigured(prepareRoot = false)
+        return WebDav(resolve(webDav.config.rootUrl, path), webDav.authorization).delete()
+    }
+
+    private fun resolve(rootUrl: String, path: String): String {
+        return rootUrl + path.trimStart('/')
+    }
+
+    private suspend fun ensureConfigured(
+        required: Boolean = true,
+        prepareRoot: Boolean = true,
+        checkAuth: Boolean = true
+    ): ConfiguredWebDav {
+        val latestConfig = latestConfigOrNull()
+        if (latestConfig == null) {
+            configuredWebDav = null
+            defaultBookWebDav = null
+            if (required) throw NoStackTraceException("WebDAV not configured")
+            return ConfiguredWebDav(WebDavConfig(normalizedRootUrl(), "", ""), Authorization("", ""))
+        }
+        configuredWebDav?.takeIf { it.config == latestConfig }?.let { configured ->
+            if (!prepareRoot || configured.rootReady) return configured
+        }
+        return configMutex.withLock {
+            val lockedConfig = latestConfigOrNull()
+            if (lockedConfig == null) {
+                configuredWebDav = null
+                defaultBookWebDav = null
+                if (required) throw NoStackTraceException("WebDAV not configured")
+                return@withLock ConfiguredWebDav(WebDavConfig(normalizedRootUrl(), "", ""), Authorization("", ""))
+            }
+            configuredWebDav?.takeIf { it.config == lockedConfig }?.let { configured ->
+                if (!prepareRoot || configured.rootReady) return@withLock configured
+            }
+            val auth = Authorization(lockedConfig.account, lockedConfig.password)
+            if (checkAuth && configuredWebDav?.config != lockedConfig) {
+                checkAuthorization(lockedConfig.rootUrl, auth)
+            }
+            val base = ConfiguredWebDav(
+                config = lockedConfig,
+                authorization = auth,
+                rootReady = configuredWebDav?.takeIf { it.config == lockedConfig }?.rootReady == true
+            )
+            val configured = if (prepareRoot && !base.rootReady) {
+                makeRootDirs(lockedConfig.rootUrl, auth)
+                base.copy(rootReady = true)
+            } else {
+                base
+            }
+            defaultBookWebDav = RemoteBookWebDav("${lockedConfig.rootUrl}books/", auth)
+            configuredWebDav = configured
+            configured
+        }
+    }
+}

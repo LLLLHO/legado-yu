@@ -1,1 +1,31 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmNvbnN0YW50CgpAU3VwcHJlc3MoIkNvbnN0UHJvcGVydHlOYW1lIikKb2JqZWN0IEludGVudEFjdGlvbiB7CiAgICBjb25zdCB2YWwgc3RhcnQgPSAic3RhcnQiCiAgICBjb25zdCB2YWwgcGxheSA9ICJwbGF5IgogICAgY29uc3QgdmFsIHBsYXlOZXcgPSAicGxheU5ldyIKICAgIGNvbnN0IHZhbCBzdG9wID0gInN0b3AiCiAgICBjb25zdCB2YWwgc3RvcFJlYXNvbiA9ICJzdG9wUmVhc29uIgogICAgY29uc3QgdmFsIHN0b3BSZWFzb25Cb29rU3dpdGNoID0gImJvb2tTd2l0Y2giCiAgICBjb25zdCB2YWwgcmVzdW1lID0gInJlc3VtZSIKICAgIGNvbnN0IHZhbCBwYXVzZSA9ICJwYXVzZSIKICAgIGNvbnN0IHZhbCBhZGRUaW1lciA9ICJhZGRUaW1lciIKICAgIGNvbnN0IHZhbCBzZXRUaW1lciA9ICJzZXRUaW1lciIKICAgIGNvbnN0IHZhbCBwcmV2UGFyYWdyYXBoID0gInByZXZQYXJhZ3JhcGgiCiAgICBjb25zdCB2YWwgbmV4dFBhcmFncmFwaCA9ICJuZXh0UGFyYWdyYXBoIgogICAgY29uc3QgdmFsIHVwVHRzU3BlZWNoUmF0ZSA9ICJ1cFR0c1NwZWVjaFJhdGUiCiAgICBjb25zdCB2YWwgdXBUdHNQcm9ncmVzcyA9ICJ1cFR0c1Byb2dyZXNzIgogICAgY29uc3QgdmFsIGFkanVzdFByb2dyZXNzID0gImFkanVzdFByb2dyZXNzIgogICAgY29uc3QgdmFsIHNldFNwZWVkID0gInNldFNwZWVkIgogICAgY29uc3QgdmFsIHByZXYgPSAicHJldiIKICAgIGNvbnN0IHZhbCBuZXh0ID0gIm5leHQiCiAgICBjb25zdCB2YWwgc2VsZWN0Q2hhcHRlciA9ICJzZWxlY3RDaGFwdGVyIgogICAgY29uc3QgdmFsIG1vdmVUbyA9ICJtb3ZlVG8iCiAgICBjb25zdCB2YWwgcGxheUZyb21Qb3NpdGlvbiA9ICJwbGF5RnJvbVBvc2l0aW9uIgogICAgY29uc3QgdmFsIGluaXQgPSAiaW5pdCIKICAgIGNvbnN0IHZhbCByZW1vdmUgPSAicmVtb3ZlIgogICAgY29uc3QgdmFsIHN0b3BQbGF5ID0gInN0b3BQbGF5IgogICAgY29uc3QgdmFsIHJlZnJlc2hTY2hlZHVsZSA9ICJyZWZyZXNoU2NoZWR1bGUiCiAgICBjb25zdCB2YWwgcnVuQXV0b1Rhc2sgPSAicnVuQXV0b1Rhc2siCn0K
+package io.legado.app.constant
+
+@Suppress("ConstPropertyName")
+object IntentAction {
+    const val start = "start"
+    const val play = "play"
+    const val playNew = "playNew"
+    const val stop = "stop"
+    const val stopReason = "stopReason"
+    const val stopReasonBookSwitch = "bookSwitch"
+    const val resume = "resume"
+    const val pause = "pause"
+    const val addTimer = "addTimer"
+    const val setTimer = "setTimer"
+    const val prevParagraph = "prevParagraph"
+    const val nextParagraph = "nextParagraph"
+    const val upTtsSpeechRate = "upTtsSpeechRate"
+    const val upTtsProgress = "upTtsProgress"
+    const val adjustProgress = "adjustProgress"
+    const val setSpeed = "setSpeed"
+    const val prev = "prev"
+    const val next = "next"
+    const val selectChapter = "selectChapter"
+    const val moveTo = "moveTo"
+    const val playFromPosition = "playFromPosition"
+    const val init = "init"
+    const val remove = "remove"
+    const val stopPlay = "stopPlay"
+    const val refreshSchedule = "refreshSchedule"
+    const val runAutoTask = "runAutoTask"
+}

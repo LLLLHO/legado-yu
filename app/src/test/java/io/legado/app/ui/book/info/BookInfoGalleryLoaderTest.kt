@@ -1,1 +1,80 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW5mbwoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5BaUJvb2tJbWFnZVByZXZpZXcKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db21wbGV0YWJsZURlZmVycmVkCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuTm9uQ2FuY2VsbGFibGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5ydW5CbG9ja2luZwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMueWllbGQKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuKgppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEJvb2tJbmZvR2FsbGVyeUxvYWRlclRlc3QgewogICAgQFRlc3QgZnVuIGBvdmVybGFwcGluZyBtZXRhZGF0YSB1cGRhdGVzIHNoYXJlIGEgcXVlcnkgYW5kIHVzZSB0aGUgbmV3ZXN0IGNhbGxiYWNrYCgpID0gcnVuQmxvY2tpbmcgewogICAgICAgIHZhbCBnYXRlID0gQ29tcGxldGFibGVEZWZlcnJlZDxVbml0PigpCiAgICAgICAgdmFyIHF1ZXJpZXMgPSAwCiAgICAgICAgdmFsIGRlbGl2ZXJlZCA9IG11dGFibGVMaXN0T2Y8U3RyaW5nPigpCiAgICAgICAgdmFsIGxvYWRlciA9IEJvb2tJbmZvR2FsbGVyeUxvYWRlcih0aGlzLCB7CiAgICAgICAgICAgIHF1ZXJpZXMrKwogICAgICAgICAgICBnYXRlLmF3YWl0KCkKICAgICAgICAgICAgQWlCb29rSW1hZ2VQcmV2aWV3KDEyLCBlbXB0eUxpc3QoKSkKICAgICAgICB9KQogICAgICAgIGxvYWRlci5sb2FkKCJib29rIikgeyBkZWxpdmVyZWQgKz0gIm9sZCIgfQogICAgICAgIHlpZWxkKCkKICAgICAgICByZXBlYXQoMjApIHsgbG9hZGVyLmxvYWQoImJvb2siKSB7IGRlbGl2ZXJlZCArPSAibGF0ZXN0IiB9IH0KICAgICAgICBnYXRlLmNvbXBsZXRlKFVuaXQpCiAgICAgICAgeWllbGQoKQogICAgICAgIGFzc2VydEVxdWFscygxLCBxdWVyaWVzKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoImxhdGVzdCIpLCBkZWxpdmVyZWQpCiAgICB9CgogICAgQFRlc3QgZnVuIGByZXR1cm5pbmcgZnJvbSBnYWxsZXJ5IHJlcXVlc3RzIG9uZSBmcmVzaCBwYXNzIGFmdGVyIGFuIGFjdGl2ZSBxdWVyeWAoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YWwgZ2F0ZSA9IENvbXBsZXRhYmxlRGVmZXJyZWQ8VW5pdD4oKQogICAgICAgIHZhciBxdWVyaWVzID0gMAogICAgICAgIHZhbCBjb3VudHMgPSBtdXRhYmxlTGlzdE9mPEludD4oKQogICAgICAgIHZhbCBsb2FkZXIgPSBCb29rSW5mb0dhbGxlcnlMb2FkZXIodGhpcywgewogICAgICAgICAgICB2YWwgY291bnQgPSArK3F1ZXJpZXMKICAgICAgICAgICAgaWYgKGNvdW50ID09IDEpIGdhdGUuYXdhaXQoKQogICAgICAgICAgICBBaUJvb2tJbWFnZVByZXZpZXcoY291bnQsIGVtcHR5TGlzdCgpKQogICAgICAgIH0pCiAgICAgICAgbG9hZGVyLmxvYWQoImJvb2siKSB7IGNvdW50cyArPSBpdC5jb3VudCB9CiAgICAgICAgeWllbGQoKQogICAgICAgIHJlcGVhdCgxMCkgeyBsb2FkZXIubG9hZCgiYm9vayIsIGZvcmNlUmVmcmVzaCA9IHRydWUpIHsgY291bnRzICs9IGl0LmNvdW50IH0gfQogICAgICAgIGdhdGUuY29tcGxldGUoVW5pdCkKICAgICAgICB5aWVsZCgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDIsIHF1ZXJpZXMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigxLCAyKSwgY291bnRzKQogICAgfQoKICAgIEBUZXN0IGZ1biBgYSBjYW5jZWxsZWQgcXVlcnkgdGhhdCBmaW5pc2hlcyBsYXRlIGNhbm5vdCBvdmVyd3JpdGUgYSBkaWZmZXJlbnQgYm9va2AoKSA9IHJ1bkJsb2NraW5nIHsKICAgICAgICB2YWwgZ2F0ZSA9IENvbXBsZXRhYmxlRGVmZXJyZWQ8VW5pdD4oKQogICAgICAgIHZhbCBkZWxpdmVyZWQgPSBtdXRhYmxlTGlzdE9mPFN0cmluZz4oKQogICAgICAgIHZhbCBsb2FkZXIgPSBCb29rSW5mb0dhbGxlcnlMb2FkZXIodGhpcywgeyBrZXkgLT4KICAgICAgICAgICAgaWYgKGtleSA9PSAib2xkIikgd2l0aENvbnRleHQoTm9uQ2FuY2VsbGFibGUpIHsgZ2F0ZS5hd2FpdCgpIH0KICAgICAgICAgICAgQWlCb29rSW1hZ2VQcmV2aWV3KDEsIGVtcHR5TGlzdCgpKQogICAgICAgIH0pCiAgICAgICAgbG9hZGVyLmxvYWQoIm9sZCIpIHsgZGVsaXZlcmVkICs9ICJvbGQiIH0KICAgICAgICB5aWVsZCgpCiAgICAgICAgbG9hZGVyLmxvYWQoIm5ldyIpIHsgZGVsaXZlcmVkICs9ICJuZXciIH0KICAgICAgICB5aWVsZCgpCiAgICAgICAgZ2F0ZS5jb21wbGV0ZShVbml0KQogICAgICAgIHlpZWxkKCkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKCJuZXciKSwgZGVsaXZlcmVkKQogICAgfQoKICAgIEBUZXN0IGZ1biBgYSBxdWVyeSBlcnJvciBkb2VzIG5vdCBwb2lzb24gbGF0ZXIgcmVmcmVzaGVzYCgpID0gcnVuQmxvY2tpbmcgewogICAgICAgIHZhciBjYWxscyA9IDAKICAgICAgICB2YWwgZXJyb3JzID0gbXV0YWJsZUxpc3RPZjxUaHJvd2FibGU+KCkKICAgICAgICB2YWwgY291bnRzID0gbXV0YWJsZUxpc3RPZjxJbnQ+KCkKICAgICAgICB2YWwgbG9hZGVyID0gQm9va0luZm9HYWxsZXJ5TG9hZGVyKHRoaXMsIHsKICAgICAgICAgICAgaWYgKCsrY2FsbHMgPT0gMSkgZXJyb3IoInVuYXZhaWxhYmxlIikKICAgICAgICAgICAgQWlCb29rSW1hZ2VQcmV2aWV3KDMsIGVtcHR5TGlzdCgpKQogICAgICAgIH0sIGVycm9yczo6YWRkKQogICAgICAgIGxvYWRlci5sb2FkKCJib29rIikgeyBjb3VudHMgKz0gaXQuY291bnQgfQogICAgICAgIHlpZWxkKCkKICAgICAgICBsb2FkZXIubG9hZCgiYm9vayIsIGZvcmNlUmVmcmVzaCA9IHRydWUpIHsgY291bnRzICs9IGl0LmNvdW50IH0KICAgICAgICB5aWVsZCgpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIGVycm9ycy5zaXplKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoMyksIGNvdW50cykKICAgIH0KfQo=
+package io.legado.app.ui.book.info
+
+import io.legado.app.data.entities.AiBookImagePreview
+import kotlinx.coroutines.CompletableDeferred
+import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.withContext
+import kotlinx.coroutines.yield
+import org.junit.Assert.*
+import org.junit.Test
+
+class BookInfoGalleryLoaderTest {
+    @Test fun `overlapping metadata updates share a query and use the newest callback`() = runBlocking {
+        val gate = CompletableDeferred<Unit>()
+        var queries = 0
+        val delivered = mutableListOf<String>()
+        val loader = BookInfoGalleryLoader(this, {
+            queries++
+            gate.await()
+            AiBookImagePreview(12, emptyList())
+        })
+        loader.load("book") { delivered += "old" }
+        yield()
+        repeat(20) { loader.load("book") { delivered += "latest" } }
+        gate.complete(Unit)
+        yield()
+        assertEquals(1, queries)
+        assertEquals(listOf("latest"), delivered)
+    }
+
+    @Test fun `returning from gallery requests one fresh pass after an active query`() = runBlocking {
+        val gate = CompletableDeferred<Unit>()
+        var queries = 0
+        val counts = mutableListOf<Int>()
+        val loader = BookInfoGalleryLoader(this, {
+            val count = ++queries
+            if (count == 1) gate.await()
+            AiBookImagePreview(count, emptyList())
+        })
+        loader.load("book") { counts += it.count }
+        yield()
+        repeat(10) { loader.load("book", forceRefresh = true) { counts += it.count } }
+        gate.complete(Unit)
+        yield()
+        assertEquals(2, queries)
+        assertEquals(listOf(1, 2), counts)
+    }
+
+    @Test fun `a cancelled query that finishes late cannot overwrite a different book`() = runBlocking {
+        val gate = CompletableDeferred<Unit>()
+        val delivered = mutableListOf<String>()
+        val loader = BookInfoGalleryLoader(this, { key ->
+            if (key == "old") withContext(NonCancellable) { gate.await() }
+            AiBookImagePreview(1, emptyList())
+        })
+        loader.load("old") { delivered += "old" }
+        yield()
+        loader.load("new") { delivered += "new" }
+        yield()
+        gate.complete(Unit)
+        yield()
+        assertEquals(listOf("new"), delivered)
+    }
+
+    @Test fun `a query error does not poison later refreshes`() = runBlocking {
+        var calls = 0
+        val errors = mutableListOf<Throwable>()
+        val counts = mutableListOf<Int>()
+        val loader = BookInfoGalleryLoader(this, {
+            if (++calls == 1) error("unavailable")
+            AiBookImagePreview(3, emptyList())
+        }, errors::add)
+        loader.load("book") { counts += it.count }
+        yield()
+        loader.load("book", forceRefresh = true) { counts += it.count }
+        yield()
+        assertEquals(1, errors.size)
+        assertEquals(listOf(3), counts)
+    }
+}

@@ -1,1 +1,84 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEZhbHNlCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViVGVtcGxhdGVBY3RpdmVDbG9ja1Rlc3QgewogICAgQFRlc3QKICAgIGZ1biBgYSBtaW51dGUgaW4gdGhlIGJhY2tncm91bmQgZG9lcyBub3QgZXhoYXVzdCBhbiBlaWdodCBzZWNvbmQgY29tbWFuZGAoKSB7CiAgICAgICAgdmFyIHVwdGltZSA9IDEwMEwKICAgICAgICB2YWwgY2xvY2sgPSBFcHViVGVtcGxhdGVBY3RpdmVDbG9jayB7IHVwdGltZSB9CiAgICAgICAgdmFsIGRlYWRsaW5lID0gY2xvY2subm93KCkgKyA4XzAwMEwKICAgICAgICB1cHRpbWUgKz0gMl8wMDBMCiAgICAgICAgY2xvY2sucGF1c2UoKQogICAgICAgIHVwdGltZSArPSA2MF8wMDBMCiAgICAgICAgYXNzZXJ0RXF1YWxzKDZfMDAwTCwgZGVhZGxpbmUgLSBjbG9jay5ub3coKSkKICAgICAgICBjbG9jay5yZXN1bWUoKQogICAgICAgIGFzc2VydEVxdWFscyg2XzAwMEwsIGRlYWRsaW5lIC0gY2xvY2subm93KCkpCiAgICAgICAgdXB0aW1lICs9IDVfOTk5TAogICAgICAgIGFzc2VydEZhbHNlKGNsb2NrLm5vdygpID49IGRlYWRsaW5lKQogICAgICAgIHVwdGltZSsrCiAgICAgICAgYXNzZXJ0VHJ1ZShjbG9jay5ub3coKSA+PSBkZWFkbGluZSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBtdWx0aXBsZSBiYWNrZ3JvdW5kIHRyaXBzIHByZXNlcnZlIHRoZSByZW1haW5pbmcgbGF5b3V0IGJ1ZGdldGAoKSB7CiAgICAgICAgdmFyIHVwdGltZSA9IDBMCiAgICAgICAgdmFsIGNsb2NrID0gRXB1YlRlbXBsYXRlQWN0aXZlQ2xvY2sgeyB1cHRpbWUgfQogICAgICAgIHZhbCBkZWFkbGluZSA9IGNsb2NrLm5vdygpICsgNDVfMDAwTAogICAgICAgIHJlcGVhdCgzKSB7CiAgICAgICAgICAgIHVwdGltZSArPSAxMF8wMDBMCiAgICAgICAgICAgIGNsb2NrLnBhdXNlKCkKICAgICAgICAgICAgdXB0aW1lICs9IDEyMF8wMDBMCiAgICAgICAgICAgIGNsb2NrLnJlc3VtZSgpCiAgICAgICAgfQogICAgICAgIGFzc2VydEVxdWFscygxNV8wMDBMLCBkZWFkbGluZSAtIGNsb2NrLm5vdygpKQogICAgICAgIHVwdGltZSArPSAxNV8wMDBMCiAgICAgICAgYXNzZXJ0RXF1YWxzKGRlYWRsaW5lLCBjbG9jay5ub3coKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGByZXBlYXRlZCBsaWZlY3ljbGUgY2FsbGJhY2tzIGRvIG5vdCByZXN0YXJ0IGEgcGF1c2Ugb3IgZG91YmxlIHN1YnRyYWN0IGl0YCgpIHsKICAgICAgICB2YXIgdXB0aW1lID0gMjBMCiAgICAgICAgdmFsIGNsb2NrID0gRXB1YlRlbXBsYXRlQWN0aXZlQ2xvY2sgeyB1cHRpbWUgfQogICAgICAgIGNsb2NrLnJlc3VtZSgpCiAgICAgICAgY2xvY2sucGF1c2UoKQogICAgICAgIHVwdGltZSArPSAxMDBMCiAgICAgICAgY2xvY2sucGF1c2UoKQogICAgICAgIHVwdGltZSArPSAxMDBMCiAgICAgICAgY2xvY2sucmVzdW1lKCkKICAgICAgICBjbG9jay5yZXN1bWUoKQogICAgICAgIGFzc2VydEVxdWFscygyMEwsIGNsb2NrLm5vdygpKQogICAgICAgIHVwdGltZSArPSAzMEwKICAgICAgICBhc3NlcnRFcXVhbHMoNTBMLCBjbG9jay5ub3coKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwcmVwYXJhdGlvbiBzdGFydGVkIHdoaWxlIHBhdXNlZCByZWNlaXZlcyBpdHMgd2hvbGUgZm9yZWdyb3VuZCBidWRnZXRgKCkgewogICAgICAgIHZhciB1cHRpbWUgPSAxMDBMCiAgICAgICAgdmFsIGNsb2NrID0gRXB1YlRlbXBsYXRlQWN0aXZlQ2xvY2sgeyB1cHRpbWUgfQogICAgICAgIGNsb2NrLnBhdXNlKCkKICAgICAgICB1cHRpbWUgKz0gMzBfMDAwTAogICAgICAgIHZhbCBkZWFkbGluZSA9IGNsb2NrLm5vdygpICsgNjBfMDAwTAogICAgICAgIHVwdGltZSArPSA5MF8wMDBMCiAgICAgICAgY2xvY2sucmVzdW1lKCkKICAgICAgICBhc3NlcnRFcXVhbHMoNjBfMDAwTCwgZGVhZGxpbmUgLSBjbG9jay5ub3coKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBwcmV2aWV3IGFuZCByZWFkZXIgY2xvY2tzIGRvIG5vdCBzdXNwZW5kIG9uZSBhbm90aGVyYCgpIHsKICAgICAgICB2YXIgdXB0aW1lID0gMEwKICAgICAgICB2YWwgcmVhZGVyID0gRXB1YlRlbXBsYXRlQWN0aXZlQ2xvY2sgeyB1cHRpbWUgfQogICAgICAgIHZhbCBwcmV2aWV3ID0gRXB1YlRlbXBsYXRlQWN0aXZlQ2xvY2sgeyB1cHRpbWUgfQogICAgICAgIHJlYWRlci5wYXVzZSgpCiAgICAgICAgdXB0aW1lID0gMV81MDBMCiAgICAgICAgYXNzZXJ0RXF1YWxzKDBMLCByZWFkZXIubm93KCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDFfNTAwTCwgcHJldmlldy5ub3coKSkKICAgICAgICByZWFkZXIucmVzdW1lKCkKICAgICAgICB1cHRpbWUgKz0gNTAwTAogICAgICAgIGFzc2VydEVxdWFscyg1MDBMLCByZWFkZXIubm93KCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDJfMDAwTCwgcHJldmlldy5ub3coKSkKICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.template
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubTemplateActiveClockTest {
+    @Test
+    fun `a minute in the background does not exhaust an eight second command`() {
+        var uptime = 100L
+        val clock = EpubTemplateActiveClock { uptime }
+        val deadline = clock.now() + 8_000L
+        uptime += 2_000L
+        clock.pause()
+        uptime += 60_000L
+        assertEquals(6_000L, deadline - clock.now())
+        clock.resume()
+        assertEquals(6_000L, deadline - clock.now())
+        uptime += 5_999L
+        assertFalse(clock.now() >= deadline)
+        uptime++
+        assertTrue(clock.now() >= deadline)
+    }
+
+    @Test
+    fun `multiple background trips preserve the remaining layout budget`() {
+        var uptime = 0L
+        val clock = EpubTemplateActiveClock { uptime }
+        val deadline = clock.now() + 45_000L
+        repeat(3) {
+            uptime += 10_000L
+            clock.pause()
+            uptime += 120_000L
+            clock.resume()
+        }
+        assertEquals(15_000L, deadline - clock.now())
+        uptime += 15_000L
+        assertEquals(deadline, clock.now())
+    }
+
+    @Test
+    fun `repeated lifecycle callbacks do not restart a pause or double subtract it`() {
+        var uptime = 20L
+        val clock = EpubTemplateActiveClock { uptime }
+        clock.resume()
+        clock.pause()
+        uptime += 100L
+        clock.pause()
+        uptime += 100L
+        clock.resume()
+        clock.resume()
+        assertEquals(20L, clock.now())
+        uptime += 30L
+        assertEquals(50L, clock.now())
+    }
+
+    @Test
+    fun `preparation started while paused receives its whole foreground budget`() {
+        var uptime = 100L
+        val clock = EpubTemplateActiveClock { uptime }
+        clock.pause()
+        uptime += 30_000L
+        val deadline = clock.now() + 60_000L
+        uptime += 90_000L
+        clock.resume()
+        assertEquals(60_000L, deadline - clock.now())
+    }
+
+    @Test
+    fun `preview and reader clocks do not suspend one another`() {
+        var uptime = 0L
+        val reader = EpubTemplateActiveClock { uptime }
+        val preview = EpubTemplateActiveClock { uptime }
+        reader.pause()
+        uptime = 1_500L
+        assertEquals(0L, reader.now())
+        assertEquals(1_500L, preview.now())
+        reader.resume()
+        uptime += 500L
+        assertEquals(500L, reader.now())
+        assertEquals(2_000L, preview.now())
+    }
+}

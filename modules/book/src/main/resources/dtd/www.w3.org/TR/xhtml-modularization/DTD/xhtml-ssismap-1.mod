@@ -1,1 +1,28 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBTZXJ2ZXItc2lkZSBJbWFnZSBNYXAgTW9kdWxlICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1zc2lzbWFwLTEubW9kCgogICAgICAgICBUaGlzIGlzIFhIVE1MLCBhIHJlZm9ybXVsYXRpb24gb2YgSFRNTCBhcyBhIG1vZHVsYXIgWE1MIGFwcGxpY2F0aW9uLgogICAgICAgICBDb3B5cmlnaHQgMTk5OC0yMDA1IFczQyAoTUlULCBFUkNJTSwgS2VpbyksIEFsbCBSaWdodHMgUmVzZXJ2ZWQuCiAgICAgICAgIFJldmlzaW9uOiAkSWQ6IHhodG1sLXNzaXNtYXAtMS5tb2QsdiAxLjEgMjAxMC8wNy8yOSAxMzo0Mjo0OCBiZXJ0YWlscyBFeHAgJCBTTUkKCiAgICAgICAgIFRoaXMgRFREIG1vZHVsZSBpcyBpZGVudGlmaWVkIGJ5IHRoZSBQVUJMSUMgYW5kIFNZU1RFTSBpZGVudGlmaWVyczoKCiAgICAgICAgICAgUFVCTElDICItLy9XM0MvL0VMRU1FTlRTIFhIVE1MIFNlcnZlci1zaWRlIEltYWdlIE1hcHMgMS4wLy9FTiIKICAgICAgICAgICBTWVNURU0gImh0dHA6Ly93d3cudzMub3JnL01hcmtVcC9EVEQveGh0bWwtc3Npc21hcC0xLm1vZCIKCiAgICAgICAgIFJldmlzaW9uczoKICAgICMyMDAwLTEwLTIyOiBhZGRlZCBkZWNsYXJhdGlvbiBmb3IgJ2lzbWFwJyBvbiA8aW5wdXQ+CiAgICAgICAgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gU2VydmVyLXNpZGUgSW1hZ2UgTWFwcwoKICAgICAgICAgVGhpcyBhZGRzIHRoZSAnaXNtYXAnIGF0dHJpYnV0ZSB0byB0aGUgaW1nIGFuZCBpbnB1dCBlbGVtZW50cwogICAgICAgICB0byBzdXBwb3J0IHNlcnZlci1zaWRlIHByb2Nlc3Npbmcgb2YgYSB1c2VyIHNlbGVjdGlvbi4KICAgIC0tPgoKICAgIDwhQVRUTElTVCAlaW1nLnFuYW1lO2lzbWFwICAgICAgICAoIGlzbWFwICkgICAgICAgICAgICAgICAgI0lNUExJRUQ+CgogICAgPCFBVFRMSVNUICVpbnB1dC5xbmFtZTtpc21hcCAgICAgICAgKCBpc21hcCApICAgICAgICAgICAgICAgICNJTVBMSUVEPgoKICAgIDwhLS0gZW5kIG9mIHhodG1sLXNzaXNtYXAtMS5tb2QgLS0+Cg==
+<!-- ...................................................................... -->
+    <!-- XHTML Server-side Image Map Module  .................................. -->
+    <!-- file: xhtml-ssismap-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-ssismap-1.mod,v 1.1 2010/07/29 13:42:48 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Server-side Image Maps 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-ssismap-1.mod"
+
+         Revisions:
+    #2000-10-22: added declaration for 'ismap' on <input>
+         ....................................................................... -->
+
+    <!-- Server-side Image Maps
+
+         This adds the 'ismap' attribute to the img and input elements
+         to support server-side processing of a user selection.
+    -->
+
+    <!ATTLIST %img.qname;ismap        ( ismap )                #IMPLIED>
+
+    <!ATTLIST %input.qname;ismap        ( ismap )                #IMPLIED>
+
+    <!-- end of xhtml-ssismap-1.mod -->

@@ -1,1 +1,3 @@
-PHRlbXBsYXRlPgogIDxyb3V0ZXItdmlldz48L3JvdXRlci12aWV3Pgo8L3RlbXBsYXRlPgo=
+<template>
+  <router-view></router-view>
+</template>

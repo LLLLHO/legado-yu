@@ -1,1 +1,69 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRUcnVlCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlBhZ2VUdXJuUXVldWVUZXN0IHsKCiAgICBAVGVzdAogICAgZnVuIGBwZWVrIGRvZXMgbm90IGNvbnN1bWUgYSBidXN5IHR1cm5gKCkgewogICAgICAgIHZhbCBxdWV1ZSA9IEVwdWJQYWdlVHVyblF1ZXVlKG1heFJ1bnMgPSAyKQoKICAgICAgICBhc3NlcnRUcnVlKHF1ZXVlLmVucXVldWUoMSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHF1ZXVlLnBlZWtEaXJlY3Rpb24oKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcXVldWUucGVla0RpcmVjdGlvbigpKQogICAgICAgIGFzc2VydEZhbHNlKHF1ZXVlLmlzRW1wdHkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgaGFuZGxlZCB0dXJucyBhcmUgY29uc3VtZWQgZXhhY3RseSBvbmNlYCgpIHsKICAgICAgICB2YWwgcXVldWUgPSBFcHViUGFnZVR1cm5RdWV1ZShtYXhSdW5zID0gMikKCiAgICAgICAgYXNzZXJ0VHJ1ZShxdWV1ZS5lbnF1ZXVlKDEpKQogICAgICAgIGFzc2VydFRydWUocXVldWUuZW5xdWV1ZSgxKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgcXVldWUucnVuQ291bnQpCgogICAgICAgIGFzc2VydFRydWUocXVldWUubWFya0hlYWRIYW5kbGVkKCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHF1ZXVlLnBlZWtEaXJlY3Rpb24oKSkKICAgICAgICBhc3NlcnRUcnVlKHF1ZXVlLm1hcmtIZWFkSGFuZGxlZCgpKQogICAgICAgIGFzc2VydE51bGwocXVldWUucGVla0RpcmVjdGlvbigpKQogICAgICAgIGFzc2VydEZhbHNlKHF1ZXVlLm1hcmtIZWFkSGFuZGxlZCgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGRpcmVjdGlvbiBjaGFuZ2VzIHByZXNlcnZlIGZpZm8gb3JkZXJgKCkgewogICAgICAgIHZhbCBxdWV1ZSA9IEVwdWJQYWdlVHVyblF1ZXVlKG1heFJ1bnMgPSAzKQoKICAgICAgICBhc3NlcnRUcnVlKHF1ZXVlLmVucXVldWUoMSkpCiAgICAgICAgYXNzZXJ0VHJ1ZShxdWV1ZS5lbnF1ZXVlKC0xKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMiwgcXVldWUucnVuQ291bnQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHF1ZXVlLnBlZWtEaXJlY3Rpb24oKSkKICAgICAgICBxdWV1ZS5tYXJrSGVhZEhhbmRsZWQoKQogICAgICAgIGFzc2VydEVxdWFscygtMSwgcXVldWUucGVla0RpcmVjdGlvbigpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGZ1bGwgcXVldWUgcmVqZWN0cyBvbmx5IGEgbmV3IHJ1bmAoKSB7CiAgICAgICAgdmFsIHF1ZXVlID0gRXB1YlBhZ2VUdXJuUXVldWUobWF4UnVucyA9IDEpCgogICAgICAgIGFzc2VydFRydWUocXVldWUuZW5xdWV1ZSgxKSkKICAgICAgICBhc3NlcnRUcnVlKHF1ZXVlLmVucXVldWUoMSkpCiAgICAgICAgYXNzZXJ0RmFsc2UocXVldWUuZW5xdWV1ZSgtMSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHF1ZXVlLnJ1bkNvdW50KQogICAgICAgIGFzc2VydEVxdWFscygxLCBxdWV1ZS5wZWVrRGlyZWN0aW9uKCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgc2FtZSBkaXJlY3Rpb24gdHVybnMgaGF2ZSBhIHRvdGFsIHBlbmRpbmcgbGltaXRgKCkgewogICAgICAgIHZhbCBxdWV1ZSA9IEVwdWJQYWdlVHVyblF1ZXVlKG1heFJ1bnMgPSAyLCBtYXhUdXJucyA9IDIpCgogICAgICAgIGFzc2VydFRydWUocXVldWUuZW5xdWV1ZSgxKSkKICAgICAgICBhc3NlcnRUcnVlKHF1ZXVlLmVucXVldWUoMSkpCiAgICAgICAgYXNzZXJ0RmFsc2UocXVldWUuZW5xdWV1ZSgxKSkKICAgICAgICBhc3NlcnRUcnVlKHF1ZXVlLm1hcmtIZWFkSGFuZGxlZCgpKQogICAgICAgIGFzc2VydFRydWUocXVldWUuZW5xdWV1ZSgtMSkpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubPageTurnQueueTest {
+
+    @Test
+    fun `peek does not consume a busy turn`() {
+        val queue = EpubPageTurnQueue(maxRuns = 2)
+
+        assertTrue(queue.enqueue(1))
+        assertEquals(1, queue.peekDirection())
+        assertEquals(1, queue.peekDirection())
+        assertFalse(queue.isEmpty)
+    }
+
+    @Test
+    fun `handled turns are consumed exactly once`() {
+        val queue = EpubPageTurnQueue(maxRuns = 2)
+
+        assertTrue(queue.enqueue(1))
+        assertTrue(queue.enqueue(1))
+        assertEquals(1, queue.runCount)
+
+        assertTrue(queue.markHeadHandled())
+        assertEquals(1, queue.peekDirection())
+        assertTrue(queue.markHeadHandled())
+        assertNull(queue.peekDirection())
+        assertFalse(queue.markHeadHandled())
+    }
+
+    @Test
+    fun `direction changes preserve fifo order`() {
+        val queue = EpubPageTurnQueue(maxRuns = 3)
+
+        assertTrue(queue.enqueue(1))
+        assertTrue(queue.enqueue(-1))
+        assertEquals(2, queue.runCount)
+        assertEquals(1, queue.peekDirection())
+        queue.markHeadHandled()
+        assertEquals(-1, queue.peekDirection())
+    }
+
+    @Test
+    fun `full queue rejects only a new run`() {
+        val queue = EpubPageTurnQueue(maxRuns = 1)
+
+        assertTrue(queue.enqueue(1))
+        assertTrue(queue.enqueue(1))
+        assertFalse(queue.enqueue(-1))
+        assertEquals(1, queue.runCount)
+        assertEquals(1, queue.peekDirection())
+    }
+
+    @Test
+    fun `same direction turns have a total pending limit`() {
+        val queue = EpubPageTurnQueue(maxRuns = 2, maxTurns = 2)
+
+        assertTrue(queue.enqueue(1))
+        assertTrue(queue.enqueue(1))
+        assertFalse(queue.enqueue(1))
+        assertTrue(queue.markHeadHandled())
+        assertTrue(queue.enqueue(-1))
+    }
+}

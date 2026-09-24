@@ -1,1 +1,100 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5saWJyYXJ5CgppbXBvcnQgYW5kcm9pZC51dGlsLkJhc2U2NAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uT2JqZWN0CmltcG9ydCBqYXZhLnNlY3VyaXR5Lk1lc3NhZ2VEaWdlc3QKaW1wb3J0IGphdmEuc2VjdXJpdHkuU2VjdXJlUmFuZG9tCmltcG9ydCBqYXZheC5jcnlwdG8uQ2lwaGVyCmltcG9ydCBqYXZheC5jcnlwdG8uc3BlYy5HQ01QYXJhbWV0ZXJTcGVjCmltcG9ydCBqYXZheC5jcnlwdG8uc3BlYy5TZWNyZXRLZXlTcGVjCgpvYmplY3QgTGlicmFyeUNvbnRhaW5lckV4cG9ydENyeXB0byB7CgogICAgLy8g6L+Z6YeM55qE5Yqg5a+G5Y+q55So5LqO5YiG5Lqr5a+85Ye65pe26YG/5YWN5a655Zmo6YWN572u5piO5paH5pq06Zyy44CCCiAgICAvLyDlvIDmupDlrqLmiLfnq6/kuI3pgILlkIjkvKroo4XmiJDkuI3lj6/noLTop6PnmoQgRFJN77yM5Lmf5rKh5b+F6KaB5Li65LqG5q2j5bi45YiG5Lqr5Zy65pmv5Y675YGa5a+55oqX5byP6ZqQ6JeP44CCCiAgICBwcml2YXRlIGNvbnN0IHZhbCBUWVBFID0gImxlZ2Fkby5saWJyYXJ5LmNvbnRhaW5lci5lbmNyeXB0ZWQiCiAgICBwcml2YXRlIGNvbnN0IHZhbCBWRVJTSU9OID0gMQogICAgcHJpdmF0ZSBjb25zdCB2YWwgS0VZX1BSRUZJWCA9ICJMQksxIgogICAgcHJpdmF0ZSBjb25zdCB2YWwgS0VZX0JZVEVTID0gMzIKICAgIHByaXZhdGUgY29uc3QgdmFsIElWX0JZVEVTID0gMTIKICAgIHByaXZhdGUgY29uc3QgdmFsIFRBR19CSVRTID0gMTI4CiAgICBwcml2YXRlIGNvbnN0IHZhbCBBQUQgPSAibGVnYWRvLmxpYnJhcnkuY29udGFpbmVyLmV4cG9ydC52MSIKCiAgICBmdW4gaXNFbmNyeXB0ZWQodGV4dDogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIEdTT04uZnJvbUpzb25PYmplY3Q8RW5jcnlwdGVkUGF5bG9hZD4odGV4dC50cmltKCkpLmdldE9yTnVsbCgpPy50eXBlID09IFRZUEUKICAgIH0KCiAgICBmdW4gZW5jcnlwdChqc29uOiBTdHJpbmcpOiBFbmNyeXB0ZWRSZXN1bHQgewogICAgICAgIHZhbCBrZXkgPSBCeXRlQXJyYXkoS0VZX0JZVEVTKQogICAgICAgIHZhbCBpdiA9IEJ5dGVBcnJheShJVl9CWVRFUykKICAgICAgICBTZWN1cmVSYW5kb20oKS5uZXh0Qnl0ZXMoa2V5KQogICAgICAgIFNlY3VyZVJhbmRvbSgpLm5leHRCeXRlcyhpdikKICAgICAgICB2YWwgY2lwaGVyID0gQ2lwaGVyLmdldEluc3RhbmNlKCJBRVMvR0NNL05vUGFkZGluZyIpCiAgICAgICAgY2lwaGVyLmluaXQoQ2lwaGVyLkVOQ1JZUFRfTU9ERSwgU2VjcmV0S2V5U3BlYyhrZXksICJBRVMiKSwgR0NNUGFyYW1ldGVyU3BlYyhUQUdfQklUUywgaXYpKQogICAgICAgIGNpcGhlci51cGRhdGVBQUQoQUFELnRvQnl0ZUFycmF5KCkpCiAgICAgICAgdmFsIGVuY3J5cHRlZCA9IGNpcGhlci5kb0ZpbmFsKGpzb24udG9CeXRlQXJyYXkoQ2hhcnNldHMuVVRGXzgpKQogICAgICAgIHZhbCBwYXlsb2FkID0gRW5jcnlwdGVkUGF5bG9hZCgKICAgICAgICAgICAgaXYgPSBlbmNvZGUoaXYpLAogICAgICAgICAgICBrZXlIaW50ID0gY2hlY2tzdW0oa2V5KSwKICAgICAgICAgICAgY2lwaGVydGV4dCA9IGVuY29kZShlbmNyeXB0ZWQpCiAgICAgICAgKQogICAgICAgIHJldHVybiBFbmNyeXB0ZWRSZXN1bHQocGF5bG9hZCwgZm9ybWF0S2V5KGtleSkpCiAgICB9CgogICAgZnVuIGRlY3J5cHQodGV4dDogU3RyaW5nLCBkZWNyeXB0S2V5OiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBwYXlsb2FkID0gR1NPTi5mcm9tSnNvbk9iamVjdDxFbmNyeXB0ZWRQYXlsb2FkPih0ZXh0LnRyaW0oKSkuZ2V0T3JUaHJvdygpCiAgICAgICAgcmVxdWlyZShwYXlsb2FkLnR5cGUgPT0gVFlQRSAmJiBwYXlsb2FkLnZlcnNpb24gPT0gVkVSU0lPTikgeyAi5LiN5pSv5oyB55qE5Yqg5a+G5qC85byPIiB9CiAgICAgICAgdmFsIGtleSA9IHBhcnNlS2V5KGRlY3J5cHRLZXkpCiAgICAgICAgcmVxdWlyZShwYXlsb2FkLmtleUhpbnQgPT0gY2hlY2tzdW0oa2V5KSkgeyAi6Kej5a+G5a+G6ZKl5LiN5q2j56GuIiB9CiAgICAgICAgdmFsIGNpcGhlciA9IENpcGhlci5nZXRJbnN0YW5jZSgiQUVTL0dDTS9Ob1BhZGRpbmciKQogICAgICAgIGNpcGhlci5pbml0KAogICAgICAgICAgICBDaXBoZXIuREVDUllQVF9NT0RFLAogICAgICAgICAgICBTZWNyZXRLZXlTcGVjKGtleSwgIkFFUyIpLAogICAgICAgICAgICBHQ01QYXJhbWV0ZXJTcGVjKFRBR19CSVRTLCBkZWNvZGUocGF5bG9hZC5pdikpCiAgICAgICAgKQogICAgICAgIGNpcGhlci51cGRhdGVBQUQoQUFELnRvQnl0ZUFycmF5KCkpCiAgICAgICAgcmV0dXJuIGNpcGhlci5kb0ZpbmFsKGRlY29kZShwYXlsb2FkLmNpcGhlcnRleHQpKS50b1N0cmluZyhDaGFyc2V0cy5VVEZfOCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBmb3JtYXRLZXkoa2V5OiBCeXRlQXJyYXkpOiBTdHJpbmcgewogICAgICAgIHJldHVybiAiJEtFWV9QUkVGSVguJHtlbmNvZGUoa2V5KX0uJHtjaGVja3N1bShrZXkpfSIKICAgIH0KCiAgICBwcml2YXRlIGZ1biBwYXJzZUtleSh2YWx1ZTogU3RyaW5nKTogQnl0ZUFycmF5IHsKICAgICAgICB2YWwgcGFydHMgPSB2YWx1ZS50cmltKCkuc3BsaXQoJy4nKQogICAgICAgIHZhbCBib2R5ID0gaWYgKHBhcnRzLnNpemUgPT0gMyAmJiBwYXJ0c1swXSA9PSBLRVlfUFJFRklYKSBwYXJ0c1sxXSBlbHNlIHZhbHVlLnRyaW0oKQogICAgICAgIHZhbCBrZXkgPSBkZWNvZGUoYm9keSkKICAgICAgICByZXF1aXJlKGtleS5zaXplID09IEtFWV9CWVRFUykgeyAi6Kej5a+G5a+G6ZKl5qC85byP5LiN5q2j56GuIiB9CiAgICAgICAgaWYgKHBhcnRzLnNpemUgPT0gMyAmJiBwYXJ0c1syXSAhPSBjaGVja3N1bShrZXkpKSB7CiAgICAgICAgICAgIHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigi6Kej5a+G5a+G6ZKl5qCh6aqM5aSx6LSlIikKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGtleQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNoZWNrc3VtKGtleTogQnl0ZUFycmF5KTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gZW5jb2RlKE1lc3NhZ2VEaWdlc3QuZ2V0SW5zdGFuY2UoIlNIQS0yNTYiKS5kaWdlc3Qoa2V5KS5jb3B5T2ZSYW5nZSgwLCA0KSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBlbmNvZGUoYnl0ZXM6IEJ5dGVBcnJheSk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIEJhc2U2NC5lbmNvZGVUb1N0cmluZyhieXRlcywgQmFzZTY0LlVSTF9TQUZFIG9yIEJhc2U2NC5OT19QQURESU5HIG9yIEJhc2U2NC5OT19XUkFQKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRlY29kZSh2YWx1ZTogU3RyaW5nKTogQnl0ZUFycmF5IHsKICAgICAgICByZXR1cm4gQmFzZTY0LmRlY29kZSh2YWx1ZSwgQmFzZTY0LlVSTF9TQUZFIG9yIEJhc2U2NC5OT19QQURESU5HIG9yIEJhc2U2NC5OT19XUkFQKQogICAgfQoKICAgIGRhdGEgY2xhc3MgRW5jcnlwdGVkUmVzdWx0KAogICAgICAgIHZhbCBwYXlsb2FkOiBFbmNyeXB0ZWRQYXlsb2FkLAogICAgICAgIHZhbCBkZWNyeXB0S2V5OiBTdHJpbmcKICAgICkKCiAgICBkYXRhIGNsYXNzIEVuY3J5cHRlZFBheWxvYWQoCiAgICAgICAgdmFsIHR5cGU6IFN0cmluZyA9IFRZUEUsCiAgICAgICAgdmFsIHZlcnNpb246IEludCA9IFZFUlNJT04sCiAgICAgICAgdmFsIGFsZzogU3RyaW5nID0gIkFFUy0yNTYtR0NNIiwKICAgICAgICB2YWwgaXY6IFN0cmluZyA9ICIiLAogICAgICAgIHZhbCBrZXlIaW50OiBTdHJpbmcgPSAiIiwKICAgICAgICB2YWwgY2lwaGVydGV4dDogU3RyaW5nID0gIiIKICAgICkKfQo=
+package io.legado.app.help.book.library
+
+import android.util.Base64
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import java.security.MessageDigest
+import java.security.SecureRandom
+import javax.crypto.Cipher
+import javax.crypto.spec.GCMParameterSpec
+import javax.crypto.spec.SecretKeySpec
+
+object LibraryContainerExportCrypto {
+
+    // 这里的加密只用于分享导出时避免容器配置明文暴露。
+    // 开源客户端不适合伪装成不可破解的 DRM，也没必要为了正常分享场景去做对抗式隐藏。
+    private const val TYPE = "legado.library.container.encrypted"
+    private const val VERSION = 1
+    private const val KEY_PREFIX = "LBK1"
+    private const val KEY_BYTES = 32
+    private const val IV_BYTES = 12
+    private const val TAG_BITS = 128
+    private const val AAD = "legado.library.container.export.v1"
+
+    fun isEncrypted(text: String): Boolean {
+        return GSON.fromJsonObject<EncryptedPayload>(text.trim()).getOrNull()?.type == TYPE
+    }
+
+    fun encrypt(json: String): EncryptedResult {
+        val key = ByteArray(KEY_BYTES)
+        val iv = ByteArray(IV_BYTES)
+        SecureRandom().nextBytes(key)
+        SecureRandom().nextBytes(iv)
+        val cipher = Cipher.getInstance("AES/GCM/NoPadding")
+        cipher.init(Cipher.ENCRYPT_MODE, SecretKeySpec(key, "AES"), GCMParameterSpec(TAG_BITS, iv))
+        cipher.updateAAD(AAD.toByteArray())
+        val encrypted = cipher.doFinal(json.toByteArray(Charsets.UTF_8))
+        val payload = EncryptedPayload(
+            iv = encode(iv),
+            keyHint = checksum(key),
+            ciphertext = encode(encrypted)
+        )
+        return EncryptedResult(payload, formatKey(key))
+    }
+
+    fun decrypt(text: String, decryptKey: String): String {
+        val payload = GSON.fromJsonObject<EncryptedPayload>(text.trim()).getOrThrow()
+        require(payload.type == TYPE && payload.version == VERSION) { "不支持的加密格式" }
+        val key = parseKey(decryptKey)
+        require(payload.keyHint == checksum(key)) { "解密密钥不正确" }
+        val cipher = Cipher.getInstance("AES/GCM/NoPadding")
+        cipher.init(
+            Cipher.DECRYPT_MODE,
+            SecretKeySpec(key, "AES"),
+            GCMParameterSpec(TAG_BITS, decode(payload.iv))
+        )
+        cipher.updateAAD(AAD.toByteArray())
+        return cipher.doFinal(decode(payload.ciphertext)).toString(Charsets.UTF_8)
+    }
+
+    private fun formatKey(key: ByteArray): String {
+        return "$KEY_PREFIX.${encode(key)}.${checksum(key)}"
+    }
+
+    private fun parseKey(value: String): ByteArray {
+        val parts = value.trim().split('.')
+        val body = if (parts.size == 3 && parts[0] == KEY_PREFIX) parts[1] else value.trim()
+        val key = decode(body)
+        require(key.size == KEY_BYTES) { "解密密钥格式不正确" }
+        if (parts.size == 3 && parts[2] != checksum(key)) {
+            throw IllegalArgumentException("解密密钥校验失败")
+        }
+        return key
+    }
+
+    private fun checksum(key: ByteArray): String {
+        return encode(MessageDigest.getInstance("SHA-256").digest(key).copyOfRange(0, 4))
+    }
+
+    private fun encode(bytes: ByteArray): String {
+        return Base64.encodeToString(bytes, Base64.URL_SAFE or Base64.NO_PADDING or Base64.NO_WRAP)
+    }
+
+    private fun decode(value: String): ByteArray {
+        return Base64.decode(value, Base64.URL_SAFE or Base64.NO_PADDING or Base64.NO_WRAP)
+    }
+
+    data class EncryptedResult(
+        val payload: EncryptedPayload,
+        val decryptKey: String
+    )
+
+    data class EncryptedPayload(
+        val type: String = TYPE,
+        val version: Int = VERSION,
+        val alg: String = "AES-256-GCM",
+        val iv: String = "",
+        val keyHint: String = "",
+        val ciphertext: String = ""
+    )
+}

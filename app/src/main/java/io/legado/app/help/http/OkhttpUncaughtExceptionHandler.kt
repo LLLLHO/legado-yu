@@ -1,1 +1,11 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cAoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCgpvYmplY3QgT2todHRwVW5jYXVnaHRFeGNlcHRpb25IYW5kbGVyIDogVGhyZWFkLlVuY2F1Z2h0RXhjZXB0aW9uSGFuZGxlciB7CgogICAgb3ZlcnJpZGUgZnVuIHVuY2F1Z2h0RXhjZXB0aW9uKHQ6IFRocmVhZCwgZTogVGhyb3dhYmxlKSB7CiAgICAgICAgQXBwTG9nLnB1dCgiT2todHRwIERpc3BhdGNoZXLkuK3nmoTnur/nqIvmiafooYzlh7rplJlcbiR7ZS5sb2NhbGl6ZWRNZXNzYWdlfSIsIGUpCiAgICB9Cgp9Cg==
+package io.legado.app.help.http
+
+import io.legado.app.constant.AppLog
+
+object OkhttpUncaughtExceptionHandler : Thread.UncaughtExceptionHandler {
+
+    override fun uncaughtException(t: Thread, e: Throwable) {
+        AppLog.put("Okhttp Dispatcher中的线程执行出错\n${e.localizedMessage}", e)
+    }
+
+}

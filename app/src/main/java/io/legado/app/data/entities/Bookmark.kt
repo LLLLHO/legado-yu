@@ -1,1 +1,24 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkLm9zLlBhcmNlbGFibGUKaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKaW1wb3J0IGtvdGxpbngucGFyY2VsaXplLlBhcmNlbGl6ZQoKQFBhcmNlbGl6ZQpARW50aXR5KAogICAgdGFibGVOYW1lID0gImJvb2ttYXJrcyIsCiAgICBpbmRpY2VzID0gWyhJbmRleCh2YWx1ZSA9IFsiYm9va05hbWUiLCAiYm9va0F1dGhvciJdLCB1bmlxdWUgPSBmYWxzZSkpXQopCmRhdGEgY2xhc3MgQm9va21hcmsoCiAgICBAUHJpbWFyeUtleQogICAgdmFsIHRpbWU6IExvbmcgPSBTeXN0ZW0uY3VycmVudFRpbWVNaWxsaXMoKSwKICAgIHZhbCBib29rTmFtZTogU3RyaW5nID0gIiIsCiAgICB2YWwgYm9va0F1dGhvcjogU3RyaW5nID0gIiIsCiAgICB2YXIgY2hhcHRlckluZGV4OiBJbnQgPSAwLAogICAgdmFyIGNoYXB0ZXJQb3M6IEludCA9IDAsCiAgICB2YXIgY2hhcHRlck5hbWU6IFN0cmluZyA9ICIiLAogICAgdmFyIGJvb2tUZXh0OiBTdHJpbmcgPSAiIiwKICAgIHZhciBjb250ZW50OiBTdHJpbmcgPSAiIgopIDogUGFyY2VsYWJsZQ==
+package io.legado.app.data.entities
+
+import android.os.Parcelable
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+import kotlinx.parcelize.Parcelize
+
+@Parcelize
+@Entity(
+    tableName = "bookmarks",
+    indices = [(Index(value = ["bookName", "bookAuthor"], unique = false))]
+)
+data class Bookmark(
+    @PrimaryKey
+    val time: Long = System.currentTimeMillis(),
+    val bookName: String = "",
+    val bookAuthor: String = "",
+    var chapterIndex: Int = 0,
+    var chapterPos: Int = 0,
+    var chapterName: String = "",
+    var bookText: String = "",
+    var content: String = ""
+) : Parcelable

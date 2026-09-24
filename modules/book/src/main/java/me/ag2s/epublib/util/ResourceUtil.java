@@ -1,1 +1,181 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIudXRpbDsKCmltcG9ydCBvcmcudzNjLmRvbS5Eb2N1bWVudDsKaW1wb3J0IG9yZy54bWwuc2F4LklucHV0U291cmNlOwppbXBvcnQgb3JnLnhtbC5zYXguU0FYRXhjZXB0aW9uOwoKaW1wb3J0IGphdmEuaW8uRmlsZTsKaW1wb3J0IGphdmEuaW8uRmlsZUlucHV0U3RyZWFtOwppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbjsKaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW07CmltcG9ydCBqYXZhLmlvLlJlYWRlcjsKaW1wb3J0IGphdmEuaW8uVW5zdXBwb3J0ZWRFbmNvZGluZ0V4Y2VwdGlvbjsKaW1wb3J0IGphdmEudXRpbC56aXAuWmlwSW5wdXRTdHJlYW07CgppbXBvcnQgamF2YXgueG1sLnBhcnNlcnMuRG9jdW1lbnRCdWlsZGVyOwoKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5Db25zdGFudHM7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIuZG9tYWluLk1lZGlhVHlwZTsKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5kb21haW4uTWVkaWFUeXBlczsKaW1wb3J0IG1lLmFnMnMuZXB1YmxpYi5kb21haW4uUmVzb3VyY2U7CmltcG9ydCBtZS5hZzJzLmVwdWJsaWIuZXB1Yi5FcHViUHJvY2Vzc29yU3VwcG9ydDsKCi8qKgogKiBWYXJpb3VzIHJlc291cmNlIHV0aWxpdHkgbWV0aG9kcwogKgogKiBAYXV0aG9yIHBhdWwKICovCnB1YmxpYyBjbGFzcyBSZXNvdXJjZVV0aWwgewogICAgLyoqCiAgICAgKiDlv6vpgJ/liJvlu7pIVE1M57G75Z6L55qEUmVzb3VyY2UKICAgICAqCiAgICAgKiBAcGFyYW0gdGl0bGUg56ug6IqC55qE5qCH6aKYCiAgICAgKiBAcGFyYW0gdHh0ICAg56ug6IqC55qE5q2j5paHCiAgICAgKiBAcGFyYW0gbW9kZWwgaHRtbOaooeadvwogICAgICogQHJldHVybiDov5Tlm55SZXNvdXJjZQogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFJlc291cmNlIGNyZWF0ZUNoYXB0ZXJSZXNvdXJjZShTdHJpbmcgdGl0bGUsIFN0cmluZyB0eHQsIFN0cmluZyBtb2RlbCwgU3RyaW5nIGhyZWYpIHsKICAgICAgICAvL1N0cmluZ1tdIHRpdGxlX2xpc3QgPSB0aXRsZS5zcGxpdCgiXFxzKyIsIDIpOwogICAgICAgIC8vU3RyaW5nIHRpdGxlX3BhcnQxID0gdGl0bGVfbGlzdFswXTsKICAgICAgICAvL1N0cmluZyB0aXRsZV9wYXJ0MiA9ICIiOwogICAgICAgIC8vaWYgKHRpdGxlX2xpc3QubGVuZ3RoID09IDIpIHsKICAgICAgICAvLyAgICB0aXRsZV9wYXJ0MiA9IHRpdGxlX2xpc3RbMV07CiAgICAgICAgLy99CiAgICAgICAgU3RyaW5nIG9yaV90aXRsZSA9IHRpdGxlOwogICAgICAgIHRpdGxlID0gdGl0bGUucmVwbGFjZUZpcnN0KCJcXHMrIiwgIjwvc3Bhbj48YnIgLz4iKTsKICAgICAgICBpZiAodGl0bGUuY29udGFpbnMoIjwvc3Bhbj4iKSkgewogICAgICAgICAgICB0aXRsZSA9ICI8c3BhbiBjbGFzcz1cImNoYXB0ZXItc2VxdWVuY2UtbnVtYmVyXCI+IiArIHRpdGxlOwogICAgICAgIH0KICAgICAgICBTdHJpbmcgaHRtbCA9IG1vZGVsLnJlcGxhY2UoInt0aXRsZX0iLCB0aXRsZSkKICAgICAgICAgICAgICAgIC5yZXBsYWNlKCJ7b3JpX3RpdGxlfSIsIG9yaV90aXRsZSkKICAgICAgICAgICAgICAgIC8vLnJlcGxhY2UoInt0aXRsZV9wYXJ0MX0iLCB0aXRsZV9wYXJ0MSkKICAgICAgICAgICAgICAgIC8vLnJlcGxhY2UoInt0aXRsZV9wYXJ0Mn0iLCB0aXRsZV9wYXJ0MikKICAgICAgICAgICAgICAgIC5yZXBsYWNlKCJ7Y29udGVudH0iLCBTdHJpbmdVdGlsLmZvcm1hdEh0bWwodHh0KSk7CiAgICAgICAgcmV0dXJuIG5ldyBSZXNvdXJjZShodG1sLmdldEJ5dGVzKCksIGhyZWYpOwogICAgfQoKICAgIHB1YmxpYyBzdGF0aWMgUmVzb3VyY2UgY3JlYXRlUHVibGljUmVzb3VyY2UoU3RyaW5nIG5hbWUsIFN0cmluZyBhdXRob3IsIFN0cmluZyBpbnRybywgU3RyaW5nIGtpbmQsIFN0cmluZyB3b3JkQ291bnQsIFN0cmluZyBtb2RlbCwgU3RyaW5nIGhyZWYpIHsKICAgICAgICBTdHJpbmcgaHRtbCA9IG1vZGVsLnJlcGxhY2UoIntuYW1lfSIsIG5hbWUpCiAgICAgICAgICAgICAgICAucmVwbGFjZSgie2F1dGhvcn0iLCBhdXRob3IpCiAgICAgICAgICAgICAgICAucmVwbGFjZSgie2tpbmR9Iiwga2luZCA9PSBudWxsID8gIiIgOiBraW5kKQogICAgICAgICAgICAgICAgLnJlcGxhY2UoInt3b3JkQ291bnR9Iiwgd29yZENvdW50ID09IG51bGwgPyAiIiA6IHdvcmRDb3VudCkKICAgICAgICAgICAgICAgIC5yZXBsYWNlKCJ7aW50cm99IiwgU3RyaW5nVXRpbC5mb3JtYXRIdG1sKGludHJvID09IG51bGwgPyAiIiA6IGludHJvKSk7CiAgICAgICAgcmV0dXJuIG5ldyBSZXNvdXJjZShodG1sLmdldEJ5dGVzKCksIGhyZWYpOwogICAgfQoKICAgIC8qKgogICAgICog5b+r6YCf5LuORmlsZeWIm+W7ulJlc291cmNlCiAgICAgKgogICAgICogQHBhcmFtIGZpbGUgRmlsZQogICAgICogQHJldHVybiBSZXNvdXJjZQogICAgICogQHRocm93cyBJT0V4Y2VwdGlvbiBJT0V4Y2VwdGlvbgogICAgICovCgogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCiAgICBwdWJsaWMgc3RhdGljIFJlc291cmNlIGNyZWF0ZVJlc291cmNlKEZpbGUgZmlsZSkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICBpZiAoZmlsZSA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgICAgICBNZWRpYVR5cGUgbWVkaWFUeXBlID0gTWVkaWFUeXBlcy5kZXRlcm1pbmVNZWRpYVR5cGUoZmlsZS5nZXROYW1lKCkpOwogICAgICAgIGJ5dGVbXSBkYXRhID0gSU9VdGlsLnRvQnl0ZUFycmF5KG5ldyBGaWxlSW5wdXRTdHJlYW0oZmlsZSkpOwogICAgICAgIHJldHVybiBuZXcgUmVzb3VyY2UoZGF0YSwgbWVkaWFUeXBlKTsKICAgIH0KCgogICAgLyoqCiAgICAgKiDliJvlu7rkuIDkuKrlj6rluKbmoIfpopjnmoRIVE1s57G75Z6L55qEUmVzb3VyY2Us5bi455So5LqO5bCB6Z2i6aG177yM5aSn5Y236aG1CiAgICAgKgogICAgICogQHBhcmFtIHRpdGxlIHYKICAgICAqIEBwYXJhbSBocmVmICB2CiAgICAgKiBAcmV0dXJuIGEgcmVzb3VyY2Ugd2l0aCBhcyBjb250ZW50cyBhIGh0bWwgcGFnZSB3aXRoIHRoZSBnaXZlbiB0aXRsZS4KICAgICAqLwogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCiAgICBwdWJsaWMgc3RhdGljIFJlc291cmNlIGNyZWF0ZVJlc291cmNlKFN0cmluZyB0aXRsZSwgU3RyaW5nIGhyZWYpIHsKICAgICAgICBTdHJpbmcgY29udGVudCA9CiAgICAgICAgICAgICAgICAiPGh0bWw+PGhlYWQ+PHRpdGxlPiIgKyB0aXRsZSArICI8L3RpdGxlPjwvaGVhZD48Ym9keT48aDE+IiArIHRpdGxlCiAgICAgICAgICAgICAgICAgICAgICAgICsgIjwvaDE+PC9ib2R5PjwvaHRtbD4iOwogICAgICAgIHJldHVybiBuZXcgUmVzb3VyY2UobnVsbCwgY29udGVudC5nZXRCeXRlcygpLCBocmVmLCBNZWRpYVR5cGVzLlhIVE1MLAogICAgICAgICAgICAgICAgQ29uc3RhbnRzLkNIQVJBQ1RFUl9FTkNPRElORyk7CiAgICB9CgogICAgLyoqCiAgICAgKiBDcmVhdGVzIGEgcmVzb3VyY2Ugb3V0IG9mIHRoZSBnaXZlbiB6aXBFbnRyeSBhbmQgemlwSW5wdXRTdHJlYW0uCiAgICAgKgogICAgICogQHBhcmFtIG5hbWUgICAgICAgICAgIHYKICAgICAqIEBwYXJhbSB6aXBJbnB1dFN0cmVhbSB2CiAgICAgKiBAcmV0dXJuIGEgcmVzb3VyY2UgY3JlYXRlZCBvdXQgb2YgdGhlIGdpdmVuIHppcEVudHJ5IGFuZCB6aXBJbnB1dFN0cmVhbS4KICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gdgogICAgICovCiAgICBwdWJsaWMgc3RhdGljIFJlc291cmNlIGNyZWF0ZVJlc291cmNlKFN0cmluZyBuYW1lLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBaaXBJbnB1dFN0cmVhbSB6aXBJbnB1dFN0cmVhbSkgdGhyb3dzIElPRXhjZXB0aW9uIHsKICAgICAgICByZXR1cm4gbmV3IFJlc291cmNlKHppcElucHV0U3RyZWFtLCBuYW1lKTsKCiAgICB9CgogICAgcHVibGljIHN0YXRpYyBSZXNvdXJjZSBjcmVhdGVSZXNvdXJjZShTdHJpbmcgbmFtZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgSW5wdXRTdHJlYW0gemlwSW5wdXRTdHJlYW0pIHRocm93cyBJT0V4Y2VwdGlvbiB7CiAgICAgICAgcmV0dXJuIG5ldyBSZXNvdXJjZSh6aXBJbnB1dFN0cmVhbSwgbmFtZSk7CgogICAgfQoKICAgIC8qKgogICAgICogQ29udmVydHMgYSBnaXZlbiBzdHJpbmcgZnJvbSBnaXZlbiBpbnB1dCBjaGFyYWN0ZXIgZW5jb2RpbmcgdG8gdGhlIHJlcXVlc3RlZCBvdXRwdXQgY2hhcmFjdGVyIGVuY29kaW5nLgogICAgICoKICAgICAqIEBwYXJhbSBpbnB1dEVuY29kaW5nICB2CiAgICAgKiBAcGFyYW0gb3V0cHV0RW5jb2RpbmcgdgogICAgICogQHBhcmFtIGlucHV0ICAgICAgICAgIHYKICAgICAqIEByZXR1cm4gdGhlIHN0cmluZyBmcm9tIGdpdmVuIGlucHV0IGNoYXJhY3RlciBlbmNvZGluZyBjb252ZXJ0ZWQgdG8gdGhlIHJlcXVlc3RlZCBvdXRwdXQgY2hhcmFjdGVyIGVuY29kaW5nLgogICAgICogQHRocm93cyBVbnN1cHBvcnRlZEVuY29kaW5nRXhjZXB0aW9uIHYKICAgICAqLwogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCiAgICBwdWJsaWMgc3RhdGljIGJ5dGVbXSByZWNvZGUoU3RyaW5nIGlucHV0RW5jb2RpbmcsIFN0cmluZyBvdXRwdXRFbmNvZGluZywKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBieXRlW10gaW5wdXQpIHRocm93cyBVbnN1cHBvcnRlZEVuY29kaW5nRXhjZXB0aW9uIHsKICAgICAgICByZXR1cm4gbmV3IFN0cmluZyhpbnB1dCwgaW5wdXRFbmNvZGluZykuZ2V0Qnl0ZXMob3V0cHV0RW5jb2RpbmcpOwogICAgfQoKICAgIC8qKgogICAgICogR2V0cyB0aGUgY29udGVudHMgb2YgdGhlIFJlc291cmNlIGFzIGFuIElucHV0U291cmNlIGluIGEgbnVsbC1zYWZlIG1hbm5lci4KICAgICAqLwogICAgQFN1cHByZXNzV2FybmluZ3MoInVudXNlZCIpCiAgICBwdWJsaWMgc3RhdGljIElucHV0U291cmNlIGdldElucHV0U291cmNlKFJlc291cmNlIHJlc291cmNlKQogICAgICAgICAgICB0aHJvd3MgSU9FeGNlcHRpb24gewogICAgICAgIGlmIChyZXNvdXJjZSA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgICAgICBSZWFkZXIgcmVhZGVyID0gcmVzb3VyY2UuZ2V0UmVhZGVyKCk7CiAgICAgICAgaWYgKHJlYWRlciA9PSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBudWxsOwogICAgICAgIH0KICAgICAgICByZXR1cm4gbmV3IElucHV0U291cmNlKHJlYWRlcik7CiAgICB9CgoKICAgIC8qKgogICAgICogUmVhZHMgcGFyc2VzIHRoZSB4bWwgdGhlcmVpbiBhbmQgcmV0dXJucyB0aGUgcmVzdWx0IGFzIGEgRG9jdW1lbnQKICAgICAqLwogICAgcHVibGljIHN0YXRpYyBEb2N1bWVudCBnZXRBc0RvY3VtZW50KFJlc291cmNlIHJlc291cmNlKQogICAgICAgICAgICB0aHJvd3MgU0FYRXhjZXB0aW9uLCBJT0V4Y2VwdGlvbiB7CiAgICAgICAgcmV0dXJuIGdldEFzRG9jdW1lbnQocmVzb3VyY2UsCiAgICAgICAgICAgICAgICBFcHViUHJvY2Vzc29yU3VwcG9ydC5jcmVhdGVEb2N1bWVudEJ1aWxkZXIoKSk7CiAgICB9CgogICAgLyoqCiAgICAgKiBSZWFkcyB0aGUgZ2l2ZW4gcmVzb3VyY2VzIGlucHV0c3RyZWFtLCBwYXJzZXMgdGhlIHhtbCB0aGVyZWluIGFuZCByZXR1cm5zIHRoZSByZXN1bHQgYXMgYSBEb2N1bWVudAogICAgICoKICAgICAqIEBwYXJhbSByZXNvdXJjZSAgICAgICAgdgogICAgICogQHBhcmFtIGRvY3VtZW50QnVpbGRlciB2CiAgICAgKiBAcmV0dXJuIHRoZSBkb2N1bWVudCBjcmVhdGVkIGZyb20gdGhlIGdpdmVuIHJlc291cmNlCiAgICAgKiBAdGhyb3dzIFVuc3VwcG9ydGVkRW5jb2RpbmdFeGNlcHRpb24gdgogICAgICogQHRocm93cyBTQVhFeGNlcHRpb24gICAgICAgICAgICAgICAgIHYKICAgICAqIEB0aHJvd3MgSU9FeGNlcHRpb24gICAgICAgICAgICAgICAgICB2CiAgICAgKi8KICAgIHB1YmxpYyBzdGF0aWMgRG9jdW1lbnQgZ2V0QXNEb2N1bWVudChSZXNvdXJjZSByZXNvdXJjZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBEb2N1bWVudEJ1aWxkZXIgZG9jdW1lbnRCdWlsZGVyKQogICAgICAgICAgICB0aHJvd3MgVW5zdXBwb3J0ZWRFbmNvZGluZ0V4Y2VwdGlvbiwgU0FYRXhjZXB0aW9uLCBJT0V4Y2VwdGlvbiB7CiAgICAgICAgSW5wdXRTb3VyY2UgaW5wdXRTb3VyY2UgPSBnZXRJbnB1dFNvdXJjZShyZXNvdXJjZSk7CiAgICAgICAgaWYgKGlucHV0U291cmNlID09IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuIG51bGw7CiAgICAgICAgfQogICAgICAgIHJldHVybiBkb2N1bWVudEJ1aWxkZXIucGFyc2UoaW5wdXRTb3VyY2UpOwogICAgfQp9Cg==
+package me.ag2s.epublib.util;
+
+import org.w3c.dom.Document;
+import org.xml.sax.InputSource;
+import org.xml.sax.SAXException;
+
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.Reader;
+import java.io.UnsupportedEncodingException;
+import java.util.zip.ZipInputStream;
+
+import javax.xml.parsers.DocumentBuilder;
+
+import me.ag2s.epublib.Constants;
+import me.ag2s.epublib.domain.MediaType;
+import me.ag2s.epublib.domain.MediaTypes;
+import me.ag2s.epublib.domain.Resource;
+import me.ag2s.epublib.epub.EpubProcessorSupport;
+
+/**
+ * Various resource utility methods
+ *
+ * @author paul
+ */
+public class ResourceUtil {
+    /**
+     * 快速创建HTML类型的Resource
+     *
+     * @param title 章节的标题
+     * @param txt   章节的正文
+     * @param model html模板
+     * @return 返回Resource
+     */
+    public static Resource createChapterResource(String title, String txt, String model, String href) {
+        //String[] title_list = title.split("\\s+", 2);
+        //String title_part1 = title_list[0];
+        //String title_part2 = "";
+        //if (title_list.length == 2) {
+        //    title_part2 = title_list[1];
+        //}
+        String ori_title = title;
+        title = title.replaceFirst("\\s+", "</span><br />");
+        if (title.contains("</span>")) {
+            title = "<span class=\"chapter-sequence-number\">" + title;
+        }
+        String html = model.replace("{title}", title)
+                .replace("{ori_title}", ori_title)
+                //.replace("{title_part1}", title_part1)
+                //.replace("{title_part2}", title_part2)
+                .replace("{content}", StringUtil.formatHtml(txt));
+        return new Resource(html.getBytes(), href);
+    }
+
+    public static Resource createPublicResource(String name, String author, String intro, String kind, String wordCount, String model, String href) {
+        String html = model.replace("{name}", name)
+                .replace("{author}", author)
+                .replace("{kind}", kind == null ? "" : kind)
+                .replace("{wordCount}", wordCount == null ? "" : wordCount)
+                .replace("{intro}", StringUtil.formatHtml(intro == null ? "" : intro));
+        return new Resource(html.getBytes(), href);
+    }
+
+    /**
+     * 快速从File创建Resource
+     *
+     * @param file File
+     * @return Resource
+     * @throws IOException IOException
+     */
+
+    @SuppressWarnings("unused")
+    public static Resource createResource(File file) throws IOException {
+        if (file == null) {
+            return null;
+        }
+        MediaType mediaType = MediaTypes.determineMediaType(file.getName());
+        byte[] data = IOUtil.toByteArray(new FileInputStream(file));
+        return new Resource(data, mediaType);
+    }
+
+
+    /**
+     * 创建一个只带标题的HTMl类型的Resource,常用于封面页，大卷页
+     *
+     * @param title v
+     * @param href  v
+     * @return a resource with as contents a html page with the given title.
+     */
+    @SuppressWarnings("unused")
+    public static Resource createResource(String title, String href) {
+        String content =
+                "<html><head><title>" + title + "</title></head><body><h1>" + title
+                        + "</h1></body></html>";
+        return new Resource(null, content.getBytes(), href, MediaTypes.XHTML,
+                Constants.CHARACTER_ENCODING);
+    }
+
+    /**
+     * Creates a resource out of the given zipEntry and zipInputStream.
+     *
+     * @param name           v
+     * @param zipInputStream v
+     * @return a resource created out of the given zipEntry and zipInputStream.
+     * @throws IOException v
+     */
+    public static Resource createResource(String name,
+                                          ZipInputStream zipInputStream) throws IOException {
+        return new Resource(zipInputStream, name);
+
+    }
+
+    public static Resource createResource(String name,
+                                          InputStream zipInputStream) throws IOException {
+        return new Resource(zipInputStream, name);
+
+    }
+
+    /**
+     * Converts a given string from given input character encoding to the requested output character encoding.
+     *
+     * @param inputEncoding  v
+     * @param outputEncoding v
+     * @param input          v
+     * @return the string from given input character encoding converted to the requested output character encoding.
+     * @throws UnsupportedEncodingException v
+     */
+    @SuppressWarnings("unused")
+    public static byte[] recode(String inputEncoding, String outputEncoding,
+                                byte[] input) throws UnsupportedEncodingException {
+        return new String(input, inputEncoding).getBytes(outputEncoding);
+    }
+
+    /**
+     * Gets the contents of the Resource as an InputSource in a null-safe manner.
+     */
+    @SuppressWarnings("unused")
+    public static InputSource getInputSource(Resource resource)
+            throws IOException {
+        if (resource == null) {
+            return null;
+        }
+        Reader reader = resource.getReader();
+        if (reader == null) {
+            return null;
+        }
+        return new InputSource(reader);
+    }
+
+
+    /**
+     * Reads parses the xml therein and returns the result as a Document
+     */
+    public static Document getAsDocument(Resource resource)
+            throws SAXException, IOException {
+        return getAsDocument(resource,
+                EpubProcessorSupport.createDocumentBuilder());
+    }
+
+    /**
+     * Reads the given resources inputstream, parses the xml therein and returns the result as a Document
+     *
+     * @param resource        v
+     * @param documentBuilder v
+     * @return the document created from the given resource
+     * @throws UnsupportedEncodingException v
+     * @throws SAXException                 v
+     * @throws IOException                  v
+     */
+    public static Document getAsDocument(Resource resource,
+                                         DocumentBuilder documentBuilder)
+            throws UnsupportedEncodingException, SAXException, IOException {
+        InputSource inputSource = getInputSource(resource);
+        if (inputSource == null) {
+            return null;
+        }
+        return documentBuilder.parse(inputSource);
+    }
+}

@@ -1,1 +1,145 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ2xpZGUKCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5CaXRtYXAKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5EcmF3YWJsZVJlcwppbXBvcnQgYW5kcm9pZHguZnJhZ21lbnQuYXBwLkZyYWdtZW50CmltcG9ydCBhbmRyb2lkeC5saWZlY3ljbGUuTGlmZWN5Y2xlCmltcG9ydCBjb20uYnVtcHRlY2guZ2xpZGUuR2xpZGUKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5SZXF1ZXN0QnVpbGRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmFpLkFpSW1hZ2VHYWxsZXJ5TWFuYWdlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc0Fic1VybAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5pc0NvbnRlbnRTY2hlbWUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuaXNEYXRhVXJsCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmxpZmVjeWNsZQppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBhbmRyb2lkeC5jb3JlLm5ldC50b1VyaQoKLy9odHRwczovL2J1bXB0ZWNoLmdpdGh1Yi5pby9nbGlkZS9kb2MvZ2VuZXJhdGVkYXBpLmh0bWwKLy9JbnN0ZWFkIG9mIEdsaWRlQXBwLCB1c2UgY29tLmJ1bXB0ZWNoLkdsaWRlCkBTdXBwcmVzcygidW51c2VkIikKb2JqZWN0IEltYWdlTG9hZGVyIHsKCiAgICAvKioKICAgICAqIOiHquWKqOWIpOaWrXBhdGjnsbvlnosKICAgICAqLwogICAgZnVuIGxvYWQoY29udGV4dDogQ29udGV4dCwgcGF0aDogU3RyaW5nPyk6IFJlcXVlc3RCdWlsZGVyPERyYXdhYmxlPiB7CiAgICAgICAgQWlJbWFnZUdhbGxlcnlNYW5hZ2VyLnJlc29sdmVJbWFnZUZpbGUocGF0aCk/LmxldCB7CiAgICAgICAgICAgIHJldHVybiBHbGlkZS53aXRoKGNvbnRleHQpLmxvYWQoaXQpCiAgICAgICAgfQogICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAgcGF0aC5pc051bGxPckVtcHR5KCkgLT4gR2xpZGUud2l0aChjb250ZXh0KS5sb2FkKHBhdGgpCiAgICAgICAgICAgIHBhdGguaXNEYXRhVXJsKCkgLT4gR2xpZGUud2l0aChjb250ZXh0KS5sb2FkKHBhdGgpCiAgICAgICAgICAgIHBhdGguaXNBYnNVcmwoKSAtPiBHbGlkZS53aXRoKGNvbnRleHQpLmxvYWQocGF0aCkKICAgICAgICAgICAgcGF0aC5pc0NvbnRlbnRTY2hlbWUoKSAtPiBHbGlkZS53aXRoKGNvbnRleHQpLmxvYWQocGF0aC50b1VyaSgpKQogICAgICAgICAgICBwYXRoLnN0YXJ0c1dpdGgoImZpbGU6Ly8iLCB0cnVlKSAtPiBHbGlkZS53aXRoKGNvbnRleHQpLmxvYWQocGF0aC50b1VyaSgpKQogICAgICAgICAgICBlbHNlIC0+IGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICBHbGlkZS53aXRoKGNvbnRleHQpLmxvYWQoRmlsZShwYXRoKSkKICAgICAgICAgICAgfS5nZXRPckVsc2UgewogICAgICAgICAgICAgICAgR2xpZGUud2l0aChjb250ZXh0KS5sb2FkKHBhdGgpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZnVuIGxvYWQoZnJhZ21lbnQ6IEZyYWdtZW50LCBsaWZlY3ljbGU6IExpZmVjeWNsZSwgcGF0aDogU3RyaW5nPyk6IFJlcXVlc3RCdWlsZGVyPERyYXdhYmxlPiB7CiAgICAgICAgdmFsIHJlcXVlc3RNYW5hZ2VyID0gR2xpZGUud2l0aChmcmFnbWVudCkubGlmZWN5Y2xlKGxpZmVjeWNsZSkKICAgICAgICBBaUltYWdlR2FsbGVyeU1hbmFnZXIucmVzb2x2ZUltYWdlRmlsZShwYXRoKT8ubGV0IHsKICAgICAgICAgICAgcmV0dXJuIHJlcXVlc3RNYW5hZ2VyLmxvYWQoaXQpCiAgICAgICAgfQogICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAgcGF0aC5pc051bGxPckVtcHR5KCkgLT4gcmVxdWVzdE1hbmFnZXIubG9hZChwYXRoKQogICAgICAgICAgICBwYXRoLmlzRGF0YVVybCgpIC0+IHJlcXVlc3RNYW5hZ2VyLmxvYWQocGF0aCkKICAgICAgICAgICAgcGF0aC5pc0Fic1VybCgpIC0+IHJlcXVlc3RNYW5hZ2VyLmxvYWQocGF0aCkKICAgICAgICAgICAgcGF0aC5pc0NvbnRlbnRTY2hlbWUoKSAtPiByZXF1ZXN0TWFuYWdlci5sb2FkKHBhdGgudG9VcmkoKSkKICAgICAgICAgICAgcGF0aC5zdGFydHNXaXRoKCJmaWxlOi8vIiwgdHJ1ZSkgLT4gcmVxdWVzdE1hbmFnZXIubG9hZChwYXRoLnRvVXJpKCkpCgogICAgICAgICAgICBlbHNlIC0+IGtvdGxpbi5ydW5DYXRjaGluZyB7CiAgICAgICAgICAgICAgICByZXF1ZXN0TWFuYWdlci5sb2FkKEZpbGUocGF0aCkpCiAgICAgICAgICAgIH0uZ2V0T3JFbHNlIHsKICAgICAgICAgICAgICAgIHJlcXVlc3RNYW5hZ2VyLmxvYWQocGF0aCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gbG9hZEJpdG1hcChjb250ZXh0OiBDb250ZXh0LCBwYXRoOiBTdHJpbmc/KTogUmVxdWVzdEJ1aWxkZXI8Qml0bWFwPiB7CiAgICAgICAgdmFsIHJlcXVlc3RNYW5hZ2VyID0gR2xpZGUud2l0aChjb250ZXh0KS5gYXNgKEJpdG1hcDo6Y2xhc3MuamF2YSkKICAgICAgICBBaUltYWdlR2FsbGVyeU1hbmFnZXIucmVzb2x2ZUltYWdlRmlsZShwYXRoKT8ubGV0IHsKICAgICAgICAgICAgcmV0dXJuIHJlcXVlc3RNYW5hZ2VyLmxvYWQoaXQpCiAgICAgICAgfQogICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAgcGF0aC5pc051bGxPckVtcHR5KCkgLT4gcmVxdWVzdE1hbmFnZXIubG9hZChwYXRoKQogICAgICAgICAgICBwYXRoLmlzRGF0YVVybCgpIC0+IHJlcXVlc3RNYW5hZ2VyLmxvYWQocGF0aCkKICAgICAgICAgICAgcGF0aC5pc0Fic1VybCgpIC0+IHJlcXVlc3RNYW5hZ2VyLmxvYWQocGF0aCkKICAgICAgICAgICAgcGF0aC5pc0NvbnRlbnRTY2hlbWUoKSAtPiByZXF1ZXN0TWFuYWdlci5sb2FkKHBhdGgudG9VcmkoKSkKICAgICAgICAgICAgcGF0aC5zdGFydHNXaXRoKCJmaWxlOi8vIiwgdHJ1ZSkgLT4gcmVxdWVzdE1hbmFnZXIubG9hZChwYXRoLnRvVXJpKCkpCiAgICAgICAgICAgIGVsc2UgLT4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHJlcXVlc3RNYW5hZ2VyLmxvYWQoRmlsZShwYXRoKSkKICAgICAgICAgICAgfS5nZXRPckVsc2UgewogICAgICAgICAgICAgICAgcmVxdWVzdE1hbmFnZXIubG9hZChwYXRoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBsb2FkQml0bWFwKGZyYWdtZW50OiBGcmFnbWVudCwgbGlmZWN5Y2xlOiBMaWZlY3ljbGUsIHBhdGg6IFN0cmluZz8pOiBSZXF1ZXN0QnVpbGRlcjxCaXRtYXA+IHsKICAgICAgICB2YWwgcmVxdWVzdE1hbmFnZXIgPSBHbGlkZS53aXRoKGZyYWdtZW50KS5saWZlY3ljbGUobGlmZWN5Y2xlKS5gYXNgKEJpdG1hcDo6Y2xhc3MuamF2YSkKICAgICAgICBBaUltYWdlR2FsbGVyeU1hbmFnZXIucmVzb2x2ZUltYWdlRmlsZShwYXRoKT8ubGV0IHsKICAgICAgICAgICAgcmV0dXJuIHJlcXVlc3RNYW5hZ2VyLmxvYWQoaXQpCiAgICAgICAgfQogICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAgcGF0aC5pc051bGxPckVtcHR5KCkgLT4gcmVxdWVzdE1hbmFnZXIubG9hZChwYXRoKQogICAgICAgICAgICBwYXRoLmlzRGF0YVVybCgpIC0+IHJlcXVlc3RNYW5hZ2VyLmxvYWQocGF0aCkKICAgICAgICAgICAgcGF0aC5pc0Fic1VybCgpIC0+IHJlcXVlc3RNYW5hZ2VyLmxvYWQocGF0aCkKICAgICAgICAgICAgcGF0aC5pc0NvbnRlbnRTY2hlbWUoKSAtPiByZXF1ZXN0TWFuYWdlci5sb2FkKHBhdGgudG9VcmkoKSkKICAgICAgICAgICAgcGF0aC5zdGFydHNXaXRoKCJmaWxlOi8vIiwgdHJ1ZSkgLT4gcmVxdWVzdE1hbmFnZXIubG9hZChwYXRoLnRvVXJpKCkpCiAgICAgICAgICAgIGVsc2UgLT4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIHJlcXVlc3RNYW5hZ2VyLmxvYWQoRmlsZShwYXRoKSkKICAgICAgICAgICAgfS5nZXRPckVsc2UgewogICAgICAgICAgICAgICAgcmVxdWVzdE1hbmFnZXIubG9hZChwYXRoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBsb2FkRmlsZShjb250ZXh0OiBDb250ZXh0LCBwYXRoOiBTdHJpbmc/KTogUmVxdWVzdEJ1aWxkZXI8RmlsZT4gewogICAgICAgIEFpSW1hZ2VHYWxsZXJ5TWFuYWdlci5yZXNvbHZlSW1hZ2VGaWxlKHBhdGgpPy5sZXQgewogICAgICAgICAgICByZXR1cm4gR2xpZGUud2l0aChjb250ZXh0KS5hc0ZpbGUoKS5sb2FkKGl0KQogICAgICAgIH0KICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIHBhdGguaXNOdWxsT3JFbXB0eSgpIC0+IEdsaWRlLndpdGgoY29udGV4dCkuYXNGaWxlKCkubG9hZChwYXRoKQogICAgICAgICAgICBwYXRoLmlzQWJzVXJsKCkgLT4gR2xpZGUud2l0aChjb250ZXh0KS5hc0ZpbGUoKS5sb2FkKHBhdGgpCiAgICAgICAgICAgIHBhdGguaXNDb250ZW50U2NoZW1lKCkgLT4gR2xpZGUud2l0aChjb250ZXh0KS5hc0ZpbGUoKS5sb2FkKHBhdGgudG9VcmkoKSkKICAgICAgICAgICAgcGF0aC5zdGFydHNXaXRoKCJmaWxlOi8vIiwgdHJ1ZSkgLT4gR2xpZGUud2l0aChjb250ZXh0KS5hc0ZpbGUoKS5sb2FkKHBhdGgudG9VcmkoKSkKICAgICAgICAgICAgZWxzZSAtPiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgR2xpZGUud2l0aChjb250ZXh0KS5hc0ZpbGUoKS5sb2FkKEZpbGUocGF0aCkpCiAgICAgICAgICAgIH0uZ2V0T3JFbHNlIHsKICAgICAgICAgICAgICAgIEdsaWRlLndpdGgoY29udGV4dCkuYXNGaWxlKCkubG9hZChwYXRoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBsb2FkKGNvbnRleHQ6IENvbnRleHQsIEBEcmF3YWJsZVJlcyByZXNJZDogSW50Pyk6IFJlcXVlc3RCdWlsZGVyPERyYXdhYmxlPiB7CiAgICAgICAgcmV0dXJuIEdsaWRlLndpdGgoY29udGV4dCkubG9hZChyZXNJZCkKICAgIH0KCiAgICBmdW4gbG9hZChjb250ZXh0OiBDb250ZXh0LCBmaWxlOiBGaWxlPyk6IFJlcXVlc3RCdWlsZGVyPERyYXdhYmxlPiB7CiAgICAgICAgcmV0dXJuIEdsaWRlLndpdGgoY29udGV4dCkubG9hZChmaWxlKQogICAgfQoKICAgIGZ1biBsb2FkKGNvbnRleHQ6IENvbnRleHQsIHVyaTogVXJpPyk6IFJlcXVlc3RCdWlsZGVyPERyYXdhYmxlPiB7CiAgICAgICAgcmV0dXJuIEdsaWRlLndpdGgoY29udGV4dCkubG9hZCh1cmkpCiAgICB9CgogICAgZnVuIGxvYWQoY29udGV4dDogQ29udGV4dCwgZHJhd2FibGU6IERyYXdhYmxlPyk6IFJlcXVlc3RCdWlsZGVyPERyYXdhYmxlPiB7CiAgICAgICAgcmV0dXJuIEdsaWRlLndpdGgoY29udGV4dCkubG9hZChkcmF3YWJsZSkKICAgIH0KCiAgICBmdW4gbG9hZChjb250ZXh0OiBDb250ZXh0LCBiaXRtYXA6IEJpdG1hcD8pOiBSZXF1ZXN0QnVpbGRlcjxEcmF3YWJsZT4gewogICAgICAgIHJldHVybiBHbGlkZS53aXRoKGNvbnRleHQpLmxvYWQoYml0bWFwKQogICAgfQoKICAgIGZ1biBsb2FkKGNvbnRleHQ6IENvbnRleHQsIGJ5dGVzOiBCeXRlQXJyYXk/KTogUmVxdWVzdEJ1aWxkZXI8RHJhd2FibGU+IHsKICAgICAgICByZXR1cm4gR2xpZGUud2l0aChjb250ZXh0KS5sb2FkKGJ5dGVzKQogICAgfQoKfQo=
+package io.legado.app.help.glide
+
+import android.content.Context
+import android.graphics.Bitmap
+import android.graphics.drawable.Drawable
+import android.net.Uri
+import androidx.annotation.DrawableRes
+import androidx.fragment.app.Fragment
+import androidx.lifecycle.Lifecycle
+import com.bumptech.glide.Glide
+import com.bumptech.glide.RequestBuilder
+import io.legado.app.help.ai.AiImageGalleryManager
+import io.legado.app.utils.isAbsUrl
+import io.legado.app.utils.isContentScheme
+import io.legado.app.utils.isDataUrl
+import io.legado.app.utils.lifecycle
+import java.io.File
+import androidx.core.net.toUri
+
+//https://bumptech.github.io/glide/doc/generatedapi.html
+//Instead of GlideApp, use com.bumptech.Glide
+@Suppress("unused")
+object ImageLoader {
+
+    /**
+     * 自动判断path类型
+     */
+    fun load(context: Context, path: String?): RequestBuilder<Drawable> {
+        AiImageGalleryManager.resolveImageFile(path)?.let {
+            return Glide.with(context).load(it)
+        }
+        return when {
+            path.isNullOrEmpty() -> Glide.with(context).load(path)
+            path.isDataUrl() -> Glide.with(context).load(path)
+            path.isAbsUrl() -> Glide.with(context).load(path)
+            path.isContentScheme() -> Glide.with(context).load(path.toUri())
+            path.startsWith("file://", true) -> Glide.with(context).load(path.toUri())
+            else -> kotlin.runCatching {
+                Glide.with(context).load(File(path))
+            }.getOrElse {
+                Glide.with(context).load(path)
+            }
+        }
+    }
+
+    fun load(fragment: Fragment, lifecycle: Lifecycle, path: String?): RequestBuilder<Drawable> {
+        val requestManager = Glide.with(fragment).lifecycle(lifecycle)
+        AiImageGalleryManager.resolveImageFile(path)?.let {
+            return requestManager.load(it)
+        }
+        return when {
+            path.isNullOrEmpty() -> requestManager.load(path)
+            path.isDataUrl() -> requestManager.load(path)
+            path.isAbsUrl() -> requestManager.load(path)
+            path.isContentScheme() -> requestManager.load(path.toUri())
+            path.startsWith("file://", true) -> requestManager.load(path.toUri())
+
+            else -> kotlin.runCatching {
+                requestManager.load(File(path))
+            }.getOrElse {
+                requestManager.load(path)
+            }
+        }
+    }
+
+    fun loadBitmap(context: Context, path: String?): RequestBuilder<Bitmap> {
+        val requestManager = Glide.with(context).`as`(Bitmap::class.java)
+        AiImageGalleryManager.resolveImageFile(path)?.let {
+            return requestManager.load(it)
+        }
+        return when {
+            path.isNullOrEmpty() -> requestManager.load(path)
+            path.isDataUrl() -> requestManager.load(path)
+            path.isAbsUrl() -> requestManager.load(path)
+            path.isContentScheme() -> requestManager.load(path.toUri())
+            path.startsWith("file://", true) -> requestManager.load(path.toUri())
+            else -> kotlin.runCatching {
+                requestManager.load(File(path))
+            }.getOrElse {
+                requestManager.load(path)
+            }
+        }
+    }
+
+    fun loadBitmap(fragment: Fragment, lifecycle: Lifecycle, path: String?): RequestBuilder<Bitmap> {
+        val requestManager = Glide.with(fragment).lifecycle(lifecycle).`as`(Bitmap::class.java)
+        AiImageGalleryManager.resolveImageFile(path)?.let {
+            return requestManager.load(it)
+        }
+        return when {
+            path.isNullOrEmpty() -> requestManager.load(path)
+            path.isDataUrl() -> requestManager.load(path)
+            path.isAbsUrl() -> requestManager.load(path)
+            path.isContentScheme() -> requestManager.load(path.toUri())
+            path.startsWith("file://", true) -> requestManager.load(path.toUri())
+            else -> kotlin.runCatching {
+                requestManager.load(File(path))
+            }.getOrElse {
+                requestManager.load(path)
+            }
+        }
+    }
+
+    fun loadFile(context: Context, path: String?): RequestBuilder<File> {
+        AiImageGalleryManager.resolveImageFile(path)?.let {
+            return Glide.with(context).asFile().load(it)
+        }
+        return when {
+            path.isNullOrEmpty() -> Glide.with(context).asFile().load(path)
+            path.isAbsUrl() -> Glide.with(context).asFile().load(path)
+            path.isContentScheme() -> Glide.with(context).asFile().load(path.toUri())
+            path.startsWith("file://", true) -> Glide.with(context).asFile().load(path.toUri())
+            else -> kotlin.runCatching {
+                Glide.with(context).asFile().load(File(path))
+            }.getOrElse {
+                Glide.with(context).asFile().load(path)
+            }
+        }
+    }
+
+    fun load(context: Context, @DrawableRes resId: Int?): RequestBuilder<Drawable> {
+        return Glide.with(context).load(resId)
+    }
+
+    fun load(context: Context, file: File?): RequestBuilder<Drawable> {
+        return Glide.with(context).load(file)
+    }
+
+    fun load(context: Context, uri: Uri?): RequestBuilder<Drawable> {
+        return Glide.with(context).load(uri)
+    }
+
+    fun load(context: Context, drawable: Drawable?): RequestBuilder<Drawable> {
+        return Glide.with(context).load(drawable)
+    }
+
+    fun load(context: Context, bitmap: Bitmap?): RequestBuilder<Drawable> {
+        return Glide.with(context).load(bitmap)
+    }
+
+    fun load(context: Context, bytes: ByteArray?): RequestBuilder<Drawable> {
+        return Glide.with(context).load(bytes)
+    }
+
+}

@@ -1,1 +1,57 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uU2VyaWFsaXphYmxlOwppbXBvcnQgamF2YS51dGlsLkFycmF5TGlzdDsKaW1wb3J0IGphdmEudXRpbC5Db21wYXJhdG9yOwppbXBvcnQgamF2YS51dGlsLkxpc3Q7CgovKioKICogQW4gaXRlbSBpbiB0aGUgVGFibGUgb2YgQ29udGVudHMuCiAqCiAqIEBhdXRob3IgcGF1bAogKiBAc2VlIFRhYmxlT2ZDb250ZW50cwogKi8KcHVibGljIGNsYXNzIFRPQ1JlZmVyZW5jZSBleHRlbmRzIFRpdGxlZFJlc291cmNlUmVmZXJlbmNlCiAgICAgICAgaW1wbGVtZW50cyBTZXJpYWxpemFibGUgewoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGxvbmcgc2VyaWFsVmVyc2lvblVJRCA9IDU3ODc5NTgyNDYwNzcwNDI0NTZMOwogICAgcHJpdmF0ZSBMaXN0PFRPQ1JlZmVyZW5jZT4gY2hpbGRyZW47CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBDb21wYXJhdG9yPFRPQ1JlZmVyZW5jZT4gQ09NUEFSQVRPUl9CWV9USVRMRV9JR05PUkVfQ0FTRSA9ICh0b2NSZWZlcmVuY2UxLCB0b2NSZWZlcmVuY2UyKSAtPiBTdHJpbmcuQ0FTRV9JTlNFTlNJVElWRV9PUkRFUi5jb21wYXJlKHRvY1JlZmVyZW5jZTEuZ2V0VGl0bGUoKSwgdG9jUmVmZXJlbmNlMi5nZXRUaXRsZSgpKTsKCiAgICBARGVwcmVjYXRlZAogICAgcHVibGljIFRPQ1JlZmVyZW5jZSgpIHsKICAgICAgICB0aGlzKG51bGwsIG51bGwsIG51bGwpOwogICAgfQoKICAgIHB1YmxpYyBUT0NSZWZlcmVuY2UoU3RyaW5nIG5hbWUsIFJlc291cmNlIHJlc291cmNlKSB7CiAgICAgICAgdGhpcyhuYW1lLCByZXNvdXJjZSwgbnVsbCk7CiAgICB9CgogICAgcHVibGljIFRPQ1JlZmVyZW5jZShTdHJpbmcgbmFtZSwgUmVzb3VyY2UgcmVzb3VyY2UsIFN0cmluZyBmcmFnbWVudElkKSB7CiAgICAgICAgdGhpcyhuYW1lLCByZXNvdXJjZSwgZnJhZ21lbnRJZCwgbmV3IEFycmF5TGlzdDw+KCkpOwogICAgfQoKICAgIHB1YmxpYyBUT0NSZWZlcmVuY2UoU3RyaW5nIHRpdGxlLCBSZXNvdXJjZSByZXNvdXJjZSwgU3RyaW5nIGZyYWdtZW50SWQsCiAgICAgICAgICAgICAgICAgICAgICAgIExpc3Q8VE9DUmVmZXJlbmNlPiBjaGlsZHJlbikgewogICAgICAgIHN1cGVyKHJlc291cmNlLCB0aXRsZSwgZnJhZ21lbnRJZCk7CiAgICAgICAgdGhpcy5jaGlsZHJlbiA9IGNoaWxkcmVuOwogICAgfQoKICAgIEBTdXBwcmVzc1dhcm5pbmdzKCJ1bnVzZWQiKQogICAgcHVibGljIHN0YXRpYyBDb21wYXJhdG9yPFRPQ1JlZmVyZW5jZT4gZ2V0Q29tcGFyYXRvckJ5VGl0bGVJZ25vcmVDYXNlKCkgewogICAgICAgIHJldHVybiBDT01QQVJBVE9SX0JZX1RJVExFX0lHTk9SRV9DQVNFOwogICAgfQoKICAgIHB1YmxpYyBMaXN0PFRPQ1JlZmVyZW5jZT4gZ2V0Q2hpbGRyZW4oKSB7CiAgICAgICAgcmV0dXJuIGNoaWxkcmVuOwogICAgfQoKICAgIHB1YmxpYyBUT0NSZWZlcmVuY2UgYWRkQ2hpbGRTZWN0aW9uKFRPQ1JlZmVyZW5jZSBjaGlsZFNlY3Rpb24pIHsKICAgICAgICB0aGlzLmNoaWxkcmVuLmFkZChjaGlsZFNlY3Rpb24pOwogICAgICAgIHJldHVybiBjaGlsZFNlY3Rpb247CiAgICB9CgogICAgcHVibGljIHZvaWQgc2V0Q2hpbGRyZW4oTGlzdDxUT0NSZWZlcmVuY2U+IGNoaWxkcmVuKSB7CiAgICAgICAgdGhpcy5jaGlsZHJlbiA9IGNoaWxkcmVuOwogICAgfQp9Cg==
+package me.ag2s.epublib.domain;
+
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+
+/**
+ * An item in the Table of Contents.
+ *
+ * @author paul
+ * @see TableOfContents
+ */
+public class TOCReference extends TitledResourceReference
+        implements Serializable {
+
+    private static final long serialVersionUID = 5787958246077042456L;
+    private List<TOCReference> children;
+    private static final Comparator<TOCReference> COMPARATOR_BY_TITLE_IGNORE_CASE = (tocReference1, tocReference2) -> String.CASE_INSENSITIVE_ORDER.compare(tocReference1.getTitle(), tocReference2.getTitle());
+
+    @Deprecated
+    public TOCReference() {
+        this(null, null, null);
+    }
+
+    public TOCReference(String name, Resource resource) {
+        this(name, resource, null);
+    }
+
+    public TOCReference(String name, Resource resource, String fragmentId) {
+        this(name, resource, fragmentId, new ArrayList<>());
+    }
+
+    public TOCReference(String title, Resource resource, String fragmentId,
+                        List<TOCReference> children) {
+        super(resource, title, fragmentId);
+        this.children = children;
+    }
+
+    @SuppressWarnings("unused")
+    public static Comparator<TOCReference> getComparatorByTitleIgnoreCase() {
+        return COMPARATOR_BY_TITLE_IGNORE_CASE;
+    }
+
+    public List<TOCReference> getChildren() {
+        return children;
+    }
+
+    public TOCReference addChildSection(TOCReference childSection) {
+        this.children.add(childSection);
+        return childSection;
+    }
+
+    public void setChildren(List<TOCReference> children) {
+        this.children = children;
+    }
+}

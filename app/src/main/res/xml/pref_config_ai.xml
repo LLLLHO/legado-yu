@@ -1,1 +1,183 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPGFuZHJvaWR4LnByZWZlcmVuY2UuUHJlZmVyZW5jZVNjcmVlbiB4bWxuczphbmRyb2lkPSJodHRwOi8vc2NoZW1hcy5hbmRyb2lkLmNvbS9hcGsvcmVzL2FuZHJvaWQiCiAgICB4bWxuczphcHA9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMtYXV0byI+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2VDYXRlZ29yeQogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvYWlfYXNzaXN0YW50IgogICAgICAgIGFwcDphbGxvd0RpdmlkZXJBYm92ZT0iZmFsc2UiCiAgICAgICAgYXBwOmFsbG93RGl2aWRlckJlbG93PSJmYWxzZSIKICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIgogICAgICAgIGFwcDpsYXlvdXQ9IkBsYXlvdXQvdmlld19wcmVmZXJlbmNlX2NhdGVnb3J5Ij4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlN3aXRjaFByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDpkZWZhdWx0VmFsdWU9ImZhbHNlIgogICAgICAgICAgICBhbmRyb2lkOmtleT0iYWlBc3Npc3RhbnRFbmFibGVkIgogICAgICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IkBzdHJpbmcvYWlfZW5hYmxlX3N1bW1hcnkiCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvYWlfZW5hYmxlIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmtleT0iYWlJbXBvcnREZWZhdWx0U2tpbGwiCiAgICAgICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iQHN0cmluZy9haV9pbXBvcnRfZGVmYXVsdF9za2lsbF9zdW1tYXJ5IgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2FpX2ltcG9ydF9kZWZhdWx0X3NraWxsIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmtleT0iYWlTa2lsbFByb21wdCIKICAgICAgICAgICAgYW5kcm9pZDpzdW1tYXJ5PSJAc3RyaW5nL2FpX3NraWxsX3Byb21wdF9zdW1tYXJ5X2VtcHR5IgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2FpX3NraWxsX3Byb21wdCIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImFpTWFuYWdlTmF0aXZlVG9vbHMiCiAgICAgICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iQHN0cmluZy9haV9tYW5hZ2VfbmF0aXZlX3Rvb2xzX3N1bW1hcnkiCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvYWlfbWFuYWdlX25hdGl2ZV90b29scyIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImFpV29ya3NwYWNlIgogICAgICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IuafpeeciyBBZ2VudCDliJvlu7rjgIHnvJbovpHlkozlpIfku73nmoTmlofku7YiCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkFJIOW3peS9nOWMuiIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImFpQWdlbnRNYXhUb29sUm91bmRzIgogICAgICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IumZkOWItiBBZ2VudCDljZXmrKHmiafooYzlt6XlhbfosIPnlKjova7mrKEiCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkFJIOW3peWFt+i9ruasoeS4iumZkCIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImFpUmVhZFRvb2xNb2RlIgogICAgICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IuS9v+eUqOW3suWQr+eUqOW3peWFtyIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0i5q2j5paH6ZeuIEFJIOW3peWFt+iMg+WbtCIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlN3aXRjaFByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImFpRW50ZXJUb1NlbmQiCiAgICAgICAgICAgIGFuZHJvaWQ6ZGVmYXVsdFZhbHVlPSJ0cnVlIgogICAgICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IkBzdHJpbmcvYWlfZW50ZXJfdG9fc2VuZF9zdW1tYXJ5IgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2FpX2VudGVyX3RvX3NlbmQiCiAgICAgICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiIC8+CgogICAgICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5Td2l0Y2hQcmVmZXJlbmNlCiAgICAgICAgICAgIGFuZHJvaWQ6a2V5PSJhaVRoaW5raW5nVG9vbGJhckVuYWJsZWQiCiAgICAgICAgICAgIGFuZHJvaWQ6ZGVmYXVsdFZhbHVlPSJ0cnVlIgogICAgICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IuWFs+mXreWQjuiBiuWkqemhteS4jeaYvuekuuaAneiAg+WSjOW3peWFt+iwg+eUqOi/h+eoi+WNoeeJh++8jOS4jeW9seWTjeWQjuWPsOaJp+ihjCIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0i5pi+56S65oCd6ICD5bel5YW35qCPIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmtleT0iYWlDb250ZXh0Q29tcHJlc3Npb24iCiAgICAgICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iQHN0cmluZy9haV9jb250ZXh0X2NvbXByZXNzaW9uX3N1bW1hcnlfZGVmYXVsdCIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9haV9jb250ZXh0X2NvbXByZXNzaW9uIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmtleT0iYWlXb3JsZEJvb2tNYW5hZ2UiCiAgICAgICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0i5YWo5bGA5oiW6KeS6Imy5Yqp5omL6ZW/5pyf6K6+5a6aIgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSLkuJbnlYzkuabnrqHnkIYiCiAgICAgICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiIC8+CgogICAgICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlCiAgICAgICAgICAgIGFuZHJvaWQ6a2V5PSJhaURlZmF1bHRNb2RlbFNldHRpbmdzIgogICAgICAgICAgICBhbmRyb2lkOnN1bW1hcnk9Iuato+aWh+mXriBBSeOAgeaWh+eroOaAu+e7k+OAgeWkmuinkuiJsuOAgeeUn+WbvuS+m+W6lOWVhiIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0i6buY6K6k5qih5Z6LIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmtleT0iYWlJbWFnZUdhbGxlcnkiCiAgICAgICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iQHN0cmluZy9haV9pbWFnZV9nYWxsZXJ5X3N1bW1hcnkiCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvYWlfaW1hZ2VfZ2FsbGVyeSIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImFpSW1hZ2VQcm92aWRlck1hbmFnZSIKICAgICAgICAgICAgYW5kcm9pZDpzdW1tYXJ5PSJAc3RyaW5nL2FpX2ltYWdlX3Byb3ZpZGVyX3N1bW1hcnlfZW1wdHkiCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvYWlfaW1hZ2VfcHJvdmlkZXJfbWFuYWdlIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgIDwvaW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZUNhdGVnb3J5PgoKICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlQ2F0ZWdvcnkKICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2FpX3Byb3ZpZGVyIgogICAgICAgIGFwcDphbGxvd0RpdmlkZXJBYm92ZT0iZmFsc2UiCiAgICAgICAgYXBwOmFsbG93RGl2aWRlckJlbG93PSJmYWxzZSIKICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIgogICAgICAgIGFwcDpsYXlvdXQ9IkBsYXlvdXQvdmlld19wcmVmZXJlbmNlX2NhdGVnb3J5Ij4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImFpTWFuYWdlUHJvdmlkZXJzIgogICAgICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IkBzdHJpbmcvYWlfbm9fcHJvdmlkZXJzIgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2FpX21hbmFnZV9wcm92aWRlcnMiCiAgICAgICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiIC8+CgogICAgPC9pby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlQ2F0ZWdvcnk+CgogICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2VDYXRlZ29yeQogICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvYWlfbWNwIgogICAgICAgIGFwcDphbGxvd0RpdmlkZXJBYm92ZT0iZmFsc2UiCiAgICAgICAgYXBwOmFsbG93RGl2aWRlckJlbG93PSJmYWxzZSIKICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIgogICAgICAgIGFwcDpsYXlvdXQ9IkBsYXlvdXQvdmlld19wcmVmZXJlbmNlX2NhdGVnb3J5Ij4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImFpQWRkTWNwU2VydmVyIgogICAgICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IkBzdHJpbmcvYWlfYWRkX21jcF9zZXJ2ZXJfc3VtbWFyeSIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9haV9hZGRfbWNwX3NlcnZlciIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImFpTWFuYWdlTWNwU2VydmVycyIKICAgICAgICAgICAgYW5kcm9pZDpzdW1tYXJ5PSJAc3RyaW5nL2FpX25vX21jcF9zZXJ2ZXJzIgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2FpX21hbmFnZV9tY3Bfc2VydmVycyIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICA8L2lvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2VDYXRlZ29yeT4KCiAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZUNhdGVnb3J5CiAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9haV93ZWJfdG9vbHMiCiAgICAgICAgYXBwOmFsbG93RGl2aWRlckFib3ZlPSJmYWxzZSIKICAgICAgICBhcHA6YWxsb3dEaXZpZGVyQmVsb3c9ImZhbHNlIgogICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiCiAgICAgICAgYXBwOmxheW91dD0iQGxheW91dC92aWV3X3ByZWZlcmVuY2VfY2F0ZWdvcnkiPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuU3dpdGNoUHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmtleT0iYWlUYXZpbHlFbmFibGVkIgogICAgICAgICAgICBhbmRyb2lkOmRlZmF1bHRWYWx1ZT0iZmFsc2UiCiAgICAgICAgICAgIGFuZHJvaWQ6dGl0bGU9IkBzdHJpbmcvYWlfdGF2aWx5X2VuYWJsZSIKICAgICAgICAgICAgYW5kcm9pZDpzdW1tYXJ5PSJAc3RyaW5nL2FpX3RhdmlseV9lbmFibGVfc3VtbWFyeSIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImFpVGF2aWx5QXBpS2V5IgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2FpX3RhdmlseV9hcGlfa2V5IgogICAgICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IkBzdHJpbmcvYWlfdGF2aWx5X2FwaV9rZXlfc3VtbWFyeSIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImFpVGF2aWx5QmFzZVVybCIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9haV90YXZpbHlfYmFzZV91cmwiCiAgICAgICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iaHR0cHM6Ly9hcGkudGF2aWx5LmNvbS9zZWFyY2giCiAgICAgICAgICAgIGFwcDppY29uU3BhY2VSZXNlcnZlZD0iZmFsc2UiIC8+CgogICAgICAgIDxpby5sZWdhZG8uYXBwLmxpYi5wcmVmcy5QcmVmZXJlbmNlCiAgICAgICAgICAgIGFuZHJvaWQ6a2V5PSJhaVRhdmlseVRvcGljIgogICAgICAgICAgICBhbmRyb2lkOnRpdGxlPSJAc3RyaW5nL2FpX3RhdmlseV90b3BpYyIKICAgICAgICAgICAgYW5kcm9pZDpzdW1tYXJ5PSJAc3RyaW5nL2FpX3RhdmlseV90b3BpY19nZW5lcmFsIgogICAgICAgICAgICBhcHA6aWNvblNwYWNlUmVzZXJ2ZWQ9ImZhbHNlIiAvPgoKICAgICAgICA8aW8ubGVnYWRvLmFwcC5saWIucHJlZnMuUHJlZmVyZW5jZQogICAgICAgICAgICBhbmRyb2lkOmtleT0iYWlUYXZpbHlTZWFyY2hEZXB0aCIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9haV90YXZpbHlfc2VhcmNoX2RlcHRoIgogICAgICAgICAgICBhbmRyb2lkOnN1bW1hcnk9IkBzdHJpbmcvYWlfdGF2aWx5X3NlYXJjaF9kZXB0aF9iYXNpYyIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICAgICAgPGlvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2UKICAgICAgICAgICAgYW5kcm9pZDprZXk9ImFpVGF2aWx5TWF4UmVzdWx0cyIKICAgICAgICAgICAgYW5kcm9pZDp0aXRsZT0iQHN0cmluZy9haV90YXZpbHlfbWF4X3Jlc3VsdHMiCiAgICAgICAgICAgIGFuZHJvaWQ6c3VtbWFyeT0iNSIKICAgICAgICAgICAgYXBwOmljb25TcGFjZVJlc2VydmVkPSJmYWxzZSIgLz4KCiAgICA8L2lvLmxlZ2Fkby5hcHAubGliLnByZWZzLlByZWZlcmVuY2VDYXRlZ29yeT4KCjwvYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlU2NyZWVuPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <io.legado.app.lib.prefs.PreferenceCategory
+        android:title="@string/ai_assistant"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false"
+        app:layout="@layout/view_preference_category">
+
+        <io.legado.app.lib.prefs.SwitchPreference
+            android:defaultValue="false"
+            android:key="aiAssistantEnabled"
+            android:summary="@string/ai_enable_summary"
+            android:title="@string/ai_enable"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiImportDefaultSkill"
+            android:summary="@string/ai_import_default_skill_summary"
+            android:title="@string/ai_import_default_skill"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiSkillPrompt"
+            android:summary="@string/ai_skill_prompt_summary_empty"
+            android:title="@string/ai_skill_prompt"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiManageNativeTools"
+            android:summary="@string/ai_manage_native_tools_summary"
+            android:title="@string/ai_manage_native_tools"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiWorkspace"
+            android:summary="查看 Agent 创建、编辑和备份的文件"
+            android:title="AI 工作区"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiAgentMaxToolRounds"
+            android:summary="限制 Agent 单次执行工具调用轮次"
+            android:title="AI 工具轮次上限"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiReadToolMode"
+            android:summary="使用已启用工具"
+            android:title="正文问 AI 工具范围"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.SwitchPreference
+            android:key="aiEnterToSend"
+            android:defaultValue="true"
+            android:summary="@string/ai_enter_to_send_summary"
+            android:title="@string/ai_enter_to_send"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.SwitchPreference
+            android:key="aiThinkingToolbarEnabled"
+            android:defaultValue="true"
+            android:summary="关闭后聊天页不显示思考和工具调用过程卡片，不影响后台执行"
+            android:title="显示思考工具栏"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiContextCompression"
+            android:summary="@string/ai_context_compression_summary_default"
+            android:title="@string/ai_context_compression"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiWorldBookManage"
+            android:summary="全局或角色助手长期设定"
+            android:title="世界书管理"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiDefaultModelSettings"
+            android:summary="正文问 AI、文章总结、多角色、生图供应商"
+            android:title="默认模型"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiImageGallery"
+            android:summary="@string/ai_image_gallery_summary"
+            android:title="@string/ai_image_gallery"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiImageProviderManage"
+            android:summary="@string/ai_image_provider_summary_empty"
+            android:title="@string/ai_image_provider_manage"
+            app:iconSpaceReserved="false" />
+
+    </io.legado.app.lib.prefs.PreferenceCategory>
+
+    <io.legado.app.lib.prefs.PreferenceCategory
+        android:title="@string/ai_provider"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false"
+        app:layout="@layout/view_preference_category">
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiManageProviders"
+            android:summary="@string/ai_no_providers"
+            android:title="@string/ai_manage_providers"
+            app:iconSpaceReserved="false" />
+
+    </io.legado.app.lib.prefs.PreferenceCategory>
+
+    <io.legado.app.lib.prefs.PreferenceCategory
+        android:title="@string/ai_mcp"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false"
+        app:layout="@layout/view_preference_category">
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiAddMcpServer"
+            android:summary="@string/ai_add_mcp_server_summary"
+            android:title="@string/ai_add_mcp_server"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiManageMcpServers"
+            android:summary="@string/ai_no_mcp_servers"
+            android:title="@string/ai_manage_mcp_servers"
+            app:iconSpaceReserved="false" />
+
+    </io.legado.app.lib.prefs.PreferenceCategory>
+
+    <io.legado.app.lib.prefs.PreferenceCategory
+        android:title="@string/ai_web_tools"
+        app:allowDividerAbove="false"
+        app:allowDividerBelow="false"
+        app:iconSpaceReserved="false"
+        app:layout="@layout/view_preference_category">
+
+        <io.legado.app.lib.prefs.SwitchPreference
+            android:key="aiTavilyEnabled"
+            android:defaultValue="false"
+            android:title="@string/ai_tavily_enable"
+            android:summary="@string/ai_tavily_enable_summary"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiTavilyApiKey"
+            android:title="@string/ai_tavily_api_key"
+            android:summary="@string/ai_tavily_api_key_summary"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiTavilyBaseUrl"
+            android:title="@string/ai_tavily_base_url"
+            android:summary="https://api.tavily.com/search"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiTavilyTopic"
+            android:title="@string/ai_tavily_topic"
+            android:summary="@string/ai_tavily_topic_general"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiTavilySearchDepth"
+            android:title="@string/ai_tavily_search_depth"
+            android:summary="@string/ai_tavily_search_depth_basic"
+            app:iconSpaceReserved="false" />
+
+        <io.legado.app.lib.prefs.Preference
+            android:key="aiTavilyMaxResults"
+            android:title="@string/ai_tavily_max_results"
+            android:summary="5"
+            app:iconSpaceReserved="false" />
+
+    </io.legado.app.lib.prefs.PreferenceCategory>
+
+</androidx.preference.PreferenceScreen>

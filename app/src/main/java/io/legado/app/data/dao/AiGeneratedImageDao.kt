@@ -1,1 +1,77 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5zZXJ0CmltcG9ydCBhbmRyb2lkeC5yb29tLk9uQ29uZmxpY3RTdHJhdGVneQppbXBvcnQgYW5kcm9pZHgucm9vbS5RdWVyeQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkFpR2VuZXJhdGVkSW1hZ2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5BaUltYWdlUHJldmlldwoKQERhbwppbnRlcmZhY2UgQWlHZW5lcmF0ZWRJbWFnZURhbyB7CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGFpX2dlbmVyYXRlZF9pbWFnZXMgb3JkZXIgYnkgY3JlYXRlZEF0IGRlc2MiKQogICAgZnVuIGFsbCgpOiBMaXN0PEFpR2VuZXJhdGVkSW1hZ2U+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGFpX2dlbmVyYXRlZF9pbWFnZXMgd2hlcmUgaWQgPSA6aWQiKQogICAgZnVuIGdldChpZDogU3RyaW5nKTogQWlHZW5lcmF0ZWRJbWFnZT8KCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20gYWlfZ2VuZXJhdGVkX2ltYWdlcyB3aGVyZSBmYXZvcml0ZSA9IDEgb3JkZXIgYnkgdXBkYXRlZEF0IGRlc2MiKQogICAgZnVuIGZhdm9yaXRlcygpOiBMaXN0PEFpR2VuZXJhdGVkSW1hZ2U+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGFpX2dlbmVyYXRlZF9pbWFnZXMgd2hlcmUgZmF2b3JpdGUgPSAwIG9yZGVyIGJ5IGNyZWF0ZWRBdCBkZXNjIikKICAgIGZ1biB0ZW1wb3JhcnkoKTogTGlzdDxBaUdlbmVyYXRlZEltYWdlPgoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSBhaV9nZW5lcmF0ZWRfaW1hZ2VzIHdoZXJlIGdyb3VwSWQgPSA6Z3JvdXBJZCBhbmQgZmF2b3JpdGUgPSAxIG9yZGVyIGJ5IHVwZGF0ZWRBdCBkZXNjIikKICAgIGZ1biBieUdyb3VwKGdyb3VwSWQ6IFN0cmluZyk6IExpc3Q8QWlHZW5lcmF0ZWRJbWFnZT4KCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20gYWlfZ2VuZXJhdGVkX2ltYWdlcyB3aGVyZSBib29rS2V5ID0gOmJvb2tLZXkgb3JkZXIgYnkgY3JlYXRlZEF0IGRlc2MiKQogICAgZnVuIGJ5Qm9vayhib29rS2V5OiBTdHJpbmcpOiBMaXN0PEFpR2VuZXJhdGVkSW1hZ2U+CgogICAgQFF1ZXJ5KCJzZWxlY3QgY291bnQoKikgZnJvbSBhaV9nZW5lcmF0ZWRfaW1hZ2VzIHdoZXJlIGJvb2tLZXkgPSA6Ym9va0tleSIpCiAgICBmdW4gY291bnRCeUJvb2soYm9va0tleTogU3RyaW5nKTogSW50CgogICAgQFF1ZXJ5KCJzZWxlY3QgaWQsIGxvY2FsUGF0aCBmcm9tIGFpX2dlbmVyYXRlZF9pbWFnZXMgd2hlcmUgYm9va0tleSA9IDpib29rS2V5IG9yZGVyIGJ5IGNyZWF0ZWRBdCBkZXNjLCBpZCBkZXNjIGxpbWl0IDpsaW1pdCIpCiAgICBmdW4gYm9va1ByZXZpZXcoYm9va0tleTogU3RyaW5nLCBsaW1pdDogSW50KTogTGlzdDxBaUltYWdlUHJldmlldz4KCiAgICBAUXVlcnkoImRlbGV0ZSBmcm9tIGFpX2dlbmVyYXRlZF9pbWFnZXMgd2hlcmUgaWQgPSA6aWQgYW5kIGxvY2FsUGF0aCA9IDpsb2NhbFBhdGgiKQogICAgZnVuIGRlbGV0ZU1pc3NpbmdQcmV2aWV3KGlkOiBTdHJpbmcsIGxvY2FsUGF0aDogU3RyaW5nKTogSW50CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGFpX2dlbmVyYXRlZF9pbWFnZXMgd2hlcmUgY2hhcHRlcktleSA9IDpjaGFwdGVyS2V5IG9yZGVyIGJ5IGNyZWF0ZWRBdCBkZXNjIikKICAgIGZ1biBieUNoYXB0ZXIoY2hhcHRlcktleTogU3RyaW5nKTogTGlzdDxBaUdlbmVyYXRlZEltYWdlPgoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSBhaV9nZW5lcmF0ZWRfaW1hZ2VzIHdoZXJlIHNvdXJjZVR5cGUgPSA6c291cmNlVHlwZSBvcmRlciBieSBjcmVhdGVkQXQgZGVzYyIpCiAgICBmdW4gYnlTb3VyY2VUeXBlKHNvdXJjZVR5cGU6IFN0cmluZyk6IExpc3Q8QWlHZW5lcmF0ZWRJbWFnZT4KCiAgICBAUXVlcnkoCiAgICAgICAgIiIiCiAgICAgICAgc2VsZWN0ICogZnJvbSBhaV9nZW5lcmF0ZWRfaW1hZ2VzCiAgICAgICAgd2hlcmUgbmFtZSBsaWtlIDprZXl3b3JkCiAgICAgICAgICAgb3IgcHJvbXB0IGxpa2UgOmtleXdvcmQKICAgICAgICAgICBvciBib29rTmFtZSBsaWtlIDprZXl3b3JkCiAgICAgICAgICAgb3IgYm9va0F1dGhvciBsaWtlIDprZXl3b3JkCiAgICAgICAgICAgb3IgY2hhcHRlclRpdGxlIGxpa2UgOmtleXdvcmQKICAgICAgICAgICBvciBjaGFyYWN0ZXJOYW1lIGxpa2UgOmtleXdvcmQKICAgICAgICBvcmRlciBieSBjcmVhdGVkQXQgZGVzYwogICAgICAgICIiIgogICAgKQogICAgZnVuIHNlYXJjaChrZXl3b3JkOiBTdHJpbmcpOiBMaXN0PEFpR2VuZXJhdGVkSW1hZ2U+CgogICAgQEluc2VydChvbkNvbmZsaWN0ID0gT25Db25mbGljdFN0cmF0ZWd5LlJFUExBQ0UpCiAgICBmdW4gaW5zZXJ0KGltYWdlOiBBaUdlbmVyYXRlZEltYWdlKQoKICAgIEBRdWVyeSgidXBkYXRlIGFpX2dlbmVyYXRlZF9pbWFnZXMgc2V0IG5hbWUgPSA6bmFtZSwgdXBkYXRlZEF0ID0gOnVwZGF0ZWRBdCB3aGVyZSBpZCA9IDppZCIpCiAgICBmdW4gcmVuYW1lKGlkOiBTdHJpbmcsIG5hbWU6IFN0cmluZywgdXBkYXRlZEF0OiBMb25nKQoKICAgIEBRdWVyeSgidXBkYXRlIGFpX2dlbmVyYXRlZF9pbWFnZXMgc2V0IGZhdm9yaXRlID0gOmZhdm9yaXRlLCBncm91cElkID0gOmdyb3VwSWQsIHVwZGF0ZWRBdCA9IDp1cGRhdGVkQXQgd2hlcmUgaWQgPSA6aWQiKQogICAgZnVuIHNldEZhdm9yaXRlKGlkOiBTdHJpbmcsIGZhdm9yaXRlOiBCb29sZWFuLCBncm91cElkOiBTdHJpbmc/LCB1cGRhdGVkQXQ6IExvbmcpCgogICAgQFF1ZXJ5KCJ1cGRhdGUgYWlfZ2VuZXJhdGVkX2ltYWdlcyBzZXQgZ3JvdXBJZCA9IDp0YXJnZXRHcm91cElkLCB1cGRhdGVkQXQgPSA6dXBkYXRlZEF0IHdoZXJlIGdyb3VwSWQgPSA6c291cmNlR3JvdXBJZCBhbmQgZmF2b3JpdGUgPSAxIikKICAgIGZ1biBtb3ZlR3JvdXAoc291cmNlR3JvdXBJZDogU3RyaW5nLCB0YXJnZXRHcm91cElkOiBTdHJpbmcsIHVwZGF0ZWRBdDogTG9uZykKCiAgICBAUXVlcnkoImRlbGV0ZSBmcm9tIGFpX2dlbmVyYXRlZF9pbWFnZXMgd2hlcmUgaWQgPSA6aWQiKQogICAgZnVuIGRlbGV0ZShpZDogU3RyaW5nKQoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSBhaV9nZW5lcmF0ZWRfaW1hZ2VzIHdoZXJlIGZhdm9yaXRlID0gMCBhbmQgY3JlYXRlZEF0IDwgOmN1dG9mZiIpCiAgICBmdW4gZXhwaXJlZFRlbXBvcmFyeShjdXRvZmY6IExvbmcpOiBMaXN0PEFpR2VuZXJhdGVkSW1hZ2U+Cn0K
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import io.legado.app.data.entities.AiGeneratedImage
+import io.legado.app.data.entities.AiImagePreview
+
+@Dao
+interface AiGeneratedImageDao {
+
+    @Query("select * from ai_generated_images order by createdAt desc")
+    fun all(): List<AiGeneratedImage>
+
+    @Query("select * from ai_generated_images where id = :id")
+    fun get(id: String): AiGeneratedImage?
+
+    @Query("select * from ai_generated_images where favorite = 1 order by updatedAt desc")
+    fun favorites(): List<AiGeneratedImage>
+
+    @Query("select * from ai_generated_images where favorite = 0 order by createdAt desc")
+    fun temporary(): List<AiGeneratedImage>
+
+    @Query("select * from ai_generated_images where groupId = :groupId and favorite = 1 order by updatedAt desc")
+    fun byGroup(groupId: String): List<AiGeneratedImage>
+
+    @Query("select * from ai_generated_images where bookKey = :bookKey order by createdAt desc")
+    fun byBook(bookKey: String): List<AiGeneratedImage>
+
+    @Query("select count(*) from ai_generated_images where bookKey = :bookKey")
+    fun countByBook(bookKey: String): Int
+
+    @Query("select id, localPath from ai_generated_images where bookKey = :bookKey order by createdAt desc, id desc limit :limit")
+    fun bookPreview(bookKey: String, limit: Int): List<AiImagePreview>
+
+    @Query("delete from ai_generated_images where id = :id and localPath = :localPath")
+    fun deleteMissingPreview(id: String, localPath: String): Int
+
+    @Query("select * from ai_generated_images where chapterKey = :chapterKey order by createdAt desc")
+    fun byChapter(chapterKey: String): List<AiGeneratedImage>
+
+    @Query("select * from ai_generated_images where sourceType = :sourceType order by createdAt desc")
+    fun bySourceType(sourceType: String): List<AiGeneratedImage>
+
+    @Query(
+        """
+        select * from ai_generated_images
+        where name like :keyword
+           or prompt like :keyword
+           or bookName like :keyword
+           or bookAuthor like :keyword
+           or chapterTitle like :keyword
+           or characterName like :keyword
+        order by createdAt desc
+        """
+    )
+    fun search(keyword: String): List<AiGeneratedImage>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(image: AiGeneratedImage)
+
+    @Query("update ai_generated_images set name = :name, updatedAt = :updatedAt where id = :id")
+    fun rename(id: String, name: String, updatedAt: Long)
+
+    @Query("update ai_generated_images set favorite = :favorite, groupId = :groupId, updatedAt = :updatedAt where id = :id")
+    fun setFavorite(id: String, favorite: Boolean, groupId: String?, updatedAt: Long)
+
+    @Query("update ai_generated_images set groupId = :targetGroupId, updatedAt = :updatedAt where groupId = :sourceGroupId and favorite = 1")
+    fun moveGroup(sourceGroupId: String, targetGroupId: String, updatedAt: Long)
+
+    @Query("delete from ai_generated_images where id = :id")
+    fun delete(id: String)
+
+    @Query("select * from ai_generated_images where favorite = 0 and createdAt < :cutoff")
+    fun expiredTemporary(cutoff: Long): List<AiGeneratedImage>
+}

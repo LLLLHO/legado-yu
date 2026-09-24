@@ -1,1 +1,193 @@
-ewogICJjb21tZW50cyI6IHsKICAgICJsaW5lQ29tbWVudCI6ICIvLyIsCiAgICAiYmxvY2tDb21tZW50IjogWwogICAgICAiLyoiLAogICAgICAiKi8iCiAgICBdCiAgfSwKICAiYnJhY2tldHMiOiBbCiAgICBbCiAgICAgICIkeyIsCiAgICAgICJ9IgogICAgXSwKICAgIFsKICAgICAgInsiLAogICAgICAifSIKICAgIF0sCiAgICBbCiAgICAgICJbIiwKICAgICAgIl0iCiAgICBdLAogICAgWwogICAgICAiKCIsCiAgICAgICIpIgogICAgXQogIF0sCiAgImF1dG9DbG9zaW5nUGFpcnMiOiBbCiAgICB7CiAgICAgICJvcGVuIjogInsiLAogICAgICAiY2xvc2UiOiAifSIKICAgIH0sCiAgICB7CiAgICAgICJvcGVuIjogIlsiLAogICAgICAiY2xvc2UiOiAiXSIKICAgIH0sCiAgICB7CiAgICAgICJvcGVuIjogIigiLAogICAgICAiY2xvc2UiOiAiKSIKICAgIH0sCiAgICB7CiAgICAgICJvcGVuIjogIiciLAogICAgICAiY2xvc2UiOiAiJyIsCiAgICAgICJub3RJbiI6IFsKICAgICAgICAic3RyaW5nIiwKICAgICAgICAiY29tbWVudCIKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgIm9wZW4iOiAiXCIiLAogICAgICAiY2xvc2UiOiAiXCIiLAogICAgICAibm90SW4iOiBbCiAgICAgICAgInN0cmluZyIKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgIm9wZW4iOiAiYCIsCiAgICAgICJjbG9zZSI6ICJgIiwKICAgICAgIm5vdEluIjogWwogICAgICAgICJzdHJpbmciLAogICAgICAgICJjb21tZW50IgogICAgICBdCiAgICB9LAogICAgewogICAgICAib3BlbiI6ICIvKioiLAogICAgICAiY2xvc2UiOiAiICovIiwKICAgICAgIm5vdEluIjogWwogICAgICAgICJzdHJpbmciCiAgICAgIF0KICAgIH0KICBdLAogICJzdXJyb3VuZGluZ1BhaXJzIjogWwogICAgWwogICAgICAieyIsCiAgICAgICJ9IgogICAgXSwKICAgIFsKICAgICAgIlsiLAogICAgICAiXSIKICAgIF0sCiAgICBbCiAgICAgICIoIiwKICAgICAgIikiCiAgICBdLAogICAgWwogICAgICAiJyIsCiAgICAgICInIgogICAgXSwKICAgIFsKICAgICAgIlwiIiwKICAgICAgIlwiIgogICAgXSwKICAgIFsKICAgICAgImAiLAogICAgICAiYCIKICAgIF0sCiAgICBbCiAgICAgICI8IiwKICAgICAgIj4iCiAgICBdCiAgXSwKICAiYXV0b0Nsb3NlQmVmb3JlIjogIjs6Liw9fV0pPmAgXG5cdCIsCiAgImZvbGRpbmciOiB7CiAgICAibWFya2VycyI6IHsKICAgICAgInN0YXJ0IjogIl5cXHMqLy9cXHMqIz9yZWdpb25cXGIiLAogICAgICAiZW5kIjogIl5cXHMqLy9cXHMqIz9lbmRyZWdpb25cXGIiCiAgICB9CiAgfSwKICAid29yZFBhdHRlcm4iOiB7CiAgICAicGF0dGVybiI6ICIoLT9cXGQqXFwuXFxkXFx3Kil8KFteXFxgXFx+XFxAXFwhXFwlXFxeXFwmXFwqXFwoXFwpXFwtXFw9XFwrXFxbXFx7XFxdXFx9XFxcXFxcfFxcO1xcOlxcJ1xcXCJcXCxcXC5cXDxcXD4vXFw/XFxzXSspIgogIH0sCiAgImluZGVudGF0aW9uUnVsZXMiOiB7CiAgICAiZGVjcmVhc2VJbmRlbnRQYXR0ZXJuIjogewogICAgICAicGF0dGVybiI6ICJeKCg/IS4qPy9cXCopLipcXCpcLyk/XFxzKltcXH1cXF1dLiokIgogICAgfSwKICAgICJpbmNyZWFzZUluZGVudFBhdHRlcm4iOiB7CiAgICAgICJwYXR0ZXJuIjogIl4oKD8hLy8pLikqKFxceyhbXn1cIidgL10qfChcXHR8WyBdKSovLy4qKXxcXChbXilcIidgL10qfFxcW1teXFxdXCInYC9dKikkIgogICAgfSwKICAgICJ1bkluZGVudGVkTGluZVBhdHRlcm4iOiB7CiAgICAgICJwYXR0ZXJuIjogIl4oXFx0fFsgXSkqWyBdXFwqW14vXSpcXCovXFxzKiR8XihcXHR8WyBdKSpbIF1cXCovXFxzKiR8XihcXHR8WyBdKSpbIF1cXCooWyBdKFteXFwqXXxcXCooPyEvKSkqKT8kIgogICAgfQogIH0sCiAgIm9uRW50ZXJSdWxlcyI6IFsKICAgIHsKICAgICAgImJlZm9yZVRleHQiOiB7CiAgICAgICAgInBhdHRlcm4iOiAiXlxccyovXFwqXFwqKD8hLykoW15cXCpdfFxcKig/IS8pKSokIgogICAgICB9LAogICAgICAiYWZ0ZXJUZXh0IjogewogICAgICAgICJwYXR0ZXJuIjogIl5cXHMqXFwqLyQiCiAgICAgIH0sCiAgICAgICJhY3Rpb24iOiB7CiAgICAgICAgImluZGVudCI6ICJpbmRlbnRPdXRkZW50IiwKICAgICAgICAiYXBwZW5kVGV4dCI6ICIgKiAiCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJiZWZvcmVUZXh0IjogewogICAgICAgICJwYXR0ZXJuIjogIl5cXHMqL1xcKlxcKig/IS8pKFteXFwqXXxcXCooPyEvKSkqJCIKICAgICAgfSwKICAgICAgImFjdGlvbiI6IHsKICAgICAgICAiaW5kZW50IjogIm5vbmUiLAogICAgICAgICJhcHBlbmRUZXh0IjogIiAqICIKICAgICAgfQogICAgfSwKICAgIHsKICAgICAgImJlZm9yZVRleHQiOiB7CiAgICAgICAgInBhdHRlcm4iOiAiXihcXHR8WyBdKSpbIF1cXCooWyBdKFteXFwqXXxcXCooPyEvKSkqKT8kIgogICAgICB9LAogICAgICAicHJldmlvdXNMaW5lVGV4dCI6IHsKICAgICAgICAicGF0dGVybiI6ICIoPz1eKFxccyooL1xcKlxcKnxcXCopKS4qKSg/PSg/IShcXHMqXFwqLykpKSIKICAgICAgfSwKICAgICAgImFjdGlvbiI6IHsKICAgICAgICAiaW5kZW50IjogIm5vbmUiLAogICAgICAgICJhcHBlbmRUZXh0IjogIiogIgogICAgICB9CiAgICB9LAogICAgewogICAgICAiYmVmb3JlVGV4dCI6IHsKICAgICAgICAicGF0dGVybiI6ICJeKFxcdHxbIF0pKlsgXVxcKi9cXHMqJCIKICAgICAgfSwKICAgICAgImFjdGlvbiI6IHsKICAgICAgICAiaW5kZW50IjogIm5vbmUiLAogICAgICAgICJyZW1vdmVUZXh0IjogMQogICAgICB9CiAgICB9LAogICAgewogICAgICAiYmVmb3JlVGV4dCI6IHsKICAgICAgICAicGF0dGVybiI6ICJeKFxcdHxbIF0pKlsgXVxcKlteL10qXFwqL1xccyokIgogICAgICB9LAogICAgICAiYWN0aW9uIjogewogICAgICAgICJpbmRlbnQiOiAibm9uZSIsCiAgICAgICAgInJlbW92ZVRleHQiOiAxCiAgICAgIH0KICAgIH0sCiAgICB7CiAgICAgICJiZWZvcmVUZXh0IjogewogICAgICAgICJwYXR0ZXJuIjogIl5cXHMqKFxcYmNhc2VcXHMuKzp8XFxiZGVmYXVsdDopJCIKICAgICAgfSwKICAgICAgImFmdGVyVGV4dCI6IHsKICAgICAgICAicGF0dGVybiI6ICJeKD8hXFxzKihcXGJjYXNlXFxifFxcYmRlZmF1bHRcXGIpKSIKICAgICAgfSwKICAgICAgImFjdGlvbiI6IHsKICAgICAgICAiaW5kZW50IjogImluZGVudCIKICAgICAgfQogICAgfSwKICAgIHsKICAgICAgInByZXZpb3VzTGluZVRleHQiOiAiXlxccyooKChlbHNlID8pP2lmfGZvcnx3aGlsZSlcXHMqXFwoLipcXClcXHMqfGVsc2VcXHMqKSQiLAogICAgICAiYmVmb3JlVGV4dCI6ICJeXFxzKyhbXntpXFxzXXxpKD8hZlxcYikpIiwKICAgICAgImFjdGlvbiI6IHsKICAgICAgICAiaW5kZW50IjogIm91dGRlbnQiCiAgICAgIH0KICAgIH0KICBdCn0=
+{
+  "comments": {
+    "lineComment": "//",
+    "blockComment": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "${",
+      "}"
+    ],
+    [
+      "{",
+      "}"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "(",
+      ")"
+    ]
+  ],
+  "autoClosingPairs": [
+    {
+      "open": "{",
+      "close": "}"
+    },
+    {
+      "open": "[",
+      "close": "]"
+    },
+    {
+      "open": "(",
+      "close": ")"
+    },
+    {
+      "open": "'",
+      "close": "'",
+      "notIn": [
+        "string",
+        "comment"
+      ]
+    },
+    {
+      "open": "\"",
+      "close": "\"",
+      "notIn": [
+        "string"
+      ]
+    },
+    {
+      "open": "`",
+      "close": "`",
+      "notIn": [
+        "string",
+        "comment"
+      ]
+    },
+    {
+      "open": "/**",
+      "close": " */",
+      "notIn": [
+        "string"
+      ]
+    }
+  ],
+  "surroundingPairs": [
+    [
+      "{",
+      "}"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "(",
+      ")"
+    ],
+    [
+      "'",
+      "'"
+    ],
+    [
+      "\"",
+      "\""
+    ],
+    [
+      "`",
+      "`"
+    ],
+    [
+      "<",
+      ">"
+    ]
+  ],
+  "autoCloseBefore": ";:.,=}])>` \n\t",
+  "folding": {
+    "markers": {
+      "start": "^\\s*//\\s*#?region\\b",
+      "end": "^\\s*//\\s*#?endregion\\b"
+    }
+  },
+  "wordPattern": {
+    "pattern": "(-?\\d*\\.\\d\\w*)|([^\\`\\~\\@\\!\\%\\^\\&\\*\\(\\)\\-\\=\\+\\[\\{\\]\\}\\\\\\|\\;\\:\\'\\\"\\,\\.\\<\\>/\\?\\s]+)"
+  },
+  "indentationRules": {
+    "decreaseIndentPattern": {
+      "pattern": "^((?!.*?/\\*).*\\*\/)?\\s*[\\}\\]].*$"
+    },
+    "increaseIndentPattern": {
+      "pattern": "^((?!//).)*(\\{([^}\"'`/]*|(\\t|[ ])*//.*)|\\([^)\"'`/]*|\\[[^\\]\"'`/]*)$"
+    },
+    "unIndentedLinePattern": {
+      "pattern": "^(\\t|[ ])*[ ]\\*[^/]*\\*/\\s*$|^(\\t|[ ])*[ ]\\*/\\s*$|^(\\t|[ ])*[ ]\\*([ ]([^\\*]|\\*(?!/))*)?$"
+    }
+  },
+  "onEnterRules": [
+    {
+      "beforeText": {
+        "pattern": "^\\s*/\\*\\*(?!/)([^\\*]|\\*(?!/))*$"
+      },
+      "afterText": {
+        "pattern": "^\\s*\\*/$"
+      },
+      "action": {
+        "indent": "indentOutdent",
+        "appendText": " * "
+      }
+    },
+    {
+      "beforeText": {
+        "pattern": "^\\s*/\\*\\*(?!/)([^\\*]|\\*(?!/))*$"
+      },
+      "action": {
+        "indent": "none",
+        "appendText": " * "
+      }
+    },
+    {
+      "beforeText": {
+        "pattern": "^(\\t|[ ])*[ ]\\*([ ]([^\\*]|\\*(?!/))*)?$"
+      },
+      "previousLineText": {
+        "pattern": "(?=^(\\s*(/\\*\\*|\\*)).*)(?=(?!(\\s*\\*/)))"
+      },
+      "action": {
+        "indent": "none",
+        "appendText": "* "
+      }
+    },
+    {
+      "beforeText": {
+        "pattern": "^(\\t|[ ])*[ ]\\*/\\s*$"
+      },
+      "action": {
+        "indent": "none",
+        "removeText": 1
+      }
+    },
+    {
+      "beforeText": {
+        "pattern": "^(\\t|[ ])*[ ]\\*[^/]*\\*/\\s*$"
+      },
+      "action": {
+        "indent": "none",
+        "removeText": 1
+      }
+    },
+    {
+      "beforeText": {
+        "pattern": "^\\s*(\\bcase\\s.+:|\\bdefault:)$"
+      },
+      "afterText": {
+        "pattern": "^(?!\\s*(\\bcase\\b|\\bdefault\\b))"
+      },
+      "action": {
+        "indent": "indent"
+      }
+    },
+    {
+      "previousLineText": "^\\s*(((else ?)?if|for|while)\\s*\\(.*\\)\\s*|else\\s*)$",
+      "beforeText": "^\\s+([^{i\\s]|i(?!f\\b))",
+      "action": {
+        "indent": "outdent"
+      }
+    }
+  ]
+}

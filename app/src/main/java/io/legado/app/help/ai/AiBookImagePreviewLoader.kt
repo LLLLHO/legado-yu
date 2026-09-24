@@ -1,1 +1,33 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYWkKCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZGFvLkFpR2VuZXJhdGVkSW1hZ2VEYW8KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5BaUJvb2tJbWFnZVByZXZpZXcKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5jdXJyZW50Q29yb3V0aW5lQ29udGV4dAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmVuc3VyZUFjdGl2ZQppbXBvcnQgamF2YS5pby5GaWxlCgppbnRlcm5hbCBvYmplY3QgQWlCb29rSW1hZ2VQcmV2aWV3TG9hZGVyIHsKICAgIHN1c3BlbmQgZnVuIGxvYWQoCiAgICAgICAgZGFvOiBBaUdlbmVyYXRlZEltYWdlRGFvLAogICAgICAgIGJvb2tLZXk6IFN0cmluZywKICAgICAgICBsaW1pdDogSW50ID0gMTIsCiAgICAgICAgaXNGaWxlOiAoU3RyaW5nKSAtPiBCb29sZWFuID0geyBGaWxlKGl0KS5pc0ZpbGUgfQogICAgKTogQWlCb29rSW1hZ2VQcmV2aWV3IHsKICAgICAgICByZXF1aXJlKGxpbWl0IGluIDEuLjEyKQogICAgICAgIHZhciBpbWFnZXMgPSBkYW8uYm9va1ByZXZpZXcoYm9va0tleSwgbGltaXQpCiAgICAgICAgd2hpbGUgKHRydWUpIHsKICAgICAgICAgICAgY3VycmVudENvcm91dGluZUNvbnRleHQoKS5lbnN1cmVBY3RpdmUoKQogICAgICAgICAgICB2YWwgbWlzc2luZyA9IGltYWdlcy5maWx0ZXJOb3QgeyBpc0ZpbGUoaXQubG9jYWxQYXRoKSB9CiAgICAgICAgICAgIGlmIChtaXNzaW5nLmlzRW1wdHkoKSkgYnJlYWsKICAgICAgICAgICAgLy8gQmFja2ZpbGwgbWlzc2luZyB0aHVtYm5haWxzIHdpdGhvdXQgcmVhZGluZyB0aGUgZnVsbCBnYWxsZXJ5LiBEbyBub3QgZGVsZXRlCiAgICAgICAgICAgIC8vIGEgcm93IHdob3NlIGZpbGUgcGF0aCB3YXMgcmVwbGFjZWQgd2hpbGUgdGhpcyBxdWVyeSB3YXMgaW4gcHJvZ3Jlc3MuCiAgICAgICAgICAgIHZhbCByZW1vdmVkID0gbWlzc2luZy5zdW1PZiB7IGRhby5kZWxldGVNaXNzaW5nUHJldmlldyhpdC5pZCwgaXQubG9jYWxQYXRoKSB9CiAgICAgICAgICAgIGlmIChyZW1vdmVkID09IDApIHsKICAgICAgICAgICAgICAgIGltYWdlcyA9IGltYWdlcyAtIG1pc3NpbmcudG9TZXQoKQogICAgICAgICAgICAgICAgYnJlYWsKICAgICAgICAgICAgfQogICAgICAgICAgICBpbWFnZXMgPSBkYW8uYm9va1ByZXZpZXcoYm9va0tleSwgbGltaXQpCiAgICAgICAgfQogICAgICAgIHJldHVybiBBaUJvb2tJbWFnZVByZXZpZXcoZGFvLmNvdW50QnlCb29rKGJvb2tLZXkpLCBpbWFnZXMpCiAgICB9Cn0K
+package io.legado.app.help.ai
+
+import io.legado.app.data.dao.AiGeneratedImageDao
+import io.legado.app.data.entities.AiBookImagePreview
+import kotlinx.coroutines.currentCoroutineContext
+import kotlinx.coroutines.ensureActive
+import java.io.File
+
+internal object AiBookImagePreviewLoader {
+    suspend fun load(
+        dao: AiGeneratedImageDao,
+        bookKey: String,
+        limit: Int = 12,
+        isFile: (String) -> Boolean = { File(it).isFile }
+    ): AiBookImagePreview {
+        require(limit in 1..12)
+        var images = dao.bookPreview(bookKey, limit)
+        while (true) {
+            currentCoroutineContext().ensureActive()
+            val missing = images.filterNot { isFile(it.localPath) }
+            if (missing.isEmpty()) break
+            // Backfill missing thumbnails without reading the full gallery. Do not delete
+            // a row whose file path was replaced while this query was in progress.
+            val removed = missing.sumOf { dao.deleteMissingPreview(it.id, it.localPath) }
+            if (removed == 0) {
+                images = images - missing.toSet()
+                break
+            }
+            images = dao.bookPreview(bookKey, limit)
+        }
+        return AiBookImagePreview(dao.countByBook(bookKey), images)
+    }
+}

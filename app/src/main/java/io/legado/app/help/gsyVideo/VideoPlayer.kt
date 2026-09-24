@@ -1,1 +1,553 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ3N5VmlkZW8KCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBvcnQgYW5kcm9pZC51dGlsLkF0dHJpYnV0ZVNldAppbXBvcnQgYW5kcm9pZC52aWV3Lkdlc3R1cmVEZXRlY3RvcgppbXBvcnQgYW5kcm9pZC52aWV3Lk1vdGlvbkV2ZW50CmltcG9ydCBhbmRyb2lkLnZpZXcuU3VyZmFjZQppbXBvcnQgYW5kcm9pZC52aWV3LlN1cmZhY2VWaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZC52aWV3LldpbmRvdwppbXBvcnQgYW5kcm9pZC53aWRnZXQuSW1hZ2VWaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5UZXh0VmlldwppbXBvcnQgY29tLnNodXl1LmdzeXZpZGVvcGxheWVyLmxpc3RlbmVyLkxvY2tDbGlja0xpc3RlbmVyCmltcG9ydCBjb20uc2h1eXUuZ3N5dmlkZW9wbGF5ZXIudXRpbHMuQ29tbW9uVXRpbAppbXBvcnQgY29tLnNodXl1LmdzeXZpZGVvcGxheWVyLnZpZGVvLlN0YW5kYXJkR1NZVmlkZW9QbGF5ZXIKaW1wb3J0IGNvbS5zaHV5dS5nc3l2aWRlb3BsYXllci52aWRlby5iYXNlLkdTWVZpZGVvUGxheWVyCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuVmlkZW9QbGF5CmltcG9ydCBtYXN0ZXIuZmxhbWUuZGFubWFrdS5jb250cm9sbGVyLkRyYXdIYW5kbGVyCmltcG9ydCBtYXN0ZXIuZmxhbWUuZGFubWFrdS5kYW5tYWt1LmxvYWRlci5JbGxlZ2FsRGF0YUV4Y2VwdGlvbgppbXBvcnQgbWFzdGVyLmZsYW1lLmRhbm1ha3UuZGFubWFrdS5sb2FkZXIuYW5kcm9pZC5EYW5tYWt1TG9hZGVyRmFjdG9yeQppbXBvcnQgbWFzdGVyLmZsYW1lLmRhbm1ha3UuZGFubWFrdS5tb2RlbC5CYXNlRGFubWFrdQppbXBvcnQgbWFzdGVyLmZsYW1lLmRhbm1ha3UuZGFubWFrdS5tb2RlbC5EYW5tYWt1VGltZXIKaW1wb3J0IG1hc3Rlci5mbGFtZS5kYW5tYWt1LmRhbm1ha3UubW9kZWwuSURpc3BsYXllcgppbXBvcnQgbWFzdGVyLmZsYW1lLmRhbm1ha3UuZGFubWFrdS5tb2RlbC5hbmRyb2lkLkRhbm1ha3VDb250ZXh0CmltcG9ydCBtYXN0ZXIuZmxhbWUuZGFubWFrdS5kYW5tYWt1Lm1vZGVsLmFuZHJvaWQuU3Bhbm5lZENhY2hlU3R1ZmZlcgppbXBvcnQgbWFzdGVyLmZsYW1lLmRhbm1ha3UuZGFubWFrdS5wYXJzZXIuQmFzZURhbm1ha3VQYXJzZXIKaW1wb3J0IG1hc3Rlci5mbGFtZS5kYW5tYWt1LnVpLndpZGdldC5EYW5tYWt1VmlldwppbXBvcnQgamF2YS5pby5GaWxlCmltcG9ydCBqYXZhLmlvLkZpbGVJbnB1dFN0cmVhbQoKY2xhc3MgVmlkZW9QbGF5ZXI6IFN0YW5kYXJkR1NZVmlkZW9QbGF5ZXIgewogICAgY29uc3RydWN0b3IoY29udGV4dDogQ29udGV4dD8sIGZ1bGxGbGFnOiBCb29sZWFuPykgOiBzdXBlcihjb250ZXh0LCBmdWxsRmxhZykgLy/lv4XpobvnmoQs5YWo5bGP5pe25L6d6Z2g6L+Z5Liq5p6E5bu655+l6YGT6I635Y+W5YWo5bGP5biD5bGACiAgICBjb25zdHJ1Y3Rvcihjb250ZXh0OiBDb250ZXh0PykgOiBzdXBlcihjb250ZXh0KQogICAgY29uc3RydWN0b3IoY29udGV4dDogQ29udGV4dD8sIGF0dHJzOiBBdHRyaWJ1dGVTZXQ/KSA6IHN1cGVyKGNvbnRleHQsIGF0dHJzKQoKICAgIHByaXZhdGUgdmFyIGVwaXNvZGVMaXN0OiBUZXh0Vmlldz8gPSBudWxsCiAgICBwcml2YXRlIHZhciBwbGF5YmFja1NwZWVkOiBUZXh0Vmlldz8gPSBudWxsCiAgICBwcml2YXRlIHZhciBwbGF5U3BlZWQ6IEZsb2F0ID0gMS4wZgogICAgcHJpdmF0ZSB2YXIgYnRuTmV4dDogSW1hZ2VWaWV3PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIHRpcFZpZXc6IFRleHRWaWV3PyA9IG51bGwKICAgIHByaXZhdGUgdmFyIGlzQ2hhbmdpbmcgPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgaXNMb25nUHJlc3NTcGVlZCA9IGZhbHNlCgogICAgcHJpdmF0ZSB2YXIgbVBhcnNlcjogQmFzZURhbm1ha3VQYXJzZXI/ID0gbnVsbCAvL+ino+aekOWZqOWvueixoQogICAgcHJpdmF0ZSB2YXIgbURhbm1ha3VWaWV3OiBEYW5tYWt1Vmlldz8gPSBudWxsIC8v5by55bmVdmlldwogICAgcHJpdmF0ZSB2YXIgbURhbm1ha3VDb250ZXh0OiBEYW5tYWt1Q29udGV4dD8gPSBudWxsCiAgICB2YXIgbVRvZ2dsZURhbm1ha3U6IFRleHRWaWV3PyA9IG51bGwgLy/lvLnluZXlvIDlhbMKICAgIHByaXZhdGUgdmFyIG1EYW5tYWt1U3RhcnRTZWVrUG9zaXRpb246IExvbmcgPSAtMQoKCiAgICBvdmVycmlkZSBmdW4gZ2V0TGF5b3V0SWQoKTogSW50IHsKICAgICAgICByZXR1cm4gaWYgKG1JZkN1cnJlbnRJc0Z1bGxzY3JlZW4pCiAgICAgICAgICAgIFIubGF5b3V0LnZpZGVvX2xheW91dF9jb250cm9sbGVyX2Z1bGwKICAgICAgICBlbHNlIFIubGF5b3V0LnZpZGVvX2xheW91dF9jb250cm9sbGVyCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldEZ1bGxXaW5kb3dQbGF5ZXIoKTogVmlkZW9QbGF5ZXI/IHsKICAgICAgICB2YWwgYWN0aXZpdHkgPSBDb21tb25VdGlsLnNjYW5Gb3JBY3Rpdml0eShjb250ZXh0KSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCB2cCA9IGFjdGl2aXR5LmZpbmRWaWV3QnlJZDxWaWV3Pz4oV2luZG93LklEX0FORFJPSURfQ09OVEVOVCkgYXMgVmlld0dyb3VwCiAgICAgICAgdmFsIGZ1bGwgPSB2cC5maW5kVmlld0J5SWQ8Vmlldz8+KGZ1bGxJZCkKICAgICAgICB2YXIgZ3N5VmlkZW9QbGF5ZXI6IFZpZGVvUGxheWVyPyA9IG51bGwKICAgICAgICBpZiAoZnVsbCAhPSBudWxsKSB7CiAgICAgICAgICAgIGdzeVZpZGVvUGxheWVyID0gZnVsbCBhcyBWaWRlb1BsYXllcgogICAgICAgIH0KICAgICAgICByZXR1cm4gZ3N5VmlkZW9QbGF5ZXIKICAgIH0KICAgIG92ZXJyaWRlIGZ1biBnZXRTbWFsbFdpbmRvd1BsYXllcigpOiBWaWRlb1BsYXllcj8gPSBudWxsCgogICAgb3ZlcnJpZGUgZnVuIGdldEN1cnJlbnRQbGF5ZXIoKTogVmlkZW9QbGF5ZXIgewogICAgICAgIHZhbCBmdWxsVmlkZW9QbGF5ZXIgPSBnZXRGdWxsV2luZG93UGxheWVyKCkKICAgICAgICBpZiAoZnVsbFZpZGVvUGxheWVyICE9IG51bGwpIHsKICAgICAgICAgICAgcmV0dXJuIGZ1bGxWaWRlb1BsYXllcgogICAgICAgIH0KICAgICAgICB2YWwgc21hbGxWaWRlb1BsYXllciA9IGdldFNtYWxsV2luZG93UGxheWVyKCkKICAgICAgICBpZiAoc21hbGxWaWRlb1BsYXllciAhPSBudWxsKSB7CiAgICAgICAgICAgIHJldHVybiBzbWFsbFZpZGVvUGxheWVyCiAgICAgICAgfQogICAgICAgIHJldHVybiB0aGlzCiAgICB9CgogICAgZnVuIGdldExvY2tDdXJTY3JlZW4oKSA9IG1Mb2NrQ3VyU2NyZWVuCgogICAgcHVibGljIG92ZXJyaWRlIGZ1biBsb2NrVG91Y2hMb2dpYygpID0gc3VwZXIubG9ja1RvdWNoTG9naWMoKQoKICAgIG92ZXJyaWRlIGZ1biBpbml0KGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICBzdXBlci5pbml0KGNvbnRleHQpCiAgICAgICAgaW5pdFZpZXcoKQogICAgICAgIHBvc3QgewogICAgICAgICAgICBnZXN0dXJlRGV0ZWN0b3IgPSBHZXN0dXJlRGV0ZWN0b3IoCiAgICAgICAgICAgICAgICBnZXRDb250ZXh0KCkuYXBwbGljYXRpb25Db250ZXh0LAogICAgICAgICAgICAgICAgb2JqZWN0IDogR2VzdHVyZURldGVjdG9yLlNpbXBsZU9uR2VzdHVyZUxpc3RlbmVyKCkgewogICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkRvdWJsZVRhcChlOiBNb3Rpb25FdmVudCk6IEJvb2xlYW4gewogICAgICAgICAgICAgICAgICAgICAgICB0b3VjaERvdWJsZVVwKGUpCiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBzdXBlci5vbkRvdWJsZVRhcChlKQogICAgICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uU2luZ2xlVGFwQ29uZmlybWVkKGU6IE1vdGlvbkV2ZW50KTogQm9vbGVhbiB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghbUNoYW5nZVBvc2l0aW9uICYmICFtQ2hhbmdlVm9sdW1lICYmICFtQnJpZ2h0bmVzcyAmJiBtQ3VycmVudFN0YXRlICE9IENVUlJFTlRfU1RBVEVfRVJST1IKICAgICAgICAgICAgICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBvbkNsaWNrVWlUb2dnbGUoZSkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gc3VwZXIub25TaW5nbGVUYXBDb25maXJtZWQoZSkKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBvbkxvbmdQcmVzcyhlOiBNb3Rpb25FdmVudCkgewogICAgICAgICAgICAgICAgICAgICAgICBpZiAobUN1cnJlbnRTdGF0ZSA9PSBDVVJSRU5UX1NUQVRFX1BMQVlJTkcpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBzcGVlZCA9IFZpZGVvUGxheS5sb25nUHJlc3NTcGVlZCAvIDEwLjBmCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZXRWaWRlb1NwZWVkKHNwZWVkKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2hvd092ZXJsYXlUaXAoIiR7c3BlZWR95YCN6YCf5pKt5pS+5LitIikKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlzTG9uZ1ByZXNzU3BlZWQgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgc3VwZXIub25Mb25nUHJlc3MoZSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICkKICAgICAgICAgICAgbUxvY2tDbGlja0xpc3RlbmVyID0gTG9ja0NsaWNrTGlzdGVuZXIgeyB2aWV3LCBsb2NrIC0+CiAgICAgICAgICAgICAgICBWaWRlb1BsYXkubG9ja0N1clNjcmVlbiA9IGxvY2sKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIG92ZXJyaWRlIGZ1biB0b3VjaFN1cmZhY2VVcCgpewogICAgICAgIGlmIChpc0xvbmdQcmVzc1NwZWVkKSB7CiAgICAgICAgICAgIGlzTG9uZ1ByZXNzU3BlZWQgPSBmYWxzZQogICAgICAgICAgICBzZXRWaWRlb1NwZWVkKHBsYXlTcGVlZCkKICAgICAgICAgICAgc2hvd092ZXJsYXlUaXAoKQogICAgICAgICAgICB2YWwgdGltZSA9IGdldEN1cnJlbnRQb3NpdGlvbldoZW5QbGF5aW5nKCkKICAgICAgICAgICAgcmVzb2x2ZURhbm1ha3VTdGFydCh0aW1lKQogICAgICAgIH0KICAgICAgICBzdXBlci50b3VjaFN1cmZhY2VVcCgpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2V0VmlkZW9TcGVlZChzcGVlZDogRmxvYXQpIHsKICAgICAgICBzZXRTcGVlZChzcGVlZCwgdHJ1ZSkKICAgICAgICBpZiAobURhbm1ha3VWaWV3ICE9IG51bGwmJiAhbURhbm1ha3VWaWV3ISEuaXNQYXVzZWQpIHsKICAgICAgICAgICAgbURhbm1ha3VDb250ZXh0ISEuc2V0U2Nyb2xsU3BlZWRGYWN0b3IoVmlkZW9QbGF5LmRhbm1ha3VTcGVlZCAtIChzcGVlZCAtIDFmKSAvIDZmKQogICAgICAgICAgICBtRGFubWFrdVZpZXchIS5pbnZhbGlkYXRlKCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uUHJlcGFyZWQoKSB7CiAgICAgICAgc3VwZXIub25QcmVwYXJlZCgpCiAgICAgICAgb25QcmVwYXJlRGFubWFrdSh0aGlzKQogICAgfQogICAgcHJpdmF0ZSBmdW4gb25QcmVwYXJlRGFubWFrdShnc3lWaWRlb1BsYXllcjogVmlkZW9QbGF5ZXIpIHsKICAgICAgICB2YWwgdmlldyA9IGdzeVZpZGVvUGxheWVyLm1EYW5tYWt1VmlldwogICAgICAgIHZhbCBwYXIgPSBnc3lWaWRlb1BsYXllci5tUGFyc2VyCiAgICAgICAgdmFsIGNvbiA9IGdzeVZpZGVvUGxheWVyLm1EYW5tYWt1Q29udGV4dAogICAgICAgIGlmICggdmlldyAhPSBudWxsICYmICF2aWV3LmlzUHJlcGFyZWQgJiYgcGFyICE9IG51bGwpIHsKICAgICAgICAgICAgdmlldy5wcmVwYXJlKHBhciwgY29uKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25WaWRlb1BhdXNlKCkgewogICAgICAgIHN1cGVyLm9uVmlkZW9QYXVzZSgpCiAgICAgICAgZGFubWFrdU9uUGF1c2UoKQogICAgfQogICAgZnVuIGRhbm1ha3VPblBhdXNlKCkgewogICAgICAgIGlmIChtRGFubWFrdVZpZXcgIT0gbnVsbCAmJiBtRGFubWFrdVZpZXchIS5pc1ByZXBhcmVkKSB7CiAgICAgICAgICAgIG1EYW5tYWt1VmlldyEhLnBhdXNlKCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uVmlkZW9SZXN1bWUoaXNSZXN1bWU6IEJvb2xlYW4pIHsKICAgICAgICBzdXBlci5vblZpZGVvUmVzdW1lKGlzUmVzdW1lKQogICAgICAgIGRhbm1ha3VPblJlc3VtZSgpCiAgICB9CiAgICBmdW4gZGFubWFrdU9uUmVzdW1lKCkgewogICAgICAgIGlmIChtRGFubWFrdVZpZXcgIT0gbnVsbCAmJiBtRGFubWFrdVZpZXchIS5pc1ByZXBhcmVkICYmIG1EYW5tYWt1VmlldyEhLmlzUGF1c2VkKSB7CiAgICAgICAgICAgIG1EYW5tYWt1VmlldyEhLnJlc3VtZSgpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBjbGlja1N0YXJ0SWNvbigpIHsKICAgICAgICBzdXBlci5jbGlja1N0YXJ0SWNvbigpCiAgICAgICAgaWYgKG1DdXJyZW50U3RhdGUgPT0gQ1VSUkVOVF9TVEFURV9QTEFZSU5HKSB7CiAgICAgICAgICAgIGRhbm1ha3VPblJlc3VtZSgpCiAgICAgICAgfSBlbHNlIGlmIChtQ3VycmVudFN0YXRlID09IENVUlJFTlRfU1RBVEVfUEFVU0UpIHsKICAgICAgICAgICAgZGFubWFrdU9uUGF1c2UoKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25BdXRvQ29tcGxldGlvbigpIHsgLy/mkq3mlL7lrozmiJAKICAgICAgICBzdXBlci5vbkF1dG9Db21wbGV0aW9uKCkKICAgICAgICBWaWRlb1BsYXkudXBEdXJJbmRleCgxLCB0aGlzKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkNvbXBsZXRpb24oKSB7CiAgICAgICAgc3VwZXIub25Db21wbGV0aW9uKCkKICAgICAgICByZWxlYXNlRGFubWFrdSh0aGlzKQogICAgfQogICAgZnVuIHJlbGVhc2VEYW5tYWt1KGdzeVZpZGVvUGxheWVyOiBWaWRlb1BsYXllcikgewogICAgICAgIGdzeVZpZGVvUGxheWVyLm1EYW5tYWt1Vmlldz8ucmVsZWFzZSgpCiAgICB9CgoKICAgIG92ZXJyaWRlIGZ1biBvblNlZWtDb21wbGV0ZSgpIHsKICAgICAgICBzdXBlci5vblNlZWtDb21wbGV0ZSgpCiAgICAgICAgdmFsIHRpbWUgPSBtUHJvZ3Jlc3NCYXIucHJvZ3Jlc3MgKiBnZXREdXJhdGlvbigpIC8gMTAwCiAgICAgICAgLy/lpoLmnpzlt7Lnu4/liJ3lp4vljJbov4fnmoTvvIznm7TmjqVzZWVr5Yiw5a+55LqO5L2N572uCiAgICAgICAgaWYgKG1IYWRQbGF5ICYmIG1EYW5tYWt1VmlldyAhPSBudWxsICYmIG1EYW5tYWt1VmlldyEhLmlzUHJlcGFyZWQpIHsKICAgICAgICAgICAgcmVzb2x2ZURhbm1ha3VTZWVrKHRpbWUpCiAgICAgICAgfSBlbHNlIGlmIChtSGFkUGxheSAmJiBtRGFubWFrdVZpZXcgIT0gbnVsbCAmJiAhbURhbm1ha3VWaWV3ISEuaXNQcmVwYXJlZCkgewogICAgICAgICAgICAvL+WmguaenOayoeacieWIneWni+WMlui/h+eahO+8jOiusOW9leS9jee9ruetieW+hQogICAgICAgICAgICBtRGFubWFrdVN0YXJ0U2Vla1Bvc2l0aW9uID0gdGltZQogICAgICAgIH0KICAgIH0KCgogICAgZnVuIHNob3dPdmVybGF5VGlwKG1lc3NhZ2U6IFN0cmluZz8gPSBudWxsLCBkZWxheTogTG9uZyA9IDApIHsKICAgICAgICB0aXBWaWV3Py5hcHBseSB7CiAgICAgICAgICAgIG1lc3NhZ2U/LmFsc28gewogICAgICAgICAgICAgICAgdGV4dCA9IGl0CiAgICAgICAgICAgICAgICB2aXNpYmlsaXR5ID0gVklTSUJMRQogICAgICAgICAgICAgICAgYWxwaGEgPSAxZgogICAgICAgICAgICAgICAgaWYgKGRlbGF5ID4gMCkgewogICAgICAgICAgICAgICAgICAgIHBvc3REZWxheWVkKHsKICAgICAgICAgICAgICAgICAgICAgICAgYWxwaGEgPSAwZgogICAgICAgICAgICAgICAgICAgIH0sIGRlbGF5KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9ID86IHJ1biB7CiAgICAgICAgICAgICAgICB2aXNpYmlsaXR5ID0gSU5WSVNJQkxFCiAgICAgICAgICAgICAgICBhbHBoYSA9IDBmCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaW5pdFZpZXcoKSB7CiAgICAgICAgaXNOZWVkTG9ja0Z1bGwgPSB0cnVlIC8v5L2/55So6ZSB5a6a5oyJ6ZKuCiAgICAgICAgcGxheWJhY2tTcGVlZCA9IGZpbmRWaWV3QnlJZChSLmlkLnBsYXliYWNrX3NwZWVkKQogICAgICAgIHBsYXliYWNrU3BlZWQ/LnNldE9uQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIGlmIChtSGFkUGxheSAmJiAhaXNDaGFuZ2luZykgewogICAgICAgICAgICAgICAgc2hvd1NwZWVkRGlhbG9nKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB0aXBWaWV3ID0gZmluZFZpZXdCeUlkKFIuaWQudGlwX3ZpZXcpCiAgICAgICAgaWYgKG1JZkN1cnJlbnRJc0Z1bGxzY3JlZW4gJiYgIVZpZGVvUGxheS5mdWxsQm90dG9tUHJvZ3Jlc3NCYXIpIHsKICAgICAgICAgICAgbUJvdHRvbVByb2dyZXNzQmFyID0gbnVsbAogICAgICAgIH0KICAgICAgICAvL+WIh+aNoumAiembhgogICAgICAgIGVwaXNvZGVMaXN0ID0gZmluZFZpZXdCeUlkKFIuaWQuZXBpc29kZV9saXN0KQogICAgICAgIGJ0bk5leHQgPSBmaW5kVmlld0J5SWQoUi5pZC5uZXh0KQogICAgICAgIGlmIChWaWRlb1BsYXkuZXBpc29kZXMgPT0gbnVsbCkgewogICAgICAgICAgICBlcGlzb2RlTGlzdD8udmlzaWJpbGl0eSA9IEdPTkUKICAgICAgICAgICAgYnRuTmV4dD8udmlzaWJpbGl0eSA9IEdPTkUKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGVwaXNvZGVMaXN0Py5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBpZiAobUhhZFBsYXkgJiYgIWlzQ2hhbmdpbmcpIHsKICAgICAgICAgICAgICAgIHNob3dFcGlzb2RlRGlhbG9nKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBidG5OZXh0Py5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBWaWRlb1BsYXkudXBEdXJJbmRleCgxLHRoaXMpCiAgICAgICAgfQogICAgfQoKCiAgICBvdmVycmlkZSBmdW4gc2V0VXAodXJsOiBTdHJpbmc/LCBjYWNoZVdpdGhQbGF5OiBCb29sZWFuLCBjYWNoZVBhdGg6IEZpbGU/LCB0aXRsZTogU3RyaW5nPyk6IEJvb2xlYW4gewogICAgICAgIGluaXREYW5tYWt1KCkKICAgICAgICByZXR1cm4gc3VwZXIuc2V0VXAodXJsLCBjYWNoZVdpdGhQbGF5LCBjYWNoZVBhdGgsIHRpdGxlKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGluaXREYW5tYWt1KCkgewogICAgICAgIHZhbCBkYW5tYWt1RmlsZSA9IFZpZGVvUGxheS5kYW5tYWt1RmlsZQogICAgICAgIHZhbCBkYW5tYWt1U3RyID0gVmlkZW9QbGF5LmRhbm1ha3VTdHIKICAgICAgICBpZiAoZGFubWFrdUZpbGUgPT0gbnVsbCAmJiBkYW5tYWt1U3RyLmlzTnVsbE9yQmxhbmsoKSkgewogICAgICAgICAgICBtVG9nZ2xlRGFubWFrdT8udmlzaWJpbGl0eSA9IEdPTkUKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIG1EYW5tYWt1VmlldyA9IGZpbmRWaWV3QnlJZDxEYW5tYWt1Vmlldz4oUi5pZC5kYW5tYWt1X3ZpZXcpPy5hbHNvIHsKICAgICAgICAgICAgaXQudmlzaWJpbGl0eSA9IFZJU0lCTEUKICAgICAgICB9CiAgICAgICAgLy/lvLnluZXlvIDlhbMKICAgICAgICBtVG9nZ2xlRGFubWFrdSA9IGZpbmRWaWV3QnlJZDxUZXh0Vmlldz4oUi5pZC50b2dnbGVfZGFubWFrdSk/LmFsc28gewogICAgICAgICAgICBpdC52aXNpYmlsaXR5ID0gVklTSUJMRQogICAgICAgICAgICBpdC5zZXRPbkNsaWNrTGlzdGVuZXIgeyAvL+aMiemSruS6i+S7tgogICAgICAgICAgICAgICAgVmlkZW9QbGF5LmRhbm1ha3VTaG93ID0gIVZpZGVvUGxheS5kYW5tYWt1U2hvdwogICAgICAgICAgICAgICAgcmVzb2x2ZURhbm1ha3VTaG93KCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAobURhbm1ha3VWaWV3ICE9IG51bGwpIHsKICAgICAgICAgICAgLy8g6K6+572u5pyA5aSn5pi+56S66KGM5pWwCiAgICAgICAgICAgIHZhbCBtYXhMaW5lc1BhaXIgPSBIYXNoTWFwPEludD8sIEludD8+KCkKICAgICAgICAgICAgbWF4TGluZXNQYWlyW0Jhc2VEYW5tYWt1LlRZUEVfU0NST0xMX1JMXSA9IDUgLy8g5rua5Yqo5by55bmV5pyA5aSn5pi+56S6NeihjAogICAgICAgICAgICAvLyDorr7nva7mmK/lkKbnpoHmraLph43lj6AKICAgICAgICAgICAgdmFsIG92ZXJsYXBwaW5nRW5hYmxlUGFpciA9IEhhc2hNYXA8SW50PywgQm9vbGVhbj8+KCkKICAgICAgICAgICAgb3ZlcmxhcHBpbmdFbmFibGVQYWlyW0Jhc2VEYW5tYWt1LlRZUEVfU0NST0xMX1JMXSA9IHRydWUKICAgICAgICAgICAgb3ZlcmxhcHBpbmdFbmFibGVQYWlyW0Jhc2VEYW5tYWt1LlRZUEVfRklYX1RPUF0gPSB0cnVlCiAgICAgICAgICAgIHZhbCBkYW5tYWt1QWRhcHRlciA9IERhbm1ha3VBZGFwdGVyKG1EYW5tYWt1VmlldykKICAgICAgICAgICAgbURhbm1ha3VDb250ZXh0ID0gRGFubWFrdUNvbnRleHQuY3JlYXRlKCkgLy/liJ3lp4vljJbkuIrkuIvmlocKICAgICAgICAgICAgbURhbm1ha3VDb250ZXh0ISEuc2V0RGFubWFrdVN0eWxlKElEaXNwbGF5ZXIuREFOTUFLVV9TVFlMRV9TVFJPS0VOLCAzZikgLy/orr7nva7lvLnluZXnsbvlnosKICAgICAgICAgICAgICAgIC5zZXREdXBsaWNhdGVNZXJnaW5nRW5hYmxlZChmYWxzZSkgLy/orr7nva7mmK/lkKblkIjlubbph43lpI3lvLnluZUKICAgICAgICAgICAgICAgIC5zZXRTY3JvbGxTcGVlZEZhY3RvcihWaWRlb1BsYXkuZGFubWFrdVNwZWVkKSAvL+iuvue9ruW8ueW5lea7muWKqOmAn+W6pgogICAgICAgICAgICAgICAgLnNldFNjYWxlVGV4dFNpemUoMS4wZikgLy/orr7nva7lvLnluZXlrZfkvZPlpKflsI8KICAgICAgICAgICAgICAgIC5zZXRDYWNoZVN0dWZmZXIoU3Bhbm5lZENhY2hlU3R1ZmZlcigpLCBkYW5tYWt1QWRhcHRlcikgLy/orr7nva7nvJPlrZjnu5jliLbloavlhYXlmagg5Zu+5paH5re35o6S5L2/55SoU3Bhbm5lZENhY2hlU3R1ZmZlcgogICAgICAgICAgICAgICAgLnNldE1heGltdW1MaW5lcyhtYXhMaW5lc1BhaXIpIC8v6K6+572u5pyA5aSn6KGM5pWwCiAgICAgICAgICAgICAgICAucHJldmVudE92ZXJsYXBwaW5nKG92ZXJsYXBwaW5nRW5hYmxlUGFpcikgLy/orr7nva7mmK/lkKbnpoHmraLph43lj6AKICAgICAgICAgICAgbVBhcnNlciA9IGNyZWF0ZVBhcnNlcihkYW5tYWt1RmlsZSwgZGFubWFrdVN0cikgLy/liqDovb3lvLnluZXotYTmupDmlofku7YKICAgICAgICAgICAgbURhbm1ha3VWaWV3ISEuc2V0Q2FsbGJhY2sob2JqZWN0IDogRHJhd0hhbmRsZXIuQ2FsbGJhY2sgewogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIHVwZGF0ZVRpbWVyKHRpbWVyOiBEYW5tYWt1VGltZXI/KSB7fQogICAgICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIGRyYXdpbmdGaW5pc2hlZCgpIHt9CiAgICAgICAgICAgICAgICBvdmVycmlkZSBmdW4gZGFubWFrdVNob3duKGRhbm1ha3U6IEJhc2VEYW5tYWt1Pykge30KICAgICAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBwcmVwYXJlZCgpIHsKICAgICAgICAgICAgICAgICAgICBpZiAobURhbm1ha3VWaWV3ICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgbURhbm1ha3VWaWV3ISEuc3RhcnQoKQogICAgICAgICAgICAgICAgICAgICAgICBpZiAobURhbm1ha3VTdGFydFNlZWtQb3NpdGlvbiAhPSAtMUwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlc29sdmVEYW5tYWt1U2VlayhtRGFubWFrdVN0YXJ0U2Vla1Bvc2l0aW9uKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgbURhbm1ha3VTdGFydFNlZWtQb3NpdGlvbiA9IC0xTAogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIHJlc29sdmVEYW5tYWt1U2hvdygpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9KQogICAgICAgICAgICBtRGFubWFrdVZpZXchIS5lbmFibGVEYW5tYWt1RHJhd2luZ0NhY2hlKHRydWUpCiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog5by55bmV5YGP56e7CiAgICAgKi8KICAgIHByaXZhdGUgZnVuIHJlc29sdmVEYW5tYWt1U2Vlayh0aW1lOiBMb25nKSB7CiAgICAgICAgaWYgKG1IYWRQbGF5ICYmIG1EYW5tYWt1VmlldyAhPSBudWxsICYmIG1EYW5tYWt1VmlldyEhLmlzUHJlcGFyZWQpIHsKICAgICAgICAgICAgbURhbm1ha3VWaWV3ISEuc2Vla1RvKHRpbWUpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJlc29sdmVEYW5tYWt1U3RhcnQodGltZTogTG9uZykgewogICAgICAgIGlmIChtSGFkUGxheSAmJiBtRGFubWFrdVZpZXcgIT0gbnVsbCAmJiBtRGFubWFrdVZpZXchIS5pc1ByZXBhcmVkKSB7CiAgICAgICAgICAgIG1EYW5tYWt1VmlldyEhLnNlZWtUbyh0aW1lKQogICAgICAgIH0KICAgIH0KCgogICAgcHJpdmF0ZSBmdW4gcmVzb2x2ZURhbm1ha3VTaG93KCkgewogICAgICAgIHBvc3QgewogICAgICAgICAgICBpZiAoVmlkZW9QbGF5LmRhbm1ha3VTaG93KSB7CiAgICAgICAgICAgICAgICBpZiAoIW1EYW5tYWt1VmlldyEhLmlzU2hvd24pIG1EYW5tYWt1VmlldyEhLnNob3coKQogICAgICAgICAgICAgICAgbVRvZ2dsZURhbm1ha3U/LnRleHQgPSAi5YWz5by55bmVIgogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgaWYgKG1EYW5tYWt1VmlldyEhLmlzU2hvd24pIG1EYW5tYWt1VmlldyEhLmhpZGUoKQogICAgICAgICAgICAgICAgbVRvZ2dsZURhbm1ha3U/LnRleHQgPSAi5byA5by55bmVIgogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8qKgogICAgICog5Yib5bu66Kej5p6Q5Zmo5a+56LGh77yM6Kej5p6Q6L6T5YWl5rWBCiAgICAgKgogICAgICogQHBhcmFtIHN0cmVhbQogICAgICogQHJldHVybgogICAgICovCiAgICBwcml2YXRlIGZ1biBjcmVhdGVQYXJzZXIoZGFubWFrdUZpbGU6IEZpbGU/LCBkYW5tYWt1U3RyOiBTdHJpbmc/KTogQmFzZURhbm1ha3VQYXJzZXIgewogICAgICAgIHZhbCBsb2FkZXIgPSBEYW5tYWt1TG9hZGVyRmFjdG9yeS5jcmVhdGUoRGFubWFrdUxvYWRlckZhY3RvcnkuVEFHX0JJTEkpCiAgICAgICAgdHJ5IHsKICAgICAgICAgICAgaWYgKGRhbm1ha3VGaWxlICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIGxvYWRlci5sb2FkKEZpbGVJbnB1dFN0cmVhbShkYW5tYWt1RmlsZSkpCiAgICAgICAgICAgIH0gZWxzZSBpZiAoZGFubWFrdVN0ciAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBpZiAoZGFubWFrdVN0ci5zdGFydHNXaXRoKCJodHRwIix0cnVlKSkgewogICAgICAgICAgICAgICAgICAgIGxvYWRlci5sb2FkKGRhbm1ha3VTdHIpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGxvYWRlci5sb2FkKGRhbm1ha3VTdHIuYnl0ZUlucHV0U3RyZWFtKCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9IGNhdGNoIChlOiBJbGxlZ2FsRGF0YUV4Y2VwdGlvbikgewogICAgICAgICAgICBlLnByaW50U3RhY2tUcmFjZSgpCiAgICAgICAgfQogICAgICAgIHZhbCBwYXJzZXI6IEJhc2VEYW5tYWt1UGFyc2VyID0gQmlsaURhbm11a3VQYXJzZXIoKQogICAgICAgIHZhbCBkYXRhU291cmNlID0gbG9hZGVyLmRhdGFTb3VyY2UKICAgICAgICBwYXJzZXIubG9hZChkYXRhU291cmNlKQogICAgICAgIHJldHVybiBwYXJzZXIKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG93RXBpc29kZURpYWxvZygpIHsKICAgICAgICBpZiAoIW1IYWRQbGF5IHx8IFZpZGVvUGxheS5lcGlzb2Rlcy5pc051bGxPckVtcHR5KCkpIHsKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIGlzQ2hhbmdpbmcgPSB0cnVlCiAgICAgICAgdmFsIGNob2ljZUVwaXNvZGVEaWFsb2cgPSBDaG9pY2VFcGlzb2RlRGlhbG9nKG1Db250ZXh0KQogICAgICAgIGNob2ljZUVwaXNvZGVEaWFsb2cuaW5pdExpc3QoVmlkZW9QbGF5LmVwaXNvZGVzISEsIG9iamVjdCA6CiAgICAgICAgICAgIENob2ljZUVwaXNvZGVEaWFsb2cuT25MaXN0SXRlbUNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICBvdmVycmlkZSBmdW4gb25JdGVtQ2xpY2socG9zaXRpb246IEludCkgewogICAgICAgICAgICAgICAgVmlkZW9QbGF5LmNoYXB0ZXJJblZvbHVtZUluZGV4ID0gcG9zaXRpb24KICAgICAgICAgICAgICAgIFZpZGVvUGxheS5zYXZlUmVhZCgwKQogICAgICAgICAgICAgICAgVmlkZW9QbGF5LnN0YXJ0UGxheSh0aGlzQFZpZGVvUGxheWVyKQogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gZmluaXNoRGlhbG9nKCkgewogICAgICAgICAgICAgICAgaXNDaGFuZ2luZyA9IGZhbHNlCiAgICAgICAgICAgIH0KICAgICAgICB9LCBWaWRlb1BsYXkuY2hhcHRlckluVm9sdW1lSW5kZXgpCiAgICAgICAgY2hvaWNlRXBpc29kZURpYWxvZy5zaG93KCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG93U3BlZWREaWFsb2coKSB7CiAgICAgICAgaWYgKCFtSGFkUGxheSkgewogICAgICAgICAgICByZXR1cm4KICAgICAgICB9CiAgICAgICAgaXNDaGFuZ2luZyA9IHRydWUKICAgICAgICB2YWwgY2hvaWNlU3BlZWREaWFsb2cgPSBDaG9pY2VTcGVlZERpYWxvZyhtQ29udGV4dCkKICAgICAgICBjaG9pY2VTcGVlZERpYWxvZy5pbml0TGlzdChsaXN0T2YoMC41ZiwgMC43NWYsIDEuMGYsIDEuMjVmLCAxLjVmLCAyLjBmLCAyLjVmLCAzLjBmKS5yZXZlcnNlZCgpLCBvYmplY3QgOgogICAgICAgICAgICBDaG9pY2VTcGVlZERpYWxvZy5Pbkxpc3RJdGVtQ2xpY2tMaXN0ZW5lciB7CiAgICAgICAgICAgIEBTdXBwcmVzc0xpbnQoIlNldFRleHRJMThuIikKICAgICAgICAgICAgb3ZlcnJpZGUgZnVuIG9uSXRlbUNsaWNrKHZhbHVlOiBGbG9hdCkgewogICAgICAgICAgICAgICAgcGxheVNwZWVkID0gdmFsdWUKICAgICAgICAgICAgICAgIHNldFNwZWVkKHBsYXlTcGVlZCwgdHJ1ZSkKICAgICAgICAgICAgICAgIGlmIChwbGF5U3BlZWQgIT0gMS4wZikgewogICAgICAgICAgICAgICAgICAgIHBsYXliYWNrU3BlZWQ/LnRleHQgPSAiJHtwbGF5U3BlZWR9WCIKICAgICAgICAgICAgICAgICAgICBzaG93T3ZlcmxheVRpcCgiJHtwbGF5U3BlZWR95YCN5pKt5pS+5LitIiwgMjAwMCkKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgcGxheWJhY2tTcGVlZD8udGV4dCA9ICLlgI3pgJ8iCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBmaW5pc2hEaWFsb2coKSB7CiAgICAgICAgICAgICAgICBpc0NoYW5naW5nID0gZmFsc2UKICAgICAgICAgICAgfQogICAgICAgIH0pCiAgICAgICAgY2hvaWNlU3BlZWREaWFsb2cuc2hvdygpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHVwZGF0ZVN0YXJ0SW1hZ2UoKSB7CiAgICAgICAgaWYgKG1JZkN1cnJlbnRJc0Z1bGxzY3JlZW4pIHsKICAgICAgICAgICAgaWYgKG1TdGFydEJ1dHRvbiBpcyBJbWFnZVZpZXcpIHsKICAgICAgICAgICAgICAgIHZhbCBpbWFnZVZpZXcgPSBtU3RhcnRCdXR0b24gYXMgSW1hZ2VWaWV3CiAgICAgICAgICAgICAgICB3aGVuIChtQ3VycmVudFN0YXRlKSB7CiAgICAgICAgICAgICAgICAgICAgQ1VSUkVOVF9TVEFURV9QTEFZSU5HIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgaW1hZ2VWaWV3LnNldEltYWdlUmVzb3VyY2UoUi5kcmF3YWJsZS5pY19wYXVzZV8yNGRwKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBDVVJSRU5UX1NUQVRFX0VSUk9SIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgaW1hZ2VWaWV3LnNldEltYWdlUmVzb3VyY2UoUi5kcmF3YWJsZS5pY19wYXVzZV9vdXRsaW5lXzI0ZHApCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGVsc2UgLT4gewogICAgICAgICAgICAgICAgICAgICAgICBpbWFnZVZpZXcuc2V0SW1hZ2VSZXNvdXJjZShSLmRyYXdhYmxlLmljX3BsYXlfMjRkcCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzdXBlci51cGRhdGVTdGFydEltYWdlKCkKICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRXJyb3Iod2hhdDogSW50LCBleHRyYTogSW50KSB7CiAgICAgICAgc3VwZXIub25FcnJvcih3aGF0LCBleHRyYSkKICAgICAgICBWaWRlb1BsYXkuc2F2ZVJlYWQoKQogICAgICAgIG1TZWVrT25TdGFydCA9IFZpZGVvUGxheS5kdXJDaGFwdGVyUG9zLnRvTG9uZygpCiAgICB9CgoKICAgIC8qKgogICAgICog5aSE55CG5pKt5pS+5Zmo5Zyo5YWo5bGP5YiH5o2i5pe277yM5by55bmV5pi+56S655qE6YC76L6RCiAgICAgKiDpnIDopoHmoLzlpJbms6jmhI/nmoTmmK/vvIzlm6DkuLrlhajlsY/lkozlsI/lsY/vvIzmmK/liIfmjaLkuobmkq3mlL7lmajvvIzmiYDku6XpnIDopoHlkIzmraXkuYvpl7TnmoTlvLnluZXnirbmgIEKICAgICAqLwogICAgb3ZlcnJpZGUgZnVuIHN0YXJ0V2luZG93RnVsbHNjcmVlbigKICAgICAgICBjb250ZXh0OiBDb250ZXh0PywKICAgICAgICBhY3Rpb25CYXI6IEJvb2xlYW4sCiAgICAgICAgc3RhdHVzQmFyOiBCb29sZWFuCiAgICApOiBWaWRlb1BsYXllcj8gewogICAgICAgIHZhbCBnc3lCYXNlVmlkZW9QbGF5ZXIgPSBzdXBlci5zdGFydFdpbmRvd0Z1bGxzY3JlZW4oY29udGV4dCwgYWN0aW9uQmFyLCBzdGF0dXNCYXIpCiAgICAgICAgaWYgKGdzeUJhc2VWaWRlb1BsYXllciAhPSBudWxsKSB7CiAgICAgICAgICAgIHZhbCBnc3lWaWRlb1BsYXllciA9IGdzeUJhc2VWaWRlb1BsYXllciBhcyBWaWRlb1BsYXllcgogICAgICAgICAgICAvL+WvueW8ueW5leiuvue9ruWBj+enu+iusOW9lQovLyAgICAgICAgICAgIGdzeVZpZGVvUGxheWVyLm1EYW5tYWt1VmlldyA9IHRoaXMubURhbm1ha3VWaWV3CiAgICAgICAgICAgIGdzeVZpZGVvUGxheWVyLm1EYW5tYWt1U3RhcnRTZWVrUG9zaXRpb24gPSB0aGlzLmdldEN1cnJlbnRQb3NpdGlvbldoZW5QbGF5aW5nKCkKICAgICAgICAgICAgb25QcmVwYXJlRGFubWFrdShnc3lWaWRlb1BsYXllcikKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGdzeUJhc2VWaWRlb1BsYXllcgogICAgfQoKICAgIC8qKgogICAgICog5aSE55CG5pKt5pS+5Zmo5Zyo6YCA5Ye65YWo5bGP5pe277yM5by55bmV5pi+56S655qE6YC76L6RCiAgICAgKiDpnIDopoHmoLzlpJbms6jmhI/nmoTmmK/vvIzlm6DkuLrlhajlsY/lkozlsI/lsY/vvIzmmK/liIfmjaLkuobmkq3mlL7lmajvvIzmiYDku6XpnIDopoHlkIzmraXkuYvpl7TnmoTlvLnluZXnirbmgIEKICAgICAqLwogICAgb3ZlcnJpZGUgZnVuIHJlc29sdmVOb3JtYWxWaWRlb1Nob3coCiAgICAgICAgb2xkRjogVmlldz8sCiAgICAgICAgdnA6IFZpZXdHcm91cD8sCiAgICAgICAgZ3N5VmlkZW9QbGF5ZXI6IEdTWVZpZGVvUGxheWVyPwogICAgKSB7CiAgICAgICAgc3VwZXIucmVzb2x2ZU5vcm1hbFZpZGVvU2hvdyhvbGRGLCB2cCwgZ3N5VmlkZW9QbGF5ZXIpCiAgICAgICAgaWYgKGdzeVZpZGVvUGxheWVyICE9IG51bGwpIHsKICAgICAgICAgICAgdmFsIHZpZGVvUGxheWVyID0gZ3N5VmlkZW9QbGF5ZXIgYXMgVmlkZW9QbGF5ZXIKICAgICAgICAgICAgaWYgKG1EYW5tYWt1VmlldyAhPSBudWxsICYmIG1EYW5tYWt1VmlldyEhLmlzUHJlcGFyZWQpIHsKICAgICAgICAgICAgICAgIHJlc29sdmVEYW5tYWt1U2Vlayh2aWRlb1BsYXllci5nZXRDdXJyZW50UG9zaXRpb25XaGVuUGxheWluZygpKQogICAgICAgICAgICAgICAgcmVzb2x2ZURhbm1ha3VTaG93KCkKICAgICAgICAgICAgICAgIHJlbGVhc2VEYW5tYWt1KHZpZGVvUGxheWVyKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biByZWxlYXNlKCkgewogICAgICAgIHN1cGVyLnJlbGVhc2UoKQogICAgICAgIHJlbGVhc2VEYW5tYWt1KHRoaXMpCiAgICB9CgogICAgLyoqKioqKioqKirku6XkuIvph43ovb1HU1lWaWRlb1BsYXllcueahEdTWVZpZGVvVmlld0JyaWRnZeebuOWFs+WunueOsCoqKioqKioqKioqLwogICAgb3ZlcnJpZGUgZnVuIGdldEdTWVZpZGVvTWFuYWdlcigpOiBFeG9WaWRlb01hbmFnZXIgewogICAgICAgIHJldHVybiBWaWRlb1BsYXkudmlkZW9NYW5hZ2VyLmFwcGx5IHsgaW5pdENvbnRleHQoY29udGV4dC5hcHBsaWNhdGlvbkNvbnRleHQpIH0KICAgIH0KICAgIHB1YmxpYyBvdmVycmlkZSBmdW4gYmFja0Zyb21GdWxsKGNvbnRleHQ6IENvbnRleHQ/KTogQm9vbGVhbiB7CiAgICAgICAgcmV0dXJuIFZpZGVvUGxheS5iYWNrRnJvbVdpbmRvd0Z1bGwoY29udGV4dCkKICAgIH0KICAgIG92ZXJyaWRlIGZ1biByZWxlYXNlVmlkZW9zKCkgewogICAgICAgIFZpZGVvUGxheS5yZWxlYXNlQWxsVmlkZW9zKCkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gZ2V0RnVsbElkKCk6IEludCB7CiAgICAgICAgcmV0dXJuIEV4b1ZpZGVvTWFuYWdlci5GVUxMU0NSRUVOX0lECiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGdldFNtYWxsSWQoKTogSW50IHsKICAgICAgICByZXR1cm4gRXhvVmlkZW9NYW5hZ2VyLlNNQUxMX0lECiAgICB9CiAgICBvdmVycmlkZSBmdW4gc2V0RGlzcGxheShzdXJmYWNlOiBTdXJmYWNlPykgewogICAgICAgIGlmIChzdXJmYWNlICE9IG51bGwgJiYgbVRleHR1cmVWaWV3LmdldFNob3dWaWV3KCkgaXMgU3VyZmFjZVZpZXcpIHsKICAgICAgICAgICAgdmFsIHN1cmZhY2VWaWV3ID0gKG1UZXh0dXJlVmlldy5nZXRTaG93VmlldygpIGFzIFN1cmZhY2VWaWV3PykKICAgICAgICAgICAgZ3N5VmlkZW9NYW5hZ2VyLnNldERpc3BsYXlOZXcoc3VyZmFjZVZpZXcpCiAgICAgICAgfSBlbHNlIGlmIChzdXJmYWNlICE9IG51bGwpIHsKICAgICAgICAgICAgZ3N5VmlkZW9NYW5hZ2VyLnNldERpc3BsYXkoc3VyZmFjZSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBnc3lWaWRlb01hbmFnZXIuc2V0RGlzcGxheU5ldyhudWxsKQogICAgICAgIH0KICAgIH0KICAgIGZ1biBuZXh0VUkoKSB7IHJlc2V0UHJvZ3Jlc3NBbmRUaW1lKCkgfQoKCiAgICAvL+aSreaUvuWZqOi9rOenuwogICAgZnVuIHNldFN1cmZhY2VUb1BsYXkoKSB7CiAgICAgICAgYWRkVGV4dHVyZVZpZXcoKQogICAgICAgIGdzeVZpZGVvTWFuYWdlci5zZXRMaXN0ZW5lcih0aGlzKQogICAgICAgIGNoZWNrb3V0U3RhdGUoKQogICAgfQoKICAgIHZhciBuZWVkRGVzdHJveTogQm9vbGVhbiA9IHRydWUKICAgIG92ZXJyaWRlIGZ1biBvblN1cmZhY2VEZXN0cm95ZWQoc3VyZmFjZTogU3VyZmFjZT8pOiBCb29sZWFuIHsKICAgICAgICBpZiAobmVlZERlc3Ryb3kpIHsKICAgICAgICAgICAgcmV0dXJuIHN1cGVyLm9uU3VyZmFjZURlc3Ryb3llZChzdXJmYWNlKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHJlbGVhc2VTdXJmYWNlKHN1cmZhY2UpCiAgICAgICAgICAgIG5lZWREZXN0cm95ID0gdHJ1ZQogICAgICAgICAgICByZXR1cm4gdHJ1ZQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2F2ZVN0YXRlKCk6IFZpZGVvUGxheWVyIHsKICAgICAgICByZXR1cm4gdGhpcwogICAgfQoKICAgIGZ1biBjbG9uZVN0YXRlKHN3aXRjaFZpZGVvOiBTdGFuZGFyZEdTWVZpZGVvUGxheWVyKSB7CiAgICAgICAgY2xvbmVQYXJhbXMoc3dpdGNoVmlkZW8sIHRoaXMpCiAgICB9Cn0=
+package io.legado.app.help.gsyVideo
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.util.AttributeSet
+import android.view.GestureDetector
+import android.view.MotionEvent
+import android.view.Surface
+import android.view.SurfaceView
+import android.view.View
+import android.view.ViewGroup
+import android.view.Window
+import android.widget.ImageView
+import android.widget.TextView
+import com.shuyu.gsyvideoplayer.listener.LockClickListener
+import com.shuyu.gsyvideoplayer.utils.CommonUtil
+import com.shuyu.gsyvideoplayer.video.StandardGSYVideoPlayer
+import com.shuyu.gsyvideoplayer.video.base.GSYVideoPlayer
+import io.legado.app.R
+import io.legado.app.model.VideoPlay
+import master.flame.danmaku.controller.DrawHandler
+import master.flame.danmaku.danmaku.loader.IllegalDataException
+import master.flame.danmaku.danmaku.loader.android.DanmakuLoaderFactory
+import master.flame.danmaku.danmaku.model.BaseDanmaku
+import master.flame.danmaku.danmaku.model.DanmakuTimer
+import master.flame.danmaku.danmaku.model.IDisplayer
+import master.flame.danmaku.danmaku.model.android.DanmakuContext
+import master.flame.danmaku.danmaku.model.android.SpannedCacheStuffer
+import master.flame.danmaku.danmaku.parser.BaseDanmakuParser
+import master.flame.danmaku.ui.widget.DanmakuView
+import java.io.File
+import java.io.FileInputStream
+
+class VideoPlayer: StandardGSYVideoPlayer {
+    constructor(context: Context?, fullFlag: Boolean?) : super(context, fullFlag) //必须的,全屏时依靠这个构建知道获取全屏布局
+    constructor(context: Context?) : super(context)
+    constructor(context: Context?, attrs: AttributeSet?) : super(context, attrs)
+
+    private var episodeList: TextView? = null
+    private var playbackSpeed: TextView? = null
+    private var playSpeed: Float = 1.0f
+    private var btnNext: ImageView? = null
+    private var tipView: TextView? = null
+    private var isChanging = false
+    private var isLongPressSpeed = false
+
+    private var mParser: BaseDanmakuParser? = null //解析器对象
+    private var mDanmakuView: DanmakuView? = null //弹幕view
+    private var mDanmakuContext: DanmakuContext? = null
+    var mToggleDanmaku: TextView? = null //弹幕开关
+    private var mDanmakuStartSeekPosition: Long = -1
+
+
+    override fun getLayoutId(): Int {
+        return if (mIfCurrentIsFullscreen)
+            R.layout.video_layout_controller_full
+        else R.layout.video_layout_controller
+    }
+
+    override fun getFullWindowPlayer(): VideoPlayer? {
+        val activity = CommonUtil.scanForActivity(context) ?: return null
+        val vp = activity.findViewById<View?>(Window.ID_ANDROID_CONTENT) as ViewGroup
+        val full = vp.findViewById<View?>(fullId)
+        var gsyVideoPlayer: VideoPlayer? = null
+        if (full != null) {
+            gsyVideoPlayer = full as VideoPlayer
+        }
+        return gsyVideoPlayer
+    }
+    override fun getSmallWindowPlayer(): VideoPlayer? = null
+
+    override fun getCurrentPlayer(): VideoPlayer {
+        val fullVideoPlayer = getFullWindowPlayer()
+        if (fullVideoPlayer != null) {
+            return fullVideoPlayer
+        }
+        val smallVideoPlayer = getSmallWindowPlayer()
+        if (smallVideoPlayer != null) {
+            return smallVideoPlayer
+        }
+        return this
+    }
+
+    fun getLockCurScreen() = mLockCurScreen
+
+    public override fun lockTouchLogic() = super.lockTouchLogic()
+
+    override fun init(context: Context) {
+        super.init(context)
+        initView()
+        post {
+            gestureDetector = GestureDetector(
+                getContext().applicationContext,
+                object : GestureDetector.SimpleOnGestureListener() {
+                    override fun onDoubleTap(e: MotionEvent): Boolean {
+                        touchDoubleUp(e)
+                        return super.onDoubleTap(e)
+                    }
+
+                    override fun onSingleTapConfirmed(e: MotionEvent): Boolean {
+                        if (!mChangePosition && !mChangeVolume && !mBrightness && mCurrentState != CURRENT_STATE_ERROR
+                        ) {
+                            onClickUiToggle(e)
+                        }
+                        return super.onSingleTapConfirmed(e)
+                    }
+
+                    override fun onLongPress(e: MotionEvent) {
+                        if (mCurrentState == CURRENT_STATE_PLAYING) {
+                            val speed = VideoPlay.longPressSpeed / 10.0f
+                            setVideoSpeed(speed)
+                            showOverlayTip("${speed}倍速播放中")
+                            isLongPressSpeed = true
+                        }
+                        super.onLongPress(e)
+                    }
+                }
+            )
+            mLockClickListener = LockClickListener { view, lock ->
+                VideoPlay.lockCurScreen = lock
+            }
+        }
+    }
+    override fun touchSurfaceUp(){
+        if (isLongPressSpeed) {
+            isLongPressSpeed = false
+            setVideoSpeed(playSpeed)
+            showOverlayTip()
+            val time = getCurrentPositionWhenPlaying()
+            resolveDanmakuStart(time)
+        }
+        super.touchSurfaceUp()
+    }
+
+    private fun setVideoSpeed(speed: Float) {
+        setSpeed(speed, true)
+        if (mDanmakuView != null&& !mDanmakuView!!.isPaused) {
+            mDanmakuContext!!.setScrollSpeedFactor(VideoPlay.danmakuSpeed - (speed - 1f) / 6f)
+            mDanmakuView!!.invalidate()
+        }
+    }
+
+    override fun onPrepared() {
+        super.onPrepared()
+        onPrepareDanmaku(this)
+    }
+    private fun onPrepareDanmaku(gsyVideoPlayer: VideoPlayer) {
+        val view = gsyVideoPlayer.mDanmakuView
+        val par = gsyVideoPlayer.mParser
+        val con = gsyVideoPlayer.mDanmakuContext
+        if ( view != null && !view.isPrepared && par != null) {
+            view.prepare(par, con)
+        }
+    }
+
+    override fun onVideoPause() {
+        super.onVideoPause()
+        danmakuOnPause()
+    }
+    fun danmakuOnPause() {
+        if (mDanmakuView != null && mDanmakuView!!.isPrepared) {
+            mDanmakuView!!.pause()
+        }
+    }
+
+    override fun onVideoResume(isResume: Boolean) {
+        super.onVideoResume(isResume)
+        danmakuOnResume()
+    }
+    fun danmakuOnResume() {
+        if (mDanmakuView != null && mDanmakuView!!.isPrepared && mDanmakuView!!.isPaused) {
+            mDanmakuView!!.resume()
+        }
+    }
+
+    override fun clickStartIcon() {
+        super.clickStartIcon()
+        if (mCurrentState == CURRENT_STATE_PLAYING) {
+            danmakuOnResume()
+        } else if (mCurrentState == CURRENT_STATE_PAUSE) {
+            danmakuOnPause()
+        }
+    }
+
+    override fun onAutoCompletion() { //播放完成
+        super.onAutoCompletion()
+        VideoPlay.upDurIndex(1, this)
+    }
+
+    override fun onCompletion() {
+        super.onCompletion()
+        releaseDanmaku(this)
+    }
+    fun releaseDanmaku(gsyVideoPlayer: VideoPlayer) {
+        gsyVideoPlayer.mDanmakuView?.release()
+    }
+
+
+    override fun onSeekComplete() {
+        super.onSeekComplete()
+        val time = mProgressBar.progress * getDuration() / 100
+        //如果已经初始化过的，直接seek到对于位置
+        if (mHadPlay && mDanmakuView != null && mDanmakuView!!.isPrepared) {
+            resolveDanmakuSeek(time)
+        } else if (mHadPlay && mDanmakuView != null && !mDanmakuView!!.isPrepared) {
+            //如果没有初始化过的，记录位置等待
+            mDanmakuStartSeekPosition = time
+        }
+    }
+
+
+    fun showOverlayTip(message: String? = null, delay: Long = 0) {
+        tipView?.apply {
+            message?.also {
+                text = it
+                visibility = VISIBLE
+                alpha = 1f
+                if (delay > 0) {
+                    postDelayed({
+                        alpha = 0f
+                    }, delay)
+                }
+            } ?: run {
+                visibility = INVISIBLE
+                alpha = 0f
+            }
+        }
+    }
+
+    private fun initView() {
+        isNeedLockFull = true //使用锁定按钮
+        playbackSpeed = findViewById(R.id.playback_speed)
+        playbackSpeed?.setOnClickListener {
+            if (mHadPlay && !isChanging) {
+                showSpeedDialog()
+            }
+        }
+        tipView = findViewById(R.id.tip_view)
+        if (mIfCurrentIsFullscreen && !VideoPlay.fullBottomProgressBar) {
+            mBottomProgressBar = null
+        }
+        //切换选集
+        episodeList = findViewById(R.id.episode_list)
+        btnNext = findViewById(R.id.next)
+        if (VideoPlay.episodes == null) {
+            episodeList?.visibility = GONE
+            btnNext?.visibility = GONE
+            return
+        }
+        episodeList?.setOnClickListener {
+            if (mHadPlay && !isChanging) {
+                showEpisodeDialog()
+            }
+        }
+        btnNext?.setOnClickListener {
+            VideoPlay.upDurIndex(1,this)
+        }
+    }
+
+
+    override fun setUp(url: String?, cacheWithPlay: Boolean, cachePath: File?, title: String?): Boolean {
+        initDanmaku()
+        return super.setUp(url, cacheWithPlay, cachePath, title)
+    }
+
+    private fun initDanmaku() {
+        val danmakuFile = VideoPlay.danmakuFile
+        val danmakuStr = VideoPlay.danmakuStr
+        if (danmakuFile == null && danmakuStr.isNullOrBlank()) {
+            mToggleDanmaku?.visibility = GONE
+            return
+        }
+        mDanmakuView = findViewById<DanmakuView>(R.id.danmaku_view)?.also {
+            it.visibility = VISIBLE
+        }
+        //弹幕开关
+        mToggleDanmaku = findViewById<TextView>(R.id.toggle_danmaku)?.also {
+            it.visibility = VISIBLE
+            it.setOnClickListener { //按钮事件
+                VideoPlay.danmakuShow = !VideoPlay.danmakuShow
+                resolveDanmakuShow()
+            }
+        }
+        if (mDanmakuView != null) {
+            // 设置最大显示行数
+            val maxLinesPair = HashMap<Int?, Int?>()
+            maxLinesPair[BaseDanmaku.TYPE_SCROLL_RL] = 5 // 滚动弹幕最大显示5行
+            // 设置是否禁止重叠
+            val overlappingEnablePair = HashMap<Int?, Boolean?>()
+            overlappingEnablePair[BaseDanmaku.TYPE_SCROLL_RL] = true
+            overlappingEnablePair[BaseDanmaku.TYPE_FIX_TOP] = true
+            val danmakuAdapter = DanmakuAdapter(mDanmakuView)
+            mDanmakuContext = DanmakuContext.create() //初始化上下文
+            mDanmakuContext!!.setDanmakuStyle(IDisplayer.DANMAKU_STYLE_STROKEN, 3f) //设置弹幕类型
+                .setDuplicateMergingEnabled(false) //设置是否合并重复弹幕
+                .setScrollSpeedFactor(VideoPlay.danmakuSpeed) //设置弹幕滚动速度
+                .setScaleTextSize(1.0f) //设置弹幕字体大小
+                .setCacheStuffer(SpannedCacheStuffer(), danmakuAdapter) //设置缓存绘制填充器 图文混排使用SpannedCacheStuffer
+                .setMaximumLines(maxLinesPair) //设置最大行数
+                .preventOverlapping(overlappingEnablePair) //设置是否禁止重叠
+            mParser = createParser(danmakuFile, danmakuStr) //加载弹幕资源文件
+            mDanmakuView!!.setCallback(object : DrawHandler.Callback {
+                override fun updateTimer(timer: DanmakuTimer?) {}
+                override fun drawingFinished() {}
+                override fun danmakuShown(danmaku: BaseDanmaku?) {}
+                override fun prepared() {
+                    if (mDanmakuView != null) {
+                        mDanmakuView!!.start()
+                        if (mDanmakuStartSeekPosition != -1L) {
+                            resolveDanmakuSeek(mDanmakuStartSeekPosition)
+                            mDanmakuStartSeekPosition = -1L
+                        }
+                        resolveDanmakuShow()
+                    }
+                }
+            })
+            mDanmakuView!!.enableDanmakuDrawingCache(true)
+        }
+    }
+
+    /**
+     * 弹幕偏移
+     */
+    private fun resolveDanmakuSeek(time: Long) {
+        if (mHadPlay && mDanmakuView != null && mDanmakuView!!.isPrepared) {
+            mDanmakuView!!.seekTo(time)
+        }
+    }
+
+    private fun resolveDanmakuStart(time: Long) {
+        if (mHadPlay && mDanmakuView != null && mDanmakuView!!.isPrepared) {
+            mDanmakuView!!.seekTo(time)
+        }
+    }
+
+
+    private fun resolveDanmakuShow() {
+        post {
+            if (VideoPlay.danmakuShow) {
+                if (!mDanmakuView!!.isShown) mDanmakuView!!.show()
+                mToggleDanmaku?.text = "关弹幕"
+            } else {
+                if (mDanmakuView!!.isShown) mDanmakuView!!.hide()
+                mToggleDanmaku?.text = "开弹幕"
+            }
+        }
+    }
+
+    /**
+     * 创建解析器对象，解析输入流
+     *
+     * @param stream
+     * @return
+     */
+    private fun createParser(danmakuFile: File?, danmakuStr: String?): BaseDanmakuParser {
+        val loader = DanmakuLoaderFactory.create(DanmakuLoaderFactory.TAG_BILI)
+        try {
+            if (danmakuFile != null) {
+                loader.load(FileInputStream(danmakuFile))
+            } else if (danmakuStr != null) {
+                if (danmakuStr.startsWith("http",true)) {
+                    loader.load(danmakuStr)
+                } else {
+                    loader.load(danmakuStr.byteInputStream())
+                }
+            }
+        } catch (e: IllegalDataException) {
+            e.printStackTrace()
+        }
+        val parser: BaseDanmakuParser = BiliDanmukuParser()
+        val dataSource = loader.dataSource
+        parser.load(dataSource)
+        return parser
+    }
+
+    private fun showEpisodeDialog() {
+        if (!mHadPlay || VideoPlay.episodes.isNullOrEmpty()) {
+            return
+        }
+        isChanging = true
+        val choiceEpisodeDialog = ChoiceEpisodeDialog(mContext)
+        choiceEpisodeDialog.initList(VideoPlay.episodes!!, object :
+            ChoiceEpisodeDialog.OnListItemClickListener {
+            override fun onItemClick(position: Int) {
+                VideoPlay.chapterInVolumeIndex = position
+                VideoPlay.saveRead(0)
+                VideoPlay.startPlay(this@VideoPlayer)
+            }
+
+            override fun finishDialog() {
+                isChanging = false
+            }
+        }, VideoPlay.chapterInVolumeIndex)
+        choiceEpisodeDialog.show()
+    }
+
+    private fun showSpeedDialog() {
+        if (!mHadPlay) {
+            return
+        }
+        isChanging = true
+        val choiceSpeedDialog = ChoiceSpeedDialog(mContext)
+        choiceSpeedDialog.initList(listOf(0.5f, 0.75f, 1.0f, 1.25f, 1.5f, 2.0f, 2.5f, 3.0f).reversed(), object :
+            ChoiceSpeedDialog.OnListItemClickListener {
+            @SuppressLint("SetTextI18n")
+            override fun onItemClick(value: Float) {
+                playSpeed = value
+                setSpeed(playSpeed, true)
+                if (playSpeed != 1.0f) {
+                    playbackSpeed?.text = "${playSpeed}X"
+                    showOverlayTip("${playSpeed}倍播放中", 2000)
+                } else {
+                    playbackSpeed?.text = "倍速"
+                }
+            }
+
+            override fun finishDialog() {
+                isChanging = false
+            }
+        })
+        choiceSpeedDialog.show()
+    }
+
+    override fun updateStartImage() {
+        if (mIfCurrentIsFullscreen) {
+            if (mStartButton is ImageView) {
+                val imageView = mStartButton as ImageView
+                when (mCurrentState) {
+                    CURRENT_STATE_PLAYING -> {
+                        imageView.setImageResource(R.drawable.ic_pause_24dp)
+                    }
+                    CURRENT_STATE_ERROR -> {
+                        imageView.setImageResource(R.drawable.ic_pause_outline_24dp)
+                    }
+                    else -> {
+                        imageView.setImageResource(R.drawable.ic_play_24dp)
+                    }
+                }
+            }
+        } else {
+            super.updateStartImage()
+        }
+    }
+
+    override fun onError(what: Int, extra: Int) {
+        super.onError(what, extra)
+        VideoPlay.saveRead()
+        mSeekOnStart = VideoPlay.durChapterPos.toLong()
+    }
+
+
+    /**
+     * 处理播放器在全屏切换时，弹幕显示的逻辑
+     * 需要格外注意的是，因为全屏和小屏，是切换了播放器，所以需要同步之间的弹幕状态
+     */
+    override fun startWindowFullscreen(
+        context: Context?,
+        actionBar: Boolean,
+        statusBar: Boolean
+    ): VideoPlayer? {
+        val gsyBaseVideoPlayer = super.startWindowFullscreen(context, actionBar, statusBar)
+        if (gsyBaseVideoPlayer != null) {
+            val gsyVideoPlayer = gsyBaseVideoPlayer as VideoPlayer
+            //对弹幕设置偏移记录
+//            gsyVideoPlayer.mDanmakuView = this.mDanmakuView
+            gsyVideoPlayer.mDanmakuStartSeekPosition = this.getCurrentPositionWhenPlaying()
+            onPrepareDanmaku(gsyVideoPlayer)
+        }
+        return gsyBaseVideoPlayer
+    }
+
+    /**
+     * 处理播放器在退出全屏时，弹幕显示的逻辑
+     * 需要格外注意的是，因为全屏和小屏，是切换了播放器，所以需要同步之间的弹幕状态
+     */
+    override fun resolveNormalVideoShow(
+        oldF: View?,
+        vp: ViewGroup?,
+        gsyVideoPlayer: GSYVideoPlayer?
+    ) {
+        super.resolveNormalVideoShow(oldF, vp, gsyVideoPlayer)
+        if (gsyVideoPlayer != null) {
+            val videoPlayer = gsyVideoPlayer as VideoPlayer
+            if (mDanmakuView != null && mDanmakuView!!.isPrepared) {
+                resolveDanmakuSeek(videoPlayer.getCurrentPositionWhenPlaying())
+                resolveDanmakuShow()
+                releaseDanmaku(videoPlayer)
+            }
+        }
+    }
+
+    override fun release() {
+        super.release()
+        releaseDanmaku(this)
+    }
+
+    /**********以下重载GSYVideoPlayer的GSYVideoViewBridge相关实现***********/
+    override fun getGSYVideoManager(): ExoVideoManager {
+        return VideoPlay.videoManager.apply { initContext(context.applicationContext) }
+    }
+    public override fun backFromFull(context: Context?): Boolean {
+        return VideoPlay.backFromWindowFull(context)
+    }
+    override fun releaseVideos() {
+        VideoPlay.releaseAllVideos()
+    }
+
+    override fun getFullId(): Int {
+        return ExoVideoManager.FULLSCREEN_ID
+    }
+
+    override fun getSmallId(): Int {
+        return ExoVideoManager.SMALL_ID
+    }
+    override fun setDisplay(surface: Surface?) {
+        if (surface != null && mTextureView.getShowView() is SurfaceView) {
+            val surfaceView = (mTextureView.getShowView() as SurfaceView?)
+            gsyVideoManager.setDisplayNew(surfaceView)
+        } else if (surface != null) {
+            gsyVideoManager.setDisplay(surface)
+        } else {
+            gsyVideoManager.setDisplayNew(null)
+        }
+    }
+    fun nextUI() { resetProgressAndTime() }
+
+
+    //播放器转移
+    fun setSurfaceToPlay() {
+        addTextureView()
+        gsyVideoManager.setListener(this)
+        checkoutState()
+    }
+
+    var needDestroy: Boolean = true
+    override fun onSurfaceDestroyed(surface: Surface?): Boolean {
+        if (needDestroy) {
+            return super.onSurfaceDestroyed(surface)
+        } else {
+            releaseSurface(surface)
+            needDestroy = true
+            return true
+        }
+    }
+
+    fun saveState(): VideoPlayer {
+        return this
+    }
+
+    fun cloneState(switchVideo: StandardGSYVideoPlayer) {
+        cloneParams(switchVideo, this)
+    }
+}

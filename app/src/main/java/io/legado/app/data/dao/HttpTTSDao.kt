@@ -1,1 +1,36 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuSHR0cFRUUwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwoKQERhbwppbnRlcmZhY2UgSHR0cFRUU0RhbyB7CgogICAgQGdldDpRdWVyeSgic2VsZWN0ICogZnJvbSBodHRwVFRTIG9yZGVyIGJ5IG5hbWUiKQogICAgdmFsIGFsbDogTGlzdDxIdHRwVFRTPgoKICAgIEBRdWVyeSgic2VsZWN0ICogZnJvbSBodHRwVFRTIG9yZGVyIGJ5IG5hbWUiKQogICAgZnVuIGZsb3dBbGwoKTogRmxvdzxMaXN0PEh0dHBUVFM+PgoKICAgIEBnZXQ6UXVlcnkoInNlbGVjdCBjb3VudCgqKSBmcm9tIGh0dHBUVFMiKQogICAgdmFsIGNvdW50OiBJbnQKCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20gaHR0cFRUUyB3aGVyZSBpZCA9IDppZCIpCiAgICBmdW4gZ2V0KGlkOiBMb25nKTogSHR0cFRUUz8KCiAgICBAUXVlcnkoInNlbGVjdCBuYW1lIGZyb20gaHR0cFRUUyB3aGVyZSBpZCA9IDppZCIpCiAgICBmdW4gZ2V0TmFtZShpZDogTG9uZyk6IFN0cmluZz8KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biBpbnNlcnQodmFyYXJnIGh0dHBUVFM6IEh0dHBUVFMpCgogICAgQERlbGV0ZQogICAgZnVuIGRlbGV0ZSh2YXJhcmcgaHR0cFRUUzogSHR0cFRUUykKCiAgICBAVXBkYXRlCiAgICBmdW4gdXBkYXRlKHZhcmFyZyBodHRwVFRTOiBIdHRwVFRTKQoKICAgIEBRdWVyeSgiZGVsZXRlIGZyb20gaHR0cFRUUyB3aGVyZSBpZCA8IDAiKQogICAgZnVuIGRlbGV0ZURlZmF1bHQoKQp9
+package io.legado.app.data.dao
+
+import androidx.room.*
+import io.legado.app.data.entities.HttpTTS
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface HttpTTSDao {
+
+    @get:Query("select * from httpTTS order by name")
+    val all: List<HttpTTS>
+
+    @Query("select * from httpTTS order by name")
+    fun flowAll(): Flow<List<HttpTTS>>
+
+    @get:Query("select count(*) from httpTTS")
+    val count: Int
+
+    @Query("select * from httpTTS where id = :id")
+    fun get(id: Long): HttpTTS?
+
+    @Query("select name from httpTTS where id = :id")
+    fun getName(id: Long): String?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg httpTTS: HttpTTS)
+
+    @Delete
+    fun delete(vararg httpTTS: HttpTTS)
+
+    @Update
+    fun update(vararg httpTTS: HttpTTS)
+
+    @Query("delete from httpTTS where id < 0")
+    fun deleteDefault()
+}

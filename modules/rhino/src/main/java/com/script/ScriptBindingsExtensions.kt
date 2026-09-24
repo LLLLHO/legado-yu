@@ -1,1 +1,14 @@
-cGFja2FnZSBjb20uc2NyaXB0CgppbXBvcnQgb3JnLm1vemlsbGEuamF2YXNjcmlwdC5Db250ZXh0CgppbmxpbmUgZnVuIGJ1aWxkU2NyaXB0QmluZGluZ3MoYmxvY2s6IChiaW5kaW5nczogU2NyaXB0QmluZGluZ3MpIC0+IFVuaXQpOiBTY3JpcHRCaW5kaW5ncyB7CiAgICB2YWwgYmluZGluZ3MgPSBTY3JpcHRCaW5kaW5ncygpCiAgICBDb250ZXh0LmVudGVyKCkKICAgIHRyeSB7CiAgICAgICAgYmxvY2soYmluZGluZ3MpCiAgICB9IGZpbmFsbHkgewogICAgICAgIENvbnRleHQuZXhpdCgpCiAgICB9CiAgICByZXR1cm4gYmluZGluZ3MKfQo=
+package com.script
+
+import org.mozilla.javascript.Context
+
+inline fun buildScriptBindings(block: (bindings: ScriptBindings) -> Unit): ScriptBindings {
+    val bindings = ScriptBindings()
+    Context.enter()
+    try {
+        block(bindings)
+    } finally {
+        Context.exit()
+    }
+    return bindings
+}

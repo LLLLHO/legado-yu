@@ -1,1 +1,34 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBCbG9jayBTdHJ1Y3R1cmFsIE1vZHVsZSAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1ibGtzdHJ1Y3QtMS5tb2QKCiAgICAgICAgIFRoaXMgaXMgWEhUTUwsIGEgcmVmb3JtdWxhdGlvbiBvZiBIVE1MIGFzIGEgbW9kdWxhciBYTUwgYXBwbGljYXRpb24uCiAgICAgICAgIENvcHlyaWdodCAxOTk4LTIwMDUgVzNDIChNSVQsIEVSQ0lNLCBLZWlvKSwgQWxsIFJpZ2h0cyBSZXNlcnZlZC4KICAgICAgICAgUmV2aXNpb246ICRJZDogeGh0bWwtYmxrc3RydWN0LTEubW9kLHYgMS4xIDIwMTAvMDcvMjkgMTM6NDI6NDYgYmVydGFpbHMgRXhwICQgU01JCgogICAgICAgICBUaGlzIERURCBtb2R1bGUgaXMgaWRlbnRpZmllZCBieSB0aGUgUFVCTElDIGFuZCBTWVNURU0gaWRlbnRpZmllcnM6CgogICAgICAgICAgIFBVQkxJQyAiLS8vVzNDLy9FTEVNRU5UUyBYSFRNTCBCbG9jayBTdHJ1Y3R1cmFsIDEuMC8vRU4iCiAgICAgICAgICAgU1lTVEVNICJodHRwOi8vd3d3LnczLm9yZy9NYXJrVXAvRFREL3hodG1sLWJsa3N0cnVjdC0xLm1vZCIKCiAgICAgICAgIFJldmlzaW9uczoKICAgICAgICAgKG5vbmUpCiAgICAgICAgIC4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhLS0gQmxvY2sgU3RydWN0dXJhbAoKICAgICAgICAgICAgZGl2LCBwCgogICAgICAgICBUaGlzIG1vZHVsZSBkZWNsYXJlcyB0aGUgZWxlbWVudHMgYW5kIHRoZWlyIGF0dHJpYnV0ZXMgdXNlZCB0bwogICAgICAgICBzdXBwb3J0IGJsb2NrLWxldmVsIHN0cnVjdHVyYWwgbWFya3VwLgogICAgLS0+CgogICAgPCFFTlRJVFkgJSBkaXYuZWxlbWVudCAgIklOQ0xVREUiID48IVslZGl2LmVsZW1lbnQ7WzwhRU5USVRZICUgZGl2LmNvbnRlbnQiKCAjUENEQVRBIHwgJUZsb3cubWl4OyApKiI+PCFFTlRJVFkgJSBkaXYucW5hbWUgICJkaXYiID48IUVMRU1FTlQgJWRpdi5xbmFtZTsgICVkaXYuY29udGVudDsgPjwhLS0gZW5kIG9mIGRpdi5lbGVtZW50IC0tPl1dPgoKICAgIDwhRU5USVRZICUgZGl2LmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJWRpdi5hdHRsaXN0O1s8IUFUVExJU1QgJWRpdi5xbmFtZTslQ29tbW9uLmF0dHJpYjs+PCEtLSBlbmQgb2YgZGl2LmF0dGxpc3QgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBwLmVsZW1lbnQgICJJTkNMVURFIiA+PCFbJXAuZWxlbWVudDtbPCFFTlRJVFkgJSBwLmNvbnRlbnQiKCAjUENEQVRBIHwgJUlubGluZS5taXg7ICkqIiA+PCFFTlRJVFkgJSBwLnFuYW1lICAicCIgPjwhRUxFTUVOVCAlcC5xbmFtZTsgICVwLmNvbnRlbnQ7ID48IS0tIGVuZCBvZiBwLmVsZW1lbnQgLS0+XV0+CgogICAgPCFFTlRJVFkgJSBwLmF0dGxpc3QgICJJTkNMVURFIiA+PCFbJXAuYXR0bGlzdDtbPCFBVFRMSVNUICVwLnFuYW1lOyVDb21tb24uYXR0cmliOz48IS0tIGVuZCBvZiBwLmF0dGxpc3QgLS0+XV0+CgogICAgPCEtLSBlbmQgb2YgeGh0bWwtYmxrc3RydWN0LTEubW9kIC0tPgo=
+<!-- ...................................................................... -->
+    <!-- XHTML Block Structural Module  ....................................... -->
+    <!-- file: xhtml-blkstruct-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-blkstruct-1.mod,v 1.1 2010/07/29 13:42:46 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Block Structural 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-blkstruct-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Block Structural
+
+            div, p
+
+         This module declares the elements and their attributes used to
+         support block-level structural markup.
+    -->
+
+    <!ENTITY % div.element  "INCLUDE" ><![%div.element;[<!ENTITY % div.content"( #PCDATA | %Flow.mix; )*"><!ENTITY % div.qname  "div" ><!ELEMENT %div.qname;  %div.content; ><!-- end of div.element -->]]>
+
+    <!ENTITY % div.attlist  "INCLUDE" ><![%div.attlist;[<!ATTLIST %div.qname;%Common.attrib;><!-- end of div.attlist -->]]>
+
+    <!ENTITY % p.element  "INCLUDE" ><![%p.element;[<!ENTITY % p.content"( #PCDATA | %Inline.mix; )*" ><!ENTITY % p.qname  "p" ><!ELEMENT %p.qname;  %p.content; ><!-- end of p.element -->]]>
+
+    <!ENTITY % p.attlist  "INCLUDE" ><![%p.attlist;[<!ATTLIST %p.qname;%Common.attrib;><!-- end of p.attlist -->]]>
+
+    <!-- end of xhtml-blkstruct-1.mod -->

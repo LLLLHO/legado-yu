@@ -1,1 +1,97 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLndlYi5zb2NrZXQKCgppbXBvcnQgZmkuaWtpLmVsb25lbi5OYW5vSFRUUEQKaW1wb3J0IGZpLmlraS5lbG9uZW4uTmFub1dTRAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuRGVidWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuKgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLioKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycy5JTwppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CgppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgoKLyoqCiAqIHdlYuerr+iuoumYhea6kOiwg+ivlQogKi8KY2xhc3MgUnNzU291cmNlRGVidWdXZWJTb2NrZXQoaGFuZHNoYWtlUmVxdWVzdDogTmFub0hUVFBELklIVFRQU2Vzc2lvbikgOgogICAgTmFub1dTRC5XZWJTb2NrZXQoaGFuZHNoYWtlUmVxdWVzdCksCiAgICBDb3JvdXRpbmVTY29wZSBieSBNYWluU2NvcGUoKSwKICAgIERlYnVnLkNhbGxiYWNrIHsKCiAgICBwcml2YXRlIHZhbCBub3RQcmludFN0YXRlID0gYXJyYXlPZigxMCwgMjAsIDMwLCA0MCkKCiAgICBvdmVycmlkZSBmdW4gb25PcGVuKCkgewogICAgICAgIGxhdW5jaChJTykgewogICAgICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgd2hpbGUgKGlzT3BlbikgewogICAgICAgICAgICAgICAgICAgIHBpbmcoInBpbmciLnRvQnl0ZUFycmF5KCkpCiAgICAgICAgICAgICAgICAgICAgZGVsYXkoMzAwMDApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ2xvc2UoCiAgICAgICAgY29kZTogTmFub1dTRC5XZWJTb2NrZXRGcmFtZS5DbG9zZUNvZGUsCiAgICAgICAgcmVhc29uOiBTdHJpbmcsCiAgICAgICAgaW5pdGlhdGVkQnlSZW1vdGU6IEJvb2xlYW4KICAgICkgewogICAgICAgIGNhbmNlbCgpCiAgICAgICAgRGVidWcuY2FuY2VsRGVidWcodHJ1ZSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25NZXNzYWdlKG1lc3NhZ2U6IE5hbm9XU0QuV2ViU29ja2V0RnJhbWUpIHsKICAgICAgICBsYXVuY2goSU8pIHsKICAgICAgICAgICAga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICAgICAgICAgIGlmICghbWVzc2FnZS50ZXh0UGF5bG9hZC5pc0pzb24oKSkgewogICAgICAgICAgICAgICAgICAgIHNlbmQoIuaVsOaNruW/hemhu+S4ukpzb27moLzlvI8iKQogICAgICAgICAgICAgICAgICAgIGNsb3NlKE5hbm9XU0QuV2ViU29ja2V0RnJhbWUuQ2xvc2VDb2RlLk5vcm1hbENsb3N1cmUsICLosIPor5Xnu5PmnZ8iLCBmYWxzZSkKICAgICAgICAgICAgICAgICAgICByZXR1cm5AbGF1bmNoCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YWwgZGVidWdCZWFuID0KICAgICAgICAgICAgICAgICAgICBHU09OLmZyb21Kc29uT2JqZWN0PE1hcDxTdHJpbmcsIFN0cmluZz4+KG1lc3NhZ2UudGV4dFBheWxvYWQpLmdldE9yTnVsbCgpCiAgICAgICAgICAgICAgICBpZiAoZGVidWdCZWFuICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgdGFnID0gZGVidWdCZWFuWyJ0YWciXQogICAgICAgICAgICAgICAgICAgIGlmICh0YWcuaXNOdWxsT3JCbGFuaygpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNlbmQoYXBwQ3R4LmdldFN0cmluZyhSLnN0cmluZy5jYW5ub3RfZW1wdHkpKQogICAgICAgICAgICAgICAgICAgICAgICBjbG9zZShOYW5vV1NELldlYlNvY2tldEZyYW1lLkNsb3NlQ29kZS5Ob3JtYWxDbG9zdXJlLCAi6LCD6K+V57uT5p2fIiwgZmFsc2UpCiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybkBsYXVuY2gKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgYXBwRGIucnNzU291cmNlRGFvLmdldEJ5S2V5KHRhZyk/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgICAgIERlYnVnLmNhbGxiYWNrID0gdGhpc0BSc3NTb3VyY2VEZWJ1Z1dlYlNvY2tldAogICAgICAgICAgICAgICAgICAgICAgICBEZWJ1Zy5zdGFydERlYnVnKHRoaXMsIGl0KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25Qb25nKHBvbmc6IE5hbm9XU0QuV2ViU29ja2V0RnJhbWUpIHsKCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uRXhjZXB0aW9uKGV4Y2VwdGlvbjogSU9FeGNlcHRpb24pIHsKICAgICAgICBEZWJ1Zy5jYW5jZWxEZWJ1Zyh0cnVlKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBwcmludExvZyhzdGF0ZTogSW50LCBtc2c6IFN0cmluZykgewogICAgICAgIGlmIChzdGF0ZSBpbiBub3RQcmludFN0YXRlKSB7CiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBydW5PbklPIHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgc2VuZChtc2cpCiAgICAgICAgICAgICAgICBpZiAoc3RhdGUgPT0gLTEgfHwgc3RhdGUgPT0gMTAwMCkgewogICAgICAgICAgICAgICAgICAgIERlYnVnLmNhbmNlbERlYnVnKHRydWUpCiAgICAgICAgICAgICAgICAgICAgY2xvc2UoTmFub1dTRC5XZWJTb2NrZXRGcmFtZS5DbG9zZUNvZGUuTm9ybWFsQ2xvc3VyZSwgIuiwg+ivlee7k+adnyIsIGZhbHNlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9Lm9uRmFpbHVyZSB7CiAgICAgICAgICAgICAgICBpdC5wcmludE9uRGVidWcoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKfQo=
+package io.legado.app.web.socket
+
+
+import fi.iki.elonen.NanoHTTPD
+import fi.iki.elonen.NanoWSD
+import io.legado.app.R
+import io.legado.app.data.appDb
+import io.legado.app.model.Debug
+import io.legado.app.utils.*
+import kotlinx.coroutines.*
+import kotlinx.coroutines.Dispatchers.IO
+import splitties.init.appCtx
+
+import java.io.IOException
+
+/**
+ * web端订阅源调试
+ */
+class RssSourceDebugWebSocket(handshakeRequest: NanoHTTPD.IHTTPSession) :
+    NanoWSD.WebSocket(handshakeRequest),
+    CoroutineScope by MainScope(),
+    Debug.Callback {
+
+    private val notPrintState = arrayOf(10, 20, 30, 40)
+
+    override fun onOpen() {
+        launch(IO) {
+            kotlin.runCatching {
+                while (isOpen) {
+                    ping("ping".toByteArray())
+                    delay(30000)
+                }
+            }
+        }
+    }
+
+    override fun onClose(
+        code: NanoWSD.WebSocketFrame.CloseCode,
+        reason: String,
+        initiatedByRemote: Boolean
+    ) {
+        cancel()
+        Debug.cancelDebug(true)
+    }
+
+    override fun onMessage(message: NanoWSD.WebSocketFrame) {
+        launch(IO) {
+            kotlin.runCatching {
+                if (!message.textPayload.isJson()) {
+                    send("数据必须为Json格式")
+                    close(NanoWSD.WebSocketFrame.CloseCode.NormalClosure, "调试结束", false)
+                    return@launch
+                }
+                val debugBean =
+                    GSON.fromJsonObject<Map<String, String>>(message.textPayload).getOrNull()
+                if (debugBean != null) {
+                    val tag = debugBean["tag"]
+                    if (tag.isNullOrBlank()) {
+                        send(appCtx.getString(R.string.cannot_empty))
+                        close(NanoWSD.WebSocketFrame.CloseCode.NormalClosure, "调试结束", false)
+                        return@launch
+                    }
+                    appDb.rssSourceDao.getByKey(tag)?.let {
+                        Debug.callback = this@RssSourceDebugWebSocket
+                        Debug.startDebug(this, it)
+                    }
+                }
+            }
+        }
+    }
+
+    override fun onPong(pong: NanoWSD.WebSocketFrame) {
+
+    }
+
+    override fun onException(exception: IOException) {
+        Debug.cancelDebug(true)
+    }
+
+    override fun printLog(state: Int, msg: String) {
+        if (state in notPrintState) {
+            return
+        }
+        runOnIO {
+            runCatching {
+                send(msg)
+                if (state == -1 || state == 1000) {
+                    Debug.cancelDebug(true)
+                    close(NanoWSD.WebSocketFrame.CloseCode.NormalClosure, "调试结束", false)
+                }
+            }.onFailure {
+                it.printOnDebug()
+            }
+        }
+    }
+
+}

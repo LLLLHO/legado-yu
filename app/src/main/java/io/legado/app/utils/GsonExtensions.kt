@@ -1,1 +1,244 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkdzb24KaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5Hc29uQnVpbGRlcgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25EZXNlcmlhbGl6YXRpb25Db250ZXh0CmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvbkRlc2VyaWFsaXplcgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25FbGVtZW50CmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvblBhcnNlRXhjZXB0aW9uCmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvblN5bnRheEV4Y2VwdGlvbgppbXBvcnQgY29tLmdvb2dsZS5nc29uLlN0cmljdG5lc3MKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5Ub051bWJlclBvbGljeQppbXBvcnQgY29tLmdvb2dsZS5nc29uLmludGVybmFsLkxpbmtlZFRyZWVNYXAKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5yZWZsZWN0LlR5cGVUb2tlbgppbXBvcnQgY29tLmdvb2dsZS5nc29uLnN0cmVhbS5Kc29uV3JpdGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMucnVsZS5Cb29rSW5mb1J1bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5ydWxlLkNvbnRlbnRSdWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMucnVsZS5FeHBsb3JlUnVsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLnJ1bGUuUmV2aWV3UnVsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLnJ1bGUuU2VhcmNoUnVsZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLnJ1bGUuVG9jUnVsZQppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbVJlYWRlcgppbXBvcnQgamF2YS5pby5PdXRwdXRTdHJlYW0KaW1wb3J0IGphdmEuaW8uT3V0cHV0U3RyZWFtV3JpdGVyCmltcG9ydCBqYXZhLmxhbmcucmVmbGVjdC5UeXBlCmltcG9ydCBrb3RsaW4ubWF0aC5jZWlsCgp2YWwgSU5JVElBTF9HU09OOiBHc29uIGJ5IGxhenkgewogICAgR3NvbkJ1aWxkZXIoKQogICAgICAgIC5yZWdpc3RlclR5cGVBZGFwdGVyKAogICAgICAgICAgICBvYmplY3QgOiBUeXBlVG9rZW48TWFwPFN0cmluZz8sIEFueT8+Pz4oKSB7fS50eXBlLAogICAgICAgICAgICBNYXBEZXNlcmlhbGl6ZXJEb3VibGVBc0ludEZpeCgpCiAgICAgICAgKQogICAgICAgIC5yZWdpc3RlclR5cGVBZGFwdGVyKEludDo6Y2xhc3MuamF2YSwgSW50SnNvbkRlc2VyaWFsaXplcigpKQogICAgICAgIC5yZWdpc3RlclR5cGVBZGFwdGVyKFN0cmluZzo6Y2xhc3MuamF2YSwgU3RyaW5nSnNvbkRlc2VyaWFsaXplcigpKQogICAgICAgIC5zZXRPYmplY3RUb051bWJlclN0cmF0ZWd5KFRvTnVtYmVyUG9saWN5LkxPTkdfT1JfRE9VQkxFKQogICAgICAgIC5kaXNhYmxlSHRtbEVzY2FwaW5nKCkKICAgICAgICAuc2V0UHJldHR5UHJpbnRpbmcoKQogICAgICAgIC5jcmVhdGUoKQp9Cgp2YWwgR1NPTjogR3NvbiBieSBsYXp5IHsKICAgIElOSVRJQUxfR1NPTi5uZXdCdWlsZGVyKCkKICAgICAgICAucmVnaXN0ZXJUeXBlQWRhcHRlcihFeHBsb3JlUnVsZTo6Y2xhc3MuamF2YSwgRXhwbG9yZVJ1bGUuanNvbkRlc2VyaWFsaXplcikKICAgICAgICAucmVnaXN0ZXJUeXBlQWRhcHRlcihTZWFyY2hSdWxlOjpjbGFzcy5qYXZhLCBTZWFyY2hSdWxlLmpzb25EZXNlcmlhbGl6ZXIpCiAgICAgICAgLnJlZ2lzdGVyVHlwZUFkYXB0ZXIoQm9va0luZm9SdWxlOjpjbGFzcy5qYXZhLCBCb29rSW5mb1J1bGUuanNvbkRlc2VyaWFsaXplcikKICAgICAgICAucmVnaXN0ZXJUeXBlQWRhcHRlcihUb2NSdWxlOjpjbGFzcy5qYXZhLCBUb2NSdWxlLmpzb25EZXNlcmlhbGl6ZXIpCiAgICAgICAgLnJlZ2lzdGVyVHlwZUFkYXB0ZXIoQ29udGVudFJ1bGU6OmNsYXNzLmphdmEsIENvbnRlbnRSdWxlLmpzb25EZXNlcmlhbGl6ZXIpCiAgICAgICAgLnJlZ2lzdGVyVHlwZUFkYXB0ZXIoUmV2aWV3UnVsZTo6Y2xhc3MuamF2YSwgUmV2aWV3UnVsZS5qc29uRGVzZXJpYWxpemVyKQogICAgICAgIC5jcmVhdGUoKQp9Cgp2YWwgR1NPTlN0cmljdDogR3NvbiBieSBsYXp5IHsKICAgIEdTT04ubmV3QnVpbGRlcigpCiAgICAgICAgLnNldFN0cmljdG5lc3MoU3RyaWN0bmVzcy5TVFJJQ1QpCiAgICAgICAgLmNyZWF0ZSgpCn0KCmlubGluZSBmdW4gPHJlaWZpZWQgVD4gZ2VuZXJpY1R5cGUoKTogVHlwZSA9IG9iamVjdCA6IFR5cGVUb2tlbjxUPigpIHt9LnR5cGUKCmlubGluZSBmdW4gPHJlaWZpZWQgVD4gR3Nvbi5mcm9tSnNvbk9iamVjdChqc29uOiBTdHJpbmc/KTogUmVzdWx0PFQ+IHsKICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgIGlmIChqc29uID09IG51bGwpIHsKICAgICAgICAgICAgdGhyb3cgSnNvblN5bnRheEV4Y2VwdGlvbigi6Kej5p6Q5a2X56ym5Liy5Li656m6IikKICAgICAgICB9CiAgICAgICAgZnJvbUpzb24oanNvbiwgZ2VuZXJpY1R5cGU8VD4oKSkgYXMgVAogICAgfQp9CgppbmxpbmUgZnVuIDxyZWlmaWVkIFQ+IEdzb24uZnJvbUpzb25BcnJheShqc29uOiBTdHJpbmc/KTogUmVzdWx0PExpc3Q8VD4+IHsKICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgIGlmIChqc29uID09IG51bGwpIHsKICAgICAgICAgICAgdGhyb3cgSnNvblN5bnRheEV4Y2VwdGlvbigi6Kej5p6Q5a2X56ym5Liy5Li656m6IikKICAgICAgICB9CiAgICAgICAgdmFsIHR5cGUgPSBUeXBlVG9rZW4uZ2V0UGFyYW1ldGVyaXplZChMaXN0OjpjbGFzcy5qYXZhLCBUOjpjbGFzcy5qYXZhKS50eXBlCiAgICAgICAgdmFsIGxpc3QgPSBmcm9tSnNvbihqc29uLCB0eXBlKSBhcyBMaXN0PFQ/PgogICAgICAgIGlmIChsaXN0LmNvbnRhaW5zKG51bGwpKSB7CiAgICAgICAgICAgIHRocm93IEpzb25TeW50YXhFeGNlcHRpb24oCiAgICAgICAgICAgICAgICAi5YiX6KGo5LiN6IO95a2Y5ZyobnVsbOWFg+e0oO+8jOWPr+iDveaYr2pzb27moLzlvI/plJnor6/vvIzpgJrluLjkuLrliJfooajlrZjlnKjlpJrkvZnnmoTpgJflj7fmiYDoh7QiCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICAgICAgQFN1cHByZXNzKCJVTkNIRUNLRURfQ0FTVCIpCiAgICAgICAgbGlzdCBhcyBMaXN0PFQ+CiAgICB9Cn0KCmlubGluZSBmdW4gPHJlaWZpZWQgVD4gR3Nvbi5mcm9tSnNvbk9iamVjdChpbnB1dFN0cmVhbTogSW5wdXRTdHJlYW0/KTogUmVzdWx0PFQ+IHsKICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgIGlmIChpbnB1dFN0cmVhbSA9PSBudWxsKSB7CiAgICAgICAgICAgIHRocm93IEpzb25TeW50YXhFeGNlcHRpb24oIuino+aekOa1geS4uuepuiIpCiAgICAgICAgfQogICAgICAgIHZhbCByZWFkZXIgPSBJbnB1dFN0cmVhbVJlYWRlcihpbnB1dFN0cmVhbSkKICAgICAgICBmcm9tSnNvbihyZWFkZXIsIGdlbmVyaWNUeXBlPFQ+KCkpIGFzIFQKICAgIH0KfQoKaW5saW5lIGZ1biA8cmVpZmllZCBUPiBHc29uLmZyb21Kc29uQXJyYXkoaW5wdXRTdHJlYW06IElucHV0U3RyZWFtPyk6IFJlc3VsdDxMaXN0PFQ+PiB7CiAgICByZXR1cm4ga290bGluLnJ1bkNhdGNoaW5nIHsKICAgICAgICBpZiAoaW5wdXRTdHJlYW0gPT0gbnVsbCkgewogICAgICAgICAgICB0aHJvdyBKc29uU3ludGF4RXhjZXB0aW9uKCLop6PmnpDmtYHkuLrnqboiKQogICAgICAgIH0KICAgICAgICB2YWwgcmVhZGVyID0gSW5wdXRTdHJlYW1SZWFkZXIoaW5wdXRTdHJlYW0pCiAgICAgICAgdmFsIHR5cGUgPSBUeXBlVG9rZW4uZ2V0UGFyYW1ldGVyaXplZChMaXN0OjpjbGFzcy5qYXZhLCBUOjpjbGFzcy5qYXZhKS50eXBlCiAgICAgICAgdmFsIGxpc3QgPSBmcm9tSnNvbihyZWFkZXIsIHR5cGUpIGFzIExpc3Q8VD8+CiAgICAgICAgaWYgKGxpc3QuY29udGFpbnMobnVsbCkpIHsKICAgICAgICAgICAgdGhyb3cgSnNvblN5bnRheEV4Y2VwdGlvbigKICAgICAgICAgICAgICAgICLliJfooajkuI3og73lrZjlnKhudWxs5YWD57Sg77yM5Y+v6IO95pivanNvbuagvOW8j+mUmeivr++8jOmAmuW4uOS4uuWIl+ihqOWtmOWcqOWkmuS9meeahOmAl+WPt+aJgOiHtCIKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICBAU3VwcHJlc3MoIlVOQ0hFQ0tFRF9DQVNUIikKICAgICAgICBsaXN0IGFzIExpc3Q8VD4KICAgIH0KfQoKZnVuIEdzb24ud3JpdGVUb091dHB1dFN0cmVhbShvdXQ6IE91dHB1dFN0cmVhbSwgYW55OiBBbnkpIHsKICAgIHZhbCB3cml0ZXIgPSBKc29uV3JpdGVyKE91dHB1dFN0cmVhbVdyaXRlcihvdXQsICJVVEYtOCIpKQogICAgd3JpdGVyLnNldEluZGVudCgiICAiKQogICAgaWYgKGFueSBpcyBMaXN0PCo+KSB7CiAgICAgICAgd3JpdGVyLmJlZ2luQXJyYXkoKQogICAgICAgIGFueS5mb3JFYWNoIHsKICAgICAgICAgICAgaXQ/LmxldCB7CiAgICAgICAgICAgICAgICB0b0pzb24oaXQsIGl0OjpjbGFzcy5qYXZhLCB3cml0ZXIpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgd3JpdGVyLmVuZEFycmF5KCkKICAgIH0gZWxzZSB7CiAgICAgICAgdG9Kc29uKGFueSwgYW55OjpjbGFzcy5qYXZhLCB3cml0ZXIpCiAgICB9CiAgICB3cml0ZXIuY2xvc2UoKQp9CgovKioKICoKICovCmNsYXNzIFN0cmluZ0pzb25EZXNlcmlhbGl6ZXIgOiBKc29uRGVzZXJpYWxpemVyPFN0cmluZz8+IHsKCiAgICBvdmVycmlkZSBmdW4gZGVzZXJpYWxpemUoCiAgICAgICAganNvbjogSnNvbkVsZW1lbnQsCiAgICAgICAgdHlwZU9mVDogVHlwZSwKICAgICAgICBjb250ZXh0OiBKc29uRGVzZXJpYWxpemF0aW9uQ29udGV4dD8KICAgICk6IFN0cmluZz8gewogICAgICAgIHJldHVybiB3aGVuIHsKICAgICAgICAgICAganNvbi5pc0pzb25QcmltaXRpdmUgLT4ganNvbi5hc1N0cmluZwogICAgICAgICAgICBqc29uLmlzSnNvbk51bGwgLT4gbnVsbAogICAgICAgICAgICBlbHNlIC0+IGpzb24udG9TdHJpbmcoKQogICAgICAgIH0KICAgIH0KCn0KCi8qKgogKiBpbnTnsbvlnovovazljJblpLHotKXml7bot7Pov4cKICovCmNsYXNzIEludEpzb25EZXNlcmlhbGl6ZXIgOiBKc29uRGVzZXJpYWxpemVyPEludD8+IHsKCiAgICBvdmVycmlkZSBmdW4gZGVzZXJpYWxpemUoCiAgICAgICAganNvbjogSnNvbkVsZW1lbnQsCiAgICAgICAgdHlwZU9mVDogVHlwZT8sCiAgICAgICAgY29udGV4dDogSnNvbkRlc2VyaWFsaXphdGlvbkNvbnRleHQ/CiAgICApOiBJbnQ/IHsKICAgICAgICByZXR1cm4gd2hlbiB7CiAgICAgICAgICAgIGpzb24uaXNKc29uUHJpbWl0aXZlIC0+IHsKICAgICAgICAgICAgICAgIHZhbCBwcmltID0ganNvbi5hc0pzb25QcmltaXRpdmUKICAgICAgICAgICAgICAgIGlmIChwcmltLmlzTnVtYmVyKSB7CiAgICAgICAgICAgICAgICAgICAgcHJpbS5hc051bWJlci50b0ludCgpCiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIG51bGwKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgZWxzZSAtPiBudWxsCiAgICAgICAgfQogICAgfQoKfQoKLyoqCiAqIOS/ruWkjUludOWPmOS4ukRvdWJsZeeahOmXrumimAogKi8KY2xhc3MgTWFwRGVzZXJpYWxpemVyRG91YmxlQXNJbnRGaXggOgogICAgSnNvbkRlc2VyaWFsaXplcjxNYXA8U3RyaW5nLCBBbnk/Pj8+IHsKCiAgICBAVGhyb3dzKEpzb25QYXJzZUV4Y2VwdGlvbjo6Y2xhc3MpCiAgICBvdmVycmlkZSBmdW4gZGVzZXJpYWxpemUoCiAgICAgICAganNvbkVsZW1lbnQ6IEpzb25FbGVtZW50LAogICAgICAgIHR5cGU6IFR5cGUsCiAgICAgICAganNvbkRlc2VyaWFsaXphdGlvbkNvbnRleHQ6IEpzb25EZXNlcmlhbGl6YXRpb25Db250ZXh0CiAgICApOiBNYXA8U3RyaW5nLCBBbnk/Pj8gewogICAgICAgIEBTdXBwcmVzcygidW5jaGVja2VkX2Nhc3QiKQogICAgICAgIHJldHVybiByZWFkKGpzb25FbGVtZW50KSBhcz8gTWFwPFN0cmluZywgQW55Pz4KICAgIH0KCiAgICBmdW4gcmVhZChqc29uOiBKc29uRWxlbWVudCk6IEFueT8gewogICAgICAgIHdoZW4gewogICAgICAgICAgICBqc29uLmlzSnNvbkFycmF5IC0+IHsKICAgICAgICAgICAgICAgIHZhbCBsaXN0OiBNdXRhYmxlTGlzdDxBbnk/PiA9IEFycmF5TGlzdCgpCiAgICAgICAgICAgICAgICB2YWwgYXJyID0ganNvbi5hc0pzb25BcnJheQogICAgICAgICAgICAgICAgZm9yIChhbkFyciBpbiBhcnIpIHsKICAgICAgICAgICAgICAgICAgICBsaXN0LmFkZChyZWFkKGFuQXJyKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHJldHVybiBsaXN0CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGpzb24uaXNKc29uT2JqZWN0IC0+IHsKICAgICAgICAgICAgICAgIHZhbCBtYXA6IE11dGFibGVNYXA8U3RyaW5nLCBBbnk/PiA9CiAgICAgICAgICAgICAgICAgICAgTGlua2VkVHJlZU1hcCgpCiAgICAgICAgICAgICAgICB2YWwgb2JqID0ganNvbi5hc0pzb25PYmplY3QKICAgICAgICAgICAgICAgIHZhbCBlbnRpdHlTZXQgPQogICAgICAgICAgICAgICAgICAgIG9iai5lbnRyeVNldCgpCiAgICAgICAgICAgICAgICBmb3IgKChrZXksIHZhbHVlKSBpbiBlbnRpdHlTZXQpIHsKICAgICAgICAgICAgICAgICAgICBtYXBba2V5XSA9IHJlYWQodmFsdWUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXR1cm4gbWFwCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIGpzb24uaXNKc29uUHJpbWl0aXZlIC0+IHsKICAgICAgICAgICAgICAgIHZhbCBwcmltID0ganNvbi5hc0pzb25QcmltaXRpdmUKICAgICAgICAgICAgICAgIHdoZW4gewogICAgICAgICAgICAgICAgICAgIHByaW0uaXNCb29sZWFuIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHByaW0uYXNCb29sZWFuCiAgICAgICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgICAgICBwcmltLmlzU3RyaW5nIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHByaW0uYXNTdHJpbmcKICAgICAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgICAgIHByaW0uaXNOdW1iZXIgLT4gewogICAgICAgICAgICAgICAgICAgICAgICB2YWwgbnVtOiBOdW1iZXIgPSBwcmltLmFzTnVtYmVyCiAgICAgICAgICAgICAgICAgICAgICAgIC8vIGhlcmUgeW91IGNhbiBoYW5kbGUgZG91YmxlIGludC9sb25nIHZhbHVlcwogICAgICAgICAgICAgICAgICAgICAgICAvLyBhbmQgcmV0dXJuIGFueSB0eXBlIHlvdSB3YW50CiAgICAgICAgICAgICAgICAgICAgICAgIC8vIHRoaXMgc29sdXRpb24gd2lsbCB0cmFuc2Zvcm0gMy4wIGZsb2F0IHRvIGxvbmcgdmFsdWVzCiAgICAgICAgICAgICAgICAgICAgICAgIHJldHVybiBpZiAoY2VpbChudW0udG9Eb3VibGUoKSkgPT0gbnVtLnRvTG9uZygpLnRvRG91YmxlKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG51bS50b0xvbmcoKQogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgbnVtLnRvRG91YmxlKCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gbnVsbAogICAgfQoKfQ==
+package io.legado.app.utils
+
+import com.google.gson.Gson
+import com.google.gson.GsonBuilder
+import com.google.gson.JsonDeserializationContext
+import com.google.gson.JsonDeserializer
+import com.google.gson.JsonElement
+import com.google.gson.JsonParseException
+import com.google.gson.JsonSyntaxException
+import com.google.gson.Strictness
+import com.google.gson.ToNumberPolicy
+import com.google.gson.internal.LinkedTreeMap
+import com.google.gson.reflect.TypeToken
+import com.google.gson.stream.JsonWriter
+import io.legado.app.data.entities.rule.BookInfoRule
+import io.legado.app.data.entities.rule.ContentRule
+import io.legado.app.data.entities.rule.ExploreRule
+import io.legado.app.data.entities.rule.ReviewRule
+import io.legado.app.data.entities.rule.SearchRule
+import io.legado.app.data.entities.rule.TocRule
+import java.io.InputStream
+import java.io.InputStreamReader
+import java.io.OutputStream
+import java.io.OutputStreamWriter
+import java.lang.reflect.Type
+import kotlin.math.ceil
+
+val INITIAL_GSON: Gson by lazy {
+    GsonBuilder()
+        .registerTypeAdapter(
+            object : TypeToken<Map<String?, Any?>?>() {}.type,
+            MapDeserializerDoubleAsIntFix()
+        )
+        .registerTypeAdapter(Int::class.java, IntJsonDeserializer())
+        .registerTypeAdapter(String::class.java, StringJsonDeserializer())
+        .setObjectToNumberStrategy(ToNumberPolicy.LONG_OR_DOUBLE)
+        .disableHtmlEscaping()
+        .setPrettyPrinting()
+        .create()
+}
+
+val GSON: Gson by lazy {
+    INITIAL_GSON.newBuilder()
+        .registerTypeAdapter(ExploreRule::class.java, ExploreRule.jsonDeserializer)
+        .registerTypeAdapter(SearchRule::class.java, SearchRule.jsonDeserializer)
+        .registerTypeAdapter(BookInfoRule::class.java, BookInfoRule.jsonDeserializer)
+        .registerTypeAdapter(TocRule::class.java, TocRule.jsonDeserializer)
+        .registerTypeAdapter(ContentRule::class.java, ContentRule.jsonDeserializer)
+        .registerTypeAdapter(ReviewRule::class.java, ReviewRule.jsonDeserializer)
+        .create()
+}
+
+val GSONStrict: Gson by lazy {
+    GSON.newBuilder()
+        .setStrictness(Strictness.STRICT)
+        .create()
+}
+
+inline fun <reified T> genericType(): Type = object : TypeToken<T>() {}.type
+
+inline fun <reified T> Gson.fromJsonObject(json: String?): Result<T> {
+    return kotlin.runCatching {
+        if (json == null) {
+            throw JsonSyntaxException("解析字符串为空")
+        }
+        fromJson(json, genericType<T>()) as T
+    }
+}
+
+inline fun <reified T> Gson.fromJsonArray(json: String?): Result<List<T>> {
+    return kotlin.runCatching {
+        if (json == null) {
+            throw JsonSyntaxException("解析字符串为空")
+        }
+        val type = TypeToken.getParameterized(List::class.java, T::class.java).type
+        val list = fromJson(json, type) as List<T?>
+        if (list.contains(null)) {
+            throw JsonSyntaxException(
+                "列表不能存在null元素，可能是json格式错误，通常为列表存在多余的逗号所致"
+            )
+        }
+        @Suppress("UNCHECKED_CAST")
+        list as List<T>
+    }
+}
+
+inline fun <reified T> Gson.fromJsonObject(inputStream: InputStream?): Result<T> {
+    return kotlin.runCatching {
+        if (inputStream == null) {
+            throw JsonSyntaxException("解析流为空")
+        }
+        val reader = InputStreamReader(inputStream)
+        fromJson(reader, genericType<T>()) as T
+    }
+}
+
+inline fun <reified T> Gson.fromJsonArray(inputStream: InputStream?): Result<List<T>> {
+    return kotlin.runCatching {
+        if (inputStream == null) {
+            throw JsonSyntaxException("解析流为空")
+        }
+        val reader = InputStreamReader(inputStream)
+        val type = TypeToken.getParameterized(List::class.java, T::class.java).type
+        val list = fromJson(reader, type) as List<T?>
+        if (list.contains(null)) {
+            throw JsonSyntaxException(
+                "列表不能存在null元素，可能是json格式错误，通常为列表存在多余的逗号所致"
+            )
+        }
+        @Suppress("UNCHECKED_CAST")
+        list as List<T>
+    }
+}
+
+fun Gson.writeToOutputStream(out: OutputStream, any: Any) {
+    val writer = JsonWriter(OutputStreamWriter(out, "UTF-8"))
+    writer.setIndent("  ")
+    if (any is List<*>) {
+        writer.beginArray()
+        any.forEach {
+            it?.let {
+                toJson(it, it::class.java, writer)
+            }
+        }
+        writer.endArray()
+    } else {
+        toJson(any, any::class.java, writer)
+    }
+    writer.close()
+}
+
+/**
+ *
+ */
+class StringJsonDeserializer : JsonDeserializer<String?> {
+
+    override fun deserialize(
+        json: JsonElement,
+        typeOfT: Type,
+        context: JsonDeserializationContext?
+    ): String? {
+        return when {
+            json.isJsonPrimitive -> json.asString
+            json.isJsonNull -> null
+            else -> json.toString()
+        }
+    }
+
+}
+
+/**
+ * int类型转化失败时跳过
+ */
+class IntJsonDeserializer : JsonDeserializer<Int?> {
+
+    override fun deserialize(
+        json: JsonElement,
+        typeOfT: Type?,
+        context: JsonDeserializationContext?
+    ): Int? {
+        return when {
+            json.isJsonPrimitive -> {
+                val prim = json.asJsonPrimitive
+                if (prim.isNumber) {
+                    prim.asNumber.toInt()
+                } else {
+                    null
+                }
+            }
+
+            else -> null
+        }
+    }
+
+}
+
+/**
+ * 修复Int变为Double的问题
+ */
+class MapDeserializerDoubleAsIntFix :
+    JsonDeserializer<Map<String, Any?>?> {
+
+    @Throws(JsonParseException::class)
+    override fun deserialize(
+        jsonElement: JsonElement,
+        type: Type,
+        jsonDeserializationContext: JsonDeserializationContext
+    ): Map<String, Any?>? {
+        @Suppress("unchecked_cast")
+        return read(jsonElement) as? Map<String, Any?>
+    }
+
+    fun read(json: JsonElement): Any? {
+        when {
+            json.isJsonArray -> {
+                val list: MutableList<Any?> = ArrayList()
+                val arr = json.asJsonArray
+                for (anArr in arr) {
+                    list.add(read(anArr))
+                }
+                return list
+            }
+
+            json.isJsonObject -> {
+                val map: MutableMap<String, Any?> =
+                    LinkedTreeMap()
+                val obj = json.asJsonObject
+                val entitySet =
+                    obj.entrySet()
+                for ((key, value) in entitySet) {
+                    map[key] = read(value)
+                }
+                return map
+            }
+
+            json.isJsonPrimitive -> {
+                val prim = json.asJsonPrimitive
+                when {
+                    prim.isBoolean -> {
+                        return prim.asBoolean
+                    }
+
+                    prim.isString -> {
+                        return prim.asString
+                    }
+
+                    prim.isNumber -> {
+                        val num: Number = prim.asNumber
+                        // here you can handle double int/long values
+                        // and return any type you want
+                        // this solution will transform 3.0 float to long values
+                        return if (ceil(num.toDouble()) == num.toLong().toDouble()) {
+                            num.toLong()
+                        } else {
+                            num.toDouble()
+                        }
+                    }
+                }
+            }
+        }
+        return null
+    }
+
+}

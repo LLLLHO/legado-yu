@@ -1,1 +1,80 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5vcy5QYXJjZWxGaWxlRGVzY3JpcHRvcgppbXBvcnQgYW5kcm9pZC5zeXN0ZW0uRXJybm9FeGNlcHRpb24KaW1wb3J0IGFuZHJvaWQuc3lzdGVtLk9zCmltcG9ydCBhbmRyb2lkLnN5c3RlbS5Pc0NvbnN0YW50cwppbXBvcnQgamF2YS5pby5JT0V4Y2VwdGlvbgppbXBvcnQgamF2YS5uaW8uQnl0ZUJ1ZmZlcgppbXBvcnQgamF2YS5uaW8uY2hhbm5lbHMuU2Vla2FibGVCeXRlQ2hhbm5lbAoKQFN1cHByZXNzKCJ1bnVzZWQiKQpAU3VwcHJlc3NMaW50KCJOZXdBcGkiKQpjbGFzcyBQYXJjZWxGaWxlRGVzY3JpcHRvckNoYW5uZWwocHJpdmF0ZSB2YWwgcGZkOiBQYXJjZWxGaWxlRGVzY3JpcHRvcikgOiBTZWVrYWJsZUJ5dGVDaGFubmVsIHsKICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgb3ZlcnJpZGUgZnVuIHJlYWQoZHN0OiBCeXRlQnVmZmVyKTogSW50IHsKICAgICAgICByZXR1cm4gdHJ5IHsKICAgICAgICAgICAgT3MucmVhZChwZmQuZmlsZURlc2NyaXB0b3IsIGRzdCkKICAgICAgICB9IGNhdGNoIChlOiBFcnJub0V4Y2VwdGlvbikgewogICAgICAgICAgICB0aHJvdyBSdW50aW1lRXhjZXB0aW9uKGUpCiAgICAgICAgfQogICAgfQoKICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgb3ZlcnJpZGUgZnVuIHdyaXRlKHNyYzogQnl0ZUJ1ZmZlcik6IEludCB7CiAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgIE9zLndyaXRlKHBmZC5maWxlRGVzY3JpcHRvciwgc3JjKQogICAgICAgIH0gY2F0Y2ggKGU6IEVycm5vRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIHRocm93IFJ1bnRpbWVFeGNlcHRpb24oZSkKICAgICAgICB9CiAgICB9CgogICAgQFRocm93cyhJT0V4Y2VwdGlvbjo6Y2xhc3MpCiAgICBvdmVycmlkZSBmdW4gcG9zaXRpb24oKTogTG9uZyB7CiAgICAgICAgcmV0dXJuIHRyeSB7CiAgICAgICAgICAgIE9zLmxzZWVrKHBmZC5maWxlRGVzY3JpcHRvciwgMCwgT3NDb25zdGFudHMuU0VFS19DVVIpCiAgICAgICAgfSBjYXRjaCAoZTogRXJybm9FeGNlcHRpb24pIHsKICAgICAgICAgICAgdGhyb3cgUnVudGltZUV4Y2VwdGlvbihlKQogICAgICAgIH0KICAgIH0KCiAgICBAVGhyb3dzKElPRXhjZXB0aW9uOjpjbGFzcykKICAgIG92ZXJyaWRlIGZ1biBwb3NpdGlvbihuZXdQb3NpdGlvbjogTG9uZyk6IFNlZWthYmxlQnl0ZUNoYW5uZWwgewogICAgICAgIHRyeSB7CiAgICAgICAgICAgIE9zLmxzZWVrKHBmZC5maWxlRGVzY3JpcHRvciwgbmV3UG9zaXRpb24sIE9zQ29uc3RhbnRzLlNFRUtfU0VUKQogICAgICAgIH0gY2F0Y2ggKGU6IEVycm5vRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIHRocm93IFJ1bnRpbWVFeGNlcHRpb24oZSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRoaXMKICAgIH0KCiAgICBAVGhyb3dzKElPRXhjZXB0aW9uOjpjbGFzcykKICAgIG92ZXJyaWRlIGZ1biBzaXplKCk6IExvbmcgewogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICBPcy5mc3RhdChwZmQuZmlsZURlc2NyaXB0b3IpLnN0X3NpemUKICAgICAgICB9IGNhdGNoIChlOiBFcnJub0V4Y2VwdGlvbikgewogICAgICAgICAgICB0aHJvdyBSdW50aW1lRXhjZXB0aW9uKGUpCiAgICAgICAgfQogICAgfQoKICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgb3ZlcnJpZGUgZnVuIHRydW5jYXRlKG5ld1NpemU6IExvbmcpOiBTZWVrYWJsZUJ5dGVDaGFubmVsIHsKICAgICAgICByZXF1aXJlKCEobmV3U2l6ZSA8IDBMIHx8IG5ld1NpemUgPiBJbnQuTUFYX1ZBTFVFKSkgeyAiU2l6ZSBoYXMgdG8gYmUgaW4gcmFuZ2UgMC4uICIgKyBJbnQuTUFYX1ZBTFVFIH0KICAgICAgICB0cnkgewogICAgICAgICAgICBPcy5mdHJ1bmNhdGUocGZkLmZpbGVEZXNjcmlwdG9yLCBuZXdTaXplKQogICAgICAgIH0gY2F0Y2ggKGU6IEVycm5vRXhjZXB0aW9uKSB7CiAgICAgICAgICAgIHRocm93IFJ1bnRpbWVFeGNlcHRpb24oZSkKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHRoaXMKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gaXNPcGVuKCk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBwZmQuZmlsZURlc2NyaXB0b3IudmFsaWQoKQogICAgfQoKICAgIEBUaHJvd3MoSU9FeGNlcHRpb246OmNsYXNzKQogICAgb3ZlcnJpZGUgZnVuIGNsb3NlKCkgewogICAgICAgIHBmZC5jbG9zZSgpCiAgICB9Cn0=
+package io.legado.app.utils
+
+import android.annotation.SuppressLint
+import android.os.ParcelFileDescriptor
+import android.system.ErrnoException
+import android.system.Os
+import android.system.OsConstants
+import java.io.IOException
+import java.nio.ByteBuffer
+import java.nio.channels.SeekableByteChannel
+
+@Suppress("unused")
+@SuppressLint("NewApi")
+class ParcelFileDescriptorChannel(private val pfd: ParcelFileDescriptor) : SeekableByteChannel {
+    @Throws(IOException::class)
+    override fun read(dst: ByteBuffer): Int {
+        return try {
+            Os.read(pfd.fileDescriptor, dst)
+        } catch (e: ErrnoException) {
+            throw RuntimeException(e)
+        }
+    }
+
+    @Throws(IOException::class)
+    override fun write(src: ByteBuffer): Int {
+        return try {
+            Os.write(pfd.fileDescriptor, src)
+        } catch (e: ErrnoException) {
+            throw RuntimeException(e)
+        }
+    }
+
+    @Throws(IOException::class)
+    override fun position(): Long {
+        return try {
+            Os.lseek(pfd.fileDescriptor, 0, OsConstants.SEEK_CUR)
+        } catch (e: ErrnoException) {
+            throw RuntimeException(e)
+        }
+    }
+
+    @Throws(IOException::class)
+    override fun position(newPosition: Long): SeekableByteChannel {
+        try {
+            Os.lseek(pfd.fileDescriptor, newPosition, OsConstants.SEEK_SET)
+        } catch (e: ErrnoException) {
+            throw RuntimeException(e)
+        }
+        return this
+    }
+
+    @Throws(IOException::class)
+    override fun size(): Long {
+        return try {
+            Os.fstat(pfd.fileDescriptor).st_size
+        } catch (e: ErrnoException) {
+            throw RuntimeException(e)
+        }
+    }
+
+    @Throws(IOException::class)
+    override fun truncate(newSize: Long): SeekableByteChannel {
+        require(!(newSize < 0L || newSize > Int.MAX_VALUE)) { "Size has to be in range 0.. " + Int.MAX_VALUE }
+        try {
+            Os.ftruncate(pfd.fileDescriptor, newSize)
+        } catch (e: ErrnoException) {
+            throw RuntimeException(e)
+        }
+        return this
+    }
+
+    override fun isOpen(): Boolean {
+        return pfd.fileDescriptor.valid()
+    }
+
+    @Throws(IOException::class)
+    override fun close() {
+        pfd.close()
+    }
+}

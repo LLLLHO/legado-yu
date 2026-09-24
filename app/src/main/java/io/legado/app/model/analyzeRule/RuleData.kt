@@ -1,1 +1,30 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlCgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCgpjbGFzcyBSdWxlRGF0YSA6IFJ1bGVEYXRhSW50ZXJmYWNlIHsKCiAgICBvdmVycmlkZSB2YWwgdmFyaWFibGVNYXAgYnkgbGF6eSB7CiAgICAgICAgaGFzaE1hcE9mPFN0cmluZywgU3RyaW5nPigpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIHB1dEJpZ1ZhcmlhYmxlKGtleTogU3RyaW5nLCB2YWx1ZTogU3RyaW5nPykgewogICAgICAgIGlmICh2YWx1ZSA9PSBudWxsKSB7CiAgICAgICAgICAgIHZhcmlhYmxlTWFwLnJlbW92ZShrZXkpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFyaWFibGVNYXBba2V5XSA9IHZhbHVlCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBnZXRCaWdWYXJpYWJsZShrZXk6IFN0cmluZyk6IFN0cmluZz8gewogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgZnVuIGdldFZhcmlhYmxlKCk6IFN0cmluZz8gewogICAgICAgIGlmICh2YXJpYWJsZU1hcC5pc0VtcHR5KCkpIHsKICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICB9CiAgICAgICAgcmV0dXJuIEdTT04udG9Kc29uKHZhcmlhYmxlTWFwKQogICAgfQoKfQ==
+package io.legado.app.model.analyzeRule
+
+import io.legado.app.utils.GSON
+
+class RuleData : RuleDataInterface {
+
+    override val variableMap by lazy {
+        hashMapOf<String, String>()
+    }
+
+    override fun putBigVariable(key: String, value: String?) {
+        if (value == null) {
+            variableMap.remove(key)
+        } else {
+            variableMap[key] = value
+        }
+    }
+
+    override fun getBigVariable(key: String): String? {
+        return null
+    }
+
+    fun getVariable(): String? {
+        if (variableMap.isEmpty()) {
+            return null
+        }
+        return GSON.toJson(variableMap)
+    }
+
+}

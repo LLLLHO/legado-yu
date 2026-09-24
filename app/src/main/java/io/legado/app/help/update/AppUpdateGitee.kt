@@ -1,1 +1,87 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAudXBkYXRlCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LkFwcENvbnN0CmltcG9ydCBpby5sZWdhZG8uYXBwLmV4Y2VwdGlvbi5Ob1N0YWNrVHJhY2VFeGNlcHRpb24KaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5jb3JvdXRpbmUuQ29yb3V0aW5lCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuaHR0cC5uZXdDYWxsUmVzcG9uc2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5odHRwLm9rSHR0cENsaWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAudGV4dAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmZyb21Kc29uQXJyYXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZnJvbUpzb25PYmplY3QKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5Db3JvdXRpbmVTY29wZQoKQEtlZXAKQFN1cHByZXNzKCJ1bnVzZWQiKQpvYmplY3QgQXBwVXBkYXRlR2l0ZWUgOiBBcHBVcGRhdGUuQXBwVXBkYXRlSW50ZXJmYWNlIHsKCiAgICBwcml2YXRlIHZhbCBjaGVja1ZhcmlhbnQ6IEFwcFZhcmlhbnQKICAgICAgICBnZXQoKSA9IEFwcFZhcmlhbnQuT0ZGSUNJQUwKCiAgICBwcml2YXRlIHN1c3BlbmQgZnVuIGdldExhdGVzdFJlbGVhc2UoKTogTGlzdDxBcHBSZWxlYXNlSW5mbz4gewogICAgICAgIHZhbCBsYXN0UmVsZWFzZVVybCA9IGlmIChjaGVja1ZhcmlhbnQuaXNCZXRhKCkpIHsKICAgICAgICAgICAgImh0dHBzOi8vZ2l0ZWUuY29tL2FwaS92NS9yZXBvcy96emlqaS9sZWdhZG8vcmVsZWFzZXMvbGF0ZXN0IgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICJodHRwczovL2dpdGVlLmNvbS9hcGkvdjUvcmVwb3MvenppamkvbGVnYWRvL3JlbGVhc2VzP3BhZ2U9MSZwZXJfcGFnZT0zJmRpcmVjdGlvbj1kZXNjIgogICAgICAgIH0KICAgICAgICB2YWwgcmVzID0gb2tIdHRwQ2xpZW50Lm5ld0NhbGxSZXNwb25zZSB7CiAgICAgICAgICAgIHVybChsYXN0UmVsZWFzZVVybCkKICAgICAgICB9CiAgICAgICAgaWYgKCFyZXMuaXNTdWNjZXNzZnVsKSB7CiAgICAgICAgICAgIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi6I635Y+W5paw54mI5pys5Ye66ZSZKCR7cmVzLmNvZGV9KSIpCiAgICAgICAgfQogICAgICAgIHZhbCBib2R5ID0gcmVzLmJvZHkudGV4dCgpCiAgICAgICAgaWYgKGJvZHkuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHRocm93IE5vU3RhY2tUcmFjZUV4Y2VwdGlvbigi6I635Y+W5paw54mI5pys5Ye66ZSZIikKICAgICAgICB9CiAgICAgICAgaWYgKCFjaGVja1ZhcmlhbnQuaXNCZXRhKCkpIHsKICAgICAgICAgICAgcmV0dXJuIEdTT04uZnJvbUpzb25BcnJheTxHaXRlZVJlbGVhc2U+KGJvZHkpCiAgICAgICAgICAgICAgICAuZ2V0T3JFbHNlIHsKICAgICAgICAgICAgICAgICAgICB0aHJvdyBOb1N0YWNrVHJhY2VFeGNlcHRpb24oIuiOt+WPluaWsOeJiOacrOWHuumUmSIgKyBpdC5sb2NhbGl6ZWRNZXNzYWdlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgLmZpbHRlck5vdCB7IGl0LnByZXJlbGVhc2UgfQogICAgICAgICAgICAgICAgLmZsYXRNYXAgeyBpdC5naXRSZWxlYXNlVG9BcHBSZWxlYXNlSW5mbygpIH0KICAgICAgICAgICAgICAgIC5zb3J0ZWRCeURlc2NlbmRpbmcgeyBpdC5jcmVhdGVkQXQgfQogICAgICAgIH0KICAgICAgICByZXR1cm4gR1NPTi5mcm9tSnNvbk9iamVjdDxHaXRlZVJlbGVhc2U+KGJvZHkpCiAgICAgICAgICAgIC5nZXRPckVsc2UgewogICAgICAgICAgICAgICAgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKCLojrflj5bmlrDniYjmnKzlh7rplJkiICsgaXQubG9jYWxpemVkTWVzc2FnZSkKICAgICAgICAgICAgfQogICAgICAgICAgICAuZ2l0UmVsZWFzZVRvQXBwUmVsZWFzZUluZm8oKQogICAgICAgICAgICAuc29ydGVkQnlEZXNjZW5kaW5nIHsgaXQuY3JlYXRlZEF0IH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gY2hlY2soCiAgICAgICAgc2NvcGU6IENvcm91dGluZVNjb3BlLAogICAgKTogQ29yb3V0aW5lPEFwcFVwZGF0ZS5VcGRhdGVJbmZvPiB7CiAgICAgICAgcmV0dXJuIENvcm91dGluZS5hc3luYyhzY29wZSkgewogICAgICAgICAgICBjaGVja05vdygpCiAgICAgICAgfS50aW1lb3V0KDEwMDAwKQogICAgfQoKICAgIHN1c3BlbmQgZnVuIGNoZWNrTm93KCk6IEFwcFVwZGF0ZS5VcGRhdGVJbmZvIHsKICAgICAgICByZXR1cm4gZ2V0TGF0ZXN0UmVsZWFzZSgpCiAgICAgICAgICAgIC5maWx0ZXIgewogICAgICAgICAgICAgICAgaXQuYXBwVmFyaWFudCA9PSBjaGVja1ZhcmlhbnQKICAgICAgICAgICAgfQogICAgICAgICAgICAuZmlsdGVyIHsgaXQuc3VwcG9ydHNEZXZpY2VBYmkoKSB9CiAgICAgICAgICAgIC5maXJzdE9yTnVsbCB7CiAgICAgICAgICAgICAgICBpZiAoaXQudmVyc2lvbkNvZGUgPiAwTCkgewogICAgICAgICAgICAgICAgICAgIGl0LnZlcnNpb25Db2RlID4gQXBwQ29uc3QuYXBwSW5mby52ZXJzaW9uQ29kZQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBpdC52ZXJzaW9uTmFtZSA+IEFwcENvbnN0LmFwcEluZm8udmVyc2lvbk5hbWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICA/LmxldCB7CiAgICAgICAgICAgICAgICBBcHBVcGRhdGUuVXBkYXRlSW5mbygKICAgICAgICAgICAgICAgICAgICB0YWdOYW1lID0gaXQudmVyc2lvbk5hbWUsCiAgICAgICAgICAgICAgICAgICAgdXBkYXRlTG9nID0gaXQubm90ZSwKICAgICAgICAgICAgICAgICAgICBkb3dubG9hZFVybCA9IGl0LmRvd25sb2FkVXJsLAogICAgICAgICAgICAgICAgICAgIGZpbGVOYW1lID0gaXQubmFtZSwKICAgICAgICAgICAgICAgICAgICB2ZXJzaW9uQ29kZSA9IGl0LnZlcnNpb25Db2RlCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgPzogdGhyb3cgQXBwVXBkYXRlLmxhdGVzdFZlcnNpb25FcnJvcigpCiAgICB9Cn0K
+package io.legado.app.help.update
+
+import androidx.annotation.Keep
+import io.legado.app.constant.AppConst
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.coroutine.Coroutine
+import io.legado.app.help.http.newCallResponse
+import io.legado.app.help.http.okHttpClient
+import io.legado.app.help.http.text
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonArray
+import io.legado.app.utils.fromJsonObject
+import kotlinx.coroutines.CoroutineScope
+
+@Keep
+@Suppress("unused")
+object AppUpdateGitee : AppUpdate.AppUpdateInterface {
+
+    private val checkVariant: AppVariant
+        get() = AppVariant.OFFICIAL
+
+    private suspend fun getLatestRelease(): List<AppReleaseInfo> {
+        val lastReleaseUrl = if (checkVariant.isBeta()) {
+            "https://gitee.com/api/v5/repos/zziji/legado/releases/latest"
+        } else {
+            "https://gitee.com/api/v5/repos/zziji/legado/releases?page=1&per_page=3&direction=desc"
+        }
+        val res = okHttpClient.newCallResponse {
+            url(lastReleaseUrl)
+        }
+        if (!res.isSuccessful) {
+            throw NoStackTraceException("获取新版本出错(${res.code})")
+        }
+        val body = res.body.text()
+        if (body.isBlank()) {
+            throw NoStackTraceException("获取新版本出错")
+        }
+        if (!checkVariant.isBeta()) {
+            return GSON.fromJsonArray<GiteeRelease>(body)
+                .getOrElse {
+                    throw NoStackTraceException("获取新版本出错" + it.localizedMessage)
+                }
+                .filterNot { it.prerelease }
+                .flatMap { it.gitReleaseToAppReleaseInfo() }
+                .sortedByDescending { it.createdAt }
+        }
+        return GSON.fromJsonObject<GiteeRelease>(body)
+            .getOrElse {
+                throw NoStackTraceException("获取新版本出错" + it.localizedMessage)
+            }
+            .gitReleaseToAppReleaseInfo()
+            .sortedByDescending { it.createdAt }
+    }
+
+    override fun check(
+        scope: CoroutineScope,
+    ): Coroutine<AppUpdate.UpdateInfo> {
+        return Coroutine.async(scope) {
+            checkNow()
+        }.timeout(10000)
+    }
+
+    suspend fun checkNow(): AppUpdate.UpdateInfo {
+        return getLatestRelease()
+            .filter {
+                it.appVariant == checkVariant
+            }
+            .filter { it.supportsDeviceAbi() }
+            .firstOrNull {
+                if (it.versionCode > 0L) {
+                    it.versionCode > AppConst.appInfo.versionCode
+                } else {
+                    it.versionName > AppConst.appInfo.versionName
+                }
+            }
+            ?.let {
+                AppUpdate.UpdateInfo(
+                    tagName = it.versionName,
+                    updateLog = it.note,
+                    downloadUrl = it.downloadUrl,
+                    fileName = it.name,
+                    versionCode = it.versionCode
+                )
+            }
+            ?: throw AppUpdate.latestVersionError()
+    }
+}

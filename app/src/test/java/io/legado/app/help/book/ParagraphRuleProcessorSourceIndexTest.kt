@@ -1,1 +1,163 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RXF1YWxzCmltcG9ydCBvcmcuanVuaXQuVGVzdAppbXBvcnQga290bGluLnJhbmRvbS5SYW5kb20KCmNsYXNzIFBhcmFncmFwaFJ1bGVQcm9jZXNzb3JTb3VyY2VJbmRleFRlc3QgewoKICAgIEBUZXN0CiAgICBmdW4ga2VlcHNMZWdhY3lNYXRjaGluZ1ByaW9yaXR5Rm9yQ29udGFpbm1lbnRBbmREdXBsaWNhdGVzKCkgewogICAgICAgIHZhbCBsb25nQW5jaG9yID0gIjAxMjM0NTY3ODlhYmMiCgogICAgICAgIGFzc2VydEVxdWFscygKICAgICAgICAgICAgbGlzdE9mKC0xKSwKICAgICAgICAgICAgUGFyYWdyYXBoUnVsZVByb2Nlc3Nvci5tYXBTb3VyY2VJbmRleGVzKAogICAgICAgICAgICAgICAgbGlzdE9mKGxvbmdBbmNob3IpLAogICAgICAgICAgICAgICAgbGlzdE9mKCJwcmVmaXgtJHtsb25nQW5jaG9yfS1zdWZmaXgiLCBsb25nQW5jaG9yKSwKICAgICAgICAgICAgICAgIGxpc3RPZigtMSwgMjIpCiAgICAgICAgICAgICkKICAgICAgICApCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBsaXN0T2YoMjIsIDIyKSwKICAgICAgICAgICAgUGFyYWdyYXBoUnVsZVByb2Nlc3Nvci5tYXBTb3VyY2VJbmRleGVzKAogICAgICAgICAgICAgICAgbGlzdE9mKGxvbmdBbmNob3IsIGxvbmdBbmNob3IpLAogICAgICAgICAgICAgICAgbGlzdE9mKCJhIGRpZmZlcmVudCBwYXJhZ3JhcGgiLCBsb25nQW5jaG9yKSwKICAgICAgICAgICAgICAgIGxpc3RPZigxMSwgMjIpCiAgICAgICAgICAgICkKICAgICAgICApCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBub3JtYWxpemVzSW1hZ2VzVGFnc0FuZFdoaXRlc3BhY2VCZWZvcmVNYXRjaGluZygpIHsKICAgICAgICB2YWwgb2xkUGFyYWdyYXBocyA9IGxpc3RPZigKICAgICAgICAgICAgIjxiPuato+aWhyAg56ys5LiA5q61PC9iPjxJTUcgc3JjPVwiaWdub3JlZFwiPiIsCiAgICAgICAgICAgICLnn60g5q616JC9IgogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBsaXN0T2YoNywgOCwgLTEpLAogICAgICAgICAgICBQYXJhZ3JhcGhSdWxlUHJvY2Vzc29yLm1hcFNvdXJjZUluZGV4ZXMoCiAgICAgICAgICAgICAgICBsaXN0T2YoIuato+aWh1x1MzAwMOesrOS4gOautSIsICI8aT7nn63mrrXokL08L2k+IiwgIiAgICIpLAogICAgICAgICAgICAgICAgb2xkUGFyYWdyYXBocywKICAgICAgICAgICAgICAgIGxpc3RPZig3LCA4KQogICAgICAgICAgICApCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gaW5kZXhlZE1hdGNoZXJJc0VxdWl2YWxlbnRUb0xlZ2FjeUdyZWVkeU1hdGNoZXIoKSB7CiAgICAgICAgcmVwZWF0KDQwMCkgeyBzZWVkIC0+CiAgICAgICAgICAgIHZhbCByYW5kb20gPSBSYW5kb20oc2VlZCkKICAgICAgICAgICAgdmFsIHBvb2wgPSBMaXN0KDEyKSB7IHJhbmRvbUFuY2hvcihyYW5kb20pIH0KICAgICAgICAgICAgdmFsIG9sZFBhcmFncmFwaHMgPSBMaXN0KHJhbmRvbS5uZXh0SW50KDAsIDI1KSkgewogICAgICAgICAgICAgICAgZGVjb3JhdGUocG9vbC5yYW5kb20ocmFuZG9tKSwgcmFuZG9tKQogICAgICAgICAgICB9CiAgICAgICAgICAgIHZhbCBuZXdQYXJhZ3JhcGhzID0gTGlzdChyYW5kb20ubmV4dEludCgwLCAyNSkpIHsKICAgICAgICAgICAgICAgIHZhbCBhbmNob3IgPSBwb29sLnJhbmRvbShyYW5kb20pCiAgICAgICAgICAgICAgICB3aGVuIChyYW5kb20ubmV4dEludCg1KSkgewogICAgICAgICAgICAgICAgICAgIDAgLT4gZGVjb3JhdGUoYW5jaG9yLCByYW5kb20pCiAgICAgICAgICAgICAgICAgICAgMSAtPiAicHJlZml4JHtkZWNvcmF0ZShhbmNob3IsIHJhbmRvbSl9c3VmZml4IgogICAgICAgICAgICAgICAgICAgIDIgLT4gaWYgKGFuY2hvci5sZW5ndGggPiAxMykgewogICAgICAgICAgICAgICAgICAgICAgICBkZWNvcmF0ZShhbmNob3Iuc3Vic3RyaW5nKDEsIGFuY2hvci5sYXN0SW5kZXgpLCByYW5kb20pCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgZGVjb3JhdGUoYW5jaG9yLCByYW5kb20pCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIDMgLT4gcmFuZG9tQW5jaG9yKHJhbmRvbSkKICAgICAgICAgICAgICAgICAgICBlbHNlIC0+ICIgICAiCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIG9sZFNvdXJjZUluZGV4ZXMgPSBMaXN0KHJhbmRvbS5uZXh0SW50KDAsIG9sZFBhcmFncmFwaHMuc2l6ZSArIDMpKSB7IGluZGV4IC0+CiAgICAgICAgICAgICAgICBpZiAocmFuZG9tLm5leHRJbnQoNCkgPT0gMCkgLTEgZWxzZSBpbmRleCAqIDEwICsgMQogICAgICAgICAgICB9CgogICAgICAgICAgICBhc3NlcnRFcXVhbHMoCiAgICAgICAgICAgICAgICAic2VlZD0kc2VlZFxubmV3PSRuZXdQYXJhZ3JhcGhzXG5vbGQ9JG9sZFBhcmFncmFwaHNcbnNvdXJjZT0kb2xkU291cmNlSW5kZXhlcyIsCiAgICAgICAgICAgICAgICBsZWdhY3lNYXBTb3VyY2VJbmRleGVzKG5ld1BhcmFncmFwaHMsIG9sZFBhcmFncmFwaHMsIG9sZFNvdXJjZUluZGV4ZXMpLAogICAgICAgICAgICAgICAgUGFyYWdyYXBoUnVsZVByb2Nlc3Nvci5tYXBTb3VyY2VJbmRleGVzKG5ld1BhcmFncmFwaHMsIG9sZFBhcmFncmFwaHMsIG9sZFNvdXJjZUluZGV4ZXMpCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBtYXBzTGFyZ2VSZW9yZGVyZWRDaGFwdGVyV2l0aG91dFBhaXJ3aXNlU2NhbigpIHsKICAgICAgICB2YWwgb2xkUGFyYWdyYXBocyA9IExpc3QoMV81MDApIHsgaW5kZXggLT4gInBhcmFncmFwaC0ke2luZGV4LnRvU3RyaW5nKCkucGFkU3RhcnQoNSwgJzAnKX0tdW5pcXVlLWNvbnRlbnQiIH0KICAgICAgICB2YWwgbmV3UGFyYWdyYXBocyA9IG9sZFBhcmFncmFwaHMuYXNSZXZlcnNlZCgpCiAgICAgICAgdmFsIHNvdXJjZUluZGV4ZXMgPSBvbGRQYXJhZ3JhcGhzLmluZGljZXMudG9MaXN0KCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBzb3VyY2VJbmRleGVzLmFzUmV2ZXJzZWQoKSwKICAgICAgICAgICAgUGFyYWdyYXBoUnVsZVByb2Nlc3Nvci5tYXBTb3VyY2VJbmRleGVzKG5ld1BhcmFncmFwaHMsIG9sZFBhcmFncmFwaHMsIHNvdXJjZUluZGV4ZXMpCiAgICAgICAgKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gb3ZlcnNpemVkQW5jaG9yRmFsbHNCYWNrV2l0aG91dENoYW5naW5nTGVnYWN5UHJpb3JpdHkoKSB7CiAgICAgICAgdmFsIGFuY2hvciA9ICIwMTIzNDU2Nzg5YWJjIgogICAgICAgIHZhbCBvdmVyc2l6ZWQgPSAieCIucmVwZWF0KDMzXzAwMCkgKyBhbmNob3IKCiAgICAgICAgYXNzZXJ0RXF1YWxzKAogICAgICAgICAgICBsZWdhY3lNYXBTb3VyY2VJbmRleGVzKGxpc3RPZihhbmNob3IpLCBsaXN0T2Yob3ZlcnNpemVkLCBhbmNob3IpLCBsaXN0T2YoLTEsIDkpKSwKICAgICAgICAgICAgUGFyYWdyYXBoUnVsZVByb2Nlc3Nvci5tYXBTb3VyY2VJbmRleGVzKGxpc3RPZihhbmNob3IpLCBsaXN0T2Yob3ZlcnNpemVkLCBhbmNob3IpLCBsaXN0T2YoLTEsIDkpKQogICAgICAgICkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBsZWdhY3lNYXBTb3VyY2VJbmRleGVzKAogICAgICAgIG5ld1BhcmFncmFwaHM6IExpc3Q8U3RyaW5nPiwKICAgICAgICBvbGRQYXJhZ3JhcGhzOiBMaXN0PFN0cmluZz4sCiAgICAgICAgb2xkU291cmNlSW5kZXhlczogTGlzdDxJbnQ+CiAgICApOiBMaXN0PEludD4gewogICAgICAgIHZhbCB1c2VkID0gaGFzaFNldE9mPEludD4oKQogICAgICAgIHJldHVybiBuZXdQYXJhZ3JhcGhzLm1hcEluZGV4ZWQgeyBpbmRleCwgcGFyYWdyYXBoIC0+CiAgICAgICAgICAgIHZhbCBkaXJlY3QgPSBvbGRTb3VyY2VJbmRleGVzLmdldE9yRWxzZShpbmRleCkgeyAtMSB9CiAgICAgICAgICAgIGlmIChkaXJlY3QgPj0gMCAmJiBpbmRleCA8IG9sZFBhcmFncmFwaHMuc2l6ZSAmJiBsZWdhY3lTYW1lQW5jaG9yKHBhcmFncmFwaCwgb2xkUGFyYWdyYXBoc1tpbmRleF0pKSB7CiAgICAgICAgICAgICAgICB1c2VkLmFkZChpbmRleCkKICAgICAgICAgICAgICAgIGRpcmVjdAogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdmFsIG1hdGNoSW5kZXggPSBvbGRQYXJhZ3JhcGhzLmluZGljZXMuZmlyc3RPck51bGwgeyBvbGRJbmRleCAtPgogICAgICAgICAgICAgICAgICAgIG9sZEluZGV4ICFpbiB1c2VkICYmIGxlZ2FjeVNhbWVBbmNob3IocGFyYWdyYXBoLCBvbGRQYXJhZ3JhcGhzW29sZEluZGV4XSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChtYXRjaEluZGV4ID09IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAtMQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICB1c2VkLmFkZChtYXRjaEluZGV4KQogICAgICAgICAgICAgICAgICAgIG9sZFNvdXJjZUluZGV4ZXMuZ2V0T3JFbHNlKG1hdGNoSW5kZXgpIHsgLTEgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGxlZ2FjeVNhbWVBbmNob3IobGVmdDogU3RyaW5nLCByaWdodDogU3RyaW5nKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGEgPSBsZWdhY3lOb3JtYWxpemUobGVmdCkKICAgICAgICB2YWwgYiA9IGxlZ2FjeU5vcm1hbGl6ZShyaWdodCkKICAgICAgICBpZiAoYS5pc0JsYW5rKCkgfHwgYi5pc0JsYW5rKCkpIHJldHVybiBmYWxzZQogICAgICAgIHJldHVybiBhID09IGIgfHwgKGEubGVuZ3RoID4gMTIgJiYgYi5jb250YWlucyhhKSkgfHwgKGIubGVuZ3RoID4gMTIgJiYgYS5jb250YWlucyhiKSkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBsZWdhY3lOb3JtYWxpemUodGV4dDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gdGV4dAogICAgICAgICAgICAucmVwbGFjZShSZWdleCgiIiI8aW1nXGJbXj5dKj4iIiIsIFJlZ2V4T3B0aW9uLklHTk9SRV9DQVNFKSwgIiIpCiAgICAgICAgICAgIC5yZXBsYWNlKFJlZ2V4KCIiIjxbXj5dKz4iIiIpLCAiIikKICAgICAgICAgICAgLnJlcGxhY2UoUmVnZXgoIiIiXHMrIiIiKSwgIiIpCiAgICAgICAgICAgIC5yZXBsYWNlKCJcdTMwMDAiLCAiIikKICAgICAgICAgICAgLnRyaW0oKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHJhbmRvbUFuY2hvcihyYW5kb206IFJhbmRvbSk6IFN0cmluZyB7CiAgICAgICAgdmFsIGxlbmd0aCA9IHJhbmRvbS5uZXh0SW50KDMsIDMxKQogICAgICAgIHJldHVybiBidWlsZFN0cmluZyhsZW5ndGgpIHsKICAgICAgICAgICAgcmVwZWF0KGxlbmd0aCkgewogICAgICAgICAgICAgICAgYXBwZW5kKCgnYScuY29kZSArIHJhbmRvbS5uZXh0SW50KDgpKS50b0NoYXIoKSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBkZWNvcmF0ZShhbmNob3I6IFN0cmluZywgcmFuZG9tOiBSYW5kb20pOiBTdHJpbmcgewogICAgICAgIHJldHVybiB3aGVuIChyYW5kb20ubmV4dEludCg0KSkgewogICAgICAgICAgICAwIC0+IGFuY2hvcgogICAgICAgICAgICAxIC0+ICI8Yj4kYW5jaG9yPC9iPiIKICAgICAgICAgICAgMiAtPiBhbmNob3IuY2h1bmtlZCgzKS5qb2luVG9TdHJpbmcoIiAiKQogICAgICAgICAgICBlbHNlIC0+ICI8SU1HIHNyYz1cImNvdmVyXCI+JGFuY2hvciIKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.help.book
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+import kotlin.random.Random
+
+class ParagraphRuleProcessorSourceIndexTest {
+
+    @Test
+    fun keepsLegacyMatchingPriorityForContainmentAndDuplicates() {
+        val longAnchor = "0123456789abc"
+
+        assertEquals(
+            listOf(-1),
+            ParagraphRuleProcessor.mapSourceIndexes(
+                listOf(longAnchor),
+                listOf("prefix-${longAnchor}-suffix", longAnchor),
+                listOf(-1, 22)
+            )
+        )
+        assertEquals(
+            listOf(22, 22),
+            ParagraphRuleProcessor.mapSourceIndexes(
+                listOf(longAnchor, longAnchor),
+                listOf("a different paragraph", longAnchor),
+                listOf(11, 22)
+            )
+        )
+    }
+
+    @Test
+    fun normalizesImagesTagsAndWhitespaceBeforeMatching() {
+        val oldParagraphs = listOf(
+            "<b>正文  第一段</b><IMG src=\"ignored\">",
+            "短 段落"
+        )
+
+        assertEquals(
+            listOf(7, 8, -1),
+            ParagraphRuleProcessor.mapSourceIndexes(
+                listOf("正文\u3000第一段", "<i>短段落</i>", "   "),
+                oldParagraphs,
+                listOf(7, 8)
+            )
+        )
+    }
+
+    @Test
+    fun indexedMatcherIsEquivalentToLegacyGreedyMatcher() {
+        repeat(400) { seed ->
+            val random = Random(seed)
+            val pool = List(12) { randomAnchor(random) }
+            val oldParagraphs = List(random.nextInt(0, 25)) {
+                decorate(pool.random(random), random)
+            }
+            val newParagraphs = List(random.nextInt(0, 25)) {
+                val anchor = pool.random(random)
+                when (random.nextInt(5)) {
+                    0 -> decorate(anchor, random)
+                    1 -> "prefix${decorate(anchor, random)}suffix"
+                    2 -> if (anchor.length > 13) {
+                        decorate(anchor.substring(1, anchor.lastIndex), random)
+                    } else {
+                        decorate(anchor, random)
+                    }
+                    3 -> randomAnchor(random)
+                    else -> "   "
+                }
+            }
+            val oldSourceIndexes = List(random.nextInt(0, oldParagraphs.size + 3)) { index ->
+                if (random.nextInt(4) == 0) -1 else index * 10 + 1
+            }
+
+            assertEquals(
+                "seed=$seed\nnew=$newParagraphs\nold=$oldParagraphs\nsource=$oldSourceIndexes",
+                legacyMapSourceIndexes(newParagraphs, oldParagraphs, oldSourceIndexes),
+                ParagraphRuleProcessor.mapSourceIndexes(newParagraphs, oldParagraphs, oldSourceIndexes)
+            )
+        }
+    }
+
+    @Test
+    fun mapsLargeReorderedChapterWithoutPairwiseScan() {
+        val oldParagraphs = List(1_500) { index -> "paragraph-${index.toString().padStart(5, '0')}-unique-content" }
+        val newParagraphs = oldParagraphs.asReversed()
+        val sourceIndexes = oldParagraphs.indices.toList()
+
+        assertEquals(
+            sourceIndexes.asReversed(),
+            ParagraphRuleProcessor.mapSourceIndexes(newParagraphs, oldParagraphs, sourceIndexes)
+        )
+    }
+
+    @Test
+    fun oversizedAnchorFallsBackWithoutChangingLegacyPriority() {
+        val anchor = "0123456789abc"
+        val oversized = "x".repeat(33_000) + anchor
+
+        assertEquals(
+            legacyMapSourceIndexes(listOf(anchor), listOf(oversized, anchor), listOf(-1, 9)),
+            ParagraphRuleProcessor.mapSourceIndexes(listOf(anchor), listOf(oversized, anchor), listOf(-1, 9))
+        )
+    }
+
+    private fun legacyMapSourceIndexes(
+        newParagraphs: List<String>,
+        oldParagraphs: List<String>,
+        oldSourceIndexes: List<Int>
+    ): List<Int> {
+        val used = hashSetOf<Int>()
+        return newParagraphs.mapIndexed { index, paragraph ->
+            val direct = oldSourceIndexes.getOrElse(index) { -1 }
+            if (direct >= 0 && index < oldParagraphs.size && legacySameAnchor(paragraph, oldParagraphs[index])) {
+                used.add(index)
+                direct
+            } else {
+                val matchIndex = oldParagraphs.indices.firstOrNull { oldIndex ->
+                    oldIndex !in used && legacySameAnchor(paragraph, oldParagraphs[oldIndex])
+                }
+                if (matchIndex == null) {
+                    -1
+                } else {
+                    used.add(matchIndex)
+                    oldSourceIndexes.getOrElse(matchIndex) { -1 }
+                }
+            }
+        }
+    }
+
+    private fun legacySameAnchor(left: String, right: String): Boolean {
+        val a = legacyNormalize(left)
+        val b = legacyNormalize(right)
+        if (a.isBlank() || b.isBlank()) return false
+        return a == b || (a.length > 12 && b.contains(a)) || (b.length > 12 && a.contains(b))
+    }
+
+    private fun legacyNormalize(text: String): String {
+        return text
+            .replace(Regex("""<img\b[^>]*>""", RegexOption.IGNORE_CASE), "")
+            .replace(Regex("""<[^>]+>"""), "")
+            .replace(Regex("""\s+"""), "")
+            .replace("\u3000", "")
+            .trim()
+    }
+
+    private fun randomAnchor(random: Random): String {
+        val length = random.nextInt(3, 31)
+        return buildString(length) {
+            repeat(length) {
+                append(('a'.code + random.nextInt(8)).toChar())
+            }
+        }
+    }
+
+    private fun decorate(anchor: String, random: Random): String {
+        return when (random.nextInt(4)) {
+            0 -> anchor
+            1 -> "<b>$anchor</b>"
+            2 -> anchor.chunked(3).joinToString(" ")
+            else -> "<IMG src=\"cover\">$anchor"
+        }
+    }
+}

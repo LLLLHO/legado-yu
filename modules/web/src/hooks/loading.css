@@ -1,1 +1,8 @@
-LmVsLWxvYWRpbmctc3Bpbm5lciB7CiAgZm9udC1zaXplOiAzNnB4OwogIGNvbG9yOiAjYjViNWI1Owp9Ci5lbC1sb2FkaW5nLXRleHQgewogIGZvbnQtd2VpZ2h0OiA1MDA7CiAgY29sb3I6ICNiNWI1YjUgIWltcG9ydGFudDsKfQo=
+.el-loading-spinner {
+  font-size: 36px;
+  color: #b5b5b5;
+}
+.el-loading-text {
+  font-weight: 500;
+  color: #b5b5b5 !important;
+}

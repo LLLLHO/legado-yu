@@ -1,1 +1,43 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi50aGVtZQoKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuQ29sb3JEcmF3YWJsZQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5EcmF3YWJsZQppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5kcmF3YWJsZS5UcmFuc2l0aW9uRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld1RyZWVPYnNlcnZlcgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5Db2xvckludAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5EcmF3YWJsZVV0aWxzCgovKioKICogQGF1dGhvciBLYXJpbSBBYm91IFplaWQgKGthYm91emVpZCkKICovCkBTdXBwcmVzcygidW51c2VkIikKb2JqZWN0IFZpZXdVdGlscyB7CgogICAgZnVuIHJlbW92ZU9uR2xvYmFsTGF5b3V0TGlzdGVuZXIodjogVmlldywgbGlzdGVuZXI6IFZpZXdUcmVlT2JzZXJ2ZXIuT25HbG9iYWxMYXlvdXRMaXN0ZW5lcikgewogICAgICAgIHYudmlld1RyZWVPYnNlcnZlci5yZW1vdmVPbkdsb2JhbExheW91dExpc3RlbmVyKGxpc3RlbmVyKQogICAgfQoKICAgIGZ1biBzZXRCYWNrZ3JvdW5kQ29tcGF0KHZpZXc6IFZpZXcsIGRyYXdhYmxlOiBEcmF3YWJsZT8pIHsKICAgICAgICB2aWV3LmJhY2tncm91bmQgPSBkcmF3YWJsZQogICAgfQoKICAgIGZ1biBzZXRCYWNrZ3JvdW5kVHJhbnNpdGlvbih2aWV3OiBWaWV3LCBuZXdEcmF3YWJsZTogRHJhd2FibGUpOiBUcmFuc2l0aW9uRHJhd2FibGUgewogICAgICAgIHZhbCB0cmFuc2l0aW9uID0gRHJhd2FibGVVdGlscy5jcmVhdGVUcmFuc2l0aW9uRHJhd2FibGUodmlldy5iYWNrZ3JvdW5kLCBuZXdEcmF3YWJsZSkKICAgICAgICBzZXRCYWNrZ3JvdW5kQ29tcGF0KHZpZXcsIHRyYW5zaXRpb24pCiAgICAgICAgcmV0dXJuIHRyYW5zaXRpb24KICAgIH0KCiAgICBmdW4gc2V0QmFja2dyb3VuZENvbG9yVHJhbnNpdGlvbih2aWV3OiBWaWV3LCBAQ29sb3JJbnQgbmV3Q29sb3I6IEludCk6IFRyYW5zaXRpb25EcmF3YWJsZSB7CiAgICAgICAgdmFsIG9sZENvbG9yID0gdmlldy5iYWNrZ3JvdW5kCgogICAgICAgIHZhbCBzdGFydCA9IG9sZENvbG9yID86IENvbG9yRHJhd2FibGUodmlldy5zb2xpZENvbG9yKQogICAgICAgIHZhbCBlbmQgPSBDb2xvckRyYXdhYmxlKG5ld0NvbG9yKQoKICAgICAgICB2YWwgdHJhbnNpdGlvbiA9IERyYXdhYmxlVXRpbHMuY3JlYXRlVHJhbnNpdGlvbkRyYXdhYmxlKHN0YXJ0LCBlbmQpCgogICAgICAgIHNldEJhY2tncm91bmRDb21wYXQodmlldywgdHJhbnNpdGlvbikKCiAgICAgICAgcmV0dXJuIHRyYW5zaXRpb24KICAgIH0KfQo=
+package io.legado.app.lib.theme
+
+import android.graphics.drawable.ColorDrawable
+import android.graphics.drawable.Drawable
+import android.graphics.drawable.TransitionDrawable
+import android.view.View
+import android.view.ViewTreeObserver
+import androidx.annotation.ColorInt
+import io.legado.app.utils.DrawableUtils
+
+/**
+ * @author Karim Abou Zeid (kabouzeid)
+ */
+@Suppress("unused")
+object ViewUtils {
+
+    fun removeOnGlobalLayoutListener(v: View, listener: ViewTreeObserver.OnGlobalLayoutListener) {
+        v.viewTreeObserver.removeOnGlobalLayoutListener(listener)
+    }
+
+    fun setBackgroundCompat(view: View, drawable: Drawable?) {
+        view.background = drawable
+    }
+
+    fun setBackgroundTransition(view: View, newDrawable: Drawable): TransitionDrawable {
+        val transition = DrawableUtils.createTransitionDrawable(view.background, newDrawable)
+        setBackgroundCompat(view, transition)
+        return transition
+    }
+
+    fun setBackgroundColorTransition(view: View, @ColorInt newColor: Int): TransitionDrawable {
+        val oldColor = view.background
+
+        val start = oldColor ?: ColorDrawable(view.solidColor)
+        val end = ColorDrawable(newColor)
+
+        val transition = DrawableUtils.createTransitionDrawable(start, end)
+
+        setBackgroundCompat(view, transition)
+
+        return transition
+    }
+}

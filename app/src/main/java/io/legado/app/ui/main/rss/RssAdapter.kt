@@ -1,1 +1,98 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4ucnNzCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkeC5mcmFnbWVudC5hcHAuRnJhZ21lbnQKaW1wb3J0IGFuZHJvaWR4LmxpZmVjeWNsZS5MaWZlY3ljbGUKaW1wb3J0IGNvbS5idW1wdGVjaC5nbGlkZS5yZXF1ZXN0LlJlcXVlc3RPcHRpb25zCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5hZGFwdGVyLkl0ZW1WaWV3SG9sZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5SZWN5Y2xlckFkYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuSXRlbVJzc0JpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5nbGlkZS5JbWFnZUxvYWRlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmdsaWRlLk9rSHR0cE1vZGVsTG9hZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5hcHBseVVpQm9keVR5cGVmYWNlRGVlcAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudWlUeXBlZmFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuTW9kZXJuQWN0aW9uUG9wdXAKaW1wb3J0IHNwbGl0dGllcy52aWV3cy5vbkxvbmdDbGljawoKY2xhc3MgUnNzQWRhcHRlcigKICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICBwcml2YXRlIHZhbCBmcmFnbWVudDogRnJhZ21lbnQsCiAgICBwcml2YXRlIHZhbCBjYWxsQmFjazogQ2FsbEJhY2ssCiAgICBwcml2YXRlIHZhbCBsaWZlY3ljbGU6IExpZmVjeWNsZQopIDogUmVjeWNsZXJBZGFwdGVyPFJzc1NvdXJjZSwgSXRlbVJzc0JpbmRpbmc+KGNvbnRleHQpIHsKCiAgICBwcml2YXRlIHZhciBtb2Rlcm5NZW51UG9wdXA6IE1vZGVybkFjdGlvblBvcHVwLkhhbmRsZT8gPSBudWxsCgogICAgb3ZlcnJpZGUgZnVuIGdldFZpZXdCaW5kaW5nKHBhcmVudDogVmlld0dyb3VwKTogSXRlbVJzc0JpbmRpbmcgewogICAgICAgIHJldHVybiBJdGVtUnNzQmluZGluZy5pbmZsYXRlKGluZmxhdGVyLCBwYXJlbnQsIGZhbHNlKS5hcHBseSB7CiAgICAgICAgICAgIHJvb3QuYXBwbHlVaUJvZHlUeXBlZmFjZURlZXAoY29udGV4dC51aVR5cGVmYWNlKCkpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBjb252ZXJ0KAogICAgICAgIGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsCiAgICAgICAgYmluZGluZzogSXRlbVJzc0JpbmRpbmcsCiAgICAgICAgaXRlbTogUnNzU291cmNlLAogICAgICAgIHBheWxvYWRzOiBNdXRhYmxlTGlzdDxBbnk+CiAgICApIHsKICAgICAgICBiaW5kaW5nLmFwcGx5IHsKICAgICAgICAgICAgdHZOYW1lLnRleHQgPSBpdGVtLnNvdXJjZU5hbWUKICAgICAgICAgICAgdmFsIG9wdGlvbnMgPSBSZXF1ZXN0T3B0aW9ucygpCiAgICAgICAgICAgICAgICAuc2V0KE9rSHR0cE1vZGVsTG9hZGVyLnNvdXJjZU9yaWdpbk9wdGlvbiwgaXRlbS5zb3VyY2VVcmwpCiAgICAgICAgICAgIEltYWdlTG9hZGVyLmxvYWQoZnJhZ21lbnQsIGxpZmVjeWNsZSwgaXRlbS5zb3VyY2VJY29uKQogICAgICAgICAgICAgICAgLmFwcGx5KG9wdGlvbnMpCiAgICAgICAgICAgICAgICAuY2VudGVyQ3JvcCgpCiAgICAgICAgICAgICAgICAucGxhY2Vob2xkZXIoUi5kcmF3YWJsZS5pbWFnZV9yc3MpCiAgICAgICAgICAgICAgICAuZXJyb3IoUi5kcmF3YWJsZS5pbWFnZV9yc3MpCiAgICAgICAgICAgICAgICAuaW50byhpdkljb24pCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biByZWdpc3Rlckxpc3RlbmVyKGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsIGJpbmRpbmc6IEl0ZW1Sc3NCaW5kaW5nKSB7CiAgICAgICAgYmluZGluZy5hcHBseSB7CiAgICAgICAgICAgIHJvb3Quc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgICAgIGdldEl0ZW1CeUxheW91dFBvc2l0aW9uKGhvbGRlci5sYXlvdXRQb3NpdGlvbik/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgY2FsbEJhY2sub3BlblJzcyhpdCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICByb290Lm9uTG9uZ0NsaWNrIHsKICAgICAgICAgICAgICAgIGdldEl0ZW1CeUxheW91dFBvc2l0aW9uKGhvbGRlci5sYXlvdXRQb3NpdGlvbik/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgc2hvd01lbnUoaXZJY29uLCBpdCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBzaG93TWVudSh2aWV3OiBWaWV3LCByc3NTb3VyY2U6IFJzc1NvdXJjZSkgewogICAgICAgIG1vZGVybk1lbnVQb3B1cCA9IE1vZGVybkFjdGlvblBvcHVwLnNob3dGcm9tTWVudSgKICAgICAgICAgICAgdmlldywKICAgICAgICAgICAgUi5tZW51LnJzc19tYWluX2l0ZW0sCiAgICAgICAgICAgIG1vZGVybk1lbnVQb3B1cCwKICAgICAgICAgICAgcHJlcGFyZSA9IHsKICAgICAgICAgICAgICAgIGZpbmRJdGVtKFIuaWQubWVudV9sb2dpbikuaXNWaXNpYmxlID0gIXJzc1NvdXJjZS5sb2dpblVybC5pc051bGxPckJsYW5rKCkKICAgICAgICAgICAgfQogICAgICAgICkgewogICAgICAgICAgICB3aGVuIChpdC5pdGVtSWQpIHsKICAgICAgICAgICAgICAgIFIuaWQubWVudV9lZGl0IC0+IGNhbGxCYWNrLmVkaXQocnNzU291cmNlKQogICAgICAgICAgICAgICAgUi5pZC5tZW51X3RvcCAtPiBjYWxsQmFjay50b1RvcChyc3NTb3VyY2UpCiAgICAgICAgICAgICAgICBSLmlkLm1lbnVfbG9naW4gLT4gY2FsbEJhY2subG9naW4ocnNzU291cmNlKQogICAgICAgICAgICAgICAgUi5pZC5tZW51X2RlbCAtPiBjYWxsQmFjay5kZWwocnNzU291cmNlKQogICAgICAgICAgICAgICAgUi5pZC5tZW51X2Rpc2FibGUgLT4gY2FsbEJhY2suZGlzYWJsZShyc3NTb3VyY2UpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgdHJ1ZQogICAgICAgIH0KICAgIH0KCiAgICBpbnRlcmZhY2UgQ2FsbEJhY2sgewogICAgICAgIGZ1biBvcGVuUnNzKHJzc1NvdXJjZTogUnNzU291cmNlKQogICAgICAgIGZ1biBlZGl0KHJzc1NvdXJjZTogUnNzU291cmNlKQogICAgICAgIGZ1biB0b1RvcChyc3NTb3VyY2U6IFJzc1NvdXJjZSkKICAgICAgICBmdW4gbG9naW4ocnNzU291cmNlOiBSc3NTb3VyY2UpCiAgICAgICAgZnVuIGRlbChyc3NTb3VyY2U6IFJzc1NvdXJjZSkKICAgICAgICBmdW4gZGlzYWJsZShyc3NTb3VyY2U6IFJzc1NvdXJjZSkKICAgIH0KfQo=
+package io.legado.app.ui.main.rss
+
+import android.content.Context
+import android.view.View
+import android.view.ViewGroup
+import androidx.fragment.app.Fragment
+import androidx.lifecycle.Lifecycle
+import com.bumptech.glide.request.RequestOptions
+import io.legado.app.R
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.data.entities.RssSource
+import io.legado.app.databinding.ItemRssBinding
+import io.legado.app.help.glide.ImageLoader
+import io.legado.app.help.glide.OkHttpModelLoader
+import io.legado.app.lib.theme.applyUiBodyTypefaceDeep
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.ui.widget.ModernActionPopup
+import splitties.views.onLongClick
+
+class RssAdapter(
+    context: Context,
+    private val fragment: Fragment,
+    private val callBack: CallBack,
+    private val lifecycle: Lifecycle
+) : RecyclerAdapter<RssSource, ItemRssBinding>(context) {
+
+    private var modernMenuPopup: ModernActionPopup.Handle? = null
+
+    override fun getViewBinding(parent: ViewGroup): ItemRssBinding {
+        return ItemRssBinding.inflate(inflater, parent, false).apply {
+            root.applyUiBodyTypefaceDeep(context.uiTypeface())
+        }
+    }
+
+    override fun convert(
+        holder: ItemViewHolder,
+        binding: ItemRssBinding,
+        item: RssSource,
+        payloads: MutableList<Any>
+    ) {
+        binding.apply {
+            tvName.text = item.sourceName
+            val options = RequestOptions()
+                .set(OkHttpModelLoader.sourceOriginOption, item.sourceUrl)
+            ImageLoader.load(fragment, lifecycle, item.sourceIcon)
+                .apply(options)
+                .centerCrop()
+                .placeholder(R.drawable.image_rss)
+                .error(R.drawable.image_rss)
+                .into(ivIcon)
+        }
+    }
+
+    override fun registerListener(holder: ItemViewHolder, binding: ItemRssBinding) {
+        binding.apply {
+            root.setOnClickListener {
+                getItemByLayoutPosition(holder.layoutPosition)?.let {
+                    callBack.openRss(it)
+                }
+            }
+            root.onLongClick {
+                getItemByLayoutPosition(holder.layoutPosition)?.let {
+                    showMenu(ivIcon, it)
+                }
+            }
+        }
+    }
+
+    private fun showMenu(view: View, rssSource: RssSource) {
+        modernMenuPopup = ModernActionPopup.showFromMenu(
+            view,
+            R.menu.rss_main_item,
+            modernMenuPopup,
+            prepare = {
+                findItem(R.id.menu_login).isVisible = !rssSource.loginUrl.isNullOrBlank()
+            }
+        ) {
+            when (it.itemId) {
+                R.id.menu_edit -> callBack.edit(rssSource)
+                R.id.menu_top -> callBack.toTop(rssSource)
+                R.id.menu_login -> callBack.login(rssSource)
+                R.id.menu_del -> callBack.del(rssSource)
+                R.id.menu_disable -> callBack.disable(rssSource)
+            }
+            true
+        }
+    }
+
+    interface CallBack {
+        fun openRss(rssSource: RssSource)
+        fun edit(rssSource: RssSource)
+        fun toTop(rssSource: RssSource)
+        fun login(rssSource: RssSource)
+        fun del(rssSource: RssSource)
+        fun disable(rssSource: RssSource)
+    }
+}

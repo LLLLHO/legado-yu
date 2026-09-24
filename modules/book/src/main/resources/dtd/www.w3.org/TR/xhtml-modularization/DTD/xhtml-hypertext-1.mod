@@ -1,1 +1,34 @@
-PCEtLSAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBYSFRNTCBIeXBlcnRleHQgTW9kdWxlICAuLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uIC0tPgogICAgPCEtLSBmaWxlOiB4aHRtbC1oeXBlcnRleHQtMS5tb2QKCiAgICAgICAgIFRoaXMgaXMgWEhUTUwsIGEgcmVmb3JtdWxhdGlvbiBvZiBIVE1MIGFzIGEgbW9kdWxhciBYTUwgYXBwbGljYXRpb24uCiAgICAgICAgIENvcHlyaWdodCAxOTk4LTIwMDUgVzNDIChNSVQsIEVSQ0lNLCBLZWlvKSwgQWxsIFJpZ2h0cyBSZXNlcnZlZC4KICAgICAgICAgUmV2aXNpb246ICRJZDogeGh0bWwtaHlwZXJ0ZXh0LTEubW9kLHYgMS4xIDIwMTAvMDcvMjkgMTM6NDI6NDcgYmVydGFpbHMgRXhwICQgU01JCgogICAgICAgICBUaGlzIERURCBtb2R1bGUgaXMgaWRlbnRpZmllZCBieSB0aGUgUFVCTElDIGFuZCBTWVNURU0gaWRlbnRpZmllcnM6CgogICAgICAgICAgIFBVQkxJQyAiLS8vVzNDLy9FTEVNRU5UUyBYSFRNTCBIeXBlcnRleHQgMS4wLy9FTiIKICAgICAgICAgICBTWVNURU0gImh0dHA6Ly93d3cudzMub3JnL01hcmtVcC9EVEQveGh0bWwtaHlwZXJ0ZXh0LTEubW9kIgoKICAgICAgICAgUmV2aXNpb25zOgogICAgICAgICAobm9uZSkKICAgICAgICAgLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4uLi4gLS0+CgogICAgPCEtLSBIeXBlcnRleHQKCiAgICAgICAgICAgIGEKCiAgICAgICAgIFRoaXMgbW9kdWxlIGRlY2xhcmVzIHRoZSBhbmNob3IgKCdhJykgZWxlbWVudCB0eXBlLCB3aGljaAogICAgICAgICBkZWZpbmVzIHRoZSBzb3VyY2Ugb2YgYSBoeXBlcnRleHQgbGluay4gVGhlIGRlc3RpbmF0aW9uCiAgICAgICAgIChvciBsaW5rICd0YXJnZXQnKSBpcyBpZGVudGlmaWVkIHZpYSBpdHMgJ2lkJyBhdHRyaWJ1dGUKICAgICAgICAgcmF0aGVyIHRoYW4gdGhlICduYW1lJyBhdHRyaWJ1dGUgYXMgd2FzIHVzZWQgaW4gSFRNTC4KICAgIC0tPgoKICAgIDwhLS0gLi4uLi4uLi4uLi4uICBBbmNob3IgRWxlbWVudCAgLi4uLi4uLi4uLi4uIC0tPgoKICAgIDwhRU5USVRZICUgYS5lbGVtZW50ICAiSU5DTFVERSIgPjwhWyVhLmVsZW1lbnQ7WzwhRU5USVRZICUgYS5jb250ZW50IiggI1BDREFUQSB8ICVJbmxOb0FuY2hvci5taXg7ICkqIj48IUVOVElUWSAlIGEucW5hbWUgICJhIiA+PCFFTEVNRU5UICVhLnFuYW1lOyAgJWEuY29udGVudDsgPjwhLS0gZW5kIG9mIGEuZWxlbWVudCAtLT5dXT4KCiAgICA8IUVOVElUWSAlIGEuYXR0bGlzdCAgIklOQ0xVREUiID48IVslYS5hdHRsaXN0O1s8IUFUVExJU1QgJWEucW5hbWU7JUNvbW1vbi5hdHRyaWI7aHJlZiAgICAgICAgICVVUkkuZGF0YXR5cGU7ICAgICAgICAgICAjSU1QTElFRGNoYXJzZXQgICAgICAlQ2hhcnNldC5kYXRhdHlwZTsgICAgICAgI0lNUExJRUR0eXBlICAgICAgICAgJUNvbnRlbnRUeXBlLmRhdGF0eXBlOyAgICNJTVBMSUVEaHJlZmxhbmcgICAgICVMYW5ndWFnZUNvZGUuZGF0YXR5cGU7ICAjSU1QTElFRHJlbCAgICAgICAgICAlTGlua1R5cGVzLmRhdGF0eXBlOyAgICAgI0lNUExJRURyZXYgICAgICAgICAgJUxpbmtUeXBlcy5kYXRhdHlwZTsgICAgICNJTVBMSUVEYWNjZXNza2V5ICAgICVDaGFyYWN0ZXIuZGF0YXR5cGU7ICAgICAjSU1QTElFRHRhYmluZGV4ICAgICAlTnVtYmVyLmRhdGF0eXBlOyAgICAgICAgI0lNUExJRUQ+PCEtLSBlbmQgb2YgYS5hdHRsaXN0IC0tPl1dPgoKICAgIDwhLS0gZW5kIG9mIHhodG1sLWh5cGVydGV4dC0xLm1vZCAtLT4K
+<!-- ...................................................................... -->
+    <!-- XHTML Hypertext Module  .............................................. -->
+    <!-- file: xhtml-hypertext-1.mod
+
+         This is XHTML, a reformulation of HTML as a modular XML application.
+         Copyright 1998-2005 W3C (MIT, ERCIM, Keio), All Rights Reserved.
+         Revision: $Id: xhtml-hypertext-1.mod,v 1.1 2010/07/29 13:42:47 bertails Exp $ SMI
+
+         This DTD module is identified by the PUBLIC and SYSTEM identifiers:
+
+           PUBLIC "-//W3C//ELEMENTS XHTML Hypertext 1.0//EN"
+           SYSTEM "http://www.w3.org/MarkUp/DTD/xhtml-hypertext-1.mod"
+
+         Revisions:
+         (none)
+         ....................................................................... -->
+
+    <!-- Hypertext
+
+            a
+
+         This module declares the anchor ('a') element type, which
+         defines the source of a hypertext link. The destination
+         (or link 'target') is identified via its 'id' attribute
+         rather than the 'name' attribute as was used in HTML.
+    -->
+
+    <!-- ............  Anchor Element  ............ -->
+
+    <!ENTITY % a.element  "INCLUDE" ><![%a.element;[<!ENTITY % a.content"( #PCDATA | %InlNoAnchor.mix; )*"><!ENTITY % a.qname  "a" ><!ELEMENT %a.qname;  %a.content; ><!-- end of a.element -->]]>
+
+    <!ENTITY % a.attlist  "INCLUDE" ><![%a.attlist;[<!ATTLIST %a.qname;%Common.attrib;href         %URI.datatype;           #IMPLIEDcharset      %Charset.datatype;       #IMPLIEDtype         %ContentType.datatype;   #IMPLIEDhreflang     %LanguageCode.datatype;  #IMPLIEDrel          %LinkTypes.datatype;     #IMPLIEDrev          %LinkTypes.datatype;     #IMPLIEDaccesskey    %Character.datatype;     #IMPLIEDtabindex     %Number.datatype;        #IMPLIED><!-- end of a.attlist -->]]>
+
+    <!-- end of xhtml-hypertext-1.mod -->

@@ -1,1 +1,73 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wcmVmcwoKaW1wb3J0IGFuZHJvaWQuYXBwLkRpYWxvZwppbXBvcnQgYW5kcm9pZC5vcy5CdW5kbGUKaW1wb3J0IGFuZHJvaWQudmlldy5HcmF2aXR5CmltcG9ydCBhbmRyb2lkLnZpZXcuV2luZG93TWFuYWdlcgppbXBvcnQgYW5kcm9pZHguYXBwY29tcGF0LmFwcC5BbGVydERpYWxvZwppbXBvcnQgYW5kcm9pZHguY29yZS52aWV3LmZvckVhY2gKaW1wb3J0IGFuZHJvaWR4LnByZWZlcmVuY2UuTGlzdFByZWZlcmVuY2VEaWFsb2dGcmFnbWVudENvbXBhdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5SCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUuYWNjZW50Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLmFwcGx5VWlCb2R5VHlwZWZhY2VEZWVwCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5kaWFsb2dTdXJmYWNlQmFja2dyb3VuZAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudWlUeXBlZmFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hcHBseVRpbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZHBUb1B4CgpjbGFzcyBMaXN0UHJlZmVyZW5jZURpYWxvZyA6IExpc3RQcmVmZXJlbmNlRGlhbG9nRnJhZ21lbnRDb21wYXQoKSB7CgogICAgY29tcGFuaW9uIG9iamVjdCB7CgogICAgICAgIGZ1biBuZXdJbnN0YW5jZShrZXk6IFN0cmluZz8pOiBMaXN0UHJlZmVyZW5jZURpYWxvZyB7CiAgICAgICAgICAgIHZhbCBmcmFnbWVudCA9IExpc3RQcmVmZXJlbmNlRGlhbG9nKCkKICAgICAgICAgICAgdmFsIGIgPSBCdW5kbGUoMSkKICAgICAgICAgICAgYi5wdXRTdHJpbmcoQVJHX0tFWSwga2V5KQogICAgICAgICAgICBmcmFnbWVudC5hcmd1bWVudHMgPSBiCiAgICAgICAgICAgIHJldHVybiBmcmFnbWVudAogICAgICAgIH0KCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlRGlhbG9nKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPyk6IERpYWxvZyB7CiAgICAgICAgdmFsIGRpYWxvZyA9IHN1cGVyLm9uQ3JlYXRlRGlhbG9nKHNhdmVkSW5zdGFuY2VTdGF0ZSkKICAgICAgICBkaWFsb2cud2luZG93Py5zZXRCYWNrZ3JvdW5kRHJhd2FibGUocmVxdWlyZUNvbnRleHQoKS5kaWFsb2dTdXJmYWNlQmFja2dyb3VuZCkKICAgICAgICBkaWFsb2cud2luZG93Py5kZWNvclZpZXc/LnBvc3QgewogICAgICAgICAgICAoZGlhbG9nIGFzIEFsZXJ0RGlhbG9nKS5ydW4gewogICAgICAgICAgICAgICAgZ2V0QnV0dG9uKEFsZXJ0RGlhbG9nLkJVVFRPTl9ORUdBVElWRSk/LnNldFRleHRDb2xvcihhY2NlbnRDb2xvcikKICAgICAgICAgICAgICAgIGdldEJ1dHRvbihBbGVydERpYWxvZy5CVVRUT05fUE9TSVRJVkUpPy5zZXRUZXh0Q29sb3IoYWNjZW50Q29sb3IpCiAgICAgICAgICAgICAgICBnZXRCdXR0b24oQWxlcnREaWFsb2cuQlVUVE9OX05FVVRSQUwpPy5zZXRUZXh0Q29sb3IoYWNjZW50Q29sb3IpCiAgICAgICAgICAgICAgICBsaXN0Vmlldz8uZm9yRWFjaCB7CiAgICAgICAgICAgICAgICAgICAgaXQuYXBwbHlUaW50KGFjY2VudENvbG9yKQogICAgICAgICAgICAgICAgICAgIGl0LmFwcGx5VWlCb2R5VHlwZWZhY2VEZWVwKHJlcXVpcmVDb250ZXh0KCkudWlUeXBlZmFjZSgpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBkaWFsb2cKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TdGFydCgpIHsKICAgICAgICBzdXBlci5vblN0YXJ0KCkKICAgICAgICBpZiAoQXBwQ29uZmlnLmlzRUlua01vZGUpIHsKICAgICAgICAgICAgZGlhbG9nPy53aW5kb3c/LmxldCB7CiAgICAgICAgICAgICAgICBpdC5jbGVhckZsYWdzKFdpbmRvd01hbmFnZXIuTGF5b3V0UGFyYW1zLkZMQUdfRElNX0JFSElORCkKICAgICAgICAgICAgICAgIHZhbCBhdHRyID0gaXQuYXR0cmlidXRlcwogICAgICAgICAgICAgICAgYXR0ci5kaW1BbW91bnQgPSAwLjBmCiAgICAgICAgICAgICAgICBhdHRyLndpbmRvd0FuaW1hdGlvbnMgPSAwCiAgICAgICAgICAgICAgICBpdC5hdHRyaWJ1dGVzID0gYXR0cgogICAgICAgICAgICAgICAgaXQuc2V0QmFja2dyb3VuZERyYXdhYmxlUmVzb3VyY2UoUi5jb2xvci50cmFuc3BhcmVudCkKICAgICAgICAgICAgICAgIHdoZW4gKGF0dHIuZ3Jhdml0eSkgewogICAgICAgICAgICAgICAgICAgIEdyYXZpdHkuVE9QIC0+IGl0LmRlY29yVmlldy5zZXRCYWNrZ3JvdW5kUmVzb3VyY2UoUi5kcmF3YWJsZS5iZ19laW5rX2JvcmRlcl9ib3R0b20pCiAgICAgICAgICAgICAgICAgICAgR3Jhdml0eS5CT1RUT00gLT4gaXQuZGVjb3JWaWV3LnNldEJhY2tncm91bmRSZXNvdXJjZShSLmRyYXdhYmxlLmJnX2VpbmtfYm9yZGVyX3RvcCkKICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHBhZGRpbmcgPSAyLmRwVG9QeCgpOwogICAgICAgICAgICAgICAgICAgICAgICBpdC5kZWNvclZpZXcuc2V0UGFkZGluZyhwYWRkaW5nLCBwYWRkaW5nLCBwYWRkaW5nLCBwYWRkaW5nKQogICAgICAgICAgICAgICAgICAgICAgICBpdC5kZWNvclZpZXcuc2V0QmFja2dyb3VuZFJlc291cmNlKFIuZHJhd2FibGUuYmdfZWlua19ib3JkZXJfZGlhbG9nKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCn0K
+package io.legado.app.lib.prefs
+
+import android.app.Dialog
+import android.os.Bundle
+import android.view.Gravity
+import android.view.WindowManager
+import androidx.appcompat.app.AlertDialog
+import androidx.core.view.forEach
+import androidx.preference.ListPreferenceDialogFragmentCompat
+import io.legado.app.R
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.theme.accentColor
+import io.legado.app.lib.theme.applyUiBodyTypefaceDeep
+import io.legado.app.lib.theme.dialogSurfaceBackground
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.utils.applyTint
+import io.legado.app.utils.dpToPx
+
+class ListPreferenceDialog : ListPreferenceDialogFragmentCompat() {
+
+    companion object {
+
+        fun newInstance(key: String?): ListPreferenceDialog {
+            val fragment = ListPreferenceDialog()
+            val b = Bundle(1)
+            b.putString(ARG_KEY, key)
+            fragment.arguments = b
+            return fragment
+        }
+
+    }
+
+    override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
+        val dialog = super.onCreateDialog(savedInstanceState)
+        dialog.window?.setBackgroundDrawable(requireContext().dialogSurfaceBackground)
+        dialog.window?.decorView?.post {
+            (dialog as AlertDialog).run {
+                getButton(AlertDialog.BUTTON_NEGATIVE)?.setTextColor(accentColor)
+                getButton(AlertDialog.BUTTON_POSITIVE)?.setTextColor(accentColor)
+                getButton(AlertDialog.BUTTON_NEUTRAL)?.setTextColor(accentColor)
+                listView?.forEach {
+                    it.applyTint(accentColor)
+                    it.applyUiBodyTypefaceDeep(requireContext().uiTypeface())
+                }
+            }
+        }
+        return dialog
+    }
+
+    override fun onStart() {
+        super.onStart()
+        if (AppConfig.isEInkMode) {
+            dialog?.window?.let {
+                it.clearFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND)
+                val attr = it.attributes
+                attr.dimAmount = 0.0f
+                attr.windowAnimations = 0
+                it.attributes = attr
+                it.setBackgroundDrawableResource(R.color.transparent)
+                when (attr.gravity) {
+                    Gravity.TOP -> it.decorView.setBackgroundResource(R.drawable.bg_eink_border_bottom)
+                    Gravity.BOTTOM -> it.decorView.setBackgroundResource(R.drawable.bg_eink_border_top)
+                    else -> {
+                        val padding = 2.dpToPx();
+                        it.decorView.setPadding(padding, padding, padding, padding)
+                        it.decorView.setBackgroundResource(R.drawable.bg_eink_border_dialog)
+                    }
+                }
+            }
+        }
+    }
+
+}

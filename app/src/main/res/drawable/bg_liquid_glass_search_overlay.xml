@@ -1,1 +1,14 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHNoYXBlIHhtbG5zOmFuZHJvaWQ9Imh0dHA6Ly9zY2hlbWFzLmFuZHJvaWQuY29tL2Fway9yZXMvYW5kcm9pZCIKICAgIGFuZHJvaWQ6c2hhcGU9Im92YWwiPgoKICAgIDxncmFkaWVudAogICAgICAgIGFuZHJvaWQ6YW5nbGU9IjI3MCIKICAgICAgICBhbmRyb2lkOmVuZENvbG9yPSIjMjJGRkZGRkYiCiAgICAgICAgYW5kcm9pZDpzdGFydENvbG9yPSIjNjRGRkZGRkYiIC8+CgogICAgPHN0cm9rZQogICAgICAgIGFuZHJvaWQ6d2lkdGg9IjFkcCIKICAgICAgICBhbmRyb2lkOmNvbG9yPSIjMzZGRkZGRkYiIC8+Cgo8L3NoYXBlPgo=
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <gradient
+        android:angle="270"
+        android:endColor="#22FFFFFF"
+        android:startColor="#64FFFFFF" />
+
+    <stroke
+        android:width="1dp"
+        android:color="#36FFFFFF" />
+
+</shape>

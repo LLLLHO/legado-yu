@@ -1,1 +1,100 @@
-cGFja2FnZSBtZS5hZzJzLnVtZGxpYi51bWQ7CgovKiogSW1tdXRhYmxlIGFsbG9jYXRpb24gbGltaXRzIHVzZWQgd2hpbGUgcGFyc2luZyBhbiB1bnRydXN0ZWQgVU1EIGZpbGUuICovCnB1YmxpYyBmaW5hbCBjbGFzcyBVbWRSZWFkZXJMaW1pdHMgewoKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBNSU5fREVGQVVMVF9DT05URU5UX0JZVEVTID0gNCAqIDEwMjQgKiAxMDI0OwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgaW50IE1BWF9ERUZBVUxUX0NPTlRFTlRfQllURVMgPSAxMjggKiAxMDI0ICogMTAyNDsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBERUZBVUxUX0JMT0NLX0JZVEVTID0gMTAyNCAqIDEwMjQ7CiAgICBwcml2YXRlIHN0YXRpYyBmaW5hbCBpbnQgREVGQVVMVF9BRERJVElPTkFMX1BBWUxPQURfQllURVMgPSAzMiAqIDEwMjQgKiAxMDI0OwogICAgcHJpdmF0ZSBzdGF0aWMgZmluYWwgaW50IERFRkFVTFRfTUFYX0NIQVBURVJTID0gMTAwXzAwMDsKICAgIHByaXZhdGUgc3RhdGljIGZpbmFsIGludCBNQVhfREVGQVVMVF9USVRMRV9CWVRFUyA9IDE2ICogMTAyNCAqIDEwMjQ7CgogICAgcHJpdmF0ZSBmaW5hbCBpbnQgbWF4Q29udGVudEJ5dGVzOwogICAgcHJpdmF0ZSBmaW5hbCBpbnQgbWF4RGVjb21wcmVzc2VkQmxvY2tCeXRlczsKICAgIHByaXZhdGUgZmluYWwgaW50IG1heEFkZGl0aW9uYWxQYXlsb2FkQnl0ZXM7CiAgICBwcml2YXRlIGZpbmFsIGludCBtYXhDaGFwdGVyQ291bnQ7CiAgICBwcml2YXRlIGZpbmFsIGludCBtYXhUaXRsZUJ5dGVzOwoKICAgIHB1YmxpYyBVbWRSZWFkZXJMaW1pdHMoCiAgICAgICAgICAgIGludCBtYXhDb250ZW50Qnl0ZXMsCiAgICAgICAgICAgIGludCBtYXhEZWNvbXByZXNzZWRCbG9ja0J5dGVzLAogICAgICAgICAgICBpbnQgbWF4QWRkaXRpb25hbFBheWxvYWRCeXRlcwogICAgKSB7CiAgICAgICAgdGhpcygKICAgICAgICAgICAgICAgIG1heENvbnRlbnRCeXRlcywKICAgICAgICAgICAgICAgIG1heERlY29tcHJlc3NlZEJsb2NrQnl0ZXMsCiAgICAgICAgICAgICAgICBtYXhBZGRpdGlvbmFsUGF5bG9hZEJ5dGVzLAogICAgICAgICAgICAgICAgREVGQVVMVF9NQVhfQ0hBUFRFUlMsCiAgICAgICAgICAgICAgICBNYXRoLm1pbihNQVhfREVGQVVMVF9USVRMRV9CWVRFUywgbWF4Q29udGVudEJ5dGVzKQogICAgICAgICk7CiAgICB9CgogICAgcHVibGljIFVtZFJlYWRlckxpbWl0cygKICAgICAgICAgICAgaW50IG1heENvbnRlbnRCeXRlcywKICAgICAgICAgICAgaW50IG1heERlY29tcHJlc3NlZEJsb2NrQnl0ZXMsCiAgICAgICAgICAgIGludCBtYXhBZGRpdGlvbmFsUGF5bG9hZEJ5dGVzLAogICAgICAgICAgICBpbnQgbWF4Q2hhcHRlckNvdW50LAogICAgICAgICAgICBpbnQgbWF4VGl0bGVCeXRlcwogICAgKSB7CiAgICAgICAgaWYgKG1heENvbnRlbnRCeXRlcyA8PSAwKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIm1heENvbnRlbnRCeXRlcyBtdXN0IGJlIHBvc2l0aXZlIik7CiAgICAgICAgfQogICAgICAgIGlmIChtYXhEZWNvbXByZXNzZWRCbG9ja0J5dGVzIDw9IDApIHsKICAgICAgICAgICAgdGhyb3cgbmV3IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigibWF4RGVjb21wcmVzc2VkQmxvY2tCeXRlcyBtdXN0IGJlIHBvc2l0aXZlIik7CiAgICAgICAgfQogICAgICAgIGlmIChtYXhBZGRpdGlvbmFsUGF5bG9hZEJ5dGVzIDw9IDApIHsKICAgICAgICAgICAgdGhyb3cgbmV3IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigibWF4QWRkaXRpb25hbFBheWxvYWRCeXRlcyBtdXN0IGJlIHBvc2l0aXZlIik7CiAgICAgICAgfQogICAgICAgIGlmIChtYXhDaGFwdGVyQ291bnQgPD0gMCkgewogICAgICAgICAgICB0aHJvdyBuZXcgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJtYXhDaGFwdGVyQ291bnQgbXVzdCBiZSBwb3NpdGl2ZSIpOwogICAgICAgIH0KICAgICAgICBpZiAobWF4VGl0bGVCeXRlcyA8PSAwKSB7CiAgICAgICAgICAgIHRocm93IG5ldyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIm1heFRpdGxlQnl0ZXMgbXVzdCBiZSBwb3NpdGl2ZSIpOwogICAgICAgIH0KICAgICAgICB0aGlzLm1heENvbnRlbnRCeXRlcyA9IG1heENvbnRlbnRCeXRlczsKICAgICAgICB0aGlzLm1heERlY29tcHJlc3NlZEJsb2NrQnl0ZXMgPSBtYXhEZWNvbXByZXNzZWRCbG9ja0J5dGVzOwogICAgICAgIHRoaXMubWF4QWRkaXRpb25hbFBheWxvYWRCeXRlcyA9IG1heEFkZGl0aW9uYWxQYXlsb2FkQnl0ZXM7CiAgICAgICAgdGhpcy5tYXhDaGFwdGVyQ291bnQgPSBtYXhDaGFwdGVyQ291bnQ7CiAgICAgICAgdGhpcy5tYXhUaXRsZUJ5dGVzID0gbWF4VGl0bGVCeXRlczsKICAgIH0KCiAgICBwdWJsaWMgc3RhdGljIFVtZFJlYWRlckxpbWl0cyBkZWZhdWx0cygpIHsKICAgICAgICBsb25nIGhlYXBCdWRnZXQgPSBSdW50aW1lLmdldFJ1bnRpbWUoKS5tYXhNZW1vcnkoKSAvIDRMOwogICAgICAgIGxvbmcgY29udGVudEJ1ZGdldCA9IE1hdGgubWF4KAogICAgICAgICAgICAgICAgTUlOX0RFRkFVTFRfQ09OVEVOVF9CWVRFUywKICAgICAgICAgICAgICAgIE1hdGgubWluKE1BWF9ERUZBVUxUX0NPTlRFTlRfQllURVMsIGhlYXBCdWRnZXQpCiAgICAgICAgKTsKICAgICAgICBpbnQgY2hhcHRlckJ1ZGdldCA9IChpbnQpIE1hdGgubWluKAogICAgICAgICAgICAgICAgREVGQVVMVF9NQVhfQ0hBUFRFUlMsCiAgICAgICAgICAgICAgICBNYXRoLm1heCgxXzAwMEwsIGNvbnRlbnRCdWRnZXQgLyA2NEwpCiAgICAgICAgKTsKICAgICAgICByZXR1cm4gbmV3IFVtZFJlYWRlckxpbWl0cygKICAgICAgICAgICAgICAgIChpbnQpIGNvbnRlbnRCdWRnZXQsCiAgICAgICAgICAgICAgICBERUZBVUxUX0JMT0NLX0JZVEVTLAogICAgICAgICAgICAgICAgKGludCkgTWF0aC5taW4oREVGQVVMVF9BRERJVElPTkFMX1BBWUxPQURfQllURVMsIGNvbnRlbnRCdWRnZXQpLAogICAgICAgICAgICAgICAgY2hhcHRlckJ1ZGdldCwKICAgICAgICAgICAgICAgIChpbnQpIE1hdGgubWluKE1BWF9ERUZBVUxUX1RJVExFX0JZVEVTLCBNYXRoLm1heCgxTCwgY29udGVudEJ1ZGdldCAvIDRMKSkKICAgICAgICApOwogICAgfQoKICAgIHB1YmxpYyBpbnQgZ2V0TWF4Q29udGVudEJ5dGVzKCkgewogICAgICAgIHJldHVybiBtYXhDb250ZW50Qnl0ZXM7CiAgICB9CgogICAgcHVibGljIGludCBnZXRNYXhEZWNvbXByZXNzZWRCbG9ja0J5dGVzKCkgewogICAgICAgIHJldHVybiBtYXhEZWNvbXByZXNzZWRCbG9ja0J5dGVzOwogICAgfQoKICAgIHB1YmxpYyBpbnQgZ2V0TWF4QWRkaXRpb25hbFBheWxvYWRCeXRlcygpIHsKICAgICAgICByZXR1cm4gbWF4QWRkaXRpb25hbFBheWxvYWRCeXRlczsKICAgIH0KCiAgICBwdWJsaWMgaW50IGdldE1heENoYXB0ZXJDb3VudCgpIHsKICAgICAgICByZXR1cm4gbWF4Q2hhcHRlckNvdW50OwogICAgfQoKICAgIHB1YmxpYyBpbnQgZ2V0TWF4VGl0bGVCeXRlcygpIHsKICAgICAgICByZXR1cm4gbWF4VGl0bGVCeXRlczsKICAgIH0KfQo=
+package me.ag2s.umdlib.umd;
+
+/** Immutable allocation limits used while parsing an untrusted UMD file. */
+public final class UmdReaderLimits {
+
+    private static final int MIN_DEFAULT_CONTENT_BYTES = 4 * 1024 * 1024;
+    private static final int MAX_DEFAULT_CONTENT_BYTES = 128 * 1024 * 1024;
+    private static final int DEFAULT_BLOCK_BYTES = 1024 * 1024;
+    private static final int DEFAULT_ADDITIONAL_PAYLOAD_BYTES = 32 * 1024 * 1024;
+    private static final int DEFAULT_MAX_CHAPTERS = 100_000;
+    private static final int MAX_DEFAULT_TITLE_BYTES = 16 * 1024 * 1024;
+
+    private final int maxContentBytes;
+    private final int maxDecompressedBlockBytes;
+    private final int maxAdditionalPayloadBytes;
+    private final int maxChapterCount;
+    private final int maxTitleBytes;
+
+    public UmdReaderLimits(
+            int maxContentBytes,
+            int maxDecompressedBlockBytes,
+            int maxAdditionalPayloadBytes
+    ) {
+        this(
+                maxContentBytes,
+                maxDecompressedBlockBytes,
+                maxAdditionalPayloadBytes,
+                DEFAULT_MAX_CHAPTERS,
+                Math.min(MAX_DEFAULT_TITLE_BYTES, maxContentBytes)
+        );
+    }
+
+    public UmdReaderLimits(
+            int maxContentBytes,
+            int maxDecompressedBlockBytes,
+            int maxAdditionalPayloadBytes,
+            int maxChapterCount,
+            int maxTitleBytes
+    ) {
+        if (maxContentBytes <= 0) {
+            throw new IllegalArgumentException("maxContentBytes must be positive");
+        }
+        if (maxDecompressedBlockBytes <= 0) {
+            throw new IllegalArgumentException("maxDecompressedBlockBytes must be positive");
+        }
+        if (maxAdditionalPayloadBytes <= 0) {
+            throw new IllegalArgumentException("maxAdditionalPayloadBytes must be positive");
+        }
+        if (maxChapterCount <= 0) {
+            throw new IllegalArgumentException("maxChapterCount must be positive");
+        }
+        if (maxTitleBytes <= 0) {
+            throw new IllegalArgumentException("maxTitleBytes must be positive");
+        }
+        this.maxContentBytes = maxContentBytes;
+        this.maxDecompressedBlockBytes = maxDecompressedBlockBytes;
+        this.maxAdditionalPayloadBytes = maxAdditionalPayloadBytes;
+        this.maxChapterCount = maxChapterCount;
+        this.maxTitleBytes = maxTitleBytes;
+    }
+
+    public static UmdReaderLimits defaults() {
+        long heapBudget = Runtime.getRuntime().maxMemory() / 4L;
+        long contentBudget = Math.max(
+                MIN_DEFAULT_CONTENT_BYTES,
+                Math.min(MAX_DEFAULT_CONTENT_BYTES, heapBudget)
+        );
+        int chapterBudget = (int) Math.min(
+                DEFAULT_MAX_CHAPTERS,
+                Math.max(1_000L, contentBudget / 64L)
+        );
+        return new UmdReaderLimits(
+                (int) contentBudget,
+                DEFAULT_BLOCK_BYTES,
+                (int) Math.min(DEFAULT_ADDITIONAL_PAYLOAD_BYTES, contentBudget),
+                chapterBudget,
+                (int) Math.min(MAX_DEFAULT_TITLE_BYTES, Math.max(1L, contentBudget / 4L))
+        );
+    }
+
+    public int getMaxContentBytes() {
+        return maxContentBytes;
+    }
+
+    public int getMaxDecompressedBlockBytes() {
+        return maxDecompressedBlockBytes;
+    }
+
+    public int getMaxAdditionalPayloadBytes() {
+        return maxAdditionalPayloadBytes;
+    }
+
+    public int getMaxChapterCount() {
+        return maxChapterCount;
+    }
+
+    public int getMaxTitleBytes() {
+        return maxTitleBytes;
+    }
+}

@@ -1,1 +1,182 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5zZWVrYmFyCgppbXBvcnQgYW5kcm9pZC5hbm5vdGF0aW9uLlN1cHByZXNzTGludAppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWQudmlldy5HcmF2aXR5CmltcG9ydCBhbmRyb2lkLndpZGdldC5GcmFtZUxheW91dAoKaW1wb3J0IGFuZHJvaWR4LmNvcmUudmlldy5WaWV3Q29tcGF0CmltcG9ydCBrb3RsaW4ubWF0aC5tYXgKCmNsYXNzIFZlcnRpY2FsU2Vla0JhcldyYXBwZXIgQEp2bU92ZXJsb2FkcyBjb25zdHJ1Y3RvcigKICAgIGNvbnRleHQ6IENvbnRleHQsCiAgICBhdHRyczogQXR0cmlidXRlU2V0PyA9IG51bGwKKSA6IEZyYW1lTGF5b3V0KGNvbnRleHQsIGF0dHJzKSB7CgogICAgcHJpdmF0ZSB2YWwgY2hpbGRTZWVrQmFyOiBWZXJ0aWNhbFNlZWtCYXI/CiAgICAgICAgZ2V0KCkgewogICAgICAgICAgICB2YWwgY2hpbGQgPSBpZiAoY2hpbGRDb3VudCA+IDApIGdldENoaWxkQXQoMCkgZWxzZSBudWxsCiAgICAgICAgICAgIHJldHVybiBjaGlsZCBhcz8gVmVydGljYWxTZWVrQmFyCiAgICAgICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvblNpemVDaGFuZ2VkKHc6IEludCwgaDogSW50LCBvbGR3OiBJbnQsIG9sZGg6IEludCkgewogICAgICAgIGlmICh1c2VWaWV3Um90YXRpb24oKSkgewogICAgICAgICAgICBvblNpemVDaGFuZ2VkVXNlVmlld1JvdGF0aW9uKHcsIGgsIG9sZHcsIG9sZGgpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgb25TaXplQ2hhbmdlZFRyYWRpdGlvbmFsUm90YXRpb24odywgaCwgb2xkdywgb2xkaCkKICAgICAgICB9CiAgICB9CgogICAgQFN1cHByZXNzTGludCgiUnRsSGFyZGNvZGVkIikKICAgIHByaXZhdGUgZnVuIG9uU2l6ZUNoYW5nZWRUcmFkaXRpb25hbFJvdGF0aW9uKHc6IEludCwgaDogSW50LCBvbGR3OiBJbnQsIG9sZGg6IEludCkgewogICAgICAgIHZhbCBzZWVrQmFyID0gY2hpbGRTZWVrQmFyCgogICAgICAgIGlmIChzZWVrQmFyICE9IG51bGwpIHsKICAgICAgICAgICAgdmFsIGhQYWRkaW5nID0gcGFkZGluZ0xlZnQgKyBwYWRkaW5nUmlnaHQKICAgICAgICAgICAgdmFsIHZQYWRkaW5nID0gcGFkZGluZ1RvcCArIHBhZGRpbmdCb3R0b20KICAgICAgICAgICAgdmFsIGxwID0gc2Vla0Jhci5sYXlvdXRQYXJhbXMgYXMgTGF5b3V0UGFyYW1zCgogICAgICAgICAgICBscC53aWR0aCA9IExheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQKICAgICAgICAgICAgbHAuaGVpZ2h0ID0gbWF4KDAsIGggLSB2UGFkZGluZykKICAgICAgICAgICAgc2Vla0Jhci5sYXlvdXRQYXJhbXMgPSBscAoKICAgICAgICAgICAgc2Vla0Jhci5tZWFzdXJlKE1lYXN1cmVTcGVjLlVOU1BFQ0lGSUVELCBNZWFzdXJlU3BlYy5VTlNQRUNJRklFRCkKCiAgICAgICAgICAgIHZhbCBzZWVrQmFyTWVhc3VyZWRXaWR0aCA9IHNlZWtCYXIubWVhc3VyZWRXaWR0aAogICAgICAgICAgICBzZWVrQmFyLm1lYXN1cmUoCiAgICAgICAgICAgICAgICBNZWFzdXJlU3BlYy5tYWtlTWVhc3VyZVNwZWMoCiAgICAgICAgICAgICAgICAgICAgbWF4KDAsIHcgLSBoUGFkZGluZyksCiAgICAgICAgICAgICAgICAgICAgTWVhc3VyZVNwZWMuQVRfTU9TVAogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgIE1lYXN1cmVTcGVjLm1ha2VNZWFzdXJlU3BlYygKICAgICAgICAgICAgICAgICAgICBtYXgoMCwgaCAtIHZQYWRkaW5nKSwKICAgICAgICAgICAgICAgICAgICBNZWFzdXJlU3BlYy5FWEFDVExZCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKCiAgICAgICAgICAgIGxwLmdyYXZpdHkgPSBHcmF2aXR5LlRPUCBvciBHcmF2aXR5LkxFRlQKICAgICAgICAgICAgbHAubGVmdE1hcmdpbiA9IChtYXgoMCwgdyAtIGhQYWRkaW5nKSAtIHNlZWtCYXJNZWFzdXJlZFdpZHRoKSAvIDIKICAgICAgICAgICAgc2Vla0Jhci5sYXlvdXRQYXJhbXMgPSBscAogICAgICAgIH0KCiAgICAgICAgc3VwZXIub25TaXplQ2hhbmdlZCh3LCBoLCBvbGR3LCBvbGRoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIG9uU2l6ZUNoYW5nZWRVc2VWaWV3Um90YXRpb24odzogSW50LCBoOiBJbnQsIG9sZHc6IEludCwgb2xkaDogSW50KSB7CiAgICAgICAgdmFsIHNlZWtCYXIgPSBjaGlsZFNlZWtCYXIKCiAgICAgICAgaWYgKHNlZWtCYXIgIT0gbnVsbCkgewogICAgICAgICAgICB2YWwgaFBhZGRpbmcgPSBwYWRkaW5nTGVmdCArIHBhZGRpbmdSaWdodAogICAgICAgICAgICB2YWwgdlBhZGRpbmcgPSBwYWRkaW5nVG9wICsgcGFkZGluZ0JvdHRvbQogICAgICAgICAgICBzZWVrQmFyLm1lYXN1cmUoCiAgICAgICAgICAgICAgICBNZWFzdXJlU3BlYy5tYWtlTWVhc3VyZVNwZWMoCiAgICAgICAgICAgICAgICAgICAgbWF4KDAsIGggLSB2UGFkZGluZyksCiAgICAgICAgICAgICAgICAgICAgTWVhc3VyZVNwZWMuRVhBQ1RMWQogICAgICAgICAgICAgICAgKSwKICAgICAgICAgICAgICAgIE1lYXN1cmVTcGVjLm1ha2VNZWFzdXJlU3BlYygKICAgICAgICAgICAgICAgICAgICBtYXgoMCwgdyAtIGhQYWRkaW5nKSwKICAgICAgICAgICAgICAgICAgICBNZWFzdXJlU3BlYy5BVF9NT1NUCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICkKICAgICAgICB9CgogICAgICAgIGFwcGx5Vmlld1JvdGF0aW9uKHcsIGgpCiAgICAgICAgc3VwZXIub25TaXplQ2hhbmdlZCh3LCBoLCBvbGR3LCBvbGRoKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbk1lYXN1cmUod2lkdGhNZWFzdXJlU3BlYzogSW50LCBoZWlnaHRNZWFzdXJlU3BlYzogSW50KSB7CiAgICAgICAgdmFsIHNlZWtCYXIgPSBjaGlsZFNlZWtCYXIKICAgICAgICB2YWwgd2lkdGhNb2RlID0gTWVhc3VyZVNwZWMuZ2V0TW9kZSh3aWR0aE1lYXN1cmVTcGVjKQogICAgICAgIHZhbCBoZWlnaHRNb2RlID0gTWVhc3VyZVNwZWMuZ2V0TW9kZShoZWlnaHRNZWFzdXJlU3BlYykKICAgICAgICB2YWwgd2lkdGhTaXplID0gTWVhc3VyZVNwZWMuZ2V0U2l6ZSh3aWR0aE1lYXN1cmVTcGVjKQogICAgICAgIHZhbCBoZWlnaHRTaXplID0gTWVhc3VyZVNwZWMuZ2V0U2l6ZShoZWlnaHRNZWFzdXJlU3BlYykKCiAgICAgICAgaWYgKHNlZWtCYXIgIT0gbnVsbCAmJiB3aWR0aE1vZGUgIT0gTWVhc3VyZVNwZWMuRVhBQ1RMWSkgewogICAgICAgICAgICB2YWwgc2Vla0JhcldpZHRoOiBJbnQKICAgICAgICAgICAgdmFsIHNlZWtCYXJIZWlnaHQ6IEludAogICAgICAgICAgICB2YWwgaFBhZGRpbmcgPSBwYWRkaW5nTGVmdCArIHBhZGRpbmdSaWdodAogICAgICAgICAgICB2YWwgdlBhZGRpbmcgPSBwYWRkaW5nVG9wICsgcGFkZGluZ0JvdHRvbQogICAgICAgICAgICB2YWwgaW5uZXJDb250ZW50V2lkdGhNZWFzdXJlU3BlYyA9CiAgICAgICAgICAgICAgICBNZWFzdXJlU3BlYy5tYWtlTWVhc3VyZVNwZWMobWF4KDAsIHdpZHRoU2l6ZSAtIGhQYWRkaW5nKSwgd2lkdGhNb2RlKQogICAgICAgICAgICB2YWwgaW5uZXJDb250ZW50SGVpZ2h0TWVhc3VyZVNwZWMgPQogICAgICAgICAgICAgICAgTWVhc3VyZVNwZWMubWFrZU1lYXN1cmVTcGVjKG1heCgwLCBoZWlnaHRTaXplIC0gdlBhZGRpbmcpLCBoZWlnaHRNb2RlKQoKICAgICAgICAgICAgaWYgKHVzZVZpZXdSb3RhdGlvbigpKSB7CiAgICAgICAgICAgICAgICBzZWVrQmFyLm1lYXN1cmUoaW5uZXJDb250ZW50SGVpZ2h0TWVhc3VyZVNwZWMsIGlubmVyQ29udGVudFdpZHRoTWVhc3VyZVNwZWMpCiAgICAgICAgICAgICAgICBzZWVrQmFyV2lkdGggPSBzZWVrQmFyLm1lYXN1cmVkSGVpZ2h0CiAgICAgICAgICAgICAgICBzZWVrQmFySGVpZ2h0ID0gc2Vla0Jhci5tZWFzdXJlZFdpZHRoCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICBzZWVrQmFyLm1lYXN1cmUoaW5uZXJDb250ZW50V2lkdGhNZWFzdXJlU3BlYywgaW5uZXJDb250ZW50SGVpZ2h0TWVhc3VyZVNwZWMpCiAgICAgICAgICAgICAgICBzZWVrQmFyV2lkdGggPSBzZWVrQmFyLm1lYXN1cmVkV2lkdGgKICAgICAgICAgICAgICAgIHNlZWtCYXJIZWlnaHQgPSBzZWVrQmFyLm1lYXN1cmVkSGVpZ2h0CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIHZhbCBtZWFzdXJlZFdpZHRoID0KICAgICAgICAgICAgICAgIHJlc29sdmVTaXplQW5kU3RhdGUoc2Vla0JhcldpZHRoICsgaFBhZGRpbmcsIHdpZHRoTWVhc3VyZVNwZWMsIDApCiAgICAgICAgICAgIHZhbCBtZWFzdXJlZEhlaWdodCA9CiAgICAgICAgICAgICAgICByZXNvbHZlU2l6ZUFuZFN0YXRlKHNlZWtCYXJIZWlnaHQgKyB2UGFkZGluZywgaGVpZ2h0TWVhc3VyZVNwZWMsIDApCgogICAgICAgICAgICBzZXRNZWFzdXJlZERpbWVuc2lvbihtZWFzdXJlZFdpZHRoLCBtZWFzdXJlZEhlaWdodCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzdXBlci5vbk1lYXN1cmUod2lkdGhNZWFzdXJlU3BlYywgaGVpZ2h0TWVhc3VyZVNwZWMpCiAgICAgICAgfQogICAgfQoKICAgIC8qcGFja2FnZSovCiAgICBpbnRlcm5hbCBmdW4gYXBwbHlWaWV3Um90YXRpb24oKSB7CiAgICAgICAgYXBwbHlWaWV3Um90YXRpb24od2lkdGgsIGhlaWdodCkKICAgIH0KCiAgICBAU3VwcHJlc3MoIkRFUFJFQ0FUSU9OIikKICAgIHByaXZhdGUgZnVuIGFwcGx5Vmlld1JvdGF0aW9uKHc6IEludCwgaDogSW50KSB7CiAgICAgICAgdmFsIHNlZWtCYXIgPSBjaGlsZFNlZWtCYXIKCiAgICAgICAgaWYgKHNlZWtCYXIgIT0gbnVsbCkgewogICAgICAgICAgICB2YWwgaXNMVFIgPSBWaWV3Q29tcGF0LmdldExheW91dERpcmVjdGlvbih0aGlzKSA9PSBWaWV3Q29tcGF0LkxBWU9VVF9ESVJFQ1RJT05fTFRSCiAgICAgICAgICAgIHZhbCByb3RhdGlvbkFuZ2xlID0gc2Vla0Jhci5yb3RhdGlvbkFuZ2xlCiAgICAgICAgICAgIHZhbCBzZWVrQmFyTWVhc3VyZWRXaWR0aCA9IHNlZWtCYXIubWVhc3VyZWRXaWR0aAogICAgICAgICAgICB2YWwgc2Vla0Jhck1lYXN1cmVkSGVpZ2h0ID0gc2Vla0Jhci5tZWFzdXJlZEhlaWdodAogICAgICAgICAgICB2YWwgaFBhZGRpbmcgPSBwYWRkaW5nTGVmdCArIHBhZGRpbmdSaWdodAogICAgICAgICAgICB2YWwgdlBhZGRpbmcgPSBwYWRkaW5nVG9wICsgcGFkZGluZ0JvdHRvbQogICAgICAgICAgICB2YWwgaE9mZnNldCA9IChtYXgoMCwgdyAtIGhQYWRkaW5nKSAtIHNlZWtCYXJNZWFzdXJlZEhlaWdodCkgKiAwLjVmCiAgICAgICAgICAgIHZhbCBscCA9IHNlZWtCYXIubGF5b3V0UGFyYW1zCgogICAgICAgICAgICBscC53aWR0aCA9IG1heCgwLCBoIC0gdlBhZGRpbmcpCiAgICAgICAgICAgIGxwLmhlaWdodCA9IExheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQKCiAgICAgICAgICAgIHNlZWtCYXIubGF5b3V0UGFyYW1zID0gbHAKCiAgICAgICAgICAgIHNlZWtCYXIucGl2b3RYID0gKGlmIChpc0xUUikgMCBlbHNlIG1heCgwLCBoIC0gdlBhZGRpbmcpKS50b0Zsb2F0KCkKICAgICAgICAgICAgc2Vla0Jhci5waXZvdFkgPSAwZgoKICAgICAgICAgICAgd2hlbiAocm90YXRpb25BbmdsZSkgewogICAgICAgICAgICAgICAgVmVydGljYWxTZWVrQmFyLlJPVEFUSU9OX0FOR0xFX0NXXzkwIC0+IHsKICAgICAgICAgICAgICAgICAgICBzZWVrQmFyLnJvdGF0aW9uID0gOTBmCiAgICAgICAgICAgICAgICAgICAgaWYgKGlzTFRSKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNlZWtCYXIudHJhbnNsYXRpb25YID0gc2Vla0Jhck1lYXN1cmVkSGVpZ2h0ICsgaE9mZnNldAogICAgICAgICAgICAgICAgICAgICAgICBzZWVrQmFyLnRyYW5zbGF0aW9uWSA9IDBmCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgc2Vla0Jhci50cmFuc2xhdGlvblggPSAtaE9mZnNldAogICAgICAgICAgICAgICAgICAgICAgICBzZWVrQmFyLnRyYW5zbGF0aW9uWSA9IHNlZWtCYXJNZWFzdXJlZFdpZHRoLnRvRmxvYXQoKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIFZlcnRpY2FsU2Vla0Jhci5ST1RBVElPTl9BTkdMRV9DV18yNzAgLT4gewogICAgICAgICAgICAgICAgICAgIHNlZWtCYXIucm90YXRpb24gPSAyNzBmCiAgICAgICAgICAgICAgICAgICAgaWYgKGlzTFRSKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNlZWtCYXIudHJhbnNsYXRpb25YID0gaE9mZnNldAogICAgICAgICAgICAgICAgICAgICAgICBzZWVrQmFyLnRyYW5zbGF0aW9uWSA9IHNlZWtCYXJNZWFzdXJlZFdpZHRoLnRvRmxvYXQoKQogICAgICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHNlZWtCYXIudHJhbnNsYXRpb25YID0gLShzZWVrQmFyTWVhc3VyZWRIZWlnaHQgKyBoT2Zmc2V0KQogICAgICAgICAgICAgICAgICAgICAgICBzZWVrQmFyLnRyYW5zbGF0aW9uWSA9IDBmCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIHVzZVZpZXdSb3RhdGlvbigpOiBCb29sZWFuIHsKICAgICAgICB2YWwgc2Vla0JhciA9IGNoaWxkU2Vla0JhcgogICAgICAgIHJldHVybiBzZWVrQmFyPy51c2VWaWV3Um90YXRpb24oKSA/OiBmYWxzZQogICAgfQp9Cg==
+package io.legado.app.ui.widget.seekbar
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.util.AttributeSet
+import android.view.Gravity
+import android.widget.FrameLayout
+
+import androidx.core.view.ViewCompat
+import kotlin.math.max
+
+class VerticalSeekBarWrapper @JvmOverloads constructor(
+    context: Context,
+    attrs: AttributeSet? = null
+) : FrameLayout(context, attrs) {
+
+    private val childSeekBar: VerticalSeekBar?
+        get() {
+            val child = if (childCount > 0) getChildAt(0) else null
+            return child as? VerticalSeekBar
+        }
+
+    override fun onSizeChanged(w: Int, h: Int, oldw: Int, oldh: Int) {
+        if (useViewRotation()) {
+            onSizeChangedUseViewRotation(w, h, oldw, oldh)
+        } else {
+            onSizeChangedTraditionalRotation(w, h, oldw, oldh)
+        }
+    }
+
+    @SuppressLint("RtlHardcoded")
+    private fun onSizeChangedTraditionalRotation(w: Int, h: Int, oldw: Int, oldh: Int) {
+        val seekBar = childSeekBar
+
+        if (seekBar != null) {
+            val hPadding = paddingLeft + paddingRight
+            val vPadding = paddingTop + paddingBottom
+            val lp = seekBar.layoutParams as LayoutParams
+
+            lp.width = LayoutParams.WRAP_CONTENT
+            lp.height = max(0, h - vPadding)
+            seekBar.layoutParams = lp
+
+            seekBar.measure(MeasureSpec.UNSPECIFIED, MeasureSpec.UNSPECIFIED)
+
+            val seekBarMeasuredWidth = seekBar.measuredWidth
+            seekBar.measure(
+                MeasureSpec.makeMeasureSpec(
+                    max(0, w - hPadding),
+                    MeasureSpec.AT_MOST
+                ),
+                MeasureSpec.makeMeasureSpec(
+                    max(0, h - vPadding),
+                    MeasureSpec.EXACTLY
+                )
+            )
+
+            lp.gravity = Gravity.TOP or Gravity.LEFT
+            lp.leftMargin = (max(0, w - hPadding) - seekBarMeasuredWidth) / 2
+            seekBar.layoutParams = lp
+        }
+
+        super.onSizeChanged(w, h, oldw, oldh)
+    }
+
+    private fun onSizeChangedUseViewRotation(w: Int, h: Int, oldw: Int, oldh: Int) {
+        val seekBar = childSeekBar
+
+        if (seekBar != null) {
+            val hPadding = paddingLeft + paddingRight
+            val vPadding = paddingTop + paddingBottom
+            seekBar.measure(
+                MeasureSpec.makeMeasureSpec(
+                    max(0, h - vPadding),
+                    MeasureSpec.EXACTLY
+                ),
+                MeasureSpec.makeMeasureSpec(
+                    max(0, w - hPadding),
+                    MeasureSpec.AT_MOST
+                )
+            )
+        }
+
+        applyViewRotation(w, h)
+        super.onSizeChanged(w, h, oldw, oldh)
+    }
+
+    override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+        val seekBar = childSeekBar
+        val widthMode = MeasureSpec.getMode(widthMeasureSpec)
+        val heightMode = MeasureSpec.getMode(heightMeasureSpec)
+        val widthSize = MeasureSpec.getSize(widthMeasureSpec)
+        val heightSize = MeasureSpec.getSize(heightMeasureSpec)
+
+        if (seekBar != null && widthMode != MeasureSpec.EXACTLY) {
+            val seekBarWidth: Int
+            val seekBarHeight: Int
+            val hPadding = paddingLeft + paddingRight
+            val vPadding = paddingTop + paddingBottom
+            val innerContentWidthMeasureSpec =
+                MeasureSpec.makeMeasureSpec(max(0, widthSize - hPadding), widthMode)
+            val innerContentHeightMeasureSpec =
+                MeasureSpec.makeMeasureSpec(max(0, heightSize - vPadding), heightMode)
+
+            if (useViewRotation()) {
+                seekBar.measure(innerContentHeightMeasureSpec, innerContentWidthMeasureSpec)
+                seekBarWidth = seekBar.measuredHeight
+                seekBarHeight = seekBar.measuredWidth
+            } else {
+                seekBar.measure(innerContentWidthMeasureSpec, innerContentHeightMeasureSpec)
+                seekBarWidth = seekBar.measuredWidth
+                seekBarHeight = seekBar.measuredHeight
+            }
+
+            val measuredWidth =
+                resolveSizeAndState(seekBarWidth + hPadding, widthMeasureSpec, 0)
+            val measuredHeight =
+                resolveSizeAndState(seekBarHeight + vPadding, heightMeasureSpec, 0)
+
+            setMeasuredDimension(measuredWidth, measuredHeight)
+        } else {
+            super.onMeasure(widthMeasureSpec, heightMeasureSpec)
+        }
+    }
+
+    /*package*/
+    internal fun applyViewRotation() {
+        applyViewRotation(width, height)
+    }
+
+    @Suppress("DEPRECATION")
+    private fun applyViewRotation(w: Int, h: Int) {
+        val seekBar = childSeekBar
+
+        if (seekBar != null) {
+            val isLTR = ViewCompat.getLayoutDirection(this) == ViewCompat.LAYOUT_DIRECTION_LTR
+            val rotationAngle = seekBar.rotationAngle
+            val seekBarMeasuredWidth = seekBar.measuredWidth
+            val seekBarMeasuredHeight = seekBar.measuredHeight
+            val hPadding = paddingLeft + paddingRight
+            val vPadding = paddingTop + paddingBottom
+            val hOffset = (max(0, w - hPadding) - seekBarMeasuredHeight) * 0.5f
+            val lp = seekBar.layoutParams
+
+            lp.width = max(0, h - vPadding)
+            lp.height = LayoutParams.WRAP_CONTENT
+
+            seekBar.layoutParams = lp
+
+            seekBar.pivotX = (if (isLTR) 0 else max(0, h - vPadding)).toFloat()
+            seekBar.pivotY = 0f
+
+            when (rotationAngle) {
+                VerticalSeekBar.ROTATION_ANGLE_CW_90 -> {
+                    seekBar.rotation = 90f
+                    if (isLTR) {
+                        seekBar.translationX = seekBarMeasuredHeight + hOffset
+                        seekBar.translationY = 0f
+                    } else {
+                        seekBar.translationX = -hOffset
+                        seekBar.translationY = seekBarMeasuredWidth.toFloat()
+                    }
+                }
+                VerticalSeekBar.ROTATION_ANGLE_CW_270 -> {
+                    seekBar.rotation = 270f
+                    if (isLTR) {
+                        seekBar.translationX = hOffset
+                        seekBar.translationY = seekBarMeasuredWidth.toFloat()
+                    } else {
+                        seekBar.translationX = -(seekBarMeasuredHeight + hOffset)
+                        seekBar.translationY = 0f
+                    }
+                }
+            }
+        }
+    }
+
+    private fun useViewRotation(): Boolean {
+        val seekBar = childSeekBar
+        return seekBar?.useViewRotation() ?: false
+    }
+}

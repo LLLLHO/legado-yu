@@ -1,1 +1,30 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuUnVsZVN1YgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmZsb3cuRmxvdwoKQERhbwppbnRlcmZhY2UgUnVsZVN1YkRhbyB7CgogICAgQGdldDpRdWVyeSgic2VsZWN0ICogZnJvbSBydWxlU3VicyBvcmRlciBieSBjdXN0b21PcmRlciIpCiAgICB2YWwgYWxsOiBMaXN0PFJ1bGVTdWI+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIHJ1bGVTdWJzIG9yZGVyIGJ5IGN1c3RvbU9yZGVyIikKICAgIGZ1biBmbG93QWxsKCk6IEZsb3c8TGlzdDxSdWxlU3ViPj4KCiAgICBAZ2V0OlF1ZXJ5KCJzZWxlY3QgY3VzdG9tT3JkZXIgZnJvbSBydWxlU3VicyBvcmRlciBieSBjdXN0b21PcmRlciBsaW1pdCAwLDEiKQogICAgdmFsIG1heE9yZGVyOiBJbnQKCiAgICBAUXVlcnkoInNlbGVjdCAqIGZyb20gcnVsZVN1YnMgd2hlcmUgdXJsID0gOnVybCIpCiAgICBmdW4gZmluZEJ5VXJsKHVybDogU3RyaW5nKTogUnVsZVN1Yj8KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biBpbnNlcnQodmFyYXJnIHJ1bGVTdWI6IFJ1bGVTdWIpCgogICAgQERlbGV0ZQogICAgZnVuIGRlbGV0ZSh2YXJhcmcgcnVsZVN1YjogUnVsZVN1YikKCiAgICBAVXBkYXRlCiAgICBmdW4gdXBkYXRlKHZhcmFyZyBydWxlU3ViOiBSdWxlU3ViKQp9
+package io.legado.app.data.dao
+
+import androidx.room.*
+import io.legado.app.data.entities.RuleSub
+import kotlinx.coroutines.flow.Flow
+
+@Dao
+interface RuleSubDao {
+
+    @get:Query("select * from ruleSubs order by customOrder")
+    val all: List<RuleSub>
+
+    @Query("select * from ruleSubs order by customOrder")
+    fun flowAll(): Flow<List<RuleSub>>
+
+    @get:Query("select customOrder from ruleSubs order by customOrder limit 0,1")
+    val maxOrder: Int
+
+    @Query("select * from ruleSubs where url = :url")
+    fun findByUrl(url: String): RuleSub?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg ruleSub: RuleSub)
+
+    @Delete
+    fun delete(vararg ruleSub: RuleSub)
+
+    @Update
+    fun update(vararg ruleSub: RuleSub)
+}

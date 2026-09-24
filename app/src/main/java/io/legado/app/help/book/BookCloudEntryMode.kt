@@ -1,1 +1,36 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vawoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZlN0cmluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5yZW1vdmVQcmVmCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnB1dFByZWZTdHJpbmcKaW1wb3J0IHNwbGl0dGllcy5pbml0LmFwcEN0eAoKZW51bSBjbGFzcyBCb29rQ2xvdWRFbnRyeU1vZGUgewogICAgQ0FDSEVfUEFDS0FHRSwKICAgIExJQlJBUllfQ0hBUFRFUgp9CgpvYmplY3QgQm9va0Nsb3VkRW50cnlNb2RlU3RvcmUgewoKICAgIHByaXZhdGUgY29uc3QgdmFsIFBSRUZJWCA9ICJib29rQ2xvdWRFbnRyeU1vZGVfIgoKICAgIGZ1biBnZXQoYm9va1VybDogU3RyaW5nKTogQm9va0Nsb3VkRW50cnlNb2RlIHsKICAgICAgICByZXR1cm4gd2hlbiAoYXBwQ3R4LmdldFByZWZTdHJpbmcocHJlZktleShib29rVXJsKSkpIHsKICAgICAgICAgICAgQm9va0Nsb3VkRW50cnlNb2RlLkxJQlJBUllfQ0hBUFRFUi5uYW1lIC0+IEJvb2tDbG91ZEVudHJ5TW9kZS5MSUJSQVJZX0NIQVBURVIKICAgICAgICAgICAgZWxzZSAtPiBCb29rQ2xvdWRFbnRyeU1vZGUuQ0FDSEVfUEFDS0FHRQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2V0KGJvb2tVcmw6IFN0cmluZywgbW9kZTogQm9va0Nsb3VkRW50cnlNb2RlKSB7CiAgICAgICAgYXBwQ3R4LnB1dFByZWZTdHJpbmcocHJlZktleShib29rVXJsKSwgbW9kZS5uYW1lKQogICAgfQoKICAgIGZ1biBjbGVhcihib29rVXJsOiBTdHJpbmcpIHsKICAgICAgICBhcHBDdHgucmVtb3ZlUHJlZihwcmVmS2V5KGJvb2tVcmwpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHByZWZLZXkoYm9va1VybDogU3RyaW5nKTogU3RyaW5nIHsKICAgICAgICB2YWwga2V5ID0gYm9va1VybC50cmltKCkuaWZCbGFuayB7ICJkZWZhdWx0IiB9CiAgICAgICAgcmV0dXJuIFBSRUZJWCArIGtleS5oYXNoQ29kZSgpLnRvU3RyaW5nKDE2KQogICAgfQp9Cg==
+package io.legado.app.help.book
+
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.removePref
+import io.legado.app.utils.putPrefString
+import splitties.init.appCtx
+
+enum class BookCloudEntryMode {
+    CACHE_PACKAGE,
+    LIBRARY_CHAPTER
+}
+
+object BookCloudEntryModeStore {
+
+    private const val PREFIX = "bookCloudEntryMode_"
+
+    fun get(bookUrl: String): BookCloudEntryMode {
+        return when (appCtx.getPrefString(prefKey(bookUrl))) {
+            BookCloudEntryMode.LIBRARY_CHAPTER.name -> BookCloudEntryMode.LIBRARY_CHAPTER
+            else -> BookCloudEntryMode.CACHE_PACKAGE
+        }
+    }
+
+    fun set(bookUrl: String, mode: BookCloudEntryMode) {
+        appCtx.putPrefString(prefKey(bookUrl), mode.name)
+    }
+
+    fun clear(bookUrl: String) {
+        appCtx.removePref(prefKey(bookUrl))
+    }
+
+    private fun prefKey(bookUrl: String): String {
+        val key = bookUrl.trim().ifBlank { "default" }
+        return PREFIX + key.hashCode().toString(16)
+    }
+}

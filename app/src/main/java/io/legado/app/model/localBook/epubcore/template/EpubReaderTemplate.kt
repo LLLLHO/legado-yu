@@ -1,1 +1,118 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS50ZW1wbGF0ZQoKaW1wb3J0IGNvbS5nb29nbGUuZ3Nvbi5Hc29uQnVpbGRlcgppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25FbGVtZW50CmltcG9ydCBjb20uZ29vZ2xlLmdzb24uSnNvbk9iamVjdAppbXBvcnQgY29tLmdvb2dsZS5nc29uLlN0cmljdG5lc3MKaW1wb3J0IGphdmEuc2VjdXJpdHkuTWVzc2FnZURpZ2VzdAoKLyoqIEEgcG9ydGFibGUgdGVtcGxhdGUuIEF1dGhvciBIVE1MLCBDU1MgYW5kIEphdmFTY3JpcHQgYXJlIG5ldmVyIG5vcm1hbGl6ZWQgb3IgZmlsdGVyZWQuICovCmRhdGEgY2xhc3MgRXB1YlJlYWRlclRlbXBsYXRlKAogICAgdmFsIHNjaGVtYVZlcnNpb246IEludCA9IFNDSEVNQV9WRVJTSU9OLAogICAgdmFsIGlkOiBTdHJpbmcsCiAgICB2YWwgbmFtZTogU3RyaW5nLAogICAgdmFsIGRlc2NyaXB0aW9uOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBmaXJzdFBhZ2VIdG1sOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBvdGhlclBhZ2VIdG1sOiBTdHJpbmcgPSAiIiwKICAgIHZhbCBjc3M6IFN0cmluZyA9ICIiLAogICAgdmFsIGphdmFzY3JpcHQ6IFN0cmluZyA9ICIiLAogICAgdmFsIHR5cGU6IFN0cmluZyA9IFRZUEVfUEFHRUQsCiAgICB2YWwgc2Nyb2xsSHRtbDogU3RyaW5nID0gIiIKKSB7CiAgICB2YWwgaXNTY3JvbGxpbmc6IEJvb2xlYW4gZ2V0KCkgPSB0eXBlID09IFRZUEVfU0NST0xMCiAgICB2YWwgaHRtbERvY3VtZW50czogTGlzdDxTdHJpbmc+IGdldCgpID0gaWYgKGlzU2Nyb2xsaW5nKSBsaXN0T2Yoc2Nyb2xsSHRtbCkgZWxzZSBsaXN0T2YoZmlyc3RQYWdlSHRtbCwgb3RoZXJQYWdlSHRtbCkKICAgIC8vIEluYWN0aXZlIHNvdXJjZSBpcyByZXRhaW5lZCB3aGVuIGNoYW5naW5nIHR5cGU7IGl0cyBhc3NldHMgbXVzdCBzdXJ2aXZlIGJhY2t1cC9kZWxldGlvbiBjaGVja3MgdG9vLgogICAgZnVuIHJlc291cmNlU291cmNlKCk6IFN0cmluZyA9IGxpc3RPZihmaXJzdFBhZ2VIdG1sLCBvdGhlclBhZ2VIdG1sLCBzY3JvbGxIdG1sLCBjc3MsIGphdmFzY3JpcHQpLmpvaW5Ub1N0cmluZygiXG4iKQogICAgLyoqIEluY2x1ZGVzIGV2ZXJ5IGZpZWxkIHdpdGggbGVuZ3RoIGZyYW1pbmcsIGluZGVwZW5kZW50IG9mIEpTT04gZm9ybWF0dGluZyBhbmQgZmllbGQgb3JkZXIuICovCiAgICBmdW4gY29udGVudEhhc2goKTogU3RyaW5nIHsKICAgICAgICB2YWwgZGlnZXN0ID0gTWVzc2FnZURpZ2VzdC5nZXRJbnN0YW5jZSgiU0hBLTI1NiIpCiAgICAgICAgbGlzdE9mKHNjaGVtYVZlcnNpb24udG9TdHJpbmcoKSwgaWQsIG5hbWUsIGRlc2NyaXB0aW9uLCBmaXJzdFBhZ2VIdG1sLCBvdGhlclBhZ2VIdG1sLCBjc3MsIGphdmFzY3JpcHQsIHR5cGUsIHNjcm9sbEh0bWwpCiAgICAgICAgICAgIC5mb3JFYWNoIHsgdmFsdWUgLT4KICAgICAgICAgICAgICAgIHZhbCBieXRlcyA9IHZhbHVlLnRvQnl0ZUFycmF5KENoYXJzZXRzLlVURl84KQogICAgICAgICAgICAgICAgZGlnZXN0LnVwZGF0ZSgoYnl0ZXMuc2l6ZS50b1N0cmluZygpICsgIjoiKS50b0J5dGVBcnJheShDaGFyc2V0cy5VVEZfOCkpCiAgICAgICAgICAgICAgICBkaWdlc3QudXBkYXRlKGJ5dGVzKQogICAgICAgICAgICB9CiAgICAgICAgcmV0dXJuIGRpZ2VzdC5kaWdlc3QoKS5qb2luVG9TdHJpbmcoIiIpIHsgKGl0LnRvSW50KCkgYW5kIDB4ZmYpLnRvU3RyaW5nKDE2KS5wYWRTdGFydCgyLCAnMCcpIH0KICAgIH0KCiAgICAvKiogU3RydWN0dXJhbCB2YWxpZGF0aW9uIG9ubHkuIEJyb3dzZXIgc3ludGF4L2xheW91dCBlcnJvcnMgYmVsb25nIHRvIHRoZSByZWFsIHJlbmRlcmVyLiAqLwogICAgZnVuIHZhbGlkYXRlKCk6IExpc3Q8U3RyaW5nPiA9IGJ1aWxkTGlzdCB7CiAgICAgICAgaWYgKHNjaGVtYVZlcnNpb24gIWluIFNDSEVNQV9WRVJTSU9OLi5TQ1JPTExfU0NIRU1BX1ZFUlNJT04pIGFkZCgi5LiN5pSv5oyB55qE5qih5p2/54mI5pys77yaIiArIHNjaGVtYVZlcnNpb24pCiAgICAgICAgaWYgKHR5cGUgIT0gVFlQRV9QQUdFRCAmJiB0eXBlICE9IFRZUEVfU0NST0xMKSBhZGQoIuS4jeaUr+aMgeeahOaooeadv+exu+Wei++8miIgKyB0eXBlKQogICAgICAgIGlmIChpc1Njcm9sbGluZyAmJiBzY2hlbWFWZXJzaW9uIDwgU0NST0xMX1NDSEVNQV9WRVJTSU9OKSBhZGQoIua7muWKqOaooeadv+mcgOimgeagvOW8j+eJiOacrCAyIikKICAgICAgICBpZiAoaWQuaXNCbGFuaygpKSBhZGQoIuaooeadvyBpZCDkuI3og73kuLrnqboiKQogICAgICAgIGlmIChuYW1lLmlzQmxhbmsoKSkgYWRkKCLmqKHmnb/lkI3np7DkuI3og73kuLrnqboiKQogICAgICAgIGlmIChpc1Njcm9sbGluZykgewogICAgICAgICAgICBpZiAoc2Nyb2xsSHRtbC5pc0JsYW5rKCkpIGFkZCgi5rua5YqoIEhUTUwg5LiN6IO95Li656m6IikKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBpZiAoZmlyc3RQYWdlSHRtbC5pc0JsYW5rKCkpIGFkZCgi6aaW6aG1IEhUTUwg5LiN6IO95Li656m6IikKICAgICAgICAgICAgaWYgKG90aGVyUGFnZUh0bWwuaXNCbGFuaygpKSBhZGQoIue7remhtSBIVE1MIOS4jeiDveS4uuepuiIpCiAgICAgICAgfQogICAgfQoKICAgIGludGVybmFsIGZ1biB0b0pzb25PYmplY3QoKTogSnNvbk9iamVjdCA9IGpzb24udG9Kc29uVHJlZSh0aGlzKS5hc0pzb25PYmplY3QKICAgIGZ1biB0b0pzb24oKTogU3RyaW5nID0ganNvbi50b0pzb24odG9Kc29uT2JqZWN0KCkpCgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFNDSEVNQV9WRVJTSU9OID0gMQogICAgICAgIGNvbnN0IHZhbCBTQ1JPTExfU0NIRU1BX1ZFUlNJT04gPSAyCiAgICAgICAgY29uc3QgdmFsIFRZUEVfUEFHRUQgPSAicGFnZWQiCiAgICAgICAgY29uc3QgdmFsIFRZUEVfU0NST0xMID0gInNjcm9sbCIKCiAgICAgICAgaW50ZXJuYWwgdmFsIGpzb24gPSBHc29uQnVpbGRlcigpCiAgICAgICAgICAgIC5kaXNhYmxlSHRtbEVzY2FwaW5nKCkKICAgICAgICAgICAgLnNldFByZXR0eVByaW50aW5nKCkKICAgICAgICAgICAgLnNldFN0cmljdG5lc3MoU3RyaWN0bmVzcy5TVFJJQ1QpCiAgICAgICAgICAgIC5jcmVhdGUoKQoKICAgICAgICBmdW4gZnJvbUpzb24oc291cmNlOiBTdHJpbmcpOiBFcHViUmVhZGVyVGVtcGxhdGUgPSBmcm9tSnNvbk9iamVjdChwYXJzZU9iamVjdChzb3VyY2UpKQoKICAgICAgICBpbnRlcm5hbCBmdW4gcGFyc2VPYmplY3Qoc291cmNlOiBTdHJpbmcpOiBKc29uT2JqZWN0IHsKICAgICAgICAgICAgdmFsIGVsZW1lbnQgPSB0cnkgewogICAgICAgICAgICAgICAganNvbi5mcm9tSnNvbihzb3VyY2UsIEpzb25FbGVtZW50OjpjbGFzcy5qYXZhKQogICAgICAgICAgICB9IGNhdGNoIChlcnJvcjogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oIuaooeadvyBKU09OIOagvOW8j+mUmeivr++8miIgKyBlcnJvci5sb2NhbGl6ZWRNZXNzYWdlLCBlcnJvcikKICAgICAgICAgICAgfQogICAgICAgICAgICByZXF1aXJlKGVsZW1lbnQgIT0gbnVsbCAmJiBlbGVtZW50LmlzSnNvbk9iamVjdCkgeyAi5qih5p2/IEpTT04g5b+F6aG75piv5LiA5Liq5a+56LGhIiB9CiAgICAgICAgICAgIHJldHVybiBlbGVtZW50LmFzSnNvbk9iamVjdAogICAgICAgIH0KCiAgICAgICAgaW50ZXJuYWwgZnVuIHJlYWRWZXJzaW9uKHZhbHVlOiBKc29uT2JqZWN0KTogSW50IHsKICAgICAgICAgICAgdmFsIHZlcnNpb24gPSB2YWx1ZS5nZXQoInNjaGVtYVZlcnNpb24iKQogICAgICAgICAgICByZXF1aXJlKHZlcnNpb24gIT0gbnVsbCAmJiB2ZXJzaW9uLmlzSnNvblByaW1pdGl2ZSAmJiB2ZXJzaW9uLmFzSnNvblByaW1pdGl2ZS5pc051bWJlcikgewogICAgICAgICAgICAgICAgInNjaGVtYVZlcnNpb24g5b+F6aG75piv5pW05pWwIgogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICAgICAgdmVyc2lvbi5hc0JpZ0RlY2ltYWwuaW50VmFsdWVFeGFjdCgpCiAgICAgICAgICAgIH0gY2F0Y2ggKGVycm9yOiBBcml0aG1ldGljRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBJbGxlZ2FsQXJndW1lbnRFeGNlcHRpb24oInNjaGVtYVZlcnNpb24g5b+F6aG75piv5pW05pWwIiwgZXJyb3IpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIGludGVybmFsIGZ1biBmcm9tSnNvbk9iamVjdCh2YWx1ZTogSnNvbk9iamVjdCk6IEVwdWJSZWFkZXJUZW1wbGF0ZSB7CiAgICAgICAgICAgIGZ1biBzdHJpbmcobmFtZTogU3RyaW5nLCBkZWZhdWx0OiBTdHJpbmc/ID0gbnVsbCk6IFN0cmluZyB7CiAgICAgICAgICAgICAgICB2YWwgZmllbGQgPSB2YWx1ZS5nZXQobmFtZSkKICAgICAgICAgICAgICAgIGlmIChmaWVsZCA9PSBudWxsICYmIGRlZmF1bHQgIT0gbnVsbCkgcmV0dXJuIGRlZmF1bHQKICAgICAgICAgICAgICAgIHJlcXVpcmUoZmllbGQgIT0gbnVsbCAmJiBmaWVsZC5pc0pzb25QcmltaXRpdmUgJiYgZmllbGQuYXNKc29uUHJpbWl0aXZlLmlzU3RyaW5nKSB7CiAgICAgICAgICAgICAgICAgICAgbmFtZSArICIg5b+F6aG75piv5a2X56ym5LiyIgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmV0dXJuIGZpZWxkLmFzU3RyaW5nCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIEVwdWJSZWFkZXJUZW1wbGF0ZSgKICAgICAgICAgICAgICAgIHNjaGVtYVZlcnNpb24gPSByZWFkVmVyc2lvbih2YWx1ZSksCiAgICAgICAgICAgICAgICBpZCA9IHN0cmluZygiaWQiKSwKICAgICAgICAgICAgICAgIG5hbWUgPSBzdHJpbmcoIm5hbWUiKSwKICAgICAgICAgICAgICAgIGRlc2NyaXB0aW9uID0gc3RyaW5nKCJkZXNjcmlwdGlvbiIsICIiKSwKICAgICAgICAgICAgICAgIGZpcnN0UGFnZUh0bWwgPSBzdHJpbmcoImZpcnN0UGFnZUh0bWwiLCAiIiksCiAgICAgICAgICAgICAgICBvdGhlclBhZ2VIdG1sID0gc3RyaW5nKCJvdGhlclBhZ2VIdG1sIiwgIiIpLAogICAgICAgICAgICAgICAgY3NzID0gc3RyaW5nKCJjc3MiLCAiIiksCiAgICAgICAgICAgICAgICBqYXZhc2NyaXB0ID0gc3RyaW5nKCJqYXZhc2NyaXB0IiwgIiIpLAogICAgICAgICAgICAgICAgdHlwZSA9IHN0cmluZygidHlwZSIsIFRZUEVfUEFHRUQpLAogICAgICAgICAgICAgICAgc2Nyb2xsSHRtbCA9IHN0cmluZygic2Nyb2xsSHRtbCIsICIiKQogICAgICAgICAgICApLmFsc28geyB0ZW1wbGF0ZSAtPgogICAgICAgICAgICAgICAgdmFsIGVycm9ycyA9IHRlbXBsYXRlLnZhbGlkYXRlKCkKICAgICAgICAgICAgICAgIHJlcXVpcmUoZXJyb3JzLmlzRW1wdHkoKSkgeyBlcnJvcnMuam9pblRvU3RyaW5nKCJcbiIpIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package io.legado.app.model.localBook.epubcore.template
+
+import com.google.gson.GsonBuilder
+import com.google.gson.JsonElement
+import com.google.gson.JsonObject
+import com.google.gson.Strictness
+import java.security.MessageDigest
+
+/** A portable template. Author HTML, CSS and JavaScript are never normalized or filtered. */
+data class EpubReaderTemplate(
+    val schemaVersion: Int = SCHEMA_VERSION,
+    val id: String,
+    val name: String,
+    val description: String = "",
+    val firstPageHtml: String = "",
+    val otherPageHtml: String = "",
+    val css: String = "",
+    val javascript: String = "",
+    val type: String = TYPE_PAGED,
+    val scrollHtml: String = ""
+) {
+    val isScrolling: Boolean get() = type == TYPE_SCROLL
+    val htmlDocuments: List<String> get() = if (isScrolling) listOf(scrollHtml) else listOf(firstPageHtml, otherPageHtml)
+    // Inactive source is retained when changing type; its assets must survive backup/deletion checks too.
+    fun resourceSource(): String = listOf(firstPageHtml, otherPageHtml, scrollHtml, css, javascript).joinToString("\n")
+    /** Includes every field with length framing, independent of JSON formatting and field order. */
+    fun contentHash(): String {
+        val digest = MessageDigest.getInstance("SHA-256")
+        listOf(schemaVersion.toString(), id, name, description, firstPageHtml, otherPageHtml, css, javascript, type, scrollHtml)
+            .forEach { value ->
+                val bytes = value.toByteArray(Charsets.UTF_8)
+                digest.update((bytes.size.toString() + ":").toByteArray(Charsets.UTF_8))
+                digest.update(bytes)
+            }
+        return digest.digest().joinToString("") { (it.toInt() and 0xff).toString(16).padStart(2, '0') }
+    }
+
+    /** Structural validation only. Browser syntax/layout errors belong to the real renderer. */
+    fun validate(): List<String> = buildList {
+        if (schemaVersion !in SCHEMA_VERSION..SCROLL_SCHEMA_VERSION) add("不支持的模板版本：" + schemaVersion)
+        if (type != TYPE_PAGED && type != TYPE_SCROLL) add("不支持的模板类型：" + type)
+        if (isScrolling && schemaVersion < SCROLL_SCHEMA_VERSION) add("滚动模板需要格式版本 2")
+        if (id.isBlank()) add("模板 id 不能为空")
+        if (name.isBlank()) add("模板名称不能为空")
+        if (isScrolling) {
+            if (scrollHtml.isBlank()) add("滚动 HTML 不能为空")
+        } else {
+            if (firstPageHtml.isBlank()) add("首页 HTML 不能为空")
+            if (otherPageHtml.isBlank()) add("续页 HTML 不能为空")
+        }
+    }
+
+    internal fun toJsonObject(): JsonObject = json.toJsonTree(this).asJsonObject
+    fun toJson(): String = json.toJson(toJsonObject())
+
+    companion object {
+        const val SCHEMA_VERSION = 1
+        const val SCROLL_SCHEMA_VERSION = 2
+        const val TYPE_PAGED = "paged"
+        const val TYPE_SCROLL = "scroll"
+
+        internal val json = GsonBuilder()
+            .disableHtmlEscaping()
+            .setPrettyPrinting()
+            .setStrictness(Strictness.STRICT)
+            .create()
+
+        fun fromJson(source: String): EpubReaderTemplate = fromJsonObject(parseObject(source))
+
+        internal fun parseObject(source: String): JsonObject {
+            val element = try {
+                json.fromJson(source, JsonElement::class.java)
+            } catch (error: Exception) {
+                throw IllegalArgumentException("模板 JSON 格式错误：" + error.localizedMessage, error)
+            }
+            require(element != null && element.isJsonObject) { "模板 JSON 必须是一个对象" }
+            return element.asJsonObject
+        }
+
+        internal fun readVersion(value: JsonObject): Int {
+            val version = value.get("schemaVersion")
+            require(version != null && version.isJsonPrimitive && version.asJsonPrimitive.isNumber) {
+                "schemaVersion 必须是整数"
+            }
+            return try {
+                version.asBigDecimal.intValueExact()
+            } catch (error: ArithmeticException) {
+                throw IllegalArgumentException("schemaVersion 必须是整数", error)
+            }
+        }
+
+        internal fun fromJsonObject(value: JsonObject): EpubReaderTemplate {
+            fun string(name: String, default: String? = null): String {
+                val field = value.get(name)
+                if (field == null && default != null) return default
+                require(field != null && field.isJsonPrimitive && field.asJsonPrimitive.isString) {
+                    name + " 必须是字符串"
+                }
+                return field.asString
+            }
+            return EpubReaderTemplate(
+                schemaVersion = readVersion(value),
+                id = string("id"),
+                name = string("name"),
+                description = string("description", ""),
+                firstPageHtml = string("firstPageHtml", ""),
+                otherPageHtml = string("otherPageHtml", ""),
+                css = string("css", ""),
+                javascript = string("javascript", ""),
+                type = string("type", TYPE_PAGED),
+                scrollHtml = string("scrollHtml", "")
+            ).also { template ->
+                val errors = template.validate()
+                require(errors.isEmpty()) { errors.joinToString("\n") }
+            }
+        }
+    }
+}

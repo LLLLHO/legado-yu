@@ -1,1 +1,60 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmFuYWx5emVSdWxlCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBqYXZhLnV0aWwucmVnZXguUGF0dGVybgoKQEtlZXAKb2JqZWN0IEFuYWx5emVCeVJlZ2V4IHsKCiAgICBmdW4gZ2V0RWxlbWVudChyZXM6IFN0cmluZywgcmVnczogQXJyYXk8U3RyaW5nPiwgaW5kZXg6IEludCA9IDApOiBMaXN0PFN0cmluZz4/IHsKICAgICAgICB2YXIgdkluZGV4ID0gaW5kZXgKICAgICAgICB2YWwgcmVzTSA9IFBhdHRlcm4uY29tcGlsZShyZWdzW3ZJbmRleF0pLm1hdGNoZXIocmVzKQogICAgICAgIGlmICghcmVzTS5maW5kKCkpIHsKICAgICAgICAgICAgcmV0dXJuIG51bGwKICAgICAgICB9CiAgICAgICAgLy8g5Yik5pat57Si5byV55qE6KeE5YiZ5piv5pyA5ZCO5LiA5Liq6KeE5YiZCiAgICAgICAgcmV0dXJuIGlmICh2SW5kZXggKyAxID09IHJlZ3Muc2l6ZSkgewogICAgICAgICAgICAvLyDmlrDlu7rlrrnlmagKICAgICAgICAgICAgdmFsIGluZm8gPSBhcnJheUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICAgICAgZm9yIChncm91cEluZGV4IGluIDAuLnJlc00uZ3JvdXBDb3VudCgpKSB7CiAgICAgICAgICAgICAgICBpbmZvLmFkZChyZXNNLmdyb3VwKGdyb3VwSW5kZXgpISEpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaW5mbwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHZhbCByZXN1bHQgPSBTdHJpbmdCdWlsZGVyKCkKICAgICAgICAgICAgZG8gewogICAgICAgICAgICAgICAgcmVzdWx0LmFwcGVuZChyZXNNLmdyb3VwKCkpCiAgICAgICAgICAgIH0gd2hpbGUgKHJlc00uZmluZCgpKQogICAgICAgICAgICBnZXRFbGVtZW50KHJlc3VsdC50b1N0cmluZygpLCByZWdzLCArK3ZJbmRleCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIGdldEVsZW1lbnRzKHJlczogU3RyaW5nLCByZWdzOiBBcnJheTxTdHJpbmc+LCBpbmRleDogSW50ID0gMCk6IExpc3Q8TGlzdDxTdHJpbmc+PiB7CiAgICAgICAgdmFyIHZJbmRleCA9IGluZGV4CiAgICAgICAgdmFsIHJlc00gPSBQYXR0ZXJuLmNvbXBpbGUocmVnc1t2SW5kZXhdKS5tYXRjaGVyKHJlcykKICAgICAgICBpZiAoIXJlc00uZmluZCgpKSB7CiAgICAgICAgICAgIHJldHVybiBhcnJheUxpc3RPZigpCiAgICAgICAgfQogICAgICAgIC8vIOWIpOaWree0ouW8leeahOinhOWImeaYr+acgOWQjuS4gOS4quinhOWImQogICAgICAgIGlmICh2SW5kZXggKyAxID09IHJlZ3Muc2l6ZSkgewogICAgICAgICAgICAvLyDliJvlu7rkuabmga/nvJPlrZjmlbDnu4QKICAgICAgICAgICAgdmFsIGJvb2tzID0gQXJyYXlMaXN0PExpc3Q8U3RyaW5nPj4oKQogICAgICAgICAgICAvLyDmj5Dlj5bliJfooagKICAgICAgICAgICAgZG8gewogICAgICAgICAgICAgICAgLy8g5paw5bu65a655ZmoCiAgICAgICAgICAgICAgICB2YWwgaW5mbyA9IGFycmF5TGlzdE9mPFN0cmluZz4oKQogICAgICAgICAgICAgICAgZm9yIChncm91cEluZGV4IGluIDAuLnJlc00uZ3JvdXBDb3VudCgpKSB7CiAgICAgICAgICAgICAgICAgICAgaW5mby5hZGQocmVzTS5ncm91cChncm91cEluZGV4KSA/OiAiIikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGJvb2tzLmFkZChpbmZvKQogICAgICAgICAgICB9IHdoaWxlIChyZXNNLmZpbmQoKSkKICAgICAgICAgICAgcmV0dXJuIGJvb2tzCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgdmFsIHJlc3VsdCA9IFN0cmluZ0J1aWxkZXIoKQogICAgICAgICAgICBkbyB7CiAgICAgICAgICAgICAgICByZXN1bHQuYXBwZW5kKHJlc00uZ3JvdXAoKSkKICAgICAgICAgICAgfSB3aGlsZSAocmVzTS5maW5kKCkpCiAgICAgICAgICAgIHJldHVybiBnZXRFbGVtZW50cyhyZXN1bHQudG9TdHJpbmcoKSwgcmVncywgKyt2SW5kZXgpCiAgICAgICAgfQogICAgfQp9
+package io.legado.app.model.analyzeRule
+
+import androidx.annotation.Keep
+import java.util.regex.Pattern
+
+@Keep
+object AnalyzeByRegex {
+
+    fun getElement(res: String, regs: Array<String>, index: Int = 0): List<String>? {
+        var vIndex = index
+        val resM = Pattern.compile(regs[vIndex]).matcher(res)
+        if (!resM.find()) {
+            return null
+        }
+        // 判断索引的规则是最后一个规则
+        return if (vIndex + 1 == regs.size) {
+            // 新建容器
+            val info = arrayListOf<String>()
+            for (groupIndex in 0..resM.groupCount()) {
+                info.add(resM.group(groupIndex)!!)
+            }
+            info
+        } else {
+            val result = StringBuilder()
+            do {
+                result.append(resM.group())
+            } while (resM.find())
+            getElement(result.toString(), regs, ++vIndex)
+        }
+    }
+
+    fun getElements(res: String, regs: Array<String>, index: Int = 0): List<List<String>> {
+        var vIndex = index
+        val resM = Pattern.compile(regs[vIndex]).matcher(res)
+        if (!resM.find()) {
+            return arrayListOf()
+        }
+        // 判断索引的规则是最后一个规则
+        if (vIndex + 1 == regs.size) {
+            // 创建书息缓存数组
+            val books = ArrayList<List<String>>()
+            // 提取列表
+            do {
+                // 新建容器
+                val info = arrayListOf<String>()
+                for (groupIndex in 0..resM.groupCount()) {
+                    info.add(resM.group(groupIndex) ?: "")
+                }
+                books.add(info)
+            } while (resM.find())
+            return books
+        } else {
+            val result = StringBuilder()
+            do {
+                result.append(resM.group())
+            } while (resM.find())
+            return getElements(result.toString(), regs, ++vIndex)
+        }
+    }
+}

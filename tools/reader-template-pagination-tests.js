@@ -1,1 +1,66 @@
-KGZ1bmN0aW9uICgpIHsKICAndXNlIHN0cmljdCc7CgogIC8vIFJ1biBpbnNpZGUgYSBicm93c2VyIGZpeHR1cmUgd2l0aCB0aGUgYWN0dWFsIHJ1bnRpbWUgZnVuY3Rpb25zIGV4cG9zZWQgYnkKICAvLyB0aGUgZml4dHVyZSBsb2FkZXIuIE5vIHByb2R1Y3Rpb24gdGVzdCBBUEkgb3IgZHVwbGljYXRlIHBhZ2luYXRvciBpcyB1c2VkLgogIHdpbmRvdy5ydW5SZWFkZXJUZW1wbGF0ZVBhZ2luYXRpb25UZXN0cyA9IGZ1bmN0aW9uIChydW50aW1lKSB7CiAgICB2YXIgcmVzdWx0cyA9IFtdOwogICAgZnVuY3Rpb24gYXNzZXJ0KHZhbHVlLCBtZXNzYWdlKSB7IGlmICghdmFsdWUpIHRocm93IG5ldyBFcnJvcihtZXNzYWdlKTsgfQogICAgZnVuY3Rpb24gdGVzdChuYW1lLCBib2R5KSB7CiAgICAgIHZhciByZWdpb24gPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdkaXYnKTsKICAgICAgcmVnaW9uLnN0eWxlLmNzc1RleHQgPSAncG9zaXRpb246Zml4ZWQ7bGVmdDotMTAwMDBweDt0b3A6MDt3aWR0aDo4MHB4O2hlaWdodDozMDBweDtvdmVyZmxvdzpoaWRkZW47JzsKICAgICAgdmFyIGNvbnRlbnQgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdkaXYnKTsKICAgICAgY29udGVudC5zdHlsZS5jc3NUZXh0ID0gJ3dpZHRoOjEwMCU7Zm9udDoxOHB4LzMwcHggbW9ub3NwYWNlO3dyaXRpbmctbW9kZTpob3Jpem9udGFsLXRiOyc7CiAgICAgIHJlZ2lvbi5hcHBlbmRDaGlsZChjb250ZW50KTsgZG9jdW1lbnQuYm9keS5hcHBlbmRDaGlsZChyZWdpb24pOwogICAgICB0cnkgewogICAgICAgIGJvZHkocmVnaW9uLCBjb250ZW50KTsKICAgICAgICByZXN1bHRzLnB1c2goe25hbWU6IG5hbWUsIHBhc3NlZDogdHJ1ZX0pOwogICAgICB9IGNhdGNoIChlcnJvcikgeyByZXN1bHRzLnB1c2goe25hbWU6IG5hbWUsIHBhc3NlZDogZmFsc2UsIGVycm9yOiBTdHJpbmcoZXJyb3IpfSk7IH0KICAgICAgZmluYWxseSB7IHJlZ2lvbi5yZW1vdmUoKTsgfQogICAgfQogICAgZnVuY3Rpb24gcGFyYWdyYXBoKHJvb3QsIHRleHQpIHsKICAgICAgdmFyIG5vZGUgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdwJyk7CiAgICAgIG5vZGUuc3R5bGUuY3NzVGV4dCA9ICdtYXJnaW46MDtwYWRkaW5nOjA7d2hpdGUtc3BhY2U6cHJlO3RleHQtaW5kZW50OjA7JzsKICAgICAgbm9kZS50ZXh0Q29udGVudCA9IHRleHQ7IHJvb3QuYXBwZW5kQ2hpbGQobm9kZSk7IHJldHVybiBub2RlOwogICAgfQogICAgZnVuY3Rpb24gY2xpcFF1b3RlKHJlZ2lvbiwgcGFyYWdyYXBoKSB7CiAgICAgIHZhciByYW5nZSA9IGRvY3VtZW50LmNyZWF0ZVJhbmdlKCksIG5vZGUgPSBwYXJhZ3JhcGguZmlyc3RDaGlsZDsKICAgICAgcmFuZ2Uuc2V0U3RhcnQobm9kZSwgbm9kZS5sZW5ndGggLSAxKTsgcmFuZ2Uuc2V0RW5kKG5vZGUsIG5vZGUubGVuZ3RoKTsKICAgICAgdmFyIHF1b3RlID0gcmFuZ2UuZ2V0Qm91bmRpbmdDbGllbnRSZWN0KCksIGJvdW5kcyA9IHJlZ2lvbi5nZXRCb3VuZGluZ0NsaWVudFJlY3QoKTsKICAgICAgLy8gRm9udHMgZGlmZmVyIGFjcm9zcyBkZXNrdG9wIENocm9taXVtIGFuZCBBbmRyb2lkLiBQbGFjZSB0aGUgdmlld3BvcnQKICAgICAgLy8gdGhyb3VnaCB0aGUgYWN0dWFsIHF1b3RlLCBsZWF2aW5nIGV2ZXJ5IHByZWNlZGluZyBjaGFyYWN0ZXIgaW5zaWRlLgogICAgICByZWdpb24uc3R5bGUud2lkdGggPSAocXVvdGUubGVmdCAtIGJvdW5kcy5sZWZ0ICsgcXVvdGUud2lkdGggLyAyKSArICdweCc7CiAgICB9CiAgICBbMCwgMSwgMl0uZm9yRWFjaChmdW5jdGlvbiAocm93KSB7CiAgICAgIHRlc3QoJ2lubGluZSBxdW90ZSBvdmVyZmxvdyBvbiByb3cgJyArIChyb3cgKyAxKSArICcgaXMgbm90IGEgcGFnZSBib3VuZGFyeScsIGZ1bmN0aW9uIChyZWdpb24sIGNvbnRlbnQpIHsKICAgICAgICBmb3IgKHZhciBpbmRleCA9IDA7IGluZGV4IDwgcm93OyBpbmRleCsrKSBwYXJhZ3JhcGgoY29udGVudCwgJ3RleHQnKTsKICAgICAgICBjbGlwUXVvdGUocmVnaW9uLCBwYXJhZ3JhcGgoY29udGVudCwgJ2FiY2RlZmfigJ0nKSk7CiAgICAgICAgdmFyIGJvdW5kcyA9IHJlZ2lvbi5nZXRCb3VuZGluZ0NsaWVudFJlY3QoKTsKICAgICAgICBhc3NlcnQocnVudGltZS5jb21wbGV0ZUNvbnRlbnRPdmVyZmxvdyhjb250ZW50LCBib3VuZHMpLCAnZml4dHVyZSBtdXN0IGV4ZXJjaXNlIHJlYWwgaG9yaXpvbnRhbCBvdmVyZmxvdycpOwogICAgICAgIGFzc2VydCghcnVudGltZS5wYWdlQ29udGVudE92ZXJmbG93KGNvbnRlbnQsIGJvdW5kcyksICdhbiBpbmxpbmUgZ2x5cGggZWRnZSBtb3ZlZCB0aGUgcmVtYWluaW5nIHBhZ2UgYXdheScpOwogICAgICB9KTsKICAgIH0pOwogICAgdGVzdCgndGhlIGZpcnN0IHJvdyBiZWxvdyB0aGUgcGFnZSByZW1haW5zIHRoZSBicmVhaywgZXZlbiB3aXRoIGFuIGVhcmxpZXIgd2lkZSBxdW90ZScsIGZ1bmN0aW9uIChyZWdpb24sIGNvbnRlbnQpIHsKICAgICAgcmVnaW9uLnN0eWxlLmhlaWdodCA9ICc2MHB4JzsKICAgICAgY2xpcFF1b3RlKHJlZ2lvbiwgcGFyYWdyYXBoKGNvbnRlbnQsICdhYmNkZWZn4oCdJykpOyBwYXJhZ3JhcGgoY29udGVudCwgJ3RleHQnKTsKICAgICAgdmFyIG5leHQgPSBwYXJhZ3JhcGgoY29udGVudCwgJ25leHQnKTsKICAgICAgdmFyIG92ZXJmbG93ID0gcnVudGltZS5wYWdlQ29udGVudE92ZXJmbG93KGNvbnRlbnQsIHJlZ2lvbi5nZXRCb3VuZGluZ0NsaWVudFJlY3QoKSk7CiAgICAgIGFzc2VydChvdmVyZmxvdyAmJiBvdmVyZmxvdy5zdGFydENvbnRhaW5lciA9PT0gbmV4dC5maXJzdENoaWxkICYmIG92ZXJmbG93LnN0YXJ0T2Zmc2V0ID09PSAwLAogICAgICAgICdicmVhayBtdXN0IHBvaW50IHRvIHRoZSB0aGlyZCByb3csIG5vdCB0aGUgcXVvdGUgb24gdGhlIGZpcnN0IHJvdycpOwogICAgfSk7CiAgICBbJ3ZlcnRpY2FsLXJsJywgJ3ZlcnRpY2FsLWxyJ10uZm9yRWFjaChmdW5jdGlvbiAod3JpdGluZykgewogICAgICB0ZXN0KHdyaXRpbmcgKyAnIHNlcGFyYXRlcyB0aGUgaW5saW5lIGVkZ2UgZnJvbSBpdHMgZm9yd2FyZCBibG9jayBlZGdlJywgZnVuY3Rpb24gKHJlZ2lvbiwgY29udGVudCkgewogICAgICAgIGNvbnRlbnQuc3R5bGUud3JpdGluZ01vZGUgPSB3cml0aW5nOwogICAgICAgIGNvbnRlbnQuc3R5bGUuaGVpZ2h0ID0gJzEwMCUnOwogICAgICAgIHZhciB0ZXh0ID0gcGFyYWdyYXBoKGNvbnRlbnQsICfigJ0nKTsKICAgICAgICB0ZXh0LnN0eWxlLmNzc1RleHQgKz0gJ3Bvc2l0aW9uOmFic29sdXRlO2xlZnQ6MzBweDt0b3A6MzAycHg7JzsKICAgICAgICB2YXIgYm91bmRzID0gcmVnaW9uLmdldEJvdW5kaW5nQ2xpZW50UmVjdCgpOwogICAgICAgIGFzc2VydChydW50aW1lLmNvbXBsZXRlQ29udGVudE92ZXJmbG93KGNvbnRlbnQsIGJvdW5kcyksICd2ZXJ0aWNhbCBpbmxpbmUgb3ZlcmZsb3cgZml4dHVyZSBpcyBpbnNpZGUgdGhlIHZpZXdwb3J0Jyk7CiAgICAgICAgYXNzZXJ0KCFydW50aW1lLnBhZ2VDb250ZW50T3ZlcmZsb3coY29udGVudCwgYm91bmRzKSwgJ3ZlcnRpY2FsIGlubGluZSBvdmVyZmxvdyBiZWNhbWUgYSBwYWdlIGJyZWFrJyk7CiAgICAgICAgdGV4dC5zdHlsZS50b3AgPSAnMCc7IHRleHQuc3R5bGUubGVmdCA9IHdyaXRpbmcgPT09ICd2ZXJ0aWNhbC1ybCcgPyAnLTMwcHgnIDogJzkwcHgnOwogICAgICAgIGFzc2VydChydW50aW1lLnBhZ2VDb250ZW50T3ZlcmZsb3coY29udGVudCwgYm91bmRzKSwgJ2ZvcndhcmQgYmxvY2sgb3ZlcmZsb3cgd2FzIG1pc3NlZCcpOwogICAgICB9KTsKICAgIH0pOwogICAgcmV0dXJuIHJlc3VsdHM7CiAgfTsKfSgpKTsK
+(function () {
+  'use strict';
+
+  // Run inside a browser fixture with the actual runtime functions exposed by
+  // the fixture loader. No production test API or duplicate paginator is used.
+  window.runReaderTemplatePaginationTests = function (runtime) {
+    var results = [];
+    function assert(value, message) { if (!value) throw new Error(message); }
+    function test(name, body) {
+      var region = document.createElement('div');
+      region.style.cssText = 'position:fixed;left:-10000px;top:0;width:80px;height:300px;overflow:hidden;';
+      var content = document.createElement('div');
+      content.style.cssText = 'width:100%;font:18px/30px monospace;writing-mode:horizontal-tb;';
+      region.appendChild(content); document.body.appendChild(region);
+      try {
+        body(region, content);
+        results.push({name: name, passed: true});
+      } catch (error) { results.push({name: name, passed: false, error: String(error)}); }
+      finally { region.remove(); }
+    }
+    function paragraph(root, text) {
+      var node = document.createElement('p');
+      node.style.cssText = 'margin:0;padding:0;white-space:pre;text-indent:0;';
+      node.textContent = text; root.appendChild(node); return node;
+    }
+    function clipQuote(region, paragraph) {
+      var range = document.createRange(), node = paragraph.firstChild;
+      range.setStart(node, node.length - 1); range.setEnd(node, node.length);
+      var quote = range.getBoundingClientRect(), bounds = region.getBoundingClientRect();
+      // Fonts differ across desktop Chromium and Android. Place the viewport
+      // through the actual quote, leaving every preceding character inside.
+      region.style.width = (quote.left - bounds.left + quote.width / 2) + 'px';
+    }
+    [0, 1, 2].forEach(function (row) {
+      test('inline quote overflow on row ' + (row + 1) + ' is not a page boundary', function (region, content) {
+        for (var index = 0; index < row; index++) paragraph(content, 'text');
+        clipQuote(region, paragraph(content, 'abcdefg”'));
+        var bounds = region.getBoundingClientRect();
+        assert(runtime.completeContentOverflow(content, bounds), 'fixture must exercise real horizontal overflow');
+        assert(!runtime.pageContentOverflow(content, bounds), 'an inline glyph edge moved the remaining page away');
+      });
+    });
+    test('the first row below the page remains the break, even with an earlier wide quote', function (region, content) {
+      region.style.height = '60px';
+      clipQuote(region, paragraph(content, 'abcdefg”')); paragraph(content, 'text');
+      var next = paragraph(content, 'next');
+      var overflow = runtime.pageContentOverflow(content, region.getBoundingClientRect());
+      assert(overflow && overflow.startContainer === next.firstChild && overflow.startOffset === 0,
+        'break must point to the third row, not the quote on the first row');
+    });
+    ['vertical-rl', 'vertical-lr'].forEach(function (writing) {
+      test(writing + ' separates the inline edge from its forward block edge', function (region, content) {
+        content.style.writingMode = writing;
+        content.style.height = '100%';
+        var text = paragraph(content, '”');
+        text.style.cssText += 'position:absolute;left:30px;top:302px;';
+        var bounds = region.getBoundingClientRect();
+        assert(runtime.completeContentOverflow(content, bounds), 'vertical inline overflow fixture is inside the viewport');
+        assert(!runtime.pageContentOverflow(content, bounds), 'vertical inline overflow became a page break');
+        text.style.top = '0'; text.style.left = writing === 'vertical-rl' ? '-30px' : '90px';
+        assert(runtime.pageContentOverflow(content, bounds), 'forward block overflow was missed');
+      });
+    });
+    return results;
+  };
+}());

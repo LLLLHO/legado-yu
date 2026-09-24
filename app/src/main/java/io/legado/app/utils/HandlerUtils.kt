@@ -1,1 +1,50 @@
-QGZpbGU6U3VwcHJlc3MoInVudXNlZCIpCgpwYWNrYWdlIGlvLmxlZ2Fkby5hcHAudXRpbHMKCmltcG9ydCBhbmRyb2lkLm9zLkJ1aWxkLlZFUlNJT04uU0RLX0lOVAppbXBvcnQgYW5kcm9pZC5vcy5IYW5kbGVyCmltcG9ydCBhbmRyb2lkLm9zLkxvb3BlcgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMuSU8KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKCi8qKiBUaGlzIG1haW4gbG9vcGVyIGNhY2hlIGF2b2lkcyBzeW5jaHJvbml6YXRpb24gb3ZlcmhlYWQgd2hlbiBhY2Nlc3NlZCByZXBlYXRlZGx5LiAqLwpwcml2YXRlIHZhbCBtYWluTG9vcGVyOiBMb29wZXIgPSBMb29wZXIuZ2V0TWFpbkxvb3BlcigpCgpwcml2YXRlIHZhbCBtYWluVGhyZWFkOiBUaHJlYWQgPSBtYWluTG9vcGVyLnRocmVhZAoKdmFsIGlzTWFpblRocmVhZDogQm9vbGVhbiBnZXQoKSA9IG1haW5UaHJlYWQgPT09IFRocmVhZC5jdXJyZW50VGhyZWFkKCkKCmZ1biBidWlsZE1haW5IYW5kbGVyKCk6IEhhbmRsZXIgewogICAgcmV0dXJuIGlmIChTREtfSU5UID49IDI4KSBIYW5kbGVyLmNyZWF0ZUFzeW5jKG1haW5Mb29wZXIpIGVsc2UgdHJ5IHsKICAgICAgICBIYW5kbGVyOjpjbGFzcy5qYXZhLmdldERlY2xhcmVkQ29uc3RydWN0b3IoCiAgICAgICAgICAgIExvb3Blcjo6Y2xhc3MuamF2YSwKICAgICAgICAgICAgSGFuZGxlci5DYWxsYmFjazo6Y2xhc3MuamF2YSwKICAgICAgICAgICAgQm9vbGVhbjo6Y2xhc3MuamF2YVByaW1pdGl2ZVR5cGUgLy8gYXN5bmMKICAgICAgICApLm5ld0luc3RhbmNlKG1haW5Mb29wZXIsIG51bGwsIHRydWUpCiAgICB9IGNhdGNoIChpZ25vcmVkOiBOb1N1Y2hNZXRob2RFeGNlcHRpb24pIHsKICAgICAgICAvLyBIaWRkZW4gY29uc3RydWN0b3IgYWJzZW50LiBGYWxsIGJhY2sgdG8gbm9uLWFzeW5jIGNvbnN0cnVjdG9yLgogICAgICAgIEhhbmRsZXIobWFpbkxvb3BlcikKICAgIH0KfQoKcHJpdmF0ZSB2YWwgbWFpbkhhbmRsZXIgYnkgbGF6eSB7IGJ1aWxkTWFpbkhhbmRsZXIoKSB9CgpmdW4gcnVuT25VSShmdW5jdGlvbjogKCkgLT4gVW5pdCkgewogICAgaWYgKGlzTWFpblRocmVhZCkgewogICAgICAgIGZ1bmN0aW9uKCkKICAgIH0gZWxzZSB7CiAgICAgICAgbWFpbkhhbmRsZXIucG9zdChmdW5jdGlvbikKICAgIH0KfQoKZnVuIENvcm91dGluZVNjb3BlLnJ1bk9uSU8oZnVuY3Rpb246ICgpIC0+IFVuaXQpIHsKICAgIGlmIChpc01haW5UaHJlYWQpIHsKICAgICAgICBsYXVuY2goSU8pIHsKICAgICAgICAgICAgZnVuY3Rpb24oKQogICAgICAgIH0KICAgIH0gZWxzZSB7CiAgICAgICAgZnVuY3Rpb24oKQogICAgfQp9
+@file:Suppress("unused")
+
+package io.legado.app.utils
+
+import android.os.Build.VERSION.SDK_INT
+import android.os.Handler
+import android.os.Looper
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.launch
+
+/** This main looper cache avoids synchronization overhead when accessed repeatedly. */
+private val mainLooper: Looper = Looper.getMainLooper()
+
+private val mainThread: Thread = mainLooper.thread
+
+val isMainThread: Boolean get() = mainThread === Thread.currentThread()
+
+fun buildMainHandler(): Handler {
+    return if (SDK_INT >= 28) Handler.createAsync(mainLooper) else try {
+        Handler::class.java.getDeclaredConstructor(
+            Looper::class.java,
+            Handler.Callback::class.java,
+            Boolean::class.javaPrimitiveType // async
+        ).newInstance(mainLooper, null, true)
+    } catch (ignored: NoSuchMethodException) {
+        // Hidden constructor absent. Fall back to non-async constructor.
+        Handler(mainLooper)
+    }
+}
+
+private val mainHandler by lazy { buildMainHandler() }
+
+fun runOnUI(function: () -> Unit) {
+    if (isMainThread) {
+        function()
+    } else {
+        mainHandler.post(function)
+    }
+}
+
+fun CoroutineScope.runOnIO(function: () -> Unit) {
+    if (isMainThread) {
+        launch(IO) {
+            function()
+        }
+    } else {
+        function()
+    }
+}

@@ -1,1 +1,123 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ2FuY2VsbGF0aW9uRXhjZXB0aW9uCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuQ29yb3V0aW5lU2NvcGUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkpvYgppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLlN1cGVydmlzb3JKb2IKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5lbnN1cmVBY3RpdmUKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5zeW5jLlNlbWFwaG9yZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLnN5bmMud2l0aFBlcm1pdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhUaW1lb3V0CmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheUlucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLkNsb3NlYWJsZQoKLyoqCiAqIFdlYlZpZXcgaW50ZXJjZXB0aW9uIG11c3QgcmV0dXJuIGltbWVkaWF0ZWx5OiBzb3VyY2Ugc2NyaXB0cyBjYW4gdGhlbXNlbHZlcyB1c2UKICogV2ViVmlld3MuIE9ubHkgYSBjb21wbGV0ZWQgbG9jYWwgYm9keSBpcyBzZXJ2ZWQgb24gdGhhdCBzaGFyZWQgY2FsbGJhY2sgdGhyZWFkLgogKiBBIHNtYWxsIHN0YXR1cyBlbmRwb2ludCBzdGFydHMvY29hbGVzY2VzIHdvcmsgb24gdGhlIG93bmluZyBib29rJ3MgSU8gc2NvcGUuCiAqLwppbnRlcm5hbCBjbGFzcyBUZXh0UmVhZGVySW1hZ2VSZXNvdXJjZXMoCiAgICBwYXJlbnQ6IEpvYiwKICAgIHByaXZhdGUgdmFsIGlzQ3VycmVudDogKCkgLT4gQm9vbGVhbiwKICAgIHByaXZhdGUgdmFsIGxvYWQ6IHN1c3BlbmQgKFN0cmluZykgLT4gVGV4dFJlYWRlckltYWdlUmVzb3VyY2UsCiAgICBwcml2YXRlIHZhbCBvbkZhaWx1cmU6IChTdHJpbmcsIFRocm93YWJsZSkgLT4gVW5pdCA9IHsgXywgXyAtPiB9LAogICAgcHJpdmF0ZSB2YWwgdGltZW91dE1zOiBMb25nID0gMjBfMDAwLAogICAgcHJpdmF0ZSB2YWwgbWF4RW50cmllczogSW50ID0gMTI4LAogICAgcHJpdmF0ZSB2YWwgbWF4UmV0YWluZWRCeXRlczogSW50ID0gOCAqIDEwMjQgKiAxMDI0CikgOiBDbG9zZWFibGUgewogICAgcHJpdmF0ZSB2YWwgb3duZXIgPSBTdXBlcnZpc29ySm9iKHBhcmVudCkKICAgIHByaXZhdGUgdmFsIHNjb3BlID0gQ29yb3V0aW5lU2NvcGUob3duZXIgKyBEaXNwYXRjaGVycy5JTykKICAgIHByaXZhdGUgdmFsIHBlcm1pdHMgPSBTZW1hcGhvcmUoMykKICAgIHByaXZhdGUgdmFsIGVudHJpZXMgPSBMaW5rZWRIYXNoTWFwPFN0cmluZywgRW50cnk+KDE2LCAuNzVmLCB0cnVlKQogICAgcHJpdmF0ZSB2YXIgcmV0YWluZWRCeXRlcyA9IDAKICAgIHByaXZhdGUgdmFyIGNsb3NlZCA9IGZhbHNlCgogICAgcHJpdmF0ZSBjbGFzcyBFbnRyeSh2YXIgY29tcGxldGU6IEJvb2xlYW4gPSBmYWxzZSwgdmFyIGltYWdlOiBUZXh0UmVhZGVySW1hZ2VSZXNvdXJjZT8gPSBudWxsLAogICAgICAgICAgICAgICAgICAgICAgdmFyIHJ1bm5pbmc6IEJvb2xlYW4gPSBmYWxzZSwgdmFyIHJlYWR5TGVhc2VVbnRpbDogTG9uZyA9IDApCgogICAgZnVuIHN0YXRlKHBhdGg6IFN0cmluZywgc3RhcnQ6IEJvb2xlYW4gPSB0cnVlKTogRXB1YkRpcmVjdFJlc291cmNlIHsKICAgICAgICB2YXIgcXVldWVkOiBFbnRyeT8gPSBudWxsCiAgICAgICAgdmFsIGJvZHkgPSBzeW5jaHJvbml6ZWQodGhpcykgewogICAgICAgICAgICBpZiAoY2xvc2VkIHx8ICFvd25lci5pc0FjdGl2ZSB8fCAhaXNDdXJyZW50KCkpIHJldHVybkBzeW5jaHJvbml6ZWQgIntcInN0YXRlXCI6XCJmYWlsZWRcIn0iCiAgICAgICAgICAgIHZhciBlbnRyeSA9IGVudHJpZXNbcGF0aF0KICAgICAgICAgICAgaWYgKGVudHJ5ID09IG51bGwgJiYgc3RhcnQpIHsKICAgICAgICAgICAgICAgIHRyaW1Mb2NrZWQobWFrZVJvb20gPSB0cnVlKQogICAgICAgICAgICAgICAgaWYgKGVudHJpZXMuc2l6ZSA8IG1heEVudHJpZXMpIHsKICAgICAgICAgICAgICAgICAgICBlbnRyeSA9IEVudHJ5KCkuYWxzbyB7IGVudHJpZXNbcGF0aF0gPSBpdDsgcXVldWVkID0gaXQgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHdoZW4gewogICAgICAgICAgICAgICAgZW50cnk/LmltYWdlICE9IG51bGwgLT4gewogICAgICAgICAgICAgICAgICAgIGlmIChzdGFydCkgZW50cnkucmVhZHlMZWFzZVVudGlsID0gU3lzdGVtLm5hbm9UaW1lKCkgKyA1XzAwMF8wMDBfMDAwTAogICAgICAgICAgICAgICAgICAgIHZhbCBpbWFnZSA9IGVudHJ5LmltYWdlISEKICAgICAgICAgICAgICAgICAgICAie1wic3RhdGVcIjpcInJlYWR5XCIsXCJzY2FsZVwiOiR7aW1hZ2Uuc2NhbGV9LFwiYnViYmxlXCI6JHtpbWFnZS5pc0J1YmJsZX19IgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgZW50cnk/LmNvbXBsZXRlID09IHRydWUgLT4gIntcInN0YXRlXCI6XCJmYWlsZWRcIn0iCiAgICAgICAgICAgICAgICBlbHNlIC0+ICJ7XCJzdGF0ZVwiOlwicGVuZGluZ1wiLFwicXVldWVkXCI6JHtlbnRyeT8ucnVubmluZyAhPSB0cnVlfX0iCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcXVldWVkPy5sZXQgeyBlbnRyeSAtPgogICAgICAgICAgICBzY29wZS5sYXVuY2ggewogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgICB2YWwgaW1hZ2UgPSBwZXJtaXRzLndpdGhQZXJtaXQgewogICAgICAgICAgICAgICAgICAgICAgICBzeW5jaHJvbml6ZWQodGhpc0BUZXh0UmVhZGVySW1hZ2VSZXNvdXJjZXMpIHsgZW50cnkucnVubmluZyA9IHRydWUgfQogICAgICAgICAgICAgICAgICAgICAgICB3aXRoVGltZW91dCh0aW1lb3V0TXMpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGVuc3VyZUFjdGl2ZSgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBjaGVjayhpc0N1cnJlbnQoKSkgeyAi5Zu+54mH5omA5bGe5Lmm57GN5bey5YiH5o2iIiB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsb2FkKHBhdGgpLmFsc28geyBlbnN1cmVBY3RpdmUoKSB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgc3luY2hyb25pemVkKHRoaXNAVGV4dFJlYWRlckltYWdlUmVzb3VyY2VzKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghY2xvc2VkICYmIG93bmVyLmlzQWN0aXZlICYmIGlzQ3VycmVudCgpICYmIGVudHJpZXNbcGF0aF0gPT09IGVudHJ5KSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbnRyeS5pbWFnZSA9IGltYWdlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbnRyeS5jb21wbGV0ZSA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJldGFpbmVkQnl0ZXMgKz0gaW1hZ2UucmV0YWluZWRCeXRlcwogICAgICAgICAgICAgICAgICAgICAgICAgICAgdHJpbUxvY2tlZChwcm90ZWN0ZWQgPSBwYXRoKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBjYXRjaCAoZXJyb3I6IEV4Y2VwdGlvbikgewogICAgICAgICAgICAgICAgICAgIHN5bmNocm9uaXplZCh0aGlzQFRleHRSZWFkZXJJbWFnZVJlc291cmNlcykgewogICAgICAgICAgICAgICAgICAgICAgICBpZiAoZW50cmllc1twYXRoXSA9PT0gZW50cnkpIGVudHJ5LmNvbXBsZXRlID0gdHJ1ZQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBpZiAoZXJyb3IgIWlzIENhbmNlbGxhdGlvbkV4Y2VwdGlvbikgb25GYWlsdXJlKHBhdGgsIGVycm9yKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBFcHViRGlyZWN0UmVzb3VyY2UoImFwcGxpY2F0aW9uL2pzb24iLCAiVVRGLTgiLCAyMDAsICJPSyIsCiAgICAgICAgICAgIG1hcE9mKCJDYWNoZS1Db250cm9sIiB0byAibm8tc3RvcmUiKSwgQnl0ZUFycmF5SW5wdXRTdHJlYW0oYm9keS50b0J5dGVBcnJheShDaGFyc2V0cy5VVEZfOCkpKQogICAgfQoKICAgIGZ1biByZXNvdXJjZShwYXRoOiBTdHJpbmcsIGhlYWRPbmx5OiBCb29sZWFuID0gZmFsc2UpOiBFcHViRGlyZWN0UmVzb3VyY2U/IHsKICAgICAgICB2YWwgaW1hZ2UgPSBzeW5jaHJvbml6ZWQodGhpcykgewogICAgICAgICAgICBpZiAoY2xvc2VkIHx8ICFvd25lci5pc0FjdGl2ZSB8fCAhaXNDdXJyZW50KCkpIG51bGwgZWxzZSBlbnRyaWVzW3BhdGhdPy5sZXQgeyBlbnRyeSAtPgogICAgICAgICAgICAgICAgaWYgKCFoZWFkT25seSkgZW50cnkucmVhZHlMZWFzZVVudGlsID0gMAogICAgICAgICAgICAgICAgZW50cnkuaW1hZ2UKICAgICAgICAgICAgfQogICAgICAgIH0gPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gaW1hZ2UucmVzcG9uc2UoaGVhZE9ubHkpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gdHJpbUxvY2tlZChtYWtlUm9vbTogQm9vbGVhbiA9IGZhbHNlLCBwcm90ZWN0ZWQ6IFN0cmluZz8gPSBudWxsKSB7CiAgICAgICAgdmFsIGl0ZXJhdG9yID0gZW50cmllcy5pdGVyYXRvcigpCiAgICAgICAgd2hpbGUgKGl0ZXJhdG9yLmhhc05leHQoKSAmJgogICAgICAgICAgICAoZW50cmllcy5zaXplID4gbWF4RW50cmllcyAtIChpZiAobWFrZVJvb20pIDEgZWxzZSAwKSB8fCByZXRhaW5lZEJ5dGVzID4gbWF4UmV0YWluZWRCeXRlcykKICAgICAgICApIHsKICAgICAgICAgICAgdmFsIChrZXksIGVudHJ5KSA9IGl0ZXJhdG9yLm5leHQoKQogICAgICAgICAgICBpZiAoa2V5ID09IHByb3RlY3RlZCB8fCAhZW50cnkuY29tcGxldGUgfHwgZW50cnkucmVhZHlMZWFzZVVudGlsID4gU3lzdGVtLm5hbm9UaW1lKCkpIGNvbnRpbnVlCiAgICAgICAgICAgIHJldGFpbmVkQnl0ZXMgLT0gZW50cnkuaW1hZ2U/LnJldGFpbmVkQnl0ZXMgPzogMAogICAgICAgICAgICBpdGVyYXRvci5yZW1vdmUoKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gY2xvc2UoKSB7CiAgICAgICAgc3luY2hyb25pemVkKHRoaXMpIHsKICAgICAgICAgICAgaWYgKGNsb3NlZCkgcmV0dXJuCiAgICAgICAgICAgIGNsb3NlZCA9IHRydWUKICAgICAgICAgICAgZW50cmllcy5jbGVhcigpCiAgICAgICAgICAgIHJldGFpbmVkQnl0ZXMgPSAwCiAgICAgICAgfQogICAgICAgIG93bmVyLmNhbmNlbCgpCiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.direct
+
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.ensureActive
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Semaphore
+import kotlinx.coroutines.sync.withPermit
+import kotlinx.coroutines.withTimeout
+import java.io.ByteArrayInputStream
+import java.io.Closeable
+
+/**
+ * WebView interception must return immediately: source scripts can themselves use
+ * WebViews. Only a completed local body is served on that shared callback thread.
+ * A small status endpoint starts/coalesces work on the owning book's IO scope.
+ */
+internal class TextReaderImageResources(
+    parent: Job,
+    private val isCurrent: () -> Boolean,
+    private val load: suspend (String) -> TextReaderImageResource,
+    private val onFailure: (String, Throwable) -> Unit = { _, _ -> },
+    private val timeoutMs: Long = 20_000,
+    private val maxEntries: Int = 128,
+    private val maxRetainedBytes: Int = 8 * 1024 * 1024
+) : Closeable {
+    private val owner = SupervisorJob(parent)
+    private val scope = CoroutineScope(owner + Dispatchers.IO)
+    private val permits = Semaphore(3)
+    private val entries = LinkedHashMap<String, Entry>(16, .75f, true)
+    private var retainedBytes = 0
+    private var closed = false
+
+    private class Entry(var complete: Boolean = false, var image: TextReaderImageResource? = null,
+                      var running: Boolean = false, var readyLeaseUntil: Long = 0)
+
+    fun state(path: String, start: Boolean = true): EpubDirectResource {
+        var queued: Entry? = null
+        val body = synchronized(this) {
+            if (closed || !owner.isActive || !isCurrent()) return@synchronized "{\"state\":\"failed\"}"
+            var entry = entries[path]
+            if (entry == null && start) {
+                trimLocked(makeRoom = true)
+                if (entries.size < maxEntries) {
+                    entry = Entry().also { entries[path] = it; queued = it }
+                }
+            }
+            when {
+                entry?.image != null -> {
+                    if (start) entry.readyLeaseUntil = System.nanoTime() + 5_000_000_000L
+                    val image = entry.image!!
+                    "{\"state\":\"ready\",\"scale\":${image.scale},\"bubble\":${image.isBubble}}"
+                }
+                entry?.complete == true -> "{\"state\":\"failed\"}"
+                else -> "{\"state\":\"pending\",\"queued\":${entry?.running != true}}"
+            }
+        }
+        queued?.let { entry ->
+            scope.launch {
+                try {
+                    val image = permits.withPermit {
+                        synchronized(this@TextReaderImageResources) { entry.running = true }
+                        withTimeout(timeoutMs) {
+                            ensureActive()
+                            check(isCurrent()) { "图片所属书籍已切换" }
+                            load(path).also { ensureActive() }
+                        }
+                    }
+                    synchronized(this@TextReaderImageResources) {
+                        if (!closed && owner.isActive && isCurrent() && entries[path] === entry) {
+                            entry.image = image
+                            entry.complete = true
+                            retainedBytes += image.retainedBytes
+                            trimLocked(protected = path)
+                        }
+                    }
+                } catch (error: Exception) {
+                    synchronized(this@TextReaderImageResources) {
+                        if (entries[path] === entry) entry.complete = true
+                    }
+                    if (error !is CancellationException) onFailure(path, error)
+                }
+            }
+        }
+        return EpubDirectResource("application/json", "UTF-8", 200, "OK",
+            mapOf("Cache-Control" to "no-store"), ByteArrayInputStream(body.toByteArray(Charsets.UTF_8)))
+    }
+
+    fun resource(path: String, headOnly: Boolean = false): EpubDirectResource? {
+        val image = synchronized(this) {
+            if (closed || !owner.isActive || !isCurrent()) null else entries[path]?.let { entry ->
+                if (!headOnly) entry.readyLeaseUntil = 0
+                entry.image
+            }
+        } ?: return null
+        return image.response(headOnly)
+    }
+
+    private fun trimLocked(makeRoom: Boolean = false, protected: String? = null) {
+        val iterator = entries.iterator()
+        while (iterator.hasNext() &&
+            (entries.size > maxEntries - (if (makeRoom) 1 else 0) || retainedBytes > maxRetainedBytes)
+        ) {
+            val (key, entry) = iterator.next()
+            if (key == protected || !entry.complete || entry.readyLeaseUntil > System.nanoTime()) continue
+            retainedBytes -= entry.image?.retainedBytes ?: 0
+            iterator.remove()
+        }
+    }
+
+    override fun close() {
+        synchronized(this) {
+            if (closed) return
+            closed = true
+            entries.clear()
+            retainedBytes = 0
+        }
+        owner.cancel()
+    }
+}

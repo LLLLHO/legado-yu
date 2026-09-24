@@ -1,1 +1,22 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LioKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBIaWdobGlnaHRSdWxlU2VhcmNoVGVzdCB7CiAgICBAVGVzdCBmdW4gZmluZHNOYW1lc0dyb3Vwc0FuZExpdGVyYWxFeHByZXNzaW9uc1dpdGhvdXRDaGFuZ2luZ09yZGVyT3JGbGFncygpIHsKICAgICAgICB2YWwgcmFiYml0ID0gSGlnaGxpZ2h0UnVsZShuYW1lID0gIueugOe6pueZveeZveWFlCIsIGdyb3VwTmFtZSA9ICJLaXRzY2giLCBrZXl3b3JkID0gIuKAnFte4oCdXSvigJ0iLCBlbmFibGVkID0gZmFsc2UpCiAgICAgICAgdmFsIGxvdHVzID0gSGlnaGxpZ2h0UnVsZShuYW1lID0gIuiNt+iKsSIsIGdyb3VwTmFtZSA9ICLoirHmnLUiLCBrZXl3b3JkID0gIuOAjC4rP+OAjSIpCiAgICAgICAgdmFsIG5hbWVkQnlLZXl3b3JkID0gSGlnaGxpZ2h0UnVsZShrZXl3b3JkID0gIuWPpuS4gOS4queZveeZveWFlCIpCiAgICAgICAgdmFsIHJ1bGVzID0gbGlzdE9mKGxvdHVzLCByYWJiaXQsIG5hbWVkQnlLZXl3b3JkKQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YocmFiYml0LCBuYW1lZEJ5S2V5d29yZCksIEhpZ2hsaWdodFJ1bGVTZWFyY2guZmlsdGVyKHJ1bGVzLCAiIOeZveeZveWFlCAiKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKHJhYmJpdCksIEhpZ2hsaWdodFJ1bGVTZWFyY2guZmlsdGVyKHJ1bGVzLCAia0l0U2NIIikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihsb3R1cyksIEhpZ2hsaWdodFJ1bGVTZWFyY2guZmlsdGVyKHJ1bGVzLCAi6Iqx5py1IikpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihyYWJiaXQpLCBIaWdobGlnaHRSdWxlU2VhcmNoLmZpbHRlcihydWxlcywgIlte4oCdXSsiKSkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKHJhYmJpdCksIEhpZ2hsaWdodFJ1bGVTZWFyY2guZmlsdGVyKHJ1bGVzLCAiWyIpKQogICAgICAgIGFzc2VydEVxdWFscyhydWxlcywgSGlnaGxpZ2h0UnVsZVNlYXJjaC5maWx0ZXIocnVsZXMsICLjgIBcblx0IikpCiAgICAgICAgYXNzZXJ0VHJ1ZShIaWdobGlnaHRSdWxlU2VhcmNoLmZpbHRlcihydWxlcywgIuayoeaciei/meadoeinhOWImSIpLmlzRW1wdHkoKSkKICAgICAgICBhc3NlcnRGYWxzZShyYWJiaXQuZW5hYmxlZCkKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKGxvdHVzLCByYWJiaXQsIG5hbWVkQnlLZXl3b3JkKSwgcnVsZXMpCiAgICB9Cn0K
+package io.legado.app.help.book.highlight
+
+import org.junit.Assert.*
+import org.junit.Test
+
+class HighlightRuleSearchTest {
+    @Test fun findsNamesGroupsAndLiteralExpressionsWithoutChangingOrderOrFlags() {
+        val rabbit = HighlightRule(name = "简约白白兔", groupName = "Kitsch", keyword = "“[^”]+”", enabled = false)
+        val lotus = HighlightRule(name = "荷花", groupName = "花朵", keyword = "「.+?」")
+        val namedByKeyword = HighlightRule(keyword = "另一个白白兔")
+        val rules = listOf(lotus, rabbit, namedByKeyword)
+        assertEquals(listOf(rabbit, namedByKeyword), HighlightRuleSearch.filter(rules, " 白白兔 "))
+        assertEquals(listOf(rabbit), HighlightRuleSearch.filter(rules, "kItScH"))
+        assertEquals(listOf(lotus), HighlightRuleSearch.filter(rules, "花朵"))
+        assertEquals(listOf(rabbit), HighlightRuleSearch.filter(rules, "[^”]+"))
+        assertEquals(listOf(rabbit), HighlightRuleSearch.filter(rules, "["))
+        assertEquals(rules, HighlightRuleSearch.filter(rules, "　\n\t"))
+        assertTrue(HighlightRuleSearch.filter(rules, "没有这条规则").isEmpty())
+        assertFalse(rabbit.enabled)
+        assertEquals(listOf(lotus, rabbit, namedByKeyword), rules)
+    }
+}

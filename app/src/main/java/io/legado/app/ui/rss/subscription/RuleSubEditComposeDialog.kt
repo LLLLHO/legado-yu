@@ -1,1 +1,467 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5zdWJzY3JpcHRpb24KCmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LkxheW91dEluZmxhdGVyCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuUGFkZGluZ1ZhbHVlcwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3BhY2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24udGV4dC5LZXlib2FyZE9wdGlvbnMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkVGV4dEZpZWxkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZFRleHRGaWVsZERlZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZUludFN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUucmVtZW1iZXJTYXZlYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Db21wb3NlVmlldwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5WaWV3Q29tcG9zaXRpb25TdHJhdGVneQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nQXJyYXlSZXNvdXJjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5yZXMuc3RyaW5nUmVzb3VyY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5pbnB1dC5LZXlib2FyZFR5cGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5zdHlsZS5UZXh0T3ZlcmZsb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LnNwCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5SdWxlU3ViCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkFwcERpYWxvZ0ZyYW1lCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkFwcERpYWxvZ1N0eWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkNvbXBvc2VEaWFsb2dGcmFnbWVudAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5BcHBEaWFsb2dTaXplCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkxlZ2Fkb01pdWl4QWN0aW9uQnV0dG9uCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLkxlZ2Fkb01pdWl4Q2FyZAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5MZWdhZG9NaXVpeFN3aXRjaAppbXBvcnQgaW8ubGVnYWRvLmFwcC51aS53aWRnZXQuY29tcG9zZS5yZW1lbWJlckFwcERpYWxvZ1N0eWxlCmltcG9ydCBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlLnRvTWl1aXhQYWxldHRlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnRvYXN0T25VaQoKY2xhc3MgUnVsZVN1YkVkaXRDb21wb3NlRGlhbG9nIDogQ29tcG9zZURpYWxvZ0ZyYWdtZW50KCkgewoKICAgIG92ZXJyaWRlIHZhbCBkaWFsb2dTaXplOiBBcHBEaWFsb2dTaXplID0gQXBwRGlhbG9nU2l6ZS5NYW5hZ2VtZW50CgogICAgcHJpdmF0ZSB2YWwgY2FsbGJhY2s6IENhbGxiYWNrPwogICAgICAgIGdldCgpID0gKHBhcmVudEZyYWdtZW50IGFzPyBDYWxsYmFjaykgPzogYWN0aXZpdHkgYXM/IENhbGxiYWNrCgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlVmlldygKICAgICAgICBpbmZsYXRlcjogTGF5b3V0SW5mbGF0ZXIsCiAgICAgICAgY29udGFpbmVyOiBWaWV3R3JvdXA/LAogICAgICAgIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPwogICAgKTogVmlldyB7CiAgICAgICAgdmFsIGluaXRpYWwgPSByZXF1aXJlQXJndW1lbnRzKCkudG9SdWxlU3ViKCkKICAgICAgICByZXR1cm4gQ29tcG9zZVZpZXcocmVxdWlyZUNvbnRleHQoKSkuYXBwbHkgewogICAgICAgICAgICBzZXRWaWV3Q29tcG9zaXRpb25TdHJhdGVneShWaWV3Q29tcG9zaXRpb25TdHJhdGVneS5EaXNwb3NlT25WaWV3VHJlZUxpZmVjeWNsZURlc3Ryb3llZCkKICAgICAgICAgICAgc2V0Q29udGVudCB7CiAgICAgICAgICAgICAgICB2YWwgdHlwZUxhYmVscyA9IHN0cmluZ0FycmF5UmVzb3VyY2UoUi5hcnJheS5ydWxlX3R5cGUpLnRvTGlzdCgpCiAgICAgICAgICAgICAgICB2YXIgdHlwZSBieSByZW1lbWJlclNhdmVhYmxlKGluaXRpYWwuaWQpIHsKICAgICAgICAgICAgICAgICAgICBtdXRhYmxlSW50U3RhdGVPZihpbml0aWFsLnR5cGUuY29lcmNlSW4oMCwgdHlwZUxhYmVscy5sYXN0SW5kZXgpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgdmFyIG5hbWUgYnkgcmVtZW1iZXJTYXZlYWJsZShpbml0aWFsLmlkKSB7IG11dGFibGVTdGF0ZU9mKGluaXRpYWwubmFtZSkgfQogICAgICAgICAgICAgICAgdmFyIHVybCBieSByZW1lbWJlclNhdmVhYmxlKGluaXRpYWwuaWQpIHsgbXV0YWJsZVN0YXRlT2YoaW5pdGlhbC51cmwpIH0KICAgICAgICAgICAgICAgIHZhciBhdXRvVXBkYXRlIGJ5IHJlbWVtYmVyU2F2ZWFibGUoaW5pdGlhbC5pZCkgewogICAgICAgICAgICAgICAgICAgIG11dGFibGVTdGF0ZU9mKGluaXRpYWwuYXV0b1VwZGF0ZSB8fCBpbml0aWFsLnVwZGF0ZUludGVydmFsID4gMCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHZhciBzaWxlbnRVcGRhdGUgYnkgcmVtZW1iZXJTYXZlYWJsZShpbml0aWFsLmlkKSB7CiAgICAgICAgICAgICAgICAgICAgbXV0YWJsZVN0YXRlT2YoaW5pdGlhbC5zaWxlbnRVcGRhdGUgJiYgKGluaXRpYWwuYXV0b1VwZGF0ZSB8fCBpbml0aWFsLnVwZGF0ZUludGVydmFsID4gMCkpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2YXIgdXBkYXRlSW50ZXJ2YWwgYnkgcmVtZW1iZXJTYXZlYWJsZShpbml0aWFsLmlkKSB7CiAgICAgICAgICAgICAgICAgICAgbXV0YWJsZVN0YXRlT2YoaW5pdGlhbC51cGRhdGVJbnRlcnZhbC5jb2VyY2VBdExlYXN0KDApLnRvU3RyaW5nKCkpCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgUnVsZVN1YkVkaXRDb250ZW50KAogICAgICAgICAgICAgICAgICAgIHR5cGVMYWJlbHMgPSB0eXBlTGFiZWxzLAogICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkVHlwZSA9IHR5cGUsCiAgICAgICAgICAgICAgICAgICAgb25UeXBlU2VsZWN0ZWQgPSB7IHR5cGUgPSBpdCB9LAogICAgICAgICAgICAgICAgICAgIG5hbWUgPSBuYW1lLAogICAgICAgICAgICAgICAgICAgIG9uTmFtZUNoYW5nZSA9IHsgbmFtZSA9IGl0IH0sCiAgICAgICAgICAgICAgICAgICAgdXJsID0gdXJsLAogICAgICAgICAgICAgICAgICAgIG9uVXJsQ2hhbmdlID0geyB1cmwgPSBpdCB9LAogICAgICAgICAgICAgICAgICAgIGF1dG9VcGRhdGUgPSBhdXRvVXBkYXRlLAogICAgICAgICAgICAgICAgICAgIG9uQXV0b1VwZGF0ZUNoYW5nZSA9IHsgY2hlY2tlZCAtPgogICAgICAgICAgICAgICAgICAgICAgICBhdXRvVXBkYXRlID0gY2hlY2tlZAogICAgICAgICAgICAgICAgICAgICAgICBpZiAoY2hlY2tlZCAmJiB1cGRhdGVJbnRlcnZhbC50b0ludE9yTnVsbCgpLm9yWmVybygpID09IDApIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZUludGVydmFsID0gIjI0IgogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGlmICghY2hlY2tlZCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2lsZW50VXBkYXRlID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZUludGVydmFsID0gIjAiCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIHNpbGVudFVwZGF0ZSA9IHNpbGVudFVwZGF0ZSwKICAgICAgICAgICAgICAgICAgICBvblNpbGVudFVwZGF0ZUNoYW5nZSA9IHsgY2hlY2tlZCAtPgogICAgICAgICAgICAgICAgICAgICAgICBpZiAoYXV0b1VwZGF0ZSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2lsZW50VXBkYXRlID0gY2hlY2tlZAogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICB1cGRhdGVJbnRlcnZhbCA9IHVwZGF0ZUludGVydmFsLAogICAgICAgICAgICAgICAgICAgIG9uVXBkYXRlSW50ZXJ2YWxDaGFuZ2UgPSB7IHRleHQgLT4KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSB0ZXh0LmZpbHRlciB7IGl0LmlzRGlnaXQoKSB9LnRha2UoNCkKICAgICAgICAgICAgICAgICAgICAgICAgdXBkYXRlSW50ZXJ2YWwgPSBub3JtYWxpemVkCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBpbnRlcnZhbCA9IG5vcm1hbGl6ZWQudG9JbnRPck51bGwoKS5vclplcm8oKQogICAgICAgICAgICAgICAgICAgICAgICBpZiAoaW50ZXJ2YWwgPT0gMCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgYXV0b1VwZGF0ZSA9IGZhbHNlCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzaWxlbnRVcGRhdGUgPSBmYWxzZQogICAgICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgYXV0b1VwZGF0ZSA9IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgb25EaXNtaXNzID0geyBkaXNtaXNzQWxsb3dpbmdTdGF0ZUxvc3MoKSB9LAogICAgICAgICAgICAgICAgICAgIG9uU2F2ZSA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHVybC5pc0JsYW5rKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHJlcXVpcmVDb250ZXh0KCkudG9hc3RPblVpKFIuc3RyaW5nLm51bGxfdXJsKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuQFJ1bGVTdWJFZGl0Q29udGVudAogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBuZXh0ID0gaW5pdGlhbC5jb3B5KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgdHlwZSA9IHR5cGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBuYW1lID0gbmFtZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHVybCA9IHVybCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGF1dG9VcGRhdGUgPSBhdXRvVXBkYXRlLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2lsZW50VXBkYXRlID0gc2lsZW50VXBkYXRlICYmIGF1dG9VcGRhdGUsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB1cGRhdGVJbnRlcnZhbCA9IGlmIChhdXRvVXBkYXRlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdXBkYXRlSW50ZXJ2YWwudG9JbnRPck51bGwoKS5vclplcm8oKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAwCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICAgICAgY2FsbGJhY2s/LnNhdmVSdWxlU3ViKG5leHQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRpc21pc3NBbGxvd2luZ1N0YXRlTG9zcygpCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQVJHX0lEID0gImlkIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFSR19OQU1FID0gIm5hbWUiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQVJHX1VSTCA9ICJ1cmwiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQVJHX1RZUEUgPSAidHlwZSIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBUkdfQ1VTVE9NX09SREVSID0gImN1c3RvbU9yZGVyIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFSR19BVVRPX1VQREFURSA9ICJhdXRvVXBkYXRlIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFSR19VUERBVEUgPSAidXBkYXRlIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFSR19VUERBVEVfSU5URVJWQUwgPSAidXBkYXRlSW50ZXJ2YWwiCiAgICAgICAgcHJpdmF0ZSBjb25zdCB2YWwgQVJHX1NJTEVOVF9VUERBVEUgPSAic2lsZW50VXBkYXRlIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFSR19KUyA9ICJqcyIKICAgICAgICBwcml2YXRlIGNvbnN0IHZhbCBBUkdfU0hPV19SVUxFID0gInNob3dSdWxlIgogICAgICAgIHByaXZhdGUgY29uc3QgdmFsIEFSR19TT1VSQ0VfVVJMID0gInNvdXJjZVVybCIKCiAgICAgICAgZnVuIGNyZWF0ZShydWxlU3ViOiBSdWxlU3ViKTogUnVsZVN1YkVkaXRDb21wb3NlRGlhbG9nIHsKICAgICAgICAgICAgcmV0dXJuIFJ1bGVTdWJFZGl0Q29tcG9zZURpYWxvZygpLmFwcGx5IHsKICAgICAgICAgICAgICAgIGFyZ3VtZW50cyA9IEJ1bmRsZSgpLmFwcGx5IHsKICAgICAgICAgICAgICAgICAgICBwdXRMb25nKEFSR19JRCwgcnVsZVN1Yi5pZCkKICAgICAgICAgICAgICAgICAgICBwdXRTdHJpbmcoQVJHX05BTUUsIHJ1bGVTdWIubmFtZSkKICAgICAgICAgICAgICAgICAgICBwdXRTdHJpbmcoQVJHX1VSTCwgcnVsZVN1Yi51cmwpCiAgICAgICAgICAgICAgICAgICAgcHV0SW50KEFSR19UWVBFLCBydWxlU3ViLnR5cGUpCiAgICAgICAgICAgICAgICAgICAgcHV0SW50KEFSR19DVVNUT01fT1JERVIsIHJ1bGVTdWIuY3VzdG9tT3JkZXIpCiAgICAgICAgICAgICAgICAgICAgcHV0Qm9vbGVhbihBUkdfQVVUT19VUERBVEUsIHJ1bGVTdWIuYXV0b1VwZGF0ZSkKICAgICAgICAgICAgICAgICAgICBwdXRMb25nKEFSR19VUERBVEUsIHJ1bGVTdWIudXBkYXRlKQogICAgICAgICAgICAgICAgICAgIHB1dEludChBUkdfVVBEQVRFX0lOVEVSVkFMLCBydWxlU3ViLnVwZGF0ZUludGVydmFsKQogICAgICAgICAgICAgICAgICAgIHB1dEJvb2xlYW4oQVJHX1NJTEVOVF9VUERBVEUsIHJ1bGVTdWIuc2lsZW50VXBkYXRlKQogICAgICAgICAgICAgICAgICAgIHB1dFN0cmluZyhBUkdfSlMsIHJ1bGVTdWIuanMpCiAgICAgICAgICAgICAgICAgICAgcHV0U3RyaW5nKEFSR19TSE9XX1JVTEUsIHJ1bGVTdWIuc2hvd1J1bGUpCiAgICAgICAgICAgICAgICAgICAgcHV0U3RyaW5nKEFSR19TT1VSQ0VfVVJMLCBydWxlU3ViLnNvdXJjZVVybCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICAgICAgcHJpdmF0ZSBmdW4gQnVuZGxlLnRvUnVsZVN1YigpOiBSdWxlU3ViIHsKICAgICAgICAgICAgcmV0dXJuIFJ1bGVTdWIoCiAgICAgICAgICAgICAgICBpZCA9IGdldExvbmcoQVJHX0lEKSwKICAgICAgICAgICAgICAgIG5hbWUgPSBnZXRTdHJpbmcoQVJHX05BTUUpLm9yRW1wdHkoKSwKICAgICAgICAgICAgICAgIHVybCA9IGdldFN0cmluZyhBUkdfVVJMKS5vckVtcHR5KCksCiAgICAgICAgICAgICAgICB0eXBlID0gZ2V0SW50KEFSR19UWVBFKSwKICAgICAgICAgICAgICAgIGN1c3RvbU9yZGVyID0gZ2V0SW50KEFSR19DVVNUT01fT1JERVIpLAogICAgICAgICAgICAgICAgYXV0b1VwZGF0ZSA9IGdldEJvb2xlYW4oQVJHX0FVVE9fVVBEQVRFKSwKICAgICAgICAgICAgICAgIHVwZGF0ZSA9IGdldExvbmcoQVJHX1VQREFURSksCiAgICAgICAgICAgICAgICB1cGRhdGVJbnRlcnZhbCA9IGdldEludChBUkdfVVBEQVRFX0lOVEVSVkFMKSwKICAgICAgICAgICAgICAgIHNpbGVudFVwZGF0ZSA9IGdldEJvb2xlYW4oQVJHX1NJTEVOVF9VUERBVEUpLAogICAgICAgICAgICAgICAganMgPSBnZXRTdHJpbmcoQVJHX0pTKSwKICAgICAgICAgICAgICAgIHNob3dSdWxlID0gZ2V0U3RyaW5nKEFSR19TSE9XX1JVTEUpLAogICAgICAgICAgICAgICAgc291cmNlVXJsID0gZ2V0U3RyaW5nKEFSR19TT1VSQ0VfVVJMKQogICAgICAgICAgICApCiAgICAgICAgfQogICAgfQoKICAgIGludGVyZmFjZSBDYWxsYmFjayB7CiAgICAgICAgZnVuIHNhdmVSdWxlU3ViKHJ1bGVTdWI6IFJ1bGVTdWIsIG9uU2F2ZWQ6ICgpIC0+IFVuaXQpCiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFJ1bGVTdWJFZGl0Q29udGVudCgKICAgIHR5cGVMYWJlbHM6IExpc3Q8U3RyaW5nPiwKICAgIHNlbGVjdGVkVHlwZTogSW50LAogICAgb25UeXBlU2VsZWN0ZWQ6IChJbnQpIC0+IFVuaXQsCiAgICBuYW1lOiBTdHJpbmcsCiAgICBvbk5hbWVDaGFuZ2U6IChTdHJpbmcpIC0+IFVuaXQsCiAgICB1cmw6IFN0cmluZywKICAgIG9uVXJsQ2hhbmdlOiAoU3RyaW5nKSAtPiBVbml0LAogICAgYXV0b1VwZGF0ZTogQm9vbGVhbiwKICAgIG9uQXV0b1VwZGF0ZUNoYW5nZTogKEJvb2xlYW4pIC0+IFVuaXQsCiAgICBzaWxlbnRVcGRhdGU6IEJvb2xlYW4sCiAgICBvblNpbGVudFVwZGF0ZUNoYW5nZTogKEJvb2xlYW4pIC0+IFVuaXQsCiAgICB1cGRhdGVJbnRlcnZhbDogU3RyaW5nLAogICAgb25VcGRhdGVJbnRlcnZhbENoYW5nZTogKFN0cmluZykgLT4gVW5pdCwKICAgIG9uRGlzbWlzczogKCkgLT4gVW5pdCwKICAgIG9uU2F2ZTogKCkgLT4gVW5pdAopIHsKICAgIHZhbCBzdHlsZSA9IHJlbWVtYmVyQXBwRGlhbG9nU3R5bGUoKQogICAgdmFsIHBhbGV0dGUgPSBzdHlsZS50b01pdWl4UGFsZXR0ZSgpCiAgICBBcHBEaWFsb2dGcmFtZSgKICAgICAgICB0aXRsZSA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnJ1bGVfc3Vic2NyaXB0aW9uKSwKICAgICAgICBjb250ZW50ID0gewogICAgICAgICAgICBDb2x1bW4oCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDEwLmRwKQogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIFJ1bGVTdWJUeXBlUm93KAogICAgICAgICAgICAgICAgICAgIGxhYmVscyA9IHR5cGVMYWJlbHMsCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0ZWRUeXBlID0gc2VsZWN0ZWRUeXBlLAogICAgICAgICAgICAgICAgICAgIG9uVHlwZVNlbGVjdGVkID0gb25UeXBlU2VsZWN0ZWQsCiAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBzdHlsZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgUnVsZVN1YlRleHRGaWVsZCgKICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IG5hbWUsCiAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IG9uTmFtZUNoYW5nZSwKICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLm5hbWUpLAogICAgICAgICAgICAgICAgICAgIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gc3R5bGUKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIFJ1bGVTdWJUZXh0RmllbGQoCiAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSB1cmwsCiAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IG9uVXJsQ2hhbmdlLAogICAgICAgICAgICAgICAgICAgIGxhYmVsID0gIlVybCIsCiAgICAgICAgICAgICAgICAgICAgc2luZ2xlTGluZSA9IHRydWUsCiAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBzdHlsZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgUnVsZVN1YlN3aXRjaFJvdygKICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gc3RyaW5nUmVzb3VyY2UoUi5zdHJpbmcuYXV0b191cGRhdGUpLAogICAgICAgICAgICAgICAgICAgIGNoZWNrZWQgPSBhdXRvVXBkYXRlLAogICAgICAgICAgICAgICAgICAgIGVuYWJsZWQgPSB0cnVlLAogICAgICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IG9uQXV0b1VwZGF0ZUNoYW5nZSwKICAgICAgICAgICAgICAgICAgICBzdHlsZSA9IHN0eWxlCiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBSdWxlU3ViU3dpdGNoUm93KAogICAgICAgICAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5zaWxlbnRfdXBkYXRlKSwKICAgICAgICAgICAgICAgICAgICBjaGVja2VkID0gc2lsZW50VXBkYXRlLAogICAgICAgICAgICAgICAgICAgIGVuYWJsZWQgPSBhdXRvVXBkYXRlLAogICAgICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IG9uU2lsZW50VXBkYXRlQ2hhbmdlLAogICAgICAgICAgICAgICAgICAgIHN0eWxlID0gc3R5bGUKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgIFJ1bGVTdWJJbnRlcnZhbEZpZWxkKAogICAgICAgICAgICAgICAgICAgIHZhbHVlID0gdXBkYXRlSW50ZXJ2YWwsCiAgICAgICAgICAgICAgICAgICAgZW5hYmxlZCA9IGF1dG9VcGRhdGUsCiAgICAgICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IG9uVXBkYXRlSW50ZXJ2YWxDaGFuZ2UsCiAgICAgICAgICAgICAgICAgICAgc3R5bGUgPSBzdHlsZQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfSwKICAgICAgICBhY3Rpb25zID0gewogICAgICAgICAgICBMZWdhZG9NaXVpeEFjdGlvbkJ1dHRvbigKICAgICAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5jYW5jZWwpLAogICAgICAgICAgICAgICAgcGFsZXR0ZSA9IHBhbGV0dGUsCiAgICAgICAgICAgICAgICBvbkNsaWNrID0gb25EaXNtaXNzLAogICAgICAgICAgICAgICAgY29ybmVyUmFkaXVzID0gc3R5bGUuYWN0aW9uUmFkaXVzCiAgICAgICAgICAgICkKICAgICAgICAgICAgU3BhY2VyKG1vZGlmaWVyID0gTW9kaWZpZXIud2lkdGgoOC5kcCkpCiAgICAgICAgICAgIExlZ2Fkb01pdWl4QWN0aW9uQnV0dG9uKAogICAgICAgICAgICAgICAgdGV4dCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLmFjdGlvbl9zYXZlKSwKICAgICAgICAgICAgICAgIHBhbGV0dGUgPSBwYWxldHRlLAogICAgICAgICAgICAgICAgb25DbGljayA9IG9uU2F2ZSwKICAgICAgICAgICAgICAgIHByaW1hcnkgPSB0cnVlLAogICAgICAgICAgICAgICAgY29ybmVyUmFkaXVzID0gc3R5bGUuYWN0aW9uUmFkaXVzCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICApCn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFJ1bGVTdWJUeXBlUm93KAogICAgbGFiZWxzOiBMaXN0PFN0cmluZz4sCiAgICBzZWxlY3RlZFR5cGU6IEludCwKICAgIG9uVHlwZVNlbGVjdGVkOiAoSW50KSAtPiBVbml0LAogICAgc3R5bGU6IEFwcERpYWxvZ1N0eWxlCikgewogICAgQ29sdW1uKHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg2LmRwKSkgewogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy5ib29rX3R5cGUpLAogICAgICAgICAgICBjb2xvciA9IHN0eWxlLnNlY29uZGFyeVRleHQsCiAgICAgICAgICAgIGZvbnRTaXplID0gMTIuc3AsCiAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0Lk1lZGl1bQogICAgICAgICkKICAgICAgICBSb3coCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAgICAgICAgIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApCiAgICAgICAgKSB7CiAgICAgICAgICAgIGxhYmVscy5mb3JFYWNoSW5kZXhlZCB7IGluZGV4LCBsYWJlbCAtPgogICAgICAgICAgICAgICAgdmFsIHNlbGVjdGVkID0gaW5kZXggPT0gc2VsZWN0ZWRUeXBlCiAgICAgICAgICAgICAgICBMZWdhZG9NaXVpeENhcmQoCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllcgogICAgICAgICAgICAgICAgICAgICAgICAud2VpZ2h0KDFmKQogICAgICAgICAgICAgICAgICAgICAgICAuY2xpY2thYmxlIHsgb25UeXBlU2VsZWN0ZWQoaW5kZXgpIH0sCiAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBpZiAoc2VsZWN0ZWQpIHsKICAgICAgICAgICAgICAgICAgICAgICAgc3R5bGUuYWNjZW50LmNvcHkoYWxwaGEgPSAwLjE2ZikKICAgICAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgICAgICBzdHlsZS5maWVsZFN1cmZhY2UKICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIGNvbnRlbnRDb2xvciA9IGlmIChzZWxlY3RlZCkgc3R5bGUuYWNjZW50IGVsc2Ugc3R5bGUucHJpbWFyeVRleHQsCiAgICAgICAgICAgICAgICAgICAgY29ybmVyUmFkaXVzID0gc3R5bGUuYWN0aW9uUmFkaXVzLAogICAgICAgICAgICAgICAgICAgIGluc2lkZVBhZGRpbmcgPSBQYWRkaW5nVmFsdWVzKGhvcml6b250YWwgPSA4LmRwLCB2ZXJ0aWNhbCA9IDkuZHApCiAgICAgICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICB0ZXh0ID0gbGFiZWwsCiAgICAgICAgICAgICAgICAgICAgICAgIGNvbG9yID0gaWYgKHNlbGVjdGVkKSBzdHlsZS5hY2NlbnQgZWxzZSBzdHlsZS5wcmltYXJ5VGV4dCwKICAgICAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMy5zcCwKICAgICAgICAgICAgICAgICAgICAgICAgZm9udFdlaWdodCA9IGlmIChzZWxlY3RlZCkgRm9udFdlaWdodC5TZW1pQm9sZCBlbHNlIEZvbnRXZWlnaHQuTWVkaXVtLAogICAgICAgICAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgICAgICAgICAgICAgIG92ZXJmbG93ID0gVGV4dE92ZXJmbG93LkVsbGlwc2lzCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBSdWxlU3ViVGV4dEZpZWxkKAogICAgdmFsdWU6IFN0cmluZywKICAgIG9uVmFsdWVDaGFuZ2U6IChTdHJpbmcpIC0+IFVuaXQsCiAgICBsYWJlbDogU3RyaW5nLAogICAgc3R5bGU6IEFwcERpYWxvZ1N0eWxlLAogICAgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIsCiAgICBzaW5nbGVMaW5lOiBCb29sZWFuID0gZmFsc2UsCiAgICBlbmFibGVkOiBCb29sZWFuID0gdHJ1ZSwKICAgIGtleWJvYXJkVHlwZTogS2V5Ym9hcmRUeXBlID0gS2V5Ym9hcmRUeXBlLlRleHQKKSB7CiAgICBDb2x1bW4oCiAgICAgICAgbW9kaWZpZXIgPSBtb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNS5kcCkKICAgICkgewogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSBsYWJlbCwKICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5zZWNvbmRhcnlUZXh0LAogICAgICAgICAgICBmb250U2l6ZSA9IDEyLnNwLAogICAgICAgICAgICBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5NZWRpdW0KICAgICAgICApCiAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAgICAgICAgIHZhbHVlID0gdmFsdWUsCiAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSBvblZhbHVlQ2hhbmdlLAogICAgICAgICAgICBlbmFibGVkID0gZW5hYmxlZCwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICAgICAgc2luZ2xlTGluZSA9IHNpbmdsZUxpbmUsCiAgICAgICAgICAgIGtleWJvYXJkT3B0aW9ucyA9IEtleWJvYXJkT3B0aW9ucyhrZXlib2FyZFR5cGUgPSBrZXlib2FyZFR5cGUpLAogICAgICAgICAgICB0ZXh0U3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keU1lZGl1bS5jb3B5KAogICAgICAgICAgICAgICAgY29sb3IgPSBzdHlsZS5wcmltYXJ5VGV4dCwKICAgICAgICAgICAgICAgIGZvbnRGYW1pbHkgPSBzdHlsZS5ib2R5Rm9udEZhbWlseQogICAgICAgICAgICApLAogICAgICAgICAgICBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZShzdHlsZS5hY3Rpb25SYWRpdXMpLAogICAgICAgICAgICBjb2xvcnMgPSBPdXRsaW5lZFRleHRGaWVsZERlZmF1bHRzLmNvbG9ycygKICAgICAgICAgICAgICAgIGZvY3VzZWRUZXh0Q29sb3IgPSBzdHlsZS5wcmltYXJ5VGV4dCwKICAgICAgICAgICAgICAgIHVuZm9jdXNlZFRleHRDb2xvciA9IHN0eWxlLnByaW1hcnlUZXh0LAogICAgICAgICAgICAgICAgZGlzYWJsZWRUZXh0Q29sb3IgPSBzdHlsZS5zZWNvbmRhcnlUZXh0LAogICAgICAgICAgICAgICAgZm9jdXNlZENvbnRhaW5lckNvbG9yID0gc3R5bGUuZmllbGRTdXJmYWNlLAogICAgICAgICAgICAgICAgdW5mb2N1c2VkQ29udGFpbmVyQ29sb3IgPSBzdHlsZS5maWVsZFN1cmZhY2UsCiAgICAgICAgICAgICAgICBkaXNhYmxlZENvbnRhaW5lckNvbG9yID0gc3R5bGUuZmllbGRTdXJmYWNlLmNvcHkoYWxwaGEgPSAwLjU4ZiksCiAgICAgICAgICAgICAgICBjdXJzb3JDb2xvciA9IHN0eWxlLmFjY2VudCwKICAgICAgICAgICAgICAgIGZvY3VzZWRCb3JkZXJDb2xvciA9IHN0eWxlLmFjY2VudC5jb3B5KGFscGhhID0gMC41NWYpLAogICAgICAgICAgICAgICAgdW5mb2N1c2VkQm9yZGVyQ29sb3IgPSBzdHlsZS5zdHJva2UsCiAgICAgICAgICAgICAgICBkaXNhYmxlZEJvcmRlckNvbG9yID0gc3R5bGUuc3Ryb2tlLmNvcHkoYWxwaGEgPSAwLjM4ZiksCiAgICAgICAgICAgICAgICBmb2N1c2VkTGFiZWxDb2xvciA9IHN0eWxlLmFjY2VudCwKICAgICAgICAgICAgICAgIHVuZm9jdXNlZExhYmVsQ29sb3IgPSBzdHlsZS5zZWNvbmRhcnlUZXh0LAogICAgICAgICAgICAgICAgZm9jdXNlZFBsYWNlaG9sZGVyQ29sb3IgPSBzdHlsZS5zZWNvbmRhcnlUZXh0LAogICAgICAgICAgICAgICAgdW5mb2N1c2VkUGxhY2Vob2xkZXJDb2xvciA9IHN0eWxlLnNlY29uZGFyeVRleHQKICAgICAgICAgICAgKQogICAgICAgICkKICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gUnVsZVN1YlN3aXRjaFJvdygKICAgIHRleHQ6IFN0cmluZywKICAgIGNoZWNrZWQ6IEJvb2xlYW4sCiAgICBlbmFibGVkOiBCb29sZWFuLAogICAgb25DaGVja2VkQ2hhbmdlOiAoQm9vbGVhbikgLT4gVW5pdCwKICAgIHN0eWxlOiBBcHBEaWFsb2dTdHlsZQopIHsKICAgIHZhbCBwYWxldHRlID0gc3R5bGUudG9NaXVpeFBhbGV0dGUoKQogICAgTGVnYWRvTWl1aXhDYXJkKAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIKICAgICAgICAgICAgLmZpbGxNYXhXaWR0aCgpCiAgICAgICAgICAgIC5jbGlja2FibGUoZW5hYmxlZCA9IGVuYWJsZWQpIHsgb25DaGVja2VkQ2hhbmdlKCFjaGVja2VkKSB9LAogICAgICAgIGNvbG9yID0gc3R5bGUuZmllbGRTdXJmYWNlLAogICAgICAgIGNvbnRlbnRDb2xvciA9IHN0eWxlLnByaW1hcnlUZXh0LAogICAgICAgIGNvcm5lclJhZGl1cyA9IHN0eWxlLmFjdGlvblJhZGl1cywKICAgICAgICBpbnNpZGVQYWRkaW5nID0gUGFkZGluZ1ZhbHVlcyhob3Jpem9udGFsID0gMTMuZHAsIHZlcnRpY2FsID0gMTAuZHApCiAgICApIHsKICAgICAgICBSb3codmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSkgewogICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAgdGV4dCA9IHRleHQsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZiksCiAgICAgICAgICAgICAgICBjb2xvciA9IHdoZW4gewogICAgICAgICAgICAgICAgICAgICFlbmFibGVkIC0+IHN0eWxlLnNlY29uZGFyeVRleHQuY29weShhbHBoYSA9IDAuNThmKQogICAgICAgICAgICAgICAgICAgIGNoZWNrZWQgLT4gc3R5bGUucHJpbWFyeVRleHQKICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IHN0eWxlLnNlY29uZGFyeVRleHQKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBmb250U2l6ZSA9IDE0LnNwLAogICAgICAgICAgICAgICAgZm9udFdlaWdodCA9IGlmIChjaGVja2VkKSBGb250V2VpZ2h0LlNlbWlCb2xkIGVsc2UgRm9udFdlaWdodC5NZWRpdW0sCiAgICAgICAgICAgICAgICBtYXhMaW5lcyA9IDEsCiAgICAgICAgICAgICAgICBvdmVyZmxvdyA9IFRleHRPdmVyZmxvdy5FbGxpcHNpcwogICAgICAgICAgICApCiAgICAgICAgICAgIFNwYWNlcihtb2RpZmllciA9IE1vZGlmaWVyLndpZHRoKDEwLmRwKSkKICAgICAgICAgICAgTGVnYWRvTWl1aXhTd2l0Y2goCiAgICAgICAgICAgICAgICBjaGVja2VkID0gY2hlY2tlZCwKICAgICAgICAgICAgICAgIG9uQ2hlY2tlZENoYW5nZSA9IG9uQ2hlY2tlZENoYW5nZSwKICAgICAgICAgICAgICAgIGVuYWJsZWQgPSBlbmFibGVkLAogICAgICAgICAgICAgICAgcGFsZXR0ZSA9IHBhbGV0dGUKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gUnVsZVN1YkludGVydmFsRmllbGQoCiAgICB2YWx1ZTogU3RyaW5nLAogICAgZW5hYmxlZDogQm9vbGVhbiwKICAgIG9uVmFsdWVDaGFuZ2U6IChTdHJpbmcpIC0+IFVuaXQsCiAgICBzdHlsZTogQXBwRGlhbG9nU3R5bGUKKSB7CiAgICBSb3coCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lkdGgoKSwKICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5Cb3R0b20sCiAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoOC5kcCkKICAgICkgewogICAgICAgIFJ1bGVTdWJUZXh0RmllbGQoCiAgICAgICAgICAgIHZhbHVlID0gdmFsdWUsCiAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSBvblZhbHVlQ2hhbmdlLAogICAgICAgICAgICBsYWJlbCA9IHN0cmluZ1Jlc291cmNlKFIuc3RyaW5nLnVwZGF0ZV9pbnRlcnZhbCksCiAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIud2VpZ2h0KDFmKSwKICAgICAgICAgICAgc2luZ2xlTGluZSA9IHRydWUsCiAgICAgICAgICAgIGVuYWJsZWQgPSBlbmFibGVkLAogICAgICAgICAgICBrZXlib2FyZFR5cGUgPSBLZXlib2FyZFR5cGUuTnVtYmVyLAogICAgICAgICAgICBzdHlsZSA9IHN0eWxlCiAgICAgICAgKQogICAgICAgIFRleHQoCiAgICAgICAgICAgIHRleHQgPSBzdHJpbmdSZXNvdXJjZShSLnN0cmluZy50aW1lX2hvdXIpLAogICAgICAgICAgICBjb2xvciA9IGlmIChlbmFibGVkKSBzdHlsZS5wcmltYXJ5VGV4dCBlbHNlIHN0eWxlLnNlY29uZGFyeVRleHQuY29weShhbHBoYSA9IDAuNThmKSwKICAgICAgICAgICAgZm9udFNpemUgPSAxNC5zcCwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKGJvdHRvbSA9IDE0LmRwKQogICAgICAgICkKICAgIH0KfQoKcHJpdmF0ZSBmdW4gSW50Py5vclplcm8oKTogSW50ID0gdGhpcyA/OiAwCg==
+package io.legado.app.ui.rss.subscription
+
+import android.os.Bundle
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.ComposeView
+import androidx.compose.ui.platform.ViewCompositionStrategy
+import androidx.compose.ui.res.stringArrayResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import io.legado.app.R
+import io.legado.app.data.entities.RuleSub
+import io.legado.app.ui.widget.compose.AppDialogFrame
+import io.legado.app.ui.widget.compose.AppDialogStyle
+import io.legado.app.ui.widget.compose.ComposeDialogFragment
+import io.legado.app.ui.widget.compose.AppDialogSize
+import io.legado.app.ui.widget.compose.LegadoMiuixActionButton
+import io.legado.app.ui.widget.compose.LegadoMiuixCard
+import io.legado.app.ui.widget.compose.LegadoMiuixSwitch
+import io.legado.app.ui.widget.compose.rememberAppDialogStyle
+import io.legado.app.ui.widget.compose.toMiuixPalette
+import io.legado.app.utils.toastOnUi
+
+class RuleSubEditComposeDialog : ComposeDialogFragment() {
+
+    override val dialogSize: AppDialogSize = AppDialogSize.Management
+
+    private val callback: Callback?
+        get() = (parentFragment as? Callback) ?: activity as? Callback
+
+    override fun onCreateView(
+        inflater: LayoutInflater,
+        container: ViewGroup?,
+        savedInstanceState: Bundle?
+    ): View {
+        val initial = requireArguments().toRuleSub()
+        return ComposeView(requireContext()).apply {
+            setViewCompositionStrategy(ViewCompositionStrategy.DisposeOnViewTreeLifecycleDestroyed)
+            setContent {
+                val typeLabels = stringArrayResource(R.array.rule_type).toList()
+                var type by rememberSaveable(initial.id) {
+                    mutableIntStateOf(initial.type.coerceIn(0, typeLabels.lastIndex))
+                }
+                var name by rememberSaveable(initial.id) { mutableStateOf(initial.name) }
+                var url by rememberSaveable(initial.id) { mutableStateOf(initial.url) }
+                var autoUpdate by rememberSaveable(initial.id) {
+                    mutableStateOf(initial.autoUpdate || initial.updateInterval > 0)
+                }
+                var silentUpdate by rememberSaveable(initial.id) {
+                    mutableStateOf(initial.silentUpdate && (initial.autoUpdate || initial.updateInterval > 0))
+                }
+                var updateInterval by rememberSaveable(initial.id) {
+                    mutableStateOf(initial.updateInterval.coerceAtLeast(0).toString())
+                }
+
+                RuleSubEditContent(
+                    typeLabels = typeLabels,
+                    selectedType = type,
+                    onTypeSelected = { type = it },
+                    name = name,
+                    onNameChange = { name = it },
+                    url = url,
+                    onUrlChange = { url = it },
+                    autoUpdate = autoUpdate,
+                    onAutoUpdateChange = { checked ->
+                        autoUpdate = checked
+                        if (checked && updateInterval.toIntOrNull().orZero() == 0) {
+                            updateInterval = "24"
+                        }
+                        if (!checked) {
+                            silentUpdate = false
+                            updateInterval = "0"
+                        }
+                    },
+                    silentUpdate = silentUpdate,
+                    onSilentUpdateChange = { checked ->
+                        if (autoUpdate) {
+                            silentUpdate = checked
+                        }
+                    },
+                    updateInterval = updateInterval,
+                    onUpdateIntervalChange = { text ->
+                        val normalized = text.filter { it.isDigit() }.take(4)
+                        updateInterval = normalized
+                        val interval = normalized.toIntOrNull().orZero()
+                        if (interval == 0) {
+                            autoUpdate = false
+                            silentUpdate = false
+                        } else {
+                            autoUpdate = true
+                        }
+                    },
+                    onDismiss = { dismissAllowingStateLoss() },
+                    onSave = {
+                        if (url.isBlank()) {
+                            requireContext().toastOnUi(R.string.null_url)
+                            return@RuleSubEditContent
+                        }
+                        val next = initial.copy(
+                            type = type,
+                            name = name,
+                            url = url,
+                            autoUpdate = autoUpdate,
+                            silentUpdate = silentUpdate && autoUpdate,
+                            updateInterval = if (autoUpdate) {
+                                updateInterval.toIntOrNull().orZero()
+                            } else {
+                                0
+                            }
+                        )
+                        callback?.saveRuleSub(next) {
+                            dismissAllowingStateLoss()
+                        }
+                    }
+                )
+            }
+        }
+    }
+
+    companion object {
+        private const val ARG_ID = "id"
+        private const val ARG_NAME = "name"
+        private const val ARG_URL = "url"
+        private const val ARG_TYPE = "type"
+        private const val ARG_CUSTOM_ORDER = "customOrder"
+        private const val ARG_AUTO_UPDATE = "autoUpdate"
+        private const val ARG_UPDATE = "update"
+        private const val ARG_UPDATE_INTERVAL = "updateInterval"
+        private const val ARG_SILENT_UPDATE = "silentUpdate"
+        private const val ARG_JS = "js"
+        private const val ARG_SHOW_RULE = "showRule"
+        private const val ARG_SOURCE_URL = "sourceUrl"
+
+        fun create(ruleSub: RuleSub): RuleSubEditComposeDialog {
+            return RuleSubEditComposeDialog().apply {
+                arguments = Bundle().apply {
+                    putLong(ARG_ID, ruleSub.id)
+                    putString(ARG_NAME, ruleSub.name)
+                    putString(ARG_URL, ruleSub.url)
+                    putInt(ARG_TYPE, ruleSub.type)
+                    putInt(ARG_CUSTOM_ORDER, ruleSub.customOrder)
+                    putBoolean(ARG_AUTO_UPDATE, ruleSub.autoUpdate)
+                    putLong(ARG_UPDATE, ruleSub.update)
+                    putInt(ARG_UPDATE_INTERVAL, ruleSub.updateInterval)
+                    putBoolean(ARG_SILENT_UPDATE, ruleSub.silentUpdate)
+                    putString(ARG_JS, ruleSub.js)
+                    putString(ARG_SHOW_RULE, ruleSub.showRule)
+                    putString(ARG_SOURCE_URL, ruleSub.sourceUrl)
+                }
+            }
+        }
+
+        private fun Bundle.toRuleSub(): RuleSub {
+            return RuleSub(
+                id = getLong(ARG_ID),
+                name = getString(ARG_NAME).orEmpty(),
+                url = getString(ARG_URL).orEmpty(),
+                type = getInt(ARG_TYPE),
+                customOrder = getInt(ARG_CUSTOM_ORDER),
+                autoUpdate = getBoolean(ARG_AUTO_UPDATE),
+                update = getLong(ARG_UPDATE),
+                updateInterval = getInt(ARG_UPDATE_INTERVAL),
+                silentUpdate = getBoolean(ARG_SILENT_UPDATE),
+                js = getString(ARG_JS),
+                showRule = getString(ARG_SHOW_RULE),
+                sourceUrl = getString(ARG_SOURCE_URL)
+            )
+        }
+    }
+
+    interface Callback {
+        fun saveRuleSub(ruleSub: RuleSub, onSaved: () -> Unit)
+    }
+}
+
+@Composable
+private fun RuleSubEditContent(
+    typeLabels: List<String>,
+    selectedType: Int,
+    onTypeSelected: (Int) -> Unit,
+    name: String,
+    onNameChange: (String) -> Unit,
+    url: String,
+    onUrlChange: (String) -> Unit,
+    autoUpdate: Boolean,
+    onAutoUpdateChange: (Boolean) -> Unit,
+    silentUpdate: Boolean,
+    onSilentUpdateChange: (Boolean) -> Unit,
+    updateInterval: String,
+    onUpdateIntervalChange: (String) -> Unit,
+    onDismiss: () -> Unit,
+    onSave: () -> Unit
+) {
+    val style = rememberAppDialogStyle()
+    val palette = style.toMiuixPalette()
+    AppDialogFrame(
+        title = stringResource(R.string.rule_subscription),
+        content = {
+            Column(
+                modifier = Modifier.fillMaxWidth(),
+                verticalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                RuleSubTypeRow(
+                    labels = typeLabels,
+                    selectedType = selectedType,
+                    onTypeSelected = onTypeSelected,
+                    style = style
+                )
+                RuleSubTextField(
+                    value = name,
+                    onValueChange = onNameChange,
+                    label = stringResource(R.string.name),
+                    singleLine = true,
+                    style = style
+                )
+                RuleSubTextField(
+                    value = url,
+                    onValueChange = onUrlChange,
+                    label = "Url",
+                    singleLine = true,
+                    style = style
+                )
+                RuleSubSwitchRow(
+                    text = stringResource(R.string.auto_update),
+                    checked = autoUpdate,
+                    enabled = true,
+                    onCheckedChange = onAutoUpdateChange,
+                    style = style
+                )
+                RuleSubSwitchRow(
+                    text = stringResource(R.string.silent_update),
+                    checked = silentUpdate,
+                    enabled = autoUpdate,
+                    onCheckedChange = onSilentUpdateChange,
+                    style = style
+                )
+                RuleSubIntervalField(
+                    value = updateInterval,
+                    enabled = autoUpdate,
+                    onValueChange = onUpdateIntervalChange,
+                    style = style
+                )
+            }
+        },
+        actions = {
+            LegadoMiuixActionButton(
+                text = stringResource(R.string.cancel),
+                palette = palette,
+                onClick = onDismiss,
+                cornerRadius = style.actionRadius
+            )
+            Spacer(modifier = Modifier.width(8.dp))
+            LegadoMiuixActionButton(
+                text = stringResource(R.string.action_save),
+                palette = palette,
+                onClick = onSave,
+                primary = true,
+                cornerRadius = style.actionRadius
+            )
+        }
+    )
+}
+
+@Composable
+private fun RuleSubTypeRow(
+    labels: List<String>,
+    selectedType: Int,
+    onTypeSelected: (Int) -> Unit,
+    style: AppDialogStyle
+) {
+    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Text(
+            text = stringResource(R.string.book_type),
+            color = style.secondaryText,
+            fontSize = 12.sp,
+            fontWeight = FontWeight.Medium
+        )
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            labels.forEachIndexed { index, label ->
+                val selected = index == selectedType
+                LegadoMiuixCard(
+                    modifier = Modifier
+                        .weight(1f)
+                        .clickable { onTypeSelected(index) },
+                    color = if (selected) {
+                        style.accent.copy(alpha = 0.16f)
+                    } else {
+                        style.fieldSurface
+                    },
+                    contentColor = if (selected) style.accent else style.primaryText,
+                    cornerRadius = style.actionRadius,
+                    insidePadding = PaddingValues(horizontal = 8.dp, vertical = 9.dp)
+                ) {
+                    Text(
+                        text = label,
+                        color = if (selected) style.accent else style.primaryText,
+                        fontSize = 13.sp,
+                        fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun RuleSubTextField(
+    value: String,
+    onValueChange: (String) -> Unit,
+    label: String,
+    style: AppDialogStyle,
+    modifier: Modifier = Modifier,
+    singleLine: Boolean = false,
+    enabled: Boolean = true,
+    keyboardType: KeyboardType = KeyboardType.Text
+) {
+    Column(
+        modifier = modifier.fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(5.dp)
+    ) {
+        Text(
+            text = label,
+            color = style.secondaryText,
+            fontSize = 12.sp,
+            fontWeight = FontWeight.Medium
+        )
+        OutlinedTextField(
+            value = value,
+            onValueChange = onValueChange,
+            enabled = enabled,
+            modifier = Modifier.fillMaxWidth(),
+            singleLine = singleLine,
+            keyboardOptions = KeyboardOptions(keyboardType = keyboardType),
+            textStyle = MaterialTheme.typography.bodyMedium.copy(
+                color = style.primaryText,
+                fontFamily = style.bodyFontFamily
+            ),
+            shape = RoundedCornerShape(style.actionRadius),
+            colors = OutlinedTextFieldDefaults.colors(
+                focusedTextColor = style.primaryText,
+                unfocusedTextColor = style.primaryText,
+                disabledTextColor = style.secondaryText,
+                focusedContainerColor = style.fieldSurface,
+                unfocusedContainerColor = style.fieldSurface,
+                disabledContainerColor = style.fieldSurface.copy(alpha = 0.58f),
+                cursorColor = style.accent,
+                focusedBorderColor = style.accent.copy(alpha = 0.55f),
+                unfocusedBorderColor = style.stroke,
+                disabledBorderColor = style.stroke.copy(alpha = 0.38f),
+                focusedLabelColor = style.accent,
+                unfocusedLabelColor = style.secondaryText,
+                focusedPlaceholderColor = style.secondaryText,
+                unfocusedPlaceholderColor = style.secondaryText
+            )
+        )
+    }
+}
+
+@Composable
+private fun RuleSubSwitchRow(
+    text: String,
+    checked: Boolean,
+    enabled: Boolean,
+    onCheckedChange: (Boolean) -> Unit,
+    style: AppDialogStyle
+) {
+    val palette = style.toMiuixPalette()
+    LegadoMiuixCard(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(enabled = enabled) { onCheckedChange(!checked) },
+        color = style.fieldSurface,
+        contentColor = style.primaryText,
+        cornerRadius = style.actionRadius,
+        insidePadding = PaddingValues(horizontal = 13.dp, vertical = 10.dp)
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                text = text,
+                modifier = Modifier.weight(1f),
+                color = when {
+                    !enabled -> style.secondaryText.copy(alpha = 0.58f)
+                    checked -> style.primaryText
+                    else -> style.secondaryText
+                },
+                fontSize = 14.sp,
+                fontWeight = if (checked) FontWeight.SemiBold else FontWeight.Medium,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+            Spacer(modifier = Modifier.width(10.dp))
+            LegadoMiuixSwitch(
+                checked = checked,
+                onCheckedChange = onCheckedChange,
+                enabled = enabled,
+                palette = palette
+            )
+        }
+    }
+}
+
+@Composable
+private fun RuleSubIntervalField(
+    value: String,
+    enabled: Boolean,
+    onValueChange: (String) -> Unit,
+    style: AppDialogStyle
+) {
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        verticalAlignment = Alignment.Bottom,
+        horizontalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        RuleSubTextField(
+            value = value,
+            onValueChange = onValueChange,
+            label = stringResource(R.string.update_interval),
+            modifier = Modifier.weight(1f),
+            singleLine = true,
+            enabled = enabled,
+            keyboardType = KeyboardType.Number,
+            style = style
+        )
+        Text(
+            text = stringResource(R.string.time_hour),
+            color = if (enabled) style.primaryText else style.secondaryText.copy(alpha = 0.58f),
+            fontSize = 14.sp,
+            modifier = Modifier.padding(bottom = 14.dp)
+        )
+    }
+}
+
+private fun Int?.orZero(): Int = this ?: 0

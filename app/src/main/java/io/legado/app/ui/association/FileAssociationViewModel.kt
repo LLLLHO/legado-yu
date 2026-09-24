@@ -1,1 +1,121 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmFzc29jaWF0aW9uCgppbXBvcnQgYW5kcm9pZC5hcHAuQXBwbGljYXRpb24KaW1wb3J0IGFuZHJvaWQubmV0LlVyaQppbXBvcnQgYW5kcm9pZHgubGlmZWN5Y2xlLk11dGFibGVMaXZlRGF0YQppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBMb2cKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwUGF0dGVybgppbXBvcnQgaW8ubGVnYWRvLmFwcC5jb25zdGFudC5BcHBQYXR0ZXJuLmJvb2tGaWxlUmVnZXgKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuYm9vay5oaWdobGlnaHQuSGlnaGxpZ2h0SW1wb3J0CmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5Mb2NhbEJvb2sKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuKgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5jb21wcmVzcy5aaXBVdGlscwoKY2xhc3MgRmlsZUFzc29jaWF0aW9uVmlld01vZGVsKGFwcGxpY2F0aW9uOiBBcHBsaWNhdGlvbikgOiBCYXNlQXNzb2NpYXRpb25WaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKICAgIHZhbCBpbXBvcnRCb29rTGl2ZURhdGEgPSBNdXRhYmxlTGl2ZURhdGE8VXJpPigpCiAgICB2YWwgaW1wb3J0UmVkVGhlbWVMaXZlRGF0YSA9IE11dGFibGVMaXZlRGF0YTxVcmk+KCkKICAgIHZhbCBpbXBvcnRIaWdobGlnaHRMaXZlRGF0YSA9IE11dGFibGVMaXZlRGF0YTxVcmk+KCkKICAgIHZhbCBpbXBvcnRCdWJibGVMaXZlRGF0YSA9IE11dGFibGVMaXZlRGF0YTxVcmk+KCkKICAgIHZhbCBvbkxpbmVJbXBvcnRMaXZlID0gTXV0YWJsZUxpdmVEYXRhPFVyaT4oKQogICAgdmFsIG9wZW5Cb29rTGl2ZURhdGEgPSBNdXRhYmxlTGl2ZURhdGE8Qm9vaz4oKQogICAgdmFsIG5vdFN1cHBvcnRlZExpdmVEYXRhID0gTXV0YWJsZUxpdmVEYXRhPFBhaXI8VXJpLCBTdHJpbmc+PigpCgogICAgZnVuIGRpc3BhdGNoSW50ZW50KHVyaTogVXJpKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIC8v5aaC5p6c5piv5pmu6YCa55qEdXJs77yM6ZyA6KaB5qC55o2u6L+U5Zue55qE5YaF5a655Yik5pat5piv5LuA5LmICiAgICAgICAgICAgIGlmICh1cmkuaXNDb250ZW50U2NoZW1lKCkgfHwgdXJpLmlzRmlsZVNjaGVtZSgpKSB7CiAgICAgICAgICAgICAgICB2YWwgZmlsZURvYyA9IEZpbGVEb2MuZnJvbVVyaSh1cmksIGZhbHNlKQogICAgICAgICAgICAgICAgdmFsIGZpbGVOYW1lID0gZmlsZURvYy5uYW1lCiAgICAgICAgICAgICAgICBpZiAoSGlnaGxpZ2h0SW1wb3J0LmlzSGlnaGxpZ2h0RmlsZShmaWxlRG9jKSkgewogICAgICAgICAgICAgICAgICAgIGltcG9ydEhpZ2hsaWdodExpdmVEYXRhLnBvc3RWYWx1ZShmaWxlRG9jLnVyaSkKICAgICAgICAgICAgICAgICAgICByZXR1cm5AZXhlY3V0ZQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGZpbGVOYW1lLmVuZHNXaXRoKCIucmVkIiwgaWdub3JlQ2FzZSA9IHRydWUpKSB7CiAgICAgICAgICAgICAgICAgICAgaW1wb3J0UmVkVGhlbWVMaXZlRGF0YS5wb3N0VmFsdWUoZmlsZURvYy51cmkpCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuQGV4ZWN1dGUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChmaWxlTmFtZS5tYXRjaGVzKEFwcFBhdHRlcm4uYXJjaGl2ZUZpbGVSZWdleCkpIHsKICAgICAgICAgICAgICAgICAgICBpZiAoZmlsZU5hbWUuZW5kc1dpdGgoIi56aXAiLCBpZ25vcmVDYXNlID0gdHJ1ZSkgJiYgaXNUaGVtZVppcChmaWxlRG9jKSkgewogICAgICAgICAgICAgICAgICAgICAgICBpbXBvcnRSZWRUaGVtZUxpdmVEYXRhLnBvc3RWYWx1ZShmaWxlRG9jLnVyaSkKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuQGV4ZWN1dGUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgaWYgKGZpbGVOYW1lLmVuZHNXaXRoKCIuemlwIiwgaWdub3JlQ2FzZSA9IHRydWUpICYmIGlzQnViYmxlWmlwKGZpbGVEb2MpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGltcG9ydEJ1YmJsZUxpdmVEYXRhLnBvc3RWYWx1ZShmaWxlRG9jLnVyaSkKICAgICAgICAgICAgICAgICAgICAgICAgcmV0dXJuQGV4ZWN1dGUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgQXJjaGl2ZVV0aWxzLmRlQ29tcHJlc3MoZmlsZURvYywgQXJjaGl2ZVV0aWxzLlRFTVBfUEFUSCkgewogICAgICAgICAgICAgICAgICAgICAgICBpdC5tYXRjaGVzKGJvb2tGaWxlUmVnZXgpIHx8IGl0LmVuZHNXaXRoKCIucmVkIiwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgICAgICAgICAgICAgfS5mb3JFYWNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgZGlzcGF0Y2goRmlsZURvYy5mcm9tRmlsZShpdCkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICBkaXNwYXRjaChmaWxlRG9jKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgb25MaW5lSW1wb3J0TGl2ZS5wb3N0VmFsdWUodXJpKQogICAgICAgICAgICB9CiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgaXQucHJpbnRPbkRlYnVnKCkKICAgICAgICAgICAgdmFsIG1zZyA9ICLml6Dms5XmiZPlvIDmlofku7ZcbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iCiAgICAgICAgICAgIGVycm9yTGl2ZS5wb3N0VmFsdWUobXNnKQogICAgICAgICAgICBBcHBMb2cucHV0KG1zZywgaXQpCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGRpc3BhdGNoKGZpbGVEb2M6IEZpbGVEb2MpIHsKICAgICAgICBpZiAoSGlnaGxpZ2h0SW1wb3J0LmlzSGlnaGxpZ2h0RmlsZShmaWxlRG9jKSkgewogICAgICAgICAgICBpbXBvcnRIaWdobGlnaHRMaXZlRGF0YS5wb3N0VmFsdWUoZmlsZURvYy51cmkpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBpZiAoZmlsZURvYy5vcGVuSW5wdXRTdHJlYW0oKS5nZXRPck51bGwoKS5pc0pzb24oKSkgewogICAgICAgICAgICAgICAgaW1wb3J0SnNvbihmaWxlRG9jLnVyaSkKICAgICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgfS5vbkZhaWx1cmUgewogICAgICAgICAgICBpdC5wcmludE9uRGVidWcoKQogICAgICAgICAgICBBcHBMb2cucHV0KCLlsJ3or5Xlr7zlhaXkuLpKU09O5paH5Lu25aSx6LSlXG4ke2l0LmxvY2FsaXplZE1lc3NhZ2V9IiwgaXQpCiAgICAgICAgfQogICAgICAgIGlmIChmaWxlRG9jLm5hbWUuZW5kc1dpdGgoIi5yZWQiLCBpZ25vcmVDYXNlID0gdHJ1ZSkpIHsKICAgICAgICAgICAgaW1wb3J0UmVkVGhlbWVMaXZlRGF0YS5wb3N0VmFsdWUoZmlsZURvYy51cmkpCiAgICAgICAgICAgIHJldHVybgogICAgICAgIH0KICAgICAgICBpZiAoZmlsZURvYy5uYW1lLm1hdGNoZXMoYm9va0ZpbGVSZWdleCkpIHsKICAgICAgICAgICAgaW1wb3J0Qm9va0xpdmVEYXRhLnBvc3RWYWx1ZShmaWxlRG9jLnVyaSkKICAgICAgICAgICAgcmV0dXJuCiAgICAgICAgfQogICAgICAgIG5vdFN1cHBvcnRlZExpdmVEYXRhLnBvc3RWYWx1ZShQYWlyKGZpbGVEb2MudXJpLCBmaWxlRG9jLm5hbWUpKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGlzVGhlbWVaaXAoZmlsZURvYzogRmlsZURvYyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBmaWxlRG9jLm9wZW5JbnB1dFN0cmVhbSgpLmdldE9yVGhyb3coKS51c2UgeyBpbnB1dCAtPgogICAgICAgICAgICAgICAgWmlwVXRpbHMuZ2V0RmlsZXNOYW1lKGlucHV0KSB7IHRydWUgfS5hbnkgeyBuYW1lIC0+CiAgICAgICAgICAgICAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBuYW1lLnJlcGxhY2UoJ1xcJywgJy8nKS50cmltKCcvJykKICAgICAgICAgICAgICAgICAgICBub3JtYWxpemVkLmVuZHNXaXRoKCIvdGhlbWUuanNvbiIsIGlnbm9yZUNhc2UgPSB0cnVlKSB8fAogICAgICAgICAgICAgICAgICAgICAgICBub3JtYWxpemVkLmVxdWFscygidGhlbWUuanNvbiIsIGlnbm9yZUNhc2UgPSB0cnVlKSB8fAogICAgICAgICAgICAgICAgICAgICAgICBub3JtYWxpemVkLmVuZHNXaXRoKCIvYXBwZWFyYW5jZV9raXQuanNvbiIsIGlnbm9yZUNhc2UgPSB0cnVlKSB8fAogICAgICAgICAgICAgICAgICAgICAgICBub3JtYWxpemVkLmVxdWFscygiYXBwZWFyYW5jZV9raXQuanNvbiIsIGlnbm9yZUNhc2UgPSB0cnVlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfS5nZXRPckRlZmF1bHQoZmFsc2UpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNCdWJibGVaaXAoZmlsZURvYzogRmlsZURvYyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICBmaWxlRG9jLm9wZW5JbnB1dFN0cmVhbSgpLmdldE9yVGhyb3coKS51c2UgeyBpbnB1dCAtPgogICAgICAgICAgICAgICAgWmlwVXRpbHMuZ2V0RmlsZXNOYW1lKGlucHV0KSB7IHRydWUgfS5hbnkgeyBuYW1lIC0+CiAgICAgICAgICAgICAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBuYW1lLnJlcGxhY2UoJ1xcJywgJy8nKS50cmltKCcvJykKICAgICAgICAgICAgICAgICAgICBub3JtYWxpemVkLmVuZHNXaXRoKCIvYnViYmxlLmpzb24iLCBpZ25vcmVDYXNlID0gdHJ1ZSkgfHwKICAgICAgICAgICAgICAgICAgICAgICAgbm9ybWFsaXplZC5lcXVhbHMoImJ1YmJsZS5qc29uIiwgaWdub3JlQ2FzZSA9IHRydWUpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9LmdldE9yRGVmYXVsdChmYWxzZSkKICAgIH0KCiAgICBmdW4gaW1wb3J0Qm9vayh1cmk6IFVyaSkgewogICAgICAgIHZhbCBib29rID0gTG9jYWxCb29rLmltcG9ydEZpbGUodXJpKQogICAgICAgIG9wZW5Cb29rTGl2ZURhdGEucG9zdFZhbHVlKGJvb2spCiAgICB9Cn0K
+package io.legado.app.ui.association
+
+import android.app.Application
+import android.net.Uri
+import androidx.lifecycle.MutableLiveData
+import io.legado.app.constant.AppLog
+import io.legado.app.constant.AppPattern
+import io.legado.app.constant.AppPattern.bookFileRegex
+import io.legado.app.data.entities.Book
+import io.legado.app.help.book.highlight.HighlightImport
+import io.legado.app.model.localBook.LocalBook
+import io.legado.app.utils.*
+import io.legado.app.utils.compress.ZipUtils
+
+class FileAssociationViewModel(application: Application) : BaseAssociationViewModel(application) {
+    val importBookLiveData = MutableLiveData<Uri>()
+    val importRedThemeLiveData = MutableLiveData<Uri>()
+    val importHighlightLiveData = MutableLiveData<Uri>()
+    val importBubbleLiveData = MutableLiveData<Uri>()
+    val onLineImportLive = MutableLiveData<Uri>()
+    val openBookLiveData = MutableLiveData<Book>()
+    val notSupportedLiveData = MutableLiveData<Pair<Uri, String>>()
+
+    fun dispatchIntent(uri: Uri) {
+        execute {
+            //如果是普通的url，需要根据返回的内容判断是什么
+            if (uri.isContentScheme() || uri.isFileScheme()) {
+                val fileDoc = FileDoc.fromUri(uri, false)
+                val fileName = fileDoc.name
+                if (HighlightImport.isHighlightFile(fileDoc)) {
+                    importHighlightLiveData.postValue(fileDoc.uri)
+                    return@execute
+                }
+                if (fileName.endsWith(".red", ignoreCase = true)) {
+                    importRedThemeLiveData.postValue(fileDoc.uri)
+                    return@execute
+                }
+                if (fileName.matches(AppPattern.archiveFileRegex)) {
+                    if (fileName.endsWith(".zip", ignoreCase = true) && isThemeZip(fileDoc)) {
+                        importRedThemeLiveData.postValue(fileDoc.uri)
+                        return@execute
+                    }
+                    if (fileName.endsWith(".zip", ignoreCase = true) && isBubbleZip(fileDoc)) {
+                        importBubbleLiveData.postValue(fileDoc.uri)
+                        return@execute
+                    }
+                    ArchiveUtils.deCompress(fileDoc, ArchiveUtils.TEMP_PATH) {
+                        it.matches(bookFileRegex) || it.endsWith(".red", ignoreCase = true)
+                    }.forEach {
+                        dispatch(FileDoc.fromFile(it))
+                    }
+                } else {
+                    dispatch(fileDoc)
+                }
+            } else {
+                onLineImportLive.postValue(uri)
+            }
+        }.onError {
+            it.printOnDebug()
+            val msg = "无法打开文件\n${it.localizedMessage}"
+            errorLive.postValue(msg)
+            AppLog.put(msg, it)
+        }
+    }
+
+    private fun dispatch(fileDoc: FileDoc) {
+        if (HighlightImport.isHighlightFile(fileDoc)) {
+            importHighlightLiveData.postValue(fileDoc.uri)
+            return
+        }
+        kotlin.runCatching {
+            if (fileDoc.openInputStream().getOrNull().isJson()) {
+                importJson(fileDoc.uri)
+                return
+            }
+        }.onFailure {
+            it.printOnDebug()
+            AppLog.put("尝试导入为JSON文件失败\n${it.localizedMessage}", it)
+        }
+        if (fileDoc.name.endsWith(".red", ignoreCase = true)) {
+            importRedThemeLiveData.postValue(fileDoc.uri)
+            return
+        }
+        if (fileDoc.name.matches(bookFileRegex)) {
+            importBookLiveData.postValue(fileDoc.uri)
+            return
+        }
+        notSupportedLiveData.postValue(Pair(fileDoc.uri, fileDoc.name))
+    }
+
+    private fun isThemeZip(fileDoc: FileDoc): Boolean {
+        return kotlin.runCatching {
+            fileDoc.openInputStream().getOrThrow().use { input ->
+                ZipUtils.getFilesName(input) { true }.any { name ->
+                    val normalized = name.replace('\\', '/').trim('/')
+                    normalized.endsWith("/theme.json", ignoreCase = true) ||
+                        normalized.equals("theme.json", ignoreCase = true) ||
+                        normalized.endsWith("/appearance_kit.json", ignoreCase = true) ||
+                        normalized.equals("appearance_kit.json", ignoreCase = true)
+                }
+            }
+        }.getOrDefault(false)
+    }
+
+    private fun isBubbleZip(fileDoc: FileDoc): Boolean {
+        return kotlin.runCatching {
+            fileDoc.openInputStream().getOrThrow().use { input ->
+                ZipUtils.getFilesName(input) { true }.any { name ->
+                    val normalized = name.replace('\\', '/').trim('/')
+                    normalized.endsWith("/bubble.json", ignoreCase = true) ||
+                        normalized.equals("bubble.json", ignoreCase = true)
+                }
+            }
+        }.getOrDefault(false)
+    }
+
+    fun importBook(uri: Uri) {
+        val book = LocalBook.importFile(uri)
+        openBookLiveData.postValue(book)
+    }
+}

@@ -1,1 +1,24 @@
-aW1wb3J0IHsgZGVmaW5lU3RvcmUgfSBmcm9tICdwaW5pYScKCmV4cG9ydCBjb25zdCB1c2VDb25uZWN0aW9uU3RvcmUgPSBkZWZpbmVTdG9yZSgnY29ubmVjdGlvbicsIHsKICBzdGF0ZTogKCkgPT4gewogICAgcmV0dXJuIHsKICAgICAgY29ubmVjdFN0YXR1czogJ+ato+WcqOi/nuaOpeWQjuerr+acjeWKoeWZqOKApuKApicsCiAgICAgIGNvbm5lY3RUeXBlOiAncHJpbWFyeScgYXMgJ3ByaW1hcnknIHwgJ3N1Y2Nlc3MnIHwgJ2RhbmdlcicsCiAgICAgIG5ld0Nvbm5lY3Q6IGZhbHNlLAogICAgfQogIH0sCiAgYWN0aW9uczogewogICAgc2V0Q29ubmVjdFN0YXR1cyhjb25uZWN0U3RhdHVzOiBzdHJpbmcpIHsKICAgICAgaWYgKHRoaXMubmV3Q29ubmVjdCA9PT0gdHJ1ZSkgcmV0dXJuCiAgICAgIHRoaXMuY29ubmVjdFN0YXR1cyA9IGNvbm5lY3RTdGF0dXMKICAgIH0sCiAgICBzZXRDb25uZWN0VHlwZShjb25uZWN0VHlwZTogJ3ByaW1hcnknIHwgJ3N1Y2Nlc3MnIHwgJ2RhbmdlcicpIHsKICAgICAgaWYgKHRoaXMubmV3Q29ubmVjdCA9PT0gdHJ1ZSkgcmV0dXJuCiAgICAgIHRoaXMuY29ubmVjdFR5cGUgPSBjb25uZWN0VHlwZQogICAgfSwKICAgIHNldE5ld0Nvbm5lY3QobmV3Q29ubmVjdDogYm9vbGVhbikgewogICAgICB0aGlzLm5ld0Nvbm5lY3QgPSBuZXdDb25uZWN0CiAgICB9LAogIH0sCn0pCg==
+import { defineStore } from 'pinia'
+
+export const useConnectionStore = defineStore('connection', {
+  state: () => {
+    return {
+      connectStatus: '正在连接后端服务器……',
+      connectType: 'primary' as 'primary' | 'success' | 'danger',
+      newConnect: false,
+    }
+  },
+  actions: {
+    setConnectStatus(connectStatus: string) {
+      if (this.newConnect === true) return
+      this.connectStatus = connectStatus
+    },
+    setConnectType(connectType: 'primary' | 'success' | 'danger') {
+      if (this.newConnect === true) return
+      this.connectType = connectType
+    },
+    setNewConnect(newConnect: boolean) {
+      this.newConnect = newConnect
+    },
+  },
+})

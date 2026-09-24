@@ -1,1 +1,64 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnV0aWxzCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuQml0bWFwCmltcG9ydCBqYXZhLmlvLkZpbGUKaW1wb3J0IGphdmEuaW8uRmlsZU91dHB1dFN0cmVhbQppbXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAoKb2JqZWN0IEltYWdlUHJvY2Vzc1V0aWxzIHsKCiAgICBmdW4gc2F2ZUJpdG1hcFRvRmlsZSgKICAgICAgICBjb250ZXh0OiBDb250ZXh0LAogICAgICAgIGJpdG1hcDogQml0bWFwLAogICAgICAgIGFzcGVjdFdpZHRoOiBJbnQsCiAgICAgICAgYXNwZWN0SGVpZ2h0OiBJbnQsCiAgICAgICAgZGlyTmFtZTogU3RyaW5nLAogICAgICAgIHByZWZpeDogU3RyaW5nLAogICAgICAgIHRhcmdldFdpZHRoOiBJbnQgPSAxNjAwLAogICAgICAgIG91dHB1dFBhdGg6IFN0cmluZz8gPSBudWxsCiAgICApOiBTdHJpbmc/IHsKICAgICAgICB2YWwgc2FmZUFzcGVjdFdpZHRoID0gYXNwZWN0V2lkdGguY29lcmNlQXRMZWFzdCgxKQogICAgICAgIHZhbCBzYWZlQXNwZWN0SGVpZ2h0ID0gYXNwZWN0SGVpZ2h0LmNvZXJjZUF0TGVhc3QoMSkKICAgICAgICB2YWwgc2FmZVRhcmdldFdpZHRoID0gdGFyZ2V0V2lkdGguY29lcmNlQXRMZWFzdCgxMjgpCiAgICAgICAgdmFsIHRhcmdldEhlaWdodCA9IChzYWZlVGFyZ2V0V2lkdGggKiBzYWZlQXNwZWN0SGVpZ2h0LnRvRmxvYXQoKSAvIHNhZmVBc3BlY3RXaWR0aCkKICAgICAgICAgICAgLnJvdW5kVG9JbnQoKQogICAgICAgICAgICAuY29lcmNlQXRMZWFzdCgxMjgpCiAgICAgICAgdmFsIHNjYWxlZCA9IGlmIChiaXRtYXAud2lkdGggIT0gc2FmZVRhcmdldFdpZHRoIHx8IGJpdG1hcC5oZWlnaHQgIT0gdGFyZ2V0SGVpZ2h0KSB7CiAgICAgICAgICAgIEJpdG1hcC5jcmVhdGVTY2FsZWRCaXRtYXAoYml0bWFwLCBzYWZlVGFyZ2V0V2lkdGgsIHRhcmdldEhlaWdodCwgdHJ1ZSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBiaXRtYXAKICAgICAgICB9CiAgICAgICAgdmFsIGV4dGVuc2lvbiA9IHNjYWxlZC5wcmVmZXJyZWRDb3ZlckV4dGVuc2lvbigpCiAgICAgICAgdmFsIGZpbGUgPSBpZiAob3V0cHV0UGF0aC5pc051bGxPckJsYW5rKCkpIHsKICAgICAgICAgICAgdmFsIGRpciA9IGNvbnRleHQuZXh0ZXJuYWxGaWxlcy5nZXRGaWxlKGRpck5hbWUpLmFwcGx5IHsgbWtkaXJzKCkgfQogICAgICAgICAgICBGaWxlKGRpciwgIiR7cHJlZml4fV8ke1N5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpfS4kZXh0ZW5zaW9uIikKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBGaWxlKG91dHB1dFBhdGgpLndpdGhFeHRlbnNpb24oZXh0ZW5zaW9uKS5hcHBseSB7CiAgICAgICAgICAgICAgICBwYXJlbnRGaWxlPy5ta2RpcnMoKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIEZpbGVPdXRwdXRTdHJlYW0oZmlsZSkudXNlIHsKICAgICAgICAgICAgc2NhbGVkLmNvbXByZXNzUHJlc2VydmluZ0FscGhhKGl0LCA5MikKICAgICAgICB9CiAgICAgICAgaWYgKHNjYWxlZCAhPT0gYml0bWFwKSBzY2FsZWQucmVjeWNsZSgpCiAgICAgICAgcmV0dXJuIGZpbGUuYWJzb2x1dGVQYXRoCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gRmlsZS53aXRoRXh0ZW5zaW9uKGV4dGVuc2lvbjogU3RyaW5nKTogRmlsZSB7CiAgICAgICAgaWYgKHRoaXMuZXh0ZW5zaW9uLmVxdWFscyhleHRlbnNpb24sIGlnbm9yZUNhc2UgPSB0cnVlKSkgewogICAgICAgICAgICByZXR1cm4gdGhpcwogICAgICAgIH0KICAgICAgICByZXR1cm4gRmlsZShwYXJlbnRGaWxlLCAiJG5hbWVXaXRob3V0RXh0ZW5zaW9uLiRleHRlbnNpb24iKQogICAgfQoKICAgIGZ1biBjYWxjdWxhdGVTYW1wbGVTaXplKHdpZHRoOiBJbnQsIGhlaWdodDogSW50LCB0YXJnZXRXaWR0aDogSW50LCB0YXJnZXRIZWlnaHQ6IEludCk6IEludCB7CiAgICAgICAgdmFyIHNhbXBsZVNpemUgPSAxCiAgICAgICAgd2hpbGUgKHdpZHRoIC8gKHNhbXBsZVNpemUgKiAyKSA+PSB0YXJnZXRXaWR0aCAmJgogICAgICAgICAgICBoZWlnaHQgLyAoc2FtcGxlU2l6ZSAqIDIpID49IHRhcmdldEhlaWdodAogICAgICAgICkgewogICAgICAgICAgICBzYW1wbGVTaXplICo9IDIKICAgICAgICB9CiAgICAgICAgcmV0dXJuIHNhbXBsZVNpemUKICAgIH0KfQo=
+package io.legado.app.utils
+
+import android.content.Context
+import android.graphics.Bitmap
+import java.io.File
+import java.io.FileOutputStream
+import kotlin.math.roundToInt
+
+object ImageProcessUtils {
+
+    fun saveBitmapToFile(
+        context: Context,
+        bitmap: Bitmap,
+        aspectWidth: Int,
+        aspectHeight: Int,
+        dirName: String,
+        prefix: String,
+        targetWidth: Int = 1600,
+        outputPath: String? = null
+    ): String? {
+        val safeAspectWidth = aspectWidth.coerceAtLeast(1)
+        val safeAspectHeight = aspectHeight.coerceAtLeast(1)
+        val safeTargetWidth = targetWidth.coerceAtLeast(128)
+        val targetHeight = (safeTargetWidth * safeAspectHeight.toFloat() / safeAspectWidth)
+            .roundToInt()
+            .coerceAtLeast(128)
+        val scaled = if (bitmap.width != safeTargetWidth || bitmap.height != targetHeight) {
+            Bitmap.createScaledBitmap(bitmap, safeTargetWidth, targetHeight, true)
+        } else {
+            bitmap
+        }
+        val extension = scaled.preferredCoverExtension()
+        val file = if (outputPath.isNullOrBlank()) {
+            val dir = context.externalFiles.getFile(dirName).apply { mkdirs() }
+            File(dir, "${prefix}_${System.currentTimeMillis()}.$extension")
+        } else {
+            File(outputPath).withExtension(extension).apply {
+                parentFile?.mkdirs()
+            }
+        }
+        FileOutputStream(file).use {
+            scaled.compressPreservingAlpha(it, 92)
+        }
+        if (scaled !== bitmap) scaled.recycle()
+        return file.absolutePath
+    }
+
+    private fun File.withExtension(extension: String): File {
+        if (this.extension.equals(extension, ignoreCase = true)) {
+            return this
+        }
+        return File(parentFile, "$nameWithoutExtension.$extension")
+    }
+
+    fun calculateSampleSize(width: Int, height: Int, targetWidth: Int, targetHeight: Int): Int {
+        var sampleSize = 1
+        while (width / (sampleSize * 2) >= targetWidth &&
+            height / (sampleSize * 2) >= targetHeight
+        ) {
+            sampleSize *= 2
+        }
+        return sampleSize
+    }
+}

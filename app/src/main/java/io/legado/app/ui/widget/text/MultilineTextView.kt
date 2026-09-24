@@ -1,1 +1,32 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC50ZXh0CgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWQudXRpbC5BdHRyaWJ1dGVTZXQKaW1wb3J0IGFuZHJvaWR4LmFwcGNvbXBhdC53aWRnZXQuQXBwQ29tcGF0VGV4dFZpZXcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubGliLnRoZW1lLnVpVHlwZWZhY2UKCmNsYXNzIE11bHRpbGluZVRleHRWaWV3KGNvbnRleHQ6IENvbnRleHQsIGF0dHJzOiBBdHRyaWJ1dGVTZXQ/KSA6CiAgICBBcHBDb21wYXRUZXh0Vmlldyhjb250ZXh0LCBhdHRycykgewoKICAgIGluaXQgewogICAgICAgIGlmICghaXNJbkVkaXRNb2RlKSB7CiAgICAgICAgICAgIHR5cGVmYWNlID0gY29udGV4dC51aVR5cGVmYWNlKCkKICAgICAgICB9CiAgICAgICAgaWYgKEJ1aWxkLlZFUlNJT04uU0RLX0lOVCA+PSBCdWlsZC5WRVJTSU9OX0NPREVTLlRJUkFNSVNVKSB7CiAgICAgICAgICAgIGlzRmFsbGJhY2tMaW5lU3BhY2luZyA9IGZhbHNlCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbk1lYXN1cmUod2lkdGhNZWFzdXJlU3BlYzogSW50LCBoZWlnaHRNZWFzdXJlU3BlYzogSW50KSB7CiAgICAgICAgdmFsIGhlaWdodFNpemUgPSBNZWFzdXJlU3BlYy5nZXRTaXplKGhlaWdodE1lYXN1cmVTcGVjKQogICAgICAgIGNhbGN1bGF0ZUxpbmVzKGhlaWdodFNpemUpCiAgICAgICAgc3VwZXIub25NZWFzdXJlKHdpZHRoTWVhc3VyZVNwZWMsIGhlaWdodE1lYXN1cmVTcGVjKQogICAgfQoKICAgIHByaXZhdGUgZnVuIGNhbGN1bGF0ZUxpbmVzKG1lYXN1cmVkSGVpZ2h0OiBJbnQpIHsKICAgICAgICB2YWwgbEhlaWdodCA9IGxpbmVIZWlnaHQKICAgICAgICB2YWwgbGluZXMgPSBtZWFzdXJlZEhlaWdodCAvIGxIZWlnaHQKICAgICAgICBzZXRMaW5lcyhsaW5lcykKICAgIH0KfQo=
+package io.legado.app.ui.widget.text
+
+import android.content.Context
+import android.os.Build
+import android.util.AttributeSet
+import androidx.appcompat.widget.AppCompatTextView
+import io.legado.app.lib.theme.uiTypeface
+
+class MultilineTextView(context: Context, attrs: AttributeSet?) :
+    AppCompatTextView(context, attrs) {
+
+    init {
+        if (!isInEditMode) {
+            typeface = context.uiTypeface()
+        }
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            isFallbackLineSpacing = false
+        }
+    }
+
+    override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+        val heightSize = MeasureSpec.getSize(heightMeasureSpec)
+        calculateLines(heightSize)
+        super.onMeasure(widthMeasureSpec, heightMeasureSpec)
+    }
+
+    private fun calculateLines(measuredHeight: Int) {
+        val lHeight = lineHeight
+        val lines = measuredHeight / lHeight
+        setLines(lines)
+    }
+}

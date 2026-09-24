@@ -1,1 +1,233 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZAoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBpby5sZWdhZG8uYXBwLmNvbnN0YW50LlByZWZlcktleQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5HU09OCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLmdldFByZWZTdHJpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0UHJlZlN0cmluZ1NldAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wdXRQcmVmU3RyaW5nCmltcG9ydCBqYXZhLm5ldC5VUkxFbmNvZGVyCgpvYmplY3QgQ29udGVudFNlbGVjdENvbmZpZyB7CgogICAgY29uc3QgdmFsIEFDVElPTl9XRUJfU0VBUkNIID0gIndlYl9zZWFyY2giCiAgICBjb25zdCB2YWwgQUNUSU9OX1JFUExBQ0UgPSAicmVwbGFjZSIKICAgIGNvbnN0IHZhbCBBQ1RJT05fQ09QWSA9ICJjb3B5IgogICAgY29uc3QgdmFsIEFDVElPTl9CT09LTUFSSyA9ICJib29rbWFyayIKICAgIGNvbnN0IHZhbCBBQ1RJT05fQUxPVUQgPSAiYWxvdWQiCiAgICBjb25zdCB2YWwgQUNUSU9OX0RJQ1QgPSAiZGljdCIKICAgIGNvbnN0IHZhbCBBQ1RJT05fQVNLX0FJID0gImFza19haSIKICAgIGNvbnN0IHZhbCBBQ1RJT05fR0VORVJBVEVfSU1BR0UgPSAiZ2VuZXJhdGVfaW1hZ2UiCiAgICBjb25zdCB2YWwgQUNUSU9OX1NIQVJFX0lNQUdFID0gInNoYXJlX2ltYWdlIgoKICAgIHByaXZhdGUgdmFsIGxlZ2FjeURlZmF1bHRBY3Rpb25zID0gc2V0T2YoCiAgICAgICAgQUNUSU9OX1JFUExBQ0UsCiAgICAgICAgQUNUSU9OX0NPUFksCiAgICAgICAgQUNUSU9OX0JPT0tNQVJLLAogICAgICAgIEFDVElPTl9BTE9VRCwKICAgICAgICBBQ1RJT05fRElDVCwKICAgICAgICBBQ1RJT05fQVNLX0FJLAogICAgICAgIEFDVElPTl9HRU5FUkFURV9JTUFHRQogICAgKQoKICAgIHByaXZhdGUgdmFsIGRlZmF1bHRBY3Rpb25zQmVmb3JlU2hhcmUgPSBzZXRPZigKICAgICAgICBBQ1RJT05fV0VCX1NFQVJDSCwKICAgICAgICBBQ1RJT05fUkVQTEFDRSwKICAgICAgICBBQ1RJT05fQ09QWSwKICAgICAgICBBQ1RJT05fQk9PS01BUkssCiAgICAgICAgQUNUSU9OX0FMT1VELAogICAgICAgIEFDVElPTl9ESUNULAogICAgICAgIEFDVElPTl9BU0tfQUksCiAgICAgICAgQUNUSU9OX0dFTkVSQVRFX0lNQUdFCiAgICApCgogICAgdmFsIGRlZmF1bHRBY3Rpb25zID0gc2V0T2YoCiAgICAgICAgQUNUSU9OX1dFQl9TRUFSQ0gsCiAgICAgICAgQUNUSU9OX1JFUExBQ0UsCiAgICAgICAgQUNUSU9OX0NPUFksCiAgICAgICAgQUNUSU9OX0JPT0tNQVJLLAogICAgICAgIEFDVElPTl9BTE9VRCwKICAgICAgICBBQ1RJT05fRElDVCwKICAgICAgICBBQ1RJT05fU0hBUkVfSU1BR0UKICAgICkKCiAgICB2YWwgZGVmYXVsdE9wZW5WYWx1ZXMgPSBsaXN0T2YoIiIsIEFDVElPTl9XRUJfU0VBUkNILCBBQ1RJT05fRElDVCkKICAgIC8vIOmYheivu1lV77ya6ZqQ6JeP6YCJ5Lit5paH5a2X6I+c5Y2V6YeM55qEIEFJIOWKqOS9nAogICAgcHJpdmF0ZSB2YWwgcmVtb3ZlZEFjdGlvbklkcyA9IHNldE9mKEFDVElPTl9BU0tfQUksIEFDVElPTl9HRU5FUkFURV9JTUFHRSkKCiAgICBkYXRhIGNsYXNzIFNlYXJjaEVuZ2luZSgKICAgICAgICB2YWwgaWQ6IFN0cmluZyA9ICIiLAogICAgICAgIHZhbCBuYW1lOiBTdHJpbmcgPSAiIiwKICAgICAgICB2YWwgdXJsOiBTdHJpbmcgPSAiIiwKICAgICAgICB2YWwgaGlkZUNzczogU3RyaW5nPyA9IG51bGwKICAgICkKCiAgICBwcml2YXRlIHZhbCBkZWZhdWx0QmluZ0hpZGVDc3MgPSAiIiIKICAgICAgICBoZWFkZXIjYl9oZWFkZXIsCiAgICAgICAgI2JfaGVhZGVyLAogICAgICAgICNzYl9mb3JtLAogICAgICAgICNiX3NlYXJjaGJveEZvcm0sCiAgICAgICAgLmJfc2VhcmNoYm94Rm9ybSwKICAgICAgICAuYl9zZWFyY2hib3gsCiAgICAgICAgLmJfc2NvcGViYXIsCiAgICAgICAgI2VzdF9zd2l0Y2ggewogICAgICAgICAgICBkaXNwbGF5OiBub25lICFpbXBvcnRhbnQ7CiAgICAgICAgfQogICAgIiIiLnRyaW1JbmRlbnQoKQoKICAgIHByaXZhdGUgdmFsIGRlZmF1bHRCYWlkdUhpZGVDc3MgPSAiIiIKICAgICAgICAuc2UtcGFnZS1oZCwKICAgICAgICAuc2UtcGFnZS1oZC1maXhlZCwKICAgICAgICAuc2UtcmVzdWx0cy10b3AsCiAgICAgICAgLnNlLWhlYWQtdGFibGluaywKICAgICAgICAuc2UtaGVhZC1sb2dvLAogICAgICAgIC5zZS1ib3gsCiAgICAgICAgLnNlLWZvcm0sCiAgICAgICAgLnNlLXNlYXJjaGJveCwKICAgICAgICAuc2ZjLWRvbSwKICAgICAgICAjaGVhZCwKICAgICAgICAjc190YWIsCiAgICAgICAgI3UsCiAgICAgICAgLnNfZm9ybSB7CiAgICAgICAgICAgIGRpc3BsYXk6IG5vbmUgIWltcG9ydGFudDsKICAgICAgICB9CiAgICAiIiIudHJpbUluZGVudCgpCgogICAgcHJpdmF0ZSB2YWwgZGVmYXVsdEJhaWR1QmFpa2VIaWRlQ3NzID0gIiIiCiAgICAgICAgaGVhZGVyLAogICAgICAgIC5uYXZiYXItd3JhcHBlciwKICAgICAgICAubGVtbWFXZ3Qtc2VhcmNoSGVhZGVyLAogICAgICAgIC5zZWFyY2gtYm94LAogICAgICAgIC5oZWFkZXItd3JhcHBlciwKICAgICAgICAuYmFpa2UtaGVhZGVyLAogICAgICAgIC53Z3Qtc2VhcmNoYmFyIHsKICAgICAgICAgICAgZGlzcGxheTogbm9uZSAhaW1wb3J0YW50OwogICAgICAgIH0KICAgICIiIi50cmltSW5kZW50KCkKCiAgICBwcml2YXRlIHZhbCBkZWZhdWx0R29vZ2xlSGlkZUNzcyA9ICIiIgogICAgICAgIGhlYWRlciwKICAgICAgICAjc2VhcmNoZm9ybSwKICAgICAgICAuc2ZiZywKICAgICAgICAubWluaWRpdiwKICAgICAgICBbanNuYW1lPSJSTk5YZ2IiXSwKICAgICAgICBmb3JtW3JvbGU9InNlYXJjaCJdLAogICAgICAgIGRpdltyb2xlPSJzZWFyY2giXSB7CiAgICAgICAgICAgIGRpc3BsYXk6IG5vbmUgIWltcG9ydGFudDsKICAgICAgICB9CiAgICAiIiIudHJpbUluZGVudCgpCgogICAgcHJpdmF0ZSB2YWwgbGVnYWN5RGVmYXVsdFNlYXJjaEVuZ2luZUlkcyA9IGxpc3RPZigiYmluZyIsICJiYWlkdSIsICJnb29nbGUiKQoKICAgIHZhbCBkZWZhdWx0U2VhcmNoRW5naW5lcyA9IGxpc3RPZigKICAgICAgICBTZWFyY2hFbmdpbmUoCiAgICAgICAgICAgICJiYWlkdV9iYWlrZSIsCiAgICAgICAgICAgICLnmb7luqbnmb7np5EiLAogICAgICAgICAgICAiaHR0cHM6Ly9iYWlrZS5iYWlkdS5jb20vaXRlbS97cXVlcnlQYXRofSIsCiAgICAgICAgICAgIGRlZmF1bHRCYWlkdUJhaWtlSGlkZUNzcwogICAgICAgICksCiAgICAgICAgU2VhcmNoRW5naW5lKCJiaW5nIiwgIkJpbmciLCAiaHR0cHM6Ly93d3cuYmluZy5jb20vc2VhcmNoP3E9e3F1ZXJ5fSIsIGRlZmF1bHRCaW5nSGlkZUNzcyksCiAgICAgICAgU2VhcmNoRW5naW5lKCJiYWlkdSIsICJCYWlkdSIsICJodHRwczovL3d3dy5iYWlkdS5jb20vcz93ZD17cXVlcnl9IiwgZGVmYXVsdEJhaWR1SGlkZUNzcyksCiAgICAgICAgU2VhcmNoRW5naW5lKCJnb29nbGUiLCAiR29vZ2xlIiwgImh0dHBzOi8vd3d3Lmdvb2dsZS5jb20vc2VhcmNoP3E9e3F1ZXJ5fSIsIGRlZmF1bHRHb29nbGVIaWRlQ3NzKQogICAgKQoKICAgIGZ1biBzZWxlY3RlZEFjdGlvbklkcyhjb250ZXh0OiBDb250ZXh0KTogU2V0PFN0cmluZz4gewogICAgICAgIHZhbCBzYXZlZCA9IGNvbnRleHQuZ2V0UHJlZlN0cmluZ1NldChQcmVmZXJLZXkuY29udGVudFNlbGVjdEFjdGlvbnMsIG51bGwpCiAgICAgICAgICAgID8uZmlsdGVyTm90IHsgaXQgaW4gcmVtb3ZlZEFjdGlvbklkcyB9CiAgICAgICAgICAgID8udG9TZXQoKQogICAgICAgICAgICA/OiByZXR1cm4gZGVmYXVsdEFjdGlvbnMKICAgICAgICByZXR1cm4gaWYgKHNhdmVkID09IGxlZ2FjeURlZmF1bHRBY3Rpb25zIHx8IHNhdmVkID09IGRlZmF1bHRBY3Rpb25zQmVmb3JlU2hhcmUpIHsKICAgICAgICAgICAgZGVmYXVsdEFjdGlvbnMKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzYXZlZAogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2VhcmNoRW5naW5lcyhjb250ZXh0OiBDb250ZXh0KTogTGlzdDxTZWFyY2hFbmdpbmU+IHsKICAgICAgICB2YWwgcmF3ID0gY29udGV4dC5nZXRQcmVmU3RyaW5nKFByZWZlcktleS5jb250ZW50U2VsZWN0U2VhcmNoRW5naW5lcykub3JFbXB0eSgpCiAgICAgICAgdmFsIHBhcnNlZCA9IHJhdy50YWtlSWYgeyBpdC5pc05vdEJsYW5rKCkgfT8ubGV0IHsKICAgICAgICAgICAgcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgR1NPTi5mcm9tSnNvbihpdCwgQXJyYXk8U2VhcmNoRW5naW5lPjo6Y2xhc3MuamF2YSkudG9MaXN0KCkKICAgICAgICAgICAgfS5nZXRPck51bGwoKQogICAgICAgIH0KICAgICAgICB2YWwgc2FuaXRpemVkID0gc2FuaXRpemVTZWFyY2hFbmdpbmVzKHBhcnNlZC5vckVtcHR5KCkpCiAgICAgICAgaWYgKGlzTGVnYWN5RGVmYXVsdFNlYXJjaEVuZ2luZXMoc2FuaXRpemVkKSkgewogICAgICAgICAgICBzYXZlRGVmYXVsdFNlYXJjaEVuZ2luZXMoY29udGV4dCkKICAgICAgICAgICAgcmV0dXJuIGRlZmF1bHRTZWFyY2hFbmdpbmVzCiAgICAgICAgfQogICAgICAgIHJldHVybiBzYW5pdGl6ZWQuaWZFbXB0eSB7IGRlZmF1bHRTZWFyY2hFbmdpbmVzIH0KICAgIH0KCiAgICBmdW4gc2F2ZVNlYXJjaEVuZ2luZXMoY29udGV4dDogQ29udGV4dCwgZW5naW5lczogTGlzdDxTZWFyY2hFbmdpbmU+KSB7CiAgICAgICAgdmFsIG5vcm1hbGl6ZWQgPSBzYW5pdGl6ZVNlYXJjaEVuZ2luZXMoZW5naW5lcykuaWZFbXB0eSB7IGRlZmF1bHRTZWFyY2hFbmdpbmVzIH0KICAgICAgICBjb250ZXh0LnB1dFByZWZTdHJpbmcoUHJlZmVyS2V5LmNvbnRlbnRTZWxlY3RTZWFyY2hFbmdpbmVzLCBHU09OLnRvSnNvbihub3JtYWxpemVkKSkKICAgICAgICB2YWwgY3VycmVudElkID0gY29udGV4dC5nZXRQcmVmU3RyaW5nKFByZWZlcktleS5jb250ZW50U2VsZWN0U2VhcmNoRW5naW5lSWQpLm9yRW1wdHkoKQogICAgICAgIGlmIChub3JtYWxpemVkLm5vbmUgeyBpdC5pZCA9PSBjdXJyZW50SWQgfSkgewogICAgICAgICAgICBjb250ZXh0LnB1dFByZWZTdHJpbmcoUHJlZmVyS2V5LmNvbnRlbnRTZWxlY3RTZWFyY2hFbmdpbmVJZCwgbm9ybWFsaXplZC5maXJzdCgpLmlkKQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gcmVzZXRTZWFyY2hFbmdpbmVzKGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICBzYXZlRGVmYXVsdFNlYXJjaEVuZ2luZXMoY29udGV4dCkKICAgIH0KCiAgICBmdW4gY3VycmVudFNlYXJjaEVuZ2luZShjb250ZXh0OiBDb250ZXh0KTogU2VhcmNoRW5naW5lIHsKICAgICAgICB2YWwgZW5naW5lcyA9IHNlYXJjaEVuZ2luZXMoY29udGV4dCkKICAgICAgICB2YWwgY3VycmVudElkID0gY29udGV4dC5nZXRQcmVmU3RyaW5nKFByZWZlcktleS5jb250ZW50U2VsZWN0U2VhcmNoRW5naW5lSWQpLm9yRW1wdHkoKQogICAgICAgIHJldHVybiBlbmdpbmVzLmZpcnN0T3JOdWxsIHsgaXQuaWQgPT0gY3VycmVudElkIH0gPzogZW5naW5lcy5maXJzdCgpCiAgICB9CgogICAgZnVuIHNlbGVjdFNlYXJjaEVuZ2luZShjb250ZXh0OiBDb250ZXh0LCBpZDogU3RyaW5nKSB7CiAgICAgICAgaWYgKHNlYXJjaEVuZ2luZXMoY29udGV4dCkuYW55IHsgaXQuaWQgPT0gaWQgfSkgewogICAgICAgICAgICBjb250ZXh0LnB1dFByZWZTdHJpbmcoUHJlZmVyS2V5LmNvbnRlbnRTZWxlY3RTZWFyY2hFbmdpbmVJZCwgaWQpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBidWlsZFNlYXJjaFVybChlbmdpbmU6IFNlYXJjaEVuZ2luZSwgcXVlcnk6IFN0cmluZyk6IFN0cmluZyB7CiAgICAgICAgdmFsIGVuY29kZWQgPSBVUkxFbmNvZGVyLmVuY29kZShxdWVyeSwgIlVURi04IikKICAgICAgICB2YWwgcGF0aEVuY29kZWQgPSBlbmNvZGVkLnJlcGxhY2UoIisiLCAiJTIwIikKICAgICAgICB2YWwgdGVtcGxhdGUgPSBlbmdpbmUudXJsLnRyaW0oKQogICAgICAgIGlmICh0ZW1wbGF0ZS5jb250YWlucygie3F1ZXJ5UGF0aH0iKSkgewogICAgICAgICAgICByZXR1cm4gdGVtcGxhdGUucmVwbGFjZSgie3F1ZXJ5UGF0aH0iLCBwYXRoRW5jb2RlZCkKICAgICAgICB9CiAgICAgICAgaWYgKHRlbXBsYXRlLmNvbnRhaW5zKCJ7cXVlcnl9IikpIHsKICAgICAgICAgICAgcmV0dXJuIHRlbXBsYXRlLnJlcGxhY2UoIntxdWVyeX0iLCBlbmNvZGVkKQogICAgICAgIH0KICAgICAgICB2YWwgc2VwYXJhdG9yID0gd2hlbiB7CiAgICAgICAgICAgIHRlbXBsYXRlLmVuZHNXaXRoKCI/IikgfHwgdGVtcGxhdGUuZW5kc1dpdGgoIiYiKSAtPiAiIgogICAgICAgICAgICB0ZW1wbGF0ZS5jb250YWlucygiPyIpIC0+ICImIgogICAgICAgICAgICBlbHNlIC0+ICI/IgogICAgICAgIH0KICAgICAgICByZXR1cm4gIiR0ZW1wbGF0ZSR7c2VwYXJhdG9yfXE9JGVuY29kZWQiCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gc2F2ZURlZmF1bHRTZWFyY2hFbmdpbmVzKGNvbnRleHQ6IENvbnRleHQpIHsKICAgICAgICBjb250ZXh0LnB1dFByZWZTdHJpbmcoUHJlZmVyS2V5LmNvbnRlbnRTZWxlY3RTZWFyY2hFbmdpbmVzLCBHU09OLnRvSnNvbihkZWZhdWx0U2VhcmNoRW5naW5lcykpCiAgICAgICAgY29udGV4dC5wdXRQcmVmU3RyaW5nKFByZWZlcktleS5jb250ZW50U2VsZWN0U2VhcmNoRW5naW5lSWQsIGRlZmF1bHRTZWFyY2hFbmdpbmVzLmZpcnN0KCkuaWQpCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gaXNMZWdhY3lEZWZhdWx0U2VhcmNoRW5naW5lcyhlbmdpbmVzOiBMaXN0PFNlYXJjaEVuZ2luZT4pOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gZW5naW5lcy5tYXAgeyBpdC5pZCB9ID09IGxlZ2FjeURlZmF1bHRTZWFyY2hFbmdpbmVJZHMKICAgIH0KCiAgICBwcml2YXRlIGZ1biBzYW5pdGl6ZVNlYXJjaEVuZ2luZXMoZW5naW5lczogTGlzdDxTZWFyY2hFbmdpbmU+KTogTGlzdDxTZWFyY2hFbmdpbmU+IHsKICAgICAgICByZXR1cm4gZW5naW5lcy5tYXBOb3ROdWxsIHsgZW5naW5lIC0+CiAgICAgICAgICAgIHZhbCBpZCA9IGVuZ2luZS5pZC50cmltKCkKICAgICAgICAgICAgdmFsIG5hbWUgPSBlbmdpbmUubmFtZS50cmltKCkKICAgICAgICAgICAgdmFsIHVybCA9IGVuZ2luZS51cmwudHJpbSgpCiAgICAgICAgICAgIGlmIChpZC5pc0JsYW5rKCkgfHwgbmFtZS5pc0JsYW5rKCkgfHwgIXVybC5zdGFydHNXaXRoKCJodHRwIiwgaWdub3JlQ2FzZSA9IHRydWUpKSB7CiAgICAgICAgICAgICAgICBudWxsCiAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICB2YWwgZmFsbGJhY2tIaWRlQ3NzID0gZW5naW5lLmhpZGVDc3M/LnRyaW0oKQogICAgICAgICAgICAgICAgICAgID86IGRlZmF1bHRTZWFyY2hFbmdpbmVzLmZpcnN0T3JOdWxsIHsgaXQuaWQgPT0gaWQgfT8uaGlkZUNzcwogICAgICAgICAgICAgICAgU2VhcmNoRW5naW5lKAogICAgICAgICAgICAgICAgICAgIGlkID0gaWQsCiAgICAgICAgICAgICAgICAgICAgbmFtZSA9IG5hbWUsCiAgICAgICAgICAgICAgICAgICAgdXJsID0gdXJsLAogICAgICAgICAgICAgICAgICAgIGhpZGVDc3MgPSBmYWxsYmFja0hpZGVDc3MKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgfQogICAgICAgIH0uZGlzdGluY3RCeSB7IGl0LmlkIH0KICAgIH0KfQo=
+package io.legado.app.ui.book.read
+
+import android.content.Context
+import io.legado.app.constant.PreferKey
+import io.legado.app.utils.GSON
+import io.legado.app.utils.getPrefString
+import io.legado.app.utils.getPrefStringSet
+import io.legado.app.utils.putPrefString
+import java.net.URLEncoder
+
+object ContentSelectConfig {
+
+    const val ACTION_WEB_SEARCH = "web_search"
+    const val ACTION_REPLACE = "replace"
+    const val ACTION_COPY = "copy"
+    const val ACTION_BOOKMARK = "bookmark"
+    const val ACTION_ALOUD = "aloud"
+    const val ACTION_DICT = "dict"
+    const val ACTION_ASK_AI = "ask_ai"
+    const val ACTION_GENERATE_IMAGE = "generate_image"
+    const val ACTION_SHARE_IMAGE = "share_image"
+
+    private val legacyDefaultActions = setOf(
+        ACTION_REPLACE,
+        ACTION_COPY,
+        ACTION_BOOKMARK,
+        ACTION_ALOUD,
+        ACTION_DICT,
+        ACTION_ASK_AI,
+        ACTION_GENERATE_IMAGE
+    )
+
+    private val defaultActionsBeforeShare = setOf(
+        ACTION_WEB_SEARCH,
+        ACTION_REPLACE,
+        ACTION_COPY,
+        ACTION_BOOKMARK,
+        ACTION_ALOUD,
+        ACTION_DICT,
+        ACTION_ASK_AI,
+        ACTION_GENERATE_IMAGE
+    )
+
+    val defaultActions = setOf(
+        ACTION_WEB_SEARCH,
+        ACTION_REPLACE,
+        ACTION_COPY,
+        ACTION_BOOKMARK,
+        ACTION_ALOUD,
+        ACTION_DICT,
+        ACTION_ASK_AI,
+        ACTION_GENERATE_IMAGE,
+        ACTION_SHARE_IMAGE
+    )
+
+    val defaultOpenValues = listOf("", ACTION_WEB_SEARCH, ACTION_DICT, ACTION_ASK_AI)
+    private val removedActionIds = emptySet<String>()
+
+    data class SearchEngine(
+        val id: String = "",
+        val name: String = "",
+        val url: String = "",
+        val hideCss: String? = null
+    )
+
+    private val defaultBingHideCss = """
+        header#b_header,
+        #b_header,
+        #sb_form,
+        #b_searchboxForm,
+        .b_searchboxForm,
+        .b_searchbox,
+        .b_scopebar,
+        #est_switch {
+            display: none !important;
+        }
+    """.trimIndent()
+
+    private val defaultBaiduHideCss = """
+        .se-page-hd,
+        .se-page-hd-fixed,
+        .se-results-top,
+        .se-head-tablink,
+        .se-head-logo,
+        .se-box,
+        .se-form,
+        .se-searchbox,
+        .sfc-dom,
+        #head,
+        #s_tab,
+        #u,
+        .s_form {
+            display: none !important;
+        }
+    """.trimIndent()
+
+    private val defaultBaiduBaikeHideCss = """
+        header,
+        .navbar-wrapper,
+        .lemmaWgt-searchHeader,
+        .search-box,
+        .header-wrapper,
+        .baike-header,
+        .wgt-searchbar {
+            display: none !important;
+        }
+    """.trimIndent()
+
+    private val defaultGoogleHideCss = """
+        header,
+        #searchform,
+        .sfbg,
+        .minidiv,
+        [jsname="RNNXgb"],
+        form[role="search"],
+        div[role="search"] {
+            display: none !important;
+        }
+    """.trimIndent()
+
+    private val legacyDefaultSearchEngineIds = listOf("bing", "baidu", "google")
+
+    val defaultSearchEngines = listOf(
+        SearchEngine(
+            "baidu_baike",
+            "百度百科",
+            "https://baike.baidu.com/item/{queryPath}",
+            defaultBaiduBaikeHideCss
+        ),
+        SearchEngine("bing", "Bing", "https://www.bing.com/search?q={query}", defaultBingHideCss),
+        SearchEngine("baidu", "Baidu", "https://www.baidu.com/s?wd={query}", defaultBaiduHideCss),
+        SearchEngine("google", "Google", "https://www.google.com/search?q={query}", defaultGoogleHideCss)
+    )
+
+    fun selectedActionIds(context: Context): Set<String> {
+        val saved = context.getPrefStringSet(PreferKey.contentSelectActions, null)
+            ?.filterNot { it in removedActionIds }
+            ?.toSet()
+            ?: return defaultActions
+        return if (saved == legacyDefaultActions || saved == defaultActionsBeforeShare) {
+            defaultActions
+        } else {
+            saved
+        }
+    }
+
+    fun searchEngines(context: Context): List<SearchEngine> {
+        val raw = context.getPrefString(PreferKey.contentSelectSearchEngines).orEmpty()
+        val parsed = raw.takeIf { it.isNotBlank() }?.let {
+            runCatching {
+                GSON.fromJson(it, Array<SearchEngine>::class.java).toList()
+            }.getOrNull()
+        }
+        val sanitized = sanitizeSearchEngines(parsed.orEmpty())
+        if (isLegacyDefaultSearchEngines(sanitized)) {
+            saveDefaultSearchEngines(context)
+            return defaultSearchEngines
+        }
+        return sanitized.ifEmpty { defaultSearchEngines }
+    }
+
+    fun saveSearchEngines(context: Context, engines: List<SearchEngine>) {
+        val normalized = sanitizeSearchEngines(engines).ifEmpty { defaultSearchEngines }
+        context.putPrefString(PreferKey.contentSelectSearchEngines, GSON.toJson(normalized))
+        val currentId = context.getPrefString(PreferKey.contentSelectSearchEngineId).orEmpty()
+        if (normalized.none { it.id == currentId }) {
+            context.putPrefString(PreferKey.contentSelectSearchEngineId, normalized.first().id)
+        }
+    }
+
+    fun resetSearchEngines(context: Context) {
+        saveDefaultSearchEngines(context)
+    }
+
+    fun currentSearchEngine(context: Context): SearchEngine {
+        val engines = searchEngines(context)
+        val currentId = context.getPrefString(PreferKey.contentSelectSearchEngineId).orEmpty()
+        return engines.firstOrNull { it.id == currentId } ?: engines.first()
+    }
+
+    fun selectSearchEngine(context: Context, id: String) {
+        if (searchEngines(context).any { it.id == id }) {
+            context.putPrefString(PreferKey.contentSelectSearchEngineId, id)
+        }
+    }
+
+    fun buildSearchUrl(engine: SearchEngine, query: String): String {
+        val encoded = URLEncoder.encode(query, "UTF-8")
+        val pathEncoded = encoded.replace("+", "%20")
+        val template = engine.url.trim()
+        if (template.contains("{queryPath}")) {
+            return template.replace("{queryPath}", pathEncoded)
+        }
+        if (template.contains("{query}")) {
+            return template.replace("{query}", encoded)
+        }
+        val separator = when {
+            template.endsWith("?") || template.endsWith("&") -> ""
+            template.contains("?") -> "&"
+            else -> "?"
+        }
+        return "$template${separator}q=$encoded"
+    }
+
+    private fun saveDefaultSearchEngines(context: Context) {
+        context.putPrefString(PreferKey.contentSelectSearchEngines, GSON.toJson(defaultSearchEngines))
+        context.putPrefString(PreferKey.contentSelectSearchEngineId, defaultSearchEngines.first().id)
+    }
+
+    private fun isLegacyDefaultSearchEngines(engines: List<SearchEngine>): Boolean {
+        return engines.map { it.id } == legacyDefaultSearchEngineIds
+    }
+
+    private fun sanitizeSearchEngines(engines: List<SearchEngine>): List<SearchEngine> {
+        return engines.mapNotNull { engine ->
+            val id = engine.id.trim()
+            val name = engine.name.trim()
+            val url = engine.url.trim()
+            if (id.isBlank() || name.isBlank() || !url.startsWith("http", ignoreCase = true)) {
+                null
+            } else {
+                val fallbackHideCss = engine.hideCss?.trim()
+                    ?: defaultSearchEngines.firstOrNull { it.id == id }?.hideCss
+                SearchEngine(
+                    id = id,
+                    name = name,
+                    url = url,
+                    hideCss = fallbackHideCss
+                )
+            }
+        }.distinctBy { it.id }
+    }
+}

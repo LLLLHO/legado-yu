@@ -1,1 +1,39 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMucnVsZQoKaW1wb3J0IGFuZHJvaWQub3MuUGFyY2VsYWJsZQppbXBvcnQgY29tLmdvb2dsZS5nc29uLkpzb25EZXNlcmlhbGl6ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuSU5JVElBTF9HU09OCmltcG9ydCBrb3RsaW54LnBhcmNlbGl6ZS5QYXJjZWxpemUKCi8qKgogKiDmkJzntKLnu5PmnpzlpITnkIbop4TliJkKICovCkBQYXJjZWxpemUKZGF0YSBjbGFzcyBTZWFyY2hSdWxlKAogICAgLyoq5qCh6aqM5YWz6ZSu5a2XKiovCiAgICB2YXIgY2hlY2tLZXlXb3JkOiBTdHJpbmc/ID0gbnVsbCwKICAgIG92ZXJyaWRlIHZhciBib29rTGlzdDogU3RyaW5nPyA9IG51bGwsCiAgICBvdmVycmlkZSB2YXIgbmFtZTogU3RyaW5nPyA9IG51bGwsCiAgICBvdmVycmlkZSB2YXIgYXV0aG9yOiBTdHJpbmc/ID0gbnVsbCwKICAgIG92ZXJyaWRlIHZhciBpbnRybzogU3RyaW5nPyA9IG51bGwsCiAgICBvdmVycmlkZSB2YXIga2luZDogU3RyaW5nPyA9IG51bGwsCiAgICBvdmVycmlkZSB2YXIgbGFzdENoYXB0ZXI6IFN0cmluZz8gPSBudWxsLAogICAgb3ZlcnJpZGUgdmFyIHVwZGF0ZVRpbWU6IFN0cmluZz8gPSBudWxsLAogICAgb3ZlcnJpZGUgdmFyIGJvb2tVcmw6IFN0cmluZz8gPSBudWxsLAogICAgb3ZlcnJpZGUgdmFyIGNvdmVyVXJsOiBTdHJpbmc/ID0gbnVsbCwKICAgIG92ZXJyaWRlIHZhciB3b3JkQ291bnQ6IFN0cmluZz8gPSBudWxsCikgOiBCb29rTGlzdFJ1bGUsIFBhcmNlbGFibGUgewoKICAgIGNvbXBhbmlvbiBvYmplY3QgewoKICAgICAgICB2YWwganNvbkRlc2VyaWFsaXplciA9IEpzb25EZXNlcmlhbGl6ZXI8U2VhcmNoUnVsZT8+IHsganNvbiwgXywgXyAtPgogICAgICAgICAgICB3aGVuIHsKICAgICAgICAgICAgICAgIGpzb24uaXNKc29uT2JqZWN0IC0+IElOSVRJQUxfR1NPTi5mcm9tSnNvbihqc29uLCBTZWFyY2hSdWxlOjpjbGFzcy5qYXZhKQogICAgICAgICAgICAgICAganNvbi5pc0pzb25QcmltaXRpdmUgLT4gSU5JVElBTF9HU09OLmZyb21Kc29uKGpzb24uYXNTdHJpbmcsIFNlYXJjaFJ1bGU6OmNsYXNzLmphdmEpCiAgICAgICAgICAgICAgICBlbHNlIC0+IG51bGwKICAgICAgICAgICAgfQogICAgICAgIH0KCiAgICB9Cgp9
+package io.legado.app.data.entities.rule
+
+import android.os.Parcelable
+import com.google.gson.JsonDeserializer
+import io.legado.app.utils.INITIAL_GSON
+import kotlinx.parcelize.Parcelize
+
+/**
+ * 搜索结果处理规则
+ */
+@Parcelize
+data class SearchRule(
+    /**校验关键字**/
+    var checkKeyWord: String? = null,
+    override var bookList: String? = null,
+    override var name: String? = null,
+    override var author: String? = null,
+    override var intro: String? = null,
+    override var kind: String? = null,
+    override var lastChapter: String? = null,
+    override var updateTime: String? = null,
+    override var bookUrl: String? = null,
+    override var coverUrl: String? = null,
+    override var wordCount: String? = null
+) : BookListRule, Parcelable {
+
+    companion object {
+
+        val jsonDeserializer = JsonDeserializer<SearchRule?> { json, _, _ ->
+            when {
+                json.isJsonObject -> INITIAL_GSON.fromJson(json, SearchRule::class.java)
+                json.isJsonPrimitive -> INITIAL_GSON.fromJson(json.asString, SearchRule::class.java)
+                else -> null
+            }
+        }
+
+    }
+
+}

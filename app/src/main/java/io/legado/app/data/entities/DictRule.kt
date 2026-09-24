@@ -1,1 +1,57 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuYW5hbHl6ZVJ1bGUuQW5hbHl6ZVJ1bGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuYW5hbHl6ZVJ1bGUuQW5hbHl6ZVJ1bGUuQ29tcGFuaW9uLnNldENvcm91dGluZUNvbnRleHQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAubW9kZWwuYW5hbHl6ZVJ1bGUuQW5hbHl6ZVVybAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmN1cnJlbnRDb3JvdXRpbmVDb250ZXh0CgovKioKICog5a2X5YW46KeE5YiZCiAqLwpARW50aXR5KHRhYmxlTmFtZSA9ICJkaWN0UnVsZXMiKQpkYXRhIGNsYXNzIERpY3RSdWxlKAogICAgQFByaW1hcnlLZXkKICAgIHZhciBuYW1lOiBTdHJpbmcgPSAiIiwKICAgIHZhciB1cmxSdWxlOiBTdHJpbmcgPSAiIiwKICAgIHZhciBzaG93UnVsZTogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMSIpCiAgICB2YXIgZW5hYmxlZDogQm9vbGVhbiA9IHRydWUsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YXIgc29ydE51bWJlcjogSW50ID0gMAopIHsKCiAgICBvdmVycmlkZSBmdW4gaGFzaENvZGUoKTogSW50IHsKICAgICAgICByZXR1cm4gbmFtZS5oYXNoQ29kZSgpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIGVxdWFscyhvdGhlcjogQW55Pyk6IEJvb2xlYW4gewogICAgICAgIGlmIChvdGhlciBpcyBEaWN0UnVsZSkgewogICAgICAgICAgICByZXR1cm4gbmFtZSA9PSBvdGhlci5uYW1lCiAgICAgICAgfQogICAgICAgIHJldHVybiBmYWxzZQogICAgfQoKICAgIC8qKgogICAgICog5pCc57Si5a2X5YW4CiAgICAgKi8KICAgIHN1c3BlbmQgZnVuIHNlYXJjaCh3b3JkOiBTdHJpbmcpOiBTdHJpbmcgewogICAgICAgIHZhbCBhbmFseXplVXJsID0gQW5hbHl6ZVVybCh1cmxSdWxlLCBrZXkgPSB3b3JkLCBjb3JvdXRpbmVDb250ZXh0ID0gY3VycmVudENvcm91dGluZUNvbnRleHQoKSkKICAgICAgICB2YWwgYm9keSA9IGFuYWx5emVVcmwuZ2V0U3RyUmVzcG9uc2VBd2FpdCgpLmJvZHkKICAgICAgICBpZiAoc2hvd1J1bGUuaXNCbGFuaygpKSB7CiAgICAgICAgICAgIHJldHVybiBib2R5ISEKICAgICAgICB9CiAgICAgICAgdmFsIGFuYWx5emVSdWxlID0gQW5hbHl6ZVJ1bGUoKS5zZXRDb3JvdXRpbmVDb250ZXh0KGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkpCiAgICAgICAgYW5hbHl6ZVJ1bGUuc2V0UnVsZU5hbWUobmFtZSkKICAgICAgICByZXR1cm4gYW5hbHl6ZVJ1bGUuZ2V0U3RyaW5nKHNob3dSdWxlLCBtQ29udGVudCA9IGJvZHkpCiAgICB9CgogICAgc3VzcGVuZCBmdW4gYnV0dG9uQ2xpY2sobmFtZTogU3RyaW5nLCBjbGljazogU3RyaW5nKSB7CiAgICAgICAgdmFsIGFuYWx5emVSdWxlID0gQW5hbHl6ZVJ1bGUoKS5zZXRDb3JvdXRpbmVDb250ZXh0KGN1cnJlbnRDb3JvdXRpbmVDb250ZXh0KCkpCiAgICAgICAgYW5hbHl6ZVJ1bGUuc2V0UnVsZU5hbWUodGhpcy5uYW1lKQogICAgICAgIGFuYWx5emVSdWxlLmV2YWxKUyhjbGljayAsIG5hbWUpCiAgICB9Cgp9
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+import io.legado.app.model.analyzeRule.AnalyzeRule
+import io.legado.app.model.analyzeRule.AnalyzeRule.Companion.setCoroutineContext
+import io.legado.app.model.analyzeRule.AnalyzeUrl
+import kotlinx.coroutines.currentCoroutineContext
+
+/**
+ * 字典规则
+ */
+@Entity(tableName = "dictRules")
+data class DictRule(
+    @PrimaryKey
+    var name: String = "",
+    var urlRule: String = "",
+    var showRule: String = "",
+    @ColumnInfo(defaultValue = "1")
+    var enabled: Boolean = true,
+    @ColumnInfo(defaultValue = "0")
+    var sortNumber: Int = 0
+) {
+
+    override fun hashCode(): Int {
+        return name.hashCode()
+    }
+
+    override fun equals(other: Any?): Boolean {
+        if (other is DictRule) {
+            return name == other.name
+        }
+        return false
+    }
+
+    /**
+     * 搜索字典
+     */
+    suspend fun search(word: String): String {
+        val analyzeUrl = AnalyzeUrl(urlRule, key = word, coroutineContext = currentCoroutineContext())
+        val body = analyzeUrl.getStrResponseAwait().body
+        if (showRule.isBlank()) {
+            return body!!
+        }
+        val analyzeRule = AnalyzeRule().setCoroutineContext(currentCoroutineContext())
+        analyzeRule.setRuleName(name)
+        return analyzeRule.getString(showRule, mContent = body)
+    }
+
+    suspend fun buttonClick(name: String, click: String) {
+        val analyzeRule = AnalyzeRule().setCoroutineContext(currentCoroutineContext())
+        analyzeRule.setRuleName(this.name)
+        analyzeRule.evalJS(click , name)
+    }
+
+}

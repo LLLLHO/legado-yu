@@ -1,1 +1,183 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRFcXVhbHMKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0RmFsc2UKaW1wb3J0IG9yZy5qdW5pdC5Bc3NlcnQuYXNzZXJ0TnVsbAppbXBvcnQgb3JnLmp1bml0LkFzc2VydC5hc3NlcnRTYW1lCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydFRydWUKaW1wb3J0IG9yZy5qdW5pdC5UZXN0CgpjbGFzcyBFcHViRGlyZWN0UHJlbG9hZENhY2hlVGVzdCB7CgogICAgQFRlc3QKICAgIGZ1biBgc2xpZGluZyBhIHNuYXBzaG90IHdpbmRvdyByZWxlYXNlcyBvYnNvbGV0ZSBrZXlzIG9uY2UgYW5kIHByZXNlcnZlcyB3YXJtZWQgb3ZlcmxhcGAoKSB7CiAgICAgICAgdmFsIGV2aWN0ZWQgPSBtdXRhYmxlTGlzdE9mPEFueT4oKQogICAgICAgIHZhbCBvbGQgPSBBbnkoKQogICAgICAgIHZhbCBuZWFyID0gQW55KCkKICAgICAgICB2YWwgZnV0dXJlQ2hhcHRlciA9IEFueSgpCiAgICAgICAgdmFsIGNhY2hlID0gRXB1YkRpcmVjdFByZWxvYWRDYWNoZTxBbnk+KDMsIGV2aWN0ZWQ6OmFkZCkKICAgICAgICBjYWNoZS5wdXQoIm9sZC1wYWdlIiwgb2xkKQogICAgICAgIGNhY2hlLnB1dCgibmVhci1wYWdlIiwgbmVhcikKICAgICAgICBjYWNoZS5wdXQoIm5leHQtY2hhcHRlciIsIGZ1dHVyZUNoYXB0ZXIpCiAgICAgICAgcmVwZWF0KDIpIHsgY2FjaGUucmV0YWluS2V5cyhzZXRPZigibmVhci1wYWdlIiwgIm5leHQtY2hhcHRlciIsICJuZXctcGFnZSIpKSB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihvbGQpLCBldmljdGVkKQogICAgICAgIGFzc2VydFNhbWUobmVhciwgY2FjaGUudGFrZSgibmVhci1wYWdlIikpCiAgICAgICAgYXNzZXJ0U2FtZShmdXR1cmVDaGFwdGVyLCBjYWNoZS50YWtlKCJuZXh0LWNoYXB0ZXIiKSkKICAgICAgICBjYWNoZS5jbGVhcigpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihvbGQpLCBldmljdGVkKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGRpcmVjdG9yeSBqdW1wcyBmcmVlIGFsbCBvYnNvbGV0ZSBzbG90cyBiZWZvcmUgd2FybWluZyB0aGUgbmV3IG5leHQgY2hhcHRlcmAoKSB7CiAgICAgICAgdmFsIGV2aWN0ZWQgPSBtdXRhYmxlTGlzdE9mPEludD4oKQogICAgICAgIHZhbCBjYWNoZSA9IEVwdWJEaXJlY3RQcmVsb2FkQ2FjaGU8SW50PigyLCBldmljdGVkOjphZGQpCiAgICAgICAgY2FjaGUucHV0KCJvbGQtbmV4dCIsIDYpCiAgICAgICAgY2FjaGUucHV0KCJvbGQtcHJldmlvdXMiLCA0KQogICAgICAgIHZhbCBjYW5kaWRhdGVzID0gRXB1YkRpcmVjdFByZWZldGNoUG9saWN5LmNhbmRpZGF0ZXMoMjAsIDMwLCBjYXBhY2l0eSA9IDIpCgogICAgICAgIGNhY2hlLmV2aWN0V2hlcmUgeyBpdCAhaW4gY2FuZGlkYXRlcyB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKDAsIGNhY2hlLnNpemUpCiAgICAgICAgY2FjaGUucHV0KCJuZXh0IiwgMjEpCiAgICAgICAgY2FjaGUucHV0KCJwcmV2aW91cyIsIDE5KQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKDYsIDQpLCBldmljdGVkKQogICAgICAgIGFzc2VydEVxdWFscygyMSwgY2FjaGUudGFrZSgibmV4dCIpKQogICAgICAgIGFzc2VydEVxdWFscygxOSwgY2FjaGUudGFrZSgicHJldmlvdXMiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGByb2xsaW5nIHRoZSBuZWlnaGJvdXIgd2luZG93IHByZXNlcnZlcyBhIG1hdGNoaW5nIHByZWxvYWQgYW5kIGV2aWN0cyBlYWNoIG9sZCB2YWx1ZSBvbmNlYCgpIHsKICAgICAgICB2YWwgZXZpY3RlZCA9IG11dGFibGVMaXN0T2Y8SW50PigpCiAgICAgICAgdmFsIGNhY2hlID0gRXB1YkRpcmVjdFByZWxvYWRDYWNoZTxJbnQ+KDIsIGV2aWN0ZWQ6OmFkZCkKICAgICAgICBjYWNoZS5wdXQoIm5leHQiLCA2KQogICAgICAgIGNhY2hlLnB1dCgicHJldmlvdXMiLCA0KQoKICAgICAgICBjYWNoZS5ldmljdFdoZXJlIHsgaXQgIT0gNiB9CiAgICAgICAgY2FjaGUuZXZpY3RXaGVyZSB7IGl0ICE9IDYgfQogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoNCksIGV2aWN0ZWQpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDYsIGNhY2hlLnRha2UoIm5leHQiKSkKICAgICAgICBjYWNoZS5jbGVhcigpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZig0KSwgZXZpY3RlZCkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGBzaHJpbmtpbmcgY2FwYWNpdHkgZXZpY3RzIG9ubHkgdGhlIGxlYXN0IHJlY2VudGx5IHVzZWQgZW50cmllc2AoKSB7CiAgICAgICAgdmFsIGV2aWN0ZWQgPSBtdXRhYmxlTGlzdE9mPEFueT4oKQogICAgICAgIHZhbCBmaXJzdCA9IEFueSgpCiAgICAgICAgdmFsIHNlY29uZCA9IEFueSgpCiAgICAgICAgdmFsIGNhY2hlID0gRXB1YkRpcmVjdFByZWxvYWRDYWNoZTxBbnk+KDIsIGV2aWN0ZWQ6OmFkZCkKICAgICAgICBjYWNoZS5wdXQoImZpcnN0IiwgZmlyc3QpCiAgICAgICAgY2FjaGUucHV0KCJzZWNvbmQiLCBzZWNvbmQpCgogICAgICAgIGNhY2hlLnJlc2l6ZSgxKQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKGZpcnN0KSwgZXZpY3RlZCkKICAgICAgICBhc3NlcnRUcnVlKGNhY2hlLmNvbnRhaW5zKCJzZWNvbmQiKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHRha2VUcmFuc2ZlcnNPd25lcnNoaXBXaXRob3V0RXZpY3Rpb24oKSB7CiAgICAgICAgdmFsIGV2aWN0ZWQgPSBtdXRhYmxlTGlzdE9mPEFueT4oKQogICAgICAgIHZhbCBjYWNoZSA9IEVwdWJEaXJlY3RQcmVsb2FkQ2FjaGU8QW55PigyLCBldmljdGVkOjphZGQpCiAgICAgICAgdmFsIHZhbHVlID0gQW55KCkKCiAgICAgICAgY2FjaGUucHV0KCJjaGFwdGVyIiwgdmFsdWUpCgogICAgICAgIGFzc2VydFNhbWUodmFsdWUsIGNhY2hlLnRha2UoImNoYXB0ZXIiKSkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgY2FjaGUuc2l6ZSkKICAgICAgICBhc3NlcnRUcnVlKGV2aWN0ZWQuaXNFbXB0eSgpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gcmVwbGFjaW5nS2V5RXZpY3RzUHJldmlvdXNWYWx1ZU9uY2UoKSB7CiAgICAgICAgdmFsIGV2aWN0ZWQgPSBtdXRhYmxlTGlzdE9mPEFueT4oKQogICAgICAgIHZhbCBjYWNoZSA9IEVwdWJEaXJlY3RQcmVsb2FkQ2FjaGU8QW55PigyLCBldmljdGVkOjphZGQpCiAgICAgICAgdmFsIGZpcnN0ID0gQW55KCkKICAgICAgICB2YWwgc2Vjb25kID0gQW55KCkKCiAgICAgICAgY2FjaGUucHV0KCJjaGFwdGVyIiwgZmlyc3QpCiAgICAgICAgY2FjaGUucHV0KCJjaGFwdGVyIiwgc2Vjb25kKQoKICAgICAgICBhc3NlcnRFcXVhbHMobGlzdE9mKGZpcnN0KSwgZXZpY3RlZCkKICAgICAgICBhc3NlcnRTYW1lKHNlY29uZCwgY2FjaGUudGFrZSgiY2hhcHRlciIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gY2FwYWNpdHlFdmljdHNPbGRlc3RVbmNsYWltZWRWYWx1ZSgpIHsKICAgICAgICB2YWwgZXZpY3RlZCA9IG11dGFibGVMaXN0T2Y8QW55PigpCiAgICAgICAgdmFsIGNhY2hlID0gRXB1YkRpcmVjdFByZWxvYWRDYWNoZTxBbnk+KDIsIGV2aWN0ZWQ6OmFkZCkKICAgICAgICB2YWwgZmlyc3QgPSBBbnkoKQogICAgICAgIHZhbCBzZWNvbmQgPSBBbnkoKQogICAgICAgIHZhbCB0aGlyZCA9IEFueSgpCgogICAgICAgIGNhY2hlLnB1dCgiZmlyc3QiLCBmaXJzdCkKICAgICAgICBjYWNoZS5wdXQoInNlY29uZCIsIHNlY29uZCkKICAgICAgICBjYWNoZS5wdXQoInRoaXJkIiwgdGhpcmQpCgogICAgICAgIGFzc2VydEVxdWFscyhsaXN0T2YoZmlyc3QpLCBldmljdGVkKQogICAgICAgIGFzc2VydFNhbWUoc2Vjb25kLCBjYWNoZS50YWtlKCJzZWNvbmQiKSkKICAgICAgICBhc3NlcnRTYW1lKHRoaXJkLCBjYWNoZS50YWtlKCJ0aGlyZCIpKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gY29udGFpbnNLZWVwc0FIb3RWYWx1ZUFoZWFkT2ZBblVudXNlZFZhbHVlKCkgewogICAgICAgIHZhbCBldmljdGVkID0gbXV0YWJsZUxpc3RPZjxBbnk+KCkKICAgICAgICB2YWwgY2FjaGUgPSBFcHViRGlyZWN0UHJlbG9hZENhY2hlPEFueT4oMiwgZXZpY3RlZDo6YWRkKQogICAgICAgIHZhbCBob3QgPSBBbnkoKQogICAgICAgIHZhbCB1bnVzZWQgPSBBbnkoKQogICAgICAgIHZhbCBuZXdlc3QgPSBBbnkoKQoKICAgICAgICBjYWNoZS5wdXQoImhvdCIsIGhvdCkKICAgICAgICBjYWNoZS5wdXQoInVudXNlZCIsIHVudXNlZCkKICAgICAgICBhc3NlcnRUcnVlKGNhY2hlLmNvbnRhaW5zKCJob3QiKSkKICAgICAgICBjYWNoZS5wdXQoIm5ld2VzdCIsIG5ld2VzdCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZih1bnVzZWQpLCBldmljdGVkKQogICAgICAgIGFzc2VydFNhbWUoaG90LCBjYWNoZS50YWtlKCJob3QiKSkKICAgICAgICBhc3NlcnRTYW1lKG5ld2VzdCwgY2FjaGUudGFrZSgibmV3ZXN0IikpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBtb3ZpbmdTYW1lVmFsdWVUb0Fub3RoZXJLZXlEb2VzTm90RXZpY3RJdCgpIHsKICAgICAgICB2YWwgZXZpY3RlZCA9IG11dGFibGVMaXN0T2Y8QW55PigpCiAgICAgICAgdmFsIGNhY2hlID0gRXB1YkRpcmVjdFByZWxvYWRDYWNoZTxBbnk+KDIsIGV2aWN0ZWQ6OmFkZCkKICAgICAgICB2YWwgdmFsdWUgPSBBbnkoKQoKICAgICAgICBjYWNoZS5wdXQoIm9sZCIsIHZhbHVlKQogICAgICAgIGNhY2hlLnB1dCgibmV3IiwgdmFsdWUpCgogICAgICAgIGFzc2VydE51bGwoY2FjaGUudGFrZSgib2xkIikpCiAgICAgICAgYXNzZXJ0U2FtZSh2YWx1ZSwgY2FjaGUudGFrZSgibmV3IikpCiAgICAgICAgYXNzZXJ0VHJ1ZShldmljdGVkLmlzRW1wdHkoKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIHJlbW92ZVZhbHVlRHJvcHNFbnRyeVdpdGhvdXRFdmljdGlvbigpIHsKICAgICAgICB2YWwgZXZpY3RlZCA9IG11dGFibGVMaXN0T2Y8QW55PigpCiAgICAgICAgdmFsIGNhY2hlID0gRXB1YkRpcmVjdFByZWxvYWRDYWNoZTxBbnk+KDIsIGV2aWN0ZWQ6OmFkZCkKICAgICAgICB2YWwgdmFsdWUgPSBBbnkoKQoKICAgICAgICBjYWNoZS5wdXQoImNoYXB0ZXIiLCB2YWx1ZSkKCiAgICAgICAgYXNzZXJ0VHJ1ZShjYWNoZS5yZW1vdmVWYWx1ZSh2YWx1ZSkpCiAgICAgICAgYXNzZXJ0RmFsc2UoY2FjaGUucmVtb3ZlVmFsdWUodmFsdWUpKQogICAgICAgIGFzc2VydE51bGwoY2FjaGUudGFrZSgiY2hhcHRlciIpKQogICAgICAgIGFzc2VydFRydWUoZXZpY3RlZC5pc0VtcHR5KCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBjbGVhckV2aWN0c0V2ZXJ5T3duZWRWYWx1ZSgpIHsKICAgICAgICB2YWwgZXZpY3RlZCA9IG11dGFibGVMaXN0T2Y8QW55PigpCiAgICAgICAgdmFsIGNhY2hlID0gRXB1YkRpcmVjdFByZWxvYWRDYWNoZTxBbnk+KDIsIGV2aWN0ZWQ6OmFkZCkKICAgICAgICB2YWwgZmlyc3QgPSBBbnkoKQogICAgICAgIHZhbCBzZWNvbmQgPSBBbnkoKQoKICAgICAgICBjYWNoZS5wdXQoImZpcnN0IiwgZmlyc3QpCiAgICAgICAgY2FjaGUucHV0KCJzZWNvbmQiLCBzZWNvbmQpCiAgICAgICAgY2FjaGUuY2xlYXIoKQogICAgICAgIGNhY2hlLmNsZWFyKCkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZihmaXJzdCwgc2Vjb25kKSwgZXZpY3RlZCkKICAgICAgICBhc3NlcnRFcXVhbHMoMCwgY2FjaGUuc2l6ZSkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
+import org.junit.Assert.assertSame
+import org.junit.Assert.assertTrue
+import org.junit.Test
+
+class EpubDirectPreloadCacheTest {
+
+    @Test
+    fun `sliding a snapshot window releases obsolete keys once and preserves warmed overlap`() {
+        val evicted = mutableListOf<Any>()
+        val old = Any()
+        val near = Any()
+        val futureChapter = Any()
+        val cache = EpubDirectPreloadCache<Any>(3, evicted::add)
+        cache.put("old-page", old)
+        cache.put("near-page", near)
+        cache.put("next-chapter", futureChapter)
+        repeat(2) { cache.retainKeys(setOf("near-page", "next-chapter", "new-page")) }
+        assertEquals(listOf(old), evicted)
+        assertSame(near, cache.take("near-page"))
+        assertSame(futureChapter, cache.take("next-chapter"))
+        cache.clear()
+        assertEquals(listOf(old), evicted)
+    }
+
+    @Test
+    fun `directory jumps free all obsolete slots before warming the new next chapter`() {
+        val evicted = mutableListOf<Int>()
+        val cache = EpubDirectPreloadCache<Int>(2, evicted::add)
+        cache.put("old-next", 6)
+        cache.put("old-previous", 4)
+        val candidates = EpubDirectPrefetchPolicy.candidates(20, 30, capacity = 2)
+
+        cache.evictWhere { it !in candidates }
+        assertEquals(0, cache.size)
+        cache.put("next", 21)
+        cache.put("previous", 19)
+
+        assertEquals(listOf(6, 4), evicted)
+        assertEquals(21, cache.take("next"))
+        assertEquals(19, cache.take("previous"))
+    }
+
+    @Test
+    fun `rolling the neighbour window preserves a matching preload and evicts each old value once`() {
+        val evicted = mutableListOf<Int>()
+        val cache = EpubDirectPreloadCache<Int>(2, evicted::add)
+        cache.put("next", 6)
+        cache.put("previous", 4)
+
+        cache.evictWhere { it != 6 }
+        cache.evictWhere { it != 6 }
+        assertEquals(listOf(4), evicted)
+        assertEquals(6, cache.take("next"))
+        cache.clear()
+        assertEquals(listOf(4), evicted)
+    }
+
+    @Test
+    fun `shrinking capacity evicts only the least recently used entries`() {
+        val evicted = mutableListOf<Any>()
+        val first = Any()
+        val second = Any()
+        val cache = EpubDirectPreloadCache<Any>(2, evicted::add)
+        cache.put("first", first)
+        cache.put("second", second)
+
+        cache.resize(1)
+
+        assertEquals(listOf(first), evicted)
+        assertTrue(cache.contains("second"))
+    }
+
+    @Test
+    fun takeTransfersOwnershipWithoutEviction() {
+        val evicted = mutableListOf<Any>()
+        val cache = EpubDirectPreloadCache<Any>(2, evicted::add)
+        val value = Any()
+
+        cache.put("chapter", value)
+
+        assertSame(value, cache.take("chapter"))
+        assertEquals(0, cache.size)
+        assertTrue(evicted.isEmpty())
+    }
+
+    @Test
+    fun replacingKeyEvictsPreviousValueOnce() {
+        val evicted = mutableListOf<Any>()
+        val cache = EpubDirectPreloadCache<Any>(2, evicted::add)
+        val first = Any()
+        val second = Any()
+
+        cache.put("chapter", first)
+        cache.put("chapter", second)
+
+        assertEquals(listOf(first), evicted)
+        assertSame(second, cache.take("chapter"))
+    }
+
+    @Test
+    fun capacityEvictsOldestUnclaimedValue() {
+        val evicted = mutableListOf<Any>()
+        val cache = EpubDirectPreloadCache<Any>(2, evicted::add)
+        val first = Any()
+        val second = Any()
+        val third = Any()
+
+        cache.put("first", first)
+        cache.put("second", second)
+        cache.put("third", third)
+
+        assertEquals(listOf(first), evicted)
+        assertSame(second, cache.take("second"))
+        assertSame(third, cache.take("third"))
+    }
+
+    @Test
+    fun containsKeepsAHotValueAheadOfAnUnusedValue() {
+        val evicted = mutableListOf<Any>()
+        val cache = EpubDirectPreloadCache<Any>(2, evicted::add)
+        val hot = Any()
+        val unused = Any()
+        val newest = Any()
+
+        cache.put("hot", hot)
+        cache.put("unused", unused)
+        assertTrue(cache.contains("hot"))
+        cache.put("newest", newest)
+
+        assertEquals(listOf(unused), evicted)
+        assertSame(hot, cache.take("hot"))
+        assertSame(newest, cache.take("newest"))
+    }
+
+    @Test
+    fun movingSameValueToAnotherKeyDoesNotEvictIt() {
+        val evicted = mutableListOf<Any>()
+        val cache = EpubDirectPreloadCache<Any>(2, evicted::add)
+        val value = Any()
+
+        cache.put("old", value)
+        cache.put("new", value)
+
+        assertNull(cache.take("old"))
+        assertSame(value, cache.take("new"))
+        assertTrue(evicted.isEmpty())
+    }
+
+    @Test
+    fun removeValueDropsEntryWithoutEviction() {
+        val evicted = mutableListOf<Any>()
+        val cache = EpubDirectPreloadCache<Any>(2, evicted::add)
+        val value = Any()
+
+        cache.put("chapter", value)
+
+        assertTrue(cache.removeValue(value))
+        assertFalse(cache.removeValue(value))
+        assertNull(cache.take("chapter"))
+        assertTrue(evicted.isEmpty())
+    }
+
+    @Test
+    fun clearEvictsEveryOwnedValue() {
+        val evicted = mutableListOf<Any>()
+        val cache = EpubDirectPreloadCache<Any>(2, evicted::add)
+        val first = Any()
+        val second = Any()
+
+        cache.put("first", first)
+        cache.put("second", second)
+        cache.clear()
+        cache.clear()
+
+        assertEquals(listOf(first, second), evicted)
+        assertEquals(0, cache.size)
+    }
+}

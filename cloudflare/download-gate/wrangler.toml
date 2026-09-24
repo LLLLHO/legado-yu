@@ -1,1 +1,14 @@
-bmFtZSA9ICJsZWdhZG8tZG93bmxvYWQtZ2F0ZSIKbWFpbiA9ICJzcmMvaW5kZXgudHMiCmNvbXBhdGliaWxpdHlfZGF0ZSA9ICIyMDI2LTA2LTI5Igp3b3JrZXJzX2RldiA9IHRydWUKcHJldmlld191cmxzID0gZmFsc2UKClt2YXJzXQpBUFBfVElUTEUgPSAiTGVnYWRvIEFSTTY0IFByaXZhdGUgUmVsZWFzZSIKUjJfQVBLX0tFWSA9ICJsZWdhZG8tYXJtNjQtdjhhLmFwayIKUjJfTUVUQURBVEFfS0VZID0gImxhdGVzdC5qc29uIgoKW1tyMl9idWNrZXRzXV0KYmluZGluZyA9ICJBUEtfQlVDS0VUIgpidWNrZXRfbmFtZSA9ICJteWJ1Z2dldCIK
+name = "legado-download-gate"
+main = "src/index.ts"
+compatibility_date = "2026-06-29"
+workers_dev = true
+preview_urls = false
+
+[vars]
+APP_TITLE = "Legado ARM64 Private Release"
+R2_APK_KEY = "legado-arm64-v8a.apk"
+R2_METADATA_KEY = "latest.json"
+
+[[r2_buckets]]
+binding = "APK_BUCKET"
+bucket_name = "mybugget"

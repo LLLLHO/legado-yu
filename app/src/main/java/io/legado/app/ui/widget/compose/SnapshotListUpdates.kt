@@ -1,1 +1,62 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5jb21wb3NlCgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNuYXBzaG90cy5TbmFwc2hvdFN0YXRlTGlzdAoKaW50ZXJuYWwgZnVuIDxUPiBTbmFwc2hvdFN0YXRlTGlzdDxUPi5yZXBsYWNlQnlJbmRleCgKICAgIGl0ZW1zOiBMaXN0PFQ+LAogICAgc2FtZUNvbnRlbnQ6IChvbGQ6IFQsIG5ldzogVCkgLT4gQm9vbGVhbiA9IHsgb2xkLCBuZXcgLT4gb2xkID09IG5ldyB9CikgewogICAgdmFyIGluZGV4ID0gMAogICAgd2hpbGUgKGluZGV4IDwgaXRlbXMuc2l6ZSkgewogICAgICAgIHZhbCBuZXh0ID0gaXRlbXNbaW5kZXhdCiAgICAgICAgaWYgKGluZGV4IDwgc2l6ZSkgewogICAgICAgICAgICBpZiAoIXNhbWVDb250ZW50KHRoaXNbaW5kZXhdLCBuZXh0KSkgewogICAgICAgICAgICAgICAgcmVwbGFjZUF0KGluZGV4LCBuZXh0KQogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgYWRkKG5leHQpCiAgICAgICAgfQogICAgICAgIGluZGV4KysKICAgIH0KICAgIHdoaWxlIChzaXplID4gaXRlbXMuc2l6ZSkgewogICAgICAgIHJlbW92ZUF0KGxhc3RJbmRleCkKICAgIH0KfQoKaW50ZXJuYWwgaW5saW5lIGZ1biA8VD4gU25hcHNob3RTdGF0ZUxpc3Q8VD4ucmVwbGFjZUZpcnN0KAogICAgcHJlZGljYXRlOiAoVCkgLT4gQm9vbGVhbiwKICAgIHRyYW5zZm9ybTogKFQpIC0+IFQKKTogVD8gewogICAgdmFsIGluZGV4ID0gaW5kZXhPZkZpcnN0KHByZWRpY2F0ZSkKICAgIGlmIChpbmRleCA8IDApIHJldHVybiBudWxsCiAgICB2YWwgbmV4dCA9IHRyYW5zZm9ybSh0aGlzW2luZGV4XSkKICAgIGlmICh0aGlzW2luZGV4XSAhPT0gbmV4dCB8fCB0aGlzW2luZGV4XSAhPSBuZXh0KSB7CiAgICAgICAgcmVwbGFjZUF0KGluZGV4LCBuZXh0KQogICAgfQogICAgcmV0dXJuIG5leHQKfQoKaW50ZXJuYWwgaW5saW5lIGZ1biA8VD4gU25hcHNob3RTdGF0ZUxpc3Q8VD4ucmVwbGFjZU1hdGNoaW5nKAogICAgcHJlZGljYXRlOiAoVCkgLT4gQm9vbGVhbiwKICAgIHRyYW5zZm9ybTogKFQpIC0+IFQKKSB7CiAgICBmb3IgKGluZGV4IGluIGluZGljZXMpIHsKICAgICAgICB2YWwgY3VycmVudCA9IHRoaXNbaW5kZXhdCiAgICAgICAgaWYgKHByZWRpY2F0ZShjdXJyZW50KSkgewogICAgICAgICAgICB2YWwgbmV4dCA9IHRyYW5zZm9ybShjdXJyZW50KQogICAgICAgICAgICBpZiAoY3VycmVudCAhPT0gbmV4dCB8fCBjdXJyZW50ICE9IG5leHQpIHsKICAgICAgICAgICAgICAgIHJlcGxhY2VBdChpbmRleCwgbmV4dCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKQFB1Ymxpc2hlZEFwaQppbnRlcm5hbCBmdW4gPFQ+IFNuYXBzaG90U3RhdGVMaXN0PFQ+LnJlcGxhY2VBdChpbmRleDogSW50LCBuZXh0OiBUKSB7CiAgICBpZiAodGhpc1tpbmRleF0gIT0gbmV4dCkgewogICAgICAgIHRoaXNbaW5kZXhdID0gbmV4dAogICAgfSBlbHNlIHsKICAgICAgICByZW1vdmVBdChpbmRleCkKICAgICAgICBhZGQoaW5kZXgsIG5leHQpCiAgICB9Cn0K
+package io.legado.app.ui.widget.compose
+
+import androidx.compose.runtime.snapshots.SnapshotStateList
+
+internal fun <T> SnapshotStateList<T>.replaceByIndex(
+    items: List<T>,
+    sameContent: (old: T, new: T) -> Boolean = { old, new -> old == new }
+) {
+    var index = 0
+    while (index < items.size) {
+        val next = items[index]
+        if (index < size) {
+            if (!sameContent(this[index], next)) {
+                replaceAt(index, next)
+            }
+        } else {
+            add(next)
+        }
+        index++
+    }
+    while (size > items.size) {
+        removeAt(lastIndex)
+    }
+}
+
+internal inline fun <T> SnapshotStateList<T>.replaceFirst(
+    predicate: (T) -> Boolean,
+    transform: (T) -> T
+): T? {
+    val index = indexOfFirst(predicate)
+    if (index < 0) return null
+    val next = transform(this[index])
+    if (this[index] !== next || this[index] != next) {
+        replaceAt(index, next)
+    }
+    return next
+}
+
+internal inline fun <T> SnapshotStateList<T>.replaceMatching(
+    predicate: (T) -> Boolean,
+    transform: (T) -> T
+) {
+    for (index in indices) {
+        val current = this[index]
+        if (predicate(current)) {
+            val next = transform(current)
+            if (current !== next || current != next) {
+                replaceAt(index, next)
+            }
+        }
+    }
+}
+
+@PublishedApi
+internal fun <T> SnapshotStateList<T>.replaceAt(index: Int, next: T) {
+    if (this[index] != next) {
+        this[index] = next
+    } else {
+        removeAt(index)
+        add(index, next)
+    }
+}

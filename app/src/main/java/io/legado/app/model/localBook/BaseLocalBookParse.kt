@@ -1,1 +1,21 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vawoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Cb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va0NoYXB0ZXIKaW1wb3J0IGphdmEuaW8uSW5wdXRTdHJlYW0KCi8qKgogKmNvbXBhbmlvbiBvYmplY3QgaW50ZXJmYWNlCiAqc2VlIEVwdWJGaWxlLmt0CiAqLwppbnRlcmZhY2UgQmFzZUxvY2FsQm9va1BhcnNlIHsKCiAgICBmdW4gdXBCb29rSW5mbyhib29rOiBCb29rKQoKICAgIGZ1biBnZXRDaGFwdGVyTGlzdChib29rOiBCb29rKTogQXJyYXlMaXN0PEJvb2tDaGFwdGVyPgoKICAgIGZ1biBnZXRDb250ZW50KGJvb2s6IEJvb2ssIGNoYXB0ZXI6IEJvb2tDaGFwdGVyKTogU3RyaW5nPwoKICAgIGZ1biBnZXRJbWFnZShib29rOiBCb29rLCBocmVmOiBTdHJpbmcpOiBJbnB1dFN0cmVhbT8KCn0K
+package io.legado.app.model.localBook
+
+import io.legado.app.data.entities.Book
+import io.legado.app.data.entities.BookChapter
+import java.io.InputStream
+
+/**
+ *companion object interface
+ *see EpubFile.kt
+ */
+interface BaseLocalBookParse {
+
+    fun upBookInfo(book: Book)
+
+    fun getChapterList(book: Book): ArrayList<BookChapter>
+
+    fun getContent(book: Book, chapter: BookChapter): String?
+
+    fun getImage(book: Book, href: String): InputStream?
+
+}

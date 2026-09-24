@@ -1,1 +1,5 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suc291cmNlLm1hbmFnZQoKZW51bSBjbGFzcyBCb29rU291cmNlU29ydCB7CiAgICBEZWZhdWx0LCBOYW1lLCBVcmwsIFdlaWdodCwgVXBkYXRlLCBFbmFibGUsIFJlc3BvbmQKfQ==
+package io.legado.app.ui.book.source.manage
+
+enum class BookSourceSort {
+    Default, Name, Url, Weight, Update, Enable, Respond
+}

@@ -1,1 +1,40 @@
-bmFtZTog5Yqf6IO96K+35rGCIC8gRmVhdHVyZXMKZGVzY3JpcHRpb246IFJlcXVlc3QgbmV3IGZlYXR1cmVzCmxhYmVsczogWyLpnIDmsYIiXQpib2R5OgogIC0gdHlwZTogY2hlY2tib3hlcwogICAgYXR0cmlidXRlczoKICAgICAgbGFiZWw6IOehruiupCAvIEFzc2lnbm1lbnRzCiAgICAgIGRlc2NyaXB0aW9uOiDmj5DkuqRpc3N1Zeivt+ehruS/neWujOaIkOS7peS4i+WJjeaPkO+8jOWQpuWImeivpWlzc3Vl5Y+v6IO96KKr5b+955WlIC8gTWFrZSBzdXJlIHlvdSByZWFkIGNoZWNrYm94IGJlbG93IAogICAgICBvcHRpb25zOgogICAgICAgIC0gbGFiZWw6IOaQnOe0oueOsOaciWlzc3Vlc++8jOS4jeWtmOWcqOebuOS8vOaIluebuOWFs+eahGlzc3VlIC8gTm8gcmVsYXRlZCByZXF1ZXN0cwogICAgICAgICAgcmVxdWlyZWQ6IHRydWUKICAgICAgICAtIGxhYmVsOiDmnIDmlrBb5rWL6K+V54mIXShodHRwczovL2dpdGh1Yi5jb20vZ2Vkb29yL2xlZ2Fkby9yZWxlYXNlcy9iZXRhKeayoeacieatpOWKn+iDvSAvIExhdGVzdCBiZXRhIGFwcCBkb2VzIG5vdCB0aGlzIGZlYXR1cmUKICAgICAgICAgIHJlcXVpcmVkOiB0cnVlCgogIC0gdHlwZTogdGV4dGFyZWEKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDlip/og73mj4/ov7AgLyBGZWF0dXJlcwogICAgICBwbGFjZWhvbGRlcjog6K+35riF5pmw55qE44CB6K+m57uG55qE5o+P6L+w5L2g5oOz6KaB55qE5Yqf6IO9CiAgICB2YWxpZGF0aW9uczoKICAgICAgcmVxdWlyZWQ6IHRydWUKICAtIHR5cGU6IHRleHRhcmVhCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDog5pyf5pyb5a6e546w5pa55byPIC8gSG93IHRvIGltcGxlbWVudAogICAgICBwbGFjZWhvbGRlcjog6ZiF6K+75bqU6K+l5aaC5L2V5a6e546w6K+l5Yqf6IO9CiAgICB2YWxpZGF0aW9uczoKICAgICAgcmVxdWlyZWQ6IHRydWUKICAtIHR5cGU6IGlucHV0CiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDog6ZiF6K+754mI5pysIC8gTGVnYWRvIHZlcnNpb24KICAgICAgcGxhY2Vob2xkZXI6ICIzLjIyLjExMDgyMyIKICAgIHZhbGlkYXRpb25zOgogICAgICByZXF1aXJlZDogdHJ1ZQogIC0gdHlwZTogdGV4dGFyZWEKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDpmYTliqDkv6Hmga8gLyBBZGRpdGlvbnMKICAgICAgcGxhY2Vob2xkZXI6IOWFtuS7lueahOS4juWKn+iDveebuOWFs+eahOmZhOWKoOS/oeaBrwogIC0gdHlwZTogdGV4dGFyZWEKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDmlYjmnpzmvJTnpLogLyBEZW1vCiAgICAgIHBsYWNlaG9sZGVyOiDlj6/ku6XmiYvnu5jkuIDkupvojYnlm77vvIzmiJbogIXmj5Dkvpvlj6/lgJ/pibTnmoTlm77niYcK
+name: 功能请求 / Features
+description: Request new features
+labels: ["需求"]
+body:
+  - type: checkboxes
+    attributes:
+      label: 确认 / Assignments
+      description: 提交issue请确保完成以下前提，否则该issue可能被忽略 / Make sure you read checkbox below 
+      options:
+        - label: 搜索现有issues，不存在相似或相关的issue / No related requests
+          required: true
+        - label: 最新[测试版](https://github.com/gedoor/legado/releases/beta)没有此功能 / Latest beta app does not this feature
+          required: true
+
+  - type: textarea
+    attributes:
+      label: 功能描述 / Features
+      placeholder: 请清晰的、详细的描述你想要的功能
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 期望实现方式 / How to implement
+      placeholder: 阅读应该如何实现该功能
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: 阅读版本 / Legado version
+      placeholder: "3.22.110823"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 附加信息 / Additions
+      placeholder: 其他的与功能相关的附加信息
+  - type: textarea
+    attributes:
+      label: 效果演示 / Demo
+      placeholder: 可以手绘一些草图，或者提供可借鉴的图片

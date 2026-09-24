@@ -1,1 +1,96 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbXBvcnQgamF2YS51dGlsLkFycmF5RGVxdWUKaW1wb3J0IGphdmEudXRpbC5jb25jdXJyZW50LkV4ZWN1dG9yCmltcG9ydCBqYXZhLnV0aWwuY29uY3VycmVudC5SZWplY3RlZEV4ZWN1dGlvbkV4Y2VwdGlvbgppbXBvcnQgb3JnLmp1bml0LkFzc2VydC4qCmltcG9ydCBvcmcuanVuaXQuVGVzdAoKY2xhc3MgRXB1YlNuYXBzaG90V29ya1F1ZXVlVGVzdCB7CiAgICBwcml2YXRlIGNsYXNzIEhlbGRFeGVjdXRvciA6IEV4ZWN1dG9yIHsKICAgICAgICB2YWwgdGFza3MgPSBBcnJheURlcXVlPFJ1bm5hYmxlPigpCiAgICAgICAgb3ZlcnJpZGUgZnVuIGV4ZWN1dGUoY29tbWFuZDogUnVubmFibGUpIHsgdGFza3MuYWRkTGFzdChjb21tYW5kKSB9CiAgICAgICAgZnVuIHJ1bigpIHsgd2hpbGUgKHRhc2tzLmlzTm90RW1wdHkoKSkgdGFza3MucmVtb3ZlRmlyc3QoKS5ydW4oKSB9CiAgICB9CgogICAgQFRlc3QgZnVuIHJlYWRzUHJlY2VkZVF1ZXVlZFdyaXRlc1dpdGhvdXRSdW5uaW5nVGhlU3RvcmVDb25jdXJyZW50bHkoKSB7CiAgICAgICAgdmFsIGV4ZWN1dG9yID0gSGVsZEV4ZWN1dG9yKCkKICAgICAgICB2YWwgcXVldWUgPSBFcHViU25hcHNob3RXb3JrUXVldWUoZXhlY3V0b3IpCiAgICAgICAgdmFsIG9yZGVyID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICBxdWV1ZS5zdWJtaXQoZmFsc2UsIHsgZmFpbCgid3JpdGUgZGlzY2FyZGVkIikgfSkgeyBvcmRlciArPSAid3JpdGUiIH0KICAgICAgICBxdWV1ZS5zdWJtaXQodHJ1ZSwgeyBmYWlsKCJzb3VyY2UgZGlzY2FyZGVkIikgfSkgeyBvcmRlciArPSAic291cmNlIiB9CiAgICAgICAgcXVldWUuc3VibWl0KHRydWUsIHsgZmFpbCgidGFyZ2V0IGRpc2NhcmRlZCIpIH0pIHsgb3JkZXIgKz0gInRhcmdldCIgfQogICAgICAgIGFzc2VydEVxdWFscygxLCBleGVjdXRvci50YXNrcy5zaXplKQogICAgICAgIGV4ZWN1dG9yLnJ1bigpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigic291cmNlIiwgInRhcmdldCIsICJ3cml0ZSIpLCBvcmRlcikKICAgIH0KCiAgICBAVGVzdCBmdW4gY2FuY2VsbGF0aW9uSGFzRXhhY3RseU9uZVRlcm1pbmFsQ2FsbGJhY2tBbmREb2VzTm90QmxvY2tUaGVOZXh0UmVhZCgpIHsKICAgICAgICB2YWwgZXhlY3V0b3IgPSBIZWxkRXhlY3V0b3IoKQogICAgICAgIHZhbCBxdWV1ZSA9IEVwdWJTbmFwc2hvdFdvcmtRdWV1ZShleGVjdXRvcikKICAgICAgICB2YWwgb3JkZXIgPSBtdXRhYmxlTGlzdE9mPFN0cmluZz4oKQogICAgICAgIHZhbCBvbGQgPSBxdWV1ZS5zdWJtaXQodHJ1ZSwgeyBvcmRlciArPSAib2xkLWNhbmNlbGxlZCIgfSkgeyBvcmRlciArPSAib2xkLXJlYWQiIH0KICAgICAgICBhc3NlcnRUcnVlKG9sZC5jYW5jZWwoKSkKICAgICAgICBhc3NlcnRGYWxzZShvbGQuY2FuY2VsKCkpCiAgICAgICAgcXVldWUuc3VibWl0KHRydWUsIHsgb3JkZXIgKz0gIm5ldy1jYW5jZWxsZWQiIH0pIHsgb3JkZXIgKz0gIm5ldy1yZWFkIiB9CiAgICAgICAgZXhlY3V0b3IucnVuKCkKICAgICAgICBhc3NlcnRGYWxzZShvbGQuY2FuY2VsKCkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigib2xkLWNhbmNlbGxlZCIsICJuZXctcmVhZCIpLCBvcmRlcikKICAgIH0KCiAgICBAVGVzdCBmdW4gYWN0aXZlSW9LZWVwc0l0c093bmVyc2hpcFVudGlsSXRDb21wbGV0ZXMoKSB7CiAgICAgICAgdmFsIGV4ZWN1dG9yID0gSGVsZEV4ZWN1dG9yKCkKICAgICAgICB2YWwgcXVldWUgPSBFcHViU25hcHNob3RXb3JrUXVldWUoZXhlY3V0b3IpCiAgICAgICAgdmFyIGNvbXBsZXRlZCA9IDAKICAgICAgICB2YXIgZGlzY2FyZGVkID0gMAogICAgICAgIGxhdGVpbml0IHZhciB0aWNrZXQ6IEVwdWJTbmFwc2hvdFdvcmtRdWV1ZS5UaWNrZXQKICAgICAgICB0aWNrZXQgPSBxdWV1ZS5zdWJtaXQodHJ1ZSwgeyBkaXNjYXJkZWQrKyB9KSB7CiAgICAgICAgICAgIGFzc2VydEZhbHNlKHRpY2tldC5jYW5jZWwoKSkKICAgICAgICAgICAgY29tcGxldGVkKysKICAgICAgICB9CiAgICAgICAgZXhlY3V0b3IucnVuKCkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgY29tcGxldGVkKQogICAgICAgIGFzc2VydEVxdWFscygwLCBkaXNjYXJkZWQpCiAgICB9CgogICAgQFRlc3QgZnVuIHF1ZXVlUmVqZWN0aW9uUmVsZWFzZXNUaGVXcml0ZUJ1ZmZlckFuZExhdGVyV29ya0NhblByb2NlZWQoKSB7CiAgICAgICAgdmFsIGV4ZWN1dG9yID0gSGVsZEV4ZWN1dG9yKCkKICAgICAgICB2YWwgcXVldWUgPSBFcHViU25hcHNob3RXb3JrUXVldWUoZXhlY3V0b3IsIGNhcGFjaXR5ID0gMSkKICAgICAgICB2YWwgYnVkZ2V0ID0gRXB1YlNuYXBzaG90QnVmZmVyQnVkZ2V0KCkKICAgICAgICB2YWwgbGVhc2UgPSByZXF1aXJlTm90TnVsbChidWRnZXQuYWNxdWlyZSg0KSkKICAgICAgICBxdWV1ZS5zdWJtaXQodHJ1ZSwge30pIHt9CiAgICAgICAgcXVldWUuc3VibWl0KGZhbHNlLCBsZWFzZTo6Y2xvc2UpIHsgZmFpbCgicmVqZWN0ZWQgd3JpdGUgcmFuIikgfQogICAgICAgIHJlcXVpcmVOb3ROdWxsKGJ1ZGdldC5hY3F1aXJlKDQpKS5jbG9zZSgpCiAgICAgICAgZXhlY3V0b3IucnVuKCkKICAgICAgICB2YXIgcmVhZCA9IGZhbHNlCiAgICAgICAgcXVldWUuc3VibWl0KHRydWUsIHt9KSB7IHJlYWQgPSB0cnVlIH0KICAgICAgICBleGVjdXRvci5ydW4oKQogICAgICAgIGFzc2VydFRydWUocmVhZCkKICAgIH0KCiAgICBAVGVzdCBmdW4gZXhlY3V0b3JSZWplY3Rpb25BbmRXb3JrRmFpbHVyZUNvbXBsZXRlQW5kTGVhdmVUaGVRdWV1ZVVzYWJsZSgpIHsKICAgICAgICB2YXIgcmVqZWN0ZWQgPSAwCiAgICAgICAgdmFsIHVuYXZhaWxhYmxlID0gRXB1YlNuYXBzaG90V29ya1F1ZXVlKEV4ZWN1dG9yIHsgdGhyb3cgUmVqZWN0ZWRFeGVjdXRpb25FeGNlcHRpb24oKSB9KQogICAgICAgIHVuYXZhaWxhYmxlLnN1Ym1pdCh0cnVlLCB7IHJlamVjdGVkKysgfSkgeyBmYWlsKCJleGVjdXRvciB3YXMgdW5hdmFpbGFibGUiKSB9CiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIHJlamVjdGVkKQogICAgICAgIHZhbCBleGVjdXRvciA9IEhlbGRFeGVjdXRvcigpCiAgICAgICAgdmFsIHF1ZXVlID0gRXB1YlNuYXBzaG90V29ya1F1ZXVlKGV4ZWN1dG9yKQogICAgICAgIHZhciBmYWlsdXJlcyA9IDAKICAgICAgICB2YXIgY29tcGxldGVkID0gMAogICAgICAgIHF1ZXVlLnN1Ym1pdCh0cnVlLCB7IGZhaWx1cmVzKysgfSkgeyB0aHJvdyBJbGxlZ2FsU3RhdGVFeGNlcHRpb24oInJlYWQgZmFpbGVkIikgfQogICAgICAgIHF1ZXVlLnN1Ym1pdCh0cnVlLCB7fSkgeyBjb21wbGV0ZWQrKyB9CiAgICAgICAgZXhlY3V0b3IucnVuKCkKICAgICAgICBhc3NlcnRFcXVhbHMoMSwgZmFpbHVyZXMpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDEsIGNvbXBsZXRlZCkKICAgIH0KCiAgICBAVGVzdCBmdW4gY29udGludW91c1JlYWRzRG9Ob3RTdGFydmVQZXJzaXN0ZW5jZSgpIHsKICAgICAgICB2YWwgZXhlY3V0b3IgPSBIZWxkRXhlY3V0b3IoKQogICAgICAgIHZhbCBxdWV1ZSA9IEVwdWJTbmFwc2hvdFdvcmtRdWV1ZShleGVjdXRvciwgbWF4aW11bVJlYWRCdXJzdCA9IDIpCiAgICAgICAgdmFsIG9yZGVyID0gbXV0YWJsZUxpc3RPZjxTdHJpbmc+KCkKICAgICAgICBxdWV1ZS5zdWJtaXQoZmFsc2UsIHt9KSB7IG9yZGVyICs9ICJ3cml0ZSIgfQogICAgICAgIHJlcGVhdCg0KSB7IGluZGV4IC0+IHF1ZXVlLnN1Ym1pdCh0cnVlLCB7fSkgeyBvcmRlciArPSAicmVhZC0kaW5kZXgiIH0gfQogICAgICAgIGV4ZWN1dG9yLnJ1bigpCiAgICAgICAgYXNzZXJ0RXF1YWxzKGxpc3RPZigicmVhZC0wIiwgInJlYWQtMSIsICJ3cml0ZSIsICJyZWFkLTIiLCAicmVhZC0zIiksIG9yZGVyKQogICAgfQp9Cg==
+package io.legado.app.ui.book.read.epub
+
+import java.util.ArrayDeque
+import java.util.concurrent.Executor
+import java.util.concurrent.RejectedExecutionException
+import org.junit.Assert.*
+import org.junit.Test
+
+class EpubSnapshotWorkQueueTest {
+    private class HeldExecutor : Executor {
+        val tasks = ArrayDeque<Runnable>()
+        override fun execute(command: Runnable) { tasks.addLast(command) }
+        fun run() { while (tasks.isNotEmpty()) tasks.removeFirst().run() }
+    }
+
+    @Test fun readsPrecedeQueuedWritesWithoutRunningTheStoreConcurrently() {
+        val executor = HeldExecutor()
+        val queue = EpubSnapshotWorkQueue(executor)
+        val order = mutableListOf<String>()
+        queue.submit(false, { fail("write discarded") }) { order += "write" }
+        queue.submit(true, { fail("source discarded") }) { order += "source" }
+        queue.submit(true, { fail("target discarded") }) { order += "target" }
+        assertEquals(1, executor.tasks.size)
+        executor.run()
+        assertEquals(listOf("source", "target", "write"), order)
+    }
+
+    @Test fun cancellationHasExactlyOneTerminalCallbackAndDoesNotBlockTheNextRead() {
+        val executor = HeldExecutor()
+        val queue = EpubSnapshotWorkQueue(executor)
+        val order = mutableListOf<String>()
+        val old = queue.submit(true, { order += "old-cancelled" }) { order += "old-read" }
+        assertTrue(old.cancel())
+        assertFalse(old.cancel())
+        queue.submit(true, { order += "new-cancelled" }) { order += "new-read" }
+        executor.run()
+        assertFalse(old.cancel())
+        assertEquals(listOf("old-cancelled", "new-read"), order)
+    }
+
+    @Test fun activeIoKeepsItsOwnershipUntilItCompletes() {
+        val executor = HeldExecutor()
+        val queue = EpubSnapshotWorkQueue(executor)
+        var completed = 0
+        var discarded = 0
+        lateinit var ticket: EpubSnapshotWorkQueue.Ticket
+        ticket = queue.submit(true, { discarded++ }) {
+            assertFalse(ticket.cancel())
+            completed++
+        }
+        executor.run()
+        assertEquals(1, completed)
+        assertEquals(0, discarded)
+    }
+
+    @Test fun queueRejectionReleasesTheWriteBufferAndLaterWorkCanProceed() {
+        val executor = HeldExecutor()
+        val queue = EpubSnapshotWorkQueue(executor, capacity = 1)
+        val budget = EpubSnapshotBufferBudget()
+        val lease = requireNotNull(budget.acquire(4))
+        queue.submit(true, {}) {}
+        queue.submit(false, lease::close) { fail("rejected write ran") }
+        requireNotNull(budget.acquire(4)).close()
+        executor.run()
+        var read = false
+        queue.submit(true, {}) { read = true }
+        executor.run()
+        assertTrue(read)
+    }
+
+    @Test fun executorRejectionAndWorkFailureCompleteAndLeaveTheQueueUsable() {
+        var rejected = 0
+        val unavailable = EpubSnapshotWorkQueue(Executor { throw RejectedExecutionException() })
+        unavailable.submit(true, { rejected++ }) { fail("executor was unavailable") }
+        assertEquals(1, rejected)
+        val executor = HeldExecutor()
+        val queue = EpubSnapshotWorkQueue(executor)
+        var failures = 0
+        var completed = 0
+        queue.submit(true, { failures++ }) { throw IllegalStateException("read failed") }
+        queue.submit(true, {}) { completed++ }
+        executor.run()
+        assertEquals(1, failures)
+        assertEquals(1, completed)
+    }
+
+    @Test fun continuousReadsDoNotStarvePersistence() {
+        val executor = HeldExecutor()
+        val queue = EpubSnapshotWorkQueue(executor, maximumReadBurst = 2)
+        val order = mutableListOf<String>()
+        queue.submit(false, {}) { order += "write" }
+        repeat(4) { index -> queue.submit(true, {}) { order += "read-$index" } }
+        executor.run()
+        assertEquals(listOf("read-0", "read-1", "write", "read-2", "read-3"), order)
+    }
+}

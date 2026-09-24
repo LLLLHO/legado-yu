@@ -1,1 +1,217 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLndpZGdldC5rZXlib2FyZAoKaW1wb3J0IGFuZHJvaWQuYW5ub3RhdGlvbi5TdXBwcmVzc0xpbnQKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmdyYXBoaWNzLlJlY3QKaW1wb3J0IGFuZHJvaWQub3MuQnVpbGQKaW1wb3J0IGFuZHJvaWQudmlldy5HcmF2aXR5CmltcG9ydCBhbmRyb2lkLnZpZXcuTGF5b3V0SW5mbGF0ZXIKaW1wb3J0IGFuZHJvaWQudmlldy5WaWV3CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld0dyb3VwCmltcG9ydCBhbmRyb2lkLnZpZXcuVmlld1RyZWVPYnNlcnZlcgppbXBvcnQgYW5kcm9pZC52aWV3LldpbmRvdwppbXBvcnQgYW5kcm9pZC53aWRnZXQuUG9wdXBXaW5kb3cKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuR3JpZExheW91dE1hbmFnZXIKaW1wb3J0IGFuZHJvaWR4LnJlY3ljbGVydmlldy53aWRnZXQuUmVjeWNsZXJWaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5hZGFwdGVyLkl0ZW1WaWV3SG9sZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5SZWN5Y2xlckFkYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuY29uc3RhbnQuQXBwTG9nCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5LZXlib2FyZEFzc2lzdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5JdGVtRmlsbGV0VGV4dEJpbmRpbmcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuUG9wdXBLZXlib2FyZFRvb2xCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmhlbHAuY29uZmlnLkFwcENvbmZpZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIuZGlhbG9ncy5TZWxlY3RJdGVtCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi5kaWFsb2dzLnNlbGVjdG9yCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS50aGVtZUNhcmRDb2xvck9yRGVmYXVsdAppbXBvcnQgaW8ubGVnYWRvLmFwcC5saWIudGhlbWUudWlUeXBlZmFjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5hY3Rpdml0eQppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5zaG93RGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMud2luZG93U2l6ZQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkNvcm91dGluZVNjb3BlCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMuSU8KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LmNhdGNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMuZmxvdy5mbG93T24KaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IHNwbGl0dGllcy5zeXN0ZW1zZXJ2aWNlcy5sYXlvdXRJbmZsYXRlcgppbXBvcnQgc3BsaXR0aWVzLnN5c3RlbXNlcnZpY2VzLndpbmRvd01hbmFnZXIKaW1wb3J0IGtvdGxpbi5tYXRoLmFicwoKLyoqCiAqIOmUruebmOW4ruWKqea1rueqlwogKi8KY2xhc3MgS2V5Ym9hcmRUb29sUG9wKAogICAgcHJpdmF0ZSB2YWwgY29udGV4dDogQ29udGV4dCwKICAgIHByaXZhdGUgdmFsIHNjb3BlOiBDb3JvdXRpbmVTY29wZSwKICAgIHByaXZhdGUgdmFsIHJvb3RWaWV3OiBWaWV3LAogICAgcHJpdmF0ZSB2YWwgY2FsbEJhY2s6IENhbGxCYWNrCikgOiBQb3B1cFdpbmRvdyhWaWV3R3JvdXAuTGF5b3V0UGFyYW1zLk1BVENIX1BBUkVOVCwgVmlld0dyb3VwLkxheW91dFBhcmFtcy5XUkFQX0NPTlRFTlQpLAogICAgVmlld1RyZWVPYnNlcnZlci5Pbkdsb2JhbExheW91dExpc3RlbmVyLAogICAgS2V5Ym9hcmRBc3Npc3RzQ29uZmlnLkNhbGxCYWNrIHsKCiAgICBwcml2YXRlIHZhbCBoZWxwQ2hhciA9ICLinZMiCgogICAgcHJpdmF0ZSB2YWwgYmluZGluZyA9IFBvcHVwS2V5Ym9hcmRUb29sQmluZGluZy5pbmZsYXRlKExheW91dEluZmxhdGVyLmZyb20oY29udGV4dCkpCiAgICBwcml2YXRlIHZhbCBhZGFwdGVyID0gQWRhcHRlcihjb250ZXh0KQogICAgcHJpdmF0ZSB2YXIgbUlzU29mdEtleUJvYXJkU2hvd2luZyA9IGZhbHNlCiAgICB2YXIgaW5pdGlhbFBhZGRpbmcgPSAwCgogICAgaW5pdCB7CiAgICAgICAgY29udGVudFZpZXcgPSBiaW5kaW5nLnJvb3QKCiAgICAgICAgaXNUb3VjaGFibGUgPSB0cnVlCiAgICAgICAgaXNPdXRzaWRlVG91Y2hhYmxlID0gZmFsc2UKICAgICAgICBpc0ZvY3VzYWJsZSA9IGZhbHNlCiAgICAgICAgaW5wdXRNZXRob2RNb2RlID0gSU5QVVRfTUVUSE9EX05FRURFRCAvL+ino+WGs+mBrueblui+k+WFpeazlQogICAgICAgIGluaXRSZWN5Y2xlclZpZXcoKQogICAgICAgIHVwQWRhcHRlckRhdGEoKQogICAgfQoKICAgIGZ1biBhdHRhY2hUb1dpbmRvdyh3aW5kb3c6IFdpbmRvdykgewogICAgICAgIHdpbmRvdy5kZWNvclZpZXcudmlld1RyZWVPYnNlcnZlci5hZGRPbkdsb2JhbExheW91dExpc3RlbmVyKHRoaXMpCiAgICAgICAgY29udGVudFZpZXcubWVhc3VyZSgKICAgICAgICAgICAgVmlldy5NZWFzdXJlU3BlYy5VTlNQRUNJRklFRCwKICAgICAgICAgICAgVmlldy5NZWFzdXJlU3BlYy5VTlNQRUNJRklFRCwKICAgICAgICApCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uR2xvYmFsTGF5b3V0KCkgewogICAgICAgIHZhbCByZWN0ID0gUmVjdCgpCiAgICAgICAgLy8g6I635Y+W5b2T5YmN6aG16Z2i56qX5Y+j55qE5pi+56S66IyD5Zu0CiAgICAgICAgcm9vdFZpZXcuZ2V0V2luZG93VmlzaWJsZURpc3BsYXlGcmFtZShyZWN0KQogICAgICAgIHZhbCBzY3JlZW5IZWlnaHQgPSB3aW5kb3dNYW5hZ2VyLndpbmRvd1NpemUuaGVpZ2h0UGl4ZWxzCiAgICAgICAgdmFsIGtleWJvYXJkSGVpZ2h0ID0gc2NyZWVuSGVpZ2h0IC0gcmVjdC5ib3R0b20gLy8g6L6T5YWl5rOV55qE6auY5bqmCiAgICAgICAgdmFsIHByZVNob3dpbmcgPSBtSXNTb2Z0S2V5Qm9hcmRTaG93aW5nCiAgICAgICAgaWYgKGFicyhrZXlib2FyZEhlaWdodCkgPiBzY3JlZW5IZWlnaHQgLyA1KSB7CiAgICAgICAgICAgIG1Jc1NvZnRLZXlCb2FyZFNob3dpbmcgPSB0cnVlIC8vIOi2hei/h+Wxj+W5leS6lOWIhuS5i+S4gOWImeihqOekuuW8ueWHuuS6hui+k+WFpeazlQogICAgICAgICAgICByb290Vmlldy5zZXRQYWRkaW5nKDAsIDAsIDAsIGluaXRpYWxQYWRkaW5nICsgY29udGVudFZpZXcubWVhc3VyZWRIZWlnaHQpCiAgICAgICAgICAgIGlmICghaXNTaG93aW5nKSB7CiAgICAgICAgICAgICAgICBzaG93QXRMb2NhdGlvbihyb290VmlldywgR3Jhdml0eS5CT1RUT00sIDAsIDApCiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBtSXNTb2Z0S2V5Qm9hcmRTaG93aW5nID0gZmFsc2UKICAgICAgICAgICAgcm9vdFZpZXcuc2V0UGFkZGluZygwLCAwLCAwLCAwKQogICAgICAgICAgICBpZiAocHJlU2hvd2luZykgewogICAgICAgICAgICAgICAgZGlzbWlzcygpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgQFN1cHByZXNzTGludCgiU2V0VGV4dEkxOG4iKQogICAgcHJpdmF0ZSBmdW4gaW5pdFJlY3ljbGVyVmlldygpIHsKICAgICAgICAoYmluZGluZy5yZWN5Y2xlclZpZXcubGF5b3V0TWFuYWdlciBhcyBHcmlkTGF5b3V0TWFuYWdlcikuc3BhbkNvdW50ID0gQXBwQ29uZmlnLnNob3dCb2FyZExpbmUKICAgICAgICBiaW5kaW5nLnJlY3ljbGVyVmlldy5zZXRCYWNrZ3JvdW5kQ29sb3IoY29udGV4dC50aGVtZUNhcmRDb2xvck9yRGVmYXVsdCgpKQogICAgICAgIGJpbmRpbmcucmVjeWNsZXJWaWV3LmFkYXB0ZXIgPSBhZGFwdGVyCiAgICAgICAgYWRhcHRlci5hZGRIZWFkZXJWaWV3IHsKICAgICAgICAgICAgSXRlbUZpbGxldFRleHRCaW5kaW5nLmluZmxhdGUoY29udGV4dC5sYXlvdXRJbmZsYXRlciwgaXQsIGZhbHNlKS5hcHBseSB7CiAgICAgICAgICAgICAgICB0ZXh0Vmlldy50ZXh0ID0gaGVscENoYXIKICAgICAgICAgICAgICAgIHJvb3Quc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgICAgICAgICBoZWxwQWxlcnQoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIC8vIOWuieWNkzbku6XkuIrmlK/mjIHmkqTplIDph43lgZoKICAgICAgICBpZiAoQnVpbGQuVkVSU0lPTi5TREtfSU5UID49IEJ1aWxkLlZFUlNJT05fQ09ERVMuTSkgewogICAgICAgICAgICBhZGFwdGVyLmFkZEhlYWRlclZpZXcgewogICAgICAgICAgICAgICAgSXRlbUZpbGxldFRleHRCaW5kaW5nLmluZmxhdGUoY29udGV4dC5sYXlvdXRJbmZsYXRlciwgaXQsIGZhbHNlKS5hcHBseSB7CiAgICAgICAgICAgICAgICAgICAgdGV4dFZpZXcudGV4dCA9ICLihqlcdUZFMEYiCiAgICAgICAgICAgICAgICAgICAgcm9vdC5zZXRPbkNsaWNrTGlzdGVuZXIgewogICAgICAgICAgICAgICAgICAgICAgICBjYWxsQmFjay5vblVuZG9DbGlja2VkKCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYWRhcHRlci5hZGRIZWFkZXJWaWV3IHsKICAgICAgICAgICAgICAgIEl0ZW1GaWxsZXRUZXh0QmluZGluZy5pbmZsYXRlKGNvbnRleHQubGF5b3V0SW5mbGF0ZXIsIGl0LCBmYWxzZSkuYXBwbHkgewogICAgICAgICAgICAgICAgICAgIHRleHRWaWV3LnRleHQgPSAi4oaqXHVGRTBGIgogICAgICAgICAgICAgICAgICAgIHJvb3Quc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgICAgICAgICAgICAgY2FsbEJhY2sub25SZWRvQ2xpY2tlZCgpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIEBTdXBwcmVzcygiTWVtYmVyVmlzaWJpbGl0eUNhbkJlUHJpdmF0ZSIpCiAgICBmdW4gdXBBZGFwdGVyRGF0YSgpIHsKICAgICAgICBzY29wZS5sYXVuY2ggewogICAgICAgICAgICBhcHBEYi5rZXlib2FyZEFzc2lzdHNEYW8uZmxvd0J5VHlwZSgwKS5jYXRjaCB7CiAgICAgICAgICAgICAgICBBcHBMb2cucHV0KCLplK7nm5jluK7liqnmta7nqpfojrflj5bmlbDmja7lpLHotKVcbiR7aXQubG9jYWxpemVkTWVzc2FnZX0iLCBpdCkKICAgICAgICAgICAgfS5mbG93T24oSU8pLmNvbGxlY3QgewogICAgICAgICAgICAgICAgYWRhcHRlci5zZXRJdGVtcyhpdCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGZ1biBoZWxwQWxlcnQoKSB7CiAgICAgICAgdmFsIGl0ZW1zID0gYXJyYXlMaXN0T2YoCiAgICAgICAgICAgIFNlbGVjdEl0ZW0oY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuYXNzaXN0c19rZXlfY29uZmlnKSwgImtleUNvbmZpZyIpCiAgICAgICAgKQogICAgICAgIGl0ZW1zLmFkZEFsbChjYWxsQmFjay5oZWxwQWN0aW9ucygpKQogICAgICAgIGNvbnRleHQuc2VsZWN0b3IoY29udGV4dC5nZXRTdHJpbmcoUi5zdHJpbmcuaGVscCksIGl0ZW1zKSB7IF8sIHNlbGVjdEl0ZW0sIF8gLT4KICAgICAgICAgICAgd2hlbiAoc2VsZWN0SXRlbS52YWx1ZSkgewogICAgICAgICAgICAgICAgImtleUNvbmZpZyIgLT4gY29uZmlnKCkKICAgICAgICAgICAgICAgIGVsc2UgLT4gY2FsbEJhY2sub25IZWxwQWN0aW9uU2VsZWN0KHNlbGVjdEl0ZW0udmFsdWUpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gY29uZmlnKCkgewogICAgICAgIGNvbnRlbnRWaWV3LmFjdGl2aXR5Py5zaG93RGlhbG9nRnJhZ21lbnQoS2V5Ym9hcmRBc3Npc3RzQ29uZmlnKHRoaXMpKQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biByZXF1ZXN0TGF5b3V0KCkgewogICAgICAgIChiaW5kaW5nLnJlY3ljbGVyVmlldy5sYXlvdXRNYW5hZ2VyIGFzIEdyaWRMYXlvdXRNYW5hZ2VyKS5zcGFuQ291bnQgPSBBcHBDb25maWcuc2hvd0JvYXJkTGluZQogICAgICAgIGJpbmRpbmcucmVjeWNsZXJWaWV3LmxheW91dE1hbmFnZXI/LnJlcXVlc3RMYXlvdXQoKQogICAgfQoKICAgIGlubmVyIGNsYXNzIEFkYXB0ZXIoY29udGV4dDogQ29udGV4dCkgOgogICAgICAgIFJlY3ljbGVyQWRhcHRlcjxLZXlib2FyZEFzc2lzdCwgSXRlbUZpbGxldFRleHRCaW5kaW5nPihjb250ZXh0KSB7CgogICAgICAgIHByaXZhdGUgdmFsIGl0ZW1DbGlja0xpc3RlbmVyID0gVmlldy5PbkNsaWNrTGlzdGVuZXIgeyB2aWV3IC0+CiAgICAgICAgICAgIHZhbCBob2xkZXIgPSB2aWV3LnRhZyBhcz8gSXRlbVZpZXdIb2xkZXIKICAgICAgICAgICAgaG9sZGVyPy5sZXQgewogICAgICAgICAgICAgICAgdmFsIHBvc2l0aW9uID0gaG9sZGVyLmxheW91dFBvc2l0aW9uCiAgICAgICAgICAgICAgICBpZiAocG9zaXRpb24gIT0gUmVjeWNsZXJWaWV3Lk5PX1BPU0lUSU9OKSB7CiAgICAgICAgICAgICAgICAgICAgZ2V0SXRlbUJ5TGF5b3V0UG9zaXRpb24ocG9zaXRpb24pPy5sZXQgeyBpdGVtIC0+CiAgICAgICAgICAgICAgICAgICAgICAgIGNhbGxCYWNrLnNlbmRUZXh0KGl0ZW0udmFsdWUpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gZ2V0Vmlld0JpbmRpbmcocGFyZW50OiBWaWV3R3JvdXApOiBJdGVtRmlsbGV0VGV4dEJpbmRpbmcgewogICAgICAgICAgICByZXR1cm4gSXRlbUZpbGxldFRleHRCaW5kaW5nLmluZmxhdGUoaW5mbGF0ZXIsIHBhcmVudCwgZmFsc2UpCiAgICAgICAgfQoKICAgICAgICBvdmVycmlkZSBmdW4gY29udmVydCgKICAgICAgICAgICAgaG9sZGVyOiBJdGVtVmlld0hvbGRlciwKICAgICAgICAgICAgYmluZGluZzogSXRlbUZpbGxldFRleHRCaW5kaW5nLAogICAgICAgICAgICBpdGVtOiBLZXlib2FyZEFzc2lzdCwKICAgICAgICAgICAgcGF5bG9hZHM6IE11dGFibGVMaXN0PEFueT4KICAgICAgICApIHsKICAgICAgICAgICAgYmluZGluZy5ydW4gewogICAgICAgICAgICAgICAgdGV4dFZpZXcudGV4dCA9IGl0ZW0ua2V5CiAgICAgICAgICAgICAgICB0ZXh0Vmlldy50eXBlZmFjZSA9IGNvbnRleHQudWlUeXBlZmFjZSgpCiAgICAgICAgICAgIH0KICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biByZWdpc3Rlckxpc3RlbmVyKGhvbGRlcjogSXRlbVZpZXdIb2xkZXIsIGJpbmRpbmc6IEl0ZW1GaWxsZXRUZXh0QmluZGluZykgewogICAgICAgICAgICBob2xkZXIuaXRlbVZpZXcudGFnID0gaG9sZGVyCiAgICAgICAgICAgIGhvbGRlci5pdGVtVmlldy5zZXRPbkNsaWNrTGlzdGVuZXIoaXRlbUNsaWNrTGlzdGVuZXIpCiAgICAgICAgfQogICAgfQoKICAgIGludGVyZmFjZSBDYWxsQmFjayB7CgogICAgICAgIGZ1biBoZWxwQWN0aW9ucygpOiBMaXN0PFNlbGVjdEl0ZW08U3RyaW5nPj4gPSBhcnJheUxpc3RPZigpCgogICAgICAgIGZ1biBvbkhlbHBBY3Rpb25TZWxlY3QoYWN0aW9uOiBTdHJpbmcpCgogICAgICAgIGZ1biBzZW5kVGV4dCh0ZXh0OiBTdHJpbmcpCgogICAgICAgIGZ1biBvblVuZG9DbGlja2VkKCkKICAgICAgICBmdW4gb25SZWRvQ2xpY2tlZCgpCiAgICB9Cgp9Cg==
+package io.legado.app.ui.widget.keyboard
+
+import android.annotation.SuppressLint
+import android.content.Context
+import android.graphics.Rect
+import android.os.Build
+import android.view.Gravity
+import android.view.LayoutInflater
+import android.view.View
+import android.view.ViewGroup
+import android.view.ViewTreeObserver
+import android.view.Window
+import android.widget.PopupWindow
+import androidx.recyclerview.widget.GridLayoutManager
+import androidx.recyclerview.widget.RecyclerView
+import io.legado.app.R
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.constant.AppLog
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.KeyboardAssist
+import io.legado.app.databinding.ItemFilletTextBinding
+import io.legado.app.databinding.PopupKeyboardToolBinding
+import io.legado.app.help.config.AppConfig
+import io.legado.app.lib.dialogs.SelectItem
+import io.legado.app.lib.dialogs.selector
+import io.legado.app.lib.theme.themeCardColorOrDefault
+import io.legado.app.lib.theme.uiTypeface
+import io.legado.app.utils.activity
+import io.legado.app.utils.showDialogFragment
+import io.legado.app.utils.windowSize
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers.IO
+import kotlinx.coroutines.flow.catch
+import kotlinx.coroutines.flow.flowOn
+import kotlinx.coroutines.launch
+import splitties.systemservices.layoutInflater
+import splitties.systemservices.windowManager
+import kotlin.math.abs
+
+/**
+ * 键盘帮助浮窗
+ */
+class KeyboardToolPop(
+    private val context: Context,
+    private val scope: CoroutineScope,
+    private val rootView: View,
+    private val callBack: CallBack
+) : PopupWindow(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT),
+    ViewTreeObserver.OnGlobalLayoutListener,
+    KeyboardAssistsConfig.CallBack {
+
+    private val helpChar = "❓"
+
+    private val binding = PopupKeyboardToolBinding.inflate(LayoutInflater.from(context))
+    private val adapter = Adapter(context)
+    private var mIsSoftKeyBoardShowing = false
+    var initialPadding = 0
+
+    init {
+        contentView = binding.root
+
+        isTouchable = true
+        isOutsideTouchable = false
+        isFocusable = false
+        inputMethodMode = INPUT_METHOD_NEEDED //解决遮盖输入法
+        initRecyclerView()
+        upAdapterData()
+    }
+
+    fun attachToWindow(window: Window) {
+        window.decorView.viewTreeObserver.addOnGlobalLayoutListener(this)
+        contentView.measure(
+            View.MeasureSpec.UNSPECIFIED,
+            View.MeasureSpec.UNSPECIFIED,
+        )
+    }
+
+    override fun onGlobalLayout() {
+        val rect = Rect()
+        // 获取当前页面窗口的显示范围
+        rootView.getWindowVisibleDisplayFrame(rect)
+        val screenHeight = windowManager.windowSize.heightPixels
+        val keyboardHeight = screenHeight - rect.bottom // 输入法的高度
+        val preShowing = mIsSoftKeyBoardShowing
+        if (abs(keyboardHeight) > screenHeight / 5) {
+            mIsSoftKeyBoardShowing = true // 超过屏幕五分之一则表示弹出了输入法
+            rootView.setPadding(0, 0, 0, initialPadding + contentView.measuredHeight)
+            if (!isShowing) {
+                showAtLocation(rootView, Gravity.BOTTOM, 0, 0)
+            }
+        } else {
+            mIsSoftKeyBoardShowing = false
+            rootView.setPadding(0, 0, 0, 0)
+            if (preShowing) {
+                dismiss()
+            }
+        }
+    }
+
+    @SuppressLint("SetTextI18n")
+    private fun initRecyclerView() {
+        (binding.recyclerView.layoutManager as GridLayoutManager).spanCount = AppConfig.showBoardLine
+        binding.recyclerView.setBackgroundColor(context.themeCardColorOrDefault())
+        binding.recyclerView.adapter = adapter
+        adapter.addHeaderView {
+            ItemFilletTextBinding.inflate(context.layoutInflater, it, false).apply {
+                textView.text = helpChar
+                root.setOnClickListener {
+                    helpAlert()
+                }
+            }
+        }
+        // 安卓6以上支持撤销重做
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            adapter.addHeaderView {
+                ItemFilletTextBinding.inflate(context.layoutInflater, it, false).apply {
+                    textView.text = "↩\uFE0F"
+                    root.setOnClickListener {
+                        callBack.onUndoClicked()
+                    }
+                }
+            }
+            adapter.addHeaderView {
+                ItemFilletTextBinding.inflate(context.layoutInflater, it, false).apply {
+                    textView.text = "↪\uFE0F"
+                    root.setOnClickListener {
+                        callBack.onRedoClicked()
+                    }
+                }
+            }
+        }
+    }
+
+    @Suppress("MemberVisibilityCanBePrivate")
+    fun upAdapterData() {
+        scope.launch {
+            appDb.keyboardAssistsDao.flowByType(0).catch {
+                AppLog.put("键盘帮助浮窗获取数据失败\n${it.localizedMessage}", it)
+            }.flowOn(IO).collect {
+                adapter.setItems(it)
+            }
+        }
+    }
+
+    private fun helpAlert() {
+        val items = arrayListOf(
+            SelectItem(context.getString(R.string.assists_key_config), "keyConfig")
+        )
+        items.addAll(callBack.helpActions())
+        context.selector(context.getString(R.string.help), items) { _, selectItem, _ ->
+            when (selectItem.value) {
+                "keyConfig" -> config()
+                else -> callBack.onHelpActionSelect(selectItem.value)
+            }
+        }
+    }
+
+    private fun config() {
+        contentView.activity?.showDialogFragment(KeyboardAssistsConfig(this))
+    }
+
+    override fun requestLayout() {
+        (binding.recyclerView.layoutManager as GridLayoutManager).spanCount = AppConfig.showBoardLine
+        binding.recyclerView.layoutManager?.requestLayout()
+    }
+
+    inner class Adapter(context: Context) :
+        RecyclerAdapter<KeyboardAssist, ItemFilletTextBinding>(context) {
+
+        private val itemClickListener = View.OnClickListener { view ->
+            val holder = view.tag as? ItemViewHolder
+            holder?.let {
+                val position = holder.layoutPosition
+                if (position != RecyclerView.NO_POSITION) {
+                    getItemByLayoutPosition(position)?.let { item ->
+                        callBack.sendText(item.value)
+                    }
+                }
+            }
+        }
+
+        override fun getViewBinding(parent: ViewGroup): ItemFilletTextBinding {
+            return ItemFilletTextBinding.inflate(inflater, parent, false)
+        }
+
+        override fun convert(
+            holder: ItemViewHolder,
+            binding: ItemFilletTextBinding,
+            item: KeyboardAssist,
+            payloads: MutableList<Any>
+        ) {
+            binding.run {
+                textView.text = item.key
+                textView.typeface = context.uiTypeface()
+            }
+        }
+
+        override fun registerListener(holder: ItemViewHolder, binding: ItemFilletTextBinding) {
+            holder.itemView.tag = holder
+            holder.itemView.setOnClickListener(itemClickListener)
+        }
+    }
+
+    interface CallBack {
+
+        fun helpActions(): List<SelectItem<String>> = arrayListOf()
+
+        fun onHelpActionSelect(action: String)
+
+        fun sendText(text: String)
+
+        fun onUndoClicked()
+        fun onRedoClicked()
+    }
+
+}

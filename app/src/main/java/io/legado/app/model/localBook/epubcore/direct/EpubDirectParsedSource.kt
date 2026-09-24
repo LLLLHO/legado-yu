@@ -1,1 +1,34 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBvcmcuanNvdXAuSnNvdXAKaW1wb3J0IG9yZy5qc291cC5ub2Rlcy5Eb2N1bWVudAppbXBvcnQgb3JnLmpzb3VwLnBhcnNlci5QYXJzZXIKCi8qKgogKiBPd25zIHRoZSBvbmUgSnNvdXAgcGFyc2Ugc2hhcmVkIGJ5IERpcmVjdCBjbGFzc2lmaWNhdGlvbiBhbmQgZG9jdW1lbnQgcHJlcGFyYXRpb24uCiAqIFRoZSBidWlsZGVyIGlzIGFsbG93ZWQgdG8gbXV0YXRlIHRoZSBkb2N1bWVudCBvbmx5IGFmdGVyIGNsYXNzaWZpY2F0aW9uIGhhcyBmaW5pc2hlZC4KICovCmludGVybmFsIGNsYXNzIEVwdWJEaXJlY3RQYXJzZWRTb3VyY2UoCiAgICB2YWwgc291cmNlSHRtbDogU3RyaW5nLAogICAgcHJpdmF0ZSB2YWwgcGFyc2VyOiAoU3RyaW5nKSAtPiBEb2N1bWVudD8gPSB7IGh0bWwgLT4KICAgICAgICBpZiAoaHRtbC5pc0JsYW5rKCkpIG51bGwgZWxzZSB7CiAgICAgICAgICAgIHJ1bkNhdGNoaW5nIHsgSnNvdXAucGFyc2UoaHRtbCwgIiIsIFBhcnNlci54bWxQYXJzZXIoKSkgfS5nZXRPck51bGwoKQogICAgICAgIH0KICAgIH0KKSB7CgogICAgQFZvbGF0aWxlCiAgICBwcml2YXRlIHZhciBhdHRlbXB0ZWQgPSBmYWxzZQogICAgcHJpdmF0ZSB2YXIgcGFyc2VkRG9jdW1lbnQ6IERvY3VtZW50PyA9IG51bGwKCiAgICBmdW4gZG9jdW1lbnQoKTogRG9jdW1lbnQ/IHsKICAgICAgICBpZiAoYXR0ZW1wdGVkKSByZXR1cm4gcGFyc2VkRG9jdW1lbnQKICAgICAgICBzeW5jaHJvbml6ZWQodGhpcykgewogICAgICAgICAgICBpZiAoIWF0dGVtcHRlZCkgewogICAgICAgICAgICAgICAgcGFyc2VkRG9jdW1lbnQgPSBwYXJzZXIoc291cmNlSHRtbCkKICAgICAgICAgICAgICAgIGF0dGVtcHRlZCA9IHRydWUKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gcGFyc2VkRG9jdW1lbnQKICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.model.localBook.epubcore.direct
+
+import org.jsoup.Jsoup
+import org.jsoup.nodes.Document
+import org.jsoup.parser.Parser
+
+/**
+ * Owns the one Jsoup parse shared by Direct classification and document preparation.
+ * The builder is allowed to mutate the document only after classification has finished.
+ */
+internal class EpubDirectParsedSource(
+    val sourceHtml: String,
+    private val parser: (String) -> Document? = { html ->
+        if (html.isBlank()) null else {
+            runCatching { Jsoup.parse(html, "", Parser.xmlParser()) }.getOrNull()
+        }
+    }
+) {
+
+    @Volatile
+    private var attempted = false
+    private var parsedDocument: Document? = null
+
+    fun document(): Document? {
+        if (attempted) return parsedDocument
+        synchronized(this) {
+            if (!attempted) {
+                parsedDocument = parser(sourceHtml)
+                attempted = true
+            }
+            return parsedDocument
+        }
+    }
+}

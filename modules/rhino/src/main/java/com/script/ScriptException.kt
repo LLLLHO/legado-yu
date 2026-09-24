@@ -1,1 +1,54 @@
-LyoKICogRGVjb21waWxlZCB3aXRoIENGUiAwLjE1Mi4KICovCnBhY2thZ2UgY29tLnNjcmlwdAoKY2xhc3MgU2NyaXB0RXhjZXB0aW9uIDogRXhjZXB0aW9uIHsKICAgIHZhciBjb2x1bW5OdW1iZXI6IEludAogICAgICAgIHByaXZhdGUgc2V0CiAgICB2YXIgZmlsZU5hbWU6IFN0cmluZz8KICAgICAgICBwcml2YXRlIHNldAogICAgdmFyIGxpbmVOdW1iZXI6IEludAogICAgICAgIHByaXZhdGUgc2V0CgogICAgY29uc3RydWN0b3IoczogU3RyaW5nPykgOiBzdXBlcihzKSB7CiAgICAgICAgZmlsZU5hbWUgPSBudWxsCiAgICAgICAgbGluZU51bWJlciA9IC0xCiAgICAgICAgY29sdW1uTnVtYmVyID0gLTEKICAgIH0KCiAgICBjb25zdHJ1Y3RvcihlOiBFeGNlcHRpb24/KSA6IHN1cGVyKGUpIHsKICAgICAgICBmaWxlTmFtZSA9IG51bGwKICAgICAgICBsaW5lTnVtYmVyID0gLTEKICAgICAgICBjb2x1bW5OdW1iZXIgPSAtMQogICAgfQoKICAgIGNvbnN0cnVjdG9yKG1lc3NhZ2U6IFN0cmluZz8sIGZpbGVOYW1lMjogU3RyaW5nPywgbGluZU51bWJlcjI6IEludCkgOiBzdXBlcihtZXNzYWdlKSB7CiAgICAgICAgZmlsZU5hbWUgPSBmaWxlTmFtZTIKICAgICAgICBsaW5lTnVtYmVyID0gbGluZU51bWJlcjIKICAgICAgICBjb2x1bW5OdW1iZXIgPSAtMQogICAgfQoKICAgIGNvbnN0cnVjdG9yKG1lc3NhZ2U6IFN0cmluZz8sIGZpbGVOYW1lMjogU3RyaW5nPywgbGluZU51bWJlcjI6IEludCwgY29sdW1uTnVtYmVyMjogSW50KSA6IHN1cGVyKAogICAgICAgIG1lc3NhZ2UKICAgICkgewogICAgICAgIGZpbGVOYW1lID0gZmlsZU5hbWUyCiAgICAgICAgbGluZU51bWJlciA9IGxpbmVOdW1iZXIyCiAgICAgICAgY29sdW1uTnVtYmVyID0gY29sdW1uTnVtYmVyMgogICAgfQoKICAgIG92ZXJyaWRlIHZhbCBtZXNzYWdlOiBTdHJpbmcKICAgICAgICBnZXQoKSB7CiAgICAgICAgICAgIHZhbCByZXQgPSBzdXBlci5tZXNzYWdlCiAgICAgICAgICAgIGlmIChmaWxlTmFtZSA9PSBudWxsKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gcmV0ISEKICAgICAgICAgICAgfQogICAgICAgICAgICB2YXIgcmV0MiA9ICIkcmV0IGluICRmaWxlTmFtZSIKICAgICAgICAgICAgaWYgKGxpbmVOdW1iZXIgIT0gLTEpIHsKICAgICAgICAgICAgICAgIHJldDIgPSAiJHJldDIgYXQgbGluZSBudW1iZXIgJGxpbmVOdW1iZXIiCiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIGlmIChjb2x1bW5OdW1iZXIgIT0gLTEpIHsKICAgICAgICAgICAgICAgICIkcmV0MiBhdCBjb2x1bW4gbnVtYmVyICRjb2x1bW5OdW1iZXIiCiAgICAgICAgICAgIH0gZWxzZSByZXQyCiAgICAgICAgfQp9
+/*
+ * Decompiled with CFR 0.152.
+ */
+package com.script
+
+class ScriptException : Exception {
+    var columnNumber: Int
+        private set
+    var fileName: String?
+        private set
+    var lineNumber: Int
+        private set
+
+    constructor(s: String?) : super(s) {
+        fileName = null
+        lineNumber = -1
+        columnNumber = -1
+    }
+
+    constructor(e: Exception?) : super(e) {
+        fileName = null
+        lineNumber = -1
+        columnNumber = -1
+    }
+
+    constructor(message: String?, fileName2: String?, lineNumber2: Int) : super(message) {
+        fileName = fileName2
+        lineNumber = lineNumber2
+        columnNumber = -1
+    }
+
+    constructor(message: String?, fileName2: String?, lineNumber2: Int, columnNumber2: Int) : super(
+        message
+    ) {
+        fileName = fileName2
+        lineNumber = lineNumber2
+        columnNumber = columnNumber2
+    }
+
+    override val message: String
+        get() {
+            val ret = super.message
+            if (fileName == null) {
+                return ret!!
+            }
+            var ret2 = "$ret in $fileName"
+            if (lineNumber != -1) {
+                ret2 = "$ret2 at line number $lineNumber"
+            }
+            return if (columnNumber != -1) {
+                "$ret2 at column number $columnNumber"
+            } else ret2
+        }
+}

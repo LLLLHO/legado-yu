@@ -1,1 +1,73 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBjbGFzcyBFcHViRGlyZWN0UHJlbG9hZENhY2hlPFQgOiBBbnk+KAogICAgY2FwYWNpdHk6IEludCwKICAgIHByaXZhdGUgdmFsIG9uRXZpY3RlZDogKFQpIC0+IFVuaXQKKSB7CgogICAgcHJpdmF0ZSB2YXIgY2FwYWNpdHkgPSBjYXBhY2l0eQoKICAgIGluaXQgewogICAgICAgIHJlcXVpcmUoY2FwYWNpdHkgPiAwKSB7ICJFUFVCIHByZWxvYWQgY2FjaGUgY2FwYWNpdHkgbXVzdCBiZSBwb3NpdGl2ZSIgfQogICAgfQoKICAgIHByaXZhdGUgdmFsIGVudHJpZXMgPSBMaW5rZWRIYXNoTWFwPFN0cmluZywgVD4oY2FwYWNpdHksIDAuNzVmLCB0cnVlKQoKICAgIHZhbCBzaXplOiBJbnQgZ2V0KCkgPSBlbnRyaWVzLnNpemUKCiAgICBmdW4gcmVzaXplKGNhcGFjaXR5OiBJbnQpIHsKICAgICAgICByZXF1aXJlKGNhcGFjaXR5ID4gMCkgeyAiRVBVQiBwcmVsb2FkIGNhY2hlIGNhcGFjaXR5IG11c3QgYmUgcG9zaXRpdmUiIH0KICAgICAgICB0aGlzLmNhcGFjaXR5ID0gY2FwYWNpdHkKICAgICAgICB0cmltVG9DYXBhY2l0eSgpCiAgICB9CgogICAgZnVuIGNvbnRhaW5zKGtleTogU3RyaW5nKTogQm9vbGVhbiA9IGVudHJpZXNba2V5XSAhPSBudWxsCgogICAgZnVuIHRha2Uoa2V5OiBTdHJpbmcpOiBUPyA9IGVudHJpZXMucmVtb3ZlKGtleSkKCiAgICBmdW4gcHV0KGtleTogU3RyaW5nLCB2YWx1ZTogVCkgewogICAgICAgIGVudHJpZXMuZW50cmllcy5maXJzdE9yTnVsbCB7IGl0LmtleSAhPSBrZXkgJiYgaXQudmFsdWUgPT09IHZhbHVlIH0/LmxldCB7CiAgICAgICAgICAgIGVudHJpZXMucmVtb3ZlKGl0LmtleSkKICAgICAgICB9CiAgICAgICAgdmFsIHJlcGxhY2VkID0gZW50cmllcy5yZW1vdmUoa2V5KQogICAgICAgIGlmIChyZXBsYWNlZCAhPSBudWxsICYmIHJlcGxhY2VkICE9PSB2YWx1ZSkgb25FdmljdGVkKHJlcGxhY2VkKQogICAgICAgIGVudHJpZXNba2V5XSA9IHZhbHVlCiAgICAgICAgdHJpbVRvQ2FwYWNpdHkoKQogICAgfQoKICAgIHByaXZhdGUgZnVuIHRyaW1Ub0NhcGFjaXR5KCkgewogICAgICAgIHdoaWxlIChlbnRyaWVzLnNpemUgPiBjYXBhY2l0eSkgewogICAgICAgICAgICB2YWwgZWxkZXN0ID0gZW50cmllcy5lbnRyaWVzLmZpcnN0T3JOdWxsKCkgPzogYnJlYWsKICAgICAgICAgICAgZW50cmllcy5yZW1vdmUoZWxkZXN0LmtleSkKICAgICAgICAgICAgb25FdmljdGVkKGVsZGVzdC52YWx1ZSkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHJlbW92ZVZhbHVlKHZhbHVlOiBUKTogQm9vbGVhbiB7CiAgICAgICAgdmFsIGVudHJ5ID0gZW50cmllcy5lbnRyaWVzLmZpcnN0T3JOdWxsIHsgaXQudmFsdWUgPT09IHZhbHVlIH0gPzogcmV0dXJuIGZhbHNlCiAgICAgICAgZW50cmllcy5yZW1vdmUoZW50cnkua2V5KQogICAgICAgIHJldHVybiB0cnVlCiAgICB9CgogICAgZnVuIGZvckVhY2hWYWx1ZShhY3Rpb246IChUKSAtPiBVbml0KSB7CiAgICAgICAgZW50cmllcy52YWx1ZXMudG9MaXN0KCkuZm9yRWFjaChhY3Rpb24pCiAgICB9CgogICAgZnVuIGV2aWN0V2hlcmUocHJlZGljYXRlOiAoVCkgLT4gQm9vbGVhbikgewogICAgICAgIHZhbCBldmljdGVkID0gZW50cmllcy5lbnRyaWVzLmZpbHRlciB7IHByZWRpY2F0ZShpdC52YWx1ZSkgfS5tYXAgeyBpdC5rZXkgdG8gaXQudmFsdWUgfQogICAgICAgIGV2aWN0ZWQuZm9yRWFjaCB7IChrZXksIF8pIC0+IGVudHJpZXMucmVtb3ZlKGtleSkgfQogICAgICAgIGV2aWN0ZWQuZm9yRWFjaCB7IChfLCB2YWx1ZSkgLT4gb25FdmljdGVkKHZhbHVlKSB9CiAgICB9CgogICAgZnVuIHJldGFpbktleXMoa2V5czogU2V0PFN0cmluZz4pIHsKICAgICAgICB2YWwgZXZpY3RlZCA9IGVudHJpZXMuZW50cmllcy5maWx0ZXIgeyBpdC5rZXkgIWluIGtleXMgfS5tYXAgeyBpdC5rZXkgdG8gaXQudmFsdWUgfQogICAgICAgIGV2aWN0ZWQuZm9yRWFjaCB7IChrZXksIF8pIC0+IGVudHJpZXMucmVtb3ZlKGtleSkgfQogICAgICAgIGV2aWN0ZWQuZm9yRWFjaCB7IChfLCB2YWx1ZSkgLT4gb25FdmljdGVkKHZhbHVlKSB9CiAgICB9CgogICAgZnVuIGNsZWFyKCkgewogICAgICAgIHZhbCB2YWx1ZXMgPSBlbnRyaWVzLnZhbHVlcy50b0xpc3QoKQogICAgICAgIGVudHJpZXMuY2xlYXIoKQogICAgICAgIHZhbHVlcy5mb3JFYWNoKG9uRXZpY3RlZCkKICAgIH0KfQo=
+package io.legado.app.ui.book.read.epub
+
+internal class EpubDirectPreloadCache<T : Any>(
+    capacity: Int,
+    private val onEvicted: (T) -> Unit
+) {
+
+    private var capacity = capacity
+
+    init {
+        require(capacity > 0) { "EPUB preload cache capacity must be positive" }
+    }
+
+    private val entries = LinkedHashMap<String, T>(capacity, 0.75f, true)
+
+    val size: Int get() = entries.size
+
+    fun resize(capacity: Int) {
+        require(capacity > 0) { "EPUB preload cache capacity must be positive" }
+        this.capacity = capacity
+        trimToCapacity()
+    }
+
+    fun contains(key: String): Boolean = entries[key] != null
+
+    fun take(key: String): T? = entries.remove(key)
+
+    fun put(key: String, value: T) {
+        entries.entries.firstOrNull { it.key != key && it.value === value }?.let {
+            entries.remove(it.key)
+        }
+        val replaced = entries.remove(key)
+        if (replaced != null && replaced !== value) onEvicted(replaced)
+        entries[key] = value
+        trimToCapacity()
+    }
+
+    private fun trimToCapacity() {
+        while (entries.size > capacity) {
+            val eldest = entries.entries.firstOrNull() ?: break
+            entries.remove(eldest.key)
+            onEvicted(eldest.value)
+        }
+    }
+
+    fun removeValue(value: T): Boolean {
+        val entry = entries.entries.firstOrNull { it.value === value } ?: return false
+        entries.remove(entry.key)
+        return true
+    }
+
+    fun forEachValue(action: (T) -> Unit) {
+        entries.values.toList().forEach(action)
+    }
+
+    fun evictWhere(predicate: (T) -> Boolean) {
+        val evicted = entries.entries.filter { predicate(it.value) }.map { it.key to it.value }
+        evicted.forEach { (key, _) -> entries.remove(key) }
+        evicted.forEach { (_, value) -> onEvicted(value) }
+    }
+
+    fun retainKeys(keys: Set<String>) {
+        val evicted = entries.entries.filter { it.key !in keys }.map { it.key to it.value }
+        evicted.forEach { (key, _) -> entries.remove(key) }
+        evicted.forEach { (_, value) -> onEvicted(value) }
+    }
+
+    fun clear() {
+        val values = entries.values.toList()
+        entries.clear()
+        values.forEach(onEvicted)
+    }
+}

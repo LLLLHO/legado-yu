@@ -1,1 +1,124 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLm1haW4uZXhwbG9yZQoKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5TZWFyY2hCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkdTT04KaW1wb3J0IGphdmEuaW8uQnl0ZUFycmF5T3V0cHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLk91dHB1dFN0cmVhbVdyaXRlcgppbXBvcnQgamF2YS5uaW8uY2hhcnNldC5TdGFuZGFyZENoYXJzZXRzCgovKioKICogS2VlcHMgZGlzY292ZXJ5IEpTT04gcm93cyBjb21mb3J0YWJseSBiZWxvdyBBbmRyb2lkIEN1cnNvcldpbmRvdydzIHBlci1yb3cgbGltaXQuCiAqIERpc2NvdmVyeSBkYXRhIGlzIG9ubHkgYSByZWxvYWQgb3B0aW1pemF0aW9uLCBzbyBhbiBvdmVyc2l6ZWQgc25hcHNob3Qgc2hvdWxkIGJlCiAqIGRpc2NhcmRlZCBpbnN0ZWFkIG9mIHJpc2tpbmcgYSBwcm9jZXNzIGNyYXNoIHdoaWxlIFJvb20gbWF0ZXJpYWxpemVzIHRoZSByb3cuCiAqLwppbnRlcm5hbCBvYmplY3QgRGlzY292ZXJ5Q2FjaGVQb2xpY3kgewoKICAgIGNvbnN0IHZhbCBNQVhfU1FMSVRFX1ZBTFVFX0JZVEVTOiBMb25nID0gNTEyTCAqIDEwMjRMCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfTkFNRV9MRU5HVEggPSA1MTIKICAgIHByaXZhdGUgY29uc3QgdmFsIE1BWF9BVVRIT1JfTEVOR1RIID0gNTEyCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfT1JJR0lOX05BTUVfTEVOR1RIID0gNTEyCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfS0lORF9MRU5HVEggPSAyXzA0OAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0lOVFJPX0xFTkdUSCA9IDRfMDk2CiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfQ0hBUFRFUl9USVRMRV9MRU5HVEggPSAxXzAyNAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX0NPVU5UX1RFWFRfTEVOR1RIID0gMjU2CiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfUkVRVUlSRURfRklFTERfQllURVMgPSAxNkwgKiAxMDI0TAogICAgcHJpdmF0ZSBjb25zdCB2YWwgTUFYX09QVElPTkFMX1VSTF9CWVRFUyA9IDMyTCAqIDEwMjRMCiAgICBwcml2YXRlIGNvbnN0IHZhbCBNQVhfVkFSSUFCTEVfQllURVMgPSAxNkwgKiAxMDI0TAoKICAgIGZ1biBjYW5SZWFkKHN0b3JlZEJ5dGVDb3VudDogTG9uZz8pOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gc3RvcmVkQnl0ZUNvdW50ICE9IG51bGwgJiYgc3RvcmVkQnl0ZUNvdW50IGluIDAuLk1BWF9TUUxJVEVfVkFMVUVfQllURVMKICAgIH0KCiAgICBmdW4gY2FuU3RvcmUodmFsdWU6IFN0cmluZyk6IEJvb2xlYW4gewogICAgICAgIHJldHVybiB1dGY4Qnl0ZUNvdW50KHZhbHVlLCBNQVhfU1FMSVRFX1ZBTFVFX0JZVEVTKSA8PSBNQVhfU1FMSVRFX1ZBTFVFX0JZVEVTCiAgICB9CgogICAgLyoqIFNlcmlhbGl6ZXMgd2l0aG91dCBldmVyIHJldGFpbmluZyBtb3JlIHRoYW4gdGhlIFNRTGl0ZSBjYWNoZSBidWRnZXQuICovCiAgICBmdW4gdG9Cb3VuZGVkSnNvbih2YWx1ZTogQW55KTogU3RyaW5nPyB7CiAgICAgICAgdmFsIG91dHB1dCA9IEJvdW5kZWRCeXRlQXJyYXlPdXRwdXRTdHJlYW0oTUFYX1NRTElURV9WQUxVRV9CWVRFUy50b0ludCgpKQogICAgICAgIHJldHVybiB0cnkgewogICAgICAgICAgICBPdXRwdXRTdHJlYW1Xcml0ZXIob3V0cHV0LCBTdGFuZGFyZENoYXJzZXRzLlVURl84KS51c2UgeyB3cml0ZXIgLT4KICAgICAgICAgICAgICAgIEdTT04udG9Kc29uKHZhbHVlLCB3cml0ZXIpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgb3V0cHV0LnRvU3RyaW5nKFN0YW5kYXJkQ2hhcnNldHMuVVRGXzgubmFtZSgpKQogICAgICAgIH0gY2F0Y2ggKF86IENhY2hlU2l6ZUxpbWl0RXhjZWVkZWRFeGNlcHRpb24pIHsKICAgICAgICAgICAgbnVsbAogICAgICAgIH0KICAgIH0KCiAgICBmdW4gY29tcGFjdChib29rOiBTZWFyY2hCb29rKTogU2VhcmNoQm9vaz8gewogICAgICAgIGlmICghYm9vay5ib29rVXJsLmZpdHMoTUFYX1JFUVVJUkVEX0ZJRUxEX0JZVEVTKSB8fAogICAgICAgICAgICAhYm9vay5vcmlnaW4uZml0cyhNQVhfUkVRVUlSRURfRklFTERfQllURVMpIHx8CiAgICAgICAgICAgICFib29rLnRvY1VybC5maXRzKE1BWF9PUFRJT05BTF9VUkxfQllURVMpIHx8CiAgICAgICAgICAgICFib29rLnZhcmlhYmxlLmZpdHMoTUFYX1ZBUklBQkxFX0JZVEVTKQogICAgICAgICkgewogICAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgICByZXR1cm4gYm9vay5jb3B5KAogICAgICAgICAgICBvcmlnaW5OYW1lID0gYm9vay5vcmlnaW5OYW1lLmxpbWl0TGVuZ3RoKE1BWF9PUklHSU5fTkFNRV9MRU5HVEgpLAogICAgICAgICAgICBuYW1lID0gYm9vay5uYW1lLmxpbWl0TGVuZ3RoKE1BWF9OQU1FX0xFTkdUSCksCiAgICAgICAgICAgIGF1dGhvciA9IGJvb2suYXV0aG9yLmxpbWl0TGVuZ3RoKE1BWF9BVVRIT1JfTEVOR1RIKSwKICAgICAgICAgICAga2luZCA9IGJvb2sua2luZD8ubGltaXRMZW5ndGgoTUFYX0tJTkRfTEVOR1RIKSwKICAgICAgICAgICAgY292ZXJVcmwgPSBib29rLmNvdmVyVXJsPy50YWtlSWYgeyBpdC5maXRzKE1BWF9PUFRJT05BTF9VUkxfQllURVMpIH0sCiAgICAgICAgICAgIGludHJvID0gYm9vay5pbnRybz8ubGltaXRMZW5ndGgoTUFYX0lOVFJPX0xFTkdUSCksCiAgICAgICAgICAgIHdvcmRDb3VudCA9IGJvb2sud29yZENvdW50Py5saW1pdExlbmd0aChNQVhfQ09VTlRfVEVYVF9MRU5HVEgpLAogICAgICAgICAgICBsYXRlc3RDaGFwdGVyVGl0bGUgPSBib29rLmxhdGVzdENoYXB0ZXJUaXRsZT8ubGltaXRMZW5ndGgoTUFYX0NIQVBURVJfVElUTEVfTEVOR1RIKSwKICAgICAgICAgICAgdG9jVXJsID0gYm9vay50b2NVcmwsCiAgICAgICAgICAgIGNoYXB0ZXJXb3JkQ291bnRUZXh0ID0gYm9vay5jaGFwdGVyV29yZENvdW50VGV4dD8ubGltaXRMZW5ndGgoTUFYX0NPVU5UX1RFWFRfTEVOR1RIKQogICAgICAgICkKICAgIH0KCiAgICBpbnRlcm5hbCBmdW4gdXRmOEJ5dGVDb3VudCh2YWx1ZTogU3RyaW5nLCBzdG9wQWZ0ZXI6IExvbmcgPSBMb25nLk1BWF9WQUxVRSk6IExvbmcgewogICAgICAgIHZhciBieXRlQ291bnQgPSAwTAogICAgICAgIHZhciBpbmRleCA9IDAKICAgICAgICB3aGlsZSAoaW5kZXggPCB2YWx1ZS5sZW5ndGgpIHsKICAgICAgICAgICAgdmFsIGNoYXIgPSB2YWx1ZVtpbmRleF0KICAgICAgICAgICAgYnl0ZUNvdW50ICs9IHdoZW4gewogICAgICAgICAgICAgICAgY2hhci5jb2RlIDwgMHg4MCAtPiAxCiAgICAgICAgICAgICAgICBjaGFyLmNvZGUgPCAweDgwMCAtPiAyCiAgICAgICAgICAgICAgICBjaGFyLmlzSGlnaFN1cnJvZ2F0ZSgpICYmCiAgICAgICAgICAgICAgICAgICAgaW5kZXggKyAxIDwgdmFsdWUubGVuZ3RoICYmCiAgICAgICAgICAgICAgICAgICAgdmFsdWVbaW5kZXggKyAxXS5pc0xvd1N1cnJvZ2F0ZSgpIC0+IHsKICAgICAgICAgICAgICAgICAgICBpbmRleCsrCiAgICAgICAgICAgICAgICAgICAgNAogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGVsc2UgLT4gMwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChieXRlQ291bnQgPiBzdG9wQWZ0ZXIpIHJldHVybiBieXRlQ291bnQKICAgICAgICAgICAgaW5kZXgrKwogICAgICAgIH0KICAgICAgICByZXR1cm4gYnl0ZUNvdW50CiAgICB9CgogICAgcHJpdmF0ZSBmdW4gU3RyaW5nLmxpbWl0TGVuZ3RoKG1heExlbmd0aDogSW50KTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gaWYgKGxlbmd0aCA8PSBtYXhMZW5ndGgpIHRoaXMgZWxzZSB0YWtlKG1heExlbmd0aCkKICAgIH0KCiAgICBwcml2YXRlIGZ1biBTdHJpbmc/LmZpdHMobWF4Qnl0ZXM6IExvbmcpOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gdGhpcyA9PSBudWxsIHx8IHV0ZjhCeXRlQ291bnQodGhpcywgbWF4Qnl0ZXMpIDw9IG1heEJ5dGVzCiAgICB9CgogICAgcHJpdmF0ZSBjbGFzcyBCb3VuZGVkQnl0ZUFycmF5T3V0cHV0U3RyZWFtKAogICAgICAgIHByaXZhdGUgdmFsIG1heEJ5dGVzOiBJbnQKICAgICkgOiBCeXRlQXJyYXlPdXRwdXRTdHJlYW0obWluT2YobWF4Qnl0ZXMsIDggKiAxMDI0KSkgewoKICAgICAgICBvdmVycmlkZSBmdW4gd3JpdGUodmFsdWU6IEludCkgewogICAgICAgICAgICBlbnN1cmVDYXBhY2l0eUZvcigxKQogICAgICAgICAgICBzdXBlci53cml0ZSh2YWx1ZSkKICAgICAgICB9CgogICAgICAgIG92ZXJyaWRlIGZ1biB3cml0ZShieXRlczogQnl0ZUFycmF5LCBvZmZzZXQ6IEludCwgbGVuZ3RoOiBJbnQpIHsKICAgICAgICAgICAgZW5zdXJlQ2FwYWNpdHlGb3IobGVuZ3RoKQogICAgICAgICAgICBzdXBlci53cml0ZShieXRlcywgb2Zmc2V0LCBsZW5ndGgpCiAgICAgICAgfQoKICAgICAgICBwcml2YXRlIGZ1biBlbnN1cmVDYXBhY2l0eUZvcihhZGRpdGlvbmFsQnl0ZXM6IEludCkgewogICAgICAgICAgICBpZiAoYWRkaXRpb25hbEJ5dGVzIDwgMCB8fCBjb3VudCA+IG1heEJ5dGVzIC0gYWRkaXRpb25hbEJ5dGVzKSB7CiAgICAgICAgICAgICAgICB0aHJvdyBDYWNoZVNpemVMaW1pdEV4Y2VlZGVkRXhjZXB0aW9uKCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwcml2YXRlIGNsYXNzIENhY2hlU2l6ZUxpbWl0RXhjZWVkZWRFeGNlcHRpb24gOiBSdW50aW1lRXhjZXB0aW9uKCkKfQo=
+package io.legado.app.ui.main.explore
+
+import io.legado.app.data.entities.SearchBook
+import io.legado.app.utils.GSON
+import java.io.ByteArrayOutputStream
+import java.io.OutputStreamWriter
+import java.nio.charset.StandardCharsets
+
+/**
+ * Keeps discovery JSON rows comfortably below Android CursorWindow's per-row limit.
+ * Discovery data is only a reload optimization, so an oversized snapshot should be
+ * discarded instead of risking a process crash while Room materializes the row.
+ */
+internal object DiscoveryCachePolicy {
+
+    const val MAX_SQLITE_VALUE_BYTES: Long = 512L * 1024L
+    private const val MAX_NAME_LENGTH = 512
+    private const val MAX_AUTHOR_LENGTH = 512
+    private const val MAX_ORIGIN_NAME_LENGTH = 512
+    private const val MAX_KIND_LENGTH = 2_048
+    private const val MAX_INTRO_LENGTH = 4_096
+    private const val MAX_CHAPTER_TITLE_LENGTH = 1_024
+    private const val MAX_COUNT_TEXT_LENGTH = 256
+    private const val MAX_REQUIRED_FIELD_BYTES = 16L * 1024L
+    private const val MAX_OPTIONAL_URL_BYTES = 32L * 1024L
+    private const val MAX_VARIABLE_BYTES = 16L * 1024L
+
+    fun canRead(storedByteCount: Long?): Boolean {
+        return storedByteCount != null && storedByteCount in 0..MAX_SQLITE_VALUE_BYTES
+    }
+
+    fun canStore(value: String): Boolean {
+        return utf8ByteCount(value, MAX_SQLITE_VALUE_BYTES) <= MAX_SQLITE_VALUE_BYTES
+    }
+
+    /** Serializes without ever retaining more than the SQLite cache budget. */
+    fun toBoundedJson(value: Any): String? {
+        val output = BoundedByteArrayOutputStream(MAX_SQLITE_VALUE_BYTES.toInt())
+        return try {
+            OutputStreamWriter(output, StandardCharsets.UTF_8).use { writer ->
+                GSON.toJson(value, writer)
+            }
+            output.toString(StandardCharsets.UTF_8.name())
+        } catch (_: CacheSizeLimitExceededException) {
+            null
+        }
+    }
+
+    fun compact(book: SearchBook): SearchBook? {
+        if (!book.bookUrl.fits(MAX_REQUIRED_FIELD_BYTES) ||
+            !book.origin.fits(MAX_REQUIRED_FIELD_BYTES) ||
+            !book.tocUrl.fits(MAX_OPTIONAL_URL_BYTES) ||
+            !book.variable.fits(MAX_VARIABLE_BYTES)
+        ) {
+            return null
+        }
+        return book.copy(
+            originName = book.originName.limitLength(MAX_ORIGIN_NAME_LENGTH),
+            name = book.name.limitLength(MAX_NAME_LENGTH),
+            author = book.author.limitLength(MAX_AUTHOR_LENGTH),
+            kind = book.kind?.limitLength(MAX_KIND_LENGTH),
+            coverUrl = book.coverUrl?.takeIf { it.fits(MAX_OPTIONAL_URL_BYTES) },
+            intro = book.intro?.limitLength(MAX_INTRO_LENGTH),
+            wordCount = book.wordCount?.limitLength(MAX_COUNT_TEXT_LENGTH),
+            latestChapterTitle = book.latestChapterTitle?.limitLength(MAX_CHAPTER_TITLE_LENGTH),
+            tocUrl = book.tocUrl,
+            chapterWordCountText = book.chapterWordCountText?.limitLength(MAX_COUNT_TEXT_LENGTH)
+        )
+    }
+
+    internal fun utf8ByteCount(value: String, stopAfter: Long = Long.MAX_VALUE): Long {
+        var byteCount = 0L
+        var index = 0
+        while (index < value.length) {
+            val char = value[index]
+            byteCount += when {
+                char.code < 0x80 -> 1
+                char.code < 0x800 -> 2
+                char.isHighSurrogate() &&
+                    index + 1 < value.length &&
+                    value[index + 1].isLowSurrogate() -> {
+                    index++
+                    4
+                }
+
+                else -> 3
+            }
+            if (byteCount > stopAfter) return byteCount
+            index++
+        }
+        return byteCount
+    }
+
+    private fun String.limitLength(maxLength: Int): String {
+        return if (length <= maxLength) this else take(maxLength)
+    }
+
+    private fun String?.fits(maxBytes: Long): Boolean {
+        return this == null || utf8ByteCount(this, maxBytes) <= maxBytes
+    }
+
+    private class BoundedByteArrayOutputStream(
+        private val maxBytes: Int
+    ) : ByteArrayOutputStream(minOf(maxBytes, 8 * 1024)) {
+
+        override fun write(value: Int) {
+            ensureCapacityFor(1)
+            super.write(value)
+        }
+
+        override fun write(bytes: ByteArray, offset: Int, length: Int) {
+            ensureCapacityFor(length)
+            super.write(bytes, offset, length)
+        }
+
+        private fun ensureCapacityFor(additionalBytes: Int) {
+            if (additionalBytes < 0 || count > maxBytes - additionalBytes) {
+                throw CacheSizeLimitExceededException()
+            }
+        }
+    }
+
+    private class CacheSizeLimitExceededException : RuntimeException()
+}

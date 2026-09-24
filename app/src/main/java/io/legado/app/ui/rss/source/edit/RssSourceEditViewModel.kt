@@ -1,1 +1,121 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5zb3VyY2UuZWRpdAoKaW1wb3J0IGFuZHJvaWQuYXBwLkFwcGxpY2F0aW9uCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlVmlld01vZGVsCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuYXBwRGIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NTb3VyY2UKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZXhjZXB0aW9uLk5vU3RhY2tUcmFjZUV4Y2VwdGlvbgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLkFwcENhY2hlTWFuYWdlcgppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLkNvbmN1cnJlbnRSYXRlTGltaXRlci5Db21wYW5pb24uY29uY3VycmVudFJlY29yZE1hcAppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLlJ1bGVDb21wbGV0ZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5oZWxwLmh0dHAuQ29va2llU3RvcmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5zb3VyY2UucmVtb3ZlU29ydENhY2hlCmltcG9ydCBpby5sZWdhZG8uYXBwLm1vZGVsLlNoYXJlZEpzU2NvcGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuR1NPTgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5mcm9tSnNvbk9iamVjdAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5nZXRDbGlwVGV4dAppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5wcmludE9uRGVidWcKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc3RhY2tUcmFjZVN0cgppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy50b2FzdE9uVWkKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5EaXNwYXRjaGVycwoKCmNsYXNzIFJzc1NvdXJjZUVkaXRWaWV3TW9kZWwoYXBwbGljYXRpb246IEFwcGxpY2F0aW9uKSA6IEJhc2VWaWV3TW9kZWwoYXBwbGljYXRpb24pIHsKICAgIHZhciBhdXRvQ29tcGxldGUgPSBmYWxzZQogICAgdmFyIHJzc1NvdXJjZTogUnNzU291cmNlPyA9IG51bGwKCiAgICBmdW4gaW5pdERhdGEoaW50ZW50OiBJbnRlbnQsIG9uRmluYWxseTogKCkgLT4gVW5pdCkgewogICAgICAgIGV4ZWN1dGUgewogICAgICAgICAgICB2YWwga2V5ID0gaW50ZW50LmdldFN0cmluZ0V4dHJhKCJzb3VyY2VVcmwiKQogICAgICAgICAgICBpZiAoa2V5ICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIGFwcERiLnJzc1NvdXJjZURhby5nZXRCeUtleShrZXkpPy5sZXQgewogICAgICAgICAgICAgICAgICAgIHJzc1NvdXJjZSA9IGl0CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9Lm9uRmluYWxseSB7CiAgICAgICAgICAgIG9uRmluYWxseSgpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBzYXZlKHNvdXJjZTogUnNzU291cmNlLCBzdWNjZXNzOiAoKFJzc1NvdXJjZSkgLT4gVW5pdCkpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgaWYgKHNvdXJjZS5zb3VyY2VVcmwuaXNCbGFuaygpIHx8IHNvdXJjZS5zb3VyY2VOYW1lLmlzQmxhbmsoKSkgewogICAgICAgICAgICAgICAgdGhyb3cgTm9TdGFja1RyYWNlRXhjZXB0aW9uKGNvbnRleHQuZ2V0U3RyaW5nKFIuc3RyaW5nLm5vbl9udWxsX25hbWVfdXJsKSkKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgb2xkU291cmNlID0gcnNzU291cmNlID86IFJzc1NvdXJjZSgpCiAgICAgICAgICAgIGlmICghc291cmNlLmVxdWFsKG9sZFNvdXJjZSkpIHsKICAgICAgICAgICAgICAgIHNvdXJjZS5sYXN0VXBkYXRlVGltZSA9IFN5c3RlbS5jdXJyZW50VGltZU1pbGxpcygpCiAgICAgICAgICAgICAgICBpZiAob2xkU291cmNlLnNvcnRVcmwgIT0gc291cmNlLnNvcnRVcmwpIHsKICAgICAgICAgICAgICAgICAgICBvbGRTb3VyY2UucmVtb3ZlU29ydENhY2hlKCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIChvbGRTb3VyY2UuanNMaWIgIT0gc291cmNlLmpzTGliKSB7CiAgICAgICAgICAgICAgICAgICAgU2hhcmVkSnNTY29wZS5yZW1vdmUob2xkU291cmNlLmpzTGliKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIHJzc1NvdXJjZT8ubGV0IHsKICAgICAgICAgICAgICAgIGFwcERiLnJzc1NvdXJjZURhby5kZWxldGUoaXQpCiAgICAgICAgICAgICAgICAvL+abtOaWsOaUtuiXj+eahOa6kOWcsOWdgAogICAgICAgICAgICAgICAgaWYgKGl0LnNvdXJjZVVybCAhPSBzb3VyY2Uuc291cmNlVXJsKSB7CiAgICAgICAgICAgICAgICAgICAgYXBwRGIucnNzU3RhckRhby51cGRhdGVPcmlnaW4oc291cmNlLnNvdXJjZVVybCwgaXQuc291cmNlVXJsKQogICAgICAgICAgICAgICAgICAgIGFwcERiLnJzc0FydGljbGVEYW8udXBkYXRlT3JpZ2luKHNvdXJjZS5zb3VyY2VVcmwsIGl0LnNvdXJjZVVybCkKICAgICAgICAgICAgICAgICAgICBhcHBEYi5jYWNoZURhby5kZWxldGVTb3VyY2VWYXJpYWJsZXMoaXQuc291cmNlVXJsKQogICAgICAgICAgICAgICAgICAgIEFwcENhY2hlTWFuYWdlci5jbGVhclNvdXJjZVZhcmlhYmxlcygpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgYXBwRGIucnNzU291cmNlRGFvLmluc2VydChzb3VyY2UpCiAgICAgICAgICAgIHJzc1NvdXJjZSA9IHNvdXJjZQogICAgICAgICAgICBjb25jdXJyZW50UmVjb3JkTWFwLnJlbW92ZShzb3VyY2Uuc291cmNlVXJsKSAvL+WIoOmZpOW5tuWPkemZkOWItue8k+WtmAogICAgICAgICAgICBzb3VyY2UKICAgICAgICB9Lm9uU3VjY2VzcyB7CiAgICAgICAgICAgIHN1Y2Nlc3MoaXQpCiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkoaXQubG9jYWxpemVkTWVzc2FnZSkKICAgICAgICAgICAgaXQucHJpbnRPbkRlYnVnKCkKICAgICAgICB9CiAgICB9CgogICAgZnVuIHBhc3RlU291cmNlKG9uU3VjY2VzczogKHNvdXJjZTogUnNzU291cmNlKSAtPiBVbml0KSB7CiAgICAgICAgZXhlY3V0ZShjb250ZXh0ID0gRGlzcGF0Y2hlcnMuTWFpbikgewogICAgICAgICAgICB2YXIgc291cmNlOiBSc3NTb3VyY2U/ID0gbnVsbAogICAgICAgICAgICBjb250ZXh0LmdldENsaXBUZXh0KCk/LmxldCB7IGpzb24gLT4KICAgICAgICAgICAgICAgIHNvdXJjZSA9IEdTT04uZnJvbUpzb25PYmplY3Q8UnNzU291cmNlPihqc29uKS5nZXRPclRocm93KCkKICAgICAgICAgICAgfQogICAgICAgICAgICBzb3VyY2UKICAgICAgICB9Lm9uRXJyb3IgewogICAgICAgICAgICBjb250ZXh0LnRvYXN0T25VaShpdC5sb2NhbGl6ZWRNZXNzYWdlKQogICAgICAgIH0ub25TdWNjZXNzIHsKICAgICAgICAgICAgaWYgKGl0ICE9IG51bGwpIHsKICAgICAgICAgICAgICAgIG9uU3VjY2VzcyhpdCkKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGNvbnRleHQudG9hc3RPblVpKCLmoLzlvI/kuI3lr7kiKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZ1biBpbXBvcnRTb3VyY2UodGV4dDogU3RyaW5nLCBmaW5hbGx5OiAoc291cmNlOiBSc3NTb3VyY2UpIC0+IFVuaXQpIHsKICAgICAgICBleGVjdXRlIHsKICAgICAgICAgICAgdmFsIHRleHQxID0gdGV4dC50cmltKCkKICAgICAgICAgICAgR1NPTi5mcm9tSnNvbk9iamVjdDxSc3NTb3VyY2U+KHRleHQxKS5nZXRPclRocm93KCkubGV0IHsKICAgICAgICAgICAgICAgIGZpbmFsbHkuaW52b2tlKGl0KQogICAgICAgICAgICB9CiAgICAgICAgfS5vbkVycm9yIHsKICAgICAgICAgICAgY29udGV4dC50b2FzdE9uVWkoaXQuc3RhY2tUcmFjZVN0cikKICAgICAgICB9CiAgICB9CgogICAgZnVuIGNsZWFyQ29va2llKHVybDogU3RyaW5nKSB7CiAgICAgICAgZXhlY3V0ZSB7CiAgICAgICAgICAgIENvb2tpZVN0b3JlLnJlbW92ZUNvb2tpZSh1cmwpCiAgICAgICAgfQogICAgfQoKICAgIGZ1biBydWxlQ29tcGxldGUocnVsZTogU3RyaW5nPywgcHJlUnVsZTogU3RyaW5nPyA9IG51bGwsIHR5cGU6IEludCA9IDEpOiBTdHJpbmc/IHsKICAgICAgICBpZiAoYXV0b0NvbXBsZXRlKSB7CiAgICAgICAgICAgIHJldHVybiBSdWxlQ29tcGxldGUuYXV0b0NvbXBsZXRlKHJ1bGUsIHByZVJ1bGUsIHR5cGUpCiAgICAgICAgfQogICAgICAgIHJldHVybiBydWxlCiAgICB9Cgp9
+package io.legado.app.ui.rss.source.edit
+
+import android.app.Application
+import android.content.Intent
+import io.legado.app.R
+import io.legado.app.base.BaseViewModel
+import io.legado.app.data.appDb
+import io.legado.app.data.entities.RssSource
+import io.legado.app.exception.NoStackTraceException
+import io.legado.app.help.AppCacheManager
+import io.legado.app.help.ConcurrentRateLimiter.Companion.concurrentRecordMap
+import io.legado.app.help.RuleComplete
+import io.legado.app.help.http.CookieStore
+import io.legado.app.help.source.removeSortCache
+import io.legado.app.model.SharedJsScope
+import io.legado.app.utils.GSON
+import io.legado.app.utils.fromJsonObject
+import io.legado.app.utils.getClipText
+import io.legado.app.utils.printOnDebug
+import io.legado.app.utils.stackTraceStr
+import io.legado.app.utils.toastOnUi
+import kotlinx.coroutines.Dispatchers
+
+
+class RssSourceEditViewModel(application: Application) : BaseViewModel(application) {
+    var autoComplete = false
+    var rssSource: RssSource? = null
+
+    fun initData(intent: Intent, onFinally: () -> Unit) {
+        execute {
+            val key = intent.getStringExtra("sourceUrl")
+            if (key != null) {
+                appDb.rssSourceDao.getByKey(key)?.let {
+                    rssSource = it
+                }
+            }
+        }.onFinally {
+            onFinally()
+        }
+    }
+
+    fun save(source: RssSource, success: ((RssSource) -> Unit)) {
+        execute {
+            if (source.sourceUrl.isBlank() || source.sourceName.isBlank()) {
+                throw NoStackTraceException(context.getString(R.string.non_null_name_url))
+            }
+            val oldSource = rssSource ?: RssSource()
+            if (!source.equal(oldSource)) {
+                source.lastUpdateTime = System.currentTimeMillis()
+                if (oldSource.sortUrl != source.sortUrl) {
+                    oldSource.removeSortCache()
+                }
+                if (oldSource.jsLib != source.jsLib) {
+                    SharedJsScope.remove(oldSource.jsLib)
+                }
+            }
+            rssSource?.let {
+                appDb.rssSourceDao.delete(it)
+                //更新收藏的源地址
+                if (it.sourceUrl != source.sourceUrl) {
+                    appDb.rssStarDao.updateOrigin(source.sourceUrl, it.sourceUrl)
+                    appDb.rssArticleDao.updateOrigin(source.sourceUrl, it.sourceUrl)
+                    appDb.cacheDao.deleteSourceVariables(it.sourceUrl)
+                    AppCacheManager.clearSourceVariables()
+                }
+            }
+            appDb.rssSourceDao.insert(source)
+            rssSource = source
+            concurrentRecordMap.remove(source.sourceUrl) //删除并发限制缓存
+            source
+        }.onSuccess {
+            success(it)
+        }.onError {
+            context.toastOnUi(it.localizedMessage)
+            it.printOnDebug()
+        }
+    }
+
+    fun pasteSource(onSuccess: (source: RssSource) -> Unit) {
+        execute(context = Dispatchers.Main) {
+            var source: RssSource? = null
+            context.getClipText()?.let { json ->
+                source = GSON.fromJsonObject<RssSource>(json).getOrThrow()
+            }
+            source
+        }.onError {
+            context.toastOnUi(it.localizedMessage)
+        }.onSuccess {
+            if (it != null) {
+                onSuccess(it)
+            } else {
+                context.toastOnUi("格式不对")
+            }
+        }
+    }
+
+    fun importSource(text: String, finally: (source: RssSource) -> Unit) {
+        execute {
+            val text1 = text.trim()
+            GSON.fromJsonObject<RssSource>(text1).getOrThrow().let {
+                finally.invoke(it)
+            }
+        }.onError {
+            context.toastOnUi(it.stackTraceStr)
+        }
+    }
+
+    fun clearCookie(url: String) {
+        execute {
+            CookieStore.removeCookie(url)
+        }
+    }
+
+    fun ruleComplete(rule: String?, preRule: String? = null, type: Int = 1): String? {
+        if (autoComplete) {
+            return RuleComplete.autoComplete(rule, preRule, type)
+        }
+        return rule
+    }
+
+}

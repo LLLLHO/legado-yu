@@ -1,1 +1,20 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS5EYW8KaW1wb3J0IGFuZHJvaWR4LnJvb20uSW5zZXJ0CmltcG9ydCBhbmRyb2lkeC5yb29tLk9uQ29uZmxpY3RTdHJhdGVneQppbXBvcnQgYW5kcm9pZHgucm9vbS5RdWVyeQppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhLmVudGl0aWVzLkJvb2tBaUNoYXB0ZXJTdW1tYXJ5CgpARGFvCmludGVyZmFjZSBCb29rQWlDaGFwdGVyU3VtbWFyeURhbyB7CgogICAgQFF1ZXJ5KCJTRUxFQ1QgKiBGUk9NIGJvb2tfYWlfY2hhcHRlcl9zdW1tYXJpZXMgV0hFUkUgY2FjaGVLZXkgPSA6Y2FjaGVLZXkgTElNSVQgMSIpCiAgICBmdW4gZ2V0KGNhY2hlS2V5OiBTdHJpbmcpOiBCb29rQWlDaGFwdGVyU3VtbWFyeT8KCiAgICBASW5zZXJ0KG9uQ29uZmxpY3QgPSBPbkNvbmZsaWN0U3RyYXRlZ3kuUkVQTEFDRSkKICAgIGZ1biB1cHNlcnQoc3VtbWFyeTogQm9va0FpQ2hhcHRlclN1bW1hcnkpCgogICAgQFF1ZXJ5KCJERUxFVEUgRlJPTSBib29rX2FpX2NoYXB0ZXJfc3VtbWFyaWVzIFdIRVJFIGJvb2tVcmwgPSA6Ym9va1VybCIpCiAgICBmdW4gZGVsZXRlQnlCb29rKGJvb2tVcmw6IFN0cmluZykKfQo=
+package io.legado.app.data.dao
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import io.legado.app.data.entities.BookAiChapterSummary
+
+@Dao
+interface BookAiChapterSummaryDao {
+
+    @Query("SELECT * FROM book_ai_chapter_summaries WHERE cacheKey = :cacheKey LIMIT 1")
+    fun get(cacheKey: String): BookAiChapterSummary?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun upsert(summary: BookAiChapterSummary)
+
+    @Query("DELETE FROM book_ai_chapter_summaries WHERE bookUrl = :bookUrl")
+    fun deleteByBook(bookUrl: String)
+}

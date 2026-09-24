@@ -1,1 +1,74 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuZ3N5VmlkZW8KCmltcG9ydCBhbmRyb2lkLmFubm90YXRpb24uU3VwcHJlc3NMaW50CmltcG9ydCBhbmRyb2lkLmFwcC5EaWFsb2cKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLm9zLkJ1bmRsZQppbXBvcnQgYW5kcm9pZC52aWV3LkdyYXZpdHkKaW1wb3J0IGFuZHJvaWQudmlldy5MYXlvdXRJbmZsYXRlcgppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXcKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LkFkYXB0ZXJWaWV3CmltcG9ydCBhbmRyb2lkLndpZGdldC5BcnJheUFkYXB0ZXIKaW1wb3J0IGFuZHJvaWQud2lkZ2V0Lkxpc3RWaWV3CmltcG9ydCBpby5sZWdhZG8uYXBwLlIKCmNsYXNzIENob2ljZVNwZWVkRGlhbG9nKHByaXZhdGUgdmFsIG1Db250ZXh0OiBDb250ZXh0KSA6IERpYWxvZygKICAgIG1Db250ZXh0LCBSLnN0eWxlLmRpYWxvZ19zdHlsZQopIHsKICAgIHByaXZhdGUgdmFyIGxpc3RWaWV3OiBMaXN0Vmlldz8gPSBudWxsCgogICAgcHJpdmF0ZSB2YXIgYWRhcHRlcjogQXJyYXlBZGFwdGVyPEZsb2F0Pj8gPSBudWxsCgogICAgcHJpdmF0ZSB2YXIgb25JdGVtQ2xpY2tMaXN0ZW5lcjogT25MaXN0SXRlbUNsaWNrTGlzdGVuZXI/ID0gbnVsbAoKICAgIHByaXZhdGUgdmFyIGRhdGE6IExpc3Q8RmxvYXQ+PyA9IG51bGwKCiAgICBpbnRlcmZhY2UgT25MaXN0SXRlbUNsaWNrTGlzdGVuZXIgewogICAgICAgIGZ1biBvbkl0ZW1DbGljayh2YWx1ZTogRmxvYXQpCiAgICAgICAgZnVuIGZpbmlzaERpYWxvZygpCiAgICB9CgogICAgb3ZlcnJpZGUgZnVuIG9uQ3JlYXRlKHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgIHN1cGVyLm9uQ3JlYXRlKHNhdmVkSW5zdGFuY2VTdGF0ZSkKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25TdG9wKCkgewogICAgICAgIG9uSXRlbUNsaWNrTGlzdGVuZXIhIS5maW5pc2hEaWFsb2coKQogICAgICAgIHN1cGVyLm9uU3RvcCgpCiAgICB9CgogICAgQFN1cHByZXNzTGludCgiU2V0VGV4dEkxOG4iKQogICAgZnVuIGluaXRMaXN0KAogICAgICAgIGRhdGE6IExpc3Q8RmxvYXQ+LAogICAgICAgIG9uSXRlbUNsaWNrTGlzdGVuZXI6IE9uTGlzdEl0ZW1DbGlja0xpc3RlbmVyCiAgICApIHsKICAgICAgICB0aGlzLm9uSXRlbUNsaWNrTGlzdGVuZXIgPSBvbkl0ZW1DbGlja0xpc3RlbmVyCiAgICAgICAgdGhpcy5kYXRhID0gZGF0YQogICAgICAgIHZhbCBpbmZsYXRlciA9IExheW91dEluZmxhdGVyLmZyb20obUNvbnRleHQpCiAgICAgICAgdmFsIHZpZXc6IFZpZXcgPSBpbmZsYXRlci5pbmZsYXRlKFIubGF5b3V0LnN3aXRjaF9zcGVlZF92aWRlb19kaWFsb2csIG51bGwpCiAgICAgICAgbGlzdFZpZXcgPSB2aWV3LmZpbmRWaWV3QnlJZChSLmlkLnN3aXRjaF9kaWFsb2dfbGlzdCkKICAgICAgICBzZXRDb250ZW50Vmlldyh2aWV3KQogICAgICAgIGFkYXB0ZXIgPSBTd2l0Y2hWaWRlb0FkYXB0ZXIobUNvbnRleHQsIGRhdGEpIHsgaXRlbSAtPiBpdGVtLnRvU3RyaW5nKCkgKyAiWCIgfQogICAgICAgIGxpc3RWaWV3ISEuc2V0QWRhcHRlcihhZGFwdGVyKQogICAgICAgIGxpc3RWaWV3ISEub25JdGVtQ2xpY2tMaXN0ZW5lciA9IHRoaXNAQ2hvaWNlU3BlZWREaWFsb2cuT25JdGVtQ2xpY2tMaXN0ZW5lcigpCiAgICAgICAgdmFsIGRpYWxvZ1dpbmRvdyA9IHdpbmRvdwogICAgICAgIHZhbCBscCA9IGRpYWxvZ1dpbmRvdyEhLmF0dHJpYnV0ZXMKICAgICAgICB2YWwgZCA9IG1Db250ZXh0LnJlc291cmNlcy5kaXNwbGF5TWV0cmljcyAvLyDojrflj5blsY/luZXlrr3jgIHpq5jnlKgKICAgICAgICBscC53aWR0aCA9IChkLndpZHRoUGl4ZWxzICogMC4zKS50b0ludCgpIC8vIOWuveW6puiuvue9ruS4uuWxj+W5leeahDAuMwogICAgICAgIGxwLmhlaWdodCA9IGQuaGVpZ2h0UGl4ZWxzCiAgICAgICAgbHAuZ3Jhdml0eSA9IEdyYXZpdHkuRU5EIC8vIOiuvue9rumdoOWPs+Wvuem9kAogICAgICAgIGRpYWxvZ1dpbmRvdy5zZXRBdHRyaWJ1dGVzKGxwKQogICAgfQoKICAgIHByaXZhdGUgaW5uZXIgY2xhc3MgT25JdGVtQ2xpY2tMaXN0ZW5lciA6IEFkYXB0ZXJWaWV3Lk9uSXRlbUNsaWNrTGlzdGVuZXIgewogICAgICAgIG92ZXJyaWRlIGZ1biBvbkl0ZW1DbGljaygKICAgICAgICAgICAgYWRhcHRlclZpZXc6IEFkYXB0ZXJWaWV3PCo+PywKICAgICAgICAgICAgdmlldzogVmlldz8sCiAgICAgICAgICAgIHBvc2l0aW9uOiBJbnQsCiAgICAgICAgICAgIGlkOiBMb25nCiAgICAgICAgKSB7CiAgICAgICAgICAgIGRpc21pc3MoKQogICAgICAgICAgICBvbkl0ZW1DbGlja0xpc3RlbmVyISEub25JdGVtQ2xpY2soZGF0YT8uZ2V0KHBvc2l0aW9uKSA/OiAxLjBmKQogICAgICAgIH0KICAgIH0KfQ==
+package io.legado.app.help.gsyVideo
+
+import android.annotation.SuppressLint
+import android.app.Dialog
+import android.content.Context
+import android.os.Bundle
+import android.view.Gravity
+import android.view.LayoutInflater
+import android.view.View
+import android.widget.AdapterView
+import android.widget.ArrayAdapter
+import android.widget.ListView
+import io.legado.app.R
+
+class ChoiceSpeedDialog(private val mContext: Context) : Dialog(
+    mContext, R.style.dialog_style
+) {
+    private var listView: ListView? = null
+
+    private var adapter: ArrayAdapter<Float>? = null
+
+    private var onItemClickListener: OnListItemClickListener? = null
+
+    private var data: List<Float>? = null
+
+    interface OnListItemClickListener {
+        fun onItemClick(value: Float)
+        fun finishDialog()
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+    }
+
+    override fun onStop() {
+        onItemClickListener!!.finishDialog()
+        super.onStop()
+    }
+
+    @SuppressLint("SetTextI18n")
+    fun initList(
+        data: List<Float>,
+        onItemClickListener: OnListItemClickListener
+    ) {
+        this.onItemClickListener = onItemClickListener
+        this.data = data
+        val inflater = LayoutInflater.from(mContext)
+        val view: View = inflater.inflate(R.layout.switch_speed_video_dialog, null)
+        listView = view.findViewById(R.id.switch_dialog_list)
+        setContentView(view)
+        adapter = SwitchVideoAdapter(mContext, data) { item -> item.toString() + "X" }
+        listView!!.setAdapter(adapter)
+        listView!!.onItemClickListener = this@ChoiceSpeedDialog.OnItemClickListener()
+        val dialogWindow = window
+        val lp = dialogWindow!!.attributes
+        val d = mContext.resources.displayMetrics // 获取屏幕宽、高用
+        lp.width = (d.widthPixels * 0.3).toInt() // 宽度设置为屏幕的0.3
+        lp.height = d.heightPixels
+        lp.gravity = Gravity.END // 设置靠右对齐
+        dialogWindow.setAttributes(lp)
+    }
+
+    private inner class OnItemClickListener : AdapterView.OnItemClickListener {
+        override fun onItemClick(
+            adapterView: AdapterView<*>?,
+            view: View?,
+            position: Int,
+            id: Long
+        ) {
+            dismiss()
+            onItemClickListener!!.onItemClick(data?.get(position) ?: 1.0f)
+        }
+    }
+}

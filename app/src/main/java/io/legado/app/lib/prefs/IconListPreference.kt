@@ -1,1 +1,228 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5wcmVmcwoKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dFdyYXBwZXIKaW1wb3J0IGFuZHJvaWQuZ3JhcGhpY3MuZHJhd2FibGUuRHJhd2FibGUKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBhbmRyb2lkLnV0aWwuQXR0cmlidXRlU2V0CmltcG9ydCBhbmRyb2lkLnZpZXcuVmlldwppbXBvcnQgYW5kcm9pZC52aWV3LlZpZXdHcm91cAppbXBvcnQgYW5kcm9pZC53aWRnZXQuSW1hZ2VWaWV3CmltcG9ydCBhbmRyb2lkeC5mcmFnbWVudC5hcHAuRnJhZ21lbnRBY3Rpdml0eQppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5MaXN0UHJlZmVyZW5jZQppbXBvcnQgYW5kcm9pZHgucHJlZmVyZW5jZS5QcmVmZXJlbmNlVmlld0hvbGRlcgppbXBvcnQgYW5kcm9pZHgucmVjeWNsZXJ2aWV3LndpZGdldC5MaW5lYXJMYXlvdXRNYW5hZ2VyCmltcG9ydCBpby5sZWdhZG8uYXBwLlIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5CYXNlRGlhbG9nRnJhZ21lbnQKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuYmFzZS5hZGFwdGVyLkl0ZW1WaWV3SG9sZGVyCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5SZWN5Y2xlckFkYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YWJpbmRpbmcuRGlhbG9nUmVjeWNsZXJWaWV3QmluZGluZwppbXBvcnQgaW8ubGVnYWRvLmFwcC5kYXRhYmluZGluZy5JdGVtSWNvblByZWZlcmVuY2VCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmxpYi50aGVtZS5wcmltYXJ5Q29sb3IKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuZ2V0Q29tcGF0RHJhd2FibGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuc2V0TGF5b3V0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLnZpZXdiaW5kaW5nZGVsZWdhdGUudmlld0JpbmRpbmcKCgpjbGFzcyBJY29uTGlzdFByZWZlcmVuY2UoY29udGV4dDogQ29udGV4dCwgYXR0cnM6IEF0dHJpYnV0ZVNldCkgOiBMaXN0UHJlZmVyZW5jZShjb250ZXh0LCBhdHRycykgewogICAgcHJpdmF0ZSB2YXIgaWNvbk5hbWVzOiBBcnJheTxDaGFyU2VxdWVuY2U+CiAgICBwcml2YXRlIHZhbCBtRW50cnlEcmF3YWJsZXMgPSBhcnJheUxpc3RPZjxEcmF3YWJsZT8+KCkKCiAgICBpbml0IHsKICAgICAgICBsYXlvdXRSZXNvdXJjZSA9IFIubGF5b3V0LnZpZXdfcHJlZmVyZW5jZQogICAgICAgIHdpZGdldExheW91dFJlc291cmNlID0gUi5sYXlvdXQudmlld19pY29uCgogICAgICAgIHZhbCBhID0gY29udGV4dC50aGVtZS5vYnRhaW5TdHlsZWRBdHRyaWJ1dGVzKGF0dHJzLCBSLnN0eWxlYWJsZS5JY29uTGlzdFByZWZlcmVuY2UsIDAsIDApCgogICAgICAgIGljb25OYW1lcyA9IHRyeSB7CiAgICAgICAgICAgIGEuZ2V0VGV4dEFycmF5KFIuc3R5bGVhYmxlLkljb25MaXN0UHJlZmVyZW5jZV9pY29ucykKICAgICAgICB9IGZpbmFsbHkgewogICAgICAgICAgICBhLnJlY3ljbGUoKQogICAgICAgIH0KCiAgICAgICAgZm9yIChpY29uTmFtZSBpbiBpY29uTmFtZXMpIHsKICAgICAgICAgICAgdmFsIHJlc0lkID0gY29udGV4dC5yZXNvdXJjZXMKICAgICAgICAgICAgICAgIC5nZXRJZGVudGlmaWVyKGljb25OYW1lLnRvU3RyaW5nKCksICJtaXBtYXAiLCBjb250ZXh0LnBhY2thZ2VOYW1lKQogICAgICAgICAgICB2YXIgZDogRHJhd2FibGU/ID0gbnVsbAogICAgICAgICAgICBrb3RsaW4ucnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgZCA9IGNvbnRleHQuZ2V0Q29tcGF0RHJhd2FibGUocmVzSWQpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgbUVudHJ5RHJhd2FibGVzLmFkZChkKQogICAgICAgIH0KICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25CaW5kVmlld0hvbGRlcihob2xkZXI6IFByZWZlcmVuY2VWaWV3SG9sZGVyKSB7CiAgICAgICAgc3VwZXIub25CaW5kVmlld0hvbGRlcihob2xkZXIpCiAgICAgICAgdmFsIHYgPSBQcmVmZXJlbmNlLmJpbmRWaWV3PEltYWdlVmlldz4oCiAgICAgICAgICAgIGNvbnRleHQsCiAgICAgICAgICAgIGhvbGRlciwKICAgICAgICAgICAgaWNvbiwKICAgICAgICAgICAgdGl0bGUsCiAgICAgICAgICAgIHN1bW1hcnksCiAgICAgICAgICAgIHdpZGdldExheW91dFJlc291cmNlLAogICAgICAgICAgICBSLmlkLnByZXZpZXcsCiAgICAgICAgICAgIDUwLAogICAgICAgICAgICA1MAogICAgICAgICkKICAgICAgICBpZiAodiBpcyBJbWFnZVZpZXcpIHsKICAgICAgICAgICAgdmFsIHNlbGVjdGVkSW5kZXggPSBmaW5kSW5kZXhPZlZhbHVlKHZhbHVlKQogICAgICAgICAgICBpZiAoc2VsZWN0ZWRJbmRleCA+PSAwKSB7CiAgICAgICAgICAgICAgICB2YWwgZHJhd2FibGUgPSBtRW50cnlEcmF3YWJsZXNbc2VsZWN0ZWRJbmRleF0KICAgICAgICAgICAgICAgIHYuc2V0SW1hZ2VEcmF3YWJsZShkcmF3YWJsZSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBQcmVmZXJlbmNlSXRlbVN0eWxlLmFwcGx5KHRoaXMsIGhvbGRlcikKICAgIH0KCiAgICBvdmVycmlkZSBmdW4gb25DbGljaygpIHsKICAgICAgICBnZXRBY3Rpdml0eSgpPy5sZXQgewogICAgICAgICAgICB2YWwgZGlhbG9nID0gSWNvbkRpYWxvZygpLmFwcGx5IHsKICAgICAgICAgICAgICAgIHZhbCBhcmdzID0gQnVuZGxlKCkKICAgICAgICAgICAgICAgIGFyZ3MucHV0U3RyaW5nKCJ2YWx1ZSIsIHZhbHVlKQogICAgICAgICAgICAgICAgYXJncy5wdXRDaGFyU2VxdWVuY2VBcnJheSgiZW50cmllcyIsIGVudHJpZXMpCiAgICAgICAgICAgICAgICBhcmdzLnB1dENoYXJTZXF1ZW5jZUFycmF5KCJlbnRyeVZhbHVlcyIsIGVudHJ5VmFsdWVzKQogICAgICAgICAgICAgICAgYXJncy5wdXRDaGFyU2VxdWVuY2VBcnJheSgiaWNvbk5hbWVzIiwgaWNvbk5hbWVzKQogICAgICAgICAgICAgICAgYXJndW1lbnRzID0gYXJncwogICAgICAgICAgICAgICAgb25DaGFuZ2VkID0geyB2YWx1ZSAtPgogICAgICAgICAgICAgICAgICAgIHRoaXNASWNvbkxpc3RQcmVmZXJlbmNlLnZhbHVlID0gdmFsdWUKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpdC5zdXBwb3J0RnJhZ21lbnRNYW5hZ2VyCiAgICAgICAgICAgICAgICAuYmVnaW5UcmFuc2FjdGlvbigpCiAgICAgICAgICAgICAgICAuYWRkKGRpYWxvZywgZ2V0RnJhZ21lbnRUYWcoKSkKICAgICAgICAgICAgICAgIC5jb21taXRBbGxvd2luZ1N0YXRlTG9zcygpCiAgICAgICAgfQogICAgfQoKICAgIG92ZXJyaWRlIGZ1biBvbkF0dGFjaGVkKCkgewogICAgICAgIHN1cGVyLm9uQXR0YWNoZWQoKQogICAgICAgIHZhbCBmcmFnbWVudCA9CiAgICAgICAgICAgIGdldEFjdGl2aXR5KCk/LnN1cHBvcnRGcmFnbWVudE1hbmFnZXI/LmZpbmRGcmFnbWVudEJ5VGFnKGdldEZyYWdtZW50VGFnKCkpIGFzIEljb25EaWFsb2c/CiAgICAgICAgZnJhZ21lbnQ/Lm9uQ2hhbmdlZCA9IHsgdmFsdWUgLT4KICAgICAgICAgICAgdGhpc0BJY29uTGlzdFByZWZlcmVuY2UudmFsdWUgPSB2YWx1ZQogICAgICAgIH0KICAgIH0KCiAgICBmdW4gc2VsZWN0ZWRJY29uRHJhd2FibGUoKTogRHJhd2FibGU/IHsKICAgICAgICB2YWwgc2VsZWN0ZWRJbmRleCA9IGZpbmRJbmRleE9mVmFsdWUodmFsdWUpCiAgICAgICAgcmV0dXJuIGlmIChzZWxlY3RlZEluZGV4ID49IDApIHsKICAgICAgICAgICAgbUVudHJ5RHJhd2FibGVzLmdldE9yTnVsbChzZWxlY3RlZEluZGV4KQogICAgICAgICAgICAgICAgPy5jb25zdGFudFN0YXRlCiAgICAgICAgICAgICAgICA/Lm5ld0RyYXdhYmxlKCkKICAgICAgICAgICAgICAgID8ubXV0YXRlKCkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBudWxsCiAgICAgICAgfQogICAgfQoKICAgIHByaXZhdGUgZnVuIGdldEFjdGl2aXR5KCk6IEZyYWdtZW50QWN0aXZpdHk/IHsKICAgICAgICB2YWwgY29udGV4dCA9IGNvbnRleHQKICAgICAgICBpZiAoY29udGV4dCBpcyBGcmFnbWVudEFjdGl2aXR5KSB7CiAgICAgICAgICAgIHJldHVybiBjb250ZXh0CiAgICAgICAgfSBlbHNlIGlmIChjb250ZXh0IGlzIENvbnRleHRXcmFwcGVyKSB7CiAgICAgICAgICAgIHZhbCBiYXNlQ29udGV4dCA9IGNvbnRleHQuYmFzZUNvbnRleHQKICAgICAgICAgICAgaWYgKGJhc2VDb250ZXh0IGlzIEZyYWdtZW50QWN0aXZpdHkpIHsKICAgICAgICAgICAgICAgIHJldHVybiBiYXNlQ29udGV4dAogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHJldHVybiBudWxsCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gZ2V0RnJhZ21lbnRUYWcoKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gImljb25fJGtleSIKICAgIH0KCiAgICBjbGFzcyBJY29uRGlhbG9nIDogQmFzZURpYWxvZ0ZyYWdtZW50KFIubGF5b3V0LmRpYWxvZ19yZWN5Y2xlcl92aWV3KSB7CgogICAgICAgIHZhciBvbkNoYW5nZWQ6ICgodmFsdWU6IFN0cmluZykgLT4gVW5pdCk/ID0gbnVsbAogICAgICAgIHZhciBkaWFsb2dWYWx1ZTogU3RyaW5nPyA9IG51bGwKICAgICAgICB2YXIgZGlhbG9nRW50cmllczogQXJyYXk8Q2hhclNlcXVlbmNlPj8gPSBudWxsCiAgICAgICAgdmFyIGRpYWxvZ0VudHJ5VmFsdWVzOiBBcnJheTxDaGFyU2VxdWVuY2U+PyA9IG51bGwKICAgICAgICB2YXIgZGlhbG9nSWNvbk5hbWVzOiBBcnJheTxDaGFyU2VxdWVuY2U+PyA9IG51bGwKICAgICAgICBwcml2YXRlIHZhbCBiaW5kaW5nIGJ5IHZpZXdCaW5kaW5nKERpYWxvZ1JlY3ljbGVyVmlld0JpbmRpbmc6OmJpbmQpCgogICAgICAgIG92ZXJyaWRlIGZ1biBvblN0YXJ0KCkgewogICAgICAgICAgICBzdXBlci5vblN0YXJ0KCkKICAgICAgICAgICAgc2V0TGF5b3V0KDAuOGYsIFZpZXdHcm91cC5MYXlvdXRQYXJhbXMuV1JBUF9DT05URU5UKQogICAgICAgIH0KCiAgICAgICAgb3ZlcnJpZGUgZnVuIG9uRnJhZ21lbnRDcmVhdGVkKHZpZXc6IFZpZXcsIHNhdmVkSW5zdGFuY2VTdGF0ZTogQnVuZGxlPykgewogICAgICAgICAgICBiaW5kaW5nLnRvb2xCYXIuc2V0QmFja2dyb3VuZENvbG9yKHByaW1hcnlDb2xvcikKICAgICAgICAgICAgYmluZGluZy50b29sQmFyLnNldFRpdGxlKFIuc3RyaW5nLmNoYW5nZV9pY29uKQogICAgICAgICAgICBiaW5kaW5nLnJlY3ljbGVyVmlldy5sYXlvdXRNYW5hZ2VyID0gTGluZWFyTGF5b3V0TWFuYWdlcihyZXF1aXJlQ29udGV4dCgpKQogICAgICAgICAgICB2YWwgYWRhcHRlciA9IEFkYXB0ZXIocmVxdWlyZUNvbnRleHQoKSkKICAgICAgICAgICAgYmluZGluZy5yZWN5Y2xlclZpZXcuYWRhcHRlciA9IGFkYXB0ZXIKICAgICAgICAgICAgYXJndW1lbnRzPy5sZXQgewogICAgICAgICAgICAgICAgZGlhbG9nVmFsdWUgPSBpdC5nZXRTdHJpbmcoInZhbHVlIikKICAgICAgICAgICAgICAgIGRpYWxvZ0VudHJpZXMgPSBpdC5nZXRDaGFyU2VxdWVuY2VBcnJheSgiZW50cmllcyIpCiAgICAgICAgICAgICAgICBkaWFsb2dFbnRyeVZhbHVlcyA9IGl0LmdldENoYXJTZXF1ZW5jZUFycmF5KCJlbnRyeVZhbHVlcyIpCiAgICAgICAgICAgICAgICBkaWFsb2dJY29uTmFtZXMgPSBpdC5nZXRDaGFyU2VxdWVuY2VBcnJheSgiaWNvbk5hbWVzIikKICAgICAgICAgICAgICAgIGRpYWxvZ0VudHJ5VmFsdWVzPy5sZXQgeyB2YWx1ZXMgLT4KICAgICAgICAgICAgICAgICAgICBhZGFwdGVyLnNldEl0ZW1zKHZhbHVlcy50b0xpc3QoKSkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KCgogICAgICAgIGlubmVyIGNsYXNzIEFkYXB0ZXIoY29udGV4dDogQ29udGV4dCkgOgogICAgICAgICAgICBSZWN5Y2xlckFkYXB0ZXI8Q2hhclNlcXVlbmNlLCBJdGVtSWNvblByZWZlcmVuY2VCaW5kaW5nPihjb250ZXh0KSB7CgogICAgICAgICAgICBvdmVycmlkZSBmdW4gZ2V0Vmlld0JpbmRpbmcocGFyZW50OiBWaWV3R3JvdXApOiBJdGVtSWNvblByZWZlcmVuY2VCaW5kaW5nIHsKICAgICAgICAgICAgICAgIHJldHVybiBJdGVtSWNvblByZWZlcmVuY2VCaW5kaW5nLmluZmxhdGUoaW5mbGF0ZXIsIHBhcmVudCwgZmFsc2UpCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biBjb252ZXJ0KAogICAgICAgICAgICAgICAgaG9sZGVyOiBJdGVtVmlld0hvbGRlciwKICAgICAgICAgICAgICAgIGJpbmRpbmc6IEl0ZW1JY29uUHJlZmVyZW5jZUJpbmRpbmcsCiAgICAgICAgICAgICAgICBpdGVtOiBDaGFyU2VxdWVuY2UsCiAgICAgICAgICAgICAgICBwYXlsb2FkczogTXV0YWJsZUxpc3Q8QW55PgogICAgICAgICAgICApIHsKICAgICAgICAgICAgICAgIGJpbmRpbmcucnVuIHsKICAgICAgICAgICAgICAgICAgICB2YWwgaW5kZXggPSBmaW5kSW5kZXhPZlZhbHVlKGl0ZW0udG9TdHJpbmcoKSkKICAgICAgICAgICAgICAgICAgICBkaWFsb2dFbnRyaWVzPy5sZXQgewogICAgICAgICAgICAgICAgICAgICAgICBsYWJlbC50ZXh0ID0gaXRbaW5kZXhdCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGRpYWxvZ0ljb25OYW1lcz8ubGV0IHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHJlc0lkID0gY29udGV4dC5yZXNvdXJjZXMKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5nZXRJZGVudGlmaWVyKGl0W2luZGV4XS50b1N0cmluZygpLCAibWlwbWFwIiwgY29udGV4dC5wYWNrYWdlTmFtZSkKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGQgPSB0cnkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgY29udGV4dC5nZXRDb21wYXREcmF3YWJsZShyZXNJZCkKICAgICAgICAgICAgICAgICAgICAgICAgfSBjYXRjaCAoZTogRXhjZXB0aW9uKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBudWxsCiAgICAgICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgZD8ubGV0IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGljb24uc2V0SW1hZ2VEcmF3YWJsZShkKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIGxhYmVsLmlzQ2hlY2tlZCA9IGl0ZW0udG9TdHJpbmcoKSA9PSBkaWFsb2dWYWx1ZQogICAgICAgICAgICAgICAgICAgIHJvb3Quc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgICAgICAgICAgICAgb25DaGFuZ2VkPy5pbnZva2UoaXRlbS50b1N0cmluZygpKQogICAgICAgICAgICAgICAgICAgICAgICB0aGlzQEljb25EaWFsb2cuZGlzbWlzc0FsbG93aW5nU3RhdGVMb3NzKCkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIG92ZXJyaWRlIGZ1biByZWdpc3Rlckxpc3RlbmVyKAogICAgICAgICAgICAgICAgaG9sZGVyOiBJdGVtVmlld0hvbGRlciwKICAgICAgICAgICAgICAgIGJpbmRpbmc6IEl0ZW1JY29uUHJlZmVyZW5jZUJpbmRpbmcKICAgICAgICAgICAgKSB7CiAgICAgICAgICAgICAgICBob2xkZXIuaXRlbVZpZXcuc2V0T25DbGlja0xpc3RlbmVyIHsKICAgICAgICAgICAgICAgICAgICBnZXRJdGVtKGhvbGRlci5sYXlvdXRQb3NpdGlvbik/LmxldCB7CiAgICAgICAgICAgICAgICAgICAgICAgIG9uQ2hhbmdlZD8uaW52b2tlKGl0LnRvU3RyaW5nKCkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICBwcml2YXRlIGZ1biBmaW5kSW5kZXhPZlZhbHVlKHZhbHVlOiBTdHJpbmc/KTogSW50IHsKICAgICAgICAgICAgICAgIGRpYWxvZ0VudHJ5VmFsdWVzPy5sZXQgeyB2YWx1ZXMgLT4KICAgICAgICAgICAgICAgICAgICBmb3IgKGkgaW4gdmFsdWVzLmluZGljZXMucmV2ZXJzZWQoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBpZiAodmFsdWVzW2ldID09IHZhbHVlKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICByZXR1cm4gaQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgcmV0dXJuIC0xCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package io.legado.app.lib.prefs
+
+import android.content.Context
+import android.content.ContextWrapper
+import android.graphics.drawable.Drawable
+import android.os.Bundle
+import android.util.AttributeSet
+import android.view.View
+import android.view.ViewGroup
+import android.widget.ImageView
+import androidx.fragment.app.FragmentActivity
+import androidx.preference.ListPreference
+import androidx.preference.PreferenceViewHolder
+import androidx.recyclerview.widget.LinearLayoutManager
+import io.legado.app.R
+import io.legado.app.base.BaseDialogFragment
+import io.legado.app.base.adapter.ItemViewHolder
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.databinding.DialogRecyclerViewBinding
+import io.legado.app.databinding.ItemIconPreferenceBinding
+import io.legado.app.lib.theme.primaryColor
+import io.legado.app.utils.getCompatDrawable
+import io.legado.app.utils.setLayout
+import io.legado.app.utils.viewbindingdelegate.viewBinding
+
+
+class IconListPreference(context: Context, attrs: AttributeSet) : ListPreference(context, attrs) {
+    private var iconNames: Array<CharSequence>
+    private val mEntryDrawables = arrayListOf<Drawable?>()
+
+    init {
+        layoutResource = R.layout.view_preference
+        widgetLayoutResource = R.layout.view_icon
+
+        val a = context.theme.obtainStyledAttributes(attrs, R.styleable.IconListPreference, 0, 0)
+
+        iconNames = try {
+            a.getTextArray(R.styleable.IconListPreference_icons)
+        } finally {
+            a.recycle()
+        }
+
+        for (iconName in iconNames) {
+            val resId = context.resources
+                .getIdentifier(iconName.toString(), "mipmap", context.packageName)
+            var d: Drawable? = null
+            kotlin.runCatching {
+                d = context.getCompatDrawable(resId)
+            }
+            mEntryDrawables.add(d)
+        }
+    }
+
+    override fun onBindViewHolder(holder: PreferenceViewHolder) {
+        super.onBindViewHolder(holder)
+        val v = Preference.bindView<ImageView>(
+            context,
+            holder,
+            icon,
+            title,
+            summary,
+            widgetLayoutResource,
+            R.id.preview,
+            50,
+            50
+        )
+        if (v is ImageView) {
+            val selectedIndex = findIndexOfValue(value)
+            if (selectedIndex >= 0) {
+                val drawable = mEntryDrawables[selectedIndex]
+                v.setImageDrawable(drawable)
+            }
+        }
+        PreferenceItemStyle.apply(this, holder)
+    }
+
+    override fun onClick() {
+        getActivity()?.let {
+            val dialog = IconDialog().apply {
+                val args = Bundle()
+                args.putString("value", value)
+                args.putCharSequenceArray("entries", entries)
+                args.putCharSequenceArray("entryValues", entryValues)
+                args.putCharSequenceArray("iconNames", iconNames)
+                arguments = args
+                onChanged = { value ->
+                    this@IconListPreference.value = value
+                }
+            }
+            it.supportFragmentManager
+                .beginTransaction()
+                .add(dialog, getFragmentTag())
+                .commitAllowingStateLoss()
+        }
+    }
+
+    override fun onAttached() {
+        super.onAttached()
+        val fragment =
+            getActivity()?.supportFragmentManager?.findFragmentByTag(getFragmentTag()) as IconDialog?
+        fragment?.onChanged = { value ->
+            this@IconListPreference.value = value
+        }
+    }
+
+    fun selectedIconDrawable(): Drawable? {
+        val selectedIndex = findIndexOfValue(value)
+        return if (selectedIndex >= 0) {
+            mEntryDrawables.getOrNull(selectedIndex)
+                ?.constantState
+                ?.newDrawable()
+                ?.mutate()
+        } else {
+            null
+        }
+    }
+
+    private fun getActivity(): FragmentActivity? {
+        val context = context
+        if (context is FragmentActivity) {
+            return context
+        } else if (context is ContextWrapper) {
+            val baseContext = context.baseContext
+            if (baseContext is FragmentActivity) {
+                return baseContext
+            }
+        }
+        return null
+    }
+
+    private fun getFragmentTag(): String {
+        return "icon_$key"
+    }
+
+    class IconDialog : BaseDialogFragment(R.layout.dialog_recycler_view) {
+
+        var onChanged: ((value: String) -> Unit)? = null
+        var dialogValue: String? = null
+        var dialogEntries: Array<CharSequence>? = null
+        var dialogEntryValues: Array<CharSequence>? = null
+        var dialogIconNames: Array<CharSequence>? = null
+        private val binding by viewBinding(DialogRecyclerViewBinding::bind)
+
+        override fun onStart() {
+            super.onStart()
+            setLayout(0.8f, ViewGroup.LayoutParams.WRAP_CONTENT)
+        }
+
+        override fun onFragmentCreated(view: View, savedInstanceState: Bundle?) {
+            binding.toolBar.setBackgroundColor(primaryColor)
+            binding.toolBar.setTitle(R.string.change_icon)
+            binding.recyclerView.layoutManager = LinearLayoutManager(requireContext())
+            val adapter = Adapter(requireContext())
+            binding.recyclerView.adapter = adapter
+            arguments?.let {
+                dialogValue = it.getString("value")
+                dialogEntries = it.getCharSequenceArray("entries")
+                dialogEntryValues = it.getCharSequenceArray("entryValues")
+                dialogIconNames = it.getCharSequenceArray("iconNames")
+                dialogEntryValues?.let { values ->
+                    adapter.setItems(values.toList())
+                }
+            }
+        }
+
+
+        inner class Adapter(context: Context) :
+            RecyclerAdapter<CharSequence, ItemIconPreferenceBinding>(context) {
+
+            override fun getViewBinding(parent: ViewGroup): ItemIconPreferenceBinding {
+                return ItemIconPreferenceBinding.inflate(inflater, parent, false)
+            }
+
+            override fun convert(
+                holder: ItemViewHolder,
+                binding: ItemIconPreferenceBinding,
+                item: CharSequence,
+                payloads: MutableList<Any>
+            ) {
+                binding.run {
+                    val index = findIndexOfValue(item.toString())
+                    dialogEntries?.let {
+                        label.text = it[index]
+                    }
+                    dialogIconNames?.let {
+                        val resId = context.resources
+                            .getIdentifier(it[index].toString(), "mipmap", context.packageName)
+                        val d = try {
+                            context.getCompatDrawable(resId)
+                        } catch (e: Exception) {
+                            null
+                        }
+                        d?.let {
+                            icon.setImageDrawable(d)
+                        }
+                    }
+                    label.isChecked = item.toString() == dialogValue
+                    root.setOnClickListener {
+                        onChanged?.invoke(item.toString())
+                        this@IconDialog.dismissAllowingStateLoss()
+                    }
+                }
+            }
+
+            override fun registerListener(
+                holder: ItemViewHolder,
+                binding: ItemIconPreferenceBinding
+            ) {
+                holder.itemView.setOnClickListener {
+                    getItem(holder.layoutPosition)?.let {
+                        onChanged?.invoke(it.toString())
+                    }
+                }
+            }
+
+            private fun findIndexOfValue(value: String?): Int {
+                dialogEntryValues?.let { values ->
+                    for (i in values.indices.reversed()) {
+                        if (values[i] == value) {
+                            return i
+                        }
+                    }
+                }
+                return -1
+            }
+        }
+    }
+}

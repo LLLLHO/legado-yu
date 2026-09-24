@@ -1,1 +1,15 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLnJzcy5hcnRpY2xlCgppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQKaW1wb3J0IGFuZHJvaWR4LnZpZXdiaW5kaW5nLlZpZXdCaW5kaW5nCmltcG9ydCBpby5sZWdhZG8uYXBwLmJhc2UuYWRhcHRlci5SZWN5Y2xlckFkYXB0ZXIKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuZGF0YS5lbnRpdGllcy5Sc3NBcnRpY2xlCgoKYWJzdHJhY3QgY2xhc3MgQmFzZVJzc0FydGljbGVzQWRhcHRlcjxWQiA6IFZpZXdCaW5kaW5nPihjb250ZXh0OiBDb250ZXh0LCB2YWwgY2FsbEJhY2s6IENhbGxCYWNrKSA6CiAgICBSZWN5Y2xlckFkYXB0ZXI8UnNzQXJ0aWNsZSwgVkI+KGNvbnRleHQpIHsKICAgIGludGVyZmFjZSBDYWxsQmFjayB7CiAgICAgICAgdmFsIGlzR3JpZExheW91dDogQm9vbGVhbgogICAgICAgIGZ1biByZWFkUnNzKHJzc0FydGljbGU6IFJzc0FydGljbGUpCiAgICB9Cn0=
+package io.legado.app.ui.rss.article
+
+import android.content.Context
+import androidx.viewbinding.ViewBinding
+import io.legado.app.base.adapter.RecyclerAdapter
+import io.legado.app.data.entities.RssArticle
+
+
+abstract class BaseRssArticlesAdapter<VB : ViewBinding>(context: Context, val callBack: CallBack) :
+    RecyclerAdapter<RssArticle, VB>(context) {
+    interface CallBack {
+        val isGridLayout: Boolean
+        fun readRss(rssArticle: RssArticle)
+    }
+}

@@ -1,1 +1,60 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZGFvCgppbXBvcnQgYW5kcm9pZHgucm9vbS4qCmltcG9ydCBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMuQm9va21hcmsKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5mbG93LkZsb3cKCgpARGFvCmludGVyZmFjZSBCb29rbWFya0RhbyB7CgogICAgQGdldDpRdWVyeSgKICAgICAgICAiIiIKICAgICAgICBzZWxlY3QgKiBmcm9tIGJvb2ttYXJrcyBvcmRlciBieSBib29rTmFtZSBjb2xsYXRlIGxvY2FsaXplZCwgYm9va0F1dGhvciBjb2xsYXRlIGxvY2FsaXplZCwgY2hhcHRlckluZGV4LCBjaGFwdGVyUG9zCiAgICAiIiIKICAgICkKICAgIHZhbCBhbGw6IExpc3Q8Qm9va21hcms+CgogICAgQFF1ZXJ5KCJzZWxlY3QgKiBmcm9tIGJvb2ttYXJrcyBvcmRlciBieSBib29rTmFtZSBjb2xsYXRlIGxvY2FsaXplZCwgYm9va0F1dGhvciBjb2xsYXRlIGxvY2FsaXplZCwgY2hhcHRlckluZGV4LCBjaGFwdGVyUG9zIikKICAgIGZ1biBmbG93QWxsKCk6IEZsb3c8TGlzdDxCb29rbWFyaz4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiInNlbGVjdCAqIGZyb20gYm9va21hcmtzIAogICAgICAgIHdoZXJlIGJvb2tOYW1lID0gOmJvb2tOYW1lIGFuZCBib29rQXV0aG9yID0gOmJvb2tBdXRob3IgCiAgICAgICAgb3JkZXIgYnkgY2hhcHRlckluZGV4IiIiCiAgICApCiAgICBmdW4gZmxvd0J5Qm9vayhib29rTmFtZTogU3RyaW5nLCBib29rQXV0aG9yOiBTdHJpbmcpOiBGbG93PExpc3Q8Qm9va21hcms+PgoKICAgIEBRdWVyeSgKICAgICAgICAiIiJTRUxFQ1QgKiBGUk9NIGJvb2ttYXJrcyAKICAgICAgICB3aGVyZSBib29rTmFtZSA9IDpib29rTmFtZSBhbmQgYm9va0F1dGhvciA9IDpib29rQXV0aG9yIAogICAgICAgIGFuZCBjaGFwdGVyTmFtZSBsaWtlICclJ3x8OmtleXx8JyUnIG9yIGNvbnRlbnQgbGlrZSAnJSd8fDprZXl8fCclJwogICAgICAgIG9yZGVyIGJ5IGNoYXB0ZXJJbmRleCIiIgogICAgKQogICAgZnVuIGZsb3dTZWFyY2goYm9va05hbWU6IFN0cmluZywgYm9va0F1dGhvcjogU3RyaW5nLCBrZXk6IFN0cmluZyk6IEZsb3c8TGlzdDxCb29rbWFyaz4+CgogICAgQFF1ZXJ5KAogICAgICAgICIiInNlbGVjdCAqIGZyb20gYm9va21hcmtzIAogICAgICAgIHdoZXJlIGJvb2tOYW1lID0gOmJvb2tOYW1lIGFuZCBib29rQXV0aG9yID0gOmJvb2tBdXRob3IgCiAgICAgICAgb3JkZXIgYnkgY2hhcHRlckluZGV4IiIiCiAgICApCiAgICBmdW4gZ2V0QnlCb29rKGJvb2tOYW1lOiBTdHJpbmcsIGJvb2tBdXRob3I6IFN0cmluZyk6IExpc3Q8Qm9va21hcms+CgogICAgQFF1ZXJ5KAogICAgICAgICIiIlNFTEVDVCAqIEZST00gYm9va21hcmtzIAogICAgICAgIHdoZXJlIGJvb2tOYW1lID0gOmJvb2tOYW1lIGFuZCBib29rQXV0aG9yID0gOmJvb2tBdXRob3IgCiAgICAgICAgYW5kIGNoYXB0ZXJOYW1lIGxpa2UgJyUnfHw6a2V5fHwnJScgb3IgY29udGVudCBsaWtlICclJ3x8OmtleXx8JyUnCiAgICAgICAgb3JkZXIgYnkgY2hhcHRlckluZGV4IiIiCiAgICApCiAgICBmdW4gc2VhcmNoKGJvb2tOYW1lOiBTdHJpbmcsIGJvb2tBdXRob3I6IFN0cmluZywga2V5OiBTdHJpbmcpOiBMaXN0PEJvb2ttYXJrPgoKICAgIEBJbnNlcnQob25Db25mbGljdCA9IE9uQ29uZmxpY3RTdHJhdGVneS5SRVBMQUNFKQogICAgZnVuIGluc2VydCh2YXJhcmcgYm9va21hcms6IEJvb2ttYXJrKQoKICAgIEBVcGRhdGUKICAgIGZ1biB1cGRhdGUoYm9va21hcms6IEJvb2ttYXJrKQoKICAgIEBEZWxldGUKICAgIGZ1biBkZWxldGUodmFyYXJnIGJvb2ttYXJrOiBCb29rbWFyaykKCn0=
+package io.legado.app.data.dao
+
+import androidx.room.*
+import io.legado.app.data.entities.Bookmark
+import kotlinx.coroutines.flow.Flow
+
+
+@Dao
+interface BookmarkDao {
+
+    @get:Query(
+        """
+        select * from bookmarks order by bookName collate localized, bookAuthor collate localized, chapterIndex, chapterPos
+    """
+    )
+    val all: List<Bookmark>
+
+    @Query("select * from bookmarks order by bookName collate localized, bookAuthor collate localized, chapterIndex, chapterPos")
+    fun flowAll(): Flow<List<Bookmark>>
+
+    @Query(
+        """select * from bookmarks 
+        where bookName = :bookName and bookAuthor = :bookAuthor 
+        order by chapterIndex"""
+    )
+    fun flowByBook(bookName: String, bookAuthor: String): Flow<List<Bookmark>>
+
+    @Query(
+        """SELECT * FROM bookmarks 
+        where bookName = :bookName and bookAuthor = :bookAuthor 
+        and chapterName like '%'||:key||'%' or content like '%'||:key||'%'
+        order by chapterIndex"""
+    )
+    fun flowSearch(bookName: String, bookAuthor: String, key: String): Flow<List<Bookmark>>
+
+    @Query(
+        """select * from bookmarks 
+        where bookName = :bookName and bookAuthor = :bookAuthor 
+        order by chapterIndex"""
+    )
+    fun getByBook(bookName: String, bookAuthor: String): List<Bookmark>
+
+    @Query(
+        """SELECT * FROM bookmarks 
+        where bookName = :bookName and bookAuthor = :bookAuthor 
+        and chapterName like '%'||:key||'%' or content like '%'||:key||'%'
+        order by chapterIndex"""
+    )
+    fun search(bookName: String, bookAuthor: String, key: String): List<Bookmark>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun insert(vararg bookmark: Bookmark)
+
+    @Update
+    fun update(bookmark: Bookmark)
+
+    @Delete
+    fun delete(vararg bookmark: Bookmark)
+
+}

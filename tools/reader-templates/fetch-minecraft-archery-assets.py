@@ -1,1 +1,41 @@
-IiIiRmV0Y2ggdGhlIG9yaWdpbmFsIGJvdywgYXJyb3cgYW5kIHRhcmdldCB0ZXh0dXJlcyBmb3IgdGhlIHN0YXRpb25hcnkgc2tlbGV0b24uIiIiCmZyb20gY29uY3VycmVudC5mdXR1cmVzIGltcG9ydCBUaHJlYWRQb29sRXhlY3V0b3IKaW1wb3J0IGhhc2hsaWIKaW1wb3J0IGpzb24KZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmltcG9ydCB1cmxsaWIucmVxdWVzdAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzJdCkRFU1QgPSBST09UIC8gJ3Rvb2xzL3JlYWRlci10ZW1wbGF0ZXMvbWluZWNyYWZ0L2Fzc2V0cycKT1VUID0gUk9PVCAvICdvdXRwdXQvcmVhZGVyLW1pbmVjcmFmdC1wb3NlLWFydHdvcmsnCkJBU0UgPSAnaHR0cHM6Ly9hc3NldHMubWNhc3NldC5jbG91ZC8xLjIxLjUvYXNzZXRzL21pbmVjcmFmdC90ZXh0dXJlcy8nCkZJTEVTID0geydib3cnOiAnaXRlbS9ib3cucG5nJywgJ2Jvdy1wdWxsaW5nLTAnOiAnaXRlbS9ib3dfcHVsbGluZ18wLnBuZycsCiAgICAgICAgICdib3ctcHVsbGluZy0xJzogJ2l0ZW0vYm93X3B1bGxpbmdfMS5wbmcnLCAnYm93LXB1bGxpbmctMic6ICdpdGVtL2Jvd19wdWxsaW5nXzIucG5nJywKICAgICAgICAgJ2Fycm93JzogJ2l0ZW0vYXJyb3cucG5nJywgJ3RhcmdldCc6ICdibG9jay90YXJnZXRfc2lkZS5wbmcnfQoKCmRlZiBmZXRjaChpdGVtKToKICAgIG5hbWUsIHJlbGF0aXZlID0gaXRlbQogICAgcGF0aCA9IERFU1QgLyAobmFtZSArICcucG5nJykKICAgIGRhdGEgPSBwYXRoLnJlYWRfYnl0ZXMoKSBpZiBwYXRoLmV4aXN0cygpIGVsc2UgYicnCiAgICBmb3IgYXR0ZW1wdCBpbiByYW5nZSgzKToKICAgICAgICBpZiBkYXRhLnN0YXJ0c3dpdGgoYidceDg5UE5HXHJcblx4MWFcbicpOgogICAgICAgICAgICBicmVhawogICAgICAgIHRyeToKICAgICAgICAgICAgcmVxdWVzdCA9IHVybGxpYi5yZXF1ZXN0LlJlcXVlc3QoQkFTRSArIHJlbGF0aXZlLCBoZWFkZXJzPXsnVXNlci1BZ2VudCc6ICdSZWFkZXItdGVtcGxhdGUtYXJ0d29yay8xLjAnfSkKICAgICAgICAgICAgd2l0aCB1cmxsaWIucmVxdWVzdC51cmxvcGVuKHJlcXVlc3QsIHRpbWVvdXQ9MjApIGFzIHJlc3BvbnNlOgogICAgICAgICAgICAgICAgZGF0YSA9IHJlc3BvbnNlLnJlYWQoMjAwXzAwMCkKICAgICAgICBleGNlcHQgRXhjZXB0aW9uOgogICAgICAgICAgICBpZiBhdHRlbXB0ID09IDI6CiAgICAgICAgICAgICAgICByYWlzZQogICAgYXNzZXJ0IGRhdGEuc3RhcnRzd2l0aChiJ1x4ODlQTkdcclxuXHgxYVxuJyksIHJlbGF0aXZlCiAgICBwYXRoLndyaXRlX2J5dGVzKGRhdGEpCiAgICByZXR1cm4gZGljdChuYW1lPW5hbWUsIHVybD1CQVNFICsgcmVsYXRpdmUsIHNoYTI1Nj1oYXNobGliLnNoYTI1NihkYXRhKS5oZXhkaWdlc3QoKSwgYnl0ZXM9bGVuKGRhdGEpKQoKCmlmIF9fbmFtZV9fID09ICdfX21haW5fXyc6CiAgICBPVVQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgd2l0aCBUaHJlYWRQb29sRXhlY3V0b3IobWF4X3dvcmtlcnM9NCkgYXMgcG9vbDoKICAgICAgICByZWNvcmRzID0gbGlzdChwb29sLm1hcChmZXRjaCwgRklMRVMuaXRlbXMoKSkpCiAgICAoT1VUIC8gJ3NvdXJjZXMuanNvbicpLndyaXRlX3RleHQoanNvbi5kdW1wcyhyZWNvcmRzLCBpbmRlbnQ9MikgKyAnXG4nLCBlbmNvZGluZz0ndXRmLTgnKQogICAgcHJpbnQoanNvbi5kdW1wcyhyZWNvcmRzKSkK
+"""Fetch the original bow, arrow and target textures for the stationary skeleton."""
+from concurrent.futures import ThreadPoolExecutor
+import hashlib
+import json
+from pathlib import Path
+import urllib.request
+
+ROOT = Path(__file__).resolve().parents[2]
+DEST = ROOT / 'tools/reader-templates/minecraft/assets'
+OUT = ROOT / 'output/reader-minecraft-pose-artwork'
+BASE = 'https://assets.mcasset.cloud/1.21.5/assets/minecraft/textures/'
+FILES = {'bow': 'item/bow.png', 'bow-pulling-0': 'item/bow_pulling_0.png',
+         'bow-pulling-1': 'item/bow_pulling_1.png', 'bow-pulling-2': 'item/bow_pulling_2.png',
+         'arrow': 'item/arrow.png', 'target': 'block/target_side.png'}
+
+
+def fetch(item):
+    name, relative = item
+    path = DEST / (name + '.png')
+    data = path.read_bytes() if path.exists() else b''
+    for attempt in range(3):
+        if data.startswith(b'\x89PNG\r\n\x1a\n'):
+            break
+        try:
+            request = urllib.request.Request(BASE + relative, headers={'User-Agent': 'Reader-template-artwork/1.0'})
+            with urllib.request.urlopen(request, timeout=20) as response:
+                data = response.read(200_000)
+        except Exception:
+            if attempt == 2:
+                raise
+    assert data.startswith(b'\x89PNG\r\n\x1a\n'), relative
+    path.write_bytes(data)
+    return dict(name=name, url=BASE + relative, sha256=hashlib.sha256(data).hexdigest(), bytes=len(data))
+
+
+if __name__ == '__main__':
+    OUT.mkdir(parents=True, exist_ok=True)
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        records = list(pool.map(fetch, FILES.items()))
+    (OUT / 'sources.json').write_text(json.dumps(records, indent=2) + '\n', encoding='utf-8')
+    print(json.dumps(records))

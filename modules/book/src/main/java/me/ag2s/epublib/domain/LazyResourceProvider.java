@@ -1,1 +1,12 @@
-cGFja2FnZSBtZS5hZzJzLmVwdWJsaWIuZG9tYWluOwoKaW1wb3J0IGphdmEuaW8uSU9FeGNlcHRpb247CmltcG9ydCBqYXZhLmlvLklucHV0U3RyZWFtOwoKLyoqCiAqIEBhdXRob3IgamFrZQogKi8KcHVibGljIGludGVyZmFjZSBMYXp5UmVzb3VyY2VQcm92aWRlciB7CgogICAgSW5wdXRTdHJlYW0gZ2V0UmVzb3VyY2VTdHJlYW0oU3RyaW5nIGhyZWYpIHRocm93cyBJT0V4Y2VwdGlvbjsKfQo=
+package me.ag2s.epublib.domain;
+
+import java.io.IOException;
+import java.io.InputStream;
+
+/**
+ * @author jake
+ */
+public interface LazyResourceProvider {
+
+    InputStream getResourceStream(String href) throws IOException;
+}

@@ -1,1 +1,50 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLm1vZGVsLmxvY2FsQm9vay5lcHViY29yZS5kaXJlY3QKCmltcG9ydCBvcmcuanVuaXQuQXNzZXJ0LmFzc2VydEVxdWFscwppbXBvcnQgb3JnLmp1bml0LlRlc3QKCmNsYXNzIEVwdWJEaXJlY3RGcmFnbWVudEluZGV4VGVzdCB7CgogICAgcHJpdmF0ZSB2YWwgYm91bmRhcmllcyA9IGxpc3RPZigKICAgICAgICBFcHViRGlyZWN0RnJhZ21lbnRCb3VuZGFyeSg0LCBudWxsLCAicGFydC0yIiksCiAgICAgICAgRXB1YkRpcmVjdEZyYWdtZW50Qm91bmRhcnkoNSwgInBhcnQtMiIsICJwYXJ0LTMiKSwKICAgICAgICBFcHViRGlyZWN0RnJhZ21lbnRCb3VuZGFyeSg2LCAicGFydC0zIiwgbnVsbCkKICAgICkKCiAgICBAVGVzdAogICAgZnVuIGBhcmJpdHJhcnkgaWQgcmVzb2x2ZXMgdG8gY29udGFpbmluZyBsb2dpY2FsIGNoYXB0ZXJgKCkgewogICAgICAgIHZhbCBpbmRleCA9IEVwdWJEaXJlY3RGcmFnbWVudEluZGV4LnBhcnNlKAogICAgICAgICAgICAiIiI8aHRtbD48Ym9keT48cCBpZD0iaW50cm8iPkE8L3A+PGgyIGlkPSJwYXJ0LTIiPkI8L2gyPiIiIiArCiAgICAgICAgICAgICAgICAiIiI8cCBpZD0iaW5zaWRlLTIiPkM8L3A+PGgyIGlkPSJwYXJ0LTMiPkQ8L2gyPjxwIGlkPSJpbnNpZGUtMyI+RTwvcD48L2JvZHk+PC9odG1sPiIiIgogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQsIGluZGV4Lm93bmVyKCJpbnRybyIsIGJvdW5kYXJpZXMsIDApKQogICAgICAgIGFzc2VydEVxdWFscyg1LCBpbmRleC5vd25lcigiaW5zaWRlLTIiLCBib3VuZGFyaWVzLCAwKSkKICAgICAgICBhc3NlcnRFcXVhbHMoNiwgaW5kZXgub3duZXIoImluc2lkZS0zIiwgYm91bmRhcmllcywgMCkpCiAgICB9CgogICAgQFRlc3QKICAgIGZ1biBgbGVnYWN5IG5hbWUgYW5kIHhtbCBpZCBwYXJ0aWNpcGF0ZSBpbiBkb2N1bWVudCBvcmRlcmAoKSB7CiAgICAgICAgdmFsIGluZGV4ID0gRXB1YkRpcmVjdEZyYWdtZW50SW5kZXgucGFyc2UoCiAgICAgICAgICAgICIiIjxodG1sPjxib2R5PjxwPlN0YXJ0PC9wPjxhIG5hbWU9InBhcnQtMiIvPjxwIHhtbDppZD0iaW5zaWRlLTIiPlRleHQ8L3A+IiIiICsKICAgICAgICAgICAgICAgICIiIjxoMiBpZD0icGFydC0zIj5OZXh0PC9oMj48L2JvZHk+PC9odG1sPiIiIgogICAgICAgICkKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDUsIGluZGV4Lm93bmVyKCJpbnNpZGUtMiIsIGJvdW5kYXJpZXMsIDApKQogICAgfQoKICAgIEBUZXN0CiAgICBmdW4gYGV4YWN0IGNoYXB0ZXIgc3RhcnQgZG9lcyBub3QgZGVwZW5kIG9uIHNvdXJjZSBpbmRleGAoKSB7CiAgICAgICAgdmFsIGluZGV4ID0gRXB1YkRpcmVjdEZyYWdtZW50SW5kZXgucGFyc2UoIjxodG1sPjxib2R5Lz48L2h0bWw+IikKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDUsIGluZGV4Lm93bmVyKCJwYXJ0LTIiLCBib3VuZGFyaWVzLCAwKSkKICAgIH0KCiAgICBAVGVzdAogICAgZnVuIGB1bmtub3duIGZyYWdtZW50IGtlZXBzIGN1cnJlbnQgY2FuZGlkYXRlIGJlZm9yZSBwYXRoIGZhbGxiYWNrYCgpIHsKICAgICAgICB2YWwgaW5kZXggPSBFcHViRGlyZWN0RnJhZ21lbnRJbmRleC5wYXJzZSgiIiI8aHRtbD48Ym9keT48cCBpZD0ia25vd24iLz48L2JvZHk+PC9odG1sPiIiIikKCiAgICAgICAgYXNzZXJ0RXF1YWxzKDUsIGluZGV4Lm93bmVyKCJtaXNzaW5nIiwgYm91bmRhcmllcywgNSkpCiAgICAgICAgYXNzZXJ0RXF1YWxzKDQsIGluZGV4Lm93bmVyKCJtaXNzaW5nIiwgYm91bmRhcmllcywgOTkpKQogICAgfQp9Cg==
+package io.legado.app.model.localBook.epubcore.direct
+
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class EpubDirectFragmentIndexTest {
+
+    private val boundaries = listOf(
+        EpubDirectFragmentBoundary(4, null, "part-2"),
+        EpubDirectFragmentBoundary(5, "part-2", "part-3"),
+        EpubDirectFragmentBoundary(6, "part-3", null)
+    )
+
+    @Test
+    fun `arbitrary id resolves to containing logical chapter`() {
+        val index = EpubDirectFragmentIndex.parse(
+            """<html><body><p id="intro">A</p><h2 id="part-2">B</h2>""" +
+                """<p id="inside-2">C</p><h2 id="part-3">D</h2><p id="inside-3">E</p></body></html>"""
+        )
+
+        assertEquals(4, index.owner("intro", boundaries, 0))
+        assertEquals(5, index.owner("inside-2", boundaries, 0))
+        assertEquals(6, index.owner("inside-3", boundaries, 0))
+    }
+
+    @Test
+    fun `legacy name and xml id participate in document order`() {
+        val index = EpubDirectFragmentIndex.parse(
+            """<html><body><p>Start</p><a name="part-2"/><p xml:id="inside-2">Text</p>""" +
+                """<h2 id="part-3">Next</h2></body></html>"""
+        )
+
+        assertEquals(5, index.owner("inside-2", boundaries, 0))
+    }
+
+    @Test
+    fun `exact chapter start does not depend on source index`() {
+        val index = EpubDirectFragmentIndex.parse("<html><body/></html>")
+
+        assertEquals(5, index.owner("part-2", boundaries, 0))
+    }
+
+    @Test
+    fun `unknown fragment keeps current candidate before path fallback`() {
+        val index = EpubDirectFragmentIndex.parse("""<html><body><p id="known"/></body></html>""")
+
+        assertEquals(5, index.owner("missing", boundaries, 5))
+        assertEquals(4, index.owner("missing", boundaries, 99))
+    }
+}

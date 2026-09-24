@@ -1,1 +1,82 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAucmVhZGVyCgppbXBvcnQgYW5kcm9pZC5ncmFwaGljcy5UeXBlZmFjZQppbXBvcnQgYW5kcm9pZC5uZXQuVXJpCmltcG9ydCBhbmRyb2lkLnV0aWwuTHJ1Q2FjaGUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAuaGVscC5ib29rLmhpZ2hsaWdodC5IaWdobGlnaHRSdWxlcwppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUuZGlyZWN0LkVwdWJEaXJlY3RSZXNvdXJjZQppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suZXB1YmNvcmUudGVtcGxhdGUuRXB1YlJlYWRlclRlbXBsYXRlU3RvcmUKaW1wb3J0IGlvLmxlZ2Fkby5hcHAudXRpbHMuRmlsZURvYwppbXBvcnQgaW8ubGVnYWRvLmFwcC51dGlscy5saXN0CmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLm9wZW5JbnB1dFN0cmVhbQppbXBvcnQgc3BsaXR0aWVzLmluaXQuYXBwQ3R4CmltcG9ydCBqYXZhLmlvLkJ5dGVBcnJheUlucHV0U3RyZWFtCmltcG9ydCBqYXZhLmlvLkZpbGUKCi8qKiBJbWFnZXMgYW5kIGZvbnRzIHNoYXJlZCBieSBoaWdobGlnaHRzIGFuZCBwYWdlIHRlbXBsYXRlcywgYWx3YXlzIHNlcnZlZCBsb2NhbGx5LiAqLwpvYmplY3QgUmVhZGVyQXNzZXRzIHsKICAgIGNvbnN0IHZhbCBCQUNLVVBfRElSID0gInJlYWRlckFzc2V0cyIKICAgIHZhbCBzdG9yZSBieSBsYXp5IHsgUmVhZGVyQXNzZXRTdG9yZShGaWxlKGFwcEN0eC5maWxlc0RpciwgQkFDS1VQX0RJUikpIH0KICAgIHZhbCBleHRlbnNpb25zID0gKFJlYWRlckFzc2V0U3RvcmUuc3VwcG9ydGVkVHlwZXMua2V5cyArICJqcGVnIikudG9UeXBlZEFycmF5KCkKICAgIHByaXZhdGUgdmFsIHR5cGVmYWNlcyA9IExydUNhY2hlPFN0cmluZywgVHlwZWZhY2U+KDgpCgogICAgZnVuIGltcG9ydFVyaSh1cmk6IFVyaSk6IFJlYWRlckFzc2V0IHsKICAgICAgICByZXF1aXJlTG9jYWwodXJpKQogICAgICAgIHZhbCBmaWxlID0gRmlsZURvYy5mcm9tVXJpKHVyaSwgZmFsc2UpCiAgICAgICAgcmVxdWlyZSghZmlsZS5pc0RpciAmJiBmaWxlLnNpemUgPD0gUmVhZGVyQXNzZXRGb3JtYXQuTUFYX0ZJTEVfQllURVMpIHsgIuivt+mAieaLqeS4jei2hei/hyA2NCBNaUIg55qE5Zu+54mH5oiW5a2X5L2TIiB9CiAgICAgICAgcmV0dXJuIHN0b3JlLmltcG9ydChmaWxlLm9wZW5JbnB1dFN0cmVhbSgpLmdldE9yVGhyb3coKSwgZmlsZS5uYW1lKQogICAgfQoKICAgIGZ1biBhZGRGb2xkZXIodXJpOiBVcmkpOiBSZWFkZXJBc3NldEZvbGRlciB7CiAgICAgICAgcmVxdWlyZUxvY2FsKHVyaSkKICAgICAgICB2YWwgZm9sZGVyID0gRmlsZURvYy5mcm9tVXJpKHVyaSwgdHJ1ZSkKICAgICAgICByZXF1aXJlTm90TnVsbChmb2xkZXIubGlzdCgpKSB7ICLml6Dms5Xor7vlj5bmlofku7blpLnvvIzor7fph43mlrDpgInmi6nlubbmjojkuojor7vlj5bmnYPpmZAiIH0KICAgICAgICByZXR1cm4gc3RvcmUuYWRkRm9sZGVyKGZvbGRlci5uYW1lLmlmQmxhbmsgeyAi57Sg5p2Q5paH5Lu25aS5IiB9LCBmb2xkZXIudXJpLnRvU3RyaW5nKCkpCiAgICB9CgogICAgZnVuIGJyb3dzZShmb2xkZXI6IEZpbGVEb2MpOiBMaXN0PEZpbGVEb2M+IHsKICAgICAgICByZXF1aXJlTG9jYWwoZm9sZGVyLnVyaSkKICAgICAgICB2YWwgZW50cmllcyA9IHJlcXVpcmVOb3ROdWxsKGZvbGRlci5saXN0IHsgZmlsZSAtPgogICAgICAgICAgICBmaWxlLmlzRGlyIHx8IGZpbGUubmFtZS5zdWJzdHJpbmdBZnRlckxhc3QoJy4nLCAiIikubG93ZXJjYXNlKCkgaW4gZXh0ZW5zaW9ucwogICAgICAgIH0pIHsgIuaXoOazleivu+WPluaWh+S7tuWkue+8jOivt+mHjeaWsOmAieaLqeW5tuaOiOS6iOivu+WPluadg+mZkCIgfQogICAgICAgIHJlcXVpcmUoZW50cmllcy5zaXplIDw9IDUwMDApIHsgIuatpOaWh+S7tuWkueWMheWQq+i2hei/hyA1MDAwIOS4que0oOadkO+8jOivt+mAieaLqei+g+Wwj+eahOWtkOaWh+S7tuWkuSIgfQogICAgICAgIHJldHVybiBlbnRyaWVzLnNvcnRlZFdpdGgoY29tcGFyZUJ5PEZpbGVEb2M+IHsgIWl0LmlzRGlyIH0udGhlbkJ5KFN0cmluZy5DQVNFX0lOU0VOU0lUSVZFX09SREVSKSB7IGl0Lm5hbWUgfSkKICAgIH0KCiAgICBmdW4gcmVmZXJlbmNlcyhpZDogU3RyaW5nKTogTGlzdDxTdHJpbmc+ID0gUmVhZGVyQXNzZXRVc2FnZS5yZWZlcmVuY2VzKGlkLCBIaWdobGlnaHRSdWxlcy5zdG9yZS5hbGwoKSwKICAgICAgICBFcHViUmVhZGVyVGVtcGxhdGVTdG9yZS5leHBvcnRMaWJyYXJ5KCkudGVtcGxhdGVzKQoKICAgIGZ1biBkZWxldGVVbnVzZWQoaWQ6IFN0cmluZykgewogICAgICAgIHZhbCB1c2VkID0gcmVmZXJlbmNlcyhpZCkKICAgICAgICByZXF1aXJlKHVzZWQuaXNFbXB0eSgpKSB7ICLmraTntKDmnZDku43ooqvlvJXnlKjvvIzor7flhYjlnKjlr7nlupTop4TliJnmiJbpobXpnaLkuK3mm7TmjaLvvJpcbiIgKyB1c2VkLmpvaW5Ub1N0cmluZygiXG4iKSB9CiAgICAgICAgc3RvcmUuZGVsZXRlKGlkKQogICAgICAgIHN5bmNocm9uaXplZCh0eXBlZmFjZXMpIHsgdHlwZWZhY2VzLmV2aWN0QWxsKCkgfQogICAgfQoKICAgIGZ1biB0eXBlZmFjZShpZDogU3RyaW5nKTogVHlwZWZhY2U/IHsKICAgICAgICB2YWwgYXNzZXQgPSBzdG9yZS5maW5kKGlkKT8udGFrZUlmIHsgaXQua2luZCA9PSAiZm9udCIgfSA/OiByZXR1cm4gbnVsbAogICAgICAgIGlmIChhc3NldC5leHRlbnNpb24gaW4gc2V0T2YoIndvZmYiLCAid29mZjIiKSkgcmV0dXJuIG51bGwKICAgICAgICB2YWwgZmlsZSA9IHN0b3JlLmZpbGUoaWQpID86IHJldHVybiBudWxsCiAgICAgICAgdmFsIGtleSA9IGlkICsgIjoiICsgc3RvcmUucmV2aXNpb24oKQogICAgICAgIHN5bmNocm9uaXplZCh0eXBlZmFjZXMpIHsgdHlwZWZhY2VzLmdldChrZXkpPy5sZXQgeyByZXR1cm4gaXQgfSB9CiAgICAgICAgdmFsIGZhY2UgPSBydW5DYXRjaGluZyB7IFR5cGVmYWNlLmNyZWF0ZUZyb21GaWxlKGZpbGUpIH0uZ2V0T3JOdWxsKCkgPzogcmV0dXJuIG51bGwKICAgICAgICBzeW5jaHJvbml6ZWQodHlwZWZhY2VzKSB7IHR5cGVmYWNlcy5wdXQoa2V5LCBmYWNlKSB9CiAgICAgICAgcmV0dXJuIGZhY2UKICAgIH0KCiAgICBmdW4gcmVzb3VyY2UodXJsOiBTdHJpbmcsIGhlYWRPbmx5OiBCb29sZWFuID0gZmFsc2UpOiBFcHViRGlyZWN0UmVzb3VyY2U/IHsKICAgICAgICB2YWwgaWQgPSBSZWFkZXJBc3NldFJlZmVyZW5jZXMuaWRGcm9tVXJsKHVybCkgPzogcmV0dXJuIG51bGwKICAgICAgICB2YWwgYXNzZXQgPSBzdG9yZS5maW5kKGlkKSA/OiByZXR1cm4gbnVsbAogICAgICAgIHZhbCBmaWxlID0gc3RvcmUuZmlsZShpZCkgPzogcmV0dXJuIG51bGwKICAgICAgICByZXR1cm4gRXB1YkRpcmVjdFJlc291cmNlKAogICAgICAgICAgICBtaW1lVHlwZSA9IGFzc2V0Lm1pbWVUeXBlLCBlbmNvZGluZyA9IG51bGwsIHN0YXR1c0NvZGUgPSAyMDAsIHJlYXNvblBocmFzZSA9ICJPSyIsCiAgICAgICAgICAgIGhlYWRlcnMgPSBtYXBPZigiQ29udGVudC1MZW5ndGgiIHRvIGFzc2V0LnNpemUudG9TdHJpbmcoKSwgIkNhY2hlLUNvbnRyb2wiIHRvICJwcml2YXRlLCBtYXgtYWdlPTMxNTM2MDAwIiwKICAgICAgICAgICAgICAgICJBY2Nlc3MtQ29udHJvbC1BbGxvdy1PcmlnaW4iIHRvICIqIiwgIlgtQ29udGVudC1UeXBlLU9wdGlvbnMiIHRvICJub3NuaWZmIiksCiAgICAgICAgICAgIHN0cmVhbSA9IGlmIChoZWFkT25seSkgQnl0ZUFycmF5SW5wdXRTdHJlYW0oYnl0ZUFycmF5T2YoKSkgZWxzZSBmaWxlLmlucHV0U3RyZWFtKCkKICAgICAgICApCiAgICB9CgogICAgcHJpdmF0ZSBmdW4gcmVxdWlyZUxvY2FsKHVyaTogVXJpKSB7CiAgICAgICAgcmVxdWlyZSh1cmkuc2NoZW1lIGluIHNldE9mKCJjb250ZW50IiwgImZpbGUiKSkgeyAi6K+36YCJ5oup5pys5Zyw5Zu+54mH44CB5a2X5L2T5oiW57Sg5p2Q5paH5Lu25aS5IiB9CiAgICB9Cn0K
+package io.legado.app.help.reader
+
+import android.graphics.Typeface
+import android.net.Uri
+import android.util.LruCache
+import io.legado.app.help.book.highlight.HighlightRules
+import io.legado.app.model.localBook.epubcore.direct.EpubDirectResource
+import io.legado.app.model.localBook.epubcore.template.EpubReaderTemplateStore
+import io.legado.app.utils.FileDoc
+import io.legado.app.utils.list
+import io.legado.app.utils.openInputStream
+import splitties.init.appCtx
+import java.io.ByteArrayInputStream
+import java.io.File
+
+/** Images and fonts shared by highlights and page templates, always served locally. */
+object ReaderAssets {
+    const val BACKUP_DIR = "readerAssets"
+    val store by lazy { ReaderAssetStore(File(appCtx.filesDir, BACKUP_DIR)) }
+    val extensions = (ReaderAssetStore.supportedTypes.keys + "jpeg").toTypedArray()
+    private val typefaces = LruCache<String, Typeface>(8)
+
+    fun importUri(uri: Uri): ReaderAsset {
+        requireLocal(uri)
+        val file = FileDoc.fromUri(uri, false)
+        require(!file.isDir && file.size <= ReaderAssetFormat.MAX_FILE_BYTES) { "请选择不超过 64 MiB 的图片或字体" }
+        return store.import(file.openInputStream().getOrThrow(), file.name)
+    }
+
+    fun addFolder(uri: Uri): ReaderAssetFolder {
+        requireLocal(uri)
+        val folder = FileDoc.fromUri(uri, true)
+        requireNotNull(folder.list()) { "无法读取文件夹，请重新选择并授予读取权限" }
+        return store.addFolder(folder.name.ifBlank { "素材文件夹" }, folder.uri.toString())
+    }
+
+    fun browse(folder: FileDoc): List<FileDoc> {
+        requireLocal(folder.uri)
+        val entries = requireNotNull(folder.list { file ->
+            file.isDir || file.name.substringAfterLast('.', "").lowercase() in extensions
+        }) { "无法读取文件夹，请重新选择并授予读取权限" }
+        require(entries.size <= 5000) { "此文件夹包含超过 5000 个素材，请选择较小的子文件夹" }
+        return entries.sortedWith(compareBy<FileDoc> { !it.isDir }.thenBy(String.CASE_INSENSITIVE_ORDER) { it.name })
+    }
+
+    fun references(id: String): List<String> = ReaderAssetUsage.references(id, HighlightRules.store.all(),
+        EpubReaderTemplateStore.exportLibrary().templates)
+
+    fun deleteUnused(id: String) {
+        val used = references(id)
+        require(used.isEmpty()) { "此素材仍被引用，请先在对应规则或页面中更换：\n" + used.joinToString("\n") }
+        store.delete(id)
+        synchronized(typefaces) { typefaces.evictAll() }
+    }
+
+    fun typeface(id: String): Typeface? {
+        val asset = store.find(id)?.takeIf { it.kind == "font" } ?: return null
+        if (asset.extension in setOf("woff", "woff2")) return null
+        val file = store.file(id) ?: return null
+        val key = id + ":" + store.revision()
+        synchronized(typefaces) { typefaces.get(key)?.let { return it } }
+        val face = runCatching { Typeface.createFromFile(file) }.getOrNull() ?: return null
+        synchronized(typefaces) { typefaces.put(key, face) }
+        return face
+    }
+
+    fun resource(url: String, headOnly: Boolean = false): EpubDirectResource? {
+        val id = ReaderAssetReferences.idFromUrl(url) ?: return null
+        val asset = store.find(id) ?: return null
+        val file = store.file(id) ?: return null
+        return EpubDirectResource(
+            mimeType = asset.mimeType, encoding = null, statusCode = 200, reasonPhrase = "OK",
+            headers = mapOf("Content-Length" to asset.size.toString(), "Cache-Control" to "private, max-age=31536000",
+                "Access-Control-Allow-Origin" to "*", "X-Content-Type-Options" to "nosniff"),
+            stream = if (headOnly) ByteArrayInputStream(byteArrayOf()) else file.inputStream()
+        )
+    }
+
+    private fun requireLocal(uri: Uri) {
+        require(uri.scheme in setOf("content", "file")) { "请选择本地图片、字体或素材文件夹" }
+    }
+}

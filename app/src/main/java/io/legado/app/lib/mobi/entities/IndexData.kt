@@ -1,1 +1,8 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmxpYi5tb2JpLmVudGl0aWVzCgppbXBvcnQgYW5kcm9pZC51dGlsLlNwYXJzZUFycmF5CgpkYXRhIGNsYXNzIEluZGV4RGF0YSgKICAgIHZhbCB0YWJsZTogTGlzdDxJbmRleEVudHJ5PiwKICAgIHZhbCBjbmN4OiBTcGFyc2VBcnJheTxTdHJpbmc+CikK
+package io.legado.app.lib.mobi.entities
+
+import android.util.SparseArray
+
+data class IndexData(
+    val table: List<IndexEntry>,
+    val cncx: SparseArray<String>
+)

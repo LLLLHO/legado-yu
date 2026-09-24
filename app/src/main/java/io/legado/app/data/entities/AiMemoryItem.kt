@@ -1,1 +1,69 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmRhdGEuZW50aXRpZXMKCmltcG9ydCBhbmRyb2lkeC5yb29tLkNvbHVtbkluZm8KaW1wb3J0IGFuZHJvaWR4LnJvb20uRW50aXR5CmltcG9ydCBhbmRyb2lkeC5yb29tLkluZGV4CmltcG9ydCBhbmRyb2lkeC5yb29tLlByaW1hcnlLZXkKaW1wb3J0IGphdmEudXRpbC5VVUlECgpARW50aXR5KAogICAgdGFibGVOYW1lID0gImFpX21lbW9yeV9pdGVtcyIsCiAgICBpbmRpY2VzID0gWwogICAgICAgIEluZGV4KHZhbHVlID0gWyJzY29wZSIsICJ1cGRhdGVkQXQiXSksCiAgICAgICAgSW5kZXgodmFsdWUgPSBbImJvb2tLZXkiLCAidXBkYXRlZEF0Il0pLAogICAgICAgIEluZGV4KHZhbHVlID0gWyJzZXNzaW9uSWQiLCAidXBkYXRlZEF0Il0pLAogICAgICAgIEluZGV4KHZhbHVlID0gWyJ0eXBlIiwgInVwZGF0ZWRBdCJdKSwKICAgICAgICBJbmRleCh2YWx1ZSA9IFsiZmluZ2VycHJpbnQiXSwgdW5pcXVlID0gdHJ1ZSkKICAgIF0KKQpkYXRhIGNsYXNzIEFpTWVtb3J5SXRlbSgKICAgIEBQcmltYXJ5S2V5CiAgICB2YWwgbWVtb3J5SWQ6IFN0cmluZyA9IFVVSUQucmFuZG9tVVVJRCgpLnRvU3RyaW5nKCksCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBzY29wZTogU3RyaW5nID0gU0NPUEVfR0xPQkFMLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgYm9va0tleTogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBzZXNzaW9uSWQ6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgdHlwZTogU3RyaW5nID0gVFlQRV9OT1RFLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgc3ViamVjdDogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBwcmVkaWNhdGU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgb2JqZWN0VmFsdWU6IFN0cmluZyA9ICIiLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIiIpCiAgICB2YWwgY29udGVudDogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiNTAiKQogICAgdmFsIGNvbmZpZGVuY2U6IEludCA9IDUwLAogICAgQENvbHVtbkluZm8oZGVmYXVsdFZhbHVlID0gIjUwIikKICAgIHZhbCBpbXBvcnRhbmNlOiBJbnQgPSA1MCwKICAgIEBDb2x1bW5JbmZvKGRlZmF1bHRWYWx1ZSA9ICIiKQogICAgdmFsIHNvdXJjZUlkczogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiLTEiKQogICAgdmFsIHNvdXJjZUNoYXB0ZXJJbmRleDogSW50ID0gLTEsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiIikKICAgIHZhbCBmaW5nZXJwcmludDogU3RyaW5nID0gIiIsCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgY3JlYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCksCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgdXBkYXRlZEF0OiBMb25nID0gU3lzdGVtLmN1cnJlbnRUaW1lTWlsbGlzKCksCiAgICBAQ29sdW1uSW5mbyhkZWZhdWx0VmFsdWUgPSAiMCIpCiAgICB2YWwgbGFzdFVzZWRBdDogTG9uZyA9IDBMCikgewogICAgY29tcGFuaW9uIG9iamVjdCB7CiAgICAgICAgY29uc3QgdmFsIFNDT1BFX0dMT0JBTCA9ICJnbG9iYWwiCiAgICAgICAgY29uc3QgdmFsIFNDT1BFX0JPT0sgPSAiYm9vayIKICAgICAgICBjb25zdCB2YWwgU0NPUEVfU0VTU0lPTiA9ICJzZXNzaW9uIgogICAgICAgIGNvbnN0IHZhbCBTQ09QRV9DSEFSQUNURVIgPSAiY2hhcmFjdGVyIgogICAgICAgIGNvbnN0IHZhbCBTQ09QRV9ST0xFUExBWSA9ICJyb2xlcGxheSIKCiAgICAgICAgY29uc3QgdmFsIFRZUEVfTk9URSA9ICJub3RlIgogICAgICAgIGNvbnN0IHZhbCBUWVBFX1VTRVJfUFJFRkVSRU5DRSA9ICJ1c2VyX3ByZWZlcmVuY2UiCiAgICAgICAgY29uc3QgdmFsIFRZUEVfUExPVF9GQUNUID0gInBsb3RfZmFjdCIKICAgICAgICBjb25zdCB2YWwgVFlQRV9DSEFSQUNURVJfRkFDVCA9ICJjaGFyYWN0ZXJfZmFjdCIKICAgICAgICBjb25zdCB2YWwgVFlQRV9SRUxBVElPTl9TVEFURSA9ICJyZWxhdGlvbl9zdGF0ZSIKICAgICAgICBjb25zdCB2YWwgVFlQRV9XT1JMRF9TVEFURSA9ICJ3b3JsZF9zdGF0ZSIKICAgIH0KfQo=
+package io.legado.app.data.entities
+
+import androidx.room.ColumnInfo
+import androidx.room.Entity
+import androidx.room.Index
+import androidx.room.PrimaryKey
+import java.util.UUID
+
+@Entity(
+    tableName = "ai_memory_items",
+    indices = [
+        Index(value = ["scope", "updatedAt"]),
+        Index(value = ["bookKey", "updatedAt"]),
+        Index(value = ["sessionId", "updatedAt"]),
+        Index(value = ["type", "updatedAt"]),
+        Index(value = ["fingerprint"], unique = true)
+    ]
+)
+data class AiMemoryItem(
+    @PrimaryKey
+    val memoryId: String = UUID.randomUUID().toString(),
+    @ColumnInfo(defaultValue = "")
+    val scope: String = SCOPE_GLOBAL,
+    @ColumnInfo(defaultValue = "")
+    val bookKey: String = "",
+    @ColumnInfo(defaultValue = "")
+    val sessionId: String = "",
+    @ColumnInfo(defaultValue = "")
+    val type: String = TYPE_NOTE,
+    @ColumnInfo(defaultValue = "")
+    val subject: String = "",
+    @ColumnInfo(defaultValue = "")
+    val predicate: String = "",
+    @ColumnInfo(defaultValue = "")
+    val objectValue: String = "",
+    @ColumnInfo(defaultValue = "")
+    val content: String = "",
+    @ColumnInfo(defaultValue = "50")
+    val confidence: Int = 50,
+    @ColumnInfo(defaultValue = "50")
+    val importance: Int = 50,
+    @ColumnInfo(defaultValue = "")
+    val sourceIds: String = "",
+    @ColumnInfo(defaultValue = "-1")
+    val sourceChapterIndex: Int = -1,
+    @ColumnInfo(defaultValue = "")
+    val fingerprint: String = "",
+    @ColumnInfo(defaultValue = "0")
+    val createdAt: Long = System.currentTimeMillis(),
+    @ColumnInfo(defaultValue = "0")
+    val updatedAt: Long = System.currentTimeMillis(),
+    @ColumnInfo(defaultValue = "0")
+    val lastUsedAt: Long = 0L
+) {
+    companion object {
+        const val SCOPE_GLOBAL = "global"
+        const val SCOPE_BOOK = "book"
+        const val SCOPE_SESSION = "session"
+        const val SCOPE_CHARACTER = "character"
+        const val SCOPE_ROLEPLAY = "roleplay"
+
+        const val TYPE_NOTE = "note"
+        const val TYPE_USER_PREFERENCE = "user_preference"
+        const val TYPE_PLOT_FACT = "plot_fact"
+        const val TYPE_CHARACTER_FACT = "character_fact"
+        const val TYPE_RELATION_STATE = "relation_state"
+        const val TYPE_WORLD_STATE = "world_state"
+    }
+}

@@ -1,1 +1,14 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2suaW1wb3J0LmxvY2FsCgppbXBvcnQgaW8ubGVnYWRvLmFwcC5tb2RlbC5sb2NhbEJvb2suTG9jYWxCb29rCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkZpbGVEb2MKCmRhdGEgY2xhc3MgSW1wb3J0Qm9vaygKICAgIHZhbCBmaWxlOiBGaWxlRG9jLAogICAgdmFyIGlzT25Cb29rU2hlbGY6IEJvb2xlYW4gPSAhZmlsZS5pc0RpciAmJiBMb2NhbEJvb2suaXNPbkJvb2tTaGVsZihmaWxlLm5hbWUpCikgewogICAgdmFsIG5hbWUgZ2V0KCkgPSBmaWxlLm5hbWUKICAgIHZhbCBpc0RpciBnZXQoKSA9IGZpbGUuaXNEaXIKICAgIHZhbCBzaXplIGdldCgpID0gZmlsZS5zaXplCiAgICB2YWwgbGFzdE1vZGlmaWVkIGdldCgpID0gZmlsZS5sYXN0TW9kaWZpZWQKfQo=
+package io.legado.app.ui.book.import.local
+
+import io.legado.app.model.localBook.LocalBook
+import io.legado.app.utils.FileDoc
+
+data class ImportBook(
+    val file: FileDoc,
+    var isOnBookShelf: Boolean = !file.isDir && LocalBook.isOnBookShelf(file.name)
+) {
+    val name get() = file.name
+    val isDir get() = file.isDir
+    val size get() = file.size
+    val lastModified get() = file.lastModified
+}

@@ -1,1 +1,45 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLnVpLmJvb2sucmVhZC5lcHViCgppbnRlcm5hbCBvYmplY3QgRXB1YkRpcmVjdEFjdGl2YXRpb25UYXJnZXRQb2xpY3kgewoKICAgIGVudW0gY2xhc3MgS2luZCB7CiAgICAgICAgUGFnZUluZGV4LAogICAgICAgIENoYXB0ZXJTdGFydCwKICAgICAgICBDaGFwdGVyRW5kCiAgICB9CgogICAgZGF0YSBjbGFzcyBUYXJnZXQoCiAgICAgICAgdmFsIGtpbmQ6IEtpbmQsCiAgICAgICAgdmFsIHBhZ2VJbmRleDogSW50ID0gMAogICAgKSB7CiAgICAgICAgdmFsIGpzQm91bmRhcnk6IFN0cmluZz8KICAgICAgICAgICAgZ2V0KCkgPSB3aGVuIChraW5kKSB7CiAgICAgICAgICAgICAgICBLaW5kLkNoYXB0ZXJTdGFydCAtPiAic3RhcnQiCiAgICAgICAgICAgICAgICBLaW5kLkNoYXB0ZXJFbmQgLT4gImVuZCIKICAgICAgICAgICAgICAgIEtpbmQuUGFnZUluZGV4IC0+IG51bGwKICAgICAgICAgICAgfQogICAgfQoKICAgIGZ1biBwYWdlSW5kZXgoaW5kZXg6IEludCk6IFRhcmdldCA9IFRhcmdldChLaW5kLlBhZ2VJbmRleCwgaW5kZXguY29lcmNlQXRMZWFzdCgwKSkKCiAgICBmdW4gY2hhcHRlckJvdW5kYXJ5KG9wZW5BdEVuZDogQm9vbGVhbik6IFRhcmdldCA9IFRhcmdldCgKICAgICAgICBraW5kID0gaWYgKG9wZW5BdEVuZCkgS2luZC5DaGFwdGVyRW5kIGVsc2UgS2luZC5DaGFwdGVyU3RhcnQKICAgICkKCiAgICBmdW4gcmVzb2x2ZSh0YXJnZXQ6IFRhcmdldCwgcGFnZUNvdW50OiBJbnQpOiBJbnQgewogICAgICAgIHZhbCBjb3VudCA9IHBhZ2VDb3VudC5jb2VyY2VBdExlYXN0KDEpCiAgICAgICAgcmV0dXJuIHdoZW4gKHRhcmdldC5raW5kKSB7CiAgICAgICAgICAgIEtpbmQuUGFnZUluZGV4IC0+IHRhcmdldC5wYWdlSW5kZXguY29lcmNlSW4oMCwgY291bnQgLSAxKQogICAgICAgICAgICBLaW5kLkNoYXB0ZXJTdGFydCAtPiAwCiAgICAgICAgICAgIEtpbmQuQ2hhcHRlckVuZCAtPiBjb3VudCAtIDEKICAgICAgICB9CiAgICB9CgogICAgZnVuIGlzU2F0aXNmaWVkKAogICAgICAgIHRhcmdldDogVGFyZ2V0LAogICAgICAgIHBhZ2VJbmRleDogSW50LAogICAgICAgIHBhZ2VDb3VudDogSW50CiAgICApOiBCb29sZWFuIHsKICAgICAgICByZXR1cm4gcGFnZUluZGV4ID09IHJlc29sdmUodGFyZ2V0LCBwYWdlQ291bnQpCiAgICB9Cn0K
+package io.legado.app.ui.book.read.epub
+
+internal object EpubDirectActivationTargetPolicy {
+
+    enum class Kind {
+        PageIndex,
+        ChapterStart,
+        ChapterEnd
+    }
+
+    data class Target(
+        val kind: Kind,
+        val pageIndex: Int = 0
+    ) {
+        val jsBoundary: String?
+            get() = when (kind) {
+                Kind.ChapterStart -> "start"
+                Kind.ChapterEnd -> "end"
+                Kind.PageIndex -> null
+            }
+    }
+
+    fun pageIndex(index: Int): Target = Target(Kind.PageIndex, index.coerceAtLeast(0))
+
+    fun chapterBoundary(openAtEnd: Boolean): Target = Target(
+        kind = if (openAtEnd) Kind.ChapterEnd else Kind.ChapterStart
+    )
+
+    fun resolve(target: Target, pageCount: Int): Int {
+        val count = pageCount.coerceAtLeast(1)
+        return when (target.kind) {
+            Kind.PageIndex -> target.pageIndex.coerceIn(0, count - 1)
+            Kind.ChapterStart -> 0
+            Kind.ChapterEnd -> count - 1
+        }
+    }
+
+    fun isSatisfied(
+        target: Target,
+        pageIndex: Int,
+        pageCount: Int
+    ): Boolean {
+        return pageIndex == resolve(target, pageCount)
+    }
+}

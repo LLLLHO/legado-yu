@@ -1,1 +1,86 @@
-cGFja2FnZSBpby5sZWdhZG8uYXBwLmhlbHAuY3J5cHRvCgppbXBvcnQgYW5kcm9pZHguYW5ub3RhdGlvbi5LZWVwCmltcG9ydCBjbi5odXRvb2wuY3J5cHRvLktleVV0aWwKaW1wb3J0IGNuLmh1dG9vbC5jcnlwdG8uYXN5bW1ldHJpYy5LZXlUeXBlCmltcG9ydCBpby5sZWdhZG8uYXBwLnV0aWxzLkVuY29kZXJVdGlscwppbXBvcnQgamF2YS5pby5JbnB1dFN0cmVhbQppbXBvcnQgY24uaHV0b29sLmNyeXB0by5hc3ltbWV0cmljLkFzeW1tZXRyaWNDcnlwdG8gYXMgSHV0b29sQXN5bW1ldHJpY0NyeXB0bwoKQEtlZXAKQFN1cHByZXNzKCJ1bnVzZWQiKQpjbGFzcyBBc3ltbWV0cmljQ3J5cHRvKGFsZ29yaXRobTogU3RyaW5nKSA6IEh1dG9vbEFzeW1tZXRyaWNDcnlwdG8oYWxnb3JpdGhtKSB7CgogICAgQFN1cHByZXNzKCJNZW1iZXJWaXNpYmlsaXR5Q2FuQmVQcml2YXRlIikKICAgIGZ1biBzZXRQcml2YXRlS2V5KGtleTogQnl0ZUFycmF5KTogQXN5bW1ldHJpY0NyeXB0byB7CiAgICAgICAgc2V0UHJpdmF0ZUtleSgKICAgICAgICAgICAgS2V5VXRpbC5nZW5lcmF0ZVByaXZhdGVLZXkodGhpcy5hbGdvcml0aG0sIGtleSkKICAgICAgICApCiAgICAgICAgcmV0dXJuIHRoaXMKICAgIH0KCiAgICBmdW4gc2V0UHJpdmF0ZUtleShrZXk6IFN0cmluZyk6IEFzeW1tZXRyaWNDcnlwdG8gPSBzZXRQcml2YXRlS2V5KGtleS5lbmNvZGVUb0J5dGVBcnJheSgpKQoKICAgIEBTdXBwcmVzcygiTWVtYmVyVmlzaWJpbGl0eUNhbkJlUHJpdmF0ZSIpCiAgICBmdW4gc2V0UHVibGljS2V5KGtleTogQnl0ZUFycmF5KTogQXN5bW1ldHJpY0NyeXB0byB7CiAgICAgICAgc2V0UHVibGljS2V5KAogICAgICAgICAgICBLZXlVdGlsLmdlbmVyYXRlUHVibGljS2V5KHRoaXMuYWxnb3JpdGhtLCBrZXkpCiAgICAgICAgKQogICAgICAgIHJldHVybiB0aGlzCiAgICB9CgogICAgZnVuIHNldFB1YmxpY0tleShrZXk6IFN0cmluZyk6IEFzeW1tZXRyaWNDcnlwdG8gPSBzZXRQdWJsaWNLZXkoa2V5LmVuY29kZVRvQnl0ZUFycmF5KCkpCgogICAgcHJpdmF0ZSBmdW4gZ2V0S2V5VHlwZSh1c2VQdWJsaWNLZXk6IEJvb2xlYW4/ID0gdHJ1ZSk6IEtleVR5cGUgewogICAgICAgIHJldHVybiB3aGVuICh1c2VQdWJsaWNLZXkpIHsKICAgICAgICAgICAgdHJ1ZSAtPiBLZXlUeXBlLlB1YmxpY0tleQogICAgICAgICAgICBlbHNlIC0+IEtleVR5cGUuUHJpdmF0ZUtleQogICAgICAgIH0KICAgIH0KCiAgICBASnZtT3ZlcmxvYWRzCiAgICBmdW4gZGVjcnlwdChkYXRhOiBBbnksIHVzZVB1YmxpY0tleTogQm9vbGVhbj8gPSB0cnVlKTogQnl0ZUFycmF5IHsKICAgICAgICByZXR1cm4gd2hlbiAoZGF0YSkgewogICAgICAgICAgICBpcyBCeXRlQXJyYXkgLT4gZGVjcnlwdChkYXRhLCBnZXRLZXlUeXBlKHVzZVB1YmxpY0tleSkpCiAgICAgICAgICAgIGlzIFN0cmluZyAtPiBkZWNyeXB0KGRhdGEsIGdldEtleVR5cGUodXNlUHVibGljS2V5KSkKICAgICAgICAgICAgaXMgSW5wdXRTdHJlYW0gLT4gZGVjcnlwdChkYXRhLCBnZXRLZXlUeXBlKHVzZVB1YmxpY0tleSkpCiAgICAgICAgICAgIGVsc2UgLT4gdGhyb3cgSWxsZWdhbEFyZ3VtZW50RXhjZXB0aW9uKCJVbmV4cGVjdGVkIGlucHV0IHR5cGUiKQogICAgICAgIH0KICAgIH0KCiAgICBASnZtT3ZlcmxvYWRzCiAgICBmdW4gZGVjcnlwdFN0cihkYXRhOiBBbnksIHVzZVB1YmxpY0tleTogQm9vbGVhbj8gPSB0cnVlKTogU3RyaW5nIHsKICAgICAgICByZXR1cm4gd2hlbiAoZGF0YSkgewogICAgICAgICAgICBpcyBCeXRlQXJyYXkgLT4gU3RyaW5nKGRlY3J5cHQoZGF0YSwgZ2V0S2V5VHlwZSh1c2VQdWJsaWNLZXkpKSkKICAgICAgICAgICAgaXMgU3RyaW5nIC0+IGRlY3J5cHRTdHIoZGF0YSwgZ2V0S2V5VHlwZSh1c2VQdWJsaWNLZXkpKQogICAgICAgICAgICBpcyBJbnB1dFN0cmVhbSAtPiBTdHJpbmcoZGVjcnlwdChkYXRhLCBnZXRLZXlUeXBlKHVzZVB1YmxpY0tleSkpKQogICAgICAgICAgICBlbHNlIC0+IHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiVW5leHBlY3RlZCBpbnB1dCB0eXBlIikKICAgICAgICB9CiAgICB9CgogICAgQEp2bU92ZXJsb2FkcwogICAgZnVuIGVuY3J5cHQoZGF0YTogQW55LCB1c2VQdWJsaWNLZXk6IEJvb2xlYW4/ID0gdHJ1ZSk6IEJ5dGVBcnJheSB7CiAgICAgICAgcmV0dXJuIHdoZW4gKGRhdGEpIHsKICAgICAgICAgICAgaXMgQnl0ZUFycmF5IC0+IGVuY3J5cHQoZGF0YSwgZ2V0S2V5VHlwZSh1c2VQdWJsaWNLZXkpKQogICAgICAgICAgICBpcyBTdHJpbmcgLT4gZW5jcnlwdChkYXRhLCBnZXRLZXlUeXBlKHVzZVB1YmxpY0tleSkpCiAgICAgICAgICAgIGlzIElucHV0U3RyZWFtIC0+IGVuY3J5cHQoZGF0YSwgZ2V0S2V5VHlwZSh1c2VQdWJsaWNLZXkpKQogICAgICAgICAgICBlbHNlIC0+IHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiVW5leHBlY3RlZCBpbnB1dCB0eXBlIikKICAgICAgICB9CiAgICB9CgogICAgQEp2bU92ZXJsb2FkcwogICAgZnVuIGVuY3J5cHRIZXgoZGF0YTogQW55LCB1c2VQdWJsaWNLZXk6IEJvb2xlYW4/ID0gdHJ1ZSk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIHdoZW4gKGRhdGEpIHsKICAgICAgICAgICAgaXMgQnl0ZUFycmF5IC0+IGVuY3J5cHRIZXgoZGF0YSwgZ2V0S2V5VHlwZSh1c2VQdWJsaWNLZXkpKQogICAgICAgICAgICBpcyBTdHJpbmcgLT4gZW5jcnlwdEhleChkYXRhLCBnZXRLZXlUeXBlKHVzZVB1YmxpY0tleSkpCiAgICAgICAgICAgIGlzIElucHV0U3RyZWFtIC0+IGVuY3J5cHRIZXgoZGF0YSwgZ2V0S2V5VHlwZSh1c2VQdWJsaWNLZXkpKQogICAgICAgICAgICBlbHNlIC0+IHRocm93IElsbGVnYWxBcmd1bWVudEV4Y2VwdGlvbigiVW5leHBlY3RlZCBpbnB1dCB0eXBlIikKICAgICAgICB9CiAgICB9CgogICAgQEp2bU92ZXJsb2FkcwogICAgZnVuIGVuY3J5cHRCYXNlNjQoZGF0YTogQW55LCB1c2VQdWJsaWNLZXk6IEJvb2xlYW4/ID0gdHJ1ZSk6IFN0cmluZyB7CiAgICAgICAgcmV0dXJuIEVuY29kZXJVdGlscy5iYXNlNjRFbmNvZGUoZW5jcnlwdChkYXRhLCB1c2VQdWJsaWNLZXkpKQogICAgfQoKfQo=
+package io.legado.app.help.crypto
+
+import androidx.annotation.Keep
+import cn.hutool.crypto.KeyUtil
+import cn.hutool.crypto.asymmetric.KeyType
+import io.legado.app.utils.EncoderUtils
+import java.io.InputStream
+import cn.hutool.crypto.asymmetric.AsymmetricCrypto as HutoolAsymmetricCrypto
+
+@Keep
+@Suppress("unused")
+class AsymmetricCrypto(algorithm: String) : HutoolAsymmetricCrypto(algorithm) {
+
+    @Suppress("MemberVisibilityCanBePrivate")
+    fun setPrivateKey(key: ByteArray): AsymmetricCrypto {
+        setPrivateKey(
+            KeyUtil.generatePrivateKey(this.algorithm, key)
+        )
+        return this
+    }
+
+    fun setPrivateKey(key: String): AsymmetricCrypto = setPrivateKey(key.encodeToByteArray())
+
+    @Suppress("MemberVisibilityCanBePrivate")
+    fun setPublicKey(key: ByteArray): AsymmetricCrypto {
+        setPublicKey(
+            KeyUtil.generatePublicKey(this.algorithm, key)
+        )
+        return this
+    }
+
+    fun setPublicKey(key: String): AsymmetricCrypto = setPublicKey(key.encodeToByteArray())
+
+    private fun getKeyType(usePublicKey: Boolean? = true): KeyType {
+        return when (usePublicKey) {
+            true -> KeyType.PublicKey
+            else -> KeyType.PrivateKey
+        }
+    }
+
+    @JvmOverloads
+    fun decrypt(data: Any, usePublicKey: Boolean? = true): ByteArray {
+        return when (data) {
+            is ByteArray -> decrypt(data, getKeyType(usePublicKey))
+            is String -> decrypt(data, getKeyType(usePublicKey))
+            is InputStream -> decrypt(data, getKeyType(usePublicKey))
+            else -> throw IllegalArgumentException("Unexpected input type")
+        }
+    }
+
+    @JvmOverloads
+    fun decryptStr(data: Any, usePublicKey: Boolean? = true): String {
+        return when (data) {
+            is ByteArray -> String(decrypt(data, getKeyType(usePublicKey)))
+            is String -> decryptStr(data, getKeyType(usePublicKey))
+            is InputStream -> String(decrypt(data, getKeyType(usePublicKey)))
+            else -> throw IllegalArgumentException("Unexpected input type")
+        }
+    }
+
+    @JvmOverloads
+    fun encrypt(data: Any, usePublicKey: Boolean? = true): ByteArray {
+        return when (data) {
+            is ByteArray -> encrypt(data, getKeyType(usePublicKey))
+            is String -> encrypt(data, getKeyType(usePublicKey))
+            is InputStream -> encrypt(data, getKeyType(usePublicKey))
+            else -> throw IllegalArgumentException("Unexpected input type")
+        }
+    }
+
+    @JvmOverloads
+    fun encryptHex(data: Any, usePublicKey: Boolean? = true): String {
+        return when (data) {
+            is ByteArray -> encryptHex(data, getKeyType(usePublicKey))
+            is String -> encryptHex(data, getKeyType(usePublicKey))
+            is InputStream -> encryptHex(data, getKeyType(usePublicKey))
+            else -> throw IllegalArgumentException("Unexpected input type")
+        }
+    }
+
+    @JvmOverloads
+    fun encryptBase64(data: Any, usePublicKey: Boolean? = true): String {
+        return EncoderUtils.base64Encode(encrypt(data, usePublicKey))
+    }
+
+}
